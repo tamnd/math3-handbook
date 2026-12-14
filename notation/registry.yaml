@@ -17,4 +17,30 @@
 #     concept: real-number
 #     volume: N1
 
-symbols: []
+symbols:
+  # S11 Expressions and Equations
+  - latex: \cdot
+    macro: \cdot
+    meaning: times, written between two factors, as in 3 \cdot 4
+    concept: expression
+    volume: S11
+  - latex: \ne
+    macro: \ne
+    meaning: is not equal to
+    concept: equation
+    volume: S11
+  - latex: \{ . \}
+    macro: \{ \}
+    meaning: the set of the numbers listed between the braces, as the solution set \{3\}
+    concept: solution-set
+    volume: S11
+  - latex: \le
+    macro: \le
+    meaning: is less than or equal to
+    concept: inequality
+    volume: S11
+  - latex: \ge
+    macro: \ge
+    meaning: is greater than or equal to
+    concept: inequality
+    volume: S11

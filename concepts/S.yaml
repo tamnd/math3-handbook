@@ -1,0 +1,268 @@
+# The concept registry of shelf S: School (concepts/README.md, docs/content-format.md section 6).
+# Each concept has one home: the section that defines it, with the term in bold.
+
+# S11 Expressions and Equations
+- id: variable
+  term:
+    en: variable
+  forms:
+    en: [variables]
+  home: S11/01-letters/01-think-of-a-number
+  prerequisites: []
+- id: expression
+  term:
+    en: expression
+  forms:
+    en: [expressions, algebraic expression]
+  home: S11/01-letters/02-writing-with-letters
+  prerequisites: [variable]
+- id: substitution
+  term:
+    en: substitute
+  forms:
+    en: [substitution, substituting]
+  home: S11/01-letters/03-value-of-an-expression
+  prerequisites: [expression]
+- id: value-of-expression
+  term:
+    en: value of an expression
+  forms:
+    en: [value of the expression, value]
+  home: S11/01-letters/03-value-of-an-expression
+  prerequisites: [expression, substitution]
+- id: table-of-values
+  term:
+    en: table of values
+  forms:
+    en: [tables of values]
+  home: S11/01-letters/04-tables-and-patterns
+  prerequisites: [value-of-expression]
+- id: bar-model
+  term:
+    en: bar model
+  forms:
+    en: [bar models, tape diagram]
+  home: S11/02-writing-expressions/02-bar-models
+  prerequisites: [expression]
+- id: consecutive-integers
+  term:
+    en: consecutive integers
+  forms:
+    en: [consecutive]
+  home: S11/02-writing-expressions/04-even-odd-consecutive
+  prerequisites: [expression]
+- id: term
+  term:
+    en: term
+  forms:
+    en: [terms]
+  home: S11/03-like-terms/01-terms-and-coefficients
+  prerequisites: [expression]
+- id: coefficient
+  term:
+    en: coefficient
+  forms:
+    en: [coefficients]
+  home: S11/03-like-terms/01-terms-and-coefficients
+  prerequisites: [term]
+- id: constant-term
+  term:
+    en: constant term
+  forms:
+    en: [constant terms]
+  home: S11/03-like-terms/01-terms-and-coefficients
+  prerequisites: [term]
+- id: like-terms
+  term:
+    en: like terms
+  forms:
+    en: [like term]
+  home: S11/03-like-terms/02-collecting-like-terms
+  prerequisites: [term, coefficient]
+- id: algebra-tile
+  term:
+    en: algebra tiles
+  forms:
+    en: [algebra tile]
+  home: S11/03-like-terms/02-collecting-like-terms
+  prerequisites: [term]
+- id: distributive-law
+  term:
+    en: distributive law
+  home: S11/03-like-terms/03-distributive-law
+  prerequisites: [expression]
+- id: expand
+  term:
+    en: expand
+  forms:
+    en: [expanding, expansion]
+  home: S11/03-like-terms/03-distributive-law
+  prerequisites: [distributive-law]
+- id: area-model
+  term:
+    en: area model
+  forms:
+    en: [area models]
+  home: S11/03-like-terms/03-distributive-law
+  prerequisites: [distributive-law]
+- id: factorize
+  term:
+    en: factorize
+  forms:
+    en: [factorizing, common factor]
+  home: S11/03-like-terms/04-taking-out-a-factor
+  prerequisites: [distributive-law]
+- id: linear-expression
+  term:
+    en: linear expression
+  forms:
+    en: [linear expressions]
+  home: S11/03-like-terms/05-simplifying
+  prerequisites: [like-terms, coefficient, constant-term]
+- id: simplify
+  term:
+    en: simplify
+  forms:
+    en: [simplified, simplest form]
+  home: S11/03-like-terms/05-simplifying
+  prerequisites: [like-terms, expand]
+- id: equivalent-expressions
+  term:
+    en: equivalent
+  forms:
+    en: [equivalent expressions]
+  home: S11/04-same-expressions/01-tables-that-agree
+  prerequisites: [expression, table-of-values]
+- id: counterexample
+  term:
+    en: counterexample
+  forms:
+    en: [counterexamples]
+  home: S11/04-same-expressions/02-one-counterexample
+  prerequisites: [equivalent-expressions]
+- id: equation
+  term:
+    en: equation
+  forms:
+    en: [equations]
+  home: S11/05-balance/01-true-or-false
+  prerequisites: [expression]
+- id: unknown
+  term:
+    en: unknown
+  forms:
+    en: [unknowns]
+  home: S11/05-balance/01-true-or-false
+  prerequisites: [variable, equation]
+- id: solution
+  term:
+    en: solution
+  forms:
+    en: [solutions, solves]
+  home: S11/05-balance/01-true-or-false
+  prerequisites: [equation, substitution]
+- id: solution-set
+  term:
+    en: solution set
+  forms:
+    en: [solution sets]
+  home: S11/05-balance/03-solution-sets
+  prerequisites: [solution]
+- id: equivalent-equations
+  term:
+    en: equivalent equations
+  forms:
+    en: [equivalent equation]
+  home: S11/05-balance/04-equivalent-equations
+  prerequisites: [solution-set]
+- id: inverse-operation
+  term:
+    en: inverse operation
+  forms:
+    en: [inverse operations]
+  home: S11/06-undo-it/01-inverse-operations
+  prerequisites: [equation]
+- id: linear-equation
+  term:
+    en: linear equation
+  forms:
+    en: [linear equations]
+  home: S11/07-both-sides/02-linear-equations
+  prerequisites: [equation, linear-expression]
+- id: clearing-fractions
+  term:
+    en: clear the fractions
+  forms:
+    en: [clearing the fractions]
+  home: S11/08-fractions-brackets/02-clearing-fractions
+  prerequisites: [equivalent-equations]
+- id: cross-multiplication
+  term:
+    en: cross-multiplication
+  forms:
+    en: [cross-multiply]
+  home: S11/08-fractions-brackets/04-proportions
+  prerequisites: [equivalent-equations]
+- id: model
+  term:
+    en: model
+  forms:
+    en: [mathematical model]
+  home: S11/09-word-problems/01-four-steps
+  prerequisites: [equation, unknown]
+- id: inequality
+  term:
+    en: inequality
+  forms:
+    en: [inequalities]
+  home: S11/10-inequalities/01-statements-with-less-than
+  prerequisites: [expression, solution-set]
+- id: linear-inequality
+  term:
+    en: linear inequality
+  forms:
+    en: [linear inequalities]
+  home: S11/10-inequalities/03-solving-inequalities
+  prerequisites: [inequality, linear-expression]
+- id: double-inequality
+  term:
+    en: double inequality
+  forms:
+    en: [double inequalities]
+  home: S11/10-inequalities/04-double-inequalities
+  prerequisites: [inequality]
+- id: formula
+  term:
+    en: formula
+  forms:
+    en: [formulas]
+  home: S11/11-formulas/01-formulas-around-us
+  prerequisites: [equation, substitution]
+- id: subject-of-formula
+  term:
+    en: subject
+  forms:
+    en: [subject of a formula]
+  home: S11/11-formulas/02-the-subject
+  prerequisites: [formula]
+- id: change-the-subject
+  term:
+    en: change the subject
+  forms:
+    en: [changing the subject]
+  home: S11/11-formulas/02-the-subject
+  prerequisites: [subject-of-formula, equivalent-equations]
+- id: identity
+  term:
+    en: identity
+  forms:
+    en: [identities]
+  home: S11/12-how-many-solutions/01-three-kinds
+  prerequisites: [equation, equivalent-expressions]
+- id: parameter
+  term:
+    en: parameter
+  forms:
+    en: [parameters]
+  home: S11/12-how-many-solutions/04-letters-in-the-question
+  prerequisites: [linear-equation]
