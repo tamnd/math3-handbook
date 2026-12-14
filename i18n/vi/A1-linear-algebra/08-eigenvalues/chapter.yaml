@@ -1,0 +1,9 @@
+title: Trị riêng và vectơ riêng
+source: content/A1-linear-algebra/08-eigenvalues/chapter.yaml
+source_hash: "621ed149"
+translator: agent
+reviewed_by: ""
+budget: 36
+concepts: [eigenvector, eigenvalue, characteristic-polynomial, trace, eigenspace, diagonalizable, algebraic-multiplicity, geometric-multiplicity]
+figures: [a1-eigenvalues-opening, a1-av-circle, a1-eigen-gallery, a1-charpoly-graph, a1-trace-det-plane, a1-eigenspace-plane, a1-eigenbasis-grid, a1-diagonal-powers, a1-shear-defective, a1-rotation-scaling, a1-fibonacci-growth, a1-power-method, a1-power-convergence]
+sources: [cayley1858, hawkins1975, axler2024, strang2023, misespollaczek1929, trefethenbau1997, gershgorin1931, hornjohnson2013]
