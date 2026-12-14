@@ -73,7 +73,7 @@ For $x > 1$, $\left|\dfrac{3x + 2}{x - 1} - 3\right| = \dfrac{5}{x - 1}$, which 
 :::
 
 ::: solution exr:cont-one-point
-At 0, $|f(x) - f(0)| = |f(x)| \le |x|$, so $\delta = \varepsilon$ works. Let $a \ne 0$. By @thm:rationals-dense and @ex:cont-sequential-no-limit there are rationals $x_n \to a$ and irrationals $y_n \to a$. Then $f(x_n) = x_n \to a$ and $f(y_n) = 0$. Since $a \ne 0$, at most one of these limits equals $f(a)$, and @cor:cont-sequential shows that $f$ is not continuous at $a$. The function $(x - 1)(x - 2) D(x)$, with $D$ the Dirichlet function, is continuous exactly at 1 and 2, by the same argument.
+At 0, $|f(x) - f(0)| = |f(x)| \le |x|$, so $\delta = \varepsilon$ works. Let $a \ne 0$. By @thm:reals-rationals-dense and @ex:cont-sequential-no-limit there are rationals $x_n \to a$ and irrationals $y_n \to a$. Then $f(x_n) = x_n \to a$ and $f(y_n) = 0$. Since $a \ne 0$, at most one of these limits equals $f(a)$, and @cor:cont-sequential shows that $f$ is not continuous at $a$. The function $(x - 1)(x - 2) D(x)$, with $D$ the Dirichlet function, is continuous exactly at 1 and 2, by the same argument.
 :::
 
 ::: solution exr:cont-sequential-infinity

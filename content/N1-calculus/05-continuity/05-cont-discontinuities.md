@@ -17,7 +17,7 @@ The name says what we can do: change the one value $f(a)$ to $L$, and the new fu
 Every other discontinuity has at least one one-sided limit that does not exist. Such a discontinuity is sometimes called essential. It happens when the function grows without bound, as $1/x$ near 0 with any value at 0, or when it oscillates, as $\sin(1/x)$ in @fig:cont-failures (c).
 
 ::: example ex:cont-classify (Classifying discontinuities)
-1. The floor function $\lfloor x \rfloor$, the largest integer $\le x$, is continuous at each $a$ that is not an integer: on the interval $(\lfloor a \rfloor, \lfloor a \rfloor + 1)$ it is constant. At an integer $n$ it has $f(n^-) = n - 1$ and $f(n^+) = n = f(n)$, a jump of 1.
+1. The floor function $\lfloor x \rfloor$, the largest integer $\le x$ (@def:reals-integer-part), is continuous at each $a$ that is not an integer: on the interval $(\lfloor a \rfloor, \lfloor a \rfloor + 1)$ it is constant. At an integer $n$ it has $f(n^-) = n - 1$ and $f(n^+) = n = f(n)$, a jump of 1.
 2. Let $f(x) = x^2$ for $x \ne 1$ and $f(1) = 2$. The limit at 1 is 1, and the discontinuity is removable, as in @fig:cont-failures (b).
 3. The sign function, $-1$ for $x < 0$, $0$ at 0 and $1$ for $x > 0$, has a jump of 2 at 0. No choice of the value at 0 makes it continuous.
 4. Let $f(x) = 1/x$ for $x \ne 0$ and $f(0) = 0$. Then $f(x) \to \infty$ as $x \to 0^+$, so the limit from the right does not exist, and the discontinuity is essential.
@@ -32,7 +32,7 @@ So $f$ is either continuous at $a$, or has a jump discontinuity at $a$ with the 
 :::
 
 ::: proof
-The set $\{f(x) : x < a\}$ is not empty and is bounded above by $f(a)$, so it has a supremum $s \le f(a)$ (@def:supremum). Let $\varepsilon > 0$. Since $s - \varepsilon$ is not an upper bound, there is a $c < a$ in $I$ with $f(c) > s - \varepsilon$. For each $x$ with $c < x < a$, the function is increasing, so $s - \varepsilon < f(c) \le f(x) \le s$. With $\delta = a - c$ this proves $\lim_{x \to a^-} f(x) = s$. The limit from the right is the infimum, by the same argument with the order reversed. If the two one-sided limits are equal, then both equal $f(a)$, which lies between them, and @prop:cont-two-sides gives continuity at $a$. Otherwise there is a jump.
+The set $\{f(x) : x < a\}$ is not empty and is bounded above by $f(a)$, so it has a supremum $s \le f(a)$ (@def:reals-supremum). Let $\varepsilon > 0$. Since $s - \varepsilon$ is not an upper bound, there is a $c < a$ in $I$ with $f(c) > s - \varepsilon$. For each $x$ with $c < x < a$, the function is increasing, so $s - \varepsilon < f(c) \le f(x) \le s$. With $\delta = a - c$ this proves $\lim_{x \to a^-} f(x) = s$. The limit from the right is the infimum, by the same argument with the order reversed. If the two one-sided limits are equal, then both equal $f(a)$, which lies between them, and @prop:cont-two-sides gives continuity at $a$. Otherwise there is a jump.
 :::
 
 A decreasing function has the same property, since $-f$ is increasing. An increasing function can still have many jumps: $\lfloor x \rfloor$ has one at each integer, and @exr:cont-jumps-at-rationals builds one with a jump at each rational number. But it cannot have more than countably many.
@@ -42,7 +42,7 @@ A monotone function on an open interval $I$ has at most countably many points of
 :::
 
 ::: proof
-Let $f$ be increasing; for a decreasing $f$ use $-f$. By @prop:cont-monotone-one-sided each discontinuity $a$ is a jump, so the open interval $J_a = (f(a^-), f(a^+))$ is not empty. By @thm:rationals-dense we can choose a rational number $r(a)$ in $J_a$. For two discontinuities $a < b$, take a point $c$ with $a < c < b$; then
+Let $f$ be increasing; for a decreasing $f$ use $-f$. By @prop:cont-monotone-one-sided each discontinuity $a$ is a jump, so the open interval $J_a = (f(a^-), f(a^+))$ is not empty. By @thm:reals-rationals-dense we can choose a rational number $r(a)$ in $J_a$. For two discontinuities $a < b$, take a point $c$ with $a < c < b$; then
 $$ f(a^+) \le f(c) \le f(b^-) , $$
 so every point of $J_a$ is less than every point of $J_b$. The intervals are disjoint, and so $r(a) \ne r(b)$. The map $a \mapsto r(a)$ is an injection from the set of discontinuities into $\mathbb{Q}$. The rationals are countable (F1, Chapter 10), and so the set of discontinuities is countable.
 :::

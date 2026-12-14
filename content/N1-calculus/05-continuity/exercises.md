@@ -77,7 +77,7 @@ Let $f : \mathbb{R} \to \mathbb{R}$ be continuous with $f(x + y) = f(x) + f(y)$ 
 
 1. Prove that $f(0) = 0$, $f(-x) = -f(x)$, and $f(nx) = n f(x)$ for each integer $n$.
 2. Prove that $f(p/q) = c\,p/q$ for each rational $p/q$.
-3. Use continuity and @thm:rationals-dense to prove that $f(x) = cx$ for all $x$.
+3. Use continuity and @thm:reals-rationals-dense to prove that $f(x) = cx$ for all $x$.
 :::
 
 ::: exercise exr:cont-jumps-at-rationals {level=3}
@@ -95,7 +95,7 @@ Prove that no function $f : \mathbb{R} \to \mathbb{R}$ is continuous at each rat
 
 1. For $n \ge 1$, call a point $x$ good for $n$ when there is an open interval around $x$ on which any two values of $f$ differ by less than $1/n$. Prove that $f$ is continuous at $x$ if and only if $x$ is good for every $n$.
 2. Prove that the points that are good for $n$ form a set $G_n$ with this property: each point of $G_n$ lies in an open interval inside $G_n$.
-3. Suppose $f$ is continuous exactly at the rationals. List the rationals as $r_1, r_2, \dots$ and build closed intervals $I_1 \supseteq I_2 \supseteq \dots$ with $I_n \subseteq G_n$ and $r_n \notin I_n$. Use @prop:nested-intervals to find a point in all of them, and reach a contradiction.
+3. Suppose $f$ is continuous exactly at the rationals. List the rationals as $r_1, r_2, \dots$ and build closed intervals $I_1 \supseteq I_2 \supseteq \dots$ with $I_n \subseteq G_n$ and $r_n \notin I_n$. Use @prop:reals-nested-intervals to find a point in all of them, and reach a contradiction.
 :::
 
 ## Talk about it

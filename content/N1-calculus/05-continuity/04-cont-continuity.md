@@ -49,7 +49,7 @@ A constant function is continuous, with any $\delta$. The function $x \mapsto x$
 Some functions are not built from $x$ by the four operations. For them we go back to the definition.
 
 ::: example ex:cont-sqrt (Two more continuous functions)
-1. The absolute value. The inequality $\big||x| - |a|\big| \le |x - a|$ (from the triangle inequality of Chapter 1) shows that $\delta = \varepsilon$ works at each $a$. So $x \mapsto |x|$ is continuous on $\mathbb{R}$.
+1. The absolute value. The inequality $\big||x| - |a|\big| \le |x - a|$ (from the triangle inequality, @thm:reals-triangle) shows that $\delta = \varepsilon$ works at each $a$. So $x \mapsto |x|$ is continuous on $\mathbb{R}$.
 2. The square root on $[0, \infty)$. At $a > 0$,
 $$ \left|\sqrt x - \sqrt a\right| = \frac{|x - a|}{\sqrt x + \sqrt a} \le \frac{|x - a|}{\sqrt a} , $$
 so $\delta = \varepsilon\sqrt a$ works. At $a = 0$, $\sqrt x < \varepsilon$ when $0 \le x < \varepsilon^2$, so $\delta = \varepsilon^2$ works. The $\delta$ depends on $a$: near 0 it must be smaller. Chapter 6 returns to this question with uniform continuity.
