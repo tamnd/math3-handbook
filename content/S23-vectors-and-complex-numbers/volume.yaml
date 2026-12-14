@@ -1,0 +1,20 @@
+code: S23
+title: Vectors and Complex Numbers
+slug: vectors-and-complex-numbers
+level: high
+grades: [11, 12]
+budget: 320
+prerequisites: [S19, S20]
+lean_lib: S23
+chapters:
+  - 01-arrows-that-add
+  - 02-coordinates
+  - 03-dot-product
+  - 04-lines
+  - 05-space
+  - 06-square-minus-one
+  - 07-complex-plane
+  - 08-polar-form
+  - 09-de-moivre
+  - 10-roots-of-unity
+  - 11-every-polynomial

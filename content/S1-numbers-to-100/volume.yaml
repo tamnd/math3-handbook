@@ -1,0 +1,20 @@
+code: S1
+title: Numbers to 100
+slug: numbers-to-100
+level: elementary
+grades: [1]
+budget: 150
+prerequisites: []
+lean_lib: S1
+chapters:
+  - 01-how-many
+  - 02-up-to-ten
+  - 03-which-has-more
+  - 04-make-ten
+  - 05-adding
+  - 06-subtracting
+  - 07-numbers-to-20
+  - 08-tens-and-ones
+  - 09-a-hundred
+  - 10-shapes
+  - 11-longer-later

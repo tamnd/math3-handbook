@@ -1,0 +1,21 @@
+code: S11
+title: Expressions and Equations
+slug: expressions-and-equations
+level: middle
+grades: [6, 7, 8]
+budget: 300
+prerequisites: [S9, S10]
+lean_lib: S11
+chapters:
+  - 01-letters
+  - 02-writing-expressions
+  - 03-like-terms
+  - 04-same-expressions
+  - 05-balance
+  - 06-undo-it
+  - 07-both-sides
+  - 08-fractions-brackets
+  - 09-word-problems
+  - 10-inequalities
+  - 11-formulas
+  - 12-how-many-solutions
