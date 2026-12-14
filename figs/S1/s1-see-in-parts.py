@@ -1,10 +1,16 @@
-"""Chapter 1: see a group in parts. 6 is two rows of three, 7 is five and two, 8 is four and four."""
+"""S1, Chapter 1, fig:see-in-parts. See a group in parts. 6 is two rows of three, 7 is five and two, 8 is four and four.
+
+Method: each card is listed as its parts, and the sum of the parts is checked.
+"""
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+
+
+SCALE = 1.3  # drawn at print size: see the width in the text
 
 
 def card_of(x0: float, groups: list[list[tuple[float, float]]], label: str) -> str:
@@ -22,4 +28,4 @@ def tikz() -> str:
     eight = [[(0.45, 1.6), (1.0, 1.6), (0.45, 0.6), (1.0, 0.6)], [(1.6, 1.6), (2.15, 1.6), (1.6, 0.6), (2.15, 0.6)]]
     for g, n in ((six, 6), (seven, 7), (eight, 8)):
         check_count("dots", sum(len(p) for p in g), n)
-    return card_of(0, six, "6") + card_of(3.2, seven, "7") + card_of(6.4, eight, "8")
+    return scaled(card_of(0, six, "6") + card_of(3.2, seven, "7") + card_of(6.4, eight, "8"), SCALE)

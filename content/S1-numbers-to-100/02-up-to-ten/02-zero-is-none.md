@@ -4,7 +4,7 @@ title: Zero
 
 Ben eats the cookies on some plates. @fig:plates-zero shows the plates. The first plate has 3 cookies. The second plate has 1 cookie. The last plate has no cookies at all.
 
-::: figure fig:plates-zero {fig=s1-plates-zero width=0.8}
+::: figure fig:plates-zero {fig=s1-plates-zero width=0.91}
 Three plates. They have 3 cookies, 1 cookie and 0 cookies.
 :::
 

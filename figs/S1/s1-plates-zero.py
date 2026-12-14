@@ -1,4 +1,7 @@
-"""Chapter 2: plates with 3 cookies, 1 cookie and 0 cookies."""
+"""S1, Chapter 2, fig:plates-zero. Plates with 3 cookies, 1 cookie and 0 cookies.
+
+Method: the cookies of each plate are listed, and the count is checked for each plate.
+"""
 import os
 import sys
 
@@ -7,6 +10,9 @@ from _s1 import *  # noqa: E402,F403
 
 
 PLATES = [3, 1, 0]
+
+
+SCALE = 1.35  # drawn at print size: see the width in the text
 
 
 def tikz() -> str:
@@ -19,4 +25,4 @@ def tikz() -> str:
         for dx, dy in places:
             o += cookie(x + dx, dy, 1.0)
         o += text(x, -1.25, str(n), "\\Huge")
-    return o
+    return scaled(o, SCALE)

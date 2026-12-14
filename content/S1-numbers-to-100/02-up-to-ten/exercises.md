@@ -10,7 +10,7 @@ Write the digits from 0 to 9 in order. Then write ten.
 What number does each ten frame in @fig:practice-ten-frames show?
 :::
 
-::: figure fig:practice-ten-frames {fig=s1-practice-ten-frames width=0.95}
+::: figure fig:practice-ten-frames {fig=s1-practice-ten-frames width=0.93}
 Five ten frames, (a) to (e). What number does each one show?
 :::
 
@@ -18,7 +18,7 @@ Five ten frames, (a) to (e). What number does each one show?
 Three numbers are hidden on the number line in @fig:practice-number-line. Which numbers are they?
 :::
 
-::: figure fig:practice-number-line {fig=s1-practice-number-line width=0.85}
+::: figure fig:practice-number-line {fig=s1-practice-number-line width=0.92}
 A number line from 0 to 10. Three of the numbers are hidden.
 :::
 

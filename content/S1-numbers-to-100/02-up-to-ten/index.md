@@ -4,7 +4,7 @@ title: Zero, one, two, up to ten
 
 Ben's family keeps hens. Each morning Ben finds the new eggs and puts them in a box. The box has ten places, in two rows of five. Look at the box in @fig:eggs-opening. How many eggs are there? Can you tell without counting each egg?
 
-::: figure fig:eggs-opening {fig=s1-eggs-opening width=0.75}
+::: figure fig:eggs-opening {fig=s1-eggs-opening width=0.77}
 The egg box has two rows of five places. The top row is full, and one more egg is in the bottom row. How many eggs are there?
 :::
 

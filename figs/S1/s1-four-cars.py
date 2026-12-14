@@ -1,4 +1,7 @@
-"""Chapter 1: four cars counted; the last word is four."""
+"""S1, Chapter 1, fig:four-cars. Four cars counted; the last word is four.
+
+Method: one car and one word for each place in a row; the count is checked against 4.
+"""
 import os
 import sys
 
@@ -9,6 +12,9 @@ from _s1 import *  # noqa: E402,F403
 WORDS = ["one", "two", "three", "four"]
 
 
+SCALE = 1.2  # drawn at print size: see the width in the text
+
+
 def tikz() -> str:
     o = f"\\draw[muted,line width=1pt] (-0.4,-0.1) -- (7.0,-0.1);\n"
     for k, w in enumerate(WORDS):
@@ -17,6 +23,7 @@ def tikz() -> str:
         if k == len(WORDS) - 1:
             o += f"\\draw[ink,line width=1pt,rounded corners=5pt] {pt(x - 0.6, 1.15)} rectangle {pt(x + 0.6, 1.75)};\n"
         o += text(x, 1.45, w, "\\large")
-    o += text(7.9, 0.5, "4 cars", "\\LARGE")
+    o += arrow(6.75, 1.45, 7.55, 1.45, width="1.2pt")
+    o += text(8.0, 1.45, "4", "\\Huge")
     check_count("cars", len(WORDS), 4)
-    return o
+    return scaled(o, SCALE)

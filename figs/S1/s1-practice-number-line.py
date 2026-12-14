@@ -1,4 +1,7 @@
-"""Chapter 2 exercises: a number line from 0 to 10 with three numbers hidden under boxes: 3, 6 and 9."""
+"""S1, Chapter 2, fig:practice-number-line. A number line from 0 to 10 with three numbers hidden under boxes: 3, 6 and 9.
+
+Method: the marks sit at equal steps; the hidden numbers are boxed in place of their labels.
+"""
 import os
 import sys
 
@@ -9,6 +12,9 @@ from _s1 import *  # noqa: E402,F403
 HIDDEN = [3, 6, 9]
 
 
+SCALE = 1.2  # drawn at print size: see the width in the text
+
+
 def tikz() -> str:
     s = 0.95
     show = [n for n in range(11) if n not in HIDDEN]
@@ -16,4 +22,4 @@ def tikz() -> str:
     for n in HIDDEN:
         o += f"\\fill[accent!20,draw=ink,{LINE},rounded corners=2pt] {pt(n * s - 0.3, -0.85)} rectangle {pt(n * s + 0.3, -0.3)};\n"
         o += text(n * s, -0.575, "?", "\\Large")
-    return o
+    return scaled(o, SCALE)

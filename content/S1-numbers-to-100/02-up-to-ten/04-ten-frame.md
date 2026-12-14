@@ -6,7 +6,7 @@ Ben's egg box has two rows of five places. We can draw the same box on paper. A 
 
 @fig:ten-frame-seven shows 7 in a ten frame.
 
-::: figure fig:ten-frame-seven {fig=s1-ten-frame-seven width=0.6}
+::: figure fig:ten-frame-seven {fig=s1-ten-frame-seven width=0.58}
 Seven in a ten frame. The top row is full: that is 5. The bottom row has 2 more. Three places are empty.
 :::
 
@@ -16,7 +16,7 @@ The empty places help too. Seven counters leave three places empty. So seven and
 
 @fig:ten-frames-all shows each number from 1 to 10 in a ten frame.
 
-::: figure fig:ten-frames-all {fig=s1-ten-frames-all width=0.95}
+::: figure fig:ten-frames-all {fig=s1-ten-frames-all width=0.98}
 The numbers 1 to 10 in ten frames. From 6 on, the top row is full, and the bottom row shows how many more than five.
 :::
 
@@ -33,7 +33,7 @@ A game for two players, or for a child and an adult. Make ten cards. On each car
 3. Look at the card together. Was the answer right? If it was, the player keeps the card.
 4. Take turns. When all the cards are gone, the player with more cards wins.
 
-::: figure fig:ten-frame-flash {fig=s1-ten-frame-flash width=0.8}
+::: figure fig:ten-frame-flash {fig=s1-ten-frame-flash width=0.94}
 Three cards for the game. Can you see the number on each card in a flash?
 :::
 

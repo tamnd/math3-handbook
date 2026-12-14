@@ -4,7 +4,7 @@ title: How many are there?
 
 Lan and Ben have a bowl of apples. Lan counts them and says "eight". Ben counts them and says "six". They cannot both be right. Look at the apples in @fig:apples-opening. Count them with your finger.
 
-::: figure fig:apples-opening {fig=s1-apples-opening width=0.85}
+::: figure fig:apples-opening {fig=s1-apples-opening width=0.86}
 Lan says there are 8 apples. Ben says there are 6. Count the apples yourself. Who is right?
 :::
 

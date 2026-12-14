@@ -16,6 +16,12 @@ LINE = "line width=0.8pt"
 THIN = "line width=0.5pt"
 
 
+def scaled(body: str, s: float) -> str:
+    """Draw the body at s times its size. Places and sizes grow; line widths and fonts stay, so the figure is drawn
+    at its print size and every figure of the book has the same line weights."""
+    return f"\\begin{{scope}}[scale={f(s)}]\n{body}\\end{{scope}}\n"
+
+
 def f(x: float) -> str:
     """A number for TikZ: at most 3 decimals, no trailing zeros."""
     s = f"{x:.3f}".rstrip("0").rstrip(".")
@@ -180,7 +186,9 @@ def block(x: float, y: float, a: float = 0.5, fill: str = "accent!35") -> str:
 
 def tower(x: float, y: float, n: int, a: float = 0.4, fill: str = "accent!35") -> str:
     """n unit cubes stacked from (x, y) upward."""
-    return "".join(block(x, y + k * a, a, fill) for k in range(n))
+    cubes = [block(x, y + k * a, a, fill) for k in range(n)]
+    check_count("cubes in the tower", len(cubes), n)
+    return "".join(cubes)
 
 
 def stick(x: float, y: float, h: float = 1.6, w: float = 0.09, fill: str = "accent!45") -> str:
@@ -204,6 +212,7 @@ def die(x: float, y: float, n: int, a: float = 0.8, fill: str = "white") -> str:
     q = a * 0.27
     spots = {1: [(0, 0)], 2: [(-1, 1), (1, -1)], 3: [(-1, 1), (0, 0), (1, -1)], 4: [(-1, 1), (1, 1), (-1, -1), (1, -1)],
              5: [(-1, 1), (1, 1), (0, 0), (-1, -1), (1, -1)], 6: [(-1, 1), (1, 1), (-1, 0), (1, 0), (-1, -1), (1, -1)]}[n]
+    check_count("pips", len(spots), n)
     for dx, dy in spots:
         out += f"\\fill[ink] {pt(x + dx * q, y + dy * q)} circle ({f(a * 0.085)});\n"
     return out
@@ -237,22 +246,28 @@ def card(x: float, y: float, label: str, w: float = 0.9, h: float = 1.2, size: s
             + text(x, y, label, size))
 
 
-def tally(x: float, y: float, n: int, h: float = 0.6, gap: float = 0.14) -> str:
-    """n tally marks from (x, y): groups of five with a cross stroke. Gives back the code; the width is
-    tally_width(n)."""
-    out = ""
-    cx = x
-    left = n
+def tally_strokes(n: int, h: float = 0.6, gap: float = 0.14):
+    """The strokes of n tally marks from (0, 0): a list of (x1, y1, x2, y2, cross). Groups of five: four upright
+    strokes and a fifth across them. The number of strokes is checked against n."""
+    out, cx, left = [], 0.0, n
     while left > 0:
         g = min(5, left)
-        sticks = min(g, 4)
-        for k in range(sticks):
-            out += f"\\draw[ink,line width=1.1pt,line cap=round] {pt(cx + k * gap, y)} -- {pt(cx + k * gap, y + h)};\n"
+        for k in range(min(g, 4)):
+            out.append((cx + k * gap, 0.0, cx + k * gap, h, False))
         if g == 5:
-            out += (f"\\draw[accent,line width=1.3pt,line cap=round] {pt(cx - gap * 0.6, y + h * 0.15)} -- "
-                    f"{pt(cx + 3 * gap + gap * 0.6, y + h * 0.85)};\n")
+            out.append((cx - gap * 0.6, h * 0.15, cx + 3 * gap + gap * 0.6, h * 0.85, True))
         cx += 4 * gap + gap * 1.8
         left -= g
+    check_count("tally marks", len(out), n)
+    return out
+
+
+def tally(x: float, y: float, n: int, h: float = 0.6, gap: float = 0.14, width: float = 1.6) -> str:
+    """n tally marks from (x, y), drawn from tally_strokes(n). The width is tally_width(n)."""
+    out = ""
+    for x1, y1, x2, y2, cross in tally_strokes(n, h, gap):
+        col, w = ("accent", width + 0.2) if cross else ("ink", width)
+        out += f"\\draw[{col},line width={f(w)}pt,line cap=round] {pt(x + x1, y + y1)} -- {pt(x + x2, y + y2)};\n"
     return out
 
 
@@ -268,13 +283,14 @@ def ten_frame(x: float, y: float, a: int, b: int = 0, cell: float = 0.6, label: 
     the next b places counters of kind 2. Places fill the top row first, left to right."""
     assert 0 <= a + b <= 10
     out = f"\\fill[white] {pt(x, y)} rectangle {pt(x + 5 * cell, y + 2 * cell)};\n"
+    drawn = 0
     for k in range(10):
         r, c = divmod(k, 5)
         cx, cy = x + (c + 0.5) * cell, y + (1.5 - r) * cell
-        if k < a:
-            out += counter(cx, cy, cell * 0.36, 1)
-        elif k < a + b:
-            out += counter(cx, cy, cell * 0.36, 2)
+        if k < a + b:
+            out += counter(cx, cy, cell * 0.36, 1 if k < a else 2)
+            drawn += 1
+    check_count("counters in the ten frame", drawn, a + b)
     for i in range(6):
         out += f"\\draw[ink,{THIN}] {pt(x + i * cell, y)} -- {pt(x + i * cell, y + 2 * cell)};\n"
     for j in range(3):
@@ -504,12 +520,13 @@ def egg_box(x: float, y: float, eggs: int, cell: float = 0.7, fill: str = "white
     assert eggs + second <= 10
     o = (f"\\fill[accent!18,draw=ink,{LINE},rounded corners=4pt] {pt(x, y)} rectangle "
          f"{pt(x + 5 * cell + 0.2, y + 2 * cell + 0.2)};\n")
+    drawn = 0
     for k in range(10):
         r, c = divmod(k, 5)
         cx, cy = x + 0.1 + (c + 0.5) * cell, y + 0.1 + (1.5 - r) * cell
         o += f"\\fill[accent!8,draw=ink,{THIN}] {pt(cx, cy)} circle ({f(cell * 0.4)});\n"
-        if k < eggs:
-            o += egg(cx, cy, cell * 1.25, fill)
-        elif k < eggs + second:
-            o += egg(cx, cy, cell * 1.25, "accent!45")
+        if k < eggs + second:
+            o += egg(cx, cy, cell * 1.25, fill if k < eggs else "accent!45")
+            drawn += 1
+    check_count("eggs in the box", drawn, eggs + second)
     return o

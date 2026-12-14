@@ -1,4 +1,7 @@
-"""Chapter 1: Lan's count. One apple got two words, so 7 apples gave the last word eight."""
+"""S1, Chapter 1, fig:apple-twice. Lan's count. One apple got two words, so 7 apples gave the last word eight.
+
+Method: the 7 apple places are fixed; the words are given to places, one place gets two words, and the count is checked.
+"""
 import os
 import sys
 
@@ -11,6 +14,9 @@ WORDS = [[1], [2], [3], [4, 5], [6], [7], [8]]   # the words that each apple got
 TWICE = 3
 
 
+SCALE = 1.67  # drawn at print size: see the width in the text
+
+
 def tikz() -> str:
     check_count("apples", len(APPLES), 7)
     assert sum(len(w) for w in WORDS) == 8
@@ -21,4 +27,4 @@ def tikz() -> str:
             o += f"\\draw[ink,line width=1.3pt] {pt(x, y + 0.05)} circle (0.58);\n"
         for j, n in enumerate(WORDS[i]):
             o += tag(x + 0.5 + j * 0.42, y + 0.5, str(n), fill="accent!35" if i == TWICE else "white")
-    return o
+    return scaled(o, SCALE)

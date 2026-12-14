@@ -4,7 +4,7 @@ title: Count with care
 
 Let us go back to the apples at the start of the chapter. There are 7 apples, but Lan said 8. @fig:apple-twice shows her count.
 
-::: figure fig:apple-twice {fig=s1-apple-twice width=0.7}
+::: figure fig:apple-twice {fig=s1-apple-twice width=0.69}
 Lan's count. The apple in the ring got two words, "four" and "five". So her last word was "eight", but there are only 7 apples.
 :::
 
@@ -14,7 +14,7 @@ In a messy group it is easy to count one thing two times. Then your number is to
 
 Ben said 6. @fig:apple-missed shows his count.
 
-::: figure fig:apple-missed {fig=s1-apple-missed width=0.7}
+::: figure fig:apple-missed {fig=s1-apple-missed width=0.69}
 Ben's count. The apple in the dashed ring got no word. So his last word was "six", but there are 7 apples.
 :::
 
@@ -30,11 +30,11 @@ Here are three ways to make sure that each thing gets exactly one word.
 2. On paper, make a small mark on each thing when you count it, as Ben does with the fish in @fig:fish-marked.
 3. Put the things in a line first. Then count from one end of the line to the other.
 
-::: figure fig:move-to-row {fig=s1-move-to-row width=0.75}
+::: figure fig:move-to-row {fig=s1-move-to-row width=0.85}
 Five buttons are counted and moved to the row. Three buttons are still in the dish. Keep going until the dish is empty.
 :::
 
-::: figure fig:fish-marked {fig=s1-fish-marked width=0.65}
+::: figure fig:fish-marked {fig=s1-fish-marked width=0.71}
 Ben puts a mark on each fish when he counts it. He has counted 5 fish so far. The fish with no mark are still to count.
 :::
 

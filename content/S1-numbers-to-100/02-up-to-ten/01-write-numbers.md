@@ -4,7 +4,7 @@ title: Write the numbers
 
 We can write a number with a sign. The signs 0, 1, 2, 3, 4, 5, 6, 7, 8 and 9 are the **digits**. People in many countries write the same digits. @fig:digits-and-dots shows each digit with a group of dots.
 
-::: figure fig:digits-and-dots {fig=s1-digits-and-dots width=0.9}
+::: figure fig:digits-and-dots {fig=s1-digits-and-dots width=0.95}
 The numbers from 0 to 10. Each card shows the number with digits and as a group of dots. The dots are in rows of five.
 :::
 

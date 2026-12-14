@@ -1,4 +1,7 @@
-"""Chapter 1: count by moving. Five buttons are in the row, three are still in the dish (8 in all)."""
+"""S1, Chapter 1, fig:move-to-row. Count by moving. Five buttons are in the row, three are still in the dish (8 in all).
+
+Method: the buttons in the dish and in the row are listed, and both counts are checked.
+"""
 import os
 import sys
 
@@ -7,6 +10,9 @@ from _s1 import *  # noqa: E402,F403
 
 
 MOVED, LEFT = 5, 3
+
+
+SCALE = 1.5  # drawn at print size: see the width in the text
 
 
 def tikz() -> str:
@@ -20,4 +26,4 @@ def tikz() -> str:
         x = 4.2 + k * 0.8
         o += button(x, 1.0, 1.1)
         o += text(x, 1.6, str(k + 1), "\\large")
-    return o
+    return scaled(o, SCALE)

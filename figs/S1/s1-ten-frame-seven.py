@@ -1,4 +1,7 @@
-"""Chapter 2: 7 in a ten frame. The top row is full (5), the bottom row has 2. 3 places are empty."""
+"""S1, Chapter 2, fig:ten-frame-seven. 7 in a ten frame. The top row is full (5), the bottom row has 2. 3 places are empty.
+
+Method: the kit fills the frame top row first and checks the counters.
+"""
 import os
 import sys
 
@@ -7,9 +10,12 @@ from _s1 import *  # noqa: E402,F403
 
 
 
+SCALE = 1.53  # drawn at print size: see the width in the text
+
+
 def tikz() -> str:
     o = ten_frame(0, 0, 7, 0, cell=0.9)
     o += text(4.85, 1.35, "5", "\\Large", anchor="west")
     o += text(4.85, 0.45, "2", "\\Large", anchor="west")
     o += text(2.25, -0.45, "7", "\\Huge", anchor="north")
-    return o
+    return scaled(o, SCALE)

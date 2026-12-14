@@ -1,4 +1,7 @@
-"""Chapter 1 opening: 7 apples in a bowl. Lan says 8, Ben says 6."""
+"""S1, Chapter 1, fig:apples-opening. 7 apples in a bowl. Lan says 8, Ben says 6.
+
+Method: the apple places are listed once, and their number is checked against 7.
+"""
 import os
 import sys
 
@@ -7,6 +10,9 @@ from _s1 import *  # noqa: E402,F403
 
 
 APPLES = 7
+
+
+SCALE = 1.5  # drawn at print size: see the width in the text
 
 
 def tikz() -> str:
@@ -19,4 +25,4 @@ def tikz() -> str:
     o += person(7.4, -0.2, 1.5, fill="accent!55") + text(7.4, -0.45, "Ben", sans=True)
     o += bubble(1.1, 2.9, "8", 0.75, 1.95)
     o += bubble(6.9, 2.9, "6", 7.25, 1.95)
-    return o
+    return scaled(o, SCALE)

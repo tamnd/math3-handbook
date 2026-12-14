@@ -6,7 +6,7 @@ title: Exercises
 How many things are in each group of @fig:practice-groups?
 :::
 
-::: figure fig:practice-groups {fig=s1-practice-groups width=0.85}
+::: figure fig:practice-groups {fig=s1-practice-groups width=0.94}
 Four groups to count: (a) flowers, (b) balloons, (c) stars, (d) cookies.
 :::
 
@@ -18,7 +18,7 @@ Lan counts some cookies: "one, two, three, four, five, six, seven". How many coo
 How many dots or tally marks are in each part of @fig:practice-dots-tallies?
 :::
 
-::: figure fig:practice-dots-tallies {fig=s1-practice-dots-tallies width=0.85}
+::: figure fig:practice-dots-tallies {fig=s1-practice-dots-tallies width=0.98}
 Two faces of a die, (a) and (b), and three groups of tally marks, (c), (d) and (e).
 :::
 

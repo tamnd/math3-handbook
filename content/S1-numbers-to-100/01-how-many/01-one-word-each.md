@@ -4,7 +4,7 @@ title: One word for each thing
 
 Lan sees some birds on a fence. How many birds are there? Lan points to the birds one at a time. For each bird she says one number word. @fig:birds-one-word shows how she does it.
 
-::: figure fig:birds-one-word {fig=s1-birds-one-word width=0.85}
+::: figure fig:birds-one-word {fig=s1-birds-one-word width=0.91}
 Lan says one word for each bird: one, two, three, four, five. Each bird gets one word. No bird gets two words.
 :::
 
@@ -16,7 +16,7 @@ The order of the words is always the same: one, two, three, four, five, six, sev
 How many cars are in @fig:four-cars? Point to the first car and say "one". Point to the next car and say "two". Then say "three" and "four". There are no more cars. There are 4 cars.
 :::
 
-::: figure fig:four-cars {fig=s1-four-cars width=0.8}
+::: figure fig:four-cars {fig=s1-four-cars width=0.77}
 One word for each car. The last word is "four", so there are 4 cars.
 :::
 

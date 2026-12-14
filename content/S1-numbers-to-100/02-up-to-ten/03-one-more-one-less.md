@@ -4,13 +4,13 @@ title: One more and one less
 
 Five birds sit on a wire. Then another bird comes. Now there are six birds. Six is **one more** than five. Later, one of the five birds flies away. Then there are four birds. Four is **one less** than five. @fig:one-more-birds shows both.
 
-::: figure fig:one-more-birds {fig=s1-one-more-birds width=0.95}
-Left: five birds, and one more bird comes. Now there are 6. Right: five birds, and one bird flies away. Now there are 4.
+::: figure fig:one-more-birds {fig=s1-one-more-birds width=0.75}
+(a) Five birds, and one more bird comes. Now there are 6. (b) Five birds, and one bird flies away. Now there are 4.
 :::
 
 When you count, the next word is always one more. Look at the towers in @fig:staircase. Each tower has one cube more than the tower before it.
 
-::: figure fig:staircase {fig=s1-staircase width=0.8}
+::: figure fig:staircase {fig=s1-staircase width=0.80}
 Towers of 1 to 10 cubes. Each tower is one cube taller than the tower to its left.
 :::
 

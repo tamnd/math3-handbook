@@ -1,4 +1,7 @@
-"""Chapter 1 exercises: four groups to count. (a) 5 flowers (b) 8 balloons (c) 10 stars (d) 6 cookies."""
+"""S1, Chapter 1, fig:practice-groups. Four groups to count. (a) 5 flowers (b) 8 balloons (c) 10 stars (d) 6 cookies.
+
+Method: each group is placed on a jittered grid (scatter) from its number, and the count is checked.
+"""
 import os
 import sys
 
@@ -7,6 +10,9 @@ from _s1 import *  # noqa: E402,F403
 
 
 COUNTS = {"a": 5, "b": 8, "c": 10, "d": 6}
+
+
+SCALE = 1.45  # drawn at print size: see the width in the text
 
 
 def tikz() -> str:
@@ -26,4 +32,4 @@ def tikz() -> str:
         o += cookie(x, y, 1.1)
     for name, got in (("a", len(fl)), ("b", len(ba)), ("c", len(st)), ("d", len(co))):
         check_count(name, got, COUNTS[name])
-    return o
+    return scaled(o, SCALE)

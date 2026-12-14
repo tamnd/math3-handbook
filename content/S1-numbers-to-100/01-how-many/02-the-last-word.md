@@ -8,7 +8,7 @@ To answer "How many?", you do not need to count again. Say the last word of your
 
 Does it matter where you start? Look at @fig:stars-two-orders. The same six stars are counted two times, in two different orders.
 
-::: figure fig:stars-two-orders {fig=s1-stars-two-orders width=0.9}
+::: figure fig:stars-two-orders {fig=s1-stars-two-orders width=0.90}
 The same six stars, counted in two different orders. The dashed line shows the order. Both counts end at six.
 :::
 

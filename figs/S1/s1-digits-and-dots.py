@@ -1,4 +1,7 @@
-"""Chapter 2: the numbers 0 to 10, each as a digit or two and as a group of dots (rows of five)."""
+"""S1, Chapter 2, fig:digits-and-dots. The numbers 0 to 10, each as a digit or two and as a group of dots (rows of five).
+
+Method: each card draws n dots in rows of five, and the count is checked.
+"""
 import os
 import sys
 
@@ -7,20 +10,23 @@ from _s1 import *  # noqa: E402,F403
 
 
 
+SCALE = 1.05  # drawn at print size: see the width in the text
+PITCH, W, H = 2.05, 1.85, 2.3
+
+
 def dots(x: float, y: float, n: int) -> str:
-    o = ""
-    for k in range(n):
-        r, c = divmod(k, 5)
-        o += counter(x + (c - 2) * 0.24, y - r * 0.26, 0.09, 1)
-    return o
+    """n dots in rows of five, the first row full before the second starts."""
+    places = [(x + (c - 2) * 0.33, y - r * 0.36) for r, c in (divmod(k, 5) for k in range(n))]
+    check_count("dots", len(places), n)
+    return "".join(counter(px, py, 0.13, 1) for px, py in places)
 
 
 def tikz() -> str:
     o = ""
     for n in range(11):
         r, c = divmod(n, 6)
-        x, y = c * 1.65 + (0.8 if r else 0), -r * 2.2
-        o += f"\\fill[white,draw=ink,{LINE},rounded corners=4pt] {pt(x - 0.72, y - 0.95)} rectangle {pt(x + 0.72, y + 1.0)};\n"
-        o += text(x, y + 0.45, str(n), "\\huge")
-        o += dots(x, y - 0.3, n)
-    return o
+        x, y = c * PITCH + (PITCH / 2 if r else 0), -r * (H + 0.25)
+        o += f"\\fill[white,draw=ink,{LINE},rounded corners=4pt] {pt(x - W / 2, y - H / 2)} rectangle {pt(x + W / 2, y + H / 2)};\n"
+        o += text(x, y + 0.5, str(n), "\\Huge")
+        o += dots(x, y - 0.35, n)
+    return scaled(o, SCALE)
