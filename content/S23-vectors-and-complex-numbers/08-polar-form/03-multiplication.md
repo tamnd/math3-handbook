@@ -51,7 +51,7 @@ The number $i = \cos\frac{\pi}{2} + i\sin\frac{\pi}{2}$ has modulus $1$. So mult
 Multiplication by $i$ is a quarter turn: $z = 3 + i$, $iz = -1 + 3i$, $i^2 z = -3 - i$ and $i^3 z = 1 - 3i$. Four quarter turns give $i^4 z = z$.
 :::
 
-A multiplication by a positive real number $s$ only stretches, since $\arg s = 0$. A multiplication by a number of modulus $1$ only turns.
+A multiplication by a positive real number $s$ only stretches, since $\arg s = 0$. A multiplication by a number with modulus $1$ only turns.
 
 ::: remark rem:polar-similar
 Multiplication by $z$ sends $0$ to $0$, $1$ to $z$ and $w$ to $zw$. Since it turns and stretches the whole plane, the triangle with the corners $0$, $1$, $w$ and the triangle with the corners $0$, $z$, $zw$ are similar (@fig:polar-similar-triangles). This gives a construction of the product with ruler and compass: on the side from $0$ to $z$, draw a triangle similar to the triangle $0$, $1$, $w$.

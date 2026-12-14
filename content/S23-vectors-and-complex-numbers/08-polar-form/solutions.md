@@ -91,7 +91,7 @@ Here $z - c = 3 - i$, with modulus $\sqrt{10}$.
 
 (c) $\left(\frac{1}{2} + \frac{\sqrt{3}}{2}\,i\right)(3 - i) = \frac{3 + \sqrt{3}}{2} + \frac{3\sqrt{3} - 1}{2}\,i$, so $z' = \frac{5 + \sqrt{3}}{2} + \frac{3 + 3\sqrt{3}}{2}\,i$.
 
-In each case $z' - c$ is $z - c$ times a number of modulus $1$, so $|z' - c| = \sqrt{10}$.
+In each case $z' - c$ is $z - c$ times a number with modulus $1$, so $|z' - c| = \sqrt{10}$.
 :::
 
 ::: solution exr:polar-square

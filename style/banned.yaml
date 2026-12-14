@@ -5,7 +5,7 @@
 #
 # Fields of an entry:
 #   phrase   the word or phrase, or a character for the group marks
-#   group    hype, false-ease, ai-style, filler, vague-time or marks
+#   group    hype, false-ease, ai-style, filler, vague-time, audience or marks
 #   reason   why the entry is banned
 #   use      what to write instead
 #   context  optional: the sense in which the entry is banned
@@ -284,6 +284,18 @@ entries:
     group: vague-time
     reason: The text is read years after it is written.
     use: give a year, as in 2024
+  - phrase: alone
+    group: audience
+    reason: The reader learns with others; the book does not picture the reader alone.
+    use: "by itself or only for a thing; for the reader, say what they do"
+  - phrase: without a teacher
+    group: audience
+    reason: The book works with a teacher, a parent or a study group; it does not set itself against them.
+    use: say what the reader can do with the book
+  - phrase: no teacher
+    group: audience
+    reason: The book works with a teacher, a parent or a study group; it does not set itself against them.
+    use: say what the reader can do with the book
   - phrase: "\u2014"   # em dash
     group: marks
     reason: "The writing standard uses no em dash."

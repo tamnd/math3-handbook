@@ -15,7 +15,7 @@ $$ i^2 = -1. $$ {#eq:cx-i-squared}
 The number $i$ is not a real number, and it is not on the number line. We multiply it by real numbers and add real numbers to it, and we compute with the usual rules of algebra. Each time $i^2$ appears, we put $-1$ in its place.
 
 ::: definition def:cx-number (Complex number)
-A **complex number** is a number of the form
+A **complex number** is a number in the form
 $$ z = a + bi, $$
 where $a$ and $b$ are real numbers and $i$ is the **imaginary unit**, with $i^2 = -1$. The real number $a$ is the **real part** of $z$, written $\operatorname{Re} z$. The real number $b$ is the **imaginary part** of $z$, written $\operatorname{Im} z$. Two complex numbers are equal when their real parts are equal and their imaginary parts are equal:
 $$ a + bi = c + di \quad \text{exactly when} \quad a = c \text{ and } b = d. $$ {#eq:cx-equal}

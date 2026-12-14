@@ -14,7 +14,7 @@ This file is the standard for the text of Math 3.0. Each writer, human or agent,
 
 ## 2. The banned list
 
-`mhb check` fails on these words and phrases in content/ (case-insensitive, whole words). The list lives in `style/banned.yaml`, with a reason and a replacement for each entry.
+`mhb check` fails on these words and phrases in content/ (case-insensitive, whole words); a word banned only in one sense, marked "(as ...)" below, is a warning (W006) for the second reading. The list lives in `style/banned.yaml`, with a reason and a replacement for each entry.
 
 | Group | Words and phrases |
 | --- | --- |
@@ -23,6 +23,7 @@ This file is the standard for the text of Math 3.0. Each writer, human or agent,
 | AI style | delve, dive into, deep dive, unpack, unlock, leverage, harness, journey, landscape, realm, tapestry, navigate (outside graphs), embark, foster, underscore, showcase, intricate, nuanced, multifaceted, holistic, synergy, testament, in today's world, it is worth noting, it is important to note, let us explore, in this section we will explore |
 | Filler | basically, essentially, actually, really, very, quite, in order to (use "to"), due to the fact that (use "because"), at this point in time, a number of (use "some" or the number) |
 | Vague time | currently, recently, nowadays (use a year: "in 2024") |
+| Audience | alone, without a teacher, no teacher (the reader learns with others) |
 | Forbidden marks | em dash, en dash, the ellipsis character (use `\dots` in math or three full stops in quotes) |
 
 The list can grow by a pull request that changes `style/banned.yaml` and this table together.

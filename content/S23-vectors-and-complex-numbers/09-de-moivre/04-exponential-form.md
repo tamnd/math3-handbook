@@ -54,7 +54,7 @@ From $e^{i\alpha} = e^{i\beta}$ we cannot conclude $\alpha = \beta$. For example
 The definition @eq:moivre-euler agrees with two properties of the real function $e^{x}$.
 
 ::: remark rem:moivre-euler-limit (A limit)
-For real $x$, $(1 + x/n)^n$ comes close to $e^x$ as $n$ grows. Try the same with $x = i\theta$. The number $1 + i\theta/n$ has modulus $\sqrt{1 + \theta^2/n^2}$, which is very close to $1$, and an argument very close to $\theta/n$. By @thm:moivre-formula, $(1 + i\theta/n)^n$ has modulus close to $1$ and argument close to $\theta$. So it comes close to $\cos\theta + i\sin\theta$ (@fig:moivre-euler-limit).
+For real $x$, $(1 + x/n)^n$ comes close to $e^x$ as $n$ grows. Try the same with $x = i\theta$. The number $1 + i\theta/n$ has modulus $\sqrt{1 + \theta^2/n^2}$, which is close to $1$, and an argument close to $\theta/n$. By @thm:moivre-formula, $(1 + i\theta/n)^n$ has modulus close to $1$ and argument close to $\theta$. So it comes close to $\cos\theta + i\sin\theta$ (@fig:moivre-euler-limit).
 :::
 
 ::: figure fig:moivre-euler-limit {fig=s23-moivre-euler-limit width=0.95}

@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Caspar Wessel, born in 1745 in Norway, was a surveyor who worked on the survey of Denmark for the Royal Danish Academy. By 1796 he had finished it and made the first really accurate map of the country [@oconnor2000e]. His surveying work led him to a paper on directions in the plane. It was presented to the Royal Danish Academy on 10 March 1797 and published in 1799. It gave for the first time a geometric meaning to complex numbers. According to the historian Michael Crowe, Wessel was the first person to add vectors [@oconnor2000e].
+Caspar Wessel, born in 1745 in Norway, was a surveyor who worked on the survey of Denmark for the Royal Danish Academy. By 1796 he had finished it and made the first accurate map of the country [@oconnor2000e]. His surveying work led him to a paper on directions in the plane. It was presented to the Royal Danish Academy on 10 March 1797 and published in 1799. It gave for the first time a geometric meaning to complex numbers. According to the historian Michael Crowe, Wessel was the first person to add vectors [@oconnor2000e].
 
 Almost nobody noticed the paper. Jean-Robert Argand found the same picture again in 1806, and Carl Friedrich Gauss in 1831. Only in 1895 did Juel draw attention to Wessel's paper, and a French translation appeared in 1897 [@oconnor2000e]. Many books still call the complex plane the [Argand diagram]{.idx} or the Gauss plane.
 
