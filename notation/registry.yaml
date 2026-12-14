@@ -166,6 +166,10 @@ symbols:
     meaning: the unit vector along an axis, as \mathbf{e}_1, \mathbf{e}_2 and \mathbf{e}_3
     concept: unit-vector
     volume: S23
+  - latex: '\begin{bmatrix} {.} \\ {.} \end{bmatrix}'
+    meaning: the vector with the components a and b, written as a column, also written (a, b)
+    concept: component
+    volume: S23
   - latex: '\operatorname{proj}_{.} .'
     meaning: the projection of a vector on a nonzero vector, as \operatorname{proj}_{\mathbf{v}} \mathbf{u}
     concept: vector-projection

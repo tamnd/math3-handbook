@@ -1,0 +1,5 @@
+title: "The dot product and the angle between two vectors"
+budget: 26
+concepts: [vector-projection]
+figures: [s23-dot-opening, s23-dot-work, s23-dot-no-cancel, s23-dot-diagonals, s23-dot-cosine-rule, s23-dot-sign, s23-dot-turn, s23-dot-thales, s23-dot-tails, s23-dot-projection, s23-dot-projection-obtuse, s23-dot-ramp, s23-dot-closest]
+sources: [crowe1967, strang2023, strang2016, hefferon2020, rusczyk2009, coxeter1967]
