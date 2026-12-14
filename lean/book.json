@@ -3,7 +3,7 @@
  "repository": "tamnd/math3-lean",
  "mathlib":
  {"rev": "v4.36.0", "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"},
- "dirty": true,
+ "dirty": false,
  "decls":
  [{"volume": "A1",
    "status": "defined",
@@ -3208,4 +3208,4 @@
    "deprecated": false,
    "complete": true,
    "axioms": ["propext", "Classical.choice", "Quot.sound"]}],
- "commit": "248f994c735b266a21810559575eeec3964e7e37"}
+ "commit": "e85e701dba5ee35ef7c14b3646f64e21b32439bc"}
