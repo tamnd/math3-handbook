@@ -1,0 +1,9 @@
+title: "Quay và co giãn: dạng lượng giác"
+budget: 26
+concepts: [argument, polar-form, principal-argument]
+figures: [s23-polar-opening, s23-polar-argument, s23-polar-quadrants, s23-polar-arctan, s23-polar-form-convert, s23-polar-product, s23-polar-times-i, s23-polar-similar-triangles, s23-polar-arg-sum, s23-polar-rotate-about, s23-polar-equilateral]
+sources: [oconnor2000w, nahin2010, needham2023, andreescu2005, stillwell2010, coxeter1967]
+source: content/S23-vectors-and-complex-numbers/08-polar-form/chapter.yaml
+source_hash: "dc3c9f31"
+translator: agent
+reviewed_by: ""
