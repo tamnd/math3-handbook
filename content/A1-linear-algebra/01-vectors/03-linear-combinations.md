@@ -47,7 +47,7 @@ $$ (x, y, z) = x\mathbf{w}_1 + y\mathbf{w}_2 + (z - x - y)\mathbf{e}_3 . $$
 So $\operatorname{span}(\mathbf{w}_1, \mathbf{w}_2, \mathbf{e}_3) = \mathbb{R}^3$. @fig:three-vectors shows the two cases.
 :::
 
-::: figure fig:three-vectors {fig=a1-three-vectors width=0.65}
+::: figure fig:three-vectors {fig=a1-three-vectors width=0.8}
 A third vector. In (a) the vector $\mathbf{w}_3 = (1, 1, 2)$ is the diagonal of the parallelogram on $\mathbf{w}_1$ and $\mathbf{w}_2$, so it lies in their plane and adds nothing to their span. In (b) the vector $\mathbf{e}_3 = (0, 0, 1)$ leaves the plane; the dashed segment drops from its tip to the plane.
 :::
 

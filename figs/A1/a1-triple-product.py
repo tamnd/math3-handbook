@@ -2,46 +2,44 @@
 
 The box on u, v, w has volume |u . (v x w)|: base area times height, here 6 times 2 = 12.
 
-The method: the program computes v x w and u . (v x w) = 12, the base area |u x v| = 6 and the height of w
-over the base, (u x v) . w / |u x v| = 2, and checks 6 * 2 = 12. In the view it finds the corner farthest from
-the eye and draws the three edges at that corner dotted.
+The method: the program computes v x w and u . (v x w) = 12, the base area |u x v| = 6 and the height of w over the
+base, (u x v) . w / |u x v| = 2, and checks 6 * 2 = 12. With the camera of the figure it finds the corner farthest
+from the eye and draws the three edges at that corner dotted.
 """
 
 import itertools
-import os
-import sys
 
-sys.path.insert(0, os.path.dirname(__file__))
-from _space import HIDDEN, TINT, VEC, View, add, cross, dot, mul, norm  # noqa: E402
+import numpy as np
 
-U, V, W = (2, 0, 0), (1, 3, 0), (1, 1, 2)
+from mhb.figlib import Camera, figure
+
+U, V, W = np.array([2, 0, 0]), np.array([1, 3, 0]), np.array([1, 1, 2])
+assert tuple(np.cross(V, W)) == (6, -2, -2) and U @ np.cross(V, W) == 12
+assert np.linalg.norm(np.cross(U, V)) == 6 and np.cross(U, V) @ W / 6 == 2
+VIEW = (-165, 18)
+CORNER = {k: k[0] * U + k[1] * V + k[2] * W for k in itertools.product((0, 1), repeat=3)}
+HIDDEN = min(CORNER, key=lambda k: Camera(*VIEW).depth(CORNER[k]))      # the corner farthest from the eye
+assert sum(HIDDEN) >= 2          # the hidden corner is not the tip of one of the three vectors
+FOOT = np.array([W[0], W[1], 0])
 
 
-def tikz() -> str:
-    view = View(az=-130, el=24, scale=1.35)
-    assert cross(V, W) == (6, -2, -2) and dot(U, cross(V, W)) == 12
-    assert norm(cross(U, V)) == 6 and dot(cross(U, V), W) / norm(cross(U, V)) == 2
-    o = (0, 0, 0)
-    corner = {}
-    for a, b, c in itertools.product((0, 1), repeat=3):
-        corner[(a, b, c)] = add(mul(a, U), mul(b, V), mul(c, W))
-    hidden = min(corner, key=lambda k: view.depth(corner[k]))      # the corner farthest from the eye
-    assert sum(hidden) >= 2          # the hidden corner is not the tip of one of the three vectors
-    base = [corner[k] for k in [(0, 0, 0), (1, 0, 0), (1, 1, 0), (0, 1, 0)]]
-    out = [view.poly(base, f"accent!50, fill={TINT}")]
-    for k in corner:                       # the twelve edges: corners that differ in one place
+@figure("a1-triple-product", size=(2.45, 2.4), view=VIEW)
+def box(c):
+    base = [CORNER[k] for k in [(0, 0, 0), (1, 0, 0), (1, 1, 0), (0, 1, 0)]]
+    c.polygon3(base, k=0.85, opacity=0.85, edge=None)
+    for k in CORNER:                  # the twelve edges join corners that differ in one place
         for j in range(3):
-            if k[j] == 0:
-                m = tuple(1 if i == j else k[i] for i in range(3))
-                if 0 in (sum(k), ) and j < 3 and m in [(1, 0, 0), (0, 1, 0), (0, 0, 1)]:
-                    continue               # the three edges at o are the vectors, drawn last
-                style = f"muted, {HIDDEN}" if hidden in (k, m) else "ink!70, line width=0.4pt"
-                out.append(f"\\draw[{style}] {view(corner[k])} -- {view(corner[m])};")
-    foot = (W[0], W[1], 0)
-    out.append(f"\\draw[accent, densely dashed] {view(W)} -- {view(foot)};")
-    out.append(f"\\node[accent, right, font=\\small] at {view((W[0], W[1], 1))} {{$2$}};")
-    for v, name, where in [(U, "u", "below"), (V, "v", "right"), (W, "w", "left")]:
-        out.append(f"\\draw[ink, {VEC}] {view(o)} -- {view(v)};")
-        out.append(f"\\node[ink, {where}] at {view(v)} {{$\\mathbf{{{name}}}$}};")
-    out.append(f"\\node[accent, font=\\small] at {view((2.3, 1.2, 0))} {{$6$}};")
-    return "\n".join(out)
+            if k[j]:
+                continue
+            m = tuple(1 if i == j else k[i] for i in range(3))
+            if sum(k) == 0:
+                continue              # the three edges at the origin are the vectors, drawn below
+            if HIDDEN in (k, m):
+                c.segment3(CORNER[k], CORNER[m], color="muted", width=0.6, dash="hidden")
+            else:
+                c.segment3(CORNER[k], CORNER[m], width=0.4)
+    c.segment3(W, FOOT, color="accent", width=0.8, dash="densely dashed")
+    c.label((W + FOOT) / 2, "2", pos="right", color="accent")
+    c.label(0.3 * U + 0.7 * V, "6", pos="center", color="accent")
+    for X, name, where in [(U, "u", "below"), (V, "v", "left"), (W, "w", "left")]:
+        c.arrow3((0, 0, 0), X, label=rf"\mathbf{{{name}}}", pos=where)

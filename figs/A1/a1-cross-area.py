@@ -2,31 +2,28 @@
 
 u x v is perpendicular to u and v, and its length is the area of their parallelogram: here (0,0,3) and area 3.
 
-The method: u x v = (0, 0, 3) is computed from the formula; its length is the area 3 of the parallelogram
-on u = (2, 0, 0) and v = (1, 1.5, 0), base 2 times height 1.5.
+The method: u x v = (0, 0, 3) is computed from the formula; its length is the area 3 of the parallelogram on
+u = (2, 0, 0) and v = (1, 1.5, 0), base 2 times height 1.5.
 """
 
-import os
-import sys
+import numpy as np
 
-sys.path.insert(0, os.path.dirname(__file__))
-from _space import VEC, View, add, cross, right_angle  # noqa: E402
+from mhb.figlib import figure
 
-U, V = (2, 0, 0), (1, 1.5, 0)
+U, V = np.array([2, 0, 0]), np.array([1, 1.5, 0])
+W = np.cross(U, V)
+assert tuple(W) == (0, 0, 3) and U @ W == 0 and V @ W == 0
+assert np.linalg.norm(W) == 2 * 1.5 == 3
+O = np.zeros(3)
 
 
-def tikz() -> str:
-    view = View(az=-55, el=32, scale=1.2)
-    w = cross(U, V)
-    assert w == (0, 0, 3.0)
-    out = [view.axes((3.4, 2.6, 3.6))]
-    out.append(view.poly([(0, 0, 0), U, add(U, V), V], "accent!50, fill=accent!14"))
-    out.append(f"\\node[accent, font=\\small] at {view((1.5, 0.75, 0))} {{area $3$}};")
-    out.append(f"\\draw[ink, {VEC}] {view((0, 0, 0))} -- {view(U)};")
-    out.append(f"\\draw[ink, {VEC}] {view((0, 0, 0))} -- {view(V)};")
-    out.append(f"\\node[ink, below] at {view(U)} {{$\\mathbf{{u}}$}};")
-    out.append(f"\\node[ink, below right] at {view(V)} {{$\\mathbf{{v}}$}};")
-    out.append(f"\\draw[accent, {VEC}] {view((0, 0, 0))} -- {view(w)};")
-    out.append(f"\\node[accent, right] at {view(w)} {{$\\mathbf{{u}}\\times\\mathbf{{v}} = (0,0,3)$}};")
-    out.append(right_angle((0, 0, 0), w, U, 0.25, view))
-    return "\n".join(out)
+@figure("a1-cross-area", size=(2.7, 2.6), view=(-55, 32))
+def cross_area(c):
+    c.axes3((3.4, 2.6, 3.6))
+    c.polygon3([O, U, U + V, V], k=0.85, opacity=0.85, edge="accent")
+    c.label((U + V) / 2, r"\text{area } 3", pos="center", color="accent")
+    c.arrow3(O, U, label=r"\mathbf{u}", pos="below")
+    c.arrow3(O, V, label=r"\mathbf{v}", pos="below right")
+    s = 0.3                                   # the mark of the right angle between u x v and u
+    c.path([s * W / 3, s * W / 3 + s * U / 2, s * U / 2], width=0.5)
+    c.arrow3(O, W, color="accent", width=1.2, label=r"\mathbf{u}\times\mathbf{v} = (0,0,3)", pos="right")

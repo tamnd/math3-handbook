@@ -2,35 +2,39 @@
 
 The plane through P = (3,0,0), Q = (0,2,0), R = (0,0,1) and its normal n = (2,3,6): 2x + 3y + 6z = 6.
 
-The method: n = (Q - P) x (R - P) = (2, 3, 6), and the program checks that P, Q, R satisfy 2x + 3y + 6z = 6.
+The method: n = (Q - P) x (R - P) = (2, 3, 6), and the program checks that P, Q, R satisfy 2x + 3y + 6z = 6. The
+normal is drawn from the centre of the triangle PQR, with the mark of the right angle between n and R - Q.
 """
 
-import os
-import sys
+import numpy as np
 
-sys.path.insert(0, os.path.dirname(__file__))
-from _space import VEC, View, add, cross, mul, right_angle, sub, unit  # noqa: E402
+from mhb.figlib import figure
 
-P, Q, R = (3, 0, 0), (0, 2, 0), (0, 0, 1)
+P, Q, R = np.array([3, 0, 0]), np.array([0, 2, 0]), np.array([0, 0, 1])
+N = np.cross(Q - P, R - P)
+assert tuple(N) == (2, 3, 6) and all(N @ X == 6 for X in (P, Q, R))
+C = (P + Q + R) / 3
+TIP = C + 2.0 * N / np.linalg.norm(N)
 
 
-def tikz() -> str:
-    view = View(az=35, el=14, scale=1.1)
-    n = cross(sub(Q, P), sub(R, P))           # (2, 3, 6)
-    assert n == (2, 3, 6)
-    c = mul(1 / 3, add(P, Q, R))
-    out = [view.axes((3.6, 2.9, 2.4))]
-    out.append(view.poly([P, Q, R], "accent!50, fill=accent!12, fill opacity=0.85"))
-    out.append(f"\\draw[ink, {VEC}] {view(P)} -- {view(Q)};")
-    out.append(f"\\draw[ink, {VEC}] {view(P)} -- {view(R)};")
-    out.append(f"\\node[ink, below, font=\\small] at {view(mul(0.5, add(P, Q)))} {{$\\vec{{PQ}}$}};")
-    out.append(f"\\node[ink, left, font=\\small] at {view(mul(0.5, add(P, R)))} {{$\\vec{{PR}}$}};")
-    tip = add(c, mul(2.0, unit(n)))
-    out.append(f"\\draw[accent, {VEC}] {view(c)} -- {view(tip)};")
-    out.append(f"\\node[accent, right] at {view(tip)} {{$\\mathbf{{n}} = (2,3,6)$}};")
-    out.append(right_angle(c, n, sub(Q, R), 0.22, view))
-    for p, name, where in [(P, "P", "below left"), (Q, "Q", "below right"), (R, "R", "above left")]:
-        out.append(f"\\fill[ink] {view(p)} circle (1.5pt) node[{where}] {{${name}$}};")
-    out.append(f"\\node[accent, font=\\small, anchor=west, xshift=2mm] at {view(mul(0.5, add(Q, R)))} "
-               f"{{$2x + 3y + 6z = 6$}};")
-    return "\n".join(out)
+def right_mark(c, at, d1, d2, size=0.22):
+    """The small square of a right angle at `at` between the directions d1 and d2, drawn in space."""
+    a = at + size * d1 / np.linalg.norm(d1)
+    b = a + size * d2 / np.linalg.norm(d2)
+    c.path([a, b, at + size * d2 / np.linalg.norm(d2)], width=0.5)     # on top: the mark touches the arrow
+
+
+@figure("a1-plane-normal", size=(3.5, 2.5), view=(35, 14))
+def plane_normal(c):
+    assert abs(N @ (R - Q)) < 1e-12
+    c.axes3((3.6, 2.9, 2.4))
+    c.polygon3([P, Q, R], k=0.85, opacity=0.85, edge="accent")
+    c.arrow3(P, Q)
+    c.arrow3(P, R)
+    c.label((P + Q) / 2, r"\vec{PQ}", pos="below")
+    c.label((P + R) / 2, r"\vec{PR}", pos="left")
+    right_mark(c, C, N, R - Q, size=0.3)
+    c.arrow3(C, TIP, color="accent", width=1.2, label=r"\mathbf{n} = (2,3,6)", pos="right")
+    for X, name, where in [(P, "P", "below left"), (Q, "Q", "below right"), (R, "R", "above left")]:
+        c.point(X, name, pos=where)
+    c.label((Q + R) / 2, "2x + 3y + 6z = 6", pos="right", color="accent")

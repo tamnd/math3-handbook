@@ -2,38 +2,45 @@
 
 The distance from q = (1,1,1) to the plane 2x + 3y + 6z = 6 is 5/7, measured along the normal.
 
-The method: the foot is f = q - ((n . q - 6) / |n|^2) n = (39/49, 34/49, 19/49); the program checks that f
-lies on the plane, and the distance |n . q - 6| / |n| is 5/7.
+The method: the foot is f = q - ((n . q - 6) / |n|^2) n = (39/49, 34/49, 19/49); the program checks that f lies
+on the plane, that q - f is parallel to n, and that the distance |n . q - 6| / |n| is 5/7.
 """
 
-import os
-import sys
+from fractions import Fraction as F
 
-sys.path.insert(0, os.path.dirname(__file__))
-from _space import CURVE, VEC, View, add, dot, mul, right_angle, sub  # noqa: E402
+import numpy as np
 
-P, Q, R = (3, 0, 0), (0, 2, 0), (0, 0, 1)
+from mhb.figlib import figure
+
+P, Q, R = np.array([3, 0, 0]), np.array([0, 2, 0]), np.array([0, 0, 1])
 N = (2, 3, 6)
 X = (1, 1, 1)
+T = F(sum(a * b for a, b in zip(N, X)) - 6, sum(a * a for a in N))          # 5/49
+FOOT = tuple(x - T * a for x, a in zip(X, N))
+assert T == F(5, 49) and FOOT == (F(39, 49), F(34, 49), F(19, 49))
+assert sum(a * b for a, b in zip(N, FOOT)) == 6
+assert F(abs(sum(a * b for a, b in zip(N, X)) - 6)) / 7 == F(5, 7) and sum(a * a for a in N) == 49
+N, X, FOOT = np.array(N, float), np.array(X, float), np.array([float(t) for t in FOOT])
 
 
-def tikz() -> str:
-    view = View(az=35, el=14, scale=1.6)
-    t = (dot(N, X) - 6) / dot(N, N)          # 5/49
-    foot = sub(X, mul(t, N))                 # (39/49, 34/49, 19/49)
-    assert abs(foot[0] - 39 / 49) < 1e-12 and abs(dot(N, foot) - 6) < 1e-12
-    out = [view.axes((3.9, 2.6, 2.0))]
-    out.append(view.poly([P, Q, R], "accent!50, fill=accent!12, fill opacity=0.85"))
-    out.append(f"\\draw[ink, {VEC}] {view(P)} -- {view(X)};")
-    out.append(f"\\node[ink, below, font=\\small] at {view(add(P, mul(0.45, sub(X, P))))} "
-               f"{{$\\mathbf{{q}} - \\mathbf{{p}}$}};")
-    out.append(f"\\draw[accent, {CURVE}] {view(foot)} -- {view(X)};")
-    out.append(right_angle(foot, N, sub(P, foot), 0.16, view))
-    out.append(f"\\node[accent, right, font=\\small] at {view(mul(0.5, (foot[0] + X[0], foot[1] + X[1], foot[2] + X[2])))} "
-               f"{{$\\tfrac57$}};")
-    out.append(f"\\fill[ink] {view(X)} circle (1.6pt) node[above right] {{$\\mathbf{{q}} = (1,1,1)$}};")
-    out.append(f"\\fill[ink] {view(foot)} circle (1.4pt);")
-    out.append(f"\\fill[ink] {view(P)} circle (1.5pt) node[below] {{$\\mathbf{{p}} = P$}};")
-    for p, name, where in [(Q, "Q", "below right"), (R, "R", "left")]:
-        out.append(f"\\fill[ink] {view(p)} circle (1.5pt) node[{where}] {{${name}$}};")
-    return "\n".join(out)
+def right_mark(c, at, d1, d2, size=0.2):
+    """The small square of a right angle at `at` between the directions d1 and d2, drawn in space."""
+    a = at + size * d1 / np.linalg.norm(d1)
+    b = a + size * d2 / np.linalg.norm(d2)
+    c.path([a, b, at + size * d2 / np.linalg.norm(d2)], width=0.5)     # on top: the mark touches the arrow
+
+
+@figure("a1-point-plane-distance", size=(3.5, 2.5), view=(35, 14))
+def distance(c):
+    c.axes3((3.9, 2.6, 2.0))
+    c.polygon3([P, Q, R], k=0.85, opacity=0.85, edge="accent")
+    c.arrow3(P, X)
+    c.label(P + 0.45 * (X - P), r"\mathbf{q} - \mathbf{p}", pos="below")
+    c.segment3(FOOT, X, color="accent", width=1.2)
+    right_mark(c, FOOT, N, P - FOOT)
+    c.label((FOOT + X) / 2, r"\tfrac57", pos="right", color="accent")
+    c.point(X, r"\mathbf{q} = (1,1,1)", pos="above right")
+    c.point(FOOT, r=1.4)
+    c.point(P, r"\mathbf{p} = P", pos="below")
+    c.point(Q, "Q", pos="below right")
+    c.point(R, "R", pos="left")
