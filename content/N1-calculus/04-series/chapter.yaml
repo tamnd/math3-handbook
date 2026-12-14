@@ -1,5 +1,5 @@
 title: Series of numbers
-budget: 28
+budget: 30
 concepts: [series, partial-sum, convergent-series, geometric-series, harmonic-series, alternating-series, absolute-convergence, conditional-convergence, rearrangement, cauchy-product]
 figures: [n1-partial-sums, n1-geometric-squares, n1-harmonic-blocks, n1-harmonic-integral, n1-condensation, n1-p-series-map, n1-ratio-test-cases, n1-alternating-zigzag, n1-rearrangement, n1-cauchy-product-grid]
 sources: [rudin1976, abbott2015, knopp1990, hairer2008, bradley2009, mertens1875, aigner2018, oconnor2003o, oconnor1997c, oconnor1998r]
