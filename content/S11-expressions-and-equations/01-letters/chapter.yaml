@@ -1,0 +1,5 @@
+title: Letters that stand for numbers
+budget: 22
+concepts: [variable, expression, substitution, value-of-expression, table-of-values]
+figures: [s11-let-opening, s11-let-trick-table, s11-let-box, s11-let-bags, s11-let-square, s11-let-machine, s11-let-powers, s11-let-matches, s11-let-match-table, s11-let-points, s11-let-border]
+sources: [cajori1928, oconnor1999b, oconnor2000a, wu2020, gelfand1993]
