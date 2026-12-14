@@ -37,10 +37,10 @@ languages:
     name: Tiếng Việt
     script: Latin with stacked diacritics
     order: 1
-    state: planned
+    state: active
     terminology: Vietnamese university textbooks
     fonts:
-      text: Noto Serif     # proposal; Source Serif 4 is the other choice
+      text: Libertinus Serif
       sans: pending
       mono: pending
     reviewer: Duc-Tam Nguyen
