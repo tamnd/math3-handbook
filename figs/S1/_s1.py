@@ -234,6 +234,7 @@ def domino(x: float, y: float, a: int, b: int, s: float = 0.7, vertical: bool = 
              4: [(-1, 1), (1, 1), (-1, -1), (1, -1)], 5: [(-1, 1), (1, 1), (0, 0), (-1, -1), (1, -1)],
              6: [(-1, 1), (1, 1), (-1, 0), (1, 0), (-1, -1), (1, -1)]}
     for (cx, cy), n in zip(centres, (a, b)):
+        check_count("pips on a half of the domino", len(spots[n]), n)
         for dx, dy in spots[n]:
             out += f"\\fill[ink] {pt(cx + dx * q, cy + dy * q)} circle ({f(s * 0.075)});\n"
     return out
@@ -571,3 +572,44 @@ def counter_row(n: int, x0: float, y: float, step: float, r: float = 0.25, kind:
     places = [(x0 + k * step, y) for k in range(n)]
     check_count("counters in the row", len(places), n)
     return "".join(counter(px, py, r, kind) for px, py in places), places
+
+
+def cross(x: float, y: float, r: float, color: str = "accent") -> str:
+    """Two strokes across a counter at (x, y): the counter is taken away."""
+    d = r * 1.15
+    return (f"\\draw[{color},line width=1.6pt,line cap=round] {pt(x - d, y - d)} -- {pt(x + d, y + d)};\n"
+            f"\\draw[{color},line width=1.6pt,line cap=round] {pt(x - d, y + d)} -- {pt(x + d, y - d)};\n")
+
+
+def frame_place(x: float, y: float, k: int, cell: float):
+    """The centre of place k (0 to 9) of a ten frame with its lower left corner at (x, y); the same order as
+    ten_frame: the top row first, left to right."""
+    r, c = divmod(k, 5)
+    return x + (c + 0.5) * cell, y + (1.5 - r) * cell
+
+
+def take_away_frame(x: float, y: float, n: int, k: int, cell: float = 0.6) -> str:
+    """A ten frame with n counters, of which the last k are crossed out. The crossed and the kept counters are
+    counted and checked."""
+    out = ten_frame(x, y, n, 0, cell)
+    crossed = [frame_place(x, y, j, cell) for j in range(n - k, n)]
+    check_count("crossed counters", len(crossed), k)
+    check_count("counters kept", n - len(crossed), n - k)
+    for cx, cy in crossed:
+        out += cross(cx, cy, cell * 0.36)
+    return out
+
+
+def pin(x: float, y: float, s: float = 1.0, angle: float = 0, fill: str = "white") -> str:
+    """A bowling pin that stands on (x, y), turned by angle degrees about its foot (90: lying to the left)."""
+    w = 0.2 * s
+    body = (f"{pt(-w * 0.55, 0)} .. controls {pt(-w * 1.25, w * 1.6)} and {pt(-w * 1.1, w * 2.6)} .. "
+            f"{pt(-w * 0.45, w * 3.3)} .. controls {pt(-w * 0.35, w * 3.6)} and {pt(-w * 0.75, w * 4.1)} .. "
+            f"{pt(0, w * 4.6)} .. controls {pt(w * 0.75, w * 4.1)} and {pt(w * 0.35, w * 3.6)} .. "
+            f"{pt(w * 0.45, w * 3.3)} .. controls {pt(w * 1.1, w * 2.6)} and {pt(w * 1.25, w * 1.6)} .. "
+            f"{pt(w * 0.55, 0)} -- cycle")
+    return (f"\\begin{{scope}}[shift={{{pt(x, y)}}},rotate={f(angle)}]\n"
+            f"\\fill[{fill},draw=ink,{LINE},line join=round] {body};\n"
+            f"\\fill[accent!70] {pt(-w * 0.52, w * 3.0)} rectangle {pt(w * 0.52, w * 3.25)};\n"
+            f"\\draw[ink,{LINE},line join=round] {body};\n"
+            f"\\end{{scope}}\n")

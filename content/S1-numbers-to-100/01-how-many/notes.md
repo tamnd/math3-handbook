@@ -16,4 +16,4 @@ In Chapter 2 you write numbers with digits, and you meet zero: the number of thi
 
 ## For the adult who reads with the child
 
-The five rules of counting in this chapter come from a study of how children learn to count [@gelman1978]: one word for each thing, the words in a fixed order, the last word as the number, any things can be counted, and the order of the count does not change the number. A book for parents and teachers that shows the steps of learning to count, with activities for each step, is [@clements2014].
+The five rules of counting in this chapter come from a study of how children learn to count [@gelman1978]. They are: one word for each thing, the words in a fixed order, and the last word as the number. Also, any things can be counted, and the order of the count does not change the number. A book for parents and teachers that shows the steps of learning to count, with activities for each step, is [@clements2014].

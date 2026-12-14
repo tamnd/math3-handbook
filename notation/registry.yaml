@@ -34,6 +34,16 @@ symbols:
     meaning: is greater than, as in 7 > 4
     concept: greater-than
     volume: S1
+  - latex: "+"
+    macro: "+"
+    meaning: plus, written between two numbers that are added, as in 4 + 3
+    concept: plus-sign
+    volume: S1
+  - latex: "-"
+    macro: "-"
+    meaning: minus, written between two numbers when the second is taken away from the first, as in 7 - 2
+    concept: minus-sign
+    volume: S1
   # S11 Expressions and Equations
   - latex: \cdot
     macro: \cdot
