@@ -16,6 +16,7 @@ by --yaml exists, fails if it differs from what `export` would write.
 The full checks of the roadmap (redundant prerequisites, MSC coverage, reading paths, generated
 tables) belong to `mhb roadmap check` in tamnd/math3-agent.
 """
+
 import argparse
 import glob
 import json
@@ -82,7 +83,7 @@ def parse(root):
             while k < len(lines) and lines[k].strip() != "```":
                 k += 1
             try:
-                d = yaml.safe_load("\n".join(lines[j + 1:k])) or {}
+                d = yaml.safe_load("\n".join(lines[j + 1 : k])) or {}
             except yaml.YAMLError as e:
                 errs.append(f"{name}:{j + 1}: {code}: bad yaml: {e}")
                 i = k + 1
