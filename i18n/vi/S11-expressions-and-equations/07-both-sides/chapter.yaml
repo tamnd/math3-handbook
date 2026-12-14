@@ -1,0 +1,9 @@
+title: Ẩn ở cả hai vế
+budget: 24
+concepts: [linear-equation]
+figures: [s11-bot-opening, s11-bot-take-x, s11-bot-take-units, s11-bot-halve, s11-bot-check, s11-bot-form, s11-bot-square-table, s11-bot-move, s11-bot-sign-table, s11-bot-table, s11-bot-graph, s11-bot-between, s11-bot-parallel, s11-bot-candles]
+sources: [oconnor1999a, euler1984, wu2020, rusczyk2007]
+source: content/S11-expressions-and-equations/07-both-sides/chapter.yaml
+source_hash: "30c6d69f"
+translator: agent
+reviewed_by: ""
