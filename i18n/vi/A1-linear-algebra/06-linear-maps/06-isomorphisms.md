@@ -1,7 +1,7 @@
 ---
 title: Đẳng cấu
 source: content/A1-linear-algebra/06-linear-maps/06-isomorphisms.md
-source_hash: "58884b04"
+source_hash: "6f2b6a97"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,6 +83,11 @@ Theo @thm:invertible-elementary, các khẳng định 1, 2, 6 và 7 tương đư
 
 ::: example ex:invertible-matrix (Áp dụng định lý)
 Các cột $(1, 2, 3)$, $(0, 1, 4)$ và $(5, 6, 0)$ sinh ra $\mathbb{R}^3$ khi và chỉ khi chúng độc lập tuyến tính. Phép khử trên ma trận có các cột này cho ba phần tử trụ, nên hạng bằng 3, và theo @thm:invertible-matrix, các cột lập thành một cơ sở của $\mathbb{R}^3$. Ta không cần chứng minh riêng rằng chúng sinh ra $\mathbb{R}^3$.
+:::
+
+Trong thư viện Lean của cuốn sách này, định lý ma trận khả nghịch là một mệnh đề duy nhất ở dạng `TFAE` của Mathlib: một danh sách bảy mệnh đề đôi một tương đương. Chứng minh của nó dùng bốn mệnh đề của Chương 3 mà thư viện đã chứng minh, cùng với các kết quả của Mathlib về hạng và các cột của một ma trận.
+
+::: lean thm:invertible-matrix
 :::
 
 ::: check chk:isomorphisms

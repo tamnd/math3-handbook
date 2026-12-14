@@ -1,7 +1,7 @@
 ---
 title: Định lý hạng và số khuyết
 source: content/A1-linear-algebra/06-linear-maps/03-rank-nullity.md
-source_hash: "7798ae5b"
+source_hash: "1dc024b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,6 +89,11 @@ Ta không hề xây dựng đa thức đó. Tính duy nhất, vốn dễ chứng
 
 ::: pitfall pit:rank-nullity-target
 Định lý hạng và số khuyết đếm số chiều của tập nguồn, không phải của tập đích. Với $T \colon \mathbb{R}^2 \to \mathbb{R}^5$, hạng không vượt quá 2, và $\dim \ker T + \dim \operatorname{im} T = 2$, chứ không phải 5.
+:::
+
+Trong thư viện Lean của cuốn sách này, định lý hạng và số khuyết của Chương 2 cho ma trận là định lý `Math3.A1.rank_add_finrank_ker`, còn định lý của mục này cho ánh xạ tuyến tính được suy ra từ `LinearMap.finrank_range_add_finrank_ker` của Mathlib. Mỗi định lý trong hai định lý Lean này nhắc đến định lý kia trong chuỗi tài liệu (docstring) của nó.
+
+::: lean thm:rank-nullity-maps
 :::
 
 ::: check chk:rank-nullity

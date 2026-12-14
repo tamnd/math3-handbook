@@ -1,7 +1,7 @@
 ---
 title: Đổi cơ sở
 source: content/A1-linear-algebra/06-linear-maps/05-change-of-basis.md
-source_hash: "7e10a4a2"
+source_hash: "15c424ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,6 +109,11 @@ Cùng vết và cùng hạng không làm cho hai ma trận đồng dạng. Ma tr
 
 ::: pitfall pit:direction-of-p
 Các sách chọn chiều của $P$ khác nhau. Trong sách này, các cột của $P$ là các vectơ cơ sở mới viết theo tọa độ cũ, và $[T]_{\mathcal{B}'} = P^{-1}[T]_{\mathcal{B}}P$. Nếu bạn lấy $P$ gồm các vectơ cũ viết theo tọa độ mới, bạn sẽ được $P[T]_{\mathcal{B}}P^{-1}$. Hãy kiểm tra một cột trước khi dùng một công thức lấy từ nguồn khác.
+:::
+
+Thư viện Lean của cuốn sách này định nghĩa ma trận chuyển cơ sở qua các cột của nó và chứng minh rằng nó trùng với `Basis.toMatrix` của Mathlib. Khi đó định lý đổi cơ sở được suy ra từ `basis_toMatrix_mul_linearMap_toMatrix_mul_basis_toMatrix` của Mathlib. Thư viện cũng chứng minh @prop:similar-equivalence và @prop:similar-trace trực tiếp từ định nghĩa của các ma trận đồng dạng.
+
+::: lean thm:change-of-basis
 :::
 
 ::: check chk:change-of-basis

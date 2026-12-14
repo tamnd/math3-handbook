@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ tuyến tính
 source: content/A1-linear-algebra/06-linear-maps/01-maps-and-examples.md
-source_hash: "4060a73a"
+source_hash: "429c92bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,6 +97,11 @@ Cả hai nửa của mệnh đề đều cần đến cơ sở. Nếu các $\mat
 
 ::: example ex:map-from-basis (Ánh xạ cho trên một cơ sở)
 Trên $\mathcal{P}_2$ với cơ sở $1, x, x^2$, ta tìm ánh xạ tuyến tính $T \colon \mathcal{P}_2 \to \mathbb{R}^2$ với $T1 = (1, 0)$, $Tx = (1, 1)$ và $Tx^2 = (0, 2)$. Theo @prop:map-from-basis, có đúng một ánh xạ như vậy, và $T(a + bx + cx^2) = a(1, 0) + b(1, 1) + c(0, 2) = (a + b,\ b + 2c)$. Chẳng hạn $T(3 - x + x^2) = (2, 1)$.
+:::
+
+Thư viện Lean của cuốn sách này định nghĩa ánh xạ tuyến tính là một hàm có hai tính chất của @def:linear-map, và chứng minh rằng định nghĩa này trùng với `IsLinearMap` của Mathlib. Mathlib làm việc với kiểu `V →ₗ[K] W` gồm các ánh xạ đi kèm một chứng minh tính tuyến tính, trên một trường `K` bất kỳ, và thư viện dùng kiểu đó từ @sec:kernel-and-image trở đi.
+
+::: lean def:linear-map
 :::
 
 ::: check chk:linear-maps

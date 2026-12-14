@@ -1,7 +1,7 @@
 ---
 title: Ma trận của ánh xạ tuyến tính
 source: content/A1-linear-algebra/06-linear-maps/04-matrix-of-a-map.md
-source_hash: "ffb35287"
+source_hash: "dbb5c8b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -185,6 +185,11 @@ Các cột của $[T]_{\mathcal{C}\mathcal{B}}$ là tọa độ của các ảnh
 
 ::: pitfall pit:basis-order
 Cơ sở là một danh sách, và thứ tự của nó có ý nghĩa. Nếu ta đổi chỗ hai vectơ của $\mathcal{B}$ thì hai cột của ma trận đổi chỗ cho nhau. Nếu ta đổi chỗ hai vectơ của $\mathcal{C}$ thì hai hàng đổi chỗ cho nhau.
+:::
+
+Thư viện Lean của cuốn sách này định nghĩa ma trận chính tắc `matrixOf T` qua các cột $T\mathbf{e}_j$ của nó và chứng minh @thm:matrix-of-map. Thư viện cũng chứng minh rằng `matrixOf` trùng với `LinearMap.toMatrix'` của Mathlib. Ma trận theo hai cơ sở là `matrixIn`, và nó trùng với `LinearMap.toMatrix` của Mathlib. Nhờ các cầu nối này, @prop:matrix-coordinates và @thm:composition-matrix được suy ra từ các định lý của Mathlib về `toMatrix`.
+
+::: lean thm:matrix-of-map
 :::
 
 ::: check chk:matrix-of-a-map

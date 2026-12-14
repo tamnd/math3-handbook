@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ tuyến tính trong đồ họa máy tính
 source: content/A1-linear-algebra/06-linear-maps/07-graphics.md
-source_hash: "8f2b7908"
+source_hash: "5ce6ac1f"
 translator: agent
 reviewed_by: ""
 ---
@@ -187,6 +187,11 @@ Thứ tự các thừa số có ý nghĩa. Quay quanh gốc tọa độ rồi t�
 
 ::: pitfall pit:w-zero
 Phép chia cho $w$ không phải là một tích ma trận, nên nó đến sau cùng, sau mọi phép nhân. Một điểm có $w = 0$ là một hướng và không có chỗ trên màn hình. Một điểm có $w < 0$ sau phép chiếu nằm sau mắt. Chia cho $w$ vẫn cho nó một điểm trên màn hình, nhưng là điểm sai, nên bộ kết xuất phải loại bỏ nó trước.
+:::
+
+Thư viện Lean của cuốn sách này viết tọa độ thuần nhất với kiểu chỉ số `Fin n ⊕ Unit`, để tọa độ thêm vào có chỉ số riêng của nó, và lập ma trận của @prop:affine-matrix từ bốn khối bằng `Matrix.fromBlocks` của Mathlib. Khi đó hai khẳng định của mệnh đề được suy ra từ các quy tắc nhân ma trận khối.
+
+::: lean prop:affine-matrix
 :::
 
 ::: check chk:graphics

@@ -1,7 +1,7 @@
 ---
 title: Hạt nhân và ảnh
 source: content/A1-linear-algebra/06-linear-maps/02-kernel-and-image.md
-source_hash: "6b1e54e5"
+source_hash: "204e4713"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,6 +85,11 @@ Hạt nhân và ảnh nằm trong những không gian khác nhau. Với $T \colo
 
 ::: pitfall pit:kernel-zero
 Hạt nhân $\{\mathbf{0}\}$ không phải tập rỗng: nó chứa vectơ không. Mỗi hạt nhân và mỗi ảnh đều là không gian con, nên đều chứa $\mathbf{0}$. Hạt nhân không bao giờ là tập rỗng.
+:::
+
+Thư viện Lean của cuốn sách này định nghĩa hạt nhân và ảnh là các tập hợp, chứng minh rằng chúng trùng với `LinearMap.ker` và `LinearMap.range` của Mathlib, và chứng minh @prop:kernel-image-subspaces cùng @prop:kernel-injective.
+
+::: lean def:kernel
 :::
 
 ::: check chk:kernel-and-image
