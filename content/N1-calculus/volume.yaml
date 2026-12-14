@@ -1,0 +1,26 @@
+code: N1
+title: Calculus
+slug: calculus
+level: undergraduate
+year: 1
+budget: 550
+prerequisites: [F1]
+lean_lib: N1
+chapters:
+  - 01-real-numbers
+  - 02-sequences
+  - 03-completeness
+  - 04-series
+  - 05-continuity
+  - 06-intervals
+  - 07-derivative
+  - 08-mean-value
+  - 09-taylor
+  - 10-riemann-integral
+  - 11-fundamental-theorem
+  - 12-techniques
+  - 13-numerical
+  - 14-function-series
+  - 15-power-series
+  - 16-elementary-functions
+  - 17-differential-equations

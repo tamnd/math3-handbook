@@ -1,0 +1,21 @@
+code: F1
+title: Proofs
+slug: proofs
+level: undergraduate
+year: 1
+budget: 350
+prerequisites: [S24]
+lean_lib: F1
+chapters:
+  - 01-statements
+  - 02-quantifiers
+  - 03-proofs
+  - 04-sets
+  - 05-functions
+  - 06-relations
+  - 07-induction
+  - 08-integers
+  - 09-primes-congruences
+  - 10-cardinality
+  - 11-n-to-q
+  - 12-lean-proofs
