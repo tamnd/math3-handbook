@@ -1,0 +1,33 @@
+"""A1, Chapter 6, fig:fibers. The solution sets of T(x, y) = x + 2y = w for w = -2, ..., 3.
+
+The kernel, the line x + 2y = 0, is drawn bold in the accent; the other solution sets are the kernel moved by the
+solution v0 = (w, 0), marked on the x-axis. The method: the program draws each line through (w, 0) in the direction
+(-2, 1) of the kernel and checks that T is w on it.
+"""
+
+import numpy as np
+
+from mhb.figlib import figure, style
+
+D = np.array([-2.0, 1.0])                     # the direction of the kernel
+WS = range(-2, 4)
+for w in WS:
+    for t in (-1.0, 0.5, 2.0):
+        x, y = np.array([w, 0.0]) + t * D
+        assert x + 2 * y == w
+WINDOW = (-3.4, 3.6, -1.9, 2.1)
+
+
+@figure("a1-fibers", size=(3.2, 2.0))
+def fibers(c):
+    c.view(*WINDOW)
+    c.axes(-3.2, 3.2, -1.7, 1.7, xticks=list(WS), yticks=(), zero="")
+    for w in WS:
+        p = np.array([w, 0.0])
+        if w == 0:
+            c.line(p, p + D, color="accent", width=style.CURVE)
+        else:
+            c.line(p, p + D, color="muted", width=style.VECTOR)
+        c.point(p, color="accent" if w == 0 else "ink")
+    c.label((-3.0, 1.5), r"\ker T", pos="above", color="accent")
+    c.label((3.0, 0.0) + 0.55 * D, r"w = 3", pos="right", size="footnotesize")

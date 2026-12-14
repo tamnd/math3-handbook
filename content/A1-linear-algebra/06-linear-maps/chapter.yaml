@@ -1,0 +1,5 @@
+title: Linear maps
+budget: 36
+concepts: [linear-map, kernel, image, rank-of-map, nullity, matrix-of-map, change-of-basis-matrix, similar-matrices, isomorphism, homogeneous-coordinates]
+figures: [a1-linear-maps-opening, a1-not-linear, a1-kernel-image, a1-rank-nullity, a1-fibers, a1-matrix-columns, a1-derivative-matrix, a1-two-bases-one-map, a1-similarity-diagram, a1-homogeneous-translation, a1-graphics-pipeline, a1-perspective]
+sources: [axler2024, halmos1958, treil2026, foley1990, hornjohnson2013, cayley1858, peano2000, moore1995, strang2023, mathlib2026]

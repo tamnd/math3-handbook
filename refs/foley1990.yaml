@@ -1,0 +1,10 @@
+key: foley1990
+type: book
+authors: [James D. Foley, Andries van Dam, Steven K. Feiner, John F. Hughes]
+title: "Computer Graphics: Principles and Practice"
+edition: 2
+publisher: Addison-Wesley
+year: 1990
+isbn: 0-201-12110-7
+open: false
+note: Chapter 5 writes the transformations of the plane and of space as matrices in homogeneous coordinates; Chapter 6 treats viewing in three dimensions and the perspective projection.
