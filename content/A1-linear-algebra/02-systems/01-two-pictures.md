@@ -83,6 +83,11 @@ For a matrix $A$, vectors $\mathbf{x}$, $\mathbf{y}$ and a number $c$: $A(\mathb
 Let $A$ have the columns $\mathbf{a}_1, \dots, \mathbf{a}_n$. By @eq:matrix-vector, $A(\mathbf{x} + \mathbf{y}) = (x_1 + y_1)\mathbf{a}_1 + \dots + (x_n + y_n)\mathbf{a}_n$. Multiply out each term and collect the terms with $x$ and the terms with $y$; the result is $(x_1\mathbf{a}_1 + \dots + x_n\mathbf{a}_n) + (y_1\mathbf{a}_1 + \dots + y_n\mathbf{a}_n) = A\mathbf{x} + A\mathbf{y}$. In the same way, $A(c\mathbf{x}) = (cx_1)\mathbf{a}_1 + \dots + (cx_n)\mathbf{a}_n = c(x_1\mathbf{a}_1 + \dots + x_n\mathbf{a}_n) = c(A\mathbf{x})$. Both steps use only the rules for sums and multiples of vectors from Chapter 1.
 :::
 
+Lean states the two rules as one statement, joined by the sign $\land$ for "and":
+
+::: lean prop:mulvec-linear
+:::
+
 One kind of system comes up so often that it gets its own name.
 
 ::: definition def:homogeneous-system (Homogeneous system)

@@ -8,6 +8,11 @@ In Chapter 2 a matrix held the coefficients of a system. Here we give the matrix
 Let $m$ and $n$ be positive integers. An $m \times n$ **matrix** is a table of $mn$ real numbers with $m$ rows and $n$ columns. The number in row $i$ and column $j$ of a matrix $A$ is the entry $a_{ij}$, and we write $A = [a_{ij}]$. Two matrices are equal when they have the same size and the same entry in each place. The set of all $m \times n$ matrices is $\mathbb{R}^{m \times n}$.
 :::
 
+In Lean an $m \times n$ matrix is a function of a row place and a column place, with Mathlib's type `Matrix`:
+
+::: lean def:matrix
+:::
+
 An $n \times n$ matrix is a [square matrix]{.idx}. Column $j$ of an $m \times n$ matrix is a vector $\mathbf{a}_j$ in $\mathbb{R}^m$, and row $i$ is a list of $n$ numbers. Matrices of the same size add entry by entry, and a number multiplies each entry, as for vectors. The $m \times n$ matrix with all entries 0 is the [zero matrix]{.idx} $0$.
 
 ## A matrix moves vectors

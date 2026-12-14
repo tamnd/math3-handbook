@@ -20,6 +20,11 @@ $$ \sum_{j=1}^{n-1} j(2j + 3) = 2 \cdot \frac{(n - 1)n(2n - 1)}{6} + 3 \cdot \fr
 by the formulas for the sums of the first $n - 1$ squares and the first $n - 1$ numbers. In back substitution, step 2 of @alg:back-substitution for row $i$ uses $n - i$ products and $n - i$ differences, and step 3 one division, $2(n - i) + 1$ in all. The sum over $i = 1, \dots, n$ is $2(0 + 1 + \dots + (n - 1)) + n = (n - 1)n + n = n^2$.
 :::
 
+Lean defines the two counts by the sums of the proof and checks the two formulas:
+
+::: lean prop:elimination-count
+:::
+
 For the running example, $n = 3$, elimination uses $2 \cdot 3 \cdot 19/6 = 19$ operations and back substitution 9; you can count them in @ex:elimination-three. For large $n$ the count of elimination is close to its leading term $\frac{4}{6}n^3 = \frac{2}{3}n^3$, and back substitution, $n^2$, is small beside it. The cost of solving grows like the cube of the size: twice as many unknowns cost about eight times as much. A system with 1000 unknowns needs about 670 million operations, and one with a million unknowns about $7 \times 10^{17}$. Large systems in practice have matrices that are mostly zeros, and methods that skip the zeros are the subject of C3 Numerical Linear Algebra.
 
 @fig:elimination-cost puts the count beside a measurement. The right panel shows the time that the Go function `Solve` of the examples takes for random $n \times n$ systems, measured on one core of a server that other jobs were also using. Between $n = 400$ and $n = 800$ the time grows from 0.12 to 1.07 seconds, a factor of about 9. At $n = 800$ the count is $3.4 \times 10^8$ operations, so the machine did about $3 \times 10^8$ of them each second. Library routines that arrange the work around the memory of the machine do the same count many times faster; they do not change the cube.

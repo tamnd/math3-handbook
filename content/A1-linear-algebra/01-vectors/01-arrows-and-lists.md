@@ -14,6 +14,11 @@ The column is the object we compute with. The arrow is the object we look at. Th
 Let $n$ be a positive integer. A **vector** with $n$ entries is a list of $n$ real numbers $v_1, \dots, v_n$, written as a column. The number $v_i$ is the entry $i$ of the vector. Two vectors with $n$ entries are equal when their entries are equal in each place. The set of all vectors with $n$ entries is $\mathbb{R}^n$.
 :::
 
+In the Lean library of this book a vector with $n$ entries is a function from the $n$ places $0, 1, \dots, n - 1$ to the real numbers. Lean counts the places from 0, and the book counts them from 1.
+
+::: lean def:vector
+:::
+
 In this chapter vectors are bold letters, $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$, and numbers are plain letters. In running text we save space and write the column $\mathbf{v}$ above as $\mathbf{v} = (3, 2)$. The round brackets still mean a column.
 
 ## The two views

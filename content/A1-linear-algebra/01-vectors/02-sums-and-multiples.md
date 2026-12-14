@@ -54,6 +54,11 @@ Let $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$ be vectors in $\mathbb{R}^n$ and le
 Two vectors are equal when their entries are equal in each place (@def:vector), so we compare entry $i$ of the two sides, for each $i$ from 1 to $n$. For rule 1, entry $i$ of $\mathbf{u} + \mathbf{v}$ is $u_i + v_i$ and entry $i$ of $\mathbf{v} + \mathbf{u}$ is $v_i + u_i$; these are equal because the addition of real numbers is commutative. For rule 7, entry $i$ of $c(\mathbf{u} + \mathbf{v})$ is $c(u_i + v_i)$, and entry $i$ of $c\mathbf{u} + c\mathbf{v}$ is $c u_i + c v_i$; these are equal by the distributive law of real numbers. The other six rules work in the same way, each with one rule of real numbers in each entry. Rule 2 uses the associativity of addition, rule 3 uses $v_i + 0 = v_i$, and rule 4 uses $v_i + (-v_i) = 0$. Rule 5 uses $1 \cdot v_i = v_i$, rule 6 uses the associativity of multiplication, and rule 8 uses the distributive law $(c + d)v_i = c v_i + d v_i$.
 :::
 
+Lean checks the eight rules in one statement, joined by the sign $\land$ for "and":
+
+::: lean prop:vector-arithmetic
+:::
+
 Rule 1 is the parallelogram of @fig:vector-sum-parallelogram: the two routes around it end at the same point. Rule 7 says that if you stretch a parallelogram by $c$, its diagonal stretches by $c$ too.
 
 ::: pitfall

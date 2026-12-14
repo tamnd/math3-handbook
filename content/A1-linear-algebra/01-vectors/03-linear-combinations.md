@@ -27,6 +27,11 @@ Let $\mathbf{v}_1, \dots, \mathbf{v}_k$ be vectors in $\mathbb{R}^n$. Their **sp
 $$ \operatorname{span}(\mathbf{v}_1, \dots, \mathbf{v}_k) = \{\, c_1\mathbf{v}_1 + \dots + c_k\mathbf{v}_k : c_1, \dots, c_k \in \mathbb{R} \,\}. $$
 :::
 
+In Lean the span is the set of the vectors $\mathbf{x}$ for which some list of numbers $c$ gives the combination $\mathbf{x}$:
+
+::: lean def:span
+:::
+
 The computation above shows that $\operatorname{span}((2, 1), (1, 3)) = \mathbb{R}^2$.
 
 ::: example ex:span-of-one-vector (The span of one vector)
