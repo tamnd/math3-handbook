@@ -6,7 +6,7 @@ This book is about the numbers up to 100. Read it with an adult at first. The ad
 
 ## Why read it
 
-You will learn to count anything you see, and to read and write numbers up to 100. You will add and subtract small numbers in your head. All of mathematics starts here.
+You will learn to count anything you see, and to read and write numbers up to 100. You will add and subtract small numbers in your head. Every later book in this series builds on these skills.
 
 When you finish the book, you can count, read, write and compare any number up to 100. You know every sum and every difference within 20 without counting on your fingers.
 

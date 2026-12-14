@@ -95,7 +95,7 @@ msc: [97F]
 status: planned
 ```
 
-**Why read it.** You will learn to count anything you see, and to read and write numbers up to 100. You will add and subtract small numbers in your head. All of mathematics starts here.
+**Why read it.** You will learn to count anything you see, and to read and write numbers up to 100. You will add and subtract small numbers in your head. Every later book in this series builds on these skills.
 
 **Milestone.** You can count, read, write and compare any number up to 100, and you know every sum and difference within 20 without counting on your fingers.
 
