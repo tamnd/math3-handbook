@@ -67,12 +67,14 @@ A reading prerequisite does not always mean a Lean import. The school volumes, f
 
 | Code | Check | Level |
 | --- | --- | --- |
-| L001 | Each formal statement has a tie in `book.json` or a reason `lean="none: ..."` | fault |
-| L002 | Each tie points to a label that exists, of a matching kind | fault |
+| L001 | Each formal statement has a tie in `book.json` or a reason `lean="none: ..."` | warning when there is neither; fault for an empty reason, or a tie and a reason |
+| L002 | Each tie points to a label that exists, of a matching kind | warning when the label does not exist; fault for the wrong kind or volume |
 | L003 | At the school and undergraduate levels, each tied declaration has a complete proof and only the three standard axioms | fault |
 | L004 | At the graduate and research levels, a statement-only tie (`def ... : Prop`) | warning |
 | L005 | `lean/book.json` comes from the commit pinned in `EDITION`, with the same Lean and Mathlib versions | fault |
 | L006 | The Lean boxes and the appendix "How to read Lean" match `book.json` and math3-lean | fault |
+
+Lean follows the text: a writer writes the text, and a Lean follower adds the ties later. So a formal statement with no tie yet is a warning (L001), not a fault, and so is a tie whose label the text does not have yet (L002).
 
 The same table is in [quality.md](quality.md), section 1.
 
