@@ -4,7 +4,7 @@ This file is the plan of the two pilot volumes. It decides, for A1 Linear Algebr
 
 ## 1. Summary of the decisions
 
-- A1 has 14 chapters in 5 parts, 414 pages of chapters and 86 pages of front and back matter, 500 pages in total.
+- A1 has 14 chapters in 5 parts, 424 pages of chapters and 86 pages of front and back matter, 510 pages in total.
 - A2 has 14 chapters in 5 parts, 372 pages of chapters and 78 pages of front and back matter, 450 pages in total.
 - A1 has one formal prerequisite, S24 Precalculus (`prerequisites: [S24]` in `volume.yaml`), a reading prerequisite with no Lean import ([lean.md](../lean.md)). F1 Proofs is its companion: the introduction says which chapters of F1 each chapter of A1 uses, and concept references point to F1. A2 has the prerequisites A1 and N1; F1 comes with N1, which needs it. A2 is written before F1 and N1, so its references to them are open promises (C009) until phase 2 releases them, as for A1.
 - Applications are inside the chapters that teach the tool they use, and two chapters are applications from start to end: A1.C9 (Markov chains, graphs and differential equations, after eigenvalues) and A1.C14 (data and principal component analysis, after the SVD).
@@ -70,7 +70,7 @@ Formal prerequisites: S24 Precalculus only (`prerequisites: [S24]`), with no Lea
 | Part | Chapter | Title | Folder | Pages |
 | --- | --- | --- | --- | --- |
 | I Vectors and systems | C1 | Vectors | `01-vectors` | 26 |
-| | C2 | Systems of linear equations | `02-systems` | 32 |
+| | C2 | Systems of linear equations | `02-systems` | 42 |
 | | C3 | Matrices | `03-matrices` | 30 |
 | II Spaces and maps | C4 | Vector spaces and subspaces | `04-spaces` | 26 |
 | | C5 | Bases and dimension | `05-dimension` | 32 |
@@ -83,15 +83,15 @@ Formal prerequisites: S24 Precalculus only (`prerequisites: [S24]`), with no Lea
 | V Symmetric matrices and the SVD | C12 | Symmetric matrices and the spectral theorem | `12-symmetric` | 30 |
 | | C13 | The singular value decomposition | `13-svd` | 30 |
 | | C14 | Data and principal components | `14-data-pca` | 24 |
-| | | Chapters | | 414 |
+| | | Chapters | | 424 |
 | Front and back | | Title, contents, introduction with the F1 table, reading paths, how to use the book | | 14 |
 | | | How to read Lean | | 8 |
 | | | Solutions of ★ and ★★ exercises, hints of ★★★ | | 36 |
 | | | Formal statements appendix | | 12 |
 | | | Notation, bibliography, index | | 16 |
-| | | Volume | | 500 |
+| | | Volume | | 510 |
 
-The four parts in order of size: Part III (94 pages) and Part II (92) carry the core theory; Part I (88) is concrete; Part V (84) is the summit and its uses; Part IV (56) is short because the spectral theory of Part V uses its tools at once. The application table of section 4.6 shows where each application sits.
+The parts in order of size: Part I (98 pages) is concrete and holds the sample chapter; Part III (94) and Part II (92) carry the core theory; Part V (84) is the summit and its uses; Part IV (56) is short because the spectral theory of Part V uses its tools at once. The application table of section 4.6 shows where each application sits.
 
 ### 4.5 The chapters of A1
 
@@ -112,7 +112,7 @@ The four parts in order of size: Part III (94 pages) and Part II (92) carry the 
 - Sources: `strang2023` (Chapter 1), `hefferon2020` (One.II), `axler2024` (Chapter 1 for R^n), `crowe1967` (history of vector analysis: Hamilton 1843, Grassmann 1844, Gibbs and Heaviside in the 1880s).
 - Lean: own `Math3.A1.Vec n := Fin n → ℝ` (abbrev) with the dot product `dotProduct` of Mathlib (root, `Data/Matrix/Mul.lean`) and own `Math3.A1.length v := Real.sqrt (v ⬝ᵥ v)`, proven equal to the norm of the same vector in `EuclideanSpace ℝ (Fin n)` through `EuclideanSpace.inner_eq_star_dotProduct` and `WithLp.toLp` **(verify: a structure constructor, which grep for `def` does not find)**. The sup norm that Mathlib puts on `Fin n → ℝ` is never used in A1; the "How to read Lean" appendix explains why. Ties: `def:span` to `Submodule.span` with `Submodule.mem_span_range_iff_exists_fun`; `thm:cauchy-schwarz` to `abs_real_inner_le_norm` (equality case from `norm_inner_eq_norm_iff`); `thm:triangle-inequality` to `norm_add_le`; `prop:parallelogram-law` to `norm_add_sq_real` and `norm_sub_sq_real`; `prop:cross-orthogonal` to `dot_self_cross` and `cross_anticomm`; `prop:triple-product` to `triple_product_eq_det`. `def:angle` is own, tied to `InnerProductGeometry.angle`.
 
-**A1.C2 Systems of linear equations.** Folder `02-systems`, 32 pages. Lean module `Math3/A1/Ch02Systems.lean`. This is the sample chapter of v0.3.0 (15_first_milestones.md).
+**A1.C2 Systems of linear equations.** Folder `02-systems`, 42 pages (the plan gave 32; the written chapter has 42 in the PDF, and the budget was raised to keep it whole; `volume.yaml` and the roadmap keep 500 pages for the volume until the review of section 9). Lean module `Math3/A1/Ch02Systems.lean`. This is the sample chapter of v0.3.0 (15_first_milestones.md).
 
 - 2.1 Two pictures (`two-pictures`): the row picture (lines and planes that meet) and the column picture (a combination of columns that reaches **b**) of one system.
 - 2.2 Elimination (`elimination`): the three row operations, why they do not change the solution set, and back substitution on a triangular system.
@@ -782,7 +782,7 @@ Each item below is a question that the named chapter must answer with a yes befo
 - The whole pipeline runs on one chapter: Markdown with directives, `mhb build` to PDF, EPUB and web pages, the figures from `figs/A1/` that import `examples/A1/`, the Go listings from region markers with their tests, `mhb check` with no errors, the Lean module with zero `sorry`, and `bookexport` into `book.json` with the Lean statements shown on the web page.
 - D7 works: the own `rref` and `RowOp` are tied to Mathlib, and the tie is printed in the text from `book.json`, not by hand (R3).
 - The label `thm:rank-nullity` is on the page `/A1/02-systems/row-reduction/` of D17 and the anchor resolves.
-- The budget holds: the chapter is within 10 percent of 32 pages in the PDF (D14, R8), and the figure count passes F004.
+- The budget holds: the chapter is within 10 percent of 42 pages in the PDF (D14, R8), and the figure count passes F004.
 - The cost of Lean is measured: hours of the Lean agent and of review, lines of Lean, and the build time of the module on server3. This is the issue "Measure the cost of Lean" of 15_first_milestones.md, and its numbers correct section 6.3 (R2).
 - The Mathlib names are checked by the tool, not by grep: `bookexport --mathlib-names` lists every Mathlib name used in the text and fails if one does not resolve in the pinned Mathlib.
 

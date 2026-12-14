@@ -39,9 +39,10 @@ def tikz() -> str:
         q = (p[0] + A2[0], p[1] + A2[1])
         out.append(f"\\draw[accent, {VECTOR}, {ARROW}] {pt(p)} -- {pt(q)};")
         mid = ((p[0] + q[0]) / 2, (p[1] + q[1]) / 2)
-        out.append(f"\\node[accent, above right, font=\\small] at {pt(mid)} {{$\\mathbf{{a}}_2$}};")
+        out.append(f"\\node[accent, below left, font=\\small] at {pt(mid)} {{$\\mathbf{{a}}_2$}};")
         p = q
     out.append(f"\\draw[ink, {VECTOR}, {ARROW}] (0,0) -- {pt(B)};")
-    out.append(f"\\node[ink, above, font=\\small] at {pt(B)} {{$\\mathbf{{b}} = ({B[0]}, {B[1]})$}};")
+    # to the right of the tip, clear of the y axis and its tick labels
+    out.append(f"\\node[ink, anchor=west, font=\\small] at ({B[0] + 0.3},{B[1]}) {{$\\mathbf{{b}} = ({B[0]}, {B[1]})$}};")
     out.append("\\end{scope}")
     return "\n".join(out)
