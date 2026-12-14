@@ -50,7 +50,7 @@ The rules for sums hold part by part. The other rules for products are longer co
 ::: lean prop:cx-rules
 :::
 
-The rules have a large consequence. Each identity of algebra that is proved from these rules alone also holds for complex numbers. Examples are $(z + w)^2 = z^2 + 2zw + w^2$, $(z + w)(z - w) = z^2 - w^2$ and the expansion of $(z + w)^3$. So the computation of Bombelli in Section 1 is a correct computation with complex numbers. In our notation $\sqrt{-1}$ is $i$ and $\sqrt{-121}$ is $11i$, and
+The rules have a large consequence. Each identity of algebra that is proved only from these rules also holds for complex numbers. Examples are $(z + w)^2 = z^2 + 2zw + w^2$, $(z + w)(z - w) = z^2 - w^2$ and the expansion of $(z + w)^3$. So the computation of Bombelli in Section 1 is a correct computation with complex numbers. In our notation $\sqrt{-1}$ is $i$ and $\sqrt{-121}$ is $11i$, and
 $$ (2 + i)^3 = (2 + i)^2 (2 + i) = (3 + 4i)(2 + i) = 6 + 3i + 8i + 4i^2 = 2 + 11i. $$
 
 ## Powers of i
