@@ -1,0 +1,5 @@
+title: "Vectors in space"
+budget: 26
+concepts: [right-handed-system, skew-lines]
+figures: [s23-space-opening, s23-space-axes, s23-space-box, s23-space-diagonal, s23-space-cube-angle, s23-space-face-diagonals, s23-space-line, s23-space-skew, s23-space-plane-normal, s23-space-plane-intercepts, s23-space-line-plane, s23-space-plane-distance]
+sources: [crowe1967, stillwell2010, gelfand1990, strang2016, hefferon2020]

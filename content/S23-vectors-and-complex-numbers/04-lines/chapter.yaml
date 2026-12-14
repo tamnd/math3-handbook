@@ -1,0 +1,5 @@
+title: "Lines in vector form"
+budget: 26
+concepts: [direction-vector, parametric-equations]
+figures: [s23-line-opening, s23-line-vector-form, s23-line-two-points, s23-line-same-line, s23-line-normal, s23-line-normal-equation, s23-line-angle, s23-line-three-cases, s23-line-meet, s23-line-foot, s23-line-distance, s23-line-lighthouse]
+sources: [stillwell2010, crowe1967, gelfand1990, strang2016, rusczyk2009, coxeter1967]
