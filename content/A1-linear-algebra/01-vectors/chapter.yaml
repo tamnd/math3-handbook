@@ -1,5 +1,5 @@
 title: Vectors
-budget: 26
+budget: 32
 concepts: [vector, zero-vector, scalar-multiple, linear-combination, span, dot-product, vector-length, unit-vector, angle, orthogonal, line, plane, normal-vector, cross-product, triple-product]
 figures: [a1-vectors-opening, a1-parallelogram, a1-scalar-multiples, a1-grid-of-combinations, a1-span-line-plane, a1-three-vectors, a1-arrow-in-space, a1-dot-projection, a1-cauchy-schwarz, a1-angle-cosine, a1-triangle-inequality, a1-parallelogram-law, a1-line-parametric, a1-plane-normal, a1-point-plane-distance, a1-cross-area, a1-triple-product, a1-r4-data-vector]
 sources: [strang2023, hefferon2020, axler2024, crowe1967, steele2004, heath1921]
