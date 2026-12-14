@@ -1,12 +1,12 @@
 # The pins of this edition of the handbook (docs/plan/12_workflow.md, section 1).
 # A change of a pin is its own pull request, with the result of `mhb check` against the new pin.
 
-# The formal source. The Lean fields stay `pending` until math3-lean has its first release.
+# The formal source: the release of math3-lean that lean/book.json comes from.
 lean_repo: tamnd/math3-lean
-lean_commit: pending             # a full commit hash of main of math3-lean
-lean_tag: pending                # the tag of math3-lean at that commit, when there is one
-mathlib_tag: pending
-lean_toolchain: pending
+lean_commit: 12b45a24345e6423e212aae7b8a54177250c15ea  # a full commit hash of main of math3-lean
+lean_tag: v0.2.0                # the tag of math3-lean at that commit, when there is one
+mathlib_tag: v4.36.0
+lean_toolchain: leanprover/lean4:v4.36.0
 
 # The tooling. mhb warns when its version differs from agent_version.
 agent_repo: tamnd/math3-agent
