@@ -49,7 +49,7 @@
   prerequisites: [vector]
   first_met: S23/03-dot-product
   mathlib: dotProduct
-- id: length
+- id: vector-length
   term:
     en: length
   forms:
@@ -63,14 +63,14 @@
   forms:
     en: [unit vectors]
   home: A1/01-vectors/04-dot-product
-  prerequisites: [length]
+  prerequisites: [vector-length]
 - id: angle
   term:
     en: angle
   forms:
     en: [angles]
   home: A1/01-vectors/04-dot-product
-  prerequisites: [dot-product, length]
+  prerequisites: [dot-product, vector-length]
   lean: Math3.A1.angle
   mathlib: InnerProductGeometry.angle
 - id: orthogonal
@@ -106,7 +106,7 @@
   forms:
     en: [cross products]
   home: A1/01-vectors/06-cross-product
-  prerequisites: [vector, length, orthogonal]
+  prerequisites: [vector, vector-length, orthogonal]
   mathlib: crossProduct
 - id: triple-product
   term:

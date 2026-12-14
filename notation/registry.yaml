@@ -84,7 +84,7 @@ symbols:
     volume: A1
   - latex: '\lVert . \rVert'
     meaning: the length of a vector
-    concept: length
+    concept: vector-length
     volume: A1
   - latex: '. \times .'
     meaning: the cross product of two vectors in R^3
