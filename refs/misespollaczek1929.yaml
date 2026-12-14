@@ -1,0 +1,12 @@
+key: misespollaczek1929
+type: article
+authors: [Richard von Mises, Hilda Pollaczek-Geiringer]
+title: Praktische Verfahren der Gleichungsauflösung
+journal: Zeitschrift für Angewandte Mathematik und Mechanik
+volume: 9
+number: 1
+year: 1929
+pages: 58-77
+doi: 10.1002/zamm.19290090105
+open: false
+note: Practical methods to solve equations, among them the iteration of a matrix on a vector that finds the eigenvalue of largest size, the power method of Section 8.8.

@@ -1,0 +1,12 @@
+key: gershgorin1931
+type: article
+authors: [Semyon Gershgorin]
+title: Über die Abgrenzung der Eigenwerte einer Matrix
+journal: Izvestiya Akademii Nauk SSSR, Otdelenie Matematicheskikh i Estestvennykh Nauk
+volume: 6
+year: 1931
+pages: 749-754
+url: https://www.mathnet.ru/eng/im5235
+open: true
+note: The disc theorem of the exercise exr:eig-gershgorin, in German. Math-Net.Ru gives the full text; "volume" here is the issue number 6 of the seventh series.
+accessed: 2026-12-15

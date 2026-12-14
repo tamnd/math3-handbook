@@ -868,3 +868,72 @@
     en: [Householder reflections]
   home: A1/10-orthogonality/07-householder
   prerequisites: [orthogonal-matrix, projection-matrix]
+- id: eigenvector
+  term:
+    en: eigenvector
+  forms:
+    en: [eigenvectors]
+  home: A1/08-eigenvalues/01-eigenvectors
+  prerequisites: [matrix-vector-product, scalar-multiple]
+  lean: Math3.A1.HasEigenvector
+  mathlib: Module.End.HasEigenvector
+- id: eigenvalue
+  term:
+    en: eigenvalue
+  forms:
+    en: [eigenvalues]
+  home: A1/08-eigenvalues/01-eigenvectors
+  prerequisites: [eigenvector]
+  lean: Math3.A1.HasEigenvalue
+  mathlib: Module.End.HasEigenvalue
+- id: characteristic-polynomial
+  term:
+    en: characteristic polynomial
+  forms:
+    en: [characteristic polynomials]
+  home: A1/08-eigenvalues/02-characteristic-polynomial
+  prerequisites: [eigenvalue, determinant]
+  lean: Math3.A1.charpoly
+  mathlib: Matrix.charpoly
+- id: trace
+  term:
+    en: trace
+  forms:
+    en: [traces]
+  home: A1/08-eigenvalues/02-characteristic-polynomial
+  prerequisites: [matrix]
+  lean: Math3.A1.trace
+  mathlib: Matrix.trace
+- id: eigenspace
+  term:
+    en: eigenspace
+  forms:
+    en: [eigenspaces]
+  home: A1/08-eigenvalues/03-eigenspaces
+  prerequisites: [eigenvalue, null-space, subspace]
+  lean: Math3.A1.eigenspace
+  mathlib: Module.End.eigenspace
+- id: diagonalizable
+  term:
+    en: diagonalizable
+  forms:
+    en: [diagonalizable matrix, diagonalizable matrices, diagonalize, diagonalization]
+  home: A1/08-eigenvalues/04-diagonalization
+  prerequisites: [eigenvector, basis, inverse-matrix]
+  lean: Math3.A1.Diagonalizable
+- id: algebraic-multiplicity
+  term:
+    en: algebraic multiplicity
+  forms:
+    en: [algebraic multiplicities]
+  home: A1/08-eigenvalues/05-multiplicities
+  prerequisites: [characteristic-polynomial]
+  lean: Math3.A1.algMult
+- id: geometric-multiplicity
+  term:
+    en: geometric multiplicity
+  forms:
+    en: [geometric multiplicities]
+  home: A1/08-eigenvalues/05-multiplicities
+  prerequisites: [eigenspace, dimension]
+  lean: Math3.A1.geomMult
