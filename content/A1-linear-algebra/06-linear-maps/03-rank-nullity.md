@@ -87,6 +87,11 @@ We did not construct the polynomial. Uniqueness, which was easy to prove, gave e
 The rank-nullity theorem counts the dimension of the domain, not of the target. For $T \colon \mathbb{R}^2 \to \mathbb{R}^5$ the rank is at most 2, and $\dim \ker T + \dim \operatorname{im} T = 2$, not 5.
 :::
 
+In the Lean library of this book, the rank-nullity theorem of Chapter 2 for a matrix is the theorem `Math3.A1.rank_add_finrank_ker`, and the theorem of this section for a linear map comes from Mathlib's `LinearMap.finrank_range_add_finrank_ker`. Each of the two Lean theorems names the other in its docstring.
+
+::: lean thm:rank-nullity-maps
+:::
+
 ::: check chk:rank-nullity
 1. A linear map $T \colon \mathbb{R}^5 \to \mathbb{R}^3$ is surjective. What is the dimension of its kernel?
 2. Can a linear map of $\mathcal{P}_4$ to $\mathbb{R}^{2 \times 2}$ be injective?

@@ -183,6 +183,11 @@ The columns of $[T]_{\mathcal{C}\mathcal{B}}$ are the coordinates of the images 
 A basis is a list, and its order matters. If we exchange two vectors of $\mathcal{B}$, two columns of the matrix change places. If we exchange two vectors of $\mathcal{C}$, two rows change places.
 :::
 
+The Lean library of this book defines the standard matrix `matrixOf T` by its columns $T\mathbf{e}_j$ and proves @thm:matrix-of-map. It also proves that `matrixOf` agrees with Mathlib's `LinearMap.toMatrix'`. The matrix in two bases is `matrixIn`, and it agrees with Mathlib's `LinearMap.toMatrix`. With these bridges, @prop:matrix-coordinates and @thm:composition-matrix follow from Mathlib's theorems about `toMatrix`.
+
+::: lean thm:matrix-of-map
+:::
+
 ::: check chk:matrix-of-a-map
 1. Find the standard matrix of the reflection $(x, y) \mapsto (y, x)$ and of the map $(x, y, z) \mapsto (z, x)$.
 2. Find the matrix of $T(a + bx + cx^2) = (a + b,\ b + 2c)$ of @ex:map-from-basis in the basis $1, x, x^2$ and the standard basis of $\mathbb{R}^2$.

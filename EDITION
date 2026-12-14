@@ -1,10 +1,10 @@
 # The pins of this edition of the handbook (docs/plan/12_workflow.md, section 1).
 # A change of a pin is its own pull request, with the result of `mhb check` against the new pin.
 
-# The formal source: the release of math3-lean that lean/book.json comes from.
+# The formal source: the commit of math3-lean that lean/book.json comes from.
 lean_repo: tamnd/math3-lean
-lean_commit: 12b45a24345e6423e212aae7b8a54177250c15ea  # a full commit hash of main of math3-lean
-lean_tag: v0.2.0                # the tag of math3-lean at that commit, when there is one
+lean_commit: 2ccd6be64d72b55e57aba78b05dcf7e9c8f73fa2  # a full commit hash of main of math3-lean
+lean_tag: none                  # the tag of math3-lean at that commit, when there is one
 mathlib_tag: v4.36.0
 lean_toolchain: leanprover/lean4:v4.36.0
 

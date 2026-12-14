@@ -83,6 +83,11 @@ The kernel and the image live in different spaces. For $T \colon \mathbb{R}^3 \t
 The kernel $\{\mathbf{0}\}$ is not empty: it contains the zero vector. Each kernel and each image is a subspace and so contains $\mathbf{0}$. A kernel is never the empty set.
 :::
 
+The Lean library of this book defines the kernel and the image as sets, proves that they are Mathlib's `LinearMap.ker` and `LinearMap.range`, and proves @prop:kernel-image-subspaces and @prop:kernel-injective.
+
+::: lean def:kernel
+:::
+
 ::: check chk:kernel-and-image
 1. Find the kernel and the image of the map $(x, y, z) \mapsto (x - y, y - z)$ of $\mathbb{R}^3$ to $\mathbb{R}^2$.
 2. Is the map $p \mapsto (p(0), p(1))$ of $\mathcal{P}_2$ to $\mathbb{R}^2$ injective? Is it surjective?

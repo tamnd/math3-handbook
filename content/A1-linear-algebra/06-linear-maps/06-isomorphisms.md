@@ -81,6 +81,11 @@ To show that a matrix is invertible, it is enough to check any one of the seven 
 The columns $(1, 2, 3)$, $(0, 1, 4)$ and $(5, 6, 0)$ span $\mathbb{R}^3$ exactly when they are independent. Elimination on the matrix with these columns gives three pivots, so the rank is 3, and by @thm:invertible-matrix the columns are a basis of $\mathbb{R}^3$. We did not need to show separately that they span $\mathbb{R}^3$.
 :::
 
+In the Lean library of this book the invertible matrix theorem is one statement of Mathlib's `TFAE` form, a list of seven propositions that are all equivalent. Its proof uses the four statements of Chapter 3 that the library has already proved, together with Mathlib's results on the rank and the columns of a matrix.
+
+::: lean thm:invertible-matrix
+:::
+
 ::: check chk:isomorphisms
 1. Which of these spaces are isomorphic: $\mathbb{R}^6$, $\mathcal{P}_5$, $\mathcal{P}_6$, $\mathbb{R}^{2 \times 3}$, $\mathbb{R}^{3 \times 3}$?
 2. Show that $(x, y) \mapsto (x + y,\ x - y)$ is an isomorphism of $\mathbb{R}^2$, and find its inverse.

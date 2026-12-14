@@ -16,3 +16,4 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 - README and CONTRIBUTING describe the self-learner who studies with others, and say that the repositories are public and open to issues. `refs/README.md` has the rules for sources.
 - `EDITION` pins math3-lean v0.2.0 (commit `12b45a24345e6423e212aae7b8a54177250c15ea`), Lean `leanprover/lean4:v4.36.0` and Mathlib `v4.36.0`, and `lean/book.json` is the `book.json` of that release.
+- A1 Chapter 6 has its `::: lean` boxes. `EDITION` pins math3-lean main at `2ccd6be64d72b55e57aba78b05dcf7e9c8f73fa2`, which adds the 30 ties of the chapter, and `lean/book.json` is the export of that commit.

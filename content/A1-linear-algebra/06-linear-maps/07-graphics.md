@@ -185,6 +185,11 @@ The order of the factors matters. Rotating about the origin and then translating
 The division by $w$ is not a matrix product, so it comes last, after all products. A point with $w = 0$ is a direction and has no place on the screen. A point with $w < 0$ after the projection lies behind the eye. Its division by $w$ gives a point on the screen, but a wrong one, so a renderer must remove it first.
 :::
 
+The Lean library of this book writes homogeneous coordinates with the index type `Fin n ⊕ Unit`, so the extra coordinate has its own index, and it builds the matrix of @prop:affine-matrix from four blocks with Mathlib's `Matrix.fromBlocks`. The two statements of the proposition then follow from the rules for products of blocks.
+
+::: lean prop:affine-matrix
+:::
+
 ::: check chk:graphics
 1. Write the $3 \times 3$ matrix of the translation of the plane by $(-1, 3)$, and apply it to the point $(2, 2)$.
 2. Find the matrix of the rotation of the plane by $180^\circ$ about the point $(1, 1)$.
