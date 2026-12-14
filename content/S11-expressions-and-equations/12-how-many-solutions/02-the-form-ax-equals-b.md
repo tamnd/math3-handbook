@@ -32,6 +32,9 @@ Let $a$ and $b$ be numbers.
 (c) Let $a = 0$ and $b = 0$. For every number $x$, the left side is $0 \cdot x = 0$, and the right side is $0$. So the sentence is true for every number, and the equation is an identity.
 :::
 
+::: lean thm:how-ax-b
+:::
+
 The three parts cover all pairs of numbers $a$ and $b$: either $a \ne 0$, or $a = 0$, and then either $b \ne 0$ or $b = 0$. @fig:how-decide puts the two questions in order.
 
 ::: figure fig:how-decide {fig=s11-how-decide width=0.7}

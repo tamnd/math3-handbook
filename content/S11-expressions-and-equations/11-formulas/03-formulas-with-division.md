@@ -30,6 +30,9 @@ Let $d$, $v$, $t$ be numbers with $t \ne 0$ and $v \ne 0$. Then $v = \frac{d}{t}
 Suppose that $v = \frac{d}{t}$. Multiply both sides by $t$: $vt = d$. Divide both sides by $v$, which is allowed because $v \ne 0$: $t = \frac{d}{v}$. Now suppose that $t = \frac{d}{v}$. Multiply both sides by $v$: $tv = d$. Divide both sides by $t$, which is allowed because $t \ne 0$: $v = \frac{d}{t}$.
 :::
 
+::: lean prop:for-divide-subject
+:::
+
 ## A memory aid
 
 Many learners draw the triangle of @fig:for-triangle. Cover the letter that you want. The other two letters show the formula: side by side means multiply, one above the other means divide.

@@ -46,6 +46,9 @@ Think of a number, double it, add 6, halve the result, and take away the number 
 Call the starting number $n$. Doubling gives two boxes, $2n$. Adding 6 gives two boxes and six units, $2n + 6$. Halving cuts the two boxes into one box and the six units into three units, so we have $n + 3$. Taking away the box that holds the starting number leaves the three units. At no step did we use which number is in the box, so the answer is 3 for every number.
 :::
 
+::: lean prop:let-trick
+:::
+
 The proof does what the table could not do. The table checks six numbers. The proof uses a letter for any number, so it checks all numbers at once.
 
 ::: pitfall pit:let-fruit (A letter is a number, not a thing)

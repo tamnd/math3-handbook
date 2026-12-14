@@ -25,6 +25,9 @@ The sentence $a < b$ says the same as $b > a$. You can read an inequality from e
 An **inequality** is a sentence in which two expressions are joined by one of the signs $<$, $>$, $\le$ or $\ge$. A number is a solution of an inequality when the sentence is true for that number. The [[solution-set]] of an inequality is the set of all its solutions.
 :::
 
+::: lean def:ine-inequality
+:::
+
 So "$2x + 3 < 11$" is an inequality in $x$. It is true for $x = 3$ and false for $x = 5$. The height rule of @fig:ine-opening is the inequality $h \ge 120$.
 
 ## Solution sets are rays

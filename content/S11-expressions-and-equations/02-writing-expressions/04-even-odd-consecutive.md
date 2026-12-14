@@ -39,6 +39,9 @@ If you add two odd numbers, the sum is even.
 The two odd numbers can be different, so we give them two letters. Write the first as $2a + 1$ and the second as $2b + 1$, where $a$ and $b$ are integers. The sum is $2a + 1 + 2b + 1$. The two pairs of counters give $2a + 2b$, and the two single counters make one more pair, 2. So the sum is $2a + 2b + 2$, which is $2(a + b + 1)$. The number $a + b + 1$ is an integer, so the sum is 2 times an integer. That is, the sum is even.
 :::
 
+::: lean prop:wri-odd-sum
+:::
+
 ::: pitfall pit:wri-one-letter (One letter for two numbers)
 Some learners write both odd numbers as $2n + 1$. Then the sum is $(2n + 1) + (2n + 1) = 4n + 2$. This shows that an odd number plus the same odd number is even, such as $7 + 7$. It says nothing about $7 + 5$. Give a new letter to each number that can change on its own.
 :::
@@ -63,6 +66,9 @@ The sum of three consecutive integers is 3 times the middle one. So the sum is a
 
 ::: proof
 Call the first integer $n$. Then the three integers are $n$, $n + 1$ and $n + 2$, and their sum is $n + (n + 1) + (n + 2)$. Move 1 from the last number to the first number, as in @fig:wri-consecutive. Each of the three numbers becomes $n + 1$, and the sum does not change. So the sum is $3(n + 1)$. The middle number is $n + 1$, so the sum is 3 times the middle one. Because $n + 1$ is an integer, the sum is a multiple of 3.
+:::
+
+::: lean prop:wri-three-consecutive
 :::
 
 ::: example ex:wri-middle (Five consecutive integers)

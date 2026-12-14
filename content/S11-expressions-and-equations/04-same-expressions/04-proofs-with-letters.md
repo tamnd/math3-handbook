@@ -48,6 +48,9 @@ For all numbers $a$ and $b$, $(a + b)^2 = a^2 + 2ab + b^2$.
 $(a + b)^2$ means $(a + b)(a + b)$. Use the distributive law for the first bracket: $(a + b)(a + b) = a(a + b) + b(a + b)$. Use it again for each part: $a(a + b) = a^2 + ab$ and $b(a + b) = ba + b^2$. Since $ba = ab$, the sum is $a^2 + ab + ab + b^2$. Collect the like terms $ab + ab = 2ab$ and you get $a^2 + 2ab + b^2$. Each step holds for all numbers, so the result holds for all numbers.
 :::
 
+::: lean prop:sam-square-of-sum
+:::
+
 @fig:sam-area-letters shows the proof for lengths $a$ and $b$. It is @fig:sam-square-sum with letters instead of numbers.
 
 ::: figure fig:sam-area-letters {fig=s11-sam-area-letters width=0.4}

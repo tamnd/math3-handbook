@@ -16,6 +16,9 @@ The table checks seven numbers. A move of a solution must keep the solutions for
 Two equations are **equivalent equations** if they have the same solution set.
 :::
 
+::: lean def:bal-equivalent-equations
+:::
+
 So $x + 2 = 5$ and $x = 3$ are equivalent, because both have the solution set $\{3\}$. Also $2x + 3 = 9$, $2x = 6$ and $x = 3$ are equivalent. A solution is a chain of equivalent equations. The chain ends at an equation such as $x = 3$, whose solution set you can read.
 
 Compare this with [[equivalent-expressions|equivalent expressions]]. Two expressions are equivalent when they have the same value for every number. Two equations are equivalent when they are true for the same numbers.
@@ -32,6 +35,9 @@ Let $A = B$ be an equation, and let $c$ be a number.
 (a) The equation $A + c = B + c$ has the same solution set as $A = B$.
 
 (b) If $c \ne 0$, the equation $c \cdot A = c \cdot B$ has the same solution set as $A = B$.
+:::
+
+::: lean thm:bal-moves
 :::
 
 To take away $c$ is to add $-c$, so part (a) also covers taking the same number away from both sides. To divide by $c$ is to multiply by $\frac{1}{c}$, so part (b) also covers dividing both sides by a number that is not $0$.

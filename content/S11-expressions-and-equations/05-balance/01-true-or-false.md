@@ -20,6 +20,9 @@ The two sides of $2x + 1 = 7$ for $x = 0$ to $5$. The sentence is true in the sh
 An **equation** is a sentence that says that two [[expression|expressions]] have the same value. A letter in the equation whose number we want to find is an **unknown**. A number is a **solution** of the equation if the sentence is true when you substitute the number for the unknown.
 :::
 
+::: lean def:bal-equation
+:::
+
 So $3$ is a solution of $2x + 1 = 7$, and $4$ is not. We also say that $3$ **solves** the equation. To solve an equation is to find all its solutions.
 
 When two numbers are not equal, we write the sign $\ne$ and read it "is not equal to". For example, $3 \cdot 4 \ne 13$, and for $x = 4$ the two sides of $2x + 1 = 7$ give $9 \ne 7$.

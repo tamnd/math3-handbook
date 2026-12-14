@@ -14,6 +14,9 @@ Every equation of this chapter has this form. We give it a name.
 A **linear equation** in the unknown $x$ is an equation of the form $ax + b = cx + d$, where $a$, $b$, $c$ and $d$ are numbers. We also call an equation linear when it takes this form after you simplify each side.
 :::
 
+::: lean def:bot-linear-equation
+:::
+
 The word "linear" comes from "line". In @sec:tables-and-graphs you see that each side of a linear equation gives a straight line on a graph.
 
 ::: example ex:bot-linear (Linear equations)
@@ -48,6 +51,9 @@ Let $a$, $b$, $c$, $d$ be numbers with $a \ne c$. Then the equation $ax + b = cx
 
 ::: proof
 We do the moves of the balance method with letters. Take $cx$ from both sides. You get $(a - c)x + b = d$, because $ax - cx = (a - c)x$. Take $b$ from both sides: $(a - c)x = d - b$. The number $a - c$ is not zero, so we may divide both sides by it: $x = \frac{d - b}{a - c}$. Each move gives an equivalent equation. So the first equation and the last one have the same solution set. The last equation has exactly one solution, so the first one has exactly one solution too.
+:::
+
+::: lean prop:bot-one-solution
 :::
 
 For $3x + 4 = x + 10$ the formula gives $x = \frac{10 - 4}{3 - 1} = \frac{6}{2} = 3$, which matches the balance. You do not need to learn the formula. It shows that the method always ends, and that the answer can be a fraction or a negative number.

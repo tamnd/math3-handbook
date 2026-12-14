@@ -8,6 +8,9 @@ A post office takes parcels in groups by mass. A parcel of more than $2$ kilogra
 A **double inequality** is a sentence of the form $a < x < b$, in which $x$ is between two numbers. It means that $a < x$ and $x < b$ are both true. Each of the two signs can also be $\le$. A number is a solution when it makes both parts true.
 :::
 
+::: lean def:ine-double
+:::
+
 The solution set of a double inequality is the set of numbers that are in two rays at the same time. @fig:ine-double shows $-2 < x \le 3$. The first ray holds the numbers greater than $-2$. The second ray holds the numbers up to $3$. The numbers in both rays make a segment.
 
 ::: figure fig:ine-double {fig=s11-ine-double width=0.7}

@@ -18,6 +18,9 @@ Let $a$, $b$, $c$ and $d$ be numbers. Suppose that $ax + b$ and $cx + d$ have th
 At $x = 0$ the first expression is $a \cdot 0 + b = b$ and the second one is $d$. They agree, so $b = d$. At $x = 1$ the values are $a + b$ and $c + d$. They agree, so $a + b = c + d$. Since $b = d$, we take the same number from both sides and get $a = c$. The two expressions have the same coefficient and the same number term, so they are the same expression. They have the same value for every $x$.
 :::
 
+::: lean prop:sam-two-values
+:::
+
 @fig:sam-curve gives a picture of the proposition. Only one straight line goes through two points. The picture is not a proof, but it shows why two points fix a line.
 
 ::: figure fig:sam-curve {fig=s11-sam-curve width=0.5}

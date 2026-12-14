@@ -32,6 +32,9 @@ $$
 To subtract $a$ is to add $-a$. So $(x + a) - a = x + (a + (-a)) = x + 0 = x$. In the same way, $(x - a) + a = x + ((-a) + a) = x + 0 = x$. To divide by $a$ is to multiply by $\frac{1}{a}$, and this number exists because $a \ne 0$. So $(x \cdot a) \div a = x \cdot (a \cdot \frac{1}{a}) = x \cdot 1 = x$. In the same way, $(x \div a) \cdot a = x \cdot (\frac{1}{a} \cdot a) = x \cdot 1 = x$.
 :::
 
+::: lean prop:und-undo
+:::
+
 ## Equations with one step
 
 An [[equation]] such as $x + 7 = 12$ says that one step was done to the [[unknown]]: add 7. To find $x$, we undo the step. We do the inverse operation, subtract 7, on both sides. Chapter 5 proved that this move keeps the [[solution-set]] (@thm:bal-moves). So the new equation is one of the [[equivalent-equations]] of the first, and it has the same solution.

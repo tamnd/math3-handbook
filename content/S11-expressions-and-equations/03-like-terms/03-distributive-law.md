@@ -22,6 +22,9 @@ The cut of @fig:lik-mental works for all positive numbers, not for $6$, $40$ and
 For all numbers $a$, $b$ and $c$, we have $a(b + c) = ab + ac$.
 :::
 
+::: lean prop:lik-distributive
+:::
+
 This rule is the **distributive law**. The factor $a$ in front of the bracket is shared out to each term inside the bracket. @fig:lik-area-law shows it as an area model.
 
 ::: figure fig:lik-area-law {fig=s11-lik-area-law width=0.55}

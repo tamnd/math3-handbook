@@ -16,6 +16,9 @@ An equation can have one solution, two, more, or none. To solve an equation is t
 The **solution set** of an equation is the set of all its solutions. We write a set with braces around a list of its members.
 :::
 
+::: lean def:bal-solution-set
+:::
+
 The solution set of $2x + 1 = 7$ is $\{3\}$, a set with one member. The solution set of $x^2 = 9$ is $\{-3, 3\}$. The order of the members in the braces does not matter, so $\{3, -3\}$ is the same set.
 
 A set can also have no members. We call it the empty set and write it as $\{\ \}$, a pair of braces with nothing inside. @fig:bal-sets marks four solution sets on number lines.
@@ -48,6 +51,9 @@ The equation $x + 1 = x$ has the solution set $\{\ \}$.
 Take any number $x$. The left side, $x + 1$, is $1$ more than the right side, $x$. Two numbers that differ by $1$ are not equal. So the sentence is false for every number, and no number is a solution.
 :::
 
+::: lean prop:bal-no-solution
+:::
+
 @fig:bal-never shows the two sides for some numbers. The left row is always $1$ ahead of the right row. On a scale, the left pan always has one more unit, so it always goes down.
 
 ::: figure fig:bal-never {fig=s11-bal-never width=0.75}
@@ -60,6 +66,9 @@ The equation $x^2 = 9$ has the solution set $\{-3, 3\}$.
 
 ::: proof
 First, $3^2 = 9$ and $(-3)^2 = 9$, so both numbers are solutions. Now we show that there are no other solutions. Take a number $x$ that is $0$ or more. If $x$ is more than $3$, then $x \cdot x$ is more than $3 \cdot 3 = 9$. If $x$ is less than $3$, then $x \cdot x$ is less than $9$. So $3$ is the only solution that is $0$ or more. A negative number $x$ has the same square as the positive number $-x$. So a negative solution $x$ makes $-x$ a positive solution, which must be $3$. Then $x = -3$.
+:::
+
+::: lean prop:bal-two-solutions
 :::
 
 ::: pitfall pit:bal-one-is-enough (Find all the solutions)

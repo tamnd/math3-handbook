@@ -62,6 +62,9 @@ Let $A = B$ be an equation. Every solution of $A = B$ is also a solution of $A^2
 Take a solution of $A = B$. For this number, $A$ and $B$ have the same value. The squares of two equal numbers are equal. So $A^2$ and $B^2$ have the same value for this number, and the number solves $A^2 = B^2$.
 :::
 
+::: lean prop:how-square-keeps
+:::
+
 The way back fails. From $A^2 = B^2$ you only know that $A = B$ or $A = -B$, because a number and its negative have the same square. The numbers with $A = -B$ are the new solutions. @fig:how-parabola shows this on graphs.
 
 ::: figure fig:how-parabola {fig=s11-how-parabola width=0.8}

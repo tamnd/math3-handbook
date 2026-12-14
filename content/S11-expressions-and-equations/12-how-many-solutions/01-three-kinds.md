@@ -52,6 +52,9 @@ A rectangle of height $2$ and width $x + 3$. Its area is $2(x + 3)$, and it is a
 An equation is an **identity** if every number is a solution of it. An equation is an identity exactly when its two sides are [[equivalent-expressions|equivalent expressions]].
 :::
 
+::: lean def:how-identity
+:::
+
 So $2(x + 3) = 2x + 6$ is an identity, and $x + x = 2x$ from Chapter 5 is an identity too. The solution set of an identity is the set of all numbers. To prove that an equation is an identity, change one side, step by step, into the other side with the laws of Chapter 3. Each step gives an equivalent expression.
 
 ::: example ex:how-identity-proof (An identity in named steps)

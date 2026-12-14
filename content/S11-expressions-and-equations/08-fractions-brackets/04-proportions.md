@@ -32,6 +32,9 @@ Let $a$, $b$, $c$ and $d$ be numbers with $b \ne 0$ and $d \ne 0$. Then $\frac{a
 Suppose that $\frac{a}{b} = \frac{c}{d}$. Multiply both sides by $bd$. On the left, $\frac{a}{b} \cdot bd = ad$, because $b$ cancels. On the right, $\frac{c}{d} \cdot bd = bc$, because $d$ cancels. So $ad = bc$. Now suppose that $ad = bc$. The number $bd$ is not 0, because $b \ne 0$ and $d \ne 0$. Divide both sides by $bd$. On the left you get $\frac{ad}{bd} = \frac{a}{b}$, and on the right $\frac{bc}{bd} = \frac{c}{d}$. So $\frac{a}{b} = \frac{c}{d}$.
 :::
 
+::: lean prop:fra-cross
+:::
+
 So cross-multiplication gives an [[equivalent-equations|equivalent equation]]. It is the same as clearing the fractions with the common multiple $bd$.
 
 ::: example ex:fra-syrup (A recipe)

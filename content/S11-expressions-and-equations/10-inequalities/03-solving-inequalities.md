@@ -8,6 +8,9 @@ Think of a number. Multiply it by $3$ and take away $4$. The result is less than
 A **linear inequality** in $x$ is an inequality whose two sides are [[linear-expression|linear expressions]] in $x$. To solve a linear inequality is to find its [[solution-set]].
 :::
 
+::: lean def:ine-linear
+:::
+
 So $3x - 4 < 11$, $-2x + 1 \ge 7$ and $5 - x \ge 2x + 8$ are linear inequalities. We solve them as we solve linear equations, with one more rule: a move by a negative number turns the sign.
 
 ::: example ex:ine-solve-1 (Solve $3x - 4 < 11$)

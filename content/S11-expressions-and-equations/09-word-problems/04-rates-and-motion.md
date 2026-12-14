@@ -38,6 +38,9 @@ Two people start at the same time, a distance $d$ apart, and move toward each ot
 After the time $t$ the first person has moved $vt$ and the second person has moved $wt$. They meet when these two distances together are the whole distance $d$, that is when $vt + wt = d$. The left side is $(v + w)t$ by the [[distributive-law]]. Divide both sides by $v + w$, which is not zero: $t = \frac{d}{v + w}$. For the cyclists, $t = \frac{60}{18 + 12} = 2$ hours.
 :::
 
+::: lean prop:wor-meet
+:::
+
 ## A graph of the positions
 
 We can also draw the position of each cyclist against the time. Measure the position in km from the first town. After $t$ hours A is at $18t$, and B is at $60 - 12t$, because B starts at 60 and moves 12 km nearer to the first town each hour. @fig:wor-meet-graph shows the two lines.

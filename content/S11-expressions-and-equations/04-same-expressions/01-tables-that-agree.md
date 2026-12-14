@@ -20,6 +20,9 @@ The picture does not use the length of the long tile. So $2(x + 3)$ and $2x + 6$
 Two expressions are **equivalent** if they have the same value for every number that you substitute for the letter. If the expressions have more than one letter, they must have the same value for every choice of numbers for the letters.
 :::
 
+::: lean def:sam-equivalent
+:::
+
 We write $2(x + 3) = 2x + 6$ and mean that the two sides are equivalent. A sentence with "$=$" between two equivalent expressions is true for every number. Chapter 5 uses "$=$" in another way, for an equation that is true for some numbers only. The words around the sentence tell you which one we mean.
 
 ::: example ex:sam-equivalent-pairs (Equivalent expressions)

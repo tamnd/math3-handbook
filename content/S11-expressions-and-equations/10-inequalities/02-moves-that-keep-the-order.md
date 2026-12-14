@@ -44,6 +44,9 @@ Part 3. Again $bc - ac = (b - a)c$. Now $b - a$ is positive and $c$ is negative,
 Division by $c$ is multiplication by $\frac{1}{c}$. The number $\frac{1}{c}$ has the same sign as $c$, so division follows the same rules as multiplication.
 :::
 
+::: lean prop:ine-moves
+:::
+
 The proof uses the distributive law $bc - ac = (b - a)c$ and the rule for the sign of a product. For $c = -1$, Part 3 is the mirror of @fig:ine-mirror.
 
 These moves change an inequality into an equivalent one, as the moves of [[equivalent-equations]] do for equations. Each move can be undone. Adding $3$ is undone by taking away $3$. Multiplying by $-2$ is undone by dividing by $-2$, and that turns the sign back.

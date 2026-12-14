@@ -18,6 +18,9 @@ Both $x + 8$ and $x + 4$ have the same form: a number times $x$, plus a number.
 A **linear expression** in $x$ is an expression that we can write as $ax + b$, where $a$ and $b$ are numbers.
 :::
 
+::: lean def:lik-linear-expression
+:::
+
 For example, $3x - 5$, $7 - x$, $\frac{x}{2}$ and $4$ are linear expressions: $7 - x = (-1)x + 7$, $\frac{x}{2} = \frac{1}{2}x + 0$ and $4 = 0x + 4$. The expression $3(x + 2) - 2(x - 1)$ is linear too, because it is equal to $x + 8$.
 
 The expression $x^2 + 1$ is not linear. In its table of values for $x = 0, 1, 2, 3$ the values are $1, 2, 5, 10$, and the steps $1, 3, 5$ are not constant. The table of $ax + b$ has the constant step $a$. The expression $\frac{1}{x}$ is not linear either: it has no value for $x = 0$, but $ax + b$ has a value for every number.

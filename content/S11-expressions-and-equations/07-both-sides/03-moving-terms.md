@@ -22,6 +22,9 @@ Let $A$, $B$ and $T$ be expressions in $x$. The equations $A + T = B$ and $A = B
 Take any number for $x$. Then $A$, $B$ and $T$ become numbers. If $A + T = B$ is true for this number, take the value of $T$ from both sides: $A = B - T$ is true. If $A = B - T$ is true, add the value of $T$ to both sides: $A + T = B$ is true. So a number solves the first equation exactly when it solves the second one.
 :::
 
+::: lean prop:bot-move-term
+:::
+
 In words: a term that goes to the other side changes its sign. A term $+T$ becomes $-T$, and a term $-T$ becomes $+T$. The proposition is the rule "the same on both sides", written in one line.
 
 ## The plan

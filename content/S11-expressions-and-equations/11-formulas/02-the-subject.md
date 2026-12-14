@@ -56,6 +56,9 @@ Let $a$, $b$, $x$, $y$ be numbers with $a \ne 0$. Then $y = ax + b$ is true exac
 Suppose that $y = ax + b$. Take away $b$ from both sides: $y - b = ax$. Divide both sides by $a$, which is allowed because $a \ne 0$: $\frac{y - b}{a} = x$. Now suppose that $x = \frac{y - b}{a}$. Multiply both sides by $a$: $ax = y - b$. Add $b$ to both sides: $ax + b = y$. So each equation follows from the other.
 :::
 
+::: lean prop:for-linear-subject
+:::
+
 For $F = 1.8C + 32$ take $a = 1.8$ and $b = 32$. The proposition gives $C = \frac{F - 32}{1.8}$ again.
 
 ::: example ex:for-perimeter-subject (Make w the subject of the perimeter)
