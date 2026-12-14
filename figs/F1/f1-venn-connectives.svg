@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="72.07pt" viewBox="0 0 377.57 72.07">
 <!-- figure f1-venn-connectives from figs/F1/f1-venn-connectives.py, function venn; fig:stmt-venn-connectives -->
-<metadata id="m3-figure">{"name": "f1-venn-connectives", "source": "figs/F1/f1-venn-connectives.py", "function": "venn", "labels": ["fig:stmt-venn-connectives"], "sha256": "c89dc80c96091ef28b26273f177e72cf7bc37e3971bad43242fc449466460ea7", "alt": "Four panels, each a rectangle with two overlapping discs P and Q. (a) Everything outside P is shaded. (b) Only the overlap of P and Q is shaded. (c) Both discs are shaded. (d) Everything is shaded except the part of P outside Q."}</metadata>
+<metadata id="m3-figure">{"name": "f1-venn-connectives", "source": "figs/F1/f1-venn-connectives.py", "function": "venn", "labels": ["fig:stmt-venn-connectives"], "sha256": "38e4c61f717c9870be136003c7f46e793adab31c537d1fde1ed2b9d2db8be69a", "alt": "Four panels, each a rectangle with two overlapping discs P and Q. (a) Everything outside P is shaded. (b) Only the overlap of P and Q is shaded. (c) Both discs are shaded. (d) Everything is shaded except the part of P outside Q."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

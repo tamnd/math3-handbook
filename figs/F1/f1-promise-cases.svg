@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.34pt" height="90.73pt" viewBox="0 0 378.34 90.73">
 <!-- figure f1-promise-cases from figs/F1/f1-promise-cases.py, function promise; fig:stmt-promise-cases -->
-<metadata id="m3-figure">{"name": "f1-promise-cases", "source": "figs/F1/f1-promise-cases.py", "function": "promise", "labels": ["fig:stmt-promise-cases"], "sha256": "4288a7e681656d20a19ecbd519bfc1932316ede25e0012538bcba49f53f8c9a0", "alt": "Four small scenes. (a) A rain cloud and an open umbrella. (b) A rain cloud and no umbrella; this scene has a coloured frame. (c) A sun and an umbrella. (d) A sun and no umbrella."}</metadata>
+<metadata id="m3-figure">{"name": "f1-promise-cases", "source": "figs/F1/f1-promise-cases.py", "function": "promise", "labels": ["fig:stmt-promise-cases"], "sha256": "8ade414705f818681d349a44592279c318d9e8981bfae57520d4d614b87894f2", "alt": "Four small scenes. (a) A rain cloud and an open umbrella. (b) A rain cloud and no umbrella; this scene has a coloured frame. (c) A sun and an umbrella. (d) A sun and no umbrella."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

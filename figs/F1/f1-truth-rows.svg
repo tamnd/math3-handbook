@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.99pt" height="129.92pt" viewBox="0 0 376.99 129.92">
 <!-- figure f1-truth-rows from figs/F1/f1-truth-rows.py, function tree; fig:stmt-truth-rows -->
-<metadata id="m3-figure">{"name": "f1-truth-rows", "source": "figs/F1/f1-truth-rows.py", "function": "tree", "labels": ["fig:stmt-truth-rows"], "sha256": "4270206aa822b3998b520a6cbbb6d32481b0ad596888f86860b42ac92135dd07", "alt": "A binary tree with three levels labelled p, q and r. At each node one branch is marked T and the other F. The eight leaves are labelled TTT, TTF, TFT, TFF, FTT, FTF, FFT and FFF. The path T, F, T is highlighted."}</metadata>
+<metadata id="m3-figure">{"name": "f1-truth-rows", "source": "figs/F1/f1-truth-rows.py", "function": "tree", "labels": ["fig:stmt-truth-rows"], "sha256": "eb8e586211d63a475c899b1a22450cb25f88721aafc507f02b18601999f6e6f5", "alt": "A binary tree with three levels labelled p, q and r. At each node one branch is marked T and the other F. The eight leaves are labelled TTT, TTF, TFT, TFF, FTT, FTF, FFT and FFF. The path T, F, T is highlighted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

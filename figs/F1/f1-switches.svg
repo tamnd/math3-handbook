@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.58pt" height="181.93pt" viewBox="0 0 332.58 181.93">
 <!-- figure f1-switches from figs/F1/f1-switches.py, function switches; fig:stmt-switches -->
-<metadata id="m3-figure">{"name": "f1-switches", "source": "figs/F1/f1-switches.py", "function": "switches", "labels": ["fig:stmt-switches"], "sha256": "e6adcb8e69429228d0de84088453ce321933f5afbfd24d5455c342819ac35c67", "alt": "Two circuits with a battery, two switches A and B and a lamp. Left: the switches one after the other, both closed, the lamp lit. Right: the switches on two parallel branches, A open and B closed, the lamp lit. Under each circuit a small table of the four states of the switches and the lamp."}</metadata>
+<metadata id="m3-figure">{"name": "f1-switches", "source": "figs/F1/f1-switches.py", "function": "switches", "labels": ["fig:stmt-switches"], "sha256": "8414849f88e1545304a7b6b6b5effdd4d452824d1c9974b25d6ade49426c0108", "alt": "Two circuits with a battery, two switches A and B and a lamp. Left: the switches one after the other, both closed, the lamp lit. Right: the switches on two parallel branches, A open and B closed, the lamp lit. Under each circuit a small table of the four states of the switches and the lamp."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
