@@ -107,11 +107,6 @@ Equal trace and equal rank do not make two matrices similar. The identity $I$ an
 Books differ in the direction of $P$. In this book the columns of $P$ are the new basis vectors in the old coordinates, and $[T]_{\mathcal{B}'} = P^{-1}[T]_{\mathcal{B}}P$. If you take $P$ with the old vectors in the new coordinates, you get $P[T]_{\mathcal{B}}P^{-1}$. Check one column before you use a formula from another source.
 :::
 
-The Lean library of this book defines the change of basis matrix by its columns and proves that it is Mathlib's `Basis.toMatrix`. The change of basis theorem then follows from Mathlib's `basis_toMatrix_mul_linearMap_toMatrix_mul_basis_toMatrix`. The library also proves @prop:similar-equivalence and @prop:similar-trace directly from the definition of similar matrices.
-
-::: lean thm:change-of-basis
-:::
-
 ::: check chk:change-of-basis
 1. Find the change of basis matrix from the standard basis of $\mathbb{R}^2$ to the basis $(2, 1)$, $(1, 1)$, and find the new coordinates of $(3, 4)$.
 2. The operator $T$ has the matrix $\begin{bmatrix} 1 & 2 \\ 0 & 3 \end{bmatrix}$ in the standard basis. Find its matrix in the basis $(1, 0)$, $(1, 1)$.

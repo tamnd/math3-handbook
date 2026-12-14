@@ -95,11 +95,6 @@ The basis is needed in both halves. If the $\mathbf{v}_i$ do not span $V$, the v
 On $\mathcal{P}_2$ with the basis $1, x, x^2$, ask for the linear map $T \colon \mathcal{P}_2 \to \mathbb{R}^2$ with $T1 = (1, 0)$, $Tx = (1, 1)$ and $Tx^2 = (0, 2)$. By @prop:map-from-basis there is exactly one, and $T(a + bx + cx^2) = a(1, 0) + b(1, 1) + c(0, 2) = (a + b,\ b + 2c)$. For example $T(3 - x + x^2) = (2, 1)$.
 :::
 
-The Lean library of this book defines a linear map as a function with the two properties of @def:linear-map, and proves that this is Mathlib's `IsLinearMap`. Mathlib works with the type `V →ₗ[K] W` of the maps that come with a proof of linearity, over any field `K`, and the library uses that type from @sec:kernel-and-image on.
-
-::: lean def:linear-map
-:::
-
 ::: check chk:linear-maps
 1. Which of these maps of $\mathbb{R}^2$ to $\mathbb{R}^2$ are linear: $(x, y) \mapsto (y, x)$, $(x, y) \mapsto (x + 1, y)$, $(x, y) \mapsto (|x|, y)$, $(x, y) \mapsto (2x - y, 0)$?
 2. A linear map $T$ of $\mathbb{R}^2$ to $\mathbb{R}^2$ has $T(1, 1) = (3, 1)$ and $T(1, -1) = (1, -1)$. Find $T(2, 0)$ and $T(0, 1)$.
