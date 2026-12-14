@@ -271,3 +271,40 @@
   home: N1/02-sequences/07-seq-infinity
   prerequisites: [divergent-sequence]
   mathlib: Filter.atTop
+
+# N1 Calculus, Chapter 6
+- id: bisection-method
+  term:
+    en: bisection method
+  forms:
+    en: [bisection]
+  home: N1/06-intervals/01-int-ivt
+  prerequisites: [continuity, interval]
+- id: fixed-point
+  term:
+    en: fixed point
+  forms:
+    en: [fixed points]
+  home: N1/06-intervals/02-int-roots-fixed-points
+  prerequisites: [function]
+- id: extreme-value
+  term:
+    en: maximum
+  forms:
+    en: [maxima, minimum, minima, maximum value, minimum value]
+  home: N1/06-intervals/03-int-evt
+  prerequisites: [function, supremum]
+- id: uniform-continuity
+  term:
+    en: uniformly continuous
+  forms:
+    en: [uniform continuity]
+  home: N1/06-intervals/04-int-uniform
+  prerequisites: [continuity]
+- id: strictly-monotone
+  term:
+    en: strictly increasing
+  forms:
+    en: [strictly decreasing, strictly monotone]
+  home: N1/06-intervals/05-int-inverse
+  prerequisites: [function]

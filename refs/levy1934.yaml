@@ -1,0 +1,11 @@
+key: levy1934
+type: article
+authors: [Paul Lévy]
+title: Sur une généralisation du théorème de Rolle
+journal: Comptes rendus de l'Académie des sciences
+volume: 198
+publisher: Gauthier-Villars
+year: 1934
+pages: 424-425
+open: false
+note: Proves that a continuous function on [0, 1] with equal end values has a horizontal chord of length 1/n for each n, and that for each other length in (0, 1) some such function has no chord of that length.

@@ -1,0 +1,5 @@
+title: Continuous functions on intervals
+budget: 26
+concepts: [bisection-method, fixed-point, extreme-value, uniform-continuity, strictly-monotone]
+figures: [n1-ivt, n1-ivt-bisection, n1-fixed-point-diagonal, n1-universal-chord, n1-evt, n1-evt-failures, n1-uniform-continuity, n1-monotone-inverse]
+sources: [abbott2015, rudin1976, spivak2008, boas1996, russ1980, levy1934, oconnor2005b, oconnor1998w, oconnor2006h]
