@@ -1,0 +1,5 @@
+title: No solution, one solution, every number
+budget: 22
+concepts: [identity, parameter]
+figures: [s11-how-opening, s11-how-tables, s11-how-area, s11-how-lines, s11-how-axb, s11-how-decide, s11-how-reduce, s11-how-zero, s11-how-divide, s11-how-square, s11-how-parabola, s11-how-param-table, s11-how-param-lines]
+sources: [oconnor1999b, oconnor1999a, euler1984, wu2020, gelfand1993, rusczyk2007, mathlib2026]
