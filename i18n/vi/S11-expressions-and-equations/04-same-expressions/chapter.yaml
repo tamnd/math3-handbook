@@ -1,0 +1,9 @@
+title: Khi nào hai biểu thức như nhau?
+budget: 22
+concepts: [equivalent-expressions, counterexample]
+figures: [s11-sam-opening, s11-sam-machine-table, s11-sam-tiles, s11-sam-square-sum, s11-sam-counter-table, s11-sam-test-numbers, s11-sam-lines-meet, s11-sam-curve, s11-sam-curve-table, s11-sam-shared, s11-sam-chain, s11-sam-area-letters]
+sources: [joyce1996, euler1984, wu2020, gelfand1993, mathlib2026]
+source: content/S11-expressions-and-equations/04-same-expressions/chapter.yaml
+source_hash: "6306b179"
+translator: agent
+reviewed_by: ""
