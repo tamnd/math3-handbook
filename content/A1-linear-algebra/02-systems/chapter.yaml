@@ -1,0 +1,6 @@
+title: Systems of linear equations
+# mhb:allow B001 the built chapter has 42 pages against the 32 of the plan; the coordinator decides between more pages and cuts
+budget: 32
+concepts: [linear-system, homogeneous-system, row-picture, column-picture, coefficient-matrix, matrix-vector-product, augmented-matrix, row-operation, row-equivalent, gaussian-elimination, back-substitution, echelon-form, pivot, reduced-echelon-form, row-reduction, pivot-variable, free-variable, special-solution, rank-of-matrix, consistent-system, particular-solution, general-solution, trivial-solution, flop, round-off-error, partial-pivoting]
+figures: [a1-systems-opening, a1-row-picture-2d, a1-column-picture-2d, a1-lines-three-cases, a1-planes-meet, a1-row-op-pencil, a1-elimination-steps, a1-staircase, a1-special-solutions, a1-free-variable-line, a1-consistency-column, a1-particular-plus-null, a1-null-plane, a1-circuit, a1-traffic-network, a1-elimination-cost, a1-roundoff, a1-hilbert-digits, a1-lights-out]
+sources: [hart2011, grcar2011, althoen1987, strang2023, hefferon2020, trefethenbau1997, yuster1984, anderson1998, kirchhoff1845, higham2002, hilbert1894]

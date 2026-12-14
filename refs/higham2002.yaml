@@ -1,0 +1,11 @@
+key: higham2002
+type: book
+authors: [Nicholas J. Higham]
+title: Accuracy and Stability of Numerical Algorithms
+edition: 2
+publisher: SIAM
+year: 2002
+isbn: 978-0-89871-521-7
+doi: 10.1137/1.9780898718027
+open: false
+note: Chapter 9 analyses Gaussian elimination with partial pivoting; Chapter 28 collects test matrices, the Hilbert matrix among them.

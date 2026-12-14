@@ -247,21 +247,21 @@
 - id: consistent-system
   term:
     en: consistent
-  home: A1/02-systems/04-solution-sets
+  home: A1/02-systems/04-general-solution
   prerequisites: [linear-system, solution-set]
 - id: particular-solution
   term:
     en: particular solution
   forms:
     en: [particular solutions]
-  home: A1/02-systems/04-solution-sets
+  home: A1/02-systems/04-general-solution
   prerequisites: [solution-set]
 - id: general-solution
   term:
     en: general solution
   forms:
     en: [general solutions]
-  home: A1/02-systems/04-solution-sets
+  home: A1/02-systems/04-general-solution
   prerequisites: [particular-solution, special-solution]
 - id: trivial-solution
   term:

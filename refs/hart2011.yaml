@@ -1,0 +1,10 @@
+key: hart2011
+type: book
+authors: [Roger Hart]
+title: "The Chinese Roots of Linear Algebra"
+publisher: Johns Hopkins University Press
+year: 2011
+isbn: 978-0-8018-9755-9
+doi: 10.1353/book.487
+open: false
+note: Chapter 1 translates and explains the fangcheng procedure of chapter 8 of the Nine Chapters on the Mathematical Art, done on a counting board.

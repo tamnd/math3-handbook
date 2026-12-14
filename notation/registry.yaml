@@ -72,6 +72,11 @@ symbols:
     volume: S11
 
   # A1 Linear Algebra
+  # a form with a dot finds the first entry that matches: the bold vector \mathbf{.} comes after its special cases
+  - latex: '\mathbf{s}_{.}'
+    meaning: the special solution of Ax = 0 for one free variable
+    concept: special-solution
+    volume: A1
   - latex: '\mathbf{.}'
     meaning: a vector, in bold upright type in A1
     concept: vector
@@ -103,10 +108,6 @@ symbols:
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
-    volume: A1
-  - latex: 'A\mathbf{x} = \mathbf{b}'
-    meaning: the linear system with coefficient matrix A and right side b
-    concept: linear-system
     volume: A1
   - latex: 'a_{.}'
     meaning: the entry of a matrix A in row i and column j
@@ -143,10 +144,6 @@ symbols:
   - latex: '\mathbf{x}_p'
     meaning: a particular solution of Ax = b
     concept: particular-solution
-    volume: A1
-  - latex: '\mathbf{s}_{.}'
-    meaning: the special solution of Ax = 0 for one free variable
-    concept: special-solution
     volume: A1
 
   # S23 Vectors and Complex Numbers
