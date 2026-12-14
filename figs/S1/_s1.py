@@ -530,3 +530,44 @@ def egg_box(x: float, y: float, eggs: int, cell: float = 0.7, fill: str = "white
             drawn += 1
     check_count("eggs in the box", drawn, eggs + second)
     return o
+
+
+# ---------------------------------------------------------------- added for Chapters 3 and 4
+
+def straw(x: float, y: float, h: float = 1.3, w: float = 0.18, fill: str = "accent!25") -> str:
+    """A drinking straw standing on (x, y), with a bend near the top and two stripes."""
+    k = h * 0.78
+    o = (f"\\fill[{fill},draw=ink,{THIN},rounded corners=1pt] {pt(x - w / 2, y)} rectangle {pt(x + w / 2, y + k)};\n"
+         f"\\fill[{fill},draw=ink,{THIN},rounded corners=1pt] {pt(x - w / 2, y + k)} -- {pt(x + w / 2 + (h - k) * 0.7, y + h)} -- "
+         f"{pt(x + w * 1.5 + (h - k) * 0.7, y + h - w * 0.8)} -- {pt(x + w / 2, y + k - w * 0.6)} -- cycle;\n")
+    for t in (0.3, 0.55):
+        o += f"\\draw[accent,line width=1.4pt] {pt(x - w / 2 + 0.02, y + k * t)} -- {pt(x + w / 2 - 0.02, y + k * t + 0.12)};\n"
+    return o
+
+
+def crayon(x: float, y: float, length: float = 1.6, w: float = 0.32, angle: float = 90, fill: str = "accent!55") -> str:
+    """A crayon whose flat end is at (x, y), pointing in the direction angle (degrees)."""
+    tip = w * 1.1
+    body = length - tip
+    return (f"\\begin{{scope}}[shift={{{pt(x, y)}}},rotate={f(angle)}]\n"
+            f"\\fill[{fill},draw=ink,{THIN},rounded corners=0.8pt] (0,{f(-w / 2)}) rectangle ({f(body)},{f(w / 2)});\n"
+            f"\\fill[white,draw=ink,{THIN}] ({f(body * 0.25)},{f(-w / 2)}) rectangle ({f(body * 0.75)},{f(w / 2)});\n"
+            f"\\fill[{fill},draw=ink,{THIN},line join=round] ({f(body)},{f(-w / 2)}) -- ({f(length)},0) -- ({f(body)},{f(w / 2)}) -- cycle;\n"
+            f"\\end{{scope}}\n")
+
+
+def match_line(x1: float, y1: float, x2: float, y2: float, color: str = "muted") -> str:
+    """A thin line that matches one thing to one thing."""
+    return f"\\draw[{color},line width=0.8pt] {pt(x1, y1)} -- {pt(x2, y2)};\n"
+
+
+def ring(x: float, y: float, r: float, color: str = "accent") -> str:
+    """A ring round a thing that the reader must look at."""
+    return f"\\draw[{color},line width=1.4pt] {pt(x, y)} circle ({f(r)});\n"
+
+
+def counter_row(n: int, x0: float, y: float, step: float, r: float = 0.25, kind: int = 1):
+    """n counters in a row; gives back (code, places). The number of places is checked."""
+    places = [(x0 + k * step, y) for k in range(n)]
+    check_count("counters in the row", len(places), n)
+    return "".join(counter(px, py, r, kind) for px, py in places), places

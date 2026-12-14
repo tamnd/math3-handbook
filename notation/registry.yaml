@@ -18,6 +18,22 @@
 #     volume: N1
 
 symbols:
+  # S1 Numbers to 100
+  - latex: "="
+    macro: "="
+    meaning: is equal to, written between two numbers that are the same, as in 5 = 5
+    concept: equal-sign
+    volume: S1
+  - latex: <
+    macro: <
+    meaning: is less than, as in 3 < 6
+    concept: less-than
+    volume: S1
+  - latex: ">"
+    macro: ">"
+    meaning: is greater than, as in 7 > 4
+    concept: greater-than
+    volume: S1
   # S11 Expressions and Equations
   - latex: \cdot
     macro: \cdot
