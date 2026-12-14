@@ -1,0 +1,9 @@
+title: "Công thức De Moivre"
+budget: 26
+concepts: [de-moivre-formula, exponential-form]
+figures: [s23-moivre-opening, s23-moivre-powers-unit, s23-moivre-spiral, s23-moivre-triple-angle, s23-moivre-z-plus-inverse, s23-moivre-sum-arc, s23-moivre-closed-polygon, s23-moivre-unit-circle-exp, s23-moivre-euler-limit, s23-moivre-velocity]
+sources: [oconnor2004m, oconnor2000a, nahin2010, needham2023, andreescu2005, stillwell2010]
+source: content/S23-vectors-and-complex-numbers/09-de-moivre/chapter.yaml
+source_hash: "c08bcc76"
+translator: agent
+reviewed_by: ""
