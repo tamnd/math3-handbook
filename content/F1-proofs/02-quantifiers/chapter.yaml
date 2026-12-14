@@ -1,0 +1,5 @@
+title: Quantifiers
+budget: 30
+concepts: [predicate, truth-set, universal-quantifier, existential-quantifier, bound-variable, unique-existence]
+figures: [f1-quantifiers-opening, f1-truth-set, f1-negation-swap, f1-quantifier-grid, f1-quantifier-game, f1-limit-preview, f1-unique-point, f1-lean-forall]
+sources: [velleman2019, hammack2018, macbeth2023, frege1879, peirce1885, gentzen1935, enderton2001]

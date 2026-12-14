@@ -1,0 +1,12 @@
+key: gentzen1935
+type: article
+authors: [Gerhard Gentzen]
+title: "Untersuchungen über das logische Schließen. I"
+venue: Mathematische Zeitschrift
+volume: 39
+issue: 1
+year: 1935
+pages: 176-210
+doi: 10.1007/BF01201353
+open: false
+note: In German. Natural deduction, with rules to introduce and to use each connective and quantifier. Gentzen writes the universal quantifier as an upside-down A.

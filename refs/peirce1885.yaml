@@ -1,0 +1,12 @@
+key: peirce1885
+type: article
+authors: [Charles S. Peirce]
+title: "On the algebra of logic: a contribution to the philosophy of notation"
+venue: American Journal of Mathematics
+volume: 7
+issue: 2
+year: 1885
+pages: 180-202
+doi: 10.2307/2369451
+open: false
+note: Introduces the word "quantifier" and writes the two quantifiers as a sum and a product over all objects, the long "or" and the long "and".

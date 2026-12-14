@@ -1,0 +1,10 @@
+key: enderton2001
+type: book
+authors: [Herbert B. Enderton]
+title: A Mathematical Introduction to Logic
+edition: 2
+publisher: Harcourt/Academic Press
+year: 2001
+isbn: 978-0-12-238452-3
+open: false
+note: A standard first course in mathematical logic. Chapter 2 treats first-order logic, with formulas, quantifiers and the prenex normal form.

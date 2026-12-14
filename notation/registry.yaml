@@ -584,6 +584,18 @@ symbols:
     meaning: a is below b in a partial order and a differs from b
     concept: partial-order
     volume: F1
+  - latex: '\forall .'
+    meaning: for all, the universal quantifier
+    concept: universal-quantifier
+    volume: F1
+  - latex: '\exists! .'
+    meaning: there exists exactly one
+    concept: unique-existence
+    volume: F1
+  - latex: '\exists .'
+    meaning: there exists, the existential quantifier
+    concept: existential-quantifier
+    volume: F1
   # N1 Calculus
   - latex: '\sum_{n=1}^{\infty} .'
     meaning: the series with the terms a_n, as \sum_{n=1}^{\infty} a_n, and also its sum when it converges

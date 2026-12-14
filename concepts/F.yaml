@@ -559,3 +559,46 @@
     en: [Modus tollens]
   home: F1/01-statements/05-tautologies
   prerequisites: [valid-argument, contrapositive]
+# F1 Chapter 2
+- id: predicate
+  term:
+    en: predicate
+  forms:
+    en: [predicates]
+  home: F1/02-quantifiers/01-predicates
+  prerequisites: [statement]
+- id: truth-set
+  term:
+    en: truth set
+  forms:
+    en: [truth sets]
+  home: F1/02-quantifiers/01-predicates
+  prerequisites: [predicate]
+- id: universal-quantifier
+  term:
+    en: universal quantifier
+  forms:
+    en: [universal quantifiers]
+  home: F1/02-quantifiers/02-for-all-there-exists
+  prerequisites: [predicate, conjunction]
+- id: existential-quantifier
+  term:
+    en: existential quantifier
+  forms:
+    en: [existential quantifiers]
+  home: F1/02-quantifiers/02-for-all-there-exists
+  prerequisites: [predicate, disjunction]
+- id: bound-variable
+  term:
+    en: bound variable
+  forms:
+    en: [bound variables]
+  home: F1/02-quantifiers/02-for-all-there-exists
+  prerequisites: [universal-quantifier, existential-quantifier]
+- id: unique-existence
+  term:
+    en: unique existence
+  forms:
+    en: []
+  home: F1/02-quantifiers/05-unique-existence
+  prerequisites: [existential-quantifier, universal-quantifier]
