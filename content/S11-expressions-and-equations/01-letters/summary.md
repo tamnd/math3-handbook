@@ -15,4 +15,4 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $3 \cdot 4$ | times, written between two factors | @sec:writing-with-letters |
+| $\cdot$ | times, written between two factors, as in $3 \cdot 4$ | @sec:writing-with-letters |
