@@ -1,0 +1,20 @@
+# The notation registry (docs/writing.md, section 7).
+# Each symbol has one meaning in the whole book, except where an entry lists a local meaning with its scope.
+# The registry has no entries yet. The first entries come in the pull request that adds the notation of a volume before its chapters start.
+#
+# Fields of a symbol:
+#   latex     the LaTeX of the symbol, with a dot for each argument
+#   macro     the macro that the text uses, as \R; the toolchain adds it to the LaTeX and to the MathML table
+#   meaning   what the symbol means, in one short phrase
+#   concept   the id of the concept in concepts/ that the symbol belongs to
+#   volume    the volume that introduces the symbol
+#   local     optional: other meanings, each with its scope
+#
+# Example:
+#   - latex: \mathbb{R}
+#     macro: \R
+#     meaning: the real numbers
+#     concept: real-number
+#     volume: N1
+
+symbols: []

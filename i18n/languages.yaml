@@ -1,0 +1,76 @@
+# The languages of Math 3.0 (docs/plan/16_languages.md, docs/languages.md).
+# English is the only source. Translations follow the English text and never change its content.
+#
+# Fields of a language:
+#   tag          the BCP 47 tag, with the region where the region matters (data keeps this case)
+#   full_tag     the tag with the script, for tools that want it
+#   folder       the folder of the translated files; English stays in content/
+#   url          the path of the language on https://math3.tamnd.com
+#   name         the name of the language in the language itself
+#   script       the writing system
+#   order        the order in which the languages start
+#   state        source, planned, active or released
+#   terminology  the standard that the terms of the concept registry follow
+#   fonts        the fonts of the PDF and the EPUB; the math font is the same in all languages
+#   reviewer     the person who reads mathematics in the language and approves translations; empty until found
+
+languages:
+  - tag: en
+    full_tag: en-Latn
+    folder: content
+    url: /
+    name: English
+    script: Latin
+    order: 0
+    state: source
+    terminology: the English literature
+    fonts:
+      text: pending
+      sans: pending
+      mono: pending
+    reviewer: Duc-Tam Nguyen
+
+  - tag: vi
+    full_tag: vi-Latn
+    folder: i18n/vi
+    url: /vi/
+    name: Tiếng Việt
+    script: Latin with stacked diacritics
+    order: 1
+    state: planned
+    terminology: Vietnamese university textbooks
+    fonts:
+      text: Noto Serif     # proposal; Source Serif 4 is the other choice
+      sans: pending
+      mono: pending
+    reviewer: Duc-Tam Nguyen
+
+  - tag: zh-CN
+    full_tag: zh-Hans-CN
+    folder: i18n/zh-cn
+    url: /zh-cn/
+    name: 简体中文
+    script: Han, Simplified
+    order: 2
+    state: planned
+    terminology: the terms of mainland China, from the national committee for scientific terms
+    fonts:
+      text: Noto Serif CJK SC
+      sans: pending
+      mono: pending
+    reviewer: ""
+
+  - tag: ja
+    full_tag: ja-Jpan
+    folder: i18n/ja
+    url: /ja/
+    name: 日本語
+    script: Kanji and kana
+    order: 3
+    state: planned
+    terminology: Japanese university textbooks and the terms of the Mathematical Society of Japan
+    fonts:
+      text: Noto Serif CJK JP
+      sans: pending
+      mono: pending
+    reviewer: ""
