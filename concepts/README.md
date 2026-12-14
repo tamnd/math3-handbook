@@ -1,6 +1,6 @@
 # Concepts
 
-This folder holds the concept registry: one file for each shelf, as `concepts/A.yaml` for shelf A. The registry has no entries yet. The first entries come in the pull request that adds the concepts of a volume before its chapters start.
+This folder holds the concept registry: one file for each shelf, as `concepts/A.yaml` for shelf A. A volume adds its concepts in a pull request before its chapters start, or with the chapter that is their home.
 
 Each concept has one home: the section that defines it, with the term in bold. A later volume recalls the concept with a reference to its home, as `[[basis]]`, and does not define it again. `mhb check` compares the registry with the bold terms in the text, with the `concepts` list of each `chapter.yaml`, and with the reading paths.
 

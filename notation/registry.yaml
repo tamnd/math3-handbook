@@ -1,6 +1,6 @@
 # The notation registry (docs/writing.md, section 7).
 # Each symbol has one meaning in the whole book, except where an entry lists a local meaning with its scope.
-# The registry has no entries yet. The first entries come in the pull request that adds the notation of a volume before its chapters start.
+# Each volume adds the symbols it introduces before its chapters start, in the order of its chapters.
 #
 # Fields of a symbol:
 #   latex     the LaTeX of the symbol, with a dot for each argument
@@ -44,3 +44,81 @@ symbols:
     meaning: is greater than or equal to
     concept: inequality
     volume: S11
+
+  # A1 Linear Algebra
+  - latex: '\mathbf{.}'
+    meaning: a vector, in bold upright type in A1
+    concept: vector
+    volume: A1
+  - latex: '\mathbb{R}^{.}'
+    meaning: the space of vectors with n real entries
+    concept: vector
+    volume: A1
+  - latex: '\mathbf{0}'
+    meaning: the zero vector
+    concept: zero-vector
+    volume: A1
+  - latex: '\operatorname{span}(.)'
+    meaning: the span of a list of vectors
+    concept: span
+    volume: A1
+  - latex: '\mathbf{.} \cdot \mathbf{.}'
+    meaning: the dot product of two vectors
+    concept: dot-product
+    volume: A1
+  - latex: '\lVert . \rVert'
+    meaning: the length of a vector
+    concept: length
+    volume: A1
+  - latex: '. \times .'
+    meaning: the cross product of two vectors in R^3
+    concept: cross-product
+    volume: A1
+  - latex: 'A\mathbf{x}'
+    meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
+    concept: matrix-vector-product
+    volume: A1
+  - latex: 'A\mathbf{x} = \mathbf{b}'
+    meaning: the linear system with coefficient matrix A and right side b
+    concept: linear-system
+    volume: A1
+  - latex: 'a_{.}'
+    meaning: the entry of a matrix A in row i and column j
+    concept: coefficient-matrix
+    volume: A1
+  - latex: '[A \mid \mathbf{b}]'
+    meaning: the augmented matrix of the system Ax = b
+    concept: augmented-matrix
+    volume: A1
+  - latex: 'R_{.} \leftrightarrow R_{.}'
+    meaning: the row operation that exchanges rows i and j
+    concept: row-operation
+    volume: A1
+  - latex: 'R_{.} \to c R_{.}'
+    meaning: the row operation that multiplies row i by a nonzero number c
+    concept: row-operation
+    volume: A1
+  - latex: 'R_{.} \to R_{.} + c R_{.}'
+    meaning: the row operation that adds c times row j to row i
+    concept: row-operation
+    volume: A1
+  - latex: 'A \sim B'
+    meaning: A and B are row-equivalent
+    concept: row-equivalent
+    volume: A1
+  - latex: '\operatorname{rref}(.)'
+    meaning: the reduced echelon form of a matrix
+    concept: reduced-echelon-form
+    volume: A1
+  - latex: '\operatorname{rank} .'
+    meaning: the rank of a matrix, the number of pivots of its reduced echelon form
+    concept: rank-of-matrix
+    volume: A1
+  - latex: '\mathbf{x}_p'
+    meaning: a particular solution of Ax = b
+    concept: particular-solution
+    volume: A1
+  - latex: '\mathbf{s}_{.}'
+    meaning: the special solution of Ax = 0 for one free variable
+    concept: special-solution
+    volume: A1
