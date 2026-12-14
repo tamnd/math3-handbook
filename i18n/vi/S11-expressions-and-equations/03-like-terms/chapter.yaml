@@ -1,0 +1,9 @@
+title: Hạng tử đồng dạng và tính chất phân phối
+budget: 24
+concepts: [term, coefficient, constant-term, like-terms, algebra-tile, distributive-law, expand, area-model, factorize, linear-expression, simplify]
+figures: [s11-lik-opening, s11-lik-terms, s11-lik-tile-set, s11-lik-collect, s11-lik-value-table, s11-lik-zero-pairs, s11-lik-x-plus-x, s11-lik-mental, s11-lik-area-law, s11-lik-three-copies, s11-lik-area-bracket, s11-lik-minus-bracket, s11-lik-factor-area, s11-lik-check-table, s11-lik-pyramid]
+sources: [oconnor1999a, euler1984, wu2020, gelfand1993]
+source: content/S11-expressions-and-equations/03-like-terms/chapter.yaml
+source_hash: "405bb4a5"
+translator: agent
+reviewed_by: ""
