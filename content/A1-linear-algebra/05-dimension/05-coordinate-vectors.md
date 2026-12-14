@@ -14,7 +14,7 @@ The coordinates depend on the order of the basis: if we exchange $\mathbf{v}_1$ 
 
 ## Coordinates in the plane
 
-Take the basis $\mathbf{b}_1 = (2, 1)$, $\mathbf{b}_2 = (1, 2)$ of $\mathbb{R}^2$, and the vector $\mathbf{x} = (4, 5)$. Then $\mathbf{x} = \mathbf{b}_1 + 2\mathbf{b}_2$, so $[\mathbf{x}]_{\mathcal{B}} = (1, 2)$. @fig:basis-grid draws the lines $c_1 = $ constant and $c_2 = $ constant for whole numbers. They make a grid of parallelograms, and the coordinates of $\mathbf{x}$ count the steps along the grid from $\mathbf{0}$ to $\mathbf{x}$.
+Take the basis $\mathbf{b}_1 = (2, 1)$, $\mathbf{b}_2 = (1, 2)$ of $\mathbb{R}^2$, and the vector $\mathbf{x} = (4, 5)$. Then $\mathbf{x} = \mathbf{b}_1 + 2\mathbf{b}_2$, so $[\mathbf{x}]_{\mathcal{B}} = (1, 2)$. @fig:basis-grid draws the lines where $c_1$ is a whole number and the lines where $c_2$ is a whole number. They make a grid of parallelograms, and the coordinates of $\mathbf{x}$ count the steps along the grid from $\mathbf{0}$ to $\mathbf{x}$.
 
 ::: figure fig:basis-grid {fig=a1-basis-grid width=0.9}
 The grid of the basis $\mathbf{b}_1 = (2, 1)$, $\mathbf{b}_2 = (1, 2)$, over the grid of the standard basis. (a) The vector $\mathbf{x} = (4, 5)$ is one step along $\mathbf{b}_1$ and two steps along $\mathbf{b}_2$, so $[\mathbf{x}]_{\mathcal{B}} = (1, 2)$. (b) In the standard basis the same vector has the coordinates $(4, 5)$.
