@@ -957,3 +957,38 @@
   home: A1/08-eigenvalues/05-multiplicities
   prerequisites: [eigenspace, dimension]
   lean: Math3.A1.geomMult
+- id: residual
+  term:
+    en: residual
+  forms:
+    en: [residuals, residual vector]
+  home: A1/11-least-squares/01-inconsistent-systems
+  prerequisites: [vector-length, matrix-product]
+- id: least-squares-solution
+  term:
+    en: least squares solution
+  forms:
+    en: [least squares solutions, least squares, method of least squares]
+  home: A1/11-least-squares/01-inconsistent-systems
+  prerequisites: [residual, column-space]
+- id: normal-equations
+  term:
+    en: normal equations
+  forms:
+    en: [normal equation]
+  home: A1/11-least-squares/02-normal-equations
+  prerequisites: [least-squares-solution, orthogonal-projection, transpose]
+- id: regression-line
+  term:
+    en: regression line
+  forms:
+    en: [regression lines, line of least squares]
+  home: A1/11-least-squares/03-fitting
+  prerequisites: [least-squares-solution, normal-equations]
+- id: fourier-coefficient
+  term:
+    en: Fourier coefficient
+  forms:
+    en: [Fourier coefficients]
+  home: A1/11-least-squares/05-approximation
+  prerequisites: [orthogonal-projection, orthonormal-basis]

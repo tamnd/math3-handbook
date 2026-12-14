@@ -1,0 +1,11 @@
+key: gauss1809
+type: book
+authors: [Carl Friedrich Gauss]
+title: Theoria motus corporum coelestium in sectionibus conicis solem ambientium
+publisher: Friedrich Perthes und I. H. Besser
+address: Hamburg
+year: 1809
+doi: 10.3931/e-rara-522
+url: https://www.e-rara.ch/zut/doi/10.3931/e-rara-522
+open: true
+note: The theory of the orbits of planets and comets; Book 2, Section 3 derives least squares from the normal law of errors, and Gauss says that he used the method since 1795.

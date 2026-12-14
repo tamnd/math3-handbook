@@ -338,6 +338,10 @@ symbols:
     meaning: a Householder reflection
     concept: householder-reflection
     volume: A1
+  - latex: '\hat{\mathbf{x}}'
+    meaning: a least squares solution of A x = b
+    concept: least-squares-solution
+    volume: A1
 
   # S23 Vectors and Complex Numbers
   - latex: '\overrightarrow{.}'

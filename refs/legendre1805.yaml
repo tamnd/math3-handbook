@@ -1,0 +1,10 @@
+key: legendre1805
+type: book
+authors: [Adrien-Marie Legendre]
+title: Nouvelles méthodes pour la détermination des orbites des comètes
+publisher: Firmin Didot
+address: Paris
+year: 1805
+url: https://books.google.com/books?id=FRcOAAAAQAAJ
+open: true
+note: The appendix "Sur la méthode des moindres quarrés", pages 72 to 80, is the first printed account of least squares; it ends with the measurement of the meridian by Delambre and Méchain.

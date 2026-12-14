@@ -1,0 +1,10 @@
+key: bjorck1996
+type: book
+authors: [Åke Björck]
+title: Numerical Methods for Least Squares Problems
+publisher: SIAM
+year: 1996
+isbn: 978-0-89871-360-2
+doi: 10.1137/1.9781611971484
+open: false
+note: The standard reference on the computation of least squares solutions; Chapter 1 gives the sensitivity of the problem and Chapter 2 compares the normal equations with QR.
