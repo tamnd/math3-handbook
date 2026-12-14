@@ -613,3 +613,52 @@ def pin(x: float, y: float, s: float = 1.0, angle: float = 0, fill: str = "white
             f"\\fill[accent!70] {pt(-w * 0.52, w * 3.0)} rectangle {pt(w * 0.52, w * 3.25)};\n"
             f"\\draw[ink,{LINE},line join=round] {body};\n"
             f"\\end{{scope}}\n")
+
+
+# ---------------------------------------------------------------- added for Chapters 7 and 8
+
+BUNDLE_W = 0.85  # the width of a bundle of ten sticks
+
+
+def tens_and_ones(x: float, y: float, tens: int, ones: int, h: float = 1.6, gap: float = 0.22,
+                  stick_step: float = 0.24, fill: str = "accent!45"):
+    """`tens` bundles of ten sticks and then `ones` loose sticks, from x to the right, lower ends at y. Returns the
+    TikZ code and the width. Every stick is counted, and the count must be 10 * tens + ones."""
+    out, cx, n = "", x, 0
+    for _ in range(tens):
+        out += bundle(cx + BUNDLE_W / 2, y, h, fill)
+        cx += BUNDLE_W + gap
+        n += 10
+    for _ in range(ones):
+        out += stick(cx + 0.05, y, h, 0.09, fill)
+        cx += stick_step
+        n += 1
+    check_count("sticks", n, 10 * tens + ones)
+    width = cx - x - (gap if ones == 0 and tens else 0) - (stick_step - 0.1 if ones else 0)
+    return out, width
+
+
+def place_chart(x: float, y: float, tens: int, ones: int, colw: float = 3.4, h: float = 1.4, head: float = 0.6,
+                digits: bool = True) -> str:
+    """A chart with a tens column and an ones column, lower left corner at (x, y): the bundles stand in the tens
+    column and the loose sticks in the ones column, and the digits are written under the columns."""
+    top = y + h + 0.5 + head
+    out = (f"\\fill[accent!10] {pt(x, top - head)} rectangle {pt(x + 2 * colw, top)};\n"
+           f"\\draw[ink,{LINE}] {pt(x, y)} rectangle {pt(x + 2 * colw, top)};\n"
+           f"\\draw[ink,{LINE}] {pt(x + colw, y)} -- {pt(x + colw, top)};\n"
+           f"\\draw[ink,{THIN}] {pt(x, top - head)} -- {pt(x + 2 * colw, top - head)};\n")
+    out += text(x + colw / 2, top - head / 2, "tens", "\\large", sans=True)
+    out += text(x + 1.5 * colw, top - head / 2, "ones", "\\large", sans=True)
+    if tens:
+        wt = tens * BUNDLE_W + (tens - 1) * 0.12
+        if wt > colw - 0.2:
+            raise ValueError(f"{tens} bundles do not fit in a column {colw} wide")
+        out += tens_and_ones(x + colw / 2 - wt / 2, y + 0.25, tens, 0, h, gap=0.12)[0]
+    step = min(0.3, (colw - 0.4) / max(ones, 1))
+    wo = (ones - 1) * step if ones else 0
+    for k in range(ones):
+        out += stick(x + 1.5 * colw - wo / 2 + k * step, y + 0.25, h, 0.09)
+    if digits:
+        out += text(x + colw / 2, y - 0.55, f"${tens}$", "\\Huge")
+        out += text(x + 1.5 * colw, y - 0.55, f"${ones}$", "\\Huge")
+    return out
