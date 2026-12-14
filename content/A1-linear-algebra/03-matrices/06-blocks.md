@@ -24,7 +24,7 @@ Take an entry $(i, j)$ of $AB$, with row $i$ in group $I$ and column $j$ in grou
 ::: lean prop:block-product
 :::
 
-The four ways of @sec:product are special cases. Cut $B$ into its columns and do not cut $A$: this gives $AB = [\,A\mathbf{b}_1 \cdots A\mathbf{b}_p\,]$. Cut $A$ into its columns and $B$ into its rows: this gives the sum of outer products.
+The four ways of @sec:product are special cases. Cut $B$ into its columns and do not cut $A$: this gives $AB = [\,A\mathbf{b}_1 \cdots A\mathbf{b}_p\,]$. Cut $A$ into its columns and $B$ into its rows: this gives the sum of outer products. @fig:block-structure shows how the cuts must match.
 
 ::: figure fig:block-structure {fig=a1-block-structure width=0.95}
 A product of two $2 \times 2$ block matrices, with sizes $5 = 2 + 3$ and $4 = 3 + 1$. The blocks $A_{11}$ and $B_{11}$ and the block of the product that they feed are tinted. (a) The cut of the columns of $A$ matches the cut of the rows of $B$. (b) The block $(AB)_{11}$ is $A_{11}B_{11} + A_{12}B_{21}$, a $2 \times 3$ matrix.
@@ -79,6 +79,8 @@ func MulBlocked(a, b Matrix, t int) (Matrix, error) {
     return c, nil
 }
 ```
+
+@fig:blocked-speed compares the measured speed of the loops.
 
 ::: figure fig:blocked-speed {fig=a1-blocked-speed width=0.8}
 Measured speed of three loops for the product of two $n \times n$ matrices, in billions of operations per second, against $n$. The loop by entries reads $B$ by columns. It is the slowest, and at $n = 1024$ it runs at about one fifth of the speed of the others. The loop by rows of @alg:matrix-product is faster, by up to four times. The tiled loop with $t = 64$ is the fastest from $n = 256$ on. Each point is the best of three runs of the Go benchmarks of the book on a shared server with 8 cores.

@@ -20,7 +20,7 @@ So an $m \times n$ matrix $A$ takes each vector $\mathbf{x}$ in $\mathbb{R}^n$ t
 
 $$ A\mathbf{e}_j = \mathbf{a}_j . $$ {#eq:columns-images}
 
-Column $j$ of $A$ is the place where $A$ sends $\mathbf{e}_j$. This one fact lets you read a matrix as a picture and write a picture as a matrix.
+Column $j$ of $A$ is the place where $A$ sends $\mathbf{e}_j$. This one fact lets you read a matrix as a picture and write a picture as a matrix. @fig:columns-image shows this for a $2 \times 2$ matrix.
 
 ::: figure fig:columns-image {fig=a1-columns-image width=0.95}
 The columns of $A = \begin{bmatrix} 3 & 1 \\ 1 & 2 \end{bmatrix}$ are the images of $\mathbf{e}_1$ and $\mathbf{e}_2$. (a) The vector $\mathbf{x} = (1, 2)$ is $\mathbf{e}_1 + 2\mathbf{e}_2$ on the square grid. (b) Its image $A\mathbf{x} = (5, 5)$ is $\mathbf{a}_1 + 2\mathbf{a}_2$ on the grid that the columns span.

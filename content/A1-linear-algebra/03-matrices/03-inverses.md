@@ -12,7 +12,7 @@ If $A$ has an inverse, $A$ is [invertible]{.idx}, and we write the inverse as $A
 
 A matrix has at most one inverse. If $B$ and $C$ are both inverses of $A$, then
 $$ B = BI = B(AC) = (BA)C = IC = C , $$
-by @prop:product-rules. So the name $A^{-1}$ is fair.
+by @prop:product-rules. So the name $A^{-1}$ is fair. @fig:inverse-undo shows a matrix and its inverse, one after the other.
 
 ::: figure fig:inverse-undo {fig=a1-inverse-undo width=1.0}
 A matrix and its inverse on the grid. (a) The grid and a house before the map. (b) After $A = \begin{bmatrix} 2 & 1 \\ 1 & 1 \end{bmatrix}$. (c) After $A^{-1} = \begin{bmatrix} 1 & -1 \\ -1 & 2 \end{bmatrix}$, which brings each point back to its place.
@@ -30,7 +30,7 @@ The number $ad - bc$ is the [[determinant>|determinant]] of $A$, the subject of 
 For $A = \begin{bmatrix} 2 & 1 \\ 5 & 3 \end{bmatrix}$, $ad - bc = 6 - 5 = 1$, so $A^{-1} = \begin{bmatrix} 3 & -1 \\ -5 & 2 \end{bmatrix}$. Check one product: the first row of $AA^{-1}$ is $(2 \cdot 3 + 1 \cdot (-5), \; 2 \cdot (-1) + 1 \cdot 2) = (1, 0)$.
 :::
 
-The matrix $\begin{bmatrix} 1 & 2 \\ 2 & 4 \end{bmatrix}$ has $ad - bc = 4 - 4 = 0$. Its second column is twice its first, so it sends every vector to a multiple of $(1, 2)$. It flattens the plane onto a line, and no matrix can bring the plane back from a line.
+The matrix $\begin{bmatrix} 1 & 2 \\ 2 & 4 \end{bmatrix}$ has $ad - bc = 4 - 4 = 0$. Its second column is twice its first, so it sends every vector to a multiple of $(1, 2)$. It flattens the plane onto a line, and no matrix can bring the plane back from a line. @fig:singular-collapse shows this collapse.
 
 ::: figure fig:singular-collapse {fig=a1-singular-collapse width=0.95}
 A singular matrix. (a) The grid and three marked points. (b) The matrix $\begin{bmatrix} 1 & 2 \\ 2 & 4 \end{bmatrix}$ sends the whole plane onto the line through $(1, 2)$. The three marked points lie on one line $x + 2y = 2$, and all three go to the same point $(2, 4)$.

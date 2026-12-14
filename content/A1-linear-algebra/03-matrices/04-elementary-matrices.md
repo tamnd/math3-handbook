@@ -27,7 +27,7 @@ So to do a row operation, multiply on the left by its elementary matrix. Multipl
 
 ## The three elementary maps of the plane
 
-In the plane, the three kinds are three simple maps. The swap $P_{12}$ is the reflection in the line $y = x$. The scaling $D_1(c)$ stretches along the $x$ axis by the factor $c$, and flips the plane when $c < 0$. The matrix $E_{12}(c)$ is a shear: it keeps the $x$ axis and slides each horizontal line by $c$ times its height.
+In the plane, the three kinds are three simple maps. The swap $P_{12}$ is the reflection in the line $y = x$. The scaling $D_1(c)$ stretches along the $x$ axis by the factor $c$, and flips the plane when $c < 0$. The matrix $E_{12}(c)$ is a shear: it keeps the $x$ axis and slides each horizontal line by $c$ times its height. @fig:elementary-matrices shows the three maps.
 
 ::: figure fig:elementary-matrices {fig=a1-elementary-matrices width=1.0}
 The three kinds of elementary matrices act on the grid and a house. (a) The swap $P_{12}$ reflects in the line $y = x$. (b) The scaling $D_1(2)$ stretches along the $x$ axis. (c) The matrix $E_{12}(1)$ shears to the right. Each map has an inverse of the same kind.

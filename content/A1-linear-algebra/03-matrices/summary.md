@@ -16,12 +16,11 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $a_{ij}$ | the entry of $A$ in row $i$ and column $j$ | @sec:matrices-as-maps |
-| $m \times n$ | the size of a matrix with $m$ rows and $n$ columns | @sec:matrices-as-maps |
-| $R_\theta$ | the rotation of the plane by the angle $\theta$ | @sec:matrices-as-maps |
-| $AB$ | the product of matrices | @sec:product |
-| $I$, $I_n$ | the identity matrix | @sec:product |
+| $AB$ | the product of matrices, first $B$ and then $A$ | @sec:product |
+| $I_n$ | the $n \times n$ identity matrix | @sec:product |
+| $I$ | the identity matrix, when its size is clear | @sec:product |
 | $A^{-1}$ | the inverse of $A$ | @sec:inverses |
-| $P_{ij}$, $D_i(c)$, $E_{ij}(c)$ | the elementary matrices for a swap, a scaling and $R_i \to R_i + cR_j$ | @sec:elementary-matrices |
+| $P_{ij}$ | the elementary matrix that swaps rows $i$ and $j$ | @sec:elementary-matrices |
+| $D_i(c)$ | the elementary matrix that multiplies row $i$ by $c \neq 0$ | @sec:elementary-matrices |
+| $E_{ij}(c)$ | the elementary matrix of $R_i \to R_i + cR_j$ | @sec:elementary-matrices |
 | $A^{\mathsf T}$ | the transpose of $A$ | @sec:transpose |
-| $L$, $U$, $P$ | the factors in $A = LU$ and $PA = LU$ | @sec:lu |

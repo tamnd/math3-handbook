@@ -37,6 +37,8 @@ $$ A = \begin{bmatrix} 0 & 1 & 1 & 1 \\ 1 & 0 & 1 & 0 \\ 1 & 1 & 0 & 1 \\ 1 & 0 
 The entry $(A^2)_{11} = 3$ counts the walks $1, l, 1$ for the three neighbours $l = 2, 3, 4$ of vertex 1. The entry $(A^3)_{24} = 2$ counts the walks $2, 1, 3, 4$ and $2, 3, 1, 4$. The entry $(A^2)_{24} = 2$ says that the vertices 2 and 4 have two common neighbours, 1 and 3.
 :::
 
+@fig:graph-walks draws the walks that one entry of $A^3$ counts.
+
 ::: figure fig:graph-walks {fig=a1-graph-walks width=1.0}
 Walks and powers of the adjacency matrix for the graph of @ex:graph-walks. (a) The graph, with the two walks of length 3 from vertex 2 to vertex 4 drawn in colour. (b) The matrix $A^3$, with the entry $(2, 4)$ tinted. (c) The walks of length 3 from vertex 1 back to itself, two for each of the two triangles, which give $(A^3)_{11} = 4$.
 :::

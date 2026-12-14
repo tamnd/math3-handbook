@@ -111,7 +111,7 @@ $$ M^{-1} = \begin{bmatrix} 1 & -1 & 1 & 1 \\ 0 & 1 & -2 & -1 \\ 0 & 0 & 1 & 0 \
 :::
 
 ::: solution exr:counting-walks
-1. $$ A = \begin{bmatrix} 0 & 1 & 0 & 0 \\ 1 & 0 & 1 & 0 \\ 0 & 1 & 0 & 1 \\ 0 & 0 & 1 & 0 \end{bmatrix}, \quad A^2 = \begin{bmatrix} 1 & 0 & 1 & 0 \\ 0 & 2 & 0 & 1 \\ 1 & 0 & 2 & 0 \\ 0 & 1 & 0 & 1 \end{bmatrix}, \quad A^3 = \begin{bmatrix} 0 & 2 & 0 & 1 \\ 2 & 0 & 3 & 0 \\ 0 & 3 & 0 & 2 \\ 1 & 0 & 2 & 0 \end{bmatrix} . $$
+1. The adjacency matrix is $A = \begin{bmatrix} 0 & 1 & 0 & 0 \\ 1 & 0 & 1 & 0 \\ 0 & 1 & 0 & 1 \\ 0 & 0 & 1 & 0 \end{bmatrix}$. Its square is $A^2 = \begin{bmatrix} 1 & 0 & 1 & 0 \\ 0 & 2 & 0 & 1 \\ 1 & 0 & 2 & 0 \\ 0 & 1 & 0 & 1 \end{bmatrix}$. Its cube is $A^3 = \begin{bmatrix} 0 & 2 & 0 & 1 \\ 2 & 0 & 3 & 0 \\ 0 & 3 & 0 & 2 \\ 1 & 0 & 2 & 0 \end{bmatrix}$.
 2. The walks are $1, 2, 1, 2$ and $1, 2, 3, 2$. That is two walks, and $(A^3)_{12} = 2$.
 3. $(A^2)_{ii} = \sum_k a_{ik}a_{ki} = \sum_k a_{ik}^2 = \sum_k a_{ik}$, because $a_{ki} = a_{ik}$ and each entry is 0 or 1. The last sum counts the neighbours of $i$. In words: a walk of length 2 from $i$ back to $i$ goes to a neighbour and returns.
 4. Each edge joins an odd vertex to an even vertex. So each step of a walk changes the parity of the vertex, and a walk of length $k$ from $i$ ends at a vertex $j$ with $j - i - k$ even. When $k + i + j$ is odd, $j - i - k$ is odd too, so there is no walk and the entry is 0. The chess board pattern of $A^2$ and $A^3$ shows this.

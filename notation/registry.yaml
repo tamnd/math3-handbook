@@ -145,6 +145,38 @@ symbols:
     meaning: a particular solution of Ax = b
     concept: particular-solution
     volume: A1
+  - latex: 'AB'
+    meaning: the product of the matrices A and B, the matrix of the map "first B, then A"
+    concept: matrix-product
+    volume: A1
+  - latex: 'I_{.}'
+    meaning: the n by n identity matrix
+    concept: identity-matrix
+    volume: A1
+  - latex: 'I'
+    meaning: the identity matrix, when its size is clear
+    concept: identity-matrix
+    volume: A1
+  - latex: 'A^{-1}'
+    meaning: the inverse of a square matrix A
+    concept: inverse-matrix
+    volume: A1
+  - latex: 'P_{.}'
+    meaning: the elementary matrix that swaps rows i and j
+    concept: elementary-matrix
+    volume: A1
+  - latex: 'D_{.}(.)'
+    meaning: the elementary matrix that multiplies row i by a nonzero number c
+    concept: elementary-matrix
+    volume: A1
+  - latex: 'E_{.}(.)'
+    meaning: the elementary matrix of the row operation R_i -> R_i + c R_j
+    concept: elementary-matrix
+    volume: A1
+  - latex: '.^{\mathsf T}'
+    meaning: the transpose of a matrix
+    concept: transpose
+    volume: A1
 
   # S23 Vectors and Complex Numbers
   - latex: '\overrightarrow{.}'

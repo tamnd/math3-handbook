@@ -51,6 +51,8 @@ By entries, $(AB)_{11} = 1 \cdot 2 + 2 \cdot 1 = 4$, $(AB)_{12} = 1 \cdot 0 + 2 
 $$ AB = \begin{bmatrix} 1 \\ 3 \end{bmatrix} \begin{bmatrix} 2 & 0 \end{bmatrix} + \begin{bmatrix} 2 \\ 4 \end{bmatrix} \begin{bmatrix} 1 & 3 \end{bmatrix} = \begin{bmatrix} 2 & 0 \\ 6 & 0 \end{bmatrix} + \begin{bmatrix} 2 & 6 \\ 4 & 12 \end{bmatrix} = \begin{bmatrix} 4 & 6 \\ 10 & 12 \end{bmatrix}. $$
 :::
 
+@fig:product-four-ways colours the numbers that each of the four ways uses.
+
 ::: figure fig:product-four-ways {fig=a1-product-four-ways width=1.0}
 The four views of the product of @ex:product-four-ways. The coloured cells of $A$ and $B$ are the numbers that make the coloured cells of $AB$. (a) One entry is a row times a column. (b) One column is $A$ times a column of $B$. (c) One row is a row of $A$ times $B$. (d) The product is the sum of two outer products.
 :::
@@ -66,6 +68,8 @@ Let $S = \begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ be the shear and $R = \be
 $$ SR = \begin{bmatrix} 1 & -1 \\ 1 & 0 \end{bmatrix}, \qquad \text{and} \qquad RS = \begin{bmatrix} 0 & -1 \\ 1 & 1 \end{bmatrix} $$
 is the shear first and the rotation second. Follow $\mathbf{e}_1$: the rotation turns it to $\mathbf{e}_2$, and the shear moves $\mathbf{e}_2$ to $(1, 1)$. In the other order, the shear keeps $\mathbf{e}_1$, and the rotation turns it to $(0, 1)$.
 :::
+
+@fig:composition draws both orders on a picture of a house.
 
 ::: figure fig:composition {fig=a1-composition width=1.0}
 Two orders of the same two maps on a house. Top row: (a) the house, (b) after the rotation $R$, (c) after the shear $S$, which gives $SR$. Bottom row: (d) the house, (e) after $S$, (f) after $R$, which gives $RS$. The end pictures differ, so $SR \neq RS$.
