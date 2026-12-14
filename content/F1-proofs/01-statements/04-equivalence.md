@@ -37,6 +37,9 @@ The table at the start of this section proves the first law. For the second law:
 The fourth and the last column agree in every row.
 :::
 
+::: lean prop:de-morgan-logic
+:::
+
 In words: to negate an "and", negate both parts and change "and" to "or"; to negate an "or", negate both parts and change "or" to "and". The negation of "$x \ge 1$ and $x \le 2$" is "$x < 1$ or $x > 2$". The negation of "the number is even or prime" is "the number is odd and not prime".
 
 ## The laws of logic

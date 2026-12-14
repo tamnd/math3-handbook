@@ -18,6 +18,9 @@ A **connective** is a rule that makes a new statement from one or more given sta
 3. The **disjunction** of $p$ and $q$ is the statement $p \vee q$, read "$p$ or $q$". It is true when at least one of $p$ and $q$ is true, and false when both are false.
 :::
 
+::: lean def:connective
+:::
+
 A **truth table** lists the truth value of a statement for each choice of the truth values of its parts, one choice in each row. The tables of the three connectives are the clearest form of the definition:
 
 | $p$ | $\neg p$ |

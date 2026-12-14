@@ -14,6 +14,9 @@ Only in the second case. In the first case the promise was kept. In the last two
 Let $p$ and $q$ be statements. The **implication** $p \Rightarrow q$, read "if $p$, then $q$" or "$p$ implies $q$", is the statement that is false when $p$ is true and $q$ is false, and true in the other three cases. In $p \Rightarrow q$ the statement $p$ is the hypothesis and $q$ is the conclusion.
 :::
 
+::: lean def:implication
+:::
+
 | $p$ | $q$ | $p \Rightarrow q$ |
 | --- | --- | --- |
 | T | T | T |

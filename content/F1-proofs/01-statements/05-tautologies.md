@@ -64,6 +64,9 @@ Let $p$, $q$ and $r$ be statements. The following three argument forms are valid
 3. Suppose that a row makes the conclusion $p \Rightarrow r$ false. Then $p$ is T and $r$ is F in that row. If $q$ is T in that row, the premise $q \Rightarrow r$ is F. If $q$ is F, the premise $p \Rightarrow q$ is F. So no row makes both premises true and the conclusion false, and the argument is valid.
 :::
 
+::: lean prop:stmt-argument-forms
+:::
+
 The proof of part 3 does not look at all eight rows. It looks for a row that would show that the argument is not valid, and it shows that no such row exists. Chapter 3 uses this idea for proofs about numbers. @fig:stmt-argument-forms draws the first two forms.
 
 ::: figure fig:stmt-argument-forms {fig=f1-argument-forms width=1}

@@ -16,6 +16,9 @@ Each one makes a claim, and each claim is either right or wrong. The first is ri
 A **statement** is a sentence that is either true or false, and not both. The **truth value** of a statement is T when the statement is true and F when it is false.
 :::
 
+::: lean def:statement
+:::
+
 So each of the five sentences is a statement. The truth values of sentences 1 to 5 are T, F, T, unknown to anyone today, and F. A false statement is still a statement: "$2 + 2 = 5$" makes a clear claim, and the claim is wrong.
 
 ::: example ex:stmt-not-statements (Sentences that are not statements)
