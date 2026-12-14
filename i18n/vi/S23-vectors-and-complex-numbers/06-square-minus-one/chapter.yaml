@@ -1,0 +1,9 @@
+title: "Một số có bình phương bằng -1"
+budget: 26
+concepts: [imaginary-unit, complex-number, real-part, imaginary-part, purely-imaginary, complex-conjugate]
+figures: [s23-cx-opening, s23-cx-cubic-line, s23-cx-square-graph, s23-cx-sets, s23-cx-product-grid, s23-cx-powers, s23-cx-conj-grid, s23-cx-parabolas, s23-cx-sqrt-curves]
+sources: [oconnor2005, oconnor1998, oconnor2000d, nahin2010, stillwell2010, needham2023, andreescu2005, rusczyk2009]
+source: content/S23-vectors-and-complex-numbers/06-square-minus-one/chapter.yaml
+source_hash: "d81b365e"
+translator: agent
+reviewed_by: ""
