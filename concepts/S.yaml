@@ -1039,3 +1039,213 @@
     en: [parameters]
   home: S11/12-how-many-solutions/04-letters-in-the-question
   prerequisites: [linear-equation]
+
+# S23 Vectors and Complex Numbers
+# Vector, zero vector, scalar multiple, linear combination, length, unit vector, dot product, angle, orthogonal, line, plane and normal vector have their home in A1, Chapter 1 (D5); S23 is where the reader first meets them.
+- id: directed-segment
+  term:
+    en: directed segment
+  forms:
+    en: [directed segments]
+  home: S23/01-arrows-that-add/01-moves-and-arrows
+  prerequisites: []
+- id: triangle-rule
+  term:
+    en: triangle rule
+  home: S23/01-arrows-that-add/02-adding-arrows
+  prerequisites: [directed-segment]
+- id: parallelogram-rule
+  term:
+    en: parallelogram rule
+  home: S23/01-arrows-that-add/02-adding-arrows
+  prerequisites: [triangle-rule]
+- id: opposite-vector
+  term:
+    en: opposite vector
+  forms:
+    en: [opposite]
+  home: S23/01-arrows-that-add/02-adding-arrows
+  prerequisites: []
+- id: scalar
+  term:
+    en: scalar
+  forms:
+    en: [scalars]
+  home: S23/01-arrows-that-add/03-stretching-arrows
+  prerequisites: []
+- id: parallel-vectors
+  term:
+    en: parallel
+  forms:
+    en: [parallel vectors]
+  home: S23/01-arrows-that-add/03-stretching-arrows
+  prerequisites: [scalar]
+- id: component
+  term:
+    en: component
+  forms:
+    en: [components]
+  home: S23/02-coordinates/01-components
+  prerequisites: []
+- id: position-vector
+  term:
+    en: position vector
+  forms:
+    en: [position vectors]
+  home: S23/02-coordinates/02-position-vectors
+  prerequisites: [component]
+- id: vector-projection
+  term:
+    en: projection
+  forms:
+    en: [projections]
+  home: S23/03-dot-product/04-projection
+  prerequisites: []
+- id: direction-vector
+  term:
+    en: direction vector
+  forms:
+    en: [direction vectors]
+  home: S23/04-lines/01-vector-equation
+  prerequisites: []
+- id: parametric-equations
+  term:
+    en: parametric equations
+  forms:
+    en: [parametric equation]
+  home: S23/04-lines/01-vector-equation
+  prerequisites: []
+- id: right-handed-system
+  term:
+    en: right-handed system
+  forms:
+    en: [right-handed]
+  home: S23/05-space/01-three-axes
+  prerequisites: []
+- id: skew-lines
+  term:
+    en: skew lines
+  forms:
+    en: [skew]
+  home: S23/05-space/03-lines-in-space
+  prerequisites: []
+- id: imaginary-unit
+  term:
+    en: imaginary unit
+  home: S23/06-square-minus-one/02-complex-numbers
+  prerequisites: []
+  mathlib: Complex.I
+- id: complex-number
+  term:
+    en: complex number
+  forms:
+    en: [complex numbers]
+  home: S23/06-square-minus-one/02-complex-numbers
+  prerequisites: [imaginary-unit]
+  mathlib: Complex
+- id: real-part
+  term:
+    en: real part
+  home: S23/06-square-minus-one/02-complex-numbers
+  prerequisites: [complex-number]
+  mathlib: Complex.re
+- id: imaginary-part
+  term:
+    en: imaginary part
+  home: S23/06-square-minus-one/02-complex-numbers
+  prerequisites: [complex-number]
+  mathlib: Complex.im
+- id: purely-imaginary
+  term:
+    en: purely imaginary
+  home: S23/06-square-minus-one/02-complex-numbers
+  prerequisites: [real-part]
+- id: complex-conjugate
+  term:
+    en: conjugate
+  forms:
+    en: [conjugates, complex conjugate]
+  home: S23/06-square-minus-one/04-conjugate
+  prerequisites: [complex-number]
+  mathlib: starRingEnd
+- id: complex-plane
+  term:
+    en: complex plane
+  home: S23/07-complex-plane/01-numbers-as-points
+  prerequisites: [complex-number]
+- id: real-axis
+  term:
+    en: real axis
+  home: S23/07-complex-plane/01-numbers-as-points
+  prerequisites: [complex-plane]
+- id: imaginary-axis
+  term:
+    en: imaginary axis
+  home: S23/07-complex-plane/01-numbers-as-points
+  prerequisites: [complex-plane]
+- id: modulus
+  term:
+    en: modulus
+  forms:
+    en: [moduli]
+  home: S23/07-complex-plane/02-modulus
+  prerequisites: [complex-plane]
+- id: argument
+  term:
+    en: argument
+  forms:
+    en: [arguments]
+  home: S23/08-polar-form/01-argument
+  prerequisites: [modulus]
+- id: principal-argument
+  term:
+    en: principal argument
+  home: S23/08-polar-form/01-argument
+  prerequisites: [argument]
+  mathlib: Complex.arg
+- id: polar-form
+  term:
+    en: polar form
+  home: S23/08-polar-form/02-polar-form
+  prerequisites: [argument, modulus]
+- id: de-moivre-formula
+  term:
+    en: "De Moivre's formula"
+  home: S23/09-de-moivre/01-powers
+  prerequisites: [polar-form]
+  mathlib: Complex.cos_add_sin_mul_I_pow
+- id: exponential-form
+  term:
+    en: exponential form
+  home: S23/09-de-moivre/04-exponential-form
+  prerequisites: [polar-form]
+  mathlib: Complex.exp
+- id: root-of-unity
+  term:
+    en: root of unity
+  forms:
+    en: [roots of unity, n-th root of unity, n-th roots of unity]
+  home: S23/10-roots-of-unity/01-roots-of-unity
+  prerequisites: [de-moivre-formula]
+  mathlib: rootsOfUnity
+- id: nth-root-complex
+  term:
+    en: n-th root
+  forms:
+    en: [n-th roots]
+  home: S23/10-roots-of-unity/02-nth-roots
+  prerequisites: [root-of-unity]
+- id: primitive-root-of-unity
+  term:
+    en: primitive n-th root of unity
+  forms:
+    en: [primitive, primitive root of unity, primitive roots of unity]
+  home: S23/10-roots-of-unity/03-sums-and-products
+  prerequisites: [root-of-unity]
+  mathlib: IsPrimitiveRoot
+- id: fundamental-theorem-of-algebra
+  term:
+    en: fundamental theorem of algebra
+  home: S23/11-every-polynomial/02-fundamental-theorem
+  prerequisites: [complex-number]
+  mathlib: Complex.exists_root

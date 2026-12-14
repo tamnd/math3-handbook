@@ -122,3 +122,57 @@ symbols:
     meaning: the special solution of Ax = 0 for one free variable
     concept: special-solution
     volume: A1
+
+  # S23 Vectors and Complex Numbers
+  - latex: '\overrightarrow{.}'
+    meaning: the vector of the directed segment from one point to another, as \overrightarrow{AB}
+    concept: directed-segment
+    volume: S23
+  - latex: '\mathbf{e}_{.}'
+    meaning: the unit vector along an axis, as \mathbf{e}_1, \mathbf{e}_2 and \mathbf{e}_3
+    concept: unit-vector
+    volume: S23
+  - latex: '\operatorname{proj}_{.} .'
+    meaning: the projection of a vector on a nonzero vector, as \operatorname{proj}_{\mathbf{v}} \mathbf{u}
+    concept: vector-projection
+    volume: S23
+  - latex: 'i'
+    meaning: the imaginary unit, a number with i^2 = -1
+    concept: imaginary-unit
+    volume: S23
+    local:
+      - meaning: an index that counts terms, as a_i
+        scope: volumes with no complex numbers; S23 does not use i as an index
+  - latex: '\mathbb{C}'
+    macro: \C
+    meaning: the complex numbers
+    concept: complex-number
+    volume: S23
+  - latex: '\operatorname{Re} .'
+    meaning: the real part of a complex number
+    concept: real-part
+    volume: S23
+  - latex: '\operatorname{Im} .'
+    meaning: the imaginary part of a complex number
+    concept: imaginary-part
+    volume: S23
+  - latex: '\overline{.}'
+    meaning: the conjugate of a complex number, as \overline{z}
+    concept: complex-conjugate
+    volume: S23
+  - latex: '|.|'
+    meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
+    concept: modulus
+    volume: S23
+  - latex: '\arg .'
+    meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
+    concept: principal-argument
+    volume: S23
+  - latex: 'e^{i\theta}'
+    meaning: the complex number \cos\theta + i\sin\theta on the unit circle
+    concept: exponential-form
+    volume: S23
+  - latex: '\omega'
+    meaning: the n-th root of unity \cos(2\pi/n) + i\sin(2\pi/n), in S23 Chapter 10
+    concept: root-of-unity
+    volume: S23
