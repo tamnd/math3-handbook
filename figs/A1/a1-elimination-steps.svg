@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.49pt" height="153.95pt" viewBox="0 0 377.49 153.95">
 <!-- figure a1-elimination-steps from figs/A1/a1-elimination-steps.py, function elimination_steps; fig:elimination-steps -->
-<metadata id="m3-figure">{"name": "a1-elimination-steps", "source": "figs/A1/a1-elimination-steps.py", "function": "elimination_steps", "labels": ["fig:elimination-steps"], "sha256": "3f4472783b7981c727cb1a74f3b208a47902951b916bfdc79b65771d36b2d1a4"}</metadata>
+<metadata id="m3-figure">{"name": "a1-elimination-steps", "source": "figs/A1/a1-elimination-steps.py", "function": "elimination_steps", "labels": ["fig:elimination-steps"], "sha256": "3c994b9f9a24eb87eb0929d28c71dccb78b7108f8a325fc81c858a8a7d1b269c"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -93,7 +93,7 @@
 <path clip-rule="nonzero" d="M 260 0.08 L 352 0.08 L 352 25 L 260 25 Z M 260 0.08 "/>
 </clipPath>
 <clipPath id="clip-7">
-<path clip-rule="nonzero" d="M 340 0.08 L 376.98 0.08 L 376.98 53 L 340 53 Z M 340 0.08 "/>
+<path clip-rule="nonzero" d="M 339 0.08 L 376.98 0.08 L 376.98 53 L 339 53 Z M 339 0.08 "/>
 </clipPath>
 <clipPath id="clip-8">
 <path clip-rule="nonzero" d="M 354 54 L 376.98 54 L 376.98 76 L 354 76 Z M 354 54 "/>
