@@ -217,6 +217,14 @@ symbols:
     meaning: the field of the rational numbers
     concept: field
     volume: A1
+  - latex: '\dim .'
+    meaning: the dimension of a vector space, the number of vectors in a basis
+    concept: dimension
+    volume: A1
+  - latex: '[.]_{.}'
+    meaning: the coordinate vector of a vector in a basis, as [\mathbf{x}]_{\mathcal{B}}
+    concept: coordinate-vector
+    volume: A1
   - latex: '\det .'
     meaning: the determinant of a square matrix
     concept: determinant

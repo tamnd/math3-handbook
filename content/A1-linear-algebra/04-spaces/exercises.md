@@ -150,7 +150,7 @@ Let $W$ be the subspace of the sequences with $a_{k+2} = a_{k+1} + a_k$.
 3. Write a program that computes $F_k$ by the rule in integer arithmetic and by Binet's formula in `float64`. Find the first $k$ for which the rounded value of the formula differs from $F_k$, and explain why.
 4. Show that $F_{k+1}/F_k$ tends to $\varphi$, using the formula.
 
-Hefferon solves linear recurrences with vector spaces in a topic of his book [@hefferon2020, Chapter Two].
+Hefferon solves linear recurrences with vector spaces in a topic of his book [@hefferon2020, Topic: Linear Recurrences].
 :::
 
 ## Talk about it

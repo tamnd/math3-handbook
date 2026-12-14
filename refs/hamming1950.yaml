@@ -2,7 +2,7 @@ key: hamming1950
 type: article
 authors: [Richard W. Hamming]
 title: Error detecting and error correcting codes
-journal: Bell System Technical Journal
+venue: Bell System Technical Journal
 volume: 29
 number: 2
 year: 1950

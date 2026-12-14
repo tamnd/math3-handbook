@@ -291,6 +291,11 @@
 - id: linear-independence
   term:
     en: linear independence
+  forms:
+    en: [linearly independent, linearly dependent, linear dependence]
+  home: A1/05-dimension/01-independence
+  prerequisites: [linear-combination, vector-space]
+  lean: Math3.A1.LinIndep
   mathlib: LinearIndependent
 - id: parallelepiped
   term:
@@ -488,3 +493,66 @@
   prerequisites: []
   lean: Math3.A1.FieldRules
   mathlib: Field
+- id: basis
+  term:
+    en: basis
+  forms:
+    en: [bases]
+  home: A1/05-dimension/03-bases
+  prerequisites: [linear-independence, span]
+  lean: Math3.A1.IsBasis
+  mathlib: Module.Basis
+- id: standard-basis
+  term:
+    en: standard basis
+  forms:
+    en: [standard bases]
+  home: A1/05-dimension/03-bases
+  prerequisites: [basis]
+  lean: Math3.A1.stdBasis
+  mathlib: Pi.basisFun
+- id: finite-dimensional
+  term:
+    en: finite-dimensional
+  forms:
+    en: [finite-dimensional space, finite-dimensional spaces, infinite-dimensional]
+  home: A1/05-dimension/03-bases
+  prerequisites: [span, vector-space]
+  lean: Math3.A1.IsFiniteDim
+  mathlib: Module.Finite
+- id: dimension
+  term:
+    en: dimension
+  forms:
+    en: [dimensions]
+  home: A1/05-dimension/04-dimension-of-a-space
+  prerequisites: [basis, finite-dimensional]
+  lean: Math3.A1.dim
+  mathlib: Module.finrank
+- id: coordinate-vector
+  term:
+    en: coordinate vector
+  forms:
+    en: [coordinate vectors, coordinates]
+  home: A1/05-dimension/05-coordinate-vectors
+  prerequisites: [basis]
+  lean: Math3.A1.coords
+  mathlib: Module.Basis.repr
+- id: row-space
+  term:
+    en: row space
+  forms:
+    en: [row spaces]
+  home: A1/05-dimension/06-four-subspaces
+  prerequisites: [column-space, transpose]
+  lean: Math3.A1.rowSpace
+  mathlib: Matrix.rank_transpose
+- id: left-null-space
+  term:
+    en: left null space
+  forms:
+    en: [left null spaces]
+  home: A1/05-dimension/06-four-subspaces
+  prerequisites: [null-space, transpose]
+  lean: Math3.A1.leftNullSpace
+  mathlib: LinearMap.ker

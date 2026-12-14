@@ -14,4 +14,4 @@ Chapter 5 asks how many vectors a subspace needs for a spanning list. The answer
 
 ## Other books
 
-[@axler2024, Chapter 1] defines vector spaces over $\mathbb{R}$ and $\mathbb{C}$ at the same time and treats sums and direct sums of many subspaces with care. [@hefferon2020, Chapter Two] gives many examples of spaces and subspaces, with a topic on linear recurrences. [@strang2023, Chapter 3] stays with $\mathbb{R}^n$ and puts the column space and the null space first, as the center of the subject. [@roman2008, Chapter 1] works over any field from the start, for a reader who wants the general theory.
+[@axler2024, Chapter 1] defines vector spaces over $\mathbb{R}$ and $\mathbb{C}$ at the same time and treats sums and direct sums of many subspaces with care. [@hefferon2020, Chapter Two] gives many examples of spaces and subspaces, and returns to the sequences of @exr:fibonacci-space in a topic on linear recurrences. [@strang2023, Chapter 3] stays with $\mathbb{R}^n$ and puts the column space and the null space first, as the center of the subject. [@roman2008, Chapter 1] works over any field from the start, for a reader who wants the general theory.

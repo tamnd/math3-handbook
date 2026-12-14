@@ -1,0 +1,12 @@
+key: strang1993
+type: article
+authors: [Gilbert Strang]
+title: The fundamental theorem of linear algebra
+venue: The American Mathematical Monthly
+volume: 100
+number: 9
+year: 1993
+pages: 848-855
+doi: 10.1080/00029890.1993.11990500
+open: false
+note: The four subspaces of a matrix with their dimensions and the orthogonality between them, drawn in the picture that many textbooks now use.
