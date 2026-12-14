@@ -1,0 +1,9 @@
+title: "Mười và thêm mấy: các số đến 20"
+budget: 14
+concepts: [teen-number, make-ten, break-ten]
+figures: [s1-teen-opening, s1-ten-and-three, s1-thirteen-thirtyone, s1-line-to-20, s1-make-ten-add, s1-make-ten-line, s1-break-ten, s1-teen-bingo, s1-practice-teen-frames, s1-practice-teen-sums]
+sources: [miller1995, dehaene2011, ifrah2000, ma1999, hironaka2006, clements2014]
+source: content/S1-numbers-to-100/07-numbers-to-20/chapter.yaml
+source_hash: "50ec0ec6"
+translator: agent
+reviewed_by: ""
