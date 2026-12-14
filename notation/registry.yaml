@@ -144,6 +144,14 @@ symbols:
     meaning: the vector of the directed segment from one point to another, as \overrightarrow{AB}
     concept: directed-segment
     volume: S23
+  - latex: '-\mathbf{.}'
+    meaning: the opposite of a vector, as -\mathbf{v}, the vector of the same length that points the other way
+    concept: opposite-vector
+    volume: S23
+  - latex: 't\mathbf{.}'
+    meaning: the multiple of a vector by a real number t, as t\mathbf{v}
+    concept: scalar-multiple
+    volume: S23
   - latex: '\mathbf{e}_{.}'
     meaning: the unit vector along an axis, as \mathbf{e}_1, \mathbf{e}_2 and \mathbf{e}_3
     concept: unit-vector
@@ -158,7 +166,7 @@ symbols:
     volume: S23
     local:
       - meaning: an index that counts terms, as a_i
-        scope: volumes with no complex numbers; S23 does not use i as an index
+        scope: A1
   - latex: '\mathbb{C}'
     macro: \C
     meaning: the complex numbers
