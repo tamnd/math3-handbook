@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.79pt" height="147.04pt" viewBox="0 0 271.79 147.04">
 <!-- figure f1-subset-chain from figs/F1/f1-subset-chain.py, function chain; fig:subset-chain -->
-<metadata id="m3-figure">{"name": "f1-subset-chain", "source": "figs/F1/f1-subset-chain.py", "function": "chain", "labels": ["fig:subset-chain"], "sha256": "f9377a4161d7b00221b04f2439885913b992ae0aed561a802d6b581bdb0cbaf3", "alt": "Four nested ovals labelled N, Z, Q and R from the inside out. 0 and 3 lie in N; -2 lies in Z outside N; one half and minus three quarters lie in Q outside Z; the square root of 2 and pi lie in R outside Q."}</metadata>
+<metadata id="m3-figure">{"name": "f1-subset-chain", "source": "figs/F1/f1-subset-chain.py", "function": "chain", "labels": ["fig:subset-chain"], "sha256": "fc246de35a9c65d2b194409f8d100de4250d013af96eab85149cd5e6c4729ea9", "alt": "Four nested ovals labelled N, Z, Q and R from the inside out. 0 and 3 lie in N; -2 lies in Z outside N; one half and minus three quarters lie in Q outside Z; the square root of 2 and pi lie in R outside Q."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

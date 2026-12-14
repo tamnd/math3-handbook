@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.16pt" height="137.16pt" viewBox="0 0 212.16 137.16">
 <!-- figure f1-sets-opening from figs/F1/f1-sets-opening.py, function opening; fig:sets-opening -->
-<metadata id="m3-figure">{"name": "f1-sets-opening", "source": "figs/F1/f1-sets-opening.py", "function": "opening", "labels": ["fig:sets-opening"], "sha256": "ecd4f5daaad301256fcfa6e412ef6e7df91460c7a46085fd679a295706112ca1", "alt": "Two overlapping circles named A and B. A holds 4 and 12 on its own; B holds 9 and 18 on its own; the shaded overlap holds 1, 2, 3 and 6."}</metadata>
+<metadata id="m3-figure">{"name": "f1-sets-opening", "source": "figs/F1/f1-sets-opening.py", "function": "opening", "labels": ["fig:sets-opening"], "sha256": "cf98e543f04b6d12707610017e534d098b098d08ed47f9260b4b83ee0aa530d0", "alt": "Two overlapping circles named A and B. A holds 4 and 12 on its own; B holds 9 and 18 on its own; the shaded overlap holds 1, 2, 3 and 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.37pt" height="96.18pt" viewBox="0 0 378.37 96.18">
 <!-- figure f1-de-morgan-sets from figs/F1/f1-de-morgan-sets.py, function de_morgan; fig:de-morgan-sets -->
-<metadata id="m3-figure">{"name": "f1-de-morgan-sets", "source": "figs/F1/f1-de-morgan-sets.py", "function": "de_morgan", "labels": ["fig:de-morgan-sets"], "sha256": "f04c63f3657ae1f5cebca1b6583fa5eaca07a4940d2aa2593fdd07f422264e02", "alt": "Three panels with two circles A and B in a frame U. (a) both circles shaded. (b) the part of the frame outside both circles shaded. (c) the part outside A and the part outside B lightly shaded; they overlap with a strong shade exactly outside both circles."}</metadata>
+<metadata id="m3-figure">{"name": "f1-de-morgan-sets", "source": "figs/F1/f1-de-morgan-sets.py", "function": "de_morgan", "labels": ["fig:de-morgan-sets"], "sha256": "0ba720cd9523fa2f7b58964d47f5db964d2a8fc85bf26c4b82f02a27f9be25ef", "alt": "Three panels with two circles A and B in a frame U. (a) both circles shaded. (b) the part of the frame outside both circles shaded. (c) the part outside A and the part outside B lightly shaded; they overlap with a strong shade exactly outside both circles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="172.7pt" height="161.34pt" viewBox="0 0 172.7 161.34">
 <!-- figure f1-venn-three from figs/F1/f1-venn-three.py, function venn_three; fig:venn-three -->
-<metadata id="m3-figure">{"name": "f1-venn-three", "source": "figs/F1/f1-venn-three.py", "function": "venn_three", "labels": ["fig:venn-three"], "sha256": "0665856e4d96ce5a2cab3f96b2b877495c7d794ea4a0d89f735557d706b6a8a1", "alt": "Three overlapping circles A, B and C inside a frame U. The eight regions carry the numbers 1 to 8: 1, 2, 3 in one circle only; 4, 5, 6 in two circles; 7 in the middle, in all three; 8 outside all three."}</metadata>
+<metadata id="m3-figure">{"name": "f1-venn-three", "source": "figs/F1/f1-venn-three.py", "function": "venn_three", "labels": ["fig:venn-three"], "sha256": "49b65fff5bc80dff46b93c79df58925581d14fbdac71890204fc033e552c7e79", "alt": "Three overlapping circles A, B and C inside a frame U. The eight regions carry the numbers 1 to 8: 1, 2, 3 in one circle only; 4, 5, 6 in two circles; 7 in the middle, in all three; 8 outside all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -128,8 +128,126 @@
     en: function
     vi: hàm
   forms:
-    en: [functions]
+    en: [functions, map, maps, mapping]
     vi: [hàm số]
+  home: F1/05-functions/01-rules-and-graphs
+  prerequisites: [cartesian-product]
+- id: domain
+  term:
+    en: domain
+  forms:
+    en: [domains]
+  home: F1/05-functions/01-rules-and-graphs
+  prerequisites: [function]
+- id: codomain
+  term:
+    en: codomain
+  forms:
+    en: [codomains]
+  home: F1/05-functions/01-rules-and-graphs
+  prerequisites: [function]
+- id: range
+  term:
+    en: range
+  forms:
+    en: [ranges]
+  home: F1/05-functions/01-rules-and-graphs
+  prerequisites: [function]
+  mathlib: Set.range
+- id: graph-of-function
+  term:
+    en: graph
+  forms:
+    en: [graphs, graph of a function]
+  home: F1/05-functions/01-rules-and-graphs
+  prerequisites: [function, cartesian-product]
+- id: set-image
+  term:
+    en: image
+  forms:
+    en: [images, image of a set]
+  home: F1/05-functions/02-image-preimage
+  prerequisites: [function, subset]
+  mathlib: Set.image
+- id: preimage
+  term:
+    en: preimage
+  forms:
+    en: [preimages, inverse image]
+  home: F1/05-functions/02-image-preimage
+  prerequisites: [function, subset]
+  mathlib: Set.preimage
+- id: composition
+  term:
+    en: composition
+  forms:
+    en: [composite, composites, compositions]
+  home: F1/05-functions/03-composition
+  prerequisites: [function]
+  mathlib: Function.comp
+- id: identity-function
+  term:
+    en: identity function
+  forms:
+    en: [identity functions]
+  home: F1/05-functions/03-composition
+  prerequisites: [function]
+  mathlib: id
+- id: injective
+  term:
+    en: injective
+  forms:
+    en: [injection, injections, one-to-one]
+  home: F1/05-functions/04-injective-surjective
+  prerequisites: [function]
+  mathlib: Function.Injective
+- id: surjective
+  term:
+    en: surjective
+  forms:
+    en: [surjection, surjections, onto]
+  home: F1/05-functions/04-injective-surjective
+  prerequisites: [function]
+  mathlib: Function.Surjective
+- id: bijective
+  term:
+    en: bijective
+  forms:
+    en: [bijection, bijections, one-to-one correspondence]
+  home: F1/05-functions/04-injective-surjective
+  prerequisites: [injective, surjective]
+  mathlib: Function.Bijective
+- id: inverse-function
+  term:
+    en: inverse function
+  forms:
+    en: [inverse functions]
+  home: F1/05-functions/05-inverse-functions
+  prerequisites: [bijective, composition, identity-function]
+  mathlib: Function.invFun
+- id: left-inverse
+  term:
+    en: left inverse
+  forms:
+    en: [left inverses]
+  home: F1/05-functions/05-inverse-functions
+  prerequisites: [composition, identity-function]
+  mathlib: Function.LeftInverse
+- id: right-inverse
+  term:
+    en: right inverse
+  forms:
+    en: [right inverses]
+  home: F1/05-functions/05-inverse-functions
+  prerequisites: [composition, identity-function]
+  mathlib: Function.RightInverse
+- id: sequence
+  term:
+    en: sequence
+  forms:
+    en: [sequences]
+  home: F1/05-functions/06-sequences-families
+  prerequisites: [function, indexed-family]
 
 # F1 Chapter 1: Statements and connectives
 - id: statement

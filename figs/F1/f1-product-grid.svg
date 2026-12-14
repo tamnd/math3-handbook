@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="197.28pt" height="114.29pt" viewBox="0 0 197.28 114.29">
 <!-- figure f1-product-grid from figs/F1/f1-product-grid.py, function grid; fig:product-grid -->
-<metadata id="m3-figure">{"name": "f1-product-grid", "source": "figs/F1/f1-product-grid.py", "function": "grid", "labels": ["fig:product-grid"], "sha256": "da5c6d4c0423c0551841ca9a5072db5814d4c0cfd563da5ec18f91c3b4404938", "alt": "A grid of six dots in three columns and two rows. Below the columns stand 1, 2 and 3, and to the left of the rows stand p and q. Each dot carries its pair, from (1, p) to (3, q). The row of q is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "f1-product-grid", "source": "figs/F1/f1-product-grid.py", "function": "grid", "labels": ["fig:product-grid"], "sha256": "04d7cad9f6378cb6b13c513c62558ce6072e1f437bd0e1eeacbd8bda23b4f16c", "alt": "A grid of six dots in three columns and two rows. Below the columns stand 1, 2 and 3, and to the left of the rows stand p and q. Each dot carries its pair, from (1, p) to (3, q). The row of q is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

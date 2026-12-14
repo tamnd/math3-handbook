@@ -1,0 +1,11 @@
+key: djukic2006
+type: book
+authors: [Dušan Djukić, Vladimir Janković, Ivan Matić, Nikola Petrović]
+title: "The IMO Compendium: A Collection of Problems Suggested for the International Mathematical Olympiads, 1959-2004"
+publisher: Springer
+series: Problem Books in Mathematics
+year: 2006
+isbn: 978-0-387-24299-6
+doi: 10.1007/0-387-33430-0
+open: false
+note: The problems of the International Mathematical Olympiads and their shortlists, with solutions. Problem 4 of 1987 asks for a function f from N to N with f(f(n)) = n + 1987.

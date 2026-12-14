@@ -1,0 +1,5 @@
+title: Functions
+budget: 28
+concepts: [function, domain, codomain, range, graph-of-function, set-image, preimage, composition, identity-function, injective, surjective, bijective, inverse-function, left-inverse, right-inverse, sequence]
+figures: [f1-arrow-diagram, f1-function-graph, f1-not-a-function, f1-image-preimage, f1-composition-chain, f1-injective-surjective, f1-inverse-mirror, f1-left-right-inverse, f1-sequence-function]
+sources: [kleiner1989, halmos1960, velleman2019, hammack2018, djukic2006, mathlib2026]

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="73.62pt" viewBox="0 0 377.37 73.62">
 <!-- figure f1-venn-two from figs/F1/f1-venn-two.py, function venn_two; fig:venn-two -->
-<metadata id="m3-figure">{"name": "f1-venn-two", "source": "figs/F1/f1-venn-two.py", "function": "venn_two", "labels": ["fig:venn-two"], "sha256": "d4be788d3bf4ae80d90a28c6c2eb9b636b7a929058fe82ef294b677f3d56299b", "alt": "Four panels, each a frame U with two overlapping circles A and B. (a) both circles shaded; (b) only the overlap shaded; (c) the part of A outside B shaded; (d) everything in the frame outside A shaded."}</metadata>
+<metadata id="m3-figure">{"name": "f1-venn-two", "source": "figs/F1/f1-venn-two.py", "function": "venn_two", "labels": ["fig:venn-two"], "sha256": "40d4836fd5c9dd5c6bd00d130fc396882a527db12c53e9c31964859fdbe79962", "alt": "Four panels, each a frame U with two overlapping circles A and B. (a) both circles shaded; (b) only the overlap shaded; (c) the part of A outside B shaded; (d) everything in the frame outside A shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

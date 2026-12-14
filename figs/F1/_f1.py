@@ -209,3 +209,24 @@ def loop_arrow(c, p, color="ink", width: float = style.VECTOR, r: float = 0.17, 
     ts = np.linspace(a0, a1, 40)
     pts = [ctr + r * np.array([math.cos(t), math.sin(t)]) for t in ts]
     c.path(pts, color=color, width=width, arrow="->")
+
+
+def mapping(c, A, B, pairs, xa: float = 0.0, xb: float = 2.0, gap: float = 0.5, names=("A", "B"), color="ink",
+            ovals: bool = True, ya: float = 0.0, yb: float = 0.0):
+    """An arrow diagram: the elements of A in a column at xa, those of B in a column at xb, and an arrow for each
+    pair (a, b). Returns the places of the dots of A and of B, as dictionaries."""
+    pa = dict(zip(A, column(xa, len(A), gap, ya)))
+    pb = dict(zip(B, column(xb, len(B), gap, yb)))
+    if ovals:
+        oval(c, xa, [p[1] for p in pa.values()], name=names[0])
+        oval(c, xb, [p[1] for p in pb.values()], name=names[1])
+    dots(c, list(pa.values()), [str(a) for a in A], side="left")
+    dots(c, list(pb.values()), [str(b) for b in B], side="right")
+    for a, b in pairs:
+        link(c, pa[a], pb[b], color=color)
+    return pa, pb
+
+
+def is_function(A, B, pairs) -> bool:
+    """Each element of A has exactly one arrow, and each arrow ends in B."""
+    return all(sum(1 for x, _ in pairs if x == a) == 1 for a in A) and all(y in B for _, y in pairs)

@@ -481,6 +481,42 @@ symbols:
     meaning: the two formulas are logically equivalent
     concept: logical-equivalence
     volume: F1
+  - latex: '. \colon . \to .'
+    meaning: a function from a domain to a codomain, as in f \colon A \to B
+    concept: function
+    volume: F1
+  - latex: '. \mapsto .'
+    meaning: the function that sends each element to the given value, as in x \mapsto x^2
+    concept: function
+    volume: F1
+  - latex: 'f^{-1}(.)'
+    meaning: the preimage of a set under f
+    concept: preimage
+    volume: F1
+  - latex: 'f(.)'
+    meaning: the value of f at an element, or the image of a set under f
+    concept: function
+    volume: F1
+  - latex: '\Gamma_{.}'
+    meaning: the graph of a function
+    concept: graph-of-function
+    volume: F1
+  - latex: '. \circ .'
+    meaning: the composite of two functions, first the right one and then the left one
+    concept: composition
+    volume: F1
+  - latex: '\operatorname{id}_{.}'
+    meaning: the identity function of a set
+    concept: identity-function
+    volume: F1
+  - latex: 'f^{-1}'
+    meaning: the inverse function of a bijection f
+    concept: inverse-function
+    volume: F1
+  - latex: '(a_{.})'
+    meaning: a sequence with the terms a_n
+    concept: sequence
+    volume: F1
   # N1 Calculus
   - latex: '\sum_{n=1}^{\infty} .'
     meaning: the series with the terms a_n, as \sum_{n=1}^{\infty} a_n, and also its sum when it converges

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="174.2pt" height="166.16pt" viewBox="0 0 174.2 166.16">
 <!-- figure f1-power-set-cube from figs/F1/f1-power-set-cube.py, function cube; fig:power-set-cube -->
-<metadata id="m3-figure">{"name": "f1-power-set-cube", "source": "figs/F1/f1-power-set-cube.py", "function": "cube", "labels": ["fig:power-set-cube"], "sha256": "515a11ff6f0967bb193e85e9e43395f87da4733f9ac16df4700dcc96d9e65632", "alt": "A cube drawn in perspective. Its eight corners are labelled with the subsets of 1, 2, 3: the empty set at the front bottom corner, the whole set at the opposite corner. A path along three edges goes from the empty set through {1} and {1, 2} to {1, 2, 3}."}</metadata>
+<metadata id="m3-figure">{"name": "f1-power-set-cube", "source": "figs/F1/f1-power-set-cube.py", "function": "cube", "labels": ["fig:power-set-cube"], "sha256": "310592c27ee30d096e756c55ae06925265ccd8bc8a005ed06dfd9d2f616d96cc", "alt": "A cube drawn in perspective. Its eight corners are labelled with the subsets of 1, 2, 3: the empty set at the front bottom corner, the whole set at the opposite corner. A path along three edges goes from the empty set through {1} and {1, 2} to {1, 2, 3}."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
