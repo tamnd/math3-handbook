@@ -1,0 +1,9 @@
+title: "Chục và đơn vị"
+budget: 14
+concepts: [tens, ones, place-value]
+figures: [s1-sticks-opening, s1-bundle-steps, s1-decade-bundles, s1-forty-fourteen, s1-place-chart, s1-same-digits, s1-compare-tens, s1-add-tens, s1-grab-bundle, s1-practice-read-bundles]
+sources: [ifrah2000, clements2014, vandewalle2019, hironaka2006, miller1995]
+source: content/S1-numbers-to-100/08-tens-and-ones/chapter.yaml
+source_hash: "92361422"
+translator: agent
+reviewed_by: ""
