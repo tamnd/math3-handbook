@@ -54,7 +54,7 @@ A table of values shows for which numbers an inequality is true. @fig:ine-test-n
 The inequality $2x + 1 < 9$ is true for $0, 1, 2, 3$ and false for $4, 5, 6$. The change happens at $4$, where $2x + 1 = 9$.
 :::
 
-The table tests only seven numbers. Between them lie other solutions, as $3.5$: $2 \cdot 3.5 + 1 = 8 < 9$. Below $0$ lie more, as $-10$. In Section @sec:solving-inequalities you find all the solutions at once: they are the numbers $x < 4$.
+The table tests only seven numbers. Between them lie other solutions, as $3.5$: $2 \cdot 3.5 + 1 = 8 < 9$. Below $0$ lie more, as $-10$. In @sec:solving-inequalities you find all the solutions at once: they are the numbers $x < 4$.
 
 These are not inequalities. The sentence $2x + 1 = 9$ is an equation. The row $2x + 1$ is an [[expression]]: it has no sign of comparison, so it is not true or false. The sentence $5 < 3$ is an inequality, but it has no letter and it is false.
 

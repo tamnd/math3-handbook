@@ -60,7 +60,7 @@ $$ g(0) + g(\tfrac12) = \big(f(\tfrac12) - f(0)\big) + \big(f(1) - f(\tfrac12)\b
 So $g(0)$ and $g(\tfrac12)$ are $0$ or have opposite signs. In both cases @thm:intermediate-value gives an $x \in [0, \tfrac12]$ with $g(x) = 0$.
 :::
 
-The same idea with $g(x) = f(x + \tfrac1n) - f(x)$ gives a chord of length $1/n$ for each $n \ge 1$. For lengths that are not of the form $1/n$ the statement can fail; Exercise @exr:int-universal-chord gives both parts.
+The same idea with $g(x) = f(x + \tfrac1n) - f(x)$ gives a chord of length $1/n$ for each $n \ge 1$. For lengths that are not of the form $1/n$ the statement can fail; @exr:int-universal-chord gives both parts.
 
 ::: pitfall pit:int-into-itself
 @prop:fixed-point-interval needs a map of $[a, b]$ into the same interval $[a, b]$. The map $f(x) = x + 1$ is continuous on $[0, 1]$, with values in the closed interval $[1, 2]$, and it has no fixed point. The proof fails at the start: $f(b) \le b$ is false.

@@ -1,7 +1,7 @@
 ---
 title: Những câu với dấu nhỏ hơn
 source: content/S11-expressions-and-equations/10-inequalities/01-statements-with-less-than.md
-source_hash: "b9bdbe0d"
+source_hash: "9b6ca760"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Một bảng giá trị cho biết bất phương trình đúng với những s�
 Bất phương trình $2x + 1 < 9$ đúng với $0, 1, 2, 3$ và sai với $4, 5, 6$. Sự thay đổi xảy ra tại $4$, nơi $2x + 1 = 9$.
 :::
 
-Bảng chỉ thử bảy số. Giữa chúng còn những nghiệm khác, như $3.5$: $2 \cdot 3.5 + 1 = 8 < 9$. Dưới $0$ còn nhiều nghiệm nữa, như $-10$. Trong Mục @sec:solving-inequalities bạn tìm tất cả các nghiệm cùng một lúc: đó là các số $x < 4$.
+Bảng chỉ thử bảy số. Giữa chúng còn những nghiệm khác, như $3.5$: $2 \cdot 3.5 + 1 = 8 < 9$. Dưới $0$ còn nhiều nghiệm nữa, như $-10$. Trong @sec:solving-inequalities bạn tìm tất cả các nghiệm cùng một lúc: đó là các số $x < 4$.
 
 Những thứ sau không phải là bất phương trình. Câu $2x + 1 = 9$ là một phương trình. Dãy $2x + 1$ là một [[expression]]: nó không có dấu so sánh, nên nó không đúng cũng không sai. Câu $5 < 3$ là một bất phương trình, nhưng nó không có chữ và nó sai.
 
