@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from fractions import Fraction
 
-W, GAP = 1.35, 1.6
+W, GAP = 1.35, 2.2
 
 
 def tikz() -> str:
@@ -17,8 +17,8 @@ def tikz() -> str:
     out = machine(0.6, 0, ["\\times 1.8", "+\\,32"], "C", "F", back=["-\\,32", "\\div 1.8"], bstart="F", bend="C",
                   w=W, gap=GAP)
     xm = 0.6 + GAP + W + GAP / 2
-    out += f"\\node[accent!80!black, above] at ({xm - 0.1:.3f},0.05) {{$1.8C$}};\n"
-    out += f"\\node[accent!80!black, above] at ({xm - 0.1:.3f},-1.7) {{$F - 32$}};\n"
+    out += f"\\node[accent!80!black, above] at ({xm:.3f},0.05) {{$1.8C$}};\n"
+    out += f"\\node[accent!80!black, above] at ({xm:.3f},-1.7) {{$F - 32$}};\n"
     cx = (0.6 + machine_width(2, W, GAP)) / 2
     out += text(cx, -2.6, "(a) the formula and its undo", anchor="north")
     out += text(cx, -3.4, "$1.8 \\cdot 100 + 32 = 180 + 32 = 212$", anchor="north")

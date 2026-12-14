@@ -12,9 +12,9 @@ SX, SY = 1.5, 0.07
 def tikz() -> str:
     assert VA * T == D - VB * T == 36
     out = axes(0, 4.2, 0, 64, SX, SY, xstep=0.5, ystep=6, xlabel_every=1, ylabel_every=12, letter="t", yletter="\\text{km}")
-    out += line(VA, 0, 0, 4.2, 0, 64, SX, SY, style="accent", label="18t", at=3.0, pos="above left")
+    out += line(VA, 0, 0, 4.2, 0, 64, SX, SY, style="accent", label="18t", at=3.0, pos="below right")
     out += line(-VB, D, 0, 4.2, 0, 64, SX, SY, style="ink", label="60 - 12t", at=3.6, pos="above right")
     out += f"\\draw[muted, dashed, line width={CONSTR}pt] ({T * SX:.2f},0) -- ({T * SX:.2f},{36 * SY:.2f}) -- (0,{36 * SY:.2f});\n"
     out += dot(T * SX, 36 * SY, True)
-    out += text(2.25 * SX, 36.6 * SY, "$(2, 36)$", anchor="west", size="\\small")
+    out += text(2.1 * SX, 25.0 * SY, "$(2, 36)$", anchor="north west", size="\\small")
     return out

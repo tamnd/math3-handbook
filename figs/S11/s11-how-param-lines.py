@@ -12,7 +12,7 @@ X0, X1, Y0, Y1 = -4, 7, -3, 9
 def tikz() -> str:
     out = axes(X0, X1, Y0, Y1, SX, SY, xstep=1, ystep=1, xlabel_every=1, ylabel_every=2)
     out += line(0, 6, X0, X1, Y0, Y1, SX, SY, style="ink", label="y = 6", at=-1.4, pos="above")
-    places = {-2: (-2.0, "below left"), 1: (5.0, "below right"), 2: (4.4, "right"), 3: (2.9, "left")}
+    places = {-2: (-2.0, "below left"), 1: (5.0, "below right"), 2: (4.5, "above right"), 3: (3.0, "above left")}
     for a in (-2, 1, 2, 3):
         x = Fraction(6, a)
         assert a * x == 6

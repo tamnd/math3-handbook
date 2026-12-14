@@ -16,7 +16,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $a < b$ | $a$ is less than $b$ | @sec:statements-with-less-than |
-| $a > b$ | $a$ is greater than $b$ | @sec:statements-with-less-than |
-| $a \le b$ | $a$ is less than or equal to $b$ | @sec:statements-with-less-than |
-| $a \ge b$ | $a$ is greater than or equal to $b$ | @sec:statements-with-less-than |
+| $<$ | is less than, as in $a < b$ | @sec:statements-with-less-than |
+| $>$ | is greater than, as in $a > b$ | @sec:statements-with-less-than |
+| $\le$ | is less than or equal to, as in $a \le b$ | @sec:statements-with-less-than |
+| $\ge$ | is greater than or equal to, as in $a \ge b$ | @sec:statements-with-less-than |
