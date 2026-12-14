@@ -572,3 +572,16 @@ symbols:
     meaning: infinity, in the limit of a sequence that tends to infinity; not a real number
     concept: tends-to-infinity
     volume: N1
+  # N1 Calculus, Chapter 3
+  - latex: 'e'
+    meaning: Euler's number, the limit of (1 + 1/n)^n, about 2.71828
+    concept: euler-number
+    volume: N1
+  - latex: '\limsup .'
+    meaning: the limit superior of a sequence, the limit of the suprema of its tails
+    concept: limit-superior
+    volume: N1
+  - latex: '\liminf .'
+    meaning: the limit inferior of a sequence, the limit of the infima of its tails
+    concept: limit-inferior
+    volume: N1

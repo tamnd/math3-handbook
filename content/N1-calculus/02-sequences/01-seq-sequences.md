@@ -15,7 +15,7 @@ A sequence can be given by a formula for its $n$-th term, by a rule that makes e
 4. The description "$d_n$ is $\sqrt{2}$ cut off after $n$ decimals" gives $1.4, 1.41, 1.414, 1.4142, \dots$. We know each term, but no formula in $n$.
 :::
 
-A rule of the third kind is a recursion, and F1, Chapter 7 shows that it defines exactly one sequence. A recursion can be easy to state and hard to solve: Exercise @exr:seq-golden-ratio and the last exercise of the chapter are of this kind.
+A rule of the third kind is a recursion, and F1, Chapter 7 shows that it defines exactly one sequence. A recursion can be easy to state and hard to solve: @exr:seq-golden-ratio and the last exercise of the chapter are of this kind.
 
 ## Two pictures
 

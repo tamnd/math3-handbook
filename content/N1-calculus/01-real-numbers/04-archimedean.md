@@ -69,10 +69,10 @@ A rational between $x = 0.41$ and $y = 0.58$. The gap is $0.17 > 1/6$, so the gr
 Let $x = 0.71$ and $y = 0.74$. The gap is $0.03$, and $1/34 \approx 0.0294 < 0.03$, so $n = 34$ works. Then $nx = 24.14$, $m = \lfloor 24.14 \rfloor + 1 = 25$, and $q = 25/34 \approx 0.7353$, which lies between $0.71$ and $0.74$. A smaller denominator may also work (here $3/4$ does not, but $5/7 \approx 0.714$ does); the proof gives one rational, not the simplest one.
 :::
 
-Apply the theorem again to $x < q$ and to $q < y$. This gives two more rationals, and so on, so each interval of positive length contains infinitely many rationals. Exercise @exr:reals-irrationals-dense shows that the irrationals are dense as well.
+Apply the theorem again to $x < q$ and to $q < y$. This gives two more rationals, and so on, so each interval of positive length contains infinitely many rationals. @exr:reals-irrationals-dense shows that the irrationals are dense as well.
 
 ::: remark rem:reals-non-archimedean (An ordered field that is not Archimedean)
-Let $F$ be the set of fractions $p(t)/q(t)$ of polynomials with real coefficients, $q \neq 0$. Call such a fraction positive when the leading coefficients of $p$ and $q$ have the same sign. With this order, $F$ is an ordered field, and $t - n$ is positive for every $n \in \mathbb{N}$, so $t > n$ for all $n$. In $F$ the natural numbers are bounded above by $t$, and $1/t$ is a positive element smaller than every $1/n$. So $F$ is an ordered field where @thm:reals-archimedean fails, and by the proof above it is not complete. Exercise @exr:reals-rational-functions checks the details.
+Let $F$ be the set of fractions $p(t)/q(t)$ of polynomials with real coefficients, $q \neq 0$. Call such a fraction positive when the leading coefficients of $p$ and $q$ have the same sign. With this order, $F$ is an ordered field, and $t - n$ is positive for every $n \in \mathbb{N}$, so $t > n$ for all $n$. In $F$ the natural numbers are bounded above by $t$, and $1/t$ is a positive element smaller than every $1/n$. So $F$ is an ordered field where @thm:reals-archimedean fails, and by the proof above it is not complete. @exr:reals-rational-functions checks the details.
 :::
 
 ::: check chk:archimedean

@@ -1,0 +1,9 @@
+key: hardy2008
+type: book
+authors: [G. H. Hardy, E. M. Wright]
+title: "An Introduction to the Theory of Numbers"
+publisher: Oxford University Press
+edition: 6
+year: 2008
+open: false
+note: Revised by D. R. Heath-Brown and J. H. Silverman. Chapter 23 proves Kronecker's theorem in one dimension, that for an irrational number t the fractional parts of t, 2t, 3t and so on come arbitrarily close to every number between 0 and 1.

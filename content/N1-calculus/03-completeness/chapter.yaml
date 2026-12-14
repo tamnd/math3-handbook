@@ -1,0 +1,5 @@
+title: Completeness at work
+budget: 24
+concepts: [monotone-sequence, euler-number, subsequence, peak, cauchy-sequence, limit-superior, limit-inferior]
+figures: [n1-monotone-bounded, n1-heron-iteration, n1-e-sequence, n1-subsequence, n1-bisection-bw, n1-peak-points, n1-cauchy-tail, n1-limsup-liminf]
+sources: [abbott2015, spivak2008, rudin1976, knopp1990, heath1921, russ1980, cauchy1821, hardy2008, oconnor2005b, oconnor1998w, oconnor2005a]

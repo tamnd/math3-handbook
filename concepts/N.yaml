@@ -308,3 +308,52 @@
     en: [strictly decreasing, strictly monotone]
   home: N1/06-intervals/05-int-inverse
   prerequisites: [function]
+# N1 Calculus, Chapter 3
+- id: monotone-sequence
+  term:
+    en: monotone
+  forms:
+    en: [increasing, decreasing, monotone sequence, monotone sequences]
+  home: N1/03-completeness/01-cpl-monotone
+  prerequisites: [limit-of-sequence]
+  mathlib: Monotone
+- id: euler-number
+  term:
+    en: Euler's number
+  home: N1/03-completeness/02-cpl-number-e
+  prerequisites: [monotone-sequence]
+  mathlib: Real.exp
+- id: subsequence
+  term:
+    en: subsequence
+  forms:
+    en: [subsequences]
+  home: N1/03-completeness/03-cpl-subsequences
+  prerequisites: [limit-of-sequence]
+- id: peak
+  term:
+    en: peak
+  forms:
+    en: [peaks]
+  home: N1/03-completeness/03-cpl-subsequences
+  prerequisites: [subsequence]
+- id: cauchy-sequence
+  term:
+    en: Cauchy sequence
+  forms:
+    en: [Cauchy sequences]
+  home: N1/03-completeness/04-cpl-cauchy
+  prerequisites: [limit-of-sequence]
+  mathlib: CauchySeq
+- id: limit-superior
+  term:
+    en: limit superior
+  home: N1/03-completeness/05-cpl-limsup
+  prerequisites: [supremum, bounded-sequence]
+  mathlib: Filter.limsup
+- id: limit-inferior
+  term:
+    en: limit inferior
+  home: N1/03-completeness/05-cpl-limsup
+  prerequisites: [infimum, bounded-sequence]
+  mathlib: Filter.liminf

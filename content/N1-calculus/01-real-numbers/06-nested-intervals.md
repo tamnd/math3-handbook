@@ -48,7 +48,7 @@ Nested intervals. (a) Closed intervals $I_1 \supseteq I_2 \supseteq \dots$; the 
 3. Rational intervals: the bisection intervals of @alg:reals-bisection-sqrt, taken in $\mathbb{Q}$, are nested closed bounded intervals of $\mathbb{Q}$. Their only common point in $\mathbb{R}$ is $\sqrt{2}$, so in $\mathbb{Q}$ they have no common point. The property fails in $\mathbb{Q}$ because the supremum in the proof may not exist there.
 :::
 
-Item 3 shows that the nested interval property is a form of completeness. Exercise @exr:reals-nested-implies-complete proves the converse: an Archimedean ordered field with the nested interval property is complete. With the property, bisection gives a second proof of @thm:reals-nth-root for $n = 2$. The bisection intervals for $\sqrt{x}$ are nested, and their lengths $(b - a)/2^k$ become smaller than any $\varepsilon$, so they meet in one point $y$. Exercise @exr:reals-bisection-proof shows that $y^2 = x$.
+Item 3 shows that the nested interval property is a form of completeness. @exr:reals-nested-implies-complete proves the converse: an Archimedean ordered field with the nested interval property is complete. With the property, bisection gives a second proof of @thm:reals-nth-root for $n = 2$. The bisection intervals for $\sqrt{x}$ are nested, and their lengths $(b - a)/2^k$ become smaller than any $\varepsilon$, so they meet in one point $y$. @exr:reals-bisection-proof shows that $y^2 = x$.
 
 ## Decimal expansions
 

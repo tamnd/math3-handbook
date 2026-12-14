@@ -58,7 +58,7 @@ $$ n = (1 + h_n)^n \ge 1 + n h_n + \binom{n}{2} h_n^2 > \frac{n (n - 1)}{2} h_n^
 Divide by $n(n - 1)/2$: $h_n^2 < 2/(n - 1)$, so $0 < h_n < \sqrt{2/(n - 1)}$. The right side tends to 0, as $1/\sqrt{n}$ does, so $h_n \to 0$ by the squeeze theorem.
 :::
 
-The sequence in @fig:seq-nth-root-n falls slowly: $\sqrt[50]{50} \approx 1.081$ and $\sqrt[1000]{1000} \approx 1.0069$. Exercise @exr:seq-nth-root-amgm gives a second proof, by the inequality of arithmetic and geometric means.
+The sequence in @fig:seq-nth-root-n falls slowly: $\sqrt[50]{50} \approx 1.081$ and $\sqrt[1000]{1000} \approx 1.0069$. @exr:seq-nth-root-amgm gives a second proof, by the inequality of arithmetic and geometric means.
 
 ::: figure fig:seq-nth-root-n {fig=n1-nth-root-n width=1}
 The sequence $\sqrt[n]{n}$ for $n = 1$ to 50. It rises from 1 to its largest value $\sqrt[3]{3} \approx 1.442$ at $n = 3$ and then falls toward 1. The dashed curve is the bound $1 + \sqrt{2/(n - 1)}$ of the proof.

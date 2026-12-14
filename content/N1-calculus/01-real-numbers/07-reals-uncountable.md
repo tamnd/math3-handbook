@@ -28,7 +28,7 @@ Cantor's argument on the list $x_1 = 0.2$, $x_2 = 0.5$, $x_3 = 0.35$, $x_4 = 0.3
 
 The proof uses completeness through @prop:reals-nested-intervals, and it needs it: run in $\mathbb{Q}$ with a list of all rationals, the same construction gives nested intervals with no rational common point. That is no contradiction. It only shows again that nested intervals in $\mathbb{Q}$ may have an empty intersection.
 
-F1, Chapter 10 proves with the diagonal argument that the set of sequences of 0s and 1s is uncountable. The same idea works for decimal expansions. From a list of numbers in $[0, 1]$, build a number whose $n$-th decimal differs from the $n$-th decimal of $x_n$. Avoid the digits 0 and 9, so that the trouble with $0.999\dots = 1$ of @sec:nested-intervals does not arise. Exercise @exr:reals-diagonal asks for the details.
+F1, Chapter 10 proves with the diagonal argument that the set of sequences of 0s and 1s is uncountable. The same idea works for decimal expansions. From a list of numbers in $[0, 1]$, build a number whose $n$-th decimal differs from the $n$-th decimal of $x_n$. Avoid the digits 0 and 9, so that the trouble with $0.999\dots = 1$ of @sec:nested-intervals does not arise. @exr:reals-diagonal asks for the details.
 
 Since $\mathbb{Q}$ is countable and $\mathbb{R}$ is not, the irrational numbers are uncountable. If they formed a sequence, we could merge it with a list of $\mathbb{Q}$, taking terms from the two lists in turn. That would list all of $\mathbb{R}$. So in the sense of counting, almost every real number is irrational, even though each interval contains rationals.
 
