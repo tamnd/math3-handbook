@@ -7,7 +7,7 @@ Long ago, people kept track of their animals by matching. For each sheep that we
 :::
 
 ::: note {for=history}
-The equal sign $=$ was first printed in 1557, in a book by Robert Recorde from Wales. He chose two lines of the same length, because "no two things can be more equal". The signs $>$ and $<$ were first printed in 1631, in a book by Thomas Harriot from England [@cajori1993].
+The equal sign $=$ was first printed in 1557, in a book by Robert Recorde from Wales. He chose two lines of the same length, because "no two things can be more equal". The signs $>$ and $<$ were first printed in 1631, in a book by Thomas Harriot from England [@cajori1928, Volume 1].
 :::
 
 ::: note {for=history}
