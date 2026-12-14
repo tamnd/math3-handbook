@@ -1,6 +1,779 @@
 # The concept registry of shelf S: School (concepts/README.md, docs/content-format.md section 6).
 # Each concept has one home: the section that defines it, with the term in bold.
 
+# S1 Numbers to 100
+- id: counting
+  term:
+    en: count
+    vi: đếm
+    zh-CN: 数数
+    ja: 数える
+  reading:
+    ja: かぞえる
+  forms:
+    en: [counts, counted, counting]
+  home: S1/01-how-many/01-one-word-each
+  prerequisites: []
+  mathlib: Finset.card
+- id: number
+  term:
+    en: number
+    vi: số
+    zh-CN: 数
+    ja: 数
+  reading:
+    ja: かず
+  forms:
+    en: [numbers]
+  home: S1/01-how-many/02-the-last-word
+  prerequisites: [counting]
+  mathlib: Nat
+- id: tally-mark
+  term:
+    en: tally mark
+    vi: vạch đếm
+    zh-CN: 计数符号
+    ja: 画線法
+  reading:
+    ja: かくせんほう
+  forms:
+    en: [tally marks]
+  home: S1/01-how-many/04-see-at-once
+  prerequisites: [counting]
+- id: digit
+  term:
+    en: digit
+    vi: chữ số
+    zh-CN: 数字
+    ja: 数字
+  reading:
+    ja: すうじ
+  forms:
+    en: [digits]
+  home: S1/02-up-to-ten/01-write-numbers
+  prerequisites: [number]
+  mathlib: Nat.digits
+- id: zero
+  term:
+    en: zero
+    vi: số không
+    zh-CN: 零
+    ja: 零
+  reading:
+    ja: れい
+  home: S1/02-up-to-ten/02-zero-is-none
+  prerequisites: [number]
+- id: one-more
+  term:
+    en: one more
+    vi: thêm một
+    zh-CN: 多一
+    ja: 1 大きい
+  reading:
+    ja: いちおおきい
+  home: S1/02-up-to-ten/03-one-more-one-less
+  prerequisites: [number]
+  mathlib: Nat.succ
+- id: one-less
+  term:
+    en: one less
+    vi: bớt một
+    zh-CN: 少一
+    ja: 1 小さい
+  reading:
+    ja: いちちいさい
+  home: S1/02-up-to-ten/03-one-more-one-less
+  prerequisites: [one-more]
+  mathlib: Nat.pred
+- id: ten-frame
+  term:
+    en: ten frame
+    vi: khung mười ô
+    zh-CN: 十格框
+    ja: 10 のわく
+  reading:
+    ja: じゅうのわく
+  forms:
+    en: [ten frames]
+  home: S1/02-up-to-ten/04-ten-frame
+  prerequisites: [number]
+- id: number-line
+  term:
+    en: number line
+    vi: tia số
+    zh-CN: 数轴
+    ja: 数直線
+  reading:
+    ja: すうちょくせん
+  forms:
+    en: [number lines]
+  home: S1/02-up-to-ten/05-number-line-to-ten
+  prerequisites: [number, one-more]
+- id: match
+  term:
+    en: match
+    vi: ghép cặp
+    zh-CN: 一一对应
+    ja: 1 対 1 対応
+  reading:
+    ja: いちたいいちたいおう
+  forms:
+    en: [matches, matched, matching]
+  home: S1/03-which-has-more/01-match-one-to-one
+  prerequisites: [counting]
+- id: more
+  term:
+    en: more
+    vi: nhiều hơn
+    zh-CN: 多
+    ja: 多い
+  reading:
+    ja: おおい
+  home: S1/03-which-has-more/01-match-one-to-one
+  prerequisites: [match]
+- id: fewer
+  term:
+    en: fewer
+    vi: ít hơn
+    zh-CN: 少
+    ja: 少ない
+  reading:
+    ja: すくない
+  home: S1/03-which-has-more/01-match-one-to-one
+  prerequisites: [match]
+- id: equal
+  term:
+    en: equal
+    vi: bằng nhau
+    zh-CN: 同样多
+    ja: 同じ数
+  reading:
+    ja: おなじかず
+  home: S1/03-which-has-more/01-match-one-to-one
+  prerequisites: [match]
+- id: greater-than
+  term:
+    en: greater than
+    vi: lớn hơn
+    zh-CN: 大于
+    ja: より大きい
+  reading:
+    ja: よりおおきい
+  home: S1/03-which-has-more/03-signs-to-compare
+  prerequisites: [more, number-line]
+  mathlib: GT.gt
+- id: less-than
+  term:
+    en: less than
+    vi: bé hơn
+    zh-CN: 小于
+    ja: より小さい
+  reading:
+    ja: よりちいさい
+  home: S1/03-which-has-more/03-signs-to-compare
+  prerequisites: [fewer, number-line]
+  mathlib: LT.lt
+- id: equal-sign
+  term:
+    en: equal sign
+    vi: dấu bằng
+    zh-CN: 等号
+    ja: 等号
+  reading:
+    ja: とうごう
+  forms:
+    en: [equal signs]
+  home: S1/03-which-has-more/03-signs-to-compare
+  prerequisites: [equal]
+  mathlib: Eq
+- id: ordinal-number
+  term:
+    en: ordinal number
+    vi: số thứ tự
+    zh-CN: 序数
+    ja: 順序数
+  reading:
+    ja: じゅんじょすう
+  forms:
+    en: [ordinal numbers]
+  home: S1/03-which-has-more/04-first-second-third
+  prerequisites: [counting]
+- id: number-bond
+  term:
+    en: number bond
+    vi: sơ đồ tách gộp
+    zh-CN: 分合图
+    ja: 数の分解図
+  reading:
+    ja: かずのぶんかいず
+  forms:
+    en: [number bonds]
+  home: S1/04-make-ten/01-parts-and-whole
+  prerequisites: [number]
+- id: part
+  term:
+    en: part
+    vi: phần
+    zh-CN: 部分
+    ja: 部分
+  reading:
+    ja: ぶぶん
+  forms:
+    en: [parts]
+  home: S1/04-make-ten/01-parts-and-whole
+  prerequisites: [number]
+- id: whole
+  term:
+    en: whole
+    vi: toàn bộ
+    zh-CN: 整体
+    ja: 全体
+  reading:
+    ja: ぜんたい
+  home: S1/04-make-ten/01-parts-and-whole
+  prerequisites: [number]
+- id: ten-pair
+  term:
+    en: ten pair
+    vi: cặp số tạo thành 10
+    zh-CN: 凑十的一对数
+    ja: 10 の補数
+  reading:
+    ja: じゅうのほすう
+  forms:
+    en: [ten pairs]
+  home: S1/04-make-ten/03-pairs-that-make-ten
+  prerequisites: [number-bond, ten-frame]
+- id: addition
+  term:
+    en: add
+    vi: phép cộng
+    zh-CN: 加法
+    ja: たし算
+  reading:
+    ja: たしざん
+  forms:
+    en: [adds, added, adding, addition]
+  home: S1/05-adding/01-put-together
+  prerequisites: [number-bond]
+  mathlib: Nat.add
+- id: sum
+  term:
+    en: sum
+    vi: tổng
+    zh-CN: 和
+    ja: 和
+  reading:
+    ja: わ
+  forms:
+    en: [sums]
+  home: S1/05-adding/01-put-together
+  prerequisites: [addition]
+- id: plus-sign
+  term:
+    en: plus sign
+    vi: dấu cộng
+    zh-CN: 加号
+    ja: プラス記号
+  reading:
+    ja: ぷらすきごう
+  forms:
+    en: [plus signs]
+  home: S1/05-adding/01-put-together
+  prerequisites: [addition]
+- id: count-on
+  term:
+    en: count on
+    vi: đếm thêm
+    zh-CN: 接着数
+    ja: 数えたし
+  reading:
+    ja: かぞえたし
+  forms:
+    en: [counts on, counted on, counting on]
+  home: S1/05-adding/02-add-on
+  prerequisites: [addition, number-line]
+- id: double
+  term:
+    en: double
+    vi: gấp đôi
+    zh-CN: 双倍
+    ja: 倍
+  reading:
+    ja: ばい
+  forms:
+    en: [doubles]
+  home: S1/05-adding/04-zero-and-doubles
+  prerequisites: [addition]
+- id: number-sentence
+  term:
+    en: number sentence
+    vi: phép tính
+    zh-CN: 算式
+    ja: 式
+  reading:
+    ja: しき
+  forms:
+    en: [number sentences]
+  home: S1/05-adding/05-adding-stories
+  prerequisites: [addition, equal-sign]
+- id: subtraction
+  term:
+    en: subtract
+    vi: phép trừ
+    zh-CN: 减法
+    ja: ひき算
+  reading:
+    ja: ひきざん
+  forms:
+    en: [subtracts, subtracted, subtracting, subtraction]
+  home: S1/06-subtracting/01-take-away
+  prerequisites: [number-bond]
+  mathlib: Nat.sub
+- id: difference
+  term:
+    en: difference
+    vi: hiệu
+    zh-CN: 差
+    ja: 差
+  reading:
+    ja: さ
+  forms:
+    en: [differences]
+  home: S1/06-subtracting/01-take-away
+  prerequisites: [subtraction]
+- id: minus-sign
+  term:
+    en: minus sign
+    vi: dấu trừ
+    zh-CN: 减号
+    ja: マイナス記号
+  reading:
+    ja: まいなすきごう
+  forms:
+    en: [minus signs]
+  home: S1/06-subtracting/01-take-away
+  prerequisites: [subtraction]
+- id: count-back
+  term:
+    en: count back
+    vi: đếm lùi
+    zh-CN: 倒着数
+    ja: 数えひき
+  reading:
+    ja: かぞえひき
+  forms:
+    en: [counts back, counted back, counting back]
+  home: S1/06-subtracting/02-count-back
+  prerequisites: [subtraction, number-line]
+- id: fact-family
+  term:
+    en: fact family
+    vi: nhóm phép tính
+    zh-CN: 一图四式
+    ja: たし算とひき算の関係
+  reading:
+    ja: たしざんとひきざんのかんけい
+  forms:
+    en: [fact families]
+  home: S1/06-subtracting/04-think-addition
+  prerequisites: [addition, subtraction, number-bond]
+- id: teen-number
+  term:
+    en: teen number
+    vi: số mười mấy
+    zh-CN: 十几
+    ja: 十いくつ
+  reading:
+    ja: じゅういくつ
+  forms:
+    en: [teen numbers]
+  home: S1/07-numbers-to-20/01-ten-and-some
+  prerequisites: [ten-frame, digit]
+- id: make-ten
+  term:
+    en: make ten
+    vi: gộp cho đủ 10
+    zh-CN: 凑十法
+    ja: 加数分解
+  reading:
+    ja: かすうぶんかい
+  forms:
+    en: [making ten]
+  home: S1/07-numbers-to-20/03-make-ten-to-add
+  prerequisites: [ten-pair, addition, teen-number]
+- id: break-ten
+  term:
+    en: break ten
+    vi: tách 10 để trừ
+    zh-CN: 破十法
+    ja: 減加法
+  reading:
+    ja: げんかほう
+  forms:
+    en: [breaking ten]
+  home: S1/07-numbers-to-20/04-break-ten
+  prerequisites: [ten-pair, subtraction, teen-number]
+- id: tens
+  term:
+    en: "ten"
+    vi: chục
+    zh-CN: 十
+    ja: 十のまとまり
+  reading:
+    ja: じゅうのまとまり
+  forms:
+    en: [tens]
+  home: S1/08-tens-and-ones/01-bundles-of-ten
+  prerequisites: [teen-number]
+- id: ones
+  term:
+    en: "one"
+    vi: đơn vị
+    zh-CN: 一
+    ja: ばら
+  reading:
+    ja: ばら
+  forms:
+    en: [ones]
+  home: S1/08-tens-and-ones/01-bundles-of-ten
+  prerequisites: [tens]
+- id: place-value
+  term:
+    en: place value
+    vi: giá trị theo hàng
+    zh-CN: 数位
+    ja: 位
+  reading:
+    ja: くらい
+  home: S1/08-tens-and-ones/02-tens-place-ones-place
+  prerequisites: [tens, ones, digit]
+  mathlib: Nat.digits
+- id: hundred
+  term:
+    en: hundred
+    vi: trăm
+    zh-CN: 百
+    ja: 百
+  reading:
+    ja: ひゃく
+  forms:
+    en: [hundreds]
+  home: S1/09-a-hundred/01-ten-tens
+  prerequisites: [tens]
+- id: hundred-chart
+  term:
+    en: hundred chart
+    vi: bảng 100 số
+    zh-CN: 百数表
+    ja: 100 の表
+  reading:
+    ja: ひゃくのひょう
+  forms:
+    en: [hundred charts]
+  home: S1/09-a-hundred/02-hundred-chart
+  prerequisites: [hundred, place-value]
+- id: skip-counting
+  term:
+    en: skip count
+    vi: đếm cách
+    zh-CN: 跳着数
+    ja: とびとびに数える
+  reading:
+    ja: とびとびにかぞえる
+  forms:
+    en: [skip counts, skip counted, skip counting]
+  home: S1/09-a-hundred/03-skip-count
+  prerequisites: [counting, hundred-chart]
+- id: estimate
+  term:
+    en: estimate
+    vi: ước lượng
+    zh-CN: 估计
+    ja: 見積もり
+  reading:
+    ja: みつもり
+  forms:
+    en: [estimates, estimated, estimating]
+  home: S1/09-a-hundred/05-estimate-a-lot
+  prerequisites: [counting, tens]
+- id: flat-shape
+  term:
+    en: flat shape
+    vi: hình phẳng
+    zh-CN: 平面图形
+    ja: 平面図形
+  reading:
+    ja: へいめんずけい
+  forms:
+    en: [flat shapes]
+  home: S1/10-shapes/01-sides-and-corners
+  prerequisites: []
+- id: side
+  term:
+    en: side
+    vi: cạnh
+    zh-CN: 边
+    ja: 辺
+  reading:
+    ja: へん
+  forms:
+    en: [sides]
+  home: S1/10-shapes/01-sides-and-corners
+  prerequisites: [flat-shape]
+- id: corner
+  term:
+    en: corner
+    vi: đỉnh
+    zh-CN: 顶点
+    ja: 頂点
+  reading:
+    ja: ちょうてん
+  forms:
+    en: [corners]
+  home: S1/10-shapes/01-sides-and-corners
+  prerequisites: [flat-shape]
+- id: triangle
+  term:
+    en: triangle
+    vi: hình tam giác
+    zh-CN: 三角形
+    ja: 三角形
+  reading:
+    ja: さんかくけい
+  forms:
+    en: [triangles]
+  home: S1/10-shapes/01-sides-and-corners
+  prerequisites: [side, corner]
+- id: circle
+  term:
+    en: circle
+    vi: hình tròn
+    zh-CN: 圆
+    ja: 円
+  reading:
+    ja: えん
+  forms:
+    en: [circles]
+  home: S1/10-shapes/01-sides-and-corners
+  prerequisites: [flat-shape]
+- id: square
+  term:
+    en: square
+    vi: hình vuông
+    zh-CN: 正方形
+    ja: 正方形
+  reading:
+    ja: せいほうけい
+  forms:
+    en: [squares]
+  home: S1/10-shapes/02-four-sides
+  prerequisites: [side, corner]
+- id: rectangle
+  term:
+    en: rectangle
+    vi: hình chữ nhật
+    zh-CN: 长方形
+    ja: 長方形
+  reading:
+    ja: ちょうほうけい
+  forms:
+    en: [rectangles]
+  home: S1/10-shapes/02-four-sides
+  prerequisites: [side, corner]
+- id: solid-shape
+  term:
+    en: solid shape
+    vi: khối hình
+    zh-CN: 立体图形
+    ja: 立体
+  reading:
+    ja: りったい
+  forms:
+    en: [solid shapes]
+  home: S1/10-shapes/03-solid-shapes
+  prerequisites: [flat-shape]
+- id: face
+  term:
+    en: face
+    vi: mặt
+    zh-CN: 面
+    ja: 面
+  reading:
+    ja: めん
+  forms:
+    en: [faces]
+  home: S1/10-shapes/03-solid-shapes
+  prerequisites: [solid-shape]
+- id: cube
+  term:
+    en: cube
+    vi: khối lập phương
+    zh-CN: 正方体
+    ja: 立方体
+  reading:
+    ja: りっぽうたい
+  forms:
+    en: [cubes]
+  home: S1/10-shapes/03-solid-shapes
+  prerequisites: [face, square]
+- id: sphere
+  term:
+    en: sphere
+    vi: khối cầu
+    zh-CN: 球
+    ja: 球
+  reading:
+    ja: きゅう
+  forms:
+    en: [spheres]
+  home: S1/10-shapes/03-solid-shapes
+  prerequisites: [solid-shape]
+- id: cylinder
+  term:
+    en: cylinder
+    vi: khối trụ
+    zh-CN: 圆柱
+    ja: 円柱
+  reading:
+    ja: えんちゅう
+  forms:
+    en: [cylinders]
+  home: S1/10-shapes/03-solid-shapes
+  prerequisites: [face, circle]
+- id: cone
+  term:
+    en: cone
+    vi: khối nón
+    zh-CN: 圆锥
+    ja: 円すい
+  reading:
+    ja: えんすい
+  forms:
+    en: [cones]
+  home: S1/10-shapes/03-solid-shapes
+  prerequisites: [face, circle]
+- id: length
+  term:
+    en: length
+    vi: độ dài
+    zh-CN: 长度
+    ja: 長さ
+  reading:
+    ja: ながさ
+  forms:
+    en: [lengths]
+  home: S1/11-longer-later/01-compare-length
+  prerequisites: []
+- id: longer
+  term:
+    en: longer
+    vi: dài hơn
+    zh-CN: 更长
+    ja: より長い
+  reading:
+    ja: よりながい
+  home: S1/11-longer-later/01-compare-length
+  prerequisites: [length]
+- id: shorter
+  term:
+    en: shorter
+    vi: ngắn hơn
+    zh-CN: 更短
+    ja: より短い
+  reading:
+    ja: よりみじかい
+  home: S1/11-longer-later/01-compare-length
+  prerequisites: [length]
+- id: measure
+  term:
+    en: measure
+    vi: đo
+    zh-CN: 测量
+    ja: 測る
+  reading:
+    ja: はかる
+  forms:
+    en: [measures, measured, measuring]
+  home: S1/11-longer-later/02-measure-with-units
+  prerequisites: [length, counting]
+- id: unit
+  term:
+    en: unit
+    vi: đơn vị đo
+    zh-CN: 单位
+    ja: 単位
+  reading:
+    ja: たんい
+  forms:
+    en: [units]
+  home: S1/11-longer-later/02-measure-with-units
+  prerequisites: [measure]
+- id: earlier
+  term:
+    en: earlier
+    vi: sớm hơn
+    zh-CN: 早
+    ja: 前
+  reading:
+    ja: まえ
+  home: S1/11-longer-later/03-earlier-later
+  prerequisites: [ordinal-number]
+- id: later
+  term:
+    en: later
+    vi: muộn hơn
+    zh-CN: 晚
+    ja: 後
+  reading:
+    ja: あと
+  home: S1/11-longer-later/03-earlier-later
+  prerequisites: [ordinal-number]
+- id: hour-hand
+  term:
+    en: hour hand
+    vi: kim giờ
+    zh-CN: 时针
+    ja: 短針
+  reading:
+    ja: たんしん
+  forms:
+    en: [hour hands]
+  home: S1/11-longer-later/04-read-the-clock
+  prerequisites: [number]
+- id: minute-hand
+  term:
+    en: minute hand
+    vi: kim phút
+    zh-CN: 分针
+    ja: 長針
+  reading:
+    ja: ちょうしん
+  forms:
+    en: [minute hands]
+  home: S1/11-longer-later/04-read-the-clock
+  prerequisites: [hour-hand]
+- id: o-clock
+  term:
+    en: "o'clock"
+    vi: giờ đúng
+    zh-CN: 整时
+    ja: ちょうど
+  reading:
+    ja: ちょうど
+  home: S1/11-longer-later/04-read-the-clock
+  prerequisites: [hour-hand, minute-hand]
+- id: half-past
+  term:
+    en: half past
+    vi: rưỡi
+    zh-CN: 半
+    ja: 半
+  reading:
+    ja: はん
+  home: S1/11-longer-later/04-read-the-clock
+  prerequisites: [o-clock]
+
 # S11 Expressions and Equations
 - id: variable
   term:
