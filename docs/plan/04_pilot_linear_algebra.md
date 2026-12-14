@@ -797,6 +797,28 @@ Each item below is a question that the named chapter must answer with a yes befo
 - **A2.C6** shows the cost of the largest proof of the pilot, and whether the spike plan of section 7.2 works.
 - **The website goes live with A1** (v0.4.0): all 14 chapters of A1 at their final addresses, the A1 statements shown from `book.json`, and the search over the volume.
 
+### 8.3 Measured: the cost of Lean for A1.C2
+
+The module `Math3/A1/Ch02Systems.lean` of math3-lean (tamnd/math3-lean#3) ties all 13 formal labels of the chapter, with zero `sorry`. `#print axioms` on the main theorems gives only `propext`, `Classical.choice` and `Quot.sound`.
+
+| Measure | Value |
+| --- | --- |
+| Hours of the Lean agent | 1.4 |
+| Hours of review | 0.2 |
+| Lines of the module | 803 |
+| Lines of the uniqueness of the reduced echelon form | about 90, against the guess of 300 in section 6.3 |
+| Lines of the computable `rref`, its correctness and the row operations as invertible matrices | about 380, with no line in section 6.3 |
+| Lines of rank, solution sets and the three cases | about 130 |
+| Build of the module on server3 | 148 s to 239 s, at a load of 30 to 60 |
+| Build of the whole A1 library on server3 | 364 s to 544 s; 55 s when nothing changed |
+
+What this changes in section 6.3:
+
+- A proof that Mathlib lacks costs less than the guess when the book's own definitions are set up for it: the uniqueness proof is short because the elimination already gives each pivot column as a unit vector.
+- The cost is in the computable definitions that the book uses in its examples (`rref`, `RowOp`), which the guesses did not count. For each later chapter with an algorithm (LU in C3, Gram-Schmidt and QR in C10, the SVD in C13), add about 300 to 400 lines for the algorithm and its correctness to the guess of its theorems.
+- Two statements in Lean are stronger than in the book, and each docstring says so: the three cases hold over any infinite field, and rank-nullity is the dimension formula `A.rank + finrank K (ker A) = n`.
+- The figure of 3,360 lines for A1 stays as the plan until the review of section 9, which corrects it with the numbers of C3 and C10.
+
 ## 9. The review before phase 2
 
 Phase 2 (F1, N1, N2, D1, P1) starts only when the pilot passes this review. The review is the issue "Review of the pilot" of v0.5.0 (15_first_milestones.md). Each criterion has a measure and a threshold.
