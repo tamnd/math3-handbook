@@ -1092,6 +1092,7 @@
 - id: directed-segment
   term:
     en: directed segment
+    vi: đoạn thẳng có hướng
   forms:
     en: [directed segments]
   home: S23/01-arrows-that-add/01-moves-and-arrows
@@ -1099,16 +1100,19 @@
 - id: triangle-rule
   term:
     en: triangle rule
+    vi: quy tắc ba điểm
   home: S23/01-arrows-that-add/02-adding-arrows
   prerequisites: [directed-segment]
 - id: parallelogram-rule
   term:
     en: parallelogram rule
+    vi: quy tắc hình bình hành
   home: S23/01-arrows-that-add/02-adding-arrows
   prerequisites: [triangle-rule]
 - id: opposite-vector
   term:
     en: opposite vector
+    vi: vectơ đối
   forms:
     en: [opposite]
   home: S23/01-arrows-that-add/02-adding-arrows
@@ -1116,6 +1120,7 @@
 - id: scalar
   term:
     en: scalar
+    vi: số vô hướng
   forms:
     en: [scalars]
   home: S23/01-arrows-that-add/03-stretching-arrows
@@ -1123,13 +1128,16 @@
 - id: parallel-vectors
   term:
     en: parallel
+    vi: cùng phương
   forms:
     en: [parallel vectors]
+    vi: [hai vectơ cùng phương]
   home: S23/01-arrows-that-add/03-stretching-arrows
   prerequisites: [scalar]
 - id: component
   term:
     en: component
+    vi: thành phần
   forms:
     en: [components]
   home: S23/02-coordinates/01-components
@@ -1137,6 +1145,7 @@
 - id: position-vector
   term:
     en: position vector
+    vi: vectơ vị trí
   forms:
     en: [position vectors]
   home: S23/02-coordinates/02-position-vectors
@@ -1144,6 +1153,7 @@
 - id: vector-projection
   term:
     en: projection
+    vi: hình chiếu
   forms:
     en: [projections]
   home: S23/03-dot-product/04-projection
@@ -1151,6 +1161,7 @@
 - id: direction-vector
   term:
     en: direction vector
+    vi: vectơ chỉ phương
   forms:
     en: [direction vectors]
   home: S23/04-lines/01-vector-equation
@@ -1158,6 +1169,7 @@
 - id: parametric-equations
   term:
     en: parametric equations
+    vi: phương trình tham số
   forms:
     en: [parametric equation]
   home: S23/04-lines/01-vector-equation
@@ -1165,6 +1177,7 @@
 - id: right-handed-system
   term:
     en: right-handed system
+    vi: hệ tọa độ thuận
   forms:
     en: [right-handed]
   home: S23/05-space/01-three-axes
@@ -1172,19 +1185,23 @@
 - id: skew-lines
   term:
     en: skew lines
+    vi: đường thẳng chéo nhau
   forms:
     en: [skew]
+    vi: [chéo nhau, hai đường thẳng chéo nhau]
   home: S23/05-space/03-lines-in-space
   prerequisites: []
 - id: imaginary-unit
   term:
     en: imaginary unit
+    vi: đơn vị ảo
   home: S23/06-square-minus-one/02-complex-numbers
   prerequisites: []
   mathlib: Complex.I
 - id: complex-number
   term:
     en: complex number
+    vi: số phức
   forms:
     en: [complex numbers]
   home: S23/06-square-minus-one/02-complex-numbers
@@ -1193,46 +1210,57 @@
 - id: real-part
   term:
     en: real part
+    vi: phần thực
   home: S23/06-square-minus-one/02-complex-numbers
   prerequisites: [complex-number]
   mathlib: Complex.re
 - id: imaginary-part
   term:
     en: imaginary part
+    vi: phần ảo
   home: S23/06-square-minus-one/02-complex-numbers
   prerequisites: [complex-number]
   mathlib: Complex.im
 - id: purely-imaginary
   term:
     en: purely imaginary
+    vi: thuần ảo
+  forms:
+    vi: [số thuần ảo]
   home: S23/06-square-minus-one/02-complex-numbers
   prerequisites: [real-part]
 - id: complex-conjugate
   term:
     en: conjugate
+    vi: số phức liên hợp
   forms:
     en: [conjugates, complex conjugate]
+    vi: [liên hợp, số liên hợp]
   home: S23/06-square-minus-one/04-conjugate
   prerequisites: [complex-number]
   mathlib: starRingEnd
 - id: complex-plane
   term:
     en: complex plane
+    vi: mặt phẳng phức
   home: S23/07-complex-plane/01-numbers-as-points
   prerequisites: [complex-number]
 - id: real-axis
   term:
     en: real axis
+    vi: trục thực
   home: S23/07-complex-plane/01-numbers-as-points
   prerequisites: [complex-plane]
 - id: imaginary-axis
   term:
     en: imaginary axis
+    vi: trục ảo
   home: S23/07-complex-plane/01-numbers-as-points
   prerequisites: [complex-plane]
 - id: modulus
   term:
     en: modulus
+    vi: môđun
   forms:
     en: [moduli]
   home: S23/07-complex-plane/02-modulus
@@ -1240,6 +1268,7 @@
 - id: argument
   term:
     en: argument
+    vi: acgumen
   forms:
     en: [arguments]
   home: S23/08-polar-form/01-argument
@@ -1247,37 +1276,44 @@
 - id: principal-argument
   term:
     en: principal argument
+    vi: acgumen chính
   home: S23/08-polar-form/01-argument
   prerequisites: [argument]
   mathlib: Complex.arg
 - id: polar-form
   term:
     en: polar form
+    vi: dạng lượng giác
   home: S23/08-polar-form/02-the-polar-form
   prerequisites: [argument, modulus]
 - id: de-moivre-formula
   term:
     en: "De Moivre's formula"
+    vi: công thức De Moivre
   home: S23/09-de-moivre/01-powers
   prerequisites: [polar-form]
   mathlib: Complex.cos_add_sin_mul_I_pow
 - id: exponential-form
   term:
     en: exponential form
+    vi: dạng mũ
   home: S23/09-de-moivre/04-exponential-form
   prerequisites: [polar-form]
   mathlib: Complex.exp
 - id: root-of-unity
   term:
     en: root of unity
+    vi: căn của đơn vị
   forms:
     en: [roots of unity, n-th root of unity, n-th roots of unity]
+    vi: [căn bậc n của đơn vị]
   home: S23/10-roots-of-unity/01-unity-equation
   prerequisites: [de-moivre-formula]
   mathlib: rootsOfUnity
 - id: nth-root-complex
   term:
     en: n-th root
+    vi: căn bậc n
   forms:
     en: [n-th roots]
   home: S23/10-roots-of-unity/02-nth-roots
@@ -1285,14 +1321,17 @@
 - id: primitive-root-of-unity
   term:
     en: primitive n-th root of unity
+    vi: căn nguyên thủy bậc n của đơn vị
   forms:
     en: [primitive, primitive root of unity, primitive roots of unity]
+    vi: [nguyên thủy, căn nguyên thủy của đơn vị]
   home: S23/10-roots-of-unity/03-sums-and-products
   prerequisites: [root-of-unity]
   mathlib: IsPrimitiveRoot
 - id: fundamental-theorem-of-algebra
   term:
     en: fundamental theorem of algebra
+    vi: định lý cơ bản của đại số
   home: S23/11-every-polynomial/02-fundamental-theorem
   prerequisites: [complex-number]
   mathlib: Complex.exists_root
