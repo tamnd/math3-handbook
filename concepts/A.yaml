@@ -960,6 +960,7 @@
 - id: residual
   term:
     en: residual
+    vi: phần dư
   forms:
     en: [residuals, residual vector]
   home: A1/11-least-squares/01-inconsistent-systems
@@ -967,6 +968,7 @@
 - id: least-squares-solution
   term:
     en: least squares solution
+    vi: nghiệm bình phương tối thiểu
   forms:
     en: [least squares solutions, least squares, method of least squares]
   home: A1/11-least-squares/01-inconsistent-systems
@@ -974,6 +976,7 @@
 - id: normal-equations
   term:
     en: normal equations
+    vi: hệ phương trình chuẩn
   forms:
     en: [normal equation]
   home: A1/11-least-squares/02-normal-equations
@@ -981,6 +984,7 @@
 - id: regression-line
   term:
     en: regression line
+    vi: đường hồi quy
   forms:
     en: [regression lines, line of least squares]
   home: A1/11-least-squares/03-fitting
@@ -988,6 +992,7 @@
 - id: fourier-coefficient
   term:
     en: Fourier coefficient
+    vi: hệ số Fourier
   forms:
     en: [Fourier coefficients]
   home: A1/11-least-squares/05-approximation
