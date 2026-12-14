@@ -1,0 +1,10 @@
+key: golubvanloan2013
+type: book
+authors: [Gene H. Golub, Charles F. Van Loan]
+title: Matrix Computations
+edition: 4
+publisher: Johns Hopkins University Press
+year: 2013
+isbn: 978-1-4214-0794-4
+open: false
+note: Section 1.3 treats block matrices and Section 1.5 locality of memory; Chapter 3 treats LU factorization, and Section 4.3 banded systems.

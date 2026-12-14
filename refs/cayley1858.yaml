@@ -1,0 +1,11 @@
+key: cayley1858
+type: article
+authors: [Arthur Cayley]
+title: A memoir on the theory of matrices
+journal: Philosophical Transactions of the Royal Society of London
+volume: 148
+year: 1858
+pages: 17-37
+doi: 10.1098/rstl.1858.0002
+open: true
+note: Defines the sum and the product of matrices, the identity and the inverse, and notes that the product is not commutative. The Royal Society gives free access to the scan.

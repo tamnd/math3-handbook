@@ -1,0 +1,12 @@
+key: strassen1969
+type: article
+authors: [Volker Strassen]
+title: Gaussian elimination is not optimal
+journal: Numerische Mathematik
+volume: 13
+number: 4
+year: 1969
+pages: 354-356
+doi: 10.1007/BF02165411
+open: false
+note: Multiplies two 2 by 2 matrices with seven multiplications, and so two n by n matrices with order n^(log2 7) operations.

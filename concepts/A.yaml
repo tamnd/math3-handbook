@@ -298,3 +298,84 @@
   forms:
     en: [determinants]
   mathlib: Matrix.det
+- id: matrix
+  term:
+    en: matrix
+  forms:
+    en: [matrices]
+  home: A1/03-matrices/01-matrices-as-maps
+  prerequisites: [vector, matrix-vector-product]
+  first_met: A1/02-systems/01-two-pictures
+  mathlib: Matrix
+- id: matrix-product
+  term:
+    en: matrix product
+  forms:
+    en: [matrix products, product of matrices]
+  home: A1/03-matrices/02-product
+  prerequisites: [matrix, matrix-vector-product]
+  mathlib: Matrix.mul_apply
+- id: identity-matrix
+  term:
+    en: identity matrix
+  forms:
+    en: [identity matrices]
+  home: A1/03-matrices/02-product
+  prerequisites: [matrix]
+  mathlib: Matrix.one_apply
+- id: inverse-matrix
+  term:
+    en: inverse
+  forms:
+    en: [inverses, inverse matrix, invertible]
+  home: A1/03-matrices/03-inverses
+  prerequisites: [matrix-product, identity-matrix]
+  lean: Math3.A1.IsInverse
+- id: elementary-matrix
+  term:
+    en: elementary matrix
+  forms:
+    en: [elementary matrices]
+  home: A1/03-matrices/04-elementary-matrices
+  prerequisites: [row-operation, identity-matrix]
+  lean: Math3.A1.IsElementary
+- id: transpose
+  term:
+    en: transpose
+  forms:
+    en: [transposes]
+  home: A1/03-matrices/05-transpose
+  prerequisites: [matrix]
+  mathlib: Matrix.transpose
+- id: symmetric-matrix
+  term:
+    en: symmetric
+  forms:
+    en: [symmetric matrix, symmetric matrices]
+  home: A1/03-matrices/05-transpose
+  prerequisites: [transpose]
+  mathlib: Matrix.IsSymm
+- id: lu-factorization
+  term:
+    en: LU factorization
+  forms:
+    en: [LU factorizations]
+  home: A1/03-matrices/07-lu
+  prerequisites: [gaussian-elimination, elementary-matrix, matrix-product]
+  lean: Math3.A1.IsLU
+- id: permutation-matrix
+  term:
+    en: permutation matrix
+  forms:
+    en: [permutation matrices]
+  home: A1/03-matrices/07-lu
+  prerequisites: [identity-matrix, row-operation]
+  mathlib: Equiv.Perm.permMatrix
+- id: adjacency-matrix
+  term:
+    en: adjacency matrix
+  forms:
+    en: [adjacency matrices]
+  home: A1/03-matrices/08-walks
+  prerequisites: [matrix, matrix-product]
+  mathlib: SimpleGraph.adjMatrix
