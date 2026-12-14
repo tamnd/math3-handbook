@@ -1,0 +1,12 @@
+key: gallier2011
+type: book
+authors: [Jean Gallier]
+title: "Geometric Methods and Applications: For Computer Science and Engineering"
+edition: 2
+publisher: Springer
+series: Texts in Applied Mathematics 38
+year: 2011
+isbn: 978-1-4419-9960-3
+doi: 10.1007/978-1-4419-9961-0
+open: false
+note: Chapter 8, The Cartan-Dieudonné Theorem, proves that each orthogonal map of R^n is a product of at most n reflections (Theorem 8.1).

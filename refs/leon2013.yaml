@@ -1,0 +1,12 @@
+key: leon2013
+type: article
+authors: [Steven J. Leon, Åke Björck, Walter Gander]
+title: "Gram-Schmidt orthogonalization: 100 years and more"
+journal: Numerical Linear Algebra with Applications
+volume: 20
+number: 3
+year: 2013
+pages: 492-532
+doi: 10.1002/nla.1839
+open: false
+note: The history of the Gram-Schmidt process, from Laplace in 1820 through Gram and Schmidt to the error analysis of the classical and modified forms; the notes of Chapter 10.

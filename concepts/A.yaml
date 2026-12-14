@@ -784,3 +784,87 @@
   home: A1/12-symmetric/06-rayleigh
   prerequisites: [quadratic-form, spectral-decomposition]
   mathlib: ContinuousLinearMap.rayleighQuotient
+- id: inner-product
+  term:
+    en: inner product
+  forms:
+    en: [inner products]
+  home: A1/10-orthogonality/01-inner-products
+  prerequisites: [dot-product, vector-space]
+- id: inner-product-space
+  term:
+    en: inner product space
+  forms:
+    en: [inner product spaces]
+  home: A1/10-orthogonality/01-inner-products
+  prerequisites: [inner-product, vector-length, orthogonal]
+- id: orthogonal-set
+  term:
+    en: orthogonal set
+  forms:
+    en: [orthogonal sets]
+  home: A1/10-orthogonality/02-orthonormal-bases
+  prerequisites: [inner-product-space, orthogonal]
+- id: orthonormal
+  term:
+    en: orthonormal
+  forms:
+    en: [orthonormal list, orthonormal lists]
+  home: A1/10-orthogonality/02-orthonormal-bases
+  prerequisites: [orthogonal-set, unit-vector]
+- id: orthonormal-basis
+  term:
+    en: orthonormal basis
+  forms:
+    en: [orthonormal bases]
+  home: A1/10-orthogonality/02-orthonormal-bases
+  prerequisites: [orthonormal, basis]
+- id: orthogonal-complement
+  term:
+    en: orthogonal complement
+  forms:
+    en: [orthogonal complements]
+  home: A1/10-orthogonality/03-complements
+  prerequisites: [inner-product-space, subspace, direct-sum]
+- id: orthogonal-projection
+  term:
+    en: orthogonal projection
+  forms:
+    en: [orthogonal projections]
+  home: A1/10-orthogonality/04-projections
+  prerequisites: [orthogonal-complement, orthonormal-basis]
+- id: projection-matrix
+  term:
+    en: projection matrix
+  forms:
+    en: [projection matrices]
+  home: A1/10-orthogonality/04-projections
+  prerequisites: [orthogonal-projection, column-space, inverse-matrix, transpose]
+- id: gram-schmidt
+  term:
+    en: Gram-Schmidt process
+  forms:
+    en: [Gram-Schmidt]
+  home: A1/10-orthogonality/05-gram-schmidt
+  prerequisites: [orthogonal-projection, orthonormal-basis, linear-independence]
+- id: qr-factorization
+  term:
+    en: QR factorization
+  forms:
+    en: [QR factorizations]
+  home: A1/10-orthogonality/05-gram-schmidt
+  prerequisites: [gram-schmidt, matrix-product]
+- id: orthogonal-matrix
+  term:
+    en: orthogonal matrix
+  forms:
+    en: [orthogonal matrices]
+  home: A1/10-orthogonality/06-orthogonal-matrices
+  prerequisites: [orthonormal, transpose, inverse-matrix]
+- id: householder-reflection
+  term:
+    en: Householder reflection
+  forms:
+    en: [Householder reflections]
+  home: A1/10-orthogonality/07-householder
+  prerequisites: [orthogonal-matrix, projection-matrix]

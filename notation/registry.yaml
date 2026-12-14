@@ -276,10 +276,6 @@ symbols:
     meaning: the diagonal matrix of the eigenvalues of a matrix
     concept: spectral-decomposition
     volume: A1
-  - latex: 'Q'
-    meaning: an orthogonal matrix, often with eigenvectors as its columns
-    concept: spectral-decomposition
-    volume: A1
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -295,6 +291,33 @@ symbols:
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
+    volume: A1
+  - latex: '\langle . , . \rangle'
+    meaning: the inner product of two vectors of an inner product space
+    concept: inner-product
+    volume: A1
+  - latex: '.^{\perp}'
+    meaning: the orthogonal complement of a subspace
+    concept: orthogonal-complement
+    volume: A1
+  - latex: 'P'
+    meaning: the projection matrix on a subspace
+    concept: projection-matrix
+    volume: A1
+  - latex: 'Q'
+    meaning: a matrix with orthonormal columns
+    concept: qr-factorization
+    volume: A1
+    local:
+      - scope: A1/12-symmetric
+        meaning: an orthogonal matrix whose columns are eigenvectors
+  - latex: 'R'
+    meaning: the upper triangular factor in A = QR
+    concept: qr-factorization
+    volume: A1
+  - latex: 'H'
+    meaning: a Householder reflection
+    concept: householder-reflection
     volume: A1
 
   # S23 Vectors and Complex Numbers

@@ -1,0 +1,12 @@
+key: householder1958
+type: article
+authors: [Alston S. Householder]
+title: Unitary triangularization of a nonsymmetric matrix
+journal: Journal of the ACM
+volume: 5
+number: 4
+year: 1958
+pages: 339-342
+doi: 10.1145/320941.320947
+open: false
+note: Triangularizes a matrix by reflections, with at most 2(N - 1) square roots for a matrix of order N; the QR factorization of Section 10.7.
