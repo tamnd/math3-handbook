@@ -34,7 +34,7 @@ $$ 3 \begin{bmatrix} 1 \\ 3 \end{bmatrix} + 1 \begin{bmatrix} -2 \\ 2 \end{bmatr
 The column picture of the same system. The columns $\mathbf{a}_1$ and $\mathbf{a}_2$ are vectors, and $3\mathbf{a}_1 + \mathbf{a}_2 = \mathbf{b}$: the solution $x = 3$, $y = 1$ says how many of each column to add.
 :::
 
-This is the **column picture**: the columns of the system are vectors, the unknowns are the weights, and a solution is a choice of weights that makes the combination of the columns reach the right side. The two pictures show different things. In the row picture the solution is a point where lines cross. In the column picture the solution is a list of weights, and the point you look at is $\mathbf{b}$. The row picture explains why a system can have no solution or a whole line of solutions. The column picture turns the question into a question about combinations of vectors, and from Chapter 4 on that question leads the book. A system can be solved exactly when $\mathbf{b}$ lies in the [[span>]] of the columns.
+This is the **column picture**: the columns of the system are vectors and the unknowns are the weights. A solution is a choice of weights that makes the combination of the columns reach the right side. The two pictures show different things. In the row picture the solution is a point where lines cross. In the column picture the solution is a list of weights, and the point you look at is $\mathbf{b}$. The row picture explains why a system can have no solution or a whole line of solutions. The column picture turns the question into a question about combinations of vectors. From Chapter 4 on, that question leads the book. A system can be solved exactly when $\mathbf{b}$ lies in the [[span>]] of the columns.
 
 ## Linear systems and their matrices
 

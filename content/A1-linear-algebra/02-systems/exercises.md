@@ -91,7 +91,7 @@ Three one-way streets form a triangle with junctions $A$, $B$, $C$. Street 1 run
 :::
 
 ::: exercise exr:more-unknowns-induction {level=3 lean=true}
-Prove @cor:more-unknowns without the reduced echelon form, by induction on the number $m$ of equations: if no equation contains $x_1$, find a nonzero solution at once; otherwise use one equation to remove $x_1$ from the others.
+Prove @cor:more-unknowns without the reduced echelon form, by induction on the number $m$ of equations. If no equation contains $x_1$, find a nonzero solution at once. Otherwise use one equation to remove $x_1$ from the others.
 :::
 
 ::: exercise exr:all-rref-2x3 {level=3}

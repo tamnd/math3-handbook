@@ -21,7 +21,7 @@ The last row says $0 = 0$, which every choice of unknowns satisfies. The first t
 The first nonzero entry of a nonzero row, counted from the left, is the *leading entry* of the row.
 
 ::: definition def:echelon-form (Echelon form)
-A matrix is in **echelon form** if every zero row lies below every nonzero row, and the leading entry of each nonzero row lies to the right of the leading entry of the row above it.
+A matrix is in **echelon form** if two things hold. Every zero row lies below every nonzero row. The leading entry of each nonzero row lies to the right of the leading entry of the row above it.
 :::
 
 ::: definition def:pivot (Pivot)
@@ -67,7 +67,7 @@ Run @alg:gauss-jordan on the augmented matrix of @eq:free-example, with $n = 5$ 
 $$ \left[\begin{array}{rrrr|r} 1 & 3 & 0 & 2 & 1 \\ 0 & 0 & 1 & 3 & 2 \\ 0 & 0 & 0 & 0 & 0 \end{array}\right]. $$ {#eq:free-example-rref}
 :::
 
-By hand it is often easier to work in two passes: first elimination down to an echelon form, then a pass from the bottom pivot up that scales each pivot to 1 and clears the entries above it. For the running example, start from the echelon form of @ex:elimination-three. The steps $R_2 \to -R_2$ and $R_3 \to \frac{1}{7}R_3$ make the pivots 1; then $R_2 \to R_2 - 3R_3$ and $R_1 \to R_1 - R_3$ clear column 3, and $R_1 \to R_1 - R_2$ clears column 2:
+By hand it is often easier to work in two passes. First do elimination down to an echelon form. Then pass from the bottom pivot up, scale each pivot to 1 and clear the entries above it. For the running example, start from the echelon form of @ex:elimination-three. The steps $R_2 \to -R_2$ and $R_3 \to \frac{1}{7}R_3$ make the pivots 1; then $R_2 \to R_2 - 3R_3$ and $R_1 \to R_1 - R_3$ clear column 3, and $R_1 \to R_1 - R_2$ clears column 2:
 
 $$ \left[\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 0 & -1 & -3 & -11 \\ 0 & 0 & 7 & 21 \end{array}\right] \longrightarrow \left[\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 0 & 1 & 3 & 11 \\ 0 & 0 & 1 & 3 \end{array}\right] \longrightarrow \left[\begin{array}{rrr|r} 1 & 1 & 0 & 3 \\ 0 & 1 & 0 & 2 \\ 0 & 0 & 1 & 3 \end{array}\right] \longrightarrow \left[\begin{array}{rrr|r} 1 & 0 & 0 & 1 \\ 0 & 1 & 0 & 2 \\ 0 & 0 & 1 & 3 \end{array}\right]. $$
 
@@ -141,7 +141,7 @@ Let $n \ge 2$, and let $B'$ and $C'$ be $B$ and $C$ with the last column removed
 
 Suppose they do, say in row $i$. The homogeneous systems $B\mathbf{x} = \mathbf{0}$ and $C\mathbf{x} = \mathbf{0}$ have the same solutions, by @thm:row-operations-preserve applied to $[B \mid \mathbf{0}] \sim [C \mid \mathbf{0}]$. If $\mathbf{x}$ is a common solution, then row $i$ of $B\mathbf{x} - C\mathbf{x} = \mathbf{0}$ reads $(b_{in} - c_{in})x_n = 0$, because the first $n - 1$ entries of row $i$ are the same in $B$ and in $C$. So every solution has $x_n = 0$.
 
-Now suppose column $n$ of $B$ had no pivot. Let the pivots of $B$ be in rows $1, \dots, r$ and columns $p_1, \dots, p_r$. Set $x_n = 1$, $x_{p_i} = -b_{in}$ for $i = 1, \dots, r$, and every other entry of $\mathbf{x}$ to 0. Row $i \le r$ of $B\mathbf{x}$ is then $x_{p_i} + b_{in}x_n = 0$, since the pivot 1 is the only nonzero entry of column $p_i$ and the other entries of $\mathbf{x}$ outside the pivot columns are zero, and the rows below $r$ are zero. This $\mathbf{x}$ solves $B\mathbf{x} = \mathbf{0}$ with $x_n = 1$, which we have ruled out. So column $n$ of $B$ has a pivot, and in the same way column $n$ of $C$ has a pivot.
+Now suppose column $n$ of $B$ had no pivot. Let the pivots of $B$ be in rows $1, \dots, r$ and columns $p_1, \dots, p_r$. Set $x_n = 1$, $x_{p_i} = -b_{in}$ for $i = 1, \dots, r$, and every other entry of $\mathbf{x}$ to 0. Row $i \le r$ of $B\mathbf{x}$ is then $x_{p_i} + b_{in}x_n = 0$. This holds because the pivot 1 is the only nonzero entry of column $p_i$ and the other entries of $\mathbf{x}$ outside the pivot columns are zero. The rows below $r$ are zero. This $\mathbf{x}$ solves $B\mathbf{x} = \mathbf{0}$ with $x_n = 1$, which we have ruled out. So column $n$ of $B$ has a pivot, and in the same way column $n$ of $C$ has a pivot.
 
 Let $s$ be the number of nonzero rows of $B' = C'$. In $B$ the pivot of column $n$ is the leading entry of a row that is zero in $B'$, and it lies directly below the pivots of $B'$, so it is in row $s + 1$. Being a pivot of a reduced echelon form, it is a 1 and the rest of column $n$ is zero. The same holds for $C$. So the last columns of $B$ and $C$ are both the column with 1 in row $s + 1$ and zeros elsewhere, and $B = C$, against our assumption.
 :::
@@ -166,10 +166,10 @@ The homogeneous system $A\mathbf{x} = \mathbf{0}$ has the same pivot and free va
 
 $$ x_2 = 1,\ x_4 = 0: \quad \mathbf{s}_1 = \begin{bmatrix} -3 \\ 1 \\ 0 \\ 0 \end{bmatrix}, \qquad x_2 = 0,\ x_4 = 1: \quad \mathbf{s}_2 = \begin{bmatrix} -2 \\ 0 \\ -3 \\ 1 \end{bmatrix}. $$
 
-For each free variable $x_f$, the **special solution** $\mathbf{s}_f$ is the solution of $A\mathbf{x} = \mathbf{0}$ with $x_f = 1$ and all other free variables 0. Its pivot entries are the entries of column $f$ of $\operatorname{rref}(A)$ with the sign changed, as @fig:special-solutions shows: in row $i$ of $\operatorname{rref}(A)$ the equation reads $x_{p} + (\text{entry in column } f) \cdot 1 = 0$, where $p$ is the pivot column of that row. Every solution of $A\mathbf{x} = \mathbf{0}$ above is $x_2\mathbf{s}_1 + x_4\mathbf{s}_2$; check the entries: $-3x_2 - 2x_4$, then $x_2$, then $-3x_4$, then $x_4$.
+For each free variable $x_f$, the **special solution** $\mathbf{s}_f$ is the solution of $A\mathbf{x} = \mathbf{0}$ with $x_f = 1$ and all other free variables 0. Its pivot entries are the entries of column $f$ of $\operatorname{rref}(A)$ with the sign changed, as @fig:special-solutions shows. In row $i$ of $\operatorname{rref}(A)$ the equation reads $x_{p} + (\text{entry in column } f) \cdot 1 = 0$, where $p$ is the pivot column of that row. Every solution of $A\mathbf{x} = \mathbf{0}$ above is $x_2\mathbf{s}_1 + x_4\mathbf{s}_2$; check the entries: $-3x_2 - 2x_4$, then $x_2$, then $-3x_4$, then $x_4$.
 
 ::: figure fig:special-solutions {fig=a1-special-solutions width=0.65}
-Reading the special solutions from $R = \operatorname{rref}(A)$ for the matrix of @eq:free-example. Each free column gives one special solution: a 1 in its own place, 0 in the place of the other free variable, and in the pivot places the entries of the free column with the sign changed.
+Reading the special solutions from $R = \operatorname{rref}(A)$ for the matrix of @eq:free-example. Each free column gives one special solution. It has a 1 in its own place, 0 in the place of the other free variable, and in the pivot places the entries of the free column with the sign changed.
 :::
 
 ::: algorithm alg:special-solutions (Special solutions)

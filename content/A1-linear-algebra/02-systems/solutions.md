@@ -138,7 +138,7 @@ By @thm:solution-structure, exactly one solution for $\mathbf{b}$ means that $A\
 :::
 
 ::: hint exr:lights-out
-(a) Each press adds 1, modulo 2, to the lights it touches, and addition does not depend on the order. (b) Column $j$ of $A$ has a 1 at light $j$ and at each of its neighbours; $A$ is symmetric. (c) Adapt `RREFRat` to numbers modulo 2, where a pivot is any entry 1 and subtracting a row is the same as adding it. You should find rank 23 and two special solutions. A board $\mathbf{b}$ can be switched off exactly when $[A \mid \mathbf{b}]$ also has rank 23; because $A$ is symmetric, this happens exactly when $\mathbf{b}$ has an even number of lights on each of the two special solutions. (d) Count the boards that pass both tests.
+(a) Each press adds 1, modulo 2, to the lights it touches, and addition does not depend on the order. (b) Column $j$ of $A$ has a 1 at light $j$ and at each of its neighbours; $A$ is symmetric. (c) Adapt `RREFRat` to numbers modulo 2, where a pivot is any entry 1 and subtracting a row is the same as adding it. You should find rank 23 and two special solutions. A board $\mathbf{b}$ can be switched off exactly when $[A \mid \mathbf{b}]$ also has rank 23. Because $A$ is symmetric, this happens exactly when $\mathbf{b}$ has an even number of lights on each of the two special solutions. (d) Count the boards that pass both tests.
 :::
 
 ::: hint exr:gauss-jordan-count

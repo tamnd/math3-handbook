@@ -59,12 +59,12 @@ A swap of rows $i$ and $j$ lists the same equations in another order, so $\mathb
 
 For the other direction, the new system turns back into the old one by one row operation, the inverse step described above. The argument of the first paragraph, applied to that step, shows that every solution of the new system solves the old one. So the two solution sets are equal.
 
-For row-equivalent augmented matrices, apply this to each step of the sequence that joins them: the solution set is the same after the first step, the same after the second, and so on to the last.
+For row-equivalent augmented matrices, apply this to each step of the sequence that joins them. The solution set is the same after the first step, the same after the second, and so on to the last.
 :::
 
 ## Elimination and back substitution
 
-With row operations we can turn a system into a form that we solve from the bottom up. **Elimination** uses row operations to clear the entries below the diagonal, one column at a time, from left to right. In each column, the entry on the diagonal is used to clear the entries below it: if it is $p$ and an entry below it in row $i$ is $q$, the step $R_i \to R_i - (q/p)R_k$ makes that entry zero. The number $q/p$ is the multiplier.
+With row operations we can turn a system into a form that we solve from the bottom up. **Elimination** uses row operations to clear the entries below the diagonal, one column at a time, from left to right. In each column, the entry on the diagonal clears the entries below it. If it is $p$ and an entry below it in row $i$ is $q$, the step $R_i \to R_i - (q/p)R_k$ makes that entry zero. The number $q/p$ is the multiplier.
 
 ::: example ex:elimination-three (Elimination on the running example)
 Start with the augmented matrix of @eq:three-by-three. In column 1 the diagonal entry is 1. The steps $R_2 \to R_2 - 2R_1$ and $R_3 \to R_3 - R_1$ clear the entries below it:

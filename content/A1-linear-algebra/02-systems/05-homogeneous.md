@@ -40,7 +40,7 @@ A homogeneous system with more unknowns than equations has a solution other than
 Let the system be $A\mathbf{x} = \mathbf{0}$ with $m$ equations and $n > m$ unknowns. Each pivot of $\operatorname{rref}(A)$ lies in its own row, so $\operatorname{rank} A \le m < n$. At least one column has no pivot, so there is a free variable, and its special solution is a solution with an entry 1.
 :::
 
-The corollary counts and does not compute: it tells us that a nonzero solution exists without finding it. It is the reason that three vectors in $\mathbb{R}^2$, or five vectors in $\mathbb{R}^4$, can never be independent, and Chapter 5 uses it to prove that every basis of a space has the same number of vectors.
+The corollary counts and does not compute: it tells us that a nonzero solution exists without finding it. It is the reason that three vectors in $\mathbb{R}^2$, or five vectors in $\mathbb{R}^4$, can never be independent. Chapter 5 uses it to prove that every basis of a space has the same number of vectors.
 
 ## What the special solutions say about the columns
 
@@ -52,7 +52,7 @@ Read as statements about the columns, the two special solutions say $\mathbf{a}_
 
 Chapter 5 turns this into a theorem: the pivot columns of $A$ are a basis of the span of the columns, and the rank is its dimension.
 
-A square matrix is the case that comes up most. For an $n \times n$ matrix $A$ the following say the same thing: $A\mathbf{x} = \mathbf{0}$ has only the trivial solution; $\operatorname{rank} A = n$; $\operatorname{rref}(A)$ is the matrix with 1 on the diagonal and 0 elsewhere; $A\mathbf{x} = \mathbf{b}$ has exactly one solution for every $\mathbf{b}$. The first three are equal by what we have proved, and the fourth follows from @cor:consistency, since $[A \mid \mathbf{b}]$ has only $n$ rows and so cannot have more than $n$ pivots. Chapter 3 calls such a matrix invertible.
+A square matrix is the case that comes up most. For an $n \times n$ matrix $A$ the following four statements say the same thing. First, $A\mathbf{x} = \mathbf{0}$ has only the trivial solution. Second, $\operatorname{rank} A = n$. Third, $\operatorname{rref}(A)$ is the matrix with 1 on the diagonal and 0 elsewhere. Fourth, $A\mathbf{x} = \mathbf{b}$ has exactly one solution for every $\mathbf{b}$. The first three are equal by what we have proved, and the fourth follows from @cor:consistency, since $[A \mid \mathbf{b}]$ has only $n$ rows and so cannot have more than $n$ pivots. Chapter 3 calls such a matrix invertible.
 
 ::: lean cor:more-unknowns
 :::
