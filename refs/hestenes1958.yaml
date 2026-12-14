@@ -1,0 +1,12 @@
+key: hestenes1958
+type: article
+authors: [Magnus R. Hestenes]
+title: Inversion of matrices by biorthogonalization and related results
+journal: Journal of the Society for Industrial and Applied Mathematics
+volume: 6
+number: 1
+year: 1958
+pages: 51-90
+doi: 10.1137/0106005
+open: false
+note: The one-sided Jacobi method, which rotates the columns of a matrix until they are orthogonal.

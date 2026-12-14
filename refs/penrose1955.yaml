@@ -1,0 +1,12 @@
+key: penrose1955
+type: article
+authors: [Roger Penrose]
+title: A generalized inverse for matrices
+journal: Mathematical Proceedings of the Cambridge Philosophical Society
+volume: 51
+number: 3
+year: 1955
+pages: 406-413
+doi: 10.1017/S0305004100030401
+open: false
+note: The four equations that define the pseudoinverse, and its use for least squares.

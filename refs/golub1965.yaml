@@ -1,0 +1,12 @@
+key: golub1965
+type: article
+authors: [Gene Golub, William Kahan]
+title: Calculating the singular values and pseudo-inverse of a matrix
+journal: "Journal of the Society for Industrial and Applied Mathematics, Series B: Numerical Analysis"
+volume: 2
+number: 2
+year: 1965
+pages: 205-224
+doi: 10.1137/0702016
+open: false
+note: The reduction to bidiagonal form by Householder reflections, the start of the modern SVD algorithms.

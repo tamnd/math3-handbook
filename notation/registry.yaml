@@ -108,6 +108,9 @@ symbols:
     meaning: the length of a vector
     concept: vector-length
     volume: A1
+    local:
+      - scope: A1/13-svd
+        meaning: the spectral norm of a matrix, its largest singular value
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
@@ -341,6 +344,26 @@ symbols:
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
+    volume: A1
+  - latex: '\sigma_{.}'
+    meaning: the singular value number i of a matrix, in decreasing order
+    concept: singular-value
+    volume: A1
+  - latex: '\Sigma'
+    meaning: the matrix of the singular values in the SVD
+    concept: svd
+    volume: A1
+  - latex: '\lVert . \rVert_F'
+    meaning: the Frobenius norm of a matrix, the square root of the sum of the squares of its entries
+    concept: frobenius-norm
+    volume: A1
+  - latex: '\kappa(.)'
+    meaning: the condition number of an invertible matrix, the ratio of its largest and smallest singular values
+    concept: condition-number
+    volume: A1
+  - latex: 'A^{+}'
+    meaning: the pseudoinverse of a matrix
+    concept: pseudoinverse
     volume: A1
 
   # S23 Vectors and Complex Numbers

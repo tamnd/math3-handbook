@@ -1,0 +1,13 @@
+key: halko2011
+type: article
+authors: [Nathan Halko, Per-Gunnar Martinsson, Joel A. Tropp]
+title: "Finding structure with randomness: probabilistic algorithms for constructing approximate matrix decompositions"
+journal: SIAM Review
+volume: 53
+number: 2
+year: 2011
+pages: 217-288
+doi: 10.1137/090771806
+url: https://arxiv.org/abs/0909.4061
+open: true
+note: A survey of randomized methods for low-rank approximation, with error bounds and the power steps of the randomized SVD.

@@ -997,3 +997,60 @@
     en: [Fourier coefficients]
   home: A1/11-least-squares/05-approximation
   prerequisites: [orthogonal-projection, orthonormal-basis]
+- id: singular-value
+  term:
+    en: singular value
+    vi: giá trị kỳ dị
+  forms:
+    en: [singular values]
+  home: A1/13-svd/01-circle-to-ellipse
+  prerequisites: [eigenvalue, transpose, positive-semidefinite]
+- id: singular-vectors
+  term:
+    en: singular vector
+    vi: vectơ kỳ dị
+  forms:
+    en: [singular vectors, left singular vector, left singular vectors, right singular vector, right singular vectors]
+  home: A1/13-svd/02-decomposition
+  prerequisites: [singular-value, eigenvector]
+- id: svd
+  term:
+    en: singular value decomposition
+    vi: phân tích giá trị kỳ dị
+  forms:
+    en: [singular value decompositions, SVD, reduced singular value decomposition]
+  home: A1/13-svd/02-decomposition
+  prerequisites: [singular-value, singular-vectors, orthogonal-matrix]
+- id: spectral-norm
+  term:
+    en: spectral norm
+    vi: chuẩn phổ
+  forms:
+    en: [spectral norms]
+  home: A1/13-svd/04-norms
+  prerequisites: [singular-value]
+- id: frobenius-norm
+  term:
+    en: Frobenius norm
+    vi: chuẩn Frobenius
+  forms:
+    en: [Frobenius norms]
+  home: A1/13-svd/04-norms
+  prerequisites: [matrix, trace]
+  mathlib: Matrix.frobenius_norm_def
+- id: condition-number
+  term:
+    en: condition number
+    vi: số điều kiện
+  forms:
+    en: [condition numbers]
+  home: A1/13-svd/04-norms
+  prerequisites: [spectral-norm, inverse-matrix]
+- id: pseudoinverse
+  term:
+    en: pseudoinverse
+    vi: giả nghịch đảo
+  forms:
+    en: [pseudoinverses, Moore-Penrose inverse]
+  home: A1/13-svd/05-pseudoinverse
+  prerequisites: [svd, orthogonal-projection]
