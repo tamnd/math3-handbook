@@ -226,3 +226,48 @@
     en: [Thomae function, popcorn function]
   home: N1/05-continuity/06-cont-gallery
   prerequisites: [continuity]
+# N1 Calculus, Chapter 2
+- id: tail
+  term:
+    en: tail
+  forms:
+    en: [tails]
+  home: N1/02-sequences/01-seq-sequences
+  prerequisites: []
+- id: limit-of-sequence
+  term:
+    en: limit
+  forms:
+    en: [limits, limit of a sequence]
+  home: N1/02-sequences/02-seq-limit-definition
+  prerequisites: [absolute-value, real-number]
+  mathlib: Filter.Tendsto
+- id: convergent-sequence
+  term:
+    en: convergent
+  forms:
+    en: [converges, convergent sequence, convergent sequences]
+  home: N1/02-sequences/02-seq-limit-definition
+  prerequisites: [limit-of-sequence]
+- id: divergent-sequence
+  term:
+    en: divergent
+  forms:
+    en: [diverges, divergent sequence, divergent sequences]
+  home: N1/02-sequences/02-seq-limit-definition
+  prerequisites: [convergent-sequence]
+- id: bounded-sequence
+  term:
+    en: bounded sequence
+  forms:
+    en: [bounded sequences]
+  home: N1/02-sequences/03-seq-unique-bounded
+  prerequisites: [bounded-set]
+- id: tends-to-infinity
+  term:
+    en: tends to infinity
+  forms:
+    en: [tending to infinity]
+  home: N1/02-sequences/07-seq-infinity
+  prerequisites: [divergent-sequence]
+  mathlib: Filter.atTop

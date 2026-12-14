@@ -519,3 +519,16 @@ symbols:
     meaning: the limit of the function f at a, as \lim_{x \to a} f(x); with a^+ or a^- the one-sided limits, with \infty the limit at infinity
     concept: function-limit
     volume: N1
+  # N1 Calculus, Chapter 2
+  - latex: '\lim_{n \to \infty} .'
+    meaning: the limit of a convergent sequence
+    concept: limit-of-sequence
+    volume: N1
+  - latex: '. \to .'
+    meaning: tends to, as a sequence tends to its limit
+    concept: limit-of-sequence
+    volume: N1
+  - latex: '\infty'
+    meaning: infinity, in the limit of a sequence that tends to infinity; not a real number
+    concept: tends-to-infinity
+    volume: N1

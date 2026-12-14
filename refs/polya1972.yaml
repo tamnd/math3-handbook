@@ -1,0 +1,9 @@
+key: polya1972
+type: book
+authors: [George Pólya, Gábor Szegő]
+title: "Problems and Theorems in Analysis I: Series, Integral Calculus, Theory of Functions"
+publisher: Springer
+series: Grundlehren der mathematischen Wissenschaften 193
+year: 1972
+open: false
+note: Translated from the German edition of 1925 by Dorothee Aeppli. Part One is about infinite series and sequences, and has many problems on the speed of iterations.

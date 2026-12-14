@@ -1,0 +1,8 @@
+key: cauchy1821
+type: book
+authors: [Augustin-Louis Cauchy]
+title: "Cours d'analyse de l'École royale polytechnique. Première partie: Analyse algébrique"
+publisher: Debure
+year: 1821
+open: true
+note: In French. Defines a limit in words, as a value that the successive values of a variable approach as close as one wants, and uses inequalities in its proofs. An English translation by Robert E. Bradley and C. Edward Sandifer appeared with Springer in 2009.
