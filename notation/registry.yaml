@@ -391,4 +391,32 @@ symbols:
   - latex: '\sum_{n=1}^{\infty} .'
     meaning: the series with the terms a_n, as \sum_{n=1}^{\infty} a_n, and also its sum when it converges
     concept: series
+  # N1 Calculus, Chapter 1
+  - latex: '\mathbb{R}'
+    meaning: the field of the real numbers
+    concept: real-number
+    volume: N1
+  - latex: '\sup .'
+    meaning: the supremum of a set, its least upper bound
+    concept: supremum
+    volume: N1
+  - latex: '\inf .'
+    meaning: the infimum of a set, its greatest lower bound
+    concept: infimum
+    volume: N1
+  - latex: '\lfloor . \rfloor'
+    meaning: the integer part of a real number, the largest integer at most x
+    concept: integer-part
+    volume: N1
+  - latex: '\sqrt[.]{.}'
+    meaning: the positive n-th root of a positive real number
+    concept: real-number
+    volume: N1
+  - latex: '[., .]'
+    meaning: the closed interval from a to b
+    concept: interval
+    volume: N1
+  - latex: '(., .)'
+    meaning: the open interval from a to b
+    concept: interval
     volume: N1

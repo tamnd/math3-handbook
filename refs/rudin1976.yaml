@@ -4,7 +4,8 @@ authors: [Walter Rudin]
 title: Principles of Mathematical Analysis
 edition: 3
 publisher: McGraw-Hill
+series: International Series in Pure and Applied Mathematics
 year: 1976
 isbn: 978-0-07-054235-8
 open: false
-note: The standard short text of analysis. Chapter 3 treats sequences and series, with the root and ratio tests in terms of the upper limit; Chapter 4 treats continuity.
+note: The standard short text of analysis. The appendix to Chapter 1 builds the real numbers from Dedekind cuts and checks each axiom. Chapter 3 treats sequences and series, with the root and ratio tests in terms of the upper limit; Chapter 4 treats continuity.

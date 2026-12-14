@@ -1,0 +1,11 @@
+key: cantor1874
+type: article
+authors: [Georg Cantor]
+title: Ueber eine Eigenschaft des Inbegriffes aller reellen algebraischen Zahlen
+venue: Journal für die reine und angewandte Mathematik
+volume: 77
+year: 1874
+pages: 258-262
+doi: 10.1515/crll.1874.77.258
+open: false
+note: In German. Proves that the algebraic numbers are countable and, by nested intervals, that the real numbers are not.

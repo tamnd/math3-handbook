@@ -1,0 +1,10 @@
+key: spivak2008
+type: book
+authors: [Michael Spivak]
+title: Calculus
+edition: 4
+publisher: Publish or Perish
+year: 2008
+isbn: 978-0-914098-91-1
+open: false
+note: States the ordered field axioms in Chapter 1, least upper bounds in Chapter 8, and builds and characterizes the real numbers in the last part of the book.

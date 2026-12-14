@@ -63,3 +63,108 @@
     en: Cauchy product
   home: N1/04-series/07-series-cauchy-product
   prerequisites: [absolute-convergence]
+
+# N1 Calculus, Chapter 1
+- id: ordered-field
+  term:
+    en: ordered field
+  forms:
+    en: [ordered fields]
+  home: N1/01-real-numbers/02-ordered-field
+  prerequisites: [set]
+  mathlib: LinearOrderedField
+- id: absolute-value
+  term:
+    en: absolute value
+  forms:
+    en: [absolute values]
+  home: N1/01-real-numbers/02-ordered-field
+  prerequisites: [ordered-field]
+  mathlib: abs
+- id: bounded-above
+  term:
+    en: bounded above
+  home: N1/01-real-numbers/03-completeness-axiom
+  prerequisites: [ordered-field, set]
+  mathlib: BddAbove
+- id: bounded-below
+  term:
+    en: bounded below
+  home: N1/01-real-numbers/03-completeness-axiom
+  prerequisites: [ordered-field, set]
+  mathlib: BddBelow
+- id: bounded-set
+  term:
+    en: bounded set
+  forms:
+    en: [bounded sets]
+  home: N1/01-real-numbers/03-completeness-axiom
+  prerequisites: [bounded-above, bounded-below]
+  mathlib: Bornology.IsBounded
+- id: supremum
+  term:
+    en: supremum
+  forms:
+    en: [suprema]
+  home: N1/01-real-numbers/03-completeness-axiom
+  prerequisites: [bounded-above]
+  mathlib: sSup
+- id: infimum
+  term:
+    en: infimum
+  forms:
+    en: [infima]
+  home: N1/01-real-numbers/03-completeness-axiom
+  prerequisites: [bounded-below]
+  mathlib: sInf
+- id: complete-ordered-field
+  term:
+    en: complete ordered field
+  forms:
+    en: [complete ordered fields]
+  home: N1/01-real-numbers/03-completeness-axiom
+  prerequisites: [ordered-field, supremum]
+  mathlib: ConditionallyCompleteLinearOrderedField
+- id: real-number
+  term:
+    en: real number
+  forms:
+    en: [real numbers]
+  home: N1/01-real-numbers/03-completeness-axiom
+  prerequisites: [complete-ordered-field]
+  mathlib: Real
+- id: archimedean-property
+  term:
+    en: Archimedean property
+  home: N1/01-real-numbers/04-archimedean
+  prerequisites: [real-number]
+  mathlib: Archimedean
+- id: integer-part
+  term:
+    en: integer part
+  forms:
+    en: [integer parts]
+  home: N1/01-real-numbers/04-archimedean
+  prerequisites: [archimedean-property]
+  mathlib: Int.floor
+- id: dense-set
+  term:
+    en: dense
+  home: N1/01-real-numbers/04-archimedean
+  prerequisites: [real-number]
+  mathlib: Dense
+- id: interval
+  term:
+    en: interval
+  forms:
+    en: [intervals]
+  home: N1/01-real-numbers/06-nested-intervals
+  prerequisites: [real-number]
+  mathlib: Set.Icc
+- id: dedekind-cut
+  term:
+    en: Dedekind cut
+  forms:
+    en: [Dedekind cuts]
+  home: N1/01-real-numbers/08-constructions-of-r
+  prerequisites: [ordered-field]
