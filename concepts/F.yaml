@@ -249,6 +249,150 @@
   home: F1/05-functions/06-sequences-families
   prerequisites: [function, indexed-family]
 
+# Chapter 6 Relations, equivalence and order
+- id: relation
+  term:
+    en: relation
+  forms:
+    en: [relations, binary relation, binary relations]
+  home: F1/06-relations/01-relations-as-pairs
+  prerequisites: [cartesian-product]
+- id: reflexive
+  term:
+    en: reflexive
+  forms:
+    en: [reflexive relation, reflexive relations]
+  home: F1/06-relations/02-relation-properties
+  prerequisites: [relation]
+  mathlib: Reflexive
+- id: symmetric-relation
+  term:
+    en: symmetric
+  forms:
+    en: [symmetric relation, symmetric relations]
+  home: F1/06-relations/02-relation-properties
+  prerequisites: [relation]
+  mathlib: Symmetric
+- id: antisymmetric
+  term:
+    en: antisymmetric
+  forms:
+    en: [antisymmetric relation, antisymmetric relations]
+  home: F1/06-relations/02-relation-properties
+  prerequisites: [relation]
+  mathlib: AntiSymmetric
+- id: transitive
+  term:
+    en: transitive
+  forms:
+    en: [transitive relation, transitive relations]
+  home: F1/06-relations/02-relation-properties
+  prerequisites: [relation]
+  mathlib: Transitive
+- id: equivalence-relation
+  term:
+    en: equivalence relation
+  forms:
+    en: [equivalence relations]
+  home: F1/06-relations/03-equivalence-classes
+  prerequisites: [reflexive, symmetric-relation, transitive]
+  mathlib: Equivalence
+- id: equivalence-class
+  term:
+    en: equivalence class
+  forms:
+    en: [equivalence classes]
+  home: F1/06-relations/03-equivalence-classes
+  prerequisites: [equivalence-relation]
+  mathlib: Quotient.mk
+- id: partition
+  term:
+    en: partition
+  forms:
+    en: [partitions]
+  home: F1/06-relations/04-partitions
+  prerequisites: [set, disjoint]
+  mathlib: Setoid.IsPartition
+- id: quotient-set
+  term:
+    en: quotient set
+  forms:
+    en: [quotient sets]
+  home: F1/06-relations/05-quotient-sets
+  prerequisites: [equivalence-class]
+  mathlib: Quotient
+- id: partial-order
+  term:
+    en: partial order
+  forms:
+    en: [partial orders, partially ordered set, partially ordered sets, poset, posets]
+  home: F1/06-relations/06-orders-hasse
+  prerequisites: [reflexive, antisymmetric, transitive]
+  mathlib: PartialOrder
+- id: total-order
+  term:
+    en: total order
+  forms:
+    en: [total orders, linear order, linear orders]
+  home: F1/06-relations/06-orders-hasse
+  prerequisites: [partial-order]
+  mathlib: LinearOrder
+- id: hasse-diagram
+  term:
+    en: Hasse diagram
+  forms:
+    en: [Hasse diagrams]
+  home: F1/06-relations/06-orders-hasse
+  prerequisites: [partial-order]
+- id: greatest-element
+  term:
+    en: greatest element
+  forms:
+    en: [greatest elements]
+  home: F1/06-relations/07-upper-bounds
+  prerequisites: [partial-order]
+  mathlib: IsGreatest
+- id: maximal-element
+  term:
+    en: maximal element
+  forms:
+    en: [maximal elements]
+  home: F1/06-relations/07-upper-bounds
+  prerequisites: [partial-order]
+  mathlib: Maximal
+- id: upper-bound
+  term:
+    en: upper bound
+  forms:
+    en: [upper bounds]
+  home: F1/06-relations/07-upper-bounds
+  prerequisites: [partial-order]
+  mathlib: upperBounds
+- id: lower-bound
+  term:
+    en: lower bound
+  forms:
+    en: [lower bounds]
+  home: F1/06-relations/07-upper-bounds
+  prerequisites: [partial-order]
+  mathlib: lowerBounds
+- id: least-upper-bound
+  term:
+    en: least upper bound
+  forms:
+    en: [least upper bounds]
+  home: F1/06-relations/07-upper-bounds
+  prerequisites: [upper-bound]
+  mathlib: IsLUB
+- id: greatest-lower-bound
+  term:
+    en: greatest lower bound
+  forms:
+    en: [greatest lower bounds]
+  home: F1/06-relations/07-upper-bounds
+  prerequisites: [lower-bound]
+  mathlib: IsGLB
+
 # F1 Chapter 1: Statements and connectives
 - id: statement
   term:

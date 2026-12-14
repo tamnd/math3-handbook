@@ -521,6 +521,46 @@ symbols:
     meaning: a sequence with the terms a_n
     concept: sequence
     volume: F1
+  - latex: '. \mathrel{R} .'
+    meaning: a is related to b by the relation R
+    concept: relation
+    volume: F1
+  - latex: 'R^{-1}'
+    meaning: the inverse relation of a relation R
+    concept: relation
+    volume: F1
+  - latex: '\Delta_{.}'
+    meaning: the diagonal of a set, the relation of equality on it
+    concept: relation
+    volume: F1
+  - latex: '. \sim .'
+    meaning: two elements are equivalent under an equivalence relation
+    concept: equivalence-relation
+    volume: F1
+  - latex: 'a \equiv b \pmod{n}'
+    meaning: a is congruent to b modulo n, that is, n divides a - b
+    concept: equivalence-relation
+    volume: F1
+  - latex: '[a]'
+    meaning: the equivalence class of an element
+    concept: equivalence-class
+    volume: F1
+  - latex: 'A/{\sim}'
+    meaning: the quotient set of a set by an equivalence relation
+    concept: quotient-set
+    volume: F1
+  - latex: '\mathbb{Z}_{.}'
+    meaning: the integers modulo n, the quotient set of Z by congruence modulo n
+    concept: quotient-set
+    volume: F1
+  - latex: '. \preceq .'
+    meaning: a is below b in a partial order
+    concept: partial-order
+    volume: F1
+  - latex: '. \prec .'
+    meaning: a is below b in a partial order and a differs from b
+    concept: partial-order
+    volume: F1
   # N1 Calculus
   - latex: '\sum_{n=1}^{\infty} .'
     meaning: the series with the terms a_n, as \sum_{n=1}^{\infty} a_n, and also its sum when it converges
