@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S11-expressions-and-equations/10-inequalities/solutions.md
-source_hash: "087947e7"
+source_hash: "98371ca8"
 translator: agent
 reviewed_by: ""
 ---

@@ -18,13 +18,13 @@ The ray $x > -2$, the ray $x \le 3$, and the segment $-2 < x \le 3$ of the numbe
 :::
 
 ::: example ex:ine-integers (Whole numbers in a segment)
-Find the whole numbers $x$ with $-2 < x \le 3$.
+Find the integers $x$ with $-2 < x \le 3$.
 
 Step 1. The number $-2$ is not a solution, because $-2 < -2$ is false.
 
 Step 2. The number $3$ is a solution, because $3 \le 3$ is true.
 
-Step 3. The whole numbers are $-1$, $0$, $1$, $2$ and $3$. There are five of them.
+Step 3. The integers are $-1$, $0$, $1$, $2$ and $3$. There are five of them.
 :::
 
 Some sentences look like double inequalities but are not useful. The sentence $5 < x < 2$ asks for a number greater than $5$ and less than $2$. No number does this, so its solution set is empty. The sentence $3 > x < 7$ is not a double inequality, because $x$ is not between the two numbers. Write a double inequality with both signs in the same direction, and with the smaller number on the left.
@@ -64,6 +64,6 @@ In $1 \le 2x + 3 < 9$, a learner takes away $3$ only from the middle and the rig
 ::: check chk:ine-double
 1. Draw the solution set of $0 \le x < 4$.
 2. Solve $-3 < x - 2 \le 1$.
-3. Solve $-1 \le 3x + 2 \le 11$ and list the whole numbers in the solution set.
+3. Solve $-1 \le 3x + 2 \le 11$ and list the integers in the solution set.
 4. Does $4 < x < 1$ have a solution?
 :::

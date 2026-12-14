@@ -26,7 +26,7 @@ title: Solutions
 ::: answer chk:ine-double
 1. A segment from $0$ to $4$, with a closed dot at $0$ and an open dot at $4$.
 2. Add $2$ to all three parts: $-1 < x \le 3$.
-3. Take away $2$: $-3 \le 3x \le 9$. Divide by $3$: $-1 \le x \le 3$. The whole numbers are $-1$, $0$, $1$, $2$ and $3$.
+3. Take away $2$: $-3 \le 3x \le 9$. Divide by $3$: $-1 \le x \le 3$. The integers are $-1$, $0$, $1$, $2$ and $3$.
 4. No. A number greater than $4$ is not less than $1$. The solution set is empty.
 :::
 
@@ -89,7 +89,7 @@ Step 1 is correct. In Step 2 the learner divides by $-2$ and keeps the sign. Tes
 :::
 
 ::: solution exr:ine-integers
-Add $1$ to all three parts: $-2 < 2x \le 5$. Divide by $2$: $-1 < x \le 2.5$. The whole numbers are $0$, $1$ and $2$. The number $-1$ is not a solution: $2 \cdot (-1) - 1 = -3$, and $-3 < -3$ is false.
+Add $1$ to all three parts: $-2 < 2x \le 5$. Divide by $2$: $-1 < x \le 2.5$. The integers are $0$, $1$ and $2$. The number $-1$ is not a solution: $2 \cdot (-1) - 1 = -3$, and $-3 < -3$ is false.
 :::
 
 ::: solution exr:ine-taxi

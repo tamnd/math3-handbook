@@ -54,7 +54,7 @@ The cyclists meet when they are at the same place, that is when $18t = 60 - 12t$
 The equation $18t = 12t$ is not a model of the meeting. It says that A and B have ridden the same distance. Its only solution is $t = 0$, the start, when neither of them has moved.
 
 ::: pitfall pit:wor-units (Use one unit of time)
-Sam walks for 20 minutes at 12 km/h. The product $12 \cdot 20 = 240$ is wrong, because the speed is in km per hour and the time is in minutes. Change the time to hours first: 20 minutes is $\frac{20}{60} = \frac{1}{3}$ of an hour. So Sam walks $12 \cdot \frac{1}{3} = 4$ km. Before you write a model, change all the times to one unit and all the lengths to one unit.
+Sam cycles for 20 minutes at 12 km/h. The product $12 \cdot 20 = 240$ is wrong, because the speed is in km per hour and the time is in minutes. Change the time to hours first: 20 minutes is $\frac{20}{60} = \frac{1}{3}$ of an hour. So Sam rides $12 \cdot \frac{1}{3} = 4$ km. Before you write a model, change all the times to one unit and all the lengths to one unit.
 :::
 
 ::: check chk:wor-rates

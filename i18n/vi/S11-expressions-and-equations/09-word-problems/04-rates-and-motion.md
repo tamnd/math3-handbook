@@ -1,7 +1,7 @@
 ---
 title: Tốc độ và chuyển động
 source: content/S11-expressions-and-equations/09-word-problems/04-rates-and-motion.md
-source_hash: "61699a94"
+source_hash: "b97e5361"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Hai người gặp nhau khi họ ở cùng một chỗ, tức là khi $18t = 60 
 Phương trình $18t = 12t$ không phải là mô hình của lần gặp nhau. Nó nói rằng A và B đã đi được cùng một quãng đường. Nghiệm duy nhất của nó là $t = 0$, lúc xuất phát, khi chưa ai di chuyển.
 
 ::: pitfall pit:wor-units (Dùng một đơn vị thời gian)
-Sam đi bộ trong 20 phút với tốc độ 12 km/h. Tích $12 \cdot 20 = 240$ là sai, vì tốc độ tính bằng km mỗi giờ còn thời gian tính bằng phút. Hãy đổi thời gian ra giờ trước: 20 phút là $\frac{20}{60} = \frac{1}{3}$ giờ. Vậy Sam đi được $12 \cdot \frac{1}{3} = 4$ km. Trước khi viết một mô hình, hãy đổi mọi thời gian về cùng một đơn vị và mọi độ dài về cùng một đơn vị.
+Sam đạp xe trong 20 phút với tốc độ 12 km/h. Tích $12 \cdot 20 = 240$ là sai, vì tốc độ tính bằng km mỗi giờ còn thời gian tính bằng phút. Hãy đổi thời gian ra giờ trước: 20 phút là $\frac{20}{60} = \frac{1}{3}$ giờ. Vậy Sam đi được $12 \cdot \frac{1}{3} = 4$ km. Trước khi viết một mô hình, hãy đổi mọi thời gian về cùng một đơn vị và mọi độ dài về cùng một đơn vị.
 :::
 
 ::: check chk:wor-rates
