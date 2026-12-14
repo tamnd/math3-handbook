@@ -1,0 +1,12 @@
+key: turing1948
+type: article
+authors: [Alan M. Turing]
+title: Rounding-off errors in matrix processes
+journal: The Quarterly Journal of Mechanics and Applied Mathematics
+volume: 1
+number: 1
+year: 1948
+pages: 287-308
+doi: 10.1093/qjmam/1.1.287
+open: false
+note: Studies the errors of elimination on a computer, and writes elimination as the factorization of a matrix into a lower and an upper triangular matrix.
