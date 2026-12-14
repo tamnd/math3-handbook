@@ -1,0 +1,10 @@
+key: velleman2019
+type: book
+authors: [Daniel J. Velleman]
+title: "How to Prove It: A Structured Approach"
+edition: 3
+publisher: Cambridge University Press
+year: 2019
+isbn: 978-1-108-43953-4
+open: false
+note: A first course on proofs. Chapter 1 treats sets with the logic of the connectives, Chapter 4 relations and Chapter 5 functions.

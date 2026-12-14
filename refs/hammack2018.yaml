@@ -1,0 +1,10 @@
+key: hammack2018
+type: book
+authors: [Richard Hammack]
+title: Book of Proof
+edition: 3
+publisher: Richard Hammack
+year: 2018
+url: https://www.people.vcu.edu/~rhammack/BookOfProof/
+open: true
+note: Free PDF from the author's site. Chapter 1 treats sets, Chapter 8 proofs about sets, Chapter 11 relations and Chapter 12 functions.

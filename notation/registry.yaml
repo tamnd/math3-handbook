@@ -85,6 +85,9 @@ symbols:
     meaning: the cross product of two vectors in R^3
     concept: cross-product
     volume: A1
+    local:
+      - meaning: the Cartesian product of two sets, the set of the ordered pairs
+        scope: F1
   - latex: '\mathbf{.}'
     meaning: a vector, in bold upright type in A1
     concept: vector
@@ -319,6 +322,9 @@ symbols:
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus
     volume: S23
+    local:
+      - meaning: the number of elements of a finite set, as |A|; for a real number it is the absolute value
+        scope: F1
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
     concept: principal-argument
@@ -331,3 +337,53 @@ symbols:
     meaning: the n-th root of unity \cos(2\pi/n) + i\sin(2\pi/n), in S23 Chapter 10
     concept: root-of-unity
     volume: S23
+  # F1 Proofs
+  - latex: '\bigcup_{.} .'
+    meaning: the union of an indexed family of sets
+    concept: indexed-family
+    volume: F1
+  - latex: '\bigcap_{.} .'
+    meaning: the intersection of an indexed family of sets
+    concept: indexed-family
+    volume: F1
+  - latex: \in
+    macro: \in
+    meaning: is an element of, as in x \in A
+    concept: element
+    volume: F1
+  - latex: \notin
+    macro: \notin
+    meaning: is not an element of
+    concept: element
+    volume: F1
+  - latex: \varnothing
+    macro: \varnothing
+    meaning: the empty set, the set with no elements
+    concept: empty-set
+    volume: F1
+  - latex: \subseteq
+    macro: \subseteq
+    meaning: is a subset of, as in A \subseteq B when each element of A is in B
+    concept: subset
+    volume: F1
+  - latex: \subsetneq
+    macro: \subsetneq
+    meaning: is a proper subset of
+    concept: proper-subset
+    volume: F1
+  - latex: '. \cup .'
+    meaning: the union of two sets
+    concept: union
+    volume: F1
+  - latex: '. \setminus .'
+    meaning: the difference of two sets, the elements of the first that are not in the second
+    concept: set-difference
+    volume: F1
+  - latex: '.^{c}'
+    meaning: the complement of a set in the universal set
+    concept: complement
+    volume: F1
+  - latex: '\mathcal{P}(.)'
+    meaning: the power set of a set, the set of its subsets
+    concept: power-set
+    volume: F1

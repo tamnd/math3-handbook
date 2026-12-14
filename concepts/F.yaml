@@ -1,15 +1,126 @@
 # The concept registry of shelf F (concepts/README.md, docs/content-format.md section 6).
 # Each concept has one home: the section that defines it, with the term in bold.
-# The entries below have no home yet: F1 is not written. Other volumes refer to them with a forward
-# reference, as [[set>]], and each such reference is an open promise (check C009) until F1 gives the home.
+# An entry with no home is not written yet. Other volumes refer to it with a forward reference, as [[function>]],
+# and each such reference is an open promise (check C009) until F1 gives the home.
 
 # F1 Proofs
+# Chapter 4 Sets
 - id: set
   term:
     en: set
   forms:
     en: [sets]
+  home: F1/04-sets/01-sets-and-elements
+  prerequisites: []
   mathlib: Set
+- id: element
+  term:
+    en: element
+  forms:
+    en: [elements]
+  home: F1/04-sets/01-sets-and-elements
+  prerequisites: [set]
+  mathlib: Set.Mem
+- id: empty-set
+  term:
+    en: empty set
+  home: F1/04-sets/01-sets-and-elements
+  prerequisites: [set, element]
+  mathlib: EmptyCollection
+- id: subset
+  term:
+    en: subset
+  forms:
+    en: [subsets]
+  home: F1/04-sets/02-subsets-and-equality
+  prerequisites: [set, element]
+  mathlib: HasSubset.Subset
+- id: proper-subset
+  term:
+    en: proper subset
+  forms:
+    en: [proper subsets]
+  home: F1/04-sets/02-subsets-and-equality
+  prerequisites: [subset]
+  mathlib: HasSSubset.SSubset
+- id: union
+  term:
+    en: union
+  forms:
+    en: [unions]
+  home: F1/04-sets/03-set-operations
+  prerequisites: [set, element]
+  mathlib: Set.union
+- id: intersection
+  term:
+    en: intersection
+  forms:
+    en: [intersections]
+  home: F1/04-sets/03-set-operations
+  prerequisites: [set, element]
+  mathlib: Set.inter
+- id: disjoint
+  term:
+    en: disjoint
+  home: F1/04-sets/03-set-operations
+  prerequisites: [intersection, empty-set]
+  mathlib: Disjoint
+- id: set-difference
+  term:
+    en: difference
+  forms:
+    en: [differences]
+  home: F1/04-sets/03-set-operations
+  prerequisites: [set, element]
+  mathlib: Set.diff
+- id: universal-set
+  term:
+    en: universal set
+  home: F1/04-sets/03-set-operations
+  prerequisites: [set, subset]
+  mathlib: Set.univ
+- id: complement
+  term:
+    en: complement
+  forms:
+    en: [complements]
+  home: F1/04-sets/03-set-operations
+  prerequisites: [universal-set, set-difference]
+  mathlib: Set.compl
+- id: indexed-family
+  term:
+    en: indexed family
+  forms:
+    en: [indexed families]
+  home: F1/04-sets/05-indexed-families
+  prerequisites: [set, union, intersection]
+  mathlib: Set.iUnion
+- id: power-set
+  term:
+    en: power set
+  forms:
+    en: [power sets]
+  home: F1/04-sets/06-power-sets-and-products
+  prerequisites: [subset]
+  mathlib: Set.powerset
+- id: ordered-pair
+  term:
+    en: ordered pair
+  forms:
+    en: [ordered pairs]
+  home: F1/04-sets/06-power-sets-and-products
+  prerequisites: [set]
+  mathlib: Prod
+- id: cartesian-product
+  term:
+    en: Cartesian product
+  forms:
+    en: [Cartesian products]
+  home: F1/04-sets/06-power-sets-and-products
+  prerequisites: [ordered-pair]
+  mathlib: Set.prod
+
+# Chapter 5 Functions
 - id: function
   term:
     en: function

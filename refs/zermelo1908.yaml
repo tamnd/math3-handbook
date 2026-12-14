@@ -1,0 +1,11 @@
+key: zermelo1908
+type: article
+authors: [Ernst Zermelo]
+title: Untersuchungen über die Grundlagen der Mengenlehre I
+journal: Mathematische Annalen
+volume: 65
+year: 1908
+pages: 261-281
+doi: 10.1007/BF01449999
+open: false
+note: In German. The first list of axioms for set theory, with the axiom of separation that forms a set only inside a set already given. An English translation is in van Heijenoort's source book.
