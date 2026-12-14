@@ -787,6 +787,7 @@
 - id: inner-product
   term:
     en: inner product
+    vi: tích trong
   forms:
     en: [inner products]
   home: A1/10-orthogonality/01-inner-products
@@ -794,6 +795,7 @@
 - id: inner-product-space
   term:
     en: inner product space
+    vi: không gian tích trong
   forms:
     en: [inner product spaces]
   home: A1/10-orthogonality/01-inner-products
@@ -801,6 +803,7 @@
 - id: orthogonal-set
   term:
     en: orthogonal set
+    vi: tập trực giao
   forms:
     en: [orthogonal sets]
   home: A1/10-orthogonality/02-orthonormal-bases
@@ -808,6 +811,7 @@
 - id: orthonormal
   term:
     en: orthonormal
+    vi: trực chuẩn
   forms:
     en: [orthonormal list, orthonormal lists]
   home: A1/10-orthogonality/02-orthonormal-bases
@@ -815,6 +819,7 @@
 - id: orthonormal-basis
   term:
     en: orthonormal basis
+    vi: cơ sở trực chuẩn
   forms:
     en: [orthonormal bases]
   home: A1/10-orthogonality/02-orthonormal-bases
@@ -822,6 +827,7 @@
 - id: orthogonal-complement
   term:
     en: orthogonal complement
+    vi: phần bù trực giao
   forms:
     en: [orthogonal complements]
   home: A1/10-orthogonality/03-complements
@@ -829,6 +835,7 @@
 - id: orthogonal-projection
   term:
     en: orthogonal projection
+    vi: phép chiếu trực giao
   forms:
     en: [orthogonal projections]
   home: A1/10-orthogonality/04-projections
@@ -836,6 +843,7 @@
 - id: projection-matrix
   term:
     en: projection matrix
+    vi: ma trận chiếu
   forms:
     en: [projection matrices]
   home: A1/10-orthogonality/04-projections
@@ -843,6 +851,7 @@
 - id: gram-schmidt
   term:
     en: Gram-Schmidt process
+    vi: quá trình Gram-Schmidt
   forms:
     en: [Gram-Schmidt]
   home: A1/10-orthogonality/05-gram-schmidt
@@ -850,6 +859,7 @@
 - id: qr-factorization
   term:
     en: QR factorization
+    vi: phân tích QR
   forms:
     en: [QR factorizations]
   home: A1/10-orthogonality/05-gram-schmidt
@@ -857,6 +867,7 @@
 - id: orthogonal-matrix
   term:
     en: orthogonal matrix
+    vi: ma trận trực giao
   forms:
     en: [orthogonal matrices]
   home: A1/10-orthogonality/06-orthogonal-matrices
@@ -864,6 +875,7 @@
 - id: householder-reflection
   term:
     en: Householder reflection
+    vi: phép phản xạ Householder
   forms:
     en: [Householder reflections]
   home: A1/10-orthogonality/07-householder
@@ -871,6 +883,7 @@
 - id: eigenvector
   term:
     en: eigenvector
+    vi: vectơ riêng
   forms:
     en: [eigenvectors]
   home: A1/08-eigenvalues/01-eigenvectors
@@ -880,6 +893,7 @@
 - id: eigenvalue
   term:
     en: eigenvalue
+    vi: trị riêng
   forms:
     en: [eigenvalues]
   home: A1/08-eigenvalues/01-eigenvectors
@@ -889,6 +903,7 @@
 - id: characteristic-polynomial
   term:
     en: characteristic polynomial
+    vi: đa thức đặc trưng
   forms:
     en: [characteristic polynomials]
   home: A1/08-eigenvalues/02-characteristic-polynomial
@@ -898,6 +913,7 @@
 - id: trace
   term:
     en: trace
+    vi: vết
   forms:
     en: [traces]
   home: A1/08-eigenvalues/02-characteristic-polynomial
@@ -907,6 +923,7 @@
 - id: eigenspace
   term:
     en: eigenspace
+    vi: không gian riêng
   forms:
     en: [eigenspaces]
   home: A1/08-eigenvalues/03-eigenspaces
@@ -916,6 +933,7 @@
 - id: diagonalizable
   term:
     en: diagonalizable
+    vi: chéo hóa được
   forms:
     en: [diagonalizable matrix, diagonalizable matrices, diagonalize, diagonalization]
   home: A1/08-eigenvalues/04-diagonalization
@@ -924,6 +942,7 @@
 - id: algebraic-multiplicity
   term:
     en: algebraic multiplicity
+    vi: bội đại số
   forms:
     en: [algebraic multiplicities]
   home: A1/08-eigenvalues/05-multiplicities
@@ -932,6 +951,7 @@
 - id: geometric-multiplicity
   term:
     en: geometric multiplicity
+    vi: bội hình học
   forms:
     en: [geometric multiplicities]
   home: A1/08-eigenvalues/05-multiplicities
