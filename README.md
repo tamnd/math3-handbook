@@ -1,14 +1,16 @@
 # Math 3.0
 
-Math 3.0 is a handbook of all of mathematics, from counting at school to the research of today. It is written for one learner who studies alone and wants to go the whole way: each idea starts with an example, each theorem has a complete proof, each chapter has exercises with solutions, and each formal statement is checked by the Lean proof assistant.
+Math 3.0 is a handbook of mathematics that starts with counting at school and goes as far as current research. Every theorem comes with a complete proof, and the formal statements are checked by the Lean proof assistant. One notation holds across all volumes, so a symbol means the same thing wherever you meet it.
 
-This repository holds the content of the handbook: the text of each volume, the translations, the registries of concepts and notation, the references and the small program of each figure. The tools that check and build the books are in a separate repository.
+This repository holds the content: the text of each volume, the translations, the registries of concepts and notation, the references, and the small program behind each figure. The tools that check and build the books live in tamnd/math3-agent.
 
-## The promise to a self-learner
+## Who it is for
 
-You do not need a teacher. Everything that a volume uses is in that volume or in a volume that it names as a prerequisite. A volume is a course that you read from start to end: it gives a reason before each idea, one new idea at a time, worked examples that you can redo, questions to check yourself with answers in the book, and exercises on a ladder from a few minutes to a hard problem. One notation and one voice hold for the whole handbook, so a symbol means the same thing in every volume.
+The handbook is written for self-learners. Each volume is complete enough to learn from by yourself: whatever a volume uses is either in it or in a volume it names as a prerequisite. You read it from start to end, with a reason before each new idea, worked examples you can redo, check-yourself questions with answers in the book, and exercises that climb from a few minutes of work to a hard problem.
 
-If you start with the school shelf, you learn the mathematics of school as one connected story and reach precalculus ready for university. If you work through the first year volumes, you can read and write proofs, and you know why each method of computation works. If you go further, the handbook takes you to graduate study and then to the questions of current research, each with a clear path back to the first year.
+Learning goes further when it is shared, and the books are written for that too. Each chapter ends with "Talk about it", a few prompts to discuss with a friend or a study group, one to explain the main idea in your own words, and a small project to show someone. The proofs you write in the exercises are meant to be read by another learner, and the solutions say what a careful reader looks for.
+
+Start with the school shelf and you learn school mathematics as one connected story, ending ready for university. The first year volumes teach you to read and write proofs and show why each method of computation works. Past that, the handbook leads into graduate study and then to open questions, and every volume keeps a clear path back to the first year.
 
 ## Shelves and levels
 
@@ -65,6 +67,8 @@ A1 and F1 need only school mathematics, so you can start with either one.
 | tamnd/math3-lean | The formal source in Lean 4 and Mathlib, with one Lean declaration for each formal statement of the book |
 | tamnd/math3 | The website at https://math3.tamnd.com, generated from the same source as the PDF and the EPUB |
 
+All four repositories are public, and issues are open in each of them. If you find an error, or a sentence you had to read three times, please open an issue here; questions about the tools go to math3-agent and questions about the Lean code to math3-lean.
+
 The file `EDITION` pins one release of math3-agent and one commit of math3-lean, so that each release of the books can be built again exactly. The handbook keeps a copy of the Lean export `book.json` in `lean/`, so you do not need Lean to check or build the books.
 
 ## Check and build
@@ -102,7 +106,7 @@ The PDF needs Tectonic and the web pages need pandoc. `scripts/ci.sh` runs the s
 
 ## Write for Math 3.0
 
-Read `CONTRIBUTING.md` first. It gives the writing rules in short, the workflow of a pull request and the checks. The full rules are in `docs/`.
+Read `CONTRIBUTING.md` first. It has the writing rules in short, the steps of a pull request and the checks, and it points to the full rules in `docs/`.
 
 ## Licenses
 

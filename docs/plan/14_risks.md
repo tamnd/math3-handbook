@@ -1,0 +1,59 @@
+# Risks and open questions
+
+This file lists the risks of Math 3.0 with their effect and what the plan does about each, then the questions that are still open, with a proposed answer and the time when each must be decided.
+
+## 1. Risks
+
+| No. | Risk | Effect | What the plan does |
+| --- | --- | --- | --- |
+| R1 | **The scope is too large.** All of mathematics is more than one author can write and check in a lifetime. | The project stops half way, with a broken map. | Phases with releases that are each complete (00_README.md). The first year is the first goal, then year two. Each volume is a book in its own right (P10). The roadmap marks volumes as "core" and "later", and reviews the order each year. |
+| R2 | **Lean slows the writing.** A proof that takes half a page in the text can take days in Lean, more at higher levels. | The pilot takes much longer than planned; writers skip Lean. | Full proofs are required only in school and undergraduate volumes, where Mathlib already has most results (D6). Statement-only ties are allowed in graduate and research volumes. A Lean agent works in parallel with the chapter agent. The pilot measures the cost: the time per chapter in Lean is recorded in the pull requests of A1, and the plan for A2 and the first year is corrected after A1. |
+| R3 | **Mathlib changes.** Names and definitions in Mathlib change often; Mathlib removes deprecated names after some months. | The pin falls behind, or a late upgrade takes weeks. | Small bumps once a month, as soon as a stable Lean release and its Mathlib tag exist, never more than two releases behind ([lean.md](../lean.md)). The book does not print Mathlib names by hand: they come from `book.json`, so a bump changes the text only through the export. The bump log records what broke. |
+| R4 | **Mathlib lacks the topic.** At graduate and research level, and in parts of the later undergraduate years, many topics have no Mathlib support (for example parts of probability on manifolds or of the Langlands program). | Low Lean coverage in later volumes, or a book bent to fit Mathlib. | The book decides the content, not Mathlib (02_vision.md). The reason `lean="none: ..."` records each gap, and the measures show coverage. Where a gap is small, math3-lean can define and prove it, and later offer it upstream. |
+| R5 | **The Go toolchain is a large project in itself.** A Markdown parser, a LaTeX writer, a MathML converter, figures, EPUB and checks, all in Go. | Phase 0 takes months, and the writing waits. | Phase 0 builds only what A1 needs, in the order of 15_first_milestones.md: parse, check, LaTeX, PDF first; EPUB and MathML next; web last. Use mature Go libraries where they fit (goldmark for CommonMark, if its extension API fits the forms of [content-format.md](../content-format.md); the standard library for XML and zip). A sample chapter end to end closes phase 0 before more features. |
+| R6 | **MathML from LaTeX is hard.** A converter that covers the math of all volumes is a long tail of commands. | EPUB formulas break, or the PDF and the EPUB differ. | The allowed subset of LaTeX is fixed in a table ([content-format.md](../content-format.md), section 4) and grows only with tests. Each formula of the book is converted at each build; a failure is a fault. A test corpus of formulas from A1 and N1 starts in phase 0. |
+| R7 | **Agents write in different voices and make subtle errors.** Both are common when many agents write. | Uneven chapters, wrong signs, wrong hypotheses. | Briefs with registries; Lean checks the statements; the second reading by another agent; doubt issues the same day; the reading of the volume. |
+| R8 | **Page budgets fail again.** | Volumes too long to read. | Budgets checked by the tool from the first chapter (D14), with an estimate before the first PDF. A chapter over budget is split or cut before its merge. |
+| R9 | **CI is not available.** Actions may not start jobs. | Checks are skipped, or depend on one machine. | One script `scripts/ci.sh` that runs on a server and in Actions; the pull request records the host. |
+| R10 | **The servers are small or shared.** server1 and server2 are small; server4 is shared. Lean and Mathlib need disk and memory. | Slow builds, failed builds, conflict with other work. | Lean on server3 by default, server4 as second with its own folder and limited jobs. The Mathlib cache from the official cache, not a build of Mathlib. Disk use of `.lake` watched on each host. |
+| R16 | **The website and the books differ.** A second output can drift from the PDF. | Readers see different numbers or text on the site and in the PDF. | The site comes from the same parse and the same numbering as the EPUB, at the same tag; `mhb web --check` runs in the release; the site shows the version and the release date on each page. |
+| R17 | **Translations fall behind the English text.** Each English change makes translated files stale. | Translated volumes that are out of date, or translators who chase a moving text. | Translation starts only after the reading of the volume; file hashes show what is stale; `mhb i18n diff` shows only the change; a language is released only when current ([languages.md](../languages.md)). |
+| R18 | **Python figures break on an upgrade.** A dependency without wheels blocks a new Python. | Figures cannot be drawn again; an upgrade of Python is blocked. | Python only for figures; `uv.lock` with a pinned Python; the lock check rejects a dependency without wheels for the pinned version on Linux and macOS; the figure cache keeps the last good output; upgrades of Python only in their own pull request of math3-agent. |
+| R19 | **The tooling and the content drift apart.** Two repositories, math3-agent and math3-handbook, change at different times. | A new check fails on old content, or a release cannot be built again. | `EDITION` pins the release of math3-agent; a change of the format is a minor release of math3-agent, with a pull request in the handbook that moves the pin and fixes the content together. |
+| R11 | **Tectonic changes or stops.** The PDF needs a TeX engine. | No PDF. | Pin a Tectonic version and its bundle; the LaTeX the toolchain writes is plain enough for `lualatex` or `xelatex` from TeX Live, as a fallback that the CI tests once for each release. |
+| R12 | **Notation conflicts across shelves.** Different fields use the same symbol for different things. | The rule "one symbol, one meaning" breaks. | The registry allows a local meaning with a scope ([writing.md](../writing.md), section 7); the check enforces the scopes. |
+| R13 | **Errors in facts about history and recent results.** | The notes lose trust. | Primary sources and the reference checks ([refs/README.md](../../refs/README.md)); "say less rather than guess". |
+| R14 | **The author's time.** One author reviews all chapters. | Reviews fall behind the agents. | At most six writing agents at once (12_workflow.md); the second reading by agents; the human reading saved for the reading of the volume and for doubts. |
+| R15 | **Copyright.** Agents may reproduce text or exercises from known books. | Legal risk, and a loss of trust. | Rules of [refs/README.md](../../refs/README.md) The second reading compares suspicious passages with the sources named in the brief. Exercises from sources carry the source. |
+
+## 2. Open questions
+
+| No. | Question | Proposal | Decide by |
+| --- | --- | --- | --- |
+| Q1 | When does the website math3.tamnd.com go live? | With the release v0.4.0 of A1 (D17). The EPUB pipeline gives most of it; phase 0 builds `mhb web` far enough for the sample chapter, and the milestone of A1 adds the landing page, the concept pages and search. | v0.3.0 |
+| Q2 | Is goldmark the parser, or does `mhb` have its own parser? | Decided in the design of the toolchain in tamnd/math3-agent: an own parser for the strict format, because the fenced divs, spans, math and the one-line paragraphs are most of the format. | decided |
+| Q3 | Which fonts? | A free font family with full math support and a matching text face (for example Libertinus with Libertinus Math, or STIX Two), the same in the PDF and the EPUB. Decide by a sample page of A1. | v0.3.0 |
+| Q4 | Does each volume go to print (print on demand)? | Not before v1.0.0. The PDF stays print-ready (trim size, margins, bleed for the cover) so that print is possible. | v1.0.0 |
+| Q5 | How are Lean exercises handed out, and where do their solutions live? | Decided in [lean.md](../lean.md): the library `Exercises` with `sorry` in place of the proof (the only place where `sorry` is allowed), and the library `Solutions` without `sorry`, both on main. | decided |
+| Q6 | Does the concept registry live in one file for each shelf or one file for each volume? | One file for each shelf (D5), with volume codes in each entry; split by volume only if a file grows past about 3000 lines. | v0.1.0 |
+| Q7 | How does the book show a concept graph to the reader? | A figure of the prerequisite graph of the chapters at the start of each volume, generated from the registry; a full interactive graph in the web edition. | v0.4.0 |
+| Q8 | Can readers contribute? | Errata issues after v1.0.0. Contributions of text only through pull requests that follow the same checks, with a contributor agreement for the license. | v1.0.0 |
+| Q9 | Who reviews the translations into Chinese and Japanese? | Vietnamese is reviewed by the author. For `zh-CN` and `ja`, a reviewer who reads mathematics in the language is found before the language starts; until then, those languages stay in draft and are not released ([languages.md](../languages.md)). | before the first `zh-CN` milestone |
+| Q10 | Is F1 Proofs a prerequisite of A1, or can A1 come first? | A1 assumes only school mathematics (the end of shelf S) and teaches the proofs it needs in its first chapter, with references forward to F1 for depth. F1 is written after the pilot but placed first in the reading path. This must agree with the roadmap and 04_pilot_linear_algebra.md. | v0.4.0 |
+| Q11 | The Mathlib pin: stay on v4.36.0 for the pilot, or move to each new tag? | Move each month (R3); the handbook moves its pin with each bump in a patch release. A bump during the last two weeks of a milestone waits until the release. | decided |
+| Q13 | Where is the site hosted, and is it public before v1.0.0? | GitHub Pages from tamnd/math3 with the domain math3.tamnd.com; if Pages cannot serve the private repository on this account, Cloudflare Pages. The site shows released volumes from v0.4.0 on, so the text of a released volume is public before the source repositories are. The author confirms this before v0.4.0. | v0.4.0 |
+| Q14 | Decimal point or comma in the Vietnamese edition? | The point, in formulas and prose, with a note in the front matter, because the math is shared by all languages ([languages.md](../languages.md), section 11). The Vietnamese reviewer decides. | before the first `vi` milestone |
+| Q12 | Do the books print the Lean name after each formal statement, or only a mark? | A small mark in the margin with the Lean name in the formal statements appendix, so that the page stays clean; the EPUB link shows the name. | v0.3.0 |
+
+## 3. Assumptions
+
+The plan assumes:
+
+- Lean v4.36.0 and the Mathlib tag v4.36.0 are the start; the pin moves by the monthly bump of R3.
+- Go 1.27.x is the toolchain version; `go.mod` of math3-agent says `go 1.27` and the CI uses the latest 1.27 patch.
+- Python for figures is the newest version for which all figure dependencies have wheels (3.13 or 3.14 at the start), managed by `uv`.
+- Tectonic is available on the servers and in Actions.
+- GitHub is the host of both repositories, and `gh` works from the Mac.
+- server3 has the disk for Mathlib and the books (about 10 GB for `.lake` and caches).
+
+If one of these changes, the plan changes in this file first, then in the files that depend on it.

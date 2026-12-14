@@ -9,3 +9,8 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - The repository files: README, CONTRIBUTING, the licenses, SECURITY, this changelog, the templates for pull requests and issues, Dependabot, `.editorconfig` and `.gitignore`.
 - `content/series.yaml` with the seven volumes of the first edition, `EDITION` with the pin of math3-agent v0.1.0 (the Lean pins wait for the first release of math3-lean), the banned list `style/banned.yaml`, the languages in `i18n/languages.yaml`, and the empty registries in `concepts/`, `notation/` and `refs/`.
 - `roadmap.yaml`, the catalogue of the 302 volumes of the roadmap, with `tools/roadmap_export.py` that exports and checks it, and `docs/roadmap.md` that explains it.
+- The docs for writers in `docs/`: the content format, the writing standard, the quality checks and review, the languages, and how a statement ties to Lean; the plan of Math 3.0 in `docs/plan/` with the roadmap shelf files.
+
+### Changed
+
+- README and CONTRIBUTING describe the self-learner who studies with others, and say that the repositories are public and open to issues. `refs/README.md` has the rules for sources.

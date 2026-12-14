@@ -1,6 +1,6 @@
 # Contributing to Math 3.0
 
-Thank you for your help. This file gives the rules in short. The full rules are in `docs/writing.md` (the writing standard), `docs/content-format.md` (the source format) and `docs/quality.md` (the checks and the review).
+Thank you for helping. The repository is public, and the smallest contribution counts: an issue that points out a wrong sign or an unclear sentence helps every later reader. This file gives the rules in short. The full rules are in `docs/writing.md` (the writing standard), `docs/content-format.md` (the source format), `docs/quality.md` (the checks and the review), `docs/languages.md` (translations) and `docs/lean.md` (the ties to Lean). The plan behind them is in `docs/plan/`.
 
 ## The writing rules in short
 
@@ -17,7 +17,7 @@ Thank you for your help. This file gives the rules in short. The full rules are 
 
 ### The chapter
 
-Each chapter has the same parts, in this order: an opening figure, the goals, the prerequisites, the sections, the notes, the summary, the table of symbols, the exercises and the works cited. A section builds one idea: a motivating example, the definition with the term in bold, more examples and one non-example, the statements with proofs, the method with a worked example, the Lean box, the pitfalls, and two to four check-yourself questions.
+Each chapter has the same parts, in this order: an opening figure, the goals, the prerequisites, the sections, the notes, the summary, the table of symbols, the exercises and the works cited. The chapter closes with "Talk about it": prompts to discuss with a partner or a group, one to explain the main idea in your own words, and a small project to share. A section builds one idea: a motivating example, the definition with the term in bold, more examples and one non-example, the statements with proofs, the method with a worked example, the Lean box, the pitfalls, and two to four check-yourself questions.
 
 ### Statements and proofs
 
