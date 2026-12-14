@@ -1,0 +1,5 @@
+title: "Shapes all around us"
+budget: 12
+concepts: [flat-shape, side, corner, triangle, circle, square, rectangle, solid-shape, face, cube, sphere, cylinder, cone]
+figures: [s1-shapes-room, s1-sides-corners, s1-triangles-circles, s1-triangle-or-not, s1-square-rectangle, s1-shape-robot, s1-solids, s1-face-prints, s1-roll-stack, s1-practice-sides]
+sources: [clements2014, vandewalle2019, hironaka2006, joyce1996c]

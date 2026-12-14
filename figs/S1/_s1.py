@@ -392,9 +392,9 @@ def clock(x: float, y: float, hour: float, minute: int, r: float = 1.3, numbers:
     ha = math.pi / 2 - hpos * math.pi / 6
     ma = math.pi / 2 - minute * math.pi / 30
     out += (f"\\draw[ink,line width=2.6pt,line cap=round] {pt(x, y)} -- "
-            f"{pt(x + r * 0.48 * math.cos(ha), y + r * 0.48 * math.sin(ha))};\n")
+            f"{pt(x + r * 0.4 * math.cos(ha), y + r * 0.4 * math.sin(ha))};\n")
     out += (f"\\draw[accent,line width=1.5pt,line cap=round] {pt(x, y)} -- "
-            f"{pt(x + r * 0.8 * math.cos(ma), y + r * 0.8 * math.sin(ma))};\n")
+            f"{pt(x + r * 0.6 * math.cos(ma), y + r * 0.6 * math.sin(ma))};\n")
     out += f"\\fill[ink] {pt(x, y)} circle ({f(r * 0.06)});\n"
     return out
 
@@ -661,4 +661,79 @@ def place_chart(x: float, y: float, tens: int, ones: int, colw: float = 3.4, h: 
     if digits:
         out += text(x + colw / 2, y - 0.55, f"${tens}$", "\\Huge")
         out += text(x + 1.5 * colw, y - 0.55, f"${ones}$", "\\Huge")
+    return out
+
+
+def poly(points, fill: str = "accent!25", width: str = "1.2pt", color: str = "ink", closed: bool = True) -> str:
+    """A flat shape with straight sides through the points, in order."""
+    path = " -- ".join(pt(x, y) for x, y in points) + (" -- cycle" if closed else "")
+    if fill and closed:
+        return f"\\filldraw[fill={fill},draw={color},line width={width},line join=round] {path};\n"
+    return f"\\draw[{color},line width={width},line join=round,line cap=round] {path};\n"
+
+
+def corners(points, r: float = 0.09, color: str = "accent") -> str:
+    """A dot on each corner of a flat shape."""
+    return "".join(f"\\fill[{color},draw=ink,line width=0.4pt] {pt(x, y)} circle ({f(r)});\n" for x, y in points)
+
+
+def regular(cx: float, cy: float, r: float, n: int, turn: float = 90):
+    """The corners of a shape with n equal sides, centre (cx, cy), corners on a circle of radius r."""
+    return [(cx + r * math.cos(math.radians(turn + 360 * k / n)), cy + r * math.sin(math.radians(turn + 360 * k / n)))
+            for k in range(n)]
+
+
+def lighter(fill: str, k: float = 0.5) -> str:
+    """A lighter tint of a fill such as accent!25, for the top of a box or a cylinder."""
+    name, _, p = fill.partition("!")
+    return f"{name}!{int(round(float(p or 100) * k))}"
+
+
+DEPTH = (0.42, 0.3)  # the way back in the pictures of solid shapes, per unit of depth
+
+
+def solid_box(x: float, y: float, w: float, h: float, d: float, fill: str = "accent!25") -> str:
+    """A box with its front face from (x, y) to (x + w, y + h); the depth d goes back along DEPTH."""
+    dx, dy = DEPTH[0] * d, DEPTH[1] * d
+    front = [(x, y), (x + w, y), (x + w, y + h), (x, y + h)]
+    top = [(x, y + h), (x + w, y + h), (x + w + dx, y + h + dy), (x + dx, y + h + dy)]
+    side = [(x + w, y), (x + w + dx, y + dy), (x + w + dx, y + h + dy), (x + w, y + h)]
+    return poly(side, darker(fill, 60), "1pt") + poly(top, lighter(fill), "1pt") + poly(front, fill, "1pt")
+
+
+def solid_cube(x: float, y: float, a: float, fill: str = "accent!25") -> str:
+    return solid_box(x, y, a, a, a, fill)
+
+
+def solid_cylinder(x: float, y: float, r: float, h: float, fill: str = "accent!25") -> str:
+    """An upright cylinder: (x, y) is the centre of the bottom face; the faces are drawn as flat ellipses."""
+    ry = r * 0.32
+    return (f"\\filldraw[fill={fill},draw=ink,line width=1pt] {pt(x - r, y)} -- {pt(x - r, y + h)} "
+            f"arc (180:360:{f(r)} and {f(ry)}) -- {pt(x + r, y)} arc (0:-180:{f(r)} and {f(ry)}) -- cycle;\n"
+            f"\\filldraw[fill={lighter(fill)},draw=ink,line width=1pt] {pt(x, y + h)} ellipse ({f(r)} and {f(ry)});\n")
+
+
+def solid_cone(x: float, y: float, r: float, h: float, fill: str = "accent!25") -> str:
+    """An upright cone: (x, y) is the centre of the round face at the bottom."""
+    ry = r * 0.32
+    return (f"\\filldraw[fill={fill},draw=ink,line width=1pt,line join=round] {pt(x - r, y)} -- {pt(x, y + h)} -- "
+            f"{pt(x + r, y)} arc (0:-180:{f(r)} and {f(ry)}) -- cycle;\n"
+            f"\\draw[ink,line width=0.5pt,dash pattern=on 2pt off 1.5pt] {pt(x + r, y)} arc (0:180:{f(r)} and {f(ry)});\n")
+
+
+def solid_sphere(x: float, y: float, r: float, fill: str = "accent!25") -> str:
+    """A ball with its centre at (x, y), with a light patch and an equator line so that it looks round."""
+    return (f"\\filldraw[fill={fill},draw=ink,line width=1pt] {pt(x, y)} circle ({f(r)});\n"
+            f"\\fill[white,opacity=0.7,rotate around={{35:{pt(x - r * 0.38, y + r * 0.42)}}}] "
+            f"{pt(x - r * 0.38, y + r * 0.42)} ellipse ({f(r * 0.22)} and {f(r * 0.13)});\n"
+            f"\\draw[ink,line width=0.4pt] {pt(x - r, y)} arc (180:360:{f(r)} and {f(r * 0.3)});\n")
+
+
+def clip(x: float, y: float, length: float = 1.0, h: float = 0.3, color: str = "accent") -> str:
+    """A paper clip lying from x to x + length, centred on y: an outer loop and an inner loop of wire."""
+    r = h / 2
+    out = (f"\\draw[{color},line width=1.1pt,rounded corners={f(r * 28.45 * 0.95)}pt] {pt(x + length * 0.75, y - r)} -- "
+           f"{pt(x, y - r)} -- {pt(x, y + r)} -- {pt(x + length, y + r)} -- {pt(x + length, y - r * 0.55)} -- "
+           f"{pt(x + length * 0.22, y - r * 0.55)} -- {pt(x + length * 0.22, y + r * 0.5)} -- {pt(x + length * 0.82, y + r * 0.5)} "
+           f"-- {pt(x + length * 0.82, y - r * 0.1)};\n")
     return out
