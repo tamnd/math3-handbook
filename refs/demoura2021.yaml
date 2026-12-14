@@ -1,0 +1,13 @@
+key: demoura2021
+type: article
+authors: [Leonardo de Moura, Sebastian Ullrich]
+last_names: [de Moura, Ullrich]
+title: The Lean 4 theorem prover and programming language
+venue: "Automated Deduction, CADE 28, Lecture Notes in Computer Science"
+volume: 12699
+publisher: Springer
+year: 2021
+pages: 625-635
+doi: 10.1007/978-3-030-79876-5_37
+open: true
+note: The design of Lean 4.

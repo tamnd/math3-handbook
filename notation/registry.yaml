@@ -387,6 +387,30 @@ symbols:
     meaning: the power set of a set, the set of its subsets
     concept: power-set
     volume: F1
+  - latex: '\neg .'
+    meaning: not, the negation of a statement
+    concept: negation
+    volume: F1
+  - latex: '. \wedge .'
+    meaning: and, the conjunction of two statements
+    concept: conjunction
+    volume: F1
+  - latex: '. \vee .'
+    meaning: or (inclusive), the disjunction of two statements
+    concept: disjunction
+    volume: F1
+  - latex: '. \Rightarrow .'
+    meaning: if ... then, the implication between two statements
+    concept: implication
+    volume: F1
+  - latex: '. \Leftrightarrow .'
+    meaning: if and only if, the biconditional of two statements
+    concept: biconditional
+    volume: F1
+  - latex: '. \equiv .'
+    meaning: the two formulas are logically equivalent
+    concept: logical-equivalence
+    volume: F1
   # N1 Calculus
   - latex: '\sum_{n=1}^{\infty} .'
     meaning: the series with the terms a_n, as \sum_{n=1}^{\infty} a_n, and also its sum when it converges

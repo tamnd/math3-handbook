@@ -1,0 +1,12 @@
+key: shannon1938
+type: article
+authors: [Claude E. Shannon]
+title: A symbolic analysis of relay and switching circuits
+venue: Transactions of the American Institute of Electrical Engineers
+volume: 57
+issue: 12
+year: 1938
+pages: 713-723
+doi: 10.1109/T-AIEE.1938.5057767
+open: false
+note: Switches in series and in parallel compute "and" and "or", so the algebra of logic designs circuits.

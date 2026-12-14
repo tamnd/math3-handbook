@@ -126,3 +126,124 @@
     en: function
   forms:
     en: [functions]
+
+# F1 Chapter 1: Statements and connectives
+- id: statement
+  term:
+    en: statement
+  forms:
+    en: [statements]
+  home: F1/01-statements/01-truth-values
+  prerequisites: []
+- id: truth-value
+  term:
+    en: truth value
+  forms:
+    en: [truth values]
+  home: F1/01-statements/01-truth-values
+  prerequisites: [statement]
+- id: connective
+  term:
+    en: connective
+  forms:
+    en: [connectives]
+  home: F1/01-statements/02-not-and-or
+  prerequisites: [statement]
+- id: negation
+  term:
+    en: negation
+  forms:
+    en: [negations]
+  home: F1/01-statements/02-not-and-or
+  prerequisites: [connective]
+- id: conjunction
+  term:
+    en: conjunction
+  forms:
+    en: [conjunctions]
+  home: F1/01-statements/02-not-and-or
+  prerequisites: [connective]
+- id: disjunction
+  term:
+    en: disjunction
+  forms:
+    en: [disjunctions]
+  home: F1/01-statements/02-not-and-or
+  prerequisites: [connective]
+- id: truth-table
+  term:
+    en: truth table
+  forms:
+    en: [truth tables]
+  home: F1/01-statements/02-not-and-or
+  prerequisites: [connective, truth-value]
+- id: implication
+  term:
+    en: implication
+  forms:
+    en: [implications]
+  home: F1/01-statements/03-if-then
+  prerequisites: [connective]
+- id: converse
+  term:
+    en: converse
+  forms:
+    en: [converses]
+  home: F1/01-statements/03-if-then
+  prerequisites: [implication]
+- id: biconditional
+  term:
+    en: biconditional
+  forms:
+    en: [biconditionals]
+  home: F1/01-statements/03-if-then
+  prerequisites: [implication]
+- id: logical-equivalence
+  term:
+    en: logically equivalent
+  forms:
+    en: [logical equivalence, logical equivalences]
+  home: F1/01-statements/04-equivalence
+  prerequisites: [truth-table]
+- id: contrapositive
+  term:
+    en: contrapositive
+  forms:
+    en: [contrapositives]
+  home: F1/01-statements/04-equivalence
+  prerequisites: [implication, negation]
+- id: tautology
+  term:
+    en: tautology
+  forms:
+    en: [tautologies]
+  home: F1/01-statements/05-tautologies
+  prerequisites: [truth-table]
+- id: contradiction
+  term:
+    en: contradiction
+  forms:
+    en: [contradictions]
+  home: F1/01-statements/05-tautologies
+  prerequisites: [truth-table]
+- id: valid-argument
+  term:
+    en: valid argument
+  forms:
+    en: [valid arguments, valid]
+  home: F1/01-statements/05-tautologies
+  prerequisites: [tautology, implication]
+- id: modus-ponens
+  term:
+    en: modus ponens
+  forms:
+    en: [Modus ponens]
+  home: F1/01-statements/05-tautologies
+  prerequisites: [valid-argument]
+- id: modus-tollens
+  term:
+    en: modus tollens
+  forms:
+    en: [Modus tollens]
+  home: F1/01-statements/05-tautologies
+  prerequisites: [valid-argument, contrapositive]

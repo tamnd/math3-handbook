@@ -1,0 +1,5 @@
+title: Statements and connectives
+budget: 40
+concepts: [statement, truth-value, connective, negation, conjunction, disjunction, truth-table, implication, converse, biconditional, logical-equivalence, contrapositive, tautology, contradiction, valid-argument, modus-ponens, modus-tollens]
+figures: [f1-statements-opening, f1-switches, f1-truth-rows, f1-venn-connectives, f1-promise-cases, f1-equivalence-chain, f1-argument-forms, f1-lean-anatomy]
+sources: [velleman2019, hammack2018, macbeth2023, boole1854, demorgan1847, post1921, shannon1938, wason1968]

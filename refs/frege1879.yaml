@@ -1,0 +1,9 @@
+key: frege1879
+type: book
+authors: [Gottlob Frege]
+title: "Begriffsschrift, eine der arithmetischen nachgebildete Formelsprache des reinen Denkens"
+publisher: Louis Nebert
+year: 1879
+url: https://archive.org/details/rcin.org.pl.WA35_20448_6464_Begriffsschrift_50430
+open: true
+note: In German. The first formal language for logic with implication, negation and quantifiers, and rules of proof for it.

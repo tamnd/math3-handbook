@@ -1,0 +1,8 @@
+key: macbeth2023
+type: notes
+authors: [Heather Macbeth]
+title: The Mechanics of Proof
+year: 2023
+url: https://hrmacbeth.github.io/math2001/
+open: true
+note: A first course in proofs with each proof written in Lean 4 and Mathlib, next to the proof in words.
