@@ -1,0 +1,5 @@
+title: Symmetric matrices and the spectral theorem
+budget: 30
+concepts: [spectral-decomposition, quadratic-form, principal-axes, positive-definite, positive-semidefinite, cholesky-factorization, rayleigh-quotient]
+figures: [a1-symmetric-opening, a1-orthogonal-eigenvectors, a1-spectral-rank-one, a1-quadratic-surfaces, a1-level-sets, a1-principal-axes, a1-conic-classification, a1-energy-bowl, a1-cholesky-pattern, a1-rayleigh-sphere, a1-jacobi-sweeps]
+sources: [axler2024, strang2023, hornjohnson2013, trefethenbau1997, golubvanloan2013, sylvester1852, jacobi1846, benoit1924, hawkins1975]

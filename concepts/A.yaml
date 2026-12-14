@@ -721,3 +721,66 @@
   prerequisites: [null-space, transpose]
   lean: Math3.A1.leftNullSpace
   mathlib: LinearMap.ker
+- id: spectral-decomposition
+  term:
+    en: spectral decomposition
+    vi: phân tích phổ
+  forms:
+    en: [spectral decompositions, spectral theorem]
+  home: A1/12-symmetric/02-spectral-theorem
+  prerequisites: [symmetric-matrix, orthogonal]
+  mathlib: Matrix.IsHermitian.spectral_theorem
+- id: quadratic-form
+  term:
+    en: quadratic form
+    vi: dạng toàn phương
+  forms:
+    en: [quadratic forms]
+  home: A1/12-symmetric/03-principal-axes
+  prerequisites: [symmetric-matrix, dot-product]
+  mathlib: QuadraticForm
+- id: principal-axes
+  term:
+    en: principal axes
+    vi: trục chính
+  forms:
+    en: [principal axis]
+  home: A1/12-symmetric/03-principal-axes
+  prerequisites: [quadratic-form, spectral-decomposition]
+  mathlib: LinearMap.IsSymmetric.diagonalization
+- id: positive-definite
+  term:
+    en: positive definite
+    vi: xác định dương
+  forms:
+    en: [positive definite matrix, positive definite matrices]
+  home: A1/12-symmetric/04-positive-definite
+  prerequisites: [quadratic-form]
+  mathlib: Matrix.PosDef
+- id: positive-semidefinite
+  term:
+    en: positive semidefinite
+    vi: nửa xác định dương
+  forms:
+    en: [positive semidefinite matrix, positive semidefinite matrices]
+  home: A1/12-symmetric/04-positive-definite
+  prerequisites: [quadratic-form]
+  mathlib: Matrix.PosSemidef
+- id: cholesky-factorization
+  term:
+    en: Cholesky factorization
+    vi: phân tích Cholesky
+  forms:
+    en: [Cholesky factorizations, Cholesky factor]
+  home: A1/12-symmetric/05-cholesky
+  prerequisites: [positive-definite, lu-factorization, pivot]
+  mathlib: LDL.lower_conj_diag
+- id: rayleigh-quotient
+  term:
+    en: Rayleigh quotient
+    vi: thương Rayleigh
+  forms:
+    en: [Rayleigh quotients]
+  home: A1/12-symmetric/06-rayleigh
+  prerequisites: [quadratic-form, spectral-decomposition]
+  mathlib: ContinuousLinearMap.rayleighQuotient
