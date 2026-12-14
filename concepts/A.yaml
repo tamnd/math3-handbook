@@ -7,6 +7,7 @@
 - id: vector
   term:
     en: vector
+    vi: vectơ
   forms:
     en: [vectors]
   home: A1/01-vectors/01-arrows-and-lists
@@ -16,11 +17,13 @@
 - id: zero-vector
   term:
     en: zero vector
+    vi: vectơ không
   home: A1/01-vectors/02-sums-and-multiples
   prerequisites: [vector]
 - id: scalar-multiple
   term:
     en: scalar multiple
+    vi: bội vô hướng
   forms:
     en: [scalar multiples]
   home: A1/01-vectors/02-sums-and-multiples
@@ -28,6 +31,7 @@
 - id: linear-combination
   term:
     en: linear combination
+    vi: tổ hợp tuyến tính
   forms:
     en: [linear combinations]
   home: A1/01-vectors/03-linear-combinations
@@ -35,6 +39,7 @@
 - id: span
   term:
     en: span
+    vi: bao tuyến tính
   forms:
     en: [spans]
   home: A1/01-vectors/03-linear-combinations
@@ -43,6 +48,7 @@
 - id: dot-product
   term:
     en: dot product
+    vi: tích vô hướng
   forms:
     en: [dot products]
   home: A1/01-vectors/04-dot-length-angle
@@ -52,6 +58,7 @@
 - id: vector-length
   term:
     en: length
+    vi: độ dài
   forms:
     en: [lengths]
   home: A1/01-vectors/04-dot-length-angle
@@ -60,6 +67,7 @@
 - id: unit-vector
   term:
     en: unit vector
+    vi: vectơ đơn vị
   forms:
     en: [unit vectors]
   home: A1/01-vectors/04-dot-length-angle
@@ -67,6 +75,7 @@
 - id: angle
   term:
     en: angle
+    vi: góc
   forms:
     en: [angles]
   home: A1/01-vectors/04-dot-length-angle
@@ -76,11 +85,13 @@
 - id: orthogonal
   term:
     en: orthogonal
+    vi: trực giao
   home: A1/01-vectors/04-dot-length-angle
   prerequisites: [dot-product]
 - id: line
   term:
     en: line
+    vi: đường thẳng
   forms:
     en: [lines]
   home: A1/01-vectors/05-lines-and-planes
@@ -89,6 +100,7 @@
 - id: plane
   term:
     en: plane
+    vi: mặt phẳng
   forms:
     en: [planes]
   home: A1/01-vectors/05-lines-and-planes
@@ -96,6 +108,7 @@
 - id: normal-vector
   term:
     en: normal vector
+    vi: vectơ pháp tuyến
   forms:
     en: [normal vectors]
   home: A1/01-vectors/05-lines-and-planes
@@ -103,6 +116,7 @@
 - id: cross-product
   term:
     en: cross product
+    vi: tích có hướng
   forms:
     en: [cross products]
   home: A1/01-vectors/06-cross-product
@@ -111,6 +125,7 @@
 - id: triple-product
   term:
     en: triple product
+    vi: tích hỗn tạp
   forms:
     en: [triple products]
   home: A1/01-vectors/06-cross-product
@@ -118,6 +133,7 @@
 - id: linear-system
   term:
     en: linear system
+    vi: hệ phương trình tuyến tính
   forms:
     en: [linear systems]
   home: A1/02-systems/01-two-pictures
@@ -125,21 +141,25 @@
 - id: homogeneous-system
   term:
     en: homogeneous
+    vi: thuần nhất
   home: A1/02-systems/01-two-pictures
   prerequisites: [linear-system, zero-vector]
 - id: row-picture
   term:
     en: row picture
+    vi: hình ảnh theo hàng
   home: A1/02-systems/01-two-pictures
   prerequisites: [linear-system, line, plane]
 - id: column-picture
   term:
     en: column picture
+    vi: hình ảnh theo cột
   home: A1/02-systems/01-two-pictures
   prerequisites: [linear-system, linear-combination]
 - id: coefficient-matrix
   term:
     en: coefficient matrix
+    vi: ma trận hệ số
   forms:
     en: [coefficient matrices]
   home: A1/02-systems/01-two-pictures
@@ -147,6 +167,7 @@
 - id: matrix-vector-product
   term:
     en: matrix-vector product
+    vi: tích ma trận với vectơ
   forms:
     en: [matrix-vector products]
   home: A1/02-systems/01-two-pictures
@@ -155,6 +176,7 @@
 - id: augmented-matrix
   term:
     en: augmented matrix
+    vi: ma trận mở rộng
   forms:
     en: [augmented matrices]
   home: A1/02-systems/02-elimination
@@ -162,6 +184,7 @@
 - id: row-operation
   term:
     en: row operation
+    vi: phép biến đổi hàng
   forms:
     en: [row operations]
   home: A1/02-systems/02-elimination
@@ -170,22 +193,26 @@
 - id: row-equivalent
   term:
     en: row-equivalent
+    vi: tương đương hàng
   home: A1/02-systems/02-elimination
   prerequisites: [row-operation]
   mathlib: Matrix.RowEquivalent
 - id: gaussian-elimination
   term:
     en: elimination
+    vi: phép khử
   home: A1/02-systems/02-elimination
   prerequisites: [row-operation]
 - id: back-substitution
   term:
     en: back substitution
+    vi: thế ngược
   home: A1/02-systems/02-elimination
   prerequisites: [linear-system]
 - id: echelon-form
   term:
     en: echelon form
+    vi: dạng bậc thang
   forms:
     en: [echelon forms]
   home: A1/02-systems/03-row-reduction
@@ -194,6 +221,7 @@
 - id: pivot
   term:
     en: pivot
+    vi: phần tử trụ
   forms:
     en: [pivots]
   home: A1/02-systems/03-row-reduction
@@ -202,6 +230,7 @@
 - id: reduced-echelon-form
   term:
     en: reduced echelon form
+    vi: dạng bậc thang rút gọn
   forms:
     en: [reduced echelon forms]
   home: A1/02-systems/03-row-reduction
@@ -211,12 +240,14 @@
 - id: row-reduction
   term:
     en: row reduction
+    vi: rút gọn hàng
   home: A1/02-systems/03-row-reduction
   prerequisites: [reduced-echelon-form, row-operation, gaussian-elimination]
   lean: Math3.A1.rref
 - id: pivot-variable
   term:
     en: pivot variable
+    vi: biến trụ
   forms:
     en: [pivot variables]
   home: A1/02-systems/03-row-reduction
@@ -224,6 +255,7 @@
 - id: free-variable
   term:
     en: free variable
+    vi: biến tự do
   forms:
     en: [free variables]
   home: A1/02-systems/03-row-reduction
@@ -231,6 +263,7 @@
 - id: special-solution
   term:
     en: special solution
+    vi: nghiệm đặc biệt
   forms:
     en: [special solutions]
   home: A1/02-systems/03-row-reduction
@@ -238,6 +271,7 @@
 - id: rank-of-matrix
   term:
     en: rank
+    vi: hạng
   forms:
     en: [ranks]
   home: A1/02-systems/03-row-reduction
@@ -247,11 +281,13 @@
 - id: consistent-system
   term:
     en: consistent
+    vi: tương thích
   home: A1/02-systems/04-general-solution
   prerequisites: [linear-system, solution-set]
 - id: particular-solution
   term:
     en: particular solution
+    vi: nghiệm riêng
   forms:
     en: [particular solutions]
   home: A1/02-systems/04-general-solution
@@ -259,6 +295,7 @@
 - id: general-solution
   term:
     en: general solution
+    vi: nghiệm tổng quát
   forms:
     en: [general solutions]
   home: A1/02-systems/04-general-solution
@@ -266,11 +303,13 @@
 - id: trivial-solution
   term:
     en: trivial solution
+    vi: nghiệm tầm thường
   home: A1/02-systems/05-homogeneous
   prerequisites: [homogeneous-system]
 - id: flop
   term:
     en: flop
+    vi: flop
   forms:
     en: [flops]
   home: A1/02-systems/07-cost
@@ -278,6 +317,7 @@
 - id: round-off-error
   term:
     en: round-off error
+    vi: sai số làm tròn
   forms:
     en: [round-off errors]
   home: A1/02-systems/07-cost
@@ -285,12 +325,14 @@
 - id: partial-pivoting
   term:
     en: partial pivoting
+    vi: chọn trụ một phần
   home: A1/02-systems/07-cost
   prerequisites: [pivot, round-off-error]
 # Concepts of later A1 chapters that Chapter 1 refers to forward; their chapters set the homes.
 - id: linear-independence
   term:
     en: linear independence
+    vi: độc lập tuyến tính
   forms:
     en: [linearly independent, linearly dependent, linear dependence]
   home: A1/05-dimension/01-independence
@@ -301,6 +343,7 @@
 - id: linear-map
   term:
     en: linear map
+    vi: ánh xạ tuyến tính
   forms:
     en: [linear maps, linear transformation, linear transformations]
   home: A1/06-linear-maps/01-maps-and-examples
@@ -310,6 +353,7 @@
 - id: kernel
   term:
     en: kernel
+    vi: hạt nhân
   forms:
     en: [kernels]
   home: A1/06-linear-maps/02-kernel-and-image
@@ -319,6 +363,7 @@
 - id: image
   term:
     en: image
+    vi: ảnh
   forms:
     en: [images]
   home: A1/06-linear-maps/02-kernel-and-image
@@ -328,6 +373,7 @@
 - id: rank-of-map
   term:
     en: rank of a linear map
+    vi: hạng của ánh xạ tuyến tính
   forms:
     en: [rank of the map, ranks of linear maps]
   home: A1/06-linear-maps/03-rank-nullity
@@ -336,12 +382,14 @@
 - id: nullity
   term:
     en: nullity
+    vi: số khuyết
   home: A1/06-linear-maps/03-rank-nullity
   prerequisites: [kernel, dimension]
   lean: Math3.A1.nullity
 - id: matrix-of-map
   term:
     en: matrix of a linear map
+    vi: ma trận của ánh xạ tuyến tính
   forms:
     en: [matrix of the map, matrices of linear maps]
   home: A1/06-linear-maps/04-matrix-of-a-map
@@ -351,6 +399,7 @@
 - id: change-of-basis-matrix
   term:
     en: change of basis matrix
+    vi: ma trận chuyển cơ sở
   forms:
     en: [change of basis matrices]
   home: A1/06-linear-maps/05-change-of-basis
@@ -360,6 +409,7 @@
 - id: similar-matrices
   term:
     en: similar
+    vi: đồng dạng
   forms:
     en: [similar matrices, similarity]
   home: A1/06-linear-maps/05-change-of-basis
@@ -368,6 +418,7 @@
 - id: isomorphism
   term:
     en: isomorphism
+    vi: đẳng cấu
   forms:
     en: [isomorphisms, isomorphic]
   home: A1/06-linear-maps/06-isomorphisms
@@ -377,12 +428,14 @@
 - id: homogeneous-coordinates
   term:
     en: homogeneous coordinates
+    vi: tọa độ thuần nhất
   home: A1/06-linear-maps/07-graphics
   prerequisites: [linear-map, matrix]
   lean: Math3.A1.homog
 - id: parallelepiped
   term:
     en: parallelepiped
+    vi: hình hộp
   forms:
     en: [parallelepipeds]
   home: A1/07-determinants/01-volume
@@ -392,6 +445,7 @@
 - id: determinant
   term:
     en: determinant
+    vi: định thức
   forms:
     en: [determinants]
   home: A1/07-determinants/02-three-rules
@@ -401,6 +455,7 @@
 - id: permutation-sign
   term:
     en: sign of a permutation
+    vi: dấu
   forms:
     en: [sign, signs]
   home: A1/07-determinants/04-permutations
@@ -410,6 +465,7 @@
 - id: minor
   term:
     en: minor
+    vi: định thức con
   forms:
     en: [minors]
   home: A1/07-determinants/05-cofactors
@@ -418,6 +474,7 @@
 - id: cofactor
   term:
     en: cofactor
+    vi: phần bù đại số
   forms:
     en: [cofactors]
   home: A1/07-determinants/05-cofactors
@@ -426,6 +483,7 @@
 - id: adjugate
   term:
     en: adjugate
+    vi: ma trận phụ hợp
   forms:
     en: [adjugates]
   home: A1/07-determinants/07-cramer
@@ -435,6 +493,7 @@
 - id: matrix
   term:
     en: matrix
+    vi: ma trận
   forms:
     en: [matrices]
   home: A1/03-matrices/01-matrices-as-maps
@@ -444,6 +503,7 @@
 - id: matrix-product
   term:
     en: matrix product
+    vi: tích ma trận
   forms:
     en: [matrix products, product of matrices]
   home: A1/03-matrices/02-product
@@ -452,6 +512,7 @@
 - id: identity-matrix
   term:
     en: identity matrix
+    vi: ma trận đơn vị
   forms:
     en: [identity matrices]
   home: A1/03-matrices/02-product
@@ -460,6 +521,7 @@
 - id: inverse-matrix
   term:
     en: inverse
+    vi: nghịch đảo
   forms:
     en: [inverses, inverse matrix, invertible]
   home: A1/03-matrices/03-inverses
@@ -468,6 +530,7 @@
 - id: elementary-matrix
   term:
     en: elementary matrix
+    vi: ma trận sơ cấp
   forms:
     en: [elementary matrices]
   home: A1/03-matrices/04-elementary-matrices
@@ -476,6 +539,7 @@
 - id: transpose
   term:
     en: transpose
+    vi: chuyển vị
   forms:
     en: [transposes]
   home: A1/03-matrices/05-transpose
@@ -484,6 +548,7 @@
 - id: symmetric-matrix
   term:
     en: symmetric
+    vi: đối xứng
   forms:
     en: [symmetric matrix, symmetric matrices]
   home: A1/03-matrices/05-transpose
@@ -492,6 +557,7 @@
 - id: lu-factorization
   term:
     en: LU factorization
+    vi: phân tích LU
   forms:
     en: [LU factorizations]
   home: A1/03-matrices/07-lu
@@ -500,6 +566,7 @@
 - id: permutation-matrix
   term:
     en: permutation matrix
+    vi: ma trận hoán vị
   forms:
     en: [permutation matrices]
   home: A1/03-matrices/07-lu
@@ -508,6 +575,7 @@
 - id: adjacency-matrix
   term:
     en: adjacency matrix
+    vi: ma trận kề
   forms:
     en: [adjacency matrices]
   home: A1/03-matrices/08-walks
@@ -516,6 +584,7 @@
 - id: vector-space
   term:
     en: vector space
+    vi: không gian vectơ
   forms:
     en: [vector spaces]
   home: A1/04-spaces/01-axioms
@@ -525,6 +594,7 @@
 - id: subspace
   term:
     en: subspace
+    vi: không gian con
   forms:
     en: [subspaces]
   home: A1/04-spaces/03-subspaces
@@ -534,6 +604,7 @@
 - id: column-space
   term:
     en: column space
+    vi: không gian cột
   forms:
     en: [column spaces]
   home: A1/04-spaces/05-column-and-null-space
@@ -543,6 +614,7 @@
 - id: null-space
   term:
     en: null space
+    vi: không gian null
   forms:
     en: [null spaces]
   home: A1/04-spaces/05-column-and-null-space
@@ -552,6 +624,7 @@
 - id: subspace-sum
   term:
     en: sum of two subspaces
+    vi: tổng của hai không gian con
   forms:
     en: [sum of subspaces, sums of subspaces]
   home: A1/04-spaces/06-subspace-sums
@@ -561,6 +634,7 @@
 - id: direct-sum
   term:
     en: direct sum
+    vi: tổng trực tiếp
   forms:
     en: [direct sums]
   home: A1/04-spaces/06-subspace-sums
@@ -570,6 +644,7 @@
 - id: field
   term:
     en: field
+    vi: trường
   forms:
     en: [fields]
   home: A1/04-spaces/07-other-fields
@@ -579,6 +654,7 @@
 - id: basis
   term:
     en: basis
+    vi: cơ sở
   forms:
     en: [bases]
   home: A1/05-dimension/03-bases
@@ -588,6 +664,7 @@
 - id: standard-basis
   term:
     en: standard basis
+    vi: cơ sở chính tắc
   forms:
     en: [standard bases]
   home: A1/05-dimension/03-bases
@@ -597,6 +674,7 @@
 - id: finite-dimensional
   term:
     en: finite-dimensional
+    vi: hữu hạn chiều
   forms:
     en: [finite-dimensional space, finite-dimensional spaces, infinite-dimensional]
   home: A1/05-dimension/03-bases
@@ -606,6 +684,7 @@
 - id: dimension
   term:
     en: dimension
+    vi: số chiều
   forms:
     en: [dimensions]
   home: A1/05-dimension/04-dimension-of-a-space
@@ -615,6 +694,7 @@
 - id: coordinate-vector
   term:
     en: coordinate vector
+    vi: vectơ tọa độ
   forms:
     en: [coordinate vectors, coordinates]
   home: A1/05-dimension/05-coordinate-vectors
@@ -624,6 +704,7 @@
 - id: row-space
   term:
     en: row space
+    vi: không gian hàng
   forms:
     en: [row spaces]
   home: A1/05-dimension/06-four-subspaces
@@ -633,6 +714,7 @@
 - id: left-null-space
   term:
     en: left null space
+    vi: không gian null trái
   forms:
     en: [left null spaces]
   home: A1/05-dimension/06-four-subspaces
