@@ -65,7 +65,7 @@ def xbox(cx: float, cy: float, letter: str = "x", crossed: bool = False, w: floa
     out = f"\\filldraw[{style}, line width=0.5pt] ({x0:.3f},{y0:.3f}) rectangle ({x1:.3f},{y1:.3f});\n"
     out += f"\\node[{'muted' if crossed else 'ink'}] at ({cx:.3f},{cy + h / 2:.3f}) {{${letter}$}};\n"
     if crossed:
-        out += cross(cx, cy + h / 2, max(w, h) * 0.55)
+        out += cross(cx, cy + h / 2, min(w, h) * 0.42)
     return out
 
 
@@ -74,7 +74,7 @@ def unit(cx: float, cy: float, crossed: bool = False, s: float = UW) -> str:
     style = "draw=muted, dashed, fill=white" if crossed else "draw=ink, fill=muted!45"
     out = f"\\filldraw[{style}, line width=0.4pt] ({cx - s / 2:.3f},{cy:.3f}) rectangle ({cx + s / 2:.3f},{cy + s:.3f});\n"
     if crossed:
-        out += cross(cx, cy + s / 2, s * 0.6)
+        out += cross(cx, cy + s / 2, s * 0.42)
     return out
 
 
@@ -209,6 +209,8 @@ def tile(x: float, y: float, kind: str, letter: str = "x", vertical: bool = True
     out = f"\\filldraw[{style}, line width=0.5pt] ({x:.3f},{y:.3f}) rectangle ({x + w:.3f},{y + h:.3f});\n"
     if k != "1":
         s = ("-" if neg else "") + lab
+        if neg and k == "x" and w < h:
+            s = "\\scriptstyle " + s      # a narrow tile: keep -x inside the dashed border
         out += f"\\node[ink, font=\\small] at ({x + w / 2:.3f},{y + h / 2:.3f}) {{${s}$}};\n"
     elif neg:
         out += f"\\node[ink, font=\\small] at ({x + w / 2:.3f},{y + h / 2:.3f}) {{$-$}};\n"

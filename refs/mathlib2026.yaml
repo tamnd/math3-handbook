@@ -1,0 +1,11 @@
+key: mathlib2026
+type: software
+authors: [The mathlib Community]
+last_names: [The mathlib Community]
+title: Mathlib, the mathematical library of Lean 4
+version: v4.36.0
+commit: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+year: 2026
+url: https://github.com/leanprover-community/mathlib4
+open: true
+note: Used for the lemmas add_left_inj and mul_left_inj' (cancel a term or a nonzero factor on both sides of an equation), the order lemmas in Mathlib/Algebra/Order/Field/Basic.lean, and the tactics ring (Mathlib/Tactic/Ring) and linarith (Mathlib/Tactic/Linarith).
