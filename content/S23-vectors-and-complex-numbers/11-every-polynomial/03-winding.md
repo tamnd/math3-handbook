@@ -38,6 +38,9 @@ $$ |p(z) - a_0| = |a_n z^n + \dots + a_1 z| \le |a_n|\,r + \dots + |a_1|\,r = rL
 So $p(z)$ is inside the disc. The point $0$ is at the distance $|a_0|$ from the centre, so it is not inside the disc.
 :::
 
+::: lean lem:fta-small
+:::
+
 ## Large circles
 
 For a large circle, the term $a_n z^n$ is larger than all other terms together.
@@ -52,6 +55,9 @@ and the image $p(z)$ winds $n$ times around $0$.
 For $|z| = R > 1$ and $k \le n - 1$ we have $|z^k| = R^k \le R^{n - 1}$. So
 $$ |p(z) - a_n z^n| \le |a_{n - 1}|\,R^{n - 1} + \dots + |a_0|\,R^{n - 1} = M R^{n - 1} < |a_n|\,R \cdot R^{n - 1} = |a_n z^n|. $$
 For the winding number, let $u = a_n z^n$ and $w = p(z)$, and let $q = \frac{w}{u}$. By @eq:fta-leash, $|q - 1| < 1$, so $q$ stays in the disc with the centre $1$ and the radius $1$. This disc does not contain $0$, so the winding number of $q$ is $0$. The argument of $w = u\,q$ is the argument of $u$ plus the argument of $q$. Along the walk the first one changes by $2\pi n$ and the second one by $0$. So $w$ winds $n$ times around $0$.
+:::
+
+::: lean lem:fta-large
 :::
 
 @fig:fta-leash shows the lemma for $z^3 - z + 1$ and $R = 2$. Think of a person who walks three times around a tree on the circle of radius $8$, with a dog on a leash of length at most $3$. The dog stays in the ring between the radii $5$ and $11$. It cannot pass the tree, so it also goes around the tree three times.

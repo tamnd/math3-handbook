@@ -40,6 +40,9 @@ and $|a - c| = |b - a|$ too. So all three sides are equal.
 Second, $c - b = \omega\,(b - a)$ is the same as $\omega a - (1 + \omega)\,b + c = 0$, that is $\omega a + \omega^2 b + c = 0$. Multiply by $\omega^2 \ne 0$ and use $\omega^3 = 1$ and $\omega^4 = \omega$: this is $a + \omega b + \omega^2 c = 0$.
 :::
 
+::: lean prop:uni-equilateral
+:::
+
 ::: figure fig:unity-equilateral {fig=s23-unity-equilateral width=0.55}
 An equilateral triangle $a$, $b$, $c$ in counterclockwise order. At each vertex the walk turns left by $\frac{2\pi}{3}$, so each side is the side before it multiplied by $\omega$.
 :::

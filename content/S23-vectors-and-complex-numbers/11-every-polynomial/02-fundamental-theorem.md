@@ -83,6 +83,9 @@ Every polynomial of degree $n \ge 1$ with real coefficients is a product of a re
 We use induction on $n$. If $p$ has a real root $r$, then $p(x) = (x - r)\,q(x)$. The division in the proof of @thm:fta-factor uses only the coefficients of $p$ and the number $r$, so $q$ has real coefficients. Otherwise $p$ has a root $c$ that is not real, by @thm:fta-fundamental, and $\overline{c} \ne c$ is a root too. By @thm:fta-factor twice, $p(x) = (x - c)(x - \overline{c})\,q(x)$, and the product of the first two factors is the real quadratic $s(x)$ of @eq:fta-real-quadratic. It has no real root, so $b^2 - 4d < 0$. Now $q$ has real coefficients too. Indeed, let $\overline{q}$ be the polynomial whose coefficients are the conjugates of those of $q$. Then $s\,\overline{q} = \overline{p} = p = s\,q$, so $s\,(q - \overline{q})$ is the zero polynomial. If $q - \overline{q}$ were not zero, the product would have a leading coefficient that is not $0$. So $q = \overline{q}$. Apply the induction hypothesis to $q$.
 :::
 
+::: lean cor:fta-real-factors
+:::
+
 ::: example ex:fta-leibniz
 Factor $x^4 + 1$ into real factors.
 
@@ -103,6 +106,9 @@ Every polynomial of odd degree with real coefficients has at least one real root
 
 ::: proof
 In @cor:fta-real-factors, the degree of $p$ is the number of factors $x - r$ plus twice the number of quadratic factors. If the degree is odd, the number of factors $x - r$ is odd, so it is at least $1$, and $r$ is a real root.
+:::
+
+::: lean cor:fta-odd-degree
 :::
 
 The real graph also shows this: for odd degree and $a_n > 0$, $p(x)$ is negative for large negative $x$ and positive for large positive $x$, so the graph crosses the $x$-axis. Panel (a) of @fig:fta-opening is an example. For even degree there is no such rule: $x^4 + 1$ has no real root.

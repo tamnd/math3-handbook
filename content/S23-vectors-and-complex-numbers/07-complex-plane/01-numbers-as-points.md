@@ -8,6 +8,9 @@ A complex number $a + bi$ is fixed by the pair $(a, b)$ of its real part and its
 The **complex plane** is a plane with a coordinate system in which the complex number $a + bi$ is the point $(a, b)$. The $x$-axis is the **real axis**, and the $y$-axis is the **imaginary axis**.
 :::
 
+::: lean def:plane-complex-plane
+:::
+
 The points of the real axis are the numbers $a + 0i = a$, so the real axis is the number line of earlier volumes. The points of the imaginary axis are the purely imaginary numbers $0 + bi = bi$. The number $0$ is the origin, $1$ is the point $(1, 0)$ and $i$ is the point $(0, 1)$ (@fig:plane-points). Each complex number is one point, and each point is one complex number. So we often say "the point $z$" for the point of the complex number $z$.
 
 ::: figure fig:plane-points {fig=s23-plane-points width=0.62}

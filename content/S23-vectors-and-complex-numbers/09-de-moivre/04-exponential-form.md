@@ -12,6 +12,9 @@ $$ e^{i\theta} = \cos\theta + i\sin\theta. $$ {#eq:moivre-euler}
 A nonzero complex number written as $z = re^{i\theta}$ with $r > 0$ and $\theta$ real is in **exponential form**.
 :::
 
+::: lean def:moivre-exp-i-theta
+:::
+
 The exponential form is the polar form with a shorter name. So $r = |z|$ and $\theta$ is an argument of $z$. The number $e^{i\theta}$ itself is the point of the unit circle at the angle $\theta$ (@fig:moivre-unit-circle-exp). Here @eq:moivre-euler is a definition. We did not compute $e$ to the power $i\theta$, since we have no meaning yet for a power with a complex exponent. Some reasons for this choice come at the end of the section.
 
 ::: figure fig:moivre-unit-circle-exp {fig=s23-moivre-unit-circle-exp width=0.55}

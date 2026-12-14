@@ -11,6 +11,9 @@ For a real number $a > 0$,
 $$ \sqrt{-a} = i\sqrt{a}. $$
 :::
 
+::: lean def:cx-sqrt-negative
+:::
+
 So $\sqrt{-9} = 3i$, $\sqrt{-121} = 11i$ and $\sqrt{-2} = i\sqrt{2}$. The number $\sqrt{-a}$ is one solution of $z^2 = -a$, and $-\sqrt{-a} = -i\sqrt{a}$ is the other one. This is the same choice as for positive numbers: $\sqrt{9}$ is 3, and the other solution of $x^2 = 9$ is $-3$.
 
 The rule $\sqrt{a}\sqrt{b} = \sqrt{ab}$ from earlier volumes is proved only for $a, b \ge 0$. It also holds when one of the two numbers is negative. When both are negative, it fails.

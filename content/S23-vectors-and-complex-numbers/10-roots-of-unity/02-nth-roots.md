@@ -8,6 +8,9 @@ Which numbers $z$ have $z^3 = 8i$? Over the real numbers the question makes no s
 Let $w$ be a complex number and let $n \ge 1$ be a whole number. A complex number $z$ with $z^n = w$ is an **n-th root** of $w$. For $n = 2$ and $n = 3$ we also say square root and cube root.
 :::
 
+::: lean def:uni-nth-root
+:::
+
 For a positive real number $\rho$ we write $\rho^{1/n}$ for its positive real $n$-th root, as in earlier volumes. So $8^{1/3} = 2$ and $16^{1/4} = 2$.
 
 ::: theorem thm:uni-nth-roots (The n-th roots of a complex number)

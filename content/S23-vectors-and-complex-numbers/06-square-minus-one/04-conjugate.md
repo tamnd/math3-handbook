@@ -11,6 +11,9 @@ The **conjugate** of the complex number $z = a + bi$ is the complex number
 $$ \overline{z} = a - bi. $$
 :::
 
+::: lean def:cx-conjugate
+:::
+
 We read $\overline{z}$ as "z bar". The conjugate keeps the real part and changes the sign of the imaginary part. For example $\overline{3 + 4i} = 3 - 4i$, $\overline{-2i} = 2i$ and $\overline{5} = 5$. The numbers $z$ and $\overline{z}$ are a pair: each is the conjugate of the other.
 
 ::: proposition prop:cx-conj-rules (Rules of the conjugate)

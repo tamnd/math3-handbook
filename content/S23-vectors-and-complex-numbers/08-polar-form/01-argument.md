@@ -11,6 +11,9 @@ Let $z = a + bi$ be a complex number with $z \ne 0$. An **argument** of $z$ is a
 $$ \cos\theta = \frac{a}{|z|} \quad\text{and}\quad \sin\theta = \frac{b}{|z|}. $$
 :::
 
+::: lean def:polar-argument
+:::
+
 So $\theta$ is an argument of $z$ when the ray from $0$ at the angle $\theta$ passes through $z$. Each $z \ne 0$ has an argument, because $z/|z|$ is a point of the unit circle, and each point of the unit circle is $\cos\theta + i\sin\theta$ for some angle $\theta$. The number $0$ has no argument: it has no direction.
 
 An argument is not unique. The sine and the cosine do not change when we add $2\pi$ to the angle, so with $\theta$ the numbers $\theta + 2\pi$, $\theta - 2\pi$, $\theta + 4\pi$, and so on, are arguments too (@fig:polar-argument). Conversely, two angles with the same sine and the same cosine give the same point of the unit circle, so they differ by a whole number of full turns. So the arguments of $z$ are exactly the numbers $\theta + 2\pi k$, where $k$ is an integer.
@@ -49,6 +52,9 @@ For $z = a + bi$ with $a \ne 0$, an argument $\theta$ has $\tan\theta = \sin\the
 ::: proposition prop:polar-arg-formula (The principal argument from the arctangent)
 Let $z = a + bi$ with $z \ne 0$. Then
 $$ \arg z = \begin{cases} \arctan(b/a) & \text{if } a > 0, \\ \arctan(b/a) + \pi & \text{if } a < 0 \text{ and } b \ge 0, \\ \arctan(b/a) - \pi & \text{if } a < 0 \text{ and } b < 0, \\ \pi/2 & \text{if } a = 0 \text{ and } b > 0, \\ -\pi/2 & \text{if } a = 0 \text{ and } b < 0. \end{cases} $$ {#eq:polar-arg-formula}
+:::
+
+::: lean prop:polar-arg-formula
 :::
 
 The plan of the proof: first show the case $a > 0$ with the identity $1 + \tan^2\theta = 1/\cos^2\theta$. Then get the case $a < 0$ from $-z$, which lies to the right.

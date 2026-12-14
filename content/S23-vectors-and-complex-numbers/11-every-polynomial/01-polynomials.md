@@ -10,6 +10,9 @@ $$ p(z) = a_n z^n + a_{n - 1} z^{n - 1} + \dots + a_1 z + a_0, $$ {#eq:fta-polyn
 where $a_0, a_1, \dots, a_n$ are complex numbers, the [coefficients]{.idx}. If $a_n \ne 0$, the number $n$ is the [degree]{.idx} of $p$, and $a_n$ is its *leading coefficient*. A complex number $c$ with $p(c) = 0$ is a [root]{.idx} of $p$.
 :::
 
+::: lean def:fta-polynomial
+:::
+
 A constant $a_0 \ne 0$ is a polynomial of degree $0$, and it has no roots. The zero polynomial, with all coefficients $0$, has no degree, and every number is a root of it. In this chapter "a polynomial of degree $n$" always has $a_n \ne 0$.
 
 ::: example ex:fta-quadratic

@@ -8,6 +8,9 @@ A point has a place and a vector has none (@pit:vector-has-no-place). Yet the or
 Let $O$ be the origin. The **position vector** of a point $A$ is the vector $\overrightarrow{OA}$. We name it with the small bold letter of the point: $\mathbf{a} = \overrightarrow{OA}$, $\mathbf{b} = \overrightarrow{OB}$, and so on.
 :::
 
+::: lean def:coord-position-vector
+:::
+
 The next proposition is the reason why points and vectors share the same pairs of numbers.
 
 ::: proposition prop:coord-position (The components of a position vector)
@@ -16,6 +19,9 @@ If the point $A$ has coordinates $(a_1, a_2)$, then its position vector is $\mat
 
 ::: proof
 Let $A_1$ be the point $(a_1, 0)$ on the $x$-axis. The move from $O$ to $A_1$ is $a_1$ units along the $x$-axis, so $\overrightarrow{OA_1} = a_1\mathbf{e}_1$. The move from $A_1$ to $A$ is $a_2$ units in the direction of the $y$-axis, so $\overrightarrow{A_1A} = a_2\mathbf{e}_2$. By the triangle rule, $\mathbf{a} = \overrightarrow{OA_1} + \overrightarrow{A_1A} = a_1\mathbf{e}_1 + a_2\mathbf{e}_2$.
+:::
+
+::: lean prop:coord-position
 :::
 
 Now we can find the vector between any two points.

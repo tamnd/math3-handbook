@@ -67,6 +67,9 @@ Let $n \ge 1$. The product of the $n$ different $n$-th roots of unity is $(-1)^{
 By @thm:uni-roots-of-unity the product is $\omega^0\,\omega^1 \cdots \omega^{n - 1} = \omega^{0 + 1 + \dots + (n - 1)} = \omega^{n(n - 1)/2}$. If $n$ is odd, $\frac{n - 1}{2}$ is a whole number and $\omega^{n(n - 1)/2} = (\omega^n)^{(n - 1)/2} = 1 = (-1)^{n - 1}$. If $n$ is even, $\omega^{n/2} = \cos\pi + i\sin\pi = -1$, and $\omega^{n(n - 1)/2} = (\omega^{n/2})^{n - 1} = (-1)^{n - 1}$.
 :::
 
+::: lean prop:uni-product
+:::
+
 For $n = 4$: $1 \cdot i \cdot (-1) \cdot (-i) = i^2 = -1 = (-1)^3$. A second proof pairs each root $z$ that is not real with its conjugate: $z\,\overline{z} = |z|^2 = 1$. What remains is the product of the real roots, $1$ for odd $n$ and $1 \cdot (-1) = -1$ for even $n$.
 
 ## Primitive roots of unity
@@ -75,6 +78,9 @@ The fourth roots of unity are $1, i, -1, -i$. The powers of $i$ are $i, -1, -i, 
 
 ::: definition def:uni-primitive (Primitive root of unity)
 Let $n \ge 1$. An $n$-th root of unity $\zeta$ is **primitive** if $\zeta^m \ne 1$ for $m = 1, 2, \dots, n - 1$. So $n$ is the smallest positive power of $\zeta$ that gives $1$.
+:::
+
+::: lean def:uni-primitive
 :::
 
 The number $i$ is a primitive fourth root of unity, and $-1$ is not, because $(-1)^2 = 1$. The number $\omega$ of @eq:uni-omega is a primitive $n$-th root of unity, because its powers $\omega, \omega^2, \dots, \omega^{n - 1}$ have the angles $\frac{2\pi}{n}, \dots, \frac{2\pi(n - 1)}{n}$, and none of them is $1$.

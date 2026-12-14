@@ -18,6 +18,9 @@ So all solutions lie on the unit circle, at the angles $0, \frac{2\pi}{n}, \frac
 Let $n \ge 1$ be a whole number. A complex number $z$ with $z^n = 1$ is an $n$-th **root of unity**.
 :::
 
+::: lean def:uni-root-of-unity
+:::
+
 The word "unity" is an old word for the number one. The first of the $n$-th roots of unity after $1$ has its own letter:
 $$ \omega = \cos\frac{2\pi}{n} + i\sin\frac{2\pi}{n}. $$ {#eq:uni-omega}
 By De Moivre's formula, the powers of $\omega$ are $\omega^k = \cos\frac{2\pi k}{n} + i\sin\frac{2\pi k}{n}$. These are exactly the solutions that we found. Each multiplication by $\omega$ turns the plane about $0$ by the angle $\frac{2\pi}{n}$ (@fig:unity-powers).

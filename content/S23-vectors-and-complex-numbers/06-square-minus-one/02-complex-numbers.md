@@ -22,6 +22,9 @@ $$ a + bi = c + di \quad \text{exactly when} \quad a = c \text{ and } b = d. $$ 
 The set of all complex numbers is written $\mathbb{C}$.
 :::
 
+::: lean def:cx-number
+:::
+
 The form $a + bi$ is the [algebraic form]{.idx} of $z$. We write $a - bi$ for $a + (-b)i$, and $a$ for $a + 0i$, and $bi$ for $0 + bi$. So $3 - 2i$ has real part 3 and imaginary part $-2$, and $5$ has imaginary part 0.
 
 Each real number $a$ is the complex number $a + 0i$. So the real numbers are a part of the complex numbers. A complex number with imaginary part 0 is real. A complex number with real part 0 and imaginary part not 0, such as $3i$ or $-i$, is **purely imaginary**. @fig:cx-sets shows how $\mathbb{C}$ holds all the earlier sets of numbers.

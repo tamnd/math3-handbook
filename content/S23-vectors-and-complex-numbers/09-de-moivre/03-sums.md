@@ -38,6 +38,9 @@ $$ \frac{z^n - 1}{z - 1} = \frac{1 - z^n}{1 - z} = \frac{-2i\sin(n\theta/2)\oper
 In the last step we used @prop:polar-quotient. The real part and the imaginary part of this number are the two right sides of @eq:moivre-cos-sum. By @eq:moivre-geometric they are equal to the two sums.
 :::
 
+::: lean thm:moivre-cos-sum
+:::
+
 ::: example ex:moivre-sum-30
 Let $n = 6$ and $\theta = \pi/6$. Then $n\theta/2 = \pi/2$ and $(n - 1)\theta/2 = 5\pi/12$. So
 $$ \sum_{k = 0}^{5} \cos\frac{k\pi}{6} = \frac{\cos(5\pi/12)}{\sin(\pi/12)} = 1, \qquad \sum_{k = 0}^{5} \sin\frac{k\pi}{6} = \frac{\sin(5\pi/12)}{\sin(\pi/12)} = 2 + \sqrt{3}. $$
