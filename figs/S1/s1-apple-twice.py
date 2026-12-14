@@ -1,0 +1,24 @@
+"""Chapter 1: Lan's count. One apple got two words, so 7 apples gave the last word eight."""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(__file__))
+from _s1 import *  # noqa: E402,F403
+
+
+APPLES = [(0.5, 0.4), (2.1, 0.2), (3.7, 0.6), (1.4, 1.75), (3.0, 2.0), (4.6, 1.8), (0.2, 2.9)]
+WORDS = [[1], [2], [3], [4, 5], [6], [7], [8]]   # the words that each apple got
+TWICE = 3
+
+
+def tikz() -> str:
+    check_count("apples", len(APPLES), 7)
+    assert sum(len(w) for w in WORDS) == 8
+    o = ""
+    for i, (x, y) in enumerate(APPLES):
+        o += apple(x, y, 1.15)
+        if i == TWICE:
+            o += f"\\draw[ink,line width=1.3pt] {pt(x, y + 0.05)} circle (0.58);\n"
+        for j, n in enumerate(WORDS[i]):
+            o += tag(x + 0.5 + j * 0.42, y + 0.5, str(n), fill="accent!35" if i == TWICE else "white")
+    return o

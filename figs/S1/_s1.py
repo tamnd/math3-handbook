@@ -1,0 +1,515 @@
+"""Helpers for the figures of S1 Numbers to 100. The name starts with _, so it is not a figure.
+
+Each helper gives a piece of TikZ code (a string) in centimetres. A figure program adds the pieces and returns them
+from tikz(). Every object is drawn at a computed place, so a picture of 7 apples has exactly 7 apples: the helpers
+that draw a group take the number and place the objects from it.
+
+Colours: only ink, muted and accent, with tints of accent for fills. Two kinds of counters differ in fill and in
+outline (a full accent fill against a white fill with a ring), so the picture reads in grey.
+"""
+
+from __future__ import annotations
+
+import math
+
+LINE = "line width=0.8pt"
+THIN = "line width=0.5pt"
+
+
+def f(x: float) -> str:
+    """A number for TikZ: at most 3 decimals, no trailing zeros."""
+    s = f"{x:.3f}".rstrip("0").rstrip(".")
+    return "0" if s in ("-0", "") else s
+
+
+def pt(x: float, y: float) -> str:
+    return f"({f(x)},{f(y)})"
+
+
+def text(x: float, y: float, s: str, size: str = "\\normalsize", anchor: str = "center", color: str = "ink",
+         sans: bool = False, extra: str = "") -> str:
+    fam = "\\sffamily" if sans else ""
+    opts = f"anchor={anchor},text={color},inner sep=1pt" + (f",{extra}" if extra else "")
+    return f"\\node[{opts}] at {pt(x, y)} {{{fam}{size} {s}}};\n"
+
+
+# ---------------------------------------------------------------- counters and small objects
+
+def counter(x: float, y: float, r: float = 0.28, kind: int = 1) -> str:
+    """A round counter. kind 1: full accent fill; kind 2: white with a thick ring and a dot; kind 0: an empty
+    place (dashed circle)."""
+    if kind == 1:
+        return f"\\fill[accent!80,draw=ink,{THIN}] {pt(x, y)} circle ({f(r)});\n"
+    if kind == 2:
+        return (f"\\fill[white,draw=ink,line width=1.1pt] {pt(x, y)} circle ({f(r)});\n"
+                f"\\fill[ink] {pt(x, y)} circle ({f(r * 0.22)});\n")
+    return f"\\draw[muted,{THIN},dash pattern=on 1.5pt off 1.5pt] {pt(x, y)} circle ({f(r)});\n"
+
+
+def apple(x: float, y: float, s: float = 1.0, fill: str = "accent!70") -> str:
+    r = 0.34 * s
+    return (f"\\fill[{fill},draw=ink,{THIN}] {pt(x, y + r * 0.62)} .. controls {pt(x + r * 0.5, y + r * 1.05)} and "
+            f"{pt(x + r * 1.15, y + r * 0.75)} .. {pt(x + r, y)} .. controls {pt(x + r * 0.9, y - r * 0.75)} and "
+            f"{pt(x + r * 0.35, y - r * 0.95)} .. {pt(x, y - r * 0.8)} .. controls {pt(x - r * 0.35, y - r * 0.95)} and "
+            f"{pt(x - r * 0.9, y - r * 0.75)} .. {pt(x - r, y)} .. controls {pt(x - r * 1.15, y + r * 0.75)} and "
+            f"{pt(x - r * 0.5, y + r * 1.05)} .. cycle;\n"
+            f"\\fill[white,opacity=0.55] {pt(x - r * 0.45, y + r * 0.3)} ellipse ({f(r * 0.13)} and {f(r * 0.22)});\n"
+            f"\\draw[ink,line width=1pt] {pt(x, y + r * 0.6)} -- {pt(x + r * 0.1, y + r * 1.05)};\n"
+            f"\\fill[muted!60,draw=ink,{THIN},rotate around={{30:{pt(x + r * 0.38, y + r * 0.98)}}}] "
+            f"{pt(x + r * 0.38, y + r * 0.98)} ellipse ({f(r * 0.28)} and {f(r * 0.12)});\n")
+
+
+def star(x: float, y: float, s: float = 1.0, fill: str = "accent!60") -> str:
+    R, r = 0.36 * s, 0.15 * s
+    pts = []
+    for k in range(10):
+        a = math.pi / 2 + k * math.pi / 5
+        rad = R if k % 2 == 0 else r
+        pts.append(pt(x + rad * math.cos(a), y + rad * math.sin(a)))
+    return f"\\fill[{fill},draw=ink,{THIN},line join=round] " + " -- ".join(pts) + " -- cycle;\n"
+
+
+def fish(x: float, y: float, s: float = 1.0, fill: str = "accent!45", left: bool = False) -> str:
+    d = -1 if left else 1
+    w, h = 0.42 * s, 0.24 * s
+    tail = [pt(x - d * w * 0.85, y), pt(x - d * w * 1.35, y + h * 0.8), pt(x - d * w * 1.35, y - h * 0.8)]
+    return (f"\\fill[{fill},draw=ink,{THIN},line join=round] " + " -- ".join(tail) + " -- cycle;\n"
+            f"\\fill[{fill},draw=ink,{THIN}] {pt(x, y)} ellipse ({f(w)} and {f(h)});\n"
+            f"\\fill[ink] {pt(x + d * w * 0.55, y + h * 0.2)} circle ({f(0.035 * s)});\n")
+
+
+def car(x: float, y: float, s: float = 1.0, fill: str = "accent!55") -> str:
+    w, h = 0.55 * s, 0.2 * s
+    return (f"\\fill[{fill},draw=ink,{THIN},rounded corners=1.5pt] {pt(x - w, y - h * 0.2)} rectangle "
+            f"{pt(x + w, y + h)};\n"
+            f"\\fill[{fill},draw=ink,{THIN},rounded corners=1.5pt] {pt(x - w * 0.5, y + h)} -- "
+            f"{pt(x - w * 0.3, y + h * 2.1)} -- {pt(x + w * 0.35, y + h * 2.1)} -- {pt(x + w * 0.6, y + h)} -- cycle;\n"
+            f"\\fill[white,draw=ink,{THIN}] {pt(x - w * 0.22, y + h * 1.2)} rectangle {pt(x + w * 0.02, y + h * 1.85)};\n"
+            f"\\fill[white,draw=ink,{THIN}] {pt(x + w * 0.12, y + h * 1.2)} rectangle {pt(x + w * 0.4, y + h * 1.85)};\n"
+            f"\\fill[ink] {pt(x - w * 0.55, y - h * 0.2)} circle ({f(0.13 * s)});\n"
+            f"\\fill[ink] {pt(x + w * 0.55, y - h * 0.2)} circle ({f(0.13 * s)});\n"
+            f"\\fill[white] {pt(x - w * 0.55, y - h * 0.2)} circle ({f(0.05 * s)});\n"
+            f"\\fill[white] {pt(x + w * 0.55, y - h * 0.2)} circle ({f(0.05 * s)});\n")
+
+
+def balloon(x: float, y: float, s: float = 1.0, fill: str = "accent!60") -> str:
+    """A balloon with its centre at (x, y) and a string that hangs down."""
+    rx, ry = 0.28 * s, 0.35 * s
+    return (f"\\draw[ink,{THIN}] {pt(x, y - ry - 0.06 * s)} .. controls {pt(x - 0.15 * s, y - ry - 0.35 * s)} and "
+            f"{pt(x + 0.15 * s, y - ry - 0.55 * s)} .. {pt(x, y - ry - 0.9 * s)};\n"
+            f"\\fill[{fill},draw=ink,{THIN}] {pt(x - 0.06 * s, y - ry - 0.08 * s)} -- {pt(x + 0.06 * s, y - ry - 0.08 * s)} "
+            f"-- {pt(x, y - ry + 0.02 * s)} -- cycle;\n"
+            f"\\fill[{fill},draw=ink,{THIN}] {pt(x, y)} ellipse ({f(rx)} and {f(ry)});\n"
+            f"\\fill[white,opacity=0.7] {pt(x - rx * 0.4, y + ry * 0.35)} ellipse ({f(rx * 0.15)} and {f(ry * 0.22)});\n")
+
+
+def flower(x: float, y: float, s: float = 1.0, fill: str = "accent!40") -> str:
+    out = f"\\draw[muted,line width=1pt] {pt(x, y)} -- {pt(x, y - 0.6 * s)};\n"
+    for k in range(5):
+        a = math.pi / 2 + k * 2 * math.pi / 5
+        out += f"\\fill[{fill},draw=ink,{THIN}] {pt(x + 0.17 * s * math.cos(a), y + 0.17 * s * math.sin(a))} circle ({f(0.12 * s)});\n"
+    out += f"\\fill[accent!85!ink,draw=ink,{THIN}] {pt(x, y)} circle ({f(0.09 * s)});\n"
+    return out
+
+
+def cookie(x: float, y: float, s: float = 1.0) -> str:
+    r = 0.3 * s
+    out = f"\\fill[accent!25,draw=ink,{THIN}] {pt(x, y)} circle ({f(r)});\n"
+    for dx, dy in ((-0.4, 0.3), (0.35, 0.35), (0.05, -0.05), (-0.3, -0.4), (0.4, -0.3)):
+        out += f"\\fill[ink] {pt(x + dx * r, y + dy * r)} circle ({f(0.06 * s)});\n"
+    return out
+
+
+def cup(x: float, y: float, s: float = 1.0, fill: str = "accent!35") -> str:
+    """A cup that stands on (x, y)."""
+    w, h = 0.28 * s, 0.6 * s
+    return (f"\\draw[ink,line width=1.2pt] {pt(x + w * 0.95, y + h * 0.75)} arc (90:-90:{f(0.13 * s)});\n"
+            f"\\fill[{fill},draw=ink,{THIN},line join=round] {pt(x - w, y + h)} -- {pt(x + w, y + h)} -- "
+            f"{pt(x + w * 0.8, y)} -- {pt(x - w * 0.8, y)} -- cycle;\n")
+
+
+def person(x: float, y: float, s: float = 1.0, fill: str = "accent!30") -> str:
+    """A child, standing on (x, y): a round head and a body."""
+    return (f"\\fill[{fill},draw=ink,{THIN}] {pt(x - 0.3 * s, y)} -- {pt(x - 0.3 * s, y + 0.35 * s)} "
+            f"arc (180:0:{f(0.3 * s)}) -- {pt(x + 0.3 * s, y)} -- cycle;\n"
+            f"\\fill[white,draw=ink,{THIN}] {pt(x, y + 0.92 * s)} circle ({f(0.25 * s)});\n"
+            f"\\fill[ink] {pt(x - 0.08 * s, y + 0.95 * s)} circle ({f(0.025 * s)});\n"
+            f"\\fill[ink] {pt(x + 0.08 * s, y + 0.95 * s)} circle ({f(0.025 * s)});\n"
+            f"\\draw[ink,{THIN}] {pt(x - 0.08 * s, y + 0.84 * s)} arc (200:340:{f(0.085 * s)});\n")
+
+
+def bird(x: float, y: float, s: float = 1.0, fill: str = "accent!40", left: bool = False) -> str:
+    d = -1 if left else 1
+    return (f"\\fill[{fill},draw=ink,{THIN}] {pt(x, y)} ellipse ({f(0.32 * s)} and {f(0.2 * s)});\n"
+            f"\\fill[{fill},draw=ink,{THIN}] {pt(x + d * 0.28 * s, y + 0.2 * s)} circle ({f(0.13 * s)});\n"
+            f"\\fill[ink] {pt(x + d * 0.32 * s, y + 0.23 * s)} circle ({f(0.025 * s)});\n"
+            f"\\fill[muted,draw=ink,{THIN}] {pt(x + d * 0.4 * s, y + 0.22 * s)} -- {pt(x + d * 0.55 * s, y + 0.17 * s)} -- "
+            f"{pt(x + d * 0.4 * s, y + 0.13 * s)} -- cycle;\n"
+            f"\\draw[ink,{THIN}] {pt(x - d * 0.1 * s, y + 0.02 * s)} .. controls {pt(x - d * 0.02 * s, y - 0.12 * s)} "
+            f"and {pt(x + d * 0.12 * s, y - 0.08 * s)} .. {pt(x + d * 0.14 * s, y + 0.02 * s)};\n")
+
+
+def egg(x: float, y: float, s: float = 1.0, fill: str = "white") -> str:
+    return f"\\fill[{fill},draw=ink,{THIN}] {pt(x, y)} ellipse ({f(0.2 * s)} and {f(0.27 * s)});\n"
+
+
+def button(x: float, y: float, s: float = 1.0, fill: str = "accent!50") -> str:
+    r = 0.25 * s
+    out = f"\\fill[{fill},draw=ink,{THIN}] {pt(x, y)} circle ({f(r)});\n"
+    for dx in (-1, 1):
+        for dy in (-1, 1):
+            out += f"\\fill[white,draw=ink,line width=0.3pt] {pt(x + dx * r * 0.3, y + dy * r * 0.3)} circle ({f(r * 0.13)});\n"
+    return out
+
+
+def darker(fill: str, p: int = 78) -> str:
+    """A darker tint of a fill, for the side of a cube or a shadow."""
+    return f"{fill}!white!{p}!ink" if fill.count("!") == 1 else f"{fill}!{p}!ink"
+
+
+def block(x: float, y: float, a: float = 0.5, fill: str = "accent!35") -> str:
+    """A unit cube seen from the front, with its lower left corner at (x, y)."""
+    d = a * 0.25
+    side = darker(fill)
+    return (f"\\fill[{fill},draw=ink,{THIN},line join=round] {pt(x, y + a)} -- {pt(x + d, y + a + d)} -- "
+            f"{pt(x + a + d, y + a + d)} -- {pt(x + a, y + a)} -- cycle;\n"
+            f"\\fill[{side},draw=ink,{THIN},line join=round] {pt(x + a, y)} -- {pt(x + a + d, y + d)} -- "
+            f"{pt(x + a + d, y + a + d)} -- {pt(x + a, y + a)} -- cycle;\n"
+            f"\\fill[{fill},draw=ink,{THIN}] {pt(x, y)} rectangle {pt(x + a, y + a)};\n")
+
+
+def tower(x: float, y: float, n: int, a: float = 0.4, fill: str = "accent!35") -> str:
+    """n unit cubes stacked from (x, y) upward."""
+    return "".join(block(x, y + k * a, a, fill) for k in range(n))
+
+
+def stick(x: float, y: float, h: float = 1.6, w: float = 0.09, fill: str = "accent!45") -> str:
+    """A counting stick: lower end at (x, y)."""
+    return f"\\fill[{fill},draw=ink,line width=0.4pt,rounded corners=0.6pt] {pt(x - w / 2, y)} rectangle {pt(x + w / 2, y + h)};\n"
+
+
+def bundle(x: float, y: float, h: float = 1.6, fill: str = "accent!45") -> str:
+    """A bundle of exactly ten sticks with a band, centred on x, lower end at y. Width about 0.85."""
+    out = ""
+    w = 0.085
+    for k in range(10):
+        out += stick(x + (k - 4.5) * w, y, h, w, fill)
+    out += f"\\fill[ink] {pt(x - 5 * w - 0.03, y + h * 0.45)} rectangle {pt(x + 5 * w + 0.03, y + h * 0.55)};\n"
+    return out
+
+
+def die(x: float, y: float, n: int, a: float = 0.8, fill: str = "white") -> str:
+    """A die face with n pips (1 to 6), centred at (x, y)."""
+    out = f"\\fill[{fill},draw=ink,{LINE},rounded corners=2pt] {pt(x - a / 2, y - a / 2)} rectangle {pt(x + a / 2, y + a / 2)};\n"
+    q = a * 0.27
+    spots = {1: [(0, 0)], 2: [(-1, 1), (1, -1)], 3: [(-1, 1), (0, 0), (1, -1)], 4: [(-1, 1), (1, 1), (-1, -1), (1, -1)],
+             5: [(-1, 1), (1, 1), (0, 0), (-1, -1), (1, -1)], 6: [(-1, 1), (1, 1), (-1, 0), (1, 0), (-1, -1), (1, -1)]}[n]
+    for dx, dy in spots:
+        out += f"\\fill[ink] {pt(x + dx * q, y + dy * q)} circle ({f(a * 0.085)});\n"
+    return out
+
+
+def domino(x: float, y: float, a: int, b: int, s: float = 0.7, vertical: bool = False) -> str:
+    """A domino with a and b pips (0 to 6), centred at (x, y)."""
+    out = ""
+    if vertical:
+        out += f"\\fill[white,draw=ink,{LINE},rounded corners=2pt] {pt(x - s / 2, y - s)} rectangle {pt(x + s / 2, y + s)};\n"
+        out += f"\\draw[ink,{THIN}] {pt(x - s * 0.4, y)} -- {pt(x + s * 0.4, y)};\n"
+        centres = [(x, y + s / 2), (x, y - s / 2)]
+    else:
+        out += f"\\fill[white,draw=ink,{LINE},rounded corners=2pt] {pt(x - s, y - s / 2)} rectangle {pt(x + s, y + s / 2)};\n"
+        out += f"\\draw[ink,{THIN}] {pt(x, y - s * 0.4)} -- {pt(x, y + s * 0.4)};\n"
+        centres = [(x - s / 2, y), (x + s / 2, y)]
+    q = s * 0.26
+    spots = {0: [], 1: [(0, 0)], 2: [(-1, 1), (1, -1)], 3: [(-1, 1), (0, 0), (1, -1)],
+             4: [(-1, 1), (1, 1), (-1, -1), (1, -1)], 5: [(-1, 1), (1, 1), (0, 0), (-1, -1), (1, -1)],
+             6: [(-1, 1), (1, 1), (-1, 0), (1, 0), (-1, -1), (1, -1)]}
+    for (cx, cy), n in zip(centres, (a, b)):
+        for dx, dy in spots[n]:
+            out += f"\\fill[ink] {pt(cx + dx * q, cy + dy * q)} circle ({f(s * 0.075)});\n"
+    return out
+
+
+def card(x: float, y: float, label: str, w: float = 0.9, h: float = 1.2, size: str = "\\Large",
+         fill: str = "white") -> str:
+    """A number card centred at (x, y)."""
+    return (f"\\fill[{fill},draw=ink,{LINE},rounded corners=3pt] {pt(x - w / 2, y - h / 2)} rectangle {pt(x + w / 2, y + h / 2)};\n"
+            + text(x, y, label, size))
+
+
+def tally(x: float, y: float, n: int, h: float = 0.6, gap: float = 0.14) -> str:
+    """n tally marks from (x, y): groups of five with a cross stroke. Gives back the code; the width is
+    tally_width(n)."""
+    out = ""
+    cx = x
+    left = n
+    while left > 0:
+        g = min(5, left)
+        sticks = min(g, 4)
+        for k in range(sticks):
+            out += f"\\draw[ink,line width=1.1pt,line cap=round] {pt(cx + k * gap, y)} -- {pt(cx + k * gap, y + h)};\n"
+        if g == 5:
+            out += (f"\\draw[accent,line width=1.3pt,line cap=round] {pt(cx - gap * 0.6, y + h * 0.15)} -- "
+                    f"{pt(cx + 3 * gap + gap * 0.6, y + h * 0.85)};\n")
+        cx += 4 * gap + gap * 1.8
+        left -= g
+    return out
+
+
+def tally_width(n: int, gap: float = 0.14) -> float:
+    groups = (n + 4) // 5
+    return groups * (4 * gap + gap * 1.8) - gap * 1.8 - gap
+
+
+# ---------------------------------------------------------------- frames, lines and charts
+
+def ten_frame(x: float, y: float, a: int, b: int = 0, cell: float = 0.6, label: str = "") -> str:
+    """A ten frame (2 rows of 5) with its lower left corner at (x, y): the first a places hold counters of kind 1,
+    the next b places counters of kind 2. Places fill the top row first, left to right."""
+    assert 0 <= a + b <= 10
+    out = f"\\fill[white] {pt(x, y)} rectangle {pt(x + 5 * cell, y + 2 * cell)};\n"
+    for k in range(10):
+        r, c = divmod(k, 5)
+        cx, cy = x + (c + 0.5) * cell, y + (1.5 - r) * cell
+        if k < a:
+            out += counter(cx, cy, cell * 0.36, 1)
+        elif k < a + b:
+            out += counter(cx, cy, cell * 0.36, 2)
+    for i in range(6):
+        out += f"\\draw[ink,{THIN}] {pt(x + i * cell, y)} -- {pt(x + i * cell, y + 2 * cell)};\n"
+    for j in range(3):
+        out += f"\\draw[ink,{THIN}] {pt(x, y + j * cell)} -- {pt(x + 5 * cell, y + j * cell)};\n"
+    out += f"\\draw[ink,line width=1.1pt] {pt(x, y)} rectangle {pt(x + 5 * cell, y + 2 * cell)};\n"
+    if label:
+        out += text(x + 2.5 * cell, y - 0.35, label, "\\large")
+    return out
+
+
+def number_line(x0: float, y: float, a: int, b: int, step: float, labels=None, every: int = 1, size: str = "\\small",
+                tick: float = 0.15, arrow: bool = True, highlight=()) -> str:
+    """A number line from a to b; the number n sits at x0 + (n - a) * step. labels: which numbers get a label
+    (default: every `every`). highlight: numbers drawn with a dot."""
+    xa, xb = x0 - 0.3 * step, x0 + (b - a) * step + 0.3 * step
+    tip = "-{Stealth[length=5pt]}" if arrow else ""
+    out = f"\\draw[ink,line width=0.9pt,{tip}] {pt(xa, y)} -- {pt(xb + (0.25 if arrow else 0), y)};\n" if arrow else \
+        f"\\draw[ink,line width=0.9pt] {pt(xa, y)} -- {pt(xb, y)};\n"
+    for n in range(a, b + 1):
+        x = x0 + (n - a) * step
+        big = n % 10 == 0 or n % 5 == 0
+        t = tick * (1.4 if big and (b - a) > 12 else 1)
+        out += f"\\draw[ink,line width=0.7pt] {pt(x, y - t)} -- {pt(x, y + t)};\n"
+        show = (n in labels) if labels is not None else ((n - a) % every == 0)
+        if show:
+            out += text(x, y - t - 0.08, str(n), size, anchor="north")
+    for n in highlight:
+        out += f"\\fill[accent,draw=ink,{THIN}] {pt(x0 + (n - a) * step, y)} circle (0.11);\n"
+    return out
+
+
+def nl_x(x0: float, a: int, n: float, step: float) -> float:
+    return x0 + (n - a) * step
+
+
+def hop(x1: float, x2: float, y: float, h: float = 0.5, label: str = "", color: str = "accent",
+        size: str = "\\small", below: bool = False) -> str:
+    """A jump on a number line from x1 to x2 at height y, as an arc with an arrow head."""
+    d = -1 if below else 1
+    mx = (x1 + x2) / 2
+    out = (f"\\draw[{color},line width=1.1pt,-{{Stealth[length=4pt]}}] {pt(x1, y + d * 0.05)} .. controls "
+           f"{pt(x1 + (x2 - x1) * 0.15, y + d * h)} and {pt(x2 - (x2 - x1) * 0.15, y + d * h)} .. {pt(x2, y + d * 0.05)};\n")
+    if label:
+        out += text(mx, y + d * (h * 0.78 + 0.05), label, size, anchor="south" if d > 0 else "north", color="ink")
+    return out
+
+
+def hundred_chart(x: float, y: float, cell: float = 0.55, fill=None, mark=None, hide=(), start: int = 1,
+                  rows: int = 10, size: str = "\\footnotesize") -> str:
+    """A hundred chart with its top left corner at (x, y). fill: {number: tint}; mark: numbers with a ring;
+    hide: numbers left blank."""
+    fill = fill or {}
+    mark = mark or ()
+    out = ""
+    for k in range(rows * 10):
+        n = start + k
+        r, c = divmod(k, 10)
+        x0, y0 = x + c * cell, y - (r + 1) * cell
+        if n in fill:
+            out += f"\\fill[{fill[n]}] {pt(x0, y0)} rectangle {pt(x0 + cell, y0 + cell)};\n"
+        if n not in hide:
+            out += text(x0 + cell / 2, y0 + cell / 2, str(n), size)
+        if n in mark:
+            out += f"\\draw[ink,line width=1pt] {pt(x0 + cell / 2, y0 + cell / 2)} circle ({f(cell * 0.44)});\n"
+    for i in range(11):
+        out += f"\\draw[ink,{THIN}] {pt(x + i * cell, y)} -- {pt(x + i * cell, y - rows * cell)};\n"
+    for j in range(rows + 1):
+        out += f"\\draw[ink,{THIN}] {pt(x, y - j * cell)} -- {pt(x + 10 * cell, y - j * cell)};\n"
+    return out
+
+
+def bond(x: float, y: float, whole: str, a: str, b: str, r: float = 0.45, dx: float = 1.1, dy: float = 1.3,
+         size: str = "\\Large") -> str:
+    """A number bond: the whole at the top (x, y), the parts below left and right."""
+    out = f"\\draw[ink,line width=1pt] {pt(x, y)} -- {pt(x - dx, y - dy)};\n\\draw[ink,line width=1pt] {pt(x, y)} -- {pt(x + dx, y - dy)};\n"
+    out += f"\\fill[accent!25,draw=ink,line width=1pt] {pt(x, y)} circle ({f(r)});\n"
+    out += f"\\fill[white,draw=ink,line width=1pt] {pt(x - dx, y - dy)} circle ({f(r)});\n"
+    out += f"\\fill[white,draw=ink,line width=1pt] {pt(x + dx, y - dy)} circle ({f(r)});\n"
+    out += text(x, y, whole, size) + text(x - dx, y - dy, a, size) + text(x + dx, y - dy, b, size)
+    return out
+
+
+def clock(x: float, y: float, hour: float, minute: int, r: float = 1.3, numbers: bool = True,
+          size: str = "\\small") -> str:
+    """A clock face at (x, y) that shows hour:minute. The hour hand moves with the minutes, as on a real clock."""
+    out = f"\\fill[white,draw=ink,line width=1.4pt] {pt(x, y)} circle ({f(r)});\n"
+    for k in range(60):
+        a = math.pi / 2 - k * math.pi / 30
+        t = 0.12 if k % 5 == 0 else 0.05
+        w = "0.8pt" if k % 5 == 0 else "0.3pt"
+        out += (f"\\draw[ink,line width={w}] {pt(x + (r - 0.04) * math.cos(a), y + (r - 0.04) * math.sin(a))} -- "
+                f"{pt(x + (r - 0.04 - t * r / 1.3) * math.cos(a), y + (r - 0.04 - t * r / 1.3) * math.sin(a))};\n")
+    if numbers:
+        for k in range(1, 13):
+            a = math.pi / 2 - k * math.pi / 6
+            out += text(x + r * 0.74 * math.cos(a), y + r * 0.74 * math.sin(a), str(k), size)
+    hpos = (hour % 12) + minute / 60
+    ha = math.pi / 2 - hpos * math.pi / 6
+    ma = math.pi / 2 - minute * math.pi / 30
+    out += (f"\\draw[ink,line width=2.6pt,line cap=round] {pt(x, y)} -- "
+            f"{pt(x + r * 0.48 * math.cos(ha), y + r * 0.48 * math.sin(ha))};\n")
+    out += (f"\\draw[accent,line width=1.5pt,line cap=round] {pt(x, y)} -- "
+            f"{pt(x + r * 0.8 * math.cos(ma), y + r * 0.8 * math.sin(ma))};\n")
+    out += f"\\fill[ink] {pt(x, y)} circle ({f(r * 0.06)});\n"
+    return out
+
+
+def pencil(x: float, y: float, length: float, h: float = 0.32, fill: str = "accent!45") -> str:
+    """A pencil lying from x (its end) to x + length (its tip), centred on y."""
+    tip = min(0.45, length * 0.25)
+    body = length - tip
+    return (f"\\fill[{fill},draw=ink,{THIN}] {pt(x, y - h / 2)} rectangle {pt(x + body, y + h / 2)};\n"
+            f"\\fill[accent!10,draw=ink,{THIN},line join=round] {pt(x + body, y - h / 2)} -- {pt(x + length, y)} -- "
+            f"{pt(x + body, y + h / 2)} -- cycle;\n"
+            f"\\fill[ink] {pt(x + length - tip * 0.3, y - h * 0.15)} -- {pt(x + length, y)} -- "
+            f"{pt(x + length - tip * 0.3, y + h * 0.15)} -- cycle;\n"
+            f"\\fill[muted!50,draw=ink,{THIN}] {pt(x - 0.12, y - h / 2)} rectangle {pt(x, y + h / 2)};\n")
+
+
+def ribbon(x: float, y: float, length: float, h: float = 0.25, fill: str = "accent!45") -> str:
+    return f"\\fill[{fill},draw=ink,{THIN}] {pt(x, y - h / 2)} rectangle {pt(x + length, y + h / 2)};\n"
+
+
+def scatter(n: int, x0: float, y0: float, w: float, h: float, gap: float, seed: int = 1, gy: float = 0):
+    """n places in the box [x0, x0 + w] x [y0, y0 + h] that look loose but never touch, from a fixed seed. The box is
+    cut into cells at least gap wide and gy high (gy = gap when not given); n cells are chosen and each place moves a
+    little inside its cell. The picture of a messy group must hold exactly n objects, so the function checks the
+    number it gives."""
+    import random
+    gy = gy or gap
+    rng = random.Random(seed)
+    cols, rows = int(w / gap) + 1, int(h / gy) + 1
+    if cols * rows < n:
+        raise ValueError(f"cannot place {n} objects in {cols} x {rows} cells; make the box larger or the gap smaller")
+    cw = w / (cols - 1) if cols > 1 else 0
+    ch = h / (rows - 1) if rows > 1 else 0
+    cells = rng.sample([(c, r) for c in range(cols) for r in range(rows)], n)
+    got = []
+    for c, r in cells:
+        jx = (rng.random() - 0.5) * (cw - gap * 0.85 + 0.25 * gap) * 0.5
+        jy = (rng.random() - 0.5) * (ch - gy * 0.85 + 0.25 * gy) * 0.5
+        got.append((x0 + c * cw + jx, y0 + r * ch + jy))
+    if len(got) != n:
+        raise ValueError(f"placed {len(got)} objects, not {n}")
+    return got
+
+
+def row(n: int, x0: float, y: float, step: float):
+    return [(x0 + k * step, y) for k in range(n)]
+
+
+def frame_box(x0: float, y0: float, x1: float, y1: float, color: str = "muted", dash: bool = False,
+              width: str = "0.6pt", fill: str = "") -> str:
+    opt = f"{color},line width={width},rounded corners=4pt" + (",dash pattern=on 3pt off 2pt" if dash else "")
+    if fill:
+        return f"\\filldraw[{opt},fill={fill}] {pt(x0, y0)} rectangle {pt(x1, y1)};\n"
+    return f"\\draw[{opt}] {pt(x0, y0)} rectangle {pt(x1, y1)};\n"
+
+
+def check_count(name: str, got: int, want: int):
+    """Stop the figure when a group does not have the number that the text says."""
+    if got != want:
+        raise ValueError(f"{name}: the picture has {got} objects, the text says {want}")
+
+
+def bubble(x: float, y: float, s: str, tx: float, ty: float, w: float = 1.0, h: float = 0.8,
+           size: str = "\\LARGE") -> str:
+    """A speech bubble centred at (x, y) with a tail that points to (tx, ty)."""
+    bx = x + (0.2 if tx > x else -0.2)
+    by = y - h / 2 if ty < y else y + h / 2
+    return (f"\\fill[white,draw=ink,{LINE}] {pt(bx - 0.15, by)} -- {pt(tx, ty)} -- {pt(bx + 0.15, by)} -- cycle;\n"
+            f"\\fill[white,draw=ink,{LINE},rounded corners=6pt] {pt(x - w / 2, y - h / 2)} rectangle {pt(x + w / 2, y + h / 2)};\n"
+            f"\\fill[white] {pt(bx - 0.13, by + (0.03 if ty < y else -0.03))} rectangle {pt(bx + 0.13, by + (0.06 if ty < y else -0.06))};\n"
+            + text(x, y, s, size))
+
+
+def bowl(x: float, y: float, w: float, h: float, fill: str = "accent!12") -> str:
+    """A bowl seen from the side: the rim is at height y, centred on x."""
+    return (f"\\fill[{fill},draw=ink,{LINE}] {pt(x - w / 2, y)} arc (180:360:{f(w / 2)} and {f(h)}) -- cycle;\n"
+            f"\\draw[ink,{LINE}] {pt(x - w * 0.18, y - h)} -- {pt(x - w * 0.22, y - h - 0.15)} -- "
+            f"{pt(x + w * 0.22, y - h - 0.15)} -- {pt(x + w * 0.18, y - h)};\n")
+
+
+def dish(x: float, y: float, rx: float, ry: float, fill: str = "accent!10") -> str:
+    """A flat dish seen from above, centred at (x, y)."""
+    return (f"\\fill[{fill},draw=ink,{LINE}] {pt(x, y)} ellipse ({f(rx)} and {f(ry)});\n"
+            f"\\draw[muted,{THIN}] {pt(x, y)} ellipse ({f(rx * 0.85)} and {f(ry * 0.8)});\n")
+
+
+def tag(x: float, y: float, s: str, size: str = "\\small", fill: str = "white", r: float = 0.19) -> str:
+    """A small round label with a number or a word."""
+    return (f"\\fill[{fill},draw=ink,line width=0.6pt] {pt(x, y)} circle ({f(r)});\n" + text(x, y, s, size, sans=True))
+
+
+def arrow(x1: float, y1: float, x2: float, y2: float, color: str = "ink", width: str = "1pt", bend: float = 0) -> str:
+    if bend:
+        return (f"\\draw[{color},line width={width},-{{Stealth[length=6pt]}}] {pt(x1, y1)} to[bend left={f(bend)}] "
+                f"{pt(x2, y2)};\n")
+    return f"\\draw[{color},line width={width},-{{Stealth[length=6pt]}}] {pt(x1, y1)} -- {pt(x2, y2)};\n"
+
+
+def panel(x0: float, y0: float, x1: float, y1: float, label: str = "") -> str:
+    """A frame round one part of a figure, with a letter such as (a) at its top left corner."""
+    out = f"\\draw[muted,line width=0.6pt,rounded corners=5pt] {pt(x0, y0)} rectangle {pt(x1, y1)};\n"
+    if label:
+        out += text(x0 + 0.1, y1 - 0.1, label, "\\normalsize", anchor="north west")
+    return out
+
+
+def frog(x: float, y: float, s: float = 1.0, fill: str = "accent!45") -> str:
+    """A frog sitting with its feet on (x, y), seen from the front."""
+    o = ""
+    for d in (-1, 1):
+        o += (f"\\fill[{fill},draw=ink,{THIN}] {pt(x + d * 0.22 * s, y + 0.08 * s)} ellipse "
+              f"({f(0.16 * s)} and {f(0.08 * s)});\n")
+    o += f"\\fill[{fill},draw=ink,{THIN}] {pt(x, y + 0.3 * s)} ellipse ({f(0.3 * s)} and {f(0.24 * s)});\n"
+    for d in (-1, 1):
+        o += (f"\\fill[white,draw=ink,{THIN}] {pt(x + d * 0.14 * s, y + 0.53 * s)} circle ({f(0.09 * s)});\n"
+              f"\\fill[ink] {pt(x + d * 0.14 * s, y + 0.54 * s)} circle ({f(0.04 * s)});\n")
+    o += f"\\draw[ink,{THIN}] {pt(x - 0.12 * s, y + 0.3 * s)} arc (200:340:{f(0.13 * s)});\n"
+    return o
+
+
+def egg_box(x: float, y: float, eggs: int, cell: float = 0.7, fill: str = "white", second: int = 0) -> str:
+    """A box with 2 rows of 5 cups, lower left corner at (x, y). The first `eggs` cups hold eggs, top row first;
+    the next `second` cups hold eggs with a darker shell."""
+    assert eggs + second <= 10
+    o = (f"\\fill[accent!18,draw=ink,{LINE},rounded corners=4pt] {pt(x, y)} rectangle "
+         f"{pt(x + 5 * cell + 0.2, y + 2 * cell + 0.2)};\n")
+    for k in range(10):
+        r, c = divmod(k, 5)
+        cx, cy = x + 0.1 + (c + 0.5) * cell, y + 0.1 + (1.5 - r) * cell
+        o += f"\\fill[accent!8,draw=ink,{THIN}] {pt(cx, cy)} circle ({f(cell * 0.4)});\n"
+        if k < eggs:
+            o += egg(cx, cy, cell * 1.25, fill)
+        elif k < eggs + second:
+            o += egg(cx, cy, cell * 1.25, "accent!45")
+    return o
