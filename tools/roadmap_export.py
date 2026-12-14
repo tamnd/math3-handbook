@@ -62,7 +62,8 @@ def parse(root):
         errs.append(f"{root}: no shelf files")
     for path in paths:
         name = os.path.basename(path)
-        lines = open(path, encoding="utf-8").read().split("\n")
+        with open(path, encoding="utf-8") as f:
+            lines = f.read().split("\n")
         i = 0
         while i < len(lines):
             m = HEAD.match(lines[i])
@@ -247,7 +248,9 @@ def main():
         print(f"{a.yaml}: {summary(vols)}")
         return 0
     if os.path.exists(a.yaml):
-        if open(a.yaml, encoding="utf-8").read() != text:
+        with open(a.yaml, encoding="utf-8") as f:
+            current = f.read()
+        if current != text:
             print(f"{a.yaml}: differs from the shelf files; run the export")
             return 1
         print(f"{a.yaml}: current")
