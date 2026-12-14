@@ -11,3 +11,6 @@ __pycache__/
 .DS_Store
 *.swp
 *~
+
+# Caches of mhb (figures, builds, release files)
+.cache/
