@@ -485,6 +485,7 @@ symbols:
   - latex: '\sum_{n=1}^{\infty} .'
     meaning: the series with the terms a_n, as \sum_{n=1}^{\infty} a_n, and also its sum when it converges
     concept: series
+    volume: N1
   # N1 Calculus, Chapter 1
   - latex: '\mathbb{R}'
     meaning: the field of the real numbers
