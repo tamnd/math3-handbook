@@ -168,3 +168,61 @@
     en: [Dedekind cuts]
   home: N1/01-real-numbers/08-constructions-of-r
   prerequisites: [ordered-field]
+
+# N1 Calculus, Chapter 5
+- id: function-limit
+  term:
+    en: limit of a function
+  forms:
+    en: [limit of the function, limits of functions]
+  home: N1/05-continuity/01-cont-function-limits
+  prerequisites: []
+- id: one-sided-limit
+  term:
+    en: one-sided limit
+  forms:
+    en: [one-sided limits]
+  home: N1/05-continuity/01-cont-function-limits
+  prerequisites: [function-limit]
+- id: limit-at-infinity
+  term:
+    en: limit at infinity
+  forms:
+    en: [limits at infinity]
+  home: N1/05-continuity/01-cont-function-limits
+  prerequisites: [function-limit]
+- id: continuity
+  term:
+    en: continuous
+  forms:
+    en: [continuity, continuous at a point]
+  home: N1/05-continuity/04-cont-continuity
+  prerequisites: [function-limit]
+- id: continuous-function
+  term:
+    en: continuous function
+  forms:
+    en: [continuous functions]
+  home: N1/05-continuity/04-cont-continuity
+  prerequisites: [continuity]
+- id: jump-discontinuity
+  term:
+    en: jump discontinuity
+  forms:
+    en: [jump discontinuities, jump]
+  home: N1/05-continuity/05-cont-discontinuities
+  prerequisites: [one-sided-limit, continuity]
+- id: removable-discontinuity
+  term:
+    en: removable discontinuity
+  forms:
+    en: [removable discontinuities]
+  home: N1/05-continuity/05-cont-discontinuities
+  prerequisites: [function-limit, continuity]
+- id: thomae-function
+  term:
+    en: Thomae's function
+  forms:
+    en: [Thomae function, popcorn function]
+  home: N1/05-continuity/06-cont-gallery
+  prerequisites: [continuity]

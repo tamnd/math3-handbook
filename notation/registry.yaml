@@ -515,3 +515,7 @@ symbols:
     meaning: the open interval from a to b
     concept: interval
     volume: N1
+  - latex: '\lim_{x \to .} .'
+    meaning: the limit of the function f at a, as \lim_{x \to a} f(x); with a^+ or a^- the one-sided limits, with \infty the limit at infinity
+    concept: function-limit
+    volume: N1
