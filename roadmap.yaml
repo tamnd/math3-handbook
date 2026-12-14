@@ -1,0 +1,2818 @@
+# The catalogue of the volumes of Math 3.0.
+# Generated from the YAML blocks of docs/plan/roadmap/<shelf>.md by tools/roadmap_export.py.
+# Do not edit by hand: change the shelf file, then run
+#   uv run --with pyyaml python tools/roadmap_export.py export
+# docs/roadmap.md explains the fields.
+
+shelves:
+  S: School
+  F: Foundations
+  A: Algebra
+  N: Analysis
+  G: Geometry and topology
+  T: Number theory
+  D: Discrete mathematics
+  P: Probability and statistics
+  C: Computation and applications
+  X: Frontiers
+
+levels: [elementary, middle, high, undergraduate, graduate, research]
+
+volumes:
+  - code: S1
+    title: Numbers to 100
+    slug: numbers-to-100
+    shelf: S
+    level: elementary
+    grades: [1]
+    budget: 150
+    prerequisites: []
+    msc: ["97F"]
+    status: planned
+  - code: S2
+    title: Adding and Subtracting
+    slug: adding-and-subtracting
+    shelf: S
+    level: elementary
+    grades: [1, 2]
+    budget: 170
+    prerequisites: [S1]
+    msc: ["97F"]
+    status: planned
+  - code: S3
+    title: Multiplying and Dividing
+    slug: multiplying-and-dividing
+    shelf: S
+    level: elementary
+    grades: [2, 3]
+    budget: 200
+    prerequisites: [S2]
+    msc: ["97F"]
+    status: planned
+  - code: S4
+    title: Big Numbers
+    slug: big-numbers
+    shelf: S
+    level: elementary
+    grades: [3, 4]
+    budget: 200
+    prerequisites: [S3]
+    msc: ["97F"]
+    status: planned
+  - code: S5
+    title: Fractions
+    slug: fractions
+    shelf: S
+    level: elementary
+    grades: [3, 4, 5]
+    budget: 220
+    prerequisites: [S4]
+    msc: ["97F"]
+    status: planned
+  - code: S6
+    title: Decimals and Percent
+    slug: decimals-and-percent
+    shelf: S
+    level: elementary
+    grades: [4, 5]
+    budget: 200
+    prerequisites: [S5]
+    msc: ["97F"]
+    status: planned
+  - code: S7
+    title: Shapes, Area and Volume
+    slug: shapes-area-and-volume
+    shelf: S
+    level: elementary
+    grades: [3, 4, 5]
+    budget: 220
+    prerequisites: [S6]
+    msc: ["97G"]
+    status: planned
+  - code: S8
+    title: Patterns, Rules and Data
+    slug: patterns-rules-and-data
+    shelf: S
+    level: elementary
+    grades: [5]
+    budget: 180
+    prerequisites: [S7]
+    msc: ["97H", "97K"]
+    status: planned
+  - code: S9
+    title: Ratio and Rate
+    slug: ratio-and-rate
+    shelf: S
+    level: middle
+    grades: [6, 7]
+    budget: 260
+    prerequisites: [S8]
+    msc: ["97F", "97M"]
+    status: planned
+  - code: S10
+    title: Integers and Rational Numbers
+    slug: integers-and-rational-numbers
+    shelf: S
+    level: middle
+    grades: [6, 7]
+    budget: 240
+    prerequisites: [S8]
+    msc: ["97F"]
+    status: planned
+  - code: S11
+    title: Expressions and Equations
+    slug: expressions-and-equations
+    shelf: S
+    level: middle
+    grades: [6, 7, 8]
+    budget: 300
+    prerequisites: [S9, S10]
+    msc: ["97H"]
+    status: planned
+  - code: S12
+    title: Geometry and Transformations
+    slug: geometry-and-transformations
+    shelf: S
+    level: middle
+    grades: [7, 8]
+    budget: 300
+    prerequisites: [S11]
+    msc: ["97G"]
+    status: planned
+  - code: S13
+    title: Data and Chance
+    slug: data-and-chance
+    shelf: S
+    level: middle
+    grades: [6, 7, 8]
+    budget: 240
+    prerequisites: [S9]
+    msc: ["97K"]
+    status: planned
+  - code: S14
+    title: Linear Functions
+    slug: linear-functions
+    shelf: S
+    level: middle
+    grades: [8]
+    budget: 300
+    prerequisites: [S12, S13]
+    msc: ["97H"]
+    status: planned
+  - code: S15
+    title: Polynomials and Quadratic Equations
+    slug: polynomials-and-quadratic-equations
+    shelf: S
+    level: high
+    grades: [9]
+    budget: 360
+    prerequisites: [S14]
+    msc: ["97H"]
+    status: planned
+  - code: S16
+    title: Euclidean Geometry
+    slug: euclidean-geometry
+    shelf: S
+    level: high
+    grades: [9, 10]
+    budget: 380
+    prerequisites: [S15]
+    msc: ["97G"]
+    status: planned
+  - code: S17
+    title: Functions and Graphs
+    slug: functions-and-graphs
+    shelf: S
+    level: high
+    grades: [10, 11]
+    budget: 340
+    prerequisites: [S15]
+    msc: ["97H", "97I"]
+    status: planned
+  - code: S18
+    title: Exponentials and Logarithms
+    slug: exponentials-and-logarithms
+    shelf: S
+    level: high
+    grades: [10, 11]
+    budget: 280
+    prerequisites: [S17]
+    msc: ["97I"]
+    status: planned
+  - code: S19
+    title: Trigonometry
+    slug: trigonometry
+    shelf: S
+    level: high
+    grades: [10, 11]
+    budget: 340
+    prerequisites: [S16, S17]
+    msc: ["97G", "97I"]
+    status: planned
+  - code: S20
+    title: Sequences and Series
+    slug: sequences-and-series
+    shelf: S
+    level: high
+    grades: [11]
+    budget: 280
+    prerequisites: [S18]
+    msc: ["97I"]
+    status: planned
+  - code: S21
+    title: Counting and Probability
+    slug: counting-and-probability
+    shelf: S
+    level: high
+    grades: [11, 12]
+    budget: 320
+    prerequisites: [S20]
+    msc: ["97K"]
+    status: planned
+  - code: S22
+    title: Statistics
+    slug: statistics
+    shelf: S
+    level: high
+    grades: [11, 12]
+    budget: 300
+    prerequisites: [S21]
+    msc: ["97K"]
+    status: planned
+  - code: S23
+    title: Vectors and Complex Numbers
+    slug: vectors-and-complex-numbers
+    shelf: S
+    level: high
+    grades: [11, 12]
+    budget: 320
+    prerequisites: [S19, S20]
+    msc: ["97G", "97H"]
+    status: planned
+  - code: S24
+    title: Precalculus
+    slug: precalculus
+    shelf: S
+    level: high
+    grades: [12]
+    budget: 340
+    prerequisites: [S21, S23]
+    msc: ["97I", "97G"]
+    status: planned
+  - code: F1
+    title: Proofs
+    slug: proofs
+    shelf: F
+    level: undergraduate
+    year: 1
+    budget: 350
+    prerequisites: [S24]
+    msc: ["03B", "03E"]
+    status: planned
+  - code: F2
+    title: Logic
+    slug: logic
+    shelf: F
+    level: undergraduate
+    year: 2
+    budget: 400
+    prerequisites: [F1]
+    msc: ["03B", "03C"]
+    status: planned
+  - code: F3
+    title: Set Theory
+    slug: set-theory
+    shelf: F
+    level: undergraduate
+    year: 2
+    budget: 350
+    prerequisites: [F1]
+    msc: ["03E"]
+    status: planned
+  - code: F4
+    title: Formal Mathematics
+    slug: formal-mathematics
+    shelf: F
+    level: undergraduate
+    year: 2
+    budget: 350
+    prerequisites: [F1, A1]
+    msc: ["03B", "68V"]
+    status: planned
+  - code: F5
+    title: Computability
+    slug: computability
+    shelf: F
+    level: undergraduate
+    year: 3
+    budget: 400
+    prerequisites: [F2]
+    msc: ["03D", "68Q"]
+    status: planned
+  - code: F6
+    title: Category Theory
+    slug: category-theory
+    shelf: F
+    level: undergraduate
+    year: 3
+    budget: 450
+    prerequisites: [A4, G1]
+    msc: ["18A", "18C", "18E"]
+    status: planned
+  - code: F7
+    title: Type Theory
+    slug: type-theory
+    shelf: F
+    level: undergraduate
+    year: 3
+    budget: 400
+    prerequisites: [F2, F4]
+    msc: ["03B", "68N"]
+    status: planned
+  - code: F8
+    title: Model Theory
+    slug: model-theory
+    shelf: F
+    level: graduate
+    budget: 450
+    prerequisites: [F2, F3, A5]
+    msc: ["03C"]
+    status: planned
+  - code: F9
+    title: Forcing
+    slug: forcing
+    shelf: F
+    level: graduate
+    budget: 400
+    prerequisites: [F2, F3, G1]
+    msc: ["03E"]
+    status: planned
+  - code: F10
+    title: Topos Theory
+    slug: topos-theory
+    shelf: F
+    level: graduate
+    budget: 400
+    prerequisites: [F2, F3, F6]
+    msc: ["18B", "18F", "03G"]
+    status: planned
+  - code: F11
+    title: Homotopy Type Theory
+    slug: homotopy-type-theory
+    shelf: F
+    level: graduate
+    budget: 450
+    prerequisites: [F7, G5]
+    msc: ["03B", "55U"]
+    status: planned
+  - code: F12
+    title: History of Mathematics
+    slug: history-of-mathematics
+    shelf: F
+    level: graduate
+    budget: 450
+    prerequisites: [A5, N5, G2]
+    msc: ["01A"]
+    status: planned
+  - code: F13
+    title: Proof Theory
+    slug: proof-theory
+    shelf: F
+    level: graduate
+    budget: 450
+    prerequisites: [F3, F5, F7]
+    msc: ["03F"]
+    status: planned
+  - code: F14
+    title: Monoidal Categories
+    slug: monoidal-categories
+    shelf: F
+    level: graduate
+    budget: 400
+    prerequisites: [F6, A8]
+    msc: ["18M", "18D", "16T"]
+    status: planned
+  - code: F15
+    title: History of Modern Mathematics
+    slug: history-of-modern-mathematics
+    shelf: F
+    level: research
+    budget: 400
+    prerequisites: [F12, F3, F5, F6]
+    msc: ["01A"]
+    status: planned
+  - code: F16
+    title: Large Cardinals and Inner Models
+    slug: large-cardinals
+    shelf: F
+    level: research
+    budget: 450
+    prerequisites: [F9]
+    msc: ["03E"]
+    status: planned
+  - code: F17
+    title: Descriptive Set Theory and Borel Combinatorics
+    slug: borel-combinatorics
+    shelf: F
+    level: research
+    budget: 400
+    prerequisites: [F9, D3, N16]
+    msc: ["03E", "05C", "37A"]
+    status: planned
+  - code: F18
+    title: O-Minimality and Diophantine Geometry
+    slug: o-minimality
+    shelf: F
+    level: research
+    budget: 400
+    prerequisites: [F8, G7, T7]
+    msc: ["03C", "11G", "14G"]
+    status: planned
+  - code: F19
+    title: Stability and Neostability
+    slug: neostability
+    shelf: F
+    level: research
+    budget: 400
+    prerequisites: [F8, D7]
+    msc: ["03C", "05C", "11B"]
+    status: planned
+  - code: F20
+    title: Reverse Mathematics
+    slug: reverse-mathematics
+    shelf: F
+    level: research
+    budget: 400
+    prerequisites: [F13, G1]
+    msc: ["03B", "03D", "03F"]
+    status: planned
+  - code: F21
+    title: Algorithmic Randomness
+    slug: algorithmic-randomness
+    shelf: F
+    level: research
+    budget: 350
+    prerequisites: [F5, P3]
+    msc: ["03D", "68Q", "28A"]
+    status: planned
+  - code: F22
+    title: Proof Mining
+    slug: proof-mining
+    shelf: F
+    level: research
+    budget: 350
+    prerequisites: [F13, N7]
+    msc: ["03F", "47H"]
+    status: planned
+  - code: F23
+    title: Univalent Foundations
+    slug: univalent-foundations
+    shelf: F
+    level: research
+    budget: 400
+    prerequisites: [F10, F11, G10]
+    msc: ["03B", "18N", "55U"]
+    status: planned
+  - code: F24
+    title: Large-Scale Formalization
+    slug: large-scale-formalization
+    shelf: F
+    level: research
+    budget: 400
+    prerequisites: [F7, A10]
+    msc: ["03B", "68V"]
+    status: planned
+  - code: F25
+    title: Tensor Categories
+    slug: tensor-categories
+    shelf: F
+    level: research
+    budget: 400
+    prerequisites: [F14, A9]
+    msc: ["18M", "16T", "17B"]
+    status: planned
+  - code: A1
+    title: Linear Algebra
+    slug: linear-algebra
+    shelf: A
+    level: undergraduate
+    year: 1
+    budget: 500
+    prerequisites: [S24]
+    msc: ["15A"]
+    status: planned
+  - code: A2
+    title: Advanced Linear Algebra
+    slug: advanced-linear-algebra
+    shelf: A
+    level: undergraduate
+    year: 1
+    budget: 450
+    prerequisites: [A1, N1]
+    msc: ["15A"]
+    status: planned
+  - code: A3
+    title: Groups
+    slug: groups
+    shelf: A
+    level: undergraduate
+    year: 2
+    budget: 400
+    prerequisites: [F1, A1]
+    msc: ["20A", "20D", "20E", "20F", "20K"]
+    status: planned
+  - code: A4
+    title: Rings
+    slug: rings
+    shelf: A
+    level: undergraduate
+    year: 2
+    budget: 400
+    prerequisites: [A3]
+    msc: ["13A", "13C", "13F"]
+    status: planned
+  - code: A5
+    title: Galois Theory
+    slug: galois-theory
+    shelf: A
+    level: undergraduate
+    year: 3
+    budget: 400
+    prerequisites: [A4]
+    msc: ["12F", "12E"]
+    status: planned
+  - code: A6
+    title: Modules
+    slug: modules
+    shelf: A
+    level: undergraduate
+    year: 3
+    budget: 400
+    prerequisites: [A2, A4]
+    msc: ["16D", "16K", "16N", "15A"]
+    status: planned
+  - code: A7
+    title: Commutative Algebra
+    slug: commutative-algebra
+    shelf: A
+    level: undergraduate
+    year: 4
+    budget: 450
+    prerequisites: [A5, A6]
+    msc: ["13A", "13B", "13C", "13E", "13H", "13P"]
+    status: planned
+  - code: A8
+    title: Representations of Finite Groups
+    slug: representations-of-finite-groups
+    shelf: A
+    level: undergraduate
+    year: 3
+    budget: 350
+    prerequisites: [A6]
+    msc: ["20C"]
+    status: planned
+  - code: A9
+    title: Lie Algebras
+    slug: lie-algebras
+    shelf: A
+    level: undergraduate
+    year: 4
+    budget: 450
+    prerequisites: [A6]
+    msc: ["17B"]
+    status: planned
+  - code: A10
+    title: Homological Algebra
+    slug: homological-algebra
+    shelf: A
+    level: graduate
+    budget: 450
+    prerequisites: [A6, F6]
+    msc: ["18G", "20J", "13D", "18E"]
+    status: planned
+  - code: A11
+    title: Algebraic Groups
+    slug: algebraic-groups
+    shelf: A
+    level: graduate
+    budget: 450
+    prerequisites: [A9, A10, G7]
+    msc: ["20G", "14L"]
+    status: planned
+  - code: A12
+    title: Geometric Representation Theory
+    slug: geometric-representation-theory
+    shelf: A
+    level: research
+    budget: 450
+    prerequisites: [A11, G14]
+    msc: ["22E", "17B", "20G", "14M"]
+    status: planned
+  - code: A13
+    title: Algebraic K-Theory
+    slug: algebraic-k-theory
+    shelf: A
+    level: graduate
+    budget: 450
+    prerequisites: [A7, G10]
+    msc: ["19A", "19B", "19C", "19D"]
+    status: planned
+  - code: A14
+    title: Lattices and Universal Algebra
+    slug: lattices-universal-algebra
+    shelf: A
+    level: graduate
+    budget: 400
+    prerequisites: [A4, F2, G1]
+    msc: ["06B", "06D", "06E", "06F", "08A", "08B"]
+    status: planned
+  - code: A15
+    title: Finite Group Theory
+    slug: finite-group-theory
+    shelf: A
+    level: graduate
+    budget: 400
+    prerequisites: [A8]
+    msc: ["20D", "20E", "20B"]
+    status: planned
+  - code: A16
+    title: Cohen-Macaulay Rings
+    slug: cohen-macaulay-rings
+    shelf: A
+    level: graduate
+    budget: 400
+    prerequisites: [A7, A10]
+    msc: ["13D", "13H", "13C"]
+    status: planned
+  - code: A17
+    title: Matrix Analysis
+    slug: matrix-analysis
+    shelf: A
+    level: graduate
+    budget: 400
+    prerequisites: [A2, N3]
+    msc: ["15A", "15B", "47A"]
+    status: planned
+  - code: A18
+    title: Noncommutative Rings
+    slug: noncommutative-rings
+    shelf: A
+    level: graduate
+    budget: 400
+    prerequisites: [A6]
+    msc: ["16P", "16N", "16R", "16S", "16K"]
+    status: planned
+  - code: A19
+    title: Quiver Representations
+    slug: quiver-representations
+    shelf: A
+    level: graduate
+    budget: 400
+    prerequisites: [A9, A10]
+    msc: ["16G", "16E"]
+    status: planned
+  - code: A20
+    title: Kac-Moody Algebras
+    slug: kac-moody-algebras
+    shelf: A
+    level: graduate
+    budget: 400
+    prerequisites: [A9]
+    msc: ["17B"]
+    status: planned
+  - code: A21
+    title: Representations of p-adic Groups
+    slug: representations-of-p-adic-groups
+    shelf: A
+    level: graduate
+    budget: 450
+    prerequisites: [A11, T5]
+    msc: ["22E", "20G", "11F"]
+    status: planned
+  - code: A22
+    title: Constraint Satisfaction
+    slug: constraint-satisfaction
+    shelf: A
+    level: research
+    budget: 400
+    prerequisites: [A14, D14]
+    msc: ["08A", "08B", "06B", "68Q"]
+    status: planned
+  - code: A23
+    title: Orderable Groups
+    slug: orderable-groups
+    shelf: A
+    level: research
+    budget: 300
+    prerequisites: [G18, N10]
+    msc: ["06F", "20F", "57K", "37E"]
+    status: planned
+  - code: A24
+    title: Asymptotic Group Theory
+    slug: asymptotic-group-theory
+    shelf: A
+    level: research
+    budget: 400
+    prerequisites: [A15, D8]
+    msc: ["20P", "20D", "20F"]
+    status: planned
+  - code: A25
+    title: Hyperbolic and Cubulated Groups
+    slug: hyperbolic-cubulated-groups
+    shelf: A
+    level: research
+    budget: 450
+    prerequisites: [G17]
+    msc: ["20F", "20E", "57M", "57K"]
+    status: planned
+  - code: A26
+    title: Representations of Finite Groups of Lie Type
+    slug: finite-groups-of-lie-type
+    shelf: A
+    level: research
+    budget: 450
+    prerequisites: [A11, A15, G19]
+    msc: ["20C", "20G"]
+    status: planned
+  - code: A27
+    title: The Homological Conjectures
+    slug: homological-conjectures
+    shelf: A
+    level: research
+    budget: 400
+    prerequisites: [A16, T14]
+    msc: ["13D", "13A", "13H"]
+    status: planned
+  - code: A28
+    title: Tensor Rank
+    slug: tensor-rank
+    shelf: A
+    level: research
+    budget: 350
+    prerequisites: [A9, G7, D14]
+    msc: ["15A", "68Q", "14N"]
+    status: planned
+  - code: A29
+    title: Noncommutative Projective Geometry
+    slug: noncommutative-projective-geometry
+    shelf: A
+    level: research
+    budget: 400
+    prerequisites: [A18, G14]
+    msc: ["16S", "16E", "14A"]
+    status: planned
+  - code: A30
+    title: Cluster Algebras
+    slug: cluster-algebras
+    shelf: A
+    level: research
+    budget: 400
+    prerequisites: [A19, G7]
+    msc: ["13F", "16G", "05E"]
+    status: planned
+  - code: A31
+    title: Quantum Groups
+    slug: quantum-groups
+    shelf: A
+    level: research
+    budget: 450
+    prerequisites: [A11, A20]
+    msc: ["17B", "16T", "20G"]
+    status: planned
+  - code: A32
+    title: Derived Categories
+    slug: derived-categories
+    shelf: A
+    level: research
+    budget: 400
+    prerequisites: [G14]
+    msc: ["18G", "14F", "16E"]
+    status: planned
+  - code: A33
+    title: Trace Methods
+    slug: trace-methods
+    shelf: A
+    level: research
+    budget: 400
+    prerequisites: [A13, X1]
+    msc: ["19D", "19E", "55P"]
+    status: planned
+  - code: N1
+    title: Calculus
+    slug: calculus
+    shelf: N
+    level: undergraduate
+    year: 1
+    budget: 550
+    prerequisites: [F1]
+    msc: ["26A", "40A"]
+    status: planned
+  - code: N2
+    title: Multivariable Calculus
+    slug: multivariable-calculus
+    shelf: N
+    level: undergraduate
+    year: 1
+    budget: 500
+    prerequisites: [N1, A1]
+    msc: ["26B", "58A"]
+    status: planned
+  - code: N3
+    title: Real Analysis
+    slug: real-analysis
+    shelf: N
+    level: undergraduate
+    year: 2
+    budget: 450
+    prerequisites: [N1]
+    msc: ["26A", "54E", "46B"]
+    status: planned
+  - code: N4
+    title: Ordinary Differential Equations
+    slug: ordinary-differential-equations
+    shelf: N
+    level: undergraduate
+    year: 2
+    budget: 400
+    prerequisites: [N2, N3, A2]
+    msc: ["34A", "34B", "34C", "34D"]
+    status: planned
+  - code: N5
+    title: Complex Analysis
+    slug: complex-analysis
+    shelf: N
+    level: undergraduate
+    year: 2
+    budget: 450
+    prerequisites: [N2, N3]
+    msc: ["30A", "30B", "30C", "30D", "30E"]
+    status: planned
+  - code: N6
+    title: Measure
+    slug: measure
+    shelf: N
+    level: undergraduate
+    year: 3
+    budget: 450
+    prerequisites: [N2, G1]
+    msc: ["28A", "26A"]
+    status: planned
+  - code: N7
+    title: Functional Analysis
+    slug: functional-analysis
+    shelf: N
+    level: undergraduate
+    year: 3
+    budget: 450
+    prerequisites: [N6, A2]
+    msc: ["46A", "46B", "46C", "47A"]
+    status: planned
+  - code: N8
+    title: Fourier Analysis
+    slug: fourier-analysis
+    shelf: N
+    level: undergraduate
+    year: 4
+    budget: 400
+    prerequisites: [N5, N7]
+    msc: ["42A", "42B", "43A"]
+    status: planned
+  - code: N9
+    title: Partial Differential Equations
+    slug: partial-differential-equations
+    shelf: N
+    level: undergraduate
+    year: 4
+    budget: 450
+    prerequisites: [N4, N8]
+    msc: ["35A", "35J", "35K", "35L", "35F"]
+    status: planned
+  - code: N10
+    title: Dynamical Systems
+    slug: dynamical-systems
+    shelf: N
+    level: undergraduate
+    year: 3
+    budget: 400
+    prerequisites: [N4, G1]
+    msc: ["37B", "37C", "37E", "37G"]
+    status: planned
+  - code: N11
+    title: Elliptic Equations
+    slug: elliptic-equations
+    shelf: N
+    level: graduate
+    budget: 450
+    prerequisites: [N9]
+    msc: ["35J", "35B", "46E"]
+    status: planned
+  - code: N12
+    title: Spectral Theory
+    slug: spectral-theory
+    shelf: N
+    level: graduate
+    budget: 400
+    prerequisites: [N8]
+    msc: ["47A", "47B", "81Q", "35P"]
+    status: planned
+  - code: N13
+    title: Harmonic Analysis
+    slug: harmonic-analysis
+    shelf: N
+    level: graduate
+    budget: 450
+    prerequisites: [N8]
+    msc: ["42B", "42A"]
+    status: planned
+  - code: N14
+    title: Operator Algebras
+    slug: operator-algebras
+    shelf: N
+    level: graduate
+    budget: 450
+    prerequisites: [N12]
+    msc: ["46L"]
+    status: planned
+  - code: N15
+    title: Several Complex Variables
+    slug: several-complex-variables
+    shelf: N
+    level: graduate
+    budget: 400
+    prerequisites: [N5, N7, G4]
+    msc: ["32A", "32D", "32E", "32T", "32W"]
+    status: planned
+  - code: N16
+    title: Ergodic Theory
+    slug: ergodic-theory
+    shelf: N
+    level: graduate
+    budget: 400
+    prerequisites: [N10, N7, P3]
+    msc: ["37A", "28D"]
+    status: planned
+  - code: N17
+    title: Calculus of Variations
+    slug: calculus-of-variations
+    shelf: N
+    level: graduate
+    budget: 400
+    prerequisites: [N11]
+    msc: ["49J", "49K", "49L"]
+    status: planned
+  - code: N18
+    title: Nonlinear Dispersive and Wave Equations
+    slug: nonlinear-dispersive-wave-equations
+    shelf: N
+    level: research
+    budget: 450
+    prerequisites: [N22]
+    msc: ["35Q", "35L", "35B", "37K"]
+    status: planned
+  - code: N19
+    title: Microlocal Analysis
+    slug: microlocal-analysis
+    shelf: N
+    level: graduate
+    budget: 400
+    prerequisites: [N11, N13, G4]
+    msc: ["35S", "58J"]
+    status: planned
+  - code: N20
+    title: Geometric Measure Theory
+    slug: geometric-measure-theory
+    shelf: N
+    level: graduate
+    budget: 400
+    prerequisites: [N7, G4]
+    msc: ["28A", "26B", "49Q"]
+    status: planned
+  - code: N21
+    title: Optimal Transport
+    slug: optimal-transport
+    shelf: N
+    level: research
+    budget: 400
+    prerequisites: [N17, P3, G8]
+    msc: ["49Q", "35Q", "28A", "35J"]
+    status: planned
+  - code: N22
+    title: Evolution Equations
+    slug: evolution-equations
+    shelf: N
+    level: graduate
+    budget: 450
+    prerequisites: [N11, N13]
+    msc: ["35K", "35L", "35Q", "47D"]
+    status: planned
+  - code: N23
+    title: Special Functions, Asymptotics and Approximation
+    slug: special-functions-asymptotics-approximation
+    shelf: N
+    level: graduate
+    budget: 450
+    prerequisites: [N4, N8]
+    msc: ["33B", "33C", "40E", "40G", "41A", "44A", "42C"]
+    status: planned
+  - code: N24
+    title: Integral Equations
+    slug: integral-equations
+    shelf: N
+    level: graduate
+    budget: 400
+    prerequisites: [N8]
+    msc: ["45B", "45D", "45E", "47B", "47A", "30E"]
+    status: planned
+  - code: N25
+    title: Differential and Difference Equations in the Complex Domain
+    slug: differential-difference-equations-complex-domain
+    shelf: N
+    level: graduate
+    budget: 400
+    prerequisites: [N23, N24, G5]
+    msc: ["34M", "34E", "39A", "33E"]
+    status: planned
+  - code: N26
+    title: Abstract Harmonic Analysis
+    slug: abstract-harmonic-analysis
+    shelf: N
+    level: graduate
+    budget: 400
+    prerequisites: [N14, G12]
+    msc: ["43A", "22D", "22E"]
+    status: planned
+  - code: N27
+    title: Smooth Dynamical Systems
+    slug: smooth-dynamical-systems
+    shelf: N
+    level: graduate
+    budget: 450
+    prerequisites: [N16, G4]
+    msc: ["37C", "37D", "37E", "34C", "34D"]
+    status: planned
+  - code: N28
+    title: Index Theory
+    slug: index-theory
+    shelf: N
+    level: graduate
+    budget: 400
+    prerequisites: [N19, G11]
+    msc: ["58J", "19K"]
+    status: planned
+  - code: N29
+    title: Geometric Function Theory
+    slug: geometric-function-theory
+    shelf: N
+    level: graduate
+    budget: 450
+    prerequisites: [N13]
+    msc: ["30C", "30D", "31A", "31B"]
+    status: planned
+  - code: N30
+    title: Mathematical Fluid Dynamics
+    slug: mathematical-fluid-dynamics
+    shelf: N
+    level: research
+    budget: 450
+    prerequisites: [N22]
+    msc: ["35Q", "76D", "76B"]
+    status: planned
+  - code: N31
+    title: Kinetic Theory
+    slug: kinetic-theory
+    shelf: N
+    level: research
+    budget: 400
+    prerequisites: [N22, P3]
+    msc: ["35Q", "82C", "76P"]
+    status: planned
+  - code: N32
+    title: Nonlinear Elliptic and Parabolic Regularity
+    slug: nonlinear-elliptic-parabolic-regularity
+    shelf: N
+    level: research
+    budget: 400
+    prerequisites: [N13, N17]
+    msc: ["35J", "35K", "35B", "35R"]
+    status: planned
+  - code: N33
+    title: Free Boundary Problems
+    slug: free-boundary-problems
+    shelf: N
+    level: research
+    budget: 400
+    prerequisites: [N20, N32]
+    msc: ["35R", "35J", "49Q"]
+    status: planned
+  - code: N34
+    title: Minimal Surfaces and Min-Max Theory
+    slug: minimal-surfaces-min-max
+    shelf: N
+    level: research
+    budget: 400
+    prerequisites: [N17, N20, G8]
+    msc: ["49Q", "53A", "53C", "28A"]
+    status: planned
+  - code: N35
+    title: Mean Field Games
+    slug: mean-field-games
+    shelf: N
+    level: research
+    budget: 400
+    prerequisites: [N21, P6]
+    msc: ["49N", "35Q", "91A"]
+    status: planned
+  - code: N36
+    title: Restriction, Kakeya and Decoupling
+    slug: restriction-kakeya-decoupling
+    shelf: N
+    level: research
+    budget: 450
+    prerequisites: [N13]
+    msc: ["42B", "28A", "11L"]
+    status: planned
+  - code: N37
+    title: Pointwise Convergence and Time-Frequency Analysis
+    slug: pointwise-convergence-time-frequency
+    shelf: N
+    level: research
+    budget: 400
+    prerequisites: [N13, N16]
+    msc: ["42A", "42B", "37A", "40A"]
+    status: planned
+  - code: N38
+    title: "Painlevé Equations and Riemann-Hilbert Problems"
+    slug: painleve-riemann-hilbert
+    shelf: N
+    level: research
+    budget: 400
+    prerequisites: [N25]
+    msc: ["33E", "34M", "30E", "45E", "41A", "42C", "33C"]
+    status: planned
+  - code: N39
+    title: Rational Approximation
+    slug: rational-approximation
+    shelf: N
+    level: research
+    budget: 350
+    prerequisites: [N23, N29]
+    msc: ["41A", "30E", "31A", "65D"]
+    status: planned
+  - code: N40
+    title: Inverse Problems
+    slug: inverse-problems
+    shelf: N
+    level: research
+    budget: 400
+    prerequisites: [N19, N24]
+    msc: ["35R", "44A", "45Q", "53C"]
+    status: planned
+  - code: N41
+    title: Holomorphic Dynamics
+    slug: holomorphic-dynamics
+    shelf: N
+    level: research
+    budget: 400
+    prerequisites: [N10, N29]
+    msc: ["37F", "30D", "30C"]
+    status: planned
+  - code: N42
+    title: Smooth Ergodic Theory and Rigidity
+    slug: smooth-ergodic-theory-rigidity
+    shelf: N
+    level: research
+    budget: 400
+    prerequisites: [N27, G12]
+    msc: ["37D", "37C", "37A", "22E"]
+    status: planned
+  - code: N43
+    title: Ergodic Ramsey Theory
+    slug: ergodic-ramsey-theory
+    shelf: N
+    level: research
+    budget: 400
+    prerequisites: [N16]
+    msc: ["37A", "11B", "05D"]
+    status: planned
+  - code: N44
+    title: "Classification of C*-Algebras"
+    slug: classification-c-star-algebras
+    shelf: N
+    level: research
+    budget: 400
+    prerequisites: [N14]
+    msc: ["46L", "19K"]
+    status: planned
+  - code: N45
+    title: Von Neumann Algebras and Rigidity
+    slug: von-neumann-algebras-rigidity
+    shelf: N
+    level: research
+    budget: 400
+    prerequisites: [N14, N16]
+    msc: ["46L", "37A"]
+    status: planned
+  - code: N46
+    title: Asymptotic Geometric Analysis
+    slug: asymptotic-geometric-analysis
+    shelf: N
+    level: research
+    budget: 400
+    prerequisites: [P8, N20]
+    msc: ["46B", "52A", "26D", "39B"]
+    status: planned
+  - code: N47
+    title: "Random and Quasi-Periodic Schrödinger Operators"
+    slug: random-quasi-periodic-schrodinger
+    shelf: N
+    level: research
+    budget: 400
+    prerequisites: [N12, N16]
+    msc: ["35J", "47B", "81Q", "82B"]
+    status: planned
+  - code: N48
+    title: Quantum Chaos and Scattering Resonances
+    slug: quantum-chaos-scattering-resonances
+    shelf: N
+    level: research
+    budget: 400
+    prerequisites: [N19, N27]
+    msc: ["58J", "81Q", "35P", "37D"]
+    status: planned
+  - code: N49
+    title: Noncommutative Geometry
+    slug: noncommutative-geometry
+    shelf: N
+    level: research
+    budget: 400
+    prerequisites: [N14, N28]
+    msc: ["58B", "46L", "19K"]
+    status: planned
+  - code: N50
+    title: "Pluripotential Theory and Complex Monge-Ampère Equations"
+    slug: pluripotential-theory-complex-monge-ampere
+    shelf: N
+    level: research
+    budget: 400
+    prerequisites: [N15, G15]
+    msc: ["32U", "32W", "32Q", "35J"]
+    status: planned
+  - code: N51
+    title: Amenability and Property (T)
+    slug: amenability-property-t
+    shelf: N
+    level: research
+    budget: 350
+    prerequisites: [N26]
+    msc: ["43A", "22D", "46L", "20F"]
+    status: planned
+  - code: N52
+    title: Harmonic Measure and Rectifiability
+    slug: harmonic-measure-rectifiability
+    shelf: N
+    level: research
+    budget: 400
+    prerequisites: [N20, N29]
+    msc: ["31B", "28A", "42B", "30C"]
+    status: planned
+  - code: G1
+    title: Topology
+    slug: topology
+    shelf: G
+    level: undergraduate
+    year: 2
+    budget: 400
+    prerequisites: [N3]
+    msc: ["54A", "54B", "54C", "54D", "54E"]
+    status: planned
+  - code: G2
+    title: Classical Geometry
+    slug: classical-geometry
+    shelf: G
+    level: undergraduate
+    year: 2
+    budget: 350
+    prerequisites: [A3, G24]
+    msc: ["51M", "51N"]
+    status: planned
+  - code: G3
+    title: Curves and Surfaces
+    slug: curves-and-surfaces
+    shelf: G
+    level: undergraduate
+    year: 2
+    budget: 400
+    prerequisites: [N2, A2]
+    msc: ["53A"]
+    status: planned
+  - code: G4
+    title: Manifolds
+    slug: manifolds
+    shelf: G
+    level: undergraduate
+    year: 3
+    budget: 500
+    prerequisites: [G1, A2]
+    msc: ["58A", "57R"]
+    status: planned
+  - code: G5
+    title: Algebraic Topology
+    slug: algebraic-topology
+    shelf: G
+    level: undergraduate
+    year: 3
+    budget: 500
+    prerequisites: [G1, A4]
+    msc: ["55N", "55M", "55Q", "57M"]
+    status: planned
+  - code: G6
+    title: Riemann Surfaces
+    slug: riemann-surfaces
+    shelf: G
+    level: undergraduate
+    year: 4
+    budget: 400
+    prerequisites: [N5, G4, G5]
+    msc: ["30F", "14H"]
+    status: planned
+  - code: G7
+    title: Algebraic Varieties
+    slug: algebraic-varieties
+    shelf: G
+    level: undergraduate
+    year: 4
+    budget: 450
+    prerequisites: [A7, G1]
+    msc: ["14A", "14H", "14N"]
+    status: planned
+  - code: G8
+    title: Riemannian Geometry
+    slug: riemannian-geometry
+    shelf: G
+    level: graduate
+    budget: 450
+    prerequisites: [G3, G4]
+    msc: ["53C"]
+    status: planned
+  - code: G9
+    title: Differential Topology
+    slug: differential-topology
+    shelf: G
+    level: graduate
+    budget: 400
+    prerequisites: [G4, G5]
+    msc: ["57R", "58E"]
+    status: planned
+  - code: G10
+    title: Homotopy Theory
+    slug: homotopy-theory
+    shelf: G
+    level: graduate
+    budget: 450
+    prerequisites: [G5, A10]
+    msc: ["55P", "55Q", "55S", "55T", "55U"]
+    status: planned
+  - code: G11
+    title: Characteristic Classes
+    slug: characteristic-classes
+    shelf: G
+    level: graduate
+    budget: 400
+    prerequisites: [G5, G8]
+    msc: ["55R", "57R", "19L"]
+    status: planned
+  - code: G12
+    title: Lie Groups
+    slug: lie-groups
+    shelf: G
+    level: graduate
+    budget: 450
+    prerequisites: [G4, A9]
+    msc: ["22E", "22C", "17B"]
+    status: planned
+  - code: G13
+    title: Schemes
+    slug: schemes
+    shelf: G
+    level: graduate
+    budget: 500
+    prerequisites: [G7, F6]
+    msc: ["14A"]
+    status: planned
+  - code: G14
+    title: Cohomology of Schemes
+    slug: cohomology-of-schemes
+    shelf: G
+    level: graduate
+    budget: 450
+    prerequisites: [G13, A10]
+    msc: ["14F", "14C"]
+    status: planned
+  - code: G15
+    title: Complex Geometry
+    slug: complex-geometry
+    shelf: G
+    level: graduate
+    budget: 450
+    prerequisites: [G6, G11, N11]
+    msc: ["32Q", "53C", "14C", "58A"]
+    status: planned
+  - code: G16
+    title: Symplectic Geometry
+    slug: symplectic-geometry
+    shelf: G
+    level: graduate
+    budget: 450
+    prerequisites: [G4, G5]
+    msc: ["53D", "37J"]
+    status: planned
+  - code: G17
+    title: Geometric Group Theory
+    slug: geometric-group-theory
+    shelf: G
+    level: graduate
+    budget: 400
+    prerequisites: [G5]
+    msc: ["20F", "57M"]
+    status: planned
+  - code: G18
+    title: Low-Dimensional Topology
+    slug: low-dimensional-topology
+    shelf: G
+    level: graduate
+    budget: 450
+    prerequisites: [G9, G17]
+    msc: ["57K", "57M"]
+    status: planned
+  - code: G19
+    title: "Étale Cohomology"
+    slug: etale-cohomology
+    shelf: G
+    level: graduate
+    budget: 450
+    prerequisites: [G14]
+    msc: ["14F"]
+    status: planned
+  - code: G20
+    title: Geometric Flows
+    slug: geometric-flows
+    shelf: G
+    level: research
+    budget: 450
+    prerequisites: [G8, N11]
+    msc: ["53E", "53C", "35K"]
+    status: planned
+  - code: G21
+    title: Gauge Theory
+    slug: gauge-theory
+    shelf: G
+    level: research
+    budget: 450
+    prerequisites: [G11, G18, N11]
+    msc: ["57K", "58D", "53C", "57R"]
+    status: planned
+  - code: G22
+    title: Birational Geometry
+    slug: birational-geometry
+    shelf: G
+    level: research
+    budget: 400
+    prerequisites: [G14, G15]
+    msc: ["14E", "14J"]
+    status: planned
+  - code: G23
+    title: Stacks and Moduli
+    slug: stacks-and-moduli
+    shelf: G
+    level: research
+    budget: 450
+    prerequisites: [G14, A11]
+    msc: ["14D", "14H", "14L"]
+    status: planned
+  - code: G24
+    title: Olympiad Geometry
+    slug: olympiad-geometry
+    shelf: G
+    level: high
+    grades: [10, 11, 12]
+    budget: 350
+    prerequisites: [S24]
+    msc: ["51M", "51N"]
+    status: planned
+  - code: G25
+    title: Incidence Geometry and Buildings
+    slug: incidence-geometry-and-buildings
+    shelf: G
+    level: graduate
+    budget: 400
+    prerequisites: [G2, A7]
+    msc: ["51A", "51E", "20E"]
+    status: planned
+  - code: G26
+    title: Convex Geometry
+    slug: convex-geometry
+    shelf: G
+    level: graduate
+    budget: 450
+    prerequisites: [N6]
+    msc: ["52A", "52B"]
+    status: planned
+  - code: G27
+    title: Dimension and Continua
+    slug: dimension-and-continua
+    shelf: G
+    level: graduate
+    budget: 350
+    prerequisites: [G5]
+    msc: ["54F", "54D"]
+    status: planned
+  - code: G28
+    title: Surgery Theory
+    slug: surgery-theory
+    shelf: G
+    level: graduate
+    budget: 400
+    prerequisites: [G9, G10, G11]
+    msc: ["57R", "19J"]
+    status: planned
+  - code: G29
+    title: Singularities
+    slug: singularities
+    shelf: G
+    level: graduate
+    budget: 400
+    prerequisites: [G7, G9, N15]
+    msc: ["58K", "32S", "14B"]
+    status: planned
+  - code: G30
+    title: Lattices and Rigidity
+    slug: lattices-and-rigidity
+    shelf: G
+    level: research
+    budget: 450
+    prerequisites: [G8, G17, A11, X8]
+    msc: ["22E", "53C"]
+    status: planned
+  - code: G31
+    title: Hyperbolic 3-Manifolds
+    slug: hyperbolic-3-manifolds
+    shelf: G
+    level: research
+    budget: 450
+    prerequisites: [G6, G18]
+    msc: ["57K", "30F", "51M", "20F"]
+    status: planned
+  - code: G32
+    title: Knot Homology
+    slug: knot-homology
+    shelf: G
+    level: research
+    budget: 400
+    prerequisites: [G21, A10]
+    msc: ["57K"]
+    status: planned
+  - code: G33
+    title: Diffeomorphism Groups
+    slug: diffeomorphism-groups
+    shelf: G
+    level: research
+    budget: 400
+    prerequisites: [G17, G28]
+    msc: ["57R", "57S", "55R"]
+    status: planned
+  - code: G34
+    title: Homotopy Groups of Spheres
+    slug: homotopy-groups-of-spheres
+    shelf: G
+    level: research
+    budget: 450
+    prerequisites: [G10, G11]
+    msc: ["55Q", "55T"]
+    status: planned
+  - code: G35
+    title: Equivariant Homotopy Theory
+    slug: equivariant-homotopy-theory
+    shelf: G
+    level: research
+    budget: 400
+    prerequisites: [G34]
+    msc: ["55P", "55N", "55Q"]
+    status: planned
+  - code: G36
+    title: Floer Theory
+    slug: floer-theory
+    shelf: G
+    level: research
+    budget: 450
+    prerequisites: [G9, G16, N11]
+    msc: ["53D", "57R", "37J", "58E"]
+    status: planned
+  - code: G37
+    title: Hodge Theory
+    slug: hodge-theory
+    shelf: G
+    level: research
+    budget: 450
+    prerequisites: [G14, G15]
+    msc: ["14D", "14C", "32G"]
+    status: planned
+  - code: G38
+    title: Enumerative Geometry
+    slug: enumerative-geometry
+    shelf: G
+    level: research
+    budget: 400
+    prerequisites: [G23]
+    msc: ["14N", "14D"]
+    status: planned
+  - code: G39
+    title: Tropical Geometry
+    slug: tropical-geometry
+    shelf: G
+    level: research
+    budget: 400
+    prerequisites: [G14, G26]
+    msc: ["14T", "52B"]
+    status: planned
+  - code: G40
+    title: K-Stability
+    slug: k-stability
+    shelf: G
+    level: research
+    budget: 400
+    prerequisites: [G22]
+    msc: ["32Q", "53C", "14J"]
+    status: planned
+  - code: G41
+    title: Comparison Geometry
+    slug: comparison-geometry
+    shelf: G
+    level: research
+    budget: 450
+    prerequisites: [N21]
+    msc: ["53C", "51F"]
+    status: planned
+  - code: G42
+    title: Asymptotic Convex Geometry
+    slug: asymptotic-convex-geometry
+    shelf: G
+    level: research
+    budget: 400
+    prerequisites: [G26, P8]
+    msc: ["52A", "46B", "60D"]
+    status: planned
+  - code: G43
+    title: Set-Theoretic Topology
+    slug: set-theoretic-topology
+    shelf: G
+    level: research
+    budget: 350
+    prerequisites: [F9, G27]
+    msc: ["54A", "54D", "03E"]
+    status: planned
+  - code: G44
+    title: Minimal Surfaces and Scalar Curvature
+    slug: minimal-surfaces-and-scalar-curvature
+    shelf: G
+    level: research
+    budget: 400
+    prerequisites: [G8, N20]
+    msc: ["53A", "53C", "49Q"]
+    status: planned
+  - code: T1
+    title: Elementary Number Theory
+    slug: elementary-number-theory
+    shelf: T
+    level: undergraduate
+    year: 2
+    budget: 350
+    prerequisites: [F1]
+    msc: ["11A", "11D", "11Y"]
+    status: planned
+  - code: T2
+    title: Algebraic Number Theory
+    slug: algebraic-number-theory
+    shelf: T
+    level: undergraduate
+    year: 4
+    budget: 450
+    prerequisites: [T1, A7, N5]
+    msc: ["11R"]
+    status: planned
+  - code: T3
+    title: Analytic Number Theory
+    slug: analytic-number-theory
+    shelf: T
+    level: graduate
+    budget: 450
+    prerequisites: [T1, N5]
+    msc: ["11M", "11N"]
+    status: planned
+  - code: T4
+    title: Elliptic Curves
+    slug: elliptic-curves
+    shelf: T
+    level: undergraduate
+    year: 3
+    budget: 400
+    prerequisites: [T1, A5, N5]
+    msc: ["11G", "14H"]
+    status: planned
+  - code: T5
+    title: Local Fields
+    slug: local-fields
+    shelf: T
+    level: graduate
+    budget: 400
+    prerequisites: [T2, G1]
+    msc: ["11S", "12J"]
+    status: planned
+  - code: T6
+    title: Class Field Theory
+    slug: class-field-theory
+    shelf: T
+    level: graduate
+    budget: 450
+    prerequisites: [T5, A10]
+    msc: ["11R", "11S", "12G"]
+    status: planned
+  - code: T7
+    title: Modular Forms
+    slug: modular-forms
+    shelf: T
+    level: graduate
+    budget: 450
+    prerequisites: [T3, G6]
+    msc: ["11F"]
+    status: planned
+  - code: T8
+    title: Diophantine Approximation
+    slug: diophantine-approximation
+    shelf: T
+    level: graduate
+    budget: 350
+    prerequisites: [T2]
+    msc: ["11J"]
+    status: planned
+  - code: T9
+    title: Sieve Methods
+    slug: sieve-methods
+    shelf: T
+    level: research
+    budget: 400
+    prerequisites: [T3]
+    msc: ["11N"]
+    status: planned
+  - code: T10
+    title: Abelian Varieties
+    slug: abelian-varieties
+    shelf: T
+    level: graduate
+    budget: 400
+    prerequisites: [T4, G14]
+    msc: ["11G", "14K"]
+    status: planned
+  - code: T11
+    title: Automorphic Forms
+    slug: automorphic-forms
+    shelf: T
+    level: graduate
+    budget: 500
+    prerequisites: [T6, T7, G12, N12, A21]
+    msc: ["11F", "22E"]
+    status: planned
+  - code: T12
+    title: Galois Representations
+    slug: galois-representations
+    shelf: T
+    level: research
+    budget: 450
+    prerequisites: [T4, T6, T7, G19]
+    msc: ["11F", "11R"]
+    status: planned
+  - code: T13
+    title: Rational Points
+    slug: rational-points
+    shelf: T
+    level: research
+    budget: 450
+    prerequisites: [T10, T12]
+    msc: ["11G", "14G"]
+    status: planned
+  - code: T14
+    title: p-adic Hodge Theory
+    slug: p-adic-hodge-theory
+    shelf: T
+    level: research
+    budget: 450
+    prerequisites: [T12]
+    msc: ["11S", "14F", "14G"]
+    status: planned
+  - code: T15
+    title: Iwasawa Theory
+    slug: iwasawa-theory
+    shelf: T
+    level: research
+    budget: 400
+    prerequisites: [T12, T16]
+    msc: ["11R", "11G"]
+    status: planned
+  - code: T16
+    title: Arithmetic of Elliptic Curves
+    slug: arithmetic-of-elliptic-curves
+    shelf: T
+    level: graduate
+    budget: 400
+    prerequisites: [T4, T6]
+    msc: ["11G", "14H"]
+    status: planned
+  - code: T17
+    title: Automorphic L-Functions
+    slug: automorphic-l-functions
+    shelf: T
+    level: research
+    budget: 450
+    prerequisites: [T11]
+    msc: ["11F", "11M"]
+    status: planned
+  - code: T18
+    title: The Riemann Zeta Function
+    slug: riemann-zeta-function
+    shelf: T
+    level: research
+    budget: 400
+    prerequisites: [T3, P9]
+    msc: ["11M"]
+    status: planned
+  - code: T19
+    title: The Circle Method
+    slug: circle-method
+    shelf: T
+    level: research
+    budget: 400
+    prerequisites: [T3, N13]
+    msc: ["11P", "11L", "11D"]
+    status: planned
+  - code: T20
+    title: Arithmetic Statistics
+    slug: arithmetic-statistics
+    shelf: T
+    level: research
+    budget: 400
+    prerequisites: [T16, P1]
+    msc: ["11R", "11G", "11H", "12F"]
+    status: planned
+  - code: T21
+    title: Heights and Unlikely Intersections
+    slug: heights-unlikely-intersections
+    shelf: T
+    level: research
+    budget: 400
+    prerequisites: [T8, T10]
+    msc: ["11G", "14G", "11J", "37P"]
+    status: planned
+  - code: T22
+    title: Transcendence and Periods
+    slug: transcendence-and-periods
+    shelf: T
+    level: research
+    budget: 400
+    prerequisites: [T8, G14]
+    msc: ["11J", "11M", "14F"]
+    status: planned
+  - code: D1
+    title: Discrete Mathematics
+    slug: discrete-mathematics
+    shelf: D
+    level: undergraduate
+    year: 1
+    budget: 450
+    prerequisites: [F1]
+    msc: ["05A", "05C", "68R"]
+    status: planned
+  - code: D2
+    title: Combinatorics
+    slug: combinatorics
+    shelf: D
+    level: undergraduate
+    year: 2
+    budget: 400
+    prerequisites: [D1, A1]
+    msc: ["05A", "06A"]
+    status: planned
+  - code: D3
+    title: Graph Theory
+    slug: graph-theory
+    shelf: D
+    level: undergraduate
+    year: 2
+    budget: 400
+    prerequisites: [D1, A1]
+    msc: ["05C"]
+    status: planned
+  - code: D4
+    title: Probabilistic Method
+    slug: probabilistic-method
+    shelf: D
+    level: undergraduate
+    year: 3
+    budget: 400
+    prerequisites: [D3, P3]
+    msc: ["05D", "05C", "60C"]
+    status: planned
+  - code: D5
+    title: Coding Theory
+    slug: coding-theory
+    shelf: D
+    level: undergraduate
+    year: 4
+    budget: 350
+    prerequisites: [D2, A5]
+    msc: ["94B", "05B"]
+    status: planned
+  - code: D6
+    title: Algebraic Combinatorics
+    slug: algebraic-combinatorics
+    shelf: D
+    level: graduate
+    budget: 400
+    prerequisites: [D2, A8]
+    msc: ["05E", "05A", "20C"]
+    status: planned
+  - code: D7
+    title: Extremal Combinatorics
+    slug: extremal-combinatorics
+    shelf: D
+    level: graduate
+    budget: 400
+    prerequisites: [D4]
+    msc: ["05D", "05C"]
+    status: planned
+  - code: D8
+    title: Additive Combinatorics
+    slug: additive-combinatorics
+    shelf: D
+    level: graduate
+    budget: 400
+    prerequisites: [D7, N8, N16, A3, P5]
+    msc: ["11B", "05D", "11P"]
+    status: planned
+  - code: D9
+    title: Boolean Functions
+    slug: boolean-functions
+    shelf: D
+    level: graduate
+    budget: 350
+    prerequisites: [D4]
+    msc: ["06E", "68Q", "60C"]
+    status: planned
+  - code: D10
+    title: Structural Graph Theory
+    slug: structural-graph-theory
+    shelf: D
+    level: research
+    budget: 400
+    prerequisites: [D7, G5]
+    msc: ["05C"]
+    status: planned
+  - code: D11
+    title: Olympiad Combinatorics
+    slug: olympiad-combinatorics
+    shelf: D
+    level: undergraduate
+    year: 1
+    budget: 350
+    prerequisites: [D1]
+    msc: ["05A", "05C", "91A"]
+    status: planned
+  - code: D12
+    title: Algorithms
+    slug: algorithms
+    shelf: D
+    level: undergraduate
+    year: 2
+    budget: 450
+    prerequisites: [P1]
+    msc: ["68W", "68Q", "05C"]
+    status: planned
+  - code: D13
+    title: Posets, Lattices and Matroids
+    slug: posets-lattices-matroids
+    shelf: D
+    level: graduate
+    budget: 400
+    prerequisites: [D2, D3]
+    msc: ["06A", "06B", "06C", "05B", "52C"]
+    status: planned
+  - code: D14
+    title: Computational Complexity
+    slug: computational-complexity
+    shelf: D
+    level: graduate
+    budget: 450
+    prerequisites: [F5, D4, D12]
+    msc: ["68Q", "03D"]
+    status: planned
+  - code: D15
+    title: Randomized Algorithms
+    slug: randomized-algorithms
+    shelf: D
+    level: graduate
+    budget: 400
+    prerequisites: [D4, D12, P4]
+    msc: ["68W", "68Q", "60J"]
+    status: planned
+  - code: D16
+    title: Pseudorandomness
+    slug: pseudorandomness
+    shelf: D
+    level: graduate
+    budget: 400
+    prerequisites: [D5, D14]
+    msc: ["68Q", "05C", "94B"]
+    status: planned
+  - code: D17
+    title: Ramsey Theory
+    slug: ramsey-theory
+    shelf: D
+    level: research
+    budget: 350
+    prerequisites: [D7]
+    msc: ["05D", "05C"]
+    status: planned
+  - code: D18
+    title: Random Graphs
+    slug: random-graphs
+    shelf: D
+    level: research
+    budget: 400
+    prerequisites: [D7, P4]
+    msc: ["05C", "60C", "68Q"]
+    status: planned
+  - code: D19
+    title: Designs and Decompositions
+    slug: designs-and-decompositions
+    shelf: D
+    level: research
+    budget: 350
+    prerequisites: [D5, D7]
+    msc: ["05B", "05C"]
+    status: planned
+  - code: D20
+    title: Linear Extensions and Order Dimension
+    slug: linear-extensions-and-dimension
+    shelf: D
+    level: research
+    budget: 350
+    prerequisites: [D13, D15]
+    msc: ["06A", "05A", "68Q", "52A"]
+    status: planned
+  - code: D21
+    title: Higher-Order Fourier Analysis
+    slug: higher-order-fourier-analysis
+    shelf: D
+    level: research
+    budget: 400
+    prerequisites: [D8]
+    msc: ["11B", "05D", "37A"]
+    status: planned
+  - code: D22
+    title: Spectral Graph Theory and Expanders
+    slug: spectral-graph-theory
+    shelf: D
+    level: research
+    budget: 400
+    prerequisites: [D16]
+    msc: ["05C", "15A", "46L", "68R"]
+    status: planned
+  - code: D23
+    title: Incidence Geometry and the Polynomial Method
+    slug: polynomial-method
+    shelf: D
+    level: research
+    budget: 350
+    prerequisites: [D7, G5]
+    msc: ["52C", "05D", "05B"]
+    status: planned
+  - code: D24
+    title: Circuit and Proof Complexity
+    slug: circuit-and-proof-complexity
+    shelf: D
+    level: research
+    budget: 400
+    prerequisites: [D9, D14]
+    msc: ["68Q", "03F", "94C"]
+    status: planned
+  - code: D25
+    title: Probabilistically Checkable Proofs
+    slug: probabilistically-checkable-proofs
+    shelf: D
+    level: research
+    budget: 400
+    prerequisites: [D9, D16]
+    msc: ["68Q", "68W", "94B"]
+    status: planned
+  - code: D26
+    title: Fine-Grained Complexity
+    slug: fine-grained-complexity
+    shelf: D
+    level: research
+    budget: 350
+    prerequisites: [D14, D15]
+    msc: ["68Q", "68W", "68R"]
+    status: planned
+  - code: P1
+    title: Probability
+    slug: probability
+    shelf: P
+    level: undergraduate
+    year: 1
+    budget: 450
+    prerequisites: [N1, D1]
+    msc: ["60A", "60E", "60F", "60J"]
+    status: planned
+  - code: P2
+    title: Statistics
+    slug: statistics
+    shelf: P
+    level: undergraduate
+    year: 2
+    budget: 450
+    prerequisites: [P1, N2, A2]
+    msc: ["62F", "62J", "62G"]
+    status: planned
+  - code: P3
+    title: Probability Theory
+    slug: probability-theory
+    shelf: P
+    level: undergraduate
+    year: 3
+    budget: 450
+    prerequisites: [P1, N6]
+    msc: ["60A", "60F", "60G"]
+    status: planned
+  - code: P4
+    title: Stochastic Processes
+    slug: stochastic-processes
+    shelf: P
+    level: undergraduate
+    year: 4
+    budget: 450
+    prerequisites: [P3]
+    msc: ["60J", "60G", "60K"]
+    status: planned
+  - code: P5
+    title: Information Theory
+    slug: information-theory
+    shelf: P
+    level: graduate
+    budget: 400
+    prerequisites: [P1, N3]
+    msc: ["94A", "62B"]
+    status: planned
+  - code: P6
+    title: Stochastic Calculus
+    slug: stochastic-calculus
+    shelf: P
+    level: graduate
+    budget: 450
+    prerequisites: [P4, N7]
+    msc: ["60H", "60J"]
+    status: planned
+  - code: P7
+    title: Mathematical Statistics
+    slug: mathematical-statistics
+    shelf: P
+    level: graduate
+    budget: 450
+    prerequisites: [P2, P3]
+    msc: ["62F", "62C", "62G", "62E"]
+    status: planned
+  - code: P8
+    title: High-Dimensional Probability
+    slug: high-dimensional-probability
+    shelf: P
+    level: graduate
+    budget: 400
+    prerequisites: [P3, N7]
+    msc: ["60E", "60B", "60G"]
+    status: planned
+  - code: P9
+    title: Random Matrices
+    slug: random-matrices
+    shelf: P
+    level: research
+    budget: 400
+    prerequisites: [P8, N5]
+    msc: ["60B", "15B", "46L"]
+    status: planned
+  - code: P10
+    title: Percolation and Lattice Models
+    slug: percolation-and-lattice-models
+    shelf: P
+    level: research
+    budget: 400
+    prerequisites: [P4, N5]
+    msc: ["60K", "82B"]
+    status: planned
+  - code: P11
+    title: Stochastic PDE
+    slug: stochastic-pde
+    shelf: P
+    level: research
+    budget: 400
+    prerequisites: [P6, N11]
+    msc: ["60H", "35R"]
+    status: planned
+  - code: P12
+    title: Schramm-Loewner Evolution and Liouville Quantum Gravity
+    slug: sle-and-lqg
+    shelf: P
+    level: research
+    budget: 400
+    prerequisites: [P6, P10]
+    msc: ["60J", "60D", "82B", "30C"]
+    status: planned
+  - code: P13
+    title: Interacting Particles and KPZ Universality
+    slug: kpz-universality
+    shelf: P
+    level: research
+    budget: 400
+    prerequisites: [P4, P9]
+    msc: ["60K", "82C", "60B"]
+    status: planned
+  - code: P14
+    title: Mixing Times
+    slug: mixing-times
+    shelf: P
+    level: research
+    budget: 350
+    prerequisites: [P4, D3]
+    msc: ["60J", "05C", "68W"]
+    status: planned
+  - code: P15
+    title: High-Dimensional Statistics
+    slug: high-dimensional-statistics
+    shelf: P
+    level: research
+    budget: 450
+    prerequisites: [P7, P8]
+    msc: ["62H", "62J", "62C"]
+    status: planned
+  - code: P16
+    title: Causal Inference
+    slug: causal-inference
+    shelf: P
+    level: research
+    budget: 400
+    prerequisites: [P7]
+    msc: ["62D", "62H", "62G"]
+    status: planned
+  - code: P17
+    title: Bayesian Nonparametrics
+    slug: bayesian-nonparametrics
+    shelf: P
+    level: research
+    budget: 400
+    prerequisites: [P4, P7]
+    msc: ["62G", "62F", "60G"]
+    status: planned
+  - code: P18
+    title: Distribution-Free Inference
+    slug: distribution-free-inference
+    shelf: P
+    level: research
+    budget: 350
+    prerequisites: [P7]
+    msc: ["62G", "62J", "62L"]
+    status: planned
+  - code: P19
+    title: Modern Coding Theory
+    slug: modern-coding-theory
+    shelf: P
+    level: research
+    budget: 400
+    prerequisites: [P5, D5]
+    msc: ["94A", "94B", "81P"]
+    status: planned
+  - code: C1
+    title: Numerical Analysis
+    slug: numerical-analysis
+    shelf: C
+    level: undergraduate
+    year: 2
+    budget: 400
+    prerequisites: [N2, A2]
+    msc: ["65D", "65F", "65G", "65H", "65L", "65T"]
+    status: planned
+  - code: C3
+    title: Numerical Linear Algebra
+    slug: numerical-linear-algebra
+    shelf: C
+    level: undergraduate
+    year: 3
+    budget: 400
+    prerequisites: [C1]
+    msc: ["65F", "15A"]
+    status: planned
+  - code: C4
+    title: Optimization
+    slug: optimization
+    shelf: C
+    level: undergraduate
+    year: 3
+    budget: 450
+    prerequisites: [N2, N3, A2]
+    msc: ["90C", "49K", "65K"]
+    status: planned
+  - code: C5
+    title: Data Analysis
+    slug: data-analysis
+    shelf: C
+    level: undergraduate
+    year: 3
+    budget: 400
+    prerequisites: [P2, C3, C4, D3]
+    msc: ["62H", "62J", "68T"]
+    status: planned
+  - code: C6
+    title: Signal Processing
+    slug: signal-processing
+    shelf: C
+    level: undergraduate
+    year: 4
+    budget: 350
+    prerequisites: [N8, C3]
+    msc: ["94A", "42C", "65T"]
+    status: planned
+  - code: C7
+    title: Combinatorial Optimization
+    slug: combinatorial-optimization
+    shelf: C
+    level: graduate
+    budget: 450
+    prerequisites: [C4, D3, D12]
+    msc: ["90C", "05C", "52B"]
+    status: planned
+  - code: C8
+    title: Classical Mechanics
+    slug: classical-mechanics
+    shelf: C
+    level: undergraduate
+    year: 4
+    budget: 400
+    prerequisites: [N4, G4]
+    msc: ["70H", "70E", "70F", "37J"]
+    status: planned
+  - code: C9
+    title: Cryptography
+    slug: cryptography
+    shelf: C
+    level: undergraduate
+    year: 4
+    budget: 400
+    prerequisites: [T4, P1]
+    msc: ["94A", "11T", "68P"]
+    status: planned
+  - code: C10
+    title: Numerical PDE
+    slug: numerical-pde
+    shelf: C
+    level: graduate
+    budget: 450
+    prerequisites: [N11, C3]
+    msc: ["65M", "65N"]
+    status: planned
+  - code: C12
+    title: Mathematics of Machine Learning
+    slug: mathematics-of-machine-learning
+    shelf: C
+    level: graduate
+    budget: 450
+    prerequisites: [P8, C5]
+    msc: ["68T", "68Q", "62G"]
+    status: planned
+  - code: C13
+    title: Monte Carlo Methods
+    slug: monte-carlo-methods
+    shelf: C
+    level: graduate
+    budget: 400
+    prerequisites: [P4, C1]
+    msc: ["65C", "60J"]
+    status: planned
+  - code: C14
+    title: Quantum Mechanics
+    slug: quantum-mechanics
+    shelf: C
+    level: graduate
+    budget: 450
+    prerequisites: [N12, A9, C8]
+    msc: ["81Q", "81S", "81U", "81R"]
+    status: planned
+  - code: C15
+    title: General Relativity
+    slug: general-relativity
+    shelf: C
+    level: graduate
+    budget: 400
+    prerequisites: [G8, N9]
+    msc: ["83C", "83A", "83F", "53C"]
+    status: planned
+  - code: C16
+    title: Quantum Field Theory
+    slug: quantum-field-theory
+    shelf: C
+    level: research
+    budget: 450
+    prerequisites: [C19, G11, G12]
+    msc: ["81T"]
+    status: planned
+  - code: C17
+    title: Convex Analysis
+    slug: convex-analysis
+    shelf: C
+    level: graduate
+    budget: 450
+    prerequisites: [C4, N7]
+    msc: ["90C", "49J", "52A", "65K"]
+    status: planned
+  - code: C18
+    title: Continuum Mechanics and Fields
+    slug: continuum-mechanics-and-fields
+    shelf: C
+    level: graduate
+    budget: 500
+    prerequisites: [N11, C8]
+    msc: ["74B", "76B", "76D", "78A", "80A"]
+    status: planned
+  - code: C19
+    title: Statistical Mechanics
+    slug: statistical-mechanics
+    shelf: C
+    level: graduate
+    budget: 450
+    prerequisites: [P3, C14]
+    msc: ["82B", "82C", "60K"]
+    status: planned
+  - code: C20
+    title: Mathematics of the Earth and the Sky
+    slug: mathematics-of-the-earth-and-the-sky
+    shelf: C
+    level: graduate
+    budget: 450
+    prerequisites: [C18, N10]
+    msc: ["70F", "85A", "86A", "76U"]
+    status: planned
+  - code: C21
+    title: Game Theory
+    slug: game-theory
+    shelf: C
+    level: graduate
+    budget: 400
+    prerequisites: [C4, P3]
+    msc: ["91A", "91B"]
+    status: planned
+  - code: C22
+    title: Mathematical Finance
+    slug: mathematical-finance
+    shelf: C
+    level: graduate
+    budget: 450
+    prerequisites: [P6, C4]
+    msc: ["91G", "60H"]
+    status: planned
+  - code: C23
+    title: Mathematical Biology
+    slug: mathematical-biology
+    shelf: C
+    level: graduate
+    budget: 450
+    prerequisites: [N9, N10, P4]
+    msc: ["92D", "92C", "92B", "35K"]
+    status: planned
+  - code: C24
+    title: Control Theory
+    slug: control-theory
+    shelf: C
+    level: graduate
+    budget: 450
+    prerequisites: [N10, C4, P4]
+    msc: ["93B", "93C", "93D", "93E", "49K", "49L"]
+    status: planned
+  - code: C25
+    title: Finite Element Exterior Calculus
+    slug: finite-element-exterior-calculus
+    shelf: C
+    level: research
+    budget: 400
+    prerequisites: [C10, G4]
+    msc: ["65N", "58A"]
+    status: planned
+  - code: C26
+    title: Randomized Numerical Linear Algebra
+    slug: randomized-numerical-linear-algebra
+    shelf: C
+    level: research
+    budget: 350
+    prerequisites: [C3, P8]
+    msc: ["65F", "68W", "60B"]
+    status: planned
+  - code: C27
+    title: Uncertainty Quantification
+    slug: uncertainty-quantification
+    shelf: C
+    level: research
+    budget: 400
+    prerequisites: [C10, C13]
+    msc: ["65C", "62F", "35R"]
+    status: planned
+  - code: C28
+    title: Scientific Machine Learning
+    slug: scientific-machine-learning
+    shelf: C
+    level: research
+    budget: 400
+    prerequisites: [C10, C12]
+    msc: ["68T", "65M", "65N"]
+    status: planned
+  - code: C29
+    title: Theory of Deep Learning
+    slug: theory-of-deep-learning
+    shelf: C
+    level: research
+    budget: 450
+    prerequisites: [C12]
+    msc: ["68T", "62G"]
+    status: planned
+  - code: C30
+    title: Topological Data Analysis
+    slug: topological-data-analysis
+    shelf: C
+    level: research
+    budget: 400
+    prerequisites: [G5, C5, P3]
+    msc: ["55N", "62R", "68U"]
+    status: planned
+  - code: C31
+    title: First-Order Methods
+    slug: first-order-methods
+    shelf: C
+    level: research
+    budget: 400
+    prerequisites: [C17, P3]
+    msc: ["90C", "65K"]
+    status: planned
+  - code: C32
+    title: Semidefinite Programming and Sums of Squares
+    slug: semidefinite-programming-and-sums-of-squares
+    shelf: C
+    level: research
+    budget: 400
+    prerequisites: [C17, C7, G7]
+    msc: ["90C", "14P"]
+    status: planned
+  - code: C33
+    title: Integer Programming
+    slug: integer-programming
+    shelf: C
+    level: research
+    budget: 400
+    prerequisites: [C7]
+    msc: ["90C", "11H", "52B"]
+    status: planned
+  - code: C34
+    title: Mechanism Design
+    slug: mechanism-design
+    shelf: C
+    level: research
+    budget: 400
+    prerequisites: [C21, C7]
+    msc: ["91B", "91A"]
+    status: planned
+  - code: C35
+    title: Model Uncertainty and Rough Volatility
+    slug: model-uncertainty-and-rough-volatility
+    shelf: C
+    level: research
+    budget: 400
+    prerequisites: [C22, N21]
+    msc: ["91G", "60G", "60H"]
+    status: planned
+  - code: C36
+    title: Mathematics of Evolution
+    slug: mathematics-of-evolution
+    shelf: C
+    level: research
+    budget: 400
+    prerequisites: [C23, P6]
+    msc: ["92D", "60J"]
+    status: planned
+  - code: C37
+    title: Reinforcement Learning
+    slug: reinforcement-learning
+    shelf: C
+    level: research
+    budget: 400
+    prerequisites: [C24, C12]
+    msc: ["93E", "90C", "68T"]
+    status: planned
+  - code: C38
+    title: Quantum Computation
+    slug: quantum-computation
+    shelf: C
+    level: research
+    budget: 450
+    prerequisites: [C14, D5, D14]
+    msc: ["81P", "68Q", "94B"]
+    status: planned
+  - code: C39
+    title: Quantum Many-Body Systems
+    slug: quantum-many-body-systems
+    shelf: C
+    level: research
+    budget: 450
+    prerequisites: [C19, N14]
+    msc: ["81V", "82B", "46L"]
+    status: planned
+  - code: C40
+    title: Black Hole Stability
+    slug: black-hole-stability
+    shelf: C
+    level: research
+    budget: 450
+    prerequisites: [C15, N18]
+    msc: ["83C", "35Q", "35L"]
+    status: planned
+  - code: C41
+    title: Mathematics of Materials
+    slug: mathematics-of-materials
+    shelf: C
+    level: research
+    budget: 400
+    prerequisites: [C18, N17]
+    msc: ["74B", "74N", "74Q", "74K", "80A", "49J"]
+    status: planned
+  - code: C42
+    title: Electromagnetic Waves and Photonics
+    slug: electromagnetic-waves-and-photonics
+    shelf: C
+    level: research
+    budget: 400
+    prerequisites: [C18, N19]
+    msc: ["78A", "35P", "35Q"]
+    status: planned
+  - code: C43
+    title: Celestial Mechanics
+    slug: celestial-mechanics
+    shelf: C
+    level: research
+    budget: 400
+    prerequisites: [C20, G16]
+    msc: ["70F", "70H", "37J", "85A"]
+    status: planned
+  - code: C44
+    title: Geophysical Fluid Dynamics
+    slug: geophysical-fluid-dynamics
+    shelf: C
+    level: research
+    budget: 400
+    prerequisites: [C20, N22]
+    msc: ["86A", "76U", "35Q"]
+    status: planned
+  - code: X1
+    title: Higher Categories
+    slug: higher-categories
+    shelf: X
+    level: research
+    budget: 450
+    prerequisites: [G10]
+    msc: ["18N", "55U", "55P"]
+    status: planned
+  - code: X2
+    title: Derived Algebraic Geometry
+    slug: derived-algebraic-geometry
+    shelf: X
+    level: research
+    budget: 400
+    prerequisites: [X1, G23]
+    msc: ["14A", "14D", "18N"]
+    status: planned
+  - code: X3
+    title: The Langlands Program
+    slug: langlands-program
+    shelf: X
+    level: research
+    budget: 500
+    prerequisites: [T11, T12]
+    msc: ["11F", "11R", "11S", "22E"]
+    status: planned
+  - code: X4
+    title: Geometric Langlands
+    slug: geometric-langlands
+    shelf: X
+    level: research
+    budget: 450
+    prerequisites: [X2, X3, A12]
+    msc: ["14D", "22E", "14F"]
+    status: planned
+  - code: X5
+    title: Mirror Symmetry
+    slug: mirror-symmetry
+    shelf: X
+    level: research
+    budget: 450
+    prerequisites: [G15, G16, G23]
+    msc: ["14J", "53D", "14N", "81T"]
+    status: planned
+  - code: X6
+    title: Condensed Mathematics
+    slug: condensed-mathematics
+    shelf: X
+    level: research
+    budget: 400
+    prerequisites: [A10, N7, G13]
+    msc: ["18F", "46A", "14F", "13D"]
+    status: planned
+  - code: X7
+    title: Topological Field Theory
+    slug: topological-field-theory
+    shelf: X
+    level: research
+    budget: 400
+    prerequisites: [X1, G18, C16, F25]
+    msc: ["57K", "57R", "81T", "18M"]
+    status: planned
+  - code: X8
+    title: Homogeneous Dynamics
+    slug: homogeneous-dynamics
+    shelf: X
+    level: research
+    budget: 400
+    prerequisites: [N16, G12, T8]
+    msc: ["37A", "22E", "11J", "11H"]
+    status: planned
+  - code: X9
+    title: Motives
+    slug: motives
+    shelf: X
+    level: research
+    budget: 400
+    prerequisites: [G19, A13]
+    msc: ["14F", "14C", "19E", "11G"]
+    status: planned
+  - code: X10
+    title: Chromatic Homotopy Theory
+    slug: chromatic-homotopy-theory
+    shelf: X
+    level: research
+    budget: 400
+    prerequisites: [X1, G11]
+    msc: ["55N", "55P", "55Q", "14L"]
+    status: planned
+  - code: X11
+    title: Combinatorial Hodge Theory
+    slug: combinatorial-hodge-theory
+    shelf: X
+    level: research
+    budget: 400
+    prerequisites: [D13, G15, A12]
+    msc: ["05B", "05E", "14C", "14T", "20F"]
+    status: planned
+  - code: X12
+    title: Quantum Topology
+    slug: quantum-topology
+    shelf: X
+    level: research
+    budget: 400
+    prerequisites: [X7, A12, G21]
+    msc: ["57K", "57R", "17B", "81T"]
+    status: planned
+  - code: X13
+    title: Mathematics and Machine Learning
+    slug: mathematics-and-machine-learning
+    shelf: X
+    level: research
+    budget: 400
+    prerequisites: [F24, C12, D7]
+    msc: ["68T", "68V", "03B", "05D"]
+    status: planned
+  - code: X14
+    title: Arithmetic Quantum Chaos
+    slug: arithmetic-quantum-chaos
+    shelf: X
+    level: research
+    budget: 400
+    prerequisites: [N48, T11, X8]
+    msc: ["81Q", "58J", "11F", "37D"]
+    status: planned
+  - code: X15
+    title: Vertex Algebras and Moonshine
+    slug: vertex-algebras-and-moonshine
+    shelf: X
+    level: research
+    budget: 400
+    prerequisites: [T7, A8, C16]
+    msc: ["17B", "11F", "20D", "81T"]
+    status: planned
