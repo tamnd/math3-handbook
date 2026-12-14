@@ -1,0 +1,11 @@
+key: hornjohnson2013
+type: book
+authors: [Roger A. Horn, Charles R. Johnson]
+title: Matrix Analysis
+edition: 2
+publisher: Cambridge University Press
+year: 2013
+isbn: 978-0-521-54823-6
+doi: 10.1017/CBO9781139020411
+open: false
+note: Section 0.4 collects the facts on rank, among them the inequality of Sylvester for the rank of a product.

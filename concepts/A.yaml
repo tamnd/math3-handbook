@@ -297,6 +297,89 @@
   prerequisites: [linear-combination, vector-space]
   lean: Math3.A1.LinIndep
   mathlib: LinearIndependent
+# A1, Chapter 6: Linear maps.
+- id: linear-map
+  term:
+    en: linear map
+  forms:
+    en: [linear maps, linear transformation, linear transformations]
+  home: A1/06-linear-maps/01-maps-and-examples
+  prerequisites: [vector-space]
+  lean: Math3.A1.IsLinear
+  mathlib: LinearMap
+- id: kernel
+  term:
+    en: kernel
+  forms:
+    en: [kernels]
+  home: A1/06-linear-maps/02-kernel-and-image
+  prerequisites: [linear-map, subspace]
+  lean: Math3.A1.kernel
+  mathlib: LinearMap.ker
+- id: image
+  term:
+    en: image
+  forms:
+    en: [images]
+  home: A1/06-linear-maps/02-kernel-and-image
+  prerequisites: [linear-map, subspace]
+  lean: Math3.A1.image
+  mathlib: LinearMap.range
+- id: rank-of-map
+  term:
+    en: rank of a linear map
+  forms:
+    en: [rank of the map, ranks of linear maps]
+  home: A1/06-linear-maps/03-rank-nullity
+  prerequisites: [image, dimension]
+  lean: Math3.A1.rankOf
+- id: nullity
+  term:
+    en: nullity
+  home: A1/06-linear-maps/03-rank-nullity
+  prerequisites: [kernel, dimension]
+  lean: Math3.A1.nullity
+- id: matrix-of-map
+  term:
+    en: matrix of a linear map
+  forms:
+    en: [matrix of the map, matrices of linear maps]
+  home: A1/06-linear-maps/04-matrix-of-a-map
+  prerequisites: [linear-map, basis, coordinate-vector, matrix]
+  lean: Math3.A1.matrixIn
+  mathlib: LinearMap.toMatrix
+- id: change-of-basis-matrix
+  term:
+    en: change of basis matrix
+  forms:
+    en: [change of basis matrices]
+  home: A1/06-linear-maps/05-change-of-basis
+  prerequisites: [matrix-of-map, basis]
+  lean: Math3.A1.changeOfBasis
+  mathlib: Module.Basis.toMatrix
+- id: similar-matrices
+  term:
+    en: similar
+  forms:
+    en: [similar matrices, similarity]
+  home: A1/06-linear-maps/05-change-of-basis
+  prerequisites: [inverse-matrix, change-of-basis-matrix]
+  lean: Math3.A1.Similar
+- id: isomorphism
+  term:
+    en: isomorphism
+  forms:
+    en: [isomorphisms, isomorphic]
+  home: A1/06-linear-maps/06-isomorphisms
+  prerequisites: [linear-map, dimension]
+  lean: Math3.A1.IsIsomorphism
+  mathlib: LinearEquiv
+- id: homogeneous-coordinates
+  term:
+    en: homogeneous coordinates
+  home: A1/06-linear-maps/07-graphics
+  prerequisites: [linear-map, matrix]
+  lean: Math3.A1.homog
 - id: parallelepiped
   term:
     en: parallelepiped

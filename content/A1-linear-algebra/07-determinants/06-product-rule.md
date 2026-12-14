@@ -14,7 +14,7 @@ A square matrix $A$ is invertible exactly when $\det A \neq 0$.
 Gauss-Jordan reduction takes $A$ to its reduced echelon form $R$, and by @thm:det-elimination, $\det A$ is a nonzero number times $\det R$. If $A$ is invertible, then $R = I$ by @thm:invertible-elementary, and $\det A \neq 0$. If $A$ is not invertible, then $R \neq I$, so $R$ has a zero row and $\det R = 0$, and $\det A = 0$.
 :::
 
-This adds a fifth statement to the list of @thm:invertible-elementary: $A$ is invertible exactly when $\det A \neq 0$. A matrix with $\det A = 0$ is called [singular]{.idx}.
+This adds an eighth statement to the list of @thm:invertible-matrix: $A$ is invertible exactly when $\det A \neq 0$. A matrix with $\det A = 0$ is called [singular]{.idx}.
 
 The rows of $A$ give a second reading. If $\det A = 0$, the parallelepiped on the rows is flat, and the map $\mathbf{x} \mapsto A\mathbf{x}$ squeezes the whole space into a smaller one, as @fig:singular-flat shows. This is the test that Chapter 1 promised for $n$ vectors $\mathbf{v}_1, \dots, \mathbf{v}_n$ in $\mathbb{R}^n$: they span $\mathbb{R}^n$ exactly when the matrix $A$ with these vectors as its columns has $\det A \neq 0$. Indeed, they span $\mathbb{R}^n$ exactly when $A\mathbf{x} = \mathbf{b}$ has a solution for each $\mathbf{b}$, which for a square matrix holds exactly when its echelon form has $n$ pivots, that is, when $A$ is invertible. By @prop:det-transpose the test works with the vectors as rows too.
 
@@ -57,7 +57,7 @@ The rule gives several facts at once.
 
 1. $\det(A^k) = (\det A)^k$ for each $k \ge 1$, and for negative $k$ when $A$ is invertible.
 2. $\det(AB) = \det(BA)$, although in general $AB \neq BA$.
-3. $\det(S^{-1}AS) = \det A$ for each invertible $S$. Chapter 6 shows that $S^{-1}AS$ is the matrix of the same map in another basis, so the determinant belongs to the map, not to the basis.
+3. $\det(S^{-1}AS) = \det A$ for each invertible $S$. By @thm:change-of-basis, $S^{-1}AS$ is the matrix of the same map in another basis, so the determinant belongs to the map, not to the basis.
 4. If $PA = LU$, then $\det P \det A = \det L \det U$. Here $\det L = 1$, since $L$ is triangular with ones on its diagonal, and $\det P = \pm 1$. This is the method of @sec:by-elimination again.
 5. If $Q^{\mathsf T}Q = I$, then $(\det Q)^2 = \det Q^{\mathsf T} \det Q = 1$, so $\det Q = \pm 1$. Rotations have $\det = 1$ and reflections $\det = -1$.
 

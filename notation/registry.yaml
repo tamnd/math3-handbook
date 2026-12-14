@@ -221,6 +221,10 @@ symbols:
     meaning: the dimension of a vector space, the number of vectors in a basis
     concept: dimension
     volume: A1
+  - latex: '[.]_{\mathcal{.}\mathcal{.}}'
+    meaning: the matrix of a linear map T in the basis B of its domain and the basis C of its target, as [T]_{\mathcal{C}\mathcal{B}}
+    concept: matrix-of-map
+    volume: A1
   - latex: '[.]_{.}'
     meaning: the coordinate vector of a vector in a basis, as [\mathbf{x}]_{\mathcal{B}}
     concept: coordinate-vector
@@ -248,6 +252,18 @@ symbols:
   - latex: '\operatorname{vol} .'
     meaning: the volume of a region of R^n, its area for n = 2
     concept: parallelepiped
+    volume: A1
+  - latex: '\ker .'
+    meaning: the kernel of a linear map, the vectors that it sends to 0
+    concept: kernel
+    volume: A1
+  - latex: '\operatorname{im} .'
+    meaning: the image of a linear map, the vectors T v that it reaches
+    concept: image
+    volume: A1
+  - latex: '. \cong .'
+    meaning: two vector spaces are isomorphic
+    concept: isomorphism
     volume: A1
 
   # S23 Vectors and Complex Numbers
