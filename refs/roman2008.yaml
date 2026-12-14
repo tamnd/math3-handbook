@@ -1,0 +1,12 @@
+key: roman2008
+type: book
+authors: [Steven Roman]
+title: Advanced Linear Algebra
+edition: 3
+publisher: Springer
+series: Graduate Texts in Mathematics 135
+year: 2008
+isbn: 978-0-387-72828-5
+doi: 10.1007/978-0-387-72831-5
+open: false
+note: Vector spaces over any field from the start; Chapter 1 treats subspaces, sums and direct sums.

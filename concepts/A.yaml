@@ -379,3 +379,66 @@
   home: A1/03-matrices/08-walks
   prerequisites: [matrix, matrix-product]
   mathlib: SimpleGraph.adjMatrix
+- id: vector-space
+  term:
+    en: vector space
+  forms:
+    en: [vector spaces]
+  home: A1/04-spaces/01-axioms
+  prerequisites: [vector, scalar-multiple, zero-vector]
+  lean: Math3.A1.RealVectorSpace
+  mathlib: Module
+- id: subspace
+  term:
+    en: subspace
+  forms:
+    en: [subspaces]
+  home: A1/04-spaces/03-subspaces
+  prerequisites: [vector-space]
+  lean: Math3.A1.IsSubspace
+  mathlib: Submodule
+- id: column-space
+  term:
+    en: column space
+  forms:
+    en: [column spaces]
+  home: A1/04-spaces/05-column-and-null-space
+  prerequisites: [subspace, span, matrix]
+  lean: Math3.A1.columnSpace
+  mathlib: LinearMap.range
+- id: null-space
+  term:
+    en: null space
+  forms:
+    en: [null spaces]
+  home: A1/04-spaces/05-column-and-null-space
+  prerequisites: [subspace, homogeneous-system, matrix]
+  lean: Math3.A1.nullSpace
+  mathlib: LinearMap.ker
+- id: subspace-sum
+  term:
+    en: sum of two subspaces
+  forms:
+    en: [sum of subspaces, sums of subspaces]
+  home: A1/04-spaces/06-subspace-sums
+  prerequisites: [subspace]
+  lean: Math3.A1.subspaceSum
+  mathlib: Submodule.mem_sup
+- id: direct-sum
+  term:
+    en: direct sum
+  forms:
+    en: [direct sums]
+  home: A1/04-spaces/06-subspace-sums
+  prerequisites: [subspace-sum]
+  lean: Math3.A1.IsDirectSum
+  mathlib: IsCompl
+- id: field
+  term:
+    en: field
+  forms:
+    en: [fields]
+  home: A1/04-spaces/07-other-fields
+  prerequisites: []
+  lean: Math3.A1.FieldRules
+  mathlib: Field

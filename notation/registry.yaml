@@ -177,6 +177,46 @@ symbols:
     meaning: the transpose of a matrix
     concept: transpose
     volume: A1
+  - latex: '\mathcal{P}_{.}'
+    meaning: the vector space of the polynomials of degree at most n with real coefficients
+    concept: vector-space
+    volume: A1
+  - latex: '\mathcal{P}'
+    meaning: the vector space of all polynomials with real coefficients
+    concept: vector-space
+    volume: A1
+  - latex: '\mathcal{F}(.)'
+    meaning: the vector space of the functions from a set S to the real numbers
+    concept: vector-space
+    volume: A1
+  - latex: 'C(.)'
+    meaning: the column space of a matrix, the span of its columns
+    concept: column-space
+    volume: A1
+  - latex: 'N(.)'
+    meaning: the null space of a matrix, the solutions of Ax = 0
+    concept: null-space
+    volume: A1
+  - latex: '. + .'
+    meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
+    concept: subspace-sum
+    volume: A1
+  - latex: '. \cap .'
+    meaning: the intersection of two subspaces
+    concept: subspace-sum
+    volume: A1
+  - latex: '. \oplus .'
+    meaning: the direct sum of two subspaces
+    concept: direct-sum
+    volume: A1
+  - latex: '\mathbb{F}_2'
+    meaning: the field with the two elements 0 and 1, where 1 + 1 = 0
+    concept: field
+    volume: A1
+  - latex: '\mathbb{Q}'
+    meaning: the field of the rational numbers
+    concept: field
+    volume: A1
 
   # S23 Vectors and Complex Numbers
   - latex: '\overrightarrow{.}'

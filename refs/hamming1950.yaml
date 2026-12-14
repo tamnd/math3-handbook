@@ -1,0 +1,12 @@
+key: hamming1950
+type: article
+authors: [Richard W. Hamming]
+title: Error detecting and error correcting codes
+journal: Bell System Technical Journal
+volume: 29
+number: 2
+year: 1950
+pages: 147-160
+doi: 10.1002/j.1538-7305.1950.tb00463.x
+open: false
+note: Introduces the code of length 7 with 4 data bits that corrects one error, with the check bits at the places 1, 2 and 4.
