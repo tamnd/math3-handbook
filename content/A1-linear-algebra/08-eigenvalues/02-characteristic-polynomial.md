@@ -136,7 +136,7 @@ In $\lambda I - A$ the number $\lambda$ goes only on the diagonal. Writing $\det
 :::
 
 ::: pitfall pit:eig-sum-product
-The eigenvalues of $A + B$ are not the sums of the eigenvalues of $A$ and $B$, and those of $AB$ are not the products. Both $\begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$ and $\begin{bmatrix} 0 & 0 \\ 1 & 0 \end{bmatrix}$ have only the eigenvalue 0, but their sum has the eigenvalues 1 and $-1$, and their product $\begin{bmatrix} 1 & 0 \\ 0 & 0 \end{bmatrix}$ has the eigenvalue 1.
+The eigenvalues of $A + B$ are not the sums of the eigenvalues of $A$ and $B$, and those of $AB$ are not the products. Both $\begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$ and $\begin{bmatrix} 0 & 0 \\ 1 & 0 \end{bmatrix}$ have only the eigenvalue 0, but their sum has the eigenvalues 1 and $-1$, and their product $\begin{bmatrix} 1 & 0 \\ 0 & 0 \end{bmatrix}$ has the eigenvalues 1 and 0, while every product of an eigenvalue of the first by an eigenvalue of the second is 0.
 :::
 
 ::: check chk:eig-charpoly

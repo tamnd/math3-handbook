@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-linear-algebra/12-symmetric/solutions.md
-source_hash: "566bfc8d"
+source_hash: "3705d4ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -99,7 +99,7 @@ $$ A = \frac65\begin{bmatrix} 4 & 2 \\ 2 & 1 \end{bmatrix} + \frac15\begin{bmatr
 :::
 
 ::: solution exr:sym-rayleigh-bounds
-Tại $(1, -1, 1)$: $K\mathbf{x} = (3, -4, 3)$, nên $R = 10/3 \approx 3.333$, một cận dưới của $\lambda_1$. Tại $(1, 1.4, 1)$: $K\mathbf{x} = (0.6, 0.8, 0.6)$, nên $R = 2.32/3.96 \approx 0.58586$, một cận trên của $\lambda_3$. Các trị riêng là $2 + \sqrt2 \approx 3.414$, $2$ và $2 - \sqrt2 \approx 0.58579$. Vectơ thứ hai gần vectơ riêng $(1, \sqrt2, 1)$, lệch một góc khoảng $0.007$, và sai số của $R$ có cỡ bình phương của góc đó, như @sec:rayleigh giải thích.
+Tại $(1, -1, 1)$: $K\mathbf{x} = (3, -4, 3)$, nên $R = 10/3 \approx 3.333$, một cận dưới của $\lambda_1$. Tại $(1, 1.4, 1)$: $K\mathbf{x} = (0.6, 0.8, 0.6)$, nên $R = 2.32/3.96 \approx 0.58586$, một cận trên của $\lambda_3$. Các trị riêng là $2 + \sqrt2 \approx 3.414$, $2$ và $2 - \sqrt2 \approx 0.58579$. Vectơ thứ hai gần vectơ riêng $(1, \sqrt2, 1)$, lệch một góc khoảng $0.005$, và sai số của $R$ có cỡ bình phương của góc đó, như @sec:rayleigh giải thích.
 :::
 
 ::: solution exr:sym-hessian

@@ -1,7 +1,7 @@
 ---
 title: Đa thức đặc trưng
 source: content/A1-linear-algebra/08-eigenvalues/02-characteristic-polynomial.md
-source_hash: "10735b1c"
+source_hash: "90f9d47b"
 translator: agent
 reviewed_by: ""
 ---
@@ -140,7 +140,7 @@ Trong $\lambda I - A$, số $\lambda$ chỉ nằm trên đường chéo. Viết 
 :::
 
 ::: pitfall pit:eig-sum-product
-Các trị riêng của $A + B$ không phải là tổng các trị riêng của $A$ và $B$, và các trị riêng của $AB$ không phải là tích của chúng. Cả $\begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$ và $\begin{bmatrix} 0 & 0 \\ 1 & 0 \end{bmatrix}$ đều chỉ có trị riêng 0, nhưng tổng của chúng có các trị riêng 1 và $-1$, và tích $\begin{bmatrix} 1 & 0 \\ 0 & 0 \end{bmatrix}$ của chúng có trị riêng 1.
+Các trị riêng của $A + B$ không phải là tổng các trị riêng của $A$ và $B$, và các trị riêng của $AB$ không phải là tích của chúng. Cả $\begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$ và $\begin{bmatrix} 0 & 0 \\ 1 & 0 \end{bmatrix}$ đều chỉ có trị riêng 0, nhưng tổng của chúng có các trị riêng 1 và $-1$, và tích $\begin{bmatrix} 1 & 0 \\ 0 & 0 \end{bmatrix}$ của chúng có các trị riêng 1 và 0, trong khi mọi tích của một trị riêng của ma trận thứ nhất với một trị riêng của ma trận thứ hai đều bằng 0.
 :::
 
 ::: check chk:eig-charpoly

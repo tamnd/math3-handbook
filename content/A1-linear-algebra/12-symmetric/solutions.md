@@ -95,7 +95,7 @@ $$ A = \frac65\begin{bmatrix} 4 & 2 \\ 2 & 1 \end{bmatrix} + \frac15\begin{bmatr
 :::
 
 ::: solution exr:sym-rayleigh-bounds
-At $(1, -1, 1)$: $K\mathbf{x} = (3, -4, 3)$, so $R = 10/3 \approx 3.333$, a lower bound for $\lambda_1$. At $(1, 1.4, 1)$: $K\mathbf{x} = (0.6, 0.8, 0.6)$, so $R = 2.32/3.96 \approx 0.58586$, an upper bound for $\lambda_3$. The eigenvalues are $2 + \sqrt2 \approx 3.414$, $2$ and $2 - \sqrt2 \approx 0.58579$. The second vector is close to the eigenvector $(1, \sqrt2, 1)$, at an angle of about $0.007$, and the error in $R$ is of the order of the square of that angle, as @sec:rayleigh explains.
+At $(1, -1, 1)$: $K\mathbf{x} = (3, -4, 3)$, so $R = 10/3 \approx 3.333$, a lower bound for $\lambda_1$. At $(1, 1.4, 1)$: $K\mathbf{x} = (0.6, 0.8, 0.6)$, so $R = 2.32/3.96 \approx 0.58586$, an upper bound for $\lambda_3$. The eigenvalues are $2 + \sqrt2 \approx 3.414$, $2$ and $2 - \sqrt2 \approx 0.58579$. The second vector is close to the eigenvector $(1, \sqrt2, 1)$, at an angle of about $0.005$, and the error in $R$ is of the order of the square of that angle, as @sec:rayleigh explains.
 :::
 
 ::: solution exr:sym-hessian
