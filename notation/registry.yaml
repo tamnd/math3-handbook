@@ -195,7 +195,7 @@ symbols:
     meaning: the conjugate of a complex number, as \overline{z}
     concept: complex-conjugate
     volume: S23
-  - latex: '|.|'
+  - latex: '\lvert . \rvert'
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus
     volume: S23

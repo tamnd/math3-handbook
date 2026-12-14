@@ -1,0 +1,5 @@
+title: "The complex plane"
+budget: 26
+concepts: [complex-plane, real-axis, imaginary-axis, modulus]
+figures: [s23-plane-opening, s23-plane-points, s23-plane-sum, s23-plane-modulus, s23-plane-triangle, s23-plane-circle, s23-plane-regions, s23-plane-loci, s23-plane-reflections, s23-plane-turn, s23-plane-root-pairs]
+sources: [oconnor2000e, needham2023, nahin2010, andreescu2005]
