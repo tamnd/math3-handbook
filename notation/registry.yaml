@@ -271,6 +271,22 @@ symbols:
     meaning: two vector spaces are isomorphic
     concept: isomorphism
     volume: A1
+  - latex: 'p_{.}(.)'
+    meaning: the characteristic polynomial \det(\lambda I - A) of a square matrix A
+    concept: characteristic-polynomial
+    volume: A1
+  - latex: '\operatorname{tr} .'
+    meaning: the trace of a square matrix, the sum of its diagonal entries
+    concept: trace
+    volume: A1
+  - latex: 'E_{.}'
+    meaning: the eigenspace N(A - \lambda I) of an eigenvalue \lambda, as E_\lambda
+    concept: eigenspace
+    volume: A1
+  - latex: '\operatorname{diag}(.)'
+    meaning: the diagonal matrix with the listed diagonal entries
+    concept: diagonalizable
+    volume: A1
   - latex: '\bar{\mathbf{.}}'
     meaning: the complex conjugate of a vector, entry by entry
     concept: complex-conjugate
@@ -293,22 +309,6 @@ symbols:
     volume: A1
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
-  - latex: 'p_{.}(.)'
-    meaning: the characteristic polynomial \det(\lambda I - A) of a square matrix A
-    concept: characteristic-polynomial
-    volume: A1
-  - latex: '\operatorname{tr} .'
-    meaning: the trace of a square matrix, the sum of its diagonal entries
-    concept: trace
-    volume: A1
-  - latex: 'E_{.}'
-    meaning: the eigenspace N(A - \lambda I) of an eigenvalue \lambda, as E_\lambda
-    concept: eigenspace
-    volume: A1
-  - latex: '\operatorname{diag}(.)'
-    meaning: the diagonal matrix with the listed diagonal entries
-    concept: diagonalizable
-    volume: A1
     concept: rayleigh-quotient
     volume: A1
   - latex: '\langle . , . \rangle'
