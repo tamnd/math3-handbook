@@ -1,0 +1,9 @@
+title: Ma trận
+source: content/A1-linear-algebra/03-matrices/chapter.yaml
+source_hash: "fa8eba7b"
+translator: agent
+reviewed_by: ""
+budget: 40
+concepts: [matrix, matrix-product, identity-matrix, inverse-matrix, elementary-matrix, transpose, symmetric-matrix, lu-factorization, permutation-matrix, adjacency-matrix]
+figures: [a1-matrices-opening, a1-columns-image, a1-map-gallery, a1-composition, a1-product-four-ways, a1-inverse-undo, a1-singular-collapse, a1-elementary-matrices, a1-block-structure, a1-blocked-speed, a1-lu-pattern, a1-graph-walks]
+sources: [cayley1858, strang2023, axler2024, golubvanloan2013, strassen1969]
