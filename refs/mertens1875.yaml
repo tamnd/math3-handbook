@@ -1,0 +1,11 @@
+key: mertens1875
+type: article
+authors: [Franz Mertens]
+title: "Ueber die Multiplicationsregel für zwei unendliche Reihen"
+journal: Journal für die reine und angewandte Mathematik
+volume: 79
+year: 1875
+pages: 182-184
+doi: 10.1515/crll.1875.79.182
+open: false
+note: Proves that the Cauchy product of a convergent series and an absolutely convergent series converges to the product of the sums.

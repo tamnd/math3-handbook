@@ -1,0 +1,11 @@
+key: aigner2018
+type: book
+authors: [Martin Aigner, Günter M. Ziegler]
+title: Proofs from THE BOOK
+edition: 6
+publisher: Springer
+year: 2018
+isbn: 978-3-662-57264-1
+doi: 10.1007/978-3-662-57265-8
+open: false
+note: A collection of short proofs. Chapter 1 gives six proofs of the infinity of the primes, among them Erdős's counting proof that the sum of the reciprocals of the primes diverges.

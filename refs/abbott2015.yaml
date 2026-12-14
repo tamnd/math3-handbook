@@ -1,0 +1,12 @@
+key: abbott2015
+type: book
+authors: [Stephen Abbott]
+title: Understanding Analysis
+edition: 2
+publisher: Springer
+series: Undergraduate Texts in Mathematics
+year: 2015
+isbn: 978-1-4939-2711-1
+doi: 10.1007/978-1-4939-2712-8
+open: false
+note: A first course in analysis that opens each chapter with a question. Chapter 2 starts with the rearrangement of the alternating harmonic series; Chapter 4 treats continuity, with Thomae's function.

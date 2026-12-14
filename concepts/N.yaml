@@ -1,0 +1,65 @@
+# The concept registry of shelf N (concepts/README.md, docs/content-format.md section 6).
+# Each concept has one home: the section that defines it, with the term in bold.
+# Terms in other languages come in the pull request that fixes the terms of a volume for that language.
+
+# N1 Calculus, Chapter 4
+- id: series
+  term:
+    en: series
+  home: N1/04-series/01-series-partial-sums
+  prerequisites: []
+- id: partial-sum
+  term:
+    en: partial sum
+  forms:
+    en: [partial sums]
+  home: N1/04-series/01-series-partial-sums
+  prerequisites: [series]
+- id: convergent-series
+  term:
+    en: convergent series
+  forms:
+    en: [convergent series]
+  home: N1/04-series/01-series-partial-sums
+  prerequisites: [partial-sum]
+- id: geometric-series
+  term:
+    en: geometric series
+  home: N1/04-series/01-series-partial-sums
+  prerequisites: [convergent-series]
+- id: harmonic-series
+  term:
+    en: harmonic series
+  home: N1/04-series/02-series-terms-to-zero
+  prerequisites: [convergent-series]
+- id: alternating-series
+  term:
+    en: alternating series
+  home: N1/04-series/05-series-alternating
+  prerequisites: [convergent-series]
+- id: absolute-convergence
+  term:
+    en: absolutely convergent
+  forms:
+    en: [absolute convergence, converges absolutely]
+  home: N1/04-series/06-series-absolute
+  prerequisites: [convergent-series]
+- id: conditional-convergence
+  term:
+    en: conditionally convergent
+  forms:
+    en: [conditional convergence, converges conditionally]
+  home: N1/04-series/06-series-absolute
+  prerequisites: [absolute-convergence]
+- id: rearrangement
+  term:
+    en: rearrangement
+  forms:
+    en: [rearrangements]
+  home: N1/04-series/06-series-absolute
+  prerequisites: [series]
+- id: cauchy-product
+  term:
+    en: Cauchy product
+  home: N1/04-series/07-series-cauchy-product
+  prerequisites: [absolute-convergence]

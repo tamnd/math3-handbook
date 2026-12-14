@@ -1,0 +1,10 @@
+key: rudin1976
+type: book
+authors: [Walter Rudin]
+title: Principles of Mathematical Analysis
+edition: 3
+publisher: McGraw-Hill
+year: 1976
+isbn: 978-0-07-054235-8
+open: false
+note: The standard short text of analysis. Chapter 3 treats sequences and series, with the root and ratio tests in terms of the upper limit; Chapter 4 treats continuity.

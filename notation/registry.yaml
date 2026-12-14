@@ -387,3 +387,8 @@ symbols:
     meaning: the power set of a set, the set of its subsets
     concept: power-set
     volume: F1
+  # N1 Calculus
+  - latex: '\sum_{n=1}^{\infty} .'
+    meaning: the series with the terms a_n, as \sum_{n=1}^{\infty} a_n, and also its sum when it converges
+    concept: series
+    volume: N1

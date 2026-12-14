@@ -1,0 +1,11 @@
+key: hairer2008
+type: book
+authors: [Ernst Hairer, Gerhard Wanner]
+title: Analysis by Its History
+publisher: Springer
+series: Undergraduate Texts in Mathematics
+year: 2008
+isbn: 978-0-387-77031-4
+doi: 10.1007/978-0-387-77036-9
+open: false
+note: Teaches analysis in the order of its history, with the original computations of Euler and Cauchy. Chapter III treats series and the foundations of analysis.
