@@ -1,0 +1,12 @@
+key: lindstrom1973
+type: article
+authors: [Bernt Lindström]
+title: "On the vector representations of induced matroids"
+journal: Bulletin of the London Mathematical Society
+volume: 5
+number: 1
+year: 1973
+pages: 85-90
+doi: 10.1112/blms/5.1.85
+open: false
+note: Contains the lemma on paths in a graph and determinants that Gessel and Viennot later used for lattice paths.

@@ -217,6 +217,30 @@ symbols:
     meaning: the field of the rational numbers
     concept: field
     volume: A1
+  - latex: '\det .'
+    meaning: the determinant of a square matrix
+    concept: determinant
+    volume: A1
+  - latex: '\operatorname{sgn} .'
+    meaning: the sign of a permutation, +1 or -1
+    concept: permutation-sign
+    volume: A1
+  - latex: 'M_{.}'
+    meaning: the minor of a square matrix for row i and column j
+    concept: minor
+    volume: A1
+  - latex: 'C_{.}'
+    meaning: the cofactor (-1)^{i+j} M_{ij} of a square matrix
+    concept: cofactor
+    volume: A1
+  - latex: '\operatorname{adj} .'
+    meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
+    concept: adjugate
+    volume: A1
+  - latex: '\operatorname{vol} .'
+    meaning: the volume of a region of R^n, its area for n = 2
+    concept: parallelepiped
+    volume: A1
 
   # S23 Vectors and Complex Numbers
   - latex: '\overrightarrow{.}'

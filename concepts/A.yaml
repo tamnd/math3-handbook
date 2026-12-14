@@ -292,12 +292,58 @@
   term:
     en: linear independence
   mathlib: LinearIndependent
+- id: parallelepiped
+  term:
+    en: parallelepiped
+  forms:
+    en: [parallelepipeds]
+  home: A1/07-determinants/01-volume
+  prerequisites: [vector, triple-product]
+  lean: Math3.A1.parallelepipedOf
+  mathlib: parallelepiped
 - id: determinant
   term:
     en: determinant
   forms:
     en: [determinants]
+  home: A1/07-determinants/02-three-rules
+  prerequisites: [matrix, row-operation, parallelepiped]
+  lean: Math3.A1.IsDetLike
   mathlib: Matrix.det
+- id: permutation-sign
+  term:
+    en: sign of a permutation
+  forms:
+    en: [sign, signs]
+  home: A1/07-determinants/04-permutations
+  prerequisites: [permutation-matrix, determinant]
+  lean: Math3.A1.permSign
+  mathlib: Equiv.Perm.sign
+- id: minor
+  term:
+    en: minor
+  forms:
+    en: [minors]
+  home: A1/07-determinants/05-cofactors
+  prerequisites: [determinant]
+  lean: Math3.A1.minor
+- id: cofactor
+  term:
+    en: cofactor
+  forms:
+    en: [cofactors]
+  home: A1/07-determinants/05-cofactors
+  prerequisites: [minor]
+  lean: Math3.A1.cofactor
+- id: adjugate
+  term:
+    en: adjugate
+  forms:
+    en: [adjugates]
+  home: A1/07-determinants/07-cramer
+  prerequisites: [cofactor, transpose, inverse-matrix]
+  lean: Math3.A1.adjugateOf
+  mathlib: Matrix.adjugate
 - id: matrix
   term:
     en: matrix

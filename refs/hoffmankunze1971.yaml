@@ -1,0 +1,10 @@
+key: hoffmankunze1971
+type: book
+authors: [Kenneth Hoffman, Ray Kunze]
+title: Linear Algebra
+edition: 2
+publisher: Prentice-Hall
+year: 1971
+isbn: 978-0-13-536797-1
+open: false
+note: Chapter 5 defines the determinant as the unique alternating n-linear function with value 1 on the identity, as this book does.
