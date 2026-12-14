@@ -1,0 +1,17 @@
+# The concept registry of shelf F (concepts/README.md, docs/content-format.md section 6).
+# Each concept has one home: the section that defines it, with the term in bold.
+# The entries below have no home yet: F1 is not written. Other volumes refer to them with a forward
+# reference, as [[set>]], and each such reference is an open promise (check C009) until F1 gives the home.
+
+# F1 Proofs
+- id: set
+  term:
+    en: set
+  forms:
+    en: [sets]
+  mathlib: Set
+- id: function
+  term:
+    en: function
+  forms:
+    en: [functions]

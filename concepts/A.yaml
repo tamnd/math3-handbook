@@ -45,7 +45,7 @@
     en: dot product
   forms:
     en: [dot products]
-  home: A1/01-vectors/04-dot-product
+  home: A1/01-vectors/04-dot-length-angle
   prerequisites: [vector]
   first_met: S23/03-dot-product
   mathlib: dotProduct
@@ -54,7 +54,7 @@
     en: length
   forms:
     en: [lengths]
-  home: A1/01-vectors/04-dot-product
+  home: A1/01-vectors/04-dot-length-angle
   prerequisites: [dot-product]
   lean: Math3.A1.length
 - id: unit-vector
@@ -62,21 +62,21 @@
     en: unit vector
   forms:
     en: [unit vectors]
-  home: A1/01-vectors/04-dot-product
+  home: A1/01-vectors/04-dot-length-angle
   prerequisites: [vector-length]
 - id: angle
   term:
     en: angle
   forms:
     en: [angles]
-  home: A1/01-vectors/04-dot-product
+  home: A1/01-vectors/04-dot-length-angle
   prerequisites: [dot-product, vector-length]
   lean: Math3.A1.angle
   mathlib: InnerProductGeometry.angle
 - id: orthogonal
   term:
     en: orthogonal
-  home: A1/01-vectors/04-dot-product
+  home: A1/01-vectors/04-dot-length-angle
   prerequisites: [dot-product]
 - id: line
   term:
@@ -287,3 +287,14 @@
     en: partial pivoting
   home: A1/02-systems/07-cost
   prerequisites: [pivot, round-off-error]
+# Concepts of later A1 chapters that Chapter 1 refers to forward; their chapters set the homes.
+- id: linear-independence
+  term:
+    en: linear independence
+  mathlib: LinearIndependent
+- id: determinant
+  term:
+    en: determinant
+  forms:
+    en: [determinants]
+  mathlib: Matrix.det

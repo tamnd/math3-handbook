@@ -77,6 +77,14 @@ symbols:
     meaning: the special solution of Ax = 0 for one free variable
     concept: special-solution
     volume: A1
+  - latex: '\mathbf{.} \cdot \mathbf{.}'
+    meaning: the dot product of two vectors
+    concept: dot-product
+    volume: A1
+  - latex: '. \times .'
+    meaning: the cross product of two vectors in R^3
+    concept: cross-product
+    volume: A1
   - latex: '\mathbf{.}'
     meaning: a vector, in bold upright type in A1
     concept: vector
@@ -93,17 +101,9 @@ symbols:
     meaning: the span of a list of vectors
     concept: span
     volume: A1
-  - latex: '\mathbf{.} \cdot \mathbf{.}'
-    meaning: the dot product of two vectors
-    concept: dot-product
-    volume: A1
   - latex: '\lVert . \rVert'
     meaning: the length of a vector
     concept: vector-length
-    volume: A1
-  - latex: '. \times .'
-    meaning: the cross product of two vectors in R^3
-    concept: cross-product
     volume: A1
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
