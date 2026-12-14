@@ -1,0 +1,37 @@
+name: Fix
+description: Report an error in the text, a figure, an exercise or a solution.
+title: "Fix: <label or place>"
+labels: ["kind/fix"]
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: The volume, the release or commit, and the place, as "A1 v0.4.0, Theorem 4.2" or a label.
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error
+      description: What is wrong. Quote the text.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Fix
+      description: The correct text, if you know it.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of error
+      options:
+        - Mathematics
+        - Typing or language
+        - Figure
+        - Exercise or solution
+        - Reference or citation
+        - Build or layout
+    validations:
+      required: true

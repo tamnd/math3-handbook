@@ -1,0 +1,37 @@
+name: Doubt
+description: A question about the mathematics, such as a sign, a hypothesis or a definition that differs between sources.
+title: "Doubt: <label or place>"
+labels: ["doubt"]
+body:
+  - type: markdown
+    attributes:
+      value: Open a doubt on the day you find it. A volume cannot reach its minor release with an open doubt in its chapters.
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: The volume, the file and the label, as "A1, content/A1-linear-algebra/04-rank/02-rank-nullity.md, thm:rank-nullity".
+    validations:
+      required: true
+  - type: textarea
+    id: doubt
+    attributes:
+      label: Doubt
+      description: What the text says, and why you think it may be wrong or unclear.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: What the sources say, with the work and the place, as "[Axler 2024, Theorem 3.22]".
+  - type: textarea
+    id: lean
+    attributes:
+      label: Lean
+      description: What Lean or Mathlib says, if you checked it.
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: The change that you propose, if you have one.

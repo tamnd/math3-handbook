@@ -1,0 +1,13 @@
+# Output of mhb build
+build/
+figs/build/
+
+# Python environments
+.venv/
+__pycache__/
+*.pyc
+
+# Editor and system files
+.DS_Store
+*.swp
+*~
