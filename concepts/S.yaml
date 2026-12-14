@@ -1010,6 +1010,7 @@
     vi: nhân chéo
   forms:
     en: [cross-multiply]
+    vi: [phép nhân chéo]
   home: S11/08-fractions-brackets/04-proportions
   prerequisites: [equivalent-equations]
 - id: model

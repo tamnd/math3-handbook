@@ -8,8 +8,10 @@
 - id: set
   term:
     en: set
+    vi: tập hợp
   forms:
     en: [sets]
+    vi: [tập]
   home: F1/04-sets/01-sets-and-elements
   prerequisites: []
   mathlib: Set
@@ -124,8 +126,10 @@
 - id: function
   term:
     en: function
+    vi: hàm
   forms:
     en: [functions]
+    vi: [hàm số]
 
 # F1 Chapter 1: Statements and connectives
 - id: statement

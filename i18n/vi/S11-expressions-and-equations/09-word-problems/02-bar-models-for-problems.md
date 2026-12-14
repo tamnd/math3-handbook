@@ -68,7 +68,7 @@ Hình vẽ cho đáp số mà không cần phương trình. Ở hình (b), thanh
 
 Một mô hình thanh vẽ không đúng tỉ lệ có thể làm bạn hiểu sai. Nếu bạn vẽ thanh của Mia ngắn hơn thanh của Leo, hình vẽ nói rằng Mia ít tuổi hơn, và bạn có thể viết nhầm $\ell = 3m$. Hãy vẽ các thanh theo đúng thứ tự lớn nhỏ trước khi đọc ra phương trình.
 
-::: pitfall pit:wor-more-than (Đọc “nhiều hơn” và “gấp … lần” theo đúng chiều)
+::: pitfall pit:wor-more-than (Đọc “nhiều hơn” và “gấp mấy lần” theo đúng chiều)
 “Ana có nhiều hơn Ben 5 euro” nghĩa là $a = b + 5$, không phải $b = a + 5$. “Tuổi của Mia gấp 3 lần tuổi của Leo” nghĩa là $m = 3\ell$, không phải $\ell = 3m$. Để kiểm tra phương trình, hãy thay một số nhỏ vào. Nếu Leo 1 tuổi thì Mia 3 tuổi, và $m = 3\ell$ cho $3 = 3 \cdot 1$. Phương trình kia cho $1 = 3 \cdot 3$, là sai.
 :::
 
