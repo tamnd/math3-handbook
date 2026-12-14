@@ -1,0 +1,5 @@
+title: "Arrows that add: vectors in the plane"
+budget: 26
+concepts: [directed-segment, triangle-rule, parallelogram-rule, opposite-vector, scalar, parallel-vectors]
+figures: [s23-river-opening, s23-same-move, s23-arrows-grid, s23-equal-arrows, s23-head-to-tail, s23-parallelogram, s23-three-arrows, s23-difference, s23-multiples, s23-collinear, s23-combination-grid, s23-midpoint, s23-centroid, s23-river-upstream, s23-hexagon]
+sources: [crowe1967, coxeter1967, strang2016, rusczyk2009, hefferon2020]
