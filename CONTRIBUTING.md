@@ -59,7 +59,7 @@ mhb check
 mhb build --all --draft
 ```
 
-`mhb check` must report 0 faults. `scripts/ci.sh` runs the same steps on a server or in CI. A pull request without the result of the checks is not merged.
+`mhb check` must report 0 faults. `scripts/ci.sh` does all of it in one go: it installs `mhb` at the tag in `EDITION` with `uv`, checks that `roadmap.yaml` is current and that no em or en dash slipped in, and runs `mhb check`; add `--build` for the draft build. To test against a local checkout of math3-agent, run `MHB_SRC=../math3-agent scripts/ci.sh`. CI runs the same script, and a pull request without the result of the checks is not merged.
 
 You do not need Lean to check the handbook: `mhb check` reads the copy of the Lean export in `lean/book.json`.
 
