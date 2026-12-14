@@ -1,0 +1,5 @@
+title: "Roots of unity and regular polygons"
+budget: 26
+concepts: [nth-root-complex, primitive-root-of-unity, root-of-unity]
+figures: [s23-unity-opening, s23-unity-powers, s23-unity-polygons, s23-unity-cube-roots-8i, s23-unity-copy, s23-unity-square-root, s23-unity-sum-zero, s23-unity-cos72, s23-unity-primitive, s23-unity-square-centre, s23-unity-equilateral, s23-unity-pentagon]
+sources: [oconnor1996b, stillwell2010, euler1984, andreescu2005, needham2023, rusczyk2009, coxeter1967]

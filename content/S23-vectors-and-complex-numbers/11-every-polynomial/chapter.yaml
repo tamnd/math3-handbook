@@ -1,0 +1,5 @@
+title: "Every polynomial has a root"
+budget: 26
+concepts: [fundamental-theorem-of-algebra]
+figures: [s23-fta-opening, s23-fta-quadratic, s23-fta-product, s23-fta-conjugate, s23-fta-real-factors, s23-fta-circles, s23-fta-winding, s23-fta-leash, s23-fta-jump, s23-fta-vieta]
+sources: [oconnor2000a, oconnor2010, oconnor1996a, fine1997, fefferman1967, needham2023, stillwell2010, andreescu2005]

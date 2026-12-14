@@ -1225,7 +1225,7 @@
     en: root of unity
   forms:
     en: [roots of unity, n-th root of unity, n-th roots of unity]
-  home: S23/10-roots-of-unity/01-roots-of-unity
+  home: S23/10-roots-of-unity/01-unity-equation
   prerequisites: [de-moivre-formula]
   mathlib: rootsOfUnity
 - id: nth-root-complex
