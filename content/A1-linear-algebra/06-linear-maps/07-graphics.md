@@ -90,6 +90,7 @@ In Go, a point gets the last coordinate 1, and translations and linear maps beco
 ```go file=examples/A1/graphics/transform.go region=homogeneous
 // Point returns the homogeneous coordinates (x, y, z, 1) of a point.
 func Point(x, y, z float64) Vec4 { return Vec4{x, y, z, 1} }
+
 // Translate returns the matrix of the translation by (a, b, c): the
 // identity with the vector of the translation in its last column.
 func Translate(a, b, c float64) Mat4 {
@@ -97,6 +98,7 @@ func Translate(a, b, c float64) Mat4 {
     m[0][3], m[1][3], m[2][3] = a, b, c
     return m
 }
+
 // Linear returns the matrix that applies the 3 by 3 matrix l to the
 // first three coordinates and keeps w.
 func Linear(l [3][3]float64) Mat4 {
@@ -108,6 +110,7 @@ func Linear(l [3][3]float64) Mat4 {
     }
     return m
 }
+
 // Apply returns the product m p.
 func (m Mat4) Apply(p Vec4) Vec4 {
     var q Vec4
@@ -118,6 +121,7 @@ func (m Mat4) Apply(p Vec4) Vec4 {
     }
     return q
 }
+
 ```
 
 The function `Compose` takes the steps in the order in which they act and multiplies each new step on the left:
@@ -135,6 +139,7 @@ func Mul(a, b Mat4) Mat4 {
     }
     return c
 }
+
 // Compose returns one matrix for the steps in the order in which they
 // act: Compose(model, view, proj) is the product proj view model.
 func Compose(steps ...Mat4) Mat4 {
@@ -144,6 +149,7 @@ func Compose(steps ...Mat4) Mat4 {
     }
     return c
 }
+
 ```
 
 The camera matrix and the division by $w$ of steps 5 and 6:
@@ -156,6 +162,7 @@ The camera matrix and the division by $w$ of steps 5 and 6:
 func Perspective(d float64) Mat4 {
     return Mat4{{d, 0, 0, 0}, {0, d, 0, 0}, {0, 0, 0, 1}, {0, 0, -1, 0}}
 }
+
 // Project divides by w and returns the point (x/w, y/w) of the screen.
 // It returns false for w <= 0: such a point lies behind the camera, or it
 // is a direction, which has no place on the screen.
@@ -165,6 +172,7 @@ func Project(p Vec4) (x, y float64, ok bool) {
     }
     return p[0] / p[3], p[1] / p[3], true
 }
+
 ```
 
 Real renderers use a projection matrix with two more numbers, the nearest and the farthest depth that they draw, and they scale the depth into a fixed range. Its shape is the same as $P$ here: the last row copies $-z$ into $w$. The tests of the file check the example above, the vanishing point and the order of the steps.

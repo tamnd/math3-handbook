@@ -95,7 +95,7 @@ For maps of $\mathbb{R}^n$ to $\mathbb{R}^m$ with other bases, the coordinates c
 5. return $M = [T]_{\mathcal{C}\mathcal{B}}$
 :::
 
-Step 3 works because row operations do not change the solutions of a system. The rows of $[\,I \mid M\,]$ say that column $j$ of $M$ solves $I\mathbf{y} = $ column $j$, so it also solves $C\mathbf{y} = T\mathbf{v}_j$. This is the method of @sec:inverses for $C^{-1}$, with the images in place of $I$, and it returns $M = C^{-1}\,[\,T\mathbf{v}_1 \cdots T\mathbf{v}_n\,]$. For the standard bases there is nothing to solve. In Go, the standard matrix is a loop over the unit vectors:
+Step 3 works because row operations do not change the solutions of a system. Let $\mathbf{m}_j$ be column $j$ of $M$. The rows of $[\,I \mid M\,]$ say that $\mathbf{m}_j$ solves $I\mathbf{y} = \mathbf{m}_j$, so it also solves $C\mathbf{y} = T\mathbf{v}_j$. This is the method of @sec:inverses for $C^{-1}$, with the images in place of $I$, and it returns $M = C^{-1}\,[\,T\mathbf{v}_1 \cdots T\mathbf{v}_n\,]$. For the standard bases there is nothing to solve. In Go, the standard matrix is a loop over the unit vectors:
 
 ```go file=examples/A1/mat/ofmap.go region=standard
 // MatrixOf returns the m by n matrix of a linear map t of R^n to R^m.
