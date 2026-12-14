@@ -778,6 +778,7 @@
 - id: variable
   term:
     en: variable
+    vi: biến
   forms:
     en: [variables]
   home: S11/01-letters/01-think-of-a-number
@@ -785,13 +786,16 @@
 - id: expression
   term:
     en: expression
+    vi: biểu thức
   forms:
     en: [expressions, algebraic expression]
+    vi: [biểu thức đại số]
   home: S11/01-letters/02-writing-with-letters
   prerequisites: [variable]
 - id: substitution
   term:
     en: substitute
+    vi: thay số
   forms:
     en: [substitution, substituting]
   home: S11/01-letters/03-value-of-an-expression
@@ -799,6 +803,7 @@
 - id: value-of-expression
   term:
     en: value of an expression
+    vi: giá trị của biểu thức
   forms:
     en: [value of the expression, value]
   home: S11/01-letters/03-value-of-an-expression
@@ -806,6 +811,7 @@
 - id: table-of-values
   term:
     en: table of values
+    vi: bảng giá trị
   forms:
     en: [tables of values]
   home: S11/01-letters/04-tables-and-patterns
@@ -813,20 +819,25 @@
 - id: bar-model
   term:
     en: bar model
+    vi: mô hình thanh
   forms:
     en: [bar models, tape diagram]
+    vi: [sơ đồ băng giấy]
   home: S11/02-writing-expressions/02-bar-models
   prerequisites: [expression]
 - id: consecutive-integers
   term:
     en: consecutive integers
+    vi: các số nguyên liên tiếp
   forms:
     en: [consecutive]
+    vi: [số nguyên liên tiếp]
   home: S11/02-writing-expressions/04-even-odd-consecutive
   prerequisites: [expression]
 - id: term
   term:
     en: term
+    vi: hạng tử
   forms:
     en: [terms]
   home: S11/03-like-terms/01-terms-and-coefficients
@@ -834,6 +845,7 @@
 - id: coefficient
   term:
     en: coefficient
+    vi: hệ số
   forms:
     en: [coefficients]
   home: S11/03-like-terms/01-terms-and-coefficients
@@ -841,6 +853,7 @@
 - id: constant-term
   term:
     en: constant term
+    vi: hạng tử tự do
   forms:
     en: [constant terms]
   home: S11/03-like-terms/01-terms-and-coefficients
@@ -848,6 +861,7 @@
 - id: like-terms
   term:
     en: like terms
+    vi: hạng tử đồng dạng
   forms:
     en: [like term]
   home: S11/03-like-terms/02-collecting-like-terms
@@ -855,6 +869,7 @@
 - id: algebra-tile
   term:
     en: algebra tiles
+    vi: thẻ đại số
   forms:
     en: [algebra tile]
   home: S11/03-like-terms/02-collecting-like-terms
@@ -862,11 +877,13 @@
 - id: distributive-law
   term:
     en: distributive law
+    vi: tính chất phân phối
   home: S11/03-like-terms/03-distributive-law
   prerequisites: [expression]
 - id: expand
   term:
     en: expand
+    vi: khai triển
   forms:
     en: [expanding, expansion]
   home: S11/03-like-terms/03-distributive-law
@@ -874,6 +891,7 @@
 - id: area-model
   term:
     en: area model
+    vi: mô hình diện tích
   forms:
     en: [area models]
   home: S11/03-like-terms/03-distributive-law
@@ -881,13 +899,16 @@
 - id: factorize
   term:
     en: factorize
+    vi: phân tích thành nhân tử
   forms:
     en: [factorizing, common factor]
+    vi: [nhân tử chung, đặt nhân tử chung]
   home: S11/03-like-terms/04-taking-out-a-factor
   prerequisites: [distributive-law]
 - id: linear-expression
   term:
     en: linear expression
+    vi: biểu thức bậc nhất
   forms:
     en: [linear expressions]
   home: S11/03-like-terms/05-simplifying
@@ -895,20 +916,25 @@
 - id: simplify
   term:
     en: simplify
+    vi: thu gọn
   forms:
     en: [simplified, simplest form]
+    vi: [dạng thu gọn]
   home: S11/03-like-terms/05-simplifying
   prerequisites: [like-terms, expand]
 - id: equivalent-expressions
   term:
     en: equivalent
+    vi: tương đương
   forms:
     en: [equivalent expressions]
+    vi: [biểu thức tương đương]
   home: S11/04-same-expressions/01-tables-that-agree
   prerequisites: [expression, table-of-values]
 - id: counterexample
   term:
     en: counterexample
+    vi: phản ví dụ
   forms:
     en: [counterexamples]
   home: S11/04-same-expressions/02-one-counterexample
@@ -916,6 +942,7 @@
 - id: equation
   term:
     en: equation
+    vi: phương trình
   forms:
     en: [equations]
   home: S11/05-balance/01-true-or-false
@@ -923,6 +950,7 @@
 - id: unknown
   term:
     en: unknown
+    vi: ẩn
   forms:
     en: [unknowns]
   home: S11/05-balance/01-true-or-false
@@ -930,13 +958,16 @@
 - id: solution
   term:
     en: solution
+    vi: nghiệm
   forms:
     en: [solutions, solves]
+    vi: [thỏa mãn]
   home: S11/05-balance/01-true-or-false
   prerequisites: [equation, substitution]
 - id: solution-set
   term:
     en: solution set
+    vi: tập nghiệm
   forms:
     en: [solution sets]
   home: S11/05-balance/03-solution-sets
@@ -944,6 +975,7 @@
 - id: equivalent-equations
   term:
     en: equivalent equations
+    vi: phương trình tương đương
   forms:
     en: [equivalent equation]
   home: S11/05-balance/04-equivalent-equations
@@ -951,6 +983,7 @@
 - id: inverse-operation
   term:
     en: inverse operation
+    vi: phép toán ngược
   forms:
     en: [inverse operations]
   home: S11/06-undo-it/01-inverse-operations
@@ -958,6 +991,7 @@
 - id: linear-equation
   term:
     en: linear equation
+    vi: phương trình bậc nhất
   forms:
     en: [linear equations]
   home: S11/07-both-sides/02-linear-equations
@@ -965,6 +999,7 @@
 - id: clearing-fractions
   term:
     en: clear the fractions
+    vi: khử mẫu
   forms:
     en: [clearing the fractions]
   home: S11/08-fractions-brackets/02-clearing-fractions
@@ -972,6 +1007,7 @@
 - id: cross-multiplication
   term:
     en: cross-multiplication
+    vi: nhân chéo
   forms:
     en: [cross-multiply]
   home: S11/08-fractions-brackets/04-proportions
@@ -979,13 +1015,16 @@
 - id: model
   term:
     en: model
+    vi: mô hình
   forms:
     en: [mathematical model]
+    vi: [mô hình toán học]
   home: S11/09-word-problems/01-four-steps
   prerequisites: [equation, unknown]
 - id: inequality
   term:
     en: inequality
+    vi: bất phương trình
   forms:
     en: [inequalities]
   home: S11/10-inequalities/01-statements-with-less-than
@@ -993,6 +1032,7 @@
 - id: linear-inequality
   term:
     en: linear inequality
+    vi: bất phương trình bậc nhất
   forms:
     en: [linear inequalities]
   home: S11/10-inequalities/03-solving-inequalities
@@ -1000,6 +1040,7 @@
 - id: double-inequality
   term:
     en: double inequality
+    vi: bất phương trình kép
   forms:
     en: [double inequalities]
   home: S11/10-inequalities/04-double-inequalities
@@ -1007,6 +1048,7 @@
 - id: formula
   term:
     en: formula
+    vi: công thức
   forms:
     en: [formulas]
   home: S11/11-formulas/01-formulas-around-us
@@ -1014,13 +1056,16 @@
 - id: subject-of-formula
   term:
     en: subject
+    vi: biến chính
   forms:
     en: [subject of a formula]
+    vi: [biến chính của công thức]
   home: S11/11-formulas/02-the-subject
   prerequisites: [formula]
 - id: change-the-subject
   term:
     en: change the subject
+    vi: đổi biến chính
   forms:
     en: [changing the subject]
   home: S11/11-formulas/02-the-subject
@@ -1028,6 +1073,7 @@
 - id: identity
   term:
     en: identity
+    vi: hằng đẳng thức
   forms:
     en: [identities]
   home: S11/12-how-many-solutions/01-three-kinds
@@ -1035,6 +1081,7 @@
 - id: parameter
   term:
     en: parameter
+    vi: tham số
   forms:
     en: [parameters]
   home: S11/12-how-many-solutions/04-letters-in-the-question
