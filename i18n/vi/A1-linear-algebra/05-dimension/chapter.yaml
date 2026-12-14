@@ -1,0 +1,9 @@
+title: Độc lập tuyến tính, cơ sở và số chiều
+budget: 32
+concepts: [linear-independence, basis, standard-basis, finite-dimensional, dimension, coordinate-vector, row-space, left-null-space]
+figures: [a1-dimension-opening, a1-dependent-planar, a1-exchange-step, a1-subspace-lattice, a1-basis-grid, a1-polynomial-basis, a1-four-subspaces, a1-row-column-rank]
+sources: [steinitz1913, grassmann1844, halmos1958, axler2024, hefferon2020, strang1993, strang2023, babai1992]
+source: content/A1-linear-algebra/05-dimension/chapter.yaml
+source_hash: "faa359a6"
+translator: agent
+reviewed_by: ""
