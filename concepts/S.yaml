@@ -1206,7 +1206,7 @@
 - id: polar-form
   term:
     en: polar form
-  home: S23/08-polar-form/02-polar-form
+  home: S23/08-polar-form/02-the-polar-form
   prerequisites: [argument, modulus]
 - id: de-moivre-formula
   term:
