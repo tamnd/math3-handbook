@@ -1,0 +1,9 @@
+title: "Vectơ trong tọa độ"
+budget: 26
+concepts: [component, position-vector]
+figures: [s23-coord-opening, s23-coord-components, s23-coord-sum, s23-coord-decompose, s23-coord-position, s23-coord-same-vector, s23-coord-length, s23-coord-unit, s23-coord-angle, s23-coord-ratio, s23-coord-tline, s23-coord-centroid, s23-coord-area]
+sources: [gelfand1990, stillwell2010, crowe1967, coxeter1967, strang2016, rusczyk2009, hefferon2020]
+source: content/S23-vectors-and-complex-numbers/02-coordinates/chapter.yaml
+source_hash: "ddd63a4d"
+translator: agent
+reviewed_by: ""
