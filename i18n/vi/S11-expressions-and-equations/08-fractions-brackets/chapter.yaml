@@ -1,0 +1,9 @@
+title: Phương trình có phân số và dấu ngoặc
+budget: 24
+concepts: [clearing-fractions, cross-multiplication]
+figures: [s11-fra-opening, s11-fra-expand-tiles, s11-fra-brackets-table, s11-fra-bar-thirds, s11-fra-times12, s11-fra-every-term, s11-fra-numerator, s11-fra-times10, s11-fra-percent, s11-fra-ratios, s11-fra-cross, s11-fra-plan]
+sources: [oconnor1997, oconnor2000c, rusczyk2007, kodaira1992, wu2020]
+source: content/S11-expressions-and-equations/08-fractions-brackets/chapter.yaml
+source_hash: "d1d18560"
+translator: agent
+reviewed_by: ""
