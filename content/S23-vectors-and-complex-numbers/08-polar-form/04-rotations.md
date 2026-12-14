@@ -29,6 +29,9 @@ $$ z' = c + u(z - c), \qquad u = \cos\alpha + i\sin\alpha. $$ {#eq:polar-rotate-
 The rotation keeps the distance to $c$ and turns the arrow from $c$ to $z$ through $\alpha$. The arrow from $c$ to $z$ is the complex number $z - c$, and the arrow from $c$ to $z'$ is $z' - c$. So $z' - c$ is $z - c$ turned about $0$ through $\alpha$, that is $z' - c = u(z - c)$.
 :::
 
+::: lean prop:polar-rotate-about
+:::
+
 ::: figure fig:polar-rotate-about {fig=s23-polar-rotate-about width=0.95}
 The rotation about $c = 3 + 2i$ through $\pi/2$, applied to $z = 5 + 3i$. (a) Move $c$ to $0$: $z - c = 2 + i$. (b) Turn about $0$: $i(z - c) = -1 + 2i$. (c) Move $0$ back to $c$: $z' = c + i(z - c) = 2 + 4i$.
 :::

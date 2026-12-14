@@ -29,6 +29,9 @@ For complex numbers $z \ne 0$ and $w \ne 0$:
 2. if $\alpha$ is an argument of $z$ and $\beta$ is an argument of $w$, then $\alpha + \beta$ is an argument of $zw$.
 :::
 
+::: lean cor:polar-mod-arg
+:::
+
 The first fact holds for $z = 0$ or $w = 0$ too, since both sides are then $0$.
 
 ## The picture
@@ -72,6 +75,9 @@ $$ \frac{1}{w} = \frac{1}{s}\big(\cos(-\beta) + i\sin(-\beta)\big) \quad\text{an
 
 ::: proof
 By @thm:polar-product, $w$ times the first right side is $s \cdot \frac{1}{s}(\cos 0 + i\sin 0) = 1$. So the first right side is $1/w$. Then $z/w = z \cdot (1/w)$, and @thm:polar-product gives the second formula.
+:::
+
+::: lean prop:polar-quotient
 :::
 
 For example, $\dfrac{1 + \sqrt{3}\,i}{1 + i} = \dfrac{2}{\sqrt{2}}\left(\cos\left(\dfrac{\pi}{3} - \dfrac{\pi}{4}\right) + i\sin\left(\dfrac{\pi}{3} - \dfrac{\pi}{4}\right)\right) = \sqrt{2}\left(\cos\dfrac{\pi}{12} + i\sin\dfrac{\pi}{12}\right)$.

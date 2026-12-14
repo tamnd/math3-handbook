@@ -35,6 +35,9 @@ For real numbers $\alpha$, $\beta$, $\theta$ and every integer $n$:
 Rule 1 is @thm:polar-product for two numbers of modulus $1$. For rule 2, $|e^{i\theta}|^2 = \cos^2\theta + \sin^2\theta = 1$, and $e^{-i\theta} = \cos\theta - i\sin\theta$ is the conjugate. By rule 1, $e^{i\theta} e^{-i\theta} = e^{0} = 1$. Rule 3 is @thm:moivre-formula. Rule 4 is @prop:polar-equal for two numbers of modulus $1$.
 :::
 
+::: lean prop:moivre-exp-rules
+:::
+
 With these rules, we compute in exponential form as with powers of real numbers:
 $$ re^{i\alpha} \cdot se^{i\beta} = rs\, e^{i(\alpha + \beta)}, \qquad \frac{re^{i\alpha}}{se^{i\beta}} = \frac{r}{s} e^{i(\alpha - \beta)}, \qquad (re^{i\theta})^n = r^n e^{in\theta}. $$
 

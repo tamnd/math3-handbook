@@ -27,6 +27,9 @@ To have one number for each $z$, we choose one argument.
 Let $z \ne 0$. The **principal argument** of $z$, written $\arg z$, is the argument $\theta$ of $z$ with $-\pi < \theta \le \pi$.
 :::
 
+::: lean def:polar-principal-argument
+:::
+
 There is exactly one such argument. The arguments of $z$ are spaced $2\pi$ apart, and the interval $(-\pi, \pi]$ has the length $2\pi$ and contains only one of its two ends. The upper half plane gives the principal arguments from $0$ to $\pi$, and the lower half plane gives those between $-\pi$ and $0$. On the negative real axis the principal argument is $\pi$, not $-\pi$.
 
 ::: example ex:polar-four-quadrants

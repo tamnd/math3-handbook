@@ -34,6 +34,9 @@ In a classroom, the edge where the front wall meets the ceiling and an edge in a
 Two lines in space are **skew lines** when they are not parallel and have no common point.
 :::
 
+::: lean def:skew-lines
+:::
+
 ::: theorem thm:space-two-lines (Two lines in space)
 Let $\ell$ be the line $\mathbf{r} = \mathbf{a} + t\mathbf{d}$ and $m$ the line $\mathbf{r} = \mathbf{b} + s\mathbf{e}$ in space. Exactly one of the following holds.
 

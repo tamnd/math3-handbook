@@ -56,6 +56,9 @@ $$ \overrightarrow{OM} = \tfrac{1}{2}\left(\overrightarrow{OA} + \overrightarrow
 Since $M$ is the midpoint, $\overrightarrow{AM} = \overrightarrow{MB}$, and so $\overrightarrow{BM} = -\overrightarrow{AM}$. By the triangle rule, $\overrightarrow{OM} = \overrightarrow{OA} + \overrightarrow{AM}$ and $\overrightarrow{OM} = \overrightarrow{OB} + \overrightarrow{BM} = \overrightarrow{OB} - \overrightarrow{AM}$. Add the two equations: $2\overrightarrow{OM} = \overrightarrow{OA} + \overrightarrow{OB}$. Multiply by $\tfrac{1}{2}$.
 :::
 
+::: lean prop:midpoint-vector
+:::
+
 In a picture, @eq:midpoint says that $\overrightarrow{OM}$ is half the diagonal $\overrightarrow{OC}$ of the parallelogram that $\overrightarrow{OA}$ and $\overrightarrow{OB}$ span, because the diagonals of a parallelogram bisect each other (@fig:midpoint).
 
 ::: figure fig:midpoint {fig=s23-midpoint width=0.5}
@@ -74,6 +77,9 @@ Then $\overrightarrow{AG} = \tfrac{2}{3}\overrightarrow{AM_A}$, $\overrightarrow
 Write $\mathbf{a} = \overrightarrow{OA}$, $\mathbf{b} = \overrightarrow{OB}$ and $\mathbf{c} = \overrightarrow{OC}$. By @eq:midpoint, $\overrightarrow{OM_A} = \tfrac{1}{2}(\mathbf{b} + \mathbf{c})$. By @eq:difference,
 $$ \overrightarrow{AM_A} = \tfrac{1}{2}(\mathbf{b} + \mathbf{c}) - \mathbf{a}, \qquad \overrightarrow{AG} = \tfrac{1}{3}(\mathbf{a} + \mathbf{b} + \mathbf{c}) - \mathbf{a} = \tfrac{1}{3}(\mathbf{b} + \mathbf{c}) - \tfrac{2}{3}\mathbf{a}. $$
 The last vector is $\tfrac{2}{3}\left(\tfrac{1}{2}(\mathbf{b} + \mathbf{c}) - \mathbf{a}\right) = \tfrac{2}{3}\overrightarrow{AM_A}$. By @prop:collinear-points, $G$ lies on the line $AM_A$, two thirds of the way from $A$. The formula @eq:centroid does not change when we exchange the letters $A$, $B$ and $C$, so the same computation works for $B$ and for $C$.
+:::
+
+::: lean thm:medians-meet
 :::
 
 ::: figure fig:centroid {fig=s23-centroid width=0.55}

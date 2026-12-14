@@ -25,6 +25,9 @@ The roots of $p$ are the numbers $z_1, \dots, z_n$, and no other numbers.
 We use induction on $n$. For $n = 1$, $a_1 z + a_0 = a_1\left(z - \left(-\frac{a_0}{a_1}\right)\right)$. Let $n \ge 2$. By @thm:fta-fundamental, $p$ has a root $z_1$, and by @thm:fta-factor, $p(z) = (z - z_1)\,q(z)$, where $q$ has degree $n - 1$ and the leading coefficient $a_n$. By the induction hypothesis, $q(z) = a_n(z - z_2) \cdots (z - z_n)$. For the last claim, put $z = c$ in @eq:fta-linear-factors. The product is $0$ exactly when one factor $c - z_j$ is $0$.
 :::
 
+::: lean cor:fta-linear-factors
+:::
+
 A number can appear more than once in the list $z_1, \dots, z_n$. For example, $z^3 - 3z + 2 = (z - 1)^2(z + 2)$. The number of times that $c$ appears is the [multiplicity]{.idx} of the root $c$. Here $1$ is a root of multiplicity $2$, and $-2$ is a root of multiplicity $1$. If we count each root as many times as its multiplicity, a polynomial of degree $n$ has exactly $n$ roots.
 
 ::: example ex:fta-z4-minus-1
@@ -53,6 +56,9 @@ Let $p$ be a polynomial with real coefficients. If $c$ is a root of $p$, then $\
 The conjugate of a sum is the sum of the conjugates, and the conjugate of a product is the product of the conjugates (Chapter 7). A real number $a$ has $\overline{a} = a$. So
 $$ \overline{p(c)} = \overline{a_n}\,\overline{c}^{\,n} + \dots + \overline{a_1}\,\overline{c} + \overline{a_0} = a_n\,\overline{c}^{\,n} + \dots + a_1\,\overline{c} + a_0 = p(\overline{c}). $$
 If $p(c) = 0$, then $p(\overline{c}) = \overline{0} = 0$.
+:::
+
+::: lean thm:fta-conjugate-roots
 :::
 
 The roots of a real polynomial are thus symmetric in the real axis. Panel (a) of @fig:fta-conjugate shows the five roots of $z^5 + z + 1$. Two of them are the cube roots of unity $\omega$ and $\overline{\omega}$, since $z^5 + z + 1 = (z^2 + z + 1)(z^3 - z^2 + 1)$.

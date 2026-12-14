@@ -20,6 +20,9 @@ $$ \cos 3\theta + i\sin 3\theta = (c + is)^3 = c^3 + 3c^2(is) + 3c(is)^2 + (is)^
 Two complex numbers are equal when their real parts and imaginary parts are equal. So $\cos 3\theta = c^3 - 3cs^2$ and $\sin 3\theta = 3c^2 s - s^3$. With $s^2 = 1 - c^2$ the first gives $c^3 - 3c(1 - c^2) = 4c^3 - 3c$. With $c^2 = 1 - s^2$ the second gives $3(1 - s^2)s - s^3 = 3s - 4s^3$.
 :::
 
+::: lean prop:moivre-triple
+:::
+
 The same method works for every $n$. The expansion of $(c + is)^n$ has $n + 1$ terms, and the terms with even powers of $i$ are real.
 
 ::: example ex:moivre-cos4
@@ -57,6 +60,9 @@ $$ z^n + \frac{1}{z^n} = 2\cos n\theta \quad\text{and}\quad z^n - \frac{1}{z^n} 
 
 ::: proof
 By @thm:moivre-formula, $z^n = \cos n\theta + i\sin n\theta$ and $z^{-n} = \cos(-n\theta) + i\sin(-n\theta) = \cos n\theta - i\sin n\theta$. Add and subtract these two equations.
+:::
+
+::: lean prop:moivre-z-plus-inverse
 :::
 
 So $z^n$ and $z^{-n}$ are mirror images in the real axis, and their sum is real (@fig:moivre-z-plus-inverse).

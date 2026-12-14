@@ -20,6 +20,9 @@ The first part is the fact from geometry: $\overrightarrow{AP} = \mathbf{p} - \m
 For the converse, find one point $A$ with $\mathbf{n} \cdot \mathbf{a} = c$. One component of $\mathbf{n}$ is not $0$, say $n_1$; then $A = (c / n_1, 0, 0)$ works, and the other cases are the same. The equation $\mathbf{n} \cdot \mathbf{p} = c$ is then $\mathbf{n} \cdot \mathbf{p} = \mathbf{n} \cdot \mathbf{a}$, which is @eq:space-plane. By the first part, its points form the plane through $A$ with the normal $\mathbf{n}$.
 :::
 
+::: lean prop:space-plane-equation
+:::
+
 @fig:space-plane-normal shows a piece of a plane with its normal vector. As in the plane, you read a normal vector off an equation: the plane $2x - y + 3z = 6$ has the normal $(2, -1, 3)$.
 
 ::: figure fig:space-plane-normal {fig=s23-space-plane-normal width=0.55}

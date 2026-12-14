@@ -15,6 +15,9 @@ Let $\mathbf{v} \ne \mathbf{0}$. The **projection** of $\mathbf{u}$ onto $\mathb
 $$ \operatorname{proj}_{\mathbf{v}} \mathbf{u} = \frac{\mathbf{u} \cdot \mathbf{v}}{\mathbf{v} \cdot \mathbf{v}}\,\mathbf{v}. $$ {#eq:dot-projection}
 :::
 
+::: lean def:dot-projection
+:::
+
 The fraction is a number, a dot product divided by a dot product, and it multiplies the vector $\mathbf{v}$. So the projection is a vector along $\mathbf{v}$.
 
 ::: theorem thm:dot-projection (Splitting a vector along a direction)

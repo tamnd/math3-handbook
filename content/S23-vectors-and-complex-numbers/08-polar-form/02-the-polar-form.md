@@ -10,6 +10,9 @@ $$ z = r(\cos\theta + i\sin\theta) $$ {#eq:polar-form}
 is a **polar form** of $z$.
 :::
 
+::: lean def:polar-form
+:::
+
 The numbers $r$ and $\theta$ are the polar coordinates of the point $z$. In a polar form the factor $r$ is positive, and the same angle $\theta$ appears in the cosine and in the sine. Each $z \ne 0$ has many polar forms, one for each argument. When we use $\theta = \arg z$, we get one of them, and we call it the polar form with the principal argument. The number $0$ has no polar form, because it has no argument.
 
 ## From one form to the other
@@ -39,6 +42,9 @@ Let $r > 0$ and $s > 0$. Then $r(\cos\alpha + i\sin\alpha) = s(\cos\beta + i\sin
 
 ::: proof
 The modulus of $r(\cos\alpha + i\sin\alpha)$ is $\sqrt{r^2\cos^2\alpha + r^2\sin^2\alpha} = r$. So equal numbers give $r = s$. Then $\cos\alpha = \cos\beta$ and $\sin\alpha = \sin\beta$, so $\alpha$ and $\beta$ are arguments of the same number. By Section 1, they differ by $2\pi k$. Conversely, if $r = s$ and $\alpha = \beta + 2\pi k$, the cosines and the sines are equal.
+:::
+
+::: lean prop:polar-equal
 :::
 
 So a number has one modulus, and its arguments are known up to multiples of $2\pi$. This is all we need for the next section.

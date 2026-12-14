@@ -24,6 +24,9 @@ Let $\mathbf{d}$ be a direction vector of $\ell$. Since $\mathbf{n} \cdot \mathb
 For the converse, find one point $A$ with $n_1 a_1 + n_2 a_2 = c$. If $n_1 \ne 0$, take $A = (c / n_1, 0)$; if $n_1 = 0$, take $A = (0, c / n_2)$. Then $n_1 x + n_2 y = c$ says $\mathbf{n} \cdot \mathbf{p} = \mathbf{n} \cdot \mathbf{a}$, which is @eq:line-normal. By the first part, these points form the line through $A$ along $\mathbf{m}$, and $\mathbf{n}$ is a normal vector of it.
 :::
 
+::: lean prop:line-normal-equation
+:::
+
 @fig:line-normal shows the meaning of @eq:line-normal. A point $P$ of the line gives an arrow $\overrightarrow{AP}$ along the line, perpendicular to $\mathbf{n}$. A point $Q$ off the line gives an arrow $\overrightarrow{AQ}$ that is not perpendicular to $\mathbf{n}$.
 
 ::: figure fig:line-normal {fig=s23-line-normal width=0.55}
@@ -62,6 +65,9 @@ In particular, the lines are perpendicular if and only if $\mathbf{d} \cdot \mat
 
 ::: proof
 Let $\varphi$ be the angle between the vectors $\mathbf{d}$ and $\mathbf{e}$, so that $\cos\varphi = \mathbf{d} \cdot \mathbf{e} / (\lVert \mathbf{d} \rVert \, \lVert \mathbf{e} \rVert)$ by Chapter 3. The arrows of $\mathbf{d}$ and $\mathbf{e}$ from the meeting point lie along the two lines, so $\varphi$ is one of the angles between the lines. If $\mathbf{d} \cdot \mathbf{e} \ge 0$, then $\varphi \le 90^\circ$, so $\theta = \varphi$ and $\cos\theta = |\mathbf{d} \cdot \mathbf{e}| / (\lVert \mathbf{d} \rVert \, \lVert \mathbf{e} \rVert)$. If $\mathbf{d} \cdot \mathbf{e} < 0$, then $\theta = 180^\circ - \varphi$, and $\cos\theta = -\cos\varphi$, which again is @eq:line-angle. The lines are perpendicular when $\theta = 90^\circ$, that is, when $\cos\theta = 0$, that is, when $\mathbf{d} \cdot \mathbf{e} = 0$.
+:::
+
+::: lean prop:line-angle
 :::
 
 @fig:line-angle shows the two cases. With $\mathbf{d} = (3, 1)$ and $\mathbf{e} = (-2, 3)$ we get $\mathbf{d} \cdot \mathbf{e} = -6 + 3 = -3$, so the angle between the vectors is more than $90^\circ$. Formula @eq:line-angle gives $\cos\theta = 3 / (\sqrt{10}\,\sqrt{13}) = 3 / \sqrt{130}$, so $\theta \approx 74.7^\circ$. This is also the angle between $\mathbf{d}$ and $-\mathbf{e}$, another direction vector of the second line.

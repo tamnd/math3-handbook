@@ -13,6 +13,9 @@ Let $\mathbf{v} = a\,\mathbf{e}_1 + b\,\mathbf{e}_2$. The numbers $a$ and $b$ ar
 $$ \mathbf{v} = \begin{bmatrix} a \\ b \end{bmatrix}. $$
 :::
 
+::: lean def:coord-components
+:::
+
 A vector written in this way is a column of two numbers. In a line of text a column takes too much room, so we also write $\mathbf{v} = (a, b)$. Both forms mean the same vector. The column is the form that A1 Linear Algebra uses, and it is the form for long computations.
 
 To read the components of an arrow on a grid, count the steps. Go from the start of the arrow to its end: the first component is the number of steps to the right, and the second is the number of steps up. A step to the left or down counts as $-1$. In @fig:coord-components the vector $\mathbf{v}$ goes 4 steps right and 3 steps up, so $\mathbf{v} = 4\mathbf{e}_1 + 3\mathbf{e}_2 = (4, 3)$.
@@ -37,6 +40,9 @@ Let $\mathbf{u} = (u_1, u_2)$ and $\mathbf{v} = (v_1, v_2)$. Then $\mathbf{u} = 
 
 ::: proof
 If the components are equal, then $\mathbf{u} = u_1\mathbf{e}_1 + u_2\mathbf{e}_2 = v_1\mathbf{e}_1 + v_2\mathbf{e}_2 = \mathbf{v}$. If $\mathbf{u} = \mathbf{v}$, then $u_1\mathbf{e}_1 + u_2\mathbf{e}_2$ and $v_1\mathbf{e}_1 + v_2\mathbf{e}_2$ are two splits of one vector. By the uniqueness in @thm:two-directions, $u_1 = v_1$ and $u_2 = v_2$.
+:::
+
+::: lean prop:coord-equal
 :::
 
 So one vector equation in the plane is the same as two equations of numbers. This is the reason why vectors save work: one line of vectors carries two lines of numbers.

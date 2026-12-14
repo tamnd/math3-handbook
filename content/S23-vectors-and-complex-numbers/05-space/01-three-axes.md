@@ -14,6 +14,9 @@ The three axes can be arranged in two ways, which are mirror images of each othe
 The axes form a **right-handed system** when the following holds. Seen from the tip of $\mathbf{e}_3$, the quarter turn that takes $\mathbf{e}_1$ to $\mathbf{e}_2$ is counterclockwise.
 :::
 
+::: lean def:right-handed-system
+:::
+
 There is a rule for the hand. Curl the fingers of your right hand from $\mathbf{e}_1$ toward $\mathbf{e}_2$. In a right-handed system, your thumb then points along $\mathbf{e}_3$. In this book we always use a right-handed system, with the $z$-axis up and the $x$-axis toward the reader, as in @fig:space-axes (a).
 
 ::: figure fig:space-axes {fig=s23-space-axes width=0.75}

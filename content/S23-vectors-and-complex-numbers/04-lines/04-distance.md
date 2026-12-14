@@ -20,6 +20,9 @@ $$ \mathbf{d} \cdot (\mathbf{p} - \mathbf{f}) = \mathbf{d} \cdot (\mathbf{p} - \
 by the choice of $t_0$. So $\overrightarrow{FP}$ is perpendicular to $\mathbf{d}$. Let $Q$ be another point of $\ell$, with $\mathbf{q} = \mathbf{a} + t\mathbf{d}$. Then $\overrightarrow{FQ} = (t - t_0)\mathbf{d}$ is perpendicular to $\overrightarrow{FP}$, and the triangle $PFQ$ has a right angle at $F$. By Pythagoras, $PQ^2 = PF^2 + FQ^2 > PF^2$, since $FQ > 0$.
 :::
 
+::: lean prop:line-foot
+:::
+
 The point $F$ is the [foot of the perpendicular]{.idx} from $P$ to $\ell$ (@fig:line-foot). If $P$ lies on $\ell$, then $F = P$. The vector $t_0\mathbf{d}$ is the [[vector-projection]] of $\mathbf{p} - \mathbf{a}$ on $\mathbf{d}$ from Chapter 3. So the foot is $A$ plus the projection of $\overrightarrow{AP}$ on the line.
 
 ::: figure fig:line-foot {fig=s23-line-foot width=0.55}

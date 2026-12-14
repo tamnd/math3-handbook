@@ -60,6 +60,9 @@ Two vectors $\mathbf{u}$ and $\mathbf{v}$ that are not $\mathbf{0}$ are perpendi
 By @eq:dot-cosine, $\mathbf{u} \cdot \mathbf{v} = 0$ exactly when $\cos\theta = 0$, since both lengths are positive. For $0^\circ \le \theta \le 180^\circ$ this happens only at $\theta = 90^\circ$.
 :::
 
+::: lean cor:dot-perpendicular
+:::
+
 Perpendicular vectors are also called [[orthogonal>|orthogonal]]. We also call the zero vector orthogonal to every vector, because $\mathbf{0} \cdot \mathbf{v} = 0$. This keeps the test "dot product 0" free of exceptions.
 
 ::: example ex:dot-right-angle
@@ -82,6 +85,9 @@ Let $AB$ be a diameter of a circle, and let $P$ be a point of the circle other t
 Put the origin at the centre of the circle, and let $r$ be its radius (@fig:dot-thales). Then $\mathbf{b} = -\mathbf{a}$, and $\lVert \mathbf{a} \rVert = \lVert \mathbf{p} \rVert = r$. By @eq:dot-square-difference,
 $$ \overrightarrow{PA} \cdot \overrightarrow{PB} = (\mathbf{a} - \mathbf{p}) \cdot (-\mathbf{a} - \mathbf{p}) = -(\mathbf{a} - \mathbf{p}) \cdot (\mathbf{a} + \mathbf{p}) = -(\lVert \mathbf{a} \rVert^2 - \lVert \mathbf{p} \rVert^2) = 0. $$
 The two vectors are not $\mathbf{0}$, since $P \ne A$ and $P \ne B$. By @cor:dot-perpendicular they are perpendicular.
+:::
+
+::: lean thm:dot-thales
 :::
 
 ::: figure fig:dot-thales {fig=s23-dot-thales width=0.55}

@@ -39,6 +39,9 @@ $$ 1 + \omega^m + \omega^{2m} + \dots + \omega^{(n - 1)m} = \begin{cases} n & \t
 Let $\zeta = \omega^m$. If $n$ divides $m$, then $\zeta = 1$ by @prop:uni-powers, and each of the $n$ terms is $1$. Otherwise $\zeta \ne 1$ and $\zeta^n = (\omega^n)^m = 1$. As in the proof of @thm:uni-sum-zero, the sum $S$ satisfies $\zeta S = S$, so $S = 0$.
 :::
 
+::: lean prop:uni-power-sums
+:::
+
 ::: example ex:uni-cos72
 Compute $\cos 72^\circ$ exactly.
 
@@ -87,6 +90,9 @@ Let $n \ge 1$.
 1. Each power $\zeta^j$ is an $n$-th root of unity, because $(\zeta^j)^n = (\zeta^n)^j = 1$. Suppose $\zeta^j = \zeta^l$ with $0 \le j < l \le n - 1$. Then $\zeta^{l - j} = 1$ with $0 < l - j < n$, which is not possible for a primitive root. So the $n$ powers are different. There are only $n$ roots of unity (@thm:uni-roots-of-unity), so the powers are all of them.
 
 2. By @prop:uni-powers, $(\omega^k)^m = \omega^{km}$ is $1$ exactly when $n$ divides $km$. Let $d$ be the greatest common factor of $k$ and $n$. If $d > 1$, take $m = \frac{n}{d}$. Then $1 \le m < n$ and $km = \frac{k}{d}\,n$ is a multiple of $n$, so $\omega^k$ is not primitive. If $d = 1$ and $n$ divides $km$, then $n$ divides $m$. This is a fact from the arithmetic of whole numbers: a number that divides a product and has no common factor with one factor divides the other factor. So the smallest $m \ge 1$ with $(\omega^k)^m = 1$ is $m = n$, and $\omega^k$ is primitive. @fig:unity-primitive shows both cases for $n = 12$.
+:::
+
+::: lean prop:uni-primitive
 :::
 
 ::: figure fig:unity-primitive {fig=s23-unity-primitive width=1.0}

@@ -10,6 +10,9 @@ A car drives east at 50 km/h. In one hour it makes a move $\mathbf{v}$, 50 km ea
 Let $\mathbf{v}$ be a vector and let $t$ be a real number. If $t = 0$ or $\mathbf{v} = \mathbf{0}$, then $t\mathbf{v} = \mathbf{0}$. Otherwise $t\mathbf{v}$ is the vector of length $|t| \, \lVert \mathbf{v} \rVert$ that points the same way as $\mathbf{v}$ when $t > 0$ and the opposite way when $t < 0$.
 :::
 
+::: lean def:multiple-of-vector
+:::
+
 In this role, a real number is called a **scalar**, because it changes the scale of the arrow. The vector $t\mathbf{v}$ is a [[scalar-multiple>]] of $\mathbf{v}$. @fig:multiples shows some multiples of one vector. The definition gives the length rule
 $$ \lVert t\mathbf{v} \rVert = |t| \, \lVert \mathbf{v} \rVert, $$ {#eq:length-of-multiple}
 which holds in every case, also when $t = 0$ or $\mathbf{v} = \mathbf{0}$.
@@ -24,6 +27,9 @@ A multiple of $\mathbf{v}$ with length 1 is useful: if $\mathbf{v} \ne \mathbf{0
 
 ::: definition def:parallel-vectors (Parallel vectors)
 Two nonzero vectors $\mathbf{u}$ and $\mathbf{v}$ are **parallel** if $\mathbf{v} = t\mathbf{u}$ for some real number $t$.
+:::
+
+::: lean def:parallel-vectors
 :::
 
 The number $t$ is not $0$, since $\mathbf{v} \ne \mathbf{0}$, so then also $\mathbf{u} = \frac{1}{t}\mathbf{v}$. The arrows of two parallel vectors lie on parallel lines, or on one line. We do not call the zero vector parallel to anything; some books call it parallel to every vector.
@@ -52,6 +58,9 @@ Part (d) holds by the definition and by the remark above it. For (a) and (b), le
 For (c), first let $t > 0$. Draw $\mathbf{u} = \overrightarrow{OA}$ and $\mathbf{v} = \overrightarrow{AB}$, so that $\mathbf{u} + \mathbf{v} = \overrightarrow{OB}$. Let $A'$ and $B'$ be the points with $\overrightarrow{OA'} = t\mathbf{u}$ and $\overrightarrow{OB'} = t\overrightarrow{OB}$. If $O$, $A$ and $B$ do not lie on one line, the triangles $OAB$ and $OA'B'$ have the same angle at $O$, and the sides at $O$ in the ratio $t$. So they are similar, $A'B'$ is parallel to $AB$, points the same way and is $t$ times as long. This says $\overrightarrow{A'B'} = t\mathbf{v}$, and so $t\mathbf{u} + t\mathbf{v} = \overrightarrow{OA'} + \overrightarrow{A'B'} = \overrightarrow{OB'} = t(\mathbf{u} + \mathbf{v})$. If $O$, $A$ and $B$ lie on one line, use a number line on it as in (a): a stretch by $t$ from $O$ multiplies all the numbers by $t$, and $t(a + b) = ta + tb$. For $t = 0$ both sides are $\mathbf{0}$. For $t < 0$, write $t = -r$ with $r > 0$. By (b) and (d), $t\mathbf{w} = -(r\mathbf{w})$ for every vector $\mathbf{w}$, so $t(\mathbf{u} + \mathbf{v}) = -(r\mathbf{u} + r\mathbf{v})$. The vector $-(r\mathbf{u}) - (r\mathbf{v})$ added to $r\mathbf{u} + r\mathbf{v}$ gives $\mathbf{0}$, so it is the opposite vector $-(r\mathbf{u} + r\mathbf{v})$, and it equals $t\mathbf{u} + t\mathbf{v}$.
 :::
 
+::: lean prop:multiple-rules
+:::
+
 With these rules and the rules of addition you can solve equations for an unknown vector as you solve equations for an unknown number.
 
 ::: example ex:solve-for-vector
@@ -68,6 +77,9 @@ Let $A$ and $B$ be different points. A point $C$ lies on the line $AB$ if and on
 
 ::: proof
 Put a number line on the line $AB$ with $A$ at $0$ and $B$ at $1$; then $\overrightarrow{AB}$ is the arrow from $0$ to $1$. If $C$ is on the line, let $t$ be its number. The arrow from $0$ to $t$ has length $|t|$ units, which is $|t| \, \lVert \overrightarrow{AB} \rVert$, and it points the way of $\overrightarrow{AB}$ when $t > 0$ and the other way when $t < 0$. So $\overrightarrow{AC} = t\overrightarrow{AB}$. Conversely, if $\overrightarrow{AC} = t\overrightarrow{AB}$, the arrow of $t\overrightarrow{AB}$ from $A$ ends at the point $t$ of the number line, and by @prop:arrow-from-any-point this end is $C$. So $C$ is on the line. The number $t$ is unique because different numbers give different points of the line.
+:::
+
+::: lean prop:collinear-points
 :::
 
 ::: figure fig:collinear {fig=s23-collinear width=0.6}

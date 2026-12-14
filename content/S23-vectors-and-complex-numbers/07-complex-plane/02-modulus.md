@@ -10,6 +10,9 @@ $$ |z| = \sqrt{a^2 + b^2}. $$
 It is the distance from $0$ to the point $z$, and the [[length>]] of the vector $(a, b)$.
 :::
 
+::: lean def:plane-modulus
+:::
+
 For example $|3 + 4i| = \sqrt{9 + 16} = 5$ (@fig:plane-modulus (a)), $|-5 + 12i| = 13$, $|-2i| = 2$ and $|1 + i| = \sqrt{2}$. For a real number $a = a + 0i$ the modulus is $\sqrt{a^2}$, the absolute value of $a$. So the symbol $|z|$ means the same thing as before when $z$ is real.
 
 ::: pitfall pit:plane-modulus-i (No $i$ under the root)
@@ -83,6 +86,9 @@ $$ |z + w|^2 = (z + w)(\overline{z} + \overline{w}) = |z|^2 + |w|^2 + \overline{
 The number $z\overline{w}$ is the conjugate of $\overline{z}w$, so the last two terms add to $2\operatorname{Re}(\overline{z}w)$. By rules (e), (c) and (b), $\operatorname{Re}(\overline{z}w) \le |\overline{z}w| = |z|\,|w|$. So
 $$ |z + w|^2 \le |z|^2 + |w|^2 + 2|z|\,|w| = (|z| + |w|)^2, $$
 and taking square roots gives @eq:plane-triangle. Equality holds exactly when $\operatorname{Re}(\overline{z}w) = |\overline{z}w|$, that is when $\overline{z}w$ is a real number $s \ge 0$. If $z \ne 0$, multiply $\overline{z}w = s$ by $z$: then $|z|^2 w = sz$, so $w = tz$ with $t = \frac{s}{|z|^2} \ge 0$. Conversely, $w = tz$ with $t \ge 0$ gives $\overline{z}w = t|z|^2 \ge 0$.
+:::
+
+::: lean thm:plane-triangle
 :::
 
 ::: figure fig:plane-triangle {fig=s23-plane-triangle width=0.8}

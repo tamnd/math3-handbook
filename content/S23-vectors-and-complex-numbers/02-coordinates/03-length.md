@@ -13,6 +13,9 @@ $$ \lVert \mathbf{v} \rVert = \sqrt{a^2 + b^2}. $$ {#eq:coord-length}
 Draw the arrow of $\mathbf{v}$ from $O$ to the point $V = (a, b)$, and let $V_1 = (a, 0)$. If $a$ and $b$ are not 0, then $O V_1 V$ is a triangle with a right angle at $V_1$ (@fig:coord-length). Its legs have lengths $|a|$ and $|b|$, and its hypotenuse is the arrow. By Pythagoras' theorem $\lVert \mathbf{v} \rVert^2 = |a|^2 + |b|^2 = a^2 + b^2$. If $a = 0$ or $b = 0$, the arrow lies on an axis and its length is $|b|$ or $|a|$, which is again $\sqrt{a^2 + b^2}$.
 :::
 
+::: lean prop:coord-length
+:::
+
 ::: figure fig:coord-length {fig=s23-coord-length width=0.55}
 The vector $(4, 3)$ is the hypotenuse of a right triangle with legs 4 and 3. Its length is $\sqrt{4^2 + 3^2} = 5$.
 :::
@@ -26,6 +29,9 @@ $$ AB = \lVert \overrightarrow{AB} \rVert = \sqrt{(b_1 - a_1)^2 + (b_2 - a_2)^2}
 
 ::: proof
 The distance $AB$ is the length of the arrow from $A$ to $B$, and $\overrightarrow{AB} = (b_1 - a_1, b_2 - a_2)$ by @thm:coord-arrow. Apply @prop:coord-length.
+:::
+
+::: lean cor:coord-distance
 :::
 
 ::: example ex:coord-triangle-sides

@@ -79,6 +79,9 @@ Let $n \ge 1$, and let $\omega$ be as in @eq:uni-omega.
 3. A root of unity has modulus $1$, so $z\overline{z} = |z|^2 = 1$ and $\frac{1}{z} = \overline{z}$. Also $\overline{z}^{\,n} = \overline{z^n} = \overline{1} = 1$. Finally $\omega^k\,\omega^{n - k} = \omega^n = 1$, so $\omega^{n - k} = \frac{1}{\omega^k} = \overline{\omega^k}$.
 :::
 
+::: lean prop:uni-powers
+:::
+
 Part 3 says that the $n$-th roots of unity come in pairs of conjugates, mirror images in the real axis. A root of unity that is its own conjugate is real. The real ones are $1$, and $-1$ when $n$ is even.
 
 ::: pitfall pit:uni-real-root (Do not take a real root of both sides)

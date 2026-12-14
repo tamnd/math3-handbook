@@ -28,6 +28,9 @@ $$ UV^2 = OU^2 + OV^2 - 2 \cdot OU \cdot OV \cos\theta. $$
 By the rules of the dot product, $UV^2 = \lVert \mathbf{v} - \mathbf{u} \rVert^2 = (\mathbf{v} - \mathbf{u}) \cdot (\mathbf{v} - \mathbf{u}) = \lVert \mathbf{u} \rVert^2 + \lVert \mathbf{v} \rVert^2 - 2\,\mathbf{u} \cdot \mathbf{v}$. Compare the two equations: $\mathbf{u} \cdot \mathbf{v} = \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert \cos\theta$. If $O$, $U$ and $V$ are on one line, then $\mathbf{v} = k\mathbf{u}$ with $k \ne 0$, and $\theta$ is $0^\circ$ for $k > 0$ and $180^\circ$ for $k < 0$. Then both sides of @eq:space-angle are $k / |k| = \pm 1$. Finally, $\theta = 90^\circ$ exactly when $\cos\theta = 0$, that is, when $\mathbf{u} \cdot \mathbf{v} = 0$.
 :::
 
+::: lean prop:space-angle
+:::
+
 So the test for perpendicular vectors is the same as in the plane. For example, $(1, 2, 2) \cdot (2, 1, -2) = 2 + 2 - 4 = 0$, so these two vectors are perpendicular, although no component is $0$. A drawing of the two arrows can hide this, because a flat picture changes angles.
 
 ::: example ex:space-cube-diagonal

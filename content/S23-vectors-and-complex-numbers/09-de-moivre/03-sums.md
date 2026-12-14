@@ -22,6 +22,9 @@ Let $u = \cos\frac{\varphi}{2} + i\sin\frac{\varphi}{2}$. By @thm:moivre-formula
 $$ 1 - u^2 = u(u^{-1} - u) = -2i\sin\frac{\varphi}{2} \cdot u. $$
 :::
 
+::: lean lem:moivre-half-angle
+:::
+
 ## The sum formula
 
 ::: theorem thm:moivre-cos-sum (Sums of cosines and sines)
@@ -56,6 +59,9 @@ $$ \sum_{k = 0}^{n - 1} \cos\frac{2\pi k}{n} = 0 \quad\text{and}\quad \sum_{k = 
 
 ::: proof
 Here $\theta$ is not a multiple of $2\pi$, and $\sin(n\theta/2) = \sin\pi = 0$. So both sums in @eq:moivre-cos-sum are $0$.
+:::
+
+::: lean cor:moivre-full-turn
 :::
 
 In the picture, the $n$ arrows turn a full turn in total, so they close up into a regular polygon with $n$ sides and come back to $0$ (@fig:moivre-closed-polygon). This is also a statement about forces: $n$ equal forces in the directions of a regular polygon are in balance.

@@ -22,10 +22,16 @@ An arrow is a segment with a start and an end. We give it a name.
 Let $A$ and $B$ be points of the plane. The **directed segment** from $A$ to $B$ is the segment $AB$ with a direction: $A$ is its start and $B$ is its end. We draw it as an arrow from $A$ to $B$. When $A = B$, the directed segment is the single point $A$.
 :::
 
+::: lean def:directed-segment
+:::
+
 A directed segment has a place: it starts at one point. The move that it describes has no place: it acts on the whole plane. This move is what we call a vector.
 
 ::: definition def:vector-of-segment (The vector of a directed segment)
 Let $A$ and $B$ be points. The vector $\overrightarrow{AB}$ is the translation of the plane that moves $A$ to $B$. Two directed segments, from $A$ to $B$ and from $C$ to $D$, give the same vector when this translation moves $C$ to $D$; then we write $\overrightarrow{AB} = \overrightarrow{CD}$.
+:::
+
+::: lean def:vector-of-segment
 :::
 
 So a [[vector>]] is a move of the plane, and each directed segment from a point to its image is one picture of it, an [arrow]{.idx} of the vector. A vector has infinitely many arrows, one from each point of the plane. We name vectors with bold letters: $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$. In handwriting, put a small arrow over the letter, $\vec{v}$, or a line under it.
@@ -64,6 +70,9 @@ First, suppose that the four points do not all lie on one line. If $t$ moves $C$
 Second, suppose that the four points lie on one line. Put a number line on it, and let $a$, $b$, $c$ and $d$ be the numbers of $A$, $B$, $C$ and $D$. The translation $t$ moves each point $x$ of the line to $x + (b - a)$. So $t$ moves $C$ to $D$ exactly when $d = c + b - a$, that is, when $a + d = b + c$. Divide by 2: this says that $\tfrac{a + d}{2} = \tfrac{b + c}{2}$, so the midpoints of $AD$ and $BC$ are one point.
 :::
 
+::: lean prop:equal-arrows-midpoint
+:::
+
 You can turn the parallelogram around: $ABDC$ is a parallelogram exactly when $ACDB$ is one. In terms of vectors, $\overrightarrow{AB} = \overrightarrow{CD}$ exactly when $\overrightarrow{AC} = \overrightarrow{BD}$. The proposition proves this too, because both statements say that $AD$ and $BC$ have the same midpoint.
 
 The next fact says that you can draw a vector from any point you like, and the end point is fixed.
@@ -74,6 +83,9 @@ Let $\mathbf{v}$ be a vector and let $P$ be a point. Then there is exactly one p
 
 ::: proof
 The vector $\mathbf{v}$ is a translation. Let $Q$ be the image of $P$ under it. The vector $\overrightarrow{PQ}$ is the translation that moves $P$ to $Q$, and by fact 1 there is only one, so $\overrightarrow{PQ} = \mathbf{v}$. If also $\overrightarrow{PR} = \mathbf{v}$, then $\mathbf{v}$ moves $P$ to $R$; a translation moves $P$ to one point only, so $R = Q$.
+:::
+
+::: lean prop:arrow-from-any-point
 :::
 
 We say that $\mathbf{v}$ moves $P$ to $Q$, or that we draw $\mathbf{v}$ from $P$.

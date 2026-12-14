@@ -10,6 +10,9 @@ $$ z + w = (a + c) + (b + d)i, \qquad z - w = (a - c) + (b - d)i, $$ {#eq:cx-sum
 $$ zw = (ac - bd) + (ad + bc)i. $$ {#eq:cx-product}
 :::
 
+::: lean def:cx-operations
+:::
+
 So we add the real parts and add the imaginary parts. The formula for the product comes from the four products of terms in $(a + bi)(c + di)$, as in @fig:cx-product-grid:
 $$ (a + bi)(c + di) = ac + adi + bci + bdi^2 = (ac - bd) + (ad + bc)i. $$
 You do not need to learn @eq:cx-product by heart. Expand the brackets and put $-1$ in place of $i^2$.

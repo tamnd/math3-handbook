@@ -15,6 +15,9 @@ Let $\mathbf{u} = (u_1, u_2)$ and $\mathbf{v} = (v_1, v_2)$. The dot product of 
 $$ \mathbf{u} \cdot \mathbf{v} = u_1 v_1 + u_2 v_2. $$ {#eq:dot-coordinates}
 :::
 
+::: lean def:dot-coordinates
+:::
+
 The [[dot-product>|dot product]] multiplies the first components, multiplies the second components, and adds the two results. Its result is a number, not a vector. For this reason it is also called the [scalar product]{.idx}. We read $\mathbf{u} \cdot \mathbf{v}$ as "u dot v". In Section 3 we prove that the dot product gives the work for a move in any direction, not only along the $x$-axis.
 
 ::: example ex:dot-compute
@@ -39,6 +42,9 @@ $$ \mathbf{v} \cdot \mathbf{v} = \lVert \mathbf{v} \rVert^2. $$ {#eq:dot-self}
 
 ::: proof
 For $\mathbf{v} = (v_1, v_2)$, $\mathbf{v} \cdot \mathbf{v} = v_1^2 + v_2^2$, and this is $\lVert \mathbf{v} \rVert^2$ by @eq:coord-length.
+:::
+
+::: lean prop:dot-self
 :::
 
 So $\lVert \mathbf{v} \rVert = \sqrt{\mathbf{v} \cdot \mathbf{v}}$. In A1 Linear Algebra this is the definition of length, for vectors with any number of components.

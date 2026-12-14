@@ -80,6 +80,9 @@ If $\mathbf{v} = t\mathbf{u}$, then $v_1 = t u_1$ and $v_2 = t u_2$, so $u_1 v_2
 Now let $u_1 v_2 = u_2 v_1$. Since $\mathbf{u} \ne \mathbf{0}$, one of $u_1$ and $u_2$ is not 0. Say $u_1 \ne 0$, and put $t = v_1 / u_1$. Then $v_1 = t u_1$, and $v_2 = u_2 v_1 / u_1 = t u_2$. So $\mathbf{v} = t\mathbf{u}$. The case $u_2 \ne 0$ is the same with the roles of the components exchanged.
 :::
 
+::: lean prop:coord-parallel
+:::
+
 The number $u_1 v_2 - u_2 v_1$ comes back in A1 Linear Algebra as the determinant of the two vectors. @exr:coord-area shows that it measures an area.
 
 ::: example ex:coord-collinear

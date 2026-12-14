@@ -8,6 +8,9 @@ Walk 300 m east and then 400 m north. You end 500 m from where you started, in a
 Let $\mathbf{u}$ and $\mathbf{v}$ be vectors. The sum $\mathbf{u} + \mathbf{v}$ is the translation "first $\mathbf{u}$, then $\mathbf{v}$": it moves each point $P$ to the point to which $\mathbf{v}$ moves the image of $P$ under $\mathbf{u}$.
 :::
 
+::: lean def:vector-sum
+:::
+
 The definition speaks about moves. The next theorem says what it means for arrows, and it is the rule that you use in every computation.
 
 ::: theorem thm:triangle-rule (Triangle rule)
@@ -44,6 +47,9 @@ The diagonals of the parallelogram $OACB$ are $OC$ and $AB$, and they have the s
 $$ \overrightarrow{OA} + \overrightarrow{OB} = \overrightarrow{OA} + \overrightarrow{AC} = \overrightarrow{OC}. $$
 :::
 
+::: lean prop:parallelogram-rule
+:::
+
 This is the **parallelogram rule**: the sum of two arrows from $O$ is the diagonal from $O$ of the parallelogram that they span (@fig:parallelogram). The figure shows a second fact. Going around the parallelogram the other way, first $\mathbf{v}$ from $O$ to $B$ and then $\mathbf{u}$ from $B$ to $C$, you also arrive at $C$. So $\mathbf{u} + \mathbf{v} = \mathbf{v} + \mathbf{u}$: the order of two moves does not change where you end.
 
 ::: figure fig:parallelogram {fig=s23-parallelogram width=0.6}
@@ -76,6 +82,9 @@ Let $\mathbf{u}$, $\mathbf{v}$ and $\mathbf{w}$ be vectors. Then
 (c) First $\mathbf{u}$, then the move that moves nothing: this is $\mathbf{u}$.
 :::
 
+::: lean thm:addition-rules
+:::
+
 ::: figure fig:three-arrows {fig=s23-three-arrows width=0.75}
 Three arrows head to tail. (a) Group the first two: the dashed arrow is $\mathbf{u} + \mathbf{v}$. (b) Group the last two: the dashed arrow is $\mathbf{v} + \mathbf{w}$. In both panels the sum goes from $P$ to $Q$.
 :::
@@ -90,6 +99,9 @@ Walk from $A$ to $B$ and back again, and you have not moved. The move back has a
 Let $\mathbf{v} = \overrightarrow{AB}$ be a vector. The **opposite vector** of $\mathbf{v}$ is $-\mathbf{v} = \overrightarrow{BA}$. For two vectors $\mathbf{u}$ and $\mathbf{v}$, the [difference]{.idx sub="of two vectors"} is $\mathbf{u} - \mathbf{v} = \mathbf{u} + (-\mathbf{v})$.
 :::
 
+::: lean def:opposite-vector
+:::
+
 The opposite vector does not depend on the arrow that you pick. If $\overrightarrow{AB} = \overrightarrow{CD}$, then $AD$ and $BC$ have the same midpoint by @prop:equal-arrows-midpoint, and the same proposition, read for the points $B$, $A$, $D$, $C$, gives $\overrightarrow{BA} = \overrightarrow{DC}$. By the triangle rule, $\mathbf{v} + (-\mathbf{v}) = \overrightarrow{AB} + \overrightarrow{BA} = \overrightarrow{AA} = \mathbf{0}$.
 
 The difference has a picture of its own when both vectors start at one point.
@@ -101,6 +113,9 @@ $$ \overrightarrow{OA} - \overrightarrow{OB} = \overrightarrow{BA}. $$ {#eq:diff
 
 ::: proof
 By the triangle rule and the rules of addition, $\overrightarrow{BA} = \overrightarrow{BO} + \overrightarrow{OA} = \overrightarrow{OA} + \overrightarrow{BO} = \overrightarrow{OA} + (-\overrightarrow{OB}) = \overrightarrow{OA} - \overrightarrow{OB}$.
+:::
+
+::: lean prop:difference-from-one-point
 :::
 
 So $\mathbf{u} - \mathbf{v}$ goes from the end of $\mathbf{v}$ to the end of $\mathbf{u}$, when both start at $O$ (@fig:difference). Read it as: $\mathbf{u} - \mathbf{v}$ is the move that you still need after $\mathbf{v}$ to reach the end of $\mathbf{u}$, since $\mathbf{v} + (\mathbf{u} - \mathbf{v}) = \mathbf{u}$.

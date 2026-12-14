@@ -17,6 +17,9 @@ Let $A \ne B$ be points with position vectors $\mathbf{a}$ and $\mathbf{b}$. The
 The first sentence is @eq:coord-point-on-line, read in both directions. For the second, $\overrightarrow{AP} = t\overrightarrow{AB}$ points from $A$ toward $B$ when $t \ge 0$, and $AP = |t| \cdot AB$ by @eq:length-of-multiple. So $P$ lies between $A$ and $B$ exactly when $t \ge 0$ and $t \cdot AB \le AB$, that is $0 \le t \le 1$.
 :::
 
+::: lean prop:coord-segment
+:::
+
 The number $t$ is like a clock. At $t = 0$ the point is at $A$, at $t = 1$ it is at $B$, and at $t = \tfrac{1}{2}$ it is at the midpoint. For $t > 1$ the point has passed $B$, and for $t < 0$ it lies on the other side of $A$ (@fig:coord-tline). Chapter 4 uses this idea to describe whole lines.
 
 ::: figure fig:coord-tline {fig=s23-coord-tline width=0.75}
@@ -37,6 +40,9 @@ $$ \mathbf{p} = \frac{n\,\mathbf{a} + m\,\mathbf{b}}{m + n}. $$ {#eq:coord-secti
 
 ::: proof
 Since $AP : PB = m : n$ and $AP + PB = AB$, we have $AP = \frac{m}{m + n} AB$. So @prop:coord-segment gives $t = \frac{m}{m + n}$, and $1 - t = \frac{n}{m + n}$. Put these into $(1 - t)\mathbf{a} + t\mathbf{b}$.
+:::
+
+::: lean thm:coord-section
 :::
 
 Look at the weights in @eq:coord-section. The point $\mathbf{a}$ gets the weight $n$, which belongs to the far part $PB$. So the point $P$ is nearer to the end with the larger weight. @fig:coord-ratio shows the case $m : n = 2 : 1$.

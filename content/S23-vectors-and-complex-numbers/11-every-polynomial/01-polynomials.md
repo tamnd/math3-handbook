@@ -69,6 +69,9 @@ A polynomial of degree $n \ge 1$ with complex coefficients has at most $n$ diffe
 We use induction on $n$. A polynomial $a_1 z + a_0$ of degree $1$ has the one root $-\frac{a_0}{a_1}$. Let $n \ge 2$, and suppose that the statement is true for degree $n - 1$. If $p$ has no root, there is nothing to prove. Otherwise let $c$ be a root, and write $p(z) = (z - c)\,q(z)$ by @thm:fta-factor. Let $d \ne c$ be another root. Then $(d - c)\,q(d) = 0$ and $d - c \ne 0$, so $q(d) = 0$. A product of two complex numbers is $0$ only if one factor is $0$, because $|uv| = |u|\,|v|$. So each root other than $c$ is a root of $q$. By the induction hypothesis, $q$ has at most $n - 1$ different roots, and $p$ has at most $n$.
 :::
 
+::: lean cor:fta-at-most-n
+:::
+
 @cor:fta-at-most-n completes a count from Chapter 10. The polynomial $z^n - 1$ has degree $n$, so it has at most $n$ roots, and the $n$ different numbers $\omega^k$ are all of them. The corollary gives an upper limit. It does not say that a root exists. The next section states that a root always exists.
 
 ::: check chk:fta-polynomials
