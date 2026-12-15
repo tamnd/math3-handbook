@@ -8,7 +8,7 @@ Gottfried Wilhelm Leibniz and Johann Bernoulli wrote on the integration of ratio
 
 John Wallis found his product in 1656 in *Arithmetica Infinitorum* [@wallis1656]. He knew the areas under $(1 - x^2)^n$ for integers $n$, which are our $W_{2n+1}$, and he wanted the area of the quarter disk, which is the case $n = \frac12$. He guessed the value by interpolation between the known cases, without a proof in our sense. His product is the first infinite product for $\pi$ that works with rational numbers only.
 
-Leonhard Euler showed in a paper read in 1734 that $H_n - \ln n$ tends to a constant, and he computed it to six decimals [@euler1740]. He later used the comparison of a sum with an integral to compute many such constants. It is still not known whether $\gamma$ is rational. [@havil2003] tells the story of $\gamma$. Colin Maclaurin stated the integral test in his *Treatise of Fluxions* of 1742, and Augustin-Louis Cauchy gave it the form of @thm:integral-test.
+Leonhard Euler showed in a paper written in 1734 that $H_n - \ln n$ tends to a constant, and he computed it to five decimals [@euler1740]. He later used the comparison of a sum with an integral to compute many such constants. It is still not known whether $\gamma$ is rational. [@havil2003] tells the story of $\gamma$. Colin Maclaurin stated the integral test in his *Treatise of Fluxions* of 1742, and Augustin-Louis Cauchy gave it the form of @thm:integral-test.
 
 Euler found the gamma function in two letters to Christian Goldbach of 1729 and 1730. He first wrote it as an infinite product and then as an integral, close to @eq:tech-gamma [@davis1959]. Adrien-Marie Legendre gave it the name and the letter $\Gamma$ in the early 19th century.
 

@@ -7,6 +7,7 @@ volume: 90
 number: 3
 year: 1983
 pages: 185-194
+doi: 10.1080/00029890.1983.11971185
 publisher: Mathematical Association of America
 open: false
 note: Shows how Cauchy turned the inequalities of eighteenth-century approximation methods into proofs about limits, and how the epsilon language grew out of them.
