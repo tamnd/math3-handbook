@@ -10,13 +10,13 @@ The idea is to take the leading coefficient out of the first two terms. Then the
 $$ 2x^2 + 12x + 5 = 2\left(x^2 + 6x\right) + 5. $$
 Complete the square in the bracket: $x^2 + 6x = (x + 3)^2 - 9$. So
 $$ 2x^2 + 12x + 5 = 2\left[(x + 3)^2 - 9\right] + 5 = 2(x + 3)^2 - 18 + 5 = 2(x + 3)^2 - 13. $$
-Take care with the number that comes out of the bracket. The $-9$ inside the bracket is multiplied by 2, so it is $-18$ outside.
+Take care with the number that comes out of the bracket. The $-9$ inside the bracket is multiplied by 2, so it is $-18$ outside. @fig:cs-two-squares shows this step with areas.
 
 ::: figure fig:cs-two-squares {fig=s15-cs-two-squares width=0.85}
 The area $2x^2 + 12x$ as two copies of $x^2 + 6x$. Each copy has a square of side $x$ and two strips of $3$ by $x$, with an empty corner of $3$ by $3$. Two full squares of side $x + 3$ need $2 \cdot 9 = 18$ more, so $2x^2 + 12x = 2(x + 3)^2 - 18$.
 :::
 
-@fig:cs-two-squares shows the same step with areas. The area $2x^2 + 12x$ is two copies of $x^2 + 6x$. Each copy lacks a corner of 9 to be a full square of side $x + 3$. So two corners are missing, of area 18 together.
+In the figure, the area $2x^2 + 12x$ is two copies of $x^2 + 6x$. Each copy lacks a corner of 9 to be a full square of side $x + 3$. So two corners are missing, of area 18 together.
 
 ## The general form
 

@@ -8,13 +8,13 @@ The completed square form does more than solve equations. It shows at once how s
 
 Take the [[quadratic-polynomial|quadratic polynomial]] $p(x) = x^2 - 6x + 11$. Complete the square:
 $$ p(x) = (x - 3)^2 + 2. $$
-A square is never negative, so $(x - 3)^2 \ge 0$, and $p(x) \ge 2$ for every $x$. At $x = 3$ the square is 0 and $p(3) = 2$. For every other $x$ the square is positive and $p(x) > 2$. So 2 is the smallest value of $p$, and $p$ takes it only at $x = 3$.
+A square is never negative, so $(x - 3)^2 \ge 0$, and $p(x) \ge 2$ for every $x$. At $x = 3$ the square is 0 and $p(3) = 2$. For every other $x$ the square is positive and $p(x) > 2$. So 2 is the smallest value of $p$, and $p$ takes it only at $x = 3$ (@fig:cs-lowest).
 
 ::: figure fig:cs-lowest {fig=s15-cs-lowest width=0.75}
 The graph of $y = x^2 - 6x + 11 = (x - 3)^2 + 2$. The lowest point is $(3, 2)$. Points at the same distance from 3 have the same height: $p(2) = p(4) = 3$ and $p(1) = p(5) = 6$.
 :::
 
-The form in the original letters, $x^2 - 6x + 11$, does not show this. A table of values hints at it, but a table has only a few values. The completed square proves it for all $x$ at once. @fig:cs-lowest shows the graph, with its lowest point $(3, 2)$.
+The form in the original letters, $x^2 - 6x + 11$, does not show this. A table of values hints at it, but a table has only a few values. The completed square proves it for all $x$ at once. The graph has its lowest point at $(3, 2)$.
 
 ::: proposition prop:cs-least (Least and greatest values)
 Let $a \ne 0$, and let $p(x) = a(x - h)^2 + k$.
