@@ -46,6 +46,9 @@ $$ 1 = \mathbb{P}([0, 1)) = \sum_{k=1}^{\infty} \mathbb{P}(V_{r_k}) = \sum_{k=1}
 If $\mathbb{P}(V) = 0$, the sum is 0. If $\mathbb{P}(V) > 0$, the sum is infinite. Neither is 1, so no such $\mathbb{P}$ exists.
 :::
 
+::: lean thm:no-uniform-all-subsets
+:::
+
 The uniform probability satisfies properties 1 to 3 on the Borel sets. So the theorem shows that a Vitali set is not a Borel set, and that the uniform probability cannot be extended to all subsets of $[0, 1)$ in a fair way. This is why the axioms of @sec:ps-axioms speak of a σ-algebra of events, and not of all subsets.
 
 ::: example ex:ps-vitali-where (Where the proof uses each axiom)

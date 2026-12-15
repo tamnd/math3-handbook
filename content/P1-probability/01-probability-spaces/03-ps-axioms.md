@@ -32,6 +32,9 @@ Let $\mathcal{F}$ be a σ-algebra on $\Omega$, and let $A, B, A_1, A_2, \ldots \
 4. $A \setminus B = A \cap B^c$, which is in $\mathcal{F}$ by rule 2 and part 3.
 :::
 
+::: lean prop:ps-sigma-closed
+:::
+
 So inside a σ-algebra we may take complements, finite and countable unions, finite and countable intersections and differences, as often as we like, and we never leave the family.
 
 ::: example ex:ps-sigma-examples (σ-algebras)

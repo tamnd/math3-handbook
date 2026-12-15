@@ -1,7 +1,7 @@
 ---
 title: Các hệ quả của tiên đề
 source: content/P1-probability/01-probability-spaces/04-ps-rules.md
-source_hash: "e292ef13"
+source_hash: "695af17e"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Cho $(\Omega, \mathcal{F}, \mathbb{P})$ là một không gian xác suất và ch
 3. Theo phần 2, $\mathbb{P}(B) - \mathbb{P}(A) = \mathbb{P}(B \setminus A) \ge 0$.
 4. Tập $A \cup B$ là hợp rời nhau của $A$ và $B \setminus A$, và $B \setminus A = B \setminus (A \cap B)$ với $A \cap B \subseteq B$. Theo tính cộng tính hữu hạn và phần 2,
 $$ \mathbb{P}(A \cup B) = \mathbb{P}(A) + \mathbb{P}(B \setminus (A \cap B)) = \mathbb{P}(A) + \mathbb{P}(B) - \mathbb{P}(A \cap B) . $$
+:::
+
+::: lean thm:probability-properties
 :::
 
 Theo định nghĩa, các giá trị của $\mathbb{P}$ nằm trong $[0, 1]$. Tính đơn điệu cho ta lại $\mathbb{P}(A) \le \mathbb{P}(\Omega) = 1$, nên có thể bỏ phần này của định nghĩa: nó suy ra từ các phần khác khi ta đã biết $\mathbb{P}(A) \ge 0$.

@@ -1,7 +1,7 @@
 ---
 title: 'Vì sao không lấy mọi tập con: tập Vitali'
 source: content/P1-probability/01-probability-spaces/08-ps-vitali.md
-source_hash: "e763d9de"
+source_hash: "df8472c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Hợp. Cho $y \in [0, 1)$, và cho $v$ là điểm của $V$ nằm trong lớp c
 Bây giờ tính cộng tính đếm được và tính chất 3 cho
 $$ 1 = \mathbb{P}([0, 1)) = \sum_{k=1}^{\infty} \mathbb{P}(V_{r_k}) = \sum_{k=1}^{\infty} \mathbb{P}(V) . $$
 Nếu $\mathbb{P}(V) = 0$ thì tổng bằng 0. Nếu $\mathbb{P}(V) > 0$ thì tổng bằng vô cùng. Cả hai đều khác 1, nên không tồn tại hàm $\mathbb{P}$ như vậy.
+:::
+
+::: lean thm:no-uniform-all-subsets
 :::
 
 Trên các tập Borel, xác suất đều thỏa mãn các tính chất 1 đến 3. Vì vậy định lý cho thấy một tập Vitali không phải là tập Borel, và xác suất đều không thể mở rộng một cách công bằng cho mọi tập con của $[0, 1)$. Đó là lý do các tiên đề của @sec:ps-axioms nói đến một σ-đại số các biến cố, chứ không nói đến mọi tập con.

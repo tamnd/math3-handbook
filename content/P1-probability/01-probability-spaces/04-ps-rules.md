@@ -23,6 +23,9 @@ Let $(\Omega, \mathcal{F}, \mathbb{P})$ be a probability space and let $A, B \in
 $$ \mathbb{P}(A \cup B) = \mathbb{P}(A) + \mathbb{P}(B \setminus (A \cap B)) = \mathbb{P}(A) + \mathbb{P}(B) - \mathbb{P}(A \cap B) . $$
 :::
 
+::: lean thm:probability-properties
+:::
+
 The values of $\mathbb{P}$ lie in $[0, 1]$ by the definition. Monotonicity shows again that $\mathbb{P}(A) \le \mathbb{P}(\Omega) = 1$, so this part of the definition could be dropped: it follows from the other parts once we know $\mathbb{P}(A) \ge 0$.
 
 ::: example ex:ps-at-least-one-six (At least one six)

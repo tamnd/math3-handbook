@@ -1,7 +1,7 @@
 ---
 title: Xác suất đều trên một khoảng
 source: content/P1-probability/01-probability-spaces/07-ps-uniform-interval.md
-source_hash: "c2f1f88a"
+source_hash: "eeda1b06"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Một điểm $\omega$ được chọn theo xác suất này gọi là một đi
 
 ::: theorem thm:uniform-interval-exists (Sự tồn tại của xác suất đều)
 Có đúng một độ đo xác suất $\mathbb{P}$ trên $([0, 1], \mathcal{B}([0, 1]))$ với $\mathbb{P}([c, d]) = d - c$ với mọi $0 \le c \le d \le 1$.
+:::
+
+::: lean thm:uniform-interval-exists
 :::
 
 Ta không chứng minh định lý này ở đây. Chứng minh cần các công cụ của lý thuyết độ đo, và học phần giải tích N6 trình bày đầy đủ. Chứng minh xây dựng độ dài của một tập từ các phủ gồm đếm được khoảng, và chỉ ra rằng độ dài này cộng tính đếm được trên các tập Borel. Ý tưởng này có từ Henri Lebesgue, năm 1902 [@lebesgue1902]. Trong cuốn sách này, ta dùng định lý như một sự kiện đã biết, như nhiều sách xác suất vẫn làm trong các chương đầu [@billingsley1995; @grimmett2020].

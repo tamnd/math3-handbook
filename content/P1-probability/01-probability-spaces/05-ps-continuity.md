@@ -26,6 +26,9 @@ The middle step is the definition of the sum of a series as the limit of its par
 2. Pass to complements. The events $A_n^c$ increase, and by De Morgan's laws (@prop:sets-de-morgan-families) their union is $\left(\bigcap_n A_n\right)^c = A^c$. By part 1, $\mathbb{P}(A_n^c) \to \mathbb{P}(A^c)$. By the complement rule (@thm:probability-properties) this says $1 - \mathbb{P}(A_n) \to 1 - \mathbb{P}(A)$, so $\mathbb{P}(A_n) \to \mathbb{P}(A)$.
 :::
 
+::: lean thm:continuity-of-probability
+:::
+
 The name says what the theorem means. If the events approach $A$ from inside or from outside, then their probabilities approach $\mathbb{P}(A)$. The probability is a continuous function along monotone families of events. By monotonicity, the numbers $\mathbb{P}(A_n)$ increase in part 1 and decrease in part 2, so the limits are a [[supremum]] and an infimum.
 
 ::: figure fig:ps-cont-above {fig=p1-continuity-above width=0.9}

@@ -1,7 +1,7 @@
 ---
 title: σ-đại số và các tiên đề của Kolmogorov
 source: content/P1-probability/01-probability-spaces/03-ps-axioms.md
-source_hash: "a2f1271f"
+source_hash: "92fc11e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Cho $\mathcal{F}$ là một σ-đại số trên $\Omega$, và cho $A, B, A_1, A
 2. Đặt $A_1 = A$, $A_2 = B$ và $A_k = \varnothing$ với $k \ge 3$. Mọi tập này đều thuộc $\mathcal{F}$, và hợp của chúng là $A \cup B$, nên $A \cup B \in \mathcal{F}$ theo quy tắc 3. Với $n$ tập, ta đặt $A_k = \varnothing$ với $k > n$ theo cùng cách đó.
 3. Theo các luật De Morgan cho họ tập (@prop:sets-de-morgan-families), $\bigcap_n A_n = \left(\bigcup_n A_n^c\right)^c$. Mỗi $A_n^c$ thuộc $\mathcal{F}$ theo quy tắc 2, hợp của chúng cũng vậy theo quy tắc 3, và phần bù của hợp đó cũng vậy theo quy tắc 2. Với hai tập, ta dùng dãy $A, B, \Omega, \Omega, \ldots$.
 4. $A \setminus B = A \cap B^c$, tập này thuộc $\mathcal{F}$ theo quy tắc 2 và phần 3.
+:::
+
+::: lean prop:ps-sigma-closed
 :::
 
 Vậy bên trong một σ-đại số, ta có thể lấy phần bù, hợp hữu hạn và hợp đếm được, giao hữu hạn và giao đếm được, và hiệu, bao nhiêu lần tùy ý, mà không bao giờ ra khỏi họ đó.

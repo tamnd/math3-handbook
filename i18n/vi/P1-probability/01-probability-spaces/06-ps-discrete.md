@@ -1,7 +1,7 @@
 ---
 title: Không gian xác suất rời rạc
 source: content/P1-probability/01-probability-spaces/06-ps-discrete.md
-source_hash: "ea9057e6"
+source_hash: "5cbf2f6e"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Bất đẳng thức này đúng với mọi tập hữu hạn $E \subseteq A$, 
 Thứ hai, $\sum_n \mathbb{P}(A_n) \le \mathbb{P}(A)$. Cố định $N$ và $\varepsilon > 0$. Theo định nghĩa của cận trên đúng, với mỗi $n \le N$ ta chọn được một tập hữu hạn $E_n \subseteq A_n$ với $\sum_{E_n} p > \mathbb{P}(A_n) - \varepsilon / N$. Các tập $E_1, \ldots, E_N$ rời nhau và nằm trong $A$, nên hợp $E$ của chúng là một tập con hữu hạn của $A$, và
 $$ \sum_{n=1}^{N} \mathbb{P}(A_n) - \varepsilon < \sum_{n=1}^{N} \sum_{\omega \in E_n} p(\omega) = \sum_{\omega \in E} p(\omega) \le \mathbb{P}(A) . $$
 Vì $\varepsilon > 0$ tùy ý, mỗi tổng riêng $\sum_{n \le N} \mathbb{P}(A_n)$ không vượt quá $\mathbb{P}(A)$, và giới hạn của chúng cũng vậy.
+:::
+
+::: lean prop:ps-discrete-is-space
 :::
 
 Vậy một xác suất trên một tập đếm được cũng chính là một hàm trọng số. Ngược lại, mỗi độ đo xác suất $\mathbb{P}$ trên $(\Omega, \mathcal{P}(\Omega))$ với $\Omega$ đếm được đều sinh ra từ các trọng số $p(\omega) = \mathbb{P}(\{\omega\})$: mỗi tập $A$ là hợp rời nhau đếm được của các điểm của nó, nên tính cộng tính đếm được cho $\mathbb{P}(A) = \sum_{\omega \in A} p(\omega)$.

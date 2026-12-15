@@ -24,6 +24,9 @@ The definition asks for something that we have not built. It fixes the values on
 There is exactly one probability measure $\mathbb{P}$ on $([0, 1], \mathcal{B}([0, 1]))$ with $\mathbb{P}([c, d]) = d - c$ for all $0 \le c \le d \le 1$.
 :::
 
+::: lean thm:uniform-interval-exists
+:::
+
 We do not prove this theorem here. The proof needs the tools of measure theory, and the analysis course N6 gives it in full. It builds the length of a set from coverings by countably many intervals, and it shows that this length is countably additive on the Borel sets. The idea goes back to Henri Lebesgue, in 1902 [@lebesgue1902]. In this volume we use the theorem as a fact, as many probability books do in their first chapters [@billingsley1995; @grimmett2020].
 
 The same holds for any interval $[a, b]$ with $a < b$: the uniform probability on $[a, b]$ gives the interval $[c, d] \subseteq [a, b]$ the probability $(d - c)/(b - a)$. In the plane, the uniform probability on the unit square gives each rectangle its area, and this is the dart model of @sec:ps-beyond-finite.

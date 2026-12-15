@@ -1,7 +1,7 @@
 ---
 title: Liên tục từ dưới và từ trên
 source: content/P1-probability/01-probability-spaces/05-ps-continuity.md
-source_hash: "f30e4fdd"
+source_hash: "5dcc5744"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Cho $(\Omega, \mathcal{F}, \mathbb{P})$ là một không gian xác suất.
 $$ \mathbb{P}(A) = \sum_{k=1}^{\infty} \mathbb{P}(B_k) = \lim_{n \to \infty} \sum_{k=1}^{n} \mathbb{P}(B_k) = \lim_{n \to \infty} \mathbb{P}(A_n) . $$
 Đẳng thức ở giữa là định nghĩa tổng của một chuỗi như giới hạn của các tổng riêng.
 2. Ta chuyển sang phần bù. Các biến cố $A_n^c$ tăng, và theo các luật De Morgan (@prop:sets-de-morgan-families), hợp của chúng là $\left(\bigcap_n A_n\right)^c = A^c$. Theo phần 1, $\mathbb{P}(A_n^c) \to \mathbb{P}(A^c)$. Theo quy tắc phần bù (@thm:probability-properties), điều này nghĩa là $1 - \mathbb{P}(A_n) \to 1 - \mathbb{P}(A)$, nên $\mathbb{P}(A_n) \to \mathbb{P}(A)$.
+:::
+
+::: lean thm:continuity-of-probability
 :::
 
 Tên gọi nói lên ý nghĩa của định lý. Nếu các biến cố tiến tới $A$ từ bên trong hoặc từ bên ngoài, thì xác suất của chúng tiến tới $\mathbb{P}(A)$. Xác suất là một hàm liên tục dọc theo các họ biến cố đơn điệu. Theo tính đơn điệu, các số $\mathbb{P}(A_n)$ tăng ở phần 1 và giảm ở phần 2, nên các giới hạn là một [[supremum]] và một cận dưới đúng.

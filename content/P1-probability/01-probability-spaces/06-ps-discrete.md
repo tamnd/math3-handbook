@@ -38,6 +38,9 @@ $$ \sum_{n=1}^{N} \mathbb{P}(A_n) - \varepsilon < \sum_{n=1}^{N} \sum_{\omega \i
 Since $\varepsilon > 0$ is arbitrary, each partial sum $\sum_{n \le N} \mathbb{P}(A_n)$ is at most $\mathbb{P}(A)$, and so is their limit.
 :::
 
+::: lean prop:ps-discrete-is-space
+:::
+
 So a probability on a countable set is the same as a weight function. Conversely, each probability measure $\mathbb{P}$ on $(\Omega, \mathcal{P}(\Omega))$ with $\Omega$ countable comes from the weights $p(\omega) = \mathbb{P}(\{\omega\})$: each $A$ is the countable disjoint union of its points, so countable additivity gives $\mathbb{P}(A) = \sum_{\omega \in A} p(\omega)$.
 
 ## Examples

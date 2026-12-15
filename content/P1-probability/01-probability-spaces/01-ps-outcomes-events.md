@@ -8,6 +8,9 @@ A random experiment is an action whose result we cannot predict: a roll of dice,
 The **sample space** of a random experiment is the set $\Omega$ of all its possible results. An element $\omega$ of $\Omega$ is an **outcome**.
 :::
 
+::: lean def:ps-sample-space
+:::
+
 For the two dice, $\Omega = \{1, \ldots, 6\} \times \{1, \ldots, 6\}$, the [[cartesian-product]] of two copies of $\{1, \ldots, 6\}$. Each run of the experiment gives exactly one outcome. Two different outcomes cannot both occur in one run.
 
 ::: example ex:ps-sample-spaces (Sample spaces)

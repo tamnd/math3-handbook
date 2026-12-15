@@ -1,7 +1,7 @@
 ---
 title: Phép thử, kết cục và biến cố
 source: content/P1-probability/01-probability-spaces/01-ps-outcomes-events.md
-source_hash: "6add5af9"
+source_hash: "cdd90e73"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một phép thử ngẫu nhiên là một hành động mà ta không đoán tr�
 
 ::: definition def:ps-sample-space (Không gian mẫu)
 **Không gian mẫu** của một phép thử ngẫu nhiên là tập $\Omega$ gồm mọi kết quả có thể của nó. Một phần tử $\omega$ của $\Omega$ là một **kết cục**.
+:::
+
+::: lean def:ps-sample-space
 :::
 
 Với hai con xúc xắc, $\Omega = \{1, \ldots, 6\} \times \{1, \ldots, 6\}$, [[cartesian-product|tích Descartes]] của hai bản sao của $\{1, \ldots, 6\}$. Mỗi lần thực hiện phép thử cho đúng một kết cục. Hai kết cục khác nhau không thể cùng xảy ra trong một lần thực hiện.
