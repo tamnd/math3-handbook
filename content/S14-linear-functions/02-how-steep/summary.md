@@ -18,4 +18,4 @@ title: Summary
 
 ## Symbols
 
-This chapter introduces no new symbols. The labels in $x_1$ and $x_2$ only name the coordinates of a first and a second point.
+This chapter introduces no new symbols.

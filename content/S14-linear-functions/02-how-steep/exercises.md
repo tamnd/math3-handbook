@@ -134,6 +134,6 @@ Problem 57 of the Rhind papyrus describes a pyramid with a square base. The side
 ## Talk about it
 
 - Teach a friend the slope. Use two points on squared paper, show the run and the rise as the legs of a triangle, and explain why the order of the points does not change the slope.
-- Why is a vertical line given no slope, and not a huge slope? Talk about what goes wrong when you divide by 0.
-- The Egyptians measured the run for each unit of rise, and we measure the rise for each unit of run. Which number is larger for a steep pyramid? Which choice do you prefer, and why?
-- Small project: measure the slopes of three ramps, stairs or roads near your home or school. Measure the rise and the run with a tape, find each slope as a fraction and as a percent, and order them by steepness.
+- Why is a vertical line given no slope, and not a huge slope? What goes wrong when you divide by 0?
+- The Egyptians measured the run for each unit of rise, and we measure the rise for each unit of run. Which number is larger for a steep pyramid?
+- Small project: measure the slopes of three ramps, stairs or roads near your home or school.Find each slope as a fraction and as a percent, and order them by steepness.

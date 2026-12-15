@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S14-linear-functions/02-how-steep/exercises.md
-source_hash: "6a61fb88"
+source_hash: "10b915eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -138,6 +138,6 @@ Bài toán 57 của cuộn giấy cói Rhind mô tả một kim tự tháp có �
 ## Cùng trao đổi
 
 - Hãy dạy một người bạn về hệ số góc. Dùng hai điểm trên giấy kẻ ô, chỉ ra độ dời ngang và độ dời dọc là hai cạnh góc vuông của một tam giác, và giải thích vì sao thứ tự của hai điểm không làm thay đổi hệ số góc.
-- Vì sao một đường thẳng đứng được coi là không có hệ số góc, chứ không phải có một hệ số góc rất lớn? Hãy trao đổi về điều gì sai khi bạn chia cho 0.
-- Người Ai Cập đo độ dời ngang ứng với mỗi đơn vị độ dời dọc, còn ta đo độ dời dọc ứng với mỗi đơn vị độ dời ngang. Với một kim tự tháp dốc, số nào lớn hơn? Bạn thích cách chọn nào hơn, và vì sao?
-- Dự án nhỏ: đo hệ số góc của ba đường dốc, cầu thang hoặc con đường gần nhà hoặc trường của bạn. Đo độ dời dọc và độ dời ngang bằng thước dây, tìm mỗi hệ số góc dưới dạng phân số và dưới dạng phần trăm, và sắp xếp chúng theo độ dốc.
+- Vì sao một đường thẳng đứng được coi là không có hệ số góc, chứ không phải có một hệ số góc rất lớn? Điều gì sai khi bạn chia cho 0?
+- Người Ai Cập đo độ dời ngang ứng với mỗi đơn vị độ dời dọc, còn ta đo độ dời dọc ứng với mỗi đơn vị độ dời ngang. Với một kim tự tháp dốc, số nào lớn hơn?
+- Dự án nhỏ: đo hệ số góc của ba đường dốc, cầu thang hoặc con đường gần nhà hoặc trường của bạn. Tìm mỗi hệ số góc dưới dạng phân số và dưới dạng phần trăm, và sắp xếp chúng theo độ dốc.

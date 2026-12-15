@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S14-linear-functions/02-how-steep/summary.md
-source_hash: "dfe0f194"
+source_hash: "6dabfb64"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,4 +22,4 @@ reviewed_by: ""
 
 ## Ký hiệu
 
-Chương này không giới thiệu ký hiệu mới nào. Các nhãn trong $x_1$ và $x_2$ chỉ dùng để gọi tên các tọa độ của điểm thứ nhất và điểm thứ hai.
+Chương này không giới thiệu ký hiệu mới nào.
