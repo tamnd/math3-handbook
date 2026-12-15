@@ -899,6 +899,30 @@
   home: S2/09-centimetres-and-metres/03-metres-for-long-things
   prerequisites: [centimetre]
 
+# Chapter 10
+- id: coin
+  term:
+    en: coin
+    vi: đồng xu
+  forms:
+    en: [coins]
+  home: S2/10-coins-and-notes/01-pieces-of-money
+  prerequisites: []
+- id: banknote
+  term:
+    en: banknote
+    vi: tờ tiền
+  forms:
+    en: [banknotes]
+  home: S2/10-coins-and-notes/01-pieces-of-money
+  prerequisites: [coin]
+- id: change
+  term:
+    en: change
+    vi: tiền thừa
+  home: S2/10-coins-and-notes/04-change
+  prerequisites: [coin, subtraction]
+
 # S5 Fractions
 - id: equal-parts
   term:
