@@ -1,7 +1,7 @@
 ---
 title: Tích phân và đạo hàm của giới hạn
 source: content/N1-calculus/14-function-series/04-fs-integrals-derivatives.md
-source_hash: "802ad505"
+source_hash: "9fe46afb"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Nói riêng, $\int_a^b f_n \to \int_a^b f$, và các hàm $x \mapsto \int_a^x f_
 Giới hạn $f$ liên tục theo @thm:uniform-limit-continuous, nên mọi tích phân đều tồn tại theo @thm:continuous-integrable. Đặt $\varepsilon_n = \lVert f_n - f \rVert_{[a, b]}$. Khi đó $-\varepsilon_n \le f_n(t) - f(t) \le \varepsilon_n$ với $t \in [a, x]$. Tích phân tuyến tính và giữ nguyên bất đẳng thức (@thm:integral-properties), nên
 $$ -(x - a)\varepsilon_n \le \int_a^x f_n - \int_a^x f \le (x - a)\varepsilon_n , $$
 và $x - a \le b - a$ cho @eq:fs-integral-bound. Vế phải của @eq:fs-integral-bound không phụ thuộc vào $x$ và dần tới 0 theo @prop:fs-uniform-norm.
+:::
+
+::: lean thm:uniform-limit-integral
 :::
 
 ::: example ex:fs-integral-limits (Giới hạn của tích phân)

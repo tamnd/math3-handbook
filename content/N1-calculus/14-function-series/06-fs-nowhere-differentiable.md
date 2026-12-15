@@ -40,6 +40,9 @@ $$ \frac{f(v_n) - f(u_n)}{v_n - u_n} - f'(x) = r(v_n)\frac{v_n - x}{v_n - u_n} +
 Both fractions lie in $[0, 1]$, so the right side has absolute value at most $|r(v_n)| + |r(u_n)|$. Since $|v_n - x| \le v_n - u_n$ and $|x - u_n| \le v_n - u_n$, both $u_n$ and $v_n$ tend to $x$, so $r(u_n) \to 0$ and $r(v_n) \to 0$ by @cor:cont-sequential.
 :::
 
+::: lean lem:fs-straddle
+:::
+
 ::: theorem thm:fs-takagi-nowhere (Takagi's function has no derivative)
 Takagi's function $T$ is continuous on $\mathbb{R}$, and it is differentiable at no point of $\mathbb{R}$.
 :::

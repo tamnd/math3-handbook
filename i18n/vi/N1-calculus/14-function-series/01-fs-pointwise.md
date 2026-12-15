@@ -1,7 +1,7 @@
 ---
 title: Hội tụ điểm và những gì nó làm mất
 source: content/N1-calculus/14-function-series/01-fs-pointwise.md
-source_hash: "cc0f8f74"
+source_hash: "04198a6d"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Cho $f_n \to f$ và $g_n \to g$ theo từng điểm trên $D$.
 
 ::: proof
 Cố định $x \in D$. Phần 1 là @thm:limit-algebra áp dụng cho các dãy $(f_n(x))$ và $(g_n(x))$. Phần 2 là @prop:limit-preserves-le áp dụng cho cùng các dãy đó. Với phần 3, lấy $x < y$ trong $D$. Khi đó $f_n(x) \le f_n(y)$ với mọi $n$, và phần 2, áp dụng cho hai điểm này, cho $f(x) \le f(y)$.
+:::
+
+::: lean prop:fs-pointwise-keeps
 :::
 
 Bất đẳng thức ngặt thì không được truyền sang: $x^n > 0$ với $x \in (0, 1)$ và mọi $n$, nhưng giới hạn ở đó bằng 0. Ba tính chất khác bị mất, và mỗi sự mất mát có một ví dụ đơn giản.

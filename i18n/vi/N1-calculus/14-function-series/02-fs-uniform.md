@@ -1,7 +1,7 @@
 ---
 title: Hội tụ đều
 source: content/N1-calculus/14-function-series/02-fs-uniform.md
-source_hash: "15dd0120"
+source_hash: "94c19e15"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $$ \lVert g + h \rVert_D \le \lVert g \rVert_D + \lVert h \rVert_D . $$
 
 ::: proof
 Hai quy tắc đầu suy ra từ các quy tắc tương ứng cho $|g(x)|$ tại từng điểm. Với quy tắc thứ ba, theo @thm:reals-triangle, $|g(x) + h(x)| \le |g(x)| + |h(x)| \le \lVert g \rVert_D + \lVert h \rVert_D$ với mỗi $x \in D$. Vậy vế phải là một cận trên của tập $\{|g(x) + h(x)| : x \in D\}$, và cận trên đúng không vượt quá cận này.
+:::
+
+::: lean prop:fs-norm-rules
 :::
 
 ::: proposition prop:fs-uniform-norm (Hội tụ đều qua chuẩn)

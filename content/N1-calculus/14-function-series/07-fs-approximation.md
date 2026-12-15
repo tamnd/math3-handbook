@@ -24,6 +24,9 @@ $$ \sum_{k=0}^n (k - nx)^2 b_{n,k}(x) = n(n-1)x^2 + nx - 2nx \cdot nx + n^2x^2 =
 and we divide by $n^2$.
 :::
 
+::: lean lem:fs-bernstein-moments
+:::
+
 ::: example ex:fs-bernstein-small (Bernstein polynomials of simple functions)
 1. By @eq:fs-moments, $B_n 1 = 1$ and $B_n x = x$, so $B_n f = f$ for each linear $f$.
 2. For $f(x) = x^2$, expand $(k/n)^2 = (k/n - x)^2 + 2x(k/n) - x^2$. Then @eq:fs-moments gives $B_n f(x) = x^2 + x(1 - x)/n$. The error is $x(1 - x)/n$, largest at $x = \tfrac12$, so $\lVert B_n f - f \rVert = 1/(4n)$.

@@ -1,7 +1,7 @@
 ---
 title: Chuỗi hàm và tiêu chuẩn M
 source: content/N1-calculus/14-function-series/05-fs-m-test.md
-source_hash: "b9ec3cfb"
+source_hash: "aa05995e"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ |f(x) - s_n(x)| \le \sum_{k = n+1}^\infty M_k \quad\text{với mọi } x \in 
 Với $m > n$ và $x \in D$,
 $$ |s_m(x) - s_n(x)| = \left| \sum_{k=n+1}^m u_k(x) \right| \le \sum_{k=n+1}^m M_k . $$
 Cho $\varepsilon > 0$. Theo @prop:ser-cauchy, có một $N$ sao cho $\sum_{k=n+1}^m M_k < \varepsilon$ với mọi $m > n \ge N$. Vậy các tổng riêng thỏa @eq:fs-uniform-cauchy, và chúng hội tụ đều theo @prop:uniform-cauchy. Sự hội tụ tuyệt đối tại mỗi $x$ là @thm:comparison-test áp dụng cho $|u_k(x)| \le M_k$. Để có @eq:fs-m-tail, cho $m \to \infty$ trong công thức ở trên và dùng @prop:limit-preserves-le.
+:::
+
+::: lean thm:weierstrass-m-test
 :::
 
 Chữ M là chữ đầu của majorant, tức một cận trội, một cận từ phía trên. Cùng với các định lý của hai mục trước, tiêu chuẩn M suy ra các tính chất của tổng từ các tính chất của các số hạng.

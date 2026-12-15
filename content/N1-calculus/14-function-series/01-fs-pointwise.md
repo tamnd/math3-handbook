@@ -34,6 +34,9 @@ Let $f_n \to f$ and $g_n \to g$ pointwise on $D$.
 Fix $x \in D$. Part 1 is @thm:limit-algebra for the sequences $(f_n(x))$ and $(g_n(x))$. Part 2 is @prop:limit-preserves-le for the same sequences. For part 3, let $x < y$ in $D$. Then $f_n(x) \le f_n(y)$ for all $n$, and part 2, used for the two points, gives $f(x) \le f(y)$.
 :::
 
+::: lean prop:fs-pointwise-keeps
+:::
+
 Strict inequalities do not pass: $x^n > 0$ for $x \in (0, 1)$ and all $n$, but the limit there is 0. Three other properties are lost, and each loss has a simple example.
 
 The first loss is continuity. Each $x^n$ is continuous on $[0, 1]$, and the pointwise limit is not continuous at 1. The loss is a question about the order of two limits. Take the limit in $x$ first and then in $n$:

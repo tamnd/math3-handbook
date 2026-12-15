@@ -1,7 +1,7 @@
 ---
 title: Một hàm liên tục không có đạo hàm
 source: content/N1-calculus/14-function-series/06-fs-nowhere-differentiable.md
-source_hash: "7f3f0167"
+source_hash: "283f5fc4"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $$ \frac{f(v_n) - f(u_n)}{v_n - u_n} \to f'(x) . $$
 Với $y \ne x$, đặt $r(y) = \dfrac{f(y) - f(x)}{y - x} - f'(x)$, và đặt $r(x) = 0$. Theo @def:derivative, $r(y) \to 0$ khi $y \to x$, và $f(y) = f(x) + f'(x)(y - x) + r(y)(y - x)$ với mọi $y$. Lấy đẳng thức này tại $y = v_n$ trừ đi đẳng thức tại $y = u_n$, rồi chia cho $v_n - u_n$:
 $$ \frac{f(v_n) - f(u_n)}{v_n - u_n} - f'(x) = r(v_n)\frac{v_n - x}{v_n - u_n} + r(u_n)\frac{x - u_n}{v_n - u_n} . $$
 Cả hai phân thức đều nằm trong $[0, 1]$, nên vế phải có giá trị tuyệt đối không vượt quá $|r(v_n)| + |r(u_n)|$. Vì $|v_n - x| \le v_n - u_n$ và $|x - u_n| \le v_n - u_n$, cả $u_n$ và $v_n$ đều dần tới $x$, nên $r(u_n) \to 0$ và $r(v_n) \to 0$ theo @cor:cont-sequential.
+:::
+
+::: lean lem:fs-straddle
 :::
 
 ::: theorem thm:fs-takagi-nowhere (Hàm Takagi không có đạo hàm)

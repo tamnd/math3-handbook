@@ -1,7 +1,7 @@
 ---
 title: Giới hạn đều của các hàm liên tục
 source: content/N1-calculus/14-function-series/03-fs-continuity.md
-source_hash: "ddf7c29d"
+source_hash: "f411c611"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $f_n \to f$ đều trên $D$, và cho mỗi $f_n$ liên tục tại $a \in D
 ::: proof
 Cho $\varepsilon > 0$. Chọn $n$ sao cho $|f_n(x) - f(x)| < \varepsilon/3$ với mọi $x \in D$. Vì $f_n$ liên tục tại $a$ (@def:continuous-at), có một $\delta > 0$ sao cho $|f_n(x) - f_n(a)| < \varepsilon/3$ với mọi $x \in D$ thỏa $|x - a| < \delta$. Với những $x$ như vậy,
 $$ |f(x) - f(a)| \le |f(x) - f_n(x)| + |f_n(x) - f_n(a)| + |f_n(a) - f(a)| < \tfrac{\varepsilon}{3} + \tfrac{\varepsilon}{3} + \tfrac{\varepsilon}{3} = \varepsilon . $$
+:::
+
+::: lean thm:uniform-limit-continuous
 :::
 
 Chứng minh dùng một hàm $f_n$ gần $f$ tại $x$ và tại $a$ cùng lúc. Hội tụ điểm cho một $n$ ứng với $x$ và có thể một $n$ khác ứng với $a$, và bước này thất bại. Theo cách nói của @eq:fs-two-orders, hội tụ đều cho phép ta đổi thứ tự của $\lim_{x \to a}$ và $\lim_{n \to \infty}$: cả hai thứ tự đều cho $f(a)$.

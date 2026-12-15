@@ -13,6 +13,9 @@ Let $\varepsilon > 0$. Choose $n$ with $|f_n(x) - f(x)| < \varepsilon/3$ for all
 $$ |f(x) - f(a)| \le |f(x) - f_n(x)| + |f_n(x) - f_n(a)| + |f_n(a) - f(a)| < \tfrac{\varepsilon}{3} + \tfrac{\varepsilon}{3} + \tfrac{\varepsilon}{3} = \varepsilon . $$
 :::
 
+::: lean thm:uniform-limit-continuous
+:::
+
 The proof uses one function $f_n$ that is close to $f$ at $x$ and at $a$ at the same time. Pointwise convergence gives an $n$ for $x$ and maybe another $n$ for $a$, and the step fails. In the language of @eq:fs-two-orders, uniform convergence lets us exchange $\lim_{x \to a}$ and $\lim_{n \to \infty}$: both orders give $f(a)$.
 
 ::: corollary cor:fs-jump-not-uniform (A test for non-uniform convergence)

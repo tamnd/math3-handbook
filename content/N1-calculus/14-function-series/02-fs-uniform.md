@@ -34,6 +34,9 @@ $$ \lVert g + h \rVert_D \le \lVert g \rVert_D + \lVert h \rVert_D . $$
 The first two rules follow from the same rules for $|g(x)|$ at each point. For the third, $|g(x) + h(x)| \le |g(x)| + |h(x)| \le \lVert g \rVert_D + \lVert h \rVert_D$ for each $x \in D$ by @thm:reals-triangle. So the right side is an upper bound of the set $\{|g(x) + h(x)| : x \in D\}$, and the supremum is at most this bound.
 :::
 
+::: lean prop:fs-norm-rules
+:::
+
 ::: proposition prop:fs-uniform-norm (Uniform convergence through the norm)
 Let $f_n, f : D \to \mathbb{R}$. Then $f_n \to f$ uniformly on $D$ if and only if $f_n - f$ is bounded for all large $n$ and $\lVert f_n - f \rVert_D \to 0$.
 :::

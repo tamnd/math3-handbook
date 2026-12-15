@@ -16,6 +16,9 @@ $$ -(x - a)\varepsilon_n \le \int_a^x f_n - \int_a^x f \le (x - a)\varepsilon_n 
 and $x - a \le b - a$ gives @eq:fs-integral-bound. The right side of @eq:fs-integral-bound does not depend on $x$ and tends to 0 by @prop:fs-uniform-norm.
 :::
 
+::: lean thm:uniform-limit-integral
+:::
+
 ::: example ex:fs-integral-limits (Limits of integrals)
 1. With $f_n(x) = \sqrt{x^2 + 1/n^2}$ of @ex:fs-uniform on $[0, 1]$, the theorem gives $\int_0^1 f_n \to \int_0^1 x \,dx = \tfrac12$, with an error at most $1/n$. We need no formula for $\int_0^1 f_n$.
 2. The theorem gives a sufficient condition, not a necessary one. On $[0, 1]$, $\int_0^1 x^n\,dx = 1/(n + 1) \to 0 = \int_0^1 f$, where $f$ is the pointwise limit, although the convergence is not uniform.

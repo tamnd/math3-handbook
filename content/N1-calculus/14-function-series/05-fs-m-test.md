@@ -23,6 +23,9 @@ $$ |s_m(x) - s_n(x)| = \left| \sum_{k=n+1}^m u_k(x) \right| \le \sum_{k=n+1}^m M
 Let $\varepsilon > 0$. By @prop:ser-cauchy there is an $N$ with $\sum_{k=n+1}^m M_k < \varepsilon$ for all $m > n \ge N$. So the partial sums satisfy @eq:fs-uniform-cauchy, and they converge uniformly by @prop:uniform-cauchy. Absolute convergence at each $x$ is @thm:comparison-test for $|u_k(x)| \le M_k$. For @eq:fs-m-tail, let $m \to \infty$ in the display above and use @prop:limit-preserves-le.
 :::
 
+::: lean thm:weierstrass-m-test
+:::
+
 The letter M stands for a majorant, a bound from above. With the theorems of the last two sections, the M-test gives the properties of the sum from the properties of the terms.
 
 ::: corollary cor:fs-termwise (Continuity, integrals and derivatives of a series)

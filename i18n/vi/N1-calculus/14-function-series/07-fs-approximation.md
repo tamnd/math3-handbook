@@ -1,7 +1,7 @@
 ---
 title: Xấp xỉ bằng đa thức
 source: content/N1-calculus/14-function-series/07-fs-approximation.md
-source_hash: "b109f9ec"
+source_hash: "ffc35cbd"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \sum_{k=0}^n k\, b_{n,k}(x) = nx \sum_{j=0}^{n-1} b_{n-1,j}(x) = nx , \qquad 
 Chia đẳng thức thứ nhất cho $n$, ta được tổng thứ hai. Với tổng thứ ba, $\sum k^2 b_{n,k} = n(n-1)x^2 + nx$, nên
 $$ \sum_{k=0}^n (k - nx)^2 b_{n,k}(x) = n(n-1)x^2 + nx - 2nx \cdot nx + n^2x^2 = nx(1 - x) , $$
 và ta chia cho $n^2$.
+:::
+
+::: lean lem:fs-bernstein-moments
 :::
 
 ::: example ex:fs-bernstein-small (Đa thức Bernstein của các hàm đơn giản)
