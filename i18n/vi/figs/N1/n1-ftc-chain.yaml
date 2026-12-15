@@ -1,0 +1,4 @@
+# The labels of figs/N1/n1-ftc-chain.py in Vietnamese.
+'(a)~$f$, with a jump at 2': '(a)~$f$, có bước nhảy tại 2'
+'(b)~$F(x) = \int_0^x f$, with a corner at 2': '(b)~$F(x) = \int_0^x f$, có điểm góc tại 2'
+'(c)~$F'' = f$ except at 2': '(c)~$F'' = f$ trừ tại 2'
