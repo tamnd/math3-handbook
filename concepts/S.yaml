@@ -1138,6 +1138,55 @@
   home: S4/05-long-multiplication/03-lmul-columns
   prerequisites: [partial-product, carry, place-value]
 
+# Chapter 6
+- id: dividend
+  term:
+    en: dividend
+    vi: số bị chia
+    zh-CN: 被除数
+    ja: 割られる数
+  reading:
+    ja: わられるかず
+  forms:
+    en: [dividends]
+  home: S4/06-long-division/02-ldiv-written
+  prerequisites: [division]
+- id: divisor
+  term:
+    en: divisor
+    vi: số chia
+    zh-CN: 除数
+    ja: 割る数
+  reading:
+    ja: わるかず
+  forms:
+    en: [divisors]
+  home: S4/06-long-division/02-ldiv-written
+  prerequisites: [division]
+- id: quotient
+  term:
+    en: quotient
+    vi: thương
+    zh-CN: 商
+    ja: 商
+  reading:
+    ja: しょう
+  forms:
+    en: [quotients]
+  home: S4/06-long-division/02-ldiv-written
+  prerequisites: [division, dividend, divisor]
+  mathlib: Nat.div
+- id: long-division
+  term:
+    en: long division
+    vi: phép chia nhiều chữ số
+    zh-CN: 竖式除法
+    ja: 筆算のわり算
+  reading:
+    ja: ひっさんのわりざん
+  home: S4/06-long-division/02-ldiv-written
+  prerequisites: [quotient, divisor, dividend, place-value, subtraction]
+
 # S5 Fractions
 - id: equal-parts
   term:
