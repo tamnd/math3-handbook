@@ -1,0 +1,12 @@
+key: golomb1954
+type: article
+authors: [S. W. Golomb]
+title: "Checker Boards and Polyominoes"
+journal: The American Mathematical Monthly
+volume: 61
+number: 10
+year: 1954
+pages: 675-682
+doi: 10.1080/00029890.1954.11988548
+open: false
+note: The paper that named the polyominoes. It proves by induction that a board of 2^n by 2^n squares with one square removed can be covered by L-trominoes, and uses colourings to show that other boards cannot be covered.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="154.6pt" height="155.06pt" viewBox="0 0 154.6 155.06">
 <!-- figure d11-atk-chord-add from figs/D11/d11-atk-chord-add.py, function chord_add; fig:atk-chord-add -->
-<metadata id="m3-figure">{"name": "d11-atk-chord-add", "source": "figs/D11/d11-atk-chord-add.py", "function": "chord_add", "labels": ["fig:atk-chord-add"], "sha256": "39e5fe4fbbbb48ac24c3a2412b09de1190036408e1f7058f69a6e738fe7fa1b3", "alt": "A circle with four grey chords that cut it into 9 regions. A new chord in the accent colour runs from the upper left to the bottom of the circle and crosses three of the grey chords at marked points. Its four pieces are numbered 1 to 4, and the circle now has 13 regions."}</metadata>
+<metadata id="m3-figure">{"name": "d11-atk-chord-add", "source": "figs/D11/d11-atk-chord-add.py", "function": "chord_add", "labels": ["fig:atk-chord-add"], "sha256": "393155060ef4a9916dfb0d248b0231feac21a0be24aa079bbcd20200a2dfef2b", "alt": "A circle with four grey chords that cut it into 9 regions. A new chord in the accent colour runs from the upper left to the bottom of the circle and crosses three of the grey chords at marked points. Its four pieces are numbered 1 to 4, and the circle now has 13 regions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

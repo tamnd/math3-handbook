@@ -1172,6 +1172,34 @@
   home: D11/04-extremal/01-xtr-largest
   prerequisites: [well-ordering-principle, least-element]
   mathlib: Finset.exists_max_image
+# D11 Olympiad Combinatorics, Chapter 8: Colouring and tiling arguments
+- id: board-tiling
+  term:
+    en: tiling
+    vi: cách lát
+  forms:
+    en: [tilings, tiling of a board, tilings of a board]
+    vi: [các cách lát]
+  home: D11/08-colouring-tiling/01-tile-chessboard
+  prerequisites: [partition, perfect-matching]
+- id: colouring-argument
+  term:
+    en: colouring argument
+    vi: lập luận tô màu
+  forms:
+    en: [colouring arguments]
+    vi: [các lập luận tô màu]
+  home: D11/08-colouring-tiling/01-tile-chessboard
+  prerequisites: [board-tiling, process-invariant]
+- id: polyomino
+  term:
+    en: polyomino
+    vi: polyomino
+  forms:
+    en: [polyominoes]
+    vi: [các polyomino]
+  home: D11/08-colouring-tiling/03-tile-polyominoes
+  prerequisites: [board-tiling]
 # D2 Combinatorics, Chapter 3: Permutation statistics: inversions, descents and the Eulerian numbers
 - id: permutation-statistic
   term:

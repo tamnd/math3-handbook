@@ -1,0 +1,10 @@
+key: imo1993
+type: web
+authors: [International Mathematical Olympiad]
+title: "34th International Mathematical Olympiad, Istanbul 1993: the problems"
+publisher: International Mathematical Olympiad
+year: 1993
+url: https://www.imo-official.org/assets/documents/problems/1993/1993_eng.pdf
+accessed: 2026-12-15
+open: true
+note: The official problems in English. Problem 3 is the game on an infinite chessboard that starts with n^2 pieces in an n by n block, in which a piece jumps over a neighbour into an empty square and the neighbour is removed, and asks for the n for which one piece can remain.

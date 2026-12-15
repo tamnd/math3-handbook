@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.33pt" height="183.25pt" viewBox="0 0 351.33 183.25">
 <!-- figure d11-dbc-katona from figs/D11/d11-dbc-katona.py, function katona; fig:dbc-katona -->
-<metadata id="m3-figure">{"name": "d11-dbc-katona", "source": "figs/D11/d11-dbc-katona.py", "function": "katona", "labels": ["fig:dbc-katona"], "sha256": "3cb9508d81b2391e0562f17669d39a06dcc1708cceb19e19ccbad0f3f700c055", "alt": "Seven dots around a circle, numbered 0 to 6. The arc through 0, 1, 2 is drawn thick close outside the circle. Further out, four more arcs of three places are drawn, each meeting the first arc: two solid arcs starting at 1 and at 2, and two dashed arcs ending at 1 and at 0. Each solid arc is disjoint from one dashed arc."}</metadata>
+<metadata id="m3-figure">{"name": "d11-dbc-katona", "source": "figs/D11/d11-dbc-katona.py", "function": "katona", "labels": ["fig:dbc-katona"], "sha256": "3cb09d65db4bf773e05f58ae45dbf83539f09de33c521525691b3cb96538594c", "alt": "Seven dots around a circle, numbered 0 to 6. The arc through 0, 1, 2 is drawn thick close outside the circle. Further out, four more arcs of three places are drawn, each meeting the first arc: two solid arcs starting at 1 and at 2, and two dashed arcs ending at 1 and at 0. Each solid arc is disjoint from one dashed arc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2370,3 +2370,7 @@ symbols:
     meaning: derivable in the Hilbert system with the axiom schemes H1, H2, H3 and modus ponens
     concept: hilbert-system
     volume: F2
+  # D11 Olympiad Combinatorics, Chapter 8
+  - latex: 'T(., .)'
+    meaning: the number of domino tilings of the board of m rows and n columns, as T(m, n)
+    volume: D11

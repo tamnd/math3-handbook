@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.71pt" height="128.95pt" viewBox="0 0 345.71 128.95">
 <!-- figure d11-atk-balance-tree from figs/D11/d11-atk-balance-tree.py, function balance_tree; fig:atk-balance-tree -->
-<metadata id="m3-figure">{"name": "d11-atk-balance-tree", "source": "figs/D11/d11-atk-balance-tree.py", "function": "balance_tree", "labels": ["fig:atk-balance-tree"], "sha256": "6152926527acc50c6f16e9600745cc74136831e6ca8070b2c462f852a14c53a5", "alt": "A tree drawn downward. The root is the empty balance. Its four children are 2 left, 2 right, 1 left and 1 right; 2 right and 1 right end with a cross. Under 2 left are 1 left and 1 right, both allowed. Under 1 left are 2 left, allowed, and 2 right, which ends with a cross. The three allowed leaves are in the accent."}</metadata>
+<metadata id="m3-figure">{"name": "d11-atk-balance-tree", "source": "figs/D11/d11-atk-balance-tree.py", "function": "balance_tree", "labels": ["fig:atk-balance-tree"], "sha256": "7692815ae37b9d4e238fea10606ff3fc3530a8564c10e9d946ed9b6b9d114bc3", "alt": "A tree drawn downward. The root is the empty balance. Its four children are 2 left, 2 right, 1 left and 1 right; 2 right and 1 right end with a cross. Under 2 left are 1 left and 1 right, both allowed. Under 1 left are 2 left, allowed, and 2 right, which ends with a cross. The three allowed leaves are in the accent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

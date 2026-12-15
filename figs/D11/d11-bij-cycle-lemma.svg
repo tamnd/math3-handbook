@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.21pt" height="151.19pt" viewBox="0 0 284.21 151.19">
 <!-- figure d11-bij-cycle-lemma from figs/D11/d11-bij-cycle-lemma.py, function cycle; fig:bij-cycle-lemma -->
-<metadata id="m3-figure">{"name": "d11-bij-cycle-lemma", "source": "figs/D11/d11-bij-cycle-lemma.py", "function": "cycle", "labels": ["fig:bij-cycle-lemma"], "sha256": "3166af89c924046562931658ad3f11bdd6bf468b42f978bf8c8ed6a9e9bff5f0", "alt": "A walk on a grid that goes up or down one unit at each of 14 steps, the sequence 1, -1, 1, 1, -1, 1, 1 taken twice. Its height after one turn of 7 steps is 3. Three places in the first turn are marked in orange: the starts 2, 5 and 6, from which the walk never comes back down to the same height. A dashed line to the right of each marked place shows that the walk stays above it."}</metadata>
+<metadata id="m3-figure">{"name": "d11-bij-cycle-lemma", "source": "figs/D11/d11-bij-cycle-lemma.py", "function": "cycle", "labels": ["fig:bij-cycle-lemma"], "sha256": "3ebcb5c728f84bfd529a3cca7362526e3877a49f5603231be743f74181f6ece7", "alt": "A walk on a grid that goes up or down one unit at each of 14 steps, the sequence 1, -1, 1, 1, -1, 1, 1 taken twice. Its height after one turn of 7 steps is 3. Three places in the first turn are marked in orange: the starts 2, 5 and 6, from which the walk never comes back down to the same height. A dashed line to the right of each marked place shows that the walk stays above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

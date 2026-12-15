@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.96pt" height="144.16pt" viewBox="0 0 306.96 144.16">
 <!-- figure d11-ivt-pentagon from figs/D11/d11-ivt-pentagon.py, function pentagon; fig:ivt-pentagon -->
-<metadata id="m3-figure">{"name": "d11-ivt-pentagon", "source": "figs/D11/d11-ivt-pentagon.py", "function": "pentagon", "labels": ["fig:ivt-pentagon"], "sha256": "f75fa9fa1f06503a241f46d9ec074e34e60f853943b6a01a3841b070ba5c64f9", "alt": "Two regular pentagons with vertices numbered 0 to 4 clockwise from the top. The left one carries 400, 401, 402, 404 and 404, with vertex 0 shaded and the side from vertex 2 to vertex 3 marked. The right one, after the turn with m = 100, carries 600, 401, 302, 304 and 404. Under each: sum 2011, weighted sum 3 modulo 5."}</metadata>
+<metadata id="m3-figure">{"name": "d11-ivt-pentagon", "source": "figs/D11/d11-ivt-pentagon.py", "function": "pentagon", "labels": ["fig:ivt-pentagon"], "sha256": "f952aed729a414278cf6759abd351dd3fd7d3c716cd8f6c24f8c8f9b6cbe96db", "alt": "Two regular pentagons with vertices numbered 0 to 4 clockwise from the top. The left one carries 400, 401, 402, 404 and 404, with vertex 0 shaded and the side from vertex 2 to vertex 3 marked. The right one, after the turn with m = 100, carries 600, 401, 302, 304 and 404. Under each: sum 2011, weighted sum 3 modulo 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

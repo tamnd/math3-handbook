@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.01pt" height="198.83pt" viewBox="0 0 208.01 198.83">
 <!-- figure d11-xtr-descent from figs/D11/d11-xtr-descent.py, function descent; fig:xtr-descent -->
-<metadata id="m3-figure">{"name": "d11-xtr-descent", "source": "figs/D11/d11-xtr-descent.py", "function": "descent", "labels": ["fig:xtr-descent"], "sha256": "e8b66a836fe791a92fe8c78610157c3b012c95f243a9a2324a64152ecfdb265c", "alt": "Axes a and b from 0 to 32 with the diagonal a = b dashed. Two curves, the branches of the hyperbola a^2 + b^2 = 4ab + 4, leave the axes at (2, 0) and (0, 2) and rise on either side of the diagonal. A horizontal arrow goes from (30, 8) left to (2, 8), a dashed arrow reflects (2, 8) to (8, 2) across the diagonal, and a second horizontal arrow goes from (8, 2) to (0, 2)."}</metadata>
+<metadata id="m3-figure">{"name": "d11-xtr-descent", "source": "figs/D11/d11-xtr-descent.py", "function": "descent", "labels": ["fig:xtr-descent"], "sha256": "fe0a0f9047323992a1b072242c60b79b84880078422820411c88d95b37c543ce", "alt": "Axes a and b from 0 to 32 with the diagonal a = b dashed. Two curves, the branches of the hyperbola a^2 + b^2 = 4ab + 4, leave the axes at (2, 0) and (0, 2) and rise on either side of the diagonal. A horizontal arrow goes from (30, 8) left to (2, 8), a dashed arrow reflects (2, 8) to (8, 2) across the diagonal, and a second horizontal arrow goes from (8, 2) to (0, 2)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,12 @@
+key: schwenk1991
+type: article
+authors: [Allen J. Schwenk]
+title: "Which Rectangular Chessboards Have a Knight's Tour?"
+journal: Mathematics Magazine
+volume: 64
+number: 5
+year: 1991
+pages: 325-332
+doi: 10.2307/2690649
+open: false
+note: Finds all rectangular boards with a closed knight's tour. A board with at most as many rows as columns has one unless both sides are odd, the number of rows is 1, 2 or 4, or the board is 3 by 4, 3 by 6 or 3 by 8.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.18pt" height="120.73pt" viewBox="0 0 376.18 120.73">
 <!-- figure d11-php-opening from figs/D11/d11-php-opening.py, function opening; fig:php-opening -->
-<metadata id="m3-figure">{"name": "d11-php-opening", "source": "figs/D11/d11-php-opening.py", "function": "opening", "labels": ["fig:php-opening"], "sha256": "7b2faf297c6d7871e7337de89331e79e76ce80215f0dd5be303b5a883a4d91b2", "alt": "A bar chart over a horizontal axis from 0 to 945. Above each sum of a subset of the ten numbers stands a thin bar whose height counts the subsets with that sum. The bars fill the part of the axis up to 526 and reach height 8. Most bars are taller than 1, and those are drawn in the accent colour. The axis beyond 526 is empty."}</metadata>
+<metadata id="m3-figure">{"name": "d11-php-opening", "source": "figs/D11/d11-php-opening.py", "function": "opening", "labels": ["fig:php-opening"], "sha256": "27ec1a4bb60f05ad598ec3e61b76ed7675803cd78c31a07c26e195477f6bc268", "alt": "A bar chart over a horizontal axis from 0 to 945. Above each sum of a subset of the ten numbers stands a thin bar whose height counts the subsets with that sum. The bars fill the part of the axis up to 526 and reach height 8. Most bars are taller than 1, and those are drawn in the accent colour. The axis beyond 526 is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

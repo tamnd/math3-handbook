@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.21pt" height="153.5pt" viewBox="0 0 350.21 153.5">
 <!-- figure d11-php-blichfeldt from figs/D11/d11-php-blichfeldt.py, function blichfeldt; fig:php-blichfeldt -->
-<metadata id="m3-figure">{"name": "d11-php-blichfeldt", "source": "figs/D11/d11-php-blichfeldt.py", "function": "blichfeldt", "labels": ["fig:php-blichfeldt"], "sha256": "2e4d831ae0af7b7a44cd1edee51c375ef4036c2f2ad314d8a5d8d3cd1e0c175d", "alt": "Left: a tilted ellipse over a grid of unit squares; the grid cuts it into pieces, each in its own colour. Two points x and y of the ellipse are marked. Right: one unit square, with all the pieces moved into it and drawn see-through. They overlap, and a point z where two of them overlap is marked; x and y are the two points that move to z."}</metadata>
+<metadata id="m3-figure">{"name": "d11-php-blichfeldt", "source": "figs/D11/d11-php-blichfeldt.py", "function": "blichfeldt", "labels": ["fig:php-blichfeldt"], "sha256": "9db244435a1806a56a2a85f50dd9b336009a528a135ad9dc743c3517a02761cc", "alt": "Left: a tilted ellipse over a grid of unit squares; the grid cuts it into pieces, each in its own colour. Two points x and y of the ellipse are marked. Right: one unit square, with all the pieces moved into it and drawn see-through. They overlap, and a point z where two of them overlap is marked; x and y are the two points that move to z."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

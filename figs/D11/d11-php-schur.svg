@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.18pt" height="165.74pt" viewBox="0 0 331.18 165.74">
 <!-- figure d11-php-schur from figs/D11/d11-php-schur.py, function schur; fig:php-schur -->
-<metadata id="m3-figure">{"name": "d11-php-schur", "source": "figs/D11/d11-php-schur.py", "function": "schur", "labels": ["fig:php-schur"], "sha256": "ad2e8be65c054b120cb1ccc95dccb8a03fa09f06d9aa3c923d235d28f6a9f0ea", "alt": "Left: the numbers 1 to 5 in boxes; 1 and 4 are orange, 2, 3 and 5 are blue. Right: six vertices 0 to 5 on a hexagon, every pair joined by an edge in the colour of the difference of the two vertex numbers: orange dashed for differences 1 and 4, blue for 2, 3 and 5. The triangle 0, 2, 5 is drawn thick: all three of its edges are blue, with differences 2, 3 and 5."}</metadata>
+<metadata id="m3-figure">{"name": "d11-php-schur", "source": "figs/D11/d11-php-schur.py", "function": "schur", "labels": ["fig:php-schur"], "sha256": "a359663d9c0e1816b09f7096b7311d59485834df4d5cc89e28431d6edf23d53f", "alt": "Left: the numbers 1 to 5 in boxes; 1 and 4 are orange, 2, 3 and 5 are blue. Right: six vertices 0 to 5 on a hexagon, every pair joined by an edge in the colour of the difference of the two vertex numbers: orange dashed for differences 1 and 4, blue for 2, 3 and 5. The triangle 0, 2, 5 is drawn thick: all three of its edges are blue, with differences 2, 3 and 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

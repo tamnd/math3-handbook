@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.76pt" height="179.62pt" viewBox="0 0 366.76 179.62">
 <!-- figure d11-dbc-opening from figs/D11/d11-dbc-opening.py, function opening; fig:dbc-opening -->
-<metadata id="m3-figure">{"name": "d11-dbc-opening", "source": "figs/D11/d11-dbc-opening.py", "function": "opening", "labels": ["fig:dbc-opening"], "sha256": "3b3152abbded28758f958d41f8ef9d222c3f12596bfda1a04e424ced13693359", "alt": "Left: a triangle with its three medians and a circle through the midpoints of its sides. Seven dots, numbered 1 to 7, sit at the corners, the midpoints and the centre. Right: a table of 7 rows for the lines and 7 columns for the points. Each row has three cells with a 1, shaded, and the rest are empty. The row sums on the right and the column sums below are all 3, and both add up to 21."}</metadata>
+<metadata id="m3-figure">{"name": "d11-dbc-opening", "source": "figs/D11/d11-dbc-opening.py", "function": "opening", "labels": ["fig:dbc-opening"], "sha256": "5ec0576a1969141771db15cf315b03119d84beb6935a350183e2ae06fd23f85b", "alt": "Left: a triangle with its three medians and a circle through the midpoints of its sides. Seven dots, numbered 1 to 7, sit at the corners, the midpoints and the centre. Right: a table of 7 rows for the lines and 7 columns for the points. Each row has three cells with a 1, shaded, and the rest are empty. The row sums on the right and the column sums below are all 3, and both add up to 21."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

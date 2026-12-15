@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.96pt" height="170.15pt" viewBox="0 0 323.96 170.15">
 <!-- figure d11-dbc-cherries from figs/D11/d11-dbc-cherries.py, function cherries; fig:dbc-cherries -->
-<metadata id="m3-figure">{"name": "d11-dbc-cherries", "source": "figs/D11/d11-dbc-cherries.py", "function": "cherries", "labels": ["fig:dbc-cherries"], "sha256": "b92f1d916462f9a43b1b5109c8044fd649448e1029ff793d304c86645ec4683f", "alt": "Two copies of a graph on six vertices around a hexagon, with the hexagon edges and three chords. Left: each vertex carries the number of pairs of its neighbours, 6, 3, 3, 3, 3 and 1, which add up to 19; one path of length 2 through the top vertex is drawn thick. Right: the vertices 1 and 3 are circled, and the three paths of length 2 between them, through 0, 2 and 4, are drawn thick."}</metadata>
+<metadata id="m3-figure">{"name": "d11-dbc-cherries", "source": "figs/D11/d11-dbc-cherries.py", "function": "cherries", "labels": ["fig:dbc-cherries"], "sha256": "c95fa7a2aa943560ae6aef6fde654749754b920a514cead14f4e43a2f12d45bc", "alt": "Two copies of a graph on six vertices around a hexagon, with the hexagon edges and three chords. Left: each vertex carries the number of pairs of its neighbours, 6, 3, 3, 3, 3 and 1, which add up to 19; one path of length 2 through the top vertex is drawn thick. Right: the vertices 1 and 3 are circled, and the three paths of length 2 between them, through 0, 2 and 4, are drawn thick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

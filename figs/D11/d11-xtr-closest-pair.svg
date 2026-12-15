@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.4pt" height="173.52pt" viewBox="0 0 208.4 173.52">
 <!-- figure d11-xtr-closest-pair from figs/D11/d11-xtr-closest-pair.py, function closest; fig:xtr-closest-pair -->
-<metadata id="m3-figure">{"name": "d11-xtr-closest-pair", "source": "figs/D11/d11-xtr-closest-pair.py", "function": "closest", "labels": ["fig:xtr-closest-pair"], "sha256": "0d98700c021f83eeb132fadc2db233818de0077909e3111b6f5b39b6c4f23bbd", "alt": "Seven dots in a field. From each dot an arrow points to the nearest other dot. The two dots at the lower left are the closest pair, and they point at each other with a thick double arrow. Three dots, drawn hollow, receive no arrow."}</metadata>
+<metadata id="m3-figure">{"name": "d11-xtr-closest-pair", "source": "figs/D11/d11-xtr-closest-pair.py", "function": "closest", "labels": ["fig:xtr-closest-pair"], "sha256": "41b4aadabbee19693176bb8bdbd4d941ed16666469b94cfbe01e697d7754098e", "alt": "Seven dots in a field. From each dot an arrow points to the nearest other dot. The two dots at the lower left are the closest pair, and they point at each other with a thick double arrow. Three dots, drawn hollow, receive no arrow."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 62 132 L 143 132 L 143 173.03 L 62 173.03 Z M 62 132 "/>

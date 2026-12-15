@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.78pt" height="162.03pt" viewBox="0 0 376.78 162.03">
 <!-- figure d11-ivt-eight-puzzle from figs/D11/d11-ivt-eight-puzzle.py, function eight; fig:ivt-eight-puzzle -->
-<metadata id="m3-figure">{"name": "d11-ivt-eight-puzzle", "source": "figs/D11/d11-ivt-eight-puzzle.py", "function": "eight", "labels": ["fig:ivt-eight-puzzle"], "sha256": "a77990ee83f3264ec40b2bdb72242879990fefaa0a5b65c83b20e4d79377cb28", "alt": "Left: a tall bar cut into two equal halves, labelled 181440 positions that can reach the solved board and 181440 that cannot. Right: a bar chart of the number of solvable positions against the number of moves they need, from 0 to 31. The bars grow to a peak of 24047 at 24 moves and fall to 2 at 31."}</metadata>
+<metadata id="m3-figure">{"name": "d11-ivt-eight-puzzle", "source": "figs/D11/d11-ivt-eight-puzzle.py", "function": "eight", "labels": ["fig:ivt-eight-puzzle"], "sha256": "a86401a6440032c5d5de095d8fd9c0c95b75779acade526c501a862b987e116f", "alt": "Left: a tall bar cut into two equal halves, labelled 181440 positions that can reach the solved board and 181440 that cannot. Right: a bar chart of the number of solvable positions against the number of moves they need, from 0 to 31. The bars grow to a peak of 24047 at 24 moves and fall to 2 at 31."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

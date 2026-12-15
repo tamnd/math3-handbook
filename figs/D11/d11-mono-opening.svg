@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.41pt" height="87.64pt" viewBox="0 0 377.41 87.64">
 <!-- figure d11-mono-opening from figs/D11/d11-mono-opening.py, function opening; fig:mono-opening -->
-<metadata id="m3-figure">{"name": "d11-mono-opening", "source": "figs/D11/d11-mono-opening.py", "function": "opening", "labels": ["fig:mono-opening"], "sha256": "ae621f6b5682fd3b546dc888b0983f8cbc21ce127d7f92acef103a2e459e5796", "alt": "Five small pentagons in a row, joined by arrows. They carry the numbers 2, -3, 4, -1, 1, then -1, 3, 1, -1, 1, then 1, 2, 1, -1, 0, then 1, 2, 0, 1, -1, and last 0, 2, 0, 0, 1, with no negative number. In each of the first four the negative number that the next step acts on is shaded. Under the pentagons the value of f is written: 42, 24, 18, 12 and 6."}</metadata>
+<metadata id="m3-figure">{"name": "d11-mono-opening", "source": "figs/D11/d11-mono-opening.py", "function": "opening", "labels": ["fig:mono-opening"], "sha256": "1dc0dbffd7fc33cb374b047a932cfac3b2e9e8eb73e7fbf6e352ed90077f2163", "alt": "Five small pentagons in a row, joined by arrows. They carry the numbers 2, -3, 4, -1, 1, then -1, 3, 1, -1, 1, then 1, 2, 1, -1, 0, then 1, 2, 0, 1, -1, and last 0, 2, 0, 0, 1, with no negative number. In each of the first four the negative number that the next step acts on is shaded. Under the pentagons the value of f is written: 42, 24, 18, 12 and 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,10 @@
+key: honsberger1973
+type: book
+authors: [Ross Honsberger]
+title: "Mathematical Gems: From Elementary Combinatorics, Number Theory, and Geometry"
+publisher: Mathematical Association of America
+series: Dolciani Mathematical Expositions 1
+year: 1973
+url: https://www.ams.org/books/dol/001/
+open: false
+note: Essays on short proofs in elementary mathematics. Chapter 7 gives R. E. Gomory's proof, by a closed path through all squares, that a chessboard less one light and one dark square can be tiled by dominoes.

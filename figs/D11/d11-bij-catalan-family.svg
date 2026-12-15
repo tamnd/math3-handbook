@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.84pt" height="160.01pt" viewBox="0 0 369.84 160.01">
 <!-- figure d11-bij-catalan-family from figs/D11/d11-bij-catalan-family.py, function family; fig:bij-catalan-family -->
-<metadata id="m3-figure">{"name": "d11-bij-catalan-family", "source": "figs/D11/d11-bij-catalan-family.py", "function": "family", "labels": ["fig:bij-catalan-family"], "sha256": "9bc2ef8871f130341006d95156d58161547d0412c83980df7c729d4b6b35696f", "alt": "A table with five columns, one for each Dyck path of length 6: UDUDUD, UDUUDD, UUDDUD, UUDUDD, UUUDDD. Under each path are its binary tree with three nodes, its bracketing of abcd, and a pentagon with two diagonals. The bracketings are (a(b(cd))), (a((bc)d)), ((ab)(cd)), ((a(bc))d) and (((ab)c)d)."}</metadata>
+<metadata id="m3-figure">{"name": "d11-bij-catalan-family", "source": "figs/D11/d11-bij-catalan-family.py", "function": "family", "labels": ["fig:bij-catalan-family"], "sha256": "e23cfc6d67ed0e41fed601ac8fc071575f8902bda50bc704f11b3a3a972e879b", "alt": "A table with five columns, one for each Dyck path of length 6: UDUDUD, UDUUDD, UUDDUD, UUDUDD, UUUDDD. Under each path are its binary tree with three nodes, its bracketing of abcd, and a pentagon with two diagonals. The bracketings are (a(b(cd))), (a((bc)d)), ((ab)(cd)), ((a(bc))d) and (((ab)c)d)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

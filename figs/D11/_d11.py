@@ -199,3 +199,80 @@ def dyck_points(w: str, x0: float = 0.0, y0: float = 0.0, s: float = 1.0):
         x, y = pts[-1]
         pts.append((x + s, y + (s if ch == "U" else -s)))
     return pts
+
+
+# The boards of Chapter 8. A cell is a pair (x, y) of integers, with x the column from the left and y the row from
+# the bottom; the cell (x, y) is the square [x, x + 1] by [y, y + 1], drawn at the scale s from the corner (x0, y0).
+
+
+def square(c, x0: float, y0: float, cell, s: float, fill=None, color="light", width: float = 0.4):
+    """Draw the cell as a square."""
+    x, y = x0 + cell[0] * s, y0 + cell[1] * s
+    c.polygon([(x, y), (x + s, y), (x + s, y + s), (x, y + s)], fill=fill, color=color, width=width)
+
+
+def tile_edges(tiles):
+    """The unit edges that bound the tiles: each edge of a cell whose neighbour across it lies in another tile or in
+    no tile. An edge is a pair of corners."""
+    owner = {cell: k for k, t in enumerate(tiles) for cell in t}
+    assert len(owner) == sum(len(t) for t in tiles), "the tiles overlap"
+    out = []
+    for (x, y), k in owner.items():
+        for (dx, dy), e in (((1, 0), ((x + 1, y), (x + 1, y + 1))), ((-1, 0), ((x, y), (x, y + 1))),
+                            ((0, 1), ((x, y + 1), (x + 1, y + 1))), ((0, -1), ((x, y), (x + 1, y)))):
+            if owner.get((x + dx, y + dy)) != k:
+                out.append(e)
+    return out
+
+
+def draw_tiles(c, x0: float, y0: float, tiles, s: float, fill=None, width: float = 1.0, color="ink"):
+    """Draw the tiles: each cell filled by fill(k, cell) for its tile k (white when fill is None), with a light grid,
+    and a heavy outline around each tile."""
+    for k, t in enumerate(tiles):
+        for cell in t:
+            square(c, x0, y0, cell, s, fill=fill(k, cell) if fill else None)
+    for (a, b) in tile_edges(tiles):
+        c.segment((x0 + a[0] * s, y0 + a[1] * s), (x0 + b[0] * s, y0 + b[1] * s), color=color, width=width)
+
+
+def is_tiling(tiles, region) -> bool:
+    """Whether the tiles cover the set of cells region, each cell exactly once."""
+    cells = [cell for t in tiles for cell in t]
+    return len(cells) == len(set(cells)) and set(cells) == set(region)
+
+
+def shape_key(cells):
+    """The cells moved so that the lowest x and the lowest y are 0, sorted: two tiles with the same key are
+    translates of each other."""
+    mx, my = min(x for x, _ in cells), min(y for _, y in cells)
+    return tuple(sorted((x - mx, y - my) for x, y in cells))
+
+
+def orientations(cells):
+    """The keys of the eight rotations and reflections of a tile, without repeats."""
+    out = set()
+    pts = list(cells)
+    for _ in range(4):
+        pts = [(-y, x) for x, y in pts]
+        out.add(shape_key(pts))
+        out.add(shape_key([(-x, y) for x, y in pts]))
+    return out
+
+
+def domino_tilings(region):
+    """All tilings of the set of cells region by dominoes, each a list of pairs of cells. The first free cell in the
+    order of (x, y) is covered to the right or upwards."""
+    region = set(region)
+    out = []
+
+    def go(free, acc):
+        if not free:
+            out.append(list(acc))
+            return
+        x, y = min(free)
+        for q in ((x + 1, y), (x, y + 1)):
+            if q in free:
+                go(free - {(x, y), q}, acc + [[(x, y), q]])
+
+    go(frozenset(region), [])
+    return out

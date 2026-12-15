@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.65pt" height="111.04pt" viewBox="0 0 328.65 111.04">
 <!-- figure d11-ivt-inversions from figs/D11/d11-ivt-inversions.py, function inv_fig; fig:ivt-inversions -->
-<metadata id="m3-figure">{"name": "d11-ivt-inversions", "source": "figs/D11/d11-ivt-inversions.py", "function": "inv_fig", "labels": ["fig:ivt-inversions"], "sha256": "58cc7b812a9cd07f141b7e2f08a3d8f35ebfc7584bd66f1bd14c4c34baac9a7c", "alt": "Two rows of six boxes. The top row holds 1 to 6 in order, the bottom row 3, 6, 1, 5, 2, 4. A straight string joins each number in the top row to the same number in the bottom row. The strings cross at eight points, marked with dots: one for each pair of numbers that stands in the wrong order."}</metadata>
+<metadata id="m3-figure">{"name": "d11-ivt-inversions", "source": "figs/D11/d11-ivt-inversions.py", "function": "inv_fig", "labels": ["fig:ivt-inversions"], "sha256": "bf345d814b4554d8b4f87aeb792c6ed1d6cc80c3244107e540fd6c1183d420be", "alt": "Two rows of six boxes. The top row holds 1 to 6 in order, the bottom row 3, 6, 1, 5, 2, 4. A straight string joins each number in the top row to the same number in the bottom row. The strings cross at eight points, marked with dots: one for each pair of numbers that stands in the wrong order."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

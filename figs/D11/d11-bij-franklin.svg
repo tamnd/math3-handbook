@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.14pt" height="118.73pt" viewBox="0 0 331.14 118.73">
 <!-- figure d11-bij-franklin from figs/D11/d11-bij-franklin.py, function franklin; fig:bij-franklin -->
-<metadata id="m3-figure">{"name": "d11-bij-franklin", "source": "figs/D11/d11-bij-franklin.py", "function": "franklin", "labels": ["fig:bij-franklin"], "sha256": "fe8d09d9f89f3d2c8a4a249518d11f841d623542817ca1110bcc73daed49c60c", "alt": "Two diagrams of rows of cells. Left: rows 8, 7, 6, 3, 2. The last cells of the rows 8, 7 and 6 form a diagonal, the slope, outlined in blue; the bottom row of 2 cells, the base, is orange. Right: rows 9, 8, 6, 3. The two orange cells now sit at the ends of the top two rows, and they form the new slope; the base is the row of 3."}</metadata>
+<metadata id="m3-figure">{"name": "d11-bij-franklin", "source": "figs/D11/d11-bij-franklin.py", "function": "franklin", "labels": ["fig:bij-franklin"], "sha256": "3e11d0fac08f75a73cb198ad66ff381fdb6aad52fe4f2a74fd46e579e12070ef", "alt": "Two diagrams of rows of cells. Left: rows 8, 7, 6, 3, 2. The last cells of the rows 8, 7 and 6 form a diagonal, the slope, outlined in blue; the bottom row of 2 cells, the base, is orange. Right: rows 9, 8, 6, 3. The two orange cells now sit at the ends of the top two rows, and they form the new slope; the base is the row of 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

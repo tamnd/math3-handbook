@@ -1,0 +1,13 @@
+key: debruijn1969
+type: article
+authors: [N. G. de Bruijn]
+last_names: [de Bruijn]
+title: "Filling Boxes with Bricks"
+journal: The American Mathematical Monthly
+volume: 76
+number: 1
+year: 1969
+pages: 37-40
+doi: 10.1080/00029890.1969.12000125
+open: false
+note: Proves by a colouring with complex roots of unity that a box filled with bricks of the sides a, ab, abc (a harmonic brick) is a multiple of the brick. The same method shows that a rectangle tiled by 1 by k bars has a side divisible by k.

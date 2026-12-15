@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="165.25pt" height="160.85pt" viewBox="0 0 165.25 160.85">
 <!-- figure d11-atk-handshake from figs/D11/d11-atk-handshake.py, function handshake; fig:atk-handshake -->
-<metadata id="m3-figure">{"name": "d11-atk-handshake", "source": "figs/D11/d11-atk-handshake.py", "function": "handshake", "labels": ["fig:atk-handshake"], "sha256": "6a2d54d309ce1af5c6d99ff59f054727edbbeab2b35c520b3ab9cba8a42811af", "alt": "Ten dots round a circle in five pairs of partners joined by dashed lines: 8 and 0, 7 and 1, 6 and 2, 5 and 3, and 4 with S. Solid lines show the handshakes: each dot has as many lines as its number. The dot 4, Mrs Smith, is in the accent colour."}</metadata>
+<metadata id="m3-figure">{"name": "d11-atk-handshake", "source": "figs/D11/d11-atk-handshake.py", "function": "handshake", "labels": ["fig:atk-handshake"], "sha256": "31aea78f07265ea711623040ddde6b392c47b2e3b18172c7057f7de622e63f69", "alt": "Ten dots round a circle in five pairs of partners joined by dashed lines: 8 and 0, 7 and 1, 6 and 2, 5 and 3, and 4 with S. Solid lines show the handshakes: each dot has as many lines as its number. The dot 4, Mrs Smith, is in the accent colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

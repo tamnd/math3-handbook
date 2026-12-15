@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287pt" height="155.33pt" viewBox="0 0 287 155.33">
 <!-- figure d11-dbc-fixed-points from figs/D11/d11-dbc-fixed-points.py, function fixed; fig:dbc-fixed-points -->
-<metadata id="m3-figure">{"name": "d11-dbc-fixed-points", "source": "figs/D11/d11-dbc-fixed-points.py", "function": "fixed", "labels": ["fig:dbc-fixed-points"], "sha256": "eb4b74b178e5011ecfa413ae3fa8417e9fd65a4fa3d3a779f052b12fc9f8985e", "alt": "A table of six rows, one for each permutation of 1, 2, 3, written as 123, 132, 213, 321, 231 and 312, and three columns for the places 1, 2, 3. A cell is shaded when the permutation fixes that place. The row sums 3, 1, 1, 1, 0, 0 are the numbers of fixed points; the column sums are 2, 2, 2. Both add up to 6."}</metadata>
+<metadata id="m3-figure">{"name": "d11-dbc-fixed-points", "source": "figs/D11/d11-dbc-fixed-points.py", "function": "fixed", "labels": ["fig:dbc-fixed-points"], "sha256": "10fbcb3a93a090147e817a18ecf24bde7c01c285e64e07b847301d72d87fa92d", "alt": "A table of six rows, one for each permutation of 1, 2, 3, written as 123, 132, 213, 321, 231 and 312, and three columns for the places 1, 2, 3. A cell is shaded when the permutation fixes that place. The row sums 3, 1, 1, 1, 0, 0 are the numbers of fixed points; the column sums are 2, 2, 2. Both add up to 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

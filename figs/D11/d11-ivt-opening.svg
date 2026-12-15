@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274.06pt" height="111.63pt" viewBox="0 0 274.06 111.63">
 <!-- figure d11-ivt-opening from figs/D11/d11-ivt-opening.py, function opening; fig:ivt-opening -->
-<metadata id="m3-figure">{"name": "d11-ivt-opening", "source": "figs/D11/d11-ivt-opening.py", "function": "opening", "labels": ["fig:ivt-opening"], "sha256": "d280be81f12481fdfe2ce7a08a28a4aecb80ff9256948d624e0c54ddb8873d78", "alt": "Two four by four boards of the fifteen puzzle. On the left the tiles 1 to 15 stand in order with the blank in the bottom right corner. On the right the same, except that the tiles 15 and 14 in the bottom row are swapped and shaded."}</metadata>
+<metadata id="m3-figure">{"name": "d11-ivt-opening", "source": "figs/D11/d11-ivt-opening.py", "function": "opening", "labels": ["fig:ivt-opening"], "sha256": "5b2d675857ef316bd1f016c853cd1eab4308dd5f035bac0a57148cc40b39f1a4", "alt": "Two four by four boards of the fifteen puzzle. On the left the tiles 1 to 15 stand in order with the blank in the bottom right corner. On the right the same, except that the tiles 15 and 14 in the bottom row are swapped and shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

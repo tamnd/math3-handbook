@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.28pt" height="108.83pt" viewBox="0 0 360.28 108.83">
 <!-- figure d11-bij-lamps from figs/D11/d11-bij-lamps.py, function lamps; fig:bij-lamps -->
-<metadata id="m3-figure">{"name": "d11-bij-lamps", "source": "figs/D11/d11-bij-lamps.py", "function": "lamps", "labels": ["fig:bij-lamps"], "sha256": "b6a5206c45acb93e2c9650cb21716f4d2b99c51a942a5a717a156b2a2f6d2762", "alt": "Left: a table with four rows, the steps 1 to 4, and four columns, the lamps 1 to 4, with dots in lamp 1 at steps 1, 2 and 3 and in lamp 2 at step 4. Right: four smaller tables of the same kind. In each, lamp 2 is switched at step 4, and of the three switches at steps 1 to 3, either none or two are moved from lamp 1 to lamp 3. Arrows point from the four right tables to the left one."}</metadata>
+<metadata id="m3-figure">{"name": "d11-bij-lamps", "source": "figs/D11/d11-bij-lamps.py", "function": "lamps", "labels": ["fig:bij-lamps"], "sha256": "f9f1879c414dd3718e08718b6b6f4cb481192c8e86ed0b6dcb81f9936930febf", "alt": "Left: a table with four rows, the steps 1 to 4, and four columns, the lamps 1 to 4, with dots in lamp 1 at steps 1, 2 and 3 and in lamp 2 at step 4. Right: four smaller tables of the same kind. In each, lamp 2 is switched at step 4, and of the three switches at steps 1 to 3, either none or two are moved from lamp 1 to lamp 3. Arrows point from the four right tables to the left one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

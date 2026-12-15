@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.08pt" height="171.55pt" viewBox="0 0 346.08 171.55">
 <!-- figure d11-php-grid from figs/D11/d11-php-grid.py, function grid; fig:php-grid -->
-<metadata id="m3-figure">{"name": "d11-php-grid", "source": "figs/D11/d11-php-grid.py", "function": "grid", "labels": ["fig:php-grid"], "sha256": "fc2b9f683c2e6bce4455b8e5fb2976c18df3701965d1cc30ccab277a84560626", "alt": "A square table of 21 rows and 21 columns. In each row, 11 cells in a band that wraps around are shaded, and 10 are white. The top row is outlined: it has 11 shaded cells. The left column is outlined: it has only 10 white cells, one short of the 11 that the proof needs."}</metadata>
+<metadata id="m3-figure">{"name": "d11-php-grid", "source": "figs/D11/d11-php-grid.py", "function": "grid", "labels": ["fig:php-grid"], "sha256": "fab4cc7059ba71176ef4fd17086122d6edee53856ca23e4af0ff96bb41509e77", "alt": "A square table of 21 rows and 21 columns. In each row, 11 cells in a band that wraps around are shaded, and 10 are white. The top row is outlined: it has 11 shaded cells. The left column is outlined: it has only 10 white cells, one short of the 11 that the proof needs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

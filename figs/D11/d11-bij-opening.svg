@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.03pt" height="112.06pt" viewBox="0 0 378.03 112.06">
 <!-- figure d11-bij-opening from figs/D11/d11-bij-opening.py, function opening; fig:bij-opening -->
-<metadata id="m3-figure">{"name": "d11-bij-opening", "source": "figs/D11/d11-bij-opening.py", "function": "opening", "labels": ["fig:bij-opening"], "sha256": "c6af44c6955f67d647e9c46c4c7120764a1c099778ee31519670000fd72e6093", "alt": "Three panels. Left: a hexagon with corners 0 to 5, base side 0 to 5 at the bottom, cut into four triangles by the diagonals 1-3, 0-3 and 3-5. A dot in each triangle and orange edges between neighbouring triangles form a binary tree whose root is the triangle on the base. Middle: the same binary tree with four nodes drawn in the usual way. Right: its Dyck path UUDUDDUD, which rises and falls between heights 0 and 2."}</metadata>
+<metadata id="m3-figure">{"name": "d11-bij-opening", "source": "figs/D11/d11-bij-opening.py", "function": "opening", "labels": ["fig:bij-opening"], "sha256": "398e3ebe1e38985a5e9e8583e8897d5801af894d2978adda37077c0fcfe6c449", "alt": "Three panels. Left: a hexagon with corners 0 to 5, base side 0 to 5 at the bottom, cut into four triangles by the diagonals 1-3, 0-3 and 3-5. A dot in each triangle and orange edges between neighbouring triangles form a binary tree whose root is the triangle on the base. Middle: the same binary tree with four nodes drawn in the usual way. Right: its Dyck path UUDUDDUD, which rises and falls between heights 0 and 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

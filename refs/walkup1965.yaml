@@ -1,0 +1,12 @@
+key: walkup1965
+type: article
+authors: [D. W. Walkup]
+title: "Covering a Rectangle with T-Tetrominoes"
+journal: The American Mathematical Monthly
+volume: 72
+number: 9
+year: 1965
+pages: 986-988
+doi: 10.2307/2313337
+open: false
+note: Proves that an m by n rectangle can be tiled by T-tetrominoes exactly when both m and n are divisible by 4.

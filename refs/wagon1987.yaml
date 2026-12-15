@@ -1,0 +1,12 @@
+key: wagon1987
+type: article
+authors: [Stan Wagon]
+title: "Fourteen Proofs of a Result About Tiling a Rectangle"
+journal: The American Mathematical Monthly
+volume: 94
+number: 7
+year: 1987
+pages: 601-617
+doi: 10.1080/00029890.1987.12000693
+open: false
+note: Collects fourteen proofs that a rectangle tiled by rectangles that each have a side of integer length has a side of integer length, among them the proof by a checkerboard of half units and the proof by double integrals.
