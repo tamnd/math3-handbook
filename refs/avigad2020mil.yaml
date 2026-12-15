@@ -1,0 +1,11 @@
+key: avigad2020mil
+type: web
+authors: [Jeremy Avigad, Patrick Massot]
+last_names: [Avigad, Massot]
+title: Mathematics in Lean
+publisher: leanprover-community
+year: 2020
+url: https://leanprover-community.github.io/mathematics_in_lean/
+accessed: 2026-12-15
+open: true
+note: A tutorial on proofs in Lean with Mathlib, from calculations and logic to sets, functions, structures, linear algebra and analysis. First written for Lean 3 in 2020 and moved to Lean 4 since; it comes with a project to download and work in.

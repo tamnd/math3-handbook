@@ -1,0 +1,14 @@
+key: debruijn1970
+type: chapter
+authors: [N. G. de Bruijn]
+last_names: [de Bruijn]
+title: The mathematical language AUTOMATH, its usage, and some of its extensions
+booktitle: Symposium on Automatic Demonstration
+publisher: Springer
+series: Lecture Notes in Mathematics
+volume: 125
+pages: 29-61
+year: 1970
+doi: 10.1007/BFb0060623
+open: false
+note: The first description in print of Automath, the language for mathematics that de Bruijn started in Eindhoven in 1967, in which a computer checks each line of a proof.

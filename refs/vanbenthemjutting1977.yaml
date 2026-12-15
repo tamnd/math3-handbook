@@ -1,0 +1,9 @@
+key: vanbenthemjutting1977
+type: thesis
+authors: [L. S. van Benthem Jutting]
+last_names: [van Benthem Jutting]
+title: Checking Landau's "Grundlagen" in the AUTOMATH system
+school: Technische Hogeschool Eindhoven
+year: 1977
+open: false
+note: The doctoral thesis that put all of Landau's book on the number systems, from the natural numbers to the complex numbers, into Automath and had it checked by the computer. Parts of it are reprinted in the collection Selected Papers on Automath (North-Holland, 1994).

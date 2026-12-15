@@ -1,0 +1,5 @@
+title: Lean 4, the editor and the infoview
+budget: 26
+concepts: [proof-assistant, infoview, goal, sorry-placeholder]
+figures: [f4-ide-opening, f4-ide-toolchain, f4-ide-unicode, f4-ide-goal-anatomy, f4-ide-goal-steps, f4-ide-error-kinds, f4-ide-project-tree, f4-ide-cache]
+sources: [demoura2021, avigad2024tpil, avigad2020mil, mathlib2020, mathlib2026, leancommunity2026, debruijn1970, vanbenthemjutting1977, macbeth2023, buzzard2023]

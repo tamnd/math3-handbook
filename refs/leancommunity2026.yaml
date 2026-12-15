@@ -1,0 +1,11 @@
+key: leancommunity2026
+type: web
+authors: [The Lean community]
+last_names: [The Lean community]
+title: Lean community website
+publisher: leanprover-community
+year: 2026
+url: https://leanprover-community.github.io/
+accessed: 2026-12-15
+open: true
+note: The pages on how to install Lean and Mathlib, how to meet the community on the Zulip chat (with the channel "new members"), and how to make a minimal working example (mwe.html).

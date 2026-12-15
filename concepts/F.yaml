@@ -1212,3 +1212,33 @@
     en: [tactics]
   home: F1/12-lean-proofs/04-paper-to-lean
   prerequisites: [proof]
+
+# F4 Chapter 1: Lean 4, the editor and the infoview
+- id: proof-assistant
+  term:
+    en: proof assistant
+    vi: trợ lý chứng minh
+  forms:
+    en: [proof assistants]
+  home: F4/01-lean-and-the-editor/01-ide-install
+  prerequisites: [proof]
+- id: infoview
+  term:
+    en: infoview
+    vi: khung infoview
+  home: F4/01-lean-and-the-editor/03-ide-infoview
+  prerequisites: [proof-assistant]
+- id: goal
+  term:
+    en: goal
+    vi: mục tiêu
+  forms:
+    en: [goals]
+  home: F4/01-lean-and-the-editor/03-ide-infoview
+  prerequisites: [proof-assistant, statement]
+- id: sorry-placeholder
+  term:
+    en: sorry placeholder
+    vi: chỗ trống sorry
+  home: F4/01-lean-and-the-editor/04-ide-errors
+  prerequisites: [proof-assistant, goal]

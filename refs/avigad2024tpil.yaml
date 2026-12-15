@@ -1,0 +1,11 @@
+key: avigad2024tpil
+type: web
+authors: [Jeremy Avigad, Leonardo de Moura, Soonho Kong, Sebastian Ullrich]
+last_names: [Avigad, de Moura, Kong, Ullrich]
+title: Theorem Proving in Lean 4
+publisher: Lean FRO
+year: 2024
+url: https://lean-lang.org/theorem_proving_in_lean4/
+accessed: 2026-12-15
+open: true
+note: The guide to Lean 4 as a language for proofs, from dependent type theory and propositions as types to tactics, inductive types, structures, type classes and the axioms. It is updated with Lean; the year is that of the Lean 4 edition used here.
