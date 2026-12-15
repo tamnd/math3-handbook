@@ -6320,6 +6320,31 @@
 # S19 Chapter 8
 
 # S19 Chapter 9
+- id: addition-formulas
+  term:
+    en: addition formulas
+    vi: công thức cộng
+  forms:
+    en: [addition formula, the addition formulas]
+  home: S19/09-addition-formulas/02-afm-sum
+  prerequisites: [rotation-about-a-point, pythagorean-theorem]
+  mathlib: Real.sin_add
+- id: angle-between-lines
+  term:
+    en: angle between two lines
+    vi: góc giữa hai đường thẳng
+  forms:
+    en: [angle between the lines, angle between the two lines]
+  home: S19/09-addition-formulas/03-afm-tangent
+  prerequisites: [addition-formulas, slope-of-line]
+- id: harmonic-form
+  term:
+    en: harmonic form
+    vi: dạng một sóng
+  forms:
+    en: [harmonic forms]
+  home: S19/09-addition-formulas/04-afm-one-wave
+  prerequisites: [addition-formulas]
 
 # S19 Chapter 10
 
