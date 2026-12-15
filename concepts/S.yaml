@@ -6700,6 +6700,30 @@
   prerequisites: [foot-of-perpendicular, perpendicular, right-triangle, tangent-of-angle]
 
 # S19 Chapter 4
+- id: law-of-sines
+  term:
+    en: law of sines
+    vi: định lý sin
+  forms:
+    en: [sine rule]
+  home: S19/04-sine-cosine-laws/02-law-sines
+  prerequisites: [sine-of-angle, triangle, circumcircle, area]
+- id: law-of-cosines
+  term:
+    en: law of cosines
+    vi: định lý cosin
+  forms:
+    en: [cosine rule]
+  home: S19/04-sine-cosine-laws/03-law-cosines
+  prerequisites: [cosine-of-angle, triangle, right-triangle]
+- id: ambiguous-case
+  term:
+    en: ambiguous case
+    vi: trường hợp không xác định duy nhất
+  forms:
+    en: [ambiguous cases]
+  home: S19/04-sine-cosine-laws/04-law-solving
+  prerequisites: [law-of-sines, solving-a-triangle, congruent-figures]
 
 # S19 Chapter 5
 - id: standard-position
