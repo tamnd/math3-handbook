@@ -1,0 +1,5 @@
+# The labels of figs/P1/p1-union-bound.py in Vietnamese.
+'(a)~the union, shaded': '(a)~hợp, được tô màu'
+'$\text{sum}$': '$\text{tổng}$'
+'$\text{union}$': '$\text{hợp}$'
+'(b)~the sum bounds the union': '(b)~tổng chặn trên hợp'
