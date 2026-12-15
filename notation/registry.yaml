@@ -1255,6 +1255,9 @@ symbols:
     meaning: the arctangent, the inverse of tan on (-pi/2, pi/2)
     concept: arctangent
     volume: N1
+    local:
+      - scope: S19
+        meaning: the arctangent of y, the angle in (-pi/2, pi/2) whose tangent is y
   # D1 Discrete Mathematics, Chapter 2
   - latex: 'n^{\underline{k}}'
     meaning: the falling factorial n (n-1) ... (n-k+1), with k factors
@@ -2492,3 +2495,12 @@ symbols:
     meaning: the set of the variables that have a free occurrence in a formula
     concept: free-occurrence
     volume: F2
+  # S19 Trigonometry, Chapter 11
+  - latex: '\arcsin .'
+    meaning: the arcsine of y, the angle in [-pi/2, pi/2] whose sine is y
+    concept: arcsine
+    volume: S19
+  - latex: '\arccos .'
+    meaning: the arccosine of y, the angle in [0, pi] whose cosine is y
+    concept: arccosine
+    volume: S19

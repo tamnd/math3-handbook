@@ -6623,5 +6623,31 @@
   prerequisites: [double-angle-formulas, half-angle-formulas]
 
 # S19 Chapter 11
+- id: arcsine
+  term:
+    en: arcsine
+    vi: hàm arcsin
+  forms:
+    en: [arcsine function, inverse sine]
+  home: S19/11-inverse-trig/01-atr-arcsine
+  prerequisites: [sine, inverse-of-function, domain-restriction]
+  mathlib: Real.arcsin
+- id: principal-value
+  term:
+    en: principal value
+    vi: giá trị chính
+  forms:
+    en: [principal values]
+  home: S19/11-inverse-trig/01-atr-arcsine
+  prerequisites: [arcsine]
+- id: arccosine
+  term:
+    en: arccosine
+    vi: hàm arccos
+  forms:
+    en: [arccosine function, inverse cosine]
+  home: S19/11-inverse-trig/02-atr-arccos-arctan
+  prerequisites: [cosine, inverse-of-function, domain-restriction]
+  mathlib: Real.arccos
 
 # S19 Chapter 12
