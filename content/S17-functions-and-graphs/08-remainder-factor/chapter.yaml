@@ -1,0 +1,5 @@
+title: The remainder theorem and the factor theorem
+budget: 27
+concepts: [remainder-theorem, factor-theorem, zero-polynomial, undetermined-coefficients, interpolating-polynomial]
+figures: [s17-rft-opening, s17-rft-shift, s17-rft-two-remainders, s17-rft-cubic-factors, s17-rft-powers, s17-rft-root-counts, s17-rft-horizontal, s17-rft-agree, s17-rft-lagrange, s17-rft-powers-of-two]
+sources: [oconnor1996a, oconnor2010, miller2026r, miller2026i, gelfand1993, rusczyk2008]

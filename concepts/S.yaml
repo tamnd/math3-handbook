@@ -3111,6 +3111,20 @@
   home: S17/08-remainder-factor/05-rft-interpolate
   prerequisites: [factor-theorem]
   mathlib: Lagrange.interpolate
+- id: zero-polynomial
+  term:
+    en: zero polynomial
+    vi: đa thức không
+  home: S17/08-remainder-factor/03-rft-at-most-n
+  prerequisites: [polynomial]
+  mathlib: Polynomial.eq_zero_of_natDegree_lt_card_of_eval_eq_zero
+- id: undetermined-coefficients
+  term:
+    en: method of undetermined coefficients
+    vi: phương pháp hệ số bất định
+  home: S17/08-remainder-factor/04-rft-identity
+  prerequisites: [polynomial]
+  mathlib: Polynomial.funext
 - id: rational-root-theorem
   term:
     en: rational root theorem
