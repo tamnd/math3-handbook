@@ -97,3 +97,48 @@
   home: D1/02-permutations-combinations/04-multinomial-coefficients
   prerequisites: [combination, word]
   mathlib: Nat.multinomial
+# Chapter 3 Binomial coefficients
+- id: hockey-stick-identity
+  term:
+    en: hockey stick identity
+    vi: đẳng thức gậy khúc côn cầu
+  home: D1/03-binomial/02-identities-by-counting
+  prerequisites: [binomial-coefficient, combination, sum-rule]
+- id: vandermonde-identity
+  term:
+    en: Vandermonde's identity
+    vi: đẳng thức Vandermonde
+  forms:
+    en: [Vandermonde identity]
+  home: D1/03-binomial/02-identities-by-counting
+  prerequisites: [binomial-coefficient, combination, product-rule]
+  mathlib: Nat.add_choose_eq
+- id: central-binomial
+  term:
+    en: central binomial coefficient
+    vi: hệ số nhị thức trung tâm
+  forms:
+    en: [central binomial coefficients]
+  home: D1/03-binomial/04-central-binomial
+  prerequisites: [binomial-coefficient]
+  mathlib: Nat.centralBinom
+- id: lattice-path
+  term:
+    en: lattice path
+    vi: đường đi trên lưới
+  forms:
+    en: [lattice paths]
+  home: D1/03-binomial/05-lattice-paths
+  prerequisites: [combination, word]
+- id: reflection-principle
+  term:
+    en: reflection principle
+    vi: nguyên lý phản xạ
+  home: D1/03-binomial/05-lattice-paths
+  prerequisites: [lattice-path, bijective-proof]
+- id: ballot-problem
+  term:
+    en: ballot problem
+    vi: bài toán lá phiếu
+  home: D1/03-binomial/05-lattice-paths
+  prerequisites: [lattice-path, reflection-principle]

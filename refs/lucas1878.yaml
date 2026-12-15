@@ -1,0 +1,10 @@
+key: lucas1878
+type: article
+authors: [Edouard Lucas]
+title: Theorie des fonctions numeriques simplement periodiques
+journal: American Journal of Mathematics
+volume: 1
+year: 1878
+pages: 184-240, 289-321
+open: false
+note: A long memoir in French on the sequences of Fibonacci and Lucas and their divisibility. It contains the rule that gives a binomial coefficient modulo a prime from the base p digits of its two arguments.
