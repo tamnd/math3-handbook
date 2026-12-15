@@ -8,7 +8,7 @@ Bernard Bolzano proved the intermediate value theorem in a paper of 1817. Its ti
 
 Karl Weierstrass made the proofs of this chapter standard in his lectures at Berlin [@oconnor1998w]. His method of choosing a convergent subsequence, the Bolzano-Weierstrass theorem of Chapter 3, is the tool in the proofs of the extreme value theorem and of the Heine-Cantor theorem.
 
-The idea of uniform continuity appeared first in lectures of Lejeune Dirichlet in 1862, which proved that a continuous function on a closed bounded interval is uniformly continuous; the lectures were published only in 1904. Eduard Heine published the definition and the theorem in 1872 [@oconnor2006h]. The theorem now carries his name together with that of Georg Cantor.
+The idea of uniform continuity appeared first in lectures of Lejeune Dirichlet in 1854, which proved that a continuous function on a closed bounded interval is uniformly continuous; the lectures were published only in 1904. Eduard Heine published the definition and the theorem in 1872 [@oconnor2006h]. The theorem now carries his name together with that of Georg Cantor.
 
 The chord theorem of @prop:int-half-chord and @exr:int-universal-chord is the universal chord theorem. Paul Lévy proved in 1934 that the lengths $1/n$ are exactly the lengths that every such graph has [@levy1934]. Boas gives a short account [@boas1996].
 
