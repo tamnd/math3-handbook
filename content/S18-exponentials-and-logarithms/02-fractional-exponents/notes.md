@@ -12,6 +12,6 @@ The step of this chapter, "choose the meaning that keeps the laws true", is a ha
 
 ## Where it goes
 
-Chapter 3 fills the gaps of @fig:rtx-points and defines $2^x$ for every real $x$. Chapter 4 draws the curve $y = b^x$, and Chapter 7 runs it backwards with the logarithm. The rule "equal steps in the exponent give equal factors" is the heart of exponential growth in Chapters 4, 5 and 10.
+Chapter 3 fills the gaps of @fig:rtx-points and defines $2^x$ for every real $x$. Chapter 4 draws the curve $y = b^x$, and Chapter 7 runs it backwards with the logarithm. The rule "equal steps in the exponent give equal factors" is the heart of [[exponential-growth]] in Chapters 4, 5 and 10.
 
 The existence of $\sqrt[n]{a}$, which this chapter takes from the number line, is proved in N1 Calculus from the completeness of the real numbers. The power $x^{1/2}$ returns in N1 as a function with a derivative, $\frac{1}{2}x^{-1/2}$. The negative base returns in S23: among the complex numbers, $-8$ has three cube roots, and only one of them is $-2$.

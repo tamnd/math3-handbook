@@ -19,7 +19,7 @@ Let $b > 1$, and let $q > 0$ be a rational number. Then $b^q > 1$.
 :::
 
 ::: proof
-Write $q = \frac{m}{n}$ with whole numbers $m \ge 1$ and $n \ge 1$, and let $c = b^{1/n}$, the positive $n$-th root of $b$. Suppose that $c \le 1$. A product of $n$ positive factors, each at most 1, is at most 1, so $c^n \le 1$. But $c^n = b > 1$, a contradiction. So $c > 1$. Then $c^m$ is a product of $m$ factors larger than 1, and so $b^q = c^m > 1$.
+Write $q = \frac{m}{n}$ with whole numbers $m \ge 1$ and $n \ge 1$, and let $c = b^{1/n}$, the positive [[nth-root|$n$-th root]] of $b$. Suppose that $c \le 1$. A product of $n$ positive factors, each at most 1, is at most 1, so $c^n \le 1$. But $c^n = b > 1$, a contradiction. So $c > 1$. Then $c^m$ is a product of $m$ factors larger than 1, and so $b^q = c^m > 1$.
 :::
 
 ::: proposition prop:rexp-order (The rule of order for rational exponents)

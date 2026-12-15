@@ -26,4 +26,4 @@ After this chapter you can:
 
 ## What you need
 
-From S15, Chapter 1, you need the [[laws-of-exponents]] for whole and negative exponents (@thm:exp-laws-integers). From S15, Chapter 2, you need square roots and the fact that $\sqrt{2}$ is not a fraction (@thm:surd-root2). From Chapter 2 of this book you need the $n$-th roots and the powers $b^{m/n}$ for $b > 0$, with their laws. From S17, Chapter 6, you need [[increasing-function|increasing]] and [[decreasing-function|decreasing]] functions.
+From S15, Chapter 1, you need the [[laws-of-exponents]] for whole and negative exponents (@thm:exp-laws-integers). From S15, Chapter 2, you need square roots and the fact that $\sqrt{2}$ is not a fraction (@thm:surd-root2). From Chapter 2 of this book you need the [[nth-root|$n$-th roots]] and the powers $b^{m/n}$ with a [[rational-exponent]] for $b > 0$, with their laws. From S17, Chapter 6, you need [[increasing-function|increasing]] and [[decreasing-function|decreasing]] functions.
