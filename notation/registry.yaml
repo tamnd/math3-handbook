@@ -1692,3 +1692,24 @@ symbols:
     meaning: the minimal polynomial of the vector v under T
     concept: minimal-polynomial
     volume: A2
+  # A2 Advanced Linear Algebra, Chapter 3
+  - latex: 'V^{*}'
+    meaning: the dual space of a vector space
+    concept: dual-space
+    volume: A2
+  - latex: '\operatorname{ev}_{.}'
+    meaning: the evaluation at a point or a vector, as a functional
+    concept: double-dual
+    volume: A2
+  - latex: 'V^{**}'
+    meaning: the double dual of a vector space
+    concept: double-dual
+    volume: A2
+  - latex: 'W^{0}'
+    meaning: the annihilator of a subspace
+    concept: annihilator
+    volume: A2
+  - latex: "T'"
+    meaning: the dual map of a linear map
+    concept: dual-map
+    volume: A2

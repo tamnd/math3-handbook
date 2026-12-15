@@ -1689,3 +1689,66 @@
   home: A2/05-polynomials-of-operators/07-minp-jordan-chevalley
   prerequisites: [semisimple-operator, nilpotent-operator, diagonalizable]
   mathlib: Module.End.exists_isNilpotent_isSemisimple
+- id: linear-functional
+  term:
+    en: linear functional
+    vi: phiếm hàm tuyến tính
+  forms:
+    en: [linear functionals]
+  home: A2/03-duality/01-dual-functionals
+  prerequisites: [linear-map]
+  mathlib: Module.Dual
+- id: dual-space
+  term:
+    en: dual space
+    vi: không gian đối ngẫu
+  forms:
+    en: [dual spaces]
+  home: A2/03-duality/01-dual-functionals
+  prerequisites: [linear-functional, hom-space]
+  mathlib: Module.Dual
+- id: dual-basis
+  term:
+    en: dual basis
+    vi: cơ sở đối ngẫu
+  forms:
+    en: [dual bases]
+  home: A2/03-duality/02-dual-basis
+  prerequisites: [dual-space, basis]
+  mathlib: Module.Basis.dualBasis
+- id: double-dual
+  term:
+    en: double dual
+    vi: không gian song đối ngẫu
+  forms:
+    en: [double duals]
+  home: A2/03-duality/03-dual-double-dual
+  prerequisites: [dual-space]
+  mathlib: Module.Dual.eval
+- id: annihilator
+  term:
+    en: annihilator
+    vi: linh hóa tử
+  forms:
+    en: [annihilators]
+  home: A2/03-duality/04-dual-annihilators
+  prerequisites: [dual-space, quotient-space]
+  mathlib: Submodule.dualAnnihilator
+- id: dual-map
+  term:
+    en: dual map
+    vi: ánh xạ đối ngẫu
+  forms:
+    en: [dual maps]
+  home: A2/03-duality/05-dual-map
+  prerequisites: [dual-space, linear-map]
+  mathlib: LinearMap.dualMap
+- id: lagrange-basis
+  term:
+    en: Lagrange basis
+    vi: cơ sở Lagrange
+  forms:
+    en: [Lagrange bases]
+  home: A2/03-duality/07-dual-interpolation
+  prerequisites: [dual-basis, interpolating-polynomial]
+  mathlib: Lagrange.basis
