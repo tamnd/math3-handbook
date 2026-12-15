@@ -93,7 +93,7 @@ Suppose $uv$ is a bridge, and let $H$ be the component of $u$ in $G - uv$. Then 
 
 ::: solution exr:conn-bfs-maze
 1. The shortest way has 20 steps.
-2. There are 50 open cells, and all of them can be reached from `S`. The farthest is the dead end in row 5 and column 9, counted from 0 at the top left, at distance 24.
+2. There are 50 open cells, and all of them can be reached from `S`. Two cells are farthest, at distance 24: the dead end in row 5 and column 9, and the cell in row 7 and column 7, with rows and columns counted from 0 at the top left.
 3. With the order of the lists that `Maze` builds, the path along the parents of depth-first search has length 28. The depth-first tree records the first route that the search took to each cell, and nothing in the search makes this route short. The maze has rings of corridors, and the search goes the long way around one of them.
 :::
 
