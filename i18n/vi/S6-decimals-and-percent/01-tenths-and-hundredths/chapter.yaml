@@ -1,0 +1,9 @@
+title: "Phần mười và phần trăm"
+budget: 18
+concepts: [decimal, decimal-point, tenth, hundredth]
+figures: [s6-tenth-opening, s6-tenth-strip, s6-tenth-line, s6-tenth-squares, s6-tenth-count, s6-tenth-seven, s6-tenth-zoom, s6-tenth-metre, s6-tenth-chart, s6-tenth-game, s6-tenth-halves-fifths, s6-tenth-quarter, s6-tenth-practice-squares, s6-tenth-practice-line]
+sources: [wu2011, vandewalle2019, oconnor2004st]
+source: content/S6-decimals-and-percent/01-tenths-and-hundredths/chapter.yaml
+source_hash: "de5d0d53"
+translator: agent
+reviewed_by: ""
