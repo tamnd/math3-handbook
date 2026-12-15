@@ -1,0 +1,9 @@
+title: Kỳ vọng
+budget: 32
+concepts: [expectation, integrable-random-variable, variance, standard-deviation, moment]
+figures: [p1-expectation-balance, p1-expectation-density, p1-cauchy-no-mean, p1-lotus, p1-variance-spread, p1-markov-bound, p1-chebyshev-bound, p1-jensen, p1-tail-formula, p1-st-petersburg]
+sources: [kolmogorov1933, feller1968, grimmett2020, billingsley1995, blitzstein2019, grinstead1997, huygens1657, bernoulli1738, feller1945, chebyshev1867, bienayme1853, jensen1906, lebesgue1902, markov1906]
+source: content/P1-probability/04-expectation/chapter.yaml
+source_hash: "d0ace8a7"
+translator: agent
+reviewed_by: ""
