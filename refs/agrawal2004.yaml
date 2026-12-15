@@ -1,0 +1,12 @@
+key: agrawal2004
+type: article
+authors: [Manindra Agrawal, Neeraj Kayal, Nitin Saxena]
+title: PRIMES is in P
+journal: Annals of Mathematics
+volume: 160
+number: 2
+year: 2004
+pages: 781-793
+doi: 10.4007/annals.2004.160.781
+open: true
+note: The first test that decides primality in a time polynomial in the number of digits, without randomness and without unproved hypotheses. It checks the identity (x + a)^n = x^n + a modulo x^r - 1 and n for a few a. The preprint appeared in August 2002.

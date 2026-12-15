@@ -1,0 +1,12 @@
+key: pollard1975
+type: article
+authors: [J. M. Pollard]
+title: A Monte Carlo method for factorization
+journal: BIT Numerical Mathematics
+volume: 15
+number: 3
+year: 1975
+pages: 331-334
+doi: 10.1007/BF01933667
+open: false
+note: The rho method. It iterates x -> x^2 + c modulo n and finds a prime factor p of n in about sqrt(p) steps, with Floyd's method to detect the cycle modulo p. Pollard factored numbers of about 20 digits with it.

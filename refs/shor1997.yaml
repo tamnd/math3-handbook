@@ -1,0 +1,12 @@
+key: shor1997
+type: article
+authors: [Peter W. Shor]
+title: Polynomial-time algorithms for prime factorization and discrete logarithms on a quantum computer
+journal: SIAM Journal on Computing
+volume: 26
+number: 5
+year: 1997
+pages: 1484-1509
+doi: 10.1137/S0097539795293172
+open: false
+note: A quantum computer finds the order of a modulo n in polynomial time, and the order gives a factor of n. The conference version appeared in 1994.

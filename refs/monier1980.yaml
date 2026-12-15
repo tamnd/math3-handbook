@@ -1,0 +1,12 @@
+key: monier1980
+type: article
+authors: [Louis Monier]
+title: Evaluation and comparison of two efficient probabilistic primality testing algorithms
+journal: Theoretical Computer Science
+volume: 12
+number: 1
+year: 1980
+pages: 97-108
+doi: 10.1016/0304-3975(80)90007-9
+open: false
+note: Counts the liars of the tests of Solovay and Strassen and of Miller and Rabin exactly, with formulas in the prime factors of n. It proves the bound of a quarter for the strong liars independently of Rabin, and shows that every strong liar is an Euler liar.

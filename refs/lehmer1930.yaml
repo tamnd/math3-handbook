@@ -1,0 +1,12 @@
+key: lehmer1930
+type: article
+authors: [D. H. Lehmer]
+title: "An extended theory of Lucas' functions"
+journal: Annals of Mathematics
+volume: 31
+number: 3
+year: 1930
+pages: 419-448
+doi: 10.2307/1968235
+open: false
+note: Lehmer's thesis. It extends Lucas's sequences and gives the test for the Mersenne numbers in its final form, that 2^p - 1 is prime exactly when it divides the term s_(p-2) of s_0 = 4, s_(k+1) = s_k^2 - 2.

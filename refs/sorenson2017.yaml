@@ -1,0 +1,12 @@
+key: sorenson2017
+type: article
+authors: [Jonathan Sorenson, Jonathan Webster]
+title: Strong pseudoprimes to twelve prime bases
+journal: Mathematics of Computation
+volume: 86
+number: 304
+year: 2017
+pages: 985-1003
+doi: 10.1090/mcom/3134
+open: true
+note: Finds the least strong pseudoprime to the twelve prime bases up to 37, 318665857834031151167461, and to the thirteen prime bases up to 41, 3317044064679887385961981. The preprint appeared in 2015.

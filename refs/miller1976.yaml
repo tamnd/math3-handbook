@@ -1,0 +1,12 @@
+key: miller1976
+type: article
+authors: [Gary L. Miller]
+title: "Riemann's hypothesis and tests for primality"
+journal: Journal of Computer and System Sciences
+volume: 13
+number: 3
+year: 1976
+pages: 300-317
+doi: 10.1016/S0022-0000(76)80043-8
+open: false
+note: Gives a test that decides primality in polynomial time if the extended Riemann hypothesis is true, with the bases up to a constant times (log n)^2. The test looks for a square root of 1 that is not ±1 in the chain of powers that the Miller-Rabin test uses.

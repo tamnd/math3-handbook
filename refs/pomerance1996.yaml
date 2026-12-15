@@ -1,0 +1,12 @@
+key: pomerance1996
+type: article
+authors: [Carl Pomerance]
+title: A tale of two sieves
+journal: Notices of the American Mathematical Society
+volume: 43
+number: 12
+year: 1996
+pages: 1473-1485
+url: https://www.ams.org/notices/199612/pomerance.pdf
+open: true
+note: The history of the quadratic sieve and the number field sieve, written by the inventor of the first. It explains how many congruences x^2 ≡ y^2 (mod n) come from numbers with only small prime factors.

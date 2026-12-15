@@ -1,0 +1,11 @@
+key: sarrus1820
+type: article
+authors: [Frédéric Sarrus]
+title: "Démonstration de la fausseté du théorème énoncé à la page 320 du IXe volume de ce recueil"
+journal: Annales de mathématiques pures et appliquées
+volume: 10
+year: 1820
+pages: 184-187
+url: https://www.numdam.org/item/AMPA_1819-1820__10__184_0/
+open: true
+note: In French. A theorem in the previous volume of Gergonne's Annales said that n divides 2^(n-1) - 1 only for a prime n. Sarrus shows that 341 = 11 · 31 divides 2^340 - 1, the first pseudoprime to the base 2. The volume is dated 1819-1820.

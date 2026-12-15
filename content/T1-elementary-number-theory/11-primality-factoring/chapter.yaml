@@ -1,0 +1,5 @@
+title: 'Primality tests and factoring'
+budget: 26
+concepts: [pseudoprime, carmichael-number, korselt-criterion, solovay-strassen-test, strong-pseudoprime, miller-rabin-test, lucas-primality-test, fermat-number, lucas-lehmer-test, fermat-factorization, smooth-number, pollard-p-minus-one, pollard-rho]
+figures: [t1-prt-opening, t1-prt-cost, t1-prt-pseudoprimes, t1-prt-liars, t1-prt-lucas-lehmer, t1-prt-record-primes, t1-prt-rho, t1-prt-factoring-records, t1-prt-rsa-crt]
+sources: [sarrus1820, korselt1899, carmichael1910, alford1994, solovay1977, miller1976, rabin1980, monier1980, jaeschke1993, sorenson2017, lucas1878, pepin1877, lehmer1930, pocklington1914, agrawal2004, gimps, pollard1974, pollard1975, pomerance1996, boudot2020, rivest1978, shor1997, fips203, knuth1997, crandall2005, irelandrosen1990, hardy2008]

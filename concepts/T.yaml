@@ -673,3 +673,99 @@
   home: T1/10-chebyshev-bertrand/07-cheb-progressions
   prerequisites: [prime, congruence]
   mathlib: Nat.setOf_prime_and_eq_mod_infinite
+- id: pseudoprime
+  term:
+    en: pseudoprime
+    vi: số giả nguyên tố
+  forms:
+    en: [pseudoprimes, Fermat pseudoprime]
+  home: T1/11-primality-factoring/02-prt-fermat
+  prerequisites: [fermat-little-theorem, prime]
+  mathlib: Nat.FermatPsp
+- id: carmichael-number
+  term:
+    en: Carmichael number
+    vi: số Carmichael
+  forms:
+    en: [Carmichael numbers]
+  home: T1/11-primality-factoring/02-prt-fermat
+  prerequisites: [pseudoprime]
+- id: korselt-criterion
+  term:
+    en: Korselt's criterion
+    vi: tiêu chuẩn Korselt
+  home: T1/11-primality-factoring/02-prt-fermat
+  prerequisites: [carmichael-number, chinese-remainder-theorem]
+- id: solovay-strassen-test
+  term:
+    en: Solovay-Strassen test
+    vi: phép thử Solovay-Strassen
+  home: T1/11-primality-factoring/03-prt-solovay
+  prerequisites: [jacobi-symbol, euler-criterion]
+- id: strong-pseudoprime
+  term:
+    en: strong pseudoprime
+    vi: số giả nguyên tố mạnh
+  forms:
+    en: [strong pseudoprimes, strong liar, strong liars]
+  home: T1/11-primality-factoring/04-prt-miller-rabin
+  prerequisites: [pseudoprime]
+- id: miller-rabin-test
+  term:
+    en: Miller-Rabin test
+    vi: phép thử Miller-Rabin
+  home: T1/11-primality-factoring/04-prt-miller-rabin
+  prerequisites: [strong-pseudoprime, modular-exponentiation]
+- id: lucas-primality-test
+  term:
+    en: Lucas's test
+    vi: phép thử Lucas
+  forms:
+    en: [Lucas primality test]
+  home: T1/11-primality-factoring/05-prt-proofs
+  prerequisites: [primitive-root, multiplicative-order]
+  mathlib: lucas_primality
+- id: fermat-number
+  term:
+    en: Fermat number
+    vi: số Fermat
+  forms:
+    en: [Fermat numbers]
+  home: T1/11-primality-factoring/05-prt-proofs
+  prerequisites: [prime]
+  mathlib: Nat.fermatNumber
+- id: lucas-lehmer-test
+  term:
+    en: Lucas-Lehmer test
+    vi: phép thử Lucas-Lehmer
+  home: T1/11-primality-factoring/05-prt-proofs
+  prerequisites: [mersenne-number, multiplicative-order]
+  mathlib: LucasLehmer.lucas_lehmer_sufficiency
+- id: fermat-factorization
+  term:
+    en: Fermat's method
+    vi: phương pháp Fermat
+  forms:
+    en: [Fermat factorization]
+  home: T1/11-primality-factoring/06-prt-factoring
+  prerequisites: [prime-factorization, difference-of-squares]
+- id: smooth-number
+  term:
+    en: smooth
+    vi: trơn
+  forms:
+    en: [smooth number, smooth numbers, B-smooth]
+  home: T1/11-primality-factoring/06-prt-factoring
+  prerequisites: [prime-factorization]
+- id: pollard-p-minus-one
+  term:
+    en: Pollard's p - 1 method
+    vi: phương pháp p - 1 của Pollard
+  home: T1/11-primality-factoring/06-prt-factoring
+  prerequisites: [smooth-number, greatest-common-divisor, fermat-little-theorem]
+- id: pollard-rho
+  term:
+    en: Pollard's rho method
+    vi: phương pháp rho của Pollard
+  home: T1/11-primality-factoring/06-prt-factoring
+  prerequisites: [greatest-common-divisor]

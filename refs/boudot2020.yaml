@@ -1,0 +1,12 @@
+key: boudot2020
+type: inproceedings
+authors: [Fabrice Boudot, Pierrick Gaudry, Aurore Guillevic, Nadia Heninger, Emmanuel Thomé, Paul Zimmermann]
+title: "Comparing the difficulty of factorization and discrete logarithm: a 240-digit experiment"
+booktitle: Advances in Cryptology, CRYPTO 2020
+series: Lecture Notes in Computer Science 12171
+publisher: Springer
+year: 2020
+pages: 62-91
+doi: 10.1007/978-3-030-56880-1_3
+open: true
+note: Reports the factorization of RSA-240 with the number field sieve, and a discrete logarithm of the same size. The last page reports the factorization of RSA-250, completed in February 2020.

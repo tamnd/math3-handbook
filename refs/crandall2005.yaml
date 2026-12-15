@@ -1,0 +1,11 @@
+key: crandall2005
+type: book
+authors: [Richard Crandall, Carl Pomerance]
+title: "Prime Numbers: A Computational Perspective"
+edition: 2
+publisher: Springer
+year: 2005
+isbn: 978-0-387-25282-7
+doi: 10.1007/0-387-28979-8
+open: false
+note: Chapter 3 treats the probable prime tests and Chapter 4 the proofs of primality, with the tests of Lucas, Pocklington and Lucas-Lehmer and the AKS test. Chapters 5 and 6 treat factoring, from Pollard's methods to the quadratic and number field sieves.

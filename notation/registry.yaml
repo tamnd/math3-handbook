@@ -297,6 +297,9 @@ symbols:
     meaning: the minor of a square matrix for row i and column j
     concept: minor
     volume: A1
+    local:
+      - scope: T1
+        meaning: the Mersenne number 2^p - 1
   - latex: 'C_{.}'
     meaning: the cofactor (-1)^{i+j} M_{ij} of a square matrix
     concept: cofactor
@@ -816,6 +819,9 @@ symbols:
     meaning: the Fibonacci number with index n
     concept: fibonacci-number
     volume: F1
+    local:
+      - scope: T1
+        meaning: the Fermat number 2^(2^n) + 1
   - latex: '\binom{.}{.}'
     meaning: the binomial coefficient n choose k
     concept: binomial-coefficient

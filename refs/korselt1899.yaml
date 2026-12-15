@@ -1,0 +1,10 @@
+key: korselt1899
+type: article
+authors: [Alwin Korselt]
+title: Problème chinois
+journal: L'Intermédiaire des mathématiciens
+volume: 6
+year: 1899
+pages: 142-143
+open: false
+note: In French. An answer to a question in the journal about the converse of Fermat's theorem. It states that n divides a^n - a for every a exactly when n is squarefree and p - 1 divides n - 1 for each prime p dividing n, without an example of such a composite n.

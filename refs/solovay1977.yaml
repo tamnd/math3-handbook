@@ -1,0 +1,12 @@
+key: solovay1977
+type: article
+authors: [R. Solovay, V. Strassen]
+title: A fast Monte-Carlo test for primality
+journal: SIAM Journal on Computing
+volume: 6
+number: 1
+year: 1977
+pages: 84-85
+doi: 10.1137/0206006
+open: false
+note: A two-page paper. A composite odd n fails the congruence a^((n-1)/2) ≡ (a/n) with the Jacobi symbol for at least half of the bases a, so a few random bases expose it with high probability.

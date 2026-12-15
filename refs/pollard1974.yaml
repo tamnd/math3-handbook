@@ -1,0 +1,12 @@
+key: pollard1974
+type: article
+authors: [J. M. Pollard]
+title: Theorems on factorization and primality testing
+journal: Mathematical Proceedings of the Cambridge Philosophical Society
+volume: 76
+number: 3
+year: 1974
+pages: 521-528
+doi: 10.1017/S0305004100049252
+open: false
+note: Introduces the p - 1 method, which finds a prime factor p of n when p - 1 has only small prime factors, and bounds the time of deterministic factoring.

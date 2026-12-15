@@ -1,0 +1,11 @@
+key: fips203
+type: report
+authors: [National Institute of Standards and Technology]
+last_names: [NIST]
+title: "Module-Lattice-Based Key-Encapsulation Mechanism Standard"
+series: Federal Information Processing Standards Publication 203
+publisher: National Institute of Standards and Technology
+year: 2024
+doi: 10.6028/NIST.FIPS.203
+open: true
+note: The standard ML-KEM, published on 13 August 2024, for the exchange of keys in a way that a quantum computer is not known to break. Its security rests on problems about lattices, not on factoring.

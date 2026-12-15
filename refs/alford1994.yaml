@@ -1,0 +1,12 @@
+key: alford1994
+type: article
+authors: [W. R. Alford, Andrew Granville, Carl Pomerance]
+title: There are infinitely many Carmichael numbers
+journal: Annals of Mathematics
+volume: 139
+number: 3
+year: 1994
+pages: 703-722
+doi: 10.2307/2118576
+open: false
+note: Proves that there are more than x^(2/7) Carmichael numbers up to x for all large x. The proof builds a number L with many primes p for which p - 1 divides L, and finds products of these primes that are 1 modulo L.

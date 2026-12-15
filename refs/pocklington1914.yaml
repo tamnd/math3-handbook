@@ -1,0 +1,10 @@
+key: pocklington1914
+type: article
+authors: [H. C. Pocklington]
+title: "The determination of the prime or composite nature of large numbers by Fermat's theorem"
+journal: Proceedings of the Cambridge Philosophical Society
+volume: 18
+year: 1914
+pages: 29-30
+open: true
+note: Shows how a partial factorization of n - 1 and a base a with a^(n-1) ≡ 1 prove that every prime factor of n is large, and so that n is prime. The volume covers 1914 to 1916.

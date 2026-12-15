@@ -1,0 +1,12 @@
+key: rabin1980
+type: article
+authors: [Michael O. Rabin]
+title: Probabilistic algorithm for testing primality
+journal: Journal of Number Theory
+volume: 12
+number: 1
+year: 1980
+pages: 128-138
+doi: 10.1016/0022-314X(80)90084-0
+open: false
+note: Turns Miller's test into a test with random bases and proves that a composite n passes for at most a quarter of the bases. So k random bases leave an error of at most 4^(-k), without any unproved hypothesis.
