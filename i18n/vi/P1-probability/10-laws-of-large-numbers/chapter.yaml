@@ -1,0 +1,9 @@
+title: Các bất đẳng thức và luật số lớn
+budget: 28
+concepts: [convergence-in-probability, almost-sure-convergence, convergence-in-distribution, sample-mean, monte-carlo-integration]
+figures: [p1-running-mean, p1-modes-of-convergence, p1-typewriter, p1-many-paths, p1-chebyshev-vs-chernoff, p1-hoeffding-band, p1-borel-cantelli-strong, p1-monte-carlo-pi, p1-bernstein]
+sources: [feller1968, grimmett2020, billingsley1995, blitzstein2019, grinstead1997, bernoulli1713, chebyshev1867, khinchin1929, borel1909, cantelli1917, kolmogorov1933, etemadi1981, chernoff1952, hoeffding1963, metropolis1949, bernstein1912]
+source: content/P1-probability/10-laws-of-large-numbers/chapter.yaml
+source_hash: "c591f7c0"
+translator: agent
+reviewed_by: ""
