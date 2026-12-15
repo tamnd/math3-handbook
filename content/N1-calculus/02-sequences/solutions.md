@@ -24,7 +24,7 @@ title: Solutions
 
 ::: answer chk:seq-limit-algebra
 1. $\tfrac25$ and $0$.
-2. $(4 + 1)/(2 + 1) = \tfrac53$. Part 2 gives $a_n^2 \to 4$, part 1 gives the limits of the top and the bottom, and part 4 gives the quotient, since the bottom tends to $3 \ne 0$.
+2. $(4 + 1)/(2 + 1) = \tfrac53$. Part 3 gives $a_n^2 \to 4$, part 1 gives the limits of the top and the bottom, and part 4 gives the quotient, since the bottom tends to $3 \ne 0$.
 3. $a_n = b_n = (-1)^n$. Both diverge, and $a_n b_n = 1$.
 :::
 

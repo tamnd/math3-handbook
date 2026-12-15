@@ -1,0 +1,9 @@
+title: Dãy số và giới hạn
+source: content/N1-calculus/02-sequences/chapter.yaml
+source_hash: "647b7a0a"
+translator: agent
+reviewed_by: ""
+budget: 30
+concepts: [tail, limit-of-sequence, convergent-sequence, divergent-sequence, bounded-sequence, tends-to-infinity]
+figures: [n1-sequence-plot, n1-epsilon-band, n1-epsilon-game, n1-limit-unique, n1-bounded-sequence, n1-limit-product, n1-squeeze, n1-geometric-sequences, n1-nth-root-n, n1-divergent-gallery]
+sources: [abbott2015, spivak2008, rudin1976, polya1972, cauchy1821, grabiner1983]
