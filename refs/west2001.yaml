@@ -7,4 +7,4 @@ publisher: Prentice Hall
 year: 2001
 isbn: 0-13-014400-2
 open: false
-note: The standard first course in graph theory. Chapter 1 covers graphs, degrees, the Havel-Hakimi test and isomorphism, with many exercises.
+note: The standard first course in graph theory. Chapter 1 covers graphs, degrees, the Havel-Hakimi test and isomorphism, with many exercises. Chapter 5 treats colorings, with the greedy bound, Brooks's theorem and Mycielski's construction, and Chapter 6 treats planar graphs, Euler's formula, Kuratowski's theorem and the five color theorem.

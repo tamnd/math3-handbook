@@ -1,0 +1,12 @@
+key: appel1977
+type: article
+authors: [Kenneth Appel, Wolfgang Haken]
+title: "Every planar map is four colorable. Part I: Discharging"
+journal: Illinois Journal of Mathematics
+volume: 21
+number: 3
+year: 1977
+pages: 429-490
+doi: 10.1215/ijm/1256049011
+open: true
+note: The first half of the first proof of the four color theorem. It describes the discharging method that finds an unavoidable set of configurations; Part II, with J. Koch, checks by computer that each of them is reducible.

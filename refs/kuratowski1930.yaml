@@ -1,0 +1,12 @@
+key: kuratowski1930
+type: article
+authors: [Kazimierz Kuratowski]
+title: Sur le problème des courbes gauches en topologie
+journal: Fundamenta Mathematicae
+volume: 15
+number: 1
+year: 1930
+pages: 271-283
+doi: 10.4064/fm-15-1-271-283
+open: true
+note: The paper in French that proves that a graph can be drawn in the plane without crossings exactly when it contains no subdivision of K5 and no subdivision of K3,3.

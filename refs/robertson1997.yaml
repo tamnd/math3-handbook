@@ -1,0 +1,12 @@
+key: robertson1997
+type: article
+authors: [Neil Robertson, Daniel Sanders, Paul Seymour, Robin Thomas]
+title: The four-colour theorem
+journal: Journal of Combinatorial Theory, Series B
+volume: 70
+number: 1
+year: 1997
+pages: 2-44
+doi: 10.1006/jctb.1997.1750
+open: false
+note: A second proof of the four color theorem along the lines of Appel and Haken, with 633 reducible configurations and a simpler discharging rule. The computer part can be checked by anyone with the published programs.

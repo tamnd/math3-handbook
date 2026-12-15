@@ -1,0 +1,12 @@
+key: kempe1879
+type: article
+authors: [Alfred B. Kempe]
+title: On the geographical problem of the four colours
+journal: American Journal of Mathematics
+volume: 2
+number: 3
+year: 1879
+pages: 193-200
+doi: 10.2307/2369235
+open: false
+note: The first published "proof" of the four color theorem. It introduces the chains of two colors that now carry Kempe's name; P. J. Heawood found the gap in 1890 and saved the argument for five colors.

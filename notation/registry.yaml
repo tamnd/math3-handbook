@@ -929,6 +929,19 @@ symbols:
   - latex: '\deg(.)'
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
+  # D1 Discrete Mathematics, Chapter 13
+  - latex: '\chi(.)'
+    meaning: the chromatic number of a graph G, the least k for which G has a proper coloring with k colors
+    concept: chromatic-number
+    volume: D1
+  - latex: "\\chi'(.)"
+    meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
+    concept: chromatic-index
+    volume: D1
+  - latex: '\alpha(.)'
+    meaning: the independence number of a graph G, the largest size of an independent set of vertices
+    concept: independent-set
+    volume: D1
   # N1 Calculus, Chapter 14
   - latex: '\lVert . \rVert_{.}'
     meaning: the uniform norm of a bounded function g on a set D, as \lVert g \rVert_D, the supremum of |g(x)| over x in D

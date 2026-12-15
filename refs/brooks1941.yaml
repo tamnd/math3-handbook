@@ -1,0 +1,12 @@
+key: brooks1941
+type: article
+authors: [R. L. Brooks]
+title: On colouring the nodes of a network
+journal: Mathematical Proceedings of the Cambridge Philosophical Society
+volume: 37
+number: 2
+year: 1941
+pages: 194-197
+doi: 10.1017/S030500410002168X
+open: false
+note: The paper that proves that a connected graph with largest degree Delta can be colored with Delta colors unless it is a complete graph or an odd cycle.

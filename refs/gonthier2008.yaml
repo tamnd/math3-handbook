@@ -1,0 +1,12 @@
+key: gonthier2008
+type: article
+authors: [Georges Gonthier]
+title: Formal proof, the four-color theorem
+journal: Notices of the American Mathematical Society
+volume: 55
+number: 11
+year: 2008
+pages: 1382-1393
+url: https://www.ams.org/notices/200811/tx081101382p.pdf
+open: true
+note: An account of the proof of the four color theorem checked from end to end in the Coq proof assistant, including the combinatorial model of planar maps that replaces the topology of the plane.

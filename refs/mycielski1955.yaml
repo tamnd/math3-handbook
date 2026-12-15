@@ -1,0 +1,12 @@
+key: mycielski1955
+type: article
+authors: [Jan Mycielski]
+title: Sur le coloriage des graphs
+journal: Colloquium Mathematicum
+volume: 3
+number: 2
+year: 1955
+pages: 161-162
+doi: 10.4064/cm-3-2-161-162
+open: true
+note: A two page note in French. From a graph without triangles it builds a larger one without triangles whose chromatic number is one more, so there are graphs without triangles of every chromatic number.

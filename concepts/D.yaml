@@ -537,3 +537,95 @@
   home: D1/10-connectivity/06-hamiltonian-cycles
   prerequisites: [graph-cycle]
   mathlib: SimpleGraph.Walk.IsHamiltonianCycle
+# Chapter 13 Colorings and planar graphs
+- id: coloring
+  term:
+    en: coloring
+    vi: tô màu
+  forms:
+    en: [colorings, proper coloring, proper colorings, k-coloring, k-colorings, k-colorable]
+  home: D1/13-colorings-planar/01-vertex-colorings
+  prerequisites: [simple-graph, adjacent-vertices, function]
+  mathlib: SimpleGraph.Coloring
+- id: chromatic-number
+  term:
+    en: chromatic number
+    vi: sắc số
+  forms:
+    en: [chromatic numbers]
+  home: D1/13-colorings-planar/01-vertex-colorings
+  prerequisites: [coloring]
+  mathlib: SimpleGraph.chromaticNumber
+- id: clique
+  term:
+    en: clique
+    vi: clique
+  forms:
+    en: [cliques, clique number]
+  home: D1/13-colorings-planar/01-vertex-colorings
+  prerequisites: [simple-graph, complete-graph, subset]
+  mathlib: SimpleGraph.IsClique
+- id: independent-set
+  term:
+    en: independent set
+    vi: tập độc lập
+  forms:
+    en: [independent sets, independence number]
+  home: D1/13-colorings-planar/01-vertex-colorings
+  prerequisites: [simple-graph, adjacent-vertices, subset]
+  mathlib: SimpleGraph.IsIndepSet
+- id: greedy-coloring
+  term:
+    en: greedy coloring
+    vi: tô màu tham lam
+  forms:
+    en: [greedy colorings, greedy algorithm]
+  home: D1/13-colorings-planar/02-greedy-coloring
+  prerequisites: [coloring, vertex-degree]
+- id: plane-graph
+  term:
+    en: plane graph
+    vi: đồ thị phẳng đã vẽ
+  forms:
+    en: [plane graphs, drawing, drawings]
+  home: D1/13-colorings-planar/05-plane-graphs
+  prerequisites: [simple-graph, function]
+- id: planar-graph
+  term:
+    en: planar graph
+    vi: đồ thị phẳng
+  forms:
+    en: [planar graphs, planar]
+  home: D1/13-colorings-planar/05-plane-graphs
+  prerequisites: [plane-graph]
+- id: face-of-plane-graph
+  term:
+    en: face
+    vi: mặt
+  forms:
+    en: [faces]
+  home: D1/13-colorings-planar/05-plane-graphs
+  prerequisites: [plane-graph]
+- id: kempe-chain
+  term:
+    en: Kempe chain
+    vi: xích Kempe
+  forms:
+    en: [Kempe chains]
+  home: D1/13-colorings-planar/07-five-colors
+  prerequisites: [coloring]
+- id: edge-coloring
+  term:
+    en: edge coloring
+    vi: tô màu cạnh
+  forms:
+    en: [edge colorings, proper edge coloring]
+  home: D1/13-colorings-planar/08-edge-colorings
+  prerequisites: [coloring, graph-edge]
+  mathlib: SimpleGraph.EdgeLabeling
+- id: chromatic-index
+  term:
+    en: chromatic index
+    vi: chỉ số sắc
+  home: D1/13-colorings-planar/08-edge-colorings
+  prerequisites: [edge-coloring]

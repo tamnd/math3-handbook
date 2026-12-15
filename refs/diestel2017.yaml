@@ -9,4 +9,4 @@ year: 2017
 isbn: 978-3-662-53621-6
 doi: 10.1007/978-3-662-53622-3
 open: false
-note: A graduate text. Chapter 1, "The basics", defines graphs, subgraphs, degrees, paths and trees in a few dense pages.
+note: A graduate text. Chapter 1, "The basics", defines graphs, subgraphs, degrees, paths and trees in a few dense pages. Chapter 4 proves Euler's formula and Kuratowski's theorem with care about the topology of the plane, and Chapter 5 treats colorings, among them Brooks's theorem, Vizing's theorem and the five color theorem.
