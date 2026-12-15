@@ -40,6 +40,20 @@ Look at @fig:est4-enough. It shows two questions.
 
 To show that you have enough, use an overestimate of what you need. To show that you do not have enough, use an underestimate of what you need.
 
+## Two steps, one estimate
+
+Many questions have more than one step, as in S3, Chapter 11. You can estimate each step and then put the estimates together. To show that there is enough, round every number up.
+
+A class plans a trip. The bus costs 1850. There are 28 children, and a ticket for the museum costs 45. The class has 3500. Is that enough?
+
+::: figure fig:est4-trip {fig=s4-est4-trip width=0.85}
+The cost of the trip. Rounded up, the bus is 1900 and the tickets are $30 \times 50 = 1500$, so the trip costs at most 3400. The exact cost is $1850 + 1260 = 3110$. Both bars end before 3500.
+:::
+
+Look at @fig:est4-trip. Round the bus up to 1900. Round 28 up to 30 and 45 up to 50, so the tickets cost at most $30 \times 50 = 1500$. The trip costs at most $1900 + 1500 = 3400$, and 3400 is less than 3500. So the money is enough, and you did not need the exact cost. The exact cost is $1850 + 28 \times 45 = 1850 + 1260 = 3110$.
+
+If the class had only 3300, the overestimate 3400 would not decide. Then you need a nearer estimate or the exact cost. Here the exact cost 3110 shows that 3300 is enough too.
+
 ::: pitfall pit:est4-wrong-round (Rounding the wrong way)
 Ben asks if 500 is enough for 12 books at 43 each. He rounds 43 down to 40: $12 \times 40 = 480$, and 480 is less than 500. So he says "enough". But 480 is an underestimate, so the cost can be more than 500. In fact $12 \times 43 = 516$, and 500 is not enough.
 :::

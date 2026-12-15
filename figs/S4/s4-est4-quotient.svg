@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.13pt" height="48.91pt" viewBox="0 0 376.13 48.91">
-<!-- figure s4-est4-quotient from figs/S4/s4-est4-quotient.py, function quotient; no label -->
-<metadata id="m3-figure">{"name": "s4-est4-quotient", "source": "figs/S4/s4-est4-quotient.py", "function": "quotient", "labels": [], "sha256": "5d2ae222625243e34ae7e4e78b9c835e292ee7d7a2d7024835d5418824bbe435", "alt": "A number line from 0 to 1200 with ticks every 100. Under 600 it says 6 times 100, and under 1200 it says 6 times 200. A dot at 936 lies between them. A hollow dot at 900 says 6 times 150."}</metadata>
+<!-- figure s4-est4-quotient from figs/S4/s4-est4-quotient.py, function quotient; fig:est4-quotient -->
+<metadata id="m3-figure">{"name": "s4-est4-quotient", "source": "figs/S4/s4-est4-quotient.py", "function": "quotient", "labels": ["fig:est4-quotient"], "sha256": "5d2ae222625243e34ae7e4e78b9c835e292ee7d7a2d7024835d5418824bbe435", "alt": "A number line from 0 to 1200 with ticks every 100. Under 600 it says 6 times 100, and under 1200 it says 6 times 200. A dot at 936 lies between them. A hollow dot at 900 says 6 times 150."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

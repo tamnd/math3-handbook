@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377pt" height="57.5pt" viewBox="0 0 377 57.5">
-<!-- figure s4-est4-sum-line from figs/S4/s4-est4-sum-line.py, function sum_line; no label -->
-<metadata id="m3-figure">{"name": "s4-est4-sum-line", "source": "figs/S4/s4-est4-sum-line.py", "function": "sum_line", "labels": [], "sha256": "eab9e9890dbabea9824e32773394c500aba158032aed36e2676ca2f969d6b49a", "alt": "A number line from 7800 to 8200 with ticks every 100. Hollow dots mark the estimate 8000, from the nearest thousand, and the estimate 8100, from the nearest hundred. A full dot marks the sum 8067."}</metadata>
+<!-- figure s4-est4-sum-line from figs/S4/s4-est4-sum-line.py, function sum_line; fig:est4-sum-line -->
+<metadata id="m3-figure">{"name": "s4-est4-sum-line", "source": "figs/S4/s4-est4-sum-line.py", "function": "sum_line", "labels": ["fig:est4-sum-line"], "sha256": "eab9e9890dbabea9824e32773394c500aba158032aed36e2676ca2f969d6b49a", "alt": "A number line from 7800 to 8200 with ticks every 100. Hollow dots mark the estimate 8000, from the nearest thousand, and the estimate 8100, from the nearest hundred. A full dot marks the sum 8067."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="197.04pt" height="149.43pt" viewBox="0 0 197.04 149.43">
-<!-- figure s4-est4-between from figs/S4/s4-est4-between.py, function between; no label -->
-<metadata id="m3-figure">{"name": "s4-est4-between", "source": "figs/S4/s4-est4-between.py", "function": "between", "labels": [], "sha256": "b8bf0d86c198eecfd3f41e7c9698e4580a7bcee9ff6dad8997560619e7cd31d7", "alt": "Three rectangles with the same lower left corner. The smallest is 30 by 20, which is 600. Around it is the rectangle 38 by 24, which is 912. Around that is the rectangle 40 by 30, which is 1200."}</metadata>
+<!-- figure s4-est4-between from figs/S4/s4-est4-between.py, function between; fig:est4-between -->
+<metadata id="m3-figure">{"name": "s4-est4-between", "source": "figs/S4/s4-est4-between.py", "function": "between", "labels": ["fig:est4-between"], "sha256": "b8bf0d86c198eecfd3f41e7c9698e4580a7bcee9ff6dad8997560619e7cd31d7", "alt": "Three rectangles with the same lower left corner. The smallest is 30 by 20, which is 600. Around it is the rectangle 38 by 24, which is 912. Around that is the rectangle 40 by 30, which is 1200."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.69pt" height="140.3pt" viewBox="0 0 282.69 140.3">
-<!-- figure s4-est4-check-work from figs/S4/s4-est4-check-work.py, function check_work; no label -->
-<metadata id="m3-figure">{"name": "s4-est4-check-work", "source": "figs/S4/s4-est4-check-work.py", "function": "check_work", "labels": [], "sha256": "3b3566382f81f36dee3e45cca3ef4ae354611f37d27b4d0140358fe604f437ef", "alt": "Two written products of 46 times 25 on squared paper. In the first, the rows are 230 and 92, and the answer is 322. In the second, the rows are 230 and 920, and the answer is 1150."}</metadata>
+<!-- figure s4-est4-check-work from figs/S4/s4-est4-check-work.py, function check_work; fig:est4-check-work -->
+<metadata id="m3-figure">{"name": "s4-est4-check-work", "source": "figs/S4/s4-est4-check-work.py", "function": "check_work", "labels": ["fig:est4-check-work"], "sha256": "3b3566382f81f36dee3e45cca3ef4ae354611f37d27b4d0140358fe604f437ef", "alt": "Two written products of 46 times 25 on squared paper. In the first, the rows are 230 and 92, and the answer is 322. In the second, the rows are 230 and 920, and the answer is 1150."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

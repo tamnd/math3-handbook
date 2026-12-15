@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.73pt" height="63.26pt" viewBox="0 0 334.73 63.26">
-<!-- figure s4-est4-enough from figs/S4/s4-est4-enough.py, function enough; no label -->
-<metadata id="m3-figure">{"name": "s4-est4-enough", "source": "figs/S4/s4-est4-enough.py", "function": "enough", "labels": [], "sha256": "b8ac49e74a1a72c49f3a40aeff41aedba0171233a334e17d5a22090b3033480c", "alt": "Two bar pictures with a dashed line for the limit. In the first, the bar for 19 times 48 is shorter than the bar for 20 times 50, which ends at the line for 1000. In the second, the bar for 7 times 60 already goes past the line for 400 seats, and the bar for 7 times 62 is longer still."}</metadata>
+<!-- figure s4-est4-enough from figs/S4/s4-est4-enough.py, function enough; fig:est4-enough -->
+<metadata id="m3-figure">{"name": "s4-est4-enough", "source": "figs/S4/s4-est4-enough.py", "function": "enough", "labels": ["fig:est4-enough"], "sha256": "b8ac49e74a1a72c49f3a40aeff41aedba0171233a334e17d5a22090b3033480c", "alt": "Two bar pictures with a dashed line for the limit. In the first, the bar for 19 times 48 is shorter than the bar for 20 times 50, which ends at the line for 1000. In the second, the bar for 7 times 60 already goes past the line for 400 seats, and the bar for 7 times 62 is longer still."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

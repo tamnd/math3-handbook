@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.62pt" height="180.24pt" viewBox="0 0 377.62 180.24">
-<!-- figure s4-est4-opening from figs/S4/s4-est4-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "s4-est4-opening", "source": "figs/S4/s4-est4-opening.py", "function": "opening", "labels": [], "sha256": "82108d4d49bd4d6f346f2017a15c18246a7ca2be23323a20266ab625bfcca54d", "alt": "The seats of a school hall drawn as a block of 24 small squares across and 38 down. Ben stands on the left with a card that says 912. Lan stands on the right with a calculator that shows 9120."}</metadata>
+<!-- figure s4-est4-opening from figs/S4/s4-est4-opening.py, function opening; fig:est4-opening -->
+<metadata id="m3-figure">{"name": "s4-est4-opening", "source": "figs/S4/s4-est4-opening.py", "function": "opening", "labels": ["fig:est4-opening"], "sha256": "82108d4d49bd4d6f346f2017a15c18246a7ca2be23323a20266ab625bfcca54d", "alt": "The seats of a school hall drawn as a block of 24 small squares across and 38 down. Ben stands on the left with a card that says 912. Lan stands on the right with a calculator that shows 9120."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

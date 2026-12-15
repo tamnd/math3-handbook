@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.64pt" height="126.4pt" viewBox="0 0 368.64 126.4">
-<!-- figure s4-est4-round-up from figs/S4/s4-est4-round-up.py, function round_up; no label -->
-<metadata id="m3-figure">{"name": "s4-est4-round-up", "source": "figs/S4/s4-est4-round-up.py", "function": "round_up", "labels": [], "sha256": "6e3c69cc7f1942f832c2c50cf94ba38a0444439ee1a90ad8776e0e49db79364f", "alt": "Two pictures. In the first, a rectangle 46 by 25 sits inside a dashed rectangle 50 by 30, which is 1500. In the second, a rectangle 40 by 20, which is 800, sits inside the rectangle 46 by 25."}</metadata>
+<!-- figure s4-est4-round-up from figs/S4/s4-est4-round-up.py, function round_up; fig:est4-round-up -->
+<metadata id="m3-figure">{"name": "s4-est4-round-up", "source": "figs/S4/s4-est4-round-up.py", "function": "round_up", "labels": ["fig:est4-round-up"], "sha256": "6e3c69cc7f1942f832c2c50cf94ba38a0444439ee1a90ad8776e0e49db79364f", "alt": "Two pictures. In the first, a rectangle 46 by 25 sits inside a dashed rectangle 50 by 30, which is 1500. In the second, a rectangle 40 by 20, which is 800, sits inside the rectangle 46 by 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

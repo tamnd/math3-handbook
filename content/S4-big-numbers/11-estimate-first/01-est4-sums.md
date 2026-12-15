@@ -35,6 +35,14 @@ A rough estimate is quick. A finer estimate is nearer, but it takes more work. C
 
 For example, Ben asks if $4872 + 3195$ is more than 8000 or less than 8000. The estimate 8000 cannot tell him. The estimate 8100 is nearer, and it says "a little more than 8000".
 
+## How far apart?
+
+An estimate of a difference tells you how far apart two numbers are. The school library has 6120 books. The town library has 9870 books. About how many more books does the town library have?
+
+Round to the nearest thousand: $10\,000 - 6000 = 4000$. Round to the nearest hundred: $9900 - 6100 = 3800$. So the town library has about 4000 more books, or more exactly about 3800 more. The exact difference is $9870 - 6120 = 3750$.
+
+Here 9870 rounds up to $10\,000$. That is fine: the round number is still easy to subtract from.
+
 ::: pitfall pit:est4-small-error (An estimate does not find every mistake)
 Kim adds $4872 + 3195$ and gets 8077. That is near the estimate 8000, so it looks right. But the exact sum is 8067. An estimate finds a big mistake, such as a digit in the wrong place. A small mistake, such as a wrong digit in the tens place, needs a check of each step.
 :::

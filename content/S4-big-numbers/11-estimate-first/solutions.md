@@ -97,7 +97,7 @@ Look at the ones digits. Their product must end in 2.
 :::
 
 ::: solution exr:est4-find-factors
-$30 \times 20 = 600$ and $40 \times 30 = 1200$, so the product fits. The ones digits must give a product that ends in 2. Try the pairs: $32 \times 21 = 672$, $34 \times 23 = 782$, $33 \times 24 = 792$, $36 \times 22 = 792$, $32 \times 26 = 832$, $38 \times 24 = 912$, $34 \times 28 = 952$. Also $31 \times 22 = 682$, $37 \times 26 = 962$, $36 \times 27 = 972$, $39 \times 28 = 1092$ and $38 \times 29 = 1102$. Only $38 \times 24 = 912$ fits. These are the seats of the hall.
+$30 \times 20 = 600$ and $40 \times 30 = 1200$, so 912 fits between them. The ones digits must give a product that ends in 2, such as 8 and 4, or 3 and 4. There are 12 such pairs. Try each of them. Only $38 \times 24 = 912$ works. For example, $33 \times 24 = 792$ is too small, and $34 \times 28 = 952$ is too big. These are the seats of the hall.
 :::
 
 ::: hint exr:est4-buses-needed

@@ -1272,6 +1272,32 @@
   home: S4/10-kilograms-litres-kilometres/03-kgl-litres
   prerequisites: [litre]
 
+# Chapter 11
+- id: overestimate
+  term:
+    en: overestimate
+    vi: ước lượng thừa
+    zh-CN: 高估
+    ja: 過大な見積もり
+  reading:
+    ja: かだいなみつもり
+  forms:
+    en: [overestimates]
+  home: S4/11-estimate-first/05-est4-enough
+  prerequisites: [estimate, round]
+- id: underestimate
+  term:
+    en: underestimate
+    vi: ước lượng thiếu
+    zh-CN: 低估
+    ja: 過小な見積もり
+  reading:
+    ja: かしょうなみつもり
+  forms:
+    en: [underestimates]
+  home: S4/11-estimate-first/05-est4-enough
+  prerequisites: [estimate, round]
+
 # S5 Fractions
 - id: equal-parts
   term:

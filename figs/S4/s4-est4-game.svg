@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="39.72pt" viewBox="0 0 377.47 39.72">
-<!-- figure s4-est4-game from figs/S4/s4-est4-game.py, function game; no label -->
-<metadata id="m3-figure">{"name": "s4-est4-game", "source": "figs/S4/s4-est4-game.py", "function": "game", "labels": [], "sha256": "96d7fc974f91826405c60a56f046d5657935515045bf3bc6ed6b64266bee8b82", "alt": "A card that says 38 times 24, and three answer cards: 91, 912 and 9120."}</metadata>
+<!-- figure s4-est4-game from figs/S4/s4-est4-game.py, function game; fig:est4-game -->
+<metadata id="m3-figure">{"name": "s4-est4-game", "source": "figs/S4/s4-est4-game.py", "function": "game", "labels": ["fig:est4-game"], "sha256": "96d7fc974f91826405c60a56f046d5657935515045bf3bc6ed6b64266bee8b82", "alt": "A card that says 38 times 24, and three answer cards: 91, 912 and 9120."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
