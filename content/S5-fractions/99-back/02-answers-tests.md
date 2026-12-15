@@ -21,3 +21,23 @@ This part gives the answers to the test at the front of the book (@sec:are-you-r
 13. $46 \times 25 = 1150$. See S4, Chapter 5.
 14. $936 \div 6 = 156$. See S4, Chapter 6.
 15. 1 m is 100 cm. 1 kg is 1000 g. 1 km is 1000 m. 1 hour is 60 minutes. See S2, Chapter 9, S2, Chapter 11 and S4, Chapter 10.
+
+## Milestone check
+
+These are the answers to the milestone check at the end of the book (@sec:s5-milestone-check). Next to each answer is the chapter of this book that teaches the idea.
+
+1. (a) and (c). In (a), 3 of 4 equal parts are shaded. In (c), 6 of 8 equal slices are shaded, and $\frac{6}{8} = \frac{3}{4}$. In (b), the 4 parts are not equal. In (d), $\frac{2}{3}$ is shaded. See Chapters 1 and 3.
+2. A is $\frac{2}{3}$, B is $\frac{4}{3} = 1\frac{1}{3}$ and C is $\frac{5}{3} = 1\frac{2}{3}$. See Chapters 2 and 7.
+3. (a) For example $\frac{6}{10}$ and $\frac{9}{15}$. (b) $\frac{2}{3}$, because 12 and 18 both divide by 6. See Chapter 3.
+4. (a) $\frac{3}{8} < \frac{5}{8}$ (b) $\frac{2}{7} > \frac{2}{9}$ (c) $\frac{3}{4} > \frac{5}{7}$, because $\frac{21}{28} > \frac{20}{28}$ (d) $=$, because both are $\frac{2}{3}$. See Chapters 3 and 4.
+5. $\frac{2}{5}$, $\frac{1}{2}$, $\frac{7}{10}$, $\frac{3}{4}$. In twentieths they are $\frac{8}{20}$, $\frac{10}{20}$, $\frac{14}{20}$ and $\frac{15}{20}$. See Chapter 4.
+6. (a) $\frac{7}{9}$ (b) $\frac{4}{10} = \frac{2}{5}$ (c) $\frac{5}{8}$. See Chapter 5.
+7. (a) $\frac{3}{6} + \frac{2}{6} = \frac{5}{6}$ (b) $\frac{9}{12} - \frac{2}{12} = \frac{7}{12}$ (c) $\frac{2}{5}$ is less than $\frac{1}{2}$, so it cannot be $\frac{1}{2}$ and more. On a strip in sixths, $\frac{1}{2}$ is 3 sixths and $\frac{1}{3}$ is 2 sixths, so the sum is 5 sixths. See Chapter 6.
+8. (a) $3\frac{2}{5}$ (b) $\frac{11}{4}$ (c) $1\frac{2}{4} = 1\frac{1}{2}$. See Chapter 7.
+9. (a) 16 (b) 150 cm, because 2 m is 200 cm and $\frac{3}{4}$ of 200 is 150. See Chapter 8.
+10. (a) $\frac{6}{15} = \frac{2}{5}$ (b) $\frac{3}{2} \times \frac{2}{3} = 1$ (c) Cut a square into 4 columns and shade 3. Cut it into 2 rows, and hatch 1 row of the shaded part. The hatched part is 3 cells of 8, so the product is $\frac{3}{8}$. See Chapter 9.
+11. (a) 12 (b) 2 (c) $\frac{2}{12} = \frac{1}{6}$ (d) $3\frac{1}{2}$. See Chapter 10.
+12. (a) $\frac{8}{5}$ (b) 2 wholes are $2 \times 3 = 6$ thirds. Groups of 2 thirds make $6 \div 2 = 3$ groups. To multiply by 3 and divide by 2 is to multiply by $\frac{3}{2}$. See Chapter 10.
+13. Three units are 24 girls, so 1 unit is 8. The club has $5 \times 8 = 40$ children. See Chapter 11.
+14. Ben gets 15 beads, and 45 are left. Lan gets $\frac{1}{3}$ of 45, which is 15. Kim has 30 beads now. See Chapter 11.
+15. For example: "Lan has 2 l of milk. She fills cups of $\frac{1}{3}$ l. How many cups does she fill?" The answer is 6. It is bigger than 2, because $\frac{1}{3}$ is less than 1, so more than one cup fits in each litre. See Chapter 10.
