@@ -57,7 +57,7 @@ For a lower limit that depends on $x$, use $\int_{u(x)}^{c} f = -\int_c^{u(x)} f
 We never computed $F$ in this example, and no formula with the functions of school gives it. The first form still gives the derivative of $F$.
 
 ::: pitfall pit:ftc-not-a-formula
-The first form proves that a continuous function has a function with the derivative $f$, namely $F$. It does not promise a formula for $F$ in terms of polynomials, roots, $\exp$, $\log$, $\sin$ and $\cos$. For $\sqrt{1 + t^4}$ or for $\exp(-t^2)$ no such formula exists, and this is a theorem of Liouville from the 1830s. The function $F$ exists all the same, and it has values that you can compute with sums.
+The first form proves that a continuous function has a function with the derivative $f$, namely $F$. It does not promise a formula for $F$ in terms of polynomials, roots, $\exp$, $\ln$, $\sin$ and $\cos$. For $\sqrt{1 + t^4}$ or for $\exp(-t^2)$ no such formula exists, and this is a theorem of Liouville from the 1830s. The function $F$ exists all the same, and it has values that you can compute with sums.
 :::
 
 ::: check chk:ftc-first

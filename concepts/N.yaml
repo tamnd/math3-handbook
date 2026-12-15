@@ -800,6 +800,7 @@
 - id: integral-function
   term:
     en: integral function
+    vi: hàm tích phân
   forms:
     en: [integral functions]
   home: N1/11-fundamental-theorem-calculus/01-ftc-integral-function
@@ -807,6 +808,7 @@
 - id: antiderivative
   term:
     en: antiderivative
+    vi: nguyên hàm
   forms:
     en: [antiderivatives]
   home: N1/11-fundamental-theorem-calculus/03-ftc-second
