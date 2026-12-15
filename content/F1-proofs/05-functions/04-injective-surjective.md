@@ -97,6 +97,9 @@ If $f \colon A \to B$ and $g \colon B \to C$ are bijective, then $g \circ f$ is 
 By @prop:comp-injective the composite is injective, and by @prop:comp-surjective it is surjective.
 :::
 
+::: lean cor:fun-comp-bijective
+:::
+
 ::: check chk:fun-inj-surj
 1. Decide whether $f \colon \mathbb{R} \to \mathbb{R}$, $f(x) = x^3$, is injective and whether it is surjective. Use the fact that each real number has a real cube root.
 2. Decide the same for $g \colon \mathbb{N} \to \mathbb{N}$, $g(n) = n + 1$.

@@ -45,6 +45,9 @@ $$ ((h \circ g) \circ f)(a) = (h \circ g)(f(a)) = h(g(f(a))) . $$
 The values agree, so the functions are equal.
 :::
 
+::: lean prop:fun-comp-assoc
+:::
+
 So we can write $h \circ g \circ f$ without brackets: apply $f$, then $g$, then $h$. The same holds for longer chains.
 
 ## Identity functions

@@ -31,6 +31,9 @@ Suppose first that $f$ has an inverse $g$. To show that $f$ is injective, let $f
 Now suppose that $f$ is bijective. Let $b \in B$. Since $f$ is surjective, there is an $a \in A$ with $f(a) = b$. Since $f$ is injective, there is only one such $a$: if $f(a) = b = f(a')$, then $a = a'$. So the rule that sends $b$ to the one element $a \in A$ with $f(a) = b$ assigns to each $b \in B$ exactly one element of $A$. It defines a function $g \colon B \to A$. By its definition, $f(g(b)) = b$ for each $b \in B$. For each $a \in A$, the element $g(f(a))$ is the one element that $f$ maps to $f(a)$. Since $a$ itself is such an element, $g(f(a)) = a$. So $g$ is an inverse of $f$.
 :::
 
+::: lean thm:bijective-iff-inverse
+:::
+
 The proof also tells you how to find the inverse: solve $f(a) = b$ for $a$. When the equation has exactly one solution for each $b$, the solution is $f^{-1}(b)$. This explains the notation of @def:preimage. When $f$ is a bijection, the preimage $f^{-1}(\{b\})$ is the set $\{f^{-1}(b)\}$ with one element. So the two meanings of $f^{-1}$ agree.
 
 ::: example ex:fun-inverse-root (The square root as an inverse)

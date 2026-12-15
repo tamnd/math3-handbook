@@ -69,6 +69,9 @@ $$ a \in f^{-1}(T \cup U) \iff f(a) \in T \cup U \iff f(a) \in T \text{ or } f(a
 The last statement says $a \in f^{-1}(T) \cup f^{-1}(U)$. So the two sets have the same elements. Part 2 is the same with "and" in place of "or". For part 3, $a \in f^{-1}(B \setminus T)$ means $f(a) \notin T$, which means $a \notin f^{-1}(T)$. For part 4, let $a \in f^{-1}(T)$. Then $f(a) \in T \subseteq U$, so $a \in f^{-1}(U)$.
 :::
 
+::: lean prop:preimage-laws
+:::
+
 The same proof works for a whole family of sets: the preimage of $\bigcup_{i} T_i$ is $\bigcup_{i} f^{-1}(T_i)$, and the same holds for intersections (@exr:fun-preimage-operations).
 
 ## Images do not keep intersections

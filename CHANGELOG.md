@@ -24,3 +24,4 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - A1 Chapter 12 has its `::: lean` boxes. `EDITION` pins math3-lean main at `250b3c3afb026199bb51b9add2b88b16b0bc7249`, which adds the ties of A1 Chapters 8, 10, 11 and 12 and F1 Chapters 2, 3 and 5, and `lean/book.json` is the export of that commit.
 - A1 Chapter 11 has its `::: lean` boxes, for the 17 ties that math3-lean main at `250b3c3afb026199bb51b9add2b88b16b0bc7249` adds.
 - F1 Chapter 2 has its `::: lean` boxes, for the 7 ties that math3-lean main at `250b3c3afb026199bb51b9add2b88b16b0bc7249` adds.
+- F1 Chapter 5 has its `::: lean` boxes, for the 24 ties that math3-lean main at `250b3c3afb026199bb51b9add2b88b16b0bc7249` adds.

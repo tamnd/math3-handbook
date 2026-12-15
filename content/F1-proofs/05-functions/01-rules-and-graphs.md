@@ -69,6 +69,9 @@ Two functions $f \colon A \to B$ and $g \colon A \to B$ with the same domain and
 If $f = g$, then $f$ and $g$ give the same value at each $a$. Conversely, suppose that $f(a) = g(a)$ for each $a \in A$. Then the pairs $(a, f(a))$ and $(a, g(a))$ are equal for each $a$, so $\Gamma_f = \Gamma_g$, and the two functions have the same graph. They also have the same domain and codomain, so they are the same function.
 :::
 
+::: lean prop:fun-equal-functions
+:::
+
 So the way we write a rule does not matter. The functions $f(x) = (x + 1)^2$ and $g(x) = x^2 + 2x + 1$ from $\mathbb{R}$ to $\mathbb{R}$ are equal, since the two formulas agree at each $x$. To prove that two functions are not equal, it is enough to find one $a$ with $f(a) \neq g(a)$. This is a counterexample, as in Chapter 3.
 
 ## The range

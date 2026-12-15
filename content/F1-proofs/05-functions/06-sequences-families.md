@@ -44,6 +44,9 @@ If $\lvert A \rvert = m$ and $\lvert B \rvert = n$, then there are $n^m$ functio
 Write $A = \{a_1, \dots, a_m\}$ with the $a_i$ all different. A function $f \colon A \to B$ is the same thing as the list $(f(a_1), \dots, f(a_m))$ of its values, by @prop:fun-equal-functions. Each of the $m$ entries of the list is one of the $n$ elements of $B$. So there are $n \cdot n \cdots n = n^m$ lists, and $n^m$ functions.
 :::
 
+::: lean prop:fun-count-functions
+:::
+
 For this reason the set of all functions from $A$ to $B$ is often written $B^A$. The case $m = 0$ gives $n^0 = 1$: there is exactly one function from the empty set to $B$, the empty function, whose graph is the empty set. For each $a \in A$ there is nothing to check.
 
 The rule also explains the count of subsets in @prop:sets-power-set-size. A subset $S$ of $A$ gives the function $\chi_S \colon A \to \{0, 1\}$ with $\chi_S(a) = 1$ for $a \in S$ and $\chi_S(a) = 0$ for $a \notin S$. This is the characteristic function of $S$. Different subsets give different functions, and each function $\chi \colon A \to \{0, 1\}$ comes from the subset $\chi^{-1}(\{1\})$. So the rule $S \mapsto \chi_S$ is a bijection from $\mathcal{P}(A)$ to the set of functions from $A$ to $\{0, 1\}$. That set has $2^m$ elements, and so $\mathcal{P}(A)$ has $2^m$ elements. The corners of the cube in @fig:power-set-cube are these functions, written as lists of their values.
