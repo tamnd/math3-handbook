@@ -1,7 +1,7 @@
 ---
 title: Công thức xác suất toàn phần và công thức Bayes
 source: content/P1-probability/02-conditional-probability/02-cp-total-bayes.md
-source_hash: "41e82e53"
+source_hash: "25ad7c00"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$\mathbb{P}(A_1 \cap \dots \cap A_n) = \mathbb{P}(A_1) \, \mathbb{P}(A_2 \mid A
 
 ::: proof
 Mỗi giao $A_1 \cap \dots \cap A_k$ với $k \le n - 1$ chứa $A_1 \cap \dots \cap A_{n-1}$, nên theo tính đơn điệu nó có xác suất dương, và mọi xác suất có điều kiện trong công thức đều được định nghĩa. Ta quy nạp theo $n$. Với $n = 1$, công thức nói rằng $\mathbb{P}(A_1) = \mathbb{P}(A_1)$. Giả sử công thức đúng với $n - 1$ biến cố, và đặt $C = A_1 \cap \dots \cap A_{n-1}$. Theo định nghĩa của $\mathbb{P}(A_n \mid C)$, ta có $\mathbb{P}(C \cap A_n) = \mathbb{P}(C) \, \mathbb{P}(A_n \mid C)$. Thay $\mathbb{P}(C)$ bằng tích mà công thức cho $n - 1$ biến cố cho ta.
+:::
+
+::: lean prop:cp-multiplication-rule
 :::
 
 ::: example ex:cp-three-hearts (Ba lá cơ)

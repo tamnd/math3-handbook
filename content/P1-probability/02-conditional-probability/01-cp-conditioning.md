@@ -45,6 +45,9 @@ $$Q\Big(\bigcup_{i=1}^{\infty} A_i\Big) = \frac{\mathbb{P}\big(\bigcup_i (A_i \c
 So $Q$ is a probability measure. Finally $Q(B) = \mathbb{P}(B)/\mathbb{P}(B) = 1$.
 :::
 
+::: lean thm:conditional-is-probability
+:::
+
 So the rules of Chapter 1 hold given $B$. For example $\mathbb{P}(A^c \mid B) = 1 - \mathbb{P}(A \mid B)$, and $\mathbb{P}(A_1 \cup A_2 \mid B) \le \mathbb{P}(A_1 \mid B) + \mathbb{P}(A_2 \mid B)$. We can also condition a second time. If $C$ is an event with $\mathbb{P}(B \cap C) > 0$, then conditioning $Q$ on $C$ gives
 $$Q(A \mid C) = \frac{Q(A \cap C)}{Q(C)} = \frac{\mathbb{P}(A \cap C \cap B)/\mathbb{P}(B)}{\mathbb{P}(C \cap B)/\mathbb{P}(B)} = \mathbb{P}(A \mid B \cap C).$$
 To learn $B$ and then $C$ is the same as to learn $B \cap C$ at once.

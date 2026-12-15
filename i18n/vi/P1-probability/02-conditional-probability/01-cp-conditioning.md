@@ -1,7 +1,7 @@
 ---
 title: Xác suất có điều kiện
 source: content/P1-probability/02-conditional-probability/01-cp-conditioning.md
-source_hash: "22186f95"
+source_hash: "a1f1263b"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ Ta kiểm tra các tiên đề của Chương 1. Với mỗi biến cố $A$, ta
 Để chứng minh tính cộng tính đếm được, cho $A_1, A_2, \dots$ là các biến cố đôi một rời nhau. Khi đó các biến cố $A_1 \cap B, A_2 \cap B, \dots$ cũng đôi một rời nhau, và hợp của chúng là $\left(\bigcup_i A_i\right) \cap B$. Theo tính cộng tính đếm được của $\mathbb{P}$,
 $$Q\Big(\bigcup_{i=1}^{\infty} A_i\Big) = \frac{\mathbb{P}\big(\bigcup_i (A_i \cap B)\big)}{\mathbb{P}(B)} = \sum_{i=1}^{\infty} \frac{\mathbb{P}(A_i \cap B)}{\mathbb{P}(B)} = \sum_{i=1}^{\infty} Q(A_i).$$
 Vậy $Q$ là một độ đo xác suất. Cuối cùng, $Q(B) = \mathbb{P}(B)/\mathbb{P}(B) = 1$.
+:::
+
+::: lean thm:conditional-is-probability
 :::
 
 Như vậy các quy tắc của Chương 1 vẫn đúng khi biết $B$. Chẳng hạn $\mathbb{P}(A^c \mid B) = 1 - \mathbb{P}(A \mid B)$, và $\mathbb{P}(A_1 \cup A_2 \mid B) \le \mathbb{P}(A_1 \mid B) + \mathbb{P}(A_2 \mid B)$. Ta cũng có thể lấy điều kiện lần thứ hai. Nếu $C$ là một biến cố với $\mathbb{P}(B \cap C) > 0$, thì lấy điều kiện của $Q$ theo $C$ cho

@@ -1,7 +1,7 @@
 ---
 title: Tính độc lập
 source: content/P1-probability/02-conditional-probability/03-cp-independence.md
-source_hash: "456c53cc"
+source_hash: "0f32cac1"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Có ba biến cố độc lập từng đôi nhưng không độc lập toàn ph
 Tung hai đồng xu cân đối, sao cho mỗi kết cục trong bốn kết cục $\mathrm{HH}, \mathrm{HT}, \mathrm{TH}, \mathrm{TT}$ có xác suất $1/4$. Gọi $A$ là biến cố “đồng xu thứ nhất ra mặt ngửa”, $B$ là biến cố “đồng xu thứ hai ra mặt ngửa”, và $C$ là biến cố “hai đồng xu ra cùng một mặt”. Khi đó $A = \{\mathrm{HH}, \mathrm{HT}\}$, $B = \{\mathrm{HH}, \mathrm{TH}\}$ và $C = \{\mathrm{HH}, \mathrm{TT}\}$, mỗi biến cố có xác suất $1/2$. Hai biến cố bất kỳ trong số đó gặp nhau tại đúng một kết cục $\mathrm{HH}$, nên
 $$\mathbb{P}(A \cap B) = \mathbb{P}(A \cap C) = \mathbb{P}(B \cap C) = \frac{1}{4} = \frac{1}{2} \cdot \frac{1}{2},$$
 và ba cặp đều độc lập. Nhưng ta cũng có $A \cap B \cap C = \{\mathrm{HH}\}$, nên $\mathbb{P}(A \cap B \cap C) = 1/4$, trong khi $\mathbb{P}(A) \, \mathbb{P}(B) \, \mathbb{P}(C) = 1/8$.
+:::
+
+::: lean prop:pairwise-not-mutual
 :::
 
 @fig:cp-pairwise-independent vẽ bốn kết cục và ba biến cố. Một biến cố không cho biết gì về một biến cố khác, nhưng hai biến cố cùng nhau quyết định biến cố thứ ba: nếu cả hai đồng xu ra mặt ngửa thì chúng ra cùng một mặt. Vậy hai trong ba biến cố cho ta biết đầy đủ về biến cố thứ ba, và họ này không độc lập toàn phần.

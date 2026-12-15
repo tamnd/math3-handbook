@@ -1,7 +1,7 @@
 ---
 title: Các bổ đề của Borel và Cantelli
 source: content/P1-probability/02-conditional-probability/05-cp-borel-cantelli.md
-source_hash: "5f0d0869"
+source_hash: "0cb13b57"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Một kết cục $\omega$ nằm trong $\limsup_n A_n$ khi và chỉ khi $\omega
 
 ::: proof
 Nếu $\omega$ nằm trong $A_n$ với vô hạn chỉ số $n$, thì với mỗi $m$, một trong các chỉ số $n$ đó lớn hơn hoặc bằng $m$, nên $\omega \in \bigcup_{n \ge m} A_n$ với mọi $m$, và $\omega$ nằm trong giao. Nếu $\omega$ chỉ nằm trong $A_n$ với hữu hạn chỉ số $n$, gọi $N$ là một số lớn hơn mọi chỉ số đó. Khi đó $\omega \notin \bigcup_{n \ge N} A_n$, nên $\omega$ không nằm trong giao.
+:::
+
+::: lean prop:cp-limsup-infinitely-often
 :::
 
 Tập $\limsup A_n$ là một biến cố, vì một $\sigma$-đại số đóng với hợp đếm được và giao đếm được. Các hợp $U_m = \bigcup_{n \ge m} A_n$ co lại khi $m$ tăng, và giao của chúng là $\limsup A_n$. Do đó, theo tính liên tục từ trên của xác suất (Chương 1),

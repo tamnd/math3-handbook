@@ -47,6 +47,9 @@ $$\mathbb{P}(A \cap B) = \mathbb{P}(A \cap C) = \mathbb{P}(B \cap C) = \frac{1}{
 and the three pairs are independent. But $A \cap B \cap C = \{\mathrm{HH}\}$ too, so $\mathbb{P}(A \cap B \cap C) = 1/4$, while $\mathbb{P}(A) \, \mathbb{P}(B) \, \mathbb{P}(C) = 1/8$.
 :::
 
+::: lean prop:pairwise-not-mutual
+:::
+
 @fig:cp-pairwise-independent shows the four outcomes and the three events. One of the events says nothing about another one, but two of them together decide the third: if both coins show heads, they agree. So two of the events give full knowledge of the third, and the family is not mutually independent.
 
 ::: figure fig:cp-pairwise-independent {fig=p1-pairwise-independent width=1}

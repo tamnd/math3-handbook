@@ -1,7 +1,7 @@
 ---
 title: Các phép thử độc lập
 source: content/P1-probability/02-conditional-probability/04-cp-trials.md
-source_hash: "12044cb5"
+source_hash: "1a9b3adc"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$\mathbb{P}([a_1 \dots a_n]) = p^{k} (1 - p)^{n - k}, \quad \text{trong đó } 
 
 ::: theorem thm:cp-coin-tossing (Mô hình tung đồng xu vô hạn lần)
 Gọi $\mathcal{F}$ là $\sigma$-đại số nhỏ nhất trên $\Omega = \{0, 1\}^{\mathbb{N}_{\ge 1}}$ chứa mọi tập $[a_1 \dots a_n]$. Có đúng một độ đo xác suất $\mathbb{P}$ trên $(\Omega, \mathcal{F})$ với $\mathbb{P}([a_1 \dots a_n]) = p^k (1 - p)^{n - k}$ với mọi từ hữu hạn. Trong không gian này, các biến cố $H_n = \{\omega : \omega_n = 1\}$, với $n = 1, 2, \dots$, độc lập toàn phần, và $\mathbb{P}(H_n) = p$.
+:::
+
+::: lean thm:cp-coin-tossing
 :::
 
 Sự tồn tại và duy nhất của $\mathbb{P}$ là một khẳng định cùng loại với sự tồn tại của xác suất đều trên $[0, 1]$ ở Chương 1, và nó được chứng minh trong N6 theo cùng cách đó. Ta chứng minh phần thứ hai từ phần thứ nhất.

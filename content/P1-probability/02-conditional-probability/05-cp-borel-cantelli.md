@@ -27,6 +27,9 @@ An outcome $\omega$ lies in $\limsup_n A_n$ exactly when $\omega \in A_n$ for in
 If $\omega$ is in $A_n$ for infinitely many $n$, then for each $m$ one of these $n$ is at least $m$, so $\omega \in \bigcup_{n \ge m} A_n$ for each $m$, and $\omega$ is in the intersection. If $\omega$ is in $A_n$ for only finitely many $n$, let $N$ be larger than all of them. Then $\omega \notin \bigcup_{n \ge N} A_n$, so $\omega$ is not in the intersection.
 :::
 
+::: lean prop:cp-limsup-infinitely-often
+:::
+
 The set $\limsup A_n$ is an event, because a $\sigma$-algebra is closed under countable unions and countable intersections. The unions $U_m = \bigcup_{n \ge m} A_n$ shrink as $m$ grows, and their intersection is $\limsup A_n$. So by the continuity of probability from above (Chapter 1),
 $$\mathbb{P}\big(\limsup_{n \to \infty} A_n\big) = \lim_{m \to \infty} \mathbb{P}(U_m).$$
 The complement of $\limsup A_n$ is the event that only finitely many $A_n$ happen: $\bigcup_{m} \bigcap_{n \ge m} A_n^c$, "from some $m$ on, no $A_n$ happens".

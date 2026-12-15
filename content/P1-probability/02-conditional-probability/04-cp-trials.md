@@ -15,6 +15,9 @@ $$\mathbb{P}([a_1 \dots a_n]) = p^{k} (1 - p)^{n - k}, \quad \text{where } k = a
 Let $\mathcal{F}$ be the smallest $\sigma$-algebra on $\Omega = \{0, 1\}^{\mathbb{N}_{\ge 1}}$ that contains all the sets $[a_1 \dots a_n]$. There is exactly one probability measure $\mathbb{P}$ on $(\Omega, \mathcal{F})$ with $\mathbb{P}([a_1 \dots a_n]) = p^k (1 - p)^{n - k}$ for every finite word. In this space the events $H_n = \{\omega : \omega_n = 1\}$, for $n = 1, 2, \dots$, are mutually independent, and $\mathbb{P}(H_n) = p$.
 :::
 
+::: lean thm:cp-coin-tossing
+:::
+
 The existence and uniqueness of $\mathbb{P}$ is the same kind of statement as the existence of the uniform probability on $[0, 1]$ in Chapter 1, and it is proved in N6 in the same way. We prove the second part from the first.
 
 ::: proof

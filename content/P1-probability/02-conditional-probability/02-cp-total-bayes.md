@@ -15,6 +15,9 @@ $$\mathbb{P}(A_1 \cap \dots \cap A_n) = \mathbb{P}(A_1) \, \mathbb{P}(A_2 \mid A
 Each intersection $A_1 \cap \dots \cap A_k$ with $k \le n - 1$ contains $A_1 \cap \dots \cap A_{n-1}$, so it has positive probability by monotonicity, and every conditional probability in the formula is defined. We use induction on $n$. For $n = 1$ the formula says $\mathbb{P}(A_1) = \mathbb{P}(A_1)$. Suppose the formula holds for $n - 1$ events, and put $C = A_1 \cap \dots \cap A_{n-1}$. By the definition of $\mathbb{P}(A_n \mid C)$, we have $\mathbb{P}(C \cap A_n) = \mathbb{P}(C) \, \mathbb{P}(A_n \mid C)$. Replace $\mathbb{P}(C)$ by the product that the formula for $n - 1$ events gives.
 :::
 
+::: lean prop:cp-multiplication-rule
+:::
+
 ::: example ex:cp-three-hearts (Three hearts)
 Deal three cards from a shuffled deck. Let $H_k$ be "the $k$-th card is a heart". Before the first card there are 13 hearts among 52 cards. Given $H_1$, there are 12 hearts among 51 cards, and given $H_1 \cap H_2$ there are 11 among 50. So
 $$\mathbb{P}(H_1 \cap H_2 \cap H_3) = \frac{13}{52} \cdot \frac{12}{51} \cdot \frac{11}{50} = \frac{1716}{132600} \approx 0.0129.$$
