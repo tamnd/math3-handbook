@@ -1,0 +1,12 @@
+key: gutenberg1956
+type: article
+authors: [Beno Gutenberg, Charles F. Richter]
+title: Magnitude and energy of earthquakes
+journal: Annali di Geofisica
+volume: 9
+number: 1
+year: 1956
+pages: 1-15
+doi: 10.4401/ag-5590
+open: true
+note: Relates the magnitude of an earthquake to the energy of its waves. The relation used later, log E = 1.5 M + 11.8 with E in ergs, has the slope 1.5, so one step of magnitude multiplies the energy by about 32.

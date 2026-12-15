@@ -663,6 +663,10 @@ symbols:
     meaning: decibel, the unit of a sound level, 10 log of a ratio of intensities
     concept: decibel
     volume: S18
+  - latex: '\mathrm{pH}'
+    meaning: the pH of a solution, minus the common logarithm of the concentration of hydrogen ions in mol/L
+    concept: ph-value
+    volume: S18
   - latex: 'b^{x}'
     meaning: the power of a base b > 0 with a real exponent x, squeezed by the powers b^r with r rational
     concept: real-exponent

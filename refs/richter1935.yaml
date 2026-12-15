@@ -1,0 +1,13 @@
+key: richter1935
+type: article
+authors: [Charles F. Richter]
+title: An instrumental earthquake magnitude scale
+journal: Bulletin of the Seismological Society of America
+volume: 25
+number: 1
+year: 1935
+pages: 1-32
+doi: 10.1785/BSSA0250010001
+url: https://ncedc.org/ftp/outgoing/peggy/ML/Richter_1935.pdf
+open: true
+note: Defines the magnitude of a Californian earthquake as the common logarithm of the largest amplitude on a standard seismograph at 100 km, so that one step of magnitude is a factor 10 in the amplitude.

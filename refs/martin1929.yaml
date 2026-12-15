@@ -1,0 +1,12 @@
+key: martin1929
+type: article
+authors: [W. H. Martin]
+title: "Decibel: the name for the transmission unit"
+journal: Bell System Technical Journal
+volume: 8
+number: 1
+year: 1929
+pages: 1-2
+url: https://archive.org/details/bstj8-1-1
+open: true
+note: Announces the names bel and decibel, after Alexander Graham Bell, for the unit of the Bell System that measured the gain and the loss of power in telephone lines as 10 times the common logarithm of a ratio of powers.

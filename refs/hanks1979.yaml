@@ -1,0 +1,13 @@
+key: hanks1979
+type: article
+authors: [Thomas C. Hanks, Hiroo Kanamori]
+title: A moment magnitude scale
+journal: Journal of Geophysical Research
+volume: 84
+number: B5
+year: 1979
+pages: 2348-2350
+doi: 10.1029/JB084iB05p02348
+url: https://authors.library.caltech.edu/58146
+open: true
+note: Defines the moment magnitude from the seismic moment, so that it agrees with the older magnitudes for middle-sized earthquakes and does not saturate for the largest ones.
