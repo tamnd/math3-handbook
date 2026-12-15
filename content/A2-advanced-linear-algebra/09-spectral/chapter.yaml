@@ -1,0 +1,5 @@
+title: Normal operators and the spectral theorem
+budget: 30
+concepts: [schur-form, normal-operator, positive-operator, operator-square-root, polar-decomposition]
+figures: [a2-spec-opening, a2-spec-schur, a2-spec-projections, a2-spec-numerical-range, a2-spec-real-block, a2-spec-commuting, a2-spec-square-root, a2-spec-polar, a2-spec-newton]
+sources: [axler2024, halmos1958, hornjohnson2013, golubvanloan2013, higham2002, schur1909, toeplitz1918, autonne1902, murnaghan1931, vonneumann1932, higham1986]

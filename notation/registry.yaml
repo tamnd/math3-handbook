@@ -1649,3 +1649,8 @@ symbols:
     meaning: the codimension of a subspace
     concept: codimension
     volume: A2
+  # A2 Advanced Linear Algebra, Chapter 9
+  - latex: '\sqrt{T}'
+    meaning: the positive square root of a positive operator T
+    concept: operator-square-root
+    volume: A2

@@ -1,0 +1,11 @@
+key: autonne1902
+type: article
+authors: [Léon Autonne]
+title: Sur les groupes linéaires, réels et orthogonaux
+journal: Bulletin de la Société Mathématique de France
+volume: 30
+year: 1902
+pages: 121-134
+doi: 10.24033/bsmf.665
+open: true
+note: In French. Writes an invertible real matrix as the product of an orthogonal matrix and a positive symmetric matrix, the first form of the polar decomposition.

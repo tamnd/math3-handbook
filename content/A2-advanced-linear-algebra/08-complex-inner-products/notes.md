@@ -18,4 +18,4 @@ In N2 the gradient of a function is the Riesz vector of its derivative, as @sec:
 
 ## Other books
 
-Axler [@axler2024] follows the same order of topics, with the linear slot first (see @pit:cip-order). Halmos [@halmos1958] gives the coordinate-free view of the adjoint and the dual space. Roman [@roman2008] covers the Riesz representation and the real and complex cases side by side,, and Horn and Johnson [@hornjohnson2013] is the reference for the matrix facts.
+Axler [@axler2024] follows the same order of topics, with the linear slot first (see @pit:cip-order). Halmos [@halmos1958] gives the coordinate-free view of the adjoint and the dual space. Roman [@roman2008] covers the Riesz representation and the real and complex cases side by side, and Horn and Johnson [@hornjohnson2013] is the reference for the matrix facts.

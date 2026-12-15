@@ -1519,3 +1519,48 @@
     en: [short exact sequences]
   home: A2/02-quotients/06-quo-exact-sequences
   prerequisites: [exact-sequence]
+# A2 Advanced Linear Algebra, Chapter 9: The spectral theorem.
+- id: schur-form
+  term:
+    en: Schur form
+    vi: dạng Schur
+  forms:
+    en: [Schur forms, Schur decomposition, Schur triangular form]
+  home: A2/09-spectral/01-spec-schur
+  prerequisites: [unitary-operator, triangularizable, flag]
+- id: normal-operator
+  term:
+    en: normal operator
+    vi: toán tử chuẩn tắc
+  forms:
+    en: [normal operators, normal, normal matrix, normal matrices]
+  home: A2/09-spectral/02-spec-normal
+  prerequisites: [adjoint-operator, self-adjoint-operator, unitary-operator]
+  mathlib: IsStarNormal
+# positive-operator generalizes positive-semidefinite (A1); the schema has no generalizes field, so positive-semidefinite is a prerequisite.
+- id: positive-operator
+  term:
+    en: positive operator
+    vi: toán tử dương
+  forms:
+    en: [positive operators, positive]
+  home: A2/09-spectral/06-spec-positive
+  prerequisites: [self-adjoint-operator, positive-semidefinite]
+  mathlib: LinearMap.IsPositive
+- id: operator-square-root
+  term:
+    en: square root of an operator
+    vi: căn bậc hai của toán tử
+  forms:
+    en: [square root, square roots, positive square root]
+  home: A2/09-spectral/06-spec-positive
+  prerequisites: [positive-operator, spectral-decomposition]
+  mathlib: CFC.sqrt
+- id: polar-decomposition
+  term:
+    en: polar decomposition
+    vi: phân tích cực
+  forms:
+    en: [polar decompositions, polar factor, polar factors]
+  home: A2/09-spectral/07-spec-polar-svd
+  prerequisites: [unitary-operator, operator-square-root, svd]

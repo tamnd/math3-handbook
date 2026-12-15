@@ -1,0 +1,12 @@
+key: murnaghan1931
+type: article
+authors: [Francis D. Murnaghan, Aurel Wintner]
+title: A Canonical Form for Real Matrices under Orthogonal Transformations
+journal: Proceedings of the National Academy of Sciences of the United States of America
+volume: 17
+number: 7
+year: 1931
+pages: 417-420
+doi: 10.1073/pnas.17.7.417
+open: true
+note: Proves the real form of the Schur theorem, with blocks of size 2 for the pairs of complex eigenvalues.

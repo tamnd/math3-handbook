@@ -9,7 +9,7 @@ title: Summary
 - Riesz: on a finite-dimensional space each linear functional is $\varphi(v) = \langle u, v \rangle$ for exactly one vector $u$, and the map $\varphi \mapsto u$ is conjugate linear.
 - The adjoint $T^* : W \to V$ of $T : V \to W$ satisfies $\langle T^*w, v \rangle = \langle w, Tv \rangle$. In orthonormal bases its matrix is the conjugate transpose, and $\ker T^* = (\operatorname{range} T)^{\perp}$.
 - An operator is unitary when it keeps inner products, that is, when $U^*U = I$. Its eigenvalues lie on the unit circle.
-- A self-adjoint operator $T = T^*$ has real values $\langle v, Tv \rangle$, real eigenvalues and orthogonal eigenvectors Each operator splits as $T = A + iB$ with $A$ and $B$ self-adjoint.
+- A self-adjoint operator $T = T^*$ has real values $\langle v, Tv \rangle$, real eigenvalues and orthogonal eigenvectors. Each operator splits as $T = A + iB$ with $A$ and $B$ self-adjoint.
 - The Fourier coefficients $c_k = \langle e_k, f \rangle$ give the Fourier sum $S_Nf$, an orthogonal projection, and $\sum |c_k|^2 \le \lVert f \rVert^2$.
 - The Fourier vectors $f_k(j) = \omega^{jk}/\sqrt N$ form an orthonormal basis of $\mathbb{C}^N$, and the discrete Fourier transform $X = U^*x$ gives the coordinates in it. It is unitary.
 
