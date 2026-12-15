@@ -35,6 +35,9 @@ So $f$ is either continuous at $a$, or has a jump discontinuity at $a$ with the 
 The set $\{f(x) : x < a\}$ is not empty and is bounded above by $f(a)$, so it has a supremum $s \le f(a)$ (@def:reals-supremum). Let $\varepsilon > 0$. Since $s - \varepsilon$ is not an upper bound, there is a $c < a$ in $I$ with $f(c) > s - \varepsilon$. For each $x$ with $c < x < a$, the function is increasing, so $s - \varepsilon < f(c) \le f(x) \le s$. With $\delta = a - c$ this proves $\lim_{x \to a^-} f(x) = s$. The limit from the right is the infimum, by the same argument with the order reversed. If the two one-sided limits are equal, then both equal $f(a)$, which lies between them, and @prop:cont-two-sides gives continuity at $a$. Otherwise there is a jump.
 :::
 
+::: lean prop:cont-monotone-one-sided
+:::
+
 A decreasing function has the same property, since $-f$ is increasing. An increasing function can still have many jumps: $\lfloor x \rfloor$ has one at each integer, and @exr:cont-jumps-at-rationals builds one with a jump at each rational number. But it cannot have more than countably many.
 
 ::: proposition prop:monotone-discontinuities-countable (Monotone functions have countably many discontinuities)

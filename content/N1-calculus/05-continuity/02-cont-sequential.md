@@ -18,6 +18,9 @@ $$ 0 < |x_n - a| < \frac1n \quad\text{and}\quad |f(x_n) - L| \ge \varepsilon . $
 The sequence $(x_n)$ lies in $D$, has $x_n \ne a$, and tends to $a$, by the squeeze theorem (@thm:squeeze). But $f(x_n)$ stays at least $\varepsilon$ away from $L$, so $f(x_n)$ does not tend to $L$.
 :::
 
+::: lean thm:sequential-criterion
+:::
+
 The first half of the proof is a direct check. The second half needs one $x_n$ for each $n$, and it chooses one from each of infinitely many nonempty sets; that is the countable choice of F1, Chapter 10. The theorem has two uses, one for each direction.
 
 ::: corollary cor:cont-no-limit-test (A test for no limit)

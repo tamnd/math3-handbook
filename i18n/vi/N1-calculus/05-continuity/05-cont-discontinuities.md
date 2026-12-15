@@ -1,7 +1,7 @@
 ---
 title: Các loại điểm gián đoạn
 source: content/N1-calculus/05-continuity/05-cont-discontinuities.md
-source_hash: "0e4ca0da"
+source_hash: "7a9eb159"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ Vậy $f$ hoặc liên tục tại $a$, hoặc có một gián đoạn bước n
 
 ::: proof
 Tập $\{f(x) : x < a\}$ khác rỗng và bị chặn trên bởi $f(a)$, nên nó có cận trên đúng $s \le f(a)$ (@def:reals-supremum). Cho $\varepsilon > 0$. Vì $s - \varepsilon$ không phải là một cận trên nên có một $c < a$ trong $I$ với $f(c) > s - \varepsilon$. Với mỗi $x$ mà $c < x < a$, vì hàm tăng nên $s - \varepsilon < f(c) \le f(x) \le s$. Với $\delta = a - c$, điều này chứng minh $\lim_{x \to a^-} f(x) = s$. Giới hạn bên phải là cận dưới đúng, theo cùng lập luận với thứ tự đảo ngược. Nếu hai giới hạn một phía bằng nhau thì cả hai đều bằng $f(a)$, vì $f(a)$ nằm giữa chúng, và @prop:cont-two-sides cho tính liên tục tại $a$. Nếu không thì có một bước nhảy.
+:::
+
+::: lean prop:cont-monotone-one-sided
 :::
 
 Một hàm giảm có cùng tính chất, vì $-f$ là hàm tăng. Một hàm tăng vẫn có thể có nhiều bước nhảy: $\lfloor x \rfloor$ có một bước nhảy tại mỗi số nguyên, và @exr:cont-jumps-at-rationals dựng một hàm có bước nhảy tại mỗi số hữu tỉ. Nhưng nó không thể có nhiều hơn đếm được bước nhảy.

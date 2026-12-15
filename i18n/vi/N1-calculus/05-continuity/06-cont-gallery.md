@@ -1,7 +1,7 @@
 ---
 title: Một bộ sưu tập các hàm
 source: content/N1-calculus/05-continuity/06-cont-gallery.md
-source_hash: "dd00614f"
+source_hash: "cf020d27"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Hàm Dirichlet gián đoạn tại mọi số thực.
 
 ::: proof
 @ex:cont-sequential-no-limit cho, với mỗi $a$, các dãy số hữu tỉ $x_n \to a$ và các dãy số vô tỉ $y_n \to a$, với $D(x_n) = 1$ và $D(y_n) = 0$ với mọi $n$. Nhiều nhất một trong hai dãy hằng này dần tới $D(a)$, nên điều kiện của @cor:cont-sequential không thỏa mãn.
+:::
+
+::: lean prop:cont-dirichlet
 :::
 
 Nhân $D$ với $x$, ta được hàm $x D(x)$ liên tục tại đúng một điểm 0 và không liên tục ở mọi điểm khác (@exr:cont-one-point). Một thay đổi nhỏ hơn cho một hàm liên tục tại nhiều điểm. Viết mỗi số hữu tỉ $x$ thành phân số tối giản $p/q$ với $q \ge 1$, và gọi **hàm Thomae** là

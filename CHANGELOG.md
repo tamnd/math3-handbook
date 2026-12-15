@@ -32,3 +32,4 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - N1 Chapter 2 has its `::: lean` boxes, for the 15 ties that math3-lean v0.2.2 adds.
 - N1 Chapter 3 has its `::: lean` boxes, for the 21 ties that math3-lean v0.2.2 adds.
 - N1 Chapter 4 has its `::: lean` boxes, for the 25 ties that math3-lean v0.2.2 adds.
+- N1 Chapter 5 has its `::: lean` boxes, for the 22 ties that math3-lean v0.2.2 adds.

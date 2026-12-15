@@ -1,7 +1,7 @@
 ---
 title: Giới hạn của hàm số
 source: content/N1-calculus/05-continuity/01-cont-function-limits.md
-source_hash: "7de6cb52"
+source_hash: "406f625c"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Nếu $\lim_{x \to a} f(x) = L$ và $\lim_{x \to a} f(x) = M$ thì $L = M$.
 
 ::: proof
 Giả sử $L \ne M$, và đặt $\varepsilon = |L - M|/2 > 0$. Hai giới hạn cho hai số $\delta_1$ và $\delta_2$. Gọi $\delta$ là số nhỏ hơn trong hai số đó, và chọn một điểm $x \in D$ với $0 < |x - a| < \delta$; điểm này tồn tại nhờ điều kiện về $a$. Khi đó $|L - M| \le |L - f(x)| + |f(x) - M| < 2\varepsilon = |L - M|$, vô lý.
+:::
+
+::: lean prop:cont-limit-unique
 :::
 
 Chứng minh $\lim_{x \to a} f(x) = L$ là đưa ra một cách biến mỗi $\varepsilon$ thành một $\delta$. Ta tìm cách đó như với dãy: viết $|f(x) - L|$ thành tích của thừa số $|x - a|$ với một biểu thức nào đó, rồi chặn biểu thức ấy.

@@ -1,7 +1,7 @@
 ---
 title: Tính liên tục
 source: content/N1-calculus/05-continuity/04-cont-continuity.md
-source_hash: "2085e805"
+source_hash: "20967959"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Hàm $f : D \to \mathbb{R}$ liên tục tại $a \in D$ khi và chỉ khi $f(x_n
 
 ::: proof
 Các số hạng có $x_n = a$ cho $f(x_n) = f(a)$, nên chúng không làm thay đổi gì. Với các số hạng còn lại, dùng @thm:sequential-criterion với $L = f(a)$. Nếu gần $a$ không có điểm nào khác của $D$, thì mọi dãy trong $D$ dần tới $a$ đều bằng $a$ từ một chỉ số nào đó trở đi, và cả hai vế đều đúng.
+:::
+
+::: lean cor:cont-sequential
 :::
 
 Vậy một hàm liên tục giao hoán với giới hạn của dãy: $f(\lim x_n) = \lim f(x_n)$. Các quy tắc của @sec:cont-limit-algebra cho ta những hàm liên tục đầu tiên.

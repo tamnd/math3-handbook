@@ -1,7 +1,7 @@
 ---
 title: Tiêu chuẩn dãy
 source: content/N1-calculus/05-continuity/02-cont-sequential.md
-source_hash: "4e2c6687"
+source_hash: "f25bcd92"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Trước hết giả sử $\lim_{x \to a} f(x) = L$, và cho $(x_n)$ là một d
 Với chiều ngược lại, ta chứng minh mệnh đề phản đảo. Giả sử $f(x)$ không dần tới $L$ khi $x \to a$. Khi đó định nghĩa không đúng với một $\varepsilon > 0$ nào đó: với $\varepsilon$ này, không có $\delta$ nào thỏa mãn. Nói riêng, $\delta = 1/n$ không thỏa mãn, với mỗi $n \ge 1$. Vậy có một điểm $x_n \in D$ với
 $$ 0 < |x_n - a| < \frac1n \quad\text{và}\quad |f(x_n) - L| \ge \varepsilon . $$
 Dãy $(x_n)$ nằm trong $D$, có $x_n \ne a$, và dần tới $a$ theo định lý kẹp (@thm:squeeze). Nhưng $f(x_n)$ luôn cách $L$ ít nhất $\varepsilon$, nên $f(x_n)$ không dần tới $L$.
+:::
+
+::: lean thm:sequential-criterion
 :::
 
 Nửa đầu của chứng minh là một phép kiểm tra trực tiếp. Nửa sau cần một $x_n$ cho mỗi $n$, và nó chọn một điểm từ mỗi tập trong vô hạn tập khác rỗng; đó là tiên đề chọn đếm được ở Chương 10 của F1. Định lý có hai ứng dụng, mỗi ứng dụng dùng một chiều.

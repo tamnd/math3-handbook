@@ -18,6 +18,9 @@ Let $(x_n)$ be a sequence in $D$ with $x_n \ne a$ and $x_n \to a$. By @thm:seque
 For part 3 we first check that the quotient has points near $a$. Take $\varepsilon = |M|/2$ in the limit of $g$: there is a $\delta_0 > 0$ with $|g(x) - M| < |M|/2$, and so $|g(x)| > |M|/2 > 0$, for $x \in D$ with $0 < |x - a| < \delta_0$. So $g(x) \ne 0$ at all points of $D$ near $a$, and $a$ satisfies the condition of @def:function-limit for the domain of $f/g$. Now let $(x_n)$ be a sequence in this domain with $x_n \ne a$ and $x_n \to a$. Then $g(x_n) \to M \ne 0$, and @thm:limit-algebra gives $f(x_n)/g(x_n) \to L/M$.
 :::
 
+::: lean prop:cont-limit-algebra
+:::
+
 The rules apply to one-sided limits and to limits at infinity with the same proof, by @rem:cont-sequential-variants. The squeeze theorem carries over in the same way.
 
 ::: proposition prop:cont-squeeze (Squeeze theorem for functions)

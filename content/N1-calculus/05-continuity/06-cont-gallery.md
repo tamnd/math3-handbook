@@ -18,6 +18,9 @@ The Dirichlet function is discontinuous at each real number.
 @ex:cont-sequential-no-limit gives, for each $a$, sequences $x_n \to a$ of rationals and $y_n \to a$ of irrationals, with $D(x_n) = 1$ and $D(y_n) = 0$ for all $n$. At most one of the two constant sequences tends to $D(a)$, so @cor:cont-sequential fails.
 :::
 
+::: lean prop:cont-dirichlet
+:::
+
 Multiply $D$ by $x$, and the function $x D(x)$ is continuous at the one point 0 and nowhere else (@exr:cont-one-point). A smaller change gives a function that is continuous at many points. Write each rational number $x$ as a fraction $p/q$ in lowest terms with $q \ge 1$, and let **Thomae's function** be
 $$ T(x) = \begin{cases} 1/q & \text{if } x = p/q \text{ in lowest terms}, \\ 0 & \text{if } x \text{ is irrational}. \end{cases} $$
 So $T(0) = T(1) = 1$, $T(\tfrac12) = \tfrac12$, $T(\tfrac13) = T(\tfrac23) = \tfrac13$, and $T(\tfrac{7}{10}) = \tfrac1{10}$. @fig:cont-thomae shows why the graph is called the popcorn function. The large values are few: above any level $\varepsilon$ there are only finitely many points in $[0, 1]$.

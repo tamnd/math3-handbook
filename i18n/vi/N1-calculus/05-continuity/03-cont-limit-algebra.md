@@ -1,7 +1,7 @@
 ---
 title: Các phép toán trên giới hạn
 source: content/N1-calculus/05-continuity/03-cont-limit-algebra.md
-source_hash: "bc8cfe7d"
+source_hash: "10f9991a"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $f$ và $g$ là các hàm trên $D$, cho $a$ như trong @def:function-limit,
 Cho $(x_n)$ là một dãy trong $D$ với $x_n \ne a$ và $x_n \to a$. Theo @thm:sequential-criterion, $f(x_n) \to L$ và $g(x_n) \to M$. Theo @thm:limit-algebra, $f(x_n) + g(x_n) \to L + M$, $c f(x_n) \to cL$ và $f(x_n) g(x_n) \to LM$. Điều này đúng với mọi dãy như vậy, nên @thm:sequential-criterion theo chiều ngược lại cho phần 1 và phần 2.
 
 Với phần 3, trước hết ta kiểm tra rằng thương có các điểm gần $a$. Lấy $\varepsilon = |M|/2$ trong giới hạn của $g$: có một $\delta_0 > 0$ sao cho $|g(x) - M| < |M|/2$, và do đó $|g(x)| > |M|/2 > 0$, với $x \in D$ mà $0 < |x - a| < \delta_0$. Vậy $g(x) \ne 0$ tại mọi điểm của $D$ gần $a$, và $a$ thỏa mãn điều kiện của @def:function-limit đối với miền xác định của $f/g$. Bây giờ cho $(x_n)$ là một dãy trong miền này với $x_n \ne a$ và $x_n \to a$. Khi đó $g(x_n) \to M \ne 0$, và @thm:limit-algebra cho $f(x_n)/g(x_n) \to L/M$.
+:::
+
+::: lean prop:cont-limit-algebra
 :::
 
 Các quy tắc này áp dụng cho giới hạn một phía và giới hạn tại vô cùng với cùng chứng minh, theo @rem:cont-sequential-variants. Định lý kẹp cũng chuyển sang theo cùng cách đó.

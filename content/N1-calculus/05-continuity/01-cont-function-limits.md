@@ -33,6 +33,9 @@ If $\lim_{x \to a} f(x) = L$ and $\lim_{x \to a} f(x) = M$, then $L = M$.
 Suppose $L \ne M$, and let $\varepsilon = |L - M|/2 > 0$. The two limits give numbers $\delta_1$ and $\delta_2$. Let $\delta$ be the smaller of them, and choose a point $x \in D$ with $0 < |x - a| < \delta$, which exists by the condition on $a$. Then $|L - M| \le |L - f(x)| + |f(x) - M| < 2\varepsilon = |L - M|$, which is false.
 :::
 
+::: lean prop:cont-limit-unique
+:::
+
 A proof that $\lim_{x \to a} f(x) = L$ is a recipe that turns each $\varepsilon$ into a $\delta$. We find the recipe as for sequences: write $|f(x) - L|$ as a factor $|x - a|$ times something, and bound the something.
 
 ::: example ex:cont-limit-proofs (Limits from the definition)

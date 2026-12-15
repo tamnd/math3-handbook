@@ -28,6 +28,9 @@ A function $f : D \to \mathbb{R}$ is continuous at $a \in D$ if and only if $f(x
 The terms with $x_n = a$ have $f(x_n) = f(a)$, so they change nothing. For the other terms, use @thm:sequential-criterion with $L = f(a)$. If $a$ has no other points of $D$ near it, each sequence in $D$ that tends to $a$ is equal to $a$ from some index on, and both sides are true.
 :::
 
+::: lean cor:cont-sequential
+:::
+
 So a continuous function commutes with limits of sequences: $f(\lim x_n) = \lim f(x_n)$. The rules of @sec:cont-limit-algebra give the first continuous functions.
 
 ::: theorem thm:continuity-algebra (Sums, products and quotients of continuous functions)
