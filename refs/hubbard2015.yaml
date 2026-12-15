@@ -1,0 +1,10 @@
+key: hubbard2015
+type: book
+authors: [John H. Hubbard, Barbara Burke Hubbard]
+title: "Vector Calculus, Linear Algebra, and Differential Forms: A Unified Approach"
+edition: 5
+publisher: Matrix Editions
+year: 2015
+isbn: 978-0-9715766-8-1
+open: false
+note: Linear algebra and the calculus of several variables in one course. Chapter 1 treats the derivative as a linear map and the chain rule; Chapter 2 treats Newton's method with Kantorovich's theorem and the inverse and implicit function theorems; Chapter 3 treats Taylor polynomials, quadratic forms and critical points.

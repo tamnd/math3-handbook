@@ -1,0 +1,5 @@
+title: The chain rule
+budget: 24
+concepts: [mean-value-inequality, homogeneous-function, polar-coordinates, cylindrical-coordinates, spherical-coordinates]
+figures: [n2-chain-diagram, n2-chain-tree, n2-chain-curve, n2-mvt-segment, n2-mvt-failure, n2-polar-grid, n2-cylindrical-coordinates, n2-spherical-coordinates]
+sources: [spivak1965, rudin1976, munkres1991, hubbard2015, euler1755, jacobi1841, dieudonne1960, hadamard1906]

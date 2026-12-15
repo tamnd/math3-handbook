@@ -1,0 +1,12 @@
+key: hadamard1906
+type: article
+authors: [Jacques Hadamard]
+title: Sur les transformations ponctuelles
+journal: Bulletin de la Société Mathématique de France
+volume: 34
+year: 1906
+pages: 71-84
+doi: 10.24033/bsmf.771
+url: http://www.numdam.org/item/10.24033/bsmf.771/
+open: true
+note: In French. Studies maps of the plane and of space with a nonzero Jacobian determinant, and gives conditions under which such a map is a bijection; the source of Hadamard's global inverse function theorem.

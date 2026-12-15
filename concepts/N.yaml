@@ -1272,3 +1272,41 @@
     en: torsion
   home: N2/03-curves/05-cur-frenet
   prerequisites: [frenet-frame]
+# N2 Multivariable Calculus, Chapter 5
+- id: mean-value-inequality
+  term:
+    en: mean value inequality
+  forms:
+    en: [mean value inequalities]
+  home: N2/05-chain-rule/04-chain-mvt
+  prerequisites: [operator-norm, mean-value-theorem, convex-set]
+  mathlib: Convex.norm_image_sub_le_of_norm_fderiv_le
+- id: homogeneous-function
+  term:
+    en: homogeneous function
+  forms:
+    en: [homogeneous functions, homogeneous]
+  home: N2/05-chain-rule/05-chain-homogeneous
+  prerequisites: [function]
+- id: polar-coordinates
+  term:
+    en: polar coordinates
+  forms:
+    en: [polar coordinate]
+  home: N2/05-chain-rule/06-chain-coordinates
+  prerequisites: [euclidean-norm]
+  mathlib: polarCoord
+- id: cylindrical-coordinates
+  term:
+    en: cylindrical coordinates
+  forms:
+    en: [cylindrical coordinate]
+  home: N2/05-chain-rule/06-chain-coordinates
+  prerequisites: [polar-coordinates]
+- id: spherical-coordinates
+  term:
+    en: spherical coordinates
+  forms:
+    en: [spherical coordinate]
+  home: N2/05-chain-rule/06-chain-coordinates
+  prerequisites: [polar-coordinates]
