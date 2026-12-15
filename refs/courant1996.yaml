@@ -1,0 +1,10 @@
+key: courant1996
+type: book
+authors: [Richard Courant, Herbert Robbins]
+title: "What Is Mathematics? An Elementary Approach to Ideas and Methods"
+publisher: Oxford University Press
+edition: 2
+year: 1996
+isbn: 978-0-19-510519-3
+open: false
+note: First edition 1941; the second edition is revised by Ian Stewart. Chapter III, "Geometrical Constructions. The Algebra of Number Fields", proves that the constructible lengths are those built by the four operations and square roots, and proves the impossibility of doubling the cube and trisecting the angle at school level.

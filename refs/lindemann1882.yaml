@@ -1,0 +1,11 @@
+key: lindemann1882
+type: article
+authors: [Ferdinand Lindemann]
+title: "Über die Zahl π"
+journal: Mathematische Annalen
+volume: 20
+year: 1882
+pages: 213-225
+doi: 10.1007/BF01446522
+open: false
+note: In German. Proves that π is transcendental, that is, not a root of any polynomial with integer coefficients other than 0. So the circle cannot be squared with ruler and compasses.

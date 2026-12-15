@@ -1,0 +1,25 @@
+---
+title: Notes
+---
+
+## History
+
+Euclid's first three postulates are the rules of this chapter [@heath1908, Volume 1]. They allow us to draw a straight line from any point to any point, to extend a straight line, and to draw a circle with any centre and any radius. Proposition I.1 constructs the equilateral triangle of @prop:cns-equilateral, and it takes the meeting point of the two circles for granted, as @pit:cns-euclid-gap explains. Proposition I.2 places at a given point a segment equal to a given segment. Many readers take it to mean that Euclid's compasses close when they leave the paper, so that they cannot carry a length. Proposition I.2 shows that such compasses can still copy a segment, and after it the two kinds of compasses do the same work.
+
+The three classical problems are old. Eratosthenes, as Eutocius reports him, tells this story. An oracle told the people of Delos to double the altar of Apollo, a cube, and they could not do it. Hippocrates of Chios, in the fifth century BC, reduced the problem to finding two lengths $x$ and $y$ with $a : x = x : y = y : 2a$, and Menaechmus solved this with curves that were later called conic sections. Hippias used a special curve, the quadratrix, to trisect any angle, and the same curve was later used to square the circle. Archimedes showed that the area of a circle equals the area of a right triangle with the radius and the circumference as its legs. So squaring the circle is the same problem as constructing a length equal to the circumference. The trisection of @rem:cns-neusis is in the *Book of Lemmas*. This book survives only in Arabic, and it is given to Archimedes, but some parts of it are later. Heath tells all these stories in detail [@heath1921v1, Chapter VII].
+
+In 1637 Descartes began his *Geometry* with the arithmetic of lengths. He chose a unit, constructed the product and the quotient of two lengths with similar triangles, as in @prop:cns-fourth, and the square root with a semicircle, as in @prop:cns-root. He then wrote each problem as an equation. This is the idea of @rem:cns-only-these, and the start of the geometry with coordinates of Chapter 12.
+
+Gauss found the construction of the regular 17-gon on 30 March 1796, when he was eighteen, and he gave the theory of regular polygons in Section VII of his book on number theory [@gauss1801]. He said that a regular polygon with $n$ sides can be constructed exactly when $n$ is a power of 2 times different Fermat primes. He proved that these polygons can be constructed, but he did not publish a proof that the others cannot. Pierre Wantzel gave that proof in 1837, in the same short paper in which he proved that the cube cannot be doubled and that the angle cannot be trisected [@wantzel1837]. Squaring the circle waited until 1882, when Ferdinand von Lindemann proved that $\pi$ is not a root of a polynomial equation with whole-number coefficients [@lindemann1882]. His proof used the method that Charles Hermite had used in 1873 for the number $e$.
+
+Other sets of tools give the same points. Georg Mohr in 1672 and Lorenzo Mascheroni in 1797 showed that each point that ruler and compasses construct can also be found with compasses only. @exr:cns-compass-double is a first step. Jean-Victor Poncelet and then Jakob Steiner showed that a ruler is sufficient, if one circle and its centre are drawn at the start. A marked ruler gives more: with a neusis we can trisect an angle and construct $\sqrt[3]{2}$.
+
+## Where it goes
+
+Chapter 12 puts coordinates on the plane. A line becomes an equation of degree 1 and a circle an equation of degree 2, and the meeting points of lines and circles are found by solving these equations. This is the first half of the proof of the converse of @thm:cns-field, sketched in @rem:cns-only-these. The second half, and the proof of @thm:cns-impossible (a) and (b), need the degree of a field extension, which A5, Chapter 3 introduces. The proof that $\pi$ is transcendental uses calculus, and it is in the books on number theory.
+
+The perpendicular bisectors and the angle bisectors of @sec:cns-basic lead to the special points of a triangle in Chapter 9. The triangle construction of @prop:cns-sss-exists is the existence half of the congruence theorems of Chapter 4: SSS says that the three sides fix the triangle, and Axiom 8 says that the triangle is there.
+
+## Other books
+
+Kiselev [@kiselev2006] gives the basic constructions early and solves many construction problems with them, with an analysis, a construction, a proof and a discussion of the number of solutions. Hadamard [@hadamard2008] has a long set of hard construction problems. Jacobs [@jacobs2003] teaches the constructions with care and with many drawings. Courant and Robbins [@courant1996, Chapter III] prove the impossibility of the three problems with no more algebra than polynomials, and they also explain the constructions with compasses only. Hartshorne [@hartshorne2000] studies the axioms of Euclid and Hilbert, the axiom that two circles meet, and the field of the constructible lengths, at a university level.

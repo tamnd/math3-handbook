@@ -5461,6 +5461,22 @@
   prerequisites: [polygonal-region, congruent-figures, area]
 
 # S16 Chapter 11
+- id: constructible-length
+  term:
+    en: constructible length
+    vi: độ dài dựng được
+  forms:
+    en: [constructible lengths]
+  home: S16/11-constructions/04-cns-lengths
+  prerequisites: [ruler-compass-construction, length]
+- id: fourth-proportional
+  term:
+    en: fourth proportional
+    vi: đoạn tỉ lệ thứ tư
+  forms:
+    en: [fourth proportionals]
+  home: S16/11-constructions/04-cns-lengths
+  prerequisites: [proportion, line-segment]
 
 # S16 Chapter 12
 

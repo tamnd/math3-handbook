@@ -1,0 +1,11 @@
+key: hartshorne2000
+type: book
+authors: [Robin Hartshorne]
+title: "Geometry: Euclid and Beyond"
+publisher: Springer
+series: Undergraduate Texts in Mathematics
+year: 2000
+isbn: 978-0-387-98650-0
+doi: 10.1007/978-0-387-22676-7
+open: false
+note: Reads Euclid's Elements with Hilbert's axioms. Chapter 1 discusses Euclid's constructions and the gap in Proposition I.1; Chapter 6 treats constructions with ruler and compasses, the fields they give, and the regular polygons.
