@@ -1,0 +1,11 @@
+key: burnside1904
+type: article
+authors: [William Burnside]
+title: "On groups of order p^α q^β"
+journal: Proceedings of the London Mathematical Society
+volume: s2-1
+year: 1904
+pages: 388-392
+doi: 10.1112/plms/s2-1.1.388
+open: false
+note: Proves with group characters that every group whose order has at most two prime factors is solvable.

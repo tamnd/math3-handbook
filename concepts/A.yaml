@@ -2557,6 +2557,54 @@
     en: [refinement, refinements]
   home: A3/09-composition-series/03-jh-refinement
   prerequisites: [subnormal-series]
+- id: solvable-group
+  term:
+    en: solvable group
+    vi: nhóm giải được
+  forms:
+    en: [solvable, solvable groups]
+  home: A3/10-solvable-nilpotent/01-solv-solvable
+  prerequisites: [subnormal-series, abelian-group, quotient-group]
+  mathlib: IsSolvable
+- id: derived-series
+  term:
+    en: derived series
+    vi: dãy dẫn xuất
+  home: A3/10-solvable-nilpotent/01-solv-solvable
+  prerequisites: [commutator-subgroup]
+  mathlib: derivedSeries
+- id: nilpotent-group
+  term:
+    en: nilpotent group
+    vi: nhóm lũy linh
+  forms:
+    en: [nilpotent, nilpotent groups]
+  home: A3/10-solvable-nilpotent/04-solv-nilpotent
+  prerequisites: [center-of-group, normal-subgroup]
+  mathlib: Group.IsNilpotent
+- id: lower-central-series
+  term:
+    en: lower central series
+    vi: dãy tâm dưới
+  home: A3/10-solvable-nilpotent/04-solv-nilpotent
+  prerequisites: [commutator, nilpotent-group]
+  mathlib: lowerCentralSeries
+- id: upper-central-series
+  term:
+    en: upper central series
+    vi: dãy tâm trên
+  home: A3/10-solvable-nilpotent/04-solv-nilpotent
+  prerequisites: [center-of-group, nilpotent-group]
+  mathlib: upperCentralSeries
+- id: nilpotency-class
+  term:
+    en: nilpotency class
+    vi: lớp lũy linh
+  forms:
+    en: [class]
+  home: A3/10-solvable-nilpotent/04-solv-nilpotent
+  prerequisites: [nilpotent-group, lower-central-series]
+  mathlib: Group.nilpotencyClass
 - id: module-of-operator
   term:
     en: module of the operator
