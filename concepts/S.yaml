@@ -2752,7 +2752,7 @@
     vi: hàm số
   forms:
     en: [functions]
-  home: S17/01-functions/01-dom-machine
+  home: S17/01-function-machine/01-dom-machine
   prerequisites: []
   mathlib: Function
 - id: function-domain
@@ -2761,7 +2761,7 @@
     vi: tập xác định
   forms:
     en: [domains]
-  home: S17/01-functions/01-dom-machine
+  home: S17/01-function-machine/01-dom-machine
   prerequisites: [function-machine]
 - id: function-codomain
   term:
@@ -2769,7 +2769,7 @@
     vi: tập đích
   forms:
     en: [codomains]
-  home: S17/01-functions/01-dom-machine
+  home: S17/01-function-machine/01-dom-machine
   prerequisites: [function-machine]
 - id: function-range
   term:
@@ -2777,7 +2777,7 @@
     vi: tập giá trị
   forms:
     en: [ranges]
-  home: S17/01-functions/01-dom-machine
+  home: S17/01-function-machine/01-dom-machine
   prerequisites: [function-machine]
   mathlib: Set.range
 - id: function-value
@@ -2786,7 +2786,7 @@
     vi: giá trị của hàm số
   forms:
     en: [value of f, values of a function]
-  home: S17/01-functions/02-dom-notation
+  home: S17/01-function-machine/02-dom-notation
   prerequisites: [function-machine]
 - id: function-graph
   term:
@@ -2794,13 +2794,13 @@
     vi: đồ thị của hàm số
   forms:
     en: [graphs of functions]
-  home: S17/01-functions/03-dom-graph
+  home: S17/01-function-machine/03-dom-graph
   prerequisites: [function-machine]
 - id: vertical-line-test
   term:
     en: vertical line test
     vi: phép thử đường thẳng đứng
-  home: S17/01-functions/03-dom-graph
+  home: S17/01-function-machine/03-dom-graph
   prerequisites: [function-graph]
 - id: interval-of-numbers
   term:
@@ -2808,7 +2808,7 @@
     vi: khoảng
   forms:
     en: [intervals]
-  home: S17/01-functions/04-dom-domain
+  home: S17/01-function-machine/04-dom-domain
   prerequisites: []
 - id: natural-domain
   term:
@@ -2816,7 +2816,7 @@
     vi: tập xác định tự nhiên
   forms:
     en: [natural domains]
-  home: S17/01-functions/04-dom-domain
+  home: S17/01-function-machine/04-dom-domain
   prerequisites: [function-domain]
 - id: vertical-shift
   term:

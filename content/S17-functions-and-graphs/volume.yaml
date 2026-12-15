@@ -7,7 +7,7 @@ budget: 340
 prerequisites: [S15]
 lean_lib: S17
 chapters:
-  - 01-functions
+  - 01-function-machine
   - 02-moving-graphs
   - 03-symmetry
   - 04-absolute-value

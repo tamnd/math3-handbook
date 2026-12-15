@@ -1,0 +1,5 @@
+title: "A function is a machine: domain and range"
+budget: 27
+concepts: [function-machine, function-domain, function-codomain, function-range, function-value, function-graph, vertical-line-test, interval-of-numbers, natural-domain]
+figures: [s17-dom-opening, s17-dom-temperature, s17-dom-arrows, s17-dom-height, s17-dom-secant, s17-dom-vlt, s17-dom-read, s17-dom-intervals, s17-dom-natural, s17-dom-range]
+sources: [oconnor2005fn, euler1748, kleiner1989, gelfand1990b, rusczyk2008, kodaira1996]
