@@ -1265,6 +1265,7 @@ symbols:
   - latex: '\rho(.)'
     meaning: the correlation coefficient of X and Y
     concept: correlation
+    volume: P1
   # P1 Probability, Chapter 10
   - latex: '\xrightarrow{\mathbb{P}}'
     meaning: the sequence converges in probability
