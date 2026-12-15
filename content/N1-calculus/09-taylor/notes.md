@@ -12,7 +12,7 @@ The proof in @exr:tay-e-irrational that $e$ is irrational is usually attributed 
 
 ## Where it goes
 
-Chapter 13 uses the remainder to bound the error of numerical methods: the trapezoid rule and Simpson's rule, and Newton's method. Chapter 15 studies the Taylor series as a power series, with its radius of convergence, and proves that power series are smooth inside the interval of convergence. Chapter 16 proves the facts about $\exp$, $\sin$ and $\cos$ that the examples of this chapter use, and gets their series from @ex:tay-exp-remainder. In several variables the second derivative test uses the matrix of second derivatives, and the bump functions of @exr:tay-bump are a basic tool of analysis on manifolds.
+Chapter 13 uses the remainder to bound the error of numerical methods: the trapezoid rule and Simpson's rule, and Newton's method. Chapter 15 studies the Taylor series as a power series, with its radius of convergence, and gives conditions under which a smooth function is the sum of its Taylor series. Chapter 16 proves the facts about $\exp$, $\sin$ and $\cos$ that the examples of this chapter use. In several variables the second derivative test uses the matrix of second derivatives, and the bump functions of @exr:tay-bump are a basic tool of analysis on manifolds.
 
 ## Other books
 

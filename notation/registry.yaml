@@ -856,23 +856,6 @@ symbols:
     meaning: the change G(b) - G(a) of a function G, usually an antiderivative, from a to b
     concept: antiderivative
     volume: N1
-  # N1 Calculus, Chapter 9
-  - latex: 'T_{.}'
-    meaning: the Taylor polynomial of degree n of f at a point a, as T_n, T_n f or T_{n,a} f
-    concept: taylor-polynomial
-    volume: N1
-  - latex: 'R_{.}'
-    meaning: the Taylor remainder f - T_n of order n, as R_n
-    concept: taylor-remainder
-    volume: N1
-  - latex: 'o(.)'
-    meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
-    concept: little-o-at-point
-    volume: N1
-  - latex: 'O(.)'
-    meaning: a function that is at most a constant times g near a point, as f(x) = O(g(x)) for x \to a
-    concept: little-o-at-point
-    volume: N1
   # D1 Discrete Mathematics, Chapter 1
   - latex: '[n]'
     meaning: the set {1, 2, ..., n} of the first n positive integers
@@ -982,6 +965,23 @@ symbols:
   - latex: 'S_{.}(.)'
     meaning: Simpson's rule with n panels for the integral of f, n even, as S_n(f)
     concept: simpson-rule
+    volume: N1
+  # N1 Calculus, Chapter 9
+  - latex: 'T_{.}'
+    meaning: the Taylor polynomial of degree n of f at a point a, as T_n, T_n f or T_{n,a} f
+    concept: taylor-polynomial
+    volume: N1
+  - latex: 'R_{.}'
+    meaning: the Taylor remainder f - T_n of order n, as R_n
+    concept: taylor-remainder
+    volume: N1
+  - latex: 'o(.)'
+    meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
+    concept: little-o-at-point
+    volume: N1
+  - latex: 'O(.)'
+    meaning: a function that is at most a constant times g near a point, as f(x) = O(g(x)) for x \to a
+    concept: little-o-at-point
     volume: N1
   # P1 Probability, Chapter 3
   - latex: '\mu_X'
