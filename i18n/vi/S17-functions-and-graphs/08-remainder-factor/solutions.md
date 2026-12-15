@@ -159,5 +159,5 @@ Theo @exr:rft-interpolate-line (a), đa thức duy nhất có bậc nhiều nh�
 
 (b) Tổng là $1 + 2 - 3 + 4 = 4$. Các tích của hai nghiệm cho $2 - 3 + 4 - 6 + 8 - 12 = -7$. Các tích của ba nghiệm cho $-6 + 8 - 12 - 24 = -34$. Tích của cả bốn nghiệm là $-24$. Đó là 4, $-7$, $-34$ và $-24$. Các hệ số của $x^3$, $x^2$, $x$ và 1 là các số này với các dấu $-, +, -, +$ đứng trước.
 
-(c) Khai triển $(x - a)(x - b)(x - c)(x - d)$. Mỗi hạng tử chọn $x$ hoặc số đối của một nghiệm từ mỗi nhân tử. Các hạng tử chứa $x^3$ chọn một nghiệm, nên hệ số của $x^3$ là $-(a + b + c + d)$. Tương tự, hệ số của $x^2$ là tổng các tích của hai nghiệm. Hệ số của $x$ là số đối của tổng các tích của ba nghiệm, và hệ số tự do là $abcd$. Đây là quy luật ở (b), và @thm:vieta-formulas của S15 là trường hợp bậc 2 của nó.
+(c) Khai triển $(x - a)(x - b)(x - c)(x - d)$. Mỗi hạng tử chọn $x$ hoặc số đối của một nghiệm từ mỗi nhân tử. Các hạng tử chứa $x^3$ chọn một nghiệm, nên hệ số của $x^3$ là $-(a + b + c + d)$. Tương tự, hệ số của $x^2$ là tổng các tích của hai nghiệm. Hệ số của $x$ là số đối của tổng các tích của ba nghiệm, và hạng tử tự do là $abcd$. Đây là quy luật ở (b), và @thm:vieta-formulas của S15 là trường hợp bậc 2 của nó.
 :::

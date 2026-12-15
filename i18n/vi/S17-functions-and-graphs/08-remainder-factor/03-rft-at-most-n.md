@@ -53,7 +53,7 @@ Cho $p$ là một đa thức bậc $n \ge 1$ và $c$ là một số. Khi đó đ
 :::
 
 ::: proof
-Đa thức $p(x) - c$ chỉ khác $p$ ở hệ số tự do. Vì $n \ge 1$, hệ số tự do không phải là hạng tử cao nhất, nên $p(x) - c$ có cùng bậc $n$ và khác 0. Đường thẳng cắt đồ thị tại các điểm $(x, c)$ với $p(x) = c$, tức là tại các nghiệm của $p(x) - c$. Theo @thm:rft-at-most-n, có nhiều nhất $n$ điểm như vậy.
+Đa thức $p(x) - c$ chỉ khác $p$ ở hạng tử tự do. Vì $n \ge 1$, hạng tử tự do không phải là hạng tử cao nhất, nên $p(x) - c$ có cùng bậc $n$ và khác 0. Đường thẳng cắt đồ thị tại các điểm $(x, c)$ với $p(x) = c$, tức là tại các nghiệm của $p(x) - c$. Theo @thm:rft-at-most-n, có nhiều nhất $n$ điểm như vậy.
 :::
 
 ::: example ex:rft-horizontal

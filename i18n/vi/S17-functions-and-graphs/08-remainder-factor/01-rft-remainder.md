@@ -41,7 +41,7 @@ Chứng minh này không cho ta biết thương $q$. Để có thương, ta vẫ
 
 (c) Dư của $2x^3 - 5x^2 + x - 4$ khi chia cho $x - 3$ là $p(3) = 54 - 45 + 3 - 4 = 8$, như trong sơ đồ Horner.
 
-(d) Dư của $x^3 - 4x^2 + x + 6$ khi chia cho $x$ là $p(0) = 6$, hệ số tự do. Tổng quát, dư của một đa thức khi chia cho $x$ là hệ số tự do của nó.
+(d) Dư của $x^3 - 4x^2 + x + 6$ khi chia cho $x$ là $p(0) = 6$, hạng tử tự do. Tổng quát, dư của một đa thức khi chia cho $x$ là hạng tử tự do của nó.
 :::
 
 ## Chia cho $ax - b$
