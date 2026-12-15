@@ -2325,3 +2325,20 @@ symbols:
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
     volume: D11
+  # F2 Logic, Chapter 3
+  - latex: '. \vdash .'
+    meaning: the formula on the right is derivable by natural deduction from the set on the left
+    concept: derivable-formula
+    volume: F2
+  - latex: '\vdash .'
+    meaning: the formula is derivable by natural deduction with no open assumptions
+    concept: derivable-formula
+    volume: F2
+  - latex: '. \vdash_{\mathrm{i}} .'
+    meaning: derivable by natural deduction without the rule RAA, in intuitionistic logic
+    concept: intuitionistic-logic
+    volume: F2
+  - latex: '. \vdash_{\mathrm{H}} .'
+    meaning: derivable in the Hilbert system with the axiom schemes H1, H2, H3 and modus ponens
+    concept: hilbert-system
+    volume: F2

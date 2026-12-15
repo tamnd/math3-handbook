@@ -1,0 +1,5 @@
+title: Natural deduction for propositional logic
+budget: 34
+concepts: [natural-deduction, inference-rule, formal-derivation, discharged-assumption, derivable-formula, introduction-rule, elimination-rule, reductio-ad-absurdum, intuitionistic-logic, hilbert-system, deduction-theorem]
+figures: [f2-pnd-opening, f2-pnd-rule-chart, f2-pnd-discharge, f2-pnd-or-elim, f2-pnd-raa, f2-pnd-cut, f2-pnd-fitch, f2-pnd-hilbert, f2-pnd-checker]
+sources: [gentzen1935, frege1879, vandalen2013, enderton2001, howard1980]

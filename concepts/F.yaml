@@ -1672,3 +1672,84 @@
     en: [decidable proposition, decidable propositions]
   home: F4/04-structures-and-classes/07-cls-decidable
   prerequisites: [type-class, proposition-type]
+# F2 Chapter 3 Natural deduction for propositional logic
+- id: natural-deduction
+  term:
+    en: natural deduction
+    vi: suy diễn tự nhiên
+  home: F2/03-propositional-deduction/02-pnd-trees
+  prerequisites: [propositional-formula, proof]
+- id: inference-rule
+  term:
+    en: inference rule
+    vi: quy tắc suy luận
+  forms:
+    en: [inference rules]
+  home: F2/03-propositional-deduction/02-pnd-trees
+  prerequisites: [propositional-formula]
+- id: formal-derivation
+  term:
+    en: derivation
+    vi: phép suy dẫn
+  forms:
+    en: [derivations]
+  home: F2/03-propositional-deduction/02-pnd-trees
+  prerequisites: [inference-rule, formula-tree]
+- id: discharged-assumption
+  term:
+    en: discharged
+    vi: được rút bỏ
+  forms:
+    en: [discharged assumption, discharged assumptions]
+  home: F2/03-propositional-deduction/02-pnd-trees
+  prerequisites: [formal-derivation]
+- id: derivable-formula
+  term:
+    en: derivable
+    vi: suy dẫn được
+  forms:
+    en: [derivable formula]
+  home: F2/03-propositional-deduction/02-pnd-trees
+  prerequisites: [formal-derivation, discharged-assumption]
+- id: introduction-rule
+  term:
+    en: introduction rule
+    vi: quy tắc đưa vào
+  forms:
+    en: [introduction rules]
+  home: F2/03-propositional-deduction/03-pnd-and-implies
+  prerequisites: [inference-rule, connective]
+- id: elimination-rule
+  term:
+    en: elimination rule
+    vi: quy tắc loại bỏ
+  forms:
+    en: [elimination rules]
+  home: F2/03-propositional-deduction/03-pnd-and-implies
+  prerequisites: [inference-rule, connective]
+- id: reductio-ad-absurdum
+  term:
+    en: reductio ad absurdum
+    vi: quy về vô lý
+  home: F2/03-propositional-deduction/05-pnd-classical
+  prerequisites: [proof-by-contradiction, formal-derivation]
+- id: intuitionistic-logic
+  term:
+    en: intuitionistic logic
+    vi: logic trực giác
+  home: F2/03-propositional-deduction/05-pnd-classical
+  prerequisites: [natural-deduction, reductio-ad-absurdum]
+- id: hilbert-system
+  term:
+    en: Hilbert system
+    vi: hệ Hilbert
+  forms:
+    en: [Hilbert systems]
+  home: F2/03-propositional-deduction/07-pnd-hilbert
+  prerequisites: [axiom, modus-ponens, derivable-formula]
+- id: deduction-theorem
+  term:
+    en: deduction theorem
+    vi: định lý suy diễn
+  home: F2/03-propositional-deduction/07-pnd-hilbert
+  prerequisites: [hilbert-system, implication]
