@@ -1243,6 +1243,19 @@
     en: [hundredths]
   home: S6/01-tenths-and-hundredths/02-hundredths
   prerequisites: [tenth, fraction]
+# Chapter 8
+- id: metric-system
+  term:
+    en: metric system
+    vi: hệ mét
+    zh-CN: 公制
+    ja: メートル法
+  reading:
+    ja: めーとるほう
+  forms:
+    en: [metric systems]
+  home: S6/08-metric-system/01-metric-tens
+  prerequisites: [unit, measure, place-value, decimal]
 
 # S9 Ratio and Rate
 # Chapter 1
