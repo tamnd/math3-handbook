@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="263.27pt" height="73.72pt" viewBox="0 0 263.27 73.72">
 <!-- figure s14-elm-boat from figs/S14/s14-elm-boat.py, function river; fig:elm-boat -->
-<metadata id="m3-figure">{"name": "s14-elm-boat", "source": "figs/S14/s14-elm-boat.py", "function": "river", "labels": ["fig:elm-boat"], "sha256": "6617d9b019b0fbb32492f5678b58d5bb56bc44ddc1a9a31712749610782dfdc4", "alt": "A river drawn as a long band, with small arrows to the right in the water for the current c. A boat in the upper half moves to the right, with a long arrow labelled b + c, downstream. A boat in the lower half moves to the left, with a shorter arrow labelled b - c, upstream."}</metadata>
+<metadata id="m3-figure">{"name": "s14-elm-boat", "source": "figs/S14/s14-elm-boat.py", "function": "river", "labels": ["fig:elm-boat"], "sha256": "8e36f8aba1fb747ca5f45e2652902823ef16849bdc11d31422a01349ac5df028", "alt": "A river drawn as a long band, with small arrows to the right in the water for the current c. A boat in the upper half moves to the right, with a long arrow labelled b + c, downstream. A boat in the lower half moves to the left, with a shorter arrow labelled b - c, upstream."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="187.69pt" height="56.53pt" viewBox="0 0 187.69 56.53">
 <!-- figure s14-elm-opening from figs/S14/s14-elm-opening.py, function opening; fig:elm-opening -->
-<metadata id="m3-figure">{"name": "s14-elm-opening", "source": "figs/S14/s14-elm-opening.py", "function": "opening", "labels": ["fig:elm-opening"], "sha256": "22ba1eee7786d9f42480d262e1a6f918354bbcd0d384146cf30ee0681d64fe9a", "alt": "A sum written in columns. The first row is x + y = 10. The second row is + x - y = 4. The terms y and -y are struck through. Under a rule, the third row is 2x = 14. A note on the right says y + (-y) = 0."}</metadata>
+<metadata id="m3-figure">{"name": "s14-elm-opening", "source": "figs/S14/s14-elm-opening.py", "function": "opening", "labels": ["fig:elm-opening"], "sha256": "2dfbe92a180b486d354f75b3d99cb9516c01ca9046f16e67707e73fe9848b242", "alt": "A sum written in columns. The first row is x + y = 10. The second row is + x - y = 4. The terms y and -y are struck through. Under a rule, the third row is 2x = 14. A note on the right says y + (-y) = 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

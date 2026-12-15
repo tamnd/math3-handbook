@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.38pt" height="143.28pt" viewBox="0 0 339.38 143.28">
 <!-- figure s14-fn-arrows from figs/S14/s14-fn-arrows.py, function arrows; fig:fn-arrows -->
-<metadata id="m3-figure">{"name": "s14-fn-arrows", "source": "figs/S14/s14-fn-arrows.py", "function": "arrows", "labels": ["fig:fn-arrows"], "sha256": "6a34c39f708044e7efbc9f3a5881717bf884391d7d54d29257a5476c57b6fb59", "alt": "Two arrow diagrams. (a) Inputs -2, -1, 1, 2 on the left and outputs 1 and 4 on the right. Arrows: -2 to 4, -1 to 1, 1 to 1, 2 to 4. (b) Inputs 1 and 4 on the left and outputs -2, -1, 1, 2 on the right. Arrows: 1 to 1 and to -1, 4 to 2 and to -2."}</metadata>
+<metadata id="m3-figure">{"name": "s14-fn-arrows", "source": "figs/S14/s14-fn-arrows.py", "function": "arrows", "labels": ["fig:fn-arrows"], "sha256": "64f676f5bfedbbf72a0b9a84591c022a080db796f3bb06dcfae92a5518c375e8", "alt": "Two arrow diagrams. (a) Inputs -2, -1, 1, 2 on the left and outputs 1 and 4 on the right. Arrows: -2 to 4, -1 to 1, 1 to 1, 2 to 4. (b) Inputs 1 and 4 on the left and outputs -2, -1, 1, 2 on the right. Arrows: 1 to 1 and to -1, 4 to 2 and to -2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
