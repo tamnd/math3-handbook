@@ -5,7 +5,7 @@ title: The twelvefold way completed
 Chapter 2 sorted the ways to put $k$ balls into $n$ boxes by three questions (@fig:twelvefold-way). Are the balls different? Are the boxes different? May a box hold any number of balls, at most one, or at least one? It proved eight of the twelve counts. Chapter 5 found the surjections, and four cells waited for this chapter: the cells with identical boxes, in the columns "any" and "at least one". @fig:ptn-counting-table gives the complete table.
 
 ::: figure fig:ptn-counting-table {fig=d1-counting-table width=1.0}
-The twelvefold way, complete: the number of ways to put $k$ balls into $n$ boxes. D means different and I means identical, first for the balls and then for the boxes. Each cell names the chapter that proves it, and the four cells of this chapter are shaded. Here $p_{\le n}(k)$ is the number of partitions of $k$ into at most $n$ parts.
+The twelvefold way, complete: the number of ways to put $k$ balls into $n$ boxes. D means different and I means identical, first for the balls and then for the boxes. Each cell names the chapter that proves it, and the four cells of this chapter are shaded. Here $p_{\le n}(k)$ is the number of partitions of $k$ into parts at most $n$, which is also the number of partitions of $k$ into at most $n$ parts.
 :::
 
 ## The four new cells

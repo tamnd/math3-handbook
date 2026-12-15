@@ -37,7 +37,7 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:ptn-small-stirling
-1. Into two blocks: $1 \mid 234$, $2 \mid 134$, $3 \mid 124$, $4 \mid 123$, $12 \mid 34$, $13 \mid 24$ and $14 \mid 23$. Into three blocks: $12 \mid 3 \mid 4$, $13 \mid 2 \mid 4$, $14 \mid 2 \mid 3$, $23 \mid 1 \mid 4$, $24 \mid 1 \mid 3$ and $34 \mid 1 \mid 2$. In each case one block has two elements, and we choose it in $\binom{4}{2} = 6$ ways.
+1. Into two blocks: $1 \mid 234$, $134 \mid 2$, $124 \mid 3$, $123 \mid 4$, $12 \mid 34$, $13 \mid 24$ and $14 \mid 23$. Into three blocks: $12 \mid 3 \mid 4$, $13 \mid 2 \mid 4$, $14 \mid 2 \mid 3$, $1 \mid 23 \mid 4$, $1 \mid 24 \mid 3$ and $1 \mid 2 \mid 34$. Each partition into three blocks has one block of two elements, and we choose it in $\binom{4}{2} = 6$ ways.
 2. From row 7, which is $1, 63, 301, 350, 140, 21, 1$, @eq:ptn-second-rule gives $S(8, 2) = 2 \cdot 63 + 1 = 127$, $S(8, 3) = 3 \cdot 301 + 63 = 966$, $S(8, 4) = 4 \cdot 350 + 301 = 1701$, $S(8, 5) = 5 \cdot 140 + 350 = 1050$, $S(8, 6) = 6 \cdot 21 + 140 = 266$, $S(8, 7) = 7 + 21 = 28$ and $S(8, 1) = S(8, 8) = 1$. The sum is $1 + 127 + 966 + 1701 + 1050 + 266 + 28 + 1 = 4140$.
 :::
 
@@ -70,7 +70,7 @@ The coefficient of $x^{\underline{k}}$ is $S(n - 1, k - 1) + k \, S(n - 1, k)$, 
 
 ::: solution exr:ptn-one-cycle
 1. By @eq:ptn-first-rule, $c(n, 1) = (n - 1) \, c(n - 1, 1) + c(n - 1, 0)$, and $c(n - 1, 0) = 0$ for $n \ge 2$. With $c(1, 1) = 1$, induction gives $c(n, 1) = (n - 1)!$. To count directly, write the one cycle in the standard form $(1 \; a_2 \; \cdots \; a_n)$. The elements $a_2, \dots, a_n$ are any order of $2, \dots, n$, so there are $(n - 1)!$ cycles.
-2. A permutation with $n - 1$ cycles has one cycle of length 2 and $n - 2$ fixed points. It is fixed by the two elements of its 2-cycle, so there are $\binom{n}{2}$. In the same way a partition into $n - 1$ blocks has one block of two elements and $n - 2$ blocks of one, so $S(n, n - 1) = \binom{n}{2}$.
+2. A permutation with $n - 1$ cycles has one cycle of length 2 and $n - 2$ fixed points. It is determined by the two elements of its 2-cycle, so there are $\binom{n}{2}$. In the same way a partition into $n - 1$ blocks has one block of two elements and $n - 2$ blocks of one, so $S(n, n - 1) = \binom{n}{2}$.
 3. A permutation with $n - 2$ cycles has its cycle lengths add up to $n$, so it has one 3-cycle or two 2-cycles, and fixed points elsewhere. One 3-cycle: choose its 3 elements and one of the $2! = 2$ cyclic orders, which gives $2\binom{n}{3}$. Two 2-cycles: choose 4 elements and one of the 3 ways to pair them, which gives $3\binom{n}{4}$.
 :::
 
