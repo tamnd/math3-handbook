@@ -1026,6 +1026,16 @@
   home: S3/03-tables-of-2-5-10/01-table-of-two
   prerequisites: [multiplication, product, skip-counting]
 
+# Chapter 4
+- id: factor
+  term:
+    en: factor
+    vi: thừa số
+  forms:
+    en: [factors]
+  home: S3/04-turn-around/02-name-the-factors
+  prerequisites: [multiplication, product]
+
 # S5 Fractions
 - id: equal-parts
   term:
