@@ -30,7 +30,7 @@ If $A$ tells us nothing about $B$, then "$A$ did not happen" should tell us noth
 For three events $A$, $B$, $C$ we could ask that each pair be independent. That is not enough for most uses, as we see in a moment. We ask for the product rule for each finite subfamily.
 
 ::: definition def:mutually-independent (Mutually independent events)
-A family $(A_i)_{i \in I}$ of events is **mutually independent** when for every finite set $J \subseteq I$ of indices
+A family $(A_i)_{i \in I}$ of events is **mutually independent** when for every finite nonempty set $J \subseteq I$ of indices
 $$\mathbb{P}\Big(\bigcap_{j \in J} A_j\Big) = \prod_{j \in J} \mathbb{P}(A_j).$$
 The family is **pairwise independent** when $A_i$ and $A_j$ are independent for all $i \ne j$ in $I$.
 :::

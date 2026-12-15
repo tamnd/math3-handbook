@@ -36,7 +36,7 @@ All the rules of @sec:ps-rules and @sec:ps-continuity hold for the uniform proba
 Let $\mathbb{P}$ be the uniform probability on $[0, 1]$.
 
 1. $\mathbb{P}(\{x\}) = 0$ for each $x \in [0, 1]$.
-2. Open, half-open and closed intervals with the same ends have the same probability $d - c$.
+2. For $0 \le c \le d \le 1$, the intervals $(c, d)$, $[c, d)$, $(c, d]$ and $[c, d]$ all have the probability $d - c$.
 3. Each countable set $C \subseteq [0, 1]$ has $\mathbb{P}(C) = 0$. In particular, $\mathbb{P}(\mathbb{Q} \cap [0, 1]) = 0$.
 4. The probability of a union of finitely or countably many pairwise disjoint intervals is the sum of their lengths.
 :::
@@ -60,10 +60,10 @@ A non-example: there is no uniform probability on all of $\mathbb{R}$. Suppose t
 
 ## Buffon's needle
 
-In 1777 Georges-Louis Leclerc, Comte de Buffon, asked a question about a needle [@buffon1777]. A floor has parallel lines at the distance $d$ apart. A needle of length $\ell \le d$ falls on the floor at random. What is the chance that it crosses a line? @fig:ps-buffon (a) shows some needles; those in the accent cross a line.
+In 1777 Georges-Louis Leclerc, Comte de Buffon, asked a question about a needle [@buffon1777]. A floor has parallel lines at the distance $d$ apart. A needle of length $\ell \le d$ falls on the floor at random. What is the chance that it crosses a line? @fig:ps-buffon (a) shows some needles; the needles in the accent colour cross a line.
 
 ::: figure fig:ps-buffon {fig=p1-geometric-probability width=1.0}
-Buffon's needle with $d = 2$ and $\ell = 1$. (a) Needles dropped on lines at the distance $d$; the needles in the accent cross a line. (b) A needle as a point $(\theta, x)$ of the rectangle $[0, \frac{\pi}{2}] \times [0, \frac{d}{2}]$; it crosses a line exactly when the point lies in the shaded region below the curve $x = \frac{\ell}{2} \sin\theta$.
+Buffon's needle with $d = 2$ and $\ell = 1$. (a) Needles dropped on lines at the distance $d$; the needles in the accent colour cross a line. (b) A needle as a point $(\theta, x)$ of the rectangle $[0, \frac{\pi}{2}] \times [0, \frac{d}{2}]$; it crosses a line exactly when the point lies in the shaded region below the curve $x = \frac{\ell}{2} \sin\theta$.
 :::
 
 We build the model in three steps, as in a worked example.

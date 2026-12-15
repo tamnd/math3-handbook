@@ -97,7 +97,7 @@ A manager interviews $n$ candidates for one job, in a random order with all $n!$
 Let $E_1, E_2, \dots$ be mutually independent events. Let $I_1, I_2, \dots$ be finite sets of indices, pairwise disjoint, and put $F_k = \bigcap_{i \in I_k} E_i$.
 
 1. Prove that the events $F_1, F_2, \dots$ are mutually independent.
-2. Use part 1 to complete the argument of @ex:cp-monkey. Take for $E_i$ the event "key $i$ is the letter that MATH needs at place $i$ of its block".
+2. Use part 1 to complete the argument of @ex:cp-monkey. Take for $E_i$ the event "keystroke $i$ is the letter that MATH needs at its place in its block". Keystroke $i$ is at the place $i - 4(k - 1)$ of block $k$.
 3. Show that part 1 can fail when two of the sets $I_k$ meet.
 :::
 

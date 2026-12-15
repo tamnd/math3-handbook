@@ -24,7 +24,7 @@ Now change the rules. Suppose the host does not know where the car is and opens 
 
 ## The two children {#sec:cp-two-children}
 
-A family has two children. Model the children by the four orders $\mathrm{BB}, \mathrm{BG}, \mathrm{GB}, \mathrm{GG}$ (older child first), each with probability $1/4$. This is close to the real numbers, and it ignores twins.
+A family has two children. Write B for a boy and G for a girl. Model the children by the four orders $\mathrm{BB}, \mathrm{BG}, \mathrm{GB}, \mathrm{GG}$ (older child first), each with probability $1/4$. This is close to the real numbers, and it ignores twins.
 
 ::: example ex:cp-two-children (Three answers to one question)
 1. You learn that at least one child is a boy. The event is $\{\mathrm{BB}, \mathrm{BG}, \mathrm{GB}\}$, and $\mathbb{P}(\mathrm{BB} \mid \text{at least one boy}) = (1/4)/(3/4) = 1/3$.

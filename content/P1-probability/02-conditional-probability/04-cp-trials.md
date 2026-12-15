@@ -37,7 +37,7 @@ $$\mathbb{P}(\text{no head ever}) = \lim_{n \to \infty} (1 - p)^n = 0.$$
 ::: example ex:cp-taking-turns (Taking turns)
 Ann and Ben take turns to toss a coin with $\mathbb{P}(\text{head}) = p$. Ann tosses first, and the first person to toss a head wins. Ann wins when the first head comes at an odd toss, so
 $$\mathbb{P}(\text{Ann wins}) = \sum_{j=0}^{\infty} \mathbb{P}(W_{2j+1}) = \sum_{j=0}^{\infty} (1-p)^{2j} p = \frac{p}{1 - (1 - p)^2} = \frac{1}{2 - p}.$$
-For a fair coin Ann wins with probability $2/3$. To go first is a large advantage. As $p$ falls toward $0$, the game lasts longer and the advantage shrinks toward $1/2$.
+For a fair coin Ann wins with probability $2/3$. To go first is a large advantage. As $p$ falls toward $0$, the game lasts longer, Ann's chance of winning falls toward $1/2$, and the advantage of going first goes to 0.
 :::
 
 ## Other trials {#sec:cp-other-trials}

@@ -52,8 +52,8 @@ Step 2: identify the limit event. The intersection $\bigcap_n C_n$ is "no six in
 Step 3: compute and pass to the limit. $\mathbb{P}(C_n) = (5/6)^n$, so the probability is $\lim (5/6)^n = 0$.
 :::
 
-::: pitfall pit:ps-continuity-needs-finite (Continuity from above needs finite measure)
-The proof of part 2 uses $\mathbb{P}(\Omega) = 1$ through the complement rule. For a measure of total mass $\infty$ it fails. Let $\mu(A)$ be the number of elements of $A \subseteq \mathbb{N}$, the counting measure, which is countably additive. The sets $A_n = \{n, n + 1, n + 2, \ldots\}$ decrease to $\varnothing$, but $\mu(A_n) = \infty$ for all $n$, and $\mu(\varnothing) = 0$. Also, the theorem needs monotone events: for events that go up and down, $\mathbb{P}(A_n)$ need not converge.
+::: pitfall pit:ps-continuity-needs-finite (Continuity from above needs finite total mass)
+The proof of part 2 uses $\mathbb{P}(\Omega) = 1$ through the complement rule. For a countably additive set function with the value $\infty$ on $\Omega$, it fails. Let $\mu(A)$ be the number of elements of $A \subseteq \mathbb{N}$. This function is countably additive, but $\mu(\mathbb{N}) = \infty$. The sets $A_n = \{n, n + 1, n + 2, \ldots\}$ decrease to $\varnothing$, but $\mu(A_n) = \infty$ for all $n$, and $\mu(\varnothing) = 0$. Also, the theorem needs monotone events: for events that go up and down, $\mathbb{P}(A_n)$ need not converge.
 :::
 
 Continuity is in fact equivalent to countable additivity, once finite additivity holds. @exr:ps-continuity-full asks you to prove this. So the axiom of countable additivity is the same as the statement "probability is continuous", which is often the easier form to believe.

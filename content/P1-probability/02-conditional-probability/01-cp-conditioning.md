@@ -63,6 +63,6 @@ $\mathbb{P}(A \mid B)$ and $\mathbb{P}(B \mid A)$ are different numbers. In @ex:
 
 ::: check chk:cp-conditioning
 1. Two fair dice are thrown. Find the probability that both show the same number, given that the sum is 8.
-2. A family has two children, and each of the four orders $\mathrm{BB}, \mathrm{BG}, \mathrm{GB}, \mathrm{GG}$ has probability $1/4$. Find the probability that both are girls, given that the first child is a girl.
+2. A family has two children. Write B for a boy and G for a girl, older child first. Each of the four orders $\mathrm{BB}, \mathrm{BG}, \mathrm{GB}, \mathrm{GG}$ has probability $1/4$. Find the probability that both are girls, given that the first child is a girl.
 3. Explain with @thm:conditional-is-probability why $\mathbb{P}(A \mid B) \le 1$ for every event $A$.
 :::

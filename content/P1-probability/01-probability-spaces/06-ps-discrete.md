@@ -6,7 +6,7 @@ The coin tossed until the first head gave the weights $2^{-n}$ on $\Omega = \{1,
 
 ## Sums over countable sets
 
-On a countable set there is no first or last element in general, so we must first say what $\sum_{\omega \in A} p(\omega)$ means when $A$ is infinite. For nonnegative terms, the order does not matter, and we can use finite sums.
+A countable set has no natural order in general, so a sum over it is not a series with a given order. We must first say what $\sum_{\omega \in A} p(\omega)$ means when $A$ is infinite. For nonnegative terms, the order does not matter, and we can use finite sums.
 
 For $p : \Omega \to [0, \infty)$ and $A \subseteq \Omega$, define
 $$ \sum_{\omega \in A} p(\omega) = \sup \left\{ \sum_{\omega \in E} p(\omega) : E \subseteq A, \ E \text{ finite} \right\} , $$

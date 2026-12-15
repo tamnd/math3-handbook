@@ -152,8 +152,8 @@ With $n = 100$ and $10^6$ orders for each $r$, the estimates for $r = 10, 20, \d
 
 ::: hint exr:cp-blocks
 1. Take finitely many indices $k_1 < \dots < k_m$. The intersection $F_{k_1} \cap \dots \cap F_{k_m}$ is the intersection of the $E_i$ for $i$ in the union of the sets $I_{k_j}$. The union is disjoint, so the product rule for the $E_i$ splits into one product for each $k_j$, and each of these is $\mathbb{P}(F_{k_j})$.
-2. The events $\{\text{key } i = c\}$ for different keys are mutually independent by the model. Each $A_k$ is $F_k$ for the block $I_k = \{4k - 3, \dots, 4k\}$.
-3. Toss two fair coins and take $I_1 = \{1\}$ and $I_2 = \{1, 2\}$. Then $F_2 \subseteq F_1$, and $\mathbb{P}(F_1 \cap F_2) = 1/4 \ne 1/8$.
+2. The events $\{\text{keystroke } i = c\}$ for different keystrokes are mutually independent by the model. Each $A_k$ is $F_k$ for the block $I_k = \{4k - 3, \dots, 4k\}$.
+3. Toss two fair coins, let $E_i$ be "coin $i$ shows a head", and take $I_1 = \{1\}$ and $I_2 = \{1, 2\}$. Then $F_2 \subseteq F_1$, and $\mathbb{P}(F_1 \cap F_2) = 1/4 \ne 1/8$.
 :::
 
 ::: hint exr:cp-runs

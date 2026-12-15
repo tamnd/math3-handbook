@@ -70,7 +70,7 @@ The series diverges, so its partial sums from $m$ to $N$ tend to $\infty$ as $N 
 In the second game the tosses are independent and $\sum 1/n = \infty$, so with probability 1 infinitely many heads come. The two lemmas together give a sharp rule for independent events: infinitely many happen with probability $0$ or $1$, according as $\sum \mathbb{P}(A_n)$ is finite or infinite.
 
 ::: example ex:cp-monkey (A monkey at a keyboard)
-A monkey types forever on a keyboard with 26 keys, each key with probability $1/26$ and independently of the other keys. Does the word MATH appear in the text, and how often?
+A monkey types forever on a keyboard with 26 keys. Each keystroke hits each key with probability $1/26$, independently of the other keystrokes. Does the word MATH appear in the text, and how often?
 
 Cut the text into blocks of four letters: letters 1 to 4, letters 5 to 8, and so on. Let $A_k$ be "block $k$ spells MATH". The blocks use disjoint sets of keystrokes, so the events $A_k$ are mutually independent (we prove this in @exr:cp-blocks), and $\mathbb{P}(A_k) = 26^{-4} = 1/456976$ for each $k$. The sum of these equal positive numbers is infinite. By the second lemma, with probability 1 the word MATH fills infinitely many blocks. @fig:cp-infinite-monkey shows the cut into blocks. The word can also appear across two blocks; those extra places only add to the count.
 :::
@@ -79,7 +79,7 @@ Cut the text into blocks of four letters: letters 1 to 4, letters 5 to 8, and so
 A random text cut into blocks of four letters. The events "block $k$ spells MATH" use disjoint letters, so they are independent, each with probability $26^{-4}$. Their probabilities add up to infinity, and the second lemma says that MATH fills infinitely many blocks.
 :::
 
-The same argument works for any finite word, for example the text of a book, as long as the keys are independent and each key has a positive probability. The wait is long. For MATH it is about $26^4$, near half a million letters; for a book it is far longer than the age of the universe. But with probability 1 the word comes, and comes again.
+The same argument works for any finite word, for example the text of a book, as long as the keystrokes are independent and each key has a positive probability. The wait is long. For MATH it is about $26^4$, near half a million letters; for a book it is far longer than the age of the universe. But with probability 1 the word comes, and comes again.
 
 ::: pitfall
 The second lemma needs independence. A common error is to apply it to events that are not independent, such as $A_n = \{U < 1/n\}$ for one uniform point $U$ in $[0, 1]$. Here $\sum \mathbb{P}(A_n) = \sum 1/n = \infty$, but an outcome with $U > 0$ lies in only finitely many $A_n$, and $\mathbb{P}(U = 0) = 0$. So $\mathbb{P}(\limsup A_n) = 0$.

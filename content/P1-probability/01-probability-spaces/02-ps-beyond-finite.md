@@ -6,7 +6,7 @@ Three experiments show where the finite model stops. Each one is simple to descr
 
 ## Toss until the first head
 
-Toss a fair coin until the first head comes. The outcome is the number $n$ of the toss with the first head, so $\Omega = \{1, 2, 3, \ldots\}$. The first head comes at toss $n$ when the first $n - 1$ tosses show tails and toss $n$ shows a head. In the finite model of $n$ tosses this word has probability $2^{-n}$, so we want
+Toss a fair coin until the first head comes. The outcome is the number $n$ of the toss with the first head, so $\Omega = \{1, 2, 3, \ldots\}$. The first head comes at toss $n$ when the first $n - 1$ tosses show tails and toss $n$ shows a head. In the finite model of $n$ tosses, this outcome is the word $T \cdots T H$ with $n - 1$ letters $T$, and it has probability $2^{-n}$. So we want
 $$ \mathbb{P}(\{n\}) = 2^{-n} \quad \text{for } n = 1, 2, 3, \ldots $$
 These numbers add up to 1, by the geometric series of the calculus course: $\frac12 + \frac14 + \frac18 + \cdots = 1$.
 
@@ -42,7 +42,7 @@ The three examples give three lessons.
 
 1. We need additivity for countably many disjoint events, not only for two.
 2. On an uncountable $\Omega$, the probability of an event is not a sum over its outcomes. It must be a function on sets, given directly.
-3. A function such as "area" works well on discs, rectangles and the sets that we build from them. @sec:ps-vitali shows that it cannot work on all subsets of the square.
+3. A function such as "area" works well on discs, rectangles and the sets that we build from them. @sec:ps-vitali shows that such a function cannot work on all subsets, even for length on $[0, 1)$.
 
 So the model gives probabilities to a family of subsets of $\Omega$, and this family must be closed under the operations that we use: complements and countable unions. The next section makes this precise.
 
