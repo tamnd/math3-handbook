@@ -1,0 +1,9 @@
+title: Tổng trực tiếp và không gian con bất biến
+budget: 28
+concepts: [direct-sum-family, external-direct-sum, complementary-subspace, projection-operator, invariant-subspace, restriction-operator, quotient-operator, flag, triangularizable]
+figures: [a2-inv-opening, a2-inv-direct-sum-lines, a2-inv-many-complements, a2-inv-oblique-projection, a2-inv-projection-pair, a2-inv-block-shape, a2-inv-flag, a2-inv-rotation-invariant, a2-inv-commuting-eigenspaces]
+sources: [grassmann1844, schur1909, halmos1958, enflo1987, axler2024, roman2008, hoffmankunze1971, hornjohnson2013, treil2026]
+source: content/A2-advanced-linear-algebra/04-invariant-subspaces/chapter.yaml
+source_hash: "81188cf6"
+translator: agent
+reviewed_by: ""
