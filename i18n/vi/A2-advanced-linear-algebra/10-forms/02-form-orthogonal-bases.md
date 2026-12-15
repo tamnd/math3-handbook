@@ -82,7 +82,7 @@ for k := 0; k < n; k++ {
 Trong đặc số 2, bước "$v_k \leftarrow v_k + v_j$" cho phần tử trụ $2a_{kj} = 0$, và hàm trả về `ErrCharTwo`. Các bài kiểm thử kiểm tra $P^{\mathsf T}AP = \operatorname{diag}(d)$ với các ma trận ngẫu nhiên trên $\mathbb{Q}$, $\mathbb{F}_5$ và $\mathbb{F}_7$, có nhiều phần tử đường chéo bằng không.
 
 ::: example ex:form-elimination (Phép khử đối xứng bằng tay)
-Cho $A = \begin{pmatrix} 1 & 2 & 3 \\ 2 & 4 & 5 \\ 3 & 5 & 6 \end{pmatrix}$ trên $\mathbb{Q}$. Phần tử trụ thứ nhất là 1. Khử hàng và cột 1 còn lại khối $\begin{pmatrix} 0 & -1 \\ -1 & -3 \end{pmatrix}$. Phần tử đường chéo thứ nhất của nó là 0 và phần tử thứ hai là $-3$, nên ta đổi chỗ $v_2$ và $v_3$. Ta được $\begin{pmatrix} -3 & -1 \\ -1 & 0 \end{pmatrix}$, và thêm một bước nữa còn lại $0 - (-1)^2/(-3) = \frac13$. Vậy $d = (1, -3, \frac13)$. Kiểm tra: tích $1 \cdot (-3) \cdot \frac13 = -1$ là $\det A$, đúng như phải thế, vì ở đây $\det P = \pm1$. @fig:form-elimination vẽ các bước.
+Cho $A = \begin{pmatrix} 1 & 2 & 3 \\ 2 & 4 & 5 \\ 3 & 5 & 6 \end{pmatrix}$ trên $\mathbb{Q}$. Phần tử trụ thứ nhất là 1. Khử các phần tử còn lại của hàng và cột 1, ta còn lại khối $\begin{pmatrix} 0 & -1 \\ -1 & -3 \end{pmatrix}$. Phần tử đường chéo thứ nhất của nó là 0 và phần tử thứ hai là $-3$, nên ta đổi chỗ $v_2$ và $v_3$. Ta được $\begin{pmatrix} -3 & -1 \\ -1 & 0 \end{pmatrix}$, và thêm một bước nữa còn lại $0 - (-1)^2/(-3) = \frac13$. Vậy $d = (1, -3, \frac13)$. Kiểm tra: tích $1 \cdot (-3) \cdot \frac13 = -1$ là $\det A$, đúng như phải thế, vì ở đây $\det P = \pm1$. @fig:form-elimination vẽ các bước.
 :::
 
 ::: figure fig:form-elimination {fig=a2-form-elimination width=0.95}

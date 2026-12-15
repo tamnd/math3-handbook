@@ -63,7 +63,7 @@ Chứng minh sự tồn tại là một thuật toán. Nó chỉ dùng phép chi
 ::: example ex:rcf-smith-two (Một dạng Smith cỡ 2 x 2)
 Cho $M = \begin{bmatrix} x^2 & x + 1 \\ x - 1 & x^2 \end{bmatrix}$ trên $\mathbb{Q}[x]$. Phần tử trụ là $x + 1$, có bậc $1$. Đổi chỗ các cột. Vì $x^2 = (x - 1)(x + 1) + 1$, trừ $x - 1$ lần hàng $1$ khỏi hàng $2$, và $x - 1$ lần cột $1$ khỏi cột $2$:
 $$ \begin{bmatrix} x + 1 & x^2 \\ x^2 & x - 1 \end{bmatrix} \approx \begin{bmatrix} x + 1 & 1 \\ 1 & x^2 - x^3 \end{bmatrix}. $$
-Các số dư là $1$, có bậc $0$, nên $1$ là phần tử trụ mới. Đổi chỗ các hàng, trừ $x + 1$ lần hàng $1$ khỏi hàng $2$, và khử hàng $1$:
+Các số dư là $1$, có bậc $0$, nên $1$ là phần tử trụ mới. Đổi chỗ các hàng, trừ $x + 1$ lần hàng $1$ khỏi hàng $2$, và khử các phần tử còn lại của hàng $1$:
 $$ \begin{bmatrix} 1 & x^2 - x^3 \\ x + 1 & 1 \end{bmatrix} \approx \begin{bmatrix} 1 & 0 \\ 0 & x^4 - x^2 + 1 \end{bmatrix}. $$
 Để kiểm tra, $D_1 = 1$ và $D_2 = \det M = x^4 - x^2 + 1$. @fig:rcf-smith-steps theo dõi các bậc.
 :::

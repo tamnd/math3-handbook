@@ -12,7 +12,7 @@ Charles Hermite gặp các ma trận đối xứng liên hợp năm 1855, trong 
 
 Otto Toeplitz [@toeplitz1918] định nghĩa miền giá trị số năm 1918 và chứng minh rằng biên của nó lồi, và Felix Hausdorff [@hausdorff1919] hoàn tất chứng minh tính lồi một năm sau đó. John von Neumann đưa ra các tiên đề của không gian tích trong phức trong cuốn sách năm 1932 của ông về cơ học lượng tử [@vonneumann1932], với vị trí tuyến tính đứng trước. Paul Dirac viết tích trong dưới dạng một cặp ngoặc $\langle u | v \rangle$ gồm một "bra" và một "ket" [@dirac1939], với liên hợp ở bên trái, và vật lý giữ thứ tự này. Mathlib theo vật lý.
 
-Joseph Fourier khai triển nhiệt trong một thanh thành chuỗi các hàm sin và cosin năm 1822 [@fourier1822]. Carl Friedrich Gauss tìm ra phương pháp nhanh cho biến đổi rời rạc khoảng năm 1805, để khớp quỹ đạo các tiểu hành tinh, nhưng ông không công bố. James Cooley và John Tukey tìm lại nó năm 1965 [@cooley1965], và Heideman, Johnson và Burrus lần theo lịch sử về tới Gauss [@heideman1984].
+Joseph Fourier khai triển nhiệt trong một thanh thành chuỗi các hàm sin và côsin năm 1822 [@fourier1822]. Carl Friedrich Gauss tìm ra phương pháp nhanh cho biến đổi rời rạc khoảng năm 1805, để khớp quỹ đạo các tiểu hành tinh, nhưng ông không công bố. James Cooley và John Tukey tìm lại nó năm 1965 [@cooley1965], và Heideman, Johnson và Burrus lần theo lịch sử về tới Gauss [@heideman1984].
 
 ## Đi tiếp từ đây
 

@@ -62,7 +62,7 @@ for i := 0; i < n; i++ {
 }
 ```
 
-Chương trình chạy trên mọi trường của Chương 1. Các phép thử của nó kiểm tra $\varphi_i(b_j) = \delta_{ij}$ với các cơ sở ngẫu nhiên của $\mathbb{F}_7^4$ và của $\mathbb{Q}^3$. Chi phí là chi phí của một lần khử hàng, khoảng $n^3$ phép toán.
+Chương trình chạy trên mọi trường của Chương 1. Các phép thử của nó kiểm tra $\varphi_i(b_j) = \delta_{ij}$ với các cơ sở ngẫu nhiên của $\mathbb{F}_7^4$ và của $\mathbb{Q}^3$. Chi phí là chi phí của một lần rút gọn hàng, khoảng $n^3$ phép toán.
 
 ::: example ex:dual-skew (Một cơ sở xiên của mặt phẳng)
 Lấy $b_1 = (2, 1)$ và $b_2 = (1, 1)$ trong $\mathbb{R}^2$. Khi đó

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-A1 đã chứng minh rằng không gian hàng và không gian cột của một ma trận có cùng số chiều (@thm:row-rank-column-rank). Chứng minh đó đếm các phần tử trụ trong dạng bậc thang rút gọn. Mệnh đề là về $A$ và $A^{\mathsf T}$, và @thm:dual-map-matrix nói rằng $A^{\mathsf T}$ là ma trận của ánh xạ đối ngẫu. Vậy định lý phải là một mệnh đề về $T$ và $T'$. Mục này chứng minh nó dưới dạng đó, không cần khử hàng.
+A1 đã chứng minh rằng không gian hàng và không gian cột của một ma trận có cùng số chiều (@thm:row-rank-column-rank). Chứng minh đó đếm các phần tử trụ trong dạng bậc thang rút gọn. Mệnh đề là về $A$ và $A^{\mathsf T}$, và @thm:dual-map-matrix nói rằng $A^{\mathsf T}$ là ma trận của ánh xạ đối ngẫu. Vậy định lý phải là một mệnh đề về $T$ và $T'$. Mục này chứng minh nó dưới dạng đó, không cần rút gọn hàng.
 
 ## Hạng của ánh xạ đối ngẫu
 
