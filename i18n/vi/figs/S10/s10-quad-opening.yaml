@@ -1,0 +1,7 @@
+# The labels of figs/S10/s10-quad-opening.py in Vietnamese.
+'east': 'đông'
+'north': 'bắc'
+'town hall': 'tòa thị chính'
+'$\text{school}\ (3, 2)$': '$\text{trường học}\ (3, 2)$'
+'$\text{park}\ (-3, 2)$': '$\text{công viên}\ (-3, 2)$'
+'$\text{pond}\ (-2, -3)$': '$\text{ao}\ (-2, -3)$'
