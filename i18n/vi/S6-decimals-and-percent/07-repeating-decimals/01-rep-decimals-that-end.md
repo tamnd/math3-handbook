@@ -48,7 +48,7 @@ Mệnh đề trên cho ta một phép thử. Hãy viết phân số ở dạng t
 2. Rồi chia cho 5, lặp đi lặp lại, theo cùng cách đó.
 3. Nếu bạn đi đến 1, số thập phân kết thúc. Nếu bạn dừng ở một số lớn hơn 1, số thập phân không kết thúc.
 
-Phần cuối của bước 3 cũng đúng, nhưng lí do của nó dùng đến số nguyên tố, mà bạn gặp ở S10. Trong mục tiếp theo, bạn thấy lí do với mẫu số 3.
+Phần cuối của bước 3 cũng đúng, nhưng lý do của nó dùng đến số nguyên tố, mà bạn gặp ở S10. Trong mục tiếp theo, bạn thấy lý do với mẫu số 3.
 
 @fig:rep-test cho thấy phép thử với các mẫu số 40 và 12.
 

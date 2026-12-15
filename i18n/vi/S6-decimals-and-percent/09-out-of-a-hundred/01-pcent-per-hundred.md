@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Từ tiếng Anh “percent” đến từ các từ La-tinh có nghĩa là “cho mỗi một trăm”. Từ tiếng Việt “phần trăm” cũng nói điều đó: các phần của một trăm. Một tỉ số phần trăm cho bạn biết bạn có bao nhiêu phần trăm của một toàn bộ.
 
-## Phần trăm và kí hiệu %
+## Phần trăm và ký hiệu %
 
 Khu vườn trong @fig:pcent-opening có 100 ô đất bằng nhau, nên mỗi ô là một phần trăm của khu vườn. Cà chua có 35 ô. Ta có thể nói điều này theo ba cách:
 
@@ -16,7 +16,7 @@ Khu vườn trong @fig:pcent-opening có 100 ô đất bằng nhau, nên mỗi �
 - số thập phân 0.35;
 - 35 % của khu vườn.
 
-Ta viết 35 phần trăm thành 35 %. Kí hiệu % có nghĩa là “phần trăm”. Trong sách này, ta viết một dấu cách giữa số và kí hiệu, như nhiều sách khoa học vẫn làm.
+Ta viết 35 phần trăm thành 35 %. Ký hiệu % có nghĩa là “phần trăm”. Trong sách này, ta viết một dấu cách giữa số và ký hiệu, như nhiều sách khoa học vẫn làm.
 
 Một ô là 1 % của khu vườn. Vậy 1 % là một phần trăm: $1\,\% = \frac{1}{100} = 0.01$. Cả 100 ô là 100 % của khu vườn. Vậy 100 % là toàn bộ: $100\,\% = \frac{100}{100} = 1$. Nếu không ô nào trồng cà rốt, thì 0 % khu vườn trồng cà rốt.
 

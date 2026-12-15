@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=history}
-Trong hàng trăm năm, những người cho vay tiền đã đòi lại nhiều hơn một chút. Số tiền thêm đó là tiền lãi. Đến thế kỉ mười bảy, cách thông thường là ghi tiền lãi theo bao nhiêu trên mỗi trăm, tức là một lãi suất tính bằng phần trăm [@smith1925]. Một lãi suất trên mỗi trăm dùng được theo cùng một cách cho một khoản vay nhỏ và cho một khoản vay lớn, cũng như giảm 10 % dùng được cho một giá tiền nhỏ và cho một giá tiền lớn.
+Trong hàng trăm năm, những người cho vay tiền đã đòi lại nhiều hơn một chút. Số tiền thêm đó là tiền lãi. Đến thế kỷ mười bảy, cách thông thường là ghi tiền lãi theo bao nhiêu trên mỗi trăm, tức là một lãi suất tính bằng phần trăm [@smith1925]. Một lãi suất trên mỗi trăm dùng được theo cùng một cách cho một khoản vay nhỏ và cho một khoản vay lớn, cũng như giảm 10 % dùng được cho một giá tiền nhỏ và cho một giá tiền lớn.
 :::
 
 ## Kiến thức này dẫn tới đâu

@@ -10,7 +10,7 @@ reviewed_by: ""
 - Trong hệ mét, mỗi đơn vị gấp 10, 100 hoặc 1000 lần một đơn vị khác. “Ki-lô” có nghĩa là một nghìn, “đề-xi” là một phần mười, “xăng-ti” là một phần trăm và “mi-li” là một phần nghìn.
 - 1 km là 1000 m. 1 m là 10 dm, 100 cm hoặc 1000 mm. 1 cm là 10 mm.
 - 1 kg là 1000 g. 1 L là 1000 mL.
-- Một cây thước là một tia số chia theo phần mười của xăng-ti-mét: 4 cm và 6 mm là 46 mm hoặc 4.6 cm, không phải 4.06 cm.
+- Một cây thước là một trục số chia theo phần mười của xăng-ti-mét: 4 cm và 6 mm là 46 mm hoặc 4.6 cm, không phải 4.06 cm.
 - Để đo một đồ vật không bắt đầu ở vạch 0, hãy đọc cả hai đầu rồi trừ.
 - Để đổi sang một đơn vị nhỏ hơn, hãy nhân với 10, 100 hoặc 1000. Để đổi sang một đơn vị lớn hơn, hãy chia (@prop:metric-change). Các chữ số dời chỗ, còn dấu thập phân giữ nguyên vị trí trong bảng.
 - Hãy hỏi: “Đơn vị mới lớn hơn hay nhỏ hơn?” Một đơn vị nhỏ hơn cần một số lớn hơn.

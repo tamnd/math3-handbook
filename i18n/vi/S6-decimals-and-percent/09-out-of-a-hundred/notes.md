@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=history}
-Các nhà buôn ở Ý viết “per cento”, nghĩa là “cho một trăm”, trong sổ sách của họ, và họ dùng những cách viết tắt của các từ này. Qua nhiều năm, một cách viết tắt trở thành một vòng tròn nhỏ, một gạch và một vòng tròn thứ hai, viết giống như một phân số. Năm 1925, nhà sử học David Eugene Smith viết rằng kí hiệu có gạch chéo, %, là kí hiệu hiện đại [@smith1925]. Vì vậy kí hiệu % vẫn hơi giống phân số mà nó thay thế: một số trên 100.
+Các nhà buôn ở Ý viết “per cento”, nghĩa là “cho một trăm”, trong sổ sách của họ, và họ dùng những cách viết tắt của các từ này. Qua nhiều năm, một cách viết tắt trở thành một vòng tròn nhỏ, một gạch và một vòng tròn thứ hai, viết giống như một phân số. Năm 1925, nhà sử học David Eugene Smith viết rằng ký hiệu có gạch chéo, %, là ký hiệu hiện đại [@smith1925]. Vì vậy ký hiệu % vẫn hơi giống phân số mà nó thay thế: một số trên 100.
 :::
 
 ::: note {for=history}

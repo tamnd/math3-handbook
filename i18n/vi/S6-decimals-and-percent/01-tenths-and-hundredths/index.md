@@ -23,7 +23,7 @@ Trong chương này, bạn học cách:
 - chia một cái nguyên thành 10 phần bằng nhau và gọi mỗi phần là một phần mười, $\frac{1}{10}$ hay 0.1;
 - chia một cái nguyên thành 100 phần bằng nhau và gọi mỗi phần là một phần trăm, $\frac{1}{100}$ hay 0.01;
 - biểu diễn một số thập phân trên hình vuông một trăm ô và trên trục số;
-- đọc và viết các số thập phân, như 0.35, 2.05 và 1.4, bằng bảng giá trị theo vị trí;
+- đọc và viết các số thập phân, như 0.35, 2.05 và 1.4, bằng bảng giá trị theo hàng;
 - viết một phân số như $\frac{1}{2}$, $\frac{3}{4}$ hay $\frac{2}{5}$ thành số thập phân, và viết một số thập phân thành phân số.
 
 ## Trước khi bắt đầu

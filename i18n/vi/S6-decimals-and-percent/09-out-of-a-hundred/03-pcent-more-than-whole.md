@@ -24,15 +24,15 @@ $$130\,\% = \frac{130}{100} = 1\frac{3}{10} = 1.3.$$
 
 @prop:pcent-three-names cũng đúng với các tỉ số phần trăm lớn hơn 100. Một tỉ số phần trăm đếm các phần trăm, và 130 phần trăm là 1 đơn vị và 30 phần trăm.
 
-## Tỉ số phần trăm trên tia số
+## Tỉ số phần trăm trên trục số
 
-Trên tia số, hãy đặt 0 % ở 0 và 100 % ở 1. Khi đó 200 % ở 2, và 130 % ở 1.3. Hãy nhìn @fig:pcent-line200.
+Trên trục số, hãy đặt 0 % ở 0 và 100 % ở 1. Khi đó 200 % ở 2, và 130 % ở 1.3. Hãy nhìn @fig:pcent-line200.
 
 ::: figure fig:pcent-line200 {fig=s6-pcent-line200 width=0.95}
-Một tia số từ 0 đến 2 với một vạch ở mỗi phần mười. Các số thập phân 0, 0.5, 1, 1.5 và 2 ở phía trên tia số. Các tỉ số phần trăm 0 %, 50 %, 100 %, 150 % và 200 % ở phía dưới. Một chấm tròn đánh dấu 1.3, tức là 130 %.
+Một trục số từ 0 đến 2 với một vạch ở mỗi phần mười. Các số thập phân 0, 0.5, 1, 1.5 và 2 ở phía trên trục số. Các tỉ số phần trăm 0 %, 50 %, 100 %, 150 % và 200 % ở phía dưới. Một chấm tròn đánh dấu 1.3, tức là 130 %.
 :::
 
-Mỗi bước một phần mười trên tia số là 10 %. Từ 1 đến 1.3 có 3 bước, nên 1.3 là $100 + 30 = 130$ %. Điểm 2 là 200 %, hai mục tiêu trọn vẹn.
+Mỗi bước một phần mười trên trục số là 10 %. Từ 1 đến 1.3 có 3 bước, nên 1.3 là $100 + 30 = 130$ %. Điểm 2 là 200 %, hai mục tiêu trọn vẹn.
 
 ::: example ex:pcent-two-goals (Hai lớp)
 Lớp của Lan cũng có mục tiêu 100 vỏ chai. Các bạn thu được 100 vỏ chai. Lớp của Ben thu được 250 vỏ chai với cùng mục tiêu đó. Hãy viết mỗi số lượng thành tỉ số phần trăm của mục tiêu và thành số thập phân.

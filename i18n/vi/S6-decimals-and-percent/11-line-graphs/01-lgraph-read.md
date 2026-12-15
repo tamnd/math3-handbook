@@ -20,7 +20,7 @@ Mỗi phần của biểu đồ có một nhiệm vụ:
 
 - Tiêu đề cho biết biểu đồ nói về điều gì: nhiệt độ ở sân trường.
 - Trục thời gian nằm ngang ở phía dưới. Các vạch của nó cho biết thời điểm của các số đo: 6, 8, 10 và cứ thế tiếp tục, cách đều nhau.
-- Trục kia đi lên ở bên trái. Nó có một thang đo, tức là một tia số dựng đứng. Tên của nó cho biết nó đo gì và theo đơn vị nào: nhiệt độ theo độ C (°C).
+- Trục kia đi lên ở bên trái. Nó có một thang đo, tức là một trục số dựng đứng. Tên của nó cho biết nó đo gì và theo đơn vị nào: nhiệt độ theo độ C (°C).
 - Mỗi điểm là một hàng của bảng. Điểm ứng với 10 giờ nằm phía trên số 10 trên trục thời gian, ở độ cao của số 20 trên thang đo.
 - Các đoạn thẳng nối các điểm từ trái sang phải.
 

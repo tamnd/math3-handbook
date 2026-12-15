@@ -23,11 +23,11 @@ Một cầu thang gồm các đơn vị km, m, cm và mm. Khi đi xuống một 
 :::
 
 ::: proof (Vì sao lại như vậy)
-Hãy xét phép đổi từ mét sang xăng-ti-mét. Mỗi mét là 100 cm. Vậy một độ dài $n$ mét là $n$ nhóm 100 cm, tức là $n \times 100$ cm. Điều này cũng đúng khi $n$ là một số thập phân: 0.01 m là 1 cm, nên mỗi phần trăm của một mét cho 1 cm. @fig:metric-move cho thấy 2.45 m trong bảng giá trị theo vị trí. 2 m cho 200 cm, 4 phần mười của một mét cho 40 cm và 5 phần trăm của một mét cho 5 cm. Vậy mỗi chữ số dời hai hàng sang trái: 2.45 m là 245 cm. Để đổi ngược lại, mỗi xăng-ti-mét là $\frac{1}{100}$ m, nên 245 cm là $245 \div 100 = 2.45$ m. Các đơn vị khác cũng làm theo cách đó.
+Hãy xét phép đổi từ mét sang xăng-ti-mét. Mỗi mét là 100 cm. Vậy một độ dài $n$ mét là $n$ nhóm 100 cm, tức là $n \times 100$ cm. Điều này cũng đúng khi $n$ là một số thập phân: 0.01 m là 1 cm, nên mỗi phần trăm của một mét cho 1 cm. @fig:metric-move cho thấy 2.45 m trong bảng giá trị theo hàng. 2 m cho 200 cm, 4 phần mười của một mét cho 40 cm và 5 phần trăm của một mét cho 5 cm. Vậy mỗi chữ số dời hai hàng sang trái: 2.45 m là 245 cm. Để đổi ngược lại, mỗi xăng-ti-mét là $\frac{1}{100}$ m, nên 245 cm là $245 \div 100 = 2.45$ m. Các đơn vị khác cũng làm theo cách đó.
 :::
 
 ::: figure fig:metric-move {fig=s6-metric-move width=0.9}
-Một bảng giá trị theo vị trí. Dòng thứ nhất là 2.45 m. Dòng thứ hai là 245 cm. Mỗi chữ số dời hai hàng sang trái, vì ta nhân với 100.
+Một bảng giá trị theo hàng. Dòng thứ nhất là 2.45 m. Dòng thứ hai là 245 cm. Mỗi chữ số dời hai hàng sang trái, vì ta nhân với 100.
 :::
 
 Dấu thập phân không dời chỗ trong bảng. Các chữ số dời chỗ. Đây là quy tắc của Chương 2 cho phép nhân với 10, 100 hoặc 1000.

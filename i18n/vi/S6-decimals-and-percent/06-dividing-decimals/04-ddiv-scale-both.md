@@ -21,7 +21,7 @@ Theo mét, câu hỏi là $1.2 \div 0.3$. Theo xăng-ti-mét, dải ruy băng d�
 Để đổi mét thành xăng-ti-mét, ta nhân với 100. Ta đã nhân cả hai số với 100, và kết quả không thay đổi.
 
 ::: proposition prop:ddiv-scale-both (Nhân cả hai số)
-Nếu ta nhân cả hai số của một phép chia với cùng một số khác 0, kết quả không thay đổi. Bằng kí hiệu, với các số $a$ và $b$, $b$ khác 0, và $k$ khác 0:
+Nếu ta nhân cả hai số của một phép chia với cùng một số khác 0, kết quả không thay đổi. Bằng ký hiệu, với các số $a$ và $b$, $b$ khác 0, và $k$ khác 0:
 $$(a \times k) \div (b \times k) = a \div b.$$
 :::
 
@@ -31,7 +31,7 @@ Phép chia $a \div b$ hỏi trong $a$ có bao nhiêu lần $b$. Hãy đo cả $a
 
 ## Làm cho số chia là một số tự nhiên
 
-Bây giờ ta có thể chia cho bất kì số thập phân nào. Hãy nhân cả hai số với 10, 100 hoặc 1000, để số mà ta chia cho là một số tự nhiên. Ở Chương 2, bạn đã học rằng điều này dời mỗi chữ số sang trái 1, 2 hoặc 3 hàng. Hãy nhìn @fig:ddiv-scale-chain.
+Bây giờ ta có thể chia cho bất kỳ số thập phân nào. Hãy nhân cả hai số với 10, 100 hoặc 1000, để số mà ta chia cho là một số tự nhiên. Ở Chương 2, bạn đã học rằng điều này dời mỗi chữ số sang trái 1, 2 hoặc 3 hàng. Hãy nhìn @fig:ddiv-scale-chain.
 
 ::: figure fig:ddiv-scale-chain {fig=s6-ddiv-scale-chain width=1}
 Phép chia $4.2 \div 0.06$ qua hai bước. Nhân cả hai số với 10 để được $42 \div 0.6$. Nhân cả hai số với 10 một lần nữa để được $420 \div 6 = 70$.

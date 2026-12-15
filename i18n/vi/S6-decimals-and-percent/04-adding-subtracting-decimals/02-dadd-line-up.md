@@ -8,12 +8,12 @@ reviewed_by: ""
 
 Với các số tự nhiên, ta viết các số thành cột: đơn vị dưới đơn vị, chục dưới chục. Với số thập phân ta làm giống như vậy. Đơn vị đặt dưới đơn vị, phần mười dưới phần mười và phần trăm dưới phần trăm. Khi đó các dấu thập phân cũng thẳng hàng với nhau.
 
-## Dùng bảng giá trị theo vị trí
+## Dùng bảng giá trị theo hàng
 
-Gia đình Lan lái xe 2.35 km đến cửa hàng và 1.4 km đến bể bơi. Họ lái xe bao xa? Hãy đặt cả hai số vào một bảng giá trị theo vị trí, như ở @fig:dadd-place-chart. Chữ số 2 của 2.35 và chữ số 1 của 1.4 vào cột đơn vị. Chữ số 3 và chữ số 4 vào cột phần mười. Chữ số 5 vào cột phần trăm. Số 1.4 không có phần trăm, vậy ô phần trăm của nó để trống.
+Gia đình Lan lái xe 2.35 km đến cửa hàng và 1.4 km đến bể bơi. Họ lái xe bao xa? Hãy đặt cả hai số vào một bảng giá trị theo hàng, như ở @fig:dadd-place-chart. Chữ số 2 của 2.35 và chữ số 1 của 1.4 vào cột đơn vị. Chữ số 3 và chữ số 4 vào cột phần mười. Chữ số 5 vào cột phần trăm. Số 1.4 không có phần trăm, vậy ô phần trăm của nó để trống.
 
 ::: figure fig:dadd-place-chart {fig=s6-dadd-place-chart width=0.6}
-Một bảng giá trị theo vị trí với các cột đơn vị, phần mười và phần trăm. Các dòng biểu diễn 2.35 và 1.4. Dưới một đường kẻ đậm là tổng 3.75. Một dấu chấm nằm sau hàng đơn vị ở mỗi dòng.
+Một bảng giá trị theo hàng với các cột đơn vị, phần mười và phần trăm. Các dòng biểu diễn 2.35 và 1.4. Dưới một đường kẻ đậm là tổng 3.75. Một dấu chấm nằm sau hàng đơn vị ở mỗi dòng.
 :::
 
 Bây giờ hãy cộng từng cột. Hàng phần trăm: 5 và không có gì là 5. Hàng phần mười: $3 + 4 = 7$. Hàng đơn vị: $2 + 1 = 3$. Vậy $2.35 + 1.4 = 3.75$ km.
@@ -33,7 +33,7 @@ Hai cách viết 2.35 + 1.4 thành cột. (a) Các chữ số cuối cùng thẳ
 :::
 
 ::: proof (Vì sao lại như vậy)
-Khi các dấu thập phân thẳng hàng với nhau, các đơn vị nằm dưới các đơn vị, vì chữ số hàng đơn vị là chữ số ở bên trái dấu thập phân. Chữ số hàng phần mười là chữ số thứ nhất ở bên phải dấu thập phân, vậy các phần mười cũng nằm dưới các phần mười. Cũng như vậy, mỗi hàng nằm dưới cùng hàng đó. Theo quy tắc của @prop:dadd-same-place, phần mười cộng với phần mười và phần trăm cộng với phần trăm. Vậy mỗi cột cho đúng số phần của nó, như trong bảng giá trị theo vị trí của @fig:dadd-place-chart.
+Khi các dấu thập phân thẳng hàng với nhau, các đơn vị nằm dưới các đơn vị, vì chữ số hàng đơn vị là chữ số ở bên trái dấu thập phân. Chữ số hàng phần mười là chữ số thứ nhất ở bên phải dấu thập phân, vậy các phần mười cũng nằm dưới các phần mười. Cũng như vậy, mỗi hàng nằm dưới cùng hàng đó. Theo quy tắc của @prop:dadd-same-place, phần mười cộng với phần mười và phần trăm cộng với phần trăm. Vậy mỗi cột cho đúng số phần của nó, như trong bảng giá trị theo hàng của @fig:dadd-place-chart.
 :::
 
 ## Điền chữ số 0 vào các hàng trống

@@ -20,10 +20,10 @@ Ta cũng có thể đếm ô. 0.3 là 30 ô, vì $0.3 = 0.30$. Còn 0.25 là 25 
 
 ## Xếp thẳng các hàng
 
-Vẽ hình thì mất thời gian, nên ta dùng bảng giá trị theo vị trí. Hãy nhìn @fig:rnd-chart-compare. Khối lượng của ba quả bí ngô nằm trong bảng, với các dấu chấm thẳng hàng, cái này dưới cái kia. Số 2.3 không có phần trăm, nên ta viết một chữ số 0 màu xám vào hàng phần trăm của nó. Bây giờ mỗi số có hai chữ số thập phân.
+Vẽ hình thì mất thời gian, nên ta dùng bảng giá trị theo hàng. Hãy nhìn @fig:rnd-chart-compare. Khối lượng của ba quả bí ngô nằm trong bảng, với các dấu chấm thẳng hàng, cái này dưới cái kia. Số 2.3 không có phần trăm, nên ta viết một chữ số 0 màu xám vào hàng phần trăm của nó. Bây giờ mỗi số có hai chữ số thập phân.
 
 ::: figure fig:rnd-chart-compare {fig=s6-rnd-chart-compare width=0.8}
-Một bảng giá trị theo vị trí với các khối lượng 2.30 (Lan), 2.25 (Ben) và 2.08 (Kim). Chữ số 0 màu xám lấp vào hàng phần trăm còn trống của 2.3. Khung đánh dấu hàng phần mười: hàng đầu tiên tính từ bên trái mà ở đó các chữ số không giống nhau.
+Một bảng giá trị theo hàng với các khối lượng 2.30 (Lan), 2.25 (Ben) và 2.08 (Kim). Chữ số 0 màu xám lấp vào hàng phần trăm còn trống của 2.3. Khung đánh dấu hàng phần mười: hàng đầu tiên tính từ bên trái mà ở đó các chữ số không giống nhau.
 :::
 
 Hãy đọc bảng từ bên trái. Các chữ số hàng đơn vị giống nhau: 2, 2 và 2. Ở hàng phần mười, các chữ số là 3, 2 và 0. Chúng không giống nhau, nên hàng phần mười quyết định: $2.30 > 2.25 > 2.08$. Ta không cần nhìn hàng phần trăm. Quả bí ngô của Lan nặng nhất, và quả bí ngô của Kim nhẹ nhất.

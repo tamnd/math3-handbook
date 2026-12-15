@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ngày xưa, mỗi thị trấn có các đơn vị đo riêng, và nhiều đơn vị lấy từ các bộ phận của cơ thể. Một đơn vị ở thị trấn này không dài bằng đơn vị cùng tên ở thị trấn bên cạnh. Ngày nay, hầu hết mọi nước dùng một hệ đơn vị cho khoa học và cho đời sống hằng ngày. Trong hệ này, mỗi đơn vị gấp 10, 100 hoặc 1000 lần một đơn vị khác, nên các đơn vị khớp với bảng giá trị theo vị trí.
+Ngày xưa, mỗi thị trấn có các đơn vị đo riêng, và nhiều đơn vị lấy từ các bộ phận của cơ thể. Một đơn vị ở thị trấn này không dài bằng đơn vị cùng tên ở thị trấn bên cạnh. Ngày nay, hầu hết mọi nước dùng một hệ đơn vị cho khoa học và cho đời sống hằng ngày. Trong hệ này, mỗi đơn vị gấp 10, 100 hoặc 1000 lần một đơn vị khác, nên các đơn vị khớp với bảng giá trị theo hàng.
 
 ## Mét và các phần của nó
 
@@ -22,9 +22,9 @@ Một mét được cắt thành 10 đề-xi-mét. Đề-xi-mét đầu tiên, v
 
 Tên gọi cho bạn biết kích thước. “Đề-xi” có nghĩa là một phần mười, “xăng-ti” có nghĩa là một phần trăm và “mi-li” có nghĩa là một phần nghìn. Một xăng-ti-mét là một phần trăm của một mét. Phần từ này cũng có trong từ tiếng Anh “century”, một trăm năm.
 
-## Các đơn vị trong bảng giá trị theo vị trí
+## Các đơn vị trong bảng giá trị theo hàng
 
-**Hệ mét** là hệ đơn vị trong đó mỗi đơn vị gấp 10, 100 hoặc 1000 lần một đơn vị khác, và tên gọi cho biết gấp bao nhiêu lần. Vậy các đơn vị đo độ dài nằm trong bảng giá trị theo vị trí, như các hàng đơn vị, phần mười, phần trăm và phần nghìn.
+**Hệ mét** là hệ đơn vị trong đó mỗi đơn vị gấp 10, 100 hoặc 1000 lần một đơn vị khác, và tên gọi cho biết gấp bao nhiêu lần. Vậy các đơn vị đo độ dài nằm trong bảng giá trị theo hàng, như các hàng đơn vị, phần mười, phần trăm và phần nghìn.
 
 | m | dm | cm | mm |
 | --- | --- | --- | --- |

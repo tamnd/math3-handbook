@@ -10,7 +10,7 @@ Cuốn sách này nói về số thập phân và phần trăm. Một số thậ
 
 Bạn có thể tự đọc cuốn sách này. Mỗi trang có câu hỏi, và đáp án nằm trong sách, nên bạn có thể tự kiểm tra bài làm của mình. Bạn cũng hãy đọc sách cùng một người bạn: giải thích một bức tranh cho nhau, và cùng chơi các trò chơi.
 
-Một số người đọc cuốn sách này là người lớn. Có thể bạn biết dùng máy tính cầm tay nhưng không biết vì sao dấu thập phân dịch đi khi bạn nhân với 10. Có thể 0.25 và 0.3 đặt cạnh nhau vẫn trông lạ. Cuốn sách này cũng dành cho bạn. Hãy đọc phần chữ viết cho trẻ em đúng như nó được viết: mỗi quy tắc đến từ một bức tranh, và bức tranh là lí do. Lời nhắn cho cha mẹ và giáo viên (@sec:s6-for-parents) nói thêm về kế hoạch của cuốn sách.
+Một số người đọc cuốn sách này là người lớn. Có thể bạn biết dùng máy tính cầm tay nhưng không biết vì sao dấu thập phân dịch đi khi bạn nhân với 10. Có thể 0.25 và 0.3 đặt cạnh nhau vẫn trông lạ. Cuốn sách này cũng dành cho bạn. Hãy đọc phần chữ viết cho trẻ em đúng như nó được viết: mỗi quy tắc đến từ một bức tranh, và bức tranh là lý do. Lời nhắn cho cha mẹ và giáo viên (@sec:s6-for-parents) nói thêm về kế hoạch của cuốn sách.
 
 ## Vì sao nên đọc
 
@@ -23,11 +23,11 @@ Khi học xong cuốn sách, bạn cộng, trừ, nhân và chia được các s
 Trong cuốn sách Phân số (S5), bạn đã học cách nhìn một phân số trong ba bức tranh. Cuốn sách này cũng dùng ba bức tranh. @fig:s6-front-pictures cho thấy cùng một số thập phân, 0.35, trong mỗi bức tranh.
 
 ::: figure fig:s6-front-pictures {fig=s6-front-pictures width=1}
-Số thập phân 0.35 trong ba bức tranh. (a) Một hình vuông được cắt thành 100 ô bằng nhau, với 35 ô được tô màu: 3 cột đầy và thêm 5 ô. (b) Một bảng giá trị theo vị trí với 0 đơn vị, 3 phần mười và 5 phần trăm, và một dấu thập phân sau hàng đơn vị. (c) Một trục số từ 0 đến 1 được chia theo phần mười. Điểm 0.35 nằm chính giữa 0.3 và 0.4.
+Số thập phân 0.35 trong ba bức tranh. (a) Một hình vuông được cắt thành 100 ô bằng nhau, với 35 ô được tô màu: 3 cột đầy và thêm 5 ô. (b) Một bảng giá trị theo hàng với 0 đơn vị, 3 phần mười và 5 phần trăm, và một dấu thập phân sau hàng đơn vị. (c) Một trục số từ 0 đến 1 được chia theo phần mười. Điểm 0.35 nằm chính giữa 0.3 và 0.4.
 :::
 
 - Hình vuông một trăm ô là cái nguyên. Một cột là một phần mười của nó, và một ô nhỏ là một phần trăm của nó. Bạn có thể đếm các phần được tô màu.
-- Bảng giá trị theo vị trí cho thấy mỗi chữ số có giá trị bao nhiêu. Ở S4 bạn đã dùng nó cho hàng đơn vị, hàng chục, hàng trăm và hàng nghìn. Bây giờ nó kéo dài sang bên phải hàng đơn vị, qua dấu thập phân.
+- Bảng giá trị theo hàng cho thấy mỗi chữ số có giá trị bao nhiêu. Ở S4 bạn đã dùng nó cho hàng đơn vị, hàng chục, hàng trăm và hàng nghìn. Bây giờ nó kéo dài sang bên phải hàng đơn vị, qua dấu thập phân.
 - Trên trục số, mỗi số thập phân là một điểm. Bạn thấy được số thập phân nào lớn hơn, và hai số thập phân cách nhau bao xa.
 
 Bạn cũng dùng lại mô hình thanh của S5, cho các bài toán có số thập phân và phần trăm.
@@ -61,7 +61,7 @@ Mỗi chương có các phần sau.
 3. Trước khi bắt đầu. Phần này cho bạn biết bạn cần biết gì trước, và đọc lại ở đâu nếu bạn đã quên.
 4. Một lời nhắn cho cha mẹ và giáo viên. Bạn cũng có thể đọc.
 5. Các bài. Mỗi bài dạy một điều mới. Một khung có tên “Ví dụ” giải một bài toán từng bước. Hãy che các bước bằng một tấm thẻ, thử làm bài toán, rồi mới nhìn.
-6. Một khung có tên “Mệnh đề” chứa một quy tắc luôn đúng. Khung “Chứng minh (Vì sao lại như vậy)” sau nó cho lí do, thường kèm một bức tranh.
+6. Một khung có tên “Mệnh đề” chứa một quy tắc luôn đúng. Khung “Chứng minh (Vì sao lại như vậy)” sau nó cho lý do, thường kèm một bức tranh.
 7. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi mà nhiều người học mắc phải.
 8. Ở cuối mỗi bài, bạn hãy thử làm các câu hỏi có tên “Tự kiểm tra” trước khi học tiếp. Đáp án của chúng nằm ở cuối chương.
 9. Mỗi chương có một trò chơi. Hãy chơi cùng một người bạn hoặc cùng gia đình.

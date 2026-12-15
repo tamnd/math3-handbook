@@ -59,7 +59,7 @@ Sáu tấm thẻ cho trò chơi. Trên các tấm thẻ tô màu, kết quả l�
 1. Úp các tấm thẻ xuống thành một chồng.
 2. Đến lượt mình, bạn lấy một tấm thẻ. Nói “lớn hơn” nếu kết quả lớn hơn số thứ nhất, hoặc “nhỏ hơn” nếu kết quả nhỏ hơn hoặc bằng số thứ nhất. Nói vì sao: “0.5 nhỏ hơn 1, vậy kết quả lớn hơn.”
 3. Rồi tìm kết quả. Bạn cùng chơi kiểm tra nó bằng một phép nhân.
-4. Bạn được 1 điểm khi nói “lớn hơn” hay “nhỏ hơn” với lí do đúng, và 1 điểm khi có kết quả đúng.
+4. Bạn được 1 điểm khi nói “lớn hơn” hay “nhỏ hơn” với lý do đúng, và 1 điểm khi có kết quả đúng.
 5. Sau khi mỗi người chơi 6 lượt, người có nhiều điểm hơn thắng.
 
 Để trò chơi khó hơn, hãy dùng các số chia có hai chữ số sau dấu thập phân, chẳng hạn $1.2 \div 0.04$.

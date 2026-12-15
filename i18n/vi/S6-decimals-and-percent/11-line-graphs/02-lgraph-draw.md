@@ -30,7 +30,7 @@ Ba bước vẽ biểu đồ đoạn thẳng của cây đậu. (a) Các trục,
 
 Một thang đo tốt có bốn tính chất:
 
-- Nó bắt đầu từ 0, trừ khi có lí do để không làm vậy. @sec:lgraph-scale đưa ra một lí do.
+- Nó bắt đầu từ 0, trừ khi có lý do để không làm vậy. @sec:lgraph-scale đưa ra một lý do.
 - Các khoảng bằng nhau biểu diễn các bước bằng nhau.
 - Nó đi quá giá trị lớn nhất một chút.
 - Nó có khoảng 5 đến 20 bước, để vừa với tờ giấy và các điểm không quá gần nhau.

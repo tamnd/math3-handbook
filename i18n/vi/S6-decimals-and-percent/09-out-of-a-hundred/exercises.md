@@ -40,7 +40,7 @@ Hãy viết tỉ số phần trăm của mỗi điểm từ A đến D trong @fi
 :::
 
 ::: figure fig:pcent-practice-line {fig=s6-pcent-practice-line width=0.95}
-Một tia số từ 0 % đến 200 % với một vạch ở mỗi 10 %. Chỉ có 0 %, 100 % và 200 % được ghi số. Điểm B nằm chính giữa hai vạch. Các điểm A, B, C và D nằm trên tia số.
+Một trục số từ 0 % đến 200 % với một vạch ở mỗi 10 %. Chỉ có 0 %, 100 % và 200 % được ghi số. Điểm B nằm chính giữa hai vạch. Các điểm A, B, C và D nằm trên trục số.
 :::
 
 ::: exercise exr:pcent-fractions-to-percents {level=2}
@@ -61,7 +61,7 @@ Một túi có 100 hạt cườm. $\frac{1}{4}$ số hạt màu đỏ, 0.4 số 
 :::
 
 ::: exercise exr:pcent-books {level=2}
-Mỗi lớp có mục tiêu đọc 100 quyển sách trong một học kì. Lớp A đọc 160 quyển và lớp B đọc 85 quyển. Hãy viết mỗi số lượng thành tỉ số phần trăm của mục tiêu và thành số thập phân. Lớp nào vượt mục tiêu?
+Mỗi lớp có mục tiêu đọc 100 quyển sách trong một học kỳ. Lớp A đọc 160 quyển và lớp B đọc 85 quyển. Hãy viết mỗi số lượng thành tỉ số phần trăm của mục tiêu và thành số thập phân. Lớp nào vượt mục tiêu?
 :::
 
 ::: exercise exr:pcent-cards {level=2}

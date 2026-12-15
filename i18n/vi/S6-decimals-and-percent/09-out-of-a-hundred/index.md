@@ -14,14 +14,14 @@ Vườn trường, được chia thành 100 ô đất bằng nhau. 35 ô cà chu
 
 Lan nhìn sơ đồ khu vườn. “Mỗi ô là một phần trăm của khu vườn,” bạn ấy nói. “Vậy cà chua được 35 phần trăm của khu vườn, tức là 0.35.” Cô giáo mỉm cười. “Đúng rồi. Người ta còn có một cách viết ngắn cho 35 phần trăm. Người ta viết 35 %.”
 
-Ben thấy kí hiệu % trên một túi đất, trên pin của một chiếc điện thoại và trên một tấm biển trong cửa hàng. “Có phải nó luôn có nghĩa là các phần của một trăm không?” bạn ấy hỏi. Trong chương này, bạn học phần trăm là gì, vì sao nó cũng là một phân số và một số thập phân, và vì sao phần trăm có thể lớn hơn 100.
+Ben thấy ký hiệu % trên một túi đất, trên pin của một chiếc điện thoại và trên một tấm biển trong cửa hàng. “Có phải nó luôn có nghĩa là các phần của một trăm không?” bạn ấy hỏi. Trong chương này, bạn học phần trăm là gì, vì sao nó cũng là một phân số và một số thập phân, và vì sao phần trăm có thể lớn hơn 100.
 
 ## Mục tiêu
 
 Trong chương này, bạn học cách:
 
 - nói phần trăm là gì: một số đếm các phần trăm, nên 1 % là $\frac{1}{100}$ và 100 % là toàn bộ;
-- biểu diễn một tỉ số phần trăm trên hình vuông một trăm ô và trên tia số;
+- biểu diễn một tỉ số phần trăm trên hình vuông một trăm ô và trên trục số;
 - viết một tỉ số phần trăm thành phân số và thành số thập phân, và viết một phân số hay một số thập phân thành tỉ số phần trăm;
 - nhớ các tỉ số phần trăm mốc 10 %, 20 %, 25 %, 50 % và 75 %, cùng các phân số của chúng;
 - dùng các tỉ số phần trăm lớn hơn 100 %, như 130 % của một mục tiêu;

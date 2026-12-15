@@ -12,7 +12,7 @@ Những ý tưởng mới trong toán học có thể cần nhiều thời gian 
 
 ## Kiến thức này dẫn tới đâu
 
-Ở Chương 3, bạn so sánh và làm tròn số thập phân, từng hàng một, với bảng của chương này. Ở Chương 5 và Chương 6, bạn nhân và chia số thập phân cho một số bất kì, và các quy tắc của chương này cho bạn biết các chữ số đi về đâu. Ở Chương 8, các hàng của bảng có tên của các đơn vị đo: một mi-li-mét là một phần nghìn của một mét, và một ki-lô-gam là một nghìn gam. Sau này, trong môn khoa học, bạn viết các số rất lớn và rất nhỏ bằng lũy thừa của mười, chẳng hạn $3 \times 10^8$ cho tốc độ ánh sáng tính bằng mét trên giây. Cách viết này dựa trên quy tắc: nhân với 10 thì mỗi chữ số chuyển đi một hàng.
+Ở Chương 3, bạn so sánh và làm tròn số thập phân, từng hàng một, với bảng của chương này. Ở Chương 5 và Chương 6, bạn nhân và chia số thập phân cho một số bất kỳ, và các quy tắc của chương này cho bạn biết các chữ số đi về đâu. Ở Chương 8, các hàng của bảng có tên của các đơn vị đo: một mi-li-mét là một phần nghìn của một mét, và một ki-lô-gam là một nghìn gam. Sau này, trong môn khoa học, bạn viết các số rất lớn và rất nhỏ bằng lũy thừa của mười, chẳng hạn $3 \times 10^8$ cho tốc độ ánh sáng tính bằng mét trên giây. Cách viết này dựa trên quy tắc: nhân với 10 thì mỗi chữ số chuyển đi một hàng.
 
 ## Dành cho người lớn đọc sách cùng trẻ
 

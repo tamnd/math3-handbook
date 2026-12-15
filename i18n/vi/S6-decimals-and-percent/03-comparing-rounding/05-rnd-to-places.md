@@ -25,7 +25,7 @@ Khi bạn làm tròn đến số tự nhiên gần nhất, số đã làm tròn 
 :::
 
 ::: proof (Vì sao lại như vậy)
-Hãy xét một chữ số thập phân. Số đó nằm giữa hai phần mười liền nhau, chẳng hạn 2.9 và 3.0. Hai phần mười này cách nhau 0.1, và điểm chính giữa cách mỗi phần mười là 0.05. Làm tròn cho ta phần mười gần hơn trong hai phần mười đó, hoặc phần mười lớn hơn khi số đó ở đúng điểm chính giữa. Số đó không bao giờ cách phần mười gần hơn quá 0.05, và nó cách mỗi phần mười đúng 0.05 khi ở điểm chính giữa. Lí do đó cũng đúng với số tự nhiên, là các số cách nhau 1, và với phần trăm, là các số cách nhau 0.01.
+Hãy xét một chữ số thập phân. Số đó nằm giữa hai phần mười liền nhau, chẳng hạn 2.9 và 3.0. Hai phần mười này cách nhau 0.1, và điểm chính giữa cách mỗi phần mười là 0.05. Làm tròn cho ta phần mười gần hơn trong hai phần mười đó, hoặc phần mười lớn hơn khi số đó ở đúng điểm chính giữa. Số đó không bao giờ cách phần mười gần hơn quá 0.05, và nó cách mỗi phần mười đúng 0.05 khi ở điểm chính giữa. Lý do đó cũng đúng với số tự nhiên, là các số cách nhau 1, và với phần trăm, là các số cách nhau 0.01.
 :::
 
 ::: example ex:rnd-one-place (Làm tròn đến một chữ số thập phân)

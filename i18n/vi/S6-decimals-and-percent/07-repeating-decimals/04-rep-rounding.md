@@ -45,9 +45,9 @@ Tám tấm thẻ phân số cho trò chơi. Số thập phân trên các tấm t
 :::
 
 1. Úp các tấm thẻ xuống thành một chồng.
-2. Đến lượt mình, bạn lấy một tấm thẻ. Nói “kết thúc” hoặc “lặp lại”. Rồi nêu lí do bằng phép thử trên mẫu số. Nhớ rút gọn phân số trước.
+2. Đến lượt mình, bạn lấy một tấm thẻ. Nói “kết thúc” hoặc “lặp lại”. Rồi nêu lý do bằng phép thử trên mẫu số. Nhớ rút gọn phân số trước.
 3. Bạn cùng chơi kiểm tra bằng một phép chia theo cột hoặc bằng máy tính bỏ túi.
-4. Bạn được 1 điểm khi nói đúng từ với lí do đúng. Nếu số thập phân kết thúc, bạn được thêm 1 điểm khi viết ra số thập phân đó.
+4. Bạn được 1 điểm khi nói đúng từ với lý do đúng. Nếu số thập phân kết thúc, bạn được thêm 1 điểm khi viết ra số thập phân đó.
 5. Sau khi mỗi người chơi 8 lượt, người có nhiều điểm hơn thắng.
 
 Để trò chơi khó hơn, người chơi nói “lặp lại” cũng phải viết số thập phân với gạch ngang trên.

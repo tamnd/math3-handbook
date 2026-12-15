@@ -23,7 +23,7 @@ Không có số thập phân kết thúc nào bằng $\frac{1}{3}$.
 :::
 
 ::: proof (Vì sao lại như vậy)
-Một số thập phân kết thúc là một phân số có mẫu số 10, 100, 1000, và cứ thế. Giả sử $\frac{1}{3} = \frac{N}{1000}$ với một số tự nhiên $N$ nào đó. Khi đó $3 \times N = 1000$. Nhưng $1000 = 999 + 1$, và $999 = 3 \times 333$. Vậy 1000 chia cho 3 dư 1, và không có số tự nhiên $N$ nào cho $3 \times N = 1000$. Lí do này cũng dùng được cho 10, 100 và mọi lũy thừa lớn hơn của mười: mỗi số đó là một số chỉ gồm chữ số 9, cộng thêm 1.
+Một số thập phân kết thúc là một phân số có mẫu số 10, 100, 1000, và cứ thế. Giả sử $\frac{1}{3} = \frac{N}{1000}$ với một số tự nhiên $N$ nào đó. Khi đó $3 \times N = 1000$. Nhưng $1000 = 999 + 1$, và $999 = 3 \times 333$. Vậy 1000 chia cho 3 dư 1, và không có số tự nhiên $N$ nào cho $3 \times N = 1000$. Lý do này cũng dùng được cho 10, 100 và mọi lũy thừa lớn hơn của mười: mỗi số đó là một số chỉ gồm chữ số 9, cộng thêm 1.
 :::
 
 ## Phóng to trên trục số

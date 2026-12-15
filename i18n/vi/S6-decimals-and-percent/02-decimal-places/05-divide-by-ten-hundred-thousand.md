@@ -13,7 +13,7 @@ Phép chia cho 10 làm ngược lại phép nhân với 10. Vậy nếu các ch�
 Hãy nhìn @fig:dpl-divide-chart. Mỗi dòng bằng dòng ở trên chia cho 10. Mỗi chữ số chuyển sang phải một hàng. Khi các chữ số đi qua dấu chấm, ta viết chữ số 0 vào các hàng trống giữa dấu chấm và chữ số đầu tiên.
 
 ::: figure fig:dpl-divide-chart {fig=s6-dpl-divide-chart width=1}
-Một bảng giá trị theo vị trí với các dòng 45, 4.5, 0.45 và 0.045. Mỗi dòng bằng dòng ở trên chia cho 10. Các mũi tên nối mỗi chữ số với cùng chữ số đó ở hàng bên phải. Các chữ số 0 lấp đầy các hàng trống đứng trước các chữ số.
+Một bảng giá trị theo hàng với các dòng 45, 4.5, 0.45 và 0.045. Mỗi dòng bằng dòng ở trên chia cho 10. Các mũi tên nối mỗi chữ số với cùng chữ số đó ở hàng bên phải. Các chữ số 0 lấp đầy các hàng trống đứng trước các chữ số.
 :::
 
 ::: proposition prop:dpl-divide-power (Chia cho 10, 100 và 1000)
@@ -21,7 +21,7 @@ Một bảng giá trị theo vị trí với các dòng 45, 4.5, 0.45 và 0.045.
 :::
 
 ::: proof (Vì sao lại như vậy)
-Một phép chia hỏi số mà ta nhân lên để được lại số ban đầu. Nếu ta chuyển các chữ số của 45 sang phải một hàng, ta được 4.5. Theo @prop:dpl-times-power, $10 \times 4.5 = 45$, vì các chữ số chuyển ngược lại sang trái một hàng. Vậy $45 \div 10 = 4.5$. Lí do đó cũng đúng với 100 và 1000, với hai hàng và ba hàng. Ta cũng có thể thấy điều này bằng phân số: chia cho 10 là tìm $\frac{1}{10}$ của số đó, và $\frac{1}{10}$ của 4 chục là 4 đơn vị.
+Một phép chia hỏi số mà ta nhân lên để được lại số ban đầu. Nếu ta chuyển các chữ số của 45 sang phải một hàng, ta được 4.5. Theo @prop:dpl-times-power, $10 \times 4.5 = 45$, vì các chữ số chuyển ngược lại sang trái một hàng. Vậy $45 \div 10 = 4.5$. Lý do đó cũng đúng với 100 và 1000, với hai hàng và ba hàng. Ta cũng có thể thấy điều này bằng phân số: chia cho 10 là tìm $\frac{1}{10}$ của số đó, và $\frac{1}{10}$ của 4 chục là 4 đơn vị.
 :::
 
 ::: example ex:dpl-one-sheet (Một tờ giấy dày bao nhiêu?)

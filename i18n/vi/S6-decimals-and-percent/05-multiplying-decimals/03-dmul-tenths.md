@@ -18,7 +18,7 @@ Một hình vuông một trăm ô. 3 cột đầu tiên được tô màu nhạt
 
 Hình chữ nhật được tô màu có 3 cột, mỗi cột 7 hình vuông nhỏ, vậy nó có $3 \times 7 = 21$ hình vuông nhỏ. Mỗi hình vuông nhỏ là một phần trăm. Vậy $0.3 \times 0.7 = 0.21$.
 
-Đây là một quy tắc cho hai phần mười bất kì. Một phần mười của chiều rộng và một phần mười của chiều cao tạo thành một hình vuông nhỏ, tức là một phần trăm. Vậy một phần mười nhân một phần mười là một phần trăm. Khi bạn nhân phần mười với phần mười, bạn được phần trăm.
+Đây là một quy tắc cho hai phần mười bất kỳ. Một phần mười của chiều rộng và một phần mười của chiều cao tạo thành một hình vuông nhỏ, tức là một phần trăm. Vậy một phần mười nhân một phần mười là một phần trăm. Khi bạn nhân phần mười với phần mười, bạn được phần trăm.
 
 Bây giờ hãy nhìn lại luống vườn ở @fig:dmul-opening. Nó có 6 cột, mỗi cột 4 hình vuông nhỏ. Vậy $0.6 \times 0.4 = 0.24$, như Lan đã tìm ra.
 

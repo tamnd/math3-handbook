@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=history}
-Simon Stevin sống từ năm 1548 đến năm 1620, ở vùng đất nay là Bỉ và Hà Lan. Năm 1585 ông in một cuốn sách nhỏ dày hai mươi chín trang có tên “Phần mười” (The Tenth). Trong đó ông giải thích một cách đơn giản về phân số thập phân cho bất kì ai làm việc với các con số [@oconnor2004st]. Ông viết rằng tiền xu, các đơn vị đo và các quả cân chia theo phần mười rồi sẽ có ở khắp nơi, và đó chỉ là vấn đề thời gian. Cách viết số thập phân của ông được các nhà toán học khác dùng theo, và nó dần trở thành dấu thập phân mà ngày nay ta dùng. Ở Chương 8 bạn gặp hệ mét, hệ đo lường đếm các đơn vị đo theo phần mười, như ông mong muốn.
+Simon Stevin sống từ năm 1548 đến năm 1620, ở vùng đất nay là Bỉ và Hà Lan. Năm 1585 ông in một cuốn sách nhỏ dày hai mươi chín trang có tên “Phần mười” (The Tenth). Trong đó ông giải thích một cách đơn giản về phân số thập phân cho bất kỳ ai làm việc với các con số [@oconnor2004st]. Ông viết rằng tiền xu, các đơn vị đo và các quả cân chia theo phần mười rồi sẽ có ở khắp nơi, và đó chỉ là vấn đề thời gian. Cách viết số thập phân của ông được các nhà toán học khác dùng theo, và nó dần trở thành dấu thập phân mà ngày nay ta dùng. Ở Chương 8 bạn gặp hệ mét, hệ đo lường đếm các đơn vị đo theo phần mười, như ông mong muốn.
 :::
 
 ::: note {for=history}
@@ -16,7 +16,7 @@ Không phải nước nào cũng viết dấu thập phân là một dấu chấ
 
 ## Kiến thức này dẫn tới đâu
 
-Ở Chương 2, bảng giá trị theo vị trí tiếp tục qua hàng phần trăm đến hàng phần nghìn, và bạn thấy các chữ số dịch chuyển thế nào khi bạn nhân với 10. Chương 3 so sánh các số thập phân bằng hình vuông một trăm ô và trục số, và các Chương 4 đến 6 tính toán với chúng. Chương 7 quay lại với $\frac{1}{3}$, số không có cách viết thập phân theo phần mười hay phần trăm. Ở Chương 9, một phần trăm có thêm một cách viết nữa: 1 phần trăm viết là 1 %, vậy 0.35 là 35 %.
+Ở Chương 2, bảng giá trị theo hàng tiếp tục qua hàng phần trăm đến hàng phần nghìn, và bạn thấy các chữ số dịch chuyển thế nào khi bạn nhân với 10. Chương 3 so sánh các số thập phân bằng hình vuông một trăm ô và trục số, và các Chương 4 đến 6 tính toán với chúng. Chương 7 quay lại với $\frac{1}{3}$, số không có cách viết thập phân theo phần mười hay phần trăm. Ở Chương 9, một phần trăm có thêm một cách viết nữa: 1 phần trăm viết là 1 %, vậy 0.35 là 35 %.
 
 ## Dành cho người lớn đọc sách cùng trẻ
 

@@ -51,7 +51,7 @@ Hãy điền vào chỗ trống. (a) $\square \times 3.5 = 350$ (b) $4.2 \div \s
 :::
 
 ::: exercise exr:dpl-kim {level=2}
-Kim viết $100 \times 0.3 = 0.300$. Bạn ấy đã làm gì? Hãy giải thích lỗi của bạn ấy bằng một bảng giá trị theo vị trí, và cho đáp số đúng.
+Kim viết $100 \times 0.3 = 0.300$. Bạn ấy đã làm gì? Hãy giải thích lỗi của bạn ấy bằng một bảng giá trị theo hàng, và cho đáp số đúng.
 :::
 
 ::: exercise exr:dpl-card-stack {level=2}

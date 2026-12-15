@@ -35,7 +35,7 @@ Hãy lấy một số lớn hơn 0, và nhân nó với một số thứ hai. Kh
 :::
 
 ::: proof (Vì sao lại như vậy)
-Hãy nghĩ về $8 \times 0.5$ như 0.5 của 8. Ít hơn 1 lần trọn vẹn 8 thì nhỏ hơn 8. Bây giờ hãy nghĩ về $8 \times 1.5$ như $8 \times 1$ và thêm $8 \times 0.5$, tức là $8 + 4$. Nhiều hơn 1 lần trọn vẹn 8 thì lớn hơn 8. Cách nghĩ này đúng với bất kì số nào thay cho 8.
+Hãy nghĩ về $8 \times 0.5$ như 0.5 của 8. Ít hơn 1 lần trọn vẹn 8 thì nhỏ hơn 8. Bây giờ hãy nghĩ về $8 \times 1.5$ như $8 \times 1$ và thêm $8 \times 0.5$, tức là $8 + 4$. Nhiều hơn 1 lần trọn vẹn 8 thì lớn hơn 8. Cách nghĩ này đúng với bất kỳ số nào thay cho 8.
 :::
 
 ::: pitfall pit:dmul-makes-bigger (Phép nhân không phải lúc nào cũng làm cho lớn hơn)

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Vẽ các hình vuông nhỏ mất thời gian. Một quy tắc cho ta tích của hai số thập phân bất kì một cách nhanh chóng, và mô hình diện tích cho thấy vì sao quy tắc đó đúng.
+Vẽ các hình vuông nhỏ mất thời gian. Một quy tắc cho ta tích của hai số thập phân bất kỳ một cách nhanh chóng, và mô hình diện tích cho thấy vì sao quy tắc đó đúng.
 
 ## Nhân, rồi đếm
 

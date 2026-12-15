@@ -32,7 +32,7 @@ Một hình vuông một trăm ô có 3 cột đầy và 5 ô nữa được tô
 
 Mỗi cột đầy có 10 ô, vậy 3 cột có 30 ô. Cùng với 5 ô nữa, có 35 ô. Vậy 0.35 là 3 phần mười và 5 phần trăm, và nó cũng là 35 phần trăm:
 $$0.35 = \tfrac{3}{10} + \tfrac{5}{100} = \tfrac{30}{100} + \tfrac{5}{100} = \tfrac{35}{100}.$$
-Đây là lí do ta có thể đọc 0.35 là “ba mươi lăm phần trăm”. Cái tên cho bạn biết số ô.
+Đây là lý do ta có thể đọc 0.35 là “ba mươi lăm phần trăm”. Cái tên cho bạn biết số ô.
 
 ::: proposition prop:tenth-ten-hundredths (Phần mười và phần trăm)
 Một phần mười là 10 phần trăm: $\frac{1}{10} = \frac{10}{100}$. Vậy một số có $a$ phần mười và $b$ phần trăm là $10 \times a + b$ phần trăm. Ví dụ, $0.35 = \frac{35}{100}$ và $0.08 = \frac{8}{100}$.

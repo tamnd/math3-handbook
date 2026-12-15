@@ -24,14 +24,14 @@ Trong chương này, bạn học cách:
 
 - chia một phần trăm thành 10 phần bằng nhau và gọi mỗi phần là một phần nghìn;
 - đọc và viết các số thập phân có đến ba chữ số sau dấu chấm, như 2.345;
-- nói giá trị của mỗi chữ số trong một số thập phân, bằng một bảng giá trị theo vị trí;
+- nói giá trị của mỗi chữ số trong một số thập phân, bằng một bảng giá trị theo hàng;
 - viết một số thập phân thành một tổng, như $2.345 = 2 + 0.3 + 0.04 + 0.005$;
 - nhân và chia một số thập phân với 10, 100 và 1000, và nói vì sao các chữ số chuyển chỗ.
 
 ## Trước khi bắt đầu
 
-Bạn biết phần mười và phần trăm, và bạn viết được chúng thành số thập phân, như 0.7 và 0.35 (Chương 1). Bạn biết bảng giá trị theo vị trí cho số tự nhiên (S2, Chương 1), và bạn nhân được một số tự nhiên với 10, 100 và 1000 (S4, Chương 4). Bạn viết được một phân số với một mẫu số khác, như $\frac{3}{10} = \frac{30}{100}$ (S5, Chương 3).
+Bạn biết phần mười và phần trăm, và bạn viết được chúng thành số thập phân, như 0.7 và 0.35 (Chương 1). Bạn biết bảng giá trị theo hàng cho số tự nhiên (S2, Chương 1), và bạn nhân được một số tự nhiên với 10, 100 và 1000 (S4, Chương 4). Bạn viết được một phân số với một mẫu số khác, như $\frac{3}{10} = \frac{30}{100}$ (S5, Chương 3).
 
 ::: note {for=parents}
-Chương này mở rộng bảng giá trị theo vị trí sang bên phải dấu chấm. Mỗi hàng có giá trị bằng mười lần hàng ở bên phải nó, ở cả hai phía của dấu chấm, nên bảng không có quy tắc riêng nào cho số thập phân. Sau đó, chương giải thích phép nhân và phép chia cho 10, 100 và 1000. Nhiều người lớn đã học “dời dấu phẩy”. Sách này nói “các chữ số chuyển chỗ, dấu chấm đứng yên”, vì mỗi chữ số chuyển sang hàng có giá trị gấp mười lần. Hai cách mô tả cho cùng một đáp số, nhưng cách thứ hai cho biết lí do. Có hai lỗi thường gặp. Lỗi thứ nhất là “thêm một chữ số 0” khi nhân với 10, cho ra $2.5 \times 10 = 2.50$. Lỗi thứ hai là quên các chữ số 0 giữ chỗ cho các hàng, cho ra $3 \div 100 = 0.3$. Hãy đề nghị trẻ đặt các chữ số vào một bảng và nói giá trị của mỗi chữ số trước và sau.
+Chương này mở rộng bảng giá trị theo hàng sang bên phải dấu chấm. Mỗi hàng có giá trị bằng mười lần hàng ở bên phải nó, ở cả hai phía của dấu chấm, nên bảng không có quy tắc riêng nào cho số thập phân. Sau đó, chương giải thích phép nhân và phép chia cho 10, 100 và 1000. Nhiều người lớn đã học “dời dấu phẩy”. Sách này nói “các chữ số chuyển chỗ, dấu chấm đứng yên”, vì mỗi chữ số chuyển sang hàng có giá trị gấp mười lần. Hai cách mô tả cho cùng một đáp số, nhưng cách thứ hai cho biết lý do. Có hai lỗi thường gặp. Lỗi thứ nhất là “thêm một chữ số 0” khi nhân với 10, cho ra $2.5 \times 10 = 2.50$. Lỗi thứ hai là quên các chữ số 0 giữ chỗ cho các hàng, cho ra $3 \div 100 = 0.3$. Hãy đề nghị trẻ đặt các chữ số vào một bảng và nói giá trị của mỗi chữ số trước và sau.
 :::

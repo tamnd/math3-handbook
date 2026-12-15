@@ -26,7 +26,7 @@ Các số trên thang đo là 36, 37, 38 và 39. Giữa 37 và 38 có 5 khoảng
 
 $$1 \div 5 = 0.2.$$
 
-Vậy các vạch giữa 37 và 38 là 37.2, 37.4, 37.6 và 37.8. Thang đo là một tia số với các bước 0.2, cũng như các tia số ở Chương 1 có các bước 0.1.
+Vậy các vạch giữa 37 và 38 là 37.2, 37.4, 37.6 và 37.8. Thang đo là một trục số với các bước 0.2, cũng như các trục số ở Chương 1 có các bước 0.1.
 
 ::: example ex:lgraph-read-decimal (Số đo lúc 10 giờ)
 Hãy đi lên từ 10 đến điểm, rồi đi ngang sang thang đo. Điểm nằm trên vạch thứ hai phía trên 38. Mỗi vạch là 0.2 độ, nên số đo là $38 + 0.2 + 0.2 = 38.4$ °C.

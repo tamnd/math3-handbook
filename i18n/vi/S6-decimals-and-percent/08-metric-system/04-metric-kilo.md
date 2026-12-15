@@ -43,7 +43,7 @@ Dung tích của một cái bình là lượng chất lỏng mà nó chứa đư
 Một cái ca đo chứa được 1 L. Các vạch nằm ở mỗi 100 mL. Bên phải, chúng có các số từ 200 mL đến 1000 mL. Bên trái, cũng các vạch đó có các số từ 0.2 L đến 1 L. Mực nước ở 700 mL.
 :::
 
-Mực nước ở 700 mL. Ở bên trái, cũng vạch đó là 0.7 L, vì $700 \div 1000 = 0.7$. Mỗi vạch 100 mL là 0.1 L, một phần mười của một lít. Vậy cái ca là một tia số chia theo phần mười, dựng đứng.
+Mực nước ở 700 mL. Ở bên trái, cũng vạch đó là 0.7 L, vì $700 \div 1000 = 0.7$. Mỗi vạch 100 mL là 0.1 L, một phần mười của một lít. Vậy cái ca là một trục số chia theo phần mười, dựng đứng.
 
 ::: example ex:metric-juice (Những cốc nước ép)
 Một chai chứa 1.2 L nước ép. Lan rót ra các cốc 200 mL. Bạn ấy rót đầy được bao nhiêu cốc? 1.2 L là 1200 mL, và $1200 \div 200 = 6$. Bạn ấy rót đầy được 6 cốc.

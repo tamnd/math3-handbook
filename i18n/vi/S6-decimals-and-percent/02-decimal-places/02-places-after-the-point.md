@@ -6,14 +6,14 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ở S2 và S4, bạn đã dùng một bảng giá trị theo vị trí cho số tự nhiên: đơn vị, chục, trăm, nghìn và hơn nữa. Mỗi hàng có giá trị bằng 10 đơn vị của hàng ở bên phải nó. Bây giờ bảng tiếp tục qua khỏi dấu chấm.
+Ở S2 và S4, bạn đã dùng một bảng giá trị theo hàng cho số tự nhiên: đơn vị, chục, trăm, nghìn và hơn nữa. Mỗi hàng có giá trị bằng 10 đơn vị của hàng ở bên phải nó. Bây giờ bảng tiếp tục qua khỏi dấu chấm.
 
 ## Bảng ở cả hai phía của dấu chấm
 
 Hãy nhìn @fig:dpl-chart. Dấu chấm nằm sau hàng đơn vị. Ở bên phải nó là hàng phần mười, hàng phần trăm và hàng phần nghìn. Các mũi tên phía trên bảng cho biết mỗi hàng có giá trị bằng 10 đơn vị của hàng ở bên phải nó, ở cả hai phía của dấu chấm.
 
 ::: figure fig:dpl-chart {fig=s6-dpl-chart width=1}
-Một bảng giá trị theo vị trí từ hàng trăm đến hàng phần nghìn, với một dấu chấm sau hàng đơn vị. Dòng thứ nhất chứa 2.345, và dòng thứ hai chứa 306.07. Các mũi tên cho biết mỗi hàng gấp 10 lần hàng ở bên phải nó.
+Một bảng giá trị theo hàng từ hàng trăm đến hàng phần nghìn, với một dấu chấm sau hàng đơn vị. Dòng thứ nhất chứa 2.345, và dòng thứ hai chứa 306.07. Các mũi tên cho biết mỗi hàng gấp 10 lần hàng ở bên phải nó.
 :::
 
 Ở dòng thứ nhất, số đó là 2.345. Chữ số 2 có giá trị 2 đơn vị. Chữ số 3 có giá trị 3 phần mười, chữ số 4 có giá trị 4 phần trăm và chữ số 5 có giá trị 5 phần nghìn. Ở dòng thứ hai, số đó là 306.07. Nó có 3 trăm, 0 chục, 6 đơn vị, 0 phần mười và 7 phần trăm.
@@ -21,7 +21,7 @@ Một bảng giá trị theo vị trí từ hàng trăm đến hàng phần ngh�
 Tên các hàng sau dấu chấm đều bắt đầu bằng “phần”: phần mười, phần trăm, phần nghìn. Tên các hàng trước dấu chấm không có “phần”: chục, trăm, nghìn. Hàng đơn vị nằm ở giữa. Không có hàng “phần đơn vị”.
 
 ::: proposition prop:dpl-place-worth (Giá trị của một hàng)
-Trong một bảng giá trị theo vị trí, mỗi hàng có giá trị gấp 10 lần hàng ở bên phải nó, và bằng một phần mười hàng ở bên trái nó. Điều này đúng ở trước dấu chấm và cả ở sau dấu chấm.
+Trong một bảng giá trị theo hàng, mỗi hàng có giá trị gấp 10 lần hàng ở bên phải nó, và bằng một phần mười hàng ở bên trái nó. Điều này đúng ở trước dấu chấm và cả ở sau dấu chấm.
 :::
 
 ::: proof (Vì sao lại như vậy)

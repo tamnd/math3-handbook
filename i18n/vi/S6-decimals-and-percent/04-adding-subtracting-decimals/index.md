@@ -29,7 +29,7 @@ Trong chương này, bạn học cách:
 
 ## Trước khi bắt đầu
 
-Bạn đã biết cộng và trừ các số tự nhiên theo cột, có nhớ và có tách một chục (S2, Chương 4 đến 6). Bạn đã biết cộng các phân số cùng mẫu số, như $\frac{3}{10} + \frac{4}{10} = \frac{7}{10}$ (S5, Chương 5). Từ Chương 1 và 2 của cuốn sách này, bạn đã biết đọc và viết phần mười, phần trăm và phần nghìn, và bạn biết bảng giá trị theo vị trí có dấu thập phân.
+Bạn đã biết cộng và trừ các số tự nhiên theo cột, có nhớ và có tách một chục (S2, Chương 4 đến 6). Bạn đã biết cộng các phân số cùng mẫu số, như $\frac{3}{10} + \frac{4}{10} = \frac{7}{10}$ (S5, Chương 5). Từ Chương 1 và 2 của cuốn sách này, bạn đã biết đọc và viết phần mười, phần trăm và phần nghìn, và bạn biết bảng giá trị theo hàng có dấu thập phân.
 
 ::: note {for=parents}
 Cộng và trừ số thập phân không cần ý tưởng nào mới. Mỗi chữ số đếm đơn vị, phần mười hoặc phần trăm, và ta cộng phần mười với phần mười, phần trăm với phần trăm, như với các phân số cùng mẫu số. “Đặt các dấu thập phân thẳng hàng” là dạng thập phân của ý này. Lỗi hay gặp là lỗi của Ben trong câu chuyện: trẻ đặt các chữ số cuối cùng thẳng hàng, như với các số tự nhiên. Lỗi thứ hai xuất hiện với $5.2 - 1.75$, khi số ở trên không có phần trăm: một số trẻ hạ chữ số 5 xuống kết quả. Hãy bảo trẻ đọc mỗi chữ số cùng với hàng của nó, và ước lượng bằng số tự nhiên trước mỗi phép tính.

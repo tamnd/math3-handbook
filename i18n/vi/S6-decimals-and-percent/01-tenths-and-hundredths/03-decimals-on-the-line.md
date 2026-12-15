@@ -6,9 +6,9 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trên trục số, mỗi số thập phân là một điểm. Một phần mười là một bước từ một vạch đến vạch tiếp theo. Để tìm phần trăm, ta nhìn kĩ hơn vào một bước.
+Trên trục số, mỗi số thập phân là một điểm. Một phần mười là một bước từ một vạch đến vạch tiếp theo. Để tìm phần trăm, ta nhìn kỹ hơn vào một bước.
 
-## Nhìn kĩ hơn một phần mười
+## Nhìn kỹ hơn một phần mười
 
 Hãy nhìn trục số ở trên trong @fig:tenth-zoom. Nó đi từ 0 đến 1 theo phần mười. 0.35 ở đâu? Nó có 3 phần mười, vậy nó ở sau 0.3. Nó có ít hơn 4 phần mười, vậy nó ở trước 0.4. Điểm 0.35 nằm giữa 0.3 và 0.4.
 

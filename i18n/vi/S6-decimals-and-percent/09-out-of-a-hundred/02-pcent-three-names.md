@@ -19,13 +19,13 @@ Vậy một số thập phân có $a$ phần mười và $b$ phần trăm là $1
 :::
 
 ::: proof (Vì sao lại như vậy)
-Kí hiệu % có nghĩa là phần trăm, nên $p$ % là $p$ phần trăm, tức là $\frac{p}{100}$. Theo @prop:tenth-ten-hundredths, một số thập phân có $a$ phần mười và $b$ phần trăm là $10 \times a + b$ phần trăm. Đó là $10 \times a + b$ %. Số 0.4 có 4 phần mười và 0 phần trăm, nên nó là $10 \times 4 + 0 = 40$ phần trăm, tức là 40 %.
+Ký hiệu % có nghĩa là phần trăm, nên $p$ % là $p$ phần trăm, tức là $\frac{p}{100}$. Theo @prop:tenth-ten-hundredths, một số thập phân có $a$ phần mười và $b$ phần trăm là $10 \times a + b$ phần trăm. Đó là $10 \times a + b$ %. Số 0.4 có 4 phần mười và 0 phần trăm, nên nó là $10 \times 4 + 0 = 40$ phần trăm, tức là 40 %.
 :::
 
-Vậy để viết một số thập phân thành tỉ số phần trăm, hãy đếm số phần trăm của nó. Để viết một tỉ số phần trăm thành số thập phân, hãy viết các phần trăm sau dấu thập phân. @fig:pcent-three-names cho thấy ba tên gọi trên cùng một tia số.
+Vậy để viết một số thập phân thành tỉ số phần trăm, hãy đếm số phần trăm của nó. Để viết một tỉ số phần trăm thành số thập phân, hãy viết các phần trăm sau dấu thập phân. @fig:pcent-three-names cho thấy ba tên gọi trên cùng một trục số.
 
 ::: figure fig:pcent-three-names {fig=s6-pcent-three-names width=0.95}
-Một tia số từ 0 đến 1. Phía trên tia số là các phân số 0, $\frac{1}{4}$, $\frac{1}{2}$, $\frac{3}{4}$ và 1. Phía dưới tia số là cũng các số đó viết thành số thập phân và thành tỉ số phần trăm.
+Một trục số từ 0 đến 1. Phía trên trục số là các phân số 0, $\frac{1}{4}$, $\frac{1}{2}$, $\frac{3}{4}$ và 1. Phía dưới trục số là cũng các số đó viết thành số thập phân và thành tỉ số phần trăm.
 :::
 
 ::: example ex:pcent-to-decimal (Từ tỉ số phần trăm sang số thập phân)
@@ -43,7 +43,7 @@ Lan viết 8 % thành 0.8. Nhưng 0.8 là 8 phần mười, tức là 80 phần 
 Một số phân số được dùng thường xuyên đến mức nhớ tỉ số phần trăm của chúng sẽ có ích. Đó là các mốc. Để tìm tỉ số phần trăm của một phân số, hãy tìm một phân số bằng nó có mẫu số 100 (S5, Chương 3):
 $$\frac{1}{2} = \frac{50}{100} = 50\,\%, \qquad \frac{1}{4} = \frac{25}{100} = 25\,\%, \qquad \frac{3}{4} = \frac{75}{100} = 75\,\%,$$
 $$\frac{1}{5} = \frac{20}{100} = 20\,\%, \qquad \frac{1}{10} = \frac{10}{100} = 10\,\%.$$
-Bạn đã thấy $\frac{1}{2}$, $\frac{1}{4}$ và $\frac{3}{4}$ trên tia số trong @fig:pcent-three-names. Hình vuông một trăm ô cho thấy rõ các phần năm. Hãy nhìn @fig:pcent-fifths.
+Bạn đã thấy $\frac{1}{2}$, $\frac{1}{4}$ và $\frac{3}{4}$ trên trục số trong @fig:pcent-three-names. Hình vuông một trăm ô cho thấy rõ các phần năm. Hãy nhìn @fig:pcent-fifths.
 
 ::: figure fig:pcent-fifths {fig=s6-pcent-fifths width=0.8}
 Một hình vuông một trăm ô được chia thành 5 dải bằng nhau, mỗi dải 20 ô. Ba dải được tô màu. Đó là $\frac{3}{5}$ của hình vuông, 60 ô, hay 60 %.

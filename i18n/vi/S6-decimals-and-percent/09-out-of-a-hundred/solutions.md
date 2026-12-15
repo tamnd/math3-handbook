@@ -110,5 +110,5 @@ Hãy viết 25 % và 40 % thành phân số. Rồi so sánh mỗi phân số v�
 :::
 
 ::: solution exr:pcent-three-eighths
-$25\,\% = \frac{1}{4} = \frac{2}{8}$, và $\frac{3}{8}$ lớn hơn $\frac{2}{8}$. Vậy phần được tô màu nhiều hơn 25 %. Tiếp theo, $40\,\% = \frac{2}{5}$. Với mẫu số chung 40, $\frac{3}{8} = \frac{15}{40}$ và $\frac{2}{5} = \frac{16}{40}$. Vậy $\frac{3}{8}$ bé hơn $\frac{2}{5}$, và phần được tô màu ít hơn 40 %. Nó nằm giữa 25 % và 40 %.
+$25\,\% = \frac{1}{4} = \frac{2}{8}$, và $\frac{3}{8}$ lớn hơn $\frac{2}{8}$. Vậy phần được tô màu nhiều hơn 25 %. Tiếp theo, $40\,\% = \frac{2}{5}$. Với mẫu số chung 40, $\frac{3}{8} = \frac{15}{40}$ và $\frac{2}{5} = \frac{16}{40}$. Vậy $\frac{3}{8}$ nhỏ hơn $\frac{2}{5}$, và phần được tô màu ít hơn 40 %. Nó nằm giữa 25 % và 40 %.
 :::

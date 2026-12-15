@@ -32,7 +32,7 @@ Trong chương này, bạn học cách:
 
 ## Trước khi bắt đầu
 
-Bạn biết phần mười và phần trăm (Chương 1), phần nghìn và bảng giá trị theo vị trí cho số thập phân (Chương 2). Bạn so sánh được các số tự nhiên bằng các dấu $<$ và $>$ (S1, Chương 3), và theo từng hàng (S2, Chương 2). Bạn làm tròn được một số tự nhiên đến hàng chục gần nhất và hàng trăm gần nhất (S2, Chương 7). Bạn biết các phân số bằng nhau, chẳng hạn $\frac{3}{10} = \frac{30}{100}$ (S5, Chương 3).
+Bạn biết phần mười và phần trăm (Chương 1), phần nghìn và bảng giá trị theo hàng cho số thập phân (Chương 2). Bạn so sánh được các số tự nhiên bằng các dấu $<$ và $>$ (S1, Chương 3), và theo từng hàng (S2, Chương 2). Bạn làm tròn được một số tự nhiên đến hàng chục gần nhất và hàng trăm gần nhất (S2, Chương 7). Bạn biết các phân số bằng nhau, chẳng hạn $\frac{3}{10} = \frac{30}{100}$ (S5, Chương 3).
 
 ::: note {for=parents}
 Chương này có hai phần: so sánh và làm tròn. Khi so sánh, có hai lỗi thường gặp. Nhiều trẻ nghĩ rằng 2.25 lớn hơn 2.3, vì 25 lớn hơn 3. Các em đọc các chữ số sau dấu chấm như một số tự nhiên, nên với các em, số thập phân dài hơn thì lớn hơn. Những trẻ khác nghĩ rằng 0.4 lớn hơn 0.45, vì phần mười là phần lớn hơn phần trăm, nên với các em, số thập phân ngắn hơn thì lớn hơn. Cả hai lỗi đều biến mất khi có một hình vẽ. Trên hình vuông một trăm ô, 0.3 là 3 cột đầy, còn 0.25 là 2 cột đầy và 5 ô. Sau đó, chương viết $0.3 = 0.30$, để cả hai số cùng đếm theo phần trăm: 30 phần trăm nhiều hơn 25. Khi làm tròn, lỗi thường gặp là làm tròn theo từng bước, chẳng hạn 2.47 thành 2.5 rồi thành 3. Hãy hỏi trẻ: “Số tự nhiên nào gần hơn? Hãy chỉ cho mình trên trục số.”

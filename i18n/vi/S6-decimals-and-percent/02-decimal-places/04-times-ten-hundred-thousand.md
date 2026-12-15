@@ -23,7 +23,7 @@ Vậy $10 \times 0.04 = 0.4$. Chữ số 4 ở hàng phần trăm, và bây gi�
 Bây giờ hãy nhìn @fig:dpl-times-chart. Mỗi dòng bằng 10 lần dòng ở trên. Mỗi chữ số chuyển sang trái một hàng, và dấu chấm không di chuyển.
 
 ::: figure fig:dpl-times-chart {fig=s6-dpl-times-chart width=1}
-Một bảng giá trị theo vị trí với các dòng 0.347, 3.47, 34.7 và 347. Mỗi dòng bằng 10 lần dòng ở trên. Các mũi tên nối mỗi chữ số với cùng chữ số đó ở hàng bên trái.
+Một bảng giá trị theo hàng với các dòng 0.347, 3.47, 34.7 và 347. Mỗi dòng bằng 10 lần dòng ở trên. Các mũi tên nối mỗi chữ số với cùng chữ số đó ở hàng bên trái.
 :::
 
 ::: proposition prop:dpl-times-power (Nhân với 10, 100 và 1000)

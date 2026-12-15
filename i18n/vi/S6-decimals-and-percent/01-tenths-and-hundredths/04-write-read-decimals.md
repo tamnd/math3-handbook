@@ -6,14 +6,14 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ở S4 bạn đã dùng bảng giá trị theo vị trí cho các số tự nhiên. Mỗi hàng có giá trị gấp 10 lần hàng ở bên phải nó: một chục là 10 đơn vị, và một trăm là 10 chục. Bảng tiếp tục sang bên phải hàng đơn vị theo cùng cách đó. Một phần mười là 10 phần trăm, như một chục là 10 đơn vị.
+Ở S4 bạn đã dùng bảng giá trị theo hàng cho các số tự nhiên. Mỗi hàng có giá trị gấp 10 lần hàng ở bên phải nó: một chục là 10 đơn vị, và một trăm là 10 chục. Bảng tiếp tục sang bên phải hàng đơn vị theo cùng cách đó. Một phần mười là 10 phần trăm, như một chục là 10 đơn vị.
 
-## Bảng giá trị theo vị trí
+## Bảng giá trị theo hàng
 
 Hãy nhìn @fig:tenth-chart. Bảng có ba cột: đơn vị, phần mười và phần trăm. Dấu thập phân nằm trên đường kẻ giữa cột đơn vị và cột phần mười.
 
 ::: figure fig:tenth-chart {fig=s6-tenth-chart width=0.85}
-Một bảng giá trị theo vị trí với các cột đơn vị, phần mười và phần trăm. Một dấu chấm nằm sau hàng đơn vị ở mỗi dòng. Các dòng biểu diễn 0.3, 0.35, 2.05 và 1.4.
+Một bảng giá trị theo hàng với các cột đơn vị, phần mười và phần trăm. Một dấu chấm nằm sau hàng đơn vị ở mỗi dòng. Các dòng biểu diễn 0.3, 0.35, 2.05 và 1.4.
 :::
 
 Hãy đọc mỗi dòng từ trái sang phải.

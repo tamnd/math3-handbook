@@ -65,7 +65,7 @@ Lan tìm 35 % của 400. Bạn ấy thấy 30 % là 120, rồi bạn ấy cộng
 
 Theo @prop:pcof-one-percent, $p$ % của $A$ là $p \times (A \div 100)$. Bạn cũng có thể viết $p$ % thành số thập phân rồi nhân. Ví dụ, 35 % là 0.35, và 35 % của 400 là $0.35 \times 400 = 140$, cùng đáp số với cách dùng các bước. Bạn đã học nhân một số thập phân với một số tự nhiên ở Chương 5.
 
-Trước khi nhân, hãy ước lượng bằng một mốc. Khi đó bạn thấy được đáp số có hợp lí không.
+Trước khi nhân, hãy ước lượng bằng một mốc. Khi đó bạn thấy được đáp số có hợp lý không.
 
 ::: example ex:pcof-estimate (Ước lượng, rồi tìm)
 Hãy tìm 48 % của 300. Trước hết hãy ước lượng.
@@ -78,5 +78,5 @@ Một phép ước lượng cũng bắt được các lỗi về dấu thập ph
 ::: check chk:pcof-ten-and-one
 1. Hãy tìm 1 % và 6 % của 500.
 2. Hãy tìm 15 % của 80 bằng các bước 10 % và 5 %.
-3. 52 % của 70 lớn hơn hay bé hơn 35? Hãy nói vì sao bạn biết mà không cần tính.
+3. 52 % của 70 lớn hơn hay nhỏ hơn 35? Hãy nói vì sao bạn biết mà không cần tính.
 :::

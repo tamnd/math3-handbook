@@ -46,7 +46,7 @@ Ba trục số từ 0 đến 6. Có 3 bước nhảy 2, 6 bước nhảy 1 và 1
 Bước nhảy càng ngắn thì càng có nhiều bước nhảy. Trong 6 có 6 lần bước nhảy 1. Trong 6 có nhiều hơn 6 lần một bước nhảy ngắn hơn 1. Vậy $6 \div 0.5 = 12$ lớn hơn 6.
 
 ::: pitfall pit:ddiv-always-smaller (Phép chia không phải lúc nào cũng làm một số nhỏ đi)
-Lúc đầu Kim nghĩ rằng phép chia làm một số nhỏ đi. Với các số tự nhiên, điều này đúng khi ta chia cho 2, 3 hoặc nhiều hơn. Nhưng khi ta chia cho một số nhỏ hơn 1, kết quả lớn hơn số mà ta chia. Nhiều người lớn cũng thấy điều này lạ. Hãy hỏi “Có bao nhiêu lần?”, và kết quả trở nên hợp lí: một bình rót được nhiều cốc nhỏ.
+Lúc đầu Kim nghĩ rằng phép chia làm một số nhỏ đi. Với các số tự nhiên, điều này đúng khi ta chia cho 2, 3 hoặc nhiều hơn. Nhưng khi ta chia cho một số nhỏ hơn 1, kết quả lớn hơn số mà ta chia. Nhiều người lớn cũng thấy điều này lạ. Hãy hỏi “Có bao nhiêu lần?”, và kết quả trở nên hợp lý: một bình rót được nhiều cốc nhỏ.
 :::
 
 ::: check chk:ddiv-how-many-fit

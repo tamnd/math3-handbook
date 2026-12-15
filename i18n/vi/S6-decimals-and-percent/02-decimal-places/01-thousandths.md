@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Ở Chương 1, bạn đã chia một cái nguyên thành 10 phần bằng nhau, là các phần mười. Rồi bạn chia mỗi phần mười thành 10 phần bằng nhau, là các phần trăm. Ta có thể làm tiếp: chia mỗi phần trăm thành 10 phần bằng nhau.
 
-## Nhìn kĩ hơn trên trục số
+## Nhìn kỹ hơn trên trục số
 
 Hãy nhìn @fig:dpl-zoom. Trục số ở trên đi từ 0 đến 1 theo phần mười. Đoạn từ 0.3 đến 0.4 được tô màu. Trục số ở giữa cho thấy đoạn này được kéo giãn ra, để ta nhìn thấy nhiều hơn. Nó được chia thành 10 phần trăm: 0.31, 0.32 và cứ thế đến 0.39. Rồi đoạn từ 0.34 đến 0.35 lại được kéo giãn ra, trên trục số ở dưới. Nó cũng được chia thành 10 phần bằng nhau.
 

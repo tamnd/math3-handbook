@@ -27,11 +27,11 @@ Trong chương này, bạn học cách:
 - vẽ một biểu đồ đoạn thẳng từ một bảng, với một thang đo tốt;
 - đọc một thang đo có bước 0.2, 0.5 hoặc 2;
 - tìm sự thay đổi giữa hai thời điểm, và tìm đoạn có sự thay đổi lớn nhất;
-- đọc giữa hai điểm, và nói khi nào việc nối các điểm là hợp lí.
+- đọc giữa hai điểm, và nói khi nào việc nối các điểm là hợp lý.
 
 ## Trước khi bắt đầu
 
-Bạn đọc được một tia số, một cây thước và thang đo của một ca đo (Chương 8). Bạn so sánh được các số thập phân (Chương 3) và trừ được các số thập phân (Chương 4). Bạn đã từng đọc bảng. Giấy kẻ ô, một cây thước và một bút chì sẽ giúp ích trong mọi mục.
+Bạn đọc được một trục số, một cây thước và thang đo của một ca đo (Chương 8). Bạn so sánh được các số thập phân (Chương 3) và trừ được các số thập phân (Chương 4). Bạn đã từng đọc bảng. Giấy kẻ ô, một cây thước và một bút chì sẽ giúp ích trong mọi mục.
 
 ::: note {for=parents}
 Một biểu đồ đoạn thẳng cho thấy một số đo thay đổi theo thời gian như thế nào. Mỗi điểm là một số đo trong một bảng, và các đoạn thẳng nối các số đo theo thứ tự. Trẻ thường xem một biểu đồ đoạn thẳng như hình vẽ một ngọn đồi hay một con đường, chứ không phải một tập hợp các số đo. Có bốn lỗi thường gặp. Trẻ đọc trục thời gian thay cho thang đo. Trẻ nghĩ rằng mỗi vạch nhỏ trên thang đo là 1. Trẻ vẽ một thang đo có các bước không đều. Trẻ nhầm điểm cao nhất với đoạn dốc nhất. Ở nhà, hãy đo một thứ gì đó thay đổi: nhiệt độ ngoài trời mỗi giờ, một cây mỗi tuần, nước trong một chai khi cả nhà uống. Hãy cùng vẽ biểu đồ, và đề nghị trẻ kể câu chuyện mà đường biểu diễn cho thấy.

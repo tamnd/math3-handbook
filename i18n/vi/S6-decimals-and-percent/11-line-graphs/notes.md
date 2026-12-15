@@ -12,7 +12,7 @@ Ai đã vẽ biểu đồ đoạn thẳng đầu tiên thuộc loại này? Will
 
 ## Kiến thức này dẫn tới đâu
 
-Ở S9, bạn vẽ biểu đồ quãng đường mà một chiếc ô tô hay một người đi bộ đi được theo thời gian. Ở đó, độ dốc của một đoạn là tốc độ, và @prop:lgraph-steep trở thành quy tắc “đoạn càng dốc thì chuyển động càng nhanh”. Về sau, trong đại số, bạn vẽ đồ thị của một quy tắc như $y = 2x + 1$ và thấy rằng độ dốc của nó ở mọi chỗ đều như nhau. Biểu đồ đoạn thẳng còn xuất hiện trên mọi tờ báo, trong mọi bản tin thời tiết và mọi quyển sách khoa học, nên các kĩ năng của chương này là những kĩ năng để đọc hiểu thế giới.
+Ở S9, bạn vẽ biểu đồ quãng đường mà một chiếc ô tô hay một người đi bộ đi được theo thời gian. Ở đó, độ dốc của một đoạn là tốc độ, và @prop:lgraph-steep trở thành quy tắc “đoạn càng dốc thì chuyển động càng nhanh”. Về sau, trong đại số, bạn vẽ đồ thị của một quy tắc như $y = 2x + 1$ và thấy rằng độ dốc của nó ở mọi chỗ đều như nhau. Biểu đồ đoạn thẳng còn xuất hiện trên mọi tờ báo, trong mọi bản tin thời tiết và mọi quyển sách khoa học, nên các kỹ năng của chương này là những kỹ năng để đọc hiểu thế giới.
 
 ## Dành cho người lớn đọc sách cùng trẻ
 

@@ -21,13 +21,13 @@ Ta có thể viết độ dài này theo hai cách.
 - Theo mi-li-mét: 4 cm là 40 mm, vậy 4 cm và 6 mm là $40 + 6 = 46$ mm.
 - Theo xăng-ti-mét: 6 mm là 6 phần mười của một xăng-ti-mét, vậy 4 cm và 6 mm là 4.6 cm.
 
-@fig:metric-mm-line cho thấy phần thước từ 4 cm đến 5 cm dưới dạng một tia số. Dưới mỗi vạch là độ dài theo xăng-ti-mét, và trên mỗi vạch là cũng độ dài đó theo mi-li-mét. Chấm tròn nằm ở 4.6 cm, tức là 46 mm.
+@fig:metric-mm-line cho thấy phần thước từ 4 cm đến 5 cm dưới dạng một trục số. Dưới mỗi vạch là độ dài theo xăng-ti-mét, và trên mỗi vạch là cũng độ dài đó theo mi-li-mét. Chấm tròn nằm ở 4.6 cm, tức là 46 mm.
 
 ::: figure fig:metric-mm-line {fig=s6-metric-mm-line width=0.95}
-Phần thước từ 4 cm đến 5 cm dưới dạng một tia số chia theo phần mười. Dưới các vạch: 4, 4.1, 4.2 và cứ thế đến 5, theo xăng-ti-mét. Trên các vạch: 40, 41, 42 và cứ thế đến 50, theo mi-li-mét. Một chấm tròn nằm ở 4.6 cm, tức là 46 mm.
+Phần thước từ 4 cm đến 5 cm dưới dạng một trục số chia theo phần mười. Dưới các vạch: 4, 4.1, 4.2 và cứ thế đến 5, theo xăng-ti-mét. Trên các vạch: 40, 41, 42 và cứ thế đến 50, theo mi-li-mét. Một chấm tròn nằm ở 4.6 cm, tức là 46 mm.
 :::
 
-Đây lại là tia số của Chương 1. Mỗi mi-li-mét là một phần mười của một xăng-ti-mét, nên cây thước là một tia số chia theo phần mười, với xăng-ti-mét là một đơn vị.
+Đây lại là trục số của Chương 1. Mỗi mi-li-mét là một phần mười của một xăng-ti-mét, nên cây thước là một trục số chia theo phần mười, với xăng-ti-mét là một đơn vị.
 
 ::: pitfall pit:metric-four-oh-six (Một dấu thập phân giữa hai đơn vị)
 Ben đọc 4 cm và 6 mm rồi viết 4.06 cm. Nhưng 4.06 cm là 4 cm và 6 phần trăm của một xăng-ti-mét. Một mi-li-mét là một phần mười của một xăng-ti-mét, nên chữ số 6 nằm ở hàng phần mười: 4.6 cm. Dấu thập phân không phải là một dấu để nối hai đơn vị. Các chữ số sau dấu thập phân là các phần của đơn vị đứng trước dấu thập phân.

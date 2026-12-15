@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ở Chương 2, bạn đã thấy rằng một chữ số 0 ở cuối một số thập phân không làm thay đổi số đó. Trong mục này, ta xem xét lí do, vì đó là công cụ đầu tiên để so sánh số thập phân.
+Ở Chương 2, bạn đã thấy rằng một chữ số 0 ở cuối một số thập phân không làm thay đổi số đó. Trong mục này, ta xem xét lý do, vì đó là công cụ đầu tiên để so sánh số thập phân.
 
 ## Cùng một phần, hai tên gọi
 
@@ -31,7 +31,7 @@ Khi bạn viết thêm một chữ số 0 vào cuối một số thập phân, s
 :::
 
 ::: proof (Vì sao lại như vậy)
-Hãy viết số thập phân thành phân số. Ví dụ, $0.3 = \frac{3}{10}$ và $0.30 = \frac{30}{100}$. Hãy nhân cả tử số và mẫu số của $\frac{3}{10}$ với 10. Bạn được $\frac{30}{100}$, một phân số bằng nó (S5, Chương 3). Tương tự, $0.30 = \frac{30}{100} = \frac{300}{1000} = 0.300$. Mỗi chữ số 0 mới nhân cả tử số và mẫu số với 10, nên phân số vẫn giữ nguyên. Trong bảng giá trị theo vị trí, chữ số 0 mới vào một hàng trống ở bên phải. Mỗi chữ số khác vẫn ở hàng của nó, nên giá trị của nó vẫn như trước.
+Hãy viết số thập phân thành phân số. Ví dụ, $0.3 = \frac{3}{10}$ và $0.30 = \frac{30}{100}$. Hãy nhân cả tử số và mẫu số của $\frac{3}{10}$ với 10. Bạn được $\frac{30}{100}$, một phân số bằng nó (S5, Chương 3). Tương tự, $0.30 = \frac{30}{100} = \frac{300}{1000} = 0.300$. Mỗi chữ số 0 mới nhân cả tử số và mẫu số với 10, nên phân số vẫn giữ nguyên. Trong bảng giá trị theo hàng, chữ số 0 mới vào một hàng trống ở bên phải. Mỗi chữ số khác vẫn ở hàng của nó, nên giá trị của nó vẫn như trước.
 :::
 
 ::: example ex:rnd-write-same (Viết với nhiều chữ số thập phân hơn)
