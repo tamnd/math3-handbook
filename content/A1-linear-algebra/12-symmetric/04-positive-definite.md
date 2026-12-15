@@ -48,6 +48,9 @@ $$ A = LDL^{\mathsf T} , \qquad \mathbf{x}^{\mathsf T}A\mathbf{x} = (L^{\mathsf 
 For $\mathbf{x} \neq \mathbf{0}$ the vector $L^{\mathsf T}\mathbf{x}$ is not zero, since $L^{\mathsf T}$ is invertible, and every $d_k > 0$. So the sum is positive.
 :::
 
+::: lean thm:positive-definite-tests
+:::
+
 The factorization @eq:ldlt is worth keeping. For a symmetric matrix that needs no row exchanges, the multipliers of elimination already give the upper factor: $U = DL^{\mathsf T}$. Formula @eq:ldlt also writes the energy as a sum of squares with the pivots as coefficients, and this is what [completing the square]{.idx} does by hand. For example, $2x^2 + 2xy + 2y^2 = 2(x + \tfrac12 y)^2 + \tfrac32 y^2$ has the pivots 2 and $\tfrac32$ and the multiplier $\tfrac12$.
 
 ::: example ex:sym-second-difference (The second difference matrix)

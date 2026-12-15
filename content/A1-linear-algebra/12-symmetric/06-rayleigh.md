@@ -23,6 +23,9 @@ $$ R(\mathbf{x}) = \frac{\lambda_1y_1^2 + \dots + \lambda_ny_n^2}{y_1^2 + \dots 
 a weighted average of the eigenvalues with the weights $y_k^2 \ge 0$, not all 0. An average lies between the smallest and the largest of the numbers averaged. At $\mathbf{x} = \mathbf{q}_1$ the vector $\mathbf{y}$ is $\mathbf{e}_1$, and $R = \lambda_1$; at $\mathbf{q}_n$, $R = \lambda_n$.
 :::
 
+::: lean thm:rayleigh
+:::
+
 The theorem turns the largest eigenvalue into the answer of a maximum problem: $\lambda_1$ is the largest energy of a unit vector. On the unit sphere, $R$ is the energy itself. @fig:rayleigh-sphere colours the sphere by $R$ for $A = \operatorname{diag}(3, 2, 1)$. The darkest points are $\pm\mathbf{e}_1$ and the lightest are $\pm\mathbf{e}_3$. At $\mathbf{e}_2$ the quotient is neither a maximum nor a minimum: it grows toward $\mathbf{e}_1$ and falls toward $\mathbf{e}_3$. The middle eigenvalue is a saddle value, and @exr:sym-courant-fischer shows how to reach it with a maximum and a minimum together.
 
 ::: figure fig:rayleigh-sphere {fig=a1-rayleigh-sphere width=0.5}

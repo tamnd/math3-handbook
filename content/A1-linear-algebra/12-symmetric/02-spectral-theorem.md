@@ -32,6 +32,9 @@ $$ Q = Q_1\begin{bmatrix} 1 & \mathbf{0}^{\mathsf T} \\ \mathbf{0} & Q_2 \end{bm
 The block matrix has orthonormal columns, and a product of orthogonal matrices is orthogonal, since $(Q_1P)^{\mathsf T}(Q_1P) = P^{\mathsf T}Q_1^{\mathsf T}Q_1P = I$. Multiplying the blocks gives $Q^{\mathsf T}AQ = \Lambda$, so $A = Q\Lambda Q^{\mathsf T}$.
 :::
 
+::: lean thm:spectral-real
+:::
+
 The proof finds one eigenvector, splits it off, and repeats on the space orthogonal to it. Symmetry did two jobs: it made the eigenvalue real, and it made the first row of $B$ zero after its first entry, so that the problem of size $n - 1$ is a symmetric problem again.
 
 Here are three consequences. Every symmetric matrix is diagonalizable, even when an eigenvalue repeats. An eigenvalue that is a root of multiplicity $m$ of the characteristic polynomial appears $m$ times on the diagonal of $\Lambda$ and so has $m$ orthonormal eigenvectors among the columns of $Q$. And the eigenspaces for different eigenvalues are orthogonal to each other, by @thm:symmetric-real-eigenvalues. To find $Q$ by hand, take an orthonormal basis of each eigenspace, with the Gram-Schmidt process where the eigenspace has dimension 2 or more.

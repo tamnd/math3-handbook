@@ -41,6 +41,9 @@ $$ \lambda\, (\mathbf{x} \cdot \mathbf{y}) = (A\mathbf{x}) \cdot \mathbf{y} = \m
 So $(\lambda - \mu)(\mathbf{x} \cdot \mathbf{y}) = 0$, and $\lambda \neq \mu$ gives $\mathbf{x} \cdot \mathbf{y} = 0$.
 :::
 
+::: lean thm:symmetric-real-eigenvalues
+:::
+
 The proof of part 2 used only the rule $(A\mathbf{x}) \cdot \mathbf{y} = \mathbf{x} \cdot (A\mathbf{y})$. In words: a symmetric matrix can move from one side of a dot product to the other. This one rule is the reason for everything in this chapter.
 
 ::: example ex:sym-three-eigen (Eigenvalues of a 3 by 3 symmetric matrix)

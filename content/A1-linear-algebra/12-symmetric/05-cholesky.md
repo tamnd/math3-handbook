@@ -18,6 +18,9 @@ If $A = LL^{\mathsf T}$ with positive diagonal, then $L$ is invertible, so its t
 For uniqueness, let $LL^{\mathsf T} = MM^{\mathsf T}$ with both factors lower triangular with positive diagonals. Then $M^{-1}L = M^{\mathsf T}(L^{\mathsf T})^{-1}$. The left side is lower triangular and the right side is upper triangular, so both equal one diagonal matrix $E$, and $L = ME$. Then $MM^{\mathsf T} = LL^{\mathsf T} = ME^2M^{\mathsf T}$, so $E^2 = I$. The diagonal entries of $E$ are $l_{kk}/m_{kk} > 0$, so $E = I$ and $L = M$.
 :::
 
+::: lean thm:cholesky
+:::
+
 ## Computing the factor
 
 To compute $L$ we do not need $LDL^{\mathsf T}$ first. Compare the entries of $A$ and $LL^{\mathsf T}$ in the lower triangle. For $i \ge j$, the entry $(i, j)$ of $LL^{\mathsf T}$ is the dot product of rows $i$ and $j$ of $L$, and row $j$ ends at column $j$:

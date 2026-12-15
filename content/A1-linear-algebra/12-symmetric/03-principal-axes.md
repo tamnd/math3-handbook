@@ -38,6 +38,9 @@ The lines of $\mathbf{q}_1, \dots, \mathbf{q}_n$ are the **principal axes** of t
 Since $QQ^{\mathsf T} = I$, $\mathbf{x} = Q\mathbf{y}$. Then $\mathbf{x}^{\mathsf T}A\mathbf{x} = \mathbf{y}^{\mathsf T}Q^{\mathsf T}Q\Lambda Q^{\mathsf T}Q\mathbf{y} = \mathbf{y}^{\mathsf T}\Lambda\mathbf{y} = \sum_k \lambda_ky_k^2$.
 :::
 
+::: lean cor:principal-axes
+:::
+
 The numbers $y_1, \dots, y_n$ are the coordinates of $\mathbf{x}$ in the orthonormal basis $\mathbf{q}_1, \dots, \mathbf{q}_n$. The change from $\mathbf{x}$ to $\mathbf{y}$ keeps lengths and angles, so a curve keeps its shape and its size in the new coordinates.
 
 ::: example ex:sym-ellipse (An ellipse)
