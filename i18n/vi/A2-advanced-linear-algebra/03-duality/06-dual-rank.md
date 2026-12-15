@@ -12,7 +12,7 @@ A1 đã chứng minh rằng không gian hàng và không gian cột của một 
 
 ::: theorem thm:dual-map-rank (Một ánh xạ và đối ngẫu của nó có cùng hạng)
 Cho $V$ và $W$ hữu hạn chiều, và cho $T \colon V \to W$ là tuyến tính. Khi đó
-$$ \operatorname{im} T' = (\ker T)^0 \qquad \text{and} \qquad \operatorname{rank} T' = \operatorname{rank} T . $$ {#eq:dual-rank}
+$$ \operatorname{im} T' = (\ker T)^0 \qquad \text{và} \qquad \operatorname{rank} T' = \operatorname{rank} T . $$ {#eq:dual-rank}
 :::
 
 ::: proof

@@ -12,7 +12,7 @@ Một không gian con $W$ của $V$ có thể được mô tả từ bên trong,
 
 ::: definition def:dual-annihilator (Linh hóa tử)
 Cho $W$ là một không gian con của $V$. **Linh hóa tử** của $W$ là tập các phiếm hàm bằng không trên $W$:
-$$ W^0 = \{ \varphi \in V^{*} : \varphi(w) = 0 \text{ for all } w \in W \} . $$
+$$ W^0 = \{ \varphi \in V^{*} : \varphi(w) = 0 \text{ với mọi } w \in W \} . $$
 :::
 
 $W^0$ là một không gian con của $V^{*}$: nếu $\varphi$ và $\psi$ bằng không trên $W$ thì $\varphi + \psi$ và $c\varphi$ cũng vậy. Có hai trường hợp hiển nhiên: $\{0\}^0 = V^{*}$, và $V^0 = \{0\}$. Không gian con càng lớn thì một phiếm hàm càng phải thỏa mãn nhiều điều kiện, nên linh hóa tử càng nhỏ: nếu $W_1 \subseteq W_2$ thì $W_2^0 \subseteq W_1^0$.
@@ -47,7 +47,7 @@ Một cơ sở của $W^0$ dễ viết ra từ một cơ sở thích hợp của
 ## Không gian con của V và của đối ngẫu của nó
 
 Linh hóa tử biến các không gian con của $V$ thành các không gian con của $V^{*}$. Theo chiều ngược lại, một tập $S$ các phiếm hàm có một tập không điểm chung
-$$ Z(S) = \{ v \in V : \varphi(v) = 0 \text{ for all } \varphi \in S \} , $$
+$$ Z(S) = \{ v \in V : \varphi(v) = 0 \text{ với mọi } \varphi \in S \} , $$
 là một không gian con của $V$. Với một tập các hàng, $Z(S)$ là tập nghiệm của hệ thuần nhất có các hàng đó. Trong trường hợp hữu hạn chiều, hai phép toán này đảo ngược nhau.
 
 ::: proposition prop:dual-annihilator-match (Không gian con của V và của đối ngẫu của nó tương ứng với nhau)
