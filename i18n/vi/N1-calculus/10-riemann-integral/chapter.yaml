@@ -1,0 +1,9 @@
+title: Tích phân Riemann
+source: content/N1-calculus/10-riemann-integral/chapter.yaml
+source_hash: "9295553b"
+translator: agent
+reviewed_by: ""
+budget: 32
+concepts: [interval-partition, lower-sum, upper-sum, refinement, lower-integral, upper-integral, riemann-integrable, riemann-integral, tagged-partition, riemann-sum, mesh]
+figures: [n1-area-problem, n1-lower-upper-sums, n1-refinement, n1-riemann-criterion, n1-monotone-telescoping, n1-continuous-integrable, n1-integral-additivity, n1-mean-value-integral, n1-riemann-sum-tags, n1-dirichlet-not-integrable]
+sources: [abbott2015, spivak2008, rudin1976, bressoud2008, darboux1875, lebesgue1902, heath1921, cauchy1821, oconnor1998r]

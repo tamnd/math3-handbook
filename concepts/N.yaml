@@ -506,13 +506,16 @@
 - id: interval-partition
   term:
     en: partition of an interval
+    vi: phân hoạch
   forms:
     en: [partitions of an interval]
+    vi: [phân hoạch của một khoảng]
   home: N1/10-riemann-integral/02-ri-darboux
   prerequisites: [interval]
 - id: lower-sum
   term:
     en: lower sum
+    vi: tổng dưới
   forms:
     en: [lower sums]
   home: N1/10-riemann-integral/02-ri-darboux
@@ -520,6 +523,7 @@
 - id: upper-sum
   term:
     en: upper sum
+    vi: tổng trên
   forms:
     en: [upper sums]
   home: N1/10-riemann-integral/02-ri-darboux
@@ -527,38 +531,47 @@
 - id: refinement
   term:
     en: refinement
+    vi: phân hoạch mịn hơn
   forms:
     en: [refinements, common refinement]
+    vi: [phân hoạch mịn chung]
   home: N1/10-riemann-integral/02-ri-darboux
   prerequisites: [interval-partition]
 - id: lower-integral
   term:
     en: lower integral
+    vi: tích phân dưới
   home: N1/10-riemann-integral/03-ri-definition
   prerequisites: [lower-sum, supremum]
 - id: upper-integral
   term:
     en: upper integral
+    vi: tích phân trên
   home: N1/10-riemann-integral/03-ri-definition
   prerequisites: [upper-sum, infimum]
 - id: riemann-integrable
   term:
     en: Riemann integrable
+    vi: khả tích Riemann
   forms:
     en: [integrable]
+    vi: [khả tích]
   home: N1/10-riemann-integral/03-ri-definition
   prerequisites: [lower-integral, upper-integral]
 - id: riemann-integral
   term:
     en: Riemann integral
+    vi: tích phân Riemann
   forms:
     en: [integral, integrals]
+    vi: [tích phân]
   home: N1/10-riemann-integral/03-ri-definition
   prerequisites: [riemann-integrable]
   mathlib: intervalIntegral
 - id: tagged-partition
   term:
     en: tagged partition
+    vi: phân hoạch có đánh dấu
   forms:
     en: [tagged partitions]
   home: N1/10-riemann-integral/07-ri-riemann-sums
@@ -566,6 +579,7 @@
 - id: riemann-sum
   term:
     en: Riemann sum
+    vi: tổng Riemann
   forms:
     en: [Riemann sums]
   home: N1/10-riemann-integral/07-ri-riemann-sums
@@ -573,6 +587,9 @@
 - id: mesh
   term:
     en: mesh
+    vi: đường kính
+  forms:
+    vi: [đường kính của phân hoạch]
   home: N1/10-riemann-integral/07-ri-riemann-sums
   prerequisites: [interval-partition]
 # N1 Calculus, Chapter 14
