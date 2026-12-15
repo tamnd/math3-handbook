@@ -1,0 +1,7 @@
+# The labels of figs/A2/a2-tp-strassen-speed.py in Vietnamese.
+'time (s)': 'thời gian (s)'
+'school': 'phổ thông'
+'Strassen': 'Strassen'
+'(a)~time of one product': '(a)~thời gian của một phép nhân'
+'school time / Strassen time': 'thời gian phổ thông / thời gian Strassen'
+'(b)~the ratio; above 1 Strassen wins': '(b)~tỉ số; trên 1 thì Strassen thắng'
