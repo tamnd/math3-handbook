@@ -22,7 +22,7 @@ The medians $AD$, $BE$ and $CF$ meet at $G$. The midsegment $FE$ is parallel to 
 ::: proof
 The point $E$ is between $A$ and $C$, and $F$ is between $A$ and $B$. By @lem:ctr-cevians-cross, the medians $BE$ and $CF$ meet at a point $G$ that is between $B$ and $E$ and between $C$ and $F$.
 
-By the midpoint theorem (@thm:pgm-midpoint), $FE \parallel BC$ and $FE = \tfrac{1}{2} BC$. Compare the triangles $GFE$ and $GCB$. The angles $\angle FGE$ and $\angle CGB$ are vertical angles, so they are equal (@thm:prf-vertical-angles). The angles $\angle GFE$ and $\angle GCB$ are alternate angles at the parallels $FE$ and $BC$ cut by the line $CF$. The points $E$ and $B$ are on opposite sides of $CF$, because the segment $BE$ meets $CF$ at $G$. So these angles are equal (@thm:pll-parallel-alternate). By the test AA (@thm:smr-aa), $\triangle GFE \sim \triangle GCB$, and the ratio is
+By the midpoint theorem (@thm:pgm-midpoint), $FE \parallel BC$ and $FE = \tfrac{1}{2} BC$. Compare the triangles $GFE$ and $GCB$. The angles $\angle FGE$ and $\angle CGB$ are vertically opposite angles, so they are equal (@thm:prf-vertical-angles). The angles $\angle GFE$ and $\angle GCB$ are alternate angles at the parallels $FE$ and $BC$ cut by the line $CF$. The points $E$ and $B$ are on opposite sides of $CF$, because the segment $BE$ meets $CF$ at $G$. So these angles are equal (@thm:pll-parallel-alternate). By the test AA (@thm:smr-aa), $\triangle GFE \sim \triangle GCB$, and the ratio is
 $$ \frac{GE}{GB} = \frac{GF}{GC} = \frac{FE}{CB} = \frac{1}{2} . $$
 So $BG = 2\,GE$ and $CG = 2\,GF$. In particular, $G$ is the point of the segment $BE$ with $BG = \tfrac{2}{3} BE$.
 

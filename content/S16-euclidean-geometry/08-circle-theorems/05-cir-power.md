@@ -16,7 +16,7 @@ $$PA \cdot PB = PC \cdot PD.$$
 :::
 
 ::: proof
-Look at the triangles $PAC$ and $PDB$ in @fig:cir-power (a). The angles $\angle APC$ and $\angle DPB$ are vertical angles, so they are equal (@thm:prf-vertical-angles).
+Look at the triangles $PAC$ and $PDB$ in @fig:cir-power (a). The angles $\angle APC$ and $\angle DPB$ are vertically opposite angles, so they are equal (@thm:prf-vertical-angles).
 
 The points $A$ and $D$ are on the same side of the line $BC$. Indeed, $A$ is on the ray $BP$, because $P$ is between $A$ and $B$, and $D$ is on the ray $CP$, because $P$ is between $C$ and $D$. By @lem:prf-ray-one-side both are on the side of $P$. So by @cor:cir-same-arc, the inscribed angles $\angle BAC$ and $\angle BDC$ on the chord $BC$ are equal, that is, $\angle PAC = \angle PDB$.
 

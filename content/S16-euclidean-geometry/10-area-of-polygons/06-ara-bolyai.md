@@ -18,7 +18,7 @@ If $P$ and $Q$ are equidecomposable, then $\operatorname{area}(P) = \operatornam
 With the notation of the definition, $\operatorname{area}(P) = \operatorname{area}(T_1) + \dots + \operatorname{area}(T_n)$ by Axiom 7 (c), and the same sum with $T_k'$ gives $\operatorname{area}(Q)$. The terms are equal in pairs by Axiom 7 (b).
 :::
 
-The converse is the surprise. Farkas Bolyai and Paul Gerwien proved it in the 1830s.
+The converse is the surprise. Farkas Bolyai and Paul Gerwien proved it in the 1830s [@ciesielska2018].
 
 ::: theorem thm:ara-bolyai (Bolyai and Gerwien)
 Two polygonal regions with the same area are equidecomposable.
@@ -37,7 +37,7 @@ Let $AB$ be the longest side of the triangle $ABC$, and let $h$ be the height on
 
 First, $P$ lies between $M$ and $N$. The angle $\angle CMN$ equals the acute angle $\angle A$, as corresponding angles at the parallels $MN$ and $AB$ (@thm:pll-parallel-alternate), and in the same way $\angle CNM = \angle B$ is acute. If $P = N$, the angle $\angle CNM$ is a right angle. If $N$ is between $M$ and $P$, the triangle $CNP$ has a right angle at $P$, so its angle $\angle CNP$ is acute (@cor:pll-one-obtuse), and $\angle CNM$, which makes a linear pair with it, is obtuse. Both cases contradict $\angle CNM = \angle B$, and the cases on the side of $M$ are the same. So the segment $CP$ cuts the triangle $CMN$ into the right triangles $CMP$ and $CNP$.
 
-Now turn the triangle $CMP$ a half turn about $M$. Let $M'$ be the point on the ray opposite to $MP$ with $MM' = MP$. The triangles $CMP$ and $AMM'$ have $CM = AM$, $MP = MM'$, and equal vertical angles at $M$, so they are congruent by SAS (@def:cgr-axiom-sas), and $\angle AM'M = \angle CPM = 90^\circ$. In the same way, $N'$ on the ray opposite to $NP$ with $NN' = NP$ gives $\triangle CNP \cong \triangle BNN'$ with a right angle at $N'$.
+Now turn the triangle $CMP$ a half turn about $M$. Let $M'$ be the point on the ray opposite to $MP$ with $MM' = MP$. The triangles $CMP$ and $AMM'$ have $CM = AM$, $MP = MM'$, and equal vertically opposite angles at $M$, so they are congruent by SAS (@def:cgr-axiom-sas), and $\angle AM'M = \angle CPM = 90^\circ$. In the same way, $N'$ on the ray opposite to $NP$ with $NN' = NP$ gives $\triangle CNP \cong \triangle BNN'$ with a right angle at $N'$.
 
 The segments $AM'$ and $BN'$ are both perpendicular to the line $MN$, so they are parallel, and $M'N'$ lies on the line $MN$, which is parallel to $AB$. So $ABN'M'$ is a parallelogram with right angles at $M'$ and $N'$, that is, a rectangle, and its side $M'N'$ equals $AB$. Its other side is $AM' = CP$. The line $CP$ is perpendicular to $AB$ as well (@cor:pll-perp-to-parallel), so it meets $AB$ at the foot $H$ of the height, and $CH = CP + PH$. Here $PH = AM'$ by @cor:pgm-parallel-segments, since both are perpendicular segments between the lines $MN$ and $AB$. So $h = 2 CP$, and the rectangle has the sides $AB$ and $\tfrac12 h$.
 
@@ -103,7 +103,7 @@ Now the proof of @thm:ara-bolyai. Let $P$ and $Q$ have the same area $S$. Cut $P
 So the answer to the opening question is yes. The L and the square with the side $\sqrt3$ have the same area, so some cut of the L into finitely many triangles gives pieces that make the square. The proof even tells us how to find the pieces, but it uses many of them. Puzzle makers have found cuts with few pieces for many pairs of shapes.
 
 ::: remark rem:ara-hilbert-third (Hilbert's third problem)
-Does the same hold in space? Two solids made of flat faces, with the same volume: can one always be cut into finitely many pieces that make the other? In 1900 David Hilbert put this question third in his list of 23 problems for the new century [@hilbert1902b]. He expected the answer no. His student Max Dehn proved it in the same year [@dehn1901]. A cube and a regular tetrahedron with the same volume are not equidecomposable. Dehn attached to each solid a second number, built from the lengths of its edges and the angles between its faces, which cutting and moving does not change. It is zero for the cube and not zero for the tetrahedron. So in space, volume cannot be built from cutting and moving only, and the volume of a pyramid needs a limit or an extra axiom.
+Does the same hold in space? Two solids made of flat faces, with the same volume: can one always be cut into finitely many pieces that make the other? In 1900 David Hilbert put this question third in his list of 23 problems for the new century [@hilbert1902b]. He expected the answer no. His student Max Dehn proved it in the same year [@oconnor2014d; @dehn1901]. A cube and a regular tetrahedron with the same volume are not equidecomposable. Dehn attached to each solid a second number, built from the lengths of its edges and the angles between its faces, which cutting and moving does not change. It is zero for the cube and not zero for the tetrahedron. So in space, volume cannot be built from cutting and moving only, and the volume of a pyramid needs a limit or an extra axiom.
 :::
 
 ::: check chk:ara-bolyai

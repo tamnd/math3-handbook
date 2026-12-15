@@ -7,7 +7,7 @@ We now have three tests: SAS, ASA and SSS. Most proofs in the next chapters use 
 ::: remark rem:cgr-method (A method for proofs with congruent triangles)
 1. Find two triangles that contain the two parts you want to prove equal. Mark them on the figure.
 2. Write the matching of the vertices. The two parts you want must be corresponding parts.
-3. Find three pairs of equal parts that make SAS, ASA or SSS. Give a reason for each pair: given, a common side, vertical angles, a fact proved before.
+3. Find three pairs of equal parts that make SAS, ASA or SSS. Give a reason for each pair: given, a common side, vertically opposite angles, a fact proved before.
 4. State the congruence, with the vertices in the matching order, and the test.
 5. Read off the parts you want.
 :::

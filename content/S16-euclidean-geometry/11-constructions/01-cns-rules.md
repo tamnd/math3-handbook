@@ -12,7 +12,7 @@ S12, Chapter 3, defined a construction with ruler and compasses. We repeat the r
 
 Only the points of step 3 are new points that we may use later. We may also choose a point "at random" on a line or circle, or in the plane, when the result does not depend on the choice. A construction ends after a finite number of steps. To construct a figure is to give such steps, and then to prove that the result has the required property.
 
-The second rule lets the compasses carry a length from one place to another. Euclid's compasses could only draw a circle with a given centre through a given point, and they "collapsed" when lifted from the paper. His second proposition shows that the collapsing compasses can still carry a length, so the two sets of rules construct the same points. We use the modern rule.
+The second rule lets the compasses carry a length from one place to another. Euclid's third postulate only draws a circle with a given centre through a given point. Readers often say that his compasses "collapse" when they leave the paper [@joyce1996i2]. His second proposition shows that such collapsing compasses can still carry a length, so the two sets of rules construct the same points. We use the modern rule.
 
 Step 3 hides a question: when do two circles meet? For a line and a circle, Chapter 8 gave the answer with the theorem of Pythagoras. A line at distance $d$ from the centre of a circle of radius $r$ meets it at two points when $d < r$ (@prop:cir-line-distance). In particular a line through a point inside a circle meets the circle at two points. For two circles we take the answer as an axiom.
 
@@ -47,7 +47,7 @@ Let two circles have the centres $A \ne B$, the radii $r$ and $s$, and let $d = 
 In the cases $d = r + s$ and $d = |r - s|$, which the proposition leaves out, the circles touch at one point of the line $AB$ (@exr:cns-touching).
 
 ::: remark rem:cns-axiom-provable (Why an axiom?)
-Euclid used the meeting of circles without a word. Hilbert's axioms of 1899 [@hilbert1902] do not give it without a further axiom of continuity. Our system is stronger, because the ruler axiom brings in all the real numbers. In fact, with the ruler axiom, perpendiculars and the theorem of Pythagoras, Axiom 8 can be proved, in the way that @prop:cir-line-distance was proved for a line: @exr:cns-prove-axiom shows how. We still list it as an axiom, so that this chapter starts from the same rules as Euclid's constructions, and the proofs of the constructions do not depend on that long computation.
+Euclid used the meeting of circles without a word. Hilbert's axioms of 1899 [@hilbert1902] do not give it without a further axiom of continuity [@greenberg2010]. Our system is stronger, because the ruler axiom brings in all the real numbers. In fact, with the ruler axiom, perpendiculars and the theorem of Pythagoras, Axiom 8 can be proved, in the way that @prop:cir-line-distance was proved for a line: @exr:cns-prove-axiom shows how. We still list it as an axiom, so that this chapter starts from the same rules as Euclid's constructions, and the proofs of the constructions do not depend on that long computation.
 :::
 
 ## Euclid's first proposition

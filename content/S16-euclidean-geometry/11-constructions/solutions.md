@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:cns-lengths
 1. Divide the unit into three equal parts with @prop:cns-divide and take two of them. Or use @prop:cns-fourth with $a = 3$, $b = 2$ and $c = 1$.
 2. $HC = \sqrt{9 \cdot 1} = 3$.
-3. Yes: $2 = 1 + 1$, then $\sqrt2$, then $1 + \sqrt2$, then its square root, by @thm:cns-field. No: if $\sqrt\pi$ were obtained in this way, so would $\pi = \sqrt\pi \cdot \sqrt\pi$, and then $\pi$ would be a root of a polynomial with whole-number coefficients, against @thm:cns-impossible (c).
+3. Yes: $2 = 1 + 1$, then $\sqrt2$, then $1 + \sqrt2$, then its square root, by @thm:cns-field. No: if $\sqrt\pi$ were obtained in this way, so would $\pi = \sqrt\pi \cdot \sqrt\pi$, and then $\pi$ would be a root of a polynomial with whole-number coefficients, against @thm:cns-lindemann.
 :::
 
 ::: answer chk:cns-impossible
@@ -135,7 +135,7 @@ The point $O_2$ is outside the circle with centre $O_1$ and radius $r_1 - r_2$, 
 ::: solution exr:cns-wrong-trisection
 The triangles $ABD$ and $ACE$ have $AB = AC$, $\angle B = \angle C$ (@thm:cgr-base-angles) and $BD = CE$, so they are congruent by SAS, and $\angle BAD = \angle EAC$.
 
-Let $F$ be the point of the ray $AD$ beyond $D$ with $DF = AD$. The triangles $ADB$ and $FDE$ have $AD = FD$, $DB = DE$, and equal vertical angles at $D$. By SAS they are congruent, so $EF = AB$ and $\angle DFE = \angle DAB$.
+Let $F$ be the point of the ray $AD$ beyond $D$ with $DF = AD$. The triangles $ADB$ and $FDE$ have $AD = FD$, $DB = DE$, and equal vertically opposite angles at $D$. By SAS they are congruent, so $EF = AB$ and $\angle DFE = \angle DAB$.
 
 The point $E$ is between $B$ and $C$, and $B$, $C$ are on the circle with centre $A$ and radius $AB$, so $AE < AB$ by @lem:cir-inside. So in the triangle $AEF$ the side $EF = AB$ is longer than the side $AE$. By @thm:iso-larger-side the angle opposite $EF$ is larger than the angle opposite $AE$: $\angle EAF > \angle AFE$. Here $\angle EAF = \angle DAE$, and $\angle AFE = \angle DFE = \angle BAD$. So $\angle DAE > \angle BAD$.
 :::

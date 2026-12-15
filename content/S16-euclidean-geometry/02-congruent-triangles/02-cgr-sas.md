@@ -44,7 +44,7 @@ First we choose the matching. The equal sides at $M$ are $AM$ with $BM$, and $CM
 | Statement | Reason |
 | --- | --- |
 | 1. $AM = BM$ | $M$ is the midpoint of $AB$ |
-| 2. $\angle AMC = \angle BMD$ | vertical angles, @thm:prf-vertical-angles |
+| 2. $\angle AMC = \angle BMD$ | vertically opposite angles, @thm:prf-vertical-angles |
 | 3. $CM = DM$ | $M$ is the midpoint of $CD$ |
 | 4. $\triangle AMC \cong \triangle BMD$ | SAS, @def:cgr-axiom-sas, with 1, 2 and 3 |
 | 5. $AC = BD$ | corresponding parts of 4 |

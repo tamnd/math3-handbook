@@ -2,7 +2,7 @@
 title: Garfield's trapezoid
 ---
 
-In 1876 James A. Garfield, then a member of the United States Congress, found a short proof of the theorem of Pythagoras and published it in the *New England Journal of Education*. Five years later he became president of the United States. His proof puts two copies of the right triangle side by side and adds one more triangle. The three triangles make a trapezoid, and the proof computes its area in two ways.
+In 1876 James A. Garfield, then a member of the United States Congress, found a short proof of the theorem of Pythagoras and published it in the *New England Journal of Education* [@loomis1940]. Five years later he became president of the United States. His proof puts two copies of the right triangle side by side and adds one more triangle. The three triangles make a trapezoid, and the proof computes its area in two ways.
 
 The proof uses the facts about area of @sec:pyt-euclid and one more from S7, Chapter 7: a trapezoid with the parallel sides $x$ and $y$ and the height $h$ has the area $\tfrac12 (x + y) h$. Chapter 10 proves this formula too.
 

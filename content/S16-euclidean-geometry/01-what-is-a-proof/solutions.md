@@ -41,7 +41,7 @@ title: Solutions
 | 3. $\ell = m$ | 2 and Axiom 1 (a) |
 | 4. This contradicts the data, so the assumption is false | 3, and $\ell \ne m$ is given |
 
-3. The two neighbours of the right angle form linear pairs with it, so each is $180^\circ - 90^\circ = 90^\circ$. The fourth angle is the vertical angle to the right angle, so it is $90^\circ$ by @thm:prf-vertical-angles.
+3. The two neighbours of the right angle form linear pairs with it, so each is $180^\circ - 90^\circ = 90^\circ$. The fourth angle is the vertically opposite angle to the right angle, so it is $90^\circ$ by @thm:prf-vertical-angles.
 :::
 
 ::: answer chk:prf-converse
@@ -97,7 +97,7 @@ All four statements are true, and all four converses are false.
 :::
 
 ::: solution exr:prf-vertical-x
-Vertical angles are equal, so $5x - 20 = 3x + 30$ and $x = 25$. These two angles are $105^\circ$. The other two form linear pairs with them, so they are $75^\circ$ each.
+Vertically opposite angles are equal, so $5x - 20 = 3x + 30$ and $x = 25$. These two angles are $105^\circ$. The other two form linear pairs with them, so they are $75^\circ$ each.
 :::
 
 ::: solution exr:prf-midpoint-formula

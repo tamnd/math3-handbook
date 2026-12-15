@@ -89,7 +89,7 @@ The flagpole and the girl stand upright, and the rays are parallel, so the trian
 :::
 
 ::: solution exr:smr-x-shape
-The angles $\angle AOB$ and $\angle COD$ are vertical angles, so they are equal (@thm:prf-vertical-angles). The angles $\angle OAB$ and $\angle OCD$ are alternate angles at the parallels $AB$ and $CD$ cut by the line $AC$, so they are equal (@thm:pll-parallel-alternate). By @thm:smr-aa, $\triangle OAB \sim \triangle OCD$ with $O \to O$, $A \to C$, $B \to D$. The matching sides give $OA / OC = OB / OD = AB / CD$. With the numbers, $AB = 5 \cdot \tfrac{6}{4} = 7.5$.
+The angles $\angle AOB$ and $\angle COD$ are vertically opposite angles, so they are equal (@thm:prf-vertical-angles). The angles $\angle OAB$ and $\angle OCD$ are alternate angles at the parallels $AB$ and $CD$ cut by the line $AC$, so they are equal (@thm:pll-parallel-alternate). By @thm:smr-aa, $\triangle OAB \sim \triangle OCD$ with $O \to O$, $A \to C$, $B \to D$. The matching sides give $OA / OC = OB / OD = AB / CD$. With the numbers, $AB = 5 \cdot \tfrac{6}{4} = 7.5$.
 :::
 
 ::: solution exr:smr-altitude-mean

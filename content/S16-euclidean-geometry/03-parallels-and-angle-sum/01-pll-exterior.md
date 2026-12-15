@@ -12,7 +12,7 @@ Let $ABC$ be a triangle, and let $D$ be a point with $C$ between $B$ and $D$. Th
 
 The angles $\angle ACB$ and $\angle ACD$ form a linear pair, so by @def:prf-axiom-protractor
 $$ \angle ACB + \angle ACD = 180^\circ. $$ {#eq:pll-linear-pair}
-Each vertex has two exterior angles, one on each side, and they are vertical angles. So by @thm:prf-vertical-angles they are equal, and it does not matter which one we take.
+Each vertex has two exterior angles, one on each side, and they are vertically opposite angles. So by @thm:prf-vertical-angles they are equal, and it does not matter which one we take.
 
 S12 states that the exterior angle is the sum of the two remote interior angles. That statement needs the parallel axiom, and we prove it in @sec:pll-angle-sum. Without that axiom we can still prove an inequality. It goes back to Euclid, Book I, Proposition 16 [@heath1908].
 
@@ -33,7 +33,7 @@ We prove that $\angle ACD > \angle A$. Let $M$ be the midpoint of $AC$, and let 
 | --- | --- |
 | 1. $AM = CM$ | $M$ is the midpoint of $AC$ |
 | 2. $BM = EM$ | the choice of $E$ |
-| 3. $\angle AMB = \angle CME$ | vertical angles, @thm:prf-vertical-angles |
+| 3. $\angle AMB = \angle CME$ | vertically opposite angles, @thm:prf-vertical-angles |
 | 4. $\triangle AMB \cong \triangle CME$ | 1, 3, 2 and SAS, @def:cgr-axiom-sas |
 | 5. $\angle BAM = \angle ECM$ | matching parts of 4 |
 | 6. $E$ is inside the angle $\angle ACD$ | see below |
@@ -42,7 +42,7 @@ We prove that $\angle ACD > \angle A$. Let $M$ be the midpoint of $AC$, and let 
 
 Step 6 needs a reason, because a figure could mislead us. The segment $BE$ crosses the line $AC$ at $M$, so $B$ and $E$ are on opposite sides of the line $AC$. The segment $BD$ crosses the line $AC$ at $C$, so $B$ and $D$ are on opposite sides of it too. By @def:prf-axiom-plane, $E$ and $D$ are on the same side of the line $AC$. Next, the segment $AM$ does not meet the line $BC$, because the line $AC$ meets the line $BC$ only at $C$, and $C$ is not between $A$ and $M$. So $M$ is on the same side of the line $BC$ as $A$. The segment $ME$ does not meet the line $BC$ either, because the line $BM$ meets the line $BC$ only at $B$, and $B$ is not on the segment $ME$. So $E$ is on the same side as $M$, which is the side of $A$. A point on the side of $CA$ where $D$ is, and on the side of $CD$ where $A$ is, is inside the angle $\angle ACD$.
 
-For the other remote angle, $\angle B$, use the exterior angle $\angle BCF$, where $F$ is on the ray opposite to $CA$. The same proof, with the midpoint of $BC$, gives $\angle BCF > \angle B$. The angles $\angle BCF$ and $\angle ACD$ are vertical angles, so $\angle ACD > \angle B$ too.
+For the other remote angle, $\angle B$, use the exterior angle $\angle BCF$, where $F$ is on the ray opposite to $CA$. The same proof, with the midpoint of $BC$, gives $\angle BCF > \angle B$. The angles $\angle BCF$ and $\angle ACD$ are vertically opposite angles, so $\angle ACD > \angle B$ too.
 :::
 
 The inequality has two quick consequences.

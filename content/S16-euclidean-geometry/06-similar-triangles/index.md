@@ -2,7 +2,7 @@
 title: Similar triangles and the intercept theorem
 ---
 
-An old story says that Thales of Miletus measured the height of the Great Pyramid without climbing it. He put a stick upright in the sand and waited. When the shadow of the stick was as long as the stick, he measured the shadow of the pyramid from the centre of its base. At that moment the shadow was as long as the pyramid was high (@fig:smr-opening). A later version of the story uses any time of day: the height of the pyramid is to its shadow as the height of the stick is to its shadow.
+An old story says that Thales of Miletus measured the height of the Great Pyramid without climbing it. He put a stick upright in the sand and waited. When the shadow of the stick was as long as the stick, he measured the shadow of the pyramid. At that moment the shadow, counted from the centre of the base, was as long as the pyramid was high (@fig:smr-opening). The old reports do not say how he reached the centre. A later version of the story uses any time of day: the height of the pyramid is to its shadow as the height of the stick is to its shadow.
 
 ::: figure fig:smr-opening {fig=s16-smr-opening width=0.83}
 The rays of the sun are parallel. The pyramid of height $H$ throws the shadow $L$, measured from the centre of its base, and the stick of height $h$ throws the shadow $\ell$ at the same time. Then $H : L = h : \ell$.

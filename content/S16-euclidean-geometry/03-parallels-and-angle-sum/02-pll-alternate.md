@@ -20,7 +20,7 @@ These are the names of S12, Chapter 1, where the shapes Z and F help the eye. @f
 A transversal $t$ of two lines $\ell$ and $m$, which here are not parallel. (a) A pair of alternate angles, between $\ell$ and $m$ and on opposite sides of $t$. (b) A pair of corresponding angles, in the same position at $P$ and at $Q$.
 :::
 
-The eight angles come in pairs of vertical angles and linear pairs. So if one pair of alternate angles is equal, all the other pairs are tied to it.
+The eight angles come in pairs of vertically opposite angles and linear pairs. So if one pair of alternate angles is equal, all the other pairs are tied to it.
 
 ::: lemma lem:pll-angle-pairs (One equal pair gives the others)
 Let $t$ be a transversal of $\ell$ and $m$. The following statements are equivalent: each one implies the others.
@@ -35,7 +35,7 @@ Let $t$ be a transversal of $\ell$ and $m$. The following statements are equival
 :::
 
 ::: proof
-Call the two alternate angles of (a) $\alpha$ at $P$ and $\alpha'$ at $Q$. The other alternate angle at $P$ forms a linear pair with $\alpha$, so it is $180^\circ - \alpha$ by @def:prf-axiom-protractor, and the other one at $Q$ is $180^\circ - \alpha'$. They are equal exactly when $\alpha = \alpha'$. So (a) and (b) are equivalent. The angle at $Q$ that corresponds to $\alpha$ is vertical to $\alpha'$, so it equals $\alpha'$ by @thm:prf-vertical-angles. So this pair of corresponding angles is equal exactly when $\alpha = \alpha'$, and the other pairs of corresponding angles are handled in the same way, with linear pairs and vertical angles. Last, the co-interior angle at $P$ on the side of $\alpha'$ is $180^\circ - \alpha$, and its partner at $Q$ is $\alpha'$. Their sum is $180^\circ$ exactly when $\alpha = \alpha'$.
+Call the two alternate angles of (a) $\alpha$ at $P$ and $\alpha'$ at $Q$. The other alternate angle at $P$ forms a linear pair with $\alpha$, so it is $180^\circ - \alpha$ by @def:prf-axiom-protractor, and the other one at $Q$ is $180^\circ - \alpha'$. They are equal exactly when $\alpha = \alpha'$. So (a) and (b) are equivalent. The angle at $Q$ that corresponds to $\alpha$ is vertically opposite to $\alpha'$, so it equals $\alpha'$ by @thm:prf-vertical-angles. So this pair of corresponding angles is equal exactly when $\alpha = \alpha'$, and the other pairs of corresponding angles are handled in the same way, with linear pairs and vertically opposite angles. Last, the co-interior angle at $P$ on the side of $\alpha'$ is $180^\circ - \alpha$, and its partner at $Q$ is $\alpha'$. Their sum is $180^\circ$ exactly when $\alpha = \alpha'$.
 :::
 
 Now the test. It uses the exterior angle inequality, so it needs only Axioms 1 to 5.

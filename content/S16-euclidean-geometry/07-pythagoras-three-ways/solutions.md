@@ -176,7 +176,7 @@ A semicircle on a segment of the length $s$ has the area $\tfrac{\pi}{8} s^2$. F
 ::: solution exr:pyt-lunes
 (a) The semicircles have the areas $\tfrac{\pi}{8} a^2$, $\tfrac{\pi}{8} b^2$ and $\tfrac{\pi}{8} c^2$, and $\tfrac{\pi}{8} a^2 + \tfrac{\pi}{8} b^2 = \tfrac{\pi}{8} c^2$ by the theorem of Pythagoras.
 
-(b) Let $T$ be the area of the triangle and $L$ the area of the two lunes. The triangle with the two small semicircles is the same figure as the large semicircle with the two lunes. So $T + \tfrac{\pi}{8} a^2 + \tfrac{\pi}{8} b^2 = \tfrac{\pi}{8} c^2 + L$, and by (a), $L = T$. Hippocrates of Chios, in the fifth century BC, found the area of one such lune for the isosceles right triangle, the first exact area of a region bounded by arcs of circles. The statement for every right triangle is credited to Ibn al-Haytham, about AD 1000.
+(b) Let $T$ be the area of the triangle and $L$ the area of the two lunes. The triangle with the two small semicircles is the same figure as the large semicircle with the two lunes. So $T + \tfrac{\pi}{8} a^2 + \tfrac{\pi}{8} b^2 = \tfrac{\pi}{8} c^2 + L$, and by (a), $L = T$. Hippocrates of Chios, in the fifth century BC, found the area of one such lune for the isosceles right triangle, the first exact area of a region bounded by arcs of circles [@oconnor1999hc]. Ibn al-Haytham, about AD 1000, wrote on the areas of such lunes, and the statement for every right triangle is often credited to him [@oconnor1999ah].
 :::
 
 ::: hint exr:pyt-even-leg

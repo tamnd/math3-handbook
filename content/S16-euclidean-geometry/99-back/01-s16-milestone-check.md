@@ -6,7 +6,7 @@ This check is the last test of the book. It has 15 questions, at least one from 
 
 ## The questions
 
-1. The angles $\angle 1$ and $\angle 2$ form a linear pair, and the angles $\angle 2$ and $\angle 3$ form a linear pair. Prove in two columns that $\angle 1 = \angle 3$. Then write the converse of the theorem "vertical angles are equal". Is the converse true?
+1. The angles $\angle 1$ and $\angle 2$ form a linear pair, and the angles $\angle 2$ and $\angle 3$ form a linear pair. Prove in two columns that $\angle 1 = \angle 3$. Then write the converse of the theorem "vertically opposite angles are equal". Is the converse true?
 2. In @fig:s16-mile-figures (a), $AB = AD$ and $CB = CD$. Prove that $\triangle ABC \cong \triangle ADC$, and write the matching of the vertices. Deduce that $AC$ bisects the angle $BAD$.
 3. In $\triangle ABC$, $AB = AC$, and $M$ is the midpoint of $BC$. Prove that $AM$ is perpendicular to $BC$.
 4. In $\triangle ABC$, $\angle A = 50^\circ$. The bisectors of the angles $B$ and $C$ meet at $I$. Find $\angle BIC$. Then find the sum of the interior angles of a polygon with 12 sides.

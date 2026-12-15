@@ -18,7 +18,7 @@ The idea of the proof is to double the midsegment. Extend $MN$ beyond $N$ to a p
 | Statement | Reason |
 | --- | --- |
 | 1. There is a point $P$ with $N$ between $M$ and $P$ and $NP = NM$ | the ruler axiom, @def:prf-axiom-ruler |
-| 2. $AN = CN$ and $\angle ANM = \angle CNP$ | $N$ is the midpoint of $AC$; vertical angles, @thm:prf-vertical-angles |
+| 2. $AN = CN$ and $\angle ANM = \angle CNP$ | $N$ is the midpoint of $AC$; vertically opposite angles, @thm:prf-vertical-angles |
 | 3. $\triangle ANM \cong \triangle CNP$ | SAS, @def:cgr-axiom-sas, with 2 and $NM = NP$ |
 | 4. $CP = AM = MB$ and $\angle NAM = \angle NCP$ | corresponding parts of 3; $M$ is the midpoint of $AB$ |
 | 5. $M$ and $P$ are on opposite sides of the line $AC$ | the segment $MP$ meets the line $AC$ at $N$, Axiom 3 (a), @def:prf-axiom-plane |

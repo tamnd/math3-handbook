@@ -26,7 +26,7 @@ In an isosceles triangle $ABC$ with $AB = AC$, the perpendicular from $B$ to the
 :::
 
 ::: example ex:pll-aas-bridge
-Two parallel lines $\ell$ and $m$ are cut by two segments $AC$ and $BD$ with $A$, $B$ on $\ell$ and $C$, $D$ on $m$. The segments cross at $M$, and $AB = CD$. We prove that $M$ is the midpoint of both segments. By @thm:pll-parallel-alternate, $\angle BAM = \angle DCM$, alternate angles of the transversal $AC$. By @thm:prf-vertical-angles, $\angle AMB = \angle CMD$. The given sides $AB$ and $CD$ are opposite these vertical angles. By AAS, $\triangle AMB \cong \triangle CMD$, so $AM = CM$ and $BM = DM$.
+Two parallel lines $\ell$ and $m$ are cut by two segments $AC$ and $BD$ with $A$, $B$ on $\ell$ and $C$, $D$ on $m$. The segments cross at $M$, and $AB = CD$. We prove that $M$ is the midpoint of both segments. By @thm:pll-parallel-alternate, $\angle BAM = \angle DCM$, alternate angles of the transversal $AC$. By @thm:prf-vertical-angles, $\angle AMB = \angle CMD$. The given sides $AB$ and $CD$ are opposite these vertically opposite angles. By AAS, $\triangle AMB \cong \triangle CMD$, so $AM = CM$ and $BM = DM$.
 :::
 
 Now the test that fails. Two sides and an angle that is not between them do not fix a triangle.

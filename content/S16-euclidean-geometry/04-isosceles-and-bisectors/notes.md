@@ -8,9 +8,9 @@ The converse of the base angles theorem is Proposition 6 of Book I of the *Eleme
 
 Proclus, who wrote a commentary on Book I in the fifth century, reports that the Epicureans laughed at Proposition 20. Even a donkey knows it, they said: put hay at one corner and the donkey at another, and it walks along one side, not along two. Proclus answered that to see that a statement is true is not the same as to know why it is true [@heath1908]. The proof shows why, and it shows which axioms the fact needs.
 
-Heron of Alexandria, in the first century, solved the problem of @exr:iso-heron-reflection in his book on mirrors. He used it to explain why a ray of light makes equal angles with a mirror: light takes the shortest path. Much later, Fermat built the law of refraction on a similar idea, that light takes the quickest path.
+Heron of Alexandria, in the first century, solved the problem of @exr:iso-heron-reflection in his book on mirrors [@oconnor1999he; @heath1921]. He used it to explain why a ray of light makes equal angles with a mirror: light takes the shortest path. Much later, Fermat built the law of refraction on a similar idea, that light takes the quickest path [@oconnor2002f].
 
-In 1840 C. L. Lehmus asked for a proof that a triangle with two equal angle bisectors is isosceles, and Jakob Steiner gave one soon after. The statement looks like an easy converse of @exr:iso-equal-altitudes, but it has no short direct proof, and many proofs of it have appeared since. @exr:iso-steiner-lehmus outlines one by contradiction.
+In 1840 C. L. Lehmus asked for a proof that a triangle with two equal angle bisectors is isosceles, and Jakob Steiner was one of the first to give one [@coxeter1967; @simon1906]. The statement looks like an easy converse of @exr:iso-equal-altitudes, but it has no short direct proof, and many proofs of it have appeared since. @exr:iso-steiner-lehmus outlines one by contradiction.
 
 ## Where it goes
 

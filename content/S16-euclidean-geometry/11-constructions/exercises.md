@@ -105,7 +105,7 @@ A regular pentagon $ABCDE$ has the side 1 and the diagonal $d$, so $AC = AD = d$
 
 (b) Do the same for a given triangle.
 
-(c) Explain why this does not contradict @thm:cns-impossible (c).
+(c) Explain why this does not contradict @thm:cns-lindemann.
 :::
 
 ::: exercise exr:cns-compass-double {level=3}

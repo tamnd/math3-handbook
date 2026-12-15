@@ -37,7 +37,7 @@ A figure helps you find a proof, but it is not a proof. A figure shows one case,
 
 So draw each figure twice. Draw it once with care, with a ruler and a compass, to see what is true. Then draw it once badly, with a triangle of a strange shape, and check that the proof still works. Many errors in proofs show in the second figure.
 
-Each theorem has a number and a name, such as the theorem on vertical angles in Chapter 1, and later proofs cite it by them. Keep a list of the theorems as you go. By the end of the book the list is long, and every theorem on it rests on the axioms of Chapters 1 to 3.
+Each theorem has a number and a name, such as the theorem on vertically opposite angles in Chapter 1, and later proofs cite it by them. Keep a list of the theorems as you go. By the end of the book the list is long, and every theorem on it rests on the axioms of Chapters 1 to 3.
 
 ## The plan of the book
 

@@ -32,11 +32,11 @@ Two angles $\angle AOC$ and $\angle COB$ form a **linear pair** if $OA$ and $OB$
 
 By Axiom 4 (d), the two angles of a linear pair add up to $180^\circ$. As in S7, an angle of $90^\circ$ is a right angle, and two lines are perpendicular if they meet and one of the angles at their meeting point is a right angle. The next definition prepares the first theorem of @sec:prf-first-theorems.
 
-::: definition def:prf-vertical (Vertical angles)
-Let two lines meet at a point $O$. Two angles at $O$ are *vertical angles* if the arms of one are the rays opposite to the arms of the other.
+::: definition def:prf-vertical (Vertically opposite angles)
+Let two lines meet at a point $O$. Two angles at $O$ are *vertically opposite angles* if the arms of one are the rays opposite to the arms of the other.
 :::
 
-In @fig:prf-vertical (in the next section), the angles 1 and 3 are vertical angles: the arm $OA$ of angle 1 is opposite to the arm $OB$ of angle 3, and $OC$ is opposite to $OD$. S12, Chapter 1 called them vertically opposite angles.
+In @fig:prf-vertical (in the next section), the angles 1 and 3 are vertically opposite angles: the arm $OA$ of angle 1 is opposite to the arm $OB$ of angle 3, and $OC$ is opposite to $OD$. This is the name that S12, Chapter 1 used. Many books call them vertical angles.
 
 ::: example ex:prf-linear-pair-algebra (An equation from a linear pair)
 The angles $\angle AOC = (3x + 10)^\circ$ and $\angle COB = (2x - 5)^\circ$ form a linear pair. Find them.
@@ -52,5 +52,5 @@ In @fig:prf-angle (a), $\angle AOB = 62^\circ$ and $D$ is in the interior with $
 1. Is the figure made of the rays $OA$ and $OB$ an angle in this book when $O$ is between $A$ and $B$?
 2. One angle of a linear pair is $47^\circ$. Find the other.
 3. $D$ is in the interior of $\angle AOB$, with $\angle AOD = 2\angle DOB$ and $\angle AOB = 81^\circ$. Find $\angle DOB$.
-4. Two lines meet at $O$. How many pairs of vertical angles do they make?
+4. Two lines meet at $O$. How many pairs of vertically opposite angles do they make?
 :::

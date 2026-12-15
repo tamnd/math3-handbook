@@ -65,7 +65,7 @@ What is wrong with each definition? Write a better one.
 :::
 
 ::: exercise exr:prf-vertical-x {level=2}
-Two lines meet at $O$. Two vertical angles are $(5x - 20)^\circ$ and $(3x + 30)^\circ$. Find all four angles at $O$.
+Two lines meet at $O$. Two vertically opposite angles are $(5x - 20)^\circ$ and $(3x + 30)^\circ$. Find all four angles at $O$.
 :::
 
 ::: exercise exr:prf-midpoint-formula {level=2}

@@ -8,14 +8,14 @@ We now have four axioms, and we can prove our first theorems. A proof can be wri
 A **two-column proof** starts with the data (Given), the statement to prove (To prove) and a figure. Then comes a table. Each row has a statement on the left and its reason on the right. A reason is the data, an axiom, a definition, a theorem proved before, or earlier rows with a rule of logic or algebra. The last row is the statement to prove.
 :::
 
-## Vertical angles
+## Vertically opposite angles
 
 ::: figure fig:prf-vertical {fig=s16-prf-vertical width=0.45}
-The lines $AB$ and $CD$ meet at $O$. The angles 1 and 3 are vertical angles, and angle 2 forms a linear pair with each of them.
+The lines $AB$ and $CD$ meet at $O$. The angles 1 and 3 are vertically opposite angles, and angle 2 forms a linear pair with each of them.
 :::
 
-::: theorem thm:prf-vertical-angles (Vertical angles are equal)
-If two angles are vertical angles, then they are equal.
+::: theorem thm:prf-vertical-angles (Vertically opposite angles are equal)
+If two angles are vertically opposite angles, then they are equal.
 :::
 
 ::: proof
@@ -38,7 +38,7 @@ The same proof, with $\angle 3$ in place of $\angle 1$, shows that $\angle 2 = \
 Here is the same proof in sentences: angle 2 forms a linear pair with angle 1 and with angle 3, so both $\angle 1$ and $\angle 3$ are $180^\circ - \angle 2$. The proof in sentences is shorter, and it has the same reasons. From Chapter 6 on, most proofs of the book are in sentences.
 
 ::: example ex:prf-vertical-numbers (Using the theorem)
-Two lines meet, and one of the four angles is $38^\circ$. The vertical angle to it is $38^\circ$ by @thm:prf-vertical-angles. The other two angles form linear pairs with it, so they are $180^\circ - 38^\circ = 142^\circ$ each, by Axiom 4 (d).
+Two lines meet, and one of the four angles is $38^\circ$. The vertically opposite angle to it is $38^\circ$ by @thm:prf-vertical-angles. The other two angles form linear pairs with it, so they are $180^\circ - 38^\circ = 142^\circ$ each, by Axiom 4 (d).
 :::
 
 ## A proof by contradiction
@@ -90,12 +90,12 @@ Here is a "proof" of @thm:prf-vertical-angles.
 
 | Statement | Reason |
 | --- | --- |
-| 1. $\angle 1 = \angle 3$ | vertical angles |
+| 1. $\angle 1 = \angle 3$ | vertically opposite angles |
 | 2. $\angle 1 + \angle 2 = \angle 3 + \angle 2$ | add $\angle 2$ to both sides of 1 |
 | 3. $\angle 1 + \angle 2 = 180^\circ$ and $\angle 3 + \angle 2 = 180^\circ$ | linear pairs |
 | 4. So $\angle 1 = \angle 3$ | 2 and 3 |
 
-Every step follows from the ones before, and the last line is true. But row 1 already is the statement to prove, and its reason "vertical angles" is the theorem itself. The proof goes in a circle: it is correct only if the theorem is true. This error is called circular reasoning. To find it, read each reason and ask: is this the data, an axiom, a definition or a theorem proved before? If a reason is the theorem itself, or a theorem that needs it, the proof fails.
+Every step follows from the ones before, and the last line is true. But row 1 already is the statement to prove, and its reason "vertically opposite angles" is the theorem itself. The proof goes in a circle: it is correct only if the theorem is true. This error is called circular reasoning. To find it, read each reason and ask: is this the data, an axiom, a definition or a theorem proved before? If a reason is the theorem itself, or a theorem that needs it, the proof fails.
 :::
 
 Another frequent faulty reason is "from the figure". A figure can show that two lines meet, or that a point is inside an angle, only for the case drawn. In this book such a fact needs an axiom or a theorem, such as @lem:prf-ray-one-side.

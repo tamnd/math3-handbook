@@ -31,7 +31,7 @@ The stake $A$ is opposite the tree $T$. You walk along the bank from $A$ to $B$ 
 2. At $C$, turn at a right angle away from the river and walk until the stake $B$ hides the tree. Call this point $D$.
 3. Measure $AB$, $BC$ and $CD$.
 
-The triangles $TAB$ and $DCB$ have right angles at $A$ and $C$, and the angles at $B$ are vertical angles, so they are equal (@thm:prf-vertical-angles). By @thm:smr-aa, $\triangle TAB \sim \triangle DCB$, and
+The triangles $TAB$ and $DCB$ have right angles at $A$ and $C$, and the angles at $B$ are vertically opposite angles, so they are equal (@thm:prf-vertical-angles). By @thm:smr-aa, $\triangle TAB \sim \triangle DCB$, and
 $$ \frac{AT}{CD} = \frac{AB}{CB} , \qquad AT = \frac{AB}{CB} \cdot CD . $$
 
 ::: example ex:smr-river-numbers

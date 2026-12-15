@@ -23,7 +23,7 @@ After this chapter you can:
 
 ## What you need
 
-From Chapter 1 you need the axioms of the ruler, of plane separation and of the protractor, and the theorem on vertical angles. From S12 Geometry and Transformations, Chapter 5, you need the idea of congruent shapes: two shapes are congruent when a move of the plane takes one onto the other. This chapter replaces that idea by a definition that uses only lengths and angles.
+From Chapter 1 you need the axioms of the ruler, of plane separation and of the protractor, and the theorem on vertically opposite angles. From S12 Geometry and Transformations, Chapter 5, you need the idea of congruent shapes: two shapes are congruent when a move of the plane takes one onto the other. This chapter replaces that idea by a definition that uses only lengths and angles.
 
 ::: note {for=teachers}
 The chapter rests on one axiom, SAS (@def:cgr-axiom-sas). Every other test is proved from it, so that students see the full chain from the axioms to a working tool. The proof of SSS in @sec:cgr-sss has three cases, and a class can do the first case together and read the others. The most frequent error is a congruence written with the vertices out of order (@pit:cgr-letter-order). Ask for the matching before the conclusion, as most exercises do. The second error is SSA used as a test (@pit:cgr-ssa). @pit:cgr-all-isosceles shows a false proof whose error is in the picture. It is worth a full lesson, because it shows why a proof may not read betweenness from a figure. Sections 1 to 3 fit two lessons, Sections 4 and 5 two more, and Section 6 one.

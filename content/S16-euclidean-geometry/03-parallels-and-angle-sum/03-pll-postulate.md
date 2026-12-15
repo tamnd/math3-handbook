@@ -70,7 +70,7 @@ It helps to see the two directions side by side.
 | Two lines perpendicular to one line are parallel (@cor:pll-corresponding-parallel) | A line perpendicular to one of two parallels is perpendicular to the other (@cor:pll-perp-to-parallel) | the statement no; the converse yes |
 
 ::: example ex:pll-find-angles
-The lines $\ell$ and $m$ are parallel, and a transversal $t$ crosses $\ell$ at $P$ with an angle of $58^\circ$. We find the four angles at the point $Q$ where $t$ crosses $m$. By @thm:pll-parallel-alternate, the corresponding angle at $m$ is $58^\circ$. The angle next to it on $m$ is $180^\circ - 58^\circ = 122^\circ$ by the linear pair, and the vertical angles give the other two: $58^\circ$ and $122^\circ$. Each step has a reason, and only the first one needs that $\ell$ and $m$ are parallel.
+The lines $\ell$ and $m$ are parallel, and a transversal $t$ crosses $\ell$ at $P$ with an angle of $58^\circ$. We find the four angles at the point $Q$ where $t$ crosses $m$. By @thm:pll-parallel-alternate, the corresponding angle at $m$ is $58^\circ$. The angle next to it on $m$ is $180^\circ - 58^\circ = 122^\circ$ by the linear pair, and the vertically opposite angles give the other two: $58^\circ$ and $122^\circ$. Each step has a reason, and only the first one needs that $\ell$ and $m$ are parallel.
 :::
 
 ::: pitfall pit:pll-not-parallel (Equal angles only at parallel lines)

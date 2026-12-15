@@ -33,7 +33,7 @@ Let $ABC$ be a triangle, with $D$ on the side $AB$ and $E$ on the side $AC$. If 
 :::
 
 ::: proof
-The angle at $A$ is common to both triangles. The angles $\angle ADE$ and $\angle ABC$ are corresponding angles at the parallels $DE$ and $BC$ cut by the line $AB$, so they are equal by @thm:pll-parallel-alternate and vertical angles (@thm:prf-vertical-angles). In the same way $\angle AED = \angle ACB$. The sides are in one ratio: $AE / AC = AD / AB$ by @thm:smr-intercept, and $DE / BC = AD / AB$ by @cor:smr-intercept-third.
+The angle at $A$ is common to both triangles. The angles $\angle ADE$ and $\angle ABC$ are corresponding angles at the parallels $DE$ and $BC$ cut by the line $AB$, so they are equal by @thm:pll-parallel-alternate and vertically opposite angles (@thm:prf-vertical-angles). In the same way $\angle AED = \angle ACB$. The sides are in one ratio: $AE / AC = AD / AB$ by @thm:smr-intercept, and $DE / BC = AD / AB$ by @cor:smr-intercept-third.
 :::
 
 ## The test AA

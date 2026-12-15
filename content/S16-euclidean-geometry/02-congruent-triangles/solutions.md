@@ -95,7 +95,7 @@ The matching is $A \to B$, $M \to M$, $P \to P$.
 :::
 
 ::: solution exr:cgr-bisect-other
-Compare $\triangle AMD$ with $\triangle BMC$, with $A \to B$, $M \to M$, $D \to C$. We have $AM = BM$ and $DM = CM$, because $M$ is the midpoint of both segments. The angles $\angle AMD$ and $\angle BMC$ are vertical angles, so they are equal by @thm:prf-vertical-angles. By SAS, $\triangle AMD \cong \triangle BMC$. So $AD = BC$ and $\angle MAD = \angle MBC$.
+Compare $\triangle AMD$ with $\triangle BMC$, with $A \to B$, $M \to M$, $D \to C$. We have $AM = BM$ and $DM = CM$, because $M$ is the midpoint of both segments. The angles $\angle AMD$ and $\angle BMC$ are vertically opposite angles, so they are equal by @thm:prf-vertical-angles. By SAS, $\triangle AMD \cong \triangle BMC$. So $AD = BC$ and $\angle MAD = \angle MBC$.
 :::
 
 ::: solution exr:cgr-quad-diagonal
@@ -139,7 +139,7 @@ In this chapter the proof of SSS (@thm:cgr-sss) uses @thm:cgr-base-angles in eac
 :::
 
 ::: solution exr:cgr-pond
-Compare $\triangle ACB$ with $\triangle DCE$, with $A \to D$, $C \to C$, $B \to E$. We have $CA = CD$ and $CB = CE$. The ray $CD$ is opposite to the ray $CA$, and the ray $CE$ is opposite to the ray $CB$, so $\angle ACB$ and $\angle DCE$ are vertical angles, equal by @thm:prf-vertical-angles. By SAS the triangles are congruent, so $AB = DE = 46$ m.
+Compare $\triangle ACB$ with $\triangle DCE$, with $A \to D$, $C \to C$, $B \to E$. We have $CA = CD$ and $CB = CE$. The ray $CD$ is opposite to the ray $CA$, and the ray $CE$ is opposite to the ray $CB$, so $\angle ACB$ and $\angle DCE$ are vertically opposite angles, equal by @thm:prf-vertical-angles. By SAS the triangles are congruent, so $AB = DE = 46$ m.
 :::
 
 ::: solution exr:cgr-ssa-draw

@@ -8,11 +8,11 @@ Two of the four centres are in Euclid's *Elements*. Book IV, Proposition 4, insc
 
 Archimedes, in the third century before the common era, wrote a book on the balance of plane figures. He proved there that the centre of gravity of a triangle lies on each median, and so at the point where the medians meet [@heath1897]. The argument with thin strips in @rem:ctr-balance is a short form of his proof.
 
-The concurrence of the altitudes is not in the *Elements*. Greek geometers may have known it, but the oldest printed proof that historians have found is by William Chapple, in 1749. The proof with the larger triangle in @thm:ctr-orthocentre is often credited to Carl Friedrich Gauss, in 1810. The name orthocentre came only in the nineteenth century.
+The concurrence of the altitudes is not in the *Elements*. Greek geometers may have known it: a lemma credited to Archimedes and a passage of Pappus use it without proof. One of the oldest printed proofs is in the *Cursus Mathematicus* of Pierre Hérigone, of 1634. The proof with the larger triangle in @thm:ctr-orthocentre was printed by François-Joseph Servois in 1804, and Carl Friedrich Gauss gave it again in 1810. The name orthocentre came only in the 1860s [@mackay1883].
 
 Leonhard Euler wanted to construct a triangle when only its four centres are known. In a paper published in 1767 he computed the distances between the centres in terms of the sides, and found on the way that $O$, $G$ and $H$ are collinear with $GH = 2\,OG$ [@euler1767]. His proof used long computations. The proof with similar triangles in @thm:ctr-euler-line is much later.
 
-The nine-point circle was found by several people. Charles Brianchon and Jean-Victor Poncelet published the nine points in 1821. Karl Feuerbach proved in 1822 that the circle touches the incircle and the three circles outside the triangle that touch the lines of its sides. Coxeter and Greitzer tell this story and prove the theorem of Feuerbach [@coxeter1967].
+The nine-point circle was found by several people. Charles Brianchon and Jean-Victor Poncelet published the nine points in 1821 [@brianchon1821]. Karl Feuerbach proved in 1822 that the circle touches the incircle and the three circles outside the triangle that touch the lines of its sides [@oconnor2010fe]. Coxeter and Greitzer tell this story and prove the theorem of Feuerbach [@coxeter1967].
 
 ## Where it goes
 

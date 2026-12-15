@@ -42,7 +42,7 @@ Dividing $AB$ into three equal parts. The lines through $P_1$ and $P_2$ are para
 
 ## The midpoint parallelogram
 
-Now we can answer the question of @fig:pgm-opening. Pierre Varignon gave the theorem in a book that was printed in 1731, after his death.
+Now we can answer the question of @fig:pgm-opening. Pierre Varignon gave the theorem in a book that was printed in 1731, after his death [@oconnor2007v].
 
 ::: theorem thm:pgm-varignon (Varignon's theorem)
 Let $ABCD$ be a convex quadrilateral, and let $P$, $Q$, $R$ and $S$ be the midpoints of the sides $AB$, $BC$, $CD$ and $DA$. Then $PQRS$ is a parallelogram. Its sides are parallel to the diagonals of $ABCD$ and half as long: $PQ = SR = \tfrac{1}{2} AC$ and $QR = PS = \tfrac{1}{2} BD$.

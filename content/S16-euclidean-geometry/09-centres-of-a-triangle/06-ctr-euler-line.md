@@ -21,7 +21,7 @@ First, $O \ne G$. Suppose that $O = G$. The point $G$ is between $A$ and $D$, so
 
 By the ruler axiom there is a point $H'$ on the ray opposite to the ray $GO$ with $GH' = 2\,OG$. So $G$ is between $O$ and $H'$. We show that $H'$ lies on the altitude from $A$.
 
-Suppose first that $O$ is not on the line $AD$. Then $O \ne D$, and $H' \ne A$, because otherwise the line $OG$ would be the line $AD$. In the triangles $GAH'$ and $GDO$, the angles at $G$ are vertical angles, so they are equal. By @thm:ctr-centroid, $GA = 2\,GD$, and $GH' = 2\,GO$ by the choice of $H'$. By the test SAS for similar triangles (@thm:smr-sas), $\triangle GDO \sim \triangle GAH'$ with the ratio 2. So $\angle GAH' = \angle GDO$. The points $H'$ and $O$ are on opposite sides of the line $AD$, because the segment $OH'$ meets it at $G$. So these are equal alternate angles at the lines $AH'$ and $DO$ cut by the line $AD$, and $AH' \parallel DO$ (@thm:pll-alternate-parallel). The line $DO$ is perpendicular to $BC$, so $AH'$ is perpendicular to $BC$ too (@cor:pll-perp-to-parallel). So $H'$ lies on the altitude from $A$.
+Suppose first that $O$ is not on the line $AD$. Then $O \ne D$, and $H' \ne A$, because otherwise the line $OG$ would be the line $AD$. In the triangles $GAH'$ and $GDO$, the angles at $G$ are vertically opposite angles, so they are equal. By @thm:ctr-centroid, $GA = 2\,GD$, and $GH' = 2\,GO$ by the choice of $H'$. By the test SAS for similar triangles (@thm:smr-sas), $\triangle GDO \sim \triangle GAH'$ with the ratio 2. So $\angle GAH' = \angle GDO$. The points $H'$ and $O$ are on opposite sides of the line $AD$, because the segment $OH'$ meets it at $G$. So these are equal alternate angles at the lines $AH'$ and $DO$ cut by the line $AD$, and $AH' \parallel DO$ (@thm:pll-alternate-parallel). The line $DO$ is perpendicular to $BC$, so $AH'$ is perpendicular to $BC$ too (@cor:pll-perp-to-parallel). So $H'$ lies on the altitude from $A$.
 
 Suppose next that $O$ is on the line $AD$. If $O \ne D$, then the line $AD$ is the line $OD$, which is perpendicular to $BC$, so the line $AD$ is the altitude from $A$. The point $H'$ lies on the line $OG$, which is the line $AD$. If $O = D$, then $G$ is between $D$ and $H'$ with $GH' = 2\,GD = GA$. The point $A$ is also on the ray from $G$ opposite to $GD$, at the distance $GA$, so $H' = A$. In both cases $H'$ lies on the altitude from $A$.
 
@@ -47,7 +47,7 @@ The midpoints of the sides, the feet of the altitudes and the midpoints of $AH$,
 :::
 
 ::: remark rem:ctr-nine-point (The nine-point circle)
-For every triangle, the nine points above lie on one circle, the **nine-point circle**. Its centre $N$ is the midpoint of $OH$, on the Euler line, and its radius is $\tfrac{1}{2} R$, half the circumradius. @exr:ctr-nine-point leads you through a proof with the midpoint theorem. In 1822 Karl Feuerbach proved a further fact: the nine-point circle touches the incircle.
+For every triangle, the nine points above lie on one circle, the **nine-point circle**. Its centre $N$ is the midpoint of $OH$, on the Euler line, and its radius is $\tfrac{1}{2} R$, half the circumradius. @exr:ctr-nine-point leads you through a proof with the midpoint theorem. In 1822 Karl Feuerbach proved a further fact: the nine-point circle touches the incircle [@oconnor2010fe].
 :::
 
 ::: check chk:ctr-euler-line

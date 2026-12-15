@@ -8,7 +8,7 @@ Three unit squares, glued along their sides, make an L-shaped figure with the ar
 (a) Three unit squares make an L with the area 3. (b) A square with the side $\sqrt3 \approx 1.73$. Can the L be cut into pieces that make the square?
 :::
 
-In S3 you measured area by counting squares, and in S7, Chapter 7, you found the areas of a parallelogram, a triangle and a trapezoid by cutting and moving pieces. Chapters 6 and 7 of this book used those formulas. This chapter puts them on axioms. Axiom 7 lists four properties of area, and from them we prove the formulas, the old facts about triangles between parallel lines, and new results. At the end we answer the second question. Two polygons with the same area can always be cut into the same pieces. This is the theorem of Bolyai and Gerwien, and it fails in space, as Max Dehn showed in 1900.
+In S3 you measured area by counting squares, and in S7, Chapter 7, you found the areas of a parallelogram, a triangle and a trapezoid by cutting and moving pieces. Chapters 6 and 7 of this book used those formulas. This chapter puts them on axioms. Axiom 7 lists four properties of area, and from them we prove the formulas, the old facts about triangles between parallel lines, and new results. At the end we answer the second question. Two polygons with the same area can always be cut into the same pieces. This is the theorem of Bolyai and Gerwien, and it fails in space, as Max Dehn showed in 1900 [@oconnor2014d].
 
 ## Goals
 

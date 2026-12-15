@@ -124,7 +124,7 @@ In each, the first letter is the vertex between the sides $\tfrac{1}{2} AB$ and 
 ::: solution exr:pgm-diagonal-points
 Let $O$ be the midpoint of $AC$, where the diagonals of $ABCD$ meet. The point $E$ is on the ray $AB$ and $F$ is on the ray $CD$. So $E$ is on the side of the line $AC$ where $B$ is, and $F$ is on the side where $D$ is, by @lem:prf-ray-one-side. These are opposite sides, by @lem:pgm-diagonals. So $\angle OAE = \angle BAC$ and $\angle OCF = \angle DCA$ are alternate angles of the parallel lines $AB$ and $DC$, and they are equal. With $AO = CO$ and $AE = CF$, SAS gives $\triangle AOE \cong \triangle COF$. So $OE = OF$ and $\angle AOE = \angle COF$.
 
-The ray opposite to $OE$ makes with $OC$ an angle equal to $\angle AOE$, by vertical angles, and it lies on the side of $D$. By @def:prf-axiom-protractor (b), only one ray on that side makes this angle, and $OF$ is such a ray. So $F$ is on the ray opposite to $OE$, and $O$ is between $E$ and $F$. So $O$ is the midpoint of $EF$. The diagonals $AC$ and $EF$ of $AECF$ bisect each other, and @thm:pgm-tests (c) shows that $AECF$ is a parallelogram. The segment $EF$ passes through $O$.
+The ray opposite to $OE$ makes with $OC$ an angle equal to $\angle AOE$, by vertically opposite angles, and it lies on the side of $D$. By @def:prf-axiom-protractor (b), only one ray on that side makes this angle, and $OF$ is such a ray. So $F$ is on the ray opposite to $OE$, and $O$ is between $E$ and $F$. So $O$ is the midpoint of $EF$. The diagonals $AC$ and $EF$ of $AECF$ bisect each other, and @thm:pgm-tests (c) shows that $AECF$ is a parallelogram. The segment $EF$ passes through $O$.
 :::
 
 ::: solution exr:pgm-varignon-shapes

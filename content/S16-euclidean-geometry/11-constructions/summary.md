@@ -30,4 +30,5 @@ title: Summary
 | Fourth proportional | $x$ with $a : b = c : x$ | @prop:cns-fourth |
 | Square root | $\sqrt a$ from the height of a right triangle | @prop:cns-root |
 | Constructible lengths | closed under $+$, $-$, $\times$, $\div$ and $\sqrt{\ }$ | @thm:cns-field |
-| Impossibility | the cube, the trisection and the circle | @thm:cns-impossible |
+| Impossibility | the cube and the trisection | @thm:cns-impossible |
+| Squaring the circle | $\pi$ is not a root of a whole-number polynomial | @thm:cns-lindemann |

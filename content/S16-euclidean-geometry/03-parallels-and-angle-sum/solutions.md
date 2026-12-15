@@ -44,7 +44,7 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:pll-eight-angles
-At the crossing where the $72^\circ$ angle is, the vertical angle is $72^\circ$ (@thm:prf-vertical-angles), and the other two angles are $180^\circ - 72^\circ = 108^\circ$ (linear pairs, @eq:pll-linear-pair). The lines are parallel, so each angle at the other crossing equals its corresponding angle at the first crossing, by @thm:pll-parallel-alternate. So the seven angles are three of $72^\circ$ and four of $108^\circ$.
+At the crossing where the $72^\circ$ angle is, the vertically opposite angle is $72^\circ$ (@thm:prf-vertical-angles), and the other two angles are $180^\circ - 72^\circ = 108^\circ$ (linear pairs, @eq:pll-linear-pair). The lines are parallel, so each angle at the other crossing equals its corresponding angle at the first crossing, by @thm:pll-parallel-alternate. So the seven angles are three of $72^\circ$ and four of $108^\circ$.
 :::
 
 ::: solution exr:pll-exterior-numbers

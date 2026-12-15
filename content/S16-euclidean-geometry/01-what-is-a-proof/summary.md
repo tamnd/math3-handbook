@@ -10,7 +10,7 @@ title: Summary
 6. Axiom 3 splits the points off a line into two sides; a segment crosses the line exactly when its ends are on different sides.
 7. Axiom 4 is the protractor: angles have measures between 0 and 180, angles add, and the two angles of a linear pair add up to $180^\circ$.
 8. A two-column proof lists the statements on the left and the reasons on the right. A proof by contradiction assumes that the claim is false and reaches a contradiction.
-9. Vertical angles are equal, and at a point of a line there is exactly one perpendicular to the line.
+9. Vertically opposite angles are equal, and at a point of a line there is exactly one perpendicular to the line.
 10. A proof must not use its own conclusion as a reason: that is circular reasoning.
 11. The converse of "if $P$, then $Q$" is "if $Q$, then $P$". It may be false when the statement is true. The contrapositive "if not $Q$, then not $P$" is true exactly when the statement is true.
 
@@ -24,7 +24,7 @@ title: Summary
 | Axiom 4: the protractor | @def:prf-axiom-protractor | @sec:prf-angles |
 | Between on a ruler | @prop:prf-between-numbers | @sec:prf-ruler |
 | Each segment has one midpoint | @prop:prf-midpoint | @sec:prf-ruler |
-| Vertical angles are equal | @thm:prf-vertical-angles | @sec:prf-first-theorems |
+| Vertically opposite angles are equal | @thm:prf-vertical-angles | @sec:prf-first-theorems |
 | Two lines meet at most once | @thm:prf-lines-meet-once | @sec:prf-first-theorems |
 | One perpendicular at a point of a line | @thm:prf-perpendicular-unique | @sec:prf-first-theorems |
 

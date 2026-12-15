@@ -1,0 +1,10 @@
+key: tarski1951
+type: book
+authors: [Alfred Tarski]
+title: "A Decision Method for Elementary Algebra and Geometry"
+edition: 2
+publisher: University of California Press
+year: 1951
+doi: 10.1525/9780520348097
+open: false
+note: "Second edition of a RAND report of 1948. Gives a procedure that decides every statement of elementary algebra and geometry over the real numbers."

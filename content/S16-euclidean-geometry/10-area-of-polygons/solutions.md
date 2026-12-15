@@ -101,7 +101,7 @@ Each equilateral triangle with the side 6 cm has the height $\sqrt{36 - 9} = 3\s
 :::
 
 ::: solution exr:ara-opposite-sides
-Equal areas on the base $AB$ give equal heights: $PP' = QQ'$, where $P'$ and $Q'$ are the feet on the line $AB$. The segment $PQ$ meets the line $AB$ at a point $K$ (Axiom 3). If $P' = K$, then $PK$ is perpendicular to $AB$, so $Q' = K$ too, and $PK = QK$. Otherwise the right triangles $PP'K$ and $QQ'K$ have equal vertical angles at $K$ and $PP' = QQ'$, so they are congruent by AAS (@thm:pll-aas), and $PK = QK$.
+Equal areas on the base $AB$ give equal heights: $PP' = QQ'$, where $P'$ and $Q'$ are the feet on the line $AB$. The segment $PQ$ meets the line $AB$ at a point $K$ (Axiom 3). If $P' = K$, then $PK$ is perpendicular to $AB$, so $Q' = K$ too, and $PK = QK$. Otherwise the right triangles $PP'K$ and $QQ'K$ have equal vertically opposite angles at $K$ and $PP' = QQ'$, so they are congruent by AAS (@thm:pll-aas), and $PK = QK$.
 :::
 
 ::: hint exr:ara-equal-thirds

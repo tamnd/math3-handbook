@@ -187,7 +187,7 @@ Extend $AM$ beyond $M$ to $D$ with $MD = AM$, and compare $\triangle AMB$ with $
 :::
 
 ::: solution exr:iso-median-half-sum
-Choose $D$ on the ray opposite to $MA$ with $MD = MA$. The triangles $AMB$ and $DMC$ have $MA = MD$, $MB = MC$, and equal angles at $M$ (vertical angles, @thm:prf-vertical-angles). By SAS they are congruent, so $DC = AB$. The point $C$ is not on the line $AD$, because that line meets the line $BC$ only at $M$. In $\triangle ACD$, $AD < AC + CD$, that is $2AM < AC + AB$.
+Choose $D$ on the ray opposite to $MA$ with $MD = MA$. The triangles $AMB$ and $DMC$ have $MA = MD$, $MB = MC$, and equal angles at $M$ (vertically opposite angles, @thm:prf-vertical-angles). By SAS they are congruent, so $DC = AB$. The point $C$ is not on the line $AD$, because that line meets the line $BC$ only at $M$. In $\triangle ACD$, $AD < AC + CD$, that is $2AM < AC + AB$.
 :::
 
 ::: hint exr:iso-hinge
