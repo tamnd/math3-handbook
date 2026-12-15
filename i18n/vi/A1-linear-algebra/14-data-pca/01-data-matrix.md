@@ -1,7 +1,7 @@
 ---
 title: Dữ liệu dưới dạng ma trận
 source: content/A1-linear-algebra/14-data-pca/01-data-matrix.md
-source_hash: "56bbcaf0"
+source_hash: "bef529f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ PCA nghiên cứu cách các điểm phân tán quanh trung bình của chúng, 
 Cho $X$ là một ma trận dữ liệu cỡ $N \times d$ với các hàng $\mathbf{x}_1^{\mathsf T}, \dots, \mathbf{x}_N^{\mathsf T}$ và trung bình $\mathbf{m}$. Ma trận $X_c$ cỡ $N \times d$ có hàng thứ $i$ là $(\mathbf{x}_i - \mathbf{m})^{\mathsf T}$ được gọi là **dữ liệu đã quy tâm**. Viết dưới dạng ma trận,
 $$ X_c = X - \mathbf{1}\mathbf{m}^{\mathsf T} , $$ {#eq:pca-centre}
 trong đó $\mathbf{1}$ là vectơ trong $\mathbb{R}^N$ có mọi thành phần bằng 1.
+:::
+
+::: lean def:centred-data
 :::
 
 Mỗi cột của $X_c$ có tổng bằng 0, vì tổng các độ lệch so với trung bình bằng 0. Viết bằng ký hiệu, $\mathbf{1}^{\mathsf T}X_c = \mathbf{0}^{\mathsf T}$.

@@ -1,7 +1,7 @@
 ---
 title: Thành phần chính
 source: content/A1-linear-algebra/14-data-pca/03-principal-components.md
-source_hash: "57674e67"
+source_hash: "bc52461b"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ \mathbf{w}^{\mathsf T}S\mathbf{w} = \lambda_1y_1^2 + \dots + \lambda_dy_d^2 ,
 và $y_1^2 + \dots + y_d^2 = \lVert \mathbf{w} \rVert^2 = 1$ vì $W^{\mathsf T}$ bảo toàn độ dài. Nếu $\mathbf{w}$ vuông góc với $\mathbf{w}_1, \dots, \mathbf{w}_{k-1}$ thì $y_1 = \dots = y_{k-1} = 0$, và
 $$ \mathbf{w}^{\mathsf T}S\mathbf{w} = \lambda_ky_k^2 + \dots + \lambda_dy_d^2 \le \lambda_k(y_k^2 + \dots + y_d^2) = \lambda_k . $$
 Tại $\mathbf{w} = \mathbf{w}_k$, vectơ $\mathbf{y}$ là $\mathbf{e}_k$, và giá trị bằng $\lambda_k$. Với $k = 1$ thì không có điều kiện ràng buộc, và đó là phần 1.
+:::
+
+::: lean thm:pca-variance
 :::
 
 ::: definition def:principal-direction (Hướng chính)

@@ -26,6 +26,9 @@ $$ X_c = X - \mathbf{1}\mathbf{m}^{\mathsf T} , $$ {#eq:pca-centre}
 where $\mathbf{1}$ is the vector in $\mathbb{R}^N$ with all entries 1.
 :::
 
+::: lean def:centred-data
+:::
+
 Each column of $X_c$ adds up to 0, because the deviations from a mean add up to 0. In symbols, $\mathbf{1}^{\mathsf T}X_c = \mathbf{0}^{\mathsf T}$.
 
 ::: example ex:pca-five-points (Five points)

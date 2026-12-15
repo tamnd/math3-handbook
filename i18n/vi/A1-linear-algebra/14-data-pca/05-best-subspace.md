@@ -1,7 +1,7 @@
 ---
 title: Không gian con tốt nhất
 source: content/A1-linear-algebra/14-data-pca/05-best-subspace.md
-source_hash: "d0199a7f"
+source_hash: "3bc89d88"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ (N - 1)(\lambda_{k+1} + \dots + \lambda_d) = \sigma_{k+1}^2 + \sigma_{k+2}^2 
 Viết $X_c = U\Sigma W^{\mathsf T}$ như trong @thm:pca-svd, với hạng $r$. Với mọi $V$ có số chiều $k$, ma trận $B = X_cQQ^{\mathsf T}$ có hạng không quá $k$, vì $QQ^{\mathsf T}$ có hạng $k$. Nếu $k < r$, phần chuẩn Frobenius của @thm:eckart-young cho
 $$ \lVert X_c - B \rVert_F^2 \ge \sigma_{k+1}^2 + \dots + \sigma_r^2 . $$
 Với $V = V_k$, lấy $Q = W_k = [\mathbf{w}_1 \cdots \mathbf{w}_k]$. Khi đó $X_cW_k = [\sigma_1\mathbf{u}_1 \cdots \sigma_k\mathbf{u}_k]$ theo phần 3 của @thm:pca-svd, nên $B = \sigma_1\mathbf{u}_1\mathbf{w}_1^{\mathsf T} + \dots + \sigma_k\mathbf{u}_k\mathbf{w}_k^{\mathsf T}$ là SVD cắt cụt của $X_c$, và cận dưới đạt được. Nếu $k \ge r$, ma trận $B$ này chính là $X_c$, và tổng bằng 0, giá trị nhỏ nhất có thể. Theo @eq:pca-distance-sum, tổng bình phương khoảng cách là $\lVert X_c - B \rVert_F^2$, và theo phần 2 của @thm:pca-svd, $\sigma_j^2 = (N - 1)\lambda_j$.
+:::
+
+::: lean thm:best-subspace
 :::
 
 Chứng minh cho thấy phép chiếu làm gì với dữ liệu. Thay mỗi điểm đã quy tâm bằng hình chiếu của nó lên $V_k$, viết qua $k$ điểm thành phần chính của nó. Kết quả là ma trận $X_cW_kW_k^{\mathsf T}$, xấp xỉ tốt nhất có hạng $k$ của $X_c$. Nó giữ lại phương sai $\lambda_1 + \dots + \lambda_k$, và theo @eq:pca-distance, nó mất đúng phần còn lại. Khoảng cách nhỏ và phương sai giữ lại lớn là cùng một mục tiêu, nhìn từ hai phía.

@@ -18,6 +18,9 @@ $$ S = \frac{1}{N - 1}W\Sigma^{\mathsf T}U^{\mathsf T}U\Sigma W^{\mathsf T} = W\
 The matrix in brackets is diagonal, with the entries $\sigma_k^2/(N - 1)$ in decreasing order, and $W$ is orthogonal. So this is a spectral decomposition of $S$, and parts 1 and 2 follow. For part 3, $X_cW = U\Sigma W^{\mathsf T}W = U\Sigma$, and column $k$ of $U\Sigma$ is $\sigma_k\mathbf{u}_k$.
 :::
 
+::: lean thm:pca-svd
+:::
+
 The theorem also bounds the number of directions with a positive variance. The rank of $X_c$ is at most $d$, and at most $N - 1$, because its $d$ columns lie in the subspace of $\mathbb{R}^N$ of vectors with sum 0. So at most $\min(N - 1, d)$ of the $\lambda_k$ are positive. Two points have one direction of positive variance, the direction from one point to the other.
 
 ::: example ex:pca-five-svd

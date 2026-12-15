@@ -31,6 +31,9 @@ $$ \mathbf{w}^{\mathsf T}S\mathbf{w} = \lambda_ky_k^2 + \dots + \lambda_dy_d^2 \
 At $\mathbf{w} = \mathbf{w}_k$ the vector $\mathbf{y}$ is $\mathbf{e}_k$, and the value is $\lambda_k$. For $k = 1$ there is no side condition, and this is part 1.
 :::
 
+::: lean thm:pca-variance
+:::
+
 ::: definition def:principal-direction (Principal directions)
 Let $S$ be the covariance matrix of a data matrix, with the eigenvalues $\lambda_1 \ge \dots \ge \lambda_d$ and orthonormal eigenvectors $\mathbf{w}_1, \dots, \mathbf{w}_d$. The vector $\mathbf{w}_k$ is the **principal direction** number $k$ of the data, and $\lambda_k$ is the variance along it.
 :::

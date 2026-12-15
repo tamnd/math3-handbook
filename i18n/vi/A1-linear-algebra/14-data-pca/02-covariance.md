@@ -1,7 +1,7 @@
 ---
 title: Ma trận hiệp phương sai
 source: content/A1-linear-algebra/14-data-pca/02-covariance.md
-source_hash: "d09367e5"
+source_hash: "101b2dae"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,6 +67,9 @@ Ma trận hiệp phương sai mẫu $S$ của một ma trận dữ liệu cỡ $
 Với mọi $\mathbf{w}$ thuộc $\mathbb{R}^d$,
 $$ \mathbf{w}^{\mathsf T}S\mathbf{w} = \frac{1}{N - 1}(X_c\mathbf{w})^{\mathsf T}(X_c\mathbf{w}) = \frac{\lVert X_c\mathbf{w} \rVert^2}{N - 1} \ge 0 . $$
 Vậy $S$ nửa xác định dương. Giá trị này bằng 0 khi và chỉ khi $X_c\mathbf{w} = \mathbf{0}$. Do đó $\mathbf{w}^{\mathsf T}S\mathbf{w} > 0$ với mọi $\mathbf{w} \ne \mathbf{0}$ khi và chỉ khi không gian null của $X_c$ là $\{\mathbf{0}\}$, tức là khi và chỉ khi các cột của $X_c$ độc lập tuyến tính. Các cột này nằm trong không gian con của $\mathbb{R}^N$ gồm các vectơ có tổng các thành phần bằng 0, và không gian con đó có số chiều $N - 1$. Vậy muốn có $d$ cột độc lập tuyến tính thì phải có $d \le N - 1$.
+:::
+
+::: lean thm:covariance-psd
 :::
 
 Định lý này chính là @exr:sym-ata của Chương 12, áp dụng cho ma trận $X_c/\sqrt{N - 1}$. Chứng minh còn cho ta nhiều hơn: số $\lVert X_c\mathbf{w} \rVert^2/(N - 1)$ có ý nghĩa riêng của nó, và @sec:principal-components sẽ dùng ý nghĩa đó.

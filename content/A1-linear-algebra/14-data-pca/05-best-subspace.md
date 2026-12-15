@@ -20,6 +20,9 @@ $$ \lVert X_c - B \rVert_F^2 \ge \sigma_{k+1}^2 + \dots + \sigma_r^2 . $$
 For $V = V_k$ take $Q = W_k = [\mathbf{w}_1 \cdots \mathbf{w}_k]$. Then $X_cW_k = [\sigma_1\mathbf{u}_1 \cdots \sigma_k\mathbf{u}_k]$ by part 3 of @thm:pca-svd, so $B = \sigma_1\mathbf{u}_1\mathbf{w}_1^{\mathsf T} + \dots + \sigma_k\mathbf{u}_k\mathbf{w}_k^{\mathsf T}$ is the truncated SVD of $X_c$, and the bound is reached. If $k \ge r$, this $B$ is $X_c$ itself, and the sum is 0, the least possible. By @eq:pca-distance-sum the sum of the squared distances is $\lVert X_c - B \rVert_F^2$, and by part 2 of @thm:pca-svd, $\sigma_j^2 = (N - 1)\lambda_j$.
 :::
 
+::: lean thm:best-subspace
+:::
+
 The proof shows what the projection does to the data. Replace each centred point by its projection onto $V_k$, written by its $k$ scores. The result is the matrix $X_cW_kW_k^{\mathsf T}$, the best approximation of $X_c$ of rank $k$. It keeps the variance $\lambda_1 + \dots + \lambda_k$, and by @eq:pca-distance it loses exactly the rest. Small distances and large kept variance are the same goal, seen from two sides.
 
 The theorem treats subspaces, which pass through the origin, and the centred data. A line or a plane in general position is an affine subspace $\mathbf{c} + V$. The next result shows that the best one passes through the mean, so centring loses nothing.

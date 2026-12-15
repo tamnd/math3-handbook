@@ -65,6 +65,9 @@ $$ \mathbf{w}^{\mathsf T}S\mathbf{w} = \frac{1}{N - 1}(X_c\mathbf{w})^{\mathsf T
 So $S$ is positive semidefinite. The value is 0 exactly when $X_c\mathbf{w} = \mathbf{0}$. So $\mathbf{w}^{\mathsf T}S\mathbf{w} > 0$ for all $\mathbf{w} \ne \mathbf{0}$ if and only if the null space of $X_c$ is $\{\mathbf{0}\}$, that is, if and only if the columns of $X_c$ are independent. The columns lie in the subspace of $\mathbb{R}^N$ of vectors with sum 0, which has dimension $N - 1$. So $d$ independent columns need $d \le N - 1$.
 :::
 
+::: lean thm:covariance-psd
+:::
+
 The theorem is @exr:sym-ata of Chapter 12 for the matrix $X_c/\sqrt{N - 1}$. The proof gives more: the number $\lVert X_c\mathbf{w} \rVert^2/(N - 1)$ has a meaning of its own, which @sec:principal-components uses.
 
 A positive definite $S$ has a picture. By @cor:principal-axes, the set of the $\mathbf{x}$ with $\mathbf{x}^{\mathsf T}S^{-1}\mathbf{x} = 1$ is an ellipse (in more dimensions, an ellipsoid). Its axes point along the eigenvectors of $S$, and their half-lengths are the square roots of the eigenvalues of $S$. We call it the [covariance ellipse]{.idx}. @fig:covariance-ellipse draws it for the five points. @sec:principal-components shows why its axes describe the spread of the cloud.

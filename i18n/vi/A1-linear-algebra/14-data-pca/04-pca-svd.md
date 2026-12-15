@@ -1,7 +1,7 @@
 ---
 title: PCA qua SVD
 source: content/A1-linear-algebra/14-data-pca/04-pca-svd.md
-source_hash: "e5fb6ebf"
+source_hash: "350571d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $X_c$ là dữ liệu đã quy tâm của một ma trận dữ liệu cỡ $
 Vì $U^{\mathsf T}U = I$,
 $$ S = \frac{1}{N - 1}W\Sigma^{\mathsf T}U^{\mathsf T}U\Sigma W^{\mathsf T} = W\Bigl(\frac{1}{N - 1}\Sigma^{\mathsf T}\Sigma\Bigr)W^{\mathsf T} . $$
 Ma trận trong ngoặc là ma trận đường chéo, với các phần tử $\sigma_k^2/(N - 1)$ theo thứ tự giảm dần, và $W$ trực giao. Vậy đây là một phân tích phổ của $S$, và ta suy ra phần 1 và phần 2. Với phần 3, $X_cW = U\Sigma W^{\mathsf T}W = U\Sigma$, và cột $k$ của $U\Sigma$ là $\sigma_k\mathbf{u}_k$.
+:::
+
+::: lean thm:pca-svd
 :::
 
 Định lý cũng cho một chặn trên của số hướng có phương sai dương. Hạng của $X_c$ không vượt quá $d$, và không vượt quá $N - 1$, vì $d$ cột của nó nằm trong không gian con của $\mathbb{R}^N$ gồm các vectơ có tổng các thành phần bằng 0. Vậy có nhiều nhất $\min(N - 1, d)$ số $\lambda_k$ dương. Hai điểm có một hướng với phương sai dương, đó là hướng từ điểm này đến điểm kia.
