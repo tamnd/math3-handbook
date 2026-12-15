@@ -17,7 +17,7 @@ Sau phép chuyển này, ta không cần đến các kết cục nữa. Để t�
 ## Phân phối của một biến ngẫu nhiên
 
 ::: definition def:distribution (Phân phối)
-Cho $X$ là một biến ngẫu nhiên trên $(\Omega, \mathcal{F}, \mathbb{P})$. **Phân phối** của $X$, còn gọi là **luật** của nó, là hàm $\mu_X$ trên các tập Borel cho bởi
+Cho $X$ là một biến ngẫu nhiên trên $(\Omega, \mathcal{F}, \mathbb{P})$. **Phân phối** của $X$, còn gọi là luật của nó, là hàm $\mu_X$ trên các tập Borel cho bởi
 $$ \mu_X(B) = \mathbb{P}(X \in B) = \mathbb{P}\big(X^{-1}(B)\big), \qquad B \in \mathcal{B}(\mathbb{R}) . $$
 Khi $\mu_X = \mu$, ta nói $X$ có phân phối $\mu$ và viết $X \sim \mu$.
 :::
