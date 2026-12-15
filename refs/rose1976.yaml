@@ -1,0 +1,12 @@
+key: rose1976
+type: article
+authors: [Donald J. Rose, R. Endre Tarjan, George S. Lueker]
+title: Algorithmic Aspects of Vertex Elimination on Graphs
+journal: SIAM Journal on Computing
+volume: 5
+number: 2
+year: 1976
+pages: 266-283
+doi: 10.1137/0205021
+open: false
+note: Gives lexicographic breadth-first search and uses it to find a perfect elimination order of a chordal graph in linear time.

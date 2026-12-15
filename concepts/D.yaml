@@ -1720,3 +1720,110 @@
     vi: [công thức Grinberg]
   home: D3/04-hamiltonicity/05-ham-obstructions
   prerequisites: [plane-graph, hamiltonian-cycle]
+# D3 Chapter 5 Vertex coloring
+- id: degenerate-graph
+  term:
+    en: degenerate graph
+    vi: đồ thị suy biến
+  forms:
+    en: [k-degenerate, d-degenerate, degeneracy, degenerate]
+    vi: [k-suy biến, độ suy biến]
+  home: D3/05-vertex-coloring/01-vcol-degeneracy
+  prerequisites: [vertex-degree, induced-subgraph]
+- id: coloring-number
+  term:
+    en: coloring number
+    vi: số tô màu
+  forms:
+    en: [coloring numbers]
+    vi: [các số tô màu]
+  home: D3/05-vertex-coloring/01-vcol-degeneracy
+  prerequisites: [degenerate-graph, greedy-coloring]
+- id: interval-graph
+  term:
+    en: interval graph
+    vi: đồ thị khoảng
+  forms:
+    en: [interval graphs]
+    vi: [các đồ thị khoảng]
+  home: D3/05-vertex-coloring/01-vcol-degeneracy
+  prerequisites: [simple-graph]
+- id: girth
+  term:
+    en: girth
+    vi: chu vi vòng
+  forms:
+    en: [girths]
+    vi: [chu vi vòng nhỏ nhất]
+  home: D3/05-vertex-coloring/03-vcol-mycielski
+  prerequisites: [graph-cycle]
+  mathlib: SimpleGraph.girth
+- id: mycielskian
+  term:
+    en: Mycielski graph
+    vi: đồ thị Mycielski
+  forms:
+    en: [Mycielski graphs, Mycielskian]
+    vi: [các đồ thị Mycielski]
+  home: D3/05-vertex-coloring/03-vcol-mycielski
+  prerequisites: [chromatic-number, clique]
+- id: grotzsch-graph
+  term:
+    en: Grötzsch graph
+    vi: đồ thị Grötzsch
+  home: D3/05-vertex-coloring/03-vcol-mycielski
+  prerequisites: [mycielskian]
+- id: critical-graph
+  term:
+    en: critical graph
+    vi: đồ thị tới hạn
+  forms:
+    en: [critical graphs, k-critical, 4-critical, critical]
+    vi: [các đồ thị tới hạn, k-tới hạn]
+  home: D3/05-vertex-coloring/05-vcol-critical
+  prerequisites: [chromatic-number, subgraph]
+- id: chromatic-polynomial
+  term:
+    en: chromatic polynomial
+    vi: đa thức sắc độ
+  forms:
+    en: [chromatic polynomials]
+    vi: [các đa thức sắc độ]
+  home: D3/05-vertex-coloring/06-vcol-chromatic-polynomial
+  prerequisites: [coloring, polynomial]
+- id: perfect-graph
+  term:
+    en: perfect graph
+    vi: đồ thị hoàn hảo
+  forms:
+    en: [perfect graphs, perfect]
+    vi: [các đồ thị hoàn hảo]
+  home: D3/05-vertex-coloring/07-vcol-perfect
+  prerequisites: [chromatic-number, clique, induced-subgraph]
+- id: chordal-graph
+  term:
+    en: chordal graph
+    vi: đồ thị dây cung
+  forms:
+    en: [chordal graphs, chordal]
+    vi: [các đồ thị dây cung]
+  home: D3/05-vertex-coloring/07-vcol-perfect
+  prerequisites: [graph-cycle, induced-subgraph]
+- id: simplicial-vertex
+  term:
+    en: simplicial vertex
+    vi: đỉnh đơn hình
+  forms:
+    en: [simplicial vertices, simplicial]
+    vi: [các đỉnh đơn hình]
+  home: D3/05-vertex-coloring/07-vcol-perfect
+  prerequisites: [clique]
+- id: perfect-elimination-order
+  term:
+    en: perfect elimination order
+    vi: thứ tự khử hoàn hảo
+  forms:
+    en: [perfect elimination orders]
+    vi: [các thứ tự khử hoàn hảo]
+  home: D3/05-vertex-coloring/07-vcol-perfect
+  prerequisites: [simplicial-vertex]

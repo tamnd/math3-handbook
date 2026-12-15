@@ -1,0 +1,12 @@
+key: chudnovsky2006
+type: article
+authors: [Maria Chudnovsky, Neil Robertson, Paul Seymour, Robin Thomas]
+title: The strong perfect graph theorem
+journal: Annals of Mathematics
+volume: 164
+number: 1
+year: 2006
+pages: 51-229
+doi: 10.4007/annals.2006.164.51
+open: false
+note: Proves Berge's strong perfect graph conjecture. A graph is perfect exactly when neither it nor its complement has an induced odd cycle of length at least 5.

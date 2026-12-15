@@ -1,0 +1,11 @@
+key: erdos1959
+type: article
+authors: [Paul Erdős]
+title: Graph Theory and Probability
+journal: Canadian Journal of Mathematics
+volume: 11
+year: 1959
+pages: 34-38
+doi: 10.4153/CJM-1959-003-9
+open: false
+note: Proves by counting random graphs that for each k and g there is a graph with girth more than g and chromatic number more than k. One of the first uses of the probabilistic method in graph theory.

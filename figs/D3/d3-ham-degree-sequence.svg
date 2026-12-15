@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206.89pt" height="135.16pt" viewBox="0 0 206.89 135.16">
-<!-- figure d3-ham-degree-sequence from figs/D3/d3-ham-degree-sequence.py, function degree_sequence; no label -->
-<metadata id="m3-figure">{"name": "d3-ham-degree-sequence", "source": "figs/D3/d3-ham-degree-sequence.py", "function": "degree_sequence", "labels": [], "sha256": "e245ddad2b1d768d7e914c64a79474ece3327da31518e50922d4b9277fa36370", "alt": "Ten columns of heights 2, 3, 3, 4, 6, 6, 7, 7, 8, 8 from left to right. A dashed staircase rises one step per column over the first four columns. Columns 3 and 7 are in one color and columns 4 and 6 in another. Short bars mark the heights 7 on column 7 and 6 on column 6, and both columns reach their bars."}</metadata>
+<!-- figure d3-ham-degree-sequence from figs/D3/d3-ham-degree-sequence.py, function degree_sequence; fig:ham-degree-sequence -->
+<metadata id="m3-figure">{"name": "d3-ham-degree-sequence", "source": "figs/D3/d3-ham-degree-sequence.py", "function": "degree_sequence", "labels": ["fig:ham-degree-sequence"], "sha256": "e245ddad2b1d768d7e914c64a79474ece3327da31518e50922d4b9277fa36370", "alt": "Ten columns of heights 2, 3, 3, 4, 6, 6, 7, 7, 8, 8 from left to right. A dashed staircase rises one step per column over the first four columns. Columns 3 and 7 are in one color and columns 4 and 6 in another. Short bars mark the heights 7 on column 7 and 6 on column 6, and both columns reach their bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

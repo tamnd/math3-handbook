@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.37pt" height="128.17pt" viewBox="0 0 262.37 128.17">
-<!-- figure d3-ham-opening from figs/D3/d3-ham-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "d3-ham-opening", "source": "figs/D3/d3-ham-opening.py", "function": "opening", "labels": [], "sha256": "02baa1dc170246a1769871ea91a7139eff927a3c842d1bb62854e4947e5a0504", "alt": "Left: the flat drawing of the dodecahedron, with a colored cycle through all twenty dots. Right: the Herschel graph, eleven dots in a diamond, five filled and six hollow. Each edge joins a filled dot to a hollow dot."}</metadata>
+<!-- figure d3-ham-opening from figs/D3/d3-ham-opening.py, function opening; fig:ham-opening -->
+<metadata id="m3-figure">{"name": "d3-ham-opening", "source": "figs/D3/d3-ham-opening.py", "function": "opening", "labels": ["fig:ham-opening"], "sha256": "02baa1dc170246a1769871ea91a7139eff927a3c842d1bb62854e4947e5a0504", "alt": "Left: the flat drawing of the dodecahedron, with a colored cycle through all twenty dots. Right: the Herschel graph, eleven dots in a diamond, five filled and six hollow. Each edge joins a filled dot to a hollow dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

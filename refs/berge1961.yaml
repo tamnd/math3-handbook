@@ -1,0 +1,10 @@
+key: berge1961
+type: article
+authors: [Claude Berge]
+title: Färbung von Graphen, deren sämtliche bzw. deren ungerade Kreise starr sind
+journal: Wissenschaftliche Zeitschrift der Martin-Luther-Universität Halle-Wittenberg, Mathematisch-Naturwissenschaftliche Reihe
+volume: 10
+year: 1961
+pages: 114
+open: false
+note: A short summary in German of a talk. It names the graphs in which every induced subgraph has chromatic number equal to its clique number, the perfect graphs, and states the two conjectures that became the perfect graph theorem and the strong perfect graph theorem.

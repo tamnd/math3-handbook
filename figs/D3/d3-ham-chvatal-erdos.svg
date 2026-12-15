@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="168.22pt" height="142.93pt" viewBox="0 0 168.22 142.93">
-<!-- figure d3-ham-chvatal-erdos from figs/D3/d3-ham-chvatal-erdos.py, function chvatal_erdos; no label -->
-<metadata id="m3-figure">{"name": "d3-ham-chvatal-erdos", "source": "figs/D3/d3-ham-chvatal-erdos.py", "function": "chvatal_erdos", "labels": [], "sha256": "6f2a22bb489f0f02fef11f766131a0f3924c9f81b1051571cda347c625e6f6a1", "alt": "A circle with fourteen dots is the cycle C. A dot x on the left, off the circle, sends three paths to three colored dots u1, u2, u3 on the circle. The next dot after each of them along the circle is hollow. A dashed line joins the hollow dots after u1 and u2."}</metadata>
+<!-- figure d3-ham-chvatal-erdos from figs/D3/d3-ham-chvatal-erdos.py, function chvatal_erdos; fig:ham-chvatal-erdos -->
+<metadata id="m3-figure">{"name": "d3-ham-chvatal-erdos", "source": "figs/D3/d3-ham-chvatal-erdos.py", "function": "chvatal_erdos", "labels": ["fig:ham-chvatal-erdos"], "sha256": "6f2a22bb489f0f02fef11f766131a0f3924c9f81b1051571cda347c625e6f6a1", "alt": "A circle with fourteen dots is the cycle C. A dot x on the left, off the circle, sends three paths to three colored dots u1, u2, u3 on the circle. The next dot after each of them along the circle is hollow. A dashed line joins the hollow dots after u1 and u2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,12 @@
+key: lovasz1972b
+type: article
+authors: [László Lovász]
+title: Normal hypergraphs and the perfect graph conjecture
+journal: Discrete Mathematics
+volume: 2
+number: 3
+year: 1972
+pages: 253-267
+doi: 10.1016/0012-365X(72)90006-4
+open: false
+note: Proves Berge's weak perfect graph conjecture, that the complement of a perfect graph is perfect.

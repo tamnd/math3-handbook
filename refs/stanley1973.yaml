@@ -1,0 +1,12 @@
+key: stanley1973
+type: article
+authors: [Richard P. Stanley]
+title: Acyclic orientations of graphs
+journal: Discrete Mathematics
+volume: 5
+number: 2
+year: 1973
+pages: 171-178
+doi: 10.1016/0012-365X(73)90108-8
+open: false
+note: Proves that the absolute value of the chromatic polynomial at -1 is the number of acyclic orientations of the graph.

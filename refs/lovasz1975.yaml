@@ -1,0 +1,12 @@
+key: lovasz1975
+type: article
+authors: [László Lovász]
+title: Three short proofs in graph theory
+journal: Journal of Combinatorial Theory, Series B
+volume: 19
+number: 3
+year: 1975
+pages: 269-271
+doi: 10.1016/0095-8956(75)90089-1
+open: false
+note: Gives short proofs of three theorems; the proof of Brooks's theorem by a greedy order with two nonadjacent neighbours of one vertex first is the one most books now use.

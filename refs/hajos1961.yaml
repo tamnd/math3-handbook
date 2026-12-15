@@ -1,0 +1,10 @@
+key: hajos1961
+type: article
+authors: [György Hajós]
+title: Über eine Konstruktion nicht n-färbbarer Graphen
+journal: Wissenschaftliche Zeitschrift der Martin-Luther-Universität Halle-Wittenberg, Mathematisch-Naturwissenschaftliche Reihe
+volume: 10
+year: 1961
+pages: 116-117
+open: false
+note: A short note in German. It shows that every graph with chromatic number at least k comes from complete graphs on k vertices by two operations, the join that now carries his name and the merging of nonadjacent vertices.

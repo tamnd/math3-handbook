@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.5pt" height="150.75pt" viewBox="0 0 290.5 150.75">
-<!-- figure d3-ham-held-karp from figs/D3/d3-ham-held-karp.py, function held_karp; no label -->
-<metadata id="m3-figure">{"name": "d3-ham-held-karp", "source": "figs/D3/d3-ham-held-karp.py", "function": "held_karp", "labels": [], "sha256": "6ee21c7ed2c024f2e713911387343aca436ac0e6f5d1d277a1c0952d84e54594", "alt": "Left: a graph on five dots 0 to 4, a pentagon with the chords 1 3 and 2 4. Right: a table with fifteen rows, one for each set that contains 0, from {0, 1} to {0, 1, 2, 3, 4}, and four columns for the last vertex 1 to 4. Dots mark the reachable pairs. In the last row, the dots at 1 and 4 are colored, since 1 and 4 are neighbours of 0."}</metadata>
+<!-- figure d3-ham-held-karp from figs/D3/d3-ham-held-karp.py, function held_karp; fig:ham-held-karp -->
+<metadata id="m3-figure">{"name": "d3-ham-held-karp", "source": "figs/D3/d3-ham-held-karp.py", "function": "held_karp", "labels": ["fig:ham-held-karp"], "sha256": "6ee21c7ed2c024f2e713911387343aca436ac0e6f5d1d277a1c0952d84e54594", "alt": "Left: a graph on five dots 0 to 4, a pentagon with the chords 1 3 and 2 4. Right: a table with fifteen rows, one for each set that contains 0, from {0, 1} to {0, 1, 2, 3, 4}, and four columns for the last vertex 1 to 4. Dots mark the reachable pairs. In the last row, the dots at 1 and 4 are colored, since 1 and 4 are neighbours of 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

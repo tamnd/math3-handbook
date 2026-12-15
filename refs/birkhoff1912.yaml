@@ -1,0 +1,12 @@
+key: birkhoff1912
+type: article
+authors: [George D. Birkhoff]
+title: A Determinant Formula for the Number of Ways of Coloring a Map
+journal: Annals of Mathematics
+volume: 14
+number: 1
+year: 1912
+pages: 42-46
+doi: 10.2307/1967597
+open: false
+note: Defines the number of colorings of a map with k colors as a polynomial in k, in the hope of a proof of the four color theorem.

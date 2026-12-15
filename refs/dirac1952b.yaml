@@ -1,0 +1,12 @@
+key: dirac1952b
+type: article
+authors: [Gabriel A. Dirac]
+title: A Property of 4-Chromatic Graphs and some Remarks on Critical Graphs
+journal: Journal of the London Mathematical Society
+volume: s1-27
+number: 1
+year: 1952
+pages: 85-92
+doi: 10.1112/jlms/s1-27.1.85
+open: false
+note: Starts the study of critical graphs. A k-critical graph has no separating clique and is (k-1)-edge-connected.

@@ -1,0 +1,12 @@
+key: dirac1961
+type: article
+authors: [Gabriel A. Dirac]
+title: On rigid circuit graphs
+journal: Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg
+volume: 25
+number: 1
+year: 1961
+pages: 71-76
+doi: 10.1007/BF02992776
+open: false
+note: Proves that every minimal separating set of a chordal graph is a clique, and that a chordal graph that is not complete has two nonadjacent simplicial vertices.

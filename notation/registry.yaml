@@ -1544,6 +1544,9 @@ symbols:
     meaning: the transition probability P(i, j) of a Markov chain, the probability of a step from state i to state j
     concept: transition-matrix
     volume: P1
+    local:
+      - meaning: the chromatic polynomial P(G, k) of the graph G, the number of proper colorings of G with k colors
+        scope: D3
   - latex: 'P^n(.)'
     meaning: the n-step transition probability P^n(i, j), the probability to be at j after n steps from i
     concept: transition-matrix
@@ -2215,6 +2218,9 @@ symbols:
   - latex: '\omega(.)'
     meaning: the number of the distinct prime factors of n
     volume: T1
+    local:
+      - meaning: the clique number of the graph G, the largest size of a clique
+        scope: D3
   - latex: '\lambda(.)'
     meaning: the Liouville function (-1)^Omega(n)
     concept: liouville-function
@@ -2240,6 +2246,9 @@ symbols:
     meaning: the least s such that every positive integer is a sum of s k-th powers
     concept: waring-problem
     volume: T1
+    local:
+      - meaning: the girth of the graph G, the length of a shortest cycle
+        scope: D3
   # T1 Elementary Number Theory, Chapter 7
   - latex: 'x_k'
     meaning: the k-th complete quotient of x, with x = [a_0; ..., a_{k-1}, x_k]
@@ -2403,6 +2412,15 @@ symbols:
   - latex: 't(.)'
     meaning: the toughness of the graph G
     concept: graph-toughness
+    volume: D3
+  # D3 Graph Theory, Chapter 5
+  - latex: '\operatorname{col}(.)'
+    meaning: the coloring number of the graph G, one more than the largest least degree of a subgraph
+    concept: coloring-number
+    volume: D3
+  - latex: 'M(.)'
+    meaning: the Mycielski graph of the graph G
+    concept: mycielskian
     volume: D3
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
