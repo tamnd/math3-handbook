@@ -134,6 +134,5 @@ In 1860 Maxwell found the law of the velocities of the molecules of a gas from t
 ## Talk about it
 
 - Explain to a friend why a waiting time with no memory must be exponential. Find a waiting time in your life that has memory, and one that seems to have none.
-- Discuss with a partner: heights of adults are often called normal. But a normal law gives a positive probability to negative heights. Is the model wrong? How large is that probability for heights with the mean 170 cm and the standard deviation 10 cm?
 - Explain to someone who knows no probability what the rule of 68, 95 and 99.7 says, and why it holds only for laws close to normal.
-- Small project: measure 50 times the time between two cars that pass a point on a quiet road, or between two messages in a group chat. Draw a histogram, fit an exponential law with the mean of the data, and show the fit to others.
+- Small project: measure 50 gaps between cars that pass a point on a quiet road. Draw a histogram, and fit an exponential law with the mean of the data.

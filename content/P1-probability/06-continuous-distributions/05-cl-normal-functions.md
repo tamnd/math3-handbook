@@ -2,7 +2,7 @@
 title: Laws derived from the normal law
 ---
 
-A player throws darts at the centre of a board. The horizontal and the vertical errors are independent and standard normal, in some unit. The distance from the centre is $R = \sqrt{X^2 + Y^2}$. What is its law? Squares, sums of squares and quotients of normal variables come up often in statistics and in physics. This section studies the chi-squared, Cauchy and log-normal laws.
+A player throws darts at the centre of a board. The horizontal and the vertical errors are independent and standard normal, in some unit. The distance from the centre is $R = \sqrt{X^2 + Y^2}$. What is its law? This section studies the chi-squared, Cauchy and log-normal laws.
 
 ## The chi-squared law
 
@@ -29,7 +29,7 @@ Panel (b) of @fig:cl-chi-squared checks the fact for $k = 3$ by simulation. Karl
 ::: example ex:cl-dart (A worked example: the dart)
 The errors $X$ and $Y$ of a dart are independent and $\mathcal{N}(0, 1)$, in centimetres. Find the probability that the dart lands more than 2 cm from the centre, and the median distance.
 
-The square of the distance is $R^2 = X^2 + Y^2 \sim \chi^2(2) = \operatorname{Exp}(\frac12)$. So $\mathbb{P}(R > 2) = \mathbb{P}(R^2 > 4) = e^{-4/2} = e^{-2} \approx 0.135$. The median $m$ of $R$ satisfies $\mathbb{P}(R^2 > m^2) = e^{-m^2/2} = \frac12$, so $m = \sqrt{2 \ln 2} \approx 1.18$ cm. For a single coordinate, $\mathbb{P}(\lvert X \rvert > 2) \approx 0.046$ only. The distance in the plane is larger, since both errors add to it.
+The square of the distance is $R^2 = X^2 + Y^2 \sim \chi^2(2) = \operatorname{Exp}(\frac12)$. So $\mathbb{P}(R > 2) = \mathbb{P}(R^2 > 4) = e^{-4/2} = e^{-2} \approx 0.135$. The median $m$ of $R$ satisfies $\mathbb{P}(R^2 > m^2) = e^{-m^2/2} = \frac12$, so $m = \sqrt{2 \ln 2} \approx 1.18$ cm.
 :::
 
 A non-example: if $X \sim \mathcal{N}(1, 1)$, then $X^2$ is not chi-squared. Its mean is $\mathbb{E}[X^2] = 1 + 1 = 2$, while $\chi^2(1)$ has the mean 1. The chi-squared law needs standard normal variables, with the mean 0 and the variance 1.

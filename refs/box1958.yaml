@@ -9,4 +9,4 @@ year: 1958
 pages: 610-611
 doi: 10.1214/aoms/1177706645
 open: true
-note: Two independent uniform numbers give two independent standard normal numbers through a logarithm, a square root, a cosine and a sine.
+note: Two uniform numbers give two independent normal numbers.

@@ -2,11 +2,11 @@
 title: Drawing samples
 ---
 
-How often is a help desk overloaded? Often the answer is too hard to compute exactly, and a program simulates the desk many times instead. For this, it needs samples from the laws of this chapter. A computer makes numbers that behave like independent samples of $\operatorname{Unif}(0, 1)$, and Chapter 13 studies how it does this. Here we ask a simpler question: how do we turn uniform numbers into samples of a given law?
+How often is a help desk overloaded? A program can simulate the desk many times. For this, it needs samples from the laws of this chapter. A computer makes numbers that behave like independent samples of $\operatorname{Unif}(0, 1)$, and Chapter 13 studies how it does this. Here we ask a simpler question: how do we turn uniform numbers into samples of a given law?
 
 ## Inversion
 
-The quantile transform of Chapter 3 answers the question for every law. If $F$ is a distribution function and $U \sim \operatorname{Unif}(0, 1)$, then $F^{-1}(U)$ has the distribution function $F$ (@thm:quantile-transform). When $F$ is continuous and strictly increasing on an interval $(c, d)$, with $F = 0$ to the left and $F = 1$ to the right, the quantile function $F^{-1}$ on $(0, 1)$ is the ordinary [[inverse-function]] of $F$ on $(c, d)$. Then $F^{-1}(u)$ is the solution $x$ of $F(x) = u$. So a law is easy to sample when we can solve this equation by a formula.
+The quantile transform of Chapter 3 answers the question for every law. If $F$ is a distribution function and $U \sim \operatorname{Unif}(0, 1)$, then $F^{-1}(U)$ has the distribution function $F$ (@thm:quantile-transform). When $F$ is continuous and strictly increasing on an interval $(c, d)$, with $F = 0$ to the left and $F = 1$ to the right, the quantile function $F^{-1}$ on $(0, 1)$ is the ordinary [[inverse-function]] of $F$ on $(c, d)$. So a law is easy to sample when $F(x) = u$ has a solution by a formula.
 
 | law | $F(x)$ | sample $F^{-1}(U)$ |
 |---|---|---|
@@ -61,7 +61,7 @@ For other laws, a method called rejection draws points under a simple density ab
 A non-example: a density known only up to a constant is hard to sample by these methods. Chapter 13 treats such laws with Markov chains.
 
 ::: pitfall pit:cl-log-zero (The logarithm of zero)
-Many generators return numbers in $[0, 1)$, so $U = 0$ can happen, with a small probability. Then $-\ln(U)/\lambda$ is $+\infty$, and the program fails or returns a wrong value. Use $-\ln(1 - U)/\lambda$, which is safe on $[0, 1)$, or draw again when $U = 0$, as the function `Normal` does. The same care is needed at $U = 0$ for $\Phi^{-1}(U)$ and for the tangent of the Cauchy sample.
+Many generators return numbers in $[0, 1)$, so $U = 0$ can happen, with a small probability. Then $-\ln(U)/\lambda$ is $+\infty$, and the program fails or returns a wrong value. Use $-\ln(1 - U)/\lambda$, which is safe on $[0, 1)$, or draw again when $U = 0$, as the function `Normal` does.
 :::
 
 ::: check chk:cl-sampling

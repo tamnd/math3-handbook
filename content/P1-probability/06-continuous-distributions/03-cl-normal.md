@@ -25,7 +25,7 @@ $$ \int_a^b f(x) \, dx = \frac{\sigma \sqrt 2}{\sigma \sqrt{2\pi}} \int_{a'}^{b'
 with $a' = (a - \mu)/(\sigma\sqrt2)$ and $b' = (b - \mu)/(\sigma\sqrt2)$. As $a \to -\infty$ and $b \to \infty$, also $a' \to -\infty$ and $b' \to \infty$. The right side tends to $\frac{1}{\sqrt\pi} \cdot \sqrt\pi = 1$ by the Gaussian integral @eq:tech-gaussian (@thm:gaussian-integral).
 :::
 
-So $f$ is a density, and by @thm:quantile-transform there is a random variable with this density. The density is symmetric about $\mu$, it has its largest value $1/(\sigma\sqrt{2\pi})$ at $\mu$, and it falls fast on both sides. Its second derivative is $f''(x) = \sigma^{-4} \big( (x - \mu)^2 - \sigma^2 \big) f(x)$, so the curve changes from concave to convex at the two points $\mu \pm \sigma$. @fig:cl-normal-family shows the two parameters at work: $\mu$ moves the bell, and $\sigma$ makes it wider and lower.
+So $f$ is a density, and by @thm:quantile-transform there is a random variable with this density. The density is symmetric about $\mu$, it has its largest value $1/(\sigma\sqrt{2\pi})$ at $\mu$, and it falls fast on both sides. Its second derivative is $f''(x) = \sigma^{-4} \big( (x - \mu)^2 - \sigma^2 \big) f(x)$, so the curve changes from concave to convex at the two points $\mu \pm \sigma$. In @fig:cl-normal-family, $\mu$ moves the bell, and $\sigma$ makes it wider and lower.
 
 ::: figure fig:cl-normal-family {fig=p1-normal-family width=1}
 Normal densities. (a) $\mathcal{N}(\mu, 1)$ for $\mu = -2$, 0 and 2: the same bell moved along the line. (b) $\mathcal{N}(0, \sigma^2)$ for $\sigma = \frac12$, 1 and 2. The height at the centre is $1/(\sigma\sqrt{2\pi})$, so a small $\sigma$ gives a narrow and tall bell, and a large $\sigma$ a wide and flat one.
@@ -38,7 +38,7 @@ Examples of variables that are close to normal:
 - the sum of the numbers shown by 100 dice (Chapter 11 explains why);
 - the position of a small particle in a liquid after some time, along one axis.
 
-A non-example: the income of a person chosen at random. Incomes are positive, and a few people earn far more than the mean. The density has a long tail to the right and no symmetry. A normal law would give far too few large incomes. The log-normal law of @sec:cl-normal-functions fits incomes better.
+A non-example: the income of a person chosen at random. The density has a long tail to the right and no symmetry. The log-normal law of @sec:cl-normal-functions fits incomes better.
 
 ## Mean, variance and affine maps
 

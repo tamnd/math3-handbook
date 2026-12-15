@@ -61,7 +61,7 @@ $$ \mathbb{P}\Big( \frac{G_n}{n} > t \Big) = \Big( 1 - \frac{\lambda}{n} \Big)^{
 As $n \to \infty$, $(1 - \lambda/n)^n \to e^{-\lambda}$ by @prop:elem-exp-limit, so $n \ln(1 - \lambda/n) \to -\lambda$, by the continuity of the logarithm. Also $nt - 1 < \lfloor nt \rfloor \le nt$, so $\lfloor nt \rfloor / n \to t$. The exponent tends to $-\lambda t$, and by the continuity of the exponential function the tail tends to $e^{-\lambda t}$. So $\mathbb{P}(G_n / n \le t) \to 1 - e^{-\lambda t} = F(t)$. The mean is $\frac1n \cdot \frac{n}{\lambda} = \frac1\lambda$ by @prop:dl-geometric-mean-variance.
 :::
 
-Panel (b) of @fig:cl-exponential shows the convergence for $\lambda = 1$. The variances converge too: $\operatorname{Var}(G_n / n) = (1 - \lambda/n) / \lambda^2 \to 1/\lambda^2$. Chapter 11 calls this kind of limit convergence in distribution.
+Panel (b) of @fig:cl-exponential shows the convergence for $\lambda = 1$. The variances converge too: $\operatorname{Var}(G_n / n) = (1 - \lambda/n) / \lambda^2 \to 1/\lambda^2$. Chapter 11 calls such a limit convergence in distribution.
 
 ## No memory
 
@@ -79,7 +79,7 @@ $$ \mathbb{P}(X > s + t \mid X > s) = \frac{\mathbb{P}(X > s + t)}{\mathbb{P}(X 
 So given $X > s$, the variable $X - s$ has the tail $e^{-\lambda t}$ for $t \ge 0$, and it is nonnegative. Its conditional distribution function is $1 - e^{-\lambda t}$ for $t \ge 0$ and 0 for $t < 0$, the distribution function of $\operatorname{Exp}(\lambda)$.
 :::
 
-@fig:cl-memoryless shows the proof as a picture. Cut the density at $s$, keep the part to the right, move it to 0 and divide it by $e^{-\lambda s}$. The result is the original density. An atom that has existed for a thousand years decays in the next year with the same probability as a new atom. Atoms do not age.
+@fig:cl-memoryless shows the proof as a picture. Cut the density at $s$, keep the part to the right, move it to 0 and divide it by $e^{-\lambda s}$. The result is the original density. Atoms do not age.
 
 ::: figure fig:cl-memoryless {fig=p1-memoryless-exponential width=1}
 No memory for $\operatorname{Exp}(1)$. (a) The density $e^{-t}$, with the part where $T > s = 1$ shaded. (b) The shaded part moved by $s$ to the left and divided by $\mathbb{P}(T > s) = e^{-s}$. It covers the original density, drawn as a dashed outline.

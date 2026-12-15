@@ -50,7 +50,7 @@ $$ \mathbb{P}(T_3 > 1) = e^{-3} \Big( 1 + 3 + \frac{9}{2} \Big) = 8.5 \, e^{-3} 
 So in 42% of the minutes the desk gets at most two calls. By @thm:gamma-mean-variance the mean is $\frac33 = 1$ minute, and the standard deviation is $\sqrt 3 / 3 \approx 0.58$ minutes.
 :::
 
-A non-example: an office gets e-mails at the rate of 3 per minute, but they come in bursts, because one message often triggers several answers. The counts in disjoint intervals are then not independent, the slot model fails, and the wait for the third e-mail is not gamma.
+A non-example: an office gets e-mails at the rate of 3 per minute, but they come in bursts. The counts in disjoint intervals are not independent, so the wait for the third e-mail is not gamma.
 
 ## The beta function and the beta law
 

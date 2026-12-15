@@ -2,7 +2,7 @@
 title: The uniform law
 ---
 
-A shop rounds each price to the nearest cent. The error of the rounding lies between $-\frac12$ and $\frac12$ cent, and no part of this interval is favoured. A bus comes every 10 minutes, and you come to the stop at a time that has nothing to do with the timetable. Your wait lies between 0 and 10 minutes, and again no part of the interval is favoured. Both results are uniform on an interval.
+A shop rounds each price to the nearest cent. The error of the rounding lies between $-\frac12$ and $\frac12$ cent, and no part of this interval is favoured. A bus comes every 10 minutes, and you come to the stop at a random time. Your wait lies between 0 and 10 minutes, with no part favoured. Both results are uniform on an interval.
 
 ## The definition
 
@@ -56,7 +56,7 @@ The distance is $D = \min(X, 1 - X)$, with values in $[0, \frac12]$. For $0 \le 
 :::
 
 ::: pitfall pit:cl-uniform-functions (A function of a uniform variable is rarely uniform)
-If $U \sim \operatorname{Unif}(0, 1)$, then $2U$ and $3 - U$ are uniform, but $U^2$ is not. Its distribution function is $\mathbb{P}(U^2 \le y) = \mathbb{P}(U \le \sqrt y) = \sqrt y$ for $0 \le y \le 1$, so $U^2$ is more often small than large. Only affine maps keep a law uniform. Other monotone maps change the density by the factor $\lvert h'(y) \rvert$ of @thm:density-transform.
+If $U \sim \operatorname{Unif}(0, 1)$, then $2U$ and $3 - U$ are uniform, but $U^2$ is not. Its distribution function is $\mathbb{P}(U^2 \le y) = \mathbb{P}(U \le \sqrt y) = \sqrt y$ for $0 \le y \le 1$, so $U^2$ is more often small than large. Only affine maps keep a law uniform.
 :::
 
 ::: check chk:cl-uniform
