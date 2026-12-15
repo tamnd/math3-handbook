@@ -1,0 +1,9 @@
+title: "Hàng và cột: mảng"
+budget: 14
+concepts: [array]
+figures: [s3-arr-opening, s3-arr-rows, s3-arr-count, s3-arr-build, s3-arr-game, s3-arr-grid, s3-arr-practice]
+sources: [vandewalle2019, shen1999, hart2011]
+source: content/S3-multiplying-and-dividing/02-arrays/chapter.yaml
+source_hash: "02f829be"
+translator: agent
+reviewed_by: ""
