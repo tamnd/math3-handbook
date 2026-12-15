@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.47pt" height="162.18pt" viewBox="0 0 335.47 162.18">
-<!-- figure d11-cons-opening from figs/D11/d11-cons-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "d11-cons-opening", "source": "figs/D11/d11-cons-opening.py", "function": "opening", "labels": [], "sha256": "98c09f4526a79aafe4a69da2a859cbf4a5a102034b803bf9f1dafebee2cbc4fd", "alt": "Two chessboards with one dot in each row and each column. Left: a 10 by 10 board. Three consecutive rows are shaded, and inside them a 3 by 3 square with no dot is darker. Right: a 9 by 9 board whose dots climb in steps of three columns; a 2 by 2 square with no dot is shaded."}</metadata>
+<!-- figure d11-cons-opening from figs/D11/d11-cons-opening.py, function opening; fig:cons-opening -->
+<metadata id="m3-figure">{"name": "d11-cons-opening", "source": "figs/D11/d11-cons-opening.py", "function": "opening", "labels": ["fig:cons-opening"], "sha256": "98c09f4526a79aafe4a69da2a859cbf4a5a102034b803bf9f1dafebee2cbc4fd", "alt": "Two chessboards with one dot in each row and each column. Left: a 10 by 10 board. Three consecutive rows are shaded, and inside them a 3 by 3 square with no dot is darker. Right: a 9 by 9 board whose dots climb in steps of three columns; a 2 by 2 square with no dot is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

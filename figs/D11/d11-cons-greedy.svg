@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.61pt" height="85.17pt" viewBox="0 0 377.61 85.17">
-<!-- figure d11-cons-greedy from figs/D11/d11-cons-greedy.py, function greedy_fig; no label -->
-<metadata id="m3-figure">{"name": "d11-cons-greedy", "source": "figs/D11/d11-cons-greedy.py", "function": "greedy_fig", "labels": [], "sha256": "4b439054441e5465da2ac571b1ef5c58e19560dc6ebc6f08abca1fcf9c6deb25", "alt": "Left: a long bar of length 1 with its first 7/15 shaded. Under it three pieces end to end, of lengths 1/3, 1/8 and a thin 1/120, which together match the shaded part. Right: two rows of coins. The top row, marked greedy, has coins 4, 1, 1. The bottom row, marked best, has coins 3, 3."}</metadata>
+<!-- figure d11-cons-greedy from figs/D11/d11-cons-greedy.py, function greedy_fig; fig:cons-greedy -->
+<metadata id="m3-figure">{"name": "d11-cons-greedy", "source": "figs/D11/d11-cons-greedy.py", "function": "greedy_fig", "labels": ["fig:cons-greedy"], "sha256": "4b439054441e5465da2ac571b1ef5c58e19560dc6ebc6f08abca1fcf9c6deb25", "alt": "Left: a long bar of length 1 with its first 7/15 shaded. Under it three pieces end to end, of lengths 1/3, 1/8 and a thin 1/120, which together match the shaded part. Right: two rows of coins. The top row, marked greedy, has coins 4, 1, 1. The bottom row, marked best, has coins 3, 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

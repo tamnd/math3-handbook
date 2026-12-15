@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.18pt" height="66.3pt" viewBox="0 0 376.18 66.3">
-<!-- figure d11-cons-magician from figs/D11/d11-cons-magician.py, function magician; no label -->
-<metadata id="m3-figure">{"name": "d11-cons-magician", "source": "figs/D11/d11-cons-magician.py", "function": "magician", "labels": [], "sha256": "fee1244031a14e171142a9e986713236d02d9d2fda8b881abfa9cd7f86ad2740", "alt": "Left: the numbers 1 to 15 in a row, each with a dot of one of three kinds that repeat in the order of the remainders 1, 2, 0. Right: a number line from 0 to 200 with three marked pieces: from 3 to 100 for the first and second box, the single point 101 for the first and third box, and from 102 to 199 for the second and third box."}</metadata>
+<!-- figure d11-cons-magician from figs/D11/d11-cons-magician.py, function magician; fig:cons-magician -->
+<metadata id="m3-figure">{"name": "d11-cons-magician", "source": "figs/D11/d11-cons-magician.py", "function": "magician", "labels": ["fig:cons-magician"], "sha256": "fee1244031a14e171142a9e986713236d02d9d2fda8b881abfa9cd7f86ad2740", "alt": "Left: the numbers 1 to 15 in a row, each with a dot of one of three kinds that repeat in the order of the remainders 1, 2, 0. Right: a number line from 0 to 200 with three marked pieces: from 3 to 100 for the first and second box, the single point 101 for the first and third box, and from 102 to 199 for the second and third box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

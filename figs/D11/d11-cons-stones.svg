@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.66pt" height="157.07pt" viewBox="0 0 312.66 157.07">
-<!-- figure d11-cons-stones from figs/D11/d11-cons-stones.py, function stones; no label -->
-<metadata id="m3-figure">{"name": "d11-cons-stones", "source": "figs/D11/d11-cons-stones.py", "function": "stones", "labels": [], "sha256": "258d7e81708c4211cfadb61f7ee431a9ca3f4b267ae32279f2b555060923d3d7", "alt": "Left: a 6 by 6 grid of sites, filled and hollow dots alternating like a chessboard; from one filled dot near the middle, eight thin lines go to the eight sites at distance root 5, all hollow. Right: a 4 by 4 grid of sites with four closed paths of four steps each, drawn with four kinds of line; every site lies on one path."}</metadata>
+<!-- figure d11-cons-stones from figs/D11/d11-cons-stones.py, function stones; fig:cons-stones -->
+<metadata id="m3-figure">{"name": "d11-cons-stones", "source": "figs/D11/d11-cons-stones.py", "function": "stones", "labels": ["fig:cons-stones"], "sha256": "258d7e81708c4211cfadb61f7ee431a9ca3f4b267ae32279f2b555060923d3d7", "alt": "Left: a 6 by 6 grid of sites, filled and hollow dots alternating like a chessboard; from one filled dot near the middle, eight thin lines go to the eight sites at distance root 5, all hollow. Right: a 4 by 4 grid of sites with four closed paths of four steps each, drawn with four kinds of line; every site lies on one path."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.81pt" height="167.52pt" viewBox="0 0 371.81 167.52">
-<!-- figure d11-cons-de-bruijn from figs/D11/d11-cons-de-bruijn.py, function debruijn; no label -->
-<metadata id="m3-figure">{"name": "d11-cons-de-bruijn", "source": "figs/D11/d11-cons-de-bruijn.py", "function": "debruijn", "labels": [], "sha256": "f8630ce446de25cde0ec406a3234fe874efaf63f0e385523b4e14a607be76ae5", "alt": "Left: four circles labelled 00, 01, 10 and 11, joined by eight arrows, each labelled by a word of three bits; 00 and 11 each have a loop. Right: the eight bits 0 0 0 1 0 1 1 1 placed clockwise around a circle, and outside each bit the word of three bits that starts there."}</metadata>
+<!-- figure d11-cons-de-bruijn from figs/D11/d11-cons-de-bruijn.py, function debruijn; fig:cons-de-bruijn -->
+<metadata id="m3-figure">{"name": "d11-cons-de-bruijn", "source": "figs/D11/d11-cons-de-bruijn.py", "function": "debruijn", "labels": ["fig:cons-de-bruijn"], "sha256": "f8630ce446de25cde0ec406a3234fe874efaf63f0e385523b4e14a607be76ae5", "alt": "Left: four circles labelled 00, 01, 10 and 11, joined by eight arrows, each labelled by a word of three bits; 00 and 11 each have a loop. Right: the eight bits 0 0 0 1 0 1 1 1 placed clockwise around a circle, and outside each bit the word of three bits that starts there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
