@@ -34,7 +34,7 @@ assert max(runs(C)) == 5 and max(runs(B)) == 4
 
 @figure("s7-nets-not", size=(FULL, 1.0), panels=4, ratios=(3.6, 4.6, 5.6, 4.6), share=True, alt="Four patterns of six squares: two rows of three; a row of four with one square above the first and one below the third; a row of five with one square above; a row of four with two squares above it side by side.")
 def nets_not(a, b, c, d):
-    for p, cells, cap in ((a, A, "two rows of three"), (b, B, "a net"), (c, C, "a row of five"), (d, D, "two above")):
+    for p, cells, cap in ((a, A, "two rows of three"), (b, B, "one above, one below"), (c, C, "a row of five"), (d, D, "two above")):
         kid(p)
         for x, y in cells:
             square(p, x, y, fill=LIGHT)
