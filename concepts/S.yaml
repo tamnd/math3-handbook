@@ -1781,7 +1781,7 @@
     vi: lũy thừa
   forms:
     en: [powers]
-  home: S10/10-powers-order/01-powers
+  home: S10/10-powers-order/01-what-a-power-is
   prerequisites: [integer-on-number-line]
   mathlib: Monoid.npow
 - id: exponent-of-power
@@ -1790,7 +1790,7 @@
     vi: số mũ
   forms:
     en: [exponents]
-  home: S10/10-powers-order/01-powers
+  home: S10/10-powers-order/01-what-a-power-is
   prerequisites: [power-of-number]
 - id: base-of-power
   term:
@@ -1798,7 +1798,7 @@
     vi: cơ số
   forms:
     en: [bases]
-  home: S10/10-powers-order/01-powers
+  home: S10/10-powers-order/01-what-a-power-is
   prerequisites: [power-of-number]
 # Chapter 11
 - id: coordinate-plane
