@@ -829,6 +829,16 @@
   home: S2/02-count-to-1000/03-ten-hundreds
   prerequisites: [hundred, three-digit-number]
 
+# Chapter 3
+- id: open-number-line
+  term:
+    en: open number line
+    vi: tia số trống
+  forms:
+    en: [open number lines]
+  home: S2/03-add-in-your-head/02-open-number-line
+  prerequisites: [number-line, addition]
+
 # S5 Fractions
 - id: equal-parts
   term:
