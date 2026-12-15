@@ -2002,3 +2002,40 @@
     en: [prenex normal form, prenex formula, prenex formulas]
   home: F2/05-first-order-languages/08-fol-isomorphism
   prerequisites: [first-order-formula, logical-equivalence]
+# F2 Chapter 6 Natural deduction for first-order logic
+- id: eigenvariable-condition
+  term:
+    en: eigenvariable condition
+    vi: điều kiện biến riêng
+  forms:
+    en: [eigenvariable conditions]
+  home: F2/06-first-order-deduction/01-fnd-forall
+  prerequisites: [universal-quantifier, formal-derivation, discharged-assumption, free-occurrence]
+- id: equality-rules
+  term:
+    en: rules for equality
+    vi: các quy tắc cho đẳng thức
+  home: F2/06-first-order-deduction/03-fnd-equality
+  prerequisites: [inference-rule, term-substitution]
+- id: first-order-derivation
+  term:
+    en: first-order derivation
+    vi: suy diễn bậc nhất
+  forms:
+    en: [first-order derivations]
+  home: F2/06-first-order-deduction/03-fnd-equality
+  prerequisites: [formal-derivation, first-order-formula, eigenvariable-condition]
+- id: first-order-soundness
+  term:
+    en: soundness theorem for first-order logic
+    vi: định lý đúng đắn cho logic bậc nhất
+  home: F2/06-first-order-deduction/05-fnd-soundness
+  prerequisites: [first-order-derivation, satisfaction-relation, propositional-soundness]
+- id: consistent-theory
+  term:
+    en: consistent theory
+    vi: lý thuyết phi mâu thuẫn
+  forms:
+    en: [consistent theories]
+  home: F2/06-first-order-deduction/06-fnd-theories
+  prerequisites: [first-order-derivation, first-order-sentence, consistent-set]

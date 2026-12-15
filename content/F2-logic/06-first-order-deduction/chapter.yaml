@@ -1,0 +1,5 @@
+title: Natural deduction for first-order logic
+budget: 32
+concepts: [eigenvariable-condition, equality-rules, first-order-derivation, first-order-soundness, consistent-theory]
+figures: [f2-fnd-opening, f2-fnd-quantifier-rules, f2-fnd-faulty-forall, f2-fnd-exists-elim, f2-fnd-exchange, f2-fnd-drinker, f2-fnd-equality, f2-fnd-soundness-step]
+sources: [gentzen1935, vandalen2013, enderton2001, ebbinghaus2021]

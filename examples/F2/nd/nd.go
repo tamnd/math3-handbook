@@ -73,13 +73,47 @@ func (d *Derivation) String() string {
 //
 // A node is a rule name, its labels, its conclusion in braces, and the derivations of its premises.
 func Parse(s string) (*Derivation, error) {
+	r, err := parseRaw(s, arity)
+	if err != nil {
+		return nil, err
+	}
+	var conv func(r *raw) (*Derivation, error)
+	conv = func(r *raw) (*Derivation, error) {
+		f, err := formula.Parse(r.concl)
+		if err != nil {
+			return nil, err
+		}
+		d := &Derivation{Rule: r.rule, Labels: r.labels, Concl: f}
+		for _, x := range r.sub {
+			s, err := conv(x)
+			if err != nil {
+				return nil, err
+			}
+			d.Sub = append(d.Sub, s)
+		}
+		return d, nil
+	}
+	return conv(r)
+}
+
+// A raw node is a node of the text format with its conclusion still as text. Parse and ParseFO read the formulas of
+// a raw tree, each with its own parser.
+type raw struct {
+	rule   string
+	labels []int
+	concl  string
+	sub    []*raw
+}
+
+// parseRaw reads the text format, with the rules of the map ar and the number of premises and labels of each.
+func parseRaw(s string, ar map[string][2]int) (*raw, error) {
 	toks, err := tokens(s)
 	if err != nil {
 		return nil, err
 	}
 	pos := 0
-	var node func() (*Derivation, error)
-	node = func() (*Derivation, error) {
+	var node func() (*raw, error)
+	node = func() (*raw, error) {
 		if pos >= len(toks) || toks[pos] != "(" {
 			return nil, fmt.Errorf("nd: ( expected at token %d", pos+1)
 		}
@@ -87,10 +121,10 @@ func Parse(s string) (*Derivation, error) {
 		if pos >= len(toks) {
 			return nil, fmt.Errorf("nd: the text ends inside a node")
 		}
-		d := &Derivation{Rule: toks[pos]}
-		ar, ok := arity[d.Rule]
+		d := &raw{rule: toks[pos]}
+		n, ok := ar[d.rule]
 		if !ok {
-			return nil, fmt.Errorf("nd: there is no rule %q", d.Rule)
+			return nil, fmt.Errorf("nd: there is no rule %q", d.rule)
 		}
 		pos++
 		for pos < len(toks) && toks[pos] != "(" && !strings.HasPrefix(toks[pos], "{") && toks[pos] != ")" {
@@ -98,31 +132,27 @@ func Parse(s string) (*Derivation, error) {
 			if err != nil {
 				return nil, fmt.Errorf("nd: %q is not a label", toks[pos])
 			}
-			d.Labels = append(d.Labels, l)
+			d.labels = append(d.labels, l)
 			pos++
 		}
 		if pos >= len(toks) || !strings.HasPrefix(toks[pos], "{") {
-			return nil, fmt.Errorf("nd: the rule %s has no conclusion in braces", d.Rule)
+			return nil, fmt.Errorf("nd: the rule %s has no conclusion in braces", d.rule)
 		}
-		f, err := formula.Parse(strings.TrimSuffix(strings.TrimPrefix(toks[pos], "{"), "}"))
-		if err != nil {
-			return nil, err
-		}
-		d.Concl = f
+		d.concl = strings.TrimSuffix(strings.TrimPrefix(toks[pos], "{"), "}")
 		pos++
 		for pos < len(toks) && toks[pos] == "(" {
 			s, err := node()
 			if err != nil {
 				return nil, err
 			}
-			d.Sub = append(d.Sub, s)
+			d.sub = append(d.sub, s)
 		}
 		if pos >= len(toks) || toks[pos] != ")" {
-			return nil, fmt.Errorf("nd: ) expected after the rule %s", d.Rule)
+			return nil, fmt.Errorf("nd: ) expected after the rule %s", d.rule)
 		}
 		pos++
-		if len(d.Sub) != ar[0] || len(d.Labels) != ar[1] {
-			return nil, fmt.Errorf("nd: the rule %s needs %d premises and %d labels", d.Rule, ar[0], ar[1])
+		if len(d.sub) != n[0] || len(d.labels) != n[1] {
+			return nil, fmt.Errorf("nd: the rule %s needs %d premises and %d labels", d.rule, n[0], n[1])
 		}
 		return d, nil
 	}
