@@ -12,9 +12,3 @@ title: Summary
 8. Growth by a factor $b > 1$ overtakes every growth by a fixed amount: $b^n > c + dn$ for all large $n$.
 9. The rule $a \cdot b^t$ works for every integer time $t$. Negative $t$ is the past, and $b^{-t} = \left(\frac1b\right)^t$, so a decay is a growth read backwards.
 10. A step $k$ times as long has the factor $b^k$. A shorter step needs a root of $b$, which Chapter 2 defines.
-
-## Symbols
-
-| Symbol | Meaning | Section |
-| --- | --- | --- |
-| $Q_n$ | the value of a quantity after $n$ steps; with the initial value $a$ and the factor $b$, $Q_n = a \cdot b^n$ | @sec:dbl-growth-factor |
