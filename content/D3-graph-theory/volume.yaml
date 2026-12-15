@@ -1,0 +1,21 @@
+code: D3
+title: Graph Theory
+slug: graph-theory
+level: undergraduate
+year: 2
+budget: 400
+prerequisites: [D1, A1]
+lean_lib: D3
+chapters:
+  - 01-connectivity
+  - 02-general-matchings
+  - 03-factors
+  - 04-hamiltonian-cycles
+  - 05-vertex-coloring
+  - 06-edge-coloring
+  - 07-list-coloring
+  - 08-turan
+  - 09-directed-graphs
+  - 10-graphs-and-matrices
+  - 11-strongly-regular
+  - 12-kuratowski
