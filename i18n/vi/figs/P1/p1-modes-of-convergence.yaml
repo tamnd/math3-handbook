@@ -1,0 +1,7 @@
+# The labels of figs/P1/p1-modes-of-convergence.py in Vietnamese.
+'almost surely': 'hầu chắc chắn'
+'in probability': 'theo xác suất'
+'in distribution': 'theo phân phối'
+'typewriter': 'máy đánh chữ'
+'flip': 'lật'
+'$\text{if } \textstyle\sum_n \mathbb{P}(|X_n - X| > \varepsilon) < \infty$': '$\text{nếu } \textstyle\sum_n \mathbb{P}(|X_n - X| > \varepsilon) < \infty$'
