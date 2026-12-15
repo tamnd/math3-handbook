@@ -1,0 +1,11 @@
+key: frechet1912
+type: article
+authors: [Maurice Fréchet]
+title: Sur la notion de différentielle totale
+journal: Nouvelles Annales de Mathématiques, 4e série
+volume: 12
+year: 1912
+pages: 385-403, 433-449
+url: http://www.numdam.org/item/NAM_1912_4_12__385_0/
+open: true
+note: In French. Defines the total differential as a linear function of the increments that differs from the increment of the function by a quantity small compared with the increments, compares it with the differential built from the partial derivatives, and credits Stolz, Pierpont and Young with the definition.

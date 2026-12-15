@@ -1,0 +1,9 @@
+key: pierpont1905
+type: book
+authors: [James Pierpont]
+title: Lectures on the Theory of Functions of Real Variables, Volume I
+publisher: Ginn and Company
+address: Boston
+year: 1905
+open: true
+note: An American textbook of real analysis. Its chapter on differentiation defines the total differential of a function of several variables by a linear approximation of the increment.

@@ -95,12 +95,12 @@ Let $U$ be open and convex, and let $f \colon U \to \mathbb{R}$ be differentiabl
 Let $U$ be open and path-connected, and let $f \colon U \to \mathbb{R}$ be differentiable with $\nabla f = \mathbf{0}$ on $U$. Prove that $f$ is constant on $U$. Use @exr:tot-mean-value on small balls, and use the path between two points together with the compactness of $[0, 1]$.
 :::
 
-::: exercise exr:tot-frechet-example {level=4 source=frechet1911}
+::: exercise exr:tot-frechet-example {level=4 source=frechet1912}
 Let $f(x, y) = x^3 y / (x^4 + y^2)$ for $(x, y) \ne (0, 0)$ and $f(0, 0) = 0$.
 
 1. Show that $f$ is continuous at the origin.
 2. Show that $D_{\mathbf{u}} f(0, 0) = 0$ for each $\mathbf{u}$. So $\mathbf{u} \mapsto D_{\mathbf{u}} f(0, 0)$ exists and is linear.
 3. Show that $f$ is not differentiable at the origin.
 
-A map whose directional derivatives exist and depend linearly on the direction is Gateaux differentiable. The example shows that this is weaker than the total derivative, even for a continuous function. Examples of this kind explain why Fréchet defined the differential as in @sec:tot-derivative.
+A map whose directional derivatives exist and depend linearly on the direction is Gateaux differentiable. The example shows that this is weaker than the total derivative, even for a continuous function. Fréchet's paper of 1912 compares the differential built from the partial derivatives with the definition of @sec:tot-derivative [@frechet1912].
 :::

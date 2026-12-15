@@ -6,5 +6,6 @@ journal: Comptes Rendus de l'Académie des Sciences de Paris
 volume: 152
 year: 1911
 pages: 845-847
+url: https://fr.wikisource.org/wiki/Comptes_rendus_de_l%E2%80%99Acad%C3%A9mie_des_sciences/Tome_152,_1911/Table_des_mati%C3%A8res
 open: true
-note: In French. Defines the differential of a function of several variables as a linear function that approximates the increment up to a term small compared with the increment, and gives examples where the directional derivatives do not suffice.
+note: In French. The first of two notes with this title in volume 152; the second is on pages 1050-1051. Defines the differential of a function of several variables as a linear function of the increments that approximates the increment of the function. Fréchet treats the two notes at length in his paper of 1912.

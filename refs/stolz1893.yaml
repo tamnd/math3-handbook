@@ -1,0 +1,9 @@
+key: stolz1893
+type: book
+authors: [Otto Stolz]
+title: "Grundzüge der Differential- und Integralrechnung. Erster Theil: Reelle Veränderliche und Functionen"
+publisher: B. G. Teubner
+address: Leipzig
+year: 1893
+open: true
+note: In German. A textbook of real analysis that defines the total differential of a function of several variables by a linear approximation of the increment.
