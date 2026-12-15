@@ -1,0 +1,25 @@
+code: A3
+title: Nhóm
+slug: groups
+level: undergraduate
+year: 2
+budget: 400
+prerequisites: [F1, A1]
+lean_lib: A3
+chapters:
+  - 01-symmetries
+  - 02-subgroups-cosets
+  - 03-homomorphisms-quotients
+  - 04-group-actions
+  - 05-sylow
+  - 06-symmetric-alternating
+  - 07-products
+  - 08-abelian-groups
+  - 09-composition-series
+  - 10-solvable-nilpotent
+  - 11-free-groups
+  - 12-small-groups
+source: content/A3-groups/volume.yaml
+source_hash: "032aef9b"
+translator: agent
+reviewed_by: ""
