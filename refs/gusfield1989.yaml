@@ -1,0 +1,10 @@
+key: gusfield1989
+type: book
+authors: [Dan Gusfield, Robert W. Irving]
+title: "The Stable Marriage Problem: Structure and Algorithms"
+publisher: MIT Press
+series: Foundations of Computing
+year: 1989
+isbn: 0-262-07118-5
+open: false
+note: A book on stable matchings, with the structure of the set of all stable matchings, the stable roommates problem and its algorithm.

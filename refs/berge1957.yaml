@@ -1,0 +1,12 @@
+key: berge1957
+type: article
+authors: [Claude Berge]
+title: Two theorems in graph theory
+journal: Proceedings of the National Academy of Sciences of the United States of America
+volume: 43
+number: 9
+year: 1957
+pages: 842-844
+doi: 10.1073/pnas.43.9.842
+open: true
+note: Proves that a matching is maximum exactly when there is no augmenting path for it, and gives a formula for the size of a maximum matching.

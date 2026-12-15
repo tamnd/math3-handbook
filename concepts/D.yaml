@@ -705,6 +705,50 @@
     en: [Prüfer codes]
   home: D1/11-trees/06-cayley-formula
   prerequisites: [tree, leaf]
+# Chapter 12 Matchings
+- id: matching
+  term:
+    en: matching
+    vi: cặp ghép
+  forms:
+    en: [matchings]
+  home: D1/12-matchings/01-matchings-covers
+  prerequisites: [simple-graph, graph-edge]
+  mathlib: SimpleGraph.Subgraph.IsMatching
+- id: perfect-matching
+  term:
+    en: perfect matching
+    vi: cặp ghép hoàn hảo
+  forms:
+    en: [perfect matchings]
+  home: D1/12-matchings/01-matchings-covers
+  prerequisites: [matching]
+  mathlib: SimpleGraph.Subgraph.IsPerfectMatching
+- id: vertex-cover
+  term:
+    en: vertex cover
+    vi: phủ đỉnh
+  forms:
+    en: [vertex covers]
+  home: D1/12-matchings/01-matchings-covers
+  prerequisites: [simple-graph, graph-edge]
+  mathlib: SimpleGraph.IsVertexCover
+- id: augmenting-path
+  term:
+    en: augmenting path
+    vi: đường tăng
+  forms:
+    en: [augmenting paths]
+  home: D1/12-matchings/04-augmenting-paths
+  prerequisites: [matching, graph-path]
+- id: stable-matching
+  term:
+    en: stable matching
+    vi: cặp ghép ổn định
+  forms:
+    en: [stable matchings]
+  home: D1/12-matchings/05-stable-matchings
+  prerequisites: [perfect-matching, complete-bipartite-graph]
 # Chapter 13 Colorings and planar graphs
 - id: coloring
   term:

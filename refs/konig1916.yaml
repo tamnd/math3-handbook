@@ -1,0 +1,12 @@
+key: konig1916
+type: article
+authors: [Dénes Kőnig]
+title: Über Graphen und ihre Anwendung auf Determinantentheorie und Mengenlehre
+journal: Mathematische Annalen
+volume: 77
+number: 4
+year: 1916
+pages: 453-465
+doi: 10.1007/BF01456961
+open: false
+note: Proves that a regular bipartite graph has a perfect matching and that its edges split into perfect matchings, with uses for determinants and for infinite sets.

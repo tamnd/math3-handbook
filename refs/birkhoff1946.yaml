@@ -1,0 +1,10 @@
+key: birkhoff1946
+type: article
+authors: [Garrett Birkhoff]
+title: Tres observaciones sobre el álgebra lineal
+journal: Universidad Nacional de Tucumán, Revista, Serie A
+volume: 5
+year: 1946
+pages: 147-151
+open: false
+note: In Spanish. Proves that each doubly stochastic matrix is a convex combination of permutation matrices, with Hall's theorem as the step.

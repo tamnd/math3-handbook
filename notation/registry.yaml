@@ -939,6 +939,19 @@ symbols:
   - latex: '\deg(.)'
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
+  # D1 Discrete Mathematics, Chapter 12
+  - latex: '\nu(.)'
+    meaning: the largest size of a matching of G
+    concept: matching
+    volume: D1
+  - latex: '\beta(.)'
+    meaning: the smallest size of a vertex cover of G
+    concept: vertex-cover
+    volume: D1
+  - latex: '\operatorname{odd}(.)'
+    meaning: the number of components of H with an odd number of vertices
+    concept: perfect-matching
+    volume: D1
   # D1 Discrete Mathematics, Chapter 13
   - latex: '\chi(.)'
     meaning: the chromatic number of a graph G, the least k for which G has a proper coloring with k colors

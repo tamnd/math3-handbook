@@ -1,0 +1,11 @@
+key: petersen1891
+type: article
+authors: [Julius Petersen]
+title: Die Theorie der regulären graphs
+journal: Acta Mathematica
+volume: 15
+year: 1891
+pages: 193-220
+doi: 10.1007/BF02392606
+open: true
+note: Studies the factors of regular graphs, and proves that a 3-regular graph without bridges has a perfect matching, Petersen's theorem of Chapter 12.

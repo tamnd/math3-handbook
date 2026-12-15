@@ -1,0 +1,12 @@
+key: hall1935
+type: article
+authors: [Philip Hall]
+title: On representatives of subsets
+journal: Journal of the London Mathematical Society
+volume: s1-10
+number: 1
+year: 1935
+pages: 26-30
+doi: 10.1112/jlms/s1-10.37.26
+open: false
+note: Proves that a family of finite sets has distinct representatives exactly when each k of the sets have at least k elements together, Hall's theorem of Chapter 12.

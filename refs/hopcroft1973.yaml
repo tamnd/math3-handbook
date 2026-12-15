@@ -1,0 +1,12 @@
+key: hopcroft1973
+type: article
+authors: [John E. Hopcroft, Richard M. Karp]
+title: An n^(5/2) algorithm for maximum matchings in bipartite graphs
+journal: SIAM Journal on Computing
+volume: 2
+number: 4
+year: 1973
+pages: 225-231
+doi: 10.1137/0202019
+open: false
+note: Augments along many shortest augmenting paths at once in each round, and shows that about 2 sqrt(n) rounds suffice, so a maximum bipartite matching takes time proportional to m sqrt(n).

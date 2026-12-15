@@ -1,0 +1,12 @@
+key: tutte1947
+type: article
+authors: [William T. Tutte]
+title: The factorization of linear graphs
+journal: Journal of the London Mathematical Society
+volume: s1-22
+number: 2
+year: 1947
+pages: 107-111
+doi: 10.1112/jlms/s1-22.2.107
+open: false
+note: Proves that a graph has a perfect matching exactly when no set S of vertices leaves more than |S| odd components, Tutte's theorem of Chapter 12.

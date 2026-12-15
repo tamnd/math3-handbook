@@ -1,0 +1,10 @@
+key: konig1931
+type: article
+authors: [Dénes Kőnig]
+title: Gráfok és mátrixok
+journal: Matematikai és Fizikai Lapok
+volume: 38
+year: 1931
+pages: 116-119
+open: false
+note: In Hungarian. Proves that in a bipartite graph the largest matching and the smallest vertex cover have the same size, stated for tables of zeros and ones, the theorem of Chapter 12.

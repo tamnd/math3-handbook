@@ -1,0 +1,12 @@
+key: gale1962
+type: article
+authors: [David Gale, Lloyd S. Shapley]
+title: College admissions and the stability of marriage
+journal: The American Mathematical Monthly
+volume: 69
+number: 1
+year: 1962
+pages: 9-15
+doi: 10.1080/00029890.1962.11989827
+open: false
+note: Defines stable matchings, proves that they always exist with the algorithm of deferred acceptance, and shows that the result is the best stable matching for the side that proposes.

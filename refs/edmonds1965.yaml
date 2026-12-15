@@ -1,0 +1,11 @@
+key: edmonds1965
+type: article
+authors: [Jack Edmonds]
+title: Paths, trees, and flowers
+journal: Canadian Journal of Mathematics
+volume: 17
+year: 1965
+pages: 449-467
+doi: 10.4153/CJM-1965-045-4
+open: false
+note: Gives the first polynomial algorithm for maximum matchings in all graphs, by shrinking odd cycles called blossoms, and argues that an algorithm is good when its time is bounded by a polynomial.
