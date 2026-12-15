@@ -1,0 +1,13 @@
+key: henkin1949
+type: article
+authors: [Leon Henkin]
+last_names: [Henkin]
+title: The completeness of the first-order functional calculus
+venue: Journal of Symbolic Logic
+volume: 14
+issue: 3
+pages: 159-166
+year: 1949
+doi: 10.2307/2267044
+open: false
+note: The proof of completeness with new constants as witnesses and a model built from the terms, the proof of Chapter 7.

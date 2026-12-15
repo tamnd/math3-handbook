@@ -1,0 +1,13 @@
+key: godel1930
+type: article
+authors: [Kurt Gödel]
+last_names: [Gödel]
+title: Die Vollständigkeit der Axiome des logischen Funktionenkalküls
+venue: Monatshefte für Mathematik und Physik
+volume: 37
+issue: 1
+pages: 349-360
+year: 1930
+doi: 10.1007/BF01696781
+open: false
+note: The first proof that the axioms and rules of first-order logic derive each valid formula, from Gödel's thesis.

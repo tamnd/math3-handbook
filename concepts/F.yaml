@@ -2079,3 +2079,40 @@
     en: [lemma of Farkas]
   home: F4/07-automation/04-auto-inequalities
   prerequisites: [linear-inequality, proof-certificate]
+# F2 Chapter 7 Gödel's completeness theorem by Henkin's method
+- id: henkin-witness
+  term:
+    en: Henkin witness
+    vi: nhân chứng Henkin
+  forms:
+    en: [Henkin witnesses]
+  home: F2/07-first-order-completeness/02-henk-witnesses
+  prerequisites: [constant-symbol, existential-quantifier, first-order-sentence]
+- id: henkin-theory
+  term:
+    en: Henkin theory
+    vi: lý thuyết Henkin
+  forms:
+    en: [Henkin theories]
+  home: F2/07-first-order-completeness/03-henk-maximal
+  prerequisites: [henkin-witness, consistent-theory, maximal-consistent-set]
+- id: term-model
+  term:
+    en: term model
+    vi: mô hình hạng thức
+  forms:
+    en: [term models]
+  home: F2/07-first-order-completeness/04-henk-term-model
+  prerequisites: [first-order-term, quotient-set, first-order-structure, equality-rules]
+- id: model-existence-theorem
+  term:
+    en: model existence theorem
+    vi: định lý tồn tại mô hình
+  home: F2/07-first-order-completeness/05-henk-completeness
+  prerequisites: [term-model, henkin-theory, consistent-theory]
+- id: goedel-completeness-theorem
+  term:
+    en: Gödel's completeness theorem
+    vi: định lý đầy đủ của Gödel
+  home: F2/07-first-order-completeness/05-henk-completeness
+  prerequisites: [model-existence-theorem, first-order-soundness, propositional-completeness]

@@ -13,7 +13,7 @@ chapters:
   - 04-propositional-completeness
   - 05-first-order-languages
   - 06-first-order-deduction
-  - 07-completeness
+  - 07-first-order-completeness
   - 08-compactness-lowenheim-skolem
   - 09-definability-theories
   - 10-peano-arithmetic

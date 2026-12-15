@@ -1,0 +1,13 @@
+key: turing1937
+type: article
+authors: [Alan M. Turing]
+last_names: [Turing]
+title: On computable numbers, with an application to the Entscheidungsproblem
+venue: Proceedings of the London Mathematical Society
+volume: s2-42
+issue: 1
+pages: 230-265
+year: 1937
+doi: 10.1112/plms/s2-42.1.230
+open: false
+note: Turing machines, and a second proof, independent of Church's, that validity in first-order logic is not decidable.
