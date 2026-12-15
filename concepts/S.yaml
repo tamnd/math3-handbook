@@ -910,6 +910,19 @@
     en: [unit segments]
   home: S5/02-number-line/01-zero-to-one
   prerequisites: [number-line, fraction]
+# Chapter 8
+- id: fraction-of-a-number
+  term:
+    en: fraction of a number
+    vi: phân số của một số
+    zh-CN: 一个数的几分之几
+    ja: ある数の何分の何
+  reading:
+    ja: あるかずのなんぶんのなん
+  forms:
+    en: [fractions of a number]
+  home: S5/08-fraction-of-number/01-one-part-of-a-number
+  prerequisites: [fraction]
 
 # S9 Ratio and Rate
 # Chapter 1
