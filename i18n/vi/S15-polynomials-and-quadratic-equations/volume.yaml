@@ -1,0 +1,25 @@
+code: S15
+title: Đa thức và phương trình bậc hai
+slug: polynomials-and-quadratic-equations
+level: high
+grades: [9]
+budget: 360
+prerequisites: [S14]
+lean_lib: S15
+chapters:
+  - 01-exponents
+  - 02-square-roots
+  - 03-polynomial-arithmetic
+  - 04-special-products
+  - 05-factoring
+  - 06-zero-product
+  - 07-completing-square
+  - 08-quadratic-formula
+  - 09-parabolas
+  - 10-max-min
+  - 11-sum-product
+  - 12-line-meets-parabola
+source: content/S15-polynomials-and-quadratic-equations/volume.yaml
+source_hash: "e1d3a90a"
+translator: agent
+reviewed_by: ""
