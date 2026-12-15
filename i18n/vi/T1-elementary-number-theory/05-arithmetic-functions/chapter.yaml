@@ -1,0 +1,9 @@
+title: 'Hàm số học'
+budget: 28
+concepts: [arithmetic-function, divisor-count-function, divisor-sum-function, mobius-function, liouville-function, von-mangoldt-function, multiplicative-function, completely-multiplicative-function, perfect-number, mersenne-number, mersenne-prime, dirichlet-convolution, mobius-inversion, dirichlet-hyperbola-method]
+figures: [t1-arf-opening, t1-arf-divisor-lattice, t1-arf-sigma-ratio, t1-arf-perfect-history, t1-arf-convolution, t1-arf-mobius, t1-arf-hyperbola, t1-arf-tau-average, t1-arf-coprime-grid]
+sources: [joyce1996ix36, euler1849, gimps, mobius1832, dirichlet1849, hardy2008, irelandrosen1990, nivenzuckerman1991]
+source: content/T1-elementary-number-theory/05-arithmetic-functions/chapter.yaml
+source_hash: "917e4394"
+translator: agent
+reviewed_by: ""

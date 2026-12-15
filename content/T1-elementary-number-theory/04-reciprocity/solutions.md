@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:rcp-statement
 1. $\left(\frac{13}{17}\right) = \left(\frac{17}{13}\right) = \left(\frac{4}{13}\right) = 1$. Both 7 and 19 are $\equiv 3 \pmod 4$, so $\left(\frac{7}{19}\right) = -\left(\frac{19}{7}\right) = -\left(\frac{5}{7}\right) = -\left(\frac{2}{5}\right) = 1$. And $-46 \equiv 5 \pmod{17}$, with $\left(\frac{5}{17}\right) = \left(\frac{2}{5}\right) = -1$.
 2. Yes. $\left(\frac{2}{71}\right) = 1$ since $71 \equiv 7 \pmod 8$, $\left(\frac{3}{71}\right) = -\left(\frac{2}{3}\right) = 1$, and $\left(\frac{5}{71}\right) = \left(\frac{1}{5}\right) = 1$.
-3. For $p = 2$ and for the primes $p \equiv 1 \pmod 3$. For $p > 3$, $\left(\frac{-3}{p}\right) = \left(\frac{p}{3}\right)$, as @exr:rcp-minus-three shows.
+3. For $p = 2$, for $p = 3$ (where $-3 \equiv 0$), and for the primes $p \equiv 1 \pmod 3$. For $p > 3$, $\left(\frac{-3}{p}\right) = \left(\frac{p}{3}\right)$, as @exr:rcp-minus-three shows.
 :::
 
 ::: answer chk:rcp-eisenstein

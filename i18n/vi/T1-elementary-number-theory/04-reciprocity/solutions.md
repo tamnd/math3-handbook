@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-elementary-number-theory/04-reciprocity/solutions.md
-source_hash: "d0362f2c"
+source_hash: "3e521f12"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:rcp-statement
 1. $\left(\frac{13}{17}\right) = \left(\frac{17}{13}\right) = \left(\frac{4}{13}\right) = 1$. Cả 7 và 19 đều $\equiv 3 \pmod 4$, nên $\left(\frac{7}{19}\right) = -\left(\frac{19}{7}\right) = -\left(\frac{5}{7}\right) = -\left(\frac{2}{5}\right) = 1$. Còn $-46 \equiv 5 \pmod{17}$, với $\left(\frac{5}{17}\right) = \left(\frac{2}{5}\right) = -1$.
 2. Có. $\left(\frac{2}{71}\right) = 1$ vì $71 \equiv 7 \pmod 8$, $\left(\frac{3}{71}\right) = -\left(\frac{2}{3}\right) = 1$, và $\left(\frac{5}{71}\right) = \left(\frac{1}{5}\right) = 1$.
-3. Với $p = 2$ và với các số nguyên tố $p \equiv 1 \pmod 3$. Với $p > 3$, $\left(\frac{-3}{p}\right) = \left(\frac{p}{3}\right)$, như @exr:rcp-minus-three chỉ ra.
+3. Với $p = 2$, với $p = 3$ (khi đó $-3 \equiv 0$), và với các số nguyên tố $p \equiv 1 \pmod 3$. Với $p > 3$, $\left(\frac{-3}{p}\right) = \left(\frac{p}{3}\right)$, như @exr:rcp-minus-three chỉ ra.
 :::
 
 ::: answer chk:rcp-eisenstein
