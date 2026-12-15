@@ -470,6 +470,18 @@ symbols:
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
+  - latex: '\angle .'
+    meaning: the angle with the vertex B and the arms BA and BC, or its size, as in \angle ABC
+    concept: angle-turn
+    volume: S12
+  - latex: '. \parallel .'
+    meaning: the line l is parallel to the line m, as in l \parallel m
+    concept: parallel
+    volume: S12
+  - latex: '. \perp .'
+    meaning: the line m is perpendicular to the line l, as in m \perp l
+    concept: perpendicular
+    volume: S12
 
   # S12 Chapter 2
 

@@ -3441,6 +3441,62 @@
 
 # S12 Geometry and Transformations
 # S12 Chapter 1
+- id: supplementary-angles
+  term:
+    en: supplementary angles
+    vi: góc bù nhau
+  forms:
+    en: [supplementary, supplementary angle]
+  home: S12/01-angles-and-parallels/01-apl-angle-pairs
+  prerequisites: [straight-angle, angle-turn]
+- id: complementary-angles
+  term:
+    en: complementary angles
+    vi: góc phụ nhau
+  forms:
+    en: [complementary, complementary angle]
+  home: S12/01-angles-and-parallels/01-apl-angle-pairs
+  prerequisites: [right-angle, angle-turn]
+- id: vertically-opposite-angles
+  term:
+    en: vertically opposite angles
+    vi: góc đối đỉnh
+  forms:
+    en: [vertically opposite, vertically opposite angle]
+  home: S12/01-angles-and-parallels/02-apl-crossing
+  prerequisites: [straight-line, angle-turn, supplementary-angles]
+- id: transversal
+  term:
+    en: transversal
+    vi: cát tuyến
+  forms:
+    en: [transversals]
+  home: S12/01-angles-and-parallels/03-apl-transversal
+  prerequisites: [straight-line]
+- id: corresponding-angles
+  term:
+    en: corresponding angles
+    vi: góc đồng vị
+  forms:
+    en: [corresponding angle]
+  home: S12/01-angles-and-parallels/03-apl-transversal
+  prerequisites: [transversal]
+- id: alternate-angles
+  term:
+    en: alternate angles
+    vi: góc so le trong
+  forms:
+    en: [alternate angle]
+  home: S12/01-angles-and-parallels/03-apl-transversal
+  prerequisites: [transversal]
+- id: co-interior-angles
+  term:
+    en: co-interior angles
+    vi: góc trong cùng phía
+  forms:
+    en: [co-interior angle, co-interior]
+  home: S12/01-angles-and-parallels/03-apl-transversal
+  prerequisites: [transversal]
 
 # S12 Chapter 2
 
