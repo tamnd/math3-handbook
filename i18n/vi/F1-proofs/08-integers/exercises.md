@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F1-proofs/08-integers/exercises.md
-source_hash: "ce93379f"
+source_hash: "bdf0d34c"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Hãy chứng minh rằng $\gcd(a, b) = \gcd(a, b + ka)$ với mọi số nguyên
 :::
 
 ::: exercise exr:div-lean-division {level=2 lean=true}
-Trong Lean, thương và số dư của các số nguyên là `a / b` và `a % b`. Mathlib chứng minh `Int.ediv_add_emod a b : b * (a / b) + a % b = a`, `Int.emod_nonneg a : b ≠ 0 → 0 ≤ a % b` và `Int.emod_lt_of_pos a : 0 < b → a % b < b`. Hãy dùng chúng để chứng minh nửa về sự tồn tại của @thm:division-algorithm:
+Trong Lean, thương và số dư của các số nguyên là `a / b` và `a % b`. Mathlib chứng minh `Int.mul_ediv_add_emod a b : b * (a / b) + a % b = a`, `Int.emod_nonneg a : b ≠ 0 → 0 ≤ a % b` và `Int.emod_lt_of_pos a : 0 < b → a % b < b`. Hãy dùng chúng để chứng minh nửa về sự tồn tại của @thm:division-algorithm:
 
 ```lean
 theorem div_alg (a b : ℤ) (hb : 0 < b) :

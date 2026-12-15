@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-proofs/08-integers/solutions.md
-source_hash: "700ae54a"
+source_hash: "fe6054c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -106,7 +106,7 @@ Nếu $d \mid a$ và $d \mid b$ thì $d \mid b + ka$. Nếu $d \mid a$ và $d \m
 theorem div_alg (a b : ℤ) (hb : 0 < b) :
     ∃ q r : ℤ, a = q * b + r ∧ 0 ≤ r ∧ r < b := by
   refine ⟨a / b, a % b, ?_, ?_, ?_⟩
-  · have h := Int.ediv_add_emod a b
+  · have h := Int.mul_ediv_add_emod a b
     linear_combination -h
   · exact Int.emod_nonneg a hb.ne'
   · exact Int.emod_lt_of_pos a hb
@@ -148,7 +148,9 @@ theorem euclidGcd_eq_gcd (a b : ℕ) : euclidGcd a b = Nat.gcd a b := by
   induction a, b using euclidGcd.induct with
   | case1 a => simp [euclidGcd]
   | case2 a b hb ih =>
-    rw [euclidGcd, dif_neg hb, ih, Nat.gcd_comm a b, Nat.gcd_rec b a, Nat.gcd_comm]
+    rw [euclidGcd]
+    simp only [hb, ↓reduceDIte]
+    rw [ih, Nat.gcd_comm a b, Nat.gcd_rec b a, Nat.gcd_comm]
 ```
 
 Dòng `decreasing_by` chứng minh rằng thuật toán dừng: số thứ hai giảm sau mỗi lần gọi, và đó là nửa đầu của @thm:euclid-algorithm.
