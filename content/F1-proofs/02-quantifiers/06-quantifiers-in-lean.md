@@ -49,7 +49,7 @@ The game of @ex:quant-game-integers is a short line too. The Prover's rule, answ
 example : ∀ x : ℤ, ∃ y : ℤ, x + y = 0 := fun x => ⟨-x, by ring⟩
 ```
 
-## Negation and push_neg
+## Negation and push Not
 
 Mathlib has the swap rule of @sec:negating-quantifiers under the names `not_forall` and `not_exists`:
 
@@ -59,24 +59,24 @@ example (P : ℕ → Prop) : (¬ ∀ n, P n) ↔ ∃ n, ¬ P n := not_forall
 example (P : ℕ → Prop) : (¬ ∃ n, P n) ↔ ∀ n, ¬ P n := not_exists
 ```
 
-For longer statements, Mathlib has a tactic, `push_neg`, that pushes each `¬` in as far as it goes, with the swap rule at each quantifier. A tactic is a command that changes the goal, the statement that is left to prove. The word `by` starts a list of tactics. Here is a proof that not every natural number is less than 5:
+For longer statements, Mathlib has a tactic, `push Not`, that pushes each `¬` in as far as it goes, with the swap rule at each quantifier. Older versions of Mathlib call this tactic `push_neg`. A tactic is a command that changes the goal, the statement that is left to prove. The word `by` starts a list of tactics. Here is a proof that not every natural number is less than 5:
 
 ```lean
 example : ¬ ∀ n : ℕ, n < 5 := by
-  push_neg
+  push Not
   exact ⟨5, le_refl 5⟩
 ```
 
-After `push_neg` the goal is `∃ n, 5 ≤ n`. The line `exact` gives the pair: the witness 5 and the proof `le_refl 5` of `5 ≤ 5`. In the same way, the second game of @ex:quant-game-integers becomes a proof that no integer $y$ has $x + y = 0$ for each $x$:
+After `push Not` the goal is `∃ n, 5 ≤ n`. The line `exact` gives the pair: the witness 5 and the proof `le_refl 5` of `5 ≤ 5`. In the same way, the second game of @ex:quant-game-integers becomes a proof that no integer $y$ has $x + y = 0$ for each $x$:
 
 ```lean
 example : ¬ ∃ y : ℤ, ∀ x : ℤ, x + y = 0 := by
-  push_neg
+  push Not
   intro y
   exact ⟨1 - y, by omega⟩
 ```
 
-After `push_neg` the goal is `∀ y, ∃ x, x + y ≠ 0`. The tactic `intro y` takes an arbitrary `y`. Then `exact` gives the Doubter's answer $x = 1 - y$, and `omega`, a tactic for linear arithmetic over the integers, checks $(1 - y) + y \ne 0$. Chapter 3 says more about tactics.
+After `push Not` the goal is `∀ y, ∃ x, x + y ≠ 0`. The tactic `intro y` takes an arbitrary `y`. Then `exact` gives the Doubter's answer $x = 1 - y$, and `omega`, a tactic for linear arithmetic over the integers, checks $(1 - y) + y \ne 0$. Chapter 3 says more about tactics.
 
 ## Exactly one
 
@@ -91,5 +91,5 @@ The three parts match @def:unique-existence: the witness 3, the proof `rfl` of `
 ::: check chk:quant-lean
 1. Write in symbols of this book the statement `∀ x : ℤ, ∃ y : ℤ, y > x`. Is it true?
 2. What is the witness in `⟨4, rfl⟩ : ∃ n : ℕ, n + n = 8`?
-3. After `push_neg`, what is the goal of `¬ ∃ n : ℕ, ∀ m : ℕ, m ≤ n`?
+3. After `push Not`, what is the goal of `¬ ∃ n : ℕ, ∀ m : ℕ, m ≤ n`?
 :::

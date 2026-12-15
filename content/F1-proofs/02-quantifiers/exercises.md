@@ -120,15 +120,15 @@ Play the limit game of @sec:nested-quantifiers as the Prover.
 :::
 
 ::: exercise exr:quant-lean-push-neg {level=2 lean=true}
-Replace each `sorry` by a proof, and try your answer in the web editor. After `push_neg`, write the new goal down before you go on.
+Replace each `sorry` by a proof, and try your answer in the web editor. After `push Not`, write the new goal down before you go on.
 
 ```lean
 example : ¬ ∀ n : ℕ, n * n ≠ 16 := by
-  push_neg
+  push Not
   sorry
 
 example : ¬ ∃ n : ℕ, n + 1 = 0 := by
-  push_neg
+  push Not
   sorry
 ```
 

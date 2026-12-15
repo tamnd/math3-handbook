@@ -10,7 +10,7 @@ title: Summary
 - In nested quantifiers the order of a $\forall$ and an $\exists$ matters. $\exists y \, \forall x \, P(x, y)$ implies $\forall x \, \exists y \, P(x, y)$, and the converse fails (@prop:exists-forall-implies-forall-exists).
 - A nested statement is a game: the Doubter chooses at $\forall$ and the Prover at $\exists$, and the statement is true when the Prover has a winning rule. The definition of a limit is such a game with three moves.
 - $\exists! \, x \, P(x)$ says that exactly one object has $P$ (@def:unique-existence). Its proof has two parts: existence and uniqueness.
-- In Lean a proof of `∀` is a function, a proof of `∃` is a pair of a witness and a proof, and `push_neg` applies the swap rule.
+- In Lean a proof of `∀` is a function, a proof of `∃` is a pair of a witness and a proof, and `push Not` applies the swap rule.
 
 ## Symbols
 

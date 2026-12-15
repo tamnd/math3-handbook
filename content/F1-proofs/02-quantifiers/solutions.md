@@ -132,15 +132,15 @@ title: Solutions
 :::
 
 ::: solution exr:quant-lean-push-neg
-After `push_neg` the first goal is `∃ n, n * n = 16`. A proof is the pair `⟨4, rfl⟩`. The second goal is `∀ n, n + 1 ≠ 0`, and the lines `intro n` and `omega` prove it.
+After `push Not` the first goal is `∃ n, n * n = 16`. A proof is the pair `⟨4, rfl⟩`. The second goal is `∀ n, n + 1 ≠ 0`, and the lines `intro n` and `omega` prove it.
 
 ```lean
 example : ¬ ∀ n : ℕ, n * n ≠ 16 := by
-  push_neg
+  push Not
   exact ⟨4, rfl⟩
 
 example : ¬ ∃ n : ℕ, n + 1 = 0 := by
-  push_neg
+  push Not
   intro n
   omega
 ```
