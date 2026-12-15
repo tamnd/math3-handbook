@@ -849,6 +849,20 @@
   home: S2/04-carrying/02-ten-ones-make-a-ten
   prerequisites: [addition, make-ten, place-value]
 
+# Chapter 6
+- id: column-addition
+  term:
+    en: column addition
+    vi: cộng theo cột
+  home: S2/06-columns/02-add-in-columns
+  prerequisites: [carry, place-value]
+- id: column-subtraction
+  term:
+    en: column subtraction
+    vi: trừ theo cột
+  home: S2/06-columns/03-subtract-in-columns
+  prerequisites: [borrow, place-value]
+
 # S5 Fractions
 - id: equal-parts
   term:
