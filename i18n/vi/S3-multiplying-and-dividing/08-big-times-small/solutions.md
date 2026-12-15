@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S3-multiplying-and-dividing/08-big-times-small/solutions.md
-source_hash: "8c4f66e5"
+source_hash: "4d8f7b47"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ reviewed_by: ""
 ::: answer chk:bts-grid
 1. $3 \times 20 = 60$ và $3 \times 4 = 12$, nên $3 \times 24 = 72$.
 2. $5 \times 10 = 50$ và $5 \times 6 = 30$, nên $5 \times 16 = 80$.
-3. Các phần là $4 \times 30 = 120$ và $4 \times 1 = 4$, nên $4 \times 31 = 124$. Kim viết $4 \times 3 = 30$ cho phần rộng, nhưng chữ số 3 là 3 chục: $4 \times 30 = 120$.
+3. Các phần là $4 \times 30 = 120$ và $4 \times 1 = 4$, nên $4 \times 31 = 124$. Kim viết 30 vào phần rộng và không nhân nó với 4, nên bạn ấy được $30 + 4 = 34$. Phần rộng là $4 \times 30 = 120$.
 :::
 
 ::: answer chk:bts-carry
