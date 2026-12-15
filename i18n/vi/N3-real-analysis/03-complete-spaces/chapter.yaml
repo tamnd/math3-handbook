@@ -1,0 +1,9 @@
+title: Tính đầy đủ và bổ sung đầy đủ
+budget: 28
+concepts: [cauchy-sequence-metric, complete-metric-space, completion, p-adic-number]
+figures: [n3-cmpl-opening, n3-cmpl-cauchy-tail, n3-cmpl-uniform-limit, n3-cmpl-tent-l1, n3-cmpl-nested-balls, n3-cmpl-nested-empty, n3-cmpl-completion-classes, n3-cmpl-extension, n3-cmpl-five-adic-digits]
+sources: [cauchy1821, meray1869, cantor1872, dedekind1872, hausdorff1914, banach1922, kuratowski1935, hensel1897, gouvea1997, koblitz1984, rudin1976, pugh2015, tao2016b, searcoid2006, mathlib2026]
+source: content/N3-real-analysis/03-complete-spaces/chapter.yaml
+source_hash: "262f52fa"
+translator: agent
+reviewed_by: ""
