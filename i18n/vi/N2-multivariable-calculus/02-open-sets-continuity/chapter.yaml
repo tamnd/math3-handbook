@@ -1,0 +1,9 @@
+title: Tập mở, giới hạn và tính liên tục
+budget: 26
+concepts: [open-ball, closed-ball, open-set, closed-set, interior, closure, boundary, compact-set, path, path-connected, convex-set]
+figures: [n2-open-closed, n2-interior-boundary, n2-boxes-bw, n2-surface-continuous, n2-limit-along-lines, n2-level-sets, n2-compact-not, n2-path-connected]
+sources: [spivak1965, rudin1976, borel1895, lebesgue1904, frechet1906, hausdorff1914, mathlib2026]
+source: content/N2-multivariable-calculus/02-open-sets-continuity/chapter.yaml
+source_hash: "2639d44e"
+translator: agent
+reviewed_by: ""

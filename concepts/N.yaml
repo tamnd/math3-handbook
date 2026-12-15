@@ -1126,6 +1126,7 @@
 - id: open-ball
   term:
     en: open ball
+    vi: hình cầu mở
   forms:
     en: [open balls]
   home: N2/02-open-sets-continuity/01-top-open-sets
@@ -1134,6 +1135,7 @@
 - id: closed-ball
   term:
     en: closed ball
+    vi: hình cầu đóng
   forms:
     en: [closed balls]
   home: N2/02-open-sets-continuity/01-top-open-sets
@@ -1142,22 +1144,27 @@
 - id: open-set
   term:
     en: open set
+    vi: tập mở
   forms:
     en: [open sets, open]
+    vi: [mở]
   home: N2/02-open-sets-continuity/01-top-open-sets
   prerequisites: [open-ball]
   mathlib: IsOpen
 - id: closed-set
   term:
     en: closed set
+    vi: tập đóng
   forms:
     en: [closed sets, closed]
+    vi: [đóng]
   home: N2/02-open-sets-continuity/01-top-open-sets
   prerequisites: [open-set]
   mathlib: IsClosed
 - id: interior
   term:
     en: interior
+    vi: phần trong
   forms:
     en: [interiors]
   home: N2/02-open-sets-continuity/01-top-open-sets
@@ -1166,6 +1173,7 @@
 - id: closure
   term:
     en: closure
+    vi: bao đóng
   forms:
     en: [closures]
   home: N2/02-open-sets-continuity/01-top-open-sets
@@ -1174,6 +1182,7 @@
 - id: boundary
   term:
     en: boundary
+    vi: biên
   forms:
     en: [boundaries]
   home: N2/02-open-sets-continuity/01-top-open-sets
@@ -1182,14 +1191,17 @@
 - id: compact-set
   term:
     en: compact set
+    vi: tập compact
   forms:
     en: [compact sets, compact]
+    vi: [compact]
   home: N2/02-open-sets-continuity/03-top-compact
   prerequisites: [closed-set, bounded-set, subsequence]
   mathlib: IsCompact
 - id: path
   term:
     en: path
+    vi: đường đi
   forms:
     en: [paths]
   home: N2/02-open-sets-continuity/06-top-connected
@@ -1198,14 +1210,17 @@
 - id: path-connected
   term:
     en: path-connected
+    vi: liên thông đường
   forms:
     en: [path-connected set, path-connected sets]
+    vi: [tập liên thông đường]
   home: N2/02-open-sets-continuity/06-top-connected
   prerequisites: [path]
   mathlib: IsPathConnected
 - id: convex-set
   term:
     en: convex set
+    vi: tập lồi
   forms:
     en: [convex sets]
   home: N2/02-open-sets-continuity/06-top-connected
