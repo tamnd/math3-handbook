@@ -1,0 +1,9 @@
+title: "Đọc các số lớn theo từng lớp"
+budget: 17
+concepts: [digit-period]
+figures: [s4-grp-opening, s4-grp-chart-4752, s4-grp-places, s4-grp-periods, s4-grp-split, s4-grp-read, s4-grp-zeros, s4-grp-expanded, s4-grp-four, s4-grp-compare, s4-grp-more-digits, s4-grp-order, s4-grp-game, s4-grp-practice]
+sources: [wu2011, vandewalle2019, cajori1928]
+source: content/S4-big-numbers/02-reading-big-numbers/chapter.yaml
+source_hash: "03ffda48"
+translator: agent
+reviewed_by: ""
