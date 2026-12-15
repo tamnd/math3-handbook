@@ -1,0 +1,9 @@
+title: Nhóm giải được và nhóm lũy linh
+budget: 28
+concepts: [solvable-group, derived-series, nilpotent-group, lower-central-series, upper-central-series, nilpotency-class]
+figures: [a3-solv-opening, a3-solv-derived-s4, a3-solv-s5-stuck, a3-solv-quintic-roots, a3-solv-central-q8, a3-solv-heisenberg, a3-solv-upper-lower, a3-solv-nested-classes, a3-solv-sylow-product]
+sources: [burnside1904, hall1928, feitthompson1963, dummitfoote2004, rotman1995]
+source: content/A3-groups/10-solvable-nilpotent/chapter.yaml
+source_hash: "acf16b21"
+translator: agent
+reviewed_by: ""

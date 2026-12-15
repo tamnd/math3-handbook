@@ -49,7 +49,7 @@ $S_3' = A_3$, since $S_3/A_3$ is abelian and $S_3$ is not, and $A_3' = \{e\}$: o
 ::: solution exr:solv-which-solvable
 1. Solvable, as a product of solvable groups (@cor:solv-product).
 2. Not solvable: it contains $\{e\} \times A_5$, and $A_5$ is not solvable.
-3. Solvable, as every dihedral group.
+3. Solvable, as is every dihedral group.
 4. Solvable: $\mathrm{GL}_2(\mathbb{F}_2)$ has order 6 and is isomorphic to $S_3$.
 5. Not solvable: $A_6$ is simple and not abelian, so $A_6' = A_6$ (@thm:solv-sn).
 :::
@@ -91,7 +91,7 @@ By the computations before @ex:solv-dihedral, every commutator of $D_n$ is a pow
 ::: solution exr:solv-generate-s5
 1. Let $\tau = (a\ b)$. Some power $\sigma^k$ with $1 \leq k \leq 4$ sends $a$ to $b$. Since 5 is prime, $\sigma^k$ is again a 5-cycle. Number the points so that $\sigma^k = (1\ 2\ 3\ 4\ 5)$ and $a = 1$, $b = 2$.
 2. By @exr:alt-two-generators, $(1\ 2)$ and $(1\ 2\ 3\ 4\ 5)$ generate $S_5$, and both are in $\langle \sigma, \tau \rangle$.
-3. The powers of $(1\ 2\ 3\ 4)$ that send 1 to 3 are $(1\ 3)(2\ 4)$, which is not a 4-cycle. Step 1 fails because 4 is not prime. The two permutations generate the dihedral group of the square with vertices $1, 2, 3, 4$, of order 8.
+3. The only power of $(1\ 2\ 3\ 4)$ that sends 1 to 3 is $(1\ 3)(2\ 4)$, which is not a 4-cycle. Step 1 fails because 4 is not prime. The two permutations generate the dihedral group of the square with vertices $1, 2, 3, 4$, of order 8.
 :::
 
 ::: solution exr:solv-compute
@@ -131,7 +131,7 @@ Write $|G| = p_1^{a_1} \cdots p_k^{a_k}$ and $d = p_1^{e_1} \cdots p_k^{e_k}$ wi
 ::: solution exr:solv-burnside-proof
 1. The centralizer of $z$ contains $Q$, so the size $[G : C_G(z)]$ of the class of $z$ divides $[G : Q] = p^a$.
 2. If the class has one element, $z \in Z(G)$, so $Z(G) \neq \{e\}$. Either $Z(G) \neq G$, a normal subgroup other than $\{e\}$ and $G$, or $G$ is abelian of an order that is not prime. In both cases $G$ is not simple. If the class has $p^k > 1$ elements, the lemma applies.
-3. Induction on $|G|$. If $a = 0$ or $b = 0$, $G$ is a $p$-group and is nilpotent, hence solvable. Otherwise $G$ is not simple by part 2, so it has a normal subgroup $N$ other than $\{e\}$ and $G$. Both $N$ and $G/N$ have smaller orders of the form $p^{a'} q^{b'}$, so they are solvable by induction, and $G$ is solvable by part 3 of @thm:solv-closure.
+3. Induction on $|G|$. If $a = 0$ or $b = 0$, $G$ is a $p$-group or a $q$-group and is nilpotent, hence solvable. Otherwise $G$ is not simple by part 2, so it has a normal subgroup $N$ other than $\{e\}$ and $G$. Both $N$ and $G/N$ have smaller orders of the form $p^{a'} q^{b'}$, so they are solvable by induction, and $G$ is solvable by part 3 of @thm:solv-closure.
 :::
 
 ::: solution exr:solv-hall

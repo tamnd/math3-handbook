@@ -2566,6 +2566,7 @@
     vi: nhóm giải được
   forms:
     en: [solvable, solvable groups]
+    vi: [giải được]
   home: A3/10-solvable-nilpotent/01-solv-solvable
   prerequisites: [subnormal-series, abelian-group, quotient-group]
   mathlib: IsSolvable
@@ -2582,6 +2583,7 @@
     vi: nhóm lũy linh
   forms:
     en: [nilpotent, nilpotent groups]
+    vi: [lũy linh]
   home: A3/10-solvable-nilpotent/04-solv-nilpotent
   prerequisites: [center-of-group, normal-subgroup]
   mathlib: Group.IsNilpotent
