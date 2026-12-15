@@ -1,0 +1,24 @@
+code: S10
+title: Số nguyên và số hữu tỉ
+slug: integers-and-rational-numbers
+level: middle
+grades: [6, 7]
+budget: 240
+prerequisites: [S8]
+lean_lib: S10
+chapters:
+  - 01-below-zero
+  - 02-opposites-absolute-value
+  - 03-adding-integers
+  - 04-subtracting-integers
+  - 05-multiplying-integers
+  - 06-dividing-integers
+  - 07-prime-factorization
+  - 08-gcd-lcm
+  - 09-rational-numbers
+  - 10-powers-order
+  - 11-coordinate-plane
+source: content/S10-integers-and-rational-numbers/volume.yaml
+source_hash: "1a45c3e1"
+translator: agent
+reviewed_by: ""
