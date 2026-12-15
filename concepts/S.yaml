@@ -2521,6 +2521,14 @@
   home: S8/03-a-letter-for-a-number/01-ltr-words
   prerequisites: [step-rule, growing-pattern]
 # S8 Chapter 4
+- id: input-output-table
+  term:
+    en: input-output table
+    vi: bảng đầu vào và đầu ra
+  forms:
+    en: [input-output tables]
+  home: S8/04-input-rule-output/02-iro-tables
+  prerequisites: [general-rule]
 # S8 Chapter 5
 # S8 Chapter 6
 # S8 Chapter 7
