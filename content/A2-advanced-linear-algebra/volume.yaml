@@ -1,0 +1,23 @@
+code: A2
+title: Advanced Linear Algebra
+slug: advanced-linear-algebra
+level: undergraduate
+year: 1
+budget: 450
+prerequisites: [A1, N1]
+lean_lib: A2
+chapters:
+  - 01-vector-spaces
+  - 02-quotients
+  - 03-duality
+  - 04-invariant-subspaces
+  - 05-polynomials-of-operators
+  - 06-jordan-form
+  - 07-rational-form
+  - 08-complex-inner-products
+  - 09-spectral-theorem
+  - 10-forms
+  - 11-tensor-products
+  - 12-exterior-algebra
+  - 13-matrix-analysis
+  - 14-numerical
