@@ -1,0 +1,9 @@
+title: "Phân số nào lớn hơn, 3/4 hay 5/7?"
+budget: 19
+concepts: [common-denominator]
+figures: [s5-cmp-opening, s5-cmp-same-denominator, s5-cmp-sixths-line, s5-cmp-same-numerator, s5-cmp-half-line, s5-cmp-missing-piece, s5-cmp-cut-strip, s5-cmp-cut-again, s5-cmp-order-line, s5-cmp-war-cards, s5-cmp-practice-strips, s5-cmp-practice-line]
+sources: [wu2011, vandewalle2019, ni2005, cajori1928, clements2014]
+source: content/S5-fractions/04-comparing/chapter.yaml
+source_hash: "f6dc93c4"
+translator: agent
+reviewed_by: ""
