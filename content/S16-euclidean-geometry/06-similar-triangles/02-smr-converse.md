@@ -2,7 +2,7 @@
 title: The converse and dividing a segment
 ---
 
-Chapter 1 asked for the converse of each main theorem. The converse of the intercept theorem says that equal ratios on two sides make a parallel. It is true, and its proof uses one more fact about ratios on a segment.
+Chapter 1 promised to state the converse of each main theorem and to say whether it is true. The converse of the intercept theorem says that equal ratios on two sides make a parallel. It is true, and its proof uses one more fact about ratios on a segment.
 
 ## One point for each ratio
 
@@ -23,10 +23,10 @@ then $DE$ is parallel to $BC$.
 :::
 
 ::: proof
-Let $r = AD / AB$, so $0 < r < 1$. Through $D$ there is a line parallel to $BC$ (@cor:pll-parallel-exists). This line passes through none of the vertices, and it meets the side $AB$ at $D$, so by the theorem of Pasch (@exr:prf-pasch) it meets the side $AC$ or the side $BC$. It cannot meet $BC$, because it is parallel to $BC$, so it meets the side $AC$ at a point $E'$. Now $DE'$ is parallel to $BC$, and @thm:smr-intercept gives $AE' / AC = AD / AB = r$. By the hypothesis also $AE / AC = r$. By @lem:smr-one-point there is only one such point on $AC$, so $E' = E$, and $DE = DE'$ is parallel to $BC$.
+Let $r = AD / AB$, so $0 < r < 1$. Through $D$ there is a line parallel to $BC$ (@cor:pll-parallel-exists). This line does not pass through $B$ or $C$, because it is parallel to $BC$, and not through $A$, because the only line through $A$ and $D$ is the line $AB$, which meets $BC$. It meets the side $AB$ at $D$, so by the theorem of Pasch (@exr:prf-pasch) it meets the side $AC$ or the side $BC$. It cannot meet $BC$, because it is parallel to $BC$, so it meets the side $AC$ at a point $E'$. Now $DE'$ is parallel to $BC$, and @thm:smr-intercept gives $AE' / AC = AD / AB = r$. By the hypothesis also $AE / AC = r$. By @lem:smr-one-point there is only one such point on $AC$, so $E' = E$, and $DE = DE'$ is parallel to $BC$.
 :::
 
-This proof has a pattern that we use again in Sections 3 and 4. We do not prove the parallel directly. We draw the parallel that we know exists, show that it ends at a point with the same property as $E$, and then show that only one point has that property.
+This proof has a pattern that comes back in Section 4. We do not prove the parallel directly. We draw the parallel that we know exists, show that it ends at a point with the same property as $E$, and then show that only one point has that property.
 
 The converse also holds in the form $AD / DB = AE / EC$, because each form follows from the other by the algebra at the end of the proof of @thm:smr-intercept.
 
