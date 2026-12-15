@@ -83,7 +83,7 @@ return -1
 ```
 
 ::: example ex:markov-coupling-weather (Coupling two weather chains)
-Start one copy of the weather chain at sunny and one at rainy. @fig:coupling shows one run, in which they meet at the time 6, and the exact tail $\mathbb{P}(T > n)$, computed from the pair chain on the 6 pairs with $x \ne y$. The mean meeting time is $\mathbb{E}[T] = 3.569$, and $\mathbb{P}(T > 5) = 0.1886$. The test `TestCoupling` runs $10^5$ pairs and finds the mean $3.567$ and the fraction $0.1877$ of pairs that have not met by the time 5. The distance between the two laws after $n$ steps is $0.5$ at $n = 1$, $0.24$ at $n = 2$ and $0.0256$ at $n = 5$, well below $\mathbb{P}(T > 5)$. Independent copies are a poor coupling: they meet only by chance. A better coupling makes the bound sharper.
+Start one copy of the weather chain at sunny and one at rainy. @fig:coupling shows one run, in which they meet at the time 6, and the exact tail $\mathbb{P}(T > n)$, computed from the pair chain on the 6 pairs with $x \ne y$. The mean meeting time is $\mathbb{E}[T] = 3.572$, and $\mathbb{P}(T > 5) = 0.1886$. The test `TestCoupling` runs $10^5$ pairs and finds the mean $3.567$ and the fraction $0.1877$ of pairs that have not met by the time 5. The distance between the two laws after $n$ steps is $0.5$ at $n = 1$, $0.24$ at $n = 2$ and $0.0256$ at $n = 5$, well below $\mathbb{P}(T > 5)$. Independent copies are a poor coupling: they meet only by chance. A better coupling makes the bound sharper.
 :::
 
 ::: figure fig:coupling {fig=p1-coupling width=1}

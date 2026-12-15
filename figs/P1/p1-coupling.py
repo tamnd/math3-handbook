@@ -5,8 +5,9 @@ after it, as in the proof of thm:markov-convergence. The draws are from numpy's 
 here T = 6. Panel (b), on a log scale: the tail P(T > n) of the meeting time (dots) and the total variation distance
 between the laws after n steps from sunny and from rainy (circles), for n = 0 to 20. The coupling inequality says
 the circles lie below the dots. The program computes P(T > n) exactly from the chain of pairs (x, y) with x != y,
-whose matrix has the entries P(x, x') P(y, y'), and checks the values the text quotes: E[T] = 3.569, P(T > 5) =
-0.1886, the distances 0.5, 0.24 and 0.0121 at n = 1, 2 and 6, and the inequality at every n.
+whose matrix Q has the entries P(x, x') P(y, y'), solves (I - Q) k = 1 for the mean meeting times, and checks the
+values the text quotes: E[T] = 3.572, P(T > 5) = 0.1886, the distances 0.5, 0.24 and 0.0121 at n = 1, 2 and 6, and
+the inequality at every n.
 """
 
 import math
@@ -38,7 +39,8 @@ for n in range(NMAX + 1):
     TAIL.append(v.sum())
     TV.append(0.5 * np.abs(Pn[0] - Pn[2]).sum())
     v, Pn = v @ Q, Pn @ P
-assert round(sum(TAIL), 3) == 3.569 and round(TAIL[5], 4) == 0.1886
+ET = np.linalg.solve(np.eye(len(OFF)) - Q, np.ones(len(OFF)))[OFF.index((0, 2))]
+assert round(ET, 3) == 3.572 and round(TAIL[5], 4) == 0.1886
 assert np.allclose([TV[1], TV[2]], [0.5, 0.24]) and round(TV[6], 4) == 0.0121
 assert all(d <= t + 1e-15 for d, t in zip(TV, TAIL, strict=True))
 LEV = {0: 2, 1: 1, 2: 0}
