@@ -11,8 +11,8 @@ from math import comb
 from mhb.figlib import FULL, figure, tint
 
 KNOWN = {(3, 3): "6", (3, 4): "9", (3, 5): "14", (3, 6): "18", (3, 7): "23", (3, 8): "28", (3, 9): "36",
-         (4, 4): "18", (4, 5): "25", (5, 5): "43–46"}
-LOW = {k: int(v.split("–")[0]) for k, v in KNOWN.items()}
+         (4, 4): "18", (4, 5): "25", (5, 5): "43-46"}
+LOW = {k: int(v.split("-")[0]) for k, v in KNOWN.items()}
 for (s, t), v in LOW.items():
     assert v <= comb(s + t - 2, s - 1), (s, t)
     if (s, t + 1) in LOW:
