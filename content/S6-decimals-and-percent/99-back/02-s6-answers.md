@@ -2,7 +2,7 @@
 title: Answers to the tests
 ---
 
-This part gives the answers to the test at the front of the book (@sec:s6-are-you-ready). Next to each answer is the place in an earlier book that teaches the idea. If an answer is wrong, read that place again. Then try the question again.
+This part gives the answers to the test at the front of the book (@sec:s6-are-you-ready) and to the milestone check at the end (@sec:s6-milestone-check). Next to each answer to the first test is the place in an earlier book that teaches the idea. If an answer is wrong, read that place again. Then try the question again.
 
 ## Are you ready?
 
@@ -21,3 +21,23 @@ This part gives the answers to the test at the front of the book (@sec:s6-are-yo
 13. $\frac{3}{10} \times \frac{7}{10} = \frac{21}{100}$. See S5, Chapter 9.
 14. 6 halves, because each whole has 2 halves. $3 \div \frac{1}{2} = 6$. See S5, Chapter 10.
 15. 1 m is 100 cm. 1 cm is 10 mm. 1 kg is 1000 g. 1 L is 1000 mL. See S2, Chapter 9 and S4, Chapter 10. Chapter 8 of this book says more about millimetres.
+
+## Milestone check
+
+These are the answers to the milestone check at the end of the book (@sec:s6-milestone-check). Next to each answer is the chapter of this book that teaches the idea. If an answer is wrong, read that chapter again.
+
+1. The first square shows $0.47 = \frac{47}{100}$. The second square shows $0.06 = \frac{6}{100}$, which is also $\frac{3}{50}$. See Chapter 1.
+2. A is 0.3, B is 0.65 and C is 4.27. B is halfway between 0.6 and 0.7. See Chapter 1.
+3. (a) The 6 is worth 6 thousandths, or 0.006. (b) $4.7 \times 10 = 47$, $4.7 \times 100 = 470$ and $4.7 \div 10 = 0.47$. See Chapter 2.
+4. (a) $0.405 < 0.45 < 0.5 < 0.54$. Write them all with 3 decimal places to compare: 0.405, 0.450, 0.500 and 0.540. (b) 7.36 is 7.4 to the nearest tenth and 7 to the nearest whole number. See Chapter 3.
+5. (a) $3.6 + 2.75 = 6.35$ (b) $5 - 1.38 = 3.62$. Line up the points, and write 5 as 5.00. See Chapter 4.
+6. (a) $0.3 \times 0.4 = 0.12$, because 3 tenths times 4 tenths is 12 hundredths. (b) $2.5 \times 6 = 15$ (c) $1.2 \times 0.5 = 0.6$. See Chapter 5.
+7. (a) $4.8 \div 4 = 1.2$ (b) $3 \div 0.5 = 6$, because 6 halves make 3. (c) $7.5 \div 0.25 = 30$, because $750 \div 25 = 30$. See Chapter 6.
+8. (a) $\frac{1}{3} = 0.\overline{3}$ and $\frac{2}{3} = 0.\overline{6}$. (b) $\frac{1}{8} = 0.125$ ends. $\frac{1}{6} = 0.1\overline{6}$ does not end, because the denominator 6 has the factor 3. See Chapter 7.
+9. 1.25 m is 125 cm, 350 g is 0.35 kg and 2.4 L is 2400 mL. See Chapter 8.
+10. $0.07 = 7\,\%$ and $\frac{3}{5} = \frac{60}{100} = 60\,\%$. $45\,\% = 0.45 = \frac{45}{100} = \frac{9}{20}$. See Chapter 9.
+11. 150 cans for a goal of 100 is 150 %, or 1.5 times the goal. See Chapter 9.
+12. (a) 15 (b) 12 (c) 9. For (b), 10 % of 80 is 8 and 5 % is 4, so 15 % is $8 + 4 = 12$. See Chapter 10.
+13. The discount is 20 % of 120, which is 24. The new price is $120 - 24 = 96$. See Chapter 10.
+14. Lan has $\frac{17}{25} = \frac{68}{100} = 68\,\%$. Ben has $\frac{13}{20} = \frac{65}{100} = 65\,\%$. Lan did better. See Chapter 10.
+15. (a) 19 °C (b) At 14 o'clock, with 25 °C. (c) From 14 o'clock to 18 o'clock. It went from 25 °C to 24 °C and then to 20 °C. See Chapter 11.
