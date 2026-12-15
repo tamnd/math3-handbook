@@ -1,0 +1,9 @@
+title: "Đếm đến 1000 theo đơn vị, theo chục và theo trăm"
+budget: 14
+concepts: [thousand]
+figures: [s2-count-opening, s2-count-track-200, s2-count-199-to-200, s2-count-ten-more, s2-count-tens-line, s2-count-thousand, s2-count-line-1000, s2-count-guess-game, s2-count-compare, s2-count-practice]
+sources: [ifrah2000, clements2014, miller1995, dehaene2011, vandewalle2019]
+source: content/S2-adding-and-subtracting/02-count-to-1000/chapter.yaml
+source_hash: "e2e9c4ce"
+translator: agent
+reviewed_by: ""
