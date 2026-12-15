@@ -1346,6 +1346,7 @@
     vi: tích trong Hermite
   forms:
     en: [Hermitian inner products, complex inner product space, complex inner product spaces, complex inner product]
+    vi: [không gian tích trong phức]
   home: A2/08-complex-inner-products/01-cip-hermitian
   prerequisites: [inner-product, complex-conjugate, modulus]
   mathlib: InnerProductSpace
@@ -1364,6 +1365,7 @@
     vi: biểu diễn Riesz
   forms:
     en: [Riesz vector, Riesz vectors, Riesz representation theorem]
+    vi: [vectơ Riesz]
   home: A2/08-complex-inner-products/03-cip-riesz
   prerequisites: [hermitian-inner-product, orthonormal-basis]
   mathlib: InnerProductSpace.toDual
@@ -1382,6 +1384,7 @@
     vi: toán tử unita
   forms:
     en: [unitary operators, unitary matrix, unitary matrices, unitary]
+    vi: [ma trận unita]
   home: A2/08-complex-inner-products/05-cip-unitary
   prerequisites: [adjoint-operator, orthogonal-matrix]
   mathlib: Matrix.unitaryGroup
@@ -1391,6 +1394,7 @@
     vi: tự liên hợp
   forms:
     en: [self-adjoint operator, self-adjoint operators, Hermitian matrix, Hermitian matrices]
+    vi: [ma trận Hermite]
   home: A2/08-complex-inner-products/06-cip-self-adjoint
   prerequisites: [adjoint-operator, symmetric-matrix]
   mathlib: IsSelfAdjoint
@@ -1534,6 +1538,7 @@
     vi: toán tử chuẩn tắc
   forms:
     en: [normal operators, normal, normal matrix, normal matrices]
+    vi: [ma trận chuẩn tắc]
   home: A2/09-spectral/02-spec-normal
   prerequisites: [adjoint-operator, self-adjoint-operator, unitary-operator]
   mathlib: IsStarNormal
@@ -1759,6 +1764,7 @@
     vi: dạng song tuyến tính
   forms:
     en: [bilinear forms, matrix of the form, matrix of a bilinear form]
+    vi: [ma trận của dạng]
   home: A2/10-forms/01-form-bilinear
   prerequisites: [vector-space, field, basis]
   mathlib: LinearMap.BilinForm
@@ -1776,6 +1782,7 @@
     vi: dạng không suy biến
   forms:
     en: [nondegenerate forms, nondegenerate, radical, radical of a form]
+    vi: [căn]
   home: A2/10-forms/01-form-bilinear
   prerequisites: [bilinear-form]
   mathlib: LinearMap.BilinForm.Nondegenerate
@@ -1855,6 +1862,7 @@
     vi: xích Jordan
   forms:
     en: [Jordan chains, chain basis, chain bases]
+    vi: [cơ sở xích]
   home: A2/06-jordan-form/03-jor-nilpotent
   prerequisites: [nilpotent-operator, eigenvector, basis]
 - id: jordan-block
@@ -1871,6 +1879,7 @@
     vi: dạng Jordan
   forms:
     en: [Jordan forms, Jordan matrix, Jordan matrices, Jordan basis, Jordan normal form]
+    vi: [ma trận Jordan]
   home: A2/06-jordan-form/04-jor-existence
   prerequisites: [jordan-block, generalized-eigenspace, similar-matrices, direct-sum]
 - id: real-jordan-form
@@ -1879,6 +1888,7 @@
     vi: dạng Jordan thực
   forms:
     en: [real Jordan forms, real Jordan block, real Jordan blocks]
+    vi: [khối Jordan thực]
   home: A2/06-jordan-form/07-jor-functions
   prerequisites: [jordan-form, complexification]
 - id: symmetry
