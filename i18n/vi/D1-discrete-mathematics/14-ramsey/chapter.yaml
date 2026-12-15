@@ -1,0 +1,9 @@
+title: Một chút lý thuyết Ramsey
+budget: 20
+concepts: [monochromatic, ramsey-number, sum-free-set]
+figures: [d1-k6-coloring, d1-k5-no-triangle, d1-ramsey-recursion, d1-ramsey-table, d1-schur-coloring, d1-infinite-ramsey]
+sources: [ramsey1930, erdos1935, erdos1947, greenwood1955, schur1916, waerden1927, graham1990, radziszowski2026, angeltveit2024, campos2026, heule2018, aigner2018, west2001, goodman1959]
+source: content/D1-discrete-mathematics/14-ramsey/chapter.yaml
+source_hash: "e381a56b"
+translator: agent
+reviewed_by: ""
