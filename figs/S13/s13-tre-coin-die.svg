@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.98pt" height="75.14pt" viewBox="0 0 278.98 75.14">
 <!-- figure s13-tre-coin-die from figs/S13/s13-tre-coin-die.py, function coin_die; fig:tre-coin-die -->
-<metadata id="m3-figure">{"name": "s13-tre-coin-die", "source": "figs/S13/s13-tre-coin-die.py", "function": "coin_die", "labels": ["fig:tre-coin-die"], "sha256": "7466502a47a46b9b07b31126f02a2a1d727d67b5d0f1f3dbe3c222b3480f4587", "alt": "A table with the coin, H and T, down the left and the die, 1 to 6, across the top. The twelve cells hold H1 to H6 and T1 to T6. The cells H2, H4 and H6 are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "s13-tre-coin-die", "source": "figs/S13/s13-tre-coin-die.py", "function": "coin_die", "labels": ["fig:tre-coin-die"], "sha256": "fbd775ea3b33cee1b32e573887b4a3c2028843fea0988b38e7e895e2b78d3674", "alt": "A table with the coin, H and T, down the left and the die, 1 to 6, across the top. The twelve cells hold H1 to H6 and T1 to T6. The cells H2, H4 and H6 are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

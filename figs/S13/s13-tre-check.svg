@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.29pt" height="128.9pt" viewBox="0 0 258.29 128.9">
 <!-- figure s13-tre-check from figs/S13/s13-tre-check.py, function check; fig:tre-check -->
-<metadata id="m3-figure">{"name": "s13-tre-check", "source": "figs/S13/s13-tre-check.py", "function": "check", "labels": ["fig:tre-check"], "sha256": "7786e3d26eec3d43e529c51124e838e50c63f5f3749dca5dd2c05c59fede79bf", "alt": "A bar graph for 400 tosses of three coins by the class. The relative frequencies of 0, 1, 2 and 3 heads are 0.13, 0.37, 0.38 and 0.12. A dashed mark across each bar shows the probability: 0.125, 0.375, 0.375 and 0.125. Each bar is close to its mark."}</metadata>
+<metadata id="m3-figure">{"name": "s13-tre-check", "source": "figs/S13/s13-tre-check.py", "function": "check", "labels": ["fig:tre-check"], "sha256": "6db2eb5032ed38f2acca08bfc9ed6335476ed9c6c106dcce6415732716b7dfef", "alt": "A bar graph for 400 tosses of three coins by the class. The relative frequencies of 0, 1, 2 and 3 heads are 0.13, 0.37, 0.38 and 0.12. A dashed mark across each bar shows the probability: 0.125, 0.375, 0.375 and 0.125. Each bar is close to its mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

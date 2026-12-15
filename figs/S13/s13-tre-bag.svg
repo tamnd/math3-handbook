@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.36pt" height="169.84pt" viewBox="0 0 380.36 169.84">
 <!-- figure s13-tre-bag from figs/S13/s13-tre-bag.py, function bag; fig:tre-bag -->
-<metadata id="m3-figure">{"name": "s13-tre-bag", "source": "figs/S13/s13-tre-bag.py", "function": "bag", "labels": ["fig:tre-bag"], "sha256": "7fcd33fad6e247c4751151ba81fc94449fcfa03a5d21a9ea2a8d742ddda70cfe", "alt": "Two trees for taking two counters from a bag with R1, R2 and B. (a) With replacement: three first branches, and from each of them the same three second branches, nine paths; four of them, R1R1, R1R2, R2R1 and R2R2, have two red counters. (b) Without replacement: three first branches, and from each only the two other counters, six paths; two of them, R1R2 and R2R1, have two red counters."}</metadata>
+<metadata id="m3-figure">{"name": "s13-tre-bag", "source": "figs/S13/s13-tre-bag.py", "function": "bag", "labels": ["fig:tre-bag"], "sha256": "460a3599fceb28194f8c399876f7f89db05c2b011b1051e920bf719e0e3ace7f", "alt": "Two trees for taking two counters from a bag with R1, R2 and B. (a) With replacement: three first branches, and from each of them the same three second branches, nine paths; four of them, R1R1, R1R2, R2R1 and R2R2, have two red counters. (b) Without replacement: three first branches, and from each only the two other counters, six paths; two of them, R1R2 and R2R1, have two red counters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

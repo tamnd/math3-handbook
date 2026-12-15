@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.99pt" height="108.54pt" viewBox="0 0 294.99 108.54">
 <!-- figure s13-tre-penalties from figs/S13/s13-tre-penalties.py, function penalties; fig:tre-penalties -->
-<metadata id="m3-figure">{"name": "s13-tre-penalties", "source": "figs/S13/s13-tre-penalties.py", "function": "penalties", "labels": ["fig:tre-penalties"], "sha256": "18a6ea6167e2c2dfaeac1b1c37b6d4747f76ae0c6e5c416aaa1a288397e35a06", "alt": "A tree for two penalties. The first branches are G with 0.7 and M with 0.3, and from each the same two branches again. The four leaves are GG with 7 times 7, 49 pairs of digits; GM with 7 times 3, 21 pairs; MG with 3 times 7, 21 pairs; MM with 3 times 3, 9 pairs."}</metadata>
+<metadata id="m3-figure">{"name": "s13-tre-penalties", "source": "figs/S13/s13-tre-penalties.py", "function": "penalties", "labels": ["fig:tre-penalties"], "sha256": "ecfd9f04179217333be2eebb026b916ca0c89110eb34499fd0a63753d7e7b8c8", "alt": "A tree for two penalties. The first branches are G with 0.7 and M with 0.3, and from each the same two branches again. The four leaves are GG with 7 times 7, 49 pairs of digits; GM with 7 times 3, 21 pairs; MG with 3 times 7, 21 pairs; MM with 3 times 3, 9 pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

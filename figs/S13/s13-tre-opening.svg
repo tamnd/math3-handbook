@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.26pt" height="119.26pt" viewBox="0 0 357.26 119.26">
 <!-- figure s13-tre-opening from figs/S13/s13-tre-opening.py, function opening; fig:tre-opening -->
-<metadata id="m3-figure">{"name": "s13-tre-opening", "source": "figs/S13/s13-tre-opening.py", "function": "opening", "labels": ["fig:tre-opening"], "sha256": "b9a7b9b1ee7465024d728d537d9417f3736818b8d9e67cff48f176f9f7806f0d", "alt": "(a) A table with the coin, H and T, down the left and the spinner, R, B and G, across the top. Its six cells are HR, HB, HG, TR, TB and TG. (b) A tree with two branches H and T, and from each of them three branches R, B and G, ending in the same six outcomes."}</metadata>
+<metadata id="m3-figure">{"name": "s13-tre-opening", "source": "figs/S13/s13-tre-opening.py", "function": "opening", "labels": ["fig:tre-opening"], "sha256": "f3547fe0d94cc801049e103891903a48f2af936ad6ae1e62d2b5a41cf6f676dc", "alt": "(a) A table with the coin, H and T, down the left and the spinner, R, B and G, across the top. Its six cells are HR, HB, HG, TR, TB and TG. (b) A tree with two branches H and T, and from each of them three branches R, B and G, ending in the same six outcomes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
