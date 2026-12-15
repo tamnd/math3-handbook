@@ -1,0 +1,21 @@
+code: S17
+title: Functions and Graphs
+slug: functions-and-graphs
+level: high
+grades: [10, 11]
+budget: 340
+prerequisites: [S15]
+lean_lib: S17
+chapters:
+  - 01-functions
+  - 02-moving-graphs
+  - 03-symmetry
+  - 04-absolute-value
+  - 05-composition
+  - 06-inverse
+  - 07-dividing-polynomials
+  - 08-remainder-factor
+  - 09-rational-roots
+  - 10-polynomial-graphs
+  - 11-rational-functions
+  - 12-sign-charts
