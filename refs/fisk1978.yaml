@@ -1,0 +1,12 @@
+key: fisk1978
+type: article
+authors: [Steve Fisk]
+title: A short proof of Chvátal's watchman theorem
+journal: Journal of Combinatorial Theory, Series B
+volume: 24
+number: 3
+year: 1978
+pages: "374"
+doi: 10.1016/0095-8956(78)90059-X
+open: false
+note: A one-page proof of the art gallery theorem. Triangulate the polygon, colour the corners with three colours so that every triangle gets all three, and put the guards on the smallest colour class.

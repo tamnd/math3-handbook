@@ -1,0 +1,12 @@
+key: chvatal1975
+type: article
+authors: [Vašek Chvátal]
+title: A combinatorial theorem in plane geometry
+journal: Journal of Combinatorial Theory, Series B
+volume: 18
+number: 1
+year: 1975
+pages: 39-41
+doi: 10.1016/0095-8956(75)90061-1
+open: false
+note: Proves that floor(n/3) guards are always enough to watch the inside of a polygon with n sides, and sometimes necessary. This answers a question of Victor Klee.

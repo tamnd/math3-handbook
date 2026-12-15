@@ -1,0 +1,9 @@
+key: kalbfleisch1970
+type: inproceedings
+authors: [J. D. Kalbfleisch, J. G. Kalbfleisch, R. G. Stanton]
+title: A combinatorial problem on convex regions
+venue: Proceedings of the Louisiana Conference on Combinatorics, Graph Theory and Computing, Congressus Numerantium 1
+pages: 180-188
+year: 1970
+open: false
+note: The first published proof that every nine points in general position in the plane contain the corners of a convex pentagon. Erdős and Szekeres (1935) report that E. Makai had found a proof earlier.

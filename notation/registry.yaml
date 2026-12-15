@@ -188,6 +188,8 @@ symbols:
     local:
       - scope: N2/10-multiple-integrals
         meaning: the moment of inertia of a body about an axis
+      - scope: D11/10-combinatorial-geometry
+        meaning: the number of lattice points inside a lattice polygon
   - latex: 'A^{-1}'
     meaning: the inverse of a square matrix A
     concept: inverse-matrix
@@ -2115,6 +2117,10 @@ symbols:
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
+    volume: D11
+  # D11 Olympiad Combinatorics, Chapter 10
+  - latex: 'B'
+    meaning: the number of lattice points on the boundary of a lattice polygon
     volume: D11
   # A2 Advanced Linear Algebra, Chapter 7
   - latex: 'V_T'

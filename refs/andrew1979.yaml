@@ -1,0 +1,12 @@
+key: andrew1979
+type: article
+authors: [A. M. Andrew]
+title: Another efficient algorithm for convex hulls in two dimensions
+journal: Information Processing Letters
+volume: 9
+number: 5
+year: 1979
+pages: 216-219
+doi: 10.1016/0020-0190(79)90072-3
+open: false
+note: Sorts the points by their x-coordinate and builds the lower and upper hulls in one pass each. This is the monotone chain method.

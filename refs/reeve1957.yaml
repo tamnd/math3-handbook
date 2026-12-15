@@ -1,0 +1,12 @@
+key: reeve1957
+type: article
+authors: [J. E. Reeve]
+title: On the volume of lattice polyhedra
+journal: Proceedings of the London Mathematical Society
+volume: s3-7
+number: 1
+year: 1957
+pages: 378-395
+doi: 10.1112/plms/s3-7.1.378
+open: false
+note: Studies the volume of lattice polyhedra in space. Its tetrahedra with corners (0,0,0), (1,0,0), (0,1,0), (1,1,r) have no lattice points other than their corners, yet their volume r/6 grows with r, so Pick's formula has no direct form in space.
