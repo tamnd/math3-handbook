@@ -25,7 +25,7 @@ Ma trận là $\begin{pmatrix} 1 & 2 & 0 \\ 2 & 1 & 0 \\ 0 & 0 & 2 \end{pmatrix}
 :::
 
 ::: answer chk:form-quadrics
-Ma trận của $3x^2 + 2xy + 3y^2$ là $\begin{pmatrix} 3 & 1 \\ 1 & 3 \end{pmatrix}$, với các trị riêng 4 và 2. Ký số là $(2, 0)$, nên đường cônic là một elip. Dạng $x^2 - y^2 - z^2$ có ký số $(1, 2)$. Dạng đối của nó có ký số $(2, 1)$ và giá trị $-1$, nên mặt này là một hyperboloid hai tầng.
+Ma trận của $3x^2 + 2xy + 3y^2$ là $\begin{pmatrix} 3 & 1 \\ 1 & 3 \end{pmatrix}$, với các trị riêng 4 và 2. Ký số là $(2, 0)$, nên đường cônic là một elip. Dạng $x^2 - y^2 - z^2$ có ký số $(1, 2)$. Dạng đối của nó có ký số $(2, 1)$ và giá trị $-1$, nên mặt này là một hypeboloid hai tầng.
 :::
 
 ::: answer chk:form-alternating
@@ -53,7 +53,7 @@ Ví dụ $B(w_1, w_2) = 1 - 3 + 1 - 2 = -3$. Vì $\det A = -1 \neq 0$, dạng kh
 1. Vế trái là $(x - 2y)^2$, có ký số $(1, 0)$. Đường cong là cặp đường thẳng song song $x - 2y = 1$ và $x - 2y = -1$.
 2. Ma trận $\begin{pmatrix} 1 & 2 \\ 2 & 1 \end{pmatrix}$ có định thức $-3$, nên ký số là $(1, 1)$ và đường cong là một hyperbol.
 3. Vế trái là $(x + y)^2 + z^2$, có ký số $(2, 0)$ với căn được sinh bởi $(1, -1, 0)$. Mặt này là một mặt trụ trên một elip, với trục dọc theo $(1, -1, 0)$.
-4. Theo @exr:form-diagonalize ký số là $(1, 2)$. Dạng đối có ký số $(2, 1)$ và giá trị $-1$, nên mặt này là một hyperboloid hai tầng.
+4. Theo @exr:form-diagonalize ký số là $(1, 2)$. Dạng đối có ký số $(2, 1)$ và giá trị $-1$, nên mặt này là một hypeboloid hai tầng.
 :::
 
 ::: solution exr:form-mixed-hessian

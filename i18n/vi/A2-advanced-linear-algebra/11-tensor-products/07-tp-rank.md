@@ -60,7 +60,7 @@ Nghiệm là $T(n) = 7 n^{\log_2 7} - 6 n^2$. Vì $\log_2 7 \approx 2.807$, đâ
 Số phép tính không phải là thời gian. @fig:tp-strassen-speed cho thấy thời gian của hai hàm Go trên một lõi, với ngưỡng 64. Phép nhân Strassen nhanh hơn từ $n = 1536$, và tại $n = 2048$ nó nhanh hơn 1.51 lần, trong khi số phép nhân dự đoán $(8/7)^5 \approx 1.95$. Mỗi phép cộng khối trong `Strassen` cấp phát một ma trận mới, còn các thư viện dùng phương pháp này thực hiện các phép cộng tại chỗ.
 
 ::: figure fig:tp-strassen-speed {fig=a2-tp-strassen-speed width=1}
-Thời gian của phép nhân phổ thông `Plain` và của `Strassen` với ngưỡng 64, từ các kiểm thử của `examples/A2/strassen`, trên một lõi của một máy chủ AMD EPYC với Go 1.26. (a) Hai thời gian tính bằng giây theo $n$, cả hai trên thang logarit. (b) Thời gian của `Plain` chia cho thời gian của `Strassen`: phép nhân Strassen nhanh hơn ở phía trên đường 1, và nó cắt đường này giữa $n = 1024$ và $n = 1536$.
+Thời gian của phép nhân phổ thông `Plain` và của `Strassen` với ngưỡng 64, từ các kiểm thử của `examples/A2/strassen`, trên một lõi của một máy chủ AMD EPYC với Go 1.26. (a) Hai thời gian tính bằng giây theo $n$, cả hai trên thang lôgarit. (b) Thời gian của `Plain` chia cho thời gian của `Strassen`: phép nhân Strassen nhanh hơn ở phía trên đường 1, và nó cắt đường này giữa $n = 1024$ và $n = 1536$.
 :::
 
 ## Số mũ của phép nhân ma trận

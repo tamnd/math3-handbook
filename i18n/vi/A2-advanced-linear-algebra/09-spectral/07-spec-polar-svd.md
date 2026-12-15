@@ -100,7 +100,7 @@ for done := false; !done; {
 Các phép thử kiểm tra @ex:spec-polar-shear, các ma trận ngẫu nhiên tới cấp 20, và lỗi báo cho một ma trận suy biến. @fig:spec-newton cho thấy sai số ở mỗi bước.
 
 ::: figure fig:spec-newton {fig=a2-spec-newton width=0.95}
-Sai số $\lVert X_k - U \rVert_F$ của phép lặp Newton @eq:spec-newton, trên thang logarit. Tô màu: phép trượt của @ex:spec-polar-shear. Màu đen, nét đứt: một ma trận phức ngẫu nhiên cấp 6. Màu xám: một ma trận cấp 6 có các giá trị kỳ dị từ 1 giảm xuống $10^{-4}$. Bước đầu tiên của nó tạo ra giá trị kỳ dị lớn $10^4/2$, và các bước tiếp theo chỉ chia đôi giá trị đó, cho tới khi giai đoạn nhanh bắt đầu.
+Sai số $\lVert X_k - U \rVert_F$ của phép lặp Newton @eq:spec-newton, trên thang lôgarit. Tô màu: phép trượt của @ex:spec-polar-shear. Màu đen, nét đứt: một ma trận phức ngẫu nhiên cấp 6. Màu xám: một ma trận cấp 6 có các giá trị kỳ dị từ 1 giảm xuống $10^{-4}$. Bước đầu tiên của nó tạo ra giá trị kỳ dị lớn $10^4/2$, và các bước tiếp theo chỉ chia đôi giá trị đó, cho tới khi giai đoạn nhanh bắt đầu.
 :::
 
 Sự khởi đầu chậm của đường màu xám có cách chữa. Higham nhân $X_k$ với một vô hướng trước mỗi bước, sao cho giá trị kỳ dị lớn nhất và nhỏ nhất của nó cùng tiến về 1. Với cách chuẩn hóa này, sự khởi đầu chậm gần như biến mất.

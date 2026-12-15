@@ -57,7 +57,7 @@ Hàm Go `Inertia` chạy @alg:form-inertia trên $\mathbb{Q}$ và đếm dấu c
 Cách thứ ba dùng các định thức con chính góc $D_k = \det A_k$ của các khối $k \times k$ ở góc trên bên trái. Nếu mọi $D_k \neq 0$, không cần sửa, các phần tử trụ là $d_k = D_k/D_{k-1}$ với $D_0 = 1$, và $n_-$ là số lần đổi dấu trong dãy $1, D_1, \dots, D_n$ (@exr:form-jacobi-minors). Khi mọi $D_k > 0$, đây là phép kiểm tra ma trận xác định dương của A1 (@thm:positive-definite-tests). Với $A = \begin{pmatrix} a & 1 \\ 1 & c \end{pmatrix}$ các định thức con là $a$ và $ac - 1$, và @fig:form-signature-regions vẽ ba miền mà chúng cho.
 
 ::: figure fig:form-signature-regions {fig=a2-form-signature-regions width=0.6}
-Ký số của $ax^2 + 2xy + cy^2$, với ma trận $\begin{pmatrix} a & 1 \\ 1 & c \end{pmatrix}$, như một hàm của $a$ và $c$. Tô màu: $(2, 0)$, xác định dương. Màu xám đậm: $(0, 2)$, xác định âm. Màu trắng: $(1, 1)$. Trên hyperbol $ac = 1$ (màu đen) dạng suy biến, với ký số $(1, 0)$ trên nhánh phải và $(0, 1)$ trên nhánh trái.
+Ký số của $ax^2 + 2xy + cy^2$, với ma trận $\begin{pmatrix} a & 1 \\ 1 & c \end{pmatrix}$, như một hàm của $a$ và $c$. Tô màu: $(2, 0)$, xác định dương. Màu xám đậm: $(0, 2)$, xác định âm. Màu trắng: $(1, 1)$. Trên hypebol $ac = 1$ (màu đen) dạng suy biến, với ký số $(1, 0)$ trên nhánh phải và $(0, 1)$ trên nhánh trái.
 :::
 
 @fig:form-signature-regions cho thấy ký số không đổi trên các miền ma trận và chỉ thay đổi ở nơi định thức bằng không. Những thay đổi nhỏ ở các phần tử của một dạng không suy biến không làm thay đổi ký số của nó (@exr:form-signature-stable).
