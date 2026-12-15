@@ -1,14 +1,14 @@
 ---
 title: Dạng chính tắc hữu tỉ
 source: content/A2-advanced-linear-algebra/07-rational-form/05-rcf-rational-form.md
-source_hash: "af2b40ee"
+source_hash: "e1d2fcfd"
 translator: agent
 reviewed_by: ""
 ---
 
 Bây giờ ta chứng minh rằng các nhân tử bất biến quyết định sự đồng dạng. Chứng minh đọc môđun $V_A$ từ ma trận $xI - A$. Không gian $F[x]^n$ gồm các cột $n$ đa thức là một môđun trên $F[x]$, với tích của một đa thức và một cột được tính theo từng phần tử. Nó là một không gian vectơ trên $F$ có số chiều vô hạn, với cơ sở $x^k e_i$.
 
-::: lemma lem:rcf-presentation (Một biểu diễn của V_A)
+::: lemma lem:rcf-presentation (Một biểu diễn của $V_A$)
 Cho $A$ là ma trận cỡ $n \times n$ trên $F$, và định nghĩa $\varphi: F[x]^n \to F^n$ bởi
 $$ \varphi(f_1, \dots, f_n) = f_1(A) e_1 + \dots + f_n(A) e_n . $$
 Khi đó $\varphi$ tuyến tính và toàn ánh, $\varphi(x f) = A \varphi(f)$, và hạt nhân của $\varphi$ là $(xI - A) F[x]^n$, tập các cột $(xI - A) g$ với $g$ trong $F[x]^n$. Vậy $V_A$ đẳng cấu, như một môđun, với thương $F[x]^n / (xI - A) F[x]^n$.

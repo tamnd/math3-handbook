@@ -32,7 +32,7 @@ $$ p^{0 + 1 + \dots + (n - 1)} = p^{n(n-1)/2} . $$
 Một ma trận $n \times n$ là tam giác đơn vị trên khi các phần tử phía dưới đường chéo của nó bằng 0 và các phần tử trên đường chéo bằng 1. **Nhóm tam giác đơn vị** $U_n(\mathbb{F})$ là tập các ma trận tam giác đơn vị trên cỡ $n \times n$ trên một trường $\mathbb{F}$, với phép nhân ma trận.
 :::
 
-::: proposition prop:syl-unitriangular (Một nhóm con Sylow của GL_n)
+::: proposition prop:syl-unitriangular (Một nhóm con Sylow của $\mathrm{GL}_n$)
 $U_n(\mathbb{F})$ là một nhóm con của $\mathrm{GL}_n(\mathbb{F})$. Trên $\mathbb{F}_p$, nó có $p^{n(n-1)/2}$ phần tử, nên nó là một $p$-nhóm con Sylow của $\mathrm{GL}_n(\mathbb{F}_p)$.
 :::
 

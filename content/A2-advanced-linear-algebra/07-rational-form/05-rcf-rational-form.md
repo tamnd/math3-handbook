@@ -4,7 +4,7 @@ title: The rational canonical form
 
 We now prove that the invariant factors decide similarity. The proof reads the module $V_A$ from the matrix $xI - A$. The space $F[x]^n$ of columns of $n$ polynomials is a module over $F[x]$, with a polynomial times a column computed entry by entry. It is a vector space over $F$ of infinite dimension, with the basis $x^k e_i$.
 
-::: lemma lem:rcf-presentation (A presentation of V_A)
+::: lemma lem:rcf-presentation (A presentation of $V_A$)
 Let $A$ be $n \times n$ over $F$, and define $\varphi: F[x]^n \to F^n$ by
 $$ \varphi(f_1, \dots, f_n) = f_1(A) e_1 + \dots + f_n(A) e_n . $$
 Then $\varphi$ is linear and onto, $\varphi(x f) = A \varphi(f)$, and the kernel of $\varphi$ is $(xI - A) F[x]^n$, the set of the columns $(xI - A) g$ with $g$ in $F[x]^n$. So $V_A$ is isomorphic, as a module, to the quotient $F[x]^n / (xI - A) F[x]^n$.
