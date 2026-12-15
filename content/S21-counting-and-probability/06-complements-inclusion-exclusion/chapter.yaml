@@ -1,0 +1,5 @@
+title: "Count what you do not want: complements and inclusion-exclusion"
+budget: 22
+concepts: [complementary-counting, venn-diagram, count-union, count-intersection, inclusion-exclusion-school, derangement-school]
+figures: [s21-inx-opening, s21-inx-complement, s21-inx-aces, s21-inx-two, s21-inx-three, s21-inx-ratio]
+sources: [montmort1713, oconnor2015mo, venn1880, miller2026v, patrick2007, feller1968, graham1994, engel1998]
