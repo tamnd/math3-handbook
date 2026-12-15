@@ -59,6 +59,10 @@ Why is it enough to check the longest length? If $c$ is the longest of $a$, $b$,
 Two sides of a triangle are 4 cm and 9 cm. By @cor:iso-difference, the third side $x$ satisfies $9 - 4 < x < 9 + 4$, that is $5 < x < 13$. If the triangle is also isosceles, $x$ is 4 or 9, and only $x = 9$ is between 5 and 13. So the third side is 9 cm.
 :::
 
+::: example ex:iso-road-crossing (A path across a road)
+Two villages $A$ and $B$ lie on different sides of a straight road $\ell$. A path goes from $A$ to a point $X$ of the road and then on to $B$. Which $X$ makes the path $AX + XB$ shortest? By Axiom 3 (b) the segment $AB$ meets $\ell$ at a point $X_0$, and $AX_0 + X_0B = AB$. For any other point $X$ of $\ell$, the points $A$, $X$, $B$ are not collinear, since the line $AB$ meets $\ell$ only at $X_0$. So $AX + XB > AB$ by the triangle inequality. The best point is $X_0$, where the straight segment $AB$ crosses the road. When $A$ and $B$ are on the same side of $\ell$ the question is harder; @exr:iso-heron-reflection solves it.
+:::
+
 ::: pitfall pit:iso-straight-line-proof (A proof that the straight line is shortest)
 "The segment $AC$ is the shortest path from $A$ to $C$, so $AB + BC > AC$." This argument uses what it must prove. The statement that a straight segment is shorter than a path with a corner is the triangle inequality. A proof must reach it from the axioms, as above.
 :::

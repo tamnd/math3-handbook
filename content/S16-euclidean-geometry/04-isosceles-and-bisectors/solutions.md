@@ -77,16 +77,18 @@ By @cor:iso-difference, $9 < x < 21$, so $x$ is one of the 11 numbers from 10 to
 (a) True: two angles are equal (@thm:iso-converse). (b) True: $AB$ is opposite $\angle C$ and $AC$ is opposite $\angle B$ (@thm:iso-larger-side). (c) True, by @cor:iso-longest-side. (d) False: the largest angle is opposite the longest side, 5.
 :::
 
-::: solution exr:iso-apex-bisector
-Let $X$ be on the ray opposite to $AB$, so that $\angle XAC$ is the exterior angle at $A$, and let $AY$ be its bisector. By @cor:pll-exterior-angle, $\angle XAC = \angle B + \angle C = 2\angle C$, so $\angle YAC = \angle C$. These are alternate angles for the lines $AY$ and $BC$ cut by $AC$, so $AY \parallel BC$ (@thm:pll-alternate-parallel).
+::: solution exr:iso-distance-numbers
+(a) No: every segment from $P$ to $\ell$ is at least 6 cm long (@thm:iso-shortest). For 6 cm, one point, the foot $F$. For 10 cm, two points, one on each side of $F$ (@ex:iso-rhs-use shows that they are equally far from $F$).
 
-Conversely, let $AY \parallel BC$. Then $\angle YAC = \angle C$ (alternate angles) and $\angle XAY = \angle B$ (corresponding angles), by @thm:pll-parallel-alternate. Since $\angle XAY = \angle YAC$, we get $\angle B = \angle C$, and $AB = AC$ by @thm:iso-converse.
+(b) $FQ = \sqrt{10^2 - 6^2} = 8$ cm.
+:::
+
+::: solution exr:iso-apex-bisector
+Let $X$ be on the ray opposite to $AB$, so that $\angle XAC$ is the exterior angle at $A$, and let $AY$ be its bisector, with $AY \parallel BC$. Then $\angle YAC = \angle C$ (alternate angles) and $\angle XAY = \angle B$ (corresponding angles), by @thm:pll-parallel-alternate. Since $\angle XAY = \angle YAC$, we get $\angle B = \angle C$, and $AB = AC$ by @thm:iso-converse.
 :::
 
 ::: solution exr:iso-equal-altitudes
-(a) Compare $\triangle BEC$ and $\triangle CFB$. They have right angles at $E$ and $F$ and the common side $BC$ opposite the right angles. Since $E$ is on the segment $AC$ and $F$ on $AB$, $\angle ECB = \angle ACB$ and $\angle FBC = \angle ABC$, and these are equal by @thm:cgr-base-angles. By AAS (@thm:pll-aas), $\triangle BEC \cong \triangle CFB$, so $BE = CF$.
-
-(b) The same two triangles have right angles at $E$ and $F$, the common hypotenuse $BC$, and $BE = CF$. By @thm:iso-rhs, with $B \leftrightarrow C$, $E \leftrightarrow F$, $C \leftrightarrow B$, they are congruent. So $\angle ECB = \angle FBC$, that is $\angle C = \angle B$, and $AB = AC$ by @thm:iso-converse.
+The triangles $BEC$ and $CFB$ have right angles at $E$ and $F$, the common hypotenuse $BC$, and $BE = CF$. By @thm:iso-rhs, with $B \leftrightarrow C$, $E \leftrightarrow F$, $C \leftrightarrow B$, they are congruent. So $\angle ECB = \angle FBC$. Since $E$ is on the segment $AC$ and $F$ on $AB$, this says $\angle C = \angle B$, and $AB = AC$ by @thm:iso-converse.
 :::
 
 ::: solution exr:iso-converse-alt
@@ -109,6 +111,10 @@ In the triangles $OAB$, $OBC$, $OCD$ and $ODA$, the triangle inequality gives $A
 In the triangles $ABC$, $ACD$, $ABD$ and $BCD$: $AC < AB + BC$, $AC < CD + DA$, $BD < AB + DA$ and $BD < BC + CD$. Adding, $2(AC + BD) < 2p$.
 :::
 
+::: solution exr:iso-half-perimeter
+The triangle inequality in the triangles $PAB$, $PBC$ and $PCA$ gives $PA + PB > AB$, $PB + PC > BC$ and $PC + PA > CA$. Adding, $2(PA + PB + PC) > AB + BC + CA$.
+:::
+
 ::: solution exr:iso-three-villages
 Assume that two points $P \ne Q$ are each equally far from $A$, $B$ and $C$. By @cor:iso-two-points, the line $PQ$ is the perpendicular bisector of $AB$ and also of $BC$. So the lines $AB$ and $BC$ are both perpendicular to $PQ$, and both pass through $B$. By @thm:pll-perpendicular-exists there is only one such line, so $A$, $B$ and $C$ are on one line. This contradicts the data.
 :::
@@ -119,6 +125,20 @@ The first sentence takes $m$ through $P$. That is what we want to prove, so the 
 
 ::: solution exr:iso-feet-on-arms
 Since $P$ is in the interior, $\angle AOP < \angle AOB \le 90^\circ$ by Axiom 4 (c). If $F = O$, then $\angle AOP = 90^\circ$, which is false. If $F$ is on the ray opposite to $OA$, then $\angle POF = 180^\circ - \angle AOP > 90^\circ$, and $\triangle POF$ has a right angle at $F$ and an obtuse angle at $O$, against @thm:pll-angle-sum. So $F$ lies on the ray $OA$ and $F \ne O$.
+:::
+
+::: hint exr:iso-two-lines-locus
+Let $F$ and $G$ be the feet on $\ell_1$ and $\ell_2$. First show that $F \ne O$ and $G \ne O$ when $PF = PG$. Then use RHS in the triangles $OFP$ and $OGP$.
+:::
+
+::: solution exr:iso-two-lines-locus
+Let $F$ and $G$ be the feet of the perpendiculars from $P$ to $\ell_1$ and $\ell_2$.
+
+Let the line $OP$ bisect one of the four angles. The line $OP$ is made of two opposite rays. If one of them bisects an angle, the other bisects the vertically opposite angle, by @thm:prf-vertical-angles. So the ray $OP$ bisects one of the four angles, and @thm:iso-angle-bisector (a) gives $PF = PG$.
+
+Conversely, let $PF = PG$. The point $P$ is on neither line: if $P$ were on $\ell_1$, then $PF = 0 = PG$ and $P$ would be on both lines, so $P = O$. So $P$ is in the interior of one of the four angles. Let $r_1$ on $\ell_1$ and $r_2$ on $\ell_2$ be its arms, let $\theta$ be its size, and let $a$ be the angle between $r_1$ and the ray $OP$. By Axiom 4 (c), the angle between the ray $OP$ and $r_2$ is $\theta - a$. If $F$ is on $r_1$, then $\angle FOP = a$; if $F$ is on the opposite ray, then $\angle FOP = 180^\circ - a$ (a linear pair). In the same way, $\angle GOP$ is $\theta - a$ or $180^\circ - \theta + a$.
+
+The feet differ from $O$: if $F = O$, then $PG = PF = PO$, so $G = O$ by @thm:iso-shortest, and both lines are perpendicular to $OP$ at $O$, against @thm:prf-perpendicular-unique. So the right triangles $OFP$ and $OGP$ exist. They have the common hypotenuse $OP$ and $PF = PG$, so they are congruent by @thm:iso-rhs, and $\angle FOP = \angle GOP$. Of the four cases, two give $\theta = 180^\circ$, which is false. The other two give $a = \theta - a$ and $180^\circ - a = 180^\circ - \theta + a$. Both say $\theta = 2a$, so the ray $OP$ bisects the angle between $r_1$ and $r_2$.
 :::
 
 ::: hint exr:iso-inside-point

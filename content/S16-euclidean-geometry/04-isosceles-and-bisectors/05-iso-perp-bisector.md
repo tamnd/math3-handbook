@@ -23,7 +23,7 @@ Let $A \ne B$ be points. A point $P$ satisfies $PA = PB$ exactly when $P$ lies o
 ::: proof
 Let $m$ be the perpendicular bisector and $M$ the midpoint of $AB$, as in @fig:iso-perp-bisector.
 
-*Points of $m$ are equally far from $A$ and $B$.* Let $P$ be on $m$. If $P = M$, then $PA = PB$ by the definition of the midpoint. If $P \ne M$:
+*Points of $m$ are equally far from $A$ and $B$.* Let $P$ be on $m$. If $P = M$, then $PA = PB$ by the definition of the midpoint. If $P \ne M$, this is @exr:cgr-perp-midpoint:
 
 | Statement | Reason |
 | --- | --- |
@@ -65,6 +65,10 @@ A kite $ABCD$ has $AB = AD$ and $CB = CD$, with $A \ne C$. By @cor:iso-two-point
 
 ::: example ex:iso-station (The station between two towns)
 Two towns $A$ and $B$ lie on the same side of a straight railway $r$. Where should the station $S$ be built on $r$ so that $SA = SB$? By @thm:iso-perp-bisector, $S$ must lie on the perpendicular bisector $m$ of $AB$, and also on $r$. So $S$ is the point where $m$ meets $r$. If $m$ is not parallel to $r$, there is exactly one such point (@thm:prf-lines-meet-once). If $m$ is parallel to $r$, which happens when $AB$ is perpendicular to $r$, there is no such station. This answers the opening question.
+:::
+
+::: example ex:iso-two-loci (A point that satisfies two conditions)
+Find the points $P$ that are equally far from $A$ and $B$, and also equally far from $B$ and $C$, where $A$, $B$, $C$ are not collinear. By @thm:iso-perp-bisector, the first condition puts $P$ on the perpendicular bisector $m_1$ of $AB$, and the second puts $P$ on the perpendicular bisector $m_2$ of $BC$. So the answer is the set of common points of $m_1$ and $m_2$: one point if they cross, and no point if they are parallel. Two loci together often give a single point in this way.
 :::
 
 ::: pitfall pit:iso-one-direction (Proving only one direction)

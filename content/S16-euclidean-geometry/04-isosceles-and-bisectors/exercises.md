@@ -50,16 +50,20 @@ True or false? Give a reason or a counterexample.
 (d) In a triangle with sides 3, 4 and 5, the largest angle is opposite the side 4.
 :::
 
+::: exercise exr:iso-distance-numbers {level=1}
+A point $P$ is 6 cm from a line $\ell$, and $F$ is the foot of the perpendicular from $P$.
+
+(a) Is there a point $Q$ of $\ell$ with $PQ = 5$ cm? With $PQ = 6$ cm? With $PQ = 10$ cm? How many?
+
+(b) For $PQ = 10$ cm, find $FQ$ with Pythagoras' theorem from S12.
+:::
+
 ::: exercise exr:iso-apex-bisector {level=2}
-In $\triangle ABC$, $AB = AC$. Prove that the bisector of the exterior angle at $A$ is parallel to $BC$. Conversely, prove that if the bisector of an exterior angle of a triangle is parallel to the opposite side, then the triangle is isosceles.
+In @exr:pll-isosceles-parallel, the line through the apex of an isosceles triangle parallel to the base bisects the exterior angle at the apex. Prove a converse: in $\triangle ABC$, if the bisector of the exterior angle at $A$ is parallel to $BC$, then $AB = AC$.
 :::
 
 ::: exercise exr:iso-equal-altitudes {level=2}
-Let $ABC$ be a triangle with three acute angles, and let $E$ and $F$ be the feet of the perpendiculars from $B$ to $AC$ and from $C$ to $AB$. You may use that $E$ is between $A$ and $C$, and $F$ is between $A$ and $B$.
-
-(a) Prove that if $AB = AC$, then $BE = CF$.
-
-(b) Prove that if $BE = CF$, then $AB = AC$.
+Let $ABC$ be a triangle with three acute angles, and let $E$ and $F$ be the feet of the perpendiculars from $B$ to $AC$ and from $C$ to $AB$. You may use that $E$ is between $A$ and $C$, and $F$ is between $A$ and $B$. In @ex:pll-equal-altitudes we proved that $AB = AC$ gives $BE = CF$. Prove the converse: if $BE = CF$, then $AB = AC$.
 :::
 
 ::: exercise exr:iso-converse-alt {level=2}
@@ -78,6 +82,10 @@ In $\triangle ABC$, $AB > AC$, and $D$ is a point between $B$ and $C$. Prove tha
 In the convex quadrilateral $ABCD$ the diagonals $AC$ and $BD$ meet at a point $O$ between $A$ and $C$ and between $B$ and $D$. Let $p = AB + BC + CD + DA$ be the perimeter. Prove that $\frac{p}{2} < AC + BD < p$.
 :::
 
+::: exercise exr:iso-half-perimeter {level=2}
+Let $P$ be a point in the interior of $\triangle ABC$. Prove that $PA + PB + PC$ is more than half the perimeter $AB + BC + CA$.
+:::
+
 ::: exercise exr:iso-three-villages {level=2}
 Three villages $A$, $B$ and $C$ are not on one line. Prove that there is at most one point that is equally far from all three. (Chapter 9 shows that there is one.)
 :::
@@ -88,6 +96,10 @@ Find the error in this proof that a point $P$ with $PA = PB$ lies on the perpend
 
 ::: exercise exr:iso-feet-on-arms {level=2}
 Let $\angle AOB \le 90^\circ$, and let $P$ be a point in the interior of $\angle AOB$. Prove that the foot $F$ of the perpendicular from $P$ to the line $OA$ lies on the ray $OA$ and differs from $O$.
+:::
+
+::: exercise exr:iso-two-lines-locus {level=3}
+Two lines $\ell_1$ and $\ell_2$ cross at $O$. Prove that a point $P \ne O$ is equally far from $\ell_1$ and $\ell_2$ exactly when the line $OP$ bisects one of the four angles that the two lines make at $O$.
 :::
 
 ::: exercise exr:iso-inside-point {level=3 source=heath1908}

@@ -4,7 +4,7 @@ title: The shortest way to a line
 
 You stand in a field at a point $P$, and a straight road $\ell$ runs past. Which way is the shortest to the road? Everyone walks at right angles to the road. This section proves that this choice is right, and it uses the result to define the distance from a point to a line. Then it proves a test of congruence for right triangles that we need in the rest of the chapter.
 
-By @thm:pll-perpendicular-exists, for a point $P$ and a line $\ell$ there is exactly one line through $P$ perpendicular to $\ell$.
+For a point $P$ and a line $\ell$ there is exactly one line through $P$ perpendicular to $\ell$: by @thm:pll-perpendicular-exists when $P$ is not on $\ell$, and by @thm:prf-perpendicular-unique when it is.
 
 ::: definition def:iso-foot (Foot of the perpendicular)
 Let $P$ be a point not on the line $\ell$. The perpendicular to $\ell$ through $P$ meets $\ell$ at a point $F$, the **foot of the perpendicular** from $P$ to $\ell$. If $P$ is on $\ell$, its foot is $P$ itself.
@@ -34,9 +34,13 @@ The **distance to a line** $\ell$ from a point $P$ is the length $PF$, where $F$
 A house $P$ is 120 m from a straight road, measured along the perpendicular $PF$. A path from $P$ to the point $Q$ of the road 50 m from $F$ is longer than 120 m, by @thm:iso-shortest. By Pythagoras' theorem (S12) it is $\sqrt{120^2 + 50^2} = 130$ m. Chapter 7 proves Pythagoras' theorem from our axioms; here we need only that it is longer.
 :::
 
+::: pitfall pit:iso-slanted-distance (Measuring along a slanted segment)
+The distance from a point to a line is measured along the perpendicular. A student who measures the distance from $P$ to $\ell$ along a slanted segment $PQ$ gets a number that is too large, by @thm:iso-shortest. In the same way, the distance between two parallel lines is measured along a common perpendicular. The height of a triangle is measured along the perpendicular from a vertex to the line of the opposite side, not along a side.
+:::
+
 ## Right triangles with equal hypotenuses
 
-Two sides and an angle that is not between them do not always decide a triangle: SSA is not a test of congruence, as the remark at the end of this section shows. There is one important exception. When the angle is a right angle, the side opposite it is the hypotenuse, and the data decide the triangle.
+Two sides and an angle that is not between them do not always decide a triangle: SSA is not a test of congruence (@pit:cgr-ssa). There is one important exception. When the angle is a right angle, the side opposite it is the hypotenuse, and the data decide the triangle.
 
 ::: theorem thm:iso-rhs (Right angle, hypotenuse, side)
 Let $ABC$ and $DEF$ be triangles with right angles at $C$ and $F$. If $AB = DE$ and $AC = DF$, then $\triangle ABC \cong \triangle DEF$, with $A \leftrightarrow D$, $B \leftrightarrow E$, $C \leftrightarrow F$.
@@ -65,10 +69,6 @@ Row 5 uses AAS from Chapter 3: two angles, $\angle G$ and the right angle, and t
 
 ::: example ex:iso-rhs-use (Equal distances from a point)
 Two points $F$ and $G$ of the line $\ell$ are at the same distance from a point $P$ not on $\ell$: $PF = PG$. Let $H$ be the foot of the perpendicular from $P$. Then $\triangle PHF$ and $\triangle PHG$ have right angles at $H$, equal hypotenuses $PF = PG$, and the common side $PH$. By @thm:iso-rhs they are congruent, so $HF = HG$. The foot of the perpendicular is the midpoint of $FG$.
-:::
-
-::: remark rem:iso-ssa (Why SSA fails)
-Take $\triangle ABC$ with an obtuse angle at $C$, and let $H$ be the foot of the perpendicular from $B$ to the line $AC$. The foot $H$ lies beyond $C$, so $C$ is between $A$ and $H$: otherwise $\triangle BCH$ would have a right angle and an obtuse angle. Choose $C'$ on the ray opposite to $HC$ with $HC' = HC$. By SAS, $\triangle BHC \cong \triangle BHC'$, so $BC' = BC$. Now $\triangle ABC$ and $\triangle ABC'$ have $AB$ in common, $BC = BC'$ and the same angle at $A$, but $AC < AC'$. They are not congruent. In RHS this cannot happen: if the angle at $C$ were a right angle, then $C = H$ and there would be no second point $C'$.
 :::
 
 ::: check chk:iso-shortest

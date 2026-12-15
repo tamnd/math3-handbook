@@ -55,7 +55,7 @@ Let $AB = AC$, and let $M$ be the midpoint of $BC$. Then the line $AM$ bisects $
 :::
 
 ::: proof
-The triangles $ABM$ and $ACM$ have $AB = AC$ (given), $BM = CM$ (the midpoint) and the common side $AM$. So $\triangle ABM \cong \triangle ACM$ by SSS (@thm:cgr-sss), with $A \leftrightarrow A$, $B \leftrightarrow C$, $M \leftrightarrow M$. The matching angles give $\angle BAM = \angle CAM$, so $AM$ bisects $\angle BAC$, and $\angle AMB = \angle AMC$. The last two angles form a linear pair, so they add up to $180^\circ$ and each is $90^\circ$. So $AM$ is perpendicular to $BC$ at its midpoint. Each of the four lines is unique: the bisector by @exr:prf-bisector-unique, the median by Axiom 1, the altitude by @thm:pll-perpendicular-exists and the perpendicular bisector by @thm:prf-perpendicular-unique. The line $AM$ has all four properties, so it is all four lines.
+The first sentence is @cor:cgr-isosceles-half, proved in Chapter 2 with SSS. So $AM$ bisects $\angle BAC$ and is perpendicular to $BC$ at its midpoint. Each of the four lines is unique: the bisector by @exr:prf-bisector-unique, the median by Axiom 1, the altitude by @thm:pll-perpendicular-exists and the perpendicular bisector by @thm:prf-perpendicular-unique. The line $AM$ has all four properties, so it is all four lines.
 :::
 
 ::: example ex:iso-angles (Angles of isosceles triangles)

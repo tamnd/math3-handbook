@@ -51,6 +51,18 @@ If we measure distances to the whole lines $OA$ and $OB$, not to the rays, the l
 Let $\angle AOB = 60^\circ$, and let $P$ be on its bisector with $OP = 10$ cm. By (a), the feet $F$ and $G$ are on the arms, and $PF = PG$. The triangle $OFP$ has angles $30^\circ$ at $O$, $90^\circ$ at $F$ and so $60^\circ$ at $P$. It is half of an equilateral triangle with side $OP$, as in @pit:iso-proportional, so $PF = \frac{1}{2} OP = 5$ cm. So $P$ is 5 cm from each arm.
 :::
 
+::: example ex:iso-bisector-two-column (A proof with the angle bisector theorem)
+In $\triangle ABC$, the bisector of $\angle A$ meets $BC$ at $D$, and $AB = AC$. Let $F$ and $G$ be the feet of the perpendiculars from $D$ to $AB$ and $AC$. We prove that $BF = CG$.
+
+| Statement | Reason |
+| --- | --- |
+| 1. $DF = DG$ | $D$ is on the bisector of $\angle A$: @thm:iso-angle-bisector (a) |
+| 2. $BD = CD$ | the bisector from the apex goes to the midpoint: @prop:iso-apex-line |
+| 3. $\angle DFB = \angle DGC = 90^\circ$ | $F$ and $G$ are feet of perpendiculars |
+| 4. $\triangle DFB \cong \triangle DGC$ | 1, 2, 3 and RHS (@thm:iso-rhs) |
+| 5. $BF = CG$ | 4 |
+:::
+
 ::: example ex:iso-incentre-preview (Three bisectors of a triangle)
 In $\triangle ABC$, let the bisectors of $\angle B$ and $\angle C$ meet at $I$. By (a), $I$ is equally far from the lines $BA$ and $BC$, and equally far from the lines $CB$ and $CA$. So $I$ is equally far from the lines $AB$ and $AC$. Chapter 9 checks the condition on the feet and concludes with (b) that $I$ also lies on the bisector of $\angle A$. The point $I$ is the centre of the circle that touches the three sides.
 :::

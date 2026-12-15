@@ -52,6 +52,19 @@ By @thm:pll-angle-sum, the three angles add up to $180^\circ$. If one angle is $
 (b) A triangle has the sides $AB = 5$, $BC = 7$ and $CA = 9$. The longest side $CA$ is opposite $B$, and the shortest side $AB$ is opposite $C$. So $\angle C < \angle A < \angle B$.
 :::
 
+::: example ex:iso-inside-base (A segment from the apex to the base)
+In $\triangle ABC$, $AB = AC$, and $D$ is a point between $B$ and $C$. We prove that $AD < AB$.
+
+| Statement | Reason |
+| --- | --- |
+| 1. $\angle ADB > \angle C$ | $\angle ADB$ is an exterior angle of $\triangle ADC$: @thm:pll-exterior-inequality |
+| 2. $\angle C = \angle B$ | $AB = AC$, and @thm:cgr-base-angles |
+| 3. $\angle ADB > \angle B$ | 1 and 2 |
+| 4. $AB > AD$ | 3, and @thm:iso-larger-side (b) in $\triangle ABD$ |
+
+So each segment from the apex to a point inside the base is shorter than the equal sides. @exr:iso-cevian-shorter asks for the same fact in any triangle.
+:::
+
 ::: pitfall pit:iso-proportional (Larger, but not in proportion)
 @thm:iso-larger-side compares sizes. It does not say that the sides are in proportion to the angles. Cut an equilateral triangle in half along the line from a vertex to the midpoint of the opposite side. Each half has the angles $30^\circ$, $60^\circ$ and $90^\circ$ (@cor:iso-equilateral and @prop:iso-apex-line). Its longest side is a side of the equilateral triangle, and its shortest side is half of one, so the longest side is twice the shortest. But the largest angle is three times the smallest. The theorem gives the order, and nothing more.
 :::
