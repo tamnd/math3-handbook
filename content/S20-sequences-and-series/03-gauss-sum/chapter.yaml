@@ -1,0 +1,5 @@
+title: "How did Gauss add 1 + 2 + ... + 100?"
+budget: 20
+concepts: [arithmetic-series, sum-of-first-terms]
+figures: [s20-gau-opening, s20-gau-pairs, s20-gau-rows, s20-gau-timeline, s20-gau-staircase, s20-gau-pinwheel, s20-gau-bars, s20-gau-balance, s20-gau-parabola, s20-gau-gnomons, s20-gau-falling, s20-gau-handshakes, s20-gau-logs]
+sources: [gelfand1993, rusczyk2008, abramson2021, hayes2006, sartorius1856, oconnor1996b]
