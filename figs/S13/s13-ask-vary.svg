@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="165.32pt" viewBox="0 0 377.67 165.32">
 <!-- figure s13-ask-vary from figs/S13/s13-ask-vary.py, function vary; fig:ask-vary -->
-<metadata id="m3-figure">{"name": "s13-ask-vary", "source": "figs/S13/s13-ask-vary.py", "function": "vary", "labels": ["fig:ask-vary"], "sha256": "ad9300ef28bf73daaa2cbaa8224d2db5f334ddf666e295703001d9003484a8d9", "alt": "Two dot plots of the answers of 20 pupils. (a) How many days are there in a week? All 20 dots stand in one column at 7. (b) How many minutes did you read yesterday? The dots spread from 0 to 90, with the most at 20."}</metadata>
+<metadata id="m3-figure">{"name": "s13-ask-vary", "source": "figs/S13/s13-ask-vary.py", "function": "vary", "labels": ["fig:ask-vary"], "sha256": "bb600edd068286b4b8572e6cbe9fb64495eb36cf1e4d58737cf28a835c3d9dce", "alt": "Two dot plots of the answers of 20 pupils. (a) How many days are there in a week? All 20 dots stand in one column at 7. (b) How many minutes did you read yesterday? The dots spread from 0 to 90, with the most at 20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

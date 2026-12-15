@@ -3555,6 +3555,56 @@
   prerequisites: [statistical-question]
 
 # S13 Chapter 2
+- id: dot-plot
+  term:
+    en: dot plot
+    vi: biểu đồ chấm
+  forms:
+    en: [dot plots]
+  home: S13/02-dot-plots-histograms/01-dph-dot-plots
+  prerequisites: [numerical-data, frequency]
+
+- id: symmetric-data
+  term:
+    en: symmetric data
+    vi: dữ liệu đối xứng
+  home: S13/02-dot-plots-histograms/02-dph-shape
+  prerequisites: [dot-plot]
+
+- id: skewed-data
+  term:
+    en: skewed data
+    vi: dữ liệu lệch
+  home: S13/02-dot-plots-histograms/02-dph-shape
+  prerequisites: [dot-plot]
+
+- id: class-interval
+  term:
+    en: class interval
+    vi: khoảng nhóm
+  forms:
+    en: [class intervals]
+  home: S13/02-dot-plots-histograms/03-dph-intervals
+  prerequisites: [numerical-data]
+
+- id: grouped-frequency-table
+  term:
+    en: grouped frequency table
+    vi: bảng tần số ghép nhóm
+  forms:
+    en: [grouped frequency tables]
+  home: S13/02-dot-plots-histograms/03-dph-intervals
+  prerequisites: [class-interval, frequency-table]
+
+- id: histogram
+  term:
+    en: histogram
+    vi: biểu đồ tần số ghép nhóm
+  forms:
+    en: [histograms]
+  home: S13/02-dot-plots-histograms/04-dph-histograms
+  prerequisites: [grouped-frequency-table, bar-graph]
+
 
 # S13 Chapter 3
 
