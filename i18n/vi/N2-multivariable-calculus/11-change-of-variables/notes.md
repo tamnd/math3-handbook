@@ -1,18 +1,18 @@
 ---
 title: Ghi chú
 source: content/N2-multivariable-calculus/11-change-of-variables/notes.md
-source_hash: "8d128d78"
+source_hash: "ba958c0e"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Euler đổi biến trong tích phân kép năm 1769, và Lagrange làm điều tương tự cho tích phân bội ba năm 1773, khi ông tính lực hút của một elipxoit. Mỗi người tự tìm ra thừa số cho trường hợp của mình bằng tính toán tay. Carl Gustav Jacob Jacobi nghiên cứu định thức của các đạo hàm riêng của $n$ hàm theo $n$ biến trong một bài báo dài năm 1841 [@jacobi1841]. Ông chứng minh các tính chất chính của nó, trong đó có quy tắc tích cho hai ánh xạ và sự kiện định thức bằng 0 khi các hàm phụ thuộc lẫn nhau, và ông viết ra công thức đổi biến trong một tích phân bội. Tên gọi Jacobian (định thức Jacobi) là do James Joseph Sylvester đặt.
+Euler đổi biến trong tích phân kép trong một bài báo năm 1769 [@euler1769], và ông tìm ra thừa số cho hai biến. Lagrange làm điều tương tự cho tích phân bội ba năm 1773, khi ông tính lực hút của một elipxoit trong tọa độ cầu [@lagrange1773]. Mỗi người tự tìm ra thừa số cho trường hợp của mình bằng tính toán tay [@katz1982]. Carl Gustav Jacob Jacobi nghiên cứu định thức của các đạo hàm riêng của $n$ hàm theo $n$ biến trong một bài báo dài năm 1841 [@jacobi1841]. Ông chứng minh các tính chất chính của nó, trong đó có quy tắc tích cho hai ánh xạ và sự kiện định thức bằng 0 khi các hàm phụ thuộc lẫn nhau. Ông cũng viết ra công thức đổi biến trong một tích phân bội. James Joseph Sylvester đặt cho định thức này tên gọi Jacobian (định thức Jacobi) trong một bài báo năm 1853 [@sylvester1853].
 
 Một chứng minh đúng cho mọi ánh xạ thuộc lớp $C^1$ có định thức khác 0 xuất hiện muộn hơn nhiều. Các chứng minh thông thường trong nửa đầu thế kỷ hai mươi dùng quy nạp theo số chiều và phân tích ánh xạ thành các ánh xạ đơn giản, mỗi ánh xạ chỉ thay đổi một tọa độ. Jacob Schwartz đưa ra một chứng minh trực tiếp ngắn năm 1954 [@schwartz1954]. Ông so sánh ảnh của một hình lập phương nhỏ với hình hộp bình hành của đạo hàm và dùng ánh xạ ngược cho bất đẳng thức chiều ngược lại, như trong @sec:cov-theorem.
 
-Giá trị $\int e^{-x^2} \, dx = \sqrt\pi$ được Laplace tìm ra năm 1774, và Gauss cũng tìm ra nó, còn chứng minh bằng tọa độ cực trong @prop:gaussian-integral-polar thường được gán cho Poisson. Ludwig Schläfli làm việc với các quả cầu và mặt cầu trong $n$ chiều vào khoảng năm 1852, vào thời mà ít nhà toán học xem hình học trong hơn ba chiều là nghiêm túc.
+Laplace tính giá trị $\int e^{-x^2} \, dx = \sqrt\pi$ trong một công trình năm 1774 về xác suất [@laplace1774], và Gauss dùng cùng tích phân đó năm 1809 cho luật sai số của ông [@gauss1809]. Chứng minh bằng tọa độ cực trong @prop:gaussian-integral-polar thường được gán cho Poisson. Ludwig Schläfli viết một hình học $n$ chiều từ năm 1850 đến năm 1852, với các đa diện đều nhiều chiều và với thể tích trên các mặt cầu [@schlafli1901]. Ít nhà toán học thời đó coi trọng hình học nhiều hơn ba chiều, và công trình này chỉ được in năm 1901, sau khi ông mất.
 
 ## Đi tiếp từ đây
 

@@ -1840,81 +1840,102 @@
 - id: vector-field
   term:
     en: vector field
+    vi: trường vectơ
   forms:
     en: [vector fields]
+    vi: [các trường vectơ]
   home: N2/12-line-integrals/01-li-fields
   prerequisites: [vector, open-set]
 - id: flow-line
   term:
     en: flow line
+    vi: đường dòng
   forms:
     en: [flow lines]
+    vi: [các đường dòng]
   home: N2/12-line-integrals/01-li-fields
   prerequisites: [vector-field, parametrized-curve, differential-equation]
 - id: piecewise-smooth-curve
   term:
     en: piecewise smooth curve
+    vi: đường cong trơn từng khúc
   forms:
     en: [piecewise smooth curves]
+    vi: [các đường cong trơn từng khúc]
   home: N2/12-line-integrals/02-li-integrals
   prerequisites: [parametrized-curve]
 - id: closed-curve
   term:
     en: closed curve
+    vi: đường cong đóng
   forms:
     en: [closed curves]
+    vi: [các đường cong đóng]
   home: N2/12-line-integrals/02-li-integrals
   prerequisites: [parametrized-curve]
 - id: line-integral
   term:
     en: line integral
+    vi: tích phân đường
   forms:
     en: [line integrals]
+    vi: [các tích phân đường]
   home: N2/12-line-integrals/02-li-integrals
   prerequisites: [piecewise-smooth-curve, vector-field, arc-length, dot-product, riemann-integral]
   mathlib: curveIntegral
 - id: gradient-theorem
   term:
     en: gradient theorem
+    vi: định lý gradient
   home: N2/12-line-integrals/04-li-gradient
   prerequisites: [line-integral, gradient]
 - id: conservative-field
   term:
     en: conservative field
+    vi: trường bảo toàn
   forms:
     en: [conservative fields]
+    vi: [các trường bảo toàn]
   home: N2/12-line-integrals/05-li-conservative
   prerequisites: [vector-field, gradient, line-integral]
 - id: potential-function
   term:
     en: potential function
+    vi: hàm thế
   forms:
     en: [potential functions]
+    vi: [các hàm thế]
   home: N2/12-line-integrals/05-li-conservative
   prerequisites: [conservative-field]
 - id: closed-field
   term:
     en: closed field
+    vi: trường đóng
   forms:
     en: [closed fields]
+    vi: [các trường đóng]
   home: N2/12-line-integrals/05-li-conservative
   prerequisites: [vector-field, partial-derivative]
 - id: star-shaped
   term:
     en: star-shaped
+    vi: hình sao
   home: N2/12-line-integrals/05-li-conservative
   prerequisites: [convex-set]
   mathlib: StarConvex
 - id: angle-field
   term:
     en: angle field
+    vi: trường góc
   home: N2/12-line-integrals/06-li-winding
   prerequisites: [closed-field, conservative-field]
 - id: winding-number
   term:
     en: winding number
+    vi: số vòng quấn
   forms:
     en: [winding numbers]
+    vi: [các số vòng quấn]
   home: N2/12-line-integrals/06-li-winding
   prerequisites: [angle-field, closed-curve, line-integral]
 # N2 Multivariable Calculus, Chapter 15

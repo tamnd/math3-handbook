@@ -2,8 +2,8 @@ title: Đổi biến
 budget: 29
 concepts: [diffeomorphism, jacobian-determinant, unit-ball-volume]
 figures: [n2-polar-area-element, n2-det-volume, n2-shear, n2-small-box-image, n2-gaussian-polar, n2-cylindrical-element, n2-spherical-element, n2-ball-volumes, n2-ellipse-area]
-sources: [jacobi1841, schwartz1954, spivak1965, munkres1991, lebl2023, mathlib2026]
+sources: [euler1769, lagrange1773, katz1982, jacobi1841, sylvester1853, schwartz1954, laplace1774, gauss1809, schlafli1901, spivak1965, munkres1991, lebl2023, mathlib2026]
 source: content/N2-multivariable-calculus/11-change-of-variables/chapter.yaml
-source_hash: "c4e9af3d"
+source_hash: "d32de650"
 translator: agent
 reviewed_by: ""
