@@ -1,5 +1,5 @@
 # The labels of figs/F1/f1-peano-chain.py in Vietnamese.
 'a Peano system': 'một hệ Peano'
 's(0) = s(3): s is not injective': 's(0) = s(3): s không đơn ánh'
-'0 = s(2): 0 is a successor': '0 = s(2): 0 là một số kế tiếp'
+'0 = s(2): 0 is a successor': '0 = s(2): 0 là một số liền sau'
 'an extra chain: induction fails': 'thêm một chuỗi: quy nạp sai'
