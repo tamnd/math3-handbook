@@ -2236,8 +2236,8 @@
     en: p-adic absolute value
     vi: giá trị tuyệt đối p-adic
   forms:
-    en: [p-adic valuation, p-adic distance]
-    vi: [định giá p-adic, khoảng cách p-adic]
+    en: [p-adic distance]
+    vi: [khoảng cách p-adic]
   home: N3/01-metric-spaces/05-ms-p-adic
   prerequisites: [prime, rational-number, metric-space]
   mathlib: padicNorm

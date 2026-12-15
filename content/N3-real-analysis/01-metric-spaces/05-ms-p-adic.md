@@ -8,7 +8,7 @@ On the line, two integers are close when their difference is small. Number theor
 
 Fix a prime $p$ (@def:prime). By the fundamental theorem of arithmetic (@thm:fundamental-theorem-arithmetic), each nonzero integer $n$ is $n = p^k m$ with an integer $k \ge 0$ and an integer $m$ not divisible by $p$. We write $v_p(n) = k$, the exponent of $p$ in $n$. For a nonzero rational number $x = a/b$ with integers $a$ and $b$, we put
 $$ v_p(x) = v_p(a) - v_p(b) . $$
-This does not depend on the choice of $a$ and $b$. If $a/b = c/d$, then $ad = bc$, so $v_p(a) + v_p(d) = v_p(b) + v_p(c)$ by the uniqueness of the factorization, and this is $v_p(a) - v_p(b) = v_p(c) - v_p(d)$. The integer $v_p(x)$ is the **p-adic valuation** of $x$: the exponent of $p$ in $x$, which is negative when $p$ divides the denominator.
+This does not depend on the choice of $a$ and $b$. If $a/b = c/d$, then $ad = bc$, so $v_p(a) + v_p(d) = v_p(b) + v_p(c)$ by the uniqueness of the factorization, and this is $v_p(a) - v_p(b) = v_p(c) - v_p(d)$. The integer $v_p(x)$ is the [p-adic valuation]{.idx} of $x$: the exponent of $p$ in $x$, which is negative when $p$ divides the denominator.
 
 ::: definition def:ms-p-adic (p-adic absolute value)
 The **p-adic absolute value** of a rational number $x$ is

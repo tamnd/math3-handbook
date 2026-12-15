@@ -1,7 +1,7 @@
 ---
 title: Khoảng cách p-adic
 source: content/N3-real-analysis/01-metric-spaces/05-ms-p-adic.md
-source_hash: "104298db"
+source_hash: "1f39f74b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Trên đường thẳng, hai số nguyên gần nhau khi hiệu của chúng nh�
 
 Cố định một số nguyên tố $p$ (@def:prime). Theo định lý cơ bản của số học (@thm:fundamental-theorem-arithmetic), mỗi số nguyên khác không $n$ viết được dưới dạng $n = p^k m$ với một số nguyên $k \ge 0$ và một số nguyên $m$ không chia hết cho $p$. Ta viết $v_p(n) = k$, số mũ của $p$ trong $n$. Với một số hữu tỉ khác không $x = a/b$ với các số nguyên $a$ và $b$, ta đặt
 $$ v_p(x) = v_p(a) - v_p(b) . $$
-Số này không phụ thuộc vào cách chọn $a$ và $b$. Nếu $a/b = c/d$ thì $ad = bc$, nên $v_p(a) + v_p(d) = v_p(b) + v_p(c)$ theo tính duy nhất của phân tích, và điều này chính là $v_p(a) - v_p(b) = v_p(c) - v_p(d)$. Số nguyên $v_p(x)$ là **định giá p-adic** của $x$: số mũ của $p$ trong $x$, số này âm khi $p$ chia hết mẫu số.
+Số này không phụ thuộc vào cách chọn $a$ và $b$. Nếu $a/b = c/d$ thì $ad = bc$, nên $v_p(a) + v_p(d) = v_p(b) + v_p(c)$ theo tính duy nhất của phân tích, và điều này chính là $v_p(a) - v_p(b) = v_p(c) - v_p(d)$. Số nguyên $v_p(x)$ là [định giá p-adic]{.idx} của $x$: số mũ của $p$ trong $x$, số này âm khi $p$ chia hết mẫu số.
 
 ::: definition def:ms-p-adic (Giá trị tuyệt đối p-adic)
 **Giá trị tuyệt đối p-adic** của một số hữu tỉ $x$ là
