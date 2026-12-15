@@ -1,7 +1,7 @@
 ---
 title: Các tính chất của tích phân
 source: content/N1-calculus/10-riemann-integral/05-ri-properties.md
-source_hash: "62781f25"
+source_hash: "c961fa6f"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $$ M - m = \sup \{ |f(x) - f(y)| : x, y \in J \} . $$
 
 ::: proof
 Với $x, y \in J$, cả $f(x)$ và $f(y)$ đều nằm trong $[m, M]$, nên $|f(x) - f(y)| \le M - m$. Ngược lại, cho $\eta > 0$. Theo @prop:reals-sup-approx, có các điểm $x, y \in J$ với $f(x) > M - \eta/2$ và $f(y) < m + \eta/2$, nên $|f(x) - f(y)| \ge f(x) - f(y) > M - m - \eta$. Vậy không có số nào nhỏ hơn $M - m$ là một cận trên, và $M - m$ là cận trên đúng.
+:::
+
+::: lean lem:ri-oscillation
 :::
 
 Vậy nếu $|g(x) - g(y)| \le |f(x) - f(y)|$ với mọi $x, y$ trong mỗi đoạn con, thì các độ chênh của $g$ không vượt quá các độ chênh của $f$, và $U(g, P) - L(g, P) \le U(f, P) - L(f, P)$ với mọi phân hoạch. Ta dùng điều này cho $g = |f|$.

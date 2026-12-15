@@ -63,6 +63,9 @@ and $U(f, P') \le U(f, P)$. For the infima, $m' \ge m_k$ and $m'' \ge m_k$ in th
 A general refinement adds finitely many points, one at a time. Each step keeps both inequalities, so by induction on the number of added points they hold for $P'$.
 :::
 
+::: lean lem:ri-refinement
+:::
+
 @fig:ri-refinement shows one step of the proof. On the piece $[1, 3]$ the supremum is taken at $1.5$, and the infimum at the end 3. The new point $2.2$ cuts off the part of the piece where the values are low, and it lifts the lower rectangle on the left part. On the right part it lowers the upper rectangle.
 
 ::: figure fig:ri-refinement {fig=n1-refinement width=1}

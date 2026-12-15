@@ -23,6 +23,9 @@ $$ f(s) \le \mu = \frac{1}{b - a} \int_a^b f \le f(t) . $$
 By the intermediate value theorem (@thm:intermediate-value) on the closed interval between $s$ and $t$, there is a point $c$ between them with $f(c) = \mu$. If $s = t$, take $c = s$. Then $\int_a^b f = \mu (b - a) = f(c)(b - a)$.
 :::
 
+::: lean prop:mean-value-integral
+:::
+
 ::: example ex:ri-mean-numbers (The numbers of the figure)
 For $f(x) = 1 + x - 0.3x^2$ on $[0, 3]$, linearity and the integrals $\int_0^3 1 \, dx = 3$, $\int_0^3 x \, dx = \tfrac92$ and $\int_0^3 x^2 \, dx = 9$ (@exr:ri-integral-x) give
 $$ \int_0^3 f = 3 + \frac92 - 0.3 \cdot 9 = 4.8 , \qquad \mu = 1.6 . $$

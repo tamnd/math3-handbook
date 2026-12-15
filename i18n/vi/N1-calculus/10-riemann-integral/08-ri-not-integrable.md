@@ -1,7 +1,7 @@
 ---
 title: Một hàm không có tích phân
 source: content/N1-calculus/10-riemann-integral/08-ri-not-integrable.md
-source_hash: "4c3a9ded"
+source_hash: "f0347414"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Trên mỗi khoảng $[a, b]$ với $a < b$, hàm Dirichlet có $L(D, P) = 0$ v�
 
 ::: proof
 Mỗi đoạn con $[x_{k-1}, x_k]$ của $P$ có độ rộng dương. Theo @thm:reals-rationals-dense, nó chứa một số hữu tỉ, nên $M_k = 1$. Nó cũng chứa một số vô tỉ: theo tính trù mật, có một số hữu tỉ $r$ với $x_{k-1} < r < x_k - \tfrac{\sqrt2}{n}$ khi $n$ đủ lớn, và khi đó $r + \sqrt2/n$ là số vô tỉ và nằm trong đoạn con. Vậy $m_k = 0$. Do đó $L(D, P) = 0$ và $U(D, P) = \sum \Delta x_k = b - a$ với mọi $P$, và cận trên đúng và cận dưới đúng trên mọi $P$ cũng là chính các số đó.
+:::
+
+::: lean prop:ri-dirichlet
 :::
 
 @fig:ri-dirichlet-not-integrable minh họa tình huống này. Không phân hoạch mịn hơn nào giúp được, vì mỗi đoạn con, dù ngắn đến đâu, đều chứa điểm của cả hai loại. Các tổng Riemann cũng cho thấy điều đó: điểm đánh dấu hữu tỉ cho tổng $b - a$, điểm đánh dấu vô tỉ cho tổng 0, và với mỗi phân hoạch đều có cả hai loại điểm đánh dấu.

@@ -14,6 +14,9 @@ On each interval $[a, b]$ with $a < b$, Dirichlet's function has $L(D, P) = 0$ a
 Each piece $[x_{k-1}, x_k]$ of $P$ has positive width. By @thm:reals-rationals-dense it contains a rational number, so $M_k = 1$. It also contains an irrational number: by density there is a rational $r$ with $x_{k-1} < r < x_k - \tfrac{\sqrt2}{n}$ for a large enough $n$, and then $r + \sqrt2/n$ is irrational and lies in the piece. So $m_k = 0$. Hence $L(D, P) = 0$ and $U(D, P) = \sum \Delta x_k = b - a$ for each $P$, and the supremum and the infimum over all $P$ are the same numbers.
 :::
 
+::: lean prop:ri-dirichlet
+:::
+
 @fig:ri-dirichlet-not-integrable shows the situation. No refinement helps, since each piece, however short, holds points of both kinds. The Riemann sums show the same thing: rational tags give the sum $b - a$, irrational tags give 0, and both kinds of tags exist for each partition.
 
 ::: figure fig:ri-dirichlet-not-integrable {fig=n1-dirichlet-not-integrable width=1}

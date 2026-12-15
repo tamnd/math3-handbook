@@ -13,6 +13,9 @@ $$ M - m = \sup \{ |f(x) - f(y)| : x, y \in J \} . $$
 For $x, y \in J$, both $f(x)$ and $f(y)$ lie in $[m, M]$, so $|f(x) - f(y)| \le M - m$. Conversely, let $\eta > 0$. By @prop:reals-sup-approx there are points $x, y \in J$ with $f(x) > M - \eta/2$ and $f(y) < m + \eta/2$, so $|f(x) - f(y)| \ge f(x) - f(y) > M - m - \eta$. So no number less than $M - m$ is an upper bound, and $M - m$ is the supremum.
 :::
 
+::: lean lem:ri-oscillation
+:::
+
 So if $|g(x) - g(y)| \le |f(x) - f(y)|$ for all $x, y$ in each piece, the gaps of $g$ are at most those of $f$, and $U(g, P) - L(g, P) \le U(f, P) - L(f, P)$ for each partition. We use this for $g = |f|$.
 
 ::: theorem thm:integral-properties (Properties of the integral)

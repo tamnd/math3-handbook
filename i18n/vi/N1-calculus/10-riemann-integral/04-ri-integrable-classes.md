@@ -1,7 +1,7 @@
 ---
 title: Hàm đơn điệu và hàm liên tục thì khả tích
 source: content/N1-calculus/10-riemann-integral/04-ri-integrable-classes.md
-source_hash: "4feef444"
+source_hash: "ad76db4f"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Mỗi hàm đơn điệu trên $[a, b]$ đều khả tích trên $[a, b]$.
 Cho $f$ tăng trên $[a, b]$; với $f$ giảm, chứng minh giống hệt, chỉ cần đổi vai trò hai đầu mút. Khi đó $f(a) \le f(x) \le f(b)$ với mọi $x$, nên $f$ bị chặn. Trên đoạn con $[x_{k-1}, x_k]$, giá trị tại đầu mút trái là nhỏ nhất và giá trị tại đầu mút phải là lớn nhất, nên $m_k = f(x_{k-1})$ và $M_k = f(x_k)$. Do đó
 $$ U(f, P_n) - L(f, P_n) = \sum_{k=1}^{n} \big( f(x_k) - f(x_{k-1}) \big) h = h \big( f(b) - f(a) \big) = \frac{(b - a)(f(b) - f(a))}{n} , $$
 vì tổng này rút gọn. Cho $\varepsilon > 0$, theo tính chất Archimedes (@thm:reals-archimedean), ta chọn $n > (b - a)(f(b) - f(a))/\varepsilon$. Khi đó độ chênh nhỏ hơn $\varepsilon$, và @thm:riemann-criterion cho kết quả.
+:::
+
+::: lean thm:monotone-integrable
 :::
 
 @fig:ri-monotone-telescoping vẽ tổng rút gọn thành một hình. Các dải của độ chênh nằm dọc theo đồ thị, mỗi dải trên một đoạn con. Trượt chúng sang phải, chúng xếp chồng lên nhau thành một cột rộng $h$, có chiều cao bằng tổng độ tăng $f(b) - f(a)$.

@@ -18,6 +18,9 @@ $$ L(f, P) \le L(f) \le U(f) \le U(f, P) . $$
 The outer inequalities hold by the definitions of a supremum and an infimum. Fix a partition $Q$. By @lem:ri-lower-upper, $U(f, Q)$ is an upper bound of all lower sums, so $L(f) \le U(f, Q)$, since $L(f)$ is the least upper bound. This holds for each $Q$, so $L(f)$ is a lower bound of all upper sums, and $L(f) \le U(f)$, since $U(f)$ is the greatest lower bound.
 :::
 
+::: lean prop:ri-lower-le-upper
+:::
+
 The area that we want lies between all lower sums and all upper sums, so it lies in $[L(f), U(f)]$. If this interval is one point, that point is the only candidate.
 
 ::: definition def:riemann-integrable (Riemann integrable)

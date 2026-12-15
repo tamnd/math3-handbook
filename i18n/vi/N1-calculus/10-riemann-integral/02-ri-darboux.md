@@ -1,7 +1,7 @@
 ---
 title: Phân hoạch, tổng dưới và tổng trên
 source: content/N1-calculus/10-riemann-integral/02-ri-darboux.md
-source_hash: "bf55a6ce"
+source_hash: "685bca9f"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,6 +65,9 @@ $$ M'(y - x_{k-1}) + M''(x_k - y) \le M_k (y - x_{k-1}) + M_k (x_k - y) = M_k \D
 và $U(f, P') \le U(f, P)$. Với các cận dưới đúng, tương tự ta có $m' \ge m_k$ và $m'' \ge m_k$, và $L(f, P') \ge L(f, P)$.
 
 Một phân hoạch mịn hơn tổng quát thêm vào hữu hạn điểm, mỗi lần một điểm. Mỗi bước giữ nguyên cả hai bất đẳng thức, nên theo quy nạp trên số điểm thêm vào, chúng đúng với $P'$.
+:::
+
+::: lean lem:ri-refinement
 :::
 
 @fig:ri-refinement vẽ một bước của chứng minh. Trên đoạn con $[1, 3]$, cận trên đúng đạt tại $1.5$, và cận dưới đúng đạt tại đầu mút 3. Điểm mới $2.2$ cắt ra phần của đoạn con nơi các giá trị thấp, và nó nâng hình chữ nhật dưới ở phần bên trái. Ở phần bên phải, nó hạ hình chữ nhật trên xuống.

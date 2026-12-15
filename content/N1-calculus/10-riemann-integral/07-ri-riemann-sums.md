@@ -51,6 +51,9 @@ $$ S(f, P, t) > \sum_{k=1}^{n} \Big( M_k - \frac{\varepsilon}{b - a} \Big) \Delt
 so $U(f, P) < S(f, P, t) + \varepsilon < I + 2\varepsilon$. With tags near the infima, in the same way, $L(f, P) > I - 2\varepsilon$. So $U(f, P) - L(f, P) < 4\varepsilon$, and $f$ is integrable by @thm:riemann-criterion. Its integral lies in $[L(f, P), U(f, P)] \subseteq (I - 2\varepsilon, I + 2\varepsilon)$ for each $\varepsilon > 0$, so it is $I$.
 :::
 
+::: lean thm:riemann-sums-converge
+:::
+
 The theorem says that the definition of Darboux, by lower and upper sums, and the definition of Riemann, by tagged sums with a small mesh, give the same integrable functions and the same integrals. The first form is easier for proofs, and the second for computation. With sequences it reads as follows.
 
 ::: corollary cor:ri-riemann-sequence (Limits of Riemann sums)

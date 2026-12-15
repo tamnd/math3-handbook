@@ -1,7 +1,7 @@
 ---
 title: Định lý giá trị trung bình của tích phân
 source: content/N1-calculus/10-riemann-integral/06-ri-mean-value.md
-source_hash: "749a601d"
+source_hash: "b6462bd4"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ \int_a^b f = f(c) \, (b - a) . $$
 Theo @thm:continuous-integrable, $f$ khả tích. Theo định lý giá trị lớn nhất nhỏ nhất (@thm:extreme-value), có các điểm $s, t \in [a, b]$ với $f(s) \le f(x) \le f(t)$ với mọi $x \in [a, b]$. Theo @eq:ri-integral-bounds,
 $$ f(s) \le \mu = \frac{1}{b - a} \int_a^b f \le f(t) . $$
 Theo định lý giá trị trung gian (@thm:intermediate-value) trên khoảng đóng nằm giữa $s$ và $t$, có một điểm $c$ nằm giữa chúng với $f(c) = \mu$. Nếu $s = t$, lấy $c = s$. Khi đó $\int_a^b f = \mu (b - a) = f(c)(b - a)$.
+:::
+
+::: lean prop:mean-value-integral
 :::
 
 ::: example ex:ri-mean-numbers (Các số trong hình)

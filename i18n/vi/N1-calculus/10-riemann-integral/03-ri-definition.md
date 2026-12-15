@@ -1,7 +1,7 @@
 ---
 title: Tích phân và tiêu chuẩn Riemann
 source: content/N1-calculus/10-riemann-integral/03-ri-definition.md
-source_hash: "71d1d401"
+source_hash: "88422c69"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ L(f, P) \le L(f) \le U(f) \le U(f, P) . $$
 
 ::: proof
 Hai bất đẳng thức ở ngoài đúng theo định nghĩa của cận trên đúng và cận dưới đúng. Cố định một phân hoạch $Q$. Theo @lem:ri-lower-upper, $U(f, Q)$ là một cận trên của mọi tổng dưới, nên $L(f) \le U(f, Q)$, vì $L(f)$ là cận trên nhỏ nhất. Điều này đúng với mọi $Q$, nên $L(f)$ là một cận dưới của mọi tổng trên, và $L(f) \le U(f)$, vì $U(f)$ là cận dưới lớn nhất.
+:::
+
+::: lean prop:ri-lower-le-upper
 :::
 
 Diện tích mà ta muốn tìm nằm giữa mọi tổng dưới và mọi tổng trên, nên nó nằm trong $[L(f), U(f)]$. Nếu khoảng này chỉ gồm một điểm, thì điểm đó là ứng viên duy nhất.

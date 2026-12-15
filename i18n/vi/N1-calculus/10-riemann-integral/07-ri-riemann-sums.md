@@ -1,7 +1,7 @@
 ---
 title: Tổng Riemann
 source: content/N1-calculus/10-riemann-integral/07-ri-riemann-sums.md
-source_hash: "452fa9d6"
+source_hash: "244cc423"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ Cả $I$ và $S(f, P, t)$ đều nằm trong $[L(f, P), U(f, P)]$, theo @prop:ri
 Tiếp theo, 2 kéo theo 1. Cho $\varepsilon > 0$, lấy $\delta$ như trong 2, và cố định một phân hoạch $P$ với $\operatorname{mesh}(P) < \delta$. Trên mỗi đoạn con, $M_k - \varepsilon/(b - a)$ không phải là một cận trên của các giá trị, nên có một điểm đánh dấu $t_k$ với $f(t_k) > M_k - \varepsilon/(b - a)$ (@prop:reals-sup-approx). Với các điểm đánh dấu này,
 $$ S(f, P, t) > \sum_{k=1}^{n} \Big( M_k - \frac{\varepsilon}{b - a} \Big) \Delta x_k = U(f, P) - \varepsilon , $$
 nên $U(f, P) < S(f, P, t) + \varepsilon < I + 2\varepsilon$. Tương tự, với các điểm đánh dấu gần các cận dưới đúng, $L(f, P) > I - 2\varepsilon$. Vậy $U(f, P) - L(f, P) < 4\varepsilon$, và $f$ khả tích theo @thm:riemann-criterion. Tích phân của nó nằm trong $[L(f, P), U(f, P)] \subseteq (I - 2\varepsilon, I + 2\varepsilon)$ với mọi $\varepsilon > 0$, nên nó bằng $I$.
+:::
+
+::: lean thm:riemann-sums-converge
 :::
 
 Định lý nói rằng định nghĩa của Darboux, bằng tổng dưới và tổng trên, và định nghĩa của Riemann, bằng các tổng có đánh dấu với đường kính nhỏ, cho cùng các hàm khả tích và cùng các tích phân. Dạng thứ nhất dễ dùng hơn cho chứng minh, và dạng thứ hai dễ dùng hơn cho tính toán. Viết bằng dãy, định lý có dạng sau.

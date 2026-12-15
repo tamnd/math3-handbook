@@ -16,6 +16,9 @@ $$ U(f, P_n) - L(f, P_n) = \sum_{k=1}^{n} \big( f(x_k) - f(x_{k-1}) \big) h = h 
 since the sum telescopes. Given $\varepsilon > 0$, choose $n > (b - a)(f(b) - f(a))/\varepsilon$ by the Archimedean property (@thm:reals-archimedean). Then the gap is less than $\varepsilon$, and @thm:riemann-criterion gives the result.
 :::
 
+::: lean thm:monotone-integrable
+:::
+
 @fig:ri-monotone-telescoping shows the telescoping sum as a picture. The strips of the gap sit along the graph, one over each piece. Slide them to the right, and they stack into one column of width $h$ whose height is the total rise $f(b) - f(a)$.
 
 ::: figure fig:ri-monotone-telescoping {fig=n1-monotone-telescoping width=1}
