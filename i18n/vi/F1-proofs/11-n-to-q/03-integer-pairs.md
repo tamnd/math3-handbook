@@ -58,7 +58,7 @@ Mỗi quy tắc trở thành một quy tắc của $\mathbb{N}$ khi ta viết c�
 
 Tính giao hoán của phép nhân: $[(c, d)] \cdot [(a, b)] = [(ca + db, cb + da)]$, và đây là $[(ac + bd, ad + bc)]$ theo tính giao hoán của $+$ và $\cdot$ trong $\mathbb{N}$.
 
-Không có ước của 0: theo phần 1 của @prop:int-from-pairs, mỗi số nguyên là $[(m, 0)]$ hoặc $[(0, m)]$ với $m \in \mathbb{N}$. Theo @eq:nq-int-mul, tích của hai lớp như vậy là $[(mn, 0)]$ hoặc $[(0, mn)]$. Nó bằng 0 chỉ khi $mn = 0$, và khi đó $m = 0$ hoặc $n = 0$ theo @prop:nq-mul-rules.
+Không có ước của không: theo phần 1 của @prop:int-from-pairs, mỗi số nguyên là $[(m, 0)]$ hoặc $[(0, m)]$ với $m \in \mathbb{N}$. Theo @eq:nq-int-mul, tích của hai lớp như vậy là $[(mn, 0)]$ hoặc $[(0, mn)]$. Nó bằng 0 chỉ khi $mn = 0$, và khi đó $m = 0$ hoặc $n = 0$ theo @prop:nq-mul-rules.
 
 Ảnh của một tích: $[(m, 0)] \cdot [(n, 0)] = [(mn + 0, m \cdot 0 + 0 \cdot n)] = [(mn, 0)]$.
 :::
