@@ -1,0 +1,12 @@
+key: vose1991
+type: article
+authors: [Michael D. Vose]
+title: A linear algorithm for generating random numbers with a given distribution
+journal: IEEE Transactions on Software Engineering
+volume: 17
+number: 9
+year: 1991
+pages: 972-975
+doi: 10.1109/32.92917
+open: false
+note: A construction of the alias table in linear time, with two lists of small and large columns.

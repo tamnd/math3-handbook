@@ -1,0 +1,10 @@
+key: lehmer1951
+type: incollection
+authors: [Derrick H. Lehmer]
+title: Mathematical methods in large-scale computing units
+booktitle: Proceedings of a Second Symposium on Large-Scale Digital Calculating Machinery, 1949
+publisher: Harvard University Press
+year: 1951
+pages: 141-146
+open: false
+note: The multiplicative congruential generator.

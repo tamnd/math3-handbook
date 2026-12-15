@@ -1,0 +1,12 @@
+key: hastings1970
+type: article
+authors: [W. Keith Hastings]
+title: Monte Carlo sampling methods using Markov chains and their applications
+journal: Biometrika
+volume: 57
+number: 1
+year: 1970
+pages: 97-109
+doi: 10.1093/biomet/57.1.97
+open: false
+note: The extension of the Metropolis algorithm to proposals that are not symmetric.

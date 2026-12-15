@@ -1,0 +1,12 @@
+key: metropolis1953
+type: article
+authors: [Nicholas Metropolis, Arianna W. Rosenbluth, Marshall N. Rosenbluth, Augusta H. Teller, Edward Teller]
+title: Equation of state calculations by fast computing machines
+journal: The Journal of Chemical Physics
+volume: 21
+number: 6
+year: 1953
+pages: 1087-1092
+doi: 10.1063/1.1699114
+open: false
+note: The Metropolis algorithm, a Markov chain whose stationary law is a given Boltzmann law, used to compute the properties of a system of hard disks.

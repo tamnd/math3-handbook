@@ -771,3 +771,41 @@
   home: P1/12-markov/08-markov-ergodic
   prerequisites: [detailed-balance]
   mathlib: ProbabilityTheory.Kernel.IsReversible
+- id: pseudorandom-generator
+  term:
+    en: pseudorandom generator
+    vi: bộ sinh số giả ngẫu nhiên
+  forms:
+    en: [pseudorandom generators, random number generator]
+  home: P1/13-simulation/01-sim-generators
+  prerequisites: [uniform-distribution, independent-random-variables]
+- id: alias-table
+  term:
+    en: alias table
+    vi: bảng bí danh
+  forms:
+    en: [alias tables, alias method]
+  home: P1/13-simulation/03-sim-discrete
+  prerequisites: [distribution, uniform-distribution]
+- id: rejection-sampler
+  term:
+    en: rejection sampler
+    vi: bộ lấy mẫu loại bỏ
+  forms:
+    en: [rejection samplers, rejection sampling]
+  home: P1/13-simulation/04-sim-rejection
+  prerequisites: [density, uniform-distribution, geometric-distribution]
+- id: monte-carlo-estimator
+  term:
+    en: Monte Carlo estimator
+    vi: ước lượng Monte Carlo
+  forms:
+    en: [Monte Carlo estimators]
+  home: P1/13-simulation/06-sim-monte-carlo
+  prerequisites: [sample-mean, standard-error, monte-carlo-integration]
+- id: chi-squared-statistic
+  term:
+    en: chi-squared statistic
+    vi: thống kê khi bình phương
+  home: P1/13-simulation/08-sim-testing
+  prerequisites: [binomial-distribution, chi-squared-distribution]

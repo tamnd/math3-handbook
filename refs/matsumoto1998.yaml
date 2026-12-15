@@ -1,0 +1,12 @@
+key: matsumoto1998
+type: article
+authors: [Makoto Matsumoto, Takuji Nishimura]
+title: "Mersenne twister: a 623-dimensionally equidistributed uniform pseudo-random number generator"
+journal: ACM Transactions on Modeling and Computer Simulation
+volume: 8
+number: 1
+year: 1998
+pages: 3-30
+doi: 10.1145/272991.272995
+open: false
+note: The Mersenne Twister, a generator with the period 2^19937 - 1, the default generator of many languages for two decades.

@@ -1,0 +1,12 @@
+key: vonneumann1951
+type: incollection
+authors: [John von Neumann]
+title: Various techniques used in connection with random digits
+booktitle: "Monte Carlo Method"
+series: National Bureau of Standards Applied Mathematics Series
+volume: 12
+publisher: U.S. Government Printing Office
+year: 1951
+pages: 36-38
+open: false
+note: The middle-square generator, the rejection method, and the remark that arithmetic methods of producing random digits are a state of sin.

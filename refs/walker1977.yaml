@@ -1,0 +1,12 @@
+key: walker1977
+type: article
+authors: [Alastair J. Walker]
+title: An efficient method for generating discrete random variables with general distributions
+journal: ACM Transactions on Mathematical Software
+volume: 3
+number: 3
+year: 1977
+pages: 253-256
+doi: 10.1145/355744.355749
+open: false
+note: The alias method, which samples a law on n values in constant time after a table is built.

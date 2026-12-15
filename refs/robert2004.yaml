@@ -1,0 +1,11 @@
+key: robert2004
+type: book
+authors: [Christian P. Robert, George Casella]
+title: Monte Carlo Statistical Methods
+edition: 2
+publisher: Springer
+address: New York
+year: 2004
+isbn: 978-0-387-21239-5
+open: false
+note: Sampling methods, Monte Carlo integration, variance reduction and Markov chain Monte Carlo, with the proofs of convergence.

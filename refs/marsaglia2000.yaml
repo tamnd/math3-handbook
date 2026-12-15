@@ -1,0 +1,12 @@
+key: marsaglia2000
+type: article
+authors: [George Marsaglia, Wai Wan Tsang]
+title: The ziggurat method for generating random variables
+journal: Journal of Statistical Software
+volume: 5
+number: 8
+year: 2000
+pages: 1-7
+doi: 10.18637/jss.v005.i08
+open: true
+note: The ziggurat method, a fast rejection sampler for the normal and exponential laws.

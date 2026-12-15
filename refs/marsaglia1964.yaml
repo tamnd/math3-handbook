@@ -1,0 +1,12 @@
+key: marsaglia1964
+type: article
+authors: [George Marsaglia, Thomas A. Bray]
+title: A convenient method for generating normal variables
+journal: SIAM Review
+volume: 6
+number: 3
+year: 1964
+pages: 260-264
+doi: 10.1137/1006063
+open: false
+note: The polar method, a form of the Box-Muller transform without sines and cosines.

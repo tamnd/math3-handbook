@@ -1,0 +1,11 @@
+key: kolmogorov1933b
+type: article
+authors: [Andrey N. Kolmogorov]
+last_names: [Kolmogorov]
+title: Sulla determinazione empirica di una legge di distribuzione
+journal: Giornale dell'Istituto Italiano degli Attuari
+volume: 4
+year: 1933
+pages: 83-91
+open: false
+note: The limit law of the largest distance between the empirical distribution function and the true one, the base of the Kolmogorov-Smirnov test.

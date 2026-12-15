@@ -1,0 +1,9 @@
+key: owen2013
+type: web
+authors: [Art B. Owen]
+title: "Monte Carlo theory, methods and examples"
+year: 2013
+url: https://artowen.su.domains/mc/
+accessed: 2026-12-15
+open: true
+note: A free book on Monte Carlo methods, with chapters on uniform generators, sampling of laws, variance reduction and importance sampling.

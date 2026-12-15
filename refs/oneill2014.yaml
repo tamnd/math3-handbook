@@ -1,0 +1,11 @@
+key: oneill2014
+type: report
+authors: [Melissa E. O'Neill]
+title: "PCG: a family of simple fast space-efficient statistically good algorithms for random number generation"
+publisher: Harvey Mudd College, Department of Computer Science
+number: HMC-CS-2014-0905
+year: 2014
+url: https://www.pcg-random.org/paper.html
+accessed: 2026-12-15
+open: true
+note: The PCG generators, a linear congruential step followed by a permutation of the output bits.

@@ -1,0 +1,12 @@
+key: marsaglia1968
+type: article
+authors: [George Marsaglia]
+title: Random numbers fall mainly in the planes
+journal: Proceedings of the National Academy of Sciences of the United States of America
+volume: 61
+number: 1
+year: 1968
+pages: 25-28
+doi: 10.1073/pnas.61.1.25
+open: true
+note: The proof that the d-tuples of a linear congruential generator lie on a small number of parallel hyperplanes.
