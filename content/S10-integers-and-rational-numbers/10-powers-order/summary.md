@@ -13,6 +13,4 @@ title: Summary
 
 ## Symbols
 
-| Symbol | Meaning | Section |
-| --- | --- | --- |
-| $a^{n}$ | the n-th power of a, the product of n factors each equal to a, for a whole number n of at least 1 | @sec:what-a-power-is |
+This chapter introduces no new symbols. It uses the power $a^{n}$, whose symbol has its home in S15 Polynomials and Quadratic Equations. Here the exponent $n$ is a whole number of at least 1.
