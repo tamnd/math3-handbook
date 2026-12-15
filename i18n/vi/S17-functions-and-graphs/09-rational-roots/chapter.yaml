@@ -1,0 +1,9 @@
+title: "Phân số nào có thể là nghiệm?"
+budget: 27
+concepts: [integer-coefficient-polynomial, rational-root-theorem, candidate-root, algebraic-number, depressed-cubic]
+figures: [s17-rrt-opening, s17-rrt-integer, s17-rrt-no-integer, s17-rrt-candidates, s17-rrt-monic, s17-rrt-search, s17-rrt-quotient, s17-rrt-roots, s17-rrt-sqrt-sum, s17-rrt-cubics]
+sources: [oconnor1999th, miller2026r, oconnor2005, oconnor1998, oconnor2000d, gelfand1993, rusczyk2008]
+source: content/S17-functions-and-graphs/09-rational-roots/chapter.yaml
+source_hash: "766e7d25"
+translator: agent
+reviewed_by: ""
