@@ -3478,6 +3478,48 @@
 # S13 Chapter 6
 
 # S13 Chapter 7
+- id: equally-likely-outcomes
+  term:
+    en: equally likely outcomes
+    vi: các kết quả đồng khả năng
+  home: S13/07-how-likely/01-prb-outcomes
+  prerequisites: [chance]
+
+- id: probability-of-event
+  term:
+    en: probability
+    vi: xác suất
+  forms:
+    en: [probabilities]
+  home: S13/07-how-likely/02-prb-ratio
+  prerequisites: [equally-likely-outcomes, part-to-whole-ratio]
+
+- id: impossible-event
+  term:
+    en: impossible event
+    vi: biến cố không thể
+  forms:
+    en: [impossible events]
+  home: S13/07-how-likely/03-prb-scale
+  prerequisites: [probability-of-event]
+
+- id: certain-event
+  term:
+    en: certain event
+    vi: biến cố chắc chắn
+  forms:
+    en: [certain events]
+  home: S13/07-how-likely/03-prb-scale
+  prerequisites: [probability-of-event]
+
+- id: complementary-event
+  term:
+    en: complementary event
+    vi: biến cố đối
+  forms:
+    en: [complementary events]
+  home: S13/07-how-likely/04-prb-not
+  prerequisites: [probability-of-event]
 
 # S13 Chapter 8
 
