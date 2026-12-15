@@ -3033,3 +3033,93 @@
   home: N3/11-banach-derivatives/06-bder-inverse
   prerequisites: [c1-map, homeomorphism, banach-space]
   mathlib: HasStrictFDerivAt.localInverse
+- id: total-variation
+  term:
+    en: total variation of a function
+    vi: biến phân toàn phần của hàm số
+  forms:
+    en: [total variation, total variations]
+    vi: [biến phân toàn phần]
+  home: N3/12-bounded-variation/01-bv-variation
+  prerequisites: [interval-partition, supremum]
+  mathlib: eVariationOn
+- id: bounded-variation
+  term:
+    en: bounded variation
+    vi: biến phân bị chặn
+  forms:
+    en: [function of bounded variation, functions of bounded variation]
+    vi: [hàm có biến phân bị chặn]
+  home: N3/12-bounded-variation/01-bv-variation
+  prerequisites: [total-variation]
+  mathlib: BoundedVariationOn
+- id: variation-function
+  term:
+    en: variation function
+    vi: hàm biến phân
+  forms:
+    en: [variation functions]
+    vi: [các hàm biến phân]
+  home: N3/12-bounded-variation/02-bv-jordan
+  prerequisites: [total-variation, bounded-variation]
+  mathlib: variationOnFromTo
+- id: jordan-decomposition
+  term:
+    en: Jordan decomposition
+    vi: phân tích Jordan
+  forms:
+    en: [Jordan decompositions]
+    vi: [các phân tích Jordan]
+  home: N3/12-bounded-variation/02-bv-jordan
+  prerequisites: [bounded-variation, variation-function, increasing-function]
+  mathlib: LocallyBoundedVariationOn.exists_monotoneOn_sub_monotoneOn
+- id: jump-function
+  term:
+    en: jump function
+    vi: hàm bước nhảy
+  forms:
+    en: [jump functions]
+    vi: [các hàm bước nhảy]
+  home: N3/12-bounded-variation/03-bv-jumps
+  prerequisites: [jump-discontinuity, countable-set, increasing-function]
+  mathlib: none
+- id: cantor-function
+  term:
+    en: Cantor function
+    vi: hàm Cantor
+  forms:
+    en: [the Cantor function, Cantor staircase]
+    vi: [cầu thang Cantor]
+  home: N3/12-bounded-variation/03-bv-jumps
+  prerequisites: [cantor-set, metric-contraction, increasing-function]
+  mathlib: none
+- id: riemann-stieltjes-sum
+  term:
+    en: Riemann-Stieltjes sum
+    vi: tổng Riemann-Stieltjes
+  forms:
+    en: [Riemann-Stieltjes sums]
+    vi: [các tổng Riemann-Stieltjes]
+  home: N3/12-bounded-variation/04-bv-stieltjes
+  prerequisites: [tagged-partition, riemann-sum]
+  mathlib: none
+- id: riemann-stieltjes-integral
+  term:
+    en: Riemann-Stieltjes integral
+    vi: tích phân Riemann-Stieltjes
+  forms:
+    en: [Riemann-Stieltjes integrals, Riemann-Stieltjes integrable, Stieltjes integral]
+    vi: [khả tích Riemann-Stieltjes, tích phân Stieltjes]
+  home: N3/12-bounded-variation/04-bv-stieltjes
+  prerequisites: [riemann-stieltjes-sum, mesh, riemann-integral]
+  mathlib: none
+- id: integrator
+  term:
+    en: integrator
+    vi: hàm tích phân theo
+  forms:
+    en: [integrators]
+    vi: [các hàm tích phân theo]
+  home: N3/12-bounded-variation/04-bv-stieltjes
+  prerequisites: [riemann-stieltjes-sum]
+  mathlib: none

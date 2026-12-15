@@ -1,0 +1,11 @@
+key: young1936
+type: article
+authors: [Laurence Chisholm Young]
+title: An inequality of the Hölder type, connected with Stieltjes integration
+journal: Acta Mathematica
+volume: 67
+year: 1936
+pages: 251-282
+doi: 10.1007/BF02401743
+open: false
+note: Proves that the Stieltjes integral of f against g exists when f and g have bounded p-variation and q-variation with 1/p + 1/q > 1, with a bound that uses the sum of a series of the zeta type. The case of Hölder functions follows.

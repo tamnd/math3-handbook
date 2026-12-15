@@ -1,0 +1,21 @@
+---
+title: Notes
+---
+
+## History
+
+Camille Jordan introduced the functions of bounded variation in a note of 1881 on Fourier series [@jordan1881]. Dirichlet had proved that the Fourier series of a piecewise monotone function converges. Jordan showed that a function with bounded oscillation in the sense of @def:bv-variation is the difference of two increasing functions, which is @thm:bv-jordan, and so Dirichlet's proof extends to it. The same notion measures the length of curves in the plane.
+
+Georg Cantor described the function that is constant on each middle third in 1884, in a letter on perfect sets that appeared in Acta Mathematica [@cantor1884]. He used it against a proposed extension of the fundamental theorem of calculus: an increasing continuous function can have the derivative $0$ outside a set of total length $0$ without being constant.
+
+Thomas Joannes Stieltjes introduced his integral in a long memoir on continued fractions, which appeared in 1894 and 1895 [@stieltjes1894]. He studied continued fractions whose convergents tend to an integral of $1/(z + u)$ with respect to a distribution of mass on the half-line. He wrote this integral as a limit of sums $\sum f(t_i)(\alpha(x_i) - \alpha(x_{i-1}))$, where $\alpha(x)$ is the mass in $[0, x]$. The same memoir solves the moment problem: which sequences $c_k$ are the moments $\int u^k \, d\alpha$ of a mass distribution? Stieltjes died at the end of 1894, before the second part appeared.
+
+Frigyes Riesz proved in a note of 1909 that every continuous linear functional on $C[a, b]$ is a Stieltjes integral against a function of bounded variation, @thm:bv-riesz [@riesz1909]. Jeremy Gray traces the work that led to the theorem and its later forms for measures [@gray1984]. Laurence Chisholm Young showed in 1936 that the integral exists for some pairs of functions without bounded variation, under a condition on their oscillation of the kind in @exr:bv-young [@young1936].
+
+## Where it goes
+
+N6 turns an increasing function $\alpha$ into a measure, the Lebesgue-Stieltjes measure that gives the interval $(x, y]$ the mass $\alpha(y) - \alpha(x)$. There the integral against $\alpha$ applies to all measurable functions, and Lebesgue's theorem shows that a function of bounded variation has a derivative at almost every point. The Cantor function is the standard example of a function whose derivative is $0$ almost everywhere. N7 states the Riesz representation theorem for compact spaces in the language of measures, and identifies the dual space of $C(K)$. In probability, P1 describes each random variable by its distribution function, and the mean of @eq:bv-mean is its expectation. The volumes on Fourier analysis prove the theorem of Dirichlet and Jordan on the convergence of Fourier series of functions of bounded variation. Young's integral is the start of the theory of rough paths for stochastic processes.
+
+## Other books
+
+[@rudin1976, Chapter 6] defines the Riemann-Stieltjes integral with upper and lower sums and refinement, for increasing integrators, and proves the existence for continuous integrands, the change of variables and the connection with step and smooth integrators. It treats bounded variation for curves. [@apostol1974, Chapter 7] works with refinement, and proves integration by parts, Euler's summation formula, the second mean value theorem and the role of common discontinuities, close to this chapter. Its Chapter 6 treats functions of bounded variation and rectifiable curves. In Mathlib, the variation of a function on a set is `eVariationOn`, a function of bounded variation satisfies `BoundedVariationOn`, and the variation function is `variationOnFromTo`. The additivity @prop:bv-additive is `eVariationOn.Icc_add_Icc`. @thm:bv-jordan is `LocallyBoundedVariationOn.exists_monotoneOn_sub_monotoneOn`. Monotone and Lipschitz functions have bounded variation by `MonotoneOn.locallyBoundedVariationOn` and `LipschitzOnWith.locallyBoundedVariationOn`, and `LocallyBoundedVariationOn.ae_differentiableWithinAt` is the theorem of Lebesgue above. The Cantor set is `cantorSet`. Mathlib has no Riemann-Stieltjes integral: it uses `StieltjesFunction`, a right-continuous increasing function, and its measure, with `StieltjesFunction.measure_Ioc` for the mass of $(x, y]$ [@mathlib2026].
