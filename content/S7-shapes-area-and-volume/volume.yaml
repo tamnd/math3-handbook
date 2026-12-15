@@ -1,0 +1,20 @@
+code: S7
+title: Shapes, Area and Volume
+slug: shapes-area-and-volume
+level: elementary
+grades: [3, 4, 5]
+budget: 220
+prerequisites: [S6]
+lean_lib: S7
+chapters:
+  - 01-points-lines-angles
+  - 02-measuring-angles
+  - 03-family-of-shapes
+  - 04-symmetry
+  - 05-perimeter
+  - 06-area-of-rectangles
+  - 07-cut-and-move
+  - 08-around-a-circle
+  - 09-area-of-a-circle
+  - 10-volume-of-boxes
+  - 11-nets-and-surface-area
