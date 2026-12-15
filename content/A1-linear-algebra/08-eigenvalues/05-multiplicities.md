@@ -48,6 +48,9 @@ $$ \det(tI - M) = (t - \lambda)^g \det(tI - Y) . $$
 (This is the rule for block triangular matrices of @exr:block-triangular.) By @prop:similar-charpoly, $p_A(t) = p_M(t) = (t - \lambda)^g \det(tI - Y)$. So $(t - \lambda)^g$ divides $p_A$, and the algebraic multiplicity is at least $g$.
 :::
 
+::: lean thm:multiplicity-bound
+:::
+
 ## Back to diagonalization
 
 When $p_A$ is a product of real linear factors, the algebraic multiplicities add up to the degree $n$. Then the bound gives a test for diagonalization one eigenvalue at a time.

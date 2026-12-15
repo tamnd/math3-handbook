@@ -24,6 +24,9 @@ Let $A$ be an $n \times n$ matrix and $\lambda$ a number. Then $\lambda$ is an e
 By @def:eigenvalue, $\lambda$ is an eigenvalue exactly when there is a $\mathbf{v} \neq \mathbf{0}$ with $A\mathbf{v} = \lambda\mathbf{v}$, that is, with $(\lambda I - A)\mathbf{v} = \mathbf{0}$. By @thm:invertible-elementary such a $\mathbf{v}$ exists exactly when $\lambda I - A$ is not invertible. By @thm:det-invertible this holds exactly when $\det(\lambda I - A) = 0$.
 :::
 
+::: lean thm:eigenvalue-root
+:::
+
 So the search for eigenvalues is the search for the roots of one polynomial. Its simplest coefficient is a number you met in @exr:trace-ab and in Chapter 6.
 
 ::: definition def:trace (Trace)

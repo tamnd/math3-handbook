@@ -25,3 +25,4 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - A1 Chapter 11 has its `::: lean` boxes, for the 17 ties that math3-lean main at `250b3c3afb026199bb51b9add2b88b16b0bc7249` adds.
 - F1 Chapter 2 has its `::: lean` boxes, for the 7 ties that math3-lean main at `250b3c3afb026199bb51b9add2b88b16b0bc7249` adds.
 - F1 Chapter 5 has its `::: lean` boxes, for the 24 ties that math3-lean main at `250b3c3afb026199bb51b9add2b88b16b0bc7249` adds.
+- A1 Chapter 8 has its `::: lean` boxes, for the 28 ties that math3-lean main at `250b3c3afb026199bb51b9add2b88b16b0bc7249` adds.

@@ -25,6 +25,9 @@ $$ \lambda_1 + \lambda_2 + \dots + \lambda_n = \operatorname{tr} A \qquad\text{a
 Multiply out the product @eq:eig-factor-complex. The term with $\lambda^{n-1}$ comes from choosing $\lambda$ in $n - 1$ brackets and $-\lambda_j$ in the remaining one, so its coefficient is $-(\lambda_1 + \dots + \lambda_n)$. The constant term comes from choosing $-\lambda_j$ in every bracket, so it is $(-1)^n\lambda_1 \cdots \lambda_n$. These are the formulas of Vieta (@thm:fta-vieta). By @prop:eig-charpoly-coefficients, whose proof works for complex matrices too, the same coefficients are $-\operatorname{tr} A$ and $(-1)^n\det A$. Compare.
 :::
 
+::: lean thm:trace-det-eigenvalues
+:::
+
 For the rotation $Q$, the eigenvalues $i$ and $-i$ add up to $0 = \operatorname{tr} Q$ and multiply to $1 = \det Q$.
 
 ## Conjugate pairs

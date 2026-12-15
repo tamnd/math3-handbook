@@ -1,7 +1,7 @@
 ---
 title: Chéo hóa
 source: content/A1-linear-algebra/08-eigenvalues/04-diagonalization.md
-source_hash: "5468eb72"
+source_hash: "361faa14"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Khi các khẳng định này đúng, $A = PDP^{-1}$, trong đó các cột củ
 (2 suy ra 3.) Nhóm các vectơ cơ sở theo các trị riêng $\lambda_1, \dots, \lambda_k$ của chúng. $m_i$ vectơ ứng với $\lambda_i$ là các vectơ độc lập trong $E_{\lambda_i}$, nên $m_i \le \dim E_{\lambda_i}$. Khi đó $n = m_1 + \dots + m_k \le \sum \dim E_{\lambda_i}$, và @prop:eig-union-independent cho $\sum \dim E_{\lambda_i} \le n$. Vậy tổng bằng $n$.
 
 (3 suy ra 2.) Ghép các cơ sở của mọi không gian riêng. Theo @prop:eig-union-independent, danh sách này độc lập, và nó có $n$ vectơ. Vậy nó là một cơ sở của $\mathbb{R}^n$ gồm các vectơ riêng.
+:::
+
+::: lean thm:diagonalizable-criterion
 :::
 
 Trường hợp đặc biệt sau là trường hợp bạn gặp thường xuyên nhất.

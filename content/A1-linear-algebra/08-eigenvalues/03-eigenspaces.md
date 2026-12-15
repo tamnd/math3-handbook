@@ -62,6 +62,9 @@ $$ c_1(\lambda_1 - \lambda_k)\mathbf{v}_1 + \dots + c_{k-1}(\lambda_{k-1} - \lam
 By the induction hypothesis, $\mathbf{v}_1, \dots, \mathbf{v}_{k-1}$ are independent, so each coefficient $c_i(\lambda_i - \lambda_k)$ is 0. The eigenvalues are distinct, so $\lambda_i - \lambda_k \neq 0$ and $c_i = 0$ for $i < k$. Then @eq:eig-indep-1 becomes $c_k\mathbf{v}_k = \mathbf{0}$, and $c_k = 0$ because $\mathbf{v}_k \neq \mathbf{0}$. All the coefficients are 0.
 :::
 
+::: lean thm:eigenvectors-independent
+:::
+
 The theorem talks about one eigenvector for each eigenvalue. When an eigenspace has dimension 2 or more, we want to use a whole basis of it. The next proposition allows this.
 
 ::: proposition prop:eig-union-independent (Bases of eigenspaces combine)

@@ -1,7 +1,7 @@
 ---
 title: Phương pháp lũy thừa
 source: content/A1-linear-algebra/08-eigenvalues/08-power-method.md
-source_hash: "03b329a7"
+source_hash: "736521ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,6 +80,9 @@ $$ \|\mathbf{e}_k\| \le \sum_{i \ge 2} \Big|\frac{c_i}{c_1}\Big|\,\Big|\frac{\la
 Vì $|\lambda_2/\lambda_1| < 1$, chặn trên này dần tới 0, nên $\mathbf{e}_k \to \mathbf{0}$.
 
 Với thương, $R$ không thay đổi khi đối số của nó được nhân với một số khác không, nên $R(A^k\mathbf{x}_0) = R(\mathbf{v}_1 + \mathbf{e}_k)$. Tử số và mẫu số của $R(\mathbf{v}_1 + \mathbf{e}_k)$ là tổng của các tích các thành phần của $\mathbf{v}_1 + \mathbf{e}_k$, nên chúng tiến tới $\mathbf{v}_1 \cdot A\mathbf{v}_1$ và $\mathbf{v}_1 \cdot \mathbf{v}_1 \neq 0$. Thương của chúng tiến tới $R(\mathbf{v}_1) = \lambda_1$.
+:::
+
+::: lean prop:power-method
 :::
 
 Chứng minh cũng cho biết tốc độ. Sau mỗi bước, sai số giảm theo hệ số $|\lambda_2/\lambda_1|$. Khi hai trị riêng lớn nhất có độ lớn gần nhau, phương pháp chạy chậm. @fig:power-convergence so sánh ba ma trận.

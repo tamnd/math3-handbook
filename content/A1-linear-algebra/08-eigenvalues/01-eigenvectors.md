@@ -84,6 +84,9 @@ So $\mathbf{v}$ is an eigenvector of $A^k$, of $A + cI$ and of $A^{-1}$, for the
 3. By @prop:eig-zero-singular, $\lambda \neq 0$. Multiply $A\mathbf{v} = \lambda\mathbf{v}$ on the left by $A^{-1}$ to get $\mathbf{v} = \lambda A^{-1}\mathbf{v}$, and divide by $\lambda$.
 :::
 
+::: lean prop:eig-powers
+:::
+
 Part 1 is the reason why eigenvectors matter for processes that repeat one step. On an eigenvector, a hundred steps of $A$ are one multiplication by the number $\lambda^{100}$.
 
 ::: remark rem:eig-other-spaces (Eigenvectors of linear maps)

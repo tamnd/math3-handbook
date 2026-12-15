@@ -1,7 +1,7 @@
 ---
 title: Những phương không quay
 source: content/A1-linear-algebra/08-eigenvalues/01-eigenvectors.md
-source_hash: "eb2491c1"
+source_hash: "741c44fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,6 +86,9 @@ Vậy $\mathbf{v}$ là vectơ riêng của $A^k$, của $A + cI$ và của $A^{-
 1. Quy nạp theo $k$. Trường hợp $k = 1$ là giả thiết. Nếu $A^k\mathbf{v} = \lambda^k\mathbf{v}$ thì $A^{k+1}\mathbf{v} = A(\lambda^k\mathbf{v}) = \lambda^k A\mathbf{v} = \lambda^{k+1}\mathbf{v}$.
 2. $(A + cI)\mathbf{v} = A\mathbf{v} + c\mathbf{v} = (\lambda + c)\mathbf{v}$.
 3. Theo @prop:eig-zero-singular, $\lambda \neq 0$. Nhân bên trái hai vế của $A\mathbf{v} = \lambda\mathbf{v}$ với $A^{-1}$, ta được $\mathbf{v} = \lambda A^{-1}\mathbf{v}$, rồi chia cho $\lambda$.
+:::
+
+::: lean prop:eig-powers
 :::
 
 Phần 1 là lý do vectơ riêng quan trọng đối với các quá trình lặp lại một bước. Trên một vectơ riêng, một trăm bước của $A$ chỉ là một phép nhân với số $\lambda^{100}$.

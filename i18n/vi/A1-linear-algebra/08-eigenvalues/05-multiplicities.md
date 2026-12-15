@@ -1,7 +1,7 @@
 ---
 title: Bội
 source: content/A1-linear-algebra/08-eigenvalues/05-multiplicities.md
-source_hash: "d9bc4664"
+source_hash: "05fa61dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ $$ M = \begin{bmatrix} \lambda I_g & X \\ 0 & Y \end{bmatrix} $$
 với một khối $X$ cỡ $g \times (n - g)$ và một khối vuông $Y$ nào đó. Cột đầu tiên của $tI - M$ là $(t - \lambda)\mathbf{e}_1$. Khai triển $\det(tI - M)$ theo cột này nhờ @prop:cofactor-expansion. Ta được $(t - \lambda)$ nhân với định thức của ma trận nhận được khi bỏ hàng 1 và cột 1, ma trận này có cùng dạng, với $g - 1$ thay cho $g$. Sau $g$ bước,
 $$ \det(tI - M) = (t - \lambda)^g \det(tI - Y) . $$
 (Đây là quy tắc cho các ma trận tam giác theo khối của @exr:block-triangular.) Theo @prop:similar-charpoly, $p_A(t) = p_M(t) = (t - \lambda)^g \det(tI - Y)$. Vậy $(t - \lambda)^g$ chia hết $p_A$, và bội đại số ít nhất bằng $g$.
+:::
+
+::: lean thm:multiplicity-bound
 :::
 
 ## Trở lại với phép chéo hóa

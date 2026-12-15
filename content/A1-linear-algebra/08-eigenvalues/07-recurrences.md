@@ -21,6 +21,9 @@ $$ \mathbf{u}_k = A^k\mathbf{u}_0 = c_1\lambda_1^k\mathbf{v}_1 + c_2\lambda_2^k\
 By @prop:eig-powers, $A^k\mathbf{v}_i = \lambda_i^k\mathbf{v}_i$. Apply $A^k$ to the sum for $\mathbf{u}_0$ and use linearity. By induction, the sequence $A^k\mathbf{u}_0$ is the only sequence with the start $\mathbf{u}_0$ that obeys the rule.
 :::
 
+::: lean prop:eig-recurrence
+:::
+
 The coefficients $c_i$ are the coordinates of $\mathbf{u}_0$ in the eigenvector basis, $\mathbf{c} = P^{-1}\mathbf{u}_0$, where $P = [\mathbf{v}_1 \cdots \mathbf{v}_n]$. In practice you find them by solving $P\mathbf{c} = \mathbf{u}_0$.
 
 ## The Fibonacci numbers

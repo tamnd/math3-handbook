@@ -1,7 +1,7 @@
 ---
 title: Hệ thức truy hồi tuyến tính
 source: content/A1-linear-algebra/08-eigenvalues/07-recurrences.md
-source_hash: "e0e45fbd"
+source_hash: "37da8594"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ \mathbf{u}_k = A^k\mathbf{u}_0 = c_1\lambda_1^k\mathbf{v}_1 + c_2\lambda_2^k\
 
 ::: proof
 Theo @prop:eig-powers, $A^k\mathbf{v}_i = \lambda_i^k\mathbf{v}_i$. Tác động $A^k$ lên tổng biểu diễn $\mathbf{u}_0$ và dùng tính tuyến tính. Bằng quy nạp, dãy $A^k\mathbf{u}_0$ là dãy duy nhất có giá trị ban đầu $\mathbf{u}_0$ và tuân theo quy tắc.
+:::
+
+::: lean prop:eig-recurrence
 :::
 
 Các hệ số $c_i$ là tọa độ của $\mathbf{u}_0$ trong cơ sở gồm các vectơ riêng, $\mathbf{c} = P^{-1}\mathbf{u}_0$, trong đó $P = [\mathbf{v}_1 \cdots \mathbf{v}_n]$. Trong thực hành, bạn tìm chúng bằng cách giải $P\mathbf{c} = \mathbf{u}_0$.

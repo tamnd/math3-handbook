@@ -1,7 +1,7 @@
 ---
 title: Không gian riêng
 source: content/A1-linear-algebra/08-eigenvalues/03-eigenspaces.md
-source_hash: "85b626ee"
+source_hash: "9c208e39"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ $$ c_1\lambda_1\mathbf{v}_1 + c_2\lambda_2\mathbf{v}_2 + \dots + c_k\lambda_k\ma
 Trừ đi $\lambda_k$ lần @eq:eig-indep-1. Số hạng cuối triệt tiêu:
 $$ c_1(\lambda_1 - \lambda_k)\mathbf{v}_1 + \dots + c_{k-1}(\lambda_{k-1} - \lambda_k)\mathbf{v}_{k-1} = \mathbf{0} . $$
 Theo giả thiết quy nạp, $\mathbf{v}_1, \dots, \mathbf{v}_{k-1}$ độc lập, nên mỗi hệ số $c_i(\lambda_i - \lambda_k)$ bằng 0. Các trị riêng phân biệt, nên $\lambda_i - \lambda_k \neq 0$ và $c_i = 0$ với $i < k$. Khi đó @eq:eig-indep-1 trở thành $c_k\mathbf{v}_k = \mathbf{0}$, và $c_k = 0$ vì $\mathbf{v}_k \neq \mathbf{0}$. Mọi hệ số đều bằng 0.
+:::
+
+::: lean thm:eigenvectors-independent
 :::
 
 Định lý nói về một vectơ riêng cho mỗi trị riêng. Khi một không gian riêng có số chiều từ 2 trở lên, ta muốn dùng cả một cơ sở của nó. Mệnh đề sau cho phép điều đó.

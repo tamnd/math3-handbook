@@ -41,6 +41,9 @@ When they hold, $A = PDP^{-1}$, where the columns of $P$ are a basis of eigenvec
 (3 implies 2.) Combine bases of all the eigenspaces. By @prop:eig-union-independent the list is independent, and it has $n$ vectors. So it is a basis of $\mathbb{R}^n$, made of eigenvectors.
 :::
 
+::: lean thm:diagonalizable-criterion
+:::
+
 A special case is the one you meet most often.
 
 ::: corollary cor:distinct-eigenvalues (Distinct eigenvalues)

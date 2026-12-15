@@ -1,7 +1,7 @@
 ---
 title: Đa thức đặc trưng
 source: content/A1-linear-algebra/08-eigenvalues/02-characteristic-polynomial.md
-source_hash: "90f9d47b"
+source_hash: "9b4076da"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Cho $A$ là ma trận cỡ $n \times n$ và $\lambda$ là một số. Khi đó $
 
 ::: proof
 Theo @def:eigenvalue, $\lambda$ là một trị riêng khi và chỉ khi có $\mathbf{v} \neq \mathbf{0}$ với $A\mathbf{v} = \lambda\mathbf{v}$, tức là với $(\lambda I - A)\mathbf{v} = \mathbf{0}$. Theo @thm:invertible-elementary, một $\mathbf{v}$ như vậy tồn tại khi và chỉ khi $\lambda I - A$ không khả nghịch. Theo @thm:det-invertible, điều này đúng khi và chỉ khi $\det(\lambda I - A) = 0$.
+:::
+
+::: lean thm:eigenvalue-root
 :::
 
 Vậy việc tìm trị riêng là việc tìm nghiệm của một đa thức. Hệ số đơn giản nhất của nó là một số bạn đã gặp ở @exr:trace-ab và ở Chương 6.

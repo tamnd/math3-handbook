@@ -1,7 +1,7 @@
 ---
 title: Trị riêng phức
 source: content/A1-linear-algebra/08-eigenvalues/06-complex-eigenvalues.md
-source_hash: "93c4d22a"
+source_hash: "7349d820"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ \lambda_1 + \lambda_2 + \dots + \lambda_n = \operatorname{tr} A \qquad\text{v
 
 ::: proof
 Khai triển tích @eq:eig-factor-complex. Số hạng chứa $\lambda^{n-1}$ có được khi chọn $\lambda$ trong $n - 1$ dấu ngoặc và $-\lambda_j$ trong dấu ngoặc còn lại, nên hệ số của nó là $-(\lambda_1 + \dots + \lambda_n)$. Hệ số tự do có được khi chọn $-\lambda_j$ trong mọi dấu ngoặc, nên nó bằng $(-1)^n\lambda_1 \cdots \lambda_n$. Đó là các công thức Vieta (@thm:fta-vieta). Theo @prop:eig-charpoly-coefficients, mà chứng minh của nó cũng đúng với ma trận phức, các hệ số đó bằng $-\operatorname{tr} A$ và $(-1)^n\det A$. So sánh hai kết quả.
+:::
+
+::: lean thm:trace-det-eigenvalues
 :::
 
 Với phép quay $Q$, các trị riêng $i$ và $-i$ có tổng $0 = \operatorname{tr} Q$ và tích $1 = \det Q$.

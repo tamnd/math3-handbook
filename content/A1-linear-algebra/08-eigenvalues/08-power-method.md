@@ -78,6 +78,9 @@ Since $|\lambda_2/\lambda_1| < 1$, the bound goes to 0, so $\mathbf{e}_k \to \ma
 For the quotient, $R$ does not change when its argument is multiplied by a nonzero number, so $R(A^k\mathbf{x}_0) = R(\mathbf{v}_1 + \mathbf{e}_k)$. The numerator and the denominator of $R(\mathbf{v}_1 + \mathbf{e}_k)$ are sums of products of the entries of $\mathbf{v}_1 + \mathbf{e}_k$, so they approach $\mathbf{v}_1 \cdot A\mathbf{v}_1$ and $\mathbf{v}_1 \cdot \mathbf{v}_1 \neq 0$. Their quotient approaches $R(\mathbf{v}_1) = \lambda_1$.
 :::
 
+::: lean prop:power-method
+:::
+
 The proof gives the speed as well. The error shrinks by the factor $|\lambda_2/\lambda_1|$ at each step. When the two largest eigenvalues are close in size, the method is slow. @fig:power-convergence compares three matrices.
 
 ::: figure fig:power-convergence {fig=a1-power-convergence width=0.8}
