@@ -1,0 +1,10 @@
+key: dehn1901
+type: article
+authors: [Max Dehn]
+title: Über den Rauminhalt
+journal: Mathematische Annalen
+volume: 55
+year: 1901
+pages: 465-478
+open: false
+note: Dehn's answer to Hilbert's third problem. He shows that a cube and a regular tetrahedron of the same volume cannot be cut into the same finitely many pieces, with an invariant built from the edge lengths and the angles between the faces.

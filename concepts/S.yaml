@@ -5413,6 +5413,23 @@
   prerequisites: [circle, midpoint, altitude-of-triangle]
 
 # S16 Chapter 10
+- id: polygonal-region
+  term:
+    en: polygonal region
+    vi: miền đa giác
+  forms:
+    en: [polygonal regions]
+  home: S16/10-area-of-polygons/01-ara-axioms
+  prerequisites: [polygon, triangle, area]
+
+- id: equidecomposable
+  term:
+    en: equidecomposable
+    vi: tương đương cắt ghép
+  forms:
+    en: [equidecomposable regions]
+  home: S16/10-area-of-polygons/06-ara-bolyai
+  prerequisites: [polygonal-region, congruent-figures, area]
 
 # S16 Chapter 11
 
