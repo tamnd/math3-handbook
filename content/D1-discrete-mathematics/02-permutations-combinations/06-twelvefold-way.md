@@ -22,7 +22,7 @@ Identical balls mean that two placements are the same when one comes from the ot
 The twelvefold way: the number of ways to put $k$ balls into $n$ boxes. The rows say whether the balls and the boxes are different (D) or identical (I). The columns say whether any placement is allowed, at most one ball per box, or at least one ball per box. Shaded cells are proved in Chapters 1 and 2; each other cell names the chapter that proves it.
 :::
 
-Seven cells come from this chapter and Chapter 1. For the first two rows, all cells except the surjections are proved:
+Seven cells come from this chapter and Chapter 1. For the first two rows, all cells except the surjections of the first row are proved:
 
 - different balls, different boxes, any placement: the functions from $K$ to $N$, $n^k$ by @thm:count-functions;
 - different balls, different boxes, at most one per box: the injections, $n^{\underline{k}}$ by @thm:count-injections;

@@ -67,7 +67,7 @@ Input: a permutation $a_1 a_2 \cdots a_n$.
 
 For 2431 the step 1 finds $i = 1$, since $2 < 4$ and the tail 431 decreases. Step 2 finds $a_3 = 3$, the last entry larger than 2. The swap gives 3421, and the reversal of the tail gives 3124. No permutation lies between 2431 and 3124 in lexicographic order: the permutations that begin with 2 end at 2431, the largest of them, and 3124 is the smallest one that begins with 3.
 
-The rule is correct for the same reason. The tail $a_{i+1} \cdots a_n$ decreases, so it is the largest arrangement of its letters, and the beginning $a_1 \cdots a_i$ must change. The smallest change puts at place $i$ the next larger letter of the tail, and then puts the rest in increasing order, the smallest arrangement. Swapping $a_i$ with $a_j$ keeps the tail decreasing, so reversing it makes it increasing.
+The argument of this example shows that the rule is correct for every permutation. The tail $a_{i+1} \cdots a_n$ decreases, so it is the largest arrangement of its letters, and the beginning $a_1 \cdots a_i$ must change. The smallest change puts at place $i$ the next larger letter of the tail, and then puts the rest in increasing order, the smallest arrangement. Swapping $a_i$ with $a_j$ keeps the tail decreasing, so reversing it makes it increasing.
 
 ```go file=examples/D1/permutations/permutations.go region=next
 n := len(a)

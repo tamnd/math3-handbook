@@ -6,7 +6,7 @@ title: Notes
 
 The sum rule and the product rule are as old as counting itself, and nobody can name the first person who used them. Early texts in India, in the Middle East and in Europe used them for many counts. They counted the words that can be made from an alphabet, the tastes that can be mixed from a list, and the meters of a poem. These counts are the subject of Chapter 2, which tells part of that story.
 
-The handshake count is older in print than most of graph theory. Euler wrote it in 1736 in his paper on the seven bridges of Konigsberg, published in 1741 [@euler1741]. He observed that the numbers of bridges at the four parts of the town add up to twice the number of bridges, since each bridge has two ends. The proof of @prop:handshake-count is his argument in other words. The formula $v - e + f = 2$ of @ex:cnt-soccer-ball is also his, from a later paper.
+The handshake count is older in print than most of graph theory. Euler wrote it in 1736 in his paper on the seven bridges of Königsberg, published in 1741 [@euler1741]. He observed that the numbers of bridges at the four parts of the town add up to twice the number of bridges, since each bridge has two ends. The proof of @prop:handshake-count is his argument in other words. The formula $v - e + f = 2$ of @ex:cnt-soccer-ball is also his, from a later paper.
 
 Double counting has many names. Some books call it the Fubini principle, after the theorem on the order of integration in a double integral, since @eq:cnt-double changes the order of a double sum in the same way. Others call it counting in two ways. [@aigner2018] has a chapter on it, with proofs that fit into a few lines.
 

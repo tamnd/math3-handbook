@@ -43,7 +43,7 @@ Let $R$ be the set of pairs (face, edge) with the edge on the side of the face. 
 A solid has only square and triangular faces, with 4 faces at each of its 24 corners and 2 faces at each edge. How many edges does it have? Count the pairs (corner, edge) with the corner at an end of the edge. Each corner has 4 edges, since at a corner the faces and the edges alternate, and each edge has 2 ends. So $2e = 24 \cdot 4 = 96$ and $e = 48$.
 :::
 
-Euler stated the handshake count in his paper on the bridges of Konigsberg [@euler1741]. He needed it to show that the walk the people of the town asked for does not exist, and Chapter 9 tells that story.
+Euler stated the handshake count in his paper on the bridges of Königsberg [@euler1741]. He needed it to show that the walk the people of the town asked for does not exist, and Chapter 9 tells that story.
 
 ::: pitfall pit:cnt-count-each-once (Count each handshake once)
 A list of the handshakes as pairs $(p, q)$ with an order has each handshake two times: as $(p, q)$ and as $(q, p)$. This is the factor 2 in @eq:cnt-handshake. Forget it and the number of handshakes comes out twice too large.
