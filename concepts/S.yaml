@@ -3752,6 +3752,46 @@
   prerequisites: [cylinder, net, surface-area-of-solid, circumference]
 
 # S12 Chapter 12
+- id: volume-of-pyramid
+  term:
+    en: volume of a pyramid
+    vi: thể tích hình chóp
+  home: S12/12-cones-and-spheres/01-cone-pyramids
+  prerequisites: [pyramid, volume-of-prism, cavalieri-principle]
+- id: volume-of-cone
+  term:
+    en: volume of a cone
+    vi: thể tích hình nón
+  home: S12/12-cones-and-spheres/02-cone-cones
+  prerequisites: [cone, volume-of-pyramid, pi-ratio]
+- id: slant-height
+  term:
+    en: slant height
+    vi: đường sinh
+  forms:
+    en: [slant heights]
+  home: S12/12-cones-and-spheres/03-cone-slant
+  prerequisites: [cone, square-root, right-triangle]
+- id: hemisphere
+  term:
+    en: hemisphere
+    vi: nửa hình cầu
+  forms:
+    en: [hemispheres]
+  home: S12/12-cones-and-spheres/04-cone-sphere-volume
+  prerequisites: [sphere]
+- id: volume-of-sphere
+  term:
+    en: volume of a sphere
+    vi: thể tích hình cầu
+  home: S12/12-cones-and-spheres/04-cone-sphere-volume
+  prerequisites: [sphere, volume-of-cylinder, volume-of-cone, cavalieri-principle]
+- id: surface-area-of-sphere
+  term:
+    en: surface area of a sphere
+    vi: diện tích mặt cầu
+  home: S12/12-cones-and-spheres/05-cone-sphere-area
+  prerequisites: [sphere, volume-of-sphere, volume-of-pyramid]
 
 # S13 Data and Chance
 # S13 Chapter 1
