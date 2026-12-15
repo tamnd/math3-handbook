@@ -1713,3 +1713,20 @@ symbols:
     meaning: the dual map of a linear map
     concept: dual-map
     volume: A2
+  # A2 Advanced Linear Algebra, Chapter 10
+  - latex: '\operatorname{rad} .'
+    meaning: the radical of a bilinear form, the vectors orthogonal to every vector
+    concept: nondegenerate-form
+    volume: A2
+  - latex: '(n_+, n_-)'
+    meaning: the signature of a real quadratic form, the numbers of positive and of negative squares
+    concept: signature
+    volume: A2
+  - latex: 'J_m'
+    meaning: the matrix of the standard alternating form on F^{2m}, with the blocks I_m and -I_m
+    concept: symplectic-basis
+    volume: A2
+  - latex: '\operatorname{Pf}(.)'
+    meaning: the Pfaffian of an alternating matrix of even order, with \det A = \operatorname{Pf}(A)^2
+    concept: alternating-form
+    volume: A2

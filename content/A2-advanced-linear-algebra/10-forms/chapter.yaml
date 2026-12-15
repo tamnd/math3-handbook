@@ -1,0 +1,5 @@
+title: Bilinear and quadratic forms
+budget: 28
+concepts: [bilinear-form, congruent-matrices, nondegenerate-form, quadratic-form-field, signature, alternating-form, symplectic-basis, hermitian-form]
+figures: [a2-form-opening, a2-form-congruence, a2-form-elimination, a2-form-finite-conic, a2-form-sylvester, a2-form-signature-table, a2-form-signature-regions, a2-form-quadrics, a2-form-hessian, a2-form-symplectic, a2-form-hermitian-cone]
+sources: [sylvester1852, hermite1855, frobenius1877, witt1937, serre1973, axler2024, hoffmankunze1971, roman2008, lang2002]

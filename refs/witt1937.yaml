@@ -1,0 +1,11 @@
+key: witt1937
+type: article
+authors: [Ernst Witt]
+title: Theorie der quadratischen Formen in beliebigen Körpern
+journal: Journal für die reine und angewandte Mathematik
+volume: 176
+year: 1937
+pages: 31-44
+doi: 10.1515/crll.1937.176.31
+open: false
+note: In German. Quadratic forms over any field of characteristic not 2. Proves the cancellation theorem and builds the ring of classes of forms now called the Witt ring.

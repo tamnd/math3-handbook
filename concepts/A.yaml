@@ -1752,3 +1752,73 @@
   home: A2/03-duality/07-dual-interpolation
   prerequisites: [dual-basis, interpolating-polynomial]
   mathlib: Lagrange.basis
+# A2 Advanced Linear Algebra, Chapter 10: Bilinear and quadratic forms.
+- id: bilinear-form
+  term:
+    en: bilinear form
+    vi: dạng song tuyến tính
+  forms:
+    en: [bilinear forms, matrix of the form, matrix of a bilinear form]
+  home: A2/10-forms/01-form-bilinear
+  prerequisites: [vector-space, field, basis]
+  mathlib: LinearMap.BilinForm
+- id: congruent-matrices
+  term:
+    en: congruent matrices
+    vi: ma trận tương đẳng
+  forms:
+    en: [congruent matrix]
+  home: A2/10-forms/01-form-bilinear
+  prerequisites: [bilinear-form, inverse-matrix]
+- id: nondegenerate-form
+  term:
+    en: nondegenerate form
+    vi: dạng không suy biến
+  forms:
+    en: [nondegenerate forms, nondegenerate, radical, radical of a form]
+  home: A2/10-forms/01-form-bilinear
+  prerequisites: [bilinear-form]
+  mathlib: LinearMap.BilinForm.Nondegenerate
+# quadratic-form-field generalizes quadratic-form (A1); the schema has no generalizes field, so quadratic-form is a prerequisite.
+- id: quadratic-form-field
+  term:
+    en: quadratic form over a field
+    vi: dạng toàn phương trên một trường
+  forms:
+    en: [quadratic forms over a field]
+  home: A2/10-forms/03-form-quadratic
+  prerequisites: [quadratic-form, bilinear-form, characteristic]
+  mathlib: QuadraticForm
+- id: signature
+  term:
+    en: signature
+    vi: ký số
+  forms:
+    en: [signatures, signature of a quadratic form, law of inertia]
+  home: A2/10-forms/04-form-inertia
+  prerequisites: [quadratic-form-field, symmetric-matrix]
+- id: alternating-form
+  term:
+    en: alternating form
+    vi: dạng thay phiên
+  forms:
+    en: [alternating forms]
+  home: A2/10-forms/06-form-alternating
+  prerequisites: [bilinear-form]
+  mathlib: LinearMap.IsAlt
+- id: symplectic-basis
+  term:
+    en: symplectic basis
+    vi: cơ sở symplectic
+  forms:
+    en: [symplectic bases]
+  home: A2/10-forms/06-form-alternating
+  prerequisites: [alternating-form, basis]
+- id: hermitian-form
+  term:
+    en: Hermitian form
+    vi: dạng Hermite
+  forms:
+    en: [Hermitian forms]
+  home: A2/10-forms/07-form-hermitian
+  prerequisites: [hermitian-inner-product, signature]
