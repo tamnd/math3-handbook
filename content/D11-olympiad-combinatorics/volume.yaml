@@ -11,11 +11,11 @@ chapters:
   - 02-invariants
   - 03-monovariants
   - 04-extremal
-  - 05-pigeonhole
-  - 06-double-counting
+  - 05-pigeonhole-arguments
+  - 06-counting-twice
   - 07-bijections
   - 08-colouring-tiling
-  - 09-graphs
+  - 09-olympiad-graphs
   - 10-combinatorial-geometry
   - 11-constructions
   - 12-games

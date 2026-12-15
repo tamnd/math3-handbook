@@ -1,0 +1,11 @@
+key: egz1961
+type: article
+authors: [P. Erdős, A. Ginzburg, A. Ziv]
+title: Theorem in the additive number theory
+journal: Bulletin of the Research Council of Israel
+volume: 10F
+year: 1961
+pages: 41-43
+url: https://renyi.hu/~p_erdos/1961-25.pdf
+open: true
+note: Shows that among any 2n - 1 integers some n have a sum divisible by n. The proof treats a prime n first and then shows that the property passes from m and n to mn.

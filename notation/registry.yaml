@@ -1268,6 +1268,9 @@ symbols:
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
     volume: N1
+    local:
+      - meaning: the least n such that every colouring of the edges of K_n with r colours has a triangle with three edges of one colour, as R_r(3)
+        scope: D11
   - latex: 'o(.)'
     meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
     concept: little-o-at-point
