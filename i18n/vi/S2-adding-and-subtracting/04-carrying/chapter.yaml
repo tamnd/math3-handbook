@@ -1,0 +1,9 @@
+title: "Khi có hơn chín đơn vị thì sao? Phép cộng có nhớ"
+budget: 14
+concepts: [carry]
+figures: [s2-carry-opening, s2-carry-place-by-place, s2-carry-columns, s2-carry-ten-steps, s2-carry-written, s2-carry-pitfall, s2-carry-hundred-steps, s2-carry-hundred-written, s2-carry-new-place, s2-carry-game, s2-carry-practice]
+sources: [ifrah2000, vandewalle2019, clements2014, ma1999, wu2011]
+source: content/S2-adding-and-subtracting/04-carrying/chapter.yaml
+source_hash: "f8e47673"
+translator: agent
+reviewed_by: ""
