@@ -51,7 +51,7 @@ $$
 
 ::: exercise exr:ord-universal-exponent {level=3}
 1. Show that $\lambda_C(n) \mid \varphi(n)$ for every $n \geq 2$, and that $\lambda_C(n)$ is even for $n \geq 3$.
-2. Show that $\lambda_C(n) = 2$ exactly when $n$ is 3, 4, 6, 8, 12 or 24. So $a^2 \equiv 1 \pmod n$ for every unit $a$ exactly when $n \mid 24$ and $n \geq 3$.
+2. Show that $\lambda_C(n) = 2$ exactly when $n$ is 3, 4, 6, 8, 12 or 24. So, for $n \geq 2$, $a^2 \equiv 1 \pmod n$ for every unit $a$ exactly when $n \mid 24$.
 :::
 
 ::: exercise exr:ord-midy {level=3}

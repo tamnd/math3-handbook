@@ -67,7 +67,7 @@ $P = p_1 \cdots p_r$ is odd, so $P^2 \equiv 1$ and $N \equiv 7 \pmod 8$. If $q \
 :::
 
 ::: solution exr:qres-product
-Let $g$ be a primitive root. The residues are $g^{2j}$ for $0 \leq j < (p - 1)/2$, with product $g^{m}$, $m = (p - 1)(p - 3)/4$. Since $g^{(p-1)/2} \equiv -1$, this is $(-1)^{(p-3)/2} = (-1)^{(p+1)/2}$. By Wilson's theorem the product of the nonresidues is $-1/(-1)^{(p+1)/2} = (-1)^{(p-1)/2}$. For $p = 7$: $1 \cdot 2 \cdot 4 \equiv 1$ and $3 \cdot 5 \cdot 6 \equiv -1$.
+Let $g$ be a primitive root. The residues are $g^{2j}$ for $0 \leq j < (p - 1)/2$, with product $g^{m}$, $m = (p - 1)(p - 3)/4$. Since $g^{(p-1)/2} \equiv -1$, this is $(-1)^{(p-3)/2} = (-1)^{(p+1)/2}$. By Wilson's theorem the product of the nonresidues is $-1/(-1)^{(p+1)/2} = (-1)^{(p-1)/2}$. For $p = 7$: $1 \cdot 2 \cdot 4 \equiv 1$ and $3 \cdot 5 \cdot 6 \equiv -1$. For $p = 13$: $1 \cdot 3 \cdot 4 \cdot 9 \cdot 10 \cdot 12 \equiv -1$ and $2 \cdot 5 \cdot 6 \cdot 7 \cdot 8 \cdot 11 \equiv 1$.
 :::
 
 ::: solution exr:qres-lift-7

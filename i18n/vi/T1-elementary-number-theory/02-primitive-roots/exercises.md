@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/T1-elementary-number-theory/02-primitive-roots/exercises.md
-source_hash: "07a45ec7"
+source_hash: "47ccd296"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ $$
 
 ::: exercise exr:ord-universal-exponent {level=3}
 1. Chứng minh rằng $\lambda_C(n) \mid \varphi(n)$ với mọi $n \geq 2$, và $\lambda_C(n)$ chẵn với $n \geq 3$.
-2. Chứng minh rằng $\lambda_C(n) = 2$ khi và chỉ khi $n$ là 3, 4, 6, 8, 12 hoặc 24. Như vậy $a^2 \equiv 1 \pmod n$ với mọi phần tử khả nghịch $a$ khi và chỉ khi $n \mid 24$ và $n \geq 3$.
+2. Chứng minh rằng $\lambda_C(n) = 2$ khi và chỉ khi $n$ là 3, 4, 6, 8, 12 hoặc 24. Như vậy, với $n \geq 2$, $a^2 \equiv 1 \pmod n$ với mọi phần tử khả nghịch $a$ khi và chỉ khi $n \mid 24$.
 :::
 
 ::: exercise exr:ord-midy {level=3}
