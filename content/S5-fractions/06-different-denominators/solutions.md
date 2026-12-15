@@ -97,7 +97,7 @@ Try $\frac{1}{2}$ as the first unit fraction. What is left?
 :::
 
 ::: solution exr:common-two-unit
-$\frac{3}{4} = \frac{1}{2} + \frac{1}{4}$, because $\frac{2}{4} + \frac{1}{4} = \frac{3}{4}$. And $\frac{5}{6} = \frac{1}{2} + \frac{1}{3}$, as in Ben's ribbon.
+$\frac{3}{4} = \frac{1}{2} + \frac{1}{4}$, because $\frac{2}{4} + \frac{1}{4} = \frac{3}{4}$. And $\frac{5}{6} = \frac{1}{2} + \frac{1}{3}$, as in the ribbon of Lan and Kim.
 :::
 
 ::: hint exr:common-game-pairs
