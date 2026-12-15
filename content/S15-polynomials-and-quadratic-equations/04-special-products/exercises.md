@@ -115,7 +115,7 @@ Which whole numbers are a difference $m^2 - n^2$ of two squares of whole numbers
 :::
 
 ::: exercise exr:sp-euclid {level=4 source=heath1921v1}
-Euclid wrote algebra as geometry. His Elements, Book II, Proposition 5, says: if a line segment is cut into two equal parts and also into two unequal parts, then the rectangle of the unequal parts, together with the square on the part between the two points of cutting, is equal to the square on the half. Let the segment have the length $2a$ and let the unequal parts be $a + b$ and $a - b$. Write the statement as an equality of polynomials and prove it. Draw a figure that shows it.
+Euclid wrote algebra as geometry. His Elements, Book II, Proposition 5, is about a line segment cut into two equal parts and also into two unequal parts. It says that the rectangle of the unequal parts, together with the square on the part between the two points of cutting, is equal to the square on the half. Let the segment have the length $2a$ and let the unequal parts be $a + b$ and $a - b$. Write the statement as an equality of polynomials and prove it. Draw a figure that shows it.
 :::
 
 ## Talk about it

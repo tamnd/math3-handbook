@@ -33,7 +33,7 @@ For the difference, put $-b$ in the place of $b$ in the first formula. Since $(-
 $$ (a - b)^2 = \left(a + (-b)\right)^2 = a^2 + 2a(-b) + (-b)^2 = a^2 - 2ab + b^2. $$
 :::
 
-The proof of the second formula shows a method that we use again and again: a formula with letters holds for all numbers, so we may put any number, or any expression, in the place of a letter.
+The proof of the second formula shows a method that we use again and again. A formula with letters holds for all numbers, so we may put any number, or any expression, in the place of a letter.
 
 @fig:sp-square-sum shows the first formula for positive $a$ and $b$. A square of side $a + b$ splits into a square $a^2$, a square $b^2$ and two rectangles $ab$.
 
