@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="263.61pt" height="83.1pt" viewBox="0 0 263.61 83.1">
+<!-- figure n3-mcon-letters from figs/N3/n3-mcon-letters.py, function letters; fig:mcon-letters -->
+<metadata id="m3-figure">{"name": "n3-mcon-letters", "source": "figs/N3/n3-mcon-letters.py", "function": "letters", "labels": ["fig:mcon-letters"], "sha256": "b34b5035244c45542b1da66b28298ea07f89882af2a5b937ac58f53261bf55c2", "alt": "Three letters drawn with thick strokes. In T, a hollow point at the top junction, and the three arms in three colours. In O, a circle in one colour with a hollow point on it. In X, a hollow point at the crossing, and the four arms in four colours."}</metadata>
+<defs>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 77 1.97 L 186 1.97 L 186 80.24 L 77 80.24 Z M 77 1.97 "/>
+</clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 191 1.97 L 260.04 1.97 L 260.04 71 L 191 71 Z M 191 1.97 "/>
+</clipPath>
+<clipPath id="clip-2">
+<path clip-rule="nonzero" d="M 165 1.97 L 248 1.97 L 248 71 L 165 71 Z M 165 1.97 "/>
+</clipPath>
+<clipPath id="clip-3">
+<path clip-rule="nonzero" d="M 165 14 L 248 14 L 248 80.24 L 165 80.24 Z M 165 14 "/>
+</clipPath>
+<clipPath id="clip-4">
+<path clip-rule="nonzero" d="M 191 14 L 260.04 14 L 260.04 80.24 L 191 80.24 Z M 191 14 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="1.993" stroke="#1d4ed8" stroke-miterlimit="10" d="M 17.69 -13.35 L 44.42 -13.35 " transform="matrix(0.989, 0, 0, -0.989, -0.511, 2.532)"/>
+<path fill="none" stroke-width="1.993" stroke="#b45309" stroke-miterlimit="10" d="M 71.18 -13.35 L 44.42 -13.35 " transform="matrix(0.989, 0, 0, -0.989, -0.511, 2.532)"/>
+<path fill="none" stroke-width="1.993" stroke="#0d9488" stroke-miterlimit="10" d="M 44.42 -66.84 L 44.42 -13.35 " transform="matrix(0.989, 0, 0, -0.989, -0.511, 2.532)"/>
+<g clip-path="url(#clip-0)">
+<path fill="none" stroke-width="1.993" stroke="#1d4ed8" stroke-miterlimit="10" d="M 160.3 -40.11 C 160.3 -25.35 148.33 -13.38 133.57 -13.38 C 118.81 -13.38 106.84 -25.35 106.84 -40.11 C 106.84 -54.87 118.81 -66.84 133.57 -66.84 C 148.33 -66.84 160.3 -54.87 160.3 -40.11 Z M 160.3 -40.11 " transform="matrix(0.989, 0, 0, -0.989, -0.511, 2.532)"/>
+</g>
+<g clip-path="url(#clip-1)">
+<path fill="none" stroke-width="1.993" stroke="#1d4ed8" stroke-miterlimit="10" d="M 249.42 -13.35 L 222.69 -40.11 " transform="matrix(0.989, 0, 0, -0.989, -0.511, 2.532)"/>
+</g>
+<g clip-path="url(#clip-2)">
+<path fill="none" stroke-width="1.993" stroke="#b45309" stroke-miterlimit="10" d="M 195.96 -13.35 L 222.69 -40.11 " transform="matrix(0.989, 0, 0, -0.989, -0.511, 2.532)"/>
+</g>
+<g clip-path="url(#clip-3)">
+<path fill="none" stroke-width="1.993" stroke="#0d9488" stroke-miterlimit="10" d="M 195.96 -66.84 L 222.69 -40.11 " transform="matrix(0.989, 0, 0, -0.989, -0.511, 2.532)"/>
+</g>
+<g clip-path="url(#clip-4)">
+<path fill="none" stroke-width="1.993" stroke="#86198f" stroke-miterlimit="10" d="M 249.42 -66.84 L 222.69 -40.11 " transform="matrix(0.989, 0, 0, -0.989, -0.511, 2.532)"/>
+</g>
+<path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 46.61 -13.35 C 46.61 -12.14 45.63 -11.16 44.42 -11.16 C 43.21 -11.16 42.23 -12.14 42.23 -13.35 C 42.23 -14.56 43.21 -15.54 44.42 -15.54 C 45.63 -15.54 46.61 -14.56 46.61 -13.35 Z M 46.61 -13.35 " transform="matrix(0.989, 0, 0, -0.989, -0.511, 2.532)"/>
+<path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 135.76 -13.35 C 135.76 -12.14 134.78 -11.16 133.57 -11.16 C 132.36 -11.16 131.38 -12.14 131.38 -13.35 C 131.38 -14.56 132.36 -15.54 133.57 -15.54 C 134.78 -15.54 135.76 -14.56 135.76 -13.35 Z M 135.76 -13.35 " transform="matrix(0.989, 0, 0, -0.989, -0.511, 2.532)"/>
+<path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 224.89 -40.11 C 224.89 -38.9 223.9 -37.92 222.69 -37.92 C 221.48 -37.92 220.5 -38.9 220.5 -40.11 C 220.5 -41.32 221.48 -42.3 222.69 -42.3 C 223.9 -42.3 224.89 -41.32 224.89 -40.11 Z M 224.89 -40.11 " transform="matrix(0.989, 0, 0, -0.989, -0.511, 2.532)"/>
+</svg>

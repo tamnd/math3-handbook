@@ -1,0 +1,11 @@
+key: knasterkuratowski1921
+type: article
+authors: [Bronisław Knaster, Kazimierz Kuratowski]
+title: Sur les ensembles connexes
+journal: Fundamenta Mathematicae
+volume: 2
+year: 1921
+pages: 206-255
+doi: 10.4064/fm-2-1-206-255
+open: true
+note: In French. The first long study of connected sets for their own sake, with components and cut points. It contains a connected set of the plane that becomes totally disconnected when one point is removed, now called the Knaster-Kuratowski fan.

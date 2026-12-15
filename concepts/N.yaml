@@ -2648,3 +2648,93 @@
   home: N3/05-continuous-maps/05-mcont-uniform
   prerequisites: [uniformly-continuous-map, supremum]
   mathlib: none
+- id: separation
+  term:
+    en: separation
+    vi: phép tách
+  forms:
+    en: [separations]
+    vi: [các phép tách]
+  home: N3/06-connectedness/01-mcon-connected
+  prerequisites: [metric-open-set]
+  mathlib: none
+- id: connected-set
+  term:
+    en: connected set
+    vi: tập liên thông
+  forms:
+    en: [connected, connected sets, connected space, connected metric space]
+    vi: [liên thông, không gian liên thông]
+  home: N3/06-connectedness/01-mcon-connected
+  prerequisites: [separation, metric-subspace, relatively-open]
+  mathlib: IsConnected
+- id: metric-connected-component
+  term:
+    en: component
+    vi: thành phần liên thông
+  forms:
+    en: [components, connected component, connected components]
+    vi: [các thành phần liên thông]
+  home: N3/06-connectedness/04-mcon-components
+  prerequisites: [connected-set]
+  mathlib: connectedComponent
+- id: totally-disconnected
+  term:
+    en: totally disconnected
+    vi: hoàn toàn không liên thông
+  forms:
+    en: [totally disconnected space, totally disconnected spaces]
+    vi: [không gian hoàn toàn không liên thông]
+  home: N3/06-connectedness/04-mcon-components
+  prerequisites: [metric-connected-component]
+  mathlib: TotallyDisconnectedSpace
+- id: epsilon-chain
+  term:
+    en: ε-chain
+    vi: ε-xích
+  forms:
+    en: [ε-chains, epsilon-chain, epsilon-chains]
+    vi: [các ε-xích]
+  home: N3/06-connectedness/04-mcon-components
+  prerequisites: [metric-space]
+  mathlib: none
+- id: metric-path
+  term:
+    en: path in a metric space
+    vi: đường đi trong không gian mêtric
+  forms:
+    en: [path, paths]
+    vi: [đường đi]
+  home: N3/06-connectedness/05-mcon-paths
+  prerequisites: [continuous-map]
+  mathlib: Path
+- id: metric-path-connected
+  term:
+    en: path-connected space
+    vi: không gian liên thông đường
+  forms:
+    en: [path-connected, path-connected set, path-connected sets, path-connected spaces]
+    vi: [liên thông đường, tập liên thông đường]
+  home: N3/06-connectedness/05-mcon-paths
+  prerequisites: [metric-path]
+  mathlib: IsPathConnected
+- id: topologists-sine-curve
+  term:
+    en: topologist's sine curve
+    vi: đường cong sin của nhà tô pô
+  forms:
+    en: [topologist's sine curves]
+    vi: [đường cong sin tô pô]
+  home: N3/06-connectedness/05-mcon-paths
+  prerequisites: [connected-set, metric-path-connected]
+  mathlib: none
+- id: cut-point
+  term:
+    en: cut point
+    vi: điểm cắt
+  forms:
+    en: [cut points]
+    vi: [các điểm cắt]
+  home: N3/06-connectedness/06-mcon-uses
+  prerequisites: [connected-set, homeomorphism]
+  mathlib: none

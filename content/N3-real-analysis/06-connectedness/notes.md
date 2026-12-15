@@ -1,0 +1,21 @@
+---
+title: Notes
+---
+
+## History
+
+The intermediate value theorem is older than the notion of a connected set. Bernard Bolzano proved it in 1817 without an appeal to geometry [@russ1980; @oconnor2005b], and N1 tells that story. The property of the interval behind his proof waited another century for its present form.
+
+Georg Cantor gave the first definition in 1883, in the fifth part of his series on sets of points [@cantor1883]. He called a set of points connected when any two of its points are joined, for each $\varepsilon > 0$, by finitely many points of the set with steps less than $\varepsilon$. These are the ε-chains of @sec:mcon-components. Cantor then called a continuum a perfect set that is connected in this sense. Under his definition $\mathbb{Q}$ is connected, and @exr:mcon-epsilon-chains shows that his definition agrees with the present one only for compact sets.
+
+Camille Jordan and Arthur Schoenflies worked with closed and bounded sets of the plane, where the chain definition does well [@wilder1978]. For sets that are not closed it fails, and the present definition appeared between 1905 and 1914. N. J. Lennes announced it in 1905 and published it in 1911 [@lennes1911]: a set is connected when it is not the union of two nonempty sets of which neither contains a limit point of the other. Frigyes Riesz gave a similar definition, and Felix Hausdorff put the definition into his book of 1914 [@hausdorff1914]. Hausdorff also defined the components of a set as its largest connected subsets. Raymond Wilder traced this history in a short article [@wilder1978].
+
+Connected sets became a subject of their own with the long paper of Bronisław Knaster and Kazimierz Kuratowski of 1921 [@knasterkuratowski1921]. It studies components and cut points, and it gives a connected set of the plane that becomes totally disconnected when one point is removed. Wacław Sierpiński proved in 1918 that a continuum is not a union of countably many disjoint nonempty closed sets, when there are at least two of them [@sierpinski1918]. @exr:mcon-sierpinski proves this for $[0, 1]$.
+
+## Where it goes
+
+Chapter 8 proves fixed point theorems by contraction, and compares them with the fixed point of @ex:mcon-fixed-point, which needs no contraction. In Chapter 11 the mean value inequality for maps between normed spaces works on sets that contain the segment between any two of their points. On open connected sets it shows that a map with zero derivative is constant, as in @exr:mcon-discrete-values. In complex analysis, the subject of N5, a domain is an open connected set of the plane. There the paths of @thm:mcon-open-path-connected carry the integrals, and connectedness makes a holomorphic function that vanishes on a small disc vanish everywhere. On shelf G, the volume on topology defines connectedness and path components for topological spaces, and uses the fundamental group to tell apart spaces that cut points cannot, such as $\mathbb{R}^2$ and $\mathbb{R}^3$.
+
+## Other books
+
+[@rudin1976, Chapter 2] defines connected sets by separated sets, as Lennes did, and proves that the connected subsets of $\mathbb{R}$ are the intervals. [@pugh2015, Chapter 2] treats connectedness and path-connectedness, with many pictures. [@tao2016b, Chapter 2] treats connected metric spaces, with the intermediate value theorem as a corollary. [@searcoid2006] treats connectedness in metric spaces, with many examples. [@munkres2000, Chapter 3] treats connected and path-connected spaces in general topology, with components, path components and local connectedness. Mathlib calls a set preconnected when it has no separation (`IsPreconnected`), and connected when it is also not empty (`IsConnected`). The intervals are the preconnected subsets of $\mathbb{R}$ by `isPreconnected_iff_ordConnected`, and the intermediate value theorem is `IsPreconnected.intermediate_value`. Images and closures are `IsPreconnected.image` and `IsConnected.closure`. The component of a point is `connectedComponent`, and a totally disconnected space is `TotallyDisconnectedSpace`. Paths are `Path`, path-connected sets are `IsPathConnected`, and `IsPathConnected.isConnected` and `IsOpen.isConnected_iff_isPathConnected` are @thm:mcon-path-connected and @thm:mcon-open-path-connected [@mathlib2026].

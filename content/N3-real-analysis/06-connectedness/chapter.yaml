@@ -1,0 +1,5 @@
+title: Connectedness
+budget: 22
+concepts: [separation, connected-set, metric-connected-component, totally-disconnected, epsilon-chain, metric-path, metric-path-connected, topologists-sine-curve, cut-point]
+figures: [n3-mcon-opening, n3-mcon-supremum-proof, n3-mcon-union-common-point, n3-mcon-components, n3-mcon-sine-curve, n3-mcon-open-path, n3-mcon-letters]
+sources: [cantor1883, wilder1978, lennes1911, hausdorff1914, knasterkuratowski1921, sierpinski1918, russ1980, rudin1976, pugh2015, tao2016b, searcoid2006, munkres2000, mathlib2026]

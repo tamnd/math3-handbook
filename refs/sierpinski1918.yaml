@@ -1,0 +1,11 @@
+key: sierpinski1918
+type: article
+authors: [Wacław Sierpiński]
+title: Un théorème sur les continus
+journal: Tôhoku Mathematical Journal
+volume: 13
+year: 1918
+pages: 300-303
+url: https://www.jstage.jst.go.jp/article/tmj1911/13/0/13_0_300/_article
+open: true
+note: In French. Proves that a continuum, a compact connected set with more than one point, is not the union of countably many, and at least two, disjoint nonempty closed sets.
