@@ -1,0 +1,9 @@
+title: Hàm sinh
+budget: 28
+concepts: [formal-power-series, ordinary-generating-function, catalan-number, integer-partition, exponential-generating-function]
+figures: [d1-binary-trees, d1-convolution, d1-dyck-paths, d1-triangulations, d1-catalan-bijections, d1-ferrers, d1-odd-distinct, d1-partition-growth, d1-egf-derangements]
+sources: [graham1994, stanley2012, levin2019, wilf2006, stanley2015, andrews1976, euler1748, catalan1838, glaisher1883, franklin1881, hardyramanujan1918]
+source: content/D1-discrete-mathematics/07-generating-functions/chapter.yaml
+source_hash: "c82931ae"
+translator: agent
+reviewed_by: ""
