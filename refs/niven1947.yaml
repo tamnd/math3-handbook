@@ -1,0 +1,12 @@
+key: niven1947
+type: article
+authors: [Ivan Niven]
+title: "A simple proof that π is irrational"
+journal: Bulletin of the American Mathematical Society
+volume: 53
+number: 6
+year: 1947
+pages: "509"
+doi: 10.1090/S0002-9904-1947-08821-2
+open: true
+note: A proof on one page. A polynomial times the sine has an integral that is an integer and lies strictly between 0 and 1.

@@ -1,0 +1,5 @@
+title: The elementary functions
+budget: 34
+concepts: [exponential-function, natural-logarithm, real-power, sine, cosine, pi, tangent-function, arctangent, hyperbolic-sine, hyperbolic-cosine]
+figures: [n1-exp-log, n1-exp-partial-sums, n1-log-area, n1-power-family, n1-exp-growth, n1-sin-cos, n1-first-zero-cos, n1-unit-circle, n1-tan-arctan, n1-leibniz-partial-sums, n1-sinh-cosh, n1-pi-bounds, n1-niven-integrand]
+sources: [rudin1976, spivak2008, hairer2008, abbott2015, heath1921, niven1947, oconnor2000m, oconnor1998e, oconnor2004l, aigner2018]

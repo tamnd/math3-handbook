@@ -677,3 +677,76 @@
     en: [inflection points]
   home: N1/08-mean-value/08-mvt-sketch
   prerequisites: [convex-function, derivative]
+# N1 Calculus, Chapter 16
+- id: exponential-function
+  term:
+    en: exponential function
+  forms:
+    en: [exponential functions]
+  home: N1/16-elementary-functions/01-elem-exp
+  prerequisites: [series, absolute-convergence, cauchy-product, euler-number]
+  mathlib: Real.exp
+- id: natural-logarithm
+  term:
+    en: natural logarithm
+  forms:
+    en: [natural logarithms]
+  home: N1/16-elementary-functions/02-elem-log
+  prerequisites: [exponential-function, strictly-monotone]
+  mathlib: Real.log
+- id: real-power
+  term:
+    en: real power
+  forms:
+    en: [real powers]
+  home: N1/16-elementary-functions/03-elem-powers
+  prerequisites: [exponential-function, natural-logarithm]
+  mathlib: Real.rpow
+- id: sine
+  term:
+    en: sine
+  forms:
+    en: [sines]
+  home: N1/16-elementary-functions/05-elem-sin-cos
+  prerequisites: [series, absolute-convergence]
+  mathlib: Real.sin
+- id: cosine
+  term:
+    en: cosine
+  forms:
+    en: [cosines]
+  home: N1/16-elementary-functions/05-elem-sin-cos
+  prerequisites: [series, absolute-convergence]
+  mathlib: Real.cos
+- id: pi
+  term:
+    en: pi
+  home: N1/16-elementary-functions/06-elem-pi
+  prerequisites: [cosine]
+  mathlib: Real.pi
+- id: tangent-function
+  term:
+    en: tangent
+  forms:
+    en: [tangents]
+  home: N1/16-elementary-functions/07-elem-tan-arctan
+  prerequisites: [sine, cosine]
+  mathlib: Real.tan
+- id: arctangent
+  term:
+    en: arctangent
+  home: N1/16-elementary-functions/07-elem-tan-arctan
+  prerequisites: [tangent-function, strictly-monotone]
+  mathlib: Real.arctan
+- id: hyperbolic-sine
+  term:
+    en: hyperbolic sine
+  home: N1/16-elementary-functions/08-elem-hyperbolic
+  prerequisites: [exponential-function]
+  mathlib: Real.sinh
+- id: hyperbolic-cosine
+  term:
+    en: hyperbolic cosine
+  home: N1/16-elementary-functions/08-elem-hyperbolic
+  prerequisites: [exponential-function]
+  mathlib: Real.cosh
