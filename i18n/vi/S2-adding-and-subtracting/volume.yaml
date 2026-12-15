@@ -1,0 +1,25 @@
+code: S2
+title: Cộng và trừ
+slug: adding-and-subtracting
+level: elementary
+grades: [1, 2]
+budget: 170
+prerequisites: [S1]
+lean_lib: S2
+chapters:
+  - 01-hundreds-tens-ones
+  - 02-count-to-1000
+  - 03-add-in-your-head
+  - 04-carrying
+  - 05-break-a-ten
+  - 06-columns
+  - 07-check-and-estimate
+  - 08-bar-model
+  - 09-centimetres-and-metres
+  - 10-coins-and-notes
+  - 11-what-time
+  - 12-picture-graphs
+source: content/S2-adding-and-subtracting/volume.yaml
+source_hash: "ef6ff56b"
+translator: agent
+reviewed_by: ""
