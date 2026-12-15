@@ -10,7 +10,7 @@ Một người đang bơi ở điểm $P$ trên một cái hồ và muốn vào 
 
 ## Điểm gần nhất của một đường thẳng
 
-[Khoảng cách từ một điểm đến một đường thẳng]{.idx sub=“từ một điểm đến một đường thẳng”} là khoảng cách nhỏ nhất từ điểm đó đến các điểm của đường thẳng. Mệnh đề sau tìm điểm của đường thẳng tại đó khoảng cách nhỏ nhất này đạt được.
+[Khoảng cách từ một điểm đến một đường thẳng]{.idx sub="từ một điểm đến một đường thẳng"} là khoảng cách nhỏ nhất từ điểm đó đến các điểm của đường thẳng. Mệnh đề sau tìm điểm của đường thẳng tại đó khoảng cách nhỏ nhất này đạt được.
 
 ::: proposition prop:line-foot (Chân đường vuông góc)
 Cho $\ell$ là đường thẳng $\mathbf{r} = \mathbf{a} + t\mathbf{d}$, và cho $P$ là điểm có vectơ vị trí $\mathbf{p}$. Gọi $F$ là điểm của $\ell$ ứng với tham số

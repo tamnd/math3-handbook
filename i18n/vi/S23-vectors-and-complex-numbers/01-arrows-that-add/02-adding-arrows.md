@@ -100,7 +100,7 @@ Nhờ (b), ta có thể bỏ dấu ngoặc và viết $\mathbf{u} + \mathbf{v} +
 Đi từ $A$ đến $B$ rồi quay lại, bạn vẫn đứng yên tại chỗ. Dịch chuyển quay lại có một cái tên.
 
 ::: definition def:opposite-vector (Vectơ đối)
-Cho $\mathbf{v} = \overrightarrow{AB}$ là một vectơ. **Vectơ đối** của $\mathbf{v}$ là $-\mathbf{v} = \overrightarrow{BA}$. Với hai vectơ $\mathbf{u}$ và $\mathbf{v}$, [hiệu]{.idx sub=“của hai vectơ”} là $\mathbf{u} - \mathbf{v} = \mathbf{u} + (-\mathbf{v})$.
+Cho $\mathbf{v} = \overrightarrow{AB}$ là một vectơ. **Vectơ đối** của $\mathbf{v}$ là $-\mathbf{v} = \overrightarrow{BA}$. Với hai vectơ $\mathbf{u}$ và $\mathbf{v}$, [hiệu]{.idx sub="của hai vectơ"} là $\mathbf{u} - \mathbf{v} = \mathbf{u} + (-\mathbf{v})$.
 :::
 
 ::: lean def:opposite-vector

@@ -62,7 +62,7 @@ Hai đường thẳng song song khi các vectơ chỉ phương của chúng cùn
 Hai đường thẳng cắt nhau tạo thành bốn góc tại giao điểm: hai góc bằng nhau $\theta$ và hai góc bằng nhau $180^\circ - \theta$. Góc giữa hai đường thẳng là góc không lớn hơn $90^\circ$. [[angle>|Góc]] giữa hai vectơ ở Chương 3 có thể lớn hơn $90^\circ$, nên ta phải cẩn thận.
 
 ::: proposition prop:line-angle (Góc giữa hai đường thẳng)
-Cho hai đường thẳng có vectơ chỉ phương $\mathbf{d}$ và $\mathbf{e}$. [Góc giữa hai đường thẳng]{.idx sub=“giữa hai đường thẳng”} là góc $\theta$ thỏa mãn $0^\circ \le \theta \le 90^\circ$ và
+Cho hai đường thẳng có vectơ chỉ phương $\mathbf{d}$ và $\mathbf{e}$. [Góc giữa hai đường thẳng]{.idx sub="giữa hai đường thẳng"} là góc $\theta$ thỏa mãn $0^\circ \le \theta \le 90^\circ$ và
 $$ \cos\theta = \frac{|\mathbf{d} \cdot \mathbf{e}|}{\lVert \mathbf{d} \rVert \, \lVert \mathbf{e} \rVert}. $$ {#eq:line-angle}
 Đặc biệt, hai đường thẳng vuông góc khi và chỉ khi $\mathbf{d} \cdot \mathbf{e} = 0$.
 :::

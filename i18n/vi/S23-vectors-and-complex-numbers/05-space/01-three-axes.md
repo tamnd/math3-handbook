@@ -32,7 +32,7 @@ $$ \mathbf{p} = \overrightarrow{OP} = x\mathbf{e}_1 + y\mathbf{e}_2 + z\mathbf{e
 Ba số này là các [[component|thành phần]] của $\mathbf{p}$. Trong bài viết, ta viết $(x, y, z)$, như trong mặt phẳng.
 
 ::: example ex:space-point-box
-Để đến $P = (3, 4, 2)$, ta đi 3 đơn vị dọc theo trục $x$, rồi 4 đơn vị song song với trục $y$, rồi 2 đơn vị lên trên (@fig:space-box). Ba dịch chuyển là $3\mathbf{e}_1$, $4\mathbf{e}_2$ và $2\mathbf{e}_3$, và tổng của chúng là $\mathbf{p}$. [Hình hộp]{.idx sub=“qua một điểm”} có hai đỉnh đối diện $O$ và $P$ và có các cạnh song song với các trục có ba kích thước 3, 4 và 2. Hình vẽ hình hộp này cho thấy $P$ nằm ở đâu, điều mà một dấu chấm đơn lẻ trên trang giấy phẳng không làm được.
+Để đến $P = (3, 4, 2)$, ta đi 3 đơn vị dọc theo trục $x$, rồi 4 đơn vị song song với trục $y$, rồi 2 đơn vị lên trên (@fig:space-box). Ba dịch chuyển là $3\mathbf{e}_1$, $4\mathbf{e}_2$ và $2\mathbf{e}_3$, và tổng của chúng là $\mathbf{p}$. [Hình hộp]{.idx sub="qua một điểm"} có hai đỉnh đối diện $O$ và $P$ và có các cạnh song song với các trục có ba kích thước 3, 4 và 2. Hình vẽ hình hộp này cho thấy $P$ nằm ở đâu, điều mà một dấu chấm đơn lẻ trên trang giấy phẳng không làm được.
 :::
 
 ::: figure fig:space-box {fig=s23-space-box width=0.95}

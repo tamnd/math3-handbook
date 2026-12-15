@@ -15,7 +15,7 @@ Như ở Chương 2, ta cố định một điểm $O$ làm gốc tọa độ, v
 ::: definition def:line-vector-equation (Phương trình vectơ của đường thẳng)
 Cho $A$ là một điểm có vectơ vị trí $\mathbf{a}$, và $\mathbf{d}$ là một vectơ khác vectơ không. Đường thẳng đi qua $A$ theo hướng $\mathbf{d}$ là tập hợp các điểm có vectơ vị trí
 $$ \mathbf{r} = \mathbf{a} + t\mathbf{d}, \qquad t \text{ là một số thực}. $$ {#eq:line-vector}
-Đây là một phương trình vectơ của đường thẳng. Vectơ $\mathbf{d}$ là một **vectơ chỉ phương** của đường thẳng, và số $t$ là [tham số]{.idx sub=“của đường thẳng”}.
+Đây là một phương trình vectơ của đường thẳng. Vectơ $\mathbf{d}$ là một **vectơ chỉ phương** của đường thẳng, và số $t$ là [tham số]{.idx sub="của đường thẳng"}.
 :::
 
 ::: lean def:line-vector-equation
@@ -23,7 +23,7 @@ $$ \mathbf{r} = \mathbf{a} + t\mathbf{d}, \qquad t \text{ là một số thực}
 
 Tập hợp này là một [[line>|đường thẳng]] theo nghĩa hình học. Gọi $B$ là điểm sao cho $\overrightarrow{AB} = \mathbf{d}$. Theo @prop:collinear-points, điểm $P$ nằm trên đường thẳng $AB$ khi và chỉ khi $\overrightarrow{AP} = t\mathbf{d}$ với một số $t$ nào đó. Theo @eq:difference, $\overrightarrow{AP} = \mathbf{p} - \mathbf{a}$. Vậy $P$ nằm trên đường thẳng $AB$ khi và chỉ khi $\mathbf{p} = \mathbf{a} + t\mathbf{d}$. Mỗi điểm của đường thẳng ứng với đúng một giá trị của $t$, vì số trong @prop:collinear-points là duy nhất.
 
-@fig:line-vector-form dựng đường thẳng qua ba bước. Đầu tiên là một điểm và một hướng. Sau đó mỗi giá trị của $t$ cho một điểm, và tất cả các giá trị cùng nhau cho cả [đường thẳng]{.idx sub=“phương trình vectơ của”}.
+@fig:line-vector-form dựng đường thẳng qua ba bước. Đầu tiên là một điểm và một hướng. Sau đó mỗi giá trị của $t$ cho một điểm, và tất cả các giá trị cùng nhau cho cả [đường thẳng]{.idx sub="phương trình vectơ của"}.
 
 ::: figure fig:line-vector-form {fig=s23-line-vector-form width=0.95}
 Đường thẳng đi qua $A$ theo hướng $\mathbf{d}$. (a) Một điểm $A$ và một vectơ chỉ phương $\mathbf{d}$. (b) Giá trị $t = 2$ cho điểm có vectơ vị trí $\mathbf{a} + 2\mathbf{d}$. (c) Mọi giá trị thực của $t$ cho mọi điểm của đường thẳng.
