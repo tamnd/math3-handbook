@@ -47,7 +47,7 @@ msc: [11A, 11D, 11Y]
 status: planned
 ```
 
-**Why read it.** F1 teaches congruences, Fermat's little theorem and the Chinese remainder theorem. This volume asks the next questions: which primes are sums of two squares, when $x^2 \equiv a \pmod p$ has a solution, which equations have integer solutions, and how a computer tests a 600-digit number for primality. It needs only F1, so a strong high school student can read it, and its last chapter gives the methods of olympiad number theory.
+**Why read it.** F1 teaches congruences, Fermat's little theorem and the Chinese remainder theorem. This volume asks the next questions: which primes are sums of two squares, which numbers are squares modulo a prime, which equations have integer solutions, and how a computer tests a 600-digit number for primality. It needs only F1, so a strong high school student can read it, and its last chapter gives the methods of olympiad number theory.
 
 **Milestone.** The law of quadratic reciprocity, with two proofs: one by Gauss's lemma and counting lattice points, one by Gauss sums.
 
