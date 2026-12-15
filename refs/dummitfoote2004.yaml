@@ -1,0 +1,10 @@
+key: dummitfoote2004
+type: book
+authors: [David S. Dummit, Richard M. Foote]
+title: Abstract Algebra
+edition: 3
+publisher: Wiley
+year: 2004
+isbn: 978-0-471-43334-7
+open: false
+note: A long standard text on groups, rings, modules and fields. Chapter 2 treats subgroups, cyclic groups, generated subgroups and the lattice of subgroups; Section 3.2 treats cosets and Lagrange's theorem; Proposition 18 of Section 9.5 proves that a finite subgroup of the multiplicative group of a field is cyclic.

@@ -1,0 +1,5 @@
+title: Subgroups, cosets and Lagrange's theorem
+budget: 30
+concepts: [subgroup, subgroup-generated, cyclic-group, cayley-graph, quaternion-group, subgroup-coset, group-index, subgroup-lattice]
+figures: [a3-cos-opening, a3-cos-lattice-z12, a3-cos-roots-subgroups, a3-cos-cayley-dihedral, a3-cos-cayley-s3, a3-cos-cayley-z2, a3-cos-cosets-d4, a3-cos-left-right, a3-cos-lagrange-bricks, a3-cos-q8-lattice]
+sources: [roth2001, cayley1878, hamilton1844, dummitfoote2004, armstrong1988]

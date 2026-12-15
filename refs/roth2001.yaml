@@ -1,0 +1,12 @@
+key: roth2001
+type: article
+authors: [Richard L. Roth]
+title: "A History of Lagrange's Theorem on Groups"
+journal: Mathematics Magazine
+volume: 74
+number: 2
+year: 2001
+pages: 99-108
+doi: 10.1080/0025570X.2001.11953045
+open: false
+note: Traces the theorem that the order of a subgroup divides the order of the group from Lagrange's work of 1770 and 1771 on the values that a function of the roots of an equation takes under the permutations of the roots, through the special cases of Fermat and Euler, to its statement for abstract groups.

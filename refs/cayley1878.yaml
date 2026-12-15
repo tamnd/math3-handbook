@@ -1,0 +1,12 @@
+key: cayley1878
+type: article
+authors: [Arthur Cayley]
+title: "Desiderata and Suggestions: No. 2. The Theory of Groups: Graphical Representation"
+journal: American Journal of Mathematics
+volume: 1
+number: 2
+year: 1878
+pages: 174
+doi: 10.2307/2369306
+open: true
+note: A short note that represents a finite group by a graph on its elements, with a kind of line for each generator. These are the first Cayley graphs.
