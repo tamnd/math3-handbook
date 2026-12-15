@@ -1,0 +1,9 @@
+title: "Tự động hóa"
+budget: 30
+concepts: [simp-set, normal-form, decision-procedure, proof-certificate, farkas-lemma]
+figures: [f4-auto-opening, f4-auto-simp-rewrite, f4-auto-simp-loop, f4-auto-ring-normal, f4-auto-linarith-certificate, f4-auto-fourier-motzkin, f4-auto-positivity-tree, f4-auto-aesop-search, f4-auto-timing]
+sources: [farkas1902, fourier1826, motzkin1936, presburger1929, pugh1991, nelson1980, limperg2023aesop, demoura2021, mathlib2020, avigad2020mil]
+source: content/F4-formal-mathematics/07-automation/chapter.yaml
+source_hash: "2d6afc16"
+translator: agent
+reviewed_by: ""

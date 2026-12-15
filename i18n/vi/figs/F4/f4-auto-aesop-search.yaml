@@ -1,0 +1,10 @@
+# The labels of figs/F4/f4-auto-aesop-search.py in Vietnamese.
+'goal': 'mục tiêu'
+'goal after a safe rule': 'sau quy tắc an toàn'
+'goal, $p = 0.5$': 'mục tiêu, $p = 0.5$'
+'goal, $p = 0.25$': 'mục tiêu, $p = 0.25$'
+'safe rule': 'quy tắc an toàn'
+'unsafe, 50\%': 'không an toàn, 50\%'
+'unsafe, 25\%': 'không an toàn, 25\%'
+'no rule proves it: fails': 'không quy tắc nào chứng minh được: thất bại'
+'proved': 'đã chứng minh'

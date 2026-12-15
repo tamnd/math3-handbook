@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-auto-simp-loop.py in Vietnamese.
+'\texttt{F4.f\_eq}': '\texttt{F4.f\_eq}'
+'\texttt{F4.g\_eq}': '\texttt{F4.g\_eq}'
+'no normal form: \texttt{simp} stops at its limit of recursion': 'không có dạng chuẩn tắc: \texttt{simp} dừng ở giới hạn đệ quy'

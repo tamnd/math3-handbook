@@ -1,0 +1,13 @@
+# The labels of figs/F4/f4-auto-simp-rewrite.py in Vietnamese.
+'\texttt{(}\textcolor{accent}{\texttt{a\ +\ 0}}\texttt{)\ *\ 1\ +\ 0\ *\ b\ =\ a}': '\texttt{(}\textcolor{accent}{\texttt{a\ +\ 0}}\texttt{)\ *\ 1\ +\ 0\ *\ b\ =\ a}'
+'\texttt{add\_zero}': '\texttt{add\_zero}'
+'\textcolor{accent}{\texttt{a\ *\ 1}}\texttt{\ +\ 0\ *\ b\ =\ a}': '\textcolor{accent}{\texttt{a\ *\ 1}}\texttt{\ +\ 0\ *\ b\ =\ a}'
+'\texttt{mul\_one}': '\texttt{mul\_one}'
+'\texttt{a\ +\ }\textcolor{accent}{\texttt{0\ *\ b}}\texttt{\ =\ a}': '\texttt{a\ +\ }\textcolor{accent}{\texttt{0\ *\ b}}\texttt{\ =\ a}'
+'\texttt{zero\_mul}': '\texttt{zero\_mul}'
+'\textcolor{accent}{\texttt{a\ +\ 0}}\texttt{\ =\ a}': '\textcolor{accent}{\texttt{a\ +\ 0}}\texttt{\ =\ a}'
+'\textcolor{accent}{\texttt{a\ =\ a}}': '\textcolor{accent}{\texttt{a\ =\ a}}'
+'\texttt{eq\_self}': '\texttt{eq\_self}'
+'\texttt{True}': '\texttt{True}'
+'goal': 'mục tiêu'
+'closed': 'đã đóng'
