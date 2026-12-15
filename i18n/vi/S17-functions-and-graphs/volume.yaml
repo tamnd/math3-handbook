@@ -1,0 +1,27 @@
+code: S17
+title: Hàm số và đồ thị
+description: >-
+  Hàm số là ngôn ngữ của khoa học. Bạn sẽ thấy một công thức như một hình vẽ, thay đổi hình vẽ bằng cách thay đổi công thức, và đọc ra các nghiệm cùng hình dạng của một đồ thị từ công thức của nó.
+slug: functions-and-graphs
+level: high
+grades: [10, 11]
+budget: 340
+prerequisites: [S15]
+lean_lib: S17
+chapters:
+  - 01-function-machine
+  - 02-moving-graphs
+  - 03-symmetry
+  - 04-absolute-value-functions
+  - 05-composite-functions
+  - 06-inverse
+  - 07-dividing-polynomials
+  - 08-remainder-factor
+  - 09-rational-roots
+  - 10-polynomial-graphs
+  - 11-rational-functions
+  - 12-sign-charts
+source: content/S17-functions-and-graphs/volume.yaml
+source_hash: "05d63e13"
+translator: agent
+reviewed_by: ""
