@@ -5,7 +5,7 @@ title: Other norms
 In a city with a grid of streets, a taxi from the corner $(0, 0)$ to the corner $(3, 4)$ drives $3 + 4 = 7$ blocks, whatever its route along the streets. A king on a chess board needs $\max(3, 4) = 4$ moves to go 3 squares across and 4 squares up, since a diagonal move changes both coordinates at once. Both numbers measure how far $(3, 4)$ is from the origin, and neither one is the Euclidean distance 5. All three measures share the properties that make a size of a vector useful.
 
 ::: definition def:rn-norm (Norm)
-A **norm** on $\mathbb{R}^n$ is a function $N \colon \mathbb{R}^n \to \mathbb{R}$ such that for all $\mathbf{x}$ and $\mathbf{y}$ in $\mathbb{R}^n$ and each real number $c$:
+A **norm** on $\mathbb{R}^n$ is a function $\nu \colon \mathbb{R}^n \to \mathbb{R}$ such that for all $\mathbf{x}$ and $\mathbf{y}$ in $\mathbb{R}^n$ and each real number $c$:
 
 1. $\nu(\mathbf{x}) \ge 0$, and $\nu(\mathbf{x}) = 0$ only when $\mathbf{x} = \mathbf{0}$;
 2. $\nu(c\mathbf{x}) = |c| \, \nu(\mathbf{x})$;

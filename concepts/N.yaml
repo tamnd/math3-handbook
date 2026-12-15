@@ -957,6 +957,7 @@
 - id: euclidean-norm
   term:
     en: Euclidean norm
+    vi: chuẩn Euclid
   forms:
     en: [Euclidean norms]
   home: N2/01-rn/02-rn-norm
@@ -965,14 +966,17 @@
 - id: euclidean-distance
   term:
     en: distance
+    vi: khoảng cách
   forms:
     en: [distances, Euclidean distance]
+    vi: [khoảng cách Euclid]
   home: N2/01-rn/02-rn-norm
   prerequisites: [euclidean-norm]
   mathlib: EuclideanSpace.dist_eq
 - id: norm
   term:
     en: norm
+    vi: chuẩn
   forms:
     en: [norms]
   home: N2/01-rn/03-rn-other-norms
@@ -981,6 +985,7 @@
 - id: max-norm
   term:
     en: max norm
+    vi: chuẩn max
   forms:
     en: [maximum norm]
   home: N2/01-rn/03-rn-other-norms
@@ -988,18 +993,22 @@
 - id: one-norm
   term:
     en: 1-norm
+    vi: chuẩn 1
   home: N2/01-rn/03-rn-other-norms
   prerequisites: [norm]
 - id: equivalent-norms
   term:
     en: equivalent norms
+    vi: các chuẩn tương đương
   forms:
     en: [equivalent]
+    vi: [chuẩn tương đương, tương đương]
   home: N2/01-rn/03-rn-other-norms
   prerequisites: [norm]
 - id: operator-norm
   term:
     en: operator norm
+    vi: chuẩn toán tử
   forms:
     en: [operator norms]
   home: N2/01-rn/04-rn-linear-maps
@@ -1008,6 +1017,7 @@
 - id: hyperplane
   term:
     en: hyperplane
+    vi: siêu phẳng
   forms:
     en: [hyperplanes]
   home: N2/01-rn/05-rn-hyperplanes
