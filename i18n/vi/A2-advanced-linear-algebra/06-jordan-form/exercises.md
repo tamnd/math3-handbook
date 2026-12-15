@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A2-advanced-linear-algebra/06-jordan-form/exercises.md
-source_hash: "67e0d62d"
+source_hash: "e40a3491"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Cho $N = \begin{bmatrix} 0 & 1 & 1 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{bmatrix}$. Tì
 :::
 
 ::: exercise exr:jor-exp {level=2}
-Cho $A = \begin{bmatrix} 1 & 1 \\ -1 & 3 \end{bmatrix}$. Viết $A = 2I + N$, tính $e^{tA}$ bằng @thm:jor-exp-block, và giải $\mathbf{x}' = A\mathbf{x}$ với $\mathbf{x}(0) = (1, 0)$.
+Cho $A = \begin{bmatrix} 1 & 1 \\ -1 & 3 \end{bmatrix}$. Viết $A = 2I + N$, tính $e^{tA}$ bằng @thm:jor-exp-block, và giải $x' = Ax$ với $x(0) = (1, 0)$.
 :::
 
 ::: exercise exr:jor-similar-pairs {level=2}
@@ -57,7 +57,7 @@ Trong Lean với Mathlib, cho `N3 : Matrix (Fin 3) (Fin 3) ℚ` là khối lũy 
 :::
 
 ::: exercise exr:jor-resonance {level=2}
-Cho $A = C_2(0, 1)$, khối Jordan thực của @def:jor-real-form với $a = 0$ và $b = 1$. Tìm các trị riêng của $A$, và chứng tỏ rằng nghiệm của $\mathbf{x}' = A\mathbf{x}$ với $\mathbf{x}(0) = e_3$ không bị chặn. So sánh với @fig:jor-real-blocks.
+Cho $A = C_2(0, 1)$, khối Jordan thực của @def:jor-real-form với $a = 0$ và $b = 1$. Tìm các trị riêng của $A$, và chứng tỏ rằng nghiệm của $x' = Ax$ với $x(0) = e_3$ không bị chặn. So sánh với @fig:jor-real-blocks.
 :::
 
 ::: exercise exr:jor-nilpotent-partitions {level=3}
@@ -65,7 +65,7 @@ Tìm số lớp đồng dạng của các ma trận lũy linh $N$ cỡ $6 \times
 :::
 
 ::: exercise exr:jor-bounded {level=3}
-Cho $A$ là một ma trận phức vuông. Chứng tỏ rằng mọi nghiệm của $\mathbf{x}' = A\mathbf{x}$ bị chặn với $t \geq 0$ đúng khi mọi trị riêng có $\operatorname{Re} \lambda \leq 0$, và mỗi trị riêng có $\operatorname{Re} \lambda = 0$ chỉ có các khối cỡ $1$. Phát biểu và chứng minh kết quả tương tự cho $\mathbf{u}_{k+1} = A \mathbf{u}_k$.
+Cho $A$ là một ma trận phức vuông. Chứng tỏ rằng mọi nghiệm của $x' = Ax$ bị chặn với $t \geq 0$ đúng khi mọi trị riêng có $\operatorname{Re} \lambda \leq 0$, và mỗi trị riêng có $\operatorname{Re} \lambda = 0$ chỉ có các khối cỡ $1$. Phát biểu và chứng minh kết quả tương tự cho $u_{k+1} = A u_k$.
 :::
 
 ::: exercise exr:jor-exp-form {level=3}

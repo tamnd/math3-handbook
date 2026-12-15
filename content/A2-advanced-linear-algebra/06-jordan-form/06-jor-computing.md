@@ -13,7 +13,7 @@ So the eigenvalues of $N_n + \varepsilon E$ are the $n$ complex $n$-th roots of 
 :::
 
 ::: proof
-The matrix $xI - N_n - \varepsilon E$ has $x$ on the diagonal, $-1$ directly above it, $-\varepsilon$ in entry $(n, 1)$ and $0$ elsewhere. Expand its determinant along the first column. The entry $x$ in position $(1, 1)$ has a minor of the same shape without the corner, which is upper triangular with determinant $x^{n-1}$. The entry $-\varepsilon$ in position $(n, 1)$ has the sign $(-1)^{n+1}$, and its minor is upper triangular with $-1$ on the diagonal, so it equals $(-1)^{n-1}$. The determinant is $x \cdot x^{n-1} + (-\varepsilon)(-1)^{n+1}(-1)^{n-1} = x^n - \varepsilon$.
+The matrix $xI - N_n - \varepsilon E$ has $x$ on the diagonal, $-1$ directly above it, $-\varepsilon$ in entry $(n, 1)$ and $0$ elsewhere. Expand its determinant along the first column. The entry $x$ in position $(1, 1)$ has a minor of the same shape without the corner, which is upper triangular with determinant $x^{n-1}$. The entry $-\varepsilon$ in position $(n, 1)$ has the sign $(-1)^{n+1}$, and its minor is lower triangular with $-1$ on the diagonal, so it equals $(-1)^{n-1}$. The determinant is $x \cdot x^{n-1} + (-\varepsilon)(-1)^{n+1}(-1)^{n-1} = x^n - \varepsilon$.
 :::
 
 Take $n = 10$ and $\varepsilon = 10^{-10}$. One entry changes by $10^{-10}$, and the eigenvalue $0$ of multiplicity $10$ becomes ten distinct eigenvalues on the circle $|z| = 0.1$ (@fig:jor-unstable). The perturbed matrix has distinct eigenvalues, so its Jordan form is diagonal, with ten blocks of size $1$ in place of one block of size $10$.

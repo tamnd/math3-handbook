@@ -57,7 +57,7 @@ Take $v = e_3$. Then $Nv = (1, 1, 0)$ and $N^2 v = (1, 0, 0) \neq 0$. With $S = 
 :::
 
 ::: solution exr:jor-exp
-$N = A - 2I = \begin{bmatrix} -1 & 1 \\ -1 & 1 \end{bmatrix}$ has $N^2 = 0$, and $2I$ commutes with $N$. So $e^{tA} = e^{2t}(I + tN) = e^{2t} \begin{bmatrix} 1 - t & t \\ -t & 1 + t \end{bmatrix}$. The solution is the first column: $\mathbf{x}(t) = e^{2t} (1 - t, -t)$.
+$N = A - 2I = \begin{bmatrix} -1 & 1 \\ -1 & 1 \end{bmatrix}$ has $N^2 = 0$, and $2I$ commutes with $N$. So $e^{tA} = e^{2t}(I + tN) = e^{2t} \begin{bmatrix} 1 - t & t \\ -t & 1 + t \end{bmatrix}$. The solution is the first column: $x(t) = e^{2t} (1 - t, -t)$.
 :::
 
 ::: solution exr:jor-similar-pairs
@@ -100,7 +100,7 @@ Lean counts the rows and columns from $0$, so the entry $(0, 2)$ is the entry $(
 :::
 
 ::: solution exr:jor-resonance
-By @thm:jor-real, $C_2(0, 1)$ has the eigenvalues $i$ and $-i$, each with one Jordan block of size $2$. Write $\mathbf{x} = (\mathbf{u}, \mathbf{w})$ with $\mathbf{u}, \mathbf{w}$ in $\mathbb{R}^2$, and let $R = \begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$. The system is $\mathbf{w}' = R \mathbf{w}$ and $\mathbf{u}' = R\mathbf{u} + \mathbf{w}$. With $\mathbf{w}(0) = e_1$ and $\mathbf{u}(0) = 0$, the solution is $\mathbf{w}(t) = (\cos t, \sin t)$ and $\mathbf{u}(t) = t (\cos t, \sin t)$. So $|\mathbf{u}(t)| = t$, which is not bounded. In @fig:jor-real-blocks the factor $e^{at}$ with $a < 0$ stops this growth. With $a = 0$ the spiral grows without end.
+By @thm:jor-real, $C_2(0, 1)$ has the eigenvalues $i$ and $-i$, each with one Jordan block of size $2$. Write $x = (u, w)$ with $u, w$ in $\mathbb{R}^2$, and let $R = \begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$. The system is $w' = R w$ and $u' = Ru + w$. With $w(0) = e_1$ and $u(0) = 0$, the solution is $w(t) = (\cos t, \sin t)$ and $u(t) = t (\cos t, \sin t)$. So $|u(t)| = t$, which is not bounded. In @fig:jor-real-blocks the factor $e^{at}$ with $a < 0$ stops this growth. With $a = 0$ the spiral grows without end.
 :::
 
 ::: hint exr:jor-nilpotent-partitions

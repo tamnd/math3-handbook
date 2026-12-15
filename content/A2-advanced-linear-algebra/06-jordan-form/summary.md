@@ -8,7 +8,7 @@ title: Summary
 - Each operator whose characteristic polynomial splits has a Jordan basis, in which its matrix is a sum of Jordan blocks $J_k(\lambda) = \lambda I + N_k$ (@thm:jor-existence). The number of blocks for $\lambda$ is its geometric multiplicity, and the largest block is the exponent of $x - \lambda$ in $m_T$.
 - The Jordan form is unique up to the order of the blocks: the number of blocks $J_k(\lambda)$ is $r_{k-1} - 2r_k + r_{k+1}$, with $r_k = \operatorname{rank}(T - \lambda)^k$ (@thm:jor-uniqueness). Two matrices with split characteristic polynomials are similar exactly when these ranks agree (@thm:jor-similarity).
 - The Jordan form is not continuous: $N_n + \varepsilon E$ has $n$ distinct eigenvalues of size $|\varepsilon|^{1/n}$ (@prop:jor-perturbation). So programs compute it in exact arithmetic, and numerical work uses the Schur form.
-- Powers and exponentials of a block have closed forms: the entries of $J_k(\lambda)^m$ are $\binom{m}{j} \lambda^{m-j}$, and those of $e^{t J_k(\lambda)}$ are $t^j e^{\lambda t}/j!$ (@prop:jor-power, @thm:jor-exp-block). The system $\mathbf{x}' = A\mathbf{x}$ is stable exactly when each eigenvalue has a negative real part, for each $A$ (@cor:jor-stability).
+- Powers and exponentials of a block have closed forms: the entries of $J_k(\lambda)^m$ are $\binom{m}{j} \lambda^{m-j}$, and those of $e^{t J_k(\lambda)}$ are $t^j e^{\lambda t}/j!$ (@prop:jor-power, @thm:jor-exp-block). The system $x' = Ax$ is stable exactly when each eigenvalue has a negative real part, for each $A$ (@cor:jor-stability).
 - A real matrix has a real Jordan form, with blocks $J_k(\lambda)$ for its real eigenvalues and blocks $C_k(a, b)$ for each pair $a \pm bi$ (@thm:jor-real).
 
 ## Symbols

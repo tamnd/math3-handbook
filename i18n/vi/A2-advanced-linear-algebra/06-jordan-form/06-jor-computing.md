@@ -1,7 +1,7 @@
 ---
 title: Tính dạng Jordan
 source: content/A2-advanced-linear-algebra/06-jordan-form/06-jor-computing.md
-source_hash: "317c5f7b"
+source_hash: "b27dd6d8"
 translator: agent
 reviewed_by: ""
 ---

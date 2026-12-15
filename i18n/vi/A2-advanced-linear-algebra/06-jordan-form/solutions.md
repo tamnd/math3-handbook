@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A2-advanced-linear-algebra/06-jordan-form/solutions.md
-source_hash: "e51a01f9"
+source_hash: "1cae4cd3"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Lấy $v = e_3$. Khi đó $Nv = (1, 1, 0)$ và $N^2 v = (1, 0, 0) \neq 0$. Với
 :::
 
 ::: solution exr:jor-exp
-$N = A - 2I = \begin{bmatrix} -1 & 1 \\ -1 & 1 \end{bmatrix}$ có $N^2 = 0$, và $2I$ giao hoán với $N$. Vậy $e^{tA} = e^{2t}(I + tN) = e^{2t} \begin{bmatrix} 1 - t & t \\ -t & 1 + t \end{bmatrix}$. Nghiệm là cột thứ nhất: $\mathbf{x}(t) = e^{2t} (1 - t, -t)$.
+$N = A - 2I = \begin{bmatrix} -1 & 1 \\ -1 & 1 \end{bmatrix}$ có $N^2 = 0$, và $2I$ giao hoán với $N$. Vậy $e^{tA} = e^{2t}(I + tN) = e^{2t} \begin{bmatrix} 1 - t & t \\ -t & 1 + t \end{bmatrix}$. Nghiệm là cột thứ nhất: $x(t) = e^{2t} (1 - t, -t)$.
 :::
 
 ::: solution exr:jor-similar-pairs
@@ -104,7 +104,7 @@ Lean đếm các hàng và các cột từ $0$, nên phần tử $(0, 2)$ là ph
 :::
 
 ::: solution exr:jor-resonance
-Theo @thm:jor-real, $C_2(0, 1)$ có các trị riêng $i$ và $-i$, mỗi trị riêng có một khối Jordan cỡ $2$. Viết $\mathbf{x} = (\mathbf{u}, \mathbf{w})$ với $\mathbf{u}, \mathbf{w}$ thuộc $\mathbb{R}^2$, và đặt $R = \begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$. Hệ là $\mathbf{w}' = R \mathbf{w}$ và $\mathbf{u}' = R\mathbf{u} + \mathbf{w}$. Với $\mathbf{w}(0) = e_1$ và $\mathbf{u}(0) = 0$, nghiệm là $\mathbf{w}(t) = (\cos t, \sin t)$ và $\mathbf{u}(t) = t (\cos t, \sin t)$. Vậy $|\mathbf{u}(t)| = t$, không bị chặn. Trong @fig:jor-real-blocks nhân tử $e^{at}$ với $a < 0$ chặn sự tăng này lại. Với $a = 0$ đường xoắn ốc lớn ra mãi.
+Theo @thm:jor-real, $C_2(0, 1)$ có các trị riêng $i$ và $-i$, mỗi trị riêng có một khối Jordan cỡ $2$. Viết $x = (u, w)$ với $u, w$ thuộc $\mathbb{R}^2$, và đặt $R = \begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$. Hệ là $w' = R w$ và $u' = Ru + w$. Với $w(0) = e_1$ và $u(0) = 0$, nghiệm là $w(t) = (\cos t, \sin t)$ và $u(t) = t (\cos t, \sin t)$. Vậy $|u(t)| = t$, không bị chặn. Trong @fig:jor-real-blocks nhân tử $e^{at}$ với $a < 0$ chặn sự tăng này lại. Với $a = 0$ đường xoắn ốc lớn ra mãi.
 :::
 
 ::: hint exr:jor-nilpotent-partitions

@@ -23,7 +23,7 @@ Let $N = \begin{bmatrix} 0 & 1 & 1 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{bmatrix}$. Fin
 :::
 
 ::: exercise exr:jor-exp {level=2}
-Let $A = \begin{bmatrix} 1 & 1 \\ -1 & 3 \end{bmatrix}$. Write $A = 2I + N$, compute $e^{tA}$ with @thm:jor-exp-block, and solve $\mathbf{x}' = A\mathbf{x}$ with $\mathbf{x}(0) = (1, 0)$.
+Let $A = \begin{bmatrix} 1 & 1 \\ -1 & 3 \end{bmatrix}$. Write $A = 2I + N$, compute $e^{tA}$ with @thm:jor-exp-block, and solve $x' = Ax$ with $x(0) = (1, 0)$.
 :::
 
 ::: exercise exr:jor-similar-pairs {level=2}
@@ -53,7 +53,7 @@ In Lean with Mathlib, let `N3 : Matrix (Fin 3) (Fin 3) ℚ` be the nilpotent blo
 :::
 
 ::: exercise exr:jor-resonance {level=2}
-Let $A = C_2(0, 1)$, the real Jordan block of @def:jor-real-form with $a = 0$ and $b = 1$. Find the eigenvalues of $A$, and show that the solution of $\mathbf{x}' = A\mathbf{x}$ with $\mathbf{x}(0) = e_3$ is not bounded. Compare with @fig:jor-real-blocks.
+Let $A = C_2(0, 1)$, the real Jordan block of @def:jor-real-form with $a = 0$ and $b = 1$. Find the eigenvalues of $A$, and show that the solution of $x' = Ax$ with $x(0) = e_3$ is not bounded. Compare with @fig:jor-real-blocks.
 :::
 
 ::: exercise exr:jor-nilpotent-partitions {level=3}
@@ -61,7 +61,7 @@ Find the number of similarity classes of nilpotent $6 \times 6$ matrices $N$ wit
 :::
 
 ::: exercise exr:jor-bounded {level=3}
-Let $A$ be a complex square matrix. Show that each solution of $\mathbf{x}' = A\mathbf{x}$ is bounded for $t \geq 0$ exactly when each eigenvalue has $\operatorname{Re} \lambda \leq 0$, and each eigenvalue with $\operatorname{Re} \lambda = 0$ has only blocks of size $1$. State and prove the same result for $\mathbf{u}_{k+1} = A \mathbf{u}_k$.
+Let $A$ be a complex square matrix. Show that each solution of $x' = Ax$ is bounded for $t \geq 0$ exactly when each eigenvalue has $\operatorname{Re} \lambda \leq 0$, and each eigenvalue with $\operatorname{Re} \lambda = 0$ has only blocks of size $1$. State and prove the same result for $u_{k+1} = A u_k$.
 :::
 
 ::: exercise exr:jor-exp-form {level=3}

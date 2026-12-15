@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A2-advanced-linear-algebra/06-jordan-form/summary.md
-source_hash: "bb0eb534"
+source_hash: "4e0c51aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 - Mọi toán tử có đa thức đặc trưng tách thành các nhân tử bậc nhất đều có một cơ sở Jordan, trong đó ma trận của nó là tổng các khối Jordan $J_k(\lambda) = \lambda I + N_k$ (@thm:jor-existence). Số khối ứng với $\lambda$ là bội hình học của nó, và cỡ khối lớn nhất là số mũ của $x - \lambda$ trong $m_T$.
 - Dạng Jordan là duy nhất nếu không kể thứ tự các khối: số khối $J_k(\lambda)$ là $r_{k-1} - 2r_k + r_{k+1}$, với $r_k = \operatorname{rank}(T - \lambda)^k$ (@thm:jor-uniqueness). Hai ma trận có đa thức đặc trưng tách được đồng dạng đúng khi các hạng này bằng nhau (@thm:jor-similarity).
 - Dạng Jordan không liên tục: $N_n + \varepsilon E$ có $n$ trị riêng phân biệt có độ lớn $|\varepsilon|^{1/n}$ (@prop:jor-perturbation). Vậy các chương trình tính nó bằng số học chính xác, còn tính toán số dùng dạng Schur.
-- Lũy thừa và hàm mũ của một khối có dạng đóng: các phần tử của $J_k(\lambda)^m$ là $\binom{m}{j} \lambda^{m-j}$, và các phần tử của $e^{t J_k(\lambda)}$ là $t^j e^{\lambda t}/j!$ (@prop:jor-power, @thm:jor-exp-block). Hệ $\mathbf{x}' = A\mathbf{x}$ ổn định đúng khi mọi trị riêng có phần thực âm, với mọi $A$ (@cor:jor-stability).
+- Lũy thừa và hàm mũ của một khối có dạng đóng: các phần tử của $J_k(\lambda)^m$ là $\binom{m}{j} \lambda^{m-j}$, và các phần tử của $e^{t J_k(\lambda)}$ là $t^j e^{\lambda t}/j!$ (@prop:jor-power, @thm:jor-exp-block). Hệ $x' = Ax$ ổn định đúng khi mọi trị riêng có phần thực âm, với mọi $A$ (@cor:jor-stability).
 - Một ma trận thực có một dạng Jordan thực, với các khối $J_k(\lambda)$ cho các trị riêng thực của nó và các khối $C_k(a, b)$ cho mỗi cặp $a \pm bi$ (@thm:jor-real).
 
 ## Ký hiệu

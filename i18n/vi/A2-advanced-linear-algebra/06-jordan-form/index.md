@@ -1,7 +1,7 @@
 ---
 title: Dạng Jordan
 source: content/A2-advanced-linear-algebra/06-jordan-form/index.md
-source_hash: "b423bfa1"
+source_hash: "d14a221d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Năm ma trận Jordan lũy linh cỡ $4 \times 4$, mỗi ma trận ứng với m
 
 Chương này chứng minh rằng điều tương tự đúng cho mọi toán tử có đa thức đặc trưng tách thành các nhân tử bậc nhất, nên đúng cho mọi ma trận phức. Trong một cơ sở tốt, ma trận của $T$ là chéo khối, và mỗi khối có một trị riêng $\lambda$ trên đường chéo và các số một ngay phía trên đường chéo. Đó là dạng Jordan. Hai ma trận đồng dạng đúng khi chúng có cùng dạng Jordan, và hạng của các lũy thừa của $A - \lambda I$ cho ta dạng đó mà không cần tìm cơ sở. Chứng minh tách $V$ thành các không gian riêng suy rộng của $T$, nhờ phân tích nguyên sơ của Chương 5. Trên mỗi không gian đó, $T - \lambda I$ lũy linh, và phần việc chính là cấu trúc của một toán tử lũy linh.
 
-Dạng Jordan cũng dùng để tính toán. Lũy thừa hay hàm mũ của một khối Jordan có công thức tường minh, nên dạng Jordan cho mọi nghiệm của $\mathbf{x}' = A\mathbf{x}$ và phép kiểm tra tổng quát về tính ổn định. Nó không tính tốt bằng dấu phẩy động: một thay đổi nhỏ trong ma trận có thể làm thay đổi dạng Jordan của nó. Mục 6.6 cho thấy thay đổi đến mức nào.
+Dạng Jordan cũng dùng để tính toán. Lũy thừa hay hàm mũ của một khối Jordan có công thức tường minh, nên dạng Jordan cho mọi nghiệm của $x' = Ax$ và phép kiểm tra tổng quát về tính ổn định. Nó không tính tốt bằng dấu phẩy động: một thay đổi nhỏ trong ma trận có thể làm thay đổi dạng Jordan của nó. Mục 6.6 cho thấy thay đổi đến mức nào.
 
 ## Mục tiêu
 
@@ -27,9 +27,9 @@ Học xong chương này, bạn có thể:
 - chứng minh rằng mọi toán tử có đa thức đặc trưng tách thành các nhân tử bậc nhất đều có dạng Jordan, và dạng đó là duy nhất nếu không kể thứ tự các khối;
 - xét xem hai ma trận có đồng dạng hay không từ hạng của các lũy thừa của $A - \lambda I$;
 - giải thích vì sao dạng Jordan được tính chính xác chứ không tính bằng dấu phẩy động;
-- tính các lũy thừa và hàm mũ của một ma trận từ dạng Jordan của nó, và xét tính ổn định của $\mathbf{x}' = A \mathbf{x}$ với mọi $A$;
+- tính các lũy thừa và hàm mũ của một ma trận từ dạng Jordan của nó, và xét tính ổn định của $x' = A x$ với mọi $A$;
 - viết dạng Jordan thực của một ma trận thực.
 
 ## Kiến thức cần có
 
-Từ A1 ta dùng [[eigenvalue|các trị riêng]], [[eigenspace|các không gian riêng]], [[algebraic-multiplicity|bội đại số]] và [[geometric-multiplicity|bội hình học]], [[rank-of-matrix|hạng]] của một ma trận, [[similar-matrices|các ma trận đồng dạng]], [[matrix-exponential|hàm mũ ma trận]] và các hệ [[stable|ổn định]] $\mathbf{x}' = A\mathbf{x}$. Từ D1 ta dùng các phân hoạch của một số nguyên và phân hoạch liên hợp, nhưng Mục 6.5 sẽ nhắc lại những gì cần đến. Từ Chương 4 ta dùng [[invariant-subspace|các không gian con bất biến]] và tổng trực tiếp. Từ Chương 5 ta dùng [[minimal-polynomial|đa thức tối tiểu]], [[nilpotent-operator|các toán tử lũy linh]], phân tích nguyên sơ và [[jordan-chevalley-decomposition|phân tích Jordan-Chevalley]].
+Từ A1 ta dùng [[eigenvalue|các trị riêng]], [[eigenspace|các không gian riêng]], [[algebraic-multiplicity|bội đại số]] và [[geometric-multiplicity|bội hình học]], [[rank-of-matrix|hạng]] của một ma trận, [[similar-matrices|các ma trận đồng dạng]], [[matrix-exponential|hàm mũ ma trận]] và các hệ [[stable|ổn định]] $x' = Ax$. Từ D1 ta dùng các phân hoạch của một số nguyên và phân hoạch liên hợp, nhưng Mục 6.5 sẽ nhắc lại những gì cần đến. Từ Chương 4 ta dùng [[invariant-subspace|các không gian con bất biến]] và tổng trực tiếp. Từ Chương 5 ta dùng [[minimal-polynomial|đa thức tối tiểu]], [[nilpotent-operator|các toán tử lũy linh]], phân tích nguyên sơ và [[jordan-chevalley-decomposition|phân tích Jordan-Chevalley]].

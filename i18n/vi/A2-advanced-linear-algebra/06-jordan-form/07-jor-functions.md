@@ -1,12 +1,12 @@
 ---
 title: Lũy thừa, hàm mũ và tính ổn định
 source: content/A2-advanced-linear-algebra/06-jordan-form/07-jor-functions.md
-source_hash: "91198f9d"
+source_hash: "6470346f"
 translator: agent
 reviewed_by: ""
 ---
 
-A1 đã giải $\mathbf{x}' = A\mathbf{x}$ và $\mathbf{u}_{k+1} = A\mathbf{u}_k$ với $A$ chéo hóa được, và báo trước rằng một ma trận khiếm khuyết sinh ra các số hạng như $t e^{\lambda t}$ (@rem:eig-jordan). Dạng Jordan cho các số hạng này trong trường hợp tổng quát. Nếu $A = S J S^{-1}$, thì $A^m = S J^m S^{-1}$ và $e^{tA} = S e^{tJ} S^{-1}$, theo cùng lập luận như trong @thm:exp-diagonal. Lũy thừa hay hàm mũ của một ma trận chéo khối là ma trận chéo khối gồm các lũy thừa hay hàm mũ của các khối. Vậy chỉ cần biết chúng cho một khối $J_k(\lambda) = \lambda I + N$, với $N = N_k$.
+A1 đã giải $x' = Ax$ và $u_{k+1} = Au_k$ với $A$ chéo hóa được, và báo trước rằng một ma trận khiếm khuyết sinh ra các số hạng như $t e^{\lambda t}$ (@rem:eig-jordan). Dạng Jordan cho các số hạng này trong trường hợp tổng quát. Nếu $A = S J S^{-1}$, thì $A^m = S J^m S^{-1}$ và $e^{tA} = S e^{tJ} S^{-1}$, theo cùng lập luận như trong @thm:exp-diagonal. Lũy thừa hay hàm mũ của một ma trận chéo khối là ma trận chéo khối gồm các lũy thừa hay hàm mũ của các khối. Vậy chỉ cần biết chúng cho một khối $J_k(\lambda) = \lambda I + N$, với $N = N_k$.
 
 Các ma trận $\lambda I$ và $N$ giao hoán, và $N^j$ có các số một ở các phần tử $(i, i + j)$ và các số không ở mọi chỗ khác, với $N^k = 0$. Vậy công thức nhị thức áp dụng được, và tổng của nó dừng sau $k$ số hạng.
 
@@ -58,13 +58,13 @@ Các phần tử $t^j e^{-t} / j!$ của $e^{t J_4(-1)}$, với $j = 0, 1, 2, 3$
 :::
 
 ::: example ex:jor-degenerate-node (Nút suy biến)
-Với $\mathbf{x}' = J_2(\lambda) \mathbf{x}$, tức là $x_1' = \lambda x_1 + x_2$ và $x_2' = \lambda x_2$, định lý cho
-$$ \mathbf{x}(t) = e^{\lambda t} \begin{bmatrix} 1 & t \\ 0 & 1 \end{bmatrix} \mathbf{x}(0), \qquad x_1(t) = e^{\lambda t} (x_1(0) + t\, x_2(0)), \quad x_2(t) = e^{\lambda t} x_2(0). $$
-Với $\lambda < 0$, mọi nghiệm đều dần tới $\mathbf{0}$, và mọi nghiệm nằm ngoài trục $x_1$ đi vào tiếp xúc với trục đó, đường thẳng duy nhất gồm các vectơ riêng. Đây là nút suy biến của @fig:jor-degenerate-node. Một ma trận chéo hóa được với trị riêng kép $\lambda < 0$ có $e^{tA} = e^{\lambda t} I$, và các nghiệm của nó đi thẳng vào.
+Với $x' = J_2(\lambda) x$, tức là $x_1' = \lambda x_1 + x_2$ và $x_2' = \lambda x_2$, định lý cho
+$$ x(t) = e^{\lambda t} \begin{bmatrix} 1 & t \\ 0 & 1 \end{bmatrix} x(0), \qquad x_1(t) = e^{\lambda t} (x_1(0) + t\, x_2(0)), \quad x_2(t) = e^{\lambda t} x_2(0). $$
+Với $\lambda < 0$, mọi nghiệm đều dần tới $0$, và mọi nghiệm nằm ngoài trục $x_1$ đi vào tiếp xúc với trục đó, đường thẳng duy nhất gồm các vectơ riêng. Đây là nút suy biến của @fig:jor-degenerate-node. Một ma trận chéo hóa được với trị riêng kép $\lambda < 0$ có $e^{tA} = e^{\lambda t} I$, và các nghiệm của nó đi thẳng vào.
 :::
 
 ::: figure fig:jor-degenerate-node {fig=a2-jor-degenerate-node width=0.6}
-Các nghiệm của $\mathbf{x}' = J_2(-1)\mathbf{x}$. Có một đường thẳng duy nhất gồm các vectơ riêng, là trục $x_1$. Mỗi nghiệm nằm ngoài trục đó đều rẽ hướng, và đi vào $\mathbf{0}$ tiếp xúc với trục.
+Các nghiệm của $x' = J_2(-1)x$. Có một đường thẳng duy nhất gồm các vectơ riêng, là trục $x_1$. Mỗi nghiệm nằm ngoài trục đó đều rẽ hướng, và đi vào $0$ tiếp xúc với trục.
 :::
 
 Các phần tử của $J^m$ và $e^{tJ}$ cho phép kiểm tra tính ổn định với mọi ma trận. A1 chỉ chứng minh nó cho các ma trận chéo hóa được (@prop:stability).
@@ -72,16 +72,16 @@ Các phần tử của $J^m$ và $e^{tJ}$ cho phép kiểm tra tính ổn địn
 ::: corollary cor:jor-stability (Tính ổn định với mọi ma trận)
 Cho $A$ là một ma trận thực hoặc phức cỡ $n \times n$.
 
-1. Hệ $\mathbf{x}' = A\mathbf{x}$ ổn định đúng khi mọi trị riêng của $A$ có phần thực âm.
-2. Phép lặp $\mathbf{u}_{k+1} = A\mathbf{u}_k$ ổn định đúng khi mọi trị riêng của $A$ có $|\lambda| < 1$. Khi đó $A^m \to 0$.
+1. Hệ $x' = Ax$ ổn định đúng khi mọi trị riêng của $A$ có phần thực âm.
+2. Phép lặp $u_{k+1} = Au_k$ ổn định đúng khi mọi trị riêng của $A$ có $|\lambda| < 1$. Khi đó $A^m \to 0$.
 :::
 
 ::: proof
 Viết $A = S J S^{-1}$ trên $\mathbb{C}$ (@cor:jor-complex). Khi đó $e^{tA} \to 0$ đúng khi $e^{tJ} \to 0$, và $A^m \to 0$ đúng khi $J^m \to 0$.
 
-Phần 1. Giả sử mọi trị riêng có $\operatorname{Re} \lambda < 0$. Các phần tử của $e^{tJ}$ là $0$ hoặc $t^j e^{\lambda t} / j!$, với $|t^j e^{\lambda t}| = t^j e^{t \operatorname{Re} \lambda} \to 0$ khi $t \to \infty$. Vậy $e^{tA} \to 0$, và mọi nghiệm $e^{tA} \mathbf{x}_0$ dần tới $\mathbf{0}$ (@thm:linear-ode). Ngược lại, giả sử $A \mathbf{v} = \lambda \mathbf{v}$ với $\mathbf{v} \neq \mathbf{0}$ và $\operatorname{Re} \lambda \geq 0$. Khi đó $e^{\lambda t} \mathbf{v}$ là một nghiệm với $|e^{\lambda t}| \geq 1$, nên nó không dần tới $\mathbf{0}$. Nếu $A$ thực còn $\mathbf{v}$ không thực, phần thực và phần ảo của $e^{\lambda t} \mathbf{v}$ là các nghiệm thực, và chúng không cùng dần tới $\mathbf{0}$.
+Phần 1. Giả sử mọi trị riêng có $\operatorname{Re} \lambda < 0$. Các phần tử của $e^{tJ}$ là $0$ hoặc $t^j e^{\lambda t} / j!$, với $|t^j e^{\lambda t}| = t^j e^{t \operatorname{Re} \lambda} \to 0$ khi $t \to \infty$. Vậy $e^{tA} \to 0$, và mọi nghiệm $e^{tA} x_0$ dần tới $0$ (@thm:linear-ode). Ngược lại, giả sử $A v = \lambda v$ với $v \neq 0$ và $\operatorname{Re} \lambda \geq 0$. Khi đó $e^{\lambda t} v$ là một nghiệm với $|e^{\lambda t}| \geq 1$, nên nó không dần tới $0$. Nếu $A$ thực còn $v$ không thực, phần thực và phần ảo của $e^{\lambda t} v$ là các nghiệm thực, và chúng không cùng dần tới $0$.
 
-Phần 2. Giả sử mọi $|\lambda| < 1$. Một phần tử của $J^m$ là $0$ hoặc $\binom{m}{j} \lambda^{m-j}$ với $j < n$, và $\binom{m}{j} |\lambda|^{m-j} \leq m^j |\lambda|^{m-j} \to 0$, vì một cấp số nhân có công bội nhỏ hơn $1$ thắng mọi lũy thừa của $m$. Vậy $A^m \to 0$. Ngược lại, nếu $A\mathbf{v} = \lambda \mathbf{v}$ với $|\lambda| \geq 1$, thì $\mathbf{u}_m = \lambda^m \mathbf{v}$ không dần tới $\mathbf{0}$.
+Phần 2. Giả sử mọi $|\lambda| < 1$. Một phần tử của $J^m$ là $0$ hoặc $\binom{m}{j} \lambda^{m-j}$ với $j < n$, và $\binom{m}{j} |\lambda|^{m-j} \leq m^j |\lambda|^{m-j} \to 0$, vì một cấp số nhân có công bội nhỏ hơn $1$ thắng mọi lũy thừa của $m$. Vậy $A^m \to 0$. Ngược lại, nếu $Av = \lambda v$ với $|\lambda| \geq 1$, thì $u_m = \lambda^m v$ không dần tới $0$.
 :::
 
 Dạng Jordan làm thay đổi tốc độ, không làm thay đổi giới hạn. Các nghiệm tắt dần như $t^{k-1} e^{t \operatorname{Re} \lambda}$, trong đó $k$ là cỡ của khối lớn nhất, và một khối lớn có thể làm một nghiệm tăng trong một thời gian dài trước khi tắt dần (@fig:jor-exp-entries). Với một trị riêng có $\operatorname{Re} \lambda = 0$, một khối cỡ $1$ cho các nghiệm bị chặn, còn một khối cỡ $2$ trở lên cho các nghiệm tăng như $t^{k-1}$.
@@ -107,17 +107,17 @@ Mọi ma trận vuông thực $A$ đều đồng dạng, qua một ma trận th�
 :::
 
 ::: proof
-Vì $A$ thực, phép liên hợp đưa một xích $\mathbf{v}_1, \dots, \mathbf{v}_k$ của $A - \lambda I$ tới một xích $\bar{\mathbf{v}}_1, \dots, \bar{\mathbf{v}}_k$ của $A - \bar\lambda I$, và đưa $G_\lambda$ lên $G_{\bar\lambda}$. Vậy ta có thể lấy một cơ sở Jordan trong đó các xích ứng với $\bar \lambda$ là liên hợp của các xích ứng với $\lambda$, và các xích ứng với các trị riêng thực là thực. Với một cặp có $\lambda = a - bi$, viết $\mathbf{v}_j = \mathbf{x}_j + i \mathbf{y}_j$. Phương trình $A \mathbf{v}_j = \lambda \mathbf{v}_j + \mathbf{v}_{j-1}$ tách thành phần thực và phần ảo:
-$$ A \mathbf{x}_j = a \mathbf{x}_j + b \mathbf{y}_j + \mathbf{x}_{j-1}, \qquad A \mathbf{y}_j = -b \mathbf{x}_j + a \mathbf{y}_j + \mathbf{y}_{j-1}. $$
-Vậy trong các vectơ $\mathbf{x}_1, \mathbf{y}_1, \dots, \mathbf{x}_k, \mathbf{y}_k$ ma trận của $A$ là $C_k(a, b)$. $2k$ vectơ này sinh ra cùng không gian phức như hai xích, vì $\mathbf{x}_j = (\mathbf{v}_j + \bar{\mathbf{v}}_j)/2$ và $\mathbf{y}_j = (\mathbf{v}_j - \bar{\mathbf{v}}_j)/(2i)$. Vậy danh sách mới vẫn là một cơ sở của $\mathbb{C}^n$, và các vectơ của nó là thực. Một danh sách thực độc lập trên $\mathbb{C}$ thì độc lập trên $\mathbb{R}$, nên nó là một cơ sở của $\mathbb{R}^n$.
+Vì $A$ thực, phép liên hợp đưa một xích $v_1, \dots, v_k$ của $A - \lambda I$ tới một xích $\bar{v}_1, \dots, \bar{v}_k$ của $A - \bar\lambda I$, và đưa $G_\lambda$ lên $G_{\bar\lambda}$. Vậy ta có thể lấy một cơ sở Jordan trong đó các xích ứng với $\bar \lambda$ là liên hợp của các xích ứng với $\lambda$, và các xích ứng với các trị riêng thực là thực. Với một cặp có $\lambda = a - bi$, viết $v_j = x_j + i y_j$. Phương trình $A v_j = \lambda v_j + v_{j-1}$ tách thành phần thực và phần ảo:
+$$ A x_j = a x_j + b y_j + x_{j-1}, \qquad A y_j = -b x_j + a y_j + y_{j-1}. $$
+Vậy trong các vectơ $x_1, y_1, \dots, x_k, y_k$ ma trận của $A$ là $C_k(a, b)$. $2k$ vectơ này sinh ra cùng không gian phức như hai xích, vì $x_j = (v_j + \bar{v}_j)/2$ và $y_j = (v_j - \bar{v}_j)/(2i)$. Vậy danh sách mới vẫn là một cơ sở của $\mathbb{C}^n$, và các vectơ của nó là thực. Một danh sách thực độc lập trên $\mathbb{C}$ thì độc lập trên $\mathbb{R}$, nên nó là một cơ sở của $\mathbb{R}^n$.
 :::
 
-Với một khối $C_k(a, b)$ các nghiệm của $\mathbf{x}' = A\mathbf{x}$ kết hợp đường xoắn ốc của @prop:dyn-rotation với các nhân tử $t^j$. @fig:jor-real-blocks cho thấy trường hợp $k = 2$.
+Với một khối $C_k(a, b)$ các nghiệm của $x' = Ax$ kết hợp đường xoắn ốc của @prop:dyn-rotation với các nhân tử $t^j$. @fig:jor-real-blocks cho thấy trường hợp $k = 2$.
 
 ::: figure fig:jor-real-blocks {fig=a2-jor-real-blocks panels=2 width=1.0}
-Trái: khuôn mẫu của khối Jordan thực $C_2(a, b)$, với hai khối quay-co giãn $C$ trên đường chéo và $I_2$ phía trên chúng. Phải: hai tọa độ đầu của nghiệm của $\mathbf{x}' = C_2(-0.3, 2)\,\mathbf{x}$ với $\mathbf{x}(0) = e_3$. Nhân tử $t e^{-0.3 t}$ làm đường xoắn ốc lúc đầu lớn ra, rồi co lại về $\mathbf{0}$.
+Trái: khuôn mẫu của khối Jordan thực $C_2(a, b)$, với hai khối quay-co giãn $C$ trên đường chéo và $I_2$ phía trên chúng. Phải: hai tọa độ đầu của nghiệm của $x' = C_2(-0.3, 2)\,x$ với $x(0) = e_3$. Nhân tử $t e^{-0.3 t}$ làm đường xoắn ốc lúc đầu lớn ra, rồi co lại về $0$.
 :::
 
 ::: check chk:jor-functions
-Tính $J_2(\lambda)^{10}$ và $e^{t J_2(0)}$. Hệ $\mathbf{x}' = J_2(0) \mathbf{x}$ có ổn định không? Các nghiệm của nó có bị chặn không?
+Tính $J_2(\lambda)^{10}$ và $e^{t J_2(0)}$. Hệ $x' = J_2(0) x$ có ổn định không? Các nghiệm của nó có bị chặn không?
 :::

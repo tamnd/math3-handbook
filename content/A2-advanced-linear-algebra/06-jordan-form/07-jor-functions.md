@@ -2,7 +2,7 @@
 title: Powers, exponentials and stability
 ---
 
-A1 solved $\mathbf{x}' = A\mathbf{x}$ and $\mathbf{u}_{k+1} = A\mathbf{u}_k$ for a diagonalizable $A$, and announced that a defective matrix produces terms like $t e^{\lambda t}$ (@rem:eig-jordan). The Jordan form gives these terms in general. If $A = S J S^{-1}$, then $A^m = S J^m S^{-1}$ and $e^{tA} = S e^{tJ} S^{-1}$, by the same argument as in @thm:exp-diagonal. A power or an exponential of a block diagonal matrix is the block diagonal matrix of the powers or exponentials of the blocks. So it is enough to know them for one block $J_k(\lambda) = \lambda I + N$, with $N = N_k$.
+A1 solved $x' = Ax$ and $u_{k+1} = Au_k$ for a diagonalizable $A$, and announced that a defective matrix produces terms like $t e^{\lambda t}$ (@rem:eig-jordan). The Jordan form gives these terms in general. If $A = S J S^{-1}$, then $A^m = S J^m S^{-1}$ and $e^{tA} = S e^{tJ} S^{-1}$, by the same argument as in @thm:exp-diagonal. A power or an exponential of a block diagonal matrix is the block diagonal matrix of the powers or exponentials of the blocks. So it is enough to know them for one block $J_k(\lambda) = \lambda I + N$, with $N = N_k$.
 
 The matrices $\lambda I$ and $N$ commute, and $N^j$ has ones in the entries $(i, i + j)$ and zeros elsewhere, with $N^k = 0$. So the binomial theorem applies, and its sum stops after $k$ terms.
 
@@ -54,13 +54,13 @@ The entries $t^j e^{-t} / j!$ of $e^{t J_4(-1)}$, for $j = 0, 1, 2, 3$. The entr
 :::
 
 ::: example ex:jor-degenerate-node (The degenerate node)
-For $\mathbf{x}' = J_2(\lambda) \mathbf{x}$, that is $x_1' = \lambda x_1 + x_2$ and $x_2' = \lambda x_2$, the theorem gives
-$$ \mathbf{x}(t) = e^{\lambda t} \begin{bmatrix} 1 & t \\ 0 & 1 \end{bmatrix} \mathbf{x}(0), \qquad x_1(t) = e^{\lambda t} (x_1(0) + t\, x_2(0)), \quad x_2(t) = e^{\lambda t} x_2(0). $$
-For $\lambda < 0$, each solution tends to $\mathbf{0}$, and each solution off the $x_1$ axis comes in tangent to that axis, the one line of eigenvectors. This is the degenerate node of @fig:jor-degenerate-node. A diagonalizable matrix with a double eigenvalue $\lambda < 0$ has $e^{tA} = e^{\lambda t} I$, and its solutions go straight in.
+For $x' = J_2(\lambda) x$, that is $x_1' = \lambda x_1 + x_2$ and $x_2' = \lambda x_2$, the theorem gives
+$$ x(t) = e^{\lambda t} \begin{bmatrix} 1 & t \\ 0 & 1 \end{bmatrix} x(0), \qquad x_1(t) = e^{\lambda t} (x_1(0) + t\, x_2(0)), \quad x_2(t) = e^{\lambda t} x_2(0). $$
+For $\lambda < 0$, each solution tends to $0$, and each solution off the $x_1$ axis comes in tangent to that axis, the one line of eigenvectors. This is the degenerate node of @fig:jor-degenerate-node. A diagonalizable matrix with a double eigenvalue $\lambda < 0$ has $e^{tA} = e^{\lambda t} I$, and its solutions go straight in.
 :::
 
 ::: figure fig:jor-degenerate-node {fig=a2-jor-degenerate-node width=0.6}
-Solutions of $\mathbf{x}' = J_2(-1)\mathbf{x}$. There is one line of eigenvectors, the $x_1$ axis. Each solution off it turns, and comes in to $\mathbf{0}$ tangent to the axis.
+Solutions of $x' = J_2(-1)x$. There is one line of eigenvectors, the $x_1$ axis. Each solution off it turns, and comes in to $0$ tangent to the axis.
 :::
 
 The entries of $J^m$ and $e^{tJ}$ give the stability test for each matrix. A1 proved it for diagonalizable matrices only (@prop:stability).
@@ -68,16 +68,16 @@ The entries of $J^m$ and $e^{tJ}$ give the stability test for each matrix. A1 pr
 ::: corollary cor:jor-stability (Stability for each matrix)
 Let $A$ be a real or complex $n \times n$ matrix.
 
-1. The system $\mathbf{x}' = A\mathbf{x}$ is stable exactly when each eigenvalue of $A$ has a negative real part.
-2. The iteration $\mathbf{u}_{k+1} = A\mathbf{u}_k$ is stable exactly when each eigenvalue of $A$ has $|\lambda| < 1$. In that case $A^m \to 0$.
+1. The system $x' = Ax$ is stable exactly when each eigenvalue of $A$ has a negative real part.
+2. The iteration $u_{k+1} = Au_k$ is stable exactly when each eigenvalue of $A$ has $|\lambda| < 1$. In that case $A^m \to 0$.
 :::
 
 ::: proof
 Write $A = S J S^{-1}$ over $\mathbb{C}$ (@cor:jor-complex). Then $e^{tA} \to 0$ exactly when $e^{tJ} \to 0$, and $A^m \to 0$ exactly when $J^m \to 0$.
 
-Part 1. Let each eigenvalue have $\operatorname{Re} \lambda < 0$. The entries of $e^{tJ}$ are $0$ or $t^j e^{\lambda t} / j!$, with $|t^j e^{\lambda t}| = t^j e^{t \operatorname{Re} \lambda} \to 0$ as $t \to \infty$. So $e^{tA} \to 0$, and each solution $e^{tA} \mathbf{x}_0$ tends to $\mathbf{0}$ (@thm:linear-ode). Conversely, let $A \mathbf{v} = \lambda \mathbf{v}$ with $\mathbf{v} \neq \mathbf{0}$ and $\operatorname{Re} \lambda \geq 0$. Then $e^{\lambda t} \mathbf{v}$ is a solution with $|e^{\lambda t}| \geq 1$, so it does not tend to $\mathbf{0}$. If $A$ is real and $\mathbf{v}$ is not, the real and imaginary parts of $e^{\lambda t} \mathbf{v}$ are real solutions, and they do not both tend to $\mathbf{0}$.
+Part 1. Let each eigenvalue have $\operatorname{Re} \lambda < 0$. The entries of $e^{tJ}$ are $0$ or $t^j e^{\lambda t} / j!$, with $|t^j e^{\lambda t}| = t^j e^{t \operatorname{Re} \lambda} \to 0$ as $t \to \infty$. So $e^{tA} \to 0$, and each solution $e^{tA} x_0$ tends to $0$ (@thm:linear-ode). Conversely, let $A v = \lambda v$ with $v \neq 0$ and $\operatorname{Re} \lambda \geq 0$. Then $e^{\lambda t} v$ is a solution with $|e^{\lambda t}| \geq 1$, so it does not tend to $0$. If $A$ is real and $v$ is not, the real and imaginary parts of $e^{\lambda t} v$ are real solutions, and they do not both tend to $0$.
 
-Part 2. Let each $|\lambda| < 1$. An entry of $J^m$ is $0$ or $\binom{m}{j} \lambda^{m-j}$ with $j < n$, and $\binom{m}{j} |\lambda|^{m-j} \leq m^j |\lambda|^{m-j} \to 0$, since a geometric sequence with ratio less than $1$ beats each power of $m$. So $A^m \to 0$. Conversely, if $A\mathbf{v} = \lambda \mathbf{v}$ with $|\lambda| \geq 1$, then $\mathbf{u}_m = \lambda^m \mathbf{v}$ does not tend to $\mathbf{0}$.
+Part 2. Let each $|\lambda| < 1$. An entry of $J^m$ is $0$ or $\binom{m}{j} \lambda^{m-j}$ with $j < n$, and $\binom{m}{j} |\lambda|^{m-j} \leq m^j |\lambda|^{m-j} \to 0$, since a geometric sequence with ratio less than $1$ beats each power of $m$. So $A^m \to 0$. Conversely, if $Av = \lambda v$ with $|\lambda| \geq 1$, then $u_m = \lambda^m v$ does not tend to $0$.
 :::
 
 The Jordan form changes the speed, not the limit. The solutions decay like $t^{k-1} e^{t \operatorname{Re} \lambda}$, where $k$ is the size of the largest block, and a large block can make a solution grow for a long time before it decays (@fig:jor-exp-entries). For an eigenvalue with $\operatorname{Re} \lambda = 0$, a block of size $1$ gives bounded solutions, and a block of size $2$ or more gives solutions that grow like $t^{k-1}$.
@@ -103,17 +103,17 @@ Each real square matrix $A$ is similar, by a real invertible matrix, to a real J
 :::
 
 ::: proof
-Since $A$ is real, conjugation sends a chain $\mathbf{v}_1, \dots, \mathbf{v}_k$ of $A - \lambda I$ to a chain $\bar{\mathbf{v}}_1, \dots, \bar{\mathbf{v}}_k$ of $A - \bar\lambda I$, and it sends $G_\lambda$ onto $G_{\bar\lambda}$. So we can take a Jordan basis in which the chains for $\bar \lambda$ are the conjugates of the chains for $\lambda$, and the chains for real eigenvalues are real. For a pair with $\lambda = a - bi$, write $\mathbf{v}_j = \mathbf{x}_j + i \mathbf{y}_j$. The equation $A \mathbf{v}_j = \lambda \mathbf{v}_j + \mathbf{v}_{j-1}$ splits into real and imaginary parts:
-$$ A \mathbf{x}_j = a \mathbf{x}_j + b \mathbf{y}_j + \mathbf{x}_{j-1}, \qquad A \mathbf{y}_j = -b \mathbf{x}_j + a \mathbf{y}_j + \mathbf{y}_{j-1}. $$
-So in the vectors $\mathbf{x}_1, \mathbf{y}_1, \dots, \mathbf{x}_k, \mathbf{y}_k$ the matrix of $A$ is $C_k(a, b)$. These $2k$ vectors span the same complex space as the two chains, since $\mathbf{x}_j = (\mathbf{v}_j + \bar{\mathbf{v}}_j)/2$ and $\mathbf{y}_j = (\mathbf{v}_j - \bar{\mathbf{v}}_j)/(2i)$. So the new list is still a basis of $\mathbb{C}^n$, and its vectors are real. A real list that is independent over $\mathbb{C}$ is independent over $\mathbb{R}$, so it is a basis of $\mathbb{R}^n$.
+Since $A$ is real, conjugation sends a chain $v_1, \dots, v_k$ of $A - \lambda I$ to a chain $\bar{v}_1, \dots, \bar{v}_k$ of $A - \bar\lambda I$, and it sends $G_\lambda$ onto $G_{\bar\lambda}$. So we can take a Jordan basis in which the chains for $\bar \lambda$ are the conjugates of the chains for $\lambda$, and the chains for real eigenvalues are real. For a pair with $\lambda = a - bi$, write $v_j = x_j + i y_j$. The equation $A v_j = \lambda v_j + v_{j-1}$ splits into real and imaginary parts:
+$$ A x_j = a x_j + b y_j + x_{j-1}, \qquad A y_j = -b x_j + a y_j + y_{j-1}. $$
+So in the vectors $x_1, y_1, \dots, x_k, y_k$ the matrix of $A$ is $C_k(a, b)$. These $2k$ vectors span the same complex space as the two chains, since $x_j = (v_j + \bar{v}_j)/2$ and $y_j = (v_j - \bar{v}_j)/(2i)$. So the new list is still a basis of $\mathbb{C}^n$, and its vectors are real. A real list that is independent over $\mathbb{C}$ is independent over $\mathbb{R}$, so it is a basis of $\mathbb{R}^n$.
 :::
 
-For a block $C_k(a, b)$ the solutions of $\mathbf{x}' = A\mathbf{x}$ combine the spiral of @prop:dyn-rotation with the factors $t^j$. @fig:jor-real-blocks shows the case $k = 2$.
+For a block $C_k(a, b)$ the solutions of $x' = Ax$ combine the spiral of @prop:dyn-rotation with the factors $t^j$. @fig:jor-real-blocks shows the case $k = 2$.
 
 ::: figure fig:jor-real-blocks {fig=a2-jor-real-blocks panels=2 width=1.0}
-Left: the pattern of the real Jordan block $C_2(a, b)$, with two rotation-scaling blocks $C$ on the diagonal and $I_2$ above them. Right: the first two coordinates of the solution of $\mathbf{x}' = C_2(-0.3, 2)\,\mathbf{x}$ with $\mathbf{x}(0) = e_3$. The factor $t e^{-0.3 t}$ makes the spiral grow at first, and then shrink to $\mathbf{0}$.
+Left: the pattern of the real Jordan block $C_2(a, b)$, with two rotation-scaling blocks $C$ on the diagonal and $I_2$ above them. Right: the first two coordinates of the solution of $x' = C_2(-0.3, 2)\,x$ with $x(0) = e_3$. The factor $t e^{-0.3 t}$ makes the spiral grow at first, and then shrink to $0$.
 :::
 
 ::: check chk:jor-functions
-Compute $J_2(\lambda)^{10}$ and $e^{t J_2(0)}$. Is $\mathbf{x}' = J_2(0) \mathbf{x}$ stable? Are its solutions bounded?
+Compute $J_2(\lambda)^{10}$ and $e^{t J_2(0)}$. Is $x' = J_2(0) x$ stable? Are its solutions bounded?
 :::
