@@ -1,0 +1,5 @@
+# The labels of figs/P1/p1-antithetic.py in Vietnamese.
+'(a)~pairs $(e^U, e^{1-U})$': '(a)~các cặp $(e^U, e^{1-U})$'
+'antithetic': 'đối nghịch'
+'plain': 'thường'
+'(b)~2000 estimates from 100 numbers each': '(b)~2000 ước lượng, mỗi ước lượng từ 100 số'

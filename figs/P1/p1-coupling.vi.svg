@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.32pt" height="155.22pt" viewBox="0 0 368.32 155.22">
 <!-- figure p1-coupling from figs/P1/p1-coupling.py, function coupling; fig:coupling -->
-<metadata id="m3-figure">{"name": "p1-coupling", "source": "figs/P1/p1-coupling.py", "function": "coupling", "labels": ["fig:coupling"], "sha256": "ad939b529a361cef96d35961cb33e8d999799d200f4169da96e5b5534651b934", "alt": "Two panels. (a) Two step lines over 15 days, one starting at sunny and one at rainy, that move between three levels and meet at day 6, after which they are one line. (b) On a log scale, a row of dots and a row of circles both falling along straight lines from 1; the circles fall faster and stay below the dots."}</metadata>
+<metadata id="m3-figure">{"name": "p1-coupling", "source": "figs/P1/p1-coupling.py", "function": "coupling", "labels": ["fig:coupling"], "sha256": "8b3cc5c97f96a23a32cef1be46c9a1a8659e778bdee0873aae93a84dba204e8e", "alt": "Two panels. (a) Two step lines over 15 days, one starting at sunny and one at rainy, that move between three levels and meet at day 6, after which they are one line. (b) On a log scale, a row of dots and a row of circles both falling along straight lines from 1; the circles fall faster and stay below the dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
