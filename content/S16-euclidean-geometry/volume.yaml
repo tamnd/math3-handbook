@@ -1,0 +1,21 @@
+code: S16
+title: Euclidean Geometry
+slug: euclidean-geometry
+level: high
+grades: [9, 10]
+budget: 380
+prerequisites: [S15]
+lean_lib: S16
+chapters:
+  - 01-what-is-a-proof
+  - 02-congruent-triangles
+  - 03-parallels-and-angle-sum
+  - 04-isosceles-and-bisectors
+  - 05-parallelograms
+  - 06-similar-triangles
+  - 07-pythagoras-three-ways
+  - 08-circle-theorems
+  - 09-centres-of-a-triangle
+  - 10-area-of-polygons
+  - 11-constructions
+  - 12-coordinate-proofs

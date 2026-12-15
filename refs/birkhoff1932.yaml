@@ -1,0 +1,11 @@
+key: birkhoff1932
+type: article
+authors: [George David Birkhoff]
+title: "A Set of Postulates for Plane Geometry, Based on Scale and Protractor"
+journal: Annals of Mathematics
+volume: 33
+year: 1932
+pages: 329-345
+doi: 10.2307/1968336
+open: false
+note: Four postulates that build the real numbers into geometry through a ruler and a protractor. Many school courses after 1950 took their axioms from this paper.
