@@ -1785,3 +1785,64 @@
     en: [naming conventions]
   home: F4/05-mathlib-layout/05-mlib-naming
   prerequisites: [mathlib, theorem]
+# F2 Chapter 4 Soundness and completeness for propositional logic
+- id: propositional-soundness
+  term:
+    en: soundness theorem
+    vi: định lý đúng đắn
+  home: F2/04-propositional-completeness/01-psc-soundness
+  prerequisites: [derivable-formula, semantic-consequence, formal-derivation]
+- id: consistent-set
+  term:
+    en: consistent set
+    vi: tập phi mâu thuẫn
+  forms:
+    en: [consistent sets, consistent]
+  home: F2/04-propositional-completeness/02-psc-consistent
+  prerequisites: [derivable-formula]
+- id: maximal-consistent-set
+  term:
+    en: maximal consistent set
+    vi: tập phi mâu thuẫn tối đại
+  forms:
+    en: [maximal consistent sets, maximal consistent]
+  home: F2/04-propositional-completeness/03-psc-maximal
+  prerequisites: [consistent-set, subset]
+- id: lindenbaum-lemma
+  term:
+    en: Lindenbaum's lemma
+    vi: bổ đề Lindenbaum
+  home: F2/04-propositional-completeness/03-psc-maximal
+  prerequisites: [maximal-consistent-set, countable-set]
+- id: propositional-completeness
+  term:
+    en: completeness theorem
+    vi: định lý đầy đủ
+  home: F2/04-propositional-completeness/04-psc-completeness
+  prerequisites: [lindenbaum-lemma, truth-assignment, semantic-consequence]
+- id: finitely-satisfiable
+  term:
+    en: finitely satisfiable
+    vi: khả thỏa hữu hạn
+  home: F2/04-propositional-completeness/05-psc-compactness
+  prerequisites: [satisfiable-formula, finite-set]
+- id: propositional-compactness
+  term:
+    en: compactness theorem
+    vi: định lý compact
+  home: F2/04-propositional-completeness/05-psc-compactness
+  prerequisites: [finitely-satisfiable, propositional-completeness]
+- id: string-tree
+  term:
+    en: tree of binary strings
+    vi: cây xâu nhị phân
+  forms:
+    en: [trees of binary strings]
+  home: F2/04-propositional-completeness/06-psc-konig
+  prerequisites: [sequence, infinite-set]
+- id: konig-lemma
+  term:
+    en: König's lemma
+    vi: bổ đề König
+  home: F2/04-propositional-completeness/06-psc-konig
+  prerequisites: [string-tree, recursive-definition]

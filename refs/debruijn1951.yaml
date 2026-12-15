@@ -1,0 +1,12 @@
+key: debruijn1951
+type: article
+authors: [N. G. de Bruijn, Paul Erdős]
+last_names: [de Bruijn, Erdős]
+title: A colour problem for infinite graphs and a problem in the theory of relations
+venue: Indagationes Mathematicae (Proceedings)
+volume: 54
+year: 1951
+pages: 371-373
+doi: 10.1016/s1385-7258(51)50053-7
+open: false
+note: An infinite graph can be coloured with k colours when each of its finite subgraphs can.

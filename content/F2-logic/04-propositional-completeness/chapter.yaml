@@ -1,0 +1,5 @@
+title: Soundness and completeness for propositional logic
+budget: 30
+concepts: [propositional-soundness, consistent-set, maximal-consistent-set, lindenbaum-lemma, propositional-completeness, finitely-satisfiable, propositional-compactness, string-tree, konig-lemma]
+figures: [f2-psc-opening, f2-psc-countermodel, f2-psc-three-valued, f2-psc-lindenbaum, f2-psc-truth-lemma, f2-psc-binary-tree, f2-psc-partial-assignments, f2-psc-tiles]
+sources: [post1921, craig1957, debruijn1951, vandalen2013, enderton2001]
