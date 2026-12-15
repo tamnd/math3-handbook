@@ -1,0 +1,9 @@
+title: "Hai điều kiện cùng lúc: hệ phương trình"
+budget: 24
+concepts: [system-of-equations, solution-of-system]
+figures: [s14-tcs-opening, s14-tcs-steps, s14-tcs-graph, s14-tcs-estimate, s14-tcs-three-cases, s14-tcs-chickens]
+sources: [wu2020, gelfand1990, rusczyk2007, kodaira1992c, oconnor2003nc]
+source: content/S14-linear-functions/06-two-conditions/chapter.yaml
+source_hash: "c37db1a0"
+translator: agent
+reviewed_by: ""
