@@ -1,0 +1,12 @@
+key: hoffman1953
+type: article
+authors: [Alan J. Hoffman, Helmut W. Wielandt]
+title: The variation of the spectrum of a normal matrix
+journal: Duke Mathematical Journal
+volume: 20
+number: 1
+year: 1953
+pages: 37-39
+doi: 10.1215/S0012-7094-53-02004-3
+open: false
+note: The inequality that the eigenvalues of two normal matrices can be paired so that the sum of the squared distances is at most the squared Frobenius norm of the difference.

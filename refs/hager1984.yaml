@@ -1,0 +1,12 @@
+key: hager1984
+type: article
+authors: [William W. Hager]
+title: Condition estimates
+journal: SIAM Journal on Scientific and Statistical Computing
+volume: 5
+number: 2
+year: 1984
+pages: 311-316
+doi: 10.1137/0905023
+open: false
+note: The estimate of the 1-norm of the inverse from a few solves with A and its transpose, used by LAPACK in a refined form.

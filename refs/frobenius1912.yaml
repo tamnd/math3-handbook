@@ -1,0 +1,9 @@
+key: frobenius1912
+type: article
+authors: [Georg Frobenius]
+title: Über Matrizen aus nicht negativen Elementen
+journal: Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin
+year: 1912
+pages: 456-477
+open: false
+note: In German. Extends the theorem of Perron to the irreducible nonnegative matrices, with the period and the eigenvalues on the circle of radius r.

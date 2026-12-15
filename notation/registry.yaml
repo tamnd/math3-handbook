@@ -1026,6 +1026,8 @@ symbols:
         meaning: a norm of a vector of R^n named by its subscript, the max norm with \infty and the 1-norm with 1
       - scope: N3/01-metric-spaces
         meaning: a norm of a sequence or a function named by its subscript, the p-norm with p and the uniform norm with \infty
+      - scope: A2/13-matrix-analysis
+        meaning: a norm of a vector of F^n or the operator norm of a matrix named by its subscript, 1, 2 or \infty
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -1354,6 +1356,9 @@ symbols:
     meaning: the correlation coefficient of X and Y
     concept: correlation
     volume: P1
+    local:
+      - scope: A2/13-matrix-analysis
+        meaning: the spectral radius of a square matrix, the largest size of its eigenvalues
   # P1 Probability, Chapter 10
   - latex: '\xrightarrow{\mathbb{P}}'
     meaning: the sequence converges in probability

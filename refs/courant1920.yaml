@@ -1,0 +1,11 @@
+key: courant1920
+type: article
+authors: [Richard Courant]
+title: Über die Eigenwerte bei den Differentialgleichungen der mathematischen Physik
+journal: Mathematische Zeitschrift
+volume: 7
+year: 1920
+pages: 1-57
+doi: 10.1007/BF01199396
+open: false
+note: In German. The min-max principle for the eigenvalues of differential operators, used to compare the eigenvalues of different regions.

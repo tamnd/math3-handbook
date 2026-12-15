@@ -1,0 +1,11 @@
+key: seneta2006
+type: book
+authors: [Eugene Seneta]
+title: Non-negative Matrices and Markov Chains
+edition: 2
+publisher: Springer
+series: Springer Series in Statistics
+year: 2006
+doi: 10.1007/0-387-32792-4
+open: false
+note: The revised printing of the second edition of 1981. Chapter 1 proves the theorems of Perron and Frobenius, and the later chapters apply them to Markov chains.

@@ -2051,3 +2051,42 @@
     en: [elementary divisor]
   home: A2/07-rational-form/06-rcf-elementary-divisors
   prerequisites: [invariant-factors, irreducible-polynomial]
+- id: spectral-radius
+  term:
+    en: spectral radius
+    vi: bán kính phổ
+  forms:
+    en: [spectral radii]
+  home: A2/13-matrix-analysis/02-man-spectral-radius
+  prerequisites: [eigenvalue, spectral-norm]
+  mathlib: spectralRadius
+- id: gershgorin-disc
+  term:
+    en: Gershgorin disc
+    vi: đĩa Gershgorin
+  forms:
+    en: [Gershgorin discs]
+  home: A2/13-matrix-analysis/04-man-gershgorin
+  prerequisites: [eigenvalue]
+- id: irreducible-matrix
+  term:
+    en: irreducible matrix
+    vi: ma trận bất khả quy
+  forms:
+    en: [irreducible matrices]
+  home: A2/13-matrix-analysis/06-man-perron-frobenius
+  prerequisites: [stochastic-matrix]
+- id: primitive-matrix
+  term:
+    en: primitive matrix
+    vi: ma trận nguyên thủy
+  forms:
+    en: [primitive matrices]
+  home: A2/13-matrix-analysis/06-man-perron-frobenius
+  prerequisites: [irreducible-matrix]
+- id: perron-root
+  term:
+    en: Perron root
+    vi: nghiệm Perron
+  home: A2/13-matrix-analysis/06-man-perron-frobenius
+  prerequisites: [irreducible-matrix, spectral-radius]

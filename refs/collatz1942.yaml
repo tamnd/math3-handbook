@@ -1,0 +1,11 @@
+key: collatz1942
+type: article
+authors: [Lothar Collatz]
+title: Einschließungssatz für die charakteristischen Zahlen von Matrizen
+journal: Mathematische Zeitschrift
+volume: 48
+year: 1942
+pages: 221-226
+doi: 10.1007/BF01180013
+open: false
+note: In German. The bounds min (Ax)_i / x_i and max (Ax)_i / x_i for the largest eigenvalue of a positive matrix.
