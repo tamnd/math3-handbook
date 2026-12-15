@@ -1,0 +1,12 @@
+key: cayley1879
+type: article
+authors: [Arthur Cayley]
+title: "Desiderata and suggestions: No. 3. The Newton-Fourier imaginary problem"
+journal: American Journal of Mathematics
+volume: 2
+number: 1
+year: 1879
+pages: 97
+doi: 10.2307/2369201
+open: true
+note: One page. Asks which starting points of the complex plane lead Newton's method to which root. Cayley solves the case of a quadratic and calls the cubic case difficult; the answer is the fractal picture of the basins.

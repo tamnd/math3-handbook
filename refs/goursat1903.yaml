@@ -1,0 +1,11 @@
+key: goursat1903
+type: article
+authors: [Édouard Goursat]
+title: Sur la théorie des fonctions implicites
+journal: Bulletin de la Société Mathématique de France
+volume: 31
+year: 1903
+pages: 184-192
+doi: 10.24033/bsmf.692
+open: true
+note: In French. Proves the implicit function theorem by successive approximations. This is the method of the contraction mapping theorem, nineteen years before Banach.

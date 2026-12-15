@@ -1,0 +1,10 @@
+key: apostol1974
+type: book
+authors: [Tom M. Apostol]
+title: Mathematical Analysis
+edition: 2
+publisher: Addison-Wesley
+year: 1974
+isbn: 978-0-201-00288-1
+open: false
+note: A standard text of analysis. Chapter 13 treats implicit functions and extremum problems, with the inverse function theorem, the implicit function theorem and Lagrange multipliers.

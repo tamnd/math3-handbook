@@ -1,0 +1,11 @@
+key: krantz2013
+type: book
+authors: [Steven G. Krantz, Harold R. Parks]
+title: "The Implicit Function Theorem: History, Theory, and Applications"
+publisher: Birkhäuser
+series: Modern Birkhäuser Classics
+year: 2013
+isbn: 978-1-4614-5980-4
+doi: 10.1007/978-1-4614-5981-1
+open: false
+note: A whole book on one theorem. Chapter 2 tells its history, from Newton, Lagrange and Cauchy to Dini; the later chapters give several proofs and the versions in Banach spaces and of Nash and Moser. A reprint of the first edition of 2002.

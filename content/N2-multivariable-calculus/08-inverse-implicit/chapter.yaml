@@ -1,0 +1,5 @@
+title: The inverse and implicit function theorems
+budget: 32
+concepts: [local-diffeomorphism, implicit-function, regular-value, tangent-space-level-set]
+figures: [n2-ift-grid, n2-local-inverse, n2-fold-map, n2-contraction-balls, n2-implicit-curve, n2-implicit-slope, n2-level-surface, n2-figure-eight, n2-newton-rn-steps, n2-newton-basins]
+sources: [krantz2013, apostol1974, munkres1991, hubbard2015, rudin1976, spivak1965, ortega2000, kantorovich1948, banach1922, goursat1903, cayley1879, jacobi1841]
