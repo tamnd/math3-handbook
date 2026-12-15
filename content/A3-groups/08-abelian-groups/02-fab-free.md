@@ -70,7 +70,7 @@ Let $n \geq 1$, and let $\pi \colon \mathbb{Z}^n \to \mathbb{Z}$ send a vector t
 If $d = 0$, then $H = H'$ and we are done. Otherwise choose $h \in H$ with $\pi(h) = d$. We show that $h_1, \dots, h_k, h$ is a basis of $H$. Let $x \in H$. Then $\pi(x) = cd$ for an integer $c$, so $x - ch$ lies in $H$ and has last coordinate $0$. So $x - ch \in H'$, and $x - ch = a_1 h_1 + \dots + a_k h_k$. This writes $x$ as a combination. For uniqueness, suppose that $a_1 h_1 + \dots + a_k h_k + ch = 0$. Apply $\pi$: $cd = 0$, so $c = 0$. Then $a_1 = \dots = a_k = 0$, since the $h_i$ form a basis of $H'$. So $H$ is free of rank $k + 1 \leq n$.
 :::
 
-The proof is a version of the reduction to echelon form. In the basis that it builds, each vector has its last nonzero entry further left than the vector before it. Two cautions apply. A subgroup of rank $n$ need not be all of $\mathbb{Z}^n$; the subgroup $2\mathbb{Z}$ of $\mathbb{Z}$ has rank 1. And a basis of $H$ need not extend to a basis of $\mathbb{Z}^n$. @sec:fab-structure finds a basis of $\mathbb{Z}^n$ and a basis of $H$ that fit together.
+The proof is a version of the reduction to echelon form. In the basis that it builds, each vector has its last nonzero entry further right than the vector before it. Two cautions apply. A subgroup of rank $n$ need not be all of $\mathbb{Z}^n$; the subgroup $2\mathbb{Z}$ of $\mathbb{Z}$ has rank 1. And a basis of $H$ need not extend to a basis of $\mathbb{Z}^n$. @sec:fab-structure finds a basis of $\mathbb{Z}^n$ and a basis of $H$ that fit together.
 
 ::: corollary cor:fab-subgroup-fg (Subgroups are finitely generated)
 Every subgroup of a finitely generated abelian group is finitely generated.

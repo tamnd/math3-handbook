@@ -1,0 +1,4 @@
+# The labels of figs/A3/a3-fab-lattice-bases.py in Vietnamese.
+'(a)~$e_1, e_2$: a basis, $\det = 1$': '(a)~$e_1, e_2$: cơ sở, $\det = 1$'
+'(b)~$(2,1), (3,2)$: a basis, $\det = 1$': '(b)~$(2,1), (3,2)$: cơ sở, $\det = 1$'
+'(c)~$(2,1), (1,3)$: $\det = 5$, not a basis': '(c)~$(2,1), (1,3)$: $\det = 5$, không là cơ sở'
