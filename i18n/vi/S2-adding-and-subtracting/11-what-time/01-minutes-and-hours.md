@@ -1,7 +1,7 @@
 ---
 title: Phút và giờ
 source: content/S2-adding-and-subtracting/11-what-time/01-minutes-and-hours.md
-source_hash: "0d2009d6"
+source_hash: "00114ce4"
 translator: agent
 reviewed_by: ""
 ---

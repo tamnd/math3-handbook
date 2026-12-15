@@ -6,7 +6,7 @@ A **minute** is a short time. If you count slowly from 1 to 60, that takes about
 
 Look at the small marks round the edge of a clock. There are 60 of them, one for each minute. The minute hand moves from one small mark to the next in one minute. It goes all the way round, past all 60 marks, in one hour. In the same hour, the hour hand moves from one number to the next.
 
-From one number on the clock to the next are 5 small marks: 5 minutes. So the minute hand counts in fives, as the accent numbers in @fig:time-fives show.
+From one number on the clock to the next are 5 small marks: 5 minutes. So the minute hand counts in fives, as the coloured numbers in @fig:time-fives show.
 
 ::: figure fig:time-fives {fig=s2-time-fives width=0.5}
 Twenty past 3. Outside the clock are the minutes for each number: 5, 10, 15, up to 55.
