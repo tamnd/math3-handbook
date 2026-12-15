@@ -1257,6 +1257,20 @@
   home: S6/08-metric-system/01-metric-tens
   prerequisites: [unit, measure, place-value, decimal]
 
+# Chapter 11
+- id: line-graph
+  term:
+    en: line graph
+    vi: biểu đồ đoạn thẳng
+    zh-CN: 折线统计图
+    ja: 折れ線グラフ
+  reading:
+    ja: おれせんぐらふ
+  forms:
+    en: [line graphs]
+  home: S6/11-line-graphs/01-lgraph-read
+  prerequisites: [number-line, measure]
+
 # S9 Ratio and Rate
 # Chapter 1
 - id: ratio

@@ -1,0 +1,5 @@
+title: "Line graphs"
+budget: 15
+concepts: [line-graph]
+figures: [s6-lgraph-opening, s6-lgraph-parts, s6-lgraph-draw-steps, s6-lgraph-bad-scale, s6-lgraph-decimal-scale, s6-lgraph-steep, s6-lgraph-between, s6-lgraph-game, s6-lgraph-practice-puppy, s6-lgraph-practice-two]
+sources: [playfair2005, vandewalle2019]
