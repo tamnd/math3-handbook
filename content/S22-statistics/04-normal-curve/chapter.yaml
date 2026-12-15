@@ -1,0 +1,5 @@
+title: "The normal curve"
+budget: 24
+concepts: [density-curve, density-curve-median, standard-normal-curve, standard-normal-table, normal-curve, rule-68-95-99-7, continuity-correction-school]
+figures: [s22-nor-opening, s22-nor-density, s22-nor-standard, s22-nor-areas, s22-nor-moves, s22-nor-rule, s22-nor-shapes]
+sources: [freedman2007, diez2019, stigler1986, demoivre1738, gauss1809, oconnor2004m]

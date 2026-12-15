@@ -552,6 +552,10 @@ symbols:
   # S22 Chapter 3
 
   # S22 Chapter 4
+  - latex: '\mu'
+    meaning: the mean of a normal curve
+    concept: normal-curve
+    volume: S22
 
   # S22 Chapter 5
 
@@ -894,6 +898,8 @@ symbols:
     local:
       - scope: P1
         meaning: the standard normal density, e^(-x^2/2) divided by the square root of 2 pi
+      - scope: S22
+        meaning: the height of the standard normal curve at z
   - latex: '. \mathrel{R} .'
     meaning: a is related to b by the relation R
     concept: relation
@@ -1466,6 +1472,9 @@ symbols:
     meaning: the standard deviation of a random variable, the square root of its variance
     concept: standard-deviation
     volume: P1
+    local:
+      - scope: S22/04-normal-curve
+        meaning: the standard deviation of a normal curve
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -1508,6 +1517,9 @@ symbols:
     meaning: the distribution function of the standard normal distribution
     concept: standard-normal-distribution
     volume: P1
+    local:
+      - scope: S22
+        meaning: the area under the standard normal curve to the left of z
   - latex: '\operatorname{Gamma}(.)'
     meaning: the gamma distribution with the shape alpha and the rate lambda
     concept: gamma-distribution

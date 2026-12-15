@@ -4898,6 +4898,54 @@
 # S22 Chapter 3
 
 # S22 Chapter 4
+- id: density-curve
+  term:
+    en: density curve
+    vi: đường cong mật độ
+  forms:
+    en: [density curves]
+  home: S22/04-normal-curve/01-nor-density
+  prerequisites: [histogram, area]
+- id: density-curve-median
+  term:
+    en: median of a density curve
+    vi: trung vị của đường cong mật độ
+  home: S22/04-normal-curve/01-nor-density
+  prerequisites: [density-curve, data-median]
+- id: standard-normal-curve
+  term:
+    en: standard normal curve
+    vi: đường cong chuẩn tắc
+  home: S22/04-normal-curve/02-nor-standard
+  prerequisites: [density-curve, natural-exponential]
+  mathlib: ProbabilityTheory.gaussianPDFReal
+- id: standard-normal-table
+  term:
+    en: standard normal table
+    vi: bảng phân phối chuẩn tắc
+  home: S22/04-normal-curve/03-nor-areas
+  prerequisites: [standard-normal-curve]
+- id: normal-curve
+  term:
+    en: normal curve
+    vi: đường cong chuẩn
+  forms:
+    en: [normal curves]
+  home: S22/04-normal-curve/04-nor-any
+  prerequisites: [standard-normal-curve, standard-normal-table, vertical-stretch, horizontal-stretch]
+  mathlib: ProbabilityTheory.gaussianReal
+- id: rule-68-95-99-7
+  term:
+    en: 68-95-99.7 rule
+    vi: quy tắc 68-95-99,7
+  home: S22/04-normal-curve/04-nor-any
+  prerequisites: [normal-curve]
+- id: continuity-correction-school
+  term:
+    en: continuity correction
+    vi: hiệu chỉnh liên tục
+  home: S22/04-normal-curve/05-nor-data
+  prerequisites: [normal-curve, binomial-distribution-school]
 
 # S22 Chapter 5
 
