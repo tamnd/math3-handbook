@@ -1,0 +1,12 @@
+key: sumner1974
+type: article
+authors: [David P. Sumner]
+title: Graphs with 1-factors
+journal: Proceedings of the American Mathematical Society
+volume: 42
+number: 1
+year: 1974
+pages: 8-12
+doi: 10.1090/S0002-9939-1974-0323648-6
+open: true
+note: Proves that a connected claw-free graph with an even number of vertices has a perfect matching, and the same for the squares of connected graphs.

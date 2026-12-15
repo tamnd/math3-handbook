@@ -1,0 +1,10 @@
+key: schonberger1934
+type: article
+authors: [Tibor Schönberger]
+title: Ein Beweis des Petersenschen Graphensatzes
+journal: Acta Scientiarum Mathematicarum (Szeged)
+volume: 7
+year: 1934
+pages: 51-57
+open: false
+note: Gives a new proof of Petersen's theorem and shows that a perfect matching of a cubic graph without bridges can avoid any two given edges.

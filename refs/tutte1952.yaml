@@ -1,0 +1,11 @@
+key: tutte1952
+type: article
+authors: [W. T. Tutte]
+title: The factors of graphs
+journal: Canadian Journal of Mathematics
+volume: 4
+year: 1952
+pages: 314-328
+doi: 10.4153/CJM-1952-028-2
+open: false
+note: Proves the f-factor theorem, the condition for a graph to have a spanning subgraph with given degrees, and gives the reduction of f-factors to perfect matchings.

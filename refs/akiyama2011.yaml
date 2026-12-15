@@ -1,0 +1,11 @@
+key: akiyama2011
+type: book
+authors: [Jin Akiyama, Mikio Kano]
+title: Factors and Factorizations of Graphs
+publisher: Springer
+series: Lecture Notes in Mathematics 2031
+year: 2011
+isbn: 978-3-642-21918-4
+doi: 10.1007/978-3-642-21919-1
+open: false
+note: A book on factors. It proves Tutte's f-factor theorem, Petersen's theorems on regular graphs and many results on factors with given degrees, with their history.

@@ -4,6 +4,14 @@ Written by `mhb figs --index --volume D3`; do not edit. Each picture is drawn fr
 
 | Figure | Program | Label | Used at |
 | --- | --- | --- | --- |
+| <img src="d3-fctr-bridged-cubic.svg" width="220" alt="d3-fctr-bridged-cubic"><br>d3-fctr-bridged-cubic | [d3-fctr-bridged-cubic.py `bridged_cubic`](d3-fctr-bridged-cubic.py#L36) |  |  |
+| <img src="d3-fctr-claw.svg" width="220" alt="d3-fctr-claw"><br>d3-fctr-claw | [d3-fctr-claw.py `claw`](d3-fctr-claw.py#L39) |  |  |
+| <img src="d3-fctr-euler-split.svg" width="220" alt="d3-fctr-euler-split"><br>d3-fctr-euler-split | [d3-fctr-euler-split.py `euler_split`](d3-fctr-euler-split.py#L34) |  |  |
+| <img src="d3-fctr-every-edge.svg" width="220" alt="d3-fctr-every-edge"><br>d3-fctr-every-edge | [d3-fctr-every-edge.py `every_edge`](d3-fctr-every-edge.py#L30) |  |  |
+| <img src="d3-fctr-gadget.svg" width="220" alt="d3-fctr-gadget"><br>d3-fctr-gadget | [d3-fctr-gadget.py `gadget`](d3-fctr-gadget.py#L36) |  |  |
+| <img src="d3-fctr-opening.svg" width="220" alt="d3-fctr-opening"><br>d3-fctr-opening | [d3-fctr-opening.py `opening`](d3-fctr-opening.py#L29) | fig:fctr-opening | [D3-graph-theory/03-factors/index.md:7](../../content/D3-graph-theory/03-factors/index.md#L7) |
+| <img src="d3-fctr-two-factor.svg" width="220" alt="d3-fctr-two-factor"><br>d3-fctr-two-factor | [d3-fctr-two-factor.py `two_factor`](d3-fctr-two-factor.py#L27) |  |  |
+| <img src="d3-fctr-walecki.svg" width="220" alt="d3-fctr-walecki"><br>d3-fctr-walecki | [d3-fctr-walecki.py `walecki`](d3-fctr-walecki.py#L36) |  |  |
 | <img src="d3-front-chapter-graph.svg" width="220" alt="d3-front-chapter-graph"><br>d3-front-chapter-graph | [d3-front-chapter-graph.py `chapter_graph`](d3-front-chapter-graph.py#L64) | fig:d3-chapter-graph | [D3-graph-theory/00-front/01-d3-how-to-use.md:7](../../content/D3-graph-theory/00-front/01-d3-how-to-use.md#L7) |
 | <img src="d3-gmat-alternating-tree.svg" width="220" alt="d3-gmat-alternating-tree"><br>d3-gmat-alternating-tree | [d3-gmat-alternating-tree.py `alternating_tree`](d3-gmat-alternating-tree.py#L42) | fig:gmat-alternating-tree | [D3-graph-theory/02-general-matchings/06-gmat-blossom.md:17](../../content/D3-graph-theory/02-general-matchings/06-gmat-blossom.md#L17) |
 | <img src="d3-gmat-barrier.svg" width="220" alt="d3-gmat-barrier"><br>d3-gmat-barrier | [d3-gmat-barrier.py `barrier`](d3-gmat-barrier.py#L34) | fig:gmat-barrier | [D3-graph-theory/02-general-matchings/03-gmat-tutte-berge.md:28](../../content/D3-graph-theory/02-general-matchings/03-gmat-tutte-berge.md#L28) |
@@ -28,4 +36,10 @@ Written by `mhb figs --index --volume D3`; do not edit. Each picture is drawn fr
 
 ## Figures no text uses
 
-None.
+- d3-fctr-bridged-cubic
+- d3-fctr-claw
+- d3-fctr-euler-split
+- d3-fctr-every-edge
+- d3-fctr-gadget
+- d3-fctr-two-factor
+- d3-fctr-walecki

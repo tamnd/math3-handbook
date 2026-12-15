@@ -1,0 +1,11 @@
+key: plesnik1972
+type: article
+authors: [Ján Plesník]
+title: Connectivity of regular graphs and the existence of 1-factors
+journal: Matematický časopis
+volume: 22
+number: 4
+year: 1972
+pages: 310-318
+open: false
+note: Proves that an r-regular, (r - 1)-edge-connected graph with an even number of vertices keeps a perfect matching after the removal of any r - 1 edges.

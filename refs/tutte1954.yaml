@@ -1,0 +1,11 @@
+key: tutte1954
+type: article
+authors: [W. T. Tutte]
+title: A short proof of the factor theorem for finite graphs
+journal: Canadian Journal of Mathematics
+volume: 6
+year: 1954
+pages: 347-352
+doi: 10.4153/CJM-1954-033-3
+open: false
+note: Derives the f-factor theorem from the theorem on perfect matchings, by a gadget that replaces each vertex by a complete bipartite graph.

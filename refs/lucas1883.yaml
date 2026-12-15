@@ -1,0 +1,9 @@
+key: lucas1883
+type: book
+authors: [Édouard Lucas]
+title: Récréations mathématiques, tome II
+publisher: Gauthier-Villars
+address: Paris
+year: 1883
+open: true
+note: A book of mathematical games. The chapter on the games of the young ladies gives Walecki's way to split the complete graph on an odd number of vertices into Hamiltonian cycles.

@@ -1,0 +1,5 @@
+title: "Factors and Petersen's theorem"
+budget: 24
+concepts: [graph-factor, k-factor, one-factorization, two-factorization, hamiltonian-decomposition, claw-free-graph, f-factor]
+figures: [d3-fctr-opening, d3-fctr-bridged-cubic, d3-fctr-every-edge, d3-fctr-euler-split, d3-fctr-two-factor, d3-fctr-walecki, d3-fctr-claw, d3-fctr-gadget]
+sources: [petersen1891, konig1916, lucas1883, schonberger1934, tutte1952, tutte1954, erdos1960, plesnik1972, sumner1974, lasvergnas1975, lovasz1986, akiyama2011, diestel2017, west2001]

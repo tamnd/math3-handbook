@@ -1,0 +1,10 @@
+key: erdos1960
+type: article
+authors: [Paul Erdős, Tibor Gallai]
+title: Gráfok előírt fokszámú pontokkal
+journal: Matematikai Lapok
+volume: 11
+year: 1960
+pages: 264-274
+open: false
+note: In Hungarian. Gives the condition on a sequence of integers to be the degree sequence of a simple graph.

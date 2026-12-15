@@ -1573,3 +1573,66 @@
     vi: [các phủ cạnh]
   home: D3/02-general-matchings/07-gmat-gallai-identities
   prerequisites: [matching]
+- id: graph-factor
+  term:
+    en: factor
+    vi: nhân tử
+  forms:
+    en: [factors]
+    vi: [các nhân tử]
+  home: D3/03-factors/01-fctr-factors
+  prerequisites: [subgraph]
+- id: k-factor
+  term:
+    en: k-factor
+    vi: k-nhân tử
+  forms:
+    en: [k-factors, 1-factor, 1-factors, 2-factor, 2-factors]
+    vi: [các k-nhân tử, 1-nhân tử, 2-nhân tử]
+  home: D3/03-factors/01-fctr-factors
+  prerequisites: [graph-factor, regular-graph]
+- id: one-factorization
+  term:
+    en: 1-factorization
+    vi: phân tích 1-nhân tử
+  forms:
+    en: [1-factorizations, 1-factorable]
+    vi: [các phân tích 1-nhân tử]
+  home: D3/03-factors/01-fctr-factors
+  prerequisites: [k-factor, perfect-matching]
+- id: two-factorization
+  term:
+    en: 2-factorization
+    vi: phân tích 2-nhân tử
+  forms:
+    en: [2-factorizations, 2-factorable]
+    vi: [các phân tích 2-nhân tử]
+  home: D3/03-factors/01-fctr-factors
+  prerequisites: [k-factor]
+- id: hamiltonian-decomposition
+  term:
+    en: Hamiltonian decomposition
+    vi: phân tích Hamilton
+  forms:
+    en: [Hamiltonian decompositions]
+    vi: [các phân tích Hamilton]
+  home: D3/03-factors/03-fctr-two-factors
+  prerequisites: [two-factorization, hamiltonian-cycle]
+- id: claw-free-graph
+  term:
+    en: claw-free graph
+    vi: đồ thị không chứa vuốt
+  forms:
+    en: [claw-free graphs, claw-free]
+    vi: [không chứa vuốt]
+  home: D3/03-factors/04-fctr-claw-free
+  prerequisites: [induced-subgraph]
+- id: f-factor
+  term:
+    en: f-factor
+    vi: f-nhân tử
+  forms:
+    en: [f-factors]
+    vi: [các f-nhân tử]
+  home: D3/03-factors/05-fctr-f-factor
+  prerequisites: [graph-factor, vertex-degree]
