@@ -935,6 +935,7 @@
 - id: integer
   term:
     en: integer
+    vi: số nguyên
   forms:
     en: [integers]
   home: F1/08-integers/01-integer-rules
@@ -943,14 +944,17 @@
 - id: divides
   term:
     en: divides
+    vi: chia hết
   forms:
     en: [divide, divisor, divisors, divisible]
+    vi: [ước, là ước của, chia hết cho]
   home: F1/08-integers/02-divisibility
   prerequisites: [integer]
   mathlib: Dvd
 - id: multiple
   term:
     en: multiple
+    vi: bội
   forms:
     en: [multiples]
   home: F1/08-integers/02-divisibility
@@ -958,6 +962,7 @@
 - id: integer-quotient
   term:
     en: quotient
+    vi: thương
   forms:
     en: [quotients]
   home: F1/08-integers/03-division-algorithm
@@ -966,6 +971,7 @@
 - id: remainder
   term:
     en: remainder
+    vi: số dư
   forms:
     en: [remainders]
   home: F1/08-integers/03-division-algorithm
@@ -974,6 +980,7 @@
 - id: common-divisor
   term:
     en: common divisor
+    vi: ước chung
   forms:
     en: [common divisors]
   home: F1/08-integers/04-gcd
@@ -981,6 +988,7 @@
 - id: greatest-common-divisor
   term:
     en: greatest common divisor
+    vi: ước chung lớn nhất
   forms:
     en: [greatest common divisors]
   home: F1/08-integers/04-gcd
@@ -989,6 +997,7 @@
 - id: euclidean-algorithm
   term:
     en: Euclid's algorithm
+    vi: thuật toán Euclid
   forms:
     en: [Euclidean algorithm]
   home: F1/08-integers/04-gcd
@@ -996,18 +1005,21 @@
 - id: bezout-identity
   term:
     en: Bézout's identity
+    vi: đẳng thức Bézout
   home: F1/08-integers/05-bezout
   prerequisites: [greatest-common-divisor]
   mathlib: Nat.gcd_eq_gcd_ab
 - id: extended-euclidean-algorithm
   term:
     en: extended Euclidean algorithm
+    vi: thuật toán Euclid mở rộng
   home: F1/08-integers/05-bezout
   prerequisites: [euclidean-algorithm, bezout-identity]
   mathlib: Nat.xgcd
 - id: coprime
   term:
     en: coprime
+    vi: nguyên tố cùng nhau
   forms:
     en: [relatively prime]
   home: F1/08-integers/05-bezout
@@ -1016,6 +1028,7 @@
 - id: common-multiple
   term:
     en: common multiple
+    vi: bội chung
   forms:
     en: [common multiples]
   home: F1/08-integers/05-bezout
@@ -1023,6 +1036,7 @@
 - id: least-common-multiple
   term:
     en: least common multiple
+    vi: bội chung nhỏ nhất
   forms:
     en: [least common multiples]
   home: F1/08-integers/05-bezout
@@ -1031,6 +1045,7 @@
 - id: base-representation
   term:
     en: base representation
+    vi: biểu diễn theo cơ số
   forms:
     en: [base representations]
   home: F1/08-integers/06-base-representation
