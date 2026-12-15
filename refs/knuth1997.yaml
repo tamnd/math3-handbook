@@ -1,0 +1,10 @@
+key: knuth1997
+type: book
+authors: [Donald E. Knuth]
+title: "The Art of Computer Programming, Volume 2: Seminumerical Algorithms"
+edition: 3
+publisher: Addison-Wesley
+year: 1997
+isbn: 978-0-201-89684-8
+open: false
+note: Section 4.5.2 treats Euclid's algorithm and its history, and Section 4.5.3 analyses the number of steps, with Lamé's theorem and the average count.

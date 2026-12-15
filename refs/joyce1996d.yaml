@@ -1,0 +1,10 @@
+key: joyce1996d
+type: web
+authors: [David E. Joyce]
+title: "Euclid's Elements, Book VII"
+publisher: Clark University
+year: 1996
+url: https://mathcs.clarku.edu/~djoyce/java/elements/bookVII/bookVII.html
+accessed: 2026-12-14
+open: true
+note: A web edition of the Elements; Propositions 1 and 2 of Book VII find the greatest common measure of two numbers by repeated subtraction, which is Euclid's algorithm.

@@ -1,0 +1,5 @@
+title: The integers and division
+budget: 26
+concepts: [integer, divides, multiple, integer-quotient, remainder, common-divisor, greatest-common-divisor, euclidean-algorithm, bezout-identity, extended-euclidean-algorithm, coprime, common-multiple, least-common-multiple, base-representation]
+figures: [f1-division-line, f1-euclid-table, f1-euclid-rectangle, f1-gcd-steps-cost, f1-bezout-line, f1-visible-points, f1-divisor-lattice-60, f1-base-two-blocks]
+sources: [hardy2008, hammack2018, velleman2019, knuth1997, joyce1996d, shallit1994, ramirezalfonsin2005, mathlib2026]

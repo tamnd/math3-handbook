@@ -1,0 +1,12 @@
+key: shallit1994
+type: article
+authors: [Jeffrey Shallit]
+title: "Origins of the analysis of the Euclidean algorithm"
+journal: Historia Mathematica
+volume: 21
+number: 4
+year: 1994
+pages: 401-419
+doi: 10.1006/hmat.1994.1031
+open: false
+note: Traces the bound on the number of steps of Euclid's algorithm through Reynaud, Finck and Lamé, whose paper of 1844 gave the bound with Fibonacci numbers.

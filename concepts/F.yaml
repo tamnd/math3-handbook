@@ -930,3 +930,109 @@
   home: F1/10-cardinality/05-diagonal-argument
   prerequisites: [function, power-set]
   mathlib: Set.indicator
+
+# F1 Chapter 8: The integers and division
+- id: integer
+  term:
+    en: integer
+  forms:
+    en: [integers]
+  home: F1/08-integers/01-integer-rules
+  prerequisites: [natural-number]
+  mathlib: Int
+- id: divides
+  term:
+    en: divides
+  forms:
+    en: [divide, divisor, divisors, divisible]
+  home: F1/08-integers/02-divisibility
+  prerequisites: [integer]
+  mathlib: Dvd
+- id: multiple
+  term:
+    en: multiple
+  forms:
+    en: [multiples]
+  home: F1/08-integers/02-divisibility
+  prerequisites: [divides]
+- id: integer-quotient
+  term:
+    en: quotient
+  forms:
+    en: [quotients]
+  home: F1/08-integers/03-division-algorithm
+  prerequisites: [integer]
+  mathlib: Int.ediv
+- id: remainder
+  term:
+    en: remainder
+  forms:
+    en: [remainders]
+  home: F1/08-integers/03-division-algorithm
+  prerequisites: [integer-quotient]
+  mathlib: Int.emod
+- id: common-divisor
+  term:
+    en: common divisor
+  forms:
+    en: [common divisors]
+  home: F1/08-integers/04-gcd
+  prerequisites: [divides]
+- id: greatest-common-divisor
+  term:
+    en: greatest common divisor
+  forms:
+    en: [greatest common divisors]
+  home: F1/08-integers/04-gcd
+  prerequisites: [common-divisor]
+  mathlib: Nat.gcd
+- id: euclidean-algorithm
+  term:
+    en: Euclid's algorithm
+  forms:
+    en: [Euclidean algorithm]
+  home: F1/08-integers/04-gcd
+  prerequisites: [greatest-common-divisor, remainder]
+- id: bezout-identity
+  term:
+    en: Bézout's identity
+  home: F1/08-integers/05-bezout
+  prerequisites: [greatest-common-divisor]
+  mathlib: Nat.gcd_eq_gcd_ab
+- id: extended-euclidean-algorithm
+  term:
+    en: extended Euclidean algorithm
+  home: F1/08-integers/05-bezout
+  prerequisites: [euclidean-algorithm, bezout-identity]
+  mathlib: Nat.xgcd
+- id: coprime
+  term:
+    en: coprime
+  forms:
+    en: [relatively prime]
+  home: F1/08-integers/05-bezout
+  prerequisites: [greatest-common-divisor]
+  mathlib: Nat.Coprime
+- id: common-multiple
+  term:
+    en: common multiple
+  forms:
+    en: [common multiples]
+  home: F1/08-integers/05-bezout
+  prerequisites: [multiple]
+- id: least-common-multiple
+  term:
+    en: least common multiple
+  forms:
+    en: [least common multiples]
+  home: F1/08-integers/05-bezout
+  prerequisites: [common-multiple]
+  mathlib: Nat.lcm
+- id: base-representation
+  term:
+    en: base representation
+  forms:
+    en: [base representations]
+  home: F1/08-integers/06-base-representation
+  prerequisites: [remainder]
+  mathlib: Nat.digits

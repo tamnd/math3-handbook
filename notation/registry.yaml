@@ -600,6 +600,34 @@ symbols:
     meaning: the binomial coefficient n choose k
     concept: binomial-coefficient
     volume: F1
+  - latex: '\mathbb{Z}'
+    meaning: the set of the integers
+    concept: integer
+    volume: F1
+  - latex: '. \mid .'
+    meaning: a divides b
+    concept: divides
+    volume: F1
+  - latex: '. \nmid .'
+    meaning: a does not divide b
+    concept: divides
+    volume: F1
+  - latex: '. \bmod .'
+    meaning: the remainder of a on division by b
+    concept: remainder
+    volume: F1
+  - latex: '\gcd(.)'
+    meaning: the greatest common divisor of a and b
+    concept: greatest-common-divisor
+    volume: F1
+  - latex: '\operatorname{lcm}(.)'
+    meaning: the least common multiple of a and b
+    concept: least-common-multiple
+    volume: F1
+  - latex: '(d_k \dots d_0)_b'
+    meaning: the number with the digits d_k, ..., d_0 in base b
+    concept: base-representation
+    volume: F1
   - latex: '. \mathrel{R} .'
     meaning: a is related to b by the relation R
     concept: relation
