@@ -48,7 +48,7 @@ The perimeter of a square is four times its side: $\text{perimeter} = 4 \times \
 A square is a rectangle with length = width = side. By @prop:perim-rectangle its perimeter is $2 \times (\text{side} + \text{side}) = 2 \times 2 \times \text{side} = 4 \times \text{side}$.
 :::
 
-The same idea works for every shape whose sides are all equal. A regular polygon has all its sides equal, so its perimeter is the number of sides times the length of one side. @fig:perim-regular shows three of them.
+The same idea works for every shape whose sides are all equal. A [[regular-polygon|regular polygon]] has all its sides equal, so its perimeter is the number of sides times the length of one side. @fig:perim-regular shows three of them.
 
 ::: figure fig:perim-regular {fig=s7-perim-regular width=0.9}
 Three shapes with all sides equal. Each side has one mark, which shows that the sides have the same length. (a) A square with sides of 7 cm. (b) An equilateral triangle with sides of 5 cm. (c) A regular hexagon with sides of 3 cm.

@@ -6,7 +6,7 @@ Kim's family has 20 m of fence for a rabbit run. The run must be a rectangle wit
 
 ## Same fence, different areas
 
-The length all the way round a shape is its perimeter. For a rectangle it is the length plus the width plus the length plus the width. A fence of 20 m goes round a rectangle when the length and the width add up to 10 m. @fig:arect-same-perimeter shows all the rectangles that Kim can make.
+The length all the way round a shape is its [[perimeter]]. For a rectangle it is the length plus the width plus the length plus the width. A fence of 20 m goes round a rectangle when the length and the width add up to 10 m. @fig:arect-same-perimeter shows all the rectangles that Kim can make.
 
 ::: figure fig:arect-same-perimeter {fig=s7-arect-same-perimeter width=0.95}
 Five rectangles, each with a perimeter of 20 cm. For Kim's run, read each centimetre as 1 m. Under each rectangle is its area.

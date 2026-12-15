@@ -10,7 +10,7 @@ The **perimeter** of a flat shape is the length of its edge, all the way around.
 
 The perimeter is a [[length]]. So we measure it in centimetres, in metres or in millimetres, as any other length. The word comes from Greek: "peri" means "around" and "meter" means "measure".
 
-When the shape is a polygon, its edge is made of straight sides. Then the way around goes along each side once. So the perimeter of a polygon is the sum of the lengths of its sides.
+When the shape is a [[polygon]], its edge is made of straight sides. Then the way around goes along each side once. So the perimeter of a polygon is the sum of the lengths of its sides.
 
 @fig:perim-walk shows an ant that walks around two shapes. It starts at the dot and follows the arrows.
 
