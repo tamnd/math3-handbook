@@ -1,0 +1,5 @@
+title: "Independent events"
+budget: 22
+concepts: [independent-events-school, independent-trials]
+figures: [s21-idp-opening, s21-idp-grid, s21-idp-square, s21-idp-trials, s21-idp-systems]
+sources: [fermat1679, oconnor1996p, demoivre1738, kolmogorov1933, grinstead1997, blitzstein2019, feller1968]
