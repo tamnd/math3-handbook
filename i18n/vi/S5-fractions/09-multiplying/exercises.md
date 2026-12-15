@@ -51,7 +51,7 @@ Một cánh đồng hình chữ nhật dài $\frac{2}{3}$ km và rộng $\frac{3
 :::
 
 ::: exercise exr:mul-predict {level=2}
-Hãy nói “lớn hơn”, “nhỏ hơn” hoặc “bằng nhau” mà không tính tích. Hãy nêu lí do. (a) $\frac{7}{8} \times 40$ so với 40 (b) $\frac{9}{4} \times \frac{2}{3}$ so với $\frac{2}{3}$ (c) $\frac{1}{2} \times \frac{1}{2}$ so với $\frac{1}{2}$
+Hãy nói “lớn hơn”, “nhỏ hơn” hoặc “bằng nhau” mà không tính tích. Hãy nêu lý do. (a) $\frac{7}{8} \times 40$ so với 40 (b) $\frac{9}{4} \times \frac{2}{3}$ so với $\frac{2}{3}$ (c) $\frac{1}{2} \times \frac{1}{2}$ so với $\frac{1}{2}$
 :::
 
 ::: exercise exr:mul-class {level=2}

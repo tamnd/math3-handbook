@@ -45,7 +45,7 @@ Lan là cái nguyên, nên thanh của Lan có 4 đơn vị. Kim có 4 đơn v�
 :::
 
 ::: pitfall pit:fst-as-many-more ("Bằng" hay "nhiều hơn"?)
-“Bằng $\frac{1}{4}$ số lượng của Lan” và “nhiều hơn Lan $\frac{1}{4}$” là khác nhau. Nếu Lan có 24, thì bằng $\frac{1}{4}$ là 6, nhưng nhiều hơn $\frac{1}{4}$ là 30. Hãy đọc kĩ các chữ, và vẽ các thanh theo đúng các chữ đó.
+“Bằng $\frac{1}{4}$ số lượng của Lan” và “nhiều hơn Lan $\frac{1}{4}$” là khác nhau. Nếu Lan có 24, thì bằng $\frac{1}{4}$ là 6, nhưng nhiều hơn $\frac{1}{4}$ là 30. Hãy đọc kỹ các chữ, và vẽ các thanh theo đúng các chữ đó.
 :::
 
 ::: check chk:fst-compare

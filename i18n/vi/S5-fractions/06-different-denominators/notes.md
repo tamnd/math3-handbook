@@ -20,4 +20,4 @@ Gần 4000 năm trước, người Babylon đếm theo sáu mươi. Một phần
 
 ## Dành cho người lớn đọc sách cùng trẻ
 
-Một trình bày cẩn thận dành cho người lớn về tổng của hai phân số, và về lí do tích của các mẫu số dùng được, có trong Phần 2 của [@wu2011]. Vì sao một người lớn giải thích một quy tắc cho trẻ cần biết vì sao quy tắc đó đúng, chứ không chỉ biết quy tắc, là chủ đề của [@ma1999]. Các hoạt động với dải giấy và mô hình diện tích cho các phân số khác mẫu số có trong Chương 16 của [@vandewalle2019]. Lỗi “cộng tử số với tử số, mẫu số với mẫu số” là một trong các lỗi mà [@ni2005] truy về các quy tắc của số tự nhiên.
+Một trình bày cẩn thận dành cho người lớn về tổng của hai phân số, và về lý do tích của các mẫu số dùng được, có trong Phần 2 của [@wu2011]. Vì sao một người lớn giải thích một quy tắc cho trẻ cần biết vì sao quy tắc đó đúng, chứ không chỉ biết quy tắc, là chủ đề của [@ma1999]. Các hoạt động với dải giấy và mô hình diện tích cho các phân số khác mẫu số có trong Chương 16 của [@vandewalle2019]. Lỗi “cộng tử số với tử số, mẫu số với mẫu số” là một trong các lỗi mà [@ni2005] truy về các quy tắc của số tự nhiên.

@@ -42,7 +42,7 @@ Với một số tự nhiên $n$ và một phân số $\frac{a}{b}$, tích $n \t
 Trên trục số ở @fig:of-hops, $n$ bước nhảy, mỗi bước gồm $a$ phần có cỡ $\frac{1}{b}$, tạo thành $n \times a$ phần có cỡ đó. Đó là $\frac{n \times a}{b}$. Ở @fig:of-three-strips, $\frac{a}{b}$ của $n$ cái nguyên lấy $a$ phần có cỡ $\frac{1}{b}$ từ mỗi cái trong $n$ cái nguyên. Đó cũng là $n \times a$ phần có cỡ $\frac{1}{b}$. Hai cách đếm cho cùng một số.
 :::
 
-Đây là lí do ta có thể nói “của” hoặc “nhân”. Ở Chương 9 bạn thấy rằng “của” có nghĩa là “nhân” với hai phân số bất kỳ.
+Đây là lý do ta có thể nói “của” hoặc “nhân”. Ở Chương 9 bạn thấy rằng “của” có nghĩa là “nhân” với hai phân số bất kỳ.
 
 ::: example ex:of-6-times-2-3 (Sáu lần hai phần ba)
 Hãy tính $6 \times \frac{2}{3}$. Đó là $\frac{6 \times 2}{3} = \frac{12}{3}$. Mười hai phần ba là 4 cái nguyên, vì 3 phần ba là một cái nguyên và $12 \div 3 = 4$. Ta cũng có thể tìm $\frac{2}{3}$ của 6: một phần ba của 6 là 2, nên hai phần ba là 4. Cả hai cách đều cho 4.

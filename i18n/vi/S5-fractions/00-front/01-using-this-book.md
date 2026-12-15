@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Cuốn sách này nói về phân số. Một phân số là một số chỉ một phần của một cái nguyên: nửa cái bánh, ba phần tư giờ, hai phần ba lớp học. Bạn có thể tự đọc cuốn sách này. Mỗi trang có câu hỏi, và đáp án nằm trong sách, nên bạn có thể tự kiểm tra bài làm của mình. Bạn cũng hãy đọc sách cùng một người bạn: giải thích một bức tranh cho nhau, và cùng chơi các trò chơi.
 
-Một số người đọc cuốn sách này là người lớn. Có thể bạn đã học các quy tắc về phân số từ lâu và đã quên vì sao chúng đúng. Có thể chúng chưa bao giờ có lí với bạn. Cuốn sách này cũng dành cho bạn. Hãy đọc phần chữ viết cho trẻ em đúng như nó được viết: mỗi quy tắc đến từ một bức tranh, và bức tranh là lí do. Lời nhắn cho cha mẹ và giáo viên (@sec:parents-guide) nói thêm về kế hoạch của cuốn sách.
+Một số người đọc cuốn sách này là người lớn. Có thể bạn đã học các quy tắc về phân số từ lâu và đã quên vì sao chúng đúng. Có thể chúng chưa bao giờ có lý với bạn. Cuốn sách này cũng dành cho bạn. Hãy đọc phần chữ viết cho trẻ em đúng như nó được viết: mỗi quy tắc đến từ một bức tranh, và bức tranh là lý do. Lời nhắn cho cha mẹ và giáo viên (@sec:parents-guide) nói thêm về kế hoạch của cuốn sách.
 
 ## Vì sao nên đọc
 
@@ -59,7 +59,7 @@ Mỗi chương có các phần sau.
 3. Trước khi bắt đầu. Phần này cho bạn biết bạn cần biết gì trước, và đọc lại ở đâu nếu bạn đã quên.
 4. Một lời nhắn cho cha mẹ và giáo viên. Bạn cũng có thể đọc.
 5. Các bài. Mỗi bài dạy một điều mới. Một khung có tên “Ví dụ” giải một bài toán từng bước. Hãy che các bước bằng một tấm thẻ, thử làm bài toán, rồi mới nhìn.
-6. Một khung có tên “Mệnh đề” chứa một quy tắc luôn đúng. Khung “Chứng minh (Vì sao lại như vậy)” sau nó cho lí do, thường kèm một bức tranh.
+6. Một khung có tên “Mệnh đề” chứa một quy tắc luôn đúng. Khung “Chứng minh (Vì sao lại như vậy)” sau nó cho lý do, thường kèm một bức tranh.
 7. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi mà nhiều người học mắc phải.
 8. Ở cuối mỗi bài, bạn hãy thử làm các câu hỏi có tên “Tự kiểm tra” trước khi học tiếp. Đáp án của chúng nằm ở cuối chương.
 9. Mỗi chương có một trò chơi. Hãy chơi cùng một người bạn hoặc cùng gia đình.

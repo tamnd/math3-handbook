@@ -83,4 +83,4 @@ Trong trò Đua đến năm ở @sec:subtracting-mixed, hai thẻ nào đưa m�
 - Hãy hỏi một người lớn họ gặp hỗn số ở đâu: trong công thức nấu ăn, trong số giờ, trong kích cỡ. Hãy ghi lại ba ví dụ.
 - Hãy nói với một người lớn vì sao $\frac{7}{4}$ và $1\frac{3}{4}$ là cùng một lượng. Dùng các cái bánh pizza ở đầu chương.
 - Hãy giải thích cho một người lớn cách tính $3\frac{1}{4} - 1\frac{3}{4}$ bằng cách tách một cái nguyên. Dùng các dải giấy.
-- Một hỗn số có luôn lớn hơn 1 không? Hãy trao đổi về lí do.
+- Một hỗn số có luôn lớn hơn 1 không? Hãy trao đổi về lý do.

@@ -16,4 +16,4 @@ reviewed_by: ""
 
 ## Dành cho người lớn đọc sách cùng trẻ
 
-Lí do $\frac{a}{b} \times \frac{c}{d} = \frac{ac}{bd}$, từ diện tích của hình chữ nhật, có trong Phần 2 của [@wu2011]. Ở đó, tích được định nghĩa trước hết là “$\frac{a}{b}$ của $\frac{c}{d}$”, và mô hình diện tích là một chứng minh, không chỉ là một hình vẽ. Các ý tưởng cho bài học, với việc gấp giấy và các lỗi thường gặp (dùng mẫu số chung cho phép nhân, và niềm tin rằng phép nhân làm số lớn hơn), có trong Chương 16 của [@vandewalle2019].
+Lý do $\frac{a}{b} \times \frac{c}{d} = \frac{ac}{bd}$, từ diện tích của hình chữ nhật, có trong Phần 2 của [@wu2011]. Ở đó, tích được định nghĩa trước hết là “$\frac{a}{b}$ của $\frac{c}{d}$”, và mô hình diện tích là một chứng minh, không chỉ là một hình vẽ. Các ý tưởng cho bài học, với việc gấp giấy và các lỗi thường gặp (dùng mẫu số chung cho phép nhân, và niềm tin rằng phép nhân làm số lớn hơn), có trong Chương 16 của [@vandewalle2019].

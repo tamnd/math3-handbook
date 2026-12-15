@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=history}
-Brahmagupta sống ở Ấn Độ từ năm 598 đến năm 670. Năm 628 ông viết một cuốn sách về thiên văn học và toán học, cuốn Brahmasphutasiddhanta, và trong sách ông đưa ra các quy tắc cho số không [@oconnor2000br]. Quy tắc của ông nói rằng số không chia cho một số khác không là “một phân số có tử số là số không”. Ngày nay ta viết một phân số như thế là $\frac{0}{5}$, và nó bằng 0. Quy tắc của ông cũng nói rằng một số chia cho số không là “một phân số có số không làm mẫu số”. Một phân số như thế không gọi tên một số nào. Ngày nay ta nói rằng phép chia cho số không không có kết quả. Ở chương này bạn đã thấy lí do: 0 không có số nghịch đảo, vì không có số nào nhân với 0 được 1.
+Brahmagupta sống ở Ấn Độ từ năm 598 đến năm 670. Năm 628 ông viết một cuốn sách về thiên văn học và toán học, cuốn Brahmasphutasiddhanta, và trong sách ông đưa ra các quy tắc cho số không [@oconnor2000br]. Quy tắc của ông nói rằng số không chia cho một số khác không là “một phân số có tử số là số không”. Ngày nay ta viết một phân số như thế là $\frac{0}{5}$, và nó bằng 0. Quy tắc của ông cũng nói rằng một số chia cho số không là “một phân số có số không làm mẫu số”. Một phân số như thế không gọi tên một số nào. Ngày nay ta nói rằng phép chia cho số không không có kết quả. Ở chương này bạn đã thấy lý do: 0 không có số nghịch đảo, vì không có số nào nhân với 0 được 1.
 :::
 
 ## Tiếp theo là gì

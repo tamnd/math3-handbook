@@ -44,7 +44,7 @@ Kim ăn $\frac{3}{8}$ túi hạt. Còn lại 25 hạt. Lúc đầu trong túi c�
 :::
 
 ::: pitfall pit:of-whole-not-part (Con số là một phần hay cái nguyên?)
-Hãy đọc kĩ bài toán. Trong “$\frac{2}{3}$ của 12”, số 12 là cái nguyên. Trong “$\frac{2}{3}$ của một số là 12”, số 12 là một phần. Hãy vẽ thanh và viết con số vào đúng chỗ: phía trên cả thanh, hoặc phía dưới các đơn vị được tô màu.
+Hãy đọc kỹ bài toán. Trong “$\frac{2}{3}$ của 12”, số 12 là cái nguyên. Trong “$\frac{2}{3}$ của một số là 12”, số 12 là một phần. Hãy vẽ thanh và viết con số vào đúng chỗ: phía trên cả thanh, hoặc phía dưới các đơn vị được tô màu.
 :::
 
 ## Trò chơi: Phân số của số của mình

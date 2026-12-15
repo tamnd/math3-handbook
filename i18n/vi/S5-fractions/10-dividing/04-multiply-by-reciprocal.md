@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bây giờ ta đã có mọi phần của một quy tắc để chia cho một phân số bất kì.
+Bây giờ ta đã có mọi phần của một quy tắc để chia cho một phân số bất kỳ.
 
 ## Hai bước
 
@@ -58,7 +58,7 @@ $$\frac{5}{2} \div \frac{5}{3} = \frac{5}{2} \times \frac{3}{5} = \frac{15}{10} 
 Kim rót đầy 1 chai, và chai thứ hai đầy một nửa. Kiểm tra: $1\frac{1}{2} \times 1\frac{2}{3} = \frac{3}{2} \times \frac{5}{3} = \frac{5}{2} = 2\frac{1}{2}$.
 :::
 
-## Kết quả có hợp lí không?
+## Kết quả có hợp lý không?
 
 Trước khi chia, hãy nghĩ về độ lớn của kết quả.
 
@@ -69,7 +69,7 @@ Trước khi chia, hãy nghĩ về độ lớn của kết quả.
 Điều này giống như ở Chương 9, vì chia cho $\frac{2}{3}$ là nhân với $\frac{3}{2}$, một số lớn hơn 1. Hãy dùng điều này để kiểm tra bài làm của bạn. Nếu bạn tìm được $6 \div \frac{2}{3} = 4$, thì kết quả quá nhỏ: bạn đã nhân với $\frac{2}{3}$, không phải với số nghịch đảo của nó.
 
 ::: pitfall pit:fdiv-flip-wrong (Chỉ lật số chia)
-Một số người đọc lật ngược phân số thứ nhất, hoặc lật cả hai phân số. Trong $\frac{2}{3} \div \frac{4}{5}$, hãy giữ $\frac{2}{3}$ và lật $\frac{4}{5}$: $\frac{2}{3} \times \frac{5}{4} = \frac{10}{12} = \frac{5}{6}$. Hãy kiểm tra xem kết quả có hợp lí không: $\frac{4}{5}$ lớn hơn $\frac{2}{3}$ một chút, nên nó vừa trong $\frac{2}{3}$ ít hơn một lần.
+Một số người đọc lật ngược phân số thứ nhất, hoặc lật cả hai phân số. Trong $\frac{2}{3} \div \frac{4}{5}$, hãy giữ $\frac{2}{3}$ và lật $\frac{4}{5}$: $\frac{2}{3} \times \frac{5}{4} = \frac{10}{12} = \frac{5}{6}$. Hãy kiểm tra xem kết quả có hợp lý không: $\frac{4}{5}$ lớn hơn $\frac{2}{3}$ một chút, nên nó vừa trong $\frac{2}{3}$ ít hơn một lần.
 :::
 
 ::: check chk:fdiv-invert

@@ -16,4 +16,4 @@ Ahmes đã chép lại một cuộn giấy cói dài về toán học ở Ai C�
 
 ## Dành cho người lớn đọc sách cùng trẻ
 
-Một trình bày cẩn thận dành cho người lớn về “$\frac{a}{b}$ của một số” và về lí do nó cũng là phép nhân có trong Phần 2 của [@wu2011]. Mô hình thanh của chương này đến từ sách giáo khoa của Singapore. Các bài học với tập hợp, độ dài và phương pháp đơn vị có trong Chương 16 của [@vandewalle2019].
+Một trình bày cẩn thận dành cho người lớn về “$\frac{a}{b}$ của một số” và về lý do nó cũng là phép nhân có trong Phần 2 của [@wu2011]. Mô hình thanh của chương này đến từ sách giáo khoa của Singapore. Các bài học với tập hợp, độ dài và phương pháp đơn vị có trong Chương 16 của [@vandewalle2019].
