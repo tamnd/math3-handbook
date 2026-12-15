@@ -1,0 +1,20 @@
+code: S22
+title: Statistics
+slug: statistics
+level: high
+grades: [11, 12]
+budget: 300
+prerequisites: [S21]
+lean_lib: S22
+chapters:
+  - 01-studies-experiments
+  - 02-distributions
+  - 03-standard-deviation
+  - 04-normal-curve
+  - 05-z-scores
+  - 06-correlation
+  - 07-least-squares
+  - 08-sampling-distributions
+  - 09-confidence-intervals
+  - 10-significance-tests
+  - 11-mistakes
