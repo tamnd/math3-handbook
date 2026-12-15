@@ -1,0 +1,9 @@
+title: Vẽ một quy tắc
+budget: 14
+concepts: []
+figures: [s8-drw-opening, s8-drw-plot, s8-drw-stairs, s8-drw-curve, s8-drw-read, s8-drw-two, s8-drw-join, s8-drw-game, s8-drw-practice]
+sources: [vandewalle2019, oconnor2003o]
+source: content/S8-patterns-rules-and-data/06-drawing-a-rule/chapter.yaml
+source_hash: "d291f51f"
+translator: agent
+reviewed_by: ""

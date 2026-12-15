@@ -1,0 +1,10 @@
+# The labels of figs/S8/s8-drw-graphs.py in Vietnamese.
+'input': 'đầu vào'
+'output': 'đầu ra'
+'1 square: 4 sticks': '1 hình vuông: 4 que'
+'2 squares: 7 sticks': '2 hình vuông: 7 que'
+'3 squares: 10 sticks': '3 hình vuông: 10 que'
+'(a)~rows of squares': '(a)~các hàng hình vuông'
+'squares': 'hình vuông'
+'sticks': 'que'
+'(b)~the points of the table': '(b)~các điểm của bảng'
