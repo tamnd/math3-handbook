@@ -1,0 +1,9 @@
+title: "Từ $2^3$ đến $2^0$ và $2^{-3}$: các quy tắc tính lũy thừa"
+budget: 28
+concepts: [power, power-base, exponent, laws-of-exponents, zero-exponent, negative-exponent, scientific-notation]
+figures: [s15-exp-opening, s15-exp-square-cube, s15-exp-signs, s15-exp-product, s15-exp-power-grid, s15-exp-quotient, s15-exp-ladder, s15-exp-halving, s15-exp-scale, s15-exp-sci-line]
+sources: [gelfand1993, rusczyk2007, jacobs1979, kodaira1992b, cajori1928, heath1921v1]
+source: content/S15-polynomials-and-quadratic-equations/01-exponents/chapter.yaml
+source_hash: "7b9de365"
+translator: agent
+reviewed_by: ""
