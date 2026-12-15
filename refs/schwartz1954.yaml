@@ -1,0 +1,11 @@
+key: schwartz1954
+type: article
+authors: [Jacob T. Schwartz]
+title: The Formula for Change in Variables in a Multiple Integral
+journal: The American Mathematical Monthly
+volume: 61
+year: 1954
+pages: 81-85
+doi: 10.1080/00029890.1954.11988420
+open: false
+note: A short proof of the change of variables theorem for continuously differentiable maps with a nonzero Jacobian determinant, by small cubes and their images, close to the proof in most books today.

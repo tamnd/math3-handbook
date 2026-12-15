@@ -1795,3 +1795,27 @@
     en: [flux integrals, flux through a surface]
   home: N2/14-surfaces/05-surf-flux
   prerequisites: [surface-integral, surface-orientation, dot-product]
+- id: diffeomorphism
+  term:
+    en: diffeomorphism
+  forms:
+    en: [diffeomorphisms]
+  home: N2/11-change-of-variables/02-cov-theorem
+  prerequisites: [class-c1-rn, open-set, inverse-function]
+  mathlib: Diffeomorph
+- id: jacobian-determinant
+  term:
+    en: Jacobian determinant
+  forms:
+    en: [Jacobian determinants]
+  home: N2/11-change-of-variables/02-cov-theorem
+  prerequisites: [jacobian-matrix, determinant]
+  mathlib: MeasureTheory.integral_image_eq_integral_abs_det_fderiv_smul
+- id: unit-ball-volume
+  term:
+    en: volume of the unit ball
+  forms:
+    en: [volumes of the unit ball]
+  home: N2/11-change-of-variables/05-cov-ball
+  prerequisites: [multiple-integral, euclidean-norm, gamma-function]
+  mathlib: InnerProductSpace.volume_ball

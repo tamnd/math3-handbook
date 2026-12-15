@@ -1503,4 +1503,12 @@ symbols:
   - latex: 'd\mathbf{S}'
     meaning: the vector area element of an oriented surface, (r_u x r_v) du dv, equal to n dS
     concept: flux-integral
+  # N2 Multivariable Calculus, Chapter 11
+  - latex: '\frac{\partial(.)}{\partial(.)}'
+    meaning: the Jacobian determinant of a map, as \partial(x, y)/\partial(u, v), the determinant of its Jacobian matrix
+    concept: jacobian-determinant
+    volume: N2
+  - latex: '\omega_{.}'
+    meaning: the volume of the unit ball in R^n, as \omega_n
+    concept: unit-ball-volume
     volume: N2
