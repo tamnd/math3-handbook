@@ -1,0 +1,10 @@
+key: euler1755bruce
+type: web
+authors: [Leonhard Euler]
+title: "Institutiones calculi differentialis, Part 1, Chapter 1: Concerning finite differences"
+publisher: 17centurymaths.com, translated and annotated by Ian Bruce
+year: 1755
+url: http://www.17centurymaths.com/contents/euler/diffcal/part1ch1.pdf
+accessed: 2026-12-16
+open: true
+note: An English translation of the preface and Chapter 1 of Euler's Institutiones calculi differentialis of 1755 (E212). Section 26, on pages 26 and 27 of the translation, writes the difference of a function with the sign Delta and introduces the sign Sigma for the sum, as the inverse of the difference.
