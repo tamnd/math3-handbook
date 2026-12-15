@@ -1,0 +1,32 @@
+---
+title: Answers to the test
+---
+
+## Are you ready?
+
+These are the answers to @sec:f3-are-you-ready at the start of the book. After each answer, the brackets name the section of F1 that teaches the skill. If you missed a question, read that section, and then do the question again.
+
+1. $A \cup B = \{1, 2, 3, 4, 5\}$, $A \cap B = \{3, 4\}$, $A \setminus B = \{1, 2\}$ and $X \setminus (A \cup B) = \{6\}$. For the law, $x \in (X \setminus A) \cap (X \setminus B)$ says that $x \in X$, $x \notin A$ and $x \notin B$. This is the same as $x \in X$ and not ($x \in A$ or $x \in B$), that is, $x \in X \setminus (A \cup B)$. The two sets have the same elements, so they are equal. This is one of De Morgan's laws. (F1, Sections 4.3 and 4.4.)
+2. $\mathcal{P}(\{0, 1\}) = \{\emptyset, \{0\}, \{1\}, \{0, 1\}\}$, and $\{0, 1\} \times \{a, b, c\}$ has the six pairs $(0, a)$, $(0, b)$, $(0, c)$, $(1, a)$, $(1, b)$ and $(1, c)$. If $A$ has $n$ elements, then $\mathcal{P}(A)$ has $2^n$ elements. A set $S$ is in $\mathcal{P}(A) \cap \mathcal{P}(B)$ if and only if $S \subseteq A$ and $S \subseteq B$, that is, $S \subseteq A \cap B$. The second equation can fail: for $A = \{0\}$ and $B = \{1\}$, the set $\{0, 1\}$ is in $\mathcal{P}(A \cup B)$ but not in $\mathcal{P}(A) \cup \mathcal{P}(B)$. (F1, Sections 4.2 and 4.6.)
+3. $f$ is injective, since $2m = 2n$ gives $m = n$, and it is not surjective, since 1 is not a value. $g$ is surjective, since $g(2n) = n$, and it is not injective, since $g(0) = g(1) = 0$. $g \circ f$ is the identity of $\mathbb{N}$. $f \circ g$ sends $n$ to $n$ for even $n$ and to $n - 1$ for odd $n$. If $f$ and $g$ are injections and $g(f(a)) = g(f(b))$, then $f(a) = f(b)$ since $g$ is injective, and then $a = b$ since $f$ is injective. (F1, Sections 5.3 and 5.4.)
+4. The functions $h_1(n) = n$ and $h_2(n) = -n$ from $\mathbb{N}$ to $\mathbb{Z}$ are right inverses, since $f(h_1(n)) = f(h_2(n)) = n$. A function with a left inverse is injective, and $f$ is not, since $f(1) = f(-1)$. The axiom is the axiom of choice. (F1, Sections 5.5 and 10.8.)
+5. The relation has $2^2 + 3^2 + 1^2 = 14$ pairs: each block of $k$ elements gives $k^2$ pairs. For transitivity, let $a + d = b + c$ and $c + f = d + e$. Adding the two equations gives $a + d + c + f = b + c + d + e$, and cancelling $c + d$ gives $a + f = b + e$, so $(a, b) \sim (e, f)$. (F1, Sections 6.2, 6.4 and 11.3.)
+6. The upper bounds of $\{\{1\}, \{2\}\}$ are the sets that contain 1 and 2: $\{1, 2\}$ and $\{1, 2, 3\}$. The least of them is $\{1, 2\}$. After $\{1, 2, 3\}$ is removed, the maximal elements are $\{1, 2\}$, $\{1, 3\}$ and $\{2, 3\}$. There is no greatest element, since no set that is left contains all three of them. (F1, Sections 6.6 and 6.7.)
+7. For $n = 0$, $2^0 = 1 > 0$. If $2^n > n$, then $2^{n+1} = 2^n + 2^n > n + 1$, since $2^n \ge 1$. For the second claim, $12 = 4 + 4 + 4$, $13 = 4 + 4 + 5$, $14 = 4 + 5 + 5$ and $15 = 5 + 5 + 5$. For $n \ge 16$, the number $n - 4 \ge 12$ is a sum of 4s and 5s by the induction hypothesis, and one more 4 gives $n$. (F1, Sections 7.2 and 7.3.)
+8. Each nonempty set of natural numbers has a least element. If $n_0 > n_1 > n_2 > \dots$ were a sequence of natural numbers, then the set $\{n_0, n_1, n_2, \dots\}$ would have a least element $n_k$, but $n_{k+1} < n_k$. In $\mathbb{Z}$ the sequence $-1 > -2 > -3 > \dots$ decreases forever. In the rationals $q \ge 0$ the sequence $1 > 1/2 > 1/4 > \dots$ does too. (F1, Section 7.4.)
+9. $B_1 = \{\emptyset\}$, $B_2 = \{\emptyset, \{\emptyset\}\}$ and $B_3 = \{\emptyset, \{\emptyset\}, \{\emptyset, \{\emptyset\}\}\}$, which has 3 elements. For each $n$, $B_{n+1} = B_n \cup \{B_n\}$ contains $B_n$ as a subset by the definition of the union, and no induction is needed. The recursion theorem says that the two equations define exactly one sequence. (F1, Sections 7.5 and 11.1.)
+10. For each $n$, let $F_n = \mathcal{P}(\{0, 1, \dots, n\})$. Each $F_n$ is finite, with $2^{n+1}$ elements. Each finite subset of $\mathbb{N}$ has a largest element $n$, or is empty, so it lies in some $F_n$. So the set of finite subsets is the union of the countably many finite sets $F_n$, and it is countable. You can also list it: list $F_0$, then the new sets of $F_1$, then the new sets of $F_2$, and so on. (F1, Sections 10.3 and 10.4.)
+11. $n \in f(n)$ says that $n + 1$ divides $n$, which holds only for $n = 0$. So $D = \{1, 2, 3, \dots\}$. For $n = 0$, $f(0) = \mathbb{N}$ contains 0, and $D$ does not. For $n \ge 1$, $n$ is in $D$ but not in $f(n)$. For the second part, let $s_0, s_1, s_2, \dots$ be a list of sequences of 0s and 1s, and let $t(n) = 1 - s_n(n)$. Then $t$ differs from each $s_n$ at the place $n$, so the list misses $t$. No list contains all the sequences. (F1, Sections 10.5 and 10.6.)
+12. Cantor's theorem says that for each set $A$ there is no surjection from $A$ onto $\mathcal{P}(A)$. Let $U$ be as in the question. Send each $x \in U$ that is a subset of $U$ to $x$, and send each other $x \in U$ to $\emptyset$. Each subset $S$ of $U$ is an element of $U$, and it is sent to itself, so the map is a surjection from $U$ onto $\mathcal{P}(U)$. This contradicts Cantor's theorem. Chapter 1 uses this argument to show that there is no set of all sets. (F1, Sections 4.7 and 10.6.)
+13. If $A \preceq B$ and $B \preceq A$, then $A \approx B$. The map $n \mapsto (n, 0)$ is an injection from $\mathbb{N}$ to $\mathbb{N} \times \mathbb{N}$. The map $(m, n) \mapsto 2^m 3^n$ is an injection from $\mathbb{N} \times \mathbb{N}$ to $\mathbb{N}$, since the factorization into primes is unique. So $\mathbb{N} \times \mathbb{N} \approx \mathbb{N}$. (F1, Sections 9.3 and 10.7.)
+14. Yes. $z = 1$ is not a value of $s$, since each value $2x$ is at least 2. The map $s$ is injective. If a subset of $P$ contains 1 and is closed under $s$, then it contains $2^n$ for each $n$ by induction, so it is all of $P$. The function is $g(n) = 2^n$, and it is a bijection from $\mathbb{N}$ to $P$. (F1, Section 11.1.)
+15. One proof is below.
+
+    ```lean
+    example {α : Type} (A B C : Set α) : A ∩ B ⊆ A ∪ C := by
+      intro x hx
+      left
+      exact hx.1
+    ```
+
+    The line `intro x hx` says "let $x \in A \cap B$", and `hx` is the fact $x \in A \cap B$. The goal is then $x \in A \cup C$. The tactic `left` chooses the left side of the union, so the goal becomes $x \in A$. The term `hx.1` is the first part of the fact $x \in A \cap B$, which is $x \in A$, and `exact` closes the goal with it. (F1, Sections 12.2 and 12.4.)
