@@ -61,7 +61,7 @@ With $p_n = \lambda / n$, the limit $(1 - \lambda/n)^n \to e^{-\lambda}$ is the 
 The binomial laws $\operatorname{Bin}(n, 2/n)$ approach $\operatorname{Poisson}(2)$. (a) The probabilities for $k = 0, \ldots, 7$: $\operatorname{Poisson}(2)$ (bars) and $\operatorname{Bin}(n, 2/n)$ for $n = 10$ and $n = 50$ (dots). (b) The distance $\frac12 \sum_k |\mathbb{P}(X_n = k) - \mathbb{P}(X = k)|$ against $n$, on logarithmic scales. It falls like $1/n$.
 :::
 
-The distance in panel (b) is 0.052 for $n = 10$, 0.0093 for $n = 50$ and 0.0009 for $n = 500$. In 1960 Lucien Le Cam proved a bound that holds for every $n$: the distance is at most $2 n p_n^2$ [@lecam1960]. We do not prove it here.
+The distance in panel (b) is 0.052 for $n = 10$, 0.0093 for $n = 50$ and 0.0009 for $n = 500$. In 1960 Lucien Le Cam proved a bound that holds for every $n$: the distance is at most $n p_n^2$ [@lecam1960]. We do not prove it here.
 
 ::: example ex:dl-typos (Example: errors on a page)
 On the page of 2000 characters, the number $X$ of errors is $\operatorname{Bin}(2000, 0.001)$, and $\operatorname{Poisson}(2)$ is a good approximation. The Poisson probabilities for $k = 0, 1, 2, 3, 4, 5$ are
