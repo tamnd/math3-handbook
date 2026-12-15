@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.67pt" height="49.79pt" viewBox="0 0 356.67 49.79">
-<!-- figure s4-mil-four-digit from figs/S4/s4-mil-four-digit.py, function four_digit; no label -->
-<metadata id="m3-figure">{"name": "s4-mil-four-digit", "source": "figs/S4/s4-mil-four-digit.py", "function": "four_digit", "labels": [], "sha256": "fdabf7702c1d87a728837539fb651f0345ac7f1236a0a5246f9251e84d2bf414", "alt": "Base ten blocks for 2354: 2 big cubes, 3 flats, 5 rods and 4 small cubes. Base ten blocks for 3046: 3 big cubes, 4 rods and 6 small cubes, and no flats."}</metadata>
+<!-- figure s4-mil-four-digit from figs/S4/s4-mil-four-digit.py, function four_digit; fig:mil-four-digit -->
+<metadata id="m3-figure">{"name": "s4-mil-four-digit", "source": "figs/S4/s4-mil-four-digit.py", "function": "four_digit", "labels": ["fig:mil-four-digit"], "sha256": "fdabf7702c1d87a728837539fb651f0345ac7f1236a0a5246f9251e84d2bf414", "alt": "Base ten blocks for 2354: 2 big cubes, 3 flats, 5 rods and 4 small cubes. Base ten blocks for 3046: 3 big cubes, 4 rods and 6 small cubes, and no flats."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

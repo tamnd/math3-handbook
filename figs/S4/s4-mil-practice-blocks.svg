@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="243.26pt" height="160.73pt" viewBox="0 0 243.26 160.73">
-<!-- figure s4-mil-practice-blocks from figs/S4/s4-mil-practice-blocks.py, function practice_blocks; no label -->
-<metadata id="m3-figure">{"name": "s4-mil-practice-blocks", "source": "figs/S4/s4-mil-practice-blocks.py", "function": "practice_blocks", "labels": [], "sha256": "abd0f83fdf5365d459d35d726e44de8981d8a6f4b041284cfa37b37bbcb5d96f", "alt": "Three sets of base ten blocks. First: 1 big cube, 4 flats, 2 rods and 6 small cubes. Second: 3 big cubes, 2 rods and 5 small cubes. Third: 2 big cubes and 7 flats."}</metadata>
+<!-- figure s4-mil-practice-blocks from figs/S4/s4-mil-practice-blocks.py, function practice_blocks; fig:mil-practice-blocks -->
+<metadata id="m3-figure">{"name": "s4-mil-practice-blocks", "source": "figs/S4/s4-mil-practice-blocks.py", "function": "practice_blocks", "labels": ["fig:mil-practice-blocks"], "sha256": "abd0f83fdf5365d459d35d726e44de8981d8a6f4b041284cfa37b37bbcb5d96f", "alt": "Three sets of base ten blocks. First: 1 big cube, 4 flats, 2 rods and 6 small cubes. Second: 3 big cubes, 2 rods and 5 small cubes. Third: 2 big cubes and 7 flats."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

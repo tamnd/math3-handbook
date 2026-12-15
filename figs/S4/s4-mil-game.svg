@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="57.27pt" viewBox="0 0 377.67 57.27">
-<!-- figure s4-mil-game from figs/S4/s4-mil-game.py, function game; no label -->
-<metadata id="m3-figure">{"name": "s4-mil-game", "source": "figs/S4/s4-mil-game.py", "function": "game", "labels": [], "sha256": "c5d78cb744afadfc12e87d84c74b64746b1bba9dc65dbe3dd3f08ec5a8f3dd58", "alt": "A track from 0 to 10 000 with a long tick at each thousand and a short tick at each hundred. Ben's counter is at 3500 and Kim's counter is at 6200. A die shows 4."}</metadata>
+<!-- figure s4-mil-game from figs/S4/s4-mil-game.py, function game; fig:mil-game -->
+<metadata id="m3-figure">{"name": "s4-mil-game", "source": "figs/S4/s4-mil-game.py", "function": "game", "labels": ["fig:mil-game"], "sha256": "c5d78cb744afadfc12e87d84c74b64746b1bba9dc65dbe3dd3f08ec5a8f3dd58", "alt": "A track from 0 to 10 000 with a long tick at each thousand and a short tick at each hundred. Ben's counter is at 3500 and Kim's counter is at 6200. A die shows 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

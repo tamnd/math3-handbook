@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.5pt" height="131.65pt" viewBox="0 0 376.5 131.65">
-<!-- figure s4-mil-dots from figs/S4/s4-mil-dots.py, function dots; no label -->
-<metadata id="m3-figure">{"name": "s4-mil-dots", "source": "figs/S4/s4-mil-dots.py", "function": "dots", "labels": [], "sha256": "894f46fa7f7ba0862aa7146970d4798a360dd34c6adafa12d341f5b7553e2e89", "alt": "A thousand dots in 25 rows of 40. Next to it, a thousand small squares in 25 rows of 40; each small square stands for a picture of a thousand dots, so the grid stands for a million dots."}</metadata>
+<!-- figure s4-mil-dots from figs/S4/s4-mil-dots.py, function dots; fig:mil-dots -->
+<metadata id="m3-figure">{"name": "s4-mil-dots", "source": "figs/S4/s4-mil-dots.py", "function": "dots", "labels": ["fig:mil-dots"], "sha256": "894f46fa7f7ba0862aa7146970d4798a360dd34c6adafa12d341f5b7553e2e89", "alt": "A thousand dots in 25 rows of 40. Next to it, a thousand small squares in 25 rows of 40; each small square stands for a picture of a thousand dots, so the grid stands for a million dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

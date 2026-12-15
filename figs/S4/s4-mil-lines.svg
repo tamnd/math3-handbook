@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.56pt" height="173.97pt" viewBox="0 0 376.56 173.97">
-<!-- figure s4-mil-lines from figs/S4/s4-mil-lines.py, function lines; no label -->
-<metadata id="m3-figure">{"name": "s4-mil-lines", "source": "figs/S4/s4-mil-lines.py", "function": "lines", "labels": [], "sha256": "bf03f5fad77ef317cabbf976de9b494e9a506d8d23e17e8c54e672ccdd125ce0", "alt": "Three number lines. The first goes from 0 to 10 000 in steps of 1000, with dots at 4000 and 7500. The second goes from 3000 to 4000 in steps of 100, with a dot at 3600. The third goes from 0 to 1 000 000 in steps of 100 000, with a dot at 500 000."}</metadata>
+<!-- figure s4-mil-lines from figs/S4/s4-mil-lines.py, function lines; fig:mil-lines -->
+<metadata id="m3-figure">{"name": "s4-mil-lines", "source": "figs/S4/s4-mil-lines.py", "function": "lines", "labels": ["fig:mil-lines"], "sha256": "bf03f5fad77ef317cabbf976de9b494e9a506d8d23e17e8c54e672ccdd125ce0", "alt": "Three number lines. The first goes from 0 to 10 000 in steps of 1000, with dots at 4000 and 7500. The second goes from 3000 to 4000 in steps of 100, with a dot at 3600. The third goes from 0 to 1 000 000 in steps of 100 000, with a dot at 500 000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

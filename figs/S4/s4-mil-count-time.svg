@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.64pt" height="41.78pt" viewBox="0 0 376.64 41.78">
-<!-- figure s4-mil-count-time from figs/S4/s4-mil-count-time.py, function count_time; no label -->
-<metadata id="m3-figure">{"name": "s4-mil-count-time", "source": "figs/S4/s4-mil-count-time.py", "function": "count_time", "labels": [], "sha256": "d71d01613c16b830f794fd10bc987ff1c7f5a47962e73bd4909c4e9d2ecbe4fb", "alt": "A strip of 12 boxes, one for each day. Days 1 to 11 are full, and a little more than half of day 12 is full: counting to a million, one number each second, takes 11 days and about 14 hours."}</metadata>
+<!-- figure s4-mil-count-time from figs/S4/s4-mil-count-time.py, function count_time; fig:mil-count-time -->
+<metadata id="m3-figure">{"name": "s4-mil-count-time", "source": "figs/S4/s4-mil-count-time.py", "function": "count_time", "labels": ["fig:mil-count-time"], "sha256": "d71d01613c16b830f794fd10bc987ff1c7f5a47962e73bd4909c4e9d2ecbe4fb", "alt": "A strip of 12 boxes, one for each day. Days 1 to 11 are full, and a little more than half of day 12 is full: counting to a million, one number each second, takes 11 days and about 14 hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.19pt" height="59.8pt" viewBox="0 0 352.19 59.8">
-<!-- figure s4-mil-thousand from figs/S4/s4-mil-thousand.py, function thousand; no label -->
-<metadata id="m3-figure">{"name": "s4-mil-thousand", "source": "figs/S4/s4-mil-thousand.py", "function": "thousand", "labels": [], "sha256": "783bcecb1d2e743bc53ac2fc9baa4a171a7e56c8ff49aed47afdcf5747245460", "alt": "Ten flats of a hundred small cubes in a row, and the same ten flats put together into one big cube of a thousand small cubes."}</metadata>
+<!-- figure s4-mil-thousand from figs/S4/s4-mil-thousand.py, function thousand; fig:mil-thousand -->
+<metadata id="m3-figure">{"name": "s4-mil-thousand", "source": "figs/S4/s4-mil-thousand.py", "function": "thousand", "labels": ["fig:mil-thousand"], "sha256": "783bcecb1d2e743bc53ac2fc9baa4a171a7e56c8ff49aed47afdcf5747245460", "alt": "Ten flats of a hundred small cubes in a row, and the same ten flats put together into one big cube of a thousand small cubes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

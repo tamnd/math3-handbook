@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.31pt" height="156.13pt" viewBox="0 0 368.31 156.13">
-<!-- figure s4-mil-pattern from figs/S4/s4-mil-pattern.py, function pattern; no label -->
-<metadata id="m3-figure">{"name": "s4-mil-pattern", "source": "figs/S4/s4-mil-pattern.py", "function": "pattern", "labels": [], "sha256": "d5338e638a98e16671d37344c56b327b43c7e29997fc42451bcd8d07724ca1a3", "alt": "Two rows of base ten shapes. The top row is a small cube for 1, a column for 10 and a slab for 100. The next row has the same three shapes made of big cubes, for 1000, 10 000 and 100 000. A cube of big cubes is 1 000 000."}</metadata>
+<!-- figure s4-mil-pattern from figs/S4/s4-mil-pattern.py, function pattern; fig:mil-pattern -->
+<metadata id="m3-figure">{"name": "s4-mil-pattern", "source": "figs/S4/s4-mil-pattern.py", "function": "pattern", "labels": ["fig:mil-pattern"], "sha256": "d5338e638a98e16671d37344c56b327b43c7e29997fc42451bcd8d07724ca1a3", "alt": "Two rows of base ten shapes. The top row is a small cube for 1, a column for 10 and a slab for 100. The next row has the same three shapes made of big cubes, for 1000, 10 000 and 100 000. A cube of big cubes is 1 000 000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

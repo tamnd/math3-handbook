@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.41pt" height="70.42pt" viewBox="0 0 376.41 70.42">
-<!-- figure s4-mil-jumps from figs/S4/s4-mil-jumps.py, function jumps; no label -->
-<metadata id="m3-figure">{"name": "s4-mil-jumps", "source": "figs/S4/s4-mil-jumps.py", "function": "jumps", "labels": [], "sha256": "9e07ca526a8fc817783faa4e734a4912af3b321d90737d01d890aebefc7be696", "alt": "A number line from 7000 to 11 000 with ticks at each thousand and short ticks at each hundred. Three hops of 1000 go from 7400 to 8400, to 9400 and to 10 400."}</metadata>
+<!-- figure s4-mil-jumps from figs/S4/s4-mil-jumps.py, function jumps; fig:mil-jumps -->
+<metadata id="m3-figure">{"name": "s4-mil-jumps", "source": "figs/S4/s4-mil-jumps.py", "function": "jumps", "labels": ["fig:mil-jumps"], "sha256": "9e07ca526a8fc817783faa4e734a4912af3b321d90737d01d890aebefc7be696", "alt": "A number line from 7000 to 11 000 with ticks at each thousand and short ticks at each hundred. Three hops of 1000 go from 7400 to 8400, to 9400 and to 10 400."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

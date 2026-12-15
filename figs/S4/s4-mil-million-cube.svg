@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.28pt" height="174.74pt" viewBox="0 0 301.28 174.74">
-<!-- figure s4-mil-million-cube from figs/S4/s4-mil-million-cube.py, function million_cube; no label -->
-<metadata id="m3-figure">{"name": "s4-mil-million-cube", "source": "figs/S4/s4-mil-million-cube.py", "function": "million_cube", "labels": [], "sha256": "d4876ad771a9f404c708c90f4d17ea064b9427dd9aa0ebc9aceffedd279ab81f", "alt": "A cube made of big cubes, ten along each edge, a thousand big cubes in all. It holds a million small cubes and is 1 m on each side. Lan stands next to it, a little taller than the cube."}</metadata>
+<!-- figure s4-mil-million-cube from figs/S4/s4-mil-million-cube.py, function million_cube; fig:mil-million-cube -->
+<metadata id="m3-figure">{"name": "s4-mil-million-cube", "source": "figs/S4/s4-mil-million-cube.py", "function": "million_cube", "labels": ["fig:mil-million-cube"], "sha256": "d4876ad771a9f404c708c90f4d17ea064b9427dd9aa0ebc9aceffedd279ab81f", "alt": "A cube made of big cubes, ten along each edge, a thousand big cubes in all. It holds a million small cubes and is 1 m on each side. Lan stands next to it, a little taller than the cube."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

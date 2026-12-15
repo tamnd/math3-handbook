@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="261.8pt" height="174.02pt" viewBox="0 0 261.8 174.02">
-<!-- figure s4-mil-ten-thousand from figs/S4/s4-mil-ten-thousand.py, function ten_thousand; no label -->
-<metadata id="m3-figure">{"name": "s4-mil-ten-thousand", "source": "figs/S4/s4-mil-ten-thousand.py", "function": "ten_thousand", "labels": [], "sha256": "5792c4d97563b8d3ce6e9bda47b07d24e98fe30bd8d2bc0bda4e2d53085de487", "alt": "Ten big cubes in a column make ten thousand. Ten such columns side by side make a hundred thousand."}</metadata>
+<!-- figure s4-mil-ten-thousand from figs/S4/s4-mil-ten-thousand.py, function ten_thousand; fig:mil-ten-thousand -->
+<metadata id="m3-figure">{"name": "s4-mil-ten-thousand", "source": "figs/S4/s4-mil-ten-thousand.py", "function": "ten_thousand", "labels": ["fig:mil-ten-thousand"], "sha256": "5792c4d97563b8d3ce6e9bda47b07d24e98fe30bd8d2bc0bda4e2d53085de487", "alt": "Ten big cubes in a column make ten thousand. Ten such columns side by side make a hundred thousand."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

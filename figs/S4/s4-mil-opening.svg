@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="124.69pt" viewBox="0 0 377.57 124.69">
-<!-- figure s4-mil-opening from figs/S4/s4-mil-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "s4-mil-opening", "source": "figs/S4/s4-mil-opening.py", "function": "opening", "labels": [], "sha256": "41fbf2bd68e56686e86aed53feb9086e1b38ca1be149f1217d731bcd8615623f", "alt": "Ben holds a small box of a thousand cubes, 10 cm on each side. Next to him is a big box, 1 m on each side, with Lan standing beside it. Kim points at the big box and asks if a million cubes fit inside."}</metadata>
+<!-- figure s4-mil-opening from figs/S4/s4-mil-opening.py, function opening; fig:mil-opening -->
+<metadata id="m3-figure">{"name": "s4-mil-opening", "source": "figs/S4/s4-mil-opening.py", "function": "opening", "labels": ["fig:mil-opening"], "sha256": "41fbf2bd68e56686e86aed53feb9086e1b38ca1be149f1217d731bcd8615623f", "alt": "Ben holds a small box of a thousand cubes, 10 cm on each side. Next to him is a big box, 1 m on each side, with Lan standing beside it. Kim points at the big box and asks if a million cubes fit inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
