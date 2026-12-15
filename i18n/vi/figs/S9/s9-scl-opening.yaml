@@ -1,0 +1,13 @@
+# The labels of figs/S9/s9-scl-opening.py in Vietnamese.
+'8 cm': '8 cm'
+'6 cm': '6 cm'
+'bed': 'giường'
+'4 cm by 2 cm': '4 cm và 2 cm'
+'window': 'cửa sổ'
+'door': 'cửa ra vào'
+'scale $1 : 50$': 'tỉ lệ $1 : 50$'
+'1 cm on the plan is 50 cm in the room': '1 cm trên sơ đồ là 50 cm trong căn phòng'
+'room: $8 \times 50 = 400$ cm, $6 \times 50 = 300$ cm': 'căn phòng: $8 \times 50 = 400$ cm, $6 \times 50 = 300$ cm'
+'so 4 m by 3 m': 'tức là 4 m và 3 m'
+'bed: $4 \times 50 = 200$ cm, $2 \times 50 = 100$ cm': 'giường: $4 \times 50 = 200$ cm, $2 \times 50 = 100$ cm'
+'so 2 m by 1 m': 'tức là 2 m và 1 m'

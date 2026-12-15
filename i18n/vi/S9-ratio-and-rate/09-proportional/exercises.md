@@ -23,7 +23,7 @@ $y$ tỉ lệ thuận với $x$. Hãy tìm $k$ và viết phương trình.
 :::
 
 ::: exercise exr:prp-use-equation {level=1}
-Khối lượng gạo tỉ lệ thuận với số bao: $m = 2.5 \times n$, tính bằng kilôgam. Hãy tìm khối lượng của 4, 10 và 30 bao. Bao nhiêu bao có khối lượng 45 kg?
+Khối lượng gạo tỉ lệ thuận với số bao: $m = 2.5 \times n$, tính bằng ki-lô-gam. Hãy tìm khối lượng của 4, 10 và 30 bao. Bao nhiêu bao có khối lượng 45 kg?
 :::
 
 ::: exercise exr:prp-read-graph {level=1}

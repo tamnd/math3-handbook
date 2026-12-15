@@ -6,10 +6,10 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một khu chợ bán táo với giá 4 cho mỗi kilôgam. Vậy 1 kg giá 4, 2 kg giá 8, 3 kg giá 12 và 5 kg giá 20. Mỗi lần bạn mua nhiều táo hơn, bạn trả nhiều tiền hơn. Và mỗi giá tiền gấp khối lượng cùng một số lần: 4 lần. @fig:prp-opening cho thấy các cặp số này dưới dạng các điểm trên một lưới.
+Một khu chợ bán táo với giá 4 cho mỗi ki-lô-gam. Vậy 1 kg giá 4, 2 kg giá 8, 3 kg giá 12 và 5 kg giá 20. Mỗi lần bạn mua nhiều táo hơn, bạn trả nhiều tiền hơn. Và mỗi giá tiền gấp khối lượng cùng một số lần: 4 lần. @fig:prp-opening cho thấy các cặp số này dưới dạng các điểm trên một lưới.
 
 ::: figure fig:prp-opening {fig=s9-prp-opening width=1}
-Giá táo với 4 cho mỗi kilôgam. Các điểm $(1, 4)$, $(2, 8)$, $(3, 12)$ và $(5, 20)$ nằm trên một đường thẳng, và đường thẳng đi qua $(0, 0)$: không có táo thì không mất tiền.
+Giá táo với 4 cho mỗi ki-lô-gam. Các điểm $(1, 4)$, $(2, 8)$, $(3, 12)$ và $(5, 20)$ nằm trên một đường thẳng, và đường thẳng đi qua $(0, 0)$: không có táo thì không mất tiền.
 :::
 
 Các điểm nằm trên một đường thẳng, và đường thẳng đi qua góc $(0, 0)$. Điều này xảy ra vì giá tiền và khối lượng có cùng một [[ratio|tỉ số]], $4 : 1$, ở mọi cặp. Chương này nói về hai đại lượng có tính chất này. Bạn gặp chúng ở nhiều nơi. Ví dụ là giá tiền và lượng của một loại trái cây, và quãng đường và thời gian với một [[speed|vận tốc đều]]. Những ví dụ khác là bột mì và trứng của một công thức làm bánh, và độ dài trên bản đồ và độ dài trên mặt đất. Tất cả đều theo một quy tắc, $y = k \times x$, và tất cả đều có đồ thị cùng một loại.

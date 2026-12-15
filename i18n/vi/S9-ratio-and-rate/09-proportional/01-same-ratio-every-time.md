@@ -49,7 +49,7 @@ Cho $(x_1, y_1)$ là một cặp, và cho $(n \times x_1, y_2)$ là cặp có gi
 Điều này cho một phép thử nhanh. Nếu bạn gấp đôi một đại lượng mà đại lượng kia không gấp đôi, thì hai đại lượng không tỉ lệ thuận. Tuổi Leo gấp đôi từ 5 lên 10, nhưng tuổi Ben đi từ 8 lên 13, không phải lên 16.
 
 ::: pitfall pit:prp-both-grow (Cả hai cùng tăng không có nghĩa là tỉ lệ thuận)
-Một chiếc taxi lấy 5 khi bắt đầu, và 2 cho mỗi kilômét. Leo nói: “Chuyến đi càng dài, tôi trả càng nhiều, nên giá tiền tỉ lệ thuận với quãng đường.” Nhưng 1 km giá 7 và 2 km giá 9. Quãng đường gấp đôi mà giá tiền không gấp đôi. Giá tiền không tỉ lệ thuận với quãng đường.
+Một chiếc taxi lấy 5 khi bắt đầu, và 2 cho mỗi ki-lô-mét. Leo nói: “Chuyến đi càng dài, tôi trả càng nhiều, nên giá tiền tỉ lệ thuận với quãng đường.” Nhưng 1 km giá 7 và 2 km giá 9. Quãng đường gấp đôi mà giá tiền không gấp đôi. Giá tiền không tỉ lệ thuận với quãng đường.
 :::
 
 ::: check chk:prp-same-ratio

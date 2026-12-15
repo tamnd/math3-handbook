@@ -33,12 +33,12 @@ Vậy nếu $y$ khác 0 khi $x$ bằng 0, thì hai đại lượng không tỉ l
 @fig:prp-not-origin cho thấy hai quan hệ không tỉ lệ thuận, trên các đồ thị.
 
 ::: figure fig:prp-not-origin {fig=s9-prp-not-origin width=1}
-Hai quan hệ không tỉ lệ thuận. (a) Một giá cước taxi 5 khi bắt đầu và 2 cho mỗi kilômét: các điểm nằm trên một đường thẳng, nhưng đường thẳng bắt đầu ở 5, không phải ở 0. (b) Diện tích của một hình vuông theo cạnh của nó: các điểm nằm trên một đường cong uốn lên.
+Hai quan hệ không tỉ lệ thuận. (a) Một giá cước taxi 5 khi bắt đầu và 2 cho mỗi ki-lô-mét: các điểm nằm trên một đường thẳng, nhưng đường thẳng bắt đầu ở 5, không phải ở 0. (b) Diện tích của một hình vuông theo cạnh của nó: các điểm nằm trên một đường cong uốn lên.
 :::
 
 ### Một giá trị ban đầu
 
-Giá cước taxi là $5 + 2 \times d$ cho $d$ km. Đồ thị của nó là một đường thẳng, vì mỗi kilômét cộng thêm cùng một số 2. Nhưng đường thẳng bắt đầu ở 5. Tổng số tiền trong ngân hàng theo [[simple-interest|lãi đơn]] ở Chương 8 cũng thuộc loại này: nó bắt đầu ở [[principal|tiền gốc]].
+Giá cước taxi là $5 + 2 \times d$ cho $d$ km. Đồ thị của nó là một đường thẳng, vì mỗi ki-lô-mét cộng thêm cùng một số 2. Nhưng đường thẳng bắt đầu ở 5. Tổng số tiền trong ngân hàng theo [[simple-interest|lãi đơn]] ở Chương 8 cũng thuộc loại này: nó bắt đầu ở [[principal|tiền gốc]].
 
 ### Một hiệu cố định
 

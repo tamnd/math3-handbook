@@ -1,0 +1,9 @@
+title: "Bản đồ và mô hình: hình vẽ theo tỉ lệ"
+budget: 22
+concepts: [scale-drawing, scale, scale-bar, scale-factor]
+figures: [s9-scl-opening, s9-scl-lines, s9-scl-map, s9-scl-bar, s9-scl-copy, s9-scl-factor, s9-scl-plan, s9-scl-fit, s9-scl-area, s9-scl-volume]
+sources: [rusczyk2011, wu2016, lang1971, vandewalle2019]
+source: content/S9-ratio-and-rate/10-scale-drawings/chapter.yaml
+source_hash: "d4f81116"
+translator: agent
+reviewed_by: ""
