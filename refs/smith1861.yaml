@@ -1,0 +1,11 @@
+key: smith1861
+type: article
+authors: [Henry John Stephen Smith]
+title: On systems of linear indeterminate equations and congruences
+journal: Philosophical Transactions of the Royal Society of London
+volume: 151
+year: 1861
+pages: 293-326
+doi: 10.1098/rstl.1861.0016
+open: true
+note: The diagonal form of a matrix of integers under unimodular operations, with the gcds of the minors as its invariants.

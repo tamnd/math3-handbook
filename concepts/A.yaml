@@ -1995,3 +1995,59 @@
   home: A3/01-symmetries/07-grp-isomorphic
   prerequisites: [group, bijective]
   mathlib: MulEquiv
+- id: module-of-operator
+  term:
+    en: module of the operator
+    vi: môđun của toán tử
+  forms:
+    en: [module of an operator, modules of operators, module of a matrix]
+  home: A2/07-rational-form/01-rcf-module
+  prerequisites: [polynomial-of-operator, invariant-subspace]
+- id: cyclic-subspace
+  term:
+    en: cyclic subspace
+    vi: không gian con xyclic
+  forms:
+    en: [cyclic subspaces]
+  home: A2/07-rational-form/02-rcf-cyclic
+  prerequisites: [polynomial-of-operator, invariant-subspace, minimal-polynomial]
+- id: companion-matrix
+  term:
+    en: companion matrix
+    vi: ma trận đồng hành
+  forms:
+    en: [companion matrices]
+  home: A2/07-rational-form/02-rcf-cyclic
+  prerequisites: [polynomial, characteristic-polynomial, minimal-polynomial]
+- id: smith-form
+  term:
+    en: Smith form
+    vi: dạng Smith
+  forms:
+    en: [Smith forms, Smith normal form]
+  home: A2/07-rational-form/03-rcf-smith
+  prerequisites: [polynomial-gcd, elementary-matrix, minor, row-operation]
+- id: invariant-factors
+  term:
+    en: invariant factors
+    vi: các nhân tử bất biến
+  forms:
+    en: [invariant factor]
+  home: A2/07-rational-form/04-rcf-invariant-factors
+  prerequisites: [smith-form, characteristic-polynomial, similar-matrices]
+- id: rational-canonical-form
+  term:
+    en: rational canonical form
+    vi: dạng chính tắc hữu tỉ
+  forms:
+    en: [rational canonical forms, rational form, Frobenius normal form]
+  home: A2/07-rational-form/05-rcf-rational-form
+  prerequisites: [invariant-factors, companion-matrix, similar-matrices, direct-sum-family]
+- id: elementary-divisors
+  term:
+    en: elementary divisors
+    vi: các ước sơ cấp
+  forms:
+    en: [elementary divisor]
+  home: A2/07-rational-form/06-rcf-elementary-divisors
+  prerequisites: [invariant-factors, irreducible-polynomial]

@@ -1,0 +1,5 @@
+title: Modules over F[x] and the rational canonical form
+budget: 30
+concepts: [module-of-operator, cyclic-subspace, companion-matrix, smith-form, invariant-factors, rational-canonical-form, elementary-divisors]
+figures: [a2-rcf-opening, a2-rcf-dictionary, a2-rcf-companion-shape, a2-rcf-cyclic-krylov, a2-rcf-smith-steps, a2-rcf-smith-diagonal, a2-rcf-divisibility-ladder, a2-rcf-elementary-grid, a2-rcf-two-paths]
+sources: [smith1861, frobenius1879, weierstrass1868, noether1927, hoffmankunze1971, roman2008, lang2002, hornjohnson2013, mathlib2026]

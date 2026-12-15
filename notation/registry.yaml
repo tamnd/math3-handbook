@@ -225,6 +225,9 @@ symbols:
     meaning: the column space of a matrix, the span of its columns
     concept: column-space
     volume: A1
+    local:
+      - meaning: the companion matrix of a monic polynomial p
+        scope: A2/07-rational-form
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -1786,3 +1789,12 @@ symbols:
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
     volume: D11
+  # A2 Advanced Linear Algebra, Chapter 7
+  - latex: 'V_T'
+    meaning: the module over F[x] of an operator T
+    concept: module-of-operator
+    volume: A2
+  - latex: 'Z(.)'
+    meaning: the cyclic subspace of a vector v under T
+    concept: cyclic-subspace
+    volume: A2
