@@ -1,0 +1,12 @@
+key: hilbert1909
+type: article
+authors: [David Hilbert]
+title: "Beweis für die Darstellbarkeit der ganzen Zahlen durch eine feste Anzahl n-ter Potenzen (Waringsches Problem)"
+journal: Mathematische Annalen
+volume: 67
+number: 3
+year: 1909
+pages: 281-300
+doi: 10.1007/BF01450405
+open: true
+note: In German, dedicated to Hermann Minkowski. Proves Waring's claim that for each k there is a number s such that every positive integer is a sum of at most s k-th powers. The proof uses an identity that writes (x_1^2 + ... + x_5^2)^k as a sum of 2k-th powers of linear forms with integer coefficients, with positive rational weights.

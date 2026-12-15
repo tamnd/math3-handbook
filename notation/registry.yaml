@@ -242,6 +242,8 @@ symbols:
         scope: D1
       - meaning: the covering number, the least size of an ε-net of A with points of A
         scope: N3
+      - meaning: the norm a^2 + b^2 of a Gaussian integer a + bi
+        scope: T1/06-sums-of-squares
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -1067,6 +1069,9 @@ symbols:
     meaning: the chromatic number of a graph G, the least k for which G has a proper coloring with k colors
     concept: chromatic-number
     volume: D1
+    local:
+      - meaning: 0 for even d, 1 for d = 1 mod 4 and -1 for d = 3 mod 4
+        scope: T1/06-sums-of-squares
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -2125,6 +2130,23 @@ symbols:
   - latex: '\Lambda(.)'
     meaning: the von Mangoldt function, log p when n is a power of a prime p and 0 otherwise
     concept: von-mangoldt-function
+    volume: T1
+  # T1 Elementary Number Theory, Chapter 6
+  - latex: 'r_2(.)'
+    meaning: the number of pairs of integers (x, y) with x^2 + y^2 = n
+    concept: sum-of-two-squares
+    volume: T1
+  - latex: 'r_4(.)'
+    meaning: the number of quadruples of integers whose squares sum to n
+    concept: four-square-theorem
+    volume: T1
+  - latex: '\mathbb{Z}[i]'
+    meaning: the ring of the Gaussian integers a + bi
+    concept: gaussian-integer
+    volume: T1
+  - latex: 'g(.)'
+    meaning: the least s such that every positive integer is a sum of s k-th powers
+    concept: waring-problem
     volume: T1
   # D2 Combinatorics, Chapter 2
   - latex: '\operatorname{PP}(., ., .)'

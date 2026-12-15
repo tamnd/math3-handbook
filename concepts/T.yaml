@@ -371,3 +371,78 @@
     en: ["Dirichlet's hyperbola method"]
   home: T1/05-arithmetic-functions/06-arf-averages
   prerequisites: [divisor-count-function]
+# T1 Elementary Number Theory, Chapter 6
+- id: sum-of-two-squares
+  term:
+    en: sum of two squares
+    vi: tổng hai bình phương
+  forms:
+    en: [sums of two squares]
+  home: T1/06-sums-of-squares/01-sqs-two-primes
+  prerequisites: [prime]
+- id: thue-lemma
+  term:
+    en: Thue's lemma
+    vi: bổ đề Thue
+  home: T1/06-sums-of-squares/01-sqs-two-primes
+  prerequisites: [pigeonhole-principle, congruence]
+- id: two-square-theorem
+  term:
+    en: two-square theorem
+    vi: định lý hai bình phương
+  forms:
+    en: ["Fermat's two-square theorem"]
+  home: T1/06-sums-of-squares/01-sqs-two-primes
+  prerequisites: [sum-of-two-squares, thue-lemma, quadratic-residue]
+  mathlib: Nat.Prime.sq_add_sq
+- id: brahmagupta-identity
+  term:
+    en: Brahmagupta-Fibonacci identity
+    vi: đẳng thức Brahmagupta-Fibonacci
+  home: T1/06-sums-of-squares/03-sqs-two-all
+  prerequisites: [sum-of-two-squares]
+- id: gaussian-integer
+  term:
+    en: Gaussian integer
+    vi: số nguyên Gauss
+  forms:
+    en: [Gaussian integers]
+  home: T1/06-sums-of-squares/04-sqs-gaussian
+  prerequisites: [divides]
+  mathlib: GaussianInt
+- id: gaussian-norm
+  term:
+    en: norm of a Gaussian integer
+    vi: chuẩn của số nguyên Gauss
+  home: T1/06-sums-of-squares/04-sqs-gaussian
+  prerequisites: [gaussian-integer]
+  mathlib: Zsqrtd.norm
+- id: gaussian-prime
+  term:
+    en: Gaussian prime
+    vi: số nguyên tố Gauss
+  forms:
+    en: [Gaussian primes]
+  home: T1/06-sums-of-squares/04-sqs-gaussian
+  prerequisites: [gaussian-integer, gaussian-norm, prime]
+- id: four-square-theorem
+  term:
+    en: four-square theorem
+    vi: định lý bốn bình phương
+  forms:
+    en: ["Lagrange's four-square theorem"]
+  home: T1/06-sums-of-squares/05-sqs-four
+  prerequisites: [prime]
+  mathlib: Nat.sum_four_squares
+- id: three-square-theorem
+  term:
+    en: three-square theorem
+    vi: định lý ba bình phương
+  home: T1/06-sums-of-squares/06-sqs-three-waring
+  prerequisites: [four-square-theorem]
+- id: waring-problem
+  term:
+    en: Waring's problem
+    vi: bài toán Waring
+  home: T1/06-sums-of-squares/06-sqs-three-waring
+  prerequisites: [four-square-theorem]

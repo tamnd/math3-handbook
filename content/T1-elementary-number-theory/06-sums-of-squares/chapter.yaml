@@ -1,0 +1,5 @@
+title: 'Sums of two and of four squares'
+budget: 24
+concepts: [sum-of-two-squares, thue-lemma, two-square-theorem, brahmagupta-identity, gaussian-integer, gaussian-norm, gaussian-prime, four-square-theorem, three-square-theorem, waring-problem]
+figures: [t1-sqs-opening, t1-sqs-two-squares-primes, t1-sqs-thue-box, t1-sqs-zagier-windmill, t1-sqs-r2, t1-sqs-gaussian-division, t1-sqs-gaussian-plane, t1-sqs-four-squares, t1-sqs-waring]
+sources: [weil1984, zagier1990, lagrange1770, legendre1798, gauss1801, hilbert1909, hardy2008, irelandrosen1990, nivenzuckerman1991]
