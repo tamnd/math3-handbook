@@ -3930,6 +3930,39 @@
   prerequisites: [mean]
 
 # S13 Chapter 5
+- id: five-number-summary
+  term:
+    en: five-number summary
+    vi: bộ năm số tóm tắt
+  forms:
+    en: [five-number summaries]
+  home: S13/05-box-plots/01-box-five
+  prerequisites: [quartile, data-median, data-range]
+
+- id: box-plot
+  term:
+    en: box plot
+    vi: biểu đồ hộp
+  forms:
+    en: [box plots]
+  home: S13/05-box-plots/02-box-draw
+  prerequisites: [five-number-summary, interquartile-range]
+
+- id: outlier-fence
+  term:
+    en: fence
+    vi: ngưỡng ngoại lai
+  forms:
+    en: [fences]
+  home: S13/05-box-plots/03-box-outliers
+  prerequisites: [outlier, interquartile-range]
+
+- id: parallel-box-plots
+  term:
+    en: parallel box plots
+    vi: các biểu đồ hộp song song
+  home: S13/05-box-plots/04-box-compare
+  prerequisites: [box-plot]
 
 # S13 Chapter 6
 

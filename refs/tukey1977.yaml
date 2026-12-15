@@ -1,0 +1,10 @@
+key: tukey1977
+type: book
+authors: [John W. Tukey]
+title: Exploratory Data Analysis
+publisher: Addison-Wesley
+address: Reading, Massachusetts
+year: 1977
+isbn: 978-0-201-07616-5
+open: false
+note: Chapter 2 draws the "box-and-whisker plot" from five numbers, the extremes, the two hinges and the median. The hinges are close to the quartiles. Tukey marks the values beyond the inner fences, one and a half H-spreads beyond the hinges, as the values to look at again.

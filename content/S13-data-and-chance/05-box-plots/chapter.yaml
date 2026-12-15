@@ -1,0 +1,5 @@
+title: "Box plots: comparing two groups"
+budget: 24
+concepts: [five-number-summary, box-plot, outlier-fence, parallel-box-plots]
+figures: [s13-box-opening, s13-box-build, s13-box-same, s13-box-outlier, s13-box-compare]
+sources: [freedman2007, rusczyk2011, kodaira1992, tukey1977, miller2026b]
