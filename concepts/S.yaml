@@ -873,6 +873,32 @@
   home: S2/07-check-and-estimate/02-nearest-ten
   prerequisites: [estimate, number-line, tens]
 
+# Chapter 9
+- id: centimetre
+  term:
+    en: centimetre
+    vi: xăng-ti-mét
+  forms:
+    en: [centimetres]
+  home: S2/09-centimetres-and-metres/01-same-for-everyone
+  prerequisites: [length, unit, measure]
+- id: ruler
+  term:
+    en: ruler
+    vi: thước kẻ
+  forms:
+    en: [rulers]
+  home: S2/09-centimetres-and-metres/02-use-a-ruler
+  prerequisites: [centimetre, number-line]
+- id: metre
+  term:
+    en: metre
+    vi: mét
+  forms:
+    en: [metres]
+  home: S2/09-centimetres-and-metres/03-metres-for-long-things
+  prerequisites: [centimetre]
+
 # S5 Fractions
 - id: equal-parts
   term:
