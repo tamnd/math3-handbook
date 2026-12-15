@@ -4,73 +4,82 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 
 ## 1. The machine checks
 
-`mhb check` runs all of these. Each has a code, so that a fault can be named in an issue and a check can be allowed for one place with a comment in the source (`<!-- mhb:allow S004 reason -->`), which the check counts and the release notes list.
+`mhb check` runs all of these but the rules at the level `planned`, which it does not check yet. The tables come from the list of rules of mhb (`mhb/rules.py` in math3-agent): `mhb rules --write docs/quality.md` writes them, and `mhb rules --check docs/quality.md` tells whether they are current. Each rule has a code, so that a fault can be named in an issue and a check can be allowed for one place with a comment in the source (`<!-- mhb:allow S004 reason -->`), which the check counts and the release notes list.
+
+<!-- mhb rules: begin. `mhb rules` writes this part; do not change it by hand. -->
 
 ### Structure (S)
 
 | Code | Check | Level |
 | --- | --- | --- |
-| S001 | Each volume, chapter and section file exists as `volume.yaml` and `chapter.yaml` list it, and nothing else is in content/ | fault |
-| S002 | The chapter anatomy of [writing.md](writing.md), section 3: all parts, in order | fault |
-| S003 | Front matter and YAML files match their schemas | fault |
-| S004 | Only the Markdown forms of [content-format.md](content-format.md); no raw HTML or LaTeX | fault |
-| S005 | One paragraph is one line; no tabs, no trailing spaces, final newline | fault |
-| S006 | Math uses only the commands of the MathML table | fault |
+| S001 | Each volume, chapter and section file exists as `series.yaml`, `volume.yaml` and `chapter.yaml` list it, and nothing else is in content/ | fault |
+| S002 | Each chapter has the parts of its anatomy ([writing.md](writing.md), section 3); the opening has a figure, then the list of goals | fault |
+| S003 | The front matter and the YAML files (volumes, chapters, concepts, notation, languages, `lean/book.json`) parse and match their schemas | fault |
+| S004 | Only the Markdown forms of [content-format.md](content-format.md): no raw HTML or LaTeX, no footnote, no image, no page break, and each block is known and closed | fault |
+| S005 | One paragraph is one line; no tab, no trailing space, and a final newline | fault |
+| S006 | Each `$` opens or closes inline math as pandoc reads it, so that the page prints no dollar sign | fault |
+| S007 | No curly quote in the braces of pandoc attributes, as `{.idx sub=“...”}`, which pandoc prints as text | fault |
+| S008 | solutions.md has nothing outside its solution, hint and answer blocks but headings and comments, because the build drops it | fault |
+| S009 | Math uses only the commands of the MathML table | planned |
+| S010 | The tables of the rules in docs/quality.md are the list of mhb (`mhb rules`) | warning |
 
 ### Labels and references (R)
 
 | Code | Check | Level |
 | --- | --- | --- |
 | R001 | Each label is unique in the book and has the prefix of its kind | fault |
-| R002 | Each `@label` exists | fault |
+| R002 | Each `@label` exists, and a solution, a hint or an answer names an exercise or a check | fault |
 | R003 | A released label is not removed (the list of released labels is in `.mhb/labels-released.txt`) | fault |
-| R004 | Each figure and table is referenced in the text before it appears | warning |
-| R005 | Each citation key exists in `refs/`; each record is cited | fault, warning |
-| R006 | The report of `mhb refs check` is fresh and clean for each cited record | fault |
+| R004 | Each figure is referenced in the text before it appears | warning |
+| R005 | Each citation key exists in `refs/` (fault); each record is cited (warning) | fault, warning |
+| R006 | Each record of `refs/` parses and has the name of its file (fault), and has a title, a year, the authors, a way to find the work and only the fields of the schema (warning) | fault, warning |
+| R010 | In a draft volume, an `@label` that names no label yet: an open reference | warning |
+| R011 | No kind word right before a reference that prints it again, as "Theorem @thm:x" | warning |
 
 ### Concepts and notation (C)
 
 | Code | Check | Level |
 | --- | --- | --- |
 | C001 | Each bold term is the term of a concept whose home is that section | fault |
-| C002 | Each concept of the registry with a home in a released or current volume has its bold term at its home | fault |
+| C002 | Each concept homed in a volume has its bold term at its home and is in the `concepts` of its chapter; a home that is not written yet is a warning | fault, warning |
 | C003 | No concept used with `[[...]]` before its home in the reading order, unless marked forward | fault |
-| C004 | The prerequisites of a chapter in the text match the concept graph | fault |
+| C004 | The prerequisites of a chapter in the text match the concept graph | planned |
 | C005 | The concept graph has no cycle, and each prerequisite concept exists | fault |
-| C006 | A volume uses only concepts from itself and its prerequisite volumes (forward references excepted) | fault |
-| C007 | Each symbol in the symbol table of a chapter is in the notation registry; each new symbol of the chapter is in its table | fault |
+| C006 | A volume uses only concepts from itself and its prerequisite volumes (forward references excepted), and no reference names a Link section | fault |
+| C007 | Each symbol in the symbol table of a chapter is in the notation registry, and each new symbol of the chapter is in its table (fault); a symbol of the registry has a macro (warning) | fault, warning |
 | C008 | A symbol is not used with two meanings in one scope (from the registry) | fault |
-| C009 | Open promises: forward references to concepts without a home | listed |
+| C009 | Open promises: forward references to concepts with no home | listed |
 
 ### Lean (L)
 
 | Code | Check | Level |
 | --- | --- | --- |
-| L001 | Each formal statement has a tie in `book.json` or a reason `lean="none: ..."` | warning when there is neither; fault for an empty reason, or a tie and a reason |
-| L002 | Each tie points to a label that exists, of a matching kind | warning when the label does not exist; fault for the wrong kind or volume |
+| L001 | Each formal statement has a tie in `book.json` or a reason `lean="none: ..."`: a warning when there is neither, a fault for an empty reason or for a tie and a reason | fault, warning |
+| L002 | Each tie names a label of a matching kind in its volume: a warning when the label does not exist, a fault for the wrong kind or volume | fault, warning |
 | L003 | At the school and undergraduate levels, each tied declaration has a complete proof and only the three standard axioms | fault |
 | L004 | At the graduate and research levels, a statement-only tie (`def ... : Prop`) | warning |
-| L005 | `lean/book.json` comes from the commit pinned in `EDITION`, with the same Lean and Mathlib versions | fault |
-| L006 | The Lean boxes and the appendix "How to read Lean" match `book.json` and math3-lean | fault |
+| L005 | `lean/book.json` is clean and comes from the commit pinned in `EDITION`, with the same Lean and Mathlib; a pin that is still pending is a warning | fault, warning |
+| L006 | Each Lean box names a tied label (fault); a section with tied formal statements has a box, at each level but elementary (warning) | fault, warning |
 
 ### Exercises (E)
 
 | Code | Check | Level |
 | --- | --- | --- |
-| E001 | Each chapter has at least 15 exercises, at least 3 at each of the levels 1 to 3 | fault |
-| E002 | Each level 1 and 2 exercise has a solution; each level 3 has a solution or a hint; each level 4 has a source | fault |
-| E003 | No answer inside the text of an exercise | fault |
-| E004 | Each Lean exercise has its statement in the library `Exercises` and its solution in `Solutions` of math3-lean | fault |
+| E001 | Each chapter has at least 15 exercises, at least 3 at each of the levels 1 to 3 | planned |
+| E002 | An exercise has at most one solution and at most one hint | fault |
+| E003 | No answer inside the text of an exercise | planned |
+| E004 | Each Lean exercise has its statement in the library `Exercises` and its solution in `Solutions` of math3-lean | planned |
+| E005 | Each level 1 and 2 exercise has a solution; each level 3 has a solution or a hint; each level 4 has a source | planned |
 
 ### Figures (F)
 
 | Code | Check | Level |
 | --- | --- | --- |
-| F001 | Each `fig=` names a registered figure program | fault |
-| F002 | Each figure program is used in the text | warning |
-| F003 | The figure cache has the output for the current hash of each figure | fault in a release |
-| F004 | Figures for each 1000 words of the chapter, against the target of the volume plan | warning |
-| F005 | Text in a figure uses only symbols of the notation registry | warning |
+| F001 | Each `fig=` names a figure program that exists | fault |
+| F002 | Each figure program is used in the text | planned |
+| F003 | The picture beside each figure program comes from the program as it is now; a picture with no record of its program is a warning | fault, warning |
+| F004 | Figures for each 1000 words of the chapter, against the target of the volume plan | planned |
+| F005 | Text in a figure uses only symbols of the notation registry | planned |
 
 ### Style (W)
 
@@ -78,19 +87,45 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | --- | --- | --- |
 | W001 | No em dash, no en dash, no ellipsis character | fault |
 | W002 | No word of the banned list | fault |
-| W003 | Sentences longer than 35 words | warning |
-| W004 | The passive voice above 25 percent of the sentences of a section | warning |
-| W005 | Words in a list of informal words ("a lot", "kind of", "stuff") | warning |
-| W006 | Spelling against a word list of US English plus the words of the registries | warning |
+| W003 | No sentence longer than 35 words | warning |
+| W004 | The passive voice in at most 25 percent of the sentences of a file | warning |
+| W005 | No word of the list of informal words ("a lot", "kind of", "stuff") | warning |
+| W006 | No word that the banned list bans in one sense only, used in that sense | warning |
+| W007 | Spelling against a word list of US English plus the words of the registries | planned |
 
 ### Budgets (B)
 
 | Code | Check | Level |
 | --- | --- | --- |
-| B001 | Pages of a chapter against its budget: warning at 10 percent over, fault at 25 percent over | warning, fault |
-| B002 | Pages of a volume against its budget, the same rule | warning, fault |
+| B001 | Pages of a chapter against its budget: a warning at 10 percent over; a fault at 25 percent over, from the pages of a build | fault, warning |
+| B002 | Pages of a volume against its budget, by the same rule | fault, warning |
 
-Pages are counted from the last PDF build when there is one, and estimated from words, displays and figures otherwise (the estimate is calibrated on each build).
+### Translations (I)
+
+| Code | Check | Level |
+| --- | --- | --- |
+| I001 | A translated file has the structure, the references and the front matter of its English file; a difference is a warning when the file is behind English | fault, warning |
+| I002 | The bold term at the home of a concept is the term or a form of the language in the registry, and a concept reference has a term in the language | warning |
+| I003 | The strings of a language agree with the English strings | fault |
+| I004 | No word of the banned list of the language | fault |
+| I005 | The text of a translation is in Unicode NFC | fault |
+| I006 | Each label of a figure of a translated volume is in the sidecar of its program, and each entry of a sidecar is a label of its figures | warning |
+
+### The web reader (P)
+
+| Code | Check | Level |
+| --- | --- | --- |
+| P001 | The web reader makes the pages of each volume, in English and in each language of the site | fault |
+
+### Code listings (X)
+
+| Code | Check | Level |
+| --- | --- | --- |
+| X001 | A Go listing names `file=` and `region=` of a file in `examples/`, and is a copy of that region | fault |
+
+<!-- mhb rules: end -->
+
+For B001 and B002, pages are counted from the last PDF build when there is one, and estimated from words, displays and figures otherwise (the estimate is calibrated on each build).
 
 ### Lean side
 
