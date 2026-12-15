@@ -15,7 +15,7 @@ Cho $y = k \times x$, với $k$ lớn hơn 0. Khi đó các điểm $(x, y)$ n�
 :::
 
 ::: proof
-Với $x = 0$, $y = k \times 0 = 0$, nên gốc tọa độ nằm trên đồ thị. Với $x = 1$, $y = k$, nên $(1, k)$ nằm trên đồ thị. Lấy hai giá trị bất kì $x$ và $x + 1$. Các giá trị $y$ của chúng là $k \times x$ và $k \times x + k$, nên một bước 1 sang ngang đi lên $k$, dù bước đó bắt đầu ở đâu. Cũng vậy, một bước $\tfrac{1}{2}$ sang ngang đi lên $\tfrac{k}{2}$, và một bước $h$ sang ngang đi lên $k \times h$. Mọi bước sang ngang cùng độ dài đều đi lên cùng một lượng, nên đồ thị không bao giờ bị gãy: nó là một đường thẳng.
+Với $x = 0$, $y = k \times 0 = 0$, nên gốc tọa độ nằm trên đồ thị. Với $x = 1$, $y = k$, nên $(1, k)$ nằm trên đồ thị. Lấy hai giá trị bất kỳ $x$ và $x + 1$. Các giá trị $y$ của chúng là $k \times x$ và $k \times x + k$, nên một bước 1 sang ngang đi lên $k$, dù bước đó bắt đầu ở đâu. Cũng vậy, một bước $\tfrac{1}{2}$ sang ngang đi lên $\tfrac{k}{2}$, và một bước $h$ sang ngang đi lên $k \times h$. Mọi bước sang ngang cùng độ dài đều đi lên cùng một lượng, nên đồ thị không bao giờ bị gãy: nó là một đường thẳng.
 :::
 
 @fig:prp-steps cho thấy các bước với $y = 1.5 \times x$. Mỗi bước đi 1 sang ngang và 1.5 lên trên, và các bước tạo thành một cầu thang dưới đường thẳng.
@@ -26,7 +26,7 @@ Với $x = 0$, $y = k \times 0 = 0$, nên gốc tọa độ nằm trên đồ th
 
 ## Đọc $k$ từ một đồ thị
 
-Điểm của đường thẳng ở trên $x = 1$ là $(1, k)$. Vậy bạn có thể đọc $k$ tại $x = 1$. Khi khó đọc điểm đó, hãy lấy một điểm bất kì $(x, y)$ của đường thẳng với $x$ khác 0, và chia: $k = y \div x$.
+Điểm của đường thẳng ở trên $x = 1$ là $(1, k)$. Vậy bạn có thể đọc $k$ tại $x = 1$. Khi khó đọc điểm đó, hãy lấy một điểm bất kỳ $(x, y)$ của đường thẳng với $x$ khác 0, và chia: $k = y \div x$.
 
 $k$ càng lớn thì đường thẳng càng đi lên nhiều cho mỗi bước sang ngang. Vậy $k$ lớn hơn cho một đường thẳng dốc hơn. @fig:prp-steep cho thấy ba đường thẳng.
 
@@ -62,6 +62,6 @@ Một đường thẳng không đi qua gốc tọa độ không phải là đồ
 
 ::: check chk:prp-graph
 1. Đường thẳng của một quan hệ tỉ lệ thuận đi qua $(4, 10)$. Hãy tìm $k$, và giá trị của $y$ tại $x = 6$.
-2. Đường thẳng nào dốc hơn, $y = 3 \times x$ hay $y = 2.5 \times x$? Hãy đưa ra một lí do.
+2. Đường thẳng nào dốc hơn, $y = 3 \times x$ hay $y = 2.5 \times x$? Hãy đưa ra một lý do.
 3. Một đường thẳng đi qua $(0, 0)$ và $(5, 3)$. Hãy viết phương trình của nó.
 :::

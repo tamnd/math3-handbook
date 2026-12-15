@@ -21,9 +21,9 @@ Hệ số $k = 15$ có mặt trong mọi cách nhìn. Trong lời, nó là tỉ 
 | từ | để tìm $k$ | điều bạn thấy |
 | --- | --- | --- |
 | lời | lượng cho một đơn vị | “15 km cho mỗi giờ” |
-| bảng | $y \div x$ ở một cột bất kì | $30 \div 2 = 15$ |
+| bảng | $y \div x$ ở một cột bất kỳ | $30 \div 2 = 15$ |
 | phương trình | số đứng trước $x$ | $d = 15 \times t$ |
-| đồ thị | độ cao tại $x = 1$, hay $y \div x$ tại một điểm bất kì | $(1, 15)$ |
+| đồ thị | độ cao tại $x = 1$, hay $y \div x$ tại một điểm bất kỳ | $(1, 15)$ |
 
 ## Cùng các cặp, những hình khác nhau
 

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Các thương nhân và chủ ngân hàng đã làm việc với những sự thay đổi của một giá tiền hay một khoản nợ trong nhiều thế kỉ trước khi từ “phần trăm” trở nên phổ biến. Một khoản nợ mỗi năm tăng thêm một phần cố định của chính nó là một sự thay đổi với cùng một hệ số nhân lặp đi lặp lại. Các chủ ngân hàng giữ những bảng về sự tăng như thế, để một người thư kí không phải nhân đi nhân lại. Năm 1582, Simon Stevin ở Bruges đã in các bảng tiền lãi cho mọi người dùng, trong khi trước đó các ngân hàng giữ bí mật những bảng này.
+Các thương nhân và chủ ngân hàng đã làm việc với những sự thay đổi của một giá tiền hay một khoản nợ trong nhiều thế kỷ trước khi từ “phần trăm” trở nên phổ biến. Một khoản nợ mỗi năm tăng thêm một phần cố định của chính nó là một sự thay đổi với cùng một hệ số nhân lặp đi lặp lại. Các chủ ngân hàng giữ những bảng về sự tăng như thế, để một người thư ký không phải nhân đi nhân lại. Năm 1582, Simon Stevin ở Bruges đã in các bảng tiền lãi cho mọi người dùng, trong khi trước đó các ngân hàng giữ bí mật những bảng này.
 
 ::: note {for=history}
 Bạn có biết? Một cửa hàng ghi “giảm đến 70 %” có thể chỉ giảm 70 % cho một vài món hàng. Và một giá tiền giảm 50 % thì sau đó phải tăng 100 % mới trở lại chỗ ban đầu. Báo chí thường đưa tin về một lần giảm và một lần tăng cùng một phần trăm như thể chúng triệt tiêu nhau. Bây giờ bạn biết rằng chúng không triệt tiêu nhau.

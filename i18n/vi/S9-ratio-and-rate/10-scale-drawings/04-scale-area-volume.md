@@ -10,7 +10,7 @@ Phòng của Mai có kích thước 4 m và 3 m, và sơ đồ tỉ lệ $1 : 50
 
 ## Diện tích
 
-@fig:scl-area cho thấy lí do. Một hình vuông cạnh 1 cm được phóng to với hệ số phóng 2 và với hệ số phóng 3.
+@fig:scl-area cho thấy lý do. Một hình vuông cạnh 1 cm được phóng to với hệ số phóng 2 và với hệ số phóng 3.
 
 ::: figure fig:scl-area {fig=s9-scl-area width=1}
 Một hình vuông cạnh 1 được phóng to với các hệ số phóng 2 và 3. Hình vuông cạnh 2 chứa $2 \times 2 = 4$ bản sao của hình vuông nhỏ. Hình vuông cạnh 3 chứa $3 \times 3 = 9$ bản sao.

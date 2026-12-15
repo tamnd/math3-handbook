@@ -25,7 +25,7 @@ Ba bước đi trên một trục số kép của phút và lít. Trên cùng: c
 
 Vậy vòi nước chảy ra 7.5 L trong 5 phút. Bạn có thể đến cùng đáp số đó theo những cách khác. Cặp cho 1 phút là 1 phút và 1.5 L, và 5 phút là 5 bản sao của cặp đó, nên chúng cho $5 \times 1.5 = 7.5$ L. Hai cách đi đến cùng một đáp số là một cách kiểm tra tốt.
 
-Bước đi “cộng các phần” cần một lí do, vì nó không phải là một phép nhân. Mệnh đề dưới đây cho lí do đó.
+Bước đi “cộng các phần” cần một lý do, vì nó không phải là một phép nhân. Mệnh đề dưới đây cho lý do đó.
 
 ::: proposition prop:dnl-add (Cộng hai cặp)
 Hai cặp $x_1$ trên $y_1$ và $x_2$ trên $y_2$ nằm trên cùng một trục số kép. Khi đó cặp $x_1 + x_2$ trên $y_1 + y_2$ cũng nằm trên trục đó. Cặp $x_1 - x_2$ trên $y_1 - y_2$ cũng vậy khi $x_1$ lớn hơn $x_2$.

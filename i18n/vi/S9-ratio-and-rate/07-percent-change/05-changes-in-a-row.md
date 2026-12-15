@@ -71,5 +71,5 @@ Một giá tiền giảm 30 % rồi giảm thêm 20 % nữa. Leo nói rằng t�
 ::: check chk:pch-row
 1. Một giá 500 tăng 20 % rồi giảm 20 %. Hãy tìm giá cuối cùng và phần trăm thay đổi tổng cộng.
 2. Hãy tìm một hệ số nhân cho một lần tăng 10 % rồi một lần tăng 10 % nữa. Phần trăm thay đổi tổng cộng là bao nhiêu?
-3. Một cửa hàng giảm 10 % rồi lại giảm 10 % nữa. Điều đó có giống như giảm 20 % không? Hãy đưa ra một lí do.
+3. Một cửa hàng giảm 10 % rồi lại giảm 10 % nữa. Điều đó có giống như giảm 20 % không? Hãy đưa ra một lý do.
 :::

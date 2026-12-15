@@ -47,7 +47,7 @@ Sơ đồ của Mai có tỉ lệ $1 : 50$. Bạn ấy muốn có một tủ qu�
 :::
 
 ::: exercise exr:scl-choose {level=2}
-Một hội trường dài 30 m và rộng 18 m. Khoảng trống cho sơ đồ của nó trên một trang giấy là 25 cm và 18 cm. Những tỉ lệ nào trong các tỉ lệ $1 : 100$, $1 : 200$ và $1 : 500$ vừa? Tỉ lệ nào tốt nhất? Hãy đưa ra một lí do.
+Một hội trường dài 30 m và rộng 18 m. Khoảng trống cho sơ đồ của nó trên một trang giấy là 25 cm và 18 cm. Những tỉ lệ nào trong các tỉ lệ $1 : 100$, $1 : 200$ và $1 : 500$ vừa? Tỉ lệ nào tốt nhất? Hãy đưa ra một lý do.
 :::
 
 ::: exercise exr:scl-walk-time {level=2}

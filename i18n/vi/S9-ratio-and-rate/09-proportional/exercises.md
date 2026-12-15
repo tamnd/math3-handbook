@@ -31,7 +31,7 @@ Khối lượng gạo tỉ lệ thuận với số bao: $m = 2.5 \times n$, tín
 :::
 
 ::: exercise exr:prp-stories {level=1}
-Đại lượng thứ hai có tỉ lệ thuận với đại lượng thứ nhất không? Hãy đưa ra một lí do.
+Đại lượng thứ hai có tỉ lệ thuận với đại lượng thứ nhất không? Hãy đưa ra một lý do.
 
 1. Số vé và chi phí, với 7 cho mỗi vé.
 2. Tuổi của một cái cây và chiều cao của nó.
@@ -83,7 +83,7 @@ Một đường thẳng đi qua gốc tọa độ và $(4, 6)$. Những điểm 
 :::
 
 ::: exercise exr:prp-square-perimeter {level=2}
-Chu vi của một hình vuông có tỉ lệ thuận với cạnh của nó không? Diện tích của nó có tỉ lệ thuận với cạnh của nó không? Hãy đưa ra một lí do cho mỗi câu.
+Chu vi của một hình vuông có tỉ lệ thuận với cạnh của nó không? Diện tích của nó có tỉ lệ thuận với cạnh của nó không? Hãy đưa ra một lý do cho mỗi câu.
 :::
 
 ::: exercise exr:prp-leo-error {level=2}
@@ -99,7 +99,7 @@ $y$ tỉ lệ thuận với $x$ với hệ số 3, và $z$ tỉ lệ thuận v�
 :::
 
 ::: exercise exr:prp-k-from-two {level=3}
-Các điểm $(2, 5)$ và $(6, 15)$ nằm trên một đường thẳng. Đường thẳng có đi qua gốc tọa độ không? Hãy đưa ra một lí do. Rồi làm tương tự với các điểm $(2, 5)$ và $(6, 14)$.
+Các điểm $(2, 5)$ và $(6, 15)$ nằm trên một đường thẳng. Đường thẳng có đi qua gốc tọa độ không? Hãy đưa ra một lý do. Rồi làm tương tự với các điểm $(2, 5)$ và $(6, 14)$.
 :::
 
 ::: exercise exr:prp-percent {level=3}

@@ -41,7 +41,7 @@ Câu chuyện cho một tổng, nên mô hình thanh là công cụ tốt nhất
 ::: example ex:dnl-line-between (Một trục cho một giá trị nằm giữa các vạch)
 Một người thợ sơn dùng 3 L sơn cho mỗi 40 mét vuông tường. Cô ấy cần bao nhiêu sơn cho 70 mét vuông?
 
-Vẽ số mét vuông trên trục trên và số lít trên trục dưới. Đánh dấu 40 trên 3, và chia đôi để được 20 trên 1.5. Khi đó 70 mét vuông là $40 + 20 + 10$ mét vuông, và 10 mét vuông là một nửa của 20 mét vuông, nên chúng cần 0.75 L. Lượng sơn là $3 + 1.5 + 0.75 = 5.25$ L. Hình cho thấy 70 mét vuông ít hơn một chút so với hai lần 40 mét vuông, nên 5.25 L, ít hơn một chút so với hai lần 3 L, là một đáp số hợp lí.
+Vẽ số mét vuông trên trục trên và số lít trên trục dưới. Đánh dấu 40 trên 3, và chia đôi để được 20 trên 1.5. Khi đó 70 mét vuông là $40 + 20 + 10$ mét vuông, và 10 mét vuông là một nửa của 20 mét vuông, nên chúng cần 0.75 L. Lượng sơn là $3 + 1.5 + 0.75 = 5.25$ L. Hình cho thấy 70 mét vuông ít hơn một chút so với hai lần 40 mét vuông, nên 5.25 L, ít hơn một chút so với hai lần 3 L, là một đáp số hợp lý.
 :::
 
 ## Từ trục số đến đồ thị

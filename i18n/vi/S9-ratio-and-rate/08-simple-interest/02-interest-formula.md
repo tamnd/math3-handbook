@@ -51,7 +51,7 @@ Tiền lãi cho một năm là $4000 \times \tfrac{2.5}{100} = 100$. Cho 6 năm 
 Công thức là một tích. Vậy nếu thời gian gấp đôi và các số còn lại giữ nguyên, thì tiền lãi gấp đôi. Nếu tiền gốc lớn gấp 3 lần, thì tiền lãi lớn gấp 3 lần.
 
 ::: proposition prop:sint-proportional (Tiền lãi tỉ lệ thuận với thời gian)
-Với tiền gốc cố định và lãi suất cố định, lãi đơn cho $t$ năm là $k \times t$, trong đó $k = P \times \tfrac{r}{100}$ là tiền lãi cho một năm. Vậy tiền lãi cho hai khoảng thời gian bất kì có cùng [[ratio|tỉ số]] với hai khoảng thời gian đó.
+Với tiền gốc cố định và lãi suất cố định, lãi đơn cho $t$ năm là $k \times t$, trong đó $k = P \times \tfrac{r}{100}$ là tiền lãi cho một năm. Vậy tiền lãi cho hai khoảng thời gian bất kỳ có cùng [[ratio|tỉ số]] với hai khoảng thời gian đó.
 :::
 
 ::: proof

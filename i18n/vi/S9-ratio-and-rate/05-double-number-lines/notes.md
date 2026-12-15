@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Trục số còn trẻ so với tỉ số. Ý tưởng về một đường thẳng có các số được đặt cách nhau tỉ lệ với độ lớn của chúng ra đời từ thang chia của thước kẻ và của bản đồ, và từ những cây sào đo của thợ xây. Thang đo kép có trước cái tên. Những cây thước cũ có inch ở một cạnh và xăng-ti-mét ở cạnh kia. Những nhiệt kế cũ có hai thang đo đặt cạnh nhau, một thang theo độ C và một thang theo độ F. Một nhiệt kế cho thấy vì sao quy tắc “0 dưới 0” quan trọng: 0 °C là 32 °F, nên hai thang nhiệt độ không theo một tỉ số, và không có trục số kép nào hợp với chúng.
 
-Trục số kép trở thành một công cụ phổ biến ở trường học vào cuối thế kỉ hai mươi. Ngày nay nhiều chương trình học dùng nó làm cây cầu nối mô hình thanh với đồ thị [@vandewalle2019].
+Trục số kép trở thành một công cụ phổ biến ở trường học vào cuối thế kỷ hai mươi. Ngày nay nhiều chương trình học dùng nó làm cây cầu nối mô hình thanh với đồ thị [@vandewalle2019].
 
 ::: note {for=history}
 Bạn có biết? Vào những năm 1790, nước Pháp định nghĩa mét là một phần mười triệu của khoảng cách từ Bắc Cực đến xích đạo, dọc theo một đường đi qua Paris. Vậy khoảng cách từ cực đến xích đạo là khoảng $10{,}000$ km. Hãy kiểm tra điều đó bằng một hệ số đổi đơn vị: $10{,}000$ km là $10{,}000{,}000$ m.

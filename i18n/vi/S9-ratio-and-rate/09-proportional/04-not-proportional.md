@@ -65,7 +65,7 @@ Leo thấy rằng 2 GB giá 16 ở gói thứ nhất, và bạn ấy nói: “$k
 :::
 
 ::: check chk:prp-not
-1. Một bể bơi chứa 500 L nước, và một máy bơm thêm 40 L mỗi phút. Lượng nước trong bể có tỉ lệ thuận với thời gian không? Hãy đưa ra một lí do.
+1. Một bể bơi chứa 500 L nước, và một máy bơm thêm 40 L mỗi phút. Lượng nước trong bể có tỉ lệ thuận với thời gian không? Hãy đưa ra một lý do.
 2. Quan hệ nào trong các quan hệ sau là tỉ lệ thuận: $y = 7 \times x$, $y = x + 7$, $y = x \times x$, $y = \tfrac{x}{7}$?
 3. Một bảng có các cặp $(2, 6)$, $(4, 12)$ và $(5, 16)$. $y$ có tỉ lệ thuận với $x$ không?
 :::

@@ -8,10 +8,10 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Vào khoảng năm 150 sau Công nguyên, Ptolemy ở Alexandria viết cuốn *Địa lí*. Cuốn sách chỉ cách vẽ thế giới đã biết lên một tờ giấy phẳng, với một lưới các đường vĩ độ và kinh độ [@berggren2000]. Một bản đồ của cả Trái Đất không thể giữ mọi độ dài theo cùng một tỉ số, vì Trái Đất tròn. Nhưng một bản đồ của một vùng nhỏ, như một thị trấn, thì gần với một hình vẽ theo tỉ lệ.
+Vào khoảng năm 150 sau Công nguyên, Ptolemy ở Alexandria viết cuốn *Địa lý*. Cuốn sách chỉ cách vẽ thế giới đã biết lên một tờ giấy phẳng, với một lưới các đường vĩ độ và kinh độ [@berggren2000]. Một bản đồ của cả Trái Đất không thể giữ mọi độ dài theo cùng một tỉ số, vì Trái Đất tròn. Nhưng một bản đồ của một vùng nhỏ, như một thị trấn, thì gần với một hình vẽ theo tỉ lệ.
 
 ::: note {for=history}
-Bạn có biết? Năm 1638 Galileo Galilei lập luận rằng một người khổng lồ không thể có cùng hình dạng với một người bình thường, vì xương sẽ gãy [@galilei1914]. Các sự kiện của mục 4 cho ta lí do. Hãy làm mọi độ dài của một người lớn hơn 10 lần. Khối lượng tăng theo thể tích, $10 \times 10 \times 10 = 1000$ lần. Nhưng độ chắc của một cái xương tăng theo diện tích mặt cắt ngang của nó, chỉ $10 \times 10 = 100$ lần. Vì lí do này Galileo vẽ xương của một con vật lớn dày hơn nhiều.
+Bạn có biết? Năm 1638 Galileo Galilei lập luận rằng một người khổng lồ không thể có cùng hình dạng với một người bình thường, vì xương sẽ gãy [@galilei1914]. Các sự kiện của mục 4 cho ta lý do. Hãy làm mọi độ dài của một người lớn hơn 10 lần. Khối lượng tăng theo thể tích, $10 \times 10 \times 10 = 1000$ lần. Nhưng độ chắc của một cái xương tăng theo diện tích mặt cắt ngang của nó, chỉ $10 \times 10 = 100$ lần. Vì lý do này Galileo vẽ xương của một con vật lớn dày hơn nhiều.
 :::
 
 ## Kiến thức này dẫn tới đâu

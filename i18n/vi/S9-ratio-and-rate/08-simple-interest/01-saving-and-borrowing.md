@@ -46,7 +46,7 @@ Ngân hàng A trả 3 % một năm. Ngân hàng B trả 4 % một năm. Mai có 
 Ở ngân hàng A bạn ấy được $0.03 \times 2500 = 75$. Ở ngân hàng B bạn ấy được $0.04 \times 2500 = 100$. Ngân hàng B trả nhiều hơn 25. Hiệu của hai lãi suất là 1 %, và 1 % của 2500 là 25.
 :::
 
-Lãi suất cho phép bạn so sánh các khoản vay và các khoản tiết kiệm có độ lớn bất kì, như một phần trăm so sánh các phần của một tổng thể bất kì. Lãi suất 4 % một năm nghĩa là 4 cho mỗi 100 tiền gốc, cho mỗi năm.
+Lãi suất cho phép bạn so sánh các khoản vay và các khoản tiết kiệm có độ lớn bất kỳ, như một phần trăm so sánh các phần của một tổng thể bất kỳ. Lãi suất 4 % một năm nghĩa là 4 cho mỗi 100 tiền gốc, cho mỗi năm.
 
 ::: pitfall pit:sint-rate-not-money (Lãi suất không phải là một số tiền)
 Leo vay 500 với 8 % một năm. Bạn ấy nghĩ rằng mình trả 8 cho một năm. Nhưng 8 % là một phần của tiền gốc, không phải một số tiền. Tiền lãi là 8 % của 500, tức là 40.

@@ -74,7 +74,7 @@ Leo gửi tiết kiệm 2000 với 10 % một năm. Hãy lập một bảng tổ
 :::
 
 ::: exercise exr:sint-which-proportional {level=2}
-1000 được gửi tiết kiệm với 5 % một năm theo lãi đơn. Hãy lập một bảng tiền lãi và tổng số tiền sau 0, 1, 2, 3 và 4 năm. Đại lượng nào trong hai đại lượng đó tỉ lệ thuận với thời gian? Hãy đưa ra một lí do.
+1000 được gửi tiết kiệm với 5 % một năm theo lãi đơn. Hãy lập một bảng tiền lãi và tổng số tiền sau 0, 1, 2, 3 và 4 năm. Đại lượng nào trong hai đại lượng đó tỉ lệ thuận với thời gian? Hãy đưa ra một lý do.
 :::
 
 ::: exercise exr:sint-double {level=2}

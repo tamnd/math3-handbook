@@ -71,5 +71,5 @@ Leo nói rằng 3 năm lãi kép 10 % cho 30 %. Đó là lãi đơn. Các hệ s
 ::: check chk:sint-compound
 1. Hãy tìm tổng số tiền sau 2 năm trên 5000 với 4 % một năm, theo lãi kép và theo lãi đơn.
 2. Hãy dùng @prop:sint-two-years để tìm hiệu ở câu 1 mà không cần các tổng số tiền.
-3. Với cùng tiền gốc, lãi suất và thời gian, lãi kép có bao giờ ít hơn lãi đơn không? Hãy đưa ra một lí do.
+3. Với cùng tiền gốc, lãi suất và thời gian, lãi kép có bao giờ ít hơn lãi đơn không? Hãy đưa ra một lý do.
 :::

@@ -111,7 +111,7 @@ Một đại lượng giảm $p$ %, với $p$ nhỏ hơn 100. Hãy chứng tỏ 
 :::
 
 ::: exercise exr:pch-rectangle {level=3}
-Chiều dài của một hình chữ nhật tăng 20 %, và chiều rộng của nó giảm 10 %. Diện tích của nó thay đổi bao nhiêu phần trăm? Câu trả lời có phụ thuộc vào kích thước của hình chữ nhật không? Hãy đưa ra một lí do.
+Chiều dài của một hình chữ nhật tăng 20 %, và chiều rộng của nó giảm 10 %. Diện tích của nó thay đổi bao nhiêu phần trăm? Câu trả lời có phụ thuộc vào kích thước của hình chữ nhật không? Hãy đưa ra một lý do.
 :::
 
 ::: exercise exr:pch-three-years {level=3}

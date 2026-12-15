@@ -96,7 +96,7 @@ Vải có giá 8 cho mỗi mét. Mai mua 175 cm và Leo mua 2.25 m. Mỗi bạn 
 :::
 
 ::: exercise exr:dnl-choose {level=2}
-Hãy nói bạn sẽ dùng công cụ nào cho mỗi bài toán: mô hình thanh, bảng tỉ số hay trục số kép. Hãy đưa ra một lí do, rồi giải bài toán.
+Hãy nói bạn sẽ dùng công cụ nào cho mỗi bài toán: mô hình thanh, bảng tỉ số hay trục số kép. Hãy đưa ra một lý do, rồi giải bài toán.
 
 1. Một sợi dây dài 84 cm được cắt thành hai đoạn theo tỉ số $3 : 4$.
 2. Một người chạy chạy được 400 m trong 80 s. Với cùng nhịp đó, cô ấy chạy được bao xa trong 30 s?

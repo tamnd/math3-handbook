@@ -72,7 +72,7 @@ Bước 4. Bây giờ có $6 + 2 = 8$ người. Họ chia nhau lương thực c�
 Lương thực đủ dùng thêm 6 ngày. Trại hè kéo dài tổng cộng $2 + 6 = 8$ ngày, không phải 10. Giả thiết là mỗi người ăn cùng một lượng mỗi ngày.
 :::
 
-Cách làm sai ở đây là tính $60 \div 8 = 7.5$ ngày. Nó quên lượng lương thực mà 6 người đã ăn trước khi những người khác đến. Các ô vuông của @fig:ivp-food cho thấy lí do: 2 cột đầu tiên đã hết.
+Cách làm sai ở đây là tính $60 \div 8 = 7.5$ ngày. Nó quên lượng lương thực mà 6 người đã ăn trước khi những người khác đến. Các ô vuông của @fig:ivp-food cho thấy lý do: 2 cột đầu tiên đã hết.
 
 ## Kích thước và số viên gạch
 
