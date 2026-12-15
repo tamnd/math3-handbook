@@ -1,7 +1,7 @@
 ---
 title: Các đồ thị không phẳng
 source: content/D1-discrete-mathematics/13-colorings-planar/06-nonplanar-graphs.md
-source_hash: "825eef78"
+source_hash: "d2cd59c1"
 translator: agent
 reviewed_by: ""
 ---

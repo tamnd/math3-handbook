@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D1-discrete-mathematics/11-trees/solutions.md
-source_hash: "58669efb"
+source_hash: "4cf0ead1"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ reviewed_by: ""
 ::: solution exr:tree-centre
 1. Cho $v$ là một đỉnh của $T'$. Một đỉnh $u$ ở khoảng cách lớn nhất từ $v$ là một lá: nếu không thì $u$ có một đỉnh kề không nằm trên đường đi từ $v$, và đỉnh kề này ở xa hơn. Đường đi trong $T$ giữa hai đỉnh của $T'$ không chứa lá nào, nên các khoảng cách trong $T'$ bằng các khoảng cách trong $T$. Đỉnh kề của lá xa nhất nằm trong $T'$, vì $T$ có ít nhất 3 đỉnh. Vậy độ lệch tâm của $v$ trong $T'$ bằng độ lệch tâm của nó trong $T$ trừ 1. Một lá $\ell$ của $T$ có đỉnh kề $x$ thì có độ lệch tâm lớn hơn độ lệch tâm của $x$ một đơn vị, vì mỗi đường đi từ $\ell$ đều đi qua $x$, nên không lá nào nằm trong tâm của $T$. Vậy hai tâm trùng nhau.
 2. Bỏ các lá lặp đi lặp lại. Mỗi bước giữ nguyên tâm, và cây nhỏ dần, cho tới khi chỉ còn một đỉnh hoặc một cạnh. Tâm của nó là toàn bộ nó.
-3. Tam giác $K_3$, hoặc chu trình bất kỳ $C_3, C_4, \dots$, nơi mọi đỉnh có cùng độ lệch tâm.
+3. Tam giác $K_3 = C_3$. Cả ba đỉnh đều có độ lệch tâm 1, nên tâm có ba đỉnh. Không có chu trình nào khác thỏa mãn: mọi đỉnh của $C_n$ có cùng độ lệch tâm, nên tâm của $C_n$ có $n$ đỉnh.
 :::
 
 ::: solution exr:tree-dyck

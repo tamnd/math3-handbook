@@ -35,7 +35,7 @@ The graph $K_5$ is connected with $v = 5$ and $e = 10$. But $3v - 6 = 9 < 10$, s
 So the three houses cannot all be served without a crossing.
 
 ::: pitfall pit:col-edge-bound-one-way (The edge bound is not a test for planarity)
-@prop:planar-edge-bound says that a planar graph has few edges. It does not say that a graph with few edges is planar. The graph $K_{3,3}$ has $9 \le 3 \cdot 6 - 6$ edges and is not planar. The bound can prove that a graph is not planar; it can never prove that a graph is planar.For that you need a drawing.
+@prop:planar-edge-bound says that a planar graph has few edges. It does not say that a graph with few edges is planar. The graph $K_{3,3}$ has $9 \le 3 \cdot 6 - 6$ edges and is not planar. The bound can prove that a graph is not planar; it can never prove that a graph is planar. For that you need a drawing.
 :::
 
 ## A vertex of small degree

@@ -87,7 +87,7 @@ title: Solutions
 ::: solution exr:tree-centre
 1. Let $v$ be a vertex of $T'$. A vertex $u$ at the largest distance from $v$ is a leaf: otherwise $u$ has a neighbour that is not on the path from $v$, and this neighbour is farther away. The path in $T$ between two vertices of $T'$ has no leaf in it, so the distances in $T'$ are those of $T$. The neighbour of the farthest leaf is in $T'$, since $T$ has at least 3 vertices. So the eccentricity of $v$ in $T'$ is its eccentricity in $T$ minus 1. A leaf $\ell$ of $T$ with the neighbour $x$ has an eccentricity one more than $x$, since each path from $\ell$ goes through $x$, so no leaf is in the centre of $T$. So the centres agree.
 2. Remove the leaves again and again. Each step keeps the centre, and the tree gets smaller, until one vertex or one edge is left. Its centre is all of it.
-3. The triangle $K_3$, or any cycle $C_3, C_4, \dots$, where all vertices have the same eccentricity.
+3. The triangle $K_3 = C_3$. All three vertices have eccentricity 1, so the centre has three vertices. No other cycle works: all vertices of $C_n$ have the same eccentricity, so the centre of $C_n$ has $n$ vertices.
 :::
 
 ::: solution exr:tree-dyck
