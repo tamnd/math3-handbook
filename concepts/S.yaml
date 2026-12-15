@@ -5313,7 +5313,7 @@
     vi: căn bậc n
   forms:
     en: [n-th roots, nth root, nth roots]
-  home: S18/02-fractional-exponents/02-rtx-nth-roots
+  home: S18/02-fractional-exponents/01-rtx-nth-roots
   prerequisites: [cube-root, surd]
 - id: index-of-root
   term:
@@ -5321,7 +5321,7 @@
     vi: chỉ số căn
   forms:
     en: [index of the root]
-  home: S18/02-fractional-exponents/02-rtx-nth-roots
+  home: S18/02-fractional-exponents/01-rtx-nth-roots
   prerequisites: [nth-root]
 - id: radical
   term:
@@ -5329,7 +5329,7 @@
     vi: căn thức
   forms:
     en: [radicals]
-  home: S18/02-fractional-exponents/02-rtx-nth-roots
+  home: S18/02-fractional-exponents/01-rtx-nth-roots
   prerequisites: [nth-root]
 - id: rational-exponent
   term:
@@ -5337,7 +5337,7 @@
     vi: số mũ hữu tỉ
   forms:
     en: [rational exponents, fractional exponent, fractional exponents]
-  home: S18/02-fractional-exponents/04-rtx-unit-fractions
+  home: S18/02-fractional-exponents/04-rtx-rational
   prerequisites: [nth-root, laws-of-exponents]
   mathlib: Real.rpow
 # S18 Chapter 3

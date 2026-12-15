@@ -648,6 +648,14 @@ symbols:
     meaning: the power of a base b > 0 with a real exponent x, squeezed by the powers b^r with r rational
     concept: real-exponent
     volume: S18
+  - latex: 'a^{1/n}'
+    meaning: the n-th root of a number a > 0, written as a power
+    concept: rational-exponent
+    volume: S18
+  - latex: 'a^{m/n}'
+    meaning: the power of a number a > 0 with the rational exponent m/n, the n-th root of a^m
+    concept: rational-exponent
+    volume: S18
   # F1 Proofs
   - latex: '\bigcup_{.} .'
     meaning: the union of an indexed family of sets
