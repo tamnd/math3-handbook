@@ -2512,6 +2512,47 @@
   home: A3/08-abelian-groups/06-fab-applications
   prerequisites: [order-of-element, abelian-group]
   mathlib: Monoid.exponent
+- id: subnormal-series
+  term:
+    en: subnormal series
+    vi: dãy á chuẩn tắc
+  forms:
+    en: [subnormal series]
+  home: A3/09-composition-series/01-jh-series
+  prerequisites: [normal-subgroup, quotient-group]
+- id: composition-series
+  term:
+    en: composition series
+    vi: dãy hợp thành
+  forms:
+    en: [composition series]
+  home: A3/09-composition-series/01-jh-series
+  prerequisites: [subnormal-series, simple-group]
+  mathlib: CompositionSeries
+- id: composition-factor
+  term:
+    en: composition factor
+    vi: nhân tử hợp thành
+  forms:
+    en: [composition factors]
+  home: A3/09-composition-series/01-jh-series
+  prerequisites: [composition-series]
+- id: equivalent-series
+  term:
+    en: equivalent series
+    vi: dãy tương đương
+  forms:
+    en: [equivalent]
+  home: A3/09-composition-series/02-jh-theorem
+  prerequisites: [subnormal-series, group-isomorphism]
+- id: series-refinement
+  term:
+    en: refinement of a series
+    vi: làm mịn của một dãy
+  forms:
+    en: [refinement, refinements]
+  home: A3/09-composition-series/03-jh-refinement
+  prerequisites: [subnormal-series]
 - id: module-of-operator
   term:
     en: module of the operator

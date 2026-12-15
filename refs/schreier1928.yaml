@@ -1,0 +1,11 @@
+key: schreier1928
+type: article
+authors: [Otto Schreier]
+title: Über den Jordan-Hölderschen Satz
+journal: Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg
+volume: 6
+year: 1928
+pages: 300-302
+doi: 10.1007/BF02940619
+open: false
+note: In German. Proves that any two subnormal series of a group have equivalent refinements, which gives the Jordan-Hölder theorem for every group with a composition series.
