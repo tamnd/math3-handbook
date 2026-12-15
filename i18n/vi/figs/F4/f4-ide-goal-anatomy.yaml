@@ -1,0 +1,10 @@
+# The labels of figs/F4/f4-ide-goal-anatomy.py in Vietnamese.
+'\texttt{case\ h}': '\texttt{case\ h}'
+'the case name': 'tên trường hợp'
+'variables and their types': 'các biến và kiểu của chúng'
+'\texttt{ha\ :\ m\ =\ a\ +\ a}': '\texttt{ha\ :\ m\ =\ a\ +\ a}'
+'hypotheses: a name and a statement': 'giả thiết: một tên và một phát biểu'
+'\texttt{hb\ :\ n\ =\ b\ +\ b}': '\texttt{hb\ :\ n\ =\ b\ +\ b}'
+'the target: what is left to prove': 'đích: những gì còn phải chứng minh'
+'you may use': 'bạn được dùng'
+'you must prove': 'bạn phải chứng minh'

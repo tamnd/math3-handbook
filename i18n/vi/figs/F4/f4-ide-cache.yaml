@@ -1,0 +1,7 @@
+# The labels of figs/F4/f4-ide-cache.py in Vietnamese.
+'source': 'mã nguồn'
+'8\,712 \texttt{.lean} files, 2.4 million lines, 118 MB': '8\,712 tệp \texttt{.lean}, 2,4 triệu dòng, 118 MB'
+'compiled': 'đã biên dịch'
+'8\,712 \texttt{.olean} files, 5.9 GB': '8\,712 tệp \texttt{.olean}, 5,9 GB'
+'\texttt{lake build}: compile each file on your computer': '\texttt{lake build}: biên dịch từng tệp trên máy của bạn'
+'\texttt{lake exe cache get}: download the compiled files': '\texttt{lake exe cache get}: tải về các tệp đã biên dịch'

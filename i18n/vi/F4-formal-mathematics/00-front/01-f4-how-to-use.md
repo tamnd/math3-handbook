@@ -30,7 +30,7 @@ Học xong cuốn sách, bạn có thể:
 - làm việc với tập hợp, hàm số và thương theo cách Mathlib làm;
 - hình thức hóa một chương của A1 từ các định nghĩa đến định lý hạng và số khuyết;
 - đọc kế hoạch của một dự án lớn và đóng góp một phần của nó;
-- nói được hạt nhân của Lean kiểm tra gì, một chứng minh dùng những tiên đề nào, và các chứng minh Lean của bộ sách được gắn với các cuốn sách như thế nào.
+- nói được nhân kiểm tra của Lean kiểm tra gì, một chứng minh dùng những tiên đề nào, và các chứng minh Lean của bộ sách được gắn với các cuốn sách như thế nào.
 
 ## Cuốn sách này dành cho ai
 
