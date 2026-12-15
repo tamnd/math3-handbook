@@ -1,7 +1,7 @@
 ---
 title: "Đáp án các bài kiểm tra"
 source: content/S10-integers-and-rational-numbers/99-back/02-integers-test-answers.md
-source_hash: "2d27a9a4"
+source_hash: "5f024419"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,3 +25,23 @@ reviewed_by: ""
 13. $1.2 \times 0.4 = 0.48$ và $4.5 \div 0.9 = 5$. (S6, Chương 5 và 6.)
 14. Không. Điểm $(1, 4)$ ở bên phải 1 và lên trên 4, còn $(4, 1)$ ở bên phải 4 và lên trên 1. Thứ tự của hai số là quan trọng. (S8, Chương 5.)
 15. Các kết quả là 1, 4, 7 và 28. Ví dụ, $3 \times 10 - 2 = 28$. (S8, Chương 4.)
+
+## Bài kiểm tra cuối sách
+
+Đây là đáp án của bài kiểm tra cuối sách. Sau mỗi đáp án, chương ghi trong ngoặc là chương dạy kỹ năng đó.
+
+1. $-12 < -7 < -2 < 0 < 3$. Giá trị tuyệt đối của $-7$ là 7, và số đối của nó là 7. (Chương 1 và Chương 2.)
+2. Cô ấy bắt đầu ở $-18$ m. Sau đó $-18 + 7 = -11$, và $-11 + (-12) = -23$. Cô ấy dừng lại ở $-23$ m, tức là 23 m dưới mặt nước. (Chương 1 và Chương 3.)
+3. $(-9) + 14 = 5$, $(-6) + (-8) = -14$, $5 - (-7) = 5 + 7 = 12$ và $(-4) - 11 = -15$. (Chương 3 và Chương 4.)
+4. Khoảng cách giữa $-13$ và 6 là $|6 - (-13)| = |19| = 19$, nên nhiệt độ tăng 19 độ. (Chương 4.)
+5. $(-6) \times 7 = -42$, $(-5) \times (-8) = 40$, $(-2) \times (-3) \times (-5) = -30$, $(-56) \div 8 = -7$ và $(-45) \div (-9) = 5$. (Chương 5 và Chương 6.)
+6. Vế phải là $(-1) \times 0 = 0$. Theo tính chất phân phối, vế trái là $(-1) \times 1 + (-1) \times (-1) = -1 + (-1) \times (-1)$. Vậy $-1 + (-1) \times (-1) = 0$. Số cho kết quả 0 khi cộng với $-1$ là số đối của $-1$, tức là 1. Vậy $(-1) \times (-1) = 1$. (Chương 5.)
+7. Sau 5 giờ: $4 + 5 \times (-3) = 4 - 15 = -11$ °C. Hai giờ trước lúc bắt đầu là thời điểm $-2$, nên nhiệt độ khi đó là $4 + (-2) \times (-3) = 4 + 6 = 10$ °C. (Chương 5.)
+8. $360 = 2 \times 2 \times 2 \times 3 \times 3 \times 5 = 2^{3} \times 3^{2} \times 5$. (Chương 7 và Chương 10.)
+9. $84 = 2^{2} \times 3 \times 7$ và $90 = 2 \times 3^{2} \times 5$. Ước chung lớn nhất là $2 \times 3 = 6$, và bội chung nhỏ nhất là $2^{2} \times 3^{2} \times 5 \times 7 = 1260$. Kiểm tra: $6 \times 1260 = 7560 = 84 \times 90$. Chia cả tử và mẫu cho 6: $\tfrac{84}{90} = \tfrac{14}{15}$. (Chương 8.)
+10. $-\tfrac{3}{4} = -0.75$ và $-\tfrac{2}{3}$ xấp xỉ $-0.67$. Vậy $-\tfrac{3}{4} < -0.7 < -\tfrac{2}{3} < 0.1$. (Chương 9.)
+11. $-\tfrac{2}{3} + \tfrac{5}{6} = -\tfrac{4}{6} + \tfrac{5}{6} = \tfrac{1}{6}$. $(-\tfrac{3}{4}) - (-\tfrac{1}{2}) = -\tfrac{3}{4} + \tfrac{2}{4} = -\tfrac{1}{4}$. $(-\tfrac{2}{3}) \times (-\tfrac{9}{4}) = \tfrac{18}{12} = \tfrac{3}{2}$. $(-\tfrac{5}{8}) \div \tfrac{5}{12} = (-\tfrac{5}{8}) \times \tfrac{12}{5} = -\tfrac{12}{8} = -\tfrac{3}{2}$. (Chương 9.)
+12. Số nghịch đảo của $-\tfrac{2}{5}$ là $-\tfrac{5}{2}$, vì $(-\tfrac{2}{5}) \times (-\tfrac{5}{2}) = 1$. Số 0 không có số nghịch đảo, vì 0 nhân với số nào cũng bằng 0, không bằng 1. (Chương 9.)
+13. $(-2)^{5} = -32$, $-3^{4} = -81$, $(-3)^{4} = 81$ và $(-\tfrac{2}{3})^{3} = -\tfrac{8}{27}$. (Chương 10.)
+14. $20 - 4 \times (3 - 5)^{2} \div 8 = 20 - 4 \times 4 \div 8 = 20 - 16 \div 8 = 20 - 2 = 18$. $(-6 + 2 \times 5)^{2} - 3^{3} = (-6 + 10)^{2} - 27 = 16 - 27 = -11$. (Chương 10.)
+15. Đỉnh thứ tư là $(-4, 1)$. Các cạnh dài $|-4 - 2| = 6$ và $|-3 - 1| = 4$, nên diện tích là $6 \times 4 = 24$ đơn vị vuông và chu vi là $2 \times (6 + 4) = 20$ đơn vị. Điểm $(-4, -3)$ nằm trong góc phần tư thứ III. Ảnh đối xứng của $(2, 1)$ qua gốc tọa độ là $(-2, -1)$. (Chương 11.)
