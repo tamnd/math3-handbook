@@ -2191,6 +2191,32 @@
   home: S14/01-rules-tables-graphs/02-fn-steps
   prerequisites: [linear-expression, input, output]
 
+- id: run
+  term:
+    en: run
+    vi: độ dời ngang
+  forms:
+    en: [runs]
+  home: S14/02-how-steep/01-slp-rise-run
+  prerequisites: [coordinate-plane]
+- id: rise
+  term:
+    en: rise
+    vi: độ dời dọc
+  forms:
+    en: [rises]
+  home: S14/02-how-steep/01-slp-rise-run
+  prerequisites: [coordinate-plane]
+- id: slope-of-line
+  term:
+    en: slope
+    vi: hệ số góc
+  forms:
+    en: [slopes]
+  home: S14/02-how-steep/01-slp-rise-run
+  prerequisites: [rise, run, ratio]
+  mathlib: slope
+
 # S15 Polynomials and Quadratic Equations
 - id: power
   term:
