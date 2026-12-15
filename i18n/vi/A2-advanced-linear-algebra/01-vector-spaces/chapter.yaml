@@ -1,0 +1,9 @@
+title: Không gian vectơ trên một trường
+budget: 33
+concepts: [characteristic, prime-field, family-independence, chain-in-order, zorns-lemma, hamel-basis, infinite-dimensional, hom-space, restriction-of-scalars, extension-degree]
+figures: [a2-fld-opening, a2-fld-f5-tables, a2-fld-finite-plane-lines, a2-fld-polynomial-basis, a2-fld-zorn-chain, a2-fld-q-span, a2-fld-hom-grid, a2-fld-c-over-r, a2-fld-tower]
+sources: [steinitz1910, hausdorff1914, hamel1905, zorn1935, moore1982, lidl1997, roman2008, axler2024, halmos1958, stanley2012, aigner2018]
+source: content/A2-advanced-linear-algebra/01-vector-spaces/chapter.yaml
+source_hash: "a5ec4c9e"
+translator: agent
+reviewed_by: ""
