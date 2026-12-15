@@ -1,0 +1,11 @@
+key: levenshtein1966
+type: article
+authors: [Vladimir I. Levenshtein]
+title: Binary codes capable of correcting deletions, insertions, and reversals
+journal: Soviet Physics Doklady
+volume: 10
+number: 8
+year: 1966
+pages: 707-710
+open: false
+note: English translation of the Russian paper in Doklady Akademii Nauk SSSR 163 (1965). Counts the least number of insertions and deletions between two words, the distance now named after the author.

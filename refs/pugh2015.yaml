@@ -1,0 +1,12 @@
+key: pugh2015
+type: book
+authors: [Charles C. Pugh]
+title: Real Mathematical Analysis
+edition: 2
+publisher: Springer
+series: Undergraduate Texts in Mathematics
+year: 2015
+isbn: 978-3-319-17770-0
+doi: 10.1007/978-3-319-17771-7
+open: false
+note: An analysis text with many pictures. Chapter 2 treats metric spaces and their topology, and Chapter 4 treats function spaces.

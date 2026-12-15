@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="174.63pt" height="139.31pt" viewBox="0 0 174.63 139.31">
+<!-- figure n3-ms-taxicab-paths from figs/N3/n3-ms-taxicab-paths.py, function taxicab; fig:ms-taxicab-paths -->
+<metadata id="m3-figure">{"name": "n3-ms-taxicab-paths", "source": "figs/N3/n3-ms-taxicab-paths.py", "function": "taxicab", "labels": ["fig:ms-taxicab-paths"], "sha256": "4bdc658a0ea49765adc398464e17411a74fc0f4b4e474aa9264adaa037f97afd", "alt": "A grid of streets five blocks wide and four blocks high. The points p at (0, 0) and q at (4, 3) are marked. Four staircase paths from p to q are drawn in four colours, each going only right and up along the streets, each of length 7. A dashed straight segment from p to q, of length 5, crosses the blocks."}</metadata>
+<defs>
+<g>
+<g id="glyph-0-0">
+<path d="M 2.72 -3.61 C 2.75 -3.77 2.84 -4.03 2.84 -4.14 C 2.84 -4.3 2.75 -4.38 2.47 -4.38 C 2.12 -4.38 2.12 -3.98 2.05 -3.66 L 1.94 -3.12 C 1.48 -2.8 1.16 -2.53 0.91 -2.22 C 0.95 -2.09 1.03 -2.03 1.19 -2.03 C 1.39 -2.3 1.58 -2.45 1.83 -2.66 L 0.91 1.44 C 0.86 1.69 0.72 1.8 0.44 1.84 L 0.27 1.86 C 0.22 1.88 0.17 1.88 0.17 1.94 L 0.17 2.11 L 0.2 2.12 C 0.2 2.12 0.8 2.08 1.12 2.08 C 1.47 2.08 2.08 2.09 2.08 2.09 L 2.09 2.08 L 2.09 1.91 C 2.09 1.86 2.08 1.84 2.05 1.83 L 1.88 1.8 C 1.73 1.78 1.5 1.73 1.58 1.44 L 1.97 -0.2 C 2.11 -0.06 2.36 0.09 2.62 0.09 C 3.25 0.09 3.78 -0.27 4.17 -0.73 C 4.64 -1.33 4.89 -1.94 4.89 -2.58 C 4.89 -3.33 4.64 -3.92 3.75 -3.92 C 3.3 -3.92 2.97 -3.75 2.72 -3.61 Z M 4.16 -2.44 C 4.16 -2 3.98 -1.39 3.64 -0.86 C 3.41 -0.48 3.05 -0.22 2.72 -0.22 C 2.48 -0.22 2.23 -0.34 2.05 -0.59 L 2.64 -3.2 C 2.86 -3.34 3.12 -3.5 3.47 -3.5 C 4.06 -3.5 4.16 -2.88 4.16 -2.44 Z M 4.16 -2.44 "/>
+</g>
+<g id="glyph-0-1">
+<path d="M 2.09 1.44 C 2.03 1.69 1.91 1.8 1.61 1.84 L 1.45 1.86 C 1.41 1.88 1.36 1.88 1.36 1.94 L 1.36 2.11 L 1.38 2.12 C 1.38 2.12 1.98 2.08 2.31 2.08 C 2.66 2.08 3.27 2.09 3.27 2.09 L 3.28 2.08 L 3.28 1.91 C 3.28 1.86 3.27 1.84 3.23 1.83 L 3.06 1.8 C 2.92 1.78 2.69 1.73 2.77 1.44 L 3.97 -3.75 C 3.97 -3.8 3.98 -3.84 3.98 -3.89 C 3.98 -3.97 3.91 -3.98 3.88 -3.98 C 3.81 -3.98 3.7 -3.95 3.61 -3.81 L 3.34 -3.44 C 3.14 -3.73 2.86 -3.92 2.48 -3.92 C 1.55 -3.92 0.17 -2.84 0.17 -1.31 C 0.17 -0.64 0.39 0.09 1.22 0.09 C 1.66 0.09 2.09 -0.12 2.66 -0.89 L 2.67 -0.89 Z M 3.06 -2.94 C 3.06 -2.8 2.91 -2.11 2.73 -1.61 C 2.53 -1.03 1.73 -0.28 1.41 -0.28 C 1.06 -0.28 0.92 -0.91 0.92 -1.41 C 0.92 -2.48 1.61 -3.59 2.53 -3.59 C 2.84 -3.59 3.06 -3.31 3.06 -2.94 Z M 3.06 -2.94 "/>
+</g>
+</g>
+</defs>
+<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 120.16 -120.67 L 120.16 -14.74 " transform="matrix(0.995, 0, 0, -0.995, -102.728, 1.926)"/>
+<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 155.48 -120.67 L 155.48 -14.74 " transform="matrix(0.995, 0, 0, -0.995, -102.728, 1.926)"/>
+<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 190.8 -120.67 L 190.8 -14.74 " transform="matrix(0.995, 0, 0, -0.995, -102.728, 1.926)"/>
+<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 226.12 -120.67 L 226.12 -14.74 " transform="matrix(0.995, 0, 0, -0.995, -102.728, 1.926)"/>
+<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 261.44 -120.67 L 261.44 -14.74 " transform="matrix(0.995, 0, 0, -0.995, -102.728, 1.926)"/>
+<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 120.16 -120.67 L 261.44 -120.67 " transform="matrix(0.995, 0, 0, -0.995, -102.728, 1.926)"/>
+<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 120.16 -85.38 L 261.44 -85.38 " transform="matrix(0.995, 0, 0, -0.995, -102.728, 1.926)"/>
+<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 120.16 -50.06 L 261.44 -50.06 " transform="matrix(0.995, 0, 0, -0.995, -102.728, 1.926)"/>
+<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 120.16 -14.74 L 261.44 -14.74 " transform="matrix(0.995, 0, 0, -0.995, -102.728, 1.926)"/>
+<path fill="none" stroke-width="0.996" stroke="#1d4ed8" stroke-miterlimit="10" d="M 120.16 -120.67 L 261.44 -120.67 L 261.44 -14.74 " transform="matrix(0.995, 0, 0, -0.995, -102.728, 1.926)"/>
+<path fill="none" stroke-width="0.996" stroke="#b45309" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 120.16 -120.67 L 120.16 -14.74 L 261.44 -14.74 " transform="matrix(0.995, 0, 0, -0.995, -102.728, 1.926)"/>
+<path fill="none" stroke-width="0.996" stroke="#0d9488" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 118.41 -118.91 L 153.72 -118.91 L 153.72 -83.6 L 189.05 -83.6 L 189.05 -48.27 L 224.37 -48.27 L 224.37 -12.98 L 259.66 -12.98 " transform="matrix(0.995, 0, 0, -0.995, -102.728, 1.926)"/>
+<path fill="none" stroke-width="0.996" stroke="#86198f" stroke-dasharray="2.391 1.395 0.498 1.395" stroke-miterlimit="10" d="M 121.95 -122.46 L 121.95 -87.14 L 227.88 -87.14 L 227.88 -16.5 L 263.2 -16.5 " transform="matrix(0.995, 0, 0, -0.995, -102.728, 1.926)"/>
+<path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 120.16 -120.67 L 261.44 -14.74 " transform="matrix(0.995, 0, 0, -0.995, -102.728, 1.926)"/>
+<path fill="#1f2328" d="M 18.53 122 C 18.53 121.07 17.77 120.32 16.84 120.32 C 15.91 120.32 15.16 121.07 15.16 122 C 15.16 122.93 15.91 123.69 16.84 123.69 C 17.77 123.69 18.53 122.93 18.53 122 Z M 18.53 122 "/>
+<path fill="#1f2328" d="M 159.11 16.59 C 159.11 15.66 158.36 14.91 157.43 14.91 C 156.5 14.91 155.74 15.66 155.74 16.59 C 155.74 17.52 156.5 18.28 157.43 18.28 C 158.36 18.28 159.11 17.52 159.11 16.59 Z M 159.11 16.59 "/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-0" x="7.776" y="130.382"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-1" x="161.424" y="10.471"/>
+</g>
+</svg>

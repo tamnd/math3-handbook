@@ -2154,3 +2154,151 @@
     vi: [các không gian tiếp xúc]
   home: N2/08-inverse-implicit/06-inv-level-sets
   prerequisites: [regular-value, kernel, tangent-plane]
+# N3 Real Analysis, Chapter 1
+- id: metric
+  term:
+    en: metric
+    vi: mêtric
+  forms:
+    en: [metrics, distance function]
+    vi: [các mêtric, hàm khoảng cách]
+  home: N3/01-metric-spaces/02-ms-metric-spaces
+  prerequisites: [absolute-value, function, cartesian-product]
+  mathlib: dist
+- id: metric-space
+  term:
+    en: metric space
+    vi: không gian mêtric
+  forms:
+    en: [metric spaces]
+    vi: [các không gian mêtric]
+  home: N3/01-metric-spaces/02-ms-metric-spaces
+  prerequisites: [metric]
+  mathlib: MetricSpace
+- id: discrete-metric
+  term:
+    en: discrete metric
+    vi: mêtric rời rạc
+  home: N3/01-metric-spaces/02-ms-metric-spaces
+  prerequisites: [metric-space]
+- id: metric-subspace
+  term:
+    en: metric subspace
+    vi: không gian con mêtric
+  forms:
+    en: [metric subspaces, subspace metric, subspace]
+    vi: [các không gian con mêtric, mêtric cảm sinh]
+  home: N3/01-metric-spaces/02-ms-metric-spaces
+  prerequisites: [metric-space]
+- id: sequence-space
+  term:
+    en: sequence space
+    vi: không gian dãy
+  forms:
+    en: [sequence spaces]
+    vi: [các không gian dãy]
+  home: N3/01-metric-spaces/03-ms-function-spaces
+  prerequisites: [metric-space, sequence, absolute-convergence, supremum]
+  mathlib: lp
+- id: hamming-distance
+  term:
+    en: Hamming distance
+    vi: khoảng cách Hamming
+  home: N3/01-metric-spaces/04-ms-hamming
+  prerequisites: [metric-space]
+  mathlib: hammingDist
+- id: edit-distance
+  term:
+    en: edit distance
+    vi: khoảng cách chỉnh sửa
+  home: N3/01-metric-spaces/04-ms-hamming
+  prerequisites: [metric-space]
+- id: p-adic-absolute-value
+  term:
+    en: p-adic absolute value
+    vi: giá trị tuyệt đối p-adic
+  forms:
+    en: [p-adic valuation, p-adic distance]
+    vi: [định giá p-adic, khoảng cách p-adic]
+  home: N3/01-metric-spaces/05-ms-p-adic
+  prerequisites: [prime, rational-number, metric-space]
+  mathlib: padicNorm
+- id: ultrametric
+  term:
+    en: ultrametric
+    vi: siêu mêtric
+  forms:
+    en: [ultrametric inequality, ultrametric space, ultrametric spaces]
+    vi: [bất đẳng thức siêu mêtric, không gian siêu mêtric]
+  home: N3/01-metric-spaces/05-ms-p-adic
+  prerequisites: [metric-space]
+  mathlib: IsUltrametricDist
+- id: metric-open-ball
+  term:
+    en: open ball of a metric space
+    vi: hình cầu mở trong không gian mêtric
+  forms:
+    en: [open ball, open balls]
+    vi: [hình cầu mở]
+  home: N3/01-metric-spaces/06-ms-balls
+  prerequisites: [metric-space]
+  mathlib: Metric.ball
+- id: metric-closed-ball
+  term:
+    en: closed ball of a metric space
+    vi: hình cầu đóng trong không gian mêtric
+  forms:
+    en: [closed ball, closed balls]
+    vi: [hình cầu đóng]
+  home: N3/01-metric-spaces/06-ms-balls
+  prerequisites: [metric-space]
+  mathlib: Metric.closedBall
+- id: metric-bounded-set
+  term:
+    en: bounded set of a metric space
+    vi: tập bị chặn trong không gian mêtric
+  forms:
+    en: [bounded set, bounded sets, bounded]
+    vi: [tập bị chặn]
+  home: N3/01-metric-spaces/06-ms-balls
+  prerequisites: [metric-open-ball]
+  mathlib: Bornology.IsBounded
+- id: set-diameter
+  term:
+    en: diameter of a set
+    vi: đường kính của một tập
+  forms:
+    en: [diameter, diameters]
+    vi: [đường kính]
+  home: N3/01-metric-spaces/06-ms-balls
+  prerequisites: [metric-space, supremum]
+  mathlib: Metric.diam
+- id: distance-to-set
+  term:
+    en: distance to a set
+    vi: khoảng cách từ một điểm đến một tập
+  forms:
+    en: [distance from a point to a set]
+    vi: [khoảng cách đến một tập]
+  home: N3/01-metric-spaces/06-ms-balls
+  prerequisites: [metric-space, infimum]
+  mathlib: Metric.infDist
+- id: isometry
+  term:
+    en: isometry
+    vi: phép đẳng cự
+  forms:
+    en: [isometries, isometric embedding, isometric embeddings, isometric]
+    vi: [các phép đẳng cự, phép nhúng đẳng cự]
+  home: N3/01-metric-spaces/07-ms-isometries
+  prerequisites: [metric-space, injective]
+  mathlib: Isometry
+- id: product-metric
+  term:
+    en: product metric
+    vi: mêtric tích
+  forms:
+    en: [product metrics]
+    vi: [các mêtric tích]
+  home: N3/01-metric-spaces/07-ms-isometries
+  prerequisites: [metric-space, cartesian-product]

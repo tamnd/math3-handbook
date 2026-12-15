@@ -1,0 +1,12 @@
+key: tao2016b
+type: book
+authors: [Terence Tao]
+title: Analysis II
+edition: 3
+publisher: Springer
+series: Texts and Readings in Mathematics
+year: 2016
+isbn: 978-981-10-1804-6
+doi: 10.1007/978-981-10-1804-6
+open: false
+note: Chapter 1 treats metric spaces, Chapter 2 continuous maps on them and Chapter 3 uniform convergence, at the same level as this book.

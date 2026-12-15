@@ -1019,6 +1019,8 @@ symbols:
     local:
       - scope: N2/01-rn
         meaning: a norm of a vector of R^n named by its subscript, the max norm with \infty and the 1-norm with 1
+      - scope: N3/01-metric-spaces
+        meaning: a norm of a sequence or a function named by its subscript, the p-norm with p and the uniform norm with \infty
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -1390,6 +1392,8 @@ symbols:
     local:
       - meaning: the distance between two vertices of a graph, the length of a shortest path
         scope: D1
+      - meaning: the distance between two points of a metric space, the value of its metric; d(x, A) is the distance from a point x to a set A, the infimum of the distances d(x, a) over a in A
+        scope: N3
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -1408,10 +1412,16 @@ symbols:
     meaning: the open ball of radius r around a point a of R^n
     concept: open-ball
     volume: N2
+    local:
+      - meaning: the open ball of radius r around a point x of a metric space; B(X) is the space of the bounded real functions on a set X, with the uniform distance
+        scope: N3
   - latex: '\overline{B}(\mathbf{a}, r)'
     meaning: the closed ball of radius r around a point a of R^n
     concept: closed-ball
     volume: N2
+    local:
+      - meaning: the closed ball of radius r around a point x of a metric space
+        scope: N3
   - latex: '\operatorname{int} A'
     meaning: the interior of a set A of R^n
     concept: interior
@@ -1798,3 +1808,28 @@ symbols:
     meaning: the cyclic subspace of a vector v under T
     concept: cyclic-subspace
     volume: A2
+  # N3 Real Analysis, Chapter 1
+  - latex: '\ell^p'
+    meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
+    concept: sequence-space
+    volume: N3
+  - latex: 'd_H(u, v)'
+    meaning: the Hamming distance of two words of the same length, the number of places where they differ
+    concept: hamming-distance
+    volume: N3
+  - latex: 'd_E(s, t)'
+    meaning: the edit distance of two strings, the least number of insertions, deletions and substitutions that turn one into the other
+    concept: edit-distance
+    volume: N3
+  - latex: 'v_p(x)'
+    meaning: the p-adic valuation of a nonzero rational number x, the exponent of the prime p in x
+    concept: p-adic-absolute-value
+    volume: N3
+  - latex: '|x|_p'
+    meaning: the p-adic absolute value of a rational number x, p^{-v_p(x)} for x nonzero and 0 for x = 0
+    concept: p-adic-absolute-value
+    volume: N3
+  - latex: '\operatorname{diam} A'
+    meaning: the diameter of a set A of a metric space, the supremum of the distances between two of its points
+    concept: set-diameter
+    volume: N3

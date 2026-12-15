@@ -1,0 +1,12 @@
+key: wagner1974
+type: article
+authors: [Robert A. Wagner, Michael J. Fischer]
+title: The String-to-String Correction Problem
+journal: Journal of the ACM
+volume: 21
+number: 1
+year: 1974
+pages: 168-173
+doi: 10.1145/321796.321811
+open: false
+note: Computes the edit distance of two strings by a table of the distances between their prefixes, in time proportional to the product of the lengths.

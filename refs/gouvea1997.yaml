@@ -1,0 +1,11 @@
+key: gouvea1997
+type: book
+authors: [Fernando Q. Gouvêa]
+title: "p-adic Numbers: An Introduction"
+edition: 2
+publisher: Springer
+series: Universitext
+year: 1997
+isbn: 978-3-540-62911-5
+open: false
+note: A first course on the p-adic numbers. It starts from the p-adic absolute value, proves Ostrowski's theorem and builds the p-adic numbers as a completion.
