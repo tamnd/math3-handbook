@@ -48,7 +48,7 @@ Ben finds 20 % of 60 as $60 \div 20 = 3$. This is not right. 20 % is $\frac{20}{
 
 To find 10 % of an amount, divide it by 10. For a whole number that ends in 0, this takes away the last 0: 10 % of 450 is 45.
 
-::: example ex:pcof-tenths (Tenths of a class)
+::: example ex:pcof-tenths (Tenths of a school)
 A school has 250 children. 10 % of them play the drum and 20 % of them sing in the choir. How many children play the drum? How many sing in the choir?
 
 *Answer.* 10 % of 250 is $250 \div 10 = 25$ children. 20 % is twice that, $2 \times 25 = 50$ children. Check with fifths: $250 \div 5 = 50$.
