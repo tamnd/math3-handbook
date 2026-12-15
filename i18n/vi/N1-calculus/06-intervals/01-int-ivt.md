@@ -1,7 +1,7 @@
 ---
 title: Định lý giá trị trung gian
 source: content/N1-calculus/06-intervals/01-int-ivt.md
-source_hash: "2e1634b3"
+source_hash: "b3839a40"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Nếu $y = f(a)$ hoặc $y = f(b)$, lấy $c = a$ hoặc $c = b$. Trong trườn
 Các khoảng này lồng nhau, và vì $2^k > k$ nên độ dài của chúng trở nên nhỏ hơn mọi $\varepsilon > 0$ theo @cor:reals-one-over-n. Theo @prop:reals-nested-intervals, chúng có đúng một điểm chung $c$, và $c \in [a, b]$.
 
 Giả sử $g(c) < 0$. Theo @prop:cont-sign, có một $\delta > 0$ sao cho $g(x) < 0$ với mọi $x \in [a, b]$ thỏa mãn $|x - c| < \delta$. Lấy $k$ với $(b - a)/2^k < \delta$. Vì $c \in [a_k, b_k]$ nên $|b_k - c| < \delta$, do đó $g(b_k) < 0$, điều này sai. Giả sử $g(c) > 0$. Lập luận tương tự với $a_k$ cho $g(a_k) > 0$, điều này cũng sai. Vậy $g(c) = 0$.
+:::
+
+::: lean thm:intermediate-value
 :::
 
 Chứng minh này là một phép dựng: mỗi bước tính một giá trị của $g$ và giữ lại nửa khoảng có đổi dấu. @fig:int-bisection vẽ các bước cho $x^3 - x - 1$, và bảng dưới đây liệt kê chúng, với $m_k$ là trung điểm của $[a_k, b_k]$.

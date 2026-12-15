@@ -28,6 +28,9 @@ Now fix $a < b$ in $I$; then $f(a) \ne f(b)$. If $f(a) > f(b)$, replace $f$ by $
 Let $x < y$ in $I$. If $x \le a \le y$, this gives $f(x) \le f(a) \le f(y)$, with at least one strict inequality. If $x < y < a$, the first step applied to $x < y < a$ puts $f(y)$ between $f(x)$ and $f(a)$, and $f(x) < f(a)$, so $f(x) < f(y)$. If $a < x < y$, it puts $f(x)$ between $f(a)$ and $f(y)$, and $f(a) < f(y)$, so $f(x) < f(y)$. So $f$ is strictly increasing.
 :::
 
+::: lean prop:int-injective-monotone
+:::
+
 The inverse of a continuous strictly increasing function on an interval is again continuous. A picture explains why: the graph of the inverse is a mirror image, and a mirror image of a graph without jumps has no jumps. A jump of $f^{-1}$ would be a vertical gap in its graph, so a horizontal gap in the graph of $f$, and by @cor:int-image-interval the image of $f$ has no gaps.
 
 ::: theorem thm:continuous-inverse (Continuity of the inverse)

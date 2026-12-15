@@ -35,6 +35,9 @@ A function $f : D \to \mathbb{R}$ is not uniformly continuous on $D$ if and only
 If $f$ is not uniformly continuous, take the $\varepsilon$ of the negation, and for $\delta = 1/n$ take $x_n, y_n$ with $|x_n - y_n| < 1/n$ and $|f(x_n) - f(y_n)| \ge \varepsilon$. Conversely, given such sequences and any $\delta > 0$, some $n$ has $|x_n - y_n| < \delta$ and $|f(x_n) - f(y_n)| \ge \varepsilon$, so this $\delta$ fails.
 :::
 
+::: lean prop:int-not-uniform
+:::
+
 ::: example ex:int-not-uniform (Functions that are not uniformly continuous)
 1. $1/x$ on $(0, 1]$. Take $x_n = 1/n$ and $y_n = 1/(n + 1)$. Then $x_n - y_n \to 0$, and $|f(x_n) - f(y_n)| = 1$ for all $n$.
 2. $x^2$ on $\mathbb{R}$. Take $x_n = n + 1/n$ and $y_n = n$. Then $x_n - y_n = 1/n \to 0$, and $x_n^2 - y_n^2 = 2 + 1/n^2 \ge 2$. The graph becomes steeper and steeper, so a fixed $\delta$ fails far out.

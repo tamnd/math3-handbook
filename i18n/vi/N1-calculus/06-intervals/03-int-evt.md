@@ -1,7 +1,7 @@
 ---
 title: Định lý giá trị lớn nhất nhỏ nhất
 source: content/N1-calculus/06-intervals/03-int-evt.md
-source_hash: "77cb29d4"
+source_hash: "76c42d5f"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Cho $f$ liên tục trên $[a, b]$. Khi đó có một số $K$ với $|f(x)| \l
 
 ::: proof
 Giả sử điều ngược lại. Khi đó với mỗi $n$ có một $x_n \in [a, b]$ với $|f(x_n)| > n$. Dãy $(x_n)$ bị chặn, nên theo @thm:bolzano-weierstrass nó có một dãy con $(x_{n_k})$ có giới hạn $c$. Vì $a \le x_{n_k} \le b$ với mọi $k$, @prop:limit-preserves-le cho $a \le c \le b$. Theo @cor:cont-sequential, $f(x_{n_k}) \to f(c)$. Một dãy hội tụ thì bị chặn (@prop:convergent-bounded), nhưng $|f(x_{n_k})| > n_k \ge k$ với mọi $k$. Đây là một mâu thuẫn.
+:::
+
+::: lean lem:int-bounded
 :::
 
 Khoảng đóng chỉ tham gia vào chứng minh ở một chỗ: giới hạn $c$ vẫn nằm trong $[a, b]$, nơi $f$ liên tục. Với $1/x$ trên $(0, 1]$, các điểm $x_n = 1/(n + 1)$ có giới hạn $0$, điểm này không thuộc miền xác định.

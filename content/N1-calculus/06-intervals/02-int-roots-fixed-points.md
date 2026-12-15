@@ -16,6 +16,9 @@ $$ \left| \frac{c_{n-1}}{x} + \frac{c_{n-2}}{x^2} + \dots + \frac{c_0}{x^n} \rig
 since $|x|^j \ge |x|$ for $j \ge 1$. Then $p(x) = x^n (1 + r(x))$, where $r(x)$ is the sum on the left, and $1 + r(x) \ge \tfrac12 > 0$. So $p(M)$ has the sign of $M^n > 0$, and $p(-M)$ has the sign of $(-M)^n < 0$, because $n$ is odd. The polynomial $p$ is continuous by @prop:polynomials-continuous, and @thm:intermediate-value on $[-M, M]$ gives a root.
 :::
 
+::: lean prop:odd-degree-root
+:::
+
 For $x^3 - 10x^2 - 5$ the proof gives $S = 15$ and $M = 30$. Then $p(30) = 17995 > 0$ and $p(-30) = -36005 < 0$. The bound is generous: the root lies between 10 and 11, since $p(10) = -5$ and $p(11) = 116$.
 
 A fixed point is the second use. A map that sends an interval into itself moves most points. The question is whether some point stays where it is.

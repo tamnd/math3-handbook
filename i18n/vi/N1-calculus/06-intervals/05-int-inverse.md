@@ -1,7 +1,7 @@
 ---
 title: Hàm đơn điệu và hàm ngược của chúng
 source: content/N1-calculus/06-intervals/05-int-inverse.md
-source_hash: "e4f3080e"
+source_hash: "ab4c7e3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Trước hết, với ba điểm bất kỳ $x < y < z$ của $I$, giá trị $f
 Bây giờ cố định $a < b$ trong $I$; khi đó $f(a) \ne f(b)$. Nếu $f(a) > f(b)$, thay $f$ bởi $-f$ để có $f(a) < f(b)$. Với $x \in I$, áp dụng bước thứ nhất cho ba điểm theo đúng thứ tự của chúng, ta được: nếu $x < a$ thì $f(x) < f(a)$; nếu $a < x < b$ thì $f(a) < f(x)$; nếu $x > b$ thì $f(x) > f(b) > f(a)$. Kết hợp với $f(b) > f(a)$, điều này cho thấy: với $x \ne a$ trong $I$, $f(x) < f(a)$ khi $x < a$, và $f(x) > f(a)$ khi $x > a$.
 
 Cho $x < y$ trong $I$. Nếu $x \le a \le y$, điều trên cho $f(x) \le f(a) \le f(y)$, với ít nhất một bất đẳng thức ngặt. Nếu $x < y < a$, bước thứ nhất áp dụng cho $x < y < a$ đặt $f(y)$ nằm giữa $f(x)$ và $f(a)$, và $f(x) < f(a)$, nên $f(x) < f(y)$. Nếu $a < x < y$, nó đặt $f(x)$ nằm giữa $f(a)$ và $f(y)$, và $f(a) < f(y)$, nên $f(x) < f(y)$. Vậy $f$ tăng ngặt.
+:::
+
+::: lean prop:int-injective-monotone
 :::
 
 Hàm ngược của một hàm liên tục tăng ngặt trên một khoảng cũng liên tục. Một hình vẽ giải thích lý do: đồ thị của hàm ngược là một ảnh đối xứng, và ảnh đối xứng của một đồ thị không có bước nhảy thì cũng không có bước nhảy. Một bước nhảy của $f^{-1}$ sẽ là một khe hở theo chiều đứng trên đồ thị của nó, tức là một khe hở theo chiều ngang trên đồ thị của $f$, mà theo @cor:int-image-interval thì ảnh của $f$ không có khe hở.

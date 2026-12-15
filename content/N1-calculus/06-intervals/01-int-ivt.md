@@ -20,6 +20,9 @@ The intervals are nested, and since $2^k > k$, their lengths become smaller than
 Suppose $g(c) < 0$. By @prop:cont-sign there is a $\delta > 0$ with $g(x) < 0$ for all $x \in [a, b]$ with $|x - c| < \delta$. Take $k$ with $(b - a)/2^k < \delta$. Since $c \in [a_k, b_k]$, we get $|b_k - c| < \delta$, so $g(b_k) < 0$, which is false. Suppose $g(c) > 0$. The same argument with $a_k$ gives $g(a_k) > 0$, which is false. So $g(c) = 0$.
 :::
 
+::: lean thm:intermediate-value
+:::
+
 The proof is a construction: each step computes one value of $g$ and keeps the half with the change of sign. @fig:int-bisection draws the steps for $x^3 - x - 1$, and the table lists them, with $m_k$ the midpoint of $[a_k, b_k]$.
 
 ::: figure fig:int-bisection {fig=n1-ivt-bisection width=1}

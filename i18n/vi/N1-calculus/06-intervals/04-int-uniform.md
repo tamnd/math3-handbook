@@ -1,7 +1,7 @@
 ---
 title: Tính liên tục đều
 source: content/N1-calculus/06-intervals/04-int-uniform.md
-source_hash: "bb592714"
+source_hash: "26deb301"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ Một hàm $f : D \to \mathbb{R}$ không liên tục đều trên $D$ khi và ch
 
 ::: proof
 Nếu $f$ không liên tục đều, lấy $\varepsilon$ trong phủ định, và với $\delta = 1/n$ lấy $x_n, y_n$ với $|x_n - y_n| < 1/n$ và $|f(x_n) - f(y_n)| \ge \varepsilon$. Ngược lại, nếu có hai dãy như vậy và một $\delta > 0$ bất kỳ, thì có một $n$ với $|x_n - y_n| < \delta$ và $|f(x_n) - f(y_n)| \ge \varepsilon$, nên $\delta$ này không dùng được.
+:::
+
+::: lean prop:int-not-uniform
 :::
 
 ::: example ex:int-not-uniform (Các hàm không liên tục đều)

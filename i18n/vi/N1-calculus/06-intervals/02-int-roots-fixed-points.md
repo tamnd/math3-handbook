@@ -1,7 +1,7 @@
 ---
 title: Nghiệm và điểm bất động
 source: content/N1-calculus/06-intervals/02-int-roots-fixed-points.md
-source_hash: "89cc6513"
+source_hash: "652e6153"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $p(x) = c_n x^n + c_{n-1} x^{n-1} + \dots + c_0$ với $n$ lẻ và $c_n \ne
 Chia cho $c_n$ để có $c_n = 1$. Đặt $S = |c_0| + |c_1| + \dots + |c_{n-1}|$ và $M = \max(1, 2S)$. Với $|x| \ge M$,
 $$ \left| \frac{c_{n-1}}{x} + \frac{c_{n-2}}{x^2} + \dots + \frac{c_0}{x^n} \right| \le \frac{|c_{n-1}| + \dots + |c_0|}{|x|} = \frac{S}{|x|} \le \frac12 , $$
 vì $|x|^j \ge |x|$ khi $j \ge 1$. Khi đó $p(x) = x^n (1 + r(x))$, trong đó $r(x)$ là tổng ở vế trái, và $1 + r(x) \ge \tfrac12 > 0$. Vậy $p(M)$ cùng dấu với $M^n > 0$, và $p(-M)$ cùng dấu với $(-M)^n < 0$, vì $n$ lẻ. Đa thức $p$ liên tục theo @prop:polynomials-continuous, và @thm:intermediate-value áp dụng trên $[-M, M]$ cho một nghiệm.
+:::
+
+::: lean prop:odd-degree-root
 :::
 
 Với $x^3 - 10x^2 - 5$, chứng minh cho $S = 15$ và $M = 30$. Khi đó $p(30) = 17995 > 0$ và $p(-30) = -36005 < 0$. Chặn này còn rộng: nghiệm nằm giữa 10 và 11, vì $p(10) = -5$ và $p(11) = 116$.

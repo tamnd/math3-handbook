@@ -22,6 +22,9 @@ Let $f$ be continuous on $[a, b]$. Then there is a number $K$ with $|f(x)| \le K
 Suppose not. Then for each $n$ there is an $x_n \in [a, b]$ with $|f(x_n)| > n$. The sequence $(x_n)$ is bounded, so by @thm:bolzano-weierstrass it has a subsequence $(x_{n_k})$ with a limit $c$. Since $a \le x_{n_k} \le b$ for all $k$, @prop:limit-preserves-le gives $a \le c \le b$. By @cor:cont-sequential, $f(x_{n_k}) \to f(c)$. A convergent sequence is bounded (@prop:convergent-bounded), but $|f(x_{n_k})| > n_k \ge k$ for all $k$. This is a contradiction.
 :::
 
+::: lean lem:int-bounded
+:::
+
 The closed interval enters the proof at one point: the limit $c$ stays in $[a, b]$, where $f$ is continuous. For $1/x$ on $(0, 1]$ the points $x_n = 1/(n + 1)$ have the limit $0$, which is not in the domain.
 
 ::: theorem thm:extreme-value (Extreme value theorem)
