@@ -1,0 +1,5 @@
+title: "Why do three lines meet in one point? The centres of a triangle"
+budget: 30
+concepts: [concurrent-lines, circumcentre, circumcircle, incentre, incircle, median-of-triangle, altitude-of-triangle, orthocentre, euler-line, nine-point-circle]
+figures: [s16-ctr-opening, s16-ctr-cevians, s16-ctr-circumcentre, s16-ctr-incentre, s16-ctr-centroid, s16-ctr-orthocentre, s16-ctr-euler, s16-ctr-nine-point]
+sources: [heath1908, joyce1996iv4, joyce1996iv5, heath1897, euler1767, coxeter1967, kiselev2006, jacobs2003, hadamard2008, rusczyk2006]

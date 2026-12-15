@@ -5331,6 +5331,86 @@
   prerequisites: [circle, radius]
 
 # S16 Chapter 9
+- id: concurrent-lines
+  term:
+    en: concurrent
+    vi: đồng quy
+  forms:
+    en: [concurrent lines]
+  home: S16/09-centres-of-a-triangle/01-ctr-concurrent
+  prerequisites: [line, point]
+- id: circumcentre
+  term:
+    en: circumcentre
+    vi: tâm đường tròn ngoại tiếp
+  forms:
+    en: [circumcentres, circumcenter]
+  home: S16/09-centres-of-a-triangle/02-ctr-circumcentre
+  prerequisites: [triangle, perpendicular-bisector, concurrent-lines]
+- id: circumcircle
+  term:
+    en: circumcircle
+    vi: đường tròn ngoại tiếp
+  forms:
+    en: [circumcircles, circumscribed circle]
+  home: S16/09-centres-of-a-triangle/02-ctr-circumcentre
+  prerequisites: [circle, triangle, circumcentre]
+- id: incentre
+  term:
+    en: incentre
+    vi: tâm đường tròn nội tiếp
+  forms:
+    en: [incentres, incenter]
+  home: S16/09-centres-of-a-triangle/03-ctr-incentre
+  prerequisites: [triangle, angle-bisector, concurrent-lines]
+- id: incircle
+  term:
+    en: incircle
+    vi: đường tròn nội tiếp
+  forms:
+    en: [incircles, inscribed circle]
+  home: S16/09-centres-of-a-triangle/03-ctr-incentre
+  prerequisites: [circle, incentre, distance-to-line]
+- id: median-of-triangle
+  term:
+    en: median of a triangle
+    vi: đường trung tuyến
+  forms:
+    en: [medians of a triangle]
+  home: S16/09-centres-of-a-triangle/04-ctr-centroid
+  prerequisites: [triangle, midpoint]
+- id: altitude-of-triangle
+  term:
+    en: altitude of a triangle
+    vi: đường cao
+  forms:
+    en: [altitude, altitudes, altitudes of a triangle]
+  home: S16/09-centres-of-a-triangle/05-ctr-orthocentre
+  prerequisites: [triangle, perpendicular, foot-of-perpendicular]
+- id: orthocentre
+  term:
+    en: orthocentre
+    vi: trực tâm
+  forms:
+    en: [orthocentres, orthocenter]
+  home: S16/09-centres-of-a-triangle/05-ctr-orthocentre
+  prerequisites: [altitude-of-triangle, concurrent-lines]
+- id: euler-line
+  term:
+    en: Euler line
+    vi: đường thẳng Euler
+  forms:
+    en: [Euler lines]
+  home: S16/09-centres-of-a-triangle/06-ctr-euler-line
+  prerequisites: [circumcentre, orthocentre, median-of-triangle]
+- id: nine-point-circle
+  term:
+    en: nine-point circle
+    vi: đường tròn chín điểm
+  forms:
+    en: [nine-point circles]
+  home: S16/09-centres-of-a-triangle/06-ctr-euler-line
+  prerequisites: [circle, midpoint, altitude-of-triangle]
 
 # S16 Chapter 10
 

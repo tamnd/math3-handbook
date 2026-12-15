@@ -1,0 +1,11 @@
+key: euler1767
+type: article
+authors: [Leonhard Euler]
+title: Solutio facilis problematum quorundam geometricorum difficillimorum
+journal: Novi Commentarii academiae scientiarum Petropolitanae
+volume: 11
+year: 1767
+pages: 103-123
+url: https://scholarlycommons.pacific.edu/euler-works/325/
+open: true
+note: In Latin. Enestroem number E325. Euler computes the distances between the circumcentre, the centroid, the orthocentre and the incentre of a triangle in terms of its sides, and finds that the first three are collinear.
