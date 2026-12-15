@@ -1,5 +1,7 @@
 code: S15
 title: Đa thức và phương trình bậc hai
+description: >-
+  Hãy ném một quả bóng, đường bay của nó là một parabol. Phương trình bậc hai trả lời những câu hỏi mà phương trình bậc nhất không trả lời được: cạnh của một mảnh ruộng khi biết diện tích, điểm cao nhất của một cú ném, mức giá tốt nhất. Cuốn sách này hoàn thành giáo trình đại số đầu tiên.
 slug: polynomials-and-quadratic-equations
 level: high
 grades: [9]

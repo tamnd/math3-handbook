@@ -1,5 +1,7 @@
 code: F1
 title: Chứng minh
+description: >-
+  Mọi tập sau của Math 3.0 đều nói bằng ngôn ngữ chứng minh, và tập sách này dạy bạn đọc chứng minh từng dòng một và tự viết chứng minh của mình. Bạn cũng viết những chứng minh ngắn đầu tiên được máy tính kiểm tra, bằng Lean.
 slug: proofs
 level: undergraduate
 year: 1

@@ -1,5 +1,7 @@
 code: D1
 title: Toán rời rạc
+description: >-
+  Phần lớn các đối tượng mà máy tính xử lý là hữu hạn: danh sách, mạng, lịch biểu, mã. Tập sách này dạy bạn đếm chúng, giải các hệ thức truy hồi mà chúng sinh ra, chứng minh những định lý đầu tiên về đồ thị, cây, cặp ghép và tô màu, tính toán với xác suất hữu hạn, và cho biết một thuật toán trên chúng chạy mất bao lâu. Mọi tập sau của kệ Toán rời rạc và của kệ Xác suất và thống kê đều dùng những công cụ đó.
 slug: discrete-mathematics
 level: undergraduate
 year: 1

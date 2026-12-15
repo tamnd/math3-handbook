@@ -91,6 +91,7 @@ reviewed_by: Duc-Tam Nguyen    # empty until reviewed
 | Math (inline and display) | yes | Words inside `\text{}` go through the string table |
 | Block structure (kinds, labels, attributes, order) | yes, checked | |
 | Prose, titles, captions, goals, summaries | | yes |
+| `title` and `description` of `volume.yaml` | | yes |
 | Exercises and solutions | levels and labels | text |
 | Figures | the program and the data | the text labels, through `figs.yaml` |
 | Citations and the bibliography | keys and records | the print style follows the language (for example the order of names for Chinese and Japanese authors) |
@@ -98,6 +99,8 @@ reviewed_by: Duc-Tam Nguyen    # empty until reviewed
 | Lean boxes and the formal statements appendix | the Lean statement stays as Lean prints it | the surrounding words; the docstrings of math3-lean stay in English |
 | Fixed words of the toolchain | | `strings.yaml` |
 | Go listings | the code | comments stay in English |
+
+A translated `volume.yaml` keeps all the keys and values of English except `title`, and can add a `description`. The `description` is one paragraph of plain text in the language, on why to read the volume. It translates the paragraph "Why read it" of the volume in `docs/plan/roadmap/`, or the English `description` when there is one. The page of the volume in that language shows it, and its meta description uses it. Without it, the page has no such paragraph, because the plan is in English only, and the meta description gives only the code, the title and the state of the volume.
 
 ### Structure check
 

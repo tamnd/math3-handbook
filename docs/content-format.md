@@ -64,6 +64,8 @@ volumes: [F1, A1, A2, N1, N2, D1, P1]   # the volumes in this edition, in shelf 
 ```yaml
 code: A1
 title: Linear Algebra
+description: >-       # optional: one paragraph on why to read the volume
+  Linear algebra is the language of every later shelf ...
 slug: linear-algebra
 level: undergraduate     # one of the six levels of roadmap/levels.md
 year: 1                  # undergraduate only
@@ -75,6 +77,8 @@ chapters:
   - 02-systems
   ...
 ```
+
+`description` is optional. It is one paragraph of plain text on why to read the volume. The page of the volume on the site shows it, and its meta description uses it. Without it, the English page uses the paragraph "Why read it" of the volume in `docs/plan/roadmap/`. A translated `volume.yaml` in `i18n/<lang>/` can have its own `description` in the language of the translation, also when the English file has none. A page in another language never shows the English description.
 
 ### chapter.yaml
 

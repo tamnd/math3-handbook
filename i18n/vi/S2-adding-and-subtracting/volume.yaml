@@ -1,5 +1,7 @@
 code: S2
 title: Cộng và trừ
+description: >-
+  Bạn sẽ cộng và trừ các số lớn trên giấy, từng bước một, và kiểm tra rằng đáp số của mình đúng. Bạn cũng sẽ đo độ dài, xem đồng hồ và đếm tiền.
 slug: adding-and-subtracting
 level: elementary
 grades: [1, 2]

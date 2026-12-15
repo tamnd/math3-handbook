@@ -1,5 +1,7 @@
 code: S23
 title: Vectơ và số phức
+description: >-
+  Lực, vận tốc và các dịch chuyển trong mặt phẳng là những mũi tên cộng được với nhau. Số phức làm cho mọi phương trình đa thức đều giải được và biến một phép quay thành một phép nhân. Cả hai là những công cụ đầu tiên của vật lý và kỹ thuật.
 slug: vectors-and-complex-numbers
 level: high
 grades: [11, 12]

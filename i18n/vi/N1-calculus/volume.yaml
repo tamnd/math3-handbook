@@ -1,5 +1,7 @@
 code: N1
 title: Giải tích
+description: >-
+  Ở trường bạn dùng đạo hàm và tích phân như những quy tắc. Ở đây bạn học vì sao các quy tắc đó đúng: từ tập số thực như một trường sắp thứ tự đầy đủ, bạn chứng minh mọi định lý của giải tích một biến, và bạn học cách đọc và viết các lập luận ε và δ mà toàn bộ giải tích dùng đến.
 slug: calculus
 level: undergraduate
 year: 1

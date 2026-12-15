@@ -1,5 +1,7 @@
 code: P1
 title: Xác suất
+description: >-
+  Xác suất là toán học của sự bất định, và mọi ngành khoa học đều dùng nó. Tập sách này dạy bạn xây dựng một mô hình xác suất, tính toán với các biến ngẫu nhiên, phân phối và kỳ vọng của chúng, và chứng minh hai định luật làm cho các giá trị trung bình trở nên dự đoán được: luật số lớn và định lý giới hạn trung tâm. Nó cũng giới thiệu xích Markov và mô phỏng, để bạn có thể kiểm tra từng đáp số trên máy tính.
 slug: probability
 level: undergraduate
 year: 1

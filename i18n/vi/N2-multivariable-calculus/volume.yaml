@@ -1,5 +1,7 @@
 code: N2
 title: Giải tích nhiều biến
+description: >-
+  Thế giới có nhiều hơn một biến. Tập sách này nối giải tích với đại số tuyến tính: đạo hàm trở thành một ma trận, cực trị có điều kiện trở thành nhân tử Lagrange, và ba định lý tích phân của Green, Stokes và Gauss cho ta ngôn ngữ của vật lý và kỹ thuật.
 slug: multivariable-calculus
 level: undergraduate
 year: 1

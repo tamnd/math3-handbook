@@ -1,5 +1,7 @@
 code: S6
 title: Số thập phân và phần trăm
+description: >-
+  Chiều cao, thời gian chạy đua và giá cả trong cửa hàng dùng số thập phân. Giảm giá và điểm bài kiểm tra dùng phần trăm. Bạn sẽ tính toán với cả hai và đổi từ dạng này sang dạng kia.
 slug: decimals-and-percent
 level: elementary
 grades: [4, 5]
