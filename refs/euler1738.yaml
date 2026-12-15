@@ -1,0 +1,11 @@
+key: euler1738
+type: article
+authors: [Leonhard Euler]
+title: "Observationes de theoremate quodam Fermatiano aliisque ad numeros primos spectantibus"
+journal: Commentarii academiae scientiarum Petropolitanae
+volume: 6
+pages: 103-107
+year: 1738
+url: https://scholarlycommons.pacific.edu/euler-works/26/
+open: true
+note: Eneström number E26, in Latin, written in 1732. Euler shows that 2^32 + 1 = 4294967297 is divisible by 641, so the guess of Fermat fails.

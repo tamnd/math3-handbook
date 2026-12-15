@@ -1,0 +1,11 @@
+key: euler1772
+type: article
+authors: [Leonhard Euler]
+title: "Extrait d'un lettre de M. Euler le pere à M. Bernoulli concernant le Mémoire imprimé parmi ceux de 1771, p. 318"
+journal: Nouveaux Mémoires de l'académie royale des sciences de Berlin
+volume: 1772
+pages: 35-36
+year: 1772
+url: https://scholarlycommons.pacific.edu/euler-works/461/
+open: true
+note: Eneström number E461, in French. Euler remarks that 41 - x + xx is a prime number for every whole x from 0 to 40, and that 2^31 - 1 is prime.
