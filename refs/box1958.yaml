@@ -1,0 +1,12 @@
+key: box1958
+type: article
+authors: [George E. P. Box, Mervin E. Muller]
+title: A note on the generation of random normal deviates
+journal: The Annals of Mathematical Statistics
+volume: 29
+number: 2
+year: 1958
+pages: 610-611
+doi: 10.1214/aoms/1177706645
+open: true
+note: Two independent uniform numbers give two independent standard normal numbers through a logarithm, a square root, a cosine and a sine.

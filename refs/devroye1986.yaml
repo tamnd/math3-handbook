@@ -1,0 +1,11 @@
+key: devroye1986
+type: book
+authors: [Luc Devroye]
+title: Non-Uniform Random Variate Generation
+publisher: Springer-Verlag
+address: New York
+year: 1986
+isbn: 0-387-96305-7
+url: http://luc.devroye.org/rvbookindex.html
+open: true
+note: The standard work on the generation of random numbers with a given law, by inversion, by rejection and by transformations, with the Box and Muller method and many special laws.

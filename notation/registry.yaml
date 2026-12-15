@@ -709,6 +709,9 @@ symbols:
     meaning: "Euler's phi function: the number of k with 1 <= k <= n coprime to n"
     concept: euler-phi
     volume: F1
+    local:
+      - scope: P1
+        meaning: the standard normal density, e^(-x^2/2) divided by the square root of 2 pi
   - latex: '. \mathrel{R} .'
     meaning: a is related to b by the relation R
     concept: relation
@@ -1189,6 +1192,42 @@ symbols:
   - latex: '\operatorname{Poisson}(.)'
     meaning: the Poisson distribution with the mean lambda
     concept: poisson-distribution
+    volume: P1
+  # P1 Probability, Chapter 6
+  - latex: '\operatorname{Unif}(.)'
+    meaning: the uniform distribution on the interval from a to b
+    concept: uniform-distribution
+    volume: P1
+  - latex: '\operatorname{Exp}(.)'
+    meaning: the exponential distribution with the rate lambda
+    concept: exponential-distribution
+    volume: P1
+  - latex: '\mathcal{N}(.)'
+    meaning: the normal distribution with the mean mu and the variance sigma^2
+    concept: normal-distribution
+    volume: P1
+  - latex: '\Phi(.)'
+    meaning: the distribution function of the standard normal distribution
+    concept: standard-normal-distribution
+    volume: P1
+  - latex: '\operatorname{Gamma}(.)'
+    meaning: the gamma distribution with the shape alpha and the rate lambda
+    concept: gamma-distribution
+    volume: P1
+  - latex: '\mathrm{B}(.)'
+    meaning: the beta function, the integral of x^(alpha-1) (1-x)^(beta-1) over (0, 1)
+    volume: P1
+  - latex: '\operatorname{Beta}(.)'
+    meaning: the beta distribution with the parameters alpha and beta
+    concept: beta-distribution
+    volume: P1
+  - latex: '\chi^2(.)'
+    meaning: the chi-squared distribution with k degrees of freedom
+    concept: chi-squared-distribution
+    volume: P1
+  - latex: '\operatorname{Cauchy}(.)'
+    meaning: the Cauchy distribution with the centre x_0 and the scale gamma
+    concept: cauchy-distribution
     volume: P1
   # P1 Probability, Chapter 10
   - latex: '\xrightarrow{\mathbb{P}}'

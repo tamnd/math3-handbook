@@ -1,0 +1,12 @@
+key: pearson1900
+type: article
+authors: [Karl Pearson]
+title: "On the criterion that a given system of deviations from the probable in the case of a correlated system of variables is such that it can be reasonably supposed to have arisen from random sampling"
+journal: "The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science, Series 5"
+volume: 50
+number: 302
+year: 1900
+pages: 157-175
+doi: 10.1080/14786440009463897
+open: true
+note: The chi-squared test of fit. It finds the law of a sum of squares of independent standard normal variables, the chi-squared law, and uses it to judge observed counts against predicted counts.

@@ -1,0 +1,12 @@
+key: student1908
+type: article
+authors: [Student]
+title: The probable error of a mean
+journal: Biometrika
+volume: 6
+number: 1
+year: 1908
+pages: 1-25
+doi: 10.1093/biomet/6.1.1
+open: true
+note: William Sealy Gosset, who wrote as Student, finds the law of the mean of a small normal sample divided by its sample standard deviation, the law now called Student's t.
