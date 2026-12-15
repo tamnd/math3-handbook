@@ -3453,6 +3453,13 @@
   home: S14/07-substitution-method/01-sub-method
   prerequisites: [system-of-equations, substitution]
 
+- id: elimination-method
+  term:
+    en: elimination method
+    vi: phương pháp cộng đại số
+  home: S14/08-elimination-method/01-elm-adding
+  prerequisites: [system-of-equations, equivalent-equations]
+
 # S15 Polynomials and Quadratic Equations
 - id: power
   term:
