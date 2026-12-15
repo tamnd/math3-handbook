@@ -2,3 +2,7 @@
 stable: ổn định
 unstable: không ổn định
 saddles: yên ngựa
+'$\text{saddle}$': '$\text{yên ngựa}$'
+'$\text{node}$': '$\text{nút}$'
+'$\text{spiral}$': '$\text{tiêu điểm}$'
+'$\text{center}$': '$\text{tâm}$'

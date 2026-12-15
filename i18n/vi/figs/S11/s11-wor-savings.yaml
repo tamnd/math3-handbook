@@ -1,2 +1,4 @@
 # The labels of figs/S11/s11-wor-savings.py in Vietnamese.
 'week $w$': 'tuần $w$'
+'$\text{Ana: } 40 + 6w$': '$\text{Ana: } 40 + 6w$'
+'$\text{Ben: } 70 - 4w$': '$\text{Ben: } 70 - 4w$'
