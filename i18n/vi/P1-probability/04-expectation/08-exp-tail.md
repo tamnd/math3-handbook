@@ -1,7 +1,7 @@
 ---
 title: Công thức đuôi
 source: content/P1-probability/04-expectation/08-exp-tail.md
-source_hash: "5422d272"
+source_hash: "09ad515f"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \sum_{n=1}^{\infty} \sum_{k=n}^{\infty} p(k) = \sum_{k=1}^{\infty} \sum_{n=1}
 Phần 2. Hàm phân phối $F$ liên tục, và $F' = f$ tại mỗi điểm mà $f$ liên tục (N1, Chương 11). Trên mỗi khúc mà $f$ liên tục, đạo hàm của $-x(1 - F(x))$ là $x f(x) - (1 - F(x))$. Lấy tích phân trên các khúc của $[0, M]$. Các số hạng biên của hai khúc kề nhau triệt tiêu nhau, vì $F$ liên tục, và ta được
 $$ \int_0^M x f(x) \, dx = \int_0^M \big(1 - F(x)\big) \, dx - M \big(1 - F(M)\big) . $$
 Nếu $\mathbb{E}[X] < \infty$, thì $M (1 - F(M)) = \int_M^\infty M f(x) \, dx \le \int_M^\infty x f(x) \, dx$, và đại lượng này dần tới 0 khi $M \to \infty$. Vậy hai tích phân trên $[0, M]$ có cùng giới hạn. Nếu $\mathbb{E}[X] = \infty$, thì $\int_0^M (1 - F) \ge \int_0^M x f(x) \, dx \to \infty$, và cả hai vế đều bằng $\infty$.
+:::
+
+::: lean prop:tail-formula
 :::
 
 Công thức đúng với mọi biến ngẫu nhiên $X \ge 0$, dưới dạng $\mathbb{E}[X] = \int_0^\infty \mathbb{P}(X > x) \, dx$; chứng minh tổng quát có trong N6. @fig:exp-tail-formula cho thấy ý nghĩa của công thức. Diện tích giữa đồ thị của $F$ và đường thẳng $y = 1$ chính là kỳ vọng. Trong trường hợp rời rạc, hãy cắt diện tích này thành các cột có độ rộng 1: cột trên $[n - 1, n)$ có chiều cao $\mathbb{P}(N \ge n)$. Thay vào đó, hãy cắt nó thành các hàng: hàng tại bước nhảy của $F$ ở $k$ có chiều cao $p(k)$ và chiều dài $k$. Hai cách cộng diện tích này chính là hai vế trong chứng minh của phần 1.

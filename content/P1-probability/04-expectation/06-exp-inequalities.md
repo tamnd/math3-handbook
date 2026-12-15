@@ -15,6 +15,9 @@ $$ \mathbb{P}(X \ge a) \le \frac{\mathbb{E}[X]}{a} . $$
 Let $A = \{X \ge a\}$. At each outcome, $a \mathbf{1}_A \le X$: on $A$ the left side is $a \le X$, and off $A$ it is $0 \le X$. By monotonicity and linearity (@thm:linearity-expectation), $a \, \mathbb{P}(A) = \mathbb{E}[a \mathbf{1}_A] \le \mathbb{E}[X]$. Divide by $a$. If $\mathbb{E}[X] = \infty$, the claim holds anyway.
 :::
 
+::: lean thm:markov-inequality
+:::
+
 For a density $f$ the proof reads as follows. In $\mathbb{E}[X] = \int_0^\infty x f(x) \, dx$, the part over $[0, a)$ is at least 0. The part over $[a, \infty)$ is at least $a \int_a^\infty f(x) \, dx = a \, \mathbb{P}(X \ge a)$. @fig:exp-markov-bound compares the bound with the true tail.
 
 ::: figure fig:exp-markov-bound {fig=p1-markov-bound width=1}

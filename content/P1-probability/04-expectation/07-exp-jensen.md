@@ -19,6 +19,9 @@ Let $x < m < y$ be points of $I$; they exist because $I$ is open. By @lem:mvt-th
 For $x < m$: $s(x, m) \le c$ means $\varphi(m) - \varphi(x) \le c (m - x)$, that is, $\varphi(x) \ge \varphi(m) + c(x - m)$. For $y > m$: $s(m, y) \ge c$ means $\varphi(y) - \varphi(m) \ge c (y - m)$, the same inequality at $y$. At $x = m$ it is an equality.
 :::
 
+::: lean lem:exp-supporting-line
+:::
+
 ## The inequality
 
 ::: theorem thm:jensen (Jensen's inequality)

@@ -1,7 +1,7 @@
 ---
 title: Phương sai, độ lệch chuẩn và mômen
 source: content/P1-probability/04-expectation/05-exp-variance.md
-source_hash: "07ae9c09"
+source_hash: "f0577866"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Nói riêng, $\mathbb{E}[X]^2 \le \mathbb{E}[X^2]$, và độ lệch chuẩn c�
 Đặt $\mu = \mathbb{E}[X]$. Theo tính tuyến tính (@thm:linearity-expectation),
 $$ \mathbb{E}\big[(X - \mu)^2\big] = \mathbb{E}[X^2] - 2\mu \, \mathbb{E}[X] + \mu^2 = \mathbb{E}[X^2] - \mu^2 . $$
 Biến $aX + b$ có kỳ vọng $a\mu + b$, nên $(aX + b) - (a\mu + b) = a(X - \mu)$, và $\operatorname{Var}(aX + b) = \mathbb{E}[a^2 (X - \mu)^2] = a^2 \operatorname{Var}(X)$. Bất đẳng thức đúng vì phương sai không âm.
+:::
+
+::: lean prop:variance-formula
 :::
 
 Phép tịnh tiến một lượng $b$ dời mọi giá trị đi cùng một khoảng, nên không làm thay đổi độ phân tán. Phép co giãn với hệ số $a$ nhân mọi khoảng cách với $|a|$. Vậy nếu $\sigma_X > 0$, biến chuẩn hóa $Z = (X - \mu)/\sigma_X$ có kỳ vọng 0 và phương sai 1. Một giá trị của $Z$ cho biết $X$ cách kỳ vọng của nó bao nhiêu lần độ lệch chuẩn.

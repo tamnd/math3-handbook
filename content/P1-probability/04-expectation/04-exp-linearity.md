@@ -27,6 +27,9 @@ $$ Z^+ + X^- + Y^- = Z^- + X^+ + Y^+ . $$
 Both sides are sums of nonnegative integrable variables. Step 2 gives $\mathbb{E}[Z^+] + \mathbb{E}[X^-] + \mathbb{E}[Y^-] = \mathbb{E}[Z^-] + \mathbb{E}[X^+] + \mathbb{E}[Y^+]$, and all these numbers are finite. Rearrange: $\mathbb{E}[Z] = \mathbb{E}[X] + \mathbb{E}[Y]$. Last, if $X \le Y$, then $Y - X \ge 0$, so $\mathbb{E}[Y] - \mathbb{E}[X] = \mathbb{E}[Y - X] \ge 0$.
 :::
 
+::: lean thm:linearity-expectation
+:::
+
 By induction, $\mathbb{E}[X_1 + \cdots + X_n] = \mathbb{E}[X_1] + \cdots + \mathbb{E}[X_n]$ for integrable $X_1, \ldots, X_n$. Also $\mathbb{E}[X + c] = \mathbb{E}[X] + c$ for a constant $c$, and $|\mathbb{E}[X]| \le \mathbb{E}[|X|]$, from $-|X| \le X \le |X|$. No independence is needed: the variables can depend on each other in any manner.
 
 ::: example ex:exp-hats (A worked example: the hats)

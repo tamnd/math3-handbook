@@ -1,7 +1,7 @@
 ---
 title: Định nghĩa tổng quát
 source: content/P1-probability/04-expectation/03-exp-general.md
-source_hash: "387594c4"
+source_hash: "4b631cdd"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ $$ \mathbb{E}[\psi_n(X^+)] = \int_0^\infty \psi_n(x) f(x) \, dx . $$
 Từ $\psi_n(x) \le x$, ta được $\mathbb{E}[\psi_n(X^+)] \le \int_0^\infty x f(x) \, dx$. Từ $\psi_n(x) > x - 2^{-n}$ trên $[0, n)$, ta được
 $$ \mathbb{E}[\psi_n(X^+)] \ge \int_0^n \psi_n(x) f(x) \, dx \ge \int_0^n x f(x) \, dx - 2^{-n} . $$
 Khi $n \to \infty$, vế phải dần tới $\int_0^\infty x f(x) \, dx$, hữu hạn hoặc vô hạn. Vậy $\mathbb{E}[X^+] = \int_0^\infty x f(x) \, dx$.
+:::
+
+::: lean thm:exp-general-agrees
 :::
 
 Từ đây trở đi, $\mathbb{E}[X]$ là kỳ vọng theo @def:expectation-general. Ta tính nó bằng một tổng khi $X$ rời rạc và bằng một tích phân khi $X$ có mật độ. Với một định lý đúng cho mọi biến ngẫu nhiên, ta chứng minh trong hai trường hợp này, và ghi rõ chỗ nào chứng minh tổng quát phải chờ đến N6.

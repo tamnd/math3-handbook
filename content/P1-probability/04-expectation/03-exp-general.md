@@ -51,6 +51,9 @@ $$ \mathbb{E}[\psi_n(X^+)] \ge \int_0^n \psi_n(x) f(x) \, dx \ge \int_0^n x f(x)
 As $n \to \infty$, the right side tends to $\int_0^\infty x f(x) \, dx$, finite or infinite. So $\mathbb{E}[X^+] = \int_0^\infty x f(x) \, dx$.
 :::
 
+::: lean thm:exp-general-agrees
+:::
+
 From now on, $\mathbb{E}[X]$ means the expectation of @def:expectation-general. We compute it with a sum when $X$ is discrete and with an integral when $X$ has a density. For a theorem that holds for all random variables, we give the proof in these two cases, and we mark where the general proof waits for N6.
 
 ## Examples

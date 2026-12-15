@@ -28,6 +28,9 @@ $$ \mathbb{E}\big[(X - \mu)^2\big] = \mathbb{E}[X^2] - 2\mu \, \mathbb{E}[X] + \
 The variable $aX + b$ has the mean $a\mu + b$, so $(aX + b) - (a\mu + b) = a(X - \mu)$, and $\operatorname{Var}(aX + b) = \mathbb{E}[a^2 (X - \mu)^2] = a^2 \operatorname{Var}(X)$. The inequality holds because the variance is at least 0.
 :::
 
+::: lean prop:variance-formula
+:::
+
 A shift by $b$ moves all values, and it does not change the spread. A scale by $a$ multiplies all distances by $|a|$. So if $\sigma_X > 0$, the standardized variable $Z = (X - \mu)/\sigma_X$ has the mean 0 and the variance 1. A value of $Z$ says how many standard deviations $X$ lies from its mean.
 
 ## Examples

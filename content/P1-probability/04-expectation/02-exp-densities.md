@@ -16,6 +16,9 @@ $$ \mathbb{E}[X] = \int_{-\infty}^{\infty} x \, f_X(x) \, dx . $$
 If the integral of $|x| \, f_X(x)$ is infinite, then $X$ has no expectation.
 :::
 
+::: lean def:expectation-density
+:::
+
 The integrals are improper Riemann integrals (N1, Chapter 12). The condition on $|x| \, f_X(x)$ plays the part of absolute convergence. It says that both $\int_0^\infty x f_X(x) \, dx$ and $\int_{-\infty}^0 |x| f_X(x) \, dx$ are finite. Then $\int_{-a}^{b} x f_X(x) \, dx$ has one limit as $a$ and $b$ tend to $\infty$ in any manner, and this limit is $\mathbb{E}[X]$. For $X \ge 0$ we again write $\mathbb{E}[X] = \infty$ when the integral diverges.
 
 @fig:exp-density shows the mean of a density as a point of balance, as for the bars of @fig:exp-balance. Think of the density as a plate of metal with the thickness $f_X(x)$ at $x$. The plate balances on a support at $\mathbb{E}[X]$.

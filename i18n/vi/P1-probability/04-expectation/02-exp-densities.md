@@ -1,7 +1,7 @@
 ---
 title: Kỳ vọng của một biến ngẫu nhiên có mật độ
 source: content/P1-probability/04-expectation/02-exp-densities.md
-source_hash: "3006b88a"
+source_hash: "472182fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ \int_{-\infty}^{\infty} |x| \, f_X(x) \, dx < \infty , $$
 thì $X$ có kỳ vọng, và đó là số
 $$ \mathbb{E}[X] = \int_{-\infty}^{\infty} x \, f_X(x) \, dx . $$
 Nếu tích phân của $|x| \, f_X(x)$ bằng vô hạn thì $X$ không có kỳ vọng.
+:::
+
+::: lean def:expectation-density
 :::
 
 Các tích phân ở đây là tích phân Riemann suy rộng (N1, Chương 12). Điều kiện trên $|x| \, f_X(x)$ đóng vai trò của sự hội tụ tuyệt đối. Nó nói rằng cả $\int_0^\infty x f_X(x) \, dx$ và $\int_{-\infty}^0 |x| f_X(x) \, dx$ đều hữu hạn. Khi đó $\int_{-a}^{b} x f_X(x) \, dx$ có cùng một giới hạn khi $a$ và $b$ dần tới $\infty$ theo bất kỳ cách nào, và giới hạn đó là $\mathbb{E}[X]$. Với $X \ge 0$, ta lại viết $\mathbb{E}[X] = \infty$ khi tích phân phân kỳ.

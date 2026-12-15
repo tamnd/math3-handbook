@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức Jensen
 source: content/P1-probability/04-expectation/07-exp-jensen.md
-source_hash: "9ce0c943"
+source_hash: "efb78c13"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ \varphi(x) \ge \varphi(m) + c (x - m) \quad \text{với mọi } x \in I . $$
 Cho $x < m < y$ là các điểm của $I$; chúng tồn tại vì $I$ mở. Theo @lem:mvt-three-chords, $s(x, m) \le s(x, y) \le s(m, y)$. Vậy mỗi hệ số góc $s(x, m)$ với $x < m$ đều không lớn hơn mỗi hệ số góc $s(m, y)$ với $y > m$. Tập các hệ số góc $s(x, m)$ với $x < m$ khác rỗng và bị chặn trên, nên nó có cận trên đúng $c$, và $c \le s(m, y)$ với mọi $y > m$.
 
 Với $x < m$: $s(x, m) \le c$ có nghĩa là $\varphi(m) - \varphi(x) \le c (m - x)$, tức là $\varphi(x) \ge \varphi(m) + c(x - m)$. Với $y > m$: $s(m, y) \ge c$ có nghĩa là $\varphi(y) - \varphi(m) \ge c (y - m)$, cũng là bất đẳng thức đó tại $y$. Tại $x = m$, ta có dấu bằng.
+:::
+
+::: lean lem:exp-supporting-line
 :::
 
 ## Bất đẳng thức

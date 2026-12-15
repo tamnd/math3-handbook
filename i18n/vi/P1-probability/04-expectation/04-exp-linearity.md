@@ -1,7 +1,7 @@
 ---
 title: Tính tuyến tính và kỳ vọng của một hàm
 source: content/P1-probability/04-expectation/04-exp-linearity.md
-source_hash: "ebacd515"
+source_hash: "152baecc"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ kể cả khi một số giá trị bằng $\infty$. Đặc biệt, $0 \le X \le
 Bước 3: trường hợp tổng quát. Từ $|aX + bY| \le |a| \, |X| + |b| \, |Y|$ và Bước 2, ta có $\mathbb{E}[|aX + bY|] \le |a| \, \mathbb{E}[|X|] + |b| \, \mathbb{E}[|Y|] < \infty$, nên $aX + bY$ khả tích. Với $a = -1$: $(-X)^+ = X^-$ và $(-X)^- = X^+$, nên $\mathbb{E}[-X] = -\mathbb{E}[X]$. Với $a > 0$: $(aX)^\pm = a X^\pm$, nên $\mathbb{E}[aX] = a \, \mathbb{E}[X]$ theo Bước 2. Với tổng, viết $Z = X + Y$. Khi đó $Z^+ - Z^- = X^+ - X^- + Y^+ - Y^-$, nên
 $$ Z^+ + X^- + Y^- = Z^- + X^+ + Y^+ . $$
 Cả hai vế đều là tổng của các biến không âm khả tích. Bước 2 cho $\mathbb{E}[Z^+] + \mathbb{E}[X^-] + \mathbb{E}[Y^-] = \mathbb{E}[Z^-] + \mathbb{E}[X^+] + \mathbb{E}[Y^+]$, và mọi số này đều hữu hạn. Chuyển vế: $\mathbb{E}[Z] = \mathbb{E}[X] + \mathbb{E}[Y]$. Cuối cùng, nếu $X \le Y$ thì $Y - X \ge 0$, nên $\mathbb{E}[Y] - \mathbb{E}[X] = \mathbb{E}[Y - X] \ge 0$.
+:::
+
+::: lean thm:linearity-expectation
 :::
 
 Bằng quy nạp, $\mathbb{E}[X_1 + \cdots + X_n] = \mathbb{E}[X_1] + \cdots + \mathbb{E}[X_n]$ với các biến khả tích $X_1, \ldots, X_n$. Ngoài ra $\mathbb{E}[X + c] = \mathbb{E}[X] + c$ với một hằng số $c$, và $|\mathbb{E}[X]| \le \mathbb{E}[|X|]$, suy ra từ $-|X| \le X \le |X|$. Không cần tính độc lập: các biến có thể phụ thuộc lẫn nhau theo bất kỳ cách nào.

@@ -24,6 +24,9 @@ $$ \int_0^M x f(x) \, dx = \int_0^M \big(1 - F(x)\big) \, dx - M \big(1 - F(M)\b
 If $\mathbb{E}[X] < \infty$, then $M (1 - F(M)) = \int_M^\infty M f(x) \, dx \le \int_M^\infty x f(x) \, dx$, which tends to 0 as $M \to \infty$. So the two integrals over $[0, M]$ have the same limit. If $\mathbb{E}[X] = \infty$, then $\int_0^M (1 - F) \ge \int_0^M x f(x) \, dx \to \infty$, and both sides are $\infty$.
 :::
 
+::: lean prop:tail-formula
+:::
+
 The formula holds for each random variable $X \ge 0$, as $\mathbb{E}[X] = \int_0^\infty \mathbb{P}(X > x) \, dx$; the general proof is in N6. @fig:exp-tail-formula shows the meaning. The area between the graph of $F$ and the line $y = 1$ is the mean. In the discrete case, cut this area into columns of the width 1: the column over $[n - 1, n)$ has the height $\mathbb{P}(N \ge n)$. Cut it into rows instead: the row at the jump of $F$ at $k$ has the height $p(k)$ and the length $k$. The two ways to add up the area are the two sides of the proof of part 1.
 
 ::: figure fig:exp-tail-formula {fig=p1-tail-formula width=1}

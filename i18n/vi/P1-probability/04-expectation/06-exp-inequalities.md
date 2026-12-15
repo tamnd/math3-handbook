@@ -1,7 +1,7 @@
 ---
 title: Các bất đẳng thức Markov và Chebyshev
 source: content/P1-probability/04-expectation/06-exp-inequalities.md
-source_hash: "0e018855"
+source_hash: "0b30db36"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ \mathbb{P}(X \ge a) \le \frac{\mathbb{E}[X]}{a} . $$
 
 ::: proof
 Đặt $A = \{X \ge a\}$. Tại mỗi kết cục, $a \mathbf{1}_A \le X$: trên $A$ vế trái là $a \le X$, còn ngoài $A$ nó là $0 \le X$. Theo tính đơn điệu và tính tuyến tính (@thm:linearity-expectation), $a \, \mathbb{P}(A) = \mathbb{E}[a \mathbf{1}_A] \le \mathbb{E}[X]$. Chia cho $a$. Nếu $\mathbb{E}[X] = \infty$, khẳng định vẫn đúng.
+:::
+
+::: lean thm:markov-inequality
 :::
 
 Với một mật độ $f$, chứng minh đọc như sau. Trong $\mathbb{E}[X] = \int_0^\infty x f(x) \, dx$, phần tích phân trên $[0, a)$ không âm. Phần trên $[a, \infty)$ ít nhất bằng $a \int_a^\infty f(x) \, dx = a \, \mathbb{P}(X \ge a)$. @fig:exp-markov-bound so sánh cận này với đuôi thật.

@@ -61,6 +61,9 @@ $$ \sum_{\omega \in \Omega} |X(\omega)| \, p(\omega) = \sum_{x \in S} \sum_{\ome
 This proves the first claim. When the sum is finite, the same grouping works for the positive values and for the negative values of $X$ separately, since both sums are finite. Subtract the two results.
 :::
 
+::: lean prop:exp-outcome-sum
+:::
+
 ::: example ex:exp-two-dice (A worked example: the larger of two dice)
 Roll two fair dice, and let $M$ be the larger of the two numbers. Find $\mathbb{E}[M]$.
 

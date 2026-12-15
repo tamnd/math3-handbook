@@ -1,7 +1,7 @@
 ---
 title: Kỳ vọng của một biến ngẫu nhiên rời rạc
 source: content/P1-probability/04-expectation/01-exp-discrete.md
-source_hash: "72bc6345"
+source_hash: "9d033469"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,6 +63,9 @@ $$ \mathbb{E}[X] = \sum_{\omega \in \Omega} X(\omega) \, p(\omega) . $$
 Các giá trị của $X$ tạo thành một tập đếm được $S$, và các biến cố $\{X = x\}$ với $x \in S$ chia $\Omega$ thành các phần rời nhau. Một tổng các số hạng không âm trên một tập đếm được không thay đổi khi ta nhóm các số hạng, vì cả hai vế đều là cận trên đúng của cùng các tổng hữu hạn, như ở @sec:ps-discrete. Do đó
 $$ \sum_{\omega \in \Omega} |X(\omega)| \, p(\omega) = \sum_{x \in S} \sum_{\omega : X(\omega) = x} |x| \, p(\omega) = \sum_{x \in S} |x| \, p_X(x) . $$
 Điều này chứng minh khẳng định thứ nhất. Khi tổng hữu hạn, cách nhóm đó dùng được riêng cho các giá trị dương và riêng cho các giá trị âm của $X$, vì cả hai tổng đều hữu hạn. Trừ hai kết quả cho nhau.
+:::
+
+::: lean prop:exp-outcome-sum
 :::
 
 ::: example ex:exp-two-dice (Ví dụ mẫu: số lớn hơn của hai con xúc xắc)
