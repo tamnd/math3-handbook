@@ -6,7 +6,7 @@ To measure a length, we choose a small length, the centimetre, and count how man
 
 ## A full turn in 360 parts
 
-Take a full turn, all the way around, and cut it into 360 equal parts. One part is a **degree**. We write a small circle for it: one degree is $1^\circ$, and 50 degrees is $50^\circ$. A full turn is $360^\circ$. Look at @fig:prot-full-turn.
+Take a [[full-turn|full turn]], all the way around, and cut it into 360 equal parts. One part is a **degree**. We write a small circle for it: one degree is $1^\circ$, and 50 degrees is $50^\circ$. A full turn is $360^\circ$. Look at @fig:prot-full-turn.
 
 ::: figure fig:prot-full-turn {fig=s7-prot-full-turn width=0.95}
 (a) A full turn with a tick at each $10^\circ$ and the numbers 0, 90, 180 and 270. (b) A quarter turn is $90^\circ$, a half turn is $180^\circ$, three quarters of a turn is $270^\circ$ and a full turn is $360^\circ$.
@@ -21,7 +21,7 @@ A quarter turn is one quarter of the full turn. One quarter of 360 is $360 \div 
 | three quarters of a turn | $\frac{3}{4}$ | $270^\circ$ |
 | full turn | 1 | $360^\circ$ |
 
-Now the angles of Chapter 1 get numbers. A right angle is a quarter turn, so it is $90^\circ$. A straight angle is a half turn, so it is $180^\circ$. An acute angle is less than $90^\circ$. An obtuse angle is more than $90^\circ$ and less than $180^\circ$.
+Now the angles of Chapter 1 get numbers. A [[right-angle|right angle]] is a quarter turn, so it is $90^\circ$. A [[straight-angle|straight angle]] is a half turn, so it is $180^\circ$. An [[acute-angle|acute angle]] is less than $90^\circ$. An [[obtuse-angle|obtuse angle]] is more than $90^\circ$ and less than $180^\circ$.
 
 ::: example ex:prot-name-it (Name the angle)
 Is each angle acute, right or obtuse: $35^\circ$, $90^\circ$, $120^\circ$, $89^\circ$? The angle $35^\circ$ is less than $90^\circ$, so it is acute. $90^\circ$ is a right angle. $120^\circ$ is between $90^\circ$ and $180^\circ$, so it is obtuse. $89^\circ$ is acute, but only $1^\circ$ less than a right angle. By eye it looks like a right angle.

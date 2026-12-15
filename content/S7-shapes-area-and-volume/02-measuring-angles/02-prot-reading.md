@@ -20,7 +20,7 @@ Why two rings? An angle can open to the right or to the left. With two rings, yo
 
 To measure an angle, follow three steps.
 
-1. Put the centre mark on the vertex of the angle.
+1. Put the centre mark on the [[vertex-of-angle|vertex]] of the angle.
 2. Turn the protractor so that the base line lies on one arm.
 3. Find the 0 that lies on that arm. Follow the ring of that 0 up to the other arm, and read the number there.
 
