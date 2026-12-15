@@ -1,0 +1,9 @@
+key: huygens1657
+type: book
+authors: [Christiaan Huygens]
+title: De ratiociniis in ludo aleae
+publisher: Johannes Elsevier
+series: "In Frans van Schooten, Exercitationum mathematicarum libri quinque, Leiden"
+year: 1657
+open: true
+note: In Latin. The first printed book on probability. It computes the value of a game, which the Latin translation calls the expectation, as the fair price to play.

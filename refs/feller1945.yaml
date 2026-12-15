@@ -1,0 +1,10 @@
+key: feller1945
+type: article
+authors: [William Feller]
+title: Note on the law of large numbers and "fair" games
+journal: The Annals of Mathematical Statistics
+volume: 16
+pages: 301-304
+year: 1945
+doi: 10.1214/aoms/1177731094
+note: Shows that the total payoff of n games of St Petersburg, divided by n log2 n, tends to 1 in probability, so that a price of log2 n for each game is fair in this sense.

@@ -1,0 +1,10 @@
+key: chebyshev1867
+type: article
+authors: [Pafnuty L. Chebyshev]
+title: Des valeurs moyennes
+journal: Journal de mathématiques pures et appliquées, 2e série
+volume: 12
+pages: 177-184
+year: 1867
+open: true
+note: In French. Proves the inequality for the deviation of a sum of independent variables from its mean that now carries the name of Chebyshev, and from it a law of large numbers.

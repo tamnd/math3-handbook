@@ -1,0 +1,10 @@
+key: bernoulli1738
+type: article
+authors: [Daniel Bernoulli]
+title: Specimen theoriae novae de mensura sortis
+journal: Commentarii Academiae Scientiarum Imperialis Petropolitanae
+volume: 5
+pages: 175-192
+year: 1738
+open: true
+note: In Latin. Poses the game of St Petersburg, whose payoff has an infinite expectation, and proposes to value a game by the mean of the logarithm of the wealth. An English translation by Louise Sommer appeared as "Exposition of a new theory on the measurement of risk", Econometrica 22 (1954), 23-36, doi 10.2307/1909829.

@@ -991,3 +991,16 @@ symbols:
     meaning: 'the quantile function of X, the function u ↦ inf {x : F_X(x) ≥ u} on (0, 1)'
     concept: quantile-function
     volume: P1
+  # P1 Probability, Chapter 4
+  - latex: '\mathbb{E}[.]'
+    meaning: the expectation of the random variable X
+    concept: expectation
+    volume: P1
+  - latex: '\operatorname{Var}(.)'
+    meaning: the variance of the random variable X
+    concept: variance
+    volume: P1
+  - latex: '\sigma'
+    meaning: the standard deviation of a random variable, the square root of its variance
+    concept: standard-deviation
+    volume: P1
