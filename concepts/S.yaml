@@ -7146,14 +7146,14 @@
   term:
     en: binomial theorem
     vi: định lí nhị thức
-  home: S21/05-binomial-theorem/02-bnt-theorem
+  home: S21/05-binomial-expansion/02-bnt-theorem
   prerequisites: [binomial-coefficient-school, pascals-rule]
   mathlib: add_pow
 - id: binomial-general-term
   term:
     en: general term
     vi: số hạng tổng quát
-  home: S21/05-binomial-theorem/03-bnt-terms
+  home: S21/05-binomial-expansion/03-bnt-terms
   prerequisites: [binomial-theorem-school]
 # S21 Chapter 6
 - id: complementary-counting

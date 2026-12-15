@@ -13,7 +13,7 @@ For every whole number $n \ge 0$ and all numbers $a$ and $b$,
 $$ (a + b)^n = \sum_{k=0}^{n} \binom{n}{k} a^{n-k} b^k = a^n + \binom{n}{1} a^{n-1} b + \binom{n}{2} a^{n-2} b^2 + \dots + \binom{n}{n-1} a b^{n-1} + b^n. $$
 :::
 
-This statement is the **binomial theorem**. The sum has $n + 1$ terms. As $k$ goes from 0 to $n$, the power of $a$ goes down from $n$ to 0, the power of $b$ goes up from 0 to $n$, and in each term the two powers add up to $n$. The coefficients are row $n$ of Pascal's triangle. Here $a^0 = b^0 = 1$, also when $a$ or $b$ is 0.
+This statement is the **binomial theorem**. The sum has $n + 1$ terms. As $k$ goes from 0 to $n$, the power of $a$ goes down from $n$ to 0 and the power of $b$ goes up from 0 to $n$. In each term the two powers add up to $n$. The coefficients are row $n$ of Pascal's triangle. Here $a^0 = b^0 = 1$, also when $a$ or $b$ is 0.
 
 ::: proof
 For $n = 0$ both sides are 1. Let $n \ge 1$. By @prop:bnt-strings, the coefficient of $a^{n-k} b^k$ is the number of strings of length $n$ with exactly $k$ letters b. To make such a string, choose the $k$ places of the letters b among the $n$ places, and put the letter a in the other places. Each choice of $k$ places gives exactly one string, and different choices give different strings. So there are $\binom{n}{k}$ such strings, and the coefficient is $\binom{n}{k}$.
