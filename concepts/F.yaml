@@ -1207,6 +1207,7 @@
 - id: tactic
   term:
     en: tactic
+    vi: tactic
   forms:
     en: [tactics]
   home: F1/12-lean-proofs/04-paper-to-lean
