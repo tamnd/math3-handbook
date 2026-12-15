@@ -63,7 +63,7 @@ Now the bracket $x + 2$ is common to both groups, and we take it out:
 $$ x^2(x + 2) + 3(x + 2) = (x + 2)\left(x^2 + 3\right). $$
 
 ::: definition def:fac-grouping (Factoring by grouping)
-**Factoring by grouping** is the method that splits the terms of a polynomial into groups, takes out a common factor of each group, and then takes out a bracket that is common to all the groups.
+**Factoring by grouping** is the method that splits the terms of a polynomial into groups, and takes out a common factor of each group. Then it takes out a bracket that is common to all the groups.
 :::
 
 The method works because it is the expansion of a product read backward. For four terms, the expansion

@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-The greatest common factor of Section 1 has an old ancestor. Book VII of the Elements of Euclid, about 300 BC, finds the greatest common measure of two whole numbers: subtract the smaller number from the larger again and again, until the two numbers are equal [@heath1921v1]. This is the Euclidean algorithm, and with division in the place of repeated subtraction it is still the standard way to find the greatest common divisor of two large numbers.
+The greatest common factor of Section 1 has an old ancestor. Book VII of the Elements of Euclid, about 300 BC, finds the greatest common measure of two whole numbers: subtract the smaller number from the larger again and again, until the two numbers are equal [@heath1921v1]. This is the Euclidean algorithm. With division in the place of repeated subtraction, it is still the standard way to find the greatest common divisor of two large numbers.
 
 The factoring of polynomials needed letters for numbers, and it came only with the algebra of Viète and Harriot around 1600, which Chapter 6 describes. Before that, al-Khwarizmi and his followers solved quadratic problems with pictures of squares and rectangles [@oconnor1999a], close to the tiles of this chapter.
 

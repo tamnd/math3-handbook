@@ -111,7 +111,7 @@ Which of $x^2 + 4x + 3$, $x^2 + 4x + 4$ and $x^2 + 4x + 5$ can be laid out with 
 :::
 
 ::: exercise exr:fac-fermat {level=4 source=oconnor2002f}
-Pierre de Fermat found factors of large odd numbers with the difference of two squares. To factor an odd number $N$, try the squares $a^2$ just above $N$, one after the other, until $a^2 - N$ is a square $b^2$. Then $N = (a - b)(a + b)$.
+Pierre de Fermat found factors of large odd numbers with the difference of two squares. To factor an odd number $N$, try the squares $a^2$ above $N$, one after the other, until $a^2 - N$ is a square $b^2$. Then $N = (a - b)(a + b)$.
 
 (a) Factor $8051$ and $5959$ with this method.
 
@@ -122,7 +122,7 @@ Pierre de Fermat found factors of large odd numbers with the difference of two s
 
 ## Talk about it
 
-1. Your friend says: "Factoring is guessing, so there is no way to be sure that a trinomial does not factor." Explain to your friend why a search over the pairs with the product $c$ (or $ac$) is a proof.
+1. Your friend thinks that factoring is guessing, so nobody can be sure that a trinomial does not factor. Explain to your friend why a search over the pairs with the product $c$ (or $ac$) is a proof.
 2. Why do we take out the common factor first? Find an example in which a student who forgets this step still gets a correct product, but not a complete one.
 3. The polynomial $x^2 - 2$ does not factor with whole numbers, but it factors with surds. What does "factor" mean then? Discuss with $x^2 + 1$ too.
 4. Project: Cut tiles from paper: a few squares of side $x = 5$ cm, strips of 5 cm by 1 cm, and unit squares of 1 cm. Find all trinomials $x^2 + bx + c$ with $b \le 7$ whose tiles form a rectangle, and make a table of $b$, $c$ and the sides. What pattern do you see?
