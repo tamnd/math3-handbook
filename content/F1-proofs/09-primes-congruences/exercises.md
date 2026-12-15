@@ -54,7 +54,7 @@ theorem exists_prime_gt (n : ℕ) : ∃ p, n < p ∧ p.Prime := by
     sorry
   refine ⟨(n.factorial + 1).minFac, ?_, hp⟩
   by_contra h
-  rw [not_lt] at h
+  push_neg at h
   -- now h : (n.factorial + 1).minFac ≤ n
   sorry
 ```

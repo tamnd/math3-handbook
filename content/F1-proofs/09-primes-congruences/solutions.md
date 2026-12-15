@@ -100,7 +100,7 @@ theorem exists_prime_gt (n : ℕ) : ∃ p, n < p ∧ p.Prime := by
     Nat.minFac_prime (by have := Nat.factorial_pos n; omega)
   refine ⟨(n.factorial + 1).minFac, ?_, hp⟩
   by_contra h
-  rw [not_lt] at h
+  push_neg at h
   have h1 : (n.factorial + 1).minFac ∣ n.factorial := (hp.dvd_factorial).mpr h
   have h2 := Nat.minFac_dvd (n.factorial + 1)
   have h3 := (Nat.dvd_add_right h1).mp h2
