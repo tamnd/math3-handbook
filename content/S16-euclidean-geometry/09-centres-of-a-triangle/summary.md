@@ -19,7 +19,6 @@ title: Summary
 | a ray in the interior of an angle | @lem:ctr-crossbar | @sec:ctr-concurrent |
 | two segments from two vertices cross | @lem:ctr-cevians-cross | @sec:ctr-concurrent |
 | the perpendicular bisectors are concurrent | @thm:ctr-circumcentre | @sec:ctr-circumcentre |
-| one circle through three points | @cor:ctr-one-circle | @sec:ctr-circumcentre |
 | the circumcentre of a right triangle | @prop:ctr-right-triangle | @sec:ctr-circumcentre |
 | the angle bisectors are concurrent | @thm:ctr-incentre | @sec:ctr-incentre |
 | the medians are concurrent | @thm:ctr-centroid | @sec:ctr-centroid |

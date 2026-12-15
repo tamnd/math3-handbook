@@ -30,7 +30,7 @@ The naming step in the proof is where we use the remark of Chapter 4 (@rem:iso-f
 The point $I$ of @thm:ctr-incentre is the **incentre** of the triangle $ABC$. The circle with the centre $I$ and the radius $r = IX$ is the **incircle** of the triangle, and $r$ is the inradius.
 :::
 
-The incircle touches each side at one point, and the rest of the side lies outside it. Take the side $BC$. Its point $X$ is on the circle. For every other point $P$ of the line $BC$ we have $IP > IX$ by @thm:iso-shortest, so $P$ is outside the circle. Chapter 8 calls a line with this property a tangent to the circle. The incircle answers the question of the farmer: no larger circle fits into the triangle (@exr:ctr-largest-circle).
+The incircle touches each side at one point, and the rest of the side lies outside it. Take the side $BC$. Its point $X$ is on the circle. For every other point $P$ of the line $BC$ we have $IP > IX$ by @thm:iso-shortest, so $P$ is outside the circle. So the line $BC$ meets the incircle at exactly one point: it is a tangent to the circle (@def:cir-tangent). The incircle answers the question of the farmer: no larger circle fits into the triangle (@exr:ctr-largest-circle).
 
 ## The inradius and the area
 

@@ -16,7 +16,7 @@ The nine-point circle was found by several people. Charles Brianchon and Jean-Vi
 
 ## Where it goes
 
-Chapter 8 proves that an angle in a semicircle is a right angle, the converse of @prop:ctr-right-triangle, and it uses the inscribed angle theorem to place the circumcentre inside or outside the triangle. Chapter 10 proves from the area axioms the facts on areas that the formula $\operatorname{area} = r s$ uses. Chapter 11 proves that the constructions of this chapter with ruler and compasses work, and Chapter 12 proves the facts on the centroid and the circumcentre again with coordinates. The centroid returns in N2 as the centre of mass of a plate, computed with double integrals.
+Chapter 10 proves from the area axioms the facts on areas that the formula $\operatorname{area} = r s$ uses. Chapter 11 proves that the constructions of this chapter with ruler and compasses work, and Chapter 12 proves the facts on the centroid and the circumcentre again with coordinates. The centroid returns in N2 as the centre of mass of a plate, computed with double integrals.
 
 The four centres of this chapter are only the start. Clark Kimberling's *Encyclopedia of Triangle Centers* lists tens of thousands of points of a triangle defined in a similar way, many of them on the Euler line. The method of this chapter also has a general form, the theorem of Ceva of 1678: three segments $AD$, $BE$, $CF$ from the vertices to the opposite sides meet at one point exactly when
 $$ \frac{BD}{DC} \cdot \frac{CE}{EA} \cdot \frac{AF}{FB} = 1 . $$

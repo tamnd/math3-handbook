@@ -73,11 +73,11 @@ Let $A = (0, 0)$, $B = (8, 0)$ and $C = (2, 6)$.
 :::
 
 ::: exercise exr:ctr-collinear {level=2}
-Let $A$, $B$ and $C$ be three different points on a line $\ell$. Prove that no circle passes through all three. Use the perpendicular bisectors of $AB$ and $BC$.
+Let $A$, $B$ and $C$ be three different points on a line $\ell$. Chapter 8 shows with @cor:cir-line-twice that no circle passes through all three. Prove it again with the perpendicular bisectors of $AB$ and $BC$.
 :::
 
 ::: exercise exr:ctr-right-converse {level=2}
-In a triangle $ABC$, the circumcentre $O$ is the midpoint of $AB$. Prove that $\angle C = 90^\circ$. Use the isosceles triangles $OAC$ and $OBC$.
+In a triangle $ABC$, the circumcentre $O$ is the midpoint of $AB$. Then $\angle C = 90^\circ$ by @cor:cir-semicircle (a). Prove it again without circles: use the isosceles triangles $OAC$ and $OBC$.
 :::
 
 ::: exercise exr:ctr-six-triangles {level=2}
@@ -103,6 +103,10 @@ Let $AB = AC$ in a triangle $ABC$ that is not equilateral. Prove that the incent
 
 ::: exercise exr:ctr-student-gap {level=2}
 A student proves @thm:ctr-incentre in this way: "The bisectors of $\angle B$ and $\angle C$ meet at $I$. By @thm:iso-angle-bisector (a), $I$ is equally far from the three sides. By @thm:iso-angle-bisector (b), $I$ is on the bisector of $\angle A$." The student draws a triangle with $\angle A = 120^\circ$. What does the student have to check before using part (b) at $A$? Why can a point in the interior of an angle of $120^\circ$ be equally far from the lines of the two arms without being on the bisector? How does the proof in the text avoid the check?
+:::
+
+::: exercise exr:ctr-circumcentre-position {level=3}
+Let $O$ be the circumcentre of a triangle $ABC$, and suppose that $O$ is not on the line $AB$. Use the inscribed angle theorem (@thm:cir-inscribed) to prove: if $\angle C < 90^\circ$, then $C$ and $O$ are on the same side of the line $AB$; if $\angle C > 90^\circ$, they are on opposite sides. Deduce that the circumcentre of an acute triangle is inside it.
 :::
 
 ::: exercise exr:ctr-centroid-parallelogram {level=3}

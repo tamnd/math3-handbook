@@ -13,7 +13,7 @@ title: Solutions
 
 ::: answer chk:ctr-circumcentre
 1. The hypotenuse is $\sqrt{25 + 144} = 13$ cm, and by @prop:ctr-right-triangle the circumradius is 6.5 cm.
-2. The step from $m \parallel n$ to $AB \perp n$, which uses @cor:pll-perp-to-parallel.
+2. @prop:cir-three-points, for the step that the perpendicular bisectors $m$ of $AB$ and $n$ of $BC$ meet.
 3. We show that the point $O$ of $m$ and $n$ lies on the third bisector. Then the third bisector passes through $O$, and so it meets $m$ and $n$ there.
 4. $PA = PC$, because both are radii. By @thm:iso-perp-bisector, $P$ lies on the perpendicular bisector of $AC$.
 :::
@@ -128,6 +128,12 @@ By @ex:ctr-isosceles-centres, the four centres lie on the line $AD$, where $D$ i
 
 ::: solution exr:ctr-student-gap
 Part (b) needs the feet of $I$ on the lines $AB$ and $AC$ to lie on the rays $AB$ and $AC$ and to differ from $A$. For an obtuse angle this can fail. @rem:iso-feet describes a point in the interior near one arm whose foot on the other line falls on the opposite ray; it is equally far from the two lines but not on the bisector. The text names the vertices so that $\angle A$ is acute, and uses part (b) only at that vertex. At the other two vertices it uses part (a), which has no such condition.
+:::
+
+::: solution exr:ctr-circumcentre-position
+The angle $\angle AOB$ is an angle of the triangle $OAB$, so $\angle AOB < 180^\circ$. The points $C$ and $O$ are not on the line $AB$, so they are on the same side of it or on opposite sides. If they are on the same side, then $\angle C = \tfrac{1}{2} \angle AOB < 90^\circ$ by @thm:cir-inscribed (a). If they are on opposite sides, then $\angle C = 180^\circ - \tfrac{1}{2} \angle AOB > 90^\circ$ by @thm:cir-inscribed (b). So $\angle C < 90^\circ$ excludes the second case, and $\angle C > 90^\circ$ excludes the first.
+
+Now let the triangle be acute. If $O$ were on the line $AB$, it would be on $AB$ and on the perpendicular bisector of $AB$, so it would be the midpoint of $AB$. Then $AB$ would be a diameter of the circumcircle, and $\angle C = 90^\circ$ by @cor:cir-semicircle (a), which is false. So $O$ is not on the line $AB$, and by the first part, $O$ is on the same side of $AB$ as $C$. In the same way, $O$ is on the same side of $BC$ as $A$ and on the same side of $CA$ as $B$. So $O$ is inside the triangle.
 :::
 
 ::: solution exr:ctr-centroid-parallelogram
