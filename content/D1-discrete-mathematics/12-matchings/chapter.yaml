@@ -2,4 +2,4 @@ title: Matchings
 budget: 24
 concepts: [matching, perfect-matching, vertex-cover, augmenting-path, stable-matching]
 figures: [d1-matching, d1-hall-violator, d1-konig-cover, d1-augmenting-path, d1-gale-shapley-rounds, d1-stable-blocking, d1-tutte-odd, d1-latin-rectangle]
-sources: [west2001, bondy2008, diestel2017, lovasz2003, konig1916, konig1931, hall1935, berge1957, gale1962, tutte1947, edmonds1965, hopcroft1973, petersen1891, birkhoff1946, gusfield1989]
+sources: [west2001, bondy2008, diestel2017, lovasz2003, konig1916, konig1931, hall1935, berge1957, gale1962, tutte1947, edmonds1965, hopcroft1973, petersen1891, birkhoff1946, gusfield1989, halmos1950, egervary1931, roth1984, nobel2012, hall1948, schrijver2005]

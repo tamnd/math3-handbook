@@ -1,0 +1,12 @@
+key: hall1948
+type: article
+authors: [Marshall Hall Jr.]
+title: Distinct representatives of subsets
+journal: Bulletin of the American Mathematical Society
+volume: 54
+number: 10
+year: 1948
+pages: 922-926
+doi: 10.1090/S0002-9904-1948-09098-X
+open: true
+note: Proves that a family of sets with distinct representatives, in which each set has at least r elements, has at least r! systems of distinct representatives when r is at most the number of sets.

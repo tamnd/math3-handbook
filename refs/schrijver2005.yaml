@@ -1,0 +1,12 @@
+key: schrijver2005
+type: inproceedings
+authors: [Alexander Schrijver]
+title: On the history of combinatorial optimization (till 1960)
+venue: "Handbook of Discrete Optimization (Handbooks in Operations Research and Management Science 12)"
+publisher: Elsevier
+year: 2005
+pages: 1-68
+doi: 10.1016/S0927-0507(05)12001-5
+url: https://homepages.cwi.nl/~lex/files/histco.pdf
+open: true
+note: A history with quotations from the sources, of matchings and the assignment problem (Frobenius, Kőnig, Egerváry), shortest paths (Moore) and minimum spanning trees (Borůvka, Jarník, Kruskal, Prim).

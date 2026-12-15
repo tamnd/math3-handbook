@@ -1,0 +1,12 @@
+key: choudum1986
+type: article
+authors: [S. A. Choudum]
+title: A simple proof of the Erdős-Gallai theorem on graph sequences
+journal: Bulletin of the Australian Mathematical Society
+volume: 33
+number: 1
+year: 1986
+pages: 67-70
+doi: 10.1017/S0004972700002872
+open: false
+note: Proves that the inequalities of Erdős and Gallai are sufficient by induction on the sum, with a step that lowers two entries of the list by 1, the proof in the solution to the exercise of Chapter 9.

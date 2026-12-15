@@ -137,8 +137,18 @@ If an $r$-regular graph on $n$ vertices exists, then $nr = 2m$ by @thm:handshake
 3. For $n = 4$ the 11 graphs of @exr:graph-unlabelled-four have the 11 different degree sequences $(0,0,0,0)$, $(1,1,0,0)$, $(1,1,1,1)$, $(2,1,1,0)$, $(2,2,2,0)$, $(3,1,1,1)$, $(2,2,1,1)$, $(2,2,2,2)$, $(3,2,2,1)$, $(3,3,2,2)$ and $(3,3,3,3)$.
 :::
 
-::: hint exr:graph-erdos-gallai
+::: solution exr:graph-erdos-gallai
 1. Let $S$ be the first $k$ vertices. The left side counts the ends of edges in $S$. An edge inside $S$ gives 2 ends, and there are at most $\binom{k}{2}$ of them, which gives at most $k(k - 1)$. A vertex $i > k$ has at most $\min(d_i, k)$ edges into $S$.
 2. For $(3, 3, 3, 3)$ the four inequalities read $3 \le 3$, $6 \le 6$, $9 \le 9$ and $12 \le 12$. For $(4, 4, 4, 1, 1)$ at $k = 2$ the left side is $8$ and the right side is $2 + 2 + 1 + 1 = 6$, so the condition fails at $k = 2$.
-3. Use induction on $\sum d_i$. Remove $d_1$ and subtract 1 from the next $d_1$ entries, as in @thm:graph-havel-hakimi. Check each inequality for the new list by comparing it with the old inequalities for $k$ and $k + 1$.
+3. Write $L(k)$ and $R(k)$ for the two sides. We use induction on $\sum d_i$. Entries 0 at the end change no inequality for a smaller $k$, so we remove them and add isolated vertices at the end. If no entry is left, the empty graph works. So let $d_n \ge 1$. The inequality for $k = 1$ gives $d_1 \le n - 1$, so $n \ge 2$.
+
+Let $t$ be the largest index with $t \le n - 1$ and $d_t = d_1$. Let $d'$ be $d$ with $d_t$ and $d_n$ lowered by 1. Then $d'_1 \ge \dots \ge d'_n$ still holds, and $d'$ has an even sum. We show that $d'$ satisfies the condition. Note that $\min(d - 1, k) = \min(d, k) - 1$ if $d \le k$, and $\min(d - 1, k) = \min(d, k)$ if $d > k$.
+
+If $k \ge t$, then $L'(k) \le L(k) - 1$ and $R'(k) \ge R(k) - 1$, since only the entry $n$ can change the sum. If $k = n$, then $L'(n) = L(n) - 2$ and $R'(n) = R(n)$.
+
+If $k < t$, then $L'(k) = L(k) = k d_1$. If $d_1 \le k - 1$, then $L'(k) \le k(k - 1)$, and the sum in $R'(k)$ is not negative. If $d_1 = k$, all entries are at most $k$, and $R'(k) = k(k - 1) + \sum_{i > k} d_i - 2$. We need $\sum_{i > k} d_i \ge k + 2$. If $t \ge k + 2$, then $d_{k+1} = d_{k+2} = k$ and $d_n \ge 1$ give $2k + 1$. If $t = k + 1$, then $d_{k+1} = k$, and the entries after $t$ give at least 2: there are two of them, or there is one, $d_n$, and it is even because the sum $(k + 1)k + d_n$ is even.
+
+If $k < t$ and $d_1 > k$, the entry $t$ keeps $\min(d_t - 1, k) = k$, and $R'(k) \ge R(k) - 1$. A failure needs $L(k) = R(k)$, that is $k(d_1 - t + 1) = \sum_{i > t} \min(d_i, k)$. The inequality for $k + 1 \le t$ gives $(k + 1)(d_1 - t + 1) \le \sum_{i > t} \min(d_i, k + 1)$. Let $m$ be the number of $i > t$ with $d_i \ge k + 1$. Subtracting gives $d_1 - t + 1 \le m$. Those $m$ entries give $k m$ to the sum, so $m = d_1 - t + 1$, and the other entries $i > t$ give 0. But a failure also needs $d_n \le k$, and then $d_n$ gives $d_n \ge 1$ to the sum, a contradiction.
+
+By induction a graph $G'$ on $v_1, \dots, v_n$ has the degrees $d'$. If $v_t v_n$ is not an edge, add it. If it is an edge, $\deg v_t = d_t - 1 \le n - 2$, so some $v_r \ne v_t$ is not adjacent to $v_t$, and $r \ne n$. Then $\deg v_r = d_r \ge d_n > \deg v_n$, and $v_t$ is a neighbour of $v_n$ but not of $v_r$. So $v_r$ has at least two neighbours that are not neighbours of $v_n$, and one of them, $w$, is not $v_n$. Remove $v_r w$ and add $v_r v_t$ and $w v_n$. The degrees of $v_r$ and $w$ stay the same, and those of $v_t$ and $v_n$ go up by 1.
 :::

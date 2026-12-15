@@ -1,0 +1,12 @@
+key: lee1961
+type: article
+authors: [C. Y. Lee]
+title: An algorithm for path connections and its applications
+journal: IRE Transactions on Electronic Computers
+volume: EC-10
+number: 3
+year: 1961
+pages: 346-365
+doi: 10.1109/TEC.1961.5219222
+open: false
+note: Routes wires between points on a grid by a search that spreads out in layers of growing distance from the start, the breadth-first search of Chapter 10.

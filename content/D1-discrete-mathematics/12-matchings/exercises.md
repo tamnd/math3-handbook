@@ -39,7 +39,7 @@ Run the algorithm with $a$, $b$, $c$, $d$ as proposers, and count the proposals.
 ::: exercise exr:match-latin-square {level=2}
 1. Show that each $r \times n$ Latin rectangle with $r < n$ can be extended to an $n \times n$ Latin square, one row at a time.
 2. Extend the rectangle of @fig:latin-rectangle with its new row to a $5 \times 5$ Latin square.
-3. Show that there are at least $n! \, (n-1)! \cdots 2! \, 1!$ Latin squares of size $n$. You may use without proof a theorem of Marshall Hall from 1948: a $k$-regular bipartite graph has at least $k!$ perfect matchings.
+3. Show that there are at least $n! \, (n-1)! \cdots 2! \, 1!$ Latin squares of size $n$. You may use without proof that a $k$-regular bipartite graph has at least $k!$ perfect matchings, which follows from a theorem of Marshall Hall from 1948 [@hall1948].
 :::
 
 ::: exercise exr:match-greedy-half {level=2}

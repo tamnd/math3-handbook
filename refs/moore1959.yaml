@@ -1,0 +1,10 @@
+key: moore1959
+type: inproceedings
+authors: [Edward F. Moore]
+title: The shortest path through a maze
+venue: Proceedings of an International Symposium on the Theory of Switching, Part II (Annals of the Computation Laboratory of Harvard University 30)
+publisher: Harvard University Press
+year: 1959
+pages: 285-292
+open: false
+note: A talk from April 1957. Finds a path with the fewest edges between two vertices by labelling the vertices in layers of growing distance, which is breadth-first search.

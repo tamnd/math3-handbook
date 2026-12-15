@@ -1,0 +1,11 @@
+key: tarry1895
+type: article
+authors: [Gaston Tarry]
+title: Le problème des labyrinthes
+journal: Nouvelles Annales de Mathématiques, 3e série
+volume: 14
+year: 1895
+pages: 187-190
+url: http://www.numdam.org/item/NAM_1895_3_14__187_1/
+open: true
+note: In French. Gives a rule for walking through a maze that passes along each corridor once in each direction and returns to the start. Depth-first search follows a special case of the rule.

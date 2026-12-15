@@ -1,0 +1,11 @@
+key: kirkman1856
+type: article
+authors: [Thomas P. Kirkman]
+title: On the representation of polyedra
+journal: Philosophical Transactions of the Royal Society of London
+volume: 146
+year: 1856
+pages: 413-418
+doi: 10.1098/rstl.1856.0019
+open: false
+note: Read in December 1855. Asks for closed polygons of edges that pass once through each vertex of a polyhedron, the cycles that are now called Hamiltonian.

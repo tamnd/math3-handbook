@@ -1,0 +1,11 @@
+key: egervary1931
+type: article
+authors: [Jenő Egerváry]
+title: Matrixok kombinatorius tulajdonságairól
+journal: Matematikai és Fizikai Lapok
+volume: 38
+year: 1931
+pages: 16-28
+url: https://real-j.mtak.hu/7307/
+open: true
+note: In Hungarian, with a summary in German. Extends Kőnig's theorem on matchings and covers to tables with weights. Kuhn built the Hungarian method of 1955 on this paper and on Kőnig's.

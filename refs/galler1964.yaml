@@ -1,0 +1,12 @@
+key: galler1964
+type: article
+authors: [Bernard A. Galler, Michael J. Fischer]
+title: An improved equivalence algorithm
+journal: Communications of the ACM
+volume: 7
+number: 5
+year: 1964
+pages: 301-303
+doi: 10.1145/364099.364331
+open: false
+note: Keeps the classes of an equivalence relation as a forest with one root for each class, and joins two classes by a pointer from one root to the other, the union-find structure of Chapter 11.

@@ -4,7 +4,7 @@ title: Kőnig's theorem
 
 ## Matchings and covers in bipartite graphs
 
-In @sec:matchings-covers we saw that $\nu(G) \le \beta(G)$ for every graph, and that the two numbers differ for odd cycles. For bipartite graphs they agree. Kőnig proved this in 1931 [@konig1931], and Egerváry gave a form with weights in the same year.
+In @sec:matchings-covers we saw that $\nu(G) \le \beta(G)$ for every graph, and that the two numbers differ for odd cycles. For bipartite graphs they agree. Kőnig proved this in 1931 [@konig1931], and Egerváry gave a form with weights in the same year [@egervary1931].
 
 ::: theorem thm:konig (Kőnig's theorem)
 In a bipartite graph $G$ the largest size of a matching equals the smallest size of a vertex cover: $\nu(G) = \beta(G)$.

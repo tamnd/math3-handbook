@@ -1,0 +1,11 @@
+key: borchardt1860
+type: article
+authors: [Carl Wilhelm Borchardt]
+title: Ueber eine der Interpolation entsprechende Darstellung der Eliminations-Resultante
+journal: Journal für die reine und angewandte Mathematik
+volume: 57
+year: 1860
+pages: 111-121
+doi: 10.1515/crll.1860.57.111
+open: false
+note: In German. Computes a determinant as a sum over trees, and finds by this the number n^(n-2) of trees on n labelled vertices. Cayley refers to this paper in his note of 1889.

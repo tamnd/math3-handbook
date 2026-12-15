@@ -8,7 +8,7 @@ Graph theory starts with Euler's paper on the bridges of Königsberg, which he p
 
 The word "graph" comes from chemistry. In 1878 Sylvester compared the formulas of chemists, which draw atoms as letters and bonds as lines, with the invariants of algebra, and he called such a drawing a graph [@sylvester1878]. The Petersen graph appears in a paper of Kempe of 1886. Petersen used it in 1898 as an example of a cubic graph with no partition of its edges into three perfect matchings, which Chapter 12 explains. The first book on graphs was written by Kőnig in 1936.
 
-The test of @thm:graph-havel-hakimi was found twice: by Havel in 1955 [@havel1955] and by Hakimi in 1962 [@hakimi1962]. Erdős and Gallai gave the inequalities of @exr:graph-erdos-gallai in 1960. Many short proofs of their theorem are known, and one of them uses the step of Havel and Hakimi, as the hint to the exercise does.
+The test of @thm:graph-havel-hakimi was found twice: by Havel in 1955 [@havel1955] and by Hakimi in 1962 [@hakimi1962]. Erdős and Gallai gave the inequalities of @exr:graph-erdos-gallai in 1960. Many short proofs of their theorem are known. The solution to the exercise follows the proof of Choudum from 1986 [@choudum1986].
 
 Graph isomorphism is one of the few natural problems in the class NP that are not known to be in P and not known to be NP-complete. Babai's algorithm of 2016 [@babai2016] runs in quasipolynomial time.
 

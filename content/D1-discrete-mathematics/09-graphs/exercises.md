@@ -115,5 +115,5 @@ $$ \sum_{i=1}^{k} d_i \le k(k-1) + \sum_{i=k+1}^{n} \min(d_i, k) . $$
 
 1. Show that the condition is necessary. (Hint: count the ends of the edges at the first $k$ vertices; an edge inside the set gives 2, and an edge to a vertex $i > k$ gives 1.)
 2. Show that the condition holds for $(3, 3, 3, 3)$ and fails for $(4, 4, 4, 1, 1)$, and find the first $k$ at which it fails.
-3. Prove that the condition is sufficient. (Hint: use induction on the sum, and show that the list of @thm:graph-havel-hakimi satisfies the condition again.)
+3. Prove that the condition is sufficient. (Hint: use induction on the sum. Subtract 1 from $d_n$ and from the last entry before $d_n$ that equals $d_1$, and show that the new list satisfies the condition again [@choudum1986].)
 :::

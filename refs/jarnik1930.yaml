@@ -1,0 +1,12 @@
+key: jarnik1930
+type: article
+authors: [Vojtěch Jarník]
+title: "O jistém problému minimálním (Z dopisu panu O. Borůvkovi)"
+journal: Práce Moravské Přírodovědecké Společnosti
+volume: 6
+number: 4
+year: 1930
+pages: 57-63
+url: https://dml.cz/handle/10338.dmlcz/500726
+open: true
+note: In Czech, with a summary in German. Written as a letter to Borůvka, dated February 1929. Gives the algorithm for a minimum spanning tree that grows one tree from a vertex, which Prim found again in 1957.

@@ -82,7 +82,7 @@ The order in which free proposers propose does not change the result. In fact ea
 The proof uses two sides. When one set of people must be split into pairs, a stable matching may fail to exist. Let $a$, $b$, $c$, $d$ be four people with the lists $a\colon b, c, d$ and $b\colon c, a, d$ and $c\colon a, b, d$, and let $d$ have any list. The partner of $d$ is one of $a$, $b$, $c$, say $c$. Then $c$ prefers $b$ to $d$, and $b$ prefers $c$ to its partner $a$. The other two cases are the same up to a cyclic change of names. This is the [stable roommates problem]{.idx}.
 :::
 
-Hospitals and doctors use this method. Roth showed in 1984 that the matching of young doctors with hospitals in the United States, in use since the early 1950s, was this algorithm with the hospitals as proposers. Roth and Shapley received the Nobel Memorial Prize in Economic Sciences in 2012 for this theory and its use.
+Hospitals and doctors use this method. Roth showed in 1984 that the method used since 1952 to match young doctors with hospitals in the United States gives the same matching as this algorithm with the hospitals as proposers [@roth1984]. Roth and Shapley received the Nobel Memorial Prize in Economic Sciences in 2012 for this theory and its use [@nobel2012].
 
 ::: check chk:match-stable
 1. Find all blocking pairs of the matching $\{A1, B2, C3\}$ for the lists of @fig:stable-blocking.

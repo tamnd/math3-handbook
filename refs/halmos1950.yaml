@@ -1,0 +1,12 @@
+key: halmos1950
+type: article
+authors: [Paul R. Halmos, Herbert E. Vaughan]
+title: The marriage problem
+journal: American Journal of Mathematics
+volume: 72
+number: 1
+year: 1950
+pages: 214-215
+doi: 10.2307/2372148
+open: false
+note: A two-page proof of Hall's theorem by induction, with one case for a set of k vertices that has exactly k neighbours. Tells the theorem as a problem of marriages.

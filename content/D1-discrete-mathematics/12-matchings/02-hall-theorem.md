@@ -12,7 +12,7 @@ This is [Hall's condition]{.idx}. In @fig:hall-violator it fails: three vertices
 The graph of @fig:matching. The set $S = \{x_2, x_4, x_5\}$ has the neighbourhood $N(S) = \{y_1, y_3\}$, with only two elements. Any matching leaves one vertex of $S$ free.
 :::
 
-Hall proved in 1935 that the condition is also sufficient [@hall1935]. The proof below, by induction, is due to Halmos and Vaughan.
+Hall proved in 1935 that the condition is also sufficient [@hall1935]. The proof below, by induction, is the one that Halmos and Vaughan published in 1950 [@halmos1950].
 
 ::: theorem thm:hall (Hall's theorem)
 A bipartite graph with the sides $X$ and $Y$ has a matching that covers $X$ if and only if $\lvert N(S) \rvert \ge \lvert S \rvert$ for every $S \subseteq X$.

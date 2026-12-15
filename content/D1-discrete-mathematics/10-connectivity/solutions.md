@@ -117,9 +117,9 @@ For a split of the vertices into two sides, count the edges between the sides. A
 3. In Königsberg all four degrees are odd, so `Trail` returns `nil`. A new bridge between $C$ and $D$ leaves $A$ and $B$ odd, and `Trail` returns a trail from one to the other.
 :::
 
-::: hint exr:conn-ore-closure
-1. In a counterexample with as many edges as possible, take two vertices $u$, $v$ that are not adjacent. $G + uv$ has a Hamiltonian cycle, which must use $uv$, so $G$ has a Hamiltonian path $(u = v_1, \dots, v_n = v)$. The sets of the proof of @thm:dirac have sizes $\deg u$ and $\deg v$ with a sum of at least $n$ in a set of $n - 1$ elements.
-2. The same argument, with the given cycle of $G + uv$ in place of the counterexample.
-3. Apply part 2 once for each added edge, from the last one back to the first.
-4. Try the cycle $C_5$ with one chord.
+::: solution exr:conn-ore-closure
+1. Suppose that $G$ satisfies the condition and is not Hamiltonian. Add edges between vertices that are not adjacent as long as the graph stays not Hamiltonian. Degrees only go up, so the condition still holds. The result $H$ is not $K_n$, because $K_n$ is Hamiltonian for $n \ge 3$. Take $u$ and $v$ that are not adjacent in $H$. The graph $H + uv$ has a Hamiltonian cycle, and the cycle uses $uv$, so $H$ has a Hamiltonian path $(u = v_1, v_2, \dots, v_n = v)$. Let $A$ be the set of $i \in \{1, \dots, n - 1\}$ with $v_1 v_{i+1} \in E(H)$, and $B$ the set of $i$ with $v_i v_n \in E(H)$, as in the proof of @thm:dirac. Then $\lvert A \rvert + \lvert B \rvert = \deg u + \deg v \ge n$, in a set of $n - 1$ elements, so some $i$ is in both. The cycle $(v_1, \dots, v_i, v_n, v_{n-1}, \dots, v_{i+1}, v_1)$ of @fig:dirac-rotation is a Hamiltonian cycle of $H$, a contradiction.
+2. Take a Hamiltonian cycle of $G + uv$. If it does not use $uv$, it is a Hamiltonian cycle of $G$. If it uses $uv$, then $G$ has a Hamiltonian path from $u$ to $v$, and the count of part 1 with $\deg u + \deg v \ge n$ gives a Hamiltonian cycle of $G$.
+3. Let $G = G_0, G_1, \dots, G_m$ be the graphs of the process, where $G_{j+1} = G_j + u_j v_j$ and $\deg u_j + \deg v_j \ge n$ in $G_j$. The last graph $G_m$ is complete, so it is Hamiltonian. If $G_{j+1}$ is Hamiltonian, then part 2, applied to $G_j$ and the edge $u_j v_j$, shows that $G_j$ is Hamiltonian. Going back from $j = m - 1$ to $j = 0$ shows that $G$ is Hamiltonian.
+4. Take the cycle $(1, 2, 3, 4, 5, 1)$ with the chord $13$. The vertices 2 and 4 are not adjacent and $\deg 2 + \deg 4 = 4 < 5$, so Ore's theorem does not apply. The closure adds $14$ (degrees $3 + 2$), then $35$ (degrees $3 + 2$), then $24$ (degrees $2 + 3$), then $25$ (degrees $3 + 3$). The result is $K_5$, so part 3 applies.
 :::
