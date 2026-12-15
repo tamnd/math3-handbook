@@ -1,0 +1,9 @@
+title: "Một chữ cái thay cho một số"
+budget: 14
+concepts: [general-rule]
+figures: [s8-ltr-opening, s8-ltr-words, s8-ltr-swap, s8-ltr-order, s8-ltr-cups, s8-ltr-legs, s8-ltr-back, s8-ltr-practice]
+sources: [vandewalle2019, wu2011, oconnor2000a, cajori1928]
+source: content/S8-patterns-rules-and-data/03-a-letter-for-a-number/chapter.yaml
+source_hash: "a9b579a8"
+translator: agent
+reviewed_by: ""
