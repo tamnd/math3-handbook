@@ -1,0 +1,5 @@
+# The labels of figs/F4/f4-typ-nat-tree.py in Vietnamese.
+'\texttt{succ}': '\texttt{succ}'
+'\texttt{zero}': '\texttt{zero}'
+'\texttt{3\ =\ Nat.succ\ (Nat.succ\ (Nat.succ\ Nat.zero))}': '\texttt{3\ =\ Nat.succ\ (Nat.succ\ (Nat.succ\ Nat.zero))}'
+'the number of each subtree on its right': 'số của mỗi cây con ở bên phải nó'

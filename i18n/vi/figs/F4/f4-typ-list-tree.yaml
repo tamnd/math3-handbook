@@ -1,0 +1,5 @@
+# The labels of figs/F4/f4-typ-list-tree.py in Vietnamese.
+'\texttt{cons}': '\texttt{cons}'
+'\texttt{nil}': '\texttt{nil}'
+'\texttt{=\ List.cons\ 1\ (List.cons\ 2}': '\texttt{=\ List.cons\ 1\ (List.cons\ 2}'
+'\texttt{\ \ \ \ (List.cons\ 3\ List.nil))}': '\texttt{\ \ \ \ (List.cons\ 3\ List.nil))}'

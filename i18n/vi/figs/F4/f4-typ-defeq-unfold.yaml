@@ -1,0 +1,6 @@
+# The labels of figs/F4/f4-typ-defeq-unfold.py in Vietnamese.
+'\texttt{succ\ (2\ +\ 1)}': '\texttt{succ\ (2\ +\ 1)}'
+'\texttt{m\ +\ succ\ n\ =\ succ\ (m\ +\ n)}': '\texttt{m\ +\ succ\ n\ =\ succ\ (m\ +\ n)}'
+'\texttt{succ\ (succ\ (2\ +\ 0))}': '\texttt{succ\ (succ\ (2\ +\ 0))}'
+'\texttt{succ\ (succ\ 2)}': '\texttt{succ\ (succ\ 2)}'
+'the numeral 4 is succ (succ 2)': 'chữ số 4 là succ (succ 2)'

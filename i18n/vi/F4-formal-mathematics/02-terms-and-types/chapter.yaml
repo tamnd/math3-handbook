@@ -1,0 +1,9 @@
+title: Hạng thức, kiểu và mệnh đề
+budget: 36
+concepts: [typed-term, function-type, lambda-abstraction, dependent-function-type, dependent-type-theory, universe-of-types, proposition-type, propositions-as-types, proof-irrelevance, inductive-type, constructor, recursor, structural-recursion, definitional-equality]
+figures: [f4-typ-opening, f4-typ-function-arrow, f4-typ-dependent, f4-typ-universe-ladder, f4-typ-connectives-table, f4-typ-nat-tree, f4-typ-list-tree, f4-typ-or-cases, f4-typ-recursor-flow, f4-typ-defeq-unfold]
+sources: [russell1908, church1940, curry1934, howard1980, debruijn1970, martinlof1975, martinlof1984, girard1972, coquand1988, coquand1990, hurkens1995, demoura2021, avigad2024tpil, buzzard2023]
+source: content/F4-formal-mathematics/02-terms-and-types/chapter.yaml
+source_hash: "07ff2831"
+translator: agent
+reviewed_by: ""

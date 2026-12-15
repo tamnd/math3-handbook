@@ -1,0 +1,8 @@
+# The labels of figs/F4/f4-typ-recursor-flow.py in Vietnamese.
+'\texttt{fact\ 4}': '\texttt{fact\ 4}'
+'\texttt{fact\ 3}': '\texttt{fact\ 3}'
+'\texttt{fact\ 2}': '\texttt{fact\ 2}'
+'\texttt{fact\ 1}': '\texttt{fact\ 1}'
+'\texttt{fact\ 0}': '\texttt{fact\ 0}'
+'\textit{down: ask}': '\textit{đi xuống: hỏi}'
+'\textit{up: multiply}': '\textit{đi lên: nhân}'

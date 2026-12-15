@@ -1247,7 +1247,7 @@
 - id: typed-term
   term:
     en: typed term
-    vi: hạng có kiểu
+    vi: hạng thức có kiểu
   forms:
     en: [typed terms]
   home: F4/02-terms-and-types/01-typ-terms
@@ -1344,6 +1344,7 @@
     vi: đẳng thức định nghĩa
   forms:
     en: [definitionally equal]
+    vi: [bằng nhau theo định nghĩa]
   home: F4/02-terms-and-types/08-typ-defeq
   prerequisites: [typed-term, recursor]
 # F4 Chapter 3: Tactic proofs and term proofs

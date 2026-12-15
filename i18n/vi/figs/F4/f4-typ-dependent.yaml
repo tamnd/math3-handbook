@@ -1,0 +1,8 @@
+# The labels of figs/F4/f4-typ-dependent.py in Vietnamese.
+'\texttt{Fin\ 1}': '\texttt{Fin\ 1}'
+'\texttt{Fin\ 2}': '\texttt{Fin\ 2}'
+'\texttt{Fin\ 3}': '\texttt{Fin\ 3}'
+'\texttt{Fin\ 4}': '\texttt{Fin\ 4}'
+'\texttt{Fin\ 5}': '\texttt{Fin\ 5}'
+'\texttt{Fin\ 6}': '\texttt{Fin\ 6}'
+'\texttt{fun\ n\ =>\ (n\ :\ Fin\ (n\ +\ 1))}': '\texttt{fun\ n\ =>\ (n\ :\ Fin\ (n\ +\ 1))}'

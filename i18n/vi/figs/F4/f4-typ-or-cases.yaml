@@ -1,0 +1,5 @@
+# The labels of figs/F4/f4-typ-or-cases.py in Vietnamese.
+'\texttt{Or.inl\ (ha\ :\ a)}': '\texttt{Or.inl\ (ha\ :\ a)}'
+'\texttt{Or.inr\ (hb\ :\ b)}': '\texttt{Or.inr\ (hb\ :\ b)}'
+'or': 'hoặc'
+'\texttt{Or.elim\ h\ f\ g}': '\texttt{Or.elim\ h\ f\ g}'

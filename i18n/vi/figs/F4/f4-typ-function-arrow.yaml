@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-typ-function-arrow.py in Vietnamese.
+'\texttt{Nat.add}': '\texttt{Nat.add}'
+'\texttt{Nat.add\ 3}': '\texttt{Nat.add\ 3}'
+'\texttt{Nat.add\ 3\ 4\ =\ (Nat.add\ 3)\ 4\ =\ 7}': '\texttt{Nat.add\ 3\ 4\ =\ (Nat.add\ 3)\ 4\ =\ 7}'

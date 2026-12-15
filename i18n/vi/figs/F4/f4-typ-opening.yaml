@@ -1,0 +1,6 @@
+# The labels of figs/F4/f4-typ-opening.py in Vietnamese.
+'\textbf{set theory}': '\textbf{lý thuyết tập hợp}'
+'\textbf{type theory}': '\textbf{lý thuyết kiểu}'
+'$3 \in \mathbb{N}$, a statement': '$3 \in \mathbb{N}$, một mệnh đề'
+'a number and its type': 'số và kiểu của nó'
+'a proof and its statement': 'chứng minh và mệnh đề'
