@@ -8,7 +8,7 @@ Brahmagupta lived in India from 598 to 670. In 628 he wrote a book on astronomy 
 
 ## Where this goes
 
-In Chapter 11 you use division in stories with bar models. For example, a story can ask how many bags of $\frac{3}{4}$ kg she can fill. In S6 you divide decimals, and the same question helps: $1.5 \div 0.5$ asks how many halves are in $1\frac{1}{2}$, so the answer is 3. In S9 you use division of fractions for rates: if a snail goes $\frac{3}{4}$ m in $\frac{1}{2}$ minute, its speed is $\frac{3}{4} \div \frac{1}{2} = 1\frac{1}{2}$ m in a minute. Later, the reciprocal of a number is the number that undoes multiplication, and you meet it again when you solve equations.
+In Chapter 11 you use division in stories with bar models. For example, a story can ask how many bags of $\frac{3}{4}$ kg Kim can fill. In S6 you divide decimals, and the same question helps: $1.5 \div 0.5$ asks how many halves are in $1\frac{1}{2}$, so the answer is 3. In S9 you use division of fractions for rates: if a snail goes $\frac{3}{4}$ m in $\frac{1}{2}$ minute, its speed is $\frac{3}{4} \div \frac{1}{2} = 1\frac{1}{2}$ m in a minute. Later, the reciprocal of a number is the number that undoes multiplication, and you meet it again when you solve equations.
 
 ## For the adult who reads with the child
 

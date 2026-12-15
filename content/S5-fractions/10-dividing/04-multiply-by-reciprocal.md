@@ -62,7 +62,7 @@ Before you divide, think about the size of the answer.
 - If you divide by 1, the answer is the first number: $6 \div 1 = 6$.
 - If you divide by a number more than 1, the answer is smaller than the first number: $6 \div \frac{3}{2} = 4$.
 
-This is the same as in Chapter 9, because to divide by $\frac{2}{3}$ is to multiply by $\frac{3}{2}$, which is more than 1. Use it to check your work. If you find $6 \div \frac{2}{3} = 4$, the answer is too small, and you turned the wrong fraction.
+This is the same as in Chapter 9, because to divide by $\frac{2}{3}$ is to multiply by $\frac{3}{2}$, which is more than 1. Use it to check your work. If you find $6 \div \frac{2}{3} = 4$, the answer is too small: you multiplied by $\frac{2}{3}$ and not by its reciprocal.
 
 ::: pitfall pit:fdiv-flip-wrong (Turn only the divisor)
 Some readers turn the first fraction upside down, or both fractions. In $\frac{2}{3} \div \frac{4}{5}$, keep $\frac{2}{3}$ and turn $\frac{4}{5}$: $\frac{2}{3} \times \frac{5}{4} = \frac{10}{12} = \frac{5}{6}$. Check that the answer makes sense: $\frac{4}{5}$ is a little more than $\frac{2}{3}$, so it fits in $\frac{2}{3}$ less than one time.
