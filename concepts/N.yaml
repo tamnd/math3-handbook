@@ -624,3 +624,56 @@
     en: [Bernstein polynomials]
   home: N1/14-function-series/07-fs-approximation
   prerequisites: [function, continuity]
+# N1 Calculus, Chapter 8
+- id: local-maximum
+  term:
+    en: local maximum
+  forms:
+    en: [local maxima, local extremum, local extrema]
+  home: N1/08-mean-value/01-mvt-fermat
+  prerequisites: [function]
+  mathlib: IsLocalMax
+- id: local-minimum
+  term:
+    en: local minimum
+  forms:
+    en: [local minima]
+  home: N1/08-mean-value/01-mvt-fermat
+  prerequisites: [function]
+  mathlib: IsLocalMin
+- id: critical-point
+  term:
+    en: critical point
+  forms:
+    en: [critical points]
+  home: N1/08-mean-value/01-mvt-fermat
+  prerequisites: [derivative]
+- id: mean-value-theorem
+  term:
+    en: mean value theorem
+  home: N1/08-mean-value/03-mvt-mean-value
+  prerequisites: [derivative, extreme-value]
+  mathlib: exists_deriv_eq_slope
+- id: convex-function
+  term:
+    en: convex
+  forms:
+    en: [convex function, convex functions, strictly convex]
+  home: N1/08-mean-value/07-mvt-convex
+  prerequisites: [function, interval]
+  mathlib: ConvexOn
+- id: concave-function
+  term:
+    en: concave
+  forms:
+    en: [concave function, concave functions, strictly concave]
+  home: N1/08-mean-value/07-mvt-convex
+  prerequisites: [convex-function]
+  mathlib: ConcaveOn
+- id: inflection-point
+  term:
+    en: inflection point
+  forms:
+    en: [inflection points]
+  home: N1/08-mean-value/08-mvt-sketch
+  prerequisites: [convex-function, derivative]

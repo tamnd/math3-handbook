@@ -1,0 +1,5 @@
+title: The mean value theorem
+budget: 30
+concepts: [local-maximum, local-minimum, critical-point, mean-value-theorem, convex-function, concave-function, inflection-point]
+figures: [n1-fermat-rule, n1-rolle, n1-mvt-slope, n1-cauchy-mvt, n1-monotone-sign, n1-lhopital, n1-convex-chord, n1-convex-tangent, n1-curve-sketch]
+sources: [spivak2008, abbott2015, rudin1976, hairer2008, oconnor2002f, oconnor2008r, oconnor2008h, darboux1875, jensen1906, landau1913]

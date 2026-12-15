@@ -1,0 +1,11 @@
+key: jensen1906
+type: article
+authors: [Johan Ludwig William Valdemar Jensen]
+title: Sur les fonctions convexes et les inégalités entre les valeurs moyennes
+journal: Acta Mathematica
+volume: 30
+year: 1906
+pages: 175-193
+doi: 10.1007/BF02418571
+open: false
+note: In French. Defines convex functions by the inequality at the midpoint, proves the inequality for finite means that now carries the name of Jensen, and derives many classical inequalities between means from it.

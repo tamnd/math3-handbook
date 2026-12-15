@@ -1,0 +1,11 @@
+key: landau1913
+type: article
+authors: [Edmund Landau]
+title: Einige Ungleichungen für zweimal differentiierbare Funktionen
+journal: Proceedings of the London Mathematical Society (2)
+volume: 13
+year: 1913
+pages: 43-49
+doi: 10.1112/plms/s2-13.1.43
+open: false
+note: In German. Proves that a twice differentiable function on a half line with |f| at most M0 and |f''| at most M2 has |f'| at most 2 times the square root of M0 M2, and that the constant is the best one.
