@@ -12,7 +12,7 @@ chapters:
   - 03-binomial
   - 04-pigeonhole
   - 05-inclusion-exclusion
-  - 06-recurrences
+  - 06-recurrence-relations
   - 07-generating-functions
   - 08-partitions-stirling
   - 09-graphs

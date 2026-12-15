@@ -1,0 +1,10 @@
+key: wall1960
+type: article
+authors: [D. D. Wall]
+title: Fibonacci series modulo m
+journal: American Mathematical Monthly
+volume: 67
+year: 1960
+pages: 525-532
+open: false
+note: Studies the period of the Fibonacci numbers modulo m, proves its basic properties and lists open questions about it.

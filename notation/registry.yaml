@@ -1049,6 +1049,15 @@ symbols:
     meaning: the subgraph of G induced by a set S of vertices, as G[S]
     concept: induced-subgraph
     volume: D1
+  # D1 Discrete Mathematics, Chapter 6
+  - latex: '\phi'
+    meaning: the golden ratio (1 + \sqrt{5})/2
+    concept: golden-ratio
+    volume: D1
+  - latex: '\psi'
+    meaning: the conjugate (1 - \sqrt{5})/2 of the golden ratio, the other root of x^2 - x - 1
+    concept: golden-ratio
+    volume: D1
   # N1 Calculus, Chapter 13
   - latex: '\operatorname{fl}(.)'
     meaning: the floating point number nearest to a real number x

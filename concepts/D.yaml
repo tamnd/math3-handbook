@@ -213,6 +213,31 @@
     en: [surjection numbers]
   home: D1/05-inclusion-exclusion/04-surjections
   prerequisites: [surjective, inclusion-exclusion]
+# Chapter 6 Recurrences
+- id: linear-recurrence
+  term:
+    en: linear recurrence
+    vi: hệ thức truy hồi tuyến tính
+  forms:
+    en: [linear recurrences, linear recurrence with constant coefficients]
+    vi: [các hệ thức truy hồi tuyến tính]
+  home: D1/06-recurrence-relations/02-distinct-roots
+  prerequisites: [recursive-definition, sequence]
+  mathlib: LinearRecurrence
+- id: recurrence-characteristic-polynomial
+  term:
+    en: characteristic polynomial of a recurrence
+    vi: đa thức đặc trưng của hệ thức truy hồi
+  home: D1/06-recurrence-relations/02-distinct-roots
+  prerequisites: [linear-recurrence]
+  mathlib: LinearRecurrence.charPoly
+- id: golden-ratio
+  term:
+    en: golden ratio
+    vi: tỉ số vàng
+  home: D1/06-recurrence-relations/05-binet
+  prerequisites: [fibonacci-number, linear-recurrence]
+  mathlib: Real.goldenRatio
 # Chapter 9 Graphs
 - id: multigraph
   term:
