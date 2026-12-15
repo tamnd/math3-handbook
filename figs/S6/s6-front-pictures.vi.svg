@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="394.17pt" height="92.7pt" viewBox="0 0 394.17 92.7">
 <!-- figure s6-front-pictures from figs/S6/s6-front-pictures.py, function front_pictures; fig:s6-front-pictures -->
-<metadata id="m3-figure">{"name": "s6-front-pictures", "source": "figs/S6/s6-front-pictures.py", "function": "front_pictures", "labels": ["fig:s6-front-pictures"], "sha256": "e4aa99cfd48d874536f2d69d159f3dd921fb00583be382d071b1c5e9018f2c91", "alt": "The decimal 0.35 as a hundred square with 35 cells shaded, as the digits 0, 3 and 5 in a place value chart, and as a point on a number line halfway between 0.3 and 0.4."}</metadata>
+<metadata id="m3-figure">{"name": "s6-front-pictures", "source": "figs/S6/s6-front-pictures.py", "function": "front_pictures", "labels": ["fig:s6-front-pictures"], "sha256": "cf0d601667ff298e5a4dff5ce210307884fa431994693927b63d458d97b31169", "alt": "The decimal 0.35 as a hundred square with 35 cells shaded, as the digits 0, 3 and 5 in a place value chart, and as a point on a number line halfway between 0.3 and 0.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

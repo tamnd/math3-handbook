@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="182.15pt" height="119.74pt" viewBox="0 0 182.15 119.74">
 <!-- figure s6-rep-test from figs/S6/s6-rep-test.py, function test; fig:rep-test -->
-<metadata id="m3-figure">{"name": "s6-rep-test", "source": "figs/S6/s6-rep-test.py", "function": "test", "labels": ["fig:rep-test"], "sha256": "d8f5e1a1cbdadff6e83f288108592780d56d11f3d66b4719c3aeaaf202892ea1", "alt": "Two ladders. Left: 40, then divided by 2 is 20, by 2 is 10, by 2 is 5, by 5 is 1, so the decimal ends. Right: 12, then divided by 2 is 6, by 2 is 3, and 3 cannot be divided by 2 or 5, so the decimal does not end."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rep-test", "source": "figs/S6/s6-rep-test.py", "function": "test", "labels": ["fig:rep-test"], "sha256": "1a5dbf4f73dc3a47adb813d030f9fe11dd7ec8247b21adb70c6c79c7972f8416", "alt": "Two ladders. Left: 40, then divided by 2 is 20, by 2 is 10, by 2 is 5, by 5 is 1, so the decimal ends. Right: 12, then divided by 2 is 6, by 2 is 3, and 3 cannot be divided by 2 or 5, so the decimal does not end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

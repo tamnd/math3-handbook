@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.8pt" height="119.5pt" viewBox="0 0 308.8 119.5">
 <!-- figure s6-metric-zoom from figs/S6/s6-metric-zoom.py, function zoom; fig:metric-zoom -->
-<metadata id="m3-figure">{"name": "s6-metric-zoom", "source": "figs/S6/s6-metric-zoom.py", "function": "zoom", "labels": ["fig:metric-zoom"], "sha256": "08b5c53d0545edea9c2f89c26471922db6b553a0b915c55403fb7fa197263d48", "alt": "A metre cut into 10 decimetres, one decimetre cut into 10 centimetres, and one centimetre cut into 10 millimetres."}</metadata>
+<metadata id="m3-figure">{"name": "s6-metric-zoom", "source": "figs/S6/s6-metric-zoom.py", "function": "zoom", "labels": ["fig:metric-zoom"], "sha256": "65e219f22dc9cdc159b2259d4ef95c178f7e34358fa74329eef9d4196d71aa46", "alt": "A metre cut into 10 decimetres, one decimetre cut into 10 centimetres, and one centimetre cut into 10 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

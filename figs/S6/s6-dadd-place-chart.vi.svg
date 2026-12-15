@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="211.1pt" height="98.92pt" viewBox="0 0 211.1 98.92">
 <!-- figure s6-dadd-place-chart from figs/S6/s6-dadd-place-chart.py, function place; fig:dadd-place-chart -->
-<metadata id="m3-figure">{"name": "s6-dadd-place-chart", "source": "figs/S6/s6-dadd-place-chart.py", "function": "place", "labels": ["fig:dadd-place-chart"], "sha256": "8d8197882ba6612d5f06cf7041d7638a9b623b0b294e859061cadba298e54fdd", "alt": "A place value chart with the columns ones, tenths and hundredths. The rows are 2.35, 1.4 and the sum 3.75."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dadd-place-chart", "source": "figs/S6/s6-dadd-place-chart.py", "function": "place", "labels": ["fig:dadd-place-chart"], "sha256": "1529dcdf98e4a1471846b740d9072e383b55d50a65f1494f3c055f56dc4e1f53", "alt": "A place value chart with the columns ones, tenths and hundredths. The rows are 2.35, 1.4 and the sum 3.75."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

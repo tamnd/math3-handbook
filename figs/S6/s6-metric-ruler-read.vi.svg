@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.29pt" height="76.64pt" viewBox="0 0 305.29 76.64">
 <!-- figure s6-metric-ruler-read from figs/S6/s6-metric-ruler-read.py, function ruler_read; fig:metric-ruler-read -->
-<metadata id="m3-figure">{"name": "s6-metric-ruler-read", "source": "figs/S6/s6-metric-ruler-read.py", "function": "ruler_read", "labels": ["fig:metric-ruler-read"], "sha256": "714beecce342ab9da070961ec47bb5f4115069a391b096dbf4338528bdb4485a", "alt": "A ruler from 0 to 8 centimetres. Crayon A lies from 0 to 4.6 centimetres. Eraser B lies from 2 to 5.7 centimetres."}</metadata>
+<metadata id="m3-figure">{"name": "s6-metric-ruler-read", "source": "figs/S6/s6-metric-ruler-read.py", "function": "ruler_read", "labels": ["fig:metric-ruler-read"], "sha256": "77b7b95d4f25b199816901c7540dfa7efde55411605856dadcd31a746c17d60b", "alt": "A ruler from 0 to 8 centimetres. Crayon A lies from 0 to 4.6 centimetres. Eraser B lies from 2 to 5.7 centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

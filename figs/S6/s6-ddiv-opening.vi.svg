@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="218.05pt" height="109.4pt" viewBox="0 0 218.05 109.4">
 <!-- figure s6-ddiv-opening from figs/S6/s6-ddiv-opening.py, function opening; fig:ddiv-opening -->
-<metadata id="m3-figure">{"name": "s6-ddiv-opening", "source": "figs/S6/s6-ddiv-opening.py", "function": "opening", "labels": ["fig:ddiv-opening"], "sha256": "2e2615b32963d41b24e1d4741ad5945e368cf28d47859dff5a3fce6b6ce78f4f", "alt": "Two bars of 1.5 litres. The first is cut into 3 equal shares of 0.5 litres. The second is cut into 6 cups of 0.25 litres."}</metadata>
+<metadata id="m3-figure">{"name": "s6-ddiv-opening", "source": "figs/S6/s6-ddiv-opening.py", "function": "opening", "labels": ["fig:ddiv-opening"], "sha256": "c6aea7cccdf4e7e13184381b5a8cbefce9379395a8ecf74140a7aed2006a80b5", "alt": "Two bars of 1.5 litres. The first is cut into 3 equal shares of 0.5 litres. The second is cut into 6 cups of 0.25 litres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

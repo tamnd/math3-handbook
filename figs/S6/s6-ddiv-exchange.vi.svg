@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="404.72pt" height="155.32pt" viewBox="0 0 404.72 155.32">
 <!-- figure s6-ddiv-exchange from figs/S6/s6-ddiv-exchange.py, function exchange; fig:ddiv-exchange -->
-<metadata id="m3-figure">{"name": "s6-ddiv-exchange", "source": "figs/S6/s6-ddiv-exchange.py", "function": "exchange", "labels": ["fig:ddiv-exchange"], "sha256": "0bc27de0e61a8b012e0e6a4ea0bb15ae5050d9e7e1b2dbac2f0d086358212780", "alt": "Base ten pieces for 5.2: five squares and two rods. One square is cut into ten rods, giving four squares and twelve rods. These make four equal shares of one square and three rods."}</metadata>
+<metadata id="m3-figure">{"name": "s6-ddiv-exchange", "source": "figs/S6/s6-ddiv-exchange.py", "function": "exchange", "labels": ["fig:ddiv-exchange"], "sha256": "038b6d43d7956fea606c712e5df8fe26828e06c3b441fe56eb70d98856f68726", "alt": "Base ten pieces for 5.2: five squares and two rods. One square is cut into ten rods, giving four squares and twelve rods. These make four equal shares of one square and three rods."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

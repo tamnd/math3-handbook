@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="169.26pt" height="169.26pt" viewBox="0 0 169.26 169.26">
 <!-- figure s6-metric-dial from figs/S6/s6-metric-dial.py, function dial; fig:metric-dial -->
-<metadata id="m3-figure">{"name": "s6-metric-dial", "source": "figs/S6/s6-metric-dial.py", "function": "dial", "labels": ["fig:metric-dial"], "sha256": "fbe189b4ec3b9a54fbfa739aa7dc8be4667561dd09e16436cf8387151db08cf1", "alt": "The dial of a kitchen scale from 0 to 1 kilogram, with a tick at each 50 grams. The pointer is at 0.65 kilograms."}</metadata>
+<metadata id="m3-figure">{"name": "s6-metric-dial", "source": "figs/S6/s6-metric-dial.py", "function": "dial", "labels": ["fig:metric-dial"], "sha256": "3e262a8a146ecb5f41b9d199a49981400173c97691b9177d5c2abf020a914f05", "alt": "The dial of a kitchen scale from 0 to 1 kilogram, with a tick at each 50 grams. The pointer is at 0.65 kilograms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
