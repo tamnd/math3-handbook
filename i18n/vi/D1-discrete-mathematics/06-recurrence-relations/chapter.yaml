@@ -1,0 +1,9 @@
+title: Hệ thức truy hồi
+budget: 26
+concepts: [linear-recurrence, recurrence-characteristic-polynomial, golden-ratio]
+figures: [d1-hanoi, d1-lines-regions, d1-fibonacci-rabbits, d1-domino-tilings, d1-characteristic-roots, d1-recurrence-growth, d1-golden-spiral, d1-fibonacci-ratio]
+sources: [graham1994, levin2019, lovasz2003, stanley2012, knuth1997, sigler2002, lucas1878, lucas1893, steiner1826, binet1843, wall1960]
+source: content/D1-discrete-mathematics/06-recurrence-relations/chapter.yaml
+source_hash: "0c69f1df"
+translator: agent
+reviewed_by: ""
