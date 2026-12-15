@@ -12,7 +12,7 @@ Take three points $A$, $B$, $C$ on a line, with $B$ between $A$ and $C$. Then th
 In (a) the points $A$, $B$, $C$ are on a line, and their images under a turn about $O$ are on a line too. Picture (b) cannot happen: a bent path from $A'$ through $B'$ to $C'$ is longer than the segment $A'C'$.
 :::
 
-Could $B'$ be off the segment $A'C'$, as in @fig:mov-line-to-line (b)? Then the path from $A'$ through $B'$ to $C'$ is bent, and by the triangle inequality of Chapter 3 it is longer than the straight segment: $A'B' + B'C' > A'C'$. That contradicts $A'B' + B'C' = A'C'$. So $B'$ is on the segment $A'C'$.
+Could $B'$ be off the segment $A'C'$, as in @fig:mov-line-to-line (b)? Then the path from $A'$ through $B'$ to $C'$ is bent, and by the triangle inequality, @thm:ruc-triangle-inequality, it is longer than the straight segment: $A'B' + B'C' > A'C'$. That contradicts $A'B' + B'C' = A'C'$. So $B'$ is on the segment $A'C'$.
 
 ::: theorem thm:mov-line (A move takes a line to a line)
 Let a move be a slide, a flip or a turn.

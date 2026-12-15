@@ -3585,7 +3585,7 @@
     en: [reflections in a line, reflection, reflections, flip, flips]
     vi: [các phép đối xứng trục]
   home: S12/04-slides-flips-turns/03-mov-flips
-  prerequisites: [rigid-motion, perpendicular, line-of-symmetry]
+  prerequisites: [rigid-motion, perpendicular-bisector, line-of-symmetry]
 - id: rotation-about-a-point
   term:
     en: rotation

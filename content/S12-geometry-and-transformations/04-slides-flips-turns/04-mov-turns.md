@@ -81,14 +81,14 @@ In general, the quarter turn about $P(p, q)$ takes the point $(p + u, \; q + v)$
 
 ## Finding the centre
 
-You see a shape and its image under a turn, but not the centre. Where is it? The centre $O$ is as far from $A$ as from $A'$, because $OA' = OA$. The points that are as far from $A$ as from $A'$ are the points of the perpendicular bisector of $AA'$. You prove this in Chapter 5, and you can test it now with a ruler.
+You see a shape and its image under a turn, but not the centre. Where is it? The centre $O$ is as far from $A$ as from $A'$, because $OA' = OA$. The points that are as far from $A$ as from $A'$ are the points of the perpendicular bisector of $AA'$, by @prop:ruc-equidistant. Chapter 5 proves this fact.
 
 ::: proposition prop:mov-find-centre (The centre is on the bisectors)
 If a turn takes $A$ to $A'$ and $B$ to $B'$, with $A' \ne A$ and $B' \ne B$, then its centre is on the perpendicular bisector of $AA'$ and on the perpendicular bisector of $BB'$. If the two bisectors cross, the centre is their crossing point.
 :::
 
 ::: proof
-The centre $O$ has $OA = OA'$, so it is on the perpendicular bisector of $AA'$ by the fact of Chapter 5. In the same way it is on the perpendicular bisector of $BB'$. Two lines that cross have exactly one point in common, so $O$ is that point.
+The centre $O$ has $OA = OA'$, so it is on the perpendicular bisector of $AA'$ by @prop:ruc-equidistant. In the same way it is on the perpendicular bisector of $BB'$. Two lines that cross have exactly one point in common, so $O$ is that point.
 :::
 
 @fig:mov-find-centre shows the method. Draw the segments $AA'$ and $BB'$, draw their perpendicular bisectors with ruler and compass, and mark the point where they cross.

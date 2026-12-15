@@ -19,7 +19,7 @@ The line $m$ is the mirror line of the flip. A flip is also called a **reflectio
 The flip in the line $m$. The segment $PP'$ is perpendicular to $m$, and $m$ crosses it at its middle $M$. The point $Q$ on $m$ does not move.
 :::
 
-The two properties say that $m$ is the perpendicular bisector of $PP'$, the line of Chapter 3. So if you know a point $P$ and its image $P'$, you can find the mirror line: it is the perpendicular bisector of $PP'$. Chapter 3 shows how to draw it with ruler and compass.
+The two properties say that $m$ is the perpendicular bisector of $PP'$, the line of @def:ruc-perpendicular-bisector. So if you know a point $P$ and its image $P'$, you can find the mirror line: it is the perpendicular bisector of $PP'$. @sec:ruc-bisectors shows how to draw it with ruler and compasses.
 
 If you flip twice in the same line $m$, each point goes to the other side and comes back. So the flip in $m$ undoes itself.
 
