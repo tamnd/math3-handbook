@@ -1,7 +1,7 @@
 ---
 title: Lean kiểm tra những gì
 source: content/F1-proofs/12-lean-proofs/06-what-lean-checks.md
-source_hash: "c618f9f6"
+source_hash: "9e36d6d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Khi Lean chấp nhận một chứng minh, mỗi bước của nó đều suy ra
 
 ## Các tiên đề đứng sau một chứng minh
 
-Lệnh `#print axioms` liệt kê các tiên đề mà một định lý dùng, qua mọi bổ đề mà chứng minh của nó dùng.
+Lệnh `#print axioms` liệt kê các tiên đề mà một định lý dùng, qua mọi bổ đề mà chứng minh của nó dùng. Ở đây ta áp dụng nó cho `exists_prime_gt`, định lý của @exr:pc-lean-euclid: với mỗi $n$ có một số nguyên tố $p$ với $n < p$. Chứng minh đầy đủ của nó nằm trong phần lời giải của Chương 9.
 
 ```lean
 #print axioms exists_prime_gt
@@ -33,7 +33,7 @@ theorem bad_sorry (n : ℕ) : n * n = n + n := by sorry
 'bad_sorry' depends on axioms: [sorryAx]
 ```
 
-Tiên đề `sorryAx` chứng minh mọi mệnh đề, kể cả các mệnh đề sai: mệnh đề ở trên sai với $n = 1$. Vì thế việc kiểm tra đầu tiên với một chứng minh Lean là nó không có `sorry` và không có cảnh báo nào về `sorry`.
+Tiên đề `sorryAx` chứng minh mọi mệnh đề, kể cả các mệnh đề sai: mệnh đề ở trên sai với $n = 1$. Vì thế việc kiểm tra đầu tiên với một chứng minh Lean là nó không có `sorry` và không có cảnh báo nào về nó.
 
 ## Một mệnh đề nói ít hơn tên của nó
 

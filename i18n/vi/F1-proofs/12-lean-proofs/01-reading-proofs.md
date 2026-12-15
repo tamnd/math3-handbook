@@ -1,12 +1,12 @@
 ---
 title: Đọc một chứng minh như thế nào
 source: content/F1-proofs/12-lean-proofs/01-reading-proofs.md
-source_hash: "695dcbc3"
+source_hash: "2564dcc6"
 translator: agent
 reviewed_by: ""
 ---
 
-Một chứng minh không được đọc như một câu chuyện. Một câu chuyện có thể đọc một lần, từ dòng đầu đến dòng cuối, với tốc độ của lời nói. Một chứng minh được đọc với cây bút chì trong tay, đọc nhiều lần, và thường không theo thứ tự in trên trang. Mục này đưa ra một phương pháp gồm bốn bước: tìm mục tiêu, tìm kế hoạch, kiểm tra từng bước, và thử các bước trên một ví dụ. Ta áp dụng nó cho một chứng minh mà bạn chưa gặp trong cuốn sách này: chứng minh rằng có vô hạn số nguyên tố.
+Một chứng minh không được đọc như một câu chuyện. Một câu chuyện có thể đọc một lần, từ dòng đầu đến dòng cuối, với tốc độ của lời nói. Một chứng minh được đọc với cây bút chì trong tay, đọc nhiều lần, và thường không theo thứ tự in trên trang. Mục này đưa ra một phương pháp gồm bốn bước: tìm mục tiêu, tìm kế hoạch, kiểm tra từng bước, và thử các bước trên một ví dụ. Ta áp dụng nó cho chứng minh rằng có vô hạn số nguyên tố. Chương 9 đã chứng minh điều này trên giấy bằng một tích các số nguyên tố, và @exr:pc-lean-euclid đưa ra một chứng minh Lean dùng $n! + 1$ thay cho tích đó. Ở đây ta đọc chứng minh trên giấy mà chứng minh Lean đó đi theo.
 
 Sau đây là chứng minh như một cuốn sách có thể in ra. Nhắc lại rằng một số tự nhiên $p \geq 2$ là số nguyên tố nếu các ước của nó trong $\mathbb{N}$ chỉ là 1 và $p$, và rằng $n! = 1 \cdot 2 \cdots n$.
 

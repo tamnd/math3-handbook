@@ -2,7 +2,7 @@
 title: How to read a proof
 ---
 
-A proof is not read like a story. A story can be read once, from the first line to the last, at the speed of talk. A proof is read with a pencil, more than once, and often not in the order in which it is printed. This section gives a method in four steps: find the goal, find the plan, check each step, and test the steps on an example. We apply it to a proof that you have not met in this book: the proof that there are infinitely many prime numbers.
+A proof is not read like a story. A story can be read once, from the first line to the last, at the speed of talk. A proof is read with a pencil, more than once, and often not in the order in which it is printed. This section gives a method in four steps: find the goal, find the plan, check each step, and test the steps on an example. We apply it to the proof that there are infinitely many prime numbers. Chapter 9 proved this on paper with a product of primes, and @exr:pc-lean-euclid gave a Lean proof that uses $n! + 1$ in place of the product. Here we read the proof on paper that this Lean proof follows.
 
 Here is the proof as a book might print it. Recall that a natural number $p \geq 2$ is prime if its only divisors in $\mathbb{N}$ are 1 and $p$, and that $n! = 1 \cdot 2 \cdots n$.
 

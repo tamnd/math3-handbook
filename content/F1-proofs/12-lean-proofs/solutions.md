@@ -213,7 +213,7 @@ theorem exists_prime_gt' (n : ℕ) : ∃ p, n < p ∧ p.Prime := by
   exact hp.one_lt.ne' (Nat.dvd_one.mp h3)
 ```
 
-The term `refine ⟨_, ?_, hp⟩` gives the witness and the proof of primality, and leaves the inequality as a goal. For part 2, suppose that the set has an upper bound $N$, and apply part 1 to $N$:
+The line `refine ⟨(n.factorial + 1).minFac, ?_, hp⟩` gives the witness and the proof of primality, and leaves the inequality as a goal. For part 2, suppose that the set has an upper bound $N$, and apply part 1 to $N$:
 
 ```lean
 theorem primes_infinite' : {p : ℕ | p.Prime}.Infinite := by

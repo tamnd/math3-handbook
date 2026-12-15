@@ -6,7 +6,7 @@ When Lean accepts a proof, each step of it follows from the rules of logic, the 
 
 ## The axioms behind a proof
 
-The command `#print axioms` lists the axioms that a theorem uses, through all the lemmas that its proof uses.
+The command `#print axioms` lists the axioms that a theorem uses, through all the lemmas that its proof uses. Here it is applied to `exists_prime_gt`, the theorem of @exr:pc-lean-euclid: for each $n$ there is a prime $p$ with $n < p$. Its full proof is in the solutions of Chapter 9.
 
 ```lean
 #print axioms exists_prime_gt

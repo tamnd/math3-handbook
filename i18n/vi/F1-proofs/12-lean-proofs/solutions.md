@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-proofs/12-lean-proofs/solutions.md
-source_hash: "7a54eeae"
+source_hash: "c7708aee"
 translator: agent
 reviewed_by: ""
 ---
@@ -217,7 +217,7 @@ theorem exists_prime_gt' (n : ℕ) : ∃ p, n < p ∧ p.Prime := by
   exact hp.one_lt.ne' (Nat.dvd_one.mp h3)
 ```
 
-Biểu thức `refine ⟨_, ?_, hp⟩` đưa ra nhân chứng và chứng minh tính nguyên tố, và để lại bất đẳng thức như một mục tiêu. Với phần 2, hãy giả sử tập có một cận trên $N$, và áp dụng phần 1 cho $N$:
+Dòng `refine ⟨(n.factorial + 1).minFac, ?_, hp⟩` đưa ra nhân chứng và chứng minh tính nguyên tố, và để lại bất đẳng thức như một mục tiêu. Với phần 2, hãy giả sử tập có một cận trên $N$, và áp dụng phần 1 cho $N$:
 
 ```lean
 theorem primes_infinite' : {p : ℕ | p.Prime}.Infinite := by

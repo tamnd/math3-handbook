@@ -1,7 +1,7 @@
 ---
 title: Tìm một bổ đề
 source: content/F1-proofs/12-lean-proofs/05-finding-lemmas.md
-source_hash: "db204a4e"
+source_hash: "211ae7a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,18 @@ example (a b : ℕ) (h : a ∣ b) (hb : 0 < b) : a ≤ b := by exact?
 example (x y : ℝ) : |x + y| ≤ |x| + |y| := by exact?
 ```
 
-Với ba mục tiêu này, Mathlib có các bổ đề `Nat.Prime.two_le`, `Nat.le_of_dvd` và `abs_add_le`. Khi đặt các bổ đề vào chỗ của `exact?`, các dòng trở thành:
+Với ba mục tiêu này, Lean in ra:
+
+```text
+Try this:
+  [apply] exact Nat.Prime.two_le hp
+Try this:
+  [apply] exact Nat.le_of_dvd hb h
+Try this:
+  [apply] exact abs_add_le x y
+```
+
+Dấu `[apply]` là một nút trong trình soạn thảo: bấm vào nó sẽ đặt dòng đó vào tệp. Khi đặt các bổ đề vào chỗ của `exact?`, các dòng trở thành:
 
 ```lean
 example (p : ℕ) (hp : p.Prime) : 2 ≤ p := by exact Nat.Prime.two_le hp
@@ -67,7 +78,7 @@ example (a b : ℕ) (h : a ∣ b) (hb : 0 < b) : a ≤ b := by exact Nat.le_of_d
 example (x y : ℝ) : |x + y| ≤ |x| + |y| := by exact abs_add_le x y
 ```
 
-Hãy chép dòng được gợi ý vào chỗ của `exact?`. Việc tìm kiếm đọc toàn bộ Mathlib, nên nó có thể mất một phút hoặc hơn, và lâu hơn nhiều trên một máy tính chậm. Khi bạn biết tên, `exact` cùng với tên chạy ngay lập tức. Tactic `exact?` chỉ tìm thấy một bổ đề khi mục tiêu đúng là một trường hợp của kết luận của bổ đề đó. Nếu `exact?` thất bại, hãy thay đổi mục tiêu: chứng minh một mệnh đề tổng quát hơn, hoặc tách mục tiêu thành các phần bằng `constructor` hay `have`.
+Hãy chép dòng được gợi ý vào chỗ của `exact?`. Việc tìm kiếm đọc toàn bộ Mathlib, nên nó có thể mất một phút hoặc hơn, và lâu hơn nhiều trên một máy tính chậm. Khi bạn biết tên, `exact` cùng với tên chạy ngay lập tức. Nó chỉ tìm thấy một bổ đề khi mục tiêu đúng là một trường hợp của kết luận của bổ đề đó. Nếu nó thất bại, hãy thay đổi mục tiêu: chứng minh một mệnh đề tổng quát hơn, hoặc tách mục tiêu thành các phần bằng `constructor` hay `have`.
 
 Tactic `apply?` tìm các bổ đề có kết luận khớp với mục tiêu, và liệt kê chúng cùng với các mục tiêu mà mỗi bổ đề để lại. Hãy dùng nó khi không có bổ đề nào đóng được mục tiêu ngay.
 
