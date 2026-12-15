@@ -1683,3 +1683,12 @@ symbols:
     meaning: the k-th symmetric power of a vector space, as S^k V
     concept: symmetric-power
     volume: A2
+  # A2 Advanced Linear Algebra, Chapter 5
+  - latex: 'm_T'
+    meaning: the minimal polynomial of an operator T
+    concept: minimal-polynomial
+    volume: A2
+  - latex: 'm_{T,v}'
+    meaning: the minimal polynomial of the vector v under T
+    concept: minimal-polynomial
+    volume: A2

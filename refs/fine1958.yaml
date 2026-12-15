@@ -1,0 +1,11 @@
+key: fine1958
+type: article
+authors: [N. J. Fine, I. N. Herstein]
+title: The probability that a matrix be nilpotent
+journal: Illinois Journal of Mathematics
+volume: 2
+year: 1958
+pages: 499-504
+doi: 10.1215/ijm/1255454111
+open: true
+note: Counts the nilpotent n by n matrices over a field with q elements, and finds q to the power n squared minus n.

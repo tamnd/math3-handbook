@@ -1,0 +1,8 @@
+key: hamilton1853
+type: book
+authors: [William Rowan Hamilton]
+title: Lectures on Quaternions
+publisher: Hodges and Smith
+year: 1853
+open: true
+note: Shows that a linear function of a quaternion satisfies an equation of its own degree, a case of the Cayley-Hamilton theorem. Scans are in the public domain.

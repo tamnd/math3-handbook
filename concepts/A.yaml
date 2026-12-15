@@ -1635,3 +1635,57 @@
   home: A2/12-exterior-algebra/07-wedge-symmetric
   prerequisites: [tensor-product, multilinear-map]
   mathlib: SymmetricPower
+- id: irreducible-polynomial
+  term:
+    en: irreducible polynomial
+    vi: đa thức bất khả quy
+  forms:
+    en: [irreducible polynomials, irreducible]
+  home: A2/05-polynomials-of-operators/01-minp-polynomials
+  prerequisites: [polynomial, polynomial-degree]
+  mathlib: Irreducible
+- id: polynomial-of-operator
+  term:
+    en: polynomial of the operator
+    vi: đa thức của toán tử
+  forms:
+    en: [polynomial of an operator, polynomials of operators, polynomial of a matrix]
+  home: A2/05-polynomials-of-operators/02-minp-evaluation
+  prerequisites: [polynomial, linear-map, matrix-product]
+  mathlib: Polynomial.aeval
+- id: minimal-polynomial
+  term:
+    en: minimal polynomial
+    vi: đa thức tối tiểu
+  forms:
+    en: [minimal polynomials]
+  home: A2/05-polynomials-of-operators/03-minp-minimal-polynomial
+  prerequisites: [polynomial-of-operator, polynomial-long-division, dimension]
+  mathlib: minpoly
+- id: nilpotent-operator
+  term:
+    en: nilpotent operator
+    vi: toán tử lũy linh
+  forms:
+    en: [nilpotent operators, nilpotent, nilpotent matrix, nilpotent matrices]
+  home: A2/05-polynomials-of-operators/03-minp-minimal-polynomial
+  prerequisites: [linear-map, minimal-polynomial]
+  mathlib: IsNilpotent
+- id: semisimple-operator
+  term:
+    en: semisimple operator
+    vi: toán tử nửa đơn
+  forms:
+    en: [semisimple operators, semisimple]
+  home: A2/05-polynomials-of-operators/07-minp-jordan-chevalley
+  prerequisites: [minimal-polynomial, irreducible-polynomial, diagonalizable]
+  mathlib: Module.End.IsSemisimple
+- id: jordan-chevalley-decomposition
+  term:
+    en: Jordan-Chevalley decomposition
+    vi: phân tích Jordan-Chevalley
+  forms:
+    en: [Jordan-Chevalley decompositions]
+  home: A2/05-polynomials-of-operators/07-minp-jordan-chevalley
+  prerequisites: [semisimple-operator, nilpotent-operator, diagonalizable]
+  mathlib: Module.End.exists_isNilpotent_isSemisimple
