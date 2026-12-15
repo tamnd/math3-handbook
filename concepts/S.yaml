@@ -6500,6 +6500,50 @@
   prerequisites: [addition-formulas]
 
 # S19 Chapter 10
+- id: double-angle-formulas
+  term:
+    en: double angle formulas
+    vi: công thức nhân đôi
+  forms:
+    en: [double angle formula, double-angle formulas]
+  home: S19/10-double-half-angles/01-dha-double
+  prerequisites: [addition-formulas]
+  mathlib: Real.sin_two_mul
+- id: power-reduction
+  term:
+    en: power reduction
+    vi: công thức hạ bậc
+  forms:
+    en: [power reduction formulas, power reduction formula]
+  home: S19/10-double-half-angles/02-dha-half
+  prerequisites: [double-angle-formulas]
+  mathlib: Real.cos_sq
+- id: half-angle-formulas
+  term:
+    en: half angle formulas
+    vi: công thức góc chia đôi
+  forms:
+    en: [half angle formula, half-angle formulas]
+  home: S19/10-double-half-angles/02-dha-half
+  prerequisites: [power-reduction]
+  mathlib: Real.cos_half
+- id: triple-angle-formulas
+  term:
+    en: triple angle formulas
+    vi: công thức nhân ba
+  forms:
+    en: [triple angle formula, triple-angle formulas]
+  home: S19/10-double-half-angles/03-dha-triple
+  prerequisites: [double-angle-formulas]
+  mathlib: Real.cos_three_mul
+- id: tangent-half-angle
+  term:
+    en: tangent half-angle formulas
+    vi: công thức theo tang của góc chia đôi
+  forms:
+    en: [tangent half-angle formula, tangent half angle formulas]
+  home: S19/10-double-half-angles/04-dha-tangent-half
+  prerequisites: [double-angle-formulas, half-angle-formulas]
 
 # S19 Chapter 11
 
