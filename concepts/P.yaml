@@ -6,6 +6,7 @@
 - id: sample-space
   term:
     en: sample space
+    vi: không gian mẫu
   forms:
     en: [sample spaces]
   home: P1/01-probability-spaces/01-ps-outcomes-events
@@ -13,6 +14,7 @@
 - id: outcome
   term:
     en: outcome
+    vi: kết cục
   forms:
     en: [outcomes]
   home: P1/01-probability-spaces/01-ps-outcomes-events
@@ -20,6 +22,7 @@
 - id: sigma-algebra
   term:
     en: σ-algebra
+    vi: σ-đại số
   forms:
     en: [σ-algebras, sigma-algebra, sigma-algebras]
   home: P1/01-probability-spaces/03-ps-axioms
@@ -27,6 +30,7 @@
 - id: measurable-space
   term:
     en: measurable space
+    vi: không gian đo được
   forms:
     en: [measurable spaces]
   home: P1/01-probability-spaces/03-ps-axioms
@@ -34,6 +38,7 @@
 - id: event
   term:
     en: event
+    vi: biến cố
   forms:
     en: [events]
   home: P1/01-probability-spaces/03-ps-axioms
@@ -41,6 +46,7 @@
 - id: probability-measure
   term:
     en: probability measure
+    vi: độ đo xác suất
   forms:
     en: [probability measures]
   home: P1/01-probability-spaces/03-ps-axioms
@@ -48,6 +54,7 @@
 - id: probability-space
   term:
     en: probability space
+    vi: không gian xác suất
   forms:
     en: [probability spaces]
   home: P1/01-probability-spaces/03-ps-axioms
@@ -55,6 +62,7 @@
 - id: discrete-probability-space
   term:
     en: discrete probability space
+    vi: không gian xác suất rời rạc
   forms:
     en: [discrete probability spaces]
   home: P1/01-probability-spaces/06-ps-discrete
@@ -62,6 +70,7 @@
 - id: uniform-probability
   term:
     en: uniform probability
+    vi: xác suất đều
   forms:
     en: [uniform probability on an interval]
   home: P1/01-probability-spaces/07-ps-uniform-interval
@@ -69,6 +78,7 @@
 - id: vitali-set
   term:
     en: Vitali set
+    vi: tập Vitali
   forms:
     en: [Vitali sets]
   home: P1/01-probability-spaces/08-ps-vitali
@@ -78,6 +88,7 @@
 - id: conditional-probability
   term:
     en: conditional probability
+    vi: xác suất có điều kiện
   forms:
     en: [conditional probabilities]
   home: P1/02-conditional-probability/01-cp-conditioning
@@ -85,6 +96,7 @@
 - id: independent-events
   term:
     en: independent
+    vi: độc lập
   forms:
     en: [independent events]
   home: P1/02-conditional-probability/03-cp-independence
@@ -92,6 +104,7 @@
 - id: mutually-independent
   term:
     en: mutually independent
+    vi: độc lập toàn phần
   forms:
     en: [mutual independence]
   home: P1/02-conditional-probability/03-cp-independence
@@ -99,6 +112,7 @@
 - id: pairwise-independent
   term:
     en: pairwise independent
+    vi: độc lập từng đôi
   forms:
     en: [pairwise independence]
   home: P1/02-conditional-probability/03-cp-independence
@@ -106,6 +120,7 @@
 - id: limsup-of-events
   term:
     en: limit superior of events
+    vi: giới hạn trên của dãy biến cố
   forms:
     en: [lim sup of events]
   home: P1/02-conditional-probability/05-cp-borel-cantelli
@@ -115,6 +130,7 @@
 - id: measurable-function
   term:
     en: measurable function
+    vi: hàm đo được
   forms:
     en: [measurable functions, measurable]
   home: P1/03-random-variables/01-rv-random-variables
@@ -122,6 +138,7 @@
 - id: random-variable
   term:
     en: random variable
+    vi: biến ngẫu nhiên
   forms:
     en: [random variables]
   home: P1/03-random-variables/01-rv-random-variables
@@ -129,6 +146,7 @@
 - id: distribution
   term:
     en: distribution
+    vi: phân phối
   forms:
     en: [distributions, law]
   home: P1/03-random-variables/02-rv-distributions
@@ -136,6 +154,7 @@
 - id: distribution-function
   term:
     en: distribution function
+    vi: hàm phân phối
   forms:
     en: [distribution functions, cumulative distribution function]
   home: P1/03-random-variables/03-rv-distribution-functions
@@ -143,6 +162,7 @@
 - id: discrete-random-variable
   term:
     en: discrete random variable
+    vi: biến ngẫu nhiên rời rạc
   forms:
     en: [discrete random variables]
   home: P1/03-random-variables/04-rv-discrete
@@ -150,6 +170,7 @@
 - id: probability-mass-function
   term:
     en: probability mass function
+    vi: hàm khối xác suất
   forms:
     en: [probability mass functions, pmf]
   home: P1/03-random-variables/04-rv-discrete
@@ -157,6 +178,7 @@
 - id: density
   term:
     en: density
+    vi: mật độ
   forms:
     en: [densities, probability density]
   home: P1/03-random-variables/05-rv-densities
@@ -164,6 +186,7 @@
 - id: quantile-function
   term:
     en: quantile function
+    vi: hàm phân vị
   forms:
     en: [quantile functions]
   home: P1/03-random-variables/07-rv-quantiles
@@ -171,6 +194,7 @@
 - id: median
   term:
     en: median
+    vi: trung vị
   forms:
     en: [medians]
   home: P1/03-random-variables/07-rv-quantiles
@@ -180,6 +204,7 @@
 - id: expectation
   term:
     en: expectation
+    vi: kỳ vọng
   forms:
     en: [expectations, expected value, mean]
   home: P1/04-expectation/01-exp-discrete
@@ -187,6 +212,7 @@
 - id: integrable-random-variable
   term:
     en: integrable
+    vi: khả tích
   forms:
     en: [integrable random variable]
   home: P1/04-expectation/03-exp-general
@@ -194,6 +220,7 @@
 - id: variance
   term:
     en: variance
+    vi: phương sai
   forms:
     en: [variances]
   home: P1/04-expectation/05-exp-variance
@@ -201,6 +228,7 @@
 - id: standard-deviation
   term:
     en: standard deviation
+    vi: độ lệch chuẩn
   forms:
     en: [standard deviations]
   home: P1/04-expectation/05-exp-variance
@@ -208,6 +236,7 @@
 - id: moment
   term:
     en: moment
+    vi: mômen
   forms:
     en: [moments]
   home: P1/04-expectation/05-exp-variance

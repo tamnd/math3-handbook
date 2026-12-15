@@ -1,0 +1,9 @@
+title: Không gian xác suất
+budget: 32
+concepts: [sample-space, outcome, sigma-algebra, measurable-space, event, probability-measure, probability-space, discrete-probability-space, uniform-probability, vitali-set]
+figures: [p1-sample-space, p1-coin-tree-infinite, p1-dart-board, p1-sigma-algebra, p1-union-bound, p1-continuity-below, p1-continuity-above, p1-interval-lengths, p1-geometric-probability, p1-vitali]
+sources: [kolmogorov1933, feller1968, grimmett2020, billingsley1995, blitzstein2019, grinstead1997, buffon1777, vitali1905, lebesgue1902]
+source: content/P1-probability/01-probability-spaces/chapter.yaml
+source_hash: "5e73e187"
+translator: agent
+reviewed_by: ""
