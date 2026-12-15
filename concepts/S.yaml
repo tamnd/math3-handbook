@@ -1068,6 +1068,30 @@
 
 # S4 Big Numbers
 
+# Chapter 5
+- id: partial-product
+  term:
+    en: partial product
+    vi: tích riêng
+    zh-CN: 部分积
+    ja: 部分積
+  reading:
+    ja: ぶぶんせき
+  forms:
+    en: [partial products]
+  home: S4/05-long-multiplication/02-lmul-area
+  prerequisites: [product, multiplication, area]
+- id: long-multiplication
+  term:
+    en: long multiplication
+    vi: phép nhân nhiều chữ số
+    zh-CN: 竖式乘法
+    ja: 筆算のかけ算
+  reading:
+    ja: ひっさんのかけざん
+  home: S4/05-long-multiplication/03-lmul-columns
+  prerequisites: [partial-product, carry, place-value]
+
 # S5 Fractions
 - id: equal-parts
   term:
