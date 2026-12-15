@@ -1,0 +1,9 @@
+title: Tính compact
+budget: 32
+concepts: [open-cover, subcover, metric-compact-set, sequentially-compact, epsilon-net, totally-bounded, lebesgue-number, finite-intersection-property, hilbert-cube, cantor-set]
+figures: [n3-cpt-opening, n3-cpt-no-subcover, n3-cpt-epsilon-net, n3-cpt-l2-unit-vectors, n3-cpt-lebesgue-number, n3-cpt-bisection, n3-cpt-hilbert-cube, n3-cpt-cantor-steps, n3-cpt-cantor-tree, n3-cpt-fip]
+sources: [heine1872, oconnor2006h, borel1895, lebesgue1904, frechet1906, hausdorff1914, cantor1883, cantor1884, kechris1995, rudin1976, pugh2015, tao2016b, searcoid2006, munkres2000, mathlib2026]
+source: content/N3-real-analysis/04-compactness/chapter.yaml
+source_hash: "e708dbd6"
+translator: agent
+reviewed_by: ""

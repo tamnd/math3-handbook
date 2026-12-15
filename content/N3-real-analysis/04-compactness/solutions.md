@@ -41,7 +41,7 @@ title: Solutions
 :::
 
 ::: answer chk:cpt-cantor-set
-1. The number $\tfrac14 = 0.020202\dots_3$ lies in $C$. The number $\tfrac{3}{10} = 0.02200220\dots_3$ lies in $C$, as the steps $0.9, 2.7, 2.1, 0.3$ of the multiplication by $3$ show. The number $\tfrac59$ lies in the removed interval $(\tfrac13, \tfrac23)$, so it does not lie in $C$. The number $\tfrac79 = 0.20222\dots_3$ lies in $C$, and it is the left end of the interval $[\tfrac79, \tfrac89]$ of $C_2$.
+1. The number $\tfrac14 = 0.020202\dots_3$ lies in $C$. The number $\tfrac{3}{10} = 0.02200220\dots_3$ lies in $C$, as the steps $0.9, 2.7, 2.1, 0.3$ of the multiplication by $3$ show. The number $\tfrac59$ lies in the removed interval $(\tfrac13, \tfrac23)$, so it does not lie in $C$. The number $\tfrac79 = 0.20222\dots_3$ lies in $C$, and it is the right end of the interval $[\tfrac23, \tfrac79]$ of $C_2$.
 2. If $x = \sum_k a_k 3^{-k}$ with $a_k \in \{0, 2\}$, then $1 - x = \sum_k (2 - a_k) 3^{-k}$, since $\sum_k 2 \cdot 3^{-k} = 1$. The digits $2 - a_k$ again lie in $\{0, 2\}$. So $x \in C$ implies $1 - x \in C$ by @prop:cpt-cantor-digits, and the converse follows by applying this to $1 - x$.
 3. The stage $C_{10}$ has $2^{10} = 1024$ intervals of length $3^{-10}$, with the total length $(2/3)^{10} = 1024/59049 \approx 0.0173$.
 :::

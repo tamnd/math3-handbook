@@ -29,7 +29,7 @@ Phép lấy cực đại trên hữu hạn tọa độ là bước không còn �
 Nhiều không gian đầy đủ là tập con của một không gian đầy đủ lớn hơn. Định lý tiếp theo cho biết những tập con nào thừa hưởng tính chất này.
 
 ::: theorem thm:cmpl-closed-subspace (Các không gian con đầy đủ)
-Cho $Y$ là một tập con của một không gian mêtric $X$, với mêtric không gian con.
+Cho $Y$ là một tập con của một không gian mêtric $X$, với mêtric cảm sinh.
 
 1. Nếu $Y$ đầy đủ, thì $Y$ là một tập đóng của $X$.
 2. Nếu $X$ đầy đủ và $Y$ là một tập đóng của $X$, thì $Y$ đầy đủ.
@@ -56,7 +56,7 @@ Phần 1 đúng trong mỗi không gian mêtric $X$, đầy đủ hay không. N�
 
 Hai mêtric có cùng các tập mở không nhất thiết thống nhất về tính đầy đủ. Trên $\mathbb{R}$, mêtric $d(x, y) = |\arctan x - \arctan y|$ tương đương với mêtric thông thường. Mêtric thông thường làm cho $\mathbb{R}$ đầy đủ, còn với $d$ thì dãy $x_n = n$ là một dãy Cauchy không có giới hạn (phần 4 của @ex:cmpl-cauchy-examples). Theo chiều ngược lại, $(0, 1)$ không đầy đủ với mêtric thông thường, và @exr:cmpl-open-interval cho một mêtric tương đương trên $(0, 1)$ mà với nó khoảng này đầy đủ.
 
-Vậy tính đầy đủ là một tính chất của mêtric, và các tập mở không quyết định nó. G1 gọi một tính chất chỉ phụ thuộc vào các tập mở là một tính chất tôpô, và tính đầy đủ không phải là một tính chất như vậy. Tuy nhiên, các mêtric so sánh được có cùng các dãy Cauchy và cùng các dãy hội tụ. Vậy nếu $d$ và $d'$ thỏa mãn @eq:ms-comparable, thì $X$ đầy đủ đối với $d$ khi và chỉ khi nó đầy đủ đối với $d'$.
+Vậy tính đầy đủ là một tính chất của mêtric, và các tập mở không quyết định nó. G1 gọi một tính chất chỉ phụ thuộc vào các tập mở là một tính chất tô pô, và tính đầy đủ không phải là một tính chất như vậy. Tuy nhiên, các mêtric so sánh được có cùng các dãy Cauchy và cùng các dãy hội tụ. Vậy nếu $d$ và $d'$ thỏa mãn @eq:ms-comparable, thì $X$ đầy đủ đối với $d$ khi và chỉ khi nó đầy đủ đối với $d'$.
 
 ::: check chk:cmpl-complete
 1. Những tập con nào sau đây của $\mathbb{R}$ là đầy đủ: $[1, \infty)$, $\mathbb{N}$, $\{ 1 + 1/n : n \ge 1 \}$, $\mathbb{Q} \cap [0, 1]$?
