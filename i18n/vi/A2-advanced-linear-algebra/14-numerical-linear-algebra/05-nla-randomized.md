@@ -1,7 +1,7 @@
 ---
 title: Các phương pháp ngẫu nhiên
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/05-nla-randomized.md
-source_hash: "8fd41fa6"
+source_hash: "464336c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Nếu $A$ có hạng $k$ và $\Omega$ có cỡ $n \times k$ với các phần t�
 Viết phân tích giá trị kỳ dị rút gọn $A = U_k \Sigma_k V_k^{\mathsf T}$ với $U_k$ cỡ $m \times k$ và $V_k$ cỡ $n \times k$. Khi đó $A \Omega = U_k \Sigma_k (V_k^{\mathsf T} \Omega)$. Các phần tử của ma trận $V_k^{\mathsf T} \Omega$ cỡ $k \times k$ cũng độc lập và có phân phối chuẩn tắc, vì $V_k$ có các cột trực chuẩn. Định thức của nó là một đa thức khác không theo các phần tử này, nên nó triệt tiêu với xác suất 0. Vậy $V_k^{\mathsf T} \Omega$ khả nghịch, và $A \Omega$ có không gian cột của $U_k$, cũng là không gian cột của $A$. Khi đó $QQ^{\mathsf T}$ là phép chiếu trực giao lên không gian đó, và nó giữ nguyên mọi cột của $A$.
 :::
 
-Một ma trận hạng đầy đủ có các giá trị kỳ dị giảm nhanh thì gần một ma trận hạng $k$, và khi đó cùng cách lấy mẫu gần như hoạt động. N. Halko, P. Martinsson và J. Tropp đã chứng minh [@halko2011], Theorem 10.6, rằng với $p \ge 2$, sai số trung bình trên $\Omega$ ngẫu nhiên thỏa
+Một ma trận hạng đầy đủ có các giá trị kỳ dị giảm nhanh thì gần một ma trận hạng $k$, và khi đó cùng cách lấy mẫu gần như hoạt động. N. Halko, P.-G. Martinsson và J. Tropp đã chứng minh [@halko2011], Theorem 10.6, rằng với $p \ge 2$, sai số trung bình trên $\Omega$ ngẫu nhiên thỏa
 $$ \mathbb{E} \, \lVert A - Q Q^{\mathsf T} A \rVert_2 \le \left( 1 + \sqrt{\frac{k}{p - 1}} \right) \sigma_{k + 1} + \frac{e \sqrt{k + p}}{p} \left( \sum_{j > k} \sigma_j^2 \right)^{1/2} . $$ {#eq:nla-halko}
 Vậy một vài mẫu thêm đưa sai số về trong phạm vi một thừa số vừa phải của giá trị tốt nhất có thể $\sigma_{k + 1}$, trừ khi phần đuôi $\sum_{j > k} \sigma_j^2$ lớn. Khi các giá trị kỳ dị giảm chậm, $q$ bước lũy thừa sẽ giúp ích: lấy mẫu $(A A^{\mathsf T})^q A$ thay cho $A$. Các giá trị kỳ dị của nó là $\sigma_j^{2q + 1}$, nên phần đuôi co lại nhanh hơn nhiều. Mỗi bước lũy thừa tốn thêm hai phép nhân, và đoạn mã trực chuẩn hóa giữa chúng để các giá trị kỳ dị nhỏ không bị mất do làm tròn. @fig:nla-rsvd-error cho thấy sai số với $k = 10$ khi $p$ tăng.
 
