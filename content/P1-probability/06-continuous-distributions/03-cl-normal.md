@@ -38,7 +38,7 @@ Examples of variables that are close to normal:
 - the sum of the numbers shown by 100 dice (Chapter 11 explains why);
 - the position of a small particle in a liquid after some time, along one axis.
 
-A non-example: the income of a person chosen at random. Incomes are positive, and a few people earn far more than the mean. The density has a long tail to the right and no symmetry. A normal law would give negative incomes with a positive probability, and far too few large incomes. The log-normal law of @sec:cl-normal-functions fits incomes better.
+A non-example: the income of a person chosen at random. Incomes are positive, and a few people earn far more than the mean. The density has a long tail to the right and no symmetry. A normal law would give far too few large incomes. The log-normal law of @sec:cl-normal-functions fits incomes better.
 
 ## Mean, variance and affine maps
 

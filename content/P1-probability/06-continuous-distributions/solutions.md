@@ -29,7 +29,7 @@ title: Solutions
 :::
 
 ::: answer chk:cl-normal-functions
-1. $\mathbb{E}[V] = 4$ and $\operatorname{Var}(V) = 8$. The law $\chi^2(4)$ is $\operatorname{Gamma}(2, \frac12)$, with the density $\frac14 x e^{-x/2}$. Integration by parts gives $\mathbb{P}(V > 4) = e^{-2}(1 + 2) = 3e^{-2} \approx 0.406$. This is the formula of @sec:cl-gamma-beta for $Q(t)$, with $r = 2$, $\lambda = \frac12$ and $t = 4$.
+1. $\mathbb{E}[V] = 4$ and $\operatorname{Var}(V) = 8$. The law $\chi^2(4)$ is $\operatorname{Gamma}(2, \frac12)$, with the density $\frac14 x e^{-x/2}$. Integration by parts gives $\mathbb{P}(V > 4) = e^{-2}(1 + 2) = 3e^{-2} \approx 0.406$.
 2. By @prop:cl-cauchy-tangent, $F(x) = \frac14$ means $\arctan\big( (x - 1)/2 \big) = -\frac\pi4$, so $x = -1$. In the same way the upper quartile is $3$. So $\mathbb{P}(X > 3) = \frac14$.
 3. $Y = e^X$ with $X \sim \mathcal{N}(0, 1)$. So $\mathbb{P}(Y \le 1) = \mathbb{P}(X \le 0) = \frac12$, and $\mathbb{P}(Y > e^2) = \mathbb{P}(X > 2) = 1 - \Phi(2) \approx 0.0228$.
 :::
@@ -58,7 +58,7 @@ title: Solutions
 ::: solution exr:cl-uniform-basics
 1. $f(x) = \frac16$ for $2 \le x \le 8$ and $f(x) = 0$ otherwise. $F(x) = 0$ for $x < 2$, $F(x) = (x - 2)/6$ for $2 \le x \le 8$, and $F(x) = 1$ for $x > 8$.
 2. $\mathbb{P}(3 < X \le 5) = \frac26 = \frac13$. The mean is 5, and the variance is $\frac{36}{12} = 3$.
-3. $\mathbb{P}(X > 5 \mid X > 3) = \frac{3/6}{5/6} = \frac35$, while $\mathbb{P}(X > 4) = \frac46 = \frac23$. They differ. After 1 unit of the possible range has passed, a further wait of 2 units is less likely than at the start, because the end at 8 comes nearer. The uniform law has memory.
+3. $\mathbb{P}(X > 5 \mid X > 3) = \frac{3/6}{5/6} = \frac35$, while $\mathbb{P}(X > 4) = \frac46 = \frac23$. They differ. The end at 8 comes nearer as time passes, so the uniform law has memory.
 :::
 
 ::: solution exr:cl-gamma-beta-values
@@ -100,7 +100,7 @@ What remains under the integral is the density of $\mathcal{N}(\mu + s\sigma^2, 
 ::: solution exr:cl-normalcdf-compute
 1. The test `TestErrorTable` of the package prints the table of @sec:cl-normal with `go test -v`. It also checks that from $n = 8$ on each doubling of $n$ divides the error by a factor between 12 and 20.
 2. The smallest even $n$ with the error below $10^{-10}$ is 138. The bound is below $10^{-10}$ only from $n = 358$ on. The ratio $(358/138)^4 \approx 45$ is the factor by which the bound overestimates the error, as in the comparison $9.6 \cdot 10^{-8}$ against $2.1 \cdot 10^{-9}$ for $n = 64$.
-3. For $x = 5$, `1 - Phi(5, 64)` gives $2.86685 \cdot 10^{-7}$, while `PhiErf(-5)` gives $2.86652 \cdot 10^{-7}$. The small error of Simpson's rule is large compared with the tail. For $x = 10$, `1 - Phi(10, 64)` gives $2.2 \cdot 10^{-16}$, while the true value is $7.62 \cdot 10^{-24}$. Near 1, a `float64` has the spacing about $10^{-16}$, so the difference of two numbers close to 1 loses all digits of the tail. The function `math.Erfc` computes $1 - \operatorname{erf}$ directly for large arguments, so `PhiErf(-10)` keeps the full relative precision. With `math.Erf` it would compute $1 - \operatorname{erf}$ as a difference, with the same loss.
+3. For $x = 5$, `1 - Phi(5, 64)` gives $2.86685 \cdot 10^{-7}$, while `PhiErf(-5)` gives $2.86652 \cdot 10^{-7}$. The small error of Simpson's rule is large compared with the tail. For $x = 10$, `1 - Phi(10, 64)` gives $2.2 \cdot 10^{-16}$, while the true value is $7.62 \cdot 10^{-24}$. Near 1, a `float64` has the spacing about $10^{-16}$, so the difference loses all digits of the tail. The function `math.Erfc` computes $1 - \operatorname{erf}$ directly for large arguments, so `PhiErf(-10)` keeps the full relative precision. With `math.Erf` it would compute $1 - \operatorname{erf}$ as a difference, with the same loss.
 :::
 
 ::: solution exr:cl-lean-normal-integrates
