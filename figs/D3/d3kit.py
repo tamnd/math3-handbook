@@ -181,3 +181,82 @@ def factor_critical(adj, vs=None):
 
 
 __all__ += ["deficiency", "factor_critical", "gallai_edmonds", "is_matching", "nu", "odd_count"]
+
+
+# Edge colorings, for the figures of Chapter 6. A coloring is a dict from the edge key (u, v), u < v, to a color
+# 1, 2, ...; color i is drawn in series i with the dash pattern i, so that the classes also differ in grey print.
+def ecolor(c, p, q, i, width: float = style.CURVE * 1.4):
+    c.segment(p, q, color=f"series{i}", width=width, dash=style.SERIES_DASH[i - 1])
+
+
+def proper_edge(col):
+    """Whether no two edges with a common end have the same color."""
+    seen = set()
+    for (u, v), x in col.items():
+        if (u, x) in seen or (v, x) in seen:
+            return False
+        seen |= {(u, x), (v, x)}
+    return True
+
+
+def edge_colorings(edges, k, first=True):
+    """The edge colorings of the graph with the given edges with colors 1..k, by search; with first, only the
+    first one found (or None)."""
+    es = [key(e) for e in edges]
+    out, col = [], {}
+
+    def go(i):
+        if i == len(es):
+            out.append(dict(col))
+            return first
+        u, v = es[i]
+        used = {x for f, x in col.items() if u in f or v in f}
+        for x in range(1, k + 1):
+            if x not in used:
+                col[es[i]] = x
+                if go(i + 1):
+                    return True
+                del col[es[i]]
+        return False
+
+    go(0)
+    return (out[0] if out else None) if first else out
+
+
+__all__ += ["ecolor", "edge_colorings", "proper_edge"]
+
+
+# The fan of fig:ecol-fan, fig:ecol-rotation and fig:ecol-path-swap: a vertex u with the neighbours v0, v1, v2 on an
+# arc above it, short stubs for the other edges at v0, v1, v2, and the path v1 y z. Colors 1 to 4 (Δ = 3).
+FAN_POS = {"u": (0.0, 0.0), "v0": (-1.25, 0.35), "v1": (-0.45, 1.2), "v2": (0.75, 1.05), "y": (-0.85, 2.0),
+           "z": (0.15, 2.25), "a0": (-2.0, 0.85), "b0": (-2.05, 0.0), "a1": (-1.25, 1.65), "a2": (1.55, 1.6),
+           "b2": (1.6, 0.75)}
+FAN_LAB = {"u": "u", "v0": "v_0", "v1": "v_1", "v2": "v_2", "y": "y", "z": "z"}
+FAN_LPOS = {"u": "below", "v0": "below", "v1": "right", "v2": "below right", "y": "left", "z": "right"}
+
+
+def free_colors(col, v, k=4):
+    return [x for x in range(1, k + 1) if not any(y == x and v in e for e, y in col.items())]
+
+
+def draw_fan(c, col, thick=(), missing=True, show=("u", "v0", "v1", "v2")):
+    """Draw the colored edges of col, uv0 dashed grey if it has no color, the edges in thick thicker, and the
+    free colors of the named vertices as a set next to them."""
+    if ("u", "v0") not in col:
+        c.segment(FAN_POS["u"], FAN_POS["v0"], color="muted", width=style.CTRL, dash="dashed")
+    for e, x in col.items():
+        ecolor(c, FAN_POS[e[0]], FAN_POS[e[1]], x, width=style.CURVE * (2.2 if e in thick else 1.1))
+    for v, p in FAN_POS.items():
+        if v in FAN_LAB:
+            c.point(p, FAN_LAB[v], pos=FAN_LPOS[v], r=2.4)
+        else:
+            c.point(p, r=1.4, color="muted")
+    if missing:
+        off = {"u": (0.45, -0.05), "v0": (0.05, 0.42), "v1": (0.5, -0.2), "v2": (-0.15, 0.45)}
+        for v in show:
+            q = (FAN_POS[v][0] + off[v][0], FAN_POS[v][1] + off[v][1])
+            c.label(q, r"\{" + ",".join(map(str, free_colors(col, v))) + r"\}", pos="center", color="muted",
+                    size="small")
+
+
+__all__ += ["FAN_POS", "draw_fan", "free_colors"]

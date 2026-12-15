@@ -1,0 +1,10 @@
+key: vizing1964
+type: article
+authors: [Vadim G. Vizing]
+title: On an estimate of the chromatic class of a p-graph
+journal: Diskretnyi Analiz
+volume: 3
+year: 1964
+pages: 25-30
+open: false
+note: In Russian. Proves that a multigraph with largest degree d and largest edge multiplicity p has an edge coloring with at most d + p colors, so a simple graph needs at most d + 1.

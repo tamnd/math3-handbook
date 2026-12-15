@@ -1,0 +1,12 @@
+key: holyer1981
+type: article
+authors: [Ian Holyer]
+title: The NP-completeness of edge-coloring
+journal: SIAM Journal on Computing
+volume: 10
+number: 4
+year: 1981
+pages: 718-720
+doi: 10.1137/0210055
+open: false
+note: Shows that it is NP-complete to decide whether a cubic graph has an edge coloring with three colors, by a reduction from satisfiability.

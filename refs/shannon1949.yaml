@@ -1,0 +1,11 @@
+key: shannon1949
+type: article
+authors: [Claude E. Shannon]
+title: A theorem on coloring the lines of a network
+journal: Journal of Mathematics and Physics
+volume: 28
+year: 1949
+pages: 148-151
+doi: 10.1002/sapm1949281148
+open: false
+note: Proves that the edges of a multigraph with largest degree d can be colored with at most 3d/2 colors, and that the triangle with multiple edges needs that many.

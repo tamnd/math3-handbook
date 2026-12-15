@@ -1,0 +1,12 @@
+key: misra1992
+type: article
+authors: [Jayadev Misra, David Gries]
+title: A constructive proof of Vizing's theorem
+journal: Information Processing Letters
+volume: 41
+number: 3
+year: 1992
+pages: 131-133
+doi: 10.1016/0020-0190(92)90041-S
+open: false
+note: A short proof of Vizing's theorem that colors the edges one at a time with fans and two-colored paths, and so gives an algorithm with time O(nm).

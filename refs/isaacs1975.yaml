@@ -1,0 +1,12 @@
+key: isaacs1975
+type: article
+authors: [Rufus Isaacs]
+title: Infinite families of nontrivial trivalent graphs which are not Tait colorable
+journal: The American Mathematical Monthly
+volume: 82
+number: 3
+year: 1975
+pages: 221-239
+doi: 10.2307/2319844
+open: false
+note: Builds infinite families of cubic graphs without edge colorings by three colors, among them the flower snarks.

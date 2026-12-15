@@ -1044,6 +1044,8 @@ symbols:
     local:
       - scope: N2/03-curves
         meaning: the arc length of a curve, the supremum of the lengths of its inscribed polygons
+      - scope: D3
+        meaning: the line graph of the graph G, with the edges of G as vertices
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -2221,6 +2223,9 @@ symbols:
     meaning: the Möbius function, 0 when a square greater than 1 divides n and (-1)^k when n is a product of k distinct primes
     concept: mobius-function
     volume: T1
+    local:
+      - scope: D3
+        meaning: the multiplicity of a multigraph G, the largest number of edges that join two vertices
   - latex: '\omega(.)'
     meaning: the number of the distinct prime factors of n
     volume: T1

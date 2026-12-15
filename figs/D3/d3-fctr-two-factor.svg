@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="122.39pt" height="140pt" viewBox="0 0 122.39 140">
 <!-- figure d3-fctr-two-factor from figs/D3/d3-fctr-two-factor.py, function two_factor; fig:fctr-two-factor -->
-<metadata id="m3-figure">{"name": "d3-fctr-two-factor", "source": "figs/D3/d3-fctr-two-factor.py", "function": "two_factor", "labels": ["fig:fctr-two-factor"], "sha256": "f7a3f5ffb4455c0e5e63691710e72bbca4b78c483ba4465bdb572d545663a59c", "alt": "The octahedron again: six dots on a hexagon. The two triangles 0, 2, 4 and 1, 3, 5 are thick in the first color. The six sides of the hexagon are dashed in the second color."}</metadata>
+<metadata id="m3-figure">{"name": "d3-fctr-two-factor", "source": "figs/D3/d3-fctr-two-factor.py", "function": "two_factor", "labels": ["fig:fctr-two-factor"], "sha256": "b3d1de2fb85c2a4b248abf74633706efd9a801c14ccb0ca2cfeffcc97d67c9b2", "alt": "The octahedron again: six dots on a hexagon. The two triangles 0, 2, 4 and 1, 3, 5 are thick in the first color. The six sides of the hexagon are dashed in the second color."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.1pt" height="146.94pt" viewBox="0 0 340.1 146.94">
 <!-- figure d3-vcol-degeneracy from figs/D3/d3-vcol-degeneracy.py, function degeneracy; fig:vcol-degeneracy -->
-<metadata id="m3-figure">{"name": "d3-vcol-degeneracy", "source": "figs/D3/d3-vcol-degeneracy.py", "function": "degeneracy", "labels": ["fig:vcol-degeneracy"], "sha256": "f6e576f2503cc8de5912941cd773f7240d124c634f121b254296ac8ca64afc58", "alt": "Two panels. (a) A hexagon with three chords and a seventh vertex below, joined to the two lowest hexagon vertices; each vertex is a disk colored 1, 2 or 3, with its place in the order written beside it. (b) The same seven vertices on a line in that order, the edges drawn as arcs above the line; no vertex has more than two arcs going to its left."}</metadata>
+<metadata id="m3-figure">{"name": "d3-vcol-degeneracy", "source": "figs/D3/d3-vcol-degeneracy.py", "function": "degeneracy", "labels": ["fig:vcol-degeneracy"], "sha256": "4dcc46e56e76a086f4ad49ca21a08839edede0c010d6ec03c2ddab2eb93427fb", "alt": "Two panels. (a) A hexagon with three chords and a seventh vertex below, joined to the two lowest hexagon vertices; each vertex is a disk colored 1, 2 or 3, with its place in the order written beside it. (b) The same seven vertices on a line in that order, the edges drawn as arcs above the line; no vertex has more than two arcs going to its left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

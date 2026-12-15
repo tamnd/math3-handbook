@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="164.25pt" height="101.26pt" viewBox="0 0 164.25 101.26">
 <!-- figure d3-ham-toughness from figs/D3/d3-ham-toughness.py, function toughness; fig:ham-toughness -->
-<metadata id="m3-figure">{"name": "d3-ham-toughness", "source": "figs/D3/d3-ham-toughness.py", "function": "toughness", "labels": ["fig:ham-toughness"], "sha256": "db2d228eb863ca989036bf189558094f14a83c0c5b6cd6a63c3288de22b36e73", "alt": "Two colored dots s above and t below. Between them, three groups: a triangle on the left, an edge in the middle and one dot on the right. Each group is joined to both s and t."}</metadata>
+<metadata id="m3-figure">{"name": "d3-ham-toughness", "source": "figs/D3/d3-ham-toughness.py", "function": "toughness", "labels": ["fig:ham-toughness"], "sha256": "2f1b3819ca6078d2c7865a3d442d3d74717b8227a244fba08669cb084fa395da", "alt": "Two colored dots s above and t below. Between them, three groups: a triangle on the left, an edge in the middle and one dot on the right. Each group is joined to both s and t."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

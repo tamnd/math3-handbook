@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.04pt" height="149.13pt" viewBox="0 0 301.04 149.13">
 <!-- figure d3-vcol-hajos from figs/D3/d3-vcol-hajos.py, function hajos; fig:vcol-hajos -->
-<metadata id="m3-figure">{"name": "d3-vcol-hajos", "source": "figs/D3/d3-vcol-hajos.py", "function": "hajos", "labels": ["fig:vcol-hajos"], "sha256": "45a0ddf20d74a59a2b194a943848d26607ed092453251a9bfa8d51ac04af8021", "alt": "Two panels. (a) Two copies of K4 that share the bottom vertex x: on the left x, a, b, y1 and on the right x, c, d, y2; the edges from x up to y1 and to y2 are dashed. (b) The same drawing without the dashed edges and with a new thick edge joining y1 and y2 at the top: the Moser spindle."}</metadata>
+<metadata id="m3-figure">{"name": "d3-vcol-hajos", "source": "figs/D3/d3-vcol-hajos.py", "function": "hajos", "labels": ["fig:vcol-hajos"], "sha256": "5c966357ab0e20f7f24dd113750769e259ad66301a2caa2c0e1fa8c769416f95", "alt": "Two panels. (a) Two copies of K4 that share the bottom vertex x: on the left x, a, b, y1 and on the right x, c, d, y2; the edges from x up to y1 and to y2 are dashed. (b) The same drawing without the dashed edges and with a new thick edge joining y1 and y2 at the top: the Moser spindle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

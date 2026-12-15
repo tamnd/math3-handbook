@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="107.37pt" height="129.46pt" viewBox="0 0 107.37 129.46">
 <!-- figure d3-gmat-edge-cover from figs/D3/d3-gmat-edge-cover.py, function edge_cover; fig:gmat-edge-cover -->
-<metadata id="m3-figure">{"name": "d3-gmat-edge-cover", "source": "figs/D3/d3-gmat-edge-cover.py", "function": "edge_cover", "labels": ["fig:gmat-edge-cover"], "sha256": "4d8a6106b2ccc102634c506c95d3d01426ed0fef03e72cac5f90807ae8da5975", "alt": "A pentagon 0, 1, 2, 3, 4 with a dot 5 above 0 and a dot 6 below right of 2. Thick lines 05, 26 and 34 form a maximum matching. The line 12 is thick in a second color: it covers the dot 1, which the matching misses."}</metadata>
+<metadata id="m3-figure">{"name": "d3-gmat-edge-cover", "source": "figs/D3/d3-gmat-edge-cover.py", "function": "edge_cover", "labels": ["fig:gmat-edge-cover"], "sha256": "cc94ffaef3bd72af110e847fc7a75e1586f1fea2234cfbb7978ed9a8e3410db4", "alt": "A pentagon 0, 1, 2, 3, 4 with a dot 5 above 0 and a dot 6 below right of 2. Thick lines 05, 26 and 34 form a maximum matching. The line 12 is thick in a second color: it covers the dot 1, which the matching misses."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

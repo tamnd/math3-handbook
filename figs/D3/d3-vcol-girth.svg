@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.64pt" height="157.77pt" viewBox="0 0 336.64 157.77">
 <!-- figure d3-vcol-girth from figs/D3/d3-vcol-girth.py, function girth_fig; fig:vcol-girth -->
-<metadata id="m3-figure">{"name": "d3-vcol-girth", "source": "figs/D3/d3-vcol-girth.py", "function": "girth_fig", "labels": ["fig:vcol-girth"], "sha256": "c938d8c3679d277602d5c672a350b24a8262f2e6bc1724960d192819d01254cc", "alt": "Two drawings of the same fourteen vertices on a circle. (a) A random graph; the edges of its few cycles of length three or four are thick and colored, and one vertex on each such cycle is hollow. (b) The graph after the hollow vertices and their edges are removed: every cycle left has length five or more."}</metadata>
+<metadata id="m3-figure">{"name": "d3-vcol-girth", "source": "figs/D3/d3-vcol-girth.py", "function": "girth_fig", "labels": ["fig:vcol-girth"], "sha256": "bd956a2e7741637782a98d70f5955709b4993f7a1026deaa8ce49e4c0c00aef6", "alt": "Two drawings of the same fourteen vertices on a circle. (a) A random graph; the edges of its few cycles of length three or four are thick and colored, and one vertex on each such cycle is hollow. (b) The graph after the hollow vertices and their edges are removed: every cycle left has length five or more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

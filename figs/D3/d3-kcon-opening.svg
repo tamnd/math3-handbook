@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.83pt" height="91.41pt" viewBox="0 0 284.83 91.41">
 <!-- figure d3-kcon-opening from figs/D3/d3-kcon-opening.py, function opening; fig:kcon-opening -->
-<metadata id="m3-figure">{"name": "d3-kcon-opening", "source": "figs/D3/d3-kcon-opening.py", "function": "opening", "labels": ["fig:kcon-opening"], "sha256": "d1b49db40451dbe8adef9f746e747ecded3d3fb3f5faff80cd0251ad324ee7fd", "alt": "Ten dots a to j joined by lines in four colors. On the left, a, b, c and d form a four-sided shape with the diagonal ac. The dot d also lies on a second four-sided shape d, e, f, g. A single thick line joins f to h, and h, i and j form a triangle on the right. The dots d, f and h are drawn hollow and larger."}</metadata>
+<metadata id="m3-figure">{"name": "d3-kcon-opening", "source": "figs/D3/d3-kcon-opening.py", "function": "opening", "labels": ["fig:kcon-opening"], "sha256": "a625f2d3adada09304a9e19b0b2ad4ac5fd85e586f5eddae471533ec9183db89", "alt": "Ten dots a to j joined by lines in four colors. On the left, a, b, c and d form a four-sided shape with the diagonal ac. The dot d also lies on a second four-sided shape d, e, f, g. A single thick line joins f to h, and h, i and j form a triangle on the right. The dots d, f and h are drawn hollow and larger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="237.13pt" height="115.54pt" viewBox="0 0 237.13 115.54">
 <!-- figure d3-gmat-opening from figs/D3/d3-gmat-opening.py, function opening; fig:gmat-opening -->
-<metadata id="m3-figure">{"name": "d3-gmat-opening", "source": "figs/D3/d3-gmat-opening.py", "function": "opening", "labels": ["fig:gmat-opening"], "sha256": "8dc0982957b41e7bea868ad5bf0a72162654e6ddbfd43281af398dbbca5a60d1", "alt": "Two dots s and t at the top, joined by a line. Below them four groups in four colors: a triangle a, b, c; a triangle d, e, f; a single dot g; and a triangle h, i, j. Lines join s to a, b, d and g, and t to f, g, h and i."}</metadata>
+<metadata id="m3-figure">{"name": "d3-gmat-opening", "source": "figs/D3/d3-gmat-opening.py", "function": "opening", "labels": ["fig:gmat-opening"], "sha256": "46091c649daa9b5cabe37d02e79fde65f9f1d93e96486a4436fda899f4e4847b", "alt": "Two dots s and t at the top, joined by a line. Below them four groups in four colors: a triangle a, b, c; a triangle d, e, f; a single dot g; and a triangle h, i, j. Lines join s to a, b, d and g, and t to f, g, h and i."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

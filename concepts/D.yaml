@@ -1827,3 +1827,68 @@
     vi: [các thứ tự khử hoàn hảo]
   home: D3/05-vertex-coloring/07-vcol-perfect
   prerequisites: [simplicial-vertex]
+
+# D3 Chapter 6 Edge coloring
+- id: graph-line-graph
+  term:
+    en: line graph
+    vi: đồ thị đường
+  forms:
+    en: [line graphs]
+    vi: [các đồ thị đường]
+  home: D3/06-edge-coloring/01-ecol-line-graphs
+  prerequisites: [simple-graph]
+- id: class-one-graph
+  term:
+    en: class one
+    vi: lớp một
+  forms:
+    en: [class 1, class one graph, class one graphs]
+    vi: [đồ thị lớp một]
+  home: D3/06-edge-coloring/04-ecol-classes
+  prerequisites: [chromatic-index]
+- id: class-two-graph
+  term:
+    en: class two
+    vi: lớp hai
+  forms:
+    en: [class 2, class two graph, class two graphs]
+    vi: [đồ thị lớp hai]
+  home: D3/06-edge-coloring/04-ecol-classes
+  prerequisites: [chromatic-index]
+- id: overfull-graph
+  term:
+    en: overfull graph
+    vi: đồ thị quá đầy
+  forms:
+    en: [overfull graphs, overfull]
+    vi: [các đồ thị quá đầy, quá đầy]
+  home: D3/06-edge-coloring/04-ecol-classes
+  prerequisites: [matching, chromatic-index]
+- id: vizing-fan
+  term:
+    en: Vizing fan
+    vi: quạt Vizing
+  forms:
+    en: [Vizing fans, fan, fans]
+    vi: [các quạt Vizing, quạt]
+  home: D3/06-edge-coloring/03-ecol-vizing
+  prerequisites: [edge-coloring]
+- id: snark
+  term:
+    en: snark
+    vi: snark
+  forms:
+    en: [snarks]
+    vi: [các snark]
+  home: D3/06-edge-coloring/04-ecol-classes
+  prerequisites: [chromatic-index, bridge, regular-graph]
+- id: tait-coloring
+  term:
+    en: Tait coloring
+    vi: tô màu Tait
+  forms:
+    en: [Tait colorings]
+    vi: [các cách tô màu Tait]
+  home: D3/06-edge-coloring/06-ecol-tait
+  prerequisites: [edge-coloring, regular-graph]
