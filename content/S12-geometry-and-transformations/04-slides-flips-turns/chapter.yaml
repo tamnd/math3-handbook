@@ -1,0 +1,5 @@
+title: "Slides, flips and turns"
+budget: 26
+concepts: [geometric-transformation, image-of-point, rigid-motion, translation, reflection-in-a-line, rotation-about-a-point, centre-of-rotation]
+figures: [s12-mov-opening, s12-mov-tracing, s12-mov-not-rigid, s12-mov-slide-arrows, s12-mov-slide-grid, s12-mov-two-slides, s12-mov-flip-def, s12-mov-flip-axes, s12-mov-flip-diagonal, s12-mov-turn-def, s12-mov-half-turn, s12-mov-quarter-turn, s12-mov-find-centre, s12-mov-line-to-line, s12-mov-sense, s12-mov-two-flips]
+sources: [joyce1996c, kleiner1986, coxeter1967, jacobs2003, kiselev2006, armstrong1988]

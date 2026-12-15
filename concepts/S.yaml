@@ -3541,6 +3541,68 @@
   prerequisites: [angle-turn, vertex-of-angle, ray]
 
 # S12 Chapter 4
+- id: geometric-transformation
+  term:
+    en: transformation
+    vi: phép biến hình
+  forms:
+    en: [transformations, transformation of the plane, transformations of the plane]
+    vi: [các phép biến hình]
+  home: S12/04-slides-flips-turns/01-mov-moves
+  prerequisites: [point]
+- id: image-of-point
+  term:
+    en: image of a point
+    vi: ảnh của một điểm
+  forms:
+    en: [images of points]
+    vi: [ảnh của các điểm]
+  home: S12/04-slides-flips-turns/01-mov-moves
+  prerequisites: [geometric-transformation]
+- id: rigid-motion
+  term:
+    en: rigid motion
+    vi: phép dời hình
+  forms:
+    en: [rigid motions]
+    vi: [các phép dời hình]
+  home: S12/04-slides-flips-turns/01-mov-moves
+  prerequisites: [geometric-transformation, length]
+- id: translation
+  term:
+    en: translation
+    vi: phép tịnh tiến
+  forms:
+    en: [translations, slide, slides]
+    vi: [các phép tịnh tiến]
+  home: S12/04-slides-flips-turns/02-mov-slides
+  prerequisites: [rigid-motion, coordinates]
+- id: reflection-in-a-line
+  term:
+    en: reflection in a line
+    vi: phép đối xứng trục
+  forms:
+    en: [reflections in a line, reflection, reflections, flip, flips]
+    vi: [các phép đối xứng trục]
+  home: S12/04-slides-flips-turns/03-mov-flips
+  prerequisites: [rigid-motion, perpendicular, line-of-symmetry]
+- id: rotation-about-a-point
+  term:
+    en: rotation
+    vi: phép quay
+  forms:
+    en: [rotations, rotation about a point, rotations about a point, turn about a point, turns about a point]
+    vi: [các phép quay]
+  home: S12/04-slides-flips-turns/04-mov-turns
+  prerequisites: [rigid-motion, angle-turn, anticlockwise]
+- id: centre-of-rotation
+  term:
+    en: centre of rotation
+    vi: tâm quay
+  forms:
+    en: [centres of rotation, centre of the turn, center of rotation]
+  home: S12/04-slides-flips-turns/04-mov-turns
+  prerequisites: [rotation-about-a-point]
 
 # S12 Chapter 5
 
