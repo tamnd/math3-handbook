@@ -3061,6 +3061,13 @@
     vi: nội suy tuyến tính
   home: S14/04-two-points/04-tpt-between
   prerequisites: [point-slope-form, linear-function]
+- id: negative-reciprocal
+  term:
+    en: negative reciprocal
+    vi: số đối của nghịch đảo
+  home: S14/05-parallel-perpendicular/02-ppl-perpendicular
+  prerequisites: [reciprocal]
+
 # S15 Polynomials and Quadratic Equations
 - id: power
   term:
