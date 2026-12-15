@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D1-discrete-mathematics/09-graphs/solutions.md
-source_hash: "2a35bed3"
+source_hash: "a80f5f95"
 translator: agent
 reviewed_by: ""
 ---
@@ -141,8 +141,18 @@ Nếu có một đồ thị $r$-chính quy trên $n$ đỉnh, thì $nr = 2m$ the
 3. Với $n = 4$, 11 đồ thị của @exr:graph-unlabelled-four có 11 dãy bậc khác nhau $(0,0,0,0)$, $(1,1,0,0)$, $(1,1,1,1)$, $(2,1,1,0)$, $(2,2,2,0)$, $(3,1,1,1)$, $(2,2,1,1)$, $(2,2,2,2)$, $(3,2,2,1)$, $(3,3,2,2)$ và $(3,3,3,3)$.
 :::
 
-::: hint exr:graph-erdos-gallai
+::: solution exr:graph-erdos-gallai
 1. Gọi $S$ là tập $k$ đỉnh đầu tiên. Vế trái đếm số đầu mút cạnh thuộc $S$. Một cạnh nằm trong $S$ cho 2 đầu mút, và có nhiều nhất $\binom{k}{2}$ cạnh như thế, cho nhiều nhất $k(k - 1)$. Một đỉnh $i > k$ có nhiều nhất $\min(d_i, k)$ cạnh đi vào $S$.
 2. Với $(3, 3, 3, 3)$, bốn bất đẳng thức là $3 \le 3$, $6 \le 6$, $9 \le 9$ và $12 \le 12$. Với $(4, 4, 4, 1, 1)$, tại $k = 2$ vế trái là $8$ và vế phải là $2 + 2 + 1 + 1 = 6$, nên điều kiện sai tại $k = 2$.
-3. Quy nạp theo $\sum d_i$. Bỏ $d_1$ và trừ 1 ở $d_1$ số hạng tiếp theo, như trong @thm:graph-havel-hakimi. Kiểm tra từng bất đẳng thức của danh sách mới bằng cách so sánh với các bất đẳng thức cũ ứng với $k$ và $k + 1$.
+3. Viết $L(k)$ và $R(k)$ cho hai vế. Ta quy nạp theo $\sum d_i$. Các số hạng 0 ở cuối không làm thay đổi bất đẳng thức nào ứng với $k$ nhỏ hơn, nên ta bỏ chúng đi và thêm các đỉnh cô lập ở cuối. Nếu không còn số hạng nào, đồ thị rỗng thỏa mãn. Vậy giả sử $d_n \ge 1$. Bất đẳng thức ứng với $k = 1$ cho $d_1 \le n - 1$, nên $n \ge 2$.
+
+Gọi $t$ là chỉ số lớn nhất với $t \le n - 1$ và $d_t = d_1$. Gọi $d'$ là $d$ sau khi giảm $d_t$ và $d_n$ đi 1. Khi đó $d'_1 \ge \dots \ge d'_n$ vẫn đúng, và $d'$ có tổng chẵn. Ta chứng minh $d'$ thỏa mãn điều kiện. Chú ý rằng $\min(d - 1, k) = \min(d, k) - 1$ nếu $d \le k$, và $\min(d - 1, k) = \min(d, k)$ nếu $d > k$.
+
+Nếu $k \ge t$, thì $L'(k) \le L(k) - 1$ và $R'(k) \ge R(k) - 1$, vì chỉ số hạng $n$ có thể làm tổng thay đổi. Nếu $k = n$, thì $L'(n) = L(n) - 2$ và $R'(n) = R(n)$.
+
+Nếu $k < t$, thì $L'(k) = L(k) = k d_1$. Nếu $d_1 \le k - 1$, thì $L'(k) \le k(k - 1)$, và tổng trong $R'(k)$ không âm. Nếu $d_1 = k$, mọi số hạng đều nhiều nhất là $k$, và $R'(k) = k(k - 1) + \sum_{i > k} d_i - 2$. Ta cần $\sum_{i > k} d_i \ge k + 2$. Nếu $t \ge k + 2$, thì $d_{k+1} = d_{k+2} = k$ và $d_n \ge 1$ cho $2k + 1$. Nếu $t = k + 1$, thì $d_{k+1} = k$, và các số hạng sau $t$ cho ít nhất 2: hoặc có hai số hạng như thế, hoặc chỉ có một, là $d_n$, và nó chẵn vì tổng $(k + 1)k + d_n$ chẵn.
+
+Nếu $k < t$ và $d_1 > k$, số hạng $t$ vẫn cho $\min(d_t - 1, k) = k$, và $R'(k) \ge R(k) - 1$. Muốn bất đẳng thức sai thì phải có $L(k) = R(k)$, tức là $k(d_1 - t + 1) = \sum_{i > t} \min(d_i, k)$. Bất đẳng thức ứng với $k + 1 \le t$ cho $(k + 1)(d_1 - t + 1) \le \sum_{i > t} \min(d_i, k + 1)$. Gọi $m$ là số các chỉ số $i > t$ với $d_i \ge k + 1$. Trừ vế theo vế ta được $d_1 - t + 1 \le m$. $m$ số hạng đó cho $k m$ vào tổng, nên $m = d_1 - t + 1$, và các số hạng $i > t$ còn lại cho 0. Nhưng muốn bất đẳng thức sai thì cũng phải có $d_n \le k$, và khi đó $d_n$ cho $d_n \ge 1$ vào tổng, mâu thuẫn.
+
+Theo giả thiết quy nạp, có một đồ thị $G'$ trên $v_1, \dots, v_n$ với các bậc $d'$. Nếu $v_t v_n$ không phải là một cạnh, ta thêm nó vào. Nếu nó là một cạnh, thì $\deg v_t = d_t - 1 \le n - 2$, nên có một đỉnh $v_r \ne v_t$ không kề với $v_t$, và $r \ne n$. Khi đó $\deg v_r = d_r \ge d_n > \deg v_n$, và $v_t$ kề với $v_n$ nhưng không kề với $v_r$. Vậy $v_r$ có ít nhất hai đỉnh kề không kề với $v_n$, và một trong hai đỉnh đó, gọi là $w$, khác $v_n$. Bỏ cạnh $v_r w$ và thêm các cạnh $v_r v_t$ và $w v_n$. Bậc của $v_r$ và $w$ không đổi, còn bậc của $v_t$ và $v_n$ tăng 1.
 :::

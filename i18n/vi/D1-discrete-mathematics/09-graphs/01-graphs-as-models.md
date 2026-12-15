@@ -1,7 +1,7 @@
 ---
 title: Đồ thị như một mô hình
 source: content/D1-discrete-mathematics/09-graphs/01-graphs-as-models.md
-source_hash: "ab639d48"
+source_hash: "21e81da4"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Phần lớn các câu hỏi trong tập sách này không cần đến cạnh b
 
 Lập luận ở phần mở đầu đúng với mọi đa đồ thị. Giả sử một hành trình bắt đầu ở đỉnh $s$, kết thúc ở đỉnh $t \ne s$, và đi qua mỗi cạnh đúng một lần. Xét một đỉnh $v$ khác $s$ và khác $t$. Mỗi lần hành trình đi tới $v$ theo một cạnh, nó rời $v$ theo một cạnh khác. Do đó các cạnh tại $v$ đi theo từng cặp, và số cạnh đó là số chẵn. Tại $s$, cạnh đầu tiên không có cạnh nào đi cặp với nó, và tại $t$, cạnh cuối cùng cũng vậy, nên hai đỉnh này có một số lẻ cạnh. Nếu hành trình kết thúc ở chính nơi nó bắt đầu, thì mọi đỉnh đều có một số chẵn cạnh.
 
-Vậy nếu có một hành trình đi qua mỗi cây cầu ở Königsberg đúng một lần, thì có nhiều nhất hai vùng đất có một số lẻ cây cầu. Cả bốn vùng đều có một số lẻ cây cầu, nên hành trình đó không tồn tại. Euler chứng minh điều này trong bài báo của ông [@euler1741]. Ông cũng phát biểu chiều ngược lại: nếu một đa đồ thị liên thông có nhiều nhất hai đỉnh có một số lẻ cạnh, thì hành trình đó tồn tại. Euler không chứng minh chiều ngược lại. Hierholzer chứng minh nó năm 1873, và Chương 10 trình bày chứng minh của ông dưới dạng một thuật toán.
+Vậy nếu có một hành trình đi qua mỗi cây cầu ở Königsberg đúng một lần, thì có nhiều nhất hai vùng đất có một số lẻ cây cầu. Cả bốn vùng đều có một số lẻ cây cầu, nên hành trình đó không tồn tại. Euler chứng minh điều này trong bài báo của ông [@euler1741]. Ông cũng phát biểu chiều ngược lại: nếu một đa đồ thị liên thông có nhiều nhất hai đỉnh có một số lẻ cạnh, thì hành trình đó tồn tại. Euler không chứng minh chiều ngược lại. Hierholzer chứng minh nó, và chứng minh của ông được in năm 1873, sau khi ông mất. Chương 10 trình bày chứng minh của ông dưới dạng một thuật toán.
 
 ::: pitfall pit:graph-drawing-is-not-graph (Hình vẽ không phải là đồ thị)
 Một hình vẽ biểu diễn một đồ thị, nhưng đồ thị chỉ là các đỉnh và danh sách các cạnh. Các chấm nằm ở đâu, các đường dài bao nhiêu, hai đường có cắt nhau hay không đều không quan trọng. Trong @fig:konigsberg, hòn đảo nằm ở bên trái của đồ thị, nhưng đặt ở chỗ nào cũng được. Hai đường cắt nhau trên hình vẽ không gặp nhau tại một đỉnh.

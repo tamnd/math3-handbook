@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D1-discrete-mathematics/09-graphs/exercises.md
-source_hash: "a6ae7879"
+source_hash: "7429a80b"
 translator: agent
 reviewed_by: ""
 ---
@@ -119,5 +119,5 @@ $$ \sum_{i=1}^{k} d_i \le k(k-1) + \sum_{i=k+1}^{n} \min(d_i, k) . $$
 
 1. Chứng minh rằng điều kiện này là cần. (Gợi ý: đếm các đầu mút của cạnh tại $k$ đỉnh đầu tiên; một cạnh nằm trong tập đó cho 2, và một cạnh nối tới một đỉnh $i > k$ cho 1.)
 2. Chứng minh rằng điều kiện này đúng với $(3, 3, 3, 3)$ và sai với $(4, 4, 4, 1, 1)$, và tìm giá trị $k$ đầu tiên làm nó sai.
-3. Chứng minh rằng điều kiện này là đủ. (Gợi ý: quy nạp theo tổng, và chứng minh rằng danh sách của @thm:graph-havel-hakimi lại thỏa mãn điều kiện này.)
+3. Chứng minh rằng điều kiện này là đủ. (Gợi ý: quy nạp theo tổng. Trừ 1 ở $d_n$ và ở số hạng cuối cùng trước $d_n$ bằng $d_1$, và chứng minh rằng danh sách mới lại thỏa mãn điều kiện này [@choudum1986].)
 :::

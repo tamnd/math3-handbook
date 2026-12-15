@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/D1-discrete-mathematics/09-graphs/notes.md
-source_hash: "45e6dbd2"
+source_hash: "86b2ac6b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Lý thuyết đồ thị bắt đầu từ bài báo của Euler về các cây 
 
 Từ “graph” (đồ thị) đến từ hóa học. Năm 1878, Sylvester so sánh các công thức của các nhà hóa học, vốn vẽ nguyên tử bằng chữ cái và liên kết bằng đường thẳng, với các bất biến của đại số, và ông gọi một hình vẽ như thế là một graph [@sylvester1878]. Đồ thị Petersen xuất hiện trong một bài báo của Kempe năm 1886. Năm 1898, Petersen dùng nó làm ví dụ về một đồ thị bậc ba mà tập cạnh không phân hoạch được thành ba cặp ghép hoàn hảo, điều mà Chương 12 sẽ giải thích. Cuốn sách đầu tiên về đồ thị do Kőnig viết năm 1936.
 
-Phép thử của @thm:graph-havel-hakimi được tìm ra hai lần: bởi Havel năm 1955 [@havel1955] và bởi Hakimi năm 1962 [@hakimi1962]. Erdős và Gallai đưa ra các bất đẳng thức của @exr:graph-erdos-gallai năm 1960. Định lý của họ có nhiều chứng minh ngắn, và một trong số đó dùng bước của Havel và Hakimi, như gợi ý của bài tập.
+Phép thử của @thm:graph-havel-hakimi được tìm ra hai lần: bởi Havel năm 1955 [@havel1955] và bởi Hakimi năm 1962 [@hakimi1962]. Erdős và Gallai đưa ra các bất đẳng thức của @exr:graph-erdos-gallai năm 1960. Định lý của họ có nhiều chứng minh ngắn. Lời giải của bài tập theo chứng minh của Choudum năm 1986 [@choudum1986].
 
 Bài toán đẳng cấu đồ thị là một trong số ít bài toán tự nhiên thuộc lớp NP mà chưa biết có thuộc P hay không và cũng chưa biết có NP-đầy đủ hay không. Thuật toán của Babai năm 2016 [@babai2016] chạy trong thời gian tựa đa thức.
 
