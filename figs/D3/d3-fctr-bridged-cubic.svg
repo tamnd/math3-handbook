@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="168.44pt" height="53.81pt" viewBox="0 0 168.44 53.81">
-<!-- figure d3-fctr-bridged-cubic from figs/D3/d3-fctr-bridged-cubic.py, function bridged_cubic; fig:fctr-bridged-cubic -->
-<metadata id="m3-figure">{"name": "d3-fctr-bridged-cubic", "source": "figs/D3/d3-fctr-bridged-cubic.py", "function": "bridged_cubic", "labels": ["fig:fctr-bridged-cubic"], "sha256": "be70d23595a1c6f74f4781b24e36e86bff14b2e2691d17aa6e2e6915fc271c03", "alt": "Two groups of five dots, left and right, joined by one horizontal line in the middle, the bridge. Each group is a square with one diagonal and a fifth dot z joined to the two dots of the square nearest the middle. A perfect matching is drawn thick: the bridge and two lines in each square."}</metadata>
+<!-- figure d3-fctr-bridged-cubic from figs/D3/d3-fctr-bridged-cubic.py, function bridged_cubic; no label -->
+<metadata id="m3-figure">{"name": "d3-fctr-bridged-cubic", "source": "figs/D3/d3-fctr-bridged-cubic.py", "function": "bridged_cubic", "labels": [], "sha256": "be70d23595a1c6f74f4781b24e36e86bff14b2e2691d17aa6e2e6915fc271c03", "alt": "Two groups of five dots, left and right, joined by one horizontal line in the middle, the bridge. Each group is a square with one diagonal and a fifth dot z joined to the two dots of the square nearest the middle. A perfect matching is drawn thick: the bridge and two lines in each square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
