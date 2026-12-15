@@ -58,6 +58,9 @@ $$ x \in (A \cup B)^{c} \iff \text{not } (x \in A \text{ or } x \in B) \iff x \n
 The middle step is De Morgan's law for statements. The second law has the same proof with "and" and "or" exchanged.
 :::
 
+::: lean thm:de-morgan-sets
+:::
+
 @fig:de-morgan-sets shows the first law. In words: an element is outside the union when it is outside both sets. The same proof gives the laws with any set $C$ in place of $U$, as $C \setminus (A \cup B) = (C \setminus A) \cap (C \setminus B)$.
 
 ::: figure fig:de-morgan-sets {fig=f1-de-morgan-sets width=1.0}

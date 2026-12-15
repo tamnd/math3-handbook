@@ -8,6 +8,9 @@ We do not define the word "set" from simpler words. No simpler words are availab
 A **set** is a collection of objects, taken together as one object. The objects in the collection are the **elements** of the set. We write $x \in A$ when $x$ is an element of the set $A$, and $x \notin A$ when it is not.
 :::
 
+::: lean def:set
+:::
+
 You can read $x \in A$ as "$x$ is in $A$", "$x$ belongs to $A$" or "$A$ contains $x$". For each object $x$ and each set $A$, the statement $x \in A$ is true or false, and $x \notin A$ is its negation. A set has no other content: it is fixed by the answers to the questions "is $x$ in it?".
 
 ## Sets given by a list

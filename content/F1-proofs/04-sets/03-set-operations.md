@@ -43,6 +43,9 @@ Let $U$ be a set, the **universal set** of the problem, and let $A \subseteq U$.
 $$ A^{c} = U \setminus A = \{x \in U \mid x \notin A\} . $$
 :::
 
+::: lean def:complement
+:::
+
 A Venn diagram draws $U$ as a rectangle and the sets as discs inside it. A point of the picture stands for a possible element, and a shaded region stands for the set that we form. @fig:venn-two shows the four operations.
 
 ::: figure fig:venn-two {fig=f1-venn-two width=1.0}

@@ -60,6 +60,9 @@ For sets $A$ and $B$, $A = B$ if and only if $A \subseteq B$ and $B \subseteq A$
 By the rule of equality, $A = B$ means that $x \in A \iff x \in B$ for all $x$. A biconditional $P \iff Q$ is true exactly when both $P \implies Q$ and $Q \implies P$ are true (Chapter 1). So $A = B$ means: for all $x$, $x \in A \implies x \in B$, and for all $x$, $x \in B \implies x \in A$. These two statements are $A \subseteq B$ and $B \subseteq A$.
 :::
 
+::: lean prop:extensionality
+:::
+
 The proposition is the main method of the chapter. To prove $A = B$, prove two inclusions: take an element of $A$ and show that it lies in $B$, then take an element of $B$ and show that it lies in $A$. Mathematicians call this method double inclusion, or element chasing.
 
 Two consequences follow at once. First, order and repetition do not change a set: $\{1, 2, 3\} = \{3, 1, 1, 2\}$, since each set is a subset of the other. Second, there is only one empty set. If $E$ and $E'$ are both sets with no elements, then $E \subseteq E'$ and $E' \subseteq E$ by part 1 of @prop:sets-subset-basics, so $E = E'$. Also, $A \subsetneq B$ holds exactly when $A \subseteq B$ and some element of $B$ is not in $A$.

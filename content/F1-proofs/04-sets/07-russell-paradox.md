@@ -18,6 +18,9 @@ There is no set $R$ such that, for each set $x$, $x \in R$ if and only if $x \no
 Suppose that such a set $R$ exists. The property holds for each set $x$, so it holds for $x = R$: $R \in R$ if and only if $R \notin R$. A statement of the form "$P$ if and only if not $P$" is false whether $P$ is true or false. This is a contradiction, so no such set exists.
 :::
 
+::: lean thm:russell
+:::
+
 The theorem is a proof by contradiction of the kind of Chapter 3, and nothing in it is a trick. The paradox lies only in the expectation that every property gives a set. The theorem says that the property "$x \notin x$" does not.
 
 There is a story with the same logic. A village has one barber, who shaves exactly those men of the village who do not shave themselves. Does the barber shave himself? If he does, he must not, and if he does not, he must. The way out is the same: no village has such a barber.

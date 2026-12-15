@@ -63,6 +63,9 @@ $$ \Bigl(\bigcup_{i \in I} A_i\Bigr)^{c} = \bigcap_{i \in I} A_i^{c} \quad\text{
 For each $x \in U$, the statement $x \notin \bigcup_i A_i$ means "not (there is an $i$ with $x \in A_i$)". By the negation rule of Chapter 2 this is "for all $i$, $x \notin A_i$", that is, $x \in \bigcap_i A_i^{c}$. The second law follows in the same way from the negation of "for all".
 :::
 
+::: lean prop:sets-de-morgan-families
+:::
+
 The index set can be any set, not only a set of integers. For each real number $r$, the line $L_r = \{(x, y) \in \mathbb{R}^2 \mid y = x + r\}$ is a set of points, and $(L_r)_{r \in \mathbb{R}}$ is a family with the index set $\mathbb{R}$. Its union is the whole plane, and two different lines of the family are disjoint. Chapter 5 shows that a family is a function from the index set to sets.
 
 ::: check chk:sets-families

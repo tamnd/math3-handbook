@@ -18,3 +18,4 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - `EDITION` pins math3-lean v0.2.0 (commit `12b45a24345e6423e212aae7b8a54177250c15ea`), Lean `leanprover/lean4:v4.36.0` and Mathlib `v4.36.0`, and `lean/book.json` is the `book.json` of that release.
 - A1 Chapter 6 has its `::: lean` boxes. `EDITION` pins math3-lean main at `2ccd6be64d72b55e57aba78b05dcf7e9c8f73fa2`, which adds the 30 ties of the chapter, and `lean/book.json` is the export of that commit.
 - F1 Chapter 1 has its `::: lean` boxes. `EDITION` pins math3-lean main at `5ac48d0b1106bcc18d9364a08f204a08994f3a62`, which adds the 13 ties of the chapter and two Lean exercises, and `lean/book.json` is the export of that commit.
+- F1 Chapter 4 has its `::: lean` boxes. `EDITION` pins math3-lean main at `956e9240e0190dad80f9c67cc64b48f69b55d09b`, which adds the 21 ties of the chapter and two Lean exercises, and `lean/book.json` is the export of that commit.

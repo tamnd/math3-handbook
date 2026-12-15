@@ -28,6 +28,9 @@ If a finite set $A$ has $n$ elements, then $\mathcal{P}(A)$ has $2^n$ elements.
 Write $A = \{a_1, a_2, \dots, a_n\}$ with the $a_i$ all different. To choose a subset $S$ of $A$, we answer $n$ questions: is $a_1$ in $S$? Is $a_2$ in $S$? And so on to $a_n$. Each question has two answers, yes or no. So there are $2 \cdot 2 \cdots 2 = 2^n$ lists of answers. Each list of answers gives one subset, the set of the $a_i$ with the answer yes. Two different lists give different subsets, since they differ in the answer for some $a_i$, and then $a_i$ is in one subset but not in the other. Each subset comes from a list: from the list of its own answers. So the subsets match the lists one to one, and there are $2^n$ of them.
 :::
 
+::: lean prop:sets-power-set-size
+:::
+
 The proof counted by a rule that you know from school: two choices, then two choices, and so on, give $2^n$ results. Chapter 7 gives a proof by induction that does not lean on this rule, and @exr:sets-power-set-induction prepares it. @fig:power-set-cube shows the lists of answers for $n = 3$ as the corners of a cube. A corner $(x_1, x_2, x_3)$ with $x_i = 1$ for yes and $x_i = 0$ for no stands for one subset.
 
 ::: figure fig:power-set-cube {fig=f1-power-set-cube width=0.55}
