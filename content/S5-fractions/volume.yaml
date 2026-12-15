@@ -1,0 +1,20 @@
+code: S5
+title: Fractions
+slug: fractions
+level: elementary
+grades: [3, 4, 5]
+budget: 220
+prerequisites: [S4]
+lean_lib: S5
+chapters:
+  - 01-equal-parts
+  - 02-number-line
+  - 03-equivalent
+  - 04-comparing
+  - 05-same-denominator
+  - 06-common-denominator
+  - 07-mixed-numbers
+  - 08-fraction-of-number
+  - 09-multiplying
+  - 10-dividing
+  - 11-fraction-stories
