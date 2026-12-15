@@ -620,3 +620,88 @@
     en: []
   home: F1/02-quantifiers/05-unique-existence
   prerequisites: [existential-quantifier, universal-quantifier]
+# F1 Chapter 3
+- id: axiom
+  term:
+    en: axiom
+  forms:
+    en: [axioms]
+  home: F1/03-proofs/01-what-a-proof-is
+  prerequisites: [statement]
+- id: theorem
+  term:
+    en: theorem
+  forms:
+    en: [theorems]
+  home: F1/03-proofs/01-what-a-proof-is
+  prerequisites: [statement]
+- id: proof
+  term:
+    en: proof
+  forms:
+    en: [proofs]
+  home: F1/03-proofs/01-what-a-proof-is
+  prerequisites: [axiom, theorem, valid-argument]
+- id: even
+  term:
+    en: even integer
+  forms:
+    en: [even integers, even, even number, even numbers]
+  home: F1/03-proofs/02-direct-proof
+  prerequisites: [existential-quantifier]
+- id: odd
+  term:
+    en: odd integer
+  forms:
+    en: [odd integers, odd, odd number, odd numbers]
+  home: F1/03-proofs/02-direct-proof
+  prerequisites: [existential-quantifier]
+- id: direct-proof
+  term:
+    en: direct proof
+  forms:
+    en: [direct proofs]
+  home: F1/03-proofs/02-direct-proof
+  prerequisites: [proof, implication]
+- id: proof-by-contrapositive
+  term:
+    en: proof by contrapositive
+  forms:
+    en: []
+  home: F1/03-proofs/03-proof-by-contrapositive
+  prerequisites: [direct-proof, contrapositive]
+- id: proof-by-contradiction
+  term:
+    en: proof by contradiction
+  forms:
+    en: [proofs by contradiction]
+  home: F1/03-proofs/04-proof-by-contradiction
+  prerequisites: [proof, negation, modus-tollens]
+- id: rational-number
+  term:
+    en: rational number
+  forms:
+    en: [rational numbers, rational]
+  home: F1/03-proofs/04-proof-by-contradiction
+  prerequisites: []
+- id: irrational-number
+  term:
+    en: irrational number
+  forms:
+    en: [irrational numbers, irrational]
+  home: F1/03-proofs/04-proof-by-contradiction
+  prerequisites: [rational-number]
+- id: proof-by-cases
+  term:
+    en: proof by cases
+  forms:
+    en: [proofs by cases]
+  home: F1/03-proofs/05-proof-by-cases
+  prerequisites: [proof, disjunction]
+- id: proof-by-exhaustion
+  term:
+    en: proof by exhaustion
+  forms:
+    en: []
+  home: F1/03-proofs/05-proof-by-cases
+  prerequisites: [proof-by-cases]

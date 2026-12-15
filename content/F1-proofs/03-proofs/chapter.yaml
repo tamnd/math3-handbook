@@ -1,0 +1,5 @@
+title: Proofs
+budget: 26
+concepts: [axiom, theorem, proof, even, odd, direct-proof, proof-by-contrapositive, proof-by-contradiction, rational-number, irrational-number, proof-by-cases, proof-by-exhaustion]
+figures: [f1-even-odd-dots, f1-proof-shapes, f1-contrapositive-arrows, f1-square-diagonal, f1-sqrt2-descent, f1-cases-tree, f1-euler-polynomial, f1-lean-goal-view]
+sources: [velleman2019, hammack2018, macbeth2023, heath1921v1, ribenboim1996, jarden1953]
