@@ -1,0 +1,9 @@
+title: Hoán vị và tổ hợp
+budget: 22
+concepts: [permutation, falling-factorial, combination, multiset-selection, multinomial-coefficient]
+figures: [d1-permutations-tree, d1-lattice-paths, d1-stars-bars, d1-anagrams, d1-round-table, d1-necklace-rotations, d1-twelvefold-way]
+sources: [lovasz2003, levin2019, stanley2012, graham1994, knuth2011, heap1963, burnside1897]
+source: content/D1-discrete-mathematics/02-permutations-combinations/chapter.yaml
+source_hash: "ede83dbd"
+translator: agent
+reviewed_by: ""
