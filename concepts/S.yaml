@@ -2097,7 +2097,7 @@
     ja: たいしょうのじく
   forms:
     en: [lines of symmetry]
-  home: S7/04-symmetry/01-symm-fold
+  home: S7/04-folding-and-turning/01-symm-fold
   prerequisites: [straight-line, flat-shape]
 - id: line-symmetric
   term:
@@ -2107,7 +2107,7 @@
     ja: 線対称
   reading:
     ja: せんたいしょう
-  home: S7/04-symmetry/01-symm-fold
+  home: S7/04-folding-and-turning/01-symm-fold
   prerequisites: [line-of-symmetry]
 - id: turn-symmetry
   term:
@@ -2117,7 +2117,7 @@
     ja: 回転対称
   reading:
     ja: かいてんたいしょう
-  home: S7/04-symmetry/04-symm-turn
+  home: S7/04-folding-and-turning/04-symm-turn
   prerequisites: [full-turn, flat-shape]
 # S7 Chapter 5
 - id: perimeter
