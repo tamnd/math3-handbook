@@ -8,7 +8,7 @@ In the town of Königsberg a river runs around an island and splits into two bra
 The seven bridges of Königsberg. Left: the river, the island $A$, the banks $B$ and $C$, and the land $D$ between the two branches. Right: one vertex for each piece of land and one edge for each bridge. The vertex $A$ has 5 edges, and $B$, $C$ and $D$ have 3 each.
 :::
 
-The picture on the right is a graph: a set of points, the vertices, and a set of lines, the edges, each between two vertices. With this picture Euler saw the answer at once. A walk that crosses each bridge once enters a piece of land as many times as it leaves it, except at the start and at the end. So all but two pieces of land must touch an even number of bridges. In Königsberg all four touch an odd number, and no such walk exists.
+The picture on the right is a graph: a set of points, the vertices, and a set of lines, the edges, each between two vertices. With this picture Euler saw the answer at once. A walk that crosses each bridge once enters a piece of land as many times as it leaves it, except at the start and at the end. So all but at most two pieces of land must touch an even number of bridges. In Königsberg all four touch an odd number, and no such walk exists.
 
 This chapter starts the part of the volume on graphs. It gives the definitions that Chapters 10 to 14 use: simple graphs, degrees, the special graphs with names, subgraphs, complements and isomorphism. The first theorem is the handshake lemma of Chapter 1 in the words of graphs. It leads to the question which lists of numbers are the degrees of a graph, and to an algorithm that answers it. The chapter ends with the two ways to store a graph in a computer, and with the Go type for graphs that the programs of Chapters 9 to 14 share.
 

@@ -92,7 +92,7 @@ for {
 ```
 
 ::: example ex:graph-hh-run (Two runs)
-Take $(3, 3, 2, 2, 2)$. Remove 3 and subtract 1 from the next three entries: $(2, 1, 1, 2)$, sorted $(2, 2, 1, 1)$. Remove 2: $(1, 0, 1)$, sorted $(1, 1, 0)$. Remove 1: $(0, 0)$. All zeros, so the list is graphic. Now take $(4, 4, 4, 1, 1)$. Remove 4: $(3, 3, 0, 0)$. Remove 3: three entries must lose 1, and one of them is 0, which becomes $-1$. The list is not graphic.
+Take $(3, 3, 2, 2, 2)$. Remove 3 and subtract 1 from the next three entries: $(2, 1, 1, 2)$, sorted $(2, 2, 1, 1)$. Remove 2: $(1, 0, 1)$, sorted $(1, 1, 0)$. Remove 1: $(0, 0)$. All zeros, so the list is graphic. Now take $(4, 4, 4, 1, 1)$. Remove 4: $(3, 3, 0, 0)$. Remove 3: three entries must lose 1, and two of them are 0, so each becomes $-1$. The list is not graphic.
 :::
 
 The function `Realize` in `examples/D1/havelhakimi` follows the same steps but keeps the names of the vertices. Each step adds the edges from the removed vertex to the $k$ vertices that lose 1, so the first part of the proof builds the graph. The tests compare the answer with a list of all graphs for $n \le 6$, and with the test of Erdős and Gallai of @exr:graph-erdos-gallai for $n \le 9$.
