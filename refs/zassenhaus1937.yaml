@@ -1,0 +1,10 @@
+key: zassenhaus1937
+type: book
+authors: [Hans Zassenhaus]
+title: Lehrbuch der Gruppentheorie
+publisher: Teubner, Leipzig
+series: Hamburger Mathematische Einzelschriften
+volume: 21
+year: 1937
+open: false
+note: In German. An early textbook of group theory. Chapter IV states the existence of a complement to a normal subgroup of coprime order and index, with credit to Schur, and proves that the complements are conjugate when the normal subgroup or the quotient is solvable.

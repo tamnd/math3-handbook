@@ -2038,6 +2038,15 @@ symbols:
     meaning: the alternating group of the even permutations of n points
     concept: alternating-group
     volume: A3
+  # A3 Groups, Chapter 7
+  - latex: '. \rtimes .'
+    meaning: the semidirect product of a normal factor N, on the left, and a group H acting on it, as N \rtimes_\varphi H
+    concept: semidirect-product
+    volume: A3
+  - latex: '. \wr .'
+    meaning: the wreath product of a group G and a group H of permutations of n points, G^n \rtimes H
+    concept: wreath-product
+    volume: A3
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)

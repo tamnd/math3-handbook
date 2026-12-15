@@ -2366,6 +2366,73 @@
     en: [stabilizer chains, base and strong generating set]
   home: A3/06-symmetric-alternating/07-alt-schreier-sims
   prerequisites: [stabilizer, orbit, subgroup-generated]
+- id: direct-product
+  term:
+    en: direct product
+    vi: tích trực tiếp
+  forms:
+    en: [direct products, external direct product, external direct products, direct product of groups]
+  home: A3/07-products/01-sdp-external
+  prerequisites: [group]
+  mathlib: Prod.instGroup
+- id: internal-direct-product
+  term:
+    en: internal direct product
+    vi: tích trực tiếp trong
+  forms:
+    en: [internal direct products]
+  home: A3/07-products/02-sdp-internal
+  prerequisites: [direct-product, normal-subgroup]
+- id: semidirect-product
+  term:
+    en: semidirect product
+    vi: tích nửa trực tiếp
+  forms:
+    en: [semidirect products]
+  home: A3/07-products/03-sdp-semidirect
+  prerequisites: [direct-product, automorphism, normal-subgroup]
+  mathlib: SemidirectProduct
+- id: subgroup-complement
+  term:
+    en: complement
+    vi: phần bù
+  forms:
+    en: [complements, complement of a normal subgroup]
+  home: A3/07-products/03-sdp-semidirect
+  prerequisites: [normal-subgroup]
+  mathlib: Subgroup.IsComplement'
+- id: group-extension
+  term:
+    en: extension
+    vi: mở rộng
+  forms:
+    en: [extensions, extension of groups]
+  home: A3/07-products/05-sdp-extensions
+  prerequisites: [quotient-group]
+- id: split-extension
+  term:
+    en: split extension
+    vi: mở rộng chẻ ra
+  forms:
+    en: [split extensions]
+  home: A3/07-products/05-sdp-extensions
+  prerequisites: [group-extension, semidirect-product, subgroup-complement]
+- id: wreath-product
+  term:
+    en: wreath product
+    vi: tích vòng hoa
+  forms:
+    en: [wreath products]
+  home: A3/07-products/06-sdp-wreath
+  prerequisites: [semidirect-product, symmetric-group]
+- id: hyperoctahedral-group
+  term:
+    en: hyperoctahedral group
+    vi: nhóm siêu bát diện
+  forms:
+    en: [hyperoctahedral groups, group of signed permutations]
+  home: A3/07-products/06-sdp-wreath
+  prerequisites: [wreath-product]
 - id: module-of-operator
   term:
     en: module of the operator

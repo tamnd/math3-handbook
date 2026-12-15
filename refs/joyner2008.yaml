@@ -1,0 +1,10 @@
+key: joyner2008
+type: book
+authors: [David Joyner]
+title: "Adventures in Group Theory: Rubik's Cube, Merlin's Machine, and Other Mathematical Toys"
+edition: 2
+publisher: Johns Hopkins University Press
+year: 2008
+isbn: 978-0-8018-9013-0
+open: false
+note: An introduction to groups through permutation puzzles. It describes the group of Rubik's cube with wreath products and the conditions on the positions that can be reached.
