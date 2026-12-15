@@ -1,0 +1,9 @@
+title: Tập mở, tập đóng và sự hội tụ
+budget: 28
+concepts: [metric-open-set, metric-limit, metric-closed-set, limit-point, isolated-point, metric-interior, metric-closure, metric-boundary, dense-subset, separable-space, equivalent-metrics, relatively-open]
+figures: [n3-mtop-opening, n3-mtop-ball-is-open, n3-mtop-closed-limit, n3-mtop-limit-isolated, n3-mtop-interior-closure-boundary, n3-mtop-discrete-closure, n3-mtop-dense-rationals, n3-mtop-linf-binary, n3-mtop-equivalent-balls, n3-mtop-relative-open]
+sources: [cantor1872, cantor1883, cantor1884b, bendixson1883, cantor1884, frechet1906, lebesgue1902, hausdorff1914, moore2008, kechris1995, rudin1976, pugh2015, tao2016b, searcoid2006, mathlib2026]
+source: content/N3-real-analysis/02-open-closed/chapter.yaml
+source_hash: "cb7b6a7f"
+translator: agent
+reviewed_by: ""
