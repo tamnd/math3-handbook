@@ -1,0 +1,21 @@
+code: D11
+title: Olympiad Combinatorics
+slug: olympiad-combinatorics
+level: undergraduate
+year: 1
+budget: 350
+prerequisites: [D1]
+lean_lib: D11
+chapters:
+  - 01-attack
+  - 02-invariants
+  - 03-monovariants
+  - 04-extremal
+  - 05-pigeonhole
+  - 06-double-counting
+  - 07-bijections
+  - 08-colouring-tiling
+  - 09-graphs
+  - 10-combinatorial-geometry
+  - 11-constructions
+  - 12-games
