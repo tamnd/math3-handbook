@@ -30,7 +30,7 @@ title: Solutions
 
 ::: answer chk:pig-monotone
 1. The labels are $(1, 1), (1, 2), (2, 1), (3, 1), (4, 1), (2, 2), (4, 2)$. The largest $u$ is 4, at the terms 9 and 6. Going back from 9 through the labels $u = 3, 2, 1$ gives $3, 4, 5, 9$.
-2. The piles, from the bottom up, are $3, 1$, then $4, 2$, then $5$, then $9, 6$. There are 4 piles, and the back links from 6 give $3, 4, 5, 6$.
+2. The piles, from the bottom up, are $3, 1$, then $4, 2$, then $5$, then $9, 6$. There are 4 piles, and the back links from 6 give $1, 4, 5, 6$.
 3. For example $3, 2, 1, 6, 5, 4, 9, 8, 7$, the blocks for $r = s = 3$.
 :::
 
