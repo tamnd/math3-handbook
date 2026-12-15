@@ -1,0 +1,9 @@
+title: "Thế nào là chia công bằng? Số trung bình cộng"
+budget: 13
+concepts: [mean]
+figures: [s8-fsh-opening, s8-fsh-level, s8-fsh-goals, s8-fsh-gaps, s8-fsh-seesaw, s8-fsh-missing, s8-fsh-jumps, s8-fsh-pocket, s8-fsh-game, s8-fsh-practice]
+sources: [vandewalle2019, oconnor2005s]
+source: content/S8-patterns-rules-and-data/08-the-mean/chapter.yaml
+source_hash: "2c357559"
+translator: agent
+reviewed_by: ""
