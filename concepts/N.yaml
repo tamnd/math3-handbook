@@ -1016,6 +1016,7 @@
 - id: improper-integral
   term:
     en: improper integral
+    vi: tích phân suy rộng
   forms:
     en: [improper integrals]
   home: N1/12-techniques/04-tech-improper
@@ -1023,12 +1024,14 @@
 - id: euler-constant
   term:
     en: Euler's constant
+    vi: hằng số Euler
   home: N1/12-techniques/05-tech-integral-test
   prerequisites: [improper-integral]
   mathlib: Real.eulerMascheroniConstant
 - id: gamma-function
   term:
     en: gamma function
+    vi: hàm gamma
   home: N1/12-techniques/07-tech-gamma-stirling
   prerequisites: [improper-integral, exponential-function]
   mathlib: Real.Gamma
