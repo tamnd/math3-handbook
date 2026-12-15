@@ -56,7 +56,7 @@ There is no such rule for a sum. @fig:sqr-sum-not compares $\sqrt{9} + \sqrt{16}
 :::
 
 ::: pitfall pit:sqr-sum (The root of a sum)
-The root of a sum is not the sum of the roots: $\sqrt{a + b}$ is not $\sqrt{a} + \sqrt{b}$. One example is enough to show that a rule is false, and $\sqrt{9 + 16} = 5 \ne 7$ is such an example. You will meet this error again in Chapter 9, with the sides of a right triangle.
+The root of a sum is not the sum of the roots: $\sqrt{a + b}$ is not $\sqrt{a} + \sqrt{b}$. One example is enough to show that a rule is false, and $\sqrt{9 + 16} = 5 \ne 7$ is such an example. You will meet this error again in Chapter 9, with the sides of a right triangle (@pit:pyth-sum).
 :::
 
 ## The equation x squared equals c

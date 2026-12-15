@@ -24,7 +24,7 @@ $$l = \sqrt{r^2 + h^2}.$$
 :::
 
 ::: proof
-The right triangle of @fig:cone-slant (b) has the legs $r$ and $h$ and the long side $l$. By the theorem of Pythagoras (Chapter 9), $l^2 = r^2 + h^2$. The slant height is a length, so it is the positive square root of $r^2 + h^2$.
+The right triangle of @fig:cone-slant (b) has the legs $r$ and $h$ and the long side $l$. By the theorem of Pythagoras (@thm:pyth-theorem), $l^2 = r^2 + h^2$. The slant height is a length, so it is the positive square root of $r^2 + h^2$.
 :::
 
 For a cone with the radius 6 cm and the height 8 cm,

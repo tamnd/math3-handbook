@@ -30,7 +30,7 @@ $$\pi r^2 - \pi z^2.$$
 :::
 
 ::: proof
-The cut of the hemisphere is a disc whose centre is on the axis, at the height $z$ above the centre $O$. Call its radius $s$. Take a point $P$ on the rim of this disc, as in @fig:cone-profile (a). The distance $OP$ is $r$, because $P$ is on the surface of the sphere. The triangle with the corners $O$, $P$ and the centre of the disc has a right angle at the centre of the disc. Its legs are $z$ and $s$, and its long side is $r$. By the theorem of Pythagoras (Chapter 9), $s^2 + z^2 = r^2$, so $s^2 = r^2 - z^2$. The disc has the area $\pi s^2 = \pi r^2 - \pi z^2$.
+The cut of the hemisphere is a disc whose centre is on the axis, at the height $z$ above the centre $O$. Call its radius $s$. Take a point $P$ on the rim of this disc, as in @fig:cone-profile (a). The distance $OP$ is $r$, because $P$ is on the surface of the sphere. The triangle with the corners $O$, $P$ and the centre of the disc has a right angle at the centre of the disc. Its legs are $z$ and $s$, and its long side is $r$. By the theorem of Pythagoras (@thm:pyth-theorem), $s^2 + z^2 = r^2$, so $s^2 = r^2 - z^2$. The disc has the area $\pi s^2 = \pi r^2 - \pi z^2$.
 
 The cut of the cylinder is a disc with the radius $r$. The cut of the cone at the height $z$ is a disc whose radius is $z$. The cone grows from a point at the bottom to the radius $r$ at the height $r$. So at each height its radius is equal to the height, as the diagonal of @fig:cone-profile (b) shows. When we take the cone out, the cut is a ring: the disc with the radius $r$ less the disc with the radius $z$. Its area is $\pi r^2 - \pi z^2$.
 :::

@@ -75,7 +75,7 @@ If the three angles of a triangle are equal, each of them is $60^\circ$. In part
 Three equal angles $x$ add up to $3x = 180^\circ$, so $x = 60^\circ$. In S7, the fold of an isosceles triangle showed that its base angles are equal (@prop:shp-iso-base). An equilateral triangle is isosceles in two ways, so its three angles are equal.
 :::
 
-The fold in S7 is a picture, not a proof. Chapter 5 proves that the base angles of an isosceles triangle are equal with congruent triangles. After that, the second sentence of @cor:asum-sixty rests only on proofs.
+The fold in S7 is a picture, not a proof. Chapter 5 proves that the base angles of an isosceles triangle are equal with congruent triangles (@thm:cng-base-angles). After that, the second sentence of @cor:asum-sixty rests only on proofs.
 
 ::: corollary cor:asum-one-perpendicular (One perpendicular from a point)
 Let $l$ be a line and $P$ a point that is not on $l$. Then only one line through $P$ is perpendicular to $l$.

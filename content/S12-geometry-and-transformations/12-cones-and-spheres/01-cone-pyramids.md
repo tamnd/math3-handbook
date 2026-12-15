@@ -51,7 +51,7 @@ So the cut has the area $k^2 B$.
 :::
 
 ::: proof (Why it works)
-The plane is $h - z$ below the apex, and the base is $h$ below it. Walk from the apex down any side edge. You meet the plane after the part $\frac{h - z}{h}$ of the edge, because the edge goes down evenly. So each corner of the cut is on the way from the apex to a corner of the base, at the same part $k$ of the way. This is a reduction from the apex with the scale factor $k$, and Chapter 6 shows that it gives a copy of the base with all lengths times $k$. By S9, a copy with the scale factor $k$ has $k \times k$ times the area.
+The plane is $h - z$ below the apex, and the base is $h$ below it. Walk from the apex down any side edge. You meet the plane after the part $\frac{h - z}{h}$ of the edge, because the edge goes down evenly. So each corner of the cut is on the way from the apex to a corner of the base, at the same part $k$ of the way. This is a reduction from the apex with the scale factor $k$, and By @prop:simf-basic of Chapter 6, it gives a copy of the base with all lengths times $k$. By S9, a copy with the scale factor $k$ has $k \times k$ times the area.
 :::
 
 At the base, $z = 0$ and $k = 1$, so the cut is the base. At the apex, $z = h$ and $k = 0$, so the cut is a point. Halfway up, $k = \frac{1}{2}$, and the cut has one quarter of the area of the base.

@@ -14,7 +14,7 @@ Did you know? Blaise Pascal started to study geometry by himself at the age of 1
 
 ## Where this leads
 
-Chapter 3 uses the angle sum when it builds a triangle from a side and two angles (@sec:ruc-sides-and-angles), and when it draws the angles of $60^\circ$ and $30^\circ$ (@sec:ruc-perpendiculars). Chapter 5 proves that the base angles of an isosceles triangle are equal. Chapter 6 uses @cor:asum-third-angle: if two angles of one triangle are equal to two angles of another, the triangles have the same shape. Chapter 9 shows that the perpendicular is the shortest way from a point to a line.
+Chapter 3 uses the angle sum when it builds a triangle from a side and two angles (@sec:ruc-sides-and-angles), and when it draws the angles of $60^\circ$ and $30^\circ$ (@sec:ruc-perpendiculars). Chapter 5 proves that the base angles of an isosceles triangle are equal. Chapter 6 uses @cor:asum-third-angle: if two angles of one triangle are equal to two angles of another, the triangles have the same shape. Chapter 9 shows that the perpendicular is the shortest way from a point to a line (@prop:pyth-shortest).
 
 In S14 Linear Functions, the only perpendicular from a point to a line gives the shortest ditch from a house to a canal. S16 Euclidean Geometry proves the angle sum again from a list of axioms.
 

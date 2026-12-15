@@ -79,7 +79,7 @@ A rhombus $ABCD$ has sides of 5 cm, and its diagonal $AC$ is 8 cm. How long is t
 
 Step 1. The diagonals cross at a point $M$, at a right angle, and they halve each other. So $AM = 4$ cm.
 
-Step 2. The triangle $ABM$ has a right angle at $M$, with $AB = 5$ cm and $AM = 4$ cm. Draw $AM$, the perpendicular to it at $M$, and an arc of radius 5 cm about $A$. The arc cuts the perpendicular at $B$, and you measure $BM = 3$ cm. Chapter 9 finds this length by a calculation.
+Step 2. The triangle $ABM$ has a right angle at $M$, with $AB = 5$ cm and $AM = 4$ cm. Draw $AM$, the perpendicular to it at $M$, and an arc of radius 5 cm about $A$. The arc cuts the perpendicular at $B$, and you measure $BM = 3$ cm. Chapter 9 finds this length by a calculation (@thm:pyth-theorem).
 
 Step 3. So $BD = 2\,BM = 6$ cm.
 :::

@@ -81,7 +81,7 @@ In general, the quarter turn about $P(p, q)$ takes the point $(p + u, \; q + v)$
 
 ## Finding the centre
 
-You see a shape and its image under a turn, but not the centre. Where is it? The centre $O$ is as far from $A$ as from $A'$, because $OA' = OA$. The points that are as far from $A$ as from $A'$ are the points of the perpendicular bisector of $AA'$, by @prop:ruc-equidistant. Chapter 5 proves this fact.
+You see a shape and its image under a turn, but not the centre. Where is it? The centre $O$ is as far from $A$ as from $A'$, because $OA' = OA$. The points that are as far from $A$ as from $A'$ are the points of the perpendicular bisector of $AA'$, by @prop:ruc-equidistant. Chapter 5 proves this fact (@thm:cng-equidistant).
 
 ::: proposition prop:mov-find-centre (The centre is on the bisectors)
 If a turn takes $A$ to $A'$ and $B$ to $B'$, with $A' \ne A$ and $B' \ne B$, then its centre is on the perpendicular bisector of $AA'$ and on the perpendicular bisector of $BB'$. If the two bisectors cross, the centre is their crossing point.

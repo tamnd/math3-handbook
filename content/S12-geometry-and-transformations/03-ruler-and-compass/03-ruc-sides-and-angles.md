@@ -24,7 +24,7 @@ Step 4. Draw the ray from $P$ through $B'$. The angle $A'PB'$ is the copy.
 
 Why does it work? Look at the two triangles $OAB$ and $PA'B'$. The sides $OA$, $OB$, $PA'$ and $PB'$ all have the radius of the first arc. The sides $AB$ and $A'B'$ have the length of Step 3. So the two triangles have the same three sides.
 
-In @sec:ruc-three-sides you saw that three sides fix a triangle. Chapter 5 proves that two triangles with the same three sides also have the same angles. So the angle at $P$ is equal to the angle at $O$. Until then, check your copy with a protractor.
+In @sec:ruc-three-sides you saw that three sides fix a triangle. Chapter 5 proves that two triangles with the same three sides also have the same angles (@thm:cng-sss). So the angle at $P$ is equal to the angle at $O$. Until then, check your copy with a protractor.
 
 ::: proposition prop:ruc-copy-angle (The copy has the same size)
 In the construction of @ex:ruc-copy-angle, the angle $A'PB'$ is equal to the angle $AOB$.
@@ -59,7 +59,7 @@ The arms cross only if the two angles together are less than $180^\circ$. By Cha
 ::: example ex:ruc-asa (A side and two angles)
 Build a triangle with $AB = 6$ cm, an angle of $40^\circ$ at $A$ and an angle of $70^\circ$ at $B$. Measure $AC$.
 
-The arms cross at $C$. The angles at $B$ and $C$ are both $70^\circ$, and a ruler gives $AC = 6$ cm, the length of $AB$. Chapter 5 proves that two equal angles always give two equal sides.
+The arms cross at $C$. The angles at $B$ and $C$ are both $70^\circ$, and a ruler gives $AC = 6$ cm, the length of $AB$. Chapter 5 proves that two equal angles always give two equal sides (@thm:cng-base-angles-converse).
 :::
 
 ## Two sides and an angle not between them

@@ -55,7 +55,7 @@ In @ex:cyl-leaning-block, Ben computes $12 \times 10 = 120\ \text{cm}^3$. He use
 The principle needs equal areas at every height. Equal bases and equal heights are not enough.
 
 ::: pitfall pit:cyl-only-base (Equal bases are not enough)
-A square pyramid and a box have the same square base and the same height. Their cuts at the floor have equal areas. But the cuts of the pyramid get smaller as they go up, and the cuts of the box do not. So the principle of Cavalieri says nothing here, and the volumes are different. Chapter 12 shows that the pyramid has one third of the volume of the box.
+A square pyramid and a box have the same square base and the same height. Their cuts at the floor have equal areas. But the cuts of the pyramid get smaller as they go up, and the cuts of the box do not. So the principle of Cavalieri says nothing here, and the volumes are different. Chapter 12 (@thm:cone-pyramid-volume) shows that the pyramid has one third of the volume of the box.
 :::
 
 ::: example ex:cyl-two-prisms (Different shapes, equal volumes)

@@ -42,7 +42,7 @@ The second part of the proof takes a fact from geometry: a square of each area e
 The curve $y = x^2$ for $x \ge 0$ rises with no gaps. It meets the line $y = 40$ at one point. This point lies over $\sqrt{40}$, a number between 6 and 7.
 :::
 
-The proof does not say that $\sqrt{a}$ is a whole number or a fraction. Often it is neither. Chapter 8 proves that $\sqrt{2}$ is not a fraction.
+The proof does not say that $\sqrt{a}$ is a whole number or a fraction. Often it is neither. Chapter 8 proves that $\sqrt{2}$ is not a fraction (@thm:irr-root-two).
 
 ## Squaring and taking the root
 

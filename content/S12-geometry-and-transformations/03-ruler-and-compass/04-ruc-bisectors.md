@@ -38,7 +38,7 @@ Why does the line $PQ$ halve $AB$ at a right angle? Both arcs have the same radi
 Let $AB$ be a segment. A point $P$ is on the perpendicular bisector of $AB$ if and only if $PA = PB$.
 :::
 
-The words "if and only if" make two statements. If $P$ is on the perpendicular bisector, then $PA = PB$. And if $PA = PB$, then $P$ is on the perpendicular bisector. Chapter 5 proves both statements with congruent triangles. In this chapter we use the proposition, and you can test it in @fig:ruc-perp-bisector. Measure $RA$ and $RB$ for the point $R$, or for any other point of the line $PQ$.
+The words "if and only if" make two statements. If $P$ is on the perpendicular bisector, then $PA = PB$. And if $PA = PB$, then $P$ is on the perpendicular bisector. Chapter 5 proves both statements with congruent triangles (@thm:cng-equidistant). In this chapter we use the proposition, and you can test it in @fig:ruc-perp-bisector. Measure $RA$ and $RB$ for the point $R$, or for any other point of the line $PQ$.
 
 With @prop:ruc-equidistant the construction is explained. The points $P$ and $Q$ are both on the perpendicular bisector. Two different points fix a line, so the line $PQ$ is the perpendicular bisector.
 
