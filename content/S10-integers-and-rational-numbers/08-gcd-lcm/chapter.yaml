@@ -1,0 +1,5 @@
+title: Greatest common divisor and least common multiple
+budget: 20
+concepts: [gcd-of-numbers, coprime-numbers, lcm-of-numbers]
+figures: [s10-gcl-opening, s10-gcl-divisors, s10-gcl-buses, s10-gcl-primes, s10-gcl-squares]
+sources: [joyce1996d, rusczyk2011, kodaira1992, hardy2008, stillwell2010, vandewalle2019]
