@@ -76,7 +76,7 @@ The book proof moved forward, from $g(f(a)) = g(f(b))$ to $f(a) = f(b)$ to $a = 
 
 For a set `S : Set α`, Mathlib writes the image as `f '' S` and the preimage of `T : Set β` as `f ⁻¹' T`. The quote marks keep these symbols apart from the application `f x` of a function to an element. The rule "$a \in f^{-1}(T)$ means $f(a) \in T$" holds by definition, and Mathlib calls it `Set.mem_preimage`.
 
-A left inverse is the statement `Function.LeftInverse g f`, which says `∀ x, g (f x) = x`. The first part of @prop:left-inverse-injective is the lemma `Function.LeftInverse.injective`. The theorem @thm:bijective-iff-inverse is `Function.bijective_iff_has_inverse`. Mathlib also builds a left inverse of an injective function, as in @sec:inverse-functions. That construction is `Function.invFun`, and it uses the axiom of choice to pick the elements.
+A left inverse is the statement `Function.LeftInverse g f`, which says `∀ x, g (f x) = x`. The first part of @prop:left-inverse-injective is the lemma `Function.LeftInverse.injective`. @thm:bijective-iff-inverse is `Function.bijective_iff_has_inverse`. Mathlib also builds a left inverse of an injective function, as in @sec:inverse-functions. That construction is `Function.invFun`, and it uses the axiom of choice to pick the elements.
 
 ::: check chk:fun-lean
 1. What is the type of the function `fun n : ℕ => n + 1`? What does `#eval (fun n : ℕ => n + 1) 4` print?
