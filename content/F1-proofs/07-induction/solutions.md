@@ -132,7 +132,7 @@ In the step, `ring` closes the goal `k * (k + 1) + (2 * k + 2) = (k + 1) * (k + 
 :::
 
 ::: hint exr:ind-tromino-count
-1. First place the centre tromino in the quarter that does not hold the hole, then do the same inside each quarter.
+1. First place the centre tromino in the three quarters that do not hold the hole, then do the same inside each quarter.
 2. The proof uses four tilings of the quarters and one centre tromino: $t_1 = 1$ and $t_{n+1} = 4t_n + 1$.
 3. The number of squares is 35, and $3$ does not divide 35.
 :::

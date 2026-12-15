@@ -1,0 +1,9 @@
+title: Quy nạp và đệ quy
+budget: 28
+concepts: [natural-number, successor, proof-by-induction, base-case, inductive-step, induction-hypothesis, strong-induction, least-element, well-ordering-principle, recursive-definition, sum-notation, product-notation, factorial, fibonacci-number, binomial-coefficient, pascal-triangle]
+figures: [f1-dominoes, f1-gauss-staircase, f1-odd-squares, f1-tromino-tiling, f1-horses-flaw, f1-strong-induction-ladder, f1-least-element, f1-fibonacci-squares, f1-pascal-triangle]
+sources: [graham1994, hammack2018, velleman2019, edwards2002, sigler2002, golomb1994, vanheijenoort1967, cauchy1821, oconnor1996b, mathlib2026]
+source: content/F1-proofs/07-induction/chapter.yaml
+source_hash: "5996cd65"
+translator: agent
+reviewed_by: ""

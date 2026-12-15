@@ -731,6 +731,7 @@
 - id: natural-number
   term:
     en: natural number
+    vi: số tự nhiên
   forms:
     en: [natural numbers]
   home: F1/07-induction/01-natural-numbers
@@ -739,6 +740,7 @@
 - id: successor
   term:
     en: successor
+    vi: số liền sau
   forms:
     en: [successors]
   home: F1/07-induction/01-natural-numbers
@@ -747,6 +749,7 @@
 - id: proof-by-induction
   term:
     en: proof by induction
+    vi: chứng minh bằng quy nạp
   forms:
     en: [proofs by induction]
   home: F1/07-induction/01-natural-numbers
@@ -755,6 +758,7 @@
 - id: base-case
   term:
     en: base case
+    vi: bước cơ sở
   forms:
     en: [base cases]
   home: F1/07-induction/01-natural-numbers
@@ -762,6 +766,7 @@
 - id: inductive-step
   term:
     en: inductive step
+    vi: bước quy nạp
   forms:
     en: [inductive steps]
   home: F1/07-induction/01-natural-numbers
@@ -769,17 +774,20 @@
 - id: induction-hypothesis
   term:
     en: induction hypothesis
+    vi: giả thiết quy nạp
   home: F1/07-induction/01-natural-numbers
   prerequisites: [inductive-step]
 - id: strong-induction
   term:
     en: strong induction
+    vi: quy nạp mạnh
   home: F1/07-induction/03-strong-induction
   prerequisites: [proof-by-induction]
   mathlib: Nat.strong_induction_on
 - id: least-element
   term:
     en: least element
+    vi: phần tử nhỏ nhất
   forms:
     en: [least elements]
   home: F1/07-induction/04-well-ordering
@@ -787,12 +795,14 @@
 - id: well-ordering-principle
   term:
     en: well-ordering principle
+    vi: nguyên lý sắp thứ tự tốt
   home: F1/07-induction/04-well-ordering
   prerequisites: [least-element]
   mathlib: Nat.find
 - id: recursive-definition
   term:
     en: recursive definition
+    vi: định nghĩa đệ quy
   forms:
     en: [recursive definitions]
   home: F1/07-induction/05-recursive-definitions
@@ -800,18 +810,21 @@
 - id: sum-notation
   term:
     en: sum notation
+    vi: ký hiệu tổng
   home: F1/07-induction/05-recursive-definitions
   prerequisites: [recursive-definition]
   mathlib: Finset.sum
 - id: product-notation
   term:
     en: product notation
+    vi: ký hiệu tích
   home: F1/07-induction/05-recursive-definitions
   prerequisites: [recursive-definition]
   mathlib: Finset.prod
 - id: factorial
   term:
     en: factorial
+    vi: giai thừa
   forms:
     en: [factorials]
   home: F1/07-induction/05-recursive-definitions
@@ -820,6 +833,7 @@
 - id: fibonacci-number
   term:
     en: Fibonacci number
+    vi: số Fibonacci
   forms:
     en: [Fibonacci numbers]
   home: F1/07-induction/05-recursive-definitions
@@ -828,6 +842,7 @@
 - id: binomial-coefficient
   term:
     en: binomial coefficient
+    vi: hệ số nhị thức
   forms:
     en: [binomial coefficients]
   home: F1/07-induction/06-binomial-theorem
@@ -836,5 +851,6 @@
 - id: pascal-triangle
   term:
     en: Pascal's triangle
+    vi: tam giác Pascal
   home: F1/07-induction/06-binomial-theorem
   prerequisites: [binomial-coefficient]
