@@ -1,7 +1,7 @@
 ---
 title: Lôgarit như một tích phân
 source: content/N1-calculus/11-fundamental-theorem-calculus/06-ftc-logarithm.md
-source_hash: "54f04092"
+source_hash: "4bd5ca6c"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ $$ \int_1^b \frac{ds}{a s} = \frac1a \int_a^{ab} \frac{du}{u} . $$
 Nhân hai vế với $a$: $\int_a^{ab} du/u = \int_1^b ds/s = \ell(b)$. Vậy $\ell(ab) = \ell(a) + \ell(b)$.
 4. Theo phần 3, $0 = \ell(1) = \ell(a \cdot \tfrac1a) = \ell(a) + \ell(1/a)$. Với $n \ge 1$, phần 3 và quy nạp cho $\ell(a^n) = \ell(a^{n-1}) + \ell(a) = n \, \ell(a)$, và $\ell(a^0) = \ell(1) = 0$. Với $n < 0$, $\ell(a^n) = -\ell(a^{-n}) = n \, \ell(a)$.
 5. Trên $[1, 2]$ ta có $\tfrac12 \le 1/t \le 1$, nên $\tfrac12 \le \ell(2) \le 1$ theo @eq:ri-integral-bounds. Cho $y \in \mathbb{R}$, và lấy một số nguyên $n$ với $n \ge 2|y|$. Khi đó $\ell(2^n) = n \, \ell(2) \ge n/2 \ge y$ và $\ell(2^{-n}) = -n \, \ell(2) \le -n/2 \le y$. Hàm $\ell$ liên tục trên $[2^{-n}, 2^n]$, nên định lý giá trị trung gian (@thm:intermediate-value) cho một điểm $x$ trong khoảng đó với $\ell(x) = y$.
+:::
+
+::: lean prop:ftc-log-properties
 :::
 
 Một chứng minh thứ hai của phần 3 dùng đạo hàm. Theo quy tắc dây chuyền, hàm $h(x) = \ell(a x) - \ell(x)$ có đạo hàm $a \cdot \frac{1}{ax} - \frac1x = 0$ trên $(0, \infty)$. Vậy $h$ là hằng (@prop:zero-derivative-constant), và $h(x) = h(1) = \ell(a)$. @exr:ftc-log-characterization dùng ý này để chứng minh rằng các quy tắc của mệnh đề xác định $\ell$ sai khác một thừa số.

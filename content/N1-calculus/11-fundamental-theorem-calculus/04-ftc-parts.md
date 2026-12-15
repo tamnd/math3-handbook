@@ -15,6 +15,9 @@ $$ \int_a^b f'g + \int_a^b fg' = [fg]_a^b , $$
 which is @eq:ftc-parts. If $f'$ and $g'$ are continuous, the products are continuous and you do not need @exr:ri-product.
 :::
 
+::: lean thm:integration-by-parts
+:::
+
 ## The picture
 
 @fig:ftc-parts-area shows the rule for increasing functions. Write $u = f(x)$ and $v = g(x)$. As $x$ runs from $a$ to $b$, the point $(u, v)$ runs along a curve from $(u(a), v(a))$ to $(u(b), v(b))$. The integral $\int v \, du$ is the area under the curve, and $\int u \, dv$ is the area to the left of it. The two regions and the small rectangle at the corner fill the large rectangle:

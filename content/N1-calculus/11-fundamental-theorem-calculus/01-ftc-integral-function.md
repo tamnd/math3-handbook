@@ -31,6 +31,9 @@ $$ -B(y - x) \le \int_x^y f \le B(y - x) , $$
 which is @eq:ftc-lipschitz. For $x > y$ exchange the two points, and for $x = y$ both sides are 0. Given $\varepsilon > 0$, take $\delta = \varepsilon/B$ if $B > 0$, and any $\delta > 0$ if $B = 0$. Then $|y - x| < \delta$ gives $|F(y) - F(x)| < \varepsilon$, so $F$ is uniformly continuous.
 :::
 
+::: lean prop:integral-function-continuous
+:::
+
 The bound @eq:ftc-lipschitz has a picture. The region between $x$ and $y$ lies inside a rectangle of width $|y - x|$ and height $B$ above and below the axis, so its signed area is at most $B |y - x|$ in absolute value.
 
 ::: pitfall pit:ftc-dummy-variable

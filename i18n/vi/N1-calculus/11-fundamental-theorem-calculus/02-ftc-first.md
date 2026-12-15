@@ -1,7 +1,7 @@
 ---
 title: Dạng thứ nhất của định lý cơ bản
 source: content/N1-calculus/11-fundamental-theorem-calculus/02-ftc-first.md
-source_hash: "54d1e0e3"
+source_hash: "30b600c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \frac{F(c + h) - F(c)}{h} - f(c) = \frac1h \int_c^{c + h} \big( f(t) - f(c) \
 Cho $\varepsilon > 0$. Vì $f$ liên tục tại $c$, có một $\delta > 0$ sao cho $|f(t) - f(c)| < \varepsilon$ với mọi $t \in [a, b]$ thỏa mãn $|t - c| < \delta$. Cho $0 < |h| < \delta$. Mỗi $t$ nằm giữa $c$ và $c + h$ thỏa mãn $|t - c| \le |h| < \delta$, nên trên khoảng đó $-\varepsilon < f(t) - f(c) < \varepsilon$. Khoảng này có độ dài $|h|$, và @eq:ri-integral-bounds cho
 $$ \Big| \int_c^{c + h} \big( f(t) - f(c) \big) \, dt \Big| \le \varepsilon |h| . $$
 Cùng với @eq:ftc-quotient, tỉ sai phân sai khác $f(c)$ không quá $\varepsilon$. Điều này đúng với mỗi $h$ thỏa mãn $0 < |h| < \delta$, nên giới hạn của tỉ sai phân khi $h \to 0$ là $f(c)$. Tại $c = a$ chỉ có $h > 0$, và tại $c = b$ chỉ có $h < 0$, và ta được các đạo hàm một phía.
+:::
+
+::: lean thm:ftc-first
 :::
 
 ::: corollary cor:ftc-continuous (Hàm dưới dấu tích phân liên tục)

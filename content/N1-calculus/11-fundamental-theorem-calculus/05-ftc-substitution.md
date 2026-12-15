@@ -21,6 +21,9 @@ $$ \int_a^b f\big( g(x) \big) \, g'(x) \, dx = F\big( g(b) \big) - F\big( g(a) \
 where the last step is additivity in the form @eq:ri-additivity-any-order.
 :::
 
+::: lean thm:substitution
+:::
+
 The theorem does not need $g$ to be increasing, or even injective. If $g$ goes up and comes back, the integral on the right is taken twice with opposite signs on the part that $g$ covers twice, and these contributions cancel. Also $g(b) < g(a)$ is allowed, with the orientation convention.
 
 ## The picture

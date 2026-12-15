@@ -18,6 +18,9 @@ Each continuous function $f$ on $[a, b]$ has an antiderivative on $[a, b]$, name
 This is @cor:ftc-continuous.
 :::
 
+::: lean cor:ftc-antiderivative-exists
+:::
+
 ## Two antiderivatives differ by a constant
 
 If $G$ is an antiderivative of $f$, then so is $G + C$ for each constant $C$, since a constant has the derivative 0. @fig:ftc-antiderivative-family shows such a family. On an interval there are no other antiderivatives.

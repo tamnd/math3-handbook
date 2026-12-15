@@ -1,7 +1,7 @@
 ---
 title: Tích phân như một hàm của cận trên
 source: content/N1-calculus/11-fundamental-theorem-calculus/01-ftc-integral-function.md
-source_hash: "cfdc8bdc"
+source_hash: "1bc42f21"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ |F(y) - F(x)| \le B \, |y - x| \qquad\text{với mọi } x, y \in [a, b] . $$
 Cho $x < y$. Theo tính cộng tính, $F(y) - F(x) = \int_x^y f$. Trên $[x, y]$ ta có $-B \le f(t) \le B$, nên theo @eq:ri-integral-bounds
 $$ -B(y - x) \le \int_x^y f \le B(y - x) , $$
 đó chính là @eq:ftc-lipschitz. Khi $x > y$, đổi chỗ hai điểm; khi $x = y$, cả hai vế bằng 0. Cho $\varepsilon > 0$, lấy $\delta = \varepsilon/B$ nếu $B > 0$, và lấy $\delta > 0$ bất kỳ nếu $B = 0$. Khi đó $|y - x| < \delta$ kéo theo $|F(y) - F(x)| < \varepsilon$, nên $F$ liên tục đều.
+:::
+
+::: lean prop:integral-function-continuous
 :::
 
 Chặn @eq:ftc-lipschitz có một hình ảnh. Miền giữa $x$ và $y$ nằm trong một hình chữ nhật có bề rộng $|y - x|$ và chiều cao $B$ ở phía trên và phía dưới trục, nên diện tích có dấu của nó có giá trị tuyệt đối không vượt quá $B |y - x|$.

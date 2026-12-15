@@ -1,7 +1,7 @@
 ---
 title: Tích phân từng phần
 source: content/N1-calculus/11-fundamental-theorem-calculus/04-ftc-parts.md
-source_hash: "782bacd3"
+source_hash: "706ec07a"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ \int_a^b f(x) \, g'(x) \, dx = \big[ f g \big]_a^b - \int_a^b f'(x) \, g(x) \
 Quy tắc tích (@thm:derivative-rules) cho $(fg)' = f'g + fg'$ tại mỗi điểm của $[a, b]$, và tại các đầu mút, cùng chứng minh đó đúng cho đạo hàm một phía. Các hàm $f$ và $g$ liên tục (@thm:differentiable-continuous), nên chúng khả tích. Tích của các hàm khả tích là khả tích (@exr:ri-product), nên $f'g$ và $fg'$ khả tích, và theo tính tuyến tính, tổng $(fg)'$ của chúng khả tích. Dạng thứ hai (@thm:ftc-second) áp dụng cho $fg$ cho
 $$ \int_a^b f'g + \int_a^b fg' = [fg]_a^b , $$
 đó chính là @eq:ftc-parts. Nếu $f'$ và $g'$ liên tục, các tích liên tục và bạn không cần @exr:ri-product.
+:::
+
+::: lean thm:integration-by-parts
 :::
 
 ## Hình ảnh

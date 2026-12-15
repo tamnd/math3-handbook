@@ -24,6 +24,9 @@ $$ \Big| \int_c^{c + h} \big( f(t) - f(c) \big) \, dt \Big| \le \varepsilon |h| 
 With @eq:ftc-quotient, the difference quotient differs from $f(c)$ by at most $\varepsilon$. This holds for each $h$ with $0 < |h| < \delta$, so the limit of the difference quotient as $h \to 0$ is $f(c)$. At $c = a$ only $h > 0$ occurs, and at $c = b$ only $h < 0$, which gives the one-sided derivatives.
 :::
 
+::: lean thm:ftc-first
+:::
+
 ::: corollary cor:ftc-continuous (Continuous integrands)
 If $f$ is continuous on $[a, b]$, then its integral function $F$ is differentiable on $[a, b]$, and $F' = f$.
 :::

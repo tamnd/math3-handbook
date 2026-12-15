@@ -1,7 +1,7 @@
 ---
 title: Đổi biến
 source: content/N1-calculus/11-fundamental-theorem-calculus/05-ftc-substitution.md
-source_hash: "994c88dd"
+source_hash: "a8320888"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ (F \circ \tilde g)'(x) = \tilde f\big( \tilde g(x) \big) \, \tilde g'(x) = f\
 với đạo hàm một phía tại $a$ và $b$. Vế phải liên tục trên $[a, b]$, nên nó khả tích. Dạng thứ hai (@thm:ftc-second) cho
 $$ \int_a^b f\big( g(x) \big) \, g'(x) \, dx = F\big( g(b) \big) - F\big( g(a) \big) = \int_{g(a)}^{g(b)} f(u) \, du , $$
 trong đó bước cuối là tính cộng tính ở dạng @eq:ri-additivity-any-order.
+:::
+
+::: lean thm:substitution
 :::
 
 Định lý không cần $g$ tăng, thậm chí không cần $g$ đơn ánh. Nếu $g$ đi lên rồi quay lại, thì trên phần mà $g$ phủ hai lần, tích phân ở vế phải được lấy hai lần với dấu ngược nhau, và các phần đóng góp này triệt tiêu nhau. Cũng được phép có $g(b) < g(a)$, theo quy ước về hướng.

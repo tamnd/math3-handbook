@@ -38,6 +38,9 @@ We multiply by $a$: $\int_a^{ab} du/u = \int_1^b ds/s = \ell(b)$. So $\ell(ab) =
 5. On $[1, 2]$ we have $\tfrac12 \le 1/t \le 1$, so $\tfrac12 \le \ell(2) \le 1$ by @eq:ri-integral-bounds. Let $y \in \mathbb{R}$, and take an integer $n$ with $n \ge 2|y|$. Then $\ell(2^n) = n \, \ell(2) \ge n/2 \ge y$ and $\ell(2^{-n}) = -n \, \ell(2) \le -n/2 \le y$. The function $\ell$ is continuous on $[2^{-n}, 2^n]$, so the intermediate value theorem (@thm:intermediate-value) gives an $x$ in that interval with $\ell(x) = y$.
 :::
 
+::: lean prop:ftc-log-properties
+:::
+
 A second proof of part 3 uses derivatives. The function $h(x) = \ell(a x) - \ell(x)$ has the derivative $a \cdot \frac{1}{ax} - \frac1x = 0$ on $(0, \infty)$, by the chain rule. So $h$ is constant (@prop:zero-derivative-constant), and $h(x) = h(1) = \ell(a)$. @exr:ftc-log-characterization uses this idea to show that the rules of the proposition determine $\ell$ up to a factor.
 
 By parts 2 and 5, $\ell$ is a strictly increasing function from $(0, \infty)$ onto $\mathbb{R}$. So there is exactly one number $e$ with $\ell(e) = 1$. Since $\ell(2) \le 1$ and $\ell(4) = 2\ell(2) \ge 1$, the number $e$ lies in $[2, 4]$. Chapter 16 defines the exponential function by its series and the natural logarithm $\ln$ as its inverse. It then proves that $\ln = \ell$, and that $e = \exp(1) \approx 2.71828$. Until then we use only the properties that this section proves.

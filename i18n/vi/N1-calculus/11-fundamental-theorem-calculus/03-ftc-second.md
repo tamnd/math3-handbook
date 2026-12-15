@@ -1,7 +1,7 @@
 ---
 title: Nguyên hàm và dạng thứ hai
 source: content/N1-calculus/11-fundamental-theorem-calculus/03-ftc-second.md
-source_hash: "0d146db2"
+source_hash: "d2efe4e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Mỗi hàm liên tục $f$ trên $[a, b]$ có một nguyên hàm trên $[a, b]$,
 
 ::: proof
 Đây là @cor:ftc-continuous.
+:::
+
+::: lean cor:ftc-antiderivative-exists
 :::
 
 ## Hai nguyên hàm sai khác một hằng số
