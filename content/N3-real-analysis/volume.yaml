@@ -1,0 +1,23 @@
+code: N3
+title: Real Analysis
+slug: real-analysis
+level: undergraduate
+year: 2
+budget: 450
+prerequisites: [N1]
+lean_lib: N3
+chapters:
+  - 01-metric-spaces
+  - 02-open-closed
+  - 03-completeness
+  - 04-compactness
+  - 05-continuous-maps
+  - 06-connectedness
+  - 07-normed-spaces
+  - 08-contractions
+  - 09-baire
+  - 10-arzela-ascoli
+  - 11-banach-derivatives
+  - 12-bounded-variation
+  - 13-lebesgue
+  - 14-stone-weierstrass
