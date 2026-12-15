@@ -2,7 +2,7 @@
 title: Maps as tensors
 ---
 
-The outer product $w a^{\mathsf T}$ of a column $w \in F^m$ and a row $a^{\mathsf T}$ is an $m \times n$ matrix, so it is a linear map from $F^n$ to $F^m$: it sends $v$ to $(a^{\mathsf T} v) w$. The row $a^{\mathsf T}$ is a linear functional on $F^n$, an element of the dual space. This section shows that every linear map is a sum of such products, with no coordinates, and reads the trace and the composition of maps as operations on tensors.
+The outer product $w a^{\mathsf T}$ of a column $w$ and a row $a^{\mathsf T}$ is the linear map $v \mapsto (a^{\mathsf T} v) w$, and the row is a linear functional. This section shows that every linear map is a sum of such products, and reads the trace and composition as operations on tensors.
 
 ## Linear maps from tensors
 
@@ -45,21 +45,19 @@ Choose a basis $e_1, \dots, e_n$ of $V$ and let $[a_{ij}]$ be the matrix of $T$.
 $$ c\Bigl(\sum_{i, j} a_{ij}\, \varepsilon_j \otimes e_i\Bigr) = \sum_{i, j} a_{ij}\, \varepsilon_j(e_i) = \sum_i a_{ii} = \operatorname{tr} T. $$
 :::
 
-The contraction $c$ and the map $\Phi$ are defined without bases, so this proof gives a definition of the trace of an operator with no choice of basis. In A1 the trace was the sum of the diagonal entries of a matrix, and its independence of the basis needed the rule $\operatorname{tr}(AB) = \operatorname{tr}(BA)$ (@prop:similar-trace). Here the independence is built in.
+The contraction $c$ and the map $\Phi$ are defined without bases, so this gives the trace of an operator with no choice of basis. In A1 that independence needed the rule $\operatorname{tr}(AB) = \operatorname{tr}(BA)$ (@prop:similar-trace).
 
 The composition of maps is a contraction too. Take $\alpha \otimes w \in V^{*} \otimes W$ and $\gamma \otimes u \in W^{*} \otimes U$. Then
 $$ \Phi(\gamma \otimes u) \circ \Phi(\alpha \otimes w) \colon v \mapsto \gamma(\alpha(v) w)\, u = \gamma(w)\, \alpha(v)\, u, $$
 so the composite is $\Phi(\gamma(w)\, \alpha \otimes u)$. The functional $\gamma$ of the second map has eaten the vector $w$ of the first map. By linearity, composition is the contraction of the middle factors $W$ and $W^{*}$ in $V^{*} \otimes W \otimes W^{*} \otimes U$.
 
-In coordinates, a contraction is a sum over a repeated index: $\operatorname{tr} A = \sum_i a_{ii}$ and $(AB)_{ik} = \sum_j a_{ij} b_{jk}$. Physicists write tensors by their coordinates with upper indices for the vector slots and lower indices for the functional slots, and they omit the sum sign over an index that appears once up and once down, as in $T^i_i$ for the trace. @fig:tp-contraction shows a third way, in pictures, that quantum physics and machine learning use. A tensor is a box with one string for each slot, and a contraction joins two strings.
+In coordinates, a contraction is a sum over a repeated index: $\operatorname{tr} A = \sum_i a_{ii}$ and $(AB)_{ik} = \sum_j a_{ij} b_{jk}$. @fig:tp-contraction shows the same operations in pictures, as quantum physics and machine learning draw them. A tensor is a box with one string for each slot, and a contraction joins two strings.
 
 ::: figure fig:tp-contraction {fig=a2-tp-contraction width=1}
 Tensors as boxes and strings. (a) A map $T : V \to W$ as a tensor in $V^{*} \otimes W$, with a string $V$ in and a string $W$ out. (b) The composite $ST$: the $W$ string of $T$ runs into $S$, which contracts the $W$ slot of $T$ with the $W^{*}$ slot of $S$. (c) The trace of $T \in \operatorname{End}(V)$: the out string is joined to the in string, no free string is left, and the result is a number.
 :::
 
 The picture (c) gives a proof of $\operatorname{tr}(ST) = \operatorname{tr}(TS)$ for $S : W \to V$ and $T : V \to W$: both are the closed loop through the two boxes, read from different starting points. @exr:tp-trace-cyclic asks for the same proof in symbols.
-
-*A link with probability.* Two random variables $X$ and $Y$ with finitely many values have a joint table $p_{ij} = P(X = i, Y = j)$. They are independent exactly when $p_{ij} = P(X = i) P(Y = j)$ for all $i$ and $j$, that is, when the table is an outer product $p q^{\mathsf T}$, a pure tensor. So independence is rank 1. A mixture of $r$ independent pairs, which picks one of $r$ joint tables of rank 1 at random, has a joint table of rank at most $r$. The converse fails: a table of rank $r$ with nonnegative entries need not be a mixture of $r$ tables of rank 1 with nonnegative entries. P1, Chapter 7 studies joint tables.
 
 ::: check chk:tp-hom
 1. Which matrix is $\Phi(\varepsilon_1 \otimes e_2 + \varepsilon_2 \otimes e_2)$ for $V = W = F^2$ with the standard basis?

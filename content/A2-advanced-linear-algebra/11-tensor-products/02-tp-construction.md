@@ -10,11 +10,7 @@ $$ \tilde\beta(v \otimes w) = \beta(v, w) \quad \text{for all } v \in V, \ w \in
 The elements of $V \otimes W$ are called tensors.
 :::
 
-This is a universal property, as for the quotient space in Chapter 2: the space is described by the maps out of it. @fig:tp-universal draws it as a triangle. The bilinear map $\otimes$ is the most general bilinear map on $V \times W$, in the sense that every other one factors through it.
-
-::: figure fig:tp-universal {fig=a2-tp-universal width=0.7}
-The universal property. Every bilinear map $\beta$ on $V \times W$ factors as $\beta = \tilde\beta \circ \otimes$, with exactly one linear map $\tilde\beta$ on $V \otimes W$.
-:::
+This is a universal property, as for the quotient space in Chapter 2: the space is described by the maps out of it. The bilinear map $\otimes$ is the most general bilinear map on $V \times W$, in the sense that every other one factors through it.
 
 ::: theorem thm:tp-universal (The tensor product exists and is unique)
 Let $V$ and $W$ be vector spaces over $F$.
@@ -24,7 +20,7 @@ Let $V$ and $W$ be vector spaces over $F$.
 :::
 
 ::: proof
-*Uniqueness.* The map $\otimes'$ is bilinear, so the universal property of $T$ gives exactly one linear $\varphi : T \to T'$ with $\varphi(v \otimes w) = v \otimes' w$. In the same way the universal property of $T'$ gives a linear $\psi : T' \to T$ with $\psi(v \otimes' w) = v \otimes w$. Now $\psi \circ \varphi : T \to T$ is linear and sends $v \otimes w$ to $v \otimes w$. The identity of $T$ does the same. Apply the universal property of $T$ to the bilinear map $\otimes$ itself: there is only one linear map $\lambda : T \to T$ with $\lambda(v \otimes w) = v \otimes w$, so $\psi \circ \varphi$ is the identity. In the same way $\varphi \circ \psi$ is the identity of $T'$, and $\varphi$ is an isomorphism.
+*Uniqueness.* The universal property of $T$, applied to the bilinear map $\otimes'$, gives a linear $\varphi : T \to T'$ with $\varphi(v \otimes w) = v \otimes' w$, and the property of $T'$ gives a linear $\psi$ in the other direction. The composite $\psi \circ \varphi$ and the identity of $T$ both send $v \otimes w$ to $v \otimes w$, so by the uniqueness in the universal property of $T$ they are equal. @exr:tp-unique asks you to complete this argument.
 
 *Existence.* Let $E$ be the vector space with one basis vector $\delta_{(v, w)}$ for each pair $(v, w) \in V \times W$: its elements are the finite sums $\sum_k c_k \delta_{(v_k, w_k)}$, and two such sums are equal only when they have the same coefficient at each pair. Let $R$ be the subspace of $E$ spanned by all vectors of the four forms
 $$ \delta_{(v + v', w)} - \delta_{(v, w)} - \delta_{(v', w)}, \quad \delta_{(cv, w)} - c\,\delta_{(v, w)}, \quad \delta_{(v, w + w')} - \delta_{(v, w)} - \delta_{(v, w')}, \quad \delta_{(v, cw)} - c\,\delta_{(v, w)}. $$
@@ -33,7 +29,7 @@ Put $T = E / R$ (@def:quo-quotient-space) and let $v \otimes w$ be the class of 
 Let $\beta : V \times W \to U$ be bilinear. By @thm:fld-free-on-basis there is exactly one linear map $L : E \to U$ with $L(\delta_{(v, w)}) = \beta(v, w)$. Since $\beta$ is bilinear, $L$ sends each of the four kinds of generators of $R$ to zero, so $L$ vanishes on $R$. By the universal property of the quotient (@thm:quo-universal) there is a linear map $\tilde\beta : T \to U$ with $\tilde\beta(v \otimes w) = L(\delta_{(v, w)}) = \beta(v, w)$. It is the only one: the vectors $\delta_{(v, w)}$ span $E$, so their classes $v \otimes w$ span $T$, and a linear map is fixed by its values on a spanning set.
 :::
 
-By the uniqueness part, we can speak of *the* tensor product, and we write $V \otimes W$ for any space with the property. The space $E$ of the proof is enormous: for $V = W = \mathbb{R}^2$ it has one basis vector for each pair of points of the plane. The subspace $R$ is enormous too, and the quotient is small. The next section shows that $\dim (V \otimes W) = \dim V \cdot \dim W$. In practice no one computes in $E$. The construction is used once, to know that the space exists, and from then on we use only the universal property and the basis of @thm:tp-basis.
+By the uniqueness part, we can speak of *the* tensor product, and we write $V \otimes W$ for any space with the property. The space $E$ of the proof is enormous: for $V = W = \mathbb{R}^2$ it has one basis vector for each pair of points of the plane. The construction is used once, to know that the space exists. From then on we use only the universal property and the basis of @thm:tp-basis.
 
 When the field matters we write $V \otimes_F W$. This happens in @sec:tp-extension, where $\mathbb{C}$ is a vector space over $\mathbb{R}$ and over $\mathbb{C}$, and the two tensor products differ.
 
@@ -58,8 +54,6 @@ The pure tensors span $V \otimes W$, so every tensor is a combination $\sum_k c_
 ::: pitfall pit:tp-not-pure (Not every tensor is pure)
 A sum of pure tensors is not pure in general. In $F^2 \otimes F^2$ the tensor $e_1 \otimes e_1 + e_2 \otimes e_2$ is not of the form $v \otimes w$; @sec:tp-bases proves this with the rank of a matrix. Some sums do collapse: $e_1 \otimes e_1 + e_1 \otimes e_2 = e_1 \otimes (e_1 + e_2)$. A tensor also has many ways to be written as a sum of pure tensors, and none of them is the preferred one.
 :::
-
-The last remark of the pitfall leads to the main error with tensor products. To define a linear map on $V \otimes W$, it is tempting to give its value on each pure tensor $v \otimes w$ by a formula in $v$ and $w$. But one tensor can be written as $v \otimes w$ in many ways, and as a sum of pure tensors in many more ways, and the formula has to give the same value for all of them.
 
 ::: pitfall pit:tp-well-defined (Define maps through bilinear maps)
 "The linear map with $v \otimes w \mapsto v$" does not exist for $V \otimes W \to V$ with $W \ne 0$: take $w \ne 0$, then $(2v) \otimes w = v \otimes (2w)$, but the formula gives $2v$ for the left side and $v$ for the right side. The safe way is always the same. Write down a map $\beta$ on pairs $(v, w)$, check that $\beta$ is bilinear, and let the universal property give the linear map $\tilde\beta$ with $\tilde\beta(v \otimes w) = \beta(v, w)$. The map $(v, w) \mapsto v$ is not bilinear, and this is the reason it fails.

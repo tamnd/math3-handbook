@@ -23,8 +23,6 @@ Each of these maps is bilinear. The checks are the distributive laws and the rul
 3. The product of matrices $F^{m \times n} \times F^{n \times p} \to F^{m \times p}$, $(A, B) \mapsto AB$.
 4. The product of polynomials $P_a \times P_b \to P_{a+b}$, where $P_d$ is the space of polynomials of degree at most $d$.
 5. The cross product $\mathbb{R}^3 \times \mathbb{R}^3 \to \mathbb{R}^3$.
-
-The map $F^n \times F^n \to F^n$, $(v, w) \mapsto v + w$, is not bilinear. It is linear as a map on the space $F^n \times F^n$ of pairs, but with $w$ fixed and $w \ne 0$ it does not send $0$ to $0$, so it is not linear in $v$.
 :::
 
 A bilinear map is not a linear map on the space $V \times W$ of pairs. The pair $(v, w)$ is the sum $(v, 0) + (0, w)$, and $\beta(v, 0) = \beta(0, w) = 0$, so a linear map would give $\beta(v, w) = 0$. The two notions agree only for the zero map. Still, a bilinear map has a description by a finite table of values, as a linear map does.

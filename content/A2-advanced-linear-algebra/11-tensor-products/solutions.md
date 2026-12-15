@@ -62,16 +62,17 @@ title: Solutions
 5. Not bilinear: for $x = y = e_1$, $f(-x, y) = 1$ but $-f(x, y) = -1$.
 :::
 
-::: solution exr:tp-kronecker-small
-1. $A \otimes B = \begin{bmatrix} 0 & 1 & 0 & 2 \\ 1 & 1 & 2 & 2 \\ 0 & 0 & 0 & -1 \\ 0 & 0 & -1 & -1 \end{bmatrix}$ and $B \otimes A = \begin{bmatrix} 0 & 0 & 1 & 2 \\ 0 & 0 & 0 & -1 \\ 1 & 2 & 1 & 2 \\ 0 & -1 & 0 & -1 \end{bmatrix}$.
-2. The diagonal of $A \otimes B$ is $0, 1, 0, -1$, so the trace is $0 = \operatorname{tr} A \operatorname{tr} B = 0 \cdot 1$. With $\det A = \det B = -1$, @eq:tp-kronecker-det gives $\det(A \otimes B) = (-1)^2(-1)^2 = 1$. You can check this by expanding along the first column of $A \otimes B$.
-3. $A$ is triangular with the eigenvalues $1$ and $-1$. The eigenvalues of $B$ are the roots $\varphi = \frac{1 + \sqrt5}{2}$ and $-1/\varphi = \frac{1 - \sqrt5}{2}$ of $t^2 - t - 1$. So the eigenvalues of $A \otimes B$ are $\varphi$, $-1/\varphi$, $-\varphi$ and $1/\varphi$, with product $1$.
-:::
-
 ::: solution exr:tp-complexify
 1. $R u = (\cos\theta + i\sin\theta, \sin\theta - i\cos\theta) = (e^{i\theta}, -i e^{i\theta}) = e^{i\theta} u$, so the eigenvalue is $e^{i\theta} = \cos\theta + i\sin\theta$.
 2. $x = (1, 0)$ and $y = (0, -1)$, with $a = \cos\theta$ and $b = \sin\theta$. Then $Rx = (\cos\theta, \sin\theta) = ax - by$ and $Ry = (\sin\theta, -\cos\theta) = bx + ay$.
 3. The plane is all of $\mathbb{R}^2$, and the matrix in the basis $x, y$ is $\begin{bmatrix} \cos\theta & \sin\theta \\ -\sin\theta & \cos\theta \end{bmatrix}$. The basis $x, y$ has the opposite orientation to $e_1, e_2$, which is why the sign of $\theta$ changes.
+:::
+
+::: solution exr:tp-strassen-expand
+For $C_{11}$,
+$$ \begin{aligned} M_1 + M_4 - M_5 + M_7 &= (A_{11}B_{11} + A_{11}B_{22} + A_{22}B_{11} + A_{22}B_{22}) + (A_{22}B_{21} - A_{22}B_{11}) \\ &\quad - (A_{11}B_{22} + A_{12}B_{22}) + (A_{12}B_{21} + A_{12}B_{22} - A_{22}B_{21} - A_{22}B_{22}) = A_{11}B_{11} + A_{12}B_{21}. \end{aligned} $$
+For $C_{12}$, $C_{21}$ and $C_{22}$,
+$$ \begin{aligned} M_3 + M_5 &= A_{11}B_{12} - A_{11}B_{22} + A_{11}B_{22} + A_{12}B_{22} = A_{11}B_{12} + A_{12}B_{22}, \\ M_2 + M_4 &= A_{21}B_{11} + A_{22}B_{11} + A_{22}B_{21} - A_{22}B_{11} = A_{21}B_{11} + A_{22}B_{21}, \\ M_1 - M_2 + M_3 + M_6 &= A_{11}B_{11} + A_{11}B_{22} + A_{22}B_{11} + A_{22}B_{22} - A_{21}B_{11} - A_{22}B_{11} \\ &\quad + A_{11}B_{12} - A_{11}B_{22} + A_{21}B_{11} + A_{21}B_{12} - A_{11}B_{11} - A_{11}B_{12} = A_{21}B_{12} + A_{22}B_{22}. \end{aligned} $$
 :::
 
 ::: solution exr:tp-rank-2x2
@@ -95,6 +96,34 @@ Back substitution gives $\operatorname{vec} X = (1, 1, 1, 1)$, so $X$ is the mat
 ::: solution exr:tp-distributive
 1. The map $(v_1 + v_2, w) \mapsto (v_1 \otimes w, v_2 \otimes w)$ is bilinear, since each component is. So @thm:tp-universal gives exactly one linear $\psi$ with the stated values. For the inverse, the bilinear maps $(v_1, w) \mapsto (v_1 + 0) \otimes w$ on $V_1 \times W$ and $(v_2, w) \mapsto (0 + v_2) \otimes w$ on $V_2 \times W$ give linear maps $\chi_1$ and $\chi_2$, and we set $\chi(t_1, t_2) = \chi_1(t_1) + \chi_2(t_2)$. Then $\chi\psi((v_1 + v_2) \otimes w) = (v_1 + 0) \otimes w + (0 + v_2) \otimes w = (v_1 + v_2) \otimes w$, so $\chi\psi$ is the identity on pure tensors, which span. Also $\psi\chi(v_1 \otimes w, 0) = (v_1 \otimes w, 0)$ and $\psi\chi(0, v_2 \otimes w) = (0, v_2 \otimes w)$, and these elements span the direct sum. So $\psi$ and $\chi$ are inverse to each other.
 2. By induction on $k$: $F^k = F \oplus F^{k-1}$, so $F^k \otimes W \cong (F \otimes W) \oplus (F^{k-1} \otimes W)$, and $F \otimes W \cong W$ by the third isomorphism of @thm:tp-isomorphisms.
+:::
+
+::: solution exr:tp-unique
+1. The map $\psi \circ \varphi : T \to T$ is linear and sends $v \otimes w$ to $v \otimes w$. The identity of $T$ does the same. Apply the universal property of $T$ to the bilinear map $\otimes$ itself: there is only one linear map $\lambda : T \to T$ with $\lambda(v \otimes w) = v \otimes w$, so $\psi \circ \varphi$ is the identity.
+2. In the same way $\varphi \circ \psi$ is the identity of $T'$, and $\varphi$ is an isomorphism. It is the only linear map with $\varphi(v \otimes w) = v \otimes' w$ by the universal property of $T$.
+:::
+
+::: solution exr:tp-rank-matrix
+1. If $t = \sum_{k=1}^{r} v_k \otimes w_k$, then $C = \sum_k a_k b_k^{\mathsf T}$, where $a_k$ and $b_k$ are the coordinate vectors of $v_k$ and $w_k$. Each column of $C$ is then a combination of $a_1, \dots, a_r$, so the column space of $C$ has dimension at most $r$ and $\operatorname{rank} C \le r$. Hence $\operatorname{rank} C$ is at most the tensor rank.
+2. Let $\operatorname{rank} C = r$ and let $a_1, \dots, a_r$ be a basis of the column space of $C$. Column $j$ of $C$ is $\sum_k b_{jk} a_k$ for some numbers $b_{jk}$, which means $C = \sum_{k=1}^{r} a_k b_k^{\mathsf T}$ with $b_k = (b_{1k}, \dots, b_{nk})$. Let $v_k \in V$ and $w_k \in W$ have the coordinates $a_k$ and $b_k$. Then $t$ and $\sum_k v_k \otimes w_k$ have the same coefficient matrix, so they are equal, and the tensor rank is at most $r$.
+:::
+
+::: solution exr:tp-associative
+1. Fix $w \in W$. The map $(u, v) \mapsto u \otimes (v \otimes w)$ is bilinear, so it gives a linear map $L_w : U \otimes V \to U \otimes (V \otimes W)$ with $L_w(u \otimes v) = u \otimes (v \otimes w)$.
+2. The map $(x, w) \mapsto L_w(x)$ on $(U \otimes V) \times W$ is linear in $x$, and it is linear in $w$ because $L_{w + w'}$ and $L_w + L_{w'}$ agree on pure tensors $u \otimes v$, which span. So it is bilinear and gives a linear map $\alpha$ on $(U \otimes V) \otimes W$ with $\alpha((u \otimes v) \otimes w) = u \otimes (v \otimes w)$. Uniqueness holds because the tensors $(u \otimes v) \otimes w$ span.
+3. With bases $e_i$, $f_j$, $g_k$, the map $\alpha$ sends the basis $(e_i \otimes f_j) \otimes g_k$ of the left side to the basis $e_i \otimes (f_j \otimes g_k)$ of the right side, so it is an isomorphism.
+:::
+
+::: solution exr:tp-complexify-basis
+1. By @thm:tp-basis, with the real basis $1, i$ of $\mathbb{C}$, the $2n$ tensors $1 \otimes e_k$ and $i \otimes e_k$ form a real basis of $V_{\mathbb{C}}$. So every element is $\sum_k a_k (1 \otimes e_k) + \sum_k b_k (i \otimes e_k) = 1 \otimes x + i \otimes y$ with $x = \sum a_k e_k$ and $y = \sum b_k e_k$, and the real numbers $a_k$, $b_k$ are unique, so $x$ and $y$ are unique.
+2. Since $i \otimes e_k = i \cdot (1 \otimes e_k)$, the complex span of the $1 \otimes e_k$ contains a real basis and is all of $V_{\mathbb{C}}$. If $\sum_k (a_k + i b_k) \cdot (1 \otimes e_k) = 0$ with real $a_k$, $b_k$, then $1 \otimes \sum a_k e_k + i \otimes \sum b_k e_k = 0$, and part 1 gives $\sum a_k e_k = \sum b_k e_k = 0$, so all $a_k$ and $b_k$ vanish.
+3. We have $T_{\mathbb{C}}(1 \otimes x + i \otimes y) = 1 \otimes Tx + i \otimes Ty$. In particular $T_{\mathbb{C}}(1 \otimes e_j) = 1 \otimes Te_j = \sum_i a_{ij}\,(1 \otimes e_i)$, where $[a_{ij}]$ is the matrix of $T$.
+:::
+
+::: solution exr:tp-kronecker-eigen-proof
+By @thm:inv-triangularization there are invertible $P$ and $Q$ with $A = P R P^{-1}$ and $B = Q R' Q^{-1}$, where $R$ and $R'$ are upper triangular with the diagonals $\lambda_1, \dots, \lambda_n$ and $\mu_1, \dots, \mu_m$. By rules 1 and 3 of @prop:tp-kronecker-rules,
+$$ A \otimes B = (P \otimes Q)(R \otimes R')(P \otimes Q)^{-1}. $$
+The matrix $R \otimes R'$ has the blocks $r_{ij} R'$, which are zero below the diagonal of blocks, and its diagonal blocks $\lambda_i R'$ are upper triangular. So $R \otimes R'$ is upper triangular, with the diagonal entries $\lambda_i \mu_k$. Similar matrices have the same characteristic polynomial, and the eigenvalues of a triangular matrix are its diagonal entries. For the sum, the same similarity sends $A \otimes I_m + I_n \otimes B$ to $R \otimes I_m + I_n \otimes R'$, which is upper triangular with the diagonal entries $\lambda_i + \mu_k$.
 :::
 
 ::: solution exr:tp-trace-cyclic
@@ -136,6 +165,19 @@ The determinant is defined only over a commutative ring, since a product of entr
 
 ::: hint exr:tp-kron-rank
 With $A = P_1 D_1 Q_1$ and $B = P_2 D_2 Q_2$, rule 1 of @prop:tp-kronecker-rules gives $A \otimes B = (P_1 \otimes P_2)(D_1 \otimes D_2)(Q_1 \otimes Q_2)$, and the outer factors are invertible by rule 3. The matrix $D_1 \otimes D_2$ has exactly $rs$ entries equal to 1, in different rows and different columns. For part 2, a square $A \otimes B$ of size $mp \times nq$ with full rank needs $\operatorname{rank} A \cdot \operatorname{rank} B = mp = nq$, and $\operatorname{rank} A \le \min(m, n)$, $\operatorname{rank} B \le \min(p, q)$.
+:::
+
+::: solution exr:tp-rank-omega-proof
+*Part 1.* Write $AB = \sum_{k=1}^{r} u_k(A)\, v_k(B)\, W_k$ for $m \times m$ matrices, as in @eq:tp-bilinear-algorithm. First, $r \ge m^2$: put $B = I$ to get $A = \sum_k u_k(A)\, v_k(I)\, W_k$ for every $A$, so the $r$ matrices $W_k$ span the space of $m \times m$ matrices, which has dimension $m^2$.
+
+*Part 2.* As for Strassen's identity, the formula holds for matrices whose entries are blocks. Each product $u_k(A)\,v_k(B)$ keeps the factor from $A$ on the left, and the formula is an identity between the coefficients of the terms $a_{ij} b_{jl}$, in which no two entries change places.
+
+*Part 3.* Let $s$ be the number of additions and multiplications by constants that the formula uses on top of the $r$ products, when the entries are numbers. For $n = m^k$, cut the matrices into $m^2$ blocks of size $m^{k-1}$ and apply the formula. With blocks, each of the $s$ operations is an operation on $m^{2(k-1)}$ numbers, and each of the $r$ products is a product of size $m^{k-1}$. So the cost $C(k)$ of this recursion satisfies $C(0) = 1$ and
+$$ C(k) \le r\, C(k-1) + s\, m^{2(k-1)}. $$
+Divide by $r^k$ and use $m^{2(k-1)} \le r^{k-1}$, which holds because $m^2 \le r$: then $C(k)/r^k \le C(k-1)/r^{k-1} + s/r$, so $C(k)/r^k \le 1 + sk$. With $\tau = \log_m r$ we have $r^k = (m^k)^{\tau} = n^{\tau}$ and $k = \log_m n$, so
+$$ C(k) \le (1 + s \log_m n)\, n^{\tau}. $$
+
+*Part 4.* For other $n$, add zero rows and columns up to the next power $m^k < mn$, which multiplies the bound by at most the constant $m^{\tau}$. So the cost is $O(n^{\tau} \log n)$, which is $O(n^{\tau + \varepsilon})$ for every $\varepsilon > 0$, and $\omega \le \tau$.
 :::
 
 ::: hint exr:tp-rank-r-vs-c

@@ -2,7 +2,7 @@
 title: Extension of scalars
 ---
 
-The real matrix $A = \begin{bmatrix} 0.8 & -0.6 \\ 0.5 & 0.7 \end{bmatrix}$ has the characteristic polynomial $t^2 - 1.5t + 0.86$ and no real eigenvalue. A1 found its complex eigenvalues $0.75 \pm 0.5454\,i$ by treating $A$ as a complex matrix acting on $\mathbb{C}^2$. For a matrix this is harmless. For an operator $T$ on a real vector space $V$ it is not clear what "treat $T$ as complex" means, since $V$ has no complex vectors. The tensor product gives a space with complex vectors, built from $V$ with no choice of basis.
+The real matrix $A = \begin{bmatrix} 0.8 & -0.6 \\ 0.5 & 0.7 \end{bmatrix}$ has the characteristic polynomial $t^2 - 1.5t + 0.86$ and no real eigenvalue. A1 found its complex eigenvalues $0.75 \pm 0.5454\,i$ by letting $A$ act on $\mathbb{C}^2$. For an operator $T$ on a real vector space $V$ this has no meaning, since $V$ has no complex vectors. The tensor product gives a space with complex vectors, built from $V$ with no choice of basis.
 
 ## The complexification
 
@@ -25,11 +25,7 @@ Let $V$ be a real vector space.
 :::
 
 ::: proof
-By @thm:tp-basis, with the real basis $1, i$ of $\mathbb{C}$, the $2n$ tensors $1 \otimes e_k$ and $i \otimes e_k$ form a real basis of $V_{\mathbb{C}}$. So every element is $\sum_k a_k (1 \otimes e_k) + \sum_k b_k (i \otimes e_k) = 1 \otimes x + i \otimes y$ with $x = \sum a_k e_k$ and $y = \sum b_k e_k$, and the real numbers $a_k$, $b_k$ are unique, so $x$ and $y$ are unique. This proves part 1.
-
-For part 2, $i \otimes e_k = i \cdot (1 \otimes e_k)$, so the complex span of the $1 \otimes e_k$ contains a real basis and is all of $V_{\mathbb{C}}$. If $\sum_k (a_k + i b_k) \cdot (1 \otimes e_k) = 0$ with real $a_k$, $b_k$, then $1 \otimes \sum a_k e_k + i \otimes \sum b_k e_k = 0$, and part 1 gives $\sum a_k e_k = \sum b_k e_k = 0$, so all $a_k$ and $b_k$ vanish.
-
-For part 3, $T_{\mathbb{C}}(1 \otimes x + i \otimes y) = 1 \otimes Tx + i \otimes Ty$. In particular $T_{\mathbb{C}}(1 \otimes e_j) = 1 \otimes Te_j = \sum_i a_{ij}\,(1 \otimes e_i)$, where $[a_{ij}]$ is the matrix of $T$.
+By @thm:tp-basis, with the real basis $1, i$ of $\mathbb{C}$, the $2n$ tensors $1 \otimes e_k$ and $i \otimes e_k$ form a real basis of $V_{\mathbb{C}}$. Grouping the terms gives part 1. Since $i \otimes e_k = i \cdot (1 \otimes e_k)$, the $1 \otimes e_k$ span over $\mathbb{C}$, and part 1 shows that they are independent, which is part 2. Part 3 follows from $T_{\mathbb{C}}(1 \otimes e_j) = 1 \otimes Te_j$. @exr:tp-complexify-basis asks for the details.
 :::
 
 So $(\mathbb{R}^n)_{\mathbb{C}} = \mathbb{C}^n$, a real matrix acts on $\mathbb{C}^n$ by the same formula, and the complex eigenvalues of a real matrix $A$ are the eigenvalues of the operator $T_{\mathbb{C}}$. Now they are defined for an operator $T$ on any real space, with no basis. Viewed as a real space, $V_{\mathbb{C}}$ has dimension $2n$; this is the restriction of scalars of @def:fld-restriction-of-scalars.
@@ -47,12 +43,10 @@ So the plane $P$ spanned by $x$ and $y$ is invariant under $T$, and the matrix o
 :::
 
 ::: proof
-By part 3 of @prop:tp-complex-basis, $T_{\mathbb{C}} u = Tx + i\,Ty$, and $\lambda u = (a + ib)(x + iy) = (ax - by) + i(bx + ay)$. By the uniqueness in part 1 the real parts and the imaginary parts agree, which is @eq:tp-real-plane.
-
-Suppose $x$ and $y$ were dependent. Then both lie on one line $\mathbb{R} w$ with $w \ne 0$, say $x = sw$ and $y = rw$, and $u = (s + ir) \cdot (1 \otimes w)$ with $s + ir \ne 0$ since $u \ne 0$. Then $T_{\mathbb{C}} u = (s + ir)(1 \otimes Tw)$ and $\lambda u = (s + ir)\lambda (1 \otimes w)$, so $1 \otimes Tw = \lambda \cdot (1 \otimes w) = 1 \otimes aw + i \otimes bw$. By part 1 again $bw = 0$, which is false since $b \ne 0$ and $w \ne 0$.
+By part 3 of @prop:tp-complex-basis, $T_{\mathbb{C}} u = Tx + i\,Ty$, and $\lambda u = (ax - by) + i(bx + ay)$. By the uniqueness in part 1 the real parts and the imaginary parts agree, which is @eq:tp-real-plane. If $x$ and $y$ were dependent, then $u = (s + ir) \cdot (1 \otimes w)$ for a real vector $w \ne 0$, so $1 \otimes Tw = \lambda \cdot (1 \otimes w)$; the imaginary part gives $bw = 0$, which is false.
 :::
 
-This is the source of the invariant planes of @prop:inv-real-invariant. Write $\lambda = r(\cos\theta + i \sin\theta)$ with $r = |\lambda|$. The matrix $\begin{bmatrix} a & b \\ -b & a \end{bmatrix}$ is $r$ times the rotation matrix for the angle $-\theta$. So on the plane $P$, in the coordinates of the basis $x, y$, the operator $T$ turns each vector by the angle $\theta$ in the sense from $y$ towards $x$, and multiplies its length by $r$. The basis $x, y$ is not orthonormal in general, so in the usual picture the turn follows an ellipse.
+This is the source of the invariant planes of @prop:inv-real-invariant. Write $\lambda = r(\cos\theta + i \sin\theta)$ with $r = |\lambda|$. The matrix $\begin{bmatrix} a & b \\ -b & a \end{bmatrix}$ is $r$ times the rotation matrix for the angle $-\theta$. So on the plane $P$, in the coordinates of the basis $x, y$, the operator $T$ turns each vector by the angle $\theta$ and multiplies its length by $r$.
 
 For the matrix $A$ at the start of the section, $\lambda = 0.75 + 0.5454\,i$ has $r = \sqrt{0.86} \approx 0.927$, so every orbit $p, Ap, A^2 p, \dots$ spirals in towards 0 and turns by $\theta \approx 36^\circ$ at each step. @fig:tp-spiral shows one orbit and the two vectors $x$ and $y$.
 
@@ -62,7 +56,7 @@ The orbit of $p = (1.6, 0.4)$ under $A = \begin{bmatrix} 0.8 & -0.6 \\ 0.5 & 0.7
 
 ## Other fields
 
-Nothing in the construction is special to $\mathbb{R}$ and $\mathbb{C}$. For a field $K$ that contains $F$, such as $\mathbb{Q} \subset \mathbb{R}$ or $\mathbb{F}_2 \subset \mathbb{F}_4$, the space $K \otimes_F V$ is a vector space over $K$ with $\dim_K (K \otimes_F V) = \dim_F V$, by the same proof as @prop:tp-complex-basis with a basis of $K$ over $F$. This is the extension of scalars from $F$ to $K$. It lets you find the eigenvalues of a rational matrix in $\mathbb{R}$ or $\mathbb{C}$, or the roots of a polynomial over $\mathbb{F}_2$ in a larger finite field, and come back with facts about the original space.
+Nothing in the construction is special to $\mathbb{R}$ and $\mathbb{C}$. For a field $K$ that contains $F$, such as $\mathbb{Q} \subset \mathbb{R}$ or $\mathbb{F}_2 \subset \mathbb{F}_4$, the space $K \otimes_F V$ is a vector space over $K$ with $\dim_K (K \otimes_F V) = \dim_F V$, by the same proof as @prop:tp-complex-basis with a basis of $K$ over $F$. This is the extension of scalars from $F$ to $K$.
 
 ::: pitfall pit:tp-base-field (The field under the tensor sign matters)
 The space $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C}$ is not $\mathbb{C}$. By @thm:tp-basis it has the real basis $1 \otimes 1$, $1 \otimes i$, $i \otimes 1$, $i \otimes i$, so its real dimension is 4, and as a complex space (by the left factor) it has dimension 2. The space $\mathbb{C} \otimes_{\mathbb{C}} \mathbb{C}$, a tensor product of complex spaces, has complex dimension $1 \cdot 1 = 1$, and $z \otimes w \mapsto zw$ is an isomorphism to $\mathbb{C}$. In $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C}$ you cannot move $i$ across the tensor sign: $i \otimes 1 \ne 1 \otimes i$. @exr:tp-c-tensor-c finds what $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C}$ is.

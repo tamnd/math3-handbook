@@ -11,7 +11,7 @@ For linear maps $S' : V'' \to V$ and $T' : W'' \to W$ it satisfies $(S \otimes T
 :::
 
 ::: proof
-The map $(v, w) \mapsto Sv \otimes Tw$ is bilinear, because $S$ and $T$ are linear and $\otimes$ is bilinear. The universal property gives exactly one linear map with the stated values. The two sides of the product rule are linear maps that agree on pure tensors: both send $v \otimes w$ to $SS'v \otimes TT'w$. Pure tensors span, so the two maps are equal. The identity statement is proved in the same way, and the inverse follows from the product rule with $S' = S^{-1}$ and $T' = T^{-1}$.
+The map $(v, w) \mapsto Sv \otimes Tw$ is bilinear, so the universal property gives exactly one such linear map. The two sides of the product rule are linear maps that send $v \otimes w$ to $SS'v \otimes TT'w$, and pure tensors span, so they are equal. The identity statement is proved in the same way, and the inverse follows from the product rule.
 :::
 
 ## The Kronecker product
@@ -57,37 +57,9 @@ For matrices of sizes for which the products are defined,
 Rule 1 is the product rule of @prop:tp-map-product read through @thm:tp-kronecker-matrix, with $A$, $B$, $C$, $D$ the matrices of maps between spaces of columns. Rule 3 follows from rule 1. For rule 2, the entry of $(A \otimes B)^{\mathsf T}$ in row $(j - 1)q + l$ and column $(i - 1)p + k$ is $a_{ij} b_{kl}$, and this is the entry of $A^{\mathsf T} \otimes B^{\mathsf T}$ in that place. For rule 4, the diagonal blocks of $A \otimes B$ are $a_{11} B, \dots, a_{nn} B$, so the trace is $\sum_i a_{ii} \operatorname{tr} B$.
 :::
 
-The Kronecker product is not commutative: $B \otimes A$ has the blocks $b_{kl} A$, and for the matrices of @fig:tp-kronecker-pattern it differs from $A \otimes B$. The two products are the matrices of $S \otimes T$ and $T \otimes S$, which correspond under the isomorphism $V \otimes W \to W \otimes V$ of @thm:tp-isomorphisms. That isomorphism permutes the basis vectors, so $B \otimes A = P (A \otimes B) Q$ for two permutation matrices $P$ and $Q$, and $P = Q^{-1}$ when $A$ and $B$ are square.
+The Kronecker product is not commutative, but the isomorphism $V \otimes W \to W \otimes V$ of @thm:tp-isomorphisms permutes the basis vectors, so $B \otimes A = P (A \otimes B) Q$ for two permutation matrices $P$ and $Q$, and $P = Q^{-1}$ when $A$ and $B$ are square.
 
-::: algorithm alg:tp-kronecker (Kronecker product)
-1. let $A$ be $m \times n$ and $B$ be $p \times q$; create an $mp \times nq$ matrix $C$
-2. for each $i \le m$, $j \le n$, $k \le p$, $l \le q$
-3. | set $C[(i - 1)p + k, (j - 1)q + l] = a_{ij} b_{kl}$
-4. return $C$
-:::
-
-In Go, with indices from 0:
-
-```go file=examples/A2/tensor/kron.go region=kron
-// Kron returns the Kronecker product of an m by n matrix a and a
-// p by q matrix b: the mp by nq matrix whose block (i, j) is a[i][j] b.
-func Kron(a, b Matrix) Matrix {
-    m, n, p, q := len(a), cols(a), len(b), cols(b)
-    c := Zero(m*p, n*q)
-    for i := 0; i < m; i++ {
-        for j := 0; j < n; j++ {
-            for k := 0; k < p; k++ {
-                for l := 0; l < q; l++ {
-                    c[i*p+k][j*q+l] = a[i][j] * b[k][l]
-                }
-            }
-        }
-    }
-    return c
-}
-```
-
-The tests of the package check the example of @fig:tp-kronecker-pattern and rule 1 of @prop:tp-kronecker-rules on random matrices.
+The Go function `Kron` in `examples/A2/tensor/kron.go` fills in the entries $a_{ij} b_{kl}$ of @def:tp-kronecker with indices from 0. Its tests check the example of @fig:tp-kronecker-pattern and rule 1 of @prop:tp-kronecker-rules on random matrices.
 
 ## Eigenvalues and determinant
 
@@ -96,9 +68,7 @@ Let $A$ be a complex $n \times n$ matrix with eigenvalues $\lambda_1, \dots, \la
 :::
 
 ::: proof
-By @thm:inv-triangularization there are invertible $P$ and $Q$ with $A = P R P^{-1}$ and $B = Q R' Q^{-1}$, where $R$ and $R'$ are upper triangular with the diagonals $\lambda_1, \dots, \lambda_n$ and $\mu_1, \dots, \mu_m$. By rules 1 and 3 of @prop:tp-kronecker-rules,
-$$ A \otimes B = (P \otimes Q)(R \otimes R')(P \otimes Q)^{-1}. $$
-The matrix $R \otimes R'$ has the blocks $r_{ij} R'$, which are zero below the diagonal of blocks, and its diagonal blocks $\lambda_i R'$ are upper triangular. So $R \otimes R'$ is upper triangular, with the diagonal entries $\lambda_i \mu_k$. Similar matrices have the same characteristic polynomial, and the eigenvalues of a triangular matrix are its diagonal entries. For the sum, the same similarity sends $A \otimes I_m + I_n \otimes B$ to $R \otimes I_m + I_n \otimes R'$, which is upper triangular with the diagonal entries $\lambda_i + \mu_k$.
+By @thm:inv-triangularization, $A = P R P^{-1}$ and $B = Q R' Q^{-1}$ with upper triangular $R$ and $R'$. By rules 1 and 3 of @prop:tp-kronecker-rules, $A \otimes B$ is similar to $R \otimes R'$, which is upper triangular with the diagonal entries $\lambda_i \mu_k$; @exr:tp-kronecker-eigen-proof checks this and the statement for the sum.
 :::
 
 The determinant needs no complex numbers, and it holds over every field.
@@ -109,7 +79,7 @@ $$ \det(A \otimes B) = (\det A)^m (\det B)^n. $$ {#eq:tp-kronecker-det}
 :::
 
 ::: proof
-By rule 1 of @prop:tp-kronecker-rules, $A \otimes B = (A \otimes I_m)(I_n \otimes B)$. The matrix $I_n \otimes B$ is block diagonal with $n$ blocks $B$, so its determinant is $(\det B)^n$. The matrix $A \otimes I_m$ is the matrix of $S \otimes \mathrm{id}$, and after the permutation of the basis of @thm:tp-isomorphisms it becomes the matrix of $\mathrm{id} \otimes S$, which is $I_m \otimes A$. So $A \otimes I_m = P^{-1} (I_m \otimes A) P$ for a permutation matrix $P$, and $\det(A \otimes I_m) = \det(I_m \otimes A) = (\det A)^m$. The product rule @thm:det-product finishes the proof.
+By rule 1 of @prop:tp-kronecker-rules, $A \otimes B = (A \otimes I_m)(I_n \otimes B)$. The second factor is block diagonal with $n$ blocks $B$. The first is $P^{-1}(I_m \otimes A)P$ for a permutation matrix $P$, by the remark after the rules. The product rule @thm:det-product gives $(\det A)^m (\det B)^n$.
 :::
 
 The exponents are easy to get wrong. A check: if $A = cI_n$ and $B = I_m$, then $A \otimes B = cI_{nm}$ has determinant $c^{nm} = (c^n)^m$.
@@ -165,7 +135,7 @@ func KronMulVec(a, b Matrix, v []float64) ([]float64, error) {
 }
 ```
 
-For four sizes equal to $n$ the cost drops from $2n^4$ to $4n^3$ operations, and the memory from $n^4$ numbers to $n^2$. The benchmarks of the package compare the two ways for $n = 40$, where the Kronecker matrix has $1600 \times 1600 = 2\,560\,000$ entries. On one core of the AMD EPYC server that ran them, the product with the formed matrix took 28.5 ms and @alg:tp-vec-trick took 0.59 ms, about 48 times less. The count of operations explains a factor $n/2 = 20$. The rest comes from memory: the Kronecker matrix takes about 20 MB, more than the cache of the processor, so the plain product waits for each entry to arrive from the main memory.
+For four sizes equal to $n$ the cost drops from $2n^4$ to $4n^3$ operations, and the memory from $n^4$ numbers to $n^2$. For $n = 40$ the benchmarks of the package measured 28.5 ms with the formed matrix and 0.59 ms with @alg:tp-vec-trick. The count of operations explains a factor of 20, and the rest comes from memory: the formed matrix takes 20 MB, more than the cache holds.
 
 ## The Sylvester equation
 

@@ -1,5 +1,5 @@
 title: Tensor products
 budget: 26
 concepts: [bilinear-map, tensor-product, pure-tensor, tensor-rank, kronecker-product, tensor-contraction, complexification, matrix-multiplication-exponent]
-figures: [a2-tp-opening, a2-tp-rank-one-cone, a2-tp-universal, a2-tp-pure-vs-sum, a2-tp-kronecker-pattern, a2-tp-vec-trick, a2-tp-contraction, a2-tp-spiral, a2-tp-strassen-products, a2-tp-omega-bounds, a2-tp-strassen-speed]
+figures: [a2-tp-opening, a2-tp-rank-one-cone, a2-tp-kronecker-pattern, a2-tp-vec-trick, a2-tp-contraction, a2-tp-spiral, a2-tp-strassen-products, a2-tp-omega-bounds, a2-tp-strassen-speed]
 sources: [strassen1969, winograd1971, fawzi2022, vassilevskawilliams2024, roman2008, lang2002, landsberg2012, hastad1990, henderson1983, hitchcock1927, whitney1938, higham2002, halmos1958, golubvanloan2013]

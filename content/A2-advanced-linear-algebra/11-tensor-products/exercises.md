@@ -20,20 +20,16 @@ Which of these maps are bilinear? For each map that is not bilinear, give vector
 5. $(x, y) \mapsto \|x\|\, \|y\|$ on $\mathbb{R}^2 \times \mathbb{R}^2$, with the Euclidean length.
 :::
 
-::: exercise exr:tp-kronecker-small {level=1}
-Let $A = \begin{bmatrix} 1 & 2 \\ 0 & -1 \end{bmatrix}$ and $B = \begin{bmatrix} 0 & 1 \\ 1 & 1 \end{bmatrix}$.
-
-1. Write out $A \otimes B$ and $B \otimes A$.
-2. Check that $\operatorname{tr}(A \otimes B) = \operatorname{tr} A \operatorname{tr} B$ and that $\det(A \otimes B) = (\det A)^2 (\det B)^2$.
-3. Find the four eigenvalues of $A \otimes B$ with @prop:tp-kronecker-eigen, and check that their product is $\det(A \otimes B)$.
-:::
-
 ::: exercise exr:tp-complexify {level=1}
 Let $R = \begin{bmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{bmatrix}$ with $0 < \theta < \pi$.
 
 1. Show that $u = (1, -i)$ is an eigenvector of $R_{\mathbb{C}}$, and find its eigenvalue.
 2. Write $u = x + iy$ with real $x$ and $y$, and check the formulas @eq:tp-real-plane.
 3. Which plane does @prop:tp-real-plane give here, and what is the matrix of $R$ in the basis $x, y$?
+:::
+
+::: exercise exr:tp-strassen-expand {level=1}
+Expand $M_1 + M_4 - M_5 + M_7$, $M_2 + M_4$ and $M_1 - M_2 + M_3 + M_6$ from @eq:tp-strassen-products, with the entry of $A$ on the left in each term. Check that they are the entries $C_{11}$, $C_{21}$ and $C_{22}$ of $AB$.
 :::
 
 ::: exercise exr:tp-rank-2x2 {level=2}
@@ -63,6 +59,36 @@ Let $V_1$, $V_2$ and $W$ be finite-dimensional.
 2. Deduce that $F^k \otimes W$ is isomorphic to the direct sum of $k$ copies of $W$.
 :::
 
+::: exercise exr:tp-unique {level=2}
+Let $(T, \otimes)$ and $(T', \otimes')$ be two tensor products of $V$ and $W$, and let $\varphi : T \to T'$ and $\psi : T' \to T$ be the linear maps with $\varphi(v \otimes w) = v \otimes' w$ and $\psi(v \otimes' w) = v \otimes w$.
+
+1. Apply the universal property of $T$ to the bilinear map $\otimes$ itself, and deduce that $\psi \circ \varphi$ is the identity of $T$.
+2. Show that $\varphi$ is an isomorphism, which completes part 2 of @thm:tp-universal.
+:::
+
+::: exercise exr:tp-rank-matrix {level=2}
+Prove @prop:tp-rank-matrix in detail.
+
+1. If $t$ is a sum of $r$ pure tensors, show that its coefficient matrix $C$ has rank at most $r$.
+2. If $\operatorname{rank} C = r$, use a basis of the column space of $C$ to write $t$ as a sum of $r$ pure tensors.
+:::
+
+::: exercise exr:tp-associative {level=2}
+Prove the second isomorphism of @thm:tp-isomorphisms.
+
+1. For fixed $w \in W$, find a linear map $L_w : U \otimes V \to U \otimes (V \otimes W)$ with $L_w(u \otimes v) = u \otimes (v \otimes w)$.
+2. Show that $(x, w) \mapsto L_w(x)$ is bilinear on $(U \otimes V) \times W$, and deduce a linear map $\alpha$ with $\alpha((u \otimes v) \otimes w) = u \otimes (v \otimes w)$.
+3. Show with bases that $\alpha$ is an isomorphism.
+:::
+
+::: exercise exr:tp-complexify-basis {level=2}
+Prove @prop:tp-complex-basis in detail: show that $x$ and $y$ in part 1 are unique, that the tensors $1 \otimes e_k$ are independent over $\mathbb{C}$, and that the matrix of $T_{\mathbb{C}}$ is the matrix of $T$.
+:::
+
+::: exercise exr:tp-kronecker-eigen-proof {level=2}
+Complete the proof of @prop:tp-kronecker-eigen. Show that $R \otimes R'$ is upper triangular with the diagonal entries $\lambda_i \mu_k$, and that the same similarity sends $A \otimes I_m + I_n \otimes B$ to an upper triangular matrix with the diagonal entries $\lambda_i + \mu_k$.
+:::
+
 ::: exercise exr:tp-trace-cyclic {level=2}
 Let $V$ and $W$ be finite-dimensional, $T : V \to W$ and $S : W \to V$.
 
@@ -78,8 +104,6 @@ Let $V$ have the basis $e_1, \dots, e_n$ over a field in which $2 \ne 0$, and le
 2. Show that the tensors $e_i \otimes e_j + e_j \otimes e_i$ with $i \le j$ form a basis of $\mathrm{Sym}$ and the tensors $e_i \otimes e_j - e_j \otimes e_i$ with $i < j$ a basis of $\mathrm{Alt}$. Find the two dimensions.
 3. Under @eq:tp-matrices, which matrices correspond to $\mathrm{Sym}$ and to $\mathrm{Alt}$?
 4. Over $\mathbb{F}_2$, show that $e_1 \otimes e_1$ lies in both sets. Which part of the proof of part 1 fails?
-
-Chapter 12 builds the exterior algebra from the tensors of the kind in $\mathrm{Alt}$.
 :::
 
 ::: exercise exr:tp-strassen-count {level=2}
@@ -113,6 +137,15 @@ In Mathlib, `A ⊗ₖ B` is the Kronecker product of matrices (after `open scope
 ::: exercise exr:tp-kron-rank {level=3}
 1. Prove that $\operatorname{rank}(A \otimes B) = \operatorname{rank} A \cdot \operatorname{rank} B$ for matrices of any sizes. (Hint: write $A = P D Q$ with $P$ and $Q$ invertible and $D$ the matrix with $I_r$ in the top left corner and zeros elsewhere, and do the same for $B$.)
 2. Deduce that $A \otimes B$ is invertible exactly when $A$ and $B$ are square and invertible.
+:::
+
+::: exercise exr:tp-rank-omega-proof {level=3}
+Complete the proof of @thm:tp-rank-omega.
+
+1. Put $B = I$ in $AB = \sum_{k=1}^{r} u_k(A)\, v_k(B)\, W_k$ and show that $r \ge m^2$.
+2. Explain why the formula stays true when the entries of $A$ and $B$ are blocks.
+3. Derive the recurrence for $C(k)$ and show that $C(k)/r^k \le 1 + sk$.
+4. Treat the sizes $n$ that are not powers of $m$.
 :::
 
 ::: exercise exr:tp-rank-r-vs-c {level=3}
@@ -151,7 +184,6 @@ A decomposition of $\langle n, n, n \rangle$ with $r$ terms is three matrices $U
 
 ## Talk about it
 
-- Explain to a friend why the product of two matrices is not a linear function of the pair $(A, B)$, and how the tensor product turns it into a linear map. Use the example of doubling both matrices.
 - A tensor with three indices is a box of numbers, and many statements about matrices fail for boxes: the rank is hard to compute, it depends on the field, and limits can raise it. Discuss which property of matrices you would miss most, and why the proofs for matrices do not carry over.
 - Strassen's method is faster for large matrices but loses accuracy for some entries, and the faster algorithms for $\omega$ are never used. Discuss when a method with a smaller exponent is worth its cost in practice.
 - Teach the identity $\operatorname{tr}(ST) = \operatorname{tr}(TS)$ to someone with the string pictures of @fig:tp-contraction, with no indices and no sums.
