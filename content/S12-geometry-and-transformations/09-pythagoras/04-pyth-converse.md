@@ -23,7 +23,7 @@ Build a second triangle $A'B'C'$ with a right angle at $C'$, with the leg $C'B' 
 
 By @thm:pyth-theorem, $d^2 = a^2 + b^2$. By the condition, $a^2 + b^2 = c^2$. So $d^2 = c^2$. The lengths $d$ and $c$ are positive and have the same square, so $d = c$ by @thm:sqr-one-root.
 
-Now the two triangles have the same three sides: $a$, $b$ and $c = d$. By the test SSS of Chapter 5, they are congruent. So their angles opposite the side $c$ are equal. The angle at $C'$ is a right angle, so the angle at $C$ is a right angle too.
+Now the two triangles have the same three sides: $a$, $b$ and $c = d$. By the [[sss-test|SSS test]] (@thm:cng-sss), they are congruent. So their angles opposite the side $c$ are equal (@prop:cng-parts). The angle at $C'$ is a right angle, so the angle at $C$ is a right angle too.
 :::
 
 ::: figure fig:pyth-converse {fig=s12-pyth-converse width=0.85}

@@ -133,7 +133,7 @@ For part 1, use the theorem in the triangles $GDF$ and $FEK$. For part 2, show t
 
 ::: solution exr:pyth-trapezoid
 1. The triangle $GDF$ has a right angle at $D$ and the legs $DF = a$ and $DG = b$. So $GF^2 = a^2 + b^2 = c^2$, and $GF = c$. In the same way, the triangle $FEK$ has the legs $FE = b$ and $EK = a$, so $FK = c$.
-2. The triangles $GDF$ and $FEK$ have the same three sides $a$, $b$ and $c$, so they are congruent by SSS. The angle $DGF$ is opposite the side $a$ in the first triangle, and the angle $EFK$ is opposite the side $a$ in the second. So these angles are equal. In the triangle $GDF$, the angles $DFG$ and $DGF$ add up to $90^\circ$. So the angles $DFG$ and $EFK$ add up to $90^\circ$. The points $D$, $F$, $E$ are on a line, so the angle $GFK$ is $180^\circ - 90^\circ = 90^\circ$.
+2. The triangles $GDF$ and $FEK$ have the same three sides $a$, $b$ and $c$, so they are congruent by @thm:cng-sss. The angle $DGF$ is opposite the side $a$ in the first triangle, and the angle $EFK$ is opposite the side $a$ in the second. So these angles are equal. In the triangle $GDF$, the angles $DFG$ and $DGF$ add up to $90^\circ$. So the angles $DFG$ and $EFK$ add up to $90^\circ$. The points $D$, $F$, $E$ are on a line, so the angle $GFK$ is $180^\circ - 90^\circ = 90^\circ$.
 3. The area of the trapezoid is $\frac{1}{2}(a + b)(a + b) = \frac{1}{2}(a + b)^2$. It is also the sum of the areas of three right triangles: $\frac{1}{2}ab + \frac{1}{2}ab + \frac{1}{2}c^2$. So $\frac{1}{2}(a^2 + 2ab + b^2) = ab + \frac{1}{2}c^2$. Multiply by 2 and subtract $2ab$: $a^2 + b^2 = c^2$.
 :::
 
