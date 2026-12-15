@@ -21,6 +21,9 @@ $$ \sigma_{\min}\lVert \delta\hat{\mathbf{x}} \rVert \le \lVert A\,\delta\hat{\m
 The second inequality shows $\hat{\mathbf{x}} \neq \mathbf{0}$. Divide the first by $\sigma_{\min}$ and the second by $\sigma_{\max}$, and divide the results.
 :::
 
+::: lean prop:lsq-sensitivity
+:::
+
 The bound has two parts. The factor $\kappa(A)$ belongs to the matrix: it is large when the columns are close to dependent, so that a long $\mathbf{x}$ gives a short $A\mathbf{x}$. The ratio $\lVert \delta\mathbf{b} \rVert / \lVert \mathbf{p} \rVert$ belongs to the data. If $\mathbf{b}$ makes the angle $\theta$ with $C(A)$, then $\lVert \mathbf{p} \rVert = \lVert \mathbf{b} \rVert \cos\theta$, so a bad fit with a large residual makes the bound worse. In the example above the bound is attained: $\hat{\mathbf{x}} = (1, 0)$ for $\mathbf{b} = (1, 0, 0)$, and $\delta\mathbf{b} = (0, \delta, 0)$ gives $\lVert \delta\hat{\mathbf{x}} \rVert = \delta/\varepsilon = \kappa(A)\,\lVert \delta\mathbf{b} \rVert / \lVert \mathbf{p} \rVert$.
 
 Errors in $A$ matter too. The bound for a change of $A$ has a term $\kappa(A)$ and a term of the size $\kappa(A)^2\tan\theta$ [@trefethenbau1997, Lecture 18]. When the residual is small, $\tan\theta$ is small, and the first term rules.

@@ -56,6 +56,9 @@ $$ \lVert \mathbf{f} \rVert^2 - N a_0^2 - \frac{N}{2}\sum_{j=1}^{n} (a_j^2 + b_j
 The sample vector of $p$ runs through the span $W$ of the $2n + 1$ vectors $\mathbf{c}_0, \mathbf{c}_1, \mathbf{s}_1, \dots, \mathbf{c}_n, \mathbf{s}_n$, which are orthogonal and nonzero by @prop:discrete-fourier. By @prop:orth-projection-formula, applied to these vectors divided by their lengths, the projection of $\mathbf{f}$ on $W$ is the sum of the terms $\frac{\mathbf{f} \cdot \mathbf{v}}{\mathbf{v} \cdot \mathbf{v}}\,\mathbf{v}$, and these coefficients are $a_0$, $a_j$ and $b_j$. By @thm:best-approximation the projection $\mathbf{p}$ is the nearest point of $W$. Since $\mathbf{f} - \mathbf{p}$ is orthogonal to $\mathbf{p}$, $\lVert \mathbf{f} - \mathbf{p} \rVert^2 = \lVert \mathbf{f} \rVert^2 - \lVert \mathbf{p} \rVert^2$, and $\lVert \mathbf{p} \rVert^2$ is the sum of the squared lengths of the orthogonal terms, $N a_0^2 + \frac{N}{2}\sum (a_j^2 + b_j^2)$.
 :::
 
+::: lean thm:lsq-best-trigonometric
+:::
+
 The columns of the least squares matrix are orthogonal, so $A^{\mathsf T}A$ is diagonal, and solving the normal equations is one division per unknown. There is a second gain. When you add the terms of degree $n + 1$, the coefficients of degree up to $n$ stay the same. With columns that are not orthogonal, such as the powers $1, t, t^2, \dots$ of @sec:fitting, each new column changes all the old coefficients.
 
 ::: example ex:lsq-square-wave (A square wave)

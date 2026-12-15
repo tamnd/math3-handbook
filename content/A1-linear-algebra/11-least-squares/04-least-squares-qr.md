@@ -19,6 +19,9 @@ $$ R\,\hat{\mathbf{x}} = Q^{\mathsf T}\mathbf{b} . $$ {#eq:lsq-qr}
 Since $Q^{\mathsf T}Q = I$, the normal equations @eq:lsq-normal-equations read $R^{\mathsf T}Q^{\mathsf T}QR\hat{\mathbf{x}} = R^{\mathsf T}Q^{\mathsf T}\mathbf{b}$, that is $R^{\mathsf T}R\hat{\mathbf{x}} = R^{\mathsf T}Q^{\mathsf T}\mathbf{b}$. The matrix $R^{\mathsf T}$ is invertible, so this holds exactly when $R\hat{\mathbf{x}} = Q^{\mathsf T}\mathbf{b}$.
 :::
 
+::: lean thm:least-squares-qr
+:::
+
 The Householder method of @sec:householder gives more: an $m \times m$ orthogonal matrix $Q$ and an $m \times n$ matrix whose top $n \times n$ block $R_1$ is upper triangular and whose other rows are 0. This gives a second proof, and it shows the size of the residual. An orthogonal matrix keeps lengths (@prop:orthogonal-matrix), so for each $\mathbf{x}$
 $$ \lVert \mathbf{b} - A\mathbf{x} \rVert^2 = \lVert Q^{\mathsf T}\mathbf{b} - Q^{\mathsf T}A\mathbf{x} \rVert^2 = \left\lVert \begin{bmatrix} \mathbf{c}_1 \\ \mathbf{c}_2 \end{bmatrix} - \begin{bmatrix} R_1\mathbf{x} \\ \mathbf{0} \end{bmatrix} \right\rVert^2 = \lVert \mathbf{c}_1 - R_1\mathbf{x} \rVert^2 + \lVert \mathbf{c}_2 \rVert^2 , $$ {#eq:lsq-qr-split}
 where $\mathbf{c}_1$ holds the first $n$ entries of $Q^{\mathsf T}\mathbf{b}$ and $\mathbf{c}_2$ the other $m - n$. The second term does not depend on $\mathbf{x}$. The first is 0 for the solution of $R_1\mathbf{x} = \mathbf{c}_1$ and positive for each other $\mathbf{x}$. So the least squares solution solves $R_1\hat{\mathbf{x}} = \mathbf{c}_1$, and the least squared error is $\lVert \mathbf{c}_2 \rVert^2$, with no need to compute the residual.

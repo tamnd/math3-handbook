@@ -57,6 +57,9 @@ Let $\mathbf{p}$ be the orthogonal projection of $\mathbf{b}$ on $C(A)$. A vecto
 The column space is a finite-dimensional subspace of $\mathbb{R}^m$, so it has an orthonormal basis by @cor:orth-basis-exists, and the projection $\mathbf{p}$ exists by @prop:orth-projection-formula. Since $\mathbf{p}$ lies in $C(A)$, there is an $\hat{\mathbf{x}}$ with $A\hat{\mathbf{x}} = \mathbf{p}$. By @thm:best-approximation, $\lVert \mathbf{b} - \mathbf{w} \rVert > \lVert \mathbf{b} - \mathbf{p} \rVert$ for each $\mathbf{w} \neq \mathbf{p}$ in $C(A)$. With $\mathbf{w} = A\mathbf{x}$ this says two things. If $A\hat{\mathbf{x}} = \mathbf{p}$, then $\hat{\mathbf{x}}$ is a least squares solution. If $A\hat{\mathbf{x}} \neq \mathbf{p}$, then the residual of $\hat{\mathbf{x}}$ is longer than that of a vector $\mathbf{x}$ with $A\mathbf{x} = \mathbf{p}$, so $\hat{\mathbf{x}}$ is not a least squares solution. The residual $\mathbf{b} - \mathbf{p}$ lies in $C(A)^{\perp}$ by @def:orthogonal-projection.
 :::
 
+::: lean prop:lsq-projection
+:::
+
 If $\mathbf{b}$ lies in $C(A)$, then $\mathbf{p} = \mathbf{b}$, and the least squares solutions are the ordinary solutions, with residual $\mathbf{0}$. So least squares does not change the answer when there is one. It only gives an answer when there is none.
 
 ::: example ex:lsq-opening (The opening example)

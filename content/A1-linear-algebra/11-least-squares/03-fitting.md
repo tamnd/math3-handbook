@@ -24,6 +24,9 @@ $$ \sum_{i=1}^{m} (t_i - \bar t)(y_i - \bar y) - \hat d \sum_{i=1}^{m} (t_i - \b
 The second sum is positive because not all $t_i$ equal $\bar t$, and division by it gives $\hat d$.
 :::
 
+::: lean prop:regression-line
+:::
+
 ::: example ex:lsq-regression (The spring)
 For the points $(0, 1)$, $(1, 2)$, $(2, 2)$ and $(3, 4)$, the means are $\bar t = 1.5$ and $\bar y = 2.25$. The deviations $t_i - \bar t$ are $-1.5, -0.5, 0.5, 1.5$, and the deviations $y_i - \bar y$ are $-1.25, -0.25, -0.25, 1.75$. So
 $$ \hat d = \frac{1.875 + 0.125 - 0.125 + 2.625}{2.25 + 0.25 + 0.25 + 2.25} = \frac{4.5}{5} = 0.9, \qquad \hat c = 2.25 - 0.9 \cdot 1.5 = 0.9 . $$

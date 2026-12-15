@@ -17,6 +17,9 @@ $$ A^{\mathsf T}A\,\hat{\mathbf{x}} = A^{\mathsf T}\mathbf{b} . $$ {#eq:lsq-norm
 By @prop:lsq-projection, $\hat{\mathbf{x}}$ is a least squares solution exactly when $A\hat{\mathbf{x}}$ is the orthogonal projection $\mathbf{p}$ of $\mathbf{b}$ on $C(A)$. The vector $A\hat{\mathbf{x}}$ always lies in $C(A)$. So by @def:orthogonal-projection and the uniqueness of the projection, $A\hat{\mathbf{x}} = \mathbf{p}$ exactly when $\mathbf{b} - A\hat{\mathbf{x}}$ lies in $C(A)^{\perp}$. By the remark above, this holds exactly when $A^{\mathsf T}(\mathbf{b} - A\hat{\mathbf{x}}) = \mathbf{0}$, which is @eq:lsq-normal-equations.
 :::
 
+::: lean thm:normal-equations
+:::
+
 ::: definition def:normal-equations (Normal equations)
 For an $m \times n$ matrix $A$ and a vector $\mathbf{b}$ of $\mathbb{R}^m$, the $n \times n$ system $A^{\mathsf T}A\mathbf{x} = A^{\mathsf T}\mathbf{b}$ is the system of **normal equations** of $A\mathbf{x} = \mathbf{b}$.
 :::
