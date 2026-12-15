@@ -6705,7 +6705,7 @@
   term:
     en: golden ratio
     vi: tỉ số vàng
-  home: S20/07-recursion-fibonacci/04-rcs-golden
+  home: S20/07-recursion-fibonacci/05-rcs-golden
   prerequisites: [fibonacci-sequence, quadratic-equation]
   mathlib: Real.goldenRatio
 # S20 Chapter 8
