@@ -55,7 +55,7 @@ The general lemma costs nothing more to prove, and it gives the fact for the int
 
 ## Give it a name
 
-Name the lemma by the conventions of Section 5.5. The conclusion is `0 < x ^ 2 - x + 1`. A conclusion `0 < a` gives the word `pos` at the end, as in `add_pos` and `exp_pos`. The term reads `sq`, `sub`, `self` (the same variable again), `add` and `one`. So the name is `sq_sub_self_add_one_pos`. In your project it goes in your own namespace, here `F4`, so that it cannot clash with a name that Mathlib adds later.
+Name the lemma by the conventions of Section 5.5. The conclusion is `0 < x ^ 2 - x + 1`. A conclusion `0 < a` gives the word `pos` at the end, as in `add_pos` and `Real.exp_pos`. The term reads `sq`, `sub`, `self` (the same variable again), `add` and `one`. So the name is `sq_sub_self_add_one_pos`. In your project it goes in your own namespace, here `F4`, so that it cannot clash with a name that Mathlib adds later.
 
 Then search once more with the name. A name that follows the conventions is the name that Mathlib would give, so `#check sq_sub_self_add_one_pos` tells you whether a newer Mathlib has added it. At the pin it reports `Unknown constant`.
 
