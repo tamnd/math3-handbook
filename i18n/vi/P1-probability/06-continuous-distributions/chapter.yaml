@@ -1,0 +1,9 @@
+title: Các phân phối liên tục kinh điển
+budget: 29
+concepts: [uniform-distribution, exponential-distribution, normal-distribution, standard-normal-distribution, gamma-distribution, beta-distribution, chi-squared-distribution, cauchy-distribution]
+figures: [p1-continuous-laws, p1-uniform-density, p1-exponential-density, p1-memoryless-exponential, p1-normal-family, p1-normal-68-95, p1-gamma-family, p1-beta-family, p1-cauchy-normal, p1-chi-squared]
+sources: [feller1968, grimmett2020, blitzstein2019, grinstead1997, gauss1809, stigler1986, maxwell1860, pearson1900, box1958, devroye1986, student1908, stigler1974, demoivre1756]
+source: content/P1-probability/06-continuous-distributions/chapter.yaml
+source_hash: "20ef2dee"
+translator: agent
+reviewed_by: ""
