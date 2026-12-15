@@ -1,0 +1,9 @@
+title: Nguyên lý bao hàm và loại trừ
+budget: 24
+concepts: [inclusion-exclusion, derangement, surjection-count]
+figures: [d1-venn-two, d1-venn-three, d1-inclusion-exclusion-count, d1-derangements-hats, d1-derangement-ratio, d1-surjection-boxes, d1-totient-sieve, d1-bonferroni-bounds]
+sources: [stanley2012, graham1994, lovasz2003, levin2019, hardy2008, montmort1713, touchard1934, lucas1891, kaplansky1943, bonferroni1936]
+source: content/D1-discrete-mathematics/05-inclusion-exclusion/chapter.yaml
+source_hash: "7dbfc6d7"
+translator: agent
+reviewed_by: ""

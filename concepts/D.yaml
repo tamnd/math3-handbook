@@ -188,10 +188,10 @@
 - id: inclusion-exclusion
   term:
     en: principle of inclusion and exclusion
-    vi: nguyên lý bao hàm loại trừ
+    vi: nguyên lý bao hàm và loại trừ
   forms:
     en: [inclusion and exclusion, inclusion-exclusion]
-    vi: [bao hàm loại trừ]
+    vi: [bao hàm và loại trừ]
   home: D1/05-inclusion-exclusion/02-general-principle
   prerequisites: [union, intersection, complement, sum-rule, double-counting, binomial-coefficient]
   mathlib: Finset.inclusion_exclusion_card_biUnion
