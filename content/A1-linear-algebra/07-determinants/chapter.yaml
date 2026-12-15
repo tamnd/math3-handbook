@@ -1,5 +1,5 @@
 title: Determinants
-budget: 32
+budget: 34
 concepts: [parallelepiped, determinant, permutation-sign, minor, cofactor, adjugate]
 figures: [a1-determinants-opening, a1-signed-area, a1-shear-preserves-area, a1-parallelepiped, a1-linearity-in-a-row, a1-elimination-volume, a1-permutation-sign, a1-cofactor-expansion, a1-product-rule, a1-singular-flat, a1-cramer-cost, a1-volume-scaling]
 sources: [axler2024, strang2023, hoffmankunze1971, oconnor1996, muir1906, dodgson1867, gessel1985, lindstrom1973, higham2002, mathlib2026]

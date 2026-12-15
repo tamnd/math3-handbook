@@ -1,5 +1,5 @@
 title: Data and principal components
-budget: 24
+budget: 26
 concepts: [data-matrix, centred-data, sample-covariance, total-variance, principal-direction, principal-score, explained-variance]
 figures: [a1-pca-opening, a1-centring, a1-covariance-ellipse, a1-variance-direction, a1-projection-scores, a1-best-line, a1-scree-plot, a1-iris-pca, a1-pca-fails]
 sources: [pearson1901, hotelling1933, fisher1936, anderson1935, bezdek1999, jolliffe2002, jolliffe2016, strang2019, turk1991, eckart1936]
