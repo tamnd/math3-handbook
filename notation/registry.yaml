@@ -233,6 +233,8 @@ symbols:
     local:
       - meaning: the companion matrix of a monic polynomial p
         scope: A2/07-rational-form
+      - meaning: the set of rational points of the curve C
+        scope: T1/09-diophantine
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -2247,6 +2249,10 @@ symbols:
   - latex: 'x_1 + y_1\sqrt d'
     meaning: the fundamental solution of x^2 - d y^2 = 1, also written ε
     concept: fundamental-solution
+    volume: T1
+  # T1 Elementary Number Theory, Chapter 9
+  - latex: '\mathbb{Z}[\sqrt{-2}]'
+    meaning: the ring of the numbers a + b sqrt(-2) with integers a and b
     volume: T1
   # D2 Combinatorics, Chapter 2
   - latex: '\operatorname{PP}(., ., .)'

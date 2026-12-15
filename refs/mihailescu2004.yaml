@@ -1,0 +1,11 @@
+key: mihailescu2004
+type: article
+authors: [Preda Mihăilescu]
+title: Primary cyclotomic units and a proof of Catalan's conjecture
+journal: Journal für die reine und angewandte Mathematik
+volume: 572
+year: 2004
+pages: 167-195
+doi: 10.1515/crll.2004.048
+open: false
+note: Proves that x^p - y^q = 1 has no solution in positive integers other than 3^2 - 2^3 = 1. The proof uses cyclotomic fields and their units.

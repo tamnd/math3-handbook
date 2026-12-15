@@ -1,0 +1,11 @@
+key: kummer1850
+type: article
+authors: [Ernst Eduard Kummer]
+title: Allgemeiner Beweis des Fermat'schen Satzes, dass die Gleichung x^λ + y^λ = z^λ durch ganze Zahlen unlösbar ist, für alle diejenigen Potenz-Exponenten λ, welche ungerade Primzahlen sind und in den Zählern der ersten ½(λ-3) Bernoulli'schen Zahlen als Factoren nicht vorkommen
+journal: Journal für die reine und angewandte Mathematik
+volume: 40
+year: 1850
+pages: 130-138
+doi: 10.1515/crll.1850.40.130
+open: false
+note: In German. Proves Fermat's last theorem for every regular prime exponent, that is, every odd prime that divides none of the numerators of the Bernoulli numbers B_2, B_4, ..., B_{λ-3}.

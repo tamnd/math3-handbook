@@ -1,0 +1,5 @@
+title: 'Diophantine equations'
+budget: 24
+concepts: [diophantine-equation, primitive-pythagorean-triple, infinite-descent, congruent-number, rational-point, fermat-last-theorem]
+figures: [t1-dio-opening, t1-dio-rational-circle, t1-dio-plimpton, t1-dio-berggren-tree, t1-dio-descent, t1-dio-right-triangle, t1-dio-conic-local, t1-dio-mordell, t1-dio-flt-history]
+sources: [robson2002, berggren1934, weil1984, euler1770, legendre1798, lebesgue1850, catalan1844, mihailescu2004, kummer1850, wiles1995, taylorwiles1995, irelandrosen1990, stillwell2010]

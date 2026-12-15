@@ -1,0 +1,10 @@
+key: lebesgue1850
+type: article
+authors: [Victor-Amédée Lebesgue]
+title: Sur l'impossibilité, en nombres entiers, de l'équation x^m = y^2 + 1
+journal: Nouvelles Annales de Mathématiques
+volume: 9
+year: 1850
+pages: 178-181
+open: true
+note: In French. Proves with the Gaussian integers that x^m = y^2 + 1 has no solution in integers with y not zero.

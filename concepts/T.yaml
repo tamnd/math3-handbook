@@ -540,3 +540,55 @@
     en: [negative Pell equations]
   home: T1/08-pell/06-pell-general
   prerequisites: [pell-equation, periodic-continued-fraction]
+
+# T1 Elementary Number Theory, Chapter 9
+- id: diophantine-equation
+  term:
+    en: Diophantine equation
+    vi: phương trình Diophantus
+  forms:
+    en: [Diophantine equations]
+  home: T1/09-diophantine/01-dio-methods
+  prerequisites: [polynomial]
+- id: primitive-pythagorean-triple
+  term:
+    en: primitive Pythagorean triple
+    vi: bộ ba Pythagore nguyên thủy
+  forms:
+    en: [primitive Pythagorean triples, primitive triple, primitive triples]
+  home: T1/09-diophantine/02-dio-pythagoras
+  prerequisites: [pythagorean-triple, coprime]
+  mathlib: PythagoreanTriple.IsPrimitiveClassified
+- id: infinite-descent
+  term:
+    en: infinite descent
+    vi: phương pháp xuống thang vô hạn
+  forms:
+    en: [method of infinite descent, descent]
+  home: T1/09-diophantine/03-dio-descent
+  prerequisites: [well-ordering-principle, diophantine-equation]
+- id: congruent-number
+  term:
+    en: congruent number
+    vi: số đồng dư
+  forms:
+    en: [congruent numbers]
+  home: T1/09-diophantine/03-dio-descent
+  prerequisites: [right-triangle, rational-number]
+- id: rational-point
+  term:
+    en: rational point
+    vi: điểm hữu tỉ
+  forms:
+    en: [rational points]
+  home: T1/09-diophantine/04-dio-conics
+  prerequisites: [rational-number]
+- id: fermat-last-theorem
+  term:
+    en: Fermat's last theorem
+    vi: định lý lớn Fermat
+  forms:
+    en: [Fermat's Last Theorem]
+  home: T1/09-diophantine/06-dio-flt
+  prerequisites: [diophantine-equation]
+  mathlib: FermatLastTheoremFor

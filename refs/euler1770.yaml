@@ -1,0 +1,10 @@
+key: euler1770
+type: book
+authors: [Leonhard Euler]
+title: Vollständige Anleitung zur Algebra, Zweyter Theil
+publisher: Kayserliche Akademie der Wissenschaften
+address: St. Petersburg
+year: 1770
+url: https://scholarlycommons.pacific.edu/euler-works/388/
+open: true
+note: In German, Enestroem number E388. The second part treats indeterminate equations. It solves x^2 + 2 = y^3 by computing with numbers a + b sqrt(-2) as if they factored uniquely, and proves Fermat's last theorem for n = 3 with a gap of the same kind.

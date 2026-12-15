@@ -1,0 +1,12 @@
+key: wiles1995
+type: article
+authors: [Andrew Wiles]
+title: Modular elliptic curves and Fermat's Last Theorem
+journal: Annals of Mathematics
+volume: 141
+number: 3
+year: 1995
+pages: 443-551
+doi: 10.2307/2118559
+open: false
+note: Proves that every semistable elliptic curve over the rationals is modular, and so completes the proof of Fermat's last theorem. One step rests on the companion paper of Taylor and Wiles in the same issue.

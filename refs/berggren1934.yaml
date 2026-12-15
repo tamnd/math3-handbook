@@ -1,0 +1,10 @@
+key: berggren1934
+type: article
+authors: [B. Berggren]
+title: Pytagoreiska trianglar
+journal: "Elementa: Tidskrift för elementär matematik, fysik och kemi"
+volume: 17
+year: 1934
+pages: 129-139
+open: false
+note: In Swedish. Generates every primitive Pythagorean triple from (3, 4, 5) by three linear maps, the tree of primitive triples.
