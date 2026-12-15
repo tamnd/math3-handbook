@@ -1,7 +1,7 @@
 ---
 title: Vì sao các số hữu tỉ chưa đủ
 source: content/N1-calculus/01-real-numbers/01-rationals-not-enough.md
-source_hash: "82cfbed1"
+source_hash: "1f9d7b7b"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Tập $A$ trong @eq:reals-set-a không có phần tử lớn nhất, và tập c
 Cho $q \in A$. Khi đó $q^2 < 2$, và @eq:reals-improve-facts cho một số hữu tỉ $p$ với $p > q$ và $p^2 < 2$. Vậy $p \in A$ và $q$ không phải phần tử lớn nhất của $A$.
 
 Bây giờ cho $b$ là một cận trên hữu tỉ của $A$. Khi đó $b > 0$, vì $1 \in A$. Ta khẳng định rằng $b^2 > 2$. Trường hợp $b^2 = 2$ không thể xảy ra, vì không số hữu tỉ nào có bình phương bằng 2. Nếu $b^2 < 2$ thì $b \in A$, và phần thứ nhất cho một phần tử của $A$ lớn hơn $b$, mâu thuẫn với cách chọn $b$. Vậy $b^2 > 2$. Gọi $p$ là ảnh của $b$ qua @eq:reals-improve. Theo @eq:reals-improve-facts, $p < b$ và $p^2 > 2$. Mỗi $q \in A$ thỏa $q^2 < 2 < p^2$, do đó $q < p$, vì $0 < p \le q$ sẽ cho $p^2 \le q^2$. Vậy $p$ là một cận trên của $A$ nhỏ hơn $b$, và $b$ không phải cận trên nhỏ nhất.
+:::
+
+::: lean prop:reals-rationals-gap
 :::
 
 Nói cách khác: các phần tử của $A$ leo dần lên phía $\sqrt{2}$ mà không bao giờ tới, và các cận trên đi dần xuống phía $\sqrt{2}$ mà không bao giờ tới. Điểm mà hai bên lẽ ra gặp nhau không có trong $\mathbb{Q}$.

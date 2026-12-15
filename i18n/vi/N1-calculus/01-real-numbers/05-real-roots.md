@@ -1,7 +1,7 @@
 ---
 title: Căn bậc hai và căn bậc n
 source: content/N1-calculus/01-real-numbers/05-real-roots.md
-source_hash: "776383d7"
+source_hash: "06012406"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ $$ y^n - t^n \le n y^{n-1} (y - t) \le n y^{n-1} k = y^n - x , $$
 nên $t^n \ge x$ và $t \notin A$. Mỗi $t \ge y$ cũng thỏa $t^n \ge y^n > x$. Vậy không phần tử nào của $A$ lớn hơn hoặc bằng $y - k$, và $y - k$ là một cận trên của $A$ nhỏ hơn $y$. Điều này mâu thuẫn với việc $y$ là cận trên nhỏ nhất.
 
 Vậy $y^n = x$.
+:::
+
+::: lean thm:reals-nth-root
 :::
 
 Ta viết căn này là $\sqrt[n]{x}$ hoặc $x^{1/n}$, và viết $\sqrt{x}$ khi $n = 2$. Ta cũng đặt $\sqrt[n]{0} = 0$. Với $x = 2$ và $n = 2$, định lý cho một số thực $\sqrt{2}$, và F1, Chương 3 chỉ ra rằng nó không phải số hữu tỉ. Vậy $\mathbb{R}$ thực sự lớn hơn $\mathbb{Q}$, và các số thuộc $\mathbb{R} \setminus \mathbb{Q}$ là các số vô tỉ.

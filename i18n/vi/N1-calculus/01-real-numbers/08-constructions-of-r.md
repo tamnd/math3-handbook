@@ -1,7 +1,7 @@
 ---
 title: Hai cách dựng các số thực
 source: content/N1-calculus/01-real-numbers/08-constructions-of-r.md
-source_hash: "3903ddb1"
+source_hash: "649e3e94"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ Cho $F$ và $G$ là các trường sắp thứ tự đầy đủ. Có đúng m�
 
 ::: proof
 Ta trình bày sơ lược; @exr:reals-unique-outline điền vào một số phần. Mỗi trường sắp thứ tự chứa một bản sao của $\mathbb{Q}$ (@ex:reals-no-order). Một ánh xạ $\phi$ như trong mệnh đề phải đưa $1$ thành $1$, nên nó đưa $1 + 1$ thành $1 + 1$. Cuối cùng nó đưa mỗi số hữu tỉ $p/q$ của $F$ thành số hữu tỉ $p/q$ của $G$. Cả hai trường đều có tính chất Archimedes, theo chứng minh của @thm:reals-archimedean, nên với mỗi $x \in F$, tập $\{ q \in \mathbb{Q} : q < x \}$ có cận trên đúng trong $F$ là $x$, theo @thm:reals-rationals-dense. Một ánh xạ $\phi$ bảo toàn thứ tự phải đưa $x$ thành cận trên đúng trong $G$ của cùng các số hữu tỉ đó. Vậy $\phi$ là duy nhất. Để chứng minh sự tồn tại, định nghĩa $\phi(x)$ theo cách này, rồi kiểm tra rằng nó là một song ánh bảo toàn tổng, tích và thứ tự.
+:::
+
+::: lean prop:reals-unique-field
 :::
 
 Vậy ta chọn cách dựng nào cũng được, hay không chọn cách nào cũng không sao. Hai trường sắp thứ tự đầy đủ bất kỳ là bản sao của nhau, và mọi định lý của chúng đều khớp nhau. Đó là lý do phần còn lại của tập sách làm việc từ các tiên đề.

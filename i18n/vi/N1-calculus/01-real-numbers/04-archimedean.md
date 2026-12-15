@@ -1,7 +1,7 @@
 ---
 title: Tính chất Archimedes và tính trù mật của các số hữu tỉ
 source: content/N1-calculus/01-real-numbers/04-archimedean.md
-source_hash: "dd8cf8d1"
+source_hash: "51115b75"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Với mỗi số thực $x$ có một số tự nhiên $n$ với $n > x$.
 
 ::: proof
 Giả sử có một số $x$ không bị vượt qua, tức là $n \le x$ với mọi $n \in \mathbb{N}$. Khi đó $\mathbb{N}$ khác rỗng và bị chặn trên, nên theo tính đầy đủ, nó có cận trên đúng $s$. Số $s - 1$ nhỏ hơn $s$, nên nó không phải là cận trên của $\mathbb{N}$, và có $n \in \mathbb{N}$ với $n > s - 1$. Khi đó $n + 1 > s$, và $n + 1$ là một số tự nhiên. Điều này mâu thuẫn với việc $s$ là một cận trên của $\mathbb{N}$.
+:::
+
+::: lean thm:reals-archimedean
 :::
 
 Đây là **tính chất Archimedes** của $\mathbb{R}$. Dạng quen thuộc của nó so sánh hai độ dài. Cho $a > 0$ và $b$ là các số thực. Áp dụng định lý cho $x = b / a$, ta được một $n$ với $n > b/a$, nên $na > b$. Dù bước $a$ ngắn đến đâu và $b$ xa đến đâu, đủ nhiều bước độ dài $a$ sẽ vượt qua $b$. Archimedes dùng quy tắc này cho độ dài và diện tích, và @fig:reals-archimedes vẽ nó.

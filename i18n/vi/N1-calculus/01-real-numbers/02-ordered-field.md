@@ -1,7 +1,7 @@
 ---
 title: Các tiên đề của trường sắp thứ tự
 source: content/N1-calculus/01-real-numbers/02-ordered-field.md
-source_hash: "e4ef5dce"
+source_hash: "fe4a39f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Một **trường sắp thứ tự** là một tập $F$ cùng với hai phần 
 - (O2) Nếu $x < y$ và $y < z$ thì $x < z$.
 - (O3) Nếu $x < y$ thì $x + z < y + z$.
 - (O4) Nếu $x < y$ và $0 < z$ thì $xz < yz$.
+:::
+
+::: lean def:reals-ordered-field
 :::
 
 Các quy tắc từ A1 đến D làm cho $F$ thành một trường: chúng cho phép bạn cộng, trừ, nhân và chia. Các quy tắc từ O1 đến O4 làm cho $F$ thành một trường sắp thứ tự. Ta viết $x - y$ thay cho $x + (-y)$, $x / y$ thay cho $x y^{-1}$, $x > y$ thay cho $y < x$, và $x \le y$ thay cho “$x < y$ hoặc $x = y$”. Một số $x$ là dương khi $x > 0$ và là âm khi $x < 0$.
@@ -103,6 +106,9 @@ Với mọi $x$ và $y$ trong một trường sắp thứ tự, $\lvert x + y \r
 Theo phần 2 của @prop:reals-abs-rules, $-\lvert x \rvert \le x \le \lvert x \rvert$ và $-\lvert y \rvert \le y \le \lvert y \rvert$. Cộng hai dòng này theo phần 6 của @prop:reals-order-rules:
 $$ -\bigl(\lvert x \rvert + \lvert y \rvert\bigr) \le x + y \le \lvert x \rvert + \lvert y \rvert . $$
 Phần 4 của @prop:reals-abs-rules, với $a = \lvert x \rvert + \lvert y \rvert$, biến điều này thành $\lvert x + y \rvert \le \lvert x \rvert + \lvert y \rvert$.
+:::
+
+::: lean thm:reals-triangle
 :::
 
 @fig:reals-triangle-inequality cho thấy khi nào hai vế bằng nhau. Nếu $x$ và $y$ cùng hướng, các bước cộng dồn lại và dấu bằng xảy ra. Nếu chúng ngược hướng, một phần của bước này triệt tiêu bước kia, và vế trái nhỏ hơn. Với $x = 5$ và $y = -2$, vế trái bằng $3$ và vế phải bằng $7$.

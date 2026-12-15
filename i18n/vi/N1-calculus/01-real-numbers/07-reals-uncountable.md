@@ -1,7 +1,7 @@
 ---
 title: Tập các số thực không đếm được
 source: content/N1-calculus/01-real-numbers/07-reals-uncountable.md
-source_hash: "bc91f14e"
+source_hash: "e49ae178"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Hai phần ba kề nhau chỉ có chung một điểm, còn phần ba đầu và
 Các khoảng $I_n$ lồng nhau, đóng và bị chặn, và $3^{-n} < 1/n$ với $n \ge 1$, nên theo @cor:reals-one-over-n độ dài của chúng trở nên nhỏ hơn mọi $\varepsilon > 0$. Theo @prop:reals-nested-intervals, chúng có đúng một điểm chung $y$, và $y \in [0, 1]$. Với mỗi $n$, $y \in I_n$ và $x_n \notin I_n$, nên $y \neq x_n$. Vậy $y$ không phải là số hạng của dãy.
 
 Không dãy nào liệt kê hết $[0, 1]$, và $[0, 1]$ là tập vô hạn, nên $[0, 1]$ không đếm được. Một tập con của một tập đếm được thì đếm được (F1, Chương 10), nên $\mathbb{R}$ cũng không đếm được.
+:::
+
+::: lean thm:reals-uncountable
 :::
 
 ::: example ex:reals-uncountable-run (Chứng minh trên một danh sách)

@@ -1,7 +1,7 @@
 ---
 title: Tiên đề đầy đủ
 source: content/N1-calculus/01-real-numbers/03-completeness-axiom.md
-source_hash: "0791b00f"
+source_hash: "32599ef6"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Lập luận trong mục 2 dùng một tính chất mà ta chỉ chứng minh �
 
 ::: definition def:reals-complete-field (Trường sắp thứ tự đầy đủ)
 Một trường sắp thứ tự $F$ là một **trường sắp thứ tự đầy đủ** nếu mỗi tập con khác rỗng của $F$ bị chặn trên đều có cận trên đúng trong $F$.
+:::
+
+::: lean def:reals-complete-field
 :::
 
 Theo @prop:reals-rationals-gap, $\mathbb{Q}$ không phải là một trường sắp thứ tự đầy đủ. Ta lấy sự tồn tại của một trường sắp thứ tự đầy đủ làm điểm xuất phát của tập sách.

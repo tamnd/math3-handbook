@@ -1,7 +1,7 @@
 ---
 title: Khoảng và các khoảng lồng nhau
 source: content/N1-calculus/01-real-numbers/06-nested-intervals.md
-source_hash: "84f883fa"
+source_hash: "35b6df33"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Vậy tập $\{a_n\}$ khác rỗng và mỗi $b_m$ là một cận trên của n
 Tương tự, $t = \inf_m b_m$ nằm trong mọi $I_n$, và $s \le t$ vì $s$ là một cận dưới của $\{b_m\}$. Một điểm $x$ nằm trong mọi $I_n$ khi $a_n \le x \le b_n$ với mọi $n$, tức là khi $x$ là một cận trên của các $a_n$ và là một cận dưới của các $b_n$, tức là khi $s \le x \le t$.
 
 Bây giờ giả sử độ dài các khoảng có thể nhỏ hơn mọi $\varepsilon > 0$. Nếu $s < t$, lấy $\varepsilon = t - s$: có một $I_n$ với $b_n - a_n < t - s$, nhưng $I_n$ chứa cả $s$ và $t$, nên $b_n - a_n \ge t - s$. Đây là một mâu thuẫn, nên $s = t$ và giao là $\{s\}$.
+:::
+
+::: lean prop:reals-nested-intervals
 :::
 
 Cả ba điều kiện đều cần thiết. @fig:reals-nested-intervals cho thấy điều gì hỏng khi thiếu chúng.
