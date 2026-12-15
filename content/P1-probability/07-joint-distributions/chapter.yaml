@@ -1,0 +1,5 @@
+title: Joint distributions
+budget: 32
+concepts: [random-vector, joint-distribution-function, joint-probability-mass-function, joint-density, marginal-distribution, independent-random-variables, convolution, covariance, correlation, uncorrelated, bivariate-normal-distribution]
+figures: [p1-bertrand-chords, p1-joint-pmf-table, p1-joint-density-surface, p1-marginal-projection, p1-independent-dependent, p1-convolution-dice, p1-convolution-uniforms, p1-correlation-gallery, p1-zero-correlation-dependent, p1-polar-normal, p1-bivariate-normal-contours]
+sources: [feller1968, grimmett2020, blitzstein2019, billingsley1995, bertrand1889, jaynes1973, boxmuller1958, galton1886, bienayme1853, cauchy1821, steele2004, pearson1901]

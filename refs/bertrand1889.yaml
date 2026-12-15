@@ -1,0 +1,8 @@
+key: bertrand1889
+type: book
+authors: [Joseph Bertrand]
+title: Calcul des probabilités
+publisher: Gauthier-Villars
+year: 1889
+open: true
+note: In French. A course on probability. Chapter 1 asks for the probability that a random chord of a circle is longer than the side of the inscribed equilateral triangle, and finds three different answers from three ways to choose the chord.

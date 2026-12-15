@@ -1,0 +1,11 @@
+key: jaynes1973
+type: article
+authors: [Edwin T. Jaynes]
+title: The well-posed problem
+journal: Foundations of Physics
+volume: 3
+number: 4
+year: 1973
+pages: 477-492
+doi: 10.1007/BF00709116
+note: Asks which model of a random chord is right in Bertrand's problem when straws are thrown on a circle. Invariance under rotations, changes of scale and shifts selects the model with the uniform distance from the centre, and an experiment agrees.
