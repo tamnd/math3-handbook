@@ -1,0 +1,5 @@
+title: "Bar graphs"
+budget: 14
+concepts: [bar-graph]
+figures: [s3-bgr-opening, s3-bgr-bars, s3-bgr-school, s3-bgr-books, s3-bgr-weather, s3-bgr-game, s3-bgr-cans, s3-bgr-practice]
+sources: [vandewalle2019, playfair2005]

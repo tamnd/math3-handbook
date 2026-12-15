@@ -17,7 +17,7 @@ title: Solutions
 ::: answer chk:bts-grid
 1. $3 \times 20 = 60$ and $3 \times 4 = 12$, so $3 \times 24 = 72$.
 2. $5 \times 10 = 50$ and $5 \times 6 = 30$, so $5 \times 16 = 80$.
-3. The parts are $4 \times 30 = 120$ and $4 \times 1 = 4$, so $4 \times 31 = 124$. Kim wrote $4 \times 3 = 30$ for the wide part, but the 3 is 3 tens: $4 \times 30 = 120$.
+3. The parts are $4 \times 30 = 120$ and $4 \times 1 = 4$, so $4 \times 31 = 124$. Kim wrote 30 in the wide part and did not multiply it by 4, so she got $30 + 4 = 34$. The wide part is $4 \times 30 = 120$.
 :::
 
 ::: answer chk:bts-carry

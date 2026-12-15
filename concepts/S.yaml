@@ -1056,6 +1056,16 @@
   home: S3/09-counting-squares/02-area-in-squares
   prerequisites: [square, rectangle, multiplication]
 
+# Chapter 10
+- id: bar-graph
+  term:
+    en: bar graph
+    vi: biểu đồ cột
+  forms:
+    en: [bar graphs]
+  home: S3/10-bar-graphs/01-from-pictures-to-bars
+  prerequisites: [picture-graph]
+
 # S5 Fractions
 - id: equal-parts
   term:
