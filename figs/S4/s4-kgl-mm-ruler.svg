@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.38pt" height="116.08pt" viewBox="0 0 303.38 116.08">
 <!-- figure s4-kgl-mm-ruler from figs/S4/s4-kgl-mm-ruler.py, function mm_ruler; fig:kgl-mm-ruler -->
-<metadata id="m3-figure">{"name": "s4-kgl-mm-ruler", "source": "figs/S4/s4-kgl-mm-ruler.py", "function": "mm_ruler", "labels": ["fig:kgl-mm-ruler"], "sha256": "e5bc1b505bef475bd6ddd296343c26ef0db9e0aabc67fc97eed19eeeff93e108", "alt": "A ruler from 0 to 6 centimetres with small marks for the millimetres. The first centimetre has 10 small spaces. A key over the ruler reaches from 0 to 4 centimetres and 3 millimetres."}</metadata>
+<metadata id="m3-figure">{"name": "s4-kgl-mm-ruler", "source": "figs/S4/s4-kgl-mm-ruler.py", "function": "mm_ruler", "labels": ["fig:kgl-mm-ruler"], "sha256": "2b54df7fd2313f2389668e6dd0b7ab3c4a102e72fec41e2164efdc3806fea532", "alt": "A ruler from 0 to 6 centimetres with small marks for the millimetres. The first centimetre has 10 small spaces. A pencil over the ruler reaches from 0 to 4 centimetres and 3 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -98,9 +98,8 @@
 <path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 267.22 -49.58 L 267.22 -57.72 " transform="matrix(0.992, 0, 0, -0.992, -1.017, -2.067)"/>
 <path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 271.54 -49.58 L 271.54 -57.72 " transform="matrix(0.992, 0, 0, -0.992, -1.017, -2.067)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 275.84 -49.58 L 275.84 -69.93 " transform="matrix(0.992, 0, 0, -0.992, -1.017, -2.067)"/>
-<path fill="#caa0d0" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 17.89 -33.73 L 191.42 -33.73 L 191.42 -20.15 L 17.89 -20.15 Z M 17.89 -33.73 " transform="matrix(0.992, 0, 0, -0.992, -1.017, -2.067)"/>
-<path fill="#caa0d0" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 202.74 -26.96 C 202.74 -20.71 197.67 -15.65 191.42 -15.65 C 185.18 -15.65 180.12 -20.71 180.12 -26.96 C 180.12 -33.2 185.18 -38.27 191.42 -38.27 C 197.67 -38.27 202.74 -33.2 202.74 -26.96 Z M 202.74 -26.96 " transform="matrix(0.992, 0, 0, -0.992, -1.017, -2.067)"/>
-<path fill="#ffffff" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 197.32 -26.96 C 197.32 -24.95 195.7 -23.33 193.69 -23.33 C 191.69 -23.33 190.07 -24.95 190.07 -26.96 C 190.07 -28.96 191.69 -30.59 193.69 -30.59 C 195.7 -30.59 197.32 -28.96 197.32 -26.96 Z M 197.32 -26.96 " transform="matrix(0.992, 0, 0, -0.992, -1.017, -2.067)"/>
+<path fill="#caa0d0" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 17.89 -33.73 L 184.65 -33.73 L 184.65 -20.15 L 17.89 -20.15 Z M 17.89 -33.73 " transform="matrix(0.992, 0, 0, -0.992, -1.017, -2.067)"/>
+<path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 184.65 -33.73 L 202.76 -26.96 L 184.65 -20.15 Z M 184.65 -33.73 " transform="matrix(0.992, 0, 0, -0.992, -1.017, -2.067)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 17.89 -33.73 L 17.89 -49.58 " transform="matrix(0.992, 0, 0, -0.992, -1.017, -2.067)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 202.76 -33.73 L 202.76 -49.58 " transform="matrix(0.992, 0, 0, -0.992, -1.017, -2.067)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 202.76 -36 L 202.76 -17.89 " transform="matrix(0.992, 0, 0, -0.992, -1.017, -2.067)"/>

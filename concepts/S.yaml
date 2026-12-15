@@ -1201,6 +1201,32 @@
   home: S4/06-long-division/02-ldiv-written
   prerequisites: [quotient, divisor, dividend, place-value, subtraction]
 
+# Chapter 9
+- id: prime-number
+  term:
+    en: prime number
+    vi: số nguyên tố
+    zh-CN: 质数
+    ja: 素数
+  reading:
+    ja: そすう
+  forms:
+    en: [prime numbers, prime, primes]
+  home: S4/09-prime-numbers/01-prime-rectangles
+  prerequisites: [factor]
+- id: composite-number
+  term:
+    en: composite number
+    vi: hợp số
+    zh-CN: 合数
+    ja: 合成数
+  reading:
+    ja: ごうせいすう
+  forms:
+    en: [composite numbers, composite]
+  home: S4/09-prime-numbers/01-prime-rectangles
+  prerequisites: [factor, prime-number]
+
 # Chapter 10
 - id: millimetre
   term:

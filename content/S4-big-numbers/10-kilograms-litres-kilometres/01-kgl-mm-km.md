@@ -6,18 +6,18 @@ In S2 you measured lengths in centimetres and in metres. A pencil is about 15 cm
 
 ## A small unit: the millimetre
 
-Look at a ruler. Between two numbers there are small marks. They cut each centimetre into 10 equal parts. Each small part is one **millimetre**. We write it as mm. So 1 cm is 10 mm. @fig:kgl-mm-ruler shows a ruler and a key.
+Look at a ruler. Between two numbers there are small marks. They cut each centimetre into 10 equal parts. Each small part is one **millimetre**. We write it as mm. So 1 cm is 10 mm. @fig:kgl-mm-ruler shows a ruler and a pencil.
 
 ::: figure fig:kgl-mm-ruler {fig=s4-kgl-mm-ruler width=0.95}
-A ruler with a small mark at each millimetre. The first centimetre has 10 small spaces, so 1 cm is 10 mm. A key lies over the ruler from 0 to 43 mm.
+A ruler with a small mark at each millimetre. The first centimetre has 10 small spaces, so 1 cm is 10 mm. A pencil lies over the ruler from 0 to 43 mm.
 :::
 
-A millimetre is a small unit. A coin is about 2 mm thick, and an ant can be about 3 mm long. We use millimetres when we need to be exact, for a bead, a screw or a key.
+A millimetre is a small unit. A coin is about 2 mm thick, and an ant can be about 3 mm long. We use millimetres when we need to be exact, for a bead, a screw or a button.
 
-::: example ex:kgl-key (How long is the key?)
-How long is the key in @fig:kgl-mm-ruler?
+::: example ex:kgl-pencil (How long is the pencil?)
+How long is the pencil in @fig:kgl-mm-ruler?
 
-*Answer.* The key starts at 0. Its end is past the 4, at the third small mark. So it is 4 cm and 3 mm long. Each centimetre is 10 mm, so 4 cm is $4 \times 10 = 40$ mm. The key is $40 + 3 = 43$ mm long.
+*Answer.* The pencil starts at 0. Its tip is past the 4, at the third small mark. So it is 4 cm and 3 mm long. Each centimetre is 10 mm, so 4 cm is $4 \times 10 = 40$ mm. The pencil is $40 + 3 = 43$ mm long.
 :::
 
 The number of millimetres is ten times the number of centimetres. So 6 cm is 60 mm, and 12 cm is 120 mm. In the other direction, 70 mm is $70 \div 10 = 7$ cm.
