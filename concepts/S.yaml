@@ -1087,6 +1087,57 @@
   prerequisites: [fraction]
   mathlib: Inv.inv
 
+# S6 Decimals and Percent
+# Chapter 1
+- id: decimal
+  term:
+    en: decimal
+    vi: số thập phân
+    zh-CN: 小数
+    ja: 小数
+  reading:
+    ja: しょうすう
+  forms:
+    en: [decimals]
+  home: S6/01-tenths-and-hundredths/01-tenths
+  prerequisites: [fraction, place-value]
+- id: decimal-point
+  term:
+    en: decimal point
+    vi: dấu phẩy thập phân
+    zh-CN: 小数点
+    ja: 小数点
+  reading:
+    ja: しょうすうてん
+  forms:
+    en: [decimal points]
+  home: S6/01-tenths-and-hundredths/01-tenths
+  prerequisites: [decimal, place-value]
+- id: tenth
+  term:
+    en: tenth
+    vi: một phần mười
+    zh-CN: 十分之一
+    ja: 十分の一
+  reading:
+    ja: じゅうぶんのいち
+  forms:
+    en: [tenths]
+  home: S6/01-tenths-and-hundredths/01-tenths
+  prerequisites: [fraction, unit-fraction]
+- id: hundredth
+  term:
+    en: hundredth
+    vi: một phần trăm
+    zh-CN: 百分之一
+    ja: 百分の一
+  reading:
+    ja: ひゃくぶんのいち
+  forms:
+    en: [hundredths]
+  home: S6/01-tenths-and-hundredths/02-hundredths
+  prerequisites: [tenth, fraction]
+
 # S9 Ratio and Rate
 # Chapter 1
 - id: ratio
