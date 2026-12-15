@@ -940,6 +940,7 @@
     vi: cấp tiếp xúc
   forms:
     en: [contact of order]
+    vi: [tiếp xúc cấp]
   home: N1/09-taylor/04-tay-extrema
   prerequisites: [taylor-polynomial]
 - id: little-o-at-point
@@ -948,6 +949,7 @@
     vi: o nhỏ
   forms:
     en: [big O]
+    vi: [O lớn]
   home: N1/09-taylor/05-tay-little-o
   prerequisites: [function-limit]
   mathlib: Asymptotics.IsLittleO
