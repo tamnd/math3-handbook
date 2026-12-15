@@ -897,6 +897,9 @@ symbols:
     meaning: the Riemann sum of f for a partition P with tags t, as S(f, P, t)
     concept: riemann-sum
     volume: N1
+    local:
+      - scope: D1
+        meaning: the Stirling number of the second kind, the number of partitions of an n-set into k blocks, as S(n, k)
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -1107,6 +1110,19 @@ symbols:
   - latex: 'p(.)'
     meaning: the number of integer partitions of n, as p(n)
     concept: integer-partition
+    volume: D1
+  # D1 Discrete Mathematics, Chapter 8
+  - latex: 'B_n'
+    meaning: the Bell number, the number of partitions of an n-set
+    concept: bell-number
+    volume: D1
+  - latex: 'c(., .)'
+    meaning: the number of permutations of [n] with k cycles, as c(n, k)
+    concept: stirling-first-kind
+    volume: D1
+  - latex: 'x^{\overline{n}}'
+    meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
+    concept: rising-factorial
     volume: D1
   # N1 Calculus, Chapter 13
   - latex: '\operatorname{fl}(.)'

@@ -1,0 +1,10 @@
+key: dobinski1877
+type: article
+authors: [G. Dobiński]
+title: "Summirung der Reihe Σ n^m/n! für m = 1, 2, 3, 4, 5, ..."
+journal: Archiv der Mathematik und Physik
+volume: 61
+year: 1877
+pages: 333-336
+open: true
+note: In German. Sums the series of m^n/m! for small n and finds the numbers now called the Bell numbers, times e.

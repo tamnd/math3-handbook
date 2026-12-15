@@ -287,6 +287,66 @@
     vi: [các hàm sinh mũ]
   home: D1/07-generating-functions/06-exponential-gf
   prerequisites: [formal-power-series, binomial-coefficient]
+# Chapter 8 Set partitions, integer partitions and Stirling numbers
+- id: stirling-second-kind
+  term:
+    en: Stirling number of the second kind
+    vi: số Stirling loại hai
+  forms:
+    en: [Stirling numbers of the second kind]
+    vi: [các số Stirling loại hai]
+  home: D1/08-partitions-stirling/01-set-partitions
+  prerequisites: [partition]
+  mathlib: Nat.stirlingSecond
+- id: bell-number
+  term:
+    en: Bell number
+    vi: số Bell
+  forms:
+    en: [Bell numbers]
+    vi: [các số Bell]
+  home: D1/08-partitions-stirling/02-bell-numbers
+  prerequisites: [stirling-second-kind]
+  mathlib: Nat.bell
+- id: cycle-decomposition
+  term:
+    en: cycle decomposition
+    vi: phân tích chu trình
+  forms:
+    en: [cycle decompositions]
+    vi: [các phân tích chu trình]
+  home: D1/08-partitions-stirling/03-permutation-cycles
+  prerequisites: [permutation]
+  mathlib: Equiv.Perm.cycleFactorsFinset
+- id: stirling-first-kind
+  term:
+    en: Stirling number of the first kind
+    vi: số Stirling loại một
+  forms:
+    en: [Stirling numbers of the first kind]
+    vi: [các số Stirling loại một]
+  home: D1/08-partitions-stirling/03-permutation-cycles
+  prerequisites: [cycle-decomposition]
+  mathlib: Nat.stirlingFirst
+- id: rising-factorial
+  term:
+    en: rising factorial
+    vi: giai thừa tăng
+  forms:
+    en: [rising factorials]
+    vi: [các giai thừa tăng]
+  home: D1/08-partitions-stirling/03-permutation-cycles
+  prerequisites: [falling-factorial]
+  mathlib: Nat.ascFactorial
+- id: conjugate-partition
+  term:
+    en: conjugate partition
+    vi: phân hoạch liên hợp
+  forms:
+    en: [conjugate partitions]
+    vi: [các phân hoạch liên hợp]
+  home: D1/08-partitions-stirling/04-partitions-by-parts
+  prerequisites: [integer-partition]
 # Chapter 9 Graphs
 - id: multigraph
   term:

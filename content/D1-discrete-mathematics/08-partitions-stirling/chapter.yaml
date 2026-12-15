@@ -1,0 +1,5 @@
+title: Set partitions, integer partitions and Stirling numbers
+budget: 20
+concepts: [stirling-second-kind, bell-number, cycle-decomposition, stirling-first-kind, rising-factorial, conjugate-partition]
+figures: [d1-set-partitions, d1-stirling-triangle, d1-bell-triangle, d1-permutation-cycles, d1-conjugate-partition, d1-counting-table]
+sources: [graham1994, stanley2012, knuth2011, andrews1976, wilf2006, stirling1730, dobinski1877, bell1934]
