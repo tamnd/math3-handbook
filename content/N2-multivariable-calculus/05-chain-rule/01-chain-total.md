@@ -51,7 +51,7 @@ The theorem asks for the total derivative of $\mathbf{g}$, not only for its part
 Let $g(x, y) = x^2 y / (x^2 + y^2)$ for $(x, y) \ne (0, 0)$ and $g(0, 0) = 0$. Chapter 2 showed that $g$ is continuous, since $|g(x, y)| \le |y|$. On the two axes $g = 0$, so both partial derivatives at the origin are 0. Let $\boldsymbol{\gamma}(t) = (t, t)$. Then $g(\boldsymbol{\gamma}(t)) = t^3 / (2t^2) = t/2$ for $t \ne 0$, and $(g \circ \boldsymbol{\gamma})'(0) = 1/2$. A formula with the partial derivatives would give $\frac{\partial g}{\partial x}(0, 0) \cdot 1 + \frac{\partial g}{\partial y}(0, 0) \cdot 1 = 0$. So $g$ is not differentiable at the origin: if it were, @thm:chain-rule-rn would give $(g \circ \boldsymbol{\gamma})'(0) = Dg(\mathbf{0})\boldsymbol{\gamma}'(0) = 0$.
 :::
 
-The chain rule also gives the rules for sums and products from the derivatives of two simple maps. The map $\mathbf{s}(u, v) = u + v$ is linear, so $D\mathbf{s}(u, v)(h, k) = h + k$. The product $p(u, v) = uv$ has $p(u + h, v + k) = uv + (vh + uk) + hk$, and $|hk| \le \lVert (h, k) \rVert^2$, so $Dp(u, v)(h, k) = vh + uk$.
+The chain rule also gives the rules for sums and products from the derivatives of two simple maps. The map $s(u, v) = u + v$ is linear, so $Ds(u, v)(h, k) = h + k$. The product $p(u, v) = uv$ has $p(u + h, v + k) = uv + (vh + uk) + hk$, and $|hk| \le \lVert (h, k) \rVert^2$, so $Dp(u, v)(h, k) = vh + uk$.
 
 ::: proposition prop:chain-sum-product (Sums and products)
 Let $f, g \colon U \to \mathbb{R}$ be differentiable at $\mathbf{a}$. Then $f + g$ and $fg$ are differentiable at $\mathbf{a}$, with

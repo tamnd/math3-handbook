@@ -28,7 +28,7 @@ The most common use of the chain rule is @eq:chain-along-curve: the rate of chan
 Let $f(x, y) = x^2 + 2y^2$ and $\boldsymbol{\gamma}(t) = (\cos t, \sin t)$. Then $\varphi(t) = f(\boldsymbol{\gamma}(t)) = \cos^2 t + 2 \sin^2 t = 1 + \sin^2 t$, and $\varphi'(t) = 2 \sin t \cos t$. At $t = \pi/4$ this is 1. With the chain rule, the point is $\boldsymbol{\gamma}(\pi/4) = (\tfrac{\sqrt 2}{2}, \tfrac{\sqrt 2}{2})$, the gradient there is $\nabla f = (2x, 4y) = (\sqrt 2, 2\sqrt 2)$, and the velocity is $\boldsymbol{\gamma}'(\pi/4) = (-\tfrac{\sqrt 2}{2}, \tfrac{\sqrt 2}{2})$. Their dot product is $-1 + 2 = 1$. @fig:chain-curve, at the start of the chapter, shows both views.
 :::
 
-If the curve stays in a level set of $f$, then $f \circ \boldsymbol{\gamma}$ is constant and its derivative is 0. This proves the claim of Chapter 2 that the gradient is orthogonal to level sets.
+If the curve stays in a level set of $f$, then $f \circ \boldsymbol{\gamma}$ is constant and its derivative is 0. This proves the claim of Chapter 4 that the gradient is orthogonal to level sets.
 
 ::: proposition prop:chain-gradient-level-set (The gradient is orthogonal to level sets)
 Let $f \colon U \to \mathbb{R}$ be differentiable, and let $\boldsymbol{\gamma} \colon I \to U$ be a differentiable curve with $f(\boldsymbol{\gamma}(t)) = c$ for all $t \in I$. Then $\nabla f(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t) = 0$ for all $t \in I$.
