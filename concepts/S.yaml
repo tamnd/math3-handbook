@@ -2420,6 +2420,30 @@
   home: S8/01-what-comes-next/03-nxt-step-rule
   prerequisites: [skip-counting]
 # S8 Chapter 2
+- id: growing-pattern
+  term:
+    en: growing pattern
+    vi: mẫu tăng dần
+  forms:
+    en: [growing patterns]
+  home: S8/02-growing-patterns/01-grw-steps
+  prerequisites: [step-rule]
+- id: square-number
+  term:
+    en: square number
+    vi: số chính phương
+  forms:
+    en: [square numbers]
+  home: S8/02-growing-patterns/04-grw-square-triangle
+  prerequisites: [multiplication, growing-pattern]
+- id: triangle-number
+  term:
+    en: triangle number
+    vi: số tam giác
+  forms:
+    en: [triangle numbers]
+  home: S8/02-growing-patterns/04-grw-square-triangle
+  prerequisites: [growing-pattern]
 # S8 Chapter 3
 # S8 Chapter 4
 # S8 Chapter 5
