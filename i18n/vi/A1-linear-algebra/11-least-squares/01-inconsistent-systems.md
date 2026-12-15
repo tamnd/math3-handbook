@@ -1,7 +1,7 @@
 ---
 title: Khi Ax = b không có nghiệm
 source: content/A1-linear-algebra/11-least-squares/01-inconsistent-systems.md
-source_hash: "05ca38db"
+source_hash: "d74b82fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ Cho $\mathbf{p}$ là hình chiếu trực giao của $\mathbf{b}$ lên $C(A)$. M
 
 ::: proof
 Không gian cột là một không gian con hữu hạn chiều của $\mathbb{R}^m$, nên theo @cor:orth-basis-exists nó có một cơ sở trực chuẩn, và theo @prop:orth-projection-formula hình chiếu $\mathbf{p}$ tồn tại. Vì $\mathbf{p}$ thuộc $C(A)$, có một $\hat{\mathbf{x}}$ với $A\hat{\mathbf{x}} = \mathbf{p}$. Theo @thm:best-approximation, $\lVert \mathbf{b} - \mathbf{w} \rVert > \lVert \mathbf{b} - \mathbf{p} \rVert$ với mọi $\mathbf{w} \neq \mathbf{p}$ thuộc $C(A)$. Với $\mathbf{w} = A\mathbf{x}$, điều này cho ta hai điều. Nếu $A\hat{\mathbf{x}} = \mathbf{p}$ thì $\hat{\mathbf{x}}$ là một nghiệm bình phương tối thiểu. Nếu $A\hat{\mathbf{x}} \neq \mathbf{p}$ thì phần dư của $\hat{\mathbf{x}}$ dài hơn phần dư của một vectơ $\mathbf{x}$ có $A\mathbf{x} = \mathbf{p}$, nên $\hat{\mathbf{x}}$ không phải là nghiệm bình phương tối thiểu. Theo @def:orthogonal-projection, phần dư $\mathbf{b} - \mathbf{p}$ nằm trong $C(A)^{\perp}$.
+:::
+
+::: lean prop:lsq-projection
 :::
 
 Nếu $\mathbf{b}$ thuộc $C(A)$ thì $\mathbf{p} = \mathbf{b}$, và các nghiệm bình phương tối thiểu chính là các nghiệm thông thường, với phần dư $\mathbf{0}$. Vậy bình phương tối thiểu không thay đổi câu trả lời khi hệ có nghiệm. Nó chỉ cho một câu trả lời khi hệ không có nghiệm.

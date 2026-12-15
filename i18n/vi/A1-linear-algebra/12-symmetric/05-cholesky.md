@@ -1,7 +1,7 @@
 ---
 title: Phân tích Cholesky
 source: content/A1-linear-algebra/12-symmetric/05-cholesky.md
-source_hash: "0987351e"
+source_hash: "c2815f6d"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Một ma trận đối xứng thực có phân tích Cholesky khi và chỉ khi 
 Nếu $A = LL^{\mathsf T}$ với đường chéo dương thì $L$ khả nghịch, nên ma trận chuyển vị $R = L^{\mathsf T}$ của nó có các cột độc lập tuyến tính, và theo tiêu chuẩn 3 của @thm:positive-definite-tests, $A = R^{\mathsf T}R$ xác định dương. Ngược lại, theo @eq:ldlt, một ma trận xác định dương $A$ có $A = LDL^{\mathsf T}$ với các phần tử trụ dương, và $L\sqrt D$ là một thừa số Cholesky.
 
 Về tính duy nhất, giả sử $LL^{\mathsf T} = MM^{\mathsf T}$ với cả hai thừa số đều là ma trận tam giác dưới có đường chéo dương. Khi đó $M^{-1}L = M^{\mathsf T}(L^{\mathsf T})^{-1}$. Vế trái là ma trận tam giác dưới và vế phải là ma trận tam giác trên, nên cả hai bằng cùng một ma trận đường chéo $E$, và $L = ME$. Khi đó $MM^{\mathsf T} = LL^{\mathsf T} = ME^2M^{\mathsf T}$, nên $E^2 = I$. Các phần tử trên đường chéo của $E$ là $l_{kk}/m_{kk} > 0$, nên $E = I$ và $L = M$.
+:::
+
+::: lean thm:cholesky
 :::
 
 ## Tính thừa số

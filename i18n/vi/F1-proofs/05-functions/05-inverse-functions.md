@@ -1,7 +1,7 @@
 ---
 title: Hàm ngược
 source: content/F1-proofs/05-functions/05-inverse-functions.md
-source_hash: "515e452d"
+source_hash: "d90e3c46"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Một hàm $f \colon A \to B$ có hàm ngược khi và chỉ khi $f$ là song �
 Trước hết giả sử $f$ có hàm ngược $g$. Để chứng tỏ $f$ là đơn ánh, cho $f(a) = f(a')$. Áp dụng $g$ cho cả hai vế: $g(f(a)) = g(f(a'))$, nên $a = a'$. Để chứng tỏ $f$ là toàn ánh, lấy $b \in B$. Khi đó $a = g(b)$ là một phần tử của $A$ với $f(a) = f(g(b)) = b$. Vậy $f$ là song ánh.
 
 Bây giờ giả sử $f$ là song ánh. Lấy $b \in B$. Vì $f$ là toàn ánh, có một $a \in A$ với $f(a) = b$. Vì $f$ là đơn ánh, chỉ có một $a$ như vậy: nếu $f(a) = b = f(a')$, thì $a = a'$. Vậy quy tắc đưa $b$ tới phần tử duy nhất $a \in A$ với $f(a) = b$ gán cho mỗi $b \in B$ đúng một phần tử của $A$. Nó xác định một hàm $g \colon B \to A$. Theo cách định nghĩa $g$, ta có $f(g(b)) = b$ với mỗi $b \in B$. Với mỗi $a \in A$, phần tử $g(f(a))$ là phần tử duy nhất được $f$ biến thành $f(a)$. Vì chính $a$ là một phần tử như vậy, $g(f(a)) = a$. Vậy $g$ là một hàm ngược của $f$.
+:::
+
+::: lean thm:bijective-iff-inverse
 :::
 
 Chứng minh cũng cho bạn biết cách tìm hàm ngược: giải $f(a) = b$ theo ẩn $a$. Khi phương trình có đúng một nghiệm với mỗi $b$, nghiệm đó là $f^{-1}(b)$. Điều này giải thích ký hiệu của @def:preimage. Khi $f$ là một song ánh, nghịch ảnh $f^{-1}(\{b\})$ là tập một phần tử $\{f^{-1}(b)\}$. Vậy hai nghĩa của $f^{-1}$ khớp với nhau.

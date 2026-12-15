@@ -1,7 +1,7 @@
 ---
 title: Định lý phổ
 source: content/A1-linear-algebra/12-symmetric/02-spectral-theorem.md
-source_hash: "14ea6725"
+source_hash: "c1ee97ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ $$ Q_1^{\mathsf T}AQ_1 = \begin{bmatrix} \lambda_1 & \mathbf{0}^{\mathsf T} \\ \
 với $C$ là một ma trận đối xứng thực cỡ $n - 1$. Theo giả thiết quy nạp, $C = Q_2\Lambda_2Q_2^{\mathsf T}$. Đặt
 $$ Q = Q_1\begin{bmatrix} 1 & \mathbf{0}^{\mathsf T} \\ \mathbf{0} & Q_2 \end{bmatrix}, \qquad \Lambda = \begin{bmatrix} \lambda_1 & \mathbf{0}^{\mathsf T} \\ \mathbf{0} & \Lambda_2 \end{bmatrix} . $$
 Ma trận khối có các cột trực chuẩn, và tích của các ma trận trực giao là ma trận trực giao, vì $(Q_1P)^{\mathsf T}(Q_1P) = P^{\mathsf T}Q_1^{\mathsf T}Q_1P = I$. Nhân các khối, ta được $Q^{\mathsf T}AQ = \Lambda$, nên $A = Q\Lambda Q^{\mathsf T}$.
+:::
+
+::: lean thm:spectral-real
 :::
 
 Chứng minh tìm một vectơ riêng, tách nó ra, rồi lặp lại trên không gian trực giao với nó. Tính đối xứng làm hai việc: nó làm cho trị riêng là số thực, và nó làm cho hàng đầu tiên của $B$ bằng không sau phần tử đầu tiên, để bài toán cỡ $n - 1$ lại là một bài toán đối xứng.

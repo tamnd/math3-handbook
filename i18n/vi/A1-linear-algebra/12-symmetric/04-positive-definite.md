@@ -1,7 +1,7 @@
 ---
 title: Ma trận xác định dương
 source: content/A1-linear-algebra/12-symmetric/04-positive-definite.md
-source_hash: "aebb26c0"
+source_hash: "687269bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ với $\det A_0 = 1$. Nếu mọi $\det A_k > 0$ thì mỗi $d_k$ đều dương
 $5 \Rightarrow 1$. Phép khử không đổi chỗ hàng cho $A = LU$ với $L$ tam giác dưới có các số 1 trên đường chéo và $U$ tam giác trên có các phần tử trụ $d_k$ trên đường chéo (@thm:lu). Gọi $D$ là ma trận đường chéo của các phần tử trụ và viết $U = DM$, trong đó $M$ tam giác trên có các số 1 trên đường chéo. Khi đó $A = LDM$ và, vì $A = A^{\mathsf T}$, ta cũng có $A = M^{\mathsf T}DL^{\mathsf T}$. Từ $LDM = M^{\mathsf T}DL^{\mathsf T}$ ta được $(M^{\mathsf T})^{-1}LD = DL^{\mathsf T}M^{-1}$. Vế trái là ma trận tam giác dưới và vế phải là ma trận tam giác trên, nên cả hai đều là ma trận đường chéo. Đường chéo của vế trái là $D$, nên $(M^{\mathsf T})^{-1}LD = D$, và từ đó $L = M^{\mathsf T}$ vì $D$ khả nghịch. Vậy
 $$ A = LDL^{\mathsf T} , \qquad \mathbf{x}^{\mathsf T}A\mathbf{x} = (L^{\mathsf T}\mathbf{x})^{\mathsf T}D(L^{\mathsf T}\mathbf{x}) = \sum_{k=1}^n d_k\, (L^{\mathsf T}\mathbf{x})_k^2 . $$ {#eq:ldlt}
 Với $\mathbf{x} \neq \mathbf{0}$, vectơ $L^{\mathsf T}\mathbf{x}$ khác không vì $L^{\mathsf T}$ khả nghịch, và mọi $d_k > 0$. Vậy tổng này dương.
+:::
+
+::: lean thm:positive-definite-tests
 :::
 
 Phân tích @eq:ldlt đáng ghi nhớ. Với một ma trận đối xứng không cần đổi chỗ hàng, các hệ số nhân của phép khử đã cho sẵn thừa số trên: $U = DL^{\mathsf T}$. Công thức @eq:ldlt cũng viết năng lượng thành một tổng các bình phương với các phần tử trụ làm hệ số, và đó chính là điều mà phép [tách bình phương]{.idx} làm bằng tay. Chẳng hạn, $2x^2 + 2xy + 2y^2 = 2(x + \tfrac12 y)^2 + \tfrac32 y^2$ có các phần tử trụ 2 và $\tfrac32$ và hệ số nhân $\tfrac12$.

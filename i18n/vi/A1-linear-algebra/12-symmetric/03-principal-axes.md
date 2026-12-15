@@ -1,7 +1,7 @@
 ---
 title: Dạng toàn phương và trục chính
 source: content/A1-linear-algebra/12-symmetric/03-principal-axes.md
-source_hash: "a07bd5f9"
+source_hash: "fd445519"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Các đường thẳng chứa $\mathbf{q}_1, \dots, \mathbf{q}_n$ là các **tr�
 
 ::: proof
 Vì $QQ^{\mathsf T} = I$ nên $\mathbf{x} = Q\mathbf{y}$. Khi đó $\mathbf{x}^{\mathsf T}A\mathbf{x} = \mathbf{y}^{\mathsf T}Q^{\mathsf T}Q\Lambda Q^{\mathsf T}Q\mathbf{y} = \mathbf{y}^{\mathsf T}\Lambda\mathbf{y} = \sum_k \lambda_ky_k^2$.
+:::
+
+::: lean cor:principal-axes
 :::
 
 Các số $y_1, \dots, y_n$ là tọa độ của $\mathbf{x}$ trong cơ sở trực chuẩn $\mathbf{q}_1, \dots, \mathbf{q}_n$. Phép chuyển từ $\mathbf{x}$ sang $\mathbf{y}$ giữ nguyên độ dài và góc, nên trong hệ tọa độ mới, một đường cong giữ nguyên hình dạng và kích thước.

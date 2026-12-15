@@ -1,7 +1,7 @@
 ---
 title: Hàm như quy tắc và như đồ thị
 source: content/F1-proofs/05-functions/01-rules-and-graphs.md
-source_hash: "51c3cc82"
+source_hash: "b8ddc9cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,6 +71,9 @@ Hai hàm $f \colon A \to B$ và $g \colon A \to B$ có cùng tập xác định 
 
 ::: proof
 Nếu $f = g$, thì $f$ và $g$ cho cùng một giá trị tại mỗi $a$. Ngược lại, giả sử $f(a) = g(a)$ với mỗi $a \in A$. Khi đó các cặp $(a, f(a))$ và $(a, g(a))$ bằng nhau với mỗi $a$, nên $\Gamma_f = \Gamma_g$, và hai hàm có cùng đồ thị. Chúng cũng có cùng tập xác định và cùng tập đích, nên chúng là cùng một hàm.
+:::
+
+::: lean prop:fun-equal-functions
 :::
 
 Như vậy, cách ta viết một quy tắc không quan trọng. Các hàm $f(x) = (x + 1)^2$ và $g(x) = x^2 + 2x + 1$ từ $\mathbb{R}$ tới $\mathbb{R}$ bằng nhau, vì hai công thức cho cùng giá trị tại mỗi $x$. Để chứng minh hai hàm không bằng nhau, chỉ cần tìm một $a$ với $f(a) \neq g(a)$. Đó là một phản ví dụ, như ở Chương 3.

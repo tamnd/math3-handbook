@@ -1,7 +1,7 @@
 ---
 title: Phủ định các mệnh đề có lượng từ
 source: content/F1-proofs/02-quantifiers/03-negating-quantifiers.md
-source_hash: "0e9fc10c"
+source_hash: "141e327c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $P(x)$ là một vị từ trên một miền $D$. Khi đó $\neg \, \forall
 
 ::: proof
 Mệnh đề $\forall x \, P(x)$ sai khi và chỉ khi $P(a)$ sai với ít nhất một đối tượng $a$ của $D$. Điều đó xảy ra khi và chỉ khi $\neg P(a)$ đúng với ít nhất một $a$, và đó là nghĩa của $\exists x \, \neg P(x)$.
+:::
+
+::: lean prop:negate-forall
 :::
 
 ::: proposition prop:negate-exists (Phủ định của “tồn tại”)

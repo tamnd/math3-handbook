@@ -1,7 +1,7 @@
 ---
 title: Lượng từ lồng nhau và thứ tự của chúng
 source: content/F1-proofs/02-quantifiers/04-nested-quantifiers.md
-source_hash: "eca71fb5"
+source_hash: "bc030b9f"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ Cho $P(x, y)$ là một vị từ có hai chữ. Nếu $\exists y \, \forall x \
 
 ::: proof
 Giả sử $\exists y \, \forall x \, P(x, y)$ đúng. Khi đó có một đối tượng $b$ sao cho $P(x, b)$ đúng với mỗi $x$. Bây giờ cho $a$ là một đối tượng tùy ý của miền của $x$. Khi đó $P(a, b)$ đúng, nên $b$ là một nhân chứng cho $\exists y \, P(a, y)$. Vì $a$ tùy ý, $\forall x \, \exists y \, P(x, y)$ đúng.
+:::
+
+::: lean prop:exists-forall-implies-forall-exists
 :::
 
 Chiều ngược lại sai. Vị từ $x + y = 6$ ở @fig:quant-quantifier-grid là một phản ví dụ, và $x < y$ trên $\mathbb{Z}$ ở @ex:quant-order-integers cũng vậy. Một khách sạn có thể có một thẻ cho mỗi cửa mà không có thẻ vạn năng nào.

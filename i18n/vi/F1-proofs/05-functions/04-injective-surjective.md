@@ -1,7 +1,7 @@
 ---
 title: Đơn ánh, toàn ánh và song ánh
 source: content/F1-proofs/05-functions/04-injective-surjective.md
-source_hash: "44ed4b3b"
+source_hash: "ae84a249"
 translator: agent
 reviewed_by: ""
 ---
@@ -99,6 +99,9 @@ Nếu $f \colon A \to B$ và $g \colon B \to C$ là song ánh, thì $g \circ f$ 
 
 ::: proof
 Theo @prop:comp-injective, hàm hợp là đơn ánh, và theo @prop:comp-surjective, nó là toàn ánh.
+:::
+
+::: lean cor:fun-comp-bijective
 :::
 
 ::: check chk:fun-inj-surj

@@ -1,7 +1,7 @@
 ---
 title: Dãy và họ
 source: content/F1-proofs/05-functions/06-sequences-families.md
-source_hash: "be1c89cc"
+source_hash: "9e2181db"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ Nếu $\lvert A \rvert = m$ và $\lvert B \rvert = n$, thì có $n^m$ hàm từ 
 
 ::: proof
 Viết $A = \{a_1, \dots, a_m\}$ với các $a_i$ đôi một khác nhau. Theo @prop:fun-equal-functions, một hàm $f \colon A \to B$ cũng chính là danh sách $(f(a_1), \dots, f(a_m))$ các giá trị của nó. Mỗi phần tử trong $m$ phần tử của danh sách là một trong $n$ phần tử của $B$. Vậy có $n \cdot n \cdots n = n^m$ danh sách, và có $n^m$ hàm.
+:::
+
+::: lean prop:fun-count-functions
 :::
 
 Vì lý do này, tập mọi hàm từ $A$ tới $B$ thường được viết là $B^A$. Trường hợp $m = 0$ cho $n^0 = 1$: có đúng một hàm từ tập rỗng tới $B$, đó là hàm rỗng, có đồ thị là tập rỗng. Không có $a \in A$ nào để phải kiểm tra.

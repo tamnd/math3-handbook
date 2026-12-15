@@ -1,7 +1,7 @@
 ---
 title: Vị từ và miền của chúng
 source: content/F1-proofs/02-quantifiers/01-predicates.md
-source_hash: "03ef8092"
+source_hash: "b342d6bf"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Hãy xem câu “$x > 3$”. Nó không phải là một mệnh đề, vì nó c
 
 ::: definition def:predicate (Vị từ)
 Cho $D$ là một bộ sưu tập các đối tượng. Một **vị từ** trên $D$ là một câu $P(x)$ có một chữ $x$ sao cho $P(a)$ là một mệnh đề với mỗi đối tượng $a$ của $D$. Bộ sưu tập $D$ là miền của vị từ. Bộ sưu tập các đối tượng $a$ của $D$ mà $P(a)$ đúng là **tập chân lý** của $P$.
+:::
+
+::: lean def:predicate
 :::
 
 Ta viết $P(a)$ cho mệnh đề nhận được khi đặt $a$ vào chỗ của $x$. Chữ trong một vị từ chỉ là một chỗ trống để điền. Vị từ “$x > 3$” và vị từ “$t > 3$” là cùng một vị từ, chỉ có chỗ trống mang tên khác.

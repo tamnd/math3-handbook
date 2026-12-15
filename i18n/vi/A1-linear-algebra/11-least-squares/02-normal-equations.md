@@ -1,7 +1,7 @@
 ---
 title: Hệ phương trình chuẩn
 source: content/A1-linear-algebra/11-least-squares/02-normal-equations.md
-source_hash: "487c0599"
+source_hash: "4862cc6c"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ A^{\mathsf T}A\,\hat{\mathbf{x}} = A^{\mathsf T}\mathbf{b} . $$ {#eq:lsq-norm
 
 ::: proof
 Theo @prop:lsq-projection, $\hat{\mathbf{x}}$ là nghiệm bình phương tối thiểu khi và chỉ khi $A\hat{\mathbf{x}}$ là hình chiếu trực giao $\mathbf{p}$ của $\mathbf{b}$ lên $C(A)$. Vectơ $A\hat{\mathbf{x}}$ luôn nằm trong $C(A)$. Vậy theo @def:orthogonal-projection và tính duy nhất của hình chiếu, $A\hat{\mathbf{x}} = \mathbf{p}$ khi và chỉ khi $\mathbf{b} - A\hat{\mathbf{x}}$ nằm trong $C(A)^{\perp}$. Theo nhận xét ở trên, điều này xảy ra khi và chỉ khi $A^{\mathsf T}(\mathbf{b} - A\hat{\mathbf{x}}) = \mathbf{0}$, tức là @eq:lsq-normal-equations.
+:::
+
+::: lean thm:normal-equations
 :::
 
 ::: definition def:normal-equations (Hệ phương trình chuẩn)

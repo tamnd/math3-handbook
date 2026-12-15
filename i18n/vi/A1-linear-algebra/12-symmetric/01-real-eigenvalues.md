@@ -1,7 +1,7 @@
 ---
 title: Trị riêng thực và vectơ riêng vuông góc
 source: content/A1-linear-algebra/12-symmetric/01-real-eigenvalues.md
-source_hash: "ce44830f"
+source_hash: "ea579d94"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Vậy $(\lambda - \bar\lambda)\, \bar{\mathbf{x}}^{\mathsf T}\mathbf{x} = 0$. Th
 2. Theo @eq:transpose-dot và $A^{\mathsf T} = A$,
 $$ \lambda\, (\mathbf{x} \cdot \mathbf{y}) = (A\mathbf{x}) \cdot \mathbf{y} = \mathbf{x} \cdot (A^{\mathsf T}\mathbf{y}) = \mathbf{x} \cdot (A\mathbf{y}) = \mu\, (\mathbf{x} \cdot \mathbf{y}) . $$
 Vậy $(\lambda - \mu)(\mathbf{x} \cdot \mathbf{y}) = 0$, và $\lambda \neq \mu$ cho $\mathbf{x} \cdot \mathbf{y} = 0$.
+:::
+
+::: lean thm:symmetric-real-eigenvalues
 :::
 
 Chứng minh phần 2 chỉ dùng quy tắc $(A\mathbf{x}) \cdot \mathbf{y} = \mathbf{x} \cdot (A\mathbf{y})$. Nói bằng lời: một ma trận đối xứng có thể chuyển từ bên này sang bên kia của tích vô hướng. Chỉ một quy tắc này là lý do của mọi điều trong chương.

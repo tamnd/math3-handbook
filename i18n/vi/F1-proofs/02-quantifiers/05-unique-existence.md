@@ -1,7 +1,7 @@
 ---
 title: Tồn tại duy nhất
 source: content/F1-proofs/02-quantifiers/05-unique-existence.md
-source_hash: "4cab6699"
+source_hash: "fb94a362"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Phương trình $2x + 1 = 7$ có một nghiệm trong $\mathbb{R}$, đó là $x 
 Cho $P(x)$ là một vị từ trên một miền $D$. Mệnh đề $\exists! \, x \, P(x)$, đọc là “tồn tại đúng một $x$ sao cho $P(x)$”, có nghĩa là
 $$ \exists x \, \bigl( P(x) \wedge \forall y \, (P(y) \Rightarrow y = x) \bigr) . $$
 Nó đúng khi tập chân lý của $P$ có đúng một đối tượng. Ta gọi mệnh đề này là sự **tồn tại duy nhất** của một $x$ sao cho $P(x)$.
+:::
+
+::: lean def:unique-existence
 :::
 
 Định nghĩa có hai phần. Nhân chứng $x$ có tính chất $P$, và mỗi $y$ có tính chất $P$ đều bằng $x$. Vậy có một đối tượng có tính chất đó, và không có đối tượng thứ hai. @fig:quant-unique-point cho thấy ba trường hợp có thể xảy ra với một tập chân lý: không có đối tượng nào, có đúng một đối tượng, và có nhiều hơn một.

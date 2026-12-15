@@ -1,7 +1,7 @@
 ---
 title: Tính điều kiện
 source: content/A1-linear-algebra/11-least-squares/06-conditioning.md
-source_hash: "55d4a7ab"
+source_hash: "e80666c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ \frac{\lVert \delta\hat{\mathbf{x}} \rVert}{\lVert \hat{\mathbf{x}} \rVert} \
 Theo @thm:least-squares-unique, nghiệm là $(A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf{b}$, một hàm tuyến tính của $\mathbf{b}$, nên $\delta\hat{\mathbf{x}}$ là nghiệm bình phương tối thiểu ứng với $\delta\mathbf{b}$, và $A\,\delta\hat{\mathbf{x}}$ là hình chiếu của $\delta\mathbf{b}$ lên $C(A)$. Hình chiếu không dài hơn vectơ, vì $\lVert \delta\mathbf{b} \rVert^2$ là tổng bình phương độ dài của hình chiếu và của phần trực giao còn lại. Vậy
 $$ \sigma_{\min}\lVert \delta\hat{\mathbf{x}} \rVert \le \lVert A\,\delta\hat{\mathbf{x}} \rVert \le \lVert \delta\mathbf{b} \rVert, \qquad \lVert \mathbf{p} \rVert = \lVert A\hat{\mathbf{x}} \rVert \le \sigma_{\max}\lVert \hat{\mathbf{x}} \rVert . $$
 Bất đẳng thức thứ hai cho thấy $\hat{\mathbf{x}} \neq \mathbf{0}$. Chia bất đẳng thức thứ nhất cho $\sigma_{\min}$, chia bất đẳng thức thứ hai cho $\sigma_{\max}$, rồi chia hai kết quả cho nhau.
+:::
+
+::: lean prop:lsq-sensitivity
 :::
 
 Cận này gồm hai phần. Thừa số $\kappa(A)$ thuộc về ma trận: nó lớn khi các cột gần phụ thuộc tuyến tính, tức là khi một $\mathbf{x}$ dài cho một $A\mathbf{x}$ ngắn. Tỉ số $\lVert \delta\mathbf{b} \rVert / \lVert \mathbf{p} \rVert$ thuộc về dữ liệu. Nếu $\mathbf{b}$ tạo với $C(A)$ một góc $\theta$ thì $\lVert \mathbf{p} \rVert = \lVert \mathbf{b} \rVert \cos\theta$, nên một phép khớp kém với phần dư lớn làm cận xấu đi. Trong ví dụ ở trên, cận đạt được: $\hat{\mathbf{x}} = (1, 0)$ với $\mathbf{b} = (1, 0, 0)$, và $\delta\mathbf{b} = (0, \delta, 0)$ cho $\lVert \delta\hat{\mathbf{x}} \rVert = \delta/\varepsilon = \kappa(A)\,\lVert \delta\mathbf{b} \rVert / \lVert \mathbf{p} \rVert$.

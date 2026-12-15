@@ -1,7 +1,7 @@
 ---
 title: Hàm hợp
 source: content/F1-proofs/05-functions/03-composition.md
-source_hash: "c00d0b40"
+source_hash: "c9ff7e96"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ $$ (h \circ (g \circ f))(a) = h((g \circ f)(a)) = h(g(f(a))) $$
 và
 $$ ((h \circ g) \circ f)(a) = (h \circ g)(f(a)) = h(g(f(a))) . $$
 Các giá trị bằng nhau, nên hai hàm bằng nhau.
+:::
+
+::: lean prop:fun-comp-assoc
 :::
 
 Vì vậy ta có thể viết $h \circ g \circ f$ mà không cần dấu ngoặc: áp dụng $f$, rồi $g$, rồi $h$. Điều tương tự đúng với các chuỗi dài hơn.

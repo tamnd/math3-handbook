@@ -1,7 +1,7 @@
 ---
 title: Khớp đường thẳng và đường cong
 source: content/A1-linear-algebra/11-least-squares/03-fitting.md
-source_hash: "b93847ee"
+source_hash: "321fcc6a"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Tổng các phần dư $r_i = y_i - \hat c - \hat d\,t_i$ bằng $0$.
 Hệ phương trình chuẩn nói rằng $\mathbf{1} \cdot \mathbf{r} = 0$ và $\mathbf{t} \cdot \mathbf{r} = 0$ với phần dư $\mathbf{r}$. Phương trình thứ nhất nói rằng tổng các phần dư bằng 0. Nó có dạng $\sum y_i - m\hat c - \hat d \sum t_i = 0$, và chia cho $m$ ta được $\hat c + \hat d\,\bar t = \bar y$. Vậy đường thẳng đi qua $(\bar t, \bar y)$. Lấy phương trình thứ hai trừ đi $\bar t$ lần phương trình thứ nhất, ta được $\sum (t_i - \bar t)\,r_i = 0$. Với $\hat c = \bar y - \hat d\,\bar t$, phần dư là $r_i = (y_i - \bar y) - \hat d\,(t_i - \bar t)$, nên
 $$ \sum_{i=1}^{m} (t_i - \bar t)(y_i - \bar y) - \hat d \sum_{i=1}^{m} (t_i - \bar t)^2 = 0 . $$
 Tổng thứ hai dương vì không phải mọi $t_i$ đều bằng $\bar t$, và chia cho nó ta được $\hat d$.
+:::
+
+::: lean prop:regression-line
 :::
 
 ::: example ex:lsq-regression (Lò xo)

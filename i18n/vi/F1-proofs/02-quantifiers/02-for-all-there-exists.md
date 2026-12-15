@@ -1,7 +1,7 @@
 ---
 title: Với mọi và tồn tại
 source: content/F1-proofs/02-quantifiers/02-for-all-there-exists.md
-source_hash: "19d0076b"
+source_hash: "2e9e768b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một vị từ trở thành một mệnh đề khi bạn đặt một giá tr�
 
 ::: definition def:universal-quantifier (Lượng từ phổ dụng)
 Cho $P(x)$ là một vị từ trên một miền $D$. Mệnh đề $\forall x \, P(x)$, đọc là “với mọi $x$, $P(x)$”, đúng khi $P(a)$ đúng với mỗi đối tượng $a$ của $D$, và sai trong trường hợp ngược lại. Ký hiệu $\forall$ là **lượng từ phổ dụng**.
+:::
+
+::: lean def:universal-quantifier
 :::
 
 ::: definition def:existential-quantifier (Lượng từ tồn tại)

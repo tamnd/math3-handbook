@@ -1,7 +1,7 @@
 ---
 title: Bình phương tối thiểu bằng QR
 source: content/A1-linear-algebra/11-least-squares/04-least-squares-qr.md
-source_hash: "6e7e99c3"
+source_hash: "879bc48c"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ R\,\hat{\mathbf{x}} = Q^{\mathsf T}\mathbf{b} . $$ {#eq:lsq-qr}
 
 ::: proof
 Vì $Q^{\mathsf T}Q = I$, hệ phương trình chuẩn @eq:lsq-normal-equations có dạng $R^{\mathsf T}Q^{\mathsf T}QR\hat{\mathbf{x}} = R^{\mathsf T}Q^{\mathsf T}\mathbf{b}$, tức là $R^{\mathsf T}R\hat{\mathbf{x}} = R^{\mathsf T}Q^{\mathsf T}\mathbf{b}$. Ma trận $R^{\mathsf T}$ khả nghịch, nên đẳng thức này đúng khi và chỉ khi $R\hat{\mathbf{x}} = Q^{\mathsf T}\mathbf{b}$.
+:::
+
+::: lean thm:least-squares-qr
 :::
 
 Phương pháp Householder của @sec:householder cho nhiều hơn: một ma trận trực giao $Q$ cỡ $m \times m$ và một ma trận cỡ $m \times n$ có khối $R_1$ cỡ $n \times n$ ở trên cùng là ma trận tam giác trên và các hàng còn lại bằng 0. Điều này cho một chứng minh thứ hai, và nó cho thấy độ lớn của phần dư. Một ma trận trực giao giữ nguyên độ dài (@prop:orthogonal-matrix), nên với mọi $\mathbf{x}$,

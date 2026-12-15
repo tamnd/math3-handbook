@@ -1,7 +1,7 @@
 ---
 title: Xấp xỉ hàm số
 source: content/A1-linear-algebra/11-least-squares/05-approximation.md
-source_hash: "1f28cab8"
+source_hash: "576ef646"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ $$ \lVert \mathbf{f} \rVert^2 - N a_0^2 - \frac{N}{2}\sum_{j=1}^{n} (a_j^2 + b_j
 
 ::: proof
 Vectơ mẫu của $p$ chạy khắp bao tuyến tính $W$ của $2n + 1$ vectơ $\mathbf{c}_0, \mathbf{c}_1, \mathbf{s}_1, \dots, \mathbf{c}_n, \mathbf{s}_n$, và theo @prop:discrete-fourier các vectơ này trực giao với nhau và khác không. Theo @prop:orth-projection-formula, áp dụng cho các vectơ này sau khi chia cho độ dài của chúng, hình chiếu của $\mathbf{f}$ lên $W$ là tổng các số hạng $\frac{\mathbf{f} \cdot \mathbf{v}}{\mathbf{v} \cdot \mathbf{v}}\,\mathbf{v}$, và các hệ số này là $a_0$, $a_j$ và $b_j$. Theo @thm:best-approximation, hình chiếu $\mathbf{p}$ là điểm của $W$ gần nhất. Vì $\mathbf{f} - \mathbf{p}$ trực giao với $\mathbf{p}$ nên $\lVert \mathbf{f} - \mathbf{p} \rVert^2 = \lVert \mathbf{f} \rVert^2 - \lVert \mathbf{p} \rVert^2$, và $\lVert \mathbf{p} \rVert^2$ là tổng bình phương độ dài của các số hạng trực giao, tức là $N a_0^2 + \frac{N}{2}\sum (a_j^2 + b_j^2)$.
+:::
+
+::: lean thm:lsq-best-trigonometric
 :::
 
 Các cột của ma trận bình phương tối thiểu trực giao với nhau, nên $A^{\mathsf T}A$ là ma trận đường chéo, và giải hệ phương trình chuẩn chỉ cần một phép chia cho mỗi ẩn. Còn một lợi ích thứ hai. Khi bạn thêm các số hạng bậc $n + 1$, các hệ số có bậc không quá $n$ vẫn giữ nguyên. Với các cột không trực giao, chẳng hạn các lũy thừa $1, t, t^2, \dots$ của @sec:fitting, mỗi cột mới làm thay đổi mọi hệ số cũ.

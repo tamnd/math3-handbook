@@ -1,7 +1,7 @@
 ---
 title: Thương Rayleigh và phương pháp Jacobi
 source: content/A1-linear-algebra/12-symmetric/06-rayleigh.md
-source_hash: "f1fd559b"
+source_hash: "ea06b9a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Giá trị lớn nhất $\lambda_1$ đạt được tại $\mathbf{x} = \mathbf{
 Với $\mathbf{y} = Q^{\mathsf T}\mathbf{x}$, @cor:principal-axes cho $\mathbf{x}^{\mathsf T}A\mathbf{x} = \sum_k \lambda_ky_k^2$, và $\mathbf{x}^{\mathsf T}\mathbf{x} = \mathbf{y}^{\mathsf T}\mathbf{y} = \sum_k y_k^2$ vì $Q$ giữ nguyên độ dài. Vậy
 $$ R(\mathbf{x}) = \frac{\lambda_1y_1^2 + \dots + \lambda_ny_n^2}{y_1^2 + \dots + y_n^2} , $$
 một trung bình có trọng số của các trị riêng với các trọng số $y_k^2 \ge 0$ không đồng thời bằng 0. Một giá trị trung bình nằm giữa số nhỏ nhất và số lớn nhất trong các số được lấy trung bình. Tại $\mathbf{x} = \mathbf{q}_1$, vectơ $\mathbf{y}$ là $\mathbf{e}_1$, và $R = \lambda_1$; tại $\mathbf{q}_n$, $R = \lambda_n$.
+:::
+
+::: lean thm:rayleigh
 :::
 
 Định lý biến trị riêng lớn nhất thành đáp số của một bài toán cực đại: $\lambda_1$ là năng lượng lớn nhất của một vectơ đơn vị. Trên mặt cầu đơn vị, $R$ chính là năng lượng. @fig:rayleigh-sphere tô màu mặt cầu theo $R$ với $A = \operatorname{diag}(3, 2, 1)$. Các điểm sẫm nhất là $\pm\mathbf{e}_1$ và các điểm nhạt nhất là $\pm\mathbf{e}_3$. Tại $\mathbf{e}_2$, thương không đạt cực đại cũng không đạt cực tiểu: nó tăng khi đi về phía $\mathbf{e}_1$ và giảm khi đi về phía $\mathbf{e}_3$. Trị riêng ở giữa là một giá trị yên ngựa, và @exr:sym-courant-fischer chỉ ra cách đạt tới nó bằng cách kết hợp một phép lấy cực đại với một phép lấy cực tiểu.
