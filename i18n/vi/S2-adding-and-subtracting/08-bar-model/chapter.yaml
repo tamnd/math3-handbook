@@ -1,0 +1,9 @@
+title: "Bài toán có lời văn: sơ đồ đoạn thẳng"
+budget: 14
+concepts: []
+figures: [s2-bar-opening, s2-bar-parts, s2-bar-find-part, s2-bar-compare, s2-bar-fewer, s2-bar-two-steps, s2-bar-more-together, s2-bar-game, s2-bar-practice]
+sources: [oconnor1997, polya2014, vandewalle2019, clements2014]
+source: content/S2-adding-and-subtracting/08-bar-model/chapter.yaml
+source_hash: "7f5d5103"
+translator: agent
+reviewed_by: ""
