@@ -1,0 +1,22 @@
+code: P1
+title: Probability
+slug: probability
+level: undergraduate
+year: 1
+budget: 450
+prerequisites: [N1, D1]
+lean_lib: P1
+chapters:
+  - 01-probability-spaces
+  - 02-conditional-probability
+  - 03-random-variables
+  - 04-expectation
+  - 05-discrete-distributions
+  - 06-continuous-distributions
+  - 07-joint-distributions
+  - 08-conditional-expectation
+  - 09-generating-functions
+  - 10-laws-of-large-numbers
+  - 11-central-limit-theorem
+  - 12-markov-chains
+  - 13-simulation
