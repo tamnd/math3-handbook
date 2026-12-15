@@ -1,0 +1,27 @@
+code: S16
+title: Hình học Euclid
+description: >-
+  Hình học là nơi con người lần đầu học cách chứng minh. Bạn sẽ xây những chuỗi lý lẽ đi từ một vài tiên đề đến những định lý làm bạn ngạc nhiên, chẳng hạn ba đường cao của mọi tam giác luôn đi qua một điểm.
+slug: euclidean-geometry
+level: high
+grades: [9, 10]
+budget: 380
+prerequisites: [S15]
+lean_lib: S16
+chapters:
+  - 01-what-is-a-proof
+  - 02-congruent-triangles
+  - 03-parallels-and-angle-sum
+  - 04-isosceles-and-bisectors
+  - 05-parallelograms
+  - 06-similar-triangles
+  - 07-pythagoras-three-ways
+  - 08-circle-theorems
+  - 09-centres-of-a-triangle
+  - 10-area-of-polygons
+  - 11-constructions
+  - 12-coordinate-proofs
+source: content/S16-euclidean-geometry/volume.yaml
+source_hash: "ac4ad698"
+translator: agent
+reviewed_by: ""
