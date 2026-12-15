@@ -491,6 +491,8 @@ symbols:
     local:
       - meaning: the complement of a graph G, as \overline{G}
         scope: D1
+      - meaning: the block of digits that repeats in a repeating decimal, as 0.\overline{3}
+        scope: S6
   - latex: '\lvert . \rvert'
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus

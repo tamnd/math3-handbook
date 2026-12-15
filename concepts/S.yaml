@@ -1257,6 +1257,31 @@
   home: S6/08-metric-system/01-metric-tens
   prerequisites: [unit, measure, place-value, decimal]
 
+# Chapter 7
+- id: terminating-decimal
+  term:
+    en: terminating decimal
+    vi: số thập phân hữu hạn
+    zh-CN: 有限小数
+    ja: 有限小数
+  reading:
+    ja: ゆうげんしょうすう
+  forms:
+    en: [terminating decimals, decimal that ends]
+  home: S6/07-repeating-decimals/01-rep-decimals-that-end
+  prerequisites: [decimal, fraction, equivalent-fractions]
+- id: repeating-decimal
+  term:
+    en: repeating decimal
+    vi: số thập phân vô hạn tuần hoàn
+    zh-CN: 循环小数
+    ja: 循環小数
+  reading:
+    ja: じゅんかんしょうすう
+  forms:
+    en: [repeating decimals, recurring decimal, recurring decimals]
+  home: S6/07-repeating-decimals/02-rep-one-third
+  prerequisites: [decimal, fraction, terminating-decimal]
 # S9 Ratio and Rate
 # Chapter 1
 - id: ratio
