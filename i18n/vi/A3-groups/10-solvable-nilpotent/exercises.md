@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A3-groups/10-solvable-nilpotent/exercises.md
-source_hash: "0959bc5b"
+source_hash: "0d13e354"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Dùng gói `solvable` của @alg:solv-derived-series.
 ::: exercise exr:solv-series-proof {level=3}
 Bài tập này chứng minh phần 1 và phần 2 của @thm:solv-closure với một dãy bất kỳ thay cho dãy dẫn xuất. Cho $G = G_0 \supseteq \dots \supseteq G_n = \{e\}$ là một dãy á chuẩn tắc với các nhân tử abel.
 
-1. Cho $H$ là một nhóm con của $G$. Chứng minh rằng $H \cap G_{i+1}$ chuẩn tắc trong $H \cap G_i$, và $(H \cap G_i)/(H \cap G_{i+1})$ đẳng cấu với một nhóm con của $G_i/G_{i+1}$. Dùng định lý đẳng cấu thứ hai (@thm:hom-second-isomorphism).
+1. Cho $H$ là một nhóm con của $G$. Chứng minh rằng $H \cap G_{i+1}$ chuẩn tắc trong $H \cap G_i$, và $(H \cap G_i)/(H \cap G_{i+1})$ đẳng cấu với một nhóm con của $G_i/G_{i+1}$. Dùng định lý đẳng cấu thứ nhất (@thm:hom-first-isomorphism).
 2. Cho $N$ là một nhóm con chuẩn tắc của $G$. Chứng minh rằng các ảnh $G_i N / N$ tạo thành một dãy á chuẩn tắc của $G/N$ mà các nhân tử là nhóm thương của các $G_i/G_{i+1}$.
 :::
 

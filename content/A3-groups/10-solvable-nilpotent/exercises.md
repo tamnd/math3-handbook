@@ -75,7 +75,7 @@ Use the package `solvable` of @alg:solv-derived-series.
 ::: exercise exr:solv-series-proof {level=3}
 This exercise proves parts 1 and 2 of @thm:solv-closure with any series instead of the derived series. Let $G = G_0 \supseteq \dots \supseteq G_n = \{e\}$ be a subnormal series with abelian factors.
 
-1. Let $H$ be a subgroup of $G$. Show that $H \cap G_{i+1}$ is normal in $H \cap G_i$, and that $(H \cap G_i)/(H \cap G_{i+1})$ is isomorphic to a subgroup of $G_i/G_{i+1}$. Use the second isomorphism theorem (@thm:hom-second-isomorphism).
+1. Let $H$ be a subgroup of $G$. Show that $H \cap G_{i+1}$ is normal in $H \cap G_i$, and that $(H \cap G_i)/(H \cap G_{i+1})$ is isomorphic to a subgroup of $G_i/G_{i+1}$. Use the first isomorphism theorem (@thm:hom-first-isomorphism).
 2. Let $N$ be a normal subgroup of $G$. Show that the images $G_i N / N$ form a subnormal series of $G/N$ whose factors are quotients of the $G_i/G_{i+1}$.
 :::
 
