@@ -12,7 +12,7 @@ Cuốn sách này dành cho học sinh lớp 8, khoảng 13 hoặc 14 tuổi, v�
 
 Cuốn sách xây dựng khái niệm hàm số như sự phụ thuộc của một đại lượng vào một đại lượng khác. Tiền taxi phụ thuộc vào quãng đường, chiều cao của một cây nến phụ thuộc vào thời gian, và giá của một gói cước điện thoại phụ thuộc vào số giờ gọi. Chương 1 cho thấy mỗi quy tắc theo ba cách: bằng lời hoặc bằng công thức, bằng một bảng và bằng một đồ thị. Định nghĩa đầy đủ của hàm số, với tập xác định và tập giá trị, để dành cho S17. Ở đây đầu vào và đầu ra là các số, và các ví dụ chính là các quy tắc bậc nhất, trong đó các bước bằng nhau của đầu vào cho các bước bằng nhau của đầu ra.
 
-Hệ số góc là một tốc độ không đổi. Chương 2 định nghĩa hệ số góc của một đường thẳng là độ lên chia cho độ sang giữa hai điểm của nó, rồi chứng minh rằng mọi cặp điểm đều cho cùng một số. Phép chứng minh dùng các tam giác đồng dạng của S12. Đây là phép chứng minh trung tâm của cuốn sách, và mọi phần sau đều dựa vào nó. Nó giải thích vì sao phương trình $y = mx + b$ mô tả cả một đường thẳng (Chương 3), và vì sao đường thẳng đi qua hai điểm dễ tìm (Chương 4). Chương 5 so sánh các hệ số góc: hệ số góc bằng nhau cho các đường thẳng song song, và các hệ số góc có tích bằng $-1$ cho các đường thẳng vuông góc. Điều thứ hai cần quay một tam giác vuông một góc vuông, và cuốn sách chứng minh nó bằng các tam giác bằng nhau.
+Hệ số góc là một tốc độ không đổi. Chương 2 định nghĩa hệ số góc của một đường thẳng là độ dời dọc chia cho độ dời ngang giữa hai điểm của nó, rồi chứng minh rằng mọi cặp điểm đều cho cùng một số. Phép chứng minh dùng các tam giác đồng dạng của S12. Đây là phép chứng minh trung tâm của cuốn sách, và mọi phần sau đều dựa vào nó. Nó giải thích vì sao phương trình $y = mx + b$ mô tả cả một đường thẳng (Chương 3), và vì sao đường thẳng đi qua hai điểm dễ tìm (Chương 4). Chương 5 so sánh các hệ số góc: hệ số góc bằng nhau cho các đường thẳng song song, và các hệ số góc có tích bằng $-1$ cho các đường thẳng vuông góc. Điều thứ hai cần quay một tam giác vuông một góc vuông, và cuốn sách chứng minh nó bằng các tam giác bằng nhau.
 
 Các chương 6 đến 8 nói về hệ hai phương trình bậc nhất hai ẩn. Chương 6 đọc một hệ như hai đường thẳng, và đọc nghiệm của hệ như điểm mà hai đường thẳng gặp nhau. Chương này cũng cho thấy hai trường hợp đặc biệt: hai đường thẳng song song không có điểm chung nào, và một đường thẳng được vẽ hai lần, có mọi điểm là điểm chung. Chương 7 và Chương 8 đưa ra hai phương pháp đại số, phương pháp thế và phương pháp cộng đại số. Mỗi bước của mỗi phương pháp cho một hệ tương đương, nên các phương pháp tìm ra mọi nghiệm và không gì khác. Người học gặp lại ba trường hợp đó trong đại số: một câu sai như $0 = 5$ nghĩa là hệ vô nghiệm, và một câu đúng như $0 = 0$ nghĩa là hệ có vô số nghiệm.
 
@@ -20,9 +20,9 @@ Các chương 9 đến 11 ứng dụng các đường thẳng. Chương 9 vẽ b
 
 ## Bốn khó khăn thường gặp
 
-### Đổi chỗ độ lên và độ sang
+### Đổi chỗ độ dời dọc và độ dời ngang
 
-Nhiều người học chia độ sang cho độ lên, hoặc trừ các tọa độ theo thứ tự khác nhau ở tử và ở mẫu. Chương 2 yêu cầu các em vẽ tam giác hệ số góc và ghi tên hai cạnh góc vuông trước khi chia. Hãy hỏi “Mỗi bước sang ngang thì lên bao nhiêu?”.
+Nhiều người học chia độ dời ngang cho độ dời dọc, hoặc trừ các tọa độ theo thứ tự khác nhau ở tử và ở mẫu. Chương 2 yêu cầu các em vẽ tam giác hệ số góc và ghi tên hai cạnh góc vuông trước khi chia. Hãy hỏi “Mỗi bước sang ngang thì lên bao nhiêu?”.
 
 ### Nhầm lẫn hai giao điểm với hai trục
 
