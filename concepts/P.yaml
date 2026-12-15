@@ -246,6 +246,7 @@
 - id: bernoulli-distribution
   term:
     en: Bernoulli distribution
+    vi: phân phối Bernoulli
   forms:
     en: [Bernoulli distributions, Bernoulli law]
   home: P1/05-discrete-distributions/01-dl-binomial
@@ -253,6 +254,7 @@
 - id: binomial-distribution
   term:
     en: binomial distribution
+    vi: phân phối nhị thức
   forms:
     en: [binomial distributions, binomial law]
   home: P1/05-discrete-distributions/01-dl-binomial
@@ -260,6 +262,7 @@
 - id: geometric-distribution
   term:
     en: geometric distribution
+    vi: phân phối hình học
   forms:
     en: [geometric distributions, geometric law]
   home: P1/05-discrete-distributions/02-dl-geometric
@@ -267,6 +270,7 @@
 - id: negative-binomial-distribution
   term:
     en: negative binomial distribution
+    vi: phân phối nhị thức âm
   forms:
     en: [negative binomial distributions, negative binomial law]
   home: P1/05-discrete-distributions/02-dl-geometric
@@ -274,6 +278,7 @@
 - id: memoryless
   term:
     en: memoryless
+    vi: không nhớ
   forms:
     en: [memoryless property, lack of memory]
   home: P1/05-discrete-distributions/02-dl-geometric
@@ -281,6 +286,7 @@
 - id: hypergeometric-distribution
   term:
     en: hypergeometric distribution
+    vi: phân phối siêu bội
   forms:
     en: [hypergeometric distributions, hypergeometric law]
   home: P1/05-discrete-distributions/03-dl-hypergeometric
@@ -288,6 +294,7 @@
 - id: poisson-distribution
   term:
     en: Poisson distribution
+    vi: phân phối Poisson
   forms:
     en: [Poisson distributions, Poisson law]
   home: P1/05-discrete-distributions/04-dl-poisson
@@ -297,6 +304,7 @@
 - id: uniform-distribution
   term:
     en: uniform distribution
+    vi: phân phối đều
   forms:
     en: [uniform distributions, uniform law]
   home: P1/06-continuous-distributions/01-cl-uniform
@@ -304,6 +312,7 @@
 - id: exponential-distribution
   term:
     en: exponential distribution
+    vi: phân phối mũ
   forms:
     en: [exponential distributions, exponential law]
   home: P1/06-continuous-distributions/02-cl-exponential
@@ -311,6 +320,7 @@
 - id: normal-distribution
   term:
     en: normal distribution
+    vi: phân phối chuẩn
   forms:
     en: [normal distributions, normal law, Gaussian distribution]
   home: P1/06-continuous-distributions/03-cl-normal
@@ -318,6 +328,7 @@
 - id: standard-normal-distribution
   term:
     en: standard normal distribution
+    vi: phân phối chuẩn tắc
   forms:
     en: [standard normal, standard normal law]
   home: P1/06-continuous-distributions/03-cl-normal
@@ -325,6 +336,7 @@
 - id: gamma-distribution
   term:
     en: gamma distribution
+    vi: phân phối gamma
   forms:
     en: [gamma distributions, gamma law]
   home: P1/06-continuous-distributions/04-cl-gamma-beta
@@ -332,6 +344,7 @@
 - id: beta-distribution
   term:
     en: beta distribution
+    vi: phân phối beta
   forms:
     en: [beta distributions, beta law]
   home: P1/06-continuous-distributions/04-cl-gamma-beta
@@ -339,6 +352,7 @@
 - id: chi-squared-distribution
   term:
     en: chi-squared distribution
+    vi: phân phối khi bình phương
   forms:
     en: [chi-squared distributions, chi-squared law]
   home: P1/06-continuous-distributions/05-cl-normal-functions
@@ -346,6 +360,7 @@
 - id: cauchy-distribution
   term:
     en: Cauchy distribution
+    vi: phân phối Cauchy
   forms:
     en: [Cauchy distributions, Cauchy law]
   home: P1/06-continuous-distributions/05-cl-normal-functions
@@ -355,6 +370,7 @@
 - id: random-vector
   term:
     en: random vector
+    vi: vectơ ngẫu nhiên
   forms:
     en: [random vectors]
   home: P1/07-joint-distributions/01-jd-random-vectors
@@ -362,6 +378,7 @@
 - id: joint-distribution-function
   term:
     en: joint distribution function
+    vi: hàm phân phối đồng thời
   forms:
     en: [joint distribution functions]
   home: P1/07-joint-distributions/01-jd-random-vectors
@@ -369,6 +386,7 @@
 - id: joint-probability-mass-function
   term:
     en: joint probability mass function
+    vi: hàm khối xác suất đồng thời
   forms:
     en: [joint probability mass functions, joint pmf]
   home: P1/07-joint-distributions/02-jd-joint-densities
@@ -376,6 +394,7 @@
 - id: joint-density
   term:
     en: joint density
+    vi: mật độ đồng thời
   forms:
     en: [joint densities]
   home: P1/07-joint-distributions/02-jd-joint-densities
@@ -383,6 +402,7 @@
 - id: marginal-distribution
   term:
     en: marginal distribution
+    vi: phân phối biên
   forms:
     en: [marginal distributions, marginal, marginals]
   home: P1/07-joint-distributions/02-jd-joint-densities
@@ -390,6 +410,7 @@
 - id: independent-random-variables
   term:
     en: independent random variables
+    vi: các biến ngẫu nhiên độc lập
   forms:
     en: [independent random variable]
   home: P1/07-joint-distributions/03-jd-independence
@@ -397,6 +418,7 @@
 - id: convolution
   term:
     en: convolution
+    vi: tích chập
   forms:
     en: [convolutions]
   home: P1/07-joint-distributions/04-jd-sums
@@ -404,6 +426,7 @@
 - id: covariance
   term:
     en: covariance
+    vi: hiệp phương sai
   forms:
     en: [covariances]
   home: P1/07-joint-distributions/05-jd-covariance
@@ -411,6 +434,7 @@
 - id: correlation
   term:
     en: correlation
+    vi: hệ số tương quan
   forms:
     en: [correlation coefficient, correlations]
   home: P1/07-joint-distributions/05-jd-covariance
@@ -418,11 +442,13 @@
 - id: uncorrelated
   term:
     en: uncorrelated
+    vi: không tương quan
   home: P1/07-joint-distributions/05-jd-covariance
   prerequisites: [covariance]
 - id: bivariate-normal-distribution
   term:
     en: bivariate normal distribution
+    vi: phân phối chuẩn hai chiều
   forms:
     en: [bivariate normal distributions, bivariate normal law]
   home: P1/07-joint-distributions/07-jd-bivariate-normal
@@ -432,6 +458,7 @@
 - id: conditional-probability-mass-function
   term:
     en: conditional probability mass function
+    vi: hàm khối xác suất có điều kiện
   forms:
     en: [conditional probability mass functions, conditional pmf]
   home: P1/08-conditional-expectation/01-ce-discrete
@@ -439,6 +466,7 @@
 - id: conditional-density
   term:
     en: conditional density
+    vi: mật độ có điều kiện
   forms:
     en: [conditional densities]
   home: P1/08-conditional-expectation/02-ce-densities
@@ -446,6 +474,7 @@
 - id: conditional-expectation
   term:
     en: conditional expectation
+    vi: kỳ vọng có điều kiện
   forms:
     en: [conditional expectations]
   home: P1/08-conditional-expectation/03-ce-tower
@@ -453,6 +482,7 @@
 - id: conditional-variance
   term:
     en: conditional variance
+    vi: phương sai có điều kiện
   forms:
     en: [conditional variances]
   home: P1/08-conditional-expectation/04-ce-variance
@@ -462,6 +492,7 @@
 - id: probability-generating-function
   term:
     en: probability generating function
+    vi: hàm sinh xác suất
   forms:
     en: [probability generating functions, pgf]
   home: P1/09-generating-functions/01-gf-pgf
@@ -469,6 +500,7 @@
 - id: branching-process
   term:
     en: branching process
+    vi: quá trình phân nhánh
   forms:
     en: [branching processes, Galton-Watson process]
   home: P1/09-generating-functions/03-gf-branching
@@ -476,6 +508,7 @@
 - id: extinction-probability
   term:
     en: extinction probability
+    vi: xác suất tuyệt chủng
   forms:
     en: [probability of extinction]
   home: P1/09-generating-functions/03-gf-branching
@@ -483,6 +516,7 @@
 - id: moment-generating-function
   term:
     en: moment generating function
+    vi: hàm sinh mômen
   forms:
     en: [moment generating functions, mgf]
   home: P1/09-generating-functions/04-gf-mgf
