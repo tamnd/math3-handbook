@@ -14,7 +14,7 @@ Albert Girard gave the general rule in 1629, in a short book with the title Inve
 
 @exr:vieta-cubic shows the formulas for an equation of degree 3. For degree $n$, the coefficients are, up to sign, the sums of the products of the roots taken one, two, up to $n$ at a time. S23 adds the complex numbers. With them every quadratic equation has two roots, also when $D < 0$, and Vieta's formulas hold without the condition $D \ge 0$. Higher algebra proves that every symmetric polynomial in the roots is a polynomial in the coefficients.
 
-Chapter 12 uses @prop:vieta-converse to solve systems such as $x + y = 5$, $xy = 6$, and it uses the double root to find tangent lines.
+Chapter 12 uses @prop:vieta-converse to solve systems such as $x + y = 5$, $xy = 6$ (@sec:sys-symmetric), and it uses the double root to find tangent lines (@sec:sys-tangent).
 
 ## Other books
 

@@ -46,3 +46,7 @@ When you solve an exercise, write your reasons too. An answer with its reasons t
 ## Before you start
 
 Do the test "Are you ready?" on the next pages. It tells you which parts of the earlier books to look at again.
+
+## At the end of the book
+
+At the end of the book there is @sec:s15-milestone-check, of the same size as the test "Are you ready?". Its answers are in @sec:s15-answers. If you pass the milestone check, you are ready for S16 Euclidean Geometry and S17 Functions and Graphs.

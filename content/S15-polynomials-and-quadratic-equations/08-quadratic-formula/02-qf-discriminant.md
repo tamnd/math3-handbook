@@ -71,7 +71,7 @@ If $ax^2 + bx + c = a(x - r)^2$ with $a \ne 0$, then $r$ is a **double root** of
 
 So a quadratic equation has a double root exactly when its discriminant is 0. For example, $4x^2 - 12x + 9 = (2x - 3)^2 = 4\left(x - \frac{3}{2}\right)^2$ has the double root $\frac{3}{2}$, and $D = 144 - 144 = 0$.
 
-Why "double"? Change the constant term a little. The equation $x^2 - 6x + 9 = 0$ has the double root 3. The equation $x^2 - 6x + 8.99 = 0$ has the two roots $3 \pm 0.1$, that is, 2.9 and 3.1. As the constant term grows to 9, the two roots move together and meet at 3. In a sense the double root is two roots in one place. Chapter 11 counts a double root twice, and Chapter 12 uses double roots to find tangent lines.
+Why "double"? Change the constant term a little. The equation $x^2 - 6x + 9 = 0$ has the double root 3. The equation $x^2 - 6x + 8.99 = 0$ has the two roots $3 \pm 0.1$, that is, 2.9 and 3.1. As the constant term grows to 9, the two roots move together and meet at 3. In a sense the double root is two roots in one place. Chapter 11 counts a double root twice, and Chapter 12 uses double roots to find tangent lines (@def:sys-tangent).
 
 ## Symmetry of the two roots
 

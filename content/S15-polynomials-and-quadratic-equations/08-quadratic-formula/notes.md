@@ -14,7 +14,7 @@ Thomas Harriot, in England around 1600, used a simplified notation for algebra. 
 
 ## Where it goes
 
-Chapter 9 draws the graph of $y = ax^2 + bx + c$. The roots are the points where the graph meets the $x$-axis, and the three cases of the discriminant are the three pictures of @fig:qf-three-cases. Chapter 10 uses the formula in problems of motion and area. Chapter 11 finds the sum $-\frac{b}{a}$ and the product $\frac{c}{a}$ of the two roots straight from the formula, and Chapter 12 uses the discriminant to decide whether a line meets a curve.
+Chapter 9 draws the graph of $y = ax^2 + bx + c$. The roots are the points where the graph meets the $x$-axis, and the three cases of the discriminant are the three pictures of @fig:qf-three-cases. Chapter 10 uses the formula in problems of motion and area. Chapter 11 finds the sum $-\frac{b}{a}$ and the product $\frac{c}{a}$ of the two roots straight from the formula, and Chapter 12 uses the discriminant to decide whether a line meets a curve (@thm:sys-line-parabola).
 
 When $D < 0$ there is no real root. Volume S23 adds a new number $i$ with $i^2 = -1$. With it, $\sqrt{D}$ makes sense for every $D$, and every quadratic equation has roots. The formula of this chapter then works with no change.
 

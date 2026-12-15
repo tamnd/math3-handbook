@@ -10,7 +10,7 @@ Galileo Galilei described the path of a thrown body in his last book, the Two Ne
 
 ## Where it goes
 
-The vertex is the highest or lowest point of the graph. Chapter 10 uses it to find the largest and the smallest value of a quadratic function, in problems of area, profit and motion. Chapter 11 finds the sum and the product of the roots, and the axis $x = -\frac{b}{2a}$ is the mean of the two roots. Chapter 12 cuts a parabola with a line. A line that meets the parabola in one point only, and does not cross it, is a tangent.
+The vertex is the highest or lowest point of the graph. Chapter 10 uses it to find the largest and the smallest value of a quadratic function, in problems of area, profit and motion. Chapter 11 finds the sum and the product of the roots, and the axis $x = -\frac{b}{2a}$ is the mean of the two roots. Chapter 12 cuts a parabola with a line (@thm:sys-line-parabola) and finds its tangents (@prop:sys-tangent-general). A line that meets the parabola in one point only, and does not cross it, is a tangent.
 
 @exr:par-focus describes the parabola with a point and a line, the focus and the directrix. Light that comes in parallel to the axis is reflected by a parabolic mirror to the focus. Dish antennas and solar cookers use this property. Later volumes study the parabola, the ellipse and the hyperbola together, with their foci.
 
