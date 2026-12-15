@@ -17,7 +17,7 @@ A group $G$ is the **internal direct product** of two subgroups $H$ and $K$ when
 
 The direct product $G \times H$ of @def:sdp-direct-product is the internal direct product of its subgroups $G \times \{e\}$ and $\{e\} \times H$. Both are normal, as we saw in @sec:sdp-external, they meet only in $(e, e)$, and $(g, e)(e, h) = (g, h)$. The theorem below gives the converse.
 
-::: lemma lem:sdp-commute (Normal subgroups that meet trivially)
+::: lemma lem:sdp-commute (Normal subgroups that meet only in the identity)
 Let $H$ and $K$ be normal subgroups of $G$ with $H \cap K = \{e\}$. Then $hk = kh$ for all $h \in H$ and $k \in K$.
 :::
 
