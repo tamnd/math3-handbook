@@ -1,0 +1,9 @@
+title: "Phép chia nhiều chữ số"
+budget: 20
+concepts: [dividend, divisor, quotient, long-division]
+figures: [s4-ldiv-opening, s4-ldiv-share, s4-ldiv-168, s4-ldiv-layout, s4-ldiv-cycle, s4-ldiv-steps, s4-ldiv-zeros, s4-ldiv-ben-zero, s4-ldiv-check-bar, s4-ldiv-936x12, s4-ldiv-tries, s4-ldiv-9072, s4-ldiv-buses, s4-ldiv-game, s4-ldiv-practice]
+sources: [ma1999, wu2011, vandewalle2019, smith1925]
+source: content/S4-big-numbers/06-long-division/chapter.yaml
+source_hash: "5d788a03"
+translator: agent
+reviewed_by: ""
