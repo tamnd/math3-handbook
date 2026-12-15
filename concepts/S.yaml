@@ -3504,6 +3504,55 @@
 
 # S13 Data and Chance
 # S13 Chapter 1
+- id: statistical-question
+  term:
+    en: statistical question
+    vi: câu hỏi thống kê
+  forms:
+    en: [statistical questions]
+  home: S13/01-asking-questions/01-ask-questions
+  prerequisites: [bar-graph]
+
+- id: categorical-data
+  term:
+    en: categorical data
+    vi: dữ liệu định tính
+  home: S13/01-asking-questions/02-ask-kinds
+  prerequisites: [statistical-question]
+
+- id: numerical-data
+  term:
+    en: numerical data
+    vi: dữ liệu định lượng
+  home: S13/01-asking-questions/02-ask-kinds
+  prerequisites: [statistical-question]
+
+- id: frequency
+  term:
+    en: frequency
+    vi: tần số
+  forms:
+    en: [frequencies]
+  home: S13/01-asking-questions/03-ask-frequency
+  prerequisites: [tally-chart]
+
+- id: frequency-table
+  term:
+    en: frequency table
+    vi: bảng tần số
+  forms:
+    en: [frequency tables]
+  home: S13/01-asking-questions/03-ask-frequency
+  prerequisites: [frequency]
+
+- id: survey
+  term:
+    en: survey
+    vi: cuộc khảo sát
+  forms:
+    en: [surveys]
+  home: S13/01-asking-questions/04-ask-plan
+  prerequisites: [statistical-question]
 
 # S13 Chapter 2
 
