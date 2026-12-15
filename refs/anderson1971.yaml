@@ -1,0 +1,12 @@
+key: anderson1971
+type: article
+authors: [Ian Anderson]
+title: Perfect matchings of a graph
+journal: Journal of Combinatorial Theory, Series B
+volume: 10
+number: 2
+year: 1971
+pages: 183-186
+doi: 10.1016/0095-8956(71)90041-4
+open: false
+note: Gives a short proof of Tutte's theorem from Hall's theorem, by matching the components left by a largest barrier to the barrier.

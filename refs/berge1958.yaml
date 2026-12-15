@@ -1,0 +1,10 @@
+key: berge1958
+type: article
+authors: [Claude Berge]
+title: Sur le couplage maximum d'un graphe
+journal: Comptes Rendus Hebdomadaires des Séances de l'Académie des Sciences
+volume: 247
+year: 1958
+pages: 258-259
+open: false
+note: States the formula for the size of a maximum matching in terms of the odd components left by a set of vertices, the Tutte-Berge formula.

@@ -127,3 +127,57 @@ G1_EDGES = [e for b in G1_BLOCKS for e in b]
 G1_POS = {0: (-0.9, 1.0), 1: (-0.9, -0.2), 2: (0.0, 0.4), 3: (0.8, 1.1), 4: (1.6, 0.4), 5: (0.8, -0.3),
           6: (2.5, 0.4), 7: (3.1, 1.0), 8: (3.7, 0.4), 9: (3.1, -0.2), 10: (1.2, -0.95), 11: (2.0, -0.95)}
 __all__ += ["G1_NAMES", "G1_BLOCKS", "G1_EDGES", "G1_POS"]
+
+
+# Matchings by brute force, for the figures of Chapter 2. A matching is a set of edges, each a pair (u, v).
+def nu(adj, vs=None):
+    """The largest size of a matching of the graph adj inside the vertex set vs (all vertices by default)."""
+    vs = frozenset(adj if vs is None else vs)
+    memo = {}
+
+    def best(left):
+        if not left:
+            return 0
+        if left in memo:
+            return memo[left]
+        v = min(left, key=str)
+        out = best(left - {v})
+        for w in adj[v]:
+            if w in left and w != v:
+                out = max(out, 1 + best(left - {v, w}))
+        memo[left] = out
+        return out
+
+    return best(vs)
+
+
+def is_matching(adj, m):
+    ends = [x for e in m for x in e]
+    return len(ends) == len(set(ends)) and all(v in adj[u] for u, v in m)
+
+
+def odd_count(adj, S):
+    """odd(G - S): the number of components of G - S with an odd number of vertices."""
+    return sum(len(cpt) % 2 for cpt in components(adj, S))
+
+
+def deficiency(adj):
+    """The largest value of odd(G - S) - |S| over all sets S, by trying every set."""
+    vs = sorted(adj, key=str)
+    return max(odd_count(adj, S) - len(S) for k in range(len(vs) + 1) for S in combinations(vs, k))
+
+
+def gallai_edmonds(adj):
+    """The sets D, A and C by their definitions: D is the set of the vertices that some maximum matching misses."""
+    full = nu(adj)
+    D = {v for v in adj if nu(adj, set(adj) - {v}) == full}
+    A = {v for v in adj if v not in D and any(w in D for w in adj[v])}
+    return D, A, set(adj) - D - A
+
+
+def factor_critical(adj, vs=None):
+    vs = set(adj if vs is None else vs)
+    return all(2 * nu(adj, vs - {v}) == len(vs) - 1 for v in vs)
+
+
+__all__ += ["deficiency", "factor_critical", "gallai_edmonds", "is_matching", "nu", "odd_count"]

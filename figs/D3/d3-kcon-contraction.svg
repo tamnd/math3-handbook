@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.38pt" height="95.68pt" viewBox="0 0 370.38 95.68">
 <!-- figure d3-kcon-contraction from figs/D3/d3-kcon-contraction.py, function contraction; fig:kcon-contraction -->
-<metadata id="m3-figure">{"name": "d3-kcon-contraction", "source": "figs/D3/d3-kcon-contraction.py", "function": "contraction", "labels": ["fig:kcon-contraction"], "sha256": "379da7277846a1944ccef4a7d15b1130ce56ee675e4f351f31786fc4072264ee", "alt": "Three drawings. Left: a triangle a, b, c with a smaller triangle a', b', c' inside, joined by the lines aa', bb' and cc'; the line aa' is colored and ab is dashed. Middle: the result of shrinking aa' to a dot w, a four-sided rim b, c, c', b' with w joined to all four. Right: the result of shrinking ab to a dot w, where c has only two lines, to w and to c', and is drawn hollow."}</metadata>
+<metadata id="m3-figure">{"name": "d3-kcon-contraction", "source": "figs/D3/d3-kcon-contraction.py", "function": "contraction", "labels": ["fig:kcon-contraction"], "sha256": "38b137cfa9c6267d2df4784d017c2fd8e701136d83f9a8f017c6604cb896e951", "alt": "Three drawings. Left: a triangle a, b, c with a smaller triangle a', b', c' inside, joined by the lines aa', bb' and cc'; the line aa' is colored and ab is dashed. Middle: the result of shrinking aa' to a dot w, a four-sided rim b, c, c', b' with w joined to all four. Right: the result of shrinking ab to a dot w, where c has only two lines, to w and to c', and is drawn hollow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

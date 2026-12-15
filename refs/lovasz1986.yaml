@@ -1,0 +1,10 @@
+key: lovasz1986
+type: book
+authors: [László Lovász, Michael D. Plummer]
+title: Matching Theory
+publisher: North-Holland
+series: Annals of Discrete Mathematics 29
+year: 1986
+isbn: 0-444-87916-1
+open: false
+note: The standard book on matchings. It treats Tutte's theorem, factor-critical graphs, the Gallai-Edmonds decomposition and the blossom algorithm in depth, with their history.

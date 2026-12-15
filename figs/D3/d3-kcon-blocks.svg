@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="167.56pt" height="97.61pt" viewBox="0 0 167.56 97.61">
 <!-- figure d3-kcon-blocks from figs/D3/d3-kcon-blocks.py, function blocks; fig:kcon-blocks -->
-<metadata id="m3-figure">{"name": "d3-kcon-blocks", "source": "figs/D3/d3-kcon-blocks.py", "function": "blocks", "labels": ["fig:kcon-blocks"], "sha256": "baeac74703f9930476a13ccc878a48ad119e30f22a40ba49593fd7bb5bd9c7ca", "alt": "Twelve dots a to l. Lines in five colors: a triangle a, b, c; a four-sided shape c, d, e, f with the diagonal ce; a single line from e to g; a four-sided shape g, h, i, j; and a triangle e, k, l below e. The dots c, e and g, where two colors meet, are hollow and larger."}</metadata>
+<metadata id="m3-figure">{"name": "d3-kcon-blocks", "source": "figs/D3/d3-kcon-blocks.py", "function": "blocks", "labels": ["fig:kcon-blocks"], "sha256": "66e1a722db618e8b9c1e49f739f28d4ce0aa08e20263979ece9bac17da6d0030", "alt": "Twelve dots a to l. Lines in five colors: a triangle a, b, c; a four-sided shape c, d, e, f with the diagonal ce; a single line from e to g; a four-sided shape g, h, i, j; and a triangle e, k, l below e. The dots c, e and g, where two colors meet, are hollow and larger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

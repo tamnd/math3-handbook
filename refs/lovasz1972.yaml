@@ -1,0 +1,10 @@
+key: lovasz1972
+type: article
+authors: [László Lovász]
+title: A note on factor-critical graphs
+journal: Studia Scientiarum Mathematicarum Hungarica
+volume: 7
+year: 1972
+pages: 279-280
+open: false
+note: Proves that a graph is factor-critical exactly when it has an ear decomposition in which every ear has an odd number of edges.

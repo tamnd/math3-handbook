@@ -116,9 +116,9 @@ In `Kappa`, the variable `best` never falls below $k$. Change the outer loop to 
 :::
 
 ::: solution exr:kcon-konig-menger
-In a bipartite graph with the sides $A$ and $B$, the $A$-$B$ paths are the edges. Disjoint $A$-$B$ paths form a matching, and a set that separates $A$ from $B$ is a vertex cover. So the first part of @thm:kcon-menger is König's theorem.
+In a bipartite graph with the sides $A$ and $B$, the $A$-$B$ paths are the edges. Disjoint $A$-$B$ paths form a matching, and a set that separates $A$ from $B$ is a vertex cover. So the first part of @thm:kcon-menger is Kőnig's theorem.
 
-For Hall's theorem, let $C$ be a vertex cover and $S = A \setminus C$. Then $N(S) \subseteq C \cap B$, so $\lvert C \rvert \ge \lvert A \rvert - \lvert S \rvert + \lvert N(S) \rvert \ge \lvert A \rvert$ under Hall's condition. König's theorem gives a matching with $\lvert A \rvert$ edges.
+For Hall's theorem, let $C$ be a vertex cover and $S = A \setminus C$. Then $N(S) \subseteq C \cap B$, so $\lvert C \rvert \ge \lvert A \rvert - \lvert S \rvert + \lvert N(S) \rvert \ge \lvert A \rvert$ under Hall's condition. Kőnig's theorem gives a matching with $\lvert A \rvert$ edges.
 :::
 
 ::: solution exr:kcon-goring-directed

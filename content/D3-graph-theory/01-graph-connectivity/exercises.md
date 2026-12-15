@@ -69,7 +69,7 @@ Let $v_1, \dots, v_n$ be the vertices of a graph $G$ that is not complete, with 
 :::
 
 ::: exercise exr:kcon-konig-menger {level=3}
-Derive König's theorem (@thm:konig) from the first part of @thm:kcon-menger, and Hall's theorem (@thm:hall) from König's theorem.
+Derive Kőnig's theorem (@thm:konig) from the first part of @thm:kcon-menger, and Hall's theorem (@thm:hall) from Kőnig's theorem.
 :::
 
 ::: exercise exr:kcon-goring-directed {level=4}

@@ -1,0 +1,10 @@
+key: micali1980
+type: inproceedings
+authors: [Silvio Micali, Vijay V. Vazirani]
+title: "An O(√|V|·|E|) algorithm for finding maximum matching in general graphs"
+venue: 21st Annual Symposium on Foundations of Computer Science
+pages: 17-27
+year: 1980
+doi: 10.1109/SFCS.1980.12
+open: false
+note: Finds a maximum matching of a general graph in time proportional to the square root of the number of vertices times the number of edges, by many shortest augmenting paths in one phase.

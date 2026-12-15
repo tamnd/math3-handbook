@@ -2288,3 +2288,12 @@ symbols:
     meaning: the q-multinomial coefficient
     concept: q-multinomial
     volume: D2
+  # D3 Graph Theory, Chapter 2
+  - latex: '\operatorname{def}(.)'
+    meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
+    concept: deficiency-of-graph
+    volume: D3
+  - latex: "\\beta'(.)"
+    meaning: the edge cover number of a graph G, the smallest size of an edge cover
+    concept: edge-cover
+    volume: D3

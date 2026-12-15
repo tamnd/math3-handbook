@@ -1474,3 +1474,102 @@
     vi: [các hệ số q-đa thức]
   home: D2/04-q-analogues/06-qan-chains
   prerequisites: [gaussian-binomial, multinomial-coefficient]
+- id: maximum-matching
+  term:
+    en: maximum matching
+    vi: cặp ghép cực đại
+  forms:
+    en: [maximum matchings]
+    vi: [các cặp ghép cực đại]
+  home: D3/02-general-matchings/01-gmat-odd-components
+  prerequisites: [matching]
+- id: matching-number
+  term:
+    en: matching number
+    vi: số cặp ghép
+  home: D3/02-general-matchings/01-gmat-odd-components
+  prerequisites: [maximum-matching]
+- id: odd-component
+  term:
+    en: odd component
+    vi: thành phần lẻ
+  forms:
+    en: [odd components]
+    vi: [các thành phần lẻ]
+  home: D3/02-general-matchings/01-gmat-odd-components
+  prerequisites: [connected-component]
+- id: deficiency-of-graph
+  term:
+    en: deficiency
+    vi: độ thiếu hụt
+  home: D3/02-general-matchings/01-gmat-odd-components
+  prerequisites: [odd-component]
+- id: tutte-berge-formula
+  term:
+    en: Tutte-Berge formula
+    vi: công thức Tutte-Berge
+  home: D3/02-general-matchings/03-gmat-tutte-berge
+  prerequisites: [deficiency-of-graph, matching-number]
+- id: barrier-of-graph
+  term:
+    en: barrier
+    vi: rào chắn
+  forms:
+    en: [barriers]
+    vi: [các rào chắn]
+  home: D3/02-general-matchings/03-gmat-tutte-berge
+  prerequisites: [deficiency-of-graph]
+- id: factor-critical-graph
+  term:
+    en: factor-critical
+    vi: tới hạn nhân tử
+  forms:
+    en: [factor-critical graph, factor-critical graphs]
+    vi: [đồ thị tới hạn nhân tử]
+  home: D3/02-general-matchings/04-gmat-factor-critical
+  prerequisites: [perfect-matching]
+- id: odd-ear-decomposition
+  term:
+    en: odd ear decomposition
+    vi: phân tích tai lẻ
+  forms:
+    en: [odd ear decompositions, odd ear, odd ears]
+    vi: [các phân tích tai lẻ, tai lẻ]
+  home: D3/02-general-matchings/04-gmat-factor-critical
+  prerequisites: [ear-decomposition, factor-critical-graph]
+- id: gallai-edmonds-decomposition
+  term:
+    en: Gallai-Edmonds decomposition
+    vi: phân tích Gallai-Edmonds
+  forms:
+    en: [Gallai-Edmonds sets]
+    vi: [các tập Gallai-Edmonds]
+  home: D3/02-general-matchings/05-gmat-gallai-edmonds
+  prerequisites: [maximum-matching, factor-critical-graph]
+- id: alternating-tree
+  term:
+    en: alternating tree
+    vi: cây xen kẽ
+  forms:
+    en: [alternating trees, alternating forest, alternating forests]
+    vi: [các cây xen kẽ, rừng xen kẽ]
+  home: D3/02-general-matchings/06-gmat-blossom
+  prerequisites: [tree, augmenting-path]
+- id: blossom
+  term:
+    en: blossom
+    vi: bông hoa
+  forms:
+    en: [blossoms]
+    vi: [các bông hoa]
+  home: D3/02-general-matchings/06-gmat-blossom
+  prerequisites: [alternating-tree, graph-cycle]
+- id: edge-cover
+  term:
+    en: edge cover
+    vi: phủ cạnh
+  forms:
+    en: [edge covers]
+    vi: [các phủ cạnh]
+  home: D3/02-general-matchings/07-gmat-gallai-identities
+  prerequisites: [matching]

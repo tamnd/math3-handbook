@@ -1,0 +1,10 @@
+key: gallai1959
+type: article
+authors: [Tibor Gallai]
+title: Über extreme Punkt- und Kantenmengen
+journal: Annales Universitatis Scientiarum Budapestinensis de Rolando Eötvös Nominatae, Sectio Mathematica
+volume: 2
+year: 1959
+pages: 133-138
+open: false
+note: Proves the identities that join the largest independent set, the smallest vertex cover, the largest matching and the smallest edge cover of a graph.

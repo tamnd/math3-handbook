@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="202.44pt" height="50.41pt" viewBox="0 0 202.44 50.41">
 <!-- figure d3-kcon-block-tree from figs/D3/d3-kcon-block-tree.py, function block_tree; fig:kcon-block-tree -->
-<metadata id="m3-figure">{"name": "d3-kcon-block-tree", "source": "figs/D3/d3-kcon-block-tree.py", "function": "block_tree", "labels": ["fig:kcon-block-tree"], "sha256": "142d2187d6c155341a99fec73ad2b5011b81c16e180dc8dcd6840eb743b2f55b", "alt": "A tree drawn left to right. Colored boxes B1 to B5 alternate with dots c, e and g: B1, c, B2, e, then e branches to B3 above and B5 below, and B3 leads to g and then to B4."}</metadata>
+<metadata id="m3-figure">{"name": "d3-kcon-block-tree", "source": "figs/D3/d3-kcon-block-tree.py", "function": "block_tree", "labels": ["fig:kcon-block-tree"], "sha256": "3276d999b48f80cd2e7101650128a972cfbda9b3e98c0a967d79cc7243b9beda", "alt": "A tree drawn left to right. Colored boxes B1 to B5 alternate with dots c, e and g: B1, c, B2, e, then e branches to B3 above and B5 below, and B3 leads to g and then to B4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,7 +2,7 @@
 title: Menger's theorem
 ---
 
-Many disjoint routes between two towns force a large set of towns that separates them. Menger's theorem gives the converse. It is the central theorem of this chapter, and König's and Hall's theorems of D1 are special cases of it.
+Many disjoint routes between two towns force a large set of towns that separates them. Menger's theorem gives the converse. It is the central theorem of this chapter, and Kőnig's and Hall's theorems of D1 are special cases of it.
 
 ## Disjoint paths
 

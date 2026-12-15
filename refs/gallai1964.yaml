@@ -1,0 +1,10 @@
+key: gallai1964
+type: article
+authors: [Tibor Gallai]
+title: Maximale Systeme unabhängiger Kanten
+journal: A Magyar Tudományos Akadémia Matematikai Kutató Intézetének Közleményei
+volume: 9
+year: 1964
+pages: 401-413
+open: false
+note: Describes the structure that all maximum matchings of a graph share, the decomposition that Edmonds found again by his algorithm.
