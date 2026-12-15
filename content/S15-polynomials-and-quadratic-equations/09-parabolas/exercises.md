@@ -36,8 +36,11 @@ Which of the six pictures of @fig:par-cases-up and @fig:par-cases-down is the gr
 Find the equation $y = a(x - h)^2 + k$ of the parabola.
 
 (a) The vertex is $(0, 0)$, and the parabola goes through $(2, 12)$.
+
 (b) The vertex is $(3, -1)$, and the parabola goes through $(5, 7)$.
+
 (c) The vertex is $(-2, 4)$, and the parabola goes through the origin.
+
 (d) The vertex is $(1, -9)$, and one $x$-intercept is $4$. What is the other $x$-intercept?
 :::
 
@@ -73,7 +76,9 @@ The graph of $y = x^2 + 2x$ is moved 3 to the right and 1 up. Find the equation 
 The arch of a bridge has the shape of a parabola. The arch is 40 m wide at the water and 10 m high in the middle. Put the origin at the left foot of the arch.
 
 (a) Find the equation of the arch.
+
 (b) How high is the arch 5 m from a foot?
+
 (c) A boat needs a height of 7.5 m. How wide is the part of the arch where it can pass?
 :::
 
@@ -85,6 +90,7 @@ A ball is thrown up from the height 2 m. Its height after $t$ seconds is $h = 2 
 Galileo explained the path of a body thrown horizontally. Its horizontal motion is uniform, and its vertical fall is the same as for a body that falls from rest. A ball rolls off a table 0.8 m high with the horizontal speed 2 m/s. After $t$ seconds it is $x = 2t$ metres from the table, and its height is $y = 0.8 - 5t^2$ metres.
 
 (a) Put $t = \frac{x}{2}$ into the second equation. Show that the path is part of a parabola, and find its vertex.
+
 (b) How far from the table does the ball hit the floor?
 :::
 
@@ -92,7 +98,9 @@ Galileo explained the path of a body thrown horizontally. Its horizontal motion 
 For each number $m$, let $P_m$ be the parabola $y = x^2 - 2mx + 2m$.
 
 (a) Find the vertex of $P_m$.
+
 (b) Show that all these vertices lie on one parabola, and find its equation.
+
 (c) Show that all the parabolas $P_m$ go through one common point.
 :::
 
@@ -112,6 +120,7 @@ The points $(-1, 4)$, $(3, 4)$ and $(2, 1)$ are on a parabola $y = ax^2 + bx + c
 Let $f(x) = ax^2 + bx + c$.
 
 (a) Suppose that $f(0)$, $f(1)$ and $f(2)$ are integers. Prove that $f(n)$ is an integer for every integer $n$. Use the form in the proof of @prop:par-three-points with $x_1 = 0$ and $x_2 = 1$.
+
 (b) Give an example where $f(n)$ is an integer for every integer $n$, but $a$ and $b$ are not integers.
 :::
 
@@ -119,7 +128,9 @@ Let $f(x) = ax^2 + bx + c$.
 Let $F$ be the point $\left(0, \frac14\right)$, and let $\ell$ be the line $y = -\frac14$.
 
 (a) Prove that each point $(x, x^2)$ of the parabola $y = x^2$ has the same distance from $F$ and from $\ell$.
+
 (b) Prove the converse: if a point $(x, y)$ has the same distance from $F$ and from $\ell$, then $y = x^2$.
+
 (c) For $a > 0$, find a point $F_a$ and a line $\ell_a$ with the same property for the parabola $y = ax^2$.
 
 The point $F$ is the focus of the parabola, and $\ell$ is its directrix.
