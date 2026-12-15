@@ -1,0 +1,12 @@
+key: gale1974
+type: article
+authors: [David Gale]
+title: A curious Nim-type game
+journal: The American Mathematical Monthly
+volume: "81"
+number: "8"
+year: 1974
+pages: 876-879
+doi: 10.1080/00029890.1974.11993683
+open: false
+note: The game on a rectangle of squares in which a move removes a square with all squares above it and to its right, and the player who takes the last square loses. The game was named Chomp later. Gale proves that the first player wins on every rectangle except a single square, without a winning move.

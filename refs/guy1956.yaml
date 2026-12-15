@@ -1,0 +1,12 @@
+key: guy1956
+type: article
+authors: [Richard K. Guy, Cedric A. B. Smith]
+title: The G-values of various games
+journal: Mathematical Proceedings of the Cambridge Philosophical Society
+volume: "52"
+number: "3"
+year: 1956
+pages: 514-526
+doi: 10.1017/S0305004100031509
+open: false
+note: Computes the Grundy values of many games in which a move takes objects from a row and may split the row, among them Kayles, and proves that the values of Kayles have period 12 after the first 70.

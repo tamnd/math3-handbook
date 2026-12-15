@@ -1,0 +1,12 @@
+key: gale1979
+type: article
+authors: [David Gale]
+title: The game of Hex and the Brouwer fixed-point theorem
+journal: The American Mathematical Monthly
+volume: "86"
+number: "10"
+year: 1979
+pages: 818-827
+doi: 10.1080/00029890.1979.11994922
+open: false
+note: Proves that a game of Hex cannot end in a draw, and shows that this fact is equivalent to the fixed-point theorem of Brouwer in the plane.

@@ -1,0 +1,12 @@
+key: bouton1901
+type: article
+authors: [Charles L. Bouton]
+title: "Nim, a game with a complete mathematical theory"
+journal: Annals of Mathematics
+volume: "3"
+number: "1/4"
+year: 1901
+pages: 35-39
+doi: 10.2307/1967631
+open: false
+note: Names the game of Nim, finds its safe positions by writing the heaps in binary, and proves that the player who leaves a safe position can win.

@@ -1,0 +1,10 @@
+key: wythoff1907
+type: article
+authors: [W. A. Wythoff]
+title: A modification of the game of nim
+journal: Nieuw Archief voor Wiskunde
+volume: "(2) 7"
+year: 1907
+pages: 199-202
+open: false
+note: Two heaps; a player takes from one heap, or the same number from both. The safe positions are the pairs (floor(k phi), floor(k phi^2)) with phi the golden ratio.

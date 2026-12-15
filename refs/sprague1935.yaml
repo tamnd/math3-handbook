@@ -1,0 +1,10 @@
+key: sprague1935
+type: article
+authors: [R. P. Sprague]
+title: "Über mathematische Kampfspiele"
+journal: Tôhoku Mathematical Journal
+volume: "41"
+year: 1935
+pages: 438-444
+open: false
+note: In German. Shows that each finite impartial game in normal play is equivalent to a single heap of Nim. The volume is dated 1935-36. The same result was found by Grundy in 1939.

@@ -66,7 +66,7 @@ Most problems in this book come from competitions. A problem from a competition 
 
 ## Notation
 
-The book uses the notation of F1 and D1. The set $\{1, 2, \dots, n\}$ is $[n]$, and $\binom{n}{k}$ is a binomial coefficient. A graph has the vertex set $V$ and the edge set $E$, and $\deg(v)$ is the degree of the vertex $v$. A reference such as "D1, Section 4.2" points to a section of D1. Chapter 12 brings in the notation of games: the nim-sum $a \oplus b$, the least excluded number $\operatorname{mex}$, and the Grundy value $g(P)$ of a position $P$.
+The book uses the notation of F1 and D1. The set $\{1, 2, \dots, n\}$ is $[n]$, and $\binom{n}{k}$ is a binomial coefficient. A graph has the vertex set $V$ and the edge set $E$, and $\deg(v)$ is the degree of the vertex $v$. A reference such as "D1, Section 4.2" points to a section of D1. Chapter 12 brings in the notation of games: the nim-sum $a \oplus b$, the least excluded number $\operatorname{mex}$, and the Grundy value $\mathcal{G}(x)$ of a position $x$.
 
 ## The four parts
 

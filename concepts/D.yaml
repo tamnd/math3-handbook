@@ -2040,3 +2040,103 @@
     vi: [các mật độ Turán]
   home: D3/08-turan/06-tur-erdos-stone
   prerequisites: [extremal-number, chromatic-number]
+# D11 Olympiad Combinatorics, Chapter 12: Games, strategy stealing and the Sprague-Grundy theorem
+- id: combinatorial-game
+  term:
+    en: combinatorial game
+    vi: trò chơi tổ hợp
+  forms:
+    en: [combinatorial games]
+    vi: [các trò chơi tổ hợp]
+  home: D11/12-games/01-cgt-positions
+  prerequisites: [state-graph]
+- id: normal-play
+  term:
+    en: normal play
+    vi: luật chơi thông thường
+  home: D11/12-games/01-cgt-positions
+  prerequisites: [combinatorial-game]
+- id: impartial-game
+  term:
+    en: impartial game
+    vi: trò chơi vô tư
+  forms:
+    en: [impartial games]
+    vi: [các trò chơi vô tư]
+  home: D11/12-games/01-cgt-positions
+  prerequisites: [combinatorial-game]
+- id: p-position
+  term:
+    en: P-position
+    vi: thế P
+  forms:
+    en: [P-positions]
+    vi: [các thế P]
+  home: D11/12-games/01-cgt-positions
+  prerequisites: [impartial-game, normal-play]
+- id: n-position
+  term:
+    en: N-position
+    vi: thế N
+  forms:
+    en: [N-positions]
+    vi: [các thế N]
+  home: D11/12-games/01-cgt-positions
+  prerequisites: [p-position]
+- id: pairing-strategy
+  term:
+    en: pairing strategy
+    vi: chiến lược ghép cặp
+  forms:
+    en: [pairing strategies, mirror strategy, mirror strategies]
+    vi: [các chiến lược ghép cặp, chiến lược đối xứng]
+  home: D11/12-games/02-cgt-pairing
+  prerequisites: [combinatorial-game]
+- id: strategy-stealing
+  term:
+    en: strategy stealing
+    vi: đánh cắp chiến lược
+  forms:
+    en: [strategy-stealing argument, strategy-stealing arguments]
+    vi: [lập luận đánh cắp chiến lược]
+  home: D11/12-games/03-cgt-stealing
+  prerequisites: [combinatorial-game, proof-by-contradiction]
+- id: nim
+  term:
+    en: Nim
+    vi: trò chơi Nim
+  home: D11/12-games/04-cgt-nim
+  prerequisites: [impartial-game]
+- id: nim-sum
+  term:
+    en: nim-sum
+    vi: tổng Nim
+  forms:
+    en: [nim-sums]
+    vi: [các tổng Nim]
+  home: D11/12-games/04-cgt-nim
+  prerequisites: [nim, base-representation]
+- id: game-sum
+  term:
+    en: sum of games
+    vi: tổng các trò chơi
+  forms:
+    en: [sums of games, sum of two games]
+    vi: [tổng hai trò chơi]
+  home: D11/12-games/05-cgt-sprague-grundy
+  prerequisites: [impartial-game]
+- id: mex
+  term:
+    en: mex
+    vi: mex
+  home: D11/12-games/05-cgt-sprague-grundy
+  prerequisites: [well-ordering-principle]
+- id: grundy-value
+  term:
+    en: Grundy value
+    vi: giá trị Grundy
+  forms:
+    en: [Grundy values]
+    vi: [các giá trị Grundy]
+  home: D11/12-games/05-cgt-sprague-grundy
+  prerequisites: [mex, impartial-game, nim-sum]

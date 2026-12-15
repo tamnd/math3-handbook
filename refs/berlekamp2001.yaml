@@ -1,0 +1,10 @@
+key: berlekamp2001
+type: book
+authors: [Elwyn R. Berlekamp, John H. Conway, Richard K. Guy]
+title: Winning Ways for Your Mathematical Plays, Volume 1
+publisher: A K Peters
+edition: 2
+year: 2001
+isbn: 1-56881-130-6
+open: false
+note: The first volume of the second edition of the book on mathematical games. It treats sums of games, the values of impartial games, Nim and Kayles, with tables of the Grundy values of the games that take from rows.

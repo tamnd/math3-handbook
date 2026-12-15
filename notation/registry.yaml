@@ -265,6 +265,9 @@ symbols:
     meaning: the direct sum of two subspaces
     concept: direct-sum
     volume: A1
+    local:
+      - scope: D11/12-games
+        meaning: the nim-sum of two natural numbers, their binary digits added without carry
   - latex: '\mathbb{F}_2'
     meaning: the field with the two elements 0 and 1, where 1 + 1 = 0
     concept: field
@@ -2190,6 +2193,15 @@ symbols:
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
+    volume: D11
+  # D11 Olympiad Combinatorics, Chapter 12
+  - latex: '\operatorname{mex} .'
+    meaning: the least natural number that is not in a finite set S of natural numbers, as mex S
+    concept: mex
+    volume: D11
+  - latex: '\mathcal{G}(.)'
+    meaning: the Grundy value of a position x of an impartial game, as G(x)
+    concept: grundy-value
     volume: D11
   # A2 Advanced Linear Algebra, Chapter 7
   - latex: 'V_T'

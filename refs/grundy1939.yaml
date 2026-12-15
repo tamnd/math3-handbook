@@ -1,0 +1,10 @@
+key: grundy1939
+type: article
+authors: [P. M. Grundy]
+title: Mathematics and games
+journal: Eureka
+volume: "2"
+year: 1939
+pages: 6-8
+open: false
+note: A short paper in the magazine of the Archimedeans of Cambridge. It assigns to each position of an impartial game the value that we now call its Grundy value, and finds that a sum of games has the nim-sum of the values. Reprinted in Eureka 27 (1964), 9-11.
