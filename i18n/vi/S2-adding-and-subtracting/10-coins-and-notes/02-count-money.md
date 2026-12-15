@@ -15,11 +15,11 @@ Trong một cái ví có bao nhiêu tiền? Hãy lấy hết các đồng tiền
 Bắt đầu với tờ tiền 50. Đếm thêm 20: 70. Rồi đếm thêm cách mười: 80, 90. Rồi thêm 5: 95. Rồi thêm 2: 97. Rồi thêm 1: 98. Cái ví có 98.
 
 ::: proposition prop:money-biggest-first (Đếm từ đồng lớn nhất)
-Số tiền là tổng các giá trị của tất cả các đồng tiền. Bạn có thể cộng các giá trị theo thứ tự bất kì. Nếu bạn bắt đầu với các đồng tiền lớn nhất, bạn đếm thêm những bước lớn trước, rồi đến những bước nhỏ.
+Số tiền là tổng các giá trị của tất cả các đồng tiền. Bạn có thể cộng các giá trị theo thứ tự bất kỳ. Nếu bạn bắt đầu với các đồng tiền lớn nhất, bạn đếm thêm những bước lớn trước, rồi đến những bước nhỏ.
 :::
 
 ::: proof (Vì sao lại như vậy)
-Số tiền là một tổng, chẳng hạn $50 + 20 + 10 + 10 + 5 + 2 + 1$. Bạn có thể cộng các số theo thứ tự bất kì mà vẫn được cùng một tổng, như bạn đã thấy ở quyển sách thứ nhất. Vậy bạn có thể chọn thứ tự. Với đồng lớn nhất trước, những bước đầu tiên là những bước cách mười, rất dễ, và những bước cuối cùng thì nhỏ.
+Số tiền là một tổng, chẳng hạn $50 + 20 + 10 + 10 + 5 + 2 + 1$. Bạn có thể cộng các số theo thứ tự bất kỳ mà vẫn được cùng một tổng, như bạn đã thấy ở quyển sách thứ nhất. Vậy bạn có thể chọn thứ tự. Với đồng lớn nhất trước, những bước đầu tiên là những bước cách mười, rất dễ, và những bước cuối cùng thì nhỏ.
 :::
 
 ::: example ex:money-skip (Đếm các đồng xu giống nhau)

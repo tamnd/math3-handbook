@@ -17,7 +17,7 @@ Hai tuần. Hôm nay là Thứ Ba. Một bước nhảy 7 ngày lại đến Th�
 10 ngày là $7 + 3$ ngày. Bảy ngày sau Thứ Ba lại là Thứ Ba. Rồi thêm 3 ngày nữa: Thứ Tư, Thứ Năm, Thứ Sáu. Sinh nhật vào một ngày Thứ Sáu.
 
 ::: proposition prop:time-week (Bảy ngày sau là cùng một thứ)
-Bảy ngày sau một ngày bất kì trong tuần là cùng thứ đó. Vậy để đếm tới nhiều ngày, hãy bớt đi các nhóm bảy ngày trước, rồi đếm những ngày còn lại.
+Bảy ngày sau một ngày bất kỳ trong tuần là cùng thứ đó. Vậy để đếm tới nhiều ngày, hãy bớt đi các nhóm bảy ngày trước, rồi đếm những ngày còn lại.
 :::
 
 ::: proof (Vì sao lại như vậy)

@@ -17,7 +17,7 @@ Có hai cách để tìm phần còn thiếu.
 - Bớt đi từng phần một. Sau buổi sáng, còn lại $400 - 125 = 275$ quả táo. Sau buổi chiều, còn lại $275 - 168 = 107$ quả táo.
 - Gộp hai phần đã biết lại trước. Cửa hàng bán $125 + 168 = 293$ quả táo. Khi đó còn lại $400 - 293 = 107$ quả táo.
 
-Cả hai cách đều cho 107 quả táo. Đoạn thẳng cho thấy lí do: hai phần đã bán nằm cạnh nhau, nên bạn có thể bớt chúng đi từng phần một hoặc cả hai cùng lúc.
+Cả hai cách đều cho 107 quả táo. Đoạn thẳng cho thấy lý do: hai phần đã bán nằm cạnh nhau, nên bạn có thể bớt chúng đi từng phần một hoặc cả hai cùng lúc.
 
 ::: proposition prop:bar-two-away (Bớt đi hai phần)
 Để bớt đi hai số, bạn có thể bớt chúng đi từng số một, hoặc cộng chúng lại rồi bớt đi tổng. Kết quả như nhau. Chẳng hạn, $400 - 125 - 168 = 400 - 293$.

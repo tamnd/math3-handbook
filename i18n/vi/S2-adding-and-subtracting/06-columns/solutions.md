@@ -81,7 +81,7 @@ $465 + 357 = 822$, không phải 812. Vậy Ben sai. Kết quả đúng là $812
 :::
 
 ::: solution exr:col-reverse
-Chẳng hạn, $732 - 237 = 495$, $851 - 158 = 693$ và $621 - 126 = 495$. Chữ số ở giữa luôn là 9. Thật ra, mỗi kết quả đều nằm trong dãy 99, 198, 297, 396, 495, 594, 693, 792, 891. Bạn sẽ học lí do trong một cuốn sách sau.
+Chẳng hạn, $732 - 237 = 495$, $851 - 158 = 693$ và $621 - 126 = 495$. Chữ số ở giữa luôn là 9. Thật ra, mỗi kết quả đều nằm trong dãy 99, 198, 297, 396, 495, 594, 693, 792, 891. Bạn sẽ học lý do trong một cuốn sách sau.
 :::
 
 ::: solution exr:col-biggest-difference

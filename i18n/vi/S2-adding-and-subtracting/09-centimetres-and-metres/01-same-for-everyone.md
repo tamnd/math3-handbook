@@ -17,11 +17,11 @@ Một xăng-ti-mét dài bao nhiêu? Hãy nhìn khối nhỏ của bộ khối c
 Hãy nhìn @fig:len-cubes (a). Lan xếp các khối nhỏ thành một hàng, nối tiếp nhau, không có khe hở. Cái bút chì dài bằng 9 khối. Vậy cái bút chì dài 9 cm. Mọi bạn nhỏ đo cái bút chì này bằng xăng-ti-mét đều được 9 cm, dù bàn tay của bạn ấy to hay nhỏ.
 
 ::: proposition prop:len-same-unit (Cùng đơn vị, cùng con số)
-Nếu hai người đo cùng một vật bằng cùng một đơn vị, không có khe hở và không chồng lên nhau, thì họ được cùng một con số. Nếu các đơn vị khác nhau, các con số có thể khác nhau. Đơn vị nhỏ hơn cho con số lớn hơn.
+Nếu hai người đo cùng một vật bằng cùng một đơn vị, không có khe hở và không chồng lên nhau, thì họ được cùng một con số. Nếu các đơn vị khác nhau, các con số có thể khác nhau. Đơn vị bé hơn cho con số lớn hơn.
 :::
 
 ::: proof (Vì sao lại như vậy)
-Độ dài của vật không thay đổi. Với một đơn vị, con số cho biết có bao nhiêu lần đơn vị đó vừa dọc theo vật, nối tiếp nhau. Cùng một đơn vị thì vừa cùng một số lần với tất cả mọi người. Đơn vị nhỏ hơn vừa nhiều lần hơn dọc theo cùng một độ dài, nên con số của nó lớn hơn, như với gang tay nhỏ của Lan và gang tay to của bố.
+Độ dài của vật không thay đổi. Với một đơn vị, con số cho biết có bao nhiêu lần đơn vị đó vừa dọc theo vật, nối tiếp nhau. Cùng một đơn vị thì vừa cùng một số lần với tất cả mọi người. Đơn vị bé hơn vừa nhiều lần hơn dọc theo cùng một độ dài, nên con số của nó lớn hơn, như với gang tay nhỏ của Lan và gang tay to của bố.
 :::
 
 ::: example ex:len-two-pencils (So sánh bằng các con số)

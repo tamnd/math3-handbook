@@ -75,7 +75,7 @@ $167 + 245 = 412$. Đơn vị: $7 + 5 = 12$. Viết 2, nhớ 1. Chục: $1 + 6 +
 :::
 
 ::: solution exr:carry-at-most-one
-Với hai số, số nhớ từ hàng đơn vị không bao giờ là 2. Mỗi số có nhiều nhất 9 đơn vị, nên các đơn vị cộng lại được nhiều nhất là $9 + 9 = 18$. Số đó nhỏ hơn 20, nên có nhiều nhất một chục để nhớ. Với ba số, các đơn vị có thể cộng lại được đến $9 + 9 + 9 = 27$. Vậy số nhớ có thể là 2, như trong $8 + 7 + 6 = 21$.
+Với hai số, số nhớ từ hàng đơn vị không bao giờ là 2. Mỗi số có nhiều nhất 9 đơn vị, nên các đơn vị cộng lại được nhiều nhất là $9 + 9 = 18$. Số đó bé hơn 20, nên có nhiều nhất một chục để nhớ. Với ba số, các đơn vị có thể cộng lại được đến $9 + 9 + 9 = 27$. Vậy số nhớ có thể là 2, như trong $8 + 7 + 6 = 21$.
 :::
 
 ::: solution exr:carry-cards

@@ -43,7 +43,7 @@ $36 + 44$ bằng bao nhiêu? Đơn vị: $6 + 4 = 10$. Đó là 1 chục và 0 �
 :::
 
 ::: pitfall pit:carry-whole-thirteen (Chỉ viết các đơn vị ở dưới hàng đơn vị)
-Ben viết $47 + 26 = 613$, như trong @fig:carry-pitfall (a). Các đơn vị cộng lại được 13, và bạn ấy viết cả số 13 ở dưới gạch ngang. Sau đó các chục cộng lại được 6, và bạn ấy viết 6 ở phía trước. Nhưng 13 không vừa trong hàng đơn vị: nó là 1 chục và 3 đơn vị. Kim mắc một lỗi khác, như trong @fig:carry-pitfall (b). Bạn ấy viết 3 nhưng quên chục được nhớ, và được 63. Hãy hỏi: “Kết quả có hợp lí không?” 47 và 26 đều bé hơn 50, nên tổng bé hơn 100. Vậy không thể là 613. Còn 63 thì quá bé. Các chục cho $40 + 20 = 60$, và các đơn vị cho $7 + 6$, lớn hơn 10. Vậy tổng lớn hơn 70. Kết quả đúng là 73.
+Ben viết $47 + 26 = 613$, như trong @fig:carry-pitfall (a). Các đơn vị cộng lại được 13, và bạn ấy viết cả số 13 ở dưới gạch ngang. Sau đó các chục cộng lại được 6, và bạn ấy viết 6 ở phía trước. Nhưng 13 không vừa trong hàng đơn vị: nó là 1 chục và 3 đơn vị. Kim mắc một lỗi khác, như trong @fig:carry-pitfall (b). Bạn ấy viết 3 nhưng quên chục được nhớ, và được 63. Hãy hỏi: “Kết quả có hợp lý không?” 47 và 26 đều bé hơn 50, nên tổng bé hơn 100. Vậy không thể là 613. Còn 63 thì quá bé. Các chục cho $40 + 20 = 60$, và các đơn vị cho $7 + 6$, lớn hơn 10. Vậy tổng lớn hơn 70. Kết quả đúng là 73.
 :::
 
 ::: figure fig:carry-pitfall {fig=s2-carry-pitfall width=0.55}

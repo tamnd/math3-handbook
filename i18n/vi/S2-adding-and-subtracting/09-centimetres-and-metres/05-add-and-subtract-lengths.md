@@ -19,7 +19,7 @@ Tổng thể còn thiếu, nên hãy cộng các phần: $245 + 130 = 375$. Dả
 :::
 
 ::: proof (Vì sao lại như vậy)
-Hai độ dài tính bằng xăng-ti-mét là hai số của cùng một đơn vị, đặt nối tiếp nhau. Khi đặt nối tiếp nhau, chúng làm thành tổng của các con số trong đơn vị đó, như hai phần làm thành một tổng thể. Hiệu của hai độ dài là phần của độ dài lớn hơn nhô ra quá độ dài nhỏ hơn, trong cùng đơn vị đó.
+Hai độ dài tính bằng xăng-ti-mét là hai số của cùng một đơn vị, đặt nối tiếp nhau. Khi đặt nối tiếp nhau, chúng làm thành tổng của các con số trong đơn vị đó, như hai phần làm thành một tổng thể. Hiệu của hai độ dài là phần của độ dài lớn hơn nhô ra quá độ dài bé hơn, trong cùng đơn vị đó.
 :::
 
 Bây giờ hãy so sánh hai chiều cao. Ben cao 131 cm, và Kim cao 118 cm. Ben cao hơn Kim bao nhiêu? Hãy nhìn @fig:len-heights. Cho hai bạn đứng trên cùng một mặt sàn, như hai đoạn thẳng bắt đầu ở cùng một chỗ. Hiệu là $131 - 118 = 13$ cm. Ben cao hơn Kim 13 cm.

@@ -20,7 +20,7 @@ Trong chương này, bạn học cách:
 
 - đếm thêm và đếm lùi từng đơn vị, kể cả khi qua một chục và qua một trăm;
 - tìm số hơn một số mười đơn vị, kém mười đơn vị, hơn một trăm và kém một trăm;
-- đếm thêm và đếm lùi cách mười và cách một trăm từ một số bất kì;
+- đếm thêm và đếm lùi cách mười và cách một trăm từ một số bất kỳ;
 - lập một nghìn từ mười trăm, và viết nó là 1000;
 - tìm một số trên một tia số từ 0 đến 1000;
 - so sánh các số có ba chữ số, và xếp chúng theo thứ tự.

@@ -14,7 +14,7 @@ Một cái bút chì đặt trên thước kẻ. Đầu cuối của nó ở v�
 
 Để đo cái bút chì trong @fig:len-ruler, hãy đặt đầu cuối của bút chì ở vạch 0 của thước. Sau đó nhìn đầu nhọn của bút chì, và đọc con số ở đó: 7. Cái bút chì dài 7 cm.
 
-Hãy nhìn kĩ một cái thước kẻ. Vạch 0 không nằm ở mép thước. Nó cách mép một chút. Hãy đặt đầu của vật ở vạch 0, chứ không phải ở mép thước. Các vạch ngắn giữa các con số là cho các đơn vị nhỏ hơn. Bạn sẽ học về chúng trong một cuốn sách sau.
+Hãy nhìn kỹ một cái thước kẻ. Vạch 0 không nằm ở mép thước. Nó cách mép một chút. Hãy đặt đầu của vật ở vạch 0, chứ không phải ở mép thước. Các vạch ngắn giữa các con số là cho các đơn vị bé hơn. Bạn sẽ học về chúng trong một cuốn sách sau.
 
 Nếu vật không bắt đầu ở vạch 0 thì sao? Trong @fig:len-not-zero, một cái bút chì ngắn bắt đầu ở vạch 3 và kết thúc ở vạch 8. Đếm số xăng-ti-mét từ 3 đến 8: có 5 khoảng, nên cái bút chì dài 5 cm. Bạn cũng có thể trừ: $8 - 3 = 5$.
 

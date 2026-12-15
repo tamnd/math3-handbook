@@ -23,7 +23,7 @@ Bạn đã cộng chục với chục và đơn vị với đơn vị. Bạn có
 :::
 
 ::: proof (Vì sao lại như vậy)
-Mỗi số gồm số trăm, số chục và số đơn vị của nó (@prop:hundreds-tens-ones). Bạn có thể cộng các phần của một tổng theo thứ tự bất kì (@sec:any-order). Vậy bạn có thể gộp các đơn vị với nhau, các chục với nhau và các trăm với nhau. Khi một tổng bằng 9 hoặc bé hơn, nó là một chữ số, và đó là chữ số của hàng đó.
+Mỗi số gồm số trăm, số chục và số đơn vị của nó (@prop:hundreds-tens-ones). Bạn có thể cộng các phần của một tổng theo thứ tự bất kỳ (@sec:any-order). Vậy bạn có thể gộp các đơn vị với nhau, các chục với nhau và các trăm với nhau. Khi một tổng bằng 9 hoặc bé hơn, nó là một chữ số, và đó là chữ số của hàng đó.
 :::
 
 ## Viết theo cột

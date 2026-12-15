@@ -26,7 +26,7 @@ Thêm mười là thêm một thanh. Các tấm và các khối nhỏ vẫn như
 
 ## Đếm cách mười và cách một trăm
 
-Bạn có thể đếm thêm cách mười từ một số bất kì. Bắt đầu ở 365: 375, 385, 395. Số nào đến sau 395? Có 3 tấm và 9 thanh. Thêm một thanh cho 10 thanh, và mười thanh làm thành một tấm. Vậy bạn được 4 tấm, 0 thanh và 5 khối: 405. Hãy xem các bước nhảy trên tia số trong @fig:count-tens-line.
+Bạn có thể đếm thêm cách mười từ một số bất kỳ. Bắt đầu ở 365: 375, 385, 395. Số nào đến sau 395? Có 3 tấm và 9 thanh. Thêm một thanh cho 10 thanh, và mười thanh làm thành một tấm. Vậy bạn được 4 tấm, 0 thanh và 5 khối: 405. Hãy xem các bước nhảy trên tia số trong @fig:count-tens-line.
 
 ::: figure fig:count-tens-line {fig=s2-count-tens-line width=1}
 Đếm thêm cách mười từ 365 đến 425. Bước nhảy từ 395 đi qua 400 đến 405.

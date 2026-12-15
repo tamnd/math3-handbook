@@ -15,7 +15,7 @@ Các quyển sách lớp của Ben đọc trong một tuần. Mỗi hình ứng 
 Vào Thứ Năm, cả lớp đọc nhiều sách nhất: 7 quyển. Vào Thứ Tư, cả lớp đọc ít nhất: 3 quyển. Nhưng bạn có thể hỏi nhiều hơn là “nhiều nhất” và “ít nhất”. Bạn có thể hỏi “Tất cả có bao nhiêu?” và “Nhiều hơn bao nhiêu?”
 
 ::: proposition prop:pic-all-or-more (Tất cả, hay nhiều hơn bao nhiêu)
-Để tìm tất cả có bao nhiêu, hãy cộng các con số của các hàng. Để tìm một hàng nhiều hơn một hàng khác bao nhiêu, hãy lấy số lớn hơn trừ đi số nhỏ hơn.
+Để tìm tất cả có bao nhiêu, hãy cộng các con số của các hàng. Để tìm một hàng nhiều hơn một hàng khác bao nhiêu, hãy lấy số lớn hơn trừ đi số bé hơn.
 :::
 
 ::: proof (Vì sao lại như vậy)

@@ -19,7 +19,7 @@ Các số từ 300 đến 400. 324 gần 300 hơn, và 368 gần 400 hơn. Đư�
 :::
 
 ::: proof (Vì sao lại như vậy)
-Chữ số hàng chục cho bạn biết số đó có ở dưới điểm giữa hay không. Nếu chữ số hàng chục là 4 hoặc nhỏ hơn, số đó nhỏ hơn số tròn trăm ở dưới cộng 50, nên nó gần số tròn trăm ở dưới hơn. Nếu chữ số hàng chục là 5 hoặc lớn hơn, số đó ít nhất bằng số tròn trăm ở dưới cộng 50. Khi đó nó gần số tròn trăm ở trên hơn, hoặc nằm ở giữa, và quy tắc nói là làm tròn lên.
+Chữ số hàng chục cho bạn biết số đó có ở dưới điểm giữa hay không. Nếu chữ số hàng chục là 4 hoặc bé hơn, số đó bé hơn số tròn trăm ở dưới cộng 50, nên nó gần số tròn trăm ở dưới hơn. Nếu chữ số hàng chục là 5 hoặc lớn hơn, số đó ít nhất bằng số tròn trăm ở dưới cộng 50. Khi đó nó gần số tròn trăm ở trên hơn, hoặc nằm ở giữa, và quy tắc nói là làm tròn lên.
 :::
 
 ::: example ex:est-round-hundreds (Làm tròn một vài số)

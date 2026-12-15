@@ -77,7 +77,7 @@ $4 \text{ m } 60 \text{ cm} = 460 \text{ cm}$ và $2 \text{ m } 75 \text{ cm} = 
 :::
 
 ::: solution exr:len-silly
-(a) vô lí: một ngón tay dài khoảng 7 cm. (b) hợp lí. (c) vô lí: một cái giường dài khoảng 2 m.
+(a) vô lý: một ngón tay dài khoảng 7 cm. (b) hợp lý. (c) vô lý: một cái giường dài khoảng 2 m.
 :::
 
 ::: solution exr:len-shelf

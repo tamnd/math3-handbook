@@ -20,7 +20,7 @@ Hãy đọc từng câu hỏi, hoặc để người lớn đọc to. Bạn có 
 6. Cộng theo cột. (a) $346 + 238$ (b) $475 + 368$
 7. Trừ theo cột. (a) $652 - 318$ (b) $503 - 267$
 8. Ben nói rằng $524 - 186 = 348$. Hãy kiểm tra kết quả của bạn ấy bằng một phép cộng. Bạn ấy có đúng không? Nếu không, hãy tìm kết quả đúng.
-9. Làm tròn mỗi số đến số tròn trăm gần nhất, và ước lượng $298 + 413$. Kim được 611. Kết quả của bạn ấy có hợp lí không?
+9. Làm tròn mỗi số đến số tròn trăm gần nhất, và ước lượng $298 + 413$. Kim được 611. Kết quả của bạn ấy có hợp lý không?
 10. Một cửa hàng có 245 quả táo. Cửa hàng bán một số quả táo, và còn lại 160 quả. Cửa hàng đã bán bao nhiêu quả táo? Hãy vẽ sơ đồ đoạn thẳng trước.
 11. Lan có 132 con tem. Kim có nhiều hơn Lan 75 con tem. Cả hai bạn có tất cả bao nhiêu con tem?
 12. (a) 1 mét bằng bao nhiêu xăng-ti-mét? (b) Một dải ruy băng dài 85 cm. Tom cắt đi 38 cm. Bây giờ dải ruy băng dài bao nhiêu?

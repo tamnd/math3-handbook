@@ -21,7 +21,7 @@ Còn 45 thì sao? Nó nằm ở giữa: cách 40 là 5 bước và cách 50 là 
 :::
 
 ::: proof (Vì sao lại như vậy)
-Giả sử chữ số hàng đơn vị là $d$. Khi đó số tròn chục ở dưới cách $d$ bước về phía sau, và số tròn chục ở trên cách $10 - d$ bước về phía trước. Khi $d$ là 0, 1, 2, 3 hoặc 4, $d$ nhỏ hơn $10 - d$, nên số tròn chục ở dưới gần hơn. Khi $d$ là 6, 7, 8 hoặc 9, số tròn chục ở trên gần hơn. Khi $d$ là 5, cả hai đều cách 5 bước, và quy tắc nói là làm tròn lên.
+Giả sử chữ số hàng đơn vị là $d$. Khi đó số tròn chục ở dưới cách $d$ bước về phía sau, và số tròn chục ở trên cách $10 - d$ bước về phía trước. Khi $d$ là 0, 1, 2, 3 hoặc 4, $d$ bé hơn $10 - d$, nên số tròn chục ở dưới gần hơn. Khi $d$ là 6, 7, 8 hoặc 9, số tròn chục ở trên gần hơn. Khi $d$ là 5, cả hai đều cách 5 bước, và quy tắc nói là làm tròn lên.
 :::
 
 ::: example ex:est-round-tens (Làm tròn một vài số)

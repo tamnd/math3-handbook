@@ -22,7 +22,7 @@ Trong chương này, bạn học cách:
 - làm tròn một số đến số tròn chục gần nhất và đến số tròn trăm gần nhất;
 - ước lượng một tổng hoặc một hiệu trước khi tính;
 - dùng phép ước lượng để phát hiện một kết quả sai;
-- hỏi xem một kết quả có hợp lí không, dựa vào độ lớn và chữ số cuối cùng của nó.
+- hỏi xem một kết quả có hợp lý không, dựa vào độ lớn và chữ số cuối cùng của nó.
 
 ## Trước khi bắt đầu
 

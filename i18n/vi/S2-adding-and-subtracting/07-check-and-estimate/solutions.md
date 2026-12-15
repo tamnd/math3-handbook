@@ -32,8 +32,8 @@ reviewed_by: ""
 
 ::: answer chk:est-sense
 1. $8 + 7 = 15$, nên tổng có tận cùng là 5. Cả tổng là 625.
-2. Phép ước lượng là $70 + 20 = 90$. 101 cách 90 là 11, nhưng một phép ước lượng từ các số tròn chục gần nhất cách tổng nhiều nhất là 10. Vậy 101 không hợp lí. Tổng là 91.
-3. Khi bạn lấy 500 trừ đi một số, kết quả nhỏ hơn 500. 623 lớn hơn 500, nên nó sai. Kết quả là 377.
+2. Phép ước lượng là $70 + 20 = 90$. 101 cách 90 là 11, nhưng một phép ước lượng từ các số tròn chục gần nhất cách tổng nhiều nhất là 10. Vậy 101 không hợp lý. Tổng là 91.
+3. Khi bạn lấy 500 trừ đi một số, kết quả bé hơn 500. 623 lớn hơn 500, nên nó sai. Kết quả là 377.
 :::
 
 ::: solution exr:est-check
@@ -69,7 +69,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:est-which-check
-(a) Chữ số cuối cùng: $6 + 1 = 7$, nên tổng phải có tận cùng là 7, không phải 9. Tổng là 387. (b) Độ lớn: phép ước lượng là $430 + 320 = 750$, và 643 cách số đó hơn 10. Chữ số cuối cùng 3 là đúng, vì $5 + 8 = 13$. Tổng là 743. (c) Độ lớn: bạn lấy 600 trừ đi một số, nên kết quả phải nhỏ hơn 600. Kết quả là 355.
+(a) Chữ số cuối cùng: $6 + 1 = 7$, nên tổng phải có tận cùng là 7, không phải 9. Tổng là 387. (b) Độ lớn: phép ước lượng là $430 + 320 = 750$, và 643 cách số đó hơn 10. Chữ số cuối cùng 3 là đúng, vì $5 + 8 = 13$. Tổng là 743. (c) Độ lớn: bạn lấy 600 trừ đi một số, nên kết quả phải bé hơn 600. Kết quả là 355.
 :::
 
 ::: solution exr:est-rounds-to-50

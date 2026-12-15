@@ -85,7 +85,7 @@ Bước 1: Ben có $62 - 15 = 47$ viên bi. Bước 2: Lan và Ben có $62 + 47 
 :::
 
 ::: solution exr:bar-two-numbers
-Vẽ một đoạn cho số nhỏ hơn. Đoạn của số lớn hơn dài bằng nó và thêm 20. Lấy 100 bớt đi 20: $100 - 20 = 80$. Phần còn lại là hai đoạn bằng nhau, và $40 + 40 = 80$. Vậy số nhỏ hơn là 40, và số lớn hơn là $40 + 20 = 60$. Kiểm tra: $40 + 60 = 100$.
+Vẽ một đoạn cho số bé hơn. Đoạn của số lớn hơn dài bằng nó và thêm 20. Lấy 100 bớt đi 20: $100 - 20 = 80$. Phần còn lại là hai đoạn bằng nhau, và $40 + 40 = 80$. Vậy số bé hơn là 40, và số lớn hơn là $40 + 20 = 60$. Kiểm tra: $40 + 60 = 100$.
 :::
 
 ::: solution exr:bar-fix-ben

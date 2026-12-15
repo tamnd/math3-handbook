@@ -10,5 +10,5 @@ reviewed_by: ""
 - Một bảng kiểm đếm có mỗi câu trả lời một hàng, với một vạch đếm cho mỗi lần câu trả lời đó được đưa ra. Các hàng cộng lại bằng tất cả các câu trả lời (@prop:pic-tally-total).
 - Một biểu đồ tranh có mỗi câu trả lời một hàng, với các hình cùng kích thước xếp theo cột. Khi đó hàng dài nhất có nhiều nhất (@prop:pic-longest-row).
 - Một hình có thể ứng với 2. Khi đó hãy đếm các hình theo cách hai, và cộng 1 cho nửa hình (@prop:pic-count-twos).
-- Để tìm tất cả có bao nhiêu, hãy cộng các hàng. Để tìm nhiều hơn bao nhiêu, hãy lấy số lớn hơn trừ đi số nhỏ hơn (@prop:pic-all-or-more).
+- Để tìm tất cả có bao nhiêu, hãy cộng các hàng. Để tìm nhiều hơn bao nhiêu, hãy lấy số lớn hơn trừ đi số bé hơn (@prop:pic-all-or-more).
 - Để vẽ một biểu đồ, hãy đặt một câu hỏi, kiểm đếm các câu trả lời, vẽ các hình bằng nhau thành hàng, và viết một tiêu đề cùng dòng chữ cho biết một hình ứng với bao nhiêu (@prop:pic-make).

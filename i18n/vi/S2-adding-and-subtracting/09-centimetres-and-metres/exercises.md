@@ -51,7 +51,7 @@ Một hàng rào vườn có hai phần. Một phần dài 4 m 60 cm, và phần
 :::
 
 ::: exercise exr:len-silly {level=2}
-Tìm các câu vô lí và sửa lại. (a) Ngón tay của tớ dài 7 m. (b) Chiếc xe buýt dài 12 m. (c) Cái giường của tớ dài 2 cm.
+Tìm các câu vô lý và sửa lại. (a) Ngón tay của tớ dài 7 m. (b) Chiếc xe buýt dài 12 m. (c) Cái giường của tớ dài 2 cm.
 :::
 
 ::: exercise exr:len-shelf {level=3}

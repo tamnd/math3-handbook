@@ -21,15 +21,15 @@ Một vật ngắn hơn cây thước mét thì dài chưa đến 100 cm. Một 
 :::
 
 ::: proof (Vì sao lại như vậy)
-Một cây thước mét dài 100 cm (@prop:len-metre). Một vật ngắn hơn có độ dài nhỏ hơn trong cùng một đơn vị, nên nó chưa đến 100 cm. Một vật dài hơn thì hơn 100 cm. Một độ dài 3 m là 300 cm, ba trăm xăng-ti-mét, và cũng như vậy với các số mét khác.
+Một cây thước mét dài 100 cm (@prop:len-metre). Một vật ngắn hơn có độ dài bé hơn trong cùng một đơn vị, nên nó chưa đến 100 cm. Một vật dài hơn thì hơn 100 cm. Một độ dài 3 m là 300 cm, ba trăm xăng-ti-mét, và cũng như vậy với các số mét khác.
 :::
 
 ::: example ex:len-which-unit (Chọn đơn vị)
 Bạn sẽ dùng đơn vị nào, cm hay m? Một cái bút chì: cm, vì nó ngắn hơn một hai thanh. Sân chơi: m, vì nó dài nhiều bước dài. Một chiếc giày: cm. Một chiếc xe buýt: m. Một chiếc xe buýt dài khoảng 12 m. Tính bằng xăng-ti-mét, đó là 1200 cm, một số lớn hơn 1000.
 :::
 
-::: pitfall pit:len-silly-answer (Kiểm tra xem kết quả có hợp lí không)
-Kim viết: “Bút chì của tớ dài 15 m.” Một cái bút chì ngắn hơn một hai thanh, nên độ dài của nó là vài xăng-ti-mét, không phải vài mét. Kim đã chọn sai đơn vị. Bút chì của bạn ấy dài 15 cm. Hãy đọc lại mỗi độ dài mà bạn viết, và hỏi: nó có hợp lí không?
+::: pitfall pit:len-silly-answer (Kiểm tra xem kết quả có hợp lý không)
+Kim viết: “Bút chì của tớ dài 15 m.” Một cái bút chì ngắn hơn một hai thanh, nên độ dài của nó là vài xăng-ti-mét, không phải vài mét. Kim đã chọn sai đơn vị. Bút chì của bạn ấy dài 15 cm. Hãy đọc lại mỗi độ dài mà bạn viết, và hỏi: nó có hợp lý không?
 :::
 
 ## Trò chơi: Đoán độ dài

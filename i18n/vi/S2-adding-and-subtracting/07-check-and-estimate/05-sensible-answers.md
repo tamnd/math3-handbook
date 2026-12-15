@@ -1,12 +1,12 @@
 ---
-title: Kết quả có hợp lí không?
+title: Kết quả có hợp lý không?
 source: content/S2-adding-and-subtracting/07-check-and-estimate/05-sensible-answers.md
 source_hash: "aff74462"
 translator: agent
 reviewed_by: ""
 ---
 
-Có những phép kiểm tra nhanh đến mức bạn có thể làm mỗi lần. Bạn nhìn kết quả và hỏi: nó có hợp lí không? Đây là ba phép kiểm tra nhanh.
+Có những phép kiểm tra nhanh đến mức bạn có thể làm mỗi lần. Bạn nhìn kết quả và hỏi: nó có hợp lý không? Đây là ba phép kiểm tra nhanh.
 
 ## Kiểm tra chữ số cuối cùng
 
@@ -26,10 +26,10 @@ Phép kiểm tra này cũng dùng được cho phép trừ. Trong $52 - 17$, ch�
 
 Bây giờ hãy ước lượng $47 + 26$: $50 + 30 = 80$. Kết quả của Kim, 63, ở xa 80. Đó là dấu hiệu của một lỗi. Kim nhìn lại: bạn ấy quên nhớ. Đơn vị: $7 + 6 = 13$, viết 3, nhớ 1. Chục: $1 + 4 + 2 = 7$. Tổng là 73. Nó có tận cùng là 3, và nó gần 80. Bây giờ cả hai phép kiểm tra đều qua.
 
-Bạn cũng có thể kiểm tra độ lớn mà không cần ước lượng. Khi bạn cộng hai số, tổng lớn hơn mỗi số. Khi bạn bớt đi một số, kết quả nhỏ hơn số mà bạn bắt đầu. Kết quả 5911 của Ben cho $286 + 315$ (trong câu chuyện ở đầu chương này) lớn hơn 1000. Nhưng cả hai số đều bé hơn 400, nên tổng bé hơn 800. Kết quả của bạn ấy không thể đúng.
+Bạn cũng có thể kiểm tra độ lớn mà không cần ước lượng. Khi bạn cộng hai số, tổng lớn hơn mỗi số. Khi bạn bớt đi một số, kết quả bé hơn số mà bạn bắt đầu. Kết quả 5911 của Ben cho $286 + 315$ (trong câu chuyện ở đầu chương này) lớn hơn 1000. Nhưng cả hai số đều bé hơn 400, nên tổng bé hơn 800. Kết quả của bạn ấy không thể đúng.
 
-::: example ex:est-catch (Những kết quả nào hợp lí?)
-Ba bạn nhỏ tìm các phép tính. Ann viết $58 + 34 = 72$. Kiểm tra chữ số cuối cùng: $8 + 4 = 12$, nên tổng có tận cùng là 2. Qua được. Ước lượng: $60 + 30 = 90$. 72 cách 90 là 18. Nhưng một phép ước lượng từ các số tròn chục gần nhất cách tổng nhiều nhất là 10 (@prop:est-near). Vậy 72 không thể đúng. Tổng là 92. Tom viết $305 + 190 = 495$. Số đó có tận cùng là 5, và $300 + 200 = 500$ ở gần. Cả hai phép kiểm tra đều qua, và 495 là đúng. Mai viết $640 - 270 = 470$. Bớt đi cho ra một số nhỏ hơn, và 470 nhỏ hơn 640. Nhưng $640 - 270$ khoảng $600 - 300 = 300$, và 470 ở xa số đó. Kết quả là 370.
+::: example ex:est-catch (Những kết quả nào hợp lý?)
+Ba bạn nhỏ tìm các phép tính. Ann viết $58 + 34 = 72$. Kiểm tra chữ số cuối cùng: $8 + 4 = 12$, nên tổng có tận cùng là 2. Qua được. Ước lượng: $60 + 30 = 90$. 72 cách 90 là 18. Nhưng một phép ước lượng từ các số tròn chục gần nhất cách tổng nhiều nhất là 10 (@prop:est-near). Vậy 72 không thể đúng. Tổng là 92. Tom viết $305 + 190 = 495$. Số đó có tận cùng là 5, và $300 + 200 = 500$ ở gần. Cả hai phép kiểm tra đều qua, và 495 là đúng. Mai viết $640 - 270 = 470$. Bớt đi cho ra một số bé hơn, và 470 bé hơn 640. Nhưng $640 - 270$ khoảng $600 - 300 = 300$, và 470 ở xa số đó. Kết quả là 370.
 :::
 
 ::: pitfall pit:est-checks-pass (Qua được phép kiểm tra chưa chứng tỏ kết quả đúng)
@@ -48,6 +48,6 @@ Trò chơi Ước lượng nhanh. (a) Các thẻ tạo ra $46 + 38$. (b) Lan nó
 
 ::: check chk:est-sense
 1. Chữ số cuối cùng của $268 + 357$ là gì? Đừng tính cả tổng.
-2. Ben nói rằng $72 + 19 = 101$. Phép kiểm tra chữ số cuối cùng qua được. Hãy dùng một phép ước lượng từ các số tròn chục gần nhất để nói xem 101 có hợp lí không.
+2. Ben nói rằng $72 + 19 = 101$. Phép kiểm tra chữ số cuối cùng qua được. Hãy dùng một phép ước lượng từ các số tròn chục gần nhất để nói xem 101 có hợp lý không.
 3. Kim nói rằng $500 - 123 = 623$. Không cần tính, làm sao bạn biết kết quả này sai?
 :::
