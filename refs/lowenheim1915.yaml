@@ -1,0 +1,13 @@
+key: lowenheim1915
+type: article
+authors: [Leopold Löwenheim]
+last_names: [Löwenheim]
+title: "Über Möglichkeiten im Relativkalkül"
+venue: Mathematische Annalen
+volume: 76
+issue: 4
+pages: 447-470
+year: 1915
+doi: 10.1007/BF01458217
+open: false
+note: Proves, in the calculus of relatives, that a first-order sentence with an infinite model has a countable model, the first form of the downward theorem of Löwenheim and Skolem.

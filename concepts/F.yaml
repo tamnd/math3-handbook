@@ -2180,3 +2180,78 @@
     en: []
   home: F4/08-sets-functions-quotients/07-sfq-extensionality
   prerequisites: [propositions-as-types, axiom]
+# F2 Chapter 8 Compactness and the Löwenheim-Skolem theorems
+- id: compactness-theorem
+  term:
+    en: compactness theorem for first-order logic
+    vi: định lý compact của logic bậc nhất
+  home: F2/08-compactness-lowenheim-skolem/01-lsk-compactness
+  prerequisites: [goedel-completeness-theorem, finitely-satisfiable, propositional-compactness, model-of-theory]
+- id: nonstandard-model
+  term:
+    en: nonstandard model
+    vi: mô hình không chuẩn
+  forms:
+    en: [nonstandard models]
+  home: F2/08-compactness-lowenheim-skolem/02-lsk-uses
+  prerequisites: [compactness-theorem, structure-isomorphism, model-of-theory]
+- id: ultraproduct
+  term:
+    en: ultraproduct
+    vi: siêu tích
+  forms:
+    en: [ultraproducts]
+  home: F2/08-compactness-lowenheim-skolem/03-lsk-ultraproducts
+  prerequisites: [ultrafilter, first-order-structure]
+- id: los-theorem
+  term:
+    en: Łoś's theorem
+    vi: định lý Łoś
+  home: F2/08-compactness-lowenheim-skolem/03-lsk-ultraproducts
+  prerequisites: [ultraproduct, satisfaction-relation, first-order-formula]
+- id: elementary-equivalence
+  term:
+    en: elementary equivalence
+    vi: tương đương sơ cấp
+  forms:
+    en: [elementarily equivalent]
+  home: F2/08-compactness-lowenheim-skolem/04-lsk-elementary
+  prerequisites: [first-order-sentence, satisfaction-relation, structure-isomorphism]
+- id: elementary-substructure
+  term:
+    en: elementary substructure
+    vi: cấu trúc con sơ cấp
+  forms:
+    en: [elementary substructures]
+  home: F2/08-compactness-lowenheim-skolem/04-lsk-elementary
+  prerequisites: [first-order-substructure, satisfaction-relation, elementary-equivalence]
+- id: tarski-vaught-test
+  term:
+    en: Tarski-Vaught test
+    vi: tiêu chuẩn Tarski-Vaught
+  home: F2/08-compactness-lowenheim-skolem/04-lsk-elementary
+  prerequisites: [elementary-substructure, existential-quantifier]
+- id: elementary-embedding
+  term:
+    en: elementary embedding
+    vi: phép nhúng sơ cấp
+  forms:
+    en: [elementary embeddings]
+  home: F2/08-compactness-lowenheim-skolem/04-lsk-elementary
+  prerequisites: [elementary-substructure, structure-isomorphism]
+- id: skolem-function
+  term:
+    en: Skolem function
+    vi: hàm Skolem
+  forms:
+    en: [Skolem functions]
+  home: F2/08-compactness-lowenheim-skolem/05-lsk-downward
+  prerequisites: [existential-quantifier, satisfaction-relation, first-order-formula]
+- id: lowenheim-skolem-theorem
+  term:
+    en: Löwenheim-Skolem theorem
+    vi: định lý Löwenheim-Skolem
+  forms:
+    en: [Löwenheim-Skolem theorems]
+  home: F2/08-compactness-lowenheim-skolem/05-lsk-downward
+  prerequisites: [skolem-function, tarski-vaught-test, countable-set, cardinality, compactness-theorem]

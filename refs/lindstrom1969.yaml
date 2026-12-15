@@ -1,0 +1,13 @@
+key: lindstrom1969
+type: article
+authors: [Per Lindström]
+last_names: [Lindström]
+title: On extensions of elementary logic
+venue: Theoria
+volume: 35
+issue: 1
+pages: 1-11
+year: 1969
+doi: 10.1111/j.1755-2567.1969.tb00356.x
+open: false
+note: Proves that no logic stronger than first-order logic has both the compactness theorem and the downward theorem of Löwenheim and Skolem.

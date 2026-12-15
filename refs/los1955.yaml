@@ -1,0 +1,13 @@
+key: los1955
+type: chapter
+authors: [Jerzy Łoś]
+last_names: [Łoś]
+title: "Quelques remarques, théorèmes et problèmes sur les classes définissables d'algèbres"
+booktitle: Mathematical Interpretation of Formal Systems
+series: Studies in Logic and the Foundations of Mathematics
+publisher: North-Holland
+year: 1955
+pages: 98-113
+doi: 10.1016/S0049-237X(09)70306-4
+open: false
+note: Introduces the ultraproduct of structures and proves the theorem that a formula holds in an ultraproduct exactly when the set of factors in which it holds lies in the ultrafilter.

@@ -1,0 +1,12 @@
+key: skolem1934
+type: article
+authors: [Thoralf Skolem]
+last_names: [Skolem]
+title: "Über die Nicht-charakterisierbarkeit der Zahlenreihe mittels endlich oder abzählbar unendlich vieler Aussagen mit ausschliesslich Zahlenvariablen"
+venue: Fundamenta Mathematicae
+volume: 23
+pages: 150-161
+year: 1934
+doi: 10.4064/fm-23-1-150-161
+open: true
+note: Builds a model of the true sentences of arithmetic that is not isomorphic to the natural numbers, the first nonstandard model of arithmetic.
