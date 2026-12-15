@@ -1225,6 +1225,69 @@
   home: S4/07-which-comes-first/03-ord-rules
   prerequisites: [addition, subtraction, multiplication, division, brackets]
 
+# Chapter 8
+- id: multiple-of-number
+  term:
+    en: multiple
+    vi: bội
+    zh-CN: 倍数
+    ja: 倍数
+  reading:
+    ja: ばいすう
+  forms:
+    en: [multiples]
+  home: S4/08-factors-and-multiples/01-fmul-multiples
+  prerequisites: [multiplication, skip-counting]
+  mathlib: Dvd.dvd
+- id: factor-pair
+  term:
+    en: factor pair
+    vi: cặp thừa số
+    zh-CN: 因数对
+    ja: 因数の組
+  reading:
+    ja: いんすうのくみ
+  forms:
+    en: [factor pairs]
+  home: S4/08-factors-and-multiples/02-fmul-rectangles
+  prerequisites: [factor, product, rectangle]
+  mathlib: Nat.divisorsAntidiagonal
+- id: divisible
+  term:
+    en: divisible
+    vi: chia hết
+    zh-CN: 整除
+    ja: 割り切れる
+  reading:
+    ja: わりきれる
+  home: S4/08-factors-and-multiples/04-fmul-divisible
+  prerequisites: [division, factor, multiple-of-number]
+  mathlib: Nat.dvd_iff_mod_eq_zero
+- id: common-multiple-of-numbers
+  term:
+    en: common multiple
+    vi: bội chung
+    zh-CN: 公倍数
+    ja: 公倍数
+  reading:
+    ja: こうばいすう
+  forms:
+    en: [common multiples]
+  home: S4/08-factors-and-multiples/05-fmul-common
+  prerequisites: [multiple-of-number]
+- id: common-factor
+  term:
+    en: common factor
+    vi: ước chung
+    zh-CN: 公因数
+    ja: 公約数
+  reading:
+    ja: こうやくすう
+  forms:
+    en: [common factors]
+  home: S4/08-factors-and-multiples/05-fmul-common
+  prerequisites: [factor]
+
 # Chapter 9
 - id: prime-number
   term:
