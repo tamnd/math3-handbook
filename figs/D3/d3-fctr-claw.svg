@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="188.27pt" height="105.4pt" viewBox="0 0 188.27 105.4">
-<!-- figure d3-fctr-claw from figs/D3/d3-fctr-claw.py, function claw; no label -->
-<metadata id="m3-figure">{"name": "d3-fctr-claw", "source": "figs/D3/d3-fctr-claw.py", "function": "claw", "labels": [], "sha256": "62e72f8319d8356a352f71df1620dba694c2e1ff9990750985b379be3911a8ee", "alt": "Left: the claw, a dot s joined to three dots a, b, c that are not joined to each other. Right: eight dots on a circle forming an 8-cycle, with four chords that make triangles on alternate sides. Four thick lines on the cycle form a perfect matching."}</metadata>
+<!-- figure d3-fctr-claw from figs/D3/d3-fctr-claw.py, function claw; fig:fctr-claw -->
+<metadata id="m3-figure">{"name": "d3-fctr-claw", "source": "figs/D3/d3-fctr-claw.py", "function": "claw", "labels": ["fig:fctr-claw"], "sha256": "62e72f8319d8356a352f71df1620dba694c2e1ff9990750985b379be3911a8ee", "alt": "Left: the claw, a dot s joined to three dots a, b, c that are not joined to each other. Right: eight dots on a circle forming an 8-cycle, with four chords that make triangles on alternate sides. Four thick lines on the cycle form a perfect matching."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
