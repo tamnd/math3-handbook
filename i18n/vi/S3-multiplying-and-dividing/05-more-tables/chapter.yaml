@@ -1,0 +1,9 @@
+title: "Bảng nhân 3, 4, 6, 7, 8 và 9"
+budget: 14
+concepts: []
+figures: [s3-mt-opening, s3-mt-fours, s3-mt-eights, s3-mt-threes, s3-mt-nines, s3-mt-sevens, s3-mt-game, s3-mt-practice]
+sources: [vandewalle2019, qiu2014]
+source: content/S3-multiplying-and-dividing/05-more-tables/chapter.yaml
+source_hash: "85eec768"
+translator: agent
+reviewed_by: ""
