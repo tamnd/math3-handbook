@@ -96,7 +96,7 @@ return s * h / 3
 ::: example ex:li-opening (The work in the opening figure)
 In @fig:li-work-along-curve, $\mathbf{F}(x, y) = (y + 0.4, \, 0.6)$ and $\boldsymbol{\gamma}(t) = (t, \sin t)$ for $0 \le t \le 2\pi$. Then $\boldsymbol{\gamma}'(t) = (1, \cos t)$ and $\mathbf{F}(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t) = \sin t + 0.4 + 0.6 \cos t$. The integrals of $\sin t$ and $\cos t$ over a full period are 0, so
 $$ \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r} = \int_0^{2\pi} (\sin t + 0.4 + 0.6\cos t) \, dt = 0.8\pi \approx 2.51 . $$
-The integrand is negative between its two zeros near $t = 2.5$ and $t = 4.2$, the dashed part of the curve.
+The integrand is negative between its two zeros near $t = 2.95$ and $t = 5.39$, the dashed part of the curve.
 :::
 
 ::: example ex:li-circle (Around the unit circle)
