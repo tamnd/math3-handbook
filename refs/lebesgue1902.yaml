@@ -1,0 +1,10 @@
+key: lebesgue1902
+type: article
+authors: [Henri Lebesgue]
+title: "Intégrale, longueur, aire"
+journal: Annali di Matematica Pura ed Applicata
+volume: 7
+pages: 231-359
+year: 1902
+doi: 10.1007/BF02420592
+note: In French. Lebesgue's thesis, which defines the measure of a set and the Lebesgue integral, and proves that a bounded function is Riemann integrable exactly when its set of discontinuities has measure zero.

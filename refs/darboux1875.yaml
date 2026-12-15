@@ -1,0 +1,11 @@
+key: darboux1875
+type: article
+authors: [Gaston Darboux]
+title: "Mémoire sur les fonctions discontinues"
+journal: Annales scientifiques de l'École Normale Supérieure
+volume: 4
+pages: 57-112
+year: 1875
+doi: 10.24033/asens.122
+open: true
+note: In French. Defines the lower and the upper sums and the lower and the upper integral, and proves that the sums converge as the mesh tends to 0. It also gives a derivative that is not continuous.

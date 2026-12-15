@@ -490,3 +490,76 @@
   home: N1/07-derivative/06-der-higher
   prerequisites: [continuously-differentiable]
   mathlib: ContDiff
+# N1 Calculus, Chapter 10
+- id: interval-partition
+  term:
+    en: partition of an interval
+  forms:
+    en: [partitions of an interval]
+  home: N1/10-riemann-integral/02-ri-darboux
+  prerequisites: [interval]
+- id: lower-sum
+  term:
+    en: lower sum
+  forms:
+    en: [lower sums]
+  home: N1/10-riemann-integral/02-ri-darboux
+  prerequisites: [interval-partition, infimum]
+- id: upper-sum
+  term:
+    en: upper sum
+  forms:
+    en: [upper sums]
+  home: N1/10-riemann-integral/02-ri-darboux
+  prerequisites: [interval-partition, supremum]
+- id: refinement
+  term:
+    en: refinement
+  forms:
+    en: [refinements, common refinement]
+  home: N1/10-riemann-integral/02-ri-darboux
+  prerequisites: [interval-partition]
+- id: lower-integral
+  term:
+    en: lower integral
+  home: N1/10-riemann-integral/03-ri-definition
+  prerequisites: [lower-sum, supremum]
+- id: upper-integral
+  term:
+    en: upper integral
+  home: N1/10-riemann-integral/03-ri-definition
+  prerequisites: [upper-sum, infimum]
+- id: riemann-integrable
+  term:
+    en: Riemann integrable
+  forms:
+    en: [integrable]
+  home: N1/10-riemann-integral/03-ri-definition
+  prerequisites: [lower-integral, upper-integral]
+- id: riemann-integral
+  term:
+    en: Riemann integral
+  forms:
+    en: [integral, integrals]
+  home: N1/10-riemann-integral/03-ri-definition
+  prerequisites: [riemann-integrable]
+  mathlib: intervalIntegral
+- id: tagged-partition
+  term:
+    en: tagged partition
+  forms:
+    en: [tagged partitions]
+  home: N1/10-riemann-integral/07-ri-riemann-sums
+  prerequisites: [interval-partition]
+- id: riemann-sum
+  term:
+    en: Riemann sum
+  forms:
+    en: [Riemann sums]
+  home: N1/10-riemann-integral/07-ri-riemann-sums
+  prerequisites: [tagged-partition]
+- id: mesh
+  term:
+    en: mesh
+  home: N1/10-riemann-integral/07-ri-riemann-sums
+  prerequisites: [interval-partition]

@@ -693,3 +693,24 @@ symbols:
     meaning: the class of the functions with k continuous derivatives on an interval, as C^k(I); C^{\infty} for all k
     concept: continuously-differentiable
     volume: N1
+  # N1 Calculus, Chapter 10
+  - latex: 'L(.)'
+    meaning: the lower sum L(f, P) of a bounded function f for a partition P; with f only, the lower integral L(f), the supremum of the lower sums
+    concept: lower-sum
+    volume: N1
+  - latex: 'U(.)'
+    meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
+    concept: upper-sum
+    volume: N1
+  - latex: '\int_{.}^{.} .'
+    meaning: the Riemann integral of f from a to b, as \int_a^b f or \int_a^b f(x) \, dx
+    concept: riemann-integral
+    volume: N1
+  - latex: 'S(., ., .)'
+    meaning: the Riemann sum of f for a partition P with tags t, as S(f, P, t)
+    concept: riemann-sum
+    volume: N1
+  - latex: '\operatorname{mesh}(.)'
+    meaning: the mesh of a partition, the largest width of its pieces
+    concept: mesh
+    volume: N1
