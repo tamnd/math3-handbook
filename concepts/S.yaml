@@ -3499,6 +3499,38 @@
   prerequisites: [transversal]
 
 # S12 Chapter 2
+- id: angle-sum-of-triangle
+  term:
+    en: angle sum of a triangle
+    vi: tổng các góc của tam giác
+  forms:
+    en: [angle sum, triangle angle sum]
+  home: S12/02-triangle-angle-sum/02-asum-proof
+  prerequisites: [triangle, angle-turn, alternate-angles, straight-angle]
+- id: exterior-angle
+  term:
+    en: exterior angle
+    vi: góc ngoài
+  forms:
+    en: [exterior angles]
+  home: S12/02-triangle-angle-sum/03-asum-exterior
+  prerequisites: [triangle, supplementary-angles, angle-sum-of-triangle]
+- id: interior-angle-of-polygon
+  term:
+    en: interior angle
+    vi: góc trong của đa giác
+  forms:
+    en: [interior angles, interior angle of a polygon]
+  home: S12/02-triangle-angle-sum/04-asum-polygons
+  prerequisites: [polygon, angle-turn]
+- id: angle-sum-of-polygon
+  term:
+    en: angle sum of a polygon
+    vi: tổng các góc trong của đa giác
+  forms:
+    en: [angle sum of polygons]
+  home: S12/02-triangle-angle-sum/04-asum-polygons
+  prerequisites: [interior-angle-of-polygon, angle-sum-of-triangle, diagonal]
 
 # S12 Chapter 3
 - id: ruler-compass-construction

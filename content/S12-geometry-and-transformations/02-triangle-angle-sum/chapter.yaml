@@ -1,0 +1,5 @@
+title: "Why do the angles of a triangle add up to 180°?"
+budget: 22
+concepts: [angle-sum-of-triangle, exterior-angle, interior-angle-of-polygon, angle-sum-of-polygon]
+figures: [s12-asum-opening, s12-asum-ball, s12-asum-proof, s12-asum-one-perp, s12-asum-exterior, s12-asum-star, s12-asum-diagonals, s12-asum-regular, s12-asum-dart, s12-asum-walk, s12-asum-tiles, s12-asum-pentagons, s12-asum-ex]
+sources: [jacobs2003, kiselev2006, kodaira1992c, rusczyk2011, joyce1996c, heath1921v1, oconnor1996p]
