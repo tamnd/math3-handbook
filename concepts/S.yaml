@@ -2644,6 +2644,14 @@
   prerequisites: [sum, division]
   mathlib: Finset.expect
 # S8 Chapter 9
+- id: pie-chart
+  term:
+    en: pie chart
+    vi: biểu đồ hình quạt tròn
+  forms:
+    en: [pie charts]
+  home: S8/09-which-graph/01-wgr-pie
+  prerequisites: [fraction, degree]
 # S8 Chapter 10
 # S8 Chapter 11
 # S9 Ratio and Rate

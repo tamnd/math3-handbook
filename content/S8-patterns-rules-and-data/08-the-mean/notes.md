@@ -8,7 +8,7 @@ Did you know? Thomas Simpson was the son of a weaver in England, born in 1710. H
 
 ## Where this goes
 
-In Chapter 9 you choose a graph to show a list of data, and the mean can go on the graph as a level line. In S9 (Ratio, Rates and Percent) you meet the average speed of a trip, which is a fair share of the distance to each hour. In S13 (Data and Chance) you meet other ways to describe the middle of a list, and you learn when to use each one. There you also measure how far the data spreads out from the middle.
+In Chapter 9 you choose a graph to show a list of data, and the mean can go on the graph as a level line. In S9 (Ratio and Rate) you meet the average speed of a trip, which is a fair share of the distance to each hour. In S13 (Data and Chance) you meet other ways to describe the middle of a list, and you learn when to use each one. There you also measure how far the data spreads out from the middle.
 
 ## For the adult who reads with the child
 
