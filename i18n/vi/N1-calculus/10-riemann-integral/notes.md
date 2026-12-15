@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/N1-calculus/10-riemann-integral/notes.md
-source_hash: "d3ed4ade"
+source_hash: "aa046f4f"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Trong luận án năm 1902, Henri Lebesgue đo các tập thay vì đo các kho�
 
 ## Đi tiếp từ đây
 
-Chương 11 chứng minh định lý cơ bản của giải tích: tích phân của $f$ từ $a$ đến $x$ là một nguyên hàm của $f$ khi $f$ liên tục, và một tích phân là độ thay đổi của một nguyên hàm bất kỳ. Định lý này nối tích phân của chương này với đạo hàm của Chương 7, và nó tính được hầu hết các tích phân mà chương này chỉ ước lượng bằng các tổng. Chương 12 mở rộng tích phân cho hàm không bị chặn và cho khoảng vô hạn bằng giới hạn. Chương 13 dùng định lý giá trị trung bình có trọng (@prop:ri-weighted-mean-value) cho dạng tích phân của phần dư trong định lý Taylor, và Chương 14 dùng @exr:ri-change-one-point và bổ đề về dao động cho tích phân của giới hạn của các hàm. Chương 16 định nghĩa lôgarit là một tích phân, $\log x = \int_1^x dt/t$. Tập sách về độ đo và tích phân xây dựng tích phân Lebesgue, chứng minh tiêu chuẩn Lebesgue, và chỉ ra rằng tích phân Riemann là một trường hợp riêng.
+Chương 11 chứng minh định lý cơ bản của giải tích: tích phân của $f$ từ $a$ đến $x$ là một nguyên hàm của $f$ khi $f$ liên tục, và một tích phân là độ thay đổi của một nguyên hàm bất kỳ. Định lý này nối tích phân của chương này với đạo hàm của Chương 7, và nó tính được hầu hết các tích phân mà chương này chỉ ước lượng bằng các tổng. Chương 12 mở rộng tích phân cho hàm không bị chặn và cho khoảng vô hạn bằng giới hạn. Chương 13 dùng định lý giá trị trung bình có trọng (@prop:ri-weighted-mean-value) cho dạng tích phân của phần dư trong định lý Taylor, và Chương 14 dùng @exr:ri-change-one-point và bổ đề về dao động cho tích phân của giới hạn của các hàm. Chương 16 định nghĩa lôgarit là một tích phân, $\ln x = \int_1^x dt/t$. Tập sách về độ đo và tích phân xây dựng tích phân Lebesgue, chứng minh tiêu chuẩn Lebesgue, và chỉ ra rằng tích phân Riemann là một trường hợp riêng.
 
 ## Sách khác
 
