@@ -3174,6 +3174,23 @@
   home: S14/05-parallel-perpendicular/02-ppl-perpendicular
   prerequisites: [reciprocal]
 
+- id: system-of-equations
+  term:
+    en: system of equations
+    vi: hệ phương trình
+  forms:
+    en: [systems of equations]
+  home: S14/06-two-conditions/01-tcs-systems
+  prerequisites: [linear-equation-in-two-variables, solution]
+- id: solution-of-system
+  term:
+    en: solution of a system
+    vi: nghiệm của hệ
+  forms:
+    en: [solutions of a system, solutions of the system, solution of the system]
+  home: S14/06-two-conditions/01-tcs-systems
+  prerequisites: [system-of-equations, solution]
+
 # S15 Polynomials and Quadratic Equations
 - id: power
   term:
