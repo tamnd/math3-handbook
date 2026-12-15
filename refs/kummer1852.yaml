@@ -1,0 +1,11 @@
+key: kummer1852
+type: article
+authors: [Ernst Eduard Kummer]
+title: Über die Ergänzungssätze zu den allgemeinen Reciprocitätsgesetzen
+journal: Journal für die reine und angewandte Mathematik
+volume: 44
+year: 1852
+pages: 93-146
+doi: 10.1515/crll.1852.44.93
+open: false
+note: In German. Contains the rule that the exponent of a prime p in a binomial coefficient is the number of carries in an addition in base p.

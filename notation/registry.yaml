@@ -2142,6 +2142,9 @@ symbols:
     meaning: the p-adic valuation of a nonzero rational number x, the exponent of the prime p in x
     concept: p-adic-absolute-value
     volume: N3
+    local:
+      - scope: T1
+        meaning: the p-adic valuation of a nonzero integer n, the largest k with p^k dividing n
   - latex: '|x|_p'
     meaning: the p-adic absolute value of a rational number x, p^{-v_p(x)} for x nonzero and 0 for x = 0
     concept: p-adic-absolute-value
@@ -2270,6 +2273,35 @@ symbols:
   # T1 Elementary Number Theory, Chapter 9
   - latex: '\mathbb{Z}[\sqrt{-2}]'
     meaning: the ring of the numbers a + b sqrt(-2) with integers a and b
+    volume: T1
+  # T1 Elementary Number Theory, Chapter 10
+  - latex: '\pi(.)'
+    meaning: the number of primes p with p at most x
+    concept: prime-counting-function
+    volume: T1
+  - latex: '\theta(.)'
+    meaning: Chebyshev's function, the sum of log p over the primes p at most x
+    concept: chebyshev-function
+    volume: T1
+  - latex: '\psi(.)'
+    meaning: Chebyshev's function, the sum of Lambda(n) over n at most x
+    concept: chebyshev-function
+    volume: T1
+  - latex: 's_p(.)'
+    meaning: the sum of the digits of n in base p
+    concept: legendre-formula
+    volume: T1
+  - latex: 'n\#'
+    meaning: the primorial, the product of the primes p at most n
+    concept: primorial
+    volume: T1
+  - latex: '\Phi_n(.)'
+    meaning: the n-th cyclotomic polynomial, the product of x - zeta over the primitive n-th roots of unity zeta
+    concept: cyclotomic-polynomial
+    volume: T1
+  - latex: '\operatorname{li}(.)'
+    meaning: the logarithmic integral, the integral of 1/log t from 2 to x
+    concept: prime-number-theorem
     volume: T1
   # D2 Combinatorics, Chapter 2
   - latex: '\operatorname{PP}(., ., .)'

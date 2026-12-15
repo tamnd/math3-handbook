@@ -1,0 +1,11 @@
+key: hadamard1896
+type: article
+authors: [Jacques Hadamard]
+title: Sur la distribution des zéros de la fonction ζ(s) et ses conséquences arithmétiques
+journal: Bulletin de la Société Mathématique de France
+volume: 24
+year: 1896
+pages: 199-220
+doi: 10.24033/bsmf.545
+open: true
+note: In French. Proves that the zeta function has no zeros on the line Re s = 1, and deduces the prime number theorem.

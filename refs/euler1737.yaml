@@ -1,0 +1,11 @@
+key: euler1737
+type: article
+authors: [Leonhard Euler]
+title: Variae observationes circa series infinitas
+journal: Commentarii Academiae Scientiarum Petropolitanae
+volume: 9
+year: 1737
+pages: 160-188
+url: https://scholarlycommons.pacific.edu/euler-works/72/
+open: true
+note: In Latin, Eneström number E72, printed in 1744. Contains the product formula for the sum of 1/n^s over the primes and the divergence of the sum of 1/p.

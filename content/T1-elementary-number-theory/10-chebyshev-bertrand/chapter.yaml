@@ -1,0 +1,5 @@
+title: 'Chebyshev''s bounds and Bertrand''s postulate'
+budget: 24
+concepts: [prime-counting-function, chebyshev-function, p-adic-valuation, legendre-formula, kummer-theorem, primorial, prime-number-theorem, bertrand-postulate, cyclotomic-polynomial, dirichlet-theorem-primes]
+figures: [t1-cheb-opening, t1-cheb-gauss-table, t1-cheb-legendre-formula, t1-cheb-kummer, t1-cheb-central, t1-cheb-primorial, t1-cheb-bertrand-chain, t1-cheb-reciprocals, t1-cheb-progressions]
+sources: [chebyshev1852, bertrand1845, ramanujan1919, erdos1932, erdos1938, legendre1798, legendre1808, kummer1852, euler1737, mertens1874, hadamard1896, vallee1896, dirichlet1837, greentao2008, hardy2008, apostol1974, irelandrosen1990]

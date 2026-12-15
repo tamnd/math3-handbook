@@ -1,0 +1,10 @@
+key: chebyshev1852
+type: article
+authors: [Pafnuty Lvovich Chebyshev]
+title: Mémoire sur les nombres premiers
+journal: Journal de mathématiques pures et appliquées
+volume: 17
+year: 1852
+pages: 366-390
+open: true
+note: In French. Bounds psi(x) between 0.92129 x and 1.10555 x for large x by a ratio of factorials, and proves Bertrand's postulate.

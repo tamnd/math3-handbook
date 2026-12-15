@@ -1,0 +1,11 @@
+key: mertens1874
+type: article
+authors: [Franz Mertens]
+title: Ein Beitrag zur analytischen Zahlentheorie
+journal: Journal für die reine und angewandte Mathematik
+volume: 78
+year: 1874
+pages: 46-62
+doi: 10.1515/crll.1874.78.46
+open: false
+note: In German. Proves that the sum of 1/p over the primes up to x equals log log x plus a constant plus an error of order 1/log x, and the product theorem for 1 - 1/p.

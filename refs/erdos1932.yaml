@@ -1,0 +1,10 @@
+key: erdos1932
+type: article
+authors: [Paul Erdős]
+title: Beweis eines Satzes von Tschebyschef
+journal: Acta Litterarum ac Scientiarum Regiae Universitatis Hungaricae Francisco-Josephinae, Sectio Scientiarum Mathematicarum
+volume: 5
+year: 1932
+pages: 194-198
+open: true
+note: In German. Proves Bertrand's postulate with the central binomial coefficient and the bound 4^n for the product of the primes up to n.

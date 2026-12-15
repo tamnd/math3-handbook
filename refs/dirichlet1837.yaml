@@ -1,0 +1,8 @@
+key: dirichlet1837
+type: article
+authors: [Johann Peter Gustav Lejeune Dirichlet]
+title: Beweis des Satzes, dass jede unbegrenzte arithmetische Progression, deren erstes Glied und Differenz ganze Zahlen ohne gemeinschaftlichen Factor sind, unendlich viele Primzahlen enthält
+journal: Abhandlungen der Königlichen Preussischen Akademie der Wissenschaften zu Berlin
+year: 1837
+open: true
+note: In German, read to the Academy in 1837 and printed in 1839. Proves that each class a modulo n with gcd(a, n) = 1 contains infinitely many primes, with characters and L-series.

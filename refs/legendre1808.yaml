@@ -1,0 +1,10 @@
+key: legendre1808
+type: book
+authors: [Adrien-Marie Legendre]
+title: Essai sur la théorie des nombres
+edition: second
+publisher: Courcier
+address: Paris
+year: 1808
+open: true
+note: In French. Gives the formula x/(log x - 1.08366) for the number of primes up to x, and the exponent of a prime in n!.

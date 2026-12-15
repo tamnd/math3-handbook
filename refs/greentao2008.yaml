@@ -1,0 +1,11 @@
+key: greentao2008
+type: article
+authors: [Ben Green, Terence Tao]
+title: The primes contain arbitrarily long arithmetic progressions
+journal: Annals of Mathematics
+volume: 167
+year: 2008
+pages: 481-547
+doi: 10.4007/annals.2008.167.481
+open: true
+note: Proves that for every k the primes contain an arithmetic progression of length k. The preprint appeared in 2004.

@@ -592,3 +592,82 @@
   home: T1/09-diophantine/06-dio-flt
   prerequisites: [diophantine-equation]
   mathlib: FermatLastTheoremFor
+# T1 Elementary Number Theory, Chapter 10
+- id: prime-counting-function
+  term:
+    en: prime-counting function
+    vi: hàm đếm số nguyên tố
+  home: T1/10-chebyshev-bertrand/01-cheb-counting
+  prerequisites: [prime]
+  mathlib: Nat.primeCounting
+- id: chebyshev-function
+  term:
+    en: Chebyshev functions
+    vi: các hàm Chebyshev
+  forms:
+    en: [Chebyshev function, Chebyshev's function, Chebyshev's functions]
+  home: T1/10-chebyshev-bertrand/01-cheb-counting
+  prerequisites: [prime, von-mangoldt-function]
+- id: p-adic-valuation
+  term:
+    en: p-adic valuation
+    vi: định giá p-adic
+  forms:
+    en: [$p$-adic valuation, valuation]
+  home: T1/10-chebyshev-bertrand/02-cheb-legendre-formula
+  prerequisites: [prime, fundamental-theorem-of-arithmetic]
+  mathlib: padicValNat
+- id: legendre-formula
+  term:
+    en: Legendre formula
+    vi: công thức Legendre
+  forms:
+    en: [Legendre's formula]
+  home: T1/10-chebyshev-bertrand/02-cheb-legendre-formula
+  prerequisites: [p-adic-valuation, factorial, base-representation]
+  mathlib: Nat.Prime.multiplicity_factorial
+- id: kummer-theorem
+  term:
+    en: Kummer's theorem
+    vi: định lý Kummer
+  home: T1/10-chebyshev-bertrand/02-cheb-legendre-formula
+  prerequisites: [legendre-formula, binomial-coefficient]
+  mathlib: Nat.Prime.multiplicity_choose
+- id: primorial
+  term:
+    en: primorial
+    vi: giai thừa nguyên tố
+  home: T1/10-chebyshev-bertrand/04-cheb-bounds
+  prerequisites: [prime]
+  mathlib: primorial
+- id: prime-number-theorem
+  term:
+    en: prime number theorem
+    vi: định lý số nguyên tố
+  home: T1/10-chebyshev-bertrand/04-cheb-bounds
+  prerequisites: [prime-counting-function, natural-logarithm]
+- id: bertrand-postulate
+  term:
+    en: Bertrand's postulate
+    vi: định đề Bertrand
+  home: T1/10-chebyshev-bertrand/05-cheb-bertrand
+  prerequisites: [prime, binomial-coefficient]
+  mathlib: Nat.exists_prime_lt_and_le_two_mul
+- id: cyclotomic-polynomial
+  term:
+    en: cyclotomic polynomial
+    vi: đa thức chia đường tròn
+  forms:
+    en: [cyclotomic polynomials]
+  home: T1/10-chebyshev-bertrand/07-cheb-progressions
+  prerequisites: [polynomial, euler-phi]
+  mathlib: Polynomial.cyclotomic
+- id: dirichlet-theorem-primes
+  term:
+    en: Dirichlet's theorem
+    vi: định lý Dirichlet
+  forms:
+    en: [Dirichlet's theorem on primes in progressions]
+  home: T1/10-chebyshev-bertrand/07-cheb-progressions
+  prerequisites: [prime, congruence]
+  mathlib: Nat.setOf_prime_and_eq_mod_infinite

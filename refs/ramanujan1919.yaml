@@ -1,0 +1,10 @@
+key: ramanujan1919
+type: article
+authors: [Srinivasa Ramanujan]
+title: A proof of Bertrand's postulate
+journal: Journal of the Indian Mathematical Society
+volume: 11
+year: 1919
+pages: 181-182
+open: true
+note: A short proof of Bertrand's postulate by bounds on log Gamma, with the counts of primes between x/2 and x that led to the Ramanujan primes.
