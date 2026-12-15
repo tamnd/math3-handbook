@@ -1,0 +1,9 @@
+title: "Trăm, chục và đơn vị"
+budget: 14
+concepts: [base-ten-blocks, place-value-chart, three-digit-number, expanded-form]
+figures: [s2-hundreds-opening, s2-one-ten-hundred, s2-ten-rods-flat, s2-count-hundreds, s2-chart-246, s2-swap-digits, s2-zero-place, s2-arrow-cards, s2-other-ways-246, s2-game-biggest, s2-practice-blocks]
+sources: [ifrah2000, vandewalle2019, ma1999, wu2011]
+source: content/S2-adding-and-subtracting/01-hundreds-tens-ones/chapter.yaml
+source_hash: "1d970827"
+translator: agent
+reviewed_by: ""
