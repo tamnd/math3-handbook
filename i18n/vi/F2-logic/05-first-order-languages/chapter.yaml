@@ -1,0 +1,9 @@
+title: "Ngôn ngữ bậc nhất và cấu trúc"
+budget: 34
+concepts: [first-order-language, constant-symbol, function-symbol, relation-symbol, first-order-term, first-order-formula, free-occurrence, first-order-sentence, first-order-structure, variable-assignment, satisfaction-relation, model-of-theory, valid-formula, term-substitution, substitutable-term, first-order-substructure, structure-isomorphism, prenex-normal-form]
+figures: [f2-fol-opening, f2-fol-term-tree, f2-fol-free-bound, f2-fol-structure-tables, f2-fol-digraph-structure, f2-fol-satisfaction-recursion, f2-fol-capture, f2-fol-isomorphism, f2-fol-zq-orders, f2-fol-prenex-steps]
+sources: [frege1879, peirce1885, tarski1971, enderton2001, ebbinghaus2021, vandalen2013]
+source: content/F2-logic/05-first-order-languages/chapter.yaml
+source_hash: "51f304c1"
+translator: agent
+reviewed_by: ""

@@ -1,0 +1,7 @@
+# The labels of figs/F2/f2-fol-capture.py in Vietnamese.
+'naive': 'thế ngây thơ'
+'rename first': 'đổi tên trước'
+'$\text{replace } x \text{ by } y$': '$\text{thay } x \text{ bởi } y$'
+'captured: false in each strict order': 'bị bắt: sai trong mọi thứ tự chặt'
+'$\text{rename } y \text{ to } z$': '$\text{đổi tên } y \text{ thành } z$'
+'$\text{the new } y \text{ stays free}$': '$y \text{ mới vẫn tự do}$'

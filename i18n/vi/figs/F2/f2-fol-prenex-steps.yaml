@@ -1,0 +1,6 @@
+# The labels of figs/F2/f2-fol-prenex-steps.py in Vietnamese.
+'given': 'cho trước'
+'push the negation inward (part 1)': 'đẩy phủ định vào trong (phần 1)'
+'pull the first quantifier out (part 3)': 'kéo lượng từ thứ nhất ra (phần 3)'
+'rename the bound $x$ to $z$': 'đổi tên $x$ ràng buộc thành $z$'
+'pull the second quantifier out (part 4)': 'kéo lượng từ thứ hai ra (phần 4)'

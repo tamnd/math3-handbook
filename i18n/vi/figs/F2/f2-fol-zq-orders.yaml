@@ -1,0 +1,5 @@
+# The labels of figs/F2/f2-fol-zq-orders.py in Vietnamese.
+'least element': 'phần tử nhỏ nhất'
+'no element': 'không có phần tử'
+'$\text{true in } \mathbb{N} \text{, false in } \mathbb{Z}$': '$\text{đúng trong } \mathbb{N} \text{, sai trong } \mathbb{Z}$'
+'$\text{false in } \mathbb{Z} \text{, true in } \mathbb{Q}$': '$\text{sai trong } \mathbb{Z} \text{, đúng trong } \mathbb{Q}$'
