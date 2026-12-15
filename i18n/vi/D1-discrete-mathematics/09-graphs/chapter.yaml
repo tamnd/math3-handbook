@@ -1,0 +1,9 @@
+title: Đồ thị
+budget: 26
+concepts: [multigraph, simple-graph, graph-vertex, graph-edge, adjacent-vertices, neighbourhood, vertex-degree, regular-graph, degree-sequence, complete-graph, path-graph, cycle-graph, bipartite-graph, complete-bipartite-graph, hypercube-graph, petersen-graph, subgraph, induced-subgraph, complement-graph, graph-isomorphism, graph-invariant, adjacency-list]
+figures: [d1-konigsberg, d1-graph-gallery, d1-handshake, d1-subgraph-induced, d1-complement, d1-isomorphic-pair, d1-non-isomorphic, d1-adjacency]
+sources: [west2001, diestel2017, bondy2008, lovasz2003, levin2019, euler1741, biggs1986, sylvester1878, havel1955, hakimi1962, babai2016]
+source: content/D1-discrete-mathematics/09-graphs/chapter.yaml
+source_hash: "0b22b940"
+translator: agent
+reviewed_by: ""
