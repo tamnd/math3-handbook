@@ -1028,6 +1028,20 @@
   home: S5/03-equivalent/03-simplest-fraction
   prerequisites: [equivalent-fractions, numerator, denominator]
   mathlib: Rat.reduced
+# Chapter 10
+- id: reciprocal
+  term:
+    en: reciprocal
+    vi: số nghịch đảo
+    zh-CN: 倒数
+    ja: 逆数
+  reading:
+    ja: ぎゃくすう
+  forms:
+    en: [reciprocals]
+  home: S5/10-dividing/03-reciprocals
+  prerequisites: [fraction]
+  mathlib: Inv.inv
 
 # S9 Ratio and Rate
 # Chapter 1
