@@ -1,0 +1,11 @@
+key: mobius1832
+type: article
+authors: [August Ferdinand Möbius]
+title: Über eine besondere Art von Umkehrung der Reihen
+journal: Journal für die reine und angewandte Mathematik
+volume: 9
+year: 1832
+pages: 105-123
+doi: 10.1515/crll.1832.9.105
+open: false
+note: In German. On a special kind of inversion of series. It inverts the relation between the coefficients of a power series and of the series of its values at x, x^2, x^3 and so on, and the coefficients that appear are the values of the function now called mu(n).

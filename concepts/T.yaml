@@ -249,3 +249,125 @@
   home: T1/04-reciprocity/06-rcp-jacobi
   prerequisites: [legendre-symbol, quadratic-reciprocity]
   mathlib: jacobiSym
+
+# T1 Elementary Number Theory, Chapter 5
+- id: arithmetic-function
+  term:
+    en: arithmetic function
+    vi: hàm số học
+  forms:
+    en: [arithmetic functions]
+  home: T1/05-arithmetic-functions/01-arf-functions
+  prerequisites: [divides]
+  mathlib: ArithmeticFunction
+- id: divisor-count-function
+  term:
+    en: divisor function
+    vi: hàm số ước
+  forms:
+    en: [number of divisors]
+  home: T1/05-arithmetic-functions/01-arf-functions
+  prerequisites: [arithmetic-function, divides]
+  mathlib: ArithmeticFunction.sigma
+- id: divisor-sum-function
+  term:
+    en: sum-of-divisors function
+    vi: hàm tổng các ước
+  forms:
+    en: [sum of divisors, sum of the divisors]
+  home: T1/05-arithmetic-functions/01-arf-functions
+  prerequisites: [arithmetic-function, divides]
+  mathlib: ArithmeticFunction.sigma
+- id: mobius-function
+  term:
+    en: Möbius function
+    vi: hàm Möbius
+  home: T1/05-arithmetic-functions/01-arf-functions
+  prerequisites: [arithmetic-function, prime-factorization]
+  mathlib: ArithmeticFunction.moebius
+- id: liouville-function
+  term:
+    en: Liouville function
+    vi: hàm Liouville
+  forms:
+    en: ["Liouville's function"]
+  home: T1/05-arithmetic-functions/01-arf-functions
+  prerequisites: [arithmetic-function, prime-factorization]
+- id: von-mangoldt-function
+  term:
+    en: von Mangoldt function
+    vi: hàm von Mangoldt
+  forms:
+    en: ["von Mangoldt's function"]
+  home: T1/05-arithmetic-functions/01-arf-functions
+  prerequisites: [arithmetic-function, prime]
+  mathlib: ArithmeticFunction.vonMangoldt
+- id: multiplicative-function
+  term:
+    en: multiplicative function
+    vi: hàm nhân tính
+  forms:
+    en: [multiplicative functions]
+  home: T1/05-arithmetic-functions/02-arf-multiplicative
+  prerequisites: [arithmetic-function, coprime]
+  mathlib: ArithmeticFunction.IsMultiplicative
+- id: completely-multiplicative-function
+  term:
+    en: completely multiplicative function
+    vi: hàm nhân tính hoàn toàn
+  forms:
+    en: [completely multiplicative functions]
+  home: T1/05-arithmetic-functions/02-arf-multiplicative
+  prerequisites: [multiplicative-function]
+- id: perfect-number
+  term:
+    en: perfect number
+    vi: số hoàn hảo
+  forms:
+    en: [perfect numbers]
+  home: T1/05-arithmetic-functions/03-arf-perfect
+  prerequisites: [divisor-sum-function]
+  mathlib: Nat.Perfect
+- id: mersenne-number
+  term:
+    en: Mersenne number
+    vi: số Mersenne
+  forms:
+    en: [Mersenne numbers]
+  home: T1/05-arithmetic-functions/03-arf-perfect
+  prerequisites: [prime]
+  mathlib: mersenne
+- id: mersenne-prime
+  term:
+    en: Mersenne prime
+    vi: số nguyên tố Mersenne
+  forms:
+    en: [Mersenne primes]
+  home: T1/05-arithmetic-functions/03-arf-perfect
+  prerequisites: [mersenne-number, prime]
+- id: dirichlet-convolution
+  term:
+    en: Dirichlet convolution
+    vi: tích chập Dirichlet
+  forms:
+    en: [Dirichlet product, Dirichlet products]
+  home: T1/05-arithmetic-functions/04-arf-convolution
+  prerequisites: [arithmetic-function]
+  mathlib: ArithmeticFunction
+- id: mobius-inversion
+  term:
+    en: Möbius inversion formula
+    vi: công thức nghịch đảo Möbius
+  forms:
+    en: [Möbius inversion]
+  home: T1/05-arithmetic-functions/05-arf-mobius
+  prerequisites: [mobius-function, dirichlet-convolution]
+  mathlib: ArithmeticFunction.sum_eq_iff_sum_mul_moebius_eq
+- id: dirichlet-hyperbola-method
+  term:
+    en: hyperbola method
+    vi: phương pháp hyperbol
+  forms:
+    en: ["Dirichlet's hyperbola method"]
+  home: T1/05-arithmetic-functions/06-arf-averages
+  prerequisites: [divisor-count-function]

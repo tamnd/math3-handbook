@@ -1,0 +1,11 @@
+key: gimps
+type: web
+authors: [Great Internet Mersenne Prime Search]
+last_names: [GIMPS]
+title: List of known Mersenne prime numbers
+publisher: Mersenne Research, Inc.
+year: 2024
+url: https://www.mersenne.org/primes/
+accessed: 2026-12-15
+open: true
+note: The table of the 52 known Mersenne primes, with the year and the discoverer of each. The largest, 2^136279841 - 1 with 41,024,320 digits, was found on 12 October 2024.

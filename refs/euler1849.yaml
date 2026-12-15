@@ -1,0 +1,12 @@
+key: euler1849
+type: chapter
+authors: [Leonhard Euler]
+title: De numeris amicabilibus
+booktitle: Commentationes arithmeticae collectae, volume 2
+publisher: Imperial Academy of Sciences
+address: Saint Petersburg
+year: 1849
+pages: 627-636
+url: https://scholarlycommons.pacific.edu/euler-works/798/
+open: true
+note: In Latin. Enestroem number E798, written about 1747 and printed after Euler's death. It proves that every even perfect number has the form of Euclid, 2^(k-1)(2^k - 1) with 2^k - 1 prime, and studies amicable pairs. Reprinted in the Opera Omnia, series 1, volume 5, pages 353 to 365.

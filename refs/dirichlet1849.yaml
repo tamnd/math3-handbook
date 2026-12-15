@@ -1,0 +1,10 @@
+key: dirichlet1849
+type: article
+authors: [Peter Gustav Lejeune Dirichlet]
+last_names: [Dirichlet]
+title: Über die Bestimmung der mittleren Werthe in der Zahlentheorie
+journal: Abhandlungen der Königlichen Akademie der Wissenschaften zu Berlin, Mathematische Abhandlungen
+year: 1849
+pages: 69-83
+open: true
+note: In German. On the mean values of arithmetic functions. It proves that the sum of tau(n) for n up to x is x log x + (2 gamma - 1) x with an error of the order of the square root of x, by the hyperbola method, and finds the mean value of phi(n). Reprinted in his Werke, volume 2, pages 49 to 66.

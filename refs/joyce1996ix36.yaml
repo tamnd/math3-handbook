@@ -1,0 +1,10 @@
+key: joyce1996ix36
+type: web
+authors: [David E. Joyce]
+title: "Euclid's Elements, Book IX, Proposition 36"
+publisher: Clark University
+year: 1996
+url: https://mathcs.clarku.edu/~djoyce/java/elements/bookIX/propIX36.html
+accessed: 2026-12-15
+open: true
+note: A web edition of the last proposition of Book IX, that 2^(k-1)(2^k - 1) is perfect when 2^k - 1 is prime, with Euclid's proof and a guide to it.
