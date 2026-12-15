@@ -751,6 +751,11 @@ symbols:
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
     volume: N1
+  # N1 Calculus, Chapter 11
+  - latex: '[G]_{a}^{b}'
+    meaning: the change G(b) - G(a) of a function G, usually an antiderivative, from a to b
+    concept: antiderivative
+    volume: N1
   # D1 Discrete Mathematics, Chapter 1
   - latex: '[n]'
     meaning: the set {1, 2, ..., n} of the first n positive integers

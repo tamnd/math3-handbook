@@ -1,0 +1,5 @@
+title: The fundamental theorem of calculus
+budget: 26
+concepts: [integral-function, antiderivative]
+figures: [n1-area-function, n1-ftc-strip, n1-ftc-chain, n1-antiderivative-family, n1-parts-area, n1-substitution-stretch, n1-ftc-log-area, n1-log-product]
+sources: [abbott2015, spivak2008, rudin1976, hairer2008, stillwell2010, grabiner1983, bressoud2008, lebesgue1902, oconnor1998l, oconnor2000n, oconnor2013v]

@@ -767,3 +767,18 @@
   home: N1/16-elementary-functions/08-elem-hyperbolic
   prerequisites: [exponential-function]
   mathlib: Real.cosh
+# N1 Calculus, Chapter 11
+- id: integral-function
+  term:
+    en: integral function
+  forms:
+    en: [integral functions]
+  home: N1/11-fundamental-theorem-calculus/01-ftc-integral-function
+  prerequisites: [riemann-integral]
+- id: antiderivative
+  term:
+    en: antiderivative
+  forms:
+    en: [antiderivatives]
+  home: N1/11-fundamental-theorem-calculus/03-ftc-second
+  prerequisites: [derivative]
