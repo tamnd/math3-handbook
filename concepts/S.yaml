@@ -886,18 +886,6 @@
   home: S5/01-equal-parts/03-more-parts
   prerequisites: [fraction]
   mathlib: Rat.den
-- id: common-denominator
-  term:
-    en: common denominator
-    vi: mẫu số chung
-    zh-CN: 公分母
-    ja: 公分母
-  reading:
-    ja: こうぶんぼ
-  forms:
-    en: [common denominators]
-  home: S5/04-comparing/04-common-denominator
-  prerequisites: [fraction, denominator]
 - id: unit-segment
   term:
     en: unit segment
@@ -910,6 +898,30 @@
     en: [unit segments]
   home: S5/02-number-line/01-zero-to-one
   prerequisites: [number-line, fraction]
+- id: common-denominator
+  term:
+    en: common denominator
+    vi: mẫu số chung
+    zh-CN: 公分母
+    ja: 公分母
+  reading:
+    ja: こうぶんぼ
+  forms:
+    en: [common denominators]
+  home: S5/04-comparing/04-common-denominator
+  prerequisites: [fraction, denominator]
+- id: like-fractions
+  term:
+    en: like fractions
+    vi: phân số cùng mẫu số
+    zh-CN: 同分母分数
+    ja: 同分母分数
+  reading:
+    ja: どうぶんぼぶんすう
+  forms:
+    en: [like fraction]
+  home: S5/05-same-denominator/01-joining-parts
+  prerequisites: [fraction, denominator]
 - id: least-common-denominator
   term:
     en: least common denominator
