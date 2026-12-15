@@ -1,0 +1,9 @@
+title: Bây giờ là mấy giờ?
+budget: 14
+concepts: [minute, hour, quarter-past, quarter-to, week]
+figures: [s2-time-opening, s2-time-fives, s2-time-quarters, s2-time-digital, s2-time-elapsed, s2-time-game, s2-time-week, s2-time-practice]
+sources: [oconnor2000z, vandewalle2019]
+source: content/S2-adding-and-subtracting/11-what-time/chapter.yaml
+source_hash: "bd8f04ba"
+translator: agent
+reviewed_by: ""

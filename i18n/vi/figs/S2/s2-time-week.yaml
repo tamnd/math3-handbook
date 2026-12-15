@@ -1,0 +1,12 @@
+# The labels of figs/S2/s2-time-week.py in Vietnamese.
+'Mon': 'T2'
+'Tue': 'T3'
+'Wed': 'T4'
+'Thu': 'T5'
+'Fri': 'T6'
+'Sat': 'T7'
+'Sun': 'CN'
+'$7$ days': '$7$ ngày'
+'$3$ days': '$3$ ngày'
+'today': 'hôm nay'
+'birthday': 'sinh nhật'
