@@ -1,7 +1,7 @@
 ---
 title: Định lý phần dư Trung Hoa
 source: content/F1-proofs/09-primes-congruences/06-chinese-remainder.md
-source_hash: "1a8a51f4"
+source_hash: "30bbfb64"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ x = a \cdot vn + b \cdot um . $$
 Theo môđun $m$, số này là $a \cdot 1 + b \cdot 0 = a$, và theo môđun $n$, nó là $a \cdot 0 + b \cdot 1 = b$.
 
 Về tính duy nhất, cho $x'$ là một nghiệm thứ hai. Khi đó $m \mid x' - x$ và $n \mid x' - x$. Vì $\gcd(m, n) = 1$, nên cũng có $mn \mid x' - x$ (@cor:div-coprime-product).
+:::
+
+::: lean thm:chinese-remainder
 :::
 
 Đây là **định lý phần dư Trung Hoa**. Tên của nó đến từ bài toán cổ nhất được biết thuộc loại này, trong cuốn sách Trung Hoa của Sunzi, viết vào khoảng giữa thế kỷ 3 và thế kỷ 5. Với bài toán quả trứng, $m = 3$ và $n = 5$, và $2 \cdot 3 + (-1) \cdot 5 = 1$, nên $u = 2$ và $v = -1$. Chứng minh cho

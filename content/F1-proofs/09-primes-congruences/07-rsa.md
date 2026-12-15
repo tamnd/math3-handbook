@@ -42,6 +42,9 @@ $$ m^{ed} = m \cdot \left(m^{p-1}\right)^{k(q-1)} \equiv m \cdot 1 = m \pmod{p} 
 In the same way $m^{ed} \equiv m \pmod{q}$. So $m^{ed}$ and $m$ both solve the pair $x \equiv m \pmod{p}$, $x \equiv m \pmod{q}$. The primes $p$ and $q$ are coprime, so the uniqueness in @thm:chinese-remainder gives $m^{ed} \equiv m \pmod{pq}$.
 :::
 
+::: lean prop:pc-rsa-correct
+:::
+
 So Bob gets $c^d = (m^e)^d = m^{ed} \equiv m \pmod{n}$, and since $0 \leq m < n$, the remainder is $m$ itself. Bob's three steps and Alice's and Bob's computations are short programs. The power uses the package of @sec:fermat-euler.
 
 ```go file=examples/F1/rsa/rsa.go region=keygen

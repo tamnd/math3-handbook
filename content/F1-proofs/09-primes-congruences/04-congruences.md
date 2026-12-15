@@ -20,6 +20,9 @@ Let $n \geq 1$. Then $a \equiv b \pmod{n}$ if and only if $a \bmod n = b \bmod n
 Write $a = qn + r$ and $b = q'n + r'$ with $0 \leq r, r' < n$ (@thm:division-algorithm). Then $a - b = (q - q')n + (r - r')$. If $r = r'$, then $n \mid a - b$. Conversely, if $n \mid a - b$, then $n \mid r - r'$. But $-n < r - r' < n$, and the only multiple of $n$ in this range is 0, so $r = r'$.
 :::
 
+::: lean prop:pc-same-remainder
+:::
+
 ::: definition def:residue-class (Residue classes)
 Let $n \geq 1$. The **residue class** of an integer $a$ modulo $n$ is the set
 $$ [a] = \{ b \in \mathbb{Z} : b \equiv a \pmod{n} \} = \{ \dots, a - 2n, a - n, a, a + n, a + 2n, \dots \} . $$

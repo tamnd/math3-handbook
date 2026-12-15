@@ -29,6 +29,9 @@ If $n \geq 2$ is composite, then $n$ has a prime divisor $p$ with $p^2 \leq n$.
 Write $n = ab$ with $1 < a \leq b < n$. Then $a^2 \leq ab = n$. The number $a \geq 2$ has a prime divisor $p$ (@ex:ind-prime-divisor), and $p \leq a$, so $p^2 \leq a^2 \leq n$. Since $p \mid a$ and $a \mid n$, also $p \mid n$.
 :::
 
+::: lean prop:pc-trial-division
+:::
+
 For 97, the primes with $p^2 \leq 97$ are 2, 3, 5 and 7, since $11^2 = 121$. None of them divides 97, so 97 is prime. For 91, the test finds $7 \mid 91$ at the fourth try.
 
 ## The sieve of Eratosthenes

@@ -1,7 +1,7 @@
 ---
 title: Định lý cơ bản của số học
 source: content/F1-proofs/09-primes-congruences/03-unique-factorization.md
-source_hash: "9eb80c53"
+source_hash: "5330e7ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Số nguyên tố $p_1$ chia hết $n = q_1 \cdots q_l$, nên $p_1 = q_j$ với 
 Nếu $k = 1$ thì $n = p_1$ là số nguyên tố, và $q_2 \cdots q_l = n / q_1 = 1$. Một tích của một hay nhiều số nguyên tố thì ít nhất bằng 2, nên $l = 1$. Tương tự, $l = 1$ kéo theo $k = 1$. Bây giờ cho $k, l \geq 2$, và giản ước $p_1 = q_1$:
 $$ m = p_2 \cdots p_k = q_2 \cdots q_l . $$
 Ở đây $2 \leq m < n$, nên theo giả thiết quy nạp, hai phân tích của $m$ là như nhau: $k - 1 = l - 1$, và $p_i = q_i$ với $i \geq 2$.
+:::
+
+::: lean thm:fundamental-theorem-arithmetic
 :::
 
 Đây là **định lý cơ bản của số học**. Chương 7 đã chứng minh nửa về sự tồn tại bằng quy nạp mạnh, và cùng phương pháp đó chứng minh nửa về tính duy nhất. Thành phần mới là bổ đề Euclid, và qua nó là đẳng thức Bézout. Ta viết phân tích dưới dạng lũy thừa, $n = p_1^{a_1} p_2^{a_2} \cdots p_r^{a_r}$ với các số nguyên tố khác nhau $p_1 < \dots < p_r$ và các số mũ $a_i \geq 1$. Chẳng hạn, $360 = 2^3 \cdot 3^2 \cdot 5$ và $1001 = 7 \cdot 11 \cdot 13$.

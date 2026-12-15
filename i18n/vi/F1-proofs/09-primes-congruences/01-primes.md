@@ -1,7 +1,7 @@
 ---
 title: Số nguyên tố và bổ đề Euclid
 source: content/F1-proofs/09-primes-congruences/01-primes.md
-source_hash: "62a4a853"
+source_hash: "2fbfd142"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Nếu $n \geq 2$ là hợp số, thì $n$ có một ước nguyên tố $p$ vớ
 
 ::: proof
 Viết $n = ab$ với $1 < a \leq b < n$. Khi đó $a^2 \leq ab = n$. Số $a \geq 2$ có một ước nguyên tố $p$ (@ex:ind-prime-divisor), và $p \leq a$, nên $p^2 \leq a^2 \leq n$. Vì $p \mid a$ và $a \mid n$, nên cũng có $p \mid n$.
+:::
+
+::: lean prop:pc-trial-division
 :::
 
 Với 97, các số nguyên tố thỏa $p^2 \leq 97$ là 2, 3, 5 và 7, vì $11^2 = 121$. Không số nào trong chúng chia hết 97, nên 97 là số nguyên tố. Với 91, phép thử tìm ra $7 \mid 91$ ở lần thử thứ tư.

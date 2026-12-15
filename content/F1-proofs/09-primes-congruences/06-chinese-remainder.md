@@ -20,6 +20,9 @@ Modulo $m$ this is $a \cdot 1 + b \cdot 0 = a$, and modulo $n$ it is $a \cdot 0 
 For uniqueness, let $x'$ be a second solution. Then $m \mid x' - x$ and $n \mid x' - x$. Since $\gcd(m, n) = 1$, also $mn \mid x' - x$ (@cor:div-coprime-product).
 :::
 
+::: lean thm:chinese-remainder
+:::
+
 This is the **Chinese remainder theorem**. Its name comes from the oldest known problem of this kind, in the Chinese book of Sunzi, written between the 3rd and the 5th century. For the eggs, $m = 3$ and $n = 5$, and $2 \cdot 3 + (-1) \cdot 5 = 1$, so $u = 2$ and $v = -1$. The proof gives
 $$ x = 2 \cdot (-1) \cdot 5 + 3 \cdot 2 \cdot 3 = -10 + 18 = 8 . $$
 @fig:crt-grid shows the whole picture for $m = 3$ and $n = 5$. Put each number from 0 to 14 in the row of its remainder modulo 3 and the column of its remainder modulo 5. Each cell gets exactly one number, which is what the theorem says.

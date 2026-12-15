@@ -1,7 +1,7 @@
 ---
 title: RSA với các số nhỏ
 source: content/F1-proofs/09-primes-congruences/07-rsa.md
-source_hash: "f1f2924a"
+source_hash: "c61f7ef9"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Nếu $p \mid m$ thì cả hai vế đều $\equiv 0 \pmod{p}$.
 Nếu $p \nmid m$ thì $m^{p-1} \equiv 1 \pmod{p}$ theo định lý Fermat nhỏ (@thm:fermat-little). Vậy
 $$ m^{ed} = m \cdot \left(m^{p-1}\right)^{k(q-1)} \equiv m \cdot 1 = m \pmod{p} . $$
 Tương tự, $m^{ed} \equiv m \pmod{q}$. Vậy $m^{ed}$ và $m$ đều là nghiệm của hệ $x \equiv m \pmod{p}$, $x \equiv m \pmod{q}$. Các số nguyên tố $p$ và $q$ nguyên tố cùng nhau, nên tính duy nhất trong @thm:chinese-remainder cho $m^{ed} \equiv m \pmod{pq}$.
+:::
+
+::: lean prop:pc-rsa-correct
 :::
 
 Vậy Bob nhận được $c^d = (m^e)^d = m^{ed} \equiv m \pmod{n}$, và vì $0 \leq m < n$, số dư chính là $m$. Ba bước của Bob và các phép tính của Alice và Bob đều là những chương trình ngắn. Phép lũy thừa dùng gói ở @sec:fermat-euler.

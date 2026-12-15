@@ -1,7 +1,7 @@
 ---
 title: Đồng dư
 source: content/F1-proofs/09-primes-congruences/04-congruences.md
-source_hash: "2a82394a"
+source_hash: "5d10a9de"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho $n \geq 1$. Khi đó $a \equiv b \pmod{n}$ khi và chỉ khi $a \bmod n = b 
 
 ::: proof
 Viết $a = qn + r$ và $b = q'n + r'$ với $0 \leq r, r' < n$ (@thm:division-algorithm). Khi đó $a - b = (q - q')n + (r - r')$. Nếu $r = r'$ thì $n \mid a - b$. Ngược lại, nếu $n \mid a - b$ thì $n \mid r - r'$. Nhưng $-n < r - r' < n$, và bội duy nhất của $n$ trong khoảng này là 0, nên $r = r'$.
+:::
+
+::: lean prop:pc-same-remainder
 :::
 
 ::: definition def:residue-class (Lớp đồng dư)

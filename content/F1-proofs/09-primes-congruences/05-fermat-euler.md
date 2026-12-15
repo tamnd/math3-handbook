@@ -22,6 +22,9 @@ Conversely, let $ax \equiv 1 \pmod{n}$, so that $ax - 1 = nk$ for some $k$. Let 
 For uniqueness, multiply $ay \equiv 1$ by $x$. Then $x \equiv x(ay) = (ax)y \equiv y \pmod{n}$ by @prop:pc-congruence-arithmetic.
 :::
 
+::: lean prop:inverse-mod-n
+:::
+
 The proof is a recipe: Euclid's algorithm, run backwards, gives the inverse. For example, find the inverse of 17 modulo 60. Euclid's algorithm gives $60 = 3 \cdot 17 + 9$, $17 = 1 \cdot 9 + 8$ and $9 = 1 \cdot 8 + 1$. Backwards, $1 = 9 - 8 = 9 - (17 - 9) = 2 \cdot 9 - 17 = 2(60 - 3 \cdot 17) - 17 = 2 \cdot 60 - 7 \cdot 17$. So $17 \cdot (-7) \equiv 1$, and the inverse is $-7 \equiv 53 \pmod{60}$. Check: $17 \cdot 53 = 901 = 15 \cdot 60 + 1$.
 
 @fig:units-mod-10 shows the classes modulo 10 that have inverses. They are 1, 3, 7 and 9, the classes coprime to 10. Here 3 and 7 are inverses of each other, and 1 and 9 are their own inverses, since $9 \cdot 9 = 81 \equiv 1$.

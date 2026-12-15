@@ -1,7 +1,7 @@
 ---
 title: Có vô hạn số nguyên tố
 source: content/F1-proofs/09-primes-congruences/02-infinitely-many-primes.md
-source_hash: "ace99c2b"
+source_hash: "e9980963"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Mệnh đề “có vô hạn số nguyên tố” nói về một tập vô h�
 
 ::: theorem thm:infinitely-many-primes (Định lý Euclid)
 Có vô hạn số nguyên tố. Chính xác hơn, với mỗi danh sách hữu hạn $p_1, \dots, p_k$ các số nguyên tố, có một số nguyên tố không nằm trong danh sách.
+:::
+
+::: lean thm:infinitely-many-primes
 :::
 
 Trước khi chứng minh, hãy thử ý tưởng trên một danh sách. Lấy danh sách 2, 3, 5. Nhân lại rồi cộng 1: $N = 2 \cdot 3 \cdot 5 + 1 = 31$. Khi chia cho 2, 3 hay 5, số 31 đều dư 1, nên không số nào trong chúng chia hết nó. Nhưng 31 có một ước nguyên tố, ở đây là chính 31, và số nguyên tố đó không nằm trong danh sách.

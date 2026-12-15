@@ -28,6 +28,9 @@ $$ m = p_2 \cdots p_k = q_2 \cdots q_l . $$
 Here $2 \leq m < n$, so by the induction hypothesis the two factorizations of $m$ are the same: $k - 1 = l - 1$, and $p_i = q_i$ for $i \geq 2$.
 :::
 
+::: lean thm:fundamental-theorem-arithmetic
+:::
+
 This is the **fundamental theorem of arithmetic**. Chapter 7 proved the existence half by strong induction, and the same method proves the uniqueness half. The new ingredient is Euclid's lemma, and through it Bézout's identity. We write the factorization with powers, as $n = p_1^{a_1} p_2^{a_2} \cdots p_r^{a_r}$ with different primes $p_1 < \dots < p_r$ and exponents $a_i \geq 1$. For example $360 = 2^3 \cdot 3^2 \cdot 5$ and $1001 = 7 \cdot 11 \cdot 13$.
 
 ## What the factorization tells

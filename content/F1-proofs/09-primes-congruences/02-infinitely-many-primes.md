@@ -12,6 +12,9 @@ The statement "there are infinitely many primes" talks about an infinite set. Eu
 There are infinitely many primes. More precisely, for each finite list $p_1, \dots, p_k$ of primes there is a prime that is not on the list.
 :::
 
+::: lean thm:infinitely-many-primes
+:::
+
 Before the proof, try the idea on a list. Take the list 2, 3, 5. Multiply and add 1: $N = 2 \cdot 3 \cdot 5 + 1 = 31$. On division by 2, 3 or 5 the number 31 leaves the remainder 1, so none of them divides it. But 31 has a prime divisor, here 31 itself, and that prime is not on the list.
 
 ::: proof

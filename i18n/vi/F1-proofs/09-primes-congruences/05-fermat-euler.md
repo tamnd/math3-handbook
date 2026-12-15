@@ -1,7 +1,7 @@
 ---
 title: Nghịch đảo, Fermat và Euler
 source: content/F1-proofs/09-primes-congruences/05-fermat-euler.md
-source_hash: "905a2246"
+source_hash: "8fbcd8cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Cho $\gcd(a, n) = 1$. Theo đẳng thức Bézout (@thm:bezout), có các số n
 Ngược lại, cho $ax \equiv 1 \pmod{n}$, tức là $ax - 1 = nk$ với một $k$ nào đó. Đặt $d = \gcd(a, n)$. Khi đó $d$ chia hết $a$ và $n$, nên $d$ chia hết $ax - nk = 1$. Do đó $d = 1$.
 
 Về tính duy nhất, nhân $ay \equiv 1$ với $x$. Khi đó $x \equiv x(ay) = (ax)y \equiv y \pmod{n}$ theo @prop:pc-congruence-arithmetic.
+:::
+
+::: lean prop:inverse-mod-n
 :::
 
 Chứng minh này cũng là một cách làm: thuật toán Euclid, chạy ngược lại, cho ta nghịch đảo. Chẳng hạn, hãy tìm nghịch đảo của 17 theo môđun 60. Thuật toán Euclid cho $60 = 3 \cdot 17 + 9$, $17 = 1 \cdot 9 + 8$ và $9 = 1 \cdot 8 + 1$. Đi ngược lại, $1 = 9 - 8 = 9 - (17 - 9) = 2 \cdot 9 - 17 = 2(60 - 3 \cdot 17) - 17 = 2 \cdot 60 - 7 \cdot 17$. Vậy $17 \cdot (-7) \equiv 1$, và nghịch đảo là $-7 \equiv 53 \pmod{60}$. Kiểm tra: $17 \cdot 53 = 901 = 15 \cdot 60 + 1$.
