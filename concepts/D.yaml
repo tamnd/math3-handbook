@@ -1093,3 +1093,75 @@
     en: [monovariants]
   home: D11/03-monovariants/01-mono-one-way
   prerequisites: [state-graph, process-invariant]
+# D2 Combinatorics, Chapter 2: Non-crossing lattice paths and the Lindström-Gessel-Viennot lemma.
+- id: path-matrix
+  term:
+    en: path matrix
+    vi: ma trận đường đi
+  forms:
+    en: [path matrices]
+    vi: [các ma trận đường đi]
+  home: D2/02-lgv/01-lgv-weighted-paths
+  prerequisites: [graph-path, lattice-path, determinant]
+- id: path-family
+  term:
+    en: path family
+    vi: họ đường đi
+  forms:
+    en: [path families]
+    vi: [các họ đường đi]
+  home: D2/02-lgv/02-lgv-lemma
+  prerequisites: [path-matrix, permutation-sign]
+- id: nonintersecting-path-family
+  term:
+    en: nonintersecting path family
+    vi: họ đường đi không giao nhau
+  forms:
+    en: [nonintersecting, nonintersecting path families]
+    vi: [không giao nhau, các họ đường đi không giao nhau]
+  home: D2/02-lgv/02-lgv-lemma
+  prerequisites: [path-family]
+- id: lgv-lemma
+  term:
+    en: Lindström-Gessel-Viennot lemma
+    vi: bổ đề Lindström-Gessel-Viennot
+  home: D2/02-lgv/02-lgv-lemma
+  prerequisites: [nonintersecting-path-family, determinant, sign-reversing-involution]
+  mathlib: Matrix.det_apply
+- id: plane-partition
+  term:
+    en: plane partition
+    vi: phân hoạch phẳng
+  forms:
+    en: [plane partitions]
+    vi: [các phân hoạch phẳng]
+  home: D2/02-lgv/04-lgv-plane-partitions
+  prerequisites: [integer-partition]
+- id: lozenge-tiling
+  term:
+    en: lozenge tiling
+    vi: lát hình thoi
+  forms:
+    en: [lozenge tilings]
+    vi: [các cách lát hình thoi]
+  home: D2/02-lgv/04-lgv-plane-partitions
+  prerequisites: [plane-partition]
+- id: hankel-determinant
+  term:
+    en: Hankel determinant
+    vi: định thức Hankel
+  forms:
+    en: [Hankel determinants]
+    vi: [các định thức Hankel]
+  home: D2/02-lgv/05-lgv-hankel
+  prerequisites: [determinant, catalan-number, dyck-path]
+- id: semistandard-tableau
+  term:
+    en: semistandard tableau
+    vi: bảng Young nửa chuẩn
+  forms:
+    en: [semistandard tableaux]
+    vi: [các bảng Young nửa chuẩn]
+  home: D2/02-lgv/06-lgv-tableaux
+  prerequisites: [integer-partition, lattice-path]
+  mathlib: SemistandardYoungTableau

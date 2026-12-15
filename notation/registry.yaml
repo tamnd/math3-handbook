@@ -1942,3 +1942,8 @@ symbols:
     meaning: the Legendre symbol of a modulo an odd prime p, 1 for a residue, -1 for a nonresidue, 0 when p divides a
     concept: legendre-symbol
     volume: T1
+  # D2 Combinatorics, Chapter 2
+  - latex: '\operatorname{PP}(., ., .)'
+    meaning: the number of plane partitions in a box
+    concept: plane-partition
+    volume: D2

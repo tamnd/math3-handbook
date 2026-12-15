@@ -1,0 +1,5 @@
+title: Non-crossing lattice paths and the Lindström-Gessel-Viennot lemma
+budget: 26
+concepts: [path-matrix, path-family, nonintersecting-path-family, lgv-lemma, plane-partition, lozenge-tiling, hankel-determinant, semistandard-tableau]
+figures: [d2-lgv-opening, d2-lgv-path-matrix, d2-lgv-tail-swap, d2-lgv-two-paths, d2-lgv-cubes, d2-lgv-lozenges, d2-lgv-lozenge-paths, d2-lgv-hankel-dyck, d2-lgv-tableau-paths]
+sources: [lindstrom1973, gessel1985, karlin1959, macmahon1916, viennot1985, david1989, bareiss1968, stanley1999, aigner2018, stanley2012]

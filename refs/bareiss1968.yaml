@@ -1,0 +1,12 @@
+key: bareiss1968
+type: article
+authors: [Erwin H. Bareiss]
+title: "Sylvester's identity and multistep integer-preserving Gaussian elimination"
+journal: Mathematics of Computation
+volume: 22
+number: 103
+year: 1968
+pages: 565-578
+doi: 10.1090/S0025-5718-1968-0226829-0
+open: true
+note: Gives Gaussian elimination for integer matrices in which each division is exact, so that all intermediate entries are integers.

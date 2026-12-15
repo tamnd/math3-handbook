@@ -1,0 +1,12 @@
+key: viennot1985
+type: incollection
+authors: [Gérard Viennot]
+title: "A combinatorial theory for general orthogonal polynomials with extensions and applications"
+booktitle: "Polynômes Orthogonaux et Applications"
+series: Lecture Notes in Mathematics 1171
+publisher: Springer
+year: 1985
+pages: 139-157
+doi: 10.1007/BFb0076539
+open: false
+note: Interprets the moments of orthogonal polynomials as weighted Motzkin paths and their Hankel determinants as families of paths that do not meet.

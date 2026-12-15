@@ -1,0 +1,11 @@
+key: stanley1999
+type: book
+authors: [Richard P. Stanley]
+title: Enumerative Combinatorics, Volume 2
+publisher: Cambridge University Press
+series: Cambridge Studies in Advanced Mathematics 62
+year: 1999
+isbn: 978-0-521-56069-6
+doi: 10.1017/CBO9780511609589
+open: false
+note: With an appendix by Sergey Fomin. Chapter 7 treats symmetric functions, semistandard tableaux, the Jacobi-Trudi identity by paths that do not meet, and plane partitions with MacMahon's formula.

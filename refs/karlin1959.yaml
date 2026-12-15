@@ -1,0 +1,12 @@
+key: karlin1959
+type: article
+authors: [Samuel Karlin, James McGregor]
+title: "Coincidence probabilities"
+journal: Pacific Journal of Mathematics
+volume: 9
+number: 4
+year: 1959
+pages: 1141-1164
+doi: 10.2140/pjm.1959.9.1141
+open: true
+note: Gives the probability that several independent Markov processes never meet as a determinant of transition probabilities, the probabilistic form of the lemma on paths that do not meet.

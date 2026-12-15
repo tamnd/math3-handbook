@@ -1,0 +1,12 @@
+key: david1989
+type: article
+authors: [Guy David, Carlos Tomei]
+title: "The problem of the calissons"
+journal: American Mathematical Monthly
+volume: 96
+number: 5
+year: 1989
+pages: 429-431
+doi: 10.1080/00029890.1989.11972212
+open: false
+note: Proves that every lozenge tiling of a regular hexagon uses the same number of lozenges of each of the three kinds, by reading the tiling as a stack of cubes.
