@@ -53,7 +53,7 @@ title: Solutions
 :::
 
 ::: solution exr:dadd-find-error
-Ben lined up the last digits and added 4 tenths to 5 hundredths. With the points lined up, $6.40 + 2.35 = 8.75$. Lan subtracted the 3 tenths from the 5 ones, because 5 has no written point. Write 5 as 5.0. Then $5.0 - 1.3 = 3.7$.
+Ben lined up the last digits and added 4 tenths to 5 hundredths. With the points lined up, $6.40 + 2.35 = 8.75$. Lan brought the 3 tenths down into the answer, because 5 has no written tenths. Write 5 as 5.0. Then $5.0 - 1.3 = 3.7$.
 :::
 
 ::: solution exr:dadd-estimate-first

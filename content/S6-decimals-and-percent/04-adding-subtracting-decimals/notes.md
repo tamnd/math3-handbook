@@ -3,7 +3,7 @@ title: Notes
 ---
 
 ::: note {for=history}
-Simon Stevin was born in Bruges in 1548. In 1585 he published *La Thiende*, a booklet of twenty-nine pages that gave a full account of decimal fractions [@oconnor2004st]. He wrote it for people who measured and counted in their work: star gazers, land surveyors, carpet makers, people who measured wine, people who made coins, and merchants of all kinds. Stevin said that one day all countries would have coins, measures and weights in tenths. It took a long time. The metric system came about two hundred years later, and you meet it in Chapter 8. Today the sums in this chapter are the sums of those workers: lengths, masses and times, added and subtracted place by place.
+Simon Stevin was born in Bruges in 1548. In 1585 he published *De Thiende*, a booklet of twenty-nine pages that gave a full account of decimal fractions [@oconnor2004st]. He wrote it for people who measured and counted in their work: star gazers, land surveyors, carpet makers, people who measured wine, people who made coins, and merchants of all kinds. Stevin said that one day all countries would have coins, measures and weights in tenths. It took a long time. The metric system came about two hundred years later, and you meet it in Chapter 8. Today the sums in this chapter are the sums of those workers: lengths, masses and times, added and subtracted place by place.
 :::
 
 ## Where this goes

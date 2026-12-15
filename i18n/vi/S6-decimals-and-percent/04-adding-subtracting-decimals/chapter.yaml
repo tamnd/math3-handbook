@@ -1,0 +1,9 @@
+title: "Cộng và trừ số thập phân"
+budget: 17
+concepts: []
+figures: [s6-dadd-opening, s6-dadd-tenths-line, s6-dadd-tenths-squares, s6-dadd-place-chart, s6-dadd-line-up, s6-dadd-carry-square, s6-dadd-carry-steps, s6-dadd-one-minus, s6-dadd-sub-columns, s6-dadd-count-up, s6-dadd-jumps, s6-dadd-game-cards]
+sources: [wu2011, vandewalle2019, ma1999, oconnor2004st]
+source: content/S6-decimals-and-percent/04-adding-subtracting-decimals/chapter.yaml
+source_hash: "2b4f24d9"
+translator: agent
+reviewed_by: ""
