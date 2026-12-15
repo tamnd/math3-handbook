@@ -1,0 +1,5 @@
+title: "Symmetry: even and odd functions"
+budget: 27
+concepts: [even-function, odd-function, even-part, odd-part]
+figures: [s17-eo-opening, s17-eo-even, s17-eo-not-even, s17-eo-odd, s17-eo-reciprocal, s17-eo-powers, s17-eo-half, s17-eo-split, s17-eo-axis, s17-eo-centre]
+sources: [miller2026e, miller2026o, gelfand1990b, rusczyk2008, kodaira1996]
