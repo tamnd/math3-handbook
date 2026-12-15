@@ -1,0 +1,9 @@
+title: "Hàm hợp: các cỗ máy nối tiếp nhau"
+budget: 27
+concepts: [function-composition, function-iterate, fixed-point-of-function]
+figures: [s17-fcomp-opening, s17-fcomp-arrows, s17-fcomp-read, s17-fcomp-order, s17-fcomp-domain, s17-fcomp-simplify, s17-fcomp-range, s17-fcomp-split, s17-fcomp-cobweb, s17-fcomp-away]
+sources: [miller2026fn, miller2026c, gelfand1990b, rusczyk2008, kodaira1996]
+source: content/S17-functions-and-graphs/05-composite-functions/chapter.yaml
+source_hash: "b1135ac5"
+translator: agent
+reviewed_by: ""
