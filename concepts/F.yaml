@@ -857,74 +857,91 @@
 - id: equinumerous
   term:
     en: equinumerous
+    vi: cùng lực lượng
   forms:
     en: [equinumerous sets]
+    vi: [có cùng lực lượng]
   home: F1/10-cardinality/01-same-size
   prerequisites: [bijective]
   mathlib: Equiv
 - id: finite-set
   term:
     en: finite set
+    vi: tập hữu hạn
   forms:
     en: [finite, finite sets]
+    vi: [hữu hạn]
   home: F1/10-cardinality/02-finite-sets
   prerequisites: [equinumerous]
   mathlib: Set.Finite
 - id: infinite-set
   term:
     en: infinite set
+    vi: tập vô hạn
   forms:
     en: [infinite, infinite sets]
+    vi: [vô hạn]
   home: F1/10-cardinality/02-finite-sets
   prerequisites: [finite-set]
   mathlib: Set.Infinite
 - id: cardinality
   term:
     en: cardinality
+    vi: lực lượng
   forms:
     en: [number of elements]
+    vi: [số phần tử]
   home: F1/10-cardinality/02-finite-sets
   prerequisites: [finite-set]
   mathlib: Fintype.card
 - id: pigeonhole-principle
   term:
     en: pigeonhole principle
+    vi: nguyên lý chuồng bồ câu
   home: F1/10-cardinality/02-finite-sets
   prerequisites: [injective, cardinality]
   mathlib: Fintype.exists_ne_map_eq_of_card_lt
 - id: countably-infinite
   term:
     en: countably infinite
+    vi: vô hạn đếm được
   forms:
     en: [countably infinite sets]
+    vi: [tập vô hạn đếm được]
   home: F1/10-cardinality/03-countable-sets
   prerequisites: [equinumerous]
   mathlib: Denumerable
 - id: countable-set
   term:
     en: countable set
+    vi: tập đếm được
   forms:
     en: [countable, countable sets]
+    vi: [đếm được]
   home: F1/10-cardinality/03-countable-sets
   prerequisites: [finite-set, countably-infinite]
   mathlib: Set.Countable
 - id: uncountable-set
   term:
     en: uncountable set
+    vi: tập không đếm được
   forms:
     en: [uncountable, uncountable sets]
+    vi: [không đếm được]
   home: F1/10-cardinality/05-diagonal-argument
   prerequisites: [countable-set]
   mathlib: Uncountable
 - id: diagonal-argument
   term:
     en: diagonal argument
+    vi: lập luận đường chéo
   home: F1/10-cardinality/05-diagonal-argument
   prerequisites: [uncountable-set, sequence]
   mathlib: Function.cantor_surjective
 - id: indicator-function
   term:
     en: indicator function
+    vi: hàm chỉ thị
   forms:
     en: [indicator functions, indicator]
   home: F1/10-cardinality/05-diagonal-argument

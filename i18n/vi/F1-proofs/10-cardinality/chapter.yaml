@@ -1,0 +1,9 @@
+title: Lực lượng
+budget: 38
+concepts: [equinumerous, finite-set, infinite-set, cardinality, pigeonhole-principle, countably-infinite, countable-set, uncountable-set, diagonal-argument, indicator-function]
+figures: [f1-hilbert-hotel, f1-interval-to-line, f1-pigeonhole, f1-pairing-zigzag, f1-rationals-grid, f1-calkin-wilf-tree, f1-diagonal-table, f1-cantor-set-d, f1-cardinal-ladder, f1-schroeder-bernstein-chains]
+sources: [cantor1874, cantor1878, cantor1891, calkin2000, godel1938, cohen1963, zermelo1904, halmos1960, velleman2019, hammack2018, aigner2018, mathlib2026]
+source: content/F1-proofs/10-cardinality/chapter.yaml
+source_hash: "f6bbf4fb"
+translator: agent
+reviewed_by: ""

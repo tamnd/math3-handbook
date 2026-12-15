@@ -1,0 +1,27 @@
+---
+title: Ghi chú
+source: content/F1-proofs/10-cardinality/notes.md
+source_hash: "44f58d0e"
+translator: agent
+reviewed_by: ""
+---
+
+## Lịch sử
+
+Galileo Galilei đã thấy câu đố của chương này từ năm 1638. Trong cuốn đối thoại về hai ngành khoa học mới, ông ghép mỗi số tự nhiên với bình phương của nó, nên có “nhiều bằng” số chính phương như số tự nhiên, mặc dù hầu hết các số không phải là số chính phương. Ông kết luận rằng các từ “bằng”, “lớn hơn” và “nhỏ hơn” không áp dụng được cho các tập hợp vô hạn. Trong hơn hai trăm năm, các nhà toán học theo ông và tránh các tập vô hạn đã hoàn tất.
+
+Georg Cantor đi theo hướng ngược lại. Năm 1874, ông công bố hai kết quả trong một bài báo ngắn: các số đại số lập thành một tập đếm được, còn các số thực thì không [@cantor1874]. Chứng minh của ông cho các số thực dùng các đoạn lồng nhau, không dùng đường chéo. Joseph Liouville đã tìm ra những số siêu việt đầu tiên vào năm 1844 bằng các đánh giá khó. Phép đếm của Cantor chỉ ra trong vài dòng rằng chúng tồn tại, và theo một nghĩa nào đó thì hầu hết các số đều siêu việt. Năm 1877, ông phát hiện ra rằng một hình vuông có nhiều điểm bằng một cạnh của nó, và viết cho Richard Dedekind: “Tôi thấy điều đó, nhưng tôi không tin”. Bài báo năm 1878 chứa kết quả này cũng định nghĩa các tập cùng lực lượng và phát biểu giả thuyết continuum [@cantor1878]. Lập luận đường chéo xuất hiện năm 1891, trong một bài báo dài ba trang, bài báo này cũng chứng minh định lý về tập lũy thừa cho các tập hàm [@cantor1891].
+
+Dedekind lấy tính chất của @prop:card-finite-proper-subset làm định nghĩa của tập vô hạn trong cuốn sách năm 1888 của ông về các số tự nhiên. Định lý của @sec:schroeder-bernstein có nhiều tên gọi. Cantor phát biểu nó nhưng không chứng minh nó trong trường hợp tổng quát. Dedekind chứng minh nó năm 1887 nhưng không công bố chứng minh của mình. Ernst Schröder công bố một chứng minh năm 1896 nhưng chứng minh đó có một lỗ hổng, và Felix Bernstein, một học trò của Cantor, đưa ra một chứng minh đúng năm 1897. Nguyên lý chuồng bồ câu còn cổ hơn tất cả những điều này. Peter Gustav Lejeune Dirichlet dùng nó năm 1834 trong lý thuyết số, và tiếng Đức vẫn gọi nó là “nguyên lý ngăn kéo” theo tên ông.
+
+Khách sạn có vô hạn phòng bắt nguồn từ các bài giảng năm 1924 của David Hilbert về cái vô hạn. Nhà vật lý George Gamow kể câu chuyện này trong một cuốn sách phổ biến khoa học năm 1947, và cái tên “khách sạn Hilbert” lan rộng từ đó. Cây Calkin-Wilf thì mới gần đây: Neil Calkin và Herbert Wilf công bố nó năm 2000, trong một ghi chú ngắn trên tạp chí American Mathematical Monthly [@calkin2000]. Các số trong cây đã được biết từ trước. Các tử số, đọc theo từng tầng, lập thành một dãy mà Moritz Stern đã nghiên cứu năm 1858.
+
+Giả thuyết continuum là bài toán đầu tiên trong 23 bài toán của Hilbert năm 1900. Kurt Gödel chứng minh năm 1938 rằng nó không thể bị bác bỏ từ các tiên đề của lý thuyết tập hợp [@godel1938], và Paul Cohen chứng minh năm 1963 rằng nó không thể được chứng minh từ các tiên đề đó [@cohen1963]. Phương pháp của Cohen, gọi là phương pháp cưỡng bức (forcing), trở thành một công cụ chính của lý thuyết tập hợp. Ernst Zermelo phát biểu tiên đề chọn năm 1904, trong chứng minh của ông rằng mỗi tập đều có thể được sắp thứ tự tốt [@zermelo1904]. Leopold Kronecker và những người khác bác bỏ cái vô hạn thực tại của Cantor khi ông còn sống. Năm 1926, Hilbert đáp lại: “Không ai có thể đuổi chúng ta ra khỏi thiên đường mà Cantor đã tạo ra.”
+
+## Đi tiếp từ đây
+
+Chương 11 dựng $\mathbb{Z}$ và $\mathbb{Q}$ từ $\mathbb{N}$ như các tập các lớp, và khi đó tính đếm được của $\mathbb{Q}$ trong chương này trở thành một sự kiện về các lớp đó. Trong N1, các số thực đến cùng tiên đề về tính đầy đủ, và @ex:card-reals-uncountable giải thích vì sao không có danh sách các số thập phân hay phân số nào cho được tất cả các số thực. Trong lý thuyết độ đo, một tập đếm được có độ dài bằng không, nên $\mathbb{Q}$ có độ đo không trong $\mathbb{R}$, và câu “hầu hết mọi số đều vô tỉ” có được một nghĩa chính xác. Trong lý thuyết tính toán được, các chương trình máy tính lập thành một tập đếm được, còn các hàm từ $\mathbb{N}$ tới $\mathbb{N}$ lập thành một tập không đếm được (@exr:card-functions-uncountable), nên hầu hết các hàm không thể tính được. Lập luận đường chéo quay lại trong chứng minh của Alan Turing rằng không có chương trình nào quyết định được một chương trình có dừng hay không, và trong các định lý bất toàn của Gödel. F3, tập sách về lý thuyết tập hợp, định nghĩa bản số và số thứ tự, chứng minh rằng tiên đề chọn làm cho hai tập bất kỳ so sánh được với nhau, và kể đầy đủ câu chuyện về giả thuyết continuum.
+
+## Sách khác
+
+Cuốn “How to Prove It” của Velleman bàn về các tập cùng lực lượng, các tập đếm được, định lý Cantor và định lý Schröder-Bernstein ở Chương 8, với nhiều bài tập [@velleman2019]. Cuốn “Book of Proof” miễn phí của Hammack trình bày cùng nội dung ở Chương 14 về lực lượng của tập hợp, với nhiều hình vẽ [@hammack2018]. Cuốn “Naive Set Theory” của Halmos đặt các kết quả này trên các tiên đề của tập hợp, và đó là bản trình bày ngắn gọn kinh điển [@halmos1960]. Cuốn “Proofs from THE BOOK” có một chương về tập hợp, hàm và giả thuyết continuum, với cây Calkin-Wilf và một chứng minh của định lý Schröder-Bernstein [@aigner2018]. Về Lean, các tệp `Mathlib/Logic/Equiv/Defs.lean`, `Mathlib/Data/Countable/Basic.lean`, `Mathlib/Data/Nat/Pairing.lean` và `Mathlib/SetTheory/Cardinal/SchroederBernstein.lean` của Mathlib chứa các kết quả của @sec:cardinality-in-lean [@mathlib2026].
