@@ -38,6 +38,9 @@ $$ y(x) = y_0 + \int_{x_0}^x f(t, y(t))\,dt \quad\text{for all } x \in I . $$ {#
 The integrand $t \mapsto f(t, y(t))$ is continuous. If $y$ is a solution, then $y'$ is this continuous function, and @thm:ftc-second gives $y(x) - y(x_0) = \int_{x_0}^x y'$, which is @eq:ode-integral-equation. If @eq:ode-integral-equation holds, then $y(x_0) = y_0$, and by @thm:ftc-first $y$ is differentiable with $y'(x) = f(x, y(x))$.
 :::
 
+::: lean lem:ode-integral-equation
+:::
+
 ## Picard iteration
 
 The equation @eq:ode-integral-equation says that $y$ is a fixed point of the map that sends a function $u$ to $y_0 + \int_{x_0}^x f(t, u(t))\,dt$. Chapter 6 found fixed points of a continuous map of an interval into itself (@prop:fixed-point-interval). Here we look for a fixed point among functions, and we try the simplest method: we apply the map again and again. Start with the constant function $y_0$ and let

@@ -15,6 +15,9 @@ $$ g'(x) = y'(x) e^{-kx} - k y(x) e^{-kx} = \big(y'(x) - k y(x)\big) e^{-kx} = 0
 By @prop:zero-derivative-constant, $g$ has a constant value $C$ on $I$, so $y(x) = Ce^{kx}$. The initial condition $Ce^{kx_0} = y_0$ fixes $C = y_0 e^{-kx_0}$, and this gives @eq:ode-exp-solution.
 :::
 
+::: lean thm:exp-ode-unique
+:::
+
 For $k = 1$ and $y(0) = 1$ the theorem says that $\exp$ is the only function with $\exp' = \exp$ and $\exp 0 = 1$. This was @exr:elem-exp-unique. The trick of the proof, to multiply by $e^{-kx}$ and to show that the product is constant, will return as the integrating factor of @sec:ode-linear. @fig:ode-exponential-family shows the solutions for $k = \tfrac12$.
 
 ::: figure fig:ode-exponential-family {fig=n1-exponential-family width=0.8}

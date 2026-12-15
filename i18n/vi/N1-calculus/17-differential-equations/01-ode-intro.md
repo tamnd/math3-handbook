@@ -1,7 +1,7 @@
 ---
 title: Phương trình vi phân và trường hướng
 source: content/N1-calculus/17-differential-equations/01-ode-intro.md
-source_hash: "83a414ab"
+source_hash: "d69dfef9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Phương trình đơn giản nhất cho một hàm chưa biết $y$ cùng với 
 
 ::: definition def:ode-first-order (Phương trình vi phân cấp một)
 Cho $D \subseteq \mathbb{R}^2$ và cho $f : D \to \mathbb{R}$. Phương trình $y' = f(x, y)$ là một **phương trình vi phân** cấp một. Một nghiệm của nó trên một khoảng $I$ có nhiều hơn một điểm là một hàm khả vi $y : I \to \mathbb{R}$ với $(x, y(x)) \in D$ và $y'(x) = f(x, y(x))$ với mọi $x \in I$.
+:::
+
+::: lean def:ode-first-order
 :::
 
 Cấp của một phương trình là cấp của đạo hàm cao nhất có trong nó, nên $y'' = -y$ có cấp 2. Trong $y' = f(x, y)$ chữ $y$ có hai vai trò: ở vế trái nó là hàm chưa biết, và ở vế phải nó là biến thứ hai của $f$. Một nghiệm $y$ biến phương trình thành một đồng nhất thức theo $x$.

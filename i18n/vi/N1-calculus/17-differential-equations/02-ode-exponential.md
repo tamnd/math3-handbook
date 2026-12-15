@@ -1,7 +1,7 @@
 ---
 title: Tăng trưởng và phân rã
 source: content/N1-calculus/17-differential-equations/02-ode-exponential.md
-source_hash: "e9f3a13d"
+source_hash: "1c8c06d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ y(x) = y_0\, e^{k(x - x_0)} . $$ {#eq:ode-exp-solution}
 Theo quy tắc dây chuyền và @thm:exp-derivative, $(Ce^{kx})' = kCe^{kx}$, nên mỗi $Ce^{kx}$ là một nghiệm. Bây giờ cho $y$ là một nghiệm bất kỳ trên $I$, và đặt $g(x) = y(x) e^{-kx}$. Theo quy tắc tích,
 $$ g'(x) = y'(x) e^{-kx} - k y(x) e^{-kx} = \big(y'(x) - k y(x)\big) e^{-kx} = 0 . $$
 Theo @prop:zero-derivative-constant, $g$ có một giá trị không đổi $C$ trên $I$, nên $y(x) = Ce^{kx}$. Điều kiện ban đầu $Ce^{kx_0} = y_0$ xác định $C = y_0 e^{-kx_0}$, và điều này cho @eq:ode-exp-solution.
+:::
+
+::: lean thm:exp-ode-unique
 :::
 
 Với $k = 1$ và $y(0) = 1$, định lý nói rằng $\exp$ là hàm duy nhất có $\exp' = \exp$ và $\exp 0 = 1$. Đây là @exr:elem-exp-unique. Mẹo của chứng minh, nhân với $e^{-kx}$ và chỉ ra rằng tích là hằng số, sẽ trở lại dưới dạng thừa số tích phân của @sec:ode-linear. @fig:ode-exponential-family cho thấy các nghiệm khi $k = \tfrac12$.

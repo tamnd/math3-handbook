@@ -1,7 +1,7 @@
 ---
 title: Phương trình của một lò xo
 source: content/N1-calculus/17-differential-equations/05-ode-oscillator.md
-source_hash: "508aa39d"
+source_hash: "d3710d24"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Vậy với $y(0)$ và $y'(0)$ cho trước, phương trình có đúng một ng
 Đặt $z = y - a \cos - b \sin$. Khi đó $z'' + z = 0$, $z(0) = y(0) - a = 0$ và $z'(0) = y'(0) - b = 0$. Đặt $E = z^2 + (z')^2$. Khi đó
 $$ E' = 2 z z' + 2 z' z'' = 2 z' (z + z'') = 0 , $$
 nên $E$ là hằng số theo @prop:zero-derivative-constant, và $E = E(0) = 0$. Tổng của hai bình phương bằng 0 chỉ khi cả hai bằng 0, nên $z = 0$ và $y = a \cos + b \sin$.
+:::
+
+::: lean thm:sin-cos-ode
 :::
 
 Hàm $E$ của chứng minh là năng lượng của lò xo. Với mỗi nghiệm $y$, tổng $y^2 + (y')^2$ là hằng số: năng lượng tích trong lò xo cộng với năng lượng của chuyển động không thay đổi. Vậy điểm $(y(x), y'(x))$ chuyển động trên một đường tròn tâm tại gốc tọa độ, như @fig:ode-harmonic-oscillator cho thấy.

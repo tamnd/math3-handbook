@@ -21,6 +21,9 @@ $$ y' = -p\, e^{-P} (y_0 + Q) + e^{-P} e^{P} q = -p\,y + q . $$
 Also $y(x_0) = e^0 (y_0 + 0) = y_0$. Now let $z$ be any solution on $I$. Then $(e^{P} z)' = e^{P}(z' + pz) = e^{P} q = Q'$, so $e^{P} z - Q$ is constant on $I$ by @prop:zero-derivative-constant. At $x_0$ its value is $y_0$. So $e^{P} z = y_0 + Q$, and $z = y$.
 :::
 
+::: lean thm:linear-first-order
+:::
+
 Unlike the solution of $y' = y^2$ in @ex:ode-separable-blowup, the solution of a linear equation exists on the whole interval where $p$ and $q$ are continuous. The formula @eq:ode-linear-solution also shows the structure of all solutions. With any constant $C$ in place of $y_0$ it gives one particular solution plus $Ce^{-P}$, and the functions $Ce^{-P}$ are the solutions of the homogeneous equation. The difference of two solutions of @eq:ode-linear solves the homogeneous equation, as for a linear system of equations in algebra.
 
 ::: example ex:ode-linear-direction (The equation of the direction field)

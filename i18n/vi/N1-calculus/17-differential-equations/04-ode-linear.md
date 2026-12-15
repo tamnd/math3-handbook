@@ -1,7 +1,7 @@
 ---
 title: Phương trình tuyến tính cấp một
 source: content/N1-calculus/17-differential-equations/04-ode-linear.md
-source_hash: "ad13dc6e"
+source_hash: "8f4f85b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ y(x) = e^{-P(x)} \left( y_0 + \int_{x_0}^x e^{P(t)} q(t)\,dt \right) . $$ {#e
 Theo @thm:ftc-first, $P$ khả vi với $P' = p$, và hàm $Q(x) = \int_{x_0}^x e^{P(t)} q(t)\,dt$ khả vi với $Q' = e^{P} q$, vì $e^{P} q$ liên tục. Vậy $y = e^{-P}(y_0 + Q)$ khả vi, và
 $$ y' = -p\, e^{-P} (y_0 + Q) + e^{-P} e^{P} q = -p\,y + q . $$
 Ngoài ra $y(x_0) = e^0 (y_0 + 0) = y_0$. Bây giờ cho $z$ là một nghiệm bất kỳ trên $I$. Khi đó $(e^{P} z)' = e^{P}(z' + pz) = e^{P} q = Q'$, nên $e^{P} z - Q$ là hằng số trên $I$ theo @prop:zero-derivative-constant. Tại $x_0$ giá trị của nó là $y_0$. Vậy $e^{P} z = y_0 + Q$, và $z = y$.
+:::
+
+::: lean thm:linear-first-order
 :::
 
 Khác với nghiệm của $y' = y^2$ trong @ex:ode-separable-blowup, nghiệm của một phương trình tuyến tính tồn tại trên toàn bộ khoảng mà trên đó $p$ và $q$ liên tục. Công thức @eq:ode-linear-solution cũng cho thấy cấu trúc của mọi nghiệm. Với một hằng số $C$ bất kỳ thay cho $y_0$, nó cho một nghiệm riêng cộng với $Ce^{-P}$, và các hàm $Ce^{-P}$ là các nghiệm của phương trình thuần nhất. Hiệu của hai nghiệm của @eq:ode-linear là nghiệm của phương trình thuần nhất, giống như với một hệ phương trình tuyến tính trong đại số.

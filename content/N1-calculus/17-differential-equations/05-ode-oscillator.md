@@ -18,6 +18,9 @@ $$ E' = 2 z z' + 2 z' z'' = 2 z' (z + z'') = 0 , $$
 so $E$ is constant by @prop:zero-derivative-constant, and $E = E(0) = 0$. A sum of two squares is 0 only if both are 0, so $z = 0$ and $y = a \cos + b \sin$.
 :::
 
+::: lean thm:sin-cos-ode
+:::
+
 The function $E$ of the proof is the energy of the spring. For each solution $y$ the sum $y^2 + (y')^2$ is constant: the energy in the spring plus the energy of the motion does not change. So the point $(y(x), y'(x))$ moves on a circle about the origin, as @fig:ode-harmonic-oscillator shows.
 
 ::: figure fig:ode-harmonic-oscillator {fig=n1-harmonic-oscillator width=0.5}

@@ -1,7 +1,7 @@
 ---
 title: Sự tồn tại và tính duy nhất
 source: content/N1-calculus/17-differential-equations/06-ode-picard.md
-source_hash: "8013e1f4"
+source_hash: "785b86a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ $$ y(x) = y_0 + \int_{x_0}^x f(t, y(t))\,dt \quad\text{với mọi } x \in I . $
 
 ::: proof
 Hàm dưới dấu tích phân $t \mapsto f(t, y(t))$ liên tục. Nếu $y$ là một nghiệm thì $y'$ là hàm liên tục này, và @thm:ftc-second cho $y(x) - y(x_0) = \int_{x_0}^x y'$, chính là @eq:ode-integral-equation. Nếu @eq:ode-integral-equation đúng thì $y(x_0) = y_0$, và theo @thm:ftc-first $y$ khả vi với $y'(x) = f(x, y(x))$.
+:::
+
+::: lean lem:ode-integral-equation
 :::
 
 ## Phép lặp Picard

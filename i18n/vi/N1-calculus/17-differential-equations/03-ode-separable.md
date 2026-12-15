@@ -1,7 +1,7 @@
 ---
 title: Phương trình tách biến
 source: content/N1-calculus/17-differential-equations/03-ode-separable.md
-source_hash: "3b2676f2"
+source_hash: "f0c0dd3e"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Hàm $1/h$ liên tục và không có không điểm trên $J_0$, nên theo đ�
 Nếu $y$ là một nghiệm thì $(H \circ y)' = y'/h(y) = g = G'$ theo quy tắc dây chuyền. Hai hàm $H \circ y$ và $G$ có cùng đạo hàm và cùng giá trị 0 tại $x_0$, nên chúng trùng nhau trên $I_0$ theo @prop:zero-derivative-constant. Ngược lại, cho $H(y(x)) = G(x)$ trên $I_0$. Khi đó $y = H^{-1} \circ G$. Theo @thm:inverse-derivative hàm ngược $H^{-1}$ khả vi với đạo hàm $1/H'(H^{-1}(s)) = h(H^{-1}(s))$, nên $y' = h(y)\, g$ theo quy tắc dây chuyền, và $y(x_0) = H^{-1}(0) = y_0$.
 
 Hàm $G$ liên tục với $G(x_0) = 0$, và $H(J_0)$ là một khoảng mở quanh 0. Vậy $G(x) \in H(J_0)$ với mọi $x$ trong một khoảng mở quanh $x_0$, và ở đó $y = H^{-1} \circ G$ là một nghiệm. Trên mỗi khoảng $I_0$ nghiệm phải là $H^{-1} \circ G$, vì $H$ là đơn ánh.
+:::
+
+::: lean prop:ode-separable
 :::
 
 ::: example ex:ode-separable-blowup (Phương trình y' = y^2)

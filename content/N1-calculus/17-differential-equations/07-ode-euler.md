@@ -50,6 +50,9 @@ $$ |e_k| \le \tfrac12 K h^2 \sum_{j=0}^{k-1} (1 + hL)^j = \tfrac12 K h^2\, \frac
 Finally $1 + hL \le e^{hL}$, so $(1 + hL)^k \le e^{Lkh} = e^{L(x_k - x_0)}$.
 :::
 
+::: lean prop:euler-method-error
+:::
+
 So at a fixed point $x$ the error is at most a constant times $h$: if the step is halved, the bound is halved. A method with this property has order 1. For $y' = y$ on $[0, 1]$ we have $L = 1$ and $|y''| = e^x \le e$, so the bound at $x = 1$ is $\tfrac12 e (e - 1)\, h = 2.34\, h$. The true error is close to $\tfrac12 e\, h = 1.36\, h$.
 
 ## Heun's method

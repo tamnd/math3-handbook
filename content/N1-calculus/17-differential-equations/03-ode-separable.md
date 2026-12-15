@@ -20,6 +20,9 @@ If $y$ is a solution, then $(H \circ y)' = y'/h(y) = g = G'$ by the chain rule. 
 The function $G$ is continuous with $G(x_0) = 0$, and $H(J_0)$ is an open interval around 0. So $G(x) \in H(J_0)$ for all $x$ in an open interval around $x_0$, and there $y = H^{-1} \circ G$ is a solution. On each interval $I_0$ the solution must be $H^{-1} \circ G$, because $H$ is injective.
 :::
 
+::: lean prop:ode-separable
+:::
+
 ::: example ex:ode-separable-blowup (The equation y' = y^2)
 Solve $y' = y^2$, $y(0) = 1$. With $g = 1$ and $h(y) = y^2$, we get $\int_1^y dt/t^2 = 1 - 1/y$ and $G(x) = x$. So $1 - 1/y = x$, and
 $$ y(x) = \frac{1}{1 - x} \qquad (x < 1) . $$

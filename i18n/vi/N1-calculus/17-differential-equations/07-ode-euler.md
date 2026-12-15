@@ -1,7 +1,7 @@
 ---
 title: Phương pháp Euler
 source: content/N1-calculus/17-differential-equations/07-ode-euler.md
-source_hash: "dc604769"
+source_hash: "0eb18e95"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ $$ |e_{k+1}| \le (1 + hL)\, |e_k| + \tfrac12 K h^2 . $$
 Vì $e_0 = 0$, quy nạp theo $k$ cho
 $$ |e_k| \le \tfrac12 K h^2 \sum_{j=0}^{k-1} (1 + hL)^j = \tfrac12 K h^2\, \frac{(1 + hL)^k - 1}{hL} = \frac{Kh}{2L} \big( (1 + hL)^k - 1 \big) . $$
 Cuối cùng $1 + hL \le e^{hL}$, nên $(1 + hL)^k \le e^{Lkh} = e^{L(x_k - x_0)}$.
+:::
+
+::: lean prop:euler-method-error
 :::
 
 Vậy tại một điểm $x$ cố định, sai số không vượt quá một hằng số nhân với $h$: nếu bước giảm một nửa thì chặn cũng giảm một nửa. Một phương pháp có tính chất này có cấp 1. Với $y' = y$ trên $[0, 1]$ ta có $L = 1$ và $|y''| = e^x \le e$, nên chặn tại $x = 1$ là $\tfrac12 e (e - 1)\, h = 2.34\, h$. Sai số thực sự gần với $\tfrac12 e\, h = 1.36\, h$.

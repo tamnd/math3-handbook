@@ -8,6 +8,9 @@ The simplest equation for an unknown function $y$ with its derivative is $y' = g
 Let $D \subseteq \mathbb{R}^2$ and let $f : D \to \mathbb{R}$. The equation $y' = f(x, y)$ is a **differential equation** of first order. A solution of it on an interval $I$ with more than one point is a differentiable function $y : I \to \mathbb{R}$ with $(x, y(x)) \in D$ and $y'(x) = f(x, y(x))$ for all $x \in I$.
 :::
 
+::: lean def:ode-first-order
+:::
+
 The order of an equation is the order of the highest derivative in it, so $y'' = -y$ has order 2. In $y' = f(x, y)$ the letter $y$ has two jobs: on the left it is the unknown function, and on the right it is the second variable of $f$. A solution $y$ turns the equation into an identity in $x$.
 
 An equation has many solutions, as an integral has many antiderivatives. One value of the solution picks one of them.
