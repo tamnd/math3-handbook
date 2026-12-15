@@ -1,0 +1,37 @@
+"""S19, Chapter 6, fig:rad-wrap (03-rad-real.md).
+
+The number line is the vertical line x = 1, with 0 at the point (1, 0). Wrapping it round the unit circle takes the
+number t to the point P(t) at the arc distance t from (1, 0): counterclockwise for t > 0, clockwise for t < 0.
+"""
+import math
+
+from mhb.figlib import figure
+
+from uci_draw import P
+
+
+def Pt(t):
+    return P(math.degrees(t))
+
+
+for t in (1, 2, 3, -1):
+    x, y = Pt(t)
+    assert abs(x * x + y * y - 1) < 1e-12
+assert math.pi > 3 and Pt(3)[1] > 0          # the point of 3 is still above the x-axis, just before pi
+
+
+@figure("s19-rad-wrap", size=(3.0, 2.9), alt="The unit circle and the vertical line x = 1, which touches it at (1, 0). The line carries the numbers -1, 0, 1, 2 and 3. Curved arrows show the line wrapped round the circle: the number 1 goes to the point P(1) in the first quadrant, 2 to P(2) in the second quadrant, 3 to P(3) close to (-1, 0), and -1 to P(-1) in the fourth quadrant.")
+def wrap(k):
+    k.axes(-1.3, 1.5, -1.4, 3.2, xticks=(), yticks=(), zero="")
+    k.circle((0, 0), 1.0, color="muted")
+    k.segment((1, -1.3), (1, 3.2), color="ink")
+    for t in (-1, 0, 1, 2, 3):
+        k.tick((1, t), (1, 0))
+        k.label((1, t), str(t), pos="right", size="footnotesize")
+    for t, pos in ((1, "left"), (2, "above left"), (3, "left"), (-1, "below left")):
+        k.point(Pt(t), f"P({t})", pos=pos, color="accent")
+    k.point((1, 0), color="accent")
+    n = 30
+    k.curve([Pt(1.0 * i / n) for i in range(n + 1)], color="accent", width=1.6)
+    k.curve([Pt(-1.0 * i / n) for i in range(n + 1)], color="accent", width=1.6)
+    k.segment((1, -1), (1, 1), color="accent", width=1.6)

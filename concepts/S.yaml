@@ -6439,6 +6439,34 @@
   prerequisites: [slope-of-line, tangent-any-angle]
 
 # S19 Chapter 6
+- id: radian
+  term:
+    en: radian
+    vi: radian
+  forms:
+    en: [radians, radian measure]
+  home: S19/06-radians/01-rad-radian
+  prerequisites: [unit-circle, standard-position, circumference]
+- id: angular-speed
+  term:
+    en: angular speed
+    vi: tốc độ góc
+  home: S19/06-radians/02-rad-arcs
+  prerequisites: [radian]
+- id: trigonometric-function
+  term:
+    en: trigonometric function
+    vi: hàm số lượng giác
+  forms:
+    en: [trigonometric functions]
+  home: S19/06-radians/03-rad-real
+  prerequisites: [radian, sine-any-angle, cosine-any-angle, tangent-any-angle]
+- id: small-angle-approximation
+  term:
+    en: small-angle approximation
+    vi: xấp xỉ góc nhỏ
+  home: S19/06-radians/04-rad-small
+  prerequisites: [radian, trigonometric-function]
 
 # S19 Chapter 7
 
