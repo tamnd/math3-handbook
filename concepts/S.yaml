@@ -5240,14 +5240,6 @@
   home: S18/01-doubling/03-dbl-halving
   prerequisites: [decay-factor, initial-value]
 # S18 Chapter 2
-- id: cube-root
-  term:
-    en: cube root
-    vi: căn bậc ba
-  forms:
-    en: [cube roots]
-  home: S18/02-fractional-exponents/01-rtx-cube-roots
-  prerequisites: [power]
 - id: nth-root
   term:
     en: n-th root
