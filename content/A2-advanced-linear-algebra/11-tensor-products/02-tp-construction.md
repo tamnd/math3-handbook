@@ -56,13 +56,13 @@ A sum of pure tensors is not pure in general. In $F^2 \otimes F^2$ the tensor $e
 :::
 
 ::: pitfall pit:tp-well-defined (Define maps through bilinear maps)
-"The linear map with $v \otimes w \mapsto v$" does not exist for $V \otimes W \to V$ with $W \ne 0$: take $w \ne 0$, then $(2v) \otimes w = v \otimes (2w)$, but the formula gives $2v$ for the left side and $v$ for the right side. The safe way is always the same. Write down a map $\beta$ on pairs $(v, w)$, check that $\beta$ is bilinear, and let the universal property give the linear map $\tilde\beta$ with $\tilde\beta(v \otimes w) = \beta(v, w)$. The map $(v, w) \mapsto v$ is not bilinear, and this is the reason it fails.
+"The linear map with $v \otimes w \mapsto v$" does not exist for $V \otimes W \to V$ with $W \ne 0$: take $w \ne 0$, then $(2v) \otimes w = v \otimes (2w)$, but the formula gives $2v$ for the left side and $v$ for the right side. The safe way is always the same. Write down a map $\beta$ on pairs $(v, w)$, check that $\beta$ is bilinear, and let the universal property give the linear map $\tilde\beta$ with $\tilde\beta(v \otimes w) = \beta(v, w)$.
 :::
 
 Here is the safe way at work on the simplest example.
 
 ::: example ex:tp-f-tensor-v (A tensor product with the field)
-The space $F \otimes V$ is isomorphic to $V$, by $c \otimes v \mapsto cv$. The map $(c, v) \mapsto cv$ from $F \times V$ to $V$ is bilinear, so there is a linear map $\mu : F \otimes V \to V$ with $\mu(c \otimes v) = cv$. In the other direction, $\nu(v) = 1 \otimes v$ is linear, because $\otimes$ is linear in its second slot. Then $\mu(\nu(v)) = \mu(1 \otimes v) = v$, and $\nu(\mu(c \otimes v)) = 1 \otimes cv = c \otimes v$. So $\nu \circ \mu$ agrees with the identity on pure tensors. Both maps are linear and the pure tensors span $F \otimes V$, so $\nu \circ \mu$ is the identity, and $\mu$ is an isomorphism with inverse $\nu$.
+The space $F \otimes V$ is isomorphic to $V$, by $c \otimes v \mapsto cv$. The map $(c, v) \mapsto cv$ from $F \times V$ to $V$ is bilinear, so there is a linear map $\mu : F \otimes V \to V$ with $\mu(c \otimes v) = cv$. In the other direction, $\nu(v) = 1 \otimes v$ is linear, because $\otimes$ is linear in its second slot. Then $\mu(\nu(v)) = \mu(1 \otimes v) = v$, and $\nu(\mu(c \otimes v)) = 1 \otimes cv = c \otimes v$. Since the pure tensors span $F \otimes V$, $\nu \circ \mu$ is the identity, and $\mu$ is an isomorphism with inverse $\nu$.
 :::
 
 ::: check chk:tp-construction

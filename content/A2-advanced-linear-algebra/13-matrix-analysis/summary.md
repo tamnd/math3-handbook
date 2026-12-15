@@ -17,5 +17,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\lVert x \rVert_{p}$ | a norm of a vector of F^n or the operator norm of a matrix named by its subscript, 1, 2 or \infty | @sec:man-norms |
+| $\lVert x \rVert_{p}$ | a norm of a vector of $F^n$ or the operator norm of a matrix named by its subscript, $1$, $2$ or $\infty$ | @sec:man-norms |
 | $\rho(A)$ | the spectral radius of a square matrix, the largest size of its eigenvalues | @sec:man-spectral-radius |

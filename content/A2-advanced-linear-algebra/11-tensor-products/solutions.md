@@ -54,14 +54,6 @@ title: Solutions
 3. No. The table $\begin{bmatrix} 1 & 1 & 0 \\ 0 & 1 & 0 \end{bmatrix}$ has rank 2, and by @prop:tp-rank-matrix the tensor has rank 2.
 :::
 
-::: solution exr:tp-bilinear-check
-1. Bilinear: $x^{\mathsf T} M y$ is linear in $x$ for fixed $y$ and in $y$ for fixed $x$, by the rules of the matrix product.
-2. Bilinear: $(A + A')B - B(A + A') = (AB - BA) + (A'B - BA')$, $(cA)B - B(cA) = c(AB - BA)$, and the same in $B$.
-3. Not bilinear: for $y = 1$, $f(2 \cdot 1, 1) = 3$ but $2 f(1, 1) = 4$.
-4. Bilinear: $p \mapsto p(1)$ and $q \mapsto q'(0)$ are linear, and a product of a linear function of $p$ and a linear function of $q$ is bilinear.
-5. Not bilinear: for $x = y = e_1$, $f(-x, y) = 1$ but $-f(x, y) = -1$.
-:::
-
 ::: solution exr:tp-complexify
 1. $R u = (\cos\theta + i\sin\theta, \sin\theta - i\cos\theta) = (e^{i\theta}, -i e^{i\theta}) = e^{i\theta} u$, so the eigenvalue is $e^{i\theta} = \cos\theta + i\sin\theta$.
 2. $x = (1, 0)$ and $y = (0, -1)$, with $a = \cos\theta$ and $b = \sin\theta$. Then $Rx = (\cos\theta, \sin\theta) = ax - by$ and $Ry = (\sin\theta, -\cos\theta) = bx + ay$.
@@ -139,12 +131,6 @@ The matrix $R \otimes R'$ has the blocks $r_{ij} R'$, which are zero below the d
 4. Over $\mathbb{F}_2$, $-1 = 1$, so $\sigma(e_1 \otimes e_1) = e_1 \otimes e_1 = -e_1 \otimes e_1$. The proof of part 1 divides by 2, and over $\mathbb{F}_2$ that is not possible.
 :::
 
-::: solution exr:tp-strassen-count
-1. $T(1) = 7 - 6 = 1$. Since $(n/2)^{\log_2 7} = n^{\log_2 7}/7$, the right side is $7\bigl(n^{\log_2 7} - 6n^2/4\bigr) + 18n^2/4 = 7n^{\log_2 7} - 6n^2$.
-2. Put $T(n) = a n^{\log_2 7} + b n^2$ into the recurrence: the terms in $n^{\log_2 7}$ agree for every $a$, and the terms in $n^2$ give $b = \frac74 b + \frac{15}{4}$, so $b = -5$. Then $T(1) = 1$ gives $a = 6$, and $T(n) = 6n^{\log_2 7} - 5n^2$. For $n = 2$ this is $42 - 20 = 22 = 7 + 15$.
-3. The counts, in units of $10^9$, are $1.971$, $1.446$, $1.193$, $1.101$, $1.108$, $1.181$, $1.302$, $1.460$, $1.654$, $1.882$ and $2.146$ for $c = 1, 2, \dots, 1024$. The best cutoff by count is 8, with about half the operations of the school method ($c = 1024$). In @fig:tp-strassen-speed the cutoff 64 still loses below $n = 1536$, so the best cutoff in practice is far larger than 8: the count ignores the cost of moving data and allocating memory.
-:::
-
 ::: solution exr:tp-strassen-speed
 The numbers depend on the computer. On the server of @fig:tp-strassen-speed, with the cutoff 64, the crossover lies between 1024 and 1536. A smaller cutoff makes Strassen's product slower, because more of the work goes into sums of small blocks; a larger cutoff moves the crossover down a little, as long as the blocks at the cutoff still fit in the cache. Sums into preallocated matrices remove most of the allocation, and the speed-up at $n = 2048$ comes closer to the factor $(8/7)^5 \approx 1.95$ that the count of multiplications gives. A careful report states the processor, the version of Go, the number of runs and how the times were taken (the test takes the best of three).
 :::
@@ -163,29 +149,8 @@ After the first rewrite the goal is `finrank ℚ (Fin 2 → ℚ) * finrank ℚ (
 The determinant is defined only over a commutative ring, since a product of entries along a permutation depends on the order of the factors otherwise; the trace is a sum and needs no commutativity. For part 2, unfold `Matrix.trace` and `Matrix.diag`, rewrite the entries with `Matrix.kronecker_apply`, split the sum over pairs with `Fintype.sum_prod_type`, and turn the product of two sums into a double sum with `Finset.sum_mul_sum`. One `simp only` with these lemmas closes the goal.
 :::
 
-::: hint exr:tp-kron-rank
-With $A = P_1 D_1 Q_1$ and $B = P_2 D_2 Q_2$, rule 1 of @prop:tp-kronecker-rules gives $A \otimes B = (P_1 \otimes P_2)(D_1 \otimes D_2)(Q_1 \otimes Q_2)$, and the outer factors are invertible by rule 3. The matrix $D_1 \otimes D_2$ has exactly $rs$ entries equal to 1, in different rows and different columns. For part 2, a square $A \otimes B$ of size $mp \times nq$ with full rank needs $\operatorname{rank} A \cdot \operatorname{rank} B = mp = nq$, and $\operatorname{rank} A \le \min(m, n)$, $\operatorname{rank} B \le \min(p, q)$.
-:::
-
-::: solution exr:tp-rank-omega-proof
-*Part 1.* Write $AB = \sum_{k=1}^{r} u_k(A)\, v_k(B)\, W_k$ for $m \times m$ matrices, as in @eq:tp-bilinear-algorithm. First, $r \ge m^2$: put $B = I$ to get $A = \sum_k u_k(A)\, v_k(I)\, W_k$ for every $A$, so the $r$ matrices $W_k$ span the space of $m \times m$ matrices, which has dimension $m^2$.
-
-*Part 2.* As for Strassen's identity, the formula holds for matrices whose entries are blocks. Each product $u_k(A)\,v_k(B)$ keeps the factor from $A$ on the left, and the formula is an identity between the coefficients of the terms $a_{ij} b_{jl}$, in which no two entries change places.
-
-*Part 3.* Let $s$ be the number of additions and multiplications by constants that the formula uses on top of the $r$ products, when the entries are numbers. For $n = m^k$, cut the matrices into $m^2$ blocks of size $m^{k-1}$ and apply the formula. With blocks, each of the $s$ operations is an operation on $m^{2(k-1)}$ numbers, and each of the $r$ products is a product of size $m^{k-1}$. So the cost $C(k)$ of this recursion satisfies $C(0) = 1$ and
-$$ C(k) \le r\, C(k-1) + s\, m^{2(k-1)}. $$
-Divide by $r^k$ and use $m^{2(k-1)} \le r^{k-1}$, which holds because $m^2 \le r$: then $C(k)/r^k \le C(k-1)/r^{k-1} + s/r$, so $C(k)/r^k \le 1 + sk$. With $\tau = \log_m r$ we have $r^k = (m^k)^{\tau} = n^{\tau}$ and $k = \log_m n$, so
-$$ C(k) \le (1 + s \log_m n)\, n^{\tau}. $$
-
-*Part 4.* For other $n$, add zero rows and columns up to the next power $m^k < mn$, which multiplies the bound by at most the constant $m^{\tau}$. So the cost is $O(n^{\tau} \log n)$, which is $O(n^{\tau + \varepsilon})$ for every $\varepsilon > 0$, and $\omega \le \tau$.
-:::
-
 ::: hint exr:tp-rank-r-vs-c
 Part 2 gives $\det(sS_1 + uS_2) = -s^2 - u^2$, which is not zero for real $(s, u) \ne (0, 0)$. In part 3, $S_1$ and $S_2$ are combinations of $M_1$ and $M_2$ with the coordinates of $a_1$ and $a_2$ as coefficients. Choose $(s, u)$ with $s a_{11} + u a_{12} = 0$, one equation in two unknowns. In part 4, expand $z^{\otimes 3}$: the real part collects the terms with an even number of factors $i e_2$.
-:::
-
-::: hint exr:tp-w-rank
-Here $S_1 = e_1 \otimes e_2 + e_2 \otimes e_1$ and $S_2 = e_1 \otimes e_1$, and $\det(sS_1 + uS_2) = -s^2$. So the only matrices of rank at most 1 in the span of $S_1$ and $S_2$ are the multiples of $S_2$. A decomposition $t = a_1 \otimes M_1 + a_2 \otimes M_2$ would put $S_1$ and $S_2$ in the span of $M_1$ and $M_2$, so this span would be the plane of $S_1$ and $S_2$ and contain two independent matrices of rank at most 1.
 :::
 
 ::: hint exr:tp-c-tensor-c

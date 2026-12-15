@@ -82,8 +82,6 @@ $$ \det(A \otimes B) = (\det A)^m (\det B)^n. $$ {#eq:tp-kronecker-det}
 By rule 1 of @prop:tp-kronecker-rules, $A \otimes B = (A \otimes I_m)(I_n \otimes B)$. The second factor is block diagonal with $n$ blocks $B$. The first is $P^{-1}(I_m \otimes A)P$ for a permutation matrix $P$, by the remark after the rules. The product rule @thm:det-product gives $(\det A)^m (\det B)^n$.
 :::
 
-The exponents are easy to get wrong. A check: if $A = cI_n$ and $B = I_m$, then $A \otimes B = cI_{nm}$ has determinant $c^{nm} = (c^n)^m$.
-
 ## The vec identity
 
 Many matrix equations have the unknown in the middle of a product, such as $AXB = C$. The tensor product turns them into ordinary linear systems. Write $\operatorname{vec} X$ for the column of length $np$ obtained from an $n \times p$ matrix $X$ by stacking its columns, the first column on top, as in @fig:tp-vec-trick (a). Then $\operatorname{vec}$ is an isomorphism from $F^{n \times p}$ to $F^{np}$, and $\operatorname{vec}(u w^{\mathsf T}) = w \otimes u$ for columns $u \in F^n$ and $w \in F^p$, since column $j$ of $u w^{\mathsf T}$ is $w_j u$.
@@ -112,28 +110,7 @@ The identity also works in the other direction, and this direction saves time. T
 4. return $\operatorname{vec} Y$
 :::
 
-```go file=examples/A2/tensor/kron.go region=vectrick
-// KronMulVec returns (b^T ⊗ a) v for an m by n matrix a, a p by q
-// matrix b and a vector v of length np, without forming the Kronecker
-// product. It reads v as vec(x) for an n by p matrix x and returns
-// vec(a x b). The two products cost about 2mnp + 2mpq operations,
-// against 2mnpq for the product with the full Kronecker matrix.
-func KronMulVec(a, b Matrix, v []float64) ([]float64, error) {
-    x, err := Unvec(v, cols(a), len(b))
-    if err != nil {
-        return nil, err
-    }
-    ax, err := Mul(a, x)
-    if err != nil {
-        return nil, err
-    }
-    axb, err := Mul(ax, b)
-    if err != nil {
-        return nil, err
-    }
-    return Vec(axb), nil
-}
-```
+The Go function `KronMulVec` in `examples/A2/tensor/kron.go` follows these steps.
 
 For four sizes equal to $n$ the cost drops from $2n^4$ to $4n^3$ operations, and the memory from $n^4$ numbers to $n^2$. For $n = 40$ the benchmarks of the package measured 28.5 ms with the formed matrix and 0.59 ms with @alg:tp-vec-trick. The count of operations explains a factor of 20, and the rest comes from memory: the formed matrix takes 20 MB, more than the cache holds.
 

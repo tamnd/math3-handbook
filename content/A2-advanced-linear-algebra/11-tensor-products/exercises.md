@@ -10,16 +10,6 @@ In $F^2 \otimes F^3$ let $e_1, e_2$ and $f_1, f_2, f_3$ be the standard bases.
 3. Is $e_1 \otimes f_1 + e_1 \otimes f_2 + e_2 \otimes f_2$ a pure tensor?
 :::
 
-::: exercise exr:tp-bilinear-check {level=1}
-Which of these maps are bilinear? For each map that is not bilinear, give vectors at which a rule of @def:tp-bilinear fails.
-
-1. $(x, y) \mapsto x^{\mathsf T} M y$ on $\mathbb{R}^n \times \mathbb{R}^n$, for a fixed $n \times n$ matrix $M$.
-2. $(A, B) \mapsto AB - BA$ on pairs of $n \times n$ matrices.
-3. $(x, y) \mapsto x + y$ on $\mathbb{R} \times \mathbb{R}$.
-4. $(p, q) \mapsto p(1)\, q'(0)$ on pairs of real polynomials.
-5. $(x, y) \mapsto \|x\|\, \|y\|$ on $\mathbb{R}^2 \times \mathbb{R}^2$, with the Euclidean length.
-:::
-
 ::: exercise exr:tp-complexify {level=1}
 Let $R = \begin{bmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{bmatrix}$ with $0 < \theta < \pi$.
 
@@ -106,12 +96,6 @@ Let $V$ have the basis $e_1, \dots, e_n$ over a field in which $2 \ne 0$, and le
 4. Over $\mathbb{F}_2$, show that $e_1 \otimes e_1$ lies in both sets. Which part of the proof of part 1 fails?
 :::
 
-::: exercise exr:tp-strassen-count {level=2}
-1. Check that $T(n) = 7 n^{\log_2 7} - 6n^2$ satisfies $T(1) = 1$ and $T(n) = 7T(n/2) + 18(n/2)^2$ for $n = 2^k$.
-2. Winograd's variant of Strassen's method uses 15 additions of blocks in place of 18. Solve the recurrence $T(n) = 7T(n/2) + 15(n/2)^2$, $T(1) = 1$, in the form $a n^{\log_2 7} + b n^2$.
-3. With a cutoff $c = 2^j$, the count is $T_c(c) = 2c^3 - c^2$ and $T_c(n) = 7T_c(n/2) + 18(n/2)^2$ for $n > c$. Compute $T_c(1024)$ for $c = 1, 2, 4, \dots, 1024$, with a program or by hand, and find the best cutoff by this count. How does it compare with the cutoff that @fig:tp-strassen-speed suggests?
-:::
-
 ::: exercise exr:tp-strassen-speed {level=2 compute=true}
 The test `TestCrossover` in `examples/A2/strassen` measures `Plain` and `Strassen` and prints one line for each size. Run it on your computer with `STRASSEN_TIMES=1 GOMAXPROCS=1 go test -run TestCrossover -v ./A2/strassen/` from the folder `examples`.
 
@@ -134,20 +118,6 @@ In Mathlib, `A ⊗ₖ B` is the Kronecker product of matrices (after `open scope
 2. Prove `Matrix.trace (A ⊗ₖ B) = Matrix.trace A * Matrix.trace B` for square matrices over a commutative ring without `trace_kronecker`. (The lemmas `Matrix.kronecker_apply`, `Fintype.sum_prod_type` and `Finset.sum_mul_sum` help.)
 :::
 
-::: exercise exr:tp-kron-rank {level=3}
-1. Prove that $\operatorname{rank}(A \otimes B) = \operatorname{rank} A \cdot \operatorname{rank} B$ for matrices of any sizes. (Hint: write $A = P D Q$ with $P$ and $Q$ invertible and $D$ the matrix with $I_r$ in the top left corner and zeros elsewhere, and do the same for $B$.)
-2. Deduce that $A \otimes B$ is invertible exactly when $A$ and $B$ are square and invertible.
-:::
-
-::: exercise exr:tp-rank-omega-proof {level=3}
-Complete the proof of @thm:tp-rank-omega.
-
-1. Put $B = I$ in $AB = \sum_{k=1}^{r} u_k(A)\, v_k(B)\, W_k$ and show that $r \ge m^2$.
-2. Explain why the formula stays true when the entries of $A$ and $B$ are blocks.
-3. Derive the recurrence for $C(k)$ and show that $C(k)/r^k \le 1 + sk$.
-4. Treat the sizes $n$ that are not powers of $m$.
-:::
-
 ::: exercise exr:tp-rank-r-vs-c {level=3}
 Let $t = e_1 \otimes e_1 \otimes e_1 - e_1 \otimes e_2 \otimes e_2 - e_2 \otimes e_1 \otimes e_2 - e_2 \otimes e_2 \otimes e_1$ in $\mathbb{R}^2 \otimes \mathbb{R}^2 \otimes \mathbb{R}^2$. Write $t = e_1 \otimes S_1 + e_2 \otimes S_2$, where $S_1, S_2 \in \mathbb{R}^2 \otimes \mathbb{R}^2$ are read as $2 \times 2$ matrices by @eq:tp-matrices.
 
@@ -155,10 +125,6 @@ Let $t = e_1 \otimes e_1 \otimes e_1 - e_1 \otimes e_2 \otimes e_2 - e_2 \otimes
 2. Find $\det(sS_1 + uS_2)$ for real $s$ and $u$.
 3. Suppose $t = a_1 \otimes M_1 + a_2 \otimes M_2$ with $a_k \in \mathbb{R}^2$ and matrices $M_k$ of rank at most 1. Find real $(s, u) \ne (0, 0)$ for which $sS_1 + uS_2$ is a multiple of $M_2$, and derive a contradiction with part 2. Conclude that $t$ has rank 3 over $\mathbb{R}$.
 4. With $z = e_1 + i e_2$ and $\bar z = e_1 - i e_2$ in $\mathbb{C}^2$, show that $t = \tfrac12\, z \otimes z \otimes z + \tfrac12\, \bar z \otimes \bar z \otimes \bar z$. So $t$ has rank 2 over $\mathbb{C}$.
-:::
-
-::: exercise exr:tp-w-rank {level=3}
-Prove that the tensor $t$ of @eq:tp-w-tensor has rank 3 over every field, so that the limit in @sec:tp-bases leaves the set of tensors of rank at most 2. (Hint: write $t = e_1 \otimes S_1 + e_2 \otimes S_2$ as in @exr:tp-rank-r-vs-c, and find all the matrices of rank at most 1 of the form $sS_1 + uS_2$.)
 :::
 
 ::: exercise exr:tp-c-tensor-c {level=3}

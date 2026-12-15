@@ -16,4 +16,4 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\varepsilon_{\mathrm{mach}}$ | machine epsilon, the distance from 1 to the next floating point number | @sec:nla-floating-point |
-| $\mathcal{K}_{k}(A, b)$ | the Krylov subspace spanned by b, Ab, ..., A^{k-1} b | @sec:nla-krylov |
+| $\mathcal{K}_{k}(A, b)$ | the Krylov subspace spanned by $b, Ab, \dots, A^{k - 1} b$ | @sec:nla-krylov |
