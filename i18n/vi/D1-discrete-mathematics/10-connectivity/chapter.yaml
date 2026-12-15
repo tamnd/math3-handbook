@@ -1,0 +1,9 @@
+title: Hành trình, đường đi và tính liên thông
+budget: 24
+concepts: [walk, trail, graph-path, graph-cycle, connected-graph, connected-component, graph-distance, breadth-first-search, depth-first-search, bridge, eulerian-trail, eulerian-circuit, hamiltonian-cycle]
+figures: [d1-walk-trail-path, d1-components, d1-bfs-layers, d1-dfs-tree, d1-euler-circuit, d1-hamilton-dodecahedron, d1-dirac-rotation, d1-odd-cycle-bipartite]
+sources: [west2001, diestel2017, bondy2008, lovasz2003, euler1741, hierholzer1873, dirac1952, ore1960, bondy1976, tarjan1972, kirkman1856, moore1959, lee1961, tarry1895]
+source: content/D1-discrete-mathematics/10-connectivity/chapter.yaml
+source_hash: "94fceacc"
+translator: agent
+reviewed_by: ""
