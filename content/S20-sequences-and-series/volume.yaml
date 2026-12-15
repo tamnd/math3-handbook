@@ -1,0 +1,20 @@
+code: S20
+title: Sequences and Series
+slug: sequences-and-series
+level: high
+grades: [11]
+budget: 280
+prerequisites: [S18]
+lean_lib: S20
+chapters:
+  - 01-number-patterns
+  - 02-arithmetic-sequences
+  - 03-gauss-sum
+  - 04-geometric-sequences
+  - 05-geometric-sums
+  - 06-sigma-notation
+  - 07-recursion-fibonacci
+  - 08-proof-by-induction
+  - 09-squares-and-cubes
+  - 10-infinite-sums
+  - 11-infinite-geometric-series

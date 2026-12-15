@@ -6289,6 +6289,302 @@
   home: S18/11-log-scales/04-lsc-earthquakes
   prerequisites: [logarithmic-scale]
 
+# S20 Sequences and Series
+# S20 Chapter 1
+- id: number-sequence
+  term:
+    en: sequence
+    vi: dãy số
+  forms:
+    en: [sequences]
+  home: S20/01-number-patterns/01-npt-lists
+  prerequisites: [general-rule, function-machine]
+- id: sequence-term
+  term:
+    en: term of a sequence
+    vi: số hạng của dãy số
+  forms:
+    en: [terms of a sequence, term of the sequence, terms of the sequence]
+  home: S20/01-number-patterns/01-npt-lists
+  prerequisites: [number-sequence]
+- id: nth-term
+  term:
+    en: n-th term
+    vi: số hạng thứ n
+  forms:
+    en: [nth term, n-th terms, formula for the n-th term]
+  home: S20/01-number-patterns/02-npt-formulas
+  prerequisites: [sequence-term, function-value]
+- id: difference-sequence
+  term:
+    en: sequence of differences
+    vi: dãy hiệu
+  forms:
+    en: [sequences of differences, first differences]
+  home: S20/01-number-patterns/03-npt-differences
+  prerequisites: [number-sequence]
+- id: second-differences
+  term:
+    en: second differences
+    vi: hiệu bậc hai
+  forms:
+    en: [second difference]
+  home: S20/01-number-patterns/03-npt-differences
+  prerequisites: [difference-sequence]
+- id: increasing-sequence
+  term:
+    en: increasing sequence
+    vi: dãy số tăng
+  forms:
+    en: [increasing sequences]
+  home: S20/01-number-patterns/05-npt-behaviour
+  prerequisites: [number-sequence, increasing-function]
+- id: decreasing-sequence
+  term:
+    en: decreasing sequence
+    vi: dãy số giảm
+  forms:
+    en: [decreasing sequences]
+  home: S20/01-number-patterns/05-npt-behaviour
+  prerequisites: [number-sequence, decreasing-function]
+# S20 Chapter 2
+- id: arithmetic-sequence
+  term:
+    en: arithmetic sequence
+    vi: cấp số cộng
+  forms:
+    en: [arithmetic sequences]
+  home: S20/02-arithmetic-sequences/01-ari-same-step
+  prerequisites: [number-sequence, difference-sequence]
+- id: common-difference
+  term:
+    en: common difference
+    vi: công sai
+  forms:
+    en: [common differences]
+  home: S20/02-arithmetic-sequences/01-ari-same-step
+  prerequisites: [arithmetic-sequence]
+# S20 Chapter 3
+- id: arithmetic-series
+  term:
+    en: arithmetic series
+    vi: tổng của cấp số cộng
+  home: S20/03-gauss-sum/03-gau-arith-series
+  prerequisites: [arithmetic-sequence, triangle-number]
+  mathlib: Finset.sum_range_id_mul_two
+- id: sum-of-first-terms
+  term:
+    en: sum of the first n terms
+    vi: tổng n số hạng đầu
+  forms:
+    en: [sums of the first n terms]
+  home: S20/03-gauss-sum/03-gau-arith-series
+  prerequisites: [sequence-term]
+  mathlib: Finset.sum
+# S20 Chapter 4
+- id: geometric-sequence
+  term:
+    en: geometric sequence
+    vi: cấp số nhân
+  forms:
+    en: [geometric sequences]
+  home: S20/04-geometric-sequences/01-gsq-same-factor
+  prerequisites: [number-sequence, growth-factor]
+- id: common-ratio
+  term:
+    en: common ratio
+    vi: công bội
+  forms:
+    en: [common ratios]
+  home: S20/04-geometric-sequences/01-gsq-same-factor
+  prerequisites: [geometric-sequence]
+# S20 Chapter 5
+- id: geometric-sum
+  term:
+    en: geometric series
+    vi: tổng của cấp số nhân
+  home: S20/05-geometric-sums/01-gsm-formula
+  prerequisites: [geometric-sequence, sum-of-first-terms]
+  mathlib: geom_sum_eq
+- id: annuity
+  term:
+    en: annuity
+    vi: niên kim
+  forms:
+    en: [annuities]
+  home: S20/05-geometric-sums/03-gsm-savings
+  prerequisites: [geometric-sum, compound-interest]
+- id: present-value
+  term:
+    en: present value
+    vi: giá trị hiện tại
+  forms:
+    en: [present values]
+  home: S20/05-geometric-sums/04-gsm-loans
+  prerequisites: [compound-interest, annuity]
+- id: repayment-table
+  term:
+    en: repayment table
+    vi: bảng trả nợ
+  forms:
+    en: [repayment tables]
+  home: S20/05-geometric-sums/04-gsm-loans
+  prerequisites: [present-value]
+# S20 Chapter 6
+- id: sigma-notation
+  term:
+    en: sigma notation
+    vi: kí hiệu tổng sigma
+  home: S20/06-sigma-notation/01-sig-symbol
+  prerequisites: [sum-of-first-terms]
+  mathlib: Finset.sum
+- id: summation-index
+  term:
+    en: index of summation
+    vi: chỉ số lấy tổng
+  forms:
+    en: [indices of summation]
+  home: S20/06-sigma-notation/01-sig-symbol
+  prerequisites: [sigma-notation]
+- id: telescoping-sum
+  term:
+    en: telescoping sum
+    vi: tổng thu gọn
+  forms:
+    en: [telescoping sums]
+  home: S20/06-sigma-notation/05-sig-telescoping
+  prerequisites: [sigma-notation]
+  mathlib: Finset.sum_range_sub
+# S20 Chapter 7
+- id: recursive-rule
+  term:
+    en: recursive rule
+    vi: công thức truy hồi
+  forms:
+    en: [recursive rules]
+  home: S20/07-recursion-fibonacci/01-rcs-rules
+  prerequisites: [number-sequence, function-iterate]
+- id: explicit-formula
+  term:
+    en: explicit formula
+    vi: công thức tường minh
+  forms:
+    en: [explicit formulas]
+  home: S20/07-recursion-fibonacci/01-rcs-rules
+  prerequisites: [nth-term, recursive-rule]
+- id: fibonacci-sequence
+  term:
+    en: Fibonacci sequence
+    vi: dãy Fibonacci
+  forms:
+    en: [Fibonacci numbers, Fibonacci number]
+  home: S20/07-recursion-fibonacci/02-rcs-rabbits
+  prerequisites: [recursive-rule]
+  mathlib: Nat.fib
+- id: golden-number
+  term:
+    en: golden ratio
+    vi: tỉ số vàng
+  home: S20/07-recursion-fibonacci/04-rcs-golden
+  prerequisites: [fibonacci-sequence, quadratic-equation]
+  mathlib: Real.goldenRatio
+# S20 Chapter 8
+- id: mathematical-induction
+  term:
+    en: proof by induction
+    vi: chứng minh quy nạp
+  forms:
+    en: [proofs by induction, induction, mathematical induction]
+  home: S20/08-proof-by-induction/02-dmn-principle
+  prerequisites: [number-sequence, counterexample]
+  mathlib: Nat.rec
+- id: induction-base
+  term:
+    en: base case
+    vi: bước cơ sở
+  forms:
+    en: [base cases]
+  home: S20/08-proof-by-induction/02-dmn-principle
+  prerequisites: [mathematical-induction]
+- id: induction-step
+  term:
+    en: induction step
+    vi: bước quy nạp
+  forms:
+    en: [induction steps]
+  home: S20/08-proof-by-induction/02-dmn-principle
+  prerequisites: [mathematical-induction]
+- id: induction-assumption
+  term:
+    en: induction hypothesis
+    vi: giả thiết quy nạp
+  home: S20/08-proof-by-induction/02-dmn-principle
+  prerequisites: [induction-step]
+# S20 Chapter 9
+- id: square-pyramidal-number
+  term:
+    en: square pyramidal number
+    vi: số hình chóp vuông
+  forms:
+    en: [square pyramidal numbers]
+  home: S20/09-squares-and-cubes/02-sqc-squares-proof
+  prerequisites: [square-number, mathematical-induction]
+- id: tetrahedral-number
+  term:
+    en: tetrahedral number
+    vi: số tứ diện
+  forms:
+    en: [tetrahedral numbers]
+  home: S20/09-squares-and-cubes/05-sqc-mixed
+  prerequisites: [triangle-number, sigma-notation]
+# S20 Chapter 10
+- id: infinite-series
+  term:
+    en: infinite series
+    vi: chuỗi vô hạn
+  home: S20/10-infinite-sums/02-inf-partial-sums
+  prerequisites: [number-sequence, sum-of-first-terms]
+- id: series-partial-sum
+  term:
+    en: partial sum
+    vi: tổng riêng
+  forms:
+    en: [partial sums]
+  home: S20/10-infinite-sums/02-inf-partial-sums
+  prerequisites: [infinite-series]
+- id: sum-of-infinite-series
+  term:
+    en: sum of an infinite series
+    vi: tổng của chuỗi vô hạn
+  forms:
+    en: [sum of the series, sums of infinite series]
+  home: S20/10-infinite-sums/02-inf-partial-sums
+  prerequisites: [series-partial-sum]
+- id: divergent-infinite-series
+  term:
+    en: divergent series
+    vi: chuỗi phân kì
+  forms:
+    en: [divergent series]
+  home: S20/10-infinite-sums/03-inf-without-bound
+  prerequisites: [sum-of-infinite-series]
+# S20 Chapter 11
+- id: infinite-geometric-series
+  term:
+    en: infinite geometric series
+    vi: cấp số nhân lùi vô hạn
+  home: S20/11-infinite-geometric-series/01-igs-formula
+  prerequisites: [geometric-sum, sum-of-infinite-series]
+  mathlib: tsum_geometric_of_lt_one
+- id: perpetuity
+  term:
+    en: perpetuity
+    vi: niên kim vĩnh viễn
+  forms:
+    en: [perpetuities]
+  home: S20/11-infinite-geometric-series/05-igs-money
+  prerequisites: [infinite-geometric-series, present-value]
+
 # S19 Trigonometry
 # S19 Chapter 1
 - id: opposite-side
