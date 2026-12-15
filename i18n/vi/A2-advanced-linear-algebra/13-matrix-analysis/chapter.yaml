@@ -1,0 +1,9 @@
+title: Giải tích ma trận
+budget: 32
+concepts: [spectral-radius, gershgorin-disc, irreducible-matrix, primitive-matrix, perron-root]
+figures: [a2-man-opening, a2-man-unit-balls, a2-man-operator-norm, a2-man-gelfand, a2-man-perturbed-solutions, a2-man-error-bound, a2-man-eigenvalue-paths, a2-man-bauer-fike, a2-man-interlacing, a2-man-perron-cone, a2-man-mixing]
+sources: [perron1907, frobenius1912, collatz1942, wielandt1950, gershgorin1931, bauerfike1960, weyl1912, fischer1905, courant1920, hornjohnson2013, seneta2006, huang2019, hoffman1953, hager1984, higham2002, levin2017]
+source: content/A2-advanced-linear-algebra/13-matrix-analysis/chapter.yaml
+source_hash: "c0357d07"
+translator: agent
+reviewed_by: ""
