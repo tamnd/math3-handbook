@@ -1039,6 +1039,7 @@
 - id: differential-equation
   term:
     en: differential equation
+    vi: phương trình vi phân
   forms:
     en: [differential equations]
   home: N1/17-differential-equations/01-ode-intro
@@ -1047,6 +1048,7 @@
 - id: initial-value-problem
   term:
     en: initial value problem
+    vi: bài toán giá trị ban đầu
   forms:
     en: [initial value problems]
   home: N1/17-differential-equations/01-ode-intro
@@ -1055,6 +1057,7 @@
 - id: direction-field
   term:
     en: direction field
+    vi: trường hướng
   forms:
     en: [direction fields]
   home: N1/17-differential-equations/01-ode-intro
@@ -1062,6 +1065,7 @@
 - id: separable-equation
   term:
     en: separable equation
+    vi: phương trình tách biến
   forms:
     en: [separable equations]
   home: N1/17-differential-equations/03-ode-separable
@@ -1069,11 +1073,13 @@
 - id: logistic-equation
   term:
     en: logistic equation
+    vi: phương trình logistic
   home: N1/17-differential-equations/03-ode-separable
   prerequisites: [separable-equation, exponential-function]
 - id: linear-differential-equation
   term:
     en: linear differential equation
+    vi: phương trình vi phân tuyến tính
   forms:
     en: [linear differential equations]
   home: N1/17-differential-equations/04-ode-linear
@@ -1081,6 +1087,7 @@
 - id: integrating-factor
   term:
     en: integrating factor
+    vi: thừa số tích phân
   forms:
     en: [integrating factors]
   home: N1/17-differential-equations/04-ode-linear
@@ -1088,18 +1095,21 @@
 - id: lipschitz-condition
   term:
     en: Lipschitz condition
+    vi: điều kiện Lipschitz
   home: N1/17-differential-equations/06-ode-picard
   prerequisites: [absolute-value, function]
   mathlib: LipschitzWith
 - id: picard-iteration
   term:
     en: Picard iteration
+    vi: phép lặp Picard
   home: N1/17-differential-equations/06-ode-picard
   prerequisites: [initial-value-problem, lipschitz-condition, uniform-convergence, riemann-integral]
   mathlib: IsPicardLindelof
 - id: euler-method
   term:
     en: Euler's method
+    vi: phương pháp Euler
   home: N1/17-differential-equations/07-ode-euler
   prerequisites: [initial-value-problem, tangent-line]
 # N2 Multivariable Calculus, Chapter 2

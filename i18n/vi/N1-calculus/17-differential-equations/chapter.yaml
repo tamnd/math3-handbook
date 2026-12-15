@@ -1,0 +1,9 @@
+title: Bước đầu về phương trình vi phân
+budget: 24
+concepts: [differential-equation, initial-value-problem, direction-field, separable-equation, logistic-equation, linear-differential-equation, integrating-factor, lipschitz-condition, picard-iteration, euler-method]
+figures: [n1-direction-field, n1-exponential-family, n1-logistic, n1-integrating-factor, n1-harmonic-oscillator, n1-picard-iterates, n1-non-uniqueness, n1-euler-method, n1-euler-error]
+sources: [teschl2012, hairer1993, picard1890, lindelof1894, peano1890, gronwall1919, verhulst1838, oconnor1998e]
+source: content/N1-calculus/17-differential-equations/chapter.yaml
+source_hash: "d52dc2c1"
+translator: agent
+reviewed_by: ""
