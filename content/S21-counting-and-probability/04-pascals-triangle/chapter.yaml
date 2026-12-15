@@ -1,0 +1,5 @@
+title: "Pascal's triangle"
+budget: 22
+concepts: [pascal-triangle-school, pascals-rule, grid-path, hockey-stick-rule]
+figures: [s21-pas-opening, s21-pas-paths, s21-pas-hockey]
+sources: [oconnor2003yh, oconnor1999ka, oconnor2003z, oconnor1996p, edwards2002, benjamin2003, patrick2007]
