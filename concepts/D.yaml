@@ -1085,3 +1085,11 @@
     vi: bổ đề vòng
   home: D2/01-involutions/06-invol-catalan
   prerequisites: [word, catalan-number]
+- id: monovariant
+  term:
+    en: monovariant
+    vi: đơn biến
+  forms:
+    en: [monovariants]
+  home: D11/03-monovariants/01-mono-one-way
+  prerequisites: [state-graph, process-invariant]

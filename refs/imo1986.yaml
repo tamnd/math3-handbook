@@ -1,0 +1,10 @@
+key: imo1986
+type: web
+authors: [International Mathematical Olympiad]
+title: "27th International Mathematical Olympiad, Warsaw 1986: the problems"
+publisher: International Mathematical Olympiad
+year: 1986
+url: https://www.imo-official.org/assets/documents/problems/1986/1986_eng.pdf
+accessed: 2026-12-15
+open: true
+note: The official paper of the two days in English. Problem 3 is the pentagon of integers with a positive sum, where a step at a negative number y replaces x, y, z by x + y, -y, z + y, and asks whether the process must stop.

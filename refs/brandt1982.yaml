@@ -1,0 +1,12 @@
+key: brandt1982
+type: article
+authors: [Jørgen Brandt]
+title: Cycles of partitions
+journal: Proceedings of the American Mathematical Society
+volume: 85
+number: 3
+year: 1982
+pages: 483-486
+doi: 10.1090/S0002-9939-1982-0656129-5
+open: true
+note: Finds the cycles of the operation now called Bulgarian solitaire, which takes one part from every part of a partition and adds a part of their number. For n = k(k + 1)/2 the only cycle is the fixed partition k, k - 1, ..., 1.

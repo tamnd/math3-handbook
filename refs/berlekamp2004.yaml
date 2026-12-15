@@ -1,0 +1,10 @@
+key: berlekamp2004
+type: book
+authors: [Elwyn R. Berlekamp, John H. Conway, Richard K. Guy]
+title: Winning Ways for Your Mathematical Plays, Volume 4
+publisher: A K Peters
+edition: 2
+year: 2004
+isbn: 1-56881-144-6
+open: false
+note: "The last volume of the second edition of the book on mathematical games. Chapter 23, on peg solitaire, gives Conway's argument with the golden ratio that no soldier can reach the fifth row."

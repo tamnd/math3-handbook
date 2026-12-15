@@ -508,6 +508,8 @@ symbols:
         scope: S6
       - meaning: the closure of a set A of a metric space, as \overline{A}
         scope: N3
+      - meaning: the row of coins C read from right to left, with every coin turned over, as \overline{C}
+        scope: D11
   - latex: '\lvert . \rvert'
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus
