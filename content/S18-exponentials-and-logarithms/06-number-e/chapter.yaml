@@ -1,0 +1,5 @@
+title: "The number e"
+budget: 20
+concepts: [number-e, continuous-compounding, natural-exponential]
+figures: [s18-enum-opening, s18-enum-steps, s18-enum-balance, s18-enum-nested, s18-enum-rows, s18-enum-continuous, s18-enum-rates, s18-enum-graphs, s18-enum-chords, s18-enum-above, s18-enum-tree, s18-enum-race, s18-enum-history]
+sources: [maor1994, euler1748, bernoulli1713, simmons1981, axler2012]
