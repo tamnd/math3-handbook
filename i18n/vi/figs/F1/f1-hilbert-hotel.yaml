@@ -1,0 +1,4 @@
+# The labels of figs/F1/f1-hilbert-hotel.py in Vietnamese.
+'new guest': 'khách mới'
+'(a)~one new guest: $n$ moves to $n + 1$': '(a)~một khách mới: $n$ chuyển sang $n + 1$'
+'(b)~a bus of new guests: $n$ moves to $2n$': '(b)~một xe buýt khách mới: $n$ chuyển sang $2n$'
