@@ -624,6 +624,7 @@
 - id: axiom
   term:
     en: axiom
+    vi: tiên đề
   forms:
     en: [axioms]
   home: F1/03-proofs/01-what-a-proof-is
@@ -631,6 +632,7 @@
 - id: theorem
   term:
     en: theorem
+    vi: định lý
   forms:
     en: [theorems]
   home: F1/03-proofs/01-what-a-proof-is
@@ -638,6 +640,7 @@
 - id: proof
   term:
     en: proof
+    vi: chứng minh
   forms:
     en: [proofs]
   home: F1/03-proofs/01-what-a-proof-is
@@ -645,20 +648,25 @@
 - id: even
   term:
     en: even integer
+    vi: số chẵn
   forms:
     en: [even integers, even, even number, even numbers]
+    vi: [số nguyên chẵn, chẵn]
   home: F1/03-proofs/02-direct-proof
   prerequisites: [existential-quantifier]
 - id: odd
   term:
     en: odd integer
+    vi: số lẻ
   forms:
     en: [odd integers, odd, odd number, odd numbers]
+    vi: [số nguyên lẻ, lẻ]
   home: F1/03-proofs/02-direct-proof
   prerequisites: [existential-quantifier]
 - id: direct-proof
   term:
     en: direct proof
+    vi: chứng minh trực tiếp
   forms:
     en: [direct proofs]
   home: F1/03-proofs/02-direct-proof
@@ -666,6 +674,7 @@
 - id: proof-by-contrapositive
   term:
     en: proof by contrapositive
+    vi: chứng minh bằng phản đảo
   forms:
     en: []
   home: F1/03-proofs/03-proof-by-contrapositive
@@ -673,6 +682,7 @@
 - id: proof-by-contradiction
   term:
     en: proof by contradiction
+    vi: chứng minh bằng phản chứng
   forms:
     en: [proofs by contradiction]
   home: F1/03-proofs/04-proof-by-contradiction
@@ -680,20 +690,25 @@
 - id: rational-number
   term:
     en: rational number
+    vi: số hữu tỉ
   forms:
     en: [rational numbers, rational]
+    vi: [hữu tỉ]
   home: F1/03-proofs/04-proof-by-contradiction
   prerequisites: []
 - id: irrational-number
   term:
     en: irrational number
+    vi: số vô tỉ
   forms:
     en: [irrational numbers, irrational]
+    vi: [vô tỉ]
   home: F1/03-proofs/04-proof-by-contradiction
   prerequisites: [rational-number]
 - id: proof-by-cases
   term:
     en: proof by cases
+    vi: chứng minh chia trường hợp
   forms:
     en: [proofs by cases]
   home: F1/03-proofs/05-proof-by-cases
@@ -701,6 +716,7 @@
 - id: proof-by-exhaustion
   term:
     en: proof by exhaustion
+    vi: chứng minh vét cạn
   forms:
     en: []
   home: F1/03-proofs/05-proof-by-cases
