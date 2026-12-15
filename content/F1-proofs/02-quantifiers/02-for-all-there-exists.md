@@ -8,6 +8,9 @@ A predicate becomes a statement when you put a value in place of its letter. The
 Let $P(x)$ be a predicate on a domain $D$. The statement $\forall x \, P(x)$, read "for all $x$, $P(x)$", is true when $P(a)$ is true for each object $a$ of $D$, and false otherwise. The symbol $\forall$ is the **universal quantifier**.
 :::
 
+::: lean def:universal-quantifier
+:::
+
 ::: definition def:existential-quantifier (Existential quantifier)
 Let $P(x)$ be a predicate on a domain $D$. The statement $\exists x \, P(x)$, read "there exists $x$ with $P(x)$", is true when $P(a)$ is true for at least one object $a$ of $D$, and false otherwise. The symbol $\exists$ is the **existential quantifier**.
 :::

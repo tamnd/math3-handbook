@@ -35,6 +35,9 @@ Let $P(x, y)$ be a predicate of two letters. If $\exists y \, \forall x \, P(x, 
 Assume that $\exists y \, \forall x \, P(x, y)$ is true. Then there is an object $b$ such that $P(x, b)$ is true for each $x$. Now let $a$ be an arbitrary object of the domain of $x$. Then $P(a, b)$ is true, so $b$ is a witness for $\exists y \, P(a, y)$. Since $a$ was arbitrary, $\forall x \, \exists y \, P(x, y)$ is true.
 :::
 
+::: lean prop:exists-forall-implies-forall-exists
+:::
+
 The converse is false. The predicate $x + y = 6$ of @fig:quant-quantifier-grid is a counterexample, and so is $x < y$ on $\mathbb{Z}$ in @ex:quant-order-integers. A hotel can have a card for each door and no master card.
 
 ::: remark rem:quant-same-kind (Two quantifiers of the same kind)

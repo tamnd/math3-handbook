@@ -8,6 +8,9 @@ Look at the sentence "$x > 3$". It is not a statement, because it is neither tru
 Let $D$ be a collection of objects. A **predicate** on $D$ is a sentence $P(x)$ with a letter $x$ such that $P(a)$ is a statement for each object $a$ of $D$. The collection $D$ is the domain of the predicate. The **truth set** of $P$ is the collection of the objects $a$ of $D$ for which $P(a)$ is true.
 :::
 
+::: lean def:predicate
+:::
+
 We write $P(a)$ for the statement that we get when we put $a$ in place of $x$. The letter in a predicate is a place holder. The predicate "$x > 3$" and the predicate "$t > 3$" are the same predicate with another name for the place.
 
 ::: example ex:quant-small-domain (A predicate on a small domain)

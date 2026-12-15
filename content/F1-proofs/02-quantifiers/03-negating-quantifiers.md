@@ -14,6 +14,9 @@ Let $P(x)$ be a predicate on a domain $D$. Then $\neg \, \forall x \, P(x)$ and 
 The statement $\forall x \, P(x)$ is false exactly when $P(a)$ is false for at least one object $a$ of $D$. That is the case exactly when $\neg P(a)$ is true for at least one $a$, which is the meaning of $\exists x \, \neg P(x)$.
 :::
 
+::: lean prop:negate-forall
+:::
+
 ::: proposition prop:negate-exists (Negation of "there exists")
 Let $P(x)$ be a predicate on a domain $D$. Then $\neg \, \exists x \, P(x)$ and $\forall x \, \neg P(x)$ have the same truth value.
 :::

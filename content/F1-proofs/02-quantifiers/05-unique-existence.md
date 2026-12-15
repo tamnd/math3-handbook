@@ -10,6 +10,9 @@ $$ \exists x \, \bigl( P(x) \wedge \forall y \, (P(y) \Rightarrow y = x) \bigr) 
 It is true when the truth set of $P$ has exactly one object. We call this statement the **unique existence** of an $x$ with $P(x)$.
 :::
 
+::: lean def:unique-existence
+:::
+
 The definition has two parts. The witness $x$ has the property $P$, and each $y$ with the property $P$ is equal to $x$. So there is one object with the property, and no second one. @fig:quant-unique-point shows the three cases that can occur for a truth set: no object, exactly one object, and more than one.
 
 ::: figure fig:quant-unique-point {fig=f1-unique-point width=1}
