@@ -1513,3 +1513,24 @@ symbols:
     meaning: the volume of the unit ball in R^n, as \omega_n
     concept: unit-ball-volume
     volume: N2
+  # N2 Multivariable Calculus, Chapter 12
+  - latex: 'ds'
+    meaning: the arc length element of a curve, as \int_\gamma f \, ds, equal to the length of \gamma'(t) times dt
+    concept: line-integral
+    volume: N2
+  - latex: 'd\mathbf{r}'
+    meaning: the vector line element of a curve, as \int_\gamma \mathbf{F} \cdot d\mathbf{r}, equal to \gamma'(t) dt
+    concept: line-integral
+    volume: N2
+  - latex: '\oint'
+    meaning: a line integral along a closed curve
+    concept: closed-curve
+    volume: N2
+  - latex: '\mathbf{A}'
+    meaning: the angle field (-y, x)/(x^2 + y^2) on the plane without the origin
+    concept: angle-field
+    volume: N2
+  - latex: 'w(., .)'
+    meaning: the winding number of a closed curve around a point, as w(\gamma, \mathbf{p})
+    concept: winding-number
+    volume: N2

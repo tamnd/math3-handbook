@@ -1,0 +1,11 @@
+key: fulton1995
+type: book
+authors: [William Fulton]
+title: "Algebraic Topology: A First Course"
+publisher: Springer New York
+series: Graduate Texts in Mathematics 153
+year: 1995
+isbn: 978-0-387-94327-5
+doi: 10.1007/978-1-4612-4180-5
+open: false
+note: A first course in topology that starts with calculus in the plane. Its first part studies closed and exact forms on plane sets, line integrals and winding numbers, and uses them for the fundamental theorem of algebra and the Jordan curve theorem.

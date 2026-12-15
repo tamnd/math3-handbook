@@ -1820,3 +1820,84 @@
   home: N2/11-change-of-variables/05-cov-ball
   prerequisites: [multiple-integral, euclidean-norm, gamma-function]
   mathlib: InnerProductSpace.volume_ball
+# N2 Multivariable Calculus, Chapter 12
+- id: vector-field
+  term:
+    en: vector field
+  forms:
+    en: [vector fields]
+  home: N2/12-line-integrals/01-li-fields
+  prerequisites: [vector, open-set]
+- id: flow-line
+  term:
+    en: flow line
+  forms:
+    en: [flow lines]
+  home: N2/12-line-integrals/01-li-fields
+  prerequisites: [vector-field, parametrized-curve, differential-equation]
+- id: piecewise-smooth-curve
+  term:
+    en: piecewise smooth curve
+  forms:
+    en: [piecewise smooth curves]
+  home: N2/12-line-integrals/02-li-integrals
+  prerequisites: [parametrized-curve]
+- id: closed-curve
+  term:
+    en: closed curve
+  forms:
+    en: [closed curves]
+  home: N2/12-line-integrals/02-li-integrals
+  prerequisites: [parametrized-curve]
+- id: line-integral
+  term:
+    en: line integral
+  forms:
+    en: [line integrals]
+  home: N2/12-line-integrals/02-li-integrals
+  prerequisites: [piecewise-smooth-curve, vector-field, arc-length, dot-product, riemann-integral]
+  mathlib: curveIntegral
+- id: gradient-theorem
+  term:
+    en: gradient theorem
+  home: N2/12-line-integrals/04-li-gradient
+  prerequisites: [line-integral, gradient]
+- id: conservative-field
+  term:
+    en: conservative field
+  forms:
+    en: [conservative fields]
+  home: N2/12-line-integrals/05-li-conservative
+  prerequisites: [vector-field, gradient, line-integral]
+- id: potential-function
+  term:
+    en: potential function
+  forms:
+    en: [potential functions]
+  home: N2/12-line-integrals/05-li-conservative
+  prerequisites: [conservative-field]
+- id: closed-field
+  term:
+    en: closed field
+  forms:
+    en: [closed fields]
+  home: N2/12-line-integrals/05-li-conservative
+  prerequisites: [vector-field, partial-derivative]
+- id: star-shaped
+  term:
+    en: star-shaped
+  home: N2/12-line-integrals/05-li-conservative
+  prerequisites: [convex-set]
+  mathlib: StarConvex
+- id: angle-field
+  term:
+    en: angle field
+  home: N2/12-line-integrals/06-li-winding
+  prerequisites: [closed-field, conservative-field]
+- id: winding-number
+  term:
+    en: winding number
+  forms:
+    en: [winding numbers]
+  home: N2/12-line-integrals/06-li-winding
+  prerequisites: [angle-field, closed-curve, line-integral]
