@@ -6328,6 +6328,69 @@
 # S19 Chapter 4
 
 # S19 Chapter 5
+- id: standard-position
+  term:
+    en: standard position
+    vi: vị trí chuẩn
+  home: S19/05-any-angle/01-uci-standard
+  prerequisites: [angle-turn, origin]
+- id: coterminal-angles
+  term:
+    en: coterminal angles
+    vi: góc cùng cạnh cuối
+  forms:
+    en: [coterminal, coterminal angle]
+  home: S19/05-any-angle/01-uci-standard
+  prerequisites: [standard-position, full-turn]
+- id: unit-circle
+  term:
+    en: unit circle
+    vi: đường tròn đơn vị
+  home: S19/05-any-angle/02-uci-unit-circle
+  prerequisites: [circle, origin]
+- id: sine-any-angle
+  term:
+    en: sine
+    vi: sin
+  forms:
+    en: [sines, sine of an angle]
+  home: S19/05-any-angle/02-uci-unit-circle
+  prerequisites: [unit-circle, standard-position]
+  mathlib: Real.sin
+- id: cosine-any-angle
+  term:
+    en: cosine
+    vi: côsin
+  forms:
+    en: [cosines, cosine of an angle]
+  home: S19/05-any-angle/02-uci-unit-circle
+  prerequisites: [unit-circle, standard-position]
+  mathlib: Real.cos
+- id: tangent-any-angle
+  term:
+    en: tangent
+    vi: tang
+  forms:
+    en: [tangents, tangent of an angle]
+  home: S19/05-any-angle/02-uci-unit-circle
+  prerequisites: [sine-any-angle, cosine-any-angle]
+  mathlib: Real.tan
+- id: reference-angle
+  term:
+    en: reference angle
+    vi: góc tham chiếu
+  forms:
+    en: [reference angles]
+  home: S19/05-any-angle/03-uci-reference
+  prerequisites: [standard-position, sine-any-angle, cosine-any-angle]
+- id: angle-of-inclination
+  term:
+    en: angle of inclination
+    vi: góc nghiêng
+  forms:
+    en: [inclination]
+  home: S19/05-any-angle/04-uci-coordinates
+  prerequisites: [slope-of-line, tangent-any-angle]
 
 # S19 Chapter 6
 
