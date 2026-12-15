@@ -499,6 +499,7 @@ symbols:
   # . \cong . has the local meaning "two figures are congruent" for S12, on its entry under A1
 
   # S12 Chapter 6
+  # . \sim . has the local meaning "two figures are similar" for S12, on its entry under F1
 
   # S12 Chapter 7
   - latex: '\sqrt{a}'
@@ -865,6 +866,9 @@ symbols:
     meaning: two elements are equivalent under an equivalence relation
     concept: equivalence-relation
     volume: F1
+    local:
+      - meaning: two figures are similar, as in ABC \sim DEF
+        scope: S12
   - latex: 'a \equiv b \pmod{n}'
     meaning: a is congruent to b modulo n, that is, n divides a - b
     concept: equivalence-relation

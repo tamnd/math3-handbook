@@ -3673,6 +3673,37 @@
   prerequisites: [congruent-figures, triangle, perpendicular-bisector]
 
 # S12 Chapter 6
+- id: enlargement
+  term:
+    en: enlargement
+    vi: phép vị tự
+  forms:
+    en: [enlargements, stretch from a point, stretches from a point]
+    vi: [các phép vị tự]
+  home: S12/06-similar-shapes/01-simf-enlarge
+  prerequisites: [geometric-transformation, scale-factor]
+- id: centre-of-enlargement
+  term:
+    en: centre of enlargement
+    vi: tâm vị tự
+  forms:
+    en: [centres of enlargement, centre of an enlargement]
+  home: S12/06-similar-shapes/01-simf-enlarge
+  prerequisites: [enlargement]
+- id: similar-figures
+  term:
+    en: similar figures
+    vi: hai hình đồng dạng
+  forms:
+    en: [similar figure, similar triangles, similar]
+  home: S12/06-similar-shapes/02-simf-similar
+  prerequisites: [enlargement, rigid-motion]
+- id: aa-test
+  term:
+    en: AA test
+    vi: trường hợp đồng dạng góc góc
+  home: S12/06-similar-shapes/04-simf-two-angles
+  prerequisites: [similar-figures, angle-sum-of-triangle]
 
 # S12 Chapter 7
 - id: square-root
