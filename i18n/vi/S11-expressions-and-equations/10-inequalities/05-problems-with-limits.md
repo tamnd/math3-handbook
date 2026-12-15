@@ -14,7 +14,7 @@ Bảy vé giá $49$ euro, và $49 \le 50$. Tám vé giá $56$ euro, và $56 > 50
 
 ## Những từ chỉ giới hạn
 
-Một giới hạn bằng lời trở thành một dấu bằng ký hiệu. Hãy đọc kĩ từng cụm từ.
+Một giới hạn bằng lời trở thành một dấu bằng ký hiệu. Hãy đọc kỹ từng cụm từ.
 
 | Bằng lời | Dấu | Ví dụ | Bằng ký hiệu |
 | --- | --- | --- | --- |

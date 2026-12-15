@@ -87,7 +87,7 @@ Một hộp đựng 20 đồng xu. Một số là đồng xu 2 euro, còn lại 
 :::
 
 ::: exercise exr:wor-average-speed {level=3}
-Max đạp xe 120 km từ nhà đến một hồ nước với tốc độ 60 km/h và quay về trên cùng con đường với tốc độ 40 km/h. Tốc độ trung bình của cả chuyến đi có phải là 50 km/h không? Hãy tìm tốc độ trung bình bằng cả quãng đường chia cho cả thời gian.
+Max đạp xe 120 km từ nhà đến một hồ nước với tốc độ 60 km/h và quay về trên cùng con đường với tốc độ 40 km/h. Vận tốc trung bình của cả chuyến đi có phải là 50 km/h không? Hãy tìm vận tốc trung bình bằng cả quãng đường chia cho cả thời gian.
 :::
 
 ::: exercise exr:wor-make-story {level=3}

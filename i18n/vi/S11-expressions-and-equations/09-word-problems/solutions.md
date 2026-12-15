@@ -124,7 +124,7 @@ Trong $t$ giờ, vòi thứ nhất chảy được $\frac{t}{6}$ bể và vòi t
 :::
 
 ::: solution exr:wor-average-speed
-Lượt đi mất $\frac{120}{60} = 2$ giờ và lượt về mất $\frac{120}{40} = 3$ giờ. Cả chuyến đi là 240 km trong 5 giờ, nên tốc độ trung bình là $\frac{240}{5} = 48$ km/h, không phải 50 km/h. Max đi lâu hơn ở tốc độ chậm, nên tốc độ trung bình gần 40 hơn.
+Lượt đi mất $\frac{120}{60} = 2$ giờ và lượt về mất $\frac{120}{40} = 3$ giờ. Cả chuyến đi là 240 km trong 5 giờ, nên vận tốc trung bình là $\frac{240}{5} = 48$ km/h, không phải 50 km/h. Max đi lâu hơn ở tốc độ chậm, nên vận tốc trung bình gần 40 hơn.
 :::
 
 ::: solution exr:wor-make-story
