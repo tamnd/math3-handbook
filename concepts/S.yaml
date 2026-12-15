@@ -3602,6 +3602,24 @@
   home: S14/10-cheaper-plan/03-mdl-profit
   prerequisites: [linear-model, solution-of-system]
 
+- id: half-plane
+  term:
+    en: half-plane
+    vi: nửa mặt phẳng
+  forms:
+    en: [half-planes]
+  home: S14/11-half-planes/01-hpl-above
+  prerequisites: [coordinate-plane, linear-inequality]
+
+- id: boundary-line
+  term:
+    en: boundary line
+    vi: đường biên
+  forms:
+    en: [boundary lines]
+  home: S14/11-half-planes/01-hpl-above
+  prerequisites: [half-plane]
+
 # S15 Polynomials and Quadratic Equations
 - id: power
   term:
