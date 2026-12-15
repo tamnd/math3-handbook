@@ -1,0 +1,10 @@
+key: golomb1994
+type: book
+authors: [Solomon W. Golomb]
+title: "Polyominoes: Puzzles, Patterns, Problems, and Packings"
+publisher: Princeton University Press
+edition: 2
+year: 1994
+isbn: 978-0-691-02444-8
+open: false
+note: The book that named the polyominoes. It includes the tiling of a board of 2^n by 2^n squares, less one square, by L-trominoes.

@@ -705,3 +705,114 @@
     en: []
   home: F1/03-proofs/05-proof-by-cases
   prerequisites: [proof-by-cases]
+# F1 Chapter 7: Induction and recursion
+- id: natural-number
+  term:
+    en: natural number
+  forms:
+    en: [natural numbers]
+  home: F1/07-induction/01-natural-numbers
+  prerequisites: [set]
+  mathlib: Nat
+- id: successor
+  term:
+    en: successor
+  forms:
+    en: [successors]
+  home: F1/07-induction/01-natural-numbers
+  prerequisites: [natural-number]
+  mathlib: Nat.succ
+- id: proof-by-induction
+  term:
+    en: proof by induction
+  forms:
+    en: [proofs by induction]
+  home: F1/07-induction/01-natural-numbers
+  prerequisites: [natural-number, implication]
+  mathlib: Nat.rec
+- id: base-case
+  term:
+    en: base case
+  forms:
+    en: [base cases]
+  home: F1/07-induction/01-natural-numbers
+  prerequisites: [proof-by-induction]
+- id: inductive-step
+  term:
+    en: inductive step
+  forms:
+    en: [inductive steps]
+  home: F1/07-induction/01-natural-numbers
+  prerequisites: [proof-by-induction]
+- id: induction-hypothesis
+  term:
+    en: induction hypothesis
+  home: F1/07-induction/01-natural-numbers
+  prerequisites: [inductive-step]
+- id: strong-induction
+  term:
+    en: strong induction
+  home: F1/07-induction/03-strong-induction
+  prerequisites: [proof-by-induction]
+  mathlib: Nat.strong_induction_on
+- id: least-element
+  term:
+    en: least element
+  forms:
+    en: [least elements]
+  home: F1/07-induction/04-well-ordering
+  prerequisites: [subset, natural-number]
+- id: well-ordering-principle
+  term:
+    en: well-ordering principle
+  home: F1/07-induction/04-well-ordering
+  prerequisites: [least-element]
+  mathlib: Nat.find
+- id: recursive-definition
+  term:
+    en: recursive definition
+  forms:
+    en: [recursive definitions]
+  home: F1/07-induction/05-recursive-definitions
+  prerequisites: [sequence, proof-by-induction]
+- id: sum-notation
+  term:
+    en: sum notation
+  home: F1/07-induction/05-recursive-definitions
+  prerequisites: [recursive-definition]
+  mathlib: Finset.sum
+- id: product-notation
+  term:
+    en: product notation
+  home: F1/07-induction/05-recursive-definitions
+  prerequisites: [recursive-definition]
+  mathlib: Finset.prod
+- id: factorial
+  term:
+    en: factorial
+  forms:
+    en: [factorials]
+  home: F1/07-induction/05-recursive-definitions
+  prerequisites: [product-notation]
+  mathlib: Nat.factorial
+- id: fibonacci-number
+  term:
+    en: Fibonacci number
+  forms:
+    en: [Fibonacci numbers]
+  home: F1/07-induction/05-recursive-definitions
+  prerequisites: [recursive-definition]
+  mathlib: Nat.fib
+- id: binomial-coefficient
+  term:
+    en: binomial coefficient
+  forms:
+    en: [binomial coefficients]
+  home: F1/07-induction/06-binomial-theorem
+  prerequisites: [recursive-definition, factorial]
+  mathlib: Nat.choose
+- id: pascal-triangle
+  term:
+    en: Pascal's triangle
+  home: F1/07-induction/06-binomial-theorem
+  prerequisites: [binomial-coefficient]

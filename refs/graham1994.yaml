@@ -1,0 +1,10 @@
+key: graham1994
+type: book
+authors: [Ronald L. Graham, Donald E. Knuth, Oren Patashnik]
+title: "Concrete Mathematics: A Foundation for Computer Science"
+publisher: Addison-Wesley
+edition: 2
+year: 1994
+isbn: 978-0-201-55802-9
+open: false
+note: Chapter 1 solves recurrences such as the tower puzzle by guessing a closed form and proving it by induction. Chapter 2 treats sum notation, Chapter 5 the binomial coefficients and Chapter 6 the Fibonacci numbers.

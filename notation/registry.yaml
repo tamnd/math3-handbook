@@ -556,6 +556,30 @@ symbols:
     meaning: a sequence with the terms a_n
     concept: sequence
     volume: F1
+  - latex: '\mathbb{N}'
+    meaning: the set of the natural numbers 0, 1, 2, and so on
+    concept: natural-number
+    volume: F1
+  - latex: '\sum_{i=.}^{.} .'
+    meaning: the sum of the terms a_i for i from m to n, with the empty sum 0
+    concept: sum-notation
+    volume: F1
+  - latex: '\prod_{i=.}^{.} .'
+    meaning: the product of the terms a_i for i from m to n, with the empty product 1
+    concept: product-notation
+    volume: F1
+  - latex: 'n!'
+    meaning: the factorial of n, the product of the numbers 1 to n, with 0! = 1
+    concept: factorial
+    volume: F1
+  - latex: 'F_n'
+    meaning: the Fibonacci number with index n
+    concept: fibonacci-number
+    volume: F1
+  - latex: '\binom{.}{.}'
+    meaning: the binomial coefficient n choose k
+    concept: binomial-coefficient
+    volume: F1
   - latex: '. \mathrel{R} .'
     meaning: a is related to b by the relation R
     concept: relation
