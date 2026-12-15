@@ -1,0 +1,4 @@
+# The labels of figs/F1/f1-switches.py in Vietnamese.
+'$\text{lamp}$': '$\text{bóng đèn}$'
+'(a)~in series: $p \wedge q$': '(a)~nối tiếp: $p \wedge q$'
+'(b)~in parallel: $p \vee q$': '(b)~song song: $p \vee q$'

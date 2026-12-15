@@ -1,0 +1,9 @@
+# The labels of figs/F1/f1-lean-anatomy.py in Vietnamese.
+'keyword': 'từ khóa'
+'\texttt{theorem}': '\texttt{theorem}'
+'name': 'tên'
+'\texttt{swap\_parts}': '\texttt{swap\_parts}'
+'hypotheses': 'giả thiết'
+'\texttt{(p q : Prop) (h : p $\wedge$ q)}': '\texttt{(p q : Prop) (h : p $\wedge$ q)}'
+'statement': 'mệnh đề'
+'proof': 'chứng minh'

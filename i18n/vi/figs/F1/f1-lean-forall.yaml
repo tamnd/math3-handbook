@@ -1,0 +1,7 @@
+# The labels of figs/F1/f1-lean-forall.py in Vietnamese.
+'a proof of $P\,0$': 'chứng minh $P\,0$'
+'a proof of $P\,1$': 'chứng minh $P\,1$'
+'a proof of $P\,2$': 'chứng minh $P\,2$'
+'a proof of $P\,3$': 'chứng minh $P\,3$'
+'a proof of $7 \cdot 7 = 49$': 'chứng minh $7 \cdot 7 = 49$'
+'a proof of $\exists n, \; n \cdot n = 49$: a pair': 'chứng minh $\exists n, \; n \cdot n = 49$: một cặp'

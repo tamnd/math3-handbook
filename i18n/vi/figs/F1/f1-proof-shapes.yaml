@@ -1,0 +1,8 @@
+# The labels of figs/F1/f1-proof-shapes.py in Vietnamese.
+'(a)~direct': '(a)~trực tiếp'
+'(b)~contrapositive': '(b)~phản đảo'
+'$\text{false}$': '$\text{sai}$'
+'(c)~contradiction': '(c)~phản chứng'
+'$\text{case 1}$': '$\text{TH 1}$'
+'$\text{case 2}$': '$\text{TH 2}$'
+'(d)~cases': '(d)~chia trường hợp'

@@ -1,0 +1,7 @@
+# The labels of figs/F1/f1-even-odd-dots.py in Vietnamese.
+'$6 = 3 + 3$, even': '$6 = 3 + 3$, chẵn'
+'$7 = 3 + 3 + 1$, odd': '$7 = 3 + 3 + 1$, lẻ'
+'(a)~pairs, with one dot left or none': '(a)~các cặp, thừa một chấm hoặc không'
+'the two spare dots make a pair': 'hai chấm thừa ghép thành một cặp'
+'$7 + 5 = 12$, six pairs': '$7 + 5 = 12$, sáu cặp'
+'(b)~odd plus odd is even': '(b)~lẻ cộng lẻ là chẵn'

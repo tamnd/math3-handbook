@@ -1,0 +1,6 @@
+# The labels of figs/F1/f1-quantifier-game.py in Vietnamese.
+'Doubter': 'Người hoài nghi'
+'Prover': 'Người chứng minh'
+'$17 + (-17) = 0$: Prover wins': '$17 + (-17) = 0$: đúng'
+'check': 'thử'
+'$-4 + 5 = 1 \ne 0$: Doubter wins': '$-4 + 5 = 1 \ne 0$: sai'
