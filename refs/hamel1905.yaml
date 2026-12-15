@@ -1,0 +1,12 @@
+key: hamel1905
+type: article
+authors: [Georg Hamel]
+title: "Eine Basis aller Zahlen und die unstetigen Lösungen der Funktionalgleichung: f(x+y) = f(x) + f(y)"
+journal: Mathematische Annalen
+volume: 60
+number: 3
+year: 1905
+pages: 459-462
+doi: 10.1007/BF01457624
+open: false
+note: In German. Uses a well-ordering of the real numbers to build a basis of the reals over the rationals, and with it additive functions that are not continuous.

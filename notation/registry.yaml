@@ -1556,3 +1556,32 @@ symbols:
     meaning: the operator that T gives on the quotient space V/U
     concept: quotient-operator
     volume: A2
+  # A2 Advanced Linear Algebra, Chapter 1
+  - latex: '\mathbb{F}_{.}'
+    meaning: the field of the integers modulo a prime p
+    concept: field
+    volume: A2
+  - latex: '\operatorname{char} .'
+    meaning: the characteristic of a field
+    concept: characteristic
+    volume: A2
+  - latex: '\dim_{.} .'
+    meaning: the dimension of a space over a given field
+    concept: dimension
+    volume: A2
+  - latex: '\operatorname{Hom}(., .)'
+    meaning: the space of linear maps from one space to another
+    concept: hom-space
+    volume: A2
+  - latex: '\operatorname{End}(.)'
+    meaning: the space of linear maps from a space to itself
+    concept: hom-space
+    volume: A2
+  - latex: '[. : .]'
+    meaning: the degree of a field extension
+    concept: extension-degree
+    volume: A2
+  - latex: '.[x]'
+    meaning: the polynomials in x with coefficients in a field
+    concept: polynomial
+    volume: A2

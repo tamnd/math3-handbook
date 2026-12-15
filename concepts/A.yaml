@@ -1257,3 +1257,84 @@
     en: [triangularizable operator, triangularizable matrix]
   home: A2/04-invariant-subspaces/05-inv-triangularization
   prerequisites: [flag, invariant-subspace, characteristic-polynomial, similar-matrices]
+- id: characteristic
+  term:
+    en: characteristic
+    vi: đặc số
+  home: A2/01-vector-spaces/01-fld-fields
+  prerequisites: [field, prime]
+  mathlib: CharP
+- id: prime-field
+  term:
+    en: prime field
+    vi: trường nguyên tố
+  forms:
+    en: [prime fields]
+  home: A2/01-vector-spaces/01-fld-fields
+  prerequisites: [characteristic]
+- id: family-independence
+  term:
+    en: independent family
+    vi: họ độc lập tuyến tính
+  forms:
+    en: [independent families, linearly independent family]
+  home: A2/01-vector-spaces/03-fld-families
+  prerequisites: [linear-independence, indexed-family]
+  mathlib: LinearIndependent
+- id: chain-in-order
+  term:
+    en: chain
+    vi: xích
+  forms:
+    en: [chains]
+  home: A2/01-vector-spaces/04-fld-zorn
+  prerequisites: [partial-order, total-order]
+  mathlib: IsChain
+- id: zorns-lemma
+  term:
+    en: Zorn's lemma
+    vi: bổ đề Zorn
+  home: A2/01-vector-spaces/04-fld-zorn
+  prerequisites: [chain-in-order, upper-bound, maximal-element]
+  mathlib: zorn_subset
+- id: hamel-basis
+  term:
+    en: Hamel basis
+    vi: cơ sở Hamel
+  forms:
+    en: [Hamel bases]
+  home: A2/01-vector-spaces/04-fld-zorn
+  prerequisites: [basis, zorns-lemma, family-independence]
+  mathlib: Module.Basis.ofVectorSpace
+- id: infinite-dimensional
+  term:
+    en: infinite-dimensional
+    vi: vô hạn chiều
+  home: A2/01-vector-spaces/05-fld-dimension
+  prerequisites: [dimension, cardinality]
+  mathlib: Module.rank
+- id: hom-space
+  term:
+    en: space of linear maps
+    vi: không gian các ánh xạ tuyến tính
+  forms:
+    en: [spaces of linear maps]
+  home: A2/01-vector-spaces/06-fld-hom
+  prerequisites: [linear-map, vector-space]
+  mathlib: LinearMap
+- id: restriction-of-scalars
+  term:
+    en: restriction of scalars
+    vi: thu hẹp vô hướng
+  home: A2/01-vector-spaces/07-fld-change-of-field
+  prerequisites: [vector-space, field]
+  mathlib: Module.compHom
+- id: extension-degree
+  term:
+    en: degree of the extension
+    vi: bậc của mở rộng
+  forms:
+    en: [degree of an extension, degree of a field extension]
+  home: A2/01-vector-spaces/07-fld-change-of-field
+  prerequisites: [restriction-of-scalars, dimension]
+  mathlib: Module.finrank

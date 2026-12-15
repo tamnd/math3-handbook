@@ -1,0 +1,11 @@
+key: lidl1997
+type: book
+authors: [Rudolf Lidl, Harald Niederreiter]
+title: Finite Fields
+edition: 2
+series: Encyclopedia of Mathematics and its Applications 20
+publisher: Cambridge University Press
+year: 1997
+doi: 10.1017/CBO9780511525926
+open: false
+note: The standard reference on finite fields; Chapter 2 builds the fields with p^n elements and proves that they are the only finite fields.
