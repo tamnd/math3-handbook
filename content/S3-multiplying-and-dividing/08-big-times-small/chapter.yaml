@@ -1,0 +1,5 @@
+title: "Multiplying a big number by a small one"
+budget: 14
+concepts: []
+figures: [s3-bts-opening, s3-bts-tens, s3-bts-split, s3-bts-grid, s3-bts-carry, s3-bts-game, s3-bts-line, s3-bts-practice]
+sources: [vandewalle2019, sigler2002]
