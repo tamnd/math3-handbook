@@ -290,6 +290,18 @@ symbols:
     meaning: the diagonal matrix with the listed diagonal entries
     concept: diagonalizable
     volume: A1
+  - latex: '\mathbf{1}'
+    meaning: the vector whose entries are all 1
+    concept: stochastic-matrix
+    volume: A1
+  - latex: 'L'
+    meaning: the Laplacian matrix of a graph
+    concept: graph-laplacian
+    volume: A1
+  - latex: 'e^{.}'
+    meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
+    concept: matrix-exponential
+    volume: A1
   - latex: '\bar{\mathbf{.}}'
     meaning: the complex conjugate of a vector, entry by entry
     concept: complex-conjugate

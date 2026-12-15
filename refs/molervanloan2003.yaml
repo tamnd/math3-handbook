@@ -1,0 +1,12 @@
+key: molervanloan2003
+type: article
+authors: [Cleve Moler, Charles Van Loan]
+title: Nineteen dubious ways to compute the exponential of a matrix, twenty-five years later
+journal: SIAM Review
+volume: 45
+number: 1
+year: 2003
+pages: 3-49
+doi: 10.1137/S00361445024180
+open: false
+note: A survey of the methods that compute e^A, among them the scaling and squaring of Section 9.5.

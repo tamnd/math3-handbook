@@ -1,0 +1,12 @@
+key: fiedler1973
+type: article
+authors: [Miroslav Fiedler]
+title: Algebraic connectivity of graphs
+journal: Czechoslovak Mathematical Journal
+volume: 23
+number: 2
+year: 1973
+pages: 298-305
+doi: 10.21136/CMJ.1973.101168
+open: true
+note: The second smallest eigenvalue of the Laplacian matrix as a measure of how well a graph hangs together, used in Section 9.3.

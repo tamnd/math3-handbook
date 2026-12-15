@@ -1054,3 +1054,76 @@
     en: [pseudoinverses, Moore-Penrose inverse]
   home: A1/13-svd/05-pseudoinverse
   prerequisites: [svd, orthogonal-projection]
+- id: stochastic-matrix
+  term:
+    en: stochastic matrix
+    vi: ma trận ngẫu nhiên
+  forms:
+    en: [stochastic matrices, Markov matrix, Markov matrices]
+  home: A1/09-markov-graphs-odes/01-markov-chains
+  prerequisites: [matrix, vector]
+  mathlib: Matrix.colStochastic
+- id: markov-chain
+  term:
+    en: Markov chain
+    vi: xích Markov
+  forms:
+    en: [Markov chains]
+  home: A1/09-markov-graphs-odes/01-markov-chains
+  prerequisites: [stochastic-matrix, matrix-vector-product]
+- id: steady-state
+  term:
+    en: steady state
+    vi: trạng thái dừng
+  forms:
+    en: [steady states]
+  home: A1/09-markov-graphs-odes/01-markov-chains
+  prerequisites: [stochastic-matrix, eigenvector]
+- id: regular-chain
+  term:
+    en: regular chain
+    vi: xích chính quy
+  forms:
+    en: [regular chains, regular stochastic matrix]
+  home: A1/09-markov-graphs-odes/01-markov-chains
+  prerequisites: [markov-chain]
+- id: pagerank
+  term:
+    en: PageRank
+  home: A1/09-markov-graphs-odes/02-pagerank
+  prerequisites: [steady-state, adjacency-matrix]
+- id: incidence-matrix
+  term:
+    en: incidence matrix
+    vi: ma trận liên thuộc
+  forms:
+    en: [incidence matrices]
+  home: A1/09-markov-graphs-odes/03-laplacian
+  prerequisites: [matrix, adjacency-matrix]
+  mathlib: SimpleGraph.incMatrix
+- id: graph-laplacian
+  term:
+    en: Laplacian matrix
+    vi: ma trận Laplace
+  forms:
+    en: [Laplacian matrices, Laplacian, graph Laplacian]
+  home: A1/09-markov-graphs-odes/03-laplacian
+  prerequisites: [incidence-matrix, adjacency-matrix, null-space]
+  mathlib: SimpleGraph.lapMatrix
+- id: matrix-exponential
+  term:
+    en: matrix exponential
+    vi: hàm mũ ma trận
+  forms:
+    en: [exponential of a matrix, matrix exponentials]
+  home: A1/09-markov-graphs-odes/05-matrix-exponential
+  prerequisites: [matrix-product, diagonalizable]
+  mathlib: NormedSpace.exp
+- id: stable
+  term:
+    en: stable
+    vi: ổn định
+  forms:
+    en: [stability, stable system]
+  home: A1/09-markov-graphs-odes/06-stability
+  prerequisites: [eigenvalue, matrix-exponential]

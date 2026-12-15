@@ -1,0 +1,12 @@
+key: perron1907
+type: article
+authors: [Oskar Perron]
+title: Zur Theorie der Matrices
+journal: Mathematische Annalen
+volume: 64
+number: 2
+year: 1907
+pages: 248-263
+doi: 10.1007/BF01449896
+open: false
+note: The theorem that a matrix with positive entries has a positive eigenvalue of largest size with a positive eigenvector, the theorem of Perron of Section 9.1.

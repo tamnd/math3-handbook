@@ -1,0 +1,12 @@
+key: brin1998
+type: article
+authors: [Sergey Brin, Lawrence Page]
+title: The anatomy of a large-scale hypertextual Web search engine
+journal: Computer Networks and ISDN Systems
+volume: 30
+number: 1-7
+year: 1998
+pages: 107-117
+doi: 10.1016/S0169-7552(98)00110-X
+open: false
+note: The description of the Google search engine, with PageRank as the steady state of a random surfer with damping 0.85, the subject of Section 9.2.

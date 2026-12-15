@@ -1,0 +1,11 @@
+key: hirsch2013
+type: book
+authors: [Morris W. Hirsch, Stephen Smale, Robert L. Devaney]
+title: Differential Equations, Dynamical Systems, and an Introduction to Chaos
+edition: 3
+publisher: Academic Press
+year: 2013
+isbn: 978-0-12-382010-5
+doi: 10.1016/C2009-0-61160-0
+open: false
+note: Chapters 2 to 6 treat linear systems of differential equations, their phase portraits and the exponential of a matrix, the subject of Sections 9.4 to 9.6.
