@@ -36,6 +36,9 @@ so $t^n \ge x$ and $t \notin A$. Each $t \ge y$ has $t^n \ge y^n > x$ as well. S
 So $y^n = x$.
 :::
 
+::: lean thm:reals-nth-root
+:::
+
 We write the root as $\sqrt[n]{x}$ or $x^{1/n}$, and $\sqrt{x}$ for $n = 2$. We also set $\sqrt[n]{0} = 0$. With $x = 2$ and $n = 2$ the theorem gives a real number $\sqrt{2}$, and F1, Chapter 3 shows that it is not rational. So $\mathbb{R}$ is strictly larger than $\mathbb{Q}$, and the numbers of $\mathbb{R} \setminus \mathbb{Q}$ are the irrational numbers.
 
 The proof copies the argument of @prop:reals-rationals-gap at one point. There, the numbers near the gap were used to show that no rational is the least upper bound. Here, the same estimates show that the supremum, which now exists, cannot be on either side of the root. So it is the root. @fig:reals-root-bisection (a) draws the set $A$ of the proof.

@@ -44,6 +44,9 @@ Let $F$ and $G$ be complete ordered fields. There is exactly one bijection $\phi
 We give the outline; @exr:reals-unique-outline fills in parts of it. Each ordered field contains a copy of $\mathbb{Q}$ (@ex:reals-no-order). A map $\phi$ as in the statement must send $1$ to $1$, so it sends $1 + 1$ to $1 + 1$. In the end it sends each rational $p/q$ of $F$ to the rational $p/q$ of $G$. Both fields are Archimedean, by the proof of @thm:reals-archimedean, so for each $x \in F$ the set $\{ q \in \mathbb{Q} : q < x \}$ has $x$ as its supremum in $F$, by @thm:reals-rationals-dense. An order-preserving $\phi$ must send $x$ to the supremum in $G$ of the same rationals. So $\phi$ is unique. For existence, define $\phi(x)$ in this way, and check that it is a bijection that respects sums, products and order.
 :::
 
+::: lean prop:reals-unique-field
+:::
+
 So it does not matter which construction we pick, or whether we pick one at all. Any two complete ordered fields are copies of each other, and all their theorems agree. That is why the rest of this volume works from the axioms.
 
 ::: check chk:constructions-of-r

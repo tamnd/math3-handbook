@@ -18,6 +18,9 @@ The intervals $I_n$ are nested, closed and bounded, and $3^{-n} < 1/n$ for $n \g
 No sequence lists all of $[0, 1]$, and $[0, 1]$ is infinite, so $[0, 1]$ is uncountable. A subset of a countable set is countable (F1, Chapter 10), so $\mathbb{R}$ is uncountable too.
 :::
 
+::: lean thm:reals-uncountable
+:::
+
 ::: example ex:reals-uncountable-run (The proof on a list)
 Let the list begin $0.2$, $0.5$, $0.35$, $0.39$. Then $x_1 = 0.2$ lies in $[0, \tfrac13]$, so $I_1 = [\tfrac13, \tfrac23]$. Next $x_2 = 0.5$ lies in the middle third $[\tfrac49, \tfrac59]$ of $I_1$, so $I_2 = [\tfrac13, \tfrac49]$, the leftmost third. Next $x_3 = 0.35$ lies in the first third $[\tfrac{9}{27}, \tfrac{10}{27}]$ of $I_2$, so $I_3 = [\tfrac{10}{27}, \tfrac{11}{27}] \approx [0.3704, 0.4074]$. Last, $x_4 = 0.39$ lies in the second third of $I_3$, so $I_4 = [\tfrac{30}{81}, \tfrac{31}{81}] \approx [0.3704, 0.3827]$. The number $y$ that the full list produces lies in $I_4$, so it differs from all four terms. @fig:reals-uncountable-thirds draws the four steps.
 :::

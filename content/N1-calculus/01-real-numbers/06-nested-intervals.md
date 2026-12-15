@@ -36,6 +36,9 @@ In the same way $t = \inf_m b_m$ lies in every $I_n$, and $s \le t$ because $s$ 
 Suppose now that the lengths can be made smaller than any $\varepsilon > 0$. If $s < t$, take $\varepsilon = t - s$: some $I_n$ has $b_n - a_n < t - s$, but $I_n$ contains both $s$ and $t$, so $b_n - a_n \ge t - s$. This is a contradiction, so $s = t$ and the intersection is $\{s\}$.
 :::
 
+::: lean prop:reals-nested-intervals
+:::
+
 All three conditions are needed. @fig:reals-nested-intervals shows what goes wrong without them.
 
 ::: figure fig:reals-nested-intervals {fig=n1-nested-intervals width=1}

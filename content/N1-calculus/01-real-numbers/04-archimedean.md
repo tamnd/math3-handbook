@@ -12,6 +12,9 @@ For each real number $x$ there is a natural number $n$ with $n > x$.
 Suppose that some $x$ is not passed, so that $n \le x$ for every $n \in \mathbb{N}$. Then $\mathbb{N}$ is nonempty and bounded above, and by completeness it has a supremum $s$. The number $s - 1$ is less than $s$, so it is not an upper bound of $\mathbb{N}$, and some $n \in \mathbb{N}$ has $n > s - 1$. Then $n + 1 > s$, and $n + 1$ is a natural number. This contradicts the choice of $s$ as an upper bound of $\mathbb{N}$.
 :::
 
+::: lean thm:reals-archimedean
+:::
+
 This is the **Archimedean property** of $\mathbb{R}$. Its usual form compares two lengths. Let $a > 0$ and $b$ be real. The theorem applied to $x = b / a$ gives an $n$ with $n > b/a$, so $na > b$. However short a step $a$ is and however far $b$ is, enough steps of length $a$ pass $b$. Archimedes used this rule for lengths and areas, and @fig:reals-archimedes draws it.
 
 ::: figure fig:reals-archimedes {fig=n1-archimedes width=1}

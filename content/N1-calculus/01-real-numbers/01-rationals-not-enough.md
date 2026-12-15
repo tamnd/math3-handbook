@@ -34,6 +34,9 @@ Let $q \in A$. Then $q^2 < 2$, and @eq:reals-improve-facts gives a rational $p$ 
 Now let $b$ be a rational upper bound of $A$. Then $b > 0$, since $1 \in A$. We claim that $b^2 > 2$. The case $b^2 = 2$ is impossible, because no rational squares to 2. If $b^2 < 2$, then $b \in A$, and the first part gives an element of $A$ larger than $b$, which contradicts the choice of $b$. So $b^2 > 2$. Let $p$ be the image of $b$ under @eq:reals-improve. By @eq:reals-improve-facts, $p < b$ and $p^2 > 2$. Each $q \in A$ has $q^2 < 2 < p^2$, and so $q < p$, because $0 < p \le q$ would give $p^2 \le q^2$. So $p$ is an upper bound of $A$ smaller than $b$, and $b$ is not the least upper bound.
 :::
 
+::: lean prop:reals-rationals-gap
+:::
+
 In words: the elements of $A$ climb toward $\sqrt{2}$ and never reach it, and the upper bounds come down toward $\sqrt{2}$ and never reach it. The point where the two would meet is missing from $\mathbb{Q}$.
 
 ## What the real numbers must do

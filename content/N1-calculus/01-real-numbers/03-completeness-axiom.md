@@ -41,6 +41,9 @@ The argument in item 2 uses a fact that we prove only in @sec:archimedean: for e
 An ordered field $F$ is a **complete ordered field** if each nonempty subset of $F$ that is bounded above has a supremum in $F$.
 :::
 
+::: lean def:reals-complete-field
+:::
+
 By @prop:reals-rationals-gap, $\mathbb{Q}$ is not a complete ordered field. We take the existence of a complete ordered field as the starting point of the volume.
 
 ::: definition def:reals-real-numbers (The real numbers)

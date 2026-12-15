@@ -20,6 +20,9 @@ An **ordered field** is a set $F$ with two elements $0 \neq 1$, two operations $
 - (O4) If $x < y$ and $0 < z$, then $xz < yz$.
 :::
 
+::: lean def:reals-ordered-field
+:::
+
 The rules A1 to D make $F$ a field: they let you add, subtract, multiply and divide. The rules O1 to O4 make $F$ an ordered field. We write $x - y$ for $x + (-y)$, $x / y$ for $x y^{-1}$, $x > y$ for $y < x$, and $x \le y$ for "$x < y$ or $x = y$". A number $x$ is positive when $x > 0$ and negative when $x < 0$.
 
 The rationals $\mathbb{Q}$ with the usual operations and order form an ordered field. So does the field of real numbers that the next section brings. The set $\{0, 1\}$ with $1 + 1 = 0$ is a field, but it has no order that obeys O1 to O4, as @ex:reals-no-order shows.
@@ -99,6 +102,9 @@ For all $x$ and $y$ in an ordered field, $\lvert x + y \rvert \le \lvert x \rver
 By part 2 of @prop:reals-abs-rules, $-\lvert x \rvert \le x \le \lvert x \rvert$ and $-\lvert y \rvert \le y \le \lvert y \rvert$. Add the two lines with part 6 of @prop:reals-order-rules:
 $$ -\bigl(\lvert x \rvert + \lvert y \rvert\bigr) \le x + y \le \lvert x \rvert + \lvert y \rvert . $$
 Part 4 of @prop:reals-abs-rules, with $a = \lvert x \rvert + \lvert y \rvert$, turns this into $\lvert x + y \rvert \le \lvert x \rvert + \lvert y \rvert$.
+:::
+
+::: lean thm:reals-triangle
 :::
 
 @fig:reals-triangle-inequality shows when the two sides are equal. If $x$ and $y$ point the same way, the steps add up and there is equality. If they point opposite ways, part of one step cancels the other, and the left side is smaller. For $x = 5$ and $y = -2$ the left side is $3$ and the right side is $7$.
