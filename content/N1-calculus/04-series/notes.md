@@ -10,7 +10,7 @@ In the eighteenth century Euler and his contemporaries computed with series free
 
 The rearrangement of @sec:series-absolute that halves the sum of the alternating harmonic series is due to Dirichlet in 1837. Bernhard Riemann proved @thm:riemann-rearrangement in his Habilitation thesis of 1854 on the representation of functions by trigonometric series, which was published after his death [@oconnor1998r]. Franz Mertens proved the stronger form of the product theorem in 1875 [@mertens1875].
 
-The level 4 exercise @exr:ser-primes goes back to Euler, who saw in 1737 that the sum of the reciprocals of the primes diverges. The short proof that the exercise follows is by Paul Erdős (1938), and it is one of the proofs collected in [@aigner2018, Chapter 1].
+@exr:ser-primes, at level 4, goes back to Euler, who saw in 1737 that the sum of the reciprocals of the primes diverges. The short proof that the exercise follows is by Paul Erdős (1938), and it is one of the proofs collected in [@aigner2018, Chapter 1].
 
 ## Where it goes
 
