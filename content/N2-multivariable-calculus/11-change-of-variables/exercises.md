@@ -22,8 +22,20 @@ Compute in cylindrical or spherical coordinates.
 Let $T$ be the parallelogram with the corners $(0, 0)$, $(2, 1)$, $(3, 3)$ and $(1, 2)$. Write $T$ as the image of the unit square under a matrix, and compute $\iint_T (x + y) \, dA$.
 :::
 
+::: exercise exr:cov-jacobian-practice {level=1}
+Compute the Jacobian determinant of each map.
+
+1. $(u, v) \mapsto (u + v, u - v)$ on $\mathbb{R}^2$.
+2. $(r, \theta) \mapsto (a r \cos\theta, b r \sin\theta)$, where $a, b > 0$.
+3. $(u, v) \mapsto (e^u \cos v, e^u \sin v)$ on $\mathbb{R}^2$. Its Jacobian determinant is never 0. Is the map one to one on $\mathbb{R}^2$? Is it one to one on the strip $\mathbb{R} \times (-\pi, \pi)$?
+:::
+
 ::: exercise exr:cov-triangle {level=2}
 Let $T$ be the triangle $x \ge 0$, $y \ge 0$, $x + y \le 1$. Compute $\iint_T e^{(x - y)/(x + y)} \, dA$ with the new variables $u = x - y$, $v = x + y$. The integrand is not defined at the origin, but it is bounded. Integrate first over the part of $T$ with $x + y \ge \delta$, and let $\delta \to 0$.
+:::
+
+::: exercise exr:cov-rotated-square {level=2}
+Let $R$ be the square with the corners $(\pi, 0)$, $(2\pi, \pi)$, $(\pi, 2\pi)$ and $(0, \pi)$. Compute $\iint_R (x - y)^2 \sin^2(x + y) \, dA$ with the new variables $u = x - y$ and $v = x + y$.
 :::
 
 ::: exercise exr:cov-ellipsoid {level=2}
@@ -40,6 +52,14 @@ A planet is a ball of radius $R$ whose density falls from the centre to the surf
 1. Find its mass $m$.
 2. Find its moment of inertia $I$ about an axis through the centre, and write it as $I = k m R^2$. Compare $k$ with the value $\frac25$ for a constant density, and explain the difference.
 3. Find the centre of mass of the solid half ball $x^2 + y^2 + z^2 \le R^2$, $z \ge 0$, with constant density.
+:::
+
+::: exercise exr:cov-half-disc {level=2}
+Let $H$ be the half disc $x^2 + y^2 \le R^2$, $y \ge 0$.
+
+1. Show in polar coordinates that the centre of mass of $H$ (with constant density) is $(0, \frac{4R}{3\pi})$.
+2. Turn $H$ about the $x$-axis. It sweeps out the ball of radius $R$. Check that the volume of the ball is $2\pi \bar y A$, where $A$ is the area of $H$ and $\bar y$ the height of its centre of mass.
+3. Let $D$ be a compact Jordan measurable set in the half plane $y \ge 0$, and let $S$ be the solid that $D$ sweeps out when it turns about the $x$-axis. Use cylindrical coordinates about the $x$-axis to prove that $v(S) = 2\pi \bar y \, v(D)$. This is the theorem of Pappus.
 :::
 
 ::: exercise exr:cov-ball-recursion {level=3}
@@ -84,3 +104,11 @@ This exercise completes the proof of @thm:change-of-variables. The formula with 
 4. Write out the proof of @thm:change-of-variables in full, with the results of parts 1 to 3, @lem:cov-near-parallelogram and @cor:cov-boundary.
 5. Let $\boldsymbol{\Phi}(u, v) = (u^3, v)$ on $D = [-1, 1]^2$. This map is of class $C^1$ and one to one, but its Jacobian determinant is 0 on the line $u = 0$ inside $D$, so @thm:change-of-variables does not apply. Check that @eq:cov-formula still holds for $f = 1$, and explain how @cor:cov-boundary gives it for each continuous $f$ when we cut $D$ in two.
 :::
+
+## Talk about it
+
+- In one variable the substitution rule has the factor $\varphi'(t)$ with its sign, but the change of variables theorem has $|\det J_{\boldsymbol{\Phi}}|$ with no sign. Explain to a friend why the sign disappears.
+- The map $(u, v) \mapsto (e^u \cos v, e^u \sin v)$ has a Jacobian determinant that is never 0, but it is not one to one. Which hypothesis of the theorem does it break, and what goes wrong in the formula if you ignore it?
+- The unit ball in $\mathbb{R}^{20}$ fills less than one part in ten million of the cube around it. Talk about what this means for a computer that searches a space of 20 parameters by random points.
+- Teach the factor $r$ in $dA = r \, dr \, d\theta$ to someone who knows only Cartesian coordinates, with a drawing of a polar rectangle.
+- A small project: write a program that computes the area of an ellipse, the volume of a ball and the integral of $e^{-x^2 - y^2}$ over a disc by Monte Carlo, and show the results next to the exact values of this chapter.

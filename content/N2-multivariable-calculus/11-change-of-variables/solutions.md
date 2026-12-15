@@ -56,10 +56,21 @@ The matrix $A = \begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$ maps $(1, 0)$, $(0
 $$ \iint_T (x + y) \, dA = 3 \int_0^1 \int_0^1 3(u + v) \, du \, dv = 9 \cdot 1 = 9 . $$
 :::
 
+::: solution exr:cov-jacobian-practice
+1. The Jacobian matrix is $\begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}$, with the determinant $-2$. The map multiplies areas by 2.
+2. The Jacobian matrix is $\begin{pmatrix} a\cos\theta & -a r \sin\theta \\ b \sin\theta & b r \cos\theta \end{pmatrix}$, with the determinant $ab r(\cos^2\theta + \sin^2\theta) = abr$.
+3. The Jacobian matrix is $\begin{pmatrix} e^u \cos v & -e^u \sin v \\ e^u \sin v & e^u \cos v \end{pmatrix}$, with the determinant $e^{2u} > 0$. The map is not one to one on $\mathbb{R}^2$, because $(u, v)$ and $(u, v + 2\pi)$ have the same image. On the strip it is one to one: $e^u$ is the distance of the image to the origin, so it gives $u$, and $v$ is the angle of the image, which is determined in $(-\pi, \pi)$. A determinant that is never 0 gives a map that is one to one near each point, not on the whole set.
+:::
+
 ::: solution exr:cov-triangle
 The inverse of the linear map is $x = \frac{u + v}{2}$, $y = \frac{v - u}{2}$, with the determinant $\frac12$. The conditions $x \ge 0$, $y \ge 0$ and $x + y \le 1$ become $u \ge -v$, $u \le v$ and $v \le 1$. So the part $T_\delta$ of $T$ with $x + y \ge \delta$ is the image of the trapezoid $\delta \le v \le 1$, $-v \le u \le v$, on which the integrand $e^{u/v}$ is continuous. By @eq:cov-linear-integral and Fubini's theorem,
 $$ \iint_{T_\delta} e^{(x - y)/(x + y)} \, dA = \frac12 \int_\delta^1 \int_{-v}^{v} e^{u/v} \, du \, dv = \frac12 \int_\delta^1 v \big( e - e^{-1} \big) \, dv = \frac{e - e^{-1}}{4} \big( 1 - \delta^2 \big) . $$
 On the rest of $T$, a triangle of area $\delta^2/2$, the integrand lies between $e^{-1}$ and $e$, so its contribution tends to 0. The function is integrable on $T$ by @thm:mult-integrable-content-zero, since it is bounded and continuous except at one point. So the integral is $\frac{e - e^{-1}}{4} \approx 0.588$.
+:::
+
+::: solution exr:cov-rotated-square
+The inverse map is $x = \frac{u + v}{2}$, $y = \frac{v - u}{2}$, with $\frac{\partial(x, y)}{\partial(u, v)} = \frac14 + \frac14 = \frac12$. The corners go to $(u, v) = (\pi, \pi)$, $(\pi, 3\pi)$, $(-\pi, 3\pi)$ and $(-\pi, \pi)$, so $R$ is the image of the rectangle $[-\pi, \pi] \times [\pi, 3\pi]$. By @thm:linear-change-volume,
+$$ \iint_R (x - y)^2 \sin^2(x + y) \, dA = \frac12 \int_{-\pi}^{\pi} u^2 \, du \int_{\pi}^{3\pi} \sin^2 v \, dv = \frac12 \cdot \frac{2\pi^3}{3} \cdot \pi = \frac{\pi^4}{3} . $$
 :::
 
 ::: solution exr:cov-ellipsoid
@@ -74,6 +85,14 @@ On the rest of $T$, a triangle of area $\delta^2/2$, the integrand lies between 
 $$ I = 2\pi \cdot \frac43 \cdot \delta_0 \int_0^R \Big( 1 - \frac{\rho}{R} \Big) \rho^4 \, d\rho = \frac{8\pi\delta_0}{3} \Big( \frac{R^5}{5} - \frac{R^5}{6} \Big) = \frac{4\pi\delta_0 R^5}{45} , $$
 and $k = I / (mR^2) = \frac{4}{45} \cdot 3 = \frac{4}{15} \approx 0.267$. This is less than $\frac25$, because more of the mass lies near the centre, close to the axis. The Earth is denser in its core, and its measured value of $k$ is about $0.33$.
 3. By symmetry the centre of mass lies on the $z$-axis. As in @exr:cov-space-practice, $\iiint z \, dV = 2\pi \cdot \frac12 \cdot \frac{R^4}{4} = \frac{\pi R^4}{4}$, and the volume is $\frac{2\pi R^3}{3}$. So $\bar z = \frac38 R$.
+:::
+
+::: solution exr:cov-half-disc
+1. By symmetry $\bar x = 0$. The area is $A = \frac{\pi R^2}{2}$, and in polar coordinates $\iint_H y \, dA = \int_0^\pi \int_0^R r \sin\theta \cdot r \, dr \, d\theta = \frac{R^3}{3} \cdot 2 = \frac{2R^3}{3}$. So $\bar y = \frac{2R^3/3}{\pi R^2/2} = \frac{4R}{3\pi}$.
+2. $2\pi \bar y A = 2\pi \cdot \frac{4R}{3\pi} \cdot \frac{\pi R^2}{2} = \frac43 \pi R^3$, the volume of the ball (@ex:cov-ball-volume).
+3. Use the coordinates $(x, r, \theta) \mapsto (x, r\cos\theta, r\sin\theta)$, the cylindrical coordinates with the $x$-axis as the axis. Their Jacobian determinant is $r$, as for the map of @eq:cov-cylindrical with the roles of the axes changed. The solid $S$ is the image of $D \times [0, 2\pi]$, where $(x, r)$ runs over $D$ and $r$ plays the role of $y$. So
+$$ v(S) = \int_0^{2\pi} \iint_D r \, dA \, d\theta = 2\pi \iint_D y \, dA = 2\pi \bar y \, v(D) . $$
+The map is not one to one where $r = 0$ and where $\theta \in \{0, 2\pi\}$, but these points lie on the boundary of the box or on a set of content zero, so @cor:cov-boundary applies.
 :::
 
 ::: solution exr:cov-ball-recursion

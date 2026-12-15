@@ -1503,6 +1503,7 @@ symbols:
   - latex: 'd\mathbf{S}'
     meaning: the vector area element of an oriented surface, (r_u x r_v) du dv, equal to n dS
     concept: flux-integral
+    volume: N2
   # N2 Multivariable Calculus, Chapter 11
   - latex: '\frac{\partial(.)}{\partial(.)}'
     meaning: the Jacobian determinant of a map, as \partial(x, y)/\partial(u, v), the determinant of its Jacobian matrix
