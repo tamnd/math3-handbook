@@ -3183,6 +3183,39 @@
   home: S17/09-rational-roots/02-rrt-theorem
   prerequisites: [root-of-polynomial]
   mathlib: num_dvd_of_is_root
+- id: integer-coefficient-polynomial
+  term:
+    en: polynomial with integer coefficients
+    vi: đa thức với hệ số nguyên
+  forms:
+    en: [polynomials with integer coefficients]
+  home: S17/09-rational-roots/01-rrt-integer
+  prerequisites: [polynomial]
+- id: candidate-root
+  term:
+    en: candidate root
+    vi: nghiệm khả dĩ
+  forms:
+    en: [candidate roots]
+  home: S17/09-rational-roots/03-rrt-search
+  prerequisites: [rational-root-theorem]
+- id: algebraic-number
+  term:
+    en: algebraic number
+    vi: số đại số
+  forms:
+    en: [algebraic numbers]
+  home: S17/09-rational-roots/04-rrt-irrational
+  prerequisites: [integer-coefficient-polynomial]
+  mathlib: IsAlgebraic
+- id: depressed-cubic
+  term:
+    en: depressed cubic
+    vi: phương trình bậc ba thu gọn
+  forms:
+    en: [depressed cubics]
+  home: S17/09-rational-roots/05-rrt-cubics
+  prerequisites: [polynomial]
 - id: end-behaviour
   term:
     en: end behaviour
