@@ -23,11 +23,11 @@ Viết thành một phép cộng, và tìm tích. (a) $3 \times 2$ (b) $2 \times
 :::
 
 ::: exercise exr:eqg-twos {level=1}
-Đếm thêm 2 để tìm $6 \times 2$ và $9 \times 2$.
+Đếm cách 2 để tìm $6 \times 2$ và $9 \times 2$.
 :::
 
 ::: exercise exr:eqg-fives {level=1}
-Đếm thêm 5 để tìm $3 \times 5$ và $7 \times 5$.
+Đếm cách 5 để tìm $3 \times 5$ và $7 \times 5$.
 :::
 
 ::: exercise exr:eqg-zero-one {level=1}
@@ -39,11 +39,11 @@ Tám bạn nhỏ, mỗi bạn giơ cả hai tay lên. Có bao nhiêu bàn tay đ
 :::
 
 ::: exercise exr:eqg-wheels {level=2}
-Một chiếc ô tô có 4 bánh xe. 5 chiếc ô tô có bao nhiêu bánh xe? Hãy đếm thêm 4.
+Một chiếc ô tô có 4 bánh xe. 5 chiếc ô tô có bao nhiêu bánh xe? Hãy đếm cách 4.
 :::
 
 ::: exercise exr:eqg-plates {level=2}
-Kim xếp 15 cái bánh lên đĩa, mỗi đĩa 5 cái bánh. Bạn ấy cần bao nhiêu cái đĩa? Hãy dùng các vật để đếm, hoặc đếm thêm 5.
+Kim xếp 15 cái bánh lên đĩa, mỗi đĩa 5 cái bánh. Bạn ấy cần bao nhiêu cái đĩa? Hãy dùng các vật để đếm, hoặc đếm cách 5.
 :::
 
 ::: exercise exr:eqg-coins {level=2}

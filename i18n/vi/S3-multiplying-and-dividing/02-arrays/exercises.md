@@ -19,7 +19,7 @@ Vẽ một mảng chấm cho mỗi phép nhân, và tìm đáp số. (a) $2 \tim
 :::
 
 ::: exercise exr:arr-write {level=1}
-Một mảng có 4 hàng, mỗi hàng 10. Viết một phép nhân, và đếm thêm 10 để tìm xem có bao nhiêu.
+Một mảng có 4 hàng, mỗi hàng 10. Viết một phép nhân, và đếm cách 10 để tìm xem có bao nhiêu.
 :::
 
 ::: exercise exr:arr-two-ways {level=1}

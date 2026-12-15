@@ -15,7 +15,7 @@ reviewed_by: ""
 ::: answer chk:arr-columns
 1. Có 2 cột, mỗi cột 4.
 2. $2 \times 10 = 20$ và $10 \times 2 = 20$. Có tất cả 20.
-3. Theo hàng: đếm thêm 2, 5 bước, 2, 4, 6, 8, 10. Theo cột, bạn đếm thêm 5: 5, 10, chỉ có 2 bước. Vậy đếm theo cột nhanh hơn.
+3. Theo hàng: đếm cách 2, 5 bước, 2, 4, 6, 8, 10. Theo cột, bạn đếm cách 5: 5, 10, chỉ có 2 bước. Vậy đếm theo cột nhanh hơn.
 :::
 
 ::: answer chk:arr-make
@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:arr-write
-$4 \times 10$. Đếm thêm 10: 10, 20, 30, 40. Có 40.
+$4 \times 10$. Đếm cách 10: 10, 20, 30, 40. Có 40.
 :::
 
 ::: solution exr:arr-two-ways
@@ -55,7 +55,7 @@ $3 \times 4 = 12$ ô vuông.
 :::
 
 ::: solution exr:arr-garden
-Theo hàng: 5 hàng, mỗi hàng 4, nên đếm thêm 4: 4, 8, 12, 16, 20. Theo cột: 4 cột, mỗi cột 5, nên đếm thêm 5: 5, 10, 15, 20. Bạn ấy trồng 20 hạt đậu.
+Theo hàng: 5 hàng, mỗi hàng 4, nên đếm cách 4: 4, 8, 12, 16, 20. Theo cột: 4 cột, mỗi cột 5, nên đếm cách 5: 5, 10, 15, 20. Bạn ấy trồng 20 hạt đậu.
 :::
 
 ::: solution exr:arr-chairs-more
@@ -67,7 +67,7 @@ Bây giờ có 5 hàng, mỗi hàng 5 cái ghế: $5 \times 5 = 25$. Hoặc: $4 
 :::
 
 ::: solution exr:arr-missing
-Đếm thêm cho đến khi được 12 sau 3 bước. Đếm thêm 4 thì được: 4, 8, 12. Vậy mỗi hàng có 4 chấm.
+Đếm cách cho đến khi được 12 sau 3 bước. Đếm cách 4 thì được: 4, 8, 12. Vậy mỗi hàng có 4 chấm.
 :::
 
 ::: solution exr:arr-chocolate

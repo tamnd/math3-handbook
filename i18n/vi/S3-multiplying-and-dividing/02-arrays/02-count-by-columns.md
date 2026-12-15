@@ -22,10 +22,10 @@ Một mảng có 3 hàng, mỗi hàng 5, cũng có 5 cột, mỗi cột 3. Vậy
 Mỗi cái ghế nằm trong một hàng và trong một cột. Khi đếm theo hàng, bạn đếm mỗi cái ghế một lần. Khi đếm theo cột, bạn cũng đếm mỗi cái ghế một lần. Vậy cả hai cách đếm đều cho số ghế.
 :::
 
-Chương 4 cho thấy điều này đúng với mọi phép nhân. Bây giờ, hãy dùng nó để chọn cách đếm dễ hơn. Với 4 hàng, mỗi hàng 10, hãy đếm theo hàng, thêm 10: 10, 20, 30, 40. Cách đó nhanh hơn đếm 10 cột, mỗi cột 4.
+Chương 4 cho thấy điều này đúng với mọi phép nhân. Bây giờ, hãy dùng nó để chọn cách đếm dễ hơn. Với 4 hàng, mỗi hàng 10, hãy đếm theo hàng, cách 10: 10, 20, 30, 40. Cách đó nhanh hơn đếm 10 cột, mỗi cột 4.
 
 ::: example ex:arr-muffins (Một khay nướng bánh)
-Một khay nướng bánh có 2 hàng, mỗi hàng 6 khuôn. Đếm thêm 6, 2 bước: 6, 12. Hoặc đếm theo cột: có 6 cột, mỗi cột 2, nên đếm thêm 2: 2, 4, 6, 8, 10, 12. Cả hai cách đều cho 12 khuôn.
+Một khay nướng bánh có 2 hàng, mỗi hàng 6 khuôn. Đếm cách 6, 2 bước: 6, 12. Hoặc đếm theo cột: có 6 cột, mỗi cột 2, nên đếm cách 2: 2, 4, 6, 8, 10, 12. Cả hai cách đều cho 12 khuôn.
 :::
 
 ::: pitfall pit:arr-corner-twice (Đếm mỗi vật một lần)

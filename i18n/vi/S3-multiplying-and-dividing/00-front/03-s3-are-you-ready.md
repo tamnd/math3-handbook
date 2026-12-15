@@ -18,9 +18,9 @@ Tranh cho các câu 1, 11 và 12.
 
 1. Các khối trong @fig:s3-ready (a) biểu diễn số nào?
 2. Chữ số 0 trong số 507 có giá trị bao nhiêu? Số 507 có mấy chục?
-3. Đếm thêm 2: 14, 16, 18, và hai số tiếp theo.
-4. Đếm thêm 5: 35, 40, 45, và hai số tiếp theo.
-5. Đếm thêm 10: 270, 280, 290, và hai số tiếp theo.
+3. Đếm cách 2: 14, 16, 18, và hai số tiếp theo.
+4. Đếm cách 5: 35, 40, 45, và hai số tiếp theo.
+5. Đếm cách 10: 270, 280, 290, và hai số tiếp theo.
 6. Tính $5 + 5 + 5 + 5$. Sau đó tính $10 + 10 + 10$.
 7. Gấp đôi 7. Sau đó gấp đôi 15.
 8. Tính nhẩm $36 + 28$.
@@ -42,6 +42,6 @@ Tranh cho các câu 1, 11 và 12.
 8. 64. Cộng 30 được 66, rồi bớt đi 2. Hoặc làm tròn chục: $36 + 4 = 40$, và $40 + 24 = 64$. Để luyện tập, xem @sec:nearby-ten.
 9. 423. Để luyện tập, xem @sec:carry-a-hundred.
 10. 237. Không có chục nào để đổi, nên trước hết hãy đổi một trăm. Để luyện tập, xem @sec:zeros-on-top.
-11. 4:35, tức là 4 giờ 35 phút. Kim phút chỉ vào số 7. Đếm thêm 5 cho đến số 7: 5, 10, 15, 20, 25, 30, 35. Để luyện tập, xem @sec:minutes-and-hours.
+11. 4:35, tức là 4 giờ 35 phút. Kim phút chỉ vào số 7. Đếm cách 5 cho đến số 7: 5, 10, 15, 20, 25, 30, 35. Để luyện tập, xem @sec:minutes-and-hours.
 12. 28. Đếm từ đồng xu lớn nhất: 10, 20, 25, 27, 28. Để luyện tập, xem @sec:count-money.
 13. $48 - 19 = 29$ nhãn dán. Đoạn thẳng 48 là cả phần tổng, 19 là một phần, và phần kia còn thiếu. Để luyện tập, xem @sec:find-a-part.

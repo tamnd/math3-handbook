@@ -69,7 +69,7 @@ Mỗi bạn giơ 2 bàn tay: $8 \times 2 = 16$ bàn tay. Mỗi bạn giơ 10 ng�
 :::
 
 ::: solution exr:eqg-plates
-Đếm thêm 5 cho đến khi được 15: 5, 10, 15. Đó là 3 bước, nên bạn ấy cần 3 cái đĩa. Kiểm tra: $3 \times 5 = 15$.
+Đếm cách 5 cho đến khi được 15: 5, 10, 15. Đó là 3 bước, nên bạn ấy cần 3 cái đĩa. Kiểm tra: $3 \times 5 = 15$.
 :::
 
 ::: solution exr:eqg-coins

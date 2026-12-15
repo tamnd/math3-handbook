@@ -23,7 +23,7 @@ Trong một bài toán với các nhóm bằng nhau, số đồ vật có tất 
 :::
 
 ::: example ex:eqg-eggs (Các hộp trứng)
-Hãy nhìn @fig:eqg-around (a). Có 3 cái hộp, và mỗi hộp có 6 quả trứng. Đó là 3 nhóm, mỗi nhóm 6, hay $3 \times 6$. Đếm thêm 6: 6, 12, 18. Vậy có 18 quả trứng. Ở (b), có 3 lốc sữa chua, mỗi lốc 4 hộp: $3 \times 4 = 12$ hộp sữa chua.
+Hãy nhìn @fig:eqg-around (a). Có 3 cái hộp, và mỗi hộp có 6 quả trứng. Đó là 3 nhóm, mỗi nhóm 6, hay $3 \times 6$. Đếm cách 6: 6, 12, 18. Vậy có 18 quả trứng. Ở (b), có 3 lốc sữa chua, mỗi lốc 4 hộp: $3 \times 4 = 12$ hộp sữa chua.
 :::
 
 ::: pitfall pit:eqg-first-number (Số đứng trước trong bài toán)

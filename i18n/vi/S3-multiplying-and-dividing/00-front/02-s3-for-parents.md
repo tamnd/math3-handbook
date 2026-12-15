@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cuốn sách này dành cho trẻ học năm thứ hai hoặc năm thứ ba ở trường, sau cuốn sách thứ hai của bộ sách. Trẻ cộng và trừ được các số đến 1000, đếm thêm 2, thêm 5 và thêm 10, và vẽ được một bài toán đơn giản thành các đoạn thẳng. Lúc đầu bạn đọc to phần chữ, còn trẻ nhìn tranh và trả lời. Về sau, nhiều trẻ tự đọc được một số phần của sách.
+Cuốn sách này dành cho trẻ học năm thứ hai hoặc năm thứ ba ở trường, sau cuốn sách thứ hai của bộ sách. Trẻ cộng và trừ được các số đến 1000, đếm cách 2, cách 5 và cách 10, và vẽ được một bài toán đơn giản thành các đoạn thẳng. Lúc đầu bạn đọc to phần chữ, còn trẻ nhìn tranh và trả lời. Về sau, nhiều trẻ tự đọc được một số phần của sách.
 
 ## Sách dạy những gì
 

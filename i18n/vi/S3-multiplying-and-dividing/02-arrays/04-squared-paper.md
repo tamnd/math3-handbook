@@ -12,7 +12,7 @@ Trên giấy kẻ ô vuông, bạn có thể vẽ một mảng ô vuông. Hãy t
 Các mảng ô vuông: (a) 2 hàng, mỗi hàng 5; (b) 4 hàng, mỗi hàng 3; (c) một thanh sô-cô-la có 3 hàng, mỗi hàng 6 miếng.
 :::
 
-Một thanh sô-cô-la cũng là một mảng ô vuông. Thanh sô-cô-la trong @fig:arr-grid (c) có 3 hàng, mỗi hàng 6 miếng. Đếm thêm 6: 6, 12, 18. Có 18 miếng.
+Một thanh sô-cô-la cũng là một mảng ô vuông. Thanh sô-cô-la trong @fig:arr-grid (c) có 3 hàng, mỗi hàng 6 miếng. Đếm cách 6: 6, 12, 18. Có 18 miếng.
 
 ::: proposition prop:arr-rectangle (Một hình chữ nhật gồm các ô vuông)
 Một hình chữ nhật gồm 4 hàng, mỗi hàng 3 ô vuông, có $4 \times 3$ ô vuông. Đếm các ô vuông dọc theo một cạnh bên để tìm số hàng, và dọc theo cạnh trên để tìm số ô trong mỗi hàng.
@@ -23,7 +23,7 @@ Trong hình chữ nhật, các ô vuông xếp thành các hàng dài bằng nha
 :::
 
 ::: example ex:arr-tiles (Gạch lát nền)
-Một nền nhà được lát gạch vuông thành 5 hàng, mỗi hàng 4 viên. Đếm thêm 4, 5 bước: 4, 8, 12, 16, 20. Vậy có $5 \times 4 = 20$ viên gạch. Bạn không cần đếm từng viên.
+Một nền nhà được lát gạch vuông thành 5 hàng, mỗi hàng 4 viên. Đếm cách 4, 5 bước: 4, 8, 12, 16, 20. Vậy có $5 \times 4 = 20$ viên gạch. Bạn không cần đếm từng viên.
 :::
 
 ::: pitfall pit:arr-side-lines (Đếm ô vuông, không đếm đường kẻ)

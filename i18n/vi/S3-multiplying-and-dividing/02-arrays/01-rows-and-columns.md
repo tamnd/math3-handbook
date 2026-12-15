@@ -12,7 +12,7 @@ Hãy nhìn các con tem trong @fig:arr-rows (a). Chúng nằm trên các đườ
 (a) Một mảng tem: 3 hàng, mỗi hàng 4 con tem. (b) Các cúc áo xếp thành các hàng dài ngắn khác nhau: đây không phải là một mảng.
 :::
 
-Các con tem tạo thành 3 hàng, mỗi hàng 4. Mỗi hàng là một nhóm 4, nên mảng là 3 nhóm, mỗi nhóm 4: $3 \times 4$. Đếm thêm 4, mỗi hàng một bước: 4, 8, 12. Có 12 con tem.
+Các con tem tạo thành 3 hàng, mỗi hàng 4. Mỗi hàng là một nhóm 4, nên mảng là 3 nhóm, mỗi nhóm 4: $3 \times 4$. Đếm cách 4, mỗi hàng một bước: 4, 8, 12. Có 12 con tem.
 
 ::: proposition prop:arr-rows (Một mảng là các nhóm bằng nhau)
 Một mảng có 3 hàng, mỗi hàng 4, có $3 \times 4$ đồ vật. Mỗi hàng là một nhóm. Số hàng là số nhóm, và số vật trong một hàng là số vật của mỗi nhóm.
@@ -25,7 +25,7 @@ Trong một mảng, mọi hàng có cùng số đồ vật. Vậy các hàng là
 Các cúc áo trong @fig:arr-rows (b) được xếp thành hàng, nhưng các hàng không dài bằng nhau. Chúng không phải là một mảng. Để đếm chúng, hãy cộng các hàng: $4 + 2 + 3 = 9$.
 
 ::: example ex:arr-window (Một cửa sổ)
-Một cửa sổ có các ô kính nhỏ xếp thành 2 hàng, mỗi hàng 3 ô. Đó là một mảng 2 hàng, mỗi hàng 3. Vậy có $2 \times 3 = 6$ ô kính. Đếm thêm 3: 3, 6.
+Một cửa sổ có các ô kính nhỏ xếp thành 2 hàng, mỗi hàng 3 ô. Đó là một mảng 2 hàng, mỗi hàng 3. Vậy có $2 \times 3 = 6$ ô kính. Đếm cách 3: 3, 6.
 :::
 
 ::: pitfall pit:arr-rows-not-things (Hàng không phải là đồ vật)

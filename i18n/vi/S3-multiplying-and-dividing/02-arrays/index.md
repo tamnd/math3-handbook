@@ -26,7 +26,7 @@ Trong chương này bạn học cách:
 
 ## Trước khi bắt đầu
 
-Bạn biết các nhóm bằng nhau (@sec:same-size-groups), và bạn biết viết chúng bằng dấu nhân (@sec:times-sign). Bạn biết đếm thêm để tìm một tích (@sec:count-the-groups).
+Bạn biết các nhóm bằng nhau (@sec:same-size-groups), và bạn biết viết chúng bằng dấu nhân (@sec:times-sign). Bạn biết đếm cách để tìm một tích (@sec:count-the-groups).
 
 ::: note {for=parents}
 Một mảng là các nhóm bằng nhau xếp thành các hàng và các cột thẳng. Đó là hình ảnh tốt nhất của phép nhân, và cuốn sách dùng nó nhiều lần. Nó quay lại với bảng cửu chương, với quy tắc đổi chỗ ở Chương 4, với các số lớn ở Chương 8 và với diện tích ở Chương 9. Ở đây, “3 hàng, mỗi hàng 5” là $3 \times 5$: số hàng đứng trước. Các lỗi thường gặp là đếm số hàng và số cột như thể chúng là chính các đồ vật, và đếm một góc hai lần. Cách giúp trẻ: tìm các mảng ở nhà (hộp trứng, cửa sổ, khay nướng bánh, thanh sô-cô-la) và hỏi “Có mấy hàng? Mỗi hàng có mấy cái?”
