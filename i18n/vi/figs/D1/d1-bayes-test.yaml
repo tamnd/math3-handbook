@@ -1,0 +1,5 @@
+# The labels of figs/D1/d1-bayes-test.py in Vietnamese.
+'ill': 'bệnh'
+'healthy': 'khỏe'
+'positive': 'dương tính'
+'negative': 'âm tính'

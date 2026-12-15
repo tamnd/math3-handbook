@@ -1,0 +1,10 @@
+# The labels of figs/D1/d1-monty-hall.py in Vietnamese.
+'car 1': 'xe ở 1'
+'car 2': 'xe ở 2'
+'car 3': 'xe ở 3'
+'opens 2': 'mở 2'
+'opens 3': 'mở 3'
+'stay wins': 'giữ thì thắng'
+'switch wins': 'đổi thì thắng'
+'car behind': 'cửa có xe'
+'host': 'người dẫn'

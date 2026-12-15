@@ -1,0 +1,10 @@
+# The labels of figs/D1/d1-conditional-tree.py in Vietnamese.
+'start': 'bắt đầu'
+'red': 'đỏ'
+'blue': 'xanh'
+'red, red': 'đỏ, đỏ'
+'red, blue': 'đỏ, xanh'
+'blue, red': 'xanh, đỏ'
+'blue, blue': 'xanh, xanh'
+'first ball': 'bi thứ nhất'
+'second ball': 'bi thứ hai'
