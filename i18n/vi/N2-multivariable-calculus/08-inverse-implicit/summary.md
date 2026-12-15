@@ -1,0 +1,15 @@
+---
+title: Tóm tắt
+source: content/N2-multivariable-calculus/08-inverse-implicit/summary.md
+source_hash: "1e2780d3"
+translator: agent
+reviewed_by: ""
+---
+
+- Một vi phôi địa phương tại $\mathbf{a}$ là một ánh xạ thuộc lớp $C^1$ có ánh xạ ngược thuộc lớp $C^1$, giữa các tập mở quanh $\mathbf{a}$ và $\mathbf{f}(\mathbf{a})$ (@def:local-diffeomorphism). Nếu một ánh xạ khả vi có ánh xạ ngược khả vi thì ma trận Jacobi của nó khả nghịch, và ma trận Jacobi của ánh xạ ngược là ma trận nghịch đảo (@prop:inverse-derivative-rn). Một ánh xạ có thể là vi phôi địa phương tại mọi điểm mà vẫn không đơn ánh, như ánh xạ bình phương $z \mapsto z^2$ khi bỏ điểm $0$.
+- Một ánh xạ co từ một tập đóng của $\mathbb{R}^n$ vào chính nó có đúng một điểm bất động, và các lần lặp hội tụ tới điểm đó với chặn sai số @eq:inv-contraction-error (@thm:contraction-rn). Một ánh xạ thuộc lớp $C^1$ với $\lVert D\mathbf{g} \rVert \le L < 1$ trên một tập lồi là một ánh xạ co trên tập đó (@prop:inv-derivative-contraction).
+- Định lý hàm ngược: nếu $\mathbf{f}$ thuộc lớp $C^1$ và $D\mathbf{f}(\mathbf{a})$ khả nghịch thì $\mathbf{f}$ là một vi phôi địa phương tại $\mathbf{a}$, và $D(\mathbf{f}^{-1})(\mathbf{f}(\mathbf{x})) = D\mathbf{f}(\mathbf{x})^{-1}$ (@thm:inverse-function). Chứng minh giải $\mathbf{f}(\mathbf{x}) = \mathbf{y}$ bằng một ánh xạ co. Với ánh xạ thuộc lớp $C^k$, ánh xạ ngược thuộc lớp $C^k$.
+- Định lý hàm ẩn cho hai biến: nếu $F(a, b) = 0$ và $F_y(a, b) \ne 0$ thì gần $(a, b)$ đường cong $F = 0$ là đồ thị của một hàm $y = \varphi(x)$ thuộc lớp $C^1$ với $\varphi' = -F_x/F_y$ (@thm:implicit-function-two-variables). Tại nơi $F_y = 0$, đường cong có thể có tiếp tuyến thẳng đứng, tự cắt, hoặc có điểm lùi.
+- Định lý hàm ẩn tổng quát: cho $\mathbf{F}(\mathbf{b}, \mathbf{a}_2) = \mathbf{c}$, và giả sử khối $B$ của ma trận Jacobi ứng với $m$ ẩn phụ thuộc khả nghịch. Khi đó gần điểm này, tập nghiệm của $\mathbf{F} = \mathbf{c}$ là đồ thị của một ánh xạ $\boldsymbol{\varphi}$ thuộc lớp $C^1$ với $D\boldsymbol{\varphi} = -B^{-1}A$ (@thm:implicit-function). Định lý suy ra từ định lý hàm ngược áp dụng cho $\mathbf{G}(\mathbf{u}, \mathbf{w}) = (\mathbf{u}, \mathbf{F}(\mathbf{u}, \mathbf{w}))$, và ngược lại nó kéo theo định lý hàm ngược.
+- Một điểm là chính quy khi $D\mathbf{F}$ có hạng $m$ tại đó, và một giá trị là chính quy khi mọi điểm của tập mức của nó đều chính quy (@def:regular-value). Gần một điểm chính quy, tập mức là đồ thị của một hàm theo $n - m$ trong các biến (@cor:inv-level-set-graph), và không gian tiếp xúc của nó là hạt nhân của $D\mathbf{F}(\mathbf{a})$, có số chiều $n - m$ (@prop:tangent-space-kernel). Tại một điểm tới hạn, tập mức có thể tự cắt, như hình số tám.
+- Phương pháp Newton cho hệ phương trình giải $D\mathbf{F}(\mathbf{x}_k)\mathbf{s} = -\mathbf{F}(\mathbf{x}_k)$ bằng phép khử ở mỗi bước (@alg:newton-rn). Gần một nghiệm có ma trận Jacobi khả nghịch và đạo hàm Lipschitz, sai số xấp xỉ được bình phương sau mỗi bước (@thm:newton-rn). Xa nghiệm, phương pháp có thể thất bại, và các tập điểm xuất phát dẫn tới từng nghiệm, gọi là các miền hút, có thể có biên fractal.

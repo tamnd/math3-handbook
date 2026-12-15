@@ -38,7 +38,7 @@ Let $\mathbf{g}(x, y) = \big(\tfrac14(1 + \cos y), \ \tfrac14 \sin x + \tfrac12\
 For the system $x^2 + y^2 = 4$, $xy = 1$ of @ex:inv-newton-circle:
 
 1. Do one Newton step from $(2, 0)$.
-2. Explain why Newton's method cannot start at $(1, 1)$. Where do the circle and the hyperbola stand to each other along the line $y = x$?
+2. Explain why Newton's method cannot start at $(1, 1)$. How do the circles $x^2 + y^2 = r^2$ and the hyperbolas $xy = c$ meet on the line $y = x$?
 :::
 
 ::: exercise exr:inv-second-derivative {level=2}

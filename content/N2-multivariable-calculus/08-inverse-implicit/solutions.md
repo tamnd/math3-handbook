@@ -146,7 +146,7 @@ For $\mathbf{x}$ in $V$, the point $(\mathbf{f}(\mathbf{x}), \mathbf{x})$ lies i
 $$ -B^{-1}A = -\frac12 \begin{bmatrix} 2 & 1 \\ 0 & -1 \end{bmatrix} = \begin{bmatrix} -1 & -\tfrac12 \\ 0 & \tfrac12 \end{bmatrix} . $$
 So $\partial x/\partial z = -1$, $\partial x/\partial u = -\tfrac12$, $\partial y/\partial z = 0$ and $\partial y/\partial u = \tfrac12$.
 2. The estimate is $x \approx -0.1 - 0.1 = -0.2$ and $y \approx 0.1$. The system is linear in $x$ and $y$: the sum and the difference of the equations give $x = -\tfrac12(2z + u + u^2 + z^3) = -0.2205$ and $y = \tfrac12(u - u^2 + z^3) = 0.0805$.
-3. The columns are $(1, 1)$ for $x$, $(1, -1)$ for $y$, $(1, 1)$ for $z$ and $(0, 1)$ for $u$. Every pair of columns is invertible except the pair of $x$ and $z$, which are equal. So the theorem applies to all pairs except $(x, z)$. Suppose that $x = \psi_1(y, u)$ and $z = \psi_2(y, u)$ are $C^1$ near the origin, with $\psi_1(0, 0) = \psi_2(0, 0) = 0$, and solve the system. Differentiate both equations by $y$ at the origin, where $z = 0$:
+3. The columns are $(1, 1)$ for $x$, $(1, -1)$ for $y$, $(1, 1)$ for $z$ and $(0, 1)$ for $u$. Each pair of columns forms an invertible matrix except the pair of $x$ and $z$, which are equal. So the theorem applies to all pairs except $(x, z)$. Suppose that $x = \psi_1(y, u)$ and $z = \psi_2(y, u)$ are $C^1$ near the origin, with $\psi_1(0, 0) = \psi_2(0, 0) = 0$, and solve the system. Differentiate both equations by $y$ at the origin, where $z = 0$:
 $$ \partial_y \psi_1 + 1 + \partial_y \psi_2 = 0, \qquad \partial_y \psi_1 - 1 + \partial_y \psi_2 = 0 . $$
 Subtracting gives $2 = 0$, a contradiction. So no such functions exist.
 :::

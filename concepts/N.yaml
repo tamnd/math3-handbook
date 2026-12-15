@@ -2048,28 +2048,36 @@
 - id: local-diffeomorphism
   term:
     en: local diffeomorphism
+    vi: vi phôi địa phương
   forms:
     en: [local diffeomorphisms]
+    vi: [các vi phôi địa phương]
   home: N2/08-inverse-implicit/01-inv-local
   prerequisites: [class-c1-rn, open-set, inverse-function]
 - id: implicit-function
   term:
     en: implicit function
+    vi: hàm ẩn
   forms:
     en: [implicit functions]
+    vi: [các hàm ẩn]
   home: N2/08-inverse-implicit/04-inv-implicit-two
   prerequisites: [class-c1-rn, total-derivative]
 - id: regular-value
   term:
     en: regular value
+    vi: giá trị chính quy
   forms:
     en: [regular values, regular point, regular points]
+    vi: [các giá trị chính quy, điểm chính quy, các điểm chính quy]
   home: N2/08-inverse-implicit/06-inv-level-sets
   prerequisites: [jacobian-matrix, rank-of-matrix, class-c1-rn]
 - id: tangent-space-level-set
   term:
     en: tangent space
+    vi: không gian tiếp xúc
   forms:
     en: [tangent spaces]
+    vi: [các không gian tiếp xúc]
   home: N2/08-inverse-implicit/06-inv-level-sets
   prerequisites: [regular-value, kernel, tangent-plane]
