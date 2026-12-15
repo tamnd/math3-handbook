@@ -1,0 +1,5 @@
+title: Curves
+budget: 26
+concepts: [parametrized-curve, velocity, regular-curve, arc-length, rectifiable-curve, reparametrization, arc-length-function, unit-speed, curvature, osculating-circle, frenet-frame, torsion]
+figures: [n2-curve-velocity, n2-cycloid, n2-inscribed-polygons, n2-non-rectifiable, n2-curvature-comb, n2-osculating-circle, n2-helix-frenet, n2-circle-arc]
+sources: [docarmo1976, rudin1976, heath1897, huygens1673, frenet1852, serret1851, mukhopadhyaya1909, mathlib2026]

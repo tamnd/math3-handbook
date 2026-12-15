@@ -1186,3 +1186,87 @@
   home: N2/02-open-sets-continuity/06-top-connected
   prerequisites: [euclidean-distance]
   mathlib: Convex
+# N2 Multivariable Calculus, Chapter 3
+- id: parametrized-curve
+  term:
+    en: parametrized curve
+  forms:
+    en: [parametrized curves]
+  home: N2/03-curves/01-cur-parametrized
+  prerequisites: [path]
+- id: velocity
+  term:
+    en: velocity
+  forms:
+    en: [velocities]
+  home: N2/03-curves/01-cur-parametrized
+  prerequisites: [parametrized-curve, derivative]
+  mathlib: HasDerivAt
+- id: regular-curve
+  term:
+    en: regular
+  forms:
+    en: [regular curve, regular curves]
+  home: N2/03-curves/01-cur-parametrized
+  prerequisites: [velocity]
+- id: arc-length
+  term:
+    en: arc length
+  forms:
+    en: [arc lengths]
+  home: N2/03-curves/02-cur-arc-length
+  prerequisites: [parametrized-curve, supremum, euclidean-distance]
+  mathlib: eVariationOn
+- id: rectifiable-curve
+  term:
+    en: rectifiable
+  forms:
+    en: [rectifiable curve, rectifiable curves]
+  home: N2/03-curves/02-cur-arc-length
+  prerequisites: [arc-length]
+  mathlib: BoundedVariationOn
+- id: reparametrization
+  term:
+    en: reparametrization
+  forms:
+    en: [reparametrizations]
+  home: N2/03-curves/03-cur-arc-parameter
+  prerequisites: [parametrized-curve]
+- id: arc-length-function
+  term:
+    en: arc length function
+  forms:
+    en: [arc length functions]
+  home: N2/03-curves/03-cur-arc-parameter
+  prerequisites: [arc-length, riemann-integral]
+- id: unit-speed
+  term:
+    en: unit speed
+  home: N2/03-curves/03-cur-arc-parameter
+  prerequisites: [velocity]
+- id: curvature
+  term:
+    en: curvature
+  forms:
+    en: [curvatures]
+  home: N2/03-curves/04-cur-curvature
+  prerequisites: [unit-speed]
+- id: osculating-circle
+  term:
+    en: osculating circle
+  forms:
+    en: [osculating circles]
+  home: N2/03-curves/04-cur-curvature
+  prerequisites: [curvature, circle]
+- id: frenet-frame
+  term:
+    en: Frenet frame
+  forms:
+    en: [Frenet frames]
+  home: N2/03-curves/05-cur-frenet
+  prerequisites: [curvature, cross-product, orthonormal-basis]
+- id: torsion
+  term:
+    en: torsion
+  home: N2/03-curves/05-cur-frenet
+  prerequisites: [frenet-frame]

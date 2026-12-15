@@ -391,6 +391,9 @@ symbols:
     meaning: the condition number of an invertible matrix, the ratio of its largest and smallest singular values
     concept: condition-number
     volume: A1
+    local:
+      - scope: N2/03-curves
+        meaning: the curvature of a curve at the parameter s
   - latex: 'A^{+}'
     meaning: the pseudoinverse of a matrix
     concept: pseudoinverse
@@ -847,6 +850,9 @@ symbols:
     meaning: the lower sum L(f, P) of a bounded function f for a partition P; with f only, the lower integral L(f), the supremum of the lower sums
     concept: lower-sum
     volume: N1
+    local:
+      - scope: N2/03-curves
+        meaning: the arc length of a curve, the supremum of the lengths of its inscribed polygons
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -1092,4 +1098,25 @@ symbols:
   - latex: '\partial A'
     meaning: the boundary of a set A of R^n
     concept: boundary
+    volume: N2
+  # N2 Multivariable Calculus, Chapter 3
+  - latex: '\ell(.)'
+    meaning: the length of the polygon inscribed in a curve with corners at the points of a partition P
+    concept: arc-length
+    volume: N2
+  - latex: '\mathbf{T}(.)'
+    meaning: the unit tangent vector of a regular curve
+    concept: frenet-frame
+    volume: N2
+  - latex: '\mathbf{N}(.)'
+    meaning: the principal normal vector of a curve with positive curvature
+    concept: frenet-frame
+    volume: N2
+  - latex: '\mathbf{B}(.)'
+    meaning: the binormal vector of a space curve, the cross product of T and N
+    concept: frenet-frame
+    volume: N2
+  - latex: '\tau(.)'
+    meaning: the torsion of a space curve at the parameter s
+    concept: torsion
     volume: N2
