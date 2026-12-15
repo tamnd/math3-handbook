@@ -3742,6 +3742,41 @@
 
 
 # S13 Chapter 3
+- id: data-median
+  term:
+    en: median
+    vi: số trung vị
+  forms:
+    en: [medians]
+  home: S13/03-mean-median-mode/02-mid-median
+  prerequisites: [numerical-data, mean]
+
+- id: data-mode
+  term:
+    en: mode
+    vi: mốt
+  forms:
+    en: [modes]
+  home: S13/03-mean-median-mode/03-mid-mode
+  prerequisites: [frequency]
+
+- id: measure-of-centre
+  term:
+    en: measure of centre
+    vi: số đo xu thế trung tâm
+  forms:
+    en: [measures of centre]
+  home: S13/03-mean-median-mode/03-mid-mode
+  prerequisites: [mean, data-median, data-mode]
+
+- id: outlier
+  term:
+    en: outlier
+    vi: giá trị ngoại lai
+  forms:
+    en: [outliers]
+  home: S13/03-mean-median-mode/04-mid-outliers
+  prerequisites: [numerical-data, dot-plot]
 
 # S13 Chapter 4
 
