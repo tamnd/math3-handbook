@@ -943,6 +943,42 @@
     en: [least common denominators]
   home: S5/06-different-denominators/04-least-common-denominator
   prerequisites: [common-denominator, denominator]
+- id: proper-fraction
+  term:
+    en: proper fraction
+    vi: phân số bé hơn 1
+    zh-CN: 真分数
+    ja: 真分数
+  reading:
+    ja: しんぶんすう
+  forms:
+    en: [proper fractions]
+  home: S5/07-mixed-numbers/01-beyond-one-whole
+  prerequisites: [fraction, numerator, denominator]
+- id: improper-fraction
+  term:
+    en: improper fraction
+    vi: phân số lớn hơn hoặc bằng 1
+    zh-CN: 假分数
+    ja: 仮分数
+  reading:
+    ja: かぶんすう
+  forms:
+    en: [improper fractions]
+  home: S5/07-mixed-numbers/01-beyond-one-whole
+  prerequisites: [fraction, numerator, denominator]
+- id: mixed-number
+  term:
+    en: mixed number
+    vi: hỗn số
+    zh-CN: 带分数
+    ja: 帯分数
+  reading:
+    ja: たいぶんすう
+  forms:
+    en: [mixed numbers]
+  home: S5/07-mixed-numbers/01-beyond-one-whole
+  prerequisites: [whole, proper-fraction, improper-fraction]
 # Chapter 8
 - id: fraction-of-a-number
   term:
