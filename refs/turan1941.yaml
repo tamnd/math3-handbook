@@ -1,0 +1,10 @@
+key: turan1941
+type: article
+authors: [P. Turán]
+title: "Eine Extremalaufgabe aus der Graphentheorie"
+journal: Matematikai és Fizikai Lapok
+volume: 48
+year: 1941
+pages: 436-452
+open: false
+note: In Hungarian with a German summary. Finds the largest number of edges of a graph on n vertices with no complete subgraph on k vertices, and shows that the extremal graph is the complete (k - 1)-partite graph with parts of almost equal sizes.

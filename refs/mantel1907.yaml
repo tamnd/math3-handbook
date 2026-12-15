@@ -1,0 +1,10 @@
+key: mantel1907
+type: article
+authors: [W. Mantel]
+title: "Vraagstuk XXVIII"
+journal: Wiskundige Opgaven met de Oplossingen
+volume: 10
+year: 1907
+pages: 60-61
+open: false
+note: In Dutch. Problem 28 asks for the largest number of edges of a graph on n vertices with no triangle; the solution gives n^2/4.

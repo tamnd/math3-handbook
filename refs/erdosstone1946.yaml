@@ -1,0 +1,12 @@
+key: erdosstone1946
+type: article
+authors: [P. Erdős, A. H. Stone]
+title: On the structure of linear graphs
+journal: Bulletin of the American Mathematical Society
+volume: 52
+number: 12
+year: 1946
+pages: 1087-1091
+doi: 10.1090/S0002-9904-1946-08715-7
+open: false
+note: Proves that for each r, t and epsilon > 0 every large graph with (1 - 1/r + epsilon) n^2/2 edges contains the complete (r + 1)-partite graph with parts of size t.

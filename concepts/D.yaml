@@ -1976,3 +1976,67 @@
     vi: [các chỉ số sắc số danh sách]
   home: D3/07-list-coloring/06-lcol-galvin
   prerequisites: [list-coloring, chromatic-index]
+# D3 Chapter 8 Mantel's and Turán's theorems
+- id: extremal-number
+  term:
+    en: extremal number
+    vi: số cực trị
+  forms:
+    en: [extremal numbers, Turán number]
+    vi: [các số cực trị, số Turán]
+  home: D3/08-turan/01-tur-mantel
+  prerequisites: [subgraph, graph-isomorphism]
+- id: turan-graph
+  term:
+    en: Turán graph
+    vi: đồ thị Turán
+  forms:
+    en: [Turán graphs]
+    vi: [các đồ thị Turán]
+  home: D3/08-turan/02-tur-turan
+  prerequisites: [complete-multipartite-graph]
+- id: complete-multipartite-graph
+  term:
+    en: complete multipartite graph
+    vi: đồ thị đa phần đầy đủ
+  forms:
+    en: [complete multipartite graphs, complete r-partite graph, complete r-partite graphs]
+    vi: [các đồ thị đa phần đầy đủ, đồ thị r-phần đầy đủ]
+  home: D3/08-turan/02-tur-turan
+  prerequisites: [complete-bipartite-graph, independent-set]
+- id: zykov-symmetrization
+  term:
+    en: Zykov symmetrization
+    vi: phép đối xứng hóa Zykov
+  forms:
+    en: [symmetrization]
+    vi: [đối xứng hóa]
+  home: D3/08-turan/02-tur-turan
+  prerequisites: [clique, vertex-degree]
+- id: caro-wei-bound
+  term:
+    en: Caro-Wei bound
+    vi: chặn Caro-Wei
+  forms:
+    en: [Caro-Wei theorem]
+    vi: [định lý Caro-Wei]
+  home: D3/08-turan/03-tur-more-proofs
+  prerequisites: [independent-set, vertex-degree]
+- id: polarity-graph
+  term:
+    en: polarity graph
+    vi: đồ thị cực
+  forms:
+    en: [polarity graphs]
+    vi: [các đồ thị cực]
+  home: D3/08-turan/05-tur-bipartite
+  prerequisites: [field, extremal-number]
+- id: turan-density
+  term:
+    en: Turán density
+    vi: mật độ Turán
+  forms:
+    en: [Turán densities]
+    vi: [các mật độ Turán]
+  home: D3/08-turan/06-tur-erdos-stone
+  prerequisites: [extremal-number, chromatic-number]

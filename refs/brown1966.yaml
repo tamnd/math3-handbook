@@ -1,0 +1,12 @@
+key: brown1966
+type: article
+authors: [W. G. Brown]
+title: On graphs that do not contain a Thomsen graph
+journal: Canadian Mathematical Bulletin
+volume: 9
+number: 3
+year: 1966
+pages: 281-285
+doi: 10.4153/CMB-1966-036-2
+open: false
+note: Builds graphs with no 4-cycle from the projective plane over a finite field, and graphs with no K_{3,3} and about n^{5/3}/2 edges from spheres in the space over a finite field.

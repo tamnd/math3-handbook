@@ -1,0 +1,12 @@
+key: andrasfai1974
+type: article
+authors: [B. Andrásfai, P. Erdős, V. T. Sós]
+title: On the connection between chromatic number, maximal clique and minimal degree of a graph
+journal: Discrete Mathematics
+volume: 8
+number: 3
+year: 1974
+pages: 205-218
+doi: 10.1016/0012-365X(74)90133-2
+open: false
+note: Proves that a graph on n vertices with no K_{r+1} and minimum degree more than (3r - 4)n/(3r - 1) is r-colorable, and that the bound is sharp.

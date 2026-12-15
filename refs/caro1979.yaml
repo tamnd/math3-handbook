@@ -1,0 +1,7 @@
+key: caro1979
+type: report
+authors: [Y. Caro]
+title: New results on the independence number
+publisher: Tel Aviv University
+year: 1979
+note: Technical report. Proves that the independence number of a graph is at least the sum of 1/(deg(v) + 1) over its vertices.

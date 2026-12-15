@@ -1404,6 +1404,9 @@ symbols:
     meaning: the trapezoidal rule with n panels for the integral of f, as T_n(f)
     concept: trapezoidal-rule
     volume: N1
+    local:
+      - scope: D3/08-turan
+        meaning: the Turán graph T_r(n), the complete r-partite graph on n vertices with parts of almost equal sizes
   - latex: 'S_{.}(.)'
     meaning: Simpson's rule with n panels for the integral of f, n even, as S_n(f)
     concept: simpson-rule
@@ -2349,6 +2352,9 @@ symbols:
     meaning: the number of primes p with p at most x
     concept: prime-counting-function
     volume: T1
+    local:
+      - scope: D3/08-turan
+        meaning: the Turán density of a graph H, the limit of ex(n, H) / binom(n, 2)
   - latex: '\theta(.)'
     meaning: Chebyshev's function, the sum of log p over the primes p at most x
     concept: chebyshev-function
@@ -2535,6 +2541,19 @@ symbols:
     volume: D3
   - latex: '\theta_{.,.,.}'
     meaning: the theta graph, two vertices joined by three paths of lengths a, b, c that share only their ends
+    volume: D3
+  # D3 Graph Theory, Chapter 8
+  - latex: '\operatorname{ex}(.,.)'
+    meaning: the extremal number ex(n, H), the largest number of edges of a graph on n vertices with no copy of H
+    concept: extremal-number
+    volume: D3
+  - latex: 't_{.}(.)'
+    meaning: the number t_r(n) of edges of the Turán graph T_r(n)
+    concept: turan-graph
+    volume: D3
+  - latex: '\operatorname{ER}_{.}'
+    meaning: the polarity graph of the projective plane over the field with p elements
+    concept: polarity-graph
     volume: D3
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'

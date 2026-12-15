@@ -1,0 +1,10 @@
+key: erdossimonovits1966
+type: article
+authors: [P. Erdős, M. Simonovits]
+title: A limit theorem in graph theory
+journal: Studia Scientiarum Mathematicarum Hungarica
+volume: 1
+year: 1966
+pages: 51-57
+open: false
+note: Shows with the theorem of Erdős and Stone that the extremal number of a graph H is (1 - 1/(chi(H) - 1) + o(1)) n^2/2.

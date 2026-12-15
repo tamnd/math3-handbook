@@ -1,0 +1,11 @@
+key: motzkin1965
+type: article
+authors: [T. S. Motzkin, E. G. Straus]
+title: Maxima for graphs and a new proof of a theorem of Turán
+journal: Canadian Journal of Mathematics
+volume: 17
+year: 1965
+pages: 533-540
+doi: 10.4153/CJM-1965-053-6
+open: false
+note: Proves that the largest value of the sum of x_u x_v over the edges, on the simplex of weights, is (1 - 1/omega)/2, and derives Turán's theorem from it.
