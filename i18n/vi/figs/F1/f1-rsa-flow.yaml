@@ -1,0 +1,6 @@
+# The labels of figs/F1/f1-rsa-flow.py in Vietnamese.
+'Alice': 'Alice'
+'open channel': 'kênh công khai'
+'Bob': 'Bob'
+'public key $(n, e) = (3233, 17)$': 'khóa công khai $(n, e) = (3233, 17)$'
+'secret: $61, 53$ and $d = 2753$': 'bí mật: $61, 53$ và $d = 2753$'
