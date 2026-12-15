@@ -427,6 +427,7 @@
 - id: difference-quotient
   term:
     en: difference quotient
+    vi: tỉ sai phân
   forms:
     en: [difference quotients]
   home: N1/07-derivative/01-der-definition
@@ -434,6 +435,7 @@
 - id: derivative
   term:
     en: derivative
+    vi: đạo hàm
   forms:
     en: [derivatives]
   home: N1/07-derivative/01-der-definition
@@ -442,14 +444,17 @@
 - id: differentiable
   term:
     en: differentiable
+    vi: khả vi
   forms:
     en: [differentiable function, differentiable functions, differentiability]
+    vi: [hàm khả vi, tính khả vi]
   home: N1/07-derivative/01-der-definition
   prerequisites: [derivative]
   mathlib: DifferentiableAt
 - id: tangent-line
   term:
     en: tangent line
+    vi: tiếp tuyến
   forms:
     en: [tangent lines, tangent]
   home: N1/07-derivative/01-der-definition
@@ -457,6 +462,7 @@
 - id: linear-approximation
   term:
     en: linear approximation
+    vi: xấp xỉ tuyến tính
   forms:
     en: [linear approximations]
   home: N1/07-derivative/02-der-linear
@@ -465,28 +471,34 @@
 - id: chain-rule
   term:
     en: chain rule
+    vi: quy tắc dây chuyền
   home: N1/07-derivative/04-der-rules
   prerequisites: [derivative, composition]
   mathlib: HasDerivAt.comp
 - id: higher-derivative
   term:
     en: second derivative
+    vi: đạo hàm cấp hai
   forms:
     en: [second derivatives, higher derivatives, higher derivative]
+    vi: [đạo hàm cấp cao]
   home: N1/07-derivative/06-der-higher
   prerequisites: [derivative]
   mathlib: iteratedDeriv
 - id: continuously-differentiable
   term:
     en: continuously differentiable
+    vi: khả vi liên tục
   home: N1/07-derivative/06-der-higher
   prerequisites: [higher-derivative, continuous-function]
   mathlib: ContDiff
 - id: smooth-function
   term:
     en: smooth
+    vi: trơn
   forms:
     en: [smooth function, smooth functions]
+    vi: [hàm trơn]
   home: N1/07-derivative/06-der-higher
   prerequisites: [continuously-differentiable]
   mathlib: ContDiff
