@@ -1,0 +1,11 @@
+key: calkin2000
+type: article
+authors: [Neil Calkin, Herbert S. Wilf]
+title: Recounting the rationals
+journal: The American Mathematical Monthly
+volume: 107
+year: 2000
+pages: 360-363
+doi: 10.2307/2589182
+open: false
+note: The Calkin-Wilf tree, which lists each positive rational number exactly once, with no test for lowest terms.

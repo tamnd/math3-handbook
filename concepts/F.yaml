@@ -854,3 +854,79 @@
     vi: tam giác Pascal
   home: F1/07-induction/06-binomial-theorem
   prerequisites: [binomial-coefficient]
+- id: equinumerous
+  term:
+    en: equinumerous
+  forms:
+    en: [equinumerous sets]
+  home: F1/10-cardinality/01-same-size
+  prerequisites: [bijective]
+  mathlib: Equiv
+- id: finite-set
+  term:
+    en: finite set
+  forms:
+    en: [finite, finite sets]
+  home: F1/10-cardinality/02-finite-sets
+  prerequisites: [equinumerous]
+  mathlib: Set.Finite
+- id: infinite-set
+  term:
+    en: infinite set
+  forms:
+    en: [infinite, infinite sets]
+  home: F1/10-cardinality/02-finite-sets
+  prerequisites: [finite-set]
+  mathlib: Set.Infinite
+- id: cardinality
+  term:
+    en: cardinality
+  forms:
+    en: [number of elements]
+  home: F1/10-cardinality/02-finite-sets
+  prerequisites: [finite-set]
+  mathlib: Fintype.card
+- id: pigeonhole-principle
+  term:
+    en: pigeonhole principle
+  home: F1/10-cardinality/02-finite-sets
+  prerequisites: [injective, cardinality]
+  mathlib: Fintype.exists_ne_map_eq_of_card_lt
+- id: countably-infinite
+  term:
+    en: countably infinite
+  forms:
+    en: [countably infinite sets]
+  home: F1/10-cardinality/03-countable-sets
+  prerequisites: [equinumerous]
+  mathlib: Denumerable
+- id: countable-set
+  term:
+    en: countable set
+  forms:
+    en: [countable, countable sets]
+  home: F1/10-cardinality/03-countable-sets
+  prerequisites: [finite-set, countably-infinite]
+  mathlib: Set.Countable
+- id: uncountable-set
+  term:
+    en: uncountable set
+  forms:
+    en: [uncountable, uncountable sets]
+  home: F1/10-cardinality/05-diagonal-argument
+  prerequisites: [countable-set]
+  mathlib: Uncountable
+- id: diagonal-argument
+  term:
+    en: diagonal argument
+  home: F1/10-cardinality/05-diagonal-argument
+  prerequisites: [uncountable-set, sequence]
+  mathlib: Function.cantor_surjective
+- id: indicator-function
+  term:
+    en: indicator function
+  forms:
+    en: [indicator functions, indicator]
+  home: F1/10-cardinality/05-diagonal-argument
+  prerequisites: [function, power-set]
+  mathlib: Set.indicator

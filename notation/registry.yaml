@@ -626,10 +626,16 @@ symbols:
     meaning: a is below b in a partial order
     concept: partial-order
     volume: F1
+    local:
+      - meaning: is at most as large as, as in A \preceq B when there is an injection from A to B
+        scope: F1/10-cardinality
   - latex: '. \prec .'
     meaning: a is below b in a partial order and a differs from b
     concept: partial-order
     volume: F1
+    local:
+      - meaning: is smaller than, as in A \prec B when A \preceq B and A is not equinumerous to B
+        scope: F1/10-cardinality
   - latex: '\forall .'
     meaning: for all, the universal quantifier
     concept: universal-quantifier
@@ -641,6 +647,14 @@ symbols:
   - latex: '\exists .'
     meaning: there exists, the existential quantifier
     concept: existential-quantifier
+    volume: F1
+  - latex: '. \approx .'
+    meaning: is equinumerous to, as in A \approx B when there is a bijection from A to B
+    concept: equinumerous
+    volume: F1
+  - latex: '\aleph_0'
+    meaning: aleph zero, the size of the natural numbers and of each countably infinite set
+    concept: countably-infinite
     volume: F1
   # N1 Calculus
   - latex: '\sum_{n=1}^{\infty} .'

@@ -1,0 +1,11 @@
+key: zermelo1904
+type: article
+authors: [Ernst Zermelo]
+title: Beweis, daß jede Menge wohlgeordnet werden kann
+journal: Mathematische Annalen
+volume: 59
+year: 1904
+pages: 514-516
+doi: 10.1007/BF01445300
+open: false
+note: In German. States the axiom of choice and uses it to prove that each set can be well ordered. An English translation is in van Heijenoort's source book.

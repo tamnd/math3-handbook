@@ -1,0 +1,11 @@
+key: godel1938
+type: article
+authors: [Kurt Gödel]
+title: The consistency of the axiom of choice and of the generalized continuum-hypothesis
+journal: Proceedings of the National Academy of Sciences of the United States of America
+volume: 24
+year: 1938
+pages: 556-557
+doi: 10.1073/pnas.24.12.556
+open: true
+note: Announces that the axiom of choice and the continuum hypothesis cannot be refuted from the other axioms of set theory, if these are consistent.
