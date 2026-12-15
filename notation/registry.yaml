@@ -558,6 +558,18 @@ symbols:
     volume: S22
 
   # S22 Chapter 5
+  - latex: 'z'
+    meaning: the z-score of a value
+    concept: z-score
+    volume: S22
+  - latex: 'z_p'
+    meaning: the pth percentile of the standard normal curve
+    concept: normal-percentile
+    volume: S22
+  - latex: 'x_{(i)}'
+    meaning: the value in place i of a list in order
+    concept: normal-percentile-plot
+    volume: S22
 
   # S22 Chapter 6
 

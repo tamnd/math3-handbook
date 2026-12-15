@@ -1,0 +1,5 @@
+title: "z-scores and percentiles"
+budget: 24
+concepts: [z-score, percentile-rank, percentile, normal-percentile, normal-percentile-plot]
+figures: [s22-zsc-opening, s22-zsc-scale, s22-zsc-percents, s22-zsc-backwards, s22-zsc-quartiles, s22-zsc-check, s22-zsc-qq]
+sources: [freedman2007, diez2019, tukey1977, miller2026p, miller2026q]

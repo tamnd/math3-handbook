@@ -5042,6 +5042,46 @@
   prerequisites: [normal-curve, binomial-distribution-school]
 
 # S22 Chapter 5
+- id: z-score
+  term:
+    en: z-score
+    vi: điểm z
+  forms:
+    en: [z-scores, standard score, standard scores]
+  home: S22/05-z-scores/01-zsc-scores
+  prerequisites: [mean, normal-curve]
+- id: percentile-rank
+  term:
+    en: percentile rank
+    vi: thứ hạng phần trăm
+  forms:
+    en: [percentile ranks]
+  home: S22/05-z-scores/04-zsc-percentiles
+  prerequisites: [percent]
+- id: percentile
+  term:
+    en: percentile
+    vi: phân vị phần trăm
+  forms:
+    en: [percentiles]
+  home: S22/05-z-scores/04-zsc-percentiles
+  prerequisites: [data-median, quartile]
+- id: normal-percentile
+  term:
+    en: percentile of a normal curve
+    vi: phân vị phần trăm của đường cong chuẩn
+  forms:
+    en: [percentiles of a normal curve]
+  home: S22/05-z-scores/04-zsc-percentiles
+  prerequisites: [percentile, normal-curve, standard-normal-table]
+- id: normal-percentile-plot
+  term:
+    en: normal percentile plot
+    vi: biểu đồ phân vị chuẩn
+  forms:
+    en: [normal percentile plots, normal quantile plot]
+  home: S22/05-z-scores/05-zsc-checking
+  prerequisites: [normal-percentile, scatter-plot]
 
 # S22 Chapter 6
 
