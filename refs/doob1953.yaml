@@ -1,0 +1,9 @@
+key: doob1953
+type: book
+authors: [Joseph L. Doob]
+title: Stochastic Processes
+publisher: Wiley
+year: 1953
+isbn: 978-0-471-52369-7
+open: false
+note: Builds the theory of stochastic processes and martingales on the conditional expectation given a σ-algebra. The ISBN is that of the Wiley Classics reprint of 1990.

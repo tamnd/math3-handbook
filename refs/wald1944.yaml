@@ -1,0 +1,10 @@
+key: wald1944
+type: article
+authors: [Abraham Wald]
+title: On cumulative sums of random variables
+journal: The Annals of Mathematical Statistics
+volume: 15
+pages: 283-296
+year: 1944
+doi: 10.1214/aoms/1177731235
+note: Proves that the mean of a sum of independent terms up to a stopping time is the mean number of terms times the mean of one term, the identity used in sequential analysis.

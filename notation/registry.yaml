@@ -1200,11 +1200,11 @@ symbols:
     volume: P1
   # P1 Probability, Chapter 4
   - latex: '\mathbb{E}[.]'
-    meaning: the expectation of the random variable X
+    meaning: the expectation of the random variable X; with a bar, as \mathbb{E}[Y \mid X], the conditional expectation of Y given X (Chapter 8)
     concept: expectation
     volume: P1
   - latex: '\operatorname{Var}(.)'
-    meaning: the variance of the random variable X
+    meaning: the variance of the random variable X; with a bar, as \operatorname{Var}(Y \mid X), the conditional variance of Y given X (Chapter 8)
     concept: variance
     volume: P1
   - latex: '\sigma'
@@ -1445,3 +1445,12 @@ symbols:
     meaning: the triple integral of f over a set D of space, as \iiint_D f \, dV
     concept: multiple-integral
     volume: N2
+  # P1 Probability, Chapter 8
+  - latex: 'p_{Y \mid X}(.)'
+    meaning: the conditional probability mass function of Y given X = x
+    concept: conditional-probability-mass-function
+    volume: P1
+  - latex: 'f_{Y \mid X}(.)'
+    meaning: the conditional density of Y given X = x
+    concept: conditional-density
+    volume: P1

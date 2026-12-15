@@ -1,0 +1,5 @@
+title: Conditional distributions and conditional expectation
+budget: 30
+concepts: [conditional-probability-mass-function, conditional-density, conditional-expectation, conditional-variance]
+figures: [p1-tower, p1-conditional-table, p1-conditional-slice, p1-regression-curve, p1-total-variance, p1-projection, p1-bivariate-normal-regression, p1-conditioning-paradox, p1-random-sum]
+sources: [kolmogorov1933, borel1909elements, feller1968, grimmett2020, billingsley1995, blitzstein2019, grinstead1997, galton1886, wald1944, doob1953]
