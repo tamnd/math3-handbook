@@ -1758,14 +1758,14 @@
     vi: đơn thức
   forms:
     en: [monomials]
-  home: S15/03-polynomials/01-poly-monomials
+  home: S15/03-polynomial-arithmetic/01-poly-monomials
   prerequisites: [power]
   mathlib: Polynomial.monomial
 - id: degree-of-monomial
   term:
     en: degree of a monomial
     vi: bậc của đơn thức
-  home: S15/03-polynomials/01-poly-monomials
+  home: S15/03-polynomial-arithmetic/01-poly-monomials
   prerequisites: [monomial]
 - id: polynomial
   term:
@@ -1773,7 +1773,7 @@
     vi: đa thức
   forms:
     en: [polynomials]
-  home: S15/03-polynomials/02-poly-polynomials
+  home: S15/03-polynomial-arithmetic/02-poly-polynomials
   prerequisites: [monomial]
   mathlib: Polynomial
 - id: polynomial-degree
@@ -1782,7 +1782,7 @@
     vi: bậc của đa thức
   forms:
     en: [degree of the polynomial]
-  home: S15/03-polynomials/02-poly-polynomials
+  home: S15/03-polynomial-arithmetic/02-poly-polynomials
   prerequisites: [polynomial, degree-of-monomial]
   mathlib: Polynomial.natDegree
 - id: leading-coefficient
@@ -1791,14 +1791,14 @@
     vi: hệ số cao nhất
   forms:
     en: [leading coefficients]
-  home: S15/03-polynomials/02-poly-polynomials
+  home: S15/03-polynomial-arithmetic/02-poly-polynomials
   prerequisites: [polynomial-degree]
   mathlib: Polynomial.leadingCoeff
 - id: standard-form-polynomial
   term:
     en: standard form
     vi: dạng chuẩn
-  home: S15/03-polynomials/02-poly-polynomials
+  home: S15/03-polynomial-arithmetic/02-poly-polynomials
   prerequisites: [polynomial]
 - id: quadratic-polynomial
   term:
@@ -1806,7 +1806,7 @@
     vi: đa thức bậc hai
   forms:
     en: [quadratic polynomials, quadratic]
-  home: S15/03-polynomials/02-poly-polynomials
+  home: S15/03-polynomial-arithmetic/02-poly-polynomials
   prerequisites: [polynomial-degree]
 - id: special-product
   term:

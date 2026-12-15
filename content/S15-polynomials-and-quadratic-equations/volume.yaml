@@ -9,7 +9,7 @@ lean_lib: S15
 chapters:
   - 01-exponents
   - 02-square-roots
-  - 03-polynomials
+  - 03-polynomial-arithmetic
   - 04-special-products
   - 05-factoring
   - 06-zero-product
