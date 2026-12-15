@@ -1,0 +1,5 @@
+title: The Baire category theorem and nowhere differentiable functions
+budget: 26
+concepts: [nowhere-dense-set, meagre-set, residual-set, g-delta-set, f-sigma-set, baire-space, baire-class-one, weierstrass-function]
+figures: [n3-baire-opening, n3-baire-cantor-nowhere-dense, n3-baire-nested-balls, n3-baire-thomae, n3-baire-takagi-slopes, n3-baire-sawtooth, n3-baire-difference-quotients, n3-baire-class-one]
+sources: [duboisreymond1875, baire1899, takagi1903, hardy1916, osgood1897, banachsteinhaus1927, banach1931, mazurkiewicz1931, oxtoby1980, kechris1995, allaart2012, oconnor2013v, rudin1976, pugh2015, tao2016b, searcoid2006, mathlib2026]

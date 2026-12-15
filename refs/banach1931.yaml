@@ -1,0 +1,11 @@
+key: banach1931
+type: article
+authors: [Stefan Banach]
+title: "Über die Baire'sche Kategorie gewisser Funktionenmengen"
+journal: Studia Mathematica
+volume: 3
+year: 1931
+pages: 174-179
+doi: 10.4064/sm-3-1-174-179
+open: true
+note: In German. Proves with the Baire category theorem that the continuous functions on an interval with a finite derivative, or a finite one-sided derivative, at some point form a meagre set in the space of continuous functions.

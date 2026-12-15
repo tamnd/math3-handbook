@@ -2858,3 +2858,80 @@
     vi: [các tập hút]
   home: N3/08-contractions/06-cmap-fractals
   prerequisites: [iterated-function-system]
+- id: nowhere-dense-set
+  term:
+    en: nowhere dense set
+    vi: tập không đâu trù mật
+  forms:
+    en: [nowhere dense sets, nowhere dense]
+    vi: [không đâu trù mật]
+  home: N3/09-baire/01-baire-meagre
+  prerequisites: [metric-closure, metric-interior]
+  mathlib: IsNowhereDense
+- id: meagre-set
+  term:
+    en: meagre set
+    vi: tập gầy
+  forms:
+    en: [meagre sets, meagre, set of first category, first category]
+    vi: [gầy, tập thuộc phạm trù thứ nhất]
+  home: N3/09-baire/01-baire-meagre
+  prerequisites: [nowhere-dense-set]
+  mathlib: IsMeagre
+- id: residual-set
+  term:
+    en: residual set
+    vi: tập phần dư
+  forms:
+    en: [residual sets, comeagre set, comeagre]
+    vi: [tập đối gầy]
+  home: N3/09-baire/01-baire-meagre
+  prerequisites: [meagre-set]
+  mathlib: residual
+- id: g-delta-set
+  term:
+    en: G-delta set
+    vi: tập G-delta
+  forms:
+    en: [G-delta sets]
+    vi: [các tập G-delta]
+  home: N3/09-baire/01-baire-meagre
+  prerequisites: [metric-open-set]
+  mathlib: IsGδ
+- id: f-sigma-set
+  term:
+    en: F-sigma set
+    vi: tập F-sigma
+  forms:
+    en: [F-sigma sets]
+    vi: [các tập F-sigma]
+  home: N3/09-baire/01-baire-meagre
+  prerequisites: [metric-closed-set]
+- id: baire-space
+  term:
+    en: Baire space
+    vi: không gian Baire
+  forms:
+    en: [Baire spaces]
+    vi: [các không gian Baire]
+  home: N3/09-baire/02-baire-theorem
+  prerequisites: [dense-subset, metric-open-set]
+  mathlib: BaireSpace
+- id: baire-class-one
+  term:
+    en: Baire class one
+    vi: lớp Baire một
+  forms:
+    en: [function of Baire class one, functions of Baire class one, Baire one function]
+    vi: [hàm lớp Baire một]
+  home: N3/09-baire/05-baire-class-one
+  prerequisites: [pointwise-convergence, continuous-map]
+- id: weierstrass-function
+  term:
+    en: Weierstrass function
+    vi: hàm Weierstrass
+  forms:
+    en: [Weierstrass's function, Weierstrass functions]
+    vi: [các hàm Weierstrass]
+  home: N3/09-baire/04-baire-nowhere
+  prerequisites: [uniform-convergence, differentiable]

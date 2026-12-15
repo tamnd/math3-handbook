@@ -1,0 +1,11 @@
+key: mazurkiewicz1931
+type: article
+authors: [Stefan Mazurkiewicz]
+title: "Sur les fonctions non dérivables"
+journal: Studia Mathematica
+volume: 3
+year: 1931
+pages: 92-94
+doi: 10.4064/sm-3-1-92-94
+open: true
+note: In French. Shows in the same volume as Banach that the continuous functions with no finite derivative at any point form a residual set in the space of continuous functions on an interval.

@@ -1,0 +1,11 @@
+key: banachsteinhaus1927
+type: article
+authors: [Stefan Banach, Hugo Steinhaus]
+title: "Sur le principe de la condensation de singularités"
+journal: Fundamenta Mathematicae
+volume: 9
+year: 1927
+pages: 50-61
+doi: 10.4064/fm-9-1-50-61
+open: true
+note: In French. Proves that a family of bounded linear maps on a complete normed space that is bounded at each point is bounded in norm, and uses it to find continuous functions whose Fourier series diverge.

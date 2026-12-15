@@ -1,0 +1,11 @@
+key: takagi1903
+type: article
+authors: [Teiji Takagi]
+title: "A simple example of the continuous function without derivative"
+journal: Proceedings of the Physico-Mathematical Society of Japan, Series II
+volume: 1
+year: 1903
+pages: 176-177
+doi: 10.1007/978-4-431-54995-6_3
+open: false
+note: Defines the function made of sawtooth waves of halving height and doubling frequency and shows that it has no derivative at any point. The doi is the reprint in the Collected Papers of Takagi (Springer Japan), pages 5-6.

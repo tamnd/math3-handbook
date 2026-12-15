@@ -1,0 +1,13 @@
+key: oxtoby1980
+type: book
+authors: [John C. Oxtoby]
+title: "Measure and Category"
+edition: 2
+publisher: Springer
+series: Graduate Texts in Mathematics
+volume: 2
+year: 1980
+isbn: 978-1-4684-9339-9
+doi: 10.1007/978-1-4684-9339-9
+open: false
+note: A short book that compares the small sets of measure theory with the meagre sets of the Baire category theorem, with the nowhere differentiable functions and the Banach-Mazur game.
