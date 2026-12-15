@@ -36,7 +36,7 @@ Each chapter has the same parts.
 
 ## Proofs
 
-Each statement in this book comes with a proof. Most proofs are short computations where each line has a reason: a law of arithmetic, a definition, or a statement that we proved earlier. A proof about a graph is a proof about numbers. For example, "the graph of $y = f(x - 2)$ is the graph of $y = f(x)$ moved 2 to the right" is a statement about the points $(x, y)$ of two sets, and Chapter 2 proves it with the coordinates of these points. A picture helps you to find the idea of a proof, but the proof itself is in the coordinates.
+Each statement in this book comes with a proof. Most proofs are short computations where each line has a reason: a law of arithmetic, a definition, or a statement that we proved earlier. A proof about a graph is a proof about numbers. For example, "the graph of $y = f(x - 2)$ is the graph of $y = f(x)$ moved 2 to the right" is a statement about the points $(x, y)$ of two sets. Chapter 2 proves it with the coordinates of these points. A picture helps you to find the idea of a proof, but the proof itself is in the coordinates.
 
 When you solve an exercise, write your reasons too. An answer with its reasons tells the reader why it is right.
 
