@@ -1,0 +1,5 @@
+title: "Rice on a chessboard: doubling"
+budget: 20
+concepts: [growth-factor, initial-value, exponential-growth, decay-factor, exponential-decay]
+figures: [s18-dbl-opening, s18-dbl-sum, s18-dbl-fold, s18-dbl-bacteria, s18-dbl-ratios, s18-dbl-percents, s18-dbl-halving, s18-dbl-medicine, s18-dbl-race, s18-dbl-bernoulli, s18-dbl-timeline, s18-dbl-mirror, s18-dbl-steps, s18-dbl-biruni]
+sources: [biruni1879, sigler2002, lucas1893, bernoulli1713, simmons1981, axler2012, wu2020c]
