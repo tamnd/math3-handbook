@@ -1,0 +1,8 @@
+# The labels of figs/F2/f2-pnd-opening.py in Vietnamese.
+'$1.\ \text{Assume } p \to q.$': '$1.\ \text{Giả sử } p \to q.$'
+'$2.\ \text{Assume } \neg q.$': '$2.\ \text{Giả sử } \neg q.$'
+'$3.\ \text{Suppose } p. \text{ Then } q \text{ by modus ponens.}$': '$3.\ \text{Giả sử } p. \text{ Khi đó } q \text{ theo modus ponens.}$'
+'$4.\ \text{This contradicts } \neg q.$': '$4.\ \text{Điều này mâu thuẫn với } \neg q.$'
+'$5.\ \text{So } p \text{ is false: } \neg p.$': '$5.\ \text{Vậy } p \text{ sai: } \neg p.$'
+'$6.\ \text{We showed } \neg q \to \neg p.$': '$6.\ \text{Ta đã chỉ ra } \neg q \to \neg p.$'
+'$7.\ \text{Hence } (p \to q) \to (\neg q \to \neg p).$': '$7.\ \text{Do đó } (p \to q) \to (\neg q \to \neg p).$'
