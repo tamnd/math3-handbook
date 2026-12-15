@@ -1,0 +1,10 @@
+key: beukers1993
+type: article
+authors: [Frits Beukers, Eugenio Calabi, Johan A. C. Kolk]
+title: Sums of generalized harmonic series and volumes
+journal: Nieuw Archief voor Wiskunde, 4e serie
+volume: 11
+year: 1993
+pages: 217-224
+open: false
+note: Computes the sum of the reciprocal squares, and more generally the values of the zeta function at even numbers, as volumes of polytopes, with a change of variables by sines and cosines.

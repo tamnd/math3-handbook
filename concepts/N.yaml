@@ -1581,3 +1581,68 @@
     en: [div]
   home: N2/13-green/06-green-flux
   prerequisites: [partial-derivative]
+# N2 Multivariable Calculus, Chapter 10
+- id: box
+  term:
+    en: box
+  forms:
+    en: [boxes, closed box]
+  home: N2/10-multiple-integrals/01-mult-boxes
+  prerequisites: [interval, cartesian-product]
+- id: box-partition
+  term:
+    en: partition of a box
+  forms:
+    en: [partition of the box, partitions of a box]
+  home: N2/10-multiple-integrals/01-mult-boxes
+  prerequisites: [box, interval-partition]
+- id: multiple-integral
+  term:
+    en: multiple integral
+  forms:
+    en: [multiple integrals, double integral, double integrals, triple integral, triple integrals]
+  home: N2/10-multiple-integrals/01-mult-boxes
+  prerequisites: [box-partition, lower-sum, upper-sum, riemann-integral]
+- id: content-zero
+  term:
+    en: content zero
+  forms:
+    en: [set of content zero, sets of content zero]
+  home: N2/10-multiple-integrals/03-mult-content
+  prerequisites: [box, subset]
+- id: jordan-measurable
+  term:
+    en: Jordan measurable
+  forms:
+    en: [Jordan measurable set, Jordan measurable sets]
+  home: N2/10-multiple-integrals/03-mult-content
+  prerequisites: [content-zero, boundary]
+- id: iterated-integral
+  term:
+    en: iterated integral
+  forms:
+    en: [iterated integrals]
+  home: N2/10-multiple-integrals/04-mult-fubini
+  prerequisites: [multiple-integral, riemann-integral]
+  mathlib: MeasureTheory.integral_prod
+- id: centre-of-mass
+  term:
+    en: centre of mass
+  forms:
+    en: [centres of mass, centroid, centroids]
+  home: N2/10-multiple-integrals/06-mult-mass
+  prerequisites: [multiple-integral, jordan-measurable]
+- id: moment-of-inertia
+  term:
+    en: moment of inertia
+  forms:
+    en: [moments of inertia]
+  home: N2/10-multiple-integrals/06-mult-mass
+  prerequisites: [multiple-integral, euclidean-distance]
+- id: cubature-rule
+  term:
+    en: cubature rule
+  forms:
+    en: [cubature rules, cubature]
+  home: N2/10-multiple-integrals/07-mult-cubature
+  prerequisites: [multiple-integral, riemann-sum, simpson-rule]
