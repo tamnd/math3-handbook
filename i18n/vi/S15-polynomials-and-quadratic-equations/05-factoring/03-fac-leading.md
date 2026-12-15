@@ -61,7 +61,7 @@ $$ a\left(ax^2 + bx + c\right) = (ax + m)(ax + n). $$
 :::
 
 ::: proof
-| Bước | Lí do |
+| Bước | Lý do |
 |---|---|
 | $a\left(ax^2 + bx + c\right) = a^2x^2 + abx + ac$ | tính chất phân phối |
 | $= a^2x^2 + (m + n)ax + mn$ | $b = m + n$ và $ac = mn$ |

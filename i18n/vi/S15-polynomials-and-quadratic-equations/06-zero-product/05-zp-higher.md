@@ -60,7 +60,7 @@ Trước hết ta tìm các nghiệm. Vì $a \ne 0$, nên @cor:zp-three-factors 
 
 Sau đó ta khai triển tích:
 
-| Bước | Lí do |
+| Bước | Lý do |
 |---|---|
 | $(x - r)(x - s) = x^2 - sx - rx + rs$ | tính chất phân phối, bốn tích |
 | $= x^2 - (r + s)x + rs$ | thu gọn các hạng tử chứa $x$ |
@@ -85,7 +85,7 @@ Lấy $r = s = 7$: phương trình $(x - 7)^2 = 0$, hay $x^2 - 14x + 49 = 0$, c�
 
 Dạng chuẩn trong @prop:zp-given-roots cho thấy một quy luật. Khi $a = 1$, hệ số của $x$ là số đối của tổng các nghiệm, và hạng tử tự do là tích của chúng. Trong ví dụ ở trên, $-(2 + (-5)) = 3$ và $2 \cdot (-5) = -10$. Chương 11 nghiên cứu quy luật này cho mọi phương trình bậc hai (@thm:vieta-factor).
 
-Mệnh đề cũng cho thấy rằng phương trình có các nghiệm cho trước không phải là duy nhất: mỗi số $a$ khác 0 cho một phương trình. Trong @fig:zp-given-roots, các đường cong khác nhau, nhưng chúng gặp trục $x$ tại cùng hai điểm. Ở S17, cùng ý tưởng đó xây dựng các đa thức có bậc $n$ bất kì từ $n$ nghiệm cho trước, và chỉ ra rằng một đa thức như vậy có nhiều nhất $n$ nghiệm.
+Mệnh đề cũng cho thấy rằng phương trình có các nghiệm cho trước không phải là duy nhất: mỗi số $a$ khác 0 cho một phương trình. Trong @fig:zp-given-roots, các đường cong khác nhau, nhưng chúng gặp trục $x$ tại cùng hai điểm. Ở S17, cùng ý tưởng đó xây dựng các đa thức có bậc $n$ bất kỳ từ $n$ nghiệm cho trước, và chỉ ra rằng một đa thức như vậy có nhiều nhất $n$ nghiệm.
 
 ::: pitfall pit:zp-sign-of-root (Dấu trong nhân tử)
 Nghiệm $r$ cho nhân tử $x - r$, với dấu trừ. Vậy nghiệm $-5$ cho $x - (-5) = x + 5$, không phải $x - 5$. Hãy kiểm tra bằng cách thay nghiệm vào nhân tử: kết quả phải bằng 0.

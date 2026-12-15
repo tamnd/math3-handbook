@@ -56,7 +56,7 @@ dấu bằng xảy ra khi và chỉ khi $a = b$.
 :::
 
 ::: proof
-| Bước | Lí do |
+| Bước | Lý do |
 | --- | --- |
 | $a^2 + b^2 - 2ab = (a - b)^2$ | @thm:sp-square-sum |
 | $(a - b)^2 \ge 0$ | một bình phương không bao giờ âm |

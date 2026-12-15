@@ -3561,7 +3561,7 @@
 - id: scientific-notation
   term:
     en: scientific notation
-    vi: kí hiệu khoa học
+    vi: ký hiệu khoa học
   home: S15/01-exponents/04-exp-scientific
   prerequisites: [negative-exponent]
 - id: surd

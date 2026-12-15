@@ -54,7 +54,7 @@ Trong ví dụ này, cả hai nghiệm đều dương, nhưng vẫn chỉ một 
 
 ## Chuyển động
 
-Khi bạn ném một quả bóng thẳng lên trên, nó đi lên, chậm dần, dừng lại trong chốc lát ở điểm cao nhất, rồi rơi trở xuống. Các sách vật lí cho độ cao của nó bằng một đa thức bậc hai theo thời gian. Với một quả bóng rời tay với vận tốc 20 mét mỗi giây, một mô hình đơn giản cho độ cao sau $t$ giây là
+Khi bạn ném một quả bóng thẳng lên trên, nó đi lên, chậm dần, dừng lại trong chốc lát ở điểm cao nhất, rồi rơi trở xuống. Các sách vật lý cho độ cao của nó bằng một đa thức bậc hai theo thời gian. Với một quả bóng rời tay với vận tốc 20 mét mỗi giây, một mô hình đơn giản cho độ cao sau $t$ giây là
 $$ h = 20t - 5t^2 $$
 mét phía trên bàn tay. Số 5 là một nửa của 10, một giá trị làm tròn của gia tốc của một vật rơi gần bề mặt Trái Đất. Giá trị thật gần bằng 9.8 mét mỗi giây mỗi giây, và ta dùng 10 để các số được nhỏ.
 

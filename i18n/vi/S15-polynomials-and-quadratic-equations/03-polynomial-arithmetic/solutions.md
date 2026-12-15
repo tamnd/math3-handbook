@@ -25,7 +25,7 @@ reviewed_by: ""
 ::: answer chk:poly-adding
 1. Tổng là $4x^3 + x^2 - 3$. Hiệu là $4x^3 - x + 2 - x^2 - x + 5 = 4x^3 - x^2 - 2x + 7$.
 2. Dấu trừ phải đổi dấu cả ba hạng tử của $2x^2 - x + 1$: $x^2 - 3x - 2x^2 + x - 1 = -x^2 - 2x - 1$.
-3. Bậc bất kì từ 0 đến 5, hoặc $p + q = 0$. Bậc là 5, trừ khi tổng các hệ số cao nhất bằng 0.
+3. Bậc bất kỳ từ 0 đến 5, hoặc $p + q = 0$. Bậc là 5, trừ khi tổng các hệ số cao nhất bằng 0.
 4. $q = (x + 4) - \left(3x^2 - x\right) = -3x^2 + 2x + 4$.
 :::
 

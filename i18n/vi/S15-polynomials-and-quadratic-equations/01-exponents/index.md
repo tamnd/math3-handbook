@@ -28,7 +28,7 @@ Sau chương này bạn có thể:
 2. tìm dấu của một lũy thừa của một số âm, và phân biệt $(-3)^2$ với $-3^2$;
 3. phát biểu và chứng minh năm quy tắc tính lũy thừa với số mũ là số tự nhiên dương;
 4. giải thích vì sao $a^0 = 1$ và $a^{-n} = \frac{1}{a^n}$ với $a \ne 0$, và dùng các quy tắc với mọi số mũ nguyên;
-5. viết các số lớn và các số nhỏ gần 0 dưới dạng kí hiệu khoa học, và nhân, chia chúng.
+5. viết các số lớn và các số nhỏ gần 0 dưới dạng ký hiệu khoa học, và nhân, chia chúng.
 
 ## Kiến thức cần có
 

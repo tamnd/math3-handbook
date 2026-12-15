@@ -40,7 +40,7 @@ $$ x^2 + bx + c = \left(x + \frac{b}{2}\right)^2 + c - \frac{b^2}{4}. $$ {#eq:cs
 :::
 
 ::: proof
-| Bước | Lí do |
+| Bước | Lý do |
 |---|---|
 | $\left(x + \frac{b}{2}\right)^2 = x^2 + 2 \cdot x \cdot \frac{b}{2} + \left(\frac{b}{2}\right)^2$ | bình phương của một tổng (@thm:sp-square-sum) |
 | $= x^2 + bx + \frac{b^2}{4}$ | $2 \cdot \frac{b}{2} = b$ và $\left(\frac{b}{2}\right)^2 = \frac{b^2}{4}$ |
@@ -103,7 +103,7 @@ Hình vuông cạnh $x$ bị cắt bỏ hai dải rộng 3. Hai dải chồng l�
 
 ## Hoàn thành bình phương với các chữ khác
 
-Chữ $x$ không có vai trò gì đặc biệt. Định lí đúng với mọi chữ, và cả khi một biểu thức đứng ở chỗ của $x$. Sau đây là hai cách dùng điều này.
+Chữ $x$ không có vai trò gì đặc biệt. Định lý đúng với mọi chữ, và cả khi một biểu thức đứng ở chỗ của $x$. Sau đây là hai cách dùng điều này.
 
 ::: example ex:cs-letters
 (a) $t^2 - 3t = \left(t - \frac{3}{2}\right)^2 - \frac{9}{4}$.

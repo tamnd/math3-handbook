@@ -21,7 +21,7 @@ Cho $c$ là một số.
 ::: proof
 Trường hợp 3. Bình phương của mọi số đều bằng 0 hay là số dương (Chương 1), nên nó không bao giờ bằng một số âm $c$.
 
-Trường hợp 1. Trước hết, cả hai số đều là nghiệm: $\left(\sqrt{c}\right)^2 = c$, và $\left(-\sqrt{c}\right)^2 = \left(\sqrt{c}\right)^2 = c$ theo quy tắc dấu cho lũy thừa bậc chẵn. Chúng khác nhau, vì $\sqrt{c} > 0$. Tiếp theo, cho $x$ là một nghiệm bất kì. Khi đó $|x| \ge 0$ và $|x|^2 = x^2 = c$. Theo @lem:surd-unique, $|x| = \sqrt{c}$. Vậy $x = \sqrt{c}$ hay $x = -\sqrt{c}$, và không có nghiệm nào khác.
+Trường hợp 1. Trước hết, cả hai số đều là nghiệm: $\left(\sqrt{c}\right)^2 = c$, và $\left(-\sqrt{c}\right)^2 = \left(\sqrt{c}\right)^2 = c$ theo quy tắc dấu cho lũy thừa bậc chẵn. Chúng khác nhau, vì $\sqrt{c} > 0$. Tiếp theo, cho $x$ là một nghiệm bất kỳ. Khi đó $|x| \ge 0$ và $|x|^2 = x^2 = c$. Theo @lem:surd-unique, $|x| = \sqrt{c}$. Vậy $x = \sqrt{c}$ hay $x = -\sqrt{c}$, và không có nghiệm nào khác.
 
 Trường hợp 2. Số 0 là một nghiệm. Nếu $x^2 = 0$ thì $|x|^2 = 0$, nên $|x| = \sqrt{0} = 0$ theo @lem:surd-unique, và $x = 0$.
 :::
@@ -91,7 +91,7 @@ Thoạt nhìn, một số phương trình không có dạng $(x - h)^2 = c$. Ph�
 Các phương trình $x^2 = c$ xuất hiện trong hình học, ở đó nghiệm âm bị loại.
 
 ::: example ex:surd-diagonal
-Một hình vuông có đường chéo dài 10 cm. Cạnh của nó dài bao nhiêu? Gọi cạnh là $s$ cm với $s > 0$. Theo định lí Pythagoras, $s^2 + s^2 = 10^2$, nên $2s^2 = 100$ và $s^2 = 50$. Do đó $s = \sqrt{50} = 5\sqrt{2} \approx 7.07$ cm. Nghiệm $-5\sqrt{2}$ của phương trình không phải là một độ dài.
+Một hình vuông có đường chéo dài 10 cm. Cạnh của nó dài bao nhiêu? Gọi cạnh là $s$ cm với $s > 0$. Theo định lý Pythagoras, $s^2 + s^2 = 10^2$, nên $2s^2 = 100$ và $s^2 = 50$. Do đó $s = \sqrt{50} = 5\sqrt{2} \approx 7.07$ cm. Nghiệm $-5\sqrt{2}$ của phương trình không phải là một độ dài.
 :::
 
 ::: example ex:surd-triangle-height

@@ -33,7 +33,7 @@ Cho $A$, $B$ và $C$ là các số thực. Khi đó $AC = BC$ khi và chỉ khi 
 ::: proof
 Ta viết phương trình dưới một dạng khác và dùng tính chất tích bằng không.
 
-| Bước | Lí do |
+| Bước | Lý do |
 |---|---|
 | $AC = BC$ đúng khi và chỉ khi $AC - BC = 0$ | trừ $BC$ ở hai vế, hoặc cộng nó trở lại |
 | $AC - BC = (A - B)C$ | tính chất phân phối |
@@ -88,7 +88,7 @@ Cho $A$ và $B$ là các số thực. Khi đó $A^2 = B^2$ khi và chỉ khi $A 
 :::
 
 ::: proof
-| Bước | Lí do |
+| Bước | Lý do |
 |---|---|
 | $A^2 = B^2$ đúng khi và chỉ khi $A^2 - B^2 = 0$ | trừ $B^2$ ở hai vế, hoặc cộng nó trở lại |
 | $A^2 - B^2 = (A - B)(A + B)$ | hiệu hai bình phương (Chương 4) |

@@ -20,7 +20,7 @@ Ngày nay, sự khó khăn của việc phân tích thành thừa số lại có
 
 Chương 6 dùng dạng tích để giải phương trình: $(x + 2)(x + 3) = 0$ khi và chỉ khi $x = -2$ hoặc $x = -3$. Với các tam thức không phân tích được với các số nguyên, Chương 7 hoàn thành bình phương, và Chương 8 đưa ra công thức cho các nghiệm và phép thử phân tích thành nhân tử bằng biệt thức $b^2 - 4ac$.
 
-Quy tắc tổng và tích quay lại ở Chương 11 dưới dạng hệ thức Vi-ét: các nghiệm $r$ và $s$ của $x^2 + bx + c = 0$ có tổng $-b$ và tích $c$. Trong S16, các đa thức bậc cao hơn được chia cho $x - r$, và định lí về nhân tử cho biết khi nào $x - r$ là một nhân tử.
+Quy tắc tổng và tích quay lại ở Chương 11 dưới dạng hệ thức Vi-ét: các nghiệm $r$ và $s$ của $x^2 + bx + c = 0$ có tổng $-b$ và tích $c$. Trong S16, các đa thức bậc cao hơn được chia cho $x - r$, và định lý về nhân tử cho biết khi nào $x - r$ là một nhân tử.
 
 ## Sách tham khảo
 

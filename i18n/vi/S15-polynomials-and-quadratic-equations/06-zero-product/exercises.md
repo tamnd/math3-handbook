@@ -126,5 +126,5 @@ Một tấm bảng đất sét thời Babylon cổ hỏi các cạnh của một
 
 1. Hãy giải thích cho một người bạn vì sao ta có thể tách $(x - 2)(x + 3) = 0$ thành hai phương trình, nhưng không thể tách $(x - 2)(x + 3) = 6$. Hãy dùng @fig:zp-product-six, và để bạn ấy tìm một ví dụ thứ hai.
 2. Chiếc đồng hồ của @exr:zp-clock phá vỡ tính chất tích bằng không. Hãy trao đổi xem những quy tắc số học nào khác vẫn đúng trên đồng hồ, và những quy tắc nào không đúng.
-3. Ở Mục 4, một số nghiệm trả lời được bài toán và một số thì không. Hãy lập một danh sách các lí do để loại một nghiệm, với một ví dụ cho mỗi lí do.
+3. Ở Mục 4, một số nghiệm trả lời được bài toán và một số thì không. Hãy lập một danh sách các lý do để loại một nghiệm, với một ví dụ cho mỗi lý do.
 4. Dự án nhỏ: tìm ba tình huống trong cuộc sống của bạn dẫn tới một phương trình bậc hai, ví dụ một khu vườn, một khung tranh hoặc một cú ném. Với mỗi tình huống, hãy viết phương trình, giải nó bằng cách phân tích thành nhân tử, và giải thích nghiệm nào phù hợp. Hãy chọn các số sao cho phương trình phân tích được thành nhân tử.

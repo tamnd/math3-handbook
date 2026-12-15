@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Định lí của Mục 2 bắt đầu với $x^2$. Nhiều đa thức bắt đầu với $2x^2$ hoặc $-x^2$ hoặc $\frac{1}{2}x^2$. Ta có thể hoàn thành bình phương trong $2x^2 + 12x + 5$ không?
+Định lý của Mục 2 bắt đầu với $x^2$. Nhiều đa thức bắt đầu với $2x^2$ hoặc $-x^2$ hoặc $\frac{1}{2}x^2$. Ta có thể hoàn thành bình phương trong $2x^2 + 12x + 5$ không?
 
 ## Đặt hệ số cao nhất ra ngoài
 
@@ -36,11 +36,11 @@ $$ ax^2 + bx + c = a(x - h)^2 + k. $$ {#eq:cs-general}
 :::
 
 ::: proof
-| Bước | Lí do |
+| Bước | Lý do |
 |---|---|
-| $ax^2 + bx + c = a\left(x^2 + \frac{b}{a}x\right) + c$ | luật phân phối, $a \cdot \frac{b}{a} = b$ vì $a \ne 0$ |
+| $ax^2 + bx + c = a\left(x^2 + \frac{b}{a}x\right) + c$ | tính chất phân phối, $a \cdot \frac{b}{a} = b$ vì $a \ne 0$ |
 | $= a\left[\left(x + \frac{b}{2a}\right)^2 - \frac{b^2}{4a^2}\right] + c$ | @thm:cs-complete với $\frac{b}{a}$ ở chỗ của $b$ |
-| $= a\left(x + \frac{b}{2a}\right)^2 - \frac{b^2}{4a} + c$ | luật phân phối, $a \cdot \frac{b^2}{4a^2} = \frac{b^2}{4a}$ |
+| $= a\left(x + \frac{b}{2a}\right)^2 - \frac{b^2}{4a} + c$ | tính chất phân phối, $a \cdot \frac{b^2}{4a^2} = \frac{b^2}{4a}$ |
 | $= a(x - h)^2 + k$ | $x + \frac{b}{2a} = x - h$ và $c - \frac{b^2}{4a} = k$ |
 :::
 

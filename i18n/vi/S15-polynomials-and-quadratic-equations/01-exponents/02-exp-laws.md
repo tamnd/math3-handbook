@@ -113,12 +113,12 @@ Ta tập hợp năm quy tắc lại. Với các số tự nhiên $m, n \ge 1$:
 | $\frac{a^m}{a^n} = a^{m-n}$ | thương của các lũy thừa | $a \ne 0$, $m > n$ |
 | $\left(\frac{a}{b}\right)^n = \frac{a^n}{b^n}$ | lũy thừa của một thương | $b \ne 0$ |
 
-Mỗi bước của một phép tính với lũy thừa dùng một trong các quy tắc này. Khi rút gọn, hãy viết quy tắc mà bạn dùng, ít nhất là trong vài bài tập đầu. Trong chứng minh tiếp theo, ta viết các lí do ở cột thứ hai.
+Mỗi bước của một phép tính với lũy thừa dùng một trong các quy tắc này. Khi rút gọn, hãy viết quy tắc mà bạn dùng, ít nhất là trong vài bài tập đầu. Trong chứng minh tiếp theo, ta viết các lý do ở cột thứ hai.
 
 ::: example ex:exp-two-column
 Rút gọn $\frac{\left(2x^3\right)^2 \cdot x}{4x^5}$ với $x \ne 0$.
 
-| Bước | Lí do |
+| Bước | Lý do |
 | --- | --- |
 | $\left(2x^3\right)^2 = 2^2 \left(x^3\right)^2$ | lũy thừa của một tích |
 | $= 4x^6$ | lũy thừa của một lũy thừa, $3 \cdot 2 = 6$ |

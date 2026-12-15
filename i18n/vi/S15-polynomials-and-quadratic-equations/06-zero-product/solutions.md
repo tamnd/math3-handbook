@@ -177,7 +177,7 @@ Với câu (b), gọi căn bậc hai là $m$, để $m^2 = \frac{d^2}{4} + A$. K
 
 (b) Cho $m = \sqrt{\frac{d^2}{4} + A}$ và $x = m - \frac{d}{2}$.
 
-| Bước | Lí do |
+| Bước | Lý do |
 |---|---|
 | $x + d = m + \frac{d}{2}$ | cộng $d$ vào $x = m - \frac{d}{2}$ |
 | $x(x + d) = (m - \frac{d}{2})(m + \frac{d}{2})$ | thay hai biểu thức vào |

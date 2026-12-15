@@ -25,7 +25,7 @@ Năm hằng đẳng thức của chương là các bình phương $(a \pm b)^2$,
 Sau chương này bạn có thể:
 
 1. khai triển ngay $(a + b)^2$, $(a - b)^2$ và $(a + b)(a - b)$, và chứng minh các quy tắc này bằng đại số và bằng một hình vẽ;
-2. dùng các quy tắc với các biểu thức bất kì ở vị trí của $a$ và $b$, như $3x$, $-y^2$ hoặc $\sqrt{2}$;
+2. dùng các quy tắc với các biểu thức bất kỳ ở vị trí của $a$ và $b$, như $3x$, $-y^2$ hoặc $\sqrt{2}$;
 3. khai triển $(a + b)^3$ và $(a - b)^3$, và viết $a^3 + b^3$ và $a^3 - b^3$ thành tích;
 4. tính nhẩm các tích và các bình phương của các số bằng các quy tắc;
 5. chứng minh một hằng đẳng thức, và chứng minh rằng $a^2 + b^2 \ge 2ab$, dấu bằng xảy ra khi và chỉ khi $a = b$.

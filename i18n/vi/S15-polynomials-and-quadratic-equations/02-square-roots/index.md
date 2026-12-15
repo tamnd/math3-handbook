@@ -32,4 +32,4 @@ Sau chương này bạn có thể:
 
 ## Kiến thức cần có
 
-Bạn cần các quy tắc tính lũy thừa với số mũ tự nhiên ở Chương 1, đặc biệt là $(ab)^2 = a^2 b^2$ và $\left(\frac{a}{b}\right)^2 = \frac{a^2}{b^2}$. Bạn cần căn bậc hai và giá trị tuyệt đối $|a|$ (S12, Chương 7), và sự kiện $\sqrt{2}$ không phải là một phân số (S12, Chương 8). Định lí Pythagoras (S12, Chương 9) xuất hiện trong một số ví dụ. Ta cũng dùng tính chất phân phối để khai triển một tích của hai tổng.
+Bạn cần các quy tắc tính lũy thừa với số mũ tự nhiên ở Chương 1, đặc biệt là $(ab)^2 = a^2 b^2$ và $\left(\frac{a}{b}\right)^2 = \frac{a^2}{b^2}$. Bạn cần căn bậc hai và giá trị tuyệt đối $|a|$ (S12, Chương 7), và sự kiện $\sqrt{2}$ không phải là một phân số (S12, Chương 8). Định lý Pythagoras (S12, Chương 9) xuất hiện trong một số ví dụ. Ta cũng dùng tính chất phân phối để khai triển một tích của hai tổng.

@@ -61,7 +61,7 @@ Năm ví dụ này cho thấy mọi kết quả có thể xảy ra. Có thể c�
 
 ## Vì sao các bước giữ nguyên các nghiệm
 
-Hai phương trình là *tương đương* khi chúng có cùng các nghiệm. Mỗi bước của phương pháp cho một phương trình tương đương, vì một trong hai lí do. Ta cộng cùng một số vào cả hai vế, hoặc ta nhân cả hai vế với cùng một số khác 0. Cả hai phép biến đổi đều có thể làm ngược lại: trừ lại số đó, hoặc chia lại cho số đó. Vậy một nghiệm của phương trình mới là một nghiệm của phương trình cũ, và ngược lại. Bước 4 chỉ viết vế trái dưới một dạng khác, theo @thm:cs-complete.
+Hai phương trình là *tương đương* khi chúng có cùng các nghiệm. Mỗi bước của phương pháp cho một phương trình tương đương, vì một trong hai lý do. Ta cộng cùng một số vào cả hai vế, hoặc ta nhân cả hai vế với cùng một số khác 0. Cả hai phép biến đổi đều có thể làm ngược lại: trừ lại số đó, hoặc chia lại cho số đó. Vậy một nghiệm của phương trình mới là một nghiệm của phương trình cũ, và ngược lại. Bước 4 chỉ viết vế trái dưới một dạng khác, theo @thm:cs-complete.
 
 Ta tập hợp kết quả cho phương trình tổng quát.
 
@@ -71,7 +71,7 @@ $$ \left(x + \frac{b}{2a}\right)^2 = \frac{b^2 - 4ac}{4a^2}. $$ {#eq:cs-equivale
 :::
 
 ::: proof
-| Bước | Lí do |
+| Bước | Lý do |
 |---|---|
 | $ax^2 + bx + c = 0$ | phương trình đã cho |
 | $x^2 + \frac{b}{a}x + \frac{c}{a} = 0$ | chia cả hai vế cho $a \ne 0$ |

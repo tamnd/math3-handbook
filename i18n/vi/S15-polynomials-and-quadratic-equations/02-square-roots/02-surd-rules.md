@@ -29,7 +29,7 @@ Cho $a \ge 0$ và $b \ge 0$. Khi đó $\sqrt{a} \cdot \sqrt{b} = \sqrt{ab}$.
 ::: proof
 Ta dùng cách kiểm tra trên với $x = \sqrt{a} \cdot \sqrt{b}$ và $c = ab$.
 
-| Bước | Lí do |
+| Bước | Lý do |
 | --- | --- |
 | $\sqrt{a} \ge 0$ và $\sqrt{b} \ge 0$ | ý nghĩa của căn, @rem:surd-sqrt |
 | $x = \sqrt{a}\sqrt{b} \ge 0$ | tích của hai số không âm |

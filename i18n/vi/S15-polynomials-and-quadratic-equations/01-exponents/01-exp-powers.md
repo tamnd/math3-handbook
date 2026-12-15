@@ -92,17 +92,17 @@ Tìm giá trị của mỗi biểu thức với $x = -2$.
 
 ## So sánh các lũy thừa
 
-Với cơ số lớn hơn 1, các lũy thừa tăng khi số mũ tăng: $2 < 4 < 8 < 16$. Với cơ số nằm giữa 0 và 1, chúng nhỏ đi: $\frac{1}{2} > \frac{1}{4} > \frac{1}{8}$. Lí do là $a^{n+1} = a^n \cdot a$. Nếu $a > 1$, số dương $a^n$ được nhân với một số lớn hơn 1, nên nó lớn lên. Nếu $0 < a < 1$, nó được nhân với một số nhỏ hơn 1, nên nó nhỏ đi.
+Với cơ số lớn hơn 1, các lũy thừa tăng khi số mũ tăng: $2 < 4 < 8 < 16$. Với cơ số nằm giữa 0 và 1, chúng nhỏ đi: $\frac{1}{2} > \frac{1}{4} > \frac{1}{8}$. Lý do là $a^{n+1} = a^n \cdot a$. Nếu $a > 1$, số dương $a^n$ được nhân với một số lớn hơn 1, nên nó lớn lên. Nếu $0 < a < 1$, nó được nhân với một số nhỏ hơn 1, nên nó nhỏ đi.
 
 Các lũy thừa có cùng số mũ theo thứ tự của các cơ số của chúng: nếu $0 \le x < y$ thì $x^n < y^n$ với mỗi số tự nhiên $n \ge 1$. Ta chứng minh điều này với $n = 2$ ở đây, và bạn chứng minh trường hợp tổng quát trong @exr:exp-compare-powers. Nếu $0 \le x < y$ thì $x \cdot x \le x \cdot y < y \cdot y$. Bước thứ nhất đúng vì $x \le y$ và $x \ge 0$, và bước thứ hai đúng vì $x < y$ và $y > 0$. Vậy $x^2 < y^2$.
 
 ::: example ex:exp-compare
-Số nào lớn hơn, $2^{10}$ hay $10^3$? Ta có $2^{10} = 1024$ và $10^3 = 1000$, nên $2^{10}$ lớn hơn một chút. Đây là lí do một kilobyte bộ nhớ máy tính từng là 1024 byte chứ không phải 1000: 1024 là một lũy thừa của 2 gần với 1000.
+Số nào lớn hơn, $2^{10}$ hay $10^3$? Ta có $2^{10} = 1024$ và $10^3 = 1000$, nên $2^{10}$ lớn hơn một chút. Đây là lý do một kilobyte bộ nhớ máy tính từng là 1024 byte chứ không phải 1000: 1024 là một lũy thừa của 2 gần với 1000.
 :::
 
 ::: check chk:exp-powers
 1. Tính $3^5$, $(-1)^{9}$, $\left(-\frac{1}{2}\right)^4$ và $(0.2)^3$.
 2. Tìm giá trị của $-x^2 + x^3$ với $x = -1$ và với $x = 2$.
-3. $(-5)^{6}$ là số dương hay số âm? Còn $-5^{6}$ thì sao? Hãy nêu lí do.
+3. $(-5)^{6}$ là số dương hay số âm? Còn $-5^{6}$ thì sao? Hãy nêu lý do.
 4. Số nào lớn hơn, $3^4$ hay $4^3$?
 :::

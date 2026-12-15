@@ -31,7 +31,7 @@ Tìm giá trị của mỗi biểu thức với $x = -3$ và với $x = 2$.
 :::
 
 ::: exercise exr:exp-sci-write {level=1}
-Viết dưới dạng kí hiệu khoa học.
+Viết dưới dạng ký hiệu khoa học.
 
 (a) $384\,000\,000$ m, khoảng cách từ Trái Đất đến Mặt Trăng (b) $0.000\,000\,1$ m, cỡ của một virus nhỏ (c) $5\,970\,000\,000\,000\,000\,000\,000\,000$ kg, khối lượng của Trái Đất (d) $0.0035$ (e) $12.5 \times 10^{6}$ (f) $0.4 \times 10^{-3}$
 :::
@@ -59,7 +59,7 @@ Trong @sec:exp-powers ta đã chứng minh rằng $0 \le x < y$ cho $x^2 < y^2$.
 :::
 
 ::: exercise exr:exp-sci-compute {level=2}
-Tính và viết kết quả dưới dạng kí hiệu khoa học.
+Tính và viết kết quả dưới dạng ký hiệu khoa học.
 
 (a) $\left(3 \times 10^{8}\right) \times \left(3.2 \times 10^{7}\right)$, quãng đường tính bằng mét mà ánh sáng đi được trong một năm, khoảng $3.2 \times 10^7$ s.
 
@@ -135,9 +135,9 @@ Một học sinh đề xuất một ý nghĩa khác: $2^{-1} = -2$, $2^{-2} = -4
 ::: exercise exr:exp-sand-reckoner {level=4 source=heath1921v1}
 Trong tác phẩm Người đếm cát (The Sand-Reckoner), Archimedes đã ước lượng cần bao nhiêu hạt cát để lấp đầy vũ trụ như người Hy Lạp hình dung, và ông tìm được một số nhỏ hơn $10^{63}$. Hãy làm một ước lượng hiện đại theo cùng tinh thần đó. Coi một hạt cát là một hình lập phương có cạnh 0.5 mm. Coi “vũ trụ” là một hình lập phương có cạnh $3 \times 10^{13}$ m, lớn hơn quỹ đạo của Sao Hải Vương một chút.
 
-(a) Cần bao nhiêu hạt cát để lấp đầy một hình lập phương cạnh 1 m? Hãy viết đáp số dưới dạng kí hiệu khoa học.
+(a) Cần bao nhiêu hạt cát để lấp đầy một hình lập phương cạnh 1 m? Hãy viết đáp số dưới dạng ký hiệu khoa học.
 
-(b) Cần bao nhiêu hạt cát để lấp đầy “vũ trụ”? Hãy viết đáp số dưới dạng kí hiệu khoa học, và so sánh nó với $10^{63}$.
+(b) Cần bao nhiêu hạt cát để lấp đầy “vũ trụ”? Hãy viết đáp số dưới dạng ký hiệu khoa học, và so sánh nó với $10^{63}$.
 
 (c) Archimedes đã phát biểu bằng lời quy tắc $10^m \cdot 10^n = 10^{m+n}$ cho các số tự nhiên. Hãy viết quy tắc đó như ông có thể đã nói, với “số chữ số 0”.
 :::
@@ -147,4 +147,4 @@ Trong tác phẩm Người đếm cát (The Sand-Reckoner), Archimedes đã ư�
 1. Một người bạn nói: “$2^0 = 1$ là một quy tắc do ai đó đặt ra, nên nó cũng có thể bằng 0.” Hãy giải thích cho bạn ấy, bằng lời của chính bạn, vì sao mọi cách chọn khác đều làm hỏng quy tắc tích. Hãy dùng tờ giấy được gấp của @fig:exp-opening.
 2. Quy tắc tính lũy thừa nào bạn thấy dễ nhớ nhất, và quy tắc nào bạn hay nhầm? Hãy tìm một hình vẽ hay một ví dụ ngắn bằng số giúp bạn nhớ từng quy tắc trong năm quy tắc.
 3. Vì sao không có quy tắc tính lũy thừa nào nói về tổng, như $a^m + a^n$? Hãy tìm một ví dụ mà $a^m + a^n$ là một lũy thừa của $a$, và một ví dụ mà nó không phải.
-4. Dự án: hãy thu thập mười độ dài, khối lượng hay thời gian trong khoa học, từ cỡ của một nguyên tử đến tuổi của Trái Đất. Hãy viết mỗi số dưới dạng kí hiệu khoa học, và vẽ chúng trên một thang đo như @fig:exp-scale.
+4. Dự án: hãy thu thập mười độ dài, khối lượng hay thời gian trong khoa học, từ cỡ của một nguyên tử đến tuổi của Trái Đất. Hãy viết mỗi số dưới dạng ký hiệu khoa học, và vẽ chúng trên một thang đo như @fig:exp-scale.

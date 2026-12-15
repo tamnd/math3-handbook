@@ -81,7 +81,7 @@ Một **đa thức bậc hai** theo $x$ là một đa thức bậc 2. Ở dạng
 $$ ax^2 + bx + c, \qquad a \ne 0. $$
 :::
 
-Vậy $x^2$, $2x^2 - 3x + 1$, $-x^2 + 4$ và $\frac{1}{2}x^2 + x$ là các đa thức bậc hai. Đa thức $0x^2 + 3x + 1 = 3x + 1$ không phải là đa thức bậc hai: nó là đa thức bậc nhất. Đây là lí do điều kiện $a \ne 0$ có trong định nghĩa. Từ tiếng Anh “quadratic” bắt nguồn từ từ Latin quadratus, nghĩa là “hình vuông”, vì $x^2$ là diện tích của một hình vuông cạnh $x$.
+Vậy $x^2$, $2x^2 - 3x + 1$, $-x^2 + 4$ và $\frac{1}{2}x^2 + x$ là các đa thức bậc hai. Đa thức $0x^2 + 3x + 1 = 3x + 1$ không phải là đa thức bậc hai: nó là đa thức bậc nhất. Đây là lý do điều kiện $a \ne 0$ có trong định nghĩa. Từ tiếng Anh “quadratic” bắt nguồn từ từ Latin quadratus, nghĩa là “hình vuông”, vì $x^2$ là diện tích của một hình vuông cạnh $x$.
 
 ::: example ex:poly-names
 | Đa thức | Dạng chuẩn | Bậc | Hệ số cao nhất | Hạng tử tự do | Tên gọi |
@@ -91,7 +91,7 @@ Vậy $x^2$, $2x^2 - 3x + 1$, $-x^2 + 4$ và $\frac{1}{2}x^2 + x$ là các đa t
 | $3 - x^2 + x^3$ | $x^3 - x^2 + 3$ | 3 | 1 | 3 | bậc ba |
 | $\frac{1}{2}$ | $\frac{1}{2}$ | 0 | $\frac{1}{2}$ | $\frac{1}{2}$ | hằng số |
 
-Với $x(x + 3)$ ta đã dùng tính chất phân phối để có dạng chuẩn. Mục 4 cho thấy cách nhân hai đa thức bất kì.
+Với $x(x + 3)$ ta đã dùng tính chất phân phối để có dạng chuẩn. Mục 4 cho thấy cách nhân hai đa thức bất kỳ.
 :::
 
 ## Giá trị của một đa thức

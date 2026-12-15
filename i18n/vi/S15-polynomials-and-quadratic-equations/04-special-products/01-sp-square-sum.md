@@ -9,7 +9,7 @@ reviewed_by: ""
 Trong Chương 3, ta đã nhân các [[polynomial|đa thức]] bằng một bảng. Một số tích xuất hiện thường xuyên đến mức ta muốn có ngay kết quả của chúng, không cần bảng. Tích đầu tiên trong số đó là bình phương của một tổng, $(a + b)^2 = (a + b)(a + b)$.
 
 ::: definition def:sp-special-product (Hằng đẳng thức đáng nhớ)
-Một **hằng đẳng thức đáng nhớ** là một hằng đẳng thức cho phép khai triển của một tích có dạng cố định, với mọi giá trị của các chữ trong đó. Ta học thuộc nó, và ta dùng nó với các số hoặc biểu thức bất kì ở vị trí của các chữ.
+Một **hằng đẳng thức đáng nhớ** là một hằng đẳng thức cho phép khai triển của một tích có dạng cố định, với mọi giá trị của các chữ trong đó. Ta học thuộc nó, và ta dùng nó với các số hoặc biểu thức bất kỳ ở vị trí của các chữ.
 :::
 
 Một hằng đẳng thức là một đẳng thức đúng với mọi giá trị của các chữ trong đó, chẳng hạn $2(a + b) = 2a + 2b$. Đẳng thức $a + 1 = 5$ không phải là hằng đẳng thức: nó chỉ đúng với $a = 4$.
@@ -26,7 +26,7 @@ Công thức thứ nhất là **bình phương của một tổng**: bình phư�
 ::: proof
 Ta khai triển bằng tính chất phân phối, như trong Chương 3.
 
-| Bước | Lí do |
+| Bước | Lý do |
 | --- | --- |
 | $(a + b)^2 = (a + b)(a + b)$ | định nghĩa của bình phương |
 | $= a \cdot a + a \cdot b + b \cdot a + b \cdot b$ | mỗi hạng tử nhân với mỗi hạng tử |
@@ -37,7 +37,7 @@ Với hiệu, ta thay $b$ bằng $-b$ trong công thức thứ nhất. Vì $(-b)
 $$ (a - b)^2 = \left(a + (-b)\right)^2 = a^2 + 2a(-b) + (-b)^2 = a^2 - 2ab + b^2. $$
 :::
 
-Chứng minh của công thức thứ hai cho thấy một phương pháp mà ta dùng lặp đi lặp lại. Một công thức với các chữ đúng với mọi số, nên ta có thể đặt một số bất kì, hoặc một biểu thức bất kì, vào vị trí của một chữ.
+Chứng minh của công thức thứ hai cho thấy một phương pháp mà ta dùng lặp đi lặp lại. Một công thức với các chữ đúng với mọi số, nên ta có thể đặt một số bất kỳ, hoặc một biểu thức bất kỳ, vào vị trí của một chữ.
 
 @fig:sp-square-sum minh họa công thức thứ nhất với $a$ và $b$ dương. Một hình vuông cạnh $a + b$ được chia thành một hình vuông $a^2$, một hình vuông $b^2$ và hai hình chữ nhật $ab$.
 

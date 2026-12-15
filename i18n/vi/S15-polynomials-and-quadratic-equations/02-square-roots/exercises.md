@@ -13,7 +13,7 @@ Tính, hay nói rằng biểu thức không có nghĩa.
 :::
 
 ::: exercise exr:surd-which {level=1}
-Số nào trong các số sau là căn thức? Hãy nêu lí do cho mỗi số.
+Số nào trong các số sau là căn thức? Hãy nêu lý do cho mỗi số.
 
 (a) $\sqrt{20}$ (b) $\sqrt{400}$ (c) $\sqrt{\dfrac{1}{9}}$ (d) $\sqrt{\dfrac{2}{9}}$ (e) $\sqrt{2.25}$ (f) $\sqrt{0.9}$
 :::
@@ -67,7 +67,7 @@ Giải.
 :::
 
 ::: exercise exr:surd-compare-ex {level=2}
-Sắp xếp mỗi cặp theo thứ tự, kèm theo lí do. Đừng dùng máy tính.
+Sắp xếp mỗi cặp theo thứ tự, kèm theo lý do. Đừng dùng máy tính.
 
 (a) $4\sqrt{3}$ và $3\sqrt{5}$ (b) $\sqrt{2} + \sqrt{7}$ và $\sqrt{3} + \sqrt{6}$ (c) $\sqrt{26} - 5$ và $\dfrac{1}{10}$
 :::
@@ -148,5 +148,5 @@ Bài tập này nói về đường xoắn ốc Theodorus (@fig:surd-spiral).
 
 1. Một người bạn nói: “$\sqrt{9}$ bằng $\pm 3$, vì $(-3)^2 = 9$ cũng đúng.” Hãy giải thích cho bạn ấy, bằng lời của chính bạn, sự khác nhau giữa số $\sqrt{9}$ và các nghiệm của $x^2 = 9$.
 2. Quy tắc $\sqrt{ab} = \sqrt{a}\sqrt{b}$ là đúng, còn quy tắc $\sqrt{a + b} = \sqrt{a} + \sqrt{b}$ là sai. Những quy tắc nào khác của đại số đúng với tích nhưng không đúng với tổng? Hãy xem lại Chương 1.
-3. Vì sao sách vẫn yêu cầu trục căn thức ở mẫu, khi đã có máy tính? Hãy tìm một lí do vẫn còn đúng, chẳng hạn khi so sánh $\frac{1}{\sqrt{2}}$ với $\frac{\sqrt{2}}{2}$, hay khi cộng $\frac{1}{\sqrt{3}} + \frac{\sqrt{3}}{3}$.
+3. Vì sao sách vẫn yêu cầu trục căn thức ở mẫu, khi đã có máy tính? Hãy tìm một lý do vẫn còn đúng, chẳng hạn khi so sánh $\frac{1}{\sqrt{2}}$ với $\frac{\sqrt{2}}{2}$, hay khi cộng $\frac{1}{\sqrt{3}} + \frac{\sqrt{3}}{3}$.
 4. Dự án: hãy tìm độ dài của mọi đoạn thẳng nối hai điểm của một lưới 5 nhân 5 điểm. Độ dài nào là số tự nhiên, và độ dài nào là căn thức? Hãy viết mỗi căn thức dưới dạng tối giản, và nhóm các căn thức đồng dạng lại.

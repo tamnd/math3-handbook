@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-1. Một hằng đẳng thức đáng nhớ là một tích các đa thức có dạng đặc biệt, với một quy tắc ngắn cho phép khai triển của nó. Mỗi quy tắc đúng với mọi số, nên một biểu thức bất kì có thể thay cho $a$ hoặc $b$.
+1. Một hằng đẳng thức đáng nhớ là một tích các đa thức có dạng đặc biệt, với một quy tắc ngắn cho phép khai triển của nó. Mỗi quy tắc đúng với mọi số, nên một biểu thức bất kỳ có thể thay cho $a$ hoặc $b$.
 2. Bình phương của một tổng là $(a + b)^2 = a^2 + 2ab + b^2$, và bình phương của một hiệu là $(a - b)^2 = a^2 - 2ab + b^2$. Hạng tử ở giữa $2ab$ không bao giờ bị thiếu: nói chung $(a + b)^2 \ne a^2 + b^2$.
 3. Một tam thức $a^2 \pm 2ab + b^2$ là một đa thức chính phương.
 4. Hiệu hai bình phương là $(a + b)(a - b) = a^2 - b^2$. Nó biến những tích như $49 \cdot 51$ thành $50^2 - 1^2$.

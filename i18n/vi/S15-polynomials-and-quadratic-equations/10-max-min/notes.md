@@ -16,7 +16,7 @@ Pierre de Fermat, một luật sư ở Pháp, chuyển tới Bordeaux vào nửa
 
 Đỉnh của một parabol là nơi đồ thị nằm ngang trong một khoảnh khắc. Giải tích (tập N1) làm cho điều này chính xác bằng đạo hàm: tại một giá trị lớn nhất hoặc nhỏ nhất ở bên trong một đoạn, đạo hàm bằng 0. Với $ax^2 + bx + c$ đạo hàm là $2ax + b$, và nó bằng 0 tại $x = -\frac{b}{2a}$. Đây chính là đỉnh của ta.
 
-Bất đẳng thức của @prop:mm-mean là trường hợp hai số của một bất đẳng thức tổng quát giữa trung bình cộng và căn của một tích, cho một số lượng số dương bất kì. Bất đẳng thức của @exr:mm-cauchy cũng có một dạng tổng quát, cho một số lượng cặp số bất kì. Chương 12 lại dùng biệt thức: một đường thẳng và một parabol cắt nhau tại hai điểm, một điểm, hoặc không có điểm nào.
+Bất đẳng thức của @prop:mm-mean là trường hợp hai số của một bất đẳng thức tổng quát giữa trung bình cộng và căn của một tích, cho một số lượng số dương bất kỳ. Bất đẳng thức của @exr:mm-cauchy cũng có một dạng tổng quát, cho một số lượng cặp số bất kỳ. Chương 12 lại dùng biệt thức: một đường thẳng và một parabol cắt nhau tại hai điểm, một điểm, hoặc không có điểm nào.
 
 ## Sách tham khảo
 

@@ -12,9 +12,9 @@ Hoàn thành bình phương là một trong những phương pháp lâu đời n
 
 Các nhà hình học Hi Lạp viết về các hình vuông và hình chữ nhật thay cho các phương trình. Quyển II của bộ Cơ sở của Euclid, khoảng năm 300 trước Công nguyên, chứng minh các sự kiện về diện tích của các hình vuông và hình chữ nhật dựng từ các đoạn của một đoạn thẳng [@heath1921v1]. Ngày nay ta đọc một số sự kiện đó như các đẳng thức, ví dụ $(a + b)^2 = a^2 + 2ab + b^2$.
 
-Muhammad al-Khwarizmi làm việc ở Baghdad vào nửa đầu thế kỉ thứ chín. Cuốn sách của ông về al-jabr và al-muqabala đã đặt tên cho môn đại số [@oconnor1999a]. Từ al-jabr có nghĩa là “hoàn thành”, hay “khôi phục”: đó là bước chuyển một hạng tử bị trừ sang vế kia. Ông xếp các phương trình bậc 1 và bậc 2 vào sáu dạng chuẩn, ví dụ “bình phương và gốc bằng số”, chỉ với các số dương. Với mỗi dạng, ông đưa ra một quy tắc bằng lời và một chứng minh bằng hình vẽ. Bài toán $x^2 + 10x = 39$ ở phần mở đầu và hình vẽ với bốn dải của nó lấy từ cuốn sách này.
+Muhammad al-Khwarizmi làm việc ở Baghdad vào nửa đầu thế kỷ thứ chín. Cuốn sách của ông về al-jabr và al-muqabala đã đặt tên cho môn đại số [@oconnor1999a]. Từ al-jabr có nghĩa là “hoàn thành”, hay “khôi phục”: đó là bước chuyển một hạng tử bị trừ sang vế kia. Ông xếp các phương trình bậc 1 và bậc 2 vào sáu dạng chuẩn, ví dụ “bình phương và gốc bằng số”, chỉ với các số dương. Với mỗi dạng, ông đưa ra một quy tắc bằng lời và một chứng minh bằng hình vẽ. Bài toán $x^2 + 10x = 39$ ở phần mở đầu và hình vẽ với bốn dải của nó lấy từ cuốn sách này.
 
-Cách viết kí hiệu ra đời muộn hơn nhiều. Dấu căn bậc hai được in lần đầu năm 1525, Viète dùng chữ cho các số năm 1591, và Descartes viết $x$ cho ẩn và $x^3$ cho lập phương của nó năm 1637 [@cajori1928; @oconnor2000a]. Với cách viết kí hiệu này, các bước của al-Khwarizmi trở thành phép tính ngắn của Mục 4.
+Cách viết ký hiệu ra đời muộn hơn nhiều. Dấu căn bậc hai được in lần đầu năm 1525, Viète dùng chữ cho các số năm 1591, và Descartes viết $x$ cho ẩn và $x^3$ cho lập phương của nó năm 1637 [@cajori1928; @oconnor2000a]. Với cách viết ký hiệu này, các bước của al-Khwarizmi trở thành phép tính ngắn của Mục 4.
 
 ## Kiến thức này dẫn tới đâu
 

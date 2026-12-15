@@ -12,9 +12,9 @@ Những người chép sách ở Babylon trong Chương 7 đã giải các bài 
 
 Nhà thiên văn học Ấn Độ Brahmagupta viết cuốn Brahmasphutasiddhanta vào năm 628. Cuốn sách trình bày các phương pháp giải phương trình bậc hai, và đưa ra các quy tắc tính toán với số 0 và với các số âm, mà ông gọi là các khoản nợ, bên cạnh các số dương, mà ông gọi là các khoản của cải [@oconnor2000br]. Với các quy tắc này, một nghiệm có thể âm, và các bước giải dùng được cho mọi dấu.
 
-Al-Khwarizmi, vào thế kỉ thứ chín, chia các phương trình thành sáu dạng để mọi số đều dương [@oconnor1999a]. Một trong các dạng của ông là @exr:qf-khwarizmi. Một công thức duy nhất cho cả sáu dạng cần các số âm và các chữ cho các hệ số. Cả hai điều này đến châu Âu muộn hơn.
+Al-Khwarizmi, vào thế kỷ thứ chín, chia các phương trình thành sáu dạng để mọi số đều dương [@oconnor1999a]. Một trong các dạng của ông là @exr:qf-khwarizmi. Một công thức duy nhất cho cả sáu dạng cần các số âm và các chữ cho các hệ số. Cả hai điều này đến châu Âu muộn hơn.
 
-Thomas Harriot, ở Anh vào khoảng năm 1600, dùng một cách kí hiệu đơn giản hơn cho đại số. Ông chấp nhận các nghiệm âm và căn bậc hai của các số âm trong các lời giải của mình. Ông cũng thấy rằng một phương trình bậc ba có các nghiệm $a$, $b$ và $c$ là $(x - a)(x - b)(x - c) = 0$. Cuốn sách của ông, Artis analyticae praxis, ra đời năm 1631, mười năm sau khi ông mất. Những người biên tập đã bỏ đi nhiều phần trong số này; ví dụ, cuốn sách không bàn về các nghiệm âm [@oconnor2000b]. Mối liên hệ giữa nghiệm và nhân tử sẽ trở lại trong Chương 11.
+Thomas Harriot, ở Anh vào khoảng năm 1600, dùng một cách ký hiệu đơn giản hơn cho đại số. Ông chấp nhận các nghiệm âm và căn bậc hai của các số âm trong các lời giải của mình. Ông cũng thấy rằng một phương trình bậc ba có các nghiệm $a$, $b$ và $c$ là $(x - a)(x - b)(x - c) = 0$. Cuốn sách của ông, Artis analyticae praxis, ra đời năm 1631, mười năm sau khi ông mất. Những người biên tập đã bỏ đi nhiều phần trong số này; ví dụ, cuốn sách không bàn về các nghiệm âm [@oconnor2000b]. Mối liên hệ giữa nghiệm và nhân tử sẽ trở lại trong Chương 11.
 
 ## Kiến thức này dẫn tới đâu
 
@@ -22,7 +22,7 @@ Chương 9 vẽ đồ thị của $y = ax^2 + bx + c$. Các nghiệm là các đ
 
 Khi $D < 0$, không có nghiệm thực. Tập S23 thêm một số mới $i$ với $i^2 = -1$. Với số đó, $\sqrt{D}$ có nghĩa với mọi $D$, và mọi phương trình bậc hai đều có nghiệm. Khi đó công thức của chương này dùng được mà không cần thay đổi gì.
 
-Các phương trình bậc 3 và bậc 4 cũng có công thức. Người ta tìm ra chúng ở Ý vào thế kỉ mười sáu, và Cardano in chúng vào năm 1545 [@oconnor1998]. Chúng dài hơn nhiều, và cần cả căn bậc hai lẫn căn bậc ba. Với bậc 5 trở lên, không có công thức tổng quát nào kiểu này. Chứng minh của sự kiện này thuộc về một tập sau.
+Các phương trình bậc 3 và bậc 4 cũng có công thức. Người ta tìm ra chúng ở Ý vào thế kỷ mười sáu, và Cardano in chúng vào năm 1545 [@oconnor1998]. Chúng dài hơn nhiều, và cần cả căn bậc hai lẫn căn bậc ba. Với bậc 5 trở lên, không có công thức tổng quát nào kiểu này. Chứng minh của sự kiện này thuộc về một tập sau.
 
 ## Sách tham khảo
 

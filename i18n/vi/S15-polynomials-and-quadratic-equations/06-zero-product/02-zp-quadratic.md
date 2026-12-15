@@ -118,7 +118,7 @@ Bây giờ cho $t$ là một nghiệm, và giả sử $t \ne r$. Cùng phép tí
 
 Chứng minh cho nhiều hơn điều nó hứa. Đẳng thức @eq:zp-sum-of-roots nói rằng tổng của hai nghiệm khác nhau luôn bằng $-\frac{b}{a}$. Với $x^2 - x - 6 = 0$, các nghiệm 3 và $-2$ có tổng $1 = -\frac{-1}{1}$. Chương 11 nói về tổng này và về tích của các nghiệm.
 
-Vậy khi ta đã tìm được hai nghiệm khác nhau của một phương trình bậc hai, ta đã tìm được tất cả các nghiệm. Đây là lí do phần mở đầu của chương chỉ có một hình chữ nhật.
+Vậy khi ta đã tìm được hai nghiệm khác nhau của một phương trình bậc hai, ta đã tìm được tất cả các nghiệm. Đây là lý do phần mở đầu của chương chỉ có một hình chữ nhật.
 
 ::: pitfall pit:zp-half-answer (Một nửa đáp số)
 Từ $x^2 = 16$, nhiều học sinh chỉ viết $x = 4$. Nhưng $(-4)^2 = 16$ cũng đúng. Hãy phân tích thành nhân tử, như trong @ex:zp-factor-3, và bạn sẽ được cả hai nghiệm. Chương 2 đã viết hai nghiệm của $x^2 = c$ với $c > 0$ là $\pm\sqrt{c}$.

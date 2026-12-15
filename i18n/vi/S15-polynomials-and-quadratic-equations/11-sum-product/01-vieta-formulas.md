@@ -23,7 +23,7 @@ Cho $a \ne 0$, và cho phương trình $ax^2 + bx + c = 0$ có biệt thức $D 
 $$ r + s = -\frac{b}{a}, \qquad rs = \frac{c}{a}. $$
 :::
 
-Đây là **hệ thức Vi-ét**, mang tên François Viète, một luật sư người Pháp ở thế kỉ mười sáu. Với một phương trình $x^2 + px + q = 0$ có hệ số cao nhất bằng 1, các hệ thức nói rằng: tổng các nghiệm là $-p$, và tích các nghiệm là $q$.
+Đây là **hệ thức Vi-ét**, mang tên François Viète, một luật sư người Pháp ở thế kỷ mười sáu. Với một phương trình $x^2 + px + q = 0$ có hệ số cao nhất bằng 1, các hệ thức nói rằng: tổng các nghiệm là $-p$, và tích các nghiệm là $q$.
 
 ::: proof
 Đặt $d = \sqrt{D}$. Theo công thức nghiệm, $r = \frac{-b + d}{2a}$ và $s = \frac{-b - d}{2a}$. Khi đó
@@ -72,7 +72,7 @@ $$ ax^2 + bx + c = ax^2 - a(r + s)x + ars = a\big(x^2 - (r + s)x + rs\big) = a(x
 Bước cuối là phép khai triển $(x - r)(x - s) = x^2 - rx - sx + rs$.
 :::
 
-Định lí biến mọi đa thức bậc hai có $D \ge 0$ thành một tích các nhân tử bậc nhất, kể cả khi các nghiệm không phải là số nguyên.
+Định lý biến mọi đa thức bậc hai có $D \ge 0$ thành một tích các nhân tử bậc nhất, kể cả khi các nghiệm không phải là số nguyên.
 
 ::: example ex:vieta-factor
 (a) Phân tích $6x^2 - x - 15$ thành nhân tử. Ở đây $D = 1 + 360 = 361 = 19^2$, và các nghiệm là $\frac{1 \pm 19}{12}$, tức là $\frac53$ và $-\frac32$. Theo @thm:vieta-factor,

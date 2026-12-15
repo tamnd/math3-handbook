@@ -13,17 +13,17 @@ Với mọi số $a$ và $b$,
 $$ (a + b)(a - b) = a^2 - b^2. $$
 :::
 
-Vế phải là **hiệu hai bình phương**. Đọc từ trái sang phải, định lí nói rằng: tổng nhân với hiệu của cùng hai số bằng bình phương số thứ nhất trừ bình phương số thứ hai.
+Vế phải là **hiệu hai bình phương**. Đọc từ trái sang phải, định lý nói rằng: tổng nhân với hiệu của cùng hai số bằng bình phương số thứ nhất trừ bình phương số thứ hai.
 
 ::: proof
-| Bước | Lí do |
+| Bước | Lý do |
 | --- | --- |
 | $(a + b)(a - b) = a \cdot a - a \cdot b + b \cdot a - b \cdot b$ | mỗi hạng tử nhân với mỗi hạng tử |
 | $= a^2 - ab + ab - b^2$ | $b \cdot a = a \cdot b$ |
 | $= a^2 - b^2$ | $-ab + ab = 0$ |
 :::
 
-@fig:sp-diff-squares minh họa định lí với $a > b > 0$. Từ một hình vuông cạnh $a$, ta cắt đi một hình vuông nhỏ cạnh $b$. Phần còn lại là một hình chữ L có diện tích $a^2 - b^2$. Ta cắt hình chữ L thành hai hình chữ nhật và di chuyển một trong hai hình. Ghép lại, chúng tạo thành một hình chữ nhật có các cạnh $a + b$ và $a - b$.
+@fig:sp-diff-squares minh họa định lý với $a > b > 0$. Từ một hình vuông cạnh $a$, ta cắt đi một hình vuông nhỏ cạnh $b$. Phần còn lại là một hình chữ L có diện tích $a^2 - b^2$. Ta cắt hình chữ L thành hai hình chữ nhật và di chuyển một trong hai hình. Ghép lại, chúng tạo thành một hình chữ nhật có các cạnh $a + b$ và $a - b$.
 
 ::: figure fig:sp-diff-squares {fig=s15-sp-diff-squares width=1}
 (a) Một hình vuông cạnh $a$, với một hình vuông cạnh $b$ được cắt đi ở góc. Phần còn lại có diện tích $a^2 - b^2$ và được chia thành hai hình chữ nhật. (b) Hình chữ nhật phía trên, $b$ nhân $a - b$, được xoay và chuyển sang đầu bên phải của hình chữ nhật phía dưới. Ghép lại, chúng tạo thành một hình chữ nhật $a + b$ nhân $a - b$.
@@ -40,7 +40,7 @@ Vế phải là **hiệu hai bình phương**. Đọc từ trái sang phải, đ
 
 (d) $\left(\sqrt{5} + \sqrt{3}\right)\left(\sqrt{5} - \sqrt{3}\right) = 5 - 3 = 2$. Đây là tích của một cặp [[conjugate-surd|biểu thức liên hợp]] ở Chương 2.
 
-(e) $(x + 1)(x - 1)\left(x^2 + 1\right) = \left(x^2 - 1\right)\left(x^2 + 1\right) = x^4 - 1$. Ta dùng định lí hai lần.
+(e) $(x + 1)(x - 1)\left(x^2 + 1\right) = \left(x^2 - 1\right)\left(x^2 + 1\right) = x^4 - 1$. Ta dùng định lý hai lần.
 :::
 
 Đôi khi trước hết ta phải tìm ra tổng và hiệu. Trong $(x + y + 2)(x + y - 2)$, tổng là $(x + y) + 2$ và hiệu là $(x + y) - 2$. Vậy tích là $(x + y)^2 - 4 = x^2 + 2xy + y^2 - 4$.
@@ -51,7 +51,7 @@ Bình phương bị trừ đi là bình phương của hạng tử mang hai dấ
 
 ## Tính nhẩm
 
-Định lí giúp nhân hai số cách đều một số tròn. Số tròn đó là trung bình cộng của chúng.
+Định lý giúp nhân hai số cách đều một số tròn. Số tròn đó là trung bình cộng của chúng.
 
 ::: example ex:sp-mental
 (a) $49 \cdot 51 = (50 - 1)(50 + 1) = 2500 - 1 = 2499$.
@@ -71,7 +71,7 @@ Bình phương bị trừ đi là bình phương của hạng tử mang hai dấ
 
 ## Đọc công thức theo chiều ngược lại
 
-Đọc từ phải sang trái, định lí viết một hiệu hai bình phương thành một tích:
+Đọc từ phải sang trái, định lý viết một hiệu hai bình phương thành một tích:
 $$ a^2 - b^2 = (a + b)(a - b). $$
 Đây thường là cách nhanh nhất để tính một hiệu hai bình phương.
 

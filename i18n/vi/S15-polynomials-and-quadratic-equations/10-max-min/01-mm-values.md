@@ -48,7 +48,7 @@ $$ f(h + t) = at^2 + k > (M - k) + k = M. $$
 2. Cho $a < 0$. Khi đó $-f(x) = (-a)x^2 - bx - c$ có hệ số cao nhất $-a > 0$ và cùng một $h$. Theo phần 1, $-f$ có giá trị nhỏ nhất $-k$, chỉ tại $h$, và không có giá trị lớn nhất. Vậy $f$ có giá trị lớn nhất $k$, chỉ tại $h$, và không có giá trị nhỏ nhất.
 :::
 
-Định lí nói đúng điều mà @fig:mm-values cho thấy. Một parabol quay lên trên có một điểm thấp nhất, là đỉnh của nó, và nó đi lên mãi ở cả hai phía. Một parabol quay xuống dưới có một điểm cao nhất và đi xuống mãi.
+Định lý nói đúng điều mà @fig:mm-values cho thấy. Một parabol quay lên trên có một điểm thấp nhất, là đỉnh của nó, và nó đi lên mãi ở cả hai phía. Một parabol quay xuống dưới có một điểm cao nhất và đi xuống mãi.
 
 ::: figure fig:mm-values {fig=s15-mm-values width=1}
 (a) Khi $a > 0$, đỉnh là điểm thấp nhất, và đường nét đứt $y = k$ nằm dưới toàn bộ đồ thị, trừ đỉnh. Đồ thị đi lên không có giới hạn trên. (b) Khi $a < 0$, đỉnh là điểm cao nhất.
@@ -66,7 +66,7 @@ $$ f(h + t) = at^2 + k > (M - k) + k = M. $$
 
 ## Một phép đặt ẩn phụ
 
-Cùng định lí này giúp ta với một số hàm số không phải bậc hai.
+Cùng định lý này giúp ta với một số hàm số không phải bậc hai.
 
 ::: example ex:mm-quartic
 Tìm giá trị nhỏ nhất của $q(x) = x^4 - 4x^2 + 1$.

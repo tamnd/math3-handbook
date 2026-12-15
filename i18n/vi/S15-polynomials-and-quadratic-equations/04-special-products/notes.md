@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Bạn có biết? Người Hy Lạp không dùng chữ cái thay cho số, nên họ phát biểu các hằng đẳng thức đáng nhớ dưới dạng các sự kiện về độ dài và diện tích. Quyển II của cuốn Cơ sở (Elements) của Euclid, vào khoảng năm 300 trước Công nguyên, chứa đầy những sự kiện như vậy [@heath1921v1]. Mệnh đề 4 nói rằng nếu một đoạn thẳng được chia tại một điểm bất kì, thì hình vuông dựng trên cả đoạn bằng các hình vuông dựng trên hai phần cộng với hai lần hình chữ nhật dựng trên hai phần. Đó là $(a + b)^2 = a^2 + b^2 + 2ab$, với chứng minh của @fig:sp-square-sum. Các Mệnh đề 5 và 6 là các dạng của hiệu hai bình phương, và @exr:sp-euclid yêu cầu bạn dịch Mệnh đề 5. Các nhà sử học gọi cách viết này là *đại số hình học*.
+Bạn có biết? Người Hy Lạp không dùng chữ cái thay cho số, nên họ phát biểu các hằng đẳng thức đáng nhớ dưới dạng các sự kiện về độ dài và diện tích. Quyển II của cuốn Cơ sở (Elements) của Euclid, vào khoảng năm 300 trước Công nguyên, chứa đầy những sự kiện như vậy [@heath1921v1]. Mệnh đề 4 nói rằng nếu một đoạn thẳng được chia tại một điểm bất kỳ, thì hình vuông dựng trên cả đoạn bằng các hình vuông dựng trên hai phần cộng với hai lần hình chữ nhật dựng trên hai phần. Đó là $(a + b)^2 = a^2 + b^2 + 2ab$, với chứng minh của @fig:sp-square-sum. Các Mệnh đề 5 và 6 là các dạng của hiệu hai bình phương, và @exr:sp-euclid yêu cầu bạn dịch Mệnh đề 5. Các nhà sử học gọi cách viết này là *đại số hình học*.
 
 Hình vẽ một hình vuông được chia thành một hình vuông, hai dải và một hình vuông nhỏ đã xuất hiện trở lại nhiều lần. Al-Khwarizmi, vào khoảng năm 825, đã dùng nó để giải các phương trình bậc hai, và ta sẽ gặp lại hình vẽ của ông ở Chương 7, ở đó nó cho phương pháp hoàn thành bình phương.
 
@@ -20,7 +20,7 @@ Tam giác của @fig:sp-pascal mang tên Blaise Pascal, người đã viết m�
 
 Trong Chương 5, ta đọc các hằng đẳng thức từ phải sang trái: $a^2 - b^2$ và $a^2 \pm 2ab + b^2$ trở thành các tích. Chương 7 hoàn thành một bình phương bằng bình phương của một tổng, và nhờ đó giải được mọi phương trình bậc hai. Chương 10 dùng sự kiện một bình phương không bao giờ âm, và bất đẳng thức $a^2 + b^2 \ge 2ab$, để tìm các giá trị lớn nhất và nhỏ nhất.
 
-Tam giác Pascal dẫn tới định lí nhị thức, cho phép khai triển $(a + b)^n$ với mọi $n$. Các số của nó cũng đếm các cách chọn: số $6$ ở hàng $n = 4$ là số cách chọn 2 vật từ 4 vật. Trong các sách sau, cả hai sự kiện này quay lại trong tổ hợp và xác suất.
+Tam giác Pascal dẫn tới định lý nhị thức, cho phép khai triển $(a + b)^n$ với mọi $n$. Các số của nó cũng đếm các cách chọn: số $6$ ở hàng $n = 4$ là số cách chọn 2 vật từ 4 vật. Trong các sách sau, cả hai sự kiện này quay lại trong tổ hợp và xác suất.
 
 ## Sách tham khảo
 

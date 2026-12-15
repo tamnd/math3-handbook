@@ -22,10 +22,10 @@ $$ x = -\frac{b}{2a} \pm \frac{\sqrt{D}}{2a} = \frac{-b \pm \sqrt{D}}{2a}. $$
 ::: definition def:qf-formula (Công thức nghiệm)
 **Công thức nghiệm** của phương trình $ax^2 + bx + c = 0$ với $a \ne 0$ là
 $$ x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}. $$ {#eq:qf-formula}
-Kí hiệu $\pm$ cho hai số, một số với $+$ và một số với $-$.
+Ký hiệu $\pm$ cho hai số, một số với $+$ và một số với $-$.
 :::
 
-Ta tập hợp các bước thành một định lí. Mỗi bước là một phép biến đổi tương đương, nên công thức cho mọi nghiệm và chỉ cho các nghiệm.
+Ta tập hợp các bước thành một định lý. Mỗi bước là một phép biến đổi tương đương, nên công thức cho mọi nghiệm và chỉ cho các nghiệm.
 
 ::: theorem thm:qf-formula (Công thức nghiệm)
 Cho $a$, $b$ và $c$ là các số với $a \ne 0$, và cho $b^2 - 4ac \ge 0$. Khi đó các nghiệm của $ax^2 + bx + c = 0$ là
@@ -36,7 +36,7 @@ và phương trình không có nghiệm nào khác.
 ::: proof
 Đặt $D = b^2 - 4ac$, khi đó $D \ge 0$.
 
-| Bước | Lí do |
+| Bước | Lý do |
 |---|---|
 | $ax^2 + bx + c = 0$ | phương trình đã cho |
 | $\iff \left(x + \frac{b}{2a}\right)^2 = \frac{D}{4a^2}$ | @prop:cs-equivalent |
@@ -44,7 +44,7 @@ và phương trình không có nghiệm nào khác.
 | $\iff x + \frac{b}{2a} = \frac{\sqrt{D}}{2a}$ hoặc $x + \frac{b}{2a} = -\frac{\sqrt{D}}{2a}$ | $\sqrt{\frac{D}{4a^2}} = \frac{\sqrt{D}}{2\lvert a\rvert}$, và $\pm\frac{1}{2\lvert a\rvert}$ là cặp $\pm\frac{1}{2a}$ |
 | $\iff x = \frac{-b + \sqrt{D}}{2a}$ hoặc $x = \frac{-b - \sqrt{D}}{2a}$ | trừ $\frac{b}{2a}$ |
 
-Kí hiệu $\iff$ có nghĩa là hai dòng có cùng các nghiệm. Vậy các nghiệm của dòng đầu tiên đúng là hai số của dòng cuối cùng.
+Ký hiệu $\iff$ có nghĩa là hai dòng có cùng các nghiệm. Vậy các nghiệm của dòng đầu tiên đúng là hai số của dòng cuối cùng.
 :::
 
 Khi $D = 0$, hai số $x_1$ và $x_2$ là cùng một số $-\frac{b}{2a}$, và phương trình chỉ có một nghiệm. Mục 2 xét trường hợp này và trường hợp $D < 0$. @fig:qf-steps tập hợp các bước của phép thiết lập.
@@ -89,7 +89,7 @@ $$ x = \frac{-4 \pm 2\sqrt{3}}{-2} = 2 \mp \sqrt{3}. $$
 Các nghiệm là $2 - \sqrt{3}$ và $2 + \sqrt{3}$. Ta cũng có thể nhân phương trình với $-1$ trước: $x^2 - 4x + 1 = 0$ có cùng các nghiệm và có hệ số cao nhất dương.
 :::
 
-Kí hiệu $\mp$ trong ví dụ cuối có nghĩa là “trừ hoặc cộng”. Cặp số đó vẫn là cặp số với $\pm$, theo thứ tự ngược lại.
+Ký hiệu $\mp$ trong ví dụ cuối có nghĩa là “trừ hoặc cộng”. Cặp số đó vẫn là cặp số với $\pm$, theo thứ tự ngược lại.
 
 ::: pitfall pit:qf-bar
 Gạch phân số của công thức nằm dưới toàn bộ tử số $-b \pm \sqrt{D}$. Dạng $x = -b \pm \frac{\sqrt{D}}{2a}$ là sai. Với $x^2 - 5x + 6 = 0$, nó cho $5 \pm \frac{1}{2}$, và $5.5$ không phải là một nghiệm. Trên máy tính cầm tay, hãy đặt tử số trong ngoặc.

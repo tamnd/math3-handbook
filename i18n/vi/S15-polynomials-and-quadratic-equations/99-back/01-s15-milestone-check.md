@@ -10,7 +10,7 @@ Bài kiểm tra này là bài kiểm tra cuối cùng của cuốn sách. Bài c
 
 ## Các câu hỏi
 
-1. Rút gọn $(2a^3 b)^2 \cdot a^{-4}$, với $a \ne 0$. Viết $0.00052$ dưới dạng kí hiệu khoa học. Tính $2^{-3} \cdot 4^2$.
+1. Rút gọn $(2a^3 b)^2 \cdot a^{-4}$, với $a \ne 0$. Viết $0.00052$ dưới dạng ký hiệu khoa học. Tính $2^{-3} \cdot 4^2$.
 2. Rút gọn $\sqrt{72} - \sqrt{18}$. Viết $\frac{6}{\sqrt5 - \sqrt2}$ thành một biểu thức không có căn ở mẫu.
 3. Khai triển $(2x - 1)(x^2 + 3x - 2)$, thu gọn các hạng tử đồng dạng, và cho biết bậc của kết quả.
 4. Tính nhẩm $103^2$ và $47 \cdot 53$ bằng một hằng đẳng thức đáng nhớ. Khai triển $(3x - 2)^2$.

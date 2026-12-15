@@ -52,7 +52,7 @@ Với $k = 2$ phương trình kết hợp là $x^2 - 2x + 1 = (x - 1)^2 = 0$. Đ
 
 ## Đường thẳng thẳng đứng
 
-Định lí xét các đường thẳng $y = mx + n$. Một đường thẳng thẳng đứng $x = p$ không có phương trình như vậy, và ta xét nó riêng. Parabol $y = ax^2 + bx + c$ có đúng một điểm với $x = p$, đó là điểm $(p, ap^2 + bp + c)$. Vậy mọi đường thẳng thẳng đứng gặp parabol tại đúng một điểm.
+Định lý xét các đường thẳng $y = mx + n$. Một đường thẳng thẳng đứng $x = p$ không có phương trình như vậy, và ta xét nó riêng. Parabol $y = ax^2 + bx + c$ có đúng một điểm với $x = p$, đó là điểm $(p, ap^2 + bp + c)$. Vậy mọi đường thẳng thẳng đứng gặp parabol tại đúng một điểm.
 
 ::: proposition prop:sys-vertical (Đường thẳng thẳng đứng)
 Mọi đường thẳng thẳng đứng $x = p$ gặp parabol $y = ax^2 + bx + c$ tại đúng một điểm, đó là điểm $(p, ap^2 + bp + c)$.
@@ -61,7 +61,7 @@ Mọi đường thẳng thẳng đứng $x = p$ gặp parabol $y = ax^2 + bx + c
 Trên hình vẽ, một đường thẳng thẳng đứng đi qua parabol $y = x^2$ đi từ phía dưới parabol lên phía trên nó. Nó cắt ngang parabol. Đường thẳng $y = 0$ cũng gặp $y = x^2$ tại một điểm, tại đỉnh, nhưng nó không cắt ngang: parabol nằm về một phía của nó. Mục 3 phân biệt hai loại điểm chung duy nhất này.
 
 ::: pitfall pit:sys-which-discriminant (Biệt thức của phương trình sai)
-Để biết đường thẳng $y = 2x - 5$ có gặp parabol $y = x^2 - 4x + 5$ hay không, một học sinh tính biệt thức của $x^2 - 4x + 5$: $16 - 20 < 0$. Học sinh kết luận rằng không có điểm chung. Kết luận này tình cờ đúng, nhưng lí do thì sai. Biệt thức đó chỉ nói rằng parabol không gặp trục $x$. Với cùng lí do, học sinh sẽ nói rằng đường thẳng $y = 2x - 3$ cũng không gặp parabol. Nhưng nó gặp parabol tại hai điểm. Hãy dùng biệt thức của phương trình kết hợp $ax^2 + (b - m)x + (c - n) = 0$.
+Để biết đường thẳng $y = 2x - 5$ có gặp parabol $y = x^2 - 4x + 5$ hay không, một học sinh tính biệt thức của $x^2 - 4x + 5$: $16 - 20 < 0$. Học sinh kết luận rằng không có điểm chung. Kết luận này tình cờ đúng, nhưng lý do thì sai. Biệt thức đó chỉ nói rằng parabol không gặp trục $x$. Với cùng lý do, học sinh sẽ nói rằng đường thẳng $y = 2x - 3$ cũng không gặp parabol. Nhưng nó gặp parabol tại hai điểm. Hãy dùng biệt thức của phương trình kết hợp $ax^2 + (b - m)x + (c - n) = 0$.
 :::
 
 ::: check chk:sys-how-many

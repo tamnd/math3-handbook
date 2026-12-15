@@ -22,7 +22,7 @@ Một số căn bậc hai là số tự nhiên hay phân số, như $\sqrt{49} =
 Một **căn thức** là một căn bậc hai $\sqrt{a}$ của một số hữu tỉ $a \ge 0$ mà bản thân nó không phải là một số hữu tỉ. Theo nghĩa rộng hơn, ta cũng gọi một biểu thức như $3\sqrt{2}$ hay $1 + \sqrt{5}$ là một căn thức, khi nó được tạo thành từ những căn như thế và các số hữu tỉ.
 :::
 
-Vậy $\sqrt{2}$, $\sqrt{3}$, $\sqrt{50}$ và $\sqrt{\frac{1}{2}}$ là các căn thức. Sách của Anh dùng từ “surd”, còn sách của Mỹ thường dùng từ “radical”. Kí hiệu $\sqrt{\phantom{a}}$ là dấu căn, và số ở dưới nó là biểu thức dưới dấu căn.
+Vậy $\sqrt{2}$, $\sqrt{3}$, $\sqrt{50}$ và $\sqrt{\frac{1}{2}}$ là các căn thức. Sách của Anh dùng từ “surd”, còn sách của Mỹ thường dùng từ “radical”. Ký hiệu $\sqrt{\phantom{a}}$ là dấu căn, và số ở dưới nó là biểu thức dưới dấu căn.
 
 ::: example ex:surd-not-surd
 Các căn $\sqrt{16} = 4$, $\sqrt{\frac{4}{9}} = \frac{2}{3}$ và $\sqrt{1.44} = 1.2$ không phải là căn thức, vì giá trị của chúng là số hữu tỉ. Biểu thức $\sqrt{-3}$ cũng không phải là căn thức: nó không có nghĩa trong các số của ta.
@@ -42,7 +42,7 @@ Cũng chứng minh đó, với 3 thay cho 2, cho thấy $\sqrt{3}$ là một că
 
 ## Một đường xoắn ốc của các căn
 
-Định lí Pythagoras (S12, Chương 9) cho ta một cách vẽ mỗi căn $\sqrt{n}$ thành một độ dài. Hãy bắt đầu với một tam giác vuông có hai cạnh góc vuông dài 1. Cạnh huyền của nó là $\sqrt{1 + 1} = \sqrt{2}$. Trên cạnh này, đặt một tam giác vuông thứ hai có cạnh góc vuông còn lại dài 1. Cạnh huyền của nó là $\sqrt{2 + 1} = \sqrt{3}$. Cứ tiếp tục như thế (@fig:surd-spiral).
+Định lý Pythagoras (S12, Chương 9) cho ta một cách vẽ mỗi căn $\sqrt{n}$ thành một độ dài. Hãy bắt đầu với một tam giác vuông có hai cạnh góc vuông dài 1. Cạnh huyền của nó là $\sqrt{1 + 1} = \sqrt{2}$. Trên cạnh này, đặt một tam giác vuông thứ hai có cạnh góc vuông còn lại dài 1. Cạnh huyền của nó là $\sqrt{2 + 1} = \sqrt{3}$. Cứ tiếp tục như thế (@fig:surd-spiral).
 
 ::: figure fig:surd-spiral {fig=s15-surd-spiral width=0.7}
 Đường xoắn ốc Theodorus. Mỗi tam giác có một góc vuông và một cạnh ngoài dài 1. Các cạnh huyền xuất phát từ tâm có độ dài $\sqrt{2}, \sqrt{3}, \sqrt{4} = 2, \sqrt{5}, \ldots, \sqrt{17}$. Thêm một tam giác nữa thì nó sẽ chồng lên tam giác đầu tiên.

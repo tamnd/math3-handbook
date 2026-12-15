@@ -1,5 +1,5 @@
 ---
-title: "Đa thức và giá trị theo vị trí"
+title: "Đa thức và giá trị theo hàng"
 source: content/S15-polynomials-and-quadratic-equations/03-polynomial-arithmetic/05-poly-place-value.md
 source_hash: "984d6cd2"
 translator: agent
@@ -27,7 +27,7 @@ Cho $p$ và $q$ là các đa thức, và cho $r$ là một số. Khi đó giá t
 :::
 
 ::: proof
-Một đa thức và dạng chuẩn của nó có cùng giá trị tại $r$, vì ta nhận được dạng này từ dạng kia bằng các quy tắc của các số. Vậy ta có thể tính $p + q$ và $pq$ ở dạng bất kì.
+Một đa thức và dạng chuẩn của nó có cùng giá trị tại $r$, vì ta nhận được dạng này từ dạng kia bằng các quy tắc của các số. Vậy ta có thể tính $p + q$ và $pq$ ở dạng bất kỳ.
 
 Với tổng: thay $r$ vào chỗ $x$ trong tổng của mọi hạng tử của $p$ và $q$. Các hạng tử của $p$ cho $p(r)$ và các hạng tử của $q$ cho $q(r)$. Vậy giá trị của $p + q$ tại $r$ là $p(r) + q(r)$.
 
@@ -44,11 +44,11 @@ Tại $x = 10$, giá trị là $800 + 260 + 21 = 1081$. Nhưng các hệ số 26
 Từ tích các đa thức đến các chữ số của $23 \cdot 47$. Mỗi hàng liệt kê các hệ số của $x^3$, $x^2$, $x$ và 1. Hàng đầu tiên là $8x^2 + 26x + 21$. Mỗi mũi tên chuyển các chục của một hàng sang hàng tiếp theo ở bên trái. Hàng cuối cùng chỉ chứa các chữ số: $1081$.
 :::
 
-Bằng kí hiệu, với $x = 10$:
+Bằng ký hiệu, với $x = 10$:
 $$ 8x^2 + 26x + 21 = 8x^2 + 28x + 1 = 10x^2 + 8x + 1 = x^3 + 0x^2 + 8x + 1. $$
 Vậy $23 \cdot 47 = 1081$. Mỗi bước dùng $x = 10$, nên các đẳng thức này chỉ đúng tại $x = 10$, không đúng với mọi $x$.
 
-Vậy phép nhân nhiều chữ số ở trường là một phép nhân các đa thức, theo sau là phép nhớ. Các đa thức không cần nhớ, vì một hệ số có thể là số bất kì.
+Vậy phép nhân nhiều chữ số ở trường là một phép nhân các đa thức, theo sau là phép nhớ. Các đa thức không cần nhớ, vì một hệ số có thể là số bất kỳ.
 
 ::: example ex:poly-carry
 Tính $34 \cdot 56$ như nhân các đa thức. Ta có $(3x + 4)(5x + 6) = 15x^2 + 18x + 20x + 24 = 15x^2 + 38x + 24$. Nhớ từ hàng đơn vị: $24 = 2 \cdot 10 + 4$, nên ta được $15x^2 + 40x + 4$. Nhớ từ hàng chục: $40 = 4 \cdot 10$, nên ta được $19x^2 + 0x + 4$. Nhớ từ hàng trăm: $19 = 1 \cdot 10 + 9$. Kết quả là $x^3 + 9x^2 + 0x + 4$, và $34 \cdot 56 = 1904$.

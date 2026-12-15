@@ -52,7 +52,7 @@ $$ x^2 + (x - 1)^2 = 13, \qquad 2x^2 - 2x + 1 = 13, \qquad x^2 - x - 6 = 0. $$
 Vậy $(x - 3)(x + 2) = 0$, và $x = 3$ hoặc $x = -2$. Khi đó $y = x - 1$ cho $y = 2$ và $y = -3$. Các nghiệm là $(3, 2)$ và $(-2, -3)$. Kiểm tra: $9 + 4 = 13$ và $4 + 9 = 13$.
 :::
 
-Đồ thị của $x^2 + y^2 = 13$ không phải là một parabol. Theo định lí Pythagoras (S12, Chương 9), khoảng cách từ gốc tọa độ tới điểm $(x, y)$ là $\sqrt{x^2 + y^2}$. Vậy phương trình nói rằng khoảng cách này bằng $\sqrt{13}$, và đồ thị của nó là đường tròn có tâm $(0, 0)$ và bán kính $\sqrt{13}$. Mục 4 sẽ gặp lại những đường tròn như vậy.
+Đồ thị của $x^2 + y^2 = 13$ không phải là một parabol. Theo định lý Pythagoras (S12, Chương 9), khoảng cách từ gốc tọa độ tới điểm $(x, y)$ là $\sqrt{x^2 + y^2}$. Vậy phương trình nói rằng khoảng cách này bằng $\sqrt{13}$, và đồ thị của nó là đường tròn có tâm $(0, 0)$ và bán kính $\sqrt{13}$. Mục 4 sẽ gặp lại những đường tròn như vậy.
 
 ::: example ex:sys-product
 Giải hệ $x + 2y = 11$, $xy = 15$.

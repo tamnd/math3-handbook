@@ -61,7 +61,7 @@ Chứng minh rằng $x^2 + 4x + 7 > 0$ với mọi số $x$.
 $x^2 + 4x + 7 = (x + 2)^2 + 3 \ge 3 > 0$.
 :::
 
-Cùng lập luận đó cho thấy $x^2 + 4x + 7 = 0$ không có nghiệm nào. Tương tự, $x^2 + x + 1 = \left(x + \frac{1}{2}\right)^2 + \frac{3}{4} > 0$ với mọi $x$. Chương 5 đã chứng minh rằng đa thức này không phân tích được thành nhân tử với các số nguyên. Dạng hoàn thành bình phương cho thấy nhiều hơn thế. Đa thức không bao giờ bằng 0, nên nó không có nhân tử $x - r$ với bất kì số $r$ nào: một nhân tử như vậy sẽ làm cho giá trị của nó bằng 0 tại $x = r$.
+Cùng lập luận đó cho thấy $x^2 + 4x + 7 = 0$ không có nghiệm nào. Tương tự, $x^2 + x + 1 = \left(x + \frac{1}{2}\right)^2 + \frac{3}{4} > 0$ với mọi $x$. Chương 5 đã chứng minh rằng đa thức này không phân tích được thành nhân tử với các số nguyên. Dạng hoàn thành bình phương cho thấy nhiều hơn thế. Đa thức không bao giờ bằng 0, nên nó không có nhân tử $x - r$ với bất kỳ số $r$ nào: một nhân tử như vậy sẽ làm cho giá trị của nó bằng 0 tại $x = r$.
 
 ## Tính đối xứng
 

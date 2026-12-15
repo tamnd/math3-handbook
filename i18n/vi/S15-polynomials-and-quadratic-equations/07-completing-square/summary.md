@@ -15,4 +15,4 @@ reviewed_by: ""
 7. Để giải $ax^2 + bx + c = 0$: chia cho $a$, chuyển hạng tử tự do, cộng bình phương của một nửa hệ số của $x$, viết bình phương, giải, và thử lại. Mỗi bước cho một phương trình tương đương.
 8. Phương trình $ax^2 + bx + c = 0$ tương đương với $\left(x + \frac{b}{2a}\right)^2 = \frac{b^2 - 4ac}{4a^2}$. Dấu của $b^2 - 4ac$ quyết định số nghiệm.
 9. Nếu $a > 0$, đa thức $a(x - h)^2 + k$ có giá trị nhỏ nhất $k$, chỉ đạt tại $x = h$. Nếu $a < 0$, $k$ là giá trị lớn nhất.
-10. Các giá trị của $a(x - h)^2 + k$ tại $h + t$ và $h - t$ bằng nhau, nên $h$ là trung bình cộng của hai số bất kì có cùng giá trị, ví dụ hai nghiệm.
+10. Các giá trị của $a(x - h)^2 + k$ tại $h + t$ và $h - t$ bằng nhau, nên $h$ là trung bình cộng của hai số bất kỳ có cùng giá trị, ví dụ hai nghiệm.

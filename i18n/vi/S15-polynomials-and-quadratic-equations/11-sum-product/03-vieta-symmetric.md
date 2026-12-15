@@ -96,7 +96,7 @@ Với $x^2 - 5x + 3 = 0$, với $S = 5$ và $P = 3$:
 $$ p_3 = 5 \cdot 19 - 3 \cdot 5 = 80, \qquad p_4 = 5 \cdot 80 - 3 \cdot 19 = 343. $$
 Giá trị của $p_3$ phù hợp với @ex:vieta-symmetric. Mọi $p_n$ đều là số nguyên, mặc dù các nghiệm không phải là số nguyên. @exr:vieta-power-sums dùng điều này cho phương trình $x^2 - x - 1 = 0$.
 
-Các ví dụ gợi ý một sự kiện tổng quát. Mọi đa thức đối xứng của $r$ và $s$ đều viết được dưới dạng một đa thức của $S$ và $P$. Ta không chứng minh điều này ở đây. Đó là một định lí của đại số cao cấp, và nó đúng với một số lượng chữ bất kì.
+Các ví dụ gợi ý một sự kiện tổng quát. Mọi đa thức đối xứng của $r$ và $s$ đều viết được dưới dạng một đa thức của $S$ và $P$. Ta không chứng minh điều này ở đây. Đó là một định lý của đại số cao cấp, và nó đúng với một số lượng chữ bất kỳ.
 
 ::: check chk:vieta-symmetric
 1. Biểu thức nào là đối xứng? (a) $r^2s + rs^2$ (b) $r^2 - s^2$ (c) $(r + 1)(s + 1)$ (d) $\frac{r}{s}$.

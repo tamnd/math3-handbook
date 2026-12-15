@@ -87,7 +87,7 @@ Không. Với $a = 9$ và $b = 16$ ta được $\sqrt{9} + \sqrt{16} = 3 + 4 = 7
 Ví dụ $3 + 4 > 5$ là một tam giác vuông có các cạnh 3, 4 và 5. @fig:surd-triangle cho thấy cùng hình vẽ đó đúng với mọi $a$ và $b$ dương.
 
 ::: figure fig:surd-triangle {fig=s15-surd-triangle width=0.6}
-Một tam giác vuông có các cạnh góc vuông $\sqrt{a}$ và $\sqrt{b}$ có cạnh huyền $\sqrt{a + b}$, theo định lí Pythagoras. Đường đi dọc theo hai cạnh góc vuông dài hơn cạnh huyền thẳng, nên $\sqrt{a} + \sqrt{b} > \sqrt{a + b}$. Ở đây $a = 9$ và $b = 16$.
+Một tam giác vuông có các cạnh góc vuông $\sqrt{a}$ và $\sqrt{b}$ có cạnh huyền $\sqrt{a + b}$, theo định lý Pythagoras. Đường đi dọc theo hai cạnh góc vuông dài hơn cạnh huyền thẳng, nên $\sqrt{a} + \sqrt{b} > \sqrt{a + b}$. Ở đây $a = 9$ và $b = 16$.
 :::
 
 Hình vẽ dùng sự kiện rằng đường thẳng là đường ngắn nhất. Đây là một chứng minh chỉ dùng các số.
@@ -106,5 +106,5 @@ Vì $ab > 0$, số $2\sqrt{ab}$ là số dương, nên $a + b < s^2$. Cả hai s
 1. Viết dưới dạng căn thức tối giản: $\sqrt{45}$, $\sqrt{98}$, $3\sqrt{24}$, $\sqrt{\dfrac{7}{9}}$.
 2. Tính $\sqrt{27} + \sqrt{75} - \sqrt{48}$.
 3. Khai triển $\left(3 - \sqrt{2}\right)^2$.
-4. $\sqrt{16 + 9} = 4 + 3$ có đúng không? Hãy nêu lí do.
+4. $\sqrt{16 + 9} = 4 + 3$ có đúng không? Hãy nêu lý do.
 :::

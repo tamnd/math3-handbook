@@ -97,7 +97,7 @@ Lũy thừa của một tích. Với $n \ge 1$ đây là @prop:exp-product-base,
 Lũy thừa của một thương. Viết $\frac{a}{b} = a \cdot b^{-1}$. Theo quy tắc lũy thừa của một tích và lũy thừa của một lũy thừa, $\left(a b^{-1}\right)^n = a^n \left(b^{-1}\right)^n = a^n b^{-n} = \frac{a^n}{b^n}$.
 :::
 
-Định lí có một hệ quả hữu ích. Trong @prop:exp-quotient ta cần $m > n$. Bây giờ điều kiện này không còn nữa: $\frac{a^3}{a^5} = a^{-2} = \frac{1}{a^2}$, và $\frac{a^4}{a^4} = a^0 = 1$. Cả hai kết quả đều khớp với điều ta được khi giản ước các thừa số.
+Định lý có một hệ quả hữu ích. Trong @prop:exp-quotient ta cần $m > n$. Bây giờ điều kiện này không còn nữa: $\frac{a^3}{a^5} = a^{-2} = \frac{1}{a^2}$, và $\frac{a^4}{a^4} = a^0 = 1$. Cả hai kết quả đều khớp với điều ta được khi giản ước các thừa số.
 
 ::: example ex:exp-integer-laws
 Rút gọn, với $x, y \ne 0$, và viết kết quả chỉ với các số mũ dương.

@@ -10,13 +10,13 @@ Cuốn sách này dành cho học sinh năm thứ chín ở trường, khoảng 
 
 ## Cuốn sách dạy gì
 
-Cuốn sách xây dựng đại số như một chuỗi các lí do. Mỗi bước của một phép tính suy ra từ một tính chất của phép tính: tính chất giao hoán, kết hợp và phân phối, và các quy tắc về dấu. Chương 1 suy ra các quy tắc tính lũy thừa từ ý nghĩa của một lũy thừa, rồi chọn ý nghĩa của $a^0$ và $a^{-n}$ sao cho các quy tắc vẫn đúng. Chương 2 làm điều tương tự cho căn bậc hai. Các Chương 3 đến 5 xem đa thức là những biểu thức mà ta cộng, nhân và phân tích thành nhân tử theo các tính chất đó. Các Chương 6 đến 8 giải phương trình bậc hai, và Chương 8 chứng minh công thức nghiệm. Công thức được chứng minh, không phải được cho sẵn. Các Chương 9 đến 12 nối các phương trình với đồ thị của chúng và với các bài toán.
+Cuốn sách xây dựng đại số như một chuỗi các lý do. Mỗi bước của một phép tính suy ra từ một tính chất của phép tính: tính chất giao hoán, kết hợp và phân phối, và các quy tắc về dấu. Chương 1 suy ra các quy tắc tính lũy thừa từ ý nghĩa của một lũy thừa, rồi chọn ý nghĩa của $a^0$ và $a^{-n}$ sao cho các quy tắc vẫn đúng. Chương 2 làm điều tương tự cho căn bậc hai. Các Chương 3 đến 5 xem đa thức là những biểu thức mà ta cộng, nhân và phân tích thành nhân tử theo các tính chất đó. Các Chương 6 đến 8 giải phương trình bậc hai, và Chương 8 chứng minh công thức nghiệm. Công thức được chứng minh, không phải được cho sẵn. Các Chương 9 đến 12 nối các phương trình với đồ thị của chúng và với các bài toán.
 
 Ở cuối sách, học sinh giải được mọi phương trình bậc hai bằng cách phân tích thành nhân tử, bằng cách hoàn thành bình phương hay bằng công thức nghiệm. Học sinh cũng chứng minh được công thức nghiệm, và đọc được số nghiệm thực từ biệt thức.
 
 ## Chứng minh ở bậc học này
 
-Mỗi mệnh đề trong sách có một chứng minh đầy đủ. Hầu hết các chứng minh đều ngắn, và nhiều chứng minh là các phép tính mà mỗi dòng có lí do của nó. Một số chứng minh được viết thành hai cột, các bước và các lí do. Hãy yêu cầu học sinh đưa ra các lí do khi giải bài tập, chứ không chỉ các kết quả. Một học sinh nói được vì sao mỗi bước được phép thì cũng biết khi nào một bước không được phép, và đó là nguồn gốc của hầu hết các lỗi trong đại số.
+Mỗi mệnh đề trong sách có một chứng minh đầy đủ. Hầu hết các chứng minh đều ngắn, và nhiều chứng minh là các phép tính mà mỗi dòng có lý do của nó. Một số chứng minh được viết thành hai cột, các bước và các lý do. Hãy yêu cầu học sinh đưa ra các lý do khi giải bài tập, chứ không chỉ các kết quả. Một học sinh nói được vì sao mỗi bước được phép thì cũng biết khi nào một bước không được phép, và đó là nguồn gốc của hầu hết các lỗi trong đại số.
 
 ## Ba khó khăn thường gặp
 

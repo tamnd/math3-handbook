@@ -34,7 +34,7 @@ Cho $a \ne 0$. **Bậc của đơn thức** $ax^n$ là số mũ $n$. Một đơn
 
 Vậy $9x^2$ có bậc 2, $-4x^3$ có bậc 3, $5x$ có bậc 1, và số 7 có bậc 0. Với hai chữ, $3x^2y$ có bậc $2 + 1 = 3$, và $xy$ có bậc 2. Trong hình học, bậc cho ta biết loại đại lượng: các độ dài như $3x$ có bậc 1, các diện tích như $xy$ có bậc 2, và các thể tích như $xyz$ có bậc 3.
 
-Vì sao 0 không có bậc? Ta có thể viết $0 = 0x^2 = 0x^7 = 0x^{100}$. Mọi dạng này đều đúng, nên không số mũ nào tốt hơn số mũ khác. Đây là lí do định nghĩa đòi hỏi $a \ne 0$.
+Vì sao 0 không có bậc? Ta có thể viết $0 = 0x^2 = 0x^7 = 0x^{100}$. Mọi dạng này đều đúng, nên không số mũ nào tốt hơn số mũ khác. Đây là lý do định nghĩa đòi hỏi $a \ne 0$.
 
 ::: example ex:poly-degree-monomial
 (a) Đơn thức $-\frac{2}{3}x^4$ có hệ số $-\frac{2}{3}$ và bậc 4.

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Số $b^2 - 4ac$ nằm dưới dấu căn bậc hai trong công thức. Nếu nó âm, căn bậc hai không tồn tại, và công thức không cho số nào. Nếu nó bằng 0, kí hiệu $\pm$ cộng và trừ 0. Vậy chỉ một số này quyết định có bao nhiêu nghiệm.
+Số $b^2 - 4ac$ nằm dưới dấu căn bậc hai trong công thức. Nếu nó âm, căn bậc hai không tồn tại, và công thức không cho số nào. Nếu nó bằng 0, ký hiệu $\pm$ cộng và trừ 0. Vậy chỉ một số này quyết định có bao nhiêu nghiệm.
 
 ::: definition def:qf-discriminant (Biệt thức)
 **Biệt thức** của đa thức bậc hai $ax^2 + bx + c$, và của phương trình $ax^2 + bx + c = 0$, là số
@@ -111,7 +111,7 @@ Với những số $m$ nào thì $mx^2 - 4x + 1 = 0$ có hai nghiệm?
 Nếu $m = 0$, phương trình là $-4x + 1 = 0$. Nó là phương trình bậc nhất, có một nghiệm $\frac{1}{4}$. Nếu $m \ne 0$, nó là phương trình bậc hai với $D = 16 - 4m$. Để có hai nghiệm, ta cần $D > 0$, nên $m < 4$. Đáp số: $m < 4$ và $m \ne 0$.
 :::
 
-Trường hợp $m = 0$ cần một dòng riêng, vì định lí chỉ dùng cho $a \ne 0$.
+Trường hợp $m = 0$ cần một dòng riêng, vì định lý chỉ dùng cho $a \ne 0$.
 
 ## Nghiệm thực trong mặt phẳng (b, c)
 

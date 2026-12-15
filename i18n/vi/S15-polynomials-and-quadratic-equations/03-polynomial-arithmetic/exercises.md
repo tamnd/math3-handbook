@@ -87,7 +87,7 @@ Dùng các giá trị của $x$ để xác định phép khai triển nào sau �
 :::
 
 ::: exercise exr:poly-degree-question {level=2}
-Đa thức $p$ có bậc 4 và $q$ có bậc 2. Bậc của $p + q$, $p - q$, $pq$ và $p^2$ có thể là bao nhiêu? Hãy nêu mọi trường hợp, kèm theo lí do cho mỗi trường hợp.
+Đa thức $p$ có bậc 4 và $q$ có bậc 2. Bậc của $p + q$, $p - q$, $pq$ và $p^2$ có thể là bao nhiêu? Hãy nêu mọi trường hợp, kèm theo lý do cho mỗi trường hợp.
 :::
 
 ::: exercise exr:poly-equal-quadratic {level=3}

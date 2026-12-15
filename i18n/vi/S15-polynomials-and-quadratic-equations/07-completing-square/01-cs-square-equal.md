@@ -32,7 +32,7 @@ Nếu $k = 0$, nghiệm duy nhất của $u^2 = 0$ là $u = 0$. Vậy nghiệm d
 Nếu $k < 0$, phương trình $u^2 = k$ không có nghiệm nào. Vậy $(x + h)^2 = k$ cũng không có nghiệm nào.
 :::
 
-Ta viết gộp hai nghiệm của trường hợp thứ nhất thành $x = -h \pm \sqrt{k}$. Kí hiệu $\pm$ được đọc là “cộng hoặc trừ”, và nó thay cho hai số.
+Ta viết gộp hai nghiệm của trường hợp thứ nhất thành $x = -h \pm \sqrt{k}$. Ký hiệu $\pm$ được đọc là “cộng hoặc trừ”, và nó thay cho hai số.
 
 ::: example ex:cs-shifted
 (a) $(x - 2)^2 = 9$. Ở đây $x - 2 = 3$ hoặc $x - 2 = -3$. Vậy $x = 5$ hoặc $x = -1$. Thử lại: $(5 - 2)^2 = 9$ và $(-1 - 2)^2 = 9$.

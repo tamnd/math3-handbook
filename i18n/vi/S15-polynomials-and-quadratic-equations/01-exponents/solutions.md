@@ -119,11 +119,11 @@ Tích: $2^{-1} \cdot 2^2 = \frac{1}{2} \cdot 4 = 2 = 2^1$. Thương: $\frac{2^{-
 :::
 
 ::: hint exr:exp-last-digit
-Chữ số tận cùng của $2^{n+1}$ chỉ phụ thuộc vào chữ số tận cùng của $2^n$: nhân đôi nó và giữ lại chữ số tận cùng. Khi một chữ số tận cùng quay lại, các chữ số sau nó lặp lại. Hãy chia số mũ cho độ dài của chu kì và xem số dư.
+Chữ số tận cùng của $2^{n+1}$ chỉ phụ thuộc vào chữ số tận cùng của $2^n$: nhân đôi nó và giữ lại chữ số tận cùng. Khi một chữ số tận cùng quay lại, các chữ số sau nó lặp lại. Hãy chia số mũ cho độ dài của chu kỳ và xem số dư.
 :::
 
 ::: solution exr:exp-last-digit
-(a) Các chữ số tận cùng là $2, 4, 8, 6, 2, 4, 8, 6, 2$. Vì $2^5$ tận cùng bằng 2, giống $2^1$, và mỗi chữ số tận cùng quyết định chữ số tiếp theo, nên chu kì $2, 4, 8, 6$ lặp lại mãi mãi.
+(a) Các chữ số tận cùng là $2, 4, 8, 6, 2, 4, 8, 6, 2$. Vì $2^5$ tận cùng bằng 2, giống $2^1$, và mỗi chữ số tận cùng quyết định chữ số tiếp theo, nên chu kỳ $2, 4, 8, 6$ lặp lại mãi mãi.
 
 (b) $2026 = 4 \cdot 506 + 2$, nên $2^{2026}$ tận cùng bằng 4, giống $2^2$. Các lũy thừa của 3 tận cùng bằng $3, 9, 7, 1$, và $100 = 4 \cdot 25$, nên $3^{100}$ tận cùng bằng 1.
 

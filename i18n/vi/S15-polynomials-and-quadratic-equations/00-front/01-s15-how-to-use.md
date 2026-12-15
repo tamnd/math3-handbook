@@ -38,9 +38,9 @@ Chương nào cũng có cùng các phần.
 
 ## Chứng minh
 
-Trong cuốn sách này, mỗi mệnh đề đều đi kèm một chứng minh. Một chứng minh là một chuỗi các bước, và mỗi bước có một lí do: một tính chất của phép tính, một định nghĩa, hay một mệnh đề mà ta đã chứng minh trước đó. Một số chứng minh được viết thành câu. Một số khác được viết thành hai cột, các bước ở bên trái và các lí do ở bên phải. Hãy đọc chậm một chứng minh, và hỏi ở mỗi bước: vì sao điều này đúng? Nếu bạn không nói được vì sao, hãy quay lại lí do mà chứng minh đưa ra.
+Trong cuốn sách này, mỗi mệnh đề đều đi kèm một chứng minh. Một chứng minh là một chuỗi các bước, và mỗi bước có một lý do: một tính chất của phép tính, một định nghĩa, hay một mệnh đề mà ta đã chứng minh trước đó. Một số chứng minh được viết thành câu. Một số khác được viết thành hai cột, các bước ở bên trái và các lý do ở bên phải. Hãy đọc chậm một chứng minh, và hỏi ở mỗi bước: vì sao điều này đúng? Nếu bạn không nói được vì sao, hãy quay lại lý do mà chứng minh đưa ra.
 
-Khi giải một bài tập, hãy viết cả các lí do của bạn. Một đáp số có lí do cho người đọc biết vì sao nó đúng. Một đáp số không có lí do chỉ cho biết bạn đã được kết quả gì.
+Khi giải một bài tập, hãy viết cả các lý do của bạn. Một đáp số có lý do cho người đọc biết vì sao nó đúng. Một đáp số không có lý do chỉ cho biết bạn đã được kết quả gì.
 
 ## Những thứ cần có bên cạnh
 

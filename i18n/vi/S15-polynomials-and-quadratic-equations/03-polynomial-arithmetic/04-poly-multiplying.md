@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Thể tích của chiếc hộp ở đầu chương là $x(30 - 2x)(20 - 2x)$. Ta đã khẳng định rằng nó bằng $4x^3 - 100x^2 + 600x$. Để chứng minh điều này, ta phải nhân các đa thức. Trong mục này ta học một phương pháp dùng được cho hai đa thức bất kì, và ta chứng minh sự kiện chính về bậc của một tích.
+Thể tích của chiếc hộp ở đầu chương là $x(30 - 2x)(20 - 2x)$. Ta đã khẳng định rằng nó bằng $4x^3 - 100x^2 + 600x$. Để chứng minh điều này, ta phải nhân các đa thức. Trong mục này ta học một phương pháp dùng được cho hai đa thức bất kỳ, và ta chứng minh sự kiện chính về bậc của một tích.
 
 ## Đơn thức nhân với đa thức
 
@@ -24,16 +24,16 @@ Mỗi tích của hai đơn thức tuân theo @prop:poly-mono-product: nhân cá
 
 ## Hai nhị thức và mô hình diện tích
 
-Một đa thức có hai hạng tử là một *nhị thức*. Để nhân hai nhị thức, ta nhân mỗi hạng tử của nhị thức thứ nhất với mỗi hạng tử của nhị thức thứ hai, rồi cộng bốn tích lại. @fig:poly-area cho thấy lí do. Một hình chữ nhật có các cạnh $2x + 3$ và $x + 4$ được chia thành bốn phần. Diện tích của cả hình bằng tổng bốn diện tích.
+Một đa thức có hai hạng tử là một *nhị thức*. Để nhân hai nhị thức, ta nhân mỗi hạng tử của nhị thức thứ nhất với mỗi hạng tử của nhị thức thứ hai, rồi cộng bốn tích lại. @fig:poly-area cho thấy lý do. Một hình chữ nhật có các cạnh $2x + 3$ và $x + 4$ được chia thành bốn phần. Diện tích của cả hình bằng tổng bốn diện tích.
 
 ::: figure fig:poly-area {fig=s15-poly-area width=0.8}
 Mô hình diện tích cho $(2x + 3)(x + 4)$. Cạnh $2x + 3$ được chia thành $2x$ và 3, và cạnh $x + 4$ được chia thành $x$ và 4. Bốn phần có diện tích $2x^2$, $8x$, $3x$ và 12. Hai phần có hạng tử chứa $x$ được tô màu, vì chúng là các hạng tử đồng dạng: $8x + 3x = 11x$.
 :::
 
 $$ (2x + 3)(x + 4) = 2x \cdot x + 2x \cdot 4 + 3 \cdot x + 3 \cdot 4 = 2x^2 + 8x + 3x + 12 = 2x^2 + 11x + 12. $$
-Hình vẽ cần các độ dài dương. Đại số thì không cần: tính chất phân phối đúng với mọi số. Đây là chứng minh của quy tắc dưới dạng chứng minh hai cột, với các số bất kì $a$, $b$, $c$ và $d$.
+Hình vẽ cần các độ dài dương. Đại số thì không cần: tính chất phân phối đúng với mọi số. Đây là chứng minh của quy tắc dưới dạng chứng minh hai cột, với các số bất kỳ $a$, $b$, $c$ và $d$.
 
-| Bước | Lí do |
+| Bước | Lý do |
 | --- | --- |
 | $(a + b)(c + d) = a(c + d) + b(c + d)$ | tính chất phân phối, với $c + d$ là một số |
 | $a(c + d) = ac + ad$ | tính chất phân phối |
@@ -96,7 +96,7 @@ Viết $p = ax^m + (\text{các hạng tử có bậc nhỏ hơn } m)$ và $q = b
 Vậy sau khi ta thu gọn các hạng tử đồng dạng, hệ số của $x^{m+n}$ trong $pq$ là $ab$, và $pq$ không có lũy thừa nào cao hơn. Vì $a \ne 0$ và $b \ne 0$ nên $ab \ne 0$. Vậy $pq$ khác 0, bậc của nó là $m + n$, và hệ số cao nhất của nó là $ab$.
 :::
 
-Chứng minh dùng sự kiện: tích của hai số khác 0 thì khác 0. Đây là lí do bậc của một tích không thể giảm, trong khi bậc của một tổng có thể giảm (@prop:poly-degree-sum).
+Chứng minh dùng sự kiện: tích của hai số khác 0 thì khác 0. Đây là lý do bậc của một tích không thể giảm, trong khi bậc của một tổng có thể giảm (@prop:poly-degree-sum).
 
 ::: corollary cor:poly-product-nonzero (Không có ước của không)
 Nếu $p$ và $q$ là các đa thức và $pq = 0$, thì $p = 0$ hoặc $q = 0$.
@@ -114,7 +114,7 @@ Nếu $p \ne 0$ và $q \ne 0$ thì $pq \ne 0$ theo @prop:poly-degree-product. V�
 (c) Hạng tử tự do của một tích là tích của các hạng tử tự do, vì ô của hai hạng tử tự do là ô duy nhất không chứa $x$. Với $(x + 2)(x + 3)(x + 4)$, nó là $2 \cdot 3 \cdot 4 = 24$. Tích đầy đủ là $x^3 + 9x^2 + 26x + 24$.
 :::
 
-Tích các đa thức có các quy tắc của tích các số: $pq = qp$, $(pq)r = p(qr)$ và $p(q + r) = pq + pr$. Chẳng hạn, bảng cho $qp$ là bảng cho $pq$ với các hàng và các cột đổi chỗ cho nhau, nên nó có cùng các ô. Vậy trong $(x + 2)(x + 3)(x + 4)$ ta có thể nhân hai thừa số bất kì trước.
+Tích các đa thức có các quy tắc của tích các số: $pq = qp$, $(pq)r = p(qr)$ và $p(q + r) = pq + pr$. Chẳng hạn, bảng cho $qp$ là bảng cho $pq$ với các hàng và các cột đổi chỗ cho nhau, nên nó có cùng các ô. Vậy trong $(x + 2)(x + 3)(x + 4)$ ta có thể nhân hai thừa số bất kỳ trước.
 
 ::: example ex:poly-three-factors
 Để tính $(x + 2)(x + 3)(x + 4)$, trước hết $(x + 2)(x + 3) = x^2 + 5x + 6$. Khi đó
