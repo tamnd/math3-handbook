@@ -18,9 +18,9 @@ After this chapter you can:
 - state the principle of inclusion and exclusion for $n$ sets and prove it by counting how often each element is counted;
 - count derangements, and see why their proportion among all permutations is close to $1/e$;
 - count the surjections from an $n$-set onto a $k$-set, and so find a formula for the Stirling numbers of the second kind;
-- prove the product formula for Euler's totient function, and compute the totients up to $n$ with a sieve;
+- prove the product formula for Euler's phi function, and compute its values up to $n$ with a sieve;
 - bound a count from above and from below with the first terms of the alternating sum.
 
 ## Prerequisites
 
-You need Chapters 1 and 2: the [[sum-rule|sum rule]], [[double-counting|double counting]], the count $n^k$ of functions, the count $n!$ of [[permutation|permutations]] and the [[combination|$k$-subsets]] of an $n$-set. From F1 you need [[union|unions]], [[intersection|intersections]] and [[complement|complements]] of sets, [[surjective]] functions, the [[binomial-coefficient|binomial coefficients]] and the binomial theorem of F1 Chapter 7, and the [[greatest-common-divisor|greatest common divisor]] of F1 Chapter 8. Section 3 ends with a Link section to N1 that uses the number $e$; the rest of the chapter does not need it.
+You need Chapters 1 and 2: the [[sum-rule|sum rule]], [[double-counting|double counting]], the count $n^k$ of functions, the count $n!$ of [[permutation|permutations]] and the [[combination|$k$-subsets]] of an $n$-set. From F1 you need [[union|unions]], [[intersection|intersections]] and [[complement|complements]] of sets, [[surjective]] functions, and the [[binomial-coefficient|binomial coefficients]] and the binomial theorem of F1 Chapter 7. You also need the [[greatest-common-divisor|greatest common divisor]] of F1 Chapter 8, and the [[prime|primes]] and [[euler-phi|Euler's phi function]] of F1 Chapter 9. Section 3 ends with a Link section to N1 that uses the number $e$; the rest of the chapter does not need it.

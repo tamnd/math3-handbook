@@ -984,10 +984,6 @@ symbols:
     meaning: the number of surjections from an n-set onto a k-set, as \operatorname{Sur}(n, k)
     concept: surjection-count
     volume: D1
-  - latex: '\varphi(.)'
-    meaning: Euler's totient of n, the number of m in [n] with \gcd(m, n) = 1
-    concept: euler-totient
-    volume: D1
   # N1 Calculus, Chapter 13
   - latex: '\operatorname{fl}(.)'
     meaning: the floating point number nearest to a real number x

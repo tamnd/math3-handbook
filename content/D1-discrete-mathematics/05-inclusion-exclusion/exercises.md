@@ -88,9 +88,9 @@ Keep the notation of Section 6, and let $N_k$ be the number of elements of $U$ w
 :::
 
 ::: exercise exr:ie-totient-product {level=3}
-1. Prove from @thm:totient-formula that $\varphi(mn) = \varphi(m) \varphi(n)$ when $\gcd(m, n) = 1$. Give an example that shows the condition is needed.
+1. Prove @prop:pc-phi-multiplicative again, from @thm:totient-formula. Where does the proof use the condition $\gcd(m, n) = 1$?
 2. Prove that $\sum_{d \mid n} \varphi(d) = n$, the sum over the positive divisors $d$ of $n$. (Hint: sort the numbers $m \in [n]$ by $d = \gcd(m, n)$, and show that there are $\varphi(n/d)$ of them for each $d$.)
-3. Check part 2 for $n = 12$, and explain it with the fractions $m/12$ in lowest terms.
+3. Check part 2 for $n = 30$.
 :::
 
 ::: exercise exr:ie-no-successions {level=3}

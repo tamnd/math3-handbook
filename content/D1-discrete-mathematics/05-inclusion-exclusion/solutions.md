@@ -30,7 +30,7 @@ title: Solutions
 
 ::: answer chk:ie-totient
 1. $\varphi(36) = 36 \cdot \frac12 \cdot \frac23 = 12$, $\varphi(49) = 49 \cdot \frac67 = 42$, and $\varphi(210) = 210 \cdot \frac12 \cdot \frac23 \cdot \frac45 \cdot \frac67 = 48$.
-2. Only for $n = 1$ and $n = 2$, where $\varphi(n) = 1$. Let $q_1, \dots, q_r$ be the primes of $n$. @thm:totient-formula gives $\varphi(n) = \frac{n}{q_1 \cdots q_r} (q_1 - 1) \cdots (q_r - 1)$, and the first factor is an integer. If an odd prime divides $n$, one factor $q_i - 1$ is even. Otherwise $n = 2^a$ and $\varphi(n) = 2^{a-1}$, which is even for $a \ge 2$.
+2. Such an $n$ has a divisor $d$ with $1 < d < n$. Then $d$ and $n$ are two numbers in $[n]$ that are not coprime to $n$, so $\varphi(n) \le n - 2$. For $n = 4$ equality holds.
 3. The fraction $m/60$ is in lowest terms exactly when $\gcd(m, 60) = 1$, so there are $\varphi(60) = 60 \cdot \frac12 \cdot \frac23 \cdot \frac45 = 16$.
 :::
 
@@ -138,9 +138,9 @@ In the first proof the lemma gives `φ (2 ^ 3) = 2 ^ (3 - 1) * (2 - 1)`, and `si
 :::
 
 ::: solution exr:ie-totient-product
-1. Hint: when $\gcd(m, n) = 1$, the primes of $mn$ are those of $m$ and those of $n$, and no prime is in both lists. So the product in @eq:ie-totient splits into a product for $m$ and one for $n$. For $m = n = 2$, $\varphi(4) = 2$ but $\varphi(2)^2 = 1$.
+1. Hint: when $\gcd(m, n) = 1$, the primes of $mn$ are those of $m$ and those of $n$, and no prime is in both lists. So the product in @eq:ie-totient splits into a product for $m$ and one for $n$. If a prime $p$ divides both $m$ and $n$, the factor $1 - 1/p$ appears once in $\varphi(mn)$ but twice in $\varphi(m) \varphi(n)$.
 2. Hint: the numbers $m \in [n]$ with $\gcd(m, n) = d$ are the $m = d m'$ with $m' \in [n/d]$ and $\gcd(m', n/d) = 1$. So there are $\varphi(n/d)$ of them, and as $d$ runs over the divisors of $n$, so does $n/d$.
-3. $\varphi(1) + \varphi(2) + \varphi(3) + \varphi(4) + \varphi(6) + \varphi(12) = 1 + 1 + 2 + 2 + 2 + 4 = 12$. In lowest terms, the 12 fractions $m/12$ have the denominators 1, 2, 3, 4, 6 and 12, and exactly $\varphi(d)$ of them have the denominator $d$.
+3. The divisors of 30 are 1, 2, 3, 5, 6, 10, 15 and 30, and $1 + 1 + 2 + 4 + 2 + 4 + 8 + 8 = 30$.
 :::
 
 ::: solution exr:ie-no-successions

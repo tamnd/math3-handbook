@@ -1,24 +1,22 @@
 ---
-title: Euler's totient function
+title: Euler's phi function
 ---
 
 Which fractions $m/12$ with $1 \le m \le 12$ are already in lowest terms? Those with $\gcd(m, 12) = 1$: the numerators 1, 5, 7 and 11. The number of such $m$ is a basic function of number theory, and inclusion and exclusion gives a formula for it.
 
-## The definition
+## The function
 
-::: definition def:euler-totient (Euler's totient function)
-For an integer $n \ge 1$, let $\varphi(n)$ be the number of integers $m$ with $1 \le m \le n$ and $\gcd(m, n) = 1$. The function $\varphi$ is **Euler's totient function**.
-:::
-
-So $\varphi(n)$ counts the numbers in $[n]$ that are [[coprime]] to $n$. We have $\varphi(1) = 1$, since $\gcd(1, 1) = 1$, and $\varphi(12) = 4$ from the list above. If $p$ is a prime, each of $1, \dots, p - 1$ is coprime to $p$ and $p$ is not, so $\varphi(p) = p - 1$. The first values are below.
+F1 Chapter 9 defines [[euler-phi|Euler's phi function]] (@def:euler-phi): for an integer $n \ge 1$, $\varphi(n)$ is the number of integers $m$ with $1 \le m \le n$ and $\gcd(m, n) = 1$. It is also called Euler's totient function. So $\varphi(n)$ counts the numbers in $[n]$ that are [[coprime]] to $n$. We have $\varphi(1) = 1$, and $\varphi(p) = p - 1$ for a [[prime]] $p$. The first values are below.
 
 | $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | $\varphi(n)$ | 1 | 1 | 2 | 2 | 4 | 2 | 6 | 4 | 6 | 4 | 10 | 4 |
 
+F1 Chapter 9 computes $\varphi$ with the Chinese remainder theorem: $\varphi(mn) = \varphi(m) \varphi(n)$ when $\gcd(m, n) = 1$ (@prop:pc-phi-multiplicative). Inclusion and exclusion gives a formula directly from the primes of $n$.
+
 ## The product formula
 
-Recall that a prime is an integer $p \ge 2$ whose only positive divisors are 1 and $p$. We need one fact: if $d \ge 2$, then some prime divides $d$. Indeed, the smallest divisor $q \ge 2$ of $d$ is a prime, since a divisor of $q$ between 2 and $q - 1$ would be a smaller divisor of $d$. F1 Chapter 9 proves more: each $n \ge 2$ is a product of primes in one way only.
+We need one fact: if $d \ge 2$, then some prime divides $d$. Indeed, the smallest divisor $q \ge 2$ of $d$ is a prime, since a divisor of $q$ between 2 and $q - 1$ would be a smaller divisor of $d$.
 
 ::: theorem thm:totient-formula (The product formula)
 Let $n \ge 1$, and let $p_1, \dots, p_r$ be the different primes that divide $n$. Then
@@ -40,31 +38,14 @@ The numbers 1 to 30 with the multiples of 2, 3 and 5 crossed out, each prime wit
 :::
 
 ::: example ex:ie-totient-values (Prime powers and others)
-If $n = p^a$ with $p$ prime and $a \ge 1$, the only prime factor is $p$, and $\varphi(p^a) = p^a (1 - 1/p) = p^a - p^{a-1}$. A direct count agrees: the numbers in $[p^a]$ that are not coprime to $p^a$ are the multiples of $p$, and there are $p^{a-1}$ of them. So $\varphi(8) = 4$ and $\varphi(81) = 54$. For $n = 100 = 2^2 \cdot 5^2$, $\varphi(100) = 100 \cdot \frac12 \cdot \frac45 = 40$.
+If $n = p^a$ with $p$ prime and $a \ge 1$, the only prime factor is $p$, and $\varphi(p^a) = p^a (1 - 1/p) = p^a - p^{a-1}$, as the direct count of F1 Chapter 9 gives. So $\varphi(8) = 4$ and $\varphi(81) = 54$. For $n = 100 = 2^2 \cdot 5^2$, $\varphi(100) = 100 \cdot \frac12 \cdot \frac45 = 40$.
 :::
 
-The formula depends only on the set of prime factors and on $n$, not on the exponents. It also shows that $\varphi(mn) = \varphi(m) \varphi(n)$ when $\gcd(m, n) = 1$, since then the primes of $mn$ are those of $m$ together with those of $n$, with none in common; @exr:ie-totient-product asks for the details.
+The formula depends only on the set of prime factors and on $n$, not on the exponents. It gives a second proof of @prop:pc-phi-multiplicative: when $\gcd(m, n) = 1$, the primes of $mn$ are those of $m$ together with those of $n$, with none in common. @exr:ie-totient-product asks for the details.
 
 ## Sieves
 
-The Greek scholar Eratosthenes found the primes up to $n$ by crossing out. Keep 2 and cross out its larger multiples; keep the next number not crossed out, 3, and cross out its multiples; and so on. Each number that survives is a prime, since no smaller prime divides it. The program below does this, and starts the crossing out for $p$ at $p^2$, since a smaller multiple $kp$ with $k < p$ has a prime factor less than $p$ and was crossed out before.
-
-```go file=examples/D1/sieve/sieve.go region=eratosthenes
-composite := make([]bool, n+1)
-var primes []int
-for p := 2; p <= n; p++ {
-    if composite[p] {
-        continue // a smaller prime divides p
-    }
-    primes = append(primes, p)
-    for m := p * p; m <= n; m += p { // the multiples below p*p are already crossed out
-        composite[m] = true
-    }
-}
-return primes
-```
-
-The same idea computes $\varphi(m)$ for all $m \le n$ at once, without factoring each $m$. Start with $\varphi(m) = m$ and multiply by $1 - 1/p$ once for each prime $p$ that divides $m$.
+The sieve of Eratosthenes in F1 Chapter 9 (@alg:sieve) lists the primes up to $n$: keep each number that is not yet crossed out, and cross out its larger multiples. The same idea computes $\varphi(m)$ for all $m \le n$ at once, without factoring each $m$. Start with $\varphi(m) = m$ and multiply by $1 - 1/p$ once for each prime $p$ that divides $m$.
 
 ::: algorithm alg:totient-sieve (The totient sieve)
 Input: an integer $n \ge 1$. Output: $\varphi(m)$ for $1 \le m \le n$.
@@ -100,6 +81,6 @@ The tests check the sieve against a count of the $m$ with $\gcd(m, n) = 1$ for e
 
 ::: check chk:ie-totient
 1. Compute $\varphi(36)$, $\varphi(49)$ and $\varphi(210)$.
-2. For which $n$ is $\varphi(n)$ odd?
+2. Show that $\varphi(n) \le n - 2$ when $n \ge 3$ is not a prime.
 3. How many fractions $m/60$ with $1 \le m \le 60$ are in lowest terms?
 :::

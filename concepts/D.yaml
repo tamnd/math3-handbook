@@ -171,13 +171,3 @@
     en: [surjection numbers]
   home: D1/05-inclusion-exclusion/04-surjections
   prerequisites: [surjective, inclusion-exclusion]
-- id: euler-totient
-  term:
-    en: Euler's totient function
-    vi: hàm phi Euler
-  forms:
-    en: [totient, Euler's totient, totient function]
-    vi: [phi Euler]
-  home: D1/05-inclusion-exclusion/05-euler-totient
-  prerequisites: [greatest-common-divisor, coprime, inclusion-exclusion]
-  mathlib: Nat.totient
