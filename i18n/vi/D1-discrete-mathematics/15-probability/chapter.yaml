@@ -1,0 +1,9 @@
+title: Xác suất rời rạc
+budget: 28
+concepts: [finite-probability-space, event-finite, conditional-probability-finite, independent-events-finite, random-variable-finite, indicator-variable, expectation-finite, variance-finite, probabilistic-method, graph-cut]
+figures: [d1-sample-space-dice, d1-conditional-tree, d1-bayes-test, d1-monty-hall, d1-indicator-sum, d1-birthday-curve, d1-coupon-collector, d1-binomial-bars, d1-large-cut]
+sources: [grinstead1997, feller1968, blitzstein2019, lovasz2003, alon2016, bayes1763, chebyshev1867, selvin1975, erdos1947, hoare1962]
+source: content/D1-discrete-mathematics/15-probability/chapter.yaml
+source_hash: "caa8295e"
+translator: agent
+reviewed_by: ""
