@@ -1181,3 +1181,79 @@
     en: [share of the variance]
   home: A1/14-data-pca/03-principal-components
   prerequisites: [principal-direction]
+- id: direct-sum-family
+  term:
+    en: direct sum of subspaces
+    vi: tổng trực tiếp của các không gian con
+  forms:
+    en: [direct sums of subspaces]
+  home: A2/04-invariant-subspaces/01-inv-direct-sums
+  prerequisites: [direct-sum, basis, dimension]
+  mathlib: DirectSum.IsInternal
+- id: external-direct-sum
+  term:
+    en: external direct sum
+    vi: tổng trực tiếp ngoài
+  forms:
+    en: [external direct sums]
+  home: A2/04-invariant-subspaces/01-inv-direct-sums
+  prerequisites: [direct-sum-family, vector-space]
+- id: complementary-subspace
+  term:
+    en: complement
+    vi: phần bù
+  forms:
+    en: [complements, complementary subspace, complementary subspaces]
+  home: A2/04-invariant-subspaces/02-inv-projections
+  prerequisites: [direct-sum, basis]
+  mathlib: Submodule.exists_isCompl
+- id: projection-operator
+  term:
+    en: projection
+    vi: phép chiếu
+  forms:
+    en: [projections]
+  home: A2/04-invariant-subspaces/02-inv-projections
+  prerequisites: [complementary-subspace, projection-matrix, linear-map]
+  mathlib: LinearMap.IsProj
+- id: invariant-subspace
+  term:
+    en: invariant subspace
+    vi: không gian con bất biến
+  forms:
+    en: [invariant subspaces]
+  home: A2/04-invariant-subspaces/03-inv-invariant
+  prerequisites: [subspace, linear-map, eigenspace]
+  mathlib: Module.End.invtSubmodule
+- id: restriction-operator
+  term:
+    en: restriction
+    vi: thu hẹp
+  forms:
+    en: [restrictions]
+  home: A2/04-invariant-subspaces/03-inv-invariant
+  prerequisites: [invariant-subspace]
+- id: quotient-operator
+  term:
+    en: quotient operator
+    vi: toán tử thương
+  forms:
+    en: [quotient operators]
+  home: A2/04-invariant-subspaces/04-inv-block-triangular
+  prerequisites: [invariant-subspace]
+- id: flag
+  term:
+    en: flag
+    vi: cờ
+  forms:
+    en: [flags]
+  home: A2/04-invariant-subspaces/05-inv-triangularization
+  prerequisites: [subspace, dimension]
+- id: triangularizable
+  term:
+    en: triangularizable
+    vi: tam giác hóa được
+  forms:
+    en: [triangularizable operator, triangularizable matrix]
+  home: A2/04-invariant-subspaces/05-inv-triangularization
+  prerequisites: [flag, invariant-subspace, characteristic-polynomial, similar-matrices]

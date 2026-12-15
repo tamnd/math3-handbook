@@ -1534,3 +1534,16 @@ symbols:
     meaning: the winding number of a closed curve around a point
     concept: winding-number
     volume: N2
+  # A2 Advanced Linear Algebra, Chapter 4
+  - latex: '. \oplus \dots \oplus .'
+    meaning: the direct sum of several spaces, internal or external
+    concept: direct-sum-family
+    volume: A2
+  - latex: '.|_{.}'
+    meaning: the restriction of an operator to an invariant subspace
+    concept: restriction-operator
+    volume: A2
+  - latex: 'T/U'
+    meaning: the operator that T gives on the quotient space V/U
+    concept: quotient-operator
+    volume: A2

@@ -1,0 +1,12 @@
+key: schur1909
+type: article
+authors: [Issai Schur]
+title: Über die charakteristischen Wurzeln einer linearen Substitution mit einer Anwendung auf die Theorie der Integralgleichungen
+journal: Mathematische Annalen
+volume: 66
+number: 4
+year: 1909
+pages: 488-510
+doi: 10.1007/BF01450045
+open: false
+note: In German. Proves that every complex square matrix is unitarily similar to a triangular one, and uses it to bound the sum of the squares of the eigenvalues.

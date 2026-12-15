@@ -1,0 +1,11 @@
+key: enflo1987
+type: article
+authors: [Per Enflo]
+title: On the invariant subspace problem for Banach spaces
+journal: Acta Mathematica
+volume: 158
+year: 1987
+pages: 213-313
+doi: 10.1007/BF02392260
+open: false
+note: Builds a bounded operator on a Banach space with no closed invariant subspace other than the zero subspace and the whole space. The question for Hilbert space is still open.
