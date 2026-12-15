@@ -1,0 +1,9 @@
+title: "Ước chung lớn nhất và bội chung nhỏ nhất"
+budget: 20
+concepts: [gcd-of-numbers, coprime-numbers, lcm-of-numbers]
+figures: [s10-gcl-opening, s10-gcl-divisors, s10-gcl-buses, s10-gcl-primes, s10-gcl-squares]
+sources: [joyce1996d, rusczyk2011, kodaira1992, hardy2008, stillwell2010, vandewalle2019]
+source: content/S10-integers-and-rational-numbers/08-gcd-lcm/chapter.yaml
+source_hash: "84016bbd"
+translator: agent
+reviewed_by: ""
