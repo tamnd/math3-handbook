@@ -9,10 +9,10 @@ lean_lib: S10
 chapters:
   - 01-below-zero
   - 02-opposites-absolute-value
-  - 03-adding
-  - 04-subtracting
-  - 05-multiplying
-  - 06-dividing
+  - 03-adding-integers
+  - 04-subtracting-integers
+  - 05-multiplying-integers
+  - 06-dividing-integers
   - 07-primes
   - 08-gcd-lcm
   - 09-rational-numbers

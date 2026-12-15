@@ -1544,7 +1544,7 @@
     vi: cặp triệt tiêu
   forms:
     en: [zero pairs]
-  home: S10/03-adding/02-zero-pairs
+  home: S10/03-adding-integers/02-zero-pairs
   prerequisites: [opposite-number]
 # Chapter 4
 - id: distance-between-numbers
@@ -1553,7 +1553,7 @@
     vi: khoảng cách giữa hai số
   forms:
     en: [distance between]
-  home: S10/04-subtracting/04-distance-between-numbers
+  home: S10/04-subtracting-integers/04-distance-between-numbers
   prerequisites: [absolute-value-as-distance]
 # Chapter 7
 - id: factor-tree
