@@ -10,6 +10,9 @@ Four properties of a relation on a set appear again and again. Each one is a sta
 The relation $R$ is **reflexive** if $a \mathrel{R} a$ for each $a \in A$.
 :::
 
+::: lean def:reflexive
+:::
+
 ::: definition def:rel-symmetric (Symmetric relation)
 The relation $R$ is **symmetric** if for all $a, b \in A$, $a \mathrel{R} b$ implies $b \mathrel{R} a$.
 :::

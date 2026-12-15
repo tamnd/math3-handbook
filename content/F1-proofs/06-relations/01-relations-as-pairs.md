@@ -10,6 +10,9 @@ Take the numbers 1 to 6 and ask, for each pair, whether the first number divides
 Let $A$ and $B$ be sets. A **relation** from $A$ to $B$ is a subset $R$ of the Cartesian product $A \times B$. When $(a, b) \in R$ we write $a \mathrel{R} b$ and say that $a$ is related to $b$. A relation from $A$ to $A$ is a relation on $A$.
 :::
 
+::: lean def:relation
+:::
+
 So a relation is a set of ordered pairs, nothing more. The definition does not ask for a formula or a rule. Any subset of $A \times B$ is a relation, also the empty set and the whole product. In practice we often give a relation by a condition, and then $R$ is the set of the pairs that satisfy the condition.
 
 ::: example ex:rel-divides (Divisibility on six numbers)

@@ -1,7 +1,7 @@
 ---
 title: Phân hoạch
 source: content/F1-proofs/06-relations/04-partitions.md
-source_hash: "2952dfab"
+source_hash: "60e0ced9"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Cho $A$ là một tập.
 Về các lớp, lấy $a \in A$ và gọi $S$ là khối chứa $a$. Khi đó $x \approx a$ nghĩa là $x$ nằm trong khối chứa $a$, tức là $x \in S$. Vậy lớp của $a$ là $S$. Mỗi khối khác rỗng, nên mỗi khối chứa một $a$ nào đó và là lớp của $a$ ấy.
 
 3. Bắt đầu từ $\sim$. Trong phân hoạch thành các lớp, $a$ và $b$ nằm trong cùng một khối đúng khi $[a] = [b]$, tức là khi $a \sim b$, theo @prop:class-equal-or-disjoint. Vậy quan hệ ở phần 2 lại là $\sim$. Bắt đầu từ $\mathcal{P}$. Theo phần 2, các lớp của quan hệ “cùng khối” là các khối của $\mathcal{P}$, nên ta nhận lại $\mathcal{P}$.
+:::
+
+::: lean thm:equivalence-partition
 :::
 
 Như vậy, cho một quan hệ tương đương trên $A$ cũng chính là cho một phân hoạch của $A$. Đôi khi quan hệ dễ mô tả hơn, như với đồng dư, và đôi khi phân hoạch dễ mô tả hơn, như với các nhóm học sinh.

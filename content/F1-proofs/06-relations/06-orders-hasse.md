@@ -10,6 +10,9 @@ Equivalence relations say when two objects are alike. Order relations say when o
 A **partial order** on a set $A$ is a relation on $A$ that is reflexive, antisymmetric and transitive. A set with a partial order is a partially ordered set, or poset.
 :::
 
+::: lean def:partial-order
+:::
+
 We often write $a \preceq b$ for a partial order and read it as "$a$ is below $b$" or "$a$ comes before $b$". We write $a \prec b$ when $a \preceq b$ and $a \neq b$. For $\leq$ on numbers, $\prec$ is $<$, and for $\subseteq$ on sets, $\prec$ is the proper inclusion $\subsetneq$.
 
 ::: example ex:rel-partial-orders (Partial orders)

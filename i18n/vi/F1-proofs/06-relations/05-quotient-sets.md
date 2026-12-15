@@ -1,7 +1,7 @@
 ---
 title: Tập thương và hàm xác định tốt
 source: content/F1-proofs/06-relations/05-quotient-sets.md
-source_hash: "39f5429b"
+source_hash: "c07f1dd4"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Khi đó có đúng một hàm $\bar g \colon A/{\sim} \to B$ với $\bar g([a])
 Ta định nghĩa $\bar g$ qua đồ thị của nó, như trong @def:function: gọi $\Gamma$ là tập các cặp $([a], g(a))$ với $a \in A$. Ta kiểm tra rằng mỗi lớp $C \in A/{\sim}$ là thành phần thứ nhất của đúng một cặp của $\Gamma$. Có ít nhất một cặp như vậy, vì $C = [a]$ với một $a$ nào đó. Giả sử $([a], g(a))$ và $([a'], g(a'))$ là hai cặp của $\Gamma$ với $[a] = [a']$. Khi đó $a \sim a'$ theo @prop:class-equal-or-disjoint, nên $g(a) = g(a')$ theo giả thiết, và hai cặp bằng nhau. Vậy $\Gamma$ là đồ thị của một hàm $\bar g$, và $\bar g([a]) = g(a)$.
 
 Nếu $h$ là một hàm khác với $h([a]) = g(a)$ cho mỗi $a$, thì $h$ và $\bar g$ trùng nhau tại mỗi lớp, vì mỗi lớp có dạng $[a]$. Vậy $h = \bar g$ theo @prop:fun-equal-functions.
+:::
+
+::: lean prop:well-defined-quotient-map
 :::
 
 Khi ta định nghĩa một hàm trên một tập thương bằng một công thức theo đại diện, chứng minh rằng công thức xác định tốt chính là việc kiểm tra giả thiết của @prop:well-defined-quotient-map.

@@ -1,7 +1,7 @@
 ---
 title: Cận trên và cận trên nhỏ nhất
 source: content/F1-proofs/06-relations/07-upper-bounds.md
-source_hash: "ae8bb00a"
+source_hash: "00fd3b7c"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Cho $S \subseteq A$.
 2. Gọi $g$ là phần tử lớn nhất và $m$ là một phần tử tối đại của $S$. Khi đó $m \preceq g$. Vì $m$ tối đại, không thể có $m \prec g$, nên $m = g$. Và bản thân $g$ là tối đại: nếu $g \prec x$ với $x \in S$, thì cũng có $x \preceq g$, nên $x = g$ theo tính phản đối xứng, mâu thuẫn với $g \neq x$.
 
 3. Giả sử $m$ tối đại và $x \in S$. Thứ tự là toàn phần, nên $x \preceq m$ hoặc $m \preceq x$. Trong trường hợp thứ hai, $m = x$, vì không thể có $m \prec x$. Trong cả hai trường hợp, $x \preceq m$.
+:::
+
+::: lean prop:rel-greatest-unique
 :::
 
 ## Cận trên

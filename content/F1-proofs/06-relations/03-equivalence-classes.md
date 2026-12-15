@@ -78,6 +78,9 @@ Conversely, suppose $a \sim b$. We prove $[a] \subseteq [b]$. Let $x \in [a]$. T
 3. Let $x \in [a] \cap [b]$. Then $x \sim a$ and $x \sim b$. By symmetry $a \sim x$, and by transitivity $a \sim b$. Part 2 gives $[a] = [b]$.
 :::
 
+::: lean prop:class-equal-or-disjoint
+:::
+
 The proof uses each of the three properties once: reflexivity in part 1, transitivity and symmetry in part 2. Part 2 is the rule that you use most: to show that two classes are equal, show that two representatives are equivalent.
 
 ::: check chk:rel-equivalence

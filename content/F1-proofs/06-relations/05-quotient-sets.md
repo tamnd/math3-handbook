@@ -42,6 +42,9 @@ We define $\bar g$ by its graph, as in @def:function: let $\Gamma$ be the set of
 If $h$ is another function with $h([a]) = g(a)$ for each $a$, then $h$ and $\bar g$ agree at each class, since each class has the form $[a]$. So $h = \bar g$ by @prop:fun-equal-functions.
 :::
 
+::: lean prop:well-defined-quotient-map
+:::
+
 When we define a function on a quotient set by a formula in a representative, the proof that the formula is well defined is the check of the hypothesis of @prop:well-defined-quotient-map.
 
 ::: example ex:rel-addition-mod-n (Addition and multiplication modulo n)

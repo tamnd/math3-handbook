@@ -1,7 +1,7 @@
 ---
 title: Quan hệ phản xạ, đối xứng, phản đối xứng và bắc cầu
 source: content/F1-proofs/06-relations/02-relation-properties.md
-source_hash: "0865bef2"
+source_hash: "5a35f72d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Có bốn tính chất của một quan hệ trên một tập xuất hiện l�
 
 ::: definition def:reflexive (Quan hệ phản xạ)
 Quan hệ $R$ là **phản xạ** nếu $a \mathrel{R} a$ với mọi $a \in A$.
+:::
+
+::: lean def:reflexive
 :::
 
 ::: definition def:rel-symmetric (Quan hệ đối xứng)

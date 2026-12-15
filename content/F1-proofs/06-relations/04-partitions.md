@@ -46,6 +46,9 @@ For the classes, let $a \in A$ and let $S$ be the block of $a$. Then $x \approx 
 3. Start from $\sim$. In the partition into classes, $a$ and $b$ lie in the same block exactly when $[a] = [b]$, that is, when $a \sim b$, by @prop:class-equal-or-disjoint. So the relation of part 2 is $\sim$ again. Start from $\mathcal{P}$. By part 2 the classes of the relation "same block" are the blocks of $\mathcal{P}$, so we get $\mathcal{P}$ back.
 :::
 
+::: lean thm:equivalence-partition
+:::
+
 So to give an equivalence relation on $A$ is the same as to give a partition of $A$. Sometimes the relation is easier to describe, as for congruences, and sometimes the partition is, as for groups of students.
 
 ::: example ex:rel-partition-to-relation (From a partition to its relation)

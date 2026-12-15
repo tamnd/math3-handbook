@@ -1,7 +1,7 @@
 ---
 title: Quan hệ là tập các cặp
 source: content/F1-proofs/06-relations/01-relations-as-pairs.md
-source_hash: "5c550960"
+source_hash: "812af78f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Lấy các số từ 1 đến 6, và với mỗi cặp số, hỏi xem số th�
 
 ::: definition def:relation (Quan hệ)
 Cho $A$ và $B$ là hai tập hợp. Một **quan hệ** từ $A$ đến $B$ là một tập con $R$ của tích Descartes $A \times B$. Khi $(a, b) \in R$, ta viết $a \mathrel{R} b$ và nói rằng $a$ có quan hệ với $b$. Một quan hệ từ $A$ đến $A$ được gọi là một quan hệ trên $A$.
+:::
+
+::: lean def:relation
 :::
 
 Như vậy, một quan hệ chỉ là một tập các cặp có thứ tự, không hơn. Định nghĩa không đòi hỏi một công thức hay một quy tắc nào. Mọi tập con của $A \times B$ đều là một quan hệ, kể cả tập rỗng và toàn bộ tích. Trong thực hành, ta thường cho một quan hệ bằng một điều kiện, và khi đó $R$ là tập các cặp thỏa mãn điều kiện ấy.

@@ -1,7 +1,7 @@
 ---
 title: Quan hệ tương đương và lớp tương đương
 source: content/F1-proofs/06-relations/03-equivalence-classes.md
-source_hash: "c061ef9d"
+source_hash: "a21c5495"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,6 +80,9 @@ Cho $\sim$ là một quan hệ tương đương trên $A$ và cho $a, b \in A$.
 Ngược lại, giả sử $a \sim b$. Ta chứng minh $[a] \subseteq [b]$. Lấy $x \in [a]$. Khi đó $x \sim a$ và $a \sim b$, nên $x \sim b$ theo tính bắc cầu, và $x \in [b]$. Theo tính đối xứng $b \sim a$, nên cùng lập luận đó với $a$ và $b$ đổi chỗ cho ta $[b] \subseteq [a]$. Do đó $[a] = [b]$.
 
 3. Lấy $x \in [a] \cap [b]$. Khi đó $x \sim a$ và $x \sim b$. Theo tính đối xứng $a \sim x$, và theo tính bắc cầu $a \sim b$. Phần 2 cho $[a] = [b]$.
+:::
+
+::: lean prop:class-equal-or-disjoint
 :::
 
 Chứng minh dùng mỗi tính chất trong ba tính chất một lần: tính phản xạ ở phần 1, tính bắc cầu và tính đối xứng ở phần 2. Phần 2 là quy tắc mà bạn dùng nhiều nhất: để chứng tỏ hai lớp bằng nhau, hãy chứng tỏ hai đại diện tương đương với nhau.

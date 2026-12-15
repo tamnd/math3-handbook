@@ -37,6 +37,9 @@ Let $S \subseteq A$.
 3. Let $m$ be maximal and $x \in S$. The order is total, so $x \preceq m$ or $m \preceq x$. In the second case $m = x$, since $m \prec x$ is impossible. In both cases $x \preceq m$.
 :::
 
+::: lean prop:rel-greatest-unique
+:::
+
 ## Upper bounds
 
 ::: definition def:upper-bound (Upper and lower bounds)

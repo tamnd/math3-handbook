@@ -1,7 +1,7 @@
 ---
 title: Thứ tự bộ phận và thứ tự toàn phần
 source: content/F1-proofs/06-relations/06-orders-hasse.md
-source_hash: "8c55b536"
+source_hash: "aee87515"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Quan hệ tương đương cho biết khi nào hai đối tượng giống nhau.
 
 ::: definition def:partial-order (Thứ tự bộ phận)
 Một **thứ tự bộ phận** trên một tập $A$ là một quan hệ trên $A$ có tính phản xạ, phản đối xứng và bắc cầu. Một tập cùng với một thứ tự bộ phận được gọi là một tập sắp thứ tự bộ phận, hay gọi tắt là poset.
+:::
+
+::: lean def:partial-order
 :::
 
 Ta thường viết $a \preceq b$ cho một thứ tự bộ phận và đọc là “$a$ nằm dưới $b$” hoặc “$a$ đứng trước $b$”. Ta viết $a \prec b$ khi $a \preceq b$ và $a \neq b$. Với $\leq$ trên các số, $\prec$ là $<$, và với $\subseteq$ trên các tập, $\prec$ là bao hàm thực sự $\subsetneq$.
