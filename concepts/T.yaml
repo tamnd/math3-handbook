@@ -505,3 +505,38 @@
     en: [periodic continued fractions, periodic expansion, purely periodic]
   home: T1/07-continued-fractions/05-cfr-periodic
   prerequisites: [continued-fraction, quadratic-irrational]
+# T1 Elementary Number Theory, Chapter 8
+- id: pell-equation
+  term:
+    en: Pell's equation
+    vi: phương trình Pell
+  forms:
+    en: [Pell equation, Pell equations]
+  home: T1/08-pell/01-pell-history
+  prerequisites: [quadratic-irrational]
+  mathlib: Pell.Solution₁
+- id: fundamental-solution
+  term:
+    en: fundamental solution
+    vi: nghiệm cơ bản
+  forms:
+    en: [fundamental solutions]
+  home: T1/08-pell/04-pell-all
+  prerequisites: [pell-equation]
+  mathlib: Pell.IsFundamental
+- id: chakravala-method
+  term:
+    en: chakravala method
+    vi: phương pháp chakravala
+  forms:
+    en: [chakravala]
+  home: T1/08-pell/05-pell-chakravala
+  prerequisites: [pell-equation, cf-convergent]
+- id: negative-pell-equation
+  term:
+    en: negative Pell equation
+    vi: phương trình Pell âm
+  forms:
+    en: [negative Pell equations]
+  home: T1/08-pell/06-pell-general
+  prerequisites: [pell-equation, periodic-continued-fraction]

@@ -244,6 +244,8 @@ symbols:
         scope: N3
       - meaning: the norm a^2 + b^2 of a Gaussian integer a + bi
         scope: T1/06-sums-of-squares
+      - meaning: the norm x^2 - d y^2 of x + y sqrt(d)
+        scope: T1/08-pell
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -2211,6 +2213,15 @@ symbols:
   - latex: 'p_n/q_n'
     meaning: the n-th convergent of a continued fraction, in lowest terms
     concept: cf-convergent
+    volume: T1
+  # T1 Elementary Number Theory, Chapter 8
+  - latex: '\mathbb{Z}[\sqrt d]'
+    meaning: the ring of the numbers x + y sqrt(d) with integers x and y
+    concept: pell-equation
+    volume: T1
+  - latex: 'x_1 + y_1\sqrt d'
+    meaning: the fundamental solution of x^2 - d y^2 = 1, also written ε
+    concept: fundamental-solution
     volume: T1
   # D2 Combinatorics, Chapter 2
   - latex: '\operatorname{PP}(., ., .)'

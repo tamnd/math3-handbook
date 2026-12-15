@@ -1,0 +1,12 @@
+key: williams1965
+type: article
+authors: [Hugh C. Williams, R. A. German, Charles Robert Zarnke]
+title: Solution of the cattle problem of Archimedes
+journal: Mathematics of Computation
+volume: 19
+number: 92
+year: 1965
+pages: 671-674
+doi: 10.1090/S0025-5718-65-99945-X
+open: true
+note: The first complete solution of the cattle problem, computed at the University of Waterloo. The least total number of cattle has 206545 digits.

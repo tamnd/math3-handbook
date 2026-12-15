@@ -1,0 +1,12 @@
+key: lenstra2002
+type: article
+authors: [Hendrik W. Lenstra, Jr.]
+title: Solving the Pell equation
+journal: Notices of the American Mathematical Society
+volume: 49
+number: 2
+year: 2002
+pages: 182-192
+url: https://www.ams.org/notices/200202/fea-lenstra.pdf
+open: true
+note: A survey of the Pell equation and its history. Euler wrongly named it after Pell; Brouncker solved Fermat's challenge; Lagrange gave the first published proof of solvability. Treats the cattle problem of Archimedes, published by Lessing in 1773, with d = 410286423278424, Amthor's solution of 1880 with 206545 digits, and a table of all its solutions.
