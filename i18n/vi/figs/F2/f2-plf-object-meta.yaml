@@ -1,0 +1,5 @@
+# The labels of figs/F2/f2-plf-object-meta.py in Vietnamese.
+'object language: the formulas that the book studies': 'ngôn ngữ đối tượng: các công thức mà cuốn sách nghiên cứu'
+'metalanguage: statements about formulas, proved with the logic of F1': 'siêu ngôn ngữ: các phát biểu về công thức, chứng minh bằng logic của F1'
+'$(p \to q) \text{ is a formula}$': '$(p \to q) \text{ là một công thức}$'
+'$\Gamma \models \varphi \;\Rightarrow\; \Gamma \cup \{\neg \varphi\} \text{ is unsatisfiable}$': '$\Gamma \models \varphi \;\Rightarrow\; \Gamma \cup \{\neg \varphi\} \text{ không thỏa được}$'
