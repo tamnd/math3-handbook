@@ -1,0 +1,9 @@
+title: "Bảng xét dấu: giải bất phương trình"
+budget: 27
+concepts: [sign-chart, polynomial-inequality, rational-inequality, equivalent-inequalities, geometric-mean]
+figures: [s17-sgn-opening, s17-sgn-factors, s17-sgn-chart, s17-sgn-multiplicity, s17-sgn-quartic, s17-sgn-compare, s17-sgn-rational, s17-sgn-abs, s17-sgn-sqrt, s17-sgn-box]
+sources: [miller2026rel, oconnor2000b, cajori1928, rusczyk2008, kodaira1996, gelfand1990b]
+source: content/S17-functions-and-graphs/12-sign-charts/chapter.yaml
+source_hash: "885451a0"
+translator: agent
+reviewed_by: ""
