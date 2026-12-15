@@ -283,6 +283,8 @@ symbols:
     local:
       - meaning: the cycle graph with n vertices, as C_n
         scope: D1
+      - meaning: the Catalan number C_n, the number of binary trees with n nodes
+        scope: D1/07-generating-functions
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -1060,6 +1062,9 @@ symbols:
     meaning: the edge set of a graph G
     concept: graph-edge
     volume: D1
+    local:
+      - meaning: the exponential series, the sum of x^n/n! over n
+        scope: D1/07-generating-functions
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -1080,6 +1085,15 @@ symbols:
   - latex: '\psi'
     meaning: the conjugate (1 - \sqrt{5})/2 of the golden ratio, the other root of x^2 - x - 1
     concept: golden-ratio
+    volume: D1
+  # D1 Discrete Mathematics, Chapter 7
+  - latex: '[x^n]'
+    meaning: the coefficient of x^n in a formal power series, as [x^n] A(x)
+    concept: formal-power-series
+    volume: D1
+  - latex: 'p(.)'
+    meaning: the number of integer partitions of n, as p(n)
+    concept: integer-partition
     volume: D1
   # N1 Calculus, Chapter 13
   - latex: '\operatorname{fl}(.)'

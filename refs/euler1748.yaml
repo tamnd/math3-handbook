@@ -1,0 +1,10 @@
+key: euler1748
+type: book
+authors: [Leonhard Euler]
+title: Introductio in analysin infinitorum, tomus primus
+publisher: Marcum-Michaelem Bousquet
+address: Lausanne
+year: 1748
+url: https://scholarlycommons.pacific.edu/euler-works/101/
+open: true
+note: In Latin. Enestroem number E101. Chapter 16, De partitione numerorum, counts the partitions of a number with infinite products and proves that the partitions into odd parts and into distinct parts are equal in number. An English translation by John Blanton is Introduction to Analysis of the Infinite (Springer, 1988).

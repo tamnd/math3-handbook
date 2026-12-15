@@ -1,0 +1,10 @@
+key: andrews1976
+type: book
+authors: [George E. Andrews]
+title: The Theory of Partitions
+publisher: Addison-Wesley
+series: Encyclopedia of Mathematics and its Applications 2
+year: 1976
+isbn: 978-0-521-63766-4
+open: false
+note: The standard book on integer partitions, reprinted by Cambridge University Press in 1998 (the ISBN is of the reprint). Chapter 1 has Euler's product, the theorem on odd and distinct parts and the pentagonal number theorem.

@@ -1,0 +1,10 @@
+key: franklin1881
+type: article
+authors: [Fabian Franklin]
+title: "Sur le développement du produit infini (1 - x)(1 - x^2)(1 - x^3)(1 - x^4)..."
+journal: Comptes Rendus de l'Académie des Sciences
+volume: 92
+year: 1881
+pages: 448-450
+open: true
+note: In French. A proof of Euler's pentagonal number theorem by a bijection on the partitions into distinct parts, which moves the smallest part or the last diagonal of the Ferrers diagram.

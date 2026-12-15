@@ -1,0 +1,12 @@
+key: wilf2006
+type: book
+authors: [Herbert S. Wilf]
+title: generatingfunctionology
+edition: 3
+publisher: A K Peters
+address: Wellesley, MA
+year: 2006
+isbn: 978-1-56881-279-3
+url: https://www2.math.upenn.edu/~wilf/DownldGF.html
+open: true
+note: A short book on generating functions as a tool for counting. The author made the second edition free to download; Chapters 1 and 2 treat formal power series and the solution of recurrences.

@@ -1,0 +1,11 @@
+key: hardyramanujan1918
+type: article
+authors: [Godfrey H. Hardy, Srinivasa Ramanujan]
+title: Asymptotic formulae in combinatory analysis
+journal: Proceedings of the London Mathematical Society
+volume: s2-17
+year: 1918
+pages: 75-115
+doi: 10.1112/plms/s2-17.1.75
+open: false
+note: Proves the asymptotic formula for the number p(n) of partitions of n and gives a series that computes p(n) exactly for large n.

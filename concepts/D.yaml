@@ -238,6 +238,55 @@
   home: D1/06-recurrence-relations/05-binet
   prerequisites: [fibonacci-number, linear-recurrence]
   mathlib: Real.goldenRatio
+# Chapter 7 Generating functions
+- id: formal-power-series
+  term:
+    en: formal power series
+    vi: chuỗi lũy thừa hình thức
+  forms:
+    en: [formal power series, formal series]
+    vi: [các chuỗi lũy thừa hình thức]
+  home: D1/07-generating-functions/01-formal-power-series
+  prerequisites: [sequence]
+  mathlib: PowerSeries
+- id: ordinary-generating-function
+  term:
+    en: ordinary generating function
+    vi: hàm sinh thường
+  forms:
+    en: [ordinary generating functions, generating function, generating functions]
+    vi: [các hàm sinh thường, hàm sinh]
+  home: D1/07-generating-functions/01-formal-power-series
+  prerequisites: [formal-power-series, sequence]
+- id: catalan-number
+  term:
+    en: Catalan number
+    vi: số Catalan
+  forms:
+    en: [Catalan numbers]
+    vi: [các số Catalan]
+  home: D1/07-generating-functions/04-catalan-numbers
+  prerequisites: [ordinary-generating-function, binomial-coefficient]
+  mathlib: catalan
+- id: integer-partition
+  term:
+    en: integer partition
+    vi: phân hoạch số nguyên
+  forms:
+    en: [integer partitions, partition of an integer]
+    vi: [các phân hoạch số nguyên]
+  home: D1/07-generating-functions/05-integer-partitions
+  prerequisites: [sequence, ordinary-generating-function]
+  mathlib: Nat.Partition
+- id: exponential-generating-function
+  term:
+    en: exponential generating function
+    vi: hàm sinh mũ
+  forms:
+    en: [exponential generating functions]
+    vi: [các hàm sinh mũ]
+  home: D1/07-generating-functions/06-exponential-gf
+  prerequisites: [formal-power-series, binomial-coefficient]
 # Chapter 9 Graphs
 - id: multigraph
   term:

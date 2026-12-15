@@ -1,0 +1,10 @@
+key: glaisher1883
+type: article
+authors: [James W. L. Glaisher]
+title: A theorem in partitions
+journal: Messenger of Mathematics
+volume: 12
+year: 1883
+pages: 158-170
+open: true
+note: Gives a bijection between the partitions into parts not divisible by k and the partitions in which no part occurs k or more times; for k = 2 it matches odd parts with distinct parts.
