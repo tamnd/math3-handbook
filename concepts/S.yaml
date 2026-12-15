@@ -5479,6 +5479,30 @@
   prerequisites: [proportion, line-segment]
 
 # S16 Chapter 12
+- id: section-formula
+  term:
+    en: section formula
+    vi: công thức chia đoạn thẳng
+  forms:
+    en: [section formulas]
+  home: S16/12-coordinate-proofs/01-cop-axes
+  prerequisites: [ratio, line-segment, coordinates]
+- id: coordinate-proof
+  term:
+    en: coordinate proof
+    vi: chứng minh bằng tọa độ
+  forms:
+    en: [coordinate proofs]
+  home: S16/12-coordinate-proofs/03-cop-choosing
+  prerequisites: [proof, coordinates]
+- id: equation-of-a-circle
+  term:
+    en: equation of a circle
+    vi: phương trình đường tròn
+  forms:
+    en: [equations of a circle, equation of the circle]
+  home: S16/12-coordinate-proofs/05-cop-circles
+  prerequisites: [circle, coordinates]
 
 # S17 Functions and Graphs
 - id: function-machine
