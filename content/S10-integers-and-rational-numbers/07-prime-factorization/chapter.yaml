@@ -1,0 +1,5 @@
+title: Every number is a product of primes
+budget: 20
+concepts: [factor-tree, factorization-into-primes]
+figures: [s10-prm-opening, s10-prm-sieve, s10-prm-pairs, s10-prm-ladder, s10-prm-world, s10-prm-divisors]
+sources: [joyce1996b, joyce1996d, hardy2008, rusczyk2011, kodaira1992, stillwell2010, vandewalle2019]

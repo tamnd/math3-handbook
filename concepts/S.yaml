@@ -1618,7 +1618,7 @@
     vi: cây thừa số
   forms:
     en: [factor trees]
-  home: S10/07-primes/02-factor-trees
+  home: S10/07-prime-factorization/02-factor-trees
   prerequisites: []
 - id: factorization-into-primes
   term:
@@ -1626,7 +1626,7 @@
     vi: phân tích ra thừa số nguyên tố
   forms:
     en: [prime factorizations]
-  home: S10/07-primes/02-factor-trees
+  home: S10/07-prime-factorization/02-factor-trees
   prerequisites: [factor-tree]
   mathlib: Nat.primeFactorsList
 # Chapter 8
