@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.54pt" height="94.89pt" viewBox="0 0 374.54 94.89">
 <!-- figure s13-prb-opening from figs/S13/s13-prb-opening.py, function opening; fig:prb-opening -->
-<metadata id="m3-figure">{"name": "s13-prb-opening", "source": "figs/S13/s13-prb-opening.py", "function": "opening", "labels": ["fig:prb-opening"], "sha256": "371874a4514d72ab84336c0cd877c8fe49061a8c9abc2f26e8650ff52575a747", "alt": "Left: a bag with six counters, three marked R for red, two marked B for blue and one marked G for green. Right: a line from 0 to 1 with dots at one sixth for green, one third for blue and one half for red. Under the line the words impossible at 0, even chance at one half and certain at 1."}</metadata>
+<metadata id="m3-figure">{"name": "s13-prb-opening", "source": "figs/S13/s13-prb-opening.py", "function": "opening", "labels": ["fig:prb-opening"], "sha256": "e1d9710921eeff26202cf060bba1236d6d2e73cd5223625c566765ca615928ba", "alt": "Left: a bag with six counters, three marked R for red, two marked B for blue and one marked G for green. Right: a line from 0 to 1 with dots at one sixth for green, one third for blue and one half for red. Under the line the words impossible at 0, even chance at one half and certain at 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

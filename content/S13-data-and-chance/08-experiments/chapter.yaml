@@ -1,0 +1,5 @@
+title: "Experiments: when does the frequency settle down?"
+budget: 24
+concepts: [trial, relative-frequency, relative-frequency-graph, experimental-probability, simulation]
+figures: [s13-frq-opening, s13-frq-die60, s13-frq-settle, s13-frq-pins, s13-frq-sim]
+sources: [bernoulli1713, kerrich1946, freedman2007, grinstead1997, kodaira1992c]

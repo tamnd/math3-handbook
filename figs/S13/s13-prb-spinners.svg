@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.3pt" height="131.82pt" viewBox="0 0 301.3 131.82">
 <!-- figure s13-prb-spinners from figs/S13/s13-prb-spinners.py, function spinners; fig:prb-spinners -->
-<metadata id="m3-figure">{"name": "s13-prb-spinners", "source": "figs/S13/s13-prb-spinners.py", "function": "spinners", "labels": ["fig:prb-spinners"], "sha256": "6a956bdf4974a5fbf4d87d07ad3b48b7dfff94d7ec1cd10cd95936292423bdfd", "alt": "Two spinners. (a) A circle with three parts: R fills the left half, B and G fill a quarter each on the right. An arrow points from the centre. (b) The same circle cut by two lines into four equal quarters: R, R, B and G."}</metadata>
+<metadata id="m3-figure">{"name": "s13-prb-spinners", "source": "figs/S13/s13-prb-spinners.py", "function": "spinners", "labels": ["fig:prb-spinners"], "sha256": "d86280016709bdc9e31cbeb3e6345997fd37a5e8f5a2c01b775ef2037c40c665", "alt": "Two spinners. (a) A circle with three parts: R fills the left half, B and G fill a quarter each on the right. An arrow points from the centre. (b) The same circle cut by two lines into four equal quarters: R, R, B and G."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

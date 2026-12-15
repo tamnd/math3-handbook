@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.81pt" height="150.2pt" viewBox="0 0 293.81 150.2">
 <!-- figure s13-dph-unequal from figs/S13/s13-dph-unequal.py, function unequal; fig:dph-unequal -->
-<metadata id="m3-figure">{"name": "s13-dph-unequal", "source": "figs/S13/s13-dph-unequal.py", "function": "unequal", "labels": ["fig:dph-unequal"], "sha256": "495b7978342082a32e1a5bfcddef313489f50332bbe01f26db587471ca42c545", "alt": "Two pictures of the same 40 ages, in the intervals 0 to 10, 10 to 20, 20 to 30 and 30 to 60 years. (a) The heights are the frequencies 8, 10, 7 and 15, and the last bar, three times as wide, looks like the largest part by far. (b) The heights are the frequencies divided by the widths: 0.8, 1, 0.7 and 0.5 visitors for each year, so each area is the frequency."}</metadata>
+<metadata id="m3-figure">{"name": "s13-dph-unequal", "source": "figs/S13/s13-dph-unequal.py", "function": "unequal", "labels": ["fig:dph-unequal"], "sha256": "77caac8dd5ccf5885a87b9910b0d242cdb3e02bd5f585b153a6e726c8a78b968", "alt": "Two pictures of the same 40 ages, in the intervals 0 to 10, 10 to 20, 20 to 30 and 30 to 60 years. (a) The heights are the frequencies 8, 10, 7 and 15, and the last bar, three times as wide, looks like the largest part by far. (b) The heights are the frequencies divided by the widths: 0.8, 1, 0.7 and 0.5 visitors for each year, so each area is the frequency."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.14pt" height="53.85pt" viewBox="0 0 371.14 53.85">
 <!-- figure s13-prb-scale from figs/S13/s13-prb-scale.py, function scale; fig:prb-scale -->
-<metadata id="m3-figure">{"name": "s13-prb-scale", "source": "figs/S13/s13-prb-scale.py", "function": "scale", "labels": ["fig:prb-scale"], "sha256": "1e29ddb9b5990e6da2bb0f36394aa784f6f0a703ca448789828832b57f203bfc", "alt": "A line from 0 to 1 with five dots: A at 0, B at one sixth, C at one half, D at five sixths and E at 1. Under the line the words impossible, even chance and certain."}</metadata>
+<metadata id="m3-figure">{"name": "s13-prb-scale", "source": "figs/S13/s13-prb-scale.py", "function": "scale", "labels": ["fig:prb-scale"], "sha256": "a42df069ae62fca00796ac4a571cd7780446678a2a060f28fb6a0c51e4d998b3", "alt": "A line from 0 to 1 with five dots: A at 0, B at one sixth, C at one half, D at five sixths and E at 1. Under the line the words impossible, even chance and certain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

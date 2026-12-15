@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.27pt" height="106.36pt" viewBox="0 0 327.27 106.36">
 <!-- figure s13-ask-steps from figs/S13/s13-ask-steps.py, function steps; fig:ask-steps -->
-<metadata id="m3-figure">{"name": "s13-ask-steps", "source": "figs/S13/s13-ask-steps.py", "function": "steps", "labels": ["fig:ask-steps"], "sha256": "37710e0f98e86123f843da976d8a1e79fd0e3aa29a585856be632d84dd942213", "alt": "Four boxes in a square with arrows between them: 1. Ask a question, 2. Collect data, 3. Show the data, 4. Answer the question. An arrow goes from the fourth box back to the first, with the words: a new question."}</metadata>
+<metadata id="m3-figure">{"name": "s13-ask-steps", "source": "figs/S13/s13-ask-steps.py", "function": "steps", "labels": ["fig:ask-steps"], "sha256": "16b2e19bfb19bc43cc38d206775843d1b910dfd14c49a3410f02557b1a30bbb1", "alt": "Four boxes in a square with arrows between them: 1. Ask a question, 2. Collect data, 3. Show the data, 4. Answer the question. An arrow goes from the fourth box back to the first, with the words: a new question."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

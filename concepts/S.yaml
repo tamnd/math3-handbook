@@ -3795,6 +3795,51 @@
 
 # S13 Chapter 8
 
+- id: trial
+  term:
+    en: trial
+    vi: phép thử
+  forms:
+    en: [trials]
+  home: S13/08-experiments/01-frq-relative
+  prerequisites: [probability-of-event]
+
+- id: relative-frequency
+  term:
+    en: relative frequency
+    vi: tần số tương đối
+  forms:
+    en: [relative frequencies]
+  home: S13/08-experiments/01-frq-relative
+  prerequisites: [frequency, trial]
+
+- id: relative-frequency-graph
+  term:
+    en: relative frequency graph
+    vi: đồ thị tần số tương đối
+  forms:
+    en: [relative frequency graphs]
+  home: S13/08-experiments/02-frq-settle
+  prerequisites: [relative-frequency]
+
+- id: experimental-probability
+  term:
+    en: experimental probability
+    vi: xác suất thực nghiệm
+  forms:
+    en: [experimental probabilities]
+  home: S13/08-experiments/03-frq-estimate
+  prerequisites: [relative-frequency, probability-of-event]
+
+- id: simulation
+  term:
+    en: simulation
+    vi: mô phỏng
+  forms:
+    en: [simulations]
+  home: S13/08-experiments/04-frq-simulation
+  prerequisites: [experimental-probability]
+
 # S13 Chapter 9
 
 # S13 Chapter 10

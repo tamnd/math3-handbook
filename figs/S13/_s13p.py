@@ -73,3 +73,39 @@ def dice_grid(c, cell, at=(0.0, 0.0), w: float = 0.42, h: float = 0.32, shade=la
     table(c, rows, at=at, cw=w, rh=h, size=size, top=True, shade={(a, b) for (a, b) in marked})
     assert len(rows) * (len(rows[0])) == 49
     return len(marked)
+
+
+def pin(c, base, up: bool = True, R: float = 0.3, L: float = 0.5, t: float = 0.08):
+    """A drawing pin on the table line through base: point up (the flat head on the table and the spike up) or on
+    its side (resting on the rim of the head and on the tip of the spike)."""
+    import math
+    x, y = base
+    if up:
+        c.polygon([(x - R, y), (x + R, y), (x + R, y + t), (x - R, y + t)], fill=tint("accent", 0.6), color="ink",
+                  width=0.7)
+        c.path([(x, y + t), (x, y + t + L)], color="ink", width=1.1)
+        return
+    th = -math.atan2(R, L)                     # the spike points down to the right, at the angle th
+    u = (math.cos(th), math.sin(th))
+    v = (-u[1], u[0])
+    ctr = (x, y + L * math.sin(-th))           # the tip of the spike and the rim of the head touch the table
+    tip = (ctr[0] + L * u[0], ctr[1] + L * u[1])
+    assert abs(tip[1] - y) < 1e-9 and abs(ctr[1] - R * abs(math.cos(th)) - y) < 1e-9
+    back = (ctr[0] - t * u[0], ctr[1] - t * u[1])
+    c.polygon([(ctr[0] + R * v[0], ctr[1] + R * v[1]), (ctr[0] - R * v[0], ctr[1] - R * v[1]),
+               (back[0] - R * v[0], back[1] - R * v[1]), (back[0] + R * v[0], back[1] + R * v[1])],
+              fill=tint("accent", 0.6), color="ink", width=0.7)
+    c.path([ctr, tip], color="ink", width=1.1)
+
+
+def running(results):
+    """The running relative frequencies f/n of the results (1 for a success, 0 for a failure), for n = 1, 2, ...
+    Each step changes the relative frequency by at most 1/n, the jump of the proposition of Section 2."""
+    out, f = [], 0
+    for n, r in enumerate(results, start=1):
+        assert r in (0, 1)
+        f += r
+        out.append(Fraction(f, n))
+    for n in range(1, len(out)):
+        assert abs(out[n] - out[n - 1]) <= Fraction(1, n + 1)
+    return out
