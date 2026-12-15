@@ -5048,6 +5048,60 @@
 # S22 Chapter 7
 
 # S22 Chapter 8
+- id: parameter-school
+  term:
+    en: parameter
+    vi: tham số
+  forms:
+    en: [parameters]
+  home: S22/08-sampling-distributions/01-sdi-parameter
+  prerequisites: [population]
+- id: statistic-school
+  term:
+    en: statistic
+    vi: thống kê
+  forms:
+    en: [statistics]
+  home: S22/08-sampling-distributions/01-sdi-parameter
+  prerequisites: [sample-of-population, parameter-school]
+- id: sample-proportion
+  term:
+    en: sample proportion
+    vi: tỉ lệ mẫu
+  forms:
+    en: [sample proportions]
+  home: S22/08-sampling-distributions/01-sdi-parameter
+  prerequisites: [statistic-school, relative-frequency]
+- id: sampling-distribution-school
+  term:
+    en: sampling distribution
+    vi: phân phối mẫu
+  forms:
+    en: [sampling distributions]
+  home: S22/08-sampling-distributions/02-sdi-simulation
+  prerequisites: [statistic-school, random-sample, probability-distribution-school]
+- id: independent-random-variables-school
+  term:
+    en: independent random variables
+    vi: các biến ngẫu nhiên độc lập
+  forms:
+    en: [independent random variable]
+  home: S22/08-sampling-distributions/03-sdi-proportion
+  prerequisites: [random-variable-school, independent-events-school]
+- id: standard-error-school
+  term:
+    en: standard error
+    vi: sai số chuẩn
+  forms:
+    en: [standard errors]
+  home: S22/08-sampling-distributions/03-sdi-proportion
+  prerequisites: [sampling-distribution-school, standard-deviation-school]
+- id: central-limit-theorem-school
+  term:
+    en: central limit theorem
+    vi: định lí giới hạn trung tâm
+  home: S22/08-sampling-distributions/05-sdi-clt
+  prerequisites: [standard-error-school, sampling-distribution-school]
 
 # S22 Chapter 9
 

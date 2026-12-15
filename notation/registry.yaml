@@ -564,6 +564,14 @@ symbols:
   # S22 Chapter 7
 
   # S22 Chapter 8
+  - latex: '\hat{p}'
+    meaning: the sample proportion, the proportion of a sample with a property
+    concept: sample-proportion
+    volume: S22
+  - latex: '\operatorname{SE}(.)'
+    meaning: the standard error of a statistic T, the SD of its sampling distribution
+    concept: standard-error-school
+    volume: S22
 
   # S22 Chapter 9
 
