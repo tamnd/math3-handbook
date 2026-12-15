@@ -1,0 +1,3 @@
+# The labels of figs/S9/s9-ivp-two-graphs.py in Vietnamese.
+'(a)~direct: $y = 2 \times x$': '(a)~tỉ lệ thuận: $y = 2 \times x$'
+'(b)~inverse: $y = 12 \div x$': '(b)~tỉ lệ nghịch: $y = 12 \div x$'

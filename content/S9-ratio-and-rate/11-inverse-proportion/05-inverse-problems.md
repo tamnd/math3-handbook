@@ -79,13 +79,13 @@ A floor of 120 cm by 180 cm with square tiles. (a) Tiles with a side of 20 cm: 6
 :::
 
 ::: example ex:ivp-tiles (Tiles on a floor)
-The floor of @fig:ivp-tiles has an area of $120 \times 180 = 21\,600$ square centimetres.
+The floor of @fig:ivp-tiles has an area of $120 \times 180 = 21{,}600$ square centimetres.
 
-- A tile of 20 cm has an area of $20 \times 20 = 400$ square centimetres, and $21\,600 \div 400 = 54$ tiles.
-- A tile of 30 cm has an area of 900 square centimetres, and $21\,600 \div 900 = 24$ tiles.
-- A tile of 60 cm has an area of 3600 square centimetres, and $21\,600 \div 3600 = 6$ tiles.
+- A tile of 20 cm has an area of $20 \times 20 = 400$ square centimetres, and $21{,}600 \div 400 = 54$ tiles.
+- A tile of 30 cm has an area of 900 square centimetres, and $21{,}600 \div 900 = 24$ tiles.
+- A tile of 60 cm has an area of 3600 square centimetres, and $21{,}600 \div 3600 = 6$ tiles.
 
-The area of one tile and the number of tiles are inversely proportional: $400 \times 54$, $900 \times 24$ and $3600 \times 6$ are all 21 600.
+The area of one tile and the number of tiles are inversely proportional: $400 \times 54$, $900 \times 24$ and $3600 \times 6$ are all $21{,}600$.
 :::
 
 Look at the side of a tile instead of its area. From 30 cm to 60 cm, the side doubles, but the number of tiles goes from 24 to 6: it is divided by 4, not by 2. So the side of a tile and the number of tiles are not inversely proportional. The area of a tile is the quantity that goes with the number of tiles. The assumption is that the tiles fit with no gaps and no cut tiles.
