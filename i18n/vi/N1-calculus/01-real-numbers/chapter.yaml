@@ -1,0 +1,9 @@
+title: Số thực
+source: content/N1-calculus/01-real-numbers/chapter.yaml
+source_hash: "b8b81dc7"
+translator: agent
+reviewed_by: ""
+budget: 30
+concepts: [ordered-field, absolute-value, bounded-above, bounded-below, bounded-set, supremum, infimum, complete-ordered-field, real-number, archimedean-property, integer-part, dense-set, interval, dedekind-cut]
+figures: [n1-number-line, n1-abs-distance, n1-triangle-inequality, n1-sup-inf, n1-sup-approx, n1-archimedes, n1-rational-between, n1-root-bisection, n1-nested-intervals, n1-uncountable-thirds, n1-dedekind-cut]
+sources: [rudin1976, abbott2015, spivak2008, dedekind1872, cantor1874, oconnor2005a]
