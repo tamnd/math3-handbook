@@ -2190,6 +2190,7 @@
     vi: tác động nhóm
   forms:
     en: [action, actions, group actions]
+    vi: [tác động]
   home: A3/04-group-actions/01-act-actions
   prerequisites: [group, symmetric-group]
   mathlib: MulAction
@@ -2199,6 +2200,7 @@
     vi: tác động trung thành
   forms:
     en: [faithful, faithful actions]
+    vi: [trung thành]
   home: A3/04-group-actions/01-act-actions
   prerequisites: [group-action, group-kernel]
   mathlib: FaithfulSMul
@@ -2235,6 +2237,7 @@
     vi: tác động bắc cầu
   forms:
     en: [transitive, transitive actions, transitively]
+    vi: [bắc cầu]
   home: A3/04-group-actions/02-act-orbits
   prerequisites: [orbit]
   mathlib: MulAction.IsPretransitive

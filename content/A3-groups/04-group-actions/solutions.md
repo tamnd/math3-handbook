@@ -13,7 +13,7 @@ title: Solutions
 
 ::: answer chk:act-orbits
 1. $\{1, 3\}$, $\{2, 4, 5\}$ and $\{6\}$.
-2. The reflections fix two opposite corners, so $G_1 = \{e, s\}$ with $s = (2\ 4)$, and $G_2 = \{e, r^2 s\}$ with $r^2 s = (1\ 3)$. Since $r \cdot 1 = 2$, part 2 says $G_2 = r G_1 r^{-1} = \{e, rsr^{-1}\}$, and indeed $rsr^{-1} = r^2 s$.
+2. Each of the two diagonal reflections fixes two opposite corners, so $G_1 = \{e, s\}$ with $s = (2\ 4)$, and $G_2 = \{e, r^2 s\}$ with $r^2 s = (1\ 3)$. Since $r \cdot 1 = 2$, part 2 says $G_2 = r G_1 r^{-1} = \{e, rsr^{-1}\}$, and indeed $rsr^{-1} = r^2 s$.
 3. Yes: the powers of $r$ already take 1 to every corner. The action of $\langle r^2 \rangle$ is not transitive; its orbits are $\{1, 3\}$ and $\{2, 4\}$.
 :::
 
