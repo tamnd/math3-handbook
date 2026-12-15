@@ -3385,3 +3385,19 @@
     en: [rational inequalities]
   home: S17/12-sign-charts/03-sgn-rational
   prerequisites: [sign-chart, rational-function]
+- id: equivalent-inequalities
+  term:
+    en: equivalent inequalities
+    vi: bất phương trình tương đương
+  forms:
+    en: [equivalent inequality]
+  home: S17/12-sign-charts/04-sgn-abs-roots
+  prerequisites: [inequality, equivalent-equations]
+- id: geometric-mean
+  term:
+    en: geometric mean
+    vi: trung bình nhân
+  forms:
+    en: [geometric means]
+  home: S17/12-sign-charts/05-sgn-uses
+  prerequisites: [surd]
