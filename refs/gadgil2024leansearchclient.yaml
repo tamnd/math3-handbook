@@ -1,0 +1,10 @@
+key: gadgil2024leansearchclient
+type: software
+authors: [Siddhartha Gadgil]
+last_names: [Gadgil]
+title: "LeanSearchClient: search engines for Lean from within Lean"
+version: 4fb58e7
+year: 2026
+url: https://github.com/leanprover-community/LeanSearchClient
+open: true
+note: The commands #search, #leansearch and #loogle, which send a query to LeanSearch, LeanStateSearch or Loogle and show the answers in the infoview. Mathlib depends on it, so the commands work after import Mathlib. Support for the engine Moogle was removed on 21 October 2025, since the service had closed.

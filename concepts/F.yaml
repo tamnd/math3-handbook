@@ -1846,3 +1846,19 @@
     vi: bổ đề König
   home: F2/04-propositional-completeness/06-psc-konig
   prerequisites: [string-tree, recursive-definition]
+- id: library-search
+  term:
+    en: library search
+    vi: tìm kiếm thư viện
+  forms:
+    en: [library searches]
+  home: F4/06-lemma-search/02-srch-library-search
+  prerequisites: [mathlib, tactic, proof-term]
+- id: type-search
+  term:
+    en: search by pattern
+    vi: tìm kiếm theo mẫu
+  forms:
+    en: [searches by pattern]
+  home: F4/06-lemma-search/03-srch-pattern
+  prerequisites: [mathlib, library-search]

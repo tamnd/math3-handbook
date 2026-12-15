@@ -1,0 +1,10 @@
+key: lean2026librarysearch
+type: software
+authors: [Gabriel Ebner, Joe Hendrix, Kim Morrison]
+last_names: [Ebner, Hendrix, Morrison]
+title: Library search, the tactics exact? and apply? (Lean/Meta/Tactic/LibrarySearch.lean)
+version: v4.36.0
+year: 2026
+url: https://github.com/leanprover/lean4/blob/v4.36.0/src/Lean/Meta/Tactic/LibrarySearch.lean
+open: true
+note: The source of exact? and apply? in Lean 4. The conclusions of the imported declarations go into a lazy discrimination tree, with each iff split into its two directions and deprecated names left out; each candidate is applied to the goal, and solve_by_elim closes the new goals from the hypotheses, to depth 6.

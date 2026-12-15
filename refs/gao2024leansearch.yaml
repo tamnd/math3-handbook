@@ -1,0 +1,10 @@
+key: gao2024leansearch
+type: article
+authors: [Guoxiong Gao, Haocheng Ju, Jiedong Jiang, Zihan Qin, Bin Dong]
+last_names: [Gao, Ju, Jiang, Qin, Dong]
+title: A Semantic Search Engine for Mathlib4
+venue: arXiv:2403.13310
+year: 2024
+url: https://arxiv.org/abs/2403.13310
+open: true
+note: The search engine LeanSearch. The formal statements of Mathlib are translated into informal ones, the pairs are stored in a database, and a query in words is augmented and matched by semantic search. It also gives a benchmark of search engines for Mathlib.

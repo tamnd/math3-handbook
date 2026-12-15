@@ -1,0 +1,10 @@
+key: breitner2026loogle
+type: software
+authors: [Joachim Breitner]
+last_names: [Breitner]
+title: "Loogle: search Lean and Mathlib by the form of a statement"
+year: 2026
+url: https://loogle.lean-lang.org/
+accessed: 2026-12-15
+open: true
+note: The search service by constants, name parts, subexpression patterns with holes and metavariables, and the shape of the conclusion; filters separated by commas must all match. Source at https://github.com/nomeata/loogle. The service runs its own revision of Mathlib, not the pin of this book.

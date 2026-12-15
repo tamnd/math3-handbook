@@ -1,0 +1,5 @@
+title: Finding lemmas
+budget: 22
+concepts: [library-search, type-search]
+figures: [f4-srch-opening, f4-srch-exact-output, f4-srch-unify, f4-srch-cost, f4-srch-loogle-pattern, f4-srch-generalize, f4-srch-worked]
+sources: [lean2026librarysearch, breitner2026loogle, gao2024leansearch, gadgil2024leansearchclient, mathlib2026, mathlib2020, avigad2020mil]

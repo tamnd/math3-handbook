@@ -12,7 +12,7 @@ chapters:
   - 03-tactic-and-term-proofs
   - 04-structures-and-classes
   - 05-mathlib-layout
-  - 06-finding-lemmas
+  - 06-lemma-search
   - 07-automation
   - 08-sets-functions-quotients
   - 09-formalizing-linear-maps
