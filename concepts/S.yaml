@@ -4993,6 +4993,22 @@
   prerequisites: [point, set]
 
 # S16 Chapter 5
+- id: isosceles-trapezoid
+  term:
+    en: isosceles trapezoid
+    vi: hình thang cân
+  forms:
+    en: [isosceles trapezoids]
+  home: S16/05-parallelograms/03-pgm-special
+  prerequisites: [trapezoid, base-angle]
+- id: midsegment
+  term:
+    en: midsegment
+    vi: đường trung bình
+  forms:
+    en: [midsegments]
+  home: S16/05-parallelograms/04-pgm-midpoint
+  prerequisites: [triangle, midpoint]
 
 # S16 Chapter 6
 

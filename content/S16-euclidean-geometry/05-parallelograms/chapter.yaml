@@ -1,0 +1,5 @@
+title: "Parallelograms and the midpoint theorem"
+budget: 30
+concepts: [isosceles-trapezoid, midsegment]
+figures: [s16-pgm-opening, s16-pgm-properties, s16-pgm-diagonals, s16-pgm-tests, s16-pgm-crossed, s16-pgm-family, s16-pgm-false, s16-pgm-midpoint, s16-pgm-intercepts, s16-pgm-divide, s16-pgm-varignon, s16-pgm-exercises]
+sources: [heath1908, kiselev2006, hadamard2008, jacobs2003, coxeter1967, hilbert1902]
