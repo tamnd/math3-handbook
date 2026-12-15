@@ -1881,3 +1881,117 @@
     en: [real Jordan forms, real Jordan block, real Jordan blocks]
   home: A2/06-jordan-form/07-jor-functions
   prerequisites: [jordan-form, complexification]
+- id: symmetry
+  term:
+    en: symmetry
+    vi: phép đối xứng
+  forms:
+    en: [symmetries]
+  home: A3/01-symmetries/01-grp-symmetries
+  prerequisites: [bijective]
+- id: binary-operation
+  term:
+    en: binary operation
+    vi: phép toán hai ngôi
+  forms:
+    en: [binary operations, operation]
+  home: A3/01-symmetries/02-grp-axioms
+  prerequisites: [function, cartesian-product]
+- id: group
+  term:
+    en: group
+    vi: nhóm
+  forms:
+    en: [groups]
+  home: A3/01-symmetries/02-grp-axioms
+  prerequisites: [binary-operation]
+  mathlib: Group
+- id: abelian-group
+  term:
+    en: abelian group
+    vi: nhóm abel
+  forms:
+    en: [abelian groups, abelian]
+  home: A3/01-symmetries/02-grp-axioms
+  prerequisites: [group]
+  mathlib: CommGroup
+- id: group-order
+  term:
+    en: order of a group
+    vi: cấp của nhóm
+  forms:
+    en: [order, orders of groups]
+  home: A3/01-symmetries/02-grp-axioms
+  prerequisites: [group, cardinality]
+  mathlib: Nat.card
+- id: cayley-table
+  term:
+    en: Cayley table
+    vi: bảng Cayley
+  forms:
+    en: [Cayley tables]
+  home: A3/01-symmetries/02-grp-axioms
+  prerequisites: [binary-operation]
+- id: group-of-units
+  term:
+    en: group of units
+    vi: nhóm các phần tử khả nghịch modulo n
+  forms:
+    en: [groups of units]
+  home: A3/01-symmetries/03-grp-examples
+  prerequisites: [group, residue-class, modular-inverse, euler-phi]
+  mathlib: ZMod.unitsEquivCoprime
+- id: general-linear-group
+  term:
+    en: general linear group
+    vi: nhóm tuyến tính tổng quát
+  forms:
+    en: [general linear groups]
+  home: A3/01-symmetries/03-grp-examples
+  prerequisites: [group, inverse-matrix, determinant]
+  mathlib: Matrix.GeneralLinearGroup
+- id: klein-four-group
+  term:
+    en: Klein four-group
+    vi: nhóm bốn Klein
+  forms:
+    en: [four-group]
+  home: A3/01-symmetries/03-grp-examples
+  prerequisites: [abelian-group]
+  mathlib: IsKleinFour
+- id: dihedral-group
+  term:
+    en: dihedral group
+    vi: nhóm nhị diện
+  forms:
+    en: [dihedral groups]
+  home: A3/01-symmetries/04-grp-dihedral
+  prerequisites: [group, symmetry]
+  mathlib: DihedralGroup
+- id: symmetric-group
+  term:
+    en: symmetric group
+    vi: nhóm đối xứng
+  forms:
+    en: [symmetric groups]
+  home: A3/01-symmetries/05-grp-permutations
+  prerequisites: [group, bijective]
+  mathlib: Equiv.Perm
+- id: order-of-element
+  term:
+    en: order of an element
+    vi: cấp của phần tử
+  forms:
+    en: [order, orders of elements]
+  home: A3/01-symmetries/06-grp-order
+  prerequisites: [group]
+  mathlib: orderOf
+- id: group-isomorphism
+  term:
+    en: isomorphism of groups
+    vi: đẳng cấu nhóm
+  forms:
+    en: [isomorphism, isomorphisms, isomorphic]
+  home: A3/01-symmetries/07-grp-isomorphic
+  prerequisites: [group, bijective]
+  mathlib: MulEquiv

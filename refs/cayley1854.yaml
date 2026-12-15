@@ -1,0 +1,12 @@
+key: cayley1854
+type: article
+authors: [Arthur Cayley]
+title: "On the theory of groups, as depending on the symbolic equation θ^n = 1"
+journal: The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science
+volume: 7
+number: 42
+year: 1854
+pages: 40-47
+doi: 10.1080/14786445408647421
+open: false
+note: The first definition of an abstract finite group, as a set of symbols closed under an associative product. It gives the first multiplication tables of groups, finds the two groups of order 4, and shows that there are exactly two groups of order 6.

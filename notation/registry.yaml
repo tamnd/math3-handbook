@@ -858,6 +858,9 @@ symbols:
     meaning: Euler's number, the limit of (1 + 1/n)^n, about 2.71828
     concept: euler-number
     volume: N1
+    local:
+      - scope: A3
+        meaning: the identity element of a group
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
@@ -910,6 +913,9 @@ symbols:
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
     volume: N1
+    local:
+      - scope: A3
+        meaning: the units modulo n under multiplication, the group of units
   - latex: '\int_{.}^{.} .'
     meaning: the Riemann integral of f from a to b, as \int_a^b f or \int_a^b f(x) \, dx
     concept: riemann-integral
@@ -1101,6 +1107,9 @@ symbols:
     meaning: the number of derangements of [n], the permutations with no fixed point
     concept: derangement
     volume: D1
+    local:
+      - scope: A3
+        meaning: the dihedral group of order 2n, the symmetries of a regular n-gon
   - latex: '\operatorname{Sur}(., .)'
     meaning: the number of surjections from an n-set onto a k-set, as \operatorname{Sur}(n, k)
     concept: surjection-count
@@ -1742,3 +1751,32 @@ symbols:
     meaning: the Jordan block of size k with eigenvalue λ
     concept: jordan-block
     volume: A2
+  # A3 Groups, Chapter 1
+  - latex: '\mathbb{Z}/n'
+    meaning: the integers modulo n under addition
+    volume: A3
+  - latex: '\mathrm{GL}_n(.)'
+    meaning: the invertible n by n matrices over a field F, the general linear group
+    concept: general-linear-group
+    volume: A3
+  - latex: '\mathrm{SL}_n(.)'
+    meaning: the n by n matrices of determinant 1 over a field F
+    volume: A3
+  - latex: '\mathrm{O}(.)'
+    meaning: the orthogonal n by n real matrices, the orthogonal group
+    volume: A3
+  - latex: '\mathbb{T}'
+    meaning: the circle group of the complex numbers of modulus 1
+    volume: A3
+  - latex: 'V_4'
+    meaning: the Klein four-group
+    concept: klein-four-group
+    volume: A3
+  - latex: 'S_n'
+    meaning: the symmetric group on n points
+    concept: symmetric-group
+    volume: A3
+  - latex: '\operatorname{ord}(.)'
+    meaning: the order of an element of a group
+    concept: order-of-element
+    volume: A3

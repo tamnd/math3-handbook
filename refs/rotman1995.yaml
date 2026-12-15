@@ -1,0 +1,11 @@
+key: rotman1995
+type: book
+authors: [Joseph J. Rotman]
+title: An Introduction to the Theory of Groups
+edition: 4
+publisher: Springer
+series: Graduate Texts in Mathematics
+year: 1995
+doi: 10.1007/978-1-4612-4176-8
+open: false
+note: A text on groups for a graduate course. Chapter 1 starts from permutations and their cycles before the axioms, Chapter 2 proves the isomorphism theorems, and Chapter 3 treats symmetric groups and actions.

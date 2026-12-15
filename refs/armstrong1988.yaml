@@ -1,0 +1,10 @@
+key: armstrong1988
+type: book
+authors: [M. A. Armstrong]
+title: Groups and Symmetry
+publisher: Springer
+series: Undergraduate Texts in Mathematics
+year: 1988
+doi: 10.1007/978-1-4757-4034-9
+open: false
+note: A first course on groups that starts from the symmetries of the tetrahedron. Its short Chapters 2 to 7 treat the axioms, groups of numbers, dihedral groups, subgroups and generators, permutations and isomorphisms.
