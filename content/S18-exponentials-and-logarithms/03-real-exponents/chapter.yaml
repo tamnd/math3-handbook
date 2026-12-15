@@ -1,0 +1,5 @@
+title: "What is 2 to the power $\\sqrt{2}$? Real exponents"
+budget: 20
+concepts: [real-exponent]
+figures: [s18-rexp-opening, s18-rexp-ladder, s18-rexp-order-proof, s18-rexp-two-bases, s18-rexp-nested, s18-rexp-zoom, s18-rexp-root-bound, s18-rexp-curve, s18-rexp-product-squeeze, s18-rexp-two-steps, s18-rexp-bases, s18-rexp-negative, s18-rexp-cross, s18-rexp-race]
+sources: [axler2012, simmons1981, abbott2015, dedekind1872, cajori1928, wallis1656, hilbert1902b]

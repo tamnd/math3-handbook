@@ -644,6 +644,10 @@ symbols:
     meaning: decibel, the unit of a sound level, 10 log of a ratio of intensities
     concept: decibel
     volume: S18
+  - latex: 'b^{x}'
+    meaning: the power of a base b > 0 with a real exponent x, squeezed by the powers b^r with r rational
+    concept: real-exponent
+    volume: S18
   # F1 Proofs
   - latex: '\bigcup_{.} .'
     meaning: the union of an indexed family of sets
