@@ -1,0 +1,12 @@
+key: macmahon1913
+type: article
+authors: [Percy A. MacMahon]
+title: "The indices of permutations and the derivation therefrom of functions of a single variable associated with the permutations of any assemblage of objects"
+journal: American Journal of Mathematics
+volume: 35
+number: 3
+year: 1913
+pages: 281-322
+doi: 10.2307/2370312
+open: false
+note: Introduces the index of a permutation, now the major index, the sum of the descent positions, and finds its generating function over the permutations of a multiset.

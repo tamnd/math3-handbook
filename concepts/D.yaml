@@ -1172,3 +1172,103 @@
   home: D11/04-extremal/01-xtr-largest
   prerequisites: [well-ordering-principle, least-element]
   mathlib: Finset.exists_max_image
+# D2 Combinatorics, Chapter 3: Permutation statistics: inversions, descents and the Eulerian numbers
+- id: permutation-statistic
+  term:
+    en: permutation statistic
+    vi: thống kê hoán vị
+  forms:
+    en: [permutation statistics]
+    vi: [các thống kê hoán vị]
+  home: D2/03-permutation-statistics/01-pst-statistics
+  prerequisites: [permutation, stirling-first-kind]
+- id: inversion-of-permutation
+  term:
+    en: inversion of a permutation
+    vi: nghịch thế của hoán vị
+  forms:
+    en: [inversion, inversions]
+    vi: [nghịch thế, các nghịch thế]
+  home: D2/03-permutation-statistics/02-pst-inversions
+  prerequisites: [permutation, permutation-statistic]
+- id: lehmer-code
+  term:
+    en: Lehmer code
+    vi: mã Lehmer
+  forms:
+    en: [Lehmer codes]
+    vi: [các mã Lehmer]
+  home: D2/03-permutation-statistics/02-pst-inversions
+  prerequisites: [inversion-of-permutation]
+- id: descent-of-permutation
+  term:
+    en: descent of a permutation
+    vi: điểm giảm của hoán vị
+  forms:
+    en: [descent, descents]
+    vi: [điểm giảm, các điểm giảm]
+  home: D2/03-permutation-statistics/03-pst-major-index
+  prerequisites: [permutation, permutation-statistic]
+- id: major-index
+  term:
+    en: major index
+    vi: chỉ số chính
+  forms:
+    en: [major indices]
+    vi: [các chỉ số chính]
+  home: D2/03-permutation-statistics/03-pst-major-index
+  prerequisites: [descent-of-permutation]
+- id: mahonian-statistic
+  term:
+    en: Mahonian statistic
+    vi: thống kê Mahon
+  forms:
+    en: [Mahonian, Mahonian statistics]
+    vi: [Mahon, các thống kê Mahon]
+  home: D2/03-permutation-statistics/03-pst-major-index
+  prerequisites: [inversion-of-permutation, major-index]
+- id: eulerian-number
+  term:
+    en: Eulerian number
+    vi: số Euler của hoán vị
+  forms:
+    en: [Eulerian numbers]
+    vi: [các số Euler của hoán vị]
+  home: D2/03-permutation-statistics/04-pst-eulerian
+  prerequisites: [descent-of-permutation]
+- id: excedance
+  term:
+    en: excedance
+    vi: điểm vượt
+  forms:
+    en: [excedances]
+    vi: [các điểm vượt]
+  home: D2/03-permutation-statistics/05-pst-fundamental-bijection
+  prerequisites: [permutation, permutation-statistic]
+- id: fundamental-bijection
+  term:
+    en: fundamental bijection
+    vi: song ánh cơ bản
+  forms:
+    en: [fundamental transformation]
+    vi: [phép biến đổi cơ bản]
+  home: D2/03-permutation-statistics/05-pst-fundamental-bijection
+  prerequisites: [cycle-decomposition, descent-of-permutation, excedance]
+- id: pattern-avoidance
+  term:
+    en: pattern avoidance
+    vi: tránh mẫu
+  forms:
+    en: [avoids, avoid]
+    vi: [tránh]
+  home: D2/03-permutation-statistics/06-pst-patterns
+  prerequisites: [permutation, catalan-number]
+- id: stack-sortable-permutation
+  term:
+    en: stack-sortable permutation
+    vi: hoán vị sắp được bằng ngăn xếp
+  forms:
+    en: [stack-sortable, stack-sortable permutations]
+    vi: [sắp được bằng ngăn xếp, các hoán vị sắp được bằng ngăn xếp]
+  home: D2/03-permutation-statistics/06-pst-patterns
+  prerequisites: [pattern-avoidance]

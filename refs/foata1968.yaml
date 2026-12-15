@@ -1,0 +1,12 @@
+key: foata1968
+type: article
+authors: [Dominique Foata]
+title: "On the Netto inversion number of a sequence"
+journal: Proceedings of the American Mathematical Society
+volume: 19
+number: 1
+year: 1968
+pages: 236-240
+doi: 10.1090/S0002-9939-1968-0223256-9
+open: true
+note: Gives a bijection of the words of a multiset to themselves that takes the major index to the number of inversions, the second fundamental transformation.

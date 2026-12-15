@@ -2084,3 +2084,32 @@ symbols:
     meaning: the formula with each occurrence of a variable replaced by a formula
     concept: subformula
     volume: F2
+  # D2 Combinatorics, Chapter 3
+  - latex: '\operatorname{Des}(.)'
+    meaning: the descent set of a permutation
+    concept: descent-of-permutation
+    volume: D2
+  - latex: '\operatorname{des}(.)'
+    meaning: the number of descents of a permutation
+    concept: descent-of-permutation
+    volume: D2
+  - latex: '\operatorname{maj}(.)'
+    meaning: the major index of a permutation
+    concept: major-index
+    volume: D2
+  - latex: '\operatorname{exc}(.)'
+    meaning: the number of excedances of a permutation
+    concept: excedance
+    volume: D2
+  - latex: '\operatorname{Av}_{.}(.)'
+    meaning: the set of the permutations of [n] that avoid p
+    concept: pattern-avoidance
+    volume: D2
+  - latex: 'A(., .)'
+    meaning: the Eulerian number, the number of permutations of [n] with k - 1 descents
+    concept: eulerian-number
+    volume: D2
+  - latex: 'A_{.}(.)'
+    meaning: the Eulerian polynomial
+    concept: eulerian-number
+    volume: D2

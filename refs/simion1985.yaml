@@ -1,0 +1,12 @@
+key: simion1985
+type: article
+authors: [Rodica Simion, Frank W. Schmidt]
+title: "Restricted permutations"
+journal: European Journal of Combinatorics
+volume: 6
+number: 4
+year: 1985
+pages: 383-406
+doi: 10.1016/S0195-6698(85)80052-4
+open: false
+note: Counts the permutations that avoid one or more patterns of length 3, with a bijection between the avoiders of 123 and of 132.

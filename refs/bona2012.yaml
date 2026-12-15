@@ -1,0 +1,11 @@
+key: bona2012
+type: book
+authors: [Miklós Bóna]
+title: Combinatorics of Permutations
+edition: 2
+publisher: CRC Press
+series: Discrete Mathematics and Its Applications
+year: 2012
+doi: 10.1201/b12210
+open: false
+note: A textbook on permutations. It covers inversions, descents and the Eulerian numbers, the cycles, and pattern avoidance with the Stanley-Wilf limit.

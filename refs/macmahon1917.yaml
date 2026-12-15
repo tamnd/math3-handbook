@@ -1,0 +1,12 @@
+key: macmahon1917
+type: article
+authors: [Percy A. MacMahon]
+title: "Two applications of general theorems in combinatory analysis: (1) to the theory of inversions of permutations; (2) to the ascertainment of the numbers of terms in the development of a determinant which has amongst its elements an arbitrary number of zeros"
+journal: Proceedings of the London Mathematical Society
+volume: s2-15
+number: 1
+year: 1917
+pages: 314-321
+doi: 10.1112/plms/s2-15.1.314
+open: false
+note: Shows that the number of inversions has the same generating function as the major index, also for words with repeated letters.

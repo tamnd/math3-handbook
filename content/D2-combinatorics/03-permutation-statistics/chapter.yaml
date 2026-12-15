@@ -1,0 +1,5 @@
+title: "Permutation statistics: inversions, descents and the Eulerian numbers"
+budget: 30
+concepts: [permutation-statistic, inversion-of-permutation, lehmer-code, descent-of-permutation, major-index, mahonian-statistic, eulerian-number, excedance, fundamental-bijection, pattern-avoidance, stack-sortable-permutation]
+figures: [d2-pst-opening, d2-pst-inversion-diagram, d2-pst-lehmer, d2-pst-bubble-sort, d2-pst-major-index, d2-pst-foata, d2-pst-eulerian-triangle, d2-pst-worpitzky, d2-pst-fundamental, d2-pst-stack-sort]
+sources: [macmahon1913, macmahon1917, foata1968, foata1970, worpitzky1883, euler1755, knuth1998, knuth1968, simion1985, bona1997, marcus2004, stanley2012, bona2012, petersen2015]

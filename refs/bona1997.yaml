@@ -1,0 +1,12 @@
+key: bona1997
+type: article
+authors: [Miklós Bóna]
+title: "Exact enumeration of 1342-avoiding permutations: a close link with labeled trees and planar maps"
+journal: Journal of Combinatorial Theory, Series A
+volume: 80
+number: 2
+year: 1997
+pages: 257-272
+doi: 10.1006/jcta.1997.2800
+open: false
+note: Counts the permutations that avoid 1342 by a bijection with labelled trees; the growth rate of their number is 8.
