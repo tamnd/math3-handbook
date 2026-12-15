@@ -1,0 +1,12 @@
+key: galvin1995
+type: article
+authors: [Fred Galvin]
+title: The list chromatic index of a bipartite multigraph
+journal: Journal of Combinatorial Theory, Series B
+volume: 63
+number: 1
+year: 1995
+pages: 153-158
+doi: 10.1006/jctb.1995.1011
+open: false
+note: Proves that the list chromatic index of a bipartite multigraph equals its largest degree, with kernels and stable matchings, and so solves the problem of Dinitz.

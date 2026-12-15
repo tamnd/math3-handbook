@@ -1,0 +1,12 @@
+key: thomassen1994
+type: article
+authors: [Carsten Thomassen]
+title: Every planar graph is 5-choosable
+journal: Journal of Combinatorial Theory, Series B
+volume: 62
+number: 1
+year: 1994
+pages: 180-181
+doi: 10.1006/jctb.1994.1062
+open: false
+note: Proves that every planar graph is 5-choosable, by induction on near-triangulations with two precolored vertices and lists of size 3 on the outer cycle.

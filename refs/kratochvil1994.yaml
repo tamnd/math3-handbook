@@ -1,0 +1,12 @@
+key: kratochvil1994
+type: article
+authors: [Jan Kratochvíl, Zsolt Tuza]
+title: Algorithmic complexity of list colorings
+journal: Discrete Applied Mathematics
+volume: 50
+number: 3
+year: 1994
+pages: 297-302
+doi: 10.1016/0166-218X(94)90150-3
+open: false
+note: Studies the complexity of list coloring and notes that planar graphs without triangles are 4-choosable, since they are 3-degenerate.

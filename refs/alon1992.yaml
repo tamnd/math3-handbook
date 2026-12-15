@@ -1,0 +1,12 @@
+key: alon1992
+type: article
+authors: [Noga Alon, Michael Tarsi]
+title: Colorings and orientations of graphs
+journal: Combinatorica
+volume: 12
+number: 2
+year: 1992
+pages: 125-134
+doi: 10.1007/BF01204715
+open: false
+note: Bounds the choice number by the out-degrees of an orientation through the graph polynomial, and proves that planar bipartite graphs are 3-choosable.

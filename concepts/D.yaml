@@ -1894,3 +1894,85 @@
     vi: [các cách tô màu Tait]
   home: D3/06-edge-coloring/06-ecol-tait
   prerequisites: [edge-coloring, regular-graph]
+# D3 Chapter 7 List coloring
+- id: list-assignment
+  term:
+    en: list assignment
+    vi: phép gán danh sách
+  forms:
+    en: [list assignments]
+    vi: [các phép gán danh sách]
+  home: D3/07-list-coloring/01-lcol-lists
+  prerequisites: [coloring]
+- id: list-coloring
+  term:
+    en: list coloring
+    vi: tô màu theo danh sách
+  forms:
+    en: [list colorings, L-coloring, L-colorings]
+    vi: [các cách tô màu theo danh sách]
+  home: D3/07-list-coloring/01-lcol-lists
+  prerequisites: [list-assignment]
+- id: k-choosable-graph
+  term:
+    en: k-choosable graph
+    vi: đồ thị k-chọn được
+  forms:
+    en: [k-choosable graphs, k-choosable, 2-choosable, 3-choosable, 4-choosable, 5-choosable]
+    vi: [k-chọn được, 2-chọn được, 3-chọn được, 4-chọn được, 5-chọn được]
+  home: D3/07-list-coloring/01-lcol-lists
+  prerequisites: [list-coloring]
+- id: choice-number
+  term:
+    en: choice number
+    vi: số chọn
+  forms:
+    en: [choice numbers]
+    vi: [các số chọn]
+  home: D3/07-list-coloring/01-lcol-lists
+  prerequisites: [k-choosable-graph, chromatic-number]
+- id: near-triangulation
+  term:
+    en: near-triangulation
+    vi: gần tam giác phân
+  forms:
+    en: [near-triangulations]
+    vi: [các gần tam giác phân]
+  home: D3/07-list-coloring/04-lcol-thomassen
+  prerequisites: [plane-graph, face, graph-cycle]
+- id: graph-orientation
+  term:
+    en: orientation
+    vi: định hướng
+  forms:
+    en: [orientations]
+    vi: [các định hướng]
+  home: D3/07-list-coloring/05-lcol-voigt
+  prerequisites: [directed-graph]
+- id: digraph-kernel
+  term:
+    en: kernel of a directed graph
+    vi: nhân của đồ thị có hướng
+  forms:
+    en: [kernel, kernels]
+    vi: [nhân]
+  home: D3/07-list-coloring/06-lcol-galvin
+  prerequisites: [directed-graph, independent-set]
+- id: kernel-perfect-digraph
+  term:
+    en: kernel-perfect directed graph
+    vi: đồ thị có hướng hoàn hảo nhân
+  forms:
+    en: [kernel-perfect directed graphs, kernel-perfect]
+    vi: [hoàn hảo nhân]
+  home: D3/07-list-coloring/06-lcol-galvin
+  prerequisites: [digraph-kernel, induced-subgraph]
+- id: list-chromatic-index
+  term:
+    en: list chromatic index
+    vi: chỉ số sắc số danh sách
+  forms:
+    en: [list chromatic indices]
+    vi: [các chỉ số sắc số danh sách]
+  home: D3/07-list-coloring/06-lcol-galvin
+  prerequisites: [list-coloring, chromatic-index]

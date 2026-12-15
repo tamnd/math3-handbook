@@ -375,6 +375,8 @@ symbols:
         meaning: a Lipschitz constant of f in y
       - scope: N2/09-lagrange
         meaning: the Lagrange function of f and a constraint g = c
+      - scope: D3/07-list-coloring
+        meaning: a list assignment, which gives each vertex a set of colors
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -2486,6 +2488,18 @@ symbols:
   - latex: 'M(.)'
     meaning: the Mycielski graph of the graph G
     concept: mycielskian
+    volume: D3
+  # D3 Graph Theory, Chapter 7
+  - latex: '\operatorname{ch}(.)'
+    meaning: the choice number of the graph G, the least k such that G is k-choosable
+    concept: choice-number
+    volume: D3
+  - latex: "\\operatorname{ch}'(.)"
+    meaning: the list chromatic index of the graph G, the choice number of its line graph
+    concept: list-chromatic-index
+    volume: D3
+  - latex: '\theta_{.,.,.}'
+    meaning: the theta graph, two vertices joined by three paths of lengths a, b, c that share only their ends
     volume: D3
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'

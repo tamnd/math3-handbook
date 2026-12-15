@@ -1,0 +1,9 @@
+key: erdos1979
+type: inproceedings
+authors: [Paul Erdős, Arthur L. Rubin, Herbert Taylor]
+title: Choosability in graphs
+venue: Proceedings of the West Coast Conference on Combinatorics, Graph Theory and Computing (Arcata, 1979), Congressus Numerantium 26
+pages: 125-157
+year: 1979
+open: false
+note: Introduces choosability, characterizes the 2-choosable graphs by their cores, proves the list form of Brooks's theorem, and shows that complete bipartite graphs have unbounded choice number.
