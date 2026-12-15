@@ -95,7 +95,7 @@ Draw a line and mark a point $D$ on it. Copy the length $AB$ from $D$ along the 
 :::
 
 ::: solution exr:cng-aas
-The angles of a triangle add to $180^\circ$. So $\angle C = 180^\circ - \angle A - \angle B = 180^\circ - \angle D - \angle E = \angle F$. Now the side $BC$ lies between the angles $B$ and $C$, the side $EF$ lies between $E$ and $F$, and $\angle B = \angle E$, $\angle C = \angle F$, $BC = EF$. By @thm:cng-asa, $ABC \cong DEF$.
+By @thm:asum-triangle-sum, the angles of a triangle add to $180^\circ$. So $\angle C = 180^\circ - \angle A - \angle B = 180^\circ - \angle D - \angle E = \angle F$. Now the side $BC$ lies between the angles $B$ and $C$, the side $EF$ lies between $E$ and $F$, and $\angle B = \angle E$, $\angle C = \angle F$, $BC = EF$. By @thm:cng-asa, $ABC \cong DEF$.
 :::
 
 ::: solution exr:cng-rectangle-test

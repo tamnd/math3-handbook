@@ -62,7 +62,7 @@ Three equal angles do not give congruence. An enlarged copy of a triangle has th
 
 Two sides and an angle that is not between them do not give congruence. In @fig:cng-not-tests (b), the circle about $B$ with the radius 4 cuts the arm of the angle at $A$ in two points. So two different triangles have the given parts. You saw this case in @fig:ruc-ssa.
 
-Two angles and a side that is not between them do give congruence. In Chapter 2 you see that the three angles of a triangle add to $180^\circ$. So if two angles of one triangle equal two angles of another, the third angles are equal too. Then the given side lies between two pairs of equal angles, and @thm:cng-asa applies. We call this the AAS test.
+Two angles and a side that is not between them do give congruence. By @thm:asum-triangle-sum of Chapter 2, the three angles of a triangle add to $180^\circ$. So if two angles of one triangle equal two angles of another, the third angles are equal too. Then the given side lies between two pairs of equal angles, and @thm:cng-asa applies. We call this the AAS test.
 
 ::: pitfall pit:cng-ssa (SSA is not a test)
 A learner sees $AB = DE$, $BC = EF$ and $\angle A = \angle D$, and writes "the triangles are congruent by SAS". But the angle $A$ is not between the sides $AB$ and $BC$. The angle must be at the corner where the two given sides meet.

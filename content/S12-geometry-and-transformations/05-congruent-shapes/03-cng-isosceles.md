@@ -76,7 +76,7 @@ In the triangle $ABC$, $AB = AC$ and $\angle A = 40^\circ$. Find $\angle B$.
 
 Step 1. By @thm:cng-base-angles, $\angle B = \angle C$.
 
-Step 2. The angles of a triangle add to $180^\circ$, as Chapter 2 shows. So $2\,\angle B = 180^\circ - 40^\circ = 140^\circ$.
+Step 2. The angles of a triangle add to $180^\circ$, by @thm:asum-triangle-sum. So $2\,\angle B = 180^\circ - 40^\circ = 140^\circ$.
 
 Step 3. So $\angle B = 70^\circ$.
 :::
