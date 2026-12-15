@@ -1,7 +1,7 @@
 ---
 title: Đi mua sắm
 source: content/S2-adding-and-subtracting/10-coins-and-notes/05-shopping.md
-source_hash: "dfc9ac02"
+source_hash: "bac273d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Mỗi món đồ có giá của nó, nên tất cả các món đồ cùng nhau 
 Ben có 100. Bạn ấy có thể mua con diều và cái mũ không? Hãy ước lượng trước: 75 gần 80 và 29 gần 30, nên tổng số gần 110. Số đó lớn hơn 100. Sau đó cộng chính xác: $75 + 29 = 104$. Nó lớn hơn 100, nên Ben không thể mua cả hai. Bạn ấy cần thêm $104 - 100 = 4$.
 :::
 
-::: pitfall pit:money-enough-each (Từng món một không phải là cả hai cùng nhau)
+::: pitfall pit:money-enough-each (Mỗi giá đều nhỏ hơn, nhưng tổng thì lớn hơn)
 Lan có 70. Bạn ấy nói: “Quả bóng giá 46 và cái mũ giá 29. Mỗi món đều rẻ hơn 70, nên tớ có thể mua cả hai.” Bạn ấy sai rồi: $46 + 29 = 75$, lớn hơn 70. Hãy cộng các giá tiền trước, rồi so sánh với tiền của bạn.
 :::
 

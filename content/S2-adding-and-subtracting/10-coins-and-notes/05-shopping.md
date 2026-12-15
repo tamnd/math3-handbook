@@ -28,7 +28,7 @@ Each thing costs its price, so all the things together cost the sum of the price
 Ben has 100. Can he buy the kite and the cap? Estimate first: 75 is near 80 and 29 is near 30, so the total is near 110. That is more than 100. Then add exactly: $75 + 29 = 104$. It is more than 100, so Ben cannot buy both. He needs $104 - 100 = 4$ more.
 :::
 
-::: pitfall pit:money-enough-each (Each one alone is not both together)
+::: pitfall pit:money-enough-each (Each price is less, but the total is more)
 Lan has 70. She says: "The ball is 46 and the cap is 29. Each one costs less than 70, so I can buy both." She is wrong: $46 + 29 = 75$, which is more than 70. Add the prices first, and then compare with your money.
 :::
 

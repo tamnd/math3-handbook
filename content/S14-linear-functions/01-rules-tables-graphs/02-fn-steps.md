@@ -103,7 +103,7 @@ Step 3. Divide each step of the output by its step of the input: $3 \div 1 = 3$,
 Step 4. Find $b$. From the input 1 back to 0 the output falls by 3, from 5 to 2. So $y = 3x + 2$. Check: $3 \times 4 + 2 = 14$.
 :::
 
-::: pitfall pit:fn-uneven-steps (Steps of the output alone)
+::: pitfall pit:fn-uneven-steps (Steps of the output without the input)
 Leo looks at the outputs 5, 8, 14 and 17 of @ex:fn-uneven. He sees the steps 3, 6 and 3 and says that the rule is not linear. He forgot the inputs. The input jumped by 2 in the middle, so the output jumped by twice the rate. Always compare a step of the output with its step of the input. The rule is linear when the quotient is the same for every pair of columns.
 :::
 

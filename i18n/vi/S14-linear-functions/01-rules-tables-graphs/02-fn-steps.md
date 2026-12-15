@@ -1,7 +1,7 @@
 ---
 title: Các quy tắc có các bước bằng nhau
 source: content/S14-linear-functions/01-rules-tables-graphs/02-fn-steps.md
-source_hash: "0df1c56d"
+source_hash: "703a789a"
 translator: agent
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ Bước 3. Chia mỗi bước của đầu ra cho bước của đầu vào ứn
 Bước 4. Tìm $b$. Khi lùi từ đầu vào 1 về 0, đầu ra giảm 3, từ 5 xuống 2. Vậy $y = 3x + 2$. Kiểm tra: $3 \times 4 + 2 = 14$.
 :::
 
-::: pitfall pit:fn-uneven-steps (Chỉ nhìn các bước của đầu ra)
+::: pitfall pit:fn-uneven-steps (Các bước của đầu ra mà không có đầu vào)
 Leo nhìn các đầu ra 5, 8, 14 và 17 của @ex:fn-uneven. Bạn ấy thấy các bước 3, 6 và 3 và nói rằng quy tắc không phải bậc nhất. Bạn ấy đã quên các đầu vào. Ở giữa, đầu vào nhảy 2, nên đầu ra nhảy gấp đôi tỉ suất. Hãy luôn so sánh một bước của đầu ra với bước của đầu vào ứng với nó. Quy tắc là bậc nhất khi thương này như nhau với mọi cặp cột.
 :::
 
