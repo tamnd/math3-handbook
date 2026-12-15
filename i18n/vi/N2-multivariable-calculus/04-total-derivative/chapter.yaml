@@ -1,0 +1,9 @@
+title: Đạo hàm riêng và đạo hàm toàn phần
+budget: 28
+concepts: [partial-derivative, directional-derivative, total-derivative, jacobian-matrix, class-c1-rn, gradient, tangent-plane]
+figures: [n2-partial-slices, n2-directional, n2-bad-function, n2-linear-approximation-rn, n2-jacobian-grid, n2-c1-proof-path, n2-steepest-ascent, n2-gradient-field, n2-tangent-plane]
+sources: [spivak1965, rudin1976, jacobi1841, frechet1911, frechet1912, stolz1893, pierpont1905, young1910, mathlib2026]
+source: content/N2-multivariable-calculus/04-total-derivative/chapter.yaml
+source_hash: "c9790e03"
+translator: agent
+reviewed_by: ""

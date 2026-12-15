@@ -1338,56 +1338,70 @@
 - id: partial-derivative
   term:
     en: partial derivative
+    vi: đạo hàm riêng
   forms:
     en: [partial derivatives]
+    vi: [các đạo hàm riêng]
   home: N2/04-total-derivative/01-tot-partial
   prerequisites: [derivative, euclidean-norm]
   mathlib: lineDeriv
 - id: directional-derivative
   term:
     en: directional derivative
+    vi: đạo hàm theo hướng
   forms:
     en: [directional derivatives]
+    vi: [các đạo hàm theo hướng]
   home: N2/04-total-derivative/01-tot-partial
   prerequisites: [partial-derivative]
   mathlib: lineDeriv
 - id: total-derivative
   term:
     en: total derivative
+    vi: đạo hàm toàn phần
   forms:
     en: [total derivatives]
+    vi: [các đạo hàm toàn phần]
   home: N2/04-total-derivative/03-tot-derivative
   prerequisites: [linear-map, linear-approximation, euclidean-norm, open-set]
   mathlib: fderiv
 - id: jacobian-matrix
   term:
     en: Jacobian matrix
+    vi: ma trận Jacobi
   forms:
     en: [Jacobian matrices]
+    vi: [các ma trận Jacobi]
   home: N2/04-total-derivative/04-tot-jacobian
   prerequisites: [total-derivative, partial-derivative, matrix-of-map]
   mathlib: LinearMap.toMatrix'
 - id: class-c1-rn
   term:
     en: continuously differentiable map
+    vi: ánh xạ khả vi liên tục
   forms:
     en: [continuously differentiable maps]
+    vi: [các ánh xạ khả vi liên tục]
   home: N2/04-total-derivative/05-tot-c1
   prerequisites: [partial-derivative, total-derivative]
   mathlib: ContDiff
 - id: gradient
   term:
     en: gradient
+    vi: gradient
   forms:
     en: [gradients]
+    vi: [các gradient]
   home: N2/04-total-derivative/06-tot-gradient
   prerequisites: [partial-derivative, dot-product]
   mathlib: gradient
 - id: tangent-plane
   term:
     en: tangent plane
+    vi: mặt phẳng tiếp xúc
   forms:
     en: [tangent planes]
+    vi: [các mặt phẳng tiếp xúc]
   home: N2/04-total-derivative/06-tot-gradient
   prerequisites: [gradient, total-derivative]
 # N2 Multivariable Calculus, Chapter 5
