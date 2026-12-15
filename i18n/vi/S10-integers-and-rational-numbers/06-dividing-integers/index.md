@@ -26,7 +26,7 @@ Sau chương này bạn có thể:
 
 - tìm thương $a \div b$ là số $c$ sao cho $c \times b = a$, và kiểm tra một thương bằng cách nhân ngược lại;
 - giải thích quy tắc dấu của thương từ quy tắc dấu của tích;
-- chia các số nguyên và số thập phân với dấu bất kì;
+- chia các số nguyên và số thập phân với dấu bất kỳ;
 - giải thích vì sao $a \div 0$ không có giá trị, với mọi số $a$;
 - tìm trung bình cộng của một dãy nhiệt độ hay sự thay đổi có số âm, và tìm một giá trị còn thiếu từ trung bình cộng.
 

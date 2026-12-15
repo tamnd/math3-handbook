@@ -13,7 +13,7 @@ Mai nợ mỗi người trong 3 người bạn 4 đồng. Tất cả bạn ấy 
 Với các số tự nhiên, phép nhân là phép cộng lặp lại: $3 \times 4$ là tổng của 3 số, mỗi số bằng 4. Nghĩa này vẫn dùng được khi số được cộng là số âm.
 
 ::: definition def:imu-repeated (Một số tự nhiên nhân với một số) {lean="none: the school meaning of n x b as repeated addition; Mathlib has nsmul_eq_mul"}
-Với một số tự nhiên $n$ và một số $b$ bất kì, tích $n \times b$ là tổng của $n$ số, mỗi số bằng $b$. Với $n = 0$, tích bằng 0.
+Với một số tự nhiên $n$ và một số $b$ bất kỳ, tích $n \times b$ là tổng của $n$ số, mỗi số bằng $b$. Với $n = 0$, tích bằng 0.
 :::
 
 Vậy $3 \times (-4) = (-4) + (-4) + (-4)$. Trên trục số, đó là ba bước đi 4 đơn vị sang trái, bắt đầu từ 0. Các bước dừng ở $-12$, như trong @fig:imu-jumps.

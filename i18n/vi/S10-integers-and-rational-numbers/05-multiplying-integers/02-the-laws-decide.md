@@ -29,11 +29,11 @@ Phần còn lại của chương cho thấy quy ước này không để lại s
 
 Theo tính chất giao hoán, $(-4) \times 3 = 3 \times (-4)$. Vế phải là một phép cộng lặp lại, và nó bằng $-12$. Vậy $(-4) \times 3 = -12$. Tương tự, $(-6) \times 7 = 7 \times (-6) = -42$.
 
-## Số không nhân với một số bất kì
+## Số không nhân với một số bất kỳ
 
 Quy tắc $0 \times a = 0$ đúng với các số tự nhiên. Nó có còn đúng khi $a$ là số âm không? Tính chất phân phối nói là có.
 
-::: proposition prop:imu-zero (Số không nhân với một số bất kì)
+::: proposition prop:imu-zero (Số không nhân với một số bất kỳ)
 Với mọi số $a$,
 $$0 \times a = 0.$$
 :::
@@ -59,7 +59,7 @@ $$(-1) \times a = -a.$$
 Xét tổng $a + (-1) \times a$. Theo quy tắc nhân với 1, $a = 1 \times a$. Theo tính chất phân phối, $1 \times a + (-1) \times a = (1 + (-1)) \times a$. Đó là $0 \times a$, bằng 0 theo @prop:imu-zero. Vậy $(-1) \times a$ là một số cộng với $a$ được 0. Theo Chương 3, chỉ có một số như vậy, và đó là $-a$. Vậy $(-1) \times a = -a$.
 :::
 
-Với một số dương $a$, điều này khớp với những gì ta đã biết: $(-1) \times 5 = 5 \times (-1) = -5$. Với một số âm $a$, nó nói một điều mới. Chẳng hạn, $(-1) \times (-5) = -(-5) = 5$. Mục sau xem xét điều này kĩ hơn.
+Với một số dương $a$, điều này khớp với những gì ta đã biết: $(-1) \times 5 = 5 \times (-1) = -5$. Với một số âm $a$, nó nói một điều mới. Chẳng hạn, $(-1) \times (-5) = -(-5) = 5$. Mục sau xem xét điều này kỹ hơn.
 
 ::: example ex:imu-laws (Tích suy ra từ các tính chất)
 1. $(-4) \times 3 = 3 \times (-4) = -12$, theo tính chất giao hoán.

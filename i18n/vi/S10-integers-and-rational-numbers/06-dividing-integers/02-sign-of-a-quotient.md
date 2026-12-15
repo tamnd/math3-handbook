@@ -54,7 +54,7 @@ Leo viết $(-18) \div (-6) = -3$. Bạn ấy nói: “Cả hai số đều âm,
 
 Gạch phân số cũng có nghĩa là phép chia. Vậy $\tfrac{-12}{3} = (-12) \div 3 = -4$ và $\tfrac{12}{-3} = 12 \div (-3) = -4$. Chương 9 dùng điều này để viết phân số âm theo ba cách.
 
-## Cách chia hai số bất kì
+## Cách chia hai số bất kỳ
 
 ::: example ex:idv-method-signs (Chia hai số có dấu)
 Tính $(-84) \div (-12)$ và $(-84) \div 12$.

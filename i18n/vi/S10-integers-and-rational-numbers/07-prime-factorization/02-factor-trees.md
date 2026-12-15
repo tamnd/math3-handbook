@@ -48,7 +48,7 @@ Chia liên tiếp cho số nguyên tố nhỏ nhất: $360 \div 2 = 180$, $180 \
 Mia viết $360 = 4 \times 9 \times 10$. Đây là một tích có giá trị 360. Nhưng 4, 9 và 10 không phải là số nguyên tố, nên đây không phải là phân tích ra thừa số nguyên tố. Mỗi thừa số phải được tách cho đến khi chỉ còn các số nguyên tố: $4 = 2^2$, $9 = 3^2$ và $10 = 2 \times 5$.
 :::
 
-## Cách làm với một số bất kì
+## Cách làm với một số bất kỳ
 
 ::: example ex:prm-method-factor (Phân tích 756 ra thừa số nguyên tố)
 Phân tích 756 ra thừa số nguyên tố.

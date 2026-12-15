@@ -41,7 +41,7 @@ Leo nói: “$(-2) \times (-3) \times 5$ có số âm, nên tích âm.” Nhưng
 
 ## Cách nhân nhiều thừa số
 
-Tính chất kết hợp và giao hoán cho phép bạn nhân các thừa số theo thứ tự bất kì. Hãy chọn một thứ tự làm cho phần độ lớn dễ tính.
+Tính chất kết hợp và giao hoán cho phép bạn nhân các thừa số theo thứ tự bất kỳ. Hãy chọn một thứ tự làm cho phần độ lớn dễ tính.
 
 ::: example ex:imu-method-many (Một tích của bốn thừa số)
 Tính $(-25) \times (-7) \times 4 \times (-2)$.

@@ -62,7 +62,7 @@ Các tích $a \times b$ với $a$ và $b$ từ $-3$ đến 3. Các ô tô màu c
 Leo viết $(-2) \times (-5) = -10$. Bạn ấy nói: “Cùng dấu thì giữ dấu.” Nhưng đó là quy tắc của phép cộng: $-2 + (-5) = -7$. Với phép nhân, hai thừa số cùng dấu cho một tích dương. Vậy $(-2) \times (-5) = 10$.
 :::
 
-## Cách nhân hai số bất kì
+## Cách nhân hai số bất kỳ
 
 ::: example ex:imu-method-two (Nhân hai số có dấu)
 Tính $(-12) \times (-15)$ và $(-12) \times 15$.
