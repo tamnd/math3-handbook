@@ -1,0 +1,5 @@
+title: The extremal principle
+budget: 24
+concepts: [extremal-principle]
+figures: [d11-xtr-opening, d11-xtr-longest-path, d11-xtr-closest-pair, d11-xtr-kelly, d11-xtr-descent, d11-xtr-uncross, d11-xtr-matching]
+sources: [engel1998, zeitz2017, aigner2018, coxeter1948, kelly1986, imo1988, imo2007, alexanderson1985]

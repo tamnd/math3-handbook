@@ -1,0 +1,9 @@
+key: alexanderson1985
+type: book
+authors: [Gerald L. Alexanderson, Leonard F. Klosinski, Loren C. Larson]
+title: "The William Lowell Putnam Mathematical Competition: Problems and Solutions 1965-1984"
+publisher: Mathematical Association of America
+year: 1985
+isbn: 0-88385-441-4
+open: false
+note: The problems of twenty Putnam competitions with solutions. Problem A4 of 1979 asks whether n red and n blue points in the plane, no three on a line, can always be joined by n segments with no common point, each from a red point to a blue point.

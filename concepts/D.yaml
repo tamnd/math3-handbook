@@ -1165,3 +1165,10 @@
   home: D2/02-lgv/06-lgv-tableaux
   prerequisites: [integer-partition, lattice-path]
   mathlib: SemistandardYoungTableau
+- id: extremal-principle
+  term:
+    en: extremal principle
+    vi: nguyên lý cực hạn
+  home: D11/04-extremal/01-xtr-largest
+  prerequisites: [well-ordering-principle, least-element]
+  mathlib: Finset.exists_max_image

@@ -1,0 +1,12 @@
+key: kelly1986
+type: article
+authors: [L. M. Kelly]
+title: A resolution of the Sylvester-Gallai problem of J.-P. Serre
+journal: Discrete & Computational Geometry
+volume: 1
+number: 2
+year: 1986
+pages: 101-104
+doi: 10.1007/BF02187687
+open: false
+note: Proves the complex form of the Sylvester-Gallai theorem asked for by Serre. A finite set of points of complex space in which every line through two of the points holds a third lies in a plane. In the complex plane such sets exist, and the nine inflection points of a smooth complex cubic curve are one.

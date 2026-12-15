@@ -1,0 +1,10 @@
+key: imo2007
+type: web
+authors: [International Mathematical Olympiad]
+title: "48th International Mathematical Olympiad, Hanoi 2007: the problems"
+publisher: International Mathematical Olympiad
+year: 2007
+url: https://www.imo-official.org/assets/documents/problems/2007/2007_eng.pdf
+accessed: 2026-12-15
+open: true
+note: The official paper of the two days in English. Problem 5 asks to show that if 4ab - 1 divides (4a^2 - 1)^2 for positive integers a and b, then a = b.

@@ -1411,6 +1411,8 @@ symbols:
         scope: D1
       - meaning: the distance between two points of a metric space, the value of its metric; d(x, A) is the distance from a point x to a set A, the infimum of the distances d(x, a) over a in A
         scope: N3
+      - meaning: the distance from a point P to a line, the least distance from P to a point of the line
+        scope: D11
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
