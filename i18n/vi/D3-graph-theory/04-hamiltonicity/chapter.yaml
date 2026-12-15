@@ -1,0 +1,9 @@
+title: "Chu trình Hamilton vượt qua Dirac"
+budget: 28
+concepts: [hamiltonian-path, hamiltonian-graph, traceable-graph, hamiltonian-closure, graph-toughness, grinberg-formula]
+figures: [d3-ham-opening, d3-ham-crossing, d3-ham-closure, d3-ham-degree-sequence, d3-ham-chvatal-erdos, d3-ham-toughness, d3-ham-petersen, d3-ham-grinberg, d3-ham-held-karp]
+sources: [dirac1952, ore1960, posa1962, chvatal1972, chvatal1972b, chvatal1973, bondy1976, grinberg1968, tutte1946, bauer2000, bellman1962, held1962, karp1972, posa1976, bondy2008, diestel2017, west2001]
+source: content/D3-graph-theory/04-hamiltonicity/chapter.yaml
+source_hash: "0733102b"
+translator: agent
+reviewed_by: ""

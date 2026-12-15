@@ -10,7 +10,7 @@ chapters:
   - 01-graph-connectivity
   - 02-general-matchings
   - 03-factors
-  - 04-hamiltonian-cycles
+  - 04-hamiltonicity
   - 05-vertex-coloring
   - 06-edge-coloring
   - 07-list-coloring
@@ -20,6 +20,6 @@ chapters:
   - 11-strongly-regular
   - 12-kuratowski
 source: content/D3-graph-theory/volume.yaml
-source_hash: "b6c40513"
+source_hash: "e31faa5f"
 translator: agent
 reviewed_by: ""
