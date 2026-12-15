@@ -777,6 +777,9 @@ symbols:
     meaning: the integers modulo n, the quotient set of Z by congruence modulo n
     concept: quotient-set
     volume: F1
+    local:
+      - meaning: the ring of the p-adic integers, the closed unit ball of Q_p
+        scope: N3
   - latex: '. \preceq .'
     meaning: a is below b in a partial order
     concept: partial-order
@@ -1906,3 +1909,16 @@ symbols:
     meaning: the set of the fixed points of an involution or a permutation
     concept: sign-reversing-involution
     volume: D2
+  # N3 Real Analysis, Chapter 3
+  - latex: '\widehat{X}'
+    meaning: the completion of a metric space X, a complete space in which X lies densely
+    concept: completion
+    volume: N3
+  - latex: '[x_n]'
+    meaning: the class of a Cauchy sequence x_n in the completion, the sequences at distance tending to 0 from it
+    concept: completion
+    volume: N3
+  - latex: '\mathbb{Q}_p'
+    meaning: the field of the p-adic numbers, the completion of Q for the p-adic distance
+    concept: p-adic-number
+    volume: N3

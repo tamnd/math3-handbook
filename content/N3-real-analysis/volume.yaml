@@ -9,7 +9,7 @@ lean_lib: N3
 chapters:
   - 01-metric-spaces
   - 02-open-closed
-  - 03-completeness
+  - 03-complete-spaces
   - 04-compactness
   - 05-continuous-maps
   - 06-connectedness

@@ -1,0 +1,11 @@
+key: koblitz1984
+type: book
+authors: [Neal Koblitz]
+title: "p-adic Numbers, p-adic Analysis, and Zeta-Functions"
+edition: 2
+publisher: Springer
+series: Graduate Texts in Mathematics 58
+year: 1984
+doi: 10.1007/978-1-4612-1112-9
+open: false
+note: Builds the p-adic numbers as the completion of the rationals, proves Hensel's lemma, and goes on to p-adic analysis and the zeta function.

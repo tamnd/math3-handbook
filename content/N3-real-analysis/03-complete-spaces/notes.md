@@ -1,0 +1,21 @@
+---
+title: Notes
+---
+
+## History
+
+The condition on the terms of a sequence is older than the metric spaces. Augustin-Louis Cauchy stated it in his course of 1821 [@cauchy1821], for the partial sums of a series: the series converges when the sums of its blocks of terms become as small as one wants. He took this as evident. Without a definition of the real numbers he could not prove that such a sequence has a limit, and this gap is what the constructions of the next fifty years filled.
+
+Charles Méray filled it first, in a paper of 1869 [@meray1869]. He took the sequences of rational numbers that satisfy the condition of Cauchy as new numbers, and called two of them equal when their difference tends to $0$. Georg Cantor gave the same construction in 1872, in the paper on trigonometric series that also named the limit points [@cantor1872]. Cantor called these sequences fundamental sequences. He also formed fundamental sequences of the new numbers, and observed that they give nothing new, so the process stops after one step, as in @sec:cmpl-reals-padics. In the same year Richard Dedekind built the real numbers from cuts instead [@dedekind1872], and N1 follows his method.
+
+Felix Hausdorff moved the construction from numbers to spaces in his book of 1914 [@hausdorff1914]. He called a metric space complete when each of its fundamental sequences converges, and built the completion of a metric space from classes of these sequences, with the method of @sec:cmpl-completion. Stefan Banach made the complete normed spaces the setting of his thesis of 1922 [@banach1922], where he also proved the theorem on contractions of Chapter 8. Kazimierz Kuratowski in 1935 placed each metric space by an isometry inside the space of its bounded functions [@kuratowski1935]. This gives the completion without classes of sequences, as in @exr:cmpl-kuratowski-embedding.
+
+The $p$-adic numbers came from number theory and not from analysis. Kurt Hensel introduced them in 1897 [@hensel1897], as expansions of numbers in powers of a prime, by analogy with the power series of a function about a point. He found the roots of polynomials in them digit by digit, by the method of @alg:cmpl-hensel. The view of $\mathbb{Q}_p$ as the completion of $\mathbb{Q}$ for the $p$-adic distance came later, and it is now the usual first definition [@gouvea1997].
+
+## Where it goes
+
+Chapter 4 shows that a metric space is compact exactly when it is complete and each $\varepsilon$ gives a finite cover by $\varepsilon$-balls, so completeness is half of compactness. Chapter 7 calls a complete normed space a Banach space, and finds the spaces $\ell^1$, $\ell^2$, $\ell^\infty$ and $C[a, b]$ of this chapter among them. Chapter 8 proves that a contraction of a complete metric space has exactly one fixed point, and uses it for equations and differential equations. Chapter 9 proves the theorem of Baire for complete metric spaces, with the nested balls of @thm:cmpl-cantor-intersection. Chapter 13 returns to @prop:cmpl-l1-incomplete with the step functions, and states that the space $L^1$ of the Lebesgue integral is their completion. The $p$-adic numbers return on shelf T, in the volumes on number fields and on local fields, where Hensel's method is a first tool.
+
+## Other books
+
+[@rudin1976, Chapter 3] defines complete metric spaces with the Cauchy sequences, and leaves the completion to an exercise. [@pugh2015, Chapter 2] builds the completion with classes of Cauchy sequences, and also by the embedding into the bounded functions. [@tao2016b, Chapter 1] proves the results on complete subspaces with care and treats the completion in its exercises. [@searcoid2006] gives a whole chapter to completeness, with many examples of complete and incomplete spaces. [@gouvea1997] builds $\mathbb{Q}_p$ as a completion and proves Hensel's lemma, at a level close to this chapter. [@koblitz1984, Chapter 1] covers the same ground faster and goes on to $p$-adic analysis. Mathlib states completeness with `CauchySeq`, `CompleteSpace` and `IsComplete`, builds the completion as `UniformSpace.Completion`, and defines `Padic` as the completion of the rationals for the $p$-adic norm, with `PadicInt` for the $p$-adic integers [@mathlib2026].

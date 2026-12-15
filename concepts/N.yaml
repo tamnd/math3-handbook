@@ -2420,3 +2420,43 @@
   home: N3/02-open-closed/07-mtop-subspaces
   prerequisites: [metric-open-set, metric-subspace]
   mathlib: isOpen_induced_iff
+- id: cauchy-sequence-metric
+  term:
+    en: Cauchy sequence in a metric space
+    vi: dãy Cauchy trong không gian mêtric
+  forms:
+    en: [Cauchy sequence, Cauchy sequences]
+    vi: [dãy Cauchy, các dãy Cauchy]
+  home: N3/03-complete-spaces/01-cmpl-cauchy
+  prerequisites: [cauchy-sequence, metric-space]
+  mathlib: CauchySeq
+- id: complete-metric-space
+  term:
+    en: complete metric space
+    vi: không gian mêtric đầy đủ
+  forms:
+    en: [complete metric spaces, complete space, complete spaces, complete]
+    vi: [không gian đầy đủ, đầy đủ]
+  home: N3/03-complete-spaces/02-cmpl-complete
+  prerequisites: [cauchy-sequence-metric, metric-limit]
+  mathlib: CompleteSpace
+- id: completion
+  term:
+    en: completion
+    vi: bổ sung đầy đủ
+  forms:
+    en: [completions]
+    vi: [các bổ sung đầy đủ]
+  home: N3/03-complete-spaces/05-cmpl-completion
+  prerequisites: [complete-metric-space, isometry, dense-subset]
+  mathlib: UniformSpace.Completion
+- id: p-adic-number
+  term:
+    en: p-adic number
+    vi: số p-adic
+  forms:
+    en: [p-adic numbers, p-adic integer, p-adic integers]
+    vi: [các số p-adic, số nguyên p-adic]
+  home: N3/03-complete-spaces/07-cmpl-reals-padics
+  prerequisites: [completion, p-adic-absolute-value]
+  mathlib: Padic
