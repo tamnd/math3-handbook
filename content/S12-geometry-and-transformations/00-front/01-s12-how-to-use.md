@@ -8,13 +8,13 @@ Mai stands on one bank of a river, and a tree stands on the other bank. How wide
 
 You will slide, flip, turn and stretch shapes, and see what each move keeps. You will see why the angles of every triangle add up to $180^\circ$, and you will prove the theorem of Pythagoras with a picture. Then you can measure distances that you cannot walk.
 
-In the earlier books you measured. You put a protractor on the corners of many triangles and found about $180^\circ$ each time. In this book you prove. A proof shows that a fact is true for every triangle, also for the triangles that nobody has drawn. Each proof in this book is short, and each one uses only facts that came before it. When you finish the book, you can find unknown angles, build triangles with ruler and compasses, tell when two shapes are the same or only similar, work with square roots, and find the distance between any two points on a map or in a room.
+In the earlier books you measured. You put a protractor on the corners of many triangles and found about $180^\circ$ each time. In this book you prove. A proof shows that a fact is true for every triangle, also for the triangles that nobody has drawn. Each proof in this book is short, and each one uses only facts that came before it. When you finish the book, you can find unknown angles and build triangles with ruler and compasses. You can tell when two shapes are the same or only similar, work with square roots, and find the distance between two points on a map or in a room.
 
 ## Who this book is for
 
 The book is for learners in the seventh and eighth years of school, and for adults who want to restart mathematics. Take the test @sec:s12-are-you-ready on the next pages first. It takes about 20 minutes. It tells you if you can start with Chapter 1, or which chapter of an earlier book to read first.
 
-You need the angles, shapes, areas and volumes of S7 Shapes, Area and Volume, scale drawings from S9 Ratio and Rate, the coordinate plane and powers from S10 Integers and Rational Numbers, and the equations of S11 Expressions and Equations. The test checks each of them.
+You need the angles, shapes, areas and volumes of S7 Shapes, Area and Volume, and the scale drawings of S9 Ratio and Rate. You also need the coordinate plane and powers from S10 Integers and Rational Numbers, and the equations of S11 Expressions and Equations. The test checks each of them.
 
 ## How a chapter goes
 
@@ -35,7 +35,7 @@ Each chapter has the same parts, so that you always know where you are.
 
 ## Read with a pencil, a ruler and compasses
 
-Keep a pencil, a ruler, a protractor, a pair of compasses and some squared paper next to you. When the text draws a figure, draw it too. Your drawing does not need to be beautiful, but it must show the letters of the points. When a proof says "the angle $ABC$", find the angle in your drawing.
+Keep a pencil, a ruler, a protractor, a pair of compasses and some squared paper next to you. When the text draws a figure, draw it too. Your drawing can be rough, but it must show the letters of the points. When a proof says "the angle $ABC$", find the angle in your drawing.
 
 A drawing helps you to find an idea, but a drawing is not a proof. Two lines can look parallel and still meet far away. An angle can look like a right angle and be $89^\circ$. So when you find a fact in a drawing, ask: why is it true? The answer to this question is a proof.
 
