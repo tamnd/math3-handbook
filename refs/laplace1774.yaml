@@ -1,0 +1,10 @@
+key: laplace1774
+type: article
+authors: [Pierre-Simon Laplace]
+title: Mémoire sur la probabilité des causes par les événements
+journal: Mémoires de mathématique et de physique présentés à l'Académie royale des sciences par divers savans
+volume: 6
+year: 1774
+pages: 621-656
+open: true
+note: In French. The memoir on inverse probability. On the way Laplace computes an integral that becomes the integral of the Gaussian function after a change of variable. Stephen Stigler gave an English translation in Statistical Science 1 (1986), 364-378.

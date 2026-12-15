@@ -2,4 +2,4 @@ title: Line integrals and vector fields
 budget: 28
 concepts: [vector-field, flow-line, piecewise-smooth-curve, closed-curve, line-integral, gradient-theorem, conservative-field, potential-function, closed-field, star-shaped, angle-field, winding-number]
 figures: [n2-work-along-curve, n2-vector-field-gallery, n2-flow-lines, n2-line-integral-fence, n2-reversal, n2-gradient-field-contours, n2-path-independence, n2-star-shaped, n2-angle-field, n2-winding-number]
-sources: [spivak1965, munkres1991, hubbard2015, fulton1995, gauss1799, mathlib2026]
+sources: [spivak1965, munkres1991, hubbard2015, fulton1995, katz1981, green1828, gauss1840, poincare1887, volterra1889, samelson2001, gauss1799, smale1981, ostrowski1920, mathlib2026]

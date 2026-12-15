@@ -1,0 +1,12 @@
+key: smale1981
+type: article
+authors: [Steve Smale]
+title: The fundamental theorem of algebra and complexity theory
+journal: Bulletin of the American Mathematical Society
+volume: 4
+number: 1
+year: 1981
+pages: 1-36
+doi: 10.1090/S0273-0979-1981-14858-8
+open: true
+note: The cost of finding the roots of a polynomial by Newton's method. The paper opens with the gap in Gauss's proof of 1799, which was closed only in 1920.
