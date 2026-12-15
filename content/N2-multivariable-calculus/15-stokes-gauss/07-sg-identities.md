@@ -32,7 +32,7 @@ The two identities fit the integral theorems. If $\mathbf{F} = \nabla f$, then t
 
 ## The converse questions
 
-Is each field with zero curl a gradient? Is each field with zero divergence a curl? On a convex set, both answers are yes. For the curl this is @thm:poincare-convex of Chapter 12: a field of class $C^1$ with $\operatorname{curl} \mathbf{F} = \mathbf{0}$ on a convex open set is a gradient. For the divergence we prove it on a box. A field $\mathbf{A}$ with $\operatorname{curl} \mathbf{A} = \mathbf{G}$ is a **vector potential** of $\mathbf{G}$.
+Is each field with zero curl a gradient? Is each field with zero divergence a curl? On a convex set, both answers are yes. For the curl this is @thm:poincare-lemma of Chapter 12: a field of class $C^1$ with $\operatorname{curl} \mathbf{F} = \mathbf{0}$ on a star-shaped open set, such as a convex set, is a gradient. For the divergence we prove it on a box. A field $\mathbf{A}$ with $\operatorname{curl} \mathbf{A} = \mathbf{G}$ is a **vector potential** of $\mathbf{G}$.
 
 ::: proposition prop:sg-vector-potential (A vector potential on a box)
 Let $U$ be an open box, let $\mathbf{G} = (G_1, G_2, G_3)$ be of class $C^2$ on $U$ with $\operatorname{div} \mathbf{G} = 0$, and let $(x_0, y_0, z_0)$ be a point of $U$. Define $\mathbf{A} = (A_1, A_2, 0)$ by
