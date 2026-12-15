@@ -1602,65 +1602,83 @@
 - id: box
   term:
     en: box
+    vi: hộp
   forms:
     en: [boxes, closed box]
+    vi: [các hộp, hộp đóng]
   home: N2/10-multiple-integrals/01-mult-boxes
   prerequisites: [interval, cartesian-product]
 - id: box-partition
   term:
     en: partition of a box
+    vi: phân hoạch của một hộp
   forms:
     en: [partition of the box, partitions of a box]
+    vi: [phân hoạch của hộp, các phân hoạch của một hộp]
   home: N2/10-multiple-integrals/01-mult-boxes
   prerequisites: [box, interval-partition]
 - id: multiple-integral
   term:
     en: multiple integral
+    vi: tích phân bội
   forms:
     en: [multiple integrals, double integral, double integrals, triple integral, triple integrals]
+    vi: [các tích phân bội, tích phân kép, các tích phân kép, tích phân bội ba, các tích phân bội ba]
   home: N2/10-multiple-integrals/01-mult-boxes
   prerequisites: [box-partition, lower-sum, upper-sum, riemann-integral]
 - id: content-zero
   term:
     en: content zero
+    vi: thể tích không
   forms:
     en: [set of content zero, sets of content zero]
+    vi: [tập có thể tích không, các tập có thể tích không]
   home: N2/10-multiple-integrals/03-mult-content
   prerequisites: [box, subset]
 - id: jordan-measurable
   term:
     en: Jordan measurable
+    vi: đo được Jordan
   forms:
     en: [Jordan measurable set, Jordan measurable sets]
+    vi: [tập đo được Jordan, các tập đo được Jordan]
   home: N2/10-multiple-integrals/03-mult-content
   prerequisites: [content-zero, boundary]
 - id: iterated-integral
   term:
     en: iterated integral
+    vi: tích phân lặp
   forms:
     en: [iterated integrals]
+    vi: [các tích phân lặp]
   home: N2/10-multiple-integrals/04-mult-fubini
   prerequisites: [multiple-integral, riemann-integral]
   mathlib: MeasureTheory.integral_prod
 - id: centre-of-mass
   term:
     en: centre of mass
+    vi: khối tâm
   forms:
     en: [centres of mass, centroid, centroids]
+    vi: [các khối tâm, trọng tâm, các trọng tâm]
   home: N2/10-multiple-integrals/06-mult-mass
   prerequisites: [multiple-integral, jordan-measurable]
 - id: moment-of-inertia
   term:
     en: moment of inertia
+    vi: mômen quán tính
   forms:
     en: [moments of inertia]
+    vi: [các mômen quán tính]
   home: N2/10-multiple-integrals/06-mult-mass
   prerequisites: [multiple-integral, euclidean-distance]
 - id: cubature-rule
   term:
     en: cubature rule
+    vi: công thức lập phương
   forms:
     en: [cubature rules, cubature]
+    vi: [các công thức lập phương]
   home: N2/10-multiple-integrals/07-mult-cubature
   prerequisites: [multiple-integral, riemann-sum, simpson-rule]
 # N2 Multivariable Calculus, Chapter 7

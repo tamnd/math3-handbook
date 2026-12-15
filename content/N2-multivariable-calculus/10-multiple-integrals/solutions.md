@@ -108,7 +108,7 @@ This is the result of @lem:tech-differentiate-under. The proof here replaces the
 $$ \frac{\partial}{\partial y} \frac{y}{(x + y)^2} = \frac{(x + y) - 2y}{(x + y)^3} = \frac{x - y}{(x + y)^3} . $$
 For $x > 0$, $\int_0^1 f(x, y) \, dy = \frac{1}{(x + 1)^2}$, and $\int_0^1 \frac{dx}{(1 + x)^2} = 1 - \frac12 = \frac12$.
 2. Since $f(y, x) = -f(x, y)$, the other order gives $-\frac12$. There is no contradiction. The function is not bounded near the origin: $f(x, 0) = 1/x^2$. So it is not integrable on $[0, 1]^2$ in the sense of this chapter, and @thm:fubini-box does not apply.
-3. The square $[\delta, 1]^2$ does not change under the reflection $(x, y) \mapsto (y, x)$, and $f$ changes its sign under it. So the contributions of a point and of its mirror point cancel, and the integral is 0. Squares at the corner, as in part 3, and the two iterated integrals give three different answers. This is @pit:mult-improper-sign at work: $\iint |f| = \infty$ near the origin.
+3. The square $[\delta, 1]^2$ does not change under the reflection $(x, y) \mapsto (y, x)$, and $f$ changes its sign under it. So the contributions of a point and of its mirror point cancel, and the integral is 0. The squares $[\delta, 1]^2$ and the two iterated integrals give three different answers. This is @pit:mult-improper-sign at work: $\iint |f| = \infty$ near the origin.
 :::
 
 ::: solution exr:mult-cubature-compute

@@ -1,0 +1,9 @@
+title: Tích phân bội
+budget: 32
+concepts: [box, box-partition, multiple-integral, content-zero, jordan-measurable, iterated-integral, centre-of-mass, moment-of-inertia, cubature-rule]
+figures: [n2-box-partition, n2-riemann-boxes, n2-content-zero, n2-fubini-slices, n2-fubini-failure, n2-region-type-1, n2-region-type-2, n2-order-swap, n2-tetrahedron-volume, n2-centre-of-mass]
+sources: [fubini1907, jordan1892, lebesgue1902, metropolis1949, beukers1993, spivak1965, lebl2023, mathlib2026]
+source: content/N2-multivariable-calculus/10-multiple-integrals/chapter.yaml
+source_hash: "28d63c21"
+translator: agent
+reviewed_by: ""
