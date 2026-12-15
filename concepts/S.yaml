@@ -2217,6 +2217,37 @@
   prerequisites: [rise, run, ratio]
   mathlib: slope
 
+- id: y-intercept
+  term:
+    en: y-intercept
+    vi: tung độ gốc
+  forms:
+    en: [y-intercepts]
+  home: S14/03-slope-intercept/01-yeq-intercepts
+  prerequisites: [coordinate-plane]
+- id: x-intercept
+  term:
+    en: x-intercept
+    vi: hoành độ giao điểm với trục hoành
+  forms:
+    en: [x-intercepts]
+  home: S14/03-slope-intercept/01-yeq-intercepts
+  prerequisites: [coordinate-plane]
+- id: slope-intercept-form
+  term:
+    en: slope-intercept form
+    vi: dạng hệ số góc và tung độ gốc
+  home: S14/03-slope-intercept/02-yeq-slope-intercept
+  prerequisites: [slope-of-line, y-intercept, linear-function]
+- id: linear-equation-in-two-variables
+  term:
+    en: linear equation in two variables
+    vi: phương trình bậc nhất hai ẩn
+  forms:
+    en: [linear equations in two variables]
+  home: S14/03-slope-intercept/03-yeq-two-variables
+  prerequisites: [equation, solution, linear-equation]
+
 # S15 Polynomials and Quadratic Equations
 - id: power
   term:
