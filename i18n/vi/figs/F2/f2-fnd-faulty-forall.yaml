@@ -1,0 +1,3 @@
+# The labels of figs/F2/f2-fnd-faulty-forall.py in Vietnamese.
+'$x = 0\text{: } P(x) \text{ true, } \forall x \, P(x) \text{ false}$': '$x = 0\text{: } P(x) \text{ đúng, } \forall x \, P(x) \text{ sai}$'
+'$\text{so the conclusion is false in } \mathfrak{A}$': '$\text{nên kết luận sai trong } \mathfrak{A}$'

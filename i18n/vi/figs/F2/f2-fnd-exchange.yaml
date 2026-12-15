@@ -1,0 +1,3 @@
+# The labels of figs/F2/f2-fnd-exchange.py in Vietnamese.
+'$\forall y \, \exists x \, R(x, y)\text{: true}$': '$\forall y \, \exists x \, R(x, y)\text{: đúng}$'
+'$\exists x \, \forall y \, R(x, y)\text{: false}$': '$\exists x \, \forall y \, R(x, y)\text{: sai}$'

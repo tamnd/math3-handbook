@@ -1,0 +1,5 @@
+# The labels of figs/F2/f2-fnd-soundness-step.py in Vietnamese.
+'$\mathfrak{A} \models \varphi [s(x \mid a)] \text{ for each } a$': '$\mathfrak{A} \models \varphi [s(x \mid a)] \text{ với mỗi } a$'
+'$\text{coincidence}$': '$\text{trùng khớp}$'
+'$\text{induction}$': '$\text{quy nạp}$'
+'$\text{clause for } \forall$': '$\text{mệnh đề cho } \forall$'

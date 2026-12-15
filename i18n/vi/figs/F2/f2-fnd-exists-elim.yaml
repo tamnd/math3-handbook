@@ -1,0 +1,7 @@
+# The labels of figs/F2/f2-fnd-exists-elim.py in Vietnamese.
+'$1.\ \text{We have } \exists x \, (P(x) \wedge Q(x)).$': '$1.\ \text{Ta có } \exists x \, (P(x) \wedge Q(x)).$'
+'$2.\ \text{Let } x \text{ be such that } P(x) \wedge Q(x).$': '$2.\ \text{Lấy } x \text{ sao cho } P(x) \wedge Q(x).$'
+'$3.\ \text{Then } P(x)\text{, so } \exists x \, P(x).$': '$3.\ \text{Khi đó } P(x)\text{, nên } \exists x \, P(x).$'
+'$4.\ \text{Also } Q(x)\text{, so } \exists x \, Q(x).$': '$4.\ \text{Cũng có } Q(x)\text{, nên } \exists x \, Q(x).$'
+'$5.\ \text{So } \exists x \, P(x) \wedge \exists x \, Q(x).$': '$5.\ \text{Vậy } \exists x \, P(x) \wedge \exists x \, Q(x).$'
+'$6.\ x \text{ is not free in it, so it holds.}$': '$6.\ x \text{ không tự do trong đó, nên nó đúng.}$'

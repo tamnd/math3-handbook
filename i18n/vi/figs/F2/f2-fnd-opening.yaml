@@ -1,0 +1,7 @@
+# The labels of figs/F2/f2-fnd-opening.py in Vietnamese.
+'$1.\ \text{Assume } \forall x \, (P(x) \wedge Q(x)).$': '$1.\ \text{Giả sử } \forall x \, (P(x) \wedge Q(x)).$'
+'$2.\ \text{Let } x \text{ be arbitrary.}$': '$2.\ \text{Lấy } x \text{ tùy ý.}$'
+'$3.\ \text{Then } P(x) \wedge Q(x) \text{ by the assumption.}$': '$3.\ \text{Khi đó } P(x) \wedge Q(x) \text{ theo giả thiết.}$'
+'$4.\ \text{So } P(x).$': '$4.\ \text{Vậy } P(x).$'
+'$5.\ \text{Since } x \text{ was arbitrary, } \forall x \, P(x).$': '$5.\ \text{Vì } x \text{ tùy ý, } \forall x \, P(x).$'
+'$6.\ \text{Hence the implication holds.}$': '$6.\ \text{Do đó phép kéo theo đúng.}$'

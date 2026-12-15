@@ -1,0 +1,10 @@
+# The labels of figs/F2/f2-fnd-quantifier-rules.py in Vietnamese.
+'Introduction': 'Đưa vào'
+'Elimination': 'Loại bỏ'
+'$x \text{ not free in an open}$': '$x \text{ không tự do trong giả thiết}$'
+'$\text{assumption of the premise}$': '$\text{mở nào của tiền đề}$'
+'$t \text{ substitutable for } x \text{ in } \varphi$': '$t \text{ thế được cho } x \text{ trong } \varphi$'
+'$x \text{ not free in } \psi \text{ nor in another}$': '$x \text{ không tự do trong } \psi \text{ hay trong giả thiết}$'
+'$\text{open assumption of the second premise}$': '$\text{mở khác của tiền đề thứ hai}$'
+'$\text{no premises}$': '$\text{không có tiền đề}$'
+'$t, u \text{ substitutable for } x \text{ in } \varphi$': '$t, u \text{ thế được cho } x \text{ trong } \varphi$'
