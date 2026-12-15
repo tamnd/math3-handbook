@@ -23,7 +23,7 @@ ALT = ("Dots of the least number of positive cubes that add up to n, for n from 
 
 @figure("t1-sqs-waring", size=(FULL, 1.8), alt=ALT, aspect="auto")
 def dots(c):
-    c.axes(0, N + 4, 0, 10.2, xlabel="n", ylabel="cubes", xticks=[1, 50, 100, 150, 200, 249],
+    c.axes(0, N + 4, 0, 10.2, xlabel="n", ylabel="\\text{cubes}", xticks=[1, 50, 100, 150, 200, 249],
            yticks=[1, 3, 5, 7, 9], over=0.6)
     c.segment((0, 9), (N + 2, 9), color="light", width=0.4, dash="dashed")
     for n in range(1, N + 1):

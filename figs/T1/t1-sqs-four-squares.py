@@ -30,7 +30,7 @@ ALT = ("Bars of the least number of positive squares that add up to n, for n fro
 
 @figure("t1-sqs-four-squares", size=(FULL, 1.6), alt=ALT, aspect="auto")
 def bars(c):
-    c.axes(0, N + 2, 0, 4.6, xlabel="n", ylabel="squares", xticks=[1, 20, 40, 60, 80, 100],
+    c.axes(0, N + 2, 0, 4.6, xlabel="n", ylabel="\\text{squares}", xticks=[1, 20, 40, 60, 80, 100],
            yticks=[1, 2, 3, 4], over=0.3)
     for n in range(1, N + 1):
         c.segment((n, 0), (n, LEAST[n]), color="series2" if LEAST[n] == 4 else "series1", width=1.6)
