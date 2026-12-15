@@ -1,7 +1,7 @@
 ---
 title: Tính chất Markov
 source: content/P1-probability/12-markov/01-markov-property.md
-source_hash: "1cbbc8a7"
+source_hash: "d4fff880"
 translator: agent
 reviewed_by: ""
 ---
@@ -115,9 +115,7 @@ Nói cách khác: biết $A$, dãy $X_m, X_{m+1}, \dots$ là một xích Markov 
 :::
 
 ::: proof
-Biến cố $A$ là hợp rời của các biến cố $\{X_0 = i_0, \dots, X_m = i_m\}$ với $i_m = i$, một biến cố cho mỗi đường đi trong một tập $B$ các đường đi. Lấy tổng @eq:markov-path theo các đường đi này:
-$$ \mathbb{P}(A \cap \{X_{m+1} = j_1, \dots, X_{m+n} = j_n\}) = \sum_{(i_0, \dots, i_m) \in B} \mu(i_0) P(i_0, i_1) \cdots P(i_{m-1}, i) \cdot P(i, j_1) P(j_1, j_2) \cdots P(j_{n-1}, j_n) . $$
-Tổng của các thừa số đầu là $\mathbb{P}(A)$, và các thừa số cuối không phụ thuộc vào đường đi. Vậy vế trái là $\mathbb{P}(A) \, P(i, j_1) \cdots P(j_{n-1}, j_n)$. Chia cho $\mathbb{P}(A)$ và dùng @eq:markov-path cho xích bắt đầu tại $i$.
+Chứng minh được để lại cho @exr:markov-restart.
 :::
 
 Mệnh đề này là lý do vì sao một xích Markov “quên” quá khứ của nó. Hai con bạc mỗi người có 5 đơn vị có cùng một tương lai, bất kể họ đã chơi những ván nào để đến đó.

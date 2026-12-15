@@ -46,20 +46,6 @@ The law of the weather after $n$ days, from a sunny day 0, for $n = 1, 2, 5, 20$
 
 Part 2 of the theorem is the way to compute the law of $X_n$ on a computer. Do not form $P^n$. Move the law forward one step at a time: $\mu P^{n+1} = (\mu P^n) P$. Each step costs one pass over the matrix. The method `Forward` of the Go package does one step.
 
-```go file=examples/P1/markov/markov.go region=forward
-n := c.N()
-next := make([]float64, n)
-for i := 0; i < n; i++ {
-    if mu[i] == 0 {
-        continue
-    }
-    for j := 0; j < n; j++ {
-        next[j] += mu[i] * c.P[i][j] // P(X_t = i) P(i -> j)
-    }
-}
-return next
-```
-
 ::: pitfall pit:markov-power-entry
 The entry $P^n(i, j)$ is not the power $P(i, j)^n$. In the weather chain, $P(0, 2)^2 = 0.01$, but $P^2(0, 2) = 0.18$. The power $P(i, j)^n$ is the probability of one path, the one that stays on the arrow $i \to j$; it makes sense only for $i = j$, as $P(i, i)^n$, the probability of staying at $i$ for $n$ steps. The entry $P^n(i, j)$ adds up all the paths.
 :::

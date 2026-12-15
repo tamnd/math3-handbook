@@ -37,9 +37,7 @@ Let the chain be irreducible on a finite set $S$, and let $k$ be a state. There 
 :::
 
 ::: proof
-For each $i$ choose $m_i$ with $P^{m_i}(i, k) > 0$. Let $m$ be the largest $m_i$, at least 1, and let $\varepsilon$ be the smallest $P^{m_i}(i, k)$. Then $\mathbb{P}_i(H_k \le m) \ge \mathbb{P}_i(X_{m_i} = k) \ge \varepsilon$ for each $i$. Now induct on $t$. The event $\{H_k > tm\}$ is the disjoint union of the events $A_l = \{H_k > tm, X_{tm} = l\}$, and each $A_l$ depends only on $X_0, \dots, X_{tm}$. Given $A_l$, the chain starts again at $l$ by @prop:markov-restart, and it avoids $k$ for $m$ more steps with probability at most $1 - \varepsilon$. So
-$$ \mathbb{P}_i(H_k > (t + 1) m) \le \sum_l \mathbb{P}_i(A_l) (1 - \varepsilon) = \mathbb{P}_i(H_k > tm) (1 - \varepsilon) . $$
-By the tail formula, $\mathbb{E}_i[H_k] = \sum_{s \ge 0} \mathbb{P}_i(H_k > s)$. Group the $s$ in blocks of $m$: the block $tm \le s < (t + 1) m$ adds at most $m (1 - \varepsilon)^t$, and the geometric series (@prop:ser-geometric) gives the bound $\frac{m}{\varepsilon}$. Finally, by first step analysis, $\mathbb{E}_k[T_k] = 1 + \sum_j P(k, j) \mathbb{E}_j[H_k] \le 1 + \frac{m}{\varepsilon}$.
+We leave the proof to @exr:markov-geometric-tail.
 :::
 
 ::: theorem thm:stationary-exists-unique (Existence and uniqueness of the stationary law)
@@ -67,10 +65,6 @@ As $N \to \infty$, the left side tends to $\pi(k) \mathbb{E}_k[T_k]$ by the tail
 
 The formula @eq:markov-kac is Kac's lemma, after Mark Kac, who proved it in 1947 for general stationary processes [@kac1947]. It turns a law into a time: a state with the stationary probability $\pi(k)$ is visited once every $\frac{1}{\pi(k)}$ steps on average. In the weather chain, a rainy day is followed by the next rainy day after $\frac{46}{12} \approx 3.83$ days on average, and a sunny day by the next sunny day after $\frac{46}{21} \approx 2.19$ days.
 
-::: example ex:markov-ehrenfest-return (Why the gas does not go back)
-In the Ehrenfest chain with $M$ balls, the state 0 has $\pi(0) = 2^{-M}$. By @eq:markov-kac, the chain needs $2^M$ steps on average to come back to the state with all balls in the right urn. For $M = 3$ this is 8 steps. For $M = 100$ it is $2^{100} \approx 1.3 \cdot 10^{30}$ steps. The chain is recurrent, so it comes back for sure, but at one step per second the wait is about $4 \cdot 10^{22}$ years. The Ehrenfests used this model to show that a gas can return to an ordered state in theory and still never do so in practice [@ehrenfest1907].
-:::
-
 ## Computing the stationary law
 
 For a small chain, solve the linear equations @eq:markov-stationary with the condition $\sum_i \pi(i) = 1$, as in @ex:markov-weather-stationary. For a large chain, move a law forward until it stops changing. Section 7 proves that the law converges when the chain is aperiodic.
@@ -86,22 +80,6 @@ Input: a transition matrix $P$ on the states $0, \dots, m - 1$, a tolerance $\de
 :::
 
 The quantity in step 4 is the distance of Section 7 between two laws. The method `PowerIteration` of the Go package is the algorithm, with `Forward` for step 3.
-
-```go file=examples/P1/markov/markov.go region=power
-n := c.N()
-mu := make([]float64, n)
-for i := range mu {
-    mu[i] = 1 / float64(n)
-}
-for k := 1; k <= maxIter; k++ {
-    next := c.Forward(mu)
-    if TV(next, mu) < tol {
-        return next, k
-    }
-    mu = next
-}
-return mu, maxIter
-```
 
 For the weather chain with $\delta = 10^{-12}$, the method stops after 35 steps, and its answer agrees with $\frac{1}{46}(21, 13, 12)$ to 11 decimals. The error shrinks by the factor $0.4732$ at each step, the second eigenvalue of Section 2, and $0.4732^{35} \approx 4 \cdot 10^{-12}$.
 

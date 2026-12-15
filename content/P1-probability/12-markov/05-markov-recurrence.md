@@ -82,8 +82,7 @@ $$ \frac{1}{2 \sqrt n} \le a_n \le \frac{1}{\sqrt{2n + 1}} . $$
 :::
 
 ::: proof
-From $\binom{2n}{n} = \binom{2n-2}{n-1} \frac{(2n)(2n-1)}{n^2}$ we get $a_n = a_{n-1} \frac{2n - 1}{2n}$, and $a_1 = \frac12$. So $a_n = \prod_{k=1}^{n} \frac{2k - 1}{2k}$. For the upper bound, $(2k - 1)^2 \le (2k - 1)(2k + 1)$ gives $\left(\frac{2k - 1}{2k}\right)^2 \le \frac{2k - 1}{2k + 1}$, and the product of these fractions over $k = 1, \dots, n$ telescopes to $\frac{1}{2n + 1}$. For the lower bound, $(2k - 1)^2 \ge (2k - 2) \cdot 2k$ gives $\left(\frac{2k - 1}{2k}\right)^2 \ge \frac{k - 1}{k}$ for $k \ge 2$, and
-$$ a_n^2 = \frac14 \prod_{k=2}^{n} \left(\frac{2k - 1}{2k}\right)^2 \ge \frac14 \prod_{k=2}^{n} \frac{k - 1}{k} = \frac{1}{4n} . $$
+We leave the proof to @exr:markov-central-binomial.
 :::
 
 Stirling's formula (@thm:stirling) gives the exact size: $a_n \sim \frac{1}{\sqrt{\pi n}}$. The bounds of the lemma are enough for the proof.
@@ -102,17 +101,13 @@ The numbers $q_{ijk} = \frac{n!}{i! j! k!} 3^{-n}$ are the probabilities of a la
 
 The sketch for $d = 3$ leaves out one estimate, the bound on $Q_n$; @exr:markov-polya-three completes it. Dimensions $d \ge 4$ are transient too. In those dimensions the first three coordinates of the walk, watched only at the steps that move them, form the walk on $\mathbb{Z}^3$. The full walk is at the origin only when those coordinates are 0, and they are 0 during only finitely many steps.
 
-Shizuo Kakutani put the result in one sentence: a drunk man finds his way home, but a drunk bird may be lost for ever. @fig:random-walk-1d shows five walks on the line. A path of 1000 steps comes back to 0 about 24 times on average, but the number of returns varies widely from path to path, and one of the five paths never comes back at all.
-
-::: figure fig:random-walk-1d {fig=p1-random-walk-1d width=1}
-Five paths of the simple random walk on $\mathbb{Z}$, 1000 steps each, with the dashed curves $\pm 2 \sqrt n$. The paths return to 0 44, 0, 40, 28 and 4 times. The mean number of returns in 1000 steps is $\sum_{m=1}^{500} a_m \approx 24.3$. A path with no return has the probability $\binom{1000}{500} 2^{-1000} \approx 0.0252$, and the second path is such a path.
-:::
+Shizuo Kakutani put the result in one sentence: a drunk man finds his way home, but a drunk bird may be lost for ever. @fig:random-walk-2d-3d shows a walk in the plane and a walk in space.
 
 ::: figure fig:random-walk-2d-3d {fig=p1-random-walk-2d-3d width=1}
 The simple random walk with 5000 steps (a) in the plane and (b) in space, from the dot. The walk in the plane comes back to its start 5 times. The walk in space never comes back. In the plane the mean number of returns grows like $\frac{1}{\pi} \ln n$, without bound. In space it tends to $\frac{f}{1 - f} \approx 0.516$, with the return probability $f \approx 0.3405$.
 :::
 
-The return probability in space is $f \approx 0.3405$. George Watson computed it in 1939 as an integral, in his work on lattice sums [@watson1939]. By @prop:markov-returns-geometric, the mean number of returns is $\frac{f}{1 - f} \approx 0.516$. The function `ReturnFraction` of the Go package runs $10^4$ walks of $10^4$ steps each in dimension $d$, and counts the walks that come back. It finds $0.9919$ for $d = 1$, $0.7351$ for $d = 2$ and $0.3388$ for $d = 3$. In dimensions 1 and 2 the fraction tends to 1 as the number of steps grows, but slowly: in the plane the chance of no return by the time $n$ falls only like $\frac{\pi}{\ln n}$.
+The return probability in space is $f \approx 0.3405$. George Watson computed it in 1939 as an integral, in his work on lattice sums [@watson1939]. By @prop:markov-returns-geometric, the mean number of returns is $\frac{f}{1 - f} \approx 0.516$. The function `ReturnFraction` of the Go package runs $10^4$ walks of $10^4$ steps each in dimension $d$, and counts the walks that come back. It finds $0.9919$ for $d = 1$, $0.7351$ for $d = 2$ and $0.3388$ for $d = 3$.
 
 ## Positive and null recurrence
 

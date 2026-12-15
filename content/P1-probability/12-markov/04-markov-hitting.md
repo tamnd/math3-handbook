@@ -34,11 +34,7 @@ Part 1, minimality. Let $(x_i)$ be a nonnegative solution. We show $x_i \ge \mat
 $$ x_i = \sum_j P(i, j) \, x_j \ge \sum_j P(i, j) \, \mathbb{P}_j(H_A \le n) = \mathbb{P}_i(H_A \le n + 1) . $$
 The events $\{H_A \le n\}$ increase with $n$, and their union is $\{H_A < \infty\}$. By the continuity of probability (@thm:continuity-of-probability), $\mathbb{P}_i(H_A \le n) \to h_i$, so $x_i \ge h_i$.
 
-Part 2. By the tail formula (@prop:tail-formula), $k_i = \sum_{m \ge 1} \mathbb{P}_i(H_A \ge m)$; this holds also when $H_A$ can be $\infty$, with both sides $\infty$. For $i \notin A$, $\mathbb{P}_i(H_A \ge 1) = 1$, and the first step argument gives $\mathbb{P}_i(H_A \ge m + 1) = \sum_j P(i, j) \mathbb{P}_j(H_A \ge m)$. For $j \in A$ and $m \ge 1$ the last factor is 0, so only the $j \notin A$ count. Add over $m \ge 1$:
-$$ k_i = 1 + \sum_{m \ge 1} \sum_{j \notin A} P(i, j) \, \mathbb{P}_j(H_A \ge m) = 1 + \sum_{j \notin A} P(i, j) \, k_j . $$
-The order of the sums can change because all terms are nonnegative. For minimality, let $(x_i)$ with values in $[0, \infty]$ satisfy @eq:markov-time-eq. The same induction as in part 1 shows $x_i \ge \sum_{m=1}^{n} \mathbb{P}_i(H_A \ge m)$ for each $n$: for $i \notin A$,
-$$ x_i = 1 + \sum_{j \notin A} P(i, j) \, x_j \ge 1 + \sum_{j \notin A} P(i, j) \sum_{m=1}^{n} \mathbb{P}_j(H_A \ge m) = \sum_{m=1}^{n+1} \mathbb{P}_i(H_A \ge m) . $$
-Let $n \to \infty$.
+Part 2 uses the tail formula (@prop:tail-formula) and the same first step argument. We leave it to @exr:markov-mean-time-eq.
 :::
 
 This method is **first step analysis**. The minimality matters when the equations have more than one solution. This happens when the chain can avoid $A$ for ever from some states.
@@ -47,12 +43,6 @@ This method is **first step analysis**. The minimality matters when the equation
 In the chain of @ex:markov-classes, let $A = \{5\}$. The equations @eq:markov-hit-eq are
 $$ h_1 = \tfrac12 h_2 + \tfrac12 h_3 , \quad h_2 = \tfrac13 h_1 + \tfrac13 h_2 + \tfrac13 h_5 , \quad h_3 = h_4 , \quad h_4 = \tfrac12 h_3 + \tfrac12 h_4 , \quad h_5 = 1 . $$
 The equations for 3 and 4 hold for $h_3 = h_4 = c$ with each $c$ in $[0, 1]$. The minimal solution has $c = 0$, which is correct: from $\{3, 4\}$ the chain never leaves its closed class. With $h_3 = 0$, the first two equations give $h_1 = \frac12 h_2$ and $\frac23 h_2 = \frac13 h_1 + \frac13$. So $h_2 = \frac23$ and $h_1 = \frac13$, as in @fig:classes. The chain started at 1 ends in $\{3, 4\}$ with probability $\frac23$.
-:::
-
-::: example ex:markov-hh (Waiting for two heads)
-Toss a fair coin until two heads come in a row. How many tosses does this take on average? Let the state be the length of the present run of heads, capped at 2: state 0 after a tail or at the start, 1 after one head, and 2 after two heads in a row. From 0 and from 1 a head moves up one state and a tail moves to 0. Let $A = \{2\}$. By @eq:markov-time-eq,
-$$ k_0 = 1 + \tfrac12 k_1 + \tfrac12 k_0 , \qquad k_1 = 1 + \tfrac12 k_0 . $$
-The first equation gives $k_0 = 2 + k_1$, and with the second, $k_0 = 3 + \frac12 k_0$. So $k_0 = 6$ tosses. This is the finite solution, and the minimal solution in $[0, \infty]$ is not larger, so it is $6$. For the pattern head then tail the same method gives 4 tosses, in @exr:markov-patterns.
 :::
 
 ## The gambler's ruin

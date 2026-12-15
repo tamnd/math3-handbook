@@ -1,7 +1,7 @@
 ---
 title: Hồi quy và tạm thời
 source: content/P1-probability/12-markov/05-markov-recurrence.md
-source_hash: "46f8745a"
+source_hash: "284b62d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,8 +86,7 @@ $$ \frac{1}{2 \sqrt n} \le a_n \le \frac{1}{\sqrt{2n + 1}} . $$
 :::
 
 ::: proof
-Từ $\binom{2n}{n} = \binom{2n-2}{n-1} \frac{(2n)(2n-1)}{n^2}$ ta được $a_n = a_{n-1} \frac{2n - 1}{2n}$, và $a_1 = \frac12$. Vậy $a_n = \prod_{k=1}^{n} \frac{2k - 1}{2k}$. Với cận trên, $(2k - 1)^2 \le (2k - 1)(2k + 1)$ cho $\left(\frac{2k - 1}{2k}\right)^2 \le \frac{2k - 1}{2k + 1}$, và tích của các phân số này theo $k = 1, \dots, n$ rút gọn liên tiếp thành $\frac{1}{2n + 1}$. Với cận dưới, $(2k - 1)^2 \ge (2k - 2) \cdot 2k$ cho $\left(\frac{2k - 1}{2k}\right)^2 \ge \frac{k - 1}{k}$ với $k \ge 2$, và
-$$ a_n^2 = \frac14 \prod_{k=2}^{n} \left(\frac{2k - 1}{2k}\right)^2 \ge \frac14 \prod_{k=2}^{n} \frac{k - 1}{k} = \frac{1}{4n} . $$
+Chứng minh được để lại cho @exr:markov-central-binomial.
 :::
 
 Công thức Stirling (@thm:stirling) cho độ lớn chính xác: $a_n \sim \frac{1}{\sqrt{\pi n}}$. Các cận của bổ đề là đủ cho chứng minh.
@@ -106,17 +105,13 @@ Các số $q_{ijk} = \frac{n!}{i! j! k!} 3^{-n}$ là các xác suất của mộ
 
 Phác thảo cho $d = 3$ bỏ qua một ước lượng, cận của $Q_n$; @exr:markov-polya-three hoàn thành nó. Các chiều $d \ge 4$ cũng tạm thời. Trong các chiều đó, ba tọa độ đầu của bước ngẫu nhiên, chỉ quan sát tại các bước làm chúng thay đổi, tạo thành bước ngẫu nhiên trên $\mathbb{Z}^3$. Bước ngẫu nhiên đầy đủ chỉ ở gốc tọa độ khi các tọa độ đó bằng 0, và chúng chỉ bằng 0 trong hữu hạn bước.
 
-Shizuo Kakutani tóm tắt kết quả trong một câu: một người say rượu tìm được đường về nhà, nhưng một con chim say rượu có thể lạc mãi mãi. @fig:random-walk-1d cho thấy năm bước ngẫu nhiên trên đường thẳng. Một đường đi 1000 bước quay lại 0 trung bình khoảng 24 lần, nhưng số lần quay lại thay đổi rất nhiều từ đường đi này sang đường đi khác, và một trong năm đường đi không bao giờ quay lại.
-
-::: figure fig:random-walk-1d {fig=p1-random-walk-1d width=1}
-Năm đường đi của bước ngẫu nhiên đơn giản trên $\mathbb{Z}$, mỗi đường 1000 bước, với các đường cong nét đứt $\pm 2 \sqrt n$. Các đường đi quay lại 0 lần lượt 44, 0, 40, 28 và 4 lần. Số lần quay lại trung bình trong 1000 bước là $\sum_{m=1}^{500} a_m \approx 24.3$. Một đường đi không có lần quay lại nào có xác suất $\binom{1000}{500} 2^{-1000} \approx 0.0252$, và đường đi thứ hai là một đường đi như vậy.
-:::
+Shizuo Kakutani tóm tắt kết quả trong một câu: một người say rượu tìm được đường về nhà, nhưng một con chim say rượu có thể lạc mãi mãi. @fig:random-walk-2d-3d cho thấy một bước ngẫu nhiên trong mặt phẳng và một bước ngẫu nhiên trong không gian.
 
 ::: figure fig:random-walk-2d-3d {fig=p1-random-walk-2d-3d width=1}
 Bước ngẫu nhiên đơn giản với 5000 bước (a) trong mặt phẳng và (b) trong không gian, từ chấm xuất phát. Bước ngẫu nhiên trong mặt phẳng quay lại điểm xuất phát 5 lần. Bước ngẫu nhiên trong không gian không bao giờ quay lại. Trong mặt phẳng số lần quay lại trung bình tăng như $\frac{1}{\pi} \ln n$, không bị chặn. Trong không gian nó tiến đến $\frac{f}{1 - f} \approx 0.516$, với xác suất quay lại $f \approx 0.3405$.
 :::
 
-Xác suất quay lại trong không gian là $f \approx 0.3405$. George Watson tính nó năm 1939 dưới dạng một tích phân, trong công trình của ông về các tổng trên lưới [@watson1939]. Theo @prop:markov-returns-geometric, số lần quay lại trung bình là $\frac{f}{1 - f} \approx 0.516$. Hàm `ReturnFraction` của gói Go chạy $10^4$ bước ngẫu nhiên, mỗi bước ngẫu nhiên $10^4$ bước, trong chiều $d$, và đếm các bước ngẫu nhiên quay lại. Nó tìm được $0.9919$ với $d = 1$, $0.7351$ với $d = 2$ và $0.3388$ với $d = 3$. Trong các chiều 1 và 2 tỉ lệ tiến đến 1 khi số bước tăng, nhưng chậm: trong mặt phẳng khả năng chưa quay lại tại thời điểm $n$ chỉ giảm như $\frac{\pi}{\ln n}$.
+Xác suất quay lại trong không gian là $f \approx 0.3405$. George Watson tính nó năm 1939 dưới dạng một tích phân, trong công trình của ông về các tổng trên lưới [@watson1939]. Theo @prop:markov-returns-geometric, số lần quay lại trung bình là $\frac{f}{1 - f} \approx 0.516$. Hàm `ReturnFraction` của gói Go chạy $10^4$ bước ngẫu nhiên, mỗi bước ngẫu nhiên $10^4$ bước, trong chiều $d$, và đếm các bước ngẫu nhiên quay lại. Nó tìm được $0.9919$ với $d = 1$, $0.7351$ với $d = 2$ và $0.3388$ với $d = 3$.
 
 ## Hồi quy dương và hồi quy không
 

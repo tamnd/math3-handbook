@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.57pt" height="156.4pt" viewBox="0 0 378.57 156.4">
-<!-- figure p1-random-walk-1d from figs/P1/p1-random-walk-1d.py, function walk1d; fig:random-walk-1d -->
-<metadata id="m3-figure">{"name": "p1-random-walk-1d", "source": "figs/P1/p1-random-walk-1d.py", "function": "walk1d", "labels": ["fig:random-walk-1d"], "sha256": "f8b56b85c7e5bdc9bfa6edac529b6a010155d3d9ba08e0342c580b7c6d95463c", "alt": "Five jagged paths that start at 0 and wander up and down over 1000 steps, crossing 0 several times, inside two dashed curves that open like a sideways parabola."}</metadata>
+<!-- figure p1-random-walk-1d from figs/P1/p1-random-walk-1d.py, function walk1d; no label -->
+<metadata id="m3-figure">{"name": "p1-random-walk-1d", "source": "figs/P1/p1-random-walk-1d.py", "function": "walk1d", "labels": [], "sha256": "f8b56b85c7e5bdc9bfa6edac529b6a010155d3d9ba08e0342c580b7c6d95463c", "alt": "Five jagged paths that start at 0 and wander up and down over 1000 steps, crossing 0 several times, inside two dashed curves that open like a sideways parabola."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Phân phối dừng
 source: content/P1-probability/12-markov/06-markov-stationary.md
-source_hash: "f3e15641"
+source_hash: "7385e25b"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,9 +41,7 @@ Cho xích tối giản trên một tập hữu hạn $S$, và cho $k$ là một 
 :::
 
 ::: proof
-Với mỗi $i$ chọn $m_i$ với $P^{m_i}(i, k) > 0$. Cho $m$ là số $m_i$ lớn nhất, ít nhất bằng 1, và cho $\varepsilon$ là số $P^{m_i}(i, k)$ nhỏ nhất. Khi đó $\mathbb{P}_i(H_k \le m) \ge \mathbb{P}_i(X_{m_i} = k) \ge \varepsilon$ với mọi $i$. Bây giờ quy nạp theo $t$. Biến cố $\{H_k > tm\}$ là hợp rời của các biến cố $A_l = \{H_k > tm, X_{tm} = l\}$, và mỗi $A_l$ chỉ phụ thuộc vào $X_0, \dots, X_{tm}$. Biết $A_l$, xích bắt đầu lại tại $l$ theo @prop:markov-restart, và nó tránh $k$ thêm $m$ bước với xác suất không quá $1 - \varepsilon$. Vậy
-$$ \mathbb{P}_i(H_k > (t + 1) m) \le \sum_l \mathbb{P}_i(A_l) (1 - \varepsilon) = \mathbb{P}_i(H_k > tm) (1 - \varepsilon) . $$
-Theo công thức đuôi, $\mathbb{E}_i[H_k] = \sum_{s \ge 0} \mathbb{P}_i(H_k > s)$. Gom các $s$ thành các khối $m$ số: khối $tm \le s < (t + 1) m$ đóng góp không quá $m (1 - \varepsilon)^t$, và chuỗi hình học (@prop:ser-geometric) cho cận $\frac{m}{\varepsilon}$. Cuối cùng, theo phân tích bước đầu, $\mathbb{E}_k[T_k] = 1 + \sum_j P(k, j) \mathbb{E}_j[H_k] \le 1 + \frac{m}{\varepsilon}$.
+Chứng minh được để lại cho @exr:markov-geometric-tail.
 :::
 
 ::: theorem thm:stationary-exists-unique (Sự tồn tại và tính duy nhất của phân phối dừng)
@@ -71,10 +69,6 @@ Khi $N \to \infty$, vế trái tiến đến $\pi(k) \mathbb{E}_k[T_k]$ theo cô
 
 Công thức @eq:markov-kac là bổ đề Kac, theo tên Mark Kac, người chứng minh nó năm 1947 cho các quá trình dừng tổng quát [@kac1947]. Nó biến một phân phối thành một thời gian: một trạng thái với xác suất dừng $\pi(k)$ được thăm trung bình một lần sau mỗi $\frac{1}{\pi(k)}$ bước. Trong xích thời tiết, sau một ngày mưa, ngày mưa tiếp theo đến sau trung bình $\frac{46}{12} \approx 3.83$ ngày, và sau một ngày nắng, ngày nắng tiếp theo đến sau trung bình $\frac{46}{21} \approx 2.19$ ngày.
 
-::: example ex:markov-ehrenfest-return (Vì sao khí không quay về)
-Trong xích Ehrenfest với $M$ quả bóng, trạng thái 0 có $\pi(0) = 2^{-M}$. Theo @eq:markov-kac, xích cần trung bình $2^M$ bước để quay lại trạng thái có mọi quả bóng ở bình bên phải. Với $M = 3$ con số này là 8 bước. Với $M = 100$ nó là $2^{100} \approx 1.3 \cdot 10^{30}$ bước. Xích là hồi quy, nên nó chắc chắn quay lại, nhưng với một bước mỗi giây, thời gian chờ là khoảng $4 \cdot 10^{22}$ năm. Vợ chồng Ehrenfest dùng mô hình này để chỉ ra rằng về lý thuyết một chất khí có thể quay lại một trạng thái có trật tự nhưng trong thực tế vẫn không bao giờ làm vậy [@ehrenfest1907].
-:::
-
 ## Tính phân phối dừng
 
 Với một xích nhỏ, hãy giải hệ phương trình tuyến tính @eq:markov-stationary với điều kiện $\sum_i \pi(i) = 1$, như trong @ex:markov-weather-stationary. Với một xích lớn, hãy đẩy một phân phối về phía trước cho đến khi nó thôi thay đổi. Mục 7 chứng minh rằng phân phối hội tụ khi xích không tuần hoàn.
@@ -90,22 +84,6 @@ Với một xích nhỏ, hãy giải hệ phương trình tuyến tính @eq:mark
 :::
 
 Đại lượng ở bước 4 là khoảng cách của Mục 7 giữa hai phân phối. Phương thức `PowerIteration` của gói Go là thuật toán này, với `Forward` cho bước 3.
-
-```go file=examples/P1/markov/markov.go region=power
-n := c.N()
-mu := make([]float64, n)
-for i := range mu {
-    mu[i] = 1 / float64(n)
-}
-for k := 1; k <= maxIter; k++ {
-    next := c.Forward(mu)
-    if TV(next, mu) < tol {
-        return next, k
-    }
-    mu = next
-}
-return mu, maxIter
-```
 
 Với xích thời tiết và $\delta = 10^{-12}$, phương thức dừng sau 35 bước, và câu trả lời của nó trùng với $\frac{1}{46}(21, 13, 12)$ đến 11 chữ số thập phân. Sai số co lại theo hệ số $0.4732$ ở mỗi bước, trị riêng thứ hai của Mục 2, và $0.4732^{35} \approx 4 \cdot 10^{-12}$.
 

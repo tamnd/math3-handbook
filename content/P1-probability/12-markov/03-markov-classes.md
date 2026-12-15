@@ -91,11 +91,7 @@ Let $A$ be a set of positive integers that is closed under addition and has the 
 :::
 
 ::: proof
-By the remark after @def:period, finitely many elements $a_1, \dots, a_r$ of $A$ have the greatest common divisor 1. First we find integers $c_1, \dots, c_r$ with $c_1 a_1 + \dots + c_r a_r = 1$, by induction on $r$. For $r = 1$, $a_1 = 1$ and $c_1 = 1$. For $r \ge 2$, let $g$ be the greatest common divisor of $a_1, \dots, a_{r-1}$. By induction, $g$ is an integer combination of $a_1, \dots, a_{r-1}$. Each common divisor of $g$ and $a_r$ divides all of $a_1, \dots, a_r$, so $\gcd(g, a_r) = 1$, and @thm:bezout gives $x g + y a_r = 1$. Put the combination for $g$ into this equation.
-
-Now let $p$ be the sum of the terms $c_k a_k$ with $c_k > 0$, and let $q$ be minus the sum of the terms with $c_k < 0$. Then $p - q = 1$, and $p \in A$ because $A$ is closed under addition. If $q = 0$, then $p = 1 \in A$, and each $n \ge 1$ is a sum of ones, so $N = 1$ works. Else $q \in A$ too. Let $N = q^2$ and $n \ge N$. Divide: $n = aq + b$ with $0 \le b < q$, so $a \ge q > b$. Then
-$$ n = aq + b(p - q) = (a - b) q + b p , $$
-a sum of $a - b \ge 1$ copies of $q$ and $b \ge 0$ copies of $p$. So $n \in A$.
+We leave the proof to @exr:markov-large-returns.
 :::
 
 ::: proposition prop:markov-positive-power (Positive powers)

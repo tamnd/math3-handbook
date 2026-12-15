@@ -72,27 +72,6 @@ In 1998 Sergey Brin and Larry Page ranked the pages of the web with a Markov cha
 $$ G(i, j) = \frac{1 - d}{m} + d \, \frac{\mathbb{1}[i \text{ links to } j]}{\text{number of links on } i} $$
 for a page $i$ with links, and $G(i, j) = \frac1m$ for a page with none. Each entry of $G$ is positive for $d < 1$, so the chain is irreducible and aperiodic. By @thm:stationary-exists-unique it has one stationary law, the PageRank, and by @thm:markov-convergence the power iteration @alg:power-iteration finds it from each start, with the error at most $C d^n$ (@exr:markov-pagerank-rate). Brin and Page used $d = 0.85$. The function `Google` builds the matrix.
 
-```go file=examples/P1/markov/markov.go region=google
-n := len(out)
-P := make([][]float64, n)
-for i := range P {
-    P[i] = make([]float64, n)
-    if len(out[i]) == 0 { // a dead end: jump anywhere
-        for j := range P[i] {
-            P[i][j] = 1 / float64(n)
-        }
-        continue
-    }
-    for j := range P[i] {
-        P[i][j] = (1 - d) / float64(n)
-    }
-    for _, j := range out[i] {
-        P[i][j] += d / float64(len(out[i]))
-    }
-}
-return P
-```
-
 ::: example ex:markov-pagerank (A web of six pages)
 Number six pages $0, \dots, 5$. Page 0 links to 1 and 2, page 1 to 2, page 2 to 0, page 3 to 0, 2 and 4, page 4 to 3 and 5, and page 5 has no links. With $d = 0.85$, the power iteration stops after 52 steps with the tolerance $10^{-12}$, and the PageRank is
 $$ (0.3347, \ 0.1747, \ 0.3381, \ 0.0526, \ 0.0473, \ 0.0526) . $$

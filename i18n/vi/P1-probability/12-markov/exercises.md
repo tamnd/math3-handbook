@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/12-markov/exercises.md
-source_hash: "709f8194"
+source_hash: "fe8a7393"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Một bước ngẫu nhiên trên $\{0, 1, \dots, N\}$ di chuyển từ 0 đến
 :::
 
 ::: exercise exr:markov-period-gcd {level=2}
-Một trạng thái $i$ nằm trên hai chu trình của đồ thị chuyển, có độ dài 3 và 5, và xích không có cách nào khác để quay lại $i$ ngoài việc đi vòng quanh các chu trình này theo một thứ tự nào đó. Hãy tìm chu kỳ của $i$. Hãy tìm tập $R(i)$, và số $N$ nhỏ nhất với $n \in R(i)$ với mọi $n \ge N$. Hãy so sánh với cận $q^2$ trong chứng minh của @lem:markov-aperiodic-power.
+Một trạng thái $i$ nằm trên hai chu trình của đồ thị chuyển, có độ dài 3 và 5, và xích không có cách nào khác để quay lại $i$ ngoài việc đi vòng quanh các chu trình này theo một thứ tự nào đó. Hãy tìm chu kỳ của $i$. Hãy tìm tập $R(i)$, và số $N$ nhỏ nhất với $n \in R(i)$ với mọi $n \ge N$. Hãy so sánh với cận $q^2$ của @exr:markov-large-returns.
 :::
 
 ::: exercise exr:markov-biased-walk {level=2}
@@ -64,6 +64,30 @@ Cho $(X_n)$ là bước ngẫu nhiên trên $\mathbb{Z}$ với $P(i, i + 1) = p$
 
 ::: exercise exr:markov-king {level=2}
 Một quân vua di chuyển trên một bàn cờ trống, ở mỗi bước đến một ô được chọn đều trong số các nước đi hợp lệ của nó. Một quân vua ở góc có 3 nước đi, ở cạnh có 5 và ở bên trong bàn cờ có 8. Hãy tìm phân phối dừng, và số nước đi trung bình để một quân vua bắt đầu ở một góc quay lại góc đó.
+:::
+
+::: exercise exr:markov-restart {level=2}
+Chứng minh @prop:markov-restart. Viết $A$ thành hợp rời của các biến cố $\{X_0 = i_0, \dots, X_m = i_m\}$ với $i_m = i$, và lấy tổng @eq:markov-path theo các đường đi này.
+:::
+
+::: exercise exr:markov-large-returns {level=2}
+Chứng minh @lem:markov-aperiodic-power. Trước hết viết 1 thành một tổ hợp nguyên $c_1 a_1 + \dots + c_r a_r$ của hữu hạn phần tử của $A$, bằng @thm:bezout và quy nạp theo $r$. Sau đó gom các số hạng dương và các số hạng âm thành $p$ và $q$ với $p - q = 1$, và viết mỗi $n \ge q^2$ thành một tổng các bản sao của $p$ và $q$.
+:::
+
+::: exercise exr:markov-mean-time-eq {level=2}
+Chứng minh phần 2 của @thm:first-step-analysis. Bắt đầu từ $k_i = \sum_{m \ge 1} \mathbb{P}_i(H_A \ge m)$ (@prop:tail-formula), và với tính nhỏ nhất, làm theo phép quy nạp của phần 1.
+:::
+
+::: exercise exr:markov-central-binomial {level=2}
+Chứng minh @lem:markov-central-binomial. Chỉ ra rằng $a_n = \prod_{k=1}^{n} \frac{2k - 1}{2k}$, và so sánh bình phương của mỗi thừa số với $\frac{2k - 1}{2k + 1}$ và với $\frac{k - 1}{k}$.
+:::
+
+::: exercise exr:markov-geometric-tail {level=2}
+Chứng minh @lem:markov-geometric-tail. Chọn $m_i$ với $P^{m_i}(i, k) > 0$, cho $m$ là số $m_i$ lớn nhất và $\varepsilon$ là số $P^{m_i}(i, k)$ nhỏ nhất, và chứng minh cận của $\mathbb{P}_i(H_k > tm)$ bằng quy nạp theo $t$ với @prop:markov-restart. Sau đó dùng công thức đuôi và phân tích bước đầu.
+:::
+
+::: exercise exr:markov-tv-formula {level=2}
+Chứng minh @prop:markov-tv-formula. Với một biến cố $B$, so sánh $\mu(B) - \nu(B)$ với tổng của $\mu(i) - \nu(i)$ theo $B \cap B^*$, và dùng việc cả hai phân phối có tổng khối lượng 1.
 :::
 
 ::: exercise exr:markov-lean {level=2 lean=true}

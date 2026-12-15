@@ -19,9 +19,7 @@ $$ d_{TV}(\mu, \nu) = \mu(B^*) - \nu(B^*) = \frac12 \sum_{i \in S} |\mu(i) - \nu
 :::
 
 ::: proof
-Let $B$ be an event. The points of $B$ outside $B^*$ have $\mu(i) - \nu(i) \le 0$, and the points of $B^*$ outside $B$ have $\mu(i) - \nu(i) > 0$. So
-$$ \mu(B) - \nu(B) \le \sum_{i \in B \cap B^*} (\mu(i) - \nu(i)) \le \sum_{i \in B^*} (\mu(i) - \nu(i)) = \mu(B^*) - \nu(B^*) . $$
-The same argument with the roles of $\mu$ and $\nu$ exchanged gives $\nu(B) - \mu(B) \le \nu(C) - \mu(C)$ for the complement $C$ of $B^*$. Both laws have the total mass 1, so $\nu(C) - \mu(C) = \mu(B^*) - \nu(B^*)$. This proves the first equality, and the event $B^*$ attains the maximum. For the second, $\sum_i |\mu(i) - \nu(i)|$ is the sum over $B^*$ of $\mu(i) - \nu(i)$ plus the sum over $C$ of $\nu(i) - \mu(i)$, and these two sums are equal.
+We leave the proof to @exr:markov-tv-formula.
 :::
 
 The function `TV` of the Go package computes @eq:markov-tv. In the weather chain, the laws after one step from sunny and from rainy are $(0.7, 0.2, 0.1)$ and $(0.2, 0.3, 0.5)$. Their distance is $\frac12 (0.5 + 0.1 + 0.4) = 0.5$, attained by the event "sunny".
@@ -72,18 +70,8 @@ The proof gives more than convergence: $d_{TV}(\mu P^n, \nu P^n) \le \mathbb{P}(
 
 The function `CouplingTime` of the Go package runs the two copies until they meet.
 
-```go file=examples/P1/markov/markov.go region=coupling
-for t := 0; t <= maxSteps; t++ {
-    if x == y {
-        return t // from now on the two copies move together
-    }
-    x, y = c.Step(rng, x), c.Step(rng, y)
-}
-return -1
-```
-
 ::: example ex:markov-coupling-weather (Coupling two weather chains)
-Start one copy of the weather chain at sunny and one at rainy. @fig:coupling shows one run, in which they meet at the time 6, and the exact tail $\mathbb{P}(T > n)$, computed from the pair chain on the 6 pairs with $x \ne y$. The mean meeting time is $\mathbb{E}[T] = 3.572$, and $\mathbb{P}(T > 5) = 0.1886$. The test `TestCoupling` runs $10^5$ pairs and finds the mean $3.567$ and the fraction $0.1877$ of pairs that have not met by the time 5. The distance between the two laws after $n$ steps is $0.5$ at $n = 1$, $0.24$ at $n = 2$ and $0.0256$ at $n = 5$, well below $\mathbb{P}(T > 5)$. Independent copies are a poor coupling: they meet only by chance. A better coupling makes the bound sharper.
+Start one copy of the weather chain at sunny and one at rainy. @fig:coupling shows one run, in which they meet at the time 6, and the exact tail $\mathbb{P}(T > n)$, computed from the pair chain on the 6 pairs with $x \ne y$. The mean meeting time is $\mathbb{E}[T] = 3.572$, and $\mathbb{P}(T > 5) = 0.1886$. The distance between the two laws after $n$ steps is $0.5$ at $n = 1$, $0.24$ at $n = 2$ and $0.0256$ at $n = 5$, well below $\mathbb{P}(T > 5)$. Independent copies are a poor coupling: they meet only by chance. A better coupling makes the bound sharper.
 :::
 
 ::: figure fig:coupling {fig=p1-coupling width=1}

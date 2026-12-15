@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P1-probability/12-markov/solutions.md
-source_hash: "1b578f11"
+source_hash: "3608e16c"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ Theo @thm:first-step-analysis, $k_N = 0$, $k_0 = 1 + k_1$, và $k_i = 1 + \frac1
 :::
 
 ::: solution exr:markov-period-gcd
-Các thời điểm quay lại là các tổng $3a + 5b$ với $a, b \ge 0$ và $a + b \ge 1$. Ước chung lớn nhất của 3 và 5 là 1, nên chu kỳ là 1. Tập này là $R(i) = \{3, 5, 6, 8, 9, 10, 11, \dots\}$: các số 1, 2, 4 và 7 bị thiếu, và $8 = 3 + 5$, $9 = 3 \cdot 3$, $10 = 2 \cdot 5$ cho ba phần tử liên tiếp, nên mọi $n \ge 8$ là một phần tử. $N$ nhỏ nhất là 8. Trong chứng minh của bổ đề, $1 = 2 \cdot 3 - 5$ cho $p = 6$ và $q = 5$, và cận $q^2 = 25$ lớn hơn 8 nhiều. Giá trị chính xác $ab - a - b + 1$ với hai số nguyên tố cùng nhau $a$ và $b$ là một định lý của Sylvester.
+Các thời điểm quay lại là các tổng $3a + 5b$ với $a, b \ge 0$ và $a + b \ge 1$. Ước chung lớn nhất của 3 và 5 là 1, nên chu kỳ là 1. Tập này là $R(i) = \{3, 5, 6, 8, 9, 10, 11, \dots\}$: các số 1, 2, 4 và 7 bị thiếu, và $8 = 3 + 5$, $9 = 3 \cdot 3$, $10 = 2 \cdot 5$ cho ba phần tử liên tiếp, nên mọi $n \ge 8$ là một phần tử. $N$ nhỏ nhất là 8. Trong @exr:markov-large-returns, $1 = 2 \cdot 3 - 5$ cho $p = 6$ và $q = 5$, và cận $q^2 = 25$ lớn hơn 8 nhiều. Giá trị chính xác $ab - a - b + 1$ với hai số nguyên tố cùng nhau $a$ và $b$ là một định lý của Sylvester.
 :::
 
 ::: solution exr:markov-biased-walk
@@ -108,6 +108,45 @@ Các thời điểm quay lại là các tổng $3a + 5b$ với $a, b \ge 0$ và 
 
 ::: solution exr:markov-king
 Bước đi của quân vua là bước ngẫu nhiên trên một đồ thị, nên $\pi(u) = \frac{\deg u}{2|E|}$ theo @ex:markov-graph-walk. Bàn cờ có 4 ô góc bậc 3, 24 ô cạnh bậc 5 và 36 ô bên trong bậc 8. Các bậc có tổng $12 + 120 + 288 = 420$. Một ô góc có $\pi = \frac{3}{420} = \frac{1}{140}$, nên theo @eq:markov-kac thời gian quay lại trung bình là 140 nước đi.
+:::
+
+::: solution exr:markov-restart
+Biến cố $A$ là hợp rời của các biến cố $\{X_0 = i_0, \dots, X_m = i_m\}$ với $i_m = i$, một biến cố cho mỗi đường đi trong một tập $B$ các đường đi. Lấy tổng @eq:markov-path theo các đường đi này:
+$$ \mathbb{P}(A \cap \{X_{m+1} = j_1, \dots, X_{m+n} = j_n\}) = \sum_{(i_0, \dots, i_m) \in B} \mu(i_0) P(i_0, i_1) \cdots P(i_{m-1}, i) \cdot P(i, j_1) P(j_1, j_2) \cdots P(j_{n-1}, j_n) . $$
+Tổng của các thừa số đầu là $\mathbb{P}(A)$, và các thừa số cuối không phụ thuộc vào đường đi. Vậy vế trái là $\mathbb{P}(A) \, P(i, j_1) \cdots P(j_{n-1}, j_n)$. Chia cho $\mathbb{P}(A)$ và dùng @eq:markov-path cho xích bắt đầu tại $i$.
+:::
+
+::: solution exr:markov-large-returns
+Theo nhận xét sau @def:period, có hữu hạn phần tử $a_1, \dots, a_r$ của $A$ có ước chung lớn nhất bằng 1. Trước hết ta tìm các số nguyên $c_1, \dots, c_r$ với $c_1 a_1 + \dots + c_r a_r = 1$, bằng quy nạp theo $r$. Với $r = 1$, $a_1 = 1$ và $c_1 = 1$. Với $r \ge 2$, cho $g$ là ước chung lớn nhất của $a_1, \dots, a_{r-1}$. Theo quy nạp, $g$ là một tổ hợp nguyên của $a_1, \dots, a_{r-1}$. Mỗi ước chung của $g$ và $a_r$ chia hết mọi số $a_1, \dots, a_r$, nên $\gcd(g, a_r) = 1$, và @thm:bezout cho $x g + y a_r = 1$. Thay tổ hợp của $g$ vào phương trình này.
+
+Bây giờ cho $p$ là tổng các số hạng $c_k a_k$ với $c_k > 0$, và cho $q$ là đối của tổng các số hạng với $c_k < 0$. Khi đó $p - q = 1$, và $p \in A$ vì $A$ đóng với phép cộng. Nếu $q = 0$ thì $p = 1 \in A$, và mọi $n \ge 1$ là một tổng các số một, nên $N = 1$ thỏa mãn. Nếu không thì cũng có $q \in A$. Cho $N = q^2$ và $n \ge N$. Chia: $n = aq + b$ với $0 \le b < q$, nên $a \ge q > b$. Khi đó
+$$ n = aq + b(p - q) = (a - b) q + b p , $$
+một tổng của $a - b \ge 1$ bản sao của $q$ và $b \ge 0$ bản sao của $p$. Vậy $n \in A$.
+:::
+
+::: solution exr:markov-mean-time-eq
+Theo công thức đuôi (@prop:tail-formula), $k_i = \sum_{m \ge 1} \mathbb{P}_i(H_A \ge m)$; điều này cũng đúng khi $H_A$ có thể bằng $\infty$, với cả hai vế bằng $\infty$. Với $i \notin A$, $\mathbb{P}_i(H_A \ge 1) = 1$, và lập luận bước đầu cho $\mathbb{P}_i(H_A \ge m + 1) = \sum_j P(i, j) \mathbb{P}_j(H_A \ge m)$. Với $j \in A$ và $m \ge 1$ thừa số cuối bằng 0, nên chỉ các $j \notin A$ được tính. Cộng theo $m \ge 1$:
+$$ k_i = 1 + \sum_{m \ge 1} \sum_{j \notin A} P(i, j) \, \mathbb{P}_j(H_A \ge m) = 1 + \sum_{j \notin A} P(i, j) \, k_j . $$
+Thứ tự của các tổng có thể đổi vì mọi số hạng đều không âm. Về tính nhỏ nhất, cho $(x_i)$ với giá trị trong $[0, \infty]$ thỏa mãn @eq:markov-time-eq. Cùng phép quy nạp như trong chứng minh phần 1 cho thấy $x_i \ge \sum_{m=1}^{n} \mathbb{P}_i(H_A \ge m)$ với mọi $n$: với $i \notin A$,
+$$ x_i = 1 + \sum_{j \notin A} P(i, j) \, x_j \ge 1 + \sum_{j \notin A} P(i, j) \sum_{m=1}^{n} \mathbb{P}_j(H_A \ge m) = \sum_{m=1}^{n+1} \mathbb{P}_i(H_A \ge m) . $$
+Cho $n \to \infty$.
+:::
+
+::: solution exr:markov-central-binomial
+Từ $\binom{2n}{n} = \binom{2n-2}{n-1} \frac{(2n)(2n-1)}{n^2}$ ta được $a_n = a_{n-1} \frac{2n - 1}{2n}$, và $a_1 = \frac12$. Vậy $a_n = \prod_{k=1}^{n} \frac{2k - 1}{2k}$. Với cận trên, $(2k - 1)^2 \le (2k - 1)(2k + 1)$ cho $\left(\frac{2k - 1}{2k}\right)^2 \le \frac{2k - 1}{2k + 1}$, và tích của các phân số này theo $k = 1, \dots, n$ rút gọn liên tiếp thành $\frac{1}{2n + 1}$. Với cận dưới, $(2k - 1)^2 \ge (2k - 2) \cdot 2k$ cho $\left(\frac{2k - 1}{2k}\right)^2 \ge \frac{k - 1}{k}$ với $k \ge 2$, và
+$$ a_n^2 = \frac14 \prod_{k=2}^{n} \left(\frac{2k - 1}{2k}\right)^2 \ge \frac14 \prod_{k=2}^{n} \frac{k - 1}{k} = \frac{1}{4n} . $$
+:::
+
+::: solution exr:markov-geometric-tail
+Với mỗi $i$ chọn $m_i$ với $P^{m_i}(i, k) > 0$. Cho $m$ là số $m_i$ lớn nhất, ít nhất bằng 1, và cho $\varepsilon$ là số $P^{m_i}(i, k)$ nhỏ nhất. Khi đó $\mathbb{P}_i(H_k \le m) \ge \mathbb{P}_i(X_{m_i} = k) \ge \varepsilon$ với mọi $i$. Bây giờ quy nạp theo $t$. Biến cố $\{H_k > tm\}$ là hợp rời của các biến cố $A_l = \{H_k > tm, X_{tm} = l\}$, và mỗi $A_l$ chỉ phụ thuộc vào $X_0, \dots, X_{tm}$. Biết $A_l$, xích bắt đầu lại tại $l$ theo @prop:markov-restart, và nó tránh $k$ thêm $m$ bước với xác suất không quá $1 - \varepsilon$. Vậy
+$$ \mathbb{P}_i(H_k > (t + 1) m) \le \sum_l \mathbb{P}_i(A_l) (1 - \varepsilon) = \mathbb{P}_i(H_k > tm) (1 - \varepsilon) . $$
+Theo công thức đuôi, $\mathbb{E}_i[H_k] = \sum_{s \ge 0} \mathbb{P}_i(H_k > s)$. Gom các $s$ thành các khối $m$ số: khối $tm \le s < (t + 1) m$ đóng góp không quá $m (1 - \varepsilon)^t$, và chuỗi hình học (@prop:ser-geometric) cho cận $\frac{m}{\varepsilon}$. Cuối cùng, theo phân tích bước đầu, $\mathbb{E}_k[T_k] = 1 + \sum_j P(k, j) \mathbb{E}_j[H_k] \le 1 + \frac{m}{\varepsilon}$.
+:::
+
+::: solution exr:markov-tv-formula
+Cho $B$ là một biến cố. Các điểm của $B$ nằm ngoài $B^*$ có $\mu(i) - \nu(i) \le 0$, và các điểm của $B^*$ nằm ngoài $B$ có $\mu(i) - \nu(i) > 0$. Vậy
+$$ \mu(B) - \nu(B) \le \sum_{i \in B \cap B^*} (\mu(i) - \nu(i)) \le \sum_{i \in B^*} (\mu(i) - \nu(i)) = \mu(B^*) - \nu(B^*) . $$
+Cùng lập luận với vai trò của $\mu$ và $\nu$ đổi chỗ cho $\nu(B) - \mu(B) \le \nu(C) - \mu(C)$ với phần bù $C$ của $B^*$. Cả hai phân phối có tổng khối lượng 1, nên $\nu(C) - \mu(C) = \mu(B^*) - \nu(B^*)$. Điều này chứng minh đẳng thức thứ nhất, và biến cố $B^*$ đạt giá trị lớn nhất. Với đẳng thức thứ hai, $\sum_i |\mu(i) - \nu(i)|$ là tổng theo $B^*$ của $\mu(i) - \nu(i)$ cộng với tổng theo $C$ của $\nu(i) - \mu(i)$, và hai tổng này bằng nhau.
 :::
 
 ::: solution exr:markov-lean

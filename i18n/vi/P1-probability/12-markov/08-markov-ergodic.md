@@ -1,7 +1,7 @@
 ---
 title: Chạy dài, tính khả nghịch và PageRank
 source: content/P1-probability/12-markov/08-markov-ergodic.md
-source_hash: "259e4024"
+source_hash: "646bbbc7"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,27 +75,6 @@ Phân phối không phụ thuộc vào hình dạng của đồ thị ngoài cá
 Năm 1998 Sergey Brin và Larry Page xếp hạng các trang web bằng một xích Markov [@brin1998]. Một người lướt web ngẫu nhiên đọc một trang rồi đi theo một trong các liên kết của nó, được chọn đều. Một trang là quan trọng nếu người lướt web thường ở trên nó, tức là nếu xác suất dừng của nó lớn. Có hai vấn đề. Một trang không có liên kết nào giữ chân người lướt web, và web không tối giản. Brin và Page giải quyết cả hai bằng một bước nhảy: ở mỗi bước, với xác suất $d$ người lướt web đi theo một liên kết, và với xác suất $1 - d$ cô ấy nhảy đến một trang được chọn đều trong số tất cả $m$ trang. Một trang không có liên kết gửi cô ấy đến một trang đều. Ma trận là
 $$ G(i, j) = \frac{1 - d}{m} + d \, \frac{\mathbb{1}[i \text{ có liên kết đến } j]}{\text{số liên kết trên trang } i} $$
 với một trang $i$ có liên kết, và $G(i, j) = \frac1m$ với một trang không có liên kết. Mỗi phần tử của $G$ dương khi $d < 1$, nên xích tối giản và không tuần hoàn. Theo @thm:stationary-exists-unique nó có một phân phối dừng, PageRank, và theo @thm:markov-convergence phép lặp lũy thừa @alg:power-iteration tìm được nó từ mọi điểm xuất phát, với sai số không quá $C d^n$ (@exr:markov-pagerank-rate). Brin và Page dùng $d = 0.85$. Hàm `Google` xây dựng ma trận.
-
-```go file=examples/P1/markov/markov.go region=google
-n := len(out)
-P := make([][]float64, n)
-for i := range P {
-    P[i] = make([]float64, n)
-    if len(out[i]) == 0 { // a dead end: jump anywhere
-        for j := range P[i] {
-            P[i][j] = 1 / float64(n)
-        }
-        continue
-    }
-    for j := range P[i] {
-        P[i][j] = (1 - d) / float64(n)
-    }
-    for _, j := range out[i] {
-        P[i][j] += d / float64(len(out[i]))
-    }
-}
-return P
-```
 
 ::: example ex:markov-pagerank (Một web gồm sáu trang)
 Đánh số sáu trang $0, \dots, 5$. Trang 0 liên kết đến 1 và 2, trang 1 đến 2, trang 2 đến 0, trang 3 đến 0, 2 và 4, trang 4 đến 3 và 5, và trang 5 không có liên kết nào. Với $d = 0.85$, phép lặp lũy thừa dừng sau 52 bước với dung sai $10^{-12}$, và PageRank là

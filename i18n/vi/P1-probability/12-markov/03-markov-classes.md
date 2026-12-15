@@ -1,7 +1,7 @@
 ---
 title: Các lớp và chu kỳ
 source: content/P1-probability/12-markov/03-markov-classes.md
-source_hash: "388a7bfc"
+source_hash: "ddf5f097"
 translator: agent
 reviewed_by: ""
 ---
@@ -95,11 +95,7 @@ Cho $A$ là một tập các số nguyên dương đóng với phép cộng và 
 :::
 
 ::: proof
-Theo nhận xét sau @def:period, có hữu hạn phần tử $a_1, \dots, a_r$ của $A$ có ước chung lớn nhất bằng 1. Trước hết ta tìm các số nguyên $c_1, \dots, c_r$ với $c_1 a_1 + \dots + c_r a_r = 1$, bằng quy nạp theo $r$. Với $r = 1$, $a_1 = 1$ và $c_1 = 1$. Với $r \ge 2$, cho $g$ là ước chung lớn nhất của $a_1, \dots, a_{r-1}$. Theo quy nạp, $g$ là một tổ hợp nguyên của $a_1, \dots, a_{r-1}$. Mỗi ước chung của $g$ và $a_r$ chia hết mọi số $a_1, \dots, a_r$, nên $\gcd(g, a_r) = 1$, và @thm:bezout cho $x g + y a_r = 1$. Thay tổ hợp của $g$ vào phương trình này.
-
-Bây giờ cho $p$ là tổng các số hạng $c_k a_k$ với $c_k > 0$, và cho $q$ là đối của tổng các số hạng với $c_k < 0$. Khi đó $p - q = 1$, và $p \in A$ vì $A$ đóng với phép cộng. Nếu $q = 0$ thì $p = 1 \in A$, và mọi $n \ge 1$ là một tổng các số một, nên $N = 1$ thỏa mãn. Nếu không thì cũng có $q \in A$. Cho $N = q^2$ và $n \ge N$. Chia: $n = aq + b$ với $0 \le b < q$, nên $a \ge q > b$. Khi đó
-$$ n = aq + b(p - q) = (a - b) q + b p , $$
-một tổng của $a - b \ge 1$ bản sao của $q$ và $b \ge 0$ bản sao của $p$. Vậy $n \in A$.
+Chứng minh được để lại cho @exr:markov-large-returns.
 :::
 
 ::: proposition prop:markov-positive-power (Các lũy thừa dương)

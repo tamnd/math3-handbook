@@ -1,7 +1,7 @@
 ---
 title: Hội tụ về phân phối dừng
 source: content/P1-probability/12-markov/07-markov-convergence.md
-source_hash: "cf2e2f74"
+source_hash: "8c13f6e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,9 +23,7 @@ $$ d_{TV}(\mu, \nu) = \mu(B^*) - \nu(B^*) = \frac12 \sum_{i \in S} |\mu(i) - \nu
 :::
 
 ::: proof
-Cho $B$ là một biến cố. Các điểm của $B$ nằm ngoài $B^*$ có $\mu(i) - \nu(i) \le 0$, và các điểm của $B^*$ nằm ngoài $B$ có $\mu(i) - \nu(i) > 0$. Vậy
-$$ \mu(B) - \nu(B) \le \sum_{i \in B \cap B^*} (\mu(i) - \nu(i)) \le \sum_{i \in B^*} (\mu(i) - \nu(i)) = \mu(B^*) - \nu(B^*) . $$
-Cùng lập luận với vai trò của $\mu$ và $\nu$ đổi chỗ cho $\nu(B) - \mu(B) \le \nu(C) - \mu(C)$ với phần bù $C$ của $B^*$. Cả hai phân phối có tổng khối lượng 1, nên $\nu(C) - \mu(C) = \mu(B^*) - \nu(B^*)$. Điều này chứng minh đẳng thức thứ nhất, và biến cố $B^*$ đạt giá trị lớn nhất. Với đẳng thức thứ hai, $\sum_i |\mu(i) - \nu(i)|$ là tổng theo $B^*$ của $\mu(i) - \nu(i)$ cộng với tổng theo $C$ của $\nu(i) - \mu(i)$, và hai tổng này bằng nhau.
+Chứng minh được để lại cho @exr:markov-tv-formula.
 :::
 
 Hàm `TV` của gói Go tính @eq:markov-tv. Trong xích thời tiết, các phân phối sau một bước từ nắng và từ mưa là $(0.7, 0.2, 0.1)$ và $(0.2, 0.3, 0.5)$. Khoảng cách của chúng là $\frac12 (0.5 + 0.1 + 0.4) = 0.5$, đạt được tại biến cố “nắng”.
@@ -76,18 +74,8 @@ Chứng minh cho nhiều hơn sự hội tụ: $d_{TV}(\mu P^n, \nu P^n) \le \ma
 
 Hàm `CouplingTime` của gói Go chạy hai bản sao cho đến khi chúng gặp nhau.
 
-```go file=examples/P1/markov/markov.go region=coupling
-for t := 0; t <= maxSteps; t++ {
-    if x == y {
-        return t // from now on the two copies move together
-    }
-    x, y = c.Step(rng, x), c.Step(rng, y)
-}
-return -1
-```
-
 ::: example ex:markov-coupling-weather (Ghép cặp hai xích thời tiết)
-Cho một bản sao của xích thời tiết bắt đầu tại nắng và một bản sao tại mưa. @fig:coupling cho thấy một lần chạy, trong đó chúng gặp nhau tại thời điểm 6, và đuôi chính xác $\mathbb{P}(T > n)$, tính từ xích cặp trên 6 cặp với $x \ne y$. Thời điểm gặp trung bình là $\mathbb{E}[T] = 3.572$, và $\mathbb{P}(T > 5) = 0.1886$. Phép kiểm thử `TestCoupling` chạy $10^5$ cặp và tìm được trung bình $3.567$ và tỉ lệ $0.1877$ các cặp chưa gặp nhau tại thời điểm 5. Khoảng cách giữa hai phân phối sau $n$ bước là $0.5$ tại $n = 1$, $0.24$ tại $n = 2$ và $0.0256$ tại $n = 5$, thấp hơn nhiều so với $\mathbb{P}(T > 5)$. Các bản sao độc lập là một ghép cặp kém: chúng chỉ gặp nhau một cách tình cờ. Một ghép cặp tốt hơn làm cho cận chặt hơn.
+Cho một bản sao của xích thời tiết bắt đầu tại nắng và một bản sao tại mưa. @fig:coupling cho thấy một lần chạy, trong đó chúng gặp nhau tại thời điểm 6, và đuôi chính xác $\mathbb{P}(T > n)$, tính từ xích cặp trên 6 cặp với $x \ne y$. Thời điểm gặp trung bình là $\mathbb{E}[T] = 3.572$, và $\mathbb{P}(T > 5) = 0.1886$. Khoảng cách giữa hai phân phối sau $n$ bước là $0.5$ tại $n = 1$, $0.24$ tại $n = 2$ và $0.0256$ tại $n = 5$, thấp hơn nhiều so với $\mathbb{P}(T > 5)$. Các bản sao độc lập là một ghép cặp kém: chúng chỉ gặp nhau một cách tình cờ. Một ghép cặp tốt hơn làm cho cận chặt hơn.
 :::
 
 ::: figure fig:coupling {fig=p1-coupling width=1}

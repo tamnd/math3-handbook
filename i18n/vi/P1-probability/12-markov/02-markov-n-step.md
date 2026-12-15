@@ -1,7 +1,7 @@
 ---
 title: Các bước độ dài n
 source: content/P1-probability/12-markov/02-markov-n-step.md
-source_hash: "4bfbf96a"
+source_hash: "265273fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,20 +49,6 @@ Phân phối của thời tiết sau $n$ ngày, từ một ngày nắng 0, với
 :::
 
 Phần 2 của định lý là cách tính phân phối của $X_n$ trên máy tính. Đừng lập $P^n$. Đẩy phân phối về phía trước từng bước một: $\mu P^{n+1} = (\mu P^n) P$. Mỗi bước tốn một lượt duyệt qua ma trận. Phương thức `Forward` của gói Go thực hiện một bước.
-
-```go file=examples/P1/markov/markov.go region=forward
-n := c.N()
-next := make([]float64, n)
-for i := 0; i < n; i++ {
-    if mu[i] == 0 {
-        continue
-    }
-    for j := 0; j < n; j++ {
-        next[j] += mu[i] * c.P[i][j] // P(X_t = i) P(i -> j)
-    }
-}
-return next
-```
 
 ::: pitfall pit:markov-power-entry
 Phần tử $P^n(i, j)$ không phải là lũy thừa $P(i, j)^n$. Trong xích thời tiết, $P(0, 2)^2 = 0.01$, nhưng $P^2(0, 2) = 0.18$. Lũy thừa $P(i, j)^n$ là xác suất của một đường đi, đường đi ở lại trên mũi tên $i \to j$; nó chỉ có nghĩa khi $i = j$, dưới dạng $P(i, i)^n$, xác suất ở lại $i$ trong $n$ bước. Phần tử $P^n(i, j)$ cộng tất cả các đường đi.

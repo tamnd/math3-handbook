@@ -1,7 +1,7 @@
 ---
 title: Xác suất chạm và phân tích bước đầu
 source: content/P1-probability/12-markov/04-markov-hitting.md
-source_hash: "12362c7a"
+source_hash: "9318cfbc"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,11 +38,7 @@ Phần 1, tính nhỏ nhất. Cho $(x_i)$ là một nghiệm không âm. Ta ch�
 $$ x_i = \sum_j P(i, j) \, x_j \ge \sum_j P(i, j) \, \mathbb{P}_j(H_A \le n) = \mathbb{P}_i(H_A \le n + 1) . $$
 Các biến cố $\{H_A \le n\}$ tăng theo $n$, và hợp của chúng là $\{H_A < \infty\}$. Theo tính liên tục của xác suất (@thm:continuity-of-probability), $\mathbb{P}_i(H_A \le n) \to h_i$, nên $x_i \ge h_i$.
 
-Phần 2. Theo công thức đuôi (@prop:tail-formula), $k_i = \sum_{m \ge 1} \mathbb{P}_i(H_A \ge m)$; điều này cũng đúng khi $H_A$ có thể bằng $\infty$, với cả hai vế bằng $\infty$. Với $i \notin A$, $\mathbb{P}_i(H_A \ge 1) = 1$, và lập luận bước đầu cho $\mathbb{P}_i(H_A \ge m + 1) = \sum_j P(i, j) \mathbb{P}_j(H_A \ge m)$. Với $j \in A$ và $m \ge 1$ thừa số cuối bằng 0, nên chỉ các $j \notin A$ được tính. Cộng theo $m \ge 1$:
-$$ k_i = 1 + \sum_{m \ge 1} \sum_{j \notin A} P(i, j) \, \mathbb{P}_j(H_A \ge m) = 1 + \sum_{j \notin A} P(i, j) \, k_j . $$
-Thứ tự của các tổng có thể đổi vì mọi số hạng đều không âm. Về tính nhỏ nhất, cho $(x_i)$ với giá trị trong $[0, \infty]$ thỏa mãn @eq:markov-time-eq. Cùng phép quy nạp như trong phần 1 cho thấy $x_i \ge \sum_{m=1}^{n} \mathbb{P}_i(H_A \ge m)$ với mọi $n$: với $i \notin A$,
-$$ x_i = 1 + \sum_{j \notin A} P(i, j) \, x_j \ge 1 + \sum_{j \notin A} P(i, j) \sum_{m=1}^{n} \mathbb{P}_j(H_A \ge m) = \sum_{m=1}^{n+1} \mathbb{P}_i(H_A \ge m) . $$
-Cho $n \to \infty$.
+Phần 2 dùng công thức đuôi (@prop:tail-formula) và cùng lập luận bước đầu. Phần này được để lại cho @exr:markov-mean-time-eq.
 :::
 
 Phương pháp này là **phân tích bước đầu**. Tính nhỏ nhất có ý nghĩa khi các phương trình có nhiều hơn một nghiệm. Điều này xảy ra khi từ một số trạng thái xích có thể tránh $A$ mãi mãi.
@@ -51,12 +47,6 @@ Phương pháp này là **phân tích bước đầu**. Tính nhỏ nhất có �
 Trong xích của @ex:markov-classes, cho $A = \{5\}$. Các phương trình @eq:markov-hit-eq là
 $$ h_1 = \tfrac12 h_2 + \tfrac12 h_3 , \quad h_2 = \tfrac13 h_1 + \tfrac13 h_2 + \tfrac13 h_5 , \quad h_3 = h_4 , \quad h_4 = \tfrac12 h_3 + \tfrac12 h_4 , \quad h_5 = 1 . $$
 Các phương trình cho 3 và 4 đúng với $h_3 = h_4 = c$ với mọi $c$ trong $[0, 1]$. Nghiệm nhỏ nhất có $c = 0$, và điều này đúng: từ $\{3, 4\}$ xích không bao giờ rời lớp đóng của nó. Với $h_3 = 0$, hai phương trình đầu cho $h_1 = \frac12 h_2$ và $\frac23 h_2 = \frac13 h_1 + \frac13$. Vậy $h_2 = \frac23$ và $h_1 = \frac13$, như trong @fig:classes. Xích bắt đầu tại 1 kết thúc trong $\{3, 4\}$ với xác suất $\frac23$.
-:::
-
-::: example ex:markov-hh (Chờ hai lần ngửa)
-Tung một đồng xu cân đối cho đến khi có hai lần ngửa liên tiếp. Trung bình việc này mất bao nhiêu lần tung? Cho trạng thái là độ dài của chuỗi ngửa hiện tại, chặn ở 2: trạng thái 0 sau một lần sấp hoặc lúc bắt đầu, 1 sau một lần ngửa, và 2 sau hai lần ngửa liên tiếp. Từ 0 và từ 1, một lần ngửa đi lên một trạng thái và một lần sấp đi về 0. Cho $A = \{2\}$. Theo @eq:markov-time-eq,
-$$ k_0 = 1 + \tfrac12 k_1 + \tfrac12 k_0 , \qquad k_1 = 1 + \tfrac12 k_0 . $$
-Phương trình đầu cho $k_0 = 2 + k_1$, và cùng với phương trình thứ hai, $k_0 = 3 + \frac12 k_0$. Vậy $k_0 = 6$ lần tung. Đây là nghiệm hữu hạn, và nghiệm nhỏ nhất trong $[0, \infty]$ không lớn hơn nó, nên nó bằng $6$. Với mẫu ngửa rồi sấp, cùng phương pháp cho 4 lần tung, trong @exr:markov-patterns.
 :::
 
 ## Bài toán phá sản của con bạc

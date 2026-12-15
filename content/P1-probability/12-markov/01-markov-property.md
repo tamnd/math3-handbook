@@ -111,9 +111,7 @@ In words: given $A$, the sequence $X_m, X_{m+1}, \dots$ is a Markov chain with t
 :::
 
 ::: proof
-The event $A$ is a disjoint union of events $\{X_0 = i_0, \dots, X_m = i_m\}$ with $i_m = i$, one for each path in a set $B$ of paths. Sum @eq:markov-path over these paths:
-$$ \mathbb{P}(A \cap \{X_{m+1} = j_1, \dots, X_{m+n} = j_n\}) = \sum_{(i_0, \dots, i_m) \in B} \mu(i_0) P(i_0, i_1) \cdots P(i_{m-1}, i) \cdot P(i, j_1) P(j_1, j_2) \cdots P(j_{n-1}, j_n) . $$
-The sum of the first factors is $\mathbb{P}(A)$, and the last factors do not depend on the path. So the left side is $\mathbb{P}(A) \, P(i, j_1) \cdots P(j_{n-1}, j_n)$. Divide by $\mathbb{P}(A)$ and use @eq:markov-path for the chain started at $i$.
+We leave the proof to @exr:markov-restart.
 :::
 
 The proposition is the reason why a Markov chain "forgets" its past. Two gamblers with 5 units each have the same future, whatever games they played to get there.

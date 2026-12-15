@@ -47,7 +47,7 @@ A walk on $\{0, 1, \dots, N\}$ moves from 0 to 1 with probability 1, and from $0
 :::
 
 ::: exercise exr:markov-period-gcd {level=2}
-A state $i$ lies on two cycles of the transition graph, of lengths 3 and 5, and the chain has no other ways to return to $i$ except by going round these cycles in some order. Find the period of $i$. Find the set $R(i)$, and the smallest $N$ with $n \in R(i)$ for each $n \ge N$. Compare with the bound $q^2$ in the proof of @lem:markov-aperiodic-power.
+A state $i$ lies on two cycles of the transition graph, of lengths 3 and 5, and the chain has no other ways to return to $i$ except by going round these cycles in some order. Find the period of $i$. Find the set $R(i)$, and the smallest $N$ with $n \in R(i)$ for each $n \ge N$. Compare with the bound $q^2$ of @exr:markov-large-returns.
 :::
 
 ::: exercise exr:markov-biased-walk {level=2}
@@ -60,6 +60,30 @@ Let $(X_n)$ be the walk on $\mathbb{Z}$ with $P(i, i + 1) = p$ and $P(i, i - 1) 
 
 ::: exercise exr:markov-king {level=2}
 A king moves on an empty chessboard, at each step to a square chosen uniformly among its legal moves. A king in a corner has 3 moves, on an edge 5 and inside the board 8. Find the stationary law, and the mean number of moves for a king that starts in a corner to come back to it.
+:::
+
+::: exercise exr:markov-restart {level=2}
+Prove @prop:markov-restart. Write $A$ as a disjoint union of the events $\{X_0 = i_0, \dots, X_m = i_m\}$ with $i_m = i$, and sum @eq:markov-path over these paths.
+:::
+
+::: exercise exr:markov-large-returns {level=2}
+Prove @lem:markov-aperiodic-power. First write 1 as an integer combination $c_1 a_1 + \dots + c_r a_r$ of finitely many elements of $A$, with @thm:bezout and induction on $r$. Then collect the positive and the negative terms into $p$ and $q$ with $p - q = 1$, and write each $n \ge q^2$ as a sum of copies of $p$ and $q$.
+:::
+
+::: exercise exr:markov-mean-time-eq {level=2}
+Prove part 2 of @thm:first-step-analysis. Start from $k_i = \sum_{m \ge 1} \mathbb{P}_i(H_A \ge m)$ (@prop:tail-formula), and for the minimality follow the induction of part 1.
+:::
+
+::: exercise exr:markov-central-binomial {level=2}
+Prove @lem:markov-central-binomial. Show that $a_n = \prod_{k=1}^{n} \frac{2k - 1}{2k}$, and compare the square of each factor with $\frac{2k - 1}{2k + 1}$ and with $\frac{k - 1}{k}$.
+:::
+
+::: exercise exr:markov-geometric-tail {level=2}
+Prove @lem:markov-geometric-tail. Choose $m_i$ with $P^{m_i}(i, k) > 0$, let $m$ be the largest $m_i$ and $\varepsilon$ the smallest $P^{m_i}(i, k)$, and prove the bound on $\mathbb{P}_i(H_k > tm)$ by induction on $t$ with @prop:markov-restart. Then use the tail formula and first step analysis.
+:::
+
+::: exercise exr:markov-tv-formula {level=2}
+Prove @prop:markov-tv-formula. For an event $B$, compare $\mu(B) - \nu(B)$ with the sum of $\mu(i) - \nu(i)$ over $B \cap B^*$, and use that both laws have the total mass 1.
 :::
 
 ::: exercise exr:markov-lean {level=2 lean=true}

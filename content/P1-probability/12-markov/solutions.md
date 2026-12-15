@@ -93,7 +93,7 @@ By @thm:first-step-analysis, $k_N = 0$, $k_0 = 1 + k_1$, and $k_i = 1 + \frac12 
 :::
 
 ::: solution exr:markov-period-gcd
-The return times are the sums $3a + 5b$ with $a, b \ge 0$ and $a + b \ge 1$. The gcd of 3 and 5 is 1, so the period is 1. The set is $R(i) = \{3, 5, 6, 8, 9, 10, 11, \dots\}$: the numbers 1, 2, 4 and 7 are missing, and $8 = 3 + 5$, $9 = 3 \cdot 3$, $10 = 2 \cdot 5$ give three consecutive members, so each $n \ge 8$ is a member. The smallest $N$ is 8. In the proof of the lemma, $1 = 2 \cdot 3 - 5$ gives $p = 6$ and $q = 5$, and the bound $q^2 = 25$ is much larger than 8. The exact value $ab - a - b + 1$ for two coprime numbers $a$ and $b$ is a theorem of Sylvester.
+The return times are the sums $3a + 5b$ with $a, b \ge 0$ and $a + b \ge 1$. The gcd of 3 and 5 is 1, so the period is 1. The set is $R(i) = \{3, 5, 6, 8, 9, 10, 11, \dots\}$: the numbers 1, 2, 4 and 7 are missing, and $8 = 3 + 5$, $9 = 3 \cdot 3$, $10 = 2 \cdot 5$ give three consecutive members, so each $n \ge 8$ is a member. The smallest $N$ is 8. In @exr:markov-large-returns, $1 = 2 \cdot 3 - 5$ gives $p = 6$ and $q = 5$, and the bound $q^2 = 25$ is much larger than 8. The exact value $ab - a - b + 1$ for two coprime numbers $a$ and $b$ is a theorem of Sylvester.
 :::
 
 ::: solution exr:markov-biased-walk
@@ -104,6 +104,45 @@ The return times are the sums $3a + 5b$ with $a, b \ge 0$ and $a + b \ge 1$. The
 
 ::: solution exr:markov-king
 The king's walk is the random walk on a graph, so $\pi(u) = \frac{\deg u}{2|E|}$ by @ex:markov-graph-walk. The board has 4 corners of degree 3, 24 edge squares of degree 5 and 36 inner squares of degree 8. The degrees add up to $12 + 120 + 288 = 420$. A corner has $\pi = \frac{3}{420} = \frac{1}{140}$, so by @eq:markov-kac the mean return time is 140 moves.
+:::
+
+::: solution exr:markov-restart
+The event $A$ is a disjoint union of events $\{X_0 = i_0, \dots, X_m = i_m\}$ with $i_m = i$, one for each path in a set $B$ of paths. Sum @eq:markov-path over these paths:
+$$ \mathbb{P}(A \cap \{X_{m+1} = j_1, \dots, X_{m+n} = j_n\}) = \sum_{(i_0, \dots, i_m) \in B} \mu(i_0) P(i_0, i_1) \cdots P(i_{m-1}, i) \cdot P(i, j_1) P(j_1, j_2) \cdots P(j_{n-1}, j_n) . $$
+The sum of the first factors is $\mathbb{P}(A)$, and the last factors do not depend on the path. So the left side is $\mathbb{P}(A) \, P(i, j_1) \cdots P(j_{n-1}, j_n)$. Divide by $\mathbb{P}(A)$ and use @eq:markov-path for the chain started at $i$.
+:::
+
+::: solution exr:markov-large-returns
+By the remark after @def:period, finitely many elements $a_1, \dots, a_r$ of $A$ have the greatest common divisor 1. First we find integers $c_1, \dots, c_r$ with $c_1 a_1 + \dots + c_r a_r = 1$, by induction on $r$. For $r = 1$, $a_1 = 1$ and $c_1 = 1$. For $r \ge 2$, let $g$ be the greatest common divisor of $a_1, \dots, a_{r-1}$. By induction, $g$ is an integer combination of $a_1, \dots, a_{r-1}$. Each common divisor of $g$ and $a_r$ divides all of $a_1, \dots, a_r$, so $\gcd(g, a_r) = 1$, and @thm:bezout gives $x g + y a_r = 1$. Put the combination for $g$ into this equation.
+
+Now let $p$ be the sum of the terms $c_k a_k$ with $c_k > 0$, and let $q$ be minus the sum of the terms with $c_k < 0$. Then $p - q = 1$, and $p \in A$ because $A$ is closed under addition. If $q = 0$, then $p = 1 \in A$, and each $n \ge 1$ is a sum of ones, so $N = 1$ works. Else $q \in A$ too. Let $N = q^2$ and $n \ge N$. Divide: $n = aq + b$ with $0 \le b < q$, so $a \ge q > b$. Then
+$$ n = aq + b(p - q) = (a - b) q + b p , $$
+a sum of $a - b \ge 1$ copies of $q$ and $b \ge 0$ copies of $p$. So $n \in A$.
+:::
+
+::: solution exr:markov-mean-time-eq
+By the tail formula (@prop:tail-formula), $k_i = \sum_{m \ge 1} \mathbb{P}_i(H_A \ge m)$; this holds also when $H_A$ can be $\infty$, with both sides $\infty$. For $i \notin A$, $\mathbb{P}_i(H_A \ge 1) = 1$, and the first step argument gives $\mathbb{P}_i(H_A \ge m + 1) = \sum_j P(i, j) \mathbb{P}_j(H_A \ge m)$. For $j \in A$ and $m \ge 1$ the last factor is 0, so only the $j \notin A$ count. Add over $m \ge 1$:
+$$ k_i = 1 + \sum_{m \ge 1} \sum_{j \notin A} P(i, j) \, \mathbb{P}_j(H_A \ge m) = 1 + \sum_{j \notin A} P(i, j) \, k_j . $$
+The order of the sums can change because all terms are nonnegative. For minimality, let $(x_i)$ with values in $[0, \infty]$ satisfy @eq:markov-time-eq. The same induction as in the proof of part 1 shows $x_i \ge \sum_{m=1}^{n} \mathbb{P}_i(H_A \ge m)$ for each $n$: for $i \notin A$,
+$$ x_i = 1 + \sum_{j \notin A} P(i, j) \, x_j \ge 1 + \sum_{j \notin A} P(i, j) \sum_{m=1}^{n} \mathbb{P}_j(H_A \ge m) = \sum_{m=1}^{n+1} \mathbb{P}_i(H_A \ge m) . $$
+Let $n \to \infty$.
+:::
+
+::: solution exr:markov-central-binomial
+From $\binom{2n}{n} = \binom{2n-2}{n-1} \frac{(2n)(2n-1)}{n^2}$ we get $a_n = a_{n-1} \frac{2n - 1}{2n}$, and $a_1 = \frac12$. So $a_n = \prod_{k=1}^{n} \frac{2k - 1}{2k}$. For the upper bound, $(2k - 1)^2 \le (2k - 1)(2k + 1)$ gives $\left(\frac{2k - 1}{2k}\right)^2 \le \frac{2k - 1}{2k + 1}$, and the product of these fractions over $k = 1, \dots, n$ telescopes to $\frac{1}{2n + 1}$. For the lower bound, $(2k - 1)^2 \ge (2k - 2) \cdot 2k$ gives $\left(\frac{2k - 1}{2k}\right)^2 \ge \frac{k - 1}{k}$ for $k \ge 2$, and
+$$ a_n^2 = \frac14 \prod_{k=2}^{n} \left(\frac{2k - 1}{2k}\right)^2 \ge \frac14 \prod_{k=2}^{n} \frac{k - 1}{k} = \frac{1}{4n} . $$
+:::
+
+::: solution exr:markov-geometric-tail
+For each $i$ choose $m_i$ with $P^{m_i}(i, k) > 0$. Let $m$ be the largest $m_i$, at least 1, and let $\varepsilon$ be the smallest $P^{m_i}(i, k)$. Then $\mathbb{P}_i(H_k \le m) \ge \mathbb{P}_i(X_{m_i} = k) \ge \varepsilon$ for each $i$. Now induct on $t$. The event $\{H_k > tm\}$ is the disjoint union of the events $A_l = \{H_k > tm, X_{tm} = l\}$, and each $A_l$ depends only on $X_0, \dots, X_{tm}$. Given $A_l$, the chain starts again at $l$ by @prop:markov-restart, and it avoids $k$ for $m$ more steps with probability at most $1 - \varepsilon$. So
+$$ \mathbb{P}_i(H_k > (t + 1) m) \le \sum_l \mathbb{P}_i(A_l) (1 - \varepsilon) = \mathbb{P}_i(H_k > tm) (1 - \varepsilon) . $$
+By the tail formula, $\mathbb{E}_i[H_k] = \sum_{s \ge 0} \mathbb{P}_i(H_k > s)$. Group the $s$ in blocks of $m$: the block $tm \le s < (t + 1) m$ adds at most $m (1 - \varepsilon)^t$, and the geometric series (@prop:ser-geometric) gives the bound $\frac{m}{\varepsilon}$. Finally, by first step analysis, $\mathbb{E}_k[T_k] = 1 + \sum_j P(k, j) \mathbb{E}_j[H_k] \le 1 + \frac{m}{\varepsilon}$.
+:::
+
+::: solution exr:markov-tv-formula
+Let $B$ be an event. The points of $B$ outside $B^*$ have $\mu(i) - \nu(i) \le 0$, and the points of $B^*$ outside $B$ have $\mu(i) - \nu(i) > 0$. So
+$$ \mu(B) - \nu(B) \le \sum_{i \in B \cap B^*} (\mu(i) - \nu(i)) \le \sum_{i \in B^*} (\mu(i) - \nu(i)) = \mu(B^*) - \nu(B^*) . $$
+The same argument with the roles of $\mu$ and $\nu$ exchanged gives $\nu(B) - \mu(B) \le \nu(C) - \mu(C)$ for the complement $C$ of $B^*$. Both laws have the total mass 1, so $\nu(C) - \mu(C) = \mu(B^*) - \nu(B^*)$. This proves the first equality, and the event $B^*$ attains the maximum. For the second, $\sum_i |\mu(i) - \nu(i)|$ is the sum over $B^*$ of $\mu(i) - \nu(i)$ plus the sum over $C$ of $\nu(i) - \mu(i)$, and these two sums are equal.
 :::
 
 ::: solution exr:markov-lean
