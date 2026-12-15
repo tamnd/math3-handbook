@@ -5011,6 +5011,14 @@
   prerequisites: [triangle, midpoint]
 
 # S16 Chapter 6
+- id: similarity-ratio
+  term:
+    en: similarity ratio
+    vi: tỉ số đồng dạng
+  forms:
+    en: [similarity ratios, ratio of similarity]
+  home: S16/06-similar-triangles/03-smr-similar
+  prerequisites: [ratio, triangle]
 
 # S16 Chapter 7
 

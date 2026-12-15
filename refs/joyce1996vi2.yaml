@@ -1,0 +1,10 @@
+key: joyce1996vi2
+type: web
+authors: [David E. Joyce]
+title: "Euclid's Elements, Book VI, Proposition 2"
+publisher: Clark University
+year: 1996
+url: https://mathcs.clarku.edu/~djoyce/java/elements/bookVI/propVI2.html
+accessed: 2026-12-15
+open: true
+note: A web edition of the Elements; the proposition says that a line parallel to one side of a triangle cuts the other two sides proportionally, and its converse. Euclid proves it with the areas of triangles.
