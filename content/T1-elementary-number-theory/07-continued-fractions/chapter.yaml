@@ -1,0 +1,5 @@
+title: 'Continued fractions'
+budget: 28
+concepts: [continued-fraction, partial-quotient, cf-convergent, best-approximation, hurwitz-theorem-approximation, quadratic-irrational, periodic-continued-fraction]
+figures: [t1-cfr-opening, t1-cfr-convergents-line, t1-cfr-error, t1-cfr-farey, t1-cfr-lattice-sail, t1-cfr-best-pi, t1-cfr-calendar, t1-cfr-sqrt-periods, t1-cfr-reduced, t1-cfr-gauss-kuzmin]
+sources: [euler1744, lagrange1770a, galois1829, hurwitz1891, oconnor2003zc, oconnor2004l, knuth1997, kuzmin1932, hardy2008, nivenzuckerman1991, niven1947]

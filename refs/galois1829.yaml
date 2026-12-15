@@ -1,0 +1,11 @@
+key: galois1829
+type: article
+authors: [Évariste Galois]
+title: "Analyse algébrique. Démonstration d'un théorème sur les fractions continues périodiques"
+journal: Annales de mathématiques pures et appliquées
+volume: 19
+year: 1829
+pages: 294-301
+url: https://www.numdam.org/item/AMPA_1828-1829__19__294_0/
+open: true
+note: In French, the first paper of Galois, printed in April 1829 in the journal of Gergonne. Proves that a quadratic irrational has a purely periodic continued fraction when it is greater than 1 and its conjugate lies between -1 and 0, and relates the period of the conjugate to the reversed period.

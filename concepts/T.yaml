@@ -446,3 +446,62 @@
     vi: bài toán Waring
   home: T1/06-sums-of-squares/06-sqs-three-waring
   prerequisites: [four-square-theorem]
+
+# T1 Elementary Number Theory, Chapter 7
+- id: continued-fraction
+  term:
+    en: continued fraction
+    vi: liên phân số
+  forms:
+    en: [continued fractions, simple continued fraction]
+    vi: [liên phân số đơn]
+  home: T1/07-continued-fractions/01-cfr-finite
+  prerequisites: [rational-number, euclidean-algorithm]
+  mathlib: GenContFract
+- id: partial-quotient
+  term:
+    en: partial quotient
+    vi: thương riêng
+  forms:
+    en: [partial quotients]
+  home: T1/07-continued-fractions/01-cfr-finite
+  prerequisites: [continued-fraction]
+- id: cf-convergent
+  term:
+    en: convergent
+    vi: phân số hội tụ
+  forms:
+    en: [convergents]
+  home: T1/07-continued-fractions/02-cfr-convergents
+  prerequisites: [continued-fraction]
+  mathlib: GenContFract.convs
+- id: best-approximation
+  term:
+    en: best approximation
+    vi: xấp xỉ tốt nhất
+  forms:
+    en: [best approximations]
+  home: T1/07-continued-fractions/04-cfr-best
+  prerequisites: [cf-convergent, irrational-number]
+- id: hurwitz-theorem-approximation
+  term:
+    en: Hurwitz's theorem
+    vi: định lý Hurwitz
+  home: T1/07-continued-fractions/04-cfr-best
+  prerequisites: [cf-convergent, irrational-number]
+- id: quadratic-irrational
+  term:
+    en: quadratic irrational
+    vi: số vô tỉ bậc hai
+  forms:
+    en: [quadratic irrationals]
+  home: T1/07-continued-fractions/05-cfr-periodic
+  prerequisites: [irrational-number]
+- id: periodic-continued-fraction
+  term:
+    en: periodic continued fraction
+    vi: liên phân số tuần hoàn
+  forms:
+    en: [periodic continued fractions, periodic expansion, purely periodic]
+  home: T1/07-continued-fractions/05-cfr-periodic
+  prerequisites: [continued-fraction, quadratic-irrational]

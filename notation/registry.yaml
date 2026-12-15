@@ -2184,6 +2184,15 @@ symbols:
     meaning: the least s such that every positive integer is a sum of s k-th powers
     concept: waring-problem
     volume: T1
+  # T1 Elementary Number Theory, Chapter 7
+  - latex: 'x_k'
+    meaning: the k-th complete quotient of x, with x = [a_0; ..., a_{k-1}, x_k]
+    concept: partial-quotient
+    volume: T1
+  - latex: 'p_n/q_n'
+    meaning: the n-th convergent of a continued fraction, in lowest terms
+    concept: cf-convergent
+    volume: T1
   # D2 Combinatorics, Chapter 2
   - latex: '\operatorname{PP}(., ., .)'
     meaning: the number of plane partitions in a box

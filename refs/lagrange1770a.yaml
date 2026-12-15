@@ -1,0 +1,11 @@
+key: lagrange1770a
+type: article
+authors: [Joseph-Louis Lagrange]
+title: Additions au mémoire sur la résolution des équations numériques
+journal: Mémoires de l'Académie royale des sciences et belles-lettres de Berlin
+volume: 24
+year: 1770
+pages: 111-180
+url: http://sites.mathdoc.fr/cgi-bin/oeitem?id=OE_LAGRANGE__2_581_0
+open: true
+note: In French. Printed in 1770 in the volume for the year 1768, and reprinted in Lagrange's Oeuvres, volume 2, pages 581 to 652. Proves that the continued fraction of each root of a quadratic equation with integer coefficients is periodic from some point on.

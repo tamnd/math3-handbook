@@ -1,0 +1,12 @@
+key: hurwitz1891
+type: article
+authors: [Adolf Hurwitz]
+title: Ueber die angenäherte Darstellung der Irrationalzahlen durch rationale Brüche
+journal: Mathematische Annalen
+volume: 39
+number: 2
+year: 1891
+pages: 279-284
+doi: 10.1007/BF01206656
+open: true
+note: In German. Proves that every irrational x has infinitely many fractions p/q with |x - p/q| < 1/(sqrt(5) q^2), and that the constant sqrt(5) cannot be made larger for the golden ratio. The proof uses Farey fractions.
