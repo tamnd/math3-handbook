@@ -25,15 +25,11 @@ $$ \mathbb{P}(X + Y = k) = \sum_{j \in \mathbb{Z}} \mathbb{P}(X = j) \, \mathbb{
 The event $\{X + Y = k\}$ is the disjoint union of the events $\{X = j, Y = k - j\}$, $j \in \mathbb{Z}$. By countable additivity and independence, $\mathbb{P}(X + Y = k) = \sum_j \mathbb{P}(X = j) \, \mathbb{P}(Y = k - j)$.
 :::
 
-For two fair dice, $p * p (k)$ counts the cells on the diagonal $x + y = k$, divided by 36: it is $(k - 1)/36$ for $2 \le k \le 7$ and $(13 - k)/36$ for $7 \le k \le 12$. @fig:jd-convolution-dice shows this triangle.
-
-::: figure fig:jd-convolution-dice {fig=p1-convolution-dice width=1}
-The sum of two dice as a convolution. (a) The 36 equally likely outcomes, with the diagonals $x + y = k$; the diagonal of the sum 7 is dark. (b) The pmf of the sum: the bar at $k$ is the number of cells on the diagonal $k$, divided by 36.
-:::
+For two fair dice, $p * p (k)$ counts the cells on the diagonal $x + y = k$, divided by 36: it is $(k - 1)/36$ for $2 \le k \le 7$ and $(13 - k)/36$ for $7 \le k \le 12$.
 
 ## Sums of Poisson variables
 
-Calls arrive at a help desk from two independent sources: on average 2 per minute from the city and 1 per minute from the country, each with a Poisson count. The total count is Poisson with the mean 3. This was an exercise in Chapter 5 (@exr:dl-poisson-sum), and we can now prove it as a convolution.
+Calls arrive from two independent sources with Poisson counts, on average 2 and 1 per minute. The total count is Poisson with the mean 3. Chapter 5 left this as @exr:dl-poisson-sum, and now we prove it.
 
 ::: theorem thm:jd-poisson-sum (Sums of independent Poisson variables)
 Let $X \sim \operatorname{Poisson}(\lambda)$ and $Y \sim \operatorname{Poisson}(\mu)$ be independent. Then $X + Y \sim \operatorname{Poisson}(\lambda + \mu)$. More generally, if $X_1, \ldots, X_n$ are independent and $X_i \sim \operatorname{Poisson}(\lambda_i)$, then $X_1 + \cdots + X_n \sim \operatorname{Poisson}(\lambda_1 + \cdots + \lambda_n)$.
@@ -45,7 +41,7 @@ $$ \mathbb{P}(X + Y = k) = \sum_{j=0}^{k} e^{-\lambda} \frac{\lambda^j}{j!} \, e
 by the binomial theorem. For $n$ variables use induction on $n$. The sum $S = X_1 + \cdots + X_{n-1}$ is a function of $(X_1, \ldots, X_{n-1})$, so it is independent of $X_n$ by @prop:jd-functions-independent. By induction $S \sim \operatorname{Poisson}(\lambda_1 + \cdots + \lambda_{n-1})$, and the case of two variables finishes the proof.
 :::
 
-The binomial law has the same property for a fixed success probability: if $X \sim \operatorname{Bin}(m, p)$ and $Y \sim \operatorname{Bin}(n, p)$ are independent, then $X + Y \sim \operatorname{Bin}(m + n, p)$. Without any computation, $X$ counts the successes in $m$ trials and $Y$ in $n$ further trials, independent of the first ones. @exr:jd-binomial-sum gets the same result from the convolution. The theorem also fits the law of rare events of Chapter 5: two independent sources of rare events, together, are one source of rare events.
+In the same way, independent $\operatorname{Bin}(m, p)$ and $\operatorname{Bin}(n, p)$ variables add up to a $\operatorname{Bin}(m + n, p)$ variable (@exr:jd-binomial-sum).
 
 ## The density of a sum
 
@@ -76,7 +72,7 @@ Here we used that $U_1 + U_2$ is independent of $U_3$. The three pieces join wit
 (a) The convolution $(f * f)(s)$ for the uniform density $f$ on $[0, 1]$ is the length of the overlap of $[0, 1]$ with the shifted interval $[s - 1, s]$, here for $s = 1.4$. (b) The densities of $U_1$, of $U_1 + U_2$ and of $U_1 + U_2 + U_3$: a step, a triangle and three pieces of parabolas.
 :::
 
-For exponential waiting times the convolution gives the gamma law of Chapter 6 (@def:gamma-law). If $X$ and $Y$ are independent with the density $\lambda e^{-\lambda t}$ on $t > 0$, then $X + Y$ has the density $\lambda^2 s e^{-\lambda s}$ on $s > 0$ (@exr:jd-exponential-sum). It is the continuous partner of the negative binomial law: the time of the second event, where the negative binomial law counts the trials up to the second success.
+For exponential waiting times the convolution gives the gamma law of Chapter 6 (@def:gamma-law). If $X$ and $Y$ are independent with the density $\lambda e^{-\lambda t}$ on $t > 0$, then $X + Y$ has the density $\lambda^2 s e^{-\lambda s}$ on $s > 0$ (@exr:jd-exponential-sum).
 
 ::: example ex:jd-normal-sum (Sums of independent normal variables)
 Let $X \sim \mathcal{N}(0, \sigma_1^2)$ and $Y \sim \mathcal{N}(0, \sigma_2^2)$ be independent, with the normal densities of @def:normal-law. Put $\sigma^2 = \sigma_1^2 + \sigma_2^2$. The exponent of $f_X(x) f_Y(s - x)$ is $-\frac12 Q$ with

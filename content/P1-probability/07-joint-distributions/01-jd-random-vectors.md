@@ -12,7 +12,7 @@ $$ \omega \mapsto \big(X_1(\omega), \ldots, X_n(\omega)\big) $$
 from $\Omega$ to $\mathbb{R}^n$ is a **random vector**. We write it $(X_1, \ldots, X_n)$, and for $n = 2$ we write $(X, Y)$ and speak of a random pair.
 :::
 
-The two coordinates of the dart form a random vector. So do the numbers on two dice, the height and the weight of a person drawn from a population, and the times of the first and the second call at a help desk. The variables must live on one probability space. Then for each outcome $\omega$ the vector has one value, a point of $\mathbb{R}^n$.
+Other examples are the numbers on two dice, or the height and the weight of one person. The variables must live on one probability space, so that each outcome $\omega$ gives one point of $\mathbb{R}^n$.
 
 The events about a random variable are the sets $\{X \in B\}$ for Borel sets $B$ of the line. For a pair we need Borel sets of the plane. The rectangles $(a, b] \times (c, d]$ play the part of the intervals: the σ-algebra $\mathcal{B}(\mathbb{R}^2)$ of the Borel sets of the plane is the smallest σ-algebra of subsets of $\mathbb{R}^2$ that contains all rectangles. Each open set of the plane is a countable union of rectangles with rational corners, so open sets, closed sets, discs, triangles and half-planes are Borel sets. The same construction with boxes gives $\mathcal{B}(\mathbb{R}^n)$.
 
@@ -40,13 +40,9 @@ $$ F_{X,Y}(x, y) = \mathbb{P}(X \le x, \ Y \le y) . $$
 For a random vector $(X_1, \ldots, X_n)$ it is $F(x_1, \ldots, x_n) = \mathbb{P}(X_1 \le x_1, \ldots, X_n \le x_n)$.
 :::
 
-The comma inside $\mathbb{P}$ means "and": $\mathbb{P}(X \le x, Y \le y)$ is the probability of the intersection $\{X \le x\} \cap \{Y \le y\}$.
-
 ::: example ex:jd-two-dice-cdf (Two dice)
 Roll a red die and a blue die, and let $X$ and $Y$ be their numbers. The 36 outcomes are equally likely. For whole numbers $1 \le i, j \le 6$, the event $\{X \le i, Y \le j\}$ has $ij$ outcomes, so $F_{X,Y}(i, j) = ij / 36$. Between whole numbers the function is constant: $F_{X,Y}(2.5, 4) = F_{X,Y}(2, 4) = \frac{8}{36}$. Below 1 in either coordinate it is 0, and $F_{X,Y}(x, 7) = F_{X,Y}(x, 6)$ is the distribution function of $X$.
 :::
-
-The next theorem lists the properties of a joint distribution function. The first one shows how to get the probability of a rectangle.
 
 ::: theorem thm:jd-joint-cdf-properties (Properties of a joint distribution function)
 Let $F = F_{X,Y}$. Then:
@@ -65,14 +61,10 @@ This is the formula, and a probability is at least 0.
 
 2. If $x \le x'$, then $\{X \le x, Y \le y\} \subseteq \{X \le x', Y \le y\}$, so $F(x, y) \le F(x', y)$. The same holds in $y$.
 
-3. Since $F$ is monotone in $x$, it is enough to take $x = -n$ with $n \to \infty$. The events $\{X \le -n, Y \le y\}$ decrease, and their intersection is empty, since $X$ takes a real value. By the continuity of probability (@thm:continuity-of-probability) their probabilities tend to 0. The same argument works in $y$.
-
-4. The events $\{X \le x, Y \le n\}$ increase with $n$, and their union is $\{X \le x\}$, since $Y$ takes a real value. By the continuity of probability, $F(x, n) \to F_X(x)$, and monotonicity gives the limit along all real $y \to \infty$.
-
-5. By monotonicity it is enough to take $h = k = 1/n$. The events $\{X \le x + 1/n, Y \le y + 1/n\}$ decrease, and their intersection is $\{X \le x, Y \le y\}$. The continuity of probability gives the limit.
+3. to 5. By monotonicity it is enough to take $x = -n$, $y = n$ or $h = k = 1/n$. The events $\{X \le -n, Y \le y\}$ decrease to the empty set, the events $\{X \le x, Y \le n\}$ increase to $\{X \le x\}$, and the events $\{X \le x + 1/n, Y \le y + 1/n\}$ decrease to $\{X \le x, Y \le y\}$. The continuity of probability (@thm:continuity-of-probability) gives the limits.
 :::
 
-Part 4 says that the joint distribution function contains the distribution function of each coordinate. The converse is false, as the pitfall below shows. Part 1 is new compared with one variable: monotonicity in each variable is not enough. Take $F(x, y) = 1$ when $x + y \ge 0$ and $F(x, y) = 0$ otherwise. This $F$ is nondecreasing in each variable and has the limits 0 and 1. But for the square $(-1, 1] \times (-1, 1]$ part 1 would give $F(1, 1) - F(-1, 1) - F(1, -1) + F(-1, -1) = 1 - 1 - 1 + 0 = -1$. So this $F$ is not the joint distribution function of any random vector.
+Part 1 is new compared with one variable: monotonicity in each variable is not enough. Take $F(x, y) = 1$ when $x + y \ge 0$ and $F(x, y) = 0$ otherwise. This $F$ is nondecreasing in each variable and has the limits 0 and 1. But for the square $(-1, 1] \times (-1, 1]$ part 1 would give $F(1, 1) - F(-1, 1) - F(1, -1) + F(-1, -1) = 1 - 1 - 1 + 0 = -1$. So this $F$ is not the joint distribution function of any random vector.
 
 As for one variable, the joint distribution function fixes the joint distribution. The rectangles are closed under intersections and generate $\mathcal{B}(\mathbb{R}^2)$, so the uniqueness of measures that we used for @thm:rv-uniqueness applies. N6 proves it.
 
@@ -83,15 +75,15 @@ If two random vectors $(X, Y)$ and $(X', Y')$ have the same joint distribution f
 ## A worked example
 
 ::: example ex:jd-min-max-cdf (A worked example: the smaller and the larger of two points)
-Choose a point $(U, V)$ uniformly in the unit square $[0, 1]^2$: each rectangle in the square gets its area as its probability. This probability on the Borel sets of the square exists, by the same theorem of N6 as the uniform probability on an interval (@thm:uniform-interval-exists). So $F_{U,V}(s, t) = st$ for $s, t \in [0, 1]$. Let $X = \min(U, V)$ and $Y = \max(U, V)$. We find $F_{X,Y}$.
+Choose a point $(U, V)$ uniformly in the unit square $[0, 1]^2$: each rectangle in the square gets its area as its probability. It exists by the theorem of N6 behind @thm:uniform-interval-exists. So $F_{U,V}(s, t) = st$ for $s, t \in [0, 1]$. Let $X = \min(U, V)$ and $Y = \max(U, V)$. We find $F_{X,Y}$.
 
 Let $0 \le x \le y \le 1$. The larger value is at most $y$ exactly when both values are at most $y$, so $\mathbb{P}(Y \le y) = y^2$. The event $\{X \le x, Y \le y\}$ is $\{Y \le y\}$ without the event $\{X > x, Y \le y\} = \{x < U \le y, x < V \le y\}$, a square of the side $y - x$. Hence
 $$ F_{X,Y}(x, y) = y^2 - (y - x)^2 = 2xy - x^2 , \qquad 0 \le x \le y \le 1 . $$
-If $x > y$, then $X \le Y \le y < x$, so $F_{X,Y}(x, y) = \mathbb{P}(Y \le y) = y^2$. Part 4 of @thm:jd-joint-cdf-properties gives the two laws: $F_X(x) = F_{X,Y}(x, 1) = 2x - x^2$ and $F_Y(y) = F_{X,Y}(1, y) = y^2$. Check part 1 on the square $(0, \frac12] \times (\frac12, 1]$: $F(\frac12, 1) - F(0, 1) - F(\frac12, \frac12) + F(0, \frac12) = \frac34 - 0 - \frac14 + 0 = \frac12$. This is right: the smaller value is at most $\frac12$ and the larger is above $\frac12$ exactly when the two points are on different sides of $\frac12$.
+If $x > y$, then $X \le Y \le y < x$, so $F_{X,Y}(x, y) = \mathbb{P}(Y \le y) = y^2$. Part 4 of @thm:jd-joint-cdf-properties gives the two laws: $F_X(x) = F_{X,Y}(x, 1) = 2x - x^2$ and $F_Y(y) = F_{X,Y}(1, y) = y^2$.
 :::
 
 ::: pitfall pit:jd-marginals-not-enough (The laws of X and Y do not fix the law of the pair)
-Let $X$ be 0 or 1 with the probability $\frac12$ each. Three pairs: $Y = X$; $Y = 1 - X$; and $Y$ an independent fair coin. In all three, $X$ and $Y$ have the same law. But $\mathbb{P}(X \le 0, Y \le 0)$ is $\frac12$, $0$ and $\frac14$. So the joint law holds more information than the two laws of the coordinates. From the joint law we can always get the two laws (part 4), but not the other way.
+Let $X$ be 0 or 1 with the probability $\frac12$ each. Three pairs: $Y = X$; $Y = 1 - X$; and $Y$ an independent fair coin. In all three, $X$ and $Y$ have the same law. But $\mathbb{P}(X \le 0, Y \le 0)$ is $\frac12$, $0$ and $\frac14$. So the joint law holds more information than the two laws of the coordinates.
 :::
 
 ::: check chk:jd-random-vectors

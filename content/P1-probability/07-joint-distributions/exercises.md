@@ -31,21 +31,6 @@ For each joint density, find the marginal densities and decide whether $X$ and $
 3. $f(x, y) = \frac14 (1 + xy)$ for $-1 \le x, y \le 1$.
 :::
 
-::: exercise exr:jd-sum-difference {level=1}
-Let $X$ and $Y$ be the numbers on two fair dice, and let $U = X + Y$ and $V = X - Y$.
-
-1. Find $\operatorname{Var}(U)$ and $\operatorname{Var}(V)$ with @thm:variance-of-sum.
-2. Show that $\operatorname{Cov}(U, V) = 0$.
-3. Are $U$ and $V$ independent? Compare $\mathbb{P}(U = 2, V = 1)$ with $\mathbb{P}(U = 2) \, \mathbb{P}(V = 1)$.
-:::
-
-::: exercise exr:jd-correlation-units {level=1}
-Let $X$ and $Y$ have positive variances, and let $a, c \ne 0$ and $b, d \in \mathbb{R}$.
-
-1. Prove that $\rho(aX + b, cY + d) = \rho(X, Y)$ when $ac > 0$, and $-\rho(X, Y)$ when $ac < 0$.
-2. A table gives temperatures in degrees Celsius, and another table gives the same temperatures in degrees Fahrenheit, $F = 1.8\,C + 32$. Does the correlation of the temperature with the sales of ice cream depend on the table?
-:::
-
 ::: exercise exr:jd-exponential-sum {level=2}
 Let $X$ and $Y$ be independent with the law $\operatorname{Exp}(\lambda)$, with the density $\lambda e^{-\lambda x}$ for $x > 0$.
 
@@ -78,24 +63,8 @@ Let $X \sim \operatorname{Bin}(m, p)$ and $Y \sim \operatorname{Bin}(n, p)$ be i
 3. Explain the result with $m + n$ independent trials.
 :::
 
-::: exercise exr:jd-sample-variance {level=2}
-Let $X_1, \ldots, X_n$ be independent, with the same mean $\mu$ and the same variance $\sigma^2$, and let $\bar X = \frac1n \sum_i X_i$, with $n \ge 2$.
-
-1. Show that $\sum_i (X_i - \bar X)^2 = \sum_i (X_i - \mu)^2 - n (\bar X - \mu)^2$.
-2. Deduce that $S^2 = \frac{1}{n-1} \sum_i (X_i - \bar X)^2$ has $\mathbb{E}[S^2] = \sigma^2$, with @ex:jd-sample-mean.
-3. Why does a statistician divide by $n - 1$ and not by $n$?
-:::
-
-::: exercise exr:jd-portfolio {level=2}
-Two shares have the returns $X$ and $Y$, with the variances $\sigma_1^2 = 4$ and $\sigma_2^2 = 1$ and the correlation $\rho$. A portfolio puts the fraction $t$ of the money in the first share and $1 - t$ in the second, so its return is $tX + (1 - t) Y$.
-
-1. Find the variance $v(t)$ of the return.
-2. For $\rho = 0$, find the value of $t$ that makes $v(t)$ least, and the least variance. Compare it with both variances.
-3. Do the same for $\rho = 0.5$ and $\rho = -1$.
-:::
-
 ::: exercise exr:jd-lean-covariance {level=2 lean=true}
-Mathlib defines the covariance `ProbabilityTheory.covariance X Y μ`, with the notation `cov[X, Y; μ]`, as the integral of $(X - \mathbb{E}[X])(Y - \mathbb{E}[Y])$. The theorem `ProbabilityTheory.IndepFun.covariance_eq_zero` is part 4 of @prop:jd-covariance-rules. Complete the proof. Then explain the hypotheses `MemLp X 2 μ` and `MemLp Y 2 μ` in the words of this chapter.
+In Mathlib, `cov[X, Y; μ]` is the covariance, and `ProbabilityTheory.IndepFun.covariance_eq_zero` is part 4 of @prop:jd-covariance-rules. Complete the proof. Then explain the hypotheses `MemLp X 2 μ` and `MemLp Y 2 μ` in the words of this chapter.
 
 ```lean
 open MeasureTheory ProbabilityTheory
@@ -112,7 +81,7 @@ This exercise uses the package `examples/P1/bertrand`.
 
 1. Run `Simulate` for the three models with $10^6$ chords, and compare the results with the table of @sec:jd-change-of-variables.
 2. Add a fourth model: choose a point uniformly in the disc and a direction uniformly in $[0, \pi)$, independently, and take the chord through the point in this direction. Estimate the probability of a long chord.
-3. Show that in the fourth model the distance of the chord from the centre is $R \lvert \sin \Phi \rvert$, with $R$ the distance of the point from the centre and $\Phi$ the angle between the direction and the radius. Compute the probability of a long chord exactly, and compare it with part 2.
+3. Show that in the fourth model the distance of the chord from the centre is $R \lvert \sin \Phi \rvert$. Here $R$ is the distance of the point from the centre and $\Phi$ is the angle between the direction and the radius. Compute the probability of a long chord exactly, and compare it with part 2.
 :::
 
 ::: exercise exr:jd-convolution-general {level=3}
@@ -125,16 +94,8 @@ Let $(X, Y)$ have a joint density $f$, not necessarily a product.
 
 ::: exercise exr:jd-uncorrelated-dependent {level=3}
 1. Let $\Theta$ be uniform on $[0, 2\pi)$, $X = \cos \Theta$ and $Y = \sin \Theta$. Show that $X$ and $Y$ are uncorrelated and dependent.
-2. Let $X$ and $Y$ each take only two values. Prove that if $X$ and $Y$ are uncorrelated, then they are independent. Reduce to indicators with an affine map first.
+2. Let $X$ and $Y$ each take only two values. Prove that if $X$ and $Y$ are uncorrelated, then they are independent.
 3. Find two variables with three values each that are uncorrelated and dependent.
-:::
-
-::: exercise exr:jd-needle {level=3}
-A floor has parallel lines at the distance 1. A needle of the length 1 falls on the floor. Let $D$ be the distance from the centre of the needle to the nearest line, uniform on $[0, \frac12]$, and let $\Theta$ be the angle between the needle and the lines, uniform on $[0, \pi)$ and independent of $D$.
-
-1. Show that the needle crosses a line exactly when $D \le \frac12 \sin \Theta$.
-2. Prove that the probability of a crossing is $\frac{2}{\pi}$.
-3. Explain how $n$ throws of a needle give an estimate of $\pi$, and estimate the standard deviation of the estimate for $n = 1000$ with the variance of a binomial count.
 :::
 
 ::: exercise exr:jd-ratio-cauchy {level=3}
@@ -159,13 +120,11 @@ In 1889 Joseph Bertrand asked for the probability that a random chord of a circl
 
 1. For the unit circle, find the distribution function of the length $L$ of the chord in each of the three models of @sec:jd-change-of-variables. Check the mean lengths $4/\pi$, $\pi/2$ and $4/3$.
 2. In 1973 Edwin Jaynes argued that the problem has one answer when it describes straws thrown on a circle from far away [@jaynes1973]. Read his argument and explain which model he finds, and which invariance he asks for.
-3. Throw a stick at random on a circle drawn on paper, 50 times or more, and record which chords are long. Which model do your data support? Discuss whether your throws were "random" in the sense of Jaynes.
+3. Throw a stick 50 times on a circle drawn on paper, and record which chords are long. Which model do your data support?
 :::
 
 ## Talk about it
 
-- Explain to a friend why two numbers with correlation 0 can still depend on each other. Use the picture of @fig:jd-zero-correlation-dependent.
 - Discuss with a partner: a newspaper reports a correlation of 0.3 between the hours of sleep and the marks of students. What does this number say, and what does it not say?
 - Explain Bertrand's paradox to someone who knows no probability. Is the problem badly posed, or are the three answers answers to three different questions?
-- Find two quantities in your daily life that you think are independent, and two that you think are correlated. How would you test this with data?
-- Small project: measure the heights of some families, or use published data, and draw the heights of the children against the mean heights of the parents. Do you see the regression to the mean of @sec:jd-bivariate-normal?
+- Small project: plot published heights of children against the mean heights of their parents. Do you see the regression to the mean of @sec:jd-bivariate-normal?

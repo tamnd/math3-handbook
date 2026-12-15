@@ -12,7 +12,7 @@ $$ \mathbb{P}(X_1 \in B_1, \ldots, X_n \in B_n) = \mathbb{P}(X_1 \in B_1) \cdots
 for all Borel sets $B_1, \ldots, B_n \subseteq \mathbb{R}$. An infinite family of random variables is independent if each finite subfamily is independent.
 :::
 
-Take $B_i = \mathbb{R}$ for the indices outside a set $I$: the product formula then holds for the variables with indices in $I$. So the events $\{X_1 \in B_1\}, \ldots, \{X_n \in B_n\}$ are mutually independent in the sense of @def:mutually-independent, for each choice of the Borel sets. In words: each event about one of the variables is independent of the events about the others.
+Take $B_i = \mathbb{R}$ for the indices outside a set $I$: the product formula then holds for the variables with indices in $I$. So the events $\{X_1 \in B_1\}, \ldots, \{X_n \in B_n\}$ are mutually independent in the sense of @def:mutually-independent, for each choice of the Borel sets.
 
 Chapter 3 used a weaker looking condition, with the half-lines $B_i = (-\infty, x_i]$ only. The next theorem shows that it is equivalent. One half of the proof needs a uniqueness theorem of N6.
 
@@ -27,7 +27,7 @@ $$ \mathbb{P}(a < X \le b, c < Y \le d) = \big(F_X(b) - F_X(a)\big)\big(F_Y(d) -
 So the joint distribution $\mu_{X,Y}$ and the product of the two marginals agree on all rectangles. Both are probabilities on $\mathcal{B}(\mathbb{R}^2)$, and the uniqueness theorem of N6 behind @thm:jd-joint-cdf-determines shows that they agree on all Borel sets of the plane, in particular on $B_1 \times B_2$.
 :::
 
-Do independent variables with given laws exist? On the unit square with the area probability, the coordinates $U$ and $V$ of @ex:jd-min-max-cdf are independent and uniform, since $F_{U,V}(s, t) = st$. In general, for any laws $\mu_1, \ldots, \mu_n$ on the line there are independent $X_1, \ldots, X_n$ with these laws, and even an infinite sequence. The model of infinite coin tossing of Chapter 2 (@thm:cp-coin-tossing) gives the idea, and N6 gives the proof.
+The coordinates $U$ and $V$ of @ex:jd-min-max-cdf are independent and uniform, since $F_{U,V}(s, t) = st$. For any laws on the line there are independent variables with these laws, even an infinite sequence: @thm:cp-coin-tossing gives the idea, and N6 gives the proof.
 
 ## Pmfs and densities that factor
 
@@ -70,19 +70,19 @@ Let $X_1, \ldots, X_n$ be independent, and let $g_1, \ldots, g_n : \mathbb{R} \t
 :::
 
 ::: proof
-For Borel sets $B_i$, $\{g_i(X_i) \in B_i\} = \{X_i \in g_i^{-1}(B_i)\}$, and the sets $g_i^{-1}(B_i)$ are Borel. So the product formula for the $g_i(X_i)$ is the product formula for the $X_i$ with other sets. For the second claim let $V = (X_1, \ldots, X_k)$ and $W = (X_{k+1}, \ldots, X_n)$. The product formula with one-point sets gives $\mathbb{P}(V = v, W = w) = \mathbb{P}(V = v) \, \mathbb{P}(W = w)$ for all values $v$ and $w$. So $V$ and $W$ are independent discrete random vectors, and the proof of part 1 of @thm:independence-product-density, with the points $v$ and $w$ in place of $x$ and $y$, gives $\mathbb{P}(G(V) \in B, H(W) \in C) = \mathbb{P}(G(V) \in B) \, \mathbb{P}(H(W) \in C)$ for any functions $G$ and $H$.
+For Borel sets $B_i$, $\{g_i(X_i) \in B_i\} = \{X_i \in g_i^{-1}(B_i)\}$, and the sets $g_i^{-1}(B_i)$ are Borel. So the product formula for the $g_i(X_i)$ is the product formula for the $X_i$ with other sets. For the second claim let $V = (X_1, \ldots, X_k)$ and $W = (X_{k+1}, \ldots, X_n)$. The product formula with one-point sets gives $\mathbb{P}(V = v, W = w) = \mathbb{P}(V = v) \, \mathbb{P}(W = w)$ for all values $v$ and $w$. So $V$ and $W$ are independent discrete random vectors. The proof of part 1 of @thm:independence-product-density, with the points $v$ and $w$ in place of $x$ and $y$, then gives $\mathbb{P}(G(V) \in B, H(W) \in C) = \mathbb{P}(G(V) \in B) \, \mathbb{P}(H(W) \in C)$ for any functions $G$ and $H$.
 :::
 
-The grouping claim holds without the word "discrete" too: $X_1 + X_2$ is independent of $X_3$ whenever $X_1, X_2, X_3$ are independent. N6 proves this with the same uniqueness theorem as above. We use it only for discrete variables and for variables with a density, where it follows from the factored joint density.
+The grouping claim holds without the word "discrete" too, by the uniqueness theorem of N6. We use it only for discrete variables and for variables with a joint density, where it follows from the factored density.
 
 ::: example ex:jd-geometric-gaps (A worked example: the waits between successes)
-In Chapter 5 the trial $N_r$ of the $r$-th success in independent trials with the success probability $p$ was written as $N_r = G_1 + \cdots + G_r$, where $G_i$ is the number of trials after the success number $i - 1$ up to the success number $i$ (@prop:dl-negative-binomial-sum). We show that $G_1, \ldots, G_r$ are independent. For whole numbers $g_1, \ldots, g_r \ge 1$, the event $\{G_1 = g_1, \ldots, G_r = g_r\}$ fixes the results of the first $g_1 + \cdots + g_r$ trials: in each block of $g_i$ trials, $g_i - 1$ failures and then one success. So
+In Chapter 5 the trial $N_r$ of the $r$-th success in independent trials with the success probability $p$ was written as $N_r = G_1 + \cdots + G_r$ (@prop:dl-negative-binomial-sum). Here $G_i$ is the number of trials after the success number $i - 1$ up to the success number $i$. We show that $G_1, \ldots, G_r$ are independent. For whole numbers $g_1, \ldots, g_r \ge 1$, the event $\{G_1 = g_1, \ldots, G_r = g_r\}$ fixes the results of the first $g_1 + \cdots + g_r$ trials: in each block of $g_i$ trials, $g_i - 1$ failures and then one success. So
 $$ \mathbb{P}(G_1 = g_1, \ldots, G_r = g_r) = \prod_{i=1}^r (1 - p)^{g_i - 1} p . $$
 Sum over all $g_j$ with $j \ne i$: each factor $(1 - p)^{g_j - 1} p$ sums to 1, so $\mathbb{P}(G_i = g_i) = (1 - p)^{g_i - 1} p$, the geometric law. The joint pmf is the product of these marginals, so the waits are independent, by part 1 of @thm:independence-product-density with $r$ variables.
 :::
 
 ::: pitfall pit:jd-region-not-product (A density that looks like a product)
-A joint density factors only if it is a product on the whole plane, with the indicator of its region included. If the region where $f > 0$ is not a rectangle (or a product of two sets), the variables are dependent, whatever the formula on the region looks like: there is a point outside the region where both marginals are positive.
+A joint density factors only if it is a product on the whole plane, with the indicator of its region included. If the region where $f > 0$ is not a rectangle (or a product of two sets), the variables are dependent, whatever the formula on the region. There is a point outside the region where both marginals are positive.
 :::
 
 ::: check chk:jd-independence

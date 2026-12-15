@@ -6,7 +6,7 @@ Roll two dice. Let $X$ be the red number and $S$ the sum of both numbers. When $
 
 ## The expectation of a product
 
-For independent variables, Chapter 4 promised the rule $\mathbb{E}[XY] = \mathbb{E}[X] \, \mathbb{E}[Y]$. We prove it now for all random variables, with the part of the general expectation that N6 proves (part 1 of @thm:exp-general-agrees).
+Chapter 4 promised the rule $\mathbb{E}[XY] = \mathbb{E}[X] \, \mathbb{E}[Y]$ for independent variables. We prove it now with part 1 of @thm:exp-general-agrees.
 
 ::: theorem thm:expectation-product-independent (Expectation of a product of independent variables)
 Let $X$ and $Y$ be independent and integrable. Then $XY$ is integrable, and
@@ -36,7 +36,7 @@ $$ \operatorname{Cov}(X, Y) = \mathbb{E}\big[(X - \mathbb{E}[X])(Y - \mathbb{E}[
 If $\operatorname{Cov}(X, Y) = 0$, the variables are **uncorrelated**.
 :::
 
-The product is integrable, since $|ab| \le \frac12 (a^2 + b^2)$ for real numbers $a$ and $b$. The covariance is positive when $X$ and $Y$ tend to be above their means together, and below together. It is negative when one tends to be above its mean when the other is below.
+The product is integrable, since $|ab| \le \frac12 (a^2 + b^2)$ for real numbers $a$ and $b$. The covariance is positive when $X$ and $Y$ tend to be above their means together, and negative when one tends to be above when the other is below.
 
 ::: proposition prop:jd-covariance-rules (Rules for the covariance)
 Let $X$, $Y$, $Z$ have finite second moments, and let $a, b, c \in \mathbb{R}$. Then:
@@ -57,8 +57,6 @@ Let $X$ and $Y$ be two independent fair dice and $S = X + Y$. By part 3, part 4 
 
 ## The variance of a sum
 
-Now we can compute the variance of a sum. This completes the means and variances of Chapter 5.
-
 ::: theorem thm:variance-of-sum (Variance of a sum)
 Let $X_1, \ldots, X_n$ have finite second moments. Then
 $$ \operatorname{Var}(X_1 + \cdots + X_n) = \sum_{i=1}^n \operatorname{Var}(X_i) + 2 \sum_{1 \le i < j \le n} \operatorname{Cov}(X_i, X_j) . $$
@@ -71,7 +69,7 @@ $$ \operatorname{Var}\Big( \sum_i X_i \Big) = \operatorname{Cov}\Big( \sum_i X_i
 The terms with $i = j$ are the variances. The terms with $i \ne j$ come in pairs, $\operatorname{Cov}(X_i, X_j) = \operatorname{Cov}(X_j, X_i)$. Independent variables are uncorrelated by part 4 of @prop:jd-covariance-rules.
 :::
 
-For two variables: $\operatorname{Var}(X + Y) = \operatorname{Var}(X) + \operatorname{Var}(Y) + 2 \operatorname{Cov}(X, Y)$. The variance of a sum depends on the joint law through the covariance alone.
+For two variables: $\operatorname{Var}(X + Y) = \operatorname{Var}(X) + \operatorname{Var}(Y) + 2 \operatorname{Cov}(X, Y)$. The variance of a sum depends on the joint law only through the covariance.
 
 ::: example ex:jd-negative-binomial-variance (The variance of the negative binomial law)
 Let $N_r$ be the trial of the $r$-th success in independent trials with the success probability $p$, so that $N_r \sim \operatorname{NegBin}(r, p)$. By @ex:jd-geometric-gaps, $N_r = G_1 + \cdots + G_r$ with independent $G_i \sim \operatorname{Geom}(p)$, and each has the variance $(1 - p)/p^2$ (@prop:dl-geometric-mean-variance). By @thm:variance-of-sum,
@@ -87,7 +85,7 @@ So the standard deviation of the mean is $\sigma / \sqrt n$: four times as many 
 
 ## Correlation
 
-The covariance has units: if $X$ and $Y$ are lengths in metres, the covariance is in square metres, and in centimetres it is $10^4$ times larger. To measure the strength of the dependence we divide by the standard deviations.
+The covariance has units: for lengths in metres it is in square metres. To get a pure number we divide by the standard deviations.
 
 ::: definition def:correlation (Correlation)
 Let $X$ and $Y$ have finite second moments and positive variances. The **correlation coefficient** of $X$ and $Y$, or their **correlation**, is
@@ -105,10 +103,8 @@ Equality holds exactly when $\mathbb{P}(aX = bY) = 1$ for some numbers $a$ and $
 ::: proof
 If $\mathbb{E}[X^2] = 0$, then $X = 0$ with the probability 1 by Markov's inequality, applied to $X^2$ and each level $1/k$. Then $XY = 0$ with the probability 1, both sides are 0, and $a = 1$, $b = 0$ works. Now let $\mathbb{E}[X^2] > 0$. For each real $t$,
 $$ 0 \le \mathbb{E}\big[(tX - Y)^2\big] = t^2 \, \mathbb{E}[X^2] - 2t \, \mathbb{E}[XY] + \mathbb{E}[Y^2] . $$
-A quadratic polynomial in $t$ with a positive leading coefficient that is never negative has at most one real root, so its discriminant is at most 0: $4 \mathbb{E}[XY]^2 - 4 \mathbb{E}[X^2] \mathbb{E}[Y^2] \le 0$. Equality means a double root $t_0$, where $\mathbb{E}[(t_0 X - Y)^2] = 0$, so $t_0 X = Y$ with the probability 1. Conversely, if $aX = bY$ with the probability 1 and $b \ne 0$, put $t = a/b$: then $\mathbb{E}[(tX - Y)^2] = 0$, so the polynomial has a root and the discriminant is 0. If $b = 0$, then $a \neq 0$ and $X = 0$ with the probability 1, which is the first case.
+A quadratic polynomial in $t$ with a positive leading coefficient that is never negative has at most one real root, so its discriminant is at most 0: $4 \mathbb{E}[XY]^2 - 4 \mathbb{E}[X^2] \mathbb{E}[Y^2] \le 0$. Equality means a double root $t_0$, where $\mathbb{E}[(t_0 X - Y)^2] = 0$, so $t_0 X = Y$ with the probability 1. Conversely, if $aX = bY$ with the probability 1, then $X = 0$ (when $b = 0$) or $Y = tX$ with $t = a/b$, and in both cases the two sides are equal.
 :::
-
-Augustin-Louis Cauchy proved the inequality for sums in 1821 [@cauchy1821], and Hermann Amandus Schwarz proved a form for integrals in 1888 [@steele2004, Chapter 1]. An expectation is a sum or an integral, and the proof above is the same proof.
 
 ::: proposition prop:correlation-bounds (Bounds for the correlation)
 Let $X$ and $Y$ have finite second moments and positive variances. Then $-1 \le \rho(X, Y) \le 1$. Moreover $\rho(X, Y) = 1$ exactly when $Y = aX + b$ with the probability 1 for some $a > 0$ and $b$, and $\rho(X, Y) = -1$ exactly when this holds with some $a < 0$.

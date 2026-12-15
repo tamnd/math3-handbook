@@ -8,4 +8,4 @@ number: 4
 year: 1973
 pages: 477-492
 doi: 10.1007/BF00709116
-note: Asks which model of a random chord is right in Bertrand's problem when straws are thrown on a circle. Invariance under rotations, changes of scale and shifts selects the model with the uniform distance from the centre, and an experiment agrees.
+note: Invariance selects one model of a random chord in Bertrand's problem, and an experiment with straws agrees.

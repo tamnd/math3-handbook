@@ -5,13 +5,13 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:jd-random-vectors
-1. $F_{X,Y}(3.5, 2) = \mathbb{P}(X \le 3) \, \mathbb{P}(Y \le 2) = \frac{3 \cdot 2}{36} = \frac16$. The rectangle formula gives $\mathbb{P}(2 < X \le 4, \ 1 < Y \le 3) = \frac{4 \cdot 3 - 2 \cdot 3 - 4 \cdot 1 + 2 \cdot 1}{36} = \frac{4}{36} = \frac19$: two values of $X$ and two values of $Y$.
+1. $F_{X,Y}(3.5, 2) = \mathbb{P}(X \le 3) \, \mathbb{P}(Y \le 2) = \frac{3 \cdot 2}{36} = \frac16$. The rectangle formula gives $\mathbb{P}(2 < X \le 4, \ 1 < Y \le 3) = \frac{4 \cdot 3 - 2 \cdot 3 - 4 \cdot 1 + 2 \cdot 1}{36} = \frac{4}{36} = \frac19$.
 2. $\{X \le x, X \le y\} = \{X \le \min(x, y)\}$, so $F_{X,Y}(x, y) = F_X(\min(x, y))$.
-3. Let $y \to \infty$: $F_X(x) = 1 - e^{-x}$, and in the same way $F_Y(y) = 1 - e^{-2y}$, for $x, y \ge 0$. Then $\mathbb{P}(X \le 1, Y > 1) = F_X(1) - F(1, 1) = (1 - e^{-1}) e^{-2} \approx 0.086$.
+3. $F_X(x) = 1 - e^{-x}$ and $F_Y(y) = 1 - e^{-2y}$ for $x, y \ge 0$. Then $\mathbb{P}(X \le 1, Y > 1) = F_X(1) - F(1, 1) = (1 - e^{-1}) e^{-2} \approx 0.086$.
 :::
 
 ::: answer chk:jd-joint-densities
-1. $\mathbb{P}(X = Y) = p(0, 0) + p(1, 1) + p(2, 2) = \frac18 + \frac28 + \frac18 = \frac12$, and $\mathbb{P}(Y - X = 1) = p(0, 1) + p(1, 2) + p(2, 3) = \frac12$. The third toss is a head with the probability $\frac12$.
+1. $\mathbb{P}(X = Y) = p(0, 0) + p(1, 1) + p(2, 2) = \frac18 + \frac28 + \frac18 = \frac12$, and $\mathbb{P}(Y - X = 1) = p(0, 1) + p(1, 2) + p(2, 3) = \frac12$.
 2. $\int_0^1 \int_0^2 xy \, dy \, dx = \frac12 \cdot 2 = 1$, so $c = 1$. Then $f_X(x) = \int_0^2 xy \, dy = 2x$ on $[0, 1]$ and $f_Y(y) = \int_0^1 xy \, dx = \frac{y}{2}$ on $[0, 2]$.
 3. The density is 2 on the triangle $0 < x < y < 1$. The part with $y > 2x$ is the triangle with the corners $(0, 0)$, $(0, 1)$ and $(\frac12, 1)$, of the area $\frac14$. So $\mathbb{P}(Y > 2X) = 2 \cdot \frac14 = \frac12$.
 4. $\mathbb{P}(\max(X, Y) = k) = \frac{2k - 1}{36}$, so $\mathbb{E}[\max(X, Y)] = \frac{1 + 6 + 15 + 28 + 45 + 66}{36} = \frac{161}{36} \approx 4.47$.
@@ -19,7 +19,7 @@ title: Solutions
 
 ::: answer chk:jd-independence
 1. The cell $(0, 2)$: $p(0, 2) = 0$, but $\mathbb{P}(X = 0) \, \mathbb{P}(Y = 2) = \frac14 \cdot \frac38 > 0$.
-2. Yes. $6 e^{-2x - 3y} = 2e^{-2x} \cdot 3 e^{-3y}$, and both factors are densities, so they are the marginal densities, by @thm:independence-product-density.
+2. Yes: $6 e^{-2x - 3y} = 2e^{-2x} \cdot 3 e^{-3y}$, a product of two densities, the marginals.
 3. No. If $X + Y > 1.8$, then $X > 0.8$ and $Y > 0.8$, so $|X - Y| < 0.2$. So $\mathbb{P}(X + Y > 1.8, \ X - Y > 0.2) = 0$, but both events have a positive probability.
 :::
 
@@ -43,8 +43,8 @@ title: Solutions
 
 ::: answer chk:jd-bivariate-normal
 1. $\operatorname{Var}(X + Y) = 1 + 1 + 2 \cdot 0.6 = 3.2$, and $X + Y \sim \mathcal{N}(0, 3.2)$. So $\mathbb{P}(X + Y > 2) = 1 - \Phi(2 / \sqrt{3.2}) \approx 1 - \Phi(1.12) \approx 0.13$.
-2. $\operatorname{Cov}(X, Y - aX) = \rho - a$, so $a = \rho$. Yes: by part 3 of @prop:jd-bivariate-normal, $(X, Y - \rho X)$ has the law of $(Z_1, \sqrt{1 - \rho^2} Z_2)$, a pair of independent variables.
-3. For $\rho < 0$ they are long along the line $y = -x$. The ratio of the half-axes is $\sqrt{(1 - \rho)/(1 + \rho)} = \sqrt{1.3 / 0.7} \approx 1.36$.
+2. $\operatorname{Cov}(X, Y - aX) = \rho - a$, so $a = \rho$. Yes, by part 3 of @prop:jd-bivariate-normal.
+3. Along $y = -x$. The ratio of the half-axes is $\sqrt{(1 - \rho)/(1 + \rho)} = \sqrt{1.3 / 0.7} \approx 1.36$.
 :::
 
 ## Exercises
@@ -67,17 +67,6 @@ title: Solutions
 3. $f_X(x) = \frac14 \int_{-1}^1 (1 + xy) \, dy = \frac12$ on $[-1, 1]$, and $f_Y = \frac12$ too. The product is $\frac14 \ne f$, so they are dependent.
 :::
 
-::: solution exr:jd-sum-difference
-1. $\operatorname{Var}(X) = \operatorname{Var}(Y) = \frac{35}{12}$, so $\operatorname{Var}(U) = \operatorname{Var}(V) = \frac{35}{6}$; $-Y$ has the same variance as $Y$.
-2. $\operatorname{Cov}(X + Y, X - Y) = \operatorname{Var}(X) - \operatorname{Var}(Y) = 0$.
-3. No. $U = 2$ forces $X = Y = 1$ and $V = 0$, so $\mathbb{P}(U = 2, V = 1) = 0$, but $\mathbb{P}(U = 2) \, \mathbb{P}(V = 1) = \frac{1}{36} \cdot \frac{5}{36} > 0$.
-:::
-
-::: solution exr:jd-correlation-units
-1. $\operatorname{Cov}(aX + b, cY + d) = ac \operatorname{Cov}(X, Y)$ by @prop:jd-covariance-rules, and the standard deviations are $|a| \sigma(X)$ and $|c| \sigma(Y)$. So the correlation is $\frac{ac}{|ac|} \rho(X, Y)$.
-2. No. Here $a = 1.8 > 0$, so the correlation is the same in both tables. The covariance changes by the factor $1.8$.
-:::
-
 ::: solution exr:jd-exponential-sum
 1. $f_{X+Y}(s) = \int_0^s \lambda e^{-\lambda x} \lambda e^{-\lambda (s - x)} \, dx = \lambda^2 e^{-\lambda s} \int_0^s dx = \lambda^2 s e^{-\lambda s}$ for $s > 0$.
 2. The sum $S_n$ of the first $n$ variables is independent of $X_{n+1}$ by @prop:jd-functions-independent. If $S_n$ has the stated density, then $f_{S_{n+1}}(s) = \int_0^s \frac{\lambda^n x^{n-1} e^{-\lambda x}}{(n-1)!} \lambda e^{-\lambda (s - x)} dx = \frac{\lambda^{n+1} e^{-\lambda s}}{(n-1)!} \cdot \frac{s^n}{n}$, which is the formula for $n + 1$.
@@ -85,7 +74,7 @@ title: Solutions
 :::
 
 ::: solution exr:jd-indicator-covariance
-1. Each ordering of the balls is equally likely, so the ball at draw $i$ is each ball with the probability $\frac1N$, and the pair of balls at the draws $i$ and $j$ is each ordered pair with the probability $\frac{1}{N(N-1)}$. Count the red balls and the ordered pairs of red balls.
+1. Each ordering of the balls is equally likely, so the ball at draw $i$ is each ball with the probability $\frac1N$. The pair of balls at the draws $i$ and $j$ is each ordered pair with the probability $\frac{1}{N(N-1)}$. Count the red balls and the ordered pairs of red balls.
 2. $\operatorname{Cov}(I_i, I_j) = \frac{K(K-1)}{N(N-1)} - \frac{K^2}{N^2} = -\frac{p(1 - p)}{N - 1}$. A red ball at draw $i$ leaves fewer red balls for draw $j$.
 3. $\operatorname{Var}\big( \sum_i I_i \big) = np(1-p) - n(n-1) \frac{p(1-p)}{N-1} = np(1 - p) \frac{N - n}{N - 1}$.
 :::
@@ -102,18 +91,6 @@ title: Solutions
 3. Let $X$ count the successes in the first $m$ of $m + n$ independent trials and $Y$ in the last $n$. They are independent by @prop:jd-functions-independent, and $X + Y$ counts all the successes.
 :::
 
-::: solution exr:jd-sample-variance
-1. Write $X_i - \bar X = (X_i - \mu) - (\bar X - \mu)$, square and add. The middle term is $-2 (\bar X - \mu) \sum_i (X_i - \mu) = -2n (\bar X - \mu)^2$.
-2. $\mathbb{E}\big[ \sum_i (X_i - \bar X)^2 \big] = n \sigma^2 - n \cdot \frac{\sigma^2}{n} = (n - 1) \sigma^2$, since $\operatorname{Var}(\bar X) = \sigma^2 / n$.
-3. The mean $\bar X$ is closer to the data than $\mu$, so the squares about $\bar X$ are too small on average. Division by $n$ would give the mean $\frac{n-1}{n} \sigma^2$.
-:::
-
-::: solution exr:jd-portfolio
-1. $\operatorname{Cov}(X, Y) = 2\rho$, so $v(t) = 4t^2 + (1 - t)^2 + 4\rho \, t(1 - t)$.
-2. For $\rho = 0$, $v'(t) = 8t - 2(1 - t) = 0$ at $t = \frac15$, and $v(\frac15) = \frac{4}{25} + \frac{16}{25} = 0.8$. This is less than both variances: two independent risks partly cancel.
-3. For $\rho = 0.5$, $v(t) = 3t^2 + 1$, so the best choice is $t = 0$ with $v = 1$. For $\rho = -1$, $v(t) = (3t - 1)^2$, so $t = \frac13$ gives a return with no variance at all.
-:::
-
 ::: solution exr:jd-lean-covariance
 ```lean
 open MeasureTheory ProbabilityTheory
@@ -124,12 +101,12 @@ example {Ω : Type*} [MeasurableSpace Ω] {μ : Measure Ω} {X Y : Ω → ℝ}
   exact h.covariance_eq_zero hX hY
 ```
 
-`MemLp X 2 μ` says that $X$ is measurable, up to a null set, and that $\mathbb{E}[X^2] < \infty$: the finite second moment of @prop:jd-covariance-rules. The theorem does not ask that $\mu$ is a probability measure. If $X = 0$ almost everywhere, the covariance is 0; otherwise the proof in Mathlib shows that independence forces $\mu$ to have the total mass 1.
+`MemLp X 2 μ` says that $X$ is measurable, up to a null set, and that $\mathbb{E}[X^2] < \infty$: the finite second moment of @prop:jd-covariance-rules.
 :::
 
 ::: solution exr:jd-bertrand-sim
 1. With the seed $(2026, 7)$ the test of the package prints the table of @sec:jd-change-of-variables.
-2. A model function draws a point in the disc by rejection, as in the region `midpoint`, and an angle $\varphi$ uniform in $[0, \pi)$. The distance of the chord from the centre is $|x \sin \varphi - y \cos \varphi|$. With $10^6$ chords and the seed $(2026, 11)$ the frequency of long chords is $0.6081$.
+2. A model function draws a point in the disc by rejection, as in the midpoint model, and an angle $\varphi$ uniform in $[0, \pi)$. The distance of the chord from the centre is $|x \sin \varphi - y \cos \varphi|$. With $10^6$ chords and the seed $(2026, 11)$ the frequency of long chords is $0.6081$.
 3. The chord is long when $R |\sin \Phi| < \frac12$. For $R \le \frac12$ this always holds. For $R = r > \frac12$ it has the probability $\frac{2}{\pi} \arcsin \frac{1}{2r}$. With the density $2r$ of $R$ and an integration by parts,
 $$ \frac14 + \int_{1/2}^1 2r \cdot \frac{2}{\pi} \arcsin \frac{1}{2r} \, dr = \frac13 + \frac{\sqrt3}{2\pi} \approx 0.6090 . $$
 The simulation is within 2 standard deviations, $0.0005$ each, of this value. Each new model gives a new answer.
@@ -145,12 +122,6 @@ The simulation is within 2 standard deviations, $0.0005$ each, of this value. Ea
 1. $\mathbb{E}[XY] = \frac12 \mathbb{E}[\sin 2\Theta] = 0$, but $X^2 + Y^2 = 1$.
 2. If $X = a + bI$ and $Y = c + dJ$ with indicators $I$, $J$, then $\operatorname{Cov}(I, J) = 0$ gives $\mathbb{P}(I = 1, J = 1) = \mathbb{P}(I = 1) \, \mathbb{P}(J = 1)$. The other three cells follow by subtraction.
 3. Take $(X, Y)$ uniform on the four points $(\pm 1, 0)$ and $(0, \pm 1)$.
-:::
-
-::: hint exr:jd-needle
-1. The distance from the centre to the end of the needle, measured across the lines, is $\frac12 \sin \Theta$.
-2. The joint density is $\frac{2}{\pi}$ on $[0, \frac12] \times [0, \pi)$; integrate it over $d \le \frac12 \sin \theta$.
-3. Use $\hat\pi = 2n / C$ with $C$ crossings. The standard deviation of $C / n$ is $\sqrt{p(1 - p)/n} \approx 0.015$ with $p = 2/\pi$, and the estimate of $\pi$ has the standard deviation about $\frac{2}{p^2} \cdot 0.015 \approx 0.075$.
 :::
 
 ::: hint exr:jd-ratio-cauchy

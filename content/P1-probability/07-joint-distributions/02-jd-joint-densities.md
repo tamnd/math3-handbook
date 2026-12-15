@@ -26,7 +26,7 @@ The joint pmf of $X$, the number of heads in the first two of three tosses, and 
 Let $(X, Y)$ be a random vector. The distribution of $X$ and the distribution of $Y$ are the **marginal distributions** of $(X, Y)$, or the marginals. In the same way, the marginals of $(X_1, \ldots, X_n)$ are the distributions of the coordinates $X_i$.
 :::
 
-The name comes from tables like the one of the figure, where the laws of $X$ and $Y$ stand in the margins. For a discrete pair, the marginals are sums over the rows and the columns.
+The name comes from tables like the one of the figure, where the laws of $X$ and $Y$ stand in the margins.
 
 ::: proposition prop:jd-marginal-pmf (Marginal pmfs)
 Let $(X, Y)$ be discrete with the values in $S_1 \times S_2$. Then
@@ -43,7 +43,7 @@ In the coin example, $p_X = (\frac14, \frac12, \frac14)$ on $\{0, 1, 2\}$ and $p
 
 For a point in a region of the plane, such as the dart of @sec:jd-random-vectors, a table does not work: each single point has the probability 0. As for one variable, we use a density, now a function of two variables, and we compute probabilities as volumes under its graph.
 
-We need double integrals, from N2, Chapter 10. A function $f$ on the plane is piecewise continuous if it is continuous except on finitely many lines and graphs of continuous functions. For such an $f \ge 0$ and a region $B$ bounded by finitely many such curves, the double integral $\iint_B f(x, y) \, dx \, dy$ is the volume under the graph of $f$ over $B$. It can be computed as an iterated integral in either order, also when $B$ is unbounded, with the value $\infty$ allowed. N2 proves this for bounded regions, and the unbounded case follows by letting the region grow. We use this fact without further comment, and only for functions $f \ge 0$ or for integrals that converge absolutely.
+We need double integrals, from N2, Chapter 10. A function $f$ on the plane is piecewise continuous if it is continuous except on finitely many lines and graphs of continuous functions. For such an $f \ge 0$ and a region $B$ bounded by such curves, the double integral $\iint_B f(x, y) \, dx \, dy$ is the volume under the graph of $f$ over $B$. It is an iterated integral in either order, also for unbounded $B$, with the value $\infty$ allowed. We use this only for $f \ge 0$ or for integrals that converge absolutely.
 
 ::: definition def:joint-density (Joint density)
 A **joint density** of a random vector $(X, Y)$ is a piecewise continuous function $f : \mathbb{R}^2 \to [0, \infty)$ such that
@@ -53,13 +53,11 @@ for all $a < b$ and $c < d$. We write $f_{X,Y}$ for a joint density of $(X, Y)$.
 
 From the rectangles we get the other regions. Let $B$ be a region bounded by finitely many lines and graphs. Then
 $$ \mathbb{P}\big((X, Y) \in B\big) = \iint_B f_{X,Y}(x, y) \, dx \, dy . $$
-For a half-plane or a quadrant this follows from the definition and the continuity of probability. In general both sides are probabilities on the Borel sets that agree on rectangles, and N6 proves that they agree everywhere. In particular $F_{X,Y}(x, y) = \int_{-\infty}^x \int_{-\infty}^y f$, the total volume under $f$ is 1, and at a point where $f$ is continuous, $\partial^2 F_{X,Y} / \partial x \, \partial y = f$. @fig:jd-joint-density-surface shows a joint density as a surface.
+Both sides are probabilities that agree on rectangles, and N6 proves that they agree on all Borel sets. In particular $F_{X,Y}(x, y) = \int_{-\infty}^x \int_{-\infty}^y f$, the total volume under $f$ is 1, and at a point where $f$ is continuous, $\partial^2 F_{X,Y} / \partial x \, \partial y = f$. @fig:jd-joint-density-surface shows a joint density as a surface.
 
 ::: figure fig:jd-joint-density-surface {fig=p1-joint-density-surface width=0.85}
-The joint density $f(x, y) = \frac{1}{2\pi} e^{-(x^2 + y^2)/2}$ of the two coordinates of a dart, over the square $[-3, 3]^2$. The volume over the dark square $(0, 1] \times (0, 1]$ is the probability that the dart lands there, about $0.117$.
+The joint density $f(x, y) = \frac{1}{2\pi} e^{-(x^2 + y^2)/2}$ of the two coordinates of a dart, over the square $[-3, 3]^2$. The volume over the dark square $(0, 1]^2$ is the probability that the dart lands there, $\big(\int_0^1 \varphi\big)^2 \approx 0.3413^2 \approx 0.117$, with the standard normal density $\varphi$ of Chapter 6.
 :::
-
-The density of the figure is the product $\varphi(x) \varphi(y)$ of two standard normal densities $\varphi(t) = e^{-t^2/2} / \sqrt{2\pi}$ of Chapter 6. The volume over the square $(0, 1]^2$ is $\big(\int_0^1 \varphi\big)^2 \approx 0.3413^2 \approx 0.1165$.
 
 ::: proposition prop:jd-marginal-density (Marginal densities)
 Let $(X, Y)$ have the joint density $f$. Then $X$ and $Y$ have densities, and
@@ -73,7 +71,7 @@ $$ F_X(x) = \iint_B f = \int_{-\infty}^{x} \Big( \int_{-\infty}^{\infty} f(u, y)
 This is the definition of a density (@def:density). The proof for $Y$ is the same with the integral in $x$ inside.
 :::
 
-The density version is the sum over a row, with the sum replaced by an integral. The marginal density "projects" the joint density onto an axis: it collects the volume along each line $x = $ const.
+The marginal density collects the volume along each vertical line.
 
 ::: example ex:jd-x-plus-y (A density on the square)
 Let $(X, Y)$ have the joint density $f(x, y) = x + y$ on the unit square $[0, 1]^2$, and 0 outside. The total volume is $\int_0^1 \int_0^1 (x + y) \, dy \, dx = \int_0^1 (x + \frac12) \, dx = 1$, so $f$ is a density. The inner integral is the marginal: $f_X(x) = x + \frac12$ on $[0, 1]$, and by symmetry $f_Y(y) = y + \frac12$. The probability that $X + Y \le 1$ is the volume over the triangle under the line $x + y = 1$:

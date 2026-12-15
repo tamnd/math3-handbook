@@ -9,4 +9,4 @@ year: 1958
 pages: 610-611
 doi: 10.1214/aoms/1177706645
 open: true
-note: Makes two independent standard normal values from two independent uniform values, with the polar coordinates of a pair of independent normal variables.
+note: Makes two independent standard normal values from two independent uniform values.

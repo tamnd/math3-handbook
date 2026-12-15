@@ -1237,6 +1237,34 @@ symbols:
     meaning: the Cauchy distribution with the centre x_0 and the scale gamma
     concept: cauchy-distribution
     volume: P1
+  # P1 Probability, Chapter 7
+  - latex: 'F_{X,Y}(.)'
+    meaning: the joint distribution function of the pair (X, Y)
+    concept: joint-distribution-function
+    volume: P1
+  - latex: '\mu_{X,Y}'
+    meaning: the joint distribution of the pair (X, Y)
+    concept: random-vector
+    volume: P1
+  - latex: 'p_{X,Y}(.)'
+    meaning: the joint probability mass function of a discrete pair
+    concept: joint-probability-mass-function
+    volume: P1
+  - latex: 'f_{X,Y}(.)'
+    meaning: the joint density of a pair
+    concept: joint-density
+    volume: P1
+  - latex: '. * .'
+    meaning: the convolution of two pmfs or of two densities
+    concept: convolution
+    volume: P1
+  - latex: '\operatorname{Cov}(.)'
+    meaning: the covariance of X and Y
+    concept: covariance
+    volume: P1
+  - latex: '\rho(.)'
+    meaning: the correlation coefficient of X and Y
+    concept: correlation
   # P1 Probability, Chapter 10
   - latex: '\xrightarrow{\mathbb{P}}'
     meaning: the sequence converges in probability
