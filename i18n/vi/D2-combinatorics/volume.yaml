@@ -1,0 +1,25 @@
+code: D2
+title: Tổ hợp
+slug: combinatorics
+level: undergraduate
+year: 2
+budget: 400
+prerequisites: [D1, A1]
+lean_lib: D2
+chapters:
+  - 01-involutions
+  - 02-lgv
+  - 03-permutation-statistics
+  - 04-q-analogues
+  - 05-partition-identities
+  - 06-transfer-matrix
+  - 07-symbolic-method
+  - 08-labelled-structures
+  - 09-mobius-inversion
+  - 10-polya
+  - 11-coefficient-asymptotics
+  - 12-lagrange-inversion
+source: content/D2-combinatorics/volume.yaml
+source_hash: "073eef88"
+translator: agent
+reviewed_by: ""
