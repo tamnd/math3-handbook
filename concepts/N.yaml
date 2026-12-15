@@ -2983,3 +2983,53 @@
   home: N3/10-arzela-ascoli/05-asc-compact-operators
   prerequisites: [bounded-operator, relatively-compact]
   mathlib: IsCompactOperator
+- id: frechet-derivative
+  term:
+    en: Fréchet derivative
+    vi: đạo hàm Fréchet
+  forms:
+    en: [Fréchet derivatives, Fréchet differentiable, differentiable map of normed spaces]
+    vi: [khả vi Fréchet]
+  home: N3/11-banach-derivatives/01-bder-frechet
+  prerequisites: [bounded-operator, normed-space, little-o-at-point, linear-approximation]
+  mathlib: HasFDerivAt
+- id: gateaux-derivative
+  term:
+    en: Gâteaux derivative
+    vi: đạo hàm Gâteaux
+  forms:
+    en: [Gâteaux derivatives, Gâteaux differentiable]
+    vi: [khả vi Gâteaux]
+  home: N3/11-banach-derivatives/03-bder-gateaux
+  prerequisites: [frechet-derivative, derivative]
+  mathlib: HasLineDerivAt
+- id: strict-derivative
+  term:
+    en: strict derivative
+    vi: đạo hàm chặt
+  forms:
+    en: [strictly differentiable, strict differentiability, strict derivatives]
+    vi: [khả vi chặt]
+  home: N3/11-banach-derivatives/05-bder-c1
+  prerequisites: [frechet-derivative]
+  mathlib: HasStrictFDerivAt
+- id: c1-map
+  term:
+    en: $C^1$ map
+    vi: ánh xạ lớp $C^1$
+  forms:
+    en: [$C^1$ maps, continuously differentiable map of normed spaces]
+    vi: [các ánh xạ lớp $C^1$]
+  home: N3/11-banach-derivatives/05-bder-c1
+  prerequisites: [frechet-derivative, operator-norm]
+  mathlib: ContDiff
+- id: local-inverse
+  term:
+    en: local inverse
+    vi: nghịch đảo địa phương
+  forms:
+    en: [local inverses]
+    vi: [các nghịch đảo địa phương]
+  home: N3/11-banach-derivatives/06-bder-inverse
+  prerequisites: [c1-map, homeomorphism, banach-space]
+  mathlib: HasStrictFDerivAt.localInverse

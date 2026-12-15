@@ -1,0 +1,12 @@
+key: gateaux1919
+type: article
+authors: [René Gâteaux]
+title: "Fonctions d'une infinité de variables indépendantes"
+journal: Bulletin de la Société Mathématique de France
+volume: 47
+year: 1919
+pages: 70-96
+doi: 10.24033/bsmf.995
+url: http://www.numdam.org/item/BSMF_1919__47__70_1/
+open: true
+note: In French. Written in March 1914 and found among the papers of the author after his death in the war; Paul Lévy prepared it for print. Section 25 defines the variation of a function F as the derivative of F(x + λh) with respect to λ at λ = 0.

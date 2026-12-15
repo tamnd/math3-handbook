@@ -1,0 +1,12 @@
+key: hildebrandtgraves1927
+type: article
+authors: [T. H. Hildebrandt, Lawrence M. Graves]
+title: Implicit functions and their differentials in general analysis
+journal: Transactions of the American Mathematical Society
+volume: 29
+number: 1
+year: 1927
+pages: 127-153
+doi: 10.1090/S0002-9947-1927-1501380-6
+open: true
+note: Proves the implicit function theorem for maps between complete normed spaces by successive approximations, with the Fréchet differential.

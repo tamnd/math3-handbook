@@ -1,0 +1,12 @@
+key: graves1950
+type: article
+authors: [Lawrence M. Graves]
+title: Some mapping theorems
+journal: Duke Mathematical Journal
+volume: 17
+number: 2
+year: 1950
+pages: 111-114
+doi: 10.1215/S0012-7094-50-01713-3
+open: false
+note: Shows that a map whose derivative is onto near a point maps each neighbourhood of the point onto a neighbourhood of its image, with no inverse of the derivative. With a theorem of Lyusternik of 1934 this is now called the Lyusternik-Graves theorem.
