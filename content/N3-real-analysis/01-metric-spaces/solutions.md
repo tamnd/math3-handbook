@@ -118,7 +118,7 @@ The values are reached by $(\pm 1, 0)$ for $D$, by $\pm(1/\sqrt2, 1/\sqrt2)$ and
 ::: solution exr:ms-railway
 1. On one line through $P$, $d(x, y) = \lVert x - y \rVert \le \lVert x \rVert + \lVert y \rVert$. Otherwise $d(x, y) = \lVert x \rVert + \lVert y \rVert \ge \lVert x - y \rVert$.
 2. Part 1 gives positivity, and symmetry is clear. If $P$, $x$ and $z$ lie on one line, $d(x, z) = \lVert x - z \rVert \le \lVert x - y \rVert + \lVert y - z \rVert \le d(x, y) + d(y, z)$. If not, $d(x, z) = \lVert x \rVert + \lVert z \rVert$. For $y = P$ the right side is the same. For $y \ne P$, $y$ is off one of the two lines, say the line through $x$. Then $d(x, y) = \lVert x \rVert + \lVert y \rVert$ and $d(y, z) \ge \lVert z \rVert - \lVert y \rVert$.
-3. A point off the line through $P$ and $x$ lies in $B(x, r)$ exactly when $\lVert y \rVert < r - \lVert x \rVert$. For $r \le \lVert x \rVert$ the ball is the open segment of the line with centre $x$ and length $2r$; for $r > \lVert x \rVert$ it is this segment and the open disc of radius $r - \lVert x \rVert$ about $P$. The ball $B(P, r)$ is the Euclidean disc.
+3. A point $y$ off the line through $P$ and $x$ lies in $B(x, r)$ exactly when $\lVert y \rVert < r - \lVert x \rVert$. For $r \le \lVert x \rVert$ the ball is the open segment of the line with centre $x$ and length $2r$; for $r > \lVert x \rVert$ it is this segment and the open disc of radius $r - \lVert x \rVert$ about $P$. The ball $B(P, r)$ is the Euclidean disc.
 :::
 
 ::: solution exr:ms-chord-arc
