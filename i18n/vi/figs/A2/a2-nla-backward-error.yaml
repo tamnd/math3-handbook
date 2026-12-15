@@ -1,0 +1,6 @@
+# The labels of figs/A2/a2-nla-backward-error.py in Vietnamese.
+'inputs': 'dữ liệu vào'
+'outputs': 'kết quả ra'
+'$\text{algorithm}$': '$\text{thuật toán}$'
+'backward error': 'sai số ngược'
+'forward error': 'sai số tiến'

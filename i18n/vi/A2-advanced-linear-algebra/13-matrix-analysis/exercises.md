@@ -121,7 +121,7 @@ Cho $A \ge 0$ bất khả quy với nghiệm Perron $r$, và cho $\lambda = r e^
 :::
 
 ::: exercise exr:man-huang {level=4 source=huang2019}
-Năm 2019 H. Huang đã chứng minh giả thuyết độ nhạy của khoa học máy tính bằng tính đan xen. Cho $A_1 = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$ và $A_n = \begin{bmatrix} A_{n-1} & I \\ I & -A_{n-1} \end{bmatrix}$.
+Năm 2019 H. Huang đã chứng minh giả thuyết độ nhạy của khoa học máy tính bằng tính xen kẽ. Cho $A_1 = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$ và $A_n = \begin{bmatrix} A_{n-1} & I \\ I & -A_{n-1} \end{bmatrix}$.
 
 1. Chứng minh rằng $A_n^2 = nI$, và rằng $A_n$ có các trị riêng $\sqrt{n}$ và $-\sqrt{n}$, mỗi trị riêng $2^{n-1}$ lần.
 2. Chứng minh rằng các phần tử khác không của $A_n$, là $\pm 1$, nằm trên các cạnh của đồ thị lập phương trên $\{0, 1\}^n$.
