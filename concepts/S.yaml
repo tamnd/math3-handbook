@@ -1137,7 +1137,6 @@
     ja: ひっさんのかけざん
   home: S4/05-long-multiplication/03-lmul-columns
   prerequisites: [partial-product, carry, place-value]
-
 # Chapter 6
 - id: dividend
   term:
@@ -1186,6 +1185,92 @@
     ja: ひっさんのわりざん
   home: S4/06-long-division/02-ldiv-written
   prerequisites: [quotient, divisor, dividend, place-value, subtraction]
+
+# Chapter 10
+- id: millimetre
+  term:
+    en: millimetre
+    vi: mi-li-mét
+    zh-CN: 毫米
+    ja: ミリメートル
+  reading:
+    ja: みりめーとる
+  forms:
+    en: [millimetres]
+  home: S4/10-kilograms-litres-kilometres/01-kgl-mm-km
+  prerequisites: [centimetre]
+- id: kilometre
+  term:
+    en: kilometre
+    vi: ki-lô-mét
+    zh-CN: 千米
+    ja: キロメートル
+  reading:
+    ja: きろめーとる
+  forms:
+    en: [kilometres]
+  home: S4/10-kilograms-litres-kilometres/01-kgl-mm-km
+  prerequisites: [metre]
+- id: mass
+  term:
+    en: mass
+    vi: khối lượng
+    zh-CN: 质量
+    ja: 重さ
+  reading:
+    ja: おもさ
+  forms:
+    en: [masses]
+  home: S4/10-kilograms-litres-kilometres/02-kgl-grams
+  prerequisites: [measure]
+- id: gram
+  term:
+    en: gram
+    vi: gam
+    zh-CN: 克
+    ja: グラム
+  reading:
+    ja: ぐらむ
+  forms:
+    en: [grams]
+  home: S4/10-kilograms-litres-kilometres/02-kgl-grams
+  prerequisites: [mass, unit]
+- id: kilogram
+  term:
+    en: kilogram
+    vi: ki-lô-gam
+    zh-CN: 千克
+    ja: キログラム
+  reading:
+    ja: きろぐらむ
+  forms:
+    en: [kilograms]
+  home: S4/10-kilograms-litres-kilometres/02-kgl-grams
+  prerequisites: [gram]
+- id: litre
+  term:
+    en: litre
+    vi: lít
+    zh-CN: 升
+    ja: リットル
+  reading:
+    ja: りっとる
+  forms:
+    en: [litres]
+  home: S4/10-kilograms-litres-kilometres/03-kgl-litres
+  prerequisites: [measure, unit]
+- id: millilitre
+  term:
+    en: millilitre
+    vi: mi-li-lít
+    zh-CN: 毫升
+    ja: ミリリットル
+  reading:
+    ja: みりりっとる
+  forms:
+    en: [millilitres]
+  home: S4/10-kilograms-litres-kilometres/03-kgl-litres
+  prerequisites: [litre]
 
 # S5 Fractions
 - id: equal-parts
