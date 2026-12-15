@@ -37,7 +37,7 @@ Ben reads the point at 10 o'clock. It is two lines above 38, so he says 38.2 °C
 :::
 
 ::: pitfall pit:lgraph-break (Look for the zigzag)
-On Kim's graph the point at 12 o'clock looks more than five times as high as the point at 8 o'clock. But her temperature rose from 37.2 to 38.8 °C, which is only 1.6 degrees more. The height of a point above the axis is not its value when the scale has a break. Always read the value on the scale.
+On Kim's graph the point at 12 o'clock looks more than twice as high as the point at 8 o'clock. But her temperature rose from 37.2 to 38.8 °C, which is only 1.6 degrees more. The height of a point above the axis is not its value when the scale has a break. Always read the value on the scale.
 :::
 
 ::: check chk:lgraph-scale

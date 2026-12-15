@@ -1,0 +1,9 @@
+title: "Biểu đồ đoạn thẳng"
+budget: 15
+concepts: [line-graph]
+figures: [s6-lgraph-opening, s6-lgraph-parts, s6-lgraph-draw-steps, s6-lgraph-bad-scale, s6-lgraph-decimal-scale, s6-lgraph-steep, s6-lgraph-between, s6-lgraph-game, s6-lgraph-practice-puppy, s6-lgraph-practice-two]
+sources: [playfair2005, vandewalle2019]
+source: content/S6-decimals-and-percent/11-line-graphs/chapter.yaml
+source_hash: "a5ba10c7"
+translator: agent
+reviewed_by: ""
