@@ -4,6 +4,6 @@ concepts: [proper-fraction, improper-fraction, mixed-number]
 figures: [s5-mixed-opening, s5-mixed-proper-improper, s5-mixed-division, s5-mixed-to-improper, s5-mixed-numberline, s5-mixed-add, s5-mixed-add-carry, s5-mixed-regroup, s5-mixed-count-up, s5-mixed-game, s5-mixed-practice]
 sources: [wu2011, ma1999, vandewalle2019, cajori1928, sigler2002]
 source: content/S5-fractions/07-mixed-numbers/chapter.yaml
-source_hash: "00000000"
+source_hash: "f2cc2ad8"
 translator: agent
 reviewed_by: ""
