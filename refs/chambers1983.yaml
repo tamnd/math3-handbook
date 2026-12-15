@@ -1,0 +1,10 @@
+key: chambers1983
+type: book
+authors: [John M. Chambers, William S. Cleveland, Beat Kleiner, Paul A. Tukey]
+title: Graphical Methods for Data Analysis
+publisher: Wadsworth
+address: Belmont, California
+year: 1983
+isbn: 0-534-98052-X
+open: false
+note: A book on graphs for data. It is the source of the data set airquality of R, with daily readings of ozone in New York from May to September 1973, obtained from the New York State Department of Conservation. The chapter uses the 116 days with an ozone reading.

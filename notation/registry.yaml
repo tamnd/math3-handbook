@@ -548,6 +548,10 @@ symbols:
   # S22 Chapter 1
 
   # S22 Chapter 2
+  - latex: '\bar{x}'
+    meaning: the mean of a list x_1, ..., x_n
+    concept: list-mean
+    volume: S22
 
   # S22 Chapter 3
 

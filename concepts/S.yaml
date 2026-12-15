@@ -4988,6 +4988,60 @@
   prerequisites: [randomized-controlled-experiment]
 
 # S22 Chapter 2
+- id: data-distribution
+  term:
+    en: distribution
+    vi: phân phối
+  forms:
+    en: [distributions]
+  home: S22/02-distributions/01-dst-variables
+  prerequisites: [relative-frequency, numerical-data]
+- id: density-scale
+  term:
+    en: density scale
+    vi: thang mật độ
+  home: S22/02-distributions/02-dst-density
+  prerequisites: [histogram, relative-frequency]
+- id: unimodal-distribution
+  term:
+    en: unimodal
+    vi: một đỉnh
+  home: S22/02-distributions/03-dst-shape
+  prerequisites: [data-distribution]
+- id: bimodal-distribution
+  term:
+    en: bimodal
+    vi: hai đỉnh
+  home: S22/02-distributions/03-dst-shape
+  prerequisites: [data-distribution]
+- id: list-mean
+  term:
+    en: mean of a list
+    vi: trung bình cộng của dãy số liệu
+  home: S22/02-distributions/04-dst-mean
+  prerequisites: [mean, sigma-notation]
+- id: deviation-from-mean
+  term:
+    en: deviation
+    vi: độ lệch
+  forms:
+    en: [deviations]
+  home: S22/02-distributions/04-dst-mean
+  prerequisites: [list-mean]
+- id: weighted-mean
+  term:
+    en: weighted mean
+    vi: trung bình có trọng số
+  forms:
+    en: [weighted means]
+  home: S22/02-distributions/04-dst-mean
+  prerequisites: [list-mean]
+- id: resistant-statistic
+  term:
+    en: resistant
+    vi: bền vững
+  home: S22/02-distributions/05-dst-centre
+  prerequisites: [list-mean, data-median]
 
 # S22 Chapter 3
 

@@ -1,0 +1,13 @@
+key: vonhippel2005
+type: article
+authors: [Paul T. von Hippel]
+title: "Mean, Median, and Skew: Correcting a Textbook Rule"
+journal: Journal of Statistics Education
+volume: 13
+number: 2
+year: 2005
+doi: 10.1080/10691898.2005.11910556
+url: https://jse.amstat.org/v13n2/vonhippel.html
+accessed: 2026-12-16
+open: true
+note: Shows that the rule "skewed to the right, so the mean exceeds the median" fails often, especially for discrete distributions such as counts, where many values can equal the median.
