@@ -44,7 +44,7 @@ Theo @prop:finv-check, $g \circ f$ là đơn ánh và hàm số ngược của n
 :::
 
 ::: example ex:finv-linear-rows (Một hàm số bậc nhất là một dãy cỗ máy)
-Hàm số $f(x) = 3x - 5$ là dãy “nhân với 3, rồi trừ đi 5”. Theo @thm:finv-composite, hàm số ngược là dãy “cộng thêm 5, rồi chia cho 3”. Vậy $f^{-1}(x) = \frac{x + 5}{3}$. Tổng quát, $ax + b$ với $a \ne 0$ là dãy $m_a$ rồi $s_b$, theo kí hiệu của Chương 5, và hàm số ngược của nó là dãy $s_{-b}$ rồi $m_{1/a}$:
+Hàm số $f(x) = 3x - 5$ là dãy “nhân với 3, rồi trừ đi 5”. Theo @thm:finv-composite, hàm số ngược là dãy “cộng thêm 5, rồi chia cho 3”. Vậy $f^{-1}(x) = \frac{x + 5}{3}$. Tổng quát, $ax + b$ với $a \ne 0$ là dãy $m_a$ rồi $s_b$, theo ký hiệu của Chương 5, và hàm số ngược của nó là dãy $s_{-b}$ rồi $m_{1/a}$:
 $$ (s_b \circ m_a)^{-1} = m_{1/a} \circ s_{-b}, \qquad \text{tức là,} \qquad (ax + b) \text{ có hàm số ngược } \frac{x - b}{a}. $$
 :::
 

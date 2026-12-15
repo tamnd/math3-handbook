@@ -20,7 +20,7 @@ Phép chia đa thức $p(x) = x^3 - 2x^2 - 5x + 6$ theo cột. (a) Cho $x - 3$: 
 Trong chương này ta học phương pháp này, phép chia đa thức theo cột, và ta chứng minh rằng nó luôn cho một thương và một dư duy nhất. Với số chia $x - a$, một cách viết gọn chỉ cần các hệ số. Sau đó ta viết một phân thức của các đa thức thành một đa thức cộng với một phân thức thực sự. Cuối cùng ta tìm ước chung lớn nhất của hai đa thức và các nghiệm chung của chúng.
 
 ::: note {for=teachers}
-Chương này chuyển phép chia có dư từ các số tự nhiên sang các đa thức một biến. Kết quả chính là định lí về phép chia (@thm:pdiv-division): thương và dư tồn tại và duy nhất. Sự tồn tại đến từ phép chia theo cột của Mục 1, và sự duy nhất đến từ các sự kiện về bậc của S15, Chương 3. Mục 3 nối phép chia theo sơ đồ Horner với cách tính lồng nhau của Horner và chuẩn bị cho Chương 8. Mục 4 chuẩn bị cho các tiệm cận xiên của Chương 11. Các lỗi thường gặp nằm ở @pit:pdiv-zero-terms và @pit:pdiv-synthetic-sign.
+Chương này chuyển phép chia có dư từ các số tự nhiên sang các đa thức một biến. Kết quả chính là định lý về phép chia (@thm:pdiv-division): thương và dư tồn tại và duy nhất. Sự tồn tại đến từ phép chia theo cột của Mục 1, và sự duy nhất đến từ các sự kiện về bậc của S15, Chương 3. Mục 3 nối phép chia theo sơ đồ Horner với cách tính lồng nhau của Horner và chuẩn bị cho Chương 8. Mục 4 chuẩn bị cho các tiệm cận xiên của Chương 11. Các lỗi thường gặp nằm ở @pit:pdiv-zero-terms và @pit:pdiv-synthetic-sign.
 :::
 
 ## Mục tiêu
@@ -28,7 +28,7 @@ Chương này chuyển phép chia có dư từ các số tự nhiên sang các �
 Sau chương này bạn có thể:
 
 1. chia một đa thức cho một đa thức khác theo cột, và kiểm tra kết quả bằng phép nhân;
-2. phát biểu định lí về phép chia, và chứng minh rằng thương và dư là duy nhất;
+2. phát biểu định lý về phép chia, và chứng minh rằng thương và dư là duy nhất;
 3. chia cho $x - a$ bằng sơ đồ Horner, và giải thích vì sao nó cho cùng các số như phép chia theo cột;
 4. viết một phân thức của các đa thức thành một đa thức cộng với một phân thức thực sự, và dùng dạng này cho các giá trị lớn của $x$;
 5. tìm ước chung lớn nhất của hai đa thức bằng thuật toán Euclid, và dùng nó để tìm các nghiệm chung của chúng.

@@ -133,6 +133,6 @@ Năm 1629, Albert Girard viết về phương trình $x^4 = 4x^3 + 7x^2 - 34x + 
 ## Cùng trao đổi
 
 1. Bạn của bạn nói: “Để tìm dư, mình thay nghiệm của số chia vào đa thức.” Khi nào điều này đúng, và khi nào nó chưa đủ?
-2. Định lí Bézout và định lí về nghiệm và nhân tử: định lí nào là trường hợp riêng của định lí kia? Hãy giải thích bằng lời của bạn.
+2. Định lý Bézout và định lý về nghiệm và nhân tử: định lý nào là trường hợp riêng của định lý kia? Hãy giải thích bằng lời của bạn.
 3. Một cỗ máy cho bạn các giá trị của một đa thức bí mật có bậc nhiều nhất là 5. Bạn cần bao nhiêu giá trị để biết đa thức đó? Vì sao ít giá trị hơn thì không đủ?
 4. Dự án: Đánh dấu $n$ điểm trên một đường tròn và nối mỗi cặp điểm bằng một đoạn thẳng, sao cho không có ba đoạn thẳng nào gặp nhau tại một điểm bên trong. Đếm số phần của hình tròn với $n = 1, 2, 3, 4, 5$, rồi với $n = 6$. So sánh với @pit:rft-next-term.

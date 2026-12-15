@@ -4522,13 +4522,13 @@
 - id: remainder-theorem
   term:
     en: remainder theorem
-    vi: định lí Bézout
+    vi: định lý Bézout
   home: S17/08-remainder-factor/01-rft-remainder
   prerequisites: [polynomial-remainder]
 - id: factor-theorem
   term:
     en: factor theorem
-    vi: định lí về nghiệm và nhân tử
+    vi: định lý về nghiệm và nhân tử
   home: S17/08-remainder-factor/02-rft-factor
   prerequisites: [remainder-theorem]
   mathlib: Polynomial.mul_divByMonic_eq_iff_isRoot
@@ -4558,7 +4558,7 @@
 - id: rational-root-theorem
   term:
     en: rational root theorem
-    vi: định lí về nghiệm hữu tỉ
+    vi: định lý về nghiệm hữu tỉ
   home: S17/09-rational-roots/02-rrt-theorem
   prerequisites: [root-of-polynomial]
   mathlib: num_dvd_of_is_root

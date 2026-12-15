@@ -64,7 +64,7 @@ Hàm số $\mathrm{id}(x) = x$ với tập xác định $\mathbb{R}$ là hàm s�
 
 ## Hàm hợp và tính đối xứng
 
-Trong @exr:eo-compose của Chương 3, bạn chứng minh rằng $f \circ g$ là hàm số chẵn khi hàm số bên trong $g$ chẵn, dù hàm số bên ngoài $f$ là gì. Lí do rất ngắn: $(f \circ g)(-x) = f(g(-x)) = f(g(x))$. Bạn cũng chứng minh rằng hàm hợp của hai hàm số lẻ là hàm số lẻ. Chẳng hạn, $\sqrt{x^2 + 1}$ là hàm số chẵn, vì hàm số bên trong của nó $x^2 + 1$ là hàm số chẵn. Hàm số $(x^3 - x)^3$ là hàm số lẻ, vì nó là hàm hợp của các hàm số lẻ $u^3$ và $x^3 - x$.
+Trong @exr:eo-compose của Chương 3, bạn chứng minh rằng $f \circ g$ là hàm số chẵn khi hàm số bên trong $g$ chẵn, dù hàm số bên ngoài $f$ là gì. Lý do rất ngắn: $(f \circ g)(-x) = f(g(-x)) = f(g(x))$. Bạn cũng chứng minh rằng hàm hợp của hai hàm số lẻ là hàm số lẻ. Chẳng hạn, $\sqrt{x^2 + 1}$ là hàm số chẵn, vì hàm số bên trong của nó $x^2 + 1$ là hàm số chẵn. Hàm số $(x^3 - x)^3$ là hàm số lẻ, vì nó là hàm hợp của các hàm số lẻ $u^3$ và $x^3 - x$.
 
 ::: pitfall pit:fcomp-order (Đọc từ phải sang trái)
 Trong $g \circ f$, hàm số ở bên phải tác động trước. Một lỗi thường gặp là đọc $g \circ f$ từ trái sang phải, thành “trước hết $g$, rồi $f$”. Để tránh lỗi này, hãy viết ra giá trị: $(g \circ f)(x) = g(f(x))$. Dấu ngoặc trong cùng tác động trước.

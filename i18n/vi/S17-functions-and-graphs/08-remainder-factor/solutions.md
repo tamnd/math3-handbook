@@ -51,7 +51,7 @@ reviewed_by: ""
 ::: solution exr:rft-factor-check
 (a) $p(1) = 1 - 3 + 2 = 0$, $p(-1) = -1 + 3 + 2 = 4$, $p(2) = 8 - 6 + 2 = 4$, $p(-2) = -8 + 6 + 2 = 0$.
 
-(b) Theo định lí về nghiệm và nhân tử, $x - 1$ và $x + 2$ là nhân tử, còn $x + 1$ và $x - 2$ thì không.
+(b) Theo định lý về nghiệm và nhân tử, $x - 1$ và $x + 2$ là nhân tử, còn $x + 1$ và $x - 2$ thì không.
 
 (c) Theo @cor:rft-distinct-roots, $(x - 1)(x + 2) = x^2 + x - 2$ là một nhân tử. Phép chia dài cho $x^3 - 3x + 2 = \left(x^2 + x - 2\right)(x - 1)$, nên $p(x) = (x - 1)^2(x + 2)$.
 :::
@@ -85,13 +85,13 @@ Khai triển: $a(x - 1)^2 + b(x - 1) + c = a\,x^2 + (b - 2a)\,x + (a - b + c)$. 
 :::
 
 ::: solution exr:rft-two-unknowns
-Theo định lí về nghiệm và nhân tử, các giá trị tại 1 và $-2$ bằng 0:
+Theo định lý về nghiệm và nhân tử, các giá trị tại 1 và $-2$ bằng 0:
 $$ 1 + a + b - 6 = 0, \qquad -8 + 4a - 2b - 6 = 0. $$
 Vậy $a + b = 5$ và $2a - b = 7$. Cộng lại ta được $3a = 12$, nên $a = 4$ và $b = 1$. Đa thức $x^3 + 4x^2 + x - 6$ có nhân tử $(x - 1)(x + 2) = x^2 + x - 2$, và phép chia dài cho thương $x + 3$. Vậy $x^3 + 4x^2 + x - 6 = (x - 1)(x + 2)(x + 3)$.
 :::
 
 ::: solution exr:rft-two-remainders
-Số chia có bậc 2, nên $p(x) = (x - 1)(x + 2)\,q(x) + cx + d$. Theo định lí Bézout, $p(1) = 2$ và $p(-2) = -1$. Tại 1 và $-2$ tích bằng 0, nên $c + d = 2$ và $-2c + d = -1$. Trừ hai phương trình ta được $3c = 3$, nên $c = 1$ và $d = 1$. Dư là $x + 1$.
+Số chia có bậc 2, nên $p(x) = (x - 1)(x + 2)\,q(x) + cx + d$. Theo định lý Bézout, $p(1) = 2$ và $p(-2) = -1$. Tại 1 và $-2$ tích bằng 0, nên $c + d = 2$ và $-2c + d = -1$. Trừ hai phương trình ta được $3c = 3$, nên $c = 1$ và $d = 1$. Dư là $x + 1$.
 :::
 
 ::: solution exr:rft-powers
@@ -113,7 +113,7 @@ Số chia có bậc 2, nên $p(x) = (x - 1)(x + 2)\,q(x) + cx + d$. Theo định
 ::: solution exr:rft-shift-form
 Đặt $t = x - 1$, khi đó $x = t + 1$. Ta có
 $$ (t + 1)^3 - 2(t + 1) + 1 = t^3 + 3t^2 + 3t + 1 - 2t - 2 + 1 = t^3 + 3t^2 + t. $$
-Theo @thm:rft-identity, $a = 1$, $b = 3$, $c = 1$ và $d = 0$. Số $d$ là giá trị tại 1. Vì $d = 0$, định lí về nghiệm và nhân tử nói rằng $x - 1$ là một nhân tử: $x^3 - 2x + 1 = (x - 1)\left((x - 1)^2 + 3(x - 1) + 1\right)$.
+Theo @thm:rft-identity, $a = 1$, $b = 3$, $c = 1$ và $d = 0$. Số $d$ là giá trị tại 1. Vì $d = 0$, định lý về nghiệm và nhân tử nói rằng $x - 1$ là một nhân tử: $x^3 - 2x + 1 = (x - 1)\left((x - 1)^2 + 3(x - 1) + 1\right)$.
 :::
 
 ::: solution exr:rft-partial

@@ -34,7 +34,7 @@ Một số $a$ là nghiệm của $f$ khi và chỉ khi nó là nghiệm của $
 
 Giá trị của một đa thức với hệ số nguyên tại một số nguyên là một số nguyên, vì tổng và tích của các số nguyên là số nguyên.
 
-## Định lí về nghiệm nguyên
+## Định lý về nghiệm nguyên
 
 Lập luận của ví dụ mở đầu đúng với mọi đa thức với hệ số nguyên. Hãy chuyển hạng tử tự do sang một vế, và đặt nhân tử $r$ ra ngoài các hạng tử còn lại.
 
@@ -48,7 +48,7 @@ $$ a_0 = -\left(a_nr^n + a_{n-1}r^{n-1} + \cdots + a_1r\right) = -r\left(a_nr^{n
 Số trong ngoặc cuối cùng là một số nguyên, vì nó được tạo ra từ các số nguyên bằng phép cộng và phép nhân. Gọi nó là $m$. Khi đó $a_0 = -rm = r \cdot (-m)$, nên $r$ là ước của $a_0$.
 :::
 
-Định lí cần $a_0 \ne 0$. Nếu $a_0 = 0$, thì 0 là một nghiệm, và $x$ là một nhân tử: $f(x) = x\,g(x)$. Mọi số nguyên đều là ước của 0, nên định lí sẽ không cho thông tin gì. Trong trường hợp này ta đặt nhân tử $x$ ra ngoài, nhiều lần nhất có thể, và dùng định lí cho thương. Chẳng hạn, $x^4 - 3x^3 + 2x^2 = x^2\left(x^2 - 3x + 2\right)$, và các nghiệm nguyên của thương là ước của 2.
+Định lý cần $a_0 \ne 0$. Nếu $a_0 = 0$, thì 0 là một nghiệm, và $x$ là một nhân tử: $f(x) = x\,g(x)$. Mọi số nguyên đều là ước của 0, nên định lý sẽ không cho thông tin gì. Trong trường hợp này ta đặt nhân tử $x$ ra ngoài, nhiều lần nhất có thể, và dùng định lý cho thương. Chẳng hạn, $x^4 - 3x^3 + 2x^2 = x^2\left(x^2 - 3x + 2\right)$, và các nghiệm nguyên của thương là ước của 2.
 
 ::: example ex:rrt-integer-examples (Tìm các nghiệm nguyên)
 (a) Cho $f(x) = x^4 - 5x^2 + 4$. Một nghiệm nguyên là ước của 4, nên nó là một trong các số $\pm 1$, $\pm 2$ và $\pm 4$. Chỉ có các lũy thừa chẵn xuất hiện, nên $f(-r) = f(r)$. Ở đây $f(1) = 1 - 5 + 4 = 0$, $f(2) = 16 - 20 + 4 = 0$ và $f(4) = 256 - 80 + 4 = 180$. Vậy các nghiệm nguyên là $\pm 1$ và $\pm 2$. Đây là bốn nghiệm của một đa thức bậc 4, nên
@@ -76,9 +76,9 @@ Parabol $y = x^2 - 2$. Các giá trị tại bốn nghiệm khả dĩ $\pm 1$ v�
 ## Các hệ số phải là số nguyên
 
 ::: example ex:rrt-not-integer-coeffs (Một phản ví dụ: hệ số là phân số)
-Cho $f(x) = x^2 - \frac{5}{2}x + 1$. Khi đó $f(2) = 4 - 5 + 1 = 0$, nên 2 là một nghiệm. Nhưng 2 không phải là ước của hạng tử tự do 1. Điều này không mâu thuẫn với định lí, vì hệ số $-\frac{5}{2}$ không phải là số nguyên.
+Cho $f(x) = x^2 - \frac{5}{2}x + 1$. Khi đó $f(2) = 4 - 5 + 1 = 0$, nên 2 là một nghiệm. Nhưng 2 không phải là ước của hạng tử tự do 1. Điều này không mâu thuẫn với định lý, vì hệ số $-\frac{5}{2}$ không phải là số nguyên.
 
-Để dùng định lí, trước hết hãy nhân với 2. Đa thức $2x^2 - 5x + 2$ có cùng các nghiệm và có hệ số nguyên. Hạng tử tự do của nó là 2, và 2 là ước của 2. Thật ra $2x^2 - 5x + 2 = (x - 2)(2x - 1)$. Nghiệm thứ hai $\frac{1}{2}$ không phải là số nguyên, nên định lí không nói gì về nó.
+Để dùng định lý, trước hết hãy nhân với 2. Đa thức $2x^2 - 5x + 2$ có cùng các nghiệm và có hệ số nguyên. Hạng tử tự do của nó là 2, và 2 là ước của 2. Thật ra $2x^2 - 5x + 2 = (x - 2)(2x - 1)$. Nghiệm thứ hai $\frac{1}{2}$ không phải là số nguyên, nên định lý không nói gì về nó.
 :::
 
 ::: pitfall pit:rrt-negative (Các ước âm)

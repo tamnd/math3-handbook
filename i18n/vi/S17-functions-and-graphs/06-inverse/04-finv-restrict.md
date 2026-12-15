@@ -59,7 +59,7 @@ Việc chọn thu hẹp là do ta, nhưng có những lựa chọn tự nhiên. 
 
 ## Thu hẹp trong đời sống hằng ngày
 
-Các mô hình thường thu hẹp tập xác định vì một lí do về ý nghĩa. Một quả bóng rơi từ độ cao 45 m. Sau $t$ giây, độ cao của nó khoảng $h(t) = 45 - 5t^2$ mét. Công thức có nghĩa với mọi số thực $t$, nhưng mô hình chỉ đúng khi quả bóng đang rơi, với $0 \le t \le 3$. Trên $[0, 3]$ hàm số $h$ nghịch biến, nên nó là đơn ánh. Hàm số ngược của nó cho thời điểm quả bóng có độ cao $h$: từ $5t^2 = 45 - h$ và $t \ge 0$ ta được $t = \sqrt{\frac{45 - h}{5}}$, với $0 \le h \le 45$. Chẳng hạn, quả bóng đi qua độ cao 25 m sau $\sqrt 4 = 2$ giây.
+Các mô hình thường thu hẹp tập xác định vì một lý do về ý nghĩa. Một quả bóng rơi từ độ cao 45 m. Sau $t$ giây, độ cao của nó khoảng $h(t) = 45 - 5t^2$ mét. Công thức có nghĩa với mọi số thực $t$, nhưng mô hình chỉ đúng khi quả bóng đang rơi, với $0 \le t \le 3$. Trên $[0, 3]$ hàm số $h$ nghịch biến, nên nó là đơn ánh. Hàm số ngược của nó cho thời điểm quả bóng có độ cao $h$: từ $5t^2 = 45 - h$ và $t \ge 0$ ta được $t = \sqrt{\frac{45 - h}{5}}$, với $0 \le h \le 45$. Chẳng hạn, quả bóng đi qua độ cao 25 m sau $\sqrt 4 = 2$ giây.
 
 ::: pitfall pit:finv-forget-restriction (Hãy giữ thu hẹp)
 Công thức $2 + \sqrt{x + 3}$ thuộc về nửa bên phải của parabol trong @ex:finv-quadratic. Nói rằng nó là hàm số ngược của $x^2 - 4x + 1$ trên toàn bộ $\mathbb{R}$ là sai: hàm số đó không có hàm số ngược. Hãy luôn nêu tập xác định của thu hẹp, và kiểm tra đáp số trên đó. Chẳng hạn, $2 + \sqrt{f(0) + 3} = 2 + 2 = 4$, không phải 0, vì 0 không thuộc $[2, \infty)$.

@@ -40,7 +40,7 @@ Nhân tử $Q(x)$ dương với mọi $x$, theo @prop:pgr-quadratic-positive. C�
 Với $x > r_m$ mọi nhân tử $x - r_i$ đều dương, nên $p(x)$ cùng dấu với $c$. Bây giờ xét một nghiệm $r_i$ và hai khoảng kề với nó. Mọi nhân tử trừ $(x - r_i)^{k_i}$ đều có cùng một dấu trên cả hai khoảng, vì nghiệm của nó không nằm giữa hai khoảng này. Nhân tử $(x - r_i)^{k_i}$ dương ở bên phải $r_i$. Ở bên trái nó âm khi $k_i$ lẻ và dương khi $k_i$ chẵn. Điều này chứng minh khẳng định cuối.
 :::
 
-Định lí cho một phương pháp nhanh. Bắt đầu ở đầu phải với dấu của hệ số cao nhất. Đi sang trái, và đổi dấu tại mỗi nghiệm có bội lẻ. Ta ghi kết quả thành một bảng xét dấu: trục $x$ với các nghiệm được đánh dấu, và một dấu phía trên mỗi khoảng.
+Định lý cho một phương pháp nhanh. Bắt đầu ở đầu phải với dấu của hệ số cao nhất. Đi sang trái, và đổi dấu tại mỗi nghiệm có bội lẻ. Ta ghi kết quả thành một bảng xét dấu: trục $x$ với các nghiệm được đánh dấu, và một dấu phía trên mỗi khoảng.
 
 ::: example ex:pgr-chart (Một bảng xét dấu)
 Lập bảng xét dấu của $p(x) = (x + 2)(x - 1)^2 (x - 3)$, và vẽ phác đồ thị của nó.
@@ -58,7 +58,7 @@ Tung độ giao điểm với trục $y$ là $p(0) = 2 \cdot 1 \cdot (-3) = -6$.
 Đồ thị của $y = (x + 2)(x - 1)^2 (x - 3)$ và bảng xét dấu của nó. Đồ thị nằm trên trục $x$ trên các khoảng được đánh dấu $+$ và nằm dưới trục trên các khoảng được đánh dấu $-$. Tại nghiệm kép 1 dấu không đổi.
 :::
 
-Thay vì đi từ phải sang trái, ta cũng có thể thử một số trong mỗi khoảng. Với $(x + 2)(x - 1)^2 (x - 3)$, số 2 trong $(1, 3)$ cho $4 \cdot 1 \cdot (-1) = -4$. Theo định lí, một số thử quyết định dấu trên cả khoảng.
+Thay vì đi từ phải sang trái, ta cũng có thể thử một số trong mỗi khoảng. Với $(x + 2)(x - 1)^2 (x - 3)$, số 2 trong $(1, 3)$ cho $4 \cdot 1 \cdot (-1) = -4$. Theo định lý, một số thử quyết định dấu trên cả khoảng.
 
 ::: example ex:pgr-chart-quadratic (Một nhân tử vô nghiệm)
 Hãy tìm xem $p(x) = (x^2 + x + 1)(x - 2)(4 - x)$ dương ở những chỗ nào.
@@ -68,18 +68,18 @@ Biệt thức của $x^2 + x + 1$ là $1 - 4 = -3 < 0$, nên nhân tử này lu�
 
 ## Không có nghiệm thì không đổi dấu
 
-@thm:pgr-sign-between cần một đa thức đã phân tích thành nhân tử. Nếu ta không phân tích được thì sao? Sự kiện sau đúng với mọi đa thức. Nó là một trường hợp của định lí giá trị trung gian của N1 (@thm:intermediate-value), và chứng minh của nó cần những ý tưởng về số thực từ cuốn sách đó.
+@thm:pgr-sign-between cần một đa thức đã phân tích thành nhân tử. Nếu ta không phân tích được thì sao? Sự kiện sau đúng với mọi đa thức. Nó là một trường hợp của định lý giá trị trung gian của N1 (@thm:intermediate-value), và chứng minh của nó cần những ý tưởng về số thực từ cuốn sách đó.
 
 ::: theorem thm:pgr-ivt (Đổi dấu thì có nghiệm)
 Cho $p$ là một đa thức và $a < b$. Nếu $p(a)$ và $p(b)$ trái dấu nhau, thì $p$ có một nghiệm nằm giữa $a$ và $b$.
 :::
 
-Ta dùng định lí này mà không chứng minh. Với một đa thức phân tích được như trong @thm:pgr-sign-between, nó suy ra từ định lí đó. Nếu không có nghiệm nào giữa $a$ và $b$, thì $a$ và $b$ sẽ nằm trong cùng một khoảng hoặc ở hai đầu của khoảng đó, và hai dấu sẽ giống nhau. S23 chứng minh rằng mọi đa thức thực đều phân tích được theo cách này, thành các nhân tử bậc nhất và các tam thức bậc hai không có nghiệm thực, từ định lí cơ bản của đại số (@thm:fta-fundamental).
+Ta dùng định lý này mà không chứng minh. Với một đa thức phân tích được như trong @thm:pgr-sign-between, nó suy ra từ định lý đó. Nếu không có nghiệm nào giữa $a$ và $b$, thì $a$ và $b$ sẽ nằm trong cùng một khoảng hoặc ở hai đầu của khoảng đó, và hai dấu sẽ giống nhau. S23 chứng minh rằng mọi đa thức thực đều phân tích được theo cách này, thành các nhân tử bậc nhất và các tam thức bậc hai không có nghiệm thực, từ định lý cơ bản của đại số (@thm:fta-fundamental).
 
 ::: example ex:pgr-ivt (Khoanh vùng một nghiệm)
 Chứng minh rằng $p(x) = x^3 - 2x - 5$ có một nghiệm nằm giữa 2 và 3, và tìm nghiệm đó chính xác đến một chữ số thập phân.
 
-Theo định lí về nghiệm hữu tỉ (@thm:rrt-rational-root), các nghiệm khả dĩ duy nhất là $\pm 1$ và $\pm 5$, và không số nào trong đó là nghiệm. Vậy ta không thể phân tích $p$ thành nhân tử nhờ các nghiệm hữu tỉ. Nhưng $p(2) = 8 - 4 - 5 = -1 < 0$ và $p(3) = 27 - 6 - 5 = 16 > 0$. Theo @thm:pgr-ivt có một nghiệm nằm giữa 2 và 3. Bây giờ chia đôi khoảng: $p(2.1) = 9.261 - 4.2 - 5 = 0.061 > 0$. Vậy nghiệm nằm giữa 2 và 2.1, và $p(2.09) \approx -0.051 < 0$ đặt nó vào giữa 2.09 và 2.1. Chính xác đến một chữ số thập phân, nghiệm là 2.1. @fig:pgr-ivt cho thấy đồ thị.
+Theo định lý về nghiệm hữu tỉ (@thm:rrt-rational-root), các nghiệm khả dĩ duy nhất là $\pm 1$ và $\pm 5$, và không số nào trong đó là nghiệm. Vậy ta không thể phân tích $p$ thành nhân tử nhờ các nghiệm hữu tỉ. Nhưng $p(2) = 8 - 4 - 5 = -1 < 0$ và $p(3) = 27 - 6 - 5 = 16 > 0$. Theo @thm:pgr-ivt có một nghiệm nằm giữa 2 và 3. Bây giờ chia đôi khoảng: $p(2.1) = 9.261 - 4.2 - 5 = 0.061 > 0$. Vậy nghiệm nằm giữa 2 và 2.1, và $p(2.09) \approx -0.051 < 0$ đặt nó vào giữa 2.09 và 2.1. Chính xác đến một chữ số thập phân, nghiệm là 2.1. @fig:pgr-ivt cho thấy đồ thị.
 :::
 
 ::: figure fig:pgr-ivt {fig=s17-pgr-ivt width=0.6}

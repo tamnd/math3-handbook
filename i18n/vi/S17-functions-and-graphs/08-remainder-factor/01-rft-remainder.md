@@ -1,5 +1,5 @@
 ---
-title: "Định lí Bézout"
+title: "Định lý Bézout"
 source: content/S17-functions-and-graphs/08-remainder-factor/01-rft-remainder.md
 source_hash: "6cd1d24b"
 translator: agent
@@ -8,16 +8,16 @@ reviewed_by: ""
 
 Ở cuối Chương 7 ta đã thấy một mối liên hệ giữa hai phép tính. Chia $p(x) = 2x^3 - 5x^2 + x - 4$ cho $x - 3$ bằng sơ đồ Horner cho hàng dưới cùng $2, 1, 4, 8$, và số cuối cùng 8 là dư (@thm:pdiv-synthetic). Sơ đồ Horner của S15, Chương 3 tính giá trị $p(3)$ với đúng những bước đó, và nó cũng kết thúc bằng 8 (@ex:poly-value). Vậy dư của $p$ khi chia cho $x - 3$ là giá trị $p(3)$. Trong mục này ta chứng minh rằng điều này đúng với mọi đa thức và mọi số, bằng một chứng minh dài hai dòng.
 
-## Định lí
+## Định lý
 
-Theo định lí về phép chia (@thm:pdiv-division), một đa thức $p$ và số chia $x - a$ cho một thương $q$ và một dư $r$ với
+Theo định lý về phép chia (@thm:pdiv-division), một đa thức $p$ và số chia $x - a$ cho một thương $q$ và một dư $r$ với
 $$ p(x) = (x - a)\,q(x) + r. $$
 Dư bằng 0 hoặc có bậc nhỏ hơn 1, nên nó là một số. Bây giờ hãy thay $x = a$ vào đẳng thức này.
 
-::: theorem thm:rft-remainder (Định lí Bézout)
+::: theorem thm:rft-remainder (Định lý Bézout)
 Cho $p$ là một đa thức và $a$ là một số. Khi đó dư của phép chia $p$ cho $x - a$ là giá trị $p(a)$. Nói cách khác, có một đa thức $q$ sao cho
 $$ p(x) = (x - a)\,q(x) + p(a). $$
-Mệnh đề này là **định lí Bézout**.
+Mệnh đề này là **định lý Bézout**.
 :::
 
 ::: proof
@@ -28,7 +28,7 @@ Vậy dư $r$ là $p(a)$.
 
 Chứng minh này không cho ta biết thương $q$. Để có thương, ta vẫn cần làm phép chia. Nhưng để có dư, ta chỉ cần một giá trị, và một giá trị thường dễ tìm hơn một phép chia.
 
-@fig:rft-shift minh họa định lí với $p(x) = x^3 - 4x^2 + x + 6$ và $a = 4$. Dư là $p(4) = 10$, và $p(x) - 10 = (x - 4)\left(x^2 + 1\right)$. Vậy nếu ta dịch đồ thị của $p$ xuống dưới 10 đơn vị, thì đồ thị mới cắt trục $x$ tại 4.
+@fig:rft-shift minh họa định lý với $p(x) = x^3 - 4x^2 + x + 6$ và $a = 4$. Dư là $p(4) = 10$, và $p(x) - 10 = (x - 4)\left(x^2 + 1\right)$. Vậy nếu ta dịch đồ thị của $p$ xuống dưới 10 đơn vị, thì đồ thị mới cắt trục $x$ tại 4.
 
 ::: figure fig:rft-shift {fig=s17-rft-shift width=0.8}
 Đồ thị của $p(x) = x^3 - 4x^2 + x + 6$ và đồ thị của $p(x) - 10 = (x - 4)\left(x^2 + 1\right)$. Mỗi điểm của đồ thị phía trên nằm cao hơn điểm tương ứng của đồ thị phía dưới 10 đơn vị. Đồ thị phía dưới cắt trục $x$ tại 4, và 10 là dư $p(4)$.
@@ -65,7 +65,7 @@ $$ p\left(\tfrac{1}{2}\right) = 4 \cdot \tfrac{1}{8} - 2 \cdot \tfrac{1}{4} + 6 
 
 ## Hệ số chưa biết
 
-Định lí cũng dùng được theo chiều ngược lại. Nếu ta biết một dư, thì ta biết một giá trị của $p$, và điều này cho một phương trình để tìm một hệ số chưa biết.
+Định lý cũng dùng được theo chiều ngược lại. Nếu ta biết một dư, thì ta biết một giá trị của $p$, và điều này cho một phương trình để tìm một hệ số chưa biết.
 
 ::: example ex:rft-find-k
 Với số $k$ nào thì $x^3 + kx + 4$ chia cho $x - 2$ có dư 10? Theo @thm:rft-remainder, dư là giá trị tại 2:
@@ -75,7 +75,7 @@ Vậy $12 + 2k = 10$, và $k = -1$. Kiểm tra: chia $x^3 + 0x^2 - x + 4$ cho $x
 
 ## Số chia có bậc cao hơn
 
-Định lí Bézout nói về một số chia bậc 1. Với một số chia bậc 2, nói chung dư không phải là một số, và nó không phải là một giá trị của $p$.
+Định lý Bézout nói về một số chia bậc 1. Với một số chia bậc 2, nói chung dư không phải là một số, và nó không phải là một giá trị của $p$.
 
 ::: example ex:rft-not-number
 Đây là một phản ví dụ. Dư của $x^3$ khi chia cho $x^2 - 1$ không phải là một số. Phép chia dài cho

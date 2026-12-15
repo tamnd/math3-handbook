@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Đồ thị của $y = x^3$ không đối xứng qua trục $y$: nó nằm phía dưới trục ở bên trái và phía trên trục ở bên phải. Nó có một tính đối xứng khác. Các điểm $(2, 8)$ và $(-2, -8)$ nằm trên nó, và gốc tọa độ là trung điểm của đoạn thẳng nối chúng. Hãy quay đồ thị nửa vòng quanh gốc tọa độ, và nó rơi đúng lên chính nó. Lí do là quy tắc $(-x)^3 = -x^3$.
+Đồ thị của $y = x^3$ không đối xứng qua trục $y$: nó nằm phía dưới trục ở bên trái và phía trên trục ở bên phải. Nó có một tính đối xứng khác. Các điểm $(2, 8)$ và $(-2, -8)$ nằm trên nó, và gốc tọa độ là trung điểm của đoạn thẳng nối chúng. Hãy quay đồ thị nửa vòng quanh gốc tọa độ, và nó rơi đúng lên chính nó. Lý do là quy tắc $(-x)^3 = -x^3$.
 
 ## Định nghĩa
 

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hãy gấp một tờ giấy dọc theo trục $y$ của đồ thị $y = x^2$. Nửa bên trái của parabol rơi đúng lên nửa bên phải. Điểm $(-2, 4)$ trùng với điểm $(2, 4)$, và $(-3, 9)$ trùng với $(3, 9)$. Lí do là quy tắc $(-x)^2 = x^2$: hai đầu vào $x$ và $-x$ cho cùng một đầu ra. Trong mục này, ta đặt tên cho các hàm số có tính chất này và chứng minh điều nó có nghĩa đối với đồ thị.
+Hãy gấp một tờ giấy dọc theo trục $y$ của đồ thị $y = x^2$. Nửa bên trái của parabol rơi đúng lên nửa bên phải. Điểm $(-2, 4)$ trùng với điểm $(2, 4)$, và $(-3, 9)$ trùng với $(3, 9)$. Lý do là quy tắc $(-x)^2 = x^2$: hai đầu vào $x$ và $-x$ cho cùng một đầu ra. Trong mục này, ta đặt tên cho các hàm số có tính chất này và chứng minh điều nó có nghĩa đối với đồ thị.
 
 ## Định nghĩa
 
@@ -41,7 +41,7 @@ Bây giờ cho đồ thị có tính chất đó, và lấy $x$ thuộc tập x�
 Theo ngôn ngữ của Chương 2, $f$ là chẵn khi và chỉ khi $f(-x) = f(x)$, tức là khi ảnh đối xứng $y = f(-x)$ của đồ thị chính là đồ thị đó (@thm:tr-mirror-y).
 
 ::: example ex:eo-quartic
-Cho $f(x) = x^4 - 4x^2 + 3$. Khi đó $f(-x) = (-x)^4 - 4(-x)^2 + 3 = x^4 - 4x^2 + 3 = f(x)$, vì một lũy thừa bậc chẵn của $-x$ bằng lũy thừa cùng bậc của $x$. Vậy $f$ là chẵn. @fig:eo-even cho thấy đồ thị. Ta tìm các nghiệm bằng phép đặt $u = x^2$: $u^2 - 4u + 3 = (u - 1)(u - 3)$, nên $x^2 = 1$ hoặc $x^2 = 3$. Các nghiệm là $\pm 1$ và $\pm\sqrt3$. Chúng đi theo từng cặp, như định lí dự đoán.
+Cho $f(x) = x^4 - 4x^2 + 3$. Khi đó $f(-x) = (-x)^4 - 4(-x)^2 + 3 = x^4 - 4x^2 + 3 = f(x)$, vì một lũy thừa bậc chẵn của $-x$ bằng lũy thừa cùng bậc của $x$. Vậy $f$ là chẵn. @fig:eo-even cho thấy đồ thị. Ta tìm các nghiệm bằng phép đặt $u = x^2$: $u^2 - 4u + 3 = (u - 1)(u - 3)$, nên $x^2 = 1$ hoặc $x^2 = 3$. Các nghiệm là $\pm 1$ và $\pm\sqrt3$. Chúng đi theo từng cặp, như định lý dự đoán.
 :::
 
 ::: figure fig:eo-even {fig=s17-eo-even width=0.8}
@@ -50,7 +50,7 @@ Hàm số chẵn $y = x^4 - 4x^2 + 3$. Phép đối xứng qua trục $y$ biến
 
 ## Một nửa công việc
 
-Định lí giúp tiết kiệm công sức. Để vẽ một hàm số chẵn, hãy vẽ đồ thị với $x \ge 0$ rồi lấy đối xứng nó qua trục $y$. Để tìm các giá trị của một hàm số chẵn, hãy tìm chúng với $x \ge 0$. Tập giá trị của $f$ là tập giá trị của $f$ trên phần tập xác định có $x \ge 0$, vì $f(-x)$ lặp lại giá trị $f(x)$.
+Định lý giúp tiết kiệm công sức. Để vẽ một hàm số chẵn, hãy vẽ đồ thị với $x \ge 0$ rồi lấy đối xứng nó qua trục $y$. Để tìm các giá trị của một hàm số chẵn, hãy tìm chúng với $x \ge 0$. Tập giá trị của $f$ là tập giá trị của $f$ trên phần tập xác định có $x \ge 0$, vì $f(-x)$ lặp lại giá trị $f(x)$.
 
 ::: example ex:eo-bump
 Cho $f(x) = \frac{1}{x^2 + 1}$. Hàm số này chẵn, nên ta xét $x \ge 0$. Ở đó, khi $x$ tăng, $x^2 + 1$ tăng, nên phân số giảm. Tại $x = 0$ nó bằng 1, và nó luôn dương. Với $0 < y \le 1$, đầu vào $x = \sqrt{\frac1y - 1}$ cho $f(x) = y$. Vậy tập giá trị là $(0, 1]$. Đồ thị là một cái bướu có đỉnh tại $(0, 1)$, và nó giống nhau ở cả hai phía.

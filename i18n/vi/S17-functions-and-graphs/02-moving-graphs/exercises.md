@@ -105,7 +105,7 @@ Chứng tỏ rằng đồ thị của $y = x^3 - 6x^2 + 9x - 4$ là đồ thị 
 ::: exercise exr:tr-zigzag {level=3}
 (a) Tìm một hàm số $f$ có tập xác định $\mathbb{R}$, không phải hàm hằng, có đồ thị không thay đổi khi được dịch sang phải 2 đơn vị. Vẽ đồ thị của nó.
 
-(b) Cho $f$ là một hàm số bất kì có tập xác định $\mathbb{R}$ và $f(x - 2) = f(x)$ với mọi $x$. Chứng tỏ rằng $f(x + 2n) = f(x)$ với mọi $x$ và mọi số nguyên $n$.
+(b) Cho $f$ là một hàm số bất kỳ có tập xác định $\mathbb{R}$ và $f(x - 2) = f(x)$ với mọi $x$. Chứng tỏ rằng $f(x + 2n) = f(x)$ với mọi $x$ và mọi số nguyên $n$.
 :::
 
 ::: exercise exr:tr-lines-two-ways {level=3}
@@ -123,7 +123,7 @@ Cho $m \ne 0$. Chứng tỏ rằng đường thẳng $y = mx + c$ là ảnh củ
 :::
 
 ::: exercise exr:tr-merton {level=4 source=oconnor2003o}
-Vào thế kỉ thứ mười bốn, Oresme đề xuất vẽ đồ thị của một đại lượng phụ thuộc vào một đại lượng khác. Ông là người đầu tiên chứng minh một quy tắc của trường phái Merton về chuyển động. Nếu vận tốc tăng đều, thì quãng đường đi được trong thời gian $T$ bằng quãng đường đi với một vận tốc không đổi, bằng vận tốc tại thời điểm chính giữa $\frac T2$.
+Vào thế kỷ thứ mười bốn, Oresme đề xuất vẽ đồ thị của một đại lượng phụ thuộc vào một đại lượng khác. Ông là người đầu tiên chứng minh một quy tắc của trường phái Merton về chuyển động. Nếu vận tốc tăng đều, thì quãng đường đi được trong thời gian $T$ bằng quãng đường đi với một vận tốc không đổi, bằng vận tốc tại thời điểm chính giữa $\frac T2$.
 
 (a) Chứng tỏ rằng phép quay nửa vòng quanh điểm $(m, c)$ biến $(p, q)$ thành $(2m - p, 2c - q)$. Dùng @thm:tr-combined để chứng tỏ rằng đồ thị của $y = 2c - f(2m - x)$ là ảnh của đồ thị của $f$ qua phép quay nửa vòng này.
 

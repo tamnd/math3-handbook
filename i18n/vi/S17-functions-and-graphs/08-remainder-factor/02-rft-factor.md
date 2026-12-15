@@ -1,21 +1,21 @@
 ---
-title: "Định lí về nghiệm và nhân tử"
+title: "Định lý về nghiệm và nhân tử"
 source: content/S17-functions-and-graphs/08-remainder-factor/02-rft-factor.md
 source_hash: "30477c95"
 translator: agent
 reviewed_by: ""
 ---
 
-Đa thức $p(x) = x^3 - 4x^2 + x + 6$ ở đầu chương có giá trị 0 tại 2: $p(2) = 8 - 16 + 2 + 6 = 0$. Theo định lí Bézout, dư của $p$ khi chia cho $x - 2$ bằng 0, nên $x - 2$ là một nhân tử của $p$. Chia cho $x - 2$ bằng sơ đồ Horner cho hàng dưới cùng $1, -2, -3, 0$, nên
+Đa thức $p(x) = x^3 - 4x^2 + x + 6$ ở đầu chương có giá trị 0 tại 2: $p(2) = 8 - 16 + 2 + 6 = 0$. Theo định lý Bézout, dư của $p$ khi chia cho $x - 2$ bằng 0, nên $x - 2$ là một nhân tử của $p$. Chia cho $x - 2$ bằng sơ đồ Horner cho hàng dưới cùng $1, -2, -3, 0$, nên
 $$ x^3 - 4x^2 + x + 6 = (x - 2)\left(x^2 - 2x - 3\right) = (x - 2)(x - 3)(x + 1). $$
 Một nghiệm cho một nhân tử bậc 1, và phần còn lại là một đa thức bậc hai mà ta phân tích được thành nhân tử. Trong mục này ta chứng minh rằng mỗi nghiệm đều cho một nhân tử theo cách này, và mỗi nhân tử $x - a$ đều cho một nghiệm.
 
-## Định lí
+## Định lý
 
 Nhắc lại từ Chương 7 rằng $d$ là một *nhân tử* của $p$ khi $p = d\,q$ với một đa thức $q$ nào đó (@def:pdiv-quotient). Nói cách khác, dư của $p$ khi chia cho $d$ bằng 0.
 
-::: theorem thm:rft-factor (Định lí về nghiệm và nhân tử)
-Cho $p$ là một đa thức và $a$ là một số. Khi đó $x - a$ là một nhân tử của $p$ khi và chỉ khi $p(a) = 0$, nghĩa là khi $a$ là một nghiệm của $p$. Mệnh đề này là **định lí về nghiệm và nhân tử**.
+::: theorem thm:rft-factor (Định lý về nghiệm và nhân tử)
+Cho $p$ là một đa thức và $a$ là một số. Khi đó $x - a$ là một nhân tử của $p$ khi và chỉ khi $p(a) = 0$, nghĩa là khi $a$ là một nghiệm của $p$. Mệnh đề này là **định lý về nghiệm và nhân tử**.
 :::
 
 ::: proof
@@ -23,16 +23,16 @@ Có hai chiều.
 
 Giả sử $x - a$ là một nhân tử của $p$, tức là $p(x) = (x - a)\,q(x)$ với một đa thức $q$. Ta thay $x = a$: $p(a) = (a - a)\,q(a) = 0$. Vậy $a$ là một nghiệm.
 
-Giả sử $p(a) = 0$. Theo định lí Bézout (@thm:rft-remainder), $p(x) = (x - a)\,q(x) + p(a) = (x - a)\,q(x)$. Vậy $x - a$ là một nhân tử của $p$.
+Giả sử $p(a) = 0$. Theo định lý Bézout (@thm:rft-remainder), $p(x) = (x - a)\,q(x) + p(a) = (x - a)\,q(x)$. Vậy $x - a$ là một nhân tử của $p$.
 :::
 
-Định lí nối hai cách nhìn một đa thức. Một nghiệm là một sự kiện về giá trị: đồ thị cắt hoặc tiếp xúc với trục $x$ tại $a$. Một nhân tử là một sự kiện về đại số: $p$ là một tích. Mỗi nghiệm của $p$ cho một nhân tử, và mỗi nhân tử $x - a$ cho một nghiệm.
+Định lý nối hai cách nhìn một đa thức. Một nghiệm là một sự kiện về giá trị: đồ thị cắt hoặc tiếp xúc với trục $x$ tại $a$. Một nhân tử là một sự kiện về đại số: $p$ là một tích. Mỗi nghiệm của $p$ cho một nhân tử, và mỗi nhân tử $x - a$ cho một nghiệm.
 
-Với một nhân tử $ax - b$ trong đó $a \ne 0$, định lí cho cùng kết quả: $ax - b$ là một nhân tử của $p$ khi và chỉ khi $p\left(\frac{b}{a}\right) = 0$. Lí do là $ax - b = a\left(x - \frac{b}{a}\right)$, nên hai số chia này có cùng các bội.
+Với một nhân tử $ax - b$ trong đó $a \ne 0$, định lý cho cùng kết quả: $ax - b$ là một nhân tử của $p$ khi và chỉ khi $p\left(\frac{b}{a}\right) = 0$. Lý do là $ax - b = a\left(x - \frac{b}{a}\right)$, nên hai số chia này có cùng các bội.
 
 ## Phân tích thành nhân tử nhờ các nghiệm
 
-Định lí về nghiệm và nhân tử cho ta một phương pháp phân tích một đa thức thành nhân tử. Hãy đoán một nghiệm $a$, kiểm tra rằng $p(a) = 0$, và chia cho $x - a$. Thương có bậc nhỏ hơn, và ta lặp lại. Chương 9 chỉ ra nên tìm các nghiệm ở đâu. Ở đây ta thử các số nguyên nhỏ.
+Định lý về nghiệm và nhân tử cho ta một phương pháp phân tích một đa thức thành nhân tử. Hãy đoán một nghiệm $a$, kiểm tra rằng $p(a) = 0$, và chia cho $x - a$. Thương có bậc nhỏ hơn, và ta lặp lại. Chương 9 chỉ ra nên tìm các nghiệm ở đâu. Ở đây ta thử các số nguyên nhỏ.
 
 ::: example ex:rft-factor-cubic
 Phân tích $p(x) = x^3 - 6x^2 + 11x - 6$ thành nhân tử. Thử $x = 1$: $p(1) = 1 - 6 + 11 - 6 = 0$. Vậy $x - 1$ là một nhân tử. Chia cho $x - 1$ bằng sơ đồ Horner cho hàng dưới cùng $1, -5, 6, 0$, nên
@@ -44,7 +44,7 @@ $$ p(x) = (x - 1)\left(x^2 - 5x + 6\right) = (x - 1)(x - 2)(x - 3). $$
 Đồ thị của $y = x^3 - 6x^2 + 11x - 6$. Mỗi nghiệm $a$ cho nhân tử $x - a$, và ba nhân tử cho $(x - 1)(x - 2)(x - 3)$.
 :::
 
-Định lí cũng có thể cho thấy một đa thức có một nhân tử khi phép chia dài.
+Định lý cũng có thể cho thấy một đa thức có một nhân tử khi phép chia dài.
 
 ::: example ex:rft-powers
 (a) Với mỗi số tự nhiên $n \ge 1$ và mỗi số $a$, đa thức $x^n - a^n$ có nghiệm $a$. Vậy $x - a$ là một nhân tử của $x^n - a^n$. Với $a = 1$ đó là $x^n - 1$ (@fig:rft-powers (a)), với
@@ -68,11 +68,11 @@ $$ p(x) = (x - a_1)(x - a_2) \cdots (x - a_k)\,s(x). $$
 :::
 
 ::: proof
-Ta dùng quy nạp theo $k$. Với $k = 1$, đây là định lí về nghiệm và nhân tử (@thm:rft-factor).
+Ta dùng quy nạp theo $k$. Với $k = 1$, đây là định lý về nghiệm và nhân tử (@thm:rft-factor).
 
 Giả sử mệnh đề đúng với $k - 1$ nghiệm khác nhau. Khi đó $p(x) = (x - a_1) \cdots (x - a_{k-1})\,t(x)$ với một đa thức $t$. Thay $x = a_k$. Vì $p(a_k) = 0$,
 $$ (a_k - a_1)(a_k - a_2) \cdots (a_k - a_{k-1})\,t(a_k) = 0. $$
-Các nghiệm khác nhau, nên mỗi số $a_k - a_i$ với $i < k$ đều khác 0. Theo tính chất tích bằng không (@thm:zp-zero-product), áp dụng nhiều lần, $t(a_k) = 0$. Theo định lí về nghiệm và nhân tử, $t(x) = (x - a_k)\,s(x)$ với một đa thức $s$. Vậy $p(x) = (x - a_1) \cdots (x - a_k)\,s(x)$.
+Các nghiệm khác nhau, nên mỗi số $a_k - a_i$ với $i < k$ đều khác 0. Theo tính chất tích bằng không (@thm:zp-zero-product), áp dụng nhiều lần, $t(a_k) = 0$. Theo định lý về nghiệm và nhân tử, $t(x) = (x - a_k)\,s(x)$ với một đa thức $s$. Vậy $p(x) = (x - a_1) \cdots (x - a_k)\,s(x)$.
 :::
 
 Các nghiệm trong hệ quả phải khác nhau. Đa thức $x^2 - 1$ có nghiệm 1, nhưng $(x - 1)(x - 1)$ không phải là một nhân tử của nó: $x^2 - 1 = (x - 1)(x + 1)$. Chương 10 nghiên cứu các nghiệm đi kèm một nhân tử bình phương, như 1 trong $(x - 1)^2(x + 1)$.
@@ -83,10 +83,10 @@ Tìm một đa thức bậc 3 có các nghiệm 1, 2 và $-3$ và có giá trị
 
 ## Đa thức không có nhân tử bậc nhất
 
-Định lí về nghiệm và nhân tử chỉ tìm được các nhân tử bậc 1. Một đa thức không có nghiệm thực thì không có nhân tử $x - a$, nhưng nó vẫn có thể có các nhân tử bậc cao hơn.
+Định lý về nghiệm và nhân tử chỉ tìm được các nhân tử bậc 1. Một đa thức không có nghiệm thực thì không có nhân tử $x - a$, nhưng nó vẫn có thể có các nhân tử bậc cao hơn.
 
 ::: example ex:rft-no-linear
-Đây là một phản ví dụ cho phương pháp. Đa thức $x^2 + 1$ dương với mọi số $x$, nên nó không có nghiệm. Theo định lí về nghiệm và nhân tử, nó không có nhân tử $x - a$, và phương pháp không tìm được gì.
+Đây là một phản ví dụ cho phương pháp. Đa thức $x^2 + 1$ dương với mọi số $x$, nên nó không có nghiệm. Theo định lý về nghiệm và nhân tử, nó không có nhân tử $x - a$, và phương pháp không tìm được gì.
 
 Đa thức $x^4 + 4$ cũng không có nghiệm, vì $x^4 + 4 \ge 4$. Nhưng nó là tích của hai đa thức bậc hai:
 $$ x^4 + 4 = \left(x^4 + 4x^2 + 4\right) - 4x^2 = \left(x^2 + 2\right)^2 - (2x)^2 = \left(x^2 + 2x + 2\right)\left(x^2 - 2x + 2\right). $$

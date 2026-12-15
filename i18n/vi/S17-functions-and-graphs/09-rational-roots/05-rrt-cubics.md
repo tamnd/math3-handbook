@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Việc tìm kiếm ở Mục 3 có thể kết thúc mà không có nghiệm nào, như với $x^3 - 3x + 1$. Với một đa thức bậc hai, công thức nghiệm của S15 (@thm:qf-formula) cho các nghiệm bằng một căn bậc hai. Có một công thức kiểu này cho mọi đa thức bậc ba không? Vào thế kỉ mười sáu, các nhà toán học ở Ý đã tìm ra một công thức như vậy, với căn bậc hai và căn bậc ba. Phần ghi chú ở cuối chương kể lại câu chuyện này. Trong mục này ta xây dựng công thức cho một dạng đặc biệt của đa thức bậc ba, và ta so sánh nó với việc tìm nghiệm hữu tỉ.
+Việc tìm kiếm ở Mục 3 có thể kết thúc mà không có nghiệm nào, như với $x^3 - 3x + 1$. Với một đa thức bậc hai, công thức nghiệm của S15 (@thm:qf-formula) cho các nghiệm bằng một căn bậc hai. Có một công thức kiểu này cho mọi đa thức bậc ba không? Vào thế kỷ mười sáu, các nhà toán học ở Ý đã tìm ra một công thức như vậy, với căn bậc hai và căn bậc ba. Phần ghi chú ở cuối chương kể lại câu chuyện này. Trong mục này ta xây dựng công thức cho một dạng đặc biệt của đa thức bậc ba, và ta so sánh nó với việc tìm nghiệm hữu tỉ.
 
 Ta dùng căn bậc ba thực. Mỗi số thực $c$ có đúng một số thực $u$ với $u^3 = c$, và ta viết $u = \sqrt[3]{c}$. Chẳng hạn, $\sqrt[3]{-8} = -2$, vì $(-2)^3 = -8$.
 
@@ -42,7 +42,7 @@ Một công thức cho $t^3 + pt + q$ từ đâu mà có? Hãy thử $t = u + v$
 $$ (u + v)^3 = u^3 + v^3 + 3uv(u + v). $$
 Vậy $t = u + v$ là một nghiệm của $t^3 - 3uv\,t - \left(u^3 + v^3\right)$. Đây chính là đa thức bậc ba của ta nếu $uv = -\frac{p}{3}$ và $u^3 + v^3 = -q$. Khi đó $u^3$ và $v^3$ có tổng $-q$ và tích $-\left(\frac{p}{3}\right)^3$. Theo hệ thức Vi-ét (@thm:vieta-formulas), chúng là các nghiệm của đa thức bậc hai $z^2 + qz - \left(\frac{p}{3}\right)^3$. Công thức nghiệm cho
 $$ z = -\frac{q}{2} \pm \sqrt{D}, \qquad D = \left(\frac{q}{2}\right)^2 + \left(\frac{p}{3}\right)^3. $$
-Cách tìm này gợi ý công thức. Định lí phát biểu công thức, và chứng minh của nó kiểm tra công thức một cách trực tiếp.
+Cách tìm này gợi ý công thức. Định lý phát biểu công thức, và chứng minh của nó kiểm tra công thức một cách trực tiếp.
 
 ::: theorem thm:rrt-cardano (Công thức Cardano)
 Cho $p$ và $q$ là các số thực với $D = \left(\frac{q}{2}\right)^2 + \left(\frac{p}{3}\right)^3 \ge 0$. Khi đó
@@ -70,7 +70,7 @@ Vậy $t_0 = \left(1 + \sqrt{3}\right) + \left(1 - \sqrt{3}\right) = 2$, một s
 
 ## Một nghiệm hay ba nghiệm
 
-Công thức cho một nghiệm. Định lí về nghiệm và nhân tử cho các nghiệm còn lại: chia cho $t - t_0$ và giải một phương trình bậc hai. Với $D > 0$, đa thức bậc hai này không có nghiệm thực.
+Công thức cho một nghiệm. Định lý về nghiệm và nhân tử cho các nghiệm còn lại: chia cho $t - t_0$ và giải một phương trình bậc hai. Với $D > 0$, đa thức bậc hai này không có nghiệm thực.
 
 ::: proposition prop:rrt-one-root (D dương cho một nghiệm thực)
 Nếu $D > 0$, thì số $t_0$ của @thm:rrt-cardano là nghiệm thực duy nhất của $t^3 + pt + q$.
@@ -79,7 +79,7 @@ Nếu $D > 0$, thì số $t_0$ của @thm:rrt-cardano là nghiệm thực duy nh
 ::: proof
 Vì $t_0^3 + pt_0 + q = 0$, ta có $q = -t_0^3 - pt_0$. Hãy khai triển tích và dùng điều này:
 $$ (t - t_0)\left(t^2 + t_0t + t_0^2 + p\right) = t^3 + pt - t_0^3 - pt_0 = t^3 + pt + q. $$
-Một nghiệm thực khác $t_0$ là một nghiệm của nhân tử bậc hai. Biệt thức của nhân tử này là $t_0^2 - 4\left(t_0^2 + p\right) = -3t_0^2 - 4p$. Với $t_0 = u + v$ và $p = -3uv$ từ chứng minh của định lí, biệt thức bằng
+Một nghiệm thực khác $t_0$ là một nghiệm của nhân tử bậc hai. Biệt thức của nhân tử này là $t_0^2 - 4\left(t_0^2 + p\right) = -3t_0^2 - 4p$. Với $t_0 = u + v$ và $p = -3uv$ từ chứng minh của định lý, biệt thức bằng
 $$ -3(u + v)^2 + 12uv = -3(u - v)^2. $$
 Nếu $D > 0$, thì $u^3 - v^3 = 2\sqrt{D} \ne 0$, nên $u \ne v$, và biệt thức âm. Theo @thm:qf-discriminant, đa thức bậc hai không có nghiệm thực.
 :::
@@ -101,7 +101,7 @@ và công thức nghiệm cho các nghiệm $-2 \pm \sqrt{3}$. Vậy $f$ có ba 
 Đa thức bậc ba $x^3 - 3x + 1$ của @ex:rrt-monic cũng có $D = \frac{1}{4} - 1 = -\frac{3}{4} < 0$. Ba nghiệm thực của nó là vô tỉ, nên việc tìm kiếm không tìm thấy gì, và công thức không áp dụng được. Trong S23, số phức cho $\sqrt{-121}$ một ý nghĩa, và công thức lại dùng được. Trong @exr:rrt-negative-d bạn có thể thử điều này với $x^3 - 15x - 4$.
 
 ::: pitfall pit:rrt-one-formula-root (Công thức cho một nghiệm)
-Cho $f(t) = t^3 - 12t - 16$. Ở đây $D = 64 - 64 = 0$, và công thức cho $t_0 = \sqrt[3]{8} + \sqrt[3]{8} = 4$. Rất dễ dừng lại ở đây. Nhưng định lí về nghiệm và nhân tử cho
+Cho $f(t) = t^3 - 12t - 16$. Ở đây $D = 64 - 64 = 0$, và công thức cho $t_0 = \sqrt[3]{8} + \sqrt[3]{8} = 4$. Rất dễ dừng lại ở đây. Nhưng định lý về nghiệm và nhân tử cho
 $$ t^3 - 12t - 16 = (t - 4)\left(t^2 + 4t + 4\right) = (t - 4)(t + 2)^2, $$
 nên $-2$ cũng là một nghiệm. Sau khi dùng công thức, hãy luôn chia cho $t - t_0$ và xem xét đa thức bậc hai.
 :::

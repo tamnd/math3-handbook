@@ -12,7 +12,7 @@ reviewed_by: ""
 4. Cho $f$ là đơn ánh có tập xác định $A$ và tập giá trị $B$. Hàm số ngược $f^{-1}$ có tập xác định $B$, và $f^{-1}(y)$ là số $x$ duy nhất thuộc $A$ sao cho $f(x) = y$.
 5. Các quy tắc triệt tiêu: $f^{-1}(f(x)) = x$ với $x$ thuộc $A$, và $f(f^{-1}(y)) = y$ với $y$ thuộc $B$. Một hàm số $g$ thỏa mãn cả hai quy tắc là $f^{-1}$.
 6. Để tìm $f^{-1}$, hãy giải $y = f(x)$ theo $x$. Các giá trị của $y$ để phương trình này có nghiệm tạo thành tập giá trị của $f$, tức là tập xác định của $f^{-1}$.
-7. Kí hiệu $f^{-1}(x)$ không phải là $\frac{1}{f(x)}$.
+7. Ký hiệu $f^{-1}(x)$ không phải là $\frac{1}{f(x)}$.
 8. Điểm $(a, b)$ nằm trên đồ thị của $f$ khi và chỉ khi $(b, a)$ nằm trên đồ thị của $f^{-1}$. Vậy đồ thị của $f^{-1}$ là ảnh đối xứng của đồ thị của $f$ qua đường thẳng $y = x$.
 9. Hàm số ngược của một hàm số đồng biến là hàm số đồng biến. Với một hàm số đồng biến $f$, đồ thị của $f$ và $f^{-1}$ chỉ cắt nhau trên đường thẳng $y = x$, tại nơi $f(a) = a$.
 10. Một hàm số không là đơn ánh có hàm số ngược sau khi thu hẹp tập xác định của nó. Căn bậc hai là hàm số ngược của $x^2$ trên $[0, \infty)$.

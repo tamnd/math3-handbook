@@ -75,7 +75,7 @@ Cho $f(x) = x^3 + 1$. Giải $y = x^3 + 1$: $x^3 = y - 1$. Theo @prop:finv-cube,
 :::
 
 ::: pitfall pit:finv-reciprocal (Hàm số ngược không phải là số nghịch đảo)
-Số $-1$ trong $f^{-1}$ không phải là số mũ của giá trị. Với $f(x) = 2x$, hàm số ngược là $f^{-1}(x) = \frac x2$, nhưng số nghịch đảo là $\frac{1}{f(x)} = \frac{1}{2x}$. Tại $x = 4$, cái thứ nhất bằng 2 và cái thứ hai bằng $\frac18$. Thay vào đó, kí hiệu này hợp với các phép lặp của Chương 5: $f^2 = f \circ f$, và $f^{-1}$ là hàm số làm ngược lại một lần $f$. Ta viết số nghịch đảo là $\frac{1}{f(x)}$ hay $\big(f(x)\big)^{-1}$, có dấu ngoặc.
+Số $-1$ trong $f^{-1}$ không phải là số mũ của giá trị. Với $f(x) = 2x$, hàm số ngược là $f^{-1}(x) = \frac x2$, nhưng số nghịch đảo là $\frac{1}{f(x)} = \frac{1}{2x}$. Tại $x = 4$, cái thứ nhất bằng 2 và cái thứ hai bằng $\frac18$. Thay vào đó, ký hiệu này hợp với các phép lặp của Chương 5: $f^2 = f \circ f$, và $f^{-1}$ là hàm số làm ngược lại một lần $f$. Ta viết số nghịch đảo là $\frac{1}{f(x)}$ hay $\big(f(x)\big)^{-1}$, có dấu ngoặc.
 :::
 
 ::: check chk:finv-inverse

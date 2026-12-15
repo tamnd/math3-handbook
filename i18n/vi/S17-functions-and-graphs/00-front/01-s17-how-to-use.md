@@ -20,7 +20,7 @@ Mười hai chương tạo thành bốn nhóm.
 
 1. Hàm số. Chương 1 định nghĩa một hàm số, tập xác định và tập giá trị của nó, và đồ thị của nó. Chương 2 dịch chuyển các đồ thị: nó tịnh tiến, co giãn và lấy đối xứng chúng. Chương 3 nói về các đồ thị có trục đối xứng hay tâm đối xứng, đó là các hàm số chẵn và các hàm số lẻ. Chương 4 nghiên cứu giá trị tuyệt đối và các hàm số cho bởi nhiều công thức.
 2. Hàm số mới từ hàm số cũ. Chương 5 đặt hai hàm số nối tiếp nhau, và Chương 6 chạy một hàm số theo chiều ngược lại.
-3. Đa thức. Chương 7 chia một đa thức cho một đa thức khác, như khi bạn chia các số tự nhiên có dư. Chương 8 chứng minh định lí Bézout và định lí về nghiệm và nhân tử, và Chương 9 tìm các nghiệm hữu tỉ của một đa thức có hệ số nguyên.
+3. Đa thức. Chương 7 chia một đa thức cho một đa thức khác, như khi bạn chia các số tự nhiên có dư. Chương 8 chứng minh định lý Bézout và định lý về nghiệm và nhân tử, và Chương 9 tìm các nghiệm hữu tỉ của một đa thức có hệ số nguyên.
 4. Đồ thị và bất phương trình. Chương 10 vẽ phác đồ thị của các đa thức, và Chương 11 vẽ phác đồ thị của các hàm phân thức. Chương 12 dùng dấu của một hàm số để giải bất phương trình.
 
 Hãy đọc các chương theo thứ tự này. Các Chương 7 đến 9 chỉ dùng Chương 1 và đại số của S15, nên một người đọc thích đa thức hơn hình vẽ có thể đọc chúng ngay sau Chương 1.
@@ -40,9 +40,9 @@ Chương nào cũng có cùng các phần.
 
 ## Chứng minh
 
-Trong cuốn sách này, mỗi mệnh đề đều đi kèm một chứng minh. Phần lớn các chứng minh là những phép tính ngắn trong đó mỗi dòng có một lí do: một tính chất của phép tính, một định nghĩa, hay một mệnh đề mà ta đã chứng minh trước đó. Một chứng minh về một đồ thị là một chứng minh về các con số. Chẳng hạn, “đồ thị của $y = f(x - 2)$ là đồ thị của $y = f(x)$ dịch sang phải 2 đơn vị” là một mệnh đề về các điểm $(x, y)$ của hai tập hợp. Chương 2 chứng minh nó bằng tọa độ của các điểm này. Một hình vẽ giúp bạn tìm ra ý tưởng của một chứng minh, nhưng bản thân chứng minh nằm ở các tọa độ.
+Trong cuốn sách này, mỗi mệnh đề đều đi kèm một chứng minh. Phần lớn các chứng minh là những phép tính ngắn trong đó mỗi dòng có một lý do: một tính chất của phép tính, một định nghĩa, hay một mệnh đề mà ta đã chứng minh trước đó. Một chứng minh về một đồ thị là một chứng minh về các con số. Chẳng hạn, “đồ thị của $y = f(x - 2)$ là đồ thị của $y = f(x)$ dịch sang phải 2 đơn vị” là một mệnh đề về các điểm $(x, y)$ của hai tập hợp. Chương 2 chứng minh nó bằng tọa độ của các điểm này. Một hình vẽ giúp bạn tìm ra ý tưởng của một chứng minh, nhưng bản thân chứng minh nằm ở các tọa độ.
 
-Khi giải một bài tập, hãy viết cả các lí do của bạn. Một đáp số có lí do cho người đọc biết vì sao nó đúng.
+Khi giải một bài tập, hãy viết cả các lý do của bạn. Một đáp số có lý do cho người đọc biết vì sao nó đúng.
 
 ## Những thứ cần có bên cạnh
 

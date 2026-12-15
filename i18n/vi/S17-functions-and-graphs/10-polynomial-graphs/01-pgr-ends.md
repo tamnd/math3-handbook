@@ -28,7 +28,7 @@ Với $p(x) = x^3 - 4x^2 + x + 6$ ta được $C = 6$ và $R = 2 \cdot 3 \cdot 6
 
 ## Dáng điệu ở hai đầu
 
-Ta nói $p(x)$ dần tới vô cùng khi $x$ dần tới vô cùng nếu $p(x)$ trở nên lớn hơn mọi số cho trước với mọi $x$ đủ lớn. Bằng kí hiệu, $p(x) \to \infty$ khi $x \to \infty$. Tương tự, $p(x) \to -\infty$ có nghĩa là $p(x)$ trở nên nhỏ hơn mọi số âm cho trước.
+Ta nói $p(x)$ dần tới vô cùng khi $x$ dần tới vô cùng nếu $p(x)$ trở nên lớn hơn mọi số cho trước với mọi $x$ đủ lớn. Bằng ký hiệu, $p(x) \to \infty$ khi $x \to \infty$. Tương tự, $p(x) \to -\infty$ có nghĩa là $p(x)$ trở nên nhỏ hơn mọi số âm cho trước.
 
 ::: definition def:pgr-end-behaviour (Dáng điệu ở hai đầu)
 Dáng điệu ở hai đầu của một hàm số $f$ mô tả các giá trị của nó khi $x$ dương và lớn, và khi $x$ âm và có giá trị tuyệt đối lớn. Với một đa thức, nó cho biết ở mỗi đầu $f(x) \to \infty$ hay $f(x) \to -\infty$.
@@ -87,7 +87,7 @@ Cho $p = a x^m + (\text{các hạng tử bậc thấp hơn})$ và $q = b x^k + (
 
 ## Nhìn từ xa
 
-@fig:pgr-zoom cho thấy $p(x) = x^3 - 4x^2 + x + 6 = (x + 1)(x - 2)(x - 3)$ và đường bậc ba $y = x^3$ trong hai khung nhìn. Gần gốc tọa độ chúng khác nhau nhiều: $p$ có ba nghiệm và hai chỗ đổi chiều. Trong một khung nhìn lớn hơn nhiều, hai đồ thị gần như trùng nhau. @lem:pgr-tail cho ta lí do: ở đó $p(x)$ nằm giữa $\frac12 x^3$ và $\frac32 x^3$, và thật ra gần $x^3$ hơn nhiều.
+@fig:pgr-zoom cho thấy $p(x) = x^3 - 4x^2 + x + 6 = (x + 1)(x - 2)(x - 3)$ và đường bậc ba $y = x^3$ trong hai khung nhìn. Gần gốc tọa độ chúng khác nhau nhiều: $p$ có ba nghiệm và hai chỗ đổi chiều. Trong một khung nhìn lớn hơn nhiều, hai đồ thị gần như trùng nhau. @lem:pgr-tail cho ta lý do: ở đó $p(x)$ nằm giữa $\frac12 x^3$ và $\frac32 x^3$, và thật ra gần $x^3$ hơn nhiều.
 
 ::: figure fig:pgr-zoom {fig=s17-pgr-zoom width=1}
 (a) Gần gốc tọa độ, $y = (x + 1)(x - 2)(x - 3)$ (nét liền) và $y = x^3$ (nét đứt) trông khác nhau. (b) Trong khung nhìn từ $-40$ đến $40$, với các giá trị tính bằng nghìn, hai đồ thị gần như là cùng một đường cong.
@@ -100,5 +100,5 @@ Dáng điệu ở hai đầu không cho biết gì về phần giữa của đ�
 ::: check chk:pgr-ends
 1. Cho biết dáng điệu ở hai đầu của $5 - 3x + x^4$, của $7x - 2x^5$ và của $(2 - x)^3 (x + 1)$.
 2. Với $p(x) = 2x^3 - 6x^2 + 4$, hãy tìm các số $C$ và $R$ của @lem:pgr-tail. Bổ đề cho biết gì về dấu của $p(-7)$?
-3. Một đa thức hướng lên ở cả hai đầu. Bậc của nó có thể là 5 không? Nó có thể không có nghiệm thực nào không? Hãy cho một ví dụ hoặc một lí do.
+3. Một đa thức hướng lên ở cả hai đầu. Bậc của nó có thể là 5 không? Nó có thể không có nghiệm thực nào không? Hãy cho một ví dụ hoặc một lý do.
 :::

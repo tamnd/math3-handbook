@@ -133,7 +133,7 @@ Cho $p(x) = x^3 + bx$ với một số thực $b$.
 :::
 
 ::: exercise exr:pgr-parity {level=4 source=oconnor1996a}
-Năm 1629, Albert Girard khẳng định rằng một phương trình bậc $n$ luôn có $n$ nghiệm. Gauss đưa ra chứng minh đầu tiên cho một định lí loại này vào năm 1799. Hãy dùng sự kiện của S23 (@thm:fta-fundamental) ở dạng sau: mọi đa thức thực là tích của một hằng số, các nhân tử bậc nhất và các tam thức bậc hai $x^2 + bx + d$ với $b^2 - 4d < 0$.
+Năm 1629, Albert Girard khẳng định rằng một phương trình bậc $n$ luôn có $n$ nghiệm. Gauss đưa ra chứng minh đầu tiên cho một định lý loại này vào năm 1799. Hãy dùng sự kiện của S23 (@thm:fta-fundamental) ở dạng sau: mọi đa thức thực là tích của một hằng số, các nhân tử bậc nhất và các tam thức bậc hai $x^2 + bx + d$ với $b^2 - 4d < 0$.
 
 (a) Chứng minh rằng số nghiệm thực của một đa thức thực bậc $n$, đếm kể cả bội, có cùng tính chẵn lẻ với $n$.
 

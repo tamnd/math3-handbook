@@ -64,7 +64,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pdiv-check
-$(x - 1)\left(3x^2 + x + 2\right) = 3x^3 + x^2 + 2x - 3x^2 - x - 2 = 3x^3 - 2x^2 + x - 2$, và $-2 - 3 = -5$. Thương là $3x^2 + x + 2$ và dư là $-3$. Lí do là sự duy nhất trong @thm:pdiv-division, vì $-3$ có bậc 0, nhỏ hơn 1.
+$(x - 1)\left(3x^2 + x + 2\right) = 3x^3 + x^2 + 2x - 3x^2 - x - 2 = 3x^3 - 2x^2 + x - 2$, và $-2 - 3 = -5$. Thương là $3x^2 + x + 2$ và dư là $-3$. Lý do là sự duy nhất trong @thm:pdiv-division, vì $-3$ có bậc 0, nhỏ hơn 1.
 :::
 
 ::: solution exr:pdiv-which-remainder

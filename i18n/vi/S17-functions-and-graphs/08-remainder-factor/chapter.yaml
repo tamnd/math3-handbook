@@ -1,4 +1,4 @@
-title: "Định lí Bézout và định lí về nghiệm và nhân tử"
+title: "Định lý Bézout và định lý về nghiệm và nhân tử"
 budget: 27
 concepts: [remainder-theorem, factor-theorem, zero-polynomial, undetermined-coefficients, interpolating-polynomial]
 figures: [s17-rft-opening, s17-rft-shift, s17-rft-two-remainders, s17-rft-cubic-factors, s17-rft-powers, s17-rft-root-counts, s17-rft-horizontal, s17-rft-agree, s17-rft-lagrange, s17-rft-powers-of-two]

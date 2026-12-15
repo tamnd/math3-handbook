@@ -54,7 +54,7 @@ Giải $x^4 - 5x^2 + 4 = 0$.
 Ở đây vế trái là $g(f(x))$ với $f(x) = x^2$ và $g(u) = u^2 - 5u + 4 = (u - 1)(u - 4)$. Phương trình bên ngoài $g(u) = 0$ có các nghiệm $u = 1$ và $u = 4$. Các phương trình bên trong $x^2 = 1$ và $x^2 = 4$ cho $x = \pm 1$ và $x = \pm 2$. Vậy có bốn nghiệm: $-2$, $-1$, 1 và 2.
 :::
 
-Hàm số bên trong có thể là bất kì hàm số nào. Khi cùng một biểu thức xuất hiện nhiều lần trong một phương trình, nó là một lựa chọn tốt cho hàm số bên trong.
+Hàm số bên trong có thể là bất kỳ hàm số nào. Khi cùng một biểu thức xuất hiện nhiều lần trong một phương trình, nó là một lựa chọn tốt cho hàm số bên trong.
 
 ::: example ex:fcomp-substitute (Một biểu thức lặp lại)
 Giải $(x^2 - 2x)^2 - 2(x^2 - 2x) - 3 = 0$.

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:eo-classify {level=1}
-Hãy quyết định mỗi hàm số là chẵn, lẻ hay không chẵn không lẻ trên tập xác định tự nhiên của nó. Nêu lí do.
+Hãy quyết định mỗi hàm số là chẵn, lẻ hay không chẵn không lẻ trên tập xác định tự nhiên của nó. Nêu lý do.
 
 (a) $x^4 - 2x^2$ (b) $x^5 + 3x$ (c) $x^2 + x$ (d) $7$ (e) $\frac{1}{x^3}$ (f) $x^3 + 1$
 :::
@@ -33,7 +33,7 @@ Những tập nào sau đây là đối xứng?
 :::
 
 ::: exercise exr:eo-pair {level=1}
-Cho $f(x) = x^3 - x^2 - x + 2$. Chứng tỏ rằng $f(1) = f(-1)$. Hàm số $f$ có chẵn không? Nêu lí do.
+Cho $f(x) = x^3 - x^2 - x + 2$. Chứng tỏ rằng $f(1) = f(-1)$. Hàm số $f$ có chẵn không? Nêu lý do.
 :::
 
 ::: exercise exr:eo-fractions {level=2}

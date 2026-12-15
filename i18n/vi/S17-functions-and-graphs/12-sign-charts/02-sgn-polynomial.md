@@ -21,7 +21,7 @@ Chẳng hạn, $x^2 > 4$ là một bất phương trình đa thức, vì nó tr�
 Để giải một bất phương trình đa thức, ta làm theo bốn bước.
 
 1. Chuyển mọi hạng tử sang vế trái, để vế phải bằng 0.
-2. Phân tích hoàn toàn vế trái thành nhân tử. Định lí về nghiệm và nhân tử (@thm:rft-factor) và định lí về nghiệm hữu tỉ (@thm:rrt-rational-root) tìm ra các nhân tử bậc nhất. Một số nhân tử bậc hai vô nghiệm; ta xử lí chúng ở phần dưới.
+2. Phân tích hoàn toàn vế trái thành nhân tử. Định lý về nghiệm và nhân tử (@thm:rft-factor) và định lý về nghiệm hữu tỉ (@thm:rrt-rational-root) tìm ra các nhân tử bậc nhất. Một số nhân tử bậc hai vô nghiệm; ta xử lý chúng ở phần dưới.
 3. Lập bảng xét dấu của các nhân tử.
 4. Đọc tập nghiệm từ hàng cuối. Với $>$ và $<$, lấy các khoảng mở có dấu đúng. Với $\ge$ và $\le$, thêm các nghiệm của đa thức.
 

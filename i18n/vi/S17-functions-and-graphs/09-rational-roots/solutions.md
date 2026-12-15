@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:rrt-cubics
 1. $(t + 1)^3 - 3(t + 1)^2 + 4(t + 1) - 2 = t^3 + t$. Nghiệm thực duy nhất của nó là $t = 0$, vì $t^3 + t = t\left(t^2 + 1\right)$. Vậy $x = 1$ là một nghiệm, và là nghiệm thực duy nhất.
-2. $D = 2^2 + (-2)^3 = -4 < 0$, nên định lí không áp dụng được. Các nghiệm khả dĩ là $\pm 1$, $\pm 2$ và $\pm 4$, và $8 - 12 + 4 = 0$, nên 2 là một nghiệm.
+2. $D = 2^2 + (-2)^3 = -4 < 0$, nên định lý không áp dụng được. Các nghiệm khả dĩ là $\pm 1$, $\pm 2$ và $\pm 4$, và $8 - 12 + 4 = 0$, nên 2 là một nghiệm.
 3. $\left(1 + \sqrt{2}\right)^3 = 1 + 3\sqrt{2} + 6 + 2\sqrt{2} = 7 + 5\sqrt{2}$, và tương tự $\left(1 - \sqrt{2}\right)^3 = 7 - 5\sqrt{2}$. Ở đây $D = 49 + 1 = 50$ và $\sqrt{50} = 5\sqrt{2}$. Vậy công thức cho $\left(1 + \sqrt{2}\right) + \left(1 - \sqrt{2}\right) = 2$. Thử lại: $8 + 6 - 14 = 0$.
 :::
 

@@ -12,7 +12,7 @@ Bây giờ ta gộp các sự kiện của ba mục đầu lại với nhau. M�
 
 Để vẽ phác đồ thị của một đa thức $p$:
 
-1. Phân tích $p$ thành nhân tử đến mức có thể: dùng nhân tử chung, định lí về nghiệm và nhân tử và định lí về nghiệm hữu tỉ (@thm:rrt-rational-root).
+1. Phân tích $p$ thành nhân tử đến mức có thể: dùng nhân tử chung, định lý về nghiệm và nhân tử và định lý về nghiệm hữu tỉ (@thm:rrt-rational-root).
 2. Liệt kê các nghiệm thực cùng với bội của chúng.
 3. Tính tung độ giao điểm với trục $y$, tức là $p(0)$.
 4. Tìm dáng điệu ở hai đầu từ hạng tử cao nhất (@thm:pgr-ends).

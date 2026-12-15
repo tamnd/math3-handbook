@@ -6,10 +6,10 @@ translator: agent
 reviewed_by: ""
 ---
 
-1. Định lí Bézout: dư của phép chia một đa thức $p$ cho $x - a$ là giá trị $p(a)$, nên $p(x) = (x - a)\,q(x) + p(a)$.
+1. Định lý Bézout: dư của phép chia một đa thức $p$ cho $x - a$ là giá trị $p(a)$, nên $p(x) = (x - a)\,q(x) + p(a)$.
 2. Dư của $p$ khi chia cho $ax - b$, với $a \ne 0$, là $p\left(\frac{b}{a}\right)$, giá trị tại nghiệm của số chia.
 3. Với một số chia $(x - a)(x - b)$ trong đó $a \ne b$, dư là $cx + d$, và các giá trị $p(a)$ và $p(b)$ cho hai phương trình để tìm $c$ và $d$.
-4. Định lí về nghiệm và nhân tử: $x - a$ là một nhân tử của $p$ khi và chỉ khi $p(a) = 0$.
+4. Định lý về nghiệm và nhân tử: $x - a$ là một nhân tử của $p$ khi và chỉ khi $p(a) = 0$.
 5. Nếu $a_1, \ldots, a_k$ là các nghiệm khác nhau của $p$, thì $(x - a_1) \cdots (x - a_k)$ là một nhân tử của $p$.
 6. Một đa thức không có nghiệm thì không có nhân tử bậc 1, nhưng nó có thể có các nhân tử bậc cao hơn, chẳng hạn $x^4 + 4 = \left(x^2 + 2x + 2\right)\left(x^2 - 2x + 2\right)$.
 7. Đa thức không có mọi hệ số bằng 0 và nhận mọi số làm nghiệm. Một đa thức bậc $n \ge 0$ có nhiều nhất $n$ nghiệm khác nhau.

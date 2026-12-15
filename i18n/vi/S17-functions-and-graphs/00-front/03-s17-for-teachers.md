@@ -10,7 +10,7 @@ Cuốn sách này dành cho học sinh năm thứ mười và mười một ở 
 
 ## Cuốn sách dạy gì
 
-Cuốn sách xây dựng hàm số như một đối tượng. Chương 1 đưa ra định nghĩa: một tập xác định, một quy tắc, và một giá trị duy nhất cho mỗi đầu vào. Các Chương 2 đến 4 thay đổi đồ thị bằng cách thay đổi công thức, và chứng minh mỗi thay đổi bằng tọa độ của các điểm. Các Chương 5 và 6 kết hợp các hàm số và chạy chúng theo chiều ngược lại. Các Chương 7 đến 9 trở lại với đa thức: phép chia có dư, định lí Bézout, định lí về nghiệm và nhân tử, và định lí về nghiệm hữu tỉ. Các Chương 10 đến 12 nối hai nửa với nhau: đại số của đa thức cho ta hình dạng đồ thị của chúng, và các đồ thị giúp giải bất phương trình.
+Cuốn sách xây dựng hàm số như một đối tượng. Chương 1 đưa ra định nghĩa: một tập xác định, một quy tắc, và một giá trị duy nhất cho mỗi đầu vào. Các Chương 2 đến 4 thay đổi đồ thị bằng cách thay đổi công thức, và chứng minh mỗi thay đổi bằng tọa độ của các điểm. Các Chương 5 và 6 kết hợp các hàm số và chạy chúng theo chiều ngược lại. Các Chương 7 đến 9 trở lại với đa thức: phép chia có dư, định lý Bézout, định lý về nghiệm và nhân tử, và định lý về nghiệm hữu tỉ. Các Chương 10 đến 12 nối hai nửa với nhau: đại số của đa thức cho ta hình dạng đồ thị của chúng, và các đồ thị giúp giải bất phương trình.
 
 Ở cuối sách, học sinh vẽ phác được đồ thị của một hàm đa thức hay một hàm phân thức từ công thức của nó, cùng các nghiệm, các dấu, dáng điệu ở hai đầu và các tiệm cận của nó. Học sinh cũng tìm được hàm số ngược khi nó tồn tại, và nói được vì sao nó không tồn tại trong các trường hợp còn lại.
 

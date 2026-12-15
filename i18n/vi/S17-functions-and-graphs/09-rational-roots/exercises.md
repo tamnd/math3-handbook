@@ -121,14 +121,14 @@ Trong cuộc đối thoại Theaetetus, Plato kể rằng Theodorus xứ Cyrene 
 
 (b) Chứng minh câu trả lời của bạn ở (a) bằng @thm:rrt-roots.
 
-(c) Chứng minh rằng $\sqrt{3}$ là vô tỉ mà không dùng định lí về nghiệm hữu tỉ. Hãy dùng một phân số tối giản $\frac{p}{q}$ và @prop:prm-euclid, như trong chứng minh cho $\sqrt{2}$ ở F1.
+(c) Chứng minh rằng $\sqrt{3}$ là vô tỉ mà không dùng định lý về nghiệm hữu tỉ. Hãy dùng một phân số tối giản $\frac{p}{q}$ và @prop:prm-euclid, như trong chứng minh cho $\sqrt{2}$ ở F1.
 
 (d) Vì sao chứng minh ở (c) không dùng được cho $\sqrt{4}$?
 :::
 
 ## Cùng trao đổi
 
-1. Bạn của bạn nói: “Định lí về nghiệm hữu tỉ cho ta các nghiệm của một đa thức.” Định lí cho ta điều gì, và không cho ta điều gì?
+1. Bạn của bạn nói: “Định lý về nghiệm hữu tỉ cho ta các nghiệm của một đa thức.” Định lý cho ta điều gì, và không cho ta điều gì?
 2. Những đa thức nào có danh sách nghiệm khả dĩ ngắn, và những đa thức nào có danh sách dài? Hãy so sánh $x^3 + 5x - 1$ với $12x^3 + 5x - 30$.
 3. Hãy so sánh chứng minh rằng $\sqrt{2}$ là vô tỉ trong F1 với chứng minh trong Mục 4. Chứng minh nào dễ thay đổi hơn để dùng cho $\sqrt[3]{7}$?
 4. Với một đa thức bậc ba, khi nào việc tìm nghiệm hữu tỉ tốt hơn công thức Cardano, và khi nào công thức tốt hơn?

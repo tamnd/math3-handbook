@@ -6,11 +6,11 @@ translator: agent
 reviewed_by: ""
 ---
 
-Đồ thị của $y = -2(x + 1)^2 + 3$ là một parabol. Ta có thể tìm đỉnh của nó bằng cách của S15, nhưng ta cũng có thể nhìn thấy toàn bộ đồ thị cùng một lúc. Nó là parabol $y = x^2$ sau bốn phép biến đổi: một phép tịnh tiến, một phép co giãn, một phép đối xứng và một phép tịnh tiến thứ hai. Trong mục này, ta chứng minh một định lí bao quát mọi cách kết hợp như vậy, và ta học thứ tự của các phép biến đổi.
+Đồ thị của $y = -2(x + 1)^2 + 3$ là một parabol. Ta có thể tìm đỉnh của nó bằng cách của S15, nhưng ta cũng có thể nhìn thấy toàn bộ đồ thị cùng một lúc. Nó là parabol $y = x^2$ sau bốn phép biến đổi: một phép tịnh tiến, một phép co giãn, một phép đối xứng và một phép tịnh tiến thứ hai. Trong mục này, ta chứng minh một định lý bao quát mọi cách kết hợp như vậy, và ta học thứ tự của các phép biến đổi.
 
-## Một định lí cho mọi phép biến đổi
+## Một định lý cho mọi phép biến đổi
 
-Mọi phép biến đổi của chương này thay đổi một điểm $(p, q)$ theo một quy tắc có dạng $x \mapsto$ (số) $\cdot\, x +$ (số) trên mỗi tọa độ. Định lí tiếp theo gộp chúng lại với nhau.
+Mọi phép biến đổi của chương này thay đổi một điểm $(p, q)$ theo một quy tắc có dạng $x \mapsto$ (số) $\cdot\, x +$ (số) trên mỗi tọa độ. Định lý tiếp theo gộp chúng lại với nhau.
 
 ::: theorem thm:tr-combined (Kết hợp các phép biến đổi)
 Cho $f$ là một hàm số, cho $a \ne 0$, $b \ne 0$, $h$ và $k$ là các số, và đặt
@@ -26,11 +26,11 @@ Lấy $(p, q)$ trên đồ thị của $f$, nên $p$ thuộc tập xác định 
 Bây giờ lấy $(c, r)$ trên đồ thị của $g$. Đặt $p = b(c - h)$. Khi đó $p$ thuộc tập xác định của $f$. Đặt $q = f(p)$. Khi đó $r = g(c) = a f(p) + k = aq + k$, và $\frac{p}{b} + h = (c - h) + h = c$. Vậy $(c, r)$ là điểm $\left(\frac{p}{b} + h, aq + k\right)$ với một điểm $(p, q)$ nào đó của đồ thị của $f$.
 :::
 
-Các định lí trước là các trường hợp đặc biệt. Phép tịnh tiến theo phương thẳng đứng ứng với $a = b = 1$ và $h = 0$. Phép tịnh tiến theo phương ngang ứng với $a = b = 1$ và $k = 0$. Các phép co giãn ứng với $h = k = 0$, và các phép đối xứng ứng với $a = -1$ hoặc $b = -1$.
+Các định lý trước là các trường hợp đặc biệt. Phép tịnh tiến theo phương thẳng đứng ứng với $a = b = 1$ và $h = 0$. Phép tịnh tiến theo phương ngang ứng với $a = b = 1$ và $k = 0$. Các phép co giãn ứng với $h = k = 0$, và các phép đối xứng ứng với $a = -1$ hoặc $b = -1$.
 
 ## Thứ tự của các phép biến đổi
 
-Định lí cũng cho ta thứ tự. Hoành độ mới $\frac{p}{b} + h$ nhận được từ $p$ qua hai bước: trước hết chia cho $b$, rồi cộng $h$. Tung độ mới $aq + k$ nhận được từ $q$ qua hai bước: trước hết nhân với $a$, rồi cộng $k$. Vậy theo mỗi phương, phép co giãn, cùng với phép đối xứng của nó khi hệ số âm, được thực hiện trước phép tịnh tiến. Các phép biến đổi theo phương ngang và các phép biến đổi theo phương thẳng đứng tác động lên những tọa độ khác nhau, nên chúng không ảnh hưởng tới nhau.
+Định lý cũng cho ta thứ tự. Hoành độ mới $\frac{p}{b} + h$ nhận được từ $p$ qua hai bước: trước hết chia cho $b$, rồi cộng $h$. Tung độ mới $aq + k$ nhận được từ $q$ qua hai bước: trước hết nhân với $a$, rồi cộng $k$. Vậy theo mỗi phương, phép co giãn, cùng với phép đối xứng của nó khi hệ số âm, được thực hiện trước phép tịnh tiến. Các phép biến đổi theo phương ngang và các phép biến đổi theo phương thẳng đứng tác động lên những tọa độ khác nhau, nên chúng không ảnh hưởng tới nhau.
 
 ::: example ex:tr-parabola-steps
 Vẽ $y = -2(x + 1)^2 + 3$. Ở đây $f(x) = x^2$, $a = -2$, $b = 1$, $h = -1$ và $k = 3$. Điểm $(p, q)$ đi tới $(p - 1, -2q + 3)$. @fig:tr-steps cho thấy các bước.
@@ -80,7 +80,7 @@ Các phép biến đổi đầu vào không phải lúc nào cũng cho cùng m�
 
 ## Mọi parabol là một parabol
 
-Định lí cho thấy mọi parabol có cùng một hình dạng, ở những tỉ lệ khác nhau.
+Định lý cho thấy mọi parabol có cùng một hình dạng, ở những tỉ lệ khác nhau.
 
 ::: proposition prop:tr-all-parabolas (Một hình dạng cho mọi parabol)
 Cho $a \ne 0$. Đồ thị của $y = ax^2 + bx + c$ là ảnh của đồ thị của $y = x^2$ qua một phép co giãn theo phương thẳng đứng với hệ số $|a|$, một phép đối xứng qua trục $x$ khi $a < 0$, và hai phép tịnh tiến.

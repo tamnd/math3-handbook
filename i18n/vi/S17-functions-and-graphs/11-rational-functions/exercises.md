@@ -141,7 +141,7 @@ Cho $f = \frac pq$ với $p$ và $q$ có cùng bậc $n \ge 1$. Chứng minh r�
 :::
 
 ::: exercise exr:rfn-hobbes {level=4 source=miller2026a}
-Apollonius dùng từ tiếng Hy Lạp chỉ đường tiệm cận cho bất kì những đường nào không gặp nhau. Năm 1656, Hobbes viết rằng các đường tiệm cận “cứ tiến lại gần hơn và gần hơn nữa, nhưng không bao giờ chạm nhau”.
+Apollonius dùng từ tiếng Hy Lạp chỉ đường tiệm cận cho bất kỳ những đường nào không gặp nhau. Năm 1656, Hobbes viết rằng các đường tiệm cận “cứ tiến lại gần hơn và gần hơn nữa, nhưng không bao giờ chạm nhau”.
 
 (a) Kiểm tra mô tả của Hobbes với đường cong $y = \frac1x$ và hai đường tiệm cận của nó.
 
@@ -157,4 +157,4 @@ Apollonius dùng từ tiếng Hy Lạp chỉ đường tiệm cận cho bất k�
 1. Đường tiệm cận là một đường thẳng mà đồ thị tiến gần tới. Đồ thị có “gần” một đường thẳng không khi độ lệch là 0.001? Vì sao định nghĩa nói về mọi $\varepsilon$ thay vì một số nhỏ cụ thể?
 2. Một máy tính vẽ đồ thị của $\frac{x - 1}{x^2 - 4}$ và nối các nhánh bằng những đoạn thẳng dốc đứng tại $x = \pm 2$. Vì sao điều này xảy ra, và làm sao bạn biết từ công thức rằng những đoạn thẳng đó là sai?
 3. Mô hình cái bể cũng cho một công thức với các thời điểm âm. Nhánh trái của đồ thị có ý nghĩa gì không, nếu có thì là gì?
-4. Các điểm bị khuyết không nhìn thấy được trên một hình vẽ tạo bởi các điểm ảnh. Có nên coi một hàm số có điểm bị khuyết là khác với hàm số không có điểm bị khuyết đó không? Hãy đưa ra lí lẽ cho cả hai câu trả lời.
+4. Các điểm bị khuyết không nhìn thấy được trên một hình vẽ tạo bởi các điểm ảnh. Có nên coi một hàm số có điểm bị khuyết là khác với hàm số không có điểm bị khuyết đó không? Hãy đưa ra lý lẽ cho cả hai câu trả lời.

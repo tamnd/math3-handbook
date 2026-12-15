@@ -59,7 +59,7 @@ $$ f^{n + 1}(x) - p = f\big(f^n(x)\big) - p = a\big(f^n(x) - p\big) = a \cdot a^
 Vậy công thức đúng với $n + 1$. Theo quy nạp, nó đúng với mọi $n \ge 1$.
 :::
 
-Định lí nói rằng mỗi lần chạy $f$ nhân khoảng cách tới $p$ với $|a|$. Với $|a| < 1$, khoảng cách co lại, và các giá trị lặp ngày càng gần $p$. Với $|a| > 1$, khoảng cách tăng lên, và các giá trị lặp đi ra xa $p$, trừ khi chúng bắt đầu tại $p$. Với $a < 0$, dấu của $x_n - p$ đổi ở mỗi bước, nên các giá trị lặp nhảy từ một phía của $p$ sang phía kia. @ex:fcomp-iterates có $a = 2$ và $p = -1$, và thật vậy $f^n(0) + 1 = 2^n$.
+Định lý nói rằng mỗi lần chạy $f$ nhân khoảng cách tới $p$ với $|a|$. Với $|a| < 1$, khoảng cách co lại, và các giá trị lặp ngày càng gần $p$. Với $|a| > 1$, khoảng cách tăng lên, và các giá trị lặp đi ra xa $p$, trừ khi chúng bắt đầu tại $p$. Với $a < 0$, dấu của $x_n - p$ đổi ở mỗi bước, nên các giá trị lặp nhảy từ một phía của $p$ sang phía kia. @ex:fcomp-iterates có $a = 2$ và $p = -1$, và thật vậy $f^n(0) + 1 = 2^n$.
 
 ::: example ex:fcomp-tank (Một bể nước)
 Một bể chứa 100 lít nước. Mỗi ngày một nửa lượng nước được dùng, rồi 10 lít được đổ thêm vào. Sau $n$ ngày trong bể có bao nhiêu nước?

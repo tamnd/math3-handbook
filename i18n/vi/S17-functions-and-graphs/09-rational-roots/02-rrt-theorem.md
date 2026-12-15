@@ -1,5 +1,5 @@
 ---
-title: "Định lí về nghiệm hữu tỉ"
+title: "Định lý về nghiệm hữu tỉ"
 source: content/S17-functions-and-graphs/09-rational-roots/02-rrt-theorem.md
 source_hash: "7bf1895c"
 translator: agent
@@ -32,10 +32,10 @@ Bây giờ $Pb'$ là ước của $cPm'$, nên $cPm' = Pb'e$ với một số ng
 
 Ta dùng bổ đề nhiều lần liên tiếp. Nếu $b$ và $c$ nguyên tố cùng nhau và $b$ là ước của $c^km$, thì bổ đề cho $b$ là ước của $c^{k-1}m$, rồi $b$ là ước của $c^{k-2}m$, và sau $k$ bước thì $b$ là ước của $m$.
 
-## Định lí
+## Định lý
 
-::: theorem thm:rrt-rational-root (Định lí về nghiệm hữu tỉ)
-Cho $f(x) = a_nx^n + a_{n-1}x^{n-1} + \cdots + a_1x + a_0$ là một đa thức với hệ số nguyên, với $n \ge 1$ và $a_n \ne 0$. Cho $p$ và $q$ là các số nguyên nguyên tố cùng nhau với $q > 0$. Nếu $\frac{p}{q}$ là một nghiệm của $f$, thì $p$ là ước của hạng tử tự do $a_0$, và $q$ là ước của hệ số cao nhất $a_n$. Mệnh đề này là **định lí về nghiệm hữu tỉ**.
+::: theorem thm:rrt-rational-root (Định lý về nghiệm hữu tỉ)
+Cho $f(x) = a_nx^n + a_{n-1}x^{n-1} + \cdots + a_1x + a_0$ là một đa thức với hệ số nguyên, với $n \ge 1$ và $a_n \ne 0$. Cho $p$ và $q$ là các số nguyên nguyên tố cùng nhau với $q > 0$. Nếu $\frac{p}{q}$ là một nghiệm của $f$, thì $p$ là ước của hạng tử tự do $a_0$, và $q$ là ước của hệ số cao nhất $a_n$. Mệnh đề này là **định lý về nghiệm hữu tỉ**.
 :::
 
 ::: proof
@@ -50,7 +50,7 @@ $$ a_np^n = -q\left(a_{n-1}p^{n-1} + a_{n-2}p^{n-2}q + \cdots + a_0q^{n-1}\right
 Vậy $q$ là ước của $a_np^n$. Vì $q$ và $p$ nguyên tố cùng nhau, @lem:rrt-coprime, dùng $n$ lần, cho $q$ là ước của $a_n$.
 :::
 
-Mỗi số hữu tỉ có thể viết thành một phân số tối giản $\frac{p}{q}$ với $q > 0$ (@prop:gcl-simplest). Vậy định lí cho một danh sách hữu hạn chứa mọi nghiệm hữu tỉ: các phân số $\pm\frac{p}{q}$, trong đó $p$ là một ước dương của $a_0$ và $q$ là một ước dương của $a_n$. Ở đây ta cần $a_0 \ne 0$. Nếu $a_0 = 0$, trước hết ta đặt nhân tử $x$ ra ngoài, như trong Mục 1.
+Mỗi số hữu tỉ có thể viết thành một phân số tối giản $\frac{p}{q}$ với $q > 0$ (@prop:gcl-simplest). Vậy định lý cho một danh sách hữu hạn chứa mọi nghiệm hữu tỉ: các phân số $\pm\frac{p}{q}$, trong đó $p$ là một ước dương của $a_0$ và $q$ là một ước dương của $a_n$. Ở đây ta cần $a_0 \ne 0$. Nếu $a_0 = 0$, trước hết ta đặt nhân tử $x$ ra ngoài, như trong Mục 1.
 
 ::: example ex:rrt-opening-list (Phương trình mở đầu)
 Với $f(x) = 2x^3 + 3x^2 - 8x + 3$, tử số $p$ là ước của 3 và mẫu số $q$ là ước của 2. Với $p \in \{1, 3\}$ và $q \in \{1, 2\}$ và cả hai dấu, ta được tám nghiệm khả dĩ, được sắp xếp trong @fig:rrt-candidates:
@@ -73,7 +73,7 @@ Cho $f$ là một đa thức monic với hệ số nguyên. Khi đó mỗi nghi�
 :::
 
 ::: proof
-Viết một nghiệm hữu tỉ thành phân số tối giản $\frac{p}{q}$ với $q > 0$. Theo @thm:rrt-rational-root, $q$ là ước của hệ số cao nhất 1. Vậy $q = 1$, và nghiệm là số nguyên $p$. Nếu $a_0 \ne 0$, thì $p$ là ước của $a_0$ theo cùng định lí đó.
+Viết một nghiệm hữu tỉ thành phân số tối giản $\frac{p}{q}$ với $q > 0$. Theo @thm:rrt-rational-root, $q$ là ước của hệ số cao nhất 1. Vậy $q = 1$, và nghiệm là số nguyên $p$. Nếu $a_0 \ne 0$, thì $p$ là ước của $a_0$ theo cùng định lý đó.
 :::
 
 ::: example ex:rrt-monic (Một đa thức bậc ba monic không có nghiệm hữu tỉ)
@@ -89,11 +89,11 @@ Cho $f(x) = x^3 - 3x + 1$. Theo @cor:rrt-monic, một nghiệm hữu tỉ là m�
 ## Phân số tối giản
 
 ::: example ex:rrt-lowest-terms (Một phản ví dụ: một phân số chưa tối giản)
-Số $\frac{2}{4}$ là một nghiệm của $f(x) = 2x - 1$. Nhưng tử số 2 không phải là ước của hạng tử tự do $-1$, và mẫu số 4 không phải là ước của hệ số cao nhất 2. Điều này không mâu thuẫn với định lí, vì $\frac{2}{4}$ chưa tối giản. Ở dạng tối giản nó là $\frac{1}{2}$, và 1 là ước của $-1$ và 2 là ước của 2.
+Số $\frac{2}{4}$ là một nghiệm của $f(x) = 2x - 1$. Nhưng tử số 2 không phải là ước của hạng tử tự do $-1$, và mẫu số 4 không phải là ước của hệ số cao nhất 2. Điều này không mâu thuẫn với định lý, vì $\frac{2}{4}$ chưa tối giản. Ở dạng tối giản nó là $\frac{1}{2}$, và 1 là ước của $-1$ và 2 là ước của 2.
 :::
 
 ::: pitfall pit:rrt-candidates-not-roots (Một nghiệm khả dĩ không phải là một nghiệm)
-Định lí cho một danh sách các số có thể là nghiệm. Nó không nói rằng số nào trong đó là nghiệm. Với $x^3 - 3x + 1$ danh sách là $\pm 1$, và không số nào là nghiệm. Mỗi nghiệm khả dĩ đều phải được thử. Nếu không nghiệm khả dĩ nào qua được phép thử, thì đa thức không có nghiệm hữu tỉ. Nó vẫn có thể có nghiệm vô tỉ.
+Định lý cho một danh sách các số có thể là nghiệm. Nó không nói rằng số nào trong đó là nghiệm. Với $x^3 - 3x + 1$ danh sách là $\pm 1$, và không số nào là nghiệm. Mỗi nghiệm khả dĩ đều phải được thử. Nếu không nghiệm khả dĩ nào qua được phép thử, thì đa thức không có nghiệm hữu tỉ. Nó vẫn có thể có nghiệm vô tỉ.
 :::
 
 ::: check chk:rrt-theorem

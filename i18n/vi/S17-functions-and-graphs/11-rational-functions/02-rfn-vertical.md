@@ -61,7 +61,7 @@ Tại $a = -2$: $k = 1$, $s(x) = x - 2$ và $\frac{p(-2)}{s(-2)} = \frac{-1}{-4}
 
 ## Điểm bị khuyết
 
-Khi $p(a) = 0$ và $q(a) = 0$, định lí không cho biết gì. Khi đó $x - a$ là một nhân tử chung của $p$ và $q$ (@thm:rft-factor), và ta có thể giản ước nó. Ta giản ước cho tới khi không còn nghiệm chung nào.
+Khi $p(a) = 0$ và $q(a) = 0$, định lý không cho biết gì. Khi đó $x - a$ là một nhân tử chung của $p$ và $q$ (@thm:rft-factor), và ta có thể giản ước nó. Ta giản ước cho tới khi không còn nghiệm chung nào.
 
 ::: theorem thm:rfn-lowest (Dạng tối giản)
 Cho $f(x) = \frac{p(x)}{q(x)}$, trong đó $p$ và $q$ là các đa thức và không đa thức nào là đa thức không. Khi đó có các đa thức $p_1$ và $q_1$ không có nghiệm chung sao cho:
@@ -71,7 +71,7 @@ Cho $f(x) = \frac{p(x)}{q(x)}$, trong đó $p$ và $q$ là các đa thức và k
 :::
 
 ::: proof
-Nếu $p$ và $q$ không có nghiệm chung, lấy $p_1 = p$ và $q_1 = q$. Nếu không, gọi $a$ là một nghiệm chung. Theo định lí về nghiệm và nhân tử, $p(x) = (x - a)u(x)$ và $q(x) = (x - a)v(x)$. Với $x$ thuộc tập xác định, $q(x) \ne 0$, nên $x \ne a$ và $v(x) \ne 0$, và
+Nếu $p$ và $q$ không có nghiệm chung, lấy $p_1 = p$ và $q_1 = q$. Nếu không, gọi $a$ là một nghiệm chung. Theo định lý về nghiệm và nhân tử, $p(x) = (x - a)u(x)$ và $q(x) = (x - a)v(x)$. Với $x$ thuộc tập xác định, $q(x) \ne 0$, nên $x \ne a$ và $v(x) \ne 0$, và
 $$ \frac{p(x)}{q(x)} = \frac{(x - a)u(x)}{(x - a)v(x)} = \frac{u(x)}{v(x)}. $$
 Mọi nghiệm của $v$ đều là nghiệm của $q$. Bậc của $v$ nhỏ hơn bậc của $q$ một đơn vị. Lặp lại bước này với $u$ và $v$. Mỗi bước làm giảm bậc của mẫu số, nên sau hữu hạn bước không còn nghiệm chung nào.
 :::

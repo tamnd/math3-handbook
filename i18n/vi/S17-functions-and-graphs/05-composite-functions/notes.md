@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Leonhard Euler lần đầu dùng kí hiệu $f(x)$ năm 1734 [@miller2026fn]. Richard Dedekind, trong một công trình năm 1888, mô tả một hàm số như một ánh xạ từ một tập hợp vào một tập hợp khác. Ở đó ông đưa ra phép lấy hợp của các ánh xạ, ánh xạ đồng nhất và các đơn ánh [@miller2026fn]. @exr:fcomp-dedekind dùng các ý tưởng của ông.
+Leonhard Euler lần đầu dùng ký hiệu $f(x)$ năm 1734 [@miller2026fn]. Richard Dedekind, trong một công trình năm 1888, mô tả một hàm số như một ánh xạ từ một tập hợp vào một tập hợp khác. Ở đó ông đưa ra phép lấy hợp của các ánh xạ, ánh xạ đồng nhất và các đơn ánh [@miller2026fn]. @exr:fcomp-dedekind dùng các ý tưởng của ông.
 
 G. H. Hardy dùng tên “composite function” trong cuốn sách A Course of Pure Mathematics năm 1908 của ông, cùng với tên “function of a function”. Ông theo tên tiếng Pháp “fonction composée” [@miller2026c].
 

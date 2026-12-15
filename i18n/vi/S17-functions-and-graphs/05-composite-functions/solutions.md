@@ -16,7 +16,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fcomp-order
-1. $(f \circ g)(x) = 2(x - 3) = 2x - 6$ và $(g \circ f)(x) = 2x - 3$. Chúng không bằng nhau với bất kì $x$ nào, vì $-6 \ne -3$.
+1. $(f \circ g)(x) = 2(x - 3) = 2x - 6$ và $(g \circ f)(x) = 2x - 3$. Chúng không bằng nhau với bất kỳ $x$ nào, vì $-6 \ne -3$.
 2. Có. $b(c - 1) = 3 \cdot (-3) = -9$ và $d(a - 1) = (-3) \cdot 3 = -9$. Cả hai hàm hợp đều là $-8x - 9$.
 3. $(h \circ g \circ f)(x) = \frac{1}{(x + 1)^2}$ với $x \ne -1$, và $(f \circ g \circ h)(x) = \frac{1}{x^2} + 1$ với $x \ne 0$.
 :::
@@ -80,9 +80,9 @@ $(f \circ g)(0) = f(4) = 2$, $(f \circ g)(4) = f(2) = 3$, $(g \circ f)(2) = g(3)
 :::
 
 ::: solution exr:fcomp-commute
-(a) Theo @prop:fcomp-linear-commute với $a = 2$ và $b = 1$, điều kiện là $1 \cdot (c - 1) = d \cdot 1$, nên $d = c - 1$. Các hàm số là $g(x) = cx + c - 1$ với $c$ bất kì, chẳng hạn $3x + 2$ và $-x - 2$.
+(a) Theo @prop:fcomp-linear-commute với $a = 2$ và $b = 1$, điều kiện là $1 \cdot (c - 1) = d \cdot 1$, nên $d = c - 1$. Các hàm số là $g(x) = cx + c - 1$ với $c$ bất kỳ, chẳng hạn $3x + 2$ và $-x - 2$.
 
-(b) $g(-1) = -c + c - 1 = -1$. Lí do: cho $g$ giao hoán với $f$. Khi đó $f(g(-1)) = g(f(-1)) = g(-1)$, vì $f(-1) = -1$. Vậy $g(-1)$ là một điểm bất động của $f$. Theo @thm:fcomp-linear-iterate, điểm bất động duy nhất của $f$ là $-1$, nên $g(-1) = -1$.
+(b) $g(-1) = -c + c - 1 = -1$. Lý do: cho $g$ giao hoán với $f$. Khi đó $f(g(-1)) = g(f(-1)) = g(-1)$, vì $f(-1) = -1$. Vậy $g(-1)$ là một điểm bất động của $f$. Theo @thm:fcomp-linear-iterate, điểm bất động duy nhất của $f$ là $-1$, nên $g(-1) = -1$.
 :::
 
 ::: solution exr:fcomp-range
@@ -132,7 +132,7 @@ $(f \circ g)(0) = f(4) = 2$, $(f \circ g)(4) = f(2) = 3$, $(g \circ f)(2) = g(3)
 :::
 
 ::: hint exr:fcomp-involution
-(a) Nhân cả tử số và mẫu số của $f(f(x))$ với $x - 1$. Cũng kiểm tra rằng $f(x) \ne 1$ với mọi $x$, để $f(f(x))$ xác định. (b) $f(f(x)) = a^2 x + ab + b$. Bạn cần $a^2 = 1$ và $b(a + 1) = 0$. Các câu trả lời là $f(x) = x$ và $f(x) = -x + b$ với $b$ bất kì.
+(a) Nhân cả tử số và mẫu số của $f(f(x))$ với $x - 1$. Cũng kiểm tra rằng $f(x) \ne 1$ với mọi $x$, để $f(f(x))$ xác định. (b) $f(f(x)) = a^2 x + ab + b$. Bạn cần $a^2 = 1$ và $b(a + 1) = 0$. Các câu trả lời là $f(x) = x$ và $f(x) = -x + b$ với $b$ bất kỳ.
 :::
 
 ::: hint exr:fcomp-cycle

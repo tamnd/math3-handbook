@@ -26,7 +26,7 @@ Phép biến đổi này là một **phép tịnh tiến theo phương ngang**. 
 
 ## Vì sao dấu có vẻ sai
 
-Chứng minh cho ta lí do. Đồ thị của $g$ phải đạt tại $a + h$ độ cao mà $f$ đạt tại $a$. Đầu vào của $g$ phải lớn hơn $h$ để đầu vào của $f$ bằng $a$. Vậy $g$ chậm hơn $h$ đơn vị, và một đồ thị chậm hơn thì nằm bên phải. Một cách kiểm tra tốt là dùng một điểm. Hãy hỏi: “$g$ làm ở đâu điều mà $f$ làm tại 0?” Câu trả lời là tại nơi $x - h = 0$, tức là tại $x = h$.
+Chứng minh cho ta lý do. Đồ thị của $g$ phải đạt tại $a + h$ độ cao mà $f$ đạt tại $a$. Đầu vào của $g$ phải lớn hơn $h$ để đầu vào của $f$ bằng $a$. Vậy $g$ chậm hơn $h$ đơn vị, và một đồ thị chậm hơn thì nằm bên phải. Một cách kiểm tra tốt là dùng một điểm. Hãy hỏi: “$g$ làm ở đâu điều mà $f$ làm tại 0?” Câu trả lời là tại nơi $x - h = 0$, tức là tại $x = h$.
 
 ::: example ex:tr-shape-right
 @fig:tr-right cho thấy đồ thị của $y = f(x - 2)$ với hàm số $f$ của @fig:tr-shape. Điểm cao nhất $(-1, 3)$ của $f$ di chuyển tới $(1, 3)$, vì $1 - 2 = -1$. Điểm thấp nhất $(1, 0)$ di chuyển tới $(3, 0)$. Tập xác định $[-3, 3]$ trở thành $[-1, 5]$: đầu vào $x$ được chấp nhận khi $-3 \le x - 2 \le 3$, tức là khi $-1 \le x \le 5$. Tập giá trị vẫn là $[0, 3]$.
@@ -46,14 +46,14 @@ Hàm số $g(x) = \sqrt{x + 2}$ là $f(x - h)$ với $f(x) = \sqrt x$ và $h = -
 
 ## Hai phép tịnh tiến cùng lúc
 
-Dạng đỉnh $y = a(x - h)^2 + k$ của S15 dùng cả hai phép tịnh tiến. S15 đã chứng minh rằng đồ thị của nó là đồ thị của $y = ax^2$ được dịch sang phải $h$ đơn vị và lên trên $k$ đơn vị (@prop:par-vertex-form). Hai định lí của chương này nay chứng minh điều đó cho mọi hàm số.
+Dạng đỉnh $y = a(x - h)^2 + k$ của S15 dùng cả hai phép tịnh tiến. S15 đã chứng minh rằng đồ thị của nó là đồ thị của $y = ax^2$ được dịch sang phải $h$ đơn vị và lên trên $k$ đơn vị (@prop:par-vertex-form). Hai định lý của chương này nay chứng minh điều đó cho mọi hàm số.
 
 ::: proposition prop:tr-shifts-commute (Hai phép tịnh tiến)
 Đặt $g(x) = f(x - h) + k$. Một điểm $(a, b)$ nằm trên đồ thị của $f$ khi và chỉ khi $(a + h, b + k)$ nằm trên đồ thị của $g$. Kết quả là như nhau nếu ta dịch lên trên trước rồi dịch sang phải, hoặc dịch sang phải trước rồi dịch lên trên.
 :::
 
 ::: proof
-Đặt $u(x) = f(x - h)$. Khi đó $g(x) = u(x) + k$. Theo @thm:tr-horizontal, $(a, b)$ nằm trên đồ thị của $f$ khi và chỉ khi $(a + h, b)$ nằm trên đồ thị của $u$. Theo @thm:tr-vertical, điều này đúng khi và chỉ khi $(a + h, b + k)$ nằm trên đồ thị của $g$. Theo thứ tự ngược lại, đặt $w(x) = f(x) + k$. Khi đó $g(x) = w(x - h)$, và cùng hai định lí đó cho cùng các điểm.
+Đặt $u(x) = f(x - h)$. Khi đó $g(x) = u(x) + k$. Theo @thm:tr-horizontal, $(a, b)$ nằm trên đồ thị của $f$ khi và chỉ khi $(a + h, b)$ nằm trên đồ thị của $u$. Theo @thm:tr-vertical, điều này đúng khi và chỉ khi $(a + h, b + k)$ nằm trên đồ thị của $g$. Theo thứ tự ngược lại, đặt $w(x) = f(x) + k$. Khi đó $g(x) = w(x - h)$, và cùng hai định lý đó cho cùng các điểm.
 :::
 
 ::: example ex:tr-delay

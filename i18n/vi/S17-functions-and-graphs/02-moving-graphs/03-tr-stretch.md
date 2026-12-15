@@ -44,7 +44,7 @@ Lấy $(p, q)$ trên đồ thị của $f$, nên $q = f(p)$. Số $x = \frac{p}{
 Bây giờ lấy $(c, q)$ trên đồ thị của $g$. Đặt $p = bc$. Khi đó $p$ thuộc tập xác định của $f$ và $q = g(c) = f(bc) = f(p)$. Vậy $(p, q)$ nằm trên đồ thị của $f$, và $(c, q) = \left(\frac{p}{b}, q\right)$.
 :::
 
-Phép biến đổi này là một **phép co giãn theo phương ngang** với hệ số $\frac1b$. Khoảng cách từ mỗi điểm tới trục $y$ được nhân với $\frac1b$. Vậy $f(2x)$ co đồ thị lại còn một nửa bề rộng, và $f\left(\frac{x}{2}\right)$ kéo giãn nó tới gấp đôi bề rộng. Lí do giống như đối với các phép tịnh tiến. Hàm số $f(2x)$ làm tại $x = 1$ điều mà $f$ làm tại 2. Nó sớm hơn, và mọi sự kiện xảy ra tại một nửa đầu vào. Các điểm trên trục $y$ không di chuyển. Tập giá trị không thay đổi, và tập xác định được nhân với $\frac1b$.
+Phép biến đổi này là một **phép co giãn theo phương ngang** với hệ số $\frac1b$. Khoảng cách từ mỗi điểm tới trục $y$ được nhân với $\frac1b$. Vậy $f(2x)$ co đồ thị lại còn một nửa bề rộng, và $f\left(\frac{x}{2}\right)$ kéo giãn nó tới gấp đôi bề rộng. Lý do giống như đối với các phép tịnh tiến. Hàm số $f(2x)$ làm tại $x = 1$ điều mà $f$ làm tại 2. Nó sớm hơn, và mọi sự kiện xảy ra tại một nửa đầu vào. Các điểm trên trục $y$ không di chuyển. Tập giá trị không thay đổi, và tập xác định được nhân với $\frac1b$.
 
 ::: example ex:tr-shape-wide
 @fig:tr-hstretch cho thấy $y = f(2x)$ và $y = f\left(\frac x2\right)$. Với $f(2x)$, điểm $(-1, 3)$ đi tới $\left(-\frac12, 3\right)$, và tập xác định $[-3, 3]$ trở thành $\left[-\frac32, \frac32\right]$: đầu vào $x$ được chấp nhận khi $-3 \le 2x \le 3$. Với $f\left(\frac x2\right)$, điểm $(-1, 3)$ đi tới $(-2, 3)$ và tập xác định trở thành $[-6, 6]$. Tập giá trị vẫn là $[0, 3]$ trong cả hai trường hợp.

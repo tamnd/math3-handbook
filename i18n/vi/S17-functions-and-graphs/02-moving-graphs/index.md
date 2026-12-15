@@ -14,10 +14,10 @@ Một quả bóng được ném lên từ mặt đất, và một quả bóng th
 
 Một thay đổi nhỏ trong công thức thường cho một phép biến đổi đơn giản của đồ thị. Cộng một số vào đầu ra, và đồ thị dịch lên hoặc xuống. Cộng một số vào đầu vào, và đồ thị dịch sang trái hoặc sang phải. Nhân đầu ra hoặc đầu vào với một số, và đồ thị bị kéo giãn hoặc co lại. Đổi một dấu, và đồ thị được lấy đối xứng qua một trục. Với các phép biến đổi này, ta có thể vẽ một đồ thị mới từ một đồ thị đã biết. Một hình vẽ của $y = x^2$ cho ta hình vẽ của mọi parabol, và một hình vẽ của $y = \frac1x$ cho ta hình vẽ của nhiều phân thức.
 
-Các phép biến đổi đầu vào có một điều bất ngờ. Đồ thị của $f(x - 3)$ dịch sang phải 3 đơn vị, và đồ thị của $f(2x)$ trở nên hẹp hơn. Trong chương này, ta chứng minh từng quy tắc, để điều bất ngờ này có một lí do rõ ràng. Ta cũng học thứ tự của nhiều phép biến đổi liên tiếp.
+Các phép biến đổi đầu vào có một điều bất ngờ. Đồ thị của $f(x - 3)$ dịch sang phải 3 đơn vị, và đồ thị của $f(2x)$ trở nên hẹp hơn. Trong chương này, ta chứng minh từng quy tắc, để điều bất ngờ này có một lý do rõ ràng. Ta cũng học thứ tự của nhiều phép biến đổi liên tiếp.
 
 ::: note {for=teachers}
-Mục 1 chứng minh phép tịnh tiến theo phương thẳng đứng và giới thiệu hàm số $f$ có đồ thị là đường gấp khúc mà cả chương sẽ biến đổi. Mục 2 chứng minh phép tịnh tiến theo phương ngang; hãy dành thời gian cho lí do của dấu, với phép thử “hàm số mới làm ở đâu điều mà $f$ làm tại 0?”. Mục 3 xét hai phép co giãn và cho thấy rằng với các lũy thừa, chúng trùng nhau. Mục 4 xét hai phép đối xứng và phép quay nửa vòng, chuẩn bị cho hàm số chẵn và hàm số lẻ của Chương 3. Mục 5 chứng minh một định lí cho $a f(b(x - h)) + k$ và rút ra thứ tự của các phép biến đổi từ đó. Lỗi đọc $f(2x - 6)$ thành một phép tịnh tiến 6 đơn vị là lỗi thường gặp nhất của chương.
+Mục 1 chứng minh phép tịnh tiến theo phương thẳng đứng và giới thiệu hàm số $f$ có đồ thị là đường gấp khúc mà cả chương sẽ biến đổi. Mục 2 chứng minh phép tịnh tiến theo phương ngang; hãy dành thời gian cho lý do của dấu, với phép thử “hàm số mới làm ở đâu điều mà $f$ làm tại 0?”. Mục 3 xét hai phép co giãn và cho thấy rằng với các lũy thừa, chúng trùng nhau. Mục 4 xét hai phép đối xứng và phép quay nửa vòng, chuẩn bị cho hàm số chẵn và hàm số lẻ của Chương 3. Mục 5 chứng minh một định lý cho $a f(b(x - h)) + k$ và rút ra thứ tự của các phép biến đổi từ đó. Lỗi đọc $f(2x - 6)$ thành một phép tịnh tiến 6 đơn vị là lỗi thường gặp nhất của chương.
 :::
 
 ## Mục tiêu
@@ -32,4 +32,4 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ Chương 1, bạn cần đồ thị của một hàm số (@def:dom-graph), tập xác định và tập giá trị, và kí hiệu khoảng. Từ S15, bạn cần dạng đỉnh của một parabol (@def:par-vertex-form) và đồ thị của nó (@prop:par-vertex-form), đồ thị của $y = ax^2$ (@prop:par-ax2), và căn bậc hai. Từ S14, Chương 3, bạn cần đồ thị của $y = mx + b$.
+Từ Chương 1, bạn cần đồ thị của một hàm số (@def:dom-graph), tập xác định và tập giá trị, và ký hiệu khoảng. Từ S15, bạn cần dạng đỉnh của một parabol (@def:par-vertex-form) và đồ thị của nó (@prop:par-vertex-form), đồ thị của $y = ax^2$ (@prop:par-ax2), và căn bậc hai. Từ S14, Chương 3, bạn cần đồ thị của $y = mx + b$.

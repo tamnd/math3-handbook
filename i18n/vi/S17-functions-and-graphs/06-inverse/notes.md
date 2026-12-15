@@ -8,9 +8,9 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Những hàm số ngược đầu tiên có kí hiệu riêng là hàm số ngược của các hàm số lượng giác. Daniel Bernoulli viết A S. cho arcsin năm 1729. Leonhard Euler dùng A t năm 1736 và A sin năm 1737, và Joseph-Louis Lagrange viết arc. sin năm 1772 [@miller2026trig].
+Những hàm số ngược đầu tiên có ký hiệu riêng là hàm số ngược của các hàm số lượng giác. Daniel Bernoulli viết A S. cho arcsin năm 1729. Leonhard Euler dùng A t năm 1736 và A sin năm 1737, và Joseph-Louis Lagrange viết arc. sin năm 1772 [@miller2026trig].
 
-Số mũ $-1$ cho hàm số ngược đến từ John Herschel, trong một bài báo năm 1813 đăng trên tạp chí Philosophical Transactions. Một nhà giải tích tên là Burmann đã giải thích cùng kí hiệu này trước đó ở Đức [@miller2026trig]. @exr:finv-herschel cho thấy vì sao số mũ này phù hợp với các phép lặp của Chương 5.
+Số mũ $-1$ cho hàm số ngược đến từ John Herschel, trong một bài báo năm 1813 đăng trên tạp chí Philosophical Transactions. Một nhà giải tích tên là Burmann đã giải thích cùng ký hiệu này trước đó ở Đức [@miller2026trig]. @exr:finv-herschel cho thấy vì sao số mũ này phù hợp với các phép lặp của Chương 5.
 
 Tên “inverse function” (hàm số ngược) xuất hiện trong tiếng Anh năm 1816, trong bản dịch cuốn Differential and Integral Calculus của Lacroix. Ví dụ của nó là cặp $e^x$ và $\log x$ [@miller2026i]. Richard Dedekind, trong một công trình năm 1888, mô tả hàm số như các ánh xạ giữa các tập hợp và đưa ra các ánh xạ đơn ánh, tức là các hàm số đơn ánh của chúng ta [@miller2026fn]. Các tên đơn ánh, toàn ánh và song ánh (injection, surjection và bijection) đến từ nhóm Bourbaki, năm 1954 [@miller2026i].
 

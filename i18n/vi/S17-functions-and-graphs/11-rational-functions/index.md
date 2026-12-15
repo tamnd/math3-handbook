@@ -32,4 +32,4 @@ Sau chương này bạn có thể:
 
 ## Kiến thức cần có
 
-Từ Chương 1 bạn cần tập xác định tự nhiên (@def:dom-natural). Từ Chương 2 và Chương 3 bạn cần các đồ thị được dịch chuyển (@thm:tr-combined) và tính đối xứng qua một điểm (@thm:eo-centre). Từ Chương 7 bạn cần định lí về phép chia (@thm:pdiv-division), cách viết thành một đa thức cộng với một phân thức thực sự (@prop:pdiv-fraction), cận cho phân thức thực sự (@prop:pdiv-proper-small) và các nghiệm chung (@prop:pdiv-common-roots). Từ Chương 10 bạn cần bội của nghiệm, dấu của một đa thức ở gần một điểm (@lem:pgr-near) và bảng xét dấu (@thm:pgr-sign-between).
+Từ Chương 1 bạn cần tập xác định tự nhiên (@def:dom-natural). Từ Chương 2 và Chương 3 bạn cần các đồ thị được dịch chuyển (@thm:tr-combined) và tính đối xứng qua một điểm (@thm:eo-centre). Từ Chương 7 bạn cần định lý về phép chia (@thm:pdiv-division), cách viết thành một đa thức cộng với một phân thức thực sự (@prop:pdiv-fraction), cận cho phân thức thực sự (@prop:pdiv-proper-small) và các nghiệm chung (@prop:pdiv-common-roots). Từ Chương 10 bạn cần bội của nghiệm, dấu của một đa thức ở gần một điểm (@lem:pgr-near) và bảng xét dấu (@thm:pgr-sign-between).

@@ -27,7 +27,7 @@ Các hàm số $E$ và $O$ xác định trên $D$, vì $D$ đối xứng. Với 
 $$ E(-x) = \frac{f(-x) + f(x)}{2} = E(x), \qquad O(-x) = \frac{f(-x) - f(x)}{2} = -O(x). $$
 Vậy $E$ chẵn và $O$ lẻ. Ngoài ra $E(x) + O(x) = \frac{2f(x)}{2} = f(x)$.
 
-Cho $E_1$ chẵn và $O_1$ lẻ, với $f = E_1 + O_1$. Phép tính trước định lí cho thấy $E_1(x) = \frac{f(x) + f(-x)}{2} = E(x)$ và $O_1(x) = O(x)$ với mọi $x$. Vậy $E_1 = E$ và $O_1 = O$.
+Cho $E_1$ chẵn và $O_1$ lẻ, với $f = E_1 + O_1$. Phép tính trước định lý cho thấy $E_1(x) = \frac{f(x) + f(-x)}{2} = E(x)$ và $O_1(x) = O(x)$ với mọi $x$. Vậy $E_1 = E$ và $O_1 = O$.
 :::
 
 Hàm số $E$ là **phần chẵn** của $f$, và $O$ là **phần lẻ**. Phần chẵn là trung bình cộng của $f$ và ảnh của nó qua trục $y$. Phần lẻ là một nửa hiệu của chúng.

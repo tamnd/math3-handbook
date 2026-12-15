@@ -10,7 +10,7 @@ Các nghiệm của một đa thức là những điểm mà đồ thị của n
 
 ## Bội của một nghiệm
 
-Theo định lí về nghiệm và nhân tử (@thm:rft-factor), $a$ là một nghiệm của $p$ khi và chỉ khi $x - a$ là ước của $p$. Đôi khi một lũy thừa cao hơn của $x - a$ cũng là ước của $p$. Chẳng hạn,
+Theo định lý về nghiệm và nhân tử (@thm:rft-factor), $a$ là một nghiệm của $p$ khi và chỉ khi $x - a$ là ước của $p$. Đôi khi một lũy thừa cao hơn của $x - a$ cũng là ước của $p$. Chẳng hạn,
 $$ x^4 - 2x^3 + 2x - 1 = (x - 1)^3 (x + 1). $$
 Ở đây $(x - 1)^3$ là ước của đa thức, và thương $x + 1$ khác 0 tại $x = 1$.
 
@@ -47,7 +47,7 @@ Cho $a \ne b$, và cho $(x - b)^j$ là ước của $(x - a)^k q(x)$, trong đó
 :::
 
 ::: proof
-Ta dùng quy nạp theo $j$. Với $j = 0$ không có gì phải chứng minh. Cho $j \ge 1$, và giả sử bổ đề đúng với $j - 1$. Vì $x - b$ là ước của $(x - a)^k q(x)$, số $b$ là một nghiệm của đa thức này: $(b - a)^k q(b) = 0$. Vì $b - a \ne 0$, ta được $q(b) = 0$. Theo định lí về nghiệm và nhân tử, $q(x) = (x - b) q_1(x)$. Khi đó $(x - b)^j u(x) = (x - a)^k (x - b) q_1(x)$ với một đa thức $u$ nào đó. Giản ước một nhân tử $x - b$, như trong chứng minh của @prop:pgr-mult-unique: $(x - b)^{j - 1} u(x) = (x - a)^k q_1(x)$. Theo giả thiết quy nạp, $(x - b)^{j - 1}$ là ước của $q_1(x)$. Vậy $(x - b)^j$ là ước của $(x - b) q_1(x) = q(x)$.
+Ta dùng quy nạp theo $j$. Với $j = 0$ không có gì phải chứng minh. Cho $j \ge 1$, và giả sử bổ đề đúng với $j - 1$. Vì $x - b$ là ước của $(x - a)^k q(x)$, số $b$ là một nghiệm của đa thức này: $(b - a)^k q(b) = 0$. Vì $b - a \ne 0$, ta được $q(b) = 0$. Theo định lý về nghiệm và nhân tử, $q(x) = (x - b) q_1(x)$. Khi đó $(x - b)^j u(x) = (x - a)^k (x - b) q_1(x)$ với một đa thức $u$ nào đó. Giản ước một nhân tử $x - b$, như trong chứng minh của @prop:pgr-mult-unique: $(x - b)^{j - 1} u(x) = (x - a)^k q_1(x)$. Theo giả thiết quy nạp, $(x - b)^{j - 1}$ là ước của $q_1(x)$. Vậy $(x - b)^j$ là ước của $(x - b) q_1(x) = q(x)$.
 :::
 
 ::: theorem thm:pgr-count (Đếm nghiệm kể cả bội)
@@ -64,7 +64,7 @@ Chẳng hạn, $x^4 - 5x^3 + 6x^2 + 4x - 8$ có nghiệm bội ba 2 và nghiệm
 
 ## Cắt và tiếp xúc
 
-Gần một số mà tại đó một đa thức khác 0, đa thức giữ nguyên dấu. Đây là công cụ cho định lí chính của mục.
+Gần một số mà tại đó một đa thức khác 0, đa thức giữ nguyên dấu. Đây là công cụ cho định lý chính của mục.
 
 ::: lemma lem:pgr-near (Một đa thức giữ nguyên dấu gần một điểm)
 Cho $q$ là một đa thức với $q(a) \ne 0$. Khi đó có một số $\delta > 0$ sao cho $q(x)$ cùng dấu với $q(a)$ với mọi $x$ có $|x - a| < \delta$.

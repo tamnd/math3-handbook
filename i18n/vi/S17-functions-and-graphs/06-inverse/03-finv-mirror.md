@@ -27,7 +27,7 @@ Chẳng hạn, $f(x) = 2x + 3$ có $f(1) = 5$, nên $(1, 5)$ nằm trên đồ t
 :::
 
 ::: proof
-Nếu $a = b$, điểm đó nằm trên đường thẳng, và $(b, a) = (a, b)$ là ảnh đối xứng của chính nó. Giả sử $a \ne b$. Trung điểm của đoạn thẳng từ $(a, b)$ tới $(b, a)$ là $\left(\frac{a + b}{2}, \frac{a + b}{2}\right)$, và nó nằm trên đường thẳng $y = x$. Hệ số góc của đoạn thẳng là $\frac{a - b}{b - a} = -1$, và hệ số góc của đường thẳng $y = x$ là 1. Tích của hai hệ số góc là $-1$, nên đoạn thẳng vuông góc với đường thẳng, theo S14, Chương 5. Vậy đường thẳng $y = x$ là đường trung trực của đoạn thẳng, và $(b, a)$ là ảnh đối xứng của $(a, b)$. Câu thứ hai của định lí suy ra từ @prop:finv-swap.
+Nếu $a = b$, điểm đó nằm trên đường thẳng, và $(b, a) = (a, b)$ là ảnh đối xứng của chính nó. Giả sử $a \ne b$. Trung điểm của đoạn thẳng từ $(a, b)$ tới $(b, a)$ là $\left(\frac{a + b}{2}, \frac{a + b}{2}\right)$, và nó nằm trên đường thẳng $y = x$. Hệ số góc của đoạn thẳng là $\frac{a - b}{b - a} = -1$, và hệ số góc của đường thẳng $y = x$ là 1. Tích của hai hệ số góc là $-1$, nên đoạn thẳng vuông góc với đường thẳng, theo S14, Chương 5. Vậy đường thẳng $y = x$ là đường trung trực của đoạn thẳng, và $(b, a)$ là ảnh đối xứng của $(a, b)$. Câu thứ hai của định lý suy ra từ @prop:finv-swap.
 :::
 
 @fig:finv-mirror cho thấy các đường thẳng $y = 2x + 3$ và $y = \frac{x - 3}{2}$. Các điểm $(1, 5)$ và $(5, 1)$ đối xứng với nhau, và $(-1, 1)$ và $(1, -1)$ cũng vậy. Hai đường thẳng cắt nhau tại $(-3, -3)$, trên trục đối xứng.

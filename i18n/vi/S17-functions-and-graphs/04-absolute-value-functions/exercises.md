@@ -117,7 +117,7 @@ Chứng minh rằng $\lfloor x \rfloor + \left\lfloor x + \frac12 \right\rfloor 
 :::
 
 ::: exercise exr:abs-gauss {level=4 source=miller2026fn}
-Hàm phần nguyên có một lịch sử lâu dài trong lí thuyết số. Gauss dùng dấu ngoặc $[x]$ cho nó vào năm 1808, và Iverson đưa ra kí hiệu $\lfloor x \rfloor$ cùng cái tên floor vào năm 1962. Bài tập này đếm các thừa số 2 và 5 trong $100! = 1 \cdot 2 \cdot 3 \cdots 100$.
+Hàm phần nguyên có một lịch sử lâu dài trong lý thuyết số. Gauss dùng dấu ngoặc $[x]$ cho nó vào năm 1808, và Iverson đưa ra ký hiệu $\lfloor x \rfloor$ cùng cái tên floor vào năm 1962. Bài tập này đếm các thừa số 2 và 5 trong $100! = 1 \cdot 2 \cdot 3 \cdots 100$.
 
 (a) Giải thích vì sao số thừa số 2 trong $100!$ là $\left\lfloor \frac{100}{2} \right\rfloor + \left\lfloor \frac{100}{4} \right\rfloor + \left\lfloor \frac{100}{8} \right\rfloor + \dots$, và tính số đó.
 

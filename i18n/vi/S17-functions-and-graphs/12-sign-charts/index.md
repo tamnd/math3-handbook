@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Với những số $x$ nào thì
 $$ x^3 - 2x^2 - 5x + 6 > 0? $$
-Ta có thể thử vài số. Tại $x = 0$ giá trị là 6, tại $x = 2$ là $-4$, và tại $x = 4$ là 18. Nhưng vài lần thử không cho biết điều gì xảy ra giữa các điểm đã thử. Lối ra là phân tích thành nhân tử. Theo định lí về nghiệm và nhân tử của Chương 8,
+Ta có thể thử vài số. Tại $x = 0$ giá trị là 6, tại $x = 2$ là $-4$, và tại $x = 4$ là 18. Nhưng vài lần thử không cho biết điều gì xảy ra giữa các điểm đã thử. Lối ra là phân tích thành nhân tử. Theo định lý về nghiệm và nhân tử của Chương 8,
 $$ x^3 - 2x^2 - 5x + 6 = (x + 2)(x - 1)(x - 3). $$
 Mỗi nhân tử chỉ đổi dấu tại một điểm. Vì vậy ba điểm $-2$, 1 và 3 chia trục số thành bốn khoảng, và trên mỗi khoảng dấu của tích không thể thay đổi. Đáp số là $-2 < x < 1$ hoặc $x > 3$, như trong @fig:sgn-opening.
 
@@ -35,6 +35,6 @@ Sau chương này bạn có thể:
 
 ## Kiến thức cần có
 
-Bạn cần [[inequality|bất phương trình]] từ S11 và các phép biến đổi giữ nguyên hoặc làm đổi chiều bất đẳng thức (@prop:ine-moves). Bạn cần [[interval-of-numbers|khoảng]] và kí hiệu của chúng (@def:dom-interval), cùng [[natural-domain|tập xác định tự nhiên]] của một công thức (@def:dom-natural), từ Chương 1. Chương 1 cũng đã tìm dấu của $(x - a)(x - b)$ (@prop:dom-two-factors); chương này làm điều tương tự cho số nhân tử bất kì. Bạn cần định lí về nghiệm và nhân tử (@thm:rft-factor) và định lí về nghiệm hữu tỉ (@thm:rrt-rational-root) để phân tích một đa thức thành nhân tử. Từ S15 bạn cần [[discriminant|biệt thức]] và sự kiện rằng một tam thức bậc hai có biệt thức âm thì cùng dấu với hệ số cao nhất của nó (@prop:par-sign). Từ Chương 4 bạn cần [[absolute-value-function|giá trị tuyệt đối]] (@prop:abs-cases, @prop:abs-basic).
+Bạn cần [[inequality|bất phương trình]] từ S11 và các phép biến đổi giữ nguyên hoặc làm đổi chiều bất đẳng thức (@prop:ine-moves). Bạn cần [[interval-of-numbers|khoảng]] và ký hiệu của chúng (@def:dom-interval), cùng [[natural-domain|tập xác định tự nhiên]] của một công thức (@def:dom-natural), từ Chương 1. Chương 1 cũng đã tìm dấu của $(x - a)(x - b)$ (@prop:dom-two-factors); chương này làm điều tương tự cho số nhân tử bất kỳ. Bạn cần định lý về nghiệm và nhân tử (@thm:rft-factor) và định lý về nghiệm hữu tỉ (@thm:rrt-rational-root) để phân tích một đa thức thành nhân tử. Từ S15 bạn cần [[discriminant|biệt thức]] và sự kiện rằng một tam thức bậc hai có biệt thức âm thì cùng dấu với hệ số cao nhất của nó (@prop:par-sign). Từ Chương 4 bạn cần [[absolute-value-function|giá trị tuyệt đối]] (@prop:abs-cases, @prop:abs-basic).
 
 Chương 10 cho thấy đồ thị của một đa thức cắt hay tiếp xúc với trục $x$ tại một nghiệm như thế nào (@thm:pgr-cross-touch), và lập những bảng xét dấu đầu tiên cho đa thức (@thm:pgr-sign-between). Chương 11 vẽ đồ thị của các thương hai đa thức. Hai chương này cho hình ảnh minh họa nhiều kết quả của chương này, nhưng các chứng minh ở đây không dùng đến chúng.

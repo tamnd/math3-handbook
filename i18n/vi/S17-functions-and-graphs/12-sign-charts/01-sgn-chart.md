@@ -54,7 +54,7 @@ Các đường thẳng $y = 2x - 6$ và $y = 6 - 2x$. Cả hai cắt trục $x$ 
 
 ## Dấu không đổi giữa các nghiệm
 
-Định lí sau là nền tảng của cả chương. Các nghiệm trong định lí có thể trùng nhau.
+Định lý sau là nền tảng của cả chương. Các nghiệm trong định lý có thể trùng nhau.
 
 ::: theorem thm:sgn-constant (Một tích giữ nguyên dấu giữa các nghiệm)
 Cho
@@ -66,7 +66,7 @@ trong đó $c \ne 0$ và $r_1 \le r_2 \le \cdots \le r_n$. Đặt $r_0 = -\infty
 Lấy $x$ là một số thuộc $(r_k, r_{k+1})$, tức là $r_k < x < r_{k+1}$. Với $i \le k$ ta có $r_i \le r_k < x$, nên $x - r_i > 0$. Với $i \ge k + 1$ ta có $x < r_{k+1} \le r_i$, nên $x - r_i < 0$. Vậy có đúng $n - k$ thừa số trong $x - r_1, \ldots, x - r_n$ là số âm, và không thừa số nào bằng 0. Theo @prop:sgn-product, tích của chúng cùng dấu với $(-1)^{n-k}$. Khi đó $f(x)$, là tích này nhân với $c$, cùng dấu với $(-1)^{n-k}c$. Với $k = n$ số mũ bằng 0, và dấu là dấu của $c$.
 :::
 
-Nếu hai nghiệm bằng nhau, chẳng hạn $r_k = r_{k+1}$, thì khoảng $(r_k, r_{k+1})$ là rỗng, và định lí không nói gì về nó. Mục 2 xét những nghiệm lặp lại như vậy.
+Nếu hai nghiệm bằng nhau, chẳng hạn $r_k = r_{k+1}$, thì khoảng $(r_k, r_{k+1})$ là rỗng, và định lý không nói gì về nó. Mục 2 xét những nghiệm lặp lại như vậy.
 
 ::: corollary cor:sgn-alternate (Dấu đan xen tại các nghiệm đơn)
 Nếu các nghiệm trong @thm:sgn-constant đôi một khác nhau, $r_1 < r_2 < \cdots < r_n$, thì $f$ cùng dấu với $c$ trên $(r_n, \infty)$, và dấu của nó đổi tại mỗi nghiệm.

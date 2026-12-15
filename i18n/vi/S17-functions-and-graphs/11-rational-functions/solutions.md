@@ -147,5 +147,5 @@ Gợi ý. Viết $f = c + \frac rq$ như trong @prop:rfn-side. Đồ thị chỉ
 :::
 
 ::: solution exr:rfn-hobbes
-Gợi ý. (a) $\frac1x$ không bao giờ bằng 0, và đồ thị không có điểm nào với $x = 0$. Với $x > 0$, $\frac1x$ giảm, nên độ lệch nhỏ dần khi $x$ tăng. (b) Đồ thị gặp $y = 2$ tại $(2, 2)$ (@ex:rfn-cross), nên đồ thị chạm vào tiệm cận, trái với lời Hobbes. (c) Theo @prop:rfn-unique-line và phép chia, $f(x) - (mx + c) = \frac{r(x)}{q(x)}$. Nếu $r \ne 0$ thì nó chỉ có hữu hạn nghiệm; lấy $M$ lớn hơn tất cả các nghiệm đó. (d) Định nghĩa của cuốn sách cho phép có điểm gặp nhau, và chỉ đòi hỏi độ lệch nhỏ ở xa. Nhờ vậy các định lí của Mục 3 và Mục 4 đúng như đã phát biểu.
+Gợi ý. (a) $\frac1x$ không bao giờ bằng 0, và đồ thị không có điểm nào với $x = 0$. Với $x > 0$, $\frac1x$ giảm, nên độ lệch nhỏ dần khi $x$ tăng. (b) Đồ thị gặp $y = 2$ tại $(2, 2)$ (@ex:rfn-cross), nên đồ thị chạm vào tiệm cận, trái với lời Hobbes. (c) Theo @prop:rfn-unique-line và phép chia, $f(x) - (mx + c) = \frac{r(x)}{q(x)}$. Nếu $r \ne 0$ thì nó chỉ có hữu hạn nghiệm; lấy $M$ lớn hơn tất cả các nghiệm đó. (d) Định nghĩa của cuốn sách cho phép có điểm gặp nhau, và chỉ đòi hỏi độ lệch nhỏ ở xa. Nhờ vậy các định lý của Mục 3 và Mục 4 đúng như đã phát biểu.
 :::

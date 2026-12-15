@@ -16,9 +16,9 @@ Trong S15, Chương 6 ta đã chứng minh rằng một phương trình bậc ha
 **Đa thức không** là đa thức 0, có mọi hệ số đều bằng 0. Nó không có bậc. Mọi đa thức khác đều có một bậc $n \ge 0$, vì ở dạng chuẩn nó có một hệ số khác 0.
 :::
 
-Một số khác 0 như 5 là một đa thức bậc 0. Nó không có nghiệm nào cả. Đa thức không nhận mọi số làm nghiệm. Vậy các đa thức bậc 0 và đa thức không hành xử theo hai cách trái ngược nhau, và định lí dưới đây cần cụm từ “không phải là đa thức không”.
+Một số khác 0 như 5 là một đa thức bậc 0. Nó không có nghiệm nào cả. Đa thức không nhận mọi số làm nghiệm. Vậy các đa thức bậc 0 và đa thức không hành xử theo hai cách trái ngược nhau, và định lý dưới đây cần cụm từ “không phải là đa thức không”.
 
-## Định lí
+## Định lý
 
 ::: theorem thm:rft-at-most-n (Nhiều nhất n nghiệm)
 Cho $p$ là một đa thức bậc $n \ge 0$, nên $p$ không phải là đa thức không. Khi đó $p$ có nhiều nhất $n$ nghiệm khác nhau.
@@ -32,7 +32,7 @@ Vì $p$ khác 0, đa thức $s$ cũng khác 0. Tích $(x - a_1) \cdots (x - a_k)
 
 Với $n = 2$, đây lại chính là @prop:zp-at-most-two của S15. Chứng minh đó dùng tính chất tích bằng không cho hai nhân tử. Chứng minh ở trên dùng cùng tính chất đó, thông qua @cor:rft-distinct-roots, cho bất kỳ số nhân tử nào.
 
-Định lí cho một chặn trên. Nó không nói có bao nhiêu nghiệm. @fig:rft-root-counts cho thấy ba đa thức bậc ba: một đa thức có ba nghiệm, một đa thức có hai nghiệm và một đa thức chỉ có một nghiệm. Đa thức $x^2 + 1$ bậc 2 không có nghiệm nào cả.
+Định lý cho một chặn trên. Nó không nói có bao nhiêu nghiệm. @fig:rft-root-counts cho thấy ba đa thức bậc ba: một đa thức có ba nghiệm, một đa thức có hai nghiệm và một đa thức chỉ có một nghiệm. Đa thức $x^2 + 1$ bậc 2 không có nghiệm nào cả.
 
 ::: figure fig:rft-root-counts {fig=s17-rft-root-counts width=1}
 Ba đa thức bậc ba và các nghiệm của chúng. (a) $x^3 - x = x(x - 1)(x + 1)$ có ba nghiệm $-1$, 0 và 1. (b) $(x - 1)^2(x + 1)$ có hai nghiệm $-1$ và 1, và đồ thị tiếp xúc với trục tại 1. (c) $x^3 + x = x\left(x^2 + 1\right)$ chỉ có nghiệm 0.
@@ -68,7 +68,7 @@ Hệ quả cho ta một cách kiểm tra rằng một đồ thị không phải 
 
 ## Quá nhiều nghiệm
 
-Đôi khi ta biết một đa thức có nhiều nghiệm, nhưng không biết chính xác bậc của nó. Ta chỉ biết một chặn trên. Khi đó định lí nói rằng đa thức bằng 0.
+Đôi khi ta biết một đa thức có nhiều nghiệm, nhưng không biết chính xác bậc của nó. Ta chỉ biết một chặn trên. Khi đó định lý nói rằng đa thức bằng 0.
 
 ::: corollary cor:rft-zero (Quá nhiều nghiệm cho đa thức không)
 Cho $p$ là một đa thức bằng 0 hoặc có bậc nhiều nhất là $n$. Nếu $p$ có nhiều hơn $n$ nghiệm khác nhau, thì $p$ là đa thức không: mọi hệ số của nó đều bằng 0.
@@ -89,7 +89,7 @@ Hãy chứng minh $(x + 1)^2 - (x - 1)^2 - 4x$ là đa thức không mà không 
 :::
 
 ::: pitfall pit:rft-exactly-n
-Định lí nói “nhiều nhất $n$ nghiệm”, không phải “đúng $n$ nghiệm”. Đa thức bậc ba $x^3 + x$ có một nghiệm thực, và đa thức bậc hai $x^2 + 1$ không có nghiệm nào. Một đa thức bậc $n$ có thể có ít hơn $n$ nghiệm, nên một danh sách ít hơn $n$ nghiệm có thể đã đầy đủ. Nhưng khi bạn đã tìm được $n$ nghiệm thì không còn nghiệm nào nữa.
+Định lý nói “nhiều nhất $n$ nghiệm”, không phải “đúng $n$ nghiệm”. Đa thức bậc ba $x^3 + x$ có một nghiệm thực, và đa thức bậc hai $x^2 + 1$ không có nghiệm nào. Một đa thức bậc $n$ có thể có ít hơn $n$ nghiệm, nên một danh sách ít hơn $n$ nghiệm có thể đã đầy đủ. Nhưng khi bạn đã tìm được $n$ nghiệm thì không còn nghiệm nào nữa.
 :::
 
 ::: check chk:rft-at-most-n

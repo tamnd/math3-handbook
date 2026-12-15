@@ -16,7 +16,7 @@ Chứng minh này chỉ có ba dòng, và nó đúng cho nhiều số. Để ch�
 Một số thực $\alpha$ là một **số đại số** khi nó là một nghiệm của một đa thức với hệ số nguyên khác đa thức không.
 :::
 
-Chữ $\alpha$ là chữ cái Hy Lạp alpha. Mỗi số hữu tỉ $\frac{p}{q}$ là số đại số, vì nó là một nghiệm của $qx - p$. Các số $\sqrt{2}$ và $\sqrt[3]{5}$ là số đại số, vì là nghiệm của $x^2 - 2$ và $x^3 - 5$. Trong các ví dụ tiếp theo ta sẽ thấy $\sqrt{2} + \sqrt{3}$ và $1 + \sqrt{2}$ cũng là số đại số. Có những số thực không phải là số đại số. Chẳng hạn, có một định lí nói rằng $\pi$ không phải là số đại số, nhưng chứng minh của nó vượt xa phạm vi cuốn sách này.
+Chữ $\alpha$ là chữ cái Hy Lạp alpha. Mỗi số hữu tỉ $\frac{p}{q}$ là số đại số, vì nó là một nghiệm của $qx - p$. Các số $\sqrt{2}$ và $\sqrt[3]{5}$ là số đại số, vì là nghiệm của $x^2 - 2$ và $x^3 - 5$. Trong các ví dụ tiếp theo ta sẽ thấy $\sqrt{2} + \sqrt{3}$ và $1 + \sqrt{2}$ cũng là số đại số. Có những số thực không phải là số đại số. Chẳng hạn, có một định lý nói rằng $\pi$ không phải là số đại số, nhưng chứng minh của nó vượt xa phạm vi cuốn sách này.
 
 Vậy với một số đại số ta có một phép thử: nếu một đa thức với hệ số nguyên nhận số đó làm nghiệm, và không nghiệm khả dĩ nào của đa thức này là nghiệm, thì số đó là vô tỉ.
 
@@ -85,7 +85,7 @@ Vậy việc $\sqrt{2}$ và $\sqrt{3}$ là vô tỉ không chứng minh được
 :::
 
 ::: pitfall pit:rrt-integer-coeffs (Phép thử cần hệ số nguyên)
-Số $\sqrt{2}$ là một nghiệm của $x - \sqrt{2}$, và cả 1 lẫn $-1$ đều không phải là nghiệm của đa thức này. Điều này không chứng minh được gì, vì hệ số $-\sqrt{2}$ không phải là số nguyên. Định lí về nghiệm hữu tỉ cần hệ số nguyên. Nó cũng cần thử mọi nghiệm khả dĩ. Nếu hạng tử tự do là $-9$, thì thử $\pm 1$ là chưa đủ: các nghiệm khả dĩ $\pm 3$ và $\pm 9$ cũng phải được thử.
+Số $\sqrt{2}$ là một nghiệm của $x - \sqrt{2}$, và cả 1 lẫn $-1$ đều không phải là nghiệm của đa thức này. Điều này không chứng minh được gì, vì hệ số $-\sqrt{2}$ không phải là số nguyên. Định lý về nghiệm hữu tỉ cần hệ số nguyên. Nó cũng cần thử mọi nghiệm khả dĩ. Nếu hạng tử tự do là $-9$, thì thử $\pm 1$ là chưa đủ: các nghiệm khả dĩ $\pm 3$ và $\pm 9$ cũng phải được thử.
 :::
 
 ::: check chk:rrt-irrational

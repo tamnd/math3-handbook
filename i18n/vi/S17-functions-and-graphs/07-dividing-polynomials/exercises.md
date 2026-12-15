@@ -118,5 +118,5 @@ Tìm dư của $x^{100} + x^{50} + x^{10} + 1$ khi chia cho $x^2 + x + 1$. Gợi
 
 1. Bạn của bạn nói: “Phép chia đa thức theo cột là phép chia số theo cột mà không có nhớ.” Hãy tìm một ví dụ ủng hộ câu này.
 2. Vì sao dư của một phép chia cho $x - a$ luôn là một số? Hãy giải thích bằng bậc, rồi bằng sơ đồ Horner.
-3. Hãy so sánh định lí về phép chia cho các số tự nhiên và cho các đa thức. Trong mỗi trường hợp, điều gì làm cho dư “nhỏ”?
+3. Hãy so sánh định lý về phép chia cho các số tự nhiên và cho các đa thức. Trong mỗi trường hợp, điều gì làm cho dư “nhỏ”?
 4. Dự án: Lập một bảng tính thực hiện phép chia cho $x - a$ theo sơ đồ Horner. Chia $x^5 - 1$, $x^6 - 1$ và $x^{10} - 1$ cho $x - 1$. Bạn thấy quy luật gì trong các thương?

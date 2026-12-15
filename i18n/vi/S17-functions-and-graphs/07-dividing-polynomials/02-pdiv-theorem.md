@@ -1,5 +1,5 @@
 ---
-title: "Định lí về phép chia"
+title: "Định lý về phép chia"
 source: content/S17-functions-and-graphs/07-dividing-polynomials/02-pdiv-theorem.md
 source_hash: "d1532cde"
 translator: agent
@@ -38,9 +38,9 @@ $$ x^3 - 2x^2 - 5x + 6 = (x - 2)\left(x^2 - 4\right) + (-x - 2) $$
 (a) Đồ thị của $p(x) = x^3 - 2x^2 - 5x + 6$ và của $(x - 2)\left(x^2 - 5\right)$. Dư là $-4$, nên đồ thị thứ nhất là đồ thị thứ hai dịch xuống dưới 4 đơn vị. (b) Đồ thị của $2x^3 - 3x^2 + 4$ và của $\left(x^2 + 1\right)(2x - 3)$. Dư là $7 - 2x$, nên khoảng cách thay đổi theo $x$: nó bằng 9 tại $x = -1$ và bằng 3 tại $x = 2$.
 :::
 
-## Định lí về phép chia
+## Định lý về phép chia
 
-::: theorem thm:pdiv-division (Định lí về phép chia)
+::: theorem thm:pdiv-division (Định lý về phép chia)
 Cho $p$ và $d$ là các đa thức, với $d \ne 0$. Khi đó có các đa thức $q$ và $r$ với
 $$ p = d\,q + r, \qquad r = 0 \ \text{ hoặc } \ \text{(bậc của } r) < (\text{bậc của } d). $$
 Chỉ có một cặp $q$, $r$ như vậy.
