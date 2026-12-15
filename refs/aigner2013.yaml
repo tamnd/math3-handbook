@@ -1,0 +1,10 @@
+key: aigner2013
+type: book
+authors: [Martin Aigner]
+title: "Markov's Theorem and 100 Years of the Uniqueness Conjecture: A Mathematical Journey from Irrational Numbers to Perfect Matchings"
+publisher: Springer
+year: 2013
+isbn: 978-3-319-00887-5
+doi: 10.1007/978-3-319-00888-2
+open: false
+note: A book on the Markov numbers, the solutions of x^2 + y^2 + z^2 = 3xyz, and Markov's theorem on approximation by rationals. It states Frobenius's conjecture of 1913 that the largest entry of a Markov triple fixes the triple, still open.

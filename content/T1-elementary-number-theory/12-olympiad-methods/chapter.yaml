@@ -1,0 +1,5 @@
+title: 'Methods for olympiad problems'
+budget: 22
+concepts: [lifting-the-exponent, vieta-jumping, markov-triple, primitive-prime-divisor, zsigmondy-theorem]
+figures: [t1-oly-opening, t1-oly-orders, t1-oly-lte, t1-oly-vieta-descent, t1-oly-markov-tree, t1-oly-zsigmondy, t1-oly-cubes-mod-9, t1-oly-method-map]
+sources: [imo1964, imo1978, imo1981, imo1986, imo1988, imo1990, imo1999, imo2000, imo2003, imo2005, imo2006, imo2007, lucas1878, bang1886, zsigmondy1892, markov1879, markov1880, aigner2013, engel1998, djukic2006, booker2019, booker2021, catalan1844, mihailescu2004]

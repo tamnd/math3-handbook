@@ -1,0 +1,12 @@
+key: booker2019
+type: article
+authors: [Andrew R. Booker]
+title: Cracking the problem with 33
+journal: Research in Number Theory
+volume: 5
+number: 3
+year: 2019
+pages: "26"
+doi: 10.1007/s40993-019-0162-1
+open: true
+note: Finds 33 = 8866128975287528^3 + (-8778405442862239)^3 + (-2736111468807040)^3, the first way to write 33 as a sum of three cubes. Numbers congruent to 4 or 5 modulo 9 are never such sums.

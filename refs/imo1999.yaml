@@ -1,0 +1,10 @@
+key: imo1999
+type: web
+authors: [International Mathematical Olympiad]
+title: "40th International Mathematical Olympiad, Bucharest 1999: the problems"
+publisher: International Mathematical Olympiad
+year: 1999
+url: https://www.imo-official.org/assets/documents/problems/1999/1999_eng.pdf
+accessed: 2026-12-15
+open: true
+note: The official paper of the two days in English. Problem 4 asks for all pairs (n, p) of positive integers with p prime, n at most 2p, and n^(p - 1) dividing (p - 1)^n + 1.

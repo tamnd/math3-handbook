@@ -1,0 +1,10 @@
+key: bang1886
+type: article
+authors: [A. S. Bang]
+title: Taltheoretiske Undersøgelser
+journal: Tidsskrift for Mathematik
+volume: 4
+year: 1886
+pages: 70-80, 130-137
+open: false
+note: In Danish, in the fifth series of the journal. Proves that a^n - 1 has a prime divisor that divides no a^k - 1 with k < n, except for 2^6 - 1 and for n = 2 with a + 1 a power of 2. Zsigmondy proved the general case a^n - b^n in 1892.

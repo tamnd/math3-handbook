@@ -1,0 +1,11 @@
+key: markov1879
+type: article
+authors: [Andrei Andreevich Markov]
+title: Sur les formes quadratiques binaires indéfinies
+journal: Mathematische Annalen
+volume: 15
+year: 1879
+pages: 381-406
+doi: 10.1007/BF02086269
+open: false
+note: In French, under the name A. Markoff. Finds the minima of the indefinite binary quadratic forms that lie above 1/3 of the square root of the discriminant. They come from the solutions of x^2 + y^2 + z^2 = 3xyz, which this paper and its sequel of 1880 study.

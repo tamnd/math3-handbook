@@ -1,0 +1,12 @@
+key: zsigmondy1892
+type: article
+authors: [Karl Zsigmondy]
+title: Zur Theorie der Potenzreste
+journal: Monatshefte für Mathematik und Physik
+volume: 3
+number: 1
+year: 1892
+pages: 265-284
+doi: 10.1007/BF01692444
+open: false
+note: In German. Proves that for coprime a > b >= 1 and n >= 2 the number a^n - b^n has a prime divisor that divides no a^k - b^k with k < n, except for 2^6 - 1 and for n = 2 with a + b a power of 2. The case b = 1 was proved by Bang in 1886.

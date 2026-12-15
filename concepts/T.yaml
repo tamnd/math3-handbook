@@ -769,3 +769,44 @@
     vi: phương pháp rho của Pollard
   home: T1/11-primality-factoring/06-prt-factoring
   prerequisites: [greatest-common-divisor]
+- id: lifting-the-exponent
+  term:
+    en: lifting the exponent lemma
+    vi: bổ đề nâng lũy thừa
+  forms:
+    en: [lifting the exponent, LTE]
+  home: T1/12-olympiad-methods/02-oly-lte
+  prerequisites: [p-adic-valuation, prime]
+  mathlib: Int.emultiplicity_pow_sub_pow
+- id: vieta-jumping
+  term:
+    en: Vieta jumping
+    vi: bước nhảy Vi-ét
+  forms:
+    en: [Vieta jump, Vieta jumps]
+  home: T1/12-olympiad-methods/03-oly-vieta
+  prerequisites: [infinite-descent]
+- id: markov-triple
+  term:
+    en: Markov triple
+    vi: bộ ba Markov
+  forms:
+    en: [Markov triples, Markov number, Markov numbers]
+  home: T1/12-olympiad-methods/03-oly-vieta
+  prerequisites: [vieta-jumping]
+- id: primitive-prime-divisor
+  term:
+    en: primitive prime divisor
+    vi: ước nguyên tố nguyên thủy
+  forms:
+    en: [primitive prime divisors, primitive prime factor, primitive prime factors]
+  home: T1/12-olympiad-methods/04-oly-zsigmondy
+  prerequisites: [multiplicative-order, prime]
+- id: zsigmondy-theorem
+  term:
+    en: Zsigmondy's theorem
+    vi: định lý Zsigmondy
+  forms:
+    en: [Bang-Zsigmondy theorem]
+  home: T1/12-olympiad-methods/04-oly-zsigmondy
+  prerequisites: [primitive-prime-divisor, cyclotomic-polynomial]

@@ -1,0 +1,10 @@
+key: imo2003
+type: web
+authors: [International Mathematical Olympiad]
+title: "44th International Mathematical Olympiad, Tokyo 2003: the problems"
+publisher: International Mathematical Olympiad
+year: 2003
+url: https://www.imo-official.org/assets/documents/problems/2003/2003_eng.pdf
+accessed: 2026-12-15
+open: true
+note: The problems in English. Problem 6 asks to show that for each prime p there is a prime q such that n^p - p is not divisible by q for any positive integer n.

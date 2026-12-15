@@ -1,0 +1,10 @@
+key: imo1990
+type: web
+authors: [International Mathematical Olympiad]
+title: "31st International Mathematical Olympiad, Beijing 1990: the problems"
+publisher: International Mathematical Olympiad
+year: 1990
+url: https://www.imo-official.org/assets/documents/problems/1990/1990_eng.pdf
+accessed: 2026-12-15
+open: true
+note: The official paper of the two days in English. Problem 3 asks for all integers n > 1 such that (2^n + 1)/n^2 is an integer.

@@ -1,0 +1,12 @@
+key: booker2021
+type: article
+authors: [Andrew R. Booker, Andrew V. Sutherland]
+title: On a question of Mordell
+journal: Proceedings of the National Academy of Sciences
+volume: 118
+number: 11
+year: 2021
+pages: e2022377118
+doi: 10.1073/pnas.2022377118
+open: true
+note: Finds 42 = (-80538738812075974)^3 + 80435758145817515^3 + 12602123297335631^3, the last number below 100 not known to be a sum of three cubes, and a third way to write 3 as a sum of three cubes.

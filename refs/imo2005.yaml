@@ -1,0 +1,10 @@
+key: imo2005
+type: web
+authors: [International Mathematical Olympiad]
+title: "46th International Mathematical Olympiad, Mérida 2005: the problems"
+publisher: International Mathematical Olympiad
+year: 2005
+url: https://www.imo-official.org/assets/documents/problems/2005/2005_eng.pdf
+accessed: 2026-12-15
+open: true
+note: The problems in English. Problem 4 asks for all positive integers that are relatively prime to every term of the sequence a_n = 2^n + 3^n + 6^n - 1, n >= 1.
