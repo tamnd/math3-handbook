@@ -103,7 +103,7 @@ for j := i + 1; j < len(pts); j++ {
 
 The program checks all pairs, so its work grows with $n^2$. For points of the line in increasing order it is enough to compare neighbours, and the tests check that both methods agree on $300$ random points.
 
-The tests also run the program on the $2^{10}$ ends of the intervals of step $10$ of the Cantor construction of @sec:cpt-cantor-set. Two intervals of step $j$ are at least $3^{-j}$ apart. So for $3^{-(j+1)} < \varepsilon \le 3^{-j}$ with $j < 10$, the gaps of length $3^{-j}$ or more stay open, the smaller gaps close, and there are $2^j$ ε-components. As $\varepsilon \to 0$ the count grows without bound, and this fits the fact that the Cantor set is totally disconnected. @exr:mcon-epsilon-components-compute applies the program to samples of other sets.
+The tests also run the program on the $2^{11}$ ends of the intervals of step $10$ of the Cantor construction of @sec:cpt-cantor-set. Two intervals of step $j$ are at least $3^{-j}$ apart. So for $3^{-(j+1)} < \varepsilon \le 3^{-j}$ with $j < 10$, the gaps of length $3^{-j}$ or more stay open, the smaller gaps close, and there are $2^j$ ε-components. As $\varepsilon \to 0$ the count grows without bound, and this fits the fact that the Cantor set is totally disconnected. @exr:mcon-epsilon-components-compute applies the program to samples of other sets.
 
 ::: check chk:mcon-components
 1. Find the components of $\{ x \in \mathbb{R} : \sin x \ne 0 \}$.

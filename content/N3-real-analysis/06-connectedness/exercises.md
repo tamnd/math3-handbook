@@ -128,7 +128,7 @@ Sierpiński proved in 1918 that a compact connected metric space is not a union 
 :::
 
 ::: exercise exr:mcon-epsilon-components-compute {level=2 compute=true}
-1. Write a program for @alg:mcon-epsilon-chains. Check it on the $2^{10}$ ends of the intervals of step $10$ of the Cantor construction, where the count is $2^j$ for $3^{-(j+1)} < \varepsilon \le 3^{-j}$.
+1. Write a program for @alg:mcon-epsilon-chains. Check it on the $2^{11}$ ends of the intervals of step $10$ of the Cantor construction, where the count is $2^j$ for $3^{-(j+1)} < \varepsilon \le 3^{-j}$ and $j < 10$.
 2. Take two circles of radius $1$ with the centres $(0, 0)$ and $(3, 0)$, and $100$ equally spaced points on each, starting at the angle $0$. Find the counts of ε-components for $\varepsilon = 0.5$ and $\varepsilon = 1.5$, and explain them.
 3. Take $n$ random points of the unit square, for $n = 100, 1000$ and $10000$. Find the least $\varepsilon$ for which there is one ε-component. How does it change with $n$?
 :::
