@@ -9,7 +9,7 @@ lean_lib: S21
 chapters:
   - 01-multiplication-principle
   - 02-lining-up
-  - 03-combinations
+  - 03-choosing-subsets
   - 04-pascals-triangle
   - 05-binomial-expansion
   - 06-complements-inclusion-exclusion

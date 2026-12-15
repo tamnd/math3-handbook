@@ -7236,7 +7236,7 @@
     vi: tổ hợp
   forms:
     en: [combinations]
-  home: S21/03-combinations/02-cmb-formula
+  home: S21/03-choosing-subsets/02-cmb-formula
   prerequisites: [k-permutation, school-subset]
   mathlib: Finset.powersetCard
 - id: binomial-coefficient-school
@@ -7245,14 +7245,14 @@
     vi: hệ số nhị thức
   forms:
     en: [binomial coefficients]
-  home: S21/03-combinations/02-cmb-formula
+  home: S21/03-choosing-subsets/02-cmb-formula
   prerequisites: [combination-school]
   mathlib: Nat.choose
 - id: stars-and-bars
   term:
     en: stars and bars
     vi: phương pháp chia kẹo
-  home: S21/03-combinations/05-cmb-stars
+  home: S21/03-choosing-subsets/05-cmb-stars
   prerequisites: [binomial-coefficient-school]
 # S21 Chapter 4
 - id: pascal-triangle-school
