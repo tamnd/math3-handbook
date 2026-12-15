@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Tung một đồng xu cân đối bốn lần. Cho $X$ là số lần mặt ngửa trong hai lần tung đầu và $Y$ là số lần mặt ngửa trong cả bốn lần. Trước ván chơi, $Y$ có các xác suất nhị thức $\frac{1}{16}, \frac{4}{16}, \frac{6}{16}, \frac{4}{16}, \frac{1}{16}$ tại $0, 1, 2, 3, 4$. Giờ một người bạn xem hai lần tung đầu và cho bạn biết rằng $X = 1$. Bây giờ bạn biết gì về $Y$?
 
-Giá trị $Y = 0$ giờ là không thể, và $Y = 4$ cũng vậy. Một lần mặt ngửa đã có, và hai lần tung cuối thêm 0, 1 hoặc 2 lần mặt ngửa với các xác suất $\frac14, \frac12, \frac14$. Vậy khi biết $X = 1$, biến $Y$ nhận các giá trị 1, 2, 3 với các xác suất $\frac14, \frac12, \frac14$. Ta có thể đọc cùng những số này từ hàm khối xác suất đồng thời của Chương 7. Trong 16 kết quả đồng khả năng, có 8 kết quả với $X = 1$. Trong 8 kết quả này, hai có $Y = 1$, bốn có $Y = 2$ và hai có $Y = 3$. Mỗi xác suất là một xác suất có điều kiện $\mathbb{P}(Y = y \mid X = 1)$ theo nghĩa của @def:conditional-probability.
+Giá trị $Y = 0$ giờ là không thể, và $Y = 4$ cũng vậy. Một lần mặt ngửa đã có, và hai lần tung cuối thêm 0, 1 hoặc 2 lần mặt ngửa với các xác suất $\frac14, \frac12, \frac14$. Vậy khi biết $X = 1$, biến $Y$ nhận các giá trị 1, 2, 3 với các xác suất $\frac14, \frac12, \frac14$. Ta có thể đọc cùng những số này từ hàm khối xác suất đồng thời của Chương 7. Trong 16 kết cục đồng khả năng, có 8 kết cục với $X = 1$. Trong 8 kết cục này, hai có $Y = 1$, bốn có $Y = 2$ và hai có $Y = 3$. Mỗi xác suất là một xác suất có điều kiện $\mathbb{P}(Y = y \mid X = 1)$ theo nghĩa của @def:conditional-probability.
 
 @fig:ce-table cho thấy phép tính trên cả bảng. Hàng $X = 1$ chứa các xác suất $\frac{2}{16}, \frac{4}{16}, \frac{2}{16}$, và tổng của chúng là phân phối biên $p_X(1) = \frac{8}{16}$. Chia hàng cho tổng của nó, bạn được một hàm khối xác suất mới trên các giá trị của $Y$.
 
@@ -45,7 +45,7 @@ Trong nhiều mô hình, ta biết phân phối có điều kiện và phân ph�
 
 ::: example ex:ce-pmf-examples (Các hàm khối xác suất có điều kiện)
 1. Trong bốn lần tung, cột $Y = 2$ của @fig:ce-table chứa $\frac{1}{16}, \frac{4}{16}, \frac{1}{16}$ với $X = 0, 1, 2$, có tổng $\frac{6}{16}$. Vậy khi biết $Y = 2$, biến $X$ nhận các giá trị 0, 1, 2 với các xác suất $\frac16, \frac23, \frac16$. Hai lần mặt ngửa trong bốn lần tung thường rơi mỗi nửa một lần nhất.
-2. Gieo hai con xúc xắc cân đối, và cho $X$ là con xúc xắc thứ nhất và $S$ là tổng. Khi biết $S = 4$, còn lại các kết quả $(1, 3)$, $(2, 2)$ và $(3, 1)$, mỗi kết quả có xác suất $\frac{1}{36}$. Vậy $p_{X \mid S}(x \mid 4) = \frac13$ với $x = 1, 2, 3$, và bằng 0 trong các trường hợp khác.
+2. Gieo hai con xúc xắc cân đối, và cho $X$ là con xúc xắc thứ nhất và $S$ là tổng. Khi biết $S = 4$, còn lại các kết cục $(1, 3)$, $(2, 2)$ và $(3, 1)$, mỗi kết cục có xác suất $\frac{1}{36}$. Vậy $p_{X \mid S}(x \mid 4) = \frac13$ với $x = 1, 2, 3$, và bằng 0 trong các trường hợp khác.
 3. Cho $X$ và $Y$ độc lập (@def:independent-random-variables). Khi đó $p_{X,Y}(x, y) = p_X(x) \, p_Y(y)$, nên $p_{Y \mid X}(y \mid x) = p_Y(y)$: tin tức về $X$ không làm thay đổi phân phối của $Y$.
 :::
 

@@ -23,6 +23,6 @@ chapters:
   - 12-markov
   - 13-simulation
 source: content/P1-probability/volume.yaml
-source_hash: "51a42797"
+source_hash: "60cce166"
 translator: agent
 reviewed_by: ""

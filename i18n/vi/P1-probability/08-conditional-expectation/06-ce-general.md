@@ -35,7 +35,7 @@ Biến $D = (Z_1 - Z_2) \mathbf{1}_{\{X \in B\}}$ không âm và có kỳ vọng
 Với câu cuối, $\mathbb{E}[Y \mid X] = g(X)$ là một hàm Borel của $X$, và tính chất 2 là trường hợp $h = \mathbf{1}_B$ của @thm:tower-rule, như ta đã thấy ở trên.
 :::
 
-Tính duy nhất có cái giá của nó. Một kỳ vọng có điều kiện chỉ được xác định sai khác một biến cố có xác suất 0. Vậy ta có thể thay đổi $g$ trên một tập $B$ với $\mathbb{P}(X \in B) = 0$, và ta được một phiên bản khác của $\mathbb{E}[Y \mid X]$. Đây là lý do ta có thể đặt $g(x) = 0$ ở chỗ $f_X(x) = 0$ trong Mục 3. Các đẳng thức giữa các kỳ vọng có điều kiện, như $\mathbb{E}[Y \mid X] = \mathbb{E}[Y]$ với $X$ và $Y$ độc lập, đúng với xác suất 1, không phải tại mọi kết quả.
+Tính duy nhất có cái giá của nó. Một kỳ vọng có điều kiện chỉ được xác định sai khác một biến cố có xác suất 0. Vậy ta có thể thay đổi $g$ trên một tập $B$ với $\mathbb{P}(X \in B) = 0$, và ta được một phiên bản khác của $\mathbb{E}[Y \mid X]$. Đây là lý do ta có thể đặt $g(x) = 0$ ở chỗ $f_X(x) = 0$ trong Mục 3. Các đẳng thức giữa các kỳ vọng có điều kiện, như $\mathbb{E}[Y \mid X] = \mathbb{E}[Y]$ với $X$ và $Y$ độc lập, đúng với xác suất 1, không phải tại mọi kết cục.
 
 ::: example ex:ce-general-examples (Các kỳ vọng có điều kiện từ định nghĩa)
 1. Nếu $Y = h(X)$ với một hàm Borel $h$ và $Y$ khả tích thì $Z = h(X)$ thỏa cả hai tính chất, nên $\mathbb{E}[Y \mid X] = Y$. Điều này bao gồm cặp $Y = X$ ở phần mở đầu, vốn không có mật độ đồng thời.
