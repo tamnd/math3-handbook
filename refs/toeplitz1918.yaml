@@ -1,0 +1,11 @@
+key: toeplitz1918
+type: article
+authors: [Otto Toeplitz]
+title: Das algebraische Analogon zu einem Satze von Fejér
+journal: Mathematische Zeitschrift
+volume: 2
+year: 1918
+pages: 187-197
+doi: 10.1007/BF01212904
+open: false
+note: In German. Introduces the numerical range of a matrix and proves that its boundary is convex.

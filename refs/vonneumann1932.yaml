@@ -1,0 +1,10 @@
+key: vonneumann1932
+type: book
+authors: [John von Neumann]
+title: Mathematische Grundlagen der Quantenmechanik
+publisher: Springer
+address: Berlin
+year: 1932
+doi: 10.1007/978-3-642-61409-5
+open: false
+note: In German. Puts quantum mechanics on Hilbert space, with adjoint and self-adjoint operators. English translation by Robert T. Beyer, Princeton University Press, 1955.

@@ -1,0 +1,9 @@
+key: fourier1822
+type: book
+authors: [Joseph Fourier]
+title: Théorie analytique de la chaleur
+publisher: Firmin Didot
+address: Paris
+year: 1822
+open: true
+note: In French. Solves the heat equation with trigonometric series. Free scans on Gallica and the Internet Archive.

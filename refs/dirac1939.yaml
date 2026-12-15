@@ -1,0 +1,12 @@
+key: dirac1939
+type: article
+authors: [Paul A. M. Dirac]
+title: A new notation for quantum mechanics
+journal: Mathematical Proceedings of the Cambridge Philosophical Society
+volume: 35
+number: 3
+year: 1939
+pages: 416-418
+doi: 10.1017/S0305004100021162
+open: false
+note: Introduces the bra and ket notation, an inner product that is linear in its second slot.

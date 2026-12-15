@@ -1338,3 +1338,67 @@
   home: A2/01-vector-spaces/07-fld-change-of-field
   prerequisites: [restriction-of-scalars, dimension]
   mathlib: Module.finrank
+# A2 Advanced Linear Algebra, Chapter 8: Complex inner product spaces.
+# hermitian-inner-product generalizes inner-product (A1); the schema has no generalizes field, so inner-product is a prerequisite.
+- id: hermitian-inner-product
+  term:
+    en: Hermitian inner product
+    vi: tích trong Hermite
+  forms:
+    en: [Hermitian inner products, complex inner product space, complex inner product spaces, complex inner product]
+  home: A2/08-complex-inner-products/01-cip-hermitian
+  prerequisites: [inner-product, complex-conjugate, modulus]
+  mathlib: InnerProductSpace
+- id: conjugate-transpose
+  term:
+    en: conjugate transpose
+    vi: chuyển vị liên hợp
+  forms:
+    en: [conjugate transposes]
+  home: A2/08-complex-inner-products/01-cip-hermitian
+  prerequisites: [complex-conjugate]
+  mathlib: Matrix.conjTranspose
+- id: riesz-representation
+  term:
+    en: Riesz representation
+    vi: biểu diễn Riesz
+  forms:
+    en: [Riesz vector, Riesz vectors, Riesz representation theorem]
+  home: A2/08-complex-inner-products/03-cip-riesz
+  prerequisites: [hermitian-inner-product, orthonormal-basis]
+  mathlib: InnerProductSpace.toDual
+- id: adjoint-operator
+  term:
+    en: adjoint
+    vi: toán tử liên hợp
+  forms:
+    en: [adjoints, adjoint operator, adjoint map]
+  home: A2/08-complex-inner-products/04-cip-adjoint
+  prerequisites: [riesz-representation, linear-map]
+  mathlib: LinearMap.adjoint
+- id: unitary-operator
+  term:
+    en: unitary operator
+    vi: toán tử unita
+  forms:
+    en: [unitary operators, unitary matrix, unitary matrices, unitary]
+  home: A2/08-complex-inner-products/05-cip-unitary
+  prerequisites: [adjoint-operator, orthogonal-matrix]
+  mathlib: Matrix.unitaryGroup
+- id: self-adjoint-operator
+  term:
+    en: self-adjoint
+    vi: tự liên hợp
+  forms:
+    en: [self-adjoint operator, self-adjoint operators, Hermitian matrix, Hermitian matrices]
+  home: A2/08-complex-inner-products/06-cip-self-adjoint
+  prerequisites: [adjoint-operator, symmetric-matrix]
+  mathlib: IsSelfAdjoint
+- id: discrete-fourier-transform
+  term:
+    en: discrete Fourier transform
+    vi: biến đổi Fourier rời rạc
+  forms:
+    en: [discrete Fourier transforms, DFT]
+  home: A2/08-complex-inner-products/07-cip-fourier
+  prerequisites: [unitary-operator, root-of-unity, fourier-coefficient]
