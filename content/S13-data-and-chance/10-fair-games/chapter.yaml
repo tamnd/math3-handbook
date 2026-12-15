@@ -1,0 +1,5 @@
+title: "Fair games and unfair games"
+budget: 24
+concepts: [fair-game, expected-value, fair-price, streak]
+figures: [s13-fair-opening, s13-fair-spin-sums, s13-fair-mean, s13-fair-level, s13-fair-streaks]
+sources: [huygens1657, oconnor1996p, freedman2007, grinstead1997]

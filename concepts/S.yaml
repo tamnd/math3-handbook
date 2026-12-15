@@ -3970,6 +3970,42 @@
 
 # S13 Chapter 10
 
+- id: fair-game
+  term:
+    en: fair game
+    vi: trò chơi công bằng
+  forms:
+    en: [fair games]
+  home: S13/10-fair-games/01-fair-game
+  prerequisites: [probability-of-event]
+
+- id: expected-value
+  term:
+    en: expected value
+    vi: giá trị kỳ vọng
+  forms:
+    en: [expected values]
+  home: S13/10-fair-games/02-fair-expected
+  prerequisites: [probability-of-event, relative-frequency]
+
+- id: fair-price
+  term:
+    en: fair price
+    vi: giá công bằng
+  forms:
+    en: [fair prices]
+  home: S13/10-fair-games/03-fair-price
+  prerequisites: [expected-value, fair-game]
+
+- id: streak
+  term:
+    en: streak
+    vi: chuỗi kết quả liên tiếp
+  forms:
+    en: [streaks]
+  home: S13/10-fair-games/04-fair-memory
+  prerequisites: [trial]
+
 # S14 Linear Functions
 - id: input
   term:
