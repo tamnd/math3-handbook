@@ -1,0 +1,10 @@
+key: waerden1927
+type: article
+authors: [B. L. van der Waerden]
+title: Beweis einer Baudetschen Vermutung
+venue: Nieuw Archief voor Wiskunde
+volume: "15"
+pages: 212-216
+year: 1927
+open: true
+note: Proves a conjecture of Baudet that each coloring of the positive integers with finitely many colors has arbitrarily long monochromatic arithmetic progressions.

@@ -1,0 +1,12 @@
+key: ramsey1930
+type: article
+authors: [Frank P. Ramsey]
+title: On a problem of formal logic
+venue: Proceedings of the London Mathematical Society
+volume: "s2-30"
+number: "1"
+pages: 264-286
+year: 1930
+doi: 10.1112/plms/s2-30.1.264
+open: false
+note: Ramsey's paper on the decision problem for a class of formulas. Its lemma on colorings of the k-element subsets of an infinite set, and the finite form, became Ramsey's theorem.

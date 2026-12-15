@@ -1,0 +1,9 @@
+key: angeltveit2024
+type: article
+authors: [Vigleik Angeltveit, Brendan D. McKay]
+title: "R(5, 5) ≤ 46"
+venue: arXiv preprint 2409.15709
+year: 2024
+url: https://arxiv.org/abs/2409.15709
+open: true
+note: Lowers the upper bound for R(5, 5) from 48 to 46 with a large computer search.

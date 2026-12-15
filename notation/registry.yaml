@@ -370,6 +370,8 @@ symbols:
     local:
       - meaning: the entry R(k, j) in row k and column j of the Romberg table
         scope: N1/13-numerical
+      - meaning: the Ramsey number R(s, t), the least n such that every coloring of the edges of K_n in red and blue has a red K_s or a blue K_t
+        scope: D1
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient

@@ -1,0 +1,11 @@
+key: greenwood1955
+type: article
+authors: [Robert E. Greenwood, Andrew M. Gleason]
+title: Combinatorial relations and chromatic graphs
+venue: Canadian Journal of Mathematics
+volume: "7"
+pages: 1-7
+year: 1955
+doi: 10.4153/CJM-1955-001-4
+open: true
+note: Computes the first Ramsey numbers R(3, 4) = 9, R(3, 5) = 14, R(4, 4) = 18 and R(3, 3, 3) = 17, with colorings built from finite fields.

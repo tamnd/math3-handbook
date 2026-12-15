@@ -1,0 +1,13 @@
+key: campos2026
+type: article
+authors: [Marcelo Campos, Simon Griffiths, Robert Morris, Julian Sahasrabudhe]
+title: An exponential improvement for diagonal Ramsey
+venue: Annals of Mathematics
+volume: "203"
+number: "3"
+pages: 869-932
+year: 2026
+doi: 10.4007/annals.2026.203.3.4
+url: https://arxiv.org/abs/2303.09521
+open: true
+note: Proves R(k, k) ≤ (4 - ε)^k for a fixed ε > 0, the first exponential improvement of the bound of Erdős and Szekeres from 1935. The preprint appeared in 2023.

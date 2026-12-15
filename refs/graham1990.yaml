@@ -1,0 +1,11 @@
+key: graham1990
+type: book
+authors: [Ronald L. Graham, Bruce L. Rothschild, Joel H. Spencer]
+title: Ramsey Theory
+edition: 2
+publisher: Wiley
+series: Wiley-Interscience Series in Discrete Mathematics and Optimization
+year: 1990
+isbn: 978-0-471-50046-9
+open: false
+note: The standard reference on Ramsey theory, with the theorems of Ramsey, Schur and van der Waerden, the Hales-Jewett theorem and their bounds.

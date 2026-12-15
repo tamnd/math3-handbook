@@ -1,0 +1,10 @@
+key: schur1916
+type: article
+authors: [Issai Schur]
+title: "Über die Kongruenz x^m + y^m ≡ z^m (mod p)"
+venue: Jahresbericht der Deutschen Mathematiker-Vereinigung
+volume: "25"
+pages: 114-117
+year: 1916
+open: true
+note: Proves that each coloring of 1, ..., N with r colors has x, y and x + y of one color when N is large, and deduces that Fermat's congruence has nontrivial solutions modulo each large prime.

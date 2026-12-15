@@ -841,6 +841,31 @@
     vi: chỉ số sắc
   home: D1/13-colorings-planar/08-edge-colorings
   prerequisites: [edge-coloring]
+# Chapter 14 A little Ramsey theory
+- id: monochromatic
+  term:
+    en: monochromatic
+    vi: đơn sắc
+  forms:
+    en: [monochromatic set, monochromatic triangle, monochromatic triangles]
+  home: D1/14-ramsey/01-party-problem
+  prerequisites: [complete-graph, function]
+- id: ramsey-number
+  term:
+    en: Ramsey number
+    vi: số Ramsey
+  forms:
+    en: [Ramsey numbers, Ramsey's theorem]
+  home: D1/14-ramsey/02-ramsey-numbers
+  prerequisites: [monochromatic, clique, independent-set]
+- id: sum-free-set
+  term:
+    en: sum-free set
+    vi: tập không chứa tổng
+  forms:
+    en: [sum-free, sum-free sets]
+  home: D1/14-ramsey/05-schur
+  prerequisites: [subset]
 # Chapter 15 Discrete probability
 - id: finite-probability-space
   term:

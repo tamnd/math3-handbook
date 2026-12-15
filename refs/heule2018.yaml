@@ -1,0 +1,12 @@
+key: heule2018
+type: inproceedings
+authors: [Marijn J. H. Heule]
+title: Schur number five
+venue: Proceedings of the AAAI Conference on Artificial Intelligence
+volume: "32"
+number: "1"
+pages: 6598-6606
+year: 2018
+doi: 10.1609/aaai.v32i1.12209
+open: true
+note: Proves S(5) = 160 with a SAT solver and a checked proof certificate, in a computation of about 14 years of processor time.
