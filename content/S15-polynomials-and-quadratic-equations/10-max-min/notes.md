@@ -6,7 +6,7 @@ title: Notes
 
 The oldest problem of maximum in this chapter is in Euclid's Elements, written around 300 BC. In Book VI, Proposition 27, Euclid compares the figures that one can build on a part of a segment. The square on half the segment is the greatest rectangle of this kind [@joyce1996vi27]. In our words: of all products $x(s - x)$, the product $\frac{s}{2} \cdot \frac{s}{2}$ is the largest. @exr:mm-euclid proves it with the methods of this chapter. Euclid had no letters for numbers and no graphs. He compared areas of figures.
 
-Pierre de Fermat, a lawyer in France, did important work on maxima and minima in the second half of the 1620s. His text with the title Method for determining Maxima and Minima and Tangents to Curved Lines went to the mathematicians in Paris some years later. René Descartes attacked the method. A referee found that Fermat was correct, and Descartes accepted the method [@oconnor2002f]. Fermat's idea works for many functions, not only for quadratic ones. It is a first step towards the derivative of calculus.
+Pierre de Fermat, a lawyer in France, moved to Bordeaux in the second half of the 1620s, and there he did important work on maxima and minima. Later his text Method for determining Maxima and Minima and Tangents to Curved Lines went to the mathematicians in Paris. René Descartes attacked the method, and Descartes asked Desargues to act as a referee. Fermat was proved correct, and Descartes admitted it [@oconnor2002f]. Fermat's idea works for many functions, not only for quadratic ones. It is a first step towards the derivative of calculus.
 
 ## Where it goes
 

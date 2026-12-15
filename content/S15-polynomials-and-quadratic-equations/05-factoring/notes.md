@@ -8,9 +8,9 @@ The greatest common factor of Section 1 has an old ancestor. Book VII of the Ele
 
 The factoring of polynomials needed letters for numbers, and it came only with the algebra of Viète and Harriot around 1600, which Chapter 6 describes. Before that, al-Khwarizmi and his followers solved quadratic problems with pictures of squares and rectangles [@oconnor1999a], close to the tiles of this chapter.
 
-The factoring of large numbers has a long history of its own. Pierre de Fermat, a lawyer in Toulouse who did mathematics in his free time, had methods to find the factors of large numbers, and @exr:fac-fermat shows one of them [@oconnor2002f]. Fermat also guessed that the numbers $2^{n} + 1$ are prime whenever $n$ is a power of 2. They are prime for $n = 1, 2, 4, 8$ and $16$. But Leonhard Euler showed, by 1732 at the latest, that $2^{32} + 1 = 4294967297$ has the factor 641 [@oconnor1998e].
+The factoring of large numbers has a long history of its own. Pierre de Fermat, a lawyer in Toulouse who did mathematics in his free time [@oconnor2002f], devised a new method to factor large numbers, and he showed it on $2027651281 = 44021 \cdot 46061$ [@oconnor2018p]. The two factors are close to each other, and that is the case where the method of @exr:fac-fermat is fast. Fermat also guessed that the numbers $2^{n} + 1$ are prime whenever $n$ is a power of 2. They are prime for $n = 1, 2, 4, 8$ and $16$. But Leonhard Euler showed later that $2^{32} + 1 = 4294967297$ has the factor 641 [@oconnor2018p].
 
-Today the difficulty of factoring is useful. Many codes that protect messages on the internet use a number that is the product of two large primes. To multiply the primes takes a computer a moment. To find them again from the product would take the fastest computers longer than the age of the universe, as far as anybody knows.
+Today the difficulty of factoring is useful. In 1978 Rivest, Shamir and Adleman described a code in which a number that everybody may see is the product of two large primes [@rivest1978]. To multiply the primes is fast. The code is safe only because nobody knows a fast method to find the primes again from the product.
 
 ## Where it goes
 

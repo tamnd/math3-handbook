@@ -1,0 +1,10 @@
+key: oconnor2018p
+type: web
+authors: [John J. O'Connor, Edmund F. Robertson]
+title: "Prime numbers"
+publisher: MacTutor History of Mathematics Archive, University of St Andrews
+year: 2018
+url: https://mathshistory.st-andrews.ac.uk/HistTopics/Prime_numbers/
+accessed: 2026-12-15
+open: true
+note: A history of the primes. Fermat devised a new method to factor large numbers and showed it on 2027651281 = 44021 x 46061; he conjectured that 2^n + 1 is prime when n is a power of 2, and Euler later found the factor 641 of 2^32 + 1.

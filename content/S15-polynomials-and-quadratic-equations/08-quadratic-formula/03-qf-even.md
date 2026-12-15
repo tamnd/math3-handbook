@@ -32,7 +32,7 @@ $$ x = \frac{-2b' \pm 2\sqrt{D'}}{2a} = \frac{2\left(-b' \pm \sqrt{D'}\right)}{2
 If $D' = 0$, the double root is $-\frac{b}{2a} = -\frac{2b'}{2a} = -\frac{b'}{a}$.
 :::
 
-The reduced formula has no 2 and no 4. The numbers stay smaller, and there is less to cancel. In the school books of Vietnam the reduced discriminant $\Delta'$ is taught next to $\Delta$, and students use it whenever $b$ is even.
+The reduced formula has no 2 and no 4. The numbers stay smaller, and there is less to cancel. So use $\Delta'$ whenever $b$ is even.
 
 ::: example ex:qf-reduced
 Solve $x^2 - 6x + 4 = 0$ with the reduced formula.

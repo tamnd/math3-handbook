@@ -10,9 +10,7 @@ The figure of a square cut into a square, two strips and a small square came bac
 
 Diophantus of Alexandria, about 250, worked with numbers instead of lengths. He used the identity of @ex:sp-brahmagupta to write numbers as sums of two squares, and Brahmagupta in India gave a more general form in 628 [@stillwell2010].
 
-The triangle of @fig:sp-pascal has the name of Blaise Pascal, who wrote a short book about it in 1654. Much earlier, it was known to al-Karaji in Persia, to Jia Xian and Yang Hui in China, and to Indian writers on counting [@stillwell2010]. Zhu Shijie printed it in China in 1303, up to the row $n = 8$.
-
-The factorization $x^4 + 4 = \left(x^2 + 2x + 2\right)\left(x^2 - 2x + 2\right)$ of @exr:sp-germain is a case of an identity of Sophie Germain, a French mathematician who worked on numbers in the early 1800s.
+The triangle of @fig:sp-pascal has the name of Blaise Pascal, who wrote a short book about it in 1654. Much earlier, it was known to al-Karaji in Persia, to Jia Xian and Yang Hui in China, and to Indian writers on counting [@stillwell2010]. Zhu Shijie printed it in China in 1303, up to the row $n = 8$, as "the table of the ancient method" [@oconnor2003z].
 
 ## Where it goes
 

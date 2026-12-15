@@ -4,13 +4,13 @@ title: Notes
 
 ## History
 
-Completing the square is one of the oldest methods of algebra. Clay tablets of the Old Babylonian period, before 1600 BC, solve problems that we now write as $x^2 + bx = c$ [@oconnor2000z]. The scribes wrote the steps in words and in numbers of base 60, with no letters. In one problem a rectangle has the area 60 and a length that is 7 more than its width. The scribe halves 7, squares the half, adds 60, takes the square root, and subtracts the half again. These are the steps of @exr:cs-babylon, and the result is the width 5.
+Completing the square is one of the oldest methods of algebra. Clay tablets of the Old Babylonian period, about 1900 to 1600 BC [@oconnor2000py], solve problems that we now write as $x^2 + bx = c$ [@oconnor2000z]. The scribes wrote the steps in words and in numbers of base 60, with no letters. In one problem a rectangle has the area 60 and a length that is 7 more than its width. The scribe halves 7, squares the half, adds 60, takes the square root, and subtracts the half again. These are the steps of @exr:cs-babylon, and the result is the width 5.
 
 Greek geometers wrote about squares and rectangles in place of equations. Book II of the Elements of Euclid, about 300 BC, proves facts about the areas of squares and rectangles cut from a line [@heath1921v1]. Today we read some of them as identities such as $(a + b)^2 = a^2 + 2ab + b^2$.
 
 Muhammad al-Khwarizmi worked in Baghdad in the first half of the ninth century. His book on al-jabr and al-muqabala gave algebra its name [@oconnor1999a]. The word al-jabr means "completion", or "restoring": it is the step that moves a subtracted term to the other side. He sorted the equations of degree 1 and 2 into six standard forms, such as "squares and roots equal to numbers", with positive numbers only. For each form he gave a rule in words and a proof with a figure. The problem $x^2 + 10x = 39$ of the opening and its figure with four strips come from this book.
 
-The notation came much later. The letters for unknowns and the sign of the square root became common between 1500 and 1650. With them, the steps of al-Khwarizmi became the short computation of Section 4.
+The notation came much later. The sign of the square root was first printed in 1525, Viète used letters for numbers in 1591, and Descartes wrote $x$ for the unknown and $x^3$ for its cube in 1637 [@cajori1928; @oconnor2000a]. With this notation, the steps of al-Khwarizmi became the short computation of Section 4.
 
 ## Where it goes
 

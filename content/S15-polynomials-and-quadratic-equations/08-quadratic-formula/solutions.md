@@ -94,7 +94,7 @@ $x^2 + 2b'x = -c$. Add $b'^2$: $(x + b')^2 = b'^2 - c$. If $b'^2 - c > 0$, then 
 :::
 
 ::: solution exr:qf-khwarizmi
-(a) $x^2 - 3x - 4 = 0$, so $x = 4$ or $x = -1$. Al-Khwarizmi gives only $x = 4$. (b) $x^2 - bx - c = 0$ has $D = b^2 + 4c > b^2$, so $\sqrt{D} > b$. The root $\frac{b + \sqrt{D}}{2}$ is positive, and $\frac{b - \sqrt{D}}{2}$ is negative. The positive root is $\frac{b}{2} + \sqrt{\frac{b^2}{4} + c}$.
+(a) $x^2 - 3x - 4 = 0$, so $x = 4$ or $x = -1$. Only the root $x = 4$ is positive, so only it fits the six forms, which use positive numbers only. (b) $x^2 - bx - c = 0$ has $D = b^2 + 4c > b^2$, so $\sqrt{D} > b$. The root $\frac{b + \sqrt{D}}{2}$ is positive, and $\frac{b - \sqrt{D}}{2}$ is negative. The positive root is $\frac{b}{2} + \sqrt{\frac{b^2}{4} + c}$.
 :::
 
 ::: solution exr:qf-word

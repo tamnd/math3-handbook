@@ -22,4 +22,4 @@ The equations of degree 3 and 4 also have formulas, found in Italy in the sixtee
 
 ## Other books
 
-Gelfand and Shen [@gelfand1993] derive the formula by completing the square and discuss the cases of the discriminant with many problems. Rusczyk [@rusczyk2007] uses the discriminant in problems with a parameter, as in @ex:qf-parameter. Jacobs [@jacobs1979] gives the formula after completing the square and uses it in many word problems. The Japanese book for grade 9 [@kodaira1992b] also reaches the formula from completing the square. In the books of Vietnam the reduced discriminant $\Delta'$ of Section 3 is part of the standard course.
+Gelfand and Shen [@gelfand1993] derive the formula by completing the square and discuss the cases of the discriminant with many problems. Rusczyk [@rusczyk2007] uses the discriminant in problems with a parameter, as in @ex:qf-parameter. Jacobs [@jacobs1979] gives the formula after completing the square and uses it in many word problems. The Japanese book for grade 9 [@kodaira1992b] also reaches the formula from completing the square.

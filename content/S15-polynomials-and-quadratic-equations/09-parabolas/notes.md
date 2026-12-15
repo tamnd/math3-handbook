@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Greek geometers found the parabola as a section of a cone, in the fourth century BC. Apollonius of Perga, around 200 BC, wrote eight books on these curves, the Conics. He gave them the names that we still use: parabola, ellipse and hyperbola [@heath1921]. For him a parabola was a curve in the plane with a property of areas, not the graph of a function. The coordinate plane came almost two thousand years later.
+Menaechmus, a Greek geometer of the fourth century BC, was the first to study the parabola, the ellipse and the hyperbola as sections of a cone [@oconnor1999m]. Apollonius of Perga, around 200 BC, wrote eight books on these curves, the Conics, with the names that we still use: parabola, ellipse and hyperbola [@heath1921]. For him a parabola was a curve in the plane with a property of areas, not the graph of a function. The coordinate plane came almost two thousand years later.
 
 Galileo Galilei described the path of a thrown body in his last book, the Two New Sciences of 1638. He split the motion into two parts. The horizontal motion is uniform, and the vertical motion is a fall with a uniform growth of the speed. From this he proved that the path of a body thrown horizontally is a semi-parabola [@galilei1914]. @exr:par-galileo follows his argument with modern numbers. Our model of the fountain in Section 5 is the same idea for a body that moves straight up and down.
 

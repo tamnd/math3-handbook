@@ -110,8 +110,8 @@ Prove that $n^5 - n$ is divisible by 30 for every whole number $n$. Hint: factor
 Which of $x^2 + 4x + 3$, $x^2 + 4x + 4$ and $x^2 + 4x + 5$ can be laid out with tiles as one rectangle with the sides $x + p$ and $x + q$, for whole numbers $p$ and $q$? Draw the rectangles that exist, and prove that the others do not exist.
 :::
 
-::: exercise exr:fac-fermat {level=4 source=oconnor2002f}
-Pierre de Fermat found factors of large odd numbers with the difference of two squares. To factor an odd number $N$, try the squares $a^2$ above $N$, one after the other, until $a^2 - N$ is a square $b^2$. Then $N = (a - b)(a + b)$.
+::: exercise exr:fac-fermat {level=4 source=oconnor2018p}
+Pierre de Fermat devised a method to factor large numbers. A method of this kind uses the difference of two squares. To factor an odd number $N$, try the squares $a^2$ above $N$, one after the other, until $a^2 - N$ is a square $b^2$. Then $N = (a - b)(a + b)$.
 
 (a) Factor $8051$ and $5959$ with this method.
 

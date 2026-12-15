@@ -63,7 +63,7 @@ Another problem of al-Khwarizmi reads: "a square and twenty-one units are equal 
 :::
 
 ::: exercise exr:cs-babylon {level=2 source=oconnor2000z}
-A tablet from Babylon, written before 1600 BC, asks for the sides of a rectangle with the area 60 whose length is 7 more than its width. The scribe halves 7 to get $3\frac{1}{2}$, and squares it to get $12\frac{1}{4}$. He adds 60 and gets $72\frac{1}{4}$, takes the square root $8\frac{1}{2}$, and subtracts $3\frac{1}{2}$. The width is 5.
+A tablet of the Old Babylonian period asks for the sides of a rectangle with the area 60 whose length is 7 more than its width. The scribe halves 7 to get $3\frac{1}{2}$, and squares it to get $12\frac{1}{4}$. He adds 60 and gets $72\frac{1}{4}$, takes the square root $8\frac{1}{2}$, and subtracts $3\frac{1}{2}$. The width is 5.
 
 (a) Write the equation $x^2 + 7x = 60$ for the width $x$, and explain each step of the scribe as a step of completing the square.
 
