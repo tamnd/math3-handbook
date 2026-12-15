@@ -3445,6 +3445,44 @@
 # S12 Chapter 2
 
 # S12 Chapter 3
+- id: ruler-compass-construction
+  term:
+    en: construction with ruler and compasses
+    vi: dựng hình bằng thước và compa
+  forms:
+    en: [constructions with ruler and compasses]
+  home: S12/03-ruler-and-compass/01-ruc-tools
+  prerequisites: [circle, radius, straight-line]
+- id: triangle-inequality
+  term:
+    en: triangle inequality
+    vi: bất đẳng thức tam giác
+  home: S12/03-ruler-and-compass/02-ruc-three-sides
+  prerequisites: [triangle, line-segment]
+- id: midpoint
+  term:
+    en: midpoint
+    vi: trung điểm
+  forms:
+    en: [midpoints]
+  home: S12/03-ruler-and-compass/04-ruc-bisectors
+  prerequisites: [line-segment]
+- id: perpendicular-bisector
+  term:
+    en: perpendicular bisector
+    vi: đường trung trực
+  forms:
+    en: [perpendicular bisectors]
+  home: S12/03-ruler-and-compass/04-ruc-bisectors
+  prerequisites: [midpoint, perpendicular]
+- id: angle-bisector
+  term:
+    en: angle bisector
+    vi: tia phân giác
+  forms:
+    en: [angle bisectors]
+  home: S12/03-ruler-and-compass/04-ruc-bisectors
+  prerequisites: [angle-turn, vertex-of-angle, ray]
 
 # S12 Chapter 4
 
