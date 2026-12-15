@@ -28,7 +28,7 @@ If a point $O$ inside a convex polygon has the same distance $r$ from the lines 
 Each triangle $O A_k A_{k+1}$ has the base $A_k A_{k+1}$ and the height $r$. Add the areas $\tfrac12 \cdot A_k A_{k+1} \cdot r$ over all sides. The sum of the bases is $p$.
 :::
 
-Chapter 9 shows that every triangle has such a point, and every regular polygon has one too, its centre. For a square with the side $s$, the centre has $r = \tfrac12 s$, and the formula gives $\tfrac12 \cdot 4s \cdot \tfrac12 s = s^2$.
+Chapter 9 shows that every triangle has such a point, its incentre (@thm:ctr-incentre), and for a triangle the formula is $\operatorname{area}(ABC) = rs$ with the half perimeter $s$ (@sec:ctr-incentre). Every regular polygon has one too, its centre. For a square with the side $a$, the centre has $r = \tfrac12 a$, and the formula gives $\tfrac12 \cdot 4a \cdot \tfrac12 a = a^2$.
 
 ## Polygons with dents
 

@@ -14,7 +14,7 @@ Let $M$ be the midpoint of the side $BC$ of the triangle $ABC$. Then the median 
 The triangles $ABM$ and $AMC$ have the bases $BM$ and $MC$ on the line $BC$, and the same top $A$. So they have the same height $h$, the distance from $A$ to the line $BC$. Since $BM = MC$, @thm:ara-triangle gives $\operatorname{area}(ABM) = \tfrac12 \cdot BM \cdot h = \tfrac12 \cdot MC \cdot h = \operatorname{area}(AMC)$.
 :::
 
-The two halves are not congruent in general, as @fig:ara-median (a) shows. Equal areas do not need congruence.
+The two halves are not congruent in general, as @fig:ara-median (a) shows. Equal areas do not need congruence. In the same way the three medians cut a triangle into six triangles with equal areas (@exr:ctr-six-triangles).
 
 ::: figure fig:ara-median {fig=s16-ara-median width=0.95}
 (a) The median $AM$ cuts the triangle into two halves with equal areas, which are not congruent. (b) The triangles $ADE$ and $ABC$ share the angle at $A$. (c) A point $P$ inside an equilateral triangle and its distances to the three sides.
