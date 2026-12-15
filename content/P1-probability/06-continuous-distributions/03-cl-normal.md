@@ -2,7 +2,7 @@
 title: The normal law
 ---
 
-A surveyor measures one angle ten times and gets ten slightly different numbers. The errors come from many small causes: the hand, the air, the scale, the eye. Most errors are small, large errors are rare, and positive and negative errors are equally likely. In 1809 Carl Friedrich Gauss asked which law of errors makes the mean of the measurements the best estimate [@gauss1809]. His answer was a density proportional to $e^{-x^2 / (2\sigma^2)}$, the bell curve. Chapter 11 gives the reason why this law appears so often: a sum of many small independent errors is close to normal, whatever the laws of the errors are.
+A surveyor measures one angle ten times and gets ten slightly different numbers. The errors come from many small causes. Most errors are small, large errors are rare, and positive and negative errors are equally likely. In 1809 Carl Friedrich Gauss asked which law of errors makes the mean of the measurements the best estimate [@gauss1809]. His answer was a density proportional to $e^{-x^2 / (2\sigma^2)}$, the bell curve. Chapter 11 explains why this law appears so often.
 
 ## The definition
 
@@ -13,7 +13,7 @@ We write $X \sim \mathcal{N}(\mu, \sigma^2)$. The law $\mathcal{N}(0, 1)$ is the
 $$ \varphi(x) = \frac{1}{\sqrt{2\pi}} e^{-x^2/2} . $$
 :::
 
-The normal law is also called the Gaussian distribution. The letter $Z$ often stands for a standard normal variable. The calculus course met $\varphi$ as an example of an improper integral (@ex:tech-normal-density). The constant in front of the exponential is the one that makes the integral equal to 1.
+The normal law is also called the Gaussian distribution. The letter $Z$ often stands for a standard normal variable. The calculus course met $\varphi$ as an example of an improper integral (@ex:tech-normal-density).
 
 ::: theorem thm:normal-density-integrates (The normal density integrates to 1)
 For all $\mu \in \mathbb{R}$ and $\sigma > 0$, the function $f$ of @eq:cl-normal-density satisfies $\int_{-\infty}^{\infty} f(x) \, dx = 1$.
@@ -25,7 +25,7 @@ $$ \int_a^b f(x) \, dx = \frac{\sigma \sqrt 2}{\sigma \sqrt{2\pi}} \int_{a'}^{b'
 with $a' = (a - \mu)/(\sigma\sqrt2)$ and $b' = (b - \mu)/(\sigma\sqrt2)$. As $a \to -\infty$ and $b \to \infty$, also $a' \to -\infty$ and $b' \to \infty$. The right side tends to $\frac{1}{\sqrt\pi} \cdot \sqrt\pi = 1$ by the Gaussian integral @eq:tech-gaussian (@thm:gaussian-integral).
 :::
 
-So $f$ is a density, and by @thm:quantile-transform there is a random variable with this density. The shape of $f$ follows from the exponent. The density is symmetric about $\mu$, it has its largest value $1/(\sigma\sqrt{2\pi})$ at $\mu$, and it falls fast on both sides. Its second derivative is $f''(x) = \sigma^{-4} \big( (x - \mu)^2 - \sigma^2 \big) f(x)$, so the curve changes from concave to convex at the two points $\mu \pm \sigma$. @fig:cl-normal-family shows the two parameters at work: $\mu$ moves the bell, and $\sigma$ makes it wider and lower.
+So $f$ is a density, and by @thm:quantile-transform there is a random variable with this density. The density is symmetric about $\mu$, it has its largest value $1/(\sigma\sqrt{2\pi})$ at $\mu$, and it falls fast on both sides. Its second derivative is $f''(x) = \sigma^{-4} \big( (x - \mu)^2 - \sigma^2 \big) f(x)$, so the curve changes from concave to convex at the two points $\mu \pm \sigma$. @fig:cl-normal-family shows the two parameters at work: $\mu$ moves the bell, and $\sigma$ makes it wider and lower.
 
 ::: figure fig:cl-normal-family {fig=p1-normal-family width=1}
 Normal densities. (a) $\mathcal{N}(\mu, 1)$ for $\mu = -2$, 0 and 2: the same bell moved along the line. (b) $\mathcal{N}(0, \sigma^2)$ for $\sigma = \frac12$, 1 and 2. The height at the centre is $1/(\sigma\sqrt{2\pi})$, so a small $\sigma$ gives a narrow and tall bell, and a large $\sigma$ a wide and flat one.
@@ -68,7 +68,7 @@ $$ f_Y(y) = \frac{1}{\lvert a \rvert \sigma \sqrt{2\pi}} \exp\Big( -\frac{\big( 
 since $\big( (y - b)/a - \mu \big)^2 = (y - b - a\mu)^2 / a^2$. This is @eq:cl-normal-density with the mean $a\mu + b$ and the standard deviation $\lvert a \rvert \sigma$. The two special cases are $a = 1/\sigma$, $b = -\mu/\sigma$ and $a = \sigma$, $b = \mu$.
 :::
 
-With $X = \mu + \sigma Z$, linearity and @prop:variance-formula give $\mathbb{E}[X] = \mu$ and $\operatorname{Var}(X) = \sigma^2$. So the parameters of $\mathcal{N}(\mu, \sigma^2)$ are its mean and its variance, and $\sigma$ is its standard deviation. The variable $(X - \mu)/\sigma$ is the standardized form of $X$: it measures the distance from the mean in units of the standard deviation.
+With $X = \mu + \sigma Z$, linearity and @prop:variance-formula give $\mathbb{E}[X] = \mu$ and $\operatorname{Var}(X) = \sigma^2$. So the parameters of $\mathcal{N}(\mu, \sigma^2)$ are its mean and its variance, and $\sigma$ is its standard deviation.
 
 ## The distribution function
 
@@ -91,7 +91,7 @@ Here is a short table. For negative $x$, use $\Phi(-x) = 1 - \Phi(x)$.
 |---|---|---|---|---|---|---|
 | $\Phi(x)$ | 0.9332 | 0.9500 | 0.9750 | 0.9772 | 0.9938 | 0.9987 |
 
-The table gives the rule of 68, 95 and 99.7. For $X \sim \mathcal{N}(\mu, \sigma^2)$ and $k > 0$, @eq:cl-normal-standardize gives $\mathbb{P}(\lvert X - \mu \rvert \le k\sigma) = \Phi(k) - \Phi(-k) = 2\Phi(k) - 1$. For $k = 1$, 2 and 3 this is about 0.683, 0.954 and 0.997 (@fig:cl-normal-68-95). Only 3 values in 1000 fall more than three standard deviations from the mean. Chebyshev's inequality (@thm:chebyshev-inequality) gives only the bound $1 - \frac19 \approx 0.89$ for $k = 3$, because it holds for every law with a variance.
+The table gives the rule of 68, 95 and 99.7. For $X \sim \mathcal{N}(\mu, \sigma^2)$ and $k > 0$, @eq:cl-normal-standardize gives $\mathbb{P}(\lvert X - \mu \rvert \le k\sigma) = \Phi(k) - \Phi(-k) = 2\Phi(k) - 1$. For $k = 1$, 2 and 3 this is about 0.683, 0.954 and 0.997 (@fig:cl-normal-68-95). Chebyshev's inequality (@thm:chebyshev-inequality) gives only the bound $1 - \frac19 \approx 0.89$ for $k = 3$, because it holds for every law with a variance.
 
 ::: figure fig:cl-normal-68-95 {fig=p1-normal-68-95 width=1}
 The normal density with the areas within one, two and three standard deviations of the mean shaded. (a) $\mathbb{P}(\lvert X - \mu \rvert \le \sigma) \approx 0.683$. (b) $\mathbb{P}(\lvert X - \mu \rvert \le 2\sigma) \approx 0.954$. (c) $\mathbb{P}(\lvert X - \mu \rvert \le 3\sigma) \approx 0.997$.
@@ -99,7 +99,7 @@ The normal density with the areas within one, two and three standard deviations 
 
 ## Computing the distribution function
 
-How does a program find $\Phi(x)$? For $x \ge 0$, $\Phi(x) = \frac12 + \int_0^x \varphi(t) \, dt$, and the integral is over a bounded interval with a smooth integrand. Simpson's rule (@def:simpson-rule) computes it. The package `examples/P1/normalcdf` does this. Its function `Simpson` adds the values of $f$ at the nodes with the weights $1, 4, 2, 4, \ldots, 2, 4, 1$, and then multiplies the sum by $h/3$.
+How does a program find $\Phi(x)$? For $x \ge 0$, $\Phi(x) = \frac12 + \int_0^x \varphi(t) \, dt$, and the integral is over a bounded interval with a smooth integrand. Simpson's rule (@def:simpson-rule) computes it. The package `examples/P1/normalcdf` does this. Its function `Simpson` uses the weights $1, 4, 2, 4, \ldots, 2, 4, 1$.
 
 ```go file=examples/P1/normalcdf/normalcdf.go region=simpson
 h := (b - a) / float64(n)
@@ -133,16 +133,16 @@ The Go library has the error function, and @eq:cl-phi-erf turns it into a refere
 | 32 | $2.6 \cdot 10^{-9}$ | $9.2 \cdot 10^{-9}$ | $3.4 \cdot 10^{-8}$ |
 | 64 | $1.6 \cdot 10^{-10}$ | $5.7 \cdot 10^{-10}$ | $2.1 \cdot 10^{-9}$ |
 
-From $n = 8$ on, each doubling of $n$ divides the error by about 16. This is the factor $2^4$ that the error bound of Simpson's rule predicts (@thm:simpson-error). The bound needs the largest value $M_4$ of $\lvert \varphi'''' \rvert$. Four differentiations give $\varphi''''(t) = (t^4 - 6t^2 + 3) \varphi(t)$, and a study of this function shows that its largest absolute value is $3\varphi(0) = 3/\sqrt{2\pi} \approx 1.20$, at $t = 0$. So the error on $[0, x]$ is at most $x h^4 \cdot 1.20 / 180$, with $h = x/n$. For $x = 3$ and $n = 64$ this is $9.6 \cdot 10^{-8}$, while the true error is $2.1 \cdot 10^{-9}$. The bound is safe but pessimistic, since $\varphi''''$ is much smaller than $M_4$ on most of $[0, 3]$. @exr:cl-normalcdf-compute asks for more.
+From $n = 8$ on, each doubling of $n$ divides the error by about 16. This is the factor $2^4$ that the error bound of Simpson's rule predicts (@thm:simpson-error). Here $\varphi''''(t) = (t^4 - 6t^2 + 3) \varphi(t)$, and its largest absolute value is $3\varphi(0) \approx 1.20$. For $x = 3$ and $n = 64$ the bound is $9.6 \cdot 10^{-8}$, while the true error is $2.1 \cdot 10^{-9}$. @exr:cl-normalcdf-compute asks for more.
 
 ::: example ex:cl-heights (A worked example: heights)
 The heights of adult women in a country are close to $\mathcal{N}(165, 7^2)$ in centimetres. Find the fraction of women taller than 180 cm, and the height that 90% of women do not exceed.
 
-By @eq:cl-normal-standardize, $\mathbb{P}(X > 180) = 1 - \Phi\big( \frac{180 - 165}{7} \big) = 1 - \Phi(2.14) \approx 1 - 0.984 = 0.016$. So about 1.6% of the women are taller than 180 cm. For the second question we need $x$ with $\Phi\big( \frac{x - 165}{7} \big) = 0.9$. The table of a program gives $\Phi(1.2816) \approx 0.9000$, so $x = 165 + 7 \cdot 1.2816 \approx 174.0$ cm. This is the 90% quantile of the law. A real population is not exactly normal, and the far tails of the model need care: the model gives a tiny but positive probability to a height of $-10$ cm.
+By @eq:cl-normal-standardize, $\mathbb{P}(X > 180) = 1 - \Phi\big( \frac{180 - 165}{7} \big) = 1 - \Phi(2.14) \approx 1 - 0.984 = 0.016$. So about 1.6% of the women are taller than 180 cm. For the second question we need $x$ with $\Phi\big( \frac{x - 165}{7} \big) = 0.9$. The table of a program gives $\Phi(1.2816) \approx 0.9000$, so $x = 165 + 7 \cdot 1.2816 \approx 174.0$ cm. A real population is not exactly normal, and the far tails of the model need care: the model gives a tiny but positive probability to a height of $-10$ cm.
 :::
 
 ::: pitfall pit:cl-variance-or-sd (Variance or standard deviation)
-In $\mathcal{N}(\mu, \sigma^2)$ the second parameter is the variance. So $\mathcal{N}(0, 4)$ has the standard deviation 2, not 4, and $\mathbb{P}(X > 2) = 1 - \Phi(1) \approx 0.16$ for it. Some books and programs use $\sigma$ as the second parameter instead. Mathlib writes `gaussianReal μ v` with the variance `v`, which must be a nonnegative real number. Its case `v = 0` is the point mass at `μ`, which has no density.
+In $\mathcal{N}(\mu, \sigma^2)$ the second parameter is the variance. So $\mathcal{N}(0, 4)$ has the standard deviation 2, not 4, and $\mathbb{P}(X > 2) = 1 - \Phi(1) \approx 0.16$ for it. Some books and programs use $\sigma$ as the second parameter instead. Mathlib writes `gaussianReal μ v` with the variance `v`, which must be a nonnegative real number.
 :::
 
 ::: check chk:cl-normal

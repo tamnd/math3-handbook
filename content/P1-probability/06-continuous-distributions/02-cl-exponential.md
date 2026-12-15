@@ -2,7 +2,7 @@
 title: The exponential law
 ---
 
-Return to the help desk of @sec:dl-rare-events, where calls come at random moments, on average 3 per minute. In the model with small time slots, the wait for the first call had the tail $\mathbb{P}(T_n > t) = (1 - 3/n)^{\lfloor nt \rfloor}$, and this tends to $e^{-3t}$ (@prop:dl-slots-limit). The limit is the tail of a law with a density, the exponential law. It describes waits for events that come without warning: the next call, the next decay of a radioactive atom, the failure of a part that does not wear out.
+Return to the help desk of @sec:dl-rare-events, where calls come at random moments, on average 3 per minute. In the model with small time slots, the wait for the first call had the tail $\mathbb{P}(T_n > t) = (1 - 3/n)^{\lfloor nt \rfloor}$, and this tends to $e^{-3t}$ (@prop:dl-slots-limit). The limit is the tail of a law with a density, the exponential law. It describes waits for events that come without warning.
 
 ## The definition
 
@@ -17,7 +17,7 @@ $$ F(x) = 1 - e^{-\lambda x} , \qquad \mathbb{P}(X > x) = e^{-\lambda x} \qquad 
 and $F(x) = 0$ for $x < 0$. Chapter 3 met this law as the image of a uniform variable, $-\frac1\lambda \ln U$ (@ex:rv-exponential-from-uniform). @fig:cl-exponential shows three densities. A large rate means short waits: the density starts high at $\lambda$ and falls fast.
 
 ::: figure fig:cl-exponential {fig=p1-exponential-density width=1}
-(a) The exponential densities $\lambda e^{-\lambda t}$ for $\lambda = \frac12$, 1 and 2. Each starts at the height $\lambda$. (b) The tails $\mathbb{P}(G_n / n > t)$ of the scaled geometric variables with $G_n \sim \operatorname{Geom}(1/n)$, as staircases for $n = 3$ and $n = 12$, against their limit $e^{-t}$. The steps get finer and closer to the curve as $n$ grows.
+(a) The exponential densities $\lambda e^{-\lambda t}$ for $\lambda = \frac12$, 1 and 2. Each starts at the height $\lambda$. (b) The tails $\mathbb{P}(G_n / n > t)$ of the scaled geometric variables with $G_n \sim \operatorname{Geom}(1/n)$, as staircases for $n = 3$ and $n = 12$, against their limit $e^{-t}$.
 :::
 
 Examples of exponential variables, in the ideal case:
@@ -43,7 +43,7 @@ $$ \int_0^\infty x^s \lambda e^{-\lambda x} \, dx = \int_0^\infty \Big( \frac{t}
 The last integral converges since $s + 1 > 0$. With $s = 1$ and $s = 2$ we get $\mathbb{E}[X] = 1/\lambda$ and $\mathbb{E}[X^2] = 2/\lambda^2$, so $\operatorname{Var}(X) = 2/\lambda^2 - 1/\lambda^2 = 1/\lambda^2$ by @prop:variance-formula.
 :::
 
-So the rate is the reciprocal of the mean wait, and the standard deviation equals the mean. If calls come at the rate of 3 per minute, the mean wait is 20 seconds. The median $m$ solves $e^{-\lambda m} = \frac12$, so $m = \ln 2 / \lambda$, which is about 69% of the mean. For a radioactive atom the median is the half-life. Carbon 14 has the half-life of about 5730 years, so its rate is $\lambda = \ln 2 / 5730 \approx 1.21 \cdot 10^{-4}$ per year, and the mean life of an atom is about 8270 years.
+So the rate is the reciprocal of the mean wait, and the standard deviation equals the mean. The median $m$ solves $e^{-\lambda m} = \frac12$, so $m = \ln 2 / \lambda$, which is about 69% of the mean. For a radioactive atom the median is the half-life.
 
 ## The limit of geometric laws
 
@@ -87,9 +87,9 @@ No memory for $\operatorname{Exp}(1)$. (a) The density $e^{-t}$, with the part w
 
 The memoryless property gives a second meaning to the rate. For a small $h > 0$,
 $$ \mathbb{P}(X \le s + h \mid X > s) = 1 - e^{-\lambda h} = \lambda h + O(h^2) . $$
-So in each short interval of length $h$, a part that still works fails with the probability of about $\lambda h$, whatever its age. Among the laws with a density on $[0, \infty)$, only the exponential laws have no memory (@exr:cl-memoryless-characterization). So if a waiting time has no memory, then its law is exponential, and only the rate remains to be found.
+So in each short interval of length $h$, a part that still works fails with the probability of about $\lambda h$, whatever its age. Among the laws with a density on $[0, \infty)$, only the exponential laws have no memory (@exr:cl-memoryless-characterization).
 
-A non-example: the wait for a bus that comes every 10 minutes on a fixed timetable is $\operatorname{Unif}(0, 10)$ by @sec:cl-uniform. After 9 minutes of waiting, the bus comes within one minute for sure. The past wait tells much about the future wait. Human lives have a memory too: an old person is more likely to die in the next year than a young one.
+A non-example: the wait for a bus that comes every 10 minutes on a fixed timetable is $\operatorname{Unif}(0, 10)$ by @sec:cl-uniform. After 9 minutes of waiting, the bus comes within one minute for sure. The past wait tells much about the future wait.
 
 ## The first of several events
 
@@ -106,7 +106,7 @@ $$ \mathbb{P}(M > t) = \prod_{i=1}^n \mathbb{P}(X_i > t) = \prod_{i=1}^n e^{-\la
 For $t < 0$, $\mathbb{P}(M \le t) = 0$. This is the distribution function of $\operatorname{Exp}(\lambda_1 + \cdots + \lambda_n)$, so by @thm:cdf-determines-distribution $M$ has this law.
 :::
 
-The rates add. Suppose that calls from adults come at the rate of 2 per minute, and calls from children at the rate of 1 per minute, independently. Then the first call of either kind comes at the rate 3. This matches the slot model, where the two streams together give a stream with the rate 3.
+The rates add. Suppose that calls from adults come at the rate of 2 per minute, and calls from children at the rate of 1 per minute, independently. Then the first call of either kind comes at the rate 3.
 
 ::: example ex:cl-exponential-lamps (A worked example: two lamps)
 A room has two lamps. Their lives are independent, with the means of 1000 and 500 hours, and they do not age. Find the mean time until the first lamp fails, and the probability that both still work after 400 hours.
@@ -115,7 +115,7 @@ The lives are $X \sim \operatorname{Exp}(\frac{1}{1000})$ and $Y \sim \operatorn
 :::
 
 ::: pitfall pit:cl-rate-or-mean (Rate or mean)
-Books write the exponential law in two ways. This book and Mathlib (`ProbabilityTheory.expMeasure r`) use the rate $\lambda$, with the density $\lambda e^{-\lambda x}$ and the mean $1/\lambda$. Other books and some software use the mean $\theta = 1/\lambda$, with the density $\frac1\theta e^{-x/\theta}$. So "the exponential law with the parameter 2" has the mean $\frac12$ in one book and 2 in the other. Check which one is meant before you compute.
+Books write the exponential law in two ways. This book and Mathlib (`ProbabilityTheory.expMeasure r`) use the rate $\lambda$, with the density $\lambda e^{-\lambda x}$ and the mean $1/\lambda$. Other books and some software use the mean $\theta = 1/\lambda$, with the density $\frac1\theta e^{-x/\theta}$. So "the parameter 2" can mean the mean $\frac12$ or the mean 2. Check which one is meant before you compute.
 :::
 
 ::: check chk:cl-exponential

@@ -100,7 +100,7 @@ What remains under the integral is the density of $\mathcal{N}(\mu + s\sigma^2, 
 ::: solution exr:cl-normalcdf-compute
 1. The test `TestErrorTable` of the package prints the table of @sec:cl-normal with `go test -v`. It also checks that from $n = 8$ on each doubling of $n$ divides the error by a factor between 12 and 20.
 2. The smallest even $n$ with the error below $10^{-10}$ is 138. The bound is below $10^{-10}$ only from $n = 358$ on. The ratio $(358/138)^4 \approx 45$ is the factor by which the bound overestimates the error, as in the comparison $9.6 \cdot 10^{-8}$ against $2.1 \cdot 10^{-9}$ for $n = 64$.
-3. For $x = 5$, `1 - Phi(5, 64)` gives $2.86685 \cdot 10^{-7}$, while `PhiErf(-5)` gives $2.86652 \cdot 10^{-7}$. The small error of Simpson's rule is large compared with the tail. For $x = 10$, `1 - Phi(10, 64)` gives $2.2 \cdot 10^{-16}$, while the true value is $7.62 \cdot 10^{-24}$. Near 1, a `float64` has the spacing about $10^{-16}$, so the difference loses all digits of the tail. The function `math.Erfc` computes $1 - \operatorname{erf}$ directly for large arguments, so `PhiErf(-10)` keeps the full relative precision. With `math.Erf` it would compute $1 - \operatorname{erf}$ as a difference, with the same loss.
+3. For $x = 5$, `1 - Phi(5, 64)` gives $2.86685 \cdot 10^{-7}$, while `PhiErf(-5)` gives $2.86652 \cdot 10^{-7}$. The small error of Simpson's rule is large compared with the tail. For $x = 10$, `1 - Phi(10, 64)` gives $2.2 \cdot 10^{-16}$, while the true value is $7.62 \cdot 10^{-24}$. Near 1, a `float64` has the spacing about $10^{-16}$, so the difference loses all digits of the tail.
 :::
 
 ::: solution exr:cl-lean-normal-integrates

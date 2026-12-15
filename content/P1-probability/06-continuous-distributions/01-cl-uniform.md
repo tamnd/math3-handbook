@@ -47,12 +47,12 @@ Let $X \sim \operatorname{Unif}(a, b)$.
 3. First let $U \sim \operatorname{Unif}(0, 1)$. Then $\mathbb{E}[U] = \int_0^1 u \, du = \frac12$, and $\mathbb{E}[U^2] = \int_0^1 u^2 \, du = \frac13$ by @thm:lotus. So $\operatorname{Var}(U) = \frac13 - \frac14 = \frac1{12}$ by @prop:variance-formula. By part 2, $X$ has the same law as $a + (b - a) U$, and the mean and the variance depend only on the law. Linearity (@thm:linearity-expectation) gives $\mathbb{E}[X] = a + \frac{b - a}{2} = \frac{a + b}{2}$, and @prop:variance-formula gives $\operatorname{Var}(X) = (b - a)^2 \cdot \frac1{12}$.
 :::
 
-The mean is the midpoint, as symmetry suggests. The standard deviation is $(b - a)/\sqrt{12} \approx 0.29 \, (b - a)$. For the bus, the mean wait is 5 minutes, and the standard deviation is about 2.9 minutes. Part 2 also works in the other direction: if $X \sim \operatorname{Unif}(a, b)$, then $(X - a)/(b - a) \sim \operatorname{Unif}(0, 1)$. So each uniform law is a stretched and moved copy of $\operatorname{Unif}(0, 1)$, the standard uniform law.
+The mean is the midpoint, as symmetry suggests. The standard deviation is $(b - a)/\sqrt{12} \approx 0.29 \, (b - a)$. Part 2 also works in the other direction: if $X \sim \operatorname{Unif}(a, b)$, then $(X - a)/(b - a) \sim \operatorname{Unif}(0, 1)$. So each uniform law is a stretched and moved copy of $\operatorname{Unif}(0, 1)$, the standard uniform law.
 
 ::: example ex:cl-uniform-stick (A worked example: the nearer end)
 A point $X$ is uniform on a stick of length 1, which is $[0, 1]$. Let $D$ be the distance from $X$ to the nearer end. Find the law of $D$ and its mean.
 
-The distance is $D = \min(X, 1 - X)$, with values in $[0, \frac12]$. For $0 \le d \le \frac12$, the event $\{D \le d\}$ is $\{X \le d\} \cup \{X \ge 1 - d\}$, a union of two disjoint pieces of length $d$. So $F_D(d) = 2d$ on $[0, \frac12]$, with $F_D = 0$ below and $F_D = 1$ above. This is @eq:cl-uniform-cdf with $a = 0$ and $b = \frac12$, so $D \sim \operatorname{Unif}(0, \frac12)$, and $\mathbb{E}[D] = \frac14$. The longer piece of the broken stick is $1 - D$, with the mean $\frac34$.
+The distance is $D = \min(X, 1 - X)$, with values in $[0, \frac12]$. For $0 \le d \le \frac12$, the event $\{D \le d\}$ is $\{X \le d\} \cup \{X \ge 1 - d\}$, a union of two disjoint pieces of length $d$. So $F_D(d) = 2d$ on $[0, \frac12]$, with $F_D = 0$ below and $F_D = 1$ above. This is @eq:cl-uniform-cdf with $a = 0$ and $b = \frac12$, so $D \sim \operatorname{Unif}(0, \frac12)$, and $\mathbb{E}[D] = \frac14$.
 :::
 
 ::: pitfall pit:cl-uniform-functions (A function of a uniform variable is rarely uniform)

@@ -21,7 +21,7 @@ The sample of the exponential law can also be written $-\ln(U)/\lambda$, because
 ::: example ex:cl-sample-exponential (A worked example: three waits)
 A program draws the uniform numbers $0.12$, $0.65$ and $0.97$. Turn them into samples of $\operatorname{Exp}(2)$ and of the standard Cauchy law.
 
-With $-\ln(1 - u)/2$ we get $-\ln(0.88)/2 \approx 0.064$, $-\ln(0.35)/2 \approx 0.525$ and $-\ln(0.03)/2 \approx 1.753$. With $\tan(\pi(u - \frac12))$ we get $\tan(-0.38\pi) \approx -2.53$, $\tan(0.15\pi) \approx 0.51$ and $\tan(0.47\pi) \approx 10.58$. A uniform number near 1 gives a long wait, and a large Cauchy value. The map $F^{-1}$ is increasing, so the order of the samples is the order of the uniform numbers.
+With $-\ln(1 - u)/2$ we get $-\ln(0.88)/2 \approx 0.064$, $-\ln(0.35)/2 \approx 0.525$ and $-\ln(0.03)/2 \approx 1.753$. With $\tan(\pi(u - \frac12))$ we get $\tan(-0.38\pi) \approx -2.53$, $\tan(0.15\pi) \approx 0.51$ and $\tan(0.47\pi) \approx 10.58$. The map $F^{-1}$ is increasing, so the order of the samples is the order of the uniform numbers.
 :::
 
 ## The normal law by inversion
@@ -41,7 +41,7 @@ for i := 0; i < 100; i++ {
 return (lo + hi) / 2
 ```
 
-After 100 halvings the interval has the length $80 / 2^{100}$, far below the precision of a `float64`, so the result is limited only by the precision of `PhiErf`. For example, `Quantile(0.975)` returns $1.959963984540054$, the well known $1.96$ of @sec:cl-normal. The function `Normal` of the package applies `Quantile` to a uniform number. In a test with 100000 samples it gave the sample mean $0.0015$, the sample variance $1.0076$, and the fraction $0.9501$ of samples in $[-1.96, 1.96]$. These are close to the true values 0, 1 and 0.95. Every normal law follows from the standard one: $\mu + \sigma Z \sim \mathcal{N}(\mu, \sigma^2)$ by @thm:normal-affine.
+After 100 halvings the interval has the length $80 / 2^{100}$, far below the precision of a `float64`, so the result is limited only by the precision of `PhiErf`. For example, `Quantile(0.975)` returns $1.959963984540054$, the well known $1.96$ of @sec:cl-normal. The function `Normal` of the package applies `Quantile` to a uniform number. Every normal law follows from the standard one: $\mu + \sigma Z \sim \mathcal{N}(\mu, \sigma^2)$ by @thm:normal-affine.
 
 Bisection is slow, because each sample needs 100 evaluations of the error function. Real libraries use faster methods. In 1958 George Box and Mervin Muller found a way to turn two independent uniform numbers $U_1$ and $U_2$ into two independent standard normal numbers [@box1958]:
 $$ Z_1 = \sqrt{-2 \ln U_1} \, \cos(2\pi U_2) , \qquad Z_2 = \sqrt{-2 \ln U_1} \, \sin(2\pi U_2) . $$
@@ -56,9 +56,9 @@ Some laws are easy to sample through their relations with other laws.
 - The log-normal law: $e^{\mu + \sigma Z}$ for a standard normal sample $Z$.
 - $\operatorname{Beta}(k, n + 1 - k)$: the $k$-th smallest of $n$ independent uniform samples (@exr:cl-beta-order-statistics).
 
-For other laws, such as a gamma law with a shape that is not an integer, a method called rejection works. It draws points under a simple density that lies above the wanted one, and keeps only the points that fall under the wanted density. Luc Devroye (1986) collects such methods for hundreds of laws [@devroye1986], and Chapter 13 proves that rejection is correct.
+For other laws, a method called rejection draws points under a simple density above the wanted one, and keeps the points under the wanted density. Luc Devroye (1986) collects such methods for hundreds of laws [@devroye1986], and Chapter 13 proves that rejection is correct.
 
-A non-example: a law that is given only through a long table of probabilities, or through a density that we know only up to a constant, is not easy to sample by these methods. Chapter 13 treats such laws with the alias method and with Markov chains.
+A non-example: a density known only up to a constant is hard to sample by these methods. Chapter 13 treats such laws with Markov chains.
 
 ::: pitfall pit:cl-log-zero (The logarithm of zero)
 Many generators return numbers in $[0, 1)$, so $U = 0$ can happen, with a small probability. Then $-\ln(U)/\lambda$ is $+\infty$, and the program fails or returns a wrong value. Use $-\ln(1 - U)/\lambda$, which is safe on $[0, 1)$, or draw again when $U = 0$, as the function `Normal` does. The same care is needed at $U = 0$ for $\Phi^{-1}(U)$ and for the tangent of the Cauchy sample.

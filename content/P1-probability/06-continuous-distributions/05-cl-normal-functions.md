@@ -2,7 +2,7 @@
 title: Laws derived from the normal law
 ---
 
-A player throws darts at the centre of a board. The horizontal and the vertical errors are independent and standard normal, in some unit. The distance from the centre is $R = \sqrt{X^2 + Y^2}$. What is its law? Squares, sums of squares and quotients of normal variables come up often in statistics and in physics. This section studies the chi-squared, Cauchy and log-normal laws, and names two more.
+A player throws darts at the centre of a board. The horizontal and the vertical errors are independent and standard normal, in some unit. The distance from the centre is $R = \sqrt{X^2 + Y^2}$. What is its law? Squares, sums of squares and quotients of normal variables come up often in statistics and in physics. This section studies the chi-squared, Cauchy and log-normal laws.
 
 ## The chi-squared law
 
@@ -20,7 +20,7 @@ By @thm:gamma-mean-variance, $\chi^2(k)$ has the mean $\frac{k/2}{1/2} = k$ and 
 
 If $Z_1, \ldots, Z_k$ are independent and standard normal, then $Z_1^2 + \cdots + Z_k^2 \sim \chi^2(k)$.
 
-Panel (b) of @fig:cl-chi-squared checks the fact for $k = 3$ by simulation. Karl Pearson found the chi-squared law in 1900, as the law of his measure of the fit between observed and predicted counts [@pearson1900]. The sum $\sum (\text{observed} - \text{predicted})^2 / \text{predicted}$ of @sec:dl-rare-events is this measure. For many observations it has roughly a chi-squared law, with the number of cells, minus 1, minus the number of fitted parameters, as the degrees of freedom.
+Panel (b) of @fig:cl-chi-squared checks the fact for $k = 3$ by simulation. Karl Pearson found the chi-squared law in 1900, as the law of his measure of the fit between observed and predicted counts [@pearson1900]. This measure is the sum $\sum (\text{observed} - \text{predicted})^2 / \text{predicted}$ of @sec:dl-rare-events.
 
 ::: figure fig:cl-chi-squared {fig=p1-chi-squared width=1}
 (a) The chi-squared densities for $k = 1$, 2, 3 and 6 degrees of freedom. The density of $\chi^2(1)$ is unbounded at 0, $\chi^2(2)$ is exponential, and for $k \ge 3$ the peak is at $k - 2$. (b) A histogram of 20000 simulated values of $Z_1^2 + Z_2^2 + Z_3^2$, with independent standard normal $Z_i$, scaled to the area 1. The density of $\chi^2(3)$ lies on it.
@@ -55,13 +55,13 @@ $$ h'(x) = \frac{1}{\gamma} \cdot \frac{1}{1 + (x - x_0)^2 / \gamma^2} = \frac{\
 So the density of $g(\Theta)$ is $\frac1\pi h'(x)$, which is the Cauchy density. Since $h$ is increasing, $\mathbb{P}(g(\Theta) \le x) = \mathbb{P}(\Theta \le h(x)) = \big( h(x) + \frac\pi2 \big) / \pi$, which is the formula for $F$.
 :::
 
-The Cauchy density looks like a normal density: it is symmetric, with one peak (@fig:cl-cauchy-normal). Its tails are much heavier. For the standard Cauchy law, $\mathbb{P}(\lvert X \rvert > x) = 1 - \frac2\pi \arctan x$, which behaves like $\frac{2}{\pi x}$ for large $x$. At $x = 3$ this is 0.205, against 0.0027 for the standard normal law. At $x = 6$ it is 0.105, against $2 \cdot 10^{-9}$. These tails are the reason why the Cauchy law has no mean (@ex:exp-cauchy). The median $x_0$ and the quartiles $x_0 \pm \gamma$ exist, and they describe the law instead of a mean and a standard deviation.
+The Cauchy density looks like a normal density: it is symmetric, with one peak (@fig:cl-cauchy-normal). Its tails are much heavier. For the standard Cauchy law, $\mathbb{P}(\lvert X \rvert > x) = 1 - \frac2\pi \arctan x$, which behaves like $\frac{2}{\pi x}$ for large $x$. At $x = 3$ this is 0.205, against 0.0027 for the standard normal law. These tails are the reason why the Cauchy law has no mean (@ex:exp-cauchy). The median $x_0$ and the quartiles $x_0 \pm \gamma$ exist, and they describe the law instead of a mean and a standard deviation.
 
 ::: figure fig:cl-cauchy-normal {fig=p1-cauchy-normal width=1}
 The standard Cauchy law and the standard normal law. (a) The densities: the Cauchy peak is lower, $\frac1\pi \approx 0.32$ against $0.40$, and its tails are higher. (b) The tails $\mathbb{P}(\lvert X \rvert > x)$ on a logarithmic scale. The normal tail falls faster than every power of $x$, while the Cauchy tail falls only like $\frac{2}{\pi x}$.
 :::
 
-The Cauchy law also arises from normal variables. If $Z_1$ and $Z_2$ are independent and standard normal, then $Z_1 / Z_2$ is standard Cauchy, and Chapter 7 proves this. With the convolutions of Chapter 7 one can show that the mean of $n$ independent standard Cauchy variables is again standard Cauchy. So the average of Cauchy measurements is no better than a single measurement, and the law of large numbers of Chapter 10 fails without a mean.
+The Cauchy law also arises from normal variables. If $Z_1$ and $Z_2$ are independent and standard normal, then $Z_1 / Z_2$ is standard Cauchy, and Chapter 7 proves this. Chapter 7 also shows that the mean of $n$ independent standard Cauchy variables is again standard Cauchy.
 
 ## The log-normal law, and the t and F laws
 
@@ -69,10 +69,10 @@ Many positive quantities are products of many factors: incomes, the sizes of par
 $$ f_Y(y) = \frac{1}{y \sigma \sqrt{2\pi}} \exp\Big( -\frac{(\ln y - \mu)^2}{2\sigma^2} \Big) , \qquad y > 0 . $$
 Its median is $e^\mu$, and its mean is $e^{\mu + \sigma^2/2}$, which is larger (@exr:cl-lognormal). The long tail to the right pulls the mean above the median, as for incomes.
 
-Two more laws are built from normal variables, and a statistics course uses them in tests. Let $Z$ be standard normal and $V \sim \chi^2(k)$, independent of $Z$. The law of $Z / \sqrt{V / k}$ is Student's t law with $k$ degrees of freedom. William Gosset found it in 1908 and published it under the name Student [@student1908]. For $k = 1$ it is the standard Cauchy law, and as $k \to \infty$ it tends to the standard normal law. A quotient $(V_1 / k_1) / (V_2 / k_2)$ of independent chi-squared variables divided by their degrees of freedom has the F law. We do not need their densities in this book.
+Student's t law and the F law are also built from normal and chi-squared variables, and a statistics course uses them in tests. William Gosset found the t law in 1908 and published it under the name Student [@student1908].
 
 ::: pitfall pit:cl-chi-squared-conditions (When a sum of squares is not chi-squared)
-The law $\chi^2(k)$ is the law of a sum of squares of $k$ independent standard normal variables. If the variables have other means or variances, or if they depend on each other, the sum of squares has another law. For example, $(2Z)^2 = 4Z^2$ has the mean 4, not 1. Divide each variable by its standard deviation first. Dependence matters too: $Z^2 + Z^2 = 2Z^2$ has the variance 8, while $\chi^2(2)$ has the variance 4.
+The law $\chi^2(k)$ is the law of a sum of squares of $k$ independent standard normal variables. If the variables have other means or variances, or if they depend on each other, the sum of squares has another law. For example, $(2Z)^2 = 4Z^2$ has the mean 4, not 1. Dependence matters too: $Z^2 + Z^2 = 2Z^2$ has the variance 8, while $\chi^2(2)$ has the variance 4.
 :::
 
 ::: check chk:cl-normal-functions
