@@ -1,0 +1,11 @@
+key: polya1937
+type: article
+authors: [George Pólya]
+title: Kombinatorische Anzahlbestimmungen für Gruppen, Graphen und chemische Verbindungen
+journal: Acta Mathematica
+volume: 68
+year: 1937
+pages: 145-254
+doi: 10.1007/BF02546665
+open: false
+note: In German. Counts the colourings of a set up to the action of a group by the cycle index, and applies the count to graphs and to chemical compounds.

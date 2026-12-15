@@ -1,0 +1,5 @@
+title: Group actions, orbits and the class equation
+budget: 32
+concepts: [group-action, faithful-action, orbit, stabilizer, fixed-point-set, transitive-action, conjugacy-class, centralizer, normalizer, class-equation, p-group, burnside-lemma]
+figures: [a3-act-opening, a3-act-grid-orbits, a3-act-orbit-stabilizer, a3-act-cube-axes, a3-act-regular-action, a3-act-classes-s4, a3-act-class-equation-bars, a3-act-square-colourings, a3-act-necklaces, a3-act-cauchy-tuples]
+sources: [cayley1854, frobenius1887, burnside1897, polya1937, mckay1959, gustafson1973, dummitfoote2004, rotman1995]

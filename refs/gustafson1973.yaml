@@ -1,0 +1,12 @@
+key: gustafson1973
+type: article
+authors: [W. H. Gustafson]
+title: What is the probability that two group elements commute?
+journal: The American Mathematical Monthly
+volume: 80
+number: 9
+year: 1973
+pages: 1031-1034
+doi: 10.1080/00029890.1973.11993437
+open: false
+note: Proves that in a finite group that is not abelian, two elements chosen at random commute with probability at most 5/8.

@@ -1,0 +1,11 @@
+key: frobenius1887
+type: article
+authors: [Ferdinand Georg Frobenius]
+title: Ueber die Congruenz nach einem aus zwei endlichen Gruppen gebildeten Doppelmodul
+journal: Journal für die reine und angewandte Mathematik
+volume: 101
+year: 1887
+pages: 273-299
+doi: 10.1515/crll.1887.101.273
+open: false
+note: In German. Burnside's book of 1897 attributes to this paper the count of the orbits of a finite group as the average number of fixed points, the formula now often called Burnside's lemma.

@@ -1896,6 +1896,35 @@ symbols:
     meaning: the commutator subgroup of G
     concept: commutator-subgroup
     volume: A3
+  # A3 Groups, Chapter 4
+  - latex: 'G \cdot x'
+    meaning: the orbit of a point x under a group G
+    concept: orbit
+    volume: A3
+  - latex: 'G_x'
+    meaning: the stabilizer of a point x, the elements g with g · x = x
+    concept: stabilizer
+    volume: A3
+  - latex: 'X^g'
+    meaning: the points of X fixed by g
+    concept: fixed-point-set
+    volume: A3
+  - latex: 'X^G'
+    meaning: the points of X fixed by every element of G
+    concept: fixed-point-set
+    volume: A3
+  - latex: '\operatorname{cl}(.)'
+    meaning: the conjugacy class of an element x
+    concept: conjugacy-class
+    volume: A3
+  - latex: 'C_G(.)'
+    meaning: the centralizer of an element x in G
+    concept: centralizer
+    volume: A3
+  - latex: 'N_G(.)'
+    meaning: the normalizer of a subgroup H in G
+    concept: normalizer
+    volume: A3
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)

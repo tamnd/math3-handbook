@@ -2164,6 +2164,114 @@
   home: A3/03-homomorphisms-quotients/07-hom-abelianization
   prerequisites: [commutator-subgroup, quotient-group]
   mathlib: Abelianization
+- id: group-action
+  term:
+    en: group action
+    vi: tác động nhóm
+  forms:
+    en: [action, actions, group actions]
+  home: A3/04-group-actions/01-act-actions
+  prerequisites: [group, symmetric-group]
+  mathlib: MulAction
+- id: faithful-action
+  term:
+    en: faithful action
+    vi: tác động trung thành
+  forms:
+    en: [faithful, faithful actions]
+  home: A3/04-group-actions/01-act-actions
+  prerequisites: [group-action, group-kernel]
+  mathlib: FaithfulSMul
+- id: orbit
+  term:
+    en: orbit
+    vi: quỹ đạo
+  forms:
+    en: [orbits]
+  home: A3/04-group-actions/02-act-orbits
+  prerequisites: [group-action, partition]
+  mathlib: MulAction.orbit
+- id: stabilizer
+  term:
+    en: stabilizer
+    vi: nhóm con ổn định
+  forms:
+    en: [stabilizers]
+  home: A3/04-group-actions/02-act-orbits
+  prerequisites: [group-action, subgroup]
+  mathlib: MulAction.stabilizer
+- id: fixed-point-set
+  term:
+    en: fixed-point set
+    vi: tập điểm bất động
+  forms:
+    en: [fixed-point sets]
+  home: A3/04-group-actions/02-act-orbits
+  prerequisites: [group-action]
+  mathlib: MulAction.fixedPoints
+- id: transitive-action
+  term:
+    en: transitive action
+    vi: tác động bắc cầu
+  forms:
+    en: [transitive, transitive actions, transitively]
+  home: A3/04-group-actions/02-act-orbits
+  prerequisites: [orbit]
+  mathlib: MulAction.IsPretransitive
+- id: conjugacy-class
+  term:
+    en: conjugacy class
+    vi: lớp liên hợp
+  forms:
+    en: [conjugacy classes]
+  home: A3/04-group-actions/05-act-class-equation
+  prerequisites: [conjugate-element, orbit]
+  mathlib: ConjClasses
+- id: centralizer
+  term:
+    en: centralizer
+    vi: tâm hóa tử
+  forms:
+    en: [centralizers]
+  home: A3/04-group-actions/05-act-class-equation
+  prerequisites: [stabilizer, conjugate-element]
+  mathlib: Subgroup.centralizer
+- id: normalizer
+  term:
+    en: normalizer
+    vi: chuẩn hóa tử
+  forms:
+    en: [normalizers]
+  home: A3/04-group-actions/05-act-class-equation
+  prerequisites: [stabilizer, normal-subgroup]
+  mathlib: Subgroup.normalizer
+- id: class-equation
+  term:
+    en: class equation
+    vi: phương trình lớp
+  forms:
+    en: [class equations]
+  home: A3/04-group-actions/05-act-class-equation
+  prerequisites: [conjugacy-class, centralizer, center-of-group]
+  mathlib: Group.card_center_add_sum_card_noncenter_eq_card
+- id: p-group
+  term:
+    en: p-group
+    vi: p-nhóm
+  forms:
+    en: [p-groups]
+  home: A3/04-group-actions/05-act-class-equation
+  prerequisites: [group-order]
+  mathlib: IsPGroup
+- id: burnside-lemma
+  term:
+    en: Burnside's lemma
+    vi: bổ đề Burnside
+  forms:
+    en: [orbit-counting theorem, Cauchy-Frobenius lemma]
+  home: A3/04-group-actions/06-act-counting
+  prerequisites: [orbit, fixed-point-set, stabilizer]
+  mathlib: MulAction.sum_card_fixedBy_eq_card_orbits_mul_card_group
 - id: module-of-operator
   term:
     en: module of the operator

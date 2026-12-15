@@ -1,0 +1,12 @@
+key: mckay1959
+type: article
+authors: [James H. McKay]
+title: Another proof of Cauchy's group theorem
+journal: The American Mathematical Monthly
+volume: 66
+number: 2
+year: 1959
+pages: "119"
+doi: 10.2307/2310010
+open: false
+note: A one-page proof that a finite group whose order is divisible by a prime p has an element of order p, by turning the p-tuples of elements with product e.
