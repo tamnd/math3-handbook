@@ -13,7 +13,7 @@ So $\pi(10) = 4$ and $\pi(100) = 25$. Here $\pi$ is not the number $3.14159\ldot
 | $\pi(x)$ | 4 | 25 | 168 | 1229 | 78498 | 50847534 | 37607912018 |
 | $x/\pi(x)$ | 2.5 | 4.0 | 6.0 | 8.1 | 12.7 | 19.7 | 26.6 |
 
-The last row grows by about $2.3$ each time $x$ gains a factor of 1000, and by $2.3/3 \approx 0.77$ for each factor of 10. Since $\log 10 = 2.30\ldots$, this says that $x/\pi(x)$ is close to $\log x$, so that $\pi(x)$ is close to $x/\log x$.
+The last row grows by about $6.9$ each time $x$ gains a factor of 1000, and by $6.9/3 \approx 2.3$ for each factor of 10. Since $\log 10 = 2.30\ldots$, this says that $x/\pi(x)$ is close to $\log x$, so that $\pi(x)$ is close to $x/\log x$.
 
 ## The guesses of Gauss and Legendre
 

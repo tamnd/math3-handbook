@@ -28,7 +28,7 @@ $$
 The last sum is less than $\sum_{n \geq 2} \frac{1}{n(n - 1)} = 1$, which proves the bound.
 :::
 
-@fig:cheb-reciprocals compares the sum with $\log \log x$. The difference settles quickly. It is $0.342$ at $x = 10$, $0.275$ at $x = 100$ and $0.2615$ at $x = 10^6$.
+@fig:cheb-reciprocals compares the sum with $\log \log x$. The difference settles quickly. It is $0.342$ at $x = 10$, $0.276$ at $x = 100$ and $0.2615$ at $x = 10^6$.
 
 ::: figure fig:cheb-reciprocals {fig=t1-cheb-reciprocals width=0.85}
 The sum $\sum_{p \leq x} 1/p$ for $x \leq 10^6$, on a logarithmic scale in $x$, against $\log \log x + 0.2615$ (solid curve) and the lower bound $\log \log x - 1$ of @prop:cheb-reciprocals (dashed).

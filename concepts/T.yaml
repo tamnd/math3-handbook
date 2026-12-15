@@ -616,6 +616,7 @@
     vi: định giá p-adic
   forms:
     en: [$p$-adic valuation, valuation]
+    vi: [định giá $p$-adic]
   home: T1/10-chebyshev-bertrand/02-cheb-legendre-formula
   prerequisites: [prime, fundamental-theorem-of-arithmetic]
   mathlib: padicValNat
