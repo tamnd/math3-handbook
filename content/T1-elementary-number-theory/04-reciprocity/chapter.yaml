@@ -1,0 +1,5 @@
+title: 'Quadratic reciprocity'
+budget: 26
+concepts: [quadratic-reciprocity, eisenstein-lemma, gauss-sum, jacobi-symbol]
+figures: [t1-rcp-opening, t1-rcp-table, t1-rcp-history, t1-rcp-eisenstein, t1-rcp-lattice-counts, t1-rcp-gauss-sum-five, t1-rcp-gauss-sum, t1-rcp-proof-map, t1-rcp-jacobi-steps]
+sources: [gauss1801, legendre1798, eisenstein1844, jacobi1846b, pepin1877, rousseau1991, lemmermeyer2000, irelandrosen1990, nivenzuckerman1991]

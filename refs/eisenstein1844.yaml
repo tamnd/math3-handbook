@@ -1,0 +1,11 @@
+key: eisenstein1844
+type: article
+authors: [Gotthold Eisenstein]
+title: Geometrischer Beweis des Fundamentaltheorems für die quadratischen Reste
+journal: Journal für die reine und angewandte Mathematik
+volume: 28
+year: 1844
+pages: 246-248
+doi: 10.1515/crll.1844.28.246
+open: true
+note: In German. Proves the law of quadratic reciprocity by counting the lattice points under the diagonal of a rectangle, after the lemma that writes the Legendre symbol as a sign of a sum of integer parts.

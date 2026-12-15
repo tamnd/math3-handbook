@@ -1,0 +1,12 @@
+key: rousseau1991
+type: article
+authors: [G. Rousseau]
+title: On the quadratic reciprocity law
+journal: Journal of the Australian Mathematical Society, Series A
+volume: 51
+number: 3
+year: 1991
+pages: 423-425
+doi: 10.1017/S1446788700034583
+open: false
+note: A short proof of quadratic reciprocity that compares two products of half systems of units modulo pq, with the Chinese remainder theorem, Wilson's theorem and Euler's criterion.

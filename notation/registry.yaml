@@ -1986,6 +1986,13 @@ symbols:
     meaning: the Legendre symbol of a modulo an odd prime p, 1 for a residue, -1 for a nonresidue, 0 when p divides a
     concept: legendre-symbol
     volume: T1
+    local:
+      - scope: T1/04-reciprocity
+        meaning: the Jacobi symbol of a modulo an odd positive n, the product of the Legendre symbols over the prime factors of n
+  # T1 Elementary Number Theory, Chapter 4
+  - latex: '\Phi_p(.)'
+    meaning: the cyclotomic polynomial 1 + x + ... + x^(p-1) for a prime p, whose roots are the p-th roots of unity other than 1
+    volume: T1
   # D2 Combinatorics, Chapter 2
   - latex: '\operatorname{PP}(., ., .)'
     meaning: the number of plane partitions in a box

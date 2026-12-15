@@ -215,3 +215,37 @@
     en: [Tonelli-Shanks method, the method of Tonelli and Shanks]
   home: T1/03-quadratic-residues/04-qres-roots
   prerequisites: [quadratic-residue, multiplicative-order, modular-exponentiation]
+- id: quadratic-reciprocity
+  term:
+    en: law of quadratic reciprocity
+    vi: luật thuận nghịch bậc hai
+  forms:
+    en: [quadratic reciprocity, reciprocity law, the law of reciprocity]
+  home: T1/04-reciprocity/01-rcp-statement
+  prerequisites: [legendre-symbol, euler-criterion]
+  mathlib: legendreSym.quadratic_reciprocity
+- id: eisenstein-lemma
+  term:
+    en: "Eisenstein's lemma"
+    vi: bổ đề Eisenstein
+  home: T1/04-reciprocity/02-rcp-eisenstein
+  prerequisites: [gauss-lemma-residues]
+  mathlib: ZMod.eisenstein_lemma
+- id: gauss-sum
+  term:
+    en: Gauss sum
+    vi: tổng Gauss
+  forms:
+    en: [Gauss sums, quadratic Gauss sum, quadratic Gauss sums]
+  home: T1/04-reciprocity/04-rcp-gauss-sums
+  prerequisites: [legendre-symbol]
+  mathlib: gaussSum
+- id: jacobi-symbol
+  term:
+    en: Jacobi symbol
+    vi: ký hiệu Jacobi
+  forms:
+    en: [Jacobi symbols]
+  home: T1/04-reciprocity/06-rcp-jacobi
+  prerequisites: [legendre-symbol, quadratic-reciprocity]
+  mathlib: jacobiSym
