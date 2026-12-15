@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.02pt" height="149.38pt" viewBox="0 0 336.02 149.38">
-<!-- figure d11-cgeo-diagonal from figs/D11/d11-cgeo-diagonal.py, function diag; no label -->
-<metadata id="m3-figure">{"name": "d11-cgeo-diagonal", "source": "figs/D11/d11-cgeo-diagonal.py", "function": "diag", "labels": [], "sha256": "2b4e94d9e83c6bf12a6ef8eaa5f18c933271be158274502664b561ff706334be", "alt": "Two polygons. In each the leftmost corner v and its neighbours u and w form a shaded triangle. Left: the triangle holds no other corner, and the segment uw is drawn as a diagonal. Right: four corners of the polygon lie inside the triangle; the one farthest from uw is x, and the segment vx is drawn as a diagonal."}</metadata>
+<!-- figure d11-cgeo-diagonal from figs/D11/d11-cgeo-diagonal.py, function diag; fig:cgeo-diagonal -->
+<metadata id="m3-figure">{"name": "d11-cgeo-diagonal", "source": "figs/D11/d11-cgeo-diagonal.py", "function": "diag", "labels": ["fig:cgeo-diagonal"], "sha256": "2b4e94d9e83c6bf12a6ef8eaa5f18c933271be158274502664b561ff706334be", "alt": "Two polygons. In each the leftmost corner v and its neighbours u and w form a shaded triangle. Left: the triangle holds no other corner, and the segment uw is drawn as a diagonal. Right: four corners of the polygon lie inside the triangle; the one farthest from uw is x, and the segment vx is drawn as a diagonal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

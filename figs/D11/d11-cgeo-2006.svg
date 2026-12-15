@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.5pt" height="170.57pt" viewBox="0 0 346.5 170.57">
-<!-- figure d11-cgeo-2006 from figs/D11/d11-cgeo-2006.py, function poly2006; no label -->
-<metadata id="m3-figure">{"name": "d11-cgeo-2006", "source": "figs/D11/d11-cgeo-2006.py", "function": "poly2006", "labels": [], "sha256": "74d9c96e0f02d083aa4b3347096d3397bb38d13781b4899cc6bdd0a208194c0f", "alt": "Left: a regular polygon with twelve corners. Six small triangles, each formed by three consecutive corners, are shaded; four more triangles fill the hexagon inside. Right: the same polygon with one diagonal AB that cuts off six sides, and a triangle ABC whose corner C is the middle corner of that part; the sides AC and CB carry equal marks."}</metadata>
+<!-- figure d11-cgeo-2006 from figs/D11/d11-cgeo-2006.py, function poly2006; fig:cgeo-2006 -->
+<metadata id="m3-figure">{"name": "d11-cgeo-2006", "source": "figs/D11/d11-cgeo-2006.py", "function": "poly2006", "labels": ["fig:cgeo-2006"], "sha256": "74d9c96e0f02d083aa4b3347096d3397bb38d13781b4899cc6bdd0a208194c0f", "alt": "Left: a regular polygon with twelve corners. Six small triangles, each formed by three consecutive corners, are shaded; four more triangles fill the hexagon inside. Right: the same polygon with one diagonal AB that cuts off six sides, and a triangle ABC whose corner C is the middle corner of that part; the sides AC and CB carry equal marks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
