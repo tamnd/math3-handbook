@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177.91pt" height="154.24pt" viewBox="0 0 177.91 154.24">
-<!-- figure d3-vcol-chromatic-poly from figs/D3/d3-vcol-chromatic-poly.py, function chromatic_poly; no label -->
-<metadata id="m3-figure">{"name": "d3-vcol-chromatic-poly", "source": "figs/D3/d3-vcol-chromatic-poly.py", "function": "chromatic_poly", "labels": [], "sha256": "e2f89bc8c07ac4fd67f74c3ae2187d7f9402acea706f87e0cbfaeb8934a195b7", "alt": "Three curves on axes with k from about -0.3 to 2.8. All pass through 0 at k = 0 and k = 1. The curve for C4 stays above the axis after 1, the curve for C5 dips below between 1 and 2 and crosses at 2, and the curve for K4 minus an edge touches the axis at 2 and rises."}</metadata>
+<!-- figure d3-vcol-chromatic-poly from figs/D3/d3-vcol-chromatic-poly.py, function chromatic_poly; fig:vcol-chromatic-poly -->
+<metadata id="m3-figure">{"name": "d3-vcol-chromatic-poly", "source": "figs/D3/d3-vcol-chromatic-poly.py", "function": "chromatic_poly", "labels": ["fig:vcol-chromatic-poly"], "sha256": "e2f89bc8c07ac4fd67f74c3ae2187d7f9402acea706f87e0cbfaeb8934a195b7", "alt": "Three curves on axes with k from about -0.3 to 2.8. All pass through 0 at k = 0 and k = 1. The curve for C4 stays above the axis after 1, the curve for C5 dips below between 1 and 2 and crosses at 2, and the curve for K4 minus an edge touches the axis at 2 and rises."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

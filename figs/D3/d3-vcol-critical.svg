@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.46pt" height="118.98pt" viewBox="0 0 362.46 118.98">
-<!-- figure d3-vcol-critical from figs/D3/d3-vcol-critical.py, function critical; no label -->
-<metadata id="m3-figure">{"name": "d3-vcol-critical", "source": "figs/D3/d3-vcol-critical.py", "function": "critical", "labels": [], "sha256": "dc9431db9bdcd7401cd201e382cc2b21cc35139abfc50fac681a545f46297e39", "alt": "Three graphs, each with its disks colored 1 to 4. (a) K4: a triangle with a centre disk joined to all three. (b) A wheel with a rim of five disks and a hub. (c) A wheel with a rim of seven disks and a hub. In each, the hub has color 4 and the rim uses 1, 2 and 3."}</metadata>
+<!-- figure d3-vcol-critical from figs/D3/d3-vcol-critical.py, function critical; fig:vcol-critical -->
+<metadata id="m3-figure">{"name": "d3-vcol-critical", "source": "figs/D3/d3-vcol-critical.py", "function": "critical", "labels": ["fig:vcol-critical"], "sha256": "dc9431db9bdcd7401cd201e382cc2b21cc35139abfc50fac681a545f46297e39", "alt": "Three graphs, each with its disks colored 1 to 4. (a) K4: a triangle with a centre disk joined to all three. (b) A wheel with a rim of five disks and a hub. (c) A wheel with a rim of seven disks and a hub. In each, the hub has color 4 and the rim uses 1, 2 and 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

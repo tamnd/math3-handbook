@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.6pt" height="135.34pt" viewBox="0 0 289.6 135.34">
-<!-- figure d3-vcol-brooks from figs/D3/d3-vcol-brooks.py, function brooks; no label -->
-<metadata id="m3-figure">{"name": "d3-vcol-brooks", "source": "figs/D3/d3-vcol-brooks.py", "function": "brooks", "labels": [], "sha256": "088c392562ce0c560d9253d69e56058bf83739c7b11e6d4b86921fd0a1654e3b", "alt": "Two drawings of the Petersen graph. (a) Three outer vertices are named: x at the top and its outer neighbours y and z, which get the places 1 and 2; the other edges of a search tree from x are thick, the rest thin and dashed, and each vertex shows its place in the order, x last with 10. (b) The greedy colors in that order: y and z both get 1, and three colors suffice."}</metadata>
+<!-- figure d3-vcol-brooks from figs/D3/d3-vcol-brooks.py, function brooks; fig:vcol-brooks -->
+<metadata id="m3-figure">{"name": "d3-vcol-brooks", "source": "figs/D3/d3-vcol-brooks.py", "function": "brooks", "labels": ["fig:vcol-brooks"], "sha256": "088c392562ce0c560d9253d69e56058bf83739c7b11e6d4b86921fd0a1654e3b", "alt": "Two drawings of the Petersen graph. (a) Three outer vertices are named: x at the top and its outer neighbours y and z, which get the places 1 and 2; the other edges of a search tree from x are thick, the rest thin and dashed, and each vertex shows its place in the order, x last with 10. (b) The greedy colors in that order: y and z both get 1, and three colors suffice."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

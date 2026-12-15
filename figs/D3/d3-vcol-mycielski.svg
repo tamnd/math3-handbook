@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="205.55pt" height="149.01pt" viewBox="0 0 205.55 149.01">
-<!-- figure d3-vcol-mycielski from figs/D3/d3-vcol-mycielski.py, function mycielski; no label -->
-<metadata id="m3-figure">{"name": "d3-vcol-mycielski", "source": "figs/D3/d3-vcol-mycielski.py", "function": "mycielski", "labels": [], "sha256": "e251097031fa97dadf332dc614ca271053bdf7c43a9f75e0fd22df98f1dd24d1", "alt": "Three rows. The bottom row is a path of five disks v1 to v5 colored 1, 2, 1, 2, 3, with an arc below from v5 back to v1. The middle row has five disks u1 to u5 with the same colors; each u_i has edges down to the two neighbours of v_i. The top disk w of color 4 is joined to all five disks of the middle row."}</metadata>
+<!-- figure d3-vcol-mycielski from figs/D3/d3-vcol-mycielski.py, function mycielski; fig:vcol-mycielski -->
+<metadata id="m3-figure">{"name": "d3-vcol-mycielski", "source": "figs/D3/d3-vcol-mycielski.py", "function": "mycielski", "labels": ["fig:vcol-mycielski"], "sha256": "e251097031fa97dadf332dc614ca271053bdf7c43a9f75e0fd22df98f1dd24d1", "alt": "Three rows. The bottom row is a path of five disks v1 to v5 colored 1, 2, 1, 2, 3, with an arc below from v5 back to v1. The middle row has five disks u1 to u5 with the same colors; each u_i has edges down to the two neighbours of v_i. The top disk w of color 4 is joined to all five disks of the middle row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
