@@ -18,6 +18,7 @@
 - id: element
   term:
     en: element
+    vi: phần tử
   forms:
     en: [elements]
   home: F1/04-sets/01-sets-and-elements
@@ -26,12 +27,14 @@
 - id: empty-set
   term:
     en: empty set
+    vi: tập rỗng
   home: F1/04-sets/01-sets-and-elements
   prerequisites: [set, element]
   mathlib: EmptyCollection
 - id: subset
   term:
     en: subset
+    vi: tập con
   forms:
     en: [subsets]
   home: F1/04-sets/02-subsets-and-equality
@@ -40,6 +43,7 @@
 - id: proper-subset
   term:
     en: proper subset
+    vi: tập con thực sự
   forms:
     en: [proper subsets]
   home: F1/04-sets/02-subsets-and-equality
@@ -48,6 +52,7 @@
 - id: union
   term:
     en: union
+    vi: hợp
   forms:
     en: [unions]
   home: F1/04-sets/03-set-operations
@@ -56,6 +61,7 @@
 - id: intersection
   term:
     en: intersection
+    vi: giao
   forms:
     en: [intersections]
   home: F1/04-sets/03-set-operations
@@ -64,12 +70,14 @@
 - id: disjoint
   term:
     en: disjoint
+    vi: rời nhau
   home: F1/04-sets/03-set-operations
   prerequisites: [intersection, empty-set]
   mathlib: Disjoint
 - id: set-difference
   term:
     en: difference
+    vi: hiệu
   forms:
     en: [differences]
   home: F1/04-sets/03-set-operations
@@ -78,12 +86,14 @@
 - id: universal-set
   term:
     en: universal set
+    vi: tập vũ trụ
   home: F1/04-sets/03-set-operations
   prerequisites: [set, subset]
   mathlib: Set.univ
 - id: complement
   term:
     en: complement
+    vi: phần bù
   forms:
     en: [complements]
   home: F1/04-sets/03-set-operations
@@ -92,6 +102,7 @@
 - id: indexed-family
   term:
     en: indexed family
+    vi: họ được đánh chỉ số
   forms:
     en: [indexed families]
   home: F1/04-sets/05-indexed-families
@@ -100,6 +111,7 @@
 - id: power-set
   term:
     en: power set
+    vi: tập lũy thừa
   forms:
     en: [power sets]
   home: F1/04-sets/06-power-sets-and-products
@@ -108,6 +120,7 @@
 - id: ordered-pair
   term:
     en: ordered pair
+    vi: cặp có thứ tự
   forms:
     en: [ordered pairs]
   home: F1/04-sets/06-power-sets-and-products
@@ -116,6 +129,7 @@
 - id: cartesian-product
   term:
     en: Cartesian product
+    vi: tích Descartes
   forms:
     en: [Cartesian products]
   home: F1/04-sets/06-power-sets-and-products
@@ -135,6 +149,7 @@
 - id: domain
   term:
     en: domain
+    vi: tập xác định
   forms:
     en: [domains]
   home: F1/05-functions/01-rules-and-graphs
@@ -142,6 +157,7 @@
 - id: codomain
   term:
     en: codomain
+    vi: tập đích
   forms:
     en: [codomains]
   home: F1/05-functions/01-rules-and-graphs
@@ -149,6 +165,7 @@
 - id: range
   term:
     en: range
+    vi: tập giá trị
   forms:
     en: [ranges]
   home: F1/05-functions/01-rules-and-graphs
@@ -157,6 +174,7 @@
 - id: graph-of-function
   term:
     en: graph
+    vi: đồ thị
   forms:
     en: [graphs, graph of a function]
   home: F1/05-functions/01-rules-and-graphs
@@ -164,6 +182,7 @@
 - id: set-image
   term:
     en: image
+    vi: ảnh
   forms:
     en: [images, image of a set]
   home: F1/05-functions/02-image-preimage
@@ -172,6 +191,7 @@
 - id: preimage
   term:
     en: preimage
+    vi: nghịch ảnh
   forms:
     en: [preimages, inverse image]
   home: F1/05-functions/02-image-preimage
@@ -180,6 +200,7 @@
 - id: composition
   term:
     en: composition
+    vi: hàm hợp
   forms:
     en: [composite, composites, compositions]
   home: F1/05-functions/03-composition
@@ -188,6 +209,7 @@
 - id: identity-function
   term:
     en: identity function
+    vi: hàm đồng nhất
   forms:
     en: [identity functions]
   home: F1/05-functions/03-composition
@@ -196,6 +218,7 @@
 - id: injective
   term:
     en: injective
+    vi: đơn ánh
   forms:
     en: [injection, injections, one-to-one]
   home: F1/05-functions/04-injective-surjective
@@ -204,6 +227,7 @@
 - id: surjective
   term:
     en: surjective
+    vi: toàn ánh
   forms:
     en: [surjection, surjections, onto]
   home: F1/05-functions/04-injective-surjective
@@ -212,6 +236,7 @@
 - id: bijective
   term:
     en: bijective
+    vi: song ánh
   forms:
     en: [bijection, bijections, one-to-one correspondence]
   home: F1/05-functions/04-injective-surjective
@@ -220,6 +245,7 @@
 - id: inverse-function
   term:
     en: inverse function
+    vi: hàm ngược
   forms:
     en: [inverse functions]
   home: F1/05-functions/05-inverse-functions
@@ -228,6 +254,7 @@
 - id: left-inverse
   term:
     en: left inverse
+    vi: nghịch đảo trái
   forms:
     en: [left inverses]
   home: F1/05-functions/05-inverse-functions
@@ -236,6 +263,7 @@
 - id: right-inverse
   term:
     en: right inverse
+    vi: nghịch đảo phải
   forms:
     en: [right inverses]
   home: F1/05-functions/05-inverse-functions
@@ -244,6 +272,7 @@
 - id: sequence
   term:
     en: sequence
+    vi: dãy
   forms:
     en: [sequences]
   home: F1/05-functions/06-sequences-families
@@ -397,6 +426,7 @@
 - id: statement
   term:
     en: statement
+    vi: mệnh đề
   forms:
     en: [statements]
   home: F1/01-statements/01-truth-values
@@ -404,6 +434,7 @@
 - id: truth-value
   term:
     en: truth value
+    vi: giá trị chân lý
   forms:
     en: [truth values]
   home: F1/01-statements/01-truth-values
@@ -411,6 +442,7 @@
 - id: connective
   term:
     en: connective
+    vi: phép nối
   forms:
     en: [connectives]
   home: F1/01-statements/02-not-and-or
@@ -418,6 +450,7 @@
 - id: negation
   term:
     en: negation
+    vi: phủ định
   forms:
     en: [negations]
   home: F1/01-statements/02-not-and-or
@@ -425,6 +458,7 @@
 - id: conjunction
   term:
     en: conjunction
+    vi: hội
   forms:
     en: [conjunctions]
   home: F1/01-statements/02-not-and-or
@@ -432,6 +466,7 @@
 - id: disjunction
   term:
     en: disjunction
+    vi: tuyển
   forms:
     en: [disjunctions]
   home: F1/01-statements/02-not-and-or
@@ -439,6 +474,7 @@
 - id: truth-table
   term:
     en: truth table
+    vi: bảng chân trị
   forms:
     en: [truth tables]
   home: F1/01-statements/02-not-and-or
@@ -446,6 +482,7 @@
 - id: implication
   term:
     en: implication
+    vi: phép kéo theo
   forms:
     en: [implications]
   home: F1/01-statements/03-if-then
@@ -453,6 +490,7 @@
 - id: converse
   term:
     en: converse
+    vi: mệnh đề đảo
   forms:
     en: [converses]
   home: F1/01-statements/03-if-then
@@ -460,6 +498,7 @@
 - id: biconditional
   term:
     en: biconditional
+    vi: phép tương đương
   forms:
     en: [biconditionals]
   home: F1/01-statements/03-if-then
@@ -467,6 +506,7 @@
 - id: logical-equivalence
   term:
     en: logically equivalent
+    vi: tương đương logic
   forms:
     en: [logical equivalence, logical equivalences]
   home: F1/01-statements/04-equivalence
@@ -474,6 +514,7 @@
 - id: contrapositive
   term:
     en: contrapositive
+    vi: mệnh đề phản đảo
   forms:
     en: [contrapositives]
   home: F1/01-statements/04-equivalence
@@ -481,6 +522,7 @@
 - id: tautology
   term:
     en: tautology
+    vi: hằng đúng
   forms:
     en: [tautologies]
   home: F1/01-statements/05-tautologies
@@ -488,6 +530,7 @@
 - id: contradiction
   term:
     en: contradiction
+    vi: hằng sai
   forms:
     en: [contradictions]
   home: F1/01-statements/05-tautologies
@@ -495,6 +538,7 @@
 - id: valid-argument
   term:
     en: valid argument
+    vi: suy luận hợp lệ
   forms:
     en: [valid arguments, valid]
   home: F1/01-statements/05-tautologies
@@ -502,6 +546,7 @@
 - id: modus-ponens
   term:
     en: modus ponens
+    vi: modus ponens
   forms:
     en: [Modus ponens]
   home: F1/01-statements/05-tautologies
@@ -509,6 +554,7 @@
 - id: modus-tollens
   term:
     en: modus tollens
+    vi: modus tollens
   forms:
     en: [Modus tollens]
   home: F1/01-statements/05-tautologies
