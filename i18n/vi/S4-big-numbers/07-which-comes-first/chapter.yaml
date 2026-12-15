@@ -1,0 +1,9 @@
+title: "Phép tính nào làm trước? Thứ tự thực hiện phép tính"
+budget: 16
+concepts: [brackets, order-of-operations]
+figures: [s4-ord-opening, s4-ord-two-paths, s4-ord-bracket-arrays, s4-ord-steps, s4-ord-levels, s4-ord-hops, s4-ord-change-bar, s4-ord-share-bar, s4-ord-game, s4-ord-practice]
+sources: [wu2020, vandewalle2019, cajori1928]
+source: content/S4-big-numbers/07-which-comes-first/chapter.yaml
+source_hash: "76dd4bbc"
+translator: agent
+reviewed_by: ""
