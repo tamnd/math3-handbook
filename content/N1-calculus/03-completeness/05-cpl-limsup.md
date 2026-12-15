@@ -59,6 +59,9 @@ Suppose that $L = \limsup a_n$, and let $\varepsilon > 0$. Since $S_n$ decreases
 Suppose next that conditions 1 and 2 hold, and let $\varepsilon > 0$. By condition 1, $S_n \le L + \varepsilon$ for $n \ge N$, and so $\limsup a_n \le L + \varepsilon$. By condition 2, every tail contains a term above $L - \varepsilon$, so $S_n > L - \varepsilon$ for every $n$, and $\limsup a_n \ge L - \varepsilon$. This holds for every $\varepsilon > 0$, so $\limsup a_n = L$.
 :::
 
+::: lean prop:limsup-characterization
+:::
+
 In words: only finitely many terms lie above $L + \varepsilon$, but infinitely many lie above $L - \varepsilon$. The same holds for the limit inferior with the inequalities turned round.
 
 ## The largest limit of a subsequence

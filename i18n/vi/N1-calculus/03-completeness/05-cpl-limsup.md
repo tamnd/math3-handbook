@@ -1,7 +1,7 @@
 ---
 title: Giới hạn trên và giới hạn dưới
 source: content/N1-calculus/03-completeness/05-cpl-limsup.md
-source_hash: "28a0a6d1"
+source_hash: "234fcb4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ Cho $(a_n)$ bị chặn và $L \in \mathbb{R}$. Khi đó $L = \limsup a_n$ khi v
 Giả sử $L = \limsup a_n$, và cho $\varepsilon > 0$. Vì $S_n$ giảm về $L$ nên có $N$ với $S_N < L + \varepsilon$, và khi đó $a_n \le S_N < L + \varepsilon$ với $n \ge N$. Đó là điều kiện 1. Ngoài ra $S_n \ge L$ với mọi $n$, vì $L$ là cận dưới đúng của các $S_n$. Vậy $L - \varepsilon$ nhỏ hơn cận trên đúng $S_n$ của phần đuôi từ $n$, và theo @prop:reals-sup-approx có một $k \ge n$ với $a_k > L - \varepsilon$. Điều này đúng với mọi $n$, nên đúng với vô số $k$. Đó là điều kiện 2.
 
 Tiếp theo, giả sử điều kiện 1 và 2 được thỏa, và cho $\varepsilon > 0$. Theo điều kiện 1, $S_n \le L + \varepsilon$ với $n \ge N$, do đó $\limsup a_n \le L + \varepsilon$. Theo điều kiện 2, mọi phần đuôi đều chứa một số hạng lớn hơn $L - \varepsilon$, nên $S_n > L - \varepsilon$ với mọi $n$, và $\limsup a_n \ge L - \varepsilon$. Điều này đúng với mọi $\varepsilon > 0$, nên $\limsup a_n = L$.
+:::
+
+::: lean prop:limsup-characterization
 :::
 
 Nói bằng lời: chỉ có hữu hạn số hạng nằm trên $L + \varepsilon$, nhưng có vô số số hạng nằm trên $L - \varepsilon$. Điều tương tự đúng cho giới hạn dưới, với các bất đẳng thức đổi chiều.

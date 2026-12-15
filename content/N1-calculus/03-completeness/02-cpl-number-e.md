@@ -28,6 +28,9 @@ $$ \frac{f_{n-1}}{f_n} > \Bigl( 1 + \frac{n}{n^2 - 1} \Bigr) \frac{n}{n+1} > \Bi
 So $e_1 < e_2 < \dots$ and $f_1 > f_2 > \dots$. Also $e_n < e_n (1 + 1/n) = f_n$. Together, $2 = e_1 \le e_n < f_n \le f_1 = 4$ for all $n$. By @thm:monotone-convergence the sequence $(e_n)$ converges, as it increases and is bounded above by 4. Then $f_n = e_n (1 + 1/n)$ converges to the same limit by @thm:limit-algebra.
 :::
 
+::: lean prop:e-limit-exists
+:::
+
 ::: definition def:euler-number (Euler's number)
 **Euler's number** is the limit
 $$ e = \lim_{n \to \infty} \Bigl( 1 + \frac{1}{n} \Bigr)^n . $$

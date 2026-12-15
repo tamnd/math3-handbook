@@ -24,6 +24,9 @@ Thus $\lvert a_n - s \rvert < \varepsilon$ for all $n \ge N$, and $a_n \to s$.
 2. The sequence $(-a_n)$ is increasing and bounded above by $-\inf A$. By part 1 it tends to $\sup(-A) = -\inf A$, so $a_n \to \inf A$ by @thm:limit-algebra.
 :::
 
+::: lean thm:monotone-convergence
+:::
+
 The proof is @fig:cpl-monotone-bounded in words. The index $N$ comes from the approximation property of the supremum (@prop:reals-sup-approx), and monotonicity carries the bound from $a_N$ to all later terms.
 
 The theorem fails in $\mathbb{Q}$. The decimal truncations $1, 1.4, 1.41, 1.414, \dots$ of $\sqrt{2}$ are rational, increase and stay below 2, but no rational number is their limit. So the theorem is a form of completeness. @exr:cpl-mct-implies-complete shows that it is equivalent to the completeness axiom, given the Archimedean property.

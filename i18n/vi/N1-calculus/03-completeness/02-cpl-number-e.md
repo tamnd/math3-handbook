@@ -1,7 +1,7 @@
 ---
 title: Số e
 source: content/N1-calculus/03-completeness/02-cpl-number-e.md
-source_hash: "cd8b3654"
+source_hash: "53e36f4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$ \frac{f_{n-1}}{f_n} = \Bigl( \frac{n}{n-1} \Bigr)^{n} \Bigl( \frac{n}{n+1} \B
 Bất đẳng thức Bernoulli, rồi $n/(n^2 - 1) > n/n^2 = 1/n$, cho
 $$ \frac{f_{n-1}}{f_n} > \Bigl( 1 + \frac{n}{n^2 - 1} \Bigr) \frac{n}{n+1} > \Bigl( 1 + \frac{1}{n} \Bigr) \frac{n}{n+1} = 1 . $$
 Vậy $e_1 < e_2 < \dots$ và $f_1 > f_2 > \dots$. Ngoài ra $e_n < e_n (1 + 1/n) = f_n$. Gộp lại, $2 = e_1 \le e_n < f_n \le f_1 = 4$ với mọi $n$. Dãy $(e_n)$ tăng và bị chặn trên bởi 4, nên hội tụ theo @thm:monotone-convergence. Khi đó $f_n = e_n (1 + 1/n)$ hội tụ về cùng giới hạn đó theo @thm:limit-algebra.
+:::
+
+::: lean prop:e-limit-exists
 :::
 
 ::: definition def:euler-number (Số Euler)

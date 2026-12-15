@@ -1,7 +1,7 @@
 ---
 title: Dãy Cauchy
 source: content/N1-calculus/03-completeness/04-cpl-cauchy.md
-source_hash: "071cf7ee"
+source_hash: "3c458956"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Mọi dãy hội tụ đều là dãy Cauchy.
 ::: proof
 Giả sử $a_n \to L$ và cho $\varepsilon > 0$. Lấy $N$ sao cho $\lvert a_n - L \rvert < \varepsilon/2$ với mọi $n \ge N$. Với $m, n \ge N$, bất đẳng thức tam giác (@thm:reals-triangle) cho
 $$ \lvert a_m - a_n \rvert \le \lvert a_m - L \rvert + \lvert L - a_n \rvert < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon . $$
+:::
+
+::: lean prop:cpl-convergent-cauchy
 :::
 
 ::: proposition prop:cpl-cauchy-bounded (Dãy Cauchy thì bị chặn)

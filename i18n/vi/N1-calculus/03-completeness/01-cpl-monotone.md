@@ -1,7 +1,7 @@
 ---
 title: Dãy đơn điệu
 source: content/N1-calculus/03-completeness/01-cpl-monotone.md
-source_hash: "ed670717"
+source_hash: "2bfd2f05"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Có sách gọi là “không giảm” khi ta nói tăng. Một dãy hằng v�
 $$ s - \varepsilon < a_N \le a_n \le s . $$
 Do đó $\lvert a_n - s \rvert < \varepsilon$ với mọi $n \ge N$, và $a_n \to s$.
 2. Dãy $(-a_n)$ tăng và bị chặn trên bởi $-\inf A$. Theo phần 1, nó dần tới $\sup(-A) = -\inf A$, nên $a_n \to \inf A$ theo @thm:limit-algebra.
+:::
+
+::: lean thm:monotone-convergence
 :::
 
 Chứng minh này chính là @fig:cpl-monotone-bounded nói bằng lời. Chỉ số $N$ đến từ tính chất xấp xỉ của cận trên đúng (@prop:reals-sup-approx), và tính đơn điệu chuyển đánh giá từ $a_N$ sang mọi số hạng sau nó.

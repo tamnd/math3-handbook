@@ -1,7 +1,7 @@
 ---
 title: Dãy con và định lý Bolzano-Weierstrass
 source: content/N1-calculus/03-completeness/03-cpl-subsequences.md
-source_hash: "d7a021c9"
+source_hash: "8f904b26"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Nếu $a_n \to L$ thì mọi dãy con của $(a_n)$ cũng dần tới $L$.
 
 ::: proof
 Cho $\varepsilon > 0$, và lấy $N$ sao cho $\lvert a_n - L \rvert < \varepsilon$ với mọi $n \ge N$. Với $k \ge N$, @eq:cpl-nk-ge-k cho $n_k \ge k \ge N$, nên $\lvert a_{n_k} - L \rvert < \varepsilon$.
+:::
+
+::: lean prop:cpl-subsequence-limit
 :::
 
 Mệnh đề này là một phép thử nhanh cho sự phân kỳ. Nếu hai dãy con có giới hạn khác nhau thì dãy không có giới hạn, vì nếu có thì cả hai dãy con đều phải dần tới giới hạn đó. @fig:cpl-subsequence minh họa điều này cho ví dụ ở đầu mục.

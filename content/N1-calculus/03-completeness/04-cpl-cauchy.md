@@ -28,6 +28,9 @@ Let $a_n \to L$ and $\varepsilon > 0$. Take $N$ with $\lvert a_n - L \rvert < \v
 $$ \lvert a_m - a_n \rvert \le \lvert a_m - L \rvert + \lvert L - a_n \rvert < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon . $$
 :::
 
+::: lean prop:cpl-convergent-cauchy
+:::
+
 ::: proposition prop:cpl-cauchy-bounded (Cauchy sequences are bounded)
 Every Cauchy sequence is bounded.
 :::

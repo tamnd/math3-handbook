@@ -22,6 +22,9 @@ If $a_n \to L$, then every subsequence of $(a_n)$ also tends to $L$.
 Let $\varepsilon > 0$, and take $N$ with $\lvert a_n - L \rvert < \varepsilon$ for all $n \ge N$. For $k \ge N$, @eq:cpl-nk-ge-k gives $n_k \ge k \ge N$, so $\lvert a_{n_k} - L \rvert < \varepsilon$.
 :::
 
+::: lean prop:cpl-subsequence-limit
+:::
+
 The proposition is a quick test for divergence. If two subsequences have different limits, then the sequence has no limit, since otherwise both would tend to it. @fig:cpl-subsequence shows this for the example of the opening.
 
 ::: figure fig:cpl-subsequence {fig=n1-subsequence width=1}
