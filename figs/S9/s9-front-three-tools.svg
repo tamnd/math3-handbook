@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.13pt" height="126.58pt" viewBox="0 0 377.13 126.58">
 <!-- figure s9-front-three-tools from figs/S9/s9-front-three-tools.py, function three_tools; fig:front-three-tools -->
-<metadata id="m3-figure">{"name": "s9-front-three-tools", "source": "figs/S9/s9-front-three-tools.py", "function": "three_tools", "labels": ["fig:front-three-tools"], "sha256": "3f3e3d87fd056d51e644744c6cfb9170743d6cc4d44b41612b5c72a11b30fa72", "alt": "The ratio of 3 cups of flour to 2 eggs as a table, as a double number line and as points on a line through 0."}</metadata>
+<metadata id="m3-figure">{"name": "s9-front-three-tools", "source": "figs/S9/s9-front-three-tools.py", "function": "three_tools", "labels": ["fig:front-three-tools"], "sha256": "9e259bf5b7a1bc9044146fb312b1ffdced8d9d1bbcfec454cc0795e2dc289da4", "alt": "The ratio of 3 cups of flour to 2 eggs as a table, as a double number line and as points on a line through 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

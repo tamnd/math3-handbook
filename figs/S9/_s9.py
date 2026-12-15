@@ -181,7 +181,7 @@ def ratio_bars(c, rows, unit: float = 0.9, h: float = 0.62, at=(0, 0), gap: floa
         if r < len(totals) and totals[r]:
             c.brace((x0 + n * unit + 0.12, yy + h), (x0 + n * unit + 0.12, yy), totals[r], size="normalsize")
     if whole:
-        right = x0 + max(n for _, n in rows) * unit + 0.15
+        right = x0 + max(n for _, n in rows) * unit + (1.0 if any(totals) else 0.15)
         bottom = y0 - (len(rows) - 1) * (h + gap)
         c.brace((right, y0 + h), (right, bottom), whole, size="normalsize")
     return ys
