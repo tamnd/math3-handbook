@@ -1,0 +1,5 @@
+title: "Parallel lines and the angle sum, now with proof"
+budget: 30
+concepts: [remote-interior-angle, parallel-postulate, convex-polygon]
+figures: [s16-pll-opening, s16-pll-exterior-proof, s16-pll-angle-names, s16-pll-alternate-proof, s16-pll-perpendicular, s16-pll-playfair, s16-pll-angle-sum, s16-pll-exterior-angle, s16-pll-polygon, s16-pll-ssa, s16-pll-zigzag, s16-pll-star]
+sources: [heath1908, kiselev2006, jacobs2003, hadamard2008, heath1921v1, hilbert1902, rusczyk2006]

@@ -4703,6 +4703,28 @@
   prerequisites: [triangle, angle-turn]
 
 # S16 Chapter 3
+- id: remote-interior-angle
+  term:
+    en: remote interior angle
+    vi: góc trong không kề
+  forms:
+    en: [remote interior angles]
+  home: S16/03-parallels-and-angle-sum/01-pll-exterior
+  prerequisites: [triangle]
+- id: parallel-postulate
+  term:
+    en: parallel postulate
+    vi: tiên đề song song
+  home: S16/03-parallels-and-angle-sum/03-pll-postulate
+  prerequisites: [parallel, axiom]
+- id: convex-polygon
+  term:
+    en: convex polygon
+    vi: đa giác lồi
+  forms:
+    en: [convex polygons]
+  home: S16/03-parallels-and-angle-sum/05-pll-polygons
+  prerequisites: [polygon]
 
 # S16 Chapter 4
 
