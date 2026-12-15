@@ -96,6 +96,10 @@ func Wedge(p, q KVector) (KVector, error) {
 	return r, nil
 }
 
+// endregion
+
+// region merge
+
 // merge sorts the concatenation of s and t. It returns the union, the
 // sign of the sorting permutation, and false if s and t meet.
 func merge(s, t []int) ([]int, float64, bool) {

@@ -2,7 +2,7 @@
 title: Volume and the Hodge star
 ---
 
-In this section $V$ is a real inner product space of finite dimension $n$, as in A1. The inner product of vectors gives an inner product of $k$-vectors, and then the length of $v_1 \wedge \dots \wedge v_k$ is the $k$-dimensional volume of the box on the $v_i$. You saw this in @ex:wedge-r3: the area of the parallelogram on $u = (1, 2, 0)$ and $v = (0, 1, 3)$ is $\sqrt{46}$, and $1^2 + 3^2 + 6^2 = 46$ is the sum of the squares of the coefficients of $u \wedge v$.
+In this section $V$ is a real inner product space of finite dimension $n$, as in A1. The inner product of vectors gives an inner product of $k$-vectors, and then the length of $v_1 \wedge \dots \wedge v_k$ is the $k$-dimensional volume of the box on the $v_i$.
 
 ::: proposition prop:wedge-inner (The inner product of $k$-vectors)
 There is exactly one inner product on $\Lambda^k V$ with
@@ -11,10 +11,10 @@ for all $u_1, \dots, u_k, v_1, \dots, v_k \in V$. If $e_1, \dots, e_n$ is an ort
 :::
 
 ::: proof
-Fix $v_1, \dots, v_k$. The right side of @eq:wedge-inner is linear in each $u_i$, since $u_i$ appears only in the row $i$ and the determinant is linear in each row. It is alternating in the $u_i$, since two equal $u_i$ give two equal rows. The same holds in the $v_j$ and the columns. As in the proof of @prop:wedge-product-exists, the universal property of $\Lambda^k V$, used twice, gives exactly one bilinear form $B$ on $\Lambda^k V$ with these values on wedges. It is symmetric, because the matrix for the swapped pair is the transpose and @prop:det-transpose applies. For two sets $S$ and $T$ with $k$ elements, the matrix $[\langle e_{s_i}, e_{t_j} \rangle]$ is the identity if $S = T$. If $S \ne T$, some $s_i$ is not in $T$, and the row $i$ is zero. So $B(e_S, e_T)$ is 1 for $S = T$ and 0 otherwise. In the coordinates of the basis $e_S$, $B$ is the dot product of A1, and so it is positive definite.
+The right side of @eq:wedge-inner is multilinear and alternating in the $u_i$, which fill the rows, and in the $v_j$, which fill the columns. The universal property, used twice as in @prop:wedge-product-exists, gives exactly one bilinear form $B$ with these values. For sets $S \ne T$, the matrix $[\langle e_{s_i}, e_{t_j} \rangle]$ has a zero row, and for $S = T$ it is the identity. So the $e_S$ are orthonormal for $B$, and $B$ is an inner product. @exr:wedge-inner-proof asks for the details.
 :::
 
-So in an orthonormal basis, the inner product of two $k$-vectors is the sum of the products of their coefficients. The norm $|\alpha| = \sqrt{\langle \alpha, \alpha \rangle}$ is the length of the list of the $\binom{n}{k}$ coefficients.
+So the norm $|\alpha|$ of a $k$-vector is the length of the list of its coefficients in an orthonormal basis $e_S$.
 
 ::: theorem thm:wedge-gram-volume (Volume from a wedge)
 Let $v_1, \dots, v_k \in V$, let $G = [\langle v_i, v_j \rangle]$ be their Gram matrix, and let $A$ be the $n \times k$ matrix of their coordinates in an orthonormal basis. Then
@@ -26,7 +26,7 @@ where $S$ runs over the $k$-element subsets of $\{1, \dots, n\}$. If the $v_i$ a
 The first equality is @eq:wedge-inner with $u_i = v_i$. For the second, @eq:wedge-coords gives the coefficients $\det(A_S)$ of the wedge in the orthonormal basis $e_S$ of @prop:wedge-inner, and the squared norm is the sum of their squares. In coordinates $G = A^{\mathsf T} A$, so for independent $v_i$ the volume statement is @prop:lsq-gram-determinant. For dependent $v_i$ the wedge is 0 by @thm:wedge-independence.
 :::
 
-The second equality is also the Cauchy-Binet formula @eq:wedge-cauchy-binet for $A^{\mathsf T} A$, as in @ex:wedge-cauchy-binet. In words: the square of a $k$-dimensional volume is the sum of the squares of the volumes of its shadows on the $k$-dimensional coordinate planes. For $k = 1$ this is the theorem of Pythagoras, $|v|^2 = \sum_i v_i^2$, and for $k = 2$ it is the Lagrange identity
+The second equality is also the Cauchy-Binet formula @eq:wedge-cauchy-binet for $A^{\mathsf T} A$. In words: the square of a $k$-dimensional volume is the sum of the squares of the volumes of its shadows on the $k$-dimensional coordinate planes. For $k = 1$ this is the theorem of Pythagoras, $|v|^2 = \sum_i v_i^2$, and for $k = 2$ it is the Lagrange identity
 $$ |u|^2 |v|^2 - \langle u, v \rangle^2 = \sum_{i < j} (u_i v_j - u_j v_i)^2 . $$ {#eq:wedge-lagrange}
 The left side is $|u|^2 |v|^2 (1 - \cos^2 \theta) = (|u|\, |v| \sin \theta)^2$, where $\theta$ is the angle between $u$ and $v$, and this is the square of the base times the height, as in @fig:wedge-gram.
 
@@ -36,11 +36,11 @@ The parallelogram on $u = (2.2, 0)$ and $v = (0.9, 1.3)$, drawn in the plane of 
 
 ## Orientation and the volume element
 
-The space $\Lambda^n V$ is a line, and $\Lambda^n V$ without 0 has two halves. An orientation of $V$ is the choice of one half. An ordered basis $e_1, \dots, e_n$ is positive if $e_1 \wedge \dots \wedge e_n$ lies in the chosen half, and negative otherwise. For $\mathbb{R}^n$ we choose the half of $e_1 \wedge \dots \wedge e_n$ for the standard basis. By @prop:wedge-subspace another basis is positive if and only if the matrix of the change of basis has a positive determinant, which is the right-hand rule of A1 for $n = 3$.
+The line $\Lambda^n V$ without 0 has two halves, and an orientation of $V$ is the choice of one half. An ordered basis is positive if its wedge lies in the chosen half. For $\mathbb{R}^n$ we choose the half of the standard basis. By @prop:wedge-subspace another basis is positive if and only if the change of basis has a positive determinant.
 
-Two positive orthonormal bases differ by an orthogonal matrix $Q$. Its determinant is $\pm 1$, since $Q^{\mathsf T} Q = I$, and it is positive, so it is 1. By part 1 of @prop:wedge-subspace the two bases have the same wedge. So an oriented inner product space has one element
+Two positive orthonormal bases differ by an orthogonal matrix of determinant 1, so by part 1 of @prop:wedge-subspace they have the same wedge. So an oriented inner product space has one element
 $$ \mathrm{vol} = e_1 \wedge \dots \wedge e_n , \quad e_1, \dots, e_n \text{ any positive orthonormal basis} , $$
-the volume element. It has the norm 1 by @prop:wedge-inner, and for every $v_1, \dots, v_n$ we have $v_1 \wedge \dots \wedge v_n = \pm |v_1 \wedge \dots \wedge v_n| \, \mathrm{vol}$, the signed volume of the box times $\mathrm{vol}$.
+the volume element. It has the norm 1, and $v_1 \wedge \dots \wedge v_n$ is the signed volume of the box times $\mathrm{vol}$.
 
 ## The Hodge star
 
@@ -55,7 +55,7 @@ In a positive orthonormal basis it is $\star e_S = \varepsilon(S)\, e_{S'}$.
 :::
 
 ::: proof
-First, a $\gamma \in \Lambda^{n - k} V$ with $\alpha \wedge \gamma = 0$ for all $\alpha \in \Lambda^k V$ is 0. Write $\gamma = \sum_T c_T e_T$ over the sets $T$ with $n - k$ elements. For a set $S$ with $k$ elements, $e_S \wedge e_T$ is 0 unless $T = S'$, so $e_S \wedge \gamma = \varepsilon(S)\, c_{S'} \, \mathrm{vol}$, and $c_{S'} = 0$. This gives uniqueness: if two maps satisfy @eq:wedge-hodge, then for each $\beta$ the difference $\gamma$ of the two values has $\alpha \wedge \gamma = 0$ for all $\alpha$. For existence, define $\star$ on the basis by $\star e_T = \varepsilon(T)\, e_{T'}$. Both sides of @eq:wedge-hodge are bilinear, so it is enough to check it on basis elements. If $S \ne T$, then $S$ has an element outside $T$, that is in $T'$, so $e_S \wedge e_{T'} = 0$, and $\langle e_S, e_T \rangle = 0$. If $S = T$, then $e_S \wedge \star e_S = \varepsilon(S)^2 \, \mathrm{vol} = \mathrm{vol}$ and $\langle e_S, e_S \rangle = 1$.
+Define $\star$ on the basis by $\star e_T = \varepsilon(T)\, e_{T'}$. Both sides of @eq:wedge-hodge are bilinear, so it is enough to take $\alpha = e_S$ and $\beta = e_T$. If $S \ne T$, then $S$ meets $T'$, so $e_S \wedge e_{T'} = 0 = \langle e_S, e_T \rangle$. If $S = T$, both sides are $\mathrm{vol}$. For uniqueness, the difference $\gamma$ of two values has $e_S \wedge \gamma = 0$ for all $S$, and this forces each coefficient of $\gamma$ to be 0 (@exr:wedge-hodge-unique).
 :::
 
 ::: definition def:wedge-hodge-star (Hodge star)
@@ -70,7 +70,7 @@ Let $V = \mathbb{R}^3$. Then $\star e_1 = e_2 \wedge e_3$, $\star e_2 = -e_1 \we
 $$ \star (e_1 \wedge e_2) = e_3 , \qquad \star (e_1 \wedge e_3) = -e_2 , \qquad \star (e_2 \wedge e_3) = e_1 . $$
 For $u \wedge v = p_{12}\, e_1 \wedge e_2 + p_{13}\, e_1 \wedge e_3 + p_{23}\, e_2 \wedge e_3$ with $p_{ij} = u_i v_j - u_j v_i$, this gives
 $$ \star (u \wedge v) = (p_{23}, -p_{13}, p_{12}) = (u_2 v_3 - u_3 v_2, \; u_3 v_1 - u_1 v_3, \; u_1 v_2 - u_2 v_1) = u \times v , $$
-the cross product of @def:cross-product. Now the facts of A1 about $u \times v$ follow. Its length is $|u \wedge v|$, the area of the parallelogram, because $\star$ preserves the norm. Here $\star \star = 1$ on $\Lambda^2 \mathbb{R}^3$, so @eq:wedge-hodge with $\alpha = w$ and $\beta = u \times v$ gives $w \wedge u \wedge v = \langle w, u \times v \rangle \, \mathrm{vol}$. The left side is $\det[w \; u \; v] \, \mathrm{vol}$, which is the triple product of A1, and it is 0 for $w = u$ and $w = v$, so $u \times v$ is orthogonal to $u$ and $v$. In @ex:wedge-plane-equation, $6x - 3y + z$ was $\langle w, u \times v \rangle$.
+the cross product of @def:cross-product. Its length is $|u \wedge v|$, the area of the parallelogram, because $\star$ preserves the norm. Since $\star \star = 1$ here, @eq:wedge-hodge gives $w \wedge u \wedge v = \langle w, u \times v \rangle \, \mathrm{vol}$. The left side is 0 for $w = u$ and $w = v$, so $u \times v$ is orthogonal to $u$ and $v$.
 :::
 
 @fig:wedge-hodge shows the Hodge star of one parallelogram in space.
@@ -80,44 +80,10 @@ The Hodge star in $\mathbb{R}^3$. The parallelogram on $u = (1.2, 0.2, 0)$ and $
 :::
 
 ::: pitfall pit:wedge-cross-only-3 (The cross product lives in dimension 3)
-In $\mathbb{R}^n$ the star of $u \wedge v$ lies in $\Lambda^{n - 2} \mathbb{R}^n$, which is a space of vectors only for $n = 3$. In $\mathbb{R}^4$, $\star (e_1 \wedge e_2) = e_3 \wedge e_4$ is a plane, the plane orthogonal to the plane of $e_1$ and $e_2$, and not a vector. So there is no cross product of two vectors in $\mathbb{R}^4$ with the properties of A1. What does carry over to all $n$ is the wedge $u \wedge v$ itself, with its length and its plane.
+In $\mathbb{R}^n$ the star of $u \wedge v$ lies in $\Lambda^{n - 2} \mathbb{R}^n$, which is a space of vectors only for $n = 3$. In $\mathbb{R}^4$, $\star (e_1 \wedge e_2) = e_3 \wedge e_4$ is a plane, not a vector. What carries over to all $n$ is the wedge $u \wedge v$ itself, with its length and its plane.
 :::
 
-In Go, `Hodge` applies the formula $\star e_S = \varepsilon(S)\, e_{S'}$ term by term. It finds the sign with the function `merge` of @sec:wedge-algebra, since $\varepsilon(S)$ is the sign that sorts $S$ followed by $S'$.
-
-```go file=examples/A2/exterior/exterior.go region=hodge
-// Hodge returns the Hodge star of a k-vector of R^n with the standard
-// inner product and orientation: the basis element e_S goes to
-// sign(S, S') e_{S'}, where S' is the complement of S and the sign is
-// that of the permutation that sorts S then S'.
-func Hodge(p KVector) KVector {
-    r := Zero(p.N, p.N-p.K)
-    index := map[string]int{}
-    for i, u := range Subsets(r.N, r.K) {
-        index[key(u)] = i
-    }
-    for i, s := range Subsets(p.N, p.K) {
-        c := complement(p.N, s)
-        _, sign, _ := merge(s, c)
-        r.C[index[key(c)]] += sign * p.C[i]
-    }
-    return r
-}
-
-func complement(n int, s []int) []int {
-    in := make([]bool, n)
-    for _, x := range s {
-        in[x] = true
-    }
-    var c []int
-    for x := 0; x < n; x++ {
-        if !in[x] {
-            c = append(c, x)
-        }
-    }
-    return c
-}
-```
+In `examples/A2/exterior`, the function `Hodge` applies $\star e_S = \varepsilon(S)\, e_{S'}$ term by term, with the sign from the function `merge` of @sec:wedge-algebra.
 
 ::: check chk:wedge-volume
 1. Find the area of the parallelogram on $(1, 1, 1)$ and $(1, 0, -1)$ in two ways: by the Gram determinant and by the coefficients of the wedge.

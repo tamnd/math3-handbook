@@ -16,7 +16,7 @@ The map $(v_1, \dots, v_k) \mapsto T v_1 \wedge \dots \wedge T v_k$ is $k$-linea
 
 ## The top power
 
-Let $\dim V = n$. By @thm:wedge-basis the space $\Lambda^n V$ has dimension $\binom{n}{n} = 1$. A linear map from a line to itself is the multiplication by one number. So for an operator $T$ on $V$ there is exactly one number $d$ with $\Lambda^n T(\omega) = d\, \omega$ for all $\omega \in \Lambda^n V$. No basis was needed to define $d$.
+Let $\dim V = n$. By @thm:wedge-basis the space $\Lambda^n V$ has dimension $\binom{n}{n} = 1$. A linear map from a line to itself is the multiplication by one number. So for an operator $T$ on $V$ there is exactly one number $d$ with $\Lambda^n T(\omega) = d\, \omega$ for all $\omega \in \Lambda^n V$, and its definition uses no basis.
 
 ::: theorem thm:wedge-det-top (The determinant is the action on the top power)
 Let $T$ be an operator on a space $V$ of dimension $n \ge 1$, and let $A$ be the matrix of $T$ in a basis $e_1, \dots, e_n$. Then
@@ -28,7 +28,7 @@ So the number $d$ above is $\det A$, and $\det A$ is the same for the matrices o
 The column $j$ of $A$ holds the coordinates of $T e_j$. By @eq:wedge-coords with $k = n$ there is one set $S = \{1, \dots, n\}$, and $A_S = A$, so $T e_1 \wedge \dots \wedge T e_n = \det A \; e_1 \wedge \dots \wedge e_n$. Since $e_1 \wedge \dots \wedge e_n$ spans $\Lambda^n V$, the map $\Lambda^n T$ is the multiplication by $\det A$, and this is @eq:wedge-det-top. The number $d$ was defined without a basis, so every basis gives the same $\det A$.
 :::
 
-We define the determinant $\det T$ of an operator $T$ as this number. The last sentence of the theorem says that similar matrices have the same determinant, and it gives the reason: the determinant belongs to the operator, not to the matrix. @fig:wedge-det-volume shows the theorem in the plane. The unit square $e_1 \wedge e_2$ goes to the parallelogram $T e_1 \wedge T e_2$, whose signed area is $\det T$, and a negative sign means that the sense of turning is reversed.
+We define the determinant $\det T$ of an operator $T$ as this number. So similar matrices have the same determinant, because the determinant belongs to the operator. @fig:wedge-det-volume shows the theorem in the plane: the unit square goes to a parallelogram of signed area $\det T$.
 
 ::: figure fig:wedge-det-volume {fig=a2-wedge-det-volume width=0.95}
 (a) $T = \begin{bmatrix} 1.5 & 0.5 \\ 0.25 & 1.75 \end{bmatrix}$ maps the unit square, in grey, to the parallelogram on $T e_1$ and $T e_2$, so $T e_1 \wedge T e_2 = 2.5\, e_1 \wedge e_2$. (b) $S = \begin{bmatrix} 0.5 & 1.5 \\ 1.25 & 0.75 \end{bmatrix}$ gives $S e_1 \wedge S e_2 = -1.5\, e_1 \wedge e_2$: the area is $1.5$, and the turn from $S e_1$ to $S e_2$ is clockwise.
@@ -42,10 +42,10 @@ Let $S$ and $T$ be operators on $V$, with $\dim V = n$.
 :::
 
 ::: proof
-By @prop:wedge-induced, $\Lambda^n(ST) = \Lambda^n S \circ \Lambda^n T$. The right side multiplies by $\det T$ and then by $\det S$, so $\det(ST) = \det S \det T$, and $\Lambda^n \mathrm{id} = \mathrm{id}$ gives $\det \mathrm{id} = 1$. If $T$ is invertible, then $\det T \det T^{-1} = \det \mathrm{id} = 1$, so $\det T \ne 0$. If $T$ is not invertible, its kernel is not zero, so $T e_1, \dots, T e_n$ are dependent for a basis $e_1, \dots, e_n$. A wedge of dependent vectors is 0 by part 4 of @prop:wedge-alternating-rules, so $T e_1 \wedge \dots \wedge T e_n = 0 = \det T \; e_1 \wedge \dots \wedge e_n$, and $\det T = 0$.
+By @prop:wedge-induced, $\Lambda^n(ST) = \Lambda^n S \circ \Lambda^n T$. The right side multiplies by $\det T$ and then by $\det S$, so $\det(ST) = \det S \det T$, and $\Lambda^n \mathrm{id} = \mathrm{id}$ gives $\det \mathrm{id} = 1$. If $T$ is invertible, then $\det T \det T^{-1} = \det \mathrm{id} = 1$, so $\det T \ne 0$. If $T$ is not invertible, then $T e_1, \dots, T e_n$ are dependent for a basis $e_i$, so their wedge $\det T \; e_1 \wedge \dots \wedge e_n$ is 0 by part 4 of @prop:wedge-alternating-rules.
 :::
 
-Compare this with A1, where the product rule @thm:det-product needed elementary matrices and a separate argument for singular matrices. Here it is the rule $\Lambda^n(ST) = \Lambda^n S \circ \Lambda^n T$, which holds for every exterior power.
+In A1 the product rule @thm:det-product needed elementary matrices and a separate argument for singular matrices. Here it is a case of $\Lambda^k(ST) = \Lambda^k S \circ \Lambda^k T$.
 
 ## Compound matrices
 
@@ -75,10 +75,6 @@ where $S$ runs over the $k$-element subsets of $\{1, \dots, n\}$. If $k > n$ the
 
 ::: proof
 The space $\Lambda^k F^k$ has the one basis element $e_{\{1, \dots, k\}}$, so $C_k(AB)$ is the $1 \times 1$ matrix $\det(AB)$ by @thm:wedge-det-top. The matrix $C_k(A)$ is one row with the entries $\det A[\{1, \dots, k\}, S]$, and $C_k(B)$ is one column with the entries $\det B[S, \{1, \dots, k\}]$. So @eq:wedge-cauchy-binet is $C_k(AB) = C_k(A) C_k(B)$. For $k > n$, $\Lambda^k F^n = 0$, and $\Lambda^k(AB)$ factors through the zero space.
-:::
-
-::: example ex:wedge-cauchy-binet (Cauchy-Binet with $B = A^{\mathsf T}$)
-Let $A$ have the rows $u = (1, 2, 0)$ and $v = (0, 1, 3)$ of @ex:wedge-r3. Then $AA^{\mathsf T} = \begin{bmatrix} 5 & 2 \\ 2 & 10 \end{bmatrix}$ has the determinant $46$. On the right side of @eq:wedge-cauchy-binet, $\det A[\{1, 2\}, S] = \det A^{\mathsf T}[S, \{1, 2\}]$ are the coefficients $1, 3, 6$ of $u \wedge v$, and $1^2 + 3^2 + 6^2 = 46$. With $k = n$ the formula is the product rule; with $k = 1$ it is the formula $a \cdot b = \sum_i a_i b_i$ for the product of a row and a column.
 :::
 
 ::: check chk:wedge-determinant

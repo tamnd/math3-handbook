@@ -13,14 +13,12 @@ where the dots stand for the same vectors in all three places. When $W = F$, a m
 A bilinear map of @def:tp-bilinear is a 2-linear map. Here are more examples, each over a field $F$.
 
 ::: example ex:wedge-multilinear-maps (Multilinear maps)
-1. The product $(x_1, \dots, x_k) \mapsto x_1 x_2 \cdots x_k$ of $k$ numbers is a $k$-linear form on $F^k$.
-2. For linear forms $\varphi_1, \dots, \varphi_k$ on $V$, the map $(v_1, \dots, v_k) \mapsto \varphi_1(v_1) \varphi_2(v_2) \cdots \varphi_k(v_k)$ is a $k$-linear form on $V^k$.
-3. The determinant of the matrix with the columns $v_1, \dots, v_n$ is an $n$-linear form on $(F^n)^n$. This is the first rule of @def:determinant, applied to the transpose (@prop:det-transpose).
-4. The product of three matrices, $(A, B, C) \mapsto ABC$, is a 3-linear map on triples of $n \times n$ matrices.
-5. The map $(u, v) \mapsto u \otimes v$ of Chapter 11 is bilinear, and $(v_1, \dots, v_k) \mapsto v_1 \otimes \dots \otimes v_k$ is $k$-linear with values in the tensor product $V_1 \otimes \dots \otimes V_k$.
+1. For linear forms $\varphi_1, \dots, \varphi_k$ on $V$, the map $(v_1, \dots, v_k) \mapsto \varphi_1(v_1) \varphi_2(v_2) \cdots \varphi_k(v_k)$ is a $k$-linear form on $V^k$.
+2. The determinant of the matrix with the columns $v_1, \dots, v_n$ is an $n$-linear form on $(F^n)^n$. This is the first rule of @def:determinant, applied to the transpose (@prop:det-transpose).
+3. The map $(u, v) \mapsto u \otimes v$ of Chapter 11 is bilinear, and $(v_1, \dots, v_k) \mapsto v_1 \otimes \dots \otimes v_k$ is $k$-linear with values in the tensor product $V_1 \otimes \dots \otimes V_k$.
 :::
 
-The last example is the universal one. The construction of @sec:tp-construction works for $k$ factors without change, or you can form $(V_1 \otimes V_2) \otimes V_3$ and so on, and use the associativity of @thm:tp-isomorphisms. The result is a space $V_1 \otimes \dots \otimes V_k$ with a basis of the tensors $e^{(1)}_{i_1} \otimes \dots \otimes e^{(k)}_{i_k}$, one basis vector $e^{(j)}_{i_j}$ from each factor. It has this property: every $k$-linear map $f$ on $V_1 \times \dots \times V_k$ is $L(v_1 \otimes \dots \otimes v_k)$ for exactly one linear map $L$ on the tensor product. As in @prop:tp-bilinear-basis, a $k$-linear map is fixed by its values on the tuples of basis vectors, and these values can be any vectors of $W$. So the $k$-linear forms on $V^k$, for $\dim V = n$, form a space of dimension $n^k$.
+The last example is the universal one. The construction of @sec:tp-construction works for $k$ factors without change. Every $k$-linear map $f$ on $V_1 \times \dots \times V_k$ is $L(v_1 \otimes \dots \otimes v_k)$ for exactly one linear map $L$, and the tensors $e^{(1)}_{i_1} \otimes \dots \otimes e^{(k)}_{i_k}$ of basis vectors form a basis. So the $k$-linear forms on $V^k$, for $\dim V = n$, form a space of dimension $n^k$.
 
 ## Alternating maps
 
@@ -52,7 +50,7 @@ The boxes on $u = (1.4, 0, 0)$, $v = (0.4, 1.3, 0)$ and $w = (0.3, 0.4, h)$ for 
 :::
 
 ::: pitfall pit:wedge-antisymmetric (Sign changes do not give alternating maps in characteristic 2)
-A $k$-linear map with the property of part 1 is called antisymmetric. Every alternating map is antisymmetric. If $1 + 1 \ne 0$ in $F$, the converse holds: from $f(v, v) = -f(v, v)$ you get $2 f(v, v) = 0$, so $f(v, v) = 0$. Over the field $\mathbb{F}_2$ of Chapter 1 the converse fails. The bilinear form $f(x, y) = x_1 y_1$ on $\mathbb{F}_2^2$ is symmetric, and since $-1 = 1$ in $\mathbb{F}_2$, it is also antisymmetric. But $f(e_1, e_1) = 1$, so it is not alternating. This is why @def:wedge-alternating asks for zero on equal arguments and not for a change of sign.
+A $k$-linear map with the property of part 1 is called antisymmetric. If $1 + 1 \ne 0$ in $F$, it is alternating, since $f(v, v) = -f(v, v)$ gives $2 f(v, v) = 0$. Over $\mathbb{F}_2$ the form $f(x, y) = x_1 y_1$ is antisymmetric, because $-1 = 1$, but $f(e_1, e_1) = 1$. This is why @def:wedge-alternating asks for zero on equal arguments and not for a change of sign.
 :::
 
 ## The determinant as an alternating form
@@ -71,7 +69,7 @@ $$ D(v_1, \dots, v_n) = D(e_1, \dots, e_n) \sum_{\sigma} \operatorname{sgn} \sig
 and the sum is the determinant of the matrix $A = [a_{ij}]$ by @thm:det-formula and @prop:det-transpose.
 :::
 
-The proof does more than A1 did. It never used that $F$ is $\mathbb{R}$, and it shows where the formula with permutations comes from: the $n^n$ terms of the expansion of a multilinear form shrink to the $n!$ terms with distinct indices. The next section turns this computation into a space.
+The proof works over every field, and it shows where the formula with permutations comes from: the $n^n$ terms of the expansion shrink to the $n!$ terms with distinct indices. The next section turns this computation into a space.
 
 ::: check chk:wedge-multilinear
 1. Is $(u, v, w) \mapsto u \cdot (v \times w)$ on $(\mathbb{R}^3)^3$ alternating? Is $(u, v) \mapsto u \times v$ alternating?

@@ -39,10 +39,6 @@ In $\mathbb{R}^4$ let $v_1 = (1, 0, 1, 0)$ and $v_2 = (0, 1, 0, 1)$.
 Let $A = \begin{bmatrix} 1 & 2 & 0 \\ 0 & 1 & 1 \end{bmatrix}$ and $B = \begin{bmatrix} 2 & 1 \\ 0 & 1 \\ 1 & 3 \end{bmatrix}$. Compute $\det(AB)$ directly and by @eq:wedge-cauchy-binet. What does the formula give for $\det(BA)$?
 :::
 
-::: exercise exr:wedge-triangle-area {level=1}
-Find the area of the triangle in $\mathbb{R}^4$ with the vertices $(1, 0, 0, 0)$, $(0, 1, 0, 0)$ and $(0, 0, 1, 1)$ in two ways: by the Gram determinant and by the coefficients of a wedge.
-:::
-
 ::: exercise exr:wedge-planes-meet {level=2}
 Let $U$ and $W$ be subspaces of $V$ of dimensions $k$ and $l$, and let $\omega_U$ and $\omega_W$ be the wedges of bases of $U$ and of $W$.
 
@@ -72,6 +68,23 @@ Let $B_k$ be the subspace of $V^{\otimes k}$ spanned by the differences of two p
 2. For $V = F^2$ and $k = 2$, find a basis of $B_2$ and check that $\dim V^{\otimes 2} / B_2 = 3$.
 :::
 
+::: exercise exr:wedge-plucker-proof {level=2}
+Complete the proof of @thm:wedge-decomposable. Extend the coefficients by $p_{ji} = -p_{ij}$ and $p_{ii} = 0$, and put $R(a, b, c, d) = p_{ab}\, p_{cd} - p_{ac}\, p_{bd} + p_{ad}\, p_{bc}$.
+
+1. For $\omega = u \wedge v$, show that the twelve terms of $R(a, b, c, d)$ cancel in pairs.
+2. Show that $R$ changes by the sign of the permutation when its four indices are permuted.
+3. Let all relations hold, $p_{ab} = 1$, and let $u$ and $v$ be as in the proof. Show that $u \wedge v = \omega$.
+4. Show that the coefficient of $e_a \wedge e_b \wedge e_c \wedge e_d$ in $\omega \wedge \omega$ is $2 R(a, b, c, d)$ for $a < b < c < d$.
+:::
+
+::: exercise exr:wedge-inner-proof {level=2}
+Write out the proof of @prop:wedge-inner. Show that the form $B$ is symmetric, that $B(e_S, e_T)$ is 1 for $S = T$ and 0 otherwise, and conclude that $B$ is positive definite.
+:::
+
+::: exercise exr:wedge-hodge-unique {level=2}
+Let $\gamma \in \Lambda^{n-k} V$ with $\alpha \wedge \gamma = 0$ for all $\alpha \in \Lambda^k V$. Prove that $\gamma = 0$, and deduce the uniqueness part of @prop:wedge-hodge-exists.
+:::
+
 ::: exercise exr:wedge-lean-finrank {level=2 lean=true}
 In Mathlib the exterior power is `⋀[R]^n M`, and `exteriorPower.finrank_eq` says that its `finrank` is `(finrank R M).choose n`.
 
@@ -88,7 +101,6 @@ Use the package `examples/A2/exterior`.
 
 1. Write a test that draws three random vectors of $\mathbb{R}^5$ and compares `Norm(WedgeVectors(u, v, w))` with `GramVolume(u, v, w)`. How large is the difference for entries of size 1, and for entries of size $10^6$?
 2. Draw two random vectors of $\mathbb{R}^4$ and evaluate `PluckerRelation` on their Plücker coordinates. It should be 0; how far from 0 is it?
-3. How many products of numbers does `WedgeVectors` use for $k$ vectors of $\mathbb{R}^n$? Compare with the $\binom{n}{k}$ determinants of size $k$ in `Plucker`.
 :::
 
 ::: exercise exr:wedge-n-minus-one {level=3}
@@ -107,24 +119,6 @@ Let $A$ be an $n \times n$ matrix.
 Let $A$ be a complex $n \times n$ matrix and $1 \le k \le n$. Prove that $\det C_k(A) = (\det A)^{\binom{n-1}{k-1}}$. Check it on @fig:wedge-compound. Hint: by @thm:inv-triangularization, $A = P T P^{-1}$ with $T$ upper triangular, and $C_k$ respects products. Show that $C_k(T)$ is upper triangular when the sets $S$ are in lexicographic order.
 :::
 
-::: exercise exr:wedge-cubic-polarization {level=3}
-Let $f$ be a symmetric 3-linear form on $V$ and $c(v) = f(v, v, v)$.
-
-1. Prove that $6 f(u, v, w) = c(u + v + w) - c(u + v) - c(u + w) - c(v + w) + c(u) + c(v) + c(w)$.
-2. Conclude that if $6 \ne 0$ in $F$, then $c$ determines $f$, so that $(S^3 V)^*$ is the space of cubic forms on $V$.
-3. Over $\mathbb{F}_3$, find a symmetric 3-linear form $f \ne 0$ on $\mathbb{F}_3^2$ with $c = 0$.
-:::
-
-::: exercise exr:wedge-lean-swap {level=3 lean=true}
-In Lean, prove for `f : M [⋀^Fin 2]→ₗ[ℚ] N` and `u w : M` that `f ![u, w] = - f ![w, u]`. Use `AlternatingMap.map_swap`, which needs the swapped family written as `![u, w] ∘ Equiv.swap 0 1`. Which part of @prop:wedge-alternating-rules does this prove?
-:::
-
-::: exercise exr:wedge-plucker-general {level=4 source=harris1992}
-For $k > 2$ the decomposable $k$-vectors are also cut out by quadratic equations. For a $k$-vector with the coordinates $p_S$, extend $p$ to sequences of $k$ indices by the sign of the sorting permutation, with $p = 0$ on sequences with a repeated index. Prove that $\omega$ is decomposable if and only if, for all sequences $i_1, \dots, i_{k-1}$ and $j_1, \dots, j_{k+1}$,
-$$ \sum_{r=1}^{k+1} (-1)^r \, p_{i_1 \cdots i_{k-1} j_r} \; p_{j_1 \cdots \widehat{j_r} \cdots j_{k+1}} = 0 , $$
-where the hat means that $j_r$ is left out. Check that for $k = 2$ these are the relations of @thm:wedge-decomposable.
-:::
-
 ::: exercise exr:wedge-forms-r3 {level=4 source=flanders1963}
 A differential form of degree $k$ on $\mathbb{R}^3$ is a field $\omega(x) = \sum_S f_S(x)\, dx_S$ of elements of $\Lambda^k (\mathbb{R}^3)^*$ whose coefficients are smooth functions, and the exterior derivative is $d\omega = \sum_S \sum_i \partial_i f_S \, dx_i \wedge dx_S$. Read the first chapters of Flanders' book and show:
 
@@ -136,5 +130,4 @@ A differential form of degree $k$ on $\mathbb{R}^3$ is a field $\omega(x) = \sum
 
 - Explain to a friend why $u \wedge v$ in $\mathbb{R}^3$ carries the same information as the cross product $u \times v$, and why only the wedge makes sense in $\mathbb{R}^4$. Use @fig:wedge-hodge and @pit:wedge-cross-only-3.
 - A1 defined the determinant by three rules and proved the product rule with elementary matrices. This chapter defined it by the action on $\Lambda^n V$. Discuss which definition you would teach first, and what each one makes easy.
-- The Plücker coordinates turn the set of all planes through 0 in $F^4$ into the solutions of one quadratic equation. Discuss why it is useful to describe a set of subspaces by equations, and what is lost when you pass from a plane to its coordinates.
-- Small project: build a cardboard or paper model of a parallelogram in space and its three shadows, as in @fig:wedge-projections, and check the identity $|u \wedge v|^2 = \sum_{i<j} p_{ij}^2$ with a ruler.
+- Small project: make a paper model of a parallelogram in space and its three shadows, as in @fig:wedge-projections, and check $|u \wedge v|^2 = \sum_{i<j} p_{ij}^2$ with a ruler.
