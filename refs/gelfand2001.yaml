@@ -1,0 +1,9 @@
+key: gelfand2001
+type: book
+authors: [I. M. Gelfand, Mark Saul]
+title: Trigonometry
+publisher: Birkhäuser
+year: 2001
+isbn: 978-0-8176-3914-3
+open: false
+note: A school text from the Gelfand School Program. It defines the sine and the cosine first in a right triangle and then on a circle, and it proves the addition formulas and the laws of sines and cosines with care.

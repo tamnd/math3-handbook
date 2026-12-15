@@ -1215,10 +1215,20 @@ symbols:
     meaning: the sine, the sum of its power series
     concept: sine
     volume: N1
+    local:
+      - scope: S19/01-right-triangles
+        meaning: the sine of an acute angle of a right triangle, the opposite side over the hypotenuse
+      - scope: S19
+        meaning: the sine of an angle, the y-coordinate of its point on the unit circle
   - latex: '\cos .'
     meaning: the cosine, the sum of its power series
     concept: cosine
     volume: N1
+    local:
+      - scope: S19/01-right-triangles
+        meaning: the cosine of an acute angle of a right triangle, the adjacent side over the hypotenuse
+      - scope: S19
+        meaning: the cosine of an angle, the x-coordinate of its point on the unit circle
   - latex: '\pi'
     meaning: the number pi, twice the least positive zero of cos, about 3.14159
     concept: pi
@@ -1230,6 +1240,11 @@ symbols:
     meaning: the tangent, sin x / cos x
     concept: tangent-function
     volume: N1
+    local:
+      - scope: S19/01-right-triangles
+        meaning: the tangent of an acute angle of a right triangle, the opposite side over the adjacent side
+      - scope: S19
+        meaning: the tangent of an angle, sin x / cos x where cos x is not 0
   - latex: '\arctan .'
     meaning: the arctangent, the inverse of tan on (-pi/2, pi/2)
     concept: arctangent
