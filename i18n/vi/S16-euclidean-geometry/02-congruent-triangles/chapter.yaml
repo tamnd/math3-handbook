@@ -1,0 +1,9 @@
+title: "Hai tam giác bằng nhau: c.g.c, g.c.g và c.c.c"
+budget: 30
+concepts: [included-angle, base-angle, included-side]
+figures: [s16-cgr-opening, s16-cgr-matching, s16-cgr-sas, s16-cgr-bisect, s16-cgr-base-angles, s16-cgr-asa, s16-cgr-sss, s16-cgr-examples, s16-cgr-ssa, s16-cgr-all-isosceles, s16-cgr-exercises]
+sources: [heath1908, hilbert1902, birkhoff1932, kiselev2006, hadamard2008, jacobs2003]
+source: content/S16-euclidean-geometry/02-congruent-triangles/chapter.yaml
+source_hash: "3a7de3fa"
+translator: agent
+reviewed_by: ""

@@ -1,0 +1,6 @@
+# The labels of figs/S16/s16-cgr-proofs.py in Vietnamese.
+'(a)~the triangle $ABC$': '(a)~tam giác $ABC$'
+'(b)~the same triangle as $ACB$': '(b)~cùng tam giác đó, đọc là $ACB$'
+"(b)~if $C'$ were not $F$": "(b)~nếu $C'$ không phải là $F$"
+'(a)~$H$ between $A$ and $B$': '(a)~$H$ nằm giữa $A$ và $B$'
+'(c)~$H$ beyond $A$': '(c)~$H$ ở ngoài, về phía $A$'
