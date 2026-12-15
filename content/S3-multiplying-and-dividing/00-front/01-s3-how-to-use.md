@@ -52,6 +52,6 @@ Each chapter has the same parts as in the earlier books.
 11. Exercises. One star ★ shows an easy exercise, and two stars ★★ show a harder one. Three stars ★★★ show a long task, a puzzle or a game. The back of the book has a solution or a hint for each exercise.
 12. Talk about it. These are things to talk about with your family or your friends.
 
-Before you start, do the test "Are you ready?" in this part of the book. At the end of the book there is a second test. It shows what you can do after the book.
+Before you start, do the test "Are you ready?" in this part of the book. At the end of the book there is a second test, @sec:s3-milestone-check. It shows what you can do after the book.
 
 Do not hurry. One section is enough for one day. Say the tables aloud, a few each day. If a part is hard, go back to it on the next day, and use your counters.

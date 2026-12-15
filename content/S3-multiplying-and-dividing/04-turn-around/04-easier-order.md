@@ -18,7 +18,9 @@ To find a product, you may count with either factor as the size of the steps. Pi
 Both orders give the same product by @prop:trn-any-order. So the answer does not depend on the order that you count in.
 :::
 
-In some countries, such as Japan and Vietnam, books write the size of each group first: 3 plates of 4 cakes is written $4 \times 3$ there. In this book it is $3 \times 4$. By the turn-around rule, the product is 12 either way, so a child from either school gets the same answer.
+::: remark rem:trn-two-ways (Two ways to write it)
+This book writes the number of groups first: 3 plates of 4 cakes is $3 \times 4$. Some books write the size of each group first. In Japan and Vietnam, for example, 3 plates of 4 cakes is $4 \times 3$. Turn the array of 3 rows of 4, and you get 4 rows of 3 with the same cakes. So the product is 12 either way (@prop:trn-any-order), and a child from either school gets the same answer.
+:::
 
 ::: example ex:trn-ten-sevens (Seven tens)
 A pack holds 7 pencils, and the class has 10 packs. That is $10 \times 7$. Count in sevens 10 times? Turn it: $7 \times 10 = 70$. There are 70 pencils.
