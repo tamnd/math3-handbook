@@ -1,0 +1,5 @@
+title: The Sylow theorems
+budget: 28
+concepts: [sylow-subgroup, sylow-number, unitriangular-group]
+figures: [a3-syl-opening, a3-syl-order-bars, a3-syl-pascal-mod-p, a3-syl-s4-two-subgroups, a3-syl-heisenberg, a3-syl-count-table, a3-syl-orders-ruled-out, a3-syl-frattini]
+sources: [sylow1872, frobenius1887sylow, wielandt1959, dummitfoote2004, rotman1995]

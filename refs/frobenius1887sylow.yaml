@@ -1,0 +1,11 @@
+key: frobenius1887sylow
+type: article
+authors: [Ferdinand Georg Frobenius]
+title: Neuer Beweis des Sylowschen Satzes
+journal: Journal für die reine und angewandte Mathematik
+volume: 100
+year: 1887
+pages: 179-181
+doi: 10.1515/crll.1887.100.179
+open: false
+note: In German. A proof of the existence of Sylow subgroups for abstract finite groups, by double cosets, without embedding the group in a symmetric group.

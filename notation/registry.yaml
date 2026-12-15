@@ -1925,6 +1925,19 @@ symbols:
     meaning: the normalizer of a subgroup H in G
     concept: normalizer
     volume: A3
+  # A3 Groups, Chapter 5
+  - latex: 'n_p'
+    meaning: the number of Sylow p-subgroups of a finite group
+    concept: sylow-number
+    volume: A3
+  - latex: '\operatorname{Syl}_p(.)'
+    meaning: the set of the Sylow p-subgroups of a group G
+    concept: sylow-subgroup
+    volume: A3
+  - latex: 'U_n(.)'
+    meaning: the group of upper unitriangular n by n matrices over a field
+    concept: unitriangular-group
+    volume: A3
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)

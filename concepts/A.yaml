@@ -2282,6 +2282,29 @@
   home: A3/04-group-actions/06-act-counting
   prerequisites: [orbit, fixed-point-set, stabilizer]
   mathlib: MulAction.sum_card_fixedBy_eq_card_orbits_mul_card_group
+- id: sylow-subgroup
+  term:
+    en: Sylow p-subgroup
+    vi: p-nhóm con Sylow
+  forms:
+    en: [Sylow subgroup, Sylow subgroups, Sylow p-subgroups]
+  home: A3/05-sylow/01-syl-question
+  prerequisites: [p-group, subgroup, group-order]
+  mathlib: Sylow
+- id: sylow-number
+  term:
+    en: number of Sylow p-subgroups
+    vi: số p-nhóm con Sylow
+  home: A3/05-sylow/01-syl-question
+  prerequisites: [sylow-subgroup]
+- id: unitriangular-group
+  term:
+    en: unitriangular group
+    vi: nhóm tam giác đơn vị
+  forms:
+    en: [unitriangular matrices, upper unitriangular matrices]
+  home: A3/05-sylow/04-syl-matrix
+  prerequisites: [general-linear-group, sylow-subgroup]
 - id: module-of-operator
   term:
     en: module of the operator
