@@ -19,7 +19,7 @@ Hai lần thay đổi trên một thang đo từ $-6$ đến $6$. (a) Từ $-4$ 
 :::
 
 ::: remark rem:bz-signed-change (Mức thay đổi không phải số đo)
-Một số đo cho bạn biết bạn đang ở đâu trên thang đo, như $2$ °C. Một mức thay đổi cho bạn biết bạn đã đi bao xa và theo hướng nào, như $+6$ độ. Cùng một dấu có hai cách dùng. Trong "$-5$ °C“, dấu cho biết số đo ở dưới không độ. Trong ”mức thay đổi $-8$", dấu cho biết lần di chuyển đi xuống. Một mức thay đổi $-8$ có thể bắt đầu và kết thúc ở những nhiệt độ trên không độ, như từ $20$ °C xuống $12$ °C.
+Một số đo cho bạn biết bạn đang ở đâu trên thang đo, như $2$ °C. Một mức thay đổi cho bạn biết bạn đã đi bao xa và theo hướng nào, như $+6$ độ. Cùng một dấu có hai cách dùng. Trong “$-5$ °C”, dấu cho biết số đo ở dưới không độ. Trong “mức thay đổi $-8$”, dấu cho biết lần di chuyển đi xuống. Một mức thay đổi $-8$ có thể bắt đầu và kết thúc ở những nhiệt độ trên không độ, như từ $20$ °C xuống $12$ °C.
 :::
 
 ::: example ex:bz-changes (Mức thay đổi trong đời sống hằng ngày)
@@ -30,7 +30,7 @@ Một số đo cho bạn biết bạn đang ở đâu trên thang đo, như $2$ 
 :::
 
 ::: example ex:bz-change-non (Một phản ví dụ)
-Leo nói: "Từ $-4$ đến $2$ mức thay đổi là $-2$, vì mình đi từ 4 xuống 2." Lại một lần nữa Leo so sánh các chữ số. Cột chất lỏng trong nhiệt kế đã dâng lên, nên mức thay đổi phải là số dương. Đếm theo hai phần cho ta $+6$.
+Leo nói: “Từ $-4$ đến $2$ mức thay đổi là $-2$, vì mình đi từ 4 xuống 2.” Lại một lần nữa Leo so sánh các chữ số. Cột chất lỏng trong nhiệt kế đã dâng lên, nên mức thay đổi phải là số dương. Đếm theo hai phần cho ta $+6$.
 :::
 
 ::: example ex:bz-count-change (Đếm một lần thay đổi đi qua 0)

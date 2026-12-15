@@ -27,7 +27,7 @@ reviewed_by: ""
 ::: answer chk:fdiv-invert
 1. $3 \times \frac{5}{3} = \frac{15}{3} = 5$.
 2. $\frac{5}{6} \times \frac{3}{1} = \frac{15}{6} = \frac{5}{2} = 2\frac{1}{2}$.
-3. Ví dụ: "Ben có 2 l nước. Ben rót nước vào các cốc $\frac{1}{4}$ l. Ben rót đầy được bao nhiêu cốc?" Kết quả là $2 \times 4 = 8$ cốc.
+3. Ví dụ: “Ben có 2 l nước. Ben rót nước vào các cốc $\frac{1}{4}$ l. Ben rót đầy được bao nhiêu cốc?” Kết quả là $2 \times 4 = 8$ cốc.
 :::
 
 ::: answer chk:fdiv-by-whole
@@ -89,7 +89,7 @@ Bài toán thứ nhất hỏi trong $2\frac{1}{4}$ có bao nhiêu phần $\frac{
 :::
 
 ::: solution exr:fdiv-story
-Ví dụ: "Kim có $2\frac{1}{4}$ kg bột. Một cái bánh cần $\frac{3}{4}$ kg. Kim làm được bao nhiêu cái bánh?" Kết quả là $\frac{9}{4} \times \frac{4}{3} = 3$ cái bánh. "Kim chia đều $2\frac{1}{4}$ kg bột cho 3 người bạn. Mỗi người bạn được bao nhiêu?" Kết quả là $\frac{9}{4} \times \frac{1}{3} = \frac{3}{4}$ kg. Bài toán thứ nhất đếm các nhóm. Bài toán thứ hai tìm cỡ của một phần. Hai kết quả khác nhau, nhưng trong cả hai bài toán, $3 \times \frac{3}{4} = 2\frac{1}{4}$.
+Ví dụ: “Kim có $2\frac{1}{4}$ kg bột. Một cái bánh cần $\frac{3}{4}$ kg. Kim làm được bao nhiêu cái bánh?” Kết quả là $\frac{9}{4} \times \frac{4}{3} = 3$ cái bánh. “Kim chia đều $2\frac{1}{4}$ kg bột cho 3 người bạn. Mỗi người bạn được bao nhiêu?” Kết quả là $\frac{9}{4} \times \frac{1}{3} = \frac{3}{4}$ kg. Bài toán thứ nhất đếm các nhóm. Bài toán thứ hai tìm cỡ của một phần. Hai kết quả khác nhau, nhưng trong cả hai bài toán, $3 \times \frac{3}{4} = 2\frac{1}{4}$.
 :::
 
 ::: hint exr:fdiv-error

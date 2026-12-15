@@ -42,7 +42,7 @@ Vậy một [[vector>|vectơ]] là một dịch chuyển của mặt phẳng, v�
 
 Phép tịnh tiến biến $A$ thành $A$ không dời điểm nào cả. Đó là [[zero-vector>|vectơ không]], ký hiệu $\mathbf{0}$, và $\overrightarrow{AA} = \overrightarrow{BB} = \mathbf{0}$ với mọi điểm $A$ và $B$.
 
-Ta gọi [độ dài]{.idx sub="của vectơ"} của một vectơ $\mathbf{v}$ là độ dài của một mũi tên bất kỳ của nó; theo tính chất 2, mọi mũi tên của nó có cùng độ dài. Ta ký hiệu độ dài đó là $\lVert \mathbf{v} \rVert$. Vectơ không có độ dài $0$, còn mọi vectơ khác có độ dài dương.
+Ta gọi [độ dài]{.idx sub=“của vectơ”} của một vectơ $\mathbf{v}$ là độ dài của một mũi tên bất kỳ của nó; theo tính chất 2, mọi mũi tên của nó có cùng độ dài. Ta ký hiệu độ dài đó là $\lVert \mathbf{v} \rVert$. Vectơ không có độ dài $0$, còn mọi vectơ khác có độ dài dương.
 
 ::: example ex:arrows-on-a-grid
 @fig:arrows-grid vẽ bốn đoạn thẳng có hướng trên một lưới điểm. Để đi từ $A$ đến $B$, bạn đi 3 bước sang phải và 2 bước lên trên, và từ $C$ đến $D$ cũng vậy. Phép tịnh tiến biến $A$ thành $B$ dời mọi điểm 3 bước sang phải và 2 bước lên trên, nên nó biến $C$ thành $D$, và $\overrightarrow{AB} = \overrightarrow{CD}$. Cả hai mũi tên đều dài $\sqrt{3^2 + 2^2} = \sqrt{13}$ bước.

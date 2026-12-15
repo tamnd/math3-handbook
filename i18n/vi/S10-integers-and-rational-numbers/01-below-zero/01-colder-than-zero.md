@@ -63,5 +63,5 @@ Nhiệt độ $-4$ °C và nhiệt độ $4$ °C có cùng chữ số, nhưng ch
 1. Viết mỗi số đo sau thành một số: 9 độ dưới không; trên mực nước biển 250 m; tầng thứ hai dưới mặt đất; một khoản nợ 45.
 2. Trong các số sau, số nào là số dương, số nào là số âm, và số nào không phải cả hai: $7$, $-0.5$, $0$, $-12$, $+3$, $\tfrac{2}{5}$?
 3. Một con cá bơi ở dưới mặt hồ 40 m. Đo độ cao từ mặt hồ. Độ cao của con cá là bao nhiêu?
-4. Leo nói: "$-3$ °C ấm hơn $3$ °C, vì cả hai số đều có số 3." Leo nói đúng không? Bạn hãy giải thích.
+4. Leo nói: “$-3$ °C ấm hơn $3$ °C, vì cả hai số đều có số 3.” Leo nói đúng không? Bạn hãy giải thích.
 :::

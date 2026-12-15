@@ -85,6 +85,6 @@ Hãy đọc ghi chú lịch sử. Dùng phép nhân để kiểm tra và giải 
 ## Cùng trao đổi
 
 - Hãy kể cho một người lớn câu chuyện của Lan ở đầu chương. Hãy cho thấy 3 cái bánh pizza cho 6 nửa như thế nào.
-- Hãy nhờ một người lớn đặt một bài toán cho $1\frac{3}{4} \div \frac{1}{2}$. Bài toán đó hỏi "trong $1\frac{3}{4}$ có bao nhiêu nửa", hay nói về việc chia cho 2 người?
+- Hãy nhờ một người lớn đặt một bài toán cho $1\frac{3}{4} \div \frac{1}{2}$. Bài toán đó hỏi “trong $1\frac{3}{4}$ có bao nhiêu nửa”, hay nói về việc chia cho 2 người?
 - Vì sao $3 \div \frac{1}{2}$ cho một số lớn hơn 3? Hãy dùng cụm từ “bao nhiêu lần vừa”.
 - Hãy giải thích quy tắc “nhân với số nghịch đảo” bằng hai bước của @fig:fdiv-two-steps.

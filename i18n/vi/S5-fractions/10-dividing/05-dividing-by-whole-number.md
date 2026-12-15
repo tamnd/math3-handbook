@@ -55,7 +55,7 @@ Một vài thẻ cho trò chơi: thẻ số màu trắng và thẻ phân số t�
 :::
 
 1. Úp hai chồng thẻ xuống.
-2. Đến lượt mình, bạn lấy một thẻ từ mỗi chồng. Hãy đọc to câu hỏi, ví dụ "Bao nhiêu lần $\frac{2}{3}$ vừa trong 4?"
+2. Đến lượt mình, bạn lấy một thẻ từ mỗi chồng. Hãy đọc to câu hỏi, ví dụ “Bao nhiêu lần $\frac{2}{3}$ vừa trong 4?”
 3. Tìm kết quả. Bạn có thể vẽ một trục số hoặc một dải giấy. Ví dụ, $4 \div \frac{2}{3} = 4 \times \frac{3}{2} = 6$.
 4. Bạn chơi cùng kiểm tra kết quả bằng một phép nhân: $6 \times \frac{2}{3} = 4$. Nếu kết quả của bạn đúng, bạn được số điểm bằng kết quả. Với hỗn số, hãy làm tròn xuống: $2\frac{2}{3}$ được 2 điểm.
 5. Sau 5 lượt mỗi người, người chơi có nhiều điểm hơn thắng.

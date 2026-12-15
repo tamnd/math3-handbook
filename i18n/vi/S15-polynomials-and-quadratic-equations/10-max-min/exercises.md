@@ -43,7 +43,7 @@ Tìm giá trị lớn nhất và giá trị nhỏ nhất của $f(x) = x^2 - 6x 
 :::
 
 ::: exercise exr:mm-error {level=2}
-Một học sinh viết: "Với $f(x) = -x^2 + 4x + 1$ ta có $-\frac{b}{2a} = 2$, nên giá trị lớn nhất của $f$ là $2$." Hãy tìm lỗi sai, và cho một câu trả lời đúng với giá trị và vị trí.
+Một học sinh viết: “Với $f(x) = -x^2 + 4x + 1$ ta có $-\frac{b}{2a} = 2$, nên giá trị lớn nhất của $f$ là $2$.” Hãy tìm lỗi sai, và cho một câu trả lời đúng với giá trị và vị trí.
 :::
 
 ::: exercise exr:mm-three-pens {level=2}

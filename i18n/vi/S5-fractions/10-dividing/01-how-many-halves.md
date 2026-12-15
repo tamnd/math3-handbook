@@ -49,7 +49,7 @@ Ben có 6 m ruy băng. Ben cắt thành các đoạn dài $\frac{1}{4}$ m. Ben �
 Với số tự nhiên, $12 \div 3$ nhỏ hơn 12. Nhưng $3 \div \frac{1}{2}$ lớn hơn 3. Vì sao? Khi ta chia cho một số nhỏ hơn 1, ta đếm các phần nhỏ, và nhiều phần nhỏ vừa trong một cái nguyên. Các phần càng nhỏ thì càng có nhiều phần.
 
 ::: pitfall pit:fdiv-half-not-two (Chia cho một nửa không phải là chia cho 2)
-Một số người đọc viết $3 \div \frac{1}{2} = 1\frac{1}{2}$. Đó là $3 \div 2$, tức là một nửa của 3. "Chia cho $\frac{1}{2}$“ hỏi trong 3 có bao nhiêu nửa. ”Chia cho 2" hỏi mỗi phần là bao nhiêu khi chia thành 2 phần bằng nhau. Đó là hai câu hỏi khác nhau.
+Một số người đọc viết $3 \div \frac{1}{2} = 1\frac{1}{2}$. Đó là $3 \div 2$, tức là một nửa của 3. “Chia cho $\frac{1}{2}$” hỏi trong 3 có bao nhiêu nửa. “Chia cho 2” hỏi mỗi phần là bao nhiêu khi chia thành 2 phần bằng nhau. Đó là hai câu hỏi khác nhau.
 :::
 
 ::: check chk:fdiv-how-many

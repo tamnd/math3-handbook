@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một số bài toán so sánh hai lượng. "Số viên bi của Ben bằng $\frac{3}{5}$ số viên bi của Kim" có nghĩa là các viên bi của Ben là $\frac{3}{5}$ các viên bi của Kim. Với bài toán như thế, ta vẽ hai thanh, thanh này ở dưới thanh kia. Các đơn vị trong hai thanh có cùng độ dài.
+Một số bài toán so sánh hai lượng. “Số viên bi của Ben bằng $\frac{3}{5}$ số viên bi của Kim” có nghĩa là các viên bi của Ben là $\frac{3}{5}$ các viên bi của Kim. Với bài toán như thế, ta vẽ hai thanh, thanh này ở dưới thanh kia. Các đơn vị trong hai thanh có cùng độ dài.
 
 ## Hiệu
 
@@ -36,7 +36,7 @@ Bảy đơn vị là 140 cm, nên 1 đơn vị là $140 \div 7 = 20$ cm. Dải r
 
 ## Thanh nào là cái nguyên?
 
-Trong câu "Ben có số lượng bằng $\frac{3}{5}$ số lượng của Kim“, tên đứng sau chữ ”của“ cho biết cái nguyên. Số lượng của Kim là cái nguyên, nên Kim có thanh gồm 5 đơn vị. Nếu bạn đổi câu thành ”Kim có số lượng bằng $\frac{5}{3}$ số lượng của Ben", bài toán vẫn như cũ. Khi đó Ben là cái nguyên, và Kim có $\frac{5}{3} = 1\frac{2}{3}$ số lượng của Ben. Các thanh không thay đổi: Ben vẫn có 3 đơn vị, và Kim vẫn có 5 đơn vị.
+Trong câu “Ben có số lượng bằng $\frac{3}{5}$ số lượng của Kim”, tên đứng sau chữ “của” cho biết cái nguyên. Số lượng của Kim là cái nguyên, nên Kim có thanh gồm 5 đơn vị. Nếu bạn đổi câu thành “Kim có số lượng bằng $\frac{5}{3}$ số lượng của Ben”, bài toán vẫn như cũ. Khi đó Ben là cái nguyên, và Kim có $\frac{5}{3} = 1\frac{2}{3}$ số lượng của Ben. Các thanh không thay đổi: Ben vẫn có 3 đơn vị, và Kim vẫn có 5 đơn vị.
 
 ::: example ex:fst-more-than (Nhiều hơn một phân số)
 Kim có nhiều hơn Lan $\frac{1}{4}$ số nhãn dán. Lan có 24 nhãn dán. Kim có bao nhiêu nhãn dán?
@@ -45,7 +45,7 @@ Lan là cái nguyên, nên thanh của Lan có 4 đơn vị. Kim có 4 đơn v�
 :::
 
 ::: pitfall pit:fst-as-many-more ("Bằng" hay "nhiều hơn"?)
-"Bằng $\frac{1}{4}$ số lượng của Lan“ và ”nhiều hơn Lan $\frac{1}{4}$" là khác nhau. Nếu Lan có 24, thì bằng $\frac{1}{4}$ là 6, nhưng nhiều hơn $\frac{1}{4}$ là 30. Hãy đọc kĩ các chữ, và vẽ các thanh theo đúng các chữ đó.
+“Bằng $\frac{1}{4}$ số lượng của Lan” và “nhiều hơn Lan $\frac{1}{4}$” là khác nhau. Nếu Lan có 24, thì bằng $\frac{1}{4}$ là 6, nhưng nhiều hơn $\frac{1}{4}$ là 30. Hãy đọc kĩ các chữ, và vẽ các thanh theo đúng các chữ đó.
 :::
 
 ::: check chk:fst-compare

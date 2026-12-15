@@ -12,8 +12,8 @@ reviewed_by: ""
 
 ## Tiếp theo là gì
 
-Ở Chương 10 bạn chia phân số. Ở đó bạn dùng phép nhân phân số: để chia cho $\frac{2}{3}$, bạn nhân với $\frac{3}{2}$. Ở Chương 11 bạn giải các bài toán có lời văn với phần của một phần, như "bạn ấy tiêu $\frac{1}{3}$ số tiền của mình, rồi tiêu $\frac{1}{4}$ số tiền còn lại". Ở S6 bạn nhân số thập phân, và mô hình diện tích cũng dùng được theo cùng một cách: $0.3 \times 0.4$ là 12 ô của một hình vuông có 100 ô. Sau này, mô hình diện tích của hỗn số phát triển thành phép nhân các tổng, $(a + b)(c + d)$, ở S11.
+Ở Chương 10 bạn chia phân số. Ở đó bạn dùng phép nhân phân số: để chia cho $\frac{2}{3}$, bạn nhân với $\frac{3}{2}$. Ở Chương 11 bạn giải các bài toán có lời văn với phần của một phần, như “bạn ấy tiêu $\frac{1}{3}$ số tiền của mình, rồi tiêu $\frac{1}{4}$ số tiền còn lại”. Ở S6 bạn nhân số thập phân, và mô hình diện tích cũng dùng được theo cùng một cách: $0.3 \times 0.4$ là 12 ô của một hình vuông có 100 ô. Sau này, mô hình diện tích của hỗn số phát triển thành phép nhân các tổng, $(a + b)(c + d)$, ở S11.
 
 ## Dành cho người lớn đọc sách cùng trẻ
 
-Lí do $\frac{a}{b} \times \frac{c}{d} = \frac{ac}{bd}$, từ diện tích của hình chữ nhật, có trong Phần 2 của [@wu2011]. Ở đó, tích được định nghĩa trước hết là "$\frac{a}{b}$ của $\frac{c}{d}$", và mô hình diện tích là một chứng minh, không chỉ là một hình vẽ. Các ý tưởng cho bài học, với việc gấp giấy và các lỗi thường gặp (dùng mẫu số chung cho phép nhân, và niềm tin rằng phép nhân làm số lớn hơn), có trong Chương 16 của [@vandewalle2019].
+Lí do $\frac{a}{b} \times \frac{c}{d} = \frac{ac}{bd}$, từ diện tích của hình chữ nhật, có trong Phần 2 của [@wu2011]. Ở đó, tích được định nghĩa trước hết là “$\frac{a}{b}$ của $\frac{c}{d}$”, và mô hình diện tích là một chứng minh, không chỉ là một hình vẽ. Các ý tưởng cho bài học, với việc gấp giấy và các lỗi thường gặp (dùng mẫu số chung cho phép nhân, và niềm tin rằng phép nhân làm số lớn hơn), có trong Chương 16 của [@vandewalle2019].

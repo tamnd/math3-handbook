@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Tính chất tích bằng không không quan tâm đến bậc của các nhân tử. Nếu ta có thể viết một đa thức bậc 3 hoặc bậc 4 thành tích của các nhân tử bậc 1 hoặc bậc 2, thì phương pháp của Mục 2 giải được phương trình "đa thức $= 0$". Ở phần thứ hai của mục này, ta đảo ngược phương pháp: ta bắt đầu từ các nghiệm và xây dựng phương trình.
+Tính chất tích bằng không không quan tâm đến bậc của các nhân tử. Nếu ta có thể viết một đa thức bậc 3 hoặc bậc 4 thành tích của các nhân tử bậc 1 hoặc bậc 2, thì phương pháp của Mục 2 giải được phương trình “đa thức $= 0$”. Ở phần thứ hai của mục này, ta đảo ngược phương pháp: ta bắt đầu từ các nghiệm và xây dựng phương trình.
 
 ## Phương trình bậc ba và bậc bốn
 

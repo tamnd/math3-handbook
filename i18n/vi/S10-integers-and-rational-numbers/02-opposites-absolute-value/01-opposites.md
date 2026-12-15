@@ -17,7 +17,7 @@ Ba cặp số đối: $1.5$ và $-1.5$, $4$ và $-4$, $6$ và $-6$. Điểm gi�
 :::
 
 ::: definition def:opp-opposite (Số đối của một số) {lean="none: school language for negation as the mirror image in 0; Lean has Neg.neg"}
-**Số đối** của một số là số cách 0 cùng một khoảng, ở phía bên kia của 0. Số đối của 0 là chính 0. Ta viết số đối của một số $a$ là $-a$, và ta đọc nó là "số đối của $a$".
+**Số đối** của một số là số cách 0 cùng một khoảng, ở phía bên kia của 0. Số đối của 0 là chính 0. Ta viết số đối của một số $a$ là $-a$, và ta đọc nó là “số đối của $a$”.
 :::
 
 Như vậy số đối của $4$ là $-4$, và số đối của $-4$ là $4$. Hai số này là số đối của nhau. Ta cũng nói rằng $4$ và $-4$ là hai số đối nhau.
@@ -30,7 +30,7 @@ Như vậy số đối của $4$ là $-4$, và số đối của $-4$ là $4$. H
 :::
 
 ::: example ex:opp-not-opposite (Một phản ví dụ)
-Leo nói: "Số đối của 4 là $\tfrac{1}{4}$, vì ta lật ngược nó." Nhưng $\tfrac{1}{4}$ nằm cùng phía với 4 so với 0, và nó không cách 0 cùng một khoảng với 4. Vì vậy $\tfrac{1}{4}$ không phải số đối của 4. Nó là một bạn đồng hành khác của 4, gọi là số nghịch đảo, mà bạn đã gặp khi học phép chia phân số.
+Leo nói: “Số đối của 4 là $\tfrac{1}{4}$, vì ta lật ngược nó.” Nhưng $\tfrac{1}{4}$ nằm cùng phía với 4 so với 0, và nó không cách 0 cùng một khoảng với 4. Vì vậy $\tfrac{1}{4}$ không phải số đối của 4. Nó là một bạn đồng hành khác của 4, gọi là số nghịch đảo, mà bạn đã gặp khi học phép chia phân số.
 :::
 
 ## Số đối của số đối
@@ -60,7 +60,7 @@ Gạch ngang ngắn có ba vai trò trong cuốn sách này.
 2. Trong $-a$ và trong $-(-3)$, nó có nghĩa là “số đối của”. Nó bảo bạn lấy ảnh qua gương qua 0.
 3. Trong $7 - 4$, nó có nghĩa là “trừ”. Nó đứng giữa hai số. Bạn gặp nó cùng với số âm ở Chương 4.
 
-Hai vai trò đầu tiên thực ra là một. Số $-4$ nằm bên trái 0 và cách 0 là 4 đơn vị, và số đối của $4$ cũng nằm bên trái 0 và cách 0 là 4 đơn vị. Vì vậy “âm bốn” và “số đối của bốn” là hai tên gọi của cùng một số. Đây là lý do ta có thể đọc $-a$ là "số đối của $a$" với mọi $a$, kể cả khi bản thân $a$ là số âm. Nhiều máy tính bỏ túi có một nút riêng cho hai vai trò đầu tiên, thường được ghi là $(-)$, và một nút $-$ cho vai trò thứ ba.
+Hai vai trò đầu tiên thực ra là một. Số $-4$ nằm bên trái 0 và cách 0 là 4 đơn vị, và số đối của $4$ cũng nằm bên trái 0 và cách 0 là 4 đơn vị. Vì vậy “âm bốn” và “số đối của bốn” là hai tên gọi của cùng một số. Đây là lý do ta có thể đọc $-a$ là “số đối của $a$” với mọi $a$, kể cả khi bản thân $a$ là số âm. Nhiều máy tính bỏ túi có một nút riêng cho hai vai trò đầu tiên, thường được ghi là $(-)$, và một nút $-$ cho vai trò thứ ba.
 
 ::: example ex:opp-chains (Chuỗi số đối)
 Tìm $-(-(-7))$.

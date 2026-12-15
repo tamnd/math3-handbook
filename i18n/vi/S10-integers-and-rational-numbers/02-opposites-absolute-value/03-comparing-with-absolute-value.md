@@ -45,7 +45,7 @@ Bước 4. Đảo ngược thứ tự cho các số âm. Số có giá trị tuy
 :::
 
 ::: example ex:opp-compare-non (Một phản ví dụ)
-Leo nói: "Giá trị tuyệt đối lớn hơn luôn cho số lớn hơn, nên $-9 > 2$." Quy tắc 1 chỉ dành cho các số dương. Một số âm luôn nhỏ hơn một số dương, nên $-9 < 2$, mặc dù $\lvert -9 \rvert = 9$ lớn hơn $\lvert 2 \rvert = 2$.
+Leo nói: “Giá trị tuyệt đối lớn hơn luôn cho số lớn hơn, nên $-9 > 2$.” Quy tắc 1 chỉ dành cho các số dương. Một số âm luôn nhỏ hơn một số dương, nên $-9 < 2$, mặc dù $\lvert -9 \rvert = 9$ lớn hơn $\lvert 2 \rvert = 2$.
 :::
 
 ## Hai đáp số, hoặc không có đáp số nào
@@ -56,7 +56,7 @@ Những số nào có giá trị tuyệt đối bằng 3? Đó là những số 
 Các số có giá trị tuyệt đối bằng 3: hai điểm $3$ và $-3$, mỗi điểm cách 0 là 3 đơn vị.
 :::
 
-Vì vậy một câu hỏi như "$\lvert x \rvert = 3$, $x$ bằng bao nhiêu?" có hai đáp số, $x = 3$ và $x = -3$. Câu hỏi $\lvert x \rvert = 0$ có một đáp số, $x = 0$. Câu hỏi $\lvert x \rvert = -2$ không có đáp số nào, vì không có khoảng cách nào là số âm.
+Vì vậy một câu hỏi như “$\lvert x \rvert = 3$, $x$ bằng bao nhiêu?” có hai đáp số, $x = 3$ và $x = -3$. Câu hỏi $\lvert x \rvert = 0$ có một đáp số, $x = 0$. Câu hỏi $\lvert x \rvert = -2$ không có đáp số nào, vì không có khoảng cách nào là số âm.
 
 ## Trong một khoảng cách tới 0
 

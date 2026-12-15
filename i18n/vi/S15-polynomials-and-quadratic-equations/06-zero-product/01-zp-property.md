@@ -32,7 +32,7 @@ Bây giờ giả sử $ab = 0$. Nếu $a = 0$, thì không còn gì phải chứ
 Vậy trong mọi trường hợp, $a = 0$ hoặc $b = 0$.
 :::
 
-Từ “hoặc” trong định lí cho phép cả hai: khi $ab = 0$, có thể xảy ra trường hợp $a$ và $b$ đều bằng 0. Trong toán học, "$P$ hoặc $Q$" đúng khi $P$ đúng, khi $Q$ đúng, và khi cả hai đều đúng.
+Từ “hoặc” trong định lí cho phép cả hai: khi $ab = 0$, có thể xảy ra trường hợp $a$ và $b$ đều bằng 0. Trong toán học, “$P$ hoặc $Q$” đúng khi $P$ đúng, khi $Q$ đúng, và khi cả hai đều đúng.
 
 Chứng minh cho thấy định lí đến từ đâu: ta có thể chia cho mọi số khác 0. Trong một số hệ thống số mà bạn sẽ gặp sau này, điều này không đúng, và định lí cũng không đúng. Phần Ghi chú đưa ra một ví dụ từ số học của chiếc đồng hồ.
 
@@ -103,12 +103,12 @@ Từ $ab = 0$ ta có thể kết luận rằng $a = 0$ hoặc $b = 0$. Từ $ab 
 :::
 
 ::: pitfall pit:zp-sum (Một tổng không phải là một tích)
-Phương trình $x^2 + 5x = 0$ chưa có dạng "tích $= 0$": vế trái của nó là một tổng của hai hạng tử. Hãy phân tích thành nhân tử trước: $x(x + 5) = 0$. Chỉ sau đó mới dùng tính chất: $x = 0$ hoặc $x = -5$.
+Phương trình $x^2 + 5x = 0$ chưa có dạng “tích $= 0$”: vế trái của nó là một tổng của hai hạng tử. Hãy phân tích thành nhân tử trước: $x(x + 5) = 0$. Chỉ sau đó mới dùng tính chất: $x = 0$ hoặc $x = -5$.
 :::
 
 ::: check chk:zp-property
 1. Giải $(x + 3)(x - 8) = 0$ và $(4x - 1)(2x + 5) = 0$.
 2. Giải $5x(x + 9) = 0$. Vì sao thừa số 5 không cho nghiệm nào?
 3. Giải $(x - 2)(x + 1)(x - 6) = 0$.
-4. Một người bạn nói: "Nếu $ab = 0$, thì $a$ và $b$ đều bằng 0." Hãy đưa ra một ví dụ chỉ ra chỗ sai.
+4. Một người bạn nói: “Nếu $ab = 0$, thì $a$ và $b$ đều bằng 0.” Hãy đưa ra một ví dụ chỉ ra chỗ sai.
 :::

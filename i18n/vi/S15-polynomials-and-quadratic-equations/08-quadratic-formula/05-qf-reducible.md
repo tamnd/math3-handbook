@@ -49,7 +49,7 @@ Ta có thể thấy ngay điều này: $x^4 \ge 0$ và $5x^2 \ge 0$, nên vế t
 :::
 
 ::: pitfall pit:qf-stop-at-t
-Các nghiệm của phương trình theo $t$ không phải là đáp số. Câu hỏi yêu cầu tìm $x$. Trong @ex:qf-biquadratic, đáp số "$t = 1$ hoặc $t = 4$" mới chỉ là một nửa công việc.
+Các nghiệm của phương trình theo $t$ không phải là đáp số. Câu hỏi yêu cầu tìm $x$. Trong @ex:qf-biquadratic, đáp số “$t = 1$ hoặc $t = 4$” mới chỉ là một nửa công việc.
 :::
 
 Một phương trình trùng phương có thể có 0, 1, 2, 3 hoặc 4 nghiệm. Ví dụ, $x^4 - x^2 = 0$ cho $t = 0$ hoặc $t = 1$, và do đó có ba nghiệm $0$, $1$, $-1$. Còn $x^4 + x^2 = 0$ cho $t = 0$ hoặc $t = -1$, và do đó có một nghiệm $0$.

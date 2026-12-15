@@ -67,7 +67,7 @@ Một số thẻ cho trò chơi: thẻ phân số tô màu, thẻ số màu tr�
 :::
 
 1. Úp ba chồng thẻ xuống.
-2. Người chơi thứ nhất lấy một thẻ từ mỗi chồng. Người chơi đó đặt một bài toán với phân số, số và câu hỏi. Ví dụ, với $\frac{2}{3}$, 30 và “Tìm cái nguyên”: "Ben ăn $\frac{2}{3}$ số quả nho. Ben ăn 30 quả nho. Lúc đầu có bao nhiêu quả nho?"
+2. Người chơi thứ nhất lấy một thẻ từ mỗi chồng. Người chơi đó đặt một bài toán với phân số, số và câu hỏi. Ví dụ, với $\frac{2}{3}$, 30 và “Tìm cái nguyên”: “Ben ăn $\frac{2}{3}$ số quả nho. Ben ăn 30 quả nho. Lúc đầu có bao nhiêu quả nho?”
 3. Người chơi thứ hai giải bài toán theo bốn bước. Mô hình thanh phải được vẽ trên giấy.
 4. Người chơi thứ nhất kiểm tra kết quả với bài toán. Một kết quả đúng với một thanh đúng được 2 điểm. Nếu bài toán không có kết quả là số tự nhiên, người chơi thứ hai được 1 điểm, và người chơi thứ nhất đặt một bài toán mới.
 5. Đổi vai. Sau khi mỗi người đặt 6 bài toán, người chơi có nhiều điểm hơn thắng.

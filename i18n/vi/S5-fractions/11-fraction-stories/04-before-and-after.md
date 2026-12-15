@@ -33,7 +33,7 @@ Phần còn lại là $1 - \frac{a}{b}$ của cái nguyên. Phần thứ hai là
 :::
 
 ::: pitfall pit:fst-rest-not-whole (Phần còn lại không phải là cái nguyên)
-"$\frac{1}{4}$ phần còn lại“ không phải là ”$\frac{1}{4}$ số tem". Nếu bạn tìm $\frac{1}{4}$ của 48, bạn được 12, và kết quả đó sai. Phần của Lan là một phần của 32 con tem còn lại, không phải một phần của 48 con tem.
+“$\frac{1}{4}$ phần còn lại” không phải là “$\frac{1}{4}$ số tem”. Nếu bạn tìm $\frac{1}{4}$ của 48, bạn được 12, và kết quả đó sai. Phần của Lan là một phần của 32 con tem còn lại, không phải một phần của 48 con tem.
 :::
 
 ## Tính ngược từ cuối

@@ -63,7 +63,7 @@ Viết vế trái thành $(x + 1)(x + 1)$. Theo @prop:zp-cancel, $x + 1 = 4$ ho�
 
 Tính chất tích bằng không chỉ nói về số 0. Hãy xem phương trình
 $$ (x - 2)(x + 3) = 6. $$
-Một học sinh bắt chước phương pháp của Mục 1 viết "$x - 2 = 6$ hoặc $x + 3 = 6$", và được 8 và 3. Hãy thử chúng. Với $x = 8$, tích là $6 \cdot 11 = 66$, không phải 6. Với $x = 3$, tích là $1 \cdot 6 = 6$, nên 3 là một nghiệm. Nhưng đây là may mắn, không phải lập luận: một tích bằng 6 không cho ta biết một thừa số bằng 6. Tích đó có thể là $2 \cdot 3$, hoặc $12 \cdot \frac{1}{2}$, hoặc $(-1) \cdot (-6)$, v.v.
+Một học sinh bắt chước phương pháp của Mục 1 viết “$x - 2 = 6$ hoặc $x + 3 = 6$”, và được 8 và 3. Hãy thử chúng. Với $x = 8$, tích là $6 \cdot 11 = 66$, không phải 6. Với $x = 3$, tích là $1 \cdot 6 = 6$, nên 3 là một nghiệm. Nhưng đây là may mắn, không phải lập luận: một tích bằng 6 không cho ta biết một thừa số bằng 6. Tích đó có thể là $2 \cdot 3$, hoặc $12 \cdot \frac{1}{2}$, hoặc $(-1) \cdot (-6)$, v.v.
 
 Phương pháp an toàn trước hết làm cho vế phải bằng 0:
 $$ x^2 + x - 6 = 6, \qquad x^2 + x - 12 = 0, \qquad (x + 4)(x - 3) = 0. $$
@@ -76,7 +76,7 @@ Vậy $x = -4$ hoặc $x = 3$. Thử lại $x = -4$: $(-6) \cdot (-1) = 6$. Họ
 :::
 
 ::: pitfall pit:zp-not-zero (Chỉ một tích bằng không mới tách được)
-Từ $PQ = 6$, bạn không thể nói "$P = 6$ hoặc $Q = 6$". Tính chất tích bằng không chỉ tách một tích khi tích đó bằng 0. Trước hết hãy chuyển mọi hạng tử sang một vế để vế kia bằng 0, rồi khai triển và phân tích thành nhân tử lại.
+Từ $PQ = 6$, bạn không thể nói “$P = 6$ hoặc $Q = 6$”. Tính chất tích bằng không chỉ tách một tích khi tích đó bằng 0. Trước hết hãy chuyển mọi hạng tử sang một vế để vế kia bằng 0, rồi khai triển và phân tích thành nhân tử lại.
 :::
 
 ## Bình phương hai vế

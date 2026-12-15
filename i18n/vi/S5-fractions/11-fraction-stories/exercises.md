@@ -55,7 +55,7 @@ Trong một lớp học, $\frac{1}{3}$ số học sinh đi bộ đến trường
 :::
 
 ::: exercise exr:fst-error {level=2}
-Một bài toán nói: "$\frac{2}{5}$ số hạt cườm trong một cái hộp màu đỏ. Có 12 hạt cườm đỏ. Trong hộp có bao nhiêu hạt cườm?" Ben viết $\frac{2}{5} \times 12 = \frac{24}{5}$. Hãy tìm lỗi của Ben bằng một mô hình thanh. Sau đó tìm kết quả đúng.
+Một bài toán nói: “$\frac{2}{5}$ số hạt cườm trong một cái hộp màu đỏ. Có 12 hạt cườm đỏ. Trong hộp có bao nhiêu hạt cườm?” Ben viết $\frac{2}{5} \times 12 = \frac{24}{5}$. Hãy tìm lỗi của Ben bằng một mô hình thanh. Sau đó tìm kết quả đúng.
 :::
 
 ::: exercise exr:fst-equal-parts {level=3}
@@ -75,12 +75,12 @@ Một cái bình chứa nước quả đến $\frac{2}{5}$ bình. Sau khi Ben th
 :::
 
 ::: exercise exr:fst-polya {level=3}
-Hãy đọc ghi chú lịch sử. Dùng lời khuyên của Pólya cho bài toán này: "$\frac{2}{3}$ của một số bằng $\frac{3}{5}$ của 50. Tìm số đó." Bạn giải bài toán dễ hơn nào trước?
+Hãy đọc ghi chú lịch sử. Dùng lời khuyên của Pólya cho bài toán này: “$\frac{2}{3}$ của một số bằng $\frac{3}{5}$ của 50. Tìm số đó.” Bạn giải bài toán dễ hơn nào trước?
 :::
 
 ## Cùng trao đổi
 
 - Hãy kể cho một người lớn nghe bài toán về Kim ở đầu chương. Hãy chỉ ra vì sao câu trả lời của Ben sai, và thanh đã giúp Lan như thế nào.
-- Hãy đặt một bài toán so sánh về gia đình bạn, như "chiều cao của chị mình bằng $\frac{2}{3}$ chiều cao của bố". Hãy đề nghị một người lớn vẽ các thanh.
+- Hãy đặt một bài toán so sánh về gia đình bạn, như “chiều cao của chị mình bằng $\frac{2}{3}$ chiều cao của bố”. Hãy đề nghị một người lớn vẽ các thanh.
 - Vì sao các đơn vị của một mô hình thanh phải có cùng độ dài? Điều gì sai nếu chúng không cùng độ dài?
 - Hãy hỏi một người lớn xem họ giải những bài toán như thế này như thế nào. Họ có dùng phương trình không? Hãy cho họ xem mô hình thanh.

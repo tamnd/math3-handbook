@@ -10,7 +10,7 @@ Một thang máy ở tầng 2. Nó đi xuống 5 tầng. Bây giờ nó ở đâ
 
 ## Bắt đầu, di chuyển, kết thúc
 
-Ở Chương 1 bạn đã gặp mức thay đổi có dấu: thay đổi đi lên là số dương, và thay đổi đi xuống là số âm. Một tổng ghép một điểm bắt đầu với một mức thay đổi. Ta đọc $a + b$ là "bắt đầu tại $a$ và di chuyển một đoạn $b$". Trên một trục số nằm ngang, phía trên trở thành bên phải và phía dưới trở thành bên trái.
+Ở Chương 1 bạn đã gặp mức thay đổi có dấu: thay đổi đi lên là số dương, và thay đổi đi xuống là số âm. Một tổng ghép một điểm bắt đầu với một mức thay đổi. Ta đọc $a + b$ là “bắt đầu tại $a$ và di chuyển một đoạn $b$”. Trên một trục số nằm ngang, phía trên trở thành bên phải và phía dưới trở thành bên trái.
 
 1. Nếu $b$ là số dương, di chuyển $b$ đơn vị sang phải.
 2. Nếu $b$ là số âm, di chuyển $\lvert b \rvert$ đơn vị sang trái.
@@ -32,7 +32,7 @@ Ta đặt một số âm trong dấu ngoặc khi nó đứng sau dấu của m�
 :::
 
 ::: example ex:iad-moves-non (Một phản ví dụ)
-Leo nói: "$2 + (-5)$ bằng 7, vì mình thấy một số 2, một số 5 và một dấu cộng." Nhưng số 5 là một lần di chuyển sang trái, chứ không phải sang phải. Di chuyển 5 đơn vị sang trái từ 2 thì dừng ở $-3$, chứ không phải ở 7. Dấu của số thứ hai quyết định hướng của lần di chuyển.
+Leo nói: “$2 + (-5)$ bằng 7, vì mình thấy một số 2, một số 5 và một dấu cộng.” Nhưng số 5 là một lần di chuyển sang trái, chứ không phải sang phải. Di chuyển 5 đơn vị sang trái từ 2 thì dừng ở $-3$, chứ không phải ở 7. Dấu của số thứ hai quyết định hướng của lần di chuyển.
 :::
 
 ## Lớn hơn hay nhỏ hơn

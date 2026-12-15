@@ -73,6 +73,6 @@ Hai cách pha $1 : 2$ và $11 : 12$ chênh nhau 10 ở mỗi số hạng. Nhưng
 ::: check chk:eqr-same-mix
 1. Viết ba tỉ số bằng $3 : 5$.
 2. $4 : 10$ có bằng $6 : 15$ không? Hãy cho biết hệ số phóng, hoặc chỉ ra rằng không có hệ số phóng nào.
-3. Leo nói: "$5 : 8$ bằng $7 : 10$, vì mình đã cộng 2 vào mỗi số hạng." Leo nói đúng không? Hãy giải thích.
+3. Leo nói: “$5 : 8$ bằng $7 : 10$, vì mình đã cộng 2 vào mỗi số hạng.” Leo nói đúng không? Hãy giải thích.
 4. Một công thức dùng 3 quả trứng cho mỗi 2 cốc bột mì. 4.5 quả trứng cho mỗi 3 cốc bột mì có phải là cùng công thức đó không?
 :::

@@ -125,7 +125,7 @@ Từ $x^2 = 16$, nhiều học sinh chỉ viết $x = 4$. Nhưng $(-4)^2 = 16$ c
 :::
 
 ::: pitfall pit:zp-standard-first (Phân tích dạng chuẩn thành nhân tử)
-Trong $x^2 + 2x = 24$, vế trái phân tích được thành $x(x + 2)$, nhưng điều này không giúp ích: vế phải là 24, không phải 0. Luôn đưa về dạng "đa thức $= 0$" trước khi phân tích thành nhân tử. Mục 3 chỉ ra điều gì sai nếu không làm vậy.
+Trong $x^2 + 2x = 24$, vế trái phân tích được thành $x(x + 2)$, nhưng điều này không giúp ích: vế phải là 24, không phải 0. Luôn đưa về dạng “đa thức $= 0$” trước khi phân tích thành nhân tử. Mục 3 chỉ ra điều gì sai nếu không làm vậy.
 :::
 
 ::: check chk:zp-quadratic

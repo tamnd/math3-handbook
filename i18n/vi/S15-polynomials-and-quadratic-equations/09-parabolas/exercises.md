@@ -49,7 +49,7 @@ Tìm phương trình $y = a(x - h)^2 + k$ của parabol.
 :::
 
 ::: exercise exr:par-error {level=2}
-Một học sinh tìm đỉnh của $y = 2x^2 + 8x + 3$ như sau: "$x = \frac{8}{2 \cdot 2} = 2$, và $y = 8 + 16 + 3 = 27$. Đỉnh là $(2, 27)$." Hãy tìm lỗi, và cho đỉnh đúng. Sau đó kiểm tra câu trả lời của bạn bằng dạng hoàn thành bình phương.
+Một học sinh tìm đỉnh của $y = 2x^2 + 8x + 3$ như sau: “$x = \frac{8}{2 \cdot 2} = 2$, và $y = 8 + 16 + 3 = 27$. Đỉnh là $(2, 27)$.” Hãy tìm lỗi, và cho đỉnh đúng. Sau đó kiểm tra câu trả lời của bạn bằng dạng hoàn thành bình phương.
 :::
 
 ::: exercise exr:par-from-roots {level=2}

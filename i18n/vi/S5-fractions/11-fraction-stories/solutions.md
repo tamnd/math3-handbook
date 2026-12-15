@@ -37,7 +37,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:fst-read-bars
-Các bài toán có thể khác nhau. (a) Ví dụ: "Ben có 36 quả nho. Ben ăn $\frac{3}{4}$ số quả nho đó. Ben ăn bao nhiêu quả?“ Một đơn vị là 9, nên ? là 27. (b) Ví dụ: ”Lan cho đi $\frac{2}{5}$ số hạt cườm của mình, và đó là 10 hạt cườm. Lúc đầu Lan có bao nhiêu hạt cườm?“ Một đơn vị là 5, nên ? là 25. (c) Ví dụ: ”A bằng $\frac{2}{5}$ của B, và B nhiều hơn A là 15." Ba đơn vị là 15, nên 1 đơn vị là 5. A là 10 và B là 25.
+Các bài toán có thể khác nhau. (a) Ví dụ: “Ben có 36 quả nho. Ben ăn $\frac{3}{4}$ số quả nho đó. Ben ăn bao nhiêu quả?” Một đơn vị là 9, nên ? là 27. (b) Ví dụ: “Lan cho đi $\frac{2}{5}$ số hạt cườm của mình, và đó là 10 hạt cườm. Lúc đầu Lan có bao nhiêu hạt cườm?” Một đơn vị là 5, nên ? là 25. (c) Ví dụ: “A bằng $\frac{2}{5}$ của B, và B nhiều hơn A là 15.” Ba đơn vị là 15, nên 1 đơn vị là 5. A là 10 và B là 25.
 :::
 
 ::: solution exr:fst-part

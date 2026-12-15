@@ -12,7 +12,7 @@ George Pólya sinh ở Budapest năm 1887 và mất ở Palo Alto, bang Californ
 
 ## Tiếp theo là gì
 
-Ở S6 bạn giải cùng các loại bài toán này với số thập phân và tỉ số phần trăm: "$\frac{3}{5}$ số học sinh“ trở thành ”60% số học sinh“, và mô hình thanh dùng theo cùng một cách. Ở S9 các bài toán so sánh của chương này trở thành tỉ số: ”Số lượng của Ben bằng $\frac{3}{5}$ số lượng của Kim" là tỉ số $3 : 5$. Ở S11 bạn viết phương trình cho các bài toán. Một đơn vị của thanh trở thành một chữ cái: nếu một đơn vị là $u$, thì bài toán của @fig:fst-compare nói rằng $5u - 3u = 12$.
+Ở S6 bạn giải cùng các loại bài toán này với số thập phân và tỉ số phần trăm: “$\frac{3}{5}$ số học sinh” trở thành “60% số học sinh”, và mô hình thanh dùng theo cùng một cách. Ở S9 các bài toán so sánh của chương này trở thành tỉ số: “Số lượng của Ben bằng $\frac{3}{5}$ số lượng của Kim” là tỉ số $3 : 5$. Ở S11 bạn viết phương trình cho các bài toán. Một đơn vị của thanh trở thành một chữ cái: nếu một đơn vị là $u$, thì bài toán của @fig:fst-compare nói rằng $5u - 3u = 12$.
 
 ## Dành cho người lớn đọc sách cùng trẻ
 

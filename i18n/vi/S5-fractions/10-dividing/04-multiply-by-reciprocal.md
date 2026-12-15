@@ -40,9 +40,9 @@ Tìm $\frac{3}{5} \div \frac{3}{10}$. Nhân với số nghịch đảo: $\frac{3
 
 ## Một bài toán cho một phép chia
 
-Trong một nghiên cứu về giáo viên, Liping Ma đã đề nghị họ tính $1\frac{3}{4} \div \frac{1}{2}$ và đặt một bài toán cho phép chia đó [@ma1999, Chapter 3]. Nhiều người tìm ra kết quả bằng quy tắc. Nhưng nhiều bài toán của họ là bài toán cho một phép chia khác, như "chia $1\frac{3}{4}$ cái bánh pizza cho 2 người". Bài toán đó là $1\frac{3}{4} \div 2$.
+Trong một nghiên cứu về giáo viên, Liping Ma đã đề nghị họ tính $1\frac{3}{4} \div \frac{1}{2}$ và đặt một bài toán cho phép chia đó [@ma1999, Chapter 3]. Nhiều người tìm ra kết quả bằng quy tắc. Nhưng nhiều bài toán của họ là bài toán cho một phép chia khác, như “chia $1\frac{3}{4}$ cái bánh pizza cho 2 người”. Bài toán đó là $1\frac{3}{4} \div 2$.
 
-Một bài toán đúng hỏi trong $1\frac{3}{4}$ có bao nhiêu nửa. Ví dụ: "Kim có $1\frac{3}{4}$ kg gạo. Kim cho $\frac{1}{2}$ kg vào mỗi túi. Kim đổ đầy được bao nhiêu túi?" Hãy nhìn @fig:fdiv-ma. Mỗi nửa là 2 phần tư. Có 3 nửa đủ, và còn lại 1 phần tư. Phần tư đó là một nửa của một nửa.
+Một bài toán đúng hỏi trong $1\frac{3}{4}$ có bao nhiêu nửa. Ví dụ: “Kim có $1\frac{3}{4}$ kg gạo. Kim cho $\frac{1}{2}$ kg vào mỗi túi. Kim đổ đầy được bao nhiêu túi?” Hãy nhìn @fig:fdiv-ma. Mỗi nửa là 2 phần tư. Có 3 nửa đủ, và còn lại 1 phần tư. Phần tư đó là một nửa của một nửa.
 
 ::: figure fig:fdiv-ma {fig=s5-div-ma width=0.9}
 $1\frac{3}{4}$ chia thành các nửa: 3 nửa và $\frac{1}{2}$ của một nửa.

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Kim có một số nhãn dán. Kim cho Ben $\frac{2}{5}$ số nhãn dán đó. Kim đã cho Ben 12 nhãn dán. Lúc đầu Kim có bao nhiêu nhãn dán?
 
-Ben có ngay một câu trả lời. "Bài toán có $\frac{2}{5}$ và 12, nên mình tìm $\frac{2}{5}$ của 12." Nhưng $\frac{2}{5}$ của 12 nhỏ hơn 5, mà Kim đã cho đi 12 nhãn dán. Vậy Kim đã có nhiều hơn 12 nhãn dán. Câu trả lời của Ben không thể đúng.
+Ben có ngay một câu trả lời. “Bài toán có $\frac{2}{5}$ và 12, nên mình tìm $\frac{2}{5}$ của 12.” Nhưng $\frac{2}{5}$ của 12 nhỏ hơn 5, mà Kim đã cho đi 12 nhãn dán. Vậy Kim đã có nhiều hơn 12 nhãn dán. Câu trả lời của Ben không thể đúng.
 
 Lan vẽ một thanh cho tất cả nhãn dán của Kim. Lan chia thanh thành 5 đơn vị bằng nhau và tô màu 2 đơn vị cho Ben. Hãy nhìn @fig:fst-opening.
 
@@ -27,7 +27,7 @@ Bây giờ hình vẽ cho Lan biết phải làm gì. Hai đơn vị là 12 nhã
 - giải một bài toán theo bốn bước: đọc, vẽ, tính và kiểm tra;
 - vẽ mô hình thanh cho một phần của cái nguyên, và tìm phần, cái nguyên hoặc phần còn lại;
 - vẽ hai thanh để so sánh hai lượng;
-- vẽ một thanh cho bài toán có một lượng thay đổi, như "bạn ấy tiêu $\frac{1}{3}$, rồi tiêu $\frac{1}{4}$ phần còn lại";
+- vẽ một thanh cho bài toán có một lượng thay đổi, như “bạn ấy tiêu $\frac{1}{3}$, rồi tiêu $\frac{1}{4}$ phần còn lại”;
 - dùng các đơn vị bằng nhau cho các bài toán khó hơn, khi hai phân số nói về cùng một lượng.
 
 ## Trước khi bắt đầu

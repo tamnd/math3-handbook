@@ -35,7 +35,7 @@ Các số $-7$, $0$, $15$ và $-100$ là số nguyên. Số $-2.5$ không phải
 :::
 
 ::: example ex:bz-not-integer (Một phản ví dụ)
-Leo nói: "$-\tfrac{8}{4}$ không phải số nguyên, vì nó là một phân số." Nhưng $\tfrac{8}{4} = 2$, nên $-\tfrac{8}{4} = -2$, là một số nguyên. Một số là số nguyên là do vị trí của nó trên trục số, chứ không phải do cách ta viết nó.
+Leo nói: “$-\tfrac{8}{4}$ không phải số nguyên, vì nó là một phân số.” Nhưng $\tfrac{8}{4} = 2$, nên $-\tfrac{8}{4} = -2$, là một số nguyên. Một số là số nguyên là do vị trí của nó trên trục số, chứ không phải do cách ta viết nó.
 :::
 
 ## Đếm sang phải

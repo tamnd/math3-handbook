@@ -54,7 +54,7 @@ Giải mỗi phương trình. Trước hết hãy đưa nó về dạng chuẩn.
 :::
 
 ::: exercise exr:zp-find-error {level=2}
-Một học sinh giải $(x - 1)(x + 4) = 6$ như sau: "$x - 1 = 6$ hoặc $x + 4 = 6$, nên $x = 7$ hoặc $x = 2$." Hãy thử lại cả hai số. Sau đó giải phương trình cho đúng. Vì sao một trong hai số của học sinh lại đúng?
+Một học sinh giải $(x - 1)(x + 4) = 6$ như sau: “$x - 1 = 6$ hoặc $x + 4 = 6$, nên $x = 7$ hoặc $x = 2$.” Hãy thử lại cả hai số. Sau đó giải phương trình cho đúng. Vì sao một trong hai số của học sinh lại đúng?
 :::
 
 ::: exercise exr:zp-divide-error {level=2}

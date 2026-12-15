@@ -6,11 +6,11 @@ translator: agent
 reviewed_by: ""
 ---
 
-Sáng thứ Ba nhiệt độ là $-7$ °C, và sáng Chủ Nhật nhiệt độ là $-2$ °C. Buổi sáng nào lạnh hơn? Bạn biết câu trả lời nhờ nhiệt kế: $-7$ °C ở xa dưới không độ hơn, nên sáng thứ Ba lạnh hơn. Leo không chắc chắn. Bạn ấy nói: "7 lớn hơn 2, nên $-7$ lớn hơn $-2$.“ Ai đúng, và ”lớn hơn" có nghĩa là gì với các [[negative-number|số âm]]?
+Sáng thứ Ba nhiệt độ là $-7$ °C, và sáng Chủ Nhật nhiệt độ là $-2$ °C. Buổi sáng nào lạnh hơn? Bạn biết câu trả lời nhờ nhiệt kế: $-7$ °C ở xa dưới không độ hơn, nên sáng thứ Ba lạnh hơn. Leo không chắc chắn. Bạn ấy nói: “7 lớn hơn 2, nên $-7$ lớn hơn $-2$.” Ai đúng, và “lớn hơn” có nghĩa là gì với các [[negative-number|số âm]]?
 
 ## Bên trái thì nhỏ hơn
 
-Với các số bằng 0 hoặc lớn hơn 0, bạn đã biết rằng một số nhỏ hơn một số khác khi nó nằm bên trái số kia trên trục số. Ta giữ quy tắc này cho mọi số. Trong hai số trên trục số, số bên trái nhỏ hơn số bên phải, và số bên phải lớn hơn. Ta viết $a < b$ cho "$a$ nhỏ hơn $b$" và $b > a$ cho "$b$ lớn hơn $a$". Hai phát biểu này nói cùng một điều.
+Với các số bằng 0 hoặc lớn hơn 0, bạn đã biết rằng một số nhỏ hơn một số khác khi nó nằm bên trái số kia trên trục số. Ta giữ quy tắc này cho mọi số. Trong hai số trên trục số, số bên trái nhỏ hơn số bên phải, và số bên phải lớn hơn. Ta viết $a < b$ cho “$a$ nhỏ hơn $b$” và $b > a$ cho “$b$ lớn hơn $a$”. Hai phát biểu này nói cùng một điều.
 
 Trên nhiệt kế, bên trái trở thành phía dưới. Nhiệt độ thấp hơn là số nhỏ hơn, và nhiệt độ cao hơn là số lớn hơn. @fig:bz-order cho thấy $-7$ và $-2$. Điểm $-7$ nằm bên trái $-2$, nên $-7 < -2$. Leo sai: $-7$ là số nhỏ hơn, và sáng thứ Ba là buổi sáng lạnh hơn.
 
@@ -79,7 +79,7 @@ Các số nguyên nằm giữa $-3$ và $4$: sáu chấm $-2$, $-1$, $0$, $1$, $
 :::
 
 ::: pitfall pit:bz-digits (Đừng so sánh các chữ số)
-"$-7 > -2$ vì $7 > 2$" là lỗi hay gặp nhất với số âm. Lỗi này so sánh khoảng cách tới 0, chứ không so sánh các số. Thay vào đó, bạn hãy hỏi: số nào nằm xa hơn về bên trái trên trục số? Nhiệt độ nào lạnh hơn? Nhiệt độ lạnh hơn là số nhỏ hơn.
+“$-7 > -2$ vì $7 > 2$” là lỗi hay gặp nhất với số âm. Lỗi này so sánh khoảng cách tới 0, chứ không so sánh các số. Thay vào đó, bạn hãy hỏi: số nào nằm xa hơn về bên trái trên trục số? Nhiệt độ nào lạnh hơn? Nhiệt độ lạnh hơn là số nhỏ hơn.
 :::
 
 ::: check chk:bz-order-on-the-line
