@@ -1,0 +1,9 @@
+title: "Phân số trên trục số"
+budget: 19
+concepts: [unit-segment]
+figures: [s5-line-opening, s5-line-unit-segment, s5-line-strip-to-line, s5-line-count-steps, s5-line-quarters-past-one, s5-line-thirds-to-three, s5-line-over-one, s5-line-ruler, s5-line-jug-and-hour, s5-line-place-three-fifths, s5-line-estimate, s5-line-between-wholes, s5-line-game, s5-line-practice-points, s5-line-practice-missing]
+sources: [wu2011, vandewalle2019, siegler2010, wallis1685, ifrah2000]
+source: content/S5-fractions/02-number-line/chapter.yaml
+source_hash: "74ba7dcc"
+translator: agent
+reviewed_by: ""
