@@ -75,7 +75,7 @@ $$ \iint_R (x - y)^2 \sin^2(x + y) \, dA = \frac12 \int_{-\pi}^{\pi} u^2 \, du \
 
 ::: solution exr:cov-ellipsoid
 1. The map $\boldsymbol{\Phi}(r, \theta) = (ar\cos\theta, \, br\sin\theta)$ has the Jacobian determinant $abr$. It maps the rectangle $[0, 1] \times [0, 2\pi]$ onto the ellipse and satisfies the conditions of @cor:cov-boundary, so the area is $\int_0^{2\pi} \int_0^1 abr \, dr \, d\theta = \pi ab$, as in @ex:cov-ellipse.
-2. The diagonal matrix with the entries $a, b, c$ maps the unit ball onto the ellipsoid, because $(au, bv, cw)$ satisfies the equation exactly when $u^2 + v^2 + w^2 \le 1$. By @thm:linear-change-volume the volume is $abc \cdot \frac43 \pi = \frac43 \pi abc$.
+2. The diagonal matrix with the entries $a, b, c$ maps the unit ball onto the ellipsoid, because $(au, bv, cw)$ satisfies the inequality of the ellipsoid exactly when $u^2 + v^2 + w^2 \le 1$. By @thm:linear-change-volume the volume is $abc \cdot \frac43 \pi = \frac43 \pi abc$.
 3. Write $A = Q \Lambda Q^{\mathsf T}$ with $Q$ orthogonal and $\Lambda$ diagonal with the eigenvalues $\lambda_1, \lambda_2 > 0$, and let $B = Q \Lambda^{-1/2}$. For $\mathbf{x} = B\mathbf{u}$ we get $\mathbf{x} \cdot A\mathbf{x} = \mathbf{u} \cdot \Lambda^{-1/2} \Lambda \Lambda^{-1/2} \mathbf{u} = \lVert \mathbf{u} \rVert^2$. So $B$ maps the unit disc onto the ellipse, and the area is $|\det B| \, \pi = \pi / \sqrt{\lambda_1 \lambda_2} = \pi / \sqrt{\det A}$.
 :::
 
@@ -92,7 +92,7 @@ and $k = I / (mR^2) = \frac{4}{45} \cdot 3 = \frac{4}{15} \approx 0.267$. This i
 2. $2\pi \bar y A = 2\pi \cdot \frac{4R}{3\pi} \cdot \frac{\pi R^2}{2} = \frac43 \pi R^3$, the volume of the ball (@ex:cov-ball-volume).
 3. Use the coordinates $(x, r, \theta) \mapsto (x, r\cos\theta, r\sin\theta)$, the cylindrical coordinates with the $x$-axis as the axis. Their Jacobian determinant is $r$, as for the map of @eq:cov-cylindrical with the roles of the axes changed. The solid $S$ is the image of $D \times [0, 2\pi]$, where $(x, r)$ runs over $D$ and $r$ plays the role of $y$. So
 $$ v(S) = \int_0^{2\pi} \iint_D r \, dA \, d\theta = 2\pi \iint_D y \, dA = 2\pi \bar y \, v(D) . $$
-The map is not one to one where $r = 0$ and where $\theta \in \{0, 2\pi\}$, but these points lie on the boundary of the box or on a set of content zero, so @cor:cov-boundary applies.
+The map is not one to one where $r = 0$ and where $\theta \in \{0, 2\pi\}$, but these points lie on the boundary of $D \times [0, 2\pi]$, a set of content zero, so @cor:cov-boundary applies.
 :::
 
 ::: solution exr:cov-ball-recursion
