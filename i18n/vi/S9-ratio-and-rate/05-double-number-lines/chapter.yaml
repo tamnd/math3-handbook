@@ -1,0 +1,9 @@
+title: "Trục số kép"
+budget: 20
+concepts: [double-number-line, conversion-factor]
+figures: [s9-dnl-opening, s9-dnl-uneven, s9-dnl-build, s9-dnl-steps, s9-dnl-strategies, s9-dnl-part-step, s9-dnl-km-m, s9-dnl-hours, s9-dnl-speed, s9-dnl-three-tools]
+sources: [rusczyk2011, wu2016, lang1971, vandewalle2019]
+source: content/S9-ratio-and-rate/05-double-number-lines/chapter.yaml
+source_hash: "6c13a092"
+translator: agent
+reviewed_by: ""
