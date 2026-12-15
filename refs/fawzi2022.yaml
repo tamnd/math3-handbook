@@ -1,0 +1,11 @@
+key: fawzi2022
+type: article
+authors: [Alhussein Fawzi, Matej Balog, Aja Huang, Thomas Hubert, Bernardino Romera-Paredes, Mohammadamin Barekatain, Alexander Novikov, Francisco J. R. Ruiz, Julian Schrittwieser, Grzegorz Swirszcz, David Silver, Demis Hassabis, Pushmeet Kohli]
+title: Discovering faster matrix multiplication algorithms with reinforcement learning
+journal: Nature
+volume: 610
+year: 2022
+pages: 47-53
+doi: 10.1038/s41586-022-05172-4
+open: true
+note: A search program trained by reinforcement learning finds low-rank decompositions of matrix multiplication tensors, among them 47 products for 4 by 4 matrices modulo 2.

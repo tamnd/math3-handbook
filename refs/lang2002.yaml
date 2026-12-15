@@ -1,0 +1,12 @@
+key: lang2002
+type: book
+authors: [Serge Lang]
+title: Algebra
+edition: 3
+publisher: Springer
+series: Graduate Texts in Mathematics 211
+year: 2002
+isbn: 978-0-387-95385-4
+doi: 10.1007/978-1-4613-0041-0
+open: false
+note: Revised third edition. Chapter XVI treats the tensor product of modules by its universal property, with extension of the base ring.

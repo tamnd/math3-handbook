@@ -1,0 +1,12 @@
+key: hastad1990
+type: article
+authors: [Johan Håstad]
+title: Tensor rank is NP-complete
+journal: Journal of Algorithms
+volume: 11
+number: 4
+year: 1990
+pages: 644-654
+doi: 10.1016/0196-6774(90)90014-6
+open: false
+note: Proves that deciding whether a three-way table over a finite field has rank at most r is NP-complete, and that the problem over the rationals is NP-hard.

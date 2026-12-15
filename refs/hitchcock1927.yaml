@@ -1,0 +1,11 @@
+key: hitchcock1927
+type: article
+authors: [Frank L. Hitchcock]
+title: The expression of a tensor or a polyadic as a sum of products
+journal: Journal of Mathematics and Physics
+volume: 6
+year: 1927
+pages: 164-189
+doi: 10.1002/sapm192761164
+open: false
+note: Introduces the rank of a tensor with several indices as the least number of products in a sum that gives it.

@@ -1402,3 +1402,71 @@
     en: [discrete Fourier transforms, DFT]
   home: A2/08-complex-inner-products/07-cip-fourier
   prerequisites: [unitary-operator, root-of-unity, fourier-coefficient]
+- id: bilinear-map
+  term:
+    en: bilinear map
+    vi: ánh xạ song tuyến tính
+  forms:
+    en: [bilinear maps, bilinear]
+  home: A2/11-tensor-products/01-tp-problem
+  prerequisites: [linear-map, vector-space]
+  mathlib: LinearMap.mk₂
+- id: tensor-product
+  term:
+    en: tensor product
+    vi: tích tensor
+  forms:
+    en: [tensor products]
+  home: A2/11-tensor-products/02-tp-construction
+  prerequisites: [bilinear-map, vector-space, basis]
+  mathlib: TensorProduct
+- id: pure-tensor
+  term:
+    en: pure tensor
+    vi: tensor thuần
+  forms:
+    en: [pure tensors]
+  home: A2/11-tensor-products/02-tp-construction
+  prerequisites: [tensor-product]
+  mathlib: TensorProduct.tmul
+- id: tensor-rank
+  term:
+    en: tensor rank
+    vi: hạng tensor
+  forms:
+    en: [rank of a tensor]
+  home: A2/11-tensor-products/03-tp-bases
+  prerequisites: [pure-tensor, rank-of-matrix]
+- id: matrix-multiplication-exponent
+  term:
+    en: exponent of matrix multiplication
+    vi: số mũ của phép nhân ma trận
+  home: A2/11-tensor-products/07-tp-rank
+  prerequisites: [tensor-rank, matrix-product]
+- id: kronecker-product
+  term:
+    en: Kronecker product
+    vi: tích Kronecker
+  forms:
+    en: [Kronecker products]
+  home: A2/11-tensor-products/04-tp-kronecker
+  prerequisites: [tensor-product, matrix-product]
+  mathlib: Matrix.kronecker
+- id: tensor-contraction
+  term:
+    en: tensor contraction
+    vi: phép co tensor
+  forms:
+    en: [tensor contractions]
+  home: A2/11-tensor-products/05-tp-hom
+  prerequisites: [tensor-product, trace]
+  mathlib: contractLeft
+- id: complexification
+  term:
+    en: complexification
+    vi: phức hóa
+  forms:
+    en: [complexifications]
+  home: A2/11-tensor-products/06-tp-extension
+  prerequisites: [tensor-product, complex-number, eigenvalue]
+  mathlib: LinearMap.baseChange

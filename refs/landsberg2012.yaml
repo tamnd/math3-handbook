@@ -1,0 +1,11 @@
+key: landsberg2012
+type: book
+authors: [J. M. Landsberg]
+title: "Tensors: Geometry and Applications"
+publisher: American Mathematical Society
+series: Graduate Studies in Mathematics 128
+year: 2012
+isbn: 978-0-8218-6907-9
+doi: 10.1090/gsm/128
+open: false
+note: Rank and border rank of tensors, with a long chapter on the complexity of matrix multiplication.

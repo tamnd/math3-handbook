@@ -519,6 +519,9 @@ symbols:
     meaning: the n-th root of unity \cos(2\pi/n) + i\sin(2\pi/n), in S23 Chapter 10
     concept: root-of-unity
     volume: S23
+    local:
+      - meaning: the exponent of matrix multiplication
+        scope: A2/11-tensor-products
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -1596,4 +1599,25 @@ symbols:
   - latex: 'A^{*}'
     meaning: the conjugate transpose of a complex matrix A
     concept: conjugate-transpose
+    volume: A2
+  # A2 Advanced Linear Algebra, Chapter 11
+  - latex: '. \otimes .'
+    meaning: the tensor product of two spaces, of two vectors or of two linear maps; for two matrices, the Kronecker product
+    concept: tensor-product
+    volume: A2
+  - latex: '. \otimes_{.} .'
+    meaning: the tensor product over the field in the subscript, as V \otimes_{\mathbb{R}} W
+    concept: tensor-product
+    volume: A2
+  - latex: '\operatorname{vec} .'
+    meaning: the column obtained from a matrix by stacking its columns, the first on top
+    concept: kronecker-product
+    volume: A2
+  - latex: '._{\mathbb{C}}'
+    meaning: the complexification of a real vector space or of a real linear map, as V_{\mathbb{C}} and T_{\mathbb{C}}
+    concept: complexification
+    volume: A2
+  - latex: '\langle ., ., . \rangle'
+    meaning: the tensor of matrix multiplication, as \langle m, n, p \rangle for an m by n times an n by p matrix
+    concept: tensor-rank
     volume: A2

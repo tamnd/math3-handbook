@@ -1,0 +1,12 @@
+key: vassilevskawilliams2024
+type: article
+authors: [Virginia Vassilevska Williams, Yinzhan Xu, Zixuan Xu, Renfei Zhou]
+title: "New bounds for matrix multiplication: from alpha to omega"
+journal: "Proceedings of the 2024 Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2024)"
+volume: "2024"
+year: 2024
+pages: 3792-3835
+doi: 10.1137/1.9781611977912.134
+url: https://arxiv.org/abs/2307.07970
+open: true
+note: Proves the bound omega < 2.371552 for the exponent of matrix multiplication by a refined laser method.

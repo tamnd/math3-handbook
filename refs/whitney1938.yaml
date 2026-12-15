@@ -1,0 +1,12 @@
+key: whitney1938
+type: article
+authors: [Hassler Whitney]
+title: Tensor products of Abelian groups
+journal: Duke Mathematical Journal
+volume: 4
+number: 3
+year: 1938
+pages: 495-528
+doi: 10.1215/S0012-7094-38-00442-9
+open: false
+note: Defines the tensor product of two abelian groups as a quotient of a free group, the construction that this chapter uses for vector spaces.
