@@ -1,0 +1,10 @@
+key: alon2016
+type: book
+authors: [Noga Alon, Joel H. Spencer]
+title: The Probabilistic Method
+edition: 4
+publisher: Wiley
+year: 2016
+isbn: 978-1-119-06195-3
+open: false
+note: The standard book on the probabilistic method in combinatorics, from linearity of expectation and the large cut to the deletion method and the local lemma.

@@ -737,3 +737,82 @@
     vi: chỉ số sắc
   home: D1/13-colorings-planar/08-edge-colorings
   prerequisites: [edge-coloring]
+# Chapter 15 Discrete probability
+- id: finite-probability-space
+  term:
+    en: finite probability space
+    vi: không gian xác suất hữu hạn
+  forms:
+    en: [finite probability spaces]
+  home: D1/15-probability/01-finite-spaces
+  prerequisites: [function, finite-set]
+- id: event-finite
+  term:
+    en: event
+    vi: biến cố
+  forms:
+    en: [events]
+  home: D1/15-probability/01-finite-spaces
+  prerequisites: [finite-probability-space, subset]
+- id: conditional-probability-finite
+  term:
+    en: conditional probability
+    vi: xác suất có điều kiện
+  forms:
+    en: [conditional probabilities]
+  home: D1/15-probability/02-conditional-finite
+  prerequisites: [event-finite]
+- id: independent-events-finite
+  term:
+    en: independent
+    vi: độc lập
+  forms:
+    en: [independent events, independence]
+  home: D1/15-probability/03-independence-finite
+  prerequisites: [event-finite]
+- id: random-variable-finite
+  term:
+    en: random variable
+    vi: biến ngẫu nhiên
+  forms:
+    en: [random variables]
+  home: D1/15-probability/04-expectation-finite
+  prerequisites: [finite-probability-space, function]
+- id: indicator-variable
+  term:
+    en: indicator variable
+    vi: biến chỉ báo
+  forms:
+    en: [indicator variables, indicator]
+  home: D1/15-probability/04-expectation-finite
+  prerequisites: [random-variable-finite, event-finite, indicator-function]
+- id: expectation-finite
+  term:
+    en: expectation
+    vi: kỳ vọng
+  forms:
+    en: [expectations, mean, expected value]
+  home: D1/15-probability/04-expectation-finite
+  prerequisites: [random-variable-finite]
+- id: variance-finite
+  term:
+    en: variance
+    vi: phương sai
+  forms:
+    en: [variances]
+  home: D1/15-probability/05-variance-chebyshev
+  prerequisites: [expectation-finite]
+- id: probabilistic-method
+  term:
+    en: probabilistic method
+    vi: phương pháp xác suất
+  home: D1/15-probability/07-probabilistic-method
+  prerequisites: [expectation-finite]
+- id: graph-cut
+  term:
+    en: cut
+    vi: lát cắt
+  forms:
+    en: [cuts]
+  home: D1/15-probability/07-probabilistic-method
+  prerequisites: [simple-graph, subset]

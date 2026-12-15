@@ -1,0 +1,12 @@
+key: hoare1962
+type: article
+authors: [C. A. R. Hoare]
+title: Quicksort
+venue: The Computer Journal
+volume: "5"
+number: "1"
+pages: 10-16
+year: 1962
+doi: 10.1093/comjnl/5.1.10
+open: false
+note: Describes the quicksort algorithm, with the partition of a list around a pivot and an analysis of its average number of comparisons.
