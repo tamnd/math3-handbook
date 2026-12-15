@@ -20,7 +20,7 @@ The times and the distances in @fig:spd-steady are in the ratio $1 : 60$. Each h
 Something moves at a **steady speed** when the time and the distance stay in one ratio for every part of the trip: in equal times it goes equal distances. Its **speed** is then the distance that it goes in one unit of time.
 :::
 
-So a speed is a unit rate, as in Chapter 3: a rate of distance to time, for one unit of time. We write a speed with the unit of distance, a slash and the unit of time. The car goes 60 km in each hour, so its speed is 60 km/h, read "60 kilometres per hour". The word "per" means "in each" or "for each". Mai runs 200 m in each minute, so her speed is 200 m/min, read "200 metres per minute".
+So a speed is a [[unit-rate]], as in Chapter 3: a [[rate]] of distance to time, for one unit of time. We write a speed with the unit of distance, a slash and the unit of time. The car goes 60 km in each hour, so its speed is 60 km/h, read "60 kilometres per hour". The word "per" means "in each" or "for each". Mai runs 200 m in each minute, so her speed is 200 m/min, read "200 metres per minute".
 
 ::: example ex:spd-speeds (Steady speeds)
 - In @fig:spd-opening Mai walks 0.24 km in each 3 minutes. In 15 minutes she makes 5 such steps and goes 1.2 km. In one minute she goes $1.2 \div 15 = 0.08$ km, which is 80 m. Her speed is 80 m/min.
