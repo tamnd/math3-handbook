@@ -12,7 +12,7 @@ In S2 you used a number line from 0 to 1000. For bigger numbers we choose a bigg
 Three number lines. Top: 0 to $10\,000$, a tick at each thousand and a short tick at each 500. Dots at 4000 and 7500. Middle: 3000 to 4000, a tick at each hundred. A dot at 3600. Bottom: 0 to $1\,000\,000$, a tick at each hundred thousand. A dot at $500\,000$.
 :::
 
-The top line goes from 0 to $10\,000$. There are 10 steps, so each step is 1000. The dot at 4000 is 4 steps from 0. The dot at 7500 is halfway between 7000 and 8000, on a short tick.
+The top line goes from 0 to $10\,000$. There are 10 steps, so each step is 1000. The dot at 7500 is halfway between 7000 and 8000, on a short tick.
 
 The middle line shows only one step of the top line, from 3000 to 4000. It is cut into 10 steps again, so each step is now 100. The dot is 6 steps after 3000, so it is at 3600.
 
@@ -28,13 +28,7 @@ A number line goes from 0 to $50\,000$. It has 10 equal steps. (a) What is one s
 
 ## Count on in thousands
 
-Start at 7400 and count on in thousands: 8400, 9400, $10\,400$. Look at @fig:mil-jumps. Each hop is 1000. The hundreds, tens and ones stay the same: each number ends in 400.
-
-::: figure fig:mil-jumps {fig=s4-mil-jumps width=1}
-A number line from 7000 to $11\,000$. Three hops of 1000 go from 7400 to 8400, then to 9400, then to $10\,400$.
-:::
-
-When you add 1000, only the thousands digit goes up by 1. After 9 thousands, the 10 thousands make a new place: 9400 and 1000 more is $10\,400$. In the same way, when you add $10\,000$, only the ten thousands digit goes up by 1: $34\,500$, $44\,500$, $54\,500$.
+Start at 7400 and count on in thousands: 8400, 9400, $10\,400$. Each step is 1000, and each number ends in 400. When you add 1000, only the thousands digit goes up by 1. After 9 thousands, the 10 thousands make a new place: 9400 and 1000 more is $10\,400$. In the same way, when you add $10\,000$, only the ten thousands digit goes up by 1: $34\,500$, $44\,500$, $54\,500$.
 
 To count back, take away one each time: 6250, 5250, 4250, 3250.
 

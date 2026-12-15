@@ -37,9 +37,7 @@ The shapes come in threes: a cube, a rod, a flat, then a cube again. So the plac
 
 ## Kim's box
 
-Now go back to Kim's question. One big cube is 10 cm on each side. The cube of a million has 10 big cubes along each edge, so each edge is $10 \times 10 = 100$ cm, which is 1 m. Kim's box is 1 m long, 1 m wide and 1 m high. So a million small cubes fill her box exactly.
-
-Ben was right that it fits. Lan was right that a million is big: it is a thousand times as many cubes as the big cube in Ben's hand.
+Now go back to Kim's question. One big cube is 10 cm on each side, so the cube of a million is $10 \times 10 = 100$ cm, or 1 m, on each side. A million small cubes fill Kim's box exactly. Lan was right that a million is big: it is a thousand times the cube in Ben's hand. But it fits in the box.
 
 ::: example ex:mil-steps-of-ten (How many of each block?)
 (a) How many hundred thousands make a million? (b) How many ten thousands make a million? (c) How many hundreds make a million?

@@ -34,10 +34,6 @@ Two number lines. Top: 0 to $10\,000$, a tick at each thousand and a short tick 
 How many thousands are in $10\,000$? In $100\,000$? In $1\,000\,000$?
 :::
 
-::: exercise exr:mil-hundreds {level=2}
-How many hundreds are in 3000? How many hundreds are in $10\,000$?
-:::
-
 ::: exercise exr:mil-zero-place {level=2}
 Write each number in digits. (a) 7 thousands, 0 hundreds, 0 tens and 9 ones. (b) 4 thousands and 6 tens. (c) 5 ten thousands and 3 hundreds.
 :::
@@ -81,4 +77,4 @@ Ben says: "I am about 3000 days old." One day is $86\,400$ seconds. Is Ben more 
 ## Talk about it
 
 - Name something that you think there are about a thousand of in your home or school. Name something that there are more than a million of.
-- A million small cubes fill a box of 1 m on each side. What else could fill that box with about a million things: grains of rice, beans, or balls? Why does the size of the thing matter?
+- Could a million beans fill a box of 1 m on each side? Could a million balls?

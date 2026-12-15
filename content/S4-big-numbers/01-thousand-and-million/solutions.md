@@ -56,10 +56,6 @@ On the top line each step is 1000. A is at 3000, B is at 6500 (halfway between 6
 $10\,000$ is 10 thousands. $100\,000$ is 100 thousands. $1\,000\,000$ is 1000 thousands.
 :::
 
-::: solution exr:mil-hundreds
-Each thousand is 10 hundreds. So 3000 is 30 hundreds, and $10\,000$ is 10 thousands, which is 100 hundreds.
-:::
-
 ::: solution exr:mil-zero-place
 (a) 7009. (b) 4060. (c) $50\,300$: 5 ten thousands, 0 thousands, 3 hundreds, 0 tens and 0 ones.
 :::
@@ -109,9 +105,9 @@ Two full stadiums are $50\,000 + 50\,000 = 100\,000$ people. A million is 10 hun
 :::
 
 ::: hint exr:mil-seconds
-How many days is a million seconds? Look at @fig:mil-count-time.
+How many days is a million seconds? Look at the section "Counting to a million".
 :::
 
 ::: solution exr:mil-seconds
-A million seconds are a little less than 12 days (@fig:mil-count-time). Ben is about 3000 days old, which is much more than 12 days. So Ben is much more than a million seconds old.
+A million seconds are less than 12 days. Ben is about 3000 days old, which is much more than 12 days. So Ben is much more than a million seconds old.
 :::

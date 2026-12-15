@@ -14,9 +14,7 @@ A counter shows 9999. Add 1: the ones wheel turns from 9 to 0 and passes 1 to th
 
 The ones wheel goes from 9 to 0, and it passes 1 ten to the tens wheel. The tens wheel was at 9, so it goes to 0 and passes 1 hundred on. The same happens at the hundreds and at the thousands. At the end, a new wheel on the left shows 1. The counter shows $10\,000$. We say "ten thousand".
 
-This is the carrying that you know from S2, Chapter 4, four times in a row. Ten thousands make a new place.
-
-**Ten thousand** is 10 thousands, or $10\,000$. It is the smallest number with five digits. In this book we write a number with five or more digits with a small space before each group of three digits from the right: $10\,000$, $25\,000$, $99\,999$. The space helps you to count the digits. It is not a new place.
+This is the carrying of S2, Chapter 4, four times in a row. **Ten thousand** is 10 thousands, or $10\,000$. It is the smallest number with five digits. In this book we write a number with five or more digits with a small space before each group of three digits from the right: $10\,000$, $25\,000$, $99\,999$. The space helps you to count the digits. It is not a new place.
 
 ## Bigger blocks from big cubes
 
@@ -38,7 +36,7 @@ Count on in ten thousands: $10\,000$, $20\,000$, $30\,000$, and so on to $90\,00
 *Answer.* (a) $10\,000$ is 10 thousands, so $30\,000$ is 3 times 10 thousands, which is 30 thousands. (b) $100\,000$ is 10 ten thousands, and each ten thousand is 10 thousands. So it is $10 \times 10 = 100$ thousands. (c) 6 ten thousands.
 :::
 
-Five-digit numbers work in the same way as four-digit numbers. In $43\,215$ the 4 tells 4 ten thousands, the 3 tells 3 thousands, and then come 2 hundreds, 1 ten and 5 ones. We say "forty three thousand, two hundred and fifteen". Chapter 2 shows you how to read numbers like this in groups.
+In $43\,215$ the 4 tells 4 ten thousands and the 3 tells 3 thousands. Chapter 2 shows you how to read numbers like this.
 
 ::: example ex:mil-count-on (Count on past a new place)
 Each list counts on in equal steps. Write the next three numbers. (a) 9997, 9998 (b) $99\,998$, $99\,999$ (c) $70\,000$, $80\,000$
@@ -47,7 +45,7 @@ Each list counts on in equal steps. Write the next three numbers. (a) 9997, 9998
 :::
 
 ::: pitfall pit:mil-count-zeros (Count the zeros with care)
-Kim writes ten thousand as 1000. She has one zero too few: 1000 is one thousand. Ten thousand is 10 thousands, so it has four zeros: $10\,000$. A hundred thousand has five zeros: $100\,000$. The spaces help. One group of three zeros means a thousand. Then the digits in front of the space tell how many thousands: 10 in $10\,000$, 100 in $100\,000$.
+Kim writes ten thousand as 1000. She has one zero too few: 1000 is one thousand. Ten thousand is 10 thousands, so it has four zeros: $10\,000$. A hundred thousand has five zeros: $100\,000$. The space helps: the digits in front of it tell how many thousands.
 :::
 
 ::: check chk:mil-ten-thousand
