@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/S3-multiplying-and-dividing/00-front/01-s3-how-to-use.md
-source_hash: "d37db39a"
+source_hash: "ed91680c"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,6 +56,6 @@ Mỗi chương có các phần giống như trong các cuốn sách trước.
 11. Bài tập. Một sao ★ chỉ một bài tập dễ, hai sao ★★ chỉ một bài khó hơn. Ba sao ★★★ chỉ một việc làm dài, một câu đố hoặc một trò chơi. Cuối sách có lời giải hoặc gợi ý cho mỗi bài tập.
 12. Cùng trao đổi. Đây là những điều để bạn nói chuyện cùng gia đình hoặc bạn bè.
 
-Trước khi bắt đầu, bạn hãy làm bài kiểm tra “Bạn đã sẵn sàng chưa?” trong phần này của sách. Ở cuối sách có một bài kiểm tra thứ hai. Bài đó cho thấy bạn làm được những gì sau khi học xong cuốn sách.
+Trước khi bắt đầu, bạn hãy làm bài kiểm tra “Bạn đã sẵn sàng chưa?” trong phần này của sách. Ở cuối sách có một bài kiểm tra thứ hai, @sec:s3-milestone-check. Bài đó cho thấy bạn làm được những gì sau khi học xong cuốn sách.
 
 Đừng vội. Mỗi ngày học một bài là đủ. Hãy đọc to các bảng nhân, mỗi ngày một ít. Nếu có phần nào khó, hôm sau bạn hãy quay lại phần đó, và dùng các vật để đếm của bạn.

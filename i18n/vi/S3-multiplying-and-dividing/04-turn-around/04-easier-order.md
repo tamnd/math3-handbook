@@ -1,7 +1,7 @@
 ---
 title: Chọn thứ tự dễ hơn
 source: content/S3-multiplying-and-dividing/04-turn-around/04-easier-order.md
-source_hash: "a1a1f805"
+source_hash: "0068e3d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,9 @@ Khi tính một tích, bạn có thể chọn thứ tự dễ hơn với mình. 
 Cả hai thứ tự cho cùng một tích theo @prop:trn-any-order. Vậy đáp số không phụ thuộc vào thứ tự mà bạn đếm.
 :::
 
-Ở một số nước, như Nhật Bản và Việt Nam, sách viết số vật trong mỗi nhóm trước: 3 đĩa, mỗi đĩa 4 cái bánh, ở đó được viết là $4 \times 3$. Trong cuốn sách này, đó là $3 \times 4$. Theo quy tắc đổi chỗ, tích đều là 12, nên trẻ học ở trường nào cũng được cùng một đáp số.
+::: remark rem:trn-two-ways (Hai cách viết)
+Cuốn sách này viết số nhóm trước: 3 đĩa, mỗi đĩa 4 cái bánh, là $3 \times 4$. Một số sách viết số vật trong mỗi nhóm trước. Chẳng hạn ở Nhật Bản và Việt Nam, 3 đĩa, mỗi đĩa 4 cái bánh, là $4 \times 3$. Hãy xoay mảng 3 hàng, mỗi hàng 4, và bạn được 4 hàng, mỗi hàng 3, với đúng những cái bánh đó. Vậy tích đều là 12 (@prop:trn-any-order), và trẻ học ở trường nào cũng được cùng một đáp số.
+:::
 
 ::: example ex:trn-ten-sevens (Bảy chục)
 Một gói có 7 cái bút chì, và cả lớp có 10 gói. Đó là $10 \times 7$. Đếm cách 7, 10 lần? Hãy đổi chỗ: $7 \times 10 = 70$. Có 70 cái bút chì.
