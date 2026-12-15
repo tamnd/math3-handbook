@@ -1,0 +1,13 @@
+key: goodman1978
+type: article
+authors: [N. D. Goodman, J. Myhill]
+last_names: [Goodman, Myhill]
+title: Choice implies excluded middle
+journal: Zeitschrift für mathematische Logik und Grundlagen der Mathematik
+volume: 24
+number: 25-30
+pages: "461"
+year: 1978
+doi: 10.1002/malq.19780242514
+open: false
+note: A one page proof, found apart from Diaconescu, that the axiom of choice in constructive set theory gives the excluded middle.

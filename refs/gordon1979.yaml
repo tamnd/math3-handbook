@@ -1,0 +1,12 @@
+key: gordon1979
+type: book
+authors: [Michael J. Gordon, Robin Milner, Christopher P. Wadsworth]
+last_names: [Gordon, Milner, Wadsworth]
+title: "Edinburgh LCF: A Mechanised Logic of Computation"
+publisher: Springer
+series: Lecture Notes in Computer Science
+volume: 78
+year: 1979
+doi: 10.1007/3-540-09724-4
+open: false
+note: The system LCF and its language ML. Theorems form an abstract type that only the rules of inference can make, and tactics and tacticals build proofs backwards from a goal.

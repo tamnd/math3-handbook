@@ -1,0 +1,13 @@
+key: diaconescu1975
+type: article
+authors: [Radu Diaconescu]
+last_names: [Diaconescu]
+title: Axiom of choice and complementation
+journal: Proceedings of the American Mathematical Society
+volume: 51
+number: 1
+pages: 176-178
+year: 1975
+doi: 10.1090/S0002-9939-1975-0373893-X
+open: true
+note: Shows that a topos in which the axiom of choice holds is Boolean. Read in logic, the axiom of choice gives the law of the excluded middle.

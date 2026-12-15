@@ -1346,3 +1346,62 @@
     en: [definitionally equal]
   home: F4/02-terms-and-types/08-typ-defeq
   prerequisites: [typed-term, recursor]
+# F4 Chapter 3: Tactic proofs and term proofs
+- id: tactic-state
+  term:
+    en: tactic state
+    vi: trạng thái chiến thuật
+  forms:
+    en: [tactic states]
+  home: F4/03-tactic-and-term-proofs/01-tac-state
+  prerequisites: [goal, tactic]
+- id: proof-term
+  term:
+    en: proof term
+    vi: hạng chứng minh
+  forms:
+    en: [proof terms]
+  home: F4/03-tactic-and-term-proofs/01-tac-state
+  prerequisites: [propositions-as-types, typed-term]
+- id: tactic-proof
+  term:
+    en: tactic proof
+    vi: chứng minh bằng chiến thuật
+  forms:
+    en: [tactic proofs]
+  home: F4/03-tactic-and-term-proofs/01-tac-state
+  prerequisites: [tactic-state, proof-term]
+- id: term-proof
+  term:
+    en: term proof
+    vi: chứng minh bằng hạng
+  forms:
+    en: [term proofs]
+  home: F4/03-tactic-and-term-proofs/03-tac-terms
+  prerequisites: [proof-term]
+- id: elaboration
+  term:
+    en: elaboration
+    vi: sự tinh chế
+  home: F4/03-tactic-and-term-proofs/07-tac-kernel
+  prerequisites: [proof-term, tactic-proof]
+- id: proof-kernel
+  term:
+    en: kernel
+    vi: nhân kiểm tra
+  forms:
+    en: [proof kernel, kernels]
+  home: F4/03-tactic-and-term-proofs/07-tac-kernel
+  prerequisites: [proof-term, elaboration]
+- id: de-bruijn-criterion
+  term:
+    en: de Bruijn criterion
+    vi: tiêu chuẩn de Bruijn
+  home: F4/03-tactic-and-term-proofs/07-tac-kernel
+  prerequisites: [proof-kernel]
+- id: standard-axioms
+  term:
+    en: standard axioms
+    vi: các tiên đề chuẩn
+  home: F4/03-tactic-and-term-proofs/07-tac-kernel
+  prerequisites: [proof-kernel, axiom]

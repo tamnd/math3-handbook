@@ -1,0 +1,5 @@
+title: Tactic proofs and term proofs
+budget: 32
+concepts: [tactic-state, proof-term, tactic-proof, term-proof, elaboration, proof-kernel, de-bruijn-criterion, standard-axioms]
+figures: [f4-tac-opening, f4-tac-state-machine, f4-tac-intro-apply, f4-tac-rcases-pattern, f4-tac-rewrite, f4-tac-calc-chain, f4-tac-goal-tree, f4-tac-pipeline, f4-tac-axioms]
+sources: [gordon1979, debruijn1970, barendregt2005, diaconescu1975, goodman1978, demoura2021, mathlib2020, avigad2024tpil, macbeth2023, buzzard2023]
