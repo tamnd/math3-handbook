@@ -377,6 +377,14 @@ symbols:
     meaning: the pseudoinverse of a matrix
     concept: pseudoinverse
     volume: A1
+  - latex: 'X_c'
+    meaning: the centred data matrix, the data with the mean taken from each row
+    concept: centred-data
+    volume: A1
+  - latex: 'S'
+    meaning: the sample covariance matrix of a data matrix
+    concept: sample-covariance
+    volume: A1
 
   # S23 Vectors and Complex Numbers
   - latex: '\overrightarrow{.}'

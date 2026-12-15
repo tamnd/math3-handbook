@@ -1,0 +1,12 @@
+key: bezdek1999
+type: article
+authors: [James C. Bezdek, James M. Keller, Raghu Krishnapuram, Ludmila I. Kuncheva, Nikhil R. Pal]
+title: Will the real iris data please stand up?
+journal: IEEE Transactions on Fuzzy Systems
+volume: 7
+number: 3
+year: 1999
+pages: 368-369
+doi: 10.1109/91.771092
+open: false
+note: Copies of the iris data in use differ from Fisher's table in a few entries; the note lists them.

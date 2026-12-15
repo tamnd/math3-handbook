@@ -1,0 +1,12 @@
+key: hotelling1933
+type: article
+authors: [Harold Hotelling]
+title: Analysis of a complex of statistical variables into principal components
+journal: Journal of Educational Psychology
+volume: 24
+number: 6
+year: 1933
+pages: 417-441
+doi: 10.1037/h0071325
+open: false
+note: The name principal components, the components as eigenvectors of the correlation matrix, and an iterative method to compute them.

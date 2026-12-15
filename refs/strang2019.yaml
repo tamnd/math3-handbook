@@ -1,0 +1,9 @@
+key: strang2019
+type: book
+authors: [Gilbert Strang]
+title: Linear Algebra and Learning from Data
+publisher: Wellesley-Cambridge Press
+year: 2019
+isbn: 978-0-692-19638-0
+open: false
+note: Linear algebra for data science; Part I treats the singular value decomposition and principal components.

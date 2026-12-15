@@ -1,0 +1,12 @@
+key: pearson1901
+type: article
+authors: [Karl Pearson]
+title: On lines and planes of closest fit to systems of points in space
+journal: "The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science, Series 6"
+volume: 2
+number: 11
+year: 1901
+pages: 559-572
+doi: 10.1080/14786440109462720
+open: true
+note: The line and the plane nearest to a cloud of points in the sum of squared perpendicular distances, found from the axes of the ellipsoid of the second moments.

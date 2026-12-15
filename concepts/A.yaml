@@ -1127,3 +1127,57 @@
     en: [stability, stable system]
   home: A1/09-markov-graphs-odes/06-stability
   prerequisites: [eigenvalue, matrix-exponential]
+- id: data-matrix
+  term:
+    en: data matrix
+    vi: ma trận dữ liệu
+  forms:
+    en: [data matrices]
+  home: A1/14-data-pca/01-data-matrix
+  prerequisites: [matrix]
+- id: centred-data
+  term:
+    en: centred data
+    vi: dữ liệu đã quy tâm
+  forms:
+    en: [centred data matrix, centring]
+  home: A1/14-data-pca/01-data-matrix
+  prerequisites: [data-matrix]
+- id: sample-covariance
+  term:
+    en: sample covariance matrix
+    vi: ma trận hiệp phương sai mẫu
+  forms:
+    en: [covariance matrix, covariance matrices, sample covariance]
+  home: A1/14-data-pca/02-covariance
+  prerequisites: [centred-data, transpose, positive-semidefinite]
+- id: total-variance
+  term:
+    en: total variance
+    vi: phương sai toàn phần
+  home: A1/14-data-pca/02-covariance
+  prerequisites: [sample-covariance, trace]
+- id: principal-direction
+  term:
+    en: principal direction
+    vi: hướng chính
+  forms:
+    en: [principal directions, principal component, principal components]
+  home: A1/14-data-pca/03-principal-components
+  prerequisites: [sample-covariance, eigenvector, rayleigh-quotient]
+- id: principal-score
+  term:
+    en: score
+    vi: điểm thành phần chính
+  forms:
+    en: [scores, principal component score]
+  home: A1/14-data-pca/03-principal-components
+  prerequisites: [principal-direction]
+- id: explained-variance
+  term:
+    en: explained variance
+    vi: phương sai giải thích được
+  forms:
+    en: [share of the variance]
+  home: A1/14-data-pca/03-principal-components
+  prerequisites: [principal-direction]

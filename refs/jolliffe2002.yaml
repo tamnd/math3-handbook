@@ -1,0 +1,12 @@
+key: jolliffe2002
+type: book
+authors: [Ian T. Jolliffe]
+title: Principal Component Analysis
+edition: 2
+publisher: Springer
+series: Springer Series in Statistics
+year: 2002
+isbn: 978-0-387-95442-4
+doi: 10.1007/b98835
+open: false
+note: The standard monograph on principal component analysis; Chapters 1 to 3 give the properties of the components, and Chapter 6 the choice of how many to keep.
