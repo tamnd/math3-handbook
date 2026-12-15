@@ -1,0 +1,10 @@
+key: knuth1998
+type: book
+authors: [Donald E. Knuth]
+title: "The Art of Computer Programming, Volume 3: Sorting and Searching"
+edition: 2
+publisher: Addison-Wesley
+year: 1998
+isbn: 978-0-201-89685-5
+open: false
+note: Section 5.2.1 analyses insertion sort with inversions, Section 5.2.4 merge sort, Section 5.3.1 the minimum number of comparisons for sorting, with the method of Ford and Johnson, and Section 6.2.1 binary search.

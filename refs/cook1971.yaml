@@ -1,0 +1,10 @@
+key: cook1971
+type: inproceedings
+authors: [Stephen A. Cook]
+title: The complexity of theorem-proving procedures
+venue: Proceedings of the Third Annual ACM Symposium on Theory of Computing
+pages: 151-158
+year: 1971
+doi: 10.1145/800157.805047
+open: false
+note: Proves that the satisfiability of propositional formulas is as hard as every problem that a nondeterministic machine solves in polynomial time, the start of the theory of NP-completeness.

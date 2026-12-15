@@ -1,0 +1,12 @@
+key: bentley1980
+type: article
+authors: [Jon Louis Bentley, Dorothea Haken, James B. Saxe]
+title: A general method for solving divide-and-conquer recurrences
+venue: ACM SIGACT News
+volume: "12"
+number: "3"
+pages: 36-44
+year: 1980
+doi: 10.1145/1008861.1008865
+open: false
+note: States and proves the master theorem for recurrences T(n) = a T(n/b) + f(n), and gave it the form that textbooks use.

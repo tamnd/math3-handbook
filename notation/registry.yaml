@@ -980,6 +980,15 @@ symbols:
     meaning: the n-th harmonic number 1 + 1/2 + ... + 1/n
     concept: harmonic-series
     volume: D1
+  # D1 Discrete Mathematics, Chapter 16
+  - latex: '\Omega(.)'
+    meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
+    concept: big-omega-notation
+    volume: D1
+  - latex: '\Theta(.)'
+    meaning: a sequence that is both O(g(n)) and \Omega(g(n))
+    concept: big-theta-notation
+    volume: D1
   # N1 Calculus, Chapter 14
   - latex: '\lVert . \rVert_{.}'
     meaning: the uniform norm of a bounded function g on a set D, as \lVert g \rVert_D, the supremum of |g(x)| over x in D
@@ -1177,6 +1186,9 @@ symbols:
     meaning: a function that is at most a constant times g near a point, as f(x) = O(g(x)) for x \to a
     concept: little-o-at-point
     volume: N1
+    local:
+      - scope: D1
+        meaning: a sequence that is at most a constant times the absolute value of g(n) for all large n
   # P1 Probability, Chapter 3
   - latex: '\mu_X'
     meaning: the distribution of the random variable X, the probability B ↦ P(X ∈ B) on the Borel sets

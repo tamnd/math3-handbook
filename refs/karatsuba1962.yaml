@@ -1,0 +1,11 @@
+key: karatsuba1962
+type: article
+authors: [Anatolii Karatsuba, Yuri Ofman]
+title: Multiplication of many-digital numbers by automatic computers
+venue: Doklady Akademii Nauk SSSR
+volume: "145"
+number: "2"
+pages: 293-294
+year: 1962
+open: false
+note: In Russian. Multiplies two numbers of n digits with about n^1.58 digit operations, by three half-size products instead of four.

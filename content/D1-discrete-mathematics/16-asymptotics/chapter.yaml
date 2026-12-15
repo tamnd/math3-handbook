@@ -1,0 +1,5 @@
+title: Asymptotics and algorithms
+budget: 28
+concepts: [running-time, loop-invariant, big-o-notation, big-omega-notation, big-theta-notation, decision-tree]
+figures: [d1-growth-curves, d1-binary-search, d1-big-o-definition, d1-insertion-sort-trace, d1-merge-sort-tree, d1-timing-plot, d1-master-cases, d1-dijkstra-steps, d1-decision-tree]
+sources: [cormen2022, knuth1998, graham1994, knuth1976, hartmanis1965, karatsuba1962, strassen1969, bentley1980, akra1998, dijkstra1959, fredman1987, duan2025, cook1971, karp1972, stirling1730]

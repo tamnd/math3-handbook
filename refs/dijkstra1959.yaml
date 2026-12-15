@@ -1,0 +1,11 @@
+key: dijkstra1959
+type: article
+authors: [Edsger W. Dijkstra]
+title: A note on two problems in connexion with graphs
+venue: Numerische Mathematik
+volume: "1"
+pages: 269-271
+year: 1959
+doi: 10.1007/BF01386390
+open: false
+note: Gives in under three pages an algorithm for the shortest spanning tree and the algorithm for the shortest paths from one vertex that now carries his name.

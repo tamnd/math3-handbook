@@ -1,0 +1,12 @@
+key: knuth1976
+type: article
+authors: [Donald E. Knuth]
+title: Big Omicron and big Omega and big Theta
+venue: ACM SIGACT News
+volume: "8"
+number: "2"
+pages: 18-24
+year: 1976
+doi: 10.1145/1008328.1008329
+open: false
+note: Proposes the meanings of O, Omega and Theta that computer science now uses, with a short history of the notation.

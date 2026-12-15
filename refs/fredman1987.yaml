@@ -1,0 +1,12 @@
+key: fredman1987
+type: article
+authors: [Michael L. Fredman, Robert Endre Tarjan]
+title: Fibonacci heaps and their uses in improved network optimization algorithms
+venue: Journal of the ACM
+volume: "34"
+number: "3"
+pages: 596-615
+year: 1987
+doi: 10.1145/28869.28874
+open: false
+note: Introduces the Fibonacci heap, with which Dijkstra's algorithm runs in O(m + n log n) steps.

@@ -1,0 +1,10 @@
+key: cormen2022
+type: book
+authors: [Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein]
+title: Introduction to Algorithms
+edition: 4
+publisher: MIT Press
+year: 2022
+isbn: 978-0-262-04630-5
+open: false
+note: The standard textbook. Chapter 3 treats the O notation, Chapter 4 divide and conquer and the master theorem, Chapter 8 the lower bound for sorting and Chapter 22 Dijkstra's algorithm.

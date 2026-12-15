@@ -1,0 +1,11 @@
+key: karp1972
+type: inproceedings
+authors: [Richard M. Karp]
+title: Reducibility among combinatorial problems
+venue: Complexity of Computer Computations
+publisher: Plenum Press
+pages: 85-103
+year: 1972
+doi: 10.1007/978-1-4684-2001-2_9
+open: false
+note: Shows that 21 combinatorial problems, among them the chromatic number, the Hamiltonian cycle and the clique, are NP-complete, by reductions from satisfiability.

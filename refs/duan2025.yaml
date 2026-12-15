@@ -1,0 +1,9 @@
+key: duan2025
+type: article
+authors: [Ran Duan, Jiayi Mao, Xiao Mao, Xinkai Shu, Longhui Yin]
+title: Breaking the sorting barrier for directed single-source shortest paths
+venue: arXiv preprint 2504.17033
+year: 2025
+url: https://arxiv.org/abs/2504.17033
+open: true
+note: Finds the distances from one vertex in a directed graph with nonnegative real weights in O(m (log n)^(2/3)) steps, faster than Dijkstra's algorithm on sparse graphs.

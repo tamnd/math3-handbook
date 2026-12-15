@@ -945,3 +945,48 @@
     en: [cuts]
   home: D1/15-probability/07-probabilistic-method
   prerequisites: [simple-graph, subset]
+# Chapter 16 Asymptotics and algorithms
+- id: running-time
+  term:
+    en: running time
+    vi: thời gian chạy
+  forms:
+    en: [running times]
+  home: D1/16-asymptotics/01-measuring-cost
+  prerequisites: [function]
+- id: loop-invariant
+  term:
+    en: loop invariant
+    vi: bất biến vòng lặp
+  forms:
+    en: [loop invariants]
+  home: D1/16-asymptotics/01-measuring-cost
+  prerequisites: [proof-by-induction]
+- id: big-o-notation
+  term:
+    en: big O
+    vi: O lớn
+  home: D1/16-asymptotics/02-big-o
+  prerequisites: [sequence]
+  mathlib: Asymptotics.IsBigO
+- id: big-omega-notation
+  term:
+    en: big Omega
+    vi: Omega lớn
+  home: D1/16-asymptotics/02-big-o
+  prerequisites: [big-o-notation]
+- id: big-theta-notation
+  term:
+    en: big Theta
+    vi: Theta lớn
+  home: D1/16-asymptotics/02-big-o
+  prerequisites: [big-o-notation, big-omega-notation]
+  mathlib: Asymptotics.IsTheta
+- id: decision-tree
+  term:
+    en: decision tree
+    vi: cây quyết định
+  forms:
+    en: [decision trees]
+  home: D1/16-asymptotics/07-what-lies-beyond
+  prerequisites: [rooted-tree, permutation]

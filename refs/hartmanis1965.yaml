@@ -1,0 +1,11 @@
+key: hartmanis1965
+type: article
+authors: [Juris Hartmanis, Richard E. Stearns]
+title: On the computational complexity of algorithms
+venue: Transactions of the American Mathematical Society
+volume: "117"
+pages: 285-306
+year: 1965
+doi: 10.1090/S0002-9947-1965-0170805-7
+open: true
+note: Measures the cost of a computation by the number of steps of a Turing machine as a function of the input size, and proves that more time allows more problems to be solved.

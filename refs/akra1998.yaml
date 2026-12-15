@@ -1,0 +1,12 @@
+key: akra1998
+type: article
+authors: [Mohamad Akra, Louay Bazzi]
+title: On the solution of linear recurrence equations
+venue: Computational Optimization and Applications
+volume: "10"
+number: "2"
+pages: 195-210
+year: 1998
+doi: 10.1023/A:1018373005182
+open: false
+note: Solves divide and conquer recurrences with parts of different sizes, by the exponent p with the sum of a_i b_i^p equal to 1. The master theorem is a special case.
