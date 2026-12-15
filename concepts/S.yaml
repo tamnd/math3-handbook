@@ -3327,7 +3327,7 @@
     vi: hàm phân thức
   forms:
     en: [rational functions]
-  home: S17/11-rational-functions/01-asy-reciprocal
+  home: S17/11-rational-functions/01-rfn-reciprocal
   prerequisites: [polynomial, function-machine]
 - id: vertical-asymptote
   term:
@@ -3335,7 +3335,7 @@
     vi: tiệm cận đứng
   forms:
     en: [vertical asymptotes]
-  home: S17/11-rational-functions/02-asy-vertical
+  home: S17/11-rational-functions/02-rfn-vertical
   prerequisites: [rational-function]
 - id: hole-of-graph
   term:
@@ -3343,7 +3343,7 @@
     vi: điểm bị khuyết
   forms:
     en: [holes]
-  home: S17/11-rational-functions/02-asy-vertical
+  home: S17/11-rational-functions/02-rfn-vertical
   prerequisites: [rational-function]
 - id: horizontal-asymptote
   term:
@@ -3351,7 +3351,7 @@
     vi: tiệm cận ngang
   forms:
     en: [horizontal asymptotes]
-  home: S17/11-rational-functions/03-asy-horizontal
+  home: S17/11-rational-functions/03-rfn-horizontal
   prerequisites: [rational-function]
 - id: slant-asymptote
   term:
@@ -3359,7 +3359,7 @@
     vi: tiệm cận xiên
   forms:
     en: [slant asymptotes]
-  home: S17/11-rational-functions/04-asy-slant
+  home: S17/11-rational-functions/04-rfn-slant
   prerequisites: [rational-function, polynomial-long-division]
 - id: sign-chart
   term:
