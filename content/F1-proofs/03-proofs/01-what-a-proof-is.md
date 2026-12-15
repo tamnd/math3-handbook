@@ -25,6 +25,9 @@ A **theorem** is a statement that has a proof. Once a theorem is proved, later p
 A **proof** of a statement is a finite list of statements that ends with the statement. Each statement of the list is an axiom, a definition, a theorem proved before, a hypothesis of the statement, or it follows from statements earlier in the list by a rule of logic.
 :::
 
+::: lean def:proof
+:::
+
 The rules of logic are the ones of Chapters 1 and 2: modus ponens, the laws of equivalence and the rules for the quantifiers. A proof in a book does not list each rule by name. It writes the steps in sentences, and it leaves out the steps that a reader can fill in without effort. Each step must still be one that you could fill in.
 
 ::: example ex:pf-chain (A chain of reasons)

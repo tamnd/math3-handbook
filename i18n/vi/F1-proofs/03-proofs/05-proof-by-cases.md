@@ -1,7 +1,7 @@
 ---
 title: Chứng minh chia trường hợp và chứng minh vét cạn
 source: content/F1-proofs/03-proofs/05-proof-by-cases.md
-source_hash: "9263b16d"
+source_hash: "7ec06277"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Trường hợp 1: $n$ chẵn, chẳng hạn $n = 2k$. Khi đó $n(n + 1) = 2 \c
 Trường hợp 2: $n$ lẻ, chẳng hạn $n = 2k + 1$. Khi đó $n + 1 = 2k + 2 = 2(k + 1)$, và $n(n + 1) = 2 \cdot (2k + 1)(k + 1)$ là số chẵn.
 
 Hai trường hợp phủ hết mọi số nguyên, nên $n(n + 1)$ là số chẵn với mỗi số nguyên $n$.
+:::
+
+::: lean prop:pf-consecutive-product
 :::
 
 @fig:pf-cases-tree vẽ chứng minh thành một cây. Gốc là giả thiết, mỗi nhánh là một trường hợp, và mọi nhánh đều phải kết thúc ở kết luận.

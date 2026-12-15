@@ -1,7 +1,7 @@
 ---
 title: Chứng minh trực tiếp với số nguyên chẵn và lẻ
 source: content/F1-proofs/03-proofs/02-direct-proof.md
-source_hash: "c6bf2859"
+source_hash: "41978d7a"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Mỗi số nguyên là số chẵn hoặc số lẻ, và không số nguyên nà
 Cho $n$ là một số nguyên. Phép chia có dư cho ta các số nguyên $q$ và $r$ sao cho $n = 2q + r$ và $r = 0$ hoặc $r = 1$. Nếu $r = 0$ thì $n = 2q$ là số chẵn. Nếu $r = 1$ thì $n = 2q + 1$ là số lẻ.
 
 Bây giờ giả sử $n$ vừa chẵn vừa lẻ. Khi đó $n = 2k$ và $n = 2l + 1$ với các số nguyên $k$ và $l$ nào đó. Vậy $2k = 2l + 1$, và $k - l = \frac12$. Nhưng $k - l$ là một số nguyên, còn $\frac12$ thì không. Điều này không thể xảy ra, nên không số nguyên nào vừa chẵn vừa lẻ.
+:::
+
+::: lean prop:even-or-odd
 :::
 
 Theo @prop:even-or-odd, “$n$ không chẵn” có nghĩa là “$n$ lẻ”, và “$n$ không lẻ” có nghĩa là “$n$ chẵn”. Ta dùng điều này thường xuyên.

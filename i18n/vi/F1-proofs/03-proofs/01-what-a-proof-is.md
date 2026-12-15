@@ -1,7 +1,7 @@
 ---
 title: Chứng minh là gì
 source: content/F1-proofs/03-proofs/01-what-a-proof-is.md
-source_hash: "0326d922"
+source_hash: "260ee535"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Một **định lý** là một mệnh đề có chứng minh. Khi một định
 
 ::: definition def:proof (Chứng minh)
 Một **chứng minh** của một mệnh đề là một danh sách hữu hạn các mệnh đề, kết thúc bằng chính mệnh đề đó. Mỗi mệnh đề trong danh sách là một tiên đề, một định nghĩa, một định lý đã được chứng minh trước đó, một giả thiết của mệnh đề cần chứng minh, hoặc suy ra từ các mệnh đề đứng trước nó trong danh sách bằng một quy tắc của logic.
+:::
+
+::: lean def:proof
 :::
 
 Các quy tắc của logic là những quy tắc ở Chương 1 và Chương 2: modus ponens, các luật tương đương và các quy tắc cho lượng từ. Một chứng minh trong sách không gọi tên từng quy tắc. Nó viết các bước thành câu, và bỏ qua những bước mà người đọc tự điền vào được không chút khó khăn. Dù vậy, mỗi bước vẫn phải là một bước mà bạn điền vào được.

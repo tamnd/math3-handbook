@@ -1,7 +1,7 @@
 ---
 title: Chứng minh bằng phản đảo
 source: content/F1-proofs/03-proofs/03-proof-by-contrapositive.md
-source_hash: "f96b2824"
+source_hash: "c927e1a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Một mệnh đề “khi và chỉ khi” là hai phép kéo theo (@prop:stmt-i
 Nếu $n$ chẵn thì $n = 2k$ với một số nguyên $k$, và $n^2 = 4k^2 = 2(2k^2)$ là số chẵn. Chiều này là một chứng minh trực tiếp.
 
 Với chiều còn lại, ta chứng minh mệnh đề phản đảo: nếu $n$ không chẵn thì $n^2$ không chẵn. Cho $n$ không chẵn. Theo @prop:even-or-odd, $n$ lẻ. Theo @prop:pf-odd-product với $m = n$, bình phương $n^2$ là số lẻ, nên theo @prop:even-or-odd nó không chẵn.
+:::
+
+::: lean prop:square-even-iff
 :::
 
 @fig:pf-contrapositive vẽ hai cách đọc chiều thứ hai trên các số nguyên từ 0 đến 9. Cả hai hình đóng khung cùng những số nguyên đó, nhìn từ hai phía.

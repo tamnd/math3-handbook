@@ -1,7 +1,7 @@
 ---
 title: Chứng minh bằng phản chứng
 source: content/F1-proofs/03-proofs/04-proof-by-contradiction.md
-source_hash: "113d8386"
+source_hash: "eb3de628"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Không có số hữu tỉ $x$ nào sao cho $x^2 = 2$. Vậy $\sqrt2$ là số v
 Giả sử, để đi tới mâu thuẫn, rằng $x$ hữu tỉ và $x^2 = 2$. Viết $x = \frac{p}{q}$ với các số nguyên $p$ và $q$, $q \ne 0$, không cùng chẵn. Khi đó $\frac{p^2}{q^2} = 2$, nên
 $$ p^2 = 2q^2 . $$
 Vậy $p^2$ là số chẵn. Theo @prop:square-even-iff, $p$ là số chẵn, chẳng hạn $p = 2k$ với một số nguyên $k$. Khi đó $4k^2 = 2q^2$, nên $q^2 = 2k^2$. Vậy $q^2$ là số chẵn, và lại theo @prop:square-even-iff, $q$ là số chẵn. Bây giờ $p$ và $q$ đều chẵn. Điều này mâu thuẫn với cách chọn $p$ và $q$. Vậy không có số hữu tỉ $x$ nào thỏa $x^2 = 2$.
+:::
+
+::: lean thm:no-rational-square-two
 :::
 
 Hãy nhìn vào dạng của chứng minh. Nó cần một sự thật về mọi phân số: không phân số nào bằng $\sqrt2$. Một chứng minh trực tiếp sẽ phải kiểm tra từng phân số, và điều đó không thể làm được. Chứng minh bằng phản chứng lấy một phân số, một phân số tổng quát, và chỉ ra rằng nó không thể tồn tại.

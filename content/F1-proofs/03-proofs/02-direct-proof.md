@@ -26,6 +26,9 @@ Let $n$ be an integer. Division with remainder gives integers $q$ and $r$ with $
 Now suppose that $n$ is both even and odd. Then $n = 2k$ and $n = 2l + 1$ for some integers $k$ and $l$. So $2k = 2l + 1$, and $k - l = \frac12$. But $k - l$ is an integer, and $\frac12$ is not. This is impossible, so no integer is both even and odd.
 :::
 
+::: lean prop:even-or-odd
+:::
+
 By @prop:even-or-odd, "$n$ is not even" means "$n$ is odd", and "$n$ is not odd" means "$n$ is even". We use this often.
 
 ## The method

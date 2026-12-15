@@ -40,6 +40,9 @@ $$ p^2 = 2q^2 . $$
 So $p^2$ is even. By @prop:square-even-iff, $p$ is even, say $p = 2k$ for an integer $k$. Then $4k^2 = 2q^2$, so $q^2 = 2k^2$. So $q^2$ is even, and by @prop:square-even-iff again $q$ is even. Now $p$ and $q$ are both even. This contradicts the choice of $p$ and $q$. So no rational $x$ has $x^2 = 2$.
 :::
 
+::: lean thm:no-rational-square-two
+:::
+
 Look at the shape of the proof. It needed a fact about all fractions: no fraction equals $\sqrt2$. A direct proof would have to check each fraction, which is impossible. The proof by contradiction takes one fraction, a general one, and shows that it cannot exist.
 
 ## A second proof, by descent

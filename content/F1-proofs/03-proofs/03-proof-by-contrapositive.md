@@ -20,6 +20,9 @@ If $n$ is even, then $n = 2k$ for an integer $k$, and $n^2 = 4k^2 = 2(2k^2)$ is 
 For the other direction we prove the contrapositive: if $n$ is not even, then $n^2$ is not even. Let $n$ be not even. By @prop:even-or-odd it is odd. By @prop:pf-odd-product with $m = n$ the square $n^2$ is odd, so by @prop:even-or-odd it is not even.
 :::
 
+::: lean prop:square-even-iff
+:::
+
 @fig:pf-contrapositive shows the two readings of the second direction on the integers 0 to 9. Both pictures frame the same integers, seen from the two sides.
 
 ::: figure fig:pf-contrapositive {fig=f1-contrapositive-arrows width=0.95}

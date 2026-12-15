@@ -22,6 +22,9 @@ Case 2: $n$ is odd, say $n = 2k + 1$. Then $n + 1 = 2k + 2 = 2(k + 1)$, and $n(n
 The two cases cover all integers, so $n(n + 1)$ is even for each integer $n$.
 :::
 
+::: lean prop:pf-consecutive-product
+:::
+
 @fig:pf-cases-tree draws the proof as a tree. The root is the hypothesis, each branch is a case, and every branch must end at the conclusion.
 
 ::: figure fig:pf-cases-tree {fig=f1-cases-tree width=0.75}
