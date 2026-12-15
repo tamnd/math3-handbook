@@ -2653,6 +2653,14 @@
   home: S8/09-which-graph/01-wgr-pie
   prerequisites: [fraction, degree]
 # S8 Chapter 10
+- id: chance
+  term:
+    en: chance
+    vi: khả năng
+  forms:
+    en: [chances]
+  home: S8/10-likely-or-unlikely/01-chc-words
+  prerequisites: [fraction]
 # S8 Chapter 11
 # S9 Ratio and Rate
 # Chapter 1
