@@ -308,10 +308,16 @@ symbols:
     meaning: the kernel of a linear map, the vectors that it sends to 0
     concept: kernel
     volume: A1
+    local:
+      - scope: A3
+        meaning: the kernel of a group homomorphism, the elements that it sends to the identity
   - latex: '\operatorname{im} .'
     meaning: the image of a linear map, the vectors T v that it reaches
     concept: image
     volume: A1
+    local:
+      - scope: A3
+        meaning: the image of a group homomorphism
   - latex: '. \cong .'
     meaning: two vector spaces are isomorphic
     concept: isomorphism
@@ -849,6 +855,9 @@ symbols:
     meaning: the closed interval from a to b
     concept: interval
     volume: N1
+    local:
+      - scope: A3
+        meaning: the commutator a b a^(-1) b^(-1) of two elements of a group
   - latex: '(., .)'
     meaning: the open interval from a to b
     concept: interval
@@ -1855,6 +1864,31 @@ symbols:
   - latex: 'HK'
     meaning: the set of products hk of two subgroups
     volume: A3
+  # A3 Groups, Chapter 3
+  - latex: '\operatorname{Aut}(.)'
+    meaning: the automorphisms of a group G, under composition
+    concept: automorphism
+    volume: A3
+  - latex: 'c_g'
+    meaning: conjugation by g, the map x to g x g^(-1)
+    concept: conjugate-element
+    volume: A3
+  - latex: '\operatorname{Inn}(.)'
+    meaning: the inner automorphisms of a group G
+    concept: inner-automorphism
+    volume: A3
+  - latex: '. \trianglelefteq .'
+    meaning: N is a normal subgroup of G
+    concept: normal-subgroup
+    volume: A3
+  - latex: 'G/N'
+    meaning: the quotient group of G by a normal subgroup N
+    concept: quotient-group
+    volume: A3
+  - latex: "G'"
+    meaning: the commutator subgroup of G
+    concept: commutator-subgroup
+    volume: A3
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
@@ -1868,6 +1902,9 @@ symbols:
     meaning: the cyclic subspace of a vector v under T
     concept: cyclic-subspace
     volume: A2
+    local:
+      - scope: A3
+        meaning: the center of a group G, the elements that commute with every element
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences

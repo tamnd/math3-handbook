@@ -1,0 +1,5 @@
+title: Homomorphisms, normal subgroups and quotients
+budget: 30
+concepts: [group-homomorphism, group-kernel, automorphism, inner-automorphism, conjugate-element, center-of-group, normal-subgroup, quotient-group, commutator, commutator-subgroup, abelianization]
+figures: [a3-hom-opening, a3-hom-fibres, a3-hom-conjugation, a3-hom-coset-blocks, a3-hom-circle-quotient, a3-hom-first-isomorphism, a3-hom-det-level-sets, a3-hom-diamond, a3-hom-correspondence]
+sources: [holder1889, noether1927, dummitfoote2004, rotman1995]

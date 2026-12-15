@@ -2065,6 +2065,105 @@
     en: [subgroup lattice, lattices of subgroups]
   home: A3/02-subgroups-cosets/07-cos-lattice
   prerequisites: [subgroup, hasse-diagram]
+- id: group-homomorphism
+  term:
+    en: homomorphism
+    vi: đồng cấu
+  forms:
+    en: [homomorphisms, group homomorphism, group homomorphisms]
+  home: A3/03-homomorphisms-quotients/01-hom-homomorphisms
+  prerequisites: [group]
+  mathlib: MonoidHom
+- id: group-kernel
+  term:
+    en: kernel of a homomorphism
+    vi: hạt nhân của đồng cấu
+  forms:
+    en: [kernel, kernels]
+  home: A3/03-homomorphisms-quotients/01-hom-homomorphisms
+  prerequisites: [group-homomorphism]
+  mathlib: MonoidHom.ker
+- id: automorphism
+  term:
+    en: automorphism
+    vi: tự đẳng cấu
+  forms:
+    en: [automorphisms, automorphism group]
+  home: A3/03-homomorphisms-quotients/02-hom-automorphisms
+  prerequisites: [group-isomorphism]
+  mathlib: MulAut
+- id: inner-automorphism
+  term:
+    en: inner automorphism
+    vi: tự đẳng cấu trong
+  forms:
+    en: [inner automorphisms]
+  home: A3/03-homomorphisms-quotients/02-hom-automorphisms
+  prerequisites: [automorphism, conjugate-element]
+  mathlib: MulAut.conj
+- id: conjugate-element
+  term:
+    en: conjugate
+    vi: liên hợp
+  forms:
+    en: [conjugates, conjugation, conjugate elements, Conjugation]
+  home: A3/03-homomorphisms-quotients/02-hom-automorphisms
+  prerequisites: [group]
+  mathlib: IsConj
+- id: center-of-group
+  term:
+    en: center
+    vi: tâm của nhóm
+  forms:
+    en: [centers, center of a group]
+  home: A3/03-homomorphisms-quotients/02-hom-automorphisms
+  prerequisites: [subgroup]
+  mathlib: Subgroup.center
+- id: normal-subgroup
+  term:
+    en: normal subgroup
+    vi: nhóm con chuẩn tắc
+  forms:
+    en: [normal subgroups]
+  home: A3/03-homomorphisms-quotients/03-hom-normal
+  prerequisites: [subgroup, subgroup-coset]
+  mathlib: Subgroup.Normal
+- id: quotient-group
+  term:
+    en: quotient group
+    vi: nhóm thương
+  forms:
+    en: [quotient groups]
+  home: A3/03-homomorphisms-quotients/04-hom-quotients
+  prerequisites: [normal-subgroup, quotient-set]
+  mathlib: QuotientGroup.mk
+- id: commutator
+  term:
+    en: commutator
+    vi: hoán tử
+  forms:
+    en: [commutators]
+  home: A3/03-homomorphisms-quotients/07-hom-abelianization
+  prerequisites: [group]
+  mathlib: commutatorElement
+- id: commutator-subgroup
+  term:
+    en: commutator subgroup
+    vi: nhóm con hoán tử
+  forms:
+    en: [commutator subgroups]
+  home: A3/03-homomorphisms-quotients/07-hom-abelianization
+  prerequisites: [commutator, subgroup-generated]
+  mathlib: commutator
+- id: abelianization
+  term:
+    en: abelianization
+    vi: abel hóa
+  forms:
+    en: [abelianizations]
+  home: A3/03-homomorphisms-quotients/07-hom-abelianization
+  prerequisites: [commutator-subgroup, quotient-group]
+  mathlib: Abelianization
 - id: module-of-operator
   term:
     en: module of the operator
