@@ -20,6 +20,9 @@ Let $a_n > 0$ for all $n$, and let $\dfrac{a_{n+1}}{a_n} \to q$, where $q$ is a 
 3. For $a_n = 1/n$ and for $a_n = 1/n^2$ the ratios $n/(n + 1)$ and $n^2/(n + 1)^2$ both tend to 1. The first series diverges and the second converges.
 :::
 
+::: lean thm:ratio-test
+:::
+
 @fig:ser-ratio-cases shows the three cases. The test is at its best when the terms contain factorials or powers $c^n$, because then the ratio cancels most of the expression.
 
 ::: figure fig:ser-ratio-cases {fig=n1-ratio-test-cases width=1}

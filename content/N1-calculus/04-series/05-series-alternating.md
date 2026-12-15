@@ -25,6 +25,9 @@ The even sums increase and are bounded above by $s_1$, so they have a limit $L_e
 The even sums increase to $L$ and the odd sums decrease to $L$, so $s_{2k} \le L \le s_{2k+1}$ and $s_{2k+2} \le L \le s_{2k+1}$ for every $k$. So $L$ lies between $s_n$ and $s_{n+1}$ for every $n$, and $|L - s_n| \le |s_{n+1} - s_n| = a_{n+1}$.
 :::
 
+::: lean thm:alternating-series-test
+:::
+
 The bound @eq:ser-alternating-bound is the practical part of the theorem: the error after $n$ terms is at most the first term left out. Also, $L - s_n$ has the sign of the first term left out, $(-1)^{n} a_{n+1}$.
 
 ::: example ex:ser-alternating (Alternating series and their errors)

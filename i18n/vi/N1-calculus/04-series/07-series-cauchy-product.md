@@ -1,7 +1,7 @@
 ---
 title: Tích của các chuỗi
 source: content/N1-calculus/04-series/07-series-cauchy-product.md
-source_hash: "227b5872"
+source_hash: "1e40fc88"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ |A_N B_N - C_N| \le \Bigl(\sum_{i > N/2} |a_i|\Bigr) \bar B + \bar A \Bigl(\s
 Theo @prop:ser-tail, hai phần đuôi dần tới 0 khi $N \to \infty$. Vì $A_N B_N \to AB$ theo @thm:limit-algebra nên cũng có $C_N \to AB$.
 
 Về sự hội tụ tuyệt đối, $|c_n| \le \sum_{k=0}^n |a_k| |b_{n-k}|$, nên $\sum_{n=0}^N |c_n|$ nhiều nhất bằng tổng các $|a_i||b_j|$ trên tam giác, và tổng này nhiều nhất bằng $\bar A \bar B$. Theo @prop:ser-nonneg-bounded, chuỗi $\sum |c_n|$ hội tụ.
+:::
+
+::: lean thm:cauchy-product
 :::
 
 ::: example ex:ser-cauchy-geometric (Hai chuỗi hình học)

@@ -31,6 +31,9 @@ The two tails tend to 0 as $N \to \infty$ by @prop:ser-tail. Since $A_N B_N \to 
 For absolute convergence, $|c_n| \le \sum_{k=0}^n |a_k| |b_{n-k}|$, so $\sum_{n=0}^N |c_n|$ is at most the sum of $|a_i||b_j|$ over the triangle, which is at most $\bar A \bar B$. By @prop:ser-nonneg-bounded the series $\sum |c_n|$ converges.
 :::
 
+::: lean thm:cauchy-product
+:::
+
 ::: example ex:ser-cauchy-geometric (Two geometric series)
 For $|x| < 1$ and $|y| < 1$, the Cauchy product of $\sum x^n$ and $\sum y^n$ has the terms $c_n = \sum_{k=0}^n x^k y^{n-k}$. Both series converge absolutely, so $\sum c_n = \frac{1}{(1 - x)(1 - y)}$. With $y = x$ this is the series $\sum (n + 1)x^n$ of the opening, now proved.
 :::

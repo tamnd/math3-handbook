@@ -12,6 +12,9 @@ If $\sum_{n=1}^\infty a_n$ converges, then $a_n \to 0$. Equivalently, if $a_n$ d
 Let $L$ be the sum. Then $s_n \to L$ and also $s_{n-1} \to L$, since $(s_{n-1})$ is the same sequence shifted by one place. By @thm:limit-algebra, $a_n = s_n - s_{n-1} \to L - L = 0$.
 :::
 
+::: lean prop:ser-terms-to-zero
+:::
+
 The second form is the useful one. The series $\sum \frac{n}{n + 1}$ diverges, because its terms tend to 1. The series $\sum (-1)^n$ diverges, because its terms do not tend to anything. The geometric series with $|r| \ge 1$ diverges, because $|r^n| \ge 1$; this finishes the proof of @prop:ser-geometric.
 
 The converse is false, and the main example of this chapter shows it. Terms that tend to 0 do not make a series converge.

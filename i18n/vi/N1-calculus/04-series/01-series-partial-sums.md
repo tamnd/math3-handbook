@@ -1,7 +1,7 @@
 ---
 title: Chuỗi và các tổng riêng của nó
 source: content/N1-calculus/04-series/01-series-partial-sums.md
-source_hash: "8abb5698"
+source_hash: "d515c005"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ $$ (1 - r)s_n = (1 + r + \dots + r^n) - (r + r^2 + \dots + r^{n+1}) = 1 - r^{n+1
 Vậy $s_n = (1 - r^{n+1})/(1 - r)$. Nếu $|r| < 1$ thì $r^{n+1} \to 0$ theo @prop:geometric-sequence-limit, và các quy tắc tính giới hạn (@thm:limit-algebra) cho $s_n \to 1/(1 - r)$.
 
 Nếu $|r| \ge 1$ thì $|r^n| = |r|^n \ge 1$ với mọi $n$, nên các số hạng không dần tới 0. Một chuỗi có số hạng không dần tới 0 thì phân kỳ, như @prop:ser-terms-to-zero ở mục sau chỉ ra. (Với $r = 1$, ta cũng thấy trực tiếp điều này: $s_n = n + 1 \to \infty$.)
+:::
+
+::: lean prop:ser-geometric
 :::
 
 Quãng đường tới bức tường là trường hợp $r = \tfrac12$ bỏ đi số hạng đầu: $\sum_{n=1}^\infty (1/2)^n = 1/(1 - \tfrac12) - 1 = 1$. Hai ví dụ nữa cho thấy công thức được dùng thế nào.

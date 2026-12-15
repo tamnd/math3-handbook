@@ -49,6 +49,9 @@ So $s_n = (1 - r^{n+1})/(1 - r)$. If $|r| < 1$, then $r^{n+1} \to 0$ by @prop:ge
 If $|r| \ge 1$, then $|r^n| = |r|^n \ge 1$ for every $n$, so the terms do not tend to 0. A series whose terms do not tend to 0 diverges, as @prop:ser-terms-to-zero in the next section shows. (For $r = 1$ we can also see it directly: $s_n = n + 1 \to \infty$.)
 :::
 
+::: lean prop:ser-geometric
+:::
+
 The walk is the case $r = \tfrac12$ without the first term: $\sum_{n=1}^\infty (1/2)^n = 1/(1 - \tfrac12) - 1 = 1$. Two more examples show the formula at work.
 
 ::: example ex:ser-decimal (A repeating decimal)

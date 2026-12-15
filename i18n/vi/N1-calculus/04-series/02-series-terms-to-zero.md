@@ -1,7 +1,7 @@
 ---
 title: Số hạng dần tới không
 source: content/N1-calculus/04-series/02-series-terms-to-zero.md
-source_hash: "c2278b88"
+source_hash: "e2a277c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Nếu $\sum_{n=1}^\infty a_n$ hội tụ thì $a_n \to 0$. Nói cách khác, n�
 
 ::: proof
 Gọi $L$ là tổng. Khi đó $s_n \to L$ và cũng có $s_{n-1} \to L$, vì $(s_{n-1})$ chính là dãy đó dịch đi một vị trí. Theo @thm:limit-algebra, $a_n = s_n - s_{n-1} \to L - L = 0$.
+:::
+
+::: lean prop:ser-terms-to-zero
 :::
 
 Dạng thứ hai là dạng hữu ích. Chuỗi $\sum \frac{n}{n + 1}$ phân kỳ, vì các số hạng của nó dần tới 1. Chuỗi $\sum (-1)^n$ phân kỳ, vì các số hạng của nó không dần tới giá trị nào cả. Chuỗi hình học với $|r| \ge 1$ phân kỳ, vì $|r^n| \ge 1$; điều này hoàn tất chứng minh của @prop:ser-geometric.

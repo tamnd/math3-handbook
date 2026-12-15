@@ -18,6 +18,9 @@ Let $a_n \ge 0$ for all $n$. Then $\sum a_n$ converges if and only if its partia
 Since $s_{n+1} = s_n + a_{n+1} \ge s_n$, the partial sums increase. An increasing sequence that is bounded above converges, by @thm:monotone-convergence. A convergent sequence is bounded (@prop:convergent-bounded), which gives the converse. If the partial sums are not bounded, then for each $M$ some $s_N$ is larger than $M$, and so are all $s_n$ with $n \ge N$; so $s_n \to \infty$.
 :::
 
+::: lean prop:ser-nonneg-bounded
+:::
+
 So for a series with nonnegative terms there are only two cases: a finite sum, or the sum $\infty$. The sums cannot oscillate as those of $1 - 1 + 1 - \cdots$ do.
 
 ## Comparison

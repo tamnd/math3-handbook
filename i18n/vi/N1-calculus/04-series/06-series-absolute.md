@@ -1,7 +1,7 @@
 ---
 title: Hội tụ tuyệt đối và bán hội tụ
 source: content/N1-calculus/04-series/06-series-absolute.md
-source_hash: "f667e332"
+source_hash: "1e311f0a"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Nếu $\sum a_n$ hội tụ tuyệt đối thì nó hội tụ, và $\bigl|\sum_
 Cho $\varepsilon > 0$. Theo @prop:ser-cauchy áp dụng cho chuỗi $\sum |a_n|$, có một $N$ sao cho $|a_{n+1}| + \dots + |a_m| < \varepsilon$ với mọi $m > n \ge N$. Theo bất đẳng thức tam giác $|x + y| \le |x| + |y|$ ở Chương 1,
 $$ |a_{n+1} + \dots + a_m| \le |a_{n+1}| + \dots + |a_m| < \varepsilon $$
 với cùng các $m$ và $n$ đó. Vậy $\sum a_n$ thỏa tiêu chuẩn Cauchy và hội tụ. Bất đẳng thức tam giác cũng cho $|s_n| \le \sum_{k=1}^n |a_k| \le \sum_{k=1}^\infty |a_k|$ với mỗi $n$, và @prop:limit-preserves-le chuyển bất đẳng thức này qua giới hạn.
+:::
+
+::: lean prop:absolute-implies-convergent
 :::
 
 Nhờ mệnh đề này, mỗi tiêu chuẩn của hai mục trước trở thành một tiêu chuẩn cho chuỗi có số hạng mang dấu bất kỳ: chỉ cần áp dụng nó cho $|a_n|$. Ở dạng này, tiêu chuẩn tỉ số dùng $|a_{n+1}|/|a_n|$.

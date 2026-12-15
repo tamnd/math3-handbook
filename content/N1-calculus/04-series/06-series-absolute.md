@@ -20,6 +20,9 @@ $$ |a_{n+1} + \dots + a_m| \le |a_{n+1}| + \dots + |a_m| < \varepsilon $$
 for the same $m$ and $n$. So $\sum a_n$ satisfies the Cauchy criterion and converges. The triangle inequality also gives $|s_n| \le \sum_{k=1}^n |a_k| \le \sum_{k=1}^\infty |a_k|$ for each $n$, and @prop:limit-preserves-le carries this to the limit.
 :::
 
+::: lean prop:absolute-implies-convergent
+:::
+
 With this proposition every test of the last two sections becomes a test for series with terms of any sign: apply it to $|a_n|$. The ratio test in this form uses $|a_{n+1}|/|a_n|$.
 
 ::: example ex:ser-absolute (Absolutely convergent series)

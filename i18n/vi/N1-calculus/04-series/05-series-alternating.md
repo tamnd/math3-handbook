@@ -1,7 +1,7 @@
 ---
 title: Chuỗi đan dấu
 source: content/N1-calculus/04-series/05-series-alternating.md
-source_hash: "a44eea45"
+source_hash: "04d404f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ s_2 \le s_4 \le \dots \le s_{2k} \le s_{2k+1} \le \dots \le s_3 \le s_1 . $$
 Các tổng chẵn tăng và bị chặn trên bởi $s_1$, nên theo @thm:monotone-convergence chúng có giới hạn $L_e$. Các tổng lẻ giảm và bị chặn dưới bởi $s_2$, nên chúng có giới hạn $L_o$. Vì $s_{2k+1} - s_{2k} = a_{2k+1} \to 0$ nên $L_o = L_e$; gọi giới hạn chung đó là $L$. Một dãy có các số hạng chẵn và các số hạng lẻ cùng dần tới một giới hạn $L$ thì dần tới $L$, vì với một $\varepsilon$ cho trước, ta có thể lấy chỉ số $N$ lớn hơn trong hai chỉ số. Vậy chuỗi hội tụ về $L$.
 
 Các tổng chẵn tăng tới $L$ và các tổng lẻ giảm tới $L$, nên $s_{2k} \le L \le s_{2k+1}$ và $s_{2k+2} \le L \le s_{2k+1}$ với mọi $k$. Vậy $L$ nằm giữa $s_n$ và $s_{n+1}$ với mọi $n$, và $|L - s_n| \le |s_{n+1} - s_n| = a_{n+1}$.
+:::
+
+::: lean thm:alternating-series-test
 :::
 
 Cận @eq:ser-alternating-bound là phần thực dụng của định lý: sai số sau $n$ số hạng nhiều nhất bằng số hạng đầu tiên bị bỏ đi. Hơn nữa, $L - s_n$ có cùng dấu với số hạng đầu tiên bị bỏ đi, $(-1)^{n} a_{n+1}$.

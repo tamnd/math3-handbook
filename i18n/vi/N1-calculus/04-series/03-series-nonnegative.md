@@ -1,7 +1,7 @@
 ---
 title: Chuỗi có số hạng không âm
 source: content/N1-calculus/04-series/03-series-nonnegative.md
-source_hash: "23bb93dd"
+source_hash: "839a8da4"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $a_n \ge 0$ với mọi $n$. Khi đó $\sum a_n$ hội tụ khi và chỉ kh
 
 ::: proof
 Vì $s_{n+1} = s_n + a_{n+1} \ge s_n$ nên các tổng riêng tăng. Theo @thm:monotone-convergence, một dãy tăng và bị chặn trên thì hội tụ. Một dãy hội tụ thì bị chặn (@prop:convergent-bounded), và điều này cho chiều ngược lại. Nếu các tổng riêng không bị chặn thì với mỗi $M$ có một $s_N$ lớn hơn $M$, và mọi $s_n$ với $n \ge N$ cũng vậy; do đó $s_n \to \infty$.
+:::
+
+::: lean prop:ser-nonneg-bounded
 :::
 
 Vậy với một chuỗi có số hạng không âm, chỉ có hai trường hợp: tổng hữu hạn, hoặc tổng bằng $\infty$. Các tổng riêng không thể dao động như các tổng riêng của $1 - 1 + 1 - \cdots$.

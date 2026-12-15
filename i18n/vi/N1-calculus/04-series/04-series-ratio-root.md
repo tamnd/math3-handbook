@@ -1,7 +1,7 @@
 ---
 title: Tiêu chuẩn tỉ số và tiêu chuẩn căn
 source: content/N1-calculus/04-series/04-series-ratio-root.md
-source_hash: "f76c2383"
+source_hash: "930614ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho $a_n > 0$ với mọi $n$, và $\dfrac{a_{n+1}}{a_n} \to q$, trong đó $q$ 
 1. Chọn một số $r$ với $q < r < 1$, chẳng hạn $r = (q + 1)/2$. Vì các tỉ số dần tới $q$ nên có một $N$ sao cho $a_{n+1}/a_n < r$ với mọi $n \ge N$. Khi đó $a_{N+1} < r a_N$, $a_{N+2} < r^2 a_N$, và bằng quy nạp, $a_{N+k} < r^k a_N$ với $k \ge 1$. Chuỗi $\sum_k a_N r^k$ là chuỗi hình học với $0 < r < 1$, nên nó hội tụ, và @thm:comparison-test cùng với @prop:ser-tail cho thấy $\sum a_n$ hội tụ.
 2. Nếu $q > 1$, có một $N$ sao cho $a_{n+1}/a_n > 1$ với $n \ge N$. Khi đó $a_n \ge a_N > 0$ với mọi $n \ge N$, nên các số hạng không dần tới 0, và chuỗi phân kỳ theo @prop:ser-terms-to-zero. Trường hợp $q = \infty$ cũng vậy.
 3. Với $a_n = 1/n$ và với $a_n = 1/n^2$, các tỉ số $n/(n + 1)$ và $n^2/(n + 1)^2$ đều dần tới 1. Chuỗi thứ nhất phân kỳ còn chuỗi thứ hai hội tụ.
+:::
+
+::: lean thm:ratio-test
 :::
 
 @fig:ser-ratio-cases cho thấy ba trường hợp. Tiêu chuẩn này hiệu quả nhất khi các số hạng chứa giai thừa hoặc lũy thừa $c^n$, vì khi đó tỉ số triệt tiêu phần lớn biểu thức.
