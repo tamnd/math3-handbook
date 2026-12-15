@@ -1,0 +1,12 @@
+key: dvoretzky1947
+type: article
+authors: [A. Dvoretzky, Th. Motzkin]
+title: "A problem of arrangements"
+journal: Duke Mathematical Journal
+volume: 14
+number: 2
+year: 1947
+pages: 305-313
+doi: 10.1215/S0012-7094-47-01423-3
+open: false
+note: Proves the cycle lemma, which counts the cyclic shifts of a sequence whose partial sums stay positive.

@@ -1,0 +1,12 @@
+key: straubing1983
+type: article
+authors: [Howard Straubing]
+title: "A combinatorial proof of the Cayley-Hamilton theorem"
+journal: Discrete Mathematics
+volume: 43
+number: 2-3
+year: 1983
+pages: 273-279
+doi: 10.1016/0012-365X(83)90164-4
+open: true
+note: Proves the Cayley-Hamilton theorem by a sign-reversing involution on weighted permutations and paths.

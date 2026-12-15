@@ -1,0 +1,12 @@
+key: gessel1979
+type: article
+authors: [Ira M. Gessel]
+title: "Tournaments and Vandermonde's determinant"
+journal: Journal of Graph Theory
+volume: 3
+number: 3
+year: 1979
+pages: 305-307
+doi: 10.1002/jgt.3190030315
+open: false
+note: Proves the Vandermonde determinant by a sign-reversing involution on tournaments.

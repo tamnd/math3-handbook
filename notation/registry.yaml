@@ -1872,3 +1872,8 @@ symbols:
     meaning: the units modulo n, the classes that have an inverse
     concept: unit-mod-n
     volume: T1
+  # D2 Combinatorics, Chapter 1
+  - latex: '\operatorname{Fix} .'
+    meaning: the set of the fixed points of an involution or a permutation
+    concept: sign-reversing-involution
+    volume: D2

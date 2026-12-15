@@ -2,7 +2,7 @@
 chapter to each chapter that uses it directly.
 
 USES lists the chapters that each chapter uses (the "Prerequisites" of its index, as in section 4 of
-docs/plan/11_d2.md). The figure draws only the arrows of the transitive reduction: an arrow a -> b is left out when b
+docs/plan/18_d2.md). The figure draws only the arrows of the transitive reduction: an arrow a -> b is left out when b
 reaches a through other arrows. The program computes the reduction, checks it against the arrows that it draws, and
 checks that every arrow goes from a smaller chapter number to a larger one, so the graph has no cycle.
 """

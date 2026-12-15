@@ -1006,3 +1006,82 @@
     en: [invariants of a process]
   home: D11/02-invariants/01-ivt-what-stays
   prerequisites: [state-graph]
+# D2 Combinatorics, Chapter 1: Bijections and sign-reversing involutions.
+- id: weighted-set
+  term:
+    en: weighted set
+    vi: tập có trọng
+  forms:
+    en: [weighted sets]
+    vi: [các tập có trọng]
+  home: D2/01-involutions/01-invol-bijections
+  prerequisites: [formal-power-series, function]
+- id: signed-set
+  term:
+    en: signed set
+    vi: tập có dấu
+  forms:
+    en: [signed sets]
+    vi: [các tập có dấu]
+  home: D2/01-involutions/02-invol-signed-sets
+  prerequisites: [weighted-set]
+- id: involution
+  term:
+    en: involution
+    vi: phép đối hợp
+  forms:
+    en: [involutions]
+    vi: [các phép đối hợp]
+  home: D2/01-involutions/02-invol-signed-sets
+  prerequisites: [function-composition, bijective]
+  mathlib: Function.Involutive
+- id: sign-reversing-involution
+  term:
+    en: sign-reversing involution
+    vi: phép đối hợp đổi dấu
+  forms:
+    en: [sign-reversing involutions]
+    vi: [các phép đối hợp đổi dấu]
+  home: D2/01-involutions/02-invol-signed-sets
+  prerequisites: [signed-set, involution]
+  mathlib: Finset.sum_involution
+- id: involution-principle
+  term:
+    en: involution principle
+    vi: nguyên lý đối hợp
+  home: D2/01-involutions/05-invol-garsia-milne
+  prerequisites: [sign-reversing-involution, bijective]
+- id: dyck-path
+  term:
+    en: Dyck path
+    vi: đường Dyck
+  forms:
+    en: [Dyck paths]
+    vi: [các đường Dyck]
+  home: D2/01-involutions/06-invol-catalan
+  prerequisites: [lattice-path, catalan-number]
+  mathlib: DyckWord
+- id: plane-tree
+  term:
+    en: plane tree
+    vi: cây phẳng
+  forms:
+    en: [plane trees]
+    vi: [các cây phẳng]
+  home: D2/01-involutions/06-invol-catalan
+  prerequisites: [rooted-tree]
+- id: noncrossing-partition
+  term:
+    en: noncrossing partition
+    vi: phân hoạch không cắt nhau
+  forms:
+    en: [noncrossing partitions]
+    vi: [các phân hoạch không cắt nhau]
+  home: D2/01-involutions/06-invol-catalan
+  prerequisites: [partition]
+- id: cycle-lemma
+  term:
+    en: cycle lemma
+    vi: bổ đề vòng
+  home: D2/01-involutions/06-invol-catalan
+  prerequisites: [word, catalan-number]
