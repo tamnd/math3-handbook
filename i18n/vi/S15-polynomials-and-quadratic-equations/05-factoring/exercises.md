@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/S15-polynomials-and-quadratic-equations/05-factoring/exercises.md
-source_hash: "90cb3441"
+source_hash: "199441b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -114,8 +114,8 @@ Chứng minh rằng $n^5 - n$ chia hết cho 30 với mọi số nguyên $n$. G�
 Trong các đa thức $x^2 + 4x + 3$, $x^2 + 4x + 4$ và $x^2 + 4x + 5$, đa thức nào có thể xếp bằng các tấm thành một hình chữ nhật có các cạnh $x + p$ và $x + q$, với $p$ và $q$ là các số nguyên? Hãy vẽ các hình chữ nhật tồn tại, và chứng minh rằng các hình còn lại không tồn tại.
 :::
 
-::: exercise exr:fac-fermat {level=4 source=oconnor2002f}
-Pierre de Fermat đã tìm các thừa số của các số lẻ lớn bằng hiệu hai bình phương. Để phân tích một số lẻ $N$, hãy thử lần lượt các bình phương $a^2$ lớn hơn $N$, cho đến khi $a^2 - N$ là một bình phương $b^2$. Khi đó $N = (a - b)(a + b)$.
+::: exercise exr:fac-fermat {level=4 source=oconnor2018p}
+Pierre de Fermat đã nghĩ ra một phương pháp để phân tích các số lớn. Một phương pháp loại này dùng hiệu hai bình phương. Để phân tích một số lẻ $N$, hãy thử lần lượt các bình phương $a^2$ lớn hơn $N$, cho đến khi $a^2 - N$ là một bình phương $b^2$. Khi đó $N = (a - b)(a + b)$.
 
 (a) Phân tích $8051$ và $5959$ bằng phương pháp này.
 

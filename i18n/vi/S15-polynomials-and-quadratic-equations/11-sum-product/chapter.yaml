@@ -1,0 +1,9 @@
+title: "Tổng và tích các nghiệm"
+budget: 28
+concepts: [vieta-formulas, symmetric-expression]
+figures: [s15-vieta-opening, s15-vieta-parabola, s15-vieta-rectangles, s15-vieta-sp-plane, s15-vieta-babylon, s15-vieta-square-sum, s15-vieta-swap, s15-vieta-signs-graphs, s15-vieta-sign-regions, s15-vieta-family]
+sources: [oconnor2000z, oconnor2000a, oconnor2010, gelfand1993, rusczyk2007, jacobs1979, kodaira1992b, oconnor2000py]
+source: content/S15-polynomials-and-quadratic-equations/11-sum-product/chapter.yaml
+source_hash: "28c3597d"
+translator: agent
+reviewed_by: ""

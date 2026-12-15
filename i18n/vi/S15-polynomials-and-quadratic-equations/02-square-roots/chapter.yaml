@@ -2,8 +2,8 @@ title: "Căn bậc hai và căn thức"
 budget: 28
 concepts: [surd, simplest-surd-form, like-surds, rationalize-denominator, conjugate-surd]
 figures: [s15-surd-opening, s15-surd-spiral, s15-surd-graph, s15-surd-abs, s15-surd-product, s15-surd-multiples, s15-surd-triangle, s15-surd-line, s15-surd-conjugate, s15-surd-parabola, s15-surd-shifted]
-sources: [gelfand1993, rusczyk2007, jacobs1979, kodaira1992b, heath1921v1, oconnor1999c, cajori1928]
+sources: [gelfand1993, rusczyk2007, jacobs1979, kodaira1992b, heath1921v1, oconnor1999c, cajori1928, oconnor2000py, miller2026s]
 source: content/S15-polynomials-and-quadratic-equations/02-square-roots/chapter.yaml
-source_hash: "09323679"
+source_hash: "61eaaa4f"
 translator: agent
 reviewed_by: ""

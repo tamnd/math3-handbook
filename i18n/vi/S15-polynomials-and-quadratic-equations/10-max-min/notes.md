@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/S15-polynomials-and-quadratic-equations/10-max-min/notes.md
-source_hash: "0f52cbac"
+source_hash: "a1d872e2"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Bài toán giá trị lớn nhất cổ nhất trong chương này nằm trong bộ Cơ sở của Euclid, viết vào khoảng năm 300 trước Công nguyên. Trong Quyển VI, Mệnh đề 27, Euclid so sánh các hình mà ta có thể dựng trên một phần của một đoạn thẳng. Hình vuông dựng trên nửa đoạn thẳng là hình chữ nhật lớn nhất thuộc loại này [@joyce1996vi27]. Theo cách nói của ta: trong mọi tích $x(s - x)$, tích $\frac{s}{2} \cdot \frac{s}{2}$ là lớn nhất. @exr:mm-euclid chứng minh điều này bằng các phương pháp của chương này. Euclid không có chữ cái để chỉ số và không có đồ thị. Ông so sánh diện tích của các hình.
 
-Pierre de Fermat, một luật sư ở Pháp, đã có những công trình quan trọng về giá trị lớn nhất và giá trị nhỏ nhất vào nửa sau những năm 1620. Văn bản của ông với tên gọi Method for determining Maxima and Minima and Tangents to Curved Lines (Phương pháp xác định cực đại, cực tiểu và tiếp tuyến của các đường cong) được gửi tới các nhà toán học ở Paris vài năm sau đó. René Descartes đã công kích phương pháp này. Một người thẩm định nhận thấy Fermat đúng, và Descartes chấp nhận phương pháp đó [@oconnor2002f]. Ý tưởng của Fermat dùng được cho nhiều hàm số, không chỉ cho hàm số bậc hai. Đó là một bước đầu tiên hướng tới đạo hàm của giải tích.
+Pierre de Fermat, một luật sư ở Pháp, chuyển tới Bordeaux vào nửa sau những năm 1620, và ở đó ông đã có những công trình quan trọng về giá trị lớn nhất và giá trị nhỏ nhất. Sau đó văn bản của ông Method for determining Maxima and Minima and Tangents to Curved Lines (Phương pháp xác định cực đại, cực tiểu và tiếp tuyến của các đường cong) được gửi tới các nhà toán học ở Paris. René Descartes đã công kích phương pháp này, và Descartes đề nghị Desargues làm người thẩm định. Fermat được chứng minh là đúng, và Descartes đã thừa nhận điều đó [@oconnor2002f]. Ý tưởng của Fermat dùng được cho nhiều hàm số, không chỉ cho hàm số bậc hai. Đó là một bước đầu tiên hướng tới đạo hàm của giải tích.
 
 ## Kiến thức này dẫn tới đâu
 

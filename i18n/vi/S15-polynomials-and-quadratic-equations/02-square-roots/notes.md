@@ -1,18 +1,18 @@
 ---
 title: "Ghi chú"
 source: content/S15-polynomials-and-quadratic-equations/02-square-roots/notes.md
-source_hash: "275adf14"
+source_hash: "e8836950"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Bạn có biết? Căn bậc hai cũng lâu đời như định lí Pythagoras. Để tìm đường chéo của một hình vuông, người ta cần $\sqrt{2}$, và các thư lại ở Babylon đã tính nó đúng tới năm chữ số thập phân trên một tấm đất sét. Những người Hy Lạp thuộc trường phái Pythagoras đã có một phát hiện làm lung lay quan niệm của họ về số: đường chéo và cạnh của một hình vuông không có độ đo chung. Theo ngôn ngữ của ta, $\sqrt{2}$ không phải là một phân số [@heath1921v1].
+Bạn có biết? Căn bậc hai cũng lâu đời như định lí Pythagoras. Để tìm đường chéo của một hình vuông, người ta cần $\sqrt{2}$. Một tấm bảng đất sét thời Babylon cổ, YBC 7289, cho giá trị của nó trong hệ cơ số 60 là $1;24,51,10$, tức là $1.4142129\ldots$ trong hệ thập phân, và giá trị này khớp với $\sqrt{2} = 1.4142135\ldots$ tới năm chữ số thập phân [@oconnor2000py]. Những người Hy Lạp thuộc trường phái Pythagoras đã có một phát hiện làm lung lay quan niệm của họ về số: đường chéo và cạnh của một hình vuông không có độ đo chung. Theo ngôn ngữ của ta, $\sqrt{2}$ không phải là một phân số [@heath1921v1].
 
 Trong cuộc đối thoại Theaetetus, Plato kể rằng thầy của ông là Theodorus xứ Cyrene đã chứng minh điều tương tự cho $\sqrt{3}, \sqrt{5}, \ldots, \sqrt{17}$, từng căn một, và dừng lại ở 17 [@heath1921v1]. Không ai biết ông đã làm như thế nào. Một giả thuyết là ông đã dùng một hình giống đường xoắn ốc của @fig:surd-spiral, hình này dừng lại gần $\sqrt{17}$ vì tam giác tiếp theo sẽ chồng lên tam giác đầu tiên. Học trò của ông là Theaetetus sau đó đã chứng minh quy tắc tổng quát của @exr:surd-whole-or-surd: căn của một số tự nhiên là một số tự nhiên, hoặc nó không có độ đo chung với 1. Euclid đã đưa lí thuyết về các độ dài không có độ đo chung này vào Quyển X của bộ Cơ sở (Elements), quyển dài nhất của bộ sách [@oconnor1999c].
 
-Từ “surd” có một lịch sử lạ lùng. Từ Hy Lạp chỉ các độ dài này là alogos, nghĩa là “không có tỉ số” và cũng có nghĩa là “không nói thành lời”. Câu chuyện thường được kể là các tác giả Ả Rập thời al-Khwarizmi đã chuyển nó thành một từ có nghĩa là “điếc”, và các dịch giả tiếng Latin của thế kỉ 12 đã viết là surdus, cũng có nghĩa là “điếc”. Vậy một surd là một số “điếc”, một số không thể nói ra thành tỉ số của các số tự nhiên.
+Từ “surd” có một lịch sử lạ lùng. Al-Khwarizmi gọi các số hữu tỉ là “nghe được” và các số vô tỉ là “không nghe được”. Các dịch giả Ả Rập của thế kỉ thứ chín đã chuyển từ Hy Lạp chỉ số vô tỉ thành một từ tiếng Ả Rập có nghĩa là “điếc”, và từ Latin surdus, nghĩa là “điếc” hoặc “câm”, bắt nguồn từ đó. Gherardo xứ Cremona, vào khoảng năm 1150, là tác giả châu Âu đầu tiên được biết là đã dùng thuật ngữ này [@miller2026s]. Vậy một surd là một số “điếc”.
 
 Dấu $\sqrt{\phantom{a}}$ xuất hiện lần đầu trên sách in trong một cuốn sách đại số tiếng Đức của Christoff Rudolff năm 1525. Nó có thể bắt nguồn từ chữ r viết thường, của radix, từ Latin có nghĩa là căn. René Descartes đã thêm gạch ngang phía trên biểu thức dưới dấu căn vào năm 1637, để $\sqrt{a + b}$ cho thấy căn bao trùm tới đâu [@cajori1928]. Trước khi có gạch ngang, người ta dùng các dấu chấm hay dấu ngoặc cho cùng mục đích đó.
 

@@ -2,8 +2,8 @@ title: "Cộng và nhân đa thức"
 budget: 28
 concepts: [monomial, degree-of-monomial, polynomial, polynomial-degree, leading-coefficient, standard-form-polynomial, quadratic-polynomial]
 figures: [s15-poly-opening, s15-poly-mono-product, s15-poly-tiles, s15-poly-volume, s15-poly-tiles-sum, s15-poly-degree-drop, s15-poly-area, s15-poly-grid, s15-poly-blocks, s15-poly-check]
-sources: [gelfand1993, rusczyk2007, jacobs1979, kodaira1992b, cajori1928, oconnor2000a]
+sources: [gelfand1993, rusczyk2007, jacobs1979, kodaira1992b, cajori1928, oconnor2000a, oconnor1999a, oconnor2005h, miller2026p]
 source: content/S15-polynomials-and-quadratic-equations/03-polynomial-arithmetic/chapter.yaml
-source_hash: "5392773b"
+source_hash: "099633c7"
 translator: agent
 reviewed_by: ""

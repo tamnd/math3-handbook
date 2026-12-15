@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/S15-polynomials-and-quadratic-equations/08-quadratic-formula/notes.md
-source_hash: "b08217e6"
+source_hash: "4f701fb2"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,4 +26,4 @@ Các phương trình bậc 3 và bậc 4 cũng có công thức. Người ta tì
 
 ## Sách tham khảo
 
-Gelfand và Shen [@gelfand1993] thiết lập công thức bằng phương pháp hoàn thành bình phương và bàn về các trường hợp của biệt thức với nhiều bài toán. Rusczyk [@rusczyk2007] dùng biệt thức trong các bài toán chứa tham số, như trong @ex:qf-parameter. Jacobs [@jacobs1979] đưa ra công thức sau phần hoàn thành bình phương và dùng nó trong nhiều bài toán có lời văn. Sách giáo khoa lớp 9 của Nhật Bản [@kodaira1992b] cũng đi tới công thức từ phương pháp hoàn thành bình phương. Trong sách giáo khoa ở Việt Nam, biệt thức thu gọn $\Delta'$ của Mục 3 là một phần của chương trình chuẩn.
+Gelfand và Shen [@gelfand1993] thiết lập công thức bằng phương pháp hoàn thành bình phương và bàn về các trường hợp của biệt thức với nhiều bài toán. Rusczyk [@rusczyk2007] dùng biệt thức trong các bài toán chứa tham số, như trong @ex:qf-parameter. Jacobs [@jacobs1979] đưa ra công thức sau phần hoàn thành bình phương và dùng nó trong nhiều bài toán có lời văn. Sách giáo khoa lớp 9 của Nhật Bản [@kodaira1992b] cũng đi tới công thức từ phương pháp hoàn thành bình phương.

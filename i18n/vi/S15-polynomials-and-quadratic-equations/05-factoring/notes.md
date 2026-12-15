@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/S15-polynomials-and-quadratic-equations/05-factoring/notes.md
-source_hash: "cb5d2c41"
+source_hash: "0f78a66f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,9 +12,9 @@ Bạn có biết? Nhân tử chung lớn nhất của Mục 1 có một tổ ti�
 
 Việc phân tích đa thức thành nhân tử cần dùng chữ thay cho số, và nó chỉ xuất hiện cùng với đại số của Viète và Harriot vào khoảng năm 1600, mà Chương 6 mô tả. Trước đó, al-Khwarizmi và những người kế tục ông đã giải các bài toán bậc hai bằng các hình vẽ hình vuông và hình chữ nhật [@oconnor1999a], gần với các tấm của chương này.
 
-Việc phân tích các số lớn thành thừa số có một lịch sử riêng lâu dài. Pierre de Fermat, một luật sư ở Toulouse làm toán trong thời gian rảnh, đã có những phương pháp để tìm các thừa số của các số lớn, và @exr:fac-fermat trình bày một trong số đó [@oconnor2002f]. Fermat cũng phỏng đoán rằng các số $2^{n} + 1$ là số nguyên tố mỗi khi $n$ là một lũy thừa của 2. Chúng là số nguyên tố với $n = 1, 2, 4, 8$ và $16$. Nhưng Leonhard Euler đã chỉ ra, muộn nhất là năm 1732, rằng $2^{32} + 1 = 4294967297$ có thừa số 641 [@oconnor1998e].
+Việc phân tích các số lớn thành thừa số có một lịch sử riêng lâu dài. Pierre de Fermat, một luật sư ở Toulouse làm toán trong thời gian rảnh [@oconnor2002f], đã nghĩ ra một phương pháp mới để phân tích các số lớn, và ông đã trình bày nó với $2027651281 = 44021 \cdot 46061$ [@oconnor2018p]. Hai thừa số gần nhau, và đó là trường hợp mà phương pháp của @exr:fac-fermat chạy nhanh. Fermat cũng phỏng đoán rằng các số $2^{n} + 1$ là số nguyên tố mỗi khi $n$ là một lũy thừa của 2. Chúng là số nguyên tố với $n = 1, 2, 4, 8$ và $16$. Nhưng Leonhard Euler sau đó đã chỉ ra rằng $2^{32} + 1 = 4294967297$ có thừa số 641 [@oconnor2018p].
 
-Ngày nay, sự khó khăn của việc phân tích thành thừa số lại có ích. Nhiều loại mã bảo vệ thông điệp trên internet dùng một số là tích của hai số nguyên tố lớn. Nhân hai số nguyên tố đó chỉ mất của máy tính một khoảnh khắc. Tìm lại chúng từ tích sẽ mất của những máy tính nhanh nhất lâu hơn tuổi của vũ trụ, theo những gì người ta biết.
+Ngày nay, sự khó khăn của việc phân tích thành thừa số lại có ích. Năm 1978 Rivest, Shamir và Adleman mô tả một loại mã trong đó một số mà ai cũng có thể thấy là tích của hai số nguyên tố lớn [@rivest1978]. Nhân hai số nguyên tố đó thì nhanh. Loại mã này an toàn chỉ vì không ai biết một phương pháp nhanh để tìm lại hai số nguyên tố từ tích.
 
 ## Kiến thức này dẫn tới đâu
 

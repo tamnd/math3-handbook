@@ -2,8 +2,8 @@ title: "Phương pháp hoàn thành bình phương"
 budget: 28
 concepts: [completing-the-square]
 figures: [s15-cs-opening, s15-cs-shifted, s15-cs-tiles, s15-cs-odd, s15-cs-four-strips, s15-cs-minus, s15-cs-two-squares, s15-cs-golden, s15-cs-lowest, s15-cs-product]
-sources: [oconnor1999a, oconnor2000z, heath1921v1, gelfand1993, rusczyk2007, jacobs1979, kodaira1992b]
+sources: [oconnor1999a, oconnor2000z, heath1921v1, gelfand1993, rusczyk2007, jacobs1979, kodaira1992b, oconnor2000py, oconnor2000a, cajori1928]
 source: content/S15-polynomials-and-quadratic-equations/07-completing-square/chapter.yaml
-source_hash: "5c208fcc"
+source_hash: "2c66a1a0"
 translator: agent
 reviewed_by: ""

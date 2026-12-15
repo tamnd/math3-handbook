@@ -1,14 +1,14 @@
 ---
 title: "Ghi chú"
 source: content/S15-polynomials-and-quadratic-equations/09-parabolas/notes.md
-source_hash: "c1ccee36"
+source_hash: "9a22c047"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Các nhà hình học Hy Lạp tìm ra parabol như một lát cắt của một hình nón, vào thế kỉ thứ tư trước Công nguyên. Apollonius ở Perga, vào khoảng năm 200 trước Công nguyên, đã viết tám cuốn sách về các đường cong này, bộ Conics. Ông đặt cho chúng những cái tên mà ta vẫn dùng: parabol, elip và hypebol [@heath1921]. Với ông, một parabol là một đường cong trong mặt phẳng có một tính chất về diện tích, không phải là đồ thị của một hàm số. Mặt phẳng tọa độ ra đời gần hai nghìn năm sau đó.
+Menaechmus, một nhà hình học Hy Lạp vào thế kỉ thứ tư trước Công nguyên, là người đầu tiên nghiên cứu parabol, elip và hypebol như các lát cắt của một hình nón [@oconnor1999m]. Apollonius ở Perga, vào khoảng năm 200 trước Công nguyên, đã viết tám cuốn sách về các đường cong này, bộ Conics, với những cái tên mà ta vẫn dùng: parabol, elip và hypebol [@heath1921]. Với ông, một parabol là một đường cong trong mặt phẳng có một tính chất về diện tích, không phải là đồ thị của một hàm số. Mặt phẳng tọa độ ra đời gần hai nghìn năm sau đó.
 
 Galileo Galilei mô tả quỹ đạo của một vật bị ném trong cuốn sách cuối cùng của ông, cuốn Two New Sciences năm 1638. Ông tách chuyển động thành hai phần. Chuyển động theo phương ngang là đều, còn chuyển động theo phương thẳng đứng là một chuyển động rơi có vận tốc tăng đều. Từ đó ông chứng minh rằng quỹ đạo của một vật bị ném theo phương ngang là một nửa parabol [@galilei1914]. @exr:par-galileo đi theo lập luận của ông với các số hiện đại. Mô hình vòi phun nước của ta ở Mục 5 là cùng ý tưởng đó cho một vật chuyển động thẳng lên và xuống.
 

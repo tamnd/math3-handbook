@@ -1,16 +1,16 @@
 ---
 title: "Ghi chú"
 source: content/S15-polynomials-and-quadratic-equations/06-zero-product/notes.md
-source_hash: "a08baef0"
+source_hash: "73bb76fa"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Các bài toán về hình chữ nhật dẫn tới phương trình bậc hai đã có gần 4000 năm. Một tấm bảng đất sét thời Babylon cổ hỏi các cạnh của một hình chữ nhật có diện tích 60, có chiều dài hơn chiều rộng 7 [@oconnor2000z]. Theo cách viết của ta, đây là $x(x + 7) = 60$. Người chép sách lấy một nửa của 7, bình phương nó, cộng thêm 60, lấy căn bậc hai, rồi lại trừ đi một nửa của 7, và tìm được chiều rộng 5 [@oconnor2000z]. Đây là một quy trình dùng được cho mọi bài toán loại này, và Chương 7 giải thích vì sao nó đúng. Người chép sách chỉ đưa ra đáp số dương, vì một cạnh là số dương. Trong @exr:zp-babylonian, bạn làm theo các bước của người chép sách.
+Các bài toán về hình chữ nhật dẫn tới phương trình bậc hai đã có gần 4000 năm: thời kì Babylon cổ kéo dài từ khoảng năm 1900 đến năm 1600 trước Công nguyên [@oconnor2000py]. Một tấm bảng đất sét thời Babylon cổ hỏi các cạnh của một hình chữ nhật có diện tích 60, có chiều dài hơn chiều rộng 7 [@oconnor2000z]. Theo cách viết của ta, đây là $x(x + 7) = 60$. Người chép sách lấy một nửa của 7, bình phương nó, cộng thêm 60, lấy căn bậc hai, rồi lại trừ đi một nửa của 7, và tìm được chiều rộng 5 [@oconnor2000z]. Đây là một quy trình dùng được cho mọi bài toán loại này, và Chương 7 giải thích vì sao nó đúng. Người chép sách chỉ đưa ra đáp số dương, vì một cạnh là số dương. Trong @exr:zp-babylonian, bạn làm theo các bước của người chép sách.
 
-Muhammad ibn Musa al-Khwarizmi viết cuốn sách của ông về al-jabr và al-muqabala ở Baghdad vào đầu những năm 800. Ông viết mọi thứ bằng lời. Ông gọi ẩn là “gốc” (root), và ông xếp các phương trình vào sáu dạng chuẩn, ví dụ “bình phương bằng gốc” và “gốc bằng số” [@oconnor1999a]. Từ tiếng Anh “root” (gốc), dùng để chỉ một nghiệm của $p(x) = 0$, đến từ cách dùng cũ này.
+Muhammad ibn Musa al-Khwarizmi viết cuốn sách của ông về al-jabr và al-muqabala ở Baghdad vào đầu những năm 800. Ông viết mọi thứ bằng lời. Ông gọi ẩn là “gốc” (root), và ông xếp các phương trình vào sáu dạng chuẩn, ví dụ “bình phương bằng gốc” và “gốc bằng số” [@oconnor1999a].
 
 Phương pháp của chương này cần hai ý tưởng xuất hiện muộn hơn nhiều: chuyển mọi hạng tử về một vế, để vế kia bằng 0, và xem đa thức như một tích. Thomas Harriot, ở Anh vào khoảng năm 1600, đã dùng cả hai. Ông viết các phương trình có 0 ở một vế, và ông thấy rằng phương trình bậc ba có các nghiệm $a$, $b$ và $c$ là $(x - a)(x - b)(x - c) = 0$ [@oconnor2000b]. Cuốn sách đại số của ông, Artis Analyticae Praxis, ra đời năm 1631, mười năm sau khi ông mất, và những người biên tập nó không hiểu hết công trình của ông [@oconnor2000b].
 

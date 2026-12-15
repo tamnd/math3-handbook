@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/S15-polynomials-and-quadratic-equations/07-completing-square/exercises.md
-source_hash: "be071a90"
+source_hash: "44703ae5"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Một bài toán khác của al-Khwarizmi viết: “một bình phương và ha
 :::
 
 ::: exercise exr:cs-babylon {level=2 source=oconnor2000z}
-Một tấm bảng từ Babylon, được viết trước năm 1600 trước Công nguyên, hỏi các cạnh của một hình chữ nhật có diện tích 60 và có chiều dài hơn chiều rộng 7. Người chép sách chia đôi 7 để được $3\frac{1}{2}$, và bình phương nó để được $12\frac{1}{4}$. Người đó cộng thêm 60 và được $72\frac{1}{4}$, lấy căn bậc hai $8\frac{1}{2}$, và trừ đi $3\frac{1}{2}$. Chiều rộng là 5.
+Một tấm bảng thời Babylon cổ hỏi các cạnh của một hình chữ nhật có diện tích 60 và có chiều dài hơn chiều rộng 7. Người chép sách chia đôi 7 để được $3\frac{1}{2}$, và bình phương nó để được $12\frac{1}{4}$. Người đó cộng thêm 60 và được $72\frac{1}{4}$, lấy căn bậc hai $8\frac{1}{2}$, và trừ đi $3\frac{1}{2}$. Chiều rộng là 5.
 
 (a) Viết phương trình $x^2 + 7x = 60$ cho chiều rộng $x$, và giải thích mỗi bước của người chép sách như một bước của phương pháp hoàn thành bình phương.
 

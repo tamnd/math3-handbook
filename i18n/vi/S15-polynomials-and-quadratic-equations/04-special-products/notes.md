@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/S15-polynomials-and-quadratic-equations/04-special-products/notes.md
-source_hash: "e1ea9b23"
+source_hash: "0914f5eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,9 +14,7 @@ Hình vẽ một hình vuông được chia thành một hình vuông, hai dải
 
 Diophantus ở Alexandria, vào khoảng năm 250, làm việc với các số thay vì các độ dài. Ông đã dùng hằng đẳng thức của @ex:sp-brahmagupta để viết các số thành tổng hai bình phương, và Brahmagupta ở Ấn Độ đã đưa ra một dạng tổng quát hơn năm 628 [@stillwell2010].
 
-Tam giác của @fig:sp-pascal mang tên Blaise Pascal, người đã viết một cuốn sách ngắn về nó năm 1654. Từ lâu trước đó, nó đã được al-Karaji ở Ba Tư, Giả Hiến (Jia Xian) và Dương Huy (Yang Hui) ở Trung Quốc, và các tác giả Ấn Độ viết về phép đếm biết đến [@stillwell2010]. Chu Thế Kiệt (Zhu Shijie) đã in nó ở Trung Quốc năm 1303, đến hàng $n = 8$.
-
-Phép phân tích $x^4 + 4 = \left(x^2 + 2x + 2\right)\left(x^2 - 2x + 2\right)$ của @exr:sp-germain là một trường hợp của một hằng đẳng thức của Sophie Germain, một nhà toán học người Pháp nghiên cứu về các số vào đầu những năm 1800.
+Tam giác của @fig:sp-pascal mang tên Blaise Pascal, người đã viết một cuốn sách ngắn về nó năm 1654. Từ lâu trước đó, nó đã được al-Karaji ở Ba Tư, Giả Hiến (Jia Xian) và Dương Huy (Yang Hui) ở Trung Quốc, và các tác giả Ấn Độ viết về phép đếm biết đến [@stillwell2010]. Chu Thế Kiệt (Zhu Shijie) đã in nó ở Trung Quốc năm 1303, đến hàng $n = 8$, với tên gọi “bảng của phương pháp cổ” [@oconnor2003z].
 
 ## Kiến thức này dẫn tới đâu
 

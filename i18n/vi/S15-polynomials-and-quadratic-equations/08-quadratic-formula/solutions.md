@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/S15-polynomials-and-quadratic-equations/08-quadratic-formula/solutions.md
-source_hash: "a94b4d4c"
+source_hash: "44cd98ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -98,7 +98,7 @@ $x^2 + 2b'x = -c$. Cộng $b'^2$: $(x + b')^2 = b'^2 - c$. Nếu $b'^2 - c > 0$,
 :::
 
 ::: solution exr:qf-khwarizmi
-(a) $x^2 - 3x - 4 = 0$, nên $x = 4$ hoặc $x = -1$. Al-Khwarizmi chỉ cho $x = 4$. (b) $x^2 - bx - c = 0$ có $D = b^2 + 4c > b^2$, nên $\sqrt{D} > b$. Nghiệm $\frac{b + \sqrt{D}}{2}$ dương, và $\frac{b - \sqrt{D}}{2}$ âm. Nghiệm dương là $\frac{b}{2} + \sqrt{\frac{b^2}{4} + c}$.
+(a) $x^2 - 3x - 4 = 0$, nên $x = 4$ hoặc $x = -1$. Chỉ nghiệm $x = 4$ là số dương, nên chỉ nó phù hợp với sáu dạng, vốn chỉ dùng các số dương. (b) $x^2 - bx - c = 0$ có $D = b^2 + 4c > b^2$, nên $\sqrt{D} > b$. Nghiệm $\frac{b + \sqrt{D}}{2}$ dương, và $\frac{b - \sqrt{D}}{2}$ âm. Nghiệm dương là $\frac{b}{2} + \sqrt{\frac{b^2}{4} + c}$.
 :::
 
 ::: solution exr:qf-word

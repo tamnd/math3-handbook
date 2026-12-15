@@ -1,7 +1,7 @@
 ---
 title: "Hệ số ở giữa chẵn"
 source: content/S15-polynomials-and-quadratic-equations/08-quadratic-formula/03-qf-even.md
-source_hash: "ef3d8b85"
+source_hash: "58390100"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ $$ x = \frac{-2b' \pm 2\sqrt{D'}}{2a} = \frac{2\left(-b' \pm \sqrt{D'}\right)}{2
 Nếu $D' = 0$, nghiệm kép là $-\frac{b}{2a} = -\frac{2b'}{2a} = -\frac{b'}{a}$.
 :::
 
-Công thức thu gọn không có số 2 và không có số 4. Các số nhỏ hơn, và có ít thứ phải giản ước hơn. Trong sách giáo khoa ở Việt Nam, biệt thức thu gọn $\Delta'$ được dạy cùng với $\Delta$, và học sinh dùng nó mỗi khi $b$ chẵn.
+Công thức thu gọn không có số 2 và không có số 4. Các số nhỏ hơn, và có ít thứ phải giản ước hơn. Vậy hãy dùng $\Delta'$ mỗi khi $b$ chẵn.
 
 ::: example ex:qf-reduced
 Giải $x^2 - 6x + 4 = 0$ bằng công thức thu gọn.
