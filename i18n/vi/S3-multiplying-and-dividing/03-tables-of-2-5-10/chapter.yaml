@@ -1,0 +1,9 @@
+title: "Bảng nhân 2, 5 và 10"
+budget: 14
+concepts: [times-table]
+figures: [s3-tab-opening, s3-tab-twos, s3-tab-tens, s3-tab-fives, s3-tab-chart, s3-tab-game, s3-tab-coins, s3-tab-practice]
+sources: [vandewalle2019, oconnor2017o, cajori1928]
+source: content/S3-multiplying-and-dividing/03-tables-of-2-5-10/chapter.yaml
+source_hash: "ef356f37"
+translator: agent
+reviewed_by: ""
