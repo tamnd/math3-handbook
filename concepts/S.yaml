@@ -961,6 +961,24 @@
   home: S2/11-what-time/05-days-and-weeks
   prerequisites: []
 
+# Chapter 12
+- id: tally-chart
+  term:
+    en: tally chart
+    vi: bảng kiểm đếm
+  forms:
+    en: [tally charts]
+  home: S2/12-picture-graphs/01-collect-data
+  prerequisites: [tally-mark]
+- id: picture-graph
+  term:
+    en: picture graph
+    vi: biểu đồ tranh
+  forms:
+    en: [picture graphs]
+  home: S2/12-picture-graphs/02-picture-graph
+  prerequisites: [tally-chart]
+
 # S5 Fractions
 - id: equal-parts
   term:
