@@ -645,14 +645,17 @@
 - id: local-maximum
   term:
     en: local maximum
+    vi: cực đại địa phương
   forms:
     en: [local maxima, local extremum, local extrema]
+    vi: [cực trị địa phương]
   home: N1/08-mean-value/01-mvt-fermat
   prerequisites: [function]
   mathlib: IsLocalMax
 - id: local-minimum
   term:
     en: local minimum
+    vi: cực tiểu địa phương
   forms:
     en: [local minima]
   home: N1/08-mean-value/01-mvt-fermat
@@ -661,6 +664,7 @@
 - id: critical-point
   term:
     en: critical point
+    vi: điểm tới hạn
   forms:
     en: [critical points]
   home: N1/08-mean-value/01-mvt-fermat
@@ -668,28 +672,34 @@
 - id: mean-value-theorem
   term:
     en: mean value theorem
+    vi: định lý giá trị trung bình
   home: N1/08-mean-value/03-mvt-mean-value
   prerequisites: [derivative, extreme-value]
   mathlib: exists_deriv_eq_slope
 - id: convex-function
   term:
     en: convex
+    vi: lồi
   forms:
     en: [convex function, convex functions, strictly convex]
+    vi: [hàm lồi, lồi ngặt]
   home: N1/08-mean-value/07-mvt-convex
   prerequisites: [function, interval]
   mathlib: ConvexOn
 - id: concave-function
   term:
     en: concave
+    vi: lõm
   forms:
     en: [concave function, concave functions, strictly concave]
+    vi: [hàm lõm, lõm ngặt]
   home: N1/08-mean-value/07-mvt-convex
   prerequisites: [convex-function]
   mathlib: ConcaveOn
 - id: inflection-point
   term:
     en: inflection point
+    vi: điểm uốn
   forms:
     en: [inflection points]
   home: N1/08-mean-value/08-mvt-sketch
