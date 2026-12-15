@@ -1,0 +1,12 @@
+key: arnoldi1951
+type: article
+authors: [W. E. Arnoldi]
+title: The principle of minimized iterations in the solution of the matrix eigenvalue problem
+journal: Quarterly of Applied Mathematics
+volume: 9
+number: 1
+year: 1951
+pages: 17-29
+doi: 10.1090/qam/42792
+open: false
+note: The orthonormal basis of a Krylov subspace and the Hessenberg matrix that it gives for a general matrix.

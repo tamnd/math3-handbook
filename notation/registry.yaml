@@ -1699,6 +1699,15 @@ symbols:
     meaning: the positive square root of a positive operator T
     concept: operator-square-root
     volume: A2
+  # A2 Advanced Linear Algebra, Chapter 14
+  - latex: '\varepsilon_{\mathrm{mach}}'
+    meaning: the machine epsilon of a floating point format, the distance from 1 to the next larger floating point number
+    concept: machine-epsilon
+    volume: A2
+  - latex: '\mathcal{K}_{.}(., .)'
+    meaning: the Krylov subspace K_k(A, b) spanned by b, Ab, ..., A^{k-1} b
+    concept: krylov-subspace
+    volume: A2
   # A2 Advanced Linear Algebra, Chapter 12
   - latex: '\Lambda^{.} .'
     meaning: the k-th exterior power of a vector space or of a linear map, as \Lambda^k V and \Lambda^k T

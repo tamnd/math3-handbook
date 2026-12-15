@@ -2090,3 +2090,42 @@
     vi: nghiệm Perron
   home: A2/13-matrix-analysis/06-man-perron-frobenius
   prerequisites: [irreducible-matrix, spectral-radius]
+- id: machine-epsilon
+  term:
+    en: machine epsilon
+    vi: epsilon máy
+  home: A2/14-numerical-linear-algebra/01-nla-floating-point
+  prerequisites: [floating-point-number]
+- id: backward-stability
+  term:
+    en: backward stable
+    vi: ổn định ngược
+  forms:
+    en: [backward stability, backward stable algorithm]
+  home: A2/14-numerical-linear-algebra/02-nla-stability
+  prerequisites: [machine-epsilon, condition-number]
+- id: hessenberg-matrix
+  term:
+    en: Hessenberg matrix
+    vi: ma trận Hessenberg
+  forms:
+    en: [Hessenberg matrices, upper Hessenberg matrix]
+  home: A2/14-numerical-linear-algebra/03-nla-qr-algorithm
+  prerequisites: [matrix]
+  mathlib: Matrix.IsUpperHessenberg
+- id: krylov-subspace
+  term:
+    en: Krylov subspace
+    vi: không gian con Krylov
+  forms:
+    en: [Krylov subspaces]
+  home: A2/14-numerical-linear-algebra/04-nla-krylov
+  prerequisites: [span]
+- id: conjugate-gradient
+  term:
+    en: conjugate gradient method
+    vi: phương pháp gradient liên hợp
+  forms:
+    en: [conjugate gradients]
+  home: A2/14-numerical-linear-algebra/04-nla-krylov
+  prerequisites: [krylov-subspace, positive-definite]

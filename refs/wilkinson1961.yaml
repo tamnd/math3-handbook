@@ -1,0 +1,12 @@
+key: wilkinson1961
+type: article
+authors: [J. H. Wilkinson]
+title: Error analysis of direct methods of matrix inversion
+journal: Journal of the ACM
+volume: 8
+number: 3
+year: 1961
+pages: 281-330
+doi: 10.1145/321075.321076
+open: false
+note: The backward error analysis of Gaussian elimination, with the growth factor and the bound 2^(n-1) for partial pivoting.

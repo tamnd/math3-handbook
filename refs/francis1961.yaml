@@ -1,0 +1,12 @@
+key: francis1961
+type: article
+authors: [J. G. F. Francis]
+title: "The QR transformation: a unitary analogue to the LR transformation, Part 1"
+journal: The Computer Journal
+volume: 4
+number: 3
+year: 1961
+pages: 265-271
+doi: 10.1093/comjnl/4.3.265
+open: false
+note: The QR algorithm with shifts, run on a Hessenberg matrix.

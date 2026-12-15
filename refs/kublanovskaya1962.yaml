@@ -1,0 +1,12 @@
+key: kublanovskaya1962
+type: article
+authors: [Vera N. Kublanovskaya]
+title: On some algorithms for the solution of the complete eigenvalue problem
+journal: USSR Computational Mathematics and Mathematical Physics
+volume: 1
+number: 3
+year: 1962
+pages: 637-657
+doi: 10.1016/0041-5553(63)90168-X
+open: false
+note: The QR algorithm, found independently of Francis; the Russian original appeared in 1961.

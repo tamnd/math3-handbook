@@ -1,0 +1,5 @@
+title: Numerical linear algebra and the road ahead
+budget: 22
+concepts: [machine-epsilon, backward-stability, hessenberg-matrix, krylov-subspace, conjugate-gradient]
+figures: [a2-nla-opening, a2-nla-floating-line, a2-nla-backward-error, a2-nla-growth-factor, a2-nla-qr-convergence, a2-nla-ritz-values, a2-nla-cg-convergence, a2-nla-rsvd-error, a2-nla-next-volumes]
+sources: [trefethenbau1997, golubvanloan2013, higham2002, halko2011, francis1961, francis1962, kublanovskaya1962, lanczos1950, arnoldi1951, hestenes1952, wilkinson1961, wilkinson1963, wilkinson1965]

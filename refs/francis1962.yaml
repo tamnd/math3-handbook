@@ -1,0 +1,12 @@
+key: francis1962
+type: article
+authors: [J. G. F. Francis]
+title: "The QR transformation, Part 2"
+journal: The Computer Journal
+volume: 4
+number: 4
+year: 1962
+pages: 332-345
+doi: 10.1093/comjnl/4.4.332
+open: false
+note: The implicit double shift, which finds pairs of complex eigenvalues of a real matrix in real arithmetic.

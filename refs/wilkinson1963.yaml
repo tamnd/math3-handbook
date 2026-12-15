@@ -1,0 +1,10 @@
+key: wilkinson1963
+type: book
+authors: [J. H. Wilkinson]
+title: Rounding Errors in Algebraic Processes
+publisher: SIAM
+year: 2023
+isbn: 978-1-611977-51-6
+doi: 10.1137/1.9781611977523
+open: false
+note: The first book on backward error analysis, first published by Prentice-Hall in 1963 and reprinted by SIAM.

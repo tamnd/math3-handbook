@@ -1,0 +1,9 @@
+key: wilkinson1965
+type: book
+authors: [J. H. Wilkinson]
+title: The Algebraic Eigenvalue Problem
+publisher: Clarendon Press
+year: 1965
+isbn: 978-0-19-853418-1
+open: false
+note: The error analysis of the methods for eigenvalues, with the shift that is now named after Wilkinson.
