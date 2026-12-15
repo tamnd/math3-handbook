@@ -1,0 +1,11 @@
+key: lewin2019
+type: article
+authors: [C. G. Lewin]
+title: "The emergence of compound interest"
+journal: British Actuarial Journal
+volume: 24
+year: 2019
+pages: e34
+doi: 10.1017/S1357321719000254
+open: true
+note: Section 2 describes the clay tablet AO 6770 in the Louvre, from Babylon, about 2000 to 1700 BC. It asks how long a loan takes to double at compound interest, at an assumed 20 % a year. The answer on the tablet, 3 years and 283 days, may come from linear interpolation between the third and fourth powers of 1.2.

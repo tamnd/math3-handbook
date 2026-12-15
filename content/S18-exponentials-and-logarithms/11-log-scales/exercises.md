@@ -68,7 +68,7 @@ Let $a, b > 0$. Prove that $\sqrt{ab} \le \frac{a + b}{2}$, with equality only f
 :::
 
 ::: exercise exr:lsc-quake-law {level=3}
-Use the rounded counts of @fig:lsc-count: about $N = 1300$ earthquakes of magnitude 5 to 5.9 each year, and 10 times fewer for each step up.
+Use the rounded counts of @fig:lsc-count: about $N = 1500$ earthquakes of magnitude 5 to 5.9 each year, and 10 times fewer for each step up.
 1. Estimate the number of earthquakes of magnitude 4 to 4.9 each year.
 2. By @prop:lsc-energy, each earthquake of the next class has about 32 times the energy. Show that the total energy of a class is about 3.2 times the total of the class below it. Which class releases the most energy in a year?
 :::

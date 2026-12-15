@@ -6,7 +6,7 @@ title: Notes
 
 Merchants knew doubling times long before logarithms. The Summa de arithmetica of Luca Pacioli, printed in Venice in 1494, tells the reader to divide 72 by the rate of interest to find the years in which a sum doubles [@vacca1915]. Pacioli gives no reason. The reason is $100 \ln 2 \approx 69.3$, a number that was found more than a century later. In 1798 Thomas Malthus wrote that a population that is free to grow doubles in about 25 years, while its food grows only by equal steps [@malthus1798].
 
-Half-lives came with radioactivity. About 1900, Ernest Rutherford found that a radioactive gas from thorium lost half of its activity in about one minute, and that each further minute halved the rest. He and Frederick Soddy explained the decay as a change of one element into another.
+Half-lives came with radioactivity. In 1900 Ernest Rutherford found that a radioactive gas from thorium lost half of its activity in about one minute [@rutherford1900]. Its activity falls by an exponential law, so each further minute halves the rest [@rutherford1905]. In 1902 he and Frederick Soddy explained radioactivity as a chemical change in which new kinds of matter form [@rutherford1902].
 
 Willard Libby and his group showed in 1949 that carbon-14 can date wood of known age, such as wood from the tombs of Egyptian kings [@arnold1949]. Libby received the Nobel Prize in Chemistry in 1960. His value of the half-life was 5568 years. In 1962 a conference at Cambridge gave the better value 5730 years [@godwin1962]. @fig:hlf-timeline shows the main dates.
 

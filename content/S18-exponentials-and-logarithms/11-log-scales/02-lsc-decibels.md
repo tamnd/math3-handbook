@@ -79,7 +79,7 @@ The total level $T = 10 \log(10^6 + 10^{L/10})$ of a source of 60 dB and a sourc
 
 Far from a small source, its power spreads over a sphere. The area of a sphere grows as the square of its radius $r$, so the intensity is proportional to $\frac{1}{r^2}$. If we double the distance, the intensity falls by the factor 4, and the level falls by $10 \log 4 \approx 6$ dB. If we go 10 times as far, the level falls by $10 \log 100 = 20$ dB.
 
-A sound of 85 dB heard for 8 hours a day for many years can harm the ear. Health agencies in many countries use this limit. Each 3 dB more doubles the intensity, so the safe time is halved. @fig:lsc-safe-time shows the times. At 100 dB, a level of loud headphones or a club, the safe time is about 15 minutes a day.
+A sound of 85 dB heard for 8 hours a day for many years can harm the ear. The National Institute for Occupational Safety and Health in the United States recommends this limit for workers [@niosh1998]. Each 3 dB more doubles the intensity, so the safe time is halved. @fig:lsc-safe-time shows the times. At 100 dB, a level of loud headphones or a club, the safe time is about 15 minutes a day.
 
 ::: figure fig:lsc-safe-time {fig=s18-lsc-safe-time width=0.75}
 Daily times of safe listening: 8 hours at 85 dB, and half the time for each 3 dB more. Equal steps in decibels give equal factors in time.

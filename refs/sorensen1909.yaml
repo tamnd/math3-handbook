@@ -6,6 +6,6 @@ journal: Biochemische Zeitschrift
 volume: 21
 year: 1909
 pages: 131-304
-url: https://homepages.uc.edu/~jensenwb/reprints/102.%20pH.pdf
-open: false
-note: The URL is the note of W. B. Jensen on the origin of the symbol. The paper introduces the hydrogen ion exponent with the symbol pH, the negative common logarithm of the concentration of hydrogen ions, to measure acidity at the Carlsberg Laboratory in Copenhagen.
+url: https://knowledge.electrochem.org/estir/hist/hist-55-Sorensen-1.pdf
+open: true
+note: The URL is a scan of the first part of the paper, pages 131 to 199, in the Historic Papers in Electrochemistry of ESTIR. Its table of contents names the hydrogen ion exponent on page 133 and ends with a short summary on page 300. The paper introduces the hydrogen ion exponent, written p with the index H and now pH, the negative common logarithm of the concentration of hydrogen ions, to measure acidity at the Carlsberg Laboratory in Copenhagen.

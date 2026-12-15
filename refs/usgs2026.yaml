@@ -1,0 +1,10 @@
+key: usgs2026
+type: web
+authors: [U.S. Geological Survey]
+title: "ANSS Comprehensive Earthquake Catalog (ComCat), event count service"
+publisher: U.S. Geological Survey, Earthquake Hazards Program
+year: 2026
+url: https://earthquake.usgs.gov/fdsnws/event/1/
+accessed: 2026-12-15
+open: true
+note: "Counts of earthquakes in the 30 years 1990 to 2019, from the query count with eventtype=earthquake: 45 664 of magnitude 5 to 5.99, 4151 of 6 to 6.99, 427 of 7 to 7.99 and 30 of 8 or more, so about 1500, 140, 14 and 1 each year. The catalogue gives the magnitude 7.0 for the earthquake in Haiti of 12 January 2010 and 9.1 for the earthquake off Tohoku, Japan, of 11 March 2011."

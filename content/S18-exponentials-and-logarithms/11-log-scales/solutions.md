@@ -107,7 +107,7 @@ Hint: expand $(\sqrt{a} - \sqrt{b})^2 \ge 0$. The middle on a logarithmic scale 
 :::
 
 ::: solution exr:lsc-quake-law
-Hint: for part 1, go one step down from 1300. For part 2, multiply the factor $\frac{1}{10}$ for the number by the factor $10^{1.5}$ for the energy of each earthquake. The largest class wins.
+Hint: for part 1, go one step down from 1500. For part 2, multiply the factor $\frac{1}{10}$ for the number by the factor $10^{1.5}$ for the energy of each earthquake. The largest class wins.
 :::
 
 ::: solution exr:lsc-weak-acid

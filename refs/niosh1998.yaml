@@ -1,0 +1,9 @@
+key: niosh1998
+type: report
+authors: [National Institute for Occupational Safety and Health]
+title: "Criteria for a Recommended Standard: Occupational Noise Exposure, Revised Criteria 1998"
+publisher: U.S. Department of Health and Human Services, DHHS (NIOSH) Publication No. 98-126
+year: 1998
+url: https://www.cdc.gov/niosh/docs/98-126/pdfs/CriteriaDoc_98-126.pdf
+open: true
+note: The recommended exposure limit is 85 dBA for 8 hours, with an exchange rate of 3 dB, so the allowed time is 480/2^((L-85)/3) minutes. At 100 dBA this is 15 minutes.

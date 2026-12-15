@@ -1,0 +1,10 @@
+key: euler1748bruce
+type: web
+authors: [Leonhard Euler]
+title: "Introductio in analysin infinitorum, volume 1, Chapter 6: Concerning exponential and logarithmic quantities"
+publisher: 17centurymaths.com, translated and annotated by Ian Bruce
+year: 1748
+url: http://www.17centurymaths.com/contents/euler/introductiontoanalysisvolone/ch6vol1.pdf
+accessed: 2026-12-15
+open: true
+note: An English translation of Chapter 6 of the Introductio of 1748. Sections 97 to 100 treat the power a^z with a variable exponent, the bases 1, 0 and negative bases, and show that for a > 1 every positive y is a power of a. Section 102 calls the exponent z with a^z = y the logarithm of y to the base a.

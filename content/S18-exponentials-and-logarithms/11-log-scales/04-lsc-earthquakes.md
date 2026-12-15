@@ -57,7 +57,7 @@ The energy of an earthquake as blocks. One block for the magnitude $M$, 32 block
 :::
 
 ::: example ex:lsc-japan-haiti (Japan and Haiti)
-The earthquake in Haiti in January 2010 had the magnitude 7.0. The earthquake off the coast of Japan in March 2011 had the magnitude 9.0. Compare them.
+The earthquake in Haiti in January 2010 had the magnitude 7.0. The earthquake off the coast of Japan in March 2011 was first reported with the magnitude 9.0. Compare them with these values. (The catalogue of the USGS now gives 9.1 for Japan [@usgs2026].)
 
 The difference is 2. By @prop:lsc-amplitude the amplitude ratio is $10^2 = 100$, and by @prop:lsc-energy the energy ratio is $10^3 = 1000$. Some books say that the Japanese earthquake was "100 times stronger" [@abramson2021]. That is true for the amplitude, and the energy was about 1000 times as large. When you compare two earthquakes, say which ratio you mean.
 :::
@@ -65,7 +65,7 @@ The difference is 2. By @prop:lsc-amplitude the amplitude ratio is $10^2 = 100$,
 ::: example ex:lsc-magnitude-6 (An earthquake of magnitude 6)
 Find the energy of an earthquake of magnitude 6.
 
-The relation gives $\log E = 1.5 \cdot 6 + 4.8 = 13.8$, so $E = 10^{13.8} \approx 6.3 \cdot 10^{13}$ joules. This is about the energy of the atomic bomb that destroyed Hiroshima in 1945. An earthquake of magnitude 9 has $10^{4.5} \approx 32\,000$ times as much.
+The relation gives $\log E = 1.5 \cdot 6 + 4.8 = 13.8$, so $E = 10^{13.8} \approx 6.3 \cdot 10^{13}$ joules. This is about the energy of the atomic bomb that destroyed Hiroshima in 1945, which was about 15 kilotons of explosive, or $6.3 \cdot 10^{13}$ joules [@malik1985]. An earthquake of magnitude 9 has $10^{4.5} \approx 32\,000$ times as much.
 :::
 
 The energy rule also tells us that doubling the energy adds only $\frac{\log 2}{1.5} \approx 0.2$ to the magnitude. So a news report that changes a magnitude from 6.8 to 7.0 says that the energy is about twice the first estimate.
@@ -75,7 +75,7 @@ The energy rule also tells us that doubling the energy adds only $\frac{\log 2}{
 Small earthquakes are common and large ones are rare. @fig:lsc-count shows rounded counts for the whole Earth in one year. It is a [[semi-log-graph|semi-log graph]], as in Chapter 10: the vertical axis is a logarithmic scale. The points lie close to a line: each step of magnitude has about 10 times fewer earthquakes.
 
 ::: figure fig:lsc-count {fig=s18-lsc-count width=0.9}
-Earthquakes per year on the whole Earth, rounded. About 1300 have a magnitude from 5 to 5.9 and about 130 from 6 to 6.9. About 15 have a magnitude from 7 to 7.9, and about 1 has 8 or more. The vertical axis is logarithmic.
+Earthquakes per year on the whole Earth, rounded averages of the years 1990 to 2019 [@usgs2026]. About 1500 have a magnitude from 5 to 5.9 and about 140 from 6 to 6.9. About 14 have a magnitude from 7 to 7.9, and about 1 has 8 or more. The vertical axis is logarithmic.
 :::
 
 Richter's scale stops working for the largest earthquakes. Above a magnitude of about 7, its readings grow more slowly than the energy. In 1979 Thomas Hanks and Hiroo Kanamori defined the moment magnitude, which is computed from the size of the fault and the slip along it [@hanks1979]. It is again a logarithm, and it agrees with Richter's scale for middle sized earthquakes. The news reports this magnitude today.
