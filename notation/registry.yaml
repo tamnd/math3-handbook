@@ -672,3 +672,24 @@ symbols:
     meaning: the limit inferior of a sequence, the limit of the infima of its tails
     concept: limit-inferior
     volume: N1
+  # N1 Calculus, Chapter 7
+  - latex: ".'"
+    meaning: the derivative of a function, as f'(a) at the point a; f'' is the second derivative
+    concept: derivative
+    volume: N1
+  - latex: ".'_{.}"
+    meaning: a one-sided derivative, as f'_{+}(a) from the right and f'_{-}(a) from the left
+    concept: derivative
+    volume: N1
+  - latex: '\frac{d.}{d.}'
+    meaning: the derivative in the notation of Leibniz, as df/dx for f'
+    concept: derivative
+    volume: N1
+  - latex: '.^{(.)}'
+    meaning: the n-th derivative of a function, as f^{(n)}, with f^{(0)} = f
+    concept: higher-derivative
+    volume: N1
+  - latex: 'C^{.}'
+    meaning: the class of the functions with k continuous derivatives on an interval, as C^k(I); C^{\infty} for all k
+    concept: continuously-differentiable
+    volume: N1

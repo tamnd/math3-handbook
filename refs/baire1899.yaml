@@ -1,0 +1,11 @@
+key: baire1899
+type: article
+authors: [René Baire]
+title: Sur les fonctions de variables réelles
+journal: Annali di Matematica Pura ed Applicata
+volume: 3
+year: 1899
+pages: 1-123
+doi: 10.1007/BF02419243
+open: false
+note: The thesis of Baire. It classifies the functions that are limits of continuous functions and proves that such a limit is continuous at the points of a dense set, which applies to each derivative.

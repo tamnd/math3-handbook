@@ -423,3 +423,70 @@
   home: N1/03-completeness/05-cpl-limsup
   prerequisites: [infimum, bounded-sequence]
   mathlib: Filter.liminf
+# N1 Calculus, Chapter 7
+- id: difference-quotient
+  term:
+    en: difference quotient
+  forms:
+    en: [difference quotients]
+  home: N1/07-derivative/01-der-definition
+  prerequisites: [function]
+- id: derivative
+  term:
+    en: derivative
+  forms:
+    en: [derivatives]
+  home: N1/07-derivative/01-der-definition
+  prerequisites: [difference-quotient, function-limit]
+  mathlib: deriv
+- id: differentiable
+  term:
+    en: differentiable
+  forms:
+    en: [differentiable function, differentiable functions, differentiability]
+  home: N1/07-derivative/01-der-definition
+  prerequisites: [derivative]
+  mathlib: DifferentiableAt
+- id: tangent-line
+  term:
+    en: tangent line
+  forms:
+    en: [tangent lines, tangent]
+  home: N1/07-derivative/01-der-definition
+  prerequisites: [derivative, line]
+- id: linear-approximation
+  term:
+    en: linear approximation
+  forms:
+    en: [linear approximations]
+  home: N1/07-derivative/02-der-linear
+  prerequisites: [derivative, tangent-line]
+  mathlib: HasDerivAt
+- id: chain-rule
+  term:
+    en: chain rule
+  home: N1/07-derivative/04-der-rules
+  prerequisites: [derivative, composition]
+  mathlib: HasDerivAt.comp
+- id: higher-derivative
+  term:
+    en: second derivative
+  forms:
+    en: [second derivatives, higher derivatives, higher derivative]
+  home: N1/07-derivative/06-der-higher
+  prerequisites: [derivative]
+  mathlib: iteratedDeriv
+- id: continuously-differentiable
+  term:
+    en: continuously differentiable
+  home: N1/07-derivative/06-der-higher
+  prerequisites: [higher-derivative, continuous-function]
+  mathlib: ContDiff
+- id: smooth-function
+  term:
+    en: smooth
+  forms:
+    en: [smooth function, smooth functions]
+  home: N1/07-derivative/06-der-higher
+  prerequisites: [continuously-differentiable]
+  mathlib: ContDiff

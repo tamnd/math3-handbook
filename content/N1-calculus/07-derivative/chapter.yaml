@@ -1,0 +1,5 @@
+title: The derivative
+budget: 26
+concepts: [difference-quotient, derivative, differentiable, tangent-line, linear-approximation, chain-rule, higher-derivative, continuously-differentiable, smooth-function]
+figures: [n1-secant-to-tangent, n1-difference-quotient, n1-derivative-graph, n1-linear-approximation, n1-corner, n1-product-rule-area, n1-chain-rule-gears, n1-inverse-derivative, n1-ck-ladder]
+sources: [spivak2008, abbott2015, rudin1976, hairer2008, oconnor2000n, oconnor1998l, oconnor1998w, baire1899]
