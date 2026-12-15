@@ -12,7 +12,7 @@ $$ H = \log_b \tfrac12 = \frac{\log 2}{\log \frac1b} = \frac{\ln 2}{\ln \frac1b}
 :::
 
 ::: proof
-As in the proof of @thm:hlf-doubling, $Q(t + s) = Q(t) \, b^s$ and $Q(t) > 0$. So $Q(t + s) = \frac12 Q(t)$ exactly when $b^s = \frac12$, a condition without $t$. Its one solution is $s = \log_b \frac12$, because $x \mapsto b^x$ is decreasing for $0 < b < 1$. Since $\frac12 < 1 = b^0$ and the function decreases, $s > 0$. By the change of base and the law of the reciprocal, $\log_b \frac12 = \frac{\log \frac12}{\log b} = \frac{-\log 2}{-\log \frac1b} = \frac{\log 2}{\log \frac1b}$. Last, $b^H = \frac12$ gives $b = \left(\frac12\right)^{1/H}$, so $b^t = \left(\frac12\right)^{t/H}$.
+As in the proof of @thm:hlf-doubling, $Q(t + s) = Q(t) \, b^s$ and $Q(t) > 0$. So $Q(t + s) = \frac12 Q(t)$ exactly when $b^s = \frac12$, a condition without $t$. By @thm:xeq-solve its one solution is $s = \log_b \frac12$, and $s > 0$ because $x \mapsto b^x$ is decreasing and $\frac12 < 1 = b^0$. By the change of base and the law of the reciprocal, $\log_b \frac12 = \frac{\log \frac12}{\log b} = \frac{-\log 2}{-\log \frac1b} = \frac{\log 2}{\log \frac1b}$. Last, $b^H = \frac12$ gives $b = \left(\frac12\right)^{1/H}$, so $b^t = \left(\frac12\right)^{t/H}$.
 :::
 
 ::: definition def:hlf-half-life (Half-life)
@@ -21,12 +21,12 @@ The **half-life** of a decaying exponential model $Q(t) = a \cdot b^t$ is the nu
 
 After one half-life, one half of the start is left. After two half-lives, one quarter is left, after three, one eighth, and after $n$, the fraction $\frac{1}{2^n}$. @fig:hlf-halves shows the halving steps of iodine-131, an atom that doctors use to treat diseases of the thyroid gland. Its half-life is about 8.02 days.
 
-::: figure fig:hlf-halves {fig=s18-hlf-halves width=0.85}
+::: figure fig:hlf-halves {fig=s18-hlf-halves width=0.7}
 The mass of 80 mg of iodine-131, with the half-life 8.02 days. After 8.02, 16.04, 24.06 and 32.08 days, the masses 40, 20, 10 and 5 mg are left. The graph comes close to 0 but never reaches it.
 :::
 
 ::: pitfall pit:hlf-twice (Two half-lives do not remove everything)
-"The half-life is 8 days, so after 16 days nothing is left." This is false. In the first 8 days one half goes. In the next 8 days, one half of the rest goes, and that is one quarter of the start. After 16 days one quarter is left. An exponential model never reaches 0, because $b^t > 0$ for every $t$.
+"The half-life is 8 days, so after 16 days nothing is left." This is false. The second 8 days remove one half of the rest, so one quarter is left. An exponential model never reaches 0, because $b^t > 0$.
 :::
 
 ## Medicine in the body
@@ -51,23 +51,23 @@ $$ A_{n+1} = \frac12 D\left(2 - \frac{1}{2^{n-1}}\right) + D = D - \frac{D}{2^n}
 This is the formula for $n + 1$. Since $\frac{1}{2^{n-1}} > 0$, every $A_n$ is less than $2D$.
 :::
 
-So the amount rises toward $2D$ but never reaches it, and directly before each dose it is a little less than $D$ (@fig:hlf-doses). Doctors use this pattern to plan the doses. A loading dose of $2D$ at the start puts the patient at the high level at once.
+So the amount rises toward $2D$ but never reaches it, and directly before each dose it is a little less than $D$ (@fig:hlf-doses). A first dose of $2D$ puts the patient at the high level at once.
 
-::: figure fig:hlf-doses {fig=s18-hlf-doses width=0.9}
+::: figure fig:hlf-doses {fig=s18-hlf-doses width=0.75}
 Doses of 100 mg every 6 hours of a medicine with the half-life 6 hours. Directly after the doses, the amounts are 100, 150, 175, 187.5 and 193.75 mg. They come close to the dashed level 200 mg.
 :::
 
 ## Radioactive atoms
 
-The nucleus of a radioactive atom can break up at any moment and become an atom of another element. We cannot say when one atom will break up. But in a large sample, the same fraction of the atoms breaks up in each second, so the number of atoms follows an exponential model. The half-life is the time in which one half of the atoms break up. @fig:hlf-atoms shows a sample of 64 atoms over three half-lives.
+A radioactive atom can break up at any moment and become an atom of another element. In a large sample, the same fraction of the atoms breaks up in each second, so the number of atoms follows an exponential model. The half-life is the time in which one half of the atoms break up. @fig:hlf-atoms shows a sample of 64 atoms over three half-lives.
 
-::: figure fig:hlf-atoms {fig=s18-hlf-atoms width=1}
+::: figure fig:hlf-atoms {fig=s18-hlf-atoms width=0.85}
 A sample of 64 radioactive atoms. After each half-life, one half of the remaining atoms (white) has changed into atoms of another element (grey): 64, 32, 16 and 8 remain. In a real sample the counts are close to these numbers, not exactly equal.
 :::
 
-Half-lives of radioactive atoms go from less than a thousandth of a second to thousands of millions of years. Caesium-137, from the accident at Chernobyl in 1986, has the half-life 30.1 years. In 2026, after 40 years, the fraction $\left(\frac12\right)^{40/30.1} \approx 0.40$ of it is still there.
+Caesium-137, from the accident at Chernobyl in 1986, has the half-life 30.1 years. In 2026, after 40 years, the fraction $\left(\frac12\right)^{40/30.1} \approx 0.40$ of it is still there.
 
-A model can also use the base $e$: $Q(t) = a\,e^{-kt}$ with a rate $k > 0$. This is $a \cdot b^t$ with $b = e^{-k}$, so $\ln \frac1b = k$ and the half-life is $H = \frac{\ln 2}{k} \approx \frac{0.693}{k}$. Physicists call $k$ the decay constant.
+A model with the [[natural-exponential]] $Q(t) = a\,e^{-kt}$, $k > 0$, has $b = e^{-k}$, so its half-life is $H = \frac{\ln 2}{k}$. Physicists call $k$ the decay constant.
 
 ::: check chk:hlf-half-life
 1. Find the half-life of $Q(t) = 50 \cdot 0.9^t$, with $t$ in hours.

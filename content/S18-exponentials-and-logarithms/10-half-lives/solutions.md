@@ -36,7 +36,7 @@ title: Solutions
 1. $\log 3 \approx 0.477$ and $\log 30 \approx 1.477$ steps.
 2. The factor 16 in 5 units is 4 doublings, so $T = 1.25$ and $Q(t) = 40 \cdot 2^{t/1.25}$.
 3. $Q(t) = 1000 \cdot 10^{-0.15t} \approx 1000 \cdot 0.708^t$, and $H = \frac{0.301}{0.15} \approx 2.0$.
-4. $\log(2^t + 100)$ is not of the form $mt + c$. For small $t$ the graph is almost flat near $\log 101$, and for large $t$ it comes close to the line $t \log 2$.
+4. For small $t$ the graph is almost flat near $\log 101$, and for large $t$ it comes close to the line $t \log 2$.
 :::
 
 ## Exercises
@@ -54,7 +54,7 @@ $T = \frac{\log 2}{\log 1.26} \approx 3.00$, so $Q(t) \approx 5 \cdot 2^{t/3}$. 
 :::
 
 ::: solution exr:hlf-mental
-Rule: 70, 20, 10 and 2 years. Exact: 69.66, 20.15, 10.24 and 2.31 years. The rule is good for small rates. At 35 % its error is 13 %.
+Rule: 70, 20, 10 and 2 years. Exact: 69.66, 20.15, 10.24 and 2.31 years. At 35 % the error is 13 %.
 :::
 
 ::: solution exr:hlf-carbon-quick
@@ -64,10 +64,6 @@ Rule: 70, 20, 10 and 2 years. Exact: 69.66, 20.15, 10.24 and 2.31 years. The rul
 ::: solution exr:hlf-caffeine
 1. $5 \log_2 100 \approx 33.2$ hours after 8:00, at about 17:13 the next day.
 2. At 23:00 the first cup has $100 \left(\frac12\right)^3 = 12.5$ mg and the second $100 \left(\frac12\right)^2 = 25$ mg. Together 37.5 mg.
-:::
-
-::: solution exr:hlf-radon
-$1 - \left(\frac12\right)^{1/3.82} \approx 0.166$, so about 16.6 % a day.
 :::
 
 ::: solution exr:hlf-two-doses

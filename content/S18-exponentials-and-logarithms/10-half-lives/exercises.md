@@ -34,10 +34,6 @@ Use the opening of the chapter, with the half-life 5 hours for caffeine.
 2. You drink a second cup of 100 mg at 13:00. How much caffeine is in your body at 23:00?
 :::
 
-::: exercise exr:hlf-radon {level=1}
-Radon-222 has the half-life 3.82 days. What percent of it decays in one day?
-:::
-
 ::: exercise exr:hlf-two-doses {level=2}
 A patient has 120 mg of a medicine in the blood 1 hour after a dose, and 45 mg after 4 hours. Suppose that the decay is exponential. Find the half-life and the size of the dose at the time 0.
 :::
@@ -85,6 +81,5 @@ Cells divide all at the same moment, once an hour, at the whole hours. So the nu
 ## Talk about it
 
 1. A friend says: "The half-life is 8 days, so after 16 days the sample is safe." What is wrong, and what would you ask before you agree that a sample is safe?
-2. Why do bankers prefer the rule of 72, while physicists use $\ln 2 \approx 0.693$?
-3. Carbon dating needs the fraction of carbon-14 in the air of the past. How do the rings of trees help, and what happens to the method for samples from after 1950, when tests of nuclear weapons put carbon-14 into the air?
-4. Project: repeat the dice experiment of @ex:hlf-dice with coins (take away the heads) or with sweets that have a letter on one side. Draw your counts on semi-log paper, fit a line, and compare the half-life with the theory.
+2. Carbon dating needs the fraction of carbon-14 in the air of the past. How do the rings of trees help, and what happens to the method for samples from after 1950, when tests of nuclear weapons put carbon-14 into the air?
+3. Project: repeat the dice experiment of @ex:hlf-dice with coins (take away the heads) or with sweets that have a letter on one side. Draw your counts on semi-log paper, fit a line, and compare the half-life with the theory.
