@@ -674,6 +674,7 @@
     vi: xích tối giản
   forms:
     en: [irreducible, irreducible chains]
+    vi: [tối giản]
   home: P1/12-markov/03-markov-classes
   prerequisites: [communicating-class]
   mathlib: Matrix.IsIrreducible
@@ -691,6 +692,7 @@
     vi: xích không tuần hoàn
   forms:
     en: [aperiodic, aperiodic chains]
+    vi: [không tuần hoàn]
   home: P1/12-markov/03-markov-classes
   prerequisites: [period]
 - id: hitting-probability
@@ -713,6 +715,7 @@
     vi: trạng thái hồi quy
   forms:
     en: [recurrent, recurrent states]
+    vi: [hồi quy]
   home: P1/12-markov/05-markov-recurrence
   prerequisites: [hitting-probability]
 - id: transient-state
@@ -721,6 +724,7 @@
     vi: trạng thái tạm thời
   forms:
     en: [transient, transient states]
+    vi: [tạm thời]
   home: P1/12-markov/05-markov-recurrence
   prerequisites: [hitting-probability]
 - id: positive-recurrent-state
@@ -729,6 +733,7 @@
     vi: trạng thái hồi quy dương
   forms:
     en: [positive recurrent, positive recurrent states]
+    vi: [hồi quy dương]
   home: P1/12-markov/05-markov-recurrence
   prerequisites: [recurrent-state, expectation]
 - id: stationary-distribution
@@ -768,6 +773,7 @@
     vi: xích khả nghịch
   forms:
     en: [reversible, reversible chains]
+    vi: [khả nghịch]
   home: P1/12-markov/08-markov-ergodic
   prerequisites: [detailed-balance]
   mathlib: ProbabilityTheory.Kernel.IsReversible
