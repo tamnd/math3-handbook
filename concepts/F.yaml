@@ -2039,3 +2039,43 @@
     en: [consistent theories]
   home: F2/06-first-order-deduction/06-fnd-theories
   prerequisites: [first-order-derivation, first-order-sentence, consistent-set]
+- id: simp-set
+  term:
+    en: simp set
+    vi: tập simp
+  forms:
+    en: [simp sets]
+  home: F4/07-automation/01-auto-simp
+  prerequisites: [tactic]
+- id: normal-form
+  term:
+    en: normal form
+    vi: dạng chuẩn tắc
+  forms:
+    en: [normal forms]
+  home: F4/07-automation/01-auto-simp
+  prerequisites: [tactic]
+- id: decision-procedure
+  term:
+    en: decision procedure
+    vi: thủ tục quyết định
+  forms:
+    en: [decision procedures]
+  home: F4/07-automation/02-auto-numbers
+  prerequisites: [decidable-proposition, tactic]
+- id: proof-certificate
+  term:
+    en: certificate
+    vi: chứng chỉ
+  forms:
+    en: [certificates]
+  home: F4/07-automation/04-auto-inequalities
+  prerequisites: [linear-inequality, tactic]
+- id: farkas-lemma
+  term:
+    en: Farkas lemma
+    vi: bổ đề Farkas
+  forms:
+    en: [lemma of Farkas]
+  home: F4/07-automation/04-auto-inequalities
+  prerequisites: [linear-inequality, proof-certificate]

@@ -1,0 +1,11 @@
+key: farkas1902
+type: article
+authors: [Julius Farkas]
+title: Theorie der einfachen Ungleichungen
+journal: Journal für die reine und angewandte Mathematik
+volume: 124
+year: 1902
+pages: 1-27
+doi: 10.1515/crll.1902.124.1
+open: false
+note: In German. Proves that a system of homogeneous linear inequalities implies a further inequality exactly when that inequality is a nonnegative combination of the system, the lemma that now carries the name of Farkas.

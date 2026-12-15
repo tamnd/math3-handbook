@@ -1,0 +1,9 @@
+key: presburger1929
+type: inproceedings
+authors: [Mojżesz Presburger]
+title: Über die Vollständigkeit eines gewissen Systems der Arithmetik ganzer Zahlen, in welchem die Addition als einzige Operation hervortritt
+venue: Comptes Rendus du I Congrès des Mathématiciens des Pays Slaves (Warszawa)
+year: 1929
+pages: 92-101
+open: false
+note: In German. Shows by elimination of quantifiers that the first-order theory of the integers with addition and order, but without multiplication, is complete and decidable.

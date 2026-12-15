@@ -1,0 +1,10 @@
+key: pugh1991
+type: inproceedings
+authors: [William Pugh]
+title: "The Omega test: a fast and practical integer programming algorithm for dependence analysis"
+venue: "Proceedings of the 1991 ACM/IEEE Conference on Supercomputing (Supercomputing '91)"
+year: 1991
+pages: 4-13
+doi: 10.1145/125826.125848
+open: false
+note: Decides systems of linear equations and inequalities over the integers. Equalities are solved first; then variables are eliminated as in Fourier-Motzkin, with the real shadow, the dark shadow and, when these differ, a search over the grey shadow. The omega tactic of Lean is named after this test.

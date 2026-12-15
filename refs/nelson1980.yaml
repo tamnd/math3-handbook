@@ -1,0 +1,12 @@
+key: nelson1980
+type: article
+authors: [Greg Nelson, Derek C. Oppen]
+title: Fast Decision Procedures Based on Congruence Closure
+journal: Journal of the ACM
+volume: 27
+number: 2
+year: 1980
+pages: 356-364
+doi: 10.1145/322186.322198
+open: false
+note: Decides the quantifier-free theory of equality with uninterpreted functions by congruence closure on a graph of terms, and extends the method to the theory of list structure with car, cdr and cons.
