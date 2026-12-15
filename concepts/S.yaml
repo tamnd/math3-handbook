@@ -839,6 +839,16 @@
   home: S2/03-add-in-your-head/02-open-number-line
   prerequisites: [number-line, addition]
 
+# Chapter 4
+- id: carry
+  term:
+    en: carry
+    vi: nhớ
+  forms:
+    en: [carries, carried, carrying]
+  home: S2/04-carrying/02-ten-ones-make-a-ten
+  prerequisites: [addition, make-ten, place-value]
+
 # S5 Fractions
 - id: equal-parts
   term:
