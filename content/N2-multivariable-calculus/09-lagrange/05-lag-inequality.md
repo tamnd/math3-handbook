@@ -42,7 +42,7 @@ Level curves of $f(x, y) = x^2 + 2y^2 - x$ and the unit circle. The smallest val
 
 ## Several inequalities
 
-Problems of planning and of economics have many constraints $g_1 \le c_1, \dots, g_m \le c_m$. At a given point $\mathbf{a}$ of the region, a constraint is **active** if $g_i(\mathbf{a}) = c_i$, and inactive if $g_i(\mathbf{a}) < c_i$. Near $\mathbf{a}$ an inactive constraint does not restrict the points at all.
+Problems of planning and of economics have many constraints $g_1 \le c_1, \dots, g_m \le c_m$. At a given point $\mathbf{a}$ of the region, a constraint is active if $g_i(\mathbf{a}) = c_i$, and inactive if $g_i(\mathbf{a}) < c_i$. Near $\mathbf{a}$ an inactive constraint does not restrict the points at all.
 
 ::: remark rem:lag-kkt (The conditions of Karush, Kuhn and Tucker)
 Let $f$ have a local maximum at $\mathbf{a}$ on the region where $g_i \le c_i$ for $i = 1, \dots, m$, and let the gradients of the active constraints at $\mathbf{a}$ be linearly independent. Then there are numbers $\lambda_1, \dots, \lambda_m$ with

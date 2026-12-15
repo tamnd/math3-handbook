@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="203.15pt" height="107.62pt" viewBox="0 0 203.15 107.62">
-<!-- figure n2-box-in-ellipsoid from figs/N2/n2-box-in-ellipsoid.py, function box; no label -->
-<metadata id="m3-figure">{"name": "n2-box-in-ellipsoid", "source": "figs/N2/n2-box-in-ellipsoid.py", "function": "box", "labels": [], "sha256": "303048ea5aaf85a416b254d6db1a32e7caace73ae7d28d572c87e777bc95f34a", "alt": "An ellipsoid drawn by its outline and three dashed sections, longest along x. Inside it sits a shaded box with faces parallel to the coordinate planes, whose eight corners touch the ellipsoid. The corner in the first octant is marked with its coordinates (a, b, c)/sqrt 3."}</metadata>
+<!-- figure n2-box-in-ellipsoid from figs/N2/n2-box-in-ellipsoid.py, function box; fig:lag-box -->
+<metadata id="m3-figure">{"name": "n2-box-in-ellipsoid", "source": "figs/N2/n2-box-in-ellipsoid.py", "function": "box", "labels": ["fig:lag-box"], "sha256": "303048ea5aaf85a416b254d6db1a32e7caace73ae7d28d572c87e777bc95f34a", "alt": "An ellipsoid drawn by its outline and three dashed sections, longest along x. Inside it sits a shaded box with faces parallel to the coordinate planes, whose eight corners touch the ellipsoid. The corner in the first octant is marked with its coordinates (a, b, c)/sqrt 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

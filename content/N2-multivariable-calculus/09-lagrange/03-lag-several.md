@@ -37,7 +37,7 @@ If $m = n$, the $n$ independent gradients form a basis of $\mathbb{R}^n$, and th
 By @prop:fundamental-orthogonality, $N(M) = C(M^T)^\perp$, and by @thm:complement, $N(M)^\perp = (C(M^T)^\perp)^\perp = C(M^T)$. The column space $C(M^T)$ is the set of combinations of the rows of $M$, which are the gradients $\nabla g_i(\mathbf{a})$. So $\nabla f(\mathbf{a})$ is such a combination, which is @eq:lag-several-rule. The numbers $\lambda_i$ are unique because the gradients are independent.
 :::
 
-The numbers $\lambda_1, \dots, \lambda_m$ are again the **Lagrange multipliers**, one for each constraint, and the Lagrange function is
+The numbers $\lambda_1, \dots, \lambda_m$ are again the Lagrange multipliers, one for each constraint, and the Lagrange function is
 $$ L(\mathbf{x}, \boldsymbol{\lambda}) = f(\mathbf{x}) - \sum_{i=1}^{m} \lambda_i \big( g_i(\mathbf{x}) - c_i \big) . $$
 Its critical points are the solutions of @eq:lag-several-rule together with the $m$ constraints: $n + m$ equations in $n + m$ unknowns. The method of @sec:lag-theorem carries over word for word, with step 2 replaced by: find the points of $S$ where the gradients $\nabla g_i$ are dependent.
 

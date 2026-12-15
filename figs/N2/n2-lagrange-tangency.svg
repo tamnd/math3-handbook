@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.7pt" height="183.67pt" viewBox="0 0 183.7 183.67">
-<!-- figure n2-lagrange-tangency from figs/N2/n2-lagrange-tangency.py, function tangency; no label -->
-<metadata id="m3-figure">{"name": "n2-lagrange-tangency", "source": "figs/N2/n2-lagrange-tangency.py", "function": "tangency", "labels": [], "sha256": "2975916fe869f54cc188feb2e28dae76ea1fefd568badec72433c187e9accc9f", "alt": "Axes x and y from -2.2 to 2.2 with a circle of radius 1.41 around the origin. Four hyperbola branches xy = 1 and xy = -1 touch the circle at the points (1, 1), (-1, -1), (-1, 1) and (1, -1), which are marked. The branches xy = 1/2 and xy = -1/2 lie closer to the axes and cross the circle."}</metadata>
+<!-- figure n2-lagrange-tangency from figs/N2/n2-lagrange-tangency.py, function tangency; fig:lag-tangency -->
+<metadata id="m3-figure">{"name": "n2-lagrange-tangency", "source": "figs/N2/n2-lagrange-tangency.py", "function": "tangency", "labels": ["fig:lag-tangency"], "sha256": "2975916fe869f54cc188feb2e28dae76ea1fefd568badec72433c187e9accc9f", "alt": "Axes x and y from -2.2 to 2.2 with a circle of radius 1.41 around the origin. Four hyperbola branches xy = 1 and xy = -1 touch the circle at the points (1, 1), (-1, -1), (-1, 1) and (1, -1), which are marked. The branches xy = 1/2 and xy = -1/2 lie closer to the axes and cross the circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

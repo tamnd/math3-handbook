@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190.9pt" height="143.11pt" viewBox="0 0 190.9 143.11">
-<!-- figure n2-lagrange-disc from figs/N2/n2-lagrange-disc.py, function disc; no label -->
-<metadata id="m3-figure">{"name": "n2-lagrange-disc", "source": "figs/N2/n2-lagrange-disc.py", "function": "disc", "labels": [], "sha256": "d74cd1e5318b394900eae46f774094d6e52bd561f9d095a489fd7d56dc6a5840", "alt": "The unit circle with the shaded disc inside it. Nested ellipses around the point (1/2, 0) are level curves of f. The ellipse f = 0 touches the circle from inside at (1, 0). The ellipse f = 9/4 is larger and touches the circle at two points (-1/2, 0.87) and (-1/2, -0.87), which are marked, where f is largest."}</metadata>
+<!-- figure n2-lagrange-disc from figs/N2/n2-lagrange-disc.py, function disc; fig:lag-disc -->
+<metadata id="m3-figure">{"name": "n2-lagrange-disc", "source": "figs/N2/n2-lagrange-disc.py", "function": "disc", "labels": ["fig:lag-disc"], "sha256": "d74cd1e5318b394900eae46f774094d6e52bd561f9d095a489fd7d56dc6a5840", "alt": "The unit circle with the shaded disc inside it. Nested ellipses around the point (1/2, 0) are level curves of f. The ellipse f = 0 touches the circle from inside at (1, 0). The ellipse f = 9/4 is larger and touches the circle at two points (-1/2, 0.87) and (-1/2, -0.87), which are marked, where f is largest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

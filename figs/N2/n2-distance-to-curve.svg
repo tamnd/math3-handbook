@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="192.34pt" height="181.41pt" viewBox="0 0 192.34 181.41">
-<!-- figure n2-distance-to-curve from figs/N2/n2-distance-to-curve.py, function distance; no label -->
-<metadata id="m3-figure">{"name": "n2-distance-to-curve", "source": "figs/N2/n2-distance-to-curve.py", "function": "distance", "labels": [], "sha256": "ab8e6aae1ecf5789958ccbc91173c3bcd76cd292949676ad9c3052c511a931cf", "alt": "Axes x and y. An upward parabola y = x^2 and the point p = (0, 2) above its vertex. A circle around p of radius 1.32 touches the parabola at two points (1.22, 1.5) and (-1.22, 1.5), which are joined to p by segments. A larger dashed circle around p of radius 2 passes through the origin, and near the origin the parabola lies inside it."}</metadata>
+<!-- figure n2-distance-to-curve from figs/N2/n2-distance-to-curve.py, function distance; fig:lag-distance -->
+<metadata id="m3-figure">{"name": "n2-distance-to-curve", "source": "figs/N2/n2-distance-to-curve.py", "function": "distance", "labels": ["fig:lag-distance"], "sha256": "ab8e6aae1ecf5789958ccbc91173c3bcd76cd292949676ad9c3052c511a931cf", "alt": "Axes x and y. An upward parabola y = x^2 and the point p = (0, 2) above its vertex. A circle around p of radius 1.32 touches the parabola at two points (1.22, 1.5) and (-1.22, 1.5), which are joined to p by segments. A larger dashed circle around p of radius 2 passes through the origin, and near the origin the parabola lies inside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

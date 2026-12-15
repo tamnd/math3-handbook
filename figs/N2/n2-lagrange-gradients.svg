@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="157.45pt" height="176.47pt" viewBox="0 0 157.45 176.47">
-<!-- figure n2-lagrange-gradients from figs/N2/n2-lagrange-gradients.py, function gradients; no label -->
-<metadata id="m3-figure">{"name": "n2-lagrange-gradients", "source": "figs/N2/n2-lagrange-gradients.py", "function": "gradients", "labels": [], "sha256": "b304e2c308db9a67cbfe220c4e0b08eb91539d7478327115ad5a92130f244bb2", "alt": "An arc of the circle x^2 + y^2 = 2 in the first and fourth quadrants. At the point a = (1, 1) two arrows point outward along one line: the gradient of f and the longer gradient of g. A dashed hyperbola xy = 1 touches the circle at a. At the point b = (1.41, 0) on the x-axis the gradient of g points right and the gradient of f points straight up, along the circle."}</metadata>
+<!-- figure n2-lagrange-gradients from figs/N2/n2-lagrange-gradients.py, function gradients; fig:lag-gradients -->
+<metadata id="m3-figure">{"name": "n2-lagrange-gradients", "source": "figs/N2/n2-lagrange-gradients.py", "function": "gradients", "labels": ["fig:lag-gradients"], "sha256": "b304e2c308db9a67cbfe220c4e0b08eb91539d7478327115ad5a92130f244bb2", "alt": "An arc of the circle x^2 + y^2 = 2 in the first and fourth quadrants. At the point a = (1, 1) two arrows point outward along one line: the gradient of f and the longer gradient of g. A dashed hyperbola xy = 1 touches the circle at a. At the point b = (1.41, 0) on the x-axis the gradient of g points right and the gradient of f points straight up, along the circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

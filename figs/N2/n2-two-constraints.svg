@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="163.93pt" height="204.64pt" viewBox="0 0 163.93 204.64">
-<!-- figure n2-two-constraints from figs/N2/n2-two-constraints.py, function two_constraints; no label -->
-<metadata id="m3-figure">{"name": "n2-two-constraints", "source": "figs/N2/n2-two-constraints.py", "function": "two_constraints", "labels": [], "sha256": "5bb57595244eacf242c3b0004a6ab2b0513b055e57ddb95e6d9c415de03acb2c", "alt": "A vertical cylinder seen from the side and above, cut by a tilted plane drawn as a shaded oval. Where they meet lies a tilted ellipse, drawn thick. Its highest point, at height 1 + sqrt 2, and its lowest point, at height 1 - sqrt 2, are marked."}</metadata>
+<!-- figure n2-two-constraints from figs/N2/n2-two-constraints.py, function two_constraints; fig:lag-two-constraints -->
+<metadata id="m3-figure">{"name": "n2-two-constraints", "source": "figs/N2/n2-two-constraints.py", "function": "two_constraints", "labels": ["fig:lag-two-constraints"], "sha256": "5bb57595244eacf242c3b0004a6ab2b0513b055e57ddb95e6d9c415de03acb2c", "alt": "A vertical cylinder seen from the side and above, cut by a tilted plane drawn as a shaded oval. Where they meet lies a tilted ellipse, drawn thick. Its highest point, at height 1 + sqrt 2, and its lowest point, at height 1 - sqrt 2, are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

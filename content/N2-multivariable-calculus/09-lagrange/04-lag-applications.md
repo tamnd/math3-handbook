@@ -38,11 +38,11 @@ The origin also solves the equations, but it is no minimum. Along the parabola, 
 The parabola $y = x^2$ and the point $\mathbf{p} = (0, 2)$. The circle of radius $\sqrt7/2$ around $\mathbf{p}$ touches the parabola at the two closest points, and the segments from $\mathbf{p}$ to them are normal to the parabola. The origin also solves the equations, but near it the parabola runs inside the dashed circle of radius 2: it is a local maximum of the distance.
 :::
 
-The figure shows the geometry. At a closest point $\mathbf{q}$ the equation $\nabla f = \lambda \nabla g$ says that $\mathbf{q} - \mathbf{p}$ is normal to the curve. This is true for each smooth curve and each point $\mathbf{p}$ not on it, and it is the reason why the shortest path from a point to a road meets the road at a right angle.
+The figure shows the geometry. At a closest point $\mathbf{q}$ the equation $\nabla f = \lambda \nabla g$ says that $\mathbf{q} - \mathbf{p}$ is normal to the curve. This is true for each smooth curve and each point $\mathbf{p}$ not on it. It is the reason why the shortest path from a point to a road meets the road at a right angle.
 
 ## The inequality of the means
 
-The **arithmetic mean** of positive numbers $x_1, \dots, x_n$ is $(x_1 + \dots + x_n)/n$, and their **geometric mean** is $(x_1 x_2 \cdots x_n)^{1/n}$.
+The arithmetic mean of positive numbers $x_1, \dots, x_n$ is $(x_1 + \dots + x_n)/n$, and their geometric mean is $(x_1 x_2 \cdots x_n)^{1/n}$.
 
 ::: proposition prop:lag-am-gm (Inequality of the means)
 For all positive numbers $x_1, \dots, x_n$,
@@ -56,7 +56,7 @@ Fix $s > 0$, and let $P(\mathbf{x}) = x_1 x_2 \cdots x_n$ on the set $T$ of poin
 The constraint $g(\mathbf{x}) = x_1 + \dots + x_n$ has $\nabla g = (1, \dots, 1) \ne \mathbf{0}$. Since $\partial_i P(\mathbf{x}) = P(\mathbf{x})/x_i$ on $U$, the theorem of Lagrange gives $P(\mathbf{a})/a_i = \lambda$ for all $i$. So all $a_i$ are equal to $P(\mathbf{a})/\lambda$, hence to $s/n$, and $\mathbf{a}$ is the only point of $T$ where $P$ is largest. This gives $x_1 \cdots x_n \le (s/n)^n$ on $T$, with equality only at $\mathbf{a}$. Take $s = x_1 + \dots + x_n$ and $n$-th roots.
 :::
 
-The proof shows the pattern of many inequalities: to prove $F \le G$, fix $G$ and show by multipliers that the largest value of $F$ is at most $G$. Exercise @exr:lag-weighted-am-gm proves a weighted form in this way.
+The proof shows the pattern of many inequalities: to prove $F \le G$, fix $G$ and show by multipliers that the largest value of $F$ is at most $G$. @exr:lag-weighted-am-gm proves a weighted form in this way.
 
 ## Eigenvalues as extreme values
 
@@ -74,7 +74,7 @@ since $a_{ji} = a_{ij}$, so $\nabla Q = 2A\mathbf{x}$. At a point $\mathbf{u}$ w
 
 So a real symmetric matrix has a real eigenvalue and a real eigenvector, and we needed no complex numbers to see it. The eigenvector of the largest eigenvalue is the direction in which the form is largest. @fig:lag-rayleigh shows this for
 $$ A = \begin{pmatrix} 5 & 2 \\ 2 & 2 \end{pmatrix} , \qquad Q(\cos t, \sin t) = \tfrac72 + \tfrac32 \cos 2t + 2 \sin 2t . $$
-The amplitude of the last expression is $\sqrt{9/4 + 4} = \tfrac52$, so $Q$ runs between $\tfrac72 - \tfrac52 = 1$ and $\tfrac72 + \tfrac52 = 6$ on the circle, and 1 and 6 are the eigenvalues of $A$. Exercise @exr:lag-second-eigenvalue finds the other eigenvalues by adding constraints.
+The amplitude of the last expression is $\sqrt{9/4 + 4} = \tfrac52$, so $Q$ runs between $\tfrac72 - \tfrac52 = 1$ and $\tfrac72 + \tfrac52 = 6$ on the circle, and 1 and 6 are the eigenvalues of $A$. @exr:lag-second-eigenvalue finds the other eigenvalues by adding constraints.
 
 ::: figure fig:lag-rayleigh {fig=n2-rayleigh-sphere width=0.85}
 (a) The unit circle and the level curves $Q = 6$ and $Q = 1$ of $Q(\mathbf{x}) = \mathbf{x} \cdot A\mathbf{x}$. They touch the circle at the eigenvectors $\pm \mathbf{v}_1 = \pm(2, 1)/\sqrt5$ and $\pm \mathbf{v}_2 = \pm(1, -2)/\sqrt5$. (b) The values of $Q$ along the circle, between the eigenvalues 1 and 6.

@@ -40,7 +40,7 @@ Light goes from the point $A = (0, a)$ above the line $y = 0$ to the point $B = 
 :::
 
 ::: exercise exr:lag-entropy {level=2}
-For $p_1, \dots, p_n > 0$ with $p_1 + \dots + p_n = 1$, the **entropy** is $H(\mathbf{p}) = -\sum_{i} p_i \ln p_i$.
+For $p_1, \dots, p_n > 0$ with $p_1 + \dots + p_n = 1$, the entropy is $H(\mathbf{p}) = -\sum_{i} p_i \ln p_i$.
 
 1. Show that the only point where $\nabla H = \lambda \nabla g$, for $g = p_1 + \dots + p_n$, is $p_1 = \dots = p_n = 1/n$, and find $H$ there.
 2. Extend $H$ to the closed set where all $p_i \ge 0$ by $0 \ln 0 = 0$, and show that it is continuous there. Prove by induction on $n$ that its largest value is $\ln n$. For the step, show that the largest value is not taken at a point with some $p_i = 0$.
@@ -79,7 +79,7 @@ Let $f$ and $g$ be of class $C^2$ on an open set of $\mathbb{R}^n$, let $\mathbf
 
 1. Let $\boldsymbol{\gamma}$ be a $C^2$ curve with values in $\{g = c\}$, with $\boldsymbol{\gamma}(0) = \mathbf{a}$ and $\boldsymbol{\gamma}'(0) = \mathbf{v}$. Show that
 $$ \frac{d^2}{dt^2} f(\boldsymbol{\gamma}(t)) \Big|_{t=0} = \mathbf{v} \cdot H_L(\mathbf{a}) \, \mathbf{v} , $$
-where $H_L$ is the Hessian (@def:hessian) of $L$ as a function of $\mathbf{x}$ alone. Differentiate $g(\boldsymbol{\gamma}(t)) = c$ twice too.
+where $H_L$ is the Hessian (@def:hessian) of $L$ as a function of $\mathbf{x}$, with $\lambda$ fixed. Differentiate $g(\boldsymbol{\gamma}(t)) = c$ twice too.
 2. Conclude that if $\mathbf{v} \cdot H_L(\mathbf{a}) \mathbf{v} < 0$, then $f(\boldsymbol{\gamma}(t))$ has a strict local maximum at $t = 0$.
 3. Check part 1 for $f = xy$ and $g = x^2 + y^2 = 2$ at $(1, 1)$, with $\boldsymbol{\gamma}(t) = \big(\sqrt2 \cos(\pi/4 + t), \sqrt2 \sin(\pi/4 + t)\big)$.
 :::
@@ -88,7 +88,7 @@ where $H_L$ is the Hessian (@def:hessian) of $L$ as a function of $\mathbf{x}$ a
 Zenodorus, a Greek geometer of the second century BC, proved that among the polygons with $n$ sides and a given perimeter, the regular one has the largest area. His work is lost, but Theon of Alexandria and Pappus kept its content. This exercise proves two cases with multipliers. Let $n \ge 3$.
 
 1. A polygon inscribed in the unit circle that contains the centre has central angles $\theta_1, \dots, \theta_n$ in $[0, \pi]$ with $\theta_1 + \dots + \theta_n = 2\pi$, and its area is $A = \tfrac12 \sum_i \sin\theta_i$. Show that $A$ has a largest value on this set of angles, that it is not taken at a point with some $\theta_i = 0$ or $\theta_i = \pi$, and that all $\theta_i$ are equal there. So the regular $n$-gon has the largest area, $\tfrac{n}{2} \sin(2\pi/n)$.
-2. A polygon with an inscribed circle of radius $r$ has the area $A = r^2 \sum_i \tan\alpha_i$ and the perimeter $p = 2r \sum_i \tan\alpha_i$, where $\alpha_i$ is half the angle at the centre that the $i$-th side subtends, so $0 < \alpha_i < \pi/2$ and $\alpha_1 + \dots + \alpha_n = \pi$. Show that $A = p^2 / (4 \sum_i \tan\alpha_i)$.
+2. A polygon with an inscribed circle of radius $r$ has the area $A = r^2 \sum_i \tan\alpha_i$ and the perimeter $p = 2r \sum_i \tan\alpha_i$. Here $\alpha_i$ is half the angle at the centre that the $i$-th side subtends, so $0 < \alpha_i < \pi/2$ and $\alpha_1 + \dots + \alpha_n = \pi$. Show that $A = p^2 / (4 \sum_i \tan\alpha_i)$.
 3. Show that $F(\boldsymbol{\alpha}) = \sum_i \tan\alpha_i$ has a smallest value on this set, at a point with all $\alpha_i > 0$, and that all $\alpha_i$ are then equal. Conclude that $A \le p^2 / (4n \tan(\pi/n))$, with equality only for the regular $n$-gon.
 4. Show that $n \tan(\pi/n) > \pi$, so each such polygon has a smaller area than the circle with the same perimeter, and that the bound tends to the area $p^2/(4\pi)$ of that circle as $n \to \infty$.
 :::
