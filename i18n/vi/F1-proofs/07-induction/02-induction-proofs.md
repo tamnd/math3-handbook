@@ -1,7 +1,7 @@
 ---
 title: Chứng minh bằng quy nạp
 source: content/F1-proofs/07-induction/02-induction-proofs.md
-source_hash: "3a774716"
+source_hash: "4cb0d5d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Bước cơ sở. Với $n = 1$, vế trái bằng 1 và vế phải bằng $1 \
 Bước quy nạp. Cho $k \geq 1$, và giả sử $1 + 2 + \dots + k = k(k + 1)/2$. Cộng $k + 1$ vào hai vế:
 $$ 1 + 2 + \dots + k + (k + 1) = \frac{k(k + 1)}{2} + (k + 1) = \frac{k(k + 1) + 2(k + 1)}{2} = \frac{(k + 1)(k + 2)}{2} . $$
 Đây là $P(k + 1)$. Theo quy nạp, $P(n)$ đúng với mỗi $n \geq 1$.
+:::
+
+::: lean prop:gauss-sum
 :::
 
 Bước quy nạp có một khuôn mẫu lặp lại trong hầu hết các chứng minh về tổng. Tổng đến $k + 1$ bằng tổng đến $k$ cộng thêm một số hạng. Giả thiết quy nạp thay tổng đến $k$ bằng công thức của nó, rồi các phép biến đổi đại số đưa kết quả về dạng của công thức với $k + 1$. Hãy viết ra đích $P(k + 1)$ trước khi bắt đầu biến đổi, để bạn biết các phép biến đổi phải đi tới đâu.

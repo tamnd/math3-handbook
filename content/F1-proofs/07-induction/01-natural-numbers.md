@@ -42,6 +42,9 @@ Then $P(n)$ is true for each $n \in \mathbb{N}$.
 Let $S = \{n \in \mathbb{N} \mid P(n) \text{ is true}\}$. By the first hypothesis, $0 \in S$. Let $k \in S$. Then $P(k)$ is true, so $P(k + 1)$ is true by the second hypothesis, and $k + 1 \in S$. So $S$ contains 0 and contains $k + 1$ whenever it contains $k$. By property 4 of @def:natural-numbers, $S = \mathbb{N}$. So $P(n)$ is true for each $n \in \mathbb{N}$.
 :::
 
+::: lean thm:induction
+:::
+
 A proof that uses @thm:induction is a **proof by induction**. It has two parts. The **base case** is the proof of $P(0)$. The **inductive step** is the proof of the implication $P(k) \Rightarrow P(k + 1)$ for an arbitrary $k$. In the inductive step we assume $P(k)$ and deduce $P(k + 1)$. The assumption $P(k)$ is the **induction hypothesis**. It is not the claim that $P(k)$ is true for each $k$. It is the hypothesis of an implication, which we prove in the direct way of Chapter 3: assume the hypothesis, deduce the conclusion. These are the two pieces of @fig:dominoes: the push is the base case, and the spacing of the dominoes is the inductive step.
 
 ::: example ex:ind-first-proof (Powers of 2 grow)

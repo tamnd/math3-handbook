@@ -1,7 +1,7 @@
 ---
 title: Các số tự nhiên và quy nạp
 source: content/F1-proofs/07-induction/01-natural-numbers.md
-source_hash: "74f12d68"
+source_hash: "6f615902"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Khi đó $P(n)$ đúng với mỗi $n \in \mathbb{N}$.
 
 ::: proof
 Đặt $S = \{n \in \mathbb{N} \mid P(n) \text{ đúng}\}$. Theo giả thiết thứ nhất, $0 \in S$. Cho $k \in S$. Khi đó $P(k)$ đúng, nên $P(k + 1)$ đúng theo giả thiết thứ hai, và $k + 1 \in S$. Vậy $S$ chứa 0 và chứa $k + 1$ mỗi khi nó chứa $k$. Theo tính chất 4 của @def:natural-numbers, $S = \mathbb{N}$. Vậy $P(n)$ đúng với mỗi $n \in \mathbb{N}$.
+:::
+
+::: lean thm:induction
 :::
 
 Một chứng minh dùng @thm:induction là một **chứng minh bằng quy nạp**. Nó có hai phần. **Bước cơ sở** là chứng minh của $P(0)$. **Bước quy nạp** là chứng minh của phép kéo theo $P(k) \Rightarrow P(k + 1)$ với một $k$ tùy ý. Trong bước quy nạp, ta giả sử $P(k)$ và suy ra $P(k + 1)$. Giả thiết $P(k)$ là **giả thiết quy nạp**. Nó không phải là khẳng định rằng $P(k)$ đúng với mọi $k$. Nó là giả thiết của một phép kéo theo, mà ta chứng minh theo cách trực tiếp của Chương 3: giả sử giả thiết, suy ra kết luận. Đây là hai phần của @fig:dominoes: cú đẩy là bước cơ sở, và khoảng cách giữa các quân domino là bước quy nạp.

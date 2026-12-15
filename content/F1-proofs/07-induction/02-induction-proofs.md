@@ -27,6 +27,9 @@ $$ 1 + 2 + \dots + k + (k + 1) = \frac{k(k + 1)}{2} + (k + 1) = \frac{k(k + 1) +
 This is $P(k + 1)$. By induction, $P(n)$ holds for each $n \geq 1$.
 :::
 
+::: lean prop:gauss-sum
+:::
+
 The inductive step has a pattern that returns in most proofs about sums. The sum up to $k + 1$ is the sum up to $k$ plus one more term. The induction hypothesis replaces the sum up to $k$ by its formula, and then algebra brings the result into the form of the formula for $k + 1$. Write the target $P(k + 1)$ down before you start the algebra, so that you know where the algebra must arrive.
 
 ::: example ex:ind-odd-sum (The sum of the odd numbers)

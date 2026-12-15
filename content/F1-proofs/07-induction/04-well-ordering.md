@@ -41,6 +41,9 @@ Inductive step. Let $k \in \mathbb{N}$, and assume that $0, 1, \dots, k$ are not
 So no natural number is in $S$, and $S$ is empty. This is the contrapositive of the theorem.
 :::
 
+::: lean thm:well-ordering
+:::
+
 The name of the theorem comes from order theory: an order is a well-order when each nonempty subset has a least element. The **well-ordering principle** says that the order $\leq$ on $\mathbb{N}$ is a well-order.
 
 ## Well-ordering gives induction

@@ -1,7 +1,7 @@
 ---
 title: Định nghĩa đệ quy
 source: content/F1-proofs/07-induction/05-recursive-definitions.md
-source_hash: "3d327faa"
+source_hash: "9539254e"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Cho $(a_n)$ và $(b_n)$ là hai dãy với $a_0 = b_0$. Cho $g$ là một hàm, 
 
 ::: proof
 Quy nạp theo $n$. Bước cơ sở $a_0 = b_0$ là một giả thiết. Nếu $a_k = b_k$ thì $a_{k+1} = g(k, a_k) = g(k, b_k) = b_{k+1}$.
+:::
+
+::: lean prop:recursion-unique
 :::
 
 Câu hỏi thứ nhất, về sự tồn tại, có vẻ không cần chứng minh: tính $a_0$, rồi $a_1$, rồi $a_2$, và cứ tiếp tục. Nhưng “cứ tiếp tục” là phần cần cẩn thận, vì một hàm trên $\mathbb{N}$ là một tập các cặp (@def:function), và ta phải chỉ ra rằng có một tập chứa tất cả các cặp cùng một lúc. Chương 11 xây dựng tập này từ các tiên đề của lý thuyết tập hợp. Cho đến lúc đó, ta dùng các định nghĩa đệ quy một cách tự do, và ta biết rằng mỗi định nghĩa cho nhiều nhất một dãy.

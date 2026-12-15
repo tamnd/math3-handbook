@@ -30,6 +30,9 @@ For each $n \in \mathbb{N}$: $\binom{n}{k} = 0$ for each $k > n$, and $\binom{n}
 By induction on $n$. For $n = 0$: $\binom{0}{0} = 1$, and $\binom{0}{k} = 0$ for $k \geq 1$, by the definition. Assume the claims for $n$. If $k > n + 1$, write $k = j + 1$ with $j > n$. Then $\binom{n+1}{j+1} = \binom{n}{j} + \binom{n}{j+1} = 0 + 0 = 0$, since $j > n$ and $j + 1 > n$. And $\binom{n+1}{n+1} = \binom{n}{n} + \binom{n}{n+1} = 1 + 0 = 1$.
 :::
 
+::: lean lem:ind-choose-edge
+:::
+
 ## Two other faces of the same numbers
 
 The binomial coefficients appear in two other ways: as a formula with factorials, and as a count of subsets.

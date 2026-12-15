@@ -27,6 +27,9 @@ Let $(a_n)$ and $(b_n)$ be two sequences with $a_0 = b_0$. Let $g$ be a function
 By induction on $n$. The base case $a_0 = b_0$ is an assumption. If $a_k = b_k$, then $a_{k+1} = g(k, a_k) = g(k, b_k) = b_{k+1}$.
 :::
 
+::: lean prop:recursion-unique
+:::
+
 The first question, existence, seems to need no proof: compute $a_0$, then $a_1$, then $a_2$, and go on. But "go on" is the part that needs care, since a function on $\mathbb{N}$ is a set of pairs (@def:function), and we must show that one set holds all the pairs at once. Chapter 11 builds this set from the axioms of set theory. Until then we use recursive definitions freely, and we know that each one gives at most one sequence.
 
 ## Sums, products and powers

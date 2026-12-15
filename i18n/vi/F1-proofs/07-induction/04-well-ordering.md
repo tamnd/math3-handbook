@@ -1,7 +1,7 @@
 ---
 title: Nguyên lý sắp thứ tự tốt
 source: content/F1-proofs/07-induction/04-well-ordering.md
-source_hash: "4a9c8b2b"
+source_hash: "e65209e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Bước cơ sở. Nếu $0 \in S$ thì 0 là một phần tử nhỏ nhất củ
 Bước quy nạp. Cho $k \in \mathbb{N}$, và giả sử $0, 1, \dots, k$ không thuộc $S$. Nếu $k + 1 \in S$ thì mỗi phần tử của $S$ đều không nhỏ hơn $k + 1$, nên $k + 1$ là một phần tử nhỏ nhất của $S$. Điều đó không thể xảy ra, nên $k + 1 \notin S$.
 
 Vậy không số tự nhiên nào thuộc $S$, và $S$ là tập rỗng. Đây là mệnh đề phản đảo của định lý.
+:::
+
+::: lean thm:well-ordering
 :::
 
 Tên của định lý đến từ lý thuyết thứ tự: một thứ tự là một thứ tự tốt khi mỗi tập con khác rỗng đều có một phần tử nhỏ nhất. **Nguyên lý sắp thứ tự tốt** nói rằng thứ tự $\leq$ trên $\mathbb{N}$ là một thứ tự tốt.

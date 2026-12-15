@@ -1,7 +1,7 @@
 ---
 title: Quy nạp mạnh
 source: content/F1-proofs/07-induction/03-strong-induction.md
-source_hash: "083efea8"
+source_hash: "ec2db577"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Cho $P(n)$ là một mệnh đề về một số tự nhiên $n$. Giả sử:
 2. với mỗi $k \in \mathbb{N}$, nếu $P(0), P(1), \dots, P(k)$ đều đúng thì $P(k + 1)$ đúng.
 
 Khi đó $P(n)$ đúng với mỗi $n \in \mathbb{N}$.
+:::
+
+::: lean thm:strong-induction
 :::
 
 Giả thiết trong điều kiện thứ hai, “$P(j)$ với mỗi $j \leq k$”, là giả thiết quy nạp của một phép **quy nạp mạnh**. Nó dài hơn giả thiết “$P(k)$” của quy nạp thông thường, nên nó cho bạn nhiều thứ hơn để dùng. @fig:strong-induction-ladder cho thấy sự khác nhau: trong quy nạp thông thường, mỗi bậc tựa vào một bậc ngay trước nó, còn trong quy nạp mạnh, một bậc có thể tựa vào bất kỳ bậc nào đứng trước nó.

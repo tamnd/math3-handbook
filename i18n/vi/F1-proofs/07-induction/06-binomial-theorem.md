@@ -1,7 +1,7 @@
 ---
 title: Định lý nhị thức
 source: content/F1-proofs/07-induction/06-binomial-theorem.md
-source_hash: "dd9bfde0"
+source_hash: "a4499e5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Với mỗi $n \in \mathbb{N}$: $\binom{n}{k} = 0$ với mỗi $k > n$, và $\bi
 
 ::: proof
 Quy nạp theo $n$. Với $n = 0$: $\binom{0}{0} = 1$, và $\binom{0}{k} = 0$ với $k \geq 1$, theo định nghĩa. Giả sử các khẳng định đúng với $n$. Nếu $k > n + 1$, viết $k = j + 1$ với $j > n$. Khi đó $\binom{n+1}{j+1} = \binom{n}{j} + \binom{n}{j+1} = 0 + 0 = 0$, vì $j > n$ và $j + 1 > n$. Và $\binom{n+1}{n+1} = \binom{n}{n} + \binom{n}{n+1} = 1 + 0 = 1$.
+:::
+
+::: lean lem:ind-choose-edge
 :::
 
 ## Hai bộ mặt khác của cùng những con số

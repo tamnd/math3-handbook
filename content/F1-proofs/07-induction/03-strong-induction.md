@@ -17,6 +17,9 @@ Let $P(n)$ be a statement about a natural number $n$. Assume:
 Then $P(n)$ is true for each $n \in \mathbb{N}$.
 :::
 
+::: lean thm:strong-induction
+:::
+
 The hypothesis in the second condition, "$P(j)$ for each $j \leq k$", is the induction hypothesis of a **strong induction**. It is longer than the hypothesis "$P(k)$" of ordinary induction, so it gives you more to work with. @fig:strong-induction-ladder shows the difference: in ordinary induction each step leans on the one step before it, and in strong induction a step can lean on any of the steps before it.
 
 ::: figure fig:strong-induction-ladder {fig=f1-strong-induction-ladder width=1.0}
