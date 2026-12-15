@@ -88,7 +88,7 @@ Let $X$ be a metric space in which each sequence $F_1 \supseteq F_2 \supseteq \c
 ::: exercise exr:cmpl-qp-field {level=3}
 Let $p$ be a prime, and let $\mathbb{Q}_p$ be the completion of $\mathbb{Q}$ for the $p$-adic distance.
 
-1. Show that the sums and the products of Cauchy sequences are Cauchy sequences, and that the classes of the sums and the products depend only on the classes of the factors.
+1. Show that the sums and the products of Cauchy sequences are Cauchy sequences, and that the classes of the sums and the products depend only on the classes of the terms.
 2. Show that $|\xi|_p = \lim |x_n|_p$ for $\xi = [x_n]$, and that the sequence $|x_n|_p$ is constant from some place on when $\xi \ne 0$.
 3. Show that each $\xi \ne 0$ has an inverse, the class of $(1/x_n)$ with the terms $x_n = 0$ left out.
 4. Deduce that $\mathbb{Q}_p$ is a field with $|\xi \eta|_p = |\xi|_p |\eta|_p$.

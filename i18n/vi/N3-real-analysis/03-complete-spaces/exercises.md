@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N3-real-analysis/03-complete-spaces/exercises.md
-source_hash: "539a47be"
+source_hash: "f63ffab4"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ Cho $X$ là một không gian mêtric trong đó mỗi dãy $F_1 \supseteq F_2 \
 ::: exercise exr:cmpl-qp-field {level=3}
 Cho $p$ là một số nguyên tố, và gọi $\mathbb{Q}_p$ là bổ sung đầy đủ của $\mathbb{Q}$ đối với khoảng cách $p$-adic.
 
-1. Chứng minh rằng tổng và tích của các dãy Cauchy là các dãy Cauchy, và lớp của tổng và của tích chỉ phụ thuộc vào lớp của các thừa số.
+1. Chứng minh rằng tổng và tích của các dãy Cauchy là các dãy Cauchy, và lớp của tổng và của tích chỉ phụ thuộc vào lớp của các số hạng.
 2. Chứng minh rằng $|\xi|_p = \lim |x_n|_p$ với $\xi = [x_n]$, và dãy $|x_n|_p$ là dãy hằng kể từ một chỉ số nào đó trở đi khi $\xi \ne 0$.
 3. Chứng minh rằng mỗi $\xi \ne 0$ có một phần tử nghịch đảo, là lớp của $(1/x_n)$ khi bỏ đi các số hạng $x_n = 0$.
 4. Suy ra $\mathbb{Q}_p$ là một trường với $|\xi \eta|_p = |\xi|_p |\eta|_p$.

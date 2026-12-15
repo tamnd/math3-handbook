@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N3-real-analysis/03-complete-spaces/solutions.md
-source_hash: "71a78847"
+source_hash: "97b05d50"
 translator: agent
 reviewed_by: ""
 ---
@@ -144,7 +144,7 @@ Cho $(x_n)$ là một dãy Cauchy, và gọi $F_n$ là bao đóng của $T_n = \
 :::
 
 ::: solution exr:cmpl-completion-examples
-1. Tập $\mathbb{Z}_2$ đóng trong $\mathbb{Q}_2$ vì là một hình cầu đóng, nên nó đầy đủ. Mỗi phần tử $\xi$ của nó là giới hạn của các số hữu tỉ $q$ với $|q|_2 \le 1$, tức là các số hữu tỉ có mẫu số lẻ $b$. Với $q = a/b$ như vậy và mỗi $k$, có một số nguyên $x$ với $xb \equiv a \pmod{2^k}$, và $|q - x|_2 \le 2^{-k}$. Vậy $\mathbb{Z}$ trù mật trong $\mathbb{Z}_2$, và $\mathbb{Z}_2$ là bổ sung đầy đủ của $\mathbb{Z}$. Về các chữ số, các số nguyên xấp xỉ $\xi$ với sai số không quá $2^{-k}$ tạo thành một lớp modulo $2^k$, và các chữ số $c_0, \dots, c_{k-1}$ là các chữ số nhị phân của phần tử nhỏ nhất của lớp đó. Các chữ số này khớp nhau với các giá trị khác nhau của $k$, nên chúng xác định một chuỗi với tổng $\xi$. Hai chuỗi chữ số khác nhau thì khác nhau lần đầu tại một vị trí $k$ nào đó, nên tổng của chúng sai khác nhau một phần tử có giá trị tuyệt đối $2^{-k}$.
+1. Tập $\mathbb{Z}_2$ đóng trong $\mathbb{Q}_2$ vì là một hình cầu đóng, nên nó đầy đủ. Mỗi phần tử $\xi$ của nó là giới hạn của các số hữu tỉ $q$ với $|q|_2 \le 1$, tức là các số hữu tỉ có mẫu số lẻ $b$. Với $q = a/b$ như vậy và mỗi $k$, có một số nguyên $x$ với $xb \equiv a \pmod{2^k}$, và $|q - x|_2 \le 2^{-k}$. Vậy $\mathbb{Z}$ trù mật trong $\mathbb{Z}_2$, và $\mathbb{Z}_2$ là bổ sung đầy đủ của $\mathbb{Z}$. Về các chữ số, các số nguyên xấp xỉ $\xi$ với sai số không quá $2^{-k}$ tạo thành một lớp modulo $2^k$, và các chữ số $c_0, \dots, c_{k-1}$ là các chữ số nhị phân của phần tử không âm nhỏ nhất của lớp đó. Các chữ số này khớp nhau với các giá trị khác nhau của $k$, nên chúng xác định một chuỗi với tổng $\xi$. Hai chuỗi chữ số khác nhau thì khác nhau lần đầu tại một vị trí $k$ nào đó, nên tổng của chúng sai khác nhau một phần tử có giá trị tuyệt đối $2^{-k}$.
 2. $3 \cdot 11 = 33 \equiv 1 \pmod{32}$ và $3 \cdot 43 = 129 \equiv 1 \pmod{128}$. Các chữ số là $1, 1, 0, 1, 0, 1, 0, 1, \dots$, và thật vậy $1 + 2 + 2^3 + 2^5 + \cdots = 1 + 2/(1 - 4) = \tfrac13$. Mẫu số $3$ lẻ, nên $|\tfrac13|_2 = 1$.
 3. $\mathbb{Q} \cap [0, 1]$ trù mật trong không gian đầy đủ $[0, 1]$. Một đa thức với hệ số thực là giới hạn đều trên $[0, 1]$ của các đa thức với hệ số hữu tỉ, vì $|\sum (a_k - q_k) x^k| \le \sum |a_k - q_k|$. Kết hợp với @thm:weierstrass-approximation, các đa thức với hệ số hữu tỉ trù mật trong không gian đầy đủ $C[0, 1]$.
 :::
