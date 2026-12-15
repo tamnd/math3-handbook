@@ -1,7 +1,7 @@
 ---
 title: Không gian xác suất rời rạc
 source: content/P1-probability/01-probability-spaces/06-ps-discrete.md
-source_hash: "b10a8ac8"
+source_hash: "ea9057e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Tổng trên tập đếm được
 
-Nói chung, một tập đếm được không có phần tử đầu hay phần tử cuối, nên trước hết ta phải nói rõ $\sum_{\omega \in A} p(\omega)$ có nghĩa gì khi $A$ vô hạn. Với các số hạng không âm, thứ tự không quan trọng, và ta có thể dùng các tổng hữu hạn.
+Nói chung, một tập đếm được không có thứ tự tự nhiên, nên một tổng trên tập đó không phải là một chuỗi với thứ tự cho trước. Trước hết ta phải nói rõ $\sum_{\omega \in A} p(\omega)$ có nghĩa gì khi $A$ vô hạn. Với các số hạng không âm, thứ tự không quan trọng, và ta có thể dùng các tổng hữu hạn.
 
 Với $p : \Omega \to [0, \infty)$ và $A \subseteq \Omega$ bất kỳ, ta định nghĩa
 $$ \sum_{\omega \in A} p(\omega) = \sup \left\{ \sum_{\omega \in E} p(\omega) : E \subseteq A, \ E \text{ hữu hạn} \right\} , $$

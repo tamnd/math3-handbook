@@ -1,7 +1,7 @@
 ---
 title: Xác suất có điều kiện
 source: content/P1-probability/02-conditional-probability/01-cp-conditioning.md
-source_hash: "0b64f5ee"
+source_hash: "22186f95"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,6 +67,6 @@ $\mathbb{P}(A \mid B)$ và $\mathbb{P}(B \mid A)$ là hai số khác nhau. Trong
 
 ::: check chk:cp-conditioning
 1. Gieo hai con xúc xắc cân đối. Tìm xác suất để hai con ra cùng một số, khi biết tổng bằng 8.
-2. Một gia đình có hai con, và mỗi thứ tự trong bốn thứ tự $\mathrm{BB}, \mathrm{BG}, \mathrm{GB}, \mathrm{GG}$ có xác suất $1/4$. Tìm xác suất để cả hai con đều là con gái, khi biết con đầu là con gái.
+2. Một gia đình có hai con. Viết B cho con trai và G cho con gái, con lớn viết trước. Mỗi thứ tự trong bốn thứ tự $\mathrm{BB}, \mathrm{BG}, \mathrm{GB}, \mathrm{GG}$ có xác suất $1/4$. Tìm xác suất để cả hai con đều là con gái, khi biết con đầu là con gái.
 3. Dùng @thm:conditional-is-probability để giải thích vì sao $\mathbb{P}(A \mid B) \le 1$ với mọi biến cố $A$.
 :::

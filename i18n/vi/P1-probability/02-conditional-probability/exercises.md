@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/02-conditional-probability/exercises.md
-source_hash: "fb2e7bef"
+source_hash: "897c0b1d"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ Một người quản lý phỏng vấn $n$ ứng viên cho một vị trí vi�
 Cho $E_1, E_2, \dots$ là các biến cố độc lập toàn phần. Cho $I_1, I_2, \dots$ là các tập chỉ số hữu hạn, đôi một rời nhau, và đặt $F_k = \bigcap_{i \in I_k} E_i$.
 
 1. Chứng minh rằng các biến cố $F_1, F_2, \dots$ độc lập toàn phần.
-2. Dùng phần 1 để hoàn thành lập luận của @ex:cp-monkey. Lấy $E_i$ là biến cố “phím thứ $i$ là chữ cái mà MATH cần ở vị trí $i$ của khối chứa nó”.
+2. Dùng phần 1 để hoàn thành lập luận của @ex:cp-monkey. Lấy $E_i$ là biến cố “lần gõ thứ $i$ là chữ cái mà MATH cần ở vị trí của nó trong khối chứa nó”. Lần gõ thứ $i$ nằm ở vị trí $i - 4(k - 1)$ của khối $k$.
 3. Chứng minh rằng phần 1 có thể sai khi hai trong các tập $I_k$ giao nhau.
 :::
 

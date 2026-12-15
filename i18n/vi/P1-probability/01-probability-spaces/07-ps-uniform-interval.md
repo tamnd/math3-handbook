@@ -1,7 +1,7 @@
 ---
 title: Xác suất đều trên một khoảng
 source: content/P1-probability/01-probability-spaces/07-ps-uniform-interval.md
-source_hash: "95f33fcf"
+source_hash: "c2f1f88a"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Mọi quy tắc của @sec:ps-rules và @sec:ps-continuity đều đúng cho xá
 Cho $\mathbb{P}$ là xác suất đều trên $[0, 1]$.
 
 1. $\mathbb{P}(\{x\}) = 0$ với mỗi $x \in [0, 1]$.
-2. Các khoảng mở, nửa mở và đóng có cùng hai đầu mút thì có cùng xác suất $d - c$.
+2. Với $0 \le c \le d \le 1$, các khoảng $(c, d)$, $[c, d)$, $(c, d]$ và $[c, d]$ đều có xác suất $d - c$.
 3. Mỗi tập đếm được $C \subseteq [0, 1]$ có $\mathbb{P}(C) = 0$. Nói riêng, $\mathbb{P}(\mathbb{Q} \cap [0, 1]) = 0$.
 4. Xác suất của một hợp hữu hạn hay đếm được các khoảng đôi một rời nhau bằng tổng độ dài của chúng.
 :::

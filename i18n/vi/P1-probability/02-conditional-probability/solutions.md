@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P1-probability/02-conditional-probability/solutions.md
-source_hash: "3ea9363e"
+source_hash: "a4b571d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -156,8 +156,8 @@ Với $n = 100$ và $10^6$ thứ tự cho mỗi $r$, các ước lượng với 
 
 ::: hint exr:cp-blocks
 1. Lấy hữu hạn chỉ số $k_1 < \dots < k_m$. Giao $F_{k_1} \cap \dots \cap F_{k_m}$ là giao của các $E_i$ với $i$ chạy trên hợp của các tập $I_{k_j}$. Hợp này là hợp rời nhau, nên quy tắc tích cho các $E_i$ tách thành một tích cho mỗi $k_j$, và mỗi tích đó bằng $\mathbb{P}(F_{k_j})$.
-2. Theo mô hình, các biến cố $\{\text{phím } i = c\}$ với các phím khác nhau độc lập toàn phần. Mỗi $A_k$ là $F_k$ với khối $I_k = \{4k - 3, \dots, 4k\}$.
-3. Tung hai đồng xu cân đối và lấy $I_1 = \{1\}$ và $I_2 = \{1, 2\}$. Khi đó $F_2 \subseteq F_1$, và $\mathbb{P}(F_1 \cap F_2) = 1/4 \ne 1/8$.
+2. Theo mô hình, các biến cố $\{\text{lần gõ } i = c\}$ với các lần gõ khác nhau độc lập toàn phần. Mỗi $A_k$ là $F_k$ với khối $I_k = \{4k - 3, \dots, 4k\}$.
+3. Tung hai đồng xu cân đối, gọi $E_i$ là biến cố “đồng xu $i$ ra mặt ngửa”, và lấy $I_1 = \{1\}$ và $I_2 = \{1, 2\}$. Khi đó $F_2 \subseteq F_1$, và $\mathbb{P}(F_1 \cap F_2) = 1/4 \ne 1/8$.
 :::
 
 ::: hint exr:cp-runs

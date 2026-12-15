@@ -1,7 +1,7 @@
 ---
 title: Các phép thử độc lập
 source: content/P1-probability/02-conditional-probability/04-cp-trials.md
-source_hash: "62f4eb05"
+source_hash: "12044cb5"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ $$\mathbb{P}(\text{không bao giờ ra mặt ngửa}) = \lim_{n \to \infty} (1 -
 ::: example ex:cp-taking-turns (Lần lượt tung)
 Ann và Ben lần lượt tung một đồng xu có $\mathbb{P}(\text{mặt ngửa}) = p$. Ann tung trước, và người đầu tiên tung được mặt ngửa thắng. Ann thắng khi mặt ngửa đầu tiên xuất hiện ở một lần tung lẻ, nên
 $$\mathbb{P}(\text{Ann thắng}) = \sum_{j=0}^{\infty} \mathbb{P}(W_{2j+1}) = \sum_{j=0}^{\infty} (1-p)^{2j} p = \frac{p}{1 - (1 - p)^2} = \frac{1}{2 - p}.$$
-Với đồng xu cân đối, Ann thắng với xác suất $2/3$. Được tung trước là một lợi thế lớn. Khi $p$ giảm dần về $0$, trò chơi kéo dài hơn và lợi thế co lại về $1/2$.
+Với đồng xu cân đối, Ann thắng với xác suất $2/3$. Được tung trước là một lợi thế lớn. Khi $p$ giảm dần về $0$, trò chơi kéo dài hơn, xác suất thắng của Ann giảm dần về $1/2$, và lợi thế của việc tung trước dần tới 0.
 :::
 
 ## Các phép thử khác {#sec:cp-other-trials}

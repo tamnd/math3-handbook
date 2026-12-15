@@ -1,7 +1,7 @@
 ---
 title: Chỉnh hợp
 source: content/D1-discrete-mathematics/02-permutations-combinations/01-arrangements.md
-source_hash: "9ce020f6"
+source_hash: "950f1dd0"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Thứ tự từ điển so sánh hai từ như cách một cuốn từ điển l
 
 Với 2431, bước 1 tìm được $i = 1$, vì $2 < 4$ và đuôi 431 giảm. Bước 2 tìm được $a_3 = 3$, phần tử cuối cùng lớn hơn 2. Phép đổi chỗ cho 3421, và việc đảo ngược đuôi cho 3124. Không có hoán vị nào nằm giữa 2431 và 3124 theo thứ tự từ điển: các hoán vị bắt đầu bằng 2 kết thúc ở 2431, hoán vị lớn nhất trong số đó, và 3124 là hoán vị nhỏ nhất bắt đầu bằng 3.
 
-Quy tắc này đúng cũng vì lý do đó. Đuôi $a_{i+1} \cdots a_n$ giảm, nên nó là cách sắp xếp lớn nhất của các chữ cái của nó, và phần đầu $a_1 \cdots a_i$ buộc phải thay đổi. Thay đổi nhỏ nhất là đặt vào vị trí $i$ chữ cái lớn hơn kế tiếp lấy từ đuôi, rồi xếp phần còn lại theo thứ tự tăng dần, cách sắp xếp nhỏ nhất. Đổi chỗ $a_i$ với $a_j$ giữ cho đuôi vẫn giảm, nên đảo ngược nó sẽ làm nó tăng.
+Lập luận của ví dụ này cho thấy quy tắc đúng với mọi hoán vị. Đuôi $a_{i+1} \cdots a_n$ giảm, nên nó là cách sắp xếp lớn nhất của các chữ cái của nó, và phần đầu $a_1 \cdots a_i$ buộc phải thay đổi. Thay đổi nhỏ nhất là đặt vào vị trí $i$ chữ cái lớn hơn kế tiếp lấy từ đuôi, rồi xếp phần còn lại theo thứ tự tăng dần, cách sắp xếp nhỏ nhất. Đổi chỗ $a_i$ với $a_j$ giữ cho đuôi vẫn giảm, nên đảo ngược nó sẽ làm nó tăng.
 
 ```go file=examples/D1/permutations/permutations.go region=next
 n := len(a)

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D1-discrete-mathematics/02-permutations-combinations/solutions.md
-source_hash: "621fd4a8"
+source_hash: "95fb053a"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,7 +109,7 @@ Gọi $X$ là tập các cặp (ủy ban, chủ tịch), trong đó ủy ban g�
 ::: solution exr:sel-multinomial-recurrence
 1. Gọi $W$ là tập các từ có $k_i$ bản sao của $a_i$ với mỗi $i$. Chia $W$ theo chữ cái đầu tiên. Các từ bắt đầu bằng $a_i$ là $a_i$ theo sau bởi một từ độ dài $n - 1$ có $k_i - 1$ bản sao của $a_i$ và $k_j$ bản sao của $a_j$ với $j \ne i$. Theo @thm:multinomial-count, có $\binom{n - 1}{k_1, \dots, k_i - 1, \dots, k_m}$ từ như thế. Quy tắc cộng cho đẳng thức cần chứng minh.
 2. Nếu $k_i = 0$, không có từ nào bắt đầu bằng $a_i$, nên phải bỏ số hạng ứng với $i$. Với quy ước rằng một hệ số đa thức có một chỉ số âm thì bằng 0, đẳng thức đúng với mọi $k_i \ge 0$ có tổng $n \ge 1$.
-3. Với $n = 0$, cả hai vế đều bằng 1. Cho $n \ge 1$ và đặt $s = x_1 + \cdots + x_m$. Theo giả thiết quy nạp, $s^{n-1}$ là tổng của $\binom{n-1}{j_1, \dots, j_m} x^{j}$ trên các danh sách $j$ có tổng $n - 1$, trong đó $x^{j} = x_1^{j_1} \cdots x_m^{j_m}$. Nhân với $s$. Số hạng $x^k$, với $k$ là một danh sách có tổng $n$, xuất hiện từ $x^{j} x_i$ khi và chỉ khi $j$ là $k$ với $k_i$ giảm đi 1. Vậy hệ số của $x^k$ trong $s^n$ là tổng của $\binom{n - 1}{k_1, \dots, k_i - 1, \dots, k_m}$ trên các $i$ có $k_i \ge 1$, và tổng này bằng $\binom{n}{k_1, \dots, k_m}$ theo phần 1 và phần 2.
+3. Ở đây $k = (k_1, \dots, k_m)$ là một danh sách số mũ, và $x^k = x_1^{k_1} \cdots x_m^{k_m}$. Với $n = 0$, cả hai vế đều bằng 1. Cho $n \ge 1$ và đặt $s = x_1 + \cdots + x_m$. Theo giả thiết quy nạp, $s^{n-1}$ là tổng của $\binom{n-1}{j_1, \dots, j_m} x^{j}$ trên các danh sách $j$ có tổng $n - 1$, trong đó $x^{j} = x_1^{j_1} \cdots x_m^{j_m}$. Nhân với $s$. Số hạng $x^k$, với $k$ là một danh sách có tổng $n$, xuất hiện từ $x^{j} x_i$ khi và chỉ khi $j$ là $k$ với $k_i$ giảm đi 1. Vậy hệ số của $x^k$ trong $s^n$ là tổng của $\binom{n - 1}{k_1, \dots, k_i - 1, \dots, k_m}$ trên các $i$ có $k_i \ge 1$, và tổng này bằng $\binom{n}{k_1, \dots, k_m}$ theo phần 1 và phần 2.
 :::
 
 ::: solution exr:sel-rooks
@@ -141,7 +141,7 @@ Trong chứng minh thứ nhất, các phép viết lại biến mục tiêu thà
 ::: solution exr:sel-burnside
 1. Nếu $t_r(w) = v$, thì $t_{r - r_0}(w) = t_{-r_0}(t_r(w)) = t_{-r_0}(v) = w$, vì $t_{-r_0}$ hoàn tác $t_{r_0}$. Chiều ngược lại chứng minh tương tự. Vậy các phép xoay đưa $w$ thành $v$ là các $r_0 + s$ với $t_s(w) = w$, và có $\operatorname{st}(w)$ phép xoay như thế. Ta chia $n$ phép xoay thành các nhóm theo từ $t_r(w)$ mà chúng cho ra; từ này chạy qua $\lvert C \rvert$ từ của $C$, và mỗi từ nhận $\operatorname{st}(w)$ phép xoay. Vậy $n = \lvert C \rvert \operatorname{st}(w)$.
 2. Gọi $P$ là tập các cặp $(r, w)$ với $t_r(w) = w$. Đếm theo $r$ cho $\lvert P \rvert = \sum_r \operatorname{fix}(r)$. Đếm theo $w$ cho $\lvert P \rvert = \sum_w \operatorname{st}(w) = \sum_w n / \lvert C_w \rvert$, trong đó $C_w$ là vòng cổ của $w$. Nhóm các từ theo vòng cổ: một vòng cổ $C$ đóng góp $\lvert C \rvert \cdot n / \lvert C \rvert = n$. Vậy $\lvert P \rvert = n N$, trong đó $N$ là số vòng cổ, và $N = \frac1n \sum_r \operatorname{fix}(r)$.
-3. Đặt $g = \gcd(r, n)$. Điều kiện $w_{i+r} = w_i$ với mọi $i$ buộc $w_i = w_j$ mỗi khi $j - i$ là một bội của $r$ theo mod $n$. Các bội của $r$ theo mod $n$ chính là các bội của $g$ theo mod $n$, theo đẳng thức Bézout (F1 Chương 9). Vậy từ phải không đổi trên mỗi lớp trong $g$ lớp vị trí theo mod $g$, và trên mỗi lớp có thể nhận màu bất kỳ. Do đó $\operatorname{fix}(r) = k^g$.
+3. Đặt $g = \gcd(r, n)$. Điều kiện $w_{i+r} = w_i$ với mọi $i$ buộc $w_i = w_j$ mỗi khi $j - i$ là một bội của $r$ theo mod $n$. Các bội của $r$ theo mod $n$ chính là các bội của $g$ theo mod $n$, theo đẳng thức Bézout (F1 Chương 8). Vậy từ phải không đổi trên mỗi lớp trong $g$ lớp vị trí theo mod $g$, và trên mỗi lớp có thể nhận màu bất kỳ. Do đó $\operatorname{fix}(r) = k^g$.
 4. Với $n = 4$: $\frac14 (2^4 + 2^1 + 2^2 + 2^1) = \frac{24}{4} = 6$, như ở @fig:necklace-rotations. Với $n = 6$: $\frac16 (2^6 + 2 + 2^2 + 2^3 + 2^2 + 2) = \frac{84}{6} = 14$.
 5. Với $r = 0$, $\operatorname{fix}(0) = k^p$. Với $1 \le r < p$, $\gcd(r, p) = 1$ và $\operatorname{fix}(r) = k$. Vậy có $\frac1p \bigl(k^p + (p - 1) k\bigr) = \frac{k^p - k}{p} + k$ vòng cổ. Số này là một số nguyên, nên $p$ chia hết $k^p - k$. Đây là định lý Fermat nhỏ, được chứng minh bằng phép đếm.
 :::

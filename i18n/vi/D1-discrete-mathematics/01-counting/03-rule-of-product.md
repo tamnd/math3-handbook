@@ -1,7 +1,7 @@
 ---
 title: Quy tắc nhân
 source: content/D1-discrete-mathematics/01-counting/03-rule-of-product.md
-source_hash: "61c97df4"
+source_hash: "43a7fa7c"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Các biển số gồm ba chữ cái và ba chữ số, với số khả năng c
 Có bao nhiêu số nguyên từ 1000 đến 9999 có bốn chữ số khác nhau? Chọn các chữ số từ trái sang phải. Chữ số đầu tiên khác 0, nên có 9 khả năng. Chữ số thứ hai có thể là 0 nhưng phải khác chữ số đầu tiên, nên có 9 khả năng. Chữ số thứ ba có 8 và chữ số thứ tư có 7. Số các số cần đếm là $9 \cdot 9 \cdot 8 \cdot 7 = 4536$.
 :::
 
-Thứ tự các bước có ảnh hưởng đến giả thiết. Hãy chọn các chữ số của @ex:cnt-distinct-digits từ phải sang trái. Chữ số cuối có 10 khả năng, nhưng khi đó số khả năng cho chữ số đầu tiên là 8 hoặc 9: là 9 nếu chữ số cuối là 0, và là 8 nếu không. Quy tắc nhân không áp dụng nguyên dạng được cho thứ tự này. Khi số khả năng phụ thuộc vào một lựa chọn trước đó, hãy chia trường hợp trước.
+Thứ tự các bước có ảnh hưởng đến giả thiết. Hãy chọn các chữ số của @ex:cnt-distinct-digits từ phải sang trái. Chữ số cuối có 10 khả năng, chữ số thứ ba có 9 khả năng và chữ số thứ hai có 8 khả năng. Chữ số đầu tiên được chọn sau cùng. Nó phải khác ba chữ số đã chọn và không được là 0, nên nó có 7 khả năng nếu một trong ba chữ số đó là 0, và 6 khả năng nếu không. Quy tắc nhân không áp dụng nguyên dạng được cho thứ tự này. Khi số khả năng phụ thuộc vào một lựa chọn trước đó, hãy chia trường hợp trước.
 
 ::: example ex:cnt-even-distinct (Số chẵn, các chữ số khác nhau)
 Có bao nhiêu số nguyên từ 100 đến 999 là số chẵn và có ba chữ số khác nhau? Chữ số cuối phải là 0, 2, 4, 6 hoặc 8, và nó làm thay đổi số khả năng cho chữ số đầu tiên. Vì vậy ta chia theo chữ số cuối và dùng quy tắc cộng. Nếu chữ số cuối là 0, chữ số đầu tiên có 9 khả năng và chữ số giữa có 8, nên có 72 số. Nếu chữ số cuối là 2, 4, 6 hoặc 8, chữ số đầu tiên có 8 khả năng (khác 0 và khác chữ số cuối) và chữ số giữa có 8, nên có $4 \cdot 8 \cdot 8 = 256$ số. Tổng cộng là $72 + 256 = 328$.

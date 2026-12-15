@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D1-discrete-mathematics/01-counting/solutions.md
-source_hash: "98836581"
+source_hash: "ee1a57e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -146,6 +146,6 @@ example (m n : Nat) : Fintype.card (Fin m → Fin n) = n ^ m := by
 ::: solution exr:cnt-permutation-matrices
 1. Gửi bảng tới hàm biến hàng $i$ thành cột chứa số 1 duy nhất của hàng đó. Mỗi cột có một số 1, nên hàm này là một song ánh của $[n]$, và mỗi song ánh cho đúng một bảng.
 2. Với $n = 1$, hàng duy nhất chỉ có một phần tử, nên không thể chứa hai số 1. Với $n = 2$, cả bốn phần tử đều là 1. Với $n = 3$, mỗi hàng và mỗi cột có đúng một số 0, nên các số 0 tạo thành một bảng thuộc loại ở phần 1, và có $3! = 6$ bảng như thế.
-3. Hàng đầu tiên có các số 1 ở các cột $j < k$, và có $n(n-1)/2$ cách chọn. Bỏ hàng đầu tiên và thay hai cột $j$ và $k$ bằng tổng của chúng. Bảng mới có $n - 1$ hàng và $n - 1$ cột, mỗi hàng và mỗi cột đều có tổng bằng 2, và cột mới của nó cũng có tổng bằng 2. Có hai trường hợp. Nếu cột mới có một số 2 ở hàng nào đó, thì hàng đó không có số 1 nào khác, và phần còn lại là một bảng cỡ $n - 2$ với các tổng bằng 2. Hàng đó có $n - 1$ cách chọn, nên trường hợp này cho $(n - 1) a_2(n - 2)$ bảng, và mỗi bảng đến từ đúng một bảng cỡ $n$. Nếu cột mới có hai số 1, thì bảng mới là một bảng gồm các số 0 và 1 với các tổng bằng 2. Nó đến từ đúng 2 bảng cỡ $n$: một trong hai hàng có số 1 ở cột $j$, và hàng kia có số 1 ở cột $k$. Vậy $a_2(n) = \frac{n(n-1)}{2}(2 a_2(n - 1) + (n - 1) a_2(n - 2))$.
+3. Hàng đầu tiên có các số 1 ở các cột $j < k$, và có $n(n-1)/2$ cách chọn. Bỏ hàng đầu tiên và thay hai cột $j$ và $k$ bằng tổng của chúng. Bảng mới có $n - 1$ hàng và $n - 1$ cột. Mỗi hàng có tổng bằng 2, và mỗi cột cũng vậy: các cột $j$ và $k$ mỗi cột mất số 1 của hàng đầu tiên, nên tổng của chúng, tức là cột mới, có tổng $1 + 1 = 2$. Có hai trường hợp. Nếu cột mới có một số 2 ở hàng nào đó, thì hàng đó không có số 1 nào khác, và phần còn lại là một bảng cỡ $n - 2$ với các tổng bằng 2. Hàng đó có $n - 1$ cách chọn, nên trường hợp này cho $(n - 1) a_2(n - 2)$ bảng, và mỗi bảng đến từ đúng một bảng cỡ $n$. Nếu cột mới có hai số 1, thì bảng mới là một bảng gồm các số 0 và 1 với các tổng bằng 2. Nó đến từ đúng 2 bảng cỡ $n$: một trong hai hàng có số 1 ở cột $j$, và hàng kia có số 1 ở cột $k$. Vậy $a_2(n) = \frac{n(n-1)}{2}(2 a_2(n - 1) + (n - 1) a_2(n - 2))$.
 4. $a_2(4) = 6 (2 \cdot 6 + 3 \cdot 1) = 90$, $a_2(5) = 10(2 \cdot 90 + 4 \cdot 6) = 2040$ và $a_2(6) = 15(2 \cdot 2040 + 5 \cdot 90) = 67{,}950$. Một phép đếm bằng máy tính trên mọi bảng cho cùng kết quả với $n \le 5$.
 :::

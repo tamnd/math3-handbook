@@ -1,7 +1,7 @@
 ---
 title: Các bổ đề của Borel và Cantelli
 source: content/P1-probability/02-conditional-probability/05-cp-borel-cantelli.md
-source_hash: "12cbd74e"
+source_hash: "5f0d0869"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Chuỗi phân kỳ, nên các tổng riêng của nó từ $m$ đến $N$ dần 
 Trong trò chơi thứ hai, các lần tung độc lập và $\sum 1/n = \infty$, nên với xác suất 1 có vô hạn mặt ngửa xuất hiện. Gộp hai bổ đề lại, ta được một quy tắc rõ ràng cho các biến cố độc lập: vô hạn biến cố trong số đó xảy ra với xác suất $0$ hoặc $1$, tùy theo $\sum \mathbb{P}(A_n)$ hữu hạn hay vô hạn.
 
 ::: example ex:cp-monkey (Con khỉ gõ bàn phím)
-Một con khỉ gõ mãi mãi trên một bàn phím có 26 phím, mỗi phím với xác suất $1/26$ và độc lập với các phím khác. Từ MATH có xuất hiện trong văn bản không, và xuất hiện bao nhiêu lần?
+Một con khỉ gõ mãi mãi trên một bàn phím có 26 phím. Mỗi lần gõ trúng mỗi phím với xác suất $1/26$, độc lập với các lần gõ khác. Từ MATH có xuất hiện trong văn bản không, và xuất hiện bao nhiêu lần?
 
 Cắt văn bản thành các khối bốn chữ cái: các chữ cái 1 đến 4, các chữ cái 5 đến 8, và cứ thế tiếp tục. Gọi $A_k$ là biến cố “khối thứ $k$ là từ MATH”. Các khối dùng những tập lần gõ rời nhau, nên các biến cố $A_k$ độc lập toàn phần (ta chứng minh điều này trong @exr:cp-blocks), và $\mathbb{P}(A_k) = 26^{-4} = 1/456976$ với mọi $k$. Tổng của các số dương bằng nhau này là vô hạn. Theo bổ đề thứ hai, với xác suất 1 từ MATH lấp đầy vô hạn khối. @fig:cp-infinite-monkey vẽ cách cắt thành các khối. Từ này cũng có thể xuất hiện vắt qua hai khối; những vị trí thêm đó chỉ làm số lần xuất hiện tăng lên.
 :::

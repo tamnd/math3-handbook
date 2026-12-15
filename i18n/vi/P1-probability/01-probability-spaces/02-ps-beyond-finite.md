@@ -1,7 +1,7 @@
 ---
 title: Vì sao hữu hạn là chưa đủ
 source: content/P1-probability/01-probability-spaces/02-ps-beyond-finite.md
-source_hash: "187d9b90"
+source_hash: "d67716ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Ba phép thử sau cho thấy mô hình hữu hạn dừng lại ở đâu. Mỗ
 
 ## Tung đến khi ra mặt ngửa đầu tiên
 
-Tung một đồng xu cân đối cho đến khi ra mặt ngửa đầu tiên. Kết cục là số thứ tự $n$ của lần tung ra mặt ngửa đầu tiên, nên $\Omega = \{1, 2, 3, \ldots\}$. Mặt ngửa đầu tiên xuất hiện ở lần tung thứ $n$ khi $n - 1$ lần tung đầu ra mặt sấp và lần tung thứ $n$ ra mặt ngửa. Trong mô hình hữu hạn của $n$ lần tung, từ tương ứng có xác suất $2^{-n}$, nên ta muốn
+Tung một đồng xu cân đối cho đến khi ra mặt ngửa đầu tiên. Kết cục là số thứ tự $n$ của lần tung ra mặt ngửa đầu tiên, nên $\Omega = \{1, 2, 3, \ldots\}$. Mặt ngửa đầu tiên xuất hiện ở lần tung thứ $n$ khi $n - 1$ lần tung đầu ra mặt sấp và lần tung thứ $n$ ra mặt ngửa. Trong mô hình hữu hạn của $n$ lần tung, kết cục này là từ $T \cdots T H$ với $n - 1$ chữ $T$, và nó có xác suất $2^{-n}$. Vậy ta muốn
 $$ \mathbb{P}(\{n\}) = 2^{-n} \quad \text{với } n = 1, 2, 3, \ldots $$
 Theo chuỗi hình học của môn giải tích, tổng các số này bằng 1: $\frac12 + \frac14 + \frac18 + \cdots = 1$.
 
@@ -46,7 +46,7 @@ Ba ví dụ cho ta ba bài học.
 
 1. Ta cần tính cộng tính cho một họ đếm được các biến cố rời nhau, không chỉ cho hai biến cố.
 2. Trên một $\Omega$ không đếm được, xác suất của một biến cố không phải là một tổng trên các kết cục của nó. Nó phải là một hàm trên các tập, được cho trực tiếp.
-3. Một hàm như “diện tích” dùng tốt cho hình tròn, hình chữ nhật và các tập mà ta xây dựng từ chúng. @sec:ps-vitali cho thấy nó không thể dùng được cho mọi tập con của hình vuông.
+3. Một hàm như “diện tích” dùng tốt cho hình tròn, hình chữ nhật và các tập mà ta xây dựng từ chúng. @sec:ps-vitali cho thấy một hàm như thế không thể dùng được cho mọi tập con, ngay cả với độ dài trên $[0, 1)$.
 
 Vậy mô hình gán xác suất cho một họ các tập con của $\Omega$, và họ này phải đóng với các phép toán mà ta dùng: phép lấy phần bù và hợp đếm được. Mục sau làm cho điều này chính xác.
 

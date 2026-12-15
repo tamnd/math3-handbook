@@ -1,7 +1,7 @@
 ---
 title: Mười hai cách đếm
 source: content/D1-discrete-mathematics/02-permutations-combinations/06-twelvefold-way.md
-source_hash: "e7fa5628"
+source_hash: "00c0cf88"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Các quả bóng giống nhau nghĩa là hai cách đặt được xem là như 
 Mười hai cách đếm: số cách đặt $k$ quả bóng vào $n$ hộp. Các hàng cho biết các quả bóng và các hộp khác nhau (D) hay giống nhau (I). Các cột cho biết mọi cách đặt đều được phép, hay mỗi hộp có nhiều nhất một quả bóng, hay mỗi hộp có ít nhất một quả bóng. Các ô tô màu được chứng minh ở Chương 1 và Chương 2; mỗi ô còn lại ghi tên chương chứng minh nó.
 :::
 
-Bảy ô đến từ chương này và Chương 1. Ở hai hàng đầu, mọi ô trừ các ô toàn ánh đều đã được chứng minh:
+Bảy ô đến từ chương này và Chương 1. Ở hai hàng đầu, mọi ô trừ ô toàn ánh của hàng đầu tiên đều đã được chứng minh:
 
 - bóng khác nhau, hộp khác nhau, mọi cách đặt: các hàm từ $K$ tới $N$, có $n^k$ hàm theo @thm:count-functions;
 - bóng khác nhau, hộp khác nhau, mỗi hộp nhiều nhất một quả: các đơn ánh, có $n^{\underline{k}}$ đơn ánh theo @thm:count-injections;

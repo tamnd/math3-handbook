@@ -1,7 +1,7 @@
 ---
 title: Các câu đố và mô hình của chúng
 source: content/P1-probability/02-conditional-probability/06-cp-puzzles.md
-source_hash: "5cf6477e"
+source_hash: "4cafbbc3"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Bây giờ hãy đổi luật chơi. Giả sử người dẫn chương trình k
 
 ## Hai đứa trẻ {#sec:cp-two-children}
 
-Một gia đình có hai con. Ta mô hình hóa hai đứa trẻ bằng bốn thứ tự $\mathrm{BB}, \mathrm{BG}, \mathrm{GB}, \mathrm{GG}$ (B là con trai, G là con gái, con lớn viết trước), mỗi thứ tự có xác suất $1/4$. Mô hình này gần với số liệu thực tế, và nó bỏ qua trường hợp sinh đôi.
+Một gia đình có hai con. Viết B cho con trai và G cho con gái. Ta mô hình hóa hai đứa trẻ bằng bốn thứ tự $\mathrm{BB}, \mathrm{BG}, \mathrm{GB}, \mathrm{GG}$ (con lớn viết trước), mỗi thứ tự có xác suất $1/4$. Mô hình này gần với số liệu thực tế, và nó bỏ qua trường hợp sinh đôi.
 
 ::: example ex:cp-two-children (Ba câu trả lời cho một câu hỏi)
 1. Bạn biết rằng có ít nhất một con là con trai. Biến cố đó là $\{\mathrm{BB}, \mathrm{BG}, \mathrm{GB}\}$, và $\mathbb{P}(\mathrm{BB} \mid \text{ít nhất một con trai}) = (1/4)/(3/4) = 1/3$.

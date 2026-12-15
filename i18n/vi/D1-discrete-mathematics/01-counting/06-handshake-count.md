@@ -1,7 +1,7 @@
 ---
 title: Phép đếm bắt tay
 source: content/D1-discrete-mathematics/01-counting/06-handshake-count.md
-source_hash: "104265fd"
+source_hash: "8a1c22ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Gọi $R$ là tập các cặp (mặt, cạnh) mà cạnh nằm trên biên củ
 Một khối đa diện chỉ có các mặt hình vuông và hình tam giác, với 4 mặt tại mỗi đỉnh trong 24 đỉnh của nó và 2 mặt tại mỗi cạnh. Nó có bao nhiêu cạnh? Đếm các cặp (đỉnh, cạnh) mà đỉnh là một đầu mút của cạnh. Mỗi đỉnh có 4 cạnh, vì tại một đỉnh các mặt và các cạnh xen kẽ nhau, và mỗi cạnh có 2 đầu mút. Vậy $2e = 24 \cdot 4 = 96$ và $e = 48$.
 :::
 
-Euler phát biểu phép đếm bắt tay trong bài báo của ông về các cây cầu ở Konigsberg [@euler1741]. Ông cần nó để chỉ ra rằng cuộc dạo chơi mà người dân thành phố hỏi đến không tồn tại, và Chương 9 kể câu chuyện đó.
+Euler phát biểu phép đếm bắt tay trong bài báo của ông về các cây cầu ở Königsberg [@euler1741]. Ông cần nó để chỉ ra rằng cuộc dạo chơi mà người dân thành phố hỏi đến không tồn tại, và Chương 9 kể câu chuyện đó.
 
 ::: pitfall pit:cnt-count-each-once (Đếm mỗi cái bắt tay một lần)
 Một danh sách các cái bắt tay dưới dạng các cặp có thứ tự $(p, q)$ chứa mỗi cái bắt tay hai lần: dưới dạng $(p, q)$ và dưới dạng $(q, p)$. Đây là thừa số 2 trong @eq:cnt-handshake. Quên nó đi thì số cái bắt tay sẽ ra gấp đôi số đúng.

@@ -1,7 +1,7 @@
 ---
 title: Liên tục từ dưới và từ trên
 source: content/P1-probability/01-probability-spaces/05-ps-continuity.md
-source_hash: "d96cc676"
+source_hash: "f30e4fdd"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,8 +56,8 @@ Bước 2: xác định biến cố giới hạn. Giao $\bigcap_n C_n$ là biế
 Bước 3: tính toán và chuyển qua giới hạn. $\mathbb{P}(C_n) = (5/6)^n$, nên xác suất cần tìm là $\lim (5/6)^n = 0$.
 :::
 
-::: pitfall pit:ps-continuity-needs-finite (Liên tục từ trên cần độ đo hữu hạn)
-Chứng minh của phần 2 dùng $\mathbb{P}(\Omega) = 1$ thông qua quy tắc phần bù. Với một độ đo có tổng khối lượng $\infty$, kết luận sai. Gọi $\mu(A)$ là số phần tử của $A \subseteq \mathbb{N}$, tức là độ đo đếm, một độ đo cộng tính đếm được. Các tập $A_n = \{n, n + 1, n + 2, \ldots\}$ giảm tới $\varnothing$, nhưng $\mu(A_n) = \infty$ với mọi $n$, còn $\mu(\varnothing) = 0$. Ngoài ra, định lý cần các biến cố đơn điệu: với các biến cố lúc lên lúc xuống, $\mathbb{P}(A_n)$ không nhất thiết hội tụ.
+::: pitfall pit:ps-continuity-needs-finite (Liên tục từ trên cần tổng khối lượng hữu hạn)
+Chứng minh của phần 2 dùng $\mathbb{P}(\Omega) = 1$ thông qua quy tắc phần bù. Với một hàm tập cộng tính đếm được nhận giá trị $\infty$ trên $\Omega$, kết luận sai. Gọi $\mu(A)$ là số phần tử của $A \subseteq \mathbb{N}$. Hàm này cộng tính đếm được, nhưng $\mu(\mathbb{N}) = \infty$. Các tập $A_n = \{n, n + 1, n + 2, \ldots\}$ giảm tới $\varnothing$, nhưng $\mu(A_n) = \infty$ với mọi $n$, còn $\mu(\varnothing) = 0$. Ngoài ra, định lý cần các biến cố đơn điệu: với các biến cố lúc lên lúc xuống, $\mathbb{P}(A_n)$ không nhất thiết hội tụ.
 :::
 
 Thật ra, khi đã có tính cộng tính hữu hạn, tính liên tục tương đương với tính cộng tính đếm được. @exr:ps-continuity-full yêu cầu bạn chứng minh điều này. Vậy tiên đề cộng tính đếm được cũng chính là mệnh đề “xác suất liên tục”, một dạng thường dễ chấp nhận hơn.

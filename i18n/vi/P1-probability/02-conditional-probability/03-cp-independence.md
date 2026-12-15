@@ -1,7 +1,7 @@
 ---
 title: Tính độc lập
 source: content/P1-probability/02-conditional-probability/03-cp-independence.md
-source_hash: "2ad173a9"
+source_hash: "456c53cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Nếu $A$ không cho ta biết gì về $B$, thì “$A$ đã không xảy ra”
 Với ba biến cố $A$, $B$, $C$, ta có thể đòi hỏi mỗi cặp độc lập. Như ta sẽ thấy ngay sau đây, điều đó không đủ cho phần lớn các ứng dụng. Ta đòi hỏi quy tắc tích đúng cho mọi họ con hữu hạn.
 
 ::: definition def:mutually-independent (Các biến cố độc lập toàn phần)
-Một họ biến cố $(A_i)_{i \in I}$ là **độc lập toàn phần** khi với mọi tập chỉ số hữu hạn $J \subseteq I$,
+Một họ biến cố $(A_i)_{i \in I}$ là **độc lập toàn phần** khi với mọi tập chỉ số hữu hạn khác rỗng $J \subseteq I$,
 $$\mathbb{P}\Big(\bigcap_{j \in J} A_j\Big) = \prod_{j \in J} \mathbb{P}(A_j).$$
 Họ đó là **độc lập từng đôi** khi $A_i$ và $A_j$ độc lập với mọi $i \ne j$ thuộc $I$.
 :::

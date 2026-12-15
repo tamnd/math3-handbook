@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/D1-discrete-mathematics/01-counting/notes.md
-source_hash: "8a268130"
+source_hash: "ccc949f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Quy tắc cộng và quy tắc nhân cũng lâu đời như chính việc đếm, và không ai có thể nói tên người đầu tiên dùng chúng. Các văn bản cổ ở Ấn Độ, ở Trung Đông và ở châu Âu đã dùng chúng cho nhiều phép đếm. Người ta đếm các từ có thể tạo ra từ một bảng chữ cái, các vị có thể pha trộn từ một danh sách, và các thể thơ. Những phép đếm này là chủ đề của Chương 2, chương sẽ kể một phần câu chuyện đó.
 
-Phép đếm bắt tay xuất hiện trên sách vở sớm hơn phần lớn lý thuyết đồ thị. Euler viết nó năm 1736 trong bài báo của ông về bảy cây cầu ở Konigsberg, công bố năm 1741 [@euler1741]. Ông nhận xét rằng số cầu tại bốn vùng của thành phố cộng lại bằng hai lần số cầu, vì mỗi cây cầu có hai đầu. Chứng minh của @prop:handshake-count chính là lập luận của ông được diễn đạt bằng lời khác. Công thức $v - e + f = 2$ của @ex:cnt-soccer-ball cũng là của ông, từ một bài báo muộn hơn.
+Phép đếm bắt tay xuất hiện trên sách vở sớm hơn phần lớn lý thuyết đồ thị. Euler viết nó năm 1736 trong bài báo của ông về bảy cây cầu ở Königsberg, công bố năm 1741 [@euler1741]. Ông nhận xét rằng số cầu tại bốn vùng của thành phố cộng lại bằng hai lần số cầu, vì mỗi cây cầu có hai đầu. Chứng minh của @prop:handshake-count chính là lập luận của ông được diễn đạt bằng lời khác. Công thức $v - e + f = 2$ của @ex:cnt-soccer-ball cũng là của ông, từ một bài báo muộn hơn.
 
 Đếm bằng hai cách có nhiều tên gọi. Một số sách gọi nó là nguyên lý Fubini, theo tên định lý về thứ tự lấy tích phân trong tích phân kép, vì @eq:cnt-double đổi thứ tự của một tổng kép theo cùng cách đó. Những sách khác gọi nó là đếm theo hai cách. [@aigner2018] có một chương về phương pháp này, với những chứng minh chỉ dài vài dòng.
 

@@ -1,7 +1,7 @@
 ---
 title: 'Vì sao không lấy mọi tập con: tập Vitali'
 source: content/P1-probability/01-probability-spaces/08-ps-vitali.md
-source_hash: "6f87f31d"
+source_hash: "e763d9de"
 translator: agent
 reviewed_by: ""
 ---
