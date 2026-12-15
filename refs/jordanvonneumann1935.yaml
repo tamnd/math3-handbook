@@ -1,0 +1,11 @@
+key: jordanvonneumann1935
+type: article
+authors: [Pascual Jordan, John von Neumann]
+title: On inner products in linear, metric spaces
+journal: Annals of Mathematics
+volume: 36
+year: 1935
+pages: 719-723
+doi: 10.2307/1968653
+open: false
+note: Proves that a norm comes from an inner product exactly when it satisfies the parallelogram law.

@@ -2738,3 +2738,63 @@
   home: N3/06-connectedness/06-mcon-uses
   prerequisites: [connected-set, homeomorphism]
   mathlib: none
+- id: normed-space
+  term:
+    en: normed space
+    vi: không gian định chuẩn
+  forms:
+    en: [normed spaces, normed vector space]
+    vi: [các không gian định chuẩn]
+  home: N3/07-normed-spaces/01-nsp-normed
+  prerequisites: [norm, metric-space]
+  mathlib: NormedSpace
+- id: uniform-convergence-metric
+  term:
+    en: uniform convergence of maps
+    vi: hội tụ đều của ánh xạ
+  forms:
+    en: [converges uniformly, uniformly convergent, uniform convergence]
+    vi: [hội tụ đều]
+  home: N3/07-normed-spaces/02-nsp-uniform
+  prerequisites: [uniform-convergence, metric-space]
+  mathlib: TendstoUniformly
+- id: uniformly-cauchy
+  term:
+    en: uniformly Cauchy sequence
+    vi: dãy Cauchy đều
+  forms:
+    en: [uniformly Cauchy, uniformly Cauchy sequences]
+    vi: [Cauchy đều]
+  home: N3/07-normed-spaces/02-nsp-uniform
+  prerequisites: [uniform-convergence-metric, cauchy-sequence-metric]
+  mathlib: UniformCauchySeqOn
+- id: banach-space
+  term:
+    en: Banach space
+    vi: không gian Banach
+  forms:
+    en: [Banach spaces]
+    vi: [các không gian Banach]
+  home: N3/07-normed-spaces/03-nsp-banach
+  prerequisites: [normed-space, complete-metric-space]
+  mathlib: CompleteSpace
+- id: bounded-operator
+  term:
+    en: bounded linear map
+    vi: ánh xạ tuyến tính bị chặn
+  forms:
+    en: [bounded linear maps, bounded operator, bounded operators]
+    vi: [toán tử bị chặn]
+  home: N3/07-normed-spaces/05-nsp-operators
+  prerequisites: [normed-space, continuous-map]
+  mathlib: ContinuousLinearMap
+- id: operator-space
+  term:
+    en: space of bounded linear maps
+    vi: không gian các ánh xạ tuyến tính bị chặn
+  forms:
+    en: [operator norm]
+    vi: [chuẩn toán tử]
+  home: N3/07-normed-spaces/05-nsp-operators
+  prerequisites: [bounded-operator, operator-norm]
+  mathlib: ContinuousLinearMap.opNorm

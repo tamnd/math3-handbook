@@ -1,0 +1,5 @@
+title: Uniform convergence, normed spaces and C(K)
+budget: 30
+concepts: [normed-space, uniform-convergence-metric, uniformly-cauchy, banach-space, bounded-operator, operator-space]
+figures: [n3-nsp-opening, n3-nsp-unit-balls-sequences, n3-nsp-power-functions, n3-nsp-moving-bump, n3-nsp-function-ball, n3-nsp-m-test, n3-nsp-dini, n3-nsp-unbounded-derivative, n3-nsp-riesz-lemma]
+sources: [viertel2021, cauchy1821, bradley2009, oconnor1998w, oconnor2000u, banach1922, pietsch2007, riesz1918, jordanvonneumann1935, rudin1976, pugh2015, tao2016b, searcoid2006, mathlib2026]

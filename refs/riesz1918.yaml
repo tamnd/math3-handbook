@@ -1,0 +1,11 @@
+key: riesz1918
+type: article
+authors: [Frigyes Riesz]
+title: Über lineare Funktionalgleichungen
+journal: Acta Mathematica
+volume: 41
+year: 1918
+pages: 71-98
+doi: 10.1007/BF02422940
+open: false
+note: In German. Studies the equations x - Kx = y for a compact linear map K on the space of continuous functions with the maximum norm. Contains the lemma on almost orthogonal elements, and shows that the closed unit ball of an infinite-dimensional space is not compact. The publisher dates the paper 1916; the volume is usually cited as 1918.
