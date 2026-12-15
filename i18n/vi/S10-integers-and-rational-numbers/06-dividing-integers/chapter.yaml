@@ -1,0 +1,9 @@
+title: "Chia các số có dấu"
+budget: 20
+concepts: []
+figures: [s10-idv-opening, s10-idv-share, s10-idv-family, s10-idv-how-many, s10-idv-zero, s10-idv-mean]
+sources: [wu2020, rusczyk2011, kodaira1992, smith1925, lang1971, vandewalle2019]
+source: content/S10-integers-and-rational-numbers/06-dividing-integers/chapter.yaml
+source_hash: "09889295"
+translator: agent
+reviewed_by: ""
