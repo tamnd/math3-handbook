@@ -1,0 +1,9 @@
+title: "Tô màu đỉnh: định lý Brooks, các đồ thị Mycielski và các đồ thị tới hạn"
+budget: 30
+concepts: [degenerate-graph, coloring-number, interval-graph, girth, mycielskian, grotzsch-graph, critical-graph, chromatic-polynomial, perfect-graph, chordal-graph, simplicial-vertex, perfect-elimination-order]
+figures: [d3-vcol-opening, d3-vcol-degeneracy, d3-vcol-brooks, d3-vcol-mycielski, d3-vcol-girth, d3-vcol-critical, d3-vcol-hajos, d3-vcol-deletion-contraction, d3-vcol-chromatic-poly, d3-vcol-chordal]
+sources: [brooks1941, lovasz1975, szekeres1968, mycielski1955, zykov1949, erdos1959, dirac1952b, gallai1963, hajos1961, birkhoff1912, stanley1973, appel1977, berge1961, lovasz1972b, chudnovsky2006, dirac1961, rose1976, alon2016, west2001, diestel2017, bondy2008]
+source: content/D3-graph-theory/05-vertex-coloring/chapter.yaml
+source_hash: "eb3fedca"
+translator: agent
+reviewed_by: ""
