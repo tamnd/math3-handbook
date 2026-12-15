@@ -1,7 +1,7 @@
 ---
 title: Cùng cỡ
 source: content/F1-proofs/10-cardinality/01-same-size.md
-source_hash: "7aefef8c"
+source_hash: "41094eff"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,6 +72,9 @@ Với mọi tập $A$, $B$ và $C$:
 1. Hàm đồng nhất $\operatorname{id}_A$ là một song ánh từ $A$ tới $A$.
 2. Cho $f \colon A \to B$ là một song ánh. Theo @thm:bijective-iff-inverse, nó có hàm ngược $f^{-1} \colon B \to A$, và $f^{-1}$ là một song ánh, vì $f$ là hàm ngược của nó.
 3. Cho $f \colon A \to B$ và $g \colon B \to C$ là các song ánh. Khi đó $g \circ f \colon A \to C$ là một song ánh theo @cor:fun-comp-bijective.
+:::
+
+::: lean prop:card-equinumerous-equivalence
 :::
 
 Mệnh đề nói rằng $\approx$ có ba tính chất của một quan hệ tương đương (@def:equivalence-relation). Có một điểm khác: $\approx$ không phải là một quan hệ trên một tập cho trước, vì không có tập của mọi tập (@thm:russell). Trong thực hành, mệnh đề cho phép bạn dựng song ánh theo từng bước. Trong @ex:card-intervals và @ex:card-interval-line, ta đã có $(0, 1) \approx (-1, 1)$ và $(-1, 1) \approx \mathbb{R}$, nên $(0, 1) \approx \mathbb{R}$, nhờ hàm hợp $t \mapsto h(2t - 1)$.

@@ -1,7 +1,7 @@
 ---
 title: Định lý Cantor
 source: content/F1-proofs/10-cardinality/06-cantor-theorem.md
-source_hash: "e155c634"
+source_hash: "5626452c"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $A$ là một tập. Không có hàm $f \colon A \to \mathcal{P}(A)$ nào l�
 Cho $f \colon A \to \mathcal{P}(A)$ là một hàm bất kỳ, và đặt
 $$ D = \{x \in A \mid x \notin f(x)\} . $$
 Khi đó $D$ là một tập con của $A$, nên $D \in \mathcal{P}(A)$. Giả sử $D = f(a)$ với một $a \in A$ nào đó. Nếu $a \in D$, thì theo định nghĩa của $D$, $a \notin f(a) = D$. Nếu $a \notin D$, thì $a \notin f(a)$, nên $a \in D$ theo định nghĩa của $D$. Cả hai trường hợp đều dẫn tới mâu thuẫn. Vậy $D$ không phải là một giá trị của $f$, và $f$ không là toàn ánh.
+:::
+
+::: lean thm:cantor-power-set
 :::
 
 @fig:cantor-set-d minh họa chứng minh cho một tập có bốn phần tử. Mỗi phần tử $x$ được gửi tới một tập con $f(x)$, và $x$ thuộc $D$ khi nó không nằm trong tập con của chính nó. Tập $D$ khác $f(x)$ ở phần tử $x$, với mỗi $x$.

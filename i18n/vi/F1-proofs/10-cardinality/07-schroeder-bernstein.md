@@ -1,7 +1,7 @@
 ---
 title: Định lý Schröder-Bernstein
 source: content/F1-proofs/10-cardinality/07-schroeder-bernstein.md
-source_hash: "546afd79"
+source_hash: "197541ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $[0, 1]$ có cùng lực lượng với $(0, 1)$ không? Đoạn đóng có thê
 
 ::: theorem thm:schroeder-bernstein (Định lý Schröder-Bernstein)
 Cho $A$ và $B$ là các tập. Nếu có các hàm đơn ánh $f \colon A \to B$ và $g \colon B \to A$, thì $A \approx B$. Viết bằng ký hiệu: $A \preceq B$ và $B \preceq A$ kéo theo $A \approx B$.
+:::
+
+::: lean thm:schroeder-bernstein
 :::
 
 Ý tưởng của chứng minh là dùng $f$ trên một phần của $A$ và dùng ngược của $g$ trên phần còn lại. Ngược của $g$ chỉ xác định trên $g(B)$, nên các phần tử của $A \setminus g(B)$ phải dùng $f$. Nếu $x$ dùng $f$, thì phần tử $g(f(x))$ cũng phải dùng $f$: nếu không, nó sẽ đi tới $g^{-1}(g(f(x))) = f(x)$, cùng chỗ với $x$. Điều này buộc cả một chuỗi phần tử phải dùng $f$, và chứng minh gom các chuỗi đó lại.

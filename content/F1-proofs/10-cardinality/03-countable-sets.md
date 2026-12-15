@@ -26,6 +26,9 @@ The set in the second formula is not empty: otherwise $S \subseteq \{0, 1, \dots
 To prove that $s$ is surjective, let $x \in S$. Since $s(x) \geq x$, there is a least $k$ with $s(k) \geq x$. If $k = 0$, then $s(0) = \min S \leq x$, so $s(0) = x$. If $k > 0$, then $s(k - 1) < x$ by the choice of $k$, so $x$ lies in the set $\{y \in S \mid y > s(k - 1)\}$, whose least element is $s(k)$. Hence $s(k) \leq x$, and so $s(k) = x$. So $s$ is a bijection, and $S \approx \mathbb{N}$.
 :::
 
+::: lean lem:card-subset-nat
+:::
+
 ## Three tests for countable sets
 
 To prove that a set is countable, you do not need a bijection. An injection into $\mathbb{N}$ is enough, and so is a list in which the elements may repeat.

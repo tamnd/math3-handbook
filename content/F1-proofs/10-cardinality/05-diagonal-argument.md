@@ -26,6 +26,9 @@ $$ d_k = 1 - f(k)_k \qquad \text{for each } k \in \mathbb{N} . $$
 So $d_k$ is 1 when $f(k)_k = 0$, and 0 when $f(k)_k = 1$. For each $k$, the sequences $d$ and $f(k)$ differ at the place $k$, since $d_k \neq f(k)_k$. So $d \neq f(k)$ for each $k$, and $d$ is not a value of $f$. Hence $f$ is not surjective.
 :::
 
+::: lean thm:cantor-diagonal
+:::
+
 Write the list $f$ as a table, as in @fig:diagonal-table. Row $k$ is the sequence $f(k)$. The proof reads the diagonal of the table, the entries $f(k)_k$, and flips each one. The flipped diagonal differs from row 0 in column 0, from row 1 in column 1, and so on, so it is no row of the table. This is the **diagonal argument**. The proof does not say that the list $f$ is bad; it shows that every list misses something.
 
 ::: figure fig:diagonal-table {fig=f1-diagonal-table width=0.7}

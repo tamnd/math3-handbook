@@ -32,6 +32,9 @@ Case 2: some $k \leq n + 1$ has $f(k) = n + 1$. Since $f$ is injective, this $k$
 In both cases we have a contradiction. Hence $f$ does not exist, and the statement holds for $n + 1$.
 :::
 
+::: lean thm:no-injection-succ
+:::
+
 The second case is the heart of the proof. The element $k$ uses the top value $n + 1$, so we give $k$ the value of the last element $n + 2$ instead, and drop $n + 2$. The top value is then free, and the problem shrinks by one.
 
 ::: corollary cor:card-no-injection (No injection into a smaller set)

@@ -1,7 +1,7 @@
 ---
 title: Tập đếm được
 source: content/F1-proofs/10-cardinality/03-countable-sets.md
-source_hash: "f070e01d"
+source_hash: "c5761291"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ s(0) = \min S, \qquad s(k + 1) = \min \{x \in S \mid x > s(k)\} . $$
 Tập trong công thức thứ hai khác rỗng: nếu không, $S \subseteq \{0, 1, \dots, s(k)\}$, và $S$ sẽ hữu hạn theo @prop:card-subset-finite. Vậy $s$ được xác định, và $s(k) < s(k + 1)$ với mỗi $k$. Do đó $s$ tăng ngặt, nên là đơn ánh. Bằng quy nạp, $s(k) \geq k$ với mỗi $k$.
 
 Để chứng minh $s$ là toàn ánh, lấy $x \in S$. Vì $s(x) \geq x$, có một $k$ nhỏ nhất với $s(k) \geq x$. Nếu $k = 0$, thì $s(0) = \min S \leq x$, nên $s(0) = x$. Nếu $k > 0$, thì $s(k - 1) < x$ theo cách chọn $k$, nên $x$ nằm trong tập $\{y \in S \mid y > s(k - 1)\}$, tập có phần tử nhỏ nhất là $s(k)$. Do đó $s(k) \leq x$, và vì vậy $s(k) = x$. Vậy $s$ là một song ánh, và $S \approx \mathbb{N}$.
+:::
+
+::: lean lem:card-subset-nat
 :::
 
 ## Ba cách nhận biết tập đếm được

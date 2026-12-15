@@ -10,6 +10,9 @@ Is $[0, 1]$ equinumerous to $(0, 1)$? The closed interval has two more points, a
 Let $A$ and $B$ be sets. If there are injective functions $f \colon A \to B$ and $g \colon B \to A$, then $A \approx B$. In symbols: $A \preceq B$ and $B \preceq A$ imply $A \approx B$.
 :::
 
+::: lean thm:schroeder-bernstein
+:::
+
 The idea of the proof is to use $f$ on one part of $A$ and the inverse of $g$ on the rest. The inverse of $g$ is defined only on $g(B)$, so the elements of $A \setminus g(B)$ must use $f$. If $x$ uses $f$, then the element $g(f(x))$ must use $f$ too: otherwise it would go to $g^{-1}(g(f(x))) = f(x)$, the same place as $x$. This forces a whole chain of elements to use $f$, and the proof collects these chains.
 
 ::: proof

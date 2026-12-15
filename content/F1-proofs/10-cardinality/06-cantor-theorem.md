@@ -16,6 +16,9 @@ $$ D = \{x \in A \mid x \notin f(x)\} . $$
 Then $D$ is a subset of $A$, so $D \in \mathcal{P}(A)$. Suppose that $D = f(a)$ for some $a \in A$. If $a \in D$, then by the definition of $D$, $a \notin f(a) = D$. If $a \notin D$, then $a \notin f(a)$, so $a \in D$ by the definition of $D$. Both cases give a contradiction. So $D$ is not a value of $f$, and $f$ is not surjective.
 :::
 
+::: lean thm:cantor-power-set
+:::
+
 @fig:cantor-set-d shows the proof for a set with four elements. Each element $x$ is sent to a subset $f(x)$, and $x$ belongs to $D$ when it is not in its own subset. The set $D$ differs from $f(x)$ at the element $x$, for each $x$.
 
 ::: figure fig:cantor-set-d {fig=f1-cantor-set-d width=0.8}

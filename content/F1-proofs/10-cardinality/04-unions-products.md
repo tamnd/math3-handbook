@@ -14,6 +14,9 @@ If $A$ and $B$ are countable, then $A \times B$ is countable.
 Take injective functions $f \colon A \to \mathbb{N}$ and $g \colon B \to \mathbb{N}$, by @prop:countable-iff-injection. Define $h \colon A \times B \to \mathbb{N}$ by $h(a, b) = \pi(f(a), g(b))$, with the pairing $\pi$ of @prop:card-pairing. If $h(a, b) = h(a', b')$, then $(f(a), g(b)) = (f(a'), g(b'))$ since $\pi$ is injective, so $f(a) = f(a')$ and $g(b) = g(b')$, and hence $a = a'$ and $b = b'$. So $h$ is injective, and $A \times B$ is countable.
 :::
 
+::: lean prop:card-product-countable
+:::
+
 By induction on $k$, a product $A_1 \times \dots \times A_k$ of countable sets is countable. For example $\mathbb{Z}^3$, the set of points of space with integer coordinates, is countable, and so is $\mathbb{Q}^k$ for each $k$.
 
 ::: proposition prop:card-union-two (Unions of two countable sets)

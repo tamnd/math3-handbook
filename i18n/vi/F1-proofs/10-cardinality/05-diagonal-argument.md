@@ -1,7 +1,7 @@
 ---
 title: Lập luận đường chéo
 source: content/F1-proofs/10-cardinality/05-diagonal-argument.md
-source_hash: "c0e51354"
+source_hash: "4654a117"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Tập $\{0, 1\}^{\mathbb{N}}$ của mọi dãy gồm các số 0 và 1 là khôn
 Tập này khác rỗng. Theo @prop:countable-iff-injection, chỉ cần chỉ ra rằng không có hàm $f \colon \mathbb{N} \to \{0, 1\}^{\mathbb{N}}$ nào là toàn ánh. Cho $f$ là một hàm như vậy bất kỳ, và viết dãy $f(k)$ dưới dạng $(f(k)_0, f(k)_1, f(k)_2, \dots)$. Định nghĩa một dãy $d$ bởi
 $$ d_k = 1 - f(k)_k \qquad \text{với mỗi } k \in \mathbb{N} . $$
 Như vậy $d_k$ bằng 1 khi $f(k)_k = 0$, và bằng 0 khi $f(k)_k = 1$. Với mỗi $k$, hai dãy $d$ và $f(k)$ khác nhau ở vị trí $k$, vì $d_k \neq f(k)_k$. Vậy $d \neq f(k)$ với mỗi $k$, và $d$ không phải là một giá trị của $f$. Do đó $f$ không là toàn ánh.
+:::
+
+::: lean thm:cantor-diagonal
 :::
 
 Viết danh sách $f$ thành một bảng, như trong @fig:diagonal-table. Hàng $k$ là dãy $f(k)$. Chứng minh đọc đường chéo của bảng, tức là các phần tử $f(k)_k$, và lật từng phần tử. Đường chéo đã lật khác hàng 0 ở cột 0, khác hàng 1 ở cột 1, và cứ thế, nên nó không là hàng nào của bảng. Đây là **lập luận đường chéo**. Chứng minh không nói rằng danh sách $f$ là một danh sách tồi; nó chỉ ra rằng mọi danh sách đều bỏ sót một thứ gì đó.

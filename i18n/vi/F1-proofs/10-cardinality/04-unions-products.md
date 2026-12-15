@@ -1,7 +1,7 @@
 ---
 title: Hợp và tích
 source: content/F1-proofs/10-cardinality/04-unions-products.md
-source_hash: "7e78c904"
+source_hash: "5eb486b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Nếu $A$ và $B$ đếm được, thì $A \times B$ đếm được.
 
 ::: proof
 Theo @prop:countable-iff-injection, lấy các hàm đơn ánh $f \colon A \to \mathbb{N}$ và $g \colon B \to \mathbb{N}$. Định nghĩa $h \colon A \times B \to \mathbb{N}$ bởi $h(a, b) = \pi(f(a), g(b))$, với hàm ghép cặp $\pi$ của @prop:card-pairing. Nếu $h(a, b) = h(a', b')$, thì $(f(a), g(b)) = (f(a'), g(b'))$ vì $\pi$ là đơn ánh, nên $f(a) = f(a')$ và $g(b) = g(b')$, và do đó $a = a'$ và $b = b'$. Vậy $h$ là đơn ánh, và $A \times B$ đếm được.
+:::
+
+::: lean prop:card-product-countable
 :::
 
 Bằng quy nạp theo $k$, một tích $A_1 \times \dots \times A_k$ của các tập đếm được là đếm được. Chẳng hạn $\mathbb{Z}^3$, tập các điểm trong không gian có tọa độ nguyên, là đếm được, và $\mathbb{Q}^k$ cũng đếm được với mỗi $k$.

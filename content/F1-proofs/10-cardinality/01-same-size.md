@@ -70,6 +70,9 @@ For all sets $A$, $B$ and $C$:
 3. Let $f \colon A \to B$ and $g \colon B \to C$ be bijections. Then $g \circ f \colon A \to C$ is a bijection by @cor:fun-comp-bijective.
 :::
 
+::: lean prop:card-equinumerous-equivalence
+:::
+
 The proposition says that $\approx$ has the three properties of an equivalence relation (@def:equivalence-relation). There is one difference: $\approx$ is not a relation on one given set, since there is no set of all sets (@thm:russell). In practice the proposition lets you build bijections in steps. In @ex:card-intervals and @ex:card-interval-line we found $(0, 1) \approx (-1, 1)$ and $(-1, 1) \approx \mathbb{R}$, so $(0, 1) \approx \mathbb{R}$, by the composite $t \mapsto h(2t - 1)$.
 
 ::: pitfall pit:card-one-map

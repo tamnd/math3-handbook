@@ -1,7 +1,7 @@
 ---
 title: Tập hữu hạn
 source: content/F1-proofs/10-cardinality/02-finite-sets.md
-source_hash: "42488aa4"
+source_hash: "2170371c"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Trường hợp 1: không có $k \leq n + 1$ nào với $f(k) = n + 1$. Khi đó
 Trường hợp 2: có một $k \leq n + 1$ với $f(k) = n + 1$. Vì $f$ là đơn ánh, $k$ này là duy nhất, và $f(n + 2) \neq n + 1$. Định nghĩa $g$ trên $\{1, \dots, n + 1\}$ bởi $g(k) = f(n + 2)$ và $g(i) = f(i)$ với $i \neq k$. Như vậy $g$ chính là $f$, trừ việc phần tử $k$ nhận giá trị của $n + 2$. Mỗi giá trị của $g$ là một giá trị $f(i)$ với $i \neq k$, và giá trị đó khác $n + 1$, nên các giá trị của $g$ nằm trong $\{1, \dots, n\}$. Giả sử $g(i) = g(j)$ với $i \neq j$. Nếu cả $i$ lẫn $j$ đều khác $k$, thì $f(i) = f(j)$, nên $i = j$, mâu thuẫn. Nếu $i = k$, thì $f(n + 2) = g(k) = g(j) = f(j)$ với $j \leq n + 1$, nên $j = n + 2$, lại mâu thuẫn. Trường hợp $j = k$ cũng vậy. Vậy $g$ là đơn ánh.
 
 Trong cả hai trường hợp ta đều gặp mâu thuẫn. Do đó $f$ không tồn tại, và phát biểu đúng với $n + 1$.
+:::
+
+::: lean thm:no-injection-succ
 :::
 
 Trường hợp thứ hai là cốt lõi của chứng minh. Phần tử $k$ dùng giá trị cao nhất $n + 1$, nên ta cho $k$ nhận giá trị của phần tử cuối cùng $n + 2$ thay vào đó, rồi bỏ $n + 2$ đi. Khi đó giá trị cao nhất được giải phóng, và bài toán nhỏ đi một đơn vị.
