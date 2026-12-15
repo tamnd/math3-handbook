@@ -1,0 +1,12 @@
+key: meijering2002
+type: article
+authors: [Erik Meijering]
+title: "A chronology of interpolation: from ancient astronomy to modern signal and image processing"
+journal: Proceedings of the IEEE
+volume: 90
+number: 3
+year: 2002
+pages: 319-342
+doi: 10.1109/5.993400
+open: true
+note: A history of interpolation. Section II.A tells that the astronomical tablets of Uruk and Babylon of the Seleucid period fill gaps in their lists by linear interpolation, that Hipparchus probably used it for his table of chords, and that Ptolemy used it in the Almagest. It quotes Thiele, who called interpolation the art of reading between the lines in a table.

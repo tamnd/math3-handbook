@@ -2291,6 +2291,18 @@
   home: S14/03-slope-intercept/03-yeq-two-variables
   prerequisites: [equation, solution, linear-equation]
 
+- id: point-slope-form
+  term:
+    en: point-slope form
+    vi: dạng điểm và hệ số góc
+  home: S14/04-two-points/01-tpt-point-slope
+  prerequisites: [slope-of-line, slope-intercept-form]
+- id: linear-interpolation
+  term:
+    en: linear interpolation
+    vi: nội suy tuyến tính
+  home: S14/04-two-points/04-tpt-between
+  prerequisites: [point-slope-form, linear-function]
 # S15 Polynomials and Quadratic Equations
 - id: power
   term:
