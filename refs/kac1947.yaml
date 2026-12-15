@@ -1,0 +1,11 @@
+key: kac1947
+type: article
+authors: [Mark Kac]
+title: On the notion of recurrence in discrete stochastic processes
+journal: Bulletin of the American Mathematical Society
+volume: 53
+pages: 1002-1010
+year: 1947
+doi: 10.1090/S0002-9904-1947-08927-8
+open: true
+note: Proves that the mean return time to a state is the reciprocal of its stationary probability, and uses it on the Ehrenfest model.

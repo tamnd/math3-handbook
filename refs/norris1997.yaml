@@ -1,0 +1,9 @@
+key: norris1997
+type: book
+authors: [J. R. Norris]
+title: Markov Chains
+publisher: Cambridge University Press
+year: 1997
+isbn: 978-0-521-63396-3
+open: false
+note: A short and careful first text on discrete and continuous time chains, with first step analysis, recurrence and the ergodic theorem.

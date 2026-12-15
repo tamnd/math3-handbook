@@ -18,7 +18,7 @@ chapters:
   - 09-generating-functions-and-transforms
   - 10-laws-of-large-numbers
   - 11-central-limit-theorem
-  - 12-markov-chains
+  - 12-markov
   - 13-simulation
 source: content/P1-probability/volume.yaml
 source_hash: "51a42797"

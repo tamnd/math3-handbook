@@ -1,0 +1,10 @@
+key: meyn2009
+type: book
+authors: [Sean Meyn, Richard L. Tweedie]
+title: Markov Chains and Stochastic Stability
+edition: 2
+publisher: Cambridge University Press
+year: 2009
+isbn: 978-0-521-73182-9
+open: false
+note: A research text on chains with general state spaces. Chapter 17 proves the central limit theorem for functions of a chain, with the variance that includes the correlations at all lags.

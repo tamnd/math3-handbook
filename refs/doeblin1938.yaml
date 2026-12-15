@@ -1,0 +1,10 @@
+key: doeblin1938
+type: article
+authors: [Wolfgang Doeblin]
+title: Exposé de la théorie des chaînes simples constantes de Markoff à un nombre fini d'états
+journal: Revue Mathématique de l'Union Interbalkanique
+volume: 2
+pages: 77-105
+year: 1938
+open: false
+note: In French. Introduces the coupling argument for the convergence of a finite Markov chain to its stationary distribution.

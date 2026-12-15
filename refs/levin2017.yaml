@@ -1,0 +1,11 @@
+key: levin2017
+type: book
+authors: [David A. Levin, Yuval Peres, Elizabeth L. Wilmer]
+title: Markov Chains and Mixing Times
+edition: 2
+publisher: American Mathematical Society
+year: 2017
+isbn: 978-1-4704-2962-1
+url: https://pages.uoregon.edu/dlevin/MARKOV/
+open: true
+note: The standard text on how fast a chain converges, with total variation distance and coupling as the main tools.

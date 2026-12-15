@@ -12,7 +12,7 @@ Francis Galton built his board, which he called the quincunx, in the 1870s, and 
 
 ## Where it goes
 
-Chapter 12 proves a central limit theorem for Markov chains, where the summands are dependent: the time spent in a state is approximately normal, with a variance that includes the correlations. Chapter 13 uses the normal approximation for the error bars of simulations, and it turns the theorem around: a sum of uniform variables is a crude way to make normal variables, and better methods exist.
+Chapter 12 states a central limit theorem for Markov chains, where the summands are dependent: the time spent in a state is approximately normal, with a variance that includes the correlations. Chapter 13 uses the normal approximation for the error bars of simulations, and it turns the theorem around: a sum of uniform variables is a crude way to make normal variables, and better methods exist.
 
 Statistics rests on this theorem. Confidence intervals, tests of hypotheses and the error bars of regression are all normal approximations. The multivariate central limit theorem, in Volume P3, says that sums of random vectors are approximately normal with the covariance matrix of one summand. Brownian motion is the limit of a random walk with steps of the size $\frac{1}{\sqrt n}$, and the central limit theorem gives its normal increments. In physics, the normal law of the velocity of a molecule and the spread of heat both come from sums of many small random effects.
 

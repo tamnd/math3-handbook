@@ -611,3 +611,163 @@
     en: [confidence intervals]
   home: P1/11-central-limit-theorem/07-clt-uses
   prerequisites: [standardized-sum, sample-mean]
+
+# P1 Probability, Chapter 12
+- id: transition-matrix
+  term:
+    en: transition matrix
+    vi: ma trận chuyển
+  forms:
+    en: [transition matrices]
+  home: P1/12-markov/01-markov-property
+  prerequisites: [distribution]
+  mathlib: Matrix.rowStochastic
+- id: markov-property
+  term:
+    en: Markov property
+    vi: tính chất Markov
+  home: P1/12-markov/01-markov-property
+  prerequisites: [transition-matrix, conditional-probability]
+- id: transition-graph
+  term:
+    en: transition graph
+    vi: đồ thị chuyển
+  forms:
+    en: [transition graphs]
+  home: P1/12-markov/01-markov-property
+  prerequisites: [transition-matrix, walk]
+- id: simple-random-walk
+  term:
+    en: simple random walk
+    vi: bước ngẫu nhiên đơn giản
+  forms:
+    en: [simple random walks]
+  home: P1/12-markov/01-markov-property
+  prerequisites: [markov-property]
+- id: communicating-class
+  term:
+    en: communicating class
+    vi: lớp liên thông
+  forms:
+    en: [communicating classes]
+  home: P1/12-markov/03-markov-classes
+  prerequisites: [transition-graph, equivalence-class]
+- id: closed-class
+  term:
+    en: closed class
+    vi: lớp đóng
+  forms:
+    en: [closed classes]
+  home: P1/12-markov/03-markov-classes
+  prerequisites: [communicating-class]
+- id: absorbing-state
+  term:
+    en: absorbing state
+    vi: trạng thái hấp thụ
+  forms:
+    en: [absorbing states]
+  home: P1/12-markov/03-markov-classes
+  prerequisites: [closed-class]
+- id: irreducible-chain
+  term:
+    en: irreducible chain
+    vi: xích tối giản
+  forms:
+    en: [irreducible, irreducible chains]
+  home: P1/12-markov/03-markov-classes
+  prerequisites: [communicating-class]
+  mathlib: Matrix.IsIrreducible
+- id: period
+  term:
+    en: period
+    vi: chu kỳ
+  forms:
+    en: [periods]
+  home: P1/12-markov/03-markov-classes
+  prerequisites: [transition-graph, greatest-common-divisor]
+- id: aperiodic-chain
+  term:
+    en: aperiodic chain
+    vi: xích không tuần hoàn
+  forms:
+    en: [aperiodic, aperiodic chains]
+  home: P1/12-markov/03-markov-classes
+  prerequisites: [period]
+- id: hitting-probability
+  term:
+    en: hitting probability
+    vi: xác suất chạm
+  forms:
+    en: [hitting probabilities]
+  home: P1/12-markov/04-markov-hitting
+  prerequisites: [markov-property]
+- id: first-step-analysis
+  term:
+    en: first step analysis
+    vi: phân tích bước đầu
+  home: P1/12-markov/04-markov-hitting
+  prerequisites: [hitting-probability, conditional-probability]
+- id: recurrent-state
+  term:
+    en: recurrent state
+    vi: trạng thái hồi quy
+  forms:
+    en: [recurrent, recurrent states]
+  home: P1/12-markov/05-markov-recurrence
+  prerequisites: [hitting-probability]
+- id: transient-state
+  term:
+    en: transient state
+    vi: trạng thái tạm thời
+  forms:
+    en: [transient, transient states]
+  home: P1/12-markov/05-markov-recurrence
+  prerequisites: [hitting-probability]
+- id: positive-recurrent-state
+  term:
+    en: positive recurrent state
+    vi: trạng thái hồi quy dương
+  forms:
+    en: [positive recurrent, positive recurrent states]
+  home: P1/12-markov/05-markov-recurrence
+  prerequisites: [recurrent-state, expectation]
+- id: stationary-distribution
+  term:
+    en: stationary distribution
+    vi: phân phối dừng
+  forms:
+    en: [stationary distributions, stationary law, stationary laws]
+  home: P1/12-markov/06-markov-stationary
+  prerequisites: [transition-matrix, distribution]
+  mathlib: ProbabilityTheory.Kernel.Invariant
+- id: total-variation-distance
+  term:
+    en: total variation distance
+    vi: khoảng cách biến phân toàn phần
+  forms:
+    en: [total variation]
+  home: P1/12-markov/07-markov-convergence
+  prerequisites: [distribution]
+- id: coupling
+  term:
+    en: coupling
+    vi: ghép cặp
+  forms:
+    en: [couplings]
+  home: P1/12-markov/07-markov-convergence
+  prerequisites: [distribution, random-variable]
+- id: detailed-balance
+  term:
+    en: detailed balance
+    vi: cân bằng chi tiết
+  home: P1/12-markov/08-markov-ergodic
+  prerequisites: [stationary-distribution]
+- id: reversible-chain
+  term:
+    en: reversible chain
+    vi: xích khả nghịch
+  forms:
+    en: [reversible, reversible chains]
+  home: P1/12-markov/08-markov-ergodic
+  prerequisites: [detailed-balance]
+  mathlib: ProbabilityTheory.Kernel.IsReversible

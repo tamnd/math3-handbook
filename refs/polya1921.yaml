@@ -1,0 +1,11 @@
+key: polya1921
+type: article
+authors: [George Pólya]
+title: Über eine Aufgabe der Wahrscheinlichkeitsrechnung betreffend die Irrfahrt im Straßennetz
+journal: Mathematische Annalen
+volume: 84
+pages: 149-160
+year: 1921
+doi: 10.1007/BF01458701
+open: false
+note: In German. Proves that the simple random walk on the integer lattice returns to its start with probability one in dimensions one and two, and with probability less than one in dimension three.

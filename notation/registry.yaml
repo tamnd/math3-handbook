@@ -1053,6 +1053,9 @@ symbols:
     meaning: the number pi, twice the least positive zero of cos, about 3.14159
     concept: pi
     volume: N1
+    local:
+      - scope: P1/12-markov
+        meaning: a stationary distribution of a Markov chain, a law on the states with sum_i pi(i) P(i, j) = pi(j)
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -1326,6 +1329,19 @@ symbols:
   - latex: 'Z_n'
     meaning: the standardized sum (S_n - n mu) / (sigma sqrt n) of the first n variables
     concept: standardized-sum
+    volume: P1
+  # P1 Probability, Chapter 12
+  - latex: 'P(.)'
+    meaning: the transition probability P(i, j) of a Markov chain, the probability of a step from state i to state j
+    concept: transition-matrix
+    volume: P1
+  - latex: 'P^n(.)'
+    meaning: the n-step transition probability P^n(i, j), the probability to be at j after n steps from i
+    concept: transition-matrix
+    volume: P1
+  - latex: 'd_{TV}(.)'
+    meaning: the total variation distance between two laws, the largest difference of the probabilities of an event
+    concept: total-variation-distance
     volume: P1
   # N2 Multivariable Calculus, Chapter 1
   - latex: 'd(. , .)'

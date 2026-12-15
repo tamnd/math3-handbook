@@ -1,0 +1,10 @@
+key: watson1939
+type: article
+authors: [G. N. Watson]
+title: Three triple integrals
+journal: The Quarterly Journal of Mathematics
+volume: 10
+pages: 266-276
+year: 1939
+open: false
+note: Evaluates the lattice integrals that give the return probability of the simple random walk in three dimensions, about 0.34.
