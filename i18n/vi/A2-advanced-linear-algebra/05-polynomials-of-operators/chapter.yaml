@@ -1,0 +1,9 @@
+title: Đa thức của toán tử
+budget: 30
+concepts: [irreducible-polynomial, polynomial-of-operator, minimal-polynomial, nilpotent-operator, semisimple-operator, jordan-chevalley-decomposition]
+figures: [a2-minp-opening, a2-minp-euclid-steps, a2-minp-functional-calculus, a2-minp-divisor-lattice, a2-minp-krylov, a2-minp-cayley-hamilton-2x2, a2-minp-primary, a2-minp-roots, a2-minp-stretch-shear]
+sources: [cayley1858, hamilton1853, frobenius1878, hawkins1977, chevalley1951, fine1958, lang2002, axler2024, hoffmankunze1971, roman2008, hornjohnson2013]
+source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/chapter.yaml
+source_hash: "a44f5837"
+translator: agent
+reviewed_by: ""
