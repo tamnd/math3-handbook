@@ -1,0 +1,10 @@
+# The labels of figs/T1/t1-dio-conic-local.py in Vietnamese.
+equation: phương trình
+signs: dấu
+solution: nghiệm
+"yes": có
+"no": không
+'$\text{none}$': '$\text{không có}$'
+'$-bc$ mod $|a|$': '$-bc$ mod $|a|$'
+'$-ca$ mod $|b|$': '$-ca$ mod $|b|$'
+'$-ab$ mod $|c|$': '$-ab$ mod $|c|$'
