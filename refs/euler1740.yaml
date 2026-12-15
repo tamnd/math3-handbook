@@ -1,0 +1,11 @@
+key: euler1740
+type: article
+authors: [Leonhard Euler]
+title: De progressionibus harmonicis observationes
+journal: Commentarii academiae scientiarum Petropolitanae
+volume: 7
+year: 1740
+pages: 150-161
+url: https://scholarlycommons.pacific.edu/euler-works/43/
+open: true
+note: Enestroem number E43, read in 1734 and printed in the volume for 1734 and 1735. Euler shows that the difference between the harmonic sum and the logarithm tends to a constant and computes it to six decimals.

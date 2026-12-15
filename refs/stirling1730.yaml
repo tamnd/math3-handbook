@@ -1,0 +1,8 @@
+key: stirling1730
+type: book
+authors: [James Stirling]
+title: "Methodus Differentialis: sive Tractatus de Summatione et Interpolatione Serierum Infinitarum"
+publisher: London
+year: 1730
+open: true
+note: In Latin. Example 2 of Proposition 28 computes the logarithm of a factorial with a series and finds the constant as the square root of twice pi, which completes the formula that de Moivre found with an unknown constant. An English translation by Ian Tweddle appeared with Springer in 2003.

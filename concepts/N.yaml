@@ -1010,3 +1010,23 @@
     en: [hyperplanes]
   home: N2/01-rn/05-rn-hyperplanes
   prerequisites: [plane, normal-vector, dot-product]
+# N1 Calculus, Chapter 12
+- id: improper-integral
+  term:
+    en: improper integral
+  forms:
+    en: [improper integrals]
+  home: N1/12-techniques/04-tech-improper
+  prerequisites: [riemann-integral]
+- id: euler-constant
+  term:
+    en: Euler's constant
+  home: N1/12-techniques/05-tech-integral-test
+  prerequisites: [improper-integral]
+  mathlib: Real.eulerMascheroniConstant
+- id: gamma-function
+  term:
+    en: gamma function
+  home: N1/12-techniques/07-tech-gamma-stirling
+  prerequisites: [improper-integral, exponential-function]
+  mathlib: Real.Gamma

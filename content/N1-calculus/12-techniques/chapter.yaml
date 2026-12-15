@@ -1,0 +1,5 @@
+title: Techniques and improper integrals
+budget: 30
+concepts: [improper-integral, euler-constant, gamma-function]
+figures: [n1-partial-fractions, n1-trig-substitution, n1-improper-tail, n1-improper-singular, n1-integral-test, n1-harmonic-log, n1-gaussian, n1-gamma, n1-stirling-ratio]
+sources: [spivak2008, abbott2015, rudin1976, hairer2008, stillwell2010, graham1994, havil2003, wallis1656, euler1740, stirling1730, davis1959, laplace1986, oconnor2004m]
