@@ -1,0 +1,12 @@
+key: ebbinghaus2021
+type: book
+authors: [Heinz-Dieter Ebbinghaus, Jörg Flum, Wolfgang Thomas]
+title: Mathematical Logic
+edition: 3
+publisher: Springer
+series: Graduate Texts in Mathematics
+year: 2021
+isbn: 978-3-030-73838-9
+doi: 10.1007/978-3-030-73839-6
+open: false
+note: A course in first-order logic with a sequent calculus, the completeness theorem, and the theorems of Lindström on the limits of first-order logic.

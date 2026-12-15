@@ -1,0 +1,11 @@
+key: tarski1971
+type: chapter
+authors: [Alfred Tarski]
+title: Der Wahrheitsbegriff in den formalisierten Sprachen
+booktitle: "Logik-Texte: Kommentierte Auswahl zur Geschichte der modernen Logik"
+publisher: De Gruyter
+year: 1971
+pages: 447-562
+doi: 10.1515/9783112611302-018
+open: false
+note: In German. A reprint of Tarski's paper on the concept of truth in formalized languages, which defines the satisfaction of a formula by recursion on the formula and the truth of a sentence from it.

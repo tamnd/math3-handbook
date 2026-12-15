@@ -2443,3 +2443,20 @@ symbols:
     meaning: derivable in the Hilbert system with the axiom schemes H1, H2, H3 and modus ponens
     concept: hilbert-system
     volume: F2
+  # F2 Logic, Chapter 5
+  - latex: '.^{\mathfrak{.}}'
+    meaning: the interpretation of a symbol in a structure, as c^A, f^A and R^A for the structure A
+    concept: first-order-structure
+    volume: F2
+  - latex: '.^{\mathfrak{.}}[.]'
+    meaning: the value of a term in a structure under a variable assignment
+    concept: variable-assignment
+    volume: F2
+  - latex: '. \models .[.]'
+    meaning: the structure satisfies the formula under the variable assignment
+    concept: satisfaction-relation
+    volume: F2
+  - latex: '\operatorname{FV}(.)'
+    meaning: the set of the variables that have a free occurrence in a formula
+    concept: free-occurrence
+    volume: F2

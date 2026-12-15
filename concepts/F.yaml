@@ -1862,3 +1862,143 @@
     en: [searches by pattern]
   home: F4/06-lemma-search/03-srch-pattern
   prerequisites: [mathlib, library-search]
+- id: constant-symbol
+  term:
+    en: constant symbol
+    vi: ký hiệu hằng
+  forms:
+    en: [constant symbols]
+  home: F2/05-first-order-languages/02-fol-terms
+  prerequisites: [predicate]
+- id: function-symbol
+  term:
+    en: function symbol
+    vi: ký hiệu hàm
+  forms:
+    en: [function symbols]
+  home: F2/05-first-order-languages/02-fol-terms
+  prerequisites: [function]
+- id: relation-symbol
+  term:
+    en: relation symbol
+    vi: ký hiệu quan hệ
+  forms:
+    en: [relation symbols]
+  home: F2/05-first-order-languages/02-fol-terms
+  prerequisites: [relation, predicate]
+- id: first-order-language
+  term:
+    en: first-order language
+    vi: ngôn ngữ bậc nhất
+  forms:
+    en: [first-order languages]
+  home: F2/05-first-order-languages/02-fol-terms
+  prerequisites: [constant-symbol, function-symbol, relation-symbol]
+- id: first-order-term
+  term:
+    en: term
+    vi: hạng thức
+  forms:
+    en: [terms]
+  home: F2/05-first-order-languages/02-fol-terms
+  prerequisites: [first-order-language, recursive-definition]
+- id: first-order-formula
+  term:
+    en: first-order formula
+    vi: công thức bậc nhất
+  forms:
+    en: [first-order formulas]
+  home: F2/05-first-order-languages/03-fol-formulas
+  prerequisites: [first-order-term, propositional-formula, universal-quantifier, existential-quantifier]
+- id: free-occurrence
+  term:
+    en: free occurrence
+    vi: xuất hiện tự do
+  forms:
+    en: [free occurrences]
+  home: F2/05-first-order-languages/03-fol-formulas
+  prerequisites: [first-order-formula, bound-variable]
+- id: first-order-sentence
+  term:
+    en: sentence
+    vi: câu
+  forms:
+    en: [sentences]
+  home: F2/05-first-order-languages/03-fol-formulas
+  prerequisites: [free-occurrence]
+- id: first-order-structure
+  term:
+    en: structure
+    vi: cấu trúc
+  forms:
+    en: [structures]
+  home: F2/05-first-order-languages/04-fol-structures
+  prerequisites: [first-order-language, function, relation, cartesian-product]
+- id: variable-assignment
+  term:
+    en: variable assignment
+    vi: phép gán biến
+  forms:
+    en: [variable assignments]
+  home: F2/05-first-order-languages/05-fol-satisfaction
+  prerequisites: [first-order-structure, function]
+- id: satisfaction-relation
+  term:
+    en: satisfaction relation
+    vi: quan hệ thỏa mãn
+  home: F2/05-first-order-languages/05-fol-satisfaction
+  prerequisites: [variable-assignment, first-order-formula]
+- id: model-of-theory
+  term:
+    en: model
+    vi: mô hình
+  forms:
+    en: [models]
+  home: F2/05-first-order-languages/06-fol-models
+  prerequisites: [satisfaction-relation, first-order-sentence]
+- id: valid-formula
+  term:
+    en: valid
+    vi: hằng đúng logic
+  forms:
+    en: [valid formula, valid formulas]
+  home: F2/05-first-order-languages/06-fol-models
+  prerequisites: [satisfaction-relation, tautology]
+- id: term-substitution
+  term:
+    en: substitution of a term
+    vi: phép thế hạng thức
+  forms:
+    en: [substitution]
+  home: F2/05-first-order-languages/07-fol-substitution
+  prerequisites: [first-order-term, free-occurrence]
+- id: substitutable-term
+  term:
+    en: substitutable
+    vi: thế được
+  home: F2/05-first-order-languages/07-fol-substitution
+  prerequisites: [term-substitution]
+- id: first-order-substructure
+  term:
+    en: substructure
+    vi: cấu trúc con
+  forms:
+    en: [substructures]
+  home: F2/05-first-order-languages/08-fol-isomorphism
+  prerequisites: [first-order-structure, subset]
+- id: structure-isomorphism
+  term:
+    en: isomorphism
+    vi: đẳng cấu
+  forms:
+    en: [isomorphisms, isomorphic]
+  home: F2/05-first-order-languages/08-fol-isomorphism
+  prerequisites: [first-order-structure, bijective]
+- id: prenex-normal-form
+  term:
+    en: prenex form
+    vi: dạng chuẩn tiền tố
+  forms:
+    en: [prenex normal form, prenex formula, prenex formulas]
+  home: F2/05-first-order-languages/08-fol-isomorphism
+  prerequisites: [first-order-formula, logical-equivalence]
