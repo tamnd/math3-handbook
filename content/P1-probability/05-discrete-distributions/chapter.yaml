@@ -1,0 +1,5 @@
+title: Classic discrete distributions
+budget: 26
+concepts: [bernoulli-distribution, binomial-distribution, geometric-distribution, negative-binomial-distribution, memoryless, hypergeometric-distribution, poisson-distribution]
+figures: [p1-rare-events, p1-binomial-shapes, p1-geometric, p1-negative-binomial, p1-hypergeometric-urn, p1-poisson-shapes, p1-poisson-limit, p1-law-table]
+sources: [feller1968, grimmett2020, blitzstein2019, grinstead1997, bernoulli1713, poisson1837, bortkiewicz1898, lecam1960]

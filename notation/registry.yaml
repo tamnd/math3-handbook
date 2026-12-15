@@ -1111,6 +1111,31 @@ symbols:
     meaning: the standard deviation of a random variable, the square root of its variance
     concept: standard-deviation
     volume: P1
+  # P1 Probability, Chapter 5
+  - latex: '\operatorname{Ber}(.)'
+    meaning: the Bernoulli distribution with the success probability p
+    concept: bernoulli-distribution
+    volume: P1
+  - latex: '\operatorname{Bin}(.)'
+    meaning: the binomial distribution of the number of successes in n independent trials with the success probability p
+    concept: binomial-distribution
+    volume: P1
+  - latex: '\operatorname{Geom}(.)'
+    meaning: the geometric distribution of the trial of the first success, with the success probability p
+    concept: geometric-distribution
+    volume: P1
+  - latex: '\operatorname{NegBin}(.)'
+    meaning: the negative binomial distribution of the trial of the r-th success, with the success probability p
+    concept: negative-binomial-distribution
+    volume: P1
+  - latex: '\operatorname{Hyp}(.)'
+    meaning: the hypergeometric distribution of the number of red balls in n draws without replacement from N balls, K of them red
+    concept: hypergeometric-distribution
+    volume: P1
+  - latex: '\operatorname{Poisson}(.)'
+    meaning: the Poisson distribution with the mean lambda
+    concept: poisson-distribution
+    volume: P1
   # N2 Multivariable Calculus, Chapter 1
   - latex: 'd(. , .)'
     meaning: the Euclidean distance between two points of R^n, the norm of their difference

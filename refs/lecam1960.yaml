@@ -1,0 +1,12 @@
+key: lecam1960
+type: article
+authors: [Lucien Le Cam]
+title: "An approximation theorem for the Poisson binomial distribution"
+journal: Pacific Journal of Mathematics
+volume: 10
+number: 4
+year: 1960
+pages: 1181-1197
+url: https://projecteuclid.org/euclid.pjm/1103038058
+open: true
+note: Bounds the distance between the law of a sum of independent indicators and the Poisson law with the same mean by twice the sum of the squared probabilities, and gives sharper bounds.

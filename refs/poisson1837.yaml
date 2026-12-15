@@ -1,0 +1,8 @@
+key: poisson1837
+type: book
+authors: [Siméon Denis Poisson]
+title: Recherches sur la probabilité des jugements en matière criminelle et en matière civile, précédées des règles générales du calcul des probabilités
+publisher: Bachelier
+year: 1837
+open: true
+note: In French. Studies the verdicts of juries with the calculus of probabilities, and derives the law that now carries his name as the limit of binomial probabilities when the number of trials is large and the chance of success is small.
