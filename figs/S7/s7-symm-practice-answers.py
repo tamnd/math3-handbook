@@ -1,4 +1,4 @@
-"""S7, Chapter 4, fig:symm-practice-answers. The answers to fig:symm-practice-complete: each shaded square with its
+"""S7, Chapter 4, the figure without a label in the solution of exr:symm-complete-grid. The answers to fig:symm-practice-complete: each shaded square with its
 mirror square (lighter) on the other side of the line. In (a) the square (i, j) goes to (5 - i, j); in (b) it goes
 to (j, i).
 

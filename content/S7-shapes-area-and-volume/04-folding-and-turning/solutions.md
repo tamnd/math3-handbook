@@ -47,11 +47,11 @@ B, the rhombus: order 2. C, the parallelogram: order 2. E, the regular octagon: 
 :::
 
 ::: solution exr:symm-complete-grid
-The finished pictures are in @fig:symm-practice-answers. In (a), a square with $k$ squares between it and the line goes to the square with $k$ squares between it and the line on the other side, in the same row. In (b), the square 3 across and 2 up goes to the square 2 across and 3 up, and so on for each square.
-:::
+The finished pictures are below. In (a), a square with $k$ squares between it and the line goes to the square with $k$ squares between it and the line on the other side, in the same row. In (b), the square 3 across and 2 up goes to the square 2 across and 3 up, and so on for each square.
 
-::: figure fig:symm-practice-answers {fig=s7-symm-practice-answers width=0.6}
+::: figure {fig=s7-symm-practice-answers width=0.6}
 The finished pictures of @exr:symm-complete-grid. The lighter squares are the images.
+:::
 :::
 
 ::: solution exr:symm-digits

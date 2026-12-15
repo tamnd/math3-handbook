@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="218.03pt" height="114.06pt" viewBox="0 0 218.03 114.06">
-<!-- figure s7-symm-practice-answers from figs/S7/s7-symm-practice-answers.py, function symm_practice_answers; fig:symm-practice-answers -->
-<metadata id="m3-figure">{"name": "s7-symm-practice-answers", "source": "figs/S7/s7-symm-practice-answers.py", "function": "symm_practice_answers", "labels": ["fig:symm-practice-answers"], "sha256": "f32661126274e03efbc81f30f1737888be7b5c84d077f045b4feed744d0d43d7", "alt": "The two grids of the practice pictures, now finished: each shaded square has a lighter mirror square on the other side of the line."}</metadata>
+<!-- figure s7-symm-practice-answers from figs/S7/s7-symm-practice-answers.py, function symm_practice_answers; no label -->
+<metadata id="m3-figure">{"name": "s7-symm-practice-answers", "source": "figs/S7/s7-symm-practice-answers.py", "function": "symm_practice_answers", "labels": [], "sha256": "ef1880cefedaf8aed072d90c66340282709009fcc9c9270fdbb22b903eef42b2", "alt": "The two grids of the practice pictures, now finished: each shaded square has a lighter mirror square on the other side of the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="218.03pt" height="114.06pt" viewBox="0 0 218.03 114.06">
 <!-- figure s7-symm-practice-complete from figs/S7/s7-symm-practice-complete.py, function symm_practice_complete; fig:symm-practice-complete -->
-<metadata id="m3-figure">{"name": "s7-symm-practice-complete", "source": "figs/S7/s7-symm-practice-complete.py", "function": "symm_practice_complete", "labels": ["fig:symm-practice-complete"], "sha256": "c2d190ab718e258c78093b711951a2f39f111a38a02fab38fa90e741cadf8c0e", "alt": "Two grids. The first is 6 by 5 with an up and down line of symmetry and four shaded squares on the left. The second is 5 by 5 with a line of symmetry from corner to corner and four shaded squares below the line."}</metadata>
+<metadata id="m3-figure">{"name": "s7-symm-practice-complete", "source": "figs/S7/s7-symm-practice-complete.py", "function": "symm_practice_complete", "labels": ["fig:symm-practice-complete"], "sha256": "5150abee4deb40ec614048e9ed8ce92a39d88a05308bb537a270d4cec29baeb9", "alt": "Two grids. The first is 6 by 5 with an up and down line of symmetry and four shaded squares on the left. The second is 5 by 5 with a line of symmetry from corner to corner and four shaded squares below the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

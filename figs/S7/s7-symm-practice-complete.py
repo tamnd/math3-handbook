@@ -3,7 +3,7 @@ up and down line of symmetry; four shaded squares on the left. (b) A 5 by 5 grid
 bottom left corner to the top right corner; four shaded squares below the line.
 
 Method: the squares are listed as (i, j); the asserts check that every shaded square is on one side of its line.
-The answers are in fig:symm-practice-answers.
+The answers are in the solution of exr:symm-complete-grid.
 """
 
 import os
