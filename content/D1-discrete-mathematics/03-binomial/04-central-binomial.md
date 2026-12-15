@@ -63,7 +63,7 @@ The central coefficient also carries information about primes. Each prime $p$ wi
 The primes $p$ with $10 < p \le 20$ are 11, 13, 17 and 19, with product $46\,189$. And $\binom{20}{10} = 184\,756 = 4 \cdot 46\,189$.
 :::
 
-When several different primes divide a number, so does their product (F1 Chapter 9). So the product of the primes in $(n, 2n]$ divides $\binom{2n}{n}$ and is at most $4^n$. A product of many primes larger than $n$ cannot be that small, so there cannot be too many primes between $n$ and $2n$. @exr:bin-primes-product follows this idea to a bound on the product of all primes up to $m$. P. Erdos used the same coefficient to prove that there is always a prime between $n$ and $2n$ (see the notes).
+When several different primes divide a number, so does their product (F1 Chapter 9). So the product of the primes in $(n, 2n]$ divides $\binom{2n}{n}$ and is at most $4^n$. A product of many primes larger than $n$ cannot be that small, so there cannot be too many primes between $n$ and $2n$. @exr:bin-primes-product follows this idea to a bound on the product of all primes up to $m$. P. Erdős used the same coefficient to prove that there is always a prime between $n$ and $2n$ (see the notes).
 
 ::: check chk:bin-central
 1. Check @prop:central-binomial-bounds for $n = 4$.

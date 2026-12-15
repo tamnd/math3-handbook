@@ -1,0 +1,10 @@
+key: vershik1977
+type: article
+authors: [Anatoly M. Vershik, Sergei V. Kerov]
+title: Asymptotics of the Plancherel measure of the symmetric group and the limiting form of Young tableaux
+journal: Soviet Mathematics Doklady
+volume: 18
+year: 1977
+pages: 527-531
+open: false
+note: Finds the limit shape of a random Young diagram under the Plancherel measure and deduces that the longest increasing subsequence of a random permutation of n has length about 2 sqrt(n). Translated from Doklady Akademii Nauk SSSR 233 (1977), 1024-1027.

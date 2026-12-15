@@ -981,6 +981,11 @@ symbols:
     meaning: the falling factorial n (n-1) ... (n-k+1), with k factors
     concept: falling-factorial
     volume: D1
+  # D1 Discrete Mathematics, Chapter 4
+  - latex: '\lceil . \rceil'
+    meaning: the ceiling of a real number, the least integer at least x
+    concept: ceiling
+    volume: D1
   # D1 Discrete Mathematics, Chapter 5
   - latex: 'D_n'
     meaning: the number of derangements of [n], the permutations with no fixed point

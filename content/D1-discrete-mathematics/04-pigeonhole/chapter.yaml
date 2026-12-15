@@ -1,0 +1,5 @@
+title: The pigeonhole principle
+budget: 19
+concepts: [ceiling, general-pigeonhole, dirichlet-approximation, erdos-szekeres-theorem, longest-increasing-subsequence, infinite-pigeonhole]
+figures: [d1-pigeons, d1-divisor-chains, d1-square-points, d1-dirichlet-circle, d1-erdos-szekeres-labels, d1-monotone-subsequence]
+sources: [aigner2018, hardy2008, erdos1935, seidenberg1959, aldous1999, vershik1977, logan1977, rittaud2014, lovasz2003]

@@ -12,7 +12,7 @@ J. Bertrand posed the ballot problem in 1887 and solved it by a recurrence. In t
 
 E. Lucas proved the theorem of Section 6 in a long memoir of 1878 [@lucas1878]. E. Kummer had found in 1852 a related rule: the largest power of $p$ that divides $\binom{n}{k}$ is $p^c$, where $c$ is the number of carries when $k$ and $n - k$ are added in base $p$. The pattern of @fig:sierpinski-pascal is the Sierpinski triangle, named after W. Sierpinski, who studied it in 1915 as a curve with strange properties.
 
-The bounds of @prop:central-binomial-bounds and the primes that divide $\binom{2n}{n}$ go back to P. Chebyshev, who proved in 1852 that there is always a prime between $n$ and $2n$. In 1932 P. Erdos found a short proof that uses only the central binomial coefficient and the bound of @exr:bin-primes-product. [@aigner2018, Chapter 2] gives this proof.
+The bounds of @prop:central-binomial-bounds and the primes that divide $\binom{2n}{n}$ go back to P. Chebyshev, who proved in 1852 that there is always a prime between $n$ and $2n$. In 1932 P. Erdős found a short proof that uses only the central binomial coefficient and the bound of @exr:bin-primes-product. [@aigner2018, Chapter 2] gives this proof.
 
 ## Where it goes
 

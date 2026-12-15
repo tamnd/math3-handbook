@@ -142,6 +142,48 @@
     vi: bài toán lá phiếu
   home: D1/03-binomial/05-lattice-paths
   prerequisites: [lattice-path, reflection-principle]
+# Chapter 4 The pigeonhole principle
+- id: ceiling
+  term:
+    en: ceiling
+    vi: phần nguyên trên
+  home: D1/04-pigeonhole/02-general-form
+  prerequisites: [integer]
+- id: general-pigeonhole
+  term:
+    en: general pigeonhole principle
+    vi: nguyên lý chuồng bồ câu tổng quát
+  home: D1/04-pigeonhole/02-general-form
+  prerequisites: [pigeonhole-principle, ceiling]
+  mathlib: Finset.exists_le_card_fiber_of_mul_le_card_of_maps_to
+- id: dirichlet-approximation
+  term:
+    en: Dirichlet's approximation theorem
+    vi: định lý xấp xỉ Dirichlet
+  home: D1/04-pigeonhole/04-dirichlet-approximation
+  prerequisites: [pigeonhole-principle, irrational-number]
+  mathlib: Real.exists_int_int_abs_mul_sub_le
+- id: erdos-szekeres-theorem
+  term:
+    en: Erdős-Szekeres theorem
+    vi: định lý Erdős-Szekeres
+  home: D1/04-pigeonhole/05-erdos-szekeres
+  prerequisites: [sequence, pigeonhole-principle]
+- id: longest-increasing-subsequence
+  term:
+    en: longest increasing subsequence
+    vi: dãy con tăng dài nhất
+  forms:
+    en: [longest increasing subsequences]
+  home: D1/04-pigeonhole/05-erdos-szekeres
+  prerequisites: [sequence]
+- id: infinite-pigeonhole
+  term:
+    en: infinite pigeonhole principle
+    vi: nguyên lý chuồng bồ câu vô hạn
+  home: D1/04-pigeonhole/06-infinite-pigeonhole
+  prerequisites: [pigeonhole-principle, infinite-set, finite-set]
+  mathlib: Finite.exists_infinite_fiber
 # Chapter 5 Inclusion and exclusion
 - id: inclusion-exclusion
   term:

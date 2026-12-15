@@ -1,0 +1,12 @@
+key: logan1977
+type: article
+authors: [Benjamin F. Logan, Lawrence A. Shepp]
+title: A variational problem for random Young tableaux
+journal: Advances in Mathematics
+volume: 26
+number: 2
+year: 1977
+pages: 206-222
+doi: 10.1016/0001-8708(77)90030-5
+open: false
+note: Solves the variational problem for the limit shape of random Young diagrams, found at the same time as Vershik and Kerov, and with it the lower bound 2 for the constant in the longest increasing subsequence problem.

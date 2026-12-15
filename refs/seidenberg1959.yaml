@@ -1,0 +1,12 @@
+key: seidenberg1959
+type: article
+authors: [Abraham Seidenberg]
+title: A simple proof of a theorem of Erdős and Szekeres
+journal: Journal of the London Mathematical Society
+volume: s1-34
+number: 3
+year: 1959
+pages: 352
+doi: 10.1112/jlms/s1-34.3.352
+open: false
+note: A one-page proof of the theorem on monotone subsequences that labels each term with the lengths of the longest increasing and decreasing subsequences that end there.

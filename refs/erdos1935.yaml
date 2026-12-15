@@ -1,0 +1,11 @@
+key: erdos1935
+type: article
+authors: [Paul Erdős, George Szekeres]
+title: A combinatorial problem in geometry
+journal: Compositio Mathematica
+volume: 2
+year: 1935
+pages: 463-470
+url: https://www.numdam.org/item/CM_1935__2__463_0/
+open: true
+note: Answers a question of Esther Klein on convex polygons among points of the plane in general position. On the way it proves that a long enough sequence of distinct numbers has a long increasing or a long decreasing subsequence.
