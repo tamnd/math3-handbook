@@ -3628,6 +3628,24 @@
   prerequisites: [square-root, volume]
 
 # S12 Chapter 8
+- id: irrational-number-on-line
+  term:
+    en: irrational number
+    vi: số vô tỉ
+  forms:
+    en: [irrational numbers, irrational]
+  home: S12/08-root-two/03-irr-proof
+  prerequisites: [rational-number-on-line, square-root]
+  mathlib: Irrational
+- id: real-number-on-line
+  term:
+    en: real number
+    vi: số thực
+  forms:
+    en: [real numbers]
+  home: S12/08-root-two/05-irr-real-line
+  prerequisites: [irrational-number-on-line, rational-number-on-line, number-line]
+  mathlib: Real
 
 # S12 Chapter 9
 
