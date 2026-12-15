@@ -1,0 +1,9 @@
+title: Bình phương tối thiểu
+source: content/A1-linear-algebra/11-least-squares/chapter.yaml
+source_hash: "ffe73da9"
+translator: agent
+reviewed_by: ""
+budget: 30
+concepts: [residual, least-squares-solution, normal-equations, regression-line, fourier-coefficient]
+figures: [a1-least-squares-opening, a1-regression-line, a1-residuals-squares, a1-polyfit-degrees, a1-circle-fit, a1-orbit-fit, a1-normal-vs-qr, a1-fourier-square-wave, a1-fourier-projection]
+sources: [legendre1805, gauss1809, stigler1981, bjorck1996, huber1981, strang2023, trefethenbau1997, higham2002]
