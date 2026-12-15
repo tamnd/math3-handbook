@@ -51,7 +51,7 @@ and both sequences satisfy $u_{n+1} = 2x_1 u_n - u_{n-1}$.
 The first pair is $\varepsilon^{n+1} = \varepsilon \cdot \varepsilon^n$ multiplied out. For the second, $\varepsilon + \varepsilon' = 2x_1$ and $\varepsilon \varepsilon' = 1$, so $\varepsilon^2 = 2x_1 \varepsilon - 1$. Multiplying by $\varepsilon^{n-1}$ gives $\varepsilon^{n+1} = 2x_1 \varepsilon^n - \varepsilon^{n-1}$, and comparing the parts with and without $\sqrt d$ gives the recurrence for $x_n$ and for $y_n$.
 :::
 
-For $d = 2$ the recurrence is $u_{n+1} = 6u_n - u_{n-1}$. It gives $x_n = 1, 3, 17, 99, 577, \dots$ and $y_n = 0, 2, 12, 70, 408, \dots$ The terms grow like $\varepsilon^n$, so the solutions are sparse: there are about $\log N/\log \varepsilon$ of them below $N$.
+For $d = 2$ the recurrence is $u_{n+1} = 6u_n - u_{n-1}$. It gives $x_n = 1, 3, 17, 99, 577, \dots$ and $y_n = 0, 2, 12, 70, 408, \dots$. The terms grow like $\varepsilon^n$, so the solutions are sparse: there are about $\log N/\log \varepsilon$ of them below $N$.
 
 ::: example ex:pell-triangular (Square triangular numbers)
 When is the triangular number $n(n+1)/2$ a square $m^2$? Multiply $n(n+1) = 2m^2$ by 4 and add 1: $(2n+1)^2 - 8m^2 = 1$. Here $\sqrt 8 = [2; \overline{1, 4}]$, so $k = 2$ and the fundamental solution is $(p_1, q_1) = (3, 1)$. The solutions $(3 + \sqrt 8)^j$ are $(3, 1)$, $(17, 6)$, $(99, 35)$, $(577, 204)$, and they give $n = 1, 8, 49, 288$ with $m = 1, 6, 35, 204$. So $1$, $36$, $1225$ and $41616$ are square and triangular.

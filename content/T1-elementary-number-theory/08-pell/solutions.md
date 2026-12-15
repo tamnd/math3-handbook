@@ -19,7 +19,7 @@ title: Solutions
 ::: answer chk:pell-from-cf
 1. The period has length 4, and the convergents are $2/1$, $3/1$, $5/2$, $8/3$. So $(x_1, y_1) = (p_3, q_3) = (8, 3)$.
 2. The convergents $p_n/q_n$ with $n + 1$ a multiple of 5 solve $\pm 1$: $n = 4, 14, 24, \dots$ give $-1$ and $n = 9, 19, \dots$ give $+1$. The first are $18/5$ and $649/180$.
-3. For $x^2 - d y^2 = 2$ the error is $2/(y(x + y\sqrt d))$, and Legendre's criterion needs $x + y\sqrt d > 4y$. Since $x > y\sqrt d$, this holds for $d \geq 5$ but can fail for $d = 2$ and $3$: the solution $(2, 1)$ of $x^2 - 2y^2 = 2$ is not a convergent of $\sqrt 2$.
+3. For $x^2 - d y^2 = 2$ the error is $2/(y(x + y\sqrt d))$, and Legendre's criterion needs $x + y\sqrt d > 4y$. Since $x > y\sqrt d$, this holds for $d \geq 5$ but can fail for $d = 2$ (for $d = 3$ the equation has no solution at all): the solution $(2, 1)$ of $x^2 - 2y^2 = 2$ is not a convergent of $\sqrt 2$.
 :::
 
 ::: answer chk:pell-all
@@ -109,7 +109,7 @@ The three equations for the bulls have a one-dimensional space of rational solut
 :::
 
 ::: solution exr:pell-williams
-Amthor's route works with the much smaller number $D_0$: a period of 92 terms gives $u$, and $u^{2329}$ takes 11 squarings and 3 multiplications. The full period of $\sqrt D$ has 203254 terms, and the convergents near its end have about 100000 digits each, so running it means hundreds of thousands of steps on huge numbers. An integer with 206545 decimal digits has about $206545 \log_2 10 \approx 686100$ bits, so it needs about 19060 words of 36 bits.
+Amthor's route works with the much smaller number $D_0$: a period of 92 terms gives $u$, and $u^{2329}$ takes 11 squarings and 4 multiplications. The full period of $\sqrt D$ has 203254 terms, and the convergents near its end have about 100000 digits each, so running it means hundreds of thousands of steps on huge numbers. An integer with 206545 decimal digits has about $206545 \log_2 10 \approx 686100$ bits, so it needs about 19060 words of 36 bits.
 :::
 
 ::: solution exr:pell-table

@@ -1,0 +1,9 @@
+title: Phương trình Pell
+budget: 22
+concepts: [pell-equation, fundamental-solution, chakravala-method, negative-pell-equation]
+figures: [t1-pell-opening, t1-pell-history, t1-pell-composition, t1-pell-sizes, t1-pell-chakravala, t1-pell-period-parity, t1-pell-general]
+sources: [oconnor2002pe, lenstra2002, lagrange1773a, williams1965, weil1984, stillwell2010, hardy2008, nivenzuckerman1991]
+source: content/T1-elementary-number-theory/08-pell/chapter.yaml
+source_hash: "e8f97650"
+translator: agent
+reviewed_by: ""
