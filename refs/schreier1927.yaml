@@ -1,0 +1,11 @@
+key: schreier1927
+type: article
+authors: [Otto Schreier]
+title: Die Untergruppen der freien Gruppen
+journal: Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg
+volume: 5
+year: 1927
+pages: 161-183
+doi: 10.1007/BF02952517
+open: false
+note: In German. Proves that a subgroup of a free group is free. The proof writes generators of a subgroup from generators of the group and a set of coset representatives, the lemma of Schreier used in Chapter 6 of A3.

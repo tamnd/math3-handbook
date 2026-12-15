@@ -2305,6 +2305,67 @@
     en: [unitriangular matrices, upper unitriangular matrices]
   home: A3/05-sylow/04-syl-matrix
   prerequisites: [general-linear-group, sylow-subgroup]
+- id: permutation-cycle
+  term:
+    en: cycle
+    vi: chu trình
+  forms:
+    en: [cycles, k-cycle, cycle of a permutation, cyclic permutation]
+  home: A3/06-symmetric-alternating/01-alt-cycles
+  prerequisites: [symmetric-group]
+  mathlib: Equiv.Perm.IsCycle
+- id: cycle-type
+  term:
+    en: cycle type
+    vi: kiểu chu trình
+  forms:
+    en: [cycle types]
+  home: A3/06-symmetric-alternating/02-alt-conjugacy
+  prerequisites: [permutation-cycle]
+  mathlib: Equiv.Perm.cycleType
+- id: transposition
+  term:
+    en: transposition
+    vi: chuyển vị
+  forms:
+    en: [transpositions]
+  home: A3/06-symmetric-alternating/03-alt-sign
+  prerequisites: [permutation-cycle]
+  mathlib: Equiv.Perm.IsSwap
+- id: even-permutation
+  term:
+    en: even permutation
+    vi: hoán vị chẵn
+  forms:
+    en: [even permutations, odd permutation, odd permutations]
+  home: A3/06-symmetric-alternating/03-alt-sign
+  prerequisites: [permutation-sign, transposition]
+- id: alternating-group
+  term:
+    en: alternating group
+    vi: nhóm thay phiên
+  forms:
+    en: [alternating groups]
+  home: A3/06-symmetric-alternating/03-alt-sign
+  prerequisites: [even-permutation, symmetric-group, group-kernel]
+  mathlib: alternatingGroup
+- id: simple-group
+  term:
+    en: simple group
+    vi: nhóm đơn
+  forms:
+    en: [simple groups, simple]
+  home: A3/06-symmetric-alternating/06-alt-simplicity
+  prerequisites: [normal-subgroup]
+  mathlib: IsSimpleGroup
+- id: stabilizer-chain
+  term:
+    en: stabilizer chain
+    vi: chuỗi ổn định hóa
+  forms:
+    en: [stabilizer chains, base and strong generating set]
+  home: A3/06-symmetric-alternating/07-alt-schreier-sims
+  prerequisites: [stabilizer, orbit, subgroup-generated]
 - id: module-of-operator
   term:
     en: module of the operator

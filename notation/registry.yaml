@@ -1984,6 +1984,11 @@ symbols:
     meaning: the group of upper unitriangular n by n matrices over a field
     concept: unitriangular-group
     volume: A3
+  # A3 Groups, Chapter 6
+  - latex: 'A_n'
+    meaning: the alternating group of the even permutations of n points
+    concept: alternating-group
+    volume: A3
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)

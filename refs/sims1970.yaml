@@ -1,0 +1,12 @@
+key: sims1970
+type: chapter
+authors: [Charles C. Sims]
+last_names: [Sims]
+title: Computational methods in the study of permutation groups
+booktitle: Computational Problems in Abstract Algebra
+publisher: Pergamon Press
+pages: 169-183
+year: 1970
+doi: 10.1016/B978-0-08-012975-4.50020-5
+open: false
+note: Describes the computation of a permutation group from its generators by a chain of stabilizers of points, the method now called the Schreier-Sims algorithm.

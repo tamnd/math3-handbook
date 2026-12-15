@@ -1,0 +1,11 @@
+key: seress2003
+type: book
+authors: [Ákos Seress]
+title: Permutation Group Algorithms
+publisher: Cambridge University Press
+series: Cambridge Tracts in Mathematics
+volume: 152
+year: 2003
+doi: 10.1017/CBO9780511546549
+open: false
+note: A monograph on algorithms for permutation groups given by generators. It treats bases, strong generating sets and the Schreier-Sims algorithm with its faster variants.

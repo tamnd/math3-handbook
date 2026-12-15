@@ -1,0 +1,12 @@
+key: rokicki2013
+type: article
+authors: [Tomas Rokicki, Herbert Kociemba, Morley Davidson, John Dethridge]
+title: The Diameter of the Rubik's Cube Group Is Twenty
+journal: SIAM Journal on Discrete Mathematics
+volume: 27
+number: 2
+year: 2013
+pages: 1082-1105
+doi: 10.1137/120867366
+open: false
+note: Proves by a large computation that every position of the Rubik cube can be solved in at most 20 face turns, and that some positions need 20. Reprinted in SIAM Review 56 (2014), 645-670.

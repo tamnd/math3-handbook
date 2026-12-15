@@ -1,0 +1,10 @@
+key: gap-rubik
+type: web
+authors: [Martin Schönert]
+title: Analyzing Rubik's Cube with GAP
+publisher: The GAP Group
+year: 1993
+url: https://www.gap-system.org/Doc/Examples/rubik.html
+accessed: 2026-12-15
+open: true
+note: An example for the computer algebra system GAP. It numbers the 48 moving facelets of the cube, writes the six face turns as permutations, and computes the order of the group they generate.
