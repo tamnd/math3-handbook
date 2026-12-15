@@ -898,6 +898,18 @@
     en: [common denominators]
   home: S5/04-comparing/04-common-denominator
   prerequisites: [fraction, denominator]
+- id: unit-segment
+  term:
+    en: unit segment
+    vi: đoạn thẳng đơn vị
+    zh-CN: 单位线段
+    ja: 単位線分
+  reading:
+    ja: たんいせんぶん
+  forms:
+    en: [unit segments]
+  home: S5/02-number-line/01-zero-to-one
+  prerequisites: [number-line, fraction]
 
 # S9 Ratio and Rate
 # Chapter 1
