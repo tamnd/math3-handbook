@@ -1,0 +1,9 @@
+title: "Khoảng cách: không gian mêtric từ các ví dụ"
+budget: 32
+concepts: [metric, metric-space, discrete-metric, metric-subspace, sequence-space, hamming-distance, edit-distance, p-adic-absolute-value, ultrametric, metric-open-ball, metric-closed-ball, metric-bounded-set, set-diameter, distance-to-set, isometry, product-metric]
+figures: [n3-ms-opening, n3-ms-triangle, n3-ms-taxicab-paths, n3-ms-great-circle, n3-ms-uniform-distance, n3-ms-l1-distance, n3-ms-hamming-cube, n3-ms-p-adic-tree, n3-ms-balls-gallery, n3-ms-distance-to-set]
+sources: [frechet1906, hausdorff1914, hamming1950, levenshtein1966, wagner1974, hensel1897, ostrowski1916, kuratowski1935, searcoid2006, tao2016b, pugh2015, gouvea1997, rudin1976, mathlib2026]
+source: content/N3-real-analysis/01-metric-spaces/chapter.yaml
+source_hash: "1c20dbdb"
+translator: agent
+reviewed_by: ""
