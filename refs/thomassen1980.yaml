@@ -1,0 +1,12 @@
+key: thomassen1980
+type: article
+authors: [Carsten Thomassen]
+title: Planarity and duality of finite and infinite graphs
+journal: Journal of Combinatorial Theory, Series B
+volume: 29
+number: 2
+year: 1980
+pages: 244-271
+doi: 10.1016/0095-8956(80)90083-0
+open: false
+note: Proves that every 3-connected graph other than K_4 has an edge whose contraction keeps it 3-connected, and uses it for a short proof of Kuratowski's theorem.

@@ -1,0 +1,11 @@
+key: tutte1961
+type: article
+authors: [W. T. Tutte]
+title: A theory of 3-connected graphs
+journal: Indagationes Mathematicae (Proceedings)
+volume: 64
+year: 1961
+pages: 441-455
+doi: 10.1016/S1385-7258(61)50045-5
+open: false
+note: Proves the wheel theorem, that every 3-connected graph comes from a wheel by adding edges and splitting vertices.

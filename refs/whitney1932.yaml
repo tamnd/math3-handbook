@@ -1,0 +1,12 @@
+key: whitney1932
+type: article
+authors: [Hassler Whitney]
+title: Congruent graphs and the connectivity of graphs
+journal: American Journal of Mathematics
+volume: 54
+number: 1
+year: 1932
+pages: 150-168
+doi: 10.2307/2371086
+open: false
+note: Defines the connectivity of a graph, proves that a graph is k-connected exactly when every two vertices are joined by k internally disjoint paths, and gives the ear decompositions of 2-connected graphs.

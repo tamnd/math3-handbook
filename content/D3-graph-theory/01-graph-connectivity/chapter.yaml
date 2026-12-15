@@ -1,0 +1,5 @@
+title: "Connectivity: blocks, ear decompositions and Menger's theorem"
+budget: 30
+concepts: [separating-set, vertex-connectivity, edge-connectivity, k-connected-graph, k-edge-connected-graph, cut-vertex, graph-block, block-cutvertex-tree, ear-decomposition, edge-contraction, wheel-graph, internally-disjoint-paths, directed-graph, out-degree, in-degree, residual-graph]
+figures: [d3-kcon-opening, d3-kcon-whitney-strict, d3-kcon-blocks, d3-kcon-block-tree, d3-kcon-lowpoint, d3-kcon-ears, d3-kcon-contraction, d3-kcon-menger, d3-kcon-fan, d3-kcon-augment]
+sources: [menger1927, whitney1932, goring2000, mader1972, thomassen1980, tutte1961, robbins1939, dirac1960, halin1969, konig1931, tarjan1972, diestel2017, west2001, bondy2008]

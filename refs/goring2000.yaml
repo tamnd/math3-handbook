@@ -1,0 +1,12 @@
+key: goring2000
+type: article
+authors: [Frank Göring]
+title: Short proof of Menger's theorem
+journal: Discrete Mathematics
+volume: 219
+number: 1-3
+year: 2000
+pages: 295-296
+doi: 10.1016/S0012-365X(00)00088-1
+open: false
+note: Proves Menger's theorem in one page by induction on the number of edges, with the contraction of an edge.

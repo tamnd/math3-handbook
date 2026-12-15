@@ -1,0 +1,11 @@
+key: menger1927
+type: article
+authors: [Karl Menger]
+title: Zur allgemeinen Kurventheorie
+journal: Fundamenta Mathematicae
+volume: 10
+year: 1927
+pages: 96-115
+doi: 10.4064/fm-10-1-96-115
+open: true
+note: A paper on the dimension of curves that contains, as a lemma, the theorem that the least number of vertices separating two sets equals the largest number of disjoint paths between them.

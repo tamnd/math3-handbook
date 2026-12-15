@@ -1272,3 +1272,150 @@
     vi: [sắp được bằng ngăn xếp, các hoán vị sắp được bằng ngăn xếp]
   home: D2/03-permutation-statistics/06-pst-patterns
   prerequisites: [pattern-avoidance]
+# D3 Graph Theory, Chapter 1: Connectivity: blocks, ear decompositions and Menger's theorem.
+- id: separating-set
+  term:
+    en: separating set
+    vi: tập tách
+  forms:
+    en: [separating sets, separator, separators, vertex cut]
+    vi: [các tập tách]
+  home: D3/01-graph-connectivity/01-kcon-separators
+  prerequisites: [connected-graph, induced-subgraph]
+- id: vertex-connectivity
+  term:
+    en: connectivity
+    vi: độ liên thông
+  forms:
+    en: [vertex connectivity]
+    vi: [độ liên thông đỉnh]
+  home: D3/01-graph-connectivity/01-kcon-separators
+  prerequisites: [separating-set]
+- id: edge-connectivity
+  term:
+    en: edge connectivity
+    vi: độ liên thông cạnh
+  forms:
+    en: [edge connectivities]
+    vi: [các độ liên thông cạnh]
+  home: D3/01-graph-connectivity/01-kcon-separators
+  prerequisites: [connected-graph, graph-cut]
+- id: k-connected-graph
+  term:
+    en: k-connected graph
+    vi: đồ thị k-liên thông
+  forms:
+    en: [k-connected graphs, k-connected, 2-connected, 3-connected]
+    vi: [k-liên thông, 2-liên thông, 3-liên thông]
+  home: D3/01-graph-connectivity/01-kcon-separators
+  prerequisites: [vertex-connectivity]
+- id: k-edge-connected-graph
+  term:
+    en: k-edge-connected graph
+    vi: đồ thị k-liên thông cạnh
+  forms:
+    en: [k-edge-connected graphs, k-edge-connected, 2-edge-connected]
+    vi: [k-liên thông cạnh, 2-liên thông cạnh]
+  home: D3/01-graph-connectivity/01-kcon-separators
+  prerequisites: [edge-connectivity]
+  mathlib: SimpleGraph.IsEdgeConnected
+- id: cut-vertex
+  term:
+    en: cut vertex
+    vi: đỉnh cắt
+  forms:
+    en: [cut vertices, articulation point]
+    vi: [các đỉnh cắt, điểm khớp]
+  home: D3/01-graph-connectivity/02-kcon-blocks
+  prerequisites: [connected-component, bridge]
+- id: graph-block
+  term:
+    en: block
+    vi: khối
+  forms:
+    en: [blocks, block of a graph]
+    vi: [các khối, khối của đồ thị]
+  home: D3/01-graph-connectivity/02-kcon-blocks
+  prerequisites: [cut-vertex, k-connected-graph]
+- id: block-cutvertex-tree
+  term:
+    en: block-cutvertex tree
+    vi: cây khối - đỉnh cắt
+  forms:
+    en: [block-cutvertex graph, block tree]
+    vi: [đồ thị khối - đỉnh cắt]
+  home: D3/01-graph-connectivity/02-kcon-blocks
+  prerequisites: [graph-block, tree]
+- id: ear-decomposition
+  term:
+    en: ear decomposition
+    vi: phân tích tai
+  forms:
+    en: [ear decompositions, ear, ears, open ear, closed ear]
+    vi: [các phân tích tai, tai]
+  home: D3/01-graph-connectivity/03-kcon-ears
+  prerequisites: [k-connected-graph, graph-path, graph-cycle]
+- id: edge-contraction
+  term:
+    en: contraction
+    vi: phép co cạnh
+  forms:
+    en: [edge contraction, contractions]
+    vi: [co cạnh]
+  home: D3/01-graph-connectivity/04-kcon-three-connected
+  prerequisites: [simple-graph]
+- id: wheel-graph
+  term:
+    en: wheel
+    vi: bánh xe
+  forms:
+    en: [wheels, wheel graph]
+    vi: [đồ thị bánh xe]
+  home: D3/01-graph-connectivity/04-kcon-three-connected
+  prerequisites: [cycle-graph]
+- id: internally-disjoint-paths
+  term:
+    en: internally disjoint paths
+    vi: các đường đi rời trong
+  forms:
+    en: [internally disjoint]
+    vi: [rời trong]
+  home: D3/01-graph-connectivity/05-kcon-menger
+  prerequisites: [graph-path]
+- id: directed-graph
+  term:
+    en: directed graph
+    vi: đồ thị có hướng
+  forms:
+    en: [directed graphs, digraph, digraphs]
+    vi: [các đồ thị có hướng]
+  home: D3/01-graph-connectivity/06-kcon-directed
+  prerequisites: [relation]
+  mathlib: Digraph
+- id: out-degree
+  term:
+    en: out-degree
+    vi: bậc ra
+  forms:
+    en: [out-degrees]
+    vi: [các bậc ra]
+  home: D3/01-graph-connectivity/06-kcon-directed
+  prerequisites: [directed-graph]
+- id: in-degree
+  term:
+    en: in-degree
+    vi: bậc vào
+  forms:
+    en: [in-degrees]
+    vi: [các bậc vào]
+  home: D3/01-graph-connectivity/06-kcon-directed
+  prerequisites: [directed-graph]
+- id: residual-graph
+  term:
+    en: residual graph
+    vi: đồ thị thặng dư
+  forms:
+    en: [residual graphs]
+    vi: [các đồ thị thặng dư]
+  home: D3/01-graph-connectivity/06-kcon-directed
+  prerequisites: [directed-graph, augmenting-path]

@@ -1,0 +1,11 @@
+key: mader1972
+type: article
+authors: [Wolfgang Mader]
+title: Existenz n-fach zusammenhängender Teilgraphen in Graphen genügend großer Kantendichte
+journal: Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg
+volume: 37
+year: 1972
+pages: 86-97
+doi: 10.1007/BF02993903
+open: false
+note: Proves that a graph with enough edges for its number of vertices has a k-connected subgraph, with the bound 4k on the average degree that this chapter uses and a sharper one.

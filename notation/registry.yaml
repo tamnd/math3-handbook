@@ -450,6 +450,8 @@ symbols:
     local:
       - scope: N2/03-curves
         meaning: the curvature of a curve at the parameter s
+      - scope: D3
+        meaning: the connectivity of a graph G, the least number of vertices whose removal disconnects G or leaves one vertex
   - latex: 'A^{+}'
     meaning: the pseudoinverse of a matrix
     concept: pseudoinverse
@@ -2141,3 +2143,20 @@ symbols:
     meaning: the Eulerian polynomial
     concept: eulerian-number
     volume: D2
+  # D3 Graph Theory, Chapter 1
+  - latex: "\\kappa'(.)"
+    meaning: the edge connectivity of a graph G, the least number of edges whose removal disconnects G
+    concept: edge-connectivity
+    volume: D3
+  - latex: 'G/e'
+    meaning: the graph G/e that the contraction of the edge e of G gives
+    concept: edge-contraction
+    volume: D3
+  - latex: '\deg^{+}(.)'
+    meaning: the out-degree of a vertex v of a directed graph, the number of arcs that leave v
+    concept: out-degree
+    volume: D3
+  - latex: '\deg^{-}(.)'
+    meaning: the in-degree of a vertex v of a directed graph, the number of arcs that enter v
+    concept: in-degree
+    volume: D3

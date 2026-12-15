@@ -1,0 +1,12 @@
+key: robbins1939
+type: article
+authors: [H. E. Robbins]
+title: A theorem on graphs, with an application to a problem of traffic control
+journal: The American Mathematical Monthly
+volume: 46
+number: 5
+year: 1939
+pages: 281-283
+doi: 10.2307/2303897
+open: false
+note: Proves that the roads of a town can all be made one-way with every place still reachable from every other exactly when no road is a bridge.

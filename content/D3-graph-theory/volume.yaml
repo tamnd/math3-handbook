@@ -7,7 +7,7 @@ budget: 400
 prerequisites: [D1, A1]
 lean_lib: D3
 chapters:
-  - 01-connectivity
+  - 01-graph-connectivity
   - 02-general-matchings
   - 03-factors
   - 04-hamiltonian-cycles

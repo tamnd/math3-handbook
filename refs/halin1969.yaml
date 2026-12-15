@@ -1,0 +1,12 @@
+key: halin1969
+type: article
+authors: [Rudolf Halin]
+title: A theorem on n-connected graphs
+journal: Journal of Combinatorial Theory
+volume: 7
+number: 2
+year: 1969
+pages: 150-154
+doi: 10.1016/S0021-9800(69)80049-9
+open: false
+note: Proves that a minimally n-connected graph has a vertex of degree n.

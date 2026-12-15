@@ -10,7 +10,7 @@ The twelve chapters of this book with short titles, colored by part. An arrow fr
 
 ## Why read it
 
-Graphs model networks of roads, computers, molecules, people and tasks. A question about a network is often a question about a graph: how many links can fail before the network falls apart, how to pair the nodes, how to schedule tasks that conflict, how to draw the network without crossings. The theorems of this book answer such questions exactly, and many of their proofs are also algorithms. The book prepares you for D4 Probabilistic Method, D7 Extremal Combinatorics, D10 Structural Graph Theory and D12 Algorithms. It also prepares you for D13 Posets, Lattices and Matroids, D22 Spectral Graph Theory and Expanders, and C7 Combinatorial Optimization.
+Graphs model networks of roads, computers, molecules, people and tasks. A question about a network is often a question about a graph. How many links can fail before the network falls apart? How do we pair the nodes, schedule tasks that conflict, or draw the network without crossings? The theorems of this book answer such questions exactly, and many of their proofs are also algorithms. The book prepares you for D4 Probabilistic Method, D7 Extremal Combinatorics, D10 Structural Graph Theory and D12 Algorithms. It also prepares you for D13 Posets, Lattices and Matroids, D22 Spectral Graph Theory and Expanders, and C7 Combinatorial Optimization.
 
 D1 states five theorems without a proof, and this book proves all of them. They are Tutte's theorem on perfect matchings (Chapter 2), Brooks's theorem (Chapter 5), Vizing's theorem (Chapter 6), the matrix-tree theorem (Chapter 10) and Kuratowski's theorem (Chapter 12).
 
