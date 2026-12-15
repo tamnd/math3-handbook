@@ -1,0 +1,5 @@
+# The labels of figs/S9/s9-eqr-decimals.py in Vietnamese.
+'first': 'thứ nhất'
+'second': 'thứ hai'
+'(a)~$1.5 : 2$ is $3 : 4$': '(a)~$1.5 : 2$ là $3 : 4$'
+'(b)~$\tfrac{1}{2} : \tfrac{3}{4}$ is $2 : 3$': '(b)~$\tfrac{1}{2} : \tfrac{3}{4}$ là $2 : 3$'

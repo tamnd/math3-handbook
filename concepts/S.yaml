@@ -1084,6 +1084,7 @@
     vi: các tỉ số bằng nhau
   forms:
     en: [equivalent ratio, equivalent to]
+    vi: [tỉ số bằng nhau, hai tỉ số bằng nhau]
   home: S9/02-equal-ratios/01-same-mix
   prerequisites: [ratio]
 - id: simplest-form-of-ratio
@@ -1329,7 +1330,7 @@
 - id: scale-factor
   term:
     en: scale factor
-    vi: tỉ số phóng
+    vi: hệ số phóng
   forms:
     en: [scale factors]
   home: S9/10-scale-drawings/03-drawing-to-scale
