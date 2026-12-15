@@ -1,0 +1,5 @@
+title: Primes and congruences
+budget: 26
+concepts: [prime, composite, sieve-of-eratosthenes, euclid-lemma, prime-factorization, fundamental-theorem-of-arithmetic, congruence, residue-class, modular-inverse, fermat-little-theorem, euler-phi, euler-theorem, chinese-remainder-theorem, rsa, public-key]
+figures: [f1-sieve-100, f1-factor-tree-360, f1-clock-mod-7, f1-units-mod-10, f1-multiplication-mod-7, f1-necklaces, f1-crt-grid, f1-rsa-flow]
+sources: [hardy2008, joyce1996b, joyce1996d, knuth1997, stillwell2010, rivest1978, zagier1990, mathlib2026]

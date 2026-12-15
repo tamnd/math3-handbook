@@ -1,0 +1,12 @@
+key: rivest1978
+type: article
+authors: [Ronald L. Rivest, Adi Shamir, Leonard Adleman]
+title: "A method for obtaining digital signatures and public-key cryptosystems"
+journal: Communications of the ACM
+volume: 21
+number: 2
+year: 1978
+pages: 120-126
+doi: 10.1145/359340.359342
+open: false
+note: The paper that introduced RSA, with the proof of correctness from Euler's theorem and a discussion of how to choose the primes.

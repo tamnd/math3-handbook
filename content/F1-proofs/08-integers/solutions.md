@@ -102,7 +102,7 @@ If $d \mid a$ and $d \mid b$, then $d \mid b + ka$. If $d \mid a$ and $d \mid b 
 theorem div_alg (a b : ℤ) (hb : 0 < b) :
     ∃ q r : ℤ, a = q * b + r ∧ 0 ≤ r ∧ r < b := by
   refine ⟨a / b, a % b, ?_, ?_, ?_⟩
-  · have h := Int.ediv_add_emod a b
+  · have h := Int.mul_ediv_add_emod a b
     linear_combination -h
   · exact Int.emod_nonneg a hb.ne'
   · exact Int.emod_lt_of_pos a hb
@@ -144,7 +144,9 @@ theorem euclidGcd_eq_gcd (a b : ℕ) : euclidGcd a b = Nat.gcd a b := by
   induction a, b using euclidGcd.induct with
   | case1 a => simp [euclidGcd]
   | case2 a b hb ih =>
-    rw [euclidGcd, dif_neg hb, ih, Nat.gcd_comm a b, Nat.gcd_rec b a, Nat.gcd_comm]
+    rw [euclidGcd]
+    simp only [hb, ↓reduceDIte]
+    rw [ih, Nat.gcd_comm a b, Nat.gcd_rec b a, Nat.gcd_comm]
 ```
 
 The `decreasing_by` line proves that the algorithm stops: the second number goes down at each call, which is the first half of @thm:euclid-algorithm.

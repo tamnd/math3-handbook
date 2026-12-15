@@ -1068,3 +1068,104 @@
   home: F1/08-integers/06-base-representation
   prerequisites: [remainder]
   mathlib: Nat.digits
+
+# F1 Chapter 9: Primes and congruences
+- id: prime
+  term:
+    en: prime
+  forms:
+    en: [primes, prime number, prime numbers]
+  home: F1/09-primes-congruences/01-primes
+  prerequisites: [natural-number, divides]
+  mathlib: Nat.Prime
+- id: composite
+  term:
+    en: composite
+  forms:
+    en: [composite number, composite numbers]
+  home: F1/09-primes-congruences/01-primes
+  prerequisites: [prime]
+- id: sieve-of-eratosthenes
+  term:
+    en: sieve of Eratosthenes
+  home: F1/09-primes-congruences/01-primes
+  prerequisites: [prime]
+- id: euclid-lemma
+  term:
+    en: "Euclid's lemma"
+  home: F1/09-primes-congruences/01-primes
+  prerequisites: [prime, bezout-identity]
+  mathlib: Nat.Prime.dvd_mul
+- id: prime-factorization
+  term:
+    en: prime factorization
+  forms:
+    en: [prime factorizations]
+  home: F1/09-primes-congruences/03-unique-factorization
+  prerequisites: [prime]
+  mathlib: Nat.primeFactorsList
+- id: fundamental-theorem-of-arithmetic
+  term:
+    en: fundamental theorem of arithmetic
+  home: F1/09-primes-congruences/03-unique-factorization
+  prerequisites: [prime-factorization, euclid-lemma, strong-induction]
+  mathlib: Nat.primeFactorsList_unique
+- id: congruence
+  term:
+    en: congruent
+  forms:
+    en: [congruence, congruences]
+  home: F1/09-primes-congruences/04-congruences
+  prerequisites: [divides, equivalence-relation]
+  mathlib: Int.ModEq
+- id: residue-class
+  term:
+    en: residue class
+  forms:
+    en: [residue classes]
+  home: F1/09-primes-congruences/04-congruences
+  prerequisites: [congruence, equivalence-class]
+  mathlib: ZMod
+- id: modular-inverse
+  term:
+    en: modular inverse
+  forms:
+    en: [modular inverses]
+  home: F1/09-primes-congruences/05-fermat-euler
+  prerequisites: [congruence, bezout-identity]
+- id: fermat-little-theorem
+  term:
+    en: "Fermat's little theorem"
+  home: F1/09-primes-congruences/05-fermat-euler
+  prerequisites: [congruence, prime]
+  mathlib: ZMod.pow_card_sub_one_eq_one
+- id: euler-phi
+  term:
+    en: "Euler's phi function"
+  home: F1/09-primes-congruences/05-fermat-euler
+  prerequisites: [coprime]
+  mathlib: Nat.totient
+- id: euler-theorem
+  term:
+    en: "Euler's theorem"
+  home: F1/09-primes-congruences/05-fermat-euler
+  prerequisites: [euler-phi, modular-inverse]
+  mathlib: Nat.ModEq.pow_totient
+- id: chinese-remainder-theorem
+  term:
+    en: Chinese remainder theorem
+  home: F1/09-primes-congruences/06-chinese-remainder
+  prerequisites: [congruence, bezout-identity]
+  mathlib: Nat.chineseRemainder
+- id: rsa
+  term:
+    en: RSA
+  home: F1/09-primes-congruences/07-rsa
+  prerequisites: [euler-theorem, chinese-remainder-theorem]
+- id: public-key
+  term:
+    en: public key
+  forms:
+    en: [public keys]
+  home: F1/09-primes-congruences/07-rsa
+  prerequisites: [rsa]

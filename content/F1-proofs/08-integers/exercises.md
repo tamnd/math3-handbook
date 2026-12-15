@@ -61,7 +61,7 @@ Prove that $\gcd(a, b) = \gcd(a, b + ka)$ for all integers $a$, $b$ and $k$. The
 :::
 
 ::: exercise exr:div-lean-division {level=2 lean=true}
-In Lean the quotient and the remainder of integers are `a / b` and `a % b`. Mathlib proves `Int.ediv_add_emod a b : b * (a / b) + a % b = a`, `Int.emod_nonneg a : b ≠ 0 → 0 ≤ a % b` and `Int.emod_lt_of_pos a : 0 < b → a % b < b`. Use them to prove the existence half of @thm:division-algorithm:
+In Lean the quotient and the remainder of integers are `a / b` and `a % b`. Mathlib proves `Int.mul_ediv_add_emod a b : b * (a / b) + a % b = a`, `Int.emod_nonneg a : b ≠ 0 → 0 ≤ a % b` and `Int.emod_lt_of_pos a : 0 < b → a % b < b`. Use them to prove the existence half of @thm:division-algorithm:
 
 ```lean
 theorem div_alg (a b : ℤ) (hb : 0 < b) :

@@ -668,6 +668,10 @@ symbols:
     meaning: the number with the digits d_k, ..., d_0 in base b
     concept: base-representation
     volume: F1
+  - latex: '\varphi(.)'
+    meaning: "Euler's phi function: the number of k with 1 <= k <= n coprime to n"
+    concept: euler-phi
+    volume: F1
   - latex: '. \mathrel{R} .'
     meaning: a is related to b by the relation R
     concept: relation
