@@ -1,0 +1,12 @@
+key: heap1963
+type: article
+authors: [B. R. Heap]
+title: Permutations by interchanges
+journal: The Computer Journal
+volume: 6
+number: 3
+year: 1963
+pages: 293-298
+doi: 10.1093/comjnl/6.3.293
+open: false
+note: Lists all n! permutations so that each one comes from the one before by a single swap of two entries.

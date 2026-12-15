@@ -1,0 +1,9 @@
+key: burnside1897
+type: book
+authors: [William Burnside]
+title: Theory of Groups of Finite Order
+publisher: Cambridge University Press
+year: 1897
+url: https://archive.org/details/cu31924086163726
+open: true
+note: The first book in English on finite groups. It proves the count of the orbits of a group action as the average number of fixed points, a lemma known before to Cauchy and to Frobenius.

@@ -843,3 +843,8 @@ symbols:
     meaning: the arctangent, the inverse of tan on (-pi/2, pi/2)
     concept: arctangent
     volume: N1
+  # D1 Discrete Mathematics, Chapter 2
+  - latex: 'n^{\underline{k}}'
+    meaning: the falling factorial n (n-1) ... (n-k+1), with k factors
+    concept: falling-factorial
+    volume: D1

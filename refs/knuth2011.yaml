@@ -1,0 +1,9 @@
+key: knuth2011
+type: book
+authors: [Donald E. Knuth]
+title: "The Art of Computer Programming, Volume 4A: Combinatorial Algorithms, Part 1"
+publisher: Addison-Wesley
+year: 2011
+isbn: 978-0-201-03804-0
+open: false
+note: Section 7.2.1 generates all tuples, permutations and combinations. Algorithm L of 7.2.1.2 is the next permutation in lexicographic order, and the same section studies Heap's method by interchanges.

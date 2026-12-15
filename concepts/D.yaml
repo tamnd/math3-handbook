@@ -48,3 +48,52 @@
   home: D1/01-counting/05-double-counting
   prerequisites: [relation, sum-rule]
   mathlib: Finset.sum_comm
+# Chapter 2 Permutations and combinations
+- id: permutation
+  term:
+    en: permutation
+    vi: hoán vị
+  forms:
+    en: [permutations]
+    vi: [các hoán vị]
+  home: D1/02-permutations-combinations/01-arrangements
+  prerequisites: [bijective, word]
+  mathlib: Equiv.Perm
+- id: falling-factorial
+  term:
+    en: falling factorial
+    vi: giai thừa giảm
+  forms:
+    en: [falling factorials]
+  home: D1/02-permutations-combinations/01-arrangements
+  prerequisites: [product-rule, injective]
+  mathlib: Nat.descFactorial
+- id: combination
+  term:
+    en: combination
+    vi: tổ hợp
+  forms:
+    en: [combinations, k-subset]
+    vi: [các tổ hợp]
+  home: D1/02-permutations-combinations/02-selections
+  prerequisites: [permutation, double-counting]
+  mathlib: Finset.powersetCard
+- id: multiset-selection
+  term:
+    en: multiset
+    vi: đa tập
+  forms:
+    en: [multisets, selection with repetition]
+    vi: [tổ hợp lặp]
+  home: D1/02-permutations-combinations/03-selections-with-repetition
+  prerequisites: [combination, function]
+  mathlib: Multiset
+- id: multinomial-coefficient
+  term:
+    en: multinomial coefficient
+    vi: hệ số đa thức
+  forms:
+    en: [multinomial coefficients]
+  home: D1/02-permutations-combinations/04-multinomial-coefficients
+  prerequisites: [combination, word]
+  mathlib: Nat.multinomial
