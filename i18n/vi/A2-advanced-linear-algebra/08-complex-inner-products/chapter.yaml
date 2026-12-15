@@ -1,0 +1,9 @@
+title: Không gian tích trong phức
+budget: 28
+concepts: [hermitian-inner-product, conjugate-transpose, riesz-representation, adjoint-operator, unitary-operator, self-adjoint-operator, discrete-fourier-transform]
+figures: [a2-cip-opening, a2-cip-c2-vector, a2-cip-riesz, a2-cip-adjoint-diagram, a2-cip-unitary-spectrum, a2-cip-hermitian-spectrum, a2-cip-fourier-sums, a2-cip-bessel-bars, a2-cip-cartesian]
+sources: [axler2024, halmos1958, roman2008, hornjohnson2013, hermite1855, riesz1907, frechet1907, toeplitz1918, hausdorff1919, vonneumann1932, dirac1939, fourier1822, cooley1965, heideman1984]
+source: content/A2-advanced-linear-algebra/08-complex-inner-products/chapter.yaml
+source_hash: "e31e5658"
+translator: agent
+reviewed_by: ""
