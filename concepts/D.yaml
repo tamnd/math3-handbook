@@ -142,3 +142,42 @@
     vi: bài toán lá phiếu
   home: D1/03-binomial/05-lattice-paths
   prerequisites: [lattice-path, reflection-principle]
+# Chapter 5 Inclusion and exclusion
+- id: inclusion-exclusion
+  term:
+    en: principle of inclusion and exclusion
+    vi: nguyên lý bao hàm loại trừ
+  forms:
+    en: [inclusion and exclusion, inclusion-exclusion]
+    vi: [bao hàm loại trừ]
+  home: D1/05-inclusion-exclusion/02-general-principle
+  prerequisites: [union, intersection, complement, sum-rule, double-counting, binomial-coefficient]
+  mathlib: Finset.inclusion_exclusion_card_biUnion
+- id: derangement
+  term:
+    en: derangement
+    vi: hoán vị không điểm cố định
+  forms:
+    en: [derangements]
+    vi: [các hoán vị không điểm cố định]
+  home: D1/05-inclusion-exclusion/03-derangements
+  prerequisites: [permutation, inclusion-exclusion]
+  mathlib: derangements
+- id: surjection-count
+  term:
+    en: surjection number
+    vi: số toàn ánh
+  forms:
+    en: [surjection numbers]
+  home: D1/05-inclusion-exclusion/04-surjections
+  prerequisites: [surjective, inclusion-exclusion]
+- id: euler-totient
+  term:
+    en: Euler's totient function
+    vi: hàm phi Euler
+  forms:
+    en: [totient, Euler's totient, totient function]
+    vi: [phi Euler]
+  home: D1/05-inclusion-exclusion/05-euler-totient
+  prerequisites: [greatest-common-divisor, coprime, inclusion-exclusion]
+  mathlib: Nat.totient

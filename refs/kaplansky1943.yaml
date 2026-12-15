@@ -1,0 +1,11 @@
+key: kaplansky1943
+type: article
+authors: [Irving Kaplansky]
+title: "Solution of the \"problème des ménages\""
+journal: Bulletin of the American Mathematical Society
+volume: 49
+year: 1943
+pages: 784-785
+doi: 10.1090/S0002-9904-1943-08035-4
+open: true
+note: Proves the ménage formula by inclusion and exclusion, with the count of disjoint neighbour pairs on a circle.

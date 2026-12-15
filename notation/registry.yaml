@@ -975,6 +975,19 @@ symbols:
     meaning: the falling factorial n (n-1) ... (n-k+1), with k factors
     concept: falling-factorial
     volume: D1
+  # D1 Discrete Mathematics, Chapter 5
+  - latex: 'D_n'
+    meaning: the number of derangements of [n], the permutations with no fixed point
+    concept: derangement
+    volume: D1
+  - latex: '\operatorname{Sur}(., .)'
+    meaning: the number of surjections from an n-set onto a k-set, as \operatorname{Sur}(n, k)
+    concept: surjection-count
+    volume: D1
+  - latex: '\varphi(.)'
+    meaning: Euler's totient of n, the number of m in [n] with \gcd(m, n) = 1
+    concept: euler-totient
+    volume: D1
   # N1 Calculus, Chapter 13
   - latex: '\operatorname{fl}(.)'
     meaning: the floating point number nearest to a real number x
