@@ -52,7 +52,7 @@ The positive integers are the natural numbers $1, 2, 3, \dots$. They obey these 
 We write $a < b$ when $b - a$ is positive, and $a \leq b$ when $a < b$ or $a = b$.
 :::
 
-Rule 8 is the well-ordering principle of Chapter 7. The rationals obey rules 6 and 7, with the positive rationals in place of the positive integers, but not rule 8: the set of the positive rationals has no least element (@fig:least-element). Rules 1 to 8 together describe the integers, and we use no other facts about them. All the rules of inequalities that you know follow from 6 and 7. Here are the ones we need, with two of the proofs.
+Rule 8 is the well-ordering principle of Chapter 7. The rationals obey rules 6 and 7, with the positive rationals in place of the positive integers, but not rule 8: the set of the positive rationals has no least element (@fig:least-element). Rules 1 to 8 together describe the integers, and we use no other facts about them. Chapter 11 builds the integers from the natural numbers and proves the rules. All the rules of inequalities that you know follow from 6 and 7. Here are the ones we need, with two of the proofs.
 
 ::: proposition prop:int-order-rules (Rules of inequalities)
 For all integers $a$, $b$ and $c$:
