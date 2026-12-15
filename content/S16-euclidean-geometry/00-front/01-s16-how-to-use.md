@@ -45,4 +45,4 @@ Chapter 1 explains what a proof is, and gives the first axioms: about points and
 
 ## At the end of the book
 
-At the end of the book there is a milestone check, of the same size as the test "Are you ready?". The answers to both tests are in @sec:s16-answers. If you pass the milestone check, you are ready for S17 Functions and Graphs and for the trigonometry of S19.
+At the end of the book there is a milestone check, @sec:s16-milestone-check, of the same size as the test "Are you ready?". The answers to both tests are in @sec:s16-answers. If you pass the milestone check, you are ready for S17 Functions and Graphs and for the trigonometry of S19.
