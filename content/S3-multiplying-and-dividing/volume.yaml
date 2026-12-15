@@ -1,0 +1,20 @@
+code: S3
+title: Multiplying and Dividing
+slug: multiplying-and-dividing
+level: elementary
+grades: [2, 3]
+budget: 200
+prerequisites: [S2]
+lean_lib: S3
+chapters:
+  - 01-equal-groups
+  - 02-arrays
+  - 03-tables-of-2-5-10
+  - 04-turn-around
+  - 05-more-tables
+  - 06-sharing-fairly
+  - 07-remainders
+  - 08-big-times-small
+  - 09-counting-squares
+  - 10-bar-graphs
+  - 11-stories-in-two-steps
