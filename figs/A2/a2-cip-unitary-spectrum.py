@@ -2,9 +2,9 @@
 
 Panel (a): the ten eigenvalues of a random unitary matrix of order 10, made by the QR factorization of a matrix with
 independent complex normal entries (seed 7), with the phases of the diagonal of R moved into Q. Panel (b): the
-eigenvalues of the Fourier matrix F = U^* of order 8 of Section 8.7. Since F^4 = I they are fourth roots of unity:
-1 three times, -1 twice, -i twice and i once. The method: the program checks Q^*Q = I, that every eigenvalue has
-modulus 1, F^4 = I, and the multiplicities.
+eigenvalues of the Fourier matrix U of order 8 of Section 8.7, with U_jk = w^(jk)/sqrt(8) and w = exp(2 pi i/8).
+Since U^4 = I they are fourth roots of unity: 1 three times, -1 twice, i twice and -i once. The method: the program
+checks Q^*Q = I, that every eigenvalue has modulus 1, U^4 = I, and the multiplicities.
 """
 
 import numpy as np
@@ -21,15 +21,15 @@ assert np.allclose(abs(ev), 1)
 
 N = 8
 J = np.arange(N)
-F = np.exp(-2j * np.pi * np.outer(J, J) / N) / np.sqrt(N)
+F = np.exp(2j * np.pi * np.outer(J, J) / N) / np.sqrt(N)
 assert np.allclose(np.linalg.matrix_power(F, 4), np.eye(N))
 fev = np.linalg.eigvals(F)
-MULT = {1: 3, -1: 2, -1j: 2, 1j: 1}
+MULT = {1: 3, -1: 2, 1j: 2, -1j: 1}
 for lam, m in MULT.items():
     assert sum(abs(fev - lam) < 1e-8) == m
 
 ALT = ("Two unit circles in the complex plane. Left: ten coloured dots spread around the circle. Right: dots at "
-       "1, i, -1 and -i only, with the counts 3, 1, 2 and 2 written next to them.")
+       "1, i, -1 and -i only, with the counts 3, 2, 2 and 1 written next to them.")
 
 
 def circle_axes(cv):
