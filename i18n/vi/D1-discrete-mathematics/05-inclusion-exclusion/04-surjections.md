@@ -1,7 +1,7 @@
 ---
 title: Toàn ánh
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/04-surjections.md
-source_hash: "52b6a648"
+source_hash: "8a2a55df"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ phương án. Nếu thay vào đó các món đồ chơi được cho vào ba ch
 Với $k = 2$, công thức cho $S(n, 2) = \frac12 (2^n - 2) = 2^{n-1} - 1$ với $n \ge 1$. Đếm trực tiếp cũng cho kết quả đó: một phân hoạch của $[n]$ thành hai khối được xác định bởi khối $B$ không chứa $n$, và $B$ có thể là một tập con khác rỗng bất kỳ của $[n - 1]$, nên có $2^{n-1} - 1$ lựa chọn.
 :::
 
-Công thức của @prop:ie-stirling-formula có các dấu đan xen và một phép chia, nên nó không phải là cách tốt để thấy $S(n, k)$ là một số nguyên dương. Chương 8 đưa ra một hệ thức truy hồi cho $S(n, k)$ chỉ dùng phép cộng, cùng một bảng các giá trị của nó.
+Công thức của @prop:ie-stirling-formula có các dấu đan xen và một phép chia, nên nó không phải là cách tốt để thấy $S(n, k)$ là một số nguyên không âm. Chương 8 đưa ra một hệ thức truy hồi cho $S(n, k)$ chỉ dùng phép cộng, cùng một bảng các giá trị của nó.
 
 ::: check chk:ie-surjections
 1. Tính $\operatorname{Sur}(4, 2)$ từ @eq:ie-surjections, rồi kiểm tra lại bằng cách đếm trực tiếp.

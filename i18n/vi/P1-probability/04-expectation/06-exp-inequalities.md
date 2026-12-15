@@ -1,7 +1,7 @@
 ---
 title: Các bất đẳng thức Markov và Chebyshev
 source: content/P1-probability/04-expectation/06-exp-inequalities.md
-source_hash: "d98bb635"
+source_hash: "0e018855"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Với $k \le 1$, cận $\frac{1}{k^2}$ lớn hơn hoặc bằng 1, nên nó khô
 :::
 
 ::: check chk:exp-inequalities
-1. Thời gian trung bình để làm xong một bài thi là 60 phút. Hãy chặn xác suất để một sinh viên cần từ 2 giờ trở lên.
+1. Thời gian $T$ để một sinh viên làm xong một bài thi có giá trị trung bình là 60 phút. Hãy chặn xác suất để một sinh viên cần từ 2 giờ trở lên.
 2. Một biến có kỳ vọng 50 và độ lệch chuẩn 5. Hãy tìm một cận dưới cho $\mathbb{P}(40 < X < 60)$.
 3. Vì sao bất đẳng thức Markov không đúng với một biến nhận giá trị âm? Hãy cho một ví dụ.
 :::

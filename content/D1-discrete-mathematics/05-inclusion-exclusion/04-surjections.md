@@ -71,7 +71,7 @@ plans. If instead the toys go into three plain bags, with no bag empty and the b
 For $k = 2$ the formula gives $S(n, 2) = \frac12 (2^n - 2) = 2^{n-1} - 1$ for $n \ge 1$. A direct count agrees: a partition of $[n]$ into two blocks is fixed by the block $B$ that does not contain $n$, and $B$ can be any nonempty subset of $[n - 1]$, which gives $2^{n-1} - 1$ choices.
 :::
 
-The formula of @prop:ie-stirling-formula has signs and a division, so it is not a good way to see that $S(n, k)$ is a positive integer. Chapter 8 gives a recurrence for $S(n, k)$ with only additions, and a table of its values.
+The formula of @prop:ie-stirling-formula has signs and a division, so it is not a good way to see that $S(n, k)$ is a nonnegative integer. Chapter 8 gives a recurrence for $S(n, k)$ with only additions, and a table of its values.
 
 ::: check chk:ie-surjections
 1. Compute $\operatorname{Sur}(4, 2)$ from @eq:ie-surjections, and check it by a direct count.

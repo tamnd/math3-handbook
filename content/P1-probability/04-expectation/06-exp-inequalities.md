@@ -71,7 +71,7 @@ For $k \le 1$, the bound $\frac{1}{k^2}$ is at least 1, and it says nothing. In 
 :::
 
 ::: check chk:exp-inequalities
-1. The mean time to finish an exam is 60 minutes. Bound the probability that a student needs 2 hours or more.
+1. The time $T$ that a student needs to finish an exam has mean 60 minutes. Bound the probability that a student needs 2 hours or more.
 2. A variable has the mean 50 and the standard deviation 5. Give a lower bound for $\mathbb{P}(40 < X < 60)$.
 3. Why does Markov's inequality fail for a variable that takes negative values? Give an example.
 :::
