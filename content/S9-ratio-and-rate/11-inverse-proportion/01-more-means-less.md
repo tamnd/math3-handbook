@@ -12,7 +12,7 @@ The more friends there are, the smaller each share is. But the shares do not get
 
 ## Two kinds of change
 
-In Chapter 9 you met [[proportional-relationship>|proportional relationships]]. There, when one quantity is multiplied by 2, the other is multiplied by 2 too. For the cookies the opposite happens. Go from 2 friends to 4 friends: the number of friends is multiplied by 2, and the share goes from 6 to 3, so it is divided by 2. Go from 2 friends to 6 friends: the number of friends is multiplied by 3, and the share goes from 6 to 2, so it is divided by 3.
+In Chapter 9 you met [[proportional-relationship|proportional relationships]]. There, when one quantity is multiplied by 2, the other is multiplied by 2 too. For the cookies the opposite happens. Go from 2 friends to 4 friends: the number of friends is multiplied by 2, and the share goes from 6 to 3, so it is divided by 2. Go from 2 friends to 6 friends: the number of friends is multiplied by 3, and the share goes from 6 to 2, so it is divided by 3.
 
 ::: example ex:ivp-cookie-table (The cookie table)
 | Friends | 1 | 2 | 3 | 4 | 6 | 12 |

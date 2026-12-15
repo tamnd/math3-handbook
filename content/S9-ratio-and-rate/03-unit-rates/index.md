@@ -18,11 +18,11 @@ This chapter moves from ratios of two quantities of the same kind to rates, whic
 
 After this chapter you can:
 
-- tell a rate from a ratio of two quantities of the same kind, and write a rate with its units;
+- tell a rate from a [[ratio]] of two quantities of the same kind, and write a rate with its units;
 - find the two unit rates of a rate, and say what each one means;
 - use a unit rate to find the amount for any number of units;
 - compare prices with unit prices, or with the same amount of each product, and decide which is the better buy;
-- solve problems with the unitary method, in steps or in a ratio table;
+- solve problems with the unitary method, in steps or in a [[ratio-table]];
 - tell when a story is not a rate, so that the unitary method does not work.
 
 ## Before you start

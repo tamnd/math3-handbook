@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S9-ratio-and-rate/03-unit-rates/solutions.md
-source_hash: "efb66879"
+source_hash: "2fd573e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:urt-better-buy
-1. Gói A: $20 \div 4 = 5$ cho mỗi bánh. Gói B: $27 \div 6 = 4.5$ cho mỗi bánh. Mua gói B lợi hơn.
+1. Gói A: $20 \div 4 = 5$ cho mỗi bánh. Gói B: $24 \div 6 = 4$ cho mỗi bánh. Mua gói B lợi hơn.
 2. $24 \div 1.5 = 240 \div 15 = 16$ mỗi kg.
 3. Hộp 300 g: $45 \div 3 = 15$ mỗi 100 g. Hộp 500 g: $70 \div 5 = 14$ mỗi 100 g.
 4. Có. Lốc 8 hộp giá 64, nhiều hơn giá 54 của lốc 6 hộp. Nhưng đơn giá của nó là 8, nhỏ hơn 9, nên mua nó lợi hơn.
@@ -61,7 +61,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:urt-pens
-Gói 3 cây bút: $12 \div 3 = 4$ cho mỗi cây bút. Gói 5 cây bút: $18 \div 5 = 3.6$ cho mỗi cây bút. Gói 5 cây bút có đơn giá thấp hơn, nên mua nó lợi hơn.
+Gói 3 cây bút: $12 \div 3 = 4$ cho mỗi cây bút. Gói 5 cây bút: $15 \div 5 = 3$ cho mỗi cây bút. Gói 5 cây bút có đơn giá thấp hơn, nên mua nó lợi hơn.
 :::
 
 ::: solution exr:urt-cloth
@@ -73,7 +73,7 @@ Tiền công mỗi giờ là $52 \div 4 = 13$. Với 9 giờ anh được trả 
 :::
 
 ::: solution exr:urt-eggs
-Các đơn giá là $15 \div 6 = 2.5$, $24 \div 10 = 2.4$ và $75 \div 30 = 2.5$ cho mỗi quả trứng. Hộp 10 quả có đơn giá thấp nhất, nên mua nó lợi hơn. Ở đây mua hộp lớn nhất không phải là lợi hơn.
+Các đơn giá là $18 \div 6 = 3$, $20 \div 10 = 2$ và $90 \div 30 = 3$ cho mỗi quả trứng. Hộp 10 quả có đơn giá thấp nhất, nên mua nó lợi hơn. Ở đây mua hộp lớn nhất không phải là lợi hơn.
 :::
 
 ::: solution exr:urt-cheese

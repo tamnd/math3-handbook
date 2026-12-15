@@ -22,7 +22,7 @@ So the principal is the whole, and the interest for one year is a part of it. Th
 
 ## The interest for one year
 
-The interest for one year is the rate of the principal. This is a percent of a quantity, as in @prop:pct-of. For Mai, the principal is 2000 and the rate is 5 % a year. @fig:sint-rate finds 5 % of 2000 in a ratio table.
+The interest for one year is the rate of the principal. This is a percent of a quantity, as in @prop:pct-of. For Mai, the principal is 2000 and the rate is 5 % a year. @fig:sint-rate finds 5 % of 2000 in a [[ratio-table]].
 
 ::: figure fig:sint-rate {fig=s9-sint-rate width=1}
 The interest for one year on 2000 at 5 %. 100 % of the principal is 2000. Divide both by 100: 1 % is 20. Multiply both by 5: 5 % is 100.

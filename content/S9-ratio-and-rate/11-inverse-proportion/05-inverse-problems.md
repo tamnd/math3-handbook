@@ -21,7 +21,7 @@ The method has three steps. First, ask if the answer should be larger or smaller
 ## Workers and days
 
 ::: example ex:ivp-workers (Builders on a wall)
-Six builders build a wall in 8 days. How long do 4 builders take? Assume that all the builders work at the same rate, every day.
+Six builders build a wall in 8 days. How long do 4 builders take? Assume that all the builders work at the same [[rate]], every day.
 
 Step 1. Fewer builders take more time, so the answer is larger than 8 days.
 

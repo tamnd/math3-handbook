@@ -1,7 +1,7 @@
 ---
 title: Mua loại nào lợi hơn?
 source: content/S9-ratio-and-rate/03-unit-rates/03-better-buy.md
-source_hash: "b42fbd6f"
+source_hash: "5729c759"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ Một chai sữa 2 L giá 30, và một chai 1 L giá 16. Các đơn giá là 15
 Chất lượng cũng là câu hỏi cùng loại. Hai túi táo có đơn giá khác nhau có thể chứa táo khác cỡ hay khác độ tươi. Toán học so sánh các con số. Bạn quyết định xem các món hàng có như nhau không.
 
 ::: check chk:urt-better-buy
-1. Gói A có 4 bánh xà phòng giá 20. Gói B có 6 bánh giá 27. Tìm hai đơn giá và lựa chọn lợi hơn.
+1. Gói A có 4 bánh xà phòng giá 20. Gói B có 6 bánh giá 24. Tìm hai đơn giá và lựa chọn lợi hơn.
 2. Một túi đường 1.5 kg giá 24. Tìm đơn giá mỗi kg.
 3. Một hộp trà 300 g giá 45 và một hộp 500 g giá 70. Tìm giá mỗi 100 g của mỗi hộp.
 4. Một gói có giá cao hơn có thể là lựa chọn lợi hơn không? Hãy cho một ví dụ từ mục này.

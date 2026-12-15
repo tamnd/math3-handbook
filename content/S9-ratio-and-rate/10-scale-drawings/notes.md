@@ -4,10 +4,10 @@ title: Notes
 
 ## History
 
-People drew plans long before they wrote the scale as a ratio. Clay tablets from Mesopotamia show plans of fields and of houses. About 150 CE, Ptolemy of Alexandria wrote the Geography. It tells how to draw the known world on a flat sheet with a grid of lines, so that the distances on the sheet follow the distances on the ground. Later maps printed a scale bar, often with the length of a mile or a league marked on it. In the nineteenth century, map makers began to print the scale as a fraction or a ratio, such as $1 : 25{,}000$. A ratio does not depend on a unit, so a reader in any country can use it.
+About 150 CE, Ptolemy of Alexandria wrote the Geography. It tells how to draw the known world on a flat sheet, with a grid of lines for latitude and longitude [@berggren2000]. A map of the whole earth cannot keep every length in one ratio, because the earth is round. But a map of a small region, such as a town, is close to a scale drawing.
 
 ::: note {for=history}
-Did you know? In 1638 Galileo Galilei used the facts of Section 4 to explain why a giant cannot have the same shape as a person. Take a person and make every length 10 times larger. The mass grows with the volume, $10 \times 10 \times 10 = 1000$ times. But the strength of a bone grows with the area of its cross section, only $10 \times 10 = 100$ times. So the bones of the giant would break. This is why a large animal, such as an elephant, has thick legs.
+Did you know? In 1638 Galileo Galilei argued that a giant cannot have the same shape as a person, because the bones would break [@galilei1914]. The facts of Section 4 give the reason. Make every length of a person 10 times larger. The mass grows with the volume, $10 \times 10 \times 10 = 1000$ times. But the strength of a bone grows with the area of its cross section, only $10 \times 10 = 100$ times. Galileo drew the bone of a large animal much thicker for this reason.
 :::
 
 ## Where this leads

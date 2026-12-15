@@ -35,7 +35,7 @@ A shop sells 5 kg of potatoes for 20.
 :::
 
 ::: exercise exr:urt-pens {level=1}
-A pack of 3 pens costs 12, and a pack of 5 pens costs 18. Find the unit price of each pack. Which pack is the better buy?
+A pack of 3 pens costs 12, and a pack of 5 pens costs 15. Find the unit price of each pack. Which pack is the better buy?
 :::
 
 ::: exercise exr:urt-cloth {level=1}
@@ -47,7 +47,7 @@ Leo's brother works 4 hours and gets 52. He gets the same pay for each hour. How
 :::
 
 ::: exercise exr:urt-eggs {level=2}
-A shop sells eggs in boxes of 6 for 15, 10 for 24 and 30 for 75. Find the unit price of each box. Which box is the better buy?
+A shop sells eggs in boxes of 6 for 18, 10 for 20 and 30 for 90. Find the unit price of each box. Which box is the better buy?
 :::
 
 ::: exercise exr:urt-cheese {level=2}

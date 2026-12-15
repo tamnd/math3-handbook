@@ -1,7 +1,7 @@
 ---
 title: "Đổi đơn vị"
 source: content/S9-ratio-and-rate/05-double-number-lines/03-converting-units.md
-source_hash: "e2772d7e"
+source_hash: "86e8edbc"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Chiều ngược lại cũng làm như vậy. Để viết 45 phút theo giờ, 
 
 ## Đơn vị của một tỉ suất
 
-Một vận tốc có hai đơn vị, một cho quãng đường và một cho thời gian. Một chiếc ô tô với vận tốc 36 km/h đi được 36 km trong mỗi giờ. Trong mỗi giây xe đi được bao nhiêu mét? Hãy đổi từng đơn vị một.
+Một [[speed]] có hai đơn vị, một cho quãng đường và một cho thời gian. Một chiếc ô tô với vận tốc 36 km/h đi được 36 km trong mỗi giờ. Trong mỗi giây xe đi được bao nhiêu mét? Hãy đổi từng đơn vị một.
 
 - 36 km là $36 \times 1000 = 36{,}000$ m.
 - 1 h là $60 \times 60 = 3600$ s.

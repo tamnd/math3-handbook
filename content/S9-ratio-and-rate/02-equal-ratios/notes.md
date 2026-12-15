@@ -9,7 +9,7 @@ Book V of Euclid's *Elements* gives a definition of two ratios that are the same
 Leonardo of Pisa gives the rule of three in Chapter 8 of the *Liber Abaci* [@sigler2002, Chapter 8]. A merchant knows the price of one amount of a good and wants the price of another amount. Leonardo writes the three known numbers in a fixed pattern, multiplies two of them and divides by the third. That is the product test of @sec:proportion, used to find a missing term.
 
 ::: note {for=history}
-Did you know? The rule for a missing term was called the rule of three for hundreds of years, because you know three numbers and find the fourth. Merchants in Europe also called it the golden rule, because they used it so often. Find the fourth number of $3 : 5 = ? : 40$ by the rule, and compare with @fig:eqr-missing.
+Did you know? The rule for a missing term was called the rule of three for hundreds of years, because you know three numbers and find the fourth. Arithmetic books of the sixteenth and seventeenth centuries often called it the golden rule, because merchants used it so often [@smith1925]. Find the fourth number of $3 : 5 = ? : 40$ by the rule, and compare with @fig:eqr-missing.
 :::
 
 ## Where this leads

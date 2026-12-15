@@ -27,4 +27,4 @@ After this chapter you can:
 
 ## Before you start
 
-You need the [[ratio-table>|ratio tables]] of Chapter 2, [[speed>]] as distance divided by time from Chapter 4, and [[proportional-relationship>|proportional relationships]] and their graphs from Chapter 9. From earlier books you need the area of a rectangle as length times width (S7, Chapter 6), and points on a grid (S8, Chapter 5).
+You need the [[ratio-table|ratio tables]] of Chapter 2, [[speed]] as distance divided by time from Chapter 4, and [[proportional-relationship|proportional relationships]] and their graphs from Chapter 9. From earlier books you need the area of a rectangle as length times width (S7, Chapter 6), and points on a grid (S8, Chapter 5).

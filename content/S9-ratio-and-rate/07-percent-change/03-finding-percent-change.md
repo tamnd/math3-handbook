@@ -45,7 +45,7 @@ A price goes from 40 to 50. Leo divides the change by the new price: $\tfrac{10}
 :::
 
 ::: pitfall pit:pch-points (Percent and percentage points)
-A bank paid 2 % a year last year and pays 3 % a year this year. The rate went up by 1 percentage point, because $3 - 2 = 1$. But the percent change of the rate is $\tfrac{1}{2} \times 100 = 50$ %. A percentage point is a difference of two percents. A percent change is a ratio to the old value.
+A bank paid 2 % a year last year and pays 3 % a year this year. The rate went up by 1 percentage point, because $3 - 2 = 1$. But the percent change of the rate is $\tfrac{1}{2} \times 100 = 50$ %. A percentage point is a difference of two percents. A percent change is a [[ratio]] to the old value.
 :::
 
 ::: check chk:pch-change

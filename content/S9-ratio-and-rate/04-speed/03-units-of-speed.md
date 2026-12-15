@@ -26,7 +26,7 @@ A speed of 36 km/h means 36 km in each hour. One kilometre is 1000 m, so 36 km i
 The same steps work for any speed. A speed of $v$ km/h is $1000 \times v$ m in each 3600 s. In one second it is $1000 \times v \div 3600$ m. Since $3600 \div 1000 = 3.6$, this is $v \div 3.6$ m in each second. Going back, a speed of $w$ m/s is $w$ m in each second, so it is $3600 \times w$ m in an hour, which is $3600 \times w \div 1000 = 3.6 \times w$ km in an hour.
 :::
 
-@fig:spd-convert shows the proof as a ratio table. The first column is 36,000 m in 3600 s. Divide both numbers by 60, and you have 600 m in 60 s, the distance of one minute. Divide both by 60 again, and you have 10 m in 1 s, the distance of one second. The ratio of metres to seconds stays the same in every column, because each step divides both rows by the same number.
+@fig:spd-convert shows the proof as a [[ratio-table]]. The first column is 36,000 m in 3600 s. Divide both numbers by 60, and you have 600 m in 60 s, the distance of one minute. Divide both by 60 again, and you have 10 m in 1 s, the distance of one second. The ratio of metres to seconds stays the same in every column, because each step divides both rows by the same number.
 
 ::: figure fig:spd-convert {fig=s9-spd-convert width=1}
 The speed 36 km/h as a ratio table of metres and seconds. Each arrow divides both rows by 60. The last column says 10 m in 1 s, so 36 km/h is 10 m/s.

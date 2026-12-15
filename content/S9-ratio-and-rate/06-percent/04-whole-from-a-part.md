@@ -14,7 +14,7 @@ The whole from a part. 30 % of the learners are 42 learners. 10 % is a third of 
 
 Go to 10 %: 30 % is 3 steps of 10 %, so one step is $42 \div 3 = 14$ learners. The whole is 10 steps of 10 %, so it is $10 \times 14 = 140$ learners. Check: 30 % of 140 is $0.3 \times 140 = 42$.
 
-The ratio table of @fig:pct-table shows the same moves. It is useful when the bar would be crowded.
+The [[ratio-table]] of @fig:pct-table shows the same moves. It is useful when the bar would be crowded.
 
 ::: figure fig:pct-table {fig=s9-pct-table width=0.8}
 The same problem in a ratio table. Divide both rows by 3 to go from 30 % to 10 %, then multiply both rows by 10 to go from 10 % to 100 %.

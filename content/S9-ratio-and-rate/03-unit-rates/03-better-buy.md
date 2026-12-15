@@ -97,7 +97,7 @@ A bottle of 2 L of milk costs 30, and a bottle of 1 L costs 16. The unit prices 
 Quality is the same kind of question. Two bags of apples with different unit prices may hold apples of different sizes or different freshness. The mathematics compares the numbers. You decide if the things are the same.
 
 ::: check chk:urt-better-buy
-1. Pack A has 4 bars of soap for 20. Pack B has 6 bars for 27. Find the two unit prices and the better buy.
+1. Pack A has 4 bars of soap for 20. Pack B has 6 bars for 24. Find the two unit prices and the better buy.
 2. A bag of 1.5 kg of sugar costs 24. Find the unit price per kg.
 3. A box of 300 g of tea costs 45 and a box of 500 g costs 70. Find the price per 100 g of each box.
 4. Can a pack with a higher price be the better buy? Give an example from this section.

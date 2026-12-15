@@ -1,7 +1,7 @@
 ---
 title: Các đơn vị vận tốc
 source: content/S9-ratio-and-rate/04-speed/03-units-of-speed.md
-source_hash: "97d807ff"
+source_hash: "9d39c7ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Vận tốc 36 km/h nghĩa là 36 km trong mỗi giờ. Một ki-lô-mét là 10
 Các bước này đúng với mọi vận tốc. Vận tốc $v$ km/h là $1000 \times v$ m trong mỗi 3600 s. Trong một giây nó là $1000 \times v \div 3600$ m. Vì $3600 \div 1000 = 3.6$, đây là $v \div 3.6$ m trong mỗi giây. Theo chiều ngược lại, vận tốc $w$ m/s là $w$ m trong mỗi giây, nên nó là $3600 \times w$ m trong một giờ, tức là $3600 \times w \div 1000 = 3.6 \times w$ km trong một giờ.
 :::
 
-@fig:spd-convert cho thấy chứng minh dưới dạng một bảng tỉ số. Cột thứ nhất là 36,000 m trong 3600 s. Chia cả hai số cho 60, và bạn có 600 m trong 60 s, quãng đường của một phút. Lại chia cả hai cho 60, và bạn có 10 m trong 1 s, quãng đường của một giây. Tỉ số của số mét với số giây giữ nguyên ở mọi cột, vì mỗi bước chia cả hai hàng cho cùng một số.
+@fig:spd-convert cho thấy chứng minh dưới dạng một [[ratio-table]]. Cột thứ nhất là 36,000 m trong 3600 s. Chia cả hai số cho 60, và bạn có 600 m trong 60 s, quãng đường của một phút. Lại chia cả hai cho 60, và bạn có 10 m trong 1 s, quãng đường của một giây. Tỉ số của số mét với số giây giữ nguyên ở mọi cột, vì mỗi bước chia cả hai hàng cho cùng một số.
 
 ::: figure fig:spd-convert {fig=s9-spd-convert width=1}
 Vận tốc 36 km/h dưới dạng một bảng tỉ số của số mét và số giây. Mỗi mũi tên chia cả hai hàng cho 60. Cột cuối cho biết 10 m trong 1 s, vậy 36 km/h là 10 m/s.

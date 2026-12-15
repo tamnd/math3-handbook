@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S9-ratio-and-rate/02-equal-ratios/notes.md
-source_hash: "f88c40c9"
+source_hash: "dd9981b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Quyển V trong bộ *Cơ sở* của Euclid đưa ra định nghĩa hai tỉ s�
 Leonardo xứ Pisa đưa ra quy tắc tam suất ở Chương 8 của cuốn *Liber Abaci* [@sigler2002, Chapter 8]. Một thương nhân biết giá của một lượng hàng và muốn biết giá của một lượng khác. Leonardo viết ba số đã biết theo một mẫu cố định, nhân hai số với nhau và chia cho số thứ ba. Đó là phép kiểm tra bằng tích của @sec:proportion, được dùng để tìm một số hạng còn thiếu.
 
 ::: note {for=history}
-Bạn có biết? Quy tắc tìm một số hạng còn thiếu được gọi là quy tắc tam suất suốt hàng trăm năm, vì bạn biết ba số và tìm số thứ tư. Các thương nhân ở châu Âu còn gọi nó là quy tắc vàng, vì họ dùng nó rất thường xuyên. Hãy tìm số thứ tư của $3 : 5 = ? : 40$ bằng quy tắc này, và so sánh với @fig:eqr-missing.
+Bạn có biết? Quy tắc tìm một số hạng còn thiếu được gọi là quy tắc tam suất suốt hàng trăm năm, vì bạn biết ba số và tìm số thứ tư. Các sách số học của thế kỉ mười sáu và mười bảy thường gọi nó là quy tắc vàng, vì các thương nhân dùng nó rất thường xuyên [@smith1925]. Hãy tìm số thứ tư của $3 : 5 = ? : 40$ bằng quy tắc này, và so sánh với @fig:eqr-missing.
 :::
 
 ## Kiến thức này dẫn tới đâu

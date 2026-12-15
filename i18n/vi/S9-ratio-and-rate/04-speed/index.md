@@ -1,7 +1,7 @@
 ---
 title: "Nhanh đến đâu? Vận tốc, quãng đường và thời gian"
 source: content/S9-ratio-and-rate/04-speed/index.md
-source_hash: "0b384d8f"
+source_hash: "bd7fb630"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,4 +31,4 @@ Sau chương này bạn có thể:
 
 ## Trước khi bắt đầu
 
-Bạn cần tỉ số và ý tưởng về một nhóm lặp lại (Chương 1), và các tỉ suất cho mỗi đơn vị, như giá tiền cho mỗi ki-lô-gam (Chương 3). Bạn cần nhân và chia số thập phân (S6, Chương 5 và 6). Bạn cần viết số phút thành phần của giờ, như 45 phút là $\tfrac{3}{4}$ giờ (S2, Chương 11, và S6, Chương 1). Bạn cũng cần biểu diễn các điểm trên hai trục và vẽ một đường thẳng đi qua chúng (S8, Chương 5 và 6).
+Bạn cần [[ratio]] và ý tưởng về một nhóm lặp lại (Chương 1), và các tỉ suất cho mỗi đơn vị, như giá tiền cho mỗi ki-lô-gam (Chương 3). Bạn cần nhân và chia số thập phân (S6, Chương 5 và 6). Bạn cần viết số phút thành phần của giờ, như 45 phút là $\tfrac{3}{4}$ giờ (S2, Chương 11, và S6, Chương 1). Bạn cũng cần biểu diễn các điểm trên hai trục và vẽ một đường thẳng đi qua chúng (S8, Chương 5 và 6).

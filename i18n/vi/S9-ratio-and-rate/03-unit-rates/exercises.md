@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S9-ratio-and-rate/03-unit-rates/exercises.md
-source_hash: "dfda9cf7"
+source_hash: "39b7a708"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Một cửa hàng bán 5 kg khoai tây giá 20.
 :::
 
 ::: exercise exr:urt-pens {level=1}
-Một gói 3 cây bút giá 12, và một gói 5 cây bút giá 18. Tìm đơn giá của mỗi gói. Mua gói nào lợi hơn?
+Một gói 3 cây bút giá 12, và một gói 5 cây bút giá 15. Tìm đơn giá của mỗi gói. Mua gói nào lợi hơn?
 :::
 
 ::: exercise exr:urt-cloth {level=1}
@@ -51,7 +51,7 @@ Anh của Leo làm 4 giờ và được trả 52. Anh được trả như nhau c
 :::
 
 ::: exercise exr:urt-eggs {level=2}
-Một cửa hàng bán trứng theo hộp: hộp 6 quả giá 15, hộp 10 quả giá 24 và hộp 30 quả giá 75. Tìm đơn giá của mỗi hộp. Mua hộp nào lợi hơn?
+Một cửa hàng bán trứng theo hộp: hộp 6 quả giá 18, hộp 10 quả giá 20 và hộp 30 quả giá 90. Tìm đơn giá của mỗi hộp. Mua hộp nào lợi hơn?
 :::
 
 ::: exercise exr:urt-cheese {level=2}

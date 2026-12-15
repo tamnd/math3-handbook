@@ -16,7 +16,7 @@ Mai saves $10{,}000$ at 10 % a year, with compound interest. In the first year t
 $10{,}000$ at 10 % a year for 3 years. Simple interest (S) adds 1000 each year. Compound interest (C) adds the same 1000 on the principal and also 10 % of the interest so far: 100 in year 2 and 210 in year 3. The dark block is the interest on interest.
 :::
 
-Each year, the sum goes up by 10 %. So each year is a percent increase with the multiplier 1.1 (@prop:pch-increase), and the years are changes in a row (@prop:pch-row).
+Each year, the sum goes up by 10 %. So each year is a [[percent-increase]] with the multiplier 1.1 (@prop:pch-increase), and the years are changes in a row (@prop:pch-row).
 
 ::: proposition prop:sint-compound (Compound interest)
 A principal $P$ earns compound interest at $r$ % a year. Let $m = 1 + \tfrac{r}{100}$. Then the amount after $t$ whole years is

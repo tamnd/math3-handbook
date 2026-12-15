@@ -34,7 +34,7 @@ Two relationships that are not proportional. (a) A taxi fare of 5 to start and 2
 
 ### A start value
 
-The taxi fare is $5 + 2 \times d$ for $d$ km. Its graph is a straight line, because each kilometre adds the same 2. But the line starts at 5. The amount in a bank with simple interest in Chapter 8 is the same kind: it starts at the principal.
+The taxi fare is $5 + 2 \times d$ for $d$ km. Its graph is a straight line, because each kilometre adds the same 2. But the line starts at 5. The amount in a bank with [[simple-interest]] in Chapter 8 is the same kind: it starts at the [[principal]].
 
 ### A fixed difference
 

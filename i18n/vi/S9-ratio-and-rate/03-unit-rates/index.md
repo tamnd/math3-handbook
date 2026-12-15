@@ -1,7 +1,7 @@
 ---
 title: "Mua loại nào lợi hơn? Tỉ suất đơn vị"
 source: content/S9-ratio-and-rate/03-unit-rates/index.md
-source_hash: "8ec6f5b9"
+source_hash: "4450026b"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,11 +22,11 @@ Chương này chuyển từ tỉ số của hai đại lượng cùng loại san
 
 Sau chương này bạn có thể:
 
-- phân biệt một tỉ suất với một tỉ số của hai đại lượng cùng loại, và viết một tỉ suất kèm các đơn vị của nó;
+- phân biệt một tỉ suất với một [[ratio]] của hai đại lượng cùng loại, và viết một tỉ suất kèm các đơn vị của nó;
 - tìm hai tỉ suất đơn vị của một tỉ suất, và nói mỗi tỉ suất đơn vị có nghĩa gì;
 - dùng một tỉ suất đơn vị để tìm lượng ứng với một số đơn vị bất kỳ;
 - so sánh giá bằng đơn giá, hoặc bằng cùng một lượng của mỗi sản phẩm, và quyết định mua loại nào lợi hơn;
-- giải các bài toán bằng phương pháp rút về đơn vị, theo từng bước hoặc trong một bảng tỉ số;
+- giải các bài toán bằng phương pháp rút về đơn vị, theo từng bước hoặc trong một [[ratio-table]];
 - nhận ra khi nào một câu chuyện không phải là một tỉ suất, nên phương pháp rút về đơn vị không dùng được.
 
 ## Trước khi bắt đầu

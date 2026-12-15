@@ -1,7 +1,7 @@
 ---
 title: Quãng đường, vận tốc và thời gian
 source: content/S9-ratio-and-rate/04-speed/02-distance-and-time.md
-source_hash: "d3598fdc"
+source_hash: "967dc5aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,12 @@ Hình tam giác ở @fig:spd-three-facts (b) gói ba sự thật vào một hìn
 - Để đi 450 km nó cần $450 \div 90 = 5$ giờ, vì 5 ô 90 km lấp đầy 450 km.
 - Trong 2.5 giờ nó đi được $90 \times 2.5 = 225$ km: hai ô 90 km và nửa ô 45 km.
 - Một đoàn tàu thứ hai đi 150 km trong 2 giờ. Vận tốc của nó là $150 \div 2 = 75$ km/h, nên nó không chạy với vận tốc 90 km/h.
+:::
+
+::: example ex:spd-not-steady (Một phản ví dụ: chuyến đi không đều)
+Một chiếc xe buýt đi 30 km trong giờ đầu tiên, qua một thị trấn có nhiều điểm dừng. Trong giờ thứ hai nó đi 80 km trên một con đường lớn. Chuyến đi dài 110 km trong 2 giờ. Trong nửa giờ đầu, xe buýt đã đi được bao xa?
+
+Các sự kiện của @prop:spd-three-facts không trả lời được câu hỏi này. Chúng cần một vận tốc đều, để mỗi giờ là một ô có cùng kích thước. Ở đây hai ô là 30 km và 80 km, nên thanh không gồm các ô bằng nhau. Phép chia $110 \div 2 = 55$ km/h cho ra một số, nhưng xe buýt không đi 55 km trong giờ nào cả, và $55 \times 0.5 = 27.5$ km không phải là quãng đường của nửa giờ đầu. Có thể xe buýt đã chờ ở một điểm dừng trong 10 phút của nửa giờ đó. Số 55 km/h là vận tốc trung bình của chuyến đi, mà @sec:average-speed giải thích.
 :::
 
 ## Giờ và phút

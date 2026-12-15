@@ -6,7 +6,7 @@ A baker sells bread rolls. Ten rolls cost 30, and 20 rolls cost 60. A teacher pu
 
 ## Two tests
 
-From Chapter 9 you know the test for direct proportion: the ratio $y \div x$ is the same for all the pairs. From @sec:constant-product you know the test for inverse proportion: the product $x \times y$ is the same for all the pairs. @fig:ivp-tests shows the two tests on three tables.
+From Chapter 9 you know the test for direct [[proportion]]: the [[ratio]] $y \div x$ is the same for all the pairs. From @sec:constant-product you know the test for inverse proportion: the product $x \times y$ is the same for all the pairs. @fig:ivp-tests shows the two tests on three tables.
 
 ::: figure fig:ivp-tests {fig=s9-ivp-tests width=1}
 Two tests on three tables. (a) $y \div x$ is 3 for each pair: the quantities are proportional. (b) $x \times y$ is 36 for each pair: the quantities are inversely proportional. (c) $x \times y$ is 9, 14 and 12, and $y \div x$ changes too: the quantities are neither.
@@ -38,7 +38,7 @@ Take two pairs of values, $(x, y)$ and $(x', y')$, with $x'$ larger than $x$. If
 
 ## Speed and time
 
-For a trip of fixed length, the speed and the time are inversely proportional. The distance is the product: distance = speed × time. This is the [[speed>]] of Chapter 4, read in a new way.
+For a trip of fixed length, the speed and the time are inversely proportional. The distance is the product: distance = speed × time. This is the [[speed]] of Chapter 4, read in a new way.
 
 For a fixed time, the story changes. A car drives for 2 hours. At 50 km/h it goes 100 km, and at 80 km/h it goes 160 km. Now the speed and the distance are directly proportional, with ratio 2, the time. The same three quantities give an inverse proportion or a direct proportion. It depends on which quantity stays the same.
 

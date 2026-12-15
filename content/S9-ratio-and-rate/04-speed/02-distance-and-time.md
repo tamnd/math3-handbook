@@ -39,6 +39,12 @@ The train goes at a steady 90 km/h.
 - A second train goes 150 km in 2 hours. Its speed is $150 \div 2 = 75$ km/h, so it is not at 90 km/h.
 :::
 
+::: example ex:spd-not-steady (A non-example: a trip that is not steady)
+A bus goes 30 km in its first hour, through a town with many stops. In its second hour it goes 80 km on a main road. The trip is 110 km in 2 hours. How far did the bus go in its first half hour?
+
+The facts of @prop:spd-three-facts do not answer this. They need a steady speed, so that each hour is a box of the same size. Here the two boxes are 30 km and 80 km, so the bar is not made of equal boxes. The division $110 \div 2 = 55$ km/h gives a number, but the bus did not go 55 km in either hour, and $55 \times 0.5 = 27.5$ km is not the distance of the first half hour. The bus may have waited at a stop for 10 minutes of it. The number 55 km/h is the average speed of the trip, which @sec:average-speed explains.
+:::
+
 ## Hours and minutes
 
 Real times are often in hours and minutes, such as 1 h 30 min. With a speed in km/h, the time must be in hours. @fig:spd-time-line shows minutes and hours as a double number line.

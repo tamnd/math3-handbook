@@ -47,14 +47,14 @@ The interest for one year is $4000 \times \tfrac{2.5}{100} = 100$. For 6 years i
 The formula is a product. So if the time doubles and the rest stays the same, the interest doubles. If the principal is 3 times as large, the interest is 3 times as large.
 
 ::: proposition prop:sint-proportional (Interest is proportional to time)
-At a fixed principal and a fixed rate, the simple interest for $t$ years is $k \times t$, where $k = P \times \tfrac{r}{100}$ is the interest for one year. So the interest for any two times is in the same ratio as the times.
+At a fixed principal and a fixed rate, the simple interest for $t$ years is $k \times t$, where $k = P \times \tfrac{r}{100}$ is the interest for one year. So the interest for any two times is in the same [[ratio]] as the times.
 :::
 
 ::: proof
 By @prop:sint-formula, $I = \left(P \times \tfrac{r}{100}\right) \times t = k \times t$. For two times $t_1$ and $t_2$ the interests are $k \times t_1$ and $k \times t_2$. Their ratio $k \times t_1 : k \times t_2$ is the ratio $t_1 : t_2$, because a ratio does not change when you divide both terms by $k$.
 :::
 
-The same proof works for the principal, with $\tfrac{r}{100} \times t$ in place of $k$, and for the rate. So a ratio table or a double number line can find simple interest, as in Chapters 2 and 5.
+The same proof works for the principal, with $\tfrac{r}{100} \times t$ in place of $k$, and for the rate. So a ratio table or a [[double-number-line]] can find simple interest, as in Chapters 2 and 5.
 
 ::: example ex:sint-table (Interest from a known case)
 A sum of money earns 150 of simple interest in 2 years. How much does it earn in 5 years at the same rate?

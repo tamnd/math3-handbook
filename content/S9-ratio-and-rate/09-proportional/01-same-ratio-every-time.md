@@ -51,5 +51,5 @@ A taxi asks 5 to start, and 2 for each kilometre. Leo says: "The longer the ride
 ::: check chk:prp-same-ratio
 1. Is $y$ proportional to $x$? Pairs $(x, y)$: $(3, 12)$, $(5, 20)$, $(8, 32)$.
 2. Is $y$ proportional to $x$? Pairs $(x, y)$: $(2, 7)$, $(4, 14)$, $(6, 20)$.
-3. A car uses 6 L of fuel for each 100 km, at a steady rate. Make a ratio table for 100, 200 and 300 km, and test it. Find the fuel for 250 km.
+3. A car uses 6 L of fuel for each 100 km, at a steady [[rate]]. Make a ratio table for 100, 200 and 300 km, and test it. Find the fuel for 250 km.
 :::

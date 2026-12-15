@@ -17,7 +17,7 @@ title: Solutions
 :::
 
 ::: answer chk:urt-better-buy
-1. Pack A: $20 \div 4 = 5$ for each bar. Pack B: $27 \div 6 = 4.5$ for each bar. Pack B is the better buy.
+1. Pack A: $20 \div 4 = 5$ for each bar. Pack B: $24 \div 6 = 4$ for each bar. Pack B is the better buy.
 2. $24 \div 1.5 = 240 \div 15 = 16$ per kg.
 3. The box of 300 g: $45 \div 3 = 15$ per 100 g. The box of 500 g: $70 \div 5 = 14$ per 100 g.
 4. Yes. The pack of 8 pots costs 64, which is more than 54 for the pack of 6 pots. But its unit price is 8, which is less than 9, so it is the better buy.
@@ -57,7 +57,7 @@ title: Solutions
 :::
 
 ::: solution exr:urt-pens
-The pack of 3 pens: $12 \div 3 = 4$ for each pen. The pack of 5 pens: $18 \div 5 = 3.6$ for each pen. The pack of 5 pens has the lower unit price, so it is the better buy.
+The pack of 3 pens: $12 \div 3 = 4$ for each pen. The pack of 5 pens: $15 \div 5 = 3$ for each pen. The pack of 5 pens has the lower unit price, so it is the better buy.
 :::
 
 ::: solution exr:urt-cloth
@@ -69,7 +69,7 @@ The pay per hour is $52 \div 4 = 13$. For 9 hours he gets $9 \times 13 = 117$.
 :::
 
 ::: solution exr:urt-eggs
-The unit prices are $15 \div 6 = 2.5$, $24 \div 10 = 2.4$ and $75 \div 30 = 2.5$ for each egg. The box of 10 eggs has the lowest unit price, so it is the better buy. The largest box is not the better buy here.
+The unit prices are $18 \div 6 = 3$, $20 \div 10 = 2$ and $90 \div 30 = 3$ for each egg. The box of 10 eggs has the lowest unit price, so it is the better buy. The largest box is not the better buy here.
 :::
 
 ::: solution exr:urt-cheese

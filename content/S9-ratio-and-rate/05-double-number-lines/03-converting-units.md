@@ -48,7 +48,7 @@ The other direction works the same way. To write 45 minutes in hours, divide by 
 
 ## Units of a rate
 
-A speed has two units, one for the distance and one for the time. A car at 36 km/h goes 36 km in each hour. How many metres does it go in each second? Change one unit at a time.
+A [[speed]] has two units, one for the distance and one for the time. A car at 36 km/h goes 36 km in each hour. How many metres does it go in each second? Change one unit at a time.
 
 - 36 km are $36 \times 1000 = 36{,}000$ m.
 - 1 h is $60 \times 60 = 3600$ s.

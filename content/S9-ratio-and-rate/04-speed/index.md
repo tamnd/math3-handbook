@@ -27,4 +27,4 @@ After this chapter you can:
 
 ## Before you start
 
-You need ratios and the idea of a group that repeats (Chapter 1), and rates for each unit, such as a price for each kilogram (Chapter 3). You need to multiply and divide decimals (S6, Chapters 5 and 6). You need to write minutes as parts of an hour, such as 45 minutes as $\tfrac{3}{4}$ of an hour (S2, Chapter 11, and S6, Chapter 1). You also need to plot points on two axes and to draw a straight line through them (S8, Chapters 5 and 6).
+You need [[ratio|ratios]] and the idea of a group that repeats (Chapter 1), and rates for each unit, such as a price for each kilogram (Chapter 3). You need to multiply and divide decimals (S6, Chapters 5 and 6). You need to write minutes as parts of an hour, such as 45 minutes as $\tfrac{3}{4}$ of an hour (S2, Chapter 11, and S6, Chapter 1). You also need to plot points on two axes and to draw a straight line through them (S8, Chapters 5 and 6).
