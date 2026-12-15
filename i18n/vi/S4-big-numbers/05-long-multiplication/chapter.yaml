@@ -1,0 +1,9 @@
+title: "Phép nhân nhiều chữ số"
+budget: 19
+concepts: [partial-product, long-multiplication]
+figures: [s4-lmul-opening, s4-lmul-grid-three, s4-lmul-col-four, s4-lmul-rect, s4-lmul-four-parts, s4-lmul-46x25, s4-lmul-ben-error, s4-lmul-grid-six, s4-lmul-4836x27, s4-lmul-estimate, s4-lmul-turn, s4-lmul-game, s4-lmul-practice]
+sources: [ma1999, wu2011, vandewalle2019, smith1925]
+source: content/S4-big-numbers/05-long-multiplication/chapter.yaml
+source_hash: "acde3015"
+translator: agent
+reviewed_by: ""
