@@ -17,7 +17,7 @@ Ta gọi khẳng định này là **định lý cơ bản của đại số**. M
 ::: lean thm:fta-fundamental
 :::
 
-Định lý cho một nghiệm. Sau đó định lý nhân tử cho tất cả các nghiệm.
+Định lý cho một nghiệm. Sau đó định lý về nghiệm và nhân tử cho tất cả các nghiệm.
 
 ::: corollary cor:fta-linear-factors (Các nhân tử bậc một)
 Cho $p$ là một đa thức bậc $n \ge 1$ với hệ số phức và hệ số cao nhất $a_n$. Khi đó có các số phức $z_1, z_2, \dots, z_n$, không nhất thiết phân biệt, sao cho

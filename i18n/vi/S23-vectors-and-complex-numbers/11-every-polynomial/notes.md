@@ -16,7 +16,7 @@ D'Alembert là người đầu tiên thực sự cố gắng chứng minh địn
 
 ## Đi tiếp từ đây
 
-Tổng và tích các nghiệm của phương trình bậc hai ở S15 là trường hợp $n = 2$ của @thm:fta-vieta. Trong N2 Giải tích nhiều biến, số vòng quấn của một đường cong kín là một tích phân, và một bài tập ở đó dùng nó để chứng minh định lý cơ bản theo cách của Mục 3. N3 Giải tích thực chứng minh rằng một hàm số liên tục trên một hình tròn đóng có giá trị nhỏ nhất. Cùng với @exr:fta-min-modulus, điều này cho một chứng minh đầy đủ. N5 Giải tích phức chứng minh rằng số vòng quấn đếm số nghiệm nằm trong một đường tròn, đó là nguyên lý acgumen, và ở đó định lý được suy ra trong vài dòng từ định lý Liouville.
+Tổng và tích các nghiệm của phương trình bậc hai ở S15 là trường hợp $n = 2$ của @thm:fta-vieta. Trong N2 Giải tích nhiều biến, số vòng quấn của một đường cong đóng là một tích phân, và một bài tập ở đó dùng nó để chứng minh định lý cơ bản theo cách của Mục 3. N3 Giải tích thực chứng minh rằng một hàm số liên tục trên một hình tròn đóng có giá trị nhỏ nhất. Cùng với @exr:fta-min-modulus, điều này cho một chứng minh đầy đủ. N5 Giải tích phức chứng minh rằng số vòng quấn đếm số nghiệm nằm trong một đường tròn, đó là nguyên lý acgumen, và ở đó định lý được suy ra trong vài dòng từ định lý Liouville.
 
 Trong đại số, một hệ thống số mà trong đó mọi đa thức bậc ít nhất $1$ đều có nghiệm được gọi là đóng đại số. Định lý nói rằng $\mathbb{C}$ đóng đại số. Tập số thực thì không, và tập số phức là hệ thống số nhỏ nhất chứa tập số thực và đóng đại số.
 

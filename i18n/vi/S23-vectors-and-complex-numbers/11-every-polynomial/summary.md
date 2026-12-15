@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 1. Một đa thức bậc $n$ có dạng $a_n z^n + \dots + a_1 z + a_0$ với $a_n \ne 0$. Các hệ số và các nghiệm của nó có thể là số phức.
-2. Định lý nhân tử: $p(c) = 0$ khi và chỉ khi $p(z) = (z - c)\,q(z)$, với $q$ có bậc $n - 1$. Nghiệm $c$ cho nhân tử $z - c$.
+2. Định lý về nghiệm và nhân tử: $p(c) = 0$ khi và chỉ khi $p(z) = (z - c)\,q(z)$, với $q$ có bậc $n - 1$. Nghiệm $c$ cho nhân tử $z - c$.
 3. Một đa thức bậc $n \ge 1$ có nhiều nhất $n$ nghiệm phân biệt.
 4. Định lý cơ bản của đại số: mọi đa thức bậc $n \ge 1$ với hệ số phức đều có một nghiệm phức.
 5. Do đó $p(z) = a_n(z - z_1) \cdots (z - z_n)$, và $p$ có đúng $n$ nghiệm, đếm theo bội. Môđun $|p(z)|$ bằng $|a_n|$ nhân với tích các khoảng cách từ $z$ đến các nghiệm.

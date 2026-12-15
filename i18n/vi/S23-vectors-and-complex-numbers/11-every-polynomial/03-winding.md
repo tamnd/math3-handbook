@@ -10,7 +10,7 @@ Mục này giải thích vì sao mọi đa thức đều có nghiệm, bằng m�
 
 ## Các đường tròn và ảnh của chúng
 
-Lại xét $p(z) = z^3 - z + 1$. Cho $z$ đi một vòng ngược chiều kim đồng hồ quanh đường tròn $|z| = r$. Khi đó điểm $w = p(z)$ đi dọc theo một đường cong kín trong một mặt phẳng thứ hai, đó là ảnh của đường tròn. @fig:fta-circles vẽ ba đường tròn, và @fig:fta-winding vẽ ảnh của chúng.
+Lại xét $p(z) = z^3 - z + 1$. Cho $z$ đi một vòng ngược chiều kim đồng hồ quanh đường tròn $|z| = r$. Khi đó điểm $w = p(z)$ đi dọc theo một đường cong đóng trong một mặt phẳng thứ hai, đó là ảnh của đường tròn. @fig:fta-circles vẽ ba đường tròn, và @fig:fta-winding vẽ ảnh của chúng.
 
 ::: figure fig:fta-circles {fig=s23-fta-circles width=0.5}
 Các đường tròn $|z| = 0.5$, $|z| = 1$ và $|z| = 2$, cùng ba nghiệm của $z^3 - z + 1$. Đường tròn nhỏ không chứa nghiệm nào bên trong, đường tròn giữa chứa hai nghiệm, và đường tròn lớn chứa ba nghiệm.
@@ -83,7 +83,7 @@ Nhưng số vòng quấn không thể thay đổi khi đường cong còn tránh
 :::
 
 ::: remark rem:fta-gaps (Những gì chứng minh để lại cho các tập sau)
-Lập luận trên có hai chỗ hổng. Thứ nhất, nó cần một cách chọn acgumen liên tục dọc theo một đường cong kín không đi qua $0$, để số vòng quấn được định nghĩa. Thứ hai, câu “mỗi điểm dịch đi ít hơn khoảng cách từ nó đến $0$” cần một khoảng cách nhỏ nhất dương từ đường cong đến $0$, chung cho mọi điểm. Một hàm số liên tục trên đường tròn chỉ nhận giá trị dương thì có giá trị nhỏ nhất dương, nhưng chứng minh điều này cần lý thuyết giới hạn. Tập N3 Giải tích thực chứng minh sự tồn tại của giá trị nhỏ nhất, còn N2 Giải tích nhiều biến và N5 Giải tích phức định nghĩa số vòng quấn một cách cẩn thận.
+Lập luận trên có hai chỗ hổng. Thứ nhất, nó cần một cách chọn acgumen liên tục dọc theo một đường cong đóng không đi qua $0$, để số vòng quấn được định nghĩa. Thứ hai, câu “mỗi điểm dịch đi ít hơn khoảng cách từ nó đến $0$” cần một khoảng cách nhỏ nhất dương từ đường cong đến $0$, chung cho mọi điểm. Một hàm số liên tục trên đường tròn chỉ nhận giá trị dương thì có giá trị nhỏ nhất dương, nhưng chứng minh điều này cần lý thuyết giới hạn. Tập N3 Giải tích thực chứng minh sự tồn tại của giá trị nhỏ nhất, còn N2 Giải tích nhiều biến và N5 Giải tích phức định nghĩa số vòng quấn một cách cẩn thận.
 :::
 
 Các hình vẽ còn gợi ý nhiều hơn định lý. Trong @fig:fta-winding, số vòng quấn bằng số nghiệm nằm trong đường tròn: $0$, $2$ và $3$. Điều này đúng với mọi đa thức và mọi đường tròn không đi qua một nghiệm nào. Đó là một trường hợp của nguyên lý acgumen trong N5 Giải tích phức.

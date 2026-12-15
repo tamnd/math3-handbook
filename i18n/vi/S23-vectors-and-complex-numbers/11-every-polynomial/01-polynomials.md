@@ -31,13 +31,13 @@ Vậy đa thức là tích của $z - (2 + i)$ và $z - (-i)$. Hai nghiệm đ�
 Các nghiệm $2 + i$ và $-i$ của $z^2 - 2z + (1 - 2i)$. Trung điểm của chúng là $1$, bằng một nửa tổng các nghiệm. Mục 4 giải thích vì sao tổng các nghiệm bằng $2$.
 :::
 
-## Định lý nhân tử
+## Định lý về nghiệm và nhân tử
 
 Ví dụ trên cho thấy một sự kiện tổng quát: mỗi nghiệm $c$ cho một nhân tử $z - c$. Chứng minh cần một đẳng thức. Với $k \ge 1$,
 $$ z^k - c^k = (z - c)\left(z^{k - 1} + z^{k - 2}c + \dots + z c^{k - 2} + c^{k - 1}\right). $$ {#eq:fta-difference}
 Để chứng minh, hãy nhân vế phải ra. Các số hạng $z \cdot z^{k - 1 - j}c^j$ và $c \cdot z^{k - j}c^{j - 1}$ triệt tiêu nhau từng cặp, và chỉ còn lại $z^k - c^k$. Với $k = 2$, đó là quy tắc $z^2 - c^2 = (z - c)(z + c)$.
 
-::: theorem thm:fta-factor (Định lý nhân tử)
+::: theorem thm:fta-factor (Định lý về nghiệm và nhân tử)
 Cho $p$ là một đa thức bậc $n \ge 1$ với hệ số phức, và $c$ là một số phức. Khi đó $p(c) = 0$ khi và chỉ khi
 $$ p(z) = (z - c)\,q(z) $$
 với một đa thức $q$ bậc $n - 1$ nào đó. Hệ số cao nhất của $q$ bằng hệ số cao nhất của $p$.
