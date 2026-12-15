@@ -42,7 +42,7 @@ Cho $\mathbf{g}(x, y) = \big(\tfrac14(1 + \cos y), \ \tfrac14 \sin x + \tfrac12\
 Với hệ $x^2 + y^2 = 4$, $xy = 1$ của @ex:inv-newton-circle:
 
 1. Thực hiện một bước Newton từ $(2, 0)$.
-2. Giải thích vì sao phương pháp Newton không thể xuất phát tại $(1, 1)$. Các đường tròn $x^2 + y^2 = r^2$ và các hyperbol $xy = c$ gặp nhau thế nào trên đường thẳng $y = x$?
+2. Giải thích vì sao phương pháp Newton không thể xuất phát tại $(1, 1)$. Các đường tròn $x^2 + y^2 = r^2$ và các hypebol $xy = c$ gặp nhau thế nào trên đường thẳng $y = x$?
 :::
 
 ::: exercise exr:inv-second-derivative {level=2}

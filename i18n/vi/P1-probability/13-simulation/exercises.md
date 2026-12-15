@@ -129,5 +129,5 @@ Bài tập này nghiên cứu RANDU, $x_{k+1} = 65539 \, x_k \bmod 2^{31}$, theo
 1. Suy ra @eq:sim-randu-planes, và chứng minh rằng số nguyên $c$ là một trong các số $-5, \dots, 9$.
 2. Chứng minh rằng khoảng cách giữa hai mặt phẳng kề nhau $9x - 6y + z = c$ là $1 / \sqrt{118}$.
 3. Với $U_0, U_1, U_2$ đều và độc lập, tổng $S = 9 U_0 - 6 U_1 + U_2$ có một mật độ $f_S$. Giải thích vì sao tỉ lệ các bộ ba của RANDU nằm trên mặt phẳng $c$ phải gần với $f_S(c)$. Tính $f_S(-5)$ và $f_S(2)$, và so sánh chúng với các số đếm 9356 và 111655 trong $10^6$ bộ ba ở @sec:sim-testing.
-4. Marsaglia đã chứng minh rằng các bộ ba của mọi bộ sinh đồng dư tuyến tính với mô-đun $m$ nằm trên nhiều nhất $(6m)^{1/3}$ mặt phẳng song song. Tính cận này với $m = 2^{31}$ và so sánh nó với 15.
+4. Marsaglia đã chứng minh rằng các bộ ba của mọi bộ sinh đồng dư tuyến tính với môđun $m$ nằm trên nhiều nhất $(6m)^{1/3}$ mặt phẳng song song. Tính cận này với $m = 2^{31}$ và so sánh nó với 15.
 :::

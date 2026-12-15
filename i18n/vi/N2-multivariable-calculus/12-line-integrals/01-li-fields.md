@@ -58,11 +58,11 @@ Với $\mathbf{F} = (-y, x)$, hệ là $x' = -y$, $y' = x$. Đường cong $\bol
 :::
 
 ::: example ex:li-flow-saddle (Các đường dòng của một trường yên ngựa)
-Với $\mathbf{F} = (x, -y)$, hệ là $x' = x$, $y' = -y$, với các nghiệm $x(t) = x_0 e^t$ và $y(t) = y_0 e^{-t}$. Tích $x(t) \, y(t) = x_0 y_0$ không đổi, nên mỗi đường dòng chạy dọc theo một nhánh của một hyperbol $xy = c$, hoặc dọc theo một nửa trục khi $c = 0$. Các điểm đi vào dọc theo trục $y$ và đi ra dọc theo trục $x$ (@fig:li-flow-lines (b)).
+Với $\mathbf{F} = (x, -y)$, hệ là $x' = x$, $y' = -y$, với các nghiệm $x(t) = x_0 e^t$ và $y(t) = y_0 e^{-t}$. Tích $x(t) \, y(t) = x_0 y_0$ không đổi, nên mỗi đường dòng chạy dọc theo một nhánh của một hypebol $xy = c$, hoặc dọc theo một nửa trục khi $c = 0$. Các điểm đi vào dọc theo trục $y$ và đi ra dọc theo trục $x$ (@fig:li-flow-lines (b)).
 :::
 
 ::: figure fig:li-flow-lines {fig=n2-flow-lines width=1}
-Các đường dòng của hai trường, với các mũi tên của trường màu xám. (a) Với trường quay, các đường dòng là các đường tròn, được đi ngược chiều kim đồng hồ. (b) Với trường $(x, -y)$, chúng là các phần của các hyperbol $xy = c$ và bốn nửa trục. Các đầu mũi tên chỉ hướng chuyển động. Tại gốc tọa độ cả hai trường bằng 0, và đường dòng đi qua đó đứng yên tại đó.
+Các đường dòng của hai trường, với các mũi tên của trường màu xám. (a) Với trường quay, các đường dòng là các đường tròn, được đi ngược chiều kim đồng hồ. (b) Với trường $(x, -y)$, chúng là các phần của các hypebol $xy = c$ và bốn nửa trục. Các đầu mũi tên chỉ hướng chuyển động. Tại gốc tọa độ cả hai trường bằng 0, và đường dòng đi qua đó đứng yên tại đó.
 :::
 
 Các đường dòng của một trường gradient $\nabla f$ là các đường dốc lên nhất của $f$. Dọc theo một đường như vậy, $(f \circ \boldsymbol{\gamma})'(t) = \nabla f(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t) = \lVert \nabla f(\boldsymbol{\gamma}(t)) \rVert^2 \ge 0$ theo quy tắc dây chuyền, nên $f$ tăng dọc theo đường dòng. Nước mưa chảy xuống một ngọn đồi dọc theo các đường dòng của $-\nabla h$, trong đó $h$ là độ cao.

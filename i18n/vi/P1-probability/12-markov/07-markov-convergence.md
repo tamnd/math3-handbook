@@ -79,13 +79,13 @@ Cho một bản sao của xích thời tiết bắt đầu tại nắng và mộ
 :::
 
 ::: figure fig:coupling {fig=p1-coupling width=1}
-(a) Hai bản sao của xích thời tiết, từ nắng và từ mưa (S, C, R cho nắng, nhiều mây, mưa). Chúng di chuyển độc lập cho đến lần đầu tiên chung một trạng thái, tại $T = 6$, và cùng nhau sau đó. (b) Trên thang lôga, đuôi $\mathbb{P}(T > n)$ của thời điểm gặp (các chấm) và khoảng cách $d_n$ giữa các phân phối sau $n$ bước từ nắng và từ mưa (các vòng tròn). Bất đẳng thức ghép cặp đặt mỗi vòng tròn dưới chấm của nó. Khoảng cách bằng $0.5$, $0.24$ và $0.0121$ tại $n = 1$, 2 và 6.
+(a) Hai bản sao của xích thời tiết, từ nắng và từ mưa (S, C, R cho nắng, nhiều mây, mưa). Chúng di chuyển độc lập cho đến lần đầu tiên chung một trạng thái, tại $T = 6$, và cùng nhau sau đó. (b) Trên thang lôgarit, đuôi $\mathbb{P}(T > n)$ của thời điểm gặp (các chấm) và khoảng cách $d_n$ giữa các phân phối sau $n$ bước từ nắng và từ mưa (các vòng tròn). Bất đẳng thức ghép cặp đặt mỗi vòng tròn dưới chấm của nó. Khoảng cách bằng $0.5$, $0.24$ và $0.0121$ tại $n = 1$, 2 và 6.
 :::
 
 @fig:convergence-tv cho thấy khoảng cách đến phân phối dừng của xích thời tiết và của xích Ehrenfest. Với xích thời tiết từ nắng, nó bằng $0.01196$ tại $n = 5$, $2.837 \cdot 10^{-4}$ tại $n = 10$ và $1.597 \cdot 10^{-7}$ tại $n = 20$. Các giá trị này giảm khoảng theo hệ số $\lambda_2 = 0.4732$ mỗi bước, trị riêng thứ hai của Mục 2. Chứng minh bằng ghép cặp cho một tốc độ $\alpha < 1$ nào đó, và các trị riêng cho tốc độ tốt nhất.
 
 ::: figure fig:convergence-tv {fig=p1-convergence-tv width=1}
-Khoảng cách $d_{TV}(\mu P^n, \pi)$ trên thang lôga. (a) Xích thời tiết từ mỗi trạng thái của nó, với đường nét đứt $\lambda_2^n$, $\lambda_2 = 0.4732$. Từ nắng, khoảng cách bằng $0.01196$ tại $n = 5$ và $1.597 \cdot 10^{-7}$ tại $n = 20$. (b) Xích Ehrenfest với 3 quả bóng từ trạng thái 0 (các vòng tròn) có chu kỳ 2, và khoảng cách của nó giữ ở $\frac12$ với $n \ge 2$. Xích lười $\frac12 (P + I)$ (các chấm) là không tuần hoàn, và khoảng cách của nó giảm như $\left(\frac23\right)^n$; nó bằng $\frac{8}{81}$ tại $n = 5$.
+Khoảng cách $d_{TV}(\mu P^n, \pi)$ trên thang lôgarit. (a) Xích thời tiết từ mỗi trạng thái của nó, với đường nét đứt $\lambda_2^n$, $\lambda_2 = 0.4732$. Từ nắng, khoảng cách bằng $0.01196$ tại $n = 5$ và $1.597 \cdot 10^{-7}$ tại $n = 20$. (b) Xích Ehrenfest với 3 quả bóng từ trạng thái 0 (các vòng tròn) có chu kỳ 2, và khoảng cách của nó giữ ở $\frac12$ với $n \ge 2$. Xích lười $\frac12 (P + I)$ (các chấm) là không tuần hoàn, và khoảng cách của nó giảm như $\left(\frac23\right)^n$; nó bằng $\frac{8}{81}$ tại $n = 5$.
 :::
 
 Xích Ehrenfest tuần hoàn cho thấy vì sao định lý cần tính không tuần hoàn. Từ 0, tại mỗi thời điểm chẵn xích ở trong $\{0, 2\}$, tập có xác suất dừng $\frac18 + \frac38 = \frac12$, nên khoảng cách ít nhất là $\frac12$. Hai bản sao từ 0 và từ 1 không bao giờ gặp nhau: các trạng thái của chúng luôn khác tính chẵn lẻ. Xích lười ở yên với xác suất $\frac12$, các bản sao có thể gặp nhau, và khoảng cách tiến đến 0.

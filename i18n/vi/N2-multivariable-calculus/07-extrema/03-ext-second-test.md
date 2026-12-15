@@ -28,7 +28,7 @@ Vậy $f$ có cực tiểu địa phương ngặt tại $\mathbf{a}$.
 
 Chứng minh phần 1 cần chặn đều $m$. Nếu không có chặn đó, dạng toàn phương có thể dương theo mỗi hướng nhưng dần tới không trên một dãy các hướng, và phần dư có thể lấn át. @exr:ext-second-test-full cho một chứng minh thứ hai, với phần dư dạng Lagrange.
 
-Định lý không nói gì khi $H$ nửa xác định nhưng không xác định dương hay âm. Khi đó có một giá trị riêng bằng 0, và các số hạng cấp ba và cao hơn quyết định. @sec:ext-saddle cho thấy những gì có thể xảy ra.
+Định lý không nói gì khi $H$ nửa xác định nhưng không xác định dương hay âm. Khi đó có một trị riêng bằng 0, và các số hạng cấp ba và cao hơn quyết định. @sec:ext-saddle cho thấy những gì có thể xảy ra.
 
 ## Hai biến
 
@@ -48,7 +48,7 @@ $$ D = f_{xx}(\mathbf{a}) \, f_{yy}(\mathbf{a}) - f_{xy}(\mathbf{a})^2 . $$
 Ma trận Hesse đối xứng (@prop:hessian-symmetric), với $a = f_{xx}(\mathbf{a})$, $b = f_{xy}(\mathbf{a})$ và $c = f_{yy}(\mathbf{a})$, nên $D$ là định thức của nó. Các phần 1 đến 3 suy ra từ @prop:ext-two-by-two-forms và @thm:second-derivative-test-rn. Với phần 4, các hàm $x^4 + y^4$, $-x^4 - y^4$ và $x^4 - y^4$ đều có $H_f(\mathbf{0}) = 0$, nên $D = 0$. Hàm thứ nhất có cực tiểu tại gốc tọa độ, hàm thứ hai có cực đại, và hàm thứ ba không có cả hai.
 :::
 
-Khi $D > 0$, các phần tử $f_{xx}$ và $f_{yy}$ cùng dấu, vì tích của chúng lớn hơn $f_{xy}^2 \ge 0$. Vậy trong phần 1 và phần 2, bạn có thể kiểm tra $f_{yy}$ hoặc vết thay cho $f_{xx}$. @exr:ext-two-by-two-from-general cho một chứng minh dùng giá trị riêng.
+Khi $D > 0$, các phần tử $f_{xx}$ và $f_{yy}$ cùng dấu, vì tích của chúng lớn hơn $f_{xy}^2 \ge 0$. Vậy trong phần 1 và phần 2, bạn có thể kiểm tra $f_{yy}$ hoặc vết thay cho $f_{xx}$. @exr:ext-two-by-two-from-general cho một chứng minh dùng trị riêng.
 
 ::: example ex:ext-classify-four (Lại bốn điểm tới hạn)
 Với $f(x, y) = x^3 - 3x + y^3 - 3y$ của @ex:ext-four-critical, ma trận Hesse là
@@ -62,7 +62,7 @@ Với chiếc hộp của @ex:ext-box, $S_{xx} = 128/x^3$, $S_{yy} = 128/y^3$ v�
 
 ## Ba biến
 
-Với nhiều hơn hai biến, hãy dùng các định thức con chính góc hoặc các giá trị riêng của ma trận Hesse.
+Với nhiều hơn hai biến, hãy dùng các định thức con chính góc hoặc các trị riêng của ma trận Hesse.
 
 ::: example ex:ext-three-variables (Một cực tiểu của hàm ba biến)
 Cho $f(x, y, z) = x^2 + 2y^2 + 3z^2 + 2xy + 2yz - 2z$. Các điểm tới hạn là nghiệm của

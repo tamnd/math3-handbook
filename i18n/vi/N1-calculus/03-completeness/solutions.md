@@ -135,5 +135,5 @@ Dựng $c_k$ và $d_k$ như trong lời giải của @exr:cpl-mct-implies-comple
 :::
 
 ::: hint exr:cpl-sin-n-dense
-Bước dùng nguyên lý Dirichlet cho các số nguyên $k < l$ với $\lvert (l - k) - 2\pi m \rvert < 2\pi / N$ với một số nguyên $m$ nào đó. Đặt $h = l - k$ và $\delta = h - 2\pi m$. Khi đó $\delta \ne 0$ vì $\pi$ là số vô tỉ, và $\sin(n + jh) = \sin(n + j\delta)$ với mọi $j$. Các điểm $j\delta$ với $j = 1, 2, 3, \dots$ đi qua một khoảng có độ dài $2\pi$ với các bước ngắn hơn $2\pi/N$. Vậy với mỗi $t$, có một $jh$ sao cho $\sin(jh)$ cách $\sin t$ không quá $2\pi/N$, vì $\lvert \sin x - \sin y \rvert \le \lvert x - y \rvert$. Cho $N$ tăng, và chọn các chỉ số tăng dần.
+Bước dùng nguyên lý chuồng bồ câu cho các số nguyên $k < l$ với $\lvert (l - k) - 2\pi m \rvert < 2\pi / N$ với một số nguyên $m$ nào đó. Đặt $h = l - k$ và $\delta = h - 2\pi m$. Khi đó $\delta \ne 0$ vì $\pi$ là số vô tỉ, và $\sin(n + jh) = \sin(n + j\delta)$ với mọi $j$. Các điểm $j\delta$ với $j = 1, 2, 3, \dots$ đi qua một khoảng có độ dài $2\pi$ với các bước ngắn hơn $2\pi/N$. Vậy với mỗi $t$, có một $jh$ sao cho $\sin(jh)$ cách $\sin t$ không quá $2\pi/N$, vì $\lvert \sin x - \sin y \rvert \le \lvert x - y \rvert$. Cho $N$ tăng, và chọn các chỉ số tăng dần.
 :::

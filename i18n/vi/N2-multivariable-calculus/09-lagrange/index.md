@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trên đường tròn $x^2 + y^2 = 2$, tích $xy$ lớn nhất ở đâu? Điểm cần tìm phải nằm trên đường tròn, nên đây không phải là câu hỏi về các điểm tới hạn của Chương 7: gradient của $xy$ chỉ bằng không tại gốc tọa độ, mà gốc tọa độ không nằm trên đường tròn. @fig:lag-tangency cho thấy điều xảy ra thay vào đó. Các đường mức $xy = c$ là các hyperbol. Với $c$ nhỏ chúng cắt đường tròn, và với $c$ lớn chúng không gặp đường tròn. Giá trị lớn nhất của $c$ mà đường tròn đạt tới là $c = 1$, và tại các điểm đạt giá trị đó, hyperbol $xy = 1$ tiếp xúc với đường tròn.
+Trên đường tròn $x^2 + y^2 = 2$, tích $xy$ lớn nhất ở đâu? Điểm cần tìm phải nằm trên đường tròn, nên đây không phải là câu hỏi về các điểm tới hạn của Chương 7: gradient của $xy$ chỉ bằng không tại gốc tọa độ, mà gốc tọa độ không nằm trên đường tròn. @fig:lag-tangency cho thấy điều xảy ra thay vào đó. Các đường mức $xy = c$ là các hypebol. Với $c$ nhỏ chúng cắt đường tròn, và với $c$ lớn chúng không gặp đường tròn. Giá trị lớn nhất của $c$ mà đường tròn đạt tới là $c = 1$, và tại các điểm đạt giá trị đó, hypebol $xy = 1$ tiếp xúc với đường tròn.
 
 ::: figure fig:lag-tangency {fig=n2-lagrange-tangency width=0.5}
 Đường tròn $x^2 + y^2 = 2$ và các đường mức của $f(x, y) = xy$. Các đường nét đứt $xy = \pm\tfrac12$ cắt đường tròn. Các đường $xy = 1$ và $xy = -1$ tiếp xúc với đường tròn tại $(\pm 1, \pm 1)$, nơi $f$ đạt giá trị lớn nhất 1 và giá trị nhỏ nhất $-1$ trên đường tròn.

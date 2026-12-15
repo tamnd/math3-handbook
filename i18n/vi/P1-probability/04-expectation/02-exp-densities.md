@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cứ 10 phút có một chuyến xe buýt, và bạn đến trạm vào một thời điểm ngẫu nhiên. Thời gian chờ $W$ của bạn có phân phối đều trên $[0, 10]$, với mật độ $f_W = \frac{1}{10}$ trên $[0, 10]$ và bằng 0 ở ngoài. Câu trả lời “trung bình 5 phút” là tự nhiên, nhưng công thức của @sec:exp-discrete không áp dụng được: mỗi giá trị riêng lẻ có xác suất 0. Chia $[0, 10]$ thành $n$ đoạn độ dài $h = 10/n$, và làm tròn $W$ xuống đầu mút trái của đoạn chứa nó. Thời gian đã làm tròn $W_n$ là rời rạc, với các giá trị $kh$ và các xác suất $h/10$, nên
+Cứ 10 phút có một chuyến xe buýt, và bạn đến trạm vào một thời điểm ngẫu nhiên. Thời gian chờ $W$ của bạn có phân phối đều trên $[0, 10]$, với mật độ $f_W = \frac{1}{10}$ trên $[0, 10]$ và bằng 0 ở ngoài. Câu trả lời “trung bình 5 phút” là tự nhiên, nhưng công thức của @sec:exp-discrete không áp dụng được: mỗi trị riêng lẻ có xác suất 0. Chia $[0, 10]$ thành $n$ đoạn độ dài $h = 10/n$, và làm tròn $W$ xuống đầu mút trái của đoạn chứa nó. Thời gian đã làm tròn $W_n$ là rời rạc, với các giá trị $kh$ và các xác suất $h/10$, nên
 $$ \mathbb{E}[W_n] = \sum_{k=0}^{n-1} k h \cdot \frac{h}{10} \approx \int_0^{10} x \cdot \frac{1}{10} \, dx = 5 . $$
 Tổng này là một tổng Riemann (N1, Chương 10), và khi $n \to \infty$ nó dần tới tích phân. Các trọng số $p(x)$ trở thành $f(x) \, dx$, và tổng trở thành tích phân.
 
@@ -53,7 +53,7 @@ Vậy $\int |x| f(x) \, dx = \infty$, và một biến ngẫu nhiên có phân p
 Các tích phân đối xứng $\int_{-b}^{b} x f(x) \, dx$ bằng 0 với mọi $b$, nhưng các tích phân $\int_{-b}^{2b} x f(x) \, dx$ dần tới $\frac{\ln 2}{\pi}$ (@exr:exp-cauchy-no-mean). Kết quả phụ thuộc vào cách hai đầu tiến ra vô cực, nên không số nào xứng đáng với tên gọi giá trị trung bình. @fig:exp-cauchy cho thấy điều này có ý nghĩa gì với dữ liệu. Mật độ Cauchy có đuôi nặng: các giá trị xa 0 hiếm, nhưng không đủ hiếm. Trung bình lũy tiến của các mẫu chuẩn ổn định gần giá trị trung bình 0. Trung bình lũy tiến của các mẫu Cauchy cứ nhảy mãi, vì một mẫu cực lớn lại kéo nó đi hết lần này đến lần khác.
 
 ::: figure fig:exp-cauchy {fig=p1-cauchy-no-mean width=1}
-(a) Mật độ Cauchy chuẩn tắc (màu) và mật độ chuẩn tắc (xám). Ở xa, mật độ Cauchy lớn hơn nhiều. (b) Các trung bình lũy tiến $\frac1n (X_1 + \cdots + X_n)$ của 10000 mẫu của mỗi phân phối, với thang logarit cho $n$. Trung bình lũy tiến của phân phối chuẩn ổn định tại 0. Trung bình lũy tiến của phân phối Cauchy nhảy tại mỗi mẫu cực lớn.
+(a) Mật độ Cauchy chuẩn tắc (màu) và mật độ chuẩn tắc (xám). Ở xa, mật độ Cauchy lớn hơn nhiều. (b) Các trung bình lũy tiến $\frac1n (X_1 + \cdots + X_n)$ của 10000 mẫu của mỗi phân phối, với thang lôgarit cho $n$. Trung bình lũy tiến của phân phối chuẩn ổn định tại 0. Trung bình lũy tiến của phân phối Cauchy nhảy tại mỗi mẫu cực lớn.
 :::
 
 Hàm Go dưới đây tính các trung bình lũy tiến. Một mẫu Cauchy là $\tan(\pi(U - \frac12))$ với $U$ đều trong $[0, 1)$; @exr:exp-running-means yêu cầu bạn kiểm tra điều này.

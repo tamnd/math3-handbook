@@ -12,7 +12,7 @@ reviewed_by: ""
 Hệ $A\mathbf{x} = \mathbf{b}$ với các cột $\mathbf{a}_1 = (1, 1, 0)$, $\mathbf{a}_2 = (0, 1, 1)$ và $\mathbf{b} = (1, 0, 0)$ không có nghiệm. Nghiệm bình phương tối thiểu $\hat{\mathbf{x}} = (\tfrac23, -\tfrac13)$ đưa $A\hat{\mathbf{x}}$ tới hình chiếu $\mathbf{p}$ của $\mathbf{b}$ lên $C(A)$, và phần dư $\mathbf{r} = (\tfrac13, -\tfrac13, \tfrac13)$ trực giao với mặt phẳng.
 :::
 
-Dữ liệu luôn sinh ra những hệ như vậy. Mỗi phép đo cho một phương trình, và số phép đo nhiều hơn số ẩn để các sai số đo có thể bù trừ cho nhau. Khi đó các phương trình hơi mâu thuẫn với nhau, và không có $\mathbf{x}$ nào thỏa mãn tất cả. Phương pháp bình phương tối thiểu chọn $\mathbf{x}$ làm cho tổng bình phương các sai số nhỏ nhất. Theo ngôn ngữ của Chương 10, nó chiếu $\mathbf{b}$ lên không gian cột. Chương này rút ra hệ phương trình chuẩn từ hình ảnh đó, khớp đường thẳng, đa thức, đường tròn và quỹ đạo với dữ liệu, và giải bài toán một cách ổn định bằng $A = QR$. Với cùng các phép chiếu, chương này xấp xỉ hàm số bằng tổng các hàm sin và cosin, và kết thúc bằng cái nhìn đầu tiên về việc sai số trong dữ liệu làm nghiệm thay đổi ra sao.
+Dữ liệu luôn sinh ra những hệ như vậy. Mỗi phép đo cho một phương trình, và số phép đo nhiều hơn số ẩn để các sai số đo có thể bù trừ cho nhau. Khi đó các phương trình hơi mâu thuẫn với nhau, và không có $\mathbf{x}$ nào thỏa mãn tất cả. Phương pháp bình phương tối thiểu chọn $\mathbf{x}$ làm cho tổng bình phương các sai số nhỏ nhất. Theo ngôn ngữ của Chương 10, nó chiếu $\mathbf{b}$ lên không gian cột. Chương này rút ra hệ phương trình chuẩn từ hình ảnh đó, khớp đường thẳng, đa thức, đường tròn và quỹ đạo với dữ liệu, và giải bài toán một cách ổn định bằng $A = QR$. Với cùng các phép chiếu, chương này xấp xỉ hàm số bằng tổng các hàm sin và côsin, và kết thúc bằng cái nhìn đầu tiên về việc sai số trong dữ liệu làm nghiệm thay đổi ra sao.
 
 ## Mục tiêu
 
@@ -22,7 +22,7 @@ Học xong chương này, bạn có thể:
 - viết và giải hệ phương trình chuẩn $A^{\mathsf T}A\hat{\mathbf{x}} = A^{\mathsf T}\mathbf{b}$, và xác định khi nào nghiệm là duy nhất;
 - khớp một đường hồi quy, một đa thức, một đường tròn hay một đường cônic với các điểm dữ liệu;
 - giải bài toán bình phương tối thiểu bằng phân tích $A = QR$, và giải thích vì sao máy tính dùng nó thay cho hệ phương trình chuẩn;
-- tìm xấp xỉ tốt nhất của một hàm số đã lấy mẫu bằng một tổng các hàm sin và cosin với các hệ số Fourier;
+- tìm xấp xỉ tốt nhất của một hàm số đã lấy mẫu bằng một tổng các hàm sin và côsin với các hệ số Fourier;
 - ước lượng một sai số trong dữ liệu có thể làm nghiệm bình phương tối thiểu thay đổi bao nhiêu.
 
 ## Kiến thức cần có

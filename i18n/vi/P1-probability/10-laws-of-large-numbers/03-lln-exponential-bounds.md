@@ -35,10 +35,10 @@ $$ e^{-ta} M(t) = \Big(\frac{p}{a}\Big)^{a} \Big(\frac{1-p}{1-a}\Big)^{1-a} = e^
 Vậy số lần thành công $S_n$ trong $n$ phép thử thỏa mãn $\mathbb{P}(S_n \ge na) \le e^{-n D(a \,\|\, p)}$. Với một đồng xu cân đối và $a = 0.6$, $D(0.6 \,\|\, 0.5) = 0.6 \ln 1.2 + 0.4 \ln 0.8 \approx 0.0201$. Vậy $\mathbb{P}(S_{100} \ge 60) \le e^{-2.01} \approx 0.13$, và $\mathbb{P}(S_{1000} \ge 600) \le e^{-20.1} \approx 1.8 \cdot 10^{-9}$.
 :::
 
-Số $D(a \,\|\, p)$ là entropy tương đối của đồng xu có xác suất mặt ngửa $a$ đối với đồng xu có xác suất $p$. Nó xuất hiện lại trong thống kê và trong lý thuyết thông tin. @fig:lln-chernoff so sánh các cận với đuôi chính xác. Trên thang lôga, đuôi chính xác và cận Chernoff gần như là hai đường thẳng song song: chúng giảm với cùng tốc độ mũ, và cận chỉ lệch một thừa số tăng như $\sqrt n$.
+Số $D(a \,\|\, p)$ là entropy tương đối của đồng xu có xác suất mặt ngửa $a$ đối với đồng xu có xác suất $p$. Nó xuất hiện lại trong thống kê và trong lý thuyết thông tin. @fig:lln-chernoff so sánh các cận với đuôi chính xác. Trên thang lôgarit, đuôi chính xác và cận Chernoff gần như là hai đường thẳng song song: chúng giảm với cùng tốc độ mũ, và cận chỉ lệch một thừa số tăng như $\sqrt n$.
 
 ::: figure fig:lln-chernoff {fig=p1-chebyshev-vs-chernoff width=1}
-Xác suất $\mathbb{P}(S_n \ge 0.6\,n)$ với $n$ lần tung một đồng xu cân đối, trên thang lôga, theo $n$ từ 10 đến 1000. Giá trị chính xác (các chấm màu nhấn), cận Chernoff $e^{-n D(0.6 \| 0.5)}$ (nét liền), cận Hoeffding $e^{-0.02\,n}$ (nét đứt) và cận Chebyshev $\frac{25}{n}$ (màu xám). Ba đường đầu giảm với gần như cùng một tốc độ mũ, và hai cận gần như trùng nhau. Cận Chebyshev giảm như $\frac1n$.
+Xác suất $\mathbb{P}(S_n \ge 0.6\,n)$ với $n$ lần tung một đồng xu cân đối, trên thang lôgarit, theo $n$ từ 10 đến 1000. Giá trị chính xác (các chấm màu nhấn), cận Chernoff $e^{-n D(0.6 \| 0.5)}$ (nét liền), cận Hoeffding $e^{-0.02\,n}$ (nét đứt) và cận Chebyshev $\frac{25}{n}$ (màu xám). Ba đường đầu giảm với gần như cùng một tốc độ mũ, và hai cận gần như trùng nhau. Cận Chebyshev giảm như $\frac1n$.
 :::
 
 ## Bất đẳng thức Hoeffding

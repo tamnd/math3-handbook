@@ -25,6 +25,6 @@ Sau chương này bạn có thể:
 
 ## Kiến thức cần có
 
-Từ N1 bạn cần đạo hàm và quy tắc dây chuyền (@def:derivative, @thm:chain-rule), đạo hàm của hàm ngược (@thm:inverse-derivative), tích phân Riemann và các tổng của nó (@def:riemann-integral, @thm:riemann-sums-converge), và định lý cơ bản của giải tích (@thm:ftc-first, @thm:ftc-second). Mục cuối cùng dùng sin, cosin và số $\pi$ của N1 (@def:sin, @def:cos, @def:pi).
+Từ N1 bạn cần đạo hàm và quy tắc dây chuyền (@def:derivative, @thm:chain-rule), đạo hàm của hàm ngược (@thm:inverse-derivative), tích phân Riemann và các tổng của nó (@def:riemann-integral, @thm:riemann-sums-converge), và định lý cơ bản của giải tích (@thm:ftc-first, @thm:ftc-second). Mục cuối cùng dùng sin, côsin và số $\pi$ của N1 (@def:sin, @def:cos, @def:pi).
 
 Từ A1 bạn cần tích có hướng (@def:cross-product). Từ Chương 1 bạn cần chuẩn và bất đẳng thức Cauchy-Schwarz (@def:euclidean-norm, @eq:rn-cauchy-schwarz), và từ Chương 2 tính liên tục đều của các hàm liên tục trên một khoảng đóng (@thm:uniform-continuity-rn).

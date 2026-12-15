@@ -148,6 +148,6 @@ reviewed_by: ""
 
 ::: solution exr:tree-kirchhoff-cayley
 1. Trong $K_n$ mỗi đỉnh có bậc $n - 1$ và mỗi hai đỉnh đều kề nhau. Sau khi xóa một hàng và cột cùng chỉ số, ma trận cấp $n - 1$ có $n - 1$ trên đường chéo và $-1$ ở các vị trí khác, tức là $n I - J$.
-2. Ma trận $J$ cấp $n - 1$ có hạng 1. Nó có giá trị riêng $n - 1$ ứng với vectơ gồm toàn số 1, và giá trị riêng 0 ứng với $n - 2$ vectơ độc lập có tổng các thành phần bằng 0. Vậy $n I - J$ có giá trị riêng 1 một lần và $n$ với bội $n - 2$, và định thức của nó là tích $n^{n-2}$.
+2. Ma trận $J$ cấp $n - 1$ có hạng 1. Nó có trị riêng $n - 1$ ứng với vectơ gồm toàn số 1, và trị riêng 0 ứng với $n - 2$ vectơ độc lập có tổng các thành phần bằng 0. Vậy $n I - J$ có trị riêng 1 một lần và $n$ với bội $n - 2$, và định thức của nó là tích $n^{n-2}$.
 3. Bỏ cạnh $12$ và dùng hàng và cột của đỉnh $n$. Ma trận là $M = n I - J - x x^{\mathsf T}$ với $x = e_1 - e_2$. Vectơ $x$ có tổng các thành phần bằng 0, nên $M x = (n - 2) x$. Vectơ gồm toàn số 1 $\mathbf 1$ trực giao với $x$, nên $M \mathbf 1 = \mathbf 1$. Trên các vectơ trực giao với cả hai vectơ này, $M$ tác động như $n I$. Vậy $\det M = (n - 2) \cdot 1 \cdot n^{n-3}$. Với $n = 4$ giá trị này là $8$, như trong @ex:tree-count-small.
 :::

@@ -81,7 +81,7 @@ Phương pháp bí danh cho $p = (0.30, 0.25, 0.20, 0.15, 0.10)$. (a) Các thanh
 
 Với một phân phối chỉ được dùng một lần, việc chuẩn bị chiếm phần lớn chi phí, và tìm kiếm tuyến tính là đơn giản nhất. Với nhiều mẫu từ một phân phối có nhiều giá trị, như các từ của một mô hình ngôn ngữ, phương pháp bí danh là nhanh nhất. Khi phân phối thay đổi sau mỗi mẫu, như các hàng của một xích Markov khi mỗi hàng chỉ được dùng vài lần, phương pháp bảng là lựa chọn thông thường.
 
-::: pitfall pit:sim-modulo-bias (Độ lệch mô-đun)
+::: pitfall pit:sim-modulo-bias (Độ lệch môđun)
 Một chương trình cần một giá trị đều trong $\{0, \dots, 5\}$ và tính $x \bmod 6$ từ một số nguyên ngẫu nhiên $x$ 32 bit. $2^{32}$ giá trị của $x$ không chia thành sáu lớp có cỡ bằng nhau, vì $2^{32} = 6 \cdot 715827882 + 4$. Các giá trị từ 0 đến 3 có xác suất $715827883 / 2^{32}$ và các giá trị 4 và 5 có $715827882 / 2^{32}$. Ở đây độ lệch nhỏ, nhưng với một miền giá trị gần $2^{31}$ nó gần một thừa số 2. Phương thức `IntN` của Go tránh độ lệch này bằng phép loại bỏ, phương pháp của @sec:sim-rejection.
 :::
 

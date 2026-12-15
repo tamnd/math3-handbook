@@ -1263,7 +1263,7 @@
 - id: lambda-abstraction
   term:
     en: lambda abstraction
-    vi: trừu tượng hoá lambda
+    vi: trừu tượng hóa lambda
   forms:
     en: [lambda abstractions]
   home: F4/02-terms-and-types/02-typ-functions

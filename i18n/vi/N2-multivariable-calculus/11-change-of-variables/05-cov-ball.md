@@ -41,7 +41,7 @@ Bảng sau liệt kê các giá trị đầu tiên.
 Theo @eq:cov-ball-recursion, $\omega_n > \omega_{n-2}$ khi $2\pi/n > 1$, tức là với $n \le 6$, và $\omega_n < \omega_{n-2}$ với $n \ge 7$. Giá trị lớn nhất là $\omega_5 \approx 5.264$. Với $n$ lớn, các thừa số $2\pi/n$ nhỏ, và $\omega_n \to 0$ nhanh hơn mọi lũy thừa: $\omega_{2k} = \pi^k / k!$ là một số hạng của chuỗi của $e^\pi$. @fig:cov-ball-volumes cho thấy các giá trị đó.
 
 ::: figure fig:cov-ball-volumes {fig=n2-ball-volumes width=0.75}
-Thể tích $\omega_n$ của quả cầu đơn vị trong $\mathbb{R}^n$ với $n = 1, \dots, 20$ (các chấm), và tỉ lệ $\omega_n / 2^n$ của hình lập phương $[-1, 1]^n$ mà quả cầu chiếm (các ô vuông, theo thang logarit ở bên phải). Thể tích lớn nhất tại $n = 5$. Tỉ lệ giảm từ 1 tại $n = 1$ xuống $0.0025$ tại $n = 10$ và xuống $2.5 \cdot 10^{-8}$ tại $n = 20$.
+Thể tích $\omega_n$ của quả cầu đơn vị trong $\mathbb{R}^n$ với $n = 1, \dots, 20$ (các chấm), và tỉ lệ $\omega_n / 2^n$ của hình lập phương $[-1, 1]^n$ mà quả cầu chiếm (các ô vuông, theo thang lôgarit ở bên phải). Thể tích lớn nhất tại $n = 5$. Tỉ lệ giảm từ 1 tại $n = 1$ xuống $0.0025$ tại $n = 10$ và xuống $2.5 \cdot 10^{-8}$ tại $n = 20$.
 :::
 
 Quả cầu đơn vị nằm trong hình lập phương $[-1, 1]^n$ có thể tích $2^n$, và hình lập phương lớn lên trong khi quả cầu co lại. Trong chiều 10, quả cầu chỉ chiếm một phần tư của một phần trăm hình lập phương. Các góc chiếm phần còn lại: góc $(1, \dots, 1)$ cách tâm một khoảng $\sqrt{n}$, trong khi mỗi điểm của quả cầu cách tâm không quá 1. Điều này quan trọng với các phương pháp Monte Carlo ném các điểm ngẫu nhiên vào một hình lập phương để ước lượng thể tích của một quả cầu (@exr:cov-ball-monte-carlo): trong chiều cao, gần như mọi điểm đều rơi ra ngoài quả cầu.

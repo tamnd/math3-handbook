@@ -131,9 +131,9 @@ Dùng `Encode` và `Decode` từ `examples/D1/pruefer`. Một từ ngẫu nhiên
 :::
 
 ::: exercise exr:tree-kirchhoff-cayley {level=4}
-Bài tập này dùng định thức và giá trị riêng từ A1, và bạn có thể bỏ qua nó. Ma trận Laplace của một đồ thị có các đỉnh $1, \dots, n$ có $\deg v$ ở vị trí $(v, v)$, $-1$ ở vị trí $(u, v)$ khi $u$ và $v$ kề nhau, và 0 ở các vị trí khác. Kirchhoff [@kirchhoff1847] đã chứng minh rằng $\tau(G)$ là định thức của ma trận còn lại khi xóa một hàng và cột cùng chỉ số khỏi ma trận Laplace.
+Bài tập này dùng định thức và trị riêng từ A1, và bạn có thể bỏ qua nó. Ma trận Laplace của một đồ thị có các đỉnh $1, \dots, n$ có $\deg v$ ở vị trí $(v, v)$, $-1$ ở vị trí $(u, v)$ khi $u$ và $v$ kề nhau, và 0 ở các vị trí khác. Kirchhoff [@kirchhoff1847] đã chứng minh rằng $\tau(G)$ là định thức của ma trận còn lại khi xóa một hàng và cột cùng chỉ số khỏi ma trận Laplace.
 
 1. Chứng minh rằng với $K_n$, ma trận này là $n I - J$, cấp $n - 1$, trong đó mọi phần tử của $J$ đều bằng 1.
-2. Tìm các giá trị riêng của $J$ và của $n I - J$, và suy ra công thức Cayley $\tau(K_n) = n^{n-2}$ [@cayley1889].
+2. Tìm các trị riêng của $J$ và của $n I - J$, và suy ra công thức Cayley $\tau(K_n) = n^{n-2}$ [@cayley1889].
 3. Dùng cùng phương pháp đó cho đồ thị $K_n$ bỏ đi một cạnh, và chứng minh rằng nó có $(n - 2) \, n^{n-3}$ cây khung. Kiểm tra điều này với $n = 4$.
 :::

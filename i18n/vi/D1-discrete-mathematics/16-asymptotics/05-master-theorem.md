@@ -48,7 +48,7 @@ Nếu $r = 1$, thì $a^k = b^{dk} = n^d$, và mỗi số hạng trong $k$ số h
 Nếu $r > 1$, tổng là $(r^k - 1)/(r - 1) \le r^k/(r - 1)$, và $n^d r^k = b^{dk} r^k = a^k$. Vậy $T(n) \le (c_0 + c/(r - 1)) \, a^k$. Với một cận dưới, giữ lại số hạng cuối $j = k - 1$ của tổng: $T(n) \ge c \, n^d r^{k-1} = (c/r) \, a^k$. Vậy $T(n) = \Theta(a^k)$.
 :::
 
-Chứng minh cho thấy nhiều hơn những gì định lý nói. Trong trường hợp thứ nhất, khối lượng công việc ở gốc, $c n^d$, đã cho tốc độ tăng. Trong trường hợp thứ ba, $a^k$ lá của cây cho tốc độ tăng, và $a^k = n^{\log_b a}$ vì $\log_b n = k$. Trong trường hợp ở giữa, mọi tầng trong $k + 1$ tầng có cùng khối lượng công việc, và logarit đếm số tầng.
+Chứng minh cho thấy nhiều hơn những gì định lý nói. Trong trường hợp thứ nhất, khối lượng công việc ở gốc, $c n^d$, đã cho tốc độ tăng. Trong trường hợp thứ ba, $a^k$ lá của cây cho tốc độ tăng, và $a^k = n^{\log_b a}$ vì $\log_b n = k$. Trong trường hợp ở giữa, mọi tầng trong $k + 1$ tầng có cùng khối lượng công việc, và lôgarit đếm số tầng.
 
 ::: example ex:asy-master-examples (Bốn hệ thức truy hồi)
 - Tìm kiếm nhị phân: $a = 1$, $b = 2$, $d = 0$. Ở đây $a = b^d = 1$, nên $T(n) = \Theta(\log n)$.

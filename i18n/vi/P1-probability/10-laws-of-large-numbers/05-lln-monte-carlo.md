@@ -67,7 +67,7 @@ return Mean(rng, n, draw, 0, 4, delta)
 ```
 
 ::: figure fig:lln-monte-carlo-pi {fig=p1-monte-carlo-pi width=1}
-Ước lượng $\pi$ bằng Monte Carlo. (a) 1000 điểm có phân phối đều trong hình vuông đơn vị. Các điểm nằm trong phần tư hình tròn có màu nhấn, và 4 lần tỉ lệ của chúng ước lượng $\pi$. (b) Ước lượng theo số điểm $n$, trên thang lôga, với khoảng Hoeffding cho $\delta = 0.05$ là một dải tô màu. Dải hẹp lại như $\frac{1}{\sqrt n}$ và trong lượt này luôn chứa $\pi$ (đường nằm ngang).
+Ước lượng $\pi$ bằng Monte Carlo. (a) 1000 điểm có phân phối đều trong hình vuông đơn vị. Các điểm nằm trong phần tư hình tròn có màu nhấn, và 4 lần tỉ lệ của chúng ước lượng $\pi$. (b) Ước lượng theo số điểm $n$, trên thang lôgarit, với khoảng Hoeffding cho $\delta = 0.05$ là một dải tô màu. Dải hẹp lại như $\frac{1}{\sqrt n}$ và trong lượt này luôn chứa $\pi$ (đường nằm ngang).
 :::
 
 Với một hạt giống cố định và $\delta = 0.05$, chương trình in ra các ước lượng sau. Cột cuối là sai số chuẩn, độ lệch chuẩn mẫu chia cho $\sqrt n$, mà Chương 11 giải thích.
@@ -81,7 +81,7 @@ Với một hạt giống cố định và $\delta = 0.05$, chương trình in r
 | 1000000 | 3.14061 | $-0.00098$ | 0.00543 | 0.00164 |
 | 10000000 | 3.14126 | $-0.00033$ | 0.00172 | 0.00052 |
 
-Mỗi lần $n$ tăng 100 lần, ta được thêm một chữ số đúng, vì sai số giảm như $\frac{1}{\sqrt n}$. Như vậy là chậm. Với một hàm trơn một biến, quy tắc hình thang với $n$ điểm có sai số cỡ $\frac{1}{n^2}$, tốt hơn nhiều. Nhưng tốc độ $\frac{1}{\sqrt n}$ của Monte Carlo là như nhau ở mọi số chiều, vì bất đẳng thức Hoeffding không nhìn thấy số chiều. Quy tắc hình thang trong $d$ chiều với $n$ điểm có sai số cỡ $n^{-2/d}$, tệ hơn $\frac{1}{\sqrt n}$ khi $d > 4$. Đó là lý do Monte Carlo là phương pháp được ưa chuộng cho các tích phân nhiều chiều, trong vật lý, tài chính và thống kê.
+Mỗi lần $n$ tăng 100 lần, ta được thêm một chữ số đúng, vì sai số giảm như $\frac{1}{\sqrt n}$. Như vậy là chậm. Với một hàm trơn một biến, công thức hình thang với $n$ điểm có sai số cỡ $\frac{1}{n^2}$, tốt hơn nhiều. Nhưng tốc độ $\frac{1}{\sqrt n}$ của Monte Carlo là như nhau ở mọi số chiều, vì bất đẳng thức Hoeffding không nhìn thấy số chiều. Công thức hình thang trong $d$ chiều với $n$ điểm có sai số cỡ $n^{-2/d}$, tệ hơn $\frac{1}{\sqrt n}$ khi $d > 4$. Đó là lý do Monte Carlo là phương pháp được ưa chuộng cho các tích phân nhiều chiều, trong vật lý, tài chính và thống kê.
 
 Để kiểm tra các khoảng sai số, các bài kiểm thử chạy 2000 lượt, mỗi lượt 1000 điểm. Khoảng Hoeffding với $\delta = 0.05$ chứa $\pi$ trong 1998 lượt. Bảo đảm là “ít nhất 95 phần trăm”, và độ phủ thật cao hơn, vì bất đẳng thức Hoeffding đúng cho mọi phân phối trên $[0, 4]$ và không chặt cho phân phối này. Chương 11 cho các khoảng ngắn hơn với độ phủ gần giá trị danh nghĩa, và Chương 13 giảm chính phương sai.
 

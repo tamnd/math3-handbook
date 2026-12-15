@@ -59,8 +59,8 @@ Phép kiểm tra ở bước 6 xét độ lớn của bước, không xét $\mat
 
 ## Một ví dụ
 
-::: example ex:inv-newton-circle (Một đường tròn và một hyperbol)
-Đường tròn $x^2 + y^2 = 4$ và hyperbol $xy = 1$ cắt nhau tại bốn điểm. Với $\mathbf{F}(x, y) = (x^2 + y^2 - 4, \ xy - 1)$,
+::: example ex:inv-newton-circle (Một đường tròn và một hypebol)
+Đường tròn $x^2 + y^2 = 4$ và hypebol $xy = 1$ cắt nhau tại bốn điểm. Với $\mathbf{F}(x, y) = (x^2 + y^2 - 4, \ xy - 1)$,
 $$ D\mathbf{F}(x, y) = \begin{bmatrix} 2x & 2y \\ y & x \end{bmatrix} . $$
 Xuất phát tại $\mathbf{x}_0 = (2, 1)$. Khi đó $\mathbf{F}(\mathbf{x}_0) = (1, 1)$, và bước thứ nhất giải
 $$ \begin{bmatrix} 4 & 2 \\ 1 & 2 \end{bmatrix} \mathbf{s} = \begin{bmatrix} -1 \\ -1 \end{bmatrix}, \qquad \mathbf{s} = (0, -0.5), \qquad \mathbf{x}_1 = (2, 0.5) . $$
@@ -80,7 +80,7 @@ Số chữ số đúng tăng gần gấp đôi sau mỗi bước, và tỉ số 
 :::
 
 ::: figure fig:inv-newton-rn-steps {fig=n2-newton-rn-steps width=0.95}
-Phương pháp Newton cho $x^2 + y^2 = 4$, $xy = 1$. (a) Đường tròn, hyperbol (nét đứt), và các điểm lặp từ $(1, 0)$ và từ $(0.2, 1.2)$, chúng đi tới hai nghiệm khác nhau. (b) Sai số $e_k$ từ điểm xuất phát $(2, 1)$ trên thang logarit. Đường cong cong xuống ngày càng dốc: đó là hội tụ bậc hai.
+Phương pháp Newton cho $x^2 + y^2 = 4$, $xy = 1$. (a) Đường tròn, hypebol (nét đứt), và các điểm lặp từ $(1, 0)$ và từ $(0.2, 1.2)$, chúng đi tới hai nghiệm khác nhau. (b) Sai số $e_k$ từ điểm xuất phát $(2, 1)$ trên thang lôgarit. Đường cong cong xuống ngày càng dốc: đó là hội tụ bậc hai.
 :::
 
 ## Hội tụ bậc hai
@@ -107,7 +107,7 @@ Nếu $\mathbf{F}$ thuộc lớp $C^2$ và $D\mathbf{F}(\mathbf{p})$ khả ngh�
 Định lý không nói gần bao nhiêu là đủ gần, vì nó giả thiết rằng bạn biết $\mathbf{p}$. Định lý Kantorovich trong @exr:inv-kantorovich chỉ dùng các đại lượng tại điểm xuất phát $\mathbf{x}_0$, và nó chứng minh rằng có một nghiệm.
 
 ::: pitfall pit:inv-newton-singular
-Phương pháp Newton thất bại ở nơi ma trận Jacobi suy biến. Với đường tròn và hyperbol, $\det D\mathbf{F}(x, y) = 2(x^2 - y^2)$, bằng không trên các đường thẳng $y = \pm x$. Từ điểm xuất phát $(0, 0)$ ma trận $D\mathbf{F}$ bằng không, và hàm Go trả về lỗi của một phần tử trụ bằng không. Gần các đường thẳng này, các bước dài và có thể nhảy ra rất xa. Một điểm xuất phát xa mọi nghiệm cũng có thể dẫn tới một chu trình hoặc tới các điểm nằm ngoài miền xác định.
+Phương pháp Newton thất bại ở nơi ma trận Jacobi suy biến. Với đường tròn và hypebol, $\det D\mathbf{F}(x, y) = 2(x^2 - y^2)$, bằng không trên các đường thẳng $y = \pm x$. Từ điểm xuất phát $(0, 0)$ ma trận $D\mathbf{F}$ bằng không, và hàm Go trả về lỗi của một phần tử trụ bằng không. Gần các đường thẳng này, các bước dài và có thể nhảy ra rất xa. Một điểm xuất phát xa mọi nghiệm cũng có thể dẫn tới một chu trình hoặc tới các điểm nằm ngoài miền xác định.
 :::
 
 ## Miền hút

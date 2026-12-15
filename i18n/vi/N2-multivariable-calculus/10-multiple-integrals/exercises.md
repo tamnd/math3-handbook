@@ -96,7 +96,7 @@ Cho $f(x, y) = \dfrac{x - y}{(x + y)^3}$ với $(x, y)$ trong $[0, 1]^2$ khác g
 Dùng các hàm `Product`, `MidpointRule` và `MonteCarlo` của `examples/N2/cubature`.
 
 1. Ước lượng $\iint_D e^{-(x^2 + y^2)} \, dA$ trên hình tròn đơn vị $D$, có giá trị đúng là $\pi(1 - e^{-1})$ theo Chương 11. Mở rộng hàm bằng 0 lên $[-1, 1]^2$. Lập bảng các sai số của công thức trung điểm và của phương pháp Monte Carlo với $N = k^2$ điểm, $k = 10, 30, 100, 300, 1000$.
-2. Ước lượng $\int_{[0,1]^6} e^{x_1 + \dots + x_6} \, d\mathbf{x} = (e - 1)^6$ bằng công thức trung điểm với $k = 2, \dots, 6$, nên $N = k^6$, và bằng phương pháp Monte Carlo với cùng $N$. Vẽ các sai số tương đối theo $N$ trên thang logarit, và ước lượng các hệ số góc. Phương pháp nào thắng, và từ $N$ nào trở đi?
+2. Ước lượng $\int_{[0,1]^6} e^{x_1 + \dots + x_6} \, d\mathbf{x} = (e - 1)^6$ bằng công thức trung điểm với $k = 2, \dots, 6$, nên $N = k^6$, và bằng phương pháp Monte Carlo với cùng $N$. Vẽ các sai số tương đối theo $N$ trên thang lôgarit, và ước lượng các hệ số góc. Phương pháp nào thắng, và từ $N$ nào trở đi?
 :::
 
 ::: exercise exr:mult-fubini-lean {level=2 lean=true}

@@ -16,7 +16,7 @@ Cũng các phương trình $F_{2k} = F_k(2F_{k+1} - F_k)$ và $F_{2k+1} = F_k^2 
 
 ## Đi tiếp từ đây
 
-Chương 7 giải lại các hệ thức truy hồi tuyến tính bằng hàm sinh và phân thức đơn giản, và giải quy tắc Catalan của Mục 6, vốn không tuyến tính. Chương 16 xét quy tắc chia để trị $T(n) = aT(n/b) + f(n)$ với mọi $n$. A1 Đại số tuyến tính giải thích các định lý của Mục 2 và Mục 3. Ở đó các nghiệm của một quy tắc thuần nhất cấp $k$ tạo thành một không gian vectơ chiều $k$. Bước chuyển từ $(a_n, \dots, a_{n+k-1})$ sang cửa sổ tiếp theo là một ma trận, và các giá trị riêng của nó là các nghiệm của đa thức đặc trưng. Các phương trình vi phân tuyến tính của N1 Chương 17 theo cùng khuôn mẫu đó, với $e^{rx}$ thay cho $r^n$ và $x e^{rx}$ cho một nghiệm kép. Trong lý thuyết số, các số Fibonacci và Lucas cho các phép kiểm tra tính nguyên tố, và các chu kỳ của @exr:rec-pisano dẫn đến những bài toán mở.
+Chương 7 giải lại các hệ thức truy hồi tuyến tính bằng hàm sinh và phân thức đơn giản, và giải quy tắc Catalan của Mục 6, vốn không tuyến tính. Chương 16 xét quy tắc chia để trị $T(n) = aT(n/b) + f(n)$ với mọi $n$. A1 Đại số tuyến tính giải thích các định lý của Mục 2 và Mục 3. Ở đó các nghiệm của một quy tắc thuần nhất cấp $k$ tạo thành một không gian vectơ chiều $k$. Bước chuyển từ $(a_n, \dots, a_{n+k-1})$ sang cửa sổ tiếp theo là một ma trận, và các trị riêng của nó là các nghiệm của đa thức đặc trưng. Các phương trình vi phân tuyến tính của N1 Chương 17 theo cùng khuôn mẫu đó, với $e^{rx}$ thay cho $r^n$ và $x e^{rx}$ cho một nghiệm kép. Trong lý thuyết số, các số Fibonacci và Lucas cho các phép kiểm tra tính nguyên tố, và các chu kỳ của @exr:rec-pisano dẫn đến những bài toán mở.
 
 ## Sách khác
 

@@ -62,7 +62,7 @@ Vậy mật độ của $g(\Theta)$ là $\frac1\pi h'(x)$, chính là mật đ�
 Mật độ Cauchy trông giống một mật độ chuẩn: nó đối xứng và có một đỉnh (@fig:cl-cauchy-normal). Các đuôi của nó nặng hơn nhiều. Với phân phối Cauchy tiêu chuẩn, $\mathbb{P}(\lvert X \rvert > x) = 1 - \frac2\pi \arctan x$, và đại lượng này xấp xỉ $\frac{2}{\pi x}$ khi $x$ lớn. Tại $x = 3$, nó bằng 0.205, so với 0.0027 của phân phối chuẩn tắc. Các đuôi này là lý do phân phối Cauchy không có kỳ vọng (@ex:exp-cauchy). Trung vị $x_0$ và các tứ phân vị $x_0 \pm \gamma$ tồn tại, và chúng mô tả phân phối thay cho kỳ vọng và độ lệch chuẩn.
 
 ::: figure fig:cl-cauchy-normal {fig=p1-cauchy-normal width=1}
-Phân phối Cauchy tiêu chuẩn và phân phối chuẩn tắc. (a) Các mật độ: đỉnh Cauchy thấp hơn, $\frac1\pi \approx 0.32$ so với $0.40$, và các đuôi của nó cao hơn. (b) Các đuôi $\mathbb{P}(\lvert X \rvert > x)$ trên thang lôga. Đuôi chuẩn giảm nhanh hơn mọi lũy thừa của $x$, trong khi đuôi Cauchy chỉ giảm như $\frac{2}{\pi x}$.
+Phân phối Cauchy tiêu chuẩn và phân phối chuẩn tắc. (a) Các mật độ: đỉnh Cauchy thấp hơn, $\frac1\pi \approx 0.32$ so với $0.40$, và các đuôi của nó cao hơn. (b) Các đuôi $\mathbb{P}(\lvert X \rvert > x)$ trên thang lôgarit. Đuôi chuẩn giảm nhanh hơn mọi lũy thừa của $x$, trong khi đuôi Cauchy chỉ giảm như $\frac{2}{\pi x}$.
 :::
 
 Phân phối Cauchy cũng xuất hiện từ các biến chuẩn. Nếu $Z_1$ và $Z_2$ độc lập và có phân phối chuẩn tắc thì $Z_1 / Z_2$ có phân phối Cauchy tiêu chuẩn, và Chương 7 chứng minh điều này. Chương 7 cũng chỉ ra rằng trung bình của $n$ biến Cauchy tiêu chuẩn độc lập lại có phân phối Cauchy tiêu chuẩn.

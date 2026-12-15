@@ -1,0 +1,187 @@
+# Vietnamese terms: cross-volume audit
+
+This file lists the concepts that the Vietnamese text translates in two or more ways across volumes. It gives a recommendation for each. Section 1 lists the cases that the same pull request fixes. Section 2 lists the cases that need a decision or a translator. Section 3 lists the differences that are correct and stay.
+
+## Method
+
+- The term of each concept comes from `concepts/*.yaml` (`term.vi` and `forms.vi`): 1382 concepts, 1372 with a Vietnamese term.
+- The text comes from `i18n/vi/<volume>/` for the 19 translated volumes. Math, code and code spans are removed before the count. Words are counted as whole words, after Unicode NFC normalization.
+- For each concept, the audit compares the English text of the translated chapters with the Vietnamese text of the same chapters. It flags a concept when the English text uses the term at least 3 times and the Vietnamese text never uses the registry term. It also counts known pairs of spelling and term variants in all volumes.
+- A count such as "N2 24" means 24 uses in the Vietnamese text of N2. The counts are from main at the time of the audit.
+
+## 1. Fixed in this pull request
+
+The rule for a fix: the registry and almost all volumes agree on one form, and a few uses in one or two volumes differ. The fix changes the minority uses to the registry form. A2 and the school volumes (S1 to S23) are not changed, because their translators are at work on them.
+
+| Concept | Registry term | Other form, before the fix | Fix |
+|---|---|---|---|
+| coordinates, origin (S8) | was "toạ độ", "gốc toạ độ" | all text: "tọa độ" (1610 uses in 14 volumes) | registry to "tọa độ", "gốc tọa độ" |
+| lambda abstraction (F4) | was "trừu tượng hoá lambda" | all text: "hóa" (new tone placement) | registry to "trừu tượng hóa lambda" |
+| eigenvalue (A1) | "trị riêng" (A1 682, A2 162) | "giá trị riêng": D1 7, N2 30, P1 5 | to "trị riêng" |
+| logarithm (N1, "lôgarit tự nhiên") | "lôgarit" (N1 50, P1 13, S15, S17; figure labels) | "logarit": A1 6, D1 20, N1 1, N2 3, P1 4; "thang lôga": P1 9 | to "lôgarit" and "thang lôgarit" |
+| cosine (N1, "hàm côsin") | "côsin" (N1 60, S23 41) | "cosin": A1 17, F1 1, N2 7, P1 5 | to "côsin" |
+| hyperbola | "hypebol" (A1 11, N1 6, S15 3, S9 1; registry "hypebolic") | "hyperbol": N2 24 | to "hypebol" |
+| metric (N3) | "mêtric" (N1, N2) | "không gian metric": N1 3 | to "không gian mêtric" |
+| moment (P1) | "mômen" (237) | "mô-men": P1 1 | to "mômen" |
+| modulus (S23) | "môđun" | "mô-đun" for the modulus of a complex number (A1 Ch8, 6) and of a generator (P1 Ch13, 5) | to "môđun" |
+| trapezoidal rule (N1) | "công thức hình thang" (N1 24) | "quy tắc hình thang": N1 2, P1 3 | to "công thức hình thang" |
+| closed curve (N2) | "đường cong đóng" (N2 77) | "đường cong kín": N2 3, F1 1 | to "đường cong đóng" |
+| pigeonhole principle (F1) | "nguyên lý chuồng bồ câu" (D1 33, F1 16) | "nguyên lý Dirichlet": N1 2 | to "nguyên lý chuồng bồ câu" |
+
+No fix changes a bold term or a figure label. The labels already use "lôgarit" and "hypebol".
+
+## 2. Recommendations
+
+### 2.1 "y" or "i" after a consonant
+
+Most volumes write "y"; S15, S17 and some lower school volumes write "i".
+
+| Word | "y" form | "i" form |
+|---|---|---|
+| định lý | 2275, all volumes | "định lí" 196: S15 41, S17 155 |
+| lý do | 293 | "lí do" 131: S1, S2, S5, S6, S9, S15, S17 |
+| ký hiệu | 549 | "kí hiệu" 99: S1, S2, S6, S9, S15, S17 |
+| bất kỳ | 593 | "bất kì" 68: S1, S2, S5, S6, S9, S10, S15, S17 |
+| others | lý thuyết, xử lý, chu kỳ, vật lý, hợp lý (20) | lí thuyết, xử lí, chu kì, vật lí, hợp lí (19) in S6, S15, S17 |
+
+The registry has the same split: "định lí Bézout" and "định lí về nghiệm và nhân tử" (S17), but "định lý cơ bản của đại số" (S23). S17 writes "định lí cơ bản của đại số" 3 times.
+
+Recommendation: use the "y" form in the whole handbook, because 92% of the text and almost all registry terms use it. The school translator respells S1, S2, S5, S6, S9, S10, S15 and S17 and the two S17 registry terms in one pull request, then runs `mhb check --lang vi`. Keep "tỉ" (tỉ số, hữu tỉ): all volumes already use it.
+
+### 2.2 indicator
+
+- D1 registry: "biến chỉ báo" (indicator variable). D1 uses it 23 times; P1 uses it once.
+- F1 registry: "hàm chỉ thị" (indicator function). P1 uses it 40 times, F1 9, D1 6.
+- P1 also writes "biến chỉ thị" 4 times.
+
+Recommendation: use "biến chỉ thị", so that the variable and the function share one word. Change the D1 registry term, the bold term in D1 Ch15 and the 24 uses in D1 and P1 in one pull request.
+
+### 2.3 number line
+
+- S1 registry: "tia số". It is used in S1 48, S2 59, S3 5 and S6 24.
+- "trục số" is used in S5 203, S6 107, S9 121, S10 158, S11 37, S17 27, S23 18 and in the university volumes.
+
+The Vietnamese school books use the two words for two objects: "tia số" is the ray from 0 (grades 1 to 3), and "trục số" is the full line with negative numbers.
+
+Recommendation: keep both. Add "trục số" to the registry as its own concept (home S10, where the negative numbers start). The school translator checks the 24 uses of "tia số" in S6, because S6 also uses "trục số" 107 times.
+
+### 2.4 function: "hàm" or "hàm số"
+
+- The school volumes write "hàm số", as the S17 registry does: "hàm số", "hàm số ngược", "đồ thị của hàm số".
+- The university volumes write "hàm", as the F1 registry does: "hàm", "hàm ngược", "đồ thị".
+
+This follows the Vietnamese books at each level.
+
+Recommendation: keep the split. Add "hàm", "hàm ngược" and "đồ thị của hàm" as forms of the S17 concepts. Then a university volume that links them does not need the school word.
+
+### 2.5 less than
+
+- "bé hơn": S1 22, S2 38, S3 9, S5 15, S6 2 (S1 registry).
+- "nhỏ hơn": 1328 uses in all volumes, including S2 27.
+
+Recommendation: keep "bé hơn" up to S3, as the primary books do, and use "nhỏ hơn" from S5 on. S2 should use one word only ("bé hơn"). The S5 and S6 uses of "bé hơn" should become "nhỏ hơn".
+
+### 2.6 slope
+
+- "hệ số góc" (registry, S14): 688 uses.
+- "độ dốc": S14 22, S11 9, S6 4, A1 3, D1 2, N1 2, N2 2.
+
+In S6, S11 and S14, "độ dốc" is the everyday word "steepness", of a road, a ramp or a line. S14 uses it on purpose to lead to "hệ số góc" ("độ dốc là hệ số góc"). In A1, D1, N1 and N2 it is the slope of a line on a plot.
+
+Recommendation: keep "độ dốc" for steepness as an everyday idea. Use "hệ số góc" when the text means the number $m$: the 9 uses in A1, D1, N1 and N2, and the S11 uses with a number, such as "cùng độ dốc $3$".
+
+### 2.7 place value
+
+- "giá trị theo hàng" (S1 registry): S1 4, S2 15.
+- "giá trị theo vị trí": S6 34, S15 3 (including the S15 section title).
+
+Recommendation: use the registry term. The school translator changes S6 and S15.
+
+### 2.8 long division
+
+- "phép chia nhiều chữ số" (S4 registry). There is no Vietnamese S4 yet.
+- "phép chia dài": F1 7, S17 6, S10 5, S6 1, D1 1.
+
+Recommendation: fix the term when the S4 terms are filled. If S4 keeps "phép chia nhiều chữ số", add "phép chia dài" as a form, because the later volumes divide polynomials and the word "nhiều chữ số" does not fit there.
+
+### 2.9 constant term
+
+- "hạng tử tự do" (S11 registry): S11 23, S15 37, S17 22.
+- "hệ số tự do": D1 19, A1 4, S17 5, S23 6, A2 1.
+- "số hạng tự do": A1 1, A2 2, S23 1.
+
+Recommendation: use "hạng tử tự do" for the term $a_0$ and "hệ số tự do" only where the text means the number $a_0$ as a coefficient (as in D1, where a generating function has a constant coefficient). Change the 4 uses of "số hạng tự do" to "hạng tử tự do".
+
+### 2.10 distributive law
+
+- "tính chất phân phối" (S11 registry): 109 uses in the school volumes.
+- "luật phân phối": F1 22, A1 3, A2 1, S15 2.
+
+In F1 the law is a law of sets and of logic.
+
+Recommendation: keep "luật phân phối" for sets and logic in F1, and use "tính chất phân phối" for numbers, polynomials and matrices (A1 3, A2 1, S15 2).
+
+### 2.11 rational function
+
+- "hàm phân thức" (S17 registry): S17 6.
+- "hàm hữu tỉ": N1 27, A2 2, A1 1, N2 1; "hàm số hữu tỉ": S17 1.
+
+Recommendation: keep "hàm phân thức" in S17, as in the school books, and add "hàm hữu tỉ" as a form for the university volumes. Change the one "hàm số hữu tỉ" in S17 to "hàm phân thức".
+
+### 2.12 factor theorem
+
+- "định lí về nghiệm và nhân tử" (S17 registry): S17 35.
+- "định lý nhân tử": S23 7, A2 2.
+
+Recommendation: S17 is the home, so S23 and A2 use the registry term. If the term is too long for S23, change the registry and S17 to "định lý nhân tử" in one pull request instead. Do not keep both.
+
+### 2.13 row reduction
+
+- "rút gọn hàng" (A1 registry): A1 21.
+- "khử hàng": A2 3.
+
+Recommendation: A2 uses the registry term.
+
+### 2.14 average speed
+
+- "vận tốc trung bình" (S9 registry): S9 60, N1 8, P1 2.
+- "tốc độ trung bình": S11 4.
+
+Recommendation: S11 uses the registry term.
+
+### 2.15 linear equation
+
+- "phương trình bậc nhất" (S11 registry): 135 uses in the school volumes.
+- "phương trình tuyến tính": A1 42, N1 12, N2 4 and others.
+
+A1 means an equation in $n$ unknowns. The school volumes mean one unknown.
+
+Recommendation: keep both. If A1 defines the term, register it as an A1 concept with "phương trình tuyến tính".
+
+### 2.16 product rule
+
+The English term names two concepts:
+
+- the counting rule, D1 registry "quy tắc nhân";
+- the rule for the derivative of a product, "quy tắc tích" in N1 26 and N2 20, which has no concept of its own.
+
+Recommendation: register the derivative rule as a concept homed in N1, with "quy tắc tích". No text change.
+
+### 2.17 closed curve in S23
+
+S23 writes "đường cong kín" 3 times. Recommendation: use the registry term "đường cong đóng".
+
+### 2.18 cosine in A2
+
+A2 writes "cosin" once. Recommendation: use "côsin" when the A2 translator next edits the chapter.
+
+## 3. Differences that stay
+
+- **irreducible.** P1 "xích tối giản" (Markov chains) and A2 "đa thức bất khả quy" are two concepts. The words follow the Vietnamese books of each field.
+- **remainder.** "số dư" (division of integers and of polynomials) and "phần dư" (the residual of least squares in A1 and the remainder of Taylor in N1) are different concepts.
+- **remainder theorem.** S17 "định lí Bézout" is the only use. F1 "định lý phần dư Trung Hoa" is the Chinese remainder theorem, a different theorem.
+- **module of software.** "mô-đun Lean" in A1 Ch2 notes and P1 Ch12 notes is a software module, not the modulus. It keeps the hyphen.
+- **lognormal.** P1 "phân phối lôga chuẩn" (8 uses) is the usual Vietnamese name. It stays.
+- **maps onto.** "ánh xạ lên" in N2 (2) and A2 (7) is the verb "maps onto", not the noun "toàn ánh".
+- **recursion.** N2 Ch11 "công thức truy hồi" names a recursion formula, not the registry concept "hệ thức truy hồi tuyến tính".
+- **geometric series.** "chuỗi hình học" is used the same way in D1, N1, N2 and P1. Many Vietnamese books write "chuỗi cấp số nhân". A change would touch 81 uses and the N1 registry term; decide it in a separate pull request, if at all.

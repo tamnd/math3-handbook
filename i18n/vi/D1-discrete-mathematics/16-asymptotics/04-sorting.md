@@ -102,10 +102,10 @@ Trường hợp xấu nhất chính xác là $C(n) = n \lceil \log_2 n \rceil - 
 
 ## Thời gian đo được
 
-Số phép so sánh dự đoán tốc độ tăng của thời gian. @fig:timing-plot đem dự đoán này ra thử. Chúng tôi chạy cả hai hàm Go trên các danh sách số ngẫu nhiên trên máy chủ của chúng tôi, từ 1000 đến 128 000 phần tử, và lấy thời gian nhỏ nhất trong năm lần chạy. Trên một thang logarit theo cả hai chiều, một thời gian $C n^e$ trở thành một đường thẳng có hệ số góc $e$, vì $\log t = \log C + e \log n$.
+Số phép so sánh dự đoán tốc độ tăng của thời gian. @fig:timing-plot đem dự đoán này ra thử. Chúng tôi chạy cả hai hàm Go trên các danh sách số ngẫu nhiên trên máy chủ của chúng tôi, từ 1000 đến 128 000 phần tử, và lấy thời gian nhỏ nhất trong năm lần chạy. Trên một thang lôgarit theo cả hai chiều, một thời gian $C n^e$ trở thành một đường thẳng có hệ số góc $e$, vì $\log t = \log C + e \log n$.
 
 ::: figure fig:timing-plot {fig=d1-timing-plot width=0.9}
-Thời gian đo được của sắp xếp chèn (các hình vuông) và sắp xếp trộn (các chấm) trên các danh sách ngẫu nhiên có độ dài $n$, trên một thang logarit theo cả hai chiều. Các đường màu xám là $c n^2$ và $c' n \log_2 n$, được khớp với số đo lớn nhất. Các hệ số góc khớp được là 2.09 và 0.98.
+Thời gian đo được của sắp xếp chèn (các hình vuông) và sắp xếp trộn (các chấm) trên các danh sách ngẫu nhiên có độ dài $n$, trên một thang lôgarit theo cả hai chiều. Các đường màu xám là $c n^2$ và $c' n \log_2 n$, được khớp với số đo lớn nhất. Các hệ số góc khớp được là 2.09 và 0.98.
 :::
 
 Hệ số góc của sắp xếp chèn gần bằng 2, như số đếm $\Theta(n^2)$ dự đoán. Sắp xếp trộn cho một hệ số góc gần bằng 1. Thừa số $\log_2 n$ tăng từ 10 đến 17 trên khoảng này, quá chậm để thấy được trong một hệ số góc, và các chương trình khác trên máy chủ làm nhiễu các lần chạy ngắn. Tại $n = 128\,000$, sắp xếp chèn mất 3.9 giây và sắp xếp trộn mất 0.06 giây. Với một triệu phần tử, sắp xếp trộn mất 0.42 giây và sắp xếp chèn mất 6 phút 54 giây.

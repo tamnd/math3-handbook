@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-N1 đã định nghĩa sin và cosin bằng chuỗi lũy thừa (@def:sin, @def:cos), và số $\pi$ là hai lần không điểm dương đầu tiên của cosin (@def:pi). Ở trường phổ thông, $\pi$ là tỉ số giữa chu vi của một đường tròn và đường kính của nó, và một góc tính bằng radian là một độ dài cung. N1 đã hứa rằng hai cách nhìn này khớp nhau. Với độ dài cung, giờ ta có thể chứng minh điều đó.
+N1 đã định nghĩa sin và côsin bằng chuỗi lũy thừa (@def:sin, @def:cos), và số $\pi$ là hai lần không điểm dương đầu tiên của côsin (@def:pi). Ở trường phổ thông, $\pi$ là tỉ số giữa chu vi của một đường tròn và đường kính của nó, và một góc tính bằng radian là một độ dài cung. N1 đã hứa rằng hai cách nhìn này khớp nhau. Với độ dài cung, giờ ta có thể chứng minh điều đó.
 
 ::: proposition prop:circle-arc-length (Độ dài cung trên đường tròn đơn vị)
 Với $0 \le \theta \le 2\pi$, cung của đường tròn đơn vị $\mathbf{c}(t) = (\cos t, \sin t)$, $0 \le t \le \theta$, từ $(1, 0)$ đến $(\cos\theta, \sin\theta)$ có độ dài $\theta$. Đặc biệt, đường tròn đơn vị có chu vi $2\pi$.

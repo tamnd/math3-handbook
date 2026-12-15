@@ -93,7 +93,7 @@ return x, nil
 @fig:cramer-cost cho thời gian chạy của ba phương pháp trên các ma trận ngẫu nhiên. Khai triển theo phần bù đại số cần 20 giây với $n = 11$, và với $n = 15$ nó sẽ cần khoảng một tuần. Quy tắc Cramer với định thức tính bằng phép khử tăng nhanh hơn phép khử một lũy thừa của $n$, và với $n = 256$ nó chậm hơn khoảng 260 lần. Còn một lý do thứ hai để không dùng quy tắc này. Khi có sai số làm tròn, nghiệm do nó tính ra có thể để lại phần dư $A\mathbf{x} - \mathbf{b}$ lớn hơn nhiều so với nghiệm của phép khử có chọn trụ một phần, ngay cả với $n = 2$ [@higham2002, Chapter 1].
 
 ::: figure fig:cramer-cost {fig=a1-cramer-cost width=0.9}
-Thời gian giải $A\mathbf{x} = \mathbf{b}$ với ma trận ngẫu nhiên cỡ $n \times n$, viết bằng Go chạy trên một lõi, theo thang logarit. Khai triển theo phần bù đại số chỉ tính $\det A$, tăng như $n!$, và cần 20 giây với $n = 11$. Quy tắc Cramer với định thức tính bằng phép khử tăng như $n^4$, còn phép khử kèm thế ngược tăng như $n^3$; các đường nét đứt có các hệ số góc này.
+Thời gian giải $A\mathbf{x} = \mathbf{b}$ với ma trận ngẫu nhiên cỡ $n \times n$, viết bằng Go chạy trên một lõi, theo thang lôgarit. Khai triển theo phần bù đại số chỉ tính $\det A$, tăng như $n!$, và cần 20 giây với $n = 11$. Quy tắc Cramer với định thức tính bằng phép khử tăng như $n^4$, còn phép khử kèm thế ngược tăng như $n^3$; các đường nét đứt có các hệ số góc này.
 :::
 
 Giá trị của quy tắc Cramer và của ma trận phụ hợp nằm ở các chứng minh và các trường hợp nhỏ. Chúng cho thấy $A^{-1}$ và nghiệm phụ thuộc liên tục vào các phần tử tại những chỗ $\det A \neq 0$, và chúng cho đáp số chính xác cho các hệ $2 \times 2$ và $3 \times 3$ có chứa chữ.

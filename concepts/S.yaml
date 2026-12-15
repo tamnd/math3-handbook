@@ -2533,13 +2533,13 @@
 - id: origin
   term:
     en: origin
-    vi: gốc toạ độ
+    vi: gốc tọa độ
   home: S8/05-points-on-a-grid/01-pog-across-up
   prerequisites: [number-line, point]
 - id: coordinates
   term:
     en: coordinates
-    vi: toạ độ
+    vi: tọa độ
   forms:
     en: [coordinate]
   home: S8/05-points-on-a-grid/01-pog-across-up

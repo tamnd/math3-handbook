@@ -101,8 +101,8 @@ Một hình lập phương của lưới gặp $D$ nhưng không nằm trong $W$
 
 Định lý hữu ích nhất khi miền có một mô tả đơn giản theo các biến mới, ngay cả khi hàm dưới dấu tích phân không trở nên đơn giản hơn.
 
-::: example ex:cov-hyperbolas (Một miền giữa các hyperbol)
-Cho $E$ là miền trong góc phần tư thứ nhất nằm giữa các hyperbol $xy = 1$ và $xy = 2$ và giữa các đường thẳng $y = x$ và $y = 2x$. Theo các biến mới $u = xy$ và $v = y/x$, nó là hình vuông $D = [1, 2]^2$. Giải ra các biến cũ: $uv = y^2$ và $u/v = x^2$, nên
+::: example ex:cov-hyperbolas (Một miền giữa các hypebol)
+Cho $E$ là miền trong góc phần tư thứ nhất nằm giữa các hypebol $xy = 1$ và $xy = 2$ và giữa các đường thẳng $y = x$ và $y = 2x$. Theo các biến mới $u = xy$ và $v = y/x$, nó là hình vuông $D = [1, 2]^2$. Giải ra các biến cũ: $uv = y^2$ và $u/v = x^2$, nên
 $$ \boldsymbol{\Phi}(u, v) = \big( \sqrt{u/v}, \ \sqrt{uv} \big) , $$
 là một vi phôi từ góc phần tư mở $u, v > 0$ lên góc phần tư mở $x, y > 0$, với ánh xạ ngược $(x, y) \mapsto (xy, y/x)$. Tìm định thức Jacobi của ánh xạ ngược và dùng sự kiện hai định thức có tích bằng 1 thì dễ hơn:
 $$ \frac{\partial(u, v)}{\partial(x, y)} = \det \begin{bmatrix} y & x \\ -y/x^2 & 1/x \end{bmatrix} = \frac{y}{x} + \frac{y}{x} = 2v , \qquad \frac{\partial(x, y)}{\partial(u, v)} = \frac{1}{2v} . $$

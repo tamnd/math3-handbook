@@ -65,7 +65,7 @@ $$ e = \sum_{k=0}^{\infty} \frac{1}{k!} = 1 + 1 + \frac{1}{2} + \frac{1}{6} + \f
 và chuỗi này cho mười chữ số thập phân chỉ với 14 số hạng. Chương 4 đã dùng chuỗi này làm ví dụ về một chuỗi hội tụ.
 
 ::: remark rem:cpl-e-closed-form (Những gì ta chưa dùng)
-Ta chưa dùng tính chất nào của hàm mũ hay hàm logarit. Ở đây số $e$ được định nghĩa là một giới hạn, và sự tồn tại của nó dựa vào tính đầy đủ. Các chương sau định nghĩa $\exp$ và $\ln$, và chứng minh rằng $e = \exp(1)$ và $(1 + x/n)^n \to e^x$ với mọi số thực $x$. @exr:cpl-e-variants xét một vài trường hợp riêng ngay bây giờ.
+Ta chưa dùng tính chất nào của hàm mũ hay hàm lôgarit. Ở đây số $e$ được định nghĩa là một giới hạn, và sự tồn tại của nó dựa vào tính đầy đủ. Các chương sau định nghĩa $\exp$ và $\ln$, và chứng minh rằng $e = \exp(1)$ và $(1 + x/n)^n \to e^x$ với mọi số thực $x$. @exr:cpl-e-variants xét một vài trường hợp riêng ngay bây giờ.
 :::
 
 ::: check chk:cpl-number-e

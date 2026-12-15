@@ -43,7 +43,7 @@ $$ f(1, 1) = -4, \qquad f(-1, -1) = 4, \qquad f(1, -1) = f(-1, 1) = 0 . $$
 Không điểm nào trong bốn điểm này là cực trị toàn cục: $f(x, 0) = x^3 - 3x$ dần tới $\infty$ khi $x \to \infty$ và dần tới $-\infty$ khi $x \to -\infty$.
 :::
 
-Các đường mức giúp phân biệt các loại điểm tới hạn. Gần một cực tiểu hay cực đại địa phương, chúng là những đường cong kín nhỏ bao quanh điểm đó. Gần hai điểm còn lại, đường mức đi qua điểm đó tự cắt, và bốn miền giữa các nhánh của nó lần lượt nằm trên và dưới giá trị tới hạn.
+Các đường mức giúp phân biệt các loại điểm tới hạn. Gần một cực tiểu hay cực đại địa phương, chúng là những đường cong đóng nhỏ bao quanh điểm đó. Gần hai điểm còn lại, đường mức đi qua điểm đó tự cắt, và bốn miền giữa các nhánh của nó lần lượt nằm trên và dưới giá trị tới hạn.
 
 ::: example ex:ext-box (Chiếc hộp có diện tích bề mặt nhỏ nhất)
 Một chiếc hộp hở, không có nắp, có thể tích 32. Đáy của nó có kích thước $x$ nhân $y$, và chiều cao của nó là $z = 32/(xy)$. Diện tích của đáy và bốn mặt bên là

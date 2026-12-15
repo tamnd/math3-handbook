@@ -92,7 +92,7 @@ $$ \int_0^{2\pi} 2\left|\cos\tfrac{\theta}{2}\right| d\theta = 4\int_0^{\pi} |\c
 :::
 
 ::: solution exr:cur-circle-lean
-Đạo hàm của một cặp là cặp các đạo hàm, và Mathlib có đạo hàm của cosin và sin:
+Đạo hàm của một cặp là cặp các đạo hàm, và Mathlib có đạo hàm của côsin và sin:
 
 ```lean
 example (t : ℝ) :

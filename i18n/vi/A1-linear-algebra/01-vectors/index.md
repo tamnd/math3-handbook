@@ -26,4 +26,4 @@ Học xong chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Bạn cần phần đại số tọa độ trong mặt phẳng ở phổ thông, định lý Pythagoras, định lý cosin trong tam giác, và cách giải hệ hai [[linear-equation>|phương trình tuyến tính]] hai ẩn. Từ tập sách đồng hành về chứng minh, chương này dùng ngôn ngữ [[set>|tập hợp]], như $\{\, x \mid \dots \,\}$, và có một chỗ ta đọc vectơ có $n$ thành phần như một [[function>]] trên $\{1, \dots, n\}$.
+Bạn cần phần đại số tọa độ trong mặt phẳng ở phổ thông, định lý Pythagoras, định lý côsin trong tam giác, và cách giải hệ hai [[linear-equation>|phương trình tuyến tính]] hai ẩn. Từ tập sách đồng hành về chứng minh, chương này dùng ngôn ngữ [[set>|tập hợp]], như $\{\, x \mid \dots \,\}$, và có một chỗ ta đọc vectơ có $n$ thành phần như một [[function>]] trên $\{1, \dots, n\}$.

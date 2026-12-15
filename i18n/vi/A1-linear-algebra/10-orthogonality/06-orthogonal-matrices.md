@@ -45,7 +45,7 @@ $$ (Q\mathbf{x}) \cdot (Q\mathbf{y}) = \tfrac12\left(\lVert Q(\mathbf{x} + \math
 Điều 4 suy ra điều 1: phần tử $(i, j)$ của $Q^{\mathsf T}Q$ là $(Q\mathbf{e}_i) \cdot (Q\mathbf{e}_j) = \mathbf{e}_i \cdot \mathbf{e}_j$, bằng 1 khi $i = j$ và bằng 0 trong các trường hợp còn lại.
 :::
 
-Theo điều 4, một ma trận trực giao cũng giữ nguyên góc, vì cosin của một góc là thương của một tích vô hướng cho các độ dài. Theo điều 2, các hàng của một ma trận trực giao cũng trực chuẩn. Điều này không dễ thấy từ các phần tử: với ví dụ $3 \times 3$ ở trên, các hàng lại chính là các cột, nhưng với phép quay một góc $30^\circ$ thì hàng và cột khác nhau, và cả hai đều trực chuẩn.
+Theo điều 4, một ma trận trực giao cũng giữ nguyên góc, vì côsin của một góc là thương của một tích vô hướng cho các độ dài. Theo điều 2, các hàng của một ma trận trực giao cũng trực chuẩn. Điều này không dễ thấy từ các phần tử: với ví dụ $3 \times 3$ ở trên, các hàng lại chính là các cột, nhưng với phép quay một góc $30^\circ$ thì hàng và cột khác nhau, và cả hai đều trực chuẩn.
 
 ::: proposition prop:orth-matrix-group (Tích, nghịch đảo và định thức)
 Cho $Q$, $Q_1$ và $Q_2$ là các ma trận trực giao cỡ $n \times n$. Khi đó $Q_1Q_2$ và $Q^{-1} = Q^{\mathsf T}$ là các ma trận trực giao, và $\det Q = 1$ hoặc $\det Q = -1$.
@@ -73,7 +73,7 @@ với một góc $\theta$ nào đó. Dạng thứ nhất là phép quay một g�
 ::: proof
 Cột thứ nhất là một vectơ đơn vị, nên nó bằng $(\cos\theta, \sin\theta)$ với một $\theta$ nào đó. Cột thứ hai là một vectơ đơn vị trực giao với cột thứ nhất. Theo @thm:complement, các vectơ trực giao với $(\cos\theta, \sin\theta)$ lập thành một đường thẳng, đường thẳng đi qua $(-\sin\theta, \cos\theta)$, và hai vectơ đơn vị trên đó là $\pm(-\sin\theta, \cos\theta)$. Chúng cho hai ma trận, với các định thức $\cos^2\theta + \sin^2\theta = 1$ và $-\cos^2\theta - \sin^2\theta = -1$.
 
-Với ma trận thứ hai $F$, đặt $\mathbf{u} = (\cos\frac\theta2, \sin\frac\theta2)$ và $\mathbf{u}' = (-\sin\frac\theta2, \cos\frac\theta2)$. Các công thức cosin và sin của $\theta - \frac\theta2$ cho $F\mathbf{u} = \mathbf{u}$ và $F\mathbf{u}' = -\mathbf{u}'$. Vậy $F$ giữ nguyên đường thẳng của $\mathbf{u}$ và lật ngược đường thẳng trực giao với nó, và đó chính là phép đối xứng qua đường thẳng của $\mathbf{u}$.
+Với ma trận thứ hai $F$, đặt $\mathbf{u} = (\cos\frac\theta2, \sin\frac\theta2)$ và $\mathbf{u}' = (-\sin\frac\theta2, \cos\frac\theta2)$. Các công thức côsin và sin của $\theta - \frac\theta2$ cho $F\mathbf{u} = \mathbf{u}$ và $F\mathbf{u}' = -\mathbf{u}'$. Vậy $F$ giữ nguyên đường thẳng của $\mathbf{u}$ và lật ngược đường thẳng trực giao với nó, và đó chính là phép đối xứng qua đường thẳng của $\mathbf{u}$.
 :::
 
 ::: figure fig:orthogonal-maps {fig=a1-orthogonal-maps width=0.95}

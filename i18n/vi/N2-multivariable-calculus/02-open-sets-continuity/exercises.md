@@ -43,7 +43,7 @@ Xác định tập nào trong các tập sau của $\mathbb{R}^2$ là lồi và 
 
 1. Hình vuông đóng $[0, 1]^2$.
 2. Hợp của hai trục $\{(x, y) : xy = 0\}$.
-3. Hyperbol $\{(x, y) : xy = 1\}$.
+3. Hypebol $\{(x, y) : xy = 1\}$.
 4. Mặt phẳng bỏ đi hình tròn đơn vị đóng.
 :::
 

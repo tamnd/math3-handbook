@@ -52,7 +52,7 @@ Cố định $k$, và cho $n > k$. Vì $p_n \to 0$, ta cũng có thể lấy $n$
 $$ \binom{n}{k} p_n^k (1 - p_n)^{n-k} = \frac{n (n-1) \cdots (n - k + 1)}{n^k} \cdot \frac{(n p_n)^k}{k!} \cdot (1 - p_n)^{n} \cdot (1 - p_n)^{-k} . $$
 Thừa số thứ nhất là tích của $k$ tỉ số $(n - i)/n$, và mỗi tỉ số tiến tới 1. Thừa số thứ hai tiến tới $\lambda^k / k!$. Thừa số cuối tiến tới 1, vì $p_n \to 0$ và $k$ cố định. Còn lại cần chứng minh $(1 - p_n)^n \to e^{-\lambda}$.
 
-Hàm logarit lõm, nên $\log y \le y - 1$ với $y > 0$. Với $y = 1 - x$ và với $y = 1/(1 - x)$, điều này cho, với $0 \le x \le \frac12$,
+Hàm lôgarit lõm, nên $\log y \le y - 1$ với $y > 0$. Với $y = 1 - x$ và với $y = 1/(1 - x)$, điều này cho, với $0 \le x \le \frac12$,
 $$ -x - 2x^2 \le -\frac{x}{1 - x} \le \log(1 - x) \le -x . $$
 Bất đẳng thức bên trái đúng vì $\frac{x}{1-x} = x + \frac{x^2}{1 - x}$ và $\frac{1}{1-x} \le 2$. Đặt $x = p_n$ và nhân với $n$:
 $$ -n p_n - 2 (n p_n) p_n \le n \log(1 - p_n) \le -n p_n . $$
@@ -62,7 +62,7 @@ Cả hai cận đều tiến tới $-\lambda$, vì $n p_n \to \lambda$ và $p_n 
 Với $p_n = \lambda / n$, giới hạn $(1 - \lambda/n)^n \to e^{-\lambda}$ chính là giới hạn $(1 + x/n)^n \to e^x$ của giáo trình giải tích (@prop:elem-exp-limit). Chứng minh ở trên đúng với mọi dãy thỏa $n p_n \to \lambda$. @fig:dl-poisson-limit cho thấy các phân phối nhị thức tiến tới giới hạn nhanh như thế nào.
 
 ::: figure fig:dl-poisson-limit {fig=p1-poisson-limit width=1}
-Các phân phối nhị thức $\operatorname{Bin}(n, 2/n)$ tiến tới $\operatorname{Poisson}(2)$. (a) Các xác suất với $k = 0, \ldots, 7$: $\operatorname{Poisson}(2)$ (cột) và $\operatorname{Bin}(n, 2/n)$ với $n = 10$ và $n = 50$ (chấm). (b) Khoảng cách $\frac12 \sum_k |\mathbb{P}(X_n = k) - \mathbb{P}(X = k)|$ theo $n$, trên các thang logarit. Nó giảm như $1/n$.
+Các phân phối nhị thức $\operatorname{Bin}(n, 2/n)$ tiến tới $\operatorname{Poisson}(2)$. (a) Các xác suất với $k = 0, \ldots, 7$: $\operatorname{Poisson}(2)$ (cột) và $\operatorname{Bin}(n, 2/n)$ với $n = 10$ và $n = 50$ (chấm). (b) Khoảng cách $\frac12 \sum_k |\mathbb{P}(X_n = k) - \mathbb{P}(X = k)|$ theo $n$, trên các thang lôgarit. Nó giảm như $1/n$.
 :::
 
 Khoảng cách trong hình (b) là 0.052 với $n = 10$, 0.0093 với $n = 50$ và 0.0009 với $n = 500$. Năm 1960, Lucien Le Cam chứng minh một cận đúng với mọi $n$: khoảng cách không vượt quá $n p_n^2$ [@lecam1960]. Ta không chứng minh cận đó ở đây.

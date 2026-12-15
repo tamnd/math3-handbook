@@ -34,7 +34,7 @@ Với ví dụ xuyên suốt, $n = 3$, phép khử dùng $2 \cdot 3 \cdot 19/6 =
 @fig:elimination-cost đặt số đếm bên cạnh một phép đo. Khung bên phải cho thấy thời gian hàm Go `Solve` trong phần ví dụ cần để giải các hệ ngẫu nhiên cỡ $n \times n$, đo trên một nhân của một máy chủ mà các tác vụ khác cũng đang dùng. Từ $n = 400$ đến $n = 800$, thời gian tăng từ 0.12 lên 1.07 giây, gấp khoảng 9 lần. Tại $n = 800$, số đếm là $3.4 \times 10^8$ phép tính, nên máy thực hiện khoảng $3 \times 10^8$ phép tính mỗi giây. Các thủ tục thư viện sắp xếp công việc theo cấu trúc bộ nhớ của máy thực hiện cùng số phép tính đó nhanh hơn nhiều lần; chúng không thay đổi được bậc ba.
 
 ::: figure fig:elimination-cost {fig=a1-elimination-cost width=0.8}
-Chi phí giải $n$ phương trình bằng phép khử và thế ngược, trên thang logarit. (a) Số phép tính chính xác, $(n - 1)n(4n + 7)/6 + n^2$, là các chấm, và $\frac{2}{3}n^3$ là đường thẳng. (b) Thời gian đo được của hàm Go `Solve` trên một máy chủ dùng chung, so với một đường thẳng có hệ số góc 3: tăng $n$ gấp đôi thì thời gian tăng khoảng 8 lần.
+Chi phí giải $n$ phương trình bằng phép khử và thế ngược, trên thang lôgarit. (a) Số phép tính chính xác, $(n - 1)n(4n + 7)/6 + n^2$, là các chấm, và $\frac{2}{3}n^3$ là đường thẳng. (b) Thời gian đo được của hàm Go `Solve` trên một máy chủ dùng chung, so với một đường thẳng có hệ số góc 3: tăng $n$ gấp đôi thì thời gian tăng khoảng 8 lần.
 :::
 
 ## Số học chính xác

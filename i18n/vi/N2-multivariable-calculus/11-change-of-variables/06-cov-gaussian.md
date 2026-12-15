@@ -19,7 +19,7 @@ $$ \int_{\mathbb{R}^n} e^{-\lVert \mathbf{x} \rVert^2} \, d\mathbf{x} = \pi^{n/2
 
 ## Dạng xác định dương
 
-Cho $A$ là một ma trận đối xứng cỡ $n \times n$. Dạng toàn phương $\mathbf{x} \cdot A\mathbf{x}$ là xác định dương nếu $\mathbf{x} \cdot A\mathbf{x} > 0$ với mọi $\mathbf{x} \ne \mathbf{0}$. Theo định lý phổ của A1 (@thm:spectral-real), $A = Q \Lambda Q^{\mathsf{T}}$ với một ma trận trực giao $Q$ và một ma trận chéo $\Lambda$ gồm các giá trị riêng $\lambda_1, \dots, \lambda_n$. Dạng toàn phương xác định dương khi và chỉ khi mọi $\lambda_i > 0$, và khi đó $\det A = \lambda_1 \cdots \lambda_n > 0$.
+Cho $A$ là một ma trận đối xứng cỡ $n \times n$. Dạng toàn phương $\mathbf{x} \cdot A\mathbf{x}$ là xác định dương nếu $\mathbf{x} \cdot A\mathbf{x} > 0$ với mọi $\mathbf{x} \ne \mathbf{0}$. Theo định lý phổ của A1 (@thm:spectral-real), $A = Q \Lambda Q^{\mathsf{T}}$ với một ma trận trực giao $Q$ và một ma trận chéo $\Lambda$ gồm các trị riêng $\lambda_1, \dots, \lambda_n$. Dạng toàn phương xác định dương khi và chỉ khi mọi $\lambda_i > 0$, và khi đó $\det A = \lambda_1 \cdots \lambda_n > 0$.
 
 ::: proposition prop:gaussian-integral-rn (Tích phân Gauss trong $\mathbb{R}^n$)
 Cho $A$ là một ma trận đối xứng xác định dương cỡ $n \times n$. Khi đó
@@ -37,7 +37,7 @@ Các hình hộp bình hành $B(Q_a)$ lớn dần theo $a$ và lấp đầy $\ma
 @fig:cov-ellipse-area cho thấy phép đổi biến với $n = 2$. Các tập mức của $\mathbf{x} \cdot A\mathbf{x}$ là các elip, với các trục dọc theo các vectơ riêng của $A$. Ánh xạ $B$ biến các đường tròn thành các elip đó, và hệ số $1/\sqrt{\det A}$ là diện tích của elip $\mathbf{x} \cdot A\mathbf{x} \le 1$ chia cho $\pi$.
 
 ::: figure fig:cov-ellipse-area {fig=n2-ellipse-area width=0.85}
-Dạng toàn phương $x^2 + xy + y^2 = \mathbf{x} \cdot A\mathbf{x}$ với $A = \begin{bmatrix} 1 & 1/2 \\ 1/2 & 1 \end{bmatrix}$. (a) Các đường tròn $\lVert \mathbf{u} \rVert = 0.5, 1, 1.5$ trong mặt phẳng $\mathbf{u}$. (b) Ảnh của chúng qua $B = Q\Lambda^{-1/2}$ là các đường mức $x^2 + xy + y^2 = 0.25, 1, 2.25$. Các giá trị riêng là $\frac32$ theo hướng $(1, 1)$ và $\frac12$ theo hướng $(1, -1)$, nên các elip dài theo hướng $(1, -1)$. Elip được tô $x^2 + xy + y^2 \le 1$ có diện tích $\pi/\sqrt{\det A} = 2\pi/\sqrt3 \approx 3.628$.
+Dạng toàn phương $x^2 + xy + y^2 = \mathbf{x} \cdot A\mathbf{x}$ với $A = \begin{bmatrix} 1 & 1/2 \\ 1/2 & 1 \end{bmatrix}$. (a) Các đường tròn $\lVert \mathbf{u} \rVert = 0.5, 1, 1.5$ trong mặt phẳng $\mathbf{u}$. (b) Ảnh của chúng qua $B = Q\Lambda^{-1/2}$ là các đường mức $x^2 + xy + y^2 = 0.25, 1, 2.25$. Các trị riêng là $\frac32$ theo hướng $(1, 1)$ và $\frac12$ theo hướng $(1, -1)$, nên các elip dài theo hướng $(1, -1)$. Elip được tô $x^2 + xy + y^2 \le 1$ có diện tích $\pi/\sqrt{\det A} = 2\pi/\sqrt3 \approx 3.628$.
 :::
 
 ::: example ex:cov-gauss-2d (Một hàm Gauss trong mặt phẳng)
@@ -55,7 +55,7 @@ $$ \frac{1}{(2\pi)^{n/2} \sqrt{\det\Sigma}} \exp\Big( -\frac12 (\mathbf{x} - \bo
 có tích phân bằng 1. Đó là hàm mật độ của phân phối chuẩn trên $\mathbb{R}^n$ với kỳ vọng $\boldsymbol{\mu}$ và ma trận hiệp phương sai $\Sigma$. Với $n = 1$ và $\Sigma = (\sigma^2)$, đó là hàm mật độ $\frac{1}{\sigma\sqrt{2\pi}} e^{-(x - \mu)^2 / (2\sigma^2)}$ của P1. Thừa số $\sqrt{\det\Sigma}$ là hệ số thể tích của ánh xạ tuyến tính biến một vectơ chuẩn tắc thành vectơ này.
 
 ::: pitfall pit:cov-gauss-positive
-Công thức cần $A$ xác định dương. Nếu một giá trị riêng bằng 0 hoặc âm, hàm dưới dấu tích phân không dần tới 0 dọc theo vectơ riêng tương ứng, và tích phân bằng vô cùng. Chẳng hạn, $x^2 + 3xy + y^2$ có ma trận với $\det A = 1 - \frac94 < 0$, và @eq:cov-gauss-rn sẽ phải lấy căn bậc hai của một số âm. Dọc theo đường thẳng $y = -x$, dạng toàn phương bằng $-x^2$, và hàm dưới dấu tích phân tăng lên.
+Công thức cần $A$ xác định dương. Nếu một trị riêng bằng 0 hoặc âm, hàm dưới dấu tích phân không dần tới 0 dọc theo vectơ riêng tương ứng, và tích phân bằng vô cùng. Chẳng hạn, $x^2 + 3xy + y^2$ có ma trận với $\det A = 1 - \frac94 < 0$, và @eq:cov-gauss-rn sẽ phải lấy căn bậc hai của một số âm. Dọc theo đường thẳng $y = -x$, dạng toàn phương bằng $-x^2$, và hàm dưới dấu tích phân tăng lên.
 :::
 
 ::: check chk:cov-gaussian

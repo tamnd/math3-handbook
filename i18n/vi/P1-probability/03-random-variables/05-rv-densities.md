@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ném một phi tiêu vào một tấm bia tròn bán kính 1, sao cho điểm trúng đều trên hình tròn, và gọi $R$ là khoảng cách từ điểm đó đến tâm. Mỗi giá trị riêng lẻ của $R$ có xác suất 0, nên hàm khối xác suất không giúp được gì. Nhưng một khoảng ngắn thì có xác suất. Phi tiêu rơi cách tâm không quá $r$ khi nó rơi vào hình tròn bán kính $r$, nên $F_R(r) = \frac{\pi r^2}{\pi} = r^2$ với $0 \le r \le 1$. Vành mỏng giữa hai bán kính $r$ và $r + h$ có xác suất
+Ném một phi tiêu vào một tấm bia tròn bán kính 1, sao cho điểm trúng đều trên hình tròn, và gọi $R$ là khoảng cách từ điểm đó đến tâm. Mỗi trị riêng lẻ của $R$ có xác suất 0, nên hàm khối xác suất không giúp được gì. Nhưng một khoảng ngắn thì có xác suất. Phi tiêu rơi cách tâm không quá $r$ khi nó rơi vào hình tròn bán kính $r$, nên $F_R(r) = \frac{\pi r^2}{\pi} = r^2$ với $0 \le r \le 1$. Vành mỏng giữa hai bán kính $r$ và $r + h$ có xác suất
 $$ F_R(r + h) - F_R(r) = 2rh + h^2 \approx 2r \cdot h . $$
 Vậy gần $r$, xác suất vào khoảng $2r$ trên một đơn vị độ dài. Hàm $f(r) = 2r$ là một mật độ của xác suất, giống như khối lượng trên một đơn vị độ dài là mật độ của một sợi dây. Khi đó một xác suất là một tích phân của mật độ, cũng như một khối lượng.
 

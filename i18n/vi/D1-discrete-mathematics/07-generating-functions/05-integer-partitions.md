@@ -110,7 +110,7 @@ $$ p(n) \approx \frac{1}{4n\sqrt{3}} \, e^{\pi \sqrt{2n/3}} , $$
 theo nghĩa thương của hai vế tiến tới 1. @fig:gf-partition-growth so sánh hai vế. Với $n = 1000$, thương xấp xỉ $0.986$.
 
 ::: figure fig:gf-partition-growth {fig=d1-partition-growth width=0.85}
-Các số phân hoạch $p(n)$ với $n \le 200$, trên thang logarit, dưới dạng các chấm. Đường cong là ước lượng của Hardy và Ramanujan. Thương của $p(n)$ với ước lượng nằm giữa 0.9 và 1 khi $100 \le n \le 200$ và tiến tới 1.
+Các số phân hoạch $p(n)$ với $n \le 200$, trên thang lôgarit, dưới dạng các chấm. Đường cong là ước lượng của Hardy và Ramanujan. Thương của $p(n)$ với ước lượng nằm giữa 0.9 và 1 khi $100 \le n \le 200$ và tiến tới 1.
 :::
 
 ::: check chk:gf-partitions

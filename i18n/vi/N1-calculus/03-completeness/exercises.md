@@ -116,7 +116,7 @@ Cho $a_n \ge 0$ và $q = \limsup \sqrt[n]{a_n}$, với $q$ hữu hạn.
 :::
 
 ::: exercise exr:cpl-sin-n-dense {level=4 source=hardy2008}
-Chứng minh mọi số $y \in [-1, 1]$ đều là giới hạn của một dãy con của $(\sin n)$. Nói riêng, $\limsup \sin n = 1$ và $\liminf \sin n = -1$. Bạn được dùng kết quả $\pi$ là số vô tỉ, được chứng minh ở Chương 16. Bước chính là một trường hợp của định lý Kronecker năm 1884 [@hardy2008, Chapter 23]: các số $n - 2\pi m$, với các số nguyên $n \ge 1$ và $m$, đến gần tùy ý mọi số thực. Hãy bắt đầu bằng nguyên lý Dirichlet: trong các phần lẻ của $k / (2\pi)$ với $k = 1, \dots, N + 1$, có hai số cách nhau không quá $1/N$.
+Chứng minh mọi số $y \in [-1, 1]$ đều là giới hạn của một dãy con của $(\sin n)$. Nói riêng, $\limsup \sin n = 1$ và $\liminf \sin n = -1$. Bạn được dùng kết quả $\pi$ là số vô tỉ, được chứng minh ở Chương 16. Bước chính là một trường hợp của định lý Kronecker năm 1884 [@hardy2008, Chapter 23]: các số $n - 2\pi m$, với các số nguyên $n \ge 1$ và $m$, đến gần tùy ý mọi số thực. Hãy bắt đầu bằng nguyên lý chuồng bồ câu: trong các phần lẻ của $k / (2\pi)$ với $k = 1, \dots, N + 1$, có hai số cách nhau không quá $1/N$.
 :::
 
 ## Cùng trao đổi

@@ -30,7 +30,7 @@ Số $\lambda$ nhỏ nhất như vậy là [chu kỳ]{.idx} của bộ sinh từ
 
 ## Bộ sinh đồng dư tuyến tính
 
-Các bộ sinh đầu tiên trên máy tính điện tử là phương pháp bình phương giữa của John von Neumann và các bộ sinh đồng dư tuyến tính của Derrick Lehmer (1949) [@vonneumann1951; @lehmer1951]. Loại thứ hai là mô hình cho nhiều bộ sinh về sau. Cố định một mô-đun $m$, một hệ số nhân $a$ và một số gia $c$, và đặt
+Các bộ sinh đầu tiên trên máy tính điện tử là phương pháp bình phương giữa của John von Neumann và các bộ sinh đồng dư tuyến tính của Derrick Lehmer (1949) [@vonneumann1951; @lehmer1951]. Loại thứ hai là mô hình cho nhiều bộ sinh về sau. Cố định một môđun $m$, một hệ số nhân $a$ và một số gia $c$, và đặt
 $$ x_{k+1} = (a x_k + c) \bmod m , \qquad u_k = \frac{x_k}{m} . $$ {#eq:sim-lcg}
 Trạng thái là số nguyên $x_k \in \{0, 1, \dots, m - 1\}$, nên chu kỳ không quá $m$.
 

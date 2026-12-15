@@ -68,7 +68,7 @@ trong đó các số $c_1, c_2$ được xác định bởi $a_0$ và $a_1$.
 Các trị riêng $r_1 \neq r_2$ phân biệt, nên theo @cor:distinct-eigenvalues, $(r_1, 1)$ và $(r_2, 1)$ lập thành một cơ sở gồm các vectơ riêng. Theo @prop:eig-recurrence, $\mathbf{u}_k = c_1 r_1^k(r_1, 1) + c_2 r_2^k(r_2, 1)$ với các số $c_1, c_2$ nào đó. Thành phần thứ hai là $a_k$. Với $k = 0$ và $k = 1$, công thức cho $c_1 + c_2 = a_0$ và $c_1 r_1 + c_2 r_2 = a_1$, một hệ có nghiệm duy nhất vì $r_1 \neq r_2$.
 :::
 
-Nếu các nghiệm là số phức, công thức vẫn đúng với $c_1, c_2$ phức, và @sec:complex-eigenvalues biến nó thành một công thức thực với sin và cosin.
+Nếu các nghiệm là số phức, công thức vẫn đúng với $c_1, c_2$ phức, và @sec:complex-eigenvalues biến nó thành một công thức thực với sin và côsin.
 
 ::: example ex:eig-two-term (Một hệ thức truy hồi khác)
 Giải $a_{k+2} = a_{k+1} + 2a_k$ với $a_0 = 0$ và $a_1 = 1$. Phương trình $\lambda^2 - \lambda - 2 = (\lambda - 2)(\lambda + 1) = 0$ có các nghiệm 2 và $-1$. Vậy $a_k = c_1 2^k + c_2(-1)^k$. Giá trị ban đầu cho $c_1 + c_2 = 0$ và $2c_1 - c_2 = 1$, nên $c_1 = 1/3$ và $c_2 = -1/3$:

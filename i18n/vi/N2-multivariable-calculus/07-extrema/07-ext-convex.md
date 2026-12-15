@@ -133,9 +133,9 @@ return path
 
 ## Hạ gradient trên một hàm bậc hai
 
-Trên một hàm bậc hai ta có thể theo dõi chính xác từng bước. Cho $f(\mathbf{x}) = \tfrac12 \mathbf{x}^{\mathsf T} A \mathbf{x}$ với $A$ xác định dương, có các giá trị riêng $0 < \lambda_{\min} \le \dots \le \lambda_{\max}$ và một cơ sở trực chuẩn gồm các vectơ riêng. Điểm cực tiểu là $\mathbf{0}$. Vì $\nabla f(\mathbf{x}) = A\mathbf{x}$, một bước cố định $t$ cho
+Trên một hàm bậc hai ta có thể theo dõi chính xác từng bước. Cho $f(\mathbf{x}) = \tfrac12 \mathbf{x}^{\mathsf T} A \mathbf{x}$ với $A$ xác định dương, có các trị riêng $0 < \lambda_{\min} \le \dots \le \lambda_{\max}$ và một cơ sở trực chuẩn gồm các vectơ riêng. Điểm cực tiểu là $\mathbf{0}$. Vì $\nabla f(\mathbf{x}) = A\mathbf{x}$, một bước cố định $t$ cho
 $$ \mathbf{x}_{k+1} = (I - tA)\mathbf{x}_k . $$
-Trong cơ sở gồm các vectơ riêng, tọa độ theo một vectơ riêng ứng với giá trị riêng $\lambda$ được nhân với $1 - t\lambda$ ở mỗi bước. Vậy $\mathbf{x}_k \to \mathbf{0}$ từ mọi điểm xuất phát đúng khi $|1 - t\lambda| < 1$ với mỗi giá trị riêng, tức là
+Trong cơ sở gồm các vectơ riêng, tọa độ theo một vectơ riêng ứng với trị riêng $\lambda$ được nhân với $1 - t\lambda$ ở mỗi bước. Vậy $\mathbf{x}_k \to \mathbf{0}$ từ mọi điểm xuất phát đúng khi $|1 - t\lambda| < 1$ với mỗi trị riêng, tức là
 $$ 0 < t < \frac{2}{\lambda_{\max}} . $$ {#eq:ext-descent-stable}
 Tọa độ chậm nhất co lại theo hệ số $\max\big(|1 - t\lambda_{\min}|, |1 - t\lambda_{\max}|\big)$. Hệ số này nhỏ nhất khi $1 - t\lambda_{\min} = t\lambda_{\max} - 1$, tức là với $t = 2/(\lambda_{\min} + \lambda_{\max})$, và khi đó nó bằng
 $$ \frac{\lambda_{\max} - \lambda_{\min}}{\lambda_{\max} + \lambda_{\min}} = \frac{\kappa - 1}{\kappa + 1}, \qquad \kappa = \frac{\lambda_{\max}}{\lambda_{\min}} . $$ {#eq:ext-descent-rate}
@@ -154,7 +154,7 @@ Phương pháp hạ gradient trong hai thung lũng. (a) Thung lũng $\tfrac12(x^
 ::: example ex:ext-rosenbrock (Hàm Rosenbrock)
 Hàm Rosenbrock $f(x, y) = 100(y - x^2)^2 + (1 - x)^2$ là một hàm thử chuẩn. Hàm này không âm, và chỉ bằng 0 tại $(1, 1)$, nên cực tiểu của nó nằm ở đó. Điểm cực tiểu nằm ở đáy của một thung lũng cong hẹp dọc theo parabol $y = x^2$. Ma trận Hesse tại $(1, 1)$ là
 $$ H = \begin{bmatrix} 802 & -400 \\ -400 & 200 \end{bmatrix}, \qquad \det H = 400, \qquad \operatorname{tr} H = 1002 , $$
-với các giá trị riêng xấp xỉ $1001.6$ và $0.40$, nên $\kappa \approx 2500$. Khi đó hệ số @eq:ext-descent-rate xấp xỉ $0.9992$. Trong bài kiểm thử Go, quy tắc quay lui với $t_0 = 0.01$ và $c = 10^{-4}$ từ $(-1.2, 1)$ cần khoảng 6400 bước để đưa $\lVert \nabla f \rVert$ xuống dưới $10^{-4}$. Nó kết thúc gần $(1, 1)$, và $f$ giảm ở mỗi bước, như trong @fig:ext-gradient-descent-path. Chương 8 sẽ gặp phương pháp Newton, phương pháp này dùng ma trận Hesse và giải những bài toán như vậy trong vài bước.
+với các trị riêng xấp xỉ $1001.6$ và $0.40$, nên $\kappa \approx 2500$. Khi đó hệ số @eq:ext-descent-rate xấp xỉ $0.9992$. Trong bài kiểm thử Go, quy tắc quay lui với $t_0 = 0.01$ và $c = 10^{-4}$ từ $(-1.2, 1)$ cần khoảng 6400 bước để đưa $\lVert \nabla f \rVert$ xuống dưới $10^{-4}$. Nó kết thúc gần $(1, 1)$, và $f$ giảm ở mỗi bước, như trong @fig:ext-gradient-descent-path. Chương 8 sẽ gặp phương pháp Newton, phương pháp này dùng ma trận Hesse và giải những bài toán như vậy trong vài bước.
 :::
 
 ::: check chk:ext-convex

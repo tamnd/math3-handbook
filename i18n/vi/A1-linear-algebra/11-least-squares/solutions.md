@@ -100,7 +100,7 @@ Ma trận này đối xứng, và nhân ra ta được $P^2 = P$.
 
 ::: solution exr:lsq-exponential
 1. Dữ liệu $\ln 2 = 0.693$, $\ln 3 = 1.099$ và $\ln 7 = 1.946$ tại $t = 0, 1, 2$ cho $\hat k = (1.946 - 0.693)/2 = 0.626$ và $\ln C = 1.246 - 0.626 = 0.620$, nên $C = 1.86$ và $y \approx 1.86\,e^{0.626t}$.
-2. Một thay đổi nhỏ $\delta y$ làm $\ln y$ thay đổi khoảng $\delta y / y$. Vậy một sai số có độ lớn cho trước của $y$ có trọng lượng lớn hơn trong $\ln y$ khi $y$ nhỏ. Phép khớp logarit gần với một phép khớp $y$ có trọng số $1/y_i^2$.
+2. Một thay đổi nhỏ $\delta y$ làm $\ln y$ thay đổi khoảng $\delta y / y$. Vậy một sai số có độ lớn cho trước của $y$ có trọng lượng lớn hơn trong $\ln y$ khi $y$ nhỏ. Phép khớp lôgarit gần với một phép khớp $y$ có trọng số $1/y_i^2$.
 :::
 
 ::: solution exr:lsq-fourier-small

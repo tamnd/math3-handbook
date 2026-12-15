@@ -45,7 +45,7 @@ Ngược lại, cho $K$ compact. Nếu $K$ không bị chặn, sẽ có các đi
 ::: example ex:top-compact-sets (Các tập compact và các tập không compact)
 1. Các hình cầu đóng $\overline{B}(\mathbf{a}, r)$, các hình hộp đóng $[a_1, b_1] \times \dots \times [a_n, b_n]$, các mặt cầu $\{\lVert \mathbf{x} \rVert = r\}$ và các tập hữu hạn là đóng và bị chặn, nên chúng là compact.
 2. Hình cầu mở $B(\mathbf{0}, 1)$ bị chặn nhưng không đóng. Dãy $(1 - 1/k) \mathbf{e}_1$ trong nó hội tụ tới $\mathbf{e}_1$, ở ngoài hình cầu, nên không dãy con nào có giới hạn trong hình cầu.
-3. Hyperbol $\{(x, y) : xy = 1\}$ đóng nhưng không bị chặn. Dãy $(k, 1/k)$ trong nó không có dãy con hội tụ.
+3. Hypebol $\{(x, y) : xy = 1\}$ đóng nhưng không bị chặn. Dãy $(k, 1/k)$ trong nó không có dãy con hội tụ.
 :::
 
 ::: remark rem:top-open-covers (Tính compact theo phủ mở)

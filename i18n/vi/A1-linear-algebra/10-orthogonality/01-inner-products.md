@@ -87,7 +87,7 @@ Với bất đẳng thức tam giác, @prop:orth-pythagoras và phần thứ nh�
 ::: lean thm:orth-cauchy-schwarz
 :::
 
-Vậy với $\mathbf{u}$ và $\mathbf{v}$ khác không, thương $\langle \mathbf{u}, \mathbf{v} \rangle / (\lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert)$ nằm giữa $-1$ và $1$, và nó là cosin của đúng một [[angle]] $\theta$ trong $[0, \pi]$, như trong @def:angle. Với $f = 1$ và $g = x$ trên $[0, 1]$,
+Vậy với $\mathbf{u}$ và $\mathbf{v}$ khác không, thương $\langle \mathbf{u}, \mathbf{v} \rangle / (\lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert)$ nằm giữa $-1$ và $1$, và nó là côsin của đúng một [[angle]] $\theta$ trong $[0, \pi]$, như trong @def:angle. Với $f = 1$ và $g = x$ trên $[0, 1]$,
 $$ \cos \theta = \frac{1/2}{1 \cdot (1/\sqrt3)} = \frac{\sqrt3}{2}, \qquad \theta = 30^\circ . $$
 Góc giữa hai hàm số không có hình vẽ riêng, nhưng nó tuân theo mọi quy luật của góc trong mặt phẳng, vì hai vectơ bất kỳ sinh ra một không gian có số chiều không quá 2.
 

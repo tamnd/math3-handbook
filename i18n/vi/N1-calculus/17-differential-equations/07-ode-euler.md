@@ -58,7 +58,7 @@ Vậy tại một điểm $x$ cố định, sai số không vượt quá một h
 
 ## Phương pháp Heun
 
-Phương pháp Euler chỉ dùng hệ số góc tại đầu mút trái của mỗi bước. Phương pháp Heun trước hết thực hiện một bước Euler để đoán đầu mút phải, rồi bước đi với trung bình của các hệ số góc tại hai đầu mút. Đây là quy tắc hình thang của Chương 13 cho tích phân trong @eq:ode-integral-equation.
+Phương pháp Euler chỉ dùng hệ số góc tại đầu mút trái của mỗi bước. Phương pháp Heun trước hết thực hiện một bước Euler để đoán đầu mút phải, rồi bước đi với trung bình của các hệ số góc tại hai đầu mút. Đây là công thức hình thang của Chương 13 cho tích phân trong @eq:ode-integral-equation.
 
 ::: algorithm alg:heun-method (Phương pháp Heun)
 1. đầu vào: hàm $f$, điểm xuất phát $(x_0, y_0)$, bước $h > 0$ và số bước $n$

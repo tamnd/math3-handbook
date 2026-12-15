@@ -52,7 +52,7 @@ Theo @thm:fta-conjugate-roots, hai trị riêng trong mỗi cặp cũng có cùn
 
 Các trị riêng phức của một ma trận thực $2 \times 2$ có một hình ảnh hình học. Bắt đầu với các ma trận
 $$ C = \begin{bmatrix} a & -b \\ b & a \end{bmatrix} = r\begin{bmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{bmatrix} , $$ {#eq:eig-rotation-scaling}
-trong đó $r = \sqrt{a^2 + b^2}$ và $(a, b) = (r\cos\theta, r\sin\theta)$. Ma trận $C$ quay mỗi vectơ một góc $\theta$ và nhân độ dài của nó với $r$. Đó là một [ma trận quay-co giãn]{.idx}. Vết của nó là $2a$ và định thức là $a^2 + b^2$, nên $p_C(\lambda) = \lambda^2 - 2a\lambda + a^2 + b^2$, với các nghiệm $\lambda = a \pm bi$. [Mô-đun]{.idx} của mỗi trị riêng là $r$, hệ số co giãn, và [acgumen]{.idx} của nó là $\pm\theta$, góc quay. Nếu đồng nhất vectơ $(x, y)$ với số phức $x + iy$ thì $C$ là phép nhân với $a + bi$.
+trong đó $r = \sqrt{a^2 + b^2}$ và $(a, b) = (r\cos\theta, r\sin\theta)$. Ma trận $C$ quay mỗi vectơ một góc $\theta$ và nhân độ dài của nó với $r$. Đó là một [ma trận quay-co giãn]{.idx}. Vết của nó là $2a$ và định thức là $a^2 + b^2$, nên $p_C(\lambda) = \lambda^2 - 2a\lambda + a^2 + b^2$, với các nghiệm $\lambda = a \pm bi$. [Môđun]{.idx} của mỗi trị riêng là $r$, hệ số co giãn, và [acgumen]{.idx} của nó là $\pm\theta$, góc quay. Nếu đồng nhất vectơ $(x, y)$ với số phức $x + iy$ thì $C$ là phép nhân với $a + bi$.
 
 Mệnh đề sau chỉ ra rằng mọi ma trận thực $2 \times 2$ có trị riêng không thực đều là một ma trận quay-co giãn trong một cơ sở thích hợp.
 
@@ -90,7 +90,7 @@ Trong @prop:eig-real-form, dấu là quan trọng. Nếu bạn lấy vectơ riê
 :::
 
 ::: check chk:eig-complex
-1. Tìm các trị riêng phức của $\begin{bmatrix} 1 & -1 \\ 1 & 1 \end{bmatrix}$, mô-đun và acgumen của chúng.
+1. Tìm các trị riêng phức của $\begin{bmatrix} 1 & -1 \\ 1 & 1 \end{bmatrix}$, môđun và acgumen của chúng.
 2. Một ma trận thực $3 \times 3$ có các trị riêng $2$ và $1 + i$. Tìm trị riêng thứ ba, vết và định thức của nó.
 3. Giải thích vì sao một ma trận thực $2 \times 2$ với $\det A < 0$ có hai trị riêng thực.
 :::

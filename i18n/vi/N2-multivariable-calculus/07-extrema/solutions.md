@@ -55,7 +55,7 @@ $E'(c) = 2\sum_{i=1}^{m} (c - y_i)$ bằng không khi $c = \bar y = (y_1 + \dots
 1. $D = 6 - 1 = 5 > 0$ và $a = 3 > 0$: xác định dương.
 2. $D = 5 - 4 = 1 > 0$ và $a = -1 < 0$: xác định âm.
 3. $D = 4 - 9 = -5 < 0$: không xác định dấu.
-4. Các định thức con chính góc là $2$, $4 - 1 = 3$ và $2(4 - 1) - 1(2 - 1) + 1(1 - 2) = 4$, đều dương: xác định dương. Thật vậy, ma trận này là $I + J$, trong đó mọi phần tử của $J$ đều bằng 1, và các giá trị riêng của nó là $4, 1, 1$.
+4. Các định thức con chính góc là $2$, $4 - 1 = 3$ và $2(4 - 1) - 1(2 - 1) + 1(1 - 2) = 4$, đều dương: xác định dương. Thật vậy, ma trận này là $I + J$, trong đó mọi phần tử của $J$ đều bằng 1, và các trị riêng của nó là $4, 1, 1$.
 :::
 
 ::: solution exr:ext-compact-practice
@@ -85,9 +85,9 @@ $E'(c) = 2\sum_{i=1}^{m} (c - y_i)$ bằng không khi $c = \bar y = (y_1 + \dots
 :::
 
 ::: solution exr:ext-two-by-two-from-general
-1. Các giá trị riêng là các nghiệm của $\det(H - \lambda I) = (a - \lambda)(c - \lambda) - b^2 = \lambda^2 - (a + c)\lambda + (ac - b^2)$. Vậy tích của chúng là $ac - b^2$ và tổng của chúng là $a + c$. Chúng là số thực theo định lý phổ (@thm:spectral-real).
-2. Nếu $D > 0$ thì $ac > b^2 \ge 0$, nên $a$ và $c$ khác không và cùng dấu. Khi đó $\lambda_1 \lambda_2 = D > 0$, nên các giá trị riêng cùng dấu, và tổng $a + c$ của chúng có dấu của $a$. Vậy cả hai giá trị riêng đều có dấu của $a$.
-3. Nếu $D > 0$ và $a > 0$, cả hai giá trị riêng đều dương, nên $H$ xác định dương, và @thm:second-derivative-test-rn cho một cực tiểu địa phương ngặt. Nếu $D > 0$ và $a < 0$, cả hai đều âm, và ta được một cực đại địa phương ngặt. Nếu $D < 0$ thì $\lambda_1 \lambda_2 < 0$, nên các giá trị riêng trái dấu, $H$ không xác định dấu, và không có cực trị.
+1. Các trị riêng là các nghiệm của $\det(H - \lambda I) = (a - \lambda)(c - \lambda) - b^2 = \lambda^2 - (a + c)\lambda + (ac - b^2)$. Vậy tích của chúng là $ac - b^2$ và tổng của chúng là $a + c$. Chúng là số thực theo định lý phổ (@thm:spectral-real).
+2. Nếu $D > 0$ thì $ac > b^2 \ge 0$, nên $a$ và $c$ khác không và cùng dấu. Khi đó $\lambda_1 \lambda_2 = D > 0$, nên các trị riêng cùng dấu, và tổng $a + c$ của chúng có dấu của $a$. Vậy cả hai trị riêng đều có dấu của $a$.
+3. Nếu $D > 0$ và $a > 0$, cả hai trị riêng đều dương, nên $H$ xác định dương, và @thm:second-derivative-test-rn cho một cực tiểu địa phương ngặt. Nếu $D > 0$ và $a < 0$, cả hai đều âm, và ta được một cực đại địa phương ngặt. Nếu $D < 0$ thì $\lambda_1 \lambda_2 < 0$, nên các trị riêng trái dấu, $H$ không xác định dấu, và không có cực trị.
 :::
 
 ::: solution exr:ext-degenerate
@@ -99,8 +99,8 @@ $E'(c) = 2\sum_{i=1}^{m} (c - y_i)$ bằng không khi $c = \bar y = (y_1 + \dots
 
 ::: solution exr:ext-descent-quadratic
 1. Vì $A\mathbf{x}^* = \mathbf{b}$, $\nabla f(\mathbf{x}) = A\mathbf{x} - \mathbf{b} = A(\mathbf{x} - \mathbf{x}^*)$. Vậy $\mathbf{x}_{k+1} - \mathbf{x}^* = \mathbf{x}_k - \mathbf{x}^* - tA(\mathbf{x}_k - \mathbf{x}^*) = (I - tA)(\mathbf{x}_k - \mathbf{x}^*)$.
-2. Viết $\mathbf{x}_k - \mathbf{x}^*$ trong một cơ sở trực chuẩn gồm các vectơ riêng của $A$. Ở mỗi bước, tọa độ theo một vectơ riêng ứng với giá trị riêng $\lambda$ được nhân với $1 - t\lambda$. Mọi tọa độ dần tới 0 từ mọi điểm xuất phát đúng khi $|1 - t\lambda| < 1$ với mỗi giá trị riêng. Vì $\lambda > 0$ và $t > 0$, luôn có $1 - t\lambda < 1$, và $1 - t\lambda > -1$ nghĩa là $t < 2/\lambda$. Điều kiện mạnh nhất là $t < 2/\lambda_{\max}$. Nếu $t \ge 2/\lambda_{\max}$, một điểm xuất phát $\mathbf{x}^* + \mathbf{q}$, với $\mathbf{q}$ là một vectơ riêng ứng với $\lambda_{\max}$, có hệ số $1 - t\lambda_{\max} \le -1$ ở mỗi bước, và sai số không dần tới 0.
-3. Các giá trị riêng là 2 và 8, nên phương pháp hội tụ khi $0 < t < \tfrac14$. Bước tốt nhất là $t = 2/10 = \tfrac15$, và hệ số là $(8 - 2)/(8 + 2) = \tfrac35$. Sai số giảm đi $10^{6}$ lần khi $(3/5)^k \le 10^{-6}$, tức là $k \ge 6\ln 10 / \ln(5/3) \approx 27.05$, vậy cần 28 bước.
+2. Viết $\mathbf{x}_k - \mathbf{x}^*$ trong một cơ sở trực chuẩn gồm các vectơ riêng của $A$. Ở mỗi bước, tọa độ theo một vectơ riêng ứng với trị riêng $\lambda$ được nhân với $1 - t\lambda$. Mọi tọa độ dần tới 0 từ mọi điểm xuất phát đúng khi $|1 - t\lambda| < 1$ với mỗi trị riêng. Vì $\lambda > 0$ và $t > 0$, luôn có $1 - t\lambda < 1$, và $1 - t\lambda > -1$ nghĩa là $t < 2/\lambda$. Điều kiện mạnh nhất là $t < 2/\lambda_{\max}$. Nếu $t \ge 2/\lambda_{\max}$, một điểm xuất phát $\mathbf{x}^* + \mathbf{q}$, với $\mathbf{q}$ là một vectơ riêng ứng với $\lambda_{\max}$, có hệ số $1 - t\lambda_{\max} \le -1$ ở mỗi bước, và sai số không dần tới 0.
+3. Các trị riêng là 2 và 8, nên phương pháp hội tụ khi $0 < t < \tfrac14$. Bước tốt nhất là $t = 2/10 = \tfrac15$, và hệ số là $(8 - 2)/(8 + 2) = \tfrac35$. Sai số giảm đi $10^{6}$ lần khi $(3/5)^k \le 10^{-6}$, tức là $k \ge 6\ln 10 / \ln(5/3) \approx 27.05$, vậy cần 28 bước.
 :::
 
 ::: solution exr:ext-hessian-necessary

@@ -50,10 +50,10 @@ Cho $T$ là tam giác đóng với các đỉnh $(0, 0)$, $(6, 0)$ và $(0, 6)$,
 :::
 
 ::: exercise exr:ext-two-by-two-from-general {level=2}
-Bài tập này suy ra @prop:two-by-two-test từ @thm:second-derivative-test-rn bằng các giá trị riêng, thay cho phép bù bình phương của @prop:ext-two-by-two-forms.
+Bài tập này suy ra @prop:two-by-two-test từ @thm:second-derivative-test-rn bằng các trị riêng, thay cho phép bù bình phương của @prop:ext-two-by-two-forms.
 
-1. Cho $H = \begin{bmatrix} a & b \\ b & c \end{bmatrix}$ có các giá trị riêng $\lambda_1$ và $\lambda_2$. Chứng minh rằng $\lambda_1 \lambda_2 = ac - b^2$ và $\lambda_1 + \lambda_2 = a + c$.
-2. Cho $D = ac - b^2 > 0$. Chứng minh rằng $a$ và $c$ cùng dấu, và cả hai giá trị riêng đều có dấu này.
+1. Cho $H = \begin{bmatrix} a & b \\ b & c \end{bmatrix}$ có các trị riêng $\lambda_1$ và $\lambda_2$. Chứng minh rằng $\lambda_1 \lambda_2 = ac - b^2$ và $\lambda_1 + \lambda_2 = a + c$.
+2. Cho $D = ac - b^2 > 0$. Chứng minh rằng $a$ và $c$ cùng dấu, và cả hai trị riêng đều có dấu này.
 3. Suy ra các phần 1 đến 3 của @prop:two-by-two-test.
 :::
 

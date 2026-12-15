@@ -59,7 +59,7 @@ reviewed_by: ""
 
 ::: solution exr:inv-regular-values
 1. $\nabla F = (2x, -2y)$ chỉ bằng không tại gốc tọa độ, điểm tới hạn duy nhất. Giá trị tới hạn duy nhất là $F(0, 0) = 0$, và mọi $c \ne 0$ đều là giá trị chính quy.
-2. $F = 1$ là một hyperbol có hai nhánh, mở sang trái và sang phải. $F = -1$ là một hyperbol mở lên trên và xuống dưới. $F = 0$ là cặp đường thẳng $y = \pm x$. Các mức $\pm 1$ là các đường cong trơn tại mỗi điểm. Mức $0$ không trơn tại gốc tọa độ, nơi hai đường thẳng cắt nhau.
+2. $F = 1$ là một hypebol có hai nhánh, mở sang trái và sang phải. $F = -1$ là một hypebol mở lên trên và xuống dưới. $F = 0$ là cặp đường thẳng $y = \pm x$. Các mức $\pm 1$ là các đường cong trơn tại mỗi điểm. Mức $0$ không trơn tại gốc tọa độ, nơi hai đường thẳng cắt nhau.
 3. $\nabla F(\sqrt2, 1) = (2\sqrt2, -2)$, nên không gian tiếp xúc là $\{\mathbf{v} : 2\sqrt2 v_1 - 2v_2 = 0\}$, đường thẳng sinh bởi $(1, \sqrt2)$. Tiếp tuyến là $(\sqrt2, 1) + t(1, \sqrt2)$.
 :::
 
@@ -71,7 +71,7 @@ reviewed_by: ""
 
 ::: solution exr:inv-newton-one-step
 1. $\mathbf{F}(2, 0) = (0, -1)$ và $D\mathbf{F}(2, 0) = \begin{bmatrix} 4 & 0 \\ 0 & 2 \end{bmatrix}$, nên $\mathbf{s} = (0, 0.5)$ và $\mathbf{x}_1 = (2, 0.5)$, cùng điểm như khi xuất phát từ $(2, 1)$ trong @ex:inv-newton-circle.
-2. $D\mathbf{F}(1, 1) = \begin{bmatrix} 2 & 2 \\ 1 & 1 \end{bmatrix}$ suy biến, nên hệ tuyến tính của @alg:newton-rn không có nghiệm duy nhất. Trên đường thẳng $y = x$, các gradient $(2x, 2y)$ và $(y, x)$ của hai thành phần song song với nhau. Vậy tại mỗi điểm của đường thẳng này, đường tròn $x^2 + y^2 = r^2$ và hyperbol $xy = c$ đi qua điểm đó tiếp xúc với nhau, và các đường không điểm của hai xấp xỉ affine song song với nhau. Chúng không gặp nhau ở đâu cả hoặc trùng nhau hoàn toàn. Đường tròn bán kính $2$ và hyperbol $xy = 1$ cắt đường thẳng $y = x$ tại hai điểm khác nhau $(\sqrt2, \sqrt2)$ và $(1, 1)$, và bốn điểm chung của chúng nằm ngoài đường thẳng này, thành từng cặp đối xứng qua nó.
+2. $D\mathbf{F}(1, 1) = \begin{bmatrix} 2 & 2 \\ 1 & 1 \end{bmatrix}$ suy biến, nên hệ tuyến tính của @alg:newton-rn không có nghiệm duy nhất. Trên đường thẳng $y = x$, các gradient $(2x, 2y)$ và $(y, x)$ của hai thành phần song song với nhau. Vậy tại mỗi điểm của đường thẳng này, đường tròn $x^2 + y^2 = r^2$ và hypebol $xy = c$ đi qua điểm đó tiếp xúc với nhau, và các đường không điểm của hai xấp xỉ affine song song với nhau. Chúng không gặp nhau ở đâu cả hoặc trùng nhau hoàn toàn. Đường tròn bán kính $2$ và hypebol $xy = 1$ cắt đường thẳng $y = x$ tại hai điểm khác nhau $(\sqrt2, \sqrt2)$ và $(1, 1)$, và bốn điểm chung của chúng nằm ngoài đường thẳng này, thành từng cặp đối xứng qua nó.
 :::
 
 ::: solution exr:inv-second-derivative

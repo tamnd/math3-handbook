@@ -22,4 +22,4 @@ Chương 6 chứng minh tính liên tục trên một khoảng đóng cho ta đi
 
 ## Sách khác
 
-Abbott [@abbott2015, Chapter 4] trình bày giới hạn của hàm số và tính liên tục với cùng tiêu chuẩn dãy, và kết thúc chương bằng một đề tài về các tập điểm gián đoạn của hàm số. Rudin [@rudin1976, Chapter 4] làm việc trong không gian metric ngay từ đầu, nên các định nghĩa của chương này xuất hiện ở đó dưới dạng tổng quát hơn; đó là một bước tiếp theo tốt sau cuốn sách này.
+Abbott [@abbott2015, Chapter 4] trình bày giới hạn của hàm số và tính liên tục với cùng tiêu chuẩn dãy, và kết thúc chương bằng một đề tài về các tập điểm gián đoạn của hàm số. Rudin [@rudin1976, Chapter 4] làm việc trong không gian mêtric ngay từ đầu, nên các định nghĩa của chương này xuất hiện ở đó dưới dạng tổng quát hơn; đó là một bước tiếp theo tốt sau cuốn sách này.

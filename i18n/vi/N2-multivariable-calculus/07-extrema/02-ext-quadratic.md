@@ -14,9 +14,9 @@ vì số hạng tuyến tính $\nabla f(\mathbf{a}) \cdot \mathbf{h}$ bằng kh�
 
 Một ma trận đối xứng $A$ cỡ $n \times n$ cho dạng toàn phương $Q(\mathbf{h}) = \mathbf{h}^{\mathsf T} A \mathbf{h}$ (@def:quadratic-form). A1 gọi $A$ là xác định dương khi $Q(\mathbf{h}) > 0$ với mọi $\mathbf{h} \ne \mathbf{0}$ (@def:positive-definite), và nửa xác định dương khi $Q(\mathbf{h}) \ge 0$ với mọi $\mathbf{h}$ (@def:positive-semidefinite). Ma trận là xác định âm hay nửa xác định âm khi $-A$ là xác định dương hay nửa xác định dương. Ma trận là không xác định dấu khi $Q$ nhận cả giá trị dương lẫn giá trị âm.
 
-A1 cho một số tiêu chuẩn (@thm:positive-definite-tests). Một ma trận đối xứng là xác định dương khi và chỉ khi mọi giá trị riêng của nó đều dương, và khi và chỉ khi mọi định thức con chính góc $\det A_1, \dots, \det A_n$ đều dương. Ở đây $A_k$ là khối $k \times k$ ở góc trên bên trái của $A$. Theo định lý phổ (@thm:spectral-real), $A$ có một cơ sở trực chuẩn gồm các vectơ riêng $\mathbf{q}_1, \dots, \mathbf{q}_n$ với các giá trị riêng thực $\lambda_1, \dots, \lambda_n$. Nếu $\mathbf{h} = c_1 \mathbf{q}_1 + \dots + c_n \mathbf{q}_n$, thì
+A1 cho một số tiêu chuẩn (@thm:positive-definite-tests). Một ma trận đối xứng là xác định dương khi và chỉ khi mọi trị riêng của nó đều dương, và khi và chỉ khi mọi định thức con chính góc $\det A_1, \dots, \det A_n$ đều dương. Ở đây $A_k$ là khối $k \times k$ ở góc trên bên trái của $A$. Theo định lý phổ (@thm:spectral-real), $A$ có một cơ sở trực chuẩn gồm các vectơ riêng $\mathbf{q}_1, \dots, \mathbf{q}_n$ với các trị riêng thực $\lambda_1, \dots, \lambda_n$. Nếu $\mathbf{h} = c_1 \mathbf{q}_1 + \dots + c_n \mathbf{q}_n$, thì
 $$ \mathbf{h}^{\mathsf T} A \mathbf{h} = \lambda_1 c_1^2 + \dots + \lambda_n c_n^2 . $$ {#eq:ext-form-eigen}
-Vậy dấu của các giá trị riêng cho biết loại của $A$. Ma trận là xác định dương khi mọi $\lambda_i > 0$, xác định âm khi mọi $\lambda_i < 0$, và không xác định dấu khi có một $\lambda_i > 0$ và một $\lambda_j < 0$. Ma trận là nửa xác định nhưng không xác định dương, cũng không xác định âm, khi các $\lambda_i$ cùng một dấu và có một $\lambda_i = 0$. Với một ma trận xác định âm, các định thức con chính góc đổi dấu luân phiên, bắt đầu với $\det A_1 < 0$ (@pit:sym-minors-negative).
+Vậy dấu của các trị riêng cho biết loại của $A$. Ma trận là xác định dương khi mọi $\lambda_i > 0$, xác định âm khi mọi $\lambda_i < 0$, và không xác định dấu khi có một $\lambda_i > 0$ và một $\lambda_j < 0$. Ma trận là nửa xác định nhưng không xác định dương, cũng không xác định âm, khi các $\lambda_i$ cùng một dấu và có một $\lambda_i = 0$. Với một ma trận xác định âm, các định thức con chính góc đổi dấu luân phiên, bắt đầu với $\det A_1 < 0$ (@pit:sym-minors-negative).
 
 ## Một chặn đều
 
@@ -25,7 +25,7 @@ Với một biến, $f''(a) > 0$ là một số dương. Trong $\mathbb{R}^n$, d
 ::: lemma lem:ext-definite-bound (Một dạng xác định dương bị chặn dưới)
 Cho $A$ là một ma trận đối xứng xác định dương cỡ $n \times n$. Khi đó có một $m > 0$ sao cho
 $$ \mathbf{h}^{\mathsf T} A \mathbf{h} \ge m \lVert \mathbf{h} \rVert^2 \qquad \text{với mọi } \mathbf{h} \in \mathbb{R}^n . $$
-Số $m$ lớn nhất như vậy là giá trị riêng nhỏ nhất của $A$.
+Số $m$ lớn nhất như vậy là trị riêng nhỏ nhất của $A$.
 :::
 
 ::: proof
@@ -56,14 +56,14 @@ Giả sử $D < 0$. Nếu $a \ne 0$, thì $a Q(1, 0) = a^2 > 0$ và $a Q(-b, a) 
 Giả sử $D = 0$. Nếu $a \ne 0$, thì $aQ(h, k) = (ah + bk)^2 \ge 0$, nên $Q$ cùng dấu với $a$ hoặc bằng 0, và $Q(-b, a) = 0$. Nếu $a = 0$, thì $b = 0$, nên $Q = ck^2$, dạng này có một dấu và bằng 0 tại $(1, 0)$.
 :::
 
-Các giá trị riêng cho cùng kết quả. Theo @thm:trace-det-eigenvalues, hai giá trị riêng của $A$ có tích là $D$ và tổng là $a + c$, tức là vết. Nếu $D > 0$, chúng cùng dấu, đó là dấu của vết, và cũng là dấu của $a$. Nếu $D < 0$, chúng trái dấu.
+Các trị riêng cho cùng kết quả. Theo @thm:trace-det-eigenvalues, hai trị riêng của $A$ có tích là $D$ và tổng là $a + c$, tức là vết. Nếu $D > 0$, chúng cùng dấu, đó là dấu của vết, và cũng là dấu của $a$. Nếu $D < 0$, chúng trái dấu.
 
 ::: example ex:ext-three-forms (Ba dạng toàn phương và các đường mức của chúng)
-Dạng $x^2 + xy + y^2$ có ma trận với $a = c = 1$ và $b = \tfrac12$, nên $D = \tfrac34 > 0$ và $a > 0$. Dạng này xác định dương, và các đường mức của nó là các elip. Dạng $x^2 + 3xy + y^2$ có $b = \tfrac32$ và $D = 1 - \tfrac94 = -\tfrac54 < 0$. Dạng này không xác định dấu, và các đường mức của nó là các hyperbol. Dạng $(x + y)^2 = x^2 + 2xy + y^2$ có $D = 1 - 1 = 0$. Dạng này nửa xác định dương, nó bằng không trên đường thẳng $x + y = 0$, và các đường mức của nó là các cặp đường thẳng song song. @fig:ext-contour-classification cho thấy ba hình ảnh đó.
+Dạng $x^2 + xy + y^2$ có ma trận với $a = c = 1$ và $b = \tfrac12$, nên $D = \tfrac34 > 0$ và $a > 0$. Dạng này xác định dương, và các đường mức của nó là các elip. Dạng $x^2 + 3xy + y^2$ có $b = \tfrac32$ và $D = 1 - \tfrac94 = -\tfrac54 < 0$. Dạng này không xác định dấu, và các đường mức của nó là các hypebol. Dạng $(x + y)^2 = x^2 + 2xy + y^2$ có $D = 1 - 1 = 0$. Dạng này nửa xác định dương, nó bằng không trên đường thẳng $x + y = 0$, và các đường mức của nó là các cặp đường thẳng song song. @fig:ext-contour-classification cho thấy ba hình ảnh đó.
 :::
 
 ::: figure fig:ext-contour-classification {fig=n2-contour-classification width=0.95}
-Các đường mức của ba dạng toàn phương. (a) Dạng xác định dương $x^2 + xy + y^2$: các elip bao quanh gốc tọa độ. (b) Dạng không xác định dấu $x^2 + 3xy + y^2$: các hyperbol, với mức 0 gồm hai đường thẳng qua gốc tọa độ. (c) Dạng nửa xác định $(x + y)^2$: các đường thẳng song song, với mức 0 nằm trên đường thẳng $x + y = 0$.
+Các đường mức của ba dạng toàn phương. (a) Dạng xác định dương $x^2 + xy + y^2$: các elip bao quanh gốc tọa độ. (b) Dạng không xác định dấu $x^2 + 3xy + y^2$: các hypebol, với mức 0 gồm hai đường thẳng qua gốc tọa độ. (c) Dạng nửa xác định $(x + y)^2$: các đường thẳng song song, với mức 0 nằm trên đường thẳng $x + y = 0$.
 :::
 
 ::: example ex:ext-three-by-three (Một ma trận xác định âm cỡ 3 nhân 3)

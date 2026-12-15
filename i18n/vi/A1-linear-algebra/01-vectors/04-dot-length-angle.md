@@ -114,12 +114,12 @@ Lean kiểm tra định lý này trong thư viện math3-lean, và khung dưới
 
 ## Góc giữa hai vectơ
 
-Trong một tam giác có hai cạnh $a$, $b$ và góc $\theta$ xen giữa, cạnh thứ ba $c$ thỏa mãn định lý cosin $c^2 = a^2 + b^2 - 2ab\cos\theta$. Áp dụng định lý này cho tam giác trên @fig:angle-cosine, có các cạnh $\mathbf{u}$, $\mathbf{v}$ và $\mathbf{u} - \mathbf{v}$. Theo @eq:expand-square với $-\mathbf{v}$ thay cho $\mathbf{v}$,
+Trong một tam giác có hai cạnh $a$, $b$ và góc $\theta$ xen giữa, cạnh thứ ba $c$ thỏa mãn định lý côsin $c^2 = a^2 + b^2 - 2ab\cos\theta$. Áp dụng định lý này cho tam giác trên @fig:angle-cosine, có các cạnh $\mathbf{u}$, $\mathbf{v}$ và $\mathbf{u} - \mathbf{v}$. Theo @eq:expand-square với $-\mathbf{v}$ thay cho $\mathbf{v}$,
 $$ \lVert \mathbf{u} - \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 - 2\, \mathbf{u} \cdot \mathbf{v} + \lVert \mathbf{v} \rVert^2 . $$
 So sánh hai công thức, ta được $\mathbf{u} \cdot \mathbf{v} = \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert \cos\theta$. Trong mặt phẳng và trong không gian, đây là một tính chất của tam giác. Trong $\mathbb{R}^n$, ta đảo ngược lại và dùng nó để định nghĩa góc.
 
 ::: figure fig:angle-cosine {fig=a1-angle-cosine width=0.65}
-Tam giác có các cạnh $\mathbf{u} = (4, 1)$, $\mathbf{v} = (1, 3)$ và $\mathbf{u} - \mathbf{v}$, với độ dài $a$, $b$ và $c$. Định lý cosin $c^2 = a^2 + b^2 - 2ab\cos\theta$ trên tam giác này cho $\mathbf{u} \cdot \mathbf{v} = \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert \cos\theta$.
+Tam giác có các cạnh $\mathbf{u} = (4, 1)$, $\mathbf{v} = (1, 3)$ và $\mathbf{u} - \mathbf{v}$, với độ dài $a$, $b$ và $c$. Định lý côsin $c^2 = a^2 + b^2 - 2ab\cos\theta$ trên tam giác này cho $\mathbf{u} \cdot \mathbf{v} = \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert \cos\theta$.
 :::
 
 ::: definition def:angle (Góc)

@@ -37,7 +37,7 @@ Ba sự kiện suy ra từ định lý, và chúng chi phối thực hành mô p
 
 - Sai số giảm như $1/\sqrt n$. Thêm một chữ số đúng cần gấp 100 lần số mẫu.
 - Hằng số là độ lệch chuẩn $\sigma$ của một mẫu. Để giảm sai số đi một nửa, ta có thể lấy gấp bốn lần số mẫu, hoặc tìm một biến có cùng kỳ vọng và độ lệch chuẩn bằng một nửa.
-- Tốc độ không phụ thuộc vào số chiều. Một tổng Riemann trên một lưới có $n$ điểm trong $d$ chiều có sai số bậc $n^{-1/d}$ với một hàm trơn, còn Monte Carlo giữ được $n^{-1/2}$. Trong 1 chiều, Monte Carlo thua quy tắc hình thang. Trong 10 chiều, nó thắng.
+- Tốc độ không phụ thuộc vào số chiều. Một tổng Riemann trên một lưới có $n$ điểm trong $d$ chiều có sai số bậc $n^{-1/d}$ với một hàm trơn, còn Monte Carlo giữ được $n^{-1/2}$. Trong 1 chiều, Monte Carlo thua công thức hình thang. Trong 10 chiều, nó thắng.
 
 Các hàm `MonteCarlo` và `estimate` của `examples/P1/sampling` tính ước lượng và sai số chuẩn của nó.
 

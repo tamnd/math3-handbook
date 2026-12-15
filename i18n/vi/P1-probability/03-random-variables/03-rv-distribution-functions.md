@@ -24,7 +24,7 @@ Hàm phân phối của số lần ra mặt ngửa trong ba lần tung. Nó nh�
 
 Với một điểm $\omega$ đều trên $[0, 1]$ và $X(\omega) = \omega$, ta được $F(x) = \mathbb{P}([0, x]) = x$ với $0 \le x \le 1$, với $F = 0$ ở bên trái và $F = 1$ ở bên phải. Để có một thời gian chờ, lấy cùng điểm $\omega$ đó trong $[0, 1)$ và đặt $T(\omega) = -\ln(1 - \omega)$. Với $t \ge 0$, biến cố $\{T \le t\}$ là $\{1 - \omega \ge e^{-t}\} = [0, 1 - e^{-t}]$, nên
 $$ F_T(t) = 1 - e^{-t} \quad (t \ge 0), \qquad F_T(t) = 0 \quad (t < 0) . $$
-@fig:rv-cdf-continuous vẽ hai đồ thị đó. Chúng không có bước nhảy, vì không giá trị riêng lẻ nào có xác suất dương. Ta gọi $T$ là một thời gian chờ với cường độ 1. Chương 6 giải thích vì sao nó mô hình hóa một thời gian chờ không có trí nhớ, chẳng hạn thời gian chờ một tiếng tách của máy đếm Geiger.
+@fig:rv-cdf-continuous vẽ hai đồ thị đó. Chúng không có bước nhảy, vì không trị riêng lẻ nào có xác suất dương. Ta gọi $T$ là một thời gian chờ với cường độ 1. Chương 6 giải thích vì sao nó mô hình hóa một thời gian chờ không có trí nhớ, chẳng hạn thời gian chờ một tiếng tách của máy đếm Geiger.
 
 ::: figure fig:rv-cdf-continuous {fig=p1-cdf-continuous width=1.0}
 Hai hàm phân phối không có bước nhảy. (a) Một điểm đều trên $[0, 1]$: $F(x) = x$ trên $[0, 1]$. (b) Thời gian chờ $T$ với $F(t) = 1 - e^{-t}$ khi $t \ge 0$; hàm này tiến dần đến 1 nhưng không bao giờ đạt tới 1.
@@ -61,7 +61,7 @@ Cho $F$ là hàm phân phối của một biến ngẫu nhiên $X$. Khi đó:
 4. Các biến cố $\{X \le x - \frac1n\}$ tăng, và hợp của chúng là $\{X < x\}$. Tính liên tục từ dưới cho $F(x - \frac1n) \to \mathbb{P}(X < x)$, và giới hạn này là $F(x-)$. Khi đó $\mathbb{P}(X = x) = \mathbb{P}(X \le x) - \mathbb{P}(X < x) = F(x) - F(x-)$.
 :::
 
-Phần 4 nói rằng $F$ liên tục tại $x$ khi và chỉ khi $\mathbb{P}(X = x) = 0$. Thời gian chờ $T$ có hàm $F$ liên tục, nên mỗi giá trị riêng lẻ có xác suất 0, giống như điểm đều của Chương 1.
+Phần 4 nói rằng $F$ liên tục tại $x$ khi và chỉ khi $\mathbb{P}(X = x) = 0$. Thời gian chờ $T$ có hàm $F$ liên tục, nên mỗi trị riêng lẻ có xác suất 0, giống như điểm đều của Chương 1.
 
 ## Xác suất của các khoảng
 

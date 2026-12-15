@@ -174,7 +174,7 @@ Một con xúc xắc có các mặt $f_1, \dots, f_6$ có chuỗi $x^{f_1} + \do
 ::: hint exr:gf-partition-radius
 1. Mỗi nhân tử là một chuỗi hình học có các số hạng dương. Tích của $K$ chuỗi là $\sum_m p_{\le K}(m) x^m$, và $p_{\le K}(n) = p(n)$.
 2. $-\ln(1 - t) = \sum_{m \ge 1} \frac{t^m}{m} \le \sum_{m \ge 1} t^m$.
-3. Lấy logarit của tích trong phần 1, và dùng $1 - x^k \ge 1 - x$.
+3. Lấy lôgarit của tích trong phần 1, và dùng $1 - x^k \ge 1 - x$.
 4. Lấy căn bậc $n$, cho $n \to \infty$, rồi cho $x \to 1$. Công thức Cauchy-Hadamard (@thm:cauchy-hadamard) cho bán kính ít nhất là 1, và $p(n) \ge 1$ cho bán kính không quá 1.
 :::
 

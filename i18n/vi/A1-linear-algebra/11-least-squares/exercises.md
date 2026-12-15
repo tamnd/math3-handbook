@@ -61,7 +61,7 @@ Cho $A$ là ma trận có các cột $(1, 2, 2)$ và $(3, 0, 3)$, và cho $\math
 ::: exercise exr:lsq-exponential {level=2}
 Một đại lượng tăng theo quy luật $y = C e^{kt}$. Dữ liệu là $(0, 2)$, $(1, 3)$ và $(2, 7)$.
 
-1. Lấy logarit để được mô hình tuyến tính $\ln y = \ln C + k\,t$, rồi khớp nó bằng một đường hồi quy. Tính $C$ và $k$ chính xác đến ba chữ số.
+1. Lấy lôgarit để được mô hình tuyến tính $\ln y = \ln C + k\,t$, rồi khớp nó bằng một đường hồi quy. Tính $C$ và $k$ chính xác đến ba chữ số.
 2. Phép khớp ở phần 1 làm cho các sai số của $\ln y$ nhỏ, chứ không phải các sai số của $y$. Hãy giải thích vì sao nó coi trọng các giá trị nhỏ của $y$ hơn so với một phép khớp trực tiếp $y$.
 :::
 

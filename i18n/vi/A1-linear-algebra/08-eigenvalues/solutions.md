@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:eig-complex
-1. Vết bằng 2 và định thức bằng 2, nên $\lambda^2 - 2\lambda + 2 = 0$ và $\lambda = 1 \pm i$. Mô-đun là $\sqrt{2}$, và các acgumen là $\pm 45^\circ$. Ma trận bằng $\sqrt{2}$ nhân với phép quay góc $45^\circ$.
+1. Vết bằng 2 và định thức bằng 2, nên $\lambda^2 - 2\lambda + 2 = 0$ và $\lambda = 1 \pm i$. Môđun là $\sqrt{2}$, và các acgumen là $\pm 45^\circ$. Ma trận bằng $\sqrt{2}$ nhân với phép quay góc $45^\circ$.
 2. Trị riêng thứ ba là $1 - i$, theo @prop:eig-conjugate. Vết bằng $2 + (1 + i) + (1 - i) = 4$ và định thức bằng $2(1 + i)(1 - i) = 4$.
 3. Nếu các trị riêng không thực, chúng sẽ là một cặp $\lambda, \bar{\lambda}$ có tích $\lambda\bar{\lambda} = |\lambda|^2 \ge 0$. Nhưng tích này bằng $\det A < 0$. Vậy chúng là số thực, và vì tích của chúng âm nên một trị riêng dương và một trị riêng âm.
 :::
@@ -88,7 +88,7 @@ Với $k = 3$, công thức này cho $\begin{bmatrix} 13 & 28 \\ 7 & 13 \end{bma
 :::
 
 ::: solution exr:eig-complex-two
-Vết bằng 4 và định thức bằng $3 + 2 = 5$, nên $\lambda^2 - 4\lambda + 5 = 0$ và $\lambda = 2 \pm i$, với mô-đun $\sqrt{5}$. Với $\lambda = 2 - i$, hàng thứ hai của $A - \lambda I = \begin{bmatrix} -1 + i & -2 \\ 1 & 1 + i \end{bmatrix}$ cho $v_1 = -(1 + i)v_2$, nên $\mathbf{v} = (-1 - i, 1)$. Khi đó $\mathbf{x} = (-1, 1)$, $\mathbf{y} = (-1, 0)$, $a = 2$, $b = 1$, và
+Vết bằng 4 và định thức bằng $3 + 2 = 5$, nên $\lambda^2 - 4\lambda + 5 = 0$ và $\lambda = 2 \pm i$, với môđun $\sqrt{5}$. Với $\lambda = 2 - i$, hàng thứ hai của $A - \lambda I = \begin{bmatrix} -1 + i & -2 \\ 1 & 1 + i \end{bmatrix}$ cho $v_1 = -(1 + i)v_2$, nên $\mathbf{v} = (-1 - i, 1)$. Khi đó $\mathbf{x} = (-1, 1)$, $\mathbf{y} = (-1, 0)$, $a = 2$, $b = 1$, và
 $$ P = \begin{bmatrix} -1 & -1 \\ 1 & 0 \end{bmatrix} , \qquad C = \begin{bmatrix} 2 & -1 \\ 1 & 2 \end{bmatrix} . $$
 Cả $AP$ và $PC$ đều bằng $\begin{bmatrix} -3 & -1 \\ 2 & -1 \end{bmatrix}$.
 :::

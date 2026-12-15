@@ -38,7 +38,7 @@ Chéo hóa $A = \begin{bmatrix} 1 & 4 \\ 1 & 1 \end{bmatrix}$. Dùng phép phân
 :::
 
 ::: exercise exr:eig-complex-two {level=1}
-Tìm các trị riêng phức của $A = \begin{bmatrix} 1 & -2 \\ 1 & 3 \end{bmatrix}$ và mô-đun của chúng. Tìm một vectơ riêng ứng với trị riêng $2 - i$, và viết $A = PCP^{-1}$ như trong @prop:eig-real-form. Kiểm tra $AP = PC$.
+Tìm các trị riêng phức của $A = \begin{bmatrix} 1 & -2 \\ 1 & 3 \end{bmatrix}$ và môđun của chúng. Tìm một vectơ riêng ứng với trị riêng $2 - i$, và viết $A = PCP^{-1}$ như trong @prop:eig-real-form. Kiểm tra $AP = PC$.
 :::
 
 ::: exercise exr:eig-polynomial {level=2}

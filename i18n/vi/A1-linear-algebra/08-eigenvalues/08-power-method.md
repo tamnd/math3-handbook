@@ -92,7 +92,7 @@ Khoảng cách từ $\mathbf{x}_k/\|\mathbf{x}_k\|$ đến vectơ riêng đơn v
 :::
 
 ::: example ex:eig-power-fail (Một phản ví dụ)
-Ma trận $\begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$ có các trị riêng 1 và $-1$, cùng độ lớn. Từ $\mathbf{x}_0 = (1, 0)$, phương pháp cho $(0, 1), (1, 0), (0, 1), \dots$ và không bao giờ ổn định. Giả thiết $|\lambda_1| > |\lambda_2|$ không thỏa mãn. Với ma trận quay-co giãn của @ex:eig-real-form, hai trị riêng lớn nhất là một cặp liên hợp có cùng mô-đun, và các vectơ lặp quay mãi mãi.
+Ma trận $\begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$ có các trị riêng 1 và $-1$, cùng độ lớn. Từ $\mathbf{x}_0 = (1, 0)$, phương pháp cho $(0, 1), (1, 0), (0, 1), \dots$ và không bao giờ ổn định. Giả thiết $|\lambda_1| > |\lambda_2|$ không thỏa mãn. Với ma trận quay-co giãn của @ex:eig-real-form, hai trị riêng lớn nhất là một cặp liên hợp có cùng môđun, và các vectơ lặp quay mãi mãi.
 :::
 
 ## Phép lặp nghịch đảo

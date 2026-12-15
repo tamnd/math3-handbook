@@ -51,7 +51,7 @@ Hàm này tốn khoảng $Nd^2$ phép nhân. Một nửa số phép nhân đó l
 
 Giống như phương sai, độ lớn của một hiệp phương sai phụ thuộc vào đơn vị đo. Chia cho hai độ lệch chuẩn để bỏ đơn vị, ta được [hệ số tương quan]{.idx}
 $$ r_{jk} = \frac{s_{jk}}{s_js_k} = \frac{\mathbf{c}_j \cdot \mathbf{c}_k}{\lVert \mathbf{c}_j \rVert\,\lVert \mathbf{c}_k \rVert} , $$
-trong đó $\mathbf{c}_j$ và $\mathbf{c}_k$ là các cột của $X_c$. Nó là cosin của góc giữa hai cột đã quy tâm trong $\mathbb{R}^N$. Theo bất đẳng thức Cauchy-Schwarz (@thm:orth-cauchy-schwarz), nó nằm giữa $-1$ và $1$. Nó bằng $\pm1$ chỉ khi một cột đã quy tâm là bội của cột kia, tức là khi các điểm $(x_{ij}, x_{ik})$ nằm trên một đường thẳng. Năm điểm có $r_{12} = 4/(\sqrt5\sqrt5) = 0.8$. Các hệ số tương quan của dữ liệu hoa diên vĩ có ở @sec:iris.
+trong đó $\mathbf{c}_j$ và $\mathbf{c}_k$ là các cột của $X_c$. Nó là côsin của góc giữa hai cột đã quy tâm trong $\mathbb{R}^N$. Theo bất đẳng thức Cauchy-Schwarz (@thm:orth-cauchy-schwarz), nó nằm giữa $-1$ và $1$. Nó bằng $\pm1$ chỉ khi một cột đã quy tâm là bội của cột kia, tức là khi các điểm $(x_{ij}, x_{ik})$ nằm trên một đường thẳng. Năm điểm có $r_{12} = 4/(\sqrt5\sqrt5) = 0.8$. Các hệ số tương quan của dữ liệu hoa diên vĩ có ở @sec:iris.
 
 Ma trận hiệp phương sai của dữ liệu đã chuẩn hóa là ma trận gồm mọi hệ số tương quan. Các phần tử trên đường chéo của nó đều bằng 1.
 

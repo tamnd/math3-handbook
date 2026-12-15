@@ -72,7 +72,7 @@ Cho $\mathbf{a} \in \mathbf{f}^{-1}(U)$. Vì $U$ mở, có một $\varepsilon > 
 Với một hàm liên tục $g \colon \mathbb{R}^n \to \mathbb{R}$ và một số $c$, tập $\{g < c\}$ là mở và các tập $\{g \le c\}$ và $\{g = c\}$ là đóng, vì $(-\infty, c)$ là mở còn $(-\infty, c]$ và $\{c\}$ là đóng trong $\mathbb{R}$. Với @prop:top-unions-intersections, tập $\{(x, y) : x^2 + y^2 < 4, \ y > x^2\}$ là mở, vì là giao của hai tập như vậy. Tập $\{g = c\}$ là một [tập mức]{.idx} của $g$. Với $n = 2$ nó là một đường mức, như trên một bản đồ độ cao. @fig:top-level-sets cho thấy các đường mức của $x^2 - y^2$. Chương 5 chứng minh rằng gradient của $g$ trực giao với các tập mức của nó.
 
 ::: figure fig:top-level-sets {fig=n2-level-sets width=0.55}
-Các đường mức $x^2 - y^2 = c$ với $c = -2, -1, 0, 1, 2$. Với $c \ne 0$ chúng là các hyperbol, và với $c = 0$ tập mức là cặp đường thẳng $y = \pm x$. Mỗi tập mức là đóng, theo @prop:top-preimages.
+Các đường mức $x^2 - y^2 = c$ với $c = -2, -1, 0, 1, 2$. Với $c \ne 0$ chúng là các hypebol, và với $c = 0$ tập mức là cặp đường thẳng $y = \pm x$. Mỗi tập mức là đóng, theo @prop:top-preimages.
 :::
 
 ::: check chk:top-continuity

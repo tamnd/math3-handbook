@@ -116,11 +116,11 @@ Bức ảnh thử nghiệm (bên trái) và các xấp xỉ tốt nhất $A_k$ c
 Vì sao ảnh lại nén tốt? @fig:singular-value-decay so sánh các giá trị kỳ dị của bức ảnh với các giá trị kỳ dị của một ma trận cỡ $128 \times 128$ gồm các mức xám ngẫu nhiên. Các giá trị kỳ dị của bức ảnh giảm liên tục: $\sigma_{21}$ bằng 1.3% của $\sigma_1$, vì các hàng kề nhau của một bức ảnh giống nhau. Với nhiễu, $\sigma_2$ bằng khoảng 10% của $\sigma_1$, giá trị mang mức xám trung bình, và sau đó các giá trị giảm chậm: $\sigma_{51}$ vẫn bằng một nửa $\sigma_2$. Không có một tập nhỏ các mảnh nào mô tả được nhiễu, nên không có xấp xỉ hạng thấp nào tốt cho nó.
 
 ::: figure fig:singular-value-decay {fig=a1-singular-value-decay width=0.7}
-Các giá trị kỳ dị $\sigma_k/\sigma_1$ trên thang logarit, với bức ảnh thử nghiệm và với một ma trận cỡ $128 \times 128$ gồm các giá trị ngẫu nhiên từ 0 đến 255, được ghi là nhiễu. Bức ảnh có hạng 66, nên đường cong của nó dừng ở đó. Nhiễu có hạng đầy đủ, và các giá trị của nó giảm chậm.
+Các giá trị kỳ dị $\sigma_k/\sigma_1$ trên thang lôgarit, với bức ảnh thử nghiệm và với một ma trận cỡ $128 \times 128$ gồm các giá trị ngẫu nhiên từ 0 đến 255, được ghi là nhiễu. Bức ảnh có hạng 66, nên đường cong của nó dừng ở đó. Nhiễu có hạng đầy đủ, và các giá trị của nó giảm chậm.
 :::
 
 ::: remark rem:jpeg
-Định dạng JPEG không dùng SVD. Nó cắt bức ảnh thành các khối $8 \times 8$ điểm ảnh và viết mỗi khối trong một cơ sở cố định gồm các hàm cosin, chủ đề của tập sách về giải tích Fourier. Một cơ sở cố định không cần lưu trữ, còn các vectơ $\mathbf{u}_i$ và $\mathbf{v}_i$ của SVD phải được lưu cùng bức ảnh. SVD cho cơ sở tốt nhất đối với một ma trận cụ thể; nó là công cụ được chọn khi dữ liệu không có cấu trúc cố định nào, như ở chương sau.
+Định dạng JPEG không dùng SVD. Nó cắt bức ảnh thành các khối $8 \times 8$ điểm ảnh và viết mỗi khối trong một cơ sở cố định gồm các hàm côsin, chủ đề của tập sách về giải tích Fourier. Một cơ sở cố định không cần lưu trữ, còn các vectơ $\mathbf{u}_i$ và $\mathbf{v}_i$ của SVD phải được lưu cùng bức ảnh. SVD cho cơ sở tốt nhất đối với một ma trận cụ thể; nó là công cụ được chọn khi dữ liệu không có cấu trúc cố định nào, như ở chương sau.
 :::
 
 Với các ma trận lớn, ngay cả một SVD cũng tốn kém, khoảng $mn^2$ phép toán. Các phương pháp ngẫu nhiên hóa tìm $k$ giá trị kỳ dị và vectơ kỳ dị đầu tiên với khoảng $mnk$ phép toán. Chúng nhân $A$ với một vài vectơ ngẫu nhiên, và các tích nằm chủ yếu trong bao tuyến tính của các vectơ kỳ dị trái đầu tiên [@halko2011]. @exr:svd-randomized thử điều này với hàm `Randomized` của gói.

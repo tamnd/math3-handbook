@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:sim-generators
-1. Từ 0 các trạng thái là $0, 1, 6, 7, 4, 5, 2, 3$ rồi lại 0. Vậy chu kỳ là 8, chu kỳ đầy đủ với mô-đun 8.
+1. Từ 0 các trạng thái là $0, 1, 6, 7, 4, 5, 2, 3$ rồi lại 0. Vậy chu kỳ là 8, chu kỳ đầy đủ với môđun 8.
 2. Bộ sinh có nhiều nhất $2^{32} \approx 4.3 \cdot 10^9$ trạng thái, nên chu kỳ của nó nhiều nhất bằng số này theo @prop:sim-period. Sau chừng ấy số, dãy lặp lại, và phần còn lại của lần chạy chép lại phần đầu của nó. Các mẫu không độc lập, và các thanh sai số là sai.
 3. Một hạt giống cố định làm cho lần chạy tái lập được: một lỗi có thể được chạy lại và tìm ra. Một hạt giống cố định không cho thấy mã chạy đúng với các hạt giống khác, và một phép kiểm thử qua được với một hạt giống có thể qua được nhờ may mắn.
 :::
@@ -201,7 +201,7 @@ vì $\pi(i) Q(i, j) \min(1, r) = \min(\pi(i) Q(i, j), \pi(i) Q(i, j) r)$ với $
 1. $\mathbb{E}\big[h(Y) f(Y) / g(Y)\big] = \int h(y) \frac{f(y)}{g(y)} g(y) \, dy = \int h f = \theta$. Theo @thm:variance-of-sum,
 $$ \operatorname{Var}(\hat\theta) = \frac1n \Big( \int \frac{h^2 f^2}{g} - \theta^2 \Big) . $$
 2. Với $g = h f / \theta$, mỗi số hạng là $h f / g = \theta$, một hằng số, và phương sai bằng 0. Một chương trình không thể dùng $g$ này, vì $g$ chứa số $\theta$ chưa biết.
-3. $f(y) / g(y) = \exp\big(-\frac{y^2}{2} + \frac{(y - 4)^2}{2}\big) = e^{8 - 4y}$. Mô-men bậc hai của một số hạng là $\mathbb{E}[\mathbf{1}_{Y > 4} e^{16 - 8Y}]$. Viết $Y = 4 + W$ với $W \sim \mathcal N(0, 1)$. Nó bằng $e^{-16} \mathbb{E}[e^{-8W} \mathbf{1}_{W > 0}] = e^{-16} e^{32} (1 - \Phi(8))$, vì $e^{-8w} \varphi(w) = e^{32} \varphi(w + 8)$. Vậy phương sai của một số hạng là $e^{16}(1 - \Phi(8)) - p^2 \approx 4.52 \cdot 10^{-9}$, và độ lệch chuẩn của nó là $2.12 \, p$. Một nửa độ rộng tương đối 10 phần trăm cần $n = (1.96 \cdot 2.12 / 0.1)^2 \approx 1730$ mẫu. Ước lượng thông thường cần $n \approx 3.84 / (p \cdot 0.01) \approx 1.2 \cdot 10^7$, nhiều hơn bảy nghìn lần. Phép kiểm thử `TestImportanceTail` cho kết quả phù hợp. Với $10^4$ mẫu, lấy mẫu theo tầm quan trọng cho $3.206 \cdot 10^{-5}$ với sai số chuẩn tương đối $0.022$. Monte Carlo thông thường với $10^6$ mẫu cho $3.4 \cdot 10^{-5}$ với sai số chuẩn tương đối $0.18$.
+3. $f(y) / g(y) = \exp\big(-\frac{y^2}{2} + \frac{(y - 4)^2}{2}\big) = e^{8 - 4y}$. Mômen bậc hai của một số hạng là $\mathbb{E}[\mathbf{1}_{Y > 4} e^{16 - 8Y}]$. Viết $Y = 4 + W$ với $W \sim \mathcal N(0, 1)$. Nó bằng $e^{-16} \mathbb{E}[e^{-8W} \mathbf{1}_{W > 0}] = e^{-16} e^{32} (1 - \Phi(8))$, vì $e^{-8w} \varphi(w) = e^{32} \varphi(w + 8)$. Vậy phương sai của một số hạng là $e^{16}(1 - \Phi(8)) - p^2 \approx 4.52 \cdot 10^{-9}$, và độ lệch chuẩn của nó là $2.12 \, p$. Một nửa độ rộng tương đối 10 phần trăm cần $n = (1.96 \cdot 2.12 / 0.1)^2 \approx 1730$ mẫu. Ước lượng thông thường cần $n \approx 3.84 / (p \cdot 0.01) \approx 1.2 \cdot 10^7$, nhiều hơn bảy nghìn lần. Phép kiểm thử `TestImportanceTail` cho kết quả phù hợp. Với $10^4$ mẫu, lấy mẫu theo tầm quan trọng cho $3.206 \cdot 10^{-5}$ với sai số chuẩn tương đối $0.022$. Monte Carlo thông thường với $10^6$ mẫu cho $3.4 \cdot 10^{-5}$ với sai số chuẩn tương đối $0.18$.
 :::
 
 ::: solution exr:sim-alias-split
@@ -218,5 +218,5 @@ Trong mỗi vòng, cột $l$ ở lại trong một trong hai danh sách. Vậy c
 1. Phép suy ra nằm trong @sec:sim-testing. Vì $0 < u_k < 1$, tổng $9 u_k - 6 u_{k+1} + u_{k+2}$ nằm thực sự giữa $-6$ và $10$. Vậy $c \in \{-5, \dots, 9\}$.
 2. Hai mặt phẳng song song $\mathbf{n} \cdot \mathbf{x} = c$ và $\mathbf{n} \cdot \mathbf{x} = c + 1$ cách nhau một khoảng $1 / |\mathbf{n}|$, với $\mathbf{n} = (9, -6, 1)$ và $|\mathbf{n}| = \sqrt{81 + 36 + 1} = \sqrt{118}$.
 3. Chu kỳ đầy đủ của RANDU rải các điểm của nó đều trên mỗi mặt phẳng, với cùng một mật độ trên mỗi mặt phẳng. Vậy tỉ lệ của mặt phẳng $c$ tỉ lệ với diện tích phần mặt phẳng nằm trong hình lập phương. Với một điểm đều trong hình lập phương, $f_S(c)$ là diện tích này chia cho $|\mathbf{n}|$, nên các tỉ lệ gần với $f_S(c)$. Tổng $A = 9 U_0 - 6 U_1$ có mật độ tăng tuyến tính từ 0 tại $-6$ tới $\frac19$ tại 0, giữ $\frac19$ cho tới 3, và giảm về 0 tại 9. Khi đó $f_S(c) = \int_{c - 1}^{c} f_A$. Vậy $f_S(-5) = \int_{-6}^{-5} \frac{s + 6}{54} \, ds = \frac1{108} \approx 0.00926$ và $f_S(2) = \frac19 \approx 0.1111$. Phép kiểm định tìm được các tỉ lệ $0.00936$ và $0.1117$.
-4. $(6 \cdot 2^{31})^{1/3} \approx 2344$. RANDU dùng 15 mặt phẳng, ít hơn rất nhiều so với mức cận cho phép, nên các khoảng trống $0.092$ của nó là rộng. Một hệ số nhân tốt cho mô-đun này đặt các bộ ba trên nhiều mặt phẳng hơn hẳn, gần nhau hơn nhiều.
+4. $(6 \cdot 2^{31})^{1/3} \approx 2344$. RANDU dùng 15 mặt phẳng, ít hơn rất nhiều so với mức cận cho phép, nên các khoảng trống $0.092$ của nó là rộng. Một hệ số nhân tốt cho môđun này đặt các bộ ba trên nhiều mặt phẳng hơn hẳn, gần nhau hơn nhiều.
 :::

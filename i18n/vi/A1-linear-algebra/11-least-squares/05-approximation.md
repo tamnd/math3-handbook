@@ -27,9 +27,9 @@ $$ \sum_{k=0}^{N-1} \cos(m t_k) = 0 \qquad\text{và}\qquad \sum_{k=0}^{N-1} \sin
 Đặt $\mathbf{z}_k = (\cos m t_k, \sin m t_k)$, một điểm của đường tròn đơn vị ở góc $m t_k = 2\pi mk/N$, và đặt $\mathbf{S} = \mathbf{z}_0 + \dots + \mathbf{z}_{N-1}$. Phép quay $R$ một góc $\theta = 2\pi m/N$ đưa $\mathbf{z}_k$ tới $\mathbf{z}_{k+1}$, và đưa $\mathbf{z}_{N-1}$ tới điểm ở góc $2\pi m$, tức là $\mathbf{z}_0$. Vậy $R$ hoán vị các điểm, và $R\mathbf{S} = \mathbf{S}$, tức là $(R - I)\mathbf{S} = \mathbf{0}$. Ma trận $R - I$ có định thức $(\cos\theta - 1)^2 + \sin^2\theta = 2 - 2\cos\theta$. Định thức này khác 0, vì $0 < \theta < 2\pi$. Vậy $R - I$ khả nghịch, và $\mathbf{S} = \mathbf{0}$. Hai thành phần của $\mathbf{S}$ chính là hai tổng.
 :::
 
-Tổng các sin cũng bằng 0 khi $m = 0$, và khi $-N < m < 0$, vì $\sin(-x) = -\sin x$ và $\cos(-x) = \cos x$, tổng các cosin cũng bằng 0.
+Tổng các sin cũng bằng 0 khi $m = 0$, và khi $-N < m < 0$, vì $\sin(-x) = -\sin x$ và $\cos(-x) = \cos x$, tổng các côsin cũng bằng 0.
 
-::: proposition prop:discrete-fourier (Các sin và cosin lấy mẫu trực giao với nhau)
+::: proposition prop:discrete-fourier (Các sin và côsin lấy mẫu trực giao với nhau)
 Cho $N \ge 3$, và cho $j$ và $l$ là các số nguyên với $0 \le j, l < N/2$. Khi đó các vectơ $\mathbf{c}_0, \mathbf{c}_1, \mathbf{s}_1, \mathbf{c}_2, \mathbf{s}_2, \dots$ có chỉ số nhỏ hơn $N/2$ trực giao với nhau, và
 $$ \mathbf{c}_0 \cdot \mathbf{c}_0 = N, \qquad \mathbf{c}_j \cdot \mathbf{c}_j = \mathbf{s}_j \cdot \mathbf{s}_j = \frac{N}{2} \quad (1 \le j < N/2) . $$
 :::
@@ -37,7 +37,7 @@ $$ \mathbf{c}_0 \cdot \mathbf{c}_0 = N, \qquad \mathbf{c}_j \cdot \mathbf{c}_j =
 ::: proof
 Các công thức biến tích thành tổng của lượng giác cho
 $$ \begin{aligned} \mathbf{c}_j \cdot \mathbf{c}_l &= \tfrac12 \sum_k \bigl(\cos((j - l)t_k) + \cos((j + l)t_k)\bigr), \\ \mathbf{s}_j \cdot \mathbf{s}_l &= \tfrac12 \sum_k \bigl(\cos((j - l)t_k) - \cos((j + l)t_k)\bigr), \\ \mathbf{s}_j \cdot \mathbf{c}_l &= \tfrac12 \sum_k \bigl(\sin((j + l)t_k) + \sin((j - l)t_k)\bigr). \end{aligned} $$
-Vì $j$ và $l$ nhỏ hơn $N/2$, các số $j + l$ và $j - l$ nằm thực sự giữa $-N$ và $N$. Theo @lem:lsq-sum-zero và nhận xét sau nó, mỗi tổng các sin bằng 0, nên $\mathbf{s}_j \cdot \mathbf{c}_l = 0$. Mỗi tổng các cosin bằng 0, trừ khi hệ số nhân với $t_k$ trong đó bằng 0, và khi đó tổng bằng $N$. Với $j \neq l$, cả $j - l$ lẫn $j + l$ đều khác 0, nên $\mathbf{c}_j \cdot \mathbf{c}_l = \mathbf{s}_j \cdot \mathbf{s}_l = 0$. Với $j = l \ge 1$, chỉ có $j - l$ bằng 0, và ta được $N/2$. Với $j = l = 0$, cả hai đều bằng 0, và $\mathbf{c}_0 \cdot \mathbf{c}_0 = N$.
+Vì $j$ và $l$ nhỏ hơn $N/2$, các số $j + l$ và $j - l$ nằm thực sự giữa $-N$ và $N$. Theo @lem:lsq-sum-zero và nhận xét sau nó, mỗi tổng các sin bằng 0, nên $\mathbf{s}_j \cdot \mathbf{c}_l = 0$. Mỗi tổng các côsin bằng 0, trừ khi hệ số nhân với $t_k$ trong đó bằng 0, và khi đó tổng bằng $N$. Với $j \neq l$, cả $j - l$ lẫn $j + l$ đều khác 0, nên $\mathbf{c}_j \cdot \mathbf{c}_l = \mathbf{s}_j \cdot \mathbf{s}_l = 0$. Với $j = l \ge 1$, chỉ có $j - l$ bằng 0, và ta được $N/2$. Với $j = l = 0$, cả hai đều bằng 0, và $\mathbf{c}_0 \cdot \mathbf{c}_0 = N$.
 :::
 
 ## Hệ số Fourier

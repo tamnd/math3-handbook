@@ -112,7 +112,7 @@ $$ \lVert \mathbf{c} - \mathbf{q} \rVert = \sqrt{\frac{1}{n^2} + \Big( 1 - \cos\
 Diện tích của $2mn$ tam giác là $2mn \cdot \tfrac{1}{2} \cdot 2\sin(\pi/m)$ nhân với chiều cao này, và đó là công thức.
 :::
 
-Thừa số $2m \sin(\pi/m)$ tiến đến $2\pi$ khi $m \to \infty$. Thừa số dưới dấu căn phụ thuộc vào tốc độ tăng của $n$ theo $m$. Theo chuỗi Taylor của hàm cosin, $1 - \cos(\pi/m)$ gần với $\pi^2 / (2m^2)$. Vậy nếu cả $m$ và $n$ tiến đến $\infty$ và mọi tam giác trở nên nhỏ:
+Thừa số $2m \sin(\pi/m)$ tiến đến $2\pi$ khi $m \to \infty$. Thừa số dưới dấu căn phụ thuộc vào tốc độ tăng của $n$ theo $m$. Theo chuỗi Taylor của hàm côsin, $1 - \cos(\pi/m)$ gần với $\pi^2 / (2m^2)$. Vậy nếu cả $m$ và $n$ tiến đến $\infty$ và mọi tam giác trở nên nhỏ:
 
 1. với $n = m$, số hạng $n (1 - \cos(\pi/m))$ gần với $\pi^2/(2m)$, tiến đến 0, và $A(m, m) \to 2\pi$;
 2. với $n = m^2$, số hạng tiến đến $\pi^2/2$, và $A(m, m^2) \to 2\pi \sqrt{1 + \pi^4/4} \approx 31.6$;

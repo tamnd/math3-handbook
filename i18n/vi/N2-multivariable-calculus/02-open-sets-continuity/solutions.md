@@ -68,7 +68,7 @@ Hình vuông đóng và bị chặn, nên nó compact. Đường thẳng không 
 ::: solution exr:top-connected-practice
 1. Lồi, nên liên thông đường.
 2. Không lồi: trung điểm $(1/2, 1/2)$ của $(1, 0)$ và $(0, 1)$ không nằm trong tập. Liên thông đường: mỗi điểm được nối với gốc tọa độ dọc trục của nó.
-3. Không lồi và không liên thông đường. Hàm $f(x, y) = x$ nhận các giá trị $1$ và $-1$ trên hyperbol nhưng không nhận giá trị 0, vì $xy = 1$ buộc $x \ne 0$.
+3. Không lồi và không liên thông đường. Hàm $f(x, y) = x$ nhận các giá trị $1$ và $-1$ trên hypebol nhưng không nhận giá trị 0, vì $xy = 1$ buộc $x \ne 0$.
 4. Không lồi: đoạn thẳng từ $(-2, 0)$ tới $(2, 0)$ đi qua gốc tọa độ. Liên thông đường: đi dọc các tia và dọc đường tròn bán kính 2, như với hình vành khăn trong @sec:top-connected.
 :::
 
@@ -96,7 +96,7 @@ Với $r = \lVert (x, y) \rVert$ ta có $|x|^3 \le r x^2$ và $|y|^3 \le r y^2$,
 ::: solution exr:top-graph-closed
 1. Hàm $h(x, y) = y - g(x)$ liên tục trên $\mathbb{R}^2$ theo @prop:top-continuity-rules, và đồ thị là $h^{-1}(\{0\})$, là tập đóng theo @prop:top-preimages.
 2. Miền là $h^{-1}\big((0, \infty)\big)$, là tập mở.
-3. Cho $g(x) = 1/x$ với $x \ne 0$ và $g(0) = 0$. Đồ thị là hyperbol $xy = 1$ cùng với gốc tọa độ, hợp của hai tập đóng, nên nó đóng.
+3. Cho $g(x) = 1/x$ với $x \ne 0$ và $g(0) = 0$. Đồ thị là hypebol $xy = 1$ cùng với gốc tọa độ, hợp của hai tập đóng, nên nó đóng.
 :::
 
 ::: solution exr:top-uniform-practice
@@ -124,14 +124,14 @@ Một không gian mêtric là riêng khi mỗi hình cầu đóng là compact, n
 ::: hint exr:top-image-compact
 1. Cho $(\mathbf{y}_k)$ là một dãy trong $\mathbf{f}(K)$ và chọn $\mathbf{x}_k \in K$ với $\mathbf{f}(\mathbf{x}_k) = \mathbf{y}_k$. Một dãy con của $(\mathbf{x}_k)$ hội tụ trong $K$; áp dụng $\mathbf{f}$.
 2. Tập $f(K) \subseteq \mathbb{R}$ là compact, nên nó bị chặn và đóng. Cận trên đúng của nó là giới hạn của các điểm của $f(K)$, nên nó nằm trong $f(K)$.
-3. Chiếu hyperbol $xy = 1$ xuống trục $x$ bởi $(x, y) \mapsto x$. Ảnh là $\mathbb{R} \setminus \{0\}$.
+3. Chiếu hypebol $xy = 1$ xuống trục $x$ bởi $(x, y) \mapsto x$. Ảnh là $\mathbb{R} \setminus \{0\}$.
 :::
 
 ::: hint exr:top-distance-closed-set
 1. Với mỗi $\mathbf{y} \in F$, $d_F(\mathbf{x}) \le \lVert \mathbf{x} - \mathbf{y} \rVert \le \lVert \mathbf{x} - \mathbf{z} \rVert + \lVert \mathbf{z} - \mathbf{y} \rVert$. Lấy cận dưới đúng theo $\mathbf{y}$, rồi đổi vai trò $\mathbf{x}$ và $\mathbf{z}$.
 2. Cố định $\mathbf{y}_0 \in F$. Cận dưới đúng trên $F$ bằng cận dưới đúng trên tập compact $F \cap \overline{B}(\mathbf{x}, \lVert \mathbf{x} - \mathbf{y}_0 \rVert)$, và có thể áp dụng @thm:extreme-value-rn.
 3. Dùng phần 2.
-4. Hàm $d_F$ liên tục và dương trên $K$ theo phần 3, nên nó có một giá trị nhỏ nhất dương $\delta$ trên $K$. Với hai tập đóng, lấy trục $x$ và hyperbol $xy = 1$.
+4. Hàm $d_F$ liên tục và dương trên $K$ theo phần 3, nên nó có một giá trị nhỏ nhất dương $\delta$ trên $K$. Với hai tập đóng, lấy trục $x$ và hypebol $xy = 1$.
 :::
 
 ::: hint exr:top-open-connected

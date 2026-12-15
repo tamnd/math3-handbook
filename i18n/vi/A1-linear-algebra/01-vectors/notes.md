@@ -18,7 +18,7 @@ Heron ở Alexandria, vào thế kỷ thứ nhất, đã đưa ra công thức t
 
 Phần còn lại của tập sách xây dựng trên hai ý tưởng của chương này. Tổ hợp tuyến tính dẫn đến hệ phương trình ở Chương 2 và ma trận ở Chương 3. Ở đó, tích của một ma trận với một vectơ là một tổ hợp tuyến tính của các cột. Bao tuyến tính và câu hỏi “vectơ này có phải là tổ hợp của các vectơ kia không?” dẫn đến không gian con, cơ sở và số chiều ở Chương 4 và 5. Tích vô hướng, độ dài và góc trở lại ở Chương 10, nơi chúng trở thành tích trong, và phép chiếu trực giao trở thành công cụ của phương pháp bình phương tối thiểu ở Chương 11. Tích hỗn tạp là định thức đầu tiên, và Chương 7 biến nó thành một thể tích trong $\mathbb{R}^n$.
 
-Bên ngoài tập sách này, vectơ trong $\mathbb{R}^3$ biểu diễn lực, vận tốc và trường trong vật lý, và tích có hướng cho mômen lực và lực tác dụng lên một điện tích chuyển động. Vectơ có nhiều thành phần là kiểu dữ liệu chính của thống kê và học máy, nơi độ tương tự cosin của @sec:r-n được dùng để so sánh văn bản và hình ảnh.
+Bên ngoài tập sách này, vectơ trong $\mathbb{R}^3$ biểu diễn lực, vận tốc và trường trong vật lý, và tích có hướng cho mômen lực và lực tác dụng lên một điện tích chuyển động. Vectơ có nhiều thành phần là kiểu dữ liệu chính của thống kê và học máy, nơi độ tương tự côsin của @sec:r-n được dùng để so sánh văn bản và hình ảnh.
 
 ## Sách khác
 
