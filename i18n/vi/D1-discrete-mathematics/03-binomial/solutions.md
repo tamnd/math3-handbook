@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D1-discrete-mathematics/03-binomial/solutions.md
-source_hash: "85da978e"
+source_hash: "8c86ce58"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ reviewed_by: ""
 
 ::: solution exr:bin-hockey-algebra
 1. Với $n = k$, cả hai vế đều bằng 1. Nếu đẳng thức đúng với $n$ thì $\sum_{j=k}^{n+1}\binom{j}{k} = \binom{n+1}{k+1} + \binom{n+1}{k} = \binom{n+2}{k+1}$ theo quy tắc Pascal.
-2. Theo tính đối xứng, $\binom{n+j}{j} = \binom{n+j}{n}$, nên tổng bằng $\sum_{i=n}^{n+k}\binom{i}{n} = \binom{n+k+1}{n+1} = \binom{n+k+1}{k}$, theo đẳng thức gậy khúc côn cầu thứ nhất và tính đối xứng. Trong tam giác, tổng này chạy xuống theo đường chéo kia, bắt đầu từ $\binom{n}{0}$ ở cạnh trái, và kết thúc ở phía trên bên trái của $\binom{n+k+1}{k}$; nó là ảnh đối xứng của chiếc gậy thứ nhất.
+2. Theo tính đối xứng, $\binom{n+j}{j} = \binom{n+j}{n}$, nên tổng bằng $\sum_{i=n}^{n+k}\binom{i}{n} = \binom{n+k+1}{n+1} = \binom{n+k+1}{k}$, theo đẳng thức gậy khúc côn cầu thứ nhất và tính đối xứng. Trong tam giác, tổng này chạy xuống theo đường chéo kia, bắt đầu từ $\binom{n}{0}$ ở cạnh trái, và kết thúc ở phía trên bên phải của $\binom{n+k+1}{k}$; nó là ảnh đối xứng của chiếc gậy thứ nhất.
 3. $j(j+1)(j+2) = 6\binom{j+2}{3}$, nên tổng bằng $6\sum_{i=3}^{n+2}\binom{i}{3} = 6\binom{n+3}{4} = \frac{n(n+1)(n+2)(n+3)}{4}$.
 :::
 

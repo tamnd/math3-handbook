@@ -1,7 +1,7 @@
 ---
 title: Hàm phân phối
 source: content/P1-probability/03-random-variables/03-rv-distribution-functions.md
-source_hash: "47051b95"
+source_hash: "e05a1c16"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Hàm phân phối của số lần ra mặt ngửa trong ba lần tung. Nó nh�
 
 Với một điểm $\omega$ đều trên $[0, 1]$ và $X(\omega) = \omega$, ta được $F(x) = \mathbb{P}([0, x]) = x$ với $0 \le x \le 1$, với $F = 0$ ở bên trái và $F = 1$ ở bên phải. Để có một thời gian chờ, lấy cùng điểm $\omega$ đó trong $[0, 1)$ và đặt $T(\omega) = -\ln(1 - \omega)$. Với $t \ge 0$, biến cố $\{T \le t\}$ là $\{1 - \omega \ge e^{-t}\} = [0, 1 - e^{-t}]$, nên
 $$ F_T(t) = 1 - e^{-t} \quad (t \ge 0), \qquad F_T(t) = 0 \quad (t < 0) . $$
-@fig:rv-cdf-continuous vẽ hai đồ thị đó. Chúng không có bước nhảy, vì không giá trị riêng lẻ nào có xác suất dương. Ta gọi $T$ là một thời gian chờ với cường độ 1. Chương 6 giải thích vì sao nó mô hình hóa việc chờ một biến cố không có trí nhớ, chẳng hạn một tiếng tách của máy đếm Geiger.
+@fig:rv-cdf-continuous vẽ hai đồ thị đó. Chúng không có bước nhảy, vì không giá trị riêng lẻ nào có xác suất dương. Ta gọi $T$ là một thời gian chờ với cường độ 1. Chương 6 giải thích vì sao nó mô hình hóa một thời gian chờ không có trí nhớ, chẳng hạn thời gian chờ một tiếng tách của máy đếm Geiger.
 
 ::: figure fig:rv-cdf-continuous {fig=p1-cdf-continuous width=1.0}
 Hai hàm phân phối không có bước nhảy. (a) Một điểm đều trên $[0, 1]$: $F(x) = x$ trên $[0, 1]$. (b) Thời gian chờ $T$ với $F(t) = 1 - e^{-t}$ khi $t \ge 0$; hàm này tiến dần đến 1 nhưng không bao giờ đạt tới 1.
@@ -67,7 +67,8 @@ Phần 4 nói rằng $F$ liên tục tại $x$ khi và chỉ khi $\mathbb{P}(X =
 
 Hàm phân phối cho xác suất của mọi khoảng, bằng cách lấy hiệu và dùng @thm:cdf-properties. Với $a < b$:
 $$ \mathbb{P}(a < X \le b) = F(b) - F(a), \qquad \mathbb{P}(X > a) = 1 - F(a), $$
-$$ \mathbb{P}(a \le X \le b) = F(b) - F(a-), \qquad \mathbb{P}(a < X < b) = F(b-) - F(a) . $$
+$$ \mathbb{P}(a \le X \le b) = F(b) - F(a-), \qquad \mathbb{P}(a < X < b) = F(b-) - F(a), $$
+$$ \mathbb{P}(a \le X < b) = F(b-) - F(a-) . $$
 Công thức thứ nhất đúng vì $\{X \le b\}$ là hợp rời nhau của $\{X \le a\}$ và $\{a < X \le b\}$. Các công thức còn lại suy ra theo cùng cách đó, cùng với phần 4. Khi $F$ liên tục, bốn khoảng có hai đầu mút $a$ và $b$ đều có xác suất $F(b) - F(a)$.
 
 ::: example ex:rv-traffic-light (Ví dụ mẫu: đèn giao thông)

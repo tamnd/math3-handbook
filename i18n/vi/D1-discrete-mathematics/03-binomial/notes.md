@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/D1-discrete-mathematics/03-binomial/notes.md
-source_hash: "b43f3713"
+source_hash: "e7c45f41"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ J. Bertrand đặt ra bài toán lá phiếu năm 1887 và giải nó bằng m�
 
 E. Lucas chứng minh định lý ở Mục 6 trong một công trình dài năm 1878 [@lucas1878]. E. Kummer đã tìm ra năm 1852 một quy tắc liên quan: lũy thừa lớn nhất của $p$ chia hết $\binom{n}{k}$ là $p^c$, trong đó $c$ là số lần nhớ khi cộng $k$ và $n - k$ trong cơ số $p$. Hình mẫu ở @fig:sierpinski-pascal là tam giác Sierpinski, mang tên W. Sierpinski, người nghiên cứu nó năm 1915 như một đường cong có những tính chất kỳ lạ.
 
-Các chặn của @prop:central-binomial-bounds và các số nguyên tố chia hết $\binom{2n}{n}$ bắt nguồn từ P. Chebyshev, người chứng minh năm 1852 rằng luôn có một số nguyên tố nằm giữa $n$ và $2n$. Năm 1932, P. Erdos tìm ra một chứng minh ngắn chỉ dùng hệ số nhị thức trung tâm và chặn của @exr:bin-primes-product. [@aigner2018, Chapter 2] trình bày chứng minh này.
+Các chặn của @prop:central-binomial-bounds và các số nguyên tố chia hết $\binom{2n}{n}$ bắt nguồn từ P. Chebyshev, người chứng minh năm 1852 rằng luôn có một số nguyên tố nằm giữa $n$ và $2n$. Năm 1932, P. Erdős tìm ra một chứng minh ngắn chỉ dùng hệ số nhị thức trung tâm và chặn của @exr:bin-primes-product. [@aigner2018, Chapter 2] trình bày chứng minh này.
 
 ## Đi tiếp từ đây
 

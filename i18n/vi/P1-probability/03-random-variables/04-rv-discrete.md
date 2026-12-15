@@ -1,7 +1,7 @@
 ---
 title: Biến ngẫu nhiên rời rạc
 source: content/P1-probability/03-random-variables/04-rv-discrete.md
-source_hash: "fe6791bd"
+source_hash: "dd8047d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ $$ p_X(k) = \binom{n}{k} p^k (1 - p)^{n-k}, \qquad k = 0, 1, \ldots, n . $$
 Hai hàm khối xác suất dưới dạng các cột. (a) Số lần ra mặt ngửa trong bốn lần tung một đồng xu cân đối, với $p(k) = \binom{4}{k} / 16$. (b) Lần tung ra mặt ngửa đầu tiên với một đồng xu cân đối, với $p(n) = 2^{-n}$: vô hạn cột, mỗi cột cao bằng một nửa cột trước, với tổng chiều cao bằng 1.
 :::
 
-Một biến ngẫu nhiên rời rạc có thể có tập giá trị trù mật. Liệt kê các số hữu tỉ của $[0, 1]$ thành $q_1, q_2, q_3, \ldots$ và cho $X$ nhận giá trị $q_n$ với xác suất $2^{-n}$. Khi đó $X$ rời rạc, và hàm phân phối của nó nhảy tại mọi số hữu tỉ của $[0, 1]$. Không có khoảng nào của $[0, 1]$, dù ngắn đến đâu, là một bậc mà trên đó $F_X$ không đổi. Vậy “rời rạc” nghĩa là tập giá trị đếm được, chứ không phải các giá trị nằm cách xa nhau.
+Một biến ngẫu nhiên rời rạc có thể có tập giá trị trù mật. Liệt kê các số hữu tỉ của $[0, 1]$ thành $q_1, q_2, q_3, \ldots$ và cho $X$ nhận giá trị $q_n$ với xác suất $2^{-n}$. Khi đó $X$ rời rạc, và hàm phân phối của nó nhảy tại mọi số hữu tỉ của $[0, 1]$. Vậy $F_X$ không là hằng trên bất kỳ khoảng con nào của $[0, 1]$, dù ngắn đến đâu. Vậy “rời rạc” nghĩa là tập giá trị đếm được, chứ không phải các giá trị nằm cách xa nhau.
 
 Điểm đều trên $[0, 1]$ không rời rạc. Mỗi giá trị có xác suất 0, nên với mọi tập đếm được $S$, tính cộng tính đếm được cho $\mathbb{P}(X \in S) = \sum_{x \in S} 0 = 0$, chứ không phải 1. Thời gian chờ $W$ ở đèn giao thông của @sec:rv-distribution-functions cũng không rời rạc: nó nhận giá trị 0 với xác suất $\frac13$, và phần xác suất còn lại trải trên $(0, 2]$ mà không có thêm bước nhảy nào.
 

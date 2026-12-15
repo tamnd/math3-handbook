@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/03-random-variables/exercises.md
-source_hash: "b4297adf"
+source_hash: "3ef6aefe"
 translator: agent
 reviewed_by: ""
 ---
@@ -130,7 +130,7 @@ Cho $X$ có hàm phân phối liên tục $F$.
 
 1. Chứng minh rằng $\mathbb{P}(F(X) \le u) = u$ với mọi $u \in (0, 1)$. Gợi ý: gọi $x$ là điểm lớn nhất với $F(x) = u$.
 2. Suy ra $F(X)$ đều trên $[0, 1]$.
-3. Cho $X$ ghi nhận mặt ngửa khi tung một đồng xu cân đối, với $X = 1$ khi ra mặt ngửa và $X = 0$ khi ra mặt sấp. Tìm phân phối của $F(X)$, và chứng minh rằng nó không phải là phân phối đều.
+3. Cho $X$ là số mặt ngửa trong một lần tung một đồng xu cân đối, với $X = 1$ khi ra mặt ngửa và $X = 0$ khi ra mặt sấp. Tìm phân phối của $F(X)$, và chứng minh rằng nó không phải là phân phối đều.
 :::
 
 ::: exercise exr:rv-jumps-countable {level=3}

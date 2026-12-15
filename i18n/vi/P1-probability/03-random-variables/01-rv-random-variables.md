@@ -1,7 +1,7 @@
 ---
 title: Biến ngẫu nhiên
 source: content/P1-probability/03-random-variables/01-rv-random-variables.md
-source_hash: "45f02030"
+source_hash: "1ca31a35"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Một phản ví dụ cho thấy điều gì có thể sai. Gieo một con xúc 
 
 Ta luôn cộng, nhân và so sánh các biến ngẫu nhiên. Kết quả sau cho thấy làm như vậy là an toàn.
 
-::: proposition prop:rv-sums (Tổng, tích và giá trị lớn nhất)
+::: proposition prop:rv-sums (Tổng, bội và giá trị lớn nhất)
 Cho $X$ và $Y$ là các biến ngẫu nhiên trên $(\Omega, \mathcal{F}, \mathbb{P})$ và $c \in \mathbb{R}$. Khi đó $cX$, $X + Y$, $\max(X, Y)$ và $\min(X, Y)$ là các biến ngẫu nhiên.
 :::
 

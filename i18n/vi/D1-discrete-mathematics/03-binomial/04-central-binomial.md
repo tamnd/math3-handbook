@@ -1,7 +1,7 @@
 ---
 title: Hệ số nhị thức trung tâm
 source: content/D1-discrete-mathematics/03-binomial/04-central-binomial.md
-source_hash: "efe5b00b"
+source_hash: "8edc2b95"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Hệ số trung tâm cũng mang thông tin về các số nguyên tố. Mọi s�
 Các số nguyên tố $p$ với $10 < p \le 20$ là 11, 13, 17 và 19, có tích bằng $46\,189$. Và $\binom{20}{10} = 184\,756 = 4 \cdot 46\,189$.
 :::
 
-Khi nhiều số nguyên tố khác nhau cùng chia hết một số thì tích của chúng cũng chia hết số đó (F1 Chương 9). Vậy tích các số nguyên tố trong $(n, 2n]$ chia hết $\binom{2n}{n}$ và không vượt quá $4^n$. Một tích của nhiều số nguyên tố lớn hơn $n$ không thể nhỏ như thế, nên giữa $n$ và $2n$ không thể có quá nhiều số nguyên tố. @exr:bin-primes-product theo ý tưởng này để chặn tích của mọi số nguyên tố không vượt quá $m$. P. Erdos đã dùng chính hệ số này để chứng minh rằng giữa $n$ và $2n$ luôn có một số nguyên tố (xem phần ghi chú).
+Khi nhiều số nguyên tố khác nhau cùng chia hết một số thì tích của chúng cũng chia hết số đó (F1 Chương 9). Vậy tích các số nguyên tố trong $(n, 2n]$ chia hết $\binom{2n}{n}$ và không vượt quá $4^n$. Một tích của nhiều số nguyên tố lớn hơn $n$ không thể nhỏ như thế, nên giữa $n$ và $2n$ không thể có quá nhiều số nguyên tố. @exr:bin-primes-product theo ý tưởng này để chặn tích của mọi số nguyên tố không vượt quá $m$. P. Erdős đã dùng chính hệ số này để chứng minh rằng giữa $n$ và $2n$ luôn có một số nguyên tố (xem phần ghi chú).
 
 ::: check chk:bin-central
 1. Kiểm tra @prop:central-binomial-bounds với $n = 4$.

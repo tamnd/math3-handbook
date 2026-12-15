@@ -1,7 +1,7 @@
 ---
 title: Phân vị và mô phỏng
 source: content/P1-probability/03-random-variables/07-rv-quantiles.md
-source_hash: "c05b6d87"
+source_hash: "2b4e9249"
 translator: agent
 reviewed_by: ""
 ---
@@ -108,7 +108,7 @@ Các bài kiểm thử của gói chạy chương trình với các hạt giốn
 | 10000 | 0.0052 | 0.518 |
 | 100000 | 0.0033 | 1.033 |
 
-Khoảng cách dần tới 0, với tốc độ cỡ $\frac{1}{\sqrt n}$: cột cuối cùng luôn ở gần 1. Việc khoảng cách dần tới 0 với xác suất 1 là một định lý, và $\sqrt{n} \, D_n$ có một phân phối giới hạn đã biết. Các công cụ cho những kết quả như vậy có ở Chương 10 và Chương 11, và Chương 13 dùng $D_n$ để kiểm tra một bộ sinh mẫu. Hiện tại, bảng này là một phép kiểm tra chương trình: nếu ta dùng sai hàm phân vị, $D_n$ sẽ dừng lại gần một số dương.
+Khoảng cách dần tới 0, với tốc độ cỡ $\frac{1}{\sqrt n}$: cột cuối cùng không tăng lên và cũng không dần tới 0, các giá trị của nó luôn nằm giữa 0.5 và 1.1. Việc khoảng cách dần tới 0 với xác suất 1 là một định lý, và $\sqrt{n} \, D_n$ có một phân phối giới hạn đã biết. Các công cụ cho những kết quả như vậy có ở Chương 10 và Chương 11, và Chương 13 dùng $D_n$ để kiểm tra một bộ sinh mẫu. Hiện tại, bảng này là một phép kiểm tra chương trình: nếu ta dùng sai hàm phân vị, $D_n$ sẽ dừng lại gần một số dương.
 
 ::: pitfall pit:rv-quantile-inverse (Lấy ngược một hàm không có hàm ngược)
 Để mô phỏng đèn giao thông, có người sẽ thử giải phương trình $F(x) = u$ để tìm $x$. Với $u = 0.2$, phương trình vô nghiệm, vì $F$ nhảy qua $0.2$ tại 0. Với một con xúc xắc và $u = \frac12$, phương trình có vô số nghiệm, là mọi điểm của $[3, 4)$. Hàm phân vị với “$\inf$” và “$\ge$” giải quyết cả hai vấn đề cùng lúc. Nếu bạn lập trình nó với “$>$” thay cho “$\ge$”, các đoạn nằm ngang sẽ đẩy đáp số về đầu mút bên phải, và quy tắc đổi chỗ không còn đúng.
