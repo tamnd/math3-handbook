@@ -59,5 +59,5 @@ There is no rule for $\infty - \infty$ or for $0 \cdot \infty$. With $a_n = n$ t
 ::: check chk:seq-infinity
 1. Prove from the definition that $n^2 - 10n \to \infty$.
 2. Give a sequence with $a_n \to \infty$ and $b_n \to \infty$ such that $a_n - b_n$ has no limit, finite or infinite.
-3. Does $n \sin(n\pi/2)$ tend to infinity? Is it bounded?
+3. (Uses $\sin$ and $\pi$ as at school; Chapter 16 defines them.) Does $n \sin(n\pi/2)$ tend to infinity? Is it bounded?
 :::
