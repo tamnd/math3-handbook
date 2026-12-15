@@ -708,6 +708,7 @@
 - id: exponential-function
   term:
     en: exponential function
+    vi: hàm mũ
   forms:
     en: [exponential functions]
   home: N1/16-elementary-functions/01-elem-exp
@@ -716,6 +717,7 @@
 - id: natural-logarithm
   term:
     en: natural logarithm
+    vi: lôgarit tự nhiên
   forms:
     en: [natural logarithms]
   home: N1/16-elementary-functions/02-elem-log
@@ -724,6 +726,7 @@
 - id: real-power
   term:
     en: real power
+    vi: lũy thừa với số mũ thực
   forms:
     en: [real powers]
   home: N1/16-elementary-functions/03-elem-powers
@@ -732,48 +735,64 @@
 - id: sine
   term:
     en: sine
+    vi: hàm sin
   forms:
     en: [sines]
+    vi: [sin]
   home: N1/16-elementary-functions/05-elem-sin-cos
   prerequisites: [series, absolute-convergence]
   mathlib: Real.sin
 - id: cosine
   term:
     en: cosine
+    vi: hàm côsin
   forms:
     en: [cosines]
+    vi: [côsin]
   home: N1/16-elementary-functions/05-elem-sin-cos
   prerequisites: [series, absolute-convergence]
   mathlib: Real.cos
 - id: pi
   term:
     en: pi
+    vi: số pi
   home: N1/16-elementary-functions/06-elem-pi
   prerequisites: [cosine]
   mathlib: Real.pi
 - id: tangent-function
   term:
     en: tangent
+    vi: hàm tang
   forms:
     en: [tangents]
+    vi: [tang]
   home: N1/16-elementary-functions/07-elem-tan-arctan
   prerequisites: [sine, cosine]
   mathlib: Real.tan
 - id: arctangent
   term:
     en: arctangent
+    vi: hàm arctang
+  forms:
+    vi: [arctang]
   home: N1/16-elementary-functions/07-elem-tan-arctan
   prerequisites: [tangent-function, strictly-monotone]
   mathlib: Real.arctan
 - id: hyperbolic-sine
   term:
     en: hyperbolic sine
+    vi: hàm sin hypebolic
+  forms:
+    vi: [sin hypebolic]
   home: N1/16-elementary-functions/08-elem-hyperbolic
   prerequisites: [exponential-function]
   mathlib: Real.sinh
 - id: hyperbolic-cosine
   term:
     en: hyperbolic cosine
+    vi: hàm côsin hypebolic
+  forms:
+    vi: [côsin hypebolic]
   home: N1/16-elementary-functions/08-elem-hyperbolic
   prerequisites: [exponential-function]
   mathlib: Real.cosh
