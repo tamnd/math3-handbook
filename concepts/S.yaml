@@ -5236,6 +5236,68 @@
 # S16 Chapter 7
 
 # S16 Chapter 8
+- id: chord
+  term:
+    en: chord
+    vi: dây cung
+  forms:
+    en: [chords]
+  home: S16/08-circle-theorems/01-cir-chords
+  prerequisites: [circle, line-segment]
+- id: central-angle
+  term:
+    en: central angle
+    vi: góc ở tâm
+  forms:
+    en: [central angles]
+  home: S16/08-circle-theorems/01-cir-chords
+  prerequisites: [angle, centre-of-circle]
+- id: secant-line
+  term:
+    en: secant
+    vi: cát tuyến
+  forms:
+    en: [secants]
+  home: S16/08-circle-theorems/02-cir-tangents
+  prerequisites: [circle, line]
+- id: tangent-to-circle
+  term:
+    en: tangent to a circle
+    vi: tiếp tuyến của đường tròn
+  forms:
+    en: [tangents to a circle]
+  home: S16/08-circle-theorems/02-cir-tangents
+  prerequisites: [circle, line]
+- id: arc
+  term:
+    en: arc
+    vi: cung
+  forms:
+    en: [arcs]
+  home: S16/08-circle-theorems/03-cir-inscribed
+  prerequisites: [circle]
+- id: inscribed-angle
+  term:
+    en: inscribed angle
+    vi: góc nội tiếp
+  forms:
+    en: [inscribed angles]
+  home: S16/08-circle-theorems/03-cir-inscribed
+  prerequisites: [angle, chord]
+- id: cyclic-quadrilateral
+  term:
+    en: cyclic quadrilateral
+    vi: tứ giác nội tiếp
+  forms:
+    en: [cyclic quadrilaterals]
+  home: S16/08-circle-theorems/04-cir-cyclic
+  prerequisites: [quadrilateral, circle]
+- id: power-of-a-point
+  term:
+    en: power of a point
+    vi: phương tích của một điểm
+  home: S16/08-circle-theorems/05-cir-power
+  prerequisites: [circle, radius]
 
 # S16 Chapter 9
 
