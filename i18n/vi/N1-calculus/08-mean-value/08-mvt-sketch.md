@@ -1,7 +1,7 @@
 ---
 title: Phác họa đồ thị
 source: content/N1-calculus/08-mean-value/08-mvt-sketch.md
-source_hash: "9d24412b"
+source_hash: "cf634bb6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Các kết quả của chương này cho ta hình dạng của một đồ thị
 
 ::: definition def:mvt-inflection-point (Điểm uốn)
 Cho $f$ khả vi trên một khoảng mở chứa $c$. Điểm $c$ là một **điểm uốn** của $f$ khi có một $\delta > 0$ sao cho $f$ lồi trên $(c - \delta, c]$ và lõm trên $[c, c + \delta)$, hoặc lõm trên khoảng thứ nhất và lồi trên khoảng thứ hai.
+:::
+
+::: lean def:mvt-inflection-point
 :::
 
 Tại một điểm uốn, đồ thị cắt qua tiếp tuyến của nó. Nếu $f''$ liên tục và đổi dấu tại $c$, thì $c$ là một điểm uốn và $f''(c) = 0$ theo @thm:intermediate-value. Nhưng điều kiện $f''(c) = 0$ là không đủ: $x^4$ có $f''(0) = 0$ và lồi trên toàn bộ $\mathbb{R}$.

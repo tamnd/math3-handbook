@@ -16,6 +16,9 @@ $$ \frac{f(x)}{g(x)} = \frac{f(x) - f(a)}{g(x) - g(a)} = \frac{f'(c_x)}{g'(c_x)}
 Let $\varepsilon > 0$, and take $\delta > 0$ with $|f'(t)/g'(t) - L| < \varepsilon$ for $a < t < a + \delta$. For $a < x < a + \delta$ the point $c_x$ lies in $(a, a + \delta)$, so $|f(x)/g(x) - L| < \varepsilon$. For $x \to b^-$ the proof is the same with $[x, b]$, and a two-sided limit is two one-sided limits (@prop:cont-two-sides). For $L = \infty$, replace the condition on $\varepsilon$ by $f'(t)/g'(t) > M$.
 :::
 
+::: lean thm:lhopital
+:::
+
 @fig:mvt-lhopital shows the rule for $f(x) = \sqrt{1 + x} - 1$ and $g(x) = x$ near 0.
 
 ::: figure fig:mvt-lhopital {fig=n1-lhopital width=1}

@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm không thể có bước nhảy
 source: content/N1-calculus/08-mean-value/05-mvt-darboux.md
-source_hash: "aef74266"
+source_hash: "31bd3fd0"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $f$ khả vi trên $[a, b]$, với các đạo hàm một phía tại $a$ v�
 
 ::: proof
 Giả sử $f'(a) < k < f'(b)$; trường hợp còn lại suy ra bằng cách xét $-f$ và $-k$. Đặt $g(x) = f(x) - kx$. Khi đó $g$ liên tục trên $[a, b]$, với $g'(a) = f'(a) - k < 0$ và $g'(b) = f'(b) - k > 0$. Theo @thm:extreme-value, $g$ đạt giá trị nhỏ nhất trên $[a, b]$ tại một điểm $c$ nào đó. Giá trị nhỏ nhất không đạt tại $a$. Thật vậy, thương $\big(g(a + h) - g(a)\big)/h$ dần tới $g'(a) < 0$ khi $h \to 0^+$, nên nó âm với mọi $h > 0$ đủ nhỏ, và khi đó $g(a + h) < g(a)$. Tương tự, thương $\big(g(b - h) - g(b)\big)/(-h)$ dần tới $g'(b) > 0$, nên $g(b - h) < g(b)$ với mọi $h > 0$ đủ nhỏ, và giá trị nhỏ nhất không đạt tại $b$. Vậy $c \in (a, b)$, và theo @thm:fermat-extremum, $g'(c) = 0$, tức là $f'(c) = k$.
+:::
+
+::: lean prop:darboux
 :::
 
 Chứng minh không dùng tính liên tục của $f'$, tính chất có thể không có. Nó chỉ dùng định lý giá trị lớn nhất nhỏ nhất cho $g$, hàm liên tục theo @thm:differentiable-continuous. Định lý giá trị trung gian cho hàm liên tục có một chứng minh bằng phương pháp chia đôi; chứng minh ở đây thì khác.

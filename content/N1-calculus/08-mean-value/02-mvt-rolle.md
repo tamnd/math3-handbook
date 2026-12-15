@@ -12,6 +12,9 @@ Let $f$ be continuous on $[a, b]$ and differentiable on $(a, b)$, with $a < b$ a
 By @thm:extreme-value, $f$ has a maximum value $M$ and a minimum value $m$ on $[a, b]$. If $M = m$, then $f$ is constant, and $f'(c) = 0$ for each $c \in (a, b)$. If $M > m$, then $M$ or $m$ differs from the common value $f(a) = f(b)$. Say $M$ does, and let $f(c) = M$. Then $c$ is not $a$ or $b$, so $c \in (a, b)$. The maximum at $c$ is a local maximum, and $f$ is differentiable at $c$. By @thm:fermat-extremum, $f'(c) = 0$. The case of $m$ is the same.
 :::
 
+::: lean thm:rolle
+:::
+
 In @fig:mvt-rolle the theorem gives two points.
 
 ::: figure fig:mvt-rolle {fig=n1-rolle width=0.8}

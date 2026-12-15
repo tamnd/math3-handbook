@@ -28,6 +28,9 @@ Conversely, if $s(x, z) \le s(z, y)$ for all such points, then $f$ is convex.
 Write $z = tx + (1 - t)y$ with $t = (y - z)/(y - x) \in (0, 1)$. Then $z - x = (1 - t)(y - x)$ and $y - z = t(y - x)$. Convexity says $f(z) \le t f(x) + (1 - t) f(y)$. Subtract $f(x)$ from both sides: $f(z) - f(x) \le (1 - t)\big(f(y) - f(x)\big)$. Divide by $z - x = (1 - t)(y - x)$ to get $s(x, z) \le s(x, y)$. Subtract the inequality from $f(y)$ instead: $f(y) - f(z) \ge t\big(f(y) - f(x)\big)$. Divide by $y - z = t(y - x)$ to get $s(x, y) \le s(z, y)$. For the converse, the inequality $s(x, z) \le s(z, y)$ reads $t\big(f(z) - f(x)\big) \le (1 - t)\big(f(y) - f(z)\big)$ after multiplication by $t(1 - t)(y - x)$, and this is $f(z) \le t f(x) + (1 - t) f(y)$.
 :::
 
+::: lean lem:mvt-three-chords
+:::
+
 ::: proposition prop:convex-second-derivative (Convexity and derivatives)
 Let $f$ be differentiable on an open interval $I$.
 

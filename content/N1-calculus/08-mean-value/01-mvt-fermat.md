@@ -28,6 +28,9 @@ $$ \frac{f(c + h) - f(c)}{h} \le 0 . $$
 As $h \to 0^+$ the quotient tends to $f'(c)$, and limits keep weak inequalities, so $f'(c) \le 0$. For $-\delta < h < 0$ the numerator is again $\le 0$ but $h < 0$, so the quotient is $\ge 0$. As $h \to 0^-$ this gives $f'(c) \ge 0$. Together, $f'(c) = 0$. At a local minimum of $f$, the function $-f$ has a local maximum, so $-f'(c) = 0$.
 :::
 
+::: lean thm:fermat-extremum
+:::
+
 The proof uses points on both sides of $c$, and this is why $c$ must be an inner point. In @fig:mvt-fermat-rule the end point 3 is a maximum with $f'(3) = 6$. A point $c$ with $f'(c) = 0$ is a **critical point** of $f$. Fermat's rule says that the local extrema of a differentiable function on an open interval are among its critical points. This gives a method for a continuous function $f$ on $[a, b]$ that is differentiable on $(a, b)$. The maximum and the minimum exist by @thm:extreme-value. Each of them is at an end point or at an inner point, and at an inner point it is a local extremum, so there $f' = 0$. So we compute $f$ at $a$, at $b$ and at the critical points in $(a, b)$, and compare the values.
 
 ::: example ex:mvt-box (The largest box)

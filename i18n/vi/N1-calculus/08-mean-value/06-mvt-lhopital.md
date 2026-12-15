@@ -1,7 +1,7 @@
 ---
 title: Quy tắc L'Hôpital
 source: content/N1-calculus/08-mean-value/06-mvt-lhopital.md
-source_hash: "71992fe7"
+source_hash: "d5514cd6"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Khi đó $g(x) \ne 0$ với $x \in (a, b)$, và $f(x)/g(x) \to L$ khi $x \to a^+
 Đặt $f(a) = g(a) = 0$. Khi đó $f$ và $g$ liên tục trên $[a, x]$ với mỗi $x \in (a, b)$, và khả vi trên $(a, x)$, với $g' \ne 0$ trên đó. Theo @thm:cauchy-mean-value, $g(x) = g(x) - g(a) \ne 0$, và có một $c_x \in (a, x)$ với
 $$ \frac{f(x)}{g(x)} = \frac{f(x) - f(a)}{g(x) - g(a)} = \frac{f'(c_x)}{g'(c_x)} . $$
 Cho $\varepsilon > 0$, và lấy $\delta > 0$ sao cho $|f'(t)/g'(t) - L| < \varepsilon$ khi $a < t < a + \delta$. Với $a < x < a + \delta$, điểm $c_x$ nằm trong $(a, a + \delta)$, nên $|f(x)/g(x) - L| < \varepsilon$. Khi $x \to b^-$, chứng minh giống hệt với $[x, b]$, và một giới hạn hai phía là hai giới hạn một phía (@prop:cont-two-sides). Khi $L = \infty$, thay điều kiện theo $\varepsilon$ bằng $f'(t)/g'(t) > M$.
+:::
+
+::: lean thm:lhopital
 :::
 
 @fig:mvt-lhopital minh họa quy tắc cho $f(x) = \sqrt{1 + x} - 1$ và $g(x) = x$ gần 0.

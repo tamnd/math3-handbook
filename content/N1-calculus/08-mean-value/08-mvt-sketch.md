@@ -8,6 +8,9 @@ The results of this chapter give the shape of a graph from the signs of $f'$ and
 Let $f$ be differentiable on an open interval that contains $c$. The point $c$ is an **inflection point** of $f$ when there is a $\delta > 0$ such that $f$ is convex on $(c - \delta, c]$ and concave on $[c, c + \delta)$, or concave on the first and convex on the second.
 :::
 
+::: lean def:mvt-inflection-point
+:::
+
 At an inflection point the graph crosses its tangent line. If $f''$ is continuous and changes its sign at $c$, then $c$ is an inflection point and $f''(c) = 0$ by @thm:intermediate-value. But the condition $f''(c) = 0$ is not enough: $x^4$ has $f''(0) = 0$ and is convex on all of $\mathbb{R}$.
 
 To sketch the graph of $f$, work through these steps.

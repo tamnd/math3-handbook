@@ -12,6 +12,9 @@ Let $f$ be differentiable on $[a, b]$, with one-sided derivatives at $a$ and $b$
 Let $f'(a) < k < f'(b)$; the other case follows for $-f$ and $-k$. Let $g(x) = f(x) - kx$. Then $g$ is continuous on $[a, b]$, with $g'(a) = f'(a) - k < 0$ and $g'(b) = f'(b) - k > 0$. By @thm:extreme-value, $g$ has a minimum on $[a, b]$ at some point $c$. The minimum is not at $a$. Indeed, the quotient $\big(g(a + h) - g(a)\big)/h$ tends to $g'(a) < 0$ as $h \to 0^+$, so it is negative for all small $h > 0$, and then $g(a + h) < g(a)$. In the same way, the quotient $\big(g(b - h) - g(b)\big)/(-h)$ tends to $g'(b) > 0$, so $g(b - h) < g(b)$ for all small $h > 0$, and the minimum is not at $b$. So $c \in (a, b)$, and by @thm:fermat-extremum $g'(c) = 0$, that is $f'(c) = k$.
 :::
 
+::: lean prop:darboux
+:::
+
 The proof does not use the continuity of $f'$, which may fail. It uses only the extreme value theorem for $g$, which is continuous by @thm:differentiable-continuous. The intermediate value theorem for continuous functions has a proof by bisection; this proof is different.
 
 A second fact about derivatives comes from the mean value theorem. It is a test for the derivative at a single point, and it is often easier than the quotient.

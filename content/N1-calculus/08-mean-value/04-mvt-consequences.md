@@ -12,6 +12,9 @@ Let $f$ be continuous on an interval $I$ and differentiable with $f'(x) = 0$ at 
 Let $x < y$ be points of $I$. All points between $x$ and $y$ are inner points of $I$. By @thm:mean-value there is a $c \in (x, y)$ with $f(y) - f(x) = f'(c)(y - x) = 0$. So $f(x) = f(y)$ for all $x, y \in I$.
 :::
 
+::: lean prop:zero-derivative-constant
+:::
+
 ::: corollary cor:mvt-same-derivative (Equal derivatives)
 If $f$ and $g$ are differentiable on an interval $I$ with $f' = g'$, then $f - g$ is constant on $I$.
 :::

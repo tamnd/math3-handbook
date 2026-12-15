@@ -1,7 +1,7 @@
 ---
 title: Định lý giá trị trung bình
 source: content/N1-calculus/08-mean-value/03-mvt-mean-value.md
-source_hash: "ec0557a9"
+source_hash: "79ad7208"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $$ f'(c) = \frac{f(b) - f(a)}{b - a} . $$ {#eq:mvt-mean-value}
 
 ::: proof
 Gọi $m = \big(f(b) - f(a)\big)/(b - a)$ là hệ số góc của dây cung, và $\ell(x) = f(a) + m(x - a)$ là đường thẳng đi qua $(a, f(a))$ và $(b, f(b))$. Hàm $g = f - \ell$ liên tục trên $[a, b]$ và khả vi trên $(a, b)$, với $g'(x) = f'(x) - m$. Ngoài ra $g(a) = 0$ và $g(b) = f(b) - f(a) - m(b - a) = 0$. Theo @thm:rolle, có một $c \in (a, b)$ với $g'(c) = 0$, tức là $f'(c) = m$.
+:::
+
+::: lean thm:mean-value
 :::
 
 **Định lý giá trị trung bình** là tên gọi của @thm:mean-value. Theo ngôn ngữ chuyển động, gọi $f(t)$ là vị trí của một chiếc ô tô tại thời điểm $t$. Khi đó vế phải của @eq:mvt-mean-value là vận tốc trung bình trên $[a, b]$, và $f'(c)$ là vận tốc tại thời điểm $c$. Định lý cho ta thời điểm ở phần mở đầu, lúc vận tốc bằng vận tốc trung bình. Hai dạng khác của @eq:mvt-mean-value rất hay dùng. Dạng thứ nhất là

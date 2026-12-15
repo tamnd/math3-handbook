@@ -1,7 +1,7 @@
 ---
 title: Hàm lồi
 source: content/N1-calculus/08-mean-value/07-mvt-convex.md
-source_hash: "5d405ef2"
+source_hash: "d48a4add"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Ngược lại, nếu $s(x, z) \le s(z, y)$ với mọi bộ ba điểm như v�
 
 ::: proof
 Viết $z = tx + (1 - t)y$ với $t = (y - z)/(y - x) \in (0, 1)$. Khi đó $z - x = (1 - t)(y - x)$ và $y - z = t(y - x)$. Tính lồi cho $f(z) \le t f(x) + (1 - t) f(y)$. Trừ hai vế cho $f(x)$: $f(z) - f(x) \le (1 - t)\big(f(y) - f(x)\big)$. Chia cho $z - x = (1 - t)(y - x)$, ta được $s(x, z) \le s(x, y)$. Thay vào đó, lấy $f(y)$ trừ đi hai vế của bất đẳng thức: $f(y) - f(z) \ge t\big(f(y) - f(x)\big)$. Chia cho $y - z = t(y - x)$, ta được $s(x, y) \le s(z, y)$. Với chiều ngược lại, sau khi nhân với $t(1 - t)(y - x)$, bất đẳng thức $s(x, z) \le s(z, y)$ trở thành $t\big(f(z) - f(x)\big) \le (1 - t)\big(f(y) - f(z)\big)$, và đây chính là $f(z) \le t f(x) + (1 - t) f(y)$.
+:::
+
+::: lean lem:mvt-three-chords
 :::
 
 ::: proposition prop:convex-second-derivative (Tính lồi và đạo hàm)

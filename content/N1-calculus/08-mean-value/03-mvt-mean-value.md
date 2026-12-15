@@ -13,6 +13,9 @@ $$ f'(c) = \frac{f(b) - f(a)}{b - a} . $$ {#eq:mvt-mean-value}
 Let $m = \big(f(b) - f(a)\big)/(b - a)$ be the slope of the chord, and let $\ell(x) = f(a) + m(x - a)$ be the line through $(a, f(a))$ and $(b, f(b))$. The function $g = f - \ell$ is continuous on $[a, b]$ and differentiable on $(a, b)$, with $g'(x) = f'(x) - m$. Also $g(a) = 0$ and $g(b) = f(b) - f(a) - m(b - a) = 0$. By @thm:rolle there is a $c \in (a, b)$ with $g'(c) = 0$, that is $f'(c) = m$.
 :::
 
+::: lean thm:mean-value
+:::
+
 The **mean value theorem** is the name for @thm:mean-value. In the language of motion, let $f(t)$ be the position of a car at the time $t$. Then the right side of @eq:mvt-mean-value is the average speed on $[a, b]$, and $f'(c)$ is the speed at the time $c$. The theorem gives the moment of the introduction at which the speed equals the average. Two other forms of @eq:mvt-mean-value are useful. The first is
 $$ f(b) - f(a) = f'(c)\,(b - a) . $$
 The second puts $b = a + h$ and writes $c = a + \theta h$ with $0 < \theta < 1$:

@@ -1,7 +1,7 @@
 ---
 title: Định lý Rolle
 source: content/N1-calculus/08-mean-value/02-mvt-rolle.md
-source_hash: "12fa7089"
+source_hash: "38e1567f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $f$ liên tục trên $[a, b]$ và khả vi trên $(a, b)$, với $a < b$ v�
 
 ::: proof
 Theo @thm:extreme-value, $f$ có giá trị lớn nhất $M$ và giá trị nhỏ nhất $m$ trên $[a, b]$. Nếu $M = m$ thì $f$ là hàm hằng, và $f'(c) = 0$ với mọi $c \in (a, b)$. Nếu $M > m$ thì $M$ hoặc $m$ khác giá trị chung $f(a) = f(b)$. Giả sử $M$ khác, và gọi $c$ là điểm có $f(c) = M$. Khi đó $c$ không phải $a$ hay $b$, nên $c \in (a, b)$. Giá trị lớn nhất tại $c$ là một cực đại địa phương, và $f$ khả vi tại $c$. Theo @thm:fermat-extremum, $f'(c) = 0$. Trường hợp của $m$ được chứng minh tương tự.
+:::
+
+::: lean thm:rolle
 :::
 
 Trong @fig:mvt-rolle, định lý cho hai điểm.

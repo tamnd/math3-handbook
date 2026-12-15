@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm cho ta biết gì về hàm số
 source: content/N1-calculus/08-mean-value/04-mvt-consequences.md
-source_hash: "06be4aa2"
+source_hash: "dff7279a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $f$ liên tục trên một khoảng $I$ và khả vi với $f'(x) = 0$ tạ
 
 ::: proof
 Cho $x < y$ là hai điểm của $I$. Mọi điểm nằm giữa $x$ và $y$ đều là điểm trong của $I$. Theo @thm:mean-value, có một $c \in (x, y)$ với $f(y) - f(x) = f'(c)(y - x) = 0$. Vậy $f(x) = f(y)$ với mọi $x, y \in I$.
+:::
+
+::: lean prop:zero-derivative-constant
 :::
 
 ::: corollary cor:mvt-same-derivative (Đạo hàm bằng nhau)

@@ -1,7 +1,7 @@
 ---
 title: Cực trị địa phương và quy tắc Fermat
 source: content/N1-calculus/08-mean-value/01-mvt-fermat.md
-source_hash: "703bb7ed"
+source_hash: "9e1b2282"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Cho $f$ xác định trên một khoảng mở chứa $c$. Nếu $f$ đạt cự
 Giả sử $f$ đạt cực đại địa phương tại $c$, với số $\delta$ của @def:local-maximum. Ta có thể lấy $\delta$ đủ nhỏ để $(c - \delta, c + \delta)$ nằm trong khoảng mở. Với $0 < h < \delta$, ta có $f(c + h) - f(c) \le 0$ và $h > 0$, nên
 $$ \frac{f(c + h) - f(c)}{h} \le 0 . $$
 Khi $h \to 0^+$, thương này dần tới $f'(c)$, và giới hạn bảo toàn bất đẳng thức không ngặt, nên $f'(c) \le 0$. Với $-\delta < h < 0$, tử số vẫn $\le 0$ nhưng $h < 0$, nên thương $\ge 0$. Cho $h \to 0^-$, ta được $f'(c) \ge 0$. Gộp lại, $f'(c) = 0$. Tại một cực tiểu địa phương của $f$, hàm $-f$ đạt cực đại địa phương, nên $-f'(c) = 0$.
+:::
+
+::: lean thm:fermat-extremum
 :::
 
 Chứng minh dùng các điểm ở cả hai phía của $c$, và đó là lý do $c$ phải là một điểm trong. Trong @fig:mvt-fermat-rule, đầu mút 3 là điểm đạt giá trị lớn nhất với $f'(3) = 6$. Một điểm $c$ với $f'(c) = 0$ là một **điểm tới hạn** của $f$. Quy tắc Fermat nói rằng các cực trị địa phương của một hàm khả vi trên một khoảng mở nằm trong số các điểm tới hạn của nó. Điều này cho một phương pháp với hàm $f$ liên tục trên $[a, b]$ và khả vi trên $(a, b)$. Giá trị lớn nhất và giá trị nhỏ nhất tồn tại theo @thm:extreme-value. Mỗi giá trị đạt tại một đầu mút hoặc tại một điểm trong, và tại một điểm trong thì nó là một cực trị địa phương, nên ở đó $f' = 0$. Vậy ta tính $f$ tại $a$, tại $b$ và tại các điểm tới hạn trong $(a, b)$, rồi so sánh các giá trị.
