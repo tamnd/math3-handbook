@@ -22,9 +22,7 @@ $$ \mathbb{E}\big[(Y - g(X)) \, k(X)\big] = \sum_x k(x) \sum_y (y - g(x)) \, p_{
 because $\sum_y y \, p_{X,Y}(x, y) = g(x) \, p_X(x)$ and $\sum_y p_{X,Y}(x, y) = p_X(x)$. The case with a density is the same with iterated integrals. The second term $\mathbb{E}[k(X)^2]$ is 0 only if $k(X) = 0$ with the probability 1. Finally, $\mathbb{E}[(Y - g(X))^2] = \mathbb{E}\big[\mathbb{E}[(Y - g(X))^2 \mid X]\big] = \mathbb{E}[\operatorname{Var}(Y \mid X)]$ by the tower rule and @def:conditional-variance.
 :::
 
-The middle term of the proof says that the error $Y - \mathbb{E}[Y \mid X]$ is uncorrelated with every function of $X$ with a finite second moment. In the language of statistics, the residual has no pattern left that a function of $X$ could explain.
-
-Look again at the disc of @ex:ce-disc-regression, where $Y$ is the height above the axis. The best predictor is $\frac12 \sqrt{1 - X^2}$, and its mean square error is $\mathbb{E}[\operatorname{Var}(Y \mid X)] = \mathbb{E}\big[\frac{1 - X^2}{12}\big]$, the variance of a uniform law on $\big[0, \sqrt{1 - X^2}\big]$. For a point uniform in the disc, $\mathbb{E}[X^2] = \frac14$, so the error is $\frac{1}{16} = 0.0625$. The best constant $\mathbb{E}[Y] = \frac{4}{3\pi}$ has the error $\operatorname{Var}(Y) = \frac14 - \frac{16}{9\pi^2} \approx 0.0699$. And the best straight line $a + bX$ is no better than the constant: by symmetry $\operatorname{Cov}(X, Y) = 0$, so the line is flat. Here the dependence of $Y$ on $X$ is real, but no straight line can see it.
+The middle term of the proof says that the error $Y - \mathbb{E}[Y \mid X]$ is uncorrelated with every function of $X$ with a finite second moment.
 
 ## The picture of a projection
 
@@ -74,5 +72,5 @@ The line of $\mathbb{E}[Y \mid X = x]$ against $x$ is not the line of $\mathbb{E
 ::: check chk:ce-best-predictor
 1. In the four tosses of Section 1, find the best predictor of $Y$ from $X$ and its mean square error.
 2. Let $(X, Y)$ be standard bivariate normal with $\rho = 0.5$. Find the best prediction of $Y$ when $X = 2$ and its mean square error, and the best prediction of $X$ when $Y = 2$.
-3. Why can the best linear predictor be worse than the best predictor? Use the disc as the example.
+3. Why can the best linear predictor be worse than the best predictor? Use the disc of @ex:ce-disc-regression as the example.
 :::

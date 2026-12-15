@@ -24,7 +24,7 @@ $$ f_{Y \mid X}(y \mid x) = \frac{f_{X,Y}(x, y)}{f_X(x)} . $$
 For a set $B$ of the line we write $\mathbb{P}(Y \in B \mid X = x) = \int_B f_{Y \mid X}(y \mid x) \, dy$.
 :::
 
-The last line is a definition, not a theorem: the left side has no meaning from Chapter 2. The computation with the short intervals is the reason for the definition, and the same computation works whenever $f_{X,Y}$ is continuous near the line $X = x$ (@exr:ce-slice-limit). Section 6 shows that we cannot drop the words "given $X = x$" and speak of conditioning on the event $\{X = x\}$ by itself, in the sense of Chapter 2.
+The last line is a definition, not a theorem: the left side has no meaning from Chapter 2. The computation with the short intervals is the reason for the definition, and the same computation works whenever $f_{X,Y}$ is continuous near the line $X = x$ (@exr:ce-slice-limit). Section 6 shows why the words "given $X = x$" need this care.
 
 ::: proposition prop:ce-conditional-density (A conditional density is a density)
 Let $0 < f_X(x) < \infty$, where $f_X(x) = \int f_{X,Y}(x, y) \, dy$. Then $f_{Y \mid X}(\cdot \mid x) \ge 0$ and $\int_{-\infty}^{\infty} f_{Y \mid X}(y \mid x) \, dy = 1$.
@@ -61,7 +61,7 @@ Let $(X, Y)$ have a joint density, and let $0 < f_X(x) < \infty$. If $\int |y| \
 $$ \mathbb{E}[Y \mid X = x] = \int_{-\infty}^{\infty} y \, f_{Y \mid X}(y \mid x) \, dy . $$
 :::
 
-As in Section 1, the result is a function $g(x) = \mathbb{E}[Y \mid X = x]$ of $x$, the regression function of $Y$ on $X$. For the two buses, $\mathbb{E}[Y \mid X = x] = \int_x^\infty y e^{-(y - x)} \, dy = x + 1$: the second bus comes on average one unit after the first, whenever the first one comes. And $\mathbb{E}[X \mid Y = y] = \frac{y}{2}$, the midpoint of $(0, y)$. These are the same two functions as for the four tosses of Section 1, by a coincidence of the two models.
+As in Section 1, the result is a function $g(x) = \mathbb{E}[Y \mid X = x]$ of $x$, the regression function of $Y$ on $X$. For the two buses, $\mathbb{E}[Y \mid X = x] = \int_x^\infty y e^{-(y - x)} \, dy = x + 1$: the second bus comes on average one unit after the first, whenever the first one comes. And $\mathbb{E}[X \mid Y = y] = \frac{y}{2}$, the midpoint of $(0, y)$.
 
 ::: example ex:ce-disc-regression (The height above the axis in a disc)
 Take the point $(X, Z)$ uniform in the unit disc, and let $Y = |Z|$ be its distance to the horizontal axis. Given $X = x$, the variable $Z$ is uniform on the chord, so $Y$ is uniform on $\big[0, \sqrt{1 - x^2}\big]$. Hence

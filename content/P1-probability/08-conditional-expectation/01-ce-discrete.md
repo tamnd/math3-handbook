@@ -19,7 +19,7 @@ Let $X$ and $Y$ be discrete random variables on one probability space, with the 
 $$ p_{Y \mid X}(y \mid x) = \mathbb{P}(Y = y \mid X = x) = \frac{p_{X,Y}(x, y)}{p_X(x)} . $$
 :::
 
-We write $p_{Y \mid X}(\cdot \mid x)$ when we think of it as a function of $y$ for a fixed $x$. It is the probability mass function of $Y$ in the new world where we know that $X = x$.
+We write $p_{Y \mid X}(\cdot \mid x)$ when we think of it as a function of $y$ for a fixed $x$.
 
 ::: proposition prop:ce-conditional-pmf (A conditional probability mass function is a probability mass function)
 Let $p_X(x) > 0$. Then $p_{Y \mid X}(y \mid x) \ge 0$ for each $y$, and $\sum_y p_{Y \mid X}(y \mid x) = 1$, where the sum runs over the values of $Y$.
@@ -37,15 +37,13 @@ Second, the law of total probability (@thm:total-probability):
 $$ p_Y(y) = \sum_x p_{Y \mid X}(y \mid x) \, p_X(x) . $$
 Third, Bayes's rule (@thm:bayes), which turns the conditional law of $Y$ given $X$ into the conditional law of $X$ given $Y$:
 $$ p_{X \mid Y}(x \mid y) = \frac{p_{Y \mid X}(y \mid x) \, p_X(x)}{\sum_{x'} p_{Y \mid X}(y \mid x') \, p_X(x')} \quad \text{when } p_Y(y) > 0 . $$
-In many models we know the conditional law and the law of $X$ first, and the joint law comes from the multiplication rule. In the game of the opening, the law of $N$ is uniform on $\{1, \dots, 6\}$, and given $N = n$ the number of heads $H$ is binomial with $n$ trials and the probability $\frac12$ (@def:binomial). So $p_{N,H}(n, h) = \frac16 \binom{n}{h} 2^{-n}$, and the law of total probability gives the formula for $\mathbb{P}(H = h)$ of the opening.
+In many models we know the conditional law and the law of $X$ first, and the joint law comes from the multiplication rule.
 
 ::: example ex:ce-pmf-examples (Conditional probability mass functions)
 1. In the four tosses, the column $Y = 2$ of @fig:ce-table holds $\frac{1}{16}, \frac{4}{16}, \frac{1}{16}$ for $X = 0, 1, 2$, with the sum $\frac{6}{16}$. So given $Y = 2$, the variable $X$ takes the values 0, 1, 2 with the probabilities $\frac16, \frac23, \frac16$. Two heads in four tosses fall most often one in each half.
 2. Roll two fair dice, and let $X$ be the first die and $S$ the sum. Given $S = 4$, the outcomes $(1, 3)$, $(2, 2)$ and $(3, 1)$ are left, each with the probability $\frac{1}{36}$. So $p_{X \mid S}(x \mid 4) = \frac13$ for $x = 1, 2, 3$, and 0 otherwise.
 3. Let $X$ and $Y$ be independent (@def:independent-random-variables). Then $p_{X,Y}(x, y) = p_X(x) \, p_Y(y)$, so $p_{Y \mid X}(y \mid x) = p_Y(y)$: news about $X$ does not change the law of $Y$.
 :::
-
-Part 3 has a converse. If $p_{Y \mid X}(y \mid x) = p_Y(y)$ for all $y$ and all $x$ with $p_X(x) > 0$, then the multiplication rule gives $p_{X,Y}(x, y) = p_X(x) \, p_Y(y)$ for these $x$. For the other $x$ both sides are 0. So $X$ and $Y$ are independent exactly when no value of $X$ changes the conditional law of $Y$.
 
 A non-example shows the limit of the definition. Let $X$ be the number of a fair die. Then $p_{Y \mid X}(\cdot \mid 7)$ has no meaning: the event $\{X = 7\}$ has the probability 0, and a quotient by 0 is not defined. For a discrete $X$ this costs nothing, because such values never occur. Section 2 shows that the problem is serious when $X$ has a density.
 

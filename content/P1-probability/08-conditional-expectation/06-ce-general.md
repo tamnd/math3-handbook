@@ -43,7 +43,7 @@ The definition also explains what conditioning means. Property 2 uses $X$ only t
 
 ## Conditioning on an event of probability 0
 
-Our first definitions divided by $\mathbb{P}(X = x)$ or by $f_X(x)$, and the general one divides by nothing. Its answer $g(x)$ at a single point $x$ with $\mathbb{P}(X = x) = 0$ is not fixed, since any version may change it there. Only the whole function $g$, up to a set that $X$ avoids, has a meaning. The next remark shows that this is no technical detail.
+The general definition divides by nothing, and its value $g(x)$ at a point $x$ with $\mathbb{P}(X = x) = 0$ is not fixed: any version may change it there. The next remark shows that this is no technical detail.
 
 ::: remark rem:ce-borel-kolmogorov (The paradox of Borel and Kolmogorov)
 Choose a point uniformly on the surface of the Earth, a sphere. Given that it lies on a fixed great circle, what is its law on the circle? Symmetry says uniform. Émile Borel discussed this question in 1909 [@borel1909elements], and in 1933 Kolmogorov explained the paradox [@kolmogorov1933, Chapter V]: the answer depends on how the circle is described.

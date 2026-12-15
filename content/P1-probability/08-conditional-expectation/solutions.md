@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:ce-discrete
-1. Given $X = 0$, the last two tosses decide $Y$, so $Y$ has the values 0, 1, 2 with the probabilities $\frac14, \frac12, \frac14$. Given $Y = 3$, the joint probabilities are $\mathbb{P}(X = 1, Y = 3) = \frac12 \cdot \frac14 = \frac18$ and $\mathbb{P}(X = 2, Y = 3) = \frac14 \cdot \frac12 = \frac18$, so $X$ is 1 or 2 with the probabilities $\frac12$ each.
+1. Given $X = 0$, the last two tosses decide $Y$, so $Y$ has the values 0, 1, 2 with the probabilities $\frac14, \frac12, \frac14$. Given $Y = 3$, the cells $(1, 3)$ and $(2, 3)$ of @fig:ce-table both hold $\frac{2}{16}$, so $X$ is 1 or 2 with the probabilities $\frac12$ each.
 2. The six pairs $(1, 6), \ldots, (6, 1)$ have the sum 7 and equal probabilities, so $p_{X \mid S}(x \mid 7) = \frac16$ for $x = 1, \ldots, 6$, and $\mathbb{E}[X \mid S = 7] = 3.5$.
 3. No. The sum over $y$ is 1 for each $x$, but the sum over $x$ need not be. In @fig:ce-table, $p_{Y \mid X}(0 \mid x)$ is $\frac14, 0, 0$ for $x = 0, 1, 2$, with the sum $\frac14$.
 :::
@@ -23,7 +23,7 @@ title: Solutions
 :::
 
 ::: answer chk:ce-variance
-1. Soil A: the mean is 3 and the squared deviations are 1, 0, 0, 1, so the variance is $\frac12$. Soil B: the mean is 6 and the squared deviations are 4, 1, 1, 4, so the variance is $\frac52$. Soil C: the mean is 9 and the squared deviations are 9, 1, 1, 9, so the variance is 5. The within part is $\frac13 (\frac12 + \frac52 + 5) = \frac83$. The between part is $\frac13 (9 + 0 + 9) = 6$. The twelve squared deviations from 6 add up to 104, so the total is $\frac{104}{12} = \frac{26}{3} = \frac83 + 6$.
+1. The squared deviations from the soil means 3, 6, 9 are 1, 0, 0, 1 and 4, 1, 1, 4 and 9, 1, 1, 9, so the variances are $\frac12$, $\frac52$ and 5. The within part is $\frac13 (\frac12 + \frac52 + 5) = \frac83$. The between part is $\frac13 (9 + 0 + 9) = 6$. The twelve squared deviations from 6 add up to 104, so the total is $\frac{104}{12} = \frac{26}{3} = \frac83 + 6$.
 2. $\mathbb{E}[Y \mid X] = \frac X2$ and $\operatorname{Var}(Y \mid X) = \frac{X^2}{12}$. So $\operatorname{Var}(Y) = \mathbb{E}[\frac{X^2}{12}] + \operatorname{Var}(\frac X2) = \frac{1}{36} + \frac{1}{48} = \frac{7}{144}$.
 3. For independent $X$ and $Y$, $\mathbb{E}[Y \mid X] = \mathbb{E}[Y]$ is constant, so its variance is 0. The equality holds only when $\operatorname{Var}(Y) = 0$, that is, when $Y$ is constant with the probability 1.
 :::
@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:ce-general
 1. For $B = \{x\}$, property 2 says $\mathbb{E}[Y \mathbf{1}_{\{X = x\}}] = g(x) \, p_X(x)$. Divide by $p_X(x) > 0$: $g(x) = \mathbb{E}[Y \mathbf{1}_{\{X = x\}}] / \mathbb{P}(X = x) = \mathbb{E}[Y \mid X = x]$.
-2. The map $x \mapsto x^3$ has the continuous inverse $t \mapsto t^{1/3}$, so the functions of $X$ and the functions of $X^3$ are the same, and so are the events $\{X \in B\}$ and $\{X^3 \in B'\}$. The map $x \mapsto x^2$ loses the sign. For $X = \pm 1$ with the probabilities $\frac12$ and $Y = X$, $\mathbb{E}[Y \mid X] = X$ but $\mathbb{E}[Y \mid X^2] = 0$.
+2. The map $x \mapsto x^3$ has the continuous inverse $t \mapsto t^{1/3}$, so $X$ and $X^3$ decide the same events. The map $x \mapsto x^2$ loses the sign. For $X = \pm 1$ with the probabilities $\frac12$ and $Y = X$, $\mathbb{E}[Y \mid X] = X$ but $\mathbb{E}[Y \mid X^2] = 0$.
 3. The band has the probability $\frac{1}{4\pi} \cdot 2\pi \int_{-\varepsilon}^{\varepsilon} \cos \varphi \, d\varphi = \sin \varepsilon$. The two wedges have the probability $\frac{1}{4\pi} \cdot 4\varepsilon \int_{-\pi/2}^{\pi/2} \cos \varphi \, d\varphi = \frac{2\varepsilon}{\pi}$.
 :::
 
