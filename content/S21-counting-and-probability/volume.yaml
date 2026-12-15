@@ -8,7 +8,7 @@ prerequisites: [S20]
 lean_lib: S21
 chapters:
   - 01-multiplication-principle
-  - 02-permutations
+  - 02-lining-up
   - 03-combinations
   - 04-pascals-triangle
   - 05-binomial-expansion

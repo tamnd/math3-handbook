@@ -1,0 +1,5 @@
+title: "Arrangements: permutations and n!"
+budget: 22
+concepts: [arrangement, n-factorial, k-permutation]
+figures: [s21-pmn-opening, s21-pmn-banana, s21-pmn-circle]
+sources: [oconnor2009lg, oconnor2005me, oconnor2012kr, patrick2007, graham1994]

@@ -7067,7 +7067,7 @@
     vi: cách sắp xếp
   forms:
     en: [arrangements]
-  home: S21/02-permutations/01-pmn-orders
+  home: S21/02-lining-up/01-pmn-orders
   prerequisites: [multiplication-principle]
 - id: n-factorial
   term:
@@ -7075,7 +7075,7 @@
     vi: giai thừa
   forms:
     en: [factorials]
-  home: S21/02-permutations/02-pmn-factorial
+  home: S21/02-lining-up/02-pmn-factorial
   prerequisites: [arrangement]
   mathlib: Nat.factorial
 - id: k-permutation
@@ -7084,7 +7084,7 @@
     vi: chỉnh hợp
   forms:
     en: [permutations]
-  home: S21/02-permutations/03-pmn-some
+  home: S21/02-lining-up/03-pmn-some
   prerequisites: [n-factorial]
   mathlib: Nat.descFactorial
 # S21 Chapter 3
