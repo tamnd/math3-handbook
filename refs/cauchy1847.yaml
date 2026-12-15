@@ -1,0 +1,11 @@
+key: cauchy1847
+type: article
+authors: [Augustin-Louis Cauchy]
+title: Méthode générale pour la résolution des systèmes d'équations simultanées
+journal: Comptes rendus hebdomadaires des séances de l'Académie des sciences
+volume: 25
+year: 1847
+pages: 536-538
+url: https://fr.wikisource.org/wiki/Comptes_rendus_de_l%E2%80%99Acad%C3%A9mie_des_sciences/Tome_25,_1847/Table_des_mati%C3%A8res
+open: true
+note: In French. To solve a system of equations, Cauchy makes the sum of the squares of the equations as small as possible. He moves step by step against the gradient, so this note is the first account of gradient descent. Reprinted in the Oeuvres, series 1, volume 10, pages 399-402.

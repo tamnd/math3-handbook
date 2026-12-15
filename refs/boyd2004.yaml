@@ -1,0 +1,12 @@
+key: boyd2004
+type: book
+authors: [Stephen Boyd, Lieven Vandenberghe]
+title: Convex Optimization
+publisher: Cambridge University Press
+address: Cambridge
+year: 2004
+isbn: 978-0-521-83378-3
+doi: 10.1017/CBO9780511804441
+url: https://web.stanford.edu/~boyd/cvxbook/
+open: true
+note: Free online from the authors. Chapter 3 treats convex functions with the conditions of first and second order; Chapter 9 treats gradient descent with backtracking and Newton's method for convex problems.

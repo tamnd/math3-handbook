@@ -1,0 +1,12 @@
+key: courant1950
+type: book
+authors: [Richard Courant]
+title: Dirichlet's Principle, Conformal Mapping, and Minimal Surfaces
+publisher: Interscience
+address: New York
+series: Pure and Applied Mathematics
+volume: 3
+year: 1950
+doi: 10.1007/978-1-4612-9917-2
+open: false
+note: The doi is the Springer reprint of 1977. Chapter 6 (pages 199-243) treats unstable minimal surfaces. These are saddle points of the area, and the chapter finds them with a minimax argument over paths. This is the source of the mountain pass lemma in finite dimensions.

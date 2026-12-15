@@ -1,0 +1,13 @@
+key: nocedal2006
+type: book
+authors: [Jorge Nocedal, Stephen J. Wright]
+title: Numerical Optimization
+edition: 2
+publisher: Springer
+address: New York
+series: Springer Series in Operations Research and Financial Engineering
+year: 2006
+isbn: 978-0-387-30303-1
+doi: 10.1007/978-0-387-40065-5
+open: false
+note: The standard text on methods of optimization. Chapter 2 gives the conditions of first and second order for a minimum; Chapter 3 treats line searches, with the Armijo and Wolfe conditions and the rate of gradient descent on a quadratic.

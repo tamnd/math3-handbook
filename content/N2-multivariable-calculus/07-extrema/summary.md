@@ -1,0 +1,12 @@
+---
+title: Summary
+---
+
+- At an interior local extremum of a differentiable function, the gradient is zero (@thm:fermat-rn). A point with $\nabla f(\mathbf{a}) = \mathbf{0}$ is a critical point (@def:critical-point). Not every critical point is an extremum, and an extremum on the boundary or at a point without derivative need not be a critical point.
+- A symmetric matrix is positive definite, negative definite, indefinite or semidefinite according to the signs of its eigenvalues. A positive definite form satisfies $\mathbf{h}^{\mathsf T} A \mathbf{h} \ge \lambda_{\min} \lVert \mathbf{h} \rVert^2$ (@lem:ext-definite-bound). For a $2 \times 2$ matrix the determinant and one diagonal entry decide (@prop:ext-two-by-two-forms).
+- At a critical point of a $C^2$ function, a positive definite Hessian matrix gives a strict local minimum, a negative definite one a strict local maximum, and an indefinite one no extremum (@thm:second-derivative-test-rn). In two variables, $D = f_{xx} f_{yy} - f_{xy}^2 > 0$ gives an extremum, of the sign of $f_{xx}$, and $D < 0$ gives a saddle point (@prop:two-by-two-test).
+- A critical point without an extremum is a saddle point (@def:saddle-point). When the Hessian matrix is singular, the test is silent, and the terms of higher order decide, as for $x^2 \pm y^4$ and the monkey saddle. A minimum on each line through a point does not give a minimum at the point (@ex:ext-peano).
+- A continuous function on a compact set takes its extrema at interior critical points or on the boundary (@prop:ext-candidates): compare the values. A continuous coercive function on $\mathbb{R}^n$ has a global minimum (@prop:ext-coercive-min).
+- The squared error $\lVert A\mathbf{x} - \mathbf{b} \rVert^2$ has the gradient $2A^{\mathsf T}(A\mathbf{x} - \mathbf{b})$, and its minimum points are the solutions of the normal equations (@prop:least-squares-minimum).
+- A $C^2$ function on an open convex set is convex exactly when its Hessian matrix is positive semidefinite everywhere (@prop:ext-convex-hessian), and each critical point of a convex function is a global minimum (@thm:convex-critical-global).
+- Gradient descent steps along $-\nabla f$ (@alg:gradient-descent). On a quadratic with a fixed step it converges for $0 < t < 2/\lambda_{\max}$, at best with the factor $(\kappa - 1)/(\kappa + 1)$ per step, which is slow when $\kappa = \lambda_{\max}/\lambda_{\min}$ is large.

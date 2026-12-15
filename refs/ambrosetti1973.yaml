@@ -1,0 +1,12 @@
+key: ambrosetti1973
+type: article
+authors: [Antonio Ambrosetti, Paul H. Rabinowitz]
+title: Dual variational methods in critical point theory and applications
+journal: Journal of Functional Analysis
+volume: 14
+number: 4
+year: 1973
+pages: 349-381
+doi: 10.1016/0022-1236(73)90051-7
+open: false
+note: States and proves the mountain pass theorem in Banach spaces, with the Palais-Smale condition in place of compactness, and uses it to solve nonlinear elliptic equations.

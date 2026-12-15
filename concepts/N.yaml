@@ -1646,3 +1646,39 @@
     en: [cubature rules, cubature]
   home: N2/10-multiple-integrals/07-mult-cubature
   prerequisites: [multiple-integral, riemann-sum, simpson-rule]
+# N2 Multivariable Calculus, Chapter 7
+- id: critical-point-rn
+  term:
+    en: critical point
+  forms:
+    en: [critical points]
+  home: N2/07-extrema/01-ext-critical
+  prerequisites: [gradient, local-maximum, local-minimum]
+- id: saddle-point
+  term:
+    en: saddle point
+  forms:
+    en: [saddle points]
+  home: N2/07-extrema/04-ext-saddle
+  prerequisites: [critical-point-rn, local-maximum, local-minimum]
+- id: coercive-function
+  term:
+    en: coercive
+  forms:
+    en: [coercive function, coercive functions]
+  home: N2/07-extrema/05-ext-compact
+  prerequisites: [norm, limit-at-infinity]
+- id: convex-function-rn
+  term:
+    en: convex
+  forms:
+    en: [convex function, convex functions, strictly convex]
+  home: N2/07-extrema/07-ext-convex
+  prerequisites: [convex-set, convex-function]
+- id: gradient-descent
+  term:
+    en: gradient descent
+  forms:
+    en: [method of steepest descent]
+  home: N2/07-extrema/07-ext-convex
+  prerequisites: [gradient, directional-derivative]

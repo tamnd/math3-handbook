@@ -7,4 +7,4 @@ address: Torino
 year: 1884
 url: https://archive.org/details/calcolodifferen00peangoog
 open: true
-note: In Italian. Written by Peano from Genocchi's lectures, with his own notes (Annotazioni). The notes give counterexamples to statements of the textbooks of the time, among them the function xy(x^2 - y^2)/(x^2 + y^2), whose mixed partial derivatives at the origin differ.
+note: In Italian. Written by Peano from Genocchi's lectures, with his own notes (Annotazioni). The notes give counterexamples to statements of the textbooks of the time, among them a function whose two mixed partial derivatives at the origin differ, and a function with a minimum at the origin along each line but no minimum there.

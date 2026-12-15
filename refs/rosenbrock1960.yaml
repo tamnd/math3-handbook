@@ -1,0 +1,12 @@
+key: rosenbrock1960
+type: article
+authors: [Howard H. Rosenbrock]
+title: An automatic method for finding the greatest or least value of a function
+journal: The Computer Journal
+volume: 3
+number: 3
+year: 1960
+pages: 175-184
+doi: 10.1093/comjnl/3.3.175
+open: false
+note: A search method without derivatives. Tests it on a function of two variables, now named after Rosenbrock, whose narrow curved valley has made it a standard test for methods of minimization.
