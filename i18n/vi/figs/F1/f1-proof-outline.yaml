@@ -1,0 +1,7 @@
+# The labels of figs/F1/f1-proof-outline.py in Vietnamese.
+'$\forall n \; \exists p$: $p$ prime and $p > n$': '$\forall n \; \exists p$: $p$ nguyên tố và $p > n$'
+'let $n \in \mathbb{N}$, $m = n! + 1$': 'cho $n \in \mathbb{N}$, $m = n! + 1$'
+'$\exists p$: $p$ prime and $p > n$': '$\exists p$: $p$ nguyên tố và $p > n$'
+'$m$ has a prime divisor $p$': '$m$ có một ước nguyên tố $p$'
+'$p \mid n!$ and $p \mid m$': '$p \mid n!$ và $p \mid m$'
+'suppose $p \leq n$': 'giả sử $p \leq n$'

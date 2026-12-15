@@ -1,0 +1,9 @@
+# The labels of figs/F1/f1-two-checks.py in Vietnamese.
+'what you mean': 'ý bạn muốn nói'
+'the statement': 'mệnh đề'
+'the proof': 'chứng minh'
+'you write it': 'bạn viết ra'
+'only you check this': 'chỉ bạn kiểm tra được'
+'proves': 'chứng minh'
+'a reader checks, with some trust': 'người đọc: tin một phần'
+'Lean checks, with no trust': 'Lean: không cần tin'

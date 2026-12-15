@@ -1,0 +1,9 @@
+# The labels of figs/F1/f1-mathlib-search.py in Vietnamese.
+'\shortstack{need: $a \mid b$ and $0 < b$ give $a \leq b$}': '\shortstack{cần: $a \mid b$ và $0 < b$ cho $a \leq b$}'
+'\shortstack{guess the name\\from the rules}': '\shortstack{đoán tên\\theo quy tắc}'
+'fails': 'không được'
+'a name': 'một tên'
+'\shortstack{ask \texttt{exact?}\\or \texttt{apply?}}': '\shortstack{hỏi \texttt{exact?}\\hoặc \texttt{apply?}}'
+'\shortstack{search the docs,\\Loogle, LeanSearch}': '\shortstack{tìm trong tài liệu,\\Loogle, LeanSearch}'
+'\shortstack{test with \texttt{\#check}, then use it}': '\shortstack{thử bằng \texttt{\#check}, rồi dùng}'
+'\texttt{Nat.le\_of\_dvd}?': '\texttt{Nat.le\_of\_dvd}?'

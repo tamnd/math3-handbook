@@ -1,0 +1,8 @@
+# The labels of figs/F1/f1-statement-intent.py in Vietnamese.
+'\texttt{theorem infinitely\_many\_primes :}': '\texttt{theorem infinitely\_many\_primes :}'
+'\texttt{$\exists$ p : $\mathbb{N}$, p.Prime}': '\texttt{$\exists$ p : $\mathbb{N}$, p.Prime}'
+'\texttt{theorem exists\_prime\_gt :}': '\texttt{theorem exists\_prime\_gt :}'
+'\texttt{$\forall$ n, $\exists$ p, n < p $\land$ p.Prime}': '\texttt{$\forall$ n, $\exists$ p, n < p $\land$ p.Prime}'
+'$\text{the proof: } 2$': '$\text{chứng minh: } 2$'
+'(a)~says: some prime exists': '(a)~nói: có một số nguyên tố'
+'(b)~says: a prime above each $n$': '(b)~nói: mỗi $n$ có một số nguyên tố lớn hơn'

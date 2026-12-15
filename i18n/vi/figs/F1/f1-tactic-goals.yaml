@@ -1,0 +1,4 @@
+# The labels of figs/F1/f1-tactic-goals.py in Vietnamese.
+'\texttt{intro h}': '\texttt{intro h}'
+'\texttt{apply Odd.mul}': '\texttt{apply Odd.mul}'
+'\texttt{rcases h with h1 \textbar{} h2}': '\texttt{rcases h with h1 \textbar{} h2}'
