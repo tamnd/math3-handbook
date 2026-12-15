@@ -1,0 +1,12 @@
+key: besche2002
+type: article
+authors: [Hans Ulrich Besche, Bettina Eick, E. A. O'Brien]
+title: "A millennium project: constructing small groups"
+journal: International Journal of Algebra and Computation
+volume: 12
+number: 5
+year: 2002
+pages: 623-644
+doi: 10.1142/S0218196702001115
+open: false
+note: Describes the construction of the groups of order at most 2000, up to isomorphism, by computer. The groups are available in the computer algebra systems GAP and Magma as the small groups library.

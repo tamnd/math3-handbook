@@ -2662,6 +2662,22 @@
     en: [Todd-Coxeter method, coset table, coset tables]
   home: A3/11-free-groups/04-pres-todd-coxeter
   prerequisites: [group-presentation, coset, group-action]
+- id: order-profile
+  term:
+    en: order profile
+    vi: phân bố cấp
+  forms:
+    en: [order profiles]
+  home: A3/12-small-groups/01-cls-tools
+  prerequisites: [order-of-element, group-isomorphism]
+- id: dicyclic-group
+  term:
+    en: dicyclic group
+    vi: nhóm dicyclic
+  forms:
+    en: [dicyclic groups]
+  home: A3/12-small-groups/05-cls-order-twelve
+  prerequisites: [semidirect-product, quaternion-group]
 - id: module-of-operator
   term:
     en: module of the operator
