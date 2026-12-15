@@ -1,7 +1,7 @@
 ---
 title: Tổng và bội
 source: content/A1-linear-algebra/01-vectors/02-sums-and-multiples.md
-source_hash: "a69ae9fa"
+source_hash: "6e0a4bcb"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Quy tắc 1 chính là hình bình hành trên @fig:vector-sum-parallelogram: ha
 :::
 
 ::: pitfall
-Tổng của hai mũi tên là mũi tên của lộ trình nối đuôi nhau, không phải mũi tên vẽ từ gốc của mũi tên thứ nhất đến tổng của hai ngọn. Hãy vẽ $\mathbf{v}$ từ ngọn của $\mathbf{u}$, rồi nối gốc tọa độ với ngọn mới.
+Tổng của hai mũi tên là mũi tên của lộ trình nối đuôi nhau. Hãy vẽ $\mathbf{v}$ từ ngọn của $\mathbf{u}$, rồi nối gốc tọa độ với ngọn mới. Nếu bạn vẽ cả hai mũi tên từ gốc tọa độ thì mũi tên từ ngọn của $\mathbf{u}$ đến ngọn của $\mathbf{v}$ là $\mathbf{v} - \mathbf{u}$, không phải $\mathbf{u} + \mathbf{v}$.
 :::
 
 ::: check chk:sums-and-multiples

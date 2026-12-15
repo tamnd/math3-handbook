@@ -101,7 +101,7 @@ Use the function `Iterate` of `examples/A1/markov/markov.go` with the tolerance 
 
 1. Count the steps for the chain of @ex:mk-city from $(1, 0)$ and for the weather chain from $(0, 0, 1)$.
 2. Predict the counts from the second eigenvalue: the difference of two steps falls like $|\lambda_2|^k$.
-3. Run the chain $\begin{bmatrix} 0.5 & 1 \\ 0.5 & 0 \end{bmatrix}$, which is regular, and explain its count from its eigenvalues.
+3. Run the chain $\begin{bmatrix} 0.5 & 1 \\ 0.5 & 0 \end{bmatrix}$, which is regular, from $(1, 0)$, and explain its count from its eigenvalues.
 :::
 
 ::: exercise exr:lap-matrix-tree {level=4 source=kirchhoff1847}

@@ -1,7 +1,7 @@
 ---
 title: Tích có hướng
 source: content/A1-linear-algebra/01-vectors/06-cross-product.md
-source_hash: "60e84cc5"
+source_hash: "60281e73"
 translator: agent
 reviewed_by: ""
 ---
@@ -108,7 +108,7 @@ Tích có hướng không có tính kết hợp. $(\mathbf{e}_1 \times \mathbf{e
 :::
 
 ::: pitfall
-Thứ tự là quan trọng: $\mathbf{v} \times \mathbf{u} = -(\mathbf{u} \times \mathbf{v})$. Một lỗi dấu trong tích có hướng làm đổi hướng của vectơ pháp tuyến, và đổi cả hướng theo quy tắc bàn tay phải, nhưng không đổi đường thẳng chứa nó.
+Thứ tự là quan trọng: $\mathbf{v} \times \mathbf{u} = -(\mathbf{u} \times \mathbf{v})$. Một lỗi dấu trong tích có hướng làm vectơ pháp tuyến quay sang hướng ngược lại, trái với quy tắc bàn tay phải, nhưng vectơ đó vẫn nằm trên cùng một đường thẳng.
 :::
 
 ::: check chk:cross-product

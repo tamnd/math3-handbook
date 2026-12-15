@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A1-linear-algebra/09-markov-graphs-odes/notes.md
-source_hash: "a7018fa5"
+source_hash: "cd6adbc2"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Hệ phương trình vi phân tuyến tính hệ số hằng có từ thế kỷ
 
 ## Đi tiếp từ đây
 
-Chương 10 chứng minh định lý phổ cho ma trận đối xứng, định lý cho ma trận Laplace một cơ sở gồm các vectơ riêng vuông góc với nhau và các trị riêng thực. Chương 12 dùng cùng những ý tưởng đó cho phân tích giá trị kỳ dị. Tập A2 chứng minh đầy đủ định lý Perron-Frobenius, và trình bày dạng Jordan, công cụ tính $e^{tA}$ cho mọi ma trận, kể cả khi $A$ không chéo hóa được.
+Chương 12 chứng minh định lý phổ cho ma trận đối xứng, định lý cho ma trận Laplace một cơ sở gồm các vectơ riêng vuông góc với nhau và các trị riêng thực. Chương 13 dùng cùng những ý tưởng đó cho phân tích giá trị kỳ dị. Tập A2 chứng minh đầy đủ định lý Perron-Frobenius, và trình bày dạng Jordan, công cụ tính $e^{tA}$ cho mọi ma trận, kể cả khi $A$ không chéo hóa được.
 
 Xích Markov là một phần lớn của lý thuyết xác suất. Chúng là nền tảng của phương pháp Monte Carlo xích Markov, phương pháp lấy mẫu từ một phân phối bằng cách chạy một xích có trạng thái dừng là phân phối đó, và của các mô hình Markov ẩn trong nhận dạng tiếng nói. Ma trận Laplace là điểm khởi đầu của lý thuyết đồ thị phổ và của phân cụm phổ, phương pháp nhóm các điểm dữ liệu theo các vectơ riêng của một đồ thị nối các điểm giống nhau. Phương trình $\mathbf{x}' = A\mathbf{x}$ là phần tuyến tính của mọi hệ phương trình vi phân gần một điểm cân bằng, và tính ổn định của một hệ phi tuyến gần điểm cân bằng thường suy ra được từ các trị riêng của phần tuyến tính đó. Việc nghiên cứu các hệ cứng dẫn tới các phương pháp ẩn của giải tích số, những phương pháp vẫn ổn định với bước lớn.
 

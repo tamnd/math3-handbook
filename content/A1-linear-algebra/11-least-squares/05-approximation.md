@@ -61,7 +61,7 @@ The columns of the least squares matrix are orthogonal, so $A^{\mathsf T}A$ is d
 ::: example ex:lsq-square-wave (A square wave)
 Let $f$ be the square wave with the value $1$ on $(0, \pi)$, $-1$ on $(\pi, 2\pi)$ and $0$ at $0$ and $\pi$, and take $N = 32$. Then $\lVert \mathbf{f} \rVert^2 = 30$, since two samples are 0. The function is odd, $f(-t) = -f(t)$, and the samples pair up so that each $a_j$ is 0. It also satisfies $f(t + \pi) = -f(t)$, which makes each $b_j$ with even $j$ equal to 0. The others are
 $$ b_1 = 1.269, \qquad b_3 = 0.412, \qquad b_5 = 0.234, \qquad b_7 = 0.152 . $$
-By @thm:lsq-best-trigonometric the sums of squared errors with the terms up to $\sin t$, up to $\sin 3t$ and up to $\sin 7t$ are $30 - 16 b_1^2 = 4.23$, then $1.51$, then $0.27$. @fig:fourier-square-wave draws the three sums.
+By @thm:lsq-best-trigonometric the sums of squared errors with the terms up to $\sin t$, up to $\sin 3t$ and up to $\sin 7t$ are $30 - 16 b_1^2 = 4.23$, then $1.51$, then $0.27$. @fig:fourier-square-wave draws the three trigonometric polynomials.
 :::
 
 ::: figure fig:fourier-square-wave {fig=a1-fourier-square-wave width=1}

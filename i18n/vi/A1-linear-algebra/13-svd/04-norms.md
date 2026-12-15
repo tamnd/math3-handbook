@@ -1,7 +1,7 @@
 ---
 title: Chuẩn và số điều kiện
 source: content/A1-linear-algebra/13-svd/04-norms.md
-source_hash: "e3e7355b"
+source_hash: "d429be03"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Cả hai chuẩn không đổi khi nhân $A$ bên trái hoặc bên phải với
 Theo @eq:svd-length-squared, $\lVert A\mathbf{x} \rVert^2 = \mathbf{x}^{\mathsf T}A^{\mathsf T}A\mathbf{x}$. Trên các vectơ đơn vị $\mathbf{x}$, đây là thương Rayleigh của ma trận đối xứng $A^{\mathsf T}A$, và theo @thm:rayleigh, giá trị lớn nhất của nó là trị riêng lớn nhất $\lambda_1 = \sigma_1^2$. Vậy $\lVert A \rVert = \sigma_1$. Công thức của $\lVert A \rVert_F$ là nội dung của @exr:svd-norm-sigma. Nhân với các ma trận trực giao không làm thay đổi các giá trị kỳ dị, vì khi $Q$ và $R$ trực giao, $(QAR)^{\mathsf T}(QAR) = R^{\mathsf T}A^{\mathsf T}AR$ có các trị riêng của $A^{\mathsf T}A$.
 :::
 
-Với ví dụ xuyên suốt $A = \begin{bmatrix} 3 & 0 \\ 4 & 5 \end{bmatrix}$, chuẩn phổ là $\sigma_1 = 3\sqrt5 \approx 6.71$, độ dài của trục dài nhất của elip trong @fig:circle-ellipse. Chuẩn Frobenius là $\sqrt{9 + 16 + 25} = \sqrt{50}$, và quả thật $\sigma_1^2 + \sigma_2^2 = 45 + 5 = 50$. Chuẩn phổ luôn không vượt quá chuẩn Frobenius, và chuẩn Frobenius không vượt quá $\sqrt{p}$ lần chuẩn phổ.
+Với ví dụ xuyên suốt $A = \begin{bmatrix} 3 & 0 \\ 4 & 5 \end{bmatrix}$, chuẩn phổ là $\sigma_1 = 3\sqrt5 \approx 6.71$, độ dài của bán trục dài nhất của elip trong @fig:circle-ellipse. Chuẩn Frobenius là $\sqrt{9 + 16 + 25} = \sqrt{50}$, và quả thật $\sigma_1^2 + \sigma_2^2 = 45 + 5 = 50$. Chuẩn phổ luôn không vượt quá chuẩn Frobenius, và chuẩn Frobenius không vượt quá $\sqrt{p}$ lần chuẩn phổ.
 
 ::: remark rem:frobenius-cheap
 Chuẩn Frobenius tốn $mn$ phép nhân và không cần phân tích nào. Chuẩn phổ cần giá trị kỳ dị lớn nhất. Trong thực hành, người ta thường ước lượng nó bằng vài bước của phương pháp lũy thừa ở @sec:power-method áp dụng cho $A^{\mathsf T}A$, phương pháp chỉ cần các phép nhân với $A$ và $A^{\mathsf T}$.

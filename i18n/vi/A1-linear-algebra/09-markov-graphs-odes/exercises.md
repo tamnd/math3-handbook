@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-linear-algebra/09-markov-graphs-odes/exercises.md
-source_hash: "b832d723"
+source_hash: "45075422"
 translator: agent
 reviewed_by: ""
 ---
@@ -105,7 +105,7 @@ Dùng hàm `Iterate` trong `examples/A1/markov/markov.go` với dung sai $10^{-1
 
 1. Đếm số bước cho xích của @ex:mk-city từ $(1, 0)$ và cho xích thời tiết từ $(0, 0, 1)$.
 2. Dự đoán các số bước này từ trị riêng thứ hai: hiệu của hai bước liên tiếp giảm như $|\lambda_2|^k$.
-3. Chạy xích $\begin{bmatrix} 0.5 & 1 \\ 0.5 & 0 \end{bmatrix}$, một xích chính quy, và giải thích số bước của nó từ các trị riêng.
+3. Chạy xích $\begin{bmatrix} 0.5 & 1 \\ 0.5 & 0 \end{bmatrix}$, một xích chính quy, từ $(1, 0)$, và giải thích số bước của nó từ các trị riêng.
 :::
 
 ::: exercise exr:lap-matrix-tree {level=4 source=kirchhoff1847}

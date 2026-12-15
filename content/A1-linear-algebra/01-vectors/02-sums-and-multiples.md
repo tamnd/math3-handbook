@@ -66,7 +66,7 @@ There is no rule for the product of two vectors here. The column $(u_1 v_1, \dot
 :::
 
 ::: pitfall
-The sum of two arrows is the arrow of the head-to-tail route, not the arrow to the sum of the two tips drawn from the tail of the first. Draw $\mathbf{v}$ from the tip of $\mathbf{u}$, then join the origin to the new tip.
+The sum of two arrows is the arrow of the head-to-tail route. Draw $\mathbf{v}$ from the tip of $\mathbf{u}$, then join the origin to the new tip. If you draw both arrows from the origin, the arrow from the tip of $\mathbf{u}$ to the tip of $\mathbf{v}$ is $\mathbf{v} - \mathbf{u}$, not $\mathbf{u} + \mathbf{v}$.
 :::
 
 ::: check chk:sums-and-multiples

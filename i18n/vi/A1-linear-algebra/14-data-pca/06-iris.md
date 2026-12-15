@@ -1,7 +1,7 @@
 ---
 title: Một ví dụ và những giới hạn
 source: content/A1-linear-algebra/14-data-pca/06-iris.md
-source_hash: "38c8d2ea"
+source_hash: "d4484e1a"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Tổng các phương sai bằng $4.573$, vết của ma trận $S$ trong @eq:pca
 Tỉ lệ trong phương sai toàn phần của bốn hướng chính của dữ liệu hoa diên vĩ, vẽ bằng các cột, cùng tổng tích lũy vẽ bằng một đường. (a) Dữ liệu gốc tính bằng cm: 92.5%, 5.3%, 1.7%, 0.5%. (b) Dữ liệu đã chuẩn hóa: 73.0%, 22.9%, 3.7%, 0.5%.
 :::
 
-Hướng thứ nhất $\mathbf{w}_1 = (0.361, -0.085, 0.857, 0.358)$ có hệ số dương ở ba độ dài, và hệ số lớn nhất ở chiều dài cánh hoa. Điểm thành phần chính của nó là một kiểu kích thước của bông hoa, chủ yếu do cánh hoa quyết định. Hướng thứ hai có các hệ số lớn nhất ở hai số đo của đài hoa. @fig:iris-pca vẽ hai điểm thành phần chính đầu tiên của mỗi bông hoa, $z_{i1}$ theo $z_{i2}$. Đây là mặt phẳng tốt nhất của @thm:best-subspace, nhìn thẳng từ phía trước, và nó giữ lại 97.8% phương sai.
+Hướng thứ nhất $\mathbf{w}_1 = (0.361, -0.085, 0.857, 0.358)$ có hệ số dương ở ba độ dài, và hệ số lớn nhất ở chiều dài cánh hoa. Điểm thành phần chính của nó là một kiểu kích thước của bông hoa, chủ yếu do cánh hoa quyết định. Hướng thứ hai có các hệ số lớn nhất ở hai số đo của đài hoa. @fig:iris-pca vẽ hai điểm thành phần chính đầu tiên của mỗi bông hoa, $z_{i2}$ theo $z_{i1}$. Đây là mặt phẳng tốt nhất của @thm:best-subspace, nhìn thẳng từ phía trước, và nó giữ lại 97.8% phương sai.
 
 ::: figure fig:iris-pca {fig=a1-iris-pca width=0.85}
 150 bông hoa trong mặt phẳng của hai hướng chính đầu tiên: điểm thành phần chính thứ nhất theo chiều ngang, điểm thành phần chính thứ hai theo chiều dọc. Các hình dạng đánh dấu loài: *setosa* (hình tròn đặc), *versicolor* (hình tròn rỗng) và *virginica* (dấu chéo). PCA không dùng đến loài; chỉ riêng điểm thành phần chính thứ nhất đã tách *setosa* ra.

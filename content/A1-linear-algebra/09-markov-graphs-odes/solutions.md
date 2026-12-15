@@ -130,7 +130,7 @@ and $X(0) = I$. So column $j$ of $X$ solves $\mathbf{x}' = (A + B)\mathbf{x}$ wi
 
 ::: solution exr:mk-mixing
 1. The program stops after 62 steps for the city chain and after 27 steps for the weather chain.
-2. For the city chain $\mathbf{x}_k - \mathbf{x}_{k+1} = 0.7^k(I - P)(\mathbf{x}_0 - \mathbf{q})$, with the size $0.2 \cdot 0.7^k$. The loop stops at step $k + 1$ when $0.2 \cdot 0.7^k \le 10^{-10}$, so $k \ge 60.1$, and it returns 62. For the weather chain the size is $0.4^k$ and $k \ge 25.1$, so it returns 27. The smaller $|\lambda_2|$ gives the faster chain.
+2. For the city chain $\mathbf{x}_k - \mathbf{x}_{k+1} = 0.7^k(I - P)(\mathbf{x}_0 - \mathbf{q})$, with the size $0.2 \cdot 0.7^k$. The loop stops at step $k + 1$ when $0.2 \cdot 0.7^k \le 10^{-10}$, so $k \ge 60.04$, and it returns 62. For the weather chain the size is $0.4^k$ and $k \ge 25.1$, so it returns 27. The smaller $|\lambda_2|$ gives the faster chain.
 3. Here $P^2 = \begin{bmatrix} 0.75 & 0.5 \\ 0.25 & 0.5 \end{bmatrix}$ has positive entries, so the chain is regular. The eigenvalues are 1 and $-0.5$. The differences have the size $0.5^k$, so the count is 35. The states jump from one side of $\mathbf{q} = (\tfrac23, \tfrac13)$ to the other, because $\lambda_2$ is negative.
 :::
 

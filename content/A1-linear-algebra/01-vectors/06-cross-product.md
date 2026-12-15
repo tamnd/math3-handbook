@@ -104,7 +104,7 @@ The cross product is not associative. $(\mathbf{e}_1 \times \mathbf{e}_1) \times
 :::
 
 ::: pitfall
-The order matters: $\mathbf{v} \times \mathbf{u} = -(\mathbf{u} \times \mathbf{v})$. A sign error in the cross product changes the direction of a normal vector, and of the right-hand rule, but not its line.
+The order matters: $\mathbf{v} \times \mathbf{u} = -(\mathbf{u} \times \mathbf{v})$. A sign error in the cross product turns a normal vector to the opposite direction, against the right-hand rule, but the vector stays on the same line.
 :::
 
 ::: check chk:cross-product

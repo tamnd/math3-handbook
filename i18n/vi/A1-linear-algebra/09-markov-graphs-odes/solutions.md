@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-linear-algebra/09-markov-graphs-odes/solutions.md
-source_hash: "1cf287c8"
+source_hash: "5b3fab36"
 translator: agent
 reviewed_by: ""
 ---
@@ -134,7 +134,7 @@ và $X(0) = I$. Vậy cột $j$ của $X$ là nghiệm của $\mathbf{x}' = (A +
 
 ::: solution exr:mk-mixing
 1. Chương trình dừng sau 62 bước với xích thành phố và sau 27 bước với xích thời tiết.
-2. Với xích thành phố, $\mathbf{x}_k - \mathbf{x}_{k+1} = 0.7^k(I - P)(\mathbf{x}_0 - \mathbf{q})$, có độ lớn $0.2 \cdot 0.7^k$. Vòng lặp dừng ở bước $k + 1$ khi $0.2 \cdot 0.7^k \le 10^{-10}$, nên $k \ge 60.1$, và nó trả về 62. Với xích thời tiết, độ lớn là $0.4^k$ và $k \ge 25.1$, nên nó trả về 27. Trị $|\lambda_2|$ nhỏ hơn cho xích nhanh hơn.
+2. Với xích thành phố, $\mathbf{x}_k - \mathbf{x}_{k+1} = 0.7^k(I - P)(\mathbf{x}_0 - \mathbf{q})$, có độ lớn $0.2 \cdot 0.7^k$. Vòng lặp dừng ở bước $k + 1$ khi $0.2 \cdot 0.7^k \le 10^{-10}$, nên $k \ge 60.04$, và nó trả về 62. Với xích thời tiết, độ lớn là $0.4^k$ và $k \ge 25.1$, nên nó trả về 27. Trị $|\lambda_2|$ nhỏ hơn cho xích nhanh hơn.
 3. Ở đây $P^2 = \begin{bmatrix} 0.75 & 0.5 \\ 0.25 & 0.5 \end{bmatrix}$ có các phần tử dương, nên xích là chính quy. Các trị riêng là 1 và $-0.5$. Các hiệu có độ lớn $0.5^k$, nên số bước là 35. Các trạng thái nhảy từ phía này sang phía kia của $\mathbf{q} = (\tfrac23, \tfrac13)$, vì $\lambda_2$ âm.
 :::
 

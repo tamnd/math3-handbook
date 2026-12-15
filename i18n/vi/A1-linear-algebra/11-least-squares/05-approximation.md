@@ -1,7 +1,7 @@
 ---
 title: Xấp xỉ hàm số
 source: content/A1-linear-algebra/11-least-squares/05-approximation.md
-source_hash: "09a323ef"
+source_hash: "1f28cab8"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Các cột của ma trận bình phương tối thiểu trực giao với nhau, 
 ::: example ex:lsq-square-wave (Một sóng vuông)
 Cho $f$ là sóng vuông nhận giá trị $1$ trên $(0, \pi)$, $-1$ trên $(\pi, 2\pi)$ và $0$ tại $0$ và $\pi$, và lấy $N = 32$. Khi đó $\lVert \mathbf{f} \rVert^2 = 30$, vì có hai mẫu bằng 0. Hàm số này lẻ, $f(-t) = -f(t)$, và các mẫu ghép thành từng cặp sao cho mỗi $a_j$ bằng 0. Nó cũng thỏa mãn $f(t + \pi) = -f(t)$, điều này làm cho mỗi $b_j$ với $j$ chẵn bằng 0. Các hệ số còn lại là
 $$ b_1 = 1.269, \qquad b_3 = 0.412, \qquad b_5 = 0.234, \qquad b_7 = 0.152 . $$
-Theo @thm:lsq-best-trigonometric, tổng bình phương sai số khi lấy các số hạng tới $\sin t$, tới $\sin 3t$ và tới $\sin 7t$ lần lượt là $30 - 16 b_1^2 = 4.23$, rồi $1.51$, rồi $0.27$. @fig:fourier-square-wave vẽ ba tổng này.
+Theo @thm:lsq-best-trigonometric, tổng bình phương sai số khi lấy các số hạng tới $\sin t$, tới $\sin 3t$ và tới $\sin 7t$ lần lượt là $30 - 16 b_1^2 = 4.23$, rồi $1.51$, rồi $0.27$. @fig:fourier-square-wave vẽ ba đa thức lượng giác đó.
 :::
 
 ::: figure fig:fourier-square-wave {fig=a1-fourier-square-wave width=1}

@@ -16,7 +16,7 @@ Systems of linear differential equations with constant coefficients go back to t
 
 ## Where it goes
 
-Chapter 10 proves the spectral theorem for symmetric matrices, which gives the Laplacian its basis of perpendicular eigenvectors and its real eigenvalues. Chapter 12 uses the same ideas for the singular value decomposition. Volume A2 proves the theorem of Perron and Frobenius in full, and gives the Jordan form, which computes $e^{tA}$ for each matrix, also when $A$ is not diagonalizable.
+Chapter 12 proves the spectral theorem for symmetric matrices, which gives the Laplacian its basis of perpendicular eigenvectors and its real eigenvalues. Chapter 13 uses the same ideas for the singular value decomposition. Volume A2 proves the theorem of Perron and Frobenius in full, and gives the Jordan form, which computes $e^{tA}$ for each matrix, also when $A$ is not diagonalizable.
 
 Markov chains are a large part of probability theory. They are the basis of Markov chain Monte Carlo, which samples from a distribution by running a chain whose steady state is that distribution, and of the hidden Markov models of speech recognition. The Laplacian is the starting point of spectral graph theory and of spectral clustering, which groups data points by the eigenvectors of a graph that joins similar points. The equation $\mathbf{x}' = A\mathbf{x}$ is the linear part of each system of differential equations near an equilibrium, and the stability of a nonlinear system near the equilibrium often follows from the eigenvalues of that linear part. The study of stiff systems leads to the implicit methods of numerical analysis, which stay stable for large steps.
 
