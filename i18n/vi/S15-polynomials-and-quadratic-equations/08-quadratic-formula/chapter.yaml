@@ -1,0 +1,9 @@
+title: "Công thức nghiệm và biệt thức"
+budget: 28
+concepts: [quadratic-formula, discriminant, double-root, reduced-discriminant, biquadratic-equation]
+figures: [s15-qf-opening, s15-qf-steps, s15-qf-three-cases, s15-qf-symmetric, s15-qf-family, s15-qf-bc-plane, s15-qf-methods, s15-qf-biquadratic, s15-qf-fraction, s15-qf-root-curve]
+sources: [oconnor2000br, oconnor1999a, oconnor2000z, oconnor2000b, oconnor1998, gelfand1993, rusczyk2007, jacobs1979, kodaira1992b]
+source: content/S15-polynomials-and-quadratic-equations/08-quadratic-formula/chapter.yaml
+source_hash: "8fdc2311"
+translator: agent
+reviewed_by: ""
