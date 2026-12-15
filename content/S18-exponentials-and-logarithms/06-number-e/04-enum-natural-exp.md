@@ -2,7 +2,7 @@
 title: The function e to the x
 ---
 
-The number $e$ lies between 2 and 3, so it is a base like any other, and Chapter 3 gives a meaning to $e^x$ for every real number $x$. The result is the most important exponential function of all.
+The number $e$ lies between 2 and 3, so it is a base like any other, and Chapter 3 gives a meaning to $e^x$ for every real number $x$. The result is the most important [[exp-function|exponential function]] of all.
 
 ::: definition def:enum-natural-exp (The natural exponential function)
 The **natural exponential function** is the function $x \mapsto e^x$, with domain all real numbers. It is also written $\exp x$.

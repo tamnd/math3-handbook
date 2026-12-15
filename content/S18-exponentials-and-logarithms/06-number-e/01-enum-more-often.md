@@ -2,7 +2,7 @@
 title: Interest more and more often
 ---
 
-A bank pays interest at the rate $r$ a year, written as a decimal, so $r = 0.06$ for 6 %. Many banks do not wait a whole year. They split the year into $n$ equal parts and add the interest at the end of each part.
+A bank pays interest at the rate $r$ a year, written as a decimal, so $r = 0.06$ for 6 %. Many banks do not wait a whole year. They split the year into $n$ equal parts, the [[compounding-period|compounding periods]], and add the interest at the end of each part.
 
 ## The amount for $n$ parts
 
