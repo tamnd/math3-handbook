@@ -128,7 +128,7 @@ For Question 1, use @prop:tcs-steps with $a = 1$ and $b = -1$. For Question 2, l
 
 ::: solution exr:tcs-sum-diff
 1. By @prop:tcs-steps with $a = 1$, $b = -1$ and $c = d$, the system has exactly one solution, $x = \frac{d + s}{2}$ and $y = s - x = \frac{s - d}{2}$. Check: $x + y = \frac{2s}{2} = s$ and $x - y = \frac{2d}{2} = d$.
-2. The number $x$ is whole exactly when $s + d$ is even. Then $s - d = (s + d) - 2d$ is even too, and $y$ is whole. So the solution is a pair of whole numbers exactly when $s$ and $d$ are both even or both odd.
+2. The number $x = \frac{s + d}{2}$ is not negative, so it is whole exactly when $s + d$ is even. Then $s - d = (s + d) - 2d$ is even too. The number $y = \frac{s - d}{2}$ is whole exactly when $s - d$ is even and $d \le s$. So the solution is a pair of whole numbers exactly when $s$ and $d$ are both even or both odd, and $d \le s$. For example, $s = 1$ and $d = 3$ give $x = 2$ and $y = -1$.
 3. No: $15 + 4 = 19$ is odd. The solution would be $x = \tfrac{19}{2}$ and $y = \tfrac{11}{2}$.
 :::
 

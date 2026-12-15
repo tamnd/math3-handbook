@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S14-linear-functions/06-two-conditions/solutions.md
-source_hash: "d31657ad"
+source_hash: "e0b72170"
 translator: agent
 reviewed_by: ""
 ---
@@ -132,7 +132,7 @@ Với Câu 1, dùng @prop:tcs-steps với $a = 1$ và $b = -1$. Với Câu 2, h�
 
 ::: solution exr:tcs-sum-diff
 1. Theo @prop:tcs-steps với $a = 1$, $b = -1$ và $c = d$, hệ có đúng một nghiệm, $x = \frac{d + s}{2}$ và $y = s - x = \frac{s - d}{2}$. Thử lại: $x + y = \frac{2s}{2} = s$ và $x - y = \frac{2d}{2} = d$.
-2. Số $x$ là số tự nhiên khi và chỉ khi $s + d$ chẵn. Khi đó $s - d = (s + d) - 2d$ cũng chẵn, và $y$ là số nguyên. Vậy nghiệm là một cặp số tự nhiên khi và chỉ khi $s$ và $d$ cùng chẵn hoặc cùng lẻ.
+2. Số $x = \frac{s + d}{2}$ không âm, nên nó là số tự nhiên khi và chỉ khi $s + d$ chẵn. Khi đó $s - d = (s + d) - 2d$ cũng chẵn. Số $y = \frac{s - d}{2}$ là số tự nhiên khi và chỉ khi $s - d$ chẵn và $d \le s$. Vậy nghiệm là một cặp số tự nhiên khi và chỉ khi $s$ và $d$ cùng chẵn hoặc cùng lẻ, và $d \le s$. Ví dụ, $s = 1$ và $d = 3$ cho $x = 2$ và $y = -1$.
 3. Không: $15 + 4 = 19$ là số lẻ. Nghiệm sẽ là $x = \tfrac{19}{2}$ và $y = \tfrac{11}{2}$.
 :::
 

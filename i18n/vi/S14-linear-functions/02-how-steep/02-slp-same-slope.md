@@ -1,7 +1,7 @@
 ---
 title: Cùng một hệ số góc ở mọi chỗ
 source: content/S14-linear-functions/02-how-steep/02-slp-same-slope.md
-source_hash: "4e509d03"
+source_hash: "fac83841"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ Các vế phải bằng nhau, nên $y - y_1 = y' - y_1$, và $y = y'$. Vậy $C 
 2. Các điểm $A = (0, 0)$, $B = (2, 2)$ và $C = (5, 6)$ có nằm trên một đường thẳng không? Hệ số góc từ $A$ đến $B$ là 1, và hệ số góc từ $A$ đến $C$ là $\tfrac{6}{5}$. Các hệ số góc khác nhau, nên ba điểm không nằm trên một đường thẳng. Trên giấy kẻ ô, sự khác biệt là nhỏ, và một hình vẽ vội có thể đánh lừa ta. Các hệ số góc quyết định.
 :::
 
-Trường hợp thứ hai cho thấy vì sao ta chứng minh, chứ không chỉ tin vào một hình vẽ. Một cây thước và một cây bút chì có bề dày, và một sai lệch $\tfrac{1}{5}$ ô rất dễ bị bỏ qua.
+Trường hợp thứ hai cho thấy vì sao ta chứng minh, chứ không chỉ tin vào một hình vẽ. Một cây thước và một cây bút chì có bề dày. Tại $x = 5$, đường thẳng $AB$ đi qua $(5, 5)$, nên $C$ chỉ cao hơn đường thẳng một ô. Bên cạnh một đường thẳng dài năm ô, sai lệch đó rất dễ bị bỏ qua khi nhìn bằng mắt.
 
 ::: example ex:slp-find-point (Dùng phép thử)
 Đường thẳng qua $A = (2, -1)$ với hệ số góc $\tfrac{2}{3}$ đi qua một điểm có tọa độ thứ nhất là 8. Tìm tọa độ thứ hai $y$ của điểm đó.

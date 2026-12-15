@@ -77,7 +77,7 @@ The right sides are equal, so $y - y_1 = y' - y_1$, and $y = y'$. So $C = C'$, a
 2. Are $A = (0, 0)$, $B = (2, 2)$ and $C = (5, 6)$ on one line? The slope from $A$ to $B$ is 1, and the slope from $A$ to $C$ is $\tfrac{6}{5}$. The slopes differ, so the three points are not on one line. On squared paper the difference is small, and a quick drawing could fool us. The slopes decide.
 :::
 
-The second case shows why we prove things and do not trust a drawing by itself. A ruler and a pencil have a width, and an error of $\tfrac{1}{5}$ of a square is easy to miss.
+The second case shows why we prove things and do not trust a drawing by itself. A ruler and a pencil have a width. At $x = 5$ the line $AB$ passes through $(5, 5)$, so $C$ is only one square above the line. Next to a line five squares long, that is easy to miss by eye.
 
 ::: example ex:slp-find-point (Using the test)
 The line through $A = (2, -1)$ with the slope $\tfrac{2}{3}$ passes through a point with the first coordinate 8. Find its second coordinate $y$.
