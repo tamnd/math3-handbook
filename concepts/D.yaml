@@ -990,3 +990,19 @@
     en: [decision trees]
   home: D1/16-asymptotics/07-what-lies-beyond
   prerequisites: [rooted-tree, permutation]
+- id: state-graph
+  term:
+    en: state graph
+    vi: đồ thị trạng thái
+  forms:
+    en: [state graphs]
+  home: D11/02-invariants/01-ivt-what-stays
+  prerequisites: [walk, connected-component]
+- id: process-invariant
+  term:
+    en: invariant of a process
+    vi: bất biến của quá trình
+  forms:
+    en: [invariants of a process]
+  home: D11/02-invariants/01-ivt-what-stays
+  prerequisites: [state-graph]

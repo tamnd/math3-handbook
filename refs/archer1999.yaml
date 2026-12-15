@@ -1,0 +1,11 @@
+key: archer1999
+type: article
+authors: [Aaron F. Archer]
+title: A Modern Treatment of the 15 Puzzle
+journal: The American Mathematical Monthly
+volume: 106
+year: 1999
+pages: 793-799
+doi: 10.1080/00029890.1999.12005124
+open: false
+note: A short proof that the parity invariant of the fifteen puzzle is complete, by moving the blank along a fixed path through the board.

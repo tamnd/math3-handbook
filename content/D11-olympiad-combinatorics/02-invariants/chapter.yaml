@@ -1,0 +1,5 @@
+title: Invariants
+budget: 26
+concepts: [state-graph, process-invariant]
+figures: [d11-ivt-opening, d11-ivt-board, d11-ivt-state-graph, d11-ivt-lamps, d11-ivt-pentagon, d11-ivt-miu, d11-ivt-inversions, d11-ivt-swap, d11-ivt-eight-puzzle]
+sources: [engel1998, zeitz2017, johnson1879, archer1999, slocum2006, hofstadter1979, usamo2011, usamo2015]

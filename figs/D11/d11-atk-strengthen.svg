@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="175.89pt" height="129.15pt" viewBox="0 0 175.89 129.15">
 <!-- figure d11-atk-strengthen from figs/D11/d11-atk-strengthen.py, function strengthen; fig:atk-strengthen -->
-<metadata id="m3-figure">{"name": "d11-atk-strengthen", "source": "figs/D11/d11-atk-strengthen.py", "function": "strengthen", "labels": ["fig:atk-strengthen"], "sha256": "a69282e5974cecb9aa24cc7efed4379e5febd20f8447f2926c436863ea957511", "alt": "A plot with n from 1 to 12 across. Filled dots in the accent colour show the partial sums 1, 1.25, 1.36 and so on, rising slowly. Hollow dots show 2 - 1/n, starting at 1 like the sums and then staying above them. A dashed horizontal line marks the height 2."}</metadata>
+<metadata id="m3-figure">{"name": "d11-atk-strengthen", "source": "figs/D11/d11-atk-strengthen.py", "function": "strengthen", "labels": ["fig:atk-strengthen"], "sha256": "8ed2fb120e0729070ae6d13348dc1f33607a64ccb8e4572b242f7b96b7d1079e", "alt": "A plot with n from 1 to 12 across. Filled dots in the accent colour show the partial sums 1, 1.25, 1.36 and so on, rising slowly. Hollow dots show 2 - 1/n, starting at 1 like the sums and then staying above them. A dashed horizontal line marks the height 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

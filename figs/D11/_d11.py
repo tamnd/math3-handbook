@@ -86,3 +86,24 @@ def regions(pts) -> int:
 
 def binom(n: int, k: int) -> int:
     return math.comb(n, k) if 0 <= k <= n else 0
+
+
+def inversions(p) -> int:
+    """The number of pairs i < j with p[i] > p[j]."""
+    return sum(1 for i in range(len(p)) for j in range(i + 1, len(p)) if p[i] > p[j])
+
+
+def sliding_board(c, x0: float, y0: float, rows, s: float = 0.32, mark=(), fill=None, size: str = "footnotesize"):
+    """A board of a sliding puzzle with its lower left corner at (x0, y0): rows is a list of rows of tiles, top row
+    first, with 0 for the blank. The tiles in mark get the accent tint, the blank stays white."""
+    from mhb.figlib import tint
+    n = len(rows)
+    for r, row in enumerate(rows):
+        for k, t in enumerate(row):
+            x, y = x0 + k * s, y0 + (n - 1 - r) * s
+            if t == 0:
+                c.polygon([(x, y), (x + s, y), (x + s, y + s), (x, y + s)], color="light", width=0.4)
+                continue
+            f = tint("accent", 0.65) if t in mark else (fill or tint("accent", 0.9))
+            c.polygon([(x, y), (x + s, y), (x + s, y + s), (x, y + s)], color="ink", width=0.5, fill=f)
+            c.label((x + s / 2, y + s / 2), str(t), pos="center", size=size)

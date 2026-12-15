@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="385.49pt" height="66.96pt" viewBox="0 0 385.49 66.96">
 <!-- figure d11-atk-opening from figs/D11/d11-atk-opening.py, function opening; fig:atk-opening -->
-<metadata id="m3-figure">{"name": "d11-atk-opening", "source": "figs/D11/d11-atk-opening.py", "function": "opening", "labels": ["fig:atk-opening"], "sha256": "1a92f9aca5eff48ed961f5a0fa430d312c4940d7c9b5ab66c68da8231ef8703e", "alt": "Six circles in a row. The first has one point on it and no chords, the second two points and one chord, and so on up to six points with all fifteen chords. Under the circles are the numbers of regions: 1, 2, 4, 8, 16 and 31."}</metadata>
+<metadata id="m3-figure">{"name": "d11-atk-opening", "source": "figs/D11/d11-atk-opening.py", "function": "opening", "labels": ["fig:atk-opening"], "sha256": "b543818ef54fc8912a12675d4ffdd33d71bb934228726b2628ad77ebcfdb836a", "alt": "Six circles in a row. The first has one point on it and no chords, the second two points and one chord, and so on up to six points with all fifteen chords. Under the circles are the numbers of regions: 1, 2, 4, 8, 16 and 31."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1843,3 +1843,7 @@ symbols:
     meaning: the diameter of a set A of a metric space, the supremum of the distances between two of its points
     concept: set-diameter
     volume: N3
+  # D11 Olympiad Combinatorics, Chapter 2
+  - latex: '\operatorname{inv}(.)'
+    meaning: the number of inversions of a permutation p, as inv(p)
+    volume: D11

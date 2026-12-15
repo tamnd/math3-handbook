@@ -1,0 +1,9 @@
+key: hofstadter1979
+type: book
+authors: [Douglas R. Hofstadter]
+title: "Gödel, Escher, Bach: an Eternal Golden Braid"
+publisher: Basic Books
+year: 1979
+isbn: 0-465-02685-0
+open: false
+note: A book about formal systems, self-reference and minds. Its first chapter poses the MIU puzzle, and a later chapter solves it with the count of the letters I modulo 3.

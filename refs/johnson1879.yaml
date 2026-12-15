@@ -1,0 +1,11 @@
+key: johnson1879
+type: article
+authors: [W. W. Johnson, W. E. Story]
+title: 'Notes on the "15" Puzzle'
+journal: American Journal of Mathematics
+volume: 2
+year: 1879
+pages: 397-404
+doi: 10.2307/2369492
+open: false
+note: Two notes. Johnson shows that half of the positions of the fifteen puzzle cannot be solved; Story shows that all the others can.
