@@ -1,7 +1,7 @@
 ---
 title: Phương pháp chia đôi và tốc độ hội tụ
 source: content/N1-calculus/13-numerical/02-num-bisection.md
-source_hash: "a69ba866"
+source_hash: "7ae86fd7"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $$ \lvert m_n - p \rvert \le \frac{b - a}{2^{n+1}} \qquad \text{với mọi } n 
 
 ::: proof
 Các khoảng lồng nhau, $[a_{n+1}, b_{n+1}] \subseteq [a_n, b_n]$, và $b_n - a_n = (b - a)/2^n$. Chứng minh của @thm:intermediate-value cho thấy chúng có một điểm chung $p$ và $f(p) = 0$. Vì $p$ và $m_n$ đều nằm trong $[a_n, b_n]$ và $m_n$ là trung điểm của khoảng này, $\lvert m_n - p \rvert \le (b_n - a_n)/2 = (b - a)/2^{n+1}$.
+:::
+
+::: lean prop:bisection-rate
 :::
 
 Chặn $B_n = (b - a)/2^{n+1}$ thỏa mãn $B_{n+1} = B_n/2$. Một chặn co lại theo một hệ số cố định ở mỗi bước là tốc độ chậm nhất còn có ích trong thực hành. Định nghĩa sau đặt tên cho các tốc độ như vậy, với $e_n = x_n - p$ là sai số của số hạng thứ $n$.

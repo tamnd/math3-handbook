@@ -32,6 +32,9 @@ $$ \int_c^d w f'' = \bigl[ w f' \bigr]_c^d - \int_c^d w' f' = -\bigl[ w' f \bigr
 since $w'(d) = h/2$ and $w'(c) = -h/2$. For the second formula, substitute $t = c + sh$: $\int_c^d w = \tfrac{h^3}{2} \int_0^1 s(s - 1)\,ds = -\tfrac{h^3}{12}$.
 :::
 
+::: lean lem:num-trapezoid-panel
+:::
+
 ::: theorem thm:trapezoidal-error (Error of the trapezoidal rule)
 Let $f''$ be continuous on $[a, b]$ with $\lvert f''(x) \rvert \le M_2$ for all $x$. Then
 $$ \Bigl\lvert T_n(f) - \int_a^b f \Bigr\rvert \le \frac{(b - a) h^2}{12} M_2 . $$ {#eq:num-trapezoid-error}

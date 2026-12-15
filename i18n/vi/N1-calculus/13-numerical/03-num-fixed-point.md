@@ -1,7 +1,7 @@
 ---
 title: Phép lặp điểm bất động
 source: content/N1-calculus/13-numerical/03-num-fixed-point.md
-source_hash: "8694b0a6"
+source_hash: "8df51220"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ Với $n \ge 1$, @eq:num-contraction cho $\lvert x_{n+1} - x_n \rvert = \lvert g
 Khoảng $I$ đóng, nên các đầu mút của nó chặn mọi $x_n$, và @prop:limit-preserves-le cho $p \in I$. Một ánh xạ co thì liên tục: cho $\varepsilon > 0$, lấy $\delta = \varepsilon$. Vậy @cor:cont-sequential cho $g(x_n) \to g(p)$. Nhưng $g(x_n) = x_{n+1} \to p$, và giới hạn là duy nhất, nên $g(p) = p$. Điều này cho phần 2 và sự tồn tại trong phần 1. Nếu $q \in I$ là một điểm bất động thứ hai thì $\lvert p - q \rvert = \lvert g(p) - g(q) \rvert \le L \lvert p - q \rvert$, và $L < 1$ buộc $p = q$.
 
 Với phần 4, $\lvert x_n - p \rvert = \lvert g(x_{n-1}) - g(p) \rvert \le L \lvert x_{n-1} - p \rvert \le L \lvert x_{n-1} - x_n \rvert + L \lvert x_n - p \rvert$. Chuyển số hạng cuối sang vế trái và chia cho $1 - L$.
+:::
+
+::: lean thm:contraction-fixed-point
 :::
 
 Chặn tiên nghiệm cho ta biết trước khi tính cần bao nhiêu bước là đủ. Chặn hậu nghiệm dùng bước cuối, nên nó là một quy tắc dừng. Với $g(x) = 1/(1 + x^2)$ trên $[\tfrac12, 1]$ xuất phát từ $x_0 = \tfrac12$, ta có $\lvert x_1 - x_0 \rvert = 0.3$, và chặn tiên nghiệm với $L = 0.65$ nhỏ hơn $10^{-6}$ khi $n \ge 32$. Chặn hậu nghiệm xuống dưới $10^{-6}$ tại $n = 31$, và sai số thực nhỏ hơn $10^{-6}$ từ $n = 27$ trở đi.

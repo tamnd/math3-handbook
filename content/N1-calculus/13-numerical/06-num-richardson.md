@@ -17,6 +17,9 @@ $$ \Bigl\lvert \int_c^d v f'' \Bigr\rvert = \Bigl\lvert \int_c^d v R \Bigr\rvert
 Add over the $n$ panels. The terms $\tfrac{h^2}{12} \int f''$ add up to $\tfrac{h^2}{12} \int_a^b f'' = \tfrac{h^2}{12} (f'(b) - f'(a))$ by @thm:ftc-second, and the remainders to at most $n M_4 h^5/288 = (b - a) h^4 M_4/288$.
 :::
 
+::: lean prop:num-trapezoid-expansion
+:::
+
 So $T_n(f) = \int_a^b f + c h^2 + O(h^4)$ with the constant $c = (f'(b) - f'(a))/12$, which does not depend on $n$. For $1/x$ on $[1, 2]$, $c = (-\tfrac14 + 1)/12 = \tfrac1{16}$. The differences $T_n - \ln 2 - h^2/16$ are $-4.4 \cdot 10^{-4}$, $-3.0 \cdot 10^{-5}$, $-1.9 \cdot 10^{-6}$ for $n = 2, 4, 8$. The corrected rule $T_n - h^2 (f'(b) - f'(a))/12$ has the error $O(h^4)$, but it needs $f'$.
 
 A second way to remove the $h^2$ term needs no derivative. Write $I = \int_a^b f$. Since $T_n = I + c h^2 + O(h^4)$ and $T_{2n} = I + c h^2/4 + O(h^4)$, the combination

@@ -27,6 +27,9 @@ $$ \lvert \operatorname{fl}(x) - x \rvert \le 2^{E - 53} \le 2^{-53} x . $$
 Put $\delta = (\operatorname{fl}(x) - x)/x$. Then $\lvert \delta \rvert \le 2^{-53} = u$, and $\operatorname{fl}(x) = x(1 + \delta)$.
 :::
 
+::: lean prop:num-rounding
+:::
+
 The number $u$ is the unit roundoff of `float64`. The bound is relative: a number near $10^{20}$ is stored with an error near $10^{4}$, and a number near $10^{-20}$ with an error near $10^{-36}$. Both errors are about $u$ times the number.
 
 ::: remark rem:num-ieee (Each operation is rounded once)

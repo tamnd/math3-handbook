@@ -52,6 +52,9 @@ $$ x_{n+1} - p = x_n - \frac{f(x_n)}{f'(x_n)} - p = \frac{f''(\xi)}{2 f'(x_n)} (
 Since $\xi$ and $x_n$ lie in $I$, this gives $\lvert e_{n+1} \rvert \le K e_n^2$. Then $\lvert e_{n+1} \rvert \le (K \lvert e_n \rvert) \lvert e_n \rvert < \lvert e_n \rvert \le r$, so $x_{n+1} \in I$, and $K \lvert e_{n+1} \rvert \le (K \lvert e_n \rvert)^2 < 1$. By induction all iterates lie in $I$, and $K \lvert e_n \rvert \le (K \lvert e_0 \rvert)^{2^n}$. Since $K \lvert e_0 \rvert < 1$, the right side tends to 0, so $x_n \to p$.
 :::
 
+::: lean thm:newton-quadratic
+:::
+
 For $f(x) = x^3 - x - 1$ take $r = 0.12$, so that $I \subseteq [1.2, 1.45]$. On this interval $f'(x) = 3x^2 - 1 \ge 3.32 = m$ and $f''(x) = 6x \le 8.7 = M_2$, so $K = 8.7/6.64 \approx 1.31$. From $x_0 = 1.4$ we have $\lvert e_0 \rvert = 0.0753$ and $K \lvert e_0 \rvert = 0.0986 < 1$. The theorem promises $\lvert e_2 \rvert \le 7.2 \cdot 10^{-5}$ and $\lvert e_3 \rvert \le 6.8 \cdot 10^{-9}$; the computed errors are $2.1 \cdot 10^{-5}$ and $4.2 \cdot 10^{-10}$. By @eq:num-newton-error, $e_{n+1}/e_n^2 \to f''(p)/(2 f'(p)) \approx 0.932$.
 
 The theorem is local: it does not say how to find a start close enough to $p$. For a convex increasing function any start on the right of the root works.

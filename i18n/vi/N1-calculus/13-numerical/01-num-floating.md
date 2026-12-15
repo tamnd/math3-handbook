@@ -1,7 +1,7 @@
 ---
 title: Số dấu phẩy động
 source: content/N1-calculus/13-numerical/01-num-floating.md
-source_hash: "e02abcea"
+source_hash: "9a189898"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ \operatorname{fl}(x) = x (1 + \delta) . $$ {#eq:num-rounding}
 Giả sử $x > 0$; với $x < 0$, dùng $-x$. Chọn số nguyên $E$ với $2^E \le x < 2^{E+1}$. Các số dấu phẩy động trong $[2^E, 2^{E+1}]$ cách nhau $2^{E - 52}$ (ở đầu trên, $x$ không vượt quá số dấu phẩy động lớn nhất, và khi đó số này đóng vai trò số kề bên trên). Vậy $x$ nằm giữa hai số kề nhau cách nhau $2^{E - 52}$, và số gần hơn cách $x$ không quá một nửa khoảng cách này:
 $$ \lvert \operatorname{fl}(x) - x \rvert \le 2^{E - 53} \le 2^{-53} x . $$
 Đặt $\delta = (\operatorname{fl}(x) - x)/x$. Khi đó $\lvert \delta \rvert \le 2^{-53} = u$, và $\operatorname{fl}(x) = x(1 + \delta)$.
+:::
+
+::: lean prop:num-rounding
 :::
 
 Số $u$ là đơn vị làm tròn của `float64`. Chặn này là tương đối: một số gần $10^{20}$ được lưu với sai số gần $10^{4}$, và một số gần $10^{-20}$ được lưu với sai số gần $10^{-36}$. Cả hai sai số đều xấp xỉ $u$ nhân với số đó.

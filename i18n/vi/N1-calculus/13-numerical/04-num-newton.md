@@ -1,7 +1,7 @@
 ---
 title: Phương pháp Newton
 source: content/N1-calculus/13-numerical/04-num-newton.md
-source_hash: "75bafa85"
+source_hash: "943d99be"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ $$ 0 = f(p) = f(x_n) + f'(x_n)(p - x_n) + \frac{f''(\xi)}{2} (p - x_n)^2 . $$
 Chia cho $f'(x_n)$, số này khác 0, và dùng @eq:num-newton:
 $$ x_{n+1} - p = x_n - \frac{f(x_n)}{f'(x_n)} - p = \frac{f''(\xi)}{2 f'(x_n)} (x_n - p)^2 . $$ {#eq:num-newton-error}
 Vì $\xi$ và $x_n$ nằm trong $I$, ta được $\lvert e_{n+1} \rvert \le K e_n^2$. Khi đó $\lvert e_{n+1} \rvert \le (K \lvert e_n \rvert) \lvert e_n \rvert < \lvert e_n \rvert \le r$, nên $x_{n+1} \in I$, và $K \lvert e_{n+1} \rvert \le (K \lvert e_n \rvert)^2 < 1$. Bằng quy nạp, mọi bước lặp nằm trong $I$, và $K \lvert e_n \rvert \le (K \lvert e_0 \rvert)^{2^n}$. Vì $K \lvert e_0 \rvert < 1$, vế phải dần tới 0, nên $x_n \to p$.
+:::
+
+::: lean thm:newton-quadratic
 :::
 
 Với $f(x) = x^3 - x - 1$, lấy $r = 0.12$, để $I \subseteq [1.2, 1.45]$. Trên khoảng này, $f'(x) = 3x^2 - 1 \ge 3.32 = m$ và $f''(x) = 6x \le 8.7 = M_2$, nên $K = 8.7/6.64 \approx 1.31$. Xuất phát từ $x_0 = 1.4$, ta có $\lvert e_0 \rvert = 0.0753$ và $K \lvert e_0 \rvert = 0.0986 < 1$. Định lý bảo đảm $\lvert e_2 \rvert \le 7.2 \cdot 10^{-5}$ và $\lvert e_3 \rvert \le 6.8 \cdot 10^{-9}$; các sai số tính được là $2.1 \cdot 10^{-5}$ và $4.2 \cdot 10^{-10}$. Theo @eq:num-newton-error, $e_{n+1}/e_n^2 \to f''(p)/(2 f'(p)) \approx 0.932$.

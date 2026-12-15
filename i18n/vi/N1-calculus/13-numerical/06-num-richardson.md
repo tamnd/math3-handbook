@@ -1,7 +1,7 @@
 ---
 title: Ngoại suy Richardson và phương pháp Romberg
 source: content/N1-calculus/13-numerical/06-num-richardson.md
-source_hash: "6c7edf24"
+source_hash: "0bee5c19"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ \frac{h}{2} \bigl( f(c) + f(d) \bigr) - \int_c^d f = -\int_c^d w f'' = \frac{
 Với $s = t - \bar t$, ta có $v = h^2/24 - s^2/2$, nên $v$ là hàm chẵn theo $s$ và $\lvert v \rvert \le h^2/12$ trên đoạn con. Theo @thm:taylor-lagrange áp dụng cho $f''$, $f''(t) = f''(\bar t) + f'''(\bar t) s + R(t)$ với $\lvert R(t) \rvert \le M_4 s^2/2$. Số hạng hằng cho $f''(\bar t) \int v = 0$, và số hạng $f'''(\bar t) s$ cho 0 vì $v s$ là hàm lẻ theo $s$. Vậy
 $$ \Bigl\lvert \int_c^d v f'' \Bigr\rvert = \Bigl\lvert \int_c^d v R \Bigr\rvert \le \frac{h^2}{12} \cdot \frac{M_4}{2} \int_{-h/2}^{h/2} s^2\,ds = \frac{M_4 h^5}{288} . $$
 Cộng trên $n$ đoạn con. Theo @thm:ftc-second, các số hạng $\tfrac{h^2}{12} \int f''$ cộng lại thành $\tfrac{h^2}{12} \int_a^b f'' = \tfrac{h^2}{12} (f'(b) - f'(a))$, và các phần dư cộng lại không quá $n M_4 h^5/288 = (b - a) h^4 M_4/288$.
+:::
+
+::: lean prop:num-trapezoid-expansion
 :::
 
 Vậy $T_n(f) = \int_a^b f + c h^2 + O(h^4)$ với hằng số $c = (f'(b) - f'(a))/12$, không phụ thuộc vào $n$. Với $1/x$ trên $[1, 2]$, $c = (-\tfrac14 + 1)/12 = \tfrac1{16}$. Các hiệu $T_n - \ln 2 - h^2/16$ là $-4.4 \cdot 10^{-4}$, $-3.0 \cdot 10^{-5}$, $-1.9 \cdot 10^{-6}$ với $n = 2, 4, 8$. Công thức đã hiệu chỉnh $T_n - h^2 (f'(b) - f'(a))/12$ có sai số $O(h^4)$, nhưng nó cần $f'$.

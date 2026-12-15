@@ -1,7 +1,7 @@
 ---
 title: Công thức hình thang và công thức Simpson
 source: content/N1-calculus/13-numerical/05-num-quadrature.md
-source_hash: "9b5b50ea"
+source_hash: "51339a05"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ $$ \int_c^d f(t)\,dt - \frac{h}{2} \bigl( f(c) + f(d) \bigr) = \int_c^d w(t) f''
 Trọng số có $w(c) = w(d) = 0$, $w'(t) = t - (c + d)/2$ và $w'' = 1$. Lấy tích phân từng phần (@thm:integration-by-parts) hai lần, ta được
 $$ \int_c^d w f'' = \bigl[ w f' \bigr]_c^d - \int_c^d w' f' = -\bigl[ w' f \bigr]_c^d + \int_c^d f = -\frac{h}{2} \bigl( f(d) + f(c) \bigr) + \int_c^d f , $$
 vì $w'(d) = h/2$ và $w'(c) = -h/2$. Với công thức thứ hai, đổi biến $t = c + sh$: $\int_c^d w = \tfrac{h^3}{2} \int_0^1 s(s - 1)\,ds = -\tfrac{h^3}{12}$.
+:::
+
+::: lean lem:num-trapezoid-panel
 :::
 
 ::: theorem thm:trapezoidal-error (Sai số của công thức hình thang)

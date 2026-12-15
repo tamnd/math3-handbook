@@ -49,6 +49,9 @@ The interval $I$ is closed, so its end points bound all $x_n$, and @prop:limit-p
 For part 4, $\lvert x_n - p \rvert = \lvert g(x_{n-1}) - g(p) \rvert \le L \lvert x_{n-1} - p \rvert \le L \lvert x_{n-1} - x_n \rvert + L \lvert x_n - p \rvert$. Move the last term to the left side and divide by $1 - L$.
 :::
 
+::: lean thm:contraction-fixed-point
+:::
+
 The a priori bound tells us before the computation how many steps are enough. The a posteriori bound uses the last step, so it is a stopping rule. For $g(x) = 1/(1 + x^2)$ on $[\tfrac12, 1]$ from $x_0 = \tfrac12$ we have $\lvert x_1 - x_0 \rvert = 0.3$, and the a priori bound with $L = 0.65$ is below $10^{-6}$ for $n \ge 32$. The a posteriori bound falls below $10^{-6}$ at $n = 31$, and the true error is below $10^{-6}$ from $n = 27$ on.
 
 The constant $L$ can come from the mean value theorem.

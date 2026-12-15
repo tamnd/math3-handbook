@@ -13,6 +13,9 @@ $$ \lvert m_n - p \rvert \le \frac{b - a}{2^{n+1}} \qquad \text{for all } n \ge 
 The intervals are nested, $[a_{n+1}, b_{n+1}] \subseteq [a_n, b_n]$, and $b_n - a_n = (b - a)/2^n$. The proof of @thm:intermediate-value shows that they have one common point $p$ and that $f(p) = 0$. Since $p$ and $m_n$ both lie in $[a_n, b_n]$ and $m_n$ is its midpoint, $\lvert m_n - p \rvert \le (b_n - a_n)/2 = (b - a)/2^{n+1}$.
 :::
 
+::: lean prop:bisection-rate
+:::
+
 The bound $B_n = (b - a)/2^{n+1}$ satisfies $B_{n+1} = B_n/2$. A bound that shrinks by a fixed factor in each step is the slowest speed that is useful in practice. The next definition names such speeds, with $e_n = x_n - p$ the error of the $n$-th term.
 
 ::: definition def:order-of-convergence (Order of convergence)
