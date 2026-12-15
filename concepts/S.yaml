@@ -1114,6 +1114,21 @@
   home: S4/01-thousand-and-million/03-mil-million
   prerequisites: [hundred-thousand, thousand]
 
+# Chapter 2
+- id: digit-period
+  term:
+    en: period
+    vi: lớp
+    zh-CN: 数级
+    ja: 位の区切り
+  reading:
+    ja: くらいのくぎり
+  forms:
+    en: [periods]
+  home: S4/02-reading-big-numbers/02-grp-groups
+  prerequisites: [place-value-chart, thousand, million]
+  mathlib: Nat.digits
+
 # Chapter 5
 - id: partial-product
   term:
