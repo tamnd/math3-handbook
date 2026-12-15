@@ -5142,22 +5142,6 @@
 # S22 Chapter 7
 
 # S22 Chapter 8
-- id: parameter-school
-  term:
-    en: parameter
-    vi: tham số
-  forms:
-    en: [parameters]
-  home: S22/08-sampling-distributions/01-sdi-parameter
-  prerequisites: [population]
-- id: statistic-school
-  term:
-    en: statistic
-    vi: thống kê
-  forms:
-    en: [statistics]
-  home: S22/08-sampling-distributions/01-sdi-parameter
-  prerequisites: [sample-of-population, parameter-school]
 - id: sample-proportion
   term:
     en: sample proportion
@@ -5165,7 +5149,7 @@
   forms:
     en: [sample proportions]
   home: S22/08-sampling-distributions/01-sdi-parameter
-  prerequisites: [statistic-school, relative-frequency]
+  prerequisites: [sample-statistic, relative-frequency]
 - id: sampling-distribution-school
   term:
     en: sampling distribution
@@ -5173,7 +5157,7 @@
   forms:
     en: [sampling distributions]
   home: S22/08-sampling-distributions/02-sdi-simulation
-  prerequisites: [statistic-school, random-sample, probability-distribution-school]
+  prerequisites: [sample-statistic, random-sample, probability-distribution-school]
 - id: independent-random-variables-school
   term:
     en: independent random variables
@@ -5198,6 +5182,58 @@
   prerequisites: [standard-error-school, sampling-distribution-school]
 
 # S22 Chapter 9
+- id: margin-of-error
+  term:
+    en: margin of error
+    vi: biên sai số
+  forms:
+    en: [margins of error]
+  home: S22/09-confidence-intervals/01-cfi-estimate
+  prerequisites: [standard-error-school]
+- id: unbiased-estimate-school
+  term:
+    en: unbiased estimate
+    vi: ước lượng không chệch
+  forms:
+    en: [unbiased estimates, unbiased]
+  home: S22/09-confidence-intervals/01-cfi-estimate
+  prerequisites: [sample-statistic, expected-value]
+- id: confidence-interval-school
+  term:
+    en: confidence interval
+    vi: khoảng tin cậy
+  forms:
+    en: [confidence intervals]
+  home: S22/09-confidence-intervals/02-cfi-proportion
+  prerequisites: [margin-of-error, sampling-distribution-school]
+- id: confidence-level
+  term:
+    en: confidence level
+    vi: độ tin cậy
+  forms:
+    en: [confidence levels]
+  home: S22/09-confidence-intervals/02-cfi-proportion
+  prerequisites: [confidence-interval-school]
+- id: critical-value-school
+  term:
+    en: critical value
+    vi: giá trị tới hạn
+  forms:
+    en: [critical values]
+  home: S22/09-confidence-intervals/03-cfi-meaning
+  prerequisites: [standard-normal-curve, confidence-level]
+- id: t-distribution-school
+  term:
+    en: t distribution
+    vi: phân phối t
+  home: S22/09-confidence-intervals/05-cfi-mean
+  prerequisites: [normal-curve, confidence-interval-school]
+- id: degrees-of-freedom-school
+  term:
+    en: degrees of freedom
+    vi: bậc tự do
+  home: S22/09-confidence-intervals/05-cfi-mean
+  prerequisites: [t-distribution-school]
 
 # S22 Chapter 10
 

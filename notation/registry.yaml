@@ -593,6 +593,14 @@ symbols:
     volume: S22
 
   # S22 Chapter 9
+  - latex: 'z^{*}'
+    meaning: the critical value for the level C, with the area C between its negative and itself under the standard normal curve
+    concept: critical-value-school
+    volume: S22
+  - latex: 't^{*}'
+    meaning: the critical value of the t distribution for the level C
+    concept: t-distribution-school
+    volume: S22
 
   # S22 Chapter 10
 

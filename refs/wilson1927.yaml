@@ -1,0 +1,12 @@
+key: wilson1927
+type: article
+authors: [Edwin B. Wilson]
+title: "Probable inference, the law of succession, and statistical inference"
+journal: Journal of the American Statistical Association
+volume: 22
+number: 158
+year: 1927
+pages: 209-212
+doi: 10.1080/01621459.1927.10502953
+open: false
+note: An interval for a proportion found by solving a quadratic inequality in p, without putting the sample proportion into the standard error.

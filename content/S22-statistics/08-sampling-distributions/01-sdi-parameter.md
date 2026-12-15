@@ -2,13 +2,11 @@
 title: "Parameters and statistics"
 ---
 
-A poll asks 1000 voters of a country whether they support a new law, and 520 of them say yes. The newspaper prints "52% support the law". But the 52% is a fact about 1000 people. The number that the newspaper wants is the percent of all voters of the country, and nobody knows it. In this section we give the two kinds of numbers their names.
+A poll asks 1000 voters of a country whether they support a new law, and 520 of them say yes. The newspaper prints "52% support the law". But the 52% is a fact about 1000 people. The number that the newspaper wants is the percent of all voters of the country, and nobody knows it. In this section we look at the two kinds of numbers again, and at the statistic that this chapter studies most.
 
 ## Two kinds of numbers
 
-::: definition def:sdi-parameter (Parameter and statistic)
-A **parameter** is a number that describes a whole population. A **statistic** is a number that is computed from a sample.
-:::
+Chapter 1 gave them their names. A [[population-parameter|parameter]] is a number that describes a whole population. A [[sample-statistic|statistic]] is a number that is computed from a sample.
 
 A parameter is fixed, but in most studies it is not known. A statistic is known as soon as we have the sample, but it changes from one sample to the next. We use a statistic to estimate a parameter. The table shows the pairs that this book uses.
 
