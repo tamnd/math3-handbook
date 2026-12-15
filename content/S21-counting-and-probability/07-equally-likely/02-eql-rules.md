@@ -19,7 +19,7 @@ More generally, if $A_1, \dots, A_k$ are mutually exclusive, then $P(A_1 \cup \d
 :::
 
 ::: proof
-The sets $A$ and $B$ have no common element, so by the addition principle of Chapter 1, $|A \cup B| = |A| + |B|$. Divide by $|\Omega|$:
+The sets $A$ and $B$ have no common element, so by the addition principle (@thm:mpr-addition), $|A \cup B| = |A| + |B|$. Divide by $|\Omega|$:
 $$ P(A \cup B) = \frac{|A| + |B|}{|\Omega|} = \frac{|A|}{|\Omega|} + \frac{|B|}{|\Omega|} = P(A) + P(B). $$
 For $k$ events, the addition principle for $k$ sets with no common elements gives $|A_1 \cup \dots \cup A_k| = |A_1| + \dots + |A_k|$, and we divide by $|\Omega|$ in the same way.
 :::

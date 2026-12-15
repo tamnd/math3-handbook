@@ -12,7 +12,7 @@ The **sample space** of an experiment is the set of all its possible results. We
 
 For one die, $\Omega = \{1, 2, 3, 4, 5, 6\}$. For a coin, $\Omega = \{\mathrm{H}, \mathrm{T}\}$. For the red die and the blue die, an outcome is a pair $(r, b)$: the number $r$ on the red die and the number $b$ on the blue die. So
 $$ \Omega = \{(r, b) : r, b \in \{1, 2, 3, 4, 5, 6\}\}, $$
-and by the multiplication principle of Chapter 1, $|\Omega| = 6 \cdot 6 = 36$.
+and by the multiplication principle (@thm:mpr-product), $|\Omega| = 6 \cdot 6 = 36$.
 
 The sample space must list each possible result exactly once. Two lists do not work. The list $\{1, 2, 3, 4, 5\}$ for a die leaves out 6. The list $\{\text{even}, \text{odd}, 6\}$ has the outcome 6 two times, because 6 is even.
 
