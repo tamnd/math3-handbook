@@ -819,6 +819,16 @@
   home: S2/05-break-a-ten/02-not-enough-ones
   prerequisites: [subtraction, break-ten, place-value]
 
+# Chapter 2
+- id: thousand
+  term:
+    en: thousand
+    vi: nghìn
+  forms:
+    en: [thousands]
+  home: S2/02-count-to-1000/03-ten-hundreds
+  prerequisites: [hundred, three-digit-number]
+
 # S5 Fractions
 - id: equal-parts
   term:
