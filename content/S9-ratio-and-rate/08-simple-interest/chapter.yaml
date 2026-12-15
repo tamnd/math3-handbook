@@ -1,0 +1,5 @@
+title: "Money that grows: simple interest"
+budget: 20
+concepts: [principal, interest, interest-rate, simple-interest, compound-interest]
+figures: [s9-sint-opening, s9-sint-rate, s9-sint-chain, s9-sint-find-rate, s9-sint-find-time, s9-sint-months, s9-sint-graph, s9-sint-compound, s9-sint-square, s9-sint-compare]
+sources: [rusczyk2011, wu2016, lang1971, vandewalle2019]
