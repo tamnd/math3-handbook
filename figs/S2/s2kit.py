@@ -51,15 +51,22 @@ def bundle(c, x: float, y: float, h: float = 1.6, fill: str = FILL, w: float = 0
     return 10 * w
 
 
-def big_bundle(c, x: float, y: float, h: float = 1.6, fill: str = FILL) -> float:
-    """Ten bundles of ten, side by side and held by one more band: a hundred sticks. Gives back the width."""
-    w = 0.05
-    x1 = x
-    for _ in range(10):
-        x1 += bundle(c, x1, y, h, fill, w) + 0.012
-    for yy in (0.2, 0.8):
-        c.polygon([(x - 0.05, y + (yy - 0.04) * h), (x1 + 0.04, y + (yy - 0.04) * h), (x1 + 0.04, y + (yy + 0.04) * h),
-                   (x - 0.05, y + (yy + 0.04) * h)], color=None, fill="ink")
+def big_bundle(c, x: float, y: float, h: float = 1.6, fill: str = FILL, w: float = 0.42) -> float:
+    """Ten bundles of ten, side by side and held by two long bands: a hundred sticks. Each bundle of the ten is
+    drawn as one block of width w, with its ten sticks as lines in it when w is 0.3 or more, so that the picture
+    stays clear when it is small.
+    Gives back the width."""
+    gap = 0.04
+    for k in range(10):
+        x0 = x + k * (w + gap)
+        c.polygon([(x0, y), (x0 + w, y), (x0 + w, y + h), (x0, y + h)], color="ink", width=0.5, fill=fill)
+        if w >= 0.3:
+            for j in range(1, 10):
+                c.segment((x0 + j * w / 10, y), (x0 + j * w / 10, y + h), color="ink", width=0.2)
+    x1 = x + 10 * w + 9 * gap
+    for yy in (0.25, 0.75):
+        c.polygon([(x - 0.05, y + (yy - 0.035) * h), (x1 + 0.05, y + (yy - 0.035) * h),
+                   (x1 + 0.05, y + (yy + 0.035) * h), (x - 0.05, y + (yy + 0.035) * h)], color=None, fill="ink")
     return x1 - x
 
 
@@ -123,11 +130,14 @@ def blocks_width(hundreds: int = 0, tens: int = 0, ones: int = 0, u: float = 0.1
 # ---------------------------------------------------------------------------------------------- place value chart
 def place_chart(c, hundreds: int, tens: int, ones: int, at=(0.0, 0.0), colw=(2.6, 2.0, 1.5), h: float = 2.2,
                 head: float = 0.6, digits: bool = True, u: float = 0.16, heads=NAMES, mark: int | None = None,
-                new: tuple[int, int, int] = (0, 0, 0), size: str = "large") -> list[float]:
+                new: tuple[int, int, int] = (0, 0, 0), size: str = "large", fs: float = 0.62,
+                head_size: str = "normalsize") -> list[float]:
     """A place value chart: three columns with the names on top, the blocks of the number in its columns and, with
-    digits=True, the digit of each column under it. mark=0, 1 or 2 tints the column of the hundreds, tens or ones.
-    A count of 10 or more in a column is drawn as it is (it is not a digit yet). Gives back the middle x of each
-    column."""
+    digits=True, the digit of each column under it. A flat is fs times the size of a flat at the unit u. mark=0, 1
+    or 2 tints the column of the hundreds, tens or ones; the last new[k] blocks of column k are white. A count of 10
+    or more in a column is drawn as it is (it is not a digit yet). The blocks fill each column in rows from the top
+    (the ones in rows of at most 5), and the drawing stops with an error when they do not fit. Gives back the middle
+    x of each column."""
     x0, y0 = at
     xs = [x0, x0 + colw[0], x0 + colw[0] + colw[1], x0 + sum(colw)]
     mids = [(xs[i] + xs[i + 1]) / 2 for i in range(3)]
@@ -137,36 +147,37 @@ def place_chart(c, hundreds: int, tens: int, ones: int, at=(0.0, 0.0), colw=(2.6
     for i in range(3):
         c.polygon([(xs[i], y0 + h), (xs[i + 1], y0 + h), (xs[i + 1], y0 + h + head), (xs[i], y0 + h + head)],
                   color="ink", width=THIN, fill=tint("accent", 0.9))
-        c.text((mids[i], y0 + h + head / 2), heads[i], size="normalsize")
+        c.text((mids[i], y0 + h + head / 2), heads[i], size=head_size)
     c.polygon([(xs[0], y0), (xs[3], y0), (xs[3], y0 + h + head), (xs[0], y0 + h + head)], color="ink", width=LINE)
     for i in (1, 2):
         c.segment((xs[i], y0), (xs[i], y0 + h + head), color="ink", width=THIN)
     counts = (hundreds, tens, ones)
     pad = 0.18
+    a = 10 * u * fs
+    sizes = ((a, a, 0.12), (u, 10 * u, 0.08), (u, u, 0.06))      # width, height and gap of a block
     for i, n in enumerate(counts):
         if not n:
             continue
-        if i == 0:
-            per_row = max(1, int((colw[0] - 2 * pad + 0.12) // (10 * u * 0.62 + 0.12)))
-            a = 10 * u * 0.62
-            for k in range(n):
-                r, q = divmod(k, per_row)
-                x = xs[0] + pad + q * (a + 0.12)
-                y = y0 + h - pad - a - r * (a + 0.12)
-                flat(c, x, y, a / 10, "white" if k >= n - new[0] else FILL)
-        elif i == 1:
-            per_row = max(1, int((colw[1] - 2 * pad + 0.1) // (u + 0.1)))
-            for k in range(n):
-                r, q = divmod(k, per_row)
-                x = xs[1] + pad + q * (u + 0.1)
-                y = y0 + h - pad - 10 * u - r * (10 * u + 0.12)
-                rod(c, x, y, u, "white" if k >= n - new[1] else FILL)
-        else:
-            step = u + 0.06
-            per_row = max(1, int((colw[2] - 2 * pad + 0.06) // step))
-            for k in range(n):
-                r, q = divmod(k, per_row)
-                cube(c, xs[2] + pad + q * step, y0 + h - pad - u - r * step, u, "white" if k >= n - new[2] else FILL)
+        bw, bh, g = sizes[i]
+        per_row = int((colw[i] - 2 * pad + g + 1e-9) // (bw + g))
+        if i == 2:
+            per_row = min(per_row, 5)
+        rows = -(-n // max(per_row, 1))
+        if per_row < 1 or rows * (bh + g) - g > h - 2 * pad + 1e-9:
+            raise ValueError(f"place_chart: {n} {NAMES[i]} do not fit in a column of {colw[i]} by {h}")
+        used = min(n, per_row) * (bw + g) - g
+        left = (xs[i] + xs[i + 1] - used) / 2
+        for k in range(n):
+            r, q = divmod(k, per_row)
+            x = left + q * (bw + g)
+            y = y0 + h - pad - bh - r * (bh + g)
+            f = "white" if k >= n - new[i] else FILL
+            if i == 0:
+                flat(c, x, y, a / 10, f)
+            elif i == 1:
+                rod(c, x, y, u, f)
+            else:
+                cube(c, x, y, u, f)
     if digits:
         for i, n in enumerate(counts):
             c.label((mids[i], y0 - 0.15), str(n), pos="below", size=size, gap=2)
@@ -341,16 +352,14 @@ def coin(c, p, value: int, s: float | None = None, fill: str = FILL, size: str =
 
 
 def note(c, p, value: int, w: float = 2.0, h: float = 1.0, fill: str | None = None, size: str = "large"):
-    """A paper note with its value, centred at p: a rectangle with an inner frame, a round mark and the value."""
+    """A paper note with its value, centred at p: a rectangle with an inner frame, a round mark on the left and the
+    value on the right. Keep w at least 2 h, so that the value has room."""
     x, y = p
     f = fill if fill is not None else tint("accent", 0.75)
     c.rounded_rect(x - w / 2, y - h / 2, x + w / 2, y + h / 2, 0.06, color="ink", width=LINE, fill=f)
     c.rounded_rect(x - w / 2 + 0.1, y - h / 2 + 0.1, x + w / 2 - 0.1, y + h / 2 - 0.1, 0.04, color="ink", width=0.3)
     c.circle((x - w / 4, y), 0.24 * h, color="ink", width=0.35, fill="white")
     c.label((x + w / 6, y), str(value), pos="center", size=size, math=False)
-    for sx in (-1, 1):
-        c.label((x + sx * (w / 2 - 0.27), y + h / 2 - 0.25), str(value), pos="center", size="scriptsize",
-                math=False)
 
 
 # ---------------------------------------------------------------------------------------------- children

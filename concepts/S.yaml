@@ -774,6 +774,42 @@
   home: S1/11-longer-later/04-read-the-clock
   prerequisites: [o-clock]
 
+# S2 Adding and Subtracting
+# Chapter 1
+- id: base-ten-blocks
+  term:
+    en: base ten blocks
+    vi: khối cơ số mười
+  forms:
+    en: [base ten block]
+  home: S2/01-hundreds-tens-ones/01-count-in-hundreds
+  prerequisites: [hundred, tens, ones]
+- id: place-value-chart
+  term:
+    en: place value chart
+    vi: bảng giá trị theo hàng
+  forms:
+    en: [place value charts]
+  home: S2/01-hundreds-tens-ones/02-three-places
+  prerequisites: [place-value, base-ten-blocks]
+- id: three-digit-number
+  term:
+    en: three-digit number
+    vi: số có ba chữ số
+  forms:
+    en: [three-digit numbers]
+  home: S2/01-hundreds-tens-ones/02-three-places
+  prerequisites: [place-value, hundred, digit]
+  mathlib: Nat.digits
+- id: expanded-form
+  term:
+    en: expanded form
+    vi: dạng khai triển
+  forms:
+    en: [expanded forms]
+  home: S2/01-hundreds-tens-ones/04-hundreds-plus-tens
+  prerequisites: [three-digit-number, addition]
+
 # S5 Fractions
 - id: equal-parts
   term:

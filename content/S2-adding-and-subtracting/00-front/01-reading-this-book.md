@@ -14,7 +14,7 @@ When you finish the book, you can add and subtract any two numbers up to 1000. Y
 
 You know Lan, Ben and Kim from the first book. They are one year older now. @fig:three-friends shows them. They build numbers with blocks, they go to the shop, and they play games.
 
-::: figure fig:three-friends {fig=s2-meet-friends width=1}
+::: figure fig:three-friends {fig=s2-meet-friends width=0.57}
 Lan, Ben and Kim.
 :::
 
