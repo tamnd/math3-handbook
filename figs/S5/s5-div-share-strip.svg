@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="58.85pt" viewBox="0 0 302.16 58.85">
-<!-- figure s5-div-share-strip from figs/S5/s5-div-share-strip.py, function share_strip; no label -->
-<metadata id="m3-figure">{"name": "s5-div-share-strip", "source": "figs/S5/s5-div-share-strip.py", "function": "share_strip", "labels": [], "sha256": "4872f4516757e46401e631b080e91755e4c8fd6429f32fe356888d1ceba9081a", "alt": "A strip cut into four quarters with three shaded. Under the three shaded quarters, braces read Kim, Ben and Lan."}</metadata>
+<!-- figure s5-div-share-strip from figs/S5/s5-div-share-strip.py, function share_strip; fig:fdiv-share-strip -->
+<metadata id="m3-figure">{"name": "s5-div-share-strip", "source": "figs/S5/s5-div-share-strip.py", "function": "share_strip", "labels": ["fig:fdiv-share-strip"], "sha256": "4872f4516757e46401e631b080e91755e4c8fd6429f32fe356888d1ceba9081a", "alt": "A strip cut into four quarters with three shaded. Under the three shaded quarters, braces read Kim, Ben and Lan."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.37pt" height="68.53pt" viewBox="0 0 301.37 68.53">
-<!-- figure s5-div-reciprocal from figs/S5/s5-div-reciprocal.py, function reciprocal; no label -->
-<metadata id="m3-figure">{"name": "s5-div-reciprocal", "source": "figs/S5/s5-div-reciprocal.py", "function": "reciprocal", "labels": [], "sha256": "eafbc1603ca02fc36ada1bb6fde6989ff03085dfeebd74e6812a3ecba3a36a0d", "alt": "A number line from 0 to one and a half in quarters. A long hop goes from 0 to three quarters and is labelled one hop. A short hop goes from three quarters to 1 and is labelled one third of a hop."}</metadata>
+<!-- figure s5-div-reciprocal from figs/S5/s5-div-reciprocal.py, function reciprocal; fig:fdiv-reciprocal -->
+<metadata id="m3-figure">{"name": "s5-div-reciprocal", "source": "figs/S5/s5-div-reciprocal.py", "function": "reciprocal", "labels": ["fig:fdiv-reciprocal"], "sha256": "eafbc1603ca02fc36ada1bb6fde6989ff03085dfeebd74e6812a3ecba3a36a0d", "alt": "A number line from 0 to one and a half in quarters. A long hop goes from 0 to three quarters and is labelled one hop. A short hop goes from three quarters to 1 and is labelled one third of a hop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

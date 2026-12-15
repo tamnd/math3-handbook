@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="57.83pt" viewBox="0 0 302.16 57.83">
-<!-- figure s5-div-two-steps from figs/S5/s5-div-two-steps.py, function two_steps; no label -->
-<metadata id="m3-figure">{"name": "s5-div-two-steps", "source": "figs/S5/s5-div-two-steps.py", "function": "two_steps", "labels": [], "sha256": "b007782414dd5b3bc6796bf0f227b92fecd1382cd7b38b6fa104d7cc3d54bc56", "alt": "Two wholes end to end, each cut into thirds, six thirds in all, numbered 1 to 6. Three braces under them each hold two thirds and are numbered 1, 2 and 3."}</metadata>
+<!-- figure s5-div-two-steps from figs/S5/s5-div-two-steps.py, function two_steps; fig:fdiv-two-steps -->
+<metadata id="m3-figure">{"name": "s5-div-two-steps", "source": "figs/S5/s5-div-two-steps.py", "function": "two_steps", "labels": ["fig:fdiv-two-steps"], "sha256": "b007782414dd5b3bc6796bf0f227b92fecd1382cd7b38b6fa104d7cc3d54bc56", "alt": "Two wholes end to end, each cut into thirds, six thirds in all, numbered 1 to 6. Three braces under them each hold two thirds and are numbered 1, 2 and 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -30,7 +30,7 @@ How many $\frac{2}{4}$ are in $\frac{3}{4}$? Look at @fig:fdiv-part-group. Three
 Three quarters in groups of 2 quarters: 1 group and $\frac{1}{2}$ of a group.
 :::
 
-So $\frac{3}{4} \div \frac{2}{4} = 1\frac{1}{2}$. With the rule: $3 \div 2 = \frac{3}{2} = 1\frac{1}{2}$. The answer is a number of groups, and it need not be a whole number.
+So $\frac{3}{4} \div \frac{2}{4} = 1\frac{1}{2}$. With the rule: $3 \div 2 = \frac{3}{2} = 1\frac{1}{2}$. The answer counts groups, and it need not be a whole number.
 
 ::: pitfall pit:fdiv-left-over (What is the part that is left?)
 In @fig:fdiv-part-group, 1 quarter is left. The answer is not $1\frac{1}{4}$. We count groups of 2 quarters, so the quarter that is left is half of a group. Always ask: what is one group?

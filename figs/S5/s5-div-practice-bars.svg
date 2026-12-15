@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="53.1pt" viewBox="0 0 377.76 53.1">
-<!-- figure s5-div-practice-bars from figs/S5/s5-div-practice-bars.py, function practice_bars; no label -->
-<metadata id="m3-figure">{"name": "s5-div-practice-bars", "source": "figs/S5/s5-div-practice-bars.py", "function": "practice_bars", "labels": [], "sha256": "edcbc7d6db8e97b4866fe33f044fde3c0323250ab06e909c1271d03ecc8c9f64", "alt": "Left: a strip in eight equal parts with six shaded. Right: a strip in five equal parts with four shaded."}</metadata>
+<!-- figure s5-div-practice-bars from figs/S5/s5-div-practice-bars.py, function practice_bars; fig:fdiv-practice-bars -->
+<metadata id="m3-figure">{"name": "s5-div-practice-bars", "source": "figs/S5/s5-div-practice-bars.py", "function": "practice_bars", "labels": ["fig:fdiv-practice-bars"], "sha256": "edcbc7d6db8e97b4866fe33f044fde3c0323250ab06e909c1271d03ecc8c9f64", "alt": "Left: a strip in eight equal parts with six shaded. Right: a strip in five equal parts with four shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

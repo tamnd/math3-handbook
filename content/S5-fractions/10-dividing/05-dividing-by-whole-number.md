@@ -28,6 +28,10 @@ So $\frac{2}{3} \div 4 = \frac{2}{12} = \frac{1}{6}$. To share among 4 is to tak
 Lan has $\frac{3}{5}$ m of ribbon. She cuts it into 2 equal pieces. How long is each piece? $\frac{3}{5} \div 2 = \frac{3}{5} \times \frac{1}{2} = \frac{3}{10}$ m. That is 30 cm, because $\frac{1}{10}$ m is 10 cm.
 :::
 
+::: example ex:fdiv-share-mixed (Pizza for 3 children)
+Ben shares $2\frac{1}{4}$ pizzas equally among 3 children. Write $2\frac{1}{4} = \frac{9}{4}$. There are 9 quarters for 3 children, so each child gets 3 quarters: $\frac{9}{4} \div 3 = \frac{3}{4}$ of a pizza. Check: $3 \times \frac{3}{4} = \frac{9}{4} = 2\frac{1}{4}$.
+:::
+
 ::: pitfall pit:fdiv-divide-denominator (Divide the size, not the number of parts)
 Some readers write $\frac{2}{3} \div 4$ as $\frac{2}{3 \div 4}$ or as $\frac{8}{3}$. When we share, each share is smaller, so the answer must be less than $\frac{2}{3}$. Multiply the denominator by 4: the parts become 4 times smaller. $\frac{2}{3 \times 4} = \frac{2}{12}$.
 :::

@@ -48,6 +48,22 @@ So Kim fills 3 bags, and a fourth bag is half full. The answer is $3\frac{1}{2}$
 
 $$1\tfrac{3}{4} \div \frac{1}{2} = \frac{7}{4} \times \frac{2}{1} = \frac{14}{4} = 3\tfrac{1}{2}.$$
 
+::: example ex:fdiv-mixed-by-mixed (A mixed number divided by a mixed number)
+Kim has $2\frac{1}{2}$ l of water. A bottle holds $1\frac{2}{3}$ l. How many bottles can she fill? First write the mixed numbers as fractions: $2\frac{1}{2} = \frac{5}{2}$ and $1\frac{2}{3} = \frac{5}{3}$. Then multiply by the reciprocal:
+$$\frac{5}{2} \div \frac{5}{3} = \frac{5}{2} \times \frac{3}{5} = \frac{15}{10} = 1\tfrac{1}{2}.$$
+She fills 1 bottle, and a second bottle is half full. Check: $1\frac{1}{2} \times 1\frac{2}{3} = \frac{3}{2} \times \frac{5}{3} = \frac{5}{2} = 2\frac{1}{2}$.
+:::
+
+## Is the answer sensible?
+
+Before you divide, think about the size of the answer.
+
+- If you divide by a number less than 1, more than one piece fits in each whole. The answer is bigger than the first number: $6 \div \frac{2}{3} = 9$.
+- If you divide by 1, the answer is the first number: $6 \div 1 = 6$.
+- If you divide by a number more than 1, the answer is smaller than the first number: $6 \div \frac{3}{2} = 4$.
+
+This is the same as in Chapter 9, because to divide by $\frac{2}{3}$ is to multiply by $\frac{3}{2}$, which is more than 1. Use it to check your work. If you find $6 \div \frac{2}{3} = 4$, the answer is too small, and you turned the wrong fraction.
+
 ::: pitfall pit:fdiv-flip-wrong (Turn only the divisor)
 Some readers turn the first fraction upside down, or both fractions. In $\frac{2}{3} \div \frac{4}{5}$, keep $\frac{2}{3}$ and turn $\frac{4}{5}$: $\frac{2}{3} \times \frac{5}{4} = \frac{10}{12} = \frac{5}{6}$. Check that the answer makes sense: $\frac{4}{5}$ is a little more than $\frac{2}{3}$, so it fits in $\frac{2}{3}$ less than one time.
 :::

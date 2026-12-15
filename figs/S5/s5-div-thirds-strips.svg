@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="37.16pt" viewBox="0 0 302.16 37.16">
-<!-- figure s5-div-thirds-strips from figs/S5/s5-div-thirds-strips.py, function thirds_strips; no label -->
-<metadata id="m3-figure">{"name": "s5-div-thirds-strips", "source": "figs/S5/s5-div-thirds-strips.py", "function": "thirds_strips", "labels": [], "sha256": "cedb8749ffdc6bc4b72d865a8392ce69af0b341047edd202871d244104f1ed88", "alt": "Two strips of one whole each, end to end, each cut into three equal parts. The six parts are numbered 1 to 6, and a thick line marks where the first whole ends."}</metadata>
+<!-- figure s5-div-thirds-strips from figs/S5/s5-div-thirds-strips.py, function thirds_strips; fig:fdiv-thirds-strips -->
+<metadata id="m3-figure">{"name": "s5-div-thirds-strips", "source": "figs/S5/s5-div-thirds-strips.py", "function": "thirds_strips", "labels": ["fig:fdiv-thirds-strips"], "sha256": "cedb8749ffdc6bc4b72d865a8392ce69af0b341047edd202871d244104f1ed88", "alt": "Two strips of one whole each, end to end, each cut into three equal parts. The six parts are numbered 1 to 6, and a thick line marks where the first whole ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

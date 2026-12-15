@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.94pt" height="133.53pt" viewBox="0 0 313.94 133.53">
-<!-- figure s5-div-share-area from figs/S5/s5-div-share-area.py, function share_area; no label -->
-<metadata id="m3-figure">{"name": "s5-div-share-area", "source": "figs/S5/s5-div-share-area.py", "function": "share_area", "labels": [], "sha256": "ba75fc5f403dfc01dfc8497a9dc0f9c5b76d0af46c35088c8ac763bdc4c551ca", "alt": "Left: a square cut into three columns with two shaded. Right: the square also cut into four rows; the top row of the two shaded columns is hatched, two cells of twelve."}</metadata>
+<!-- figure s5-div-share-area from figs/S5/s5-div-share-area.py, function share_area; fig:fdiv-share-area -->
+<metadata id="m3-figure">{"name": "s5-div-share-area", "source": "figs/S5/s5-div-share-area.py", "function": "share_area", "labels": ["fig:fdiv-share-area"], "sha256": "ba75fc5f403dfc01dfc8497a9dc0f9c5b76d0af46c35088c8ac763bdc4c551ca", "alt": "Left: a square cut into three columns with two shaded. Right: the square also cut into four rows; the top row of the two shaded columns is hatched, two cells of twelve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

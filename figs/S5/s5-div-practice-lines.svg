@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.23pt" height="130.47pt" viewBox="0 0 375.23 130.47">
-<!-- figure s5-div-practice-lines from figs/S5/s5-div-practice-lines.py, function practice_lines; no label -->
-<metadata id="m3-figure">{"name": "s5-div-practice-lines", "source": "figs/S5/s5-div-practice-lines.py", "function": "practice_lines", "labels": [], "sha256": "c76df5e245015e0cf5b0b3b3dc1985220a70e4cfe0edd5ac5b1d59f4af46e4a2", "alt": "Two number lines from 0 to 2. Top: in fifths, with five equal hops of two fifths from 0 to 2. Bottom: in quarters, with two hops of three quarters and then a short hop from one and a half to 2."}</metadata>
+<!-- figure s5-div-practice-lines from figs/S5/s5-div-practice-lines.py, function practice_lines; fig:fdiv-practice-lines -->
+<metadata id="m3-figure">{"name": "s5-div-practice-lines", "source": "figs/S5/s5-div-practice-lines.py", "function": "practice_lines", "labels": ["fig:fdiv-practice-lines"], "sha256": "c76df5e245015e0cf5b0b3b3dc1985220a70e4cfe0edd5ac5b1d59f4af46e4a2", "alt": "Two number lines from 0 to 2. Top: in fifths, with five equal hops of two fifths from 0 to 2. Bottom: in quarters, with two hops of three quarters and then a short hop from one and a half to 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

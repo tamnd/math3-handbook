@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="62.64pt" viewBox="0 0 377.76 62.64">
-<!-- figure s5-div-game-cards from figs/S5/s5-div-game-cards.py, function game_cards; no label -->
-<metadata id="m3-figure">{"name": "s5-div-game-cards", "source": "figs/S5/s5-div-game-cards.py", "function": "game_cards", "labels": [], "sha256": "47d2370c429c248f4f84b108b16df787a80b85034578b305bede3bb778fb7d78", "alt": "Seven game cards in a row: three white cards with the numbers 2, 3 and 4, and four shaded cards with the fractions one half, one third, two thirds and three quarters."}</metadata>
+<!-- figure s5-div-game-cards from figs/S5/s5-div-game-cards.py, function game_cards; fig:fdiv-game-cards -->
+<metadata id="m3-figure">{"name": "s5-div-game-cards", "source": "figs/S5/s5-div-game-cards.py", "function": "game_cards", "labels": ["fig:fdiv-game-cards"], "sha256": "47d2370c429c248f4f84b108b16df787a80b85034578b305bede3bb778fb7d78", "alt": "Seven game cards in a row: three white cards with the numbers 2, 3 and 4, and four shaded cards with the fractions one half, one third, two thirds and three quarters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

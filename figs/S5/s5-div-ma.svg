@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="87.21pt" viewBox="0 0 302.16 87.21">
-<!-- figure s5-div-ma from figs/S5/s5-div-ma.py, function ma; no label -->
-<metadata id="m3-figure">{"name": "s5-div-ma", "source": "figs/S5/s5-div-ma.py", "function": "ma", "labels": [], "sha256": "c6acc22d6c1f70c2466297ca97e7ac94947fc25068bb22711454117bb8df2746", "alt": "Two strips of one whole end to end, each cut into quarters. The first strip is all shaded and the second has three quarters shaded. Braces under them mark three halves, numbered 1 to 3, and one half of a half."}</metadata>
+<!-- figure s5-div-ma from figs/S5/s5-div-ma.py, function ma; fig:fdiv-ma -->
+<metadata id="m3-figure">{"name": "s5-div-ma", "source": "figs/S5/s5-div-ma.py", "function": "ma", "labels": ["fig:fdiv-ma"], "sha256": "c6acc22d6c1f70c2466297ca97e7ac94947fc25068bb22711454117bb8df2746", "alt": "Two strips of one whole end to end, each cut into quarters. The first strip is all shaded and the second has three quarters shaded. Braces under them mark three halves, numbered 1 to 3, and one half of a half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

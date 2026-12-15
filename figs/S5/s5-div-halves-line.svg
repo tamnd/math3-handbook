@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.01pt" height="61.41pt" viewBox="0 0 377.01 61.41">
-<!-- figure s5-div-halves-line from figs/S5/s5-div-halves-line.py, function halves_line; no label -->
-<metadata id="m3-figure">{"name": "s5-div-halves-line", "source": "figs/S5/s5-div-halves-line.py", "function": "halves_line", "labels": [], "sha256": "3f1382bd901d1594f7434c44f0f959f1c939765be242a89bae4c156dae68d23f", "alt": "A number line from 0 to 3 with a tick at each half. Six hops of one half go from 0 to 3, numbered 1 to 6."}</metadata>
+<!-- figure s5-div-halves-line from figs/S5/s5-div-halves-line.py, function halves_line; fig:fdiv-halves-line -->
+<metadata id="m3-figure">{"name": "s5-div-halves-line", "source": "figs/S5/s5-div-halves-line.py", "function": "halves_line", "labels": ["fig:fdiv-halves-line"], "sha256": "3f1382bd901d1594f7434c44f0f959f1c939765be242a89bae4c156dae68d23f", "alt": "A number line from 0 to 3 with a tick at each half. Six hops of one half go from 0 to 3, numbered 1 to 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

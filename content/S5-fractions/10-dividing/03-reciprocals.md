@@ -37,6 +37,10 @@ So the reciprocal of a number answers the question "how many of this number fit 
 Is $\frac{5}{2}$ the reciprocal of $\frac{2}{5}$? Multiply: $\frac{2}{5} \times \frac{5}{2} = \frac{10}{10} = 1$. Yes, it is.
 :::
 
+::: example ex:fdiv-two-fifths-in-one (How many two fifths fit in one?)
+One whole is 5 fifths. Put the fifths in groups of 2 fifths. There are 2 full groups, and 1 fifth is left. One fifth is half of a group of 2 fifths. So $\frac{2}{5}$ fits $2\frac{1}{2} = \frac{5}{2}$ times in 1. The reciprocal of $\frac{2}{5}$ is $\frac{5}{2}$, as the rule says.
+:::
+
 ::: pitfall pit:fdiv-zero (Zero has no reciprocal)
 No number times 0 gives 1, so 0 has no reciprocal. In the same way, we cannot divide by 0. How many zeros fit in 1? No number of zeros fills 1.
 :::

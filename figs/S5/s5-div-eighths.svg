@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="53.62pt" viewBox="0 0 302.16 53.62">
-<!-- figure s5-div-eighths from figs/S5/s5-div-eighths.py, function eighths; no label -->
-<metadata id="m3-figure">{"name": "s5-div-eighths", "source": "figs/S5/s5-div-eighths.py", "function": "eighths", "labels": [], "sha256": "815ad712f065423fe165357c7a5f2758f476516a6e556c4481efd1bfc56eed52", "alt": "A strip cut into eight equal parts with the first six shaded. Three braces under the shaded parts each hold two eighths and are numbered 1, 2 and 3."}</metadata>
+<!-- figure s5-div-eighths from figs/S5/s5-div-eighths.py, function eighths; fig:fdiv-eighths -->
+<metadata id="m3-figure">{"name": "s5-div-eighths", "source": "figs/S5/s5-div-eighths.py", "function": "eighths", "labels": ["fig:fdiv-eighths"], "sha256": "815ad712f065423fe165357c7a5f2758f476516a6e556c4481efd1bfc56eed52", "alt": "A strip cut into eight equal parts with the first six shaded. Three braces under the shaded parts each hold two eighths and are numbered 1, 2 and 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

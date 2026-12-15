@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.41pt" height="88.93pt" viewBox="0 0 302.41 88.93">
-<!-- figure s5-div-opening from figs/S5/s5-div-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "s5-div-opening", "source": "figs/S5/s5-div-opening.py", "function": "opening", "labels": [], "sha256": "081f60bd6823001299cfc8497f34fafa8dba81755c193fe2311c47aa59d532e2", "alt": "Three round pizzas side by side, each cut into two halves. The six halves are numbered 1 to 6."}</metadata>
+<!-- figure s5-div-opening from figs/S5/s5-div-opening.py, function opening; fig:fdiv-opening -->
+<metadata id="m3-figure">{"name": "s5-div-opening", "source": "figs/S5/s5-div-opening.py", "function": "opening", "labels": ["fig:fdiv-opening"], "sha256": "081f60bd6823001299cfc8497f34fafa8dba81755c193fe2311c47aa59d532e2", "alt": "Three round pizzas side by side, each cut into two halves. The six halves are numbered 1 to 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
