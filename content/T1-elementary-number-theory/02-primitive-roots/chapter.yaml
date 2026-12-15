@@ -1,0 +1,5 @@
+title: 'Orders and primitive roots'
+budget: 26
+concepts: [multiplicative-order, primitive-root, discrete-logarithm, power-residue, baby-step-giant-step, diffie-hellman, carmichael-function, decimal-period, artin-conjecture]
+figures: [t1-ord-opening, t1-ord-orders-table, t1-ord-sum-phi, t1-ord-power-cycles, t1-ord-index-table, t1-ord-bsgs, t1-ord-diffie-hellman, t1-ord-least-root, t1-ord-decimal-periods]
+sources: [gauss1801, euler1774, carmichael1910, hooley1967, heathbrown1986, diffie1976, irelandrosen1990, nivenzuckerman1991, knuth1997]

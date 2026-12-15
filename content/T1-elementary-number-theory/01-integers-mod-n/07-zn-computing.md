@@ -2,7 +2,7 @@
 title: Computing modulo n
 ---
 
-RSA in Chapter 12 and the prime tests in Chapter 11 compute with numbers of hundreds of digits. Three operations carry all that work: powers, inverses and the Chinese remainder theorem. This section gives an algorithm for each, counts its steps, and shows the Go code of the package `modarith`. Each product of two residues below $n < 2^{64}$ is formed in 128 bits by `MulMod`, so nothing overflows.
+The prime tests and RSA in Chapter 11 compute with numbers of hundreds of digits. Three operations carry all that work: powers, inverses and the Chinese remainder theorem. This section gives an algorithm for each, counts its steps, and shows the Go code of the package `modarith`. Each product of two residues below $n < 2^{64}$ is formed in 128 bits by `MulMod`, so nothing overflows.
 
 ## Powers
 

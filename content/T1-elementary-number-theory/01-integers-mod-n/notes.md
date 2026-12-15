@@ -16,7 +16,7 @@ Harvey Garner proposed in 1959 to build computers that store an integer by its r
 
 ## Where it goes
 
-The rest of the volume works inside $(\mathbb{Z}/n\mathbb{Z})^{\times}$. Chapter 2 studies the orders of units, proves with @thm:zn-lagrange that $(\mathbb{Z}/p\mathbb{Z})^{\times}$ has an element whose powers give every unit, and decides for which $n$ this holds. Chapters 3 and 4 ask which units are squares, and the count of roots of @prop:zn-root-count returns for $x^2 \equiv a$. Chapter 11 tests primes with repeated squaring and factors numbers, and Chapter 12 builds RSA from Euler's theorem, @alg:zn-power-mod and @alg:zn-crt. The package `modarith` is imported in all of them. Outside this volume, A3 treats $(\mathbb{Z}/n\mathbb{Z})^{\times}$ as a group, and T2 and T5 continue the $p$-adic numbers of Hensel.
+The rest of the volume works inside $(\mathbb{Z}/n\mathbb{Z})^{\times}$. Chapter 2 studies the orders of units, proves with @thm:zn-lagrange that $(\mathbb{Z}/p\mathbb{Z})^{\times}$ has an element whose powers give every unit, and decides for which $n$ this holds. Chapters 3 and 4 ask which units are squares, and the count of roots of @prop:zn-root-count returns for $x^2 \equiv a$. Chapter 11 tests primes with repeated squaring, factors numbers, and returns to RSA, which uses Euler's theorem, @alg:zn-power-mod and @alg:zn-crt. The package `modarith` is imported in all of them. Outside this volume, A3 treats $(\mathbb{Z}/n\mathbb{Z})^{\times}$ as a group, and T2 and T5 continue the $p$-adic numbers of Hensel.
 
 ## Other books
 

@@ -1,0 +1,11 @@
+key: euler1774
+type: article
+authors: [Leonhard Euler]
+title: Demonstrationes circa residua ex divisione potestatum per numeros primos resultantia
+journal: Novi Commentarii academiae scientiarum Petropolitanae
+volume: 18
+year: 1774
+pages: 85-135
+url: https://scholarlycommons.pacific.edu/euler-works/449/
+open: true
+note: In Latin. Enestroem number E449, Opera Omnia series 1, volume 3, pages 240-281; written in 1772. Euler studies the residues of the powers of a number modulo a prime, names the numbers whose powers give all residues the primitive roots, and argues that every prime has one.

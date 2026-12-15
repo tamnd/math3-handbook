@@ -1,0 +1,12 @@
+key: carmichael1910
+type: article
+authors: [R. D. Carmichael]
+title: Note on a new number theory function
+journal: Bulletin of the American Mathematical Society
+volume: 16
+number: 5
+year: 1910
+pages: 232-238
+doi: 10.1090/S0002-9904-1910-01892-9
+open: true
+note: Defines the function now named after Carmichael, the least exponent e with a^e congruent to 1 modulo n for every a coprime to n, and computes it from the prime powers of n. The note also gives 561 as a composite number that satisfies Fermat's congruence for every base coprime to it.

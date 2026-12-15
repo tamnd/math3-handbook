@@ -1,0 +1,12 @@
+key: diffie1976
+type: article
+authors: [Whitfield Diffie, Martin E. Hellman]
+title: New directions in cryptography
+journal: IEEE Transactions on Information Theory
+volume: 22
+number: 6
+year: 1976
+pages: 644-654
+doi: 10.1109/TIT.1976.1055638
+open: false
+note: The paper that proposed public-key cryptography. It gives the key exchange by powers of a fixed primitive element modulo a prime, whose security rests on the difficulty of discrete logarithms.

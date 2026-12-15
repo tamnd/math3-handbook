@@ -2,7 +2,7 @@
 title: The units
 ---
 
-The classes with an inverse are the ones we can divide by. They are the centre of this volume: primitive roots in Chapter 2, quadratic residues in Chapters 3 and 4, and RSA in Chapter 12 all live among them.
+The classes with an inverse are the ones we can divide by. They are the centre of this volume: primitive roots in Chapter 2, quadratic residues in Chapters 3 and 4, and RSA in Chapter 11 all live among them.
 
 ::: definition def:zn-unit (Unit modulo n)
 Let $n \geq 2$. A class $a$ of $\mathbb{Z}/n\mathbb{Z}$ is a **unit** modulo $n$ if $ab = 1$ for some class $b$. The set of units is $(\mathbb{Z}/n\mathbb{Z})^{\times}$.

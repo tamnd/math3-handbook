@@ -84,3 +84,83 @@
     en: [repeated squaring]
   home: T1/01-integers-mod-n/07-zn-computing
   prerequisites: [congruence, base-representation]
+- id: multiplicative-order
+  term:
+    en: multiplicative order
+    vi: cấp nhân
+  forms:
+    en: [order modulo n, orders modulo n]
+    vi: [cấp modulo n]
+  home: T1/02-primitive-roots/01-ord-order
+  prerequisites: [unit-mod-n, euler-theorem]
+  mathlib: orderOf
+- id: primitive-root
+  term:
+    en: primitive root
+    vi: căn nguyên thủy
+  forms:
+    en: [primitive roots, primitive root modulo n]
+    vi: [căn nguyên thủy modulo n]
+  home: T1/02-primitive-roots/03-ord-primitive-p
+  prerequisites: [multiplicative-order, euler-phi]
+  mathlib: IsPrimitiveRoot
+- id: discrete-logarithm
+  term:
+    en: index
+    vi: chỉ số
+  forms:
+    en: [indices, discrete logarithm, discrete logarithms]
+    vi: [lôgarit rời rạc]
+  home: T1/02-primitive-roots/05-ord-indices
+  prerequisites: [primitive-root]
+- id: power-residue
+  term:
+    en: k-th power residue
+    vi: thặng dư lũy thừa bậc k
+  forms:
+    en: [power residue, power residues, k-th power residues]
+    vi: [thặng dư lũy thừa]
+  home: T1/02-primitive-roots/05-ord-indices
+  prerequisites: [primitive-root, discrete-logarithm]
+- id: baby-step-giant-step
+  term:
+    en: baby-step giant-step method
+    vi: phương pháp bước nhỏ bước lớn
+  forms:
+    en: [baby-step giant-step]
+  home: T1/02-primitive-roots/05-ord-indices
+  prerequisites: [discrete-logarithm, modular-exponentiation]
+- id: diffie-hellman
+  term:
+    en: Diffie-Hellman key exchange
+    vi: trao đổi khóa Diffie-Hellman
+  forms:
+    en: [Diffie-Hellman]
+  home: T1/02-primitive-roots/05-ord-indices
+  prerequisites: [primitive-root, discrete-logarithm, modular-exponentiation]
+- id: carmichael-function
+  term:
+    en: Carmichael function
+    vi: hàm Carmichael
+  forms:
+    en: ["Carmichael's function", universal exponent]
+    vi: [số mũ phổ dụng]
+  home: T1/02-primitive-roots/06-ord-carmichael
+  prerequisites: [multiplicative-order, least-common-multiple, chinese-remainder-theorem]
+  mathlib: Monoid.exponent
+- id: decimal-period
+  term:
+    en: decimal period
+    vi: chu kỳ thập phân
+  forms:
+    en: [decimal periods]
+  home: T1/02-primitive-roots/07-ord-decimals
+  prerequisites: [multiplicative-order, base-representation]
+- id: artin-conjecture
+  term:
+    en: "Artin's conjecture"
+    vi: giả thuyết Artin
+  forms:
+    en: ["Artin's conjecture on primitive roots"]
+  home: T1/02-primitive-roots/07-ord-decimals
+  prerequisites: [primitive-root, prime]

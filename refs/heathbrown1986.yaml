@@ -1,0 +1,12 @@
+key: heathbrown1986
+type: article
+authors: [D. R. Heath-Brown]
+title: "Artin's conjecture for primitive roots"
+journal: The Quarterly Journal of Mathematics
+volume: 37
+number: 1
+year: 1986
+pages: 27-38
+doi: 10.1093/qmath/37.1.27
+open: false
+note: Proves, with no unproved hypothesis, that Artin's conjecture holds for all but at most two primes as bases; so of any three primes, one is a primitive root modulo infinitely many primes. The paper builds on the sieve method of Gupta and Murty.
