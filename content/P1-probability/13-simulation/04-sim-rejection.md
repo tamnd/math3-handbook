@@ -52,28 +52,11 @@ Input: the target density $f$, a proposal density $g$ with a sampler, and $M$ wi
 3. | If $V M g(Y) \le f(Y)$, return $Y$ and $k$.
 :::
 
-The Go function `Reject` takes the two densities, the sampler of $g$ and $M$.
-
-```go file=examples/P1/sampling/sampling.go region=reject
-for tries := 1; ; tries++ {
-    y := draw(rng)
-    if rng.Float64()*M*g(y) <= f(y) {
-        return y, tries
-    }
-}
-```
-
-The test is written as $V M g(Y) \le f(Y)$, with no division. So it also works where $g(Y)$ is small or 0.
+The Go function `Reject` of the package is the algorithm. It writes the test as $V M g(Y) \le f(Y)$, with no division, so the test also works where $g(Y)$ is small or 0.
 
 ## The best envelope
 
 By part 1, the mean cost is $M$ rounds. So the best constant is the smallest one, $M = \sup_x f(x)/g(x)$, and a good proposal has a shape close to the shape of $f$.
-
-::: example ex:sim-beta-rejection (A worked example: the Beta(2, 4) law)
-Take $f(x) = 20 x (1 - x)^3$ on $[0, 1]$ and $g = 1$ on $[0, 1]$. Then $f'(x) = 20 (1 - x)^2 (1 - 4x)$, which is zero at $x = \frac14$, and the largest value is
-$$ M = f\big(\tfrac14\big) = 20 \cdot \frac14 \cdot \frac{27}{64} = \frac{135}{64} = 2.109375 . $$
-Each round accepts with the probability $\frac{64}{135} \approx 0.474$, and a sample needs $2.11$ rounds on average, with two uniform numbers in each round. The test of `examples/P1/sampling` draws $10^5$ samples. Their mean is $0.3335$ and their variance $0.03182$, against the true $\frac13$ and $\frac{2}{63} \approx 0.03175$ of @prop:cl-beta-moments. The samples used $2.1121$ rounds each on average.
-:::
 
 ::: example ex:sim-normal-rejection (A worked example: normal samples from exponential ones)
 The half-normal density $f(x) = \sqrt{2/\pi} \, e^{-x^2/2}$ on $x \ge 0$ is the law of $|Z|$ for a standard normal $Z$. Take the proposal $g(x) = e^{-x}$ on $x \ge 0$, which the inverse transform samples. The ratio
@@ -87,7 +70,7 @@ Rejection also works when $f$ is known only up to a constant. Let $\tilde f = c 
 
 To draw a uniform point in a region $A$ inside a box $B$, draw uniform points in $B$ until one lies in $A$. This is rejection with $f$ and $g$ the uniform densities of $A$ and $B$, and $M = \operatorname{vol}(B) / \operatorname{vol}(A)$. For the unit disk in the square $[-1, 1]^2$, the acceptance rate is $\frac{\pi}{4} \approx 0.785$.
 
-In high dimension the same idea fails. The unit ball of $\mathbb{R}^d$ has the volume $\pi^{d/2} / \Gamma(\frac d2 + 1)$ and the cube $[-1, 1]^d$ has the volume $2^d$. For $d = 10$ the acceptance rate is $\frac{\pi^5 / 120}{1024} \approx 0.0025$, and for $d = 20$ it is about $2.5 \cdot 10^{-8}$. Most of the volume of a cube in high dimension lies in its corners, far from the ball. A good proposal has to follow the target closely, and in high dimension this is hard. The Metropolis algorithm of @sec:sim-metropolis is the usual way out.
+In high dimension the same idea fails. For the unit ball in the cube $[-1, 1]^{10}$ the acceptance rate is about $0.0025$, and in 20 dimensions it is about $2.5 \cdot 10^{-8}$, because most of the volume of the cube lies in its corners. The Metropolis algorithm of @sec:sim-metropolis is the usual way out.
 
 ::: pitfall pit:sim-wrong-envelope (An envelope that is too low)
 If $f(x) > M g(x)$ at some points, the sampler still runs and still returns numbers, but their law is wrong. At such points the acceptance probability is capped at 1, and the output has the density proportional to $\min(f, M g)$. No error message warns of it. Check @eq:sim-envelope by a proof, or at least by a computation of $\sup f / g$ on a fine grid, and test the output as in @sec:sim-testing.

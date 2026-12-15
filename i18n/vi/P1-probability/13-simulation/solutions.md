@@ -94,12 +94,12 @@ Các chiều cao là $h = \left(2, \frac43, \frac13, \frac13\right)$, với Smal
 Bảng là $\mathrm{Prob} = \left(1, \frac23, \frac13, \frac13\right)$ và $\mathrm{Alias} = (0, 0, 0, 1)$. Theo @eq:sim-alias-law, giá trị 0 nhận $\frac14 \left(1 + \frac13 + \frac23\right) = \frac12$ từ các cột 0, 1 và 2. Giá trị 1 nhận $\frac14 \left(\frac23 + \frac23\right) = \frac13$ từ các cột 1 và 3. Các giá trị 2 và 3 mỗi giá trị nhận $\frac14 \cdot \frac13 = \frac1{12}$.
 :::
 
-::: solution exr:sim-truncated
-1. Mật độ bị cắt cụt là $f \mathbf{1}_A / q \le \frac1q f$, nên @eq:sim-envelope đúng với $g = f$ và $M = \frac1q$. Bộ lấy mẫu chấp nhận khi $V \cdot \frac1q f(Y) \le f(Y) \mathbf{1}_A(Y) / q$, tức là khi $Y \in A$, với mọi $V$. Số vòng trung bình là $M = \frac1q$ theo @thm:rejection-correct.
-2. $q = 1 - \Phi(3) \approx 0.00135$, nên trung bình khoảng 741 vòng.
-3. Mục tiêu là $\varphi(x)/q$ với $x > 3$, và mật độ đề xuất là $g(x) = 3 e^{-3(x - 3)}$. Vì $-\frac{x^2}{2} + 3x = -\frac{(x - 3)^2}{2} + \frac92$,
-$$ \frac{\varphi(x)/q}{g(x)} = \frac{e^{-9/2}}{3 q \sqrt{2\pi}} \, e^{-(x - 3)^2/2} . $$
-Giá trị lớn nhất đạt tại $x = 3$, nên $M$ tốt nhất là $e^{-9/2} / (3 q \sqrt{2\pi})$, và bộ lấy mẫu chấp nhận $Y$ với xác suất $e^{-(Y - 3)^2/2}$. Tỉ lệ chấp nhận là $\frac1M = 3 \sqrt{2\pi} \, e^{9/2} (1 - \Phi(3)) \approx 0.914$, tốt hơn khoảng 680 lần so với bộ lấy mẫu của phần 2.
+::: solution exr:sim-integral-transform
+Trước hết cho $0 < u < 1$ và $y = F^{-1}(u)$. Ta chứng minh $F(y) = u$. Theo quy tắc đổi chỗ với $x = y$, $u \le F(y)$. Mỗi $x < y$ có $F(x) < u$, cũng theo quy tắc đổi chỗ. Vì $F$ liên tục, $F(y) = \lim_{x \uparrow y} F(x) \le u$. Vậy $F(y) = u$.
+
+Bây giờ quy tắc đổi chỗ cho $\{F(X) \ge u\} = \{X \ge y\}$. Vậy
+$$ \mathbb{P}(F(X) \ge u) = 1 - \mathbb{P}(X < y) = 1 - F(y) = 1 - u , $$
+trong đó $\mathbb{P}(X < y) = \mathbb{P}(X \le y) = F(y)$ vì $F$ không có bước nhảy tại $y$. Vậy $\mathbb{P}(F(X) < u) = u$ với mọi $u \in (0, 1)$. Các biến cố $\{F(X) < u + \frac1n\}$ giảm về $\{F(X) \le u\}$, nên $\mathbb{P}(F(X) \le u) = \lim_n (u + \frac1n) = u$ theo tính liên tục của xác suất (@thm:continuity-of-probability). Với $u$ gần 1, hãy dùng giới hạn qua các số nhỏ hơn 1, và $F(X) \in [0, 1]$ với $\mathbb{P}(F(X) = 0) = \mathbb{P}(F(X) = 1) = 0$ theo cùng công thức đó. Đây là hàm phân phối của phân phối đều trên $(0, 1)$.
 :::
 
 ::: solution exr:sim-antithetic-square
@@ -114,9 +114,10 @@ $$ P = \begin{pmatrix} \frac12 & \frac12 & 0 & 0 \\ \frac14 & \frac14 & \frac12 
 Chẳng hạn $P(3, 2) = \frac12 \cdot \frac23$ và $P(4, 3) = \frac12 \cdot \frac34$. Với $\pi = \frac1{10}(1, 2, 3, 4)$: $\pi(1) P(1, 2) = \frac1{20} = \pi(2) P(2, 1)$, $\pi(2) P(2, 3) = \frac1{10} = \pi(3) P(3, 2)$, và $\pi(3) P(3, 4) = \frac3{20} = \pi(4) P(4, 3)$. Vậy $\pi$ là phân phối dừng theo @prop:detailed-balance-stationary. Xích là tối giản và $P(1, 1) > 0$, nên nó không tuần hoàn, và nó hội tụ về $\pi$ theo @thm:markov-convergence.
 :::
 
-::: solution exr:sim-ks-hand
-1. Đặt $x_{(0)} = -\infty$ và $x_{(n+1)} = +\infty$. Trên $[x_{(k)}, x_{(k+1)})$ hàm $F_n$ bằng $\frac kn$, và $F$ tăng từ $F(x_{(k)})$ tới $F(x_{(k+1)})$, nhờ tính liên tục. Vậy giá trị lớn nhất của $|F_n - F|$ trên khoảng này là số lớn hơn trong hai số $\frac kn - F(x_{(k)})$ và $F(x_{(k+1)}) - \frac kn$. Gom các số này với $k = 0, \dots, n$, với $F(-\infty) = 0$ và $F(+\infty) = 1$, và đổi tên $k + 1$ thành $k$ trong loại thứ hai.
-2. Mẫu đã sắp xếp là $(0.1, 0.35, 0.4, 0.9)$. Với $k = 1, 2, 3, 4$ hai số hạng là $(0.15, 0.1)$, $(0.15, 0.1)$, $(0.35, -0.1)$ và $(0.1, 0.15)$. Vậy $D_4 = 0.35$, tại $x = 0.4$.
+::: solution exr:sim-ks-free
+Phân phối của $D_n$ chỉ phụ thuộc vào phân phối đồng thời của $X_1, \dots, X_n$. Theo @thm:inverse-transform, ta có thể lấy $X_k = F^{-1}(U_k)$ với $U_1, \dots, U_n$ độc lập và đều. Theo quy tắc đổi chỗ, $X_k \le x$ đúng khi $U_k \le F(x)$. Vậy $F_n(x) = G_n(F(x))$ với mọi $x$, và
+$$ D_n = \sup_{x} \big| G_n(F(x)) - F(x) \big| = \sup_{t \in F(\mathbb{R})} |G_n(t) - t| . $$
+Vì $F$ liên tục với các giới hạn 0 và 1, tập giá trị $F(\mathbb{R})$ của nó chứa khoảng $(0, 1)$ theo định lý giá trị trung gian, và nằm trong $[0, 1]$. Với xác suất 1, không $U_k$ nào bằng 0 hoặc 1, nên $G_n(t) - t$ bằng 0 tại $t = 0$ và $t = 1$ và liên tục từ phía trong tại đó. Vậy cận trên đúng trên $F(\mathbb{R})$ bằng cận trên đúng trên $[0, 1]$.
 :::
 
 ::: solution exr:sim-lean
@@ -180,6 +181,14 @@ Mật độ của $(U_1, U_2)$ bằng 1 trên hình vuông. Theo @thm:jd-change-
 Ước lượng dùng $h(X) - b(c(X) - \mathbb{E}[c(X)])$, có trung bình $\theta$. Theo @prop:jd-covariance-rules, phương sai của nó là $v(b) = \sigma^2 - 2b \operatorname{Cov}(h, c) + b^2 \operatorname{Var}(c)$. Đây là một tam thức bậc hai theo $b$ với hệ số cao nhất dương, và $v'(b) = 0$ tại $b^* = \operatorname{Cov}(h, c) / \operatorname{Var}(c)$. Khi đó
 $$ v(b^*) = \sigma^2 - \frac{\operatorname{Cov}(h, c)^2}{\operatorname{Var}(c)} = \sigma^2 \Big( 1 - \frac{\operatorname{Cov}(h, c)^2}{\sigma^2 \operatorname{Var}(c)} \Big) = \sigma^2 (1 - \rho_{hc}^2) . $$
 Với $h(u) = e^u$ và $c(u) = u$: $\mathbb{E}[U e^U] = 1$ bằng tích phân từng phần, nên $\operatorname{Cov}(e^U, U) = 1 - \frac{e - 1}{2} = \frac{3 - e}{2} \approx 0.14086$. Với $\operatorname{Var}(U) = \frac1{12}$, $b^* = 6(3 - e) \approx 1.690$. Ngoài ra $\sigma^2 = \frac{e^2 - 1}{2} - (e - 1)^2 \approx 0.24204$. Vậy $\rho_{hc}^2 = 0.14086^2 / (0.24204 / 12) \approx 0.984$, và biến điều khiển loại bỏ 98.4 phần trăm phương sai.
+:::
+
+::: solution exr:sim-antithetic-monotone
+Cho $h$ tăng; trường hợp giảm cũng vậy với $-h$. Với mọi $u$ và $v$ trong $(0, 1)$, các số $h(u) - h(v)$ và $h(1 - u) - h(1 - v)$ trái dấu hoặc bằng 0, vì $u \ge v$ cho $1 - u \le 1 - v$. Vậy
+$$ \big( h(u) - h(v) \big) \big( h(1 - u) - h(1 - v) \big) \le 0 . $$
+Đặt $u = U$ và $v = V$ với $V$ là một bản sao độc lập của $U$, và lấy kỳ vọng. Khai triển tích. Các cặp $(U, 1 - U)$ và $(V, 1 - V)$ có cùng phân phối và độc lập, nên bốn số hạng cho
+$$ 2 \, \mathbb{E}[h(U) h(1 - U)] - 2 \, \mathbb{E}[h(U)] \, \mathbb{E}[h(1 - V)] = 2 \operatorname{Cov}\big(h(U), h(1 - U)\big) \le 0 . $$
+Vậy $\rho \le 0$.
 :::
 
 ::: solution exr:sim-hastings

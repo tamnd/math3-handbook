@@ -56,28 +56,11 @@ Phần 3 có một ứng dụng. Thời gian mà một bộ lấy mẫu loại b
 3. | Nếu $V M g(Y) \le f(Y)$, trả về $Y$ và $k$.
 :::
 
-Hàm Go `Reject` nhận hai mật độ, bộ lấy mẫu của $g$ và $M$.
-
-```go file=examples/P1/sampling/sampling.go region=reject
-for tries := 1; ; tries++ {
-    y := draw(rng)
-    if rng.Float64()*M*g(y) <= f(y) {
-        return y, tries
-    }
-}
-```
-
-Phép kiểm tra được viết là $V M g(Y) \le f(Y)$, không có phép chia. Vậy nó vẫn dùng được tại nơi $g(Y)$ nhỏ hoặc bằng 0.
+Hàm Go `Reject` của gói là thuật toán này. Nó viết phép kiểm tra là $V M g(Y) \le f(Y)$, không có phép chia, nên phép kiểm tra vẫn dùng được tại nơi $g(Y)$ nhỏ hoặc bằng 0.
 
 ## Hàm bao tốt nhất
 
 Theo phần 1, chi phí trung bình là $M$ vòng. Vậy hằng số tốt nhất là hằng số nhỏ nhất, $M = \sup_x f(x)/g(x)$, và một đề xuất tốt có hình dạng gần với hình dạng của $f$.
-
-::: example ex:sim-beta-rejection (Một ví dụ mẫu: phân phối Beta(2, 4))
-Lấy $f(x) = 20 x (1 - x)^3$ trên $[0, 1]$ và $g = 1$ trên $[0, 1]$. Khi đó $f'(x) = 20 (1 - x)^2 (1 - 4x)$, bằng không tại $x = \frac14$, và giá trị lớn nhất là
-$$ M = f\big(\tfrac14\big) = 20 \cdot \frac14 \cdot \frac{27}{64} = \frac{135}{64} = 2.109375 . $$
-Mỗi vòng chấp nhận với xác suất $\frac{64}{135} \approx 0.474$, và một mẫu cần trung bình $2.11$ vòng, với hai số đều trong mỗi vòng. Phép thử của `examples/P1/sampling` rút $10^5$ mẫu. Trung bình của chúng là $0.3335$ và phương sai là $0.03182$, so với các giá trị đúng $\frac13$ và $\frac{2}{63} \approx 0.03175$ của @prop:cl-beta-moments. Trung bình mỗi mẫu dùng $2.1121$ vòng.
-:::
 
 ::: example ex:sim-normal-rejection (Một ví dụ mẫu: các mẫu chuẩn từ các mẫu mũ)
 Mật độ nửa chuẩn $f(x) = \sqrt{2/\pi} \, e^{-x^2/2}$ trên $x \ge 0$ là phân phối của $|Z|$ với $Z$ chuẩn tắc. Lấy đề xuất $g(x) = e^{-x}$ trên $x \ge 0$, mà phép biến đổi ngược lấy mẫu được. Tỉ số
@@ -91,7 +74,7 @@ Phép loại bỏ cũng dùng được khi $f$ chỉ được biết sai khác m
 
 Để rút một điểm đều trong một miền $A$ nằm trong một hộp $B$, hãy rút các điểm đều trong $B$ cho đến khi có một điểm nằm trong $A$. Đây là phép loại bỏ với $f$ và $g$ là các mật độ đều của $A$ và $B$, và $M = \operatorname{vol}(B) / \operatorname{vol}(A)$. Với đĩa đơn vị trong hình vuông $[-1, 1]^2$, tỉ lệ chấp nhận là $\frac{\pi}{4} \approx 0.785$.
 
-Trong số chiều cao, cùng ý tưởng đó thất bại. Quả cầu đơn vị của $\mathbb{R}^d$ có thể tích $\pi^{d/2} / \Gamma(\frac d2 + 1)$ và hình lập phương $[-1, 1]^d$ có thể tích $2^d$. Với $d = 10$, tỉ lệ chấp nhận là $\frac{\pi^5 / 120}{1024} \approx 0.0025$, và với $d = 20$ nó khoảng $2.5 \cdot 10^{-8}$. Trong số chiều cao, phần lớn thể tích của một hình lập phương nằm ở các góc của nó, xa quả cầu. Một đề xuất tốt phải bám sát mục tiêu, và trong số chiều cao điều này khó. Thuật toán Metropolis của @sec:sim-metropolis là lối thoát thông thường.
+Trong số chiều cao, cùng ý tưởng đó thất bại. Với quả cầu đơn vị trong hình lập phương $[-1, 1]^{10}$, tỉ lệ chấp nhận khoảng $0.0025$, và trong 20 chiều nó khoảng $2.5 \cdot 10^{-8}$, vì phần lớn thể tích của hình lập phương nằm ở các góc của nó. Thuật toán Metropolis của @sec:sim-metropolis là lối thoát thông thường.
 
 ::: pitfall pit:sim-wrong-envelope (Một hàm bao quá thấp)
 Nếu $f(x) > M g(x)$ tại một số điểm, bộ lấy mẫu vẫn chạy và vẫn trả về các số, nhưng phân phối của chúng sai. Tại những điểm như vậy, xác suất chấp nhận bị chặn ở 1, và đầu ra có mật độ tỉ lệ với $\min(f, M g)$. Không có thông báo lỗi nào cảnh báo điều đó. Hãy kiểm tra @eq:sim-envelope bằng một chứng minh, hoặc ít nhất bằng việc tính $\sup f / g$ trên một lưới mịn, và kiểm định đầu ra như trong @sec:sim-testing.

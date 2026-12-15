@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.14pt" height="166.93pt" viewBox="0 0 376.14 166.93">
-<!-- figure p1-monte-carlo-error from figs/P1/p1-monte-carlo-error.py, function mc_error; fig:monte-carlo-error -->
-<metadata id="m3-figure">{"name": "p1-monte-carlo-error", "source": "figs/P1/p1-monte-carlo-error.py", "function": "mc_error", "labels": ["fig:monte-carlo-error"], "sha256": "8fb4ef3264fef616661f9bdc18d30d82271cc464e775749074638511753bda75", "alt": "A plot on logarithmic axes, n from 10 to a million across and the error from about 0.2 down to 0.00001. A straight falling line of slope -1/2 with dots on it, and a jagged grey path that wanders around the line and dips far below it at a few places."}</metadata>
+<!-- figure p1-monte-carlo-error from figs/P1/p1-monte-carlo-error.py, function mc_error; no label -->
+<metadata id="m3-figure">{"name": "p1-monte-carlo-error", "source": "figs/P1/p1-monte-carlo-error.py", "function": "mc_error", "labels": [], "sha256": "8fb4ef3264fef616661f9bdc18d30d82271cc464e775749074638511753bda75", "alt": "A plot on logarithmic axes, n from 10 to a million across and the error from about 0.2 down to 0.00001. A straight falling line of slope -1/2 with dots on it, and a jagged grey path that wanders around the line and dips far below it at a few places."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

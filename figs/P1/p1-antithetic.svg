@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.57pt" height="162.3pt" viewBox="0 0 376.57 162.3">
-<!-- figure p1-antithetic from figs/P1/p1-antithetic.py, function antithetic; fig:antithetic -->
-<metadata id="m3-figure">{"name": "p1-antithetic", "source": "figs/P1/p1-antithetic.py", "function": "antithetic", "labels": ["fig:antithetic"], "sha256": "354b05d97adff42a68460cce2601a265085dfb03e96edf40b10980bbb5e6d698", "alt": "Two panels. (a) 300 dots on a falling curve from (1, e) to (e, 1): when one coordinate is large the other is small. (b) Two histograms centred on a dashed line at 1.718: a low wide one, and a tall narrow one for the antithetic estimates."}</metadata>
+<!-- figure p1-antithetic from figs/P1/p1-antithetic.py, function antithetic; no label -->
+<metadata id="m3-figure">{"name": "p1-antithetic", "source": "figs/P1/p1-antithetic.py", "function": "antithetic", "labels": [], "sha256": "354b05d97adff42a68460cce2601a265085dfb03e96edf40b10980bbb5e6d698", "alt": "Two panels. (a) 300 dots on a falling curve from (1, e) to (e, 1): when one coordinate is large the other is small. (b) Two histograms centred on a dashed line at 1.718: a low wide one, and a tall narrow one for the antithetic estimates."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

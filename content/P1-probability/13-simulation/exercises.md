@@ -33,12 +33,8 @@ A sampler of the law $(0.5, 0.3, 0.2)$ on $\{0, 1, 2\}$ gives the counts $(540, 
 Build the alias table of the law $\left(\frac12, \frac13, \frac1{12}, \frac1{12}\right)$ on $\{0, 1, 2, 3\}$ by @alg:alias-method, taking the last element of each list as the Go code does. Check with @eq:sim-alias-law that the table gives the law.
 :::
 
-::: exercise exr:sim-truncated {level=2}
-Let $f$ be a density and $A$ a set with $\mathbb{P}_f(A) = q > 0$. The truncated law has the density $f(x) \mathbf{1}_A(x) / q$.
-
-1. Show that the program "draw from $f$ until the value is in $A$" is the rejection sampler with $g = f$ and $M = 1/q$. Find the mean number of rounds.
-2. For $\mathcal N(0, 1)$ and $A = (3, \infty)$, find the mean number of rounds.
-3. Take the proposal $Y = 3 + E$ with $E \sim \operatorname{Exp}(3)$. Show that the best envelope gives the acceptance probability $e^{-(Y - 3)^2/2}$ for the proposal $Y$. The rate of acceptance is about $0.914$; derive it from $\Phi$.
+::: exercise exr:sim-integral-transform {level=2}
+Prove part 2 of @thm:inverse-transform. For $0 < u < 1$ let $y = F^{-1}(u)$. Show that $F(y) = u$ and that $\{F(X) \ge u\} = \{X \ge y\}$, and conclude that $\mathbb{P}(F(X) \le u) = u$.
 :::
 
 ::: exercise exr:sim-antithetic-square {level=2}
@@ -53,12 +49,8 @@ Estimate $\int_0^1 u^2 \, du = \frac13$ with $2n$ uniform numbers.
 Let $\pi(i) \propto i$ on $\{1, 2, 3, 4\}$. The proposal moves to $i - 1$ or $i + 1$ with the probability $\frac12$ each, and a proposal outside $\{1, 2, 3, 4\}$ is rejected. Write the transition matrix of @alg:metropolis. Check detailed balance, and say why the chain converges to $\pi$.
 :::
 
-::: exercise exr:sim-ks-hand {level=2}
-Let $x_{(1)} \le \dots \le x_{(n)}$ be a sorted sample and $F$ a continuous distribution function.
-
-1. Show that
-$$ D_n = \max_{1 \le k \le n} \max\Big( \frac kn - F(x_{(k)}), \ F(x_{(k)}) - \frac{k - 1}n \Big) . $$
-2. Compute $D_4$ for the sample $(0.9, 0.1, 0.4, 0.35)$ against the uniform law on $[0, 1]$.
+::: exercise exr:sim-ks-free {level=2}
+Prove @prop:sim-ks-free. Write $X_k = F^{-1}(U_k)$ with independent uniform $U_k$ (@thm:inverse-transform), show that $F_n(x) = G_n(F(x))$, and show that the supremum over the values of $F$ is the supremum over $[0, 1]$.
 :::
 
 ::: exercise exr:sim-lean {level=2 lean=true}
@@ -90,7 +82,7 @@ Prove two extensions of @thm:rejection-correct.
 :::
 
 ::: exercise exr:sim-box-muller-full {level=3}
-Prove @thm:box-muller in the other direction. Write the inverse map $(z_1, z_2) \mapsto (u_1, u_2)$ with $u_1 = e^{-(z_1^2 + z_2^2)/2}$ and $u_2 = \theta / (2\pi)$, where $\theta \in [0, 2\pi)$ is the angle of $(z_1, z_2)$. Compute its Jacobian determinant, and get the density of $(Z_1, Z_2)$ with @thm:jd-change-of-variables.
+Prove @thm:box-muller. Write the inverse map $(z_1, z_2) \mapsto (u_1, u_2)$ with $u_1 = e^{-(z_1^2 + z_2^2)/2}$ and $u_2 = \theta / (2\pi)$, where $\theta \in [0, 2\pi)$ is the angle of $(z_1, z_2)$. Compute its Jacobian determinant, and get the density of $(Z_1, Z_2)$ with @thm:jd-change-of-variables.
 :::
 
 ::: exercise exr:sim-polar-method {level=3}
@@ -103,6 +95,10 @@ In @ex:sim-polar-method, let $(V_1, V_2)$ be uniform in the unit disk without it
 
 ::: exercise exr:sim-control-optimal {level=3}
 Prove @eq:sim-control. Then take $h(u) = e^u$ and $c(u) = u$ with $U$ uniform on $(0, 1)$. Compute $b^*$ and $\rho_{hc}^2$, and check the claim that the control removes 98 percent of the variance.
+:::
+
+::: exercise exr:sim-antithetic-monotone {level=3}
+Let $h$ be monotone with $\mathbb{E}[h(U)^2] < \infty$. Prove that $\operatorname{Cov}(h(U), h(1 - U)) \le 0$, the last claim of @prop:sim-antithetic. Take an independent copy $V$ of $U$, and look at the sign of $\big( h(U) - h(V) \big) \big( h(1 - U) - h(1 - V) \big)$.
 :::
 
 ::: exercise exr:sim-hastings {level=3}

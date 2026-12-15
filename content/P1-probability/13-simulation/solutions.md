@@ -90,12 +90,12 @@ The heights are $h = \left(2, \frac43, \frac13, \frac13\right)$, with Small $= [
 The table is $\mathrm{Prob} = \left(1, \frac23, \frac13, \frac13\right)$ and $\mathrm{Alias} = (0, 0, 0, 1)$. By @eq:sim-alias-law, the value 0 gets $\frac14 \left(1 + \frac13 + \frac23\right) = \frac12$ from the columns 0, 1 and 2. The value 1 gets $\frac14 \left(\frac23 + \frac23\right) = \frac13$ from the columns 1 and 3. The values 2 and 3 get $\frac14 \cdot \frac13 = \frac1{12}$ each.
 :::
 
-::: solution exr:sim-truncated
-1. The truncated density is $f \mathbf{1}_A / q \le \frac1q f$, so @eq:sim-envelope holds with $g = f$ and $M = \frac1q$. The sampler accepts when $V \cdot \frac1q f(Y) \le f(Y) \mathbf{1}_A(Y) / q$, that is when $Y \in A$, for every $V$. The mean number of rounds is $M = \frac1q$ by @thm:rejection-correct.
-2. $q = 1 - \Phi(3) \approx 0.00135$, so the mean is about 741 rounds.
-3. The target is $\varphi(x)/q$ for $x > 3$, and the proposal density is $g(x) = 3 e^{-3(x - 3)}$. Since $-\frac{x^2}{2} + 3x = -\frac{(x - 3)^2}{2} + \frac92$,
-$$ \frac{\varphi(x)/q}{g(x)} = \frac{e^{-9/2}}{3 q \sqrt{2\pi}} \, e^{-(x - 3)^2/2} . $$
-The largest value is at $x = 3$, so the best $M$ is $e^{-9/2} / (3 q \sqrt{2\pi})$, and the sampler accepts $Y$ with the probability $e^{-(Y - 3)^2/2}$. The rate of acceptance is $\frac1M = 3 \sqrt{2\pi} \, e^{9/2} (1 - \Phi(3)) \approx 0.914$, about 680 times better than the sampler of part 2.
+::: solution exr:sim-integral-transform
+First let $0 < u < 1$ and $y = F^{-1}(u)$. We show $F(y) = u$. By the switching rule with $x = y$, $u \le F(y)$. Each $x < y$ has $F(x) < u$, again by the switching rule. Since $F$ is continuous, $F(y) = \lim_{x \uparrow y} F(x) \le u$. So $F(y) = u$.
+
+Now the switching rule gives $\{F(X) \ge u\} = \{X \ge y\}$. So
+$$ \mathbb{P}(F(X) \ge u) = 1 - \mathbb{P}(X < y) = 1 - F(y) = 1 - u , $$
+where $\mathbb{P}(X < y) = \mathbb{P}(X \le y) = F(y)$ because $F$ has no jump at $y$. So $\mathbb{P}(F(X) < u) = u$ for all $u \in (0, 1)$. The events $\{F(X) < u + \frac1n\}$ decrease to $\{F(X) \le u\}$, so $\mathbb{P}(F(X) \le u) = \lim_n (u + \frac1n) = u$ by the continuity of probability (@thm:continuity-of-probability). For $u$ near 1 use the limit through numbers below 1, and $F(X) \in [0, 1]$ with $\mathbb{P}(F(X) = 0) = \mathbb{P}(F(X) = 1) = 0$ by the same formula. This is the distribution function of the uniform law on $(0, 1)$.
 :::
 
 ::: solution exr:sim-antithetic-square
@@ -110,9 +110,10 @@ $$ P = \begin{pmatrix} \frac12 & \frac12 & 0 & 0 \\ \frac14 & \frac14 & \frac12 
 For example $P(3, 2) = \frac12 \cdot \frac23$ and $P(4, 3) = \frac12 \cdot \frac34$. With $\pi = \frac1{10}(1, 2, 3, 4)$: $\pi(1) P(1, 2) = \frac1{20} = \pi(2) P(2, 1)$, $\pi(2) P(2, 3) = \frac1{10} = \pi(3) P(3, 2)$, and $\pi(3) P(3, 4) = \frac3{20} = \pi(4) P(4, 3)$. So $\pi$ is stationary by @prop:detailed-balance-stationary. The chain is irreducible and $P(1, 1) > 0$, so it is aperiodic, and it converges to $\pi$ by @thm:markov-convergence.
 :::
 
-::: solution exr:sim-ks-hand
-1. Set $x_{(0)} = -\infty$ and $x_{(n+1)} = +\infty$. On $[x_{(k)}, x_{(k+1)})$ the function $F_n$ equals $\frac kn$, and $F$ increases from $F(x_{(k)})$ to $F(x_{(k+1)})$, by continuity. So the largest value of $|F_n - F|$ on this interval is the larger of $\frac kn - F(x_{(k)})$ and $F(x_{(k+1)}) - \frac kn$. Collect these numbers over $k = 0, \dots, n$, with $F(-\infty) = 0$ and $F(+\infty) = 1$, and rename $k + 1$ as $k$ in the second kind.
-2. The sorted sample is $(0.1, 0.35, 0.4, 0.9)$. For $k = 1, 2, 3, 4$ the two terms are $(0.15, 0.1)$, $(0.15, 0.1)$, $(0.35, -0.1)$ and $(0.1, 0.15)$. So $D_4 = 0.35$, at $x = 0.4$.
+::: solution exr:sim-ks-free
+The law of $D_n$ depends only on the joint law of $X_1, \dots, X_n$. By @thm:inverse-transform we may take $X_k = F^{-1}(U_k)$ with $U_1, \dots, U_n$ independent and uniform. By the switching rule, $X_k \le x$ exactly when $U_k \le F(x)$. So $F_n(x) = G_n(F(x))$ for all $x$, and
+$$ D_n = \sup_{x} \big| G_n(F(x)) - F(x) \big| = \sup_{t \in F(\mathbb{R})} |G_n(t) - t| . $$
+Since $F$ is continuous with the limits 0 and 1, its values $F(\mathbb{R})$ contain the interval $(0, 1)$ by the intermediate value theorem, and they lie in $[0, 1]$. With probability 1 no $U_k$ is 0 or 1, so $G_n(t) - t$ is 0 at $t = 0$ and $t = 1$ and is continuous from the inside there. So the supremum over $F(\mathbb{R})$ is the supremum over $[0, 1]$.
 :::
 
 ::: solution exr:sim-lean
@@ -176,6 +177,14 @@ The density of $(U_1, U_2)$ is 1 on the square. By @thm:jd-change-of-variables t
 The estimator uses $h(X) - b(c(X) - \mathbb{E}[c(X)])$, with the mean $\theta$. By @prop:jd-covariance-rules its variance is $v(b) = \sigma^2 - 2b \operatorname{Cov}(h, c) + b^2 \operatorname{Var}(c)$. This is a quadratic in $b$ with a positive leading term, and $v'(b) = 0$ at $b^* = \operatorname{Cov}(h, c) / \operatorname{Var}(c)$. Then
 $$ v(b^*) = \sigma^2 - \frac{\operatorname{Cov}(h, c)^2}{\operatorname{Var}(c)} = \sigma^2 \Big( 1 - \frac{\operatorname{Cov}(h, c)^2}{\sigma^2 \operatorname{Var}(c)} \Big) = \sigma^2 (1 - \rho_{hc}^2) . $$
 For $h(u) = e^u$ and $c(u) = u$: $\mathbb{E}[U e^U] = 1$ by parts, so $\operatorname{Cov}(e^U, U) = 1 - \frac{e - 1}{2} = \frac{3 - e}{2} \approx 0.14086$. With $\operatorname{Var}(U) = \frac1{12}$, $b^* = 6(3 - e) \approx 1.690$. Also $\sigma^2 = \frac{e^2 - 1}{2} - (e - 1)^2 \approx 0.24204$. So $\rho_{hc}^2 = 0.14086^2 / (0.24204 / 12) \approx 0.984$, and the control removes 98.4 percent of the variance.
+:::
+
+::: solution exr:sim-antithetic-monotone
+Let $h$ be increasing; the decreasing case is the same with $-h$. For all $u$ and $v$ in $(0, 1)$, the numbers $h(u) - h(v)$ and $h(1 - u) - h(1 - v)$ have opposite signs or are 0, because $u \ge v$ gives $1 - u \le 1 - v$. So
+$$ \big( h(u) - h(v) \big) \big( h(1 - u) - h(1 - v) \big) \le 0 . $$
+Put $u = U$ and $v = V$ with $V$ an independent copy of $U$, and take expectations. Expand the product. The pairs $(U, 1 - U)$ and $(V, 1 - V)$ have the same law and are independent, so the four terms give
+$$ 2 \, \mathbb{E}[h(U) h(1 - U)] - 2 \, \mathbb{E}[h(U)] \, \mathbb{E}[h(1 - V)] = 2 \operatorname{Cov}\big(h(U), h(1 - U)\big) \le 0 . $$
+So $\rho \le 0$.
 :::
 
 ::: solution exr:sim-hastings

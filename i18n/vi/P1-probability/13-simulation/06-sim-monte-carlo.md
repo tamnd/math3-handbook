@@ -41,14 +41,6 @@ Ba sự kiện suy ra từ định lý, và chúng chi phối thực hành mô p
 
 Các hàm `MonteCarlo` và `estimate` của `examples/P1/sampling` tính ước lượng và sai số chuẩn của nó.
 
-```go file=examples/P1/sampling/sampling.go region=monte-carlo
-x := make([]float64, n)
-for k := range x {
-    x[k] = h(rng.Float64())
-}
-return estimate(x)
-```
-
 ::: example ex:sim-mc-exp (Một ví dụ mẫu: trung bình của e^U)
 Ước lượng $\theta = \mathbb{E}[e^U] = \int_0^1 e^u \, du = e - 1 \approx 1.718282$. Phương sai của một mẫu là
 $$ \sigma^2 = \mathbb{E}[e^{2U}] - (e - 1)^2 = \frac{e^2 - 1}{2} - (e - 1)^2 \approx 0.242036 , $$
@@ -62,22 +54,14 @@ nên $\sigma \approx 0.49197$. Phép thử của gói cho:
 | $10^5$ | $1.71917$ | $0.00156$ | $0.00156$ | $0.00088$ |
 | $10^6$ | $1.71887$ | $0.00049$ | $0.00049$ | $0.00058$ |
 
-Sai số chuẩn bám sát $\sigma / \sqrt n$, ngay cả với $n = 100$. Các sai số có cỡ của sai số chuẩn, đôi khi lớn gấp đôi, như với $n = 10^3$ và $n = 10^4$: một biến chuẩn nằm ngoài $2$ độ lệch chuẩn với xác suất $0.046$. Phép thử cũng lập 1000 khoảng độc lập $\hat\theta_n \pm 1.96 \, s_n / \sqrt n$ với $n = 1000$, và 950 khoảng trong số đó chứa $e - 1$.
-:::
-
-@fig:monte-carlo-error cho thấy tốc độ này trên các thang logarit. Sai số căn trung bình bình phương của nhiều ước lượng độc lập nằm trên một đường thẳng có hệ số góc $-\frac12$. Sai số của một lần chạy dài dao động quanh đường thẳng đó. Nó tụt xuống rất thấp dưới đường thẳng ở những chỗ ước lượng cắt qua giá trị thực, và ta không rút ra được gì từ một chỗ tụt như vậy.
-
-::: figure fig:monte-carlo-error {fig=p1-monte-carlo-error width=0.9}
-Sai số của ước lượng Monte Carlo của $\mathbb{E}[e^U] = e - 1$ theo số mẫu $n$, trên các thang logarit. Các chấm là sai số căn trung bình bình phương của 200 ước lượng độc lập với mỗi $n$, và đường thẳng là $\sigma / \sqrt n$, với $\sigma = 0.4920$ và hệ số góc $-\frac12$. Đường màu xám là sai số của một lần chạy khi $n$ tăng.
+Sai số chuẩn bám sát $\sigma / \sqrt n$, ngay cả với $n = 100$. Các sai số có cỡ của sai số chuẩn, đôi khi lớn gấp đôi, như với $n = 10^3$ và $n = 10^4$: một biến chuẩn nằm ngoài $2$ độ lệch chuẩn với xác suất $0.046$.
 :::
 
 ## Cần bao nhiêu mẫu
 
 Trước một lần chạy dài, một lần chạy ngắn cho một ước lượng của $\sigma$. Để đạt nửa độ rộng $\varepsilon$ của một khoảng 95 phần trăm, giải $1.96 \, \sigma / \sqrt n = \varepsilon$:
 $$ n = \Big( \frac{1.96 \, \sigma}{\varepsilon} \Big)^2 . $$
-Với một xác suất $p$, $\sigma^2 = p(1 - p)$, và sai số tốt nhất nên được đo tương đối so với $p$. Nửa độ rộng tương đối $\varepsilon / p$ cần
-$$ n = \frac{1.96^2 (1 - p)}{p \, (\varepsilon / p)^2} \approx \frac{3.84}{p \, (\varepsilon/p)^2} $$
-mẫu với $p$ nhỏ. Với $p = 10^{-6}$ và sai số tương đối 10 phần trăm, con số này là $3.84 \cdot 10^8$ mẫu, và phần lớn chúng không cho thấy gì. Các biến cố hiếm cần các phương pháp của phần tiếp theo hoặc của @exr:sim-importance.
+Với một xác suất $p = 10^{-6}$, $\sigma \approx 10^{-3}$, và sai số tương đối 10 phần trăm ($\varepsilon = 10^{-7}$) cần $3.84 \cdot 10^8$ mẫu. Phần lớn chúng không cho thấy gì. Các biến cố hiếm cần các phương pháp của phần tiếp theo hoặc của @exr:sim-importance.
 
 ## Biến đối nghịch
 
@@ -94,33 +78,14 @@ Nếu $h$ đơn điệu, thì $\rho \le 0$, nên $\operatorname{Var}(A) \le \fra
 ::: proof
 Các biến $h(U)$ và $h(1 - U)$ có cùng phân phối, nên có cùng phương sai $\sigma^2$. Theo @thm:variance-of-sum,
 $$ \operatorname{Var}(A) = \frac14 \big( \sigma^2 + \sigma^2 + 2 \rho \sigma^2 \big) = \frac{\sigma^2}{2} (1 + \rho) . $$
-Cho $h$ tăng; trường hợp giảm cũng vậy với $-h$. Với mọi $u$ và $v$ trong $(0, 1)$, các số $h(u) - h(v)$ và $h(1 - u) - h(1 - v)$ trái dấu hoặc bằng 0, vì $u \ge v$ cho $1 - u \le 1 - v$. Vậy
-$$ \big( h(u) - h(v) \big) \big( h(1 - u) - h(1 - v) \big) \le 0 . $$
-Đặt $u = U$ và $v = V$ với $V$ là một bản sao độc lập của $U$, và lấy kỳ vọng. Khai triển tích. Các cặp $(U, 1 - U)$ và $(V, 1 - V)$ có cùng phân phối và độc lập, nên bốn số hạng cho
-$$ 2 \, \mathbb{E}[h(U) h(1 - U)] - 2 \, \mathbb{E}[h(U)] \, \mathbb{E}[h(1 - V)] = 2 \operatorname{Cov}\big(h(U), h(1 - U)\big) \le 0 . $$
-Vậy $\rho \le 0$.
+Chứng minh $\rho \le 0$ khi $h$ đơn điệu được để lại cho @exr:sim-antithetic-monotone.
 :::
 
 Một cặp tốn hai lần tính $h$. Phép so sánh công bằng là với trung bình của hai mẫu độc lập, có phương sai $\frac{\sigma^2}{2}$. Vậy các cặp đối nghịch giảm phương sai theo thừa số $1 + \rho$, và chúng có ích đúng khi $\rho < 0$. Với một hàm $h$ khác xa một hàm đơn điệu, phương pháp có thể thua: với $h(u) = (u - \frac12)^2$, $h(1 - u) = h(u)$, và $\rho = 1$.
 
-```go file=examples/P1/sampling/sampling.go region=antithetic
-x := make([]float64, n/2)
-for k := range x {
-    u := rng.Float64()
-    x[k] = (h(u) + h(1-u)) / 2
-}
-e := estimate(x)
-e.N = 2 * len(x)
-return e
-```
-
 Với $h(u) = e^u$, tích $h(U) h(1 - U) = e$ là một hằng số. Vậy
 $$ \operatorname{Cov}\big(e^U, e^{1-U}\big) = e - (e - 1)^2 \approx -0.234211 , \qquad \rho \approx \frac{-0.234211}{0.242036} \approx -0.968 . $$
-Phương sai của một cặp là $\frac{0.242036}{2} \cdot 0.0323 \approx 0.00391$, so với $0.121018$ của hai mẫu độc lập: một thừa số khoảng 31. Với $10^5$ lần tính $h$, phép kiểm thử của gói tìm được sai số chuẩn $0.000279$ với các cặp đối nghịch, so với $0.001557$ của Monte Carlo thông thường, một tỉ số phương sai bằng $31.1$. @fig:antithetic cho thấy các cặp và hai loại ước lượng.
-
-::: figure fig:antithetic {fig=p1-antithetic width=1}
-Các cặp đối nghịch cho $\mathbb{E}[e^U] = e - 1$. (a) 300 cặp $(e^U, e^{1-U})$. Chúng nằm trên đường cong $y = e / x$, với hệ số tương quan $-0.968$. (b) Các tổ chức đồ của 2000 ước lượng, mỗi ước lượng từ 100 số đều: các trung bình thông thường của 100 giá trị (rộng, độ lệch chuẩn $0.049$), và các trung bình của 50 cặp đối nghịch (hẹp, $0.0088$). Cả hai đều có tâm tại $e - 1$ (nét đứt).
-:::
+Phương sai của một cặp là $\frac{0.242036}{2} \cdot 0.0323 \approx 0.00391$, so với $0.121018$ của hai mẫu độc lập: một thừa số khoảng 31. Với $10^5$ lần tính $h$, phép kiểm thử của gói tìm được sai số chuẩn $0.000279$ với các cặp đối nghịch, so với $0.001557$ của Monte Carlo thông thường, một tỉ số phương sai bằng $31.1$.
 
 ## Biến điều khiển
 
@@ -133,8 +98,6 @@ $$ b^* = \frac{\operatorname{Cov}(h, c)}{\operatorname{Var}(c)} , \qquad v(b^*) 
 trong đó $\rho_{hc}$ là hệ số tương quan của $h(X)$ và $c(X)$ (@exr:sim-control-optimal). Một biến điều khiển tương quan mạnh với $h$, theo chiều nào cũng được, loại bỏ phần lớn phương sai. Chương trình không biết $b^*$, và nó ước lượng hệ số này bằng hiệp phương sai mẫu và phương sai mẫu. Hàm `Control` của gói làm việc đó.
 
 Với $h(u) = e^u$, lấy $c(u) = u$, với $\mu_c = \frac12$ và $\operatorname{Var}(c) = \frac1{12}$. Khi đó $\operatorname{Cov}(e^U, U) = \mathbb{E}[U e^U] - \frac{e - 1}{2} = 1 - \frac{e-1}{2} \approx 0.140859$, nên $b^* \approx 1.690$ và $\rho_{hc}^2 \approx 0.9837$. Phương sai giảm theo thừa số $1 / (1 - 0.9837) \approx 61$. Phép thử tìm được sai số chuẩn $0.000198$ và tỉ số $61.7$, với $b$ được ước lượng từ chính $10^5$ mẫu đó.
-
-Biến điều khiển là số hạng đầu tiên của một ý tưởng tốt hơn: $e^u \approx 1 + u$ gần 0, và phương pháp trừ đi một phần của $h$ có thể tích phân chính xác. Thêm các số hạng, chẳng hạn thêm $c(u) = u^2$, cần một phép hồi quy trên nhiều biến điều khiển, và thừa số tăng lên.
 
 ::: pitfall pit:sim-dependent-error (Một sai số chuẩn từ các mẫu phụ thuộc)
 Sai số chuẩn $s_n / \sqrt n$ giả định các mẫu độc lập. Hai giá trị của một cặp đối nghịch phụ thuộc nhau, nên chương trình phải tính sai số chuẩn từ $n/2$ trung bình của các cặp, không phải từ $n$ giá trị, như hàm `Antithetic` làm. Điều tương tự đúng với các trạng thái của một xích Markov trong @sec:sim-metropolis, nơi sai số có thể lớn gấp nhiều lần $s_n / \sqrt n$.

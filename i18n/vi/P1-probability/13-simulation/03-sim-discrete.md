@@ -12,7 +12,7 @@ Một phân phối trên hữu hạn giá trị $0, 1, \dots, n - 1$ là một d
 
 Hàm phân phối của phân phối nhảy một lượng $p(i)$ tại $i$. Cho $c(i) = p(0) + \dots + p(i)$ là các tổng tích lũy, với $c(n - 1) = 1$. Theo quy tắc đổi chỗ, hàm phân vị tại $u$ là $i$ đầu tiên với $u \le c(i)$. Vậy phép biến đổi ngược cho một phân phối rời rạc là: rút $U$, và trả về $i$ đầu tiên với $U < c(i)$. Giá trị $i$ xuất hiện khi $c(i - 1) \le U < c(i)$, một khoảng có độ dài $p(i)$. Bước 3 của @alg:markov-simulate chính là phương pháp này cho một hàng của một ma trận chuyển.
 
-Một chương trình có thể tìm $i$ theo hai cách. Tìm kiếm tuyến tính chạy qua $i = 0, 1, 2, \dots$ cho đến khi $U < c(i)$. Nó cần $i + 1$ phép so sánh cho giá trị $i$, nên chi phí trung bình của nó là $\mathbb{E}[X] + 1$ phép so sánh. Cách này nhanh khi các xác suất lớn đứng trước, và chậm với $n$ giá trị bằng nhau, khi chi phí trung bình là $\frac{n + 1}{2}$. Tìm kiếm nhị phân trong danh sách đã sắp xếp $c(0) \le c(1) \le \dots$ cần khoảng $\log_2 n$ phép so sánh cho mỗi mẫu. Kiểu `Table` của `examples/P1/sampling` giữ các tổng tích lũy và dùng tìm kiếm nhị phân với hàm `sort.Search` của Go.
+Một chương trình có thể tìm $i$ theo hai cách. Tìm kiếm tuyến tính chạy qua $i = 0, 1, 2, \dots$ cho đến khi $U < c(i)$. Nó cần $i + 1$ phép so sánh cho giá trị $i$, nên chi phí trung bình của nó là $\mathbb{E}[X] + 1$ phép so sánh. Tìm kiếm nhị phân trong danh sách đã sắp xếp $c(0) \le c(1) \le \dots$ cần khoảng $\log_2 n$ phép so sánh cho mỗi mẫu. Kiểu `Table` của `examples/P1/sampling` giữ các tổng tích lũy và dùng tìm kiếm nhị phân với hàm `sort.Search` của Go.
 
 ## Bảng bí danh
 
@@ -30,15 +30,7 @@ Bộ lấy mẫu rút một cột $I$ đều trên $\{0, \dots, n - 1\}$ và m�
 Cho $p$ là một phân phối trên $\{0, \dots, n - 1\}$. Khi đó $p$ có một bảng bí danh, và phép san bằng dưới đây xây dựng một bảng như vậy trong $O(n)$ bước. Nhiều nhất $n - 1$ cột của bảng có $\mathrm{Prob}(i) < 1$.
 :::
 
-::: proof
-Ta chứng minh một khẳng định mạnh hơn bằng quy nạp theo số $m$ các giá trị: cho $h(j) \ge 0$ là các chiều cao trên một tập $J$ gồm $m \ge 1$ giá trị với $\sum_{j \in J} h(j) = m$. Khi đó có $m$ cột, mỗi cột cho một $i \in J$, mỗi cột có chiều cao 1. Mỗi cột được cắt thành nhiều nhất hai mẩu, một mẩu dưới cho $i$ và một mẩu trên cho một giá trị khác. Các mẩu của mỗi giá trị $j$ cộng lại bằng $h(j)$. Nhiều nhất $m - 1$ cột có hai mẩu.
-
-Với $m = 1$, chiều cao duy nhất là 1, và một cột đầy là đủ. Cho $m \ge 2$. Nếu mọi chiều cao đều bằng 1, lấy $m$ cột đầy. Nếu không, có một chiều cao dưới 1, vì trung bình là 1, và khi đó có một chiều cao trên 1. Chọn $s$ với $h(s) < 1$ và $l$ với $h(l) \ge 1$. Cho cột của $s$ có mẩu dưới $h(s)$ cho $s$ và mẩu trên $1 - h(s)$ cho $l$. Bỏ $s$ khỏi $J$ và cho $l$ chiều cao mới $h'(l) = h(l) - (1 - h(s))$. Nó ít nhất là $h(s) \ge 0$, vì $h(l) \ge 1$. Các chiều cao khác giữ nguyên. $m - 1$ giá trị còn lại có các chiều cao với tổng $m - h(s) - (1 - h(s)) = m - 1$. Theo giả thiết quy nạp, chúng có $m - 1$ cột, với nhiều nhất $m - 2$ cột gồm hai mẩu. Thêm cột của $s$. Khi đó giá trị $l$ có các mẩu $h'(l) + (1 - h(s)) = h(l)$, giá trị $s$ có $h(s)$, và các giá trị khác không đổi. Nhiều nhất $m - 1$ cột có hai mẩu.
-
-Áp dụng khẳng định cho $J = \{0, \dots, n - 1\}$ và $h(j) = n \, p(j)$, với tổng $n$. Đặt $\mathrm{Prob}(i)$ là chiều cao của mẩu dưới của cột $i$ và $\mathrm{Alias}(i)$ là giá trị của mẩu trên của nó, hoặc là $i$ nếu không có mẩu trên. Các mẩu của $j$ cộng lại bằng $n \, q(j)$ theo @eq:sim-alias-law, và bằng $h(j) = n \, p(j)$ theo khẳng định. Vậy $q = p$. Mỗi bước của phép quy nạp bỏ đi một giá trị với một số cố định phép toán, nên có $O(n)$ bước nếu chương trình có thể tìm ngay một giá trị thấp và một giá trị cao. Hai danh sách các giá trị thấp và các giá trị cao làm được điều này.
-:::
-
-Thuật toán dưới đây là phép san bằng của chứng minh trong dạng của Michael Vose (1991), người giữ các giá trị thấp và các giá trị cao trong hai danh sách [@walker1977; @vose1991].
+Chứng minh được để lại cho @exr:sim-alias-split. Ý chính là chỉ ra rằng tổng chiều cao của các cột chưa hoàn thành luôn bằng số cột đó. Thuật toán dưới đây là phép san bằng trong dạng của Michael Vose (1991), người giữ các giá trị thấp và các giá trị cao trong hai danh sách [@walker1977; @vose1991].
 
 ::: algorithm alg:alias-method (Phương pháp bí danh)
 Đầu vào: một phân phối $p$ trên $\{0, \dots, n - 1\}$. Đầu ra: một bảng bí danh, và một mẫu cho mỗi lần gọi bộ lấy mẫu.
@@ -51,36 +43,7 @@ Thuật toán dưới đây là phép san bằng của chứng minh trong dạng
 6. Để lấy mẫu: rút $I$ đều trên $\{0, \dots, n - 1\}$ và $V$ đều trên $[0, 1)$. Trả về $I$ nếu $V < \mathrm{Prob}(I)$, nếu không thì trả về $\mathrm{Alias}(I)$.
 :::
 
-Trong số học chính xác, bước 2 dừng với cả hai danh sách đều rỗng hoặc chỉ còn lại các giá trị có chiều cao đúng bằng 1. Trong số học dấu phẩy động, một giá trị có thể còn lại với chiều cao như $0.9999999999999998$, và bước 5 đặt cột của nó thành cột đầy. Sai số có cỡ của sai số làm tròn. Mã Go đi theo thuật toán từng dòng một.
-
-```go file=examples/P1/sampling/sampling.go region=alias-build
-n := len(p)
-a := &Alias{Prob: make([]float64, n), Alias: make([]int, n)}
-h := make([]float64, n) // the heights n p(i); the mean height is 1
-var small, large []int
-for i, x := range p {
-    h[i] = float64(n) * x
-    if h[i] < 1 {
-        small = append(small, i)
-    } else {
-        large = append(large, i)
-    }
-}
-for len(small) > 0 && len(large) > 0 {
-    s, l := small[len(small)-1], large[len(large)-1]
-    small = small[:len(small)-1]
-    a.Prob[s], a.Alias[s] = h[s], l // l fills the top of column s
-    h[l] -= 1 - h[s]
-    if h[l] < 1 {
-        large = large[:len(large)-1]
-        small = append(small, l)
-    }
-}
-for _, i := range append(small, large...) {
-    a.Prob[i], a.Alias[i] = 1, i // full columns, up to rounding
-}
-return a, nil
-```
+Trong số học chính xác, bước 2 dừng với cả hai danh sách đều rỗng hoặc chỉ còn lại các giá trị có chiều cao đúng bằng 1. Trong số học dấu phẩy động, một giá trị có thể còn lại với chiều cao như $0.9999999999999998$, và bước 5 đặt cột của nó thành cột đầy. Sai số có cỡ của sai số làm tròn.
 
 Bộ lấy mẫu dùng một lần gọi `IntN` và một lần gọi `Float64`.
 
@@ -108,8 +71,6 @@ Bảng là $\mathrm{Prob} = (1, 0.75, 0.5, 0.75, 0.5)$ và $\mathrm{Alias} = (0,
 Phương pháp bí danh cho $p = (0.30, 0.25, 0.20, 0.15, 0.10)$. (a) Các thanh có chiều cao $5 \, p(i)$, với chiều cao trung bình 1 (nét đứt). (b) Bảng bí danh sau phép san bằng của @ex:sim-alias-five. Mỗi cột có chiều cao 1. Phần dưới của nó giữ giá trị $i$, và phần trên của nó, được đánh dấu bằng giá trị của nó, cho $\mathrm{Alias}(i)$. Diện tích của mỗi màu là $5 \, p(i)$, như trong (a).
 :::
 
-Phép thử của gói rút $10^5$ mẫu từ bảng này, với một hạt giống cố định. Các số đếm là $30309$, $24993$, $19993$, $14883$ và $9822$, so với các giá trị kỳ vọng $30000$, $25000$, $20000$, $15000$ và $10000$. @sec:sim-testing đo mức khớp như vậy bằng thống kê khi bình phương. Ở đây nó là $7.27$, và một giá trị tới $9.49$ là bình thường đối với một bộ lấy mẫu đúng với năm giá trị. Phương pháp bảng cho các số đếm $29774$, $24874$, $20142$, $15057$ và $10153$, với thống kê $5.90$.
-
 ## Nên dùng phương pháp nào
 
 | phương pháp | chuẩn bị | một mẫu | bộ nhớ |
@@ -119,8 +80,6 @@ Phép thử của gói rút $10^5$ mẫu từ bảng này, với một hạt gi�
 | bảng bí danh | $O(n)$ | 2 số đều, 1 phép so sánh | $2n$ số |
 
 Với một phân phối chỉ được dùng một lần, việc chuẩn bị chiếm phần lớn chi phí, và tìm kiếm tuyến tính là đơn giản nhất. Với nhiều mẫu từ một phân phối có nhiều giá trị, như các từ của một mô hình ngôn ngữ, phương pháp bí danh là nhanh nhất. Khi phân phối thay đổi sau mỗi mẫu, như các hàng của một xích Markov khi mỗi hàng chỉ được dùng vài lần, phương pháp bảng là lựa chọn thông thường.
-
-Với các phân phối trên vô hạn giá trị, như phân phối Poisson, một bảng không thể chứa mọi giá trị. Phép biến đổi ngược với tìm kiếm tuyến tính vẫn dùng được: tính $p(0), p(1), \dots$ bằng một hệ thức truy hồi, ở đây là $p(k) = p(k - 1) \lambda / k$, và dừng tại $k$ đầu tiên với $U < c(k)$. Chi phí trung bình là $\mathbb{E}[X] + 1 = \lambda + 1$ bước.
 
 ::: pitfall pit:sim-modulo-bias (Độ lệch mô-đun)
 Một chương trình cần một giá trị đều trong $\{0, \dots, 5\}$ và tính $x \bmod 6$ từ một số nguyên ngẫu nhiên $x$ 32 bit. $2^{32}$ giá trị của $x$ không chia thành sáu lớp có cỡ bằng nhau, vì $2^{32} = 6 \cdot 715827882 + 4$. Các giá trị từ 0 đến 3 có xác suất $715827883 / 2^{32}$ và các giá trị 4 và 5 có $715827882 / 2^{32}$. Ở đây độ lệch nhỏ, nhưng với một miền giá trị gần $2^{31}$ nó gần một thừa số 2. Phương thức `IntN` của Go tránh độ lệch này bằng phép loại bỏ, phương pháp của @sec:sim-rejection.

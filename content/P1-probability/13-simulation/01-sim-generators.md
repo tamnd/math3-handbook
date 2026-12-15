@@ -30,14 +30,6 @@ The first generators on electronic computers were the middle-square method of Jo
 $$ x_{k+1} = (a x_k + c) \bmod m , \qquad u_k = \frac{x_k}{m} . $$ {#eq:sim-lcg}
 The state is the integer $x_k \in \{0, 1, \dots, m - 1\}$, so the period is at most $m$.
 
-::: example ex:sim-lcg-small (A worked example: a toy generator)
-Take $m = 16$, $a = 5$, $c = 3$ and the seed $x_0 = 0$. Then $x_1 = 3$, $x_2 = 18 \bmod 16 = 2$, $x_3 = 13$, and the sequence goes on as
-$$ 0, 3, 2, 13, 4, 7, 6, 1, 8, 11, 10, 5, 12, 15, 14, 9, 0, \dots $$
-It visits all 16 states before it comes back to 0, so the period is 16, the largest possible. The outputs $u_k = x_k / 16$ fill the grid $\{0, \frac1{16}, \dots, \frac{15}{16}\}$ once per period. With $c = 0$ and the seed 1 the sequence is $1, 5, 9, 13, 1, \dots$, of the period 4 only.
-:::
-
-Look at the last binary digit in the example: $0, 1, 0, 1, \dots$. It alternates. This is not chance. For an odd $a$ and an odd $c$, $x_{k+1} \equiv x_k + 1 \pmod 2$, and in the same way the last $r$ binary digits of $x_k$ have a period of at most $2^r$. So the low digits of a linear congruential generator with $m = 2^e$ are far from random, and a program that uses them, for example by $x_k \bmod 6$ for a die, gets a bad die. The high digits are better, and $u_k = x_k / m$ is mainly given by them.
-
 Linear congruential generators have a deeper problem. Consecutive outputs are tied by a linear relation, and so the points $(u_k, u_{k+1}, u_{k+2})$ lie on a small number of planes. George Marsaglia proved this in 1968 [@marsaglia1968]. For the generator RANDU, which IBM computers used in the 1960s, there are only 15 planes. @sec:sim-testing proves this and shows the planes.
 
 ## The generators of Go
@@ -45,19 +37,17 @@ Linear congruential generators have a deeper problem. Consecutive outputs are ti
 The package `math/rand/v2` of Go, introduced in 2024, offers two generators. Both satisfy @def:pseudorandom-generator.
 
 - `PCG` has a state of 128 bits and the step of a linear congruential generator with $m = 2^{128}$. Its output does not return the state directly: it mixes the high bits into the low bits with shifts and multiplications. This is the PCG family of Melissa O'Neill (2014) [@oneill2014]. The period is $2^{128}$.
-- `ChaCha8` is built from the stream cipher ChaCha with 8 rounds. Its output is believed to be unpredictable: nobody knows how to tell it from true random bits without the seed. It is slower than PCG, but it is safe for keys and passwords. The functions of the package that need no generator, such as `rand.Float64()`, use a `ChaCha8` generator with a seed from the operating system.
+- `ChaCha8` is built from the stream cipher ChaCha with 8 rounds. It is slower than PCG, but it is safe for keys and passwords. The functions of the package that need no generator, such as `rand.Float64()`, use a `ChaCha8` generator with a seed from the operating system.
 
-A program makes a generator from a seed and asks it for numbers. In the examples of this book, `rand.New(rand.NewPCG(1, 2026))` makes a PCG generator with the two seed words 1 and 2026. Its first `Float64` is $0.864402$, and it is the same on each computer and in each run. A `ChaCha8` generator with the seed of 32 bytes $1, 0, 0, \dots, 0$ gives the first number $0.304359$.
+A program makes a generator from a seed and asks it for numbers. In the examples of this book, `rand.New(rand.NewPCG(1, 2026))` makes a PCG generator with the two seed words 1 and 2026. Its first `Float64` is $0.864402$, and it is the same on each computer and in each run.
 
-The method `Float64` returns a number in $[0, 1)$. It takes 53 random bits $b$ and returns $b / 2^{53}$. So it returns each of the $2^{53}$ numbers $j / 2^{53}$, $0 \le j < 2^{53}$, with the same probability, if the bits are fair. The value 0 can come, and the value 1 cannot. The difference from the uniform law on $[0, 1)$ is at most $2^{-53}$ in each probability $\mathbb{P}(U \le x)$, far below any effect that a simulation can see. But the value 0 matters for formulas such as $-\ln U$, as @pit:cl-log-zero warned.
+The method `Float64` returns each of the $2^{53}$ numbers $j / 2^{53}$, $0 \le j < 2^{53}$, with the same probability, if the bits are fair. The value 0 can come, and the value 1 cannot. The value 0 matters for formulas such as $-\ln U$, as @pit:cl-log-zero warned.
 
 ## Seeds and reproducibility
 
 A simulation with a fixed seed is a deterministic program. Run it again, and it gives the same numbers, the same estimates and the same failures. This is a large advantage. A test can fix the seed and check exact numbers, and a reader can repeat a computation of this book and get the numbers in the text. All tests of the Go examples fix their seeds.
 
 A fixed seed has a cost: one run is one sample. To see the variation of an estimate, run the simulation with several seeds, or use one long run and the error bars of @sec:sim-monte-carlo. Never choose the seed after looking at the result. A seed that gives a nice answer is a biased sample of one.
-
-Two parts of a program that need independent numbers should not use generators with nearby seeds of a weak generator, because their sequences can be related. With PCG or ChaCha8, different seeds give sequences with no relation that a test can find.
 
 ## What a generator is not
 
@@ -68,8 +58,6 @@ From now on we assume that a program can draw a sequence $U_1, U_2, \dots$ of in
 :::
 
 So a simulation has two kinds of error. The first is the random error of a finite sample, which @thm:monte-carlo-error measures. The second is the error of the model: a bad generator, or a sampler with a bug. The second kind does not get smaller with more samples, and only tests find it.
-
-Physical sources of randomness exist: the noise of a resistor, the time between the decays of a radioactive source, the timing of keys on a keyboard. Operating systems mix such noise into the seeds of their generators. They are slow and hard to repeat, so simulations use them, if at all, only for the seed.
 
 ::: check chk:sim-generators
 1. Run the generator $x_{k+1} = (5 x_k + 1) \bmod 8$ from the seed 0. What is its period?

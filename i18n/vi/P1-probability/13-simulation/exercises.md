@@ -37,12 +37,8 @@ Một bộ lấy mẫu của phân phối $(0.5, 0.3, 0.2)$ trên $\{0, 1, 2\}$ 
 Xây dựng bảng bí danh của phân phối $\left(\frac12, \frac13, \frac1{12}, \frac1{12}\right)$ trên $\{0, 1, 2, 3\}$ bằng @alg:alias-method, mỗi lần lấy phần tử cuối của mỗi danh sách như mã Go làm. Kiểm tra bằng @eq:sim-alias-law rằng bảng này cho đúng phân phối.
 :::
 
-::: exercise exr:sim-truncated {level=2}
-Cho $f$ là một mật độ và $A$ là một tập với $\mathbb{P}_f(A) = q > 0$. Phân phối bị cắt cụt có mật độ $f(x) \mathbf{1}_A(x) / q$.
-
-1. Chứng minh rằng chương trình “rút từ $f$ cho đến khi giá trị nằm trong $A$” là bộ lấy mẫu loại bỏ với $g = f$ và $M = 1/q$. Tìm số vòng trung bình.
-2. Với $\mathcal N(0, 1)$ và $A = (3, \infty)$, tìm số vòng trung bình.
-3. Lấy đề xuất $Y = 3 + E$ với $E \sim \operatorname{Exp}(3)$. Chứng minh rằng hàm bao tốt nhất cho xác suất chấp nhận $e^{-(Y - 3)^2/2}$ đối với đề xuất $Y$. Tỉ lệ chấp nhận khoảng $0.914$; hãy suy ra nó từ $\Phi$.
+::: exercise exr:sim-integral-transform {level=2}
+Chứng minh phần 2 của @thm:inverse-transform. Với $0 < u < 1$, đặt $y = F^{-1}(u)$. Chỉ ra rằng $F(y) = u$ và $\{F(X) \ge u\} = \{X \ge y\}$, rồi suy ra $\mathbb{P}(F(X) \le u) = u$.
 :::
 
 ::: exercise exr:sim-antithetic-square {level=2}
@@ -57,12 +53,8 @@ Cho $f$ là một mật độ và $A$ là một tập với $\mathbb{P}_f(A) = q
 Cho $\pi(i) \propto i$ trên $\{1, 2, 3, 4\}$. Đề xuất đi tới $i - 1$ hoặc $i + 1$, mỗi hướng với xác suất $\frac12$, và một đề xuất nằm ngoài $\{1, 2, 3, 4\}$ bị loại bỏ. Viết ma trận chuyển của @alg:metropolis. Kiểm tra cân bằng chi tiết, và giải thích vì sao xích hội tụ về $\pi$.
 :::
 
-::: exercise exr:sim-ks-hand {level=2}
-Cho $x_{(1)} \le \dots \le x_{(n)}$ là một mẫu đã sắp xếp và $F$ là một hàm phân phối liên tục.
-
-1. Chứng minh rằng
-$$ D_n = \max_{1 \le k \le n} \max\Big( \frac kn - F(x_{(k)}), \ F(x_{(k)}) - \frac{k - 1}n \Big) . $$
-2. Tính $D_4$ cho mẫu $(0.9, 0.1, 0.4, 0.35)$ so với phân phối đều trên $[0, 1]$.
+::: exercise exr:sim-ks-free {level=2}
+Chứng minh @prop:sim-ks-free. Viết $X_k = F^{-1}(U_k)$ với các $U_k$ đều và độc lập (@thm:inverse-transform), chỉ ra rằng $F_n(x) = G_n(F(x))$, và chỉ ra rằng cận trên đúng trên tập giá trị của $F$ bằng cận trên đúng trên $[0, 1]$.
 :::
 
 ::: exercise exr:sim-lean {level=2 lean=true}
@@ -94,7 +86,7 @@ Chứng minh hai mở rộng của @thm:rejection-correct.
 :::
 
 ::: exercise exr:sim-box-muller-full {level=3}
-Chứng minh @thm:box-muller theo chiều ngược lại. Viết ánh xạ ngược $(z_1, z_2) \mapsto (u_1, u_2)$ với $u_1 = e^{-(z_1^2 + z_2^2)/2}$ và $u_2 = \theta / (2\pi)$, trong đó $\theta \in [0, 2\pi)$ là góc của $(z_1, z_2)$. Tính định thức Jacobi của nó, và suy ra mật độ của $(Z_1, Z_2)$ bằng @thm:jd-change-of-variables.
+Chứng minh @thm:box-muller. Viết ánh xạ ngược $(z_1, z_2) \mapsto (u_1, u_2)$ với $u_1 = e^{-(z_1^2 + z_2^2)/2}$ và $u_2 = \theta / (2\pi)$, trong đó $\theta \in [0, 2\pi)$ là góc của $(z_1, z_2)$. Tính định thức Jacobi của nó, và suy ra mật độ của $(Z_1, Z_2)$ bằng @thm:jd-change-of-variables.
 :::
 
 ::: exercise exr:sim-polar-method {level=3}
@@ -107,6 +99,10 @@ Trong @ex:sim-polar-method, cho $(V_1, V_2)$ đều trong hình tròn đơn vị
 
 ::: exercise exr:sim-control-optimal {level=3}
 Chứng minh @eq:sim-control. Sau đó lấy $h(u) = e^u$ và $c(u) = u$ với $U$ đều trên $(0, 1)$. Tính $b^*$ và $\rho_{hc}^2$, và kiểm tra khẳng định rằng biến điều khiển loại bỏ 98 phần trăm phương sai.
+:::
+
+::: exercise exr:sim-antithetic-monotone {level=3}
+Cho $h$ đơn điệu với $\mathbb{E}[h(U)^2] < \infty$. Chứng minh rằng $\operatorname{Cov}(h(U), h(1 - U)) \le 0$, khẳng định cuối của @prop:sim-antithetic. Lấy một bản sao độc lập $V$ của $U$, và xét dấu của $\big( h(U) - h(V) \big) \big( h(1 - U) - h(1 - V) \big)$.
 :::
 
 ::: exercise exr:sim-hastings {level=3}

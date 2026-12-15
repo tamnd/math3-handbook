@@ -8,7 +8,7 @@ The samplers so far make independent samples. For many laws this is too hard. Ex
 
 @alg:markov-simulate simulates a Markov chain with a given transition matrix: at each step it draws the next state from the row of the present state, by the table method of @sec:sim-discrete. For an irreducible chain on a finite set with the stationary law $\pi$, the ergodic theorem (@thm:markov-ergodic) says that for each function $f$,
 $$ \frac1n \sum_{t=0}^{n-1} f(X_t) \to \sum_{i} \pi(i) f(i) \quad \text{with probability 1} . $$
-So the path of the chain is a source of samples of $\pi$. The samples are dependent, and the first ones still remember the start, but their averages converge to the means under $\pi$. If the chain is also aperiodic, then the law of $X_n$ converges to $\pi$ (@thm:markov-convergence), and a state late in the path is close to a sample of $\pi$.
+So the path of the chain is a source of samples of $\pi$. If the chain is also aperiodic, then the law of $X_n$ converges to $\pi$ (@thm:markov-convergence), and a state late in the path is close to a sample of $\pi$.
 
 The question is how to build a chain with a given stationary law. Detailed balance gives the answer: a law $\pi$ with $\pi(i) P(i, j) = \pi(j) P(j, i)$ for all $i, j$ is stationary for $P$ (@prop:detailed-balance-stationary).
 
@@ -44,36 +44,11 @@ by the symmetry of $Q$ and of the minimum. For $i = j$ the two sides are equal. 
 If $Q(i, j) > 0$, then $P(i, j) > 0$, because $\pi(j) > 0$. So each path of positive probability under $Q$ has positive probability under $P$, and $P$ is irreducible when $Q$ is. The ergodic theorem (@thm:markov-ergodic) gives the convergence of the averages. A state $i$ with $P(i, i) > 0$ has the period 1, so the irreducible chain is aperiodic (@prop:markov-period-class), and @thm:markov-convergence gives the convergence of the law.
 :::
 
-The condition $P(i, i) > 0$ holds as soon as some proposal can be rejected, so it fails only when $\pi$ is uniform on each set that $Q$ connects in one step. Then a lazy step helps: let the chain stay put with the probability $\frac12$ at each step, which keeps detailed balance.
-
-::: example ex:sim-metropolis-three (A worked example: three states)
-Let $S = \{1, 2, 3\}$ and $\pi \propto (1, 2, 4)$, so $\pi = (\frac17, \frac27, \frac47)$. The proposal moves to a neighbour on the path $1 - 2 - 3$, with $Q(1, 2) = Q(2, 1) = Q(2, 3) = Q(3, 2) = \frac12$, and stays with $Q(1, 1) = Q(3, 3) = \frac12$. The Metropolis matrix is
-$$ P = \begin{pmatrix} \frac12 & \frac12 & 0 \\ \frac14 & \frac14 & \frac12 \\ 0 & \frac14 & \frac34 \end{pmatrix} . $$
-For example $P(2, 1) = \frac12 \min(1, \frac12) = \frac14$, and $P(2, 2) = 1 - \frac14 - \frac12 = \frac14$. Check the stationary law on the first column: $\frac17 \cdot \frac12 + \frac27 \cdot \frac14 = \frac17$. The algorithm never used the constant $\frac17$.
-:::
-
 The theorem also holds with a proposal that is not symmetric if step 3 accepts with the probability $\min\big(1, \pi(j) Q(j, i) / (\pi(i) Q(i, j))\big)$. This is the Metropolis-Hastings algorithm of Keith Hastings (1970) [@hastings1970], and @exr:sim-hastings proves it.
 
 ## A chain on the real line
 
-The same algorithm runs on the real line, with a density $f$ in place of $\pi$. From the state $x$, propose $y = x + w (2V' - 1)$, a uniform point in $[x - w, x + w]$. This proposal is symmetric: the density of $y$ given $x$ is $\frac1{2w}$ on $|y - x| \le w$, the same as the density of $x$ given $y$. Accept $y$ with the probability $\min(1, f(y) / f(x))$. The proof of @thm:metropolis-stationary with integrals in place of sums shows that $f$ is stationary: if $X_0$ has the density $f$, so has $X_1$. We use this without the proof. The convergence of chains on the line needs more theory, and Sean Meyn and Richard Tweedie give it [@meyn2009].
-
-```go file=examples/P1/sampling/sampling.go region=metropolis
-xs := make([]float64, n)
-x, fx, acc := x0, f(x0), 0
-for k := range xs {
-    y := x + w*(2*rng.Float64()-1) // a symmetric proposal
-    fy := f(y)
-    if rng.Float64()*fx < fy { // accept with the probability min(1, f(y)/f(x))
-        x, fx = y, fy
-        acc++
-    }
-    xs[k] = x
-}
-return xs, float64(acc) / float64(n)
-```
-
-The test is `rng.Float64()*fx < fy`, the test of step 3 with no division. The function $f$ may lack its constant.
+The same algorithm runs on the real line, with a density $f$ in place of $\pi$. From the state $x$, propose $y = x + w (2V' - 1)$, a uniform point in $[x - w, x + w]$. This proposal is symmetric: the density of $y$ given $x$ is $\frac1{2w}$ on $|y - x| \le w$, the same as the density of $x$ given $y$. Accept $y$ with the probability $\min(1, f(y) / f(x))$. The proof of @thm:metropolis-stationary with integrals in place of sums shows that $f$ is stationary: if $X_0$ has the density $f$, so has $X_1$. We use this without the proof.
 
 ::: example ex:sim-two-humps (A worked example: a density with two humps)
 Let $f(x) \propto e^{-(x - 2)^2/2} + e^{-(x + 2)^2/2}$, the mixture of $\mathcal N(-2, 1)$ and $\mathcal N(2, 1)$ with equal weights. Its mean is 0 and $\mathbb{E}[X^2] = 1 + 4 = 5$. The test of the package runs $2 \cdot 10^5$ steps from $x_0 = 0$ for three step sizes $w$, and drops the first 1000 states.
@@ -99,23 +74,7 @@ The states of a chain are dependent, so the standard error $s_n / \sqrt n$ of @d
 
 A simple remedy is the method of batch means. Cut the path of length $n$ into $b$ batches of length $n / b$, say $b = 20$. If the batches are much longer than the time that the chain needs to forget its state, their means are nearly independent. Then the standard error of the $b$ batch means, their sample standard deviation divided by $\sqrt b$, is an honest error bar. The function `BatchMeans` of the package computes it.
 
-```go file=examples/P1/sampling/sampling.go region=batch-means
-l := len(x) / b // the length of a batch
-m := make([]float64, b)
-for k := range m {
-    for _, v := range x[k*l : (k+1)*l] {
-        m[k] += v
-    }
-    m[k] /= float64(l)
-}
-e := estimate(m)
-e.N = b * l
-return e
-```
-
 For the runs of @ex:sim-two-humps, the naive standard error $s_n / \sqrt n$ is $0.0050$ for both step sizes. With 20 batches, the error bar is $0.0250$ for $w = 2.5$, five times larger, and $0.0957$ for $w = 0.5$, nineteen times larger. So the mean $0.145$ of the slow chain is within two of its honest standard errors of the true mean 0, and the naive error bar would call it a clear failure. The batch means of the slow chain swing between the two humps, and the error bar is wide, as it should be.
-
-Two more rules of practice follow from the example. First, the start matters at the beginning: a chain started in the tail spends its first steps on the way to the bulk, and these states are dropped as burn-in. Second, the step size matters. For a proposal with a random walk in high dimension, a rule of thumb from the theory of Gareth Roberts and others puts the best acceptance rate near $0.23$, and in one dimension near $0.44$.
 
 ::: pitfall pit:sim-mcmc-no-mixing (A chain that has not mixed)
 A chain can look settled and still be wrong. Move the humps of @ex:sim-two-humps to $-4$ and $4$, take $w = 0.5$ and start at $x_0 = 4$. In 100 runs of $10^4$ steps each, 88 runs never entered the left half of the line, and their histograms look like a good normal law around 4. Nothing in such a path shows the other hump. With $w = 2.5$, 99 of the 100 runs crossed. Run several chains from different starts, compare their averages, and prefer proposals that can cross the gaps between the regions of high density.

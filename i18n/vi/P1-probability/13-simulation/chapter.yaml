@@ -1,7 +1,7 @@
 title: Mô phỏng
 budget: 28
 concepts: [pseudorandom-generator, alias-table, rejection-sampler, monte-carlo-estimator, chi-squared-statistic]
-figures: [p1-darts, p1-inverse-transform, p1-alias-table, p1-rejection, p1-box-muller, p1-monte-carlo-error, p1-antithetic, p1-metropolis-trace, p1-qq-plot, p1-bad-generator]
+figures: [p1-darts, p1-inverse-transform, p1-alias-table, p1-rejection, p1-box-muller, p1-metropolis-trace, p1-qq-plot, p1-bad-generator]
 sources: [devroye1986, knuth1997, owen2013, robert2004, metropolis1949, metropolis1953, hastings1970, vonneumann1951, lehmer1951, marsaglia1968, matsumoto1998, oneill2014, box1958, marsaglia1964, marsaglia2000, walker1977, vose1991, pearson1900, kolmogorov1933b, lecuyer2007, buffon1777, meyn2009, levin2017]
 source: content/P1-probability/13-simulation/chapter.yaml
 source_hash: "54854ab2"
