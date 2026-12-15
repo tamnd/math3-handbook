@@ -3,7 +3,7 @@ title: Notes
 ---
 
 ::: note {for=history}
-Simon Stevin's booklet *La Thiende* of 1585 showed how to work with decimal fractions [@oconnor2004st]. Robert Norton put it into English in 1608, with the title *Disme, The Arts of Tenths or Decimal Arithmetike*. Stevin did not write a point. Later writers, among them Clavius and Napier, took up his notation, and it changed slowly into the decimals that we write today. With a point, the rule of this chapter is short: multiply as whole numbers, then count the digits after the point.
+Simon Stevin's booklet *De Thiende* of 1585 showed how to work with decimal fractions [@oconnor2004st]. Robert Norton put it into English in 1608, with the title *Disme, The Arts of Tenths or Decimal Arithmetike*. Stevin did not write a point. Later writers, among them Clavius and Napier, took up his notation, and it changed slowly into the decimals that we write today. With a point, the rule of this chapter is short: multiply as whole numbers, then count the digits after the point.
 :::
 
 ## Where this goes

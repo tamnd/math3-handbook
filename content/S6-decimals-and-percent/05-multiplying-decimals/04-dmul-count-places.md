@@ -8,7 +8,7 @@ Drawing small squares takes time. A rule gives the product of any two decimals i
 
 Look at these products. In each line, the digits are the digits of $23 \times 14 = 322$. Only the place of the point changes.
 
-| Product | Digits after the point in the factors | Product | Digits after the point in the product |
+| Multiplication | Digits after the point in the factors | Product | Digits after the point in the product |
 |---|---|---|---|
 | $23 \times 14$ | $0 + 0$ | 322 | 0 |
 | $2.3 \times 14$ | $1 + 0$ | 32.2 | 1 |
