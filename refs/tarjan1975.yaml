@@ -1,0 +1,12 @@
+key: tarjan1975
+type: article
+authors: [Robert Tarjan]
+title: Efficiency of a good but not linear set union algorithm
+journal: Journal of the ACM
+volume: 22
+number: 2
+year: 1975
+pages: 215-225
+doi: 10.1145/321879.321884
+open: false
+note: Shows that union-find with union by size and path compression takes time proportional to m alpha(m, n) for m operations, where alpha is a very slow inverse of Ackermann's function, and that this bound is sharp for this structure.

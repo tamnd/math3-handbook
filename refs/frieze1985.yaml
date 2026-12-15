@@ -1,0 +1,12 @@
+key: frieze1985
+type: article
+authors: [Alan M. Frieze]
+title: On the value of a random minimum spanning tree problem
+journal: Discrete Applied Mathematics
+volume: 10
+number: 1
+year: 1985
+pages: 47-56
+doi: 10.1016/0166-218X(85)90058-7
+open: false
+note: Proves that the minimum spanning tree of the complete graph with independent weights, uniform on [0, 1], has an expected weight that tends to zeta(3) = 1.202...

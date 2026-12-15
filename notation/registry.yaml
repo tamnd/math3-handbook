@@ -1266,6 +1266,9 @@ symbols:
     meaning: the torsion of a space curve at the parameter s
     concept: torsion
     volume: N2
+    local:
+      - meaning: the number of spanning trees of a graph
+        scope: D1
   # N2 Multivariable Calculus, Chapter 4
   - latex: '\partial_i f(.)'
     meaning: the partial derivative of f with respect to the i-th variable at a point

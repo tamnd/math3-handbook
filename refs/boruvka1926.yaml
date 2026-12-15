@@ -1,0 +1,10 @@
+key: boruvka1926
+type: article
+authors: [Otakar Borůvka]
+title: O jistém problému minimálním
+journal: Práce Moravské přírodovědecké společnosti
+volume: 3
+year: 1926
+pages: 37-58
+open: false
+note: In Czech, with a German summary. The first algorithm for the minimum spanning tree, made for an electrical network in Moravia; each component takes its lightest outgoing edge in each round.

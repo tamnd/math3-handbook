@@ -1,0 +1,5 @@
+title: Trees
+budget: 26
+concepts: [tree, forest, leaf, spanning-tree, minimum-spanning-tree, rooted-tree, pruefer-code]
+figures: [d1-trees-six, d1-tree-leaves, d1-spanning-tree, d1-cut-property, d1-kruskal-steps, d1-union-find, d1-pruefer, d1-cayley-counts]
+sources: [west2001, bondy2008, diestel2017, lovasz2003, kirchhoff1847, cayley1889, pruefer1918, boruvka1926, kruskal1956, prim1957, tarjan1975, frieze1985]

@@ -1,0 +1,10 @@
+key: cayley1889
+type: article
+authors: [Arthur Cayley]
+title: A theorem on trees
+journal: Quarterly Journal of Pure and Applied Mathematics
+volume: 23
+year: 1889
+pages: 376-378
+open: false
+note: States that there are n^(n-2) trees on n labelled vertices, with an argument for small n. Borchardt had found the same number in 1860 by determinants.

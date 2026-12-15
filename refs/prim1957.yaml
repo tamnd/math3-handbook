@@ -1,0 +1,12 @@
+key: prim1957
+type: article
+authors: [Robert C. Prim]
+title: Shortest connection networks and some generalizations
+journal: Bell System Technical Journal
+volume: 36
+number: 6
+year: 1957
+pages: 1389-1401
+doi: 10.1002/j.1538-7305.1957.tb01515.x
+open: false
+note: Grows one tree from a vertex and adds the lightest edge that leaves it at each step, for networks of telephone lines. Jarník had given the same algorithm in 1930.

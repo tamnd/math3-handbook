@@ -586,6 +586,65 @@
   home: D1/10-connectivity/06-hamiltonian-cycles
   prerequisites: [graph-cycle]
   mathlib: SimpleGraph.Walk.IsHamiltonianCycle
+# Chapter 11 Trees
+- id: tree
+  term:
+    en: tree
+    vi: cây
+  forms:
+    en: [trees]
+  home: D1/11-trees/01-trees-forests
+  prerequisites: [connected-graph, graph-cycle]
+  mathlib: SimpleGraph.IsTree
+- id: forest
+  term:
+    en: forest
+    vi: rừng
+  forms:
+    en: [forests, acyclic graph]
+  home: D1/11-trees/01-trees-forests
+  prerequisites: [graph-cycle]
+  mathlib: SimpleGraph.IsAcyclic
+- id: leaf
+  term:
+    en: leaf
+    vi: lá
+  forms:
+    en: [leaves]
+  home: D1/11-trees/02-leaves
+  prerequisites: [tree, vertex-degree]
+- id: spanning-tree
+  term:
+    en: spanning tree
+    vi: cây khung
+  forms:
+    en: [spanning trees]
+  home: D1/11-trees/03-spanning-trees
+  prerequisites: [tree, subgraph]
+- id: minimum-spanning-tree
+  term:
+    en: minimum spanning tree
+    vi: cây khung nhỏ nhất
+  forms:
+    en: [minimum spanning trees]
+  home: D1/11-trees/04-minimum-spanning-trees
+  prerequisites: [spanning-tree]
+- id: rooted-tree
+  term:
+    en: rooted tree
+    vi: cây có gốc
+  forms:
+    en: [rooted trees]
+  home: D1/11-trees/05-rooted-trees
+  prerequisites: [tree]
+- id: pruefer-code
+  term:
+    en: Prüfer code
+    vi: mã Prüfer
+  forms:
+    en: [Prüfer codes]
+  home: D1/11-trees/06-cayley-formula
+  prerequisites: [tree, leaf]
 # Chapter 13 Colorings and planar graphs
 - id: coloring
   term:

@@ -1,0 +1,10 @@
+key: pruefer1918
+type: article
+authors: [Heinz Prüfer]
+title: Neuer Beweis eines Satzes über Permutationen
+journal: Archiv der Mathematik und Physik
+volume: 27
+year: 1918
+pages: 142-144
+open: false
+note: Proves Cayley's formula with the code of a labelled tree as a word of length n - 2, the Prüfer code of Chapter 11. Volume 27 of the third series.

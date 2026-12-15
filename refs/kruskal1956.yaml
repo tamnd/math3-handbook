@@ -1,0 +1,12 @@
+key: kruskal1956
+type: article
+authors: [Joseph B. Kruskal]
+title: On the shortest spanning subtree of a graph and the traveling salesman problem
+journal: Proceedings of the American Mathematical Society
+volume: 7
+number: 1
+year: 1956
+pages: 48-50
+doi: 10.1090/S0002-9939-1956-0078686-7
+open: true
+note: Takes the edges from the lightest up and keeps each edge that closes no cycle, the algorithm of Chapter 11, and proves that it gives the unique minimum spanning tree when the weights are different.
