@@ -1,0 +1,5 @@
+title: "Which plan is cheaper? Models with lines"
+budget: 24
+concepts: [linear-model, break-even-point]
+figures: [s14-mdl-opening, s14-mdl-tank, s14-mdl-three, s14-mdl-profit, s14-mdl-pieces]
+sources: [kodaira1992c, rusczyk2007, wu2020, oconnor2003nc, sigler2002]

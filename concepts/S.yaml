@@ -3578,6 +3578,22 @@
   home: S14/09-trend-lines/02-trd-line
   prerequisites: [scatter-plot, slope-intercept-form]
 
+- id: linear-model
+  term:
+    en: linear model
+    vi: mô hình tuyến tính
+  forms:
+    en: [linear models]
+  home: S14/10-cheaper-plan/01-mdl-model
+  prerequisites: [model, linear-function]
+
+- id: break-even-point
+  term:
+    en: break-even point
+    vi: điểm hòa vốn
+  home: S14/10-cheaper-plan/03-mdl-profit
+  prerequisites: [linear-model, solution-of-system]
+
 # S15 Polynomials and Quadratic Equations
 - id: power
   term:
