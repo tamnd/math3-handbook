@@ -1,7 +1,7 @@
 ---
 title: Ma trận trực giao
 source: content/A1-linear-algebra/10-orthogonality/06-orthogonal-matrices.md
-source_hash: "77c3eeb2"
+source_hash: "756c0f43"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ Cho $Q$, $Q_1$ và $Q_2$ là các ma trận trực giao cỡ $n \times n$. Khi �
 
 ::: proof
 Theo @prop:transpose-product, $(Q_1Q_2)^{\mathsf T}(Q_1Q_2) = Q_2^{\mathsf T}Q_1^{\mathsf T}Q_1Q_2 = Q_2^{\mathsf T}Q_2 = I$. Với nghịch đảo, $(Q^{\mathsf T})^{\mathsf T}Q^{\mathsf T} = QQ^{\mathsf T} = I$ theo điều 2 của @prop:orthogonal-matrix. Với định thức, @thm:det-product và @prop:det-transpose cho $1 = \det I = \det(Q^{\mathsf T}Q) = \det Q^{\mathsf T} \det Q = (\det Q)^2$.
+:::
+
+::: lean prop:orth-matrix-group
 :::
 
 Chương 7 hiểu $|\det A|$ là hệ số mà $A$ nhân vào thể tích. Một ma trận trực giao giữ nguyên độ dài và góc, nên nó biến hình lập phương đơn vị thành một hình lập phương đơn vị, và hệ số này bằng 1. Dấu cho biết $Q$ giữ nguyên định hướng ($\det Q = 1$) hay lật ngược nó ($\det Q = -1$).

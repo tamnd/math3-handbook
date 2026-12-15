@@ -1,7 +1,7 @@
 ---
 title: Phần bù trực giao
 source: content/A1-linear-algebra/10-orthogonality/03-complements.md
-source_hash: "7d7a96ca"
+source_hash: "859f7ac2"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,6 +75,9 @@ $$ \dim W^{\perp} = \dim N(A) = n - \operatorname{rank} A = n - k . $$
 Tổng $W + W^{\perp}$ là tổng trực tiếp theo @thm:direct-sum-criterion, vì $W \cap W^{\perp} = \{\mathbf{0}\}$. Theo @thm:dimension-of-sum, $\dim(W + W^{\perp}) = \dim W + \dim W^{\perp} - \dim(W \cap W^{\perp}) = k + (n - k) - 0 = n$, và $W + W^{\perp} = \mathbb{R}^n$ theo @prop:subspace-dimension.
 
 Với khẳng định cuối, mỗi $\mathbf{w}$ thuộc $W$ trực giao với mọi vectơ của $W^{\perp}$, nên $W \subseteq (W^{\perp})^{\perp}$. Khẳng định thứ hai áp dụng cho $W^{\perp}$ cho $\dim (W^{\perp})^{\perp} = n - (n - k) = k = \dim W$. Theo @prop:subspace-dimension, một không gian con của $(W^{\perp})^{\perp}$ có cùng số chiều thì bằng chính nó.
+:::
+
+::: lean thm:complement
 :::
 
 Chứng minh dùng tích vô hướng trên $\mathbb{R}^n$ để biến $W^{\perp}$ thành một không gian null. @cor:orth-complement-any của @sec:gram-schmidt chứng minh cùng ba khẳng định đó trong mọi không gian tích trong hữu hạn chiều, với một cơ sở trực chuẩn thay cho ma trận. Trong một không gian vô hạn chiều, khẳng định thứ ba có thể sai; tập A2 sẽ gặp điều này.

@@ -87,6 +87,9 @@ $$ \lVert \mathbf{b} - \mathbf{w} \rVert^2 = \lVert \mathbf{b} - \mathbf{p} \rVe
 So $\lVert \mathbf{b} - \mathbf{w} \rVert > \lVert \mathbf{b} - \mathbf{p} \rVert$ for each $\mathbf{w} \neq \mathbf{p}$ in $W$: the projection is the one point of $W$ nearest to $\mathbf{b}$.
 :::
 
+::: lean thm:best-approximation
+:::
+
 @fig:best-approximation shows the right triangle of the proof.
 
 ::: proof

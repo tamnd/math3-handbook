@@ -1,7 +1,7 @@
 ---
 title: Tích trong
 source: content/A1-linear-algebra/10-orthogonality/01-inner-products.md
-source_hash: "3768b5e3"
+source_hash: "e0cfb6b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,6 +82,9 @@ $$ \lVert \mathbf{v} \rVert^2 = t^2 \lVert \mathbf{u} \rVert^2 + \lVert \mathbf{
 Nhân với $\lVert \mathbf{u} \rVert^2$ rồi lấy căn bậc hai. Dấu bằng xảy ra khi và chỉ khi $\mathbf{r} = \mathbf{0}$, tức là khi $\mathbf{v} = t\mathbf{u}$. Ngược lại, nếu $\mathbf{v} = c\mathbf{u}$ thì cả hai vế bằng $|c| \, \lVert \mathbf{u} \rVert^2$; còn nếu $\mathbf{u} = c\mathbf{v}$ với $\mathbf{u} \neq \mathbf{0}$ thì $c \neq 0$ và $\mathbf{v} = c^{-1}\mathbf{u}$.
 
 Với bất đẳng thức tam giác, @prop:orth-pythagoras và phần thứ nhất cho $\lVert \mathbf{u} + \mathbf{v} \rVert^2 \le \lVert \mathbf{u} \rVert^2 + 2\lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert + \lVert \mathbf{v} \rVert^2 = (\lVert \mathbf{u} \rVert + \lVert \mathbf{v} \rVert)^2$.
+:::
+
+::: lean thm:orth-cauchy-schwarz
 :::
 
 Vậy với $\mathbf{u}$ và $\mathbf{v}$ khác không, thương $\langle \mathbf{u}, \mathbf{v} \rangle / (\lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert)$ nằm giữa $-1$ và $1$, và nó là cosin của đúng một [[angle]] $\theta$ trong $[0, \pi]$, như trong @def:angle. Với $f = 1$ và $g = x$ trên $[0, 1]$,

@@ -80,6 +80,9 @@ Multiply by $\lVert \mathbf{u} \rVert^2$ and take square roots. Equality holds e
 For the triangle inequality, @prop:orth-pythagoras and the first part give $\lVert \mathbf{u} + \mathbf{v} \rVert^2 \le \lVert \mathbf{u} \rVert^2 + 2\lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert + \lVert \mathbf{v} \rVert^2 = (\lVert \mathbf{u} \rVert + \lVert \mathbf{v} \rVert)^2$.
 :::
 
+::: lean thm:orth-cauchy-schwarz
+:::
+
 So for nonzero $\mathbf{u}$ and $\mathbf{v}$ the quotient $\langle \mathbf{u}, \mathbf{v} \rangle / (\lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert)$ lies between $-1$ and $1$, and it is the cosine of exactly one [[angle]] $\theta$ in $[0, \pi]$, as in @def:angle. For $f = 1$ and $g = x$ on $[0, 1]$,
 $$ \cos \theta = \frac{1/2}{1 \cdot (1/\sqrt3)} = \frac{\sqrt3}{2}, \qquad \theta = 30^\circ . $$
 The angle between two functions has no picture of its own, but it obeys every law of angles in the plane, because any two vectors span a space of dimension at most 2.

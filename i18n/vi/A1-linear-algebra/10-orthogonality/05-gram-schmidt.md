@@ -1,7 +1,7 @@
 ---
 title: Quá trình Gram-Schmidt
 source: content/A1-linear-algebra/10-orthogonality/05-gram-schmidt.md
-source_hash: "9d1cba82"
+source_hash: "c5e0ae0c"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ Vậy $\mathbf{q}_j$ trực giao với $\mathbf{q}_1, \dots, \mathbf{q}_{j-1}$, 
 Về các bao tuyến tính: $\mathbf{q}_j = (\mathbf{a}_j - \sum_{i<j} r_{ij}\mathbf{q}_i)/r_{jj}$ là một tổ hợp của $\mathbf{a}_j$ và các vectơ của $S$, nên nó thuộc $\operatorname{span}(\mathbf{a}_1, \dots, \mathbf{a}_j)$. Ngược lại, $\mathbf{a}_j = r_{1j}\mathbf{q}_1 + \dots + r_{j-1,j}\mathbf{q}_{j-1} + r_{jj}\mathbf{q}_j$ thuộc $\operatorname{span}(\mathbf{q}_1, \dots, \mathbf{q}_j)$. Mỗi bao tuyến tính chứa các vectơ của bao tuyến tính kia, nên hai bao tuyến tính bằng nhau.
 :::
 
+::: lean thm:gram-schmidt
+:::
+
 Chứng minh cho thấy nhiều hơn phát biểu: quá trình còn phát hiện được sự phụ thuộc tuyến tính. Nếu các vectơ đầu vào phụ thuộc tuyến tính thì có một $\mathbf{v}_j$ bằng $\mathbf{0}$, và chỉ số $j$ nhỏ nhất như vậy ứng với vectơ $\mathbf{a}_j$ đầu tiên nằm trong bao tuyến tính của các vectơ đứng trước nó.
 
 ::: corollary cor:orth-basis-exists (Cơ sở trực chuẩn tồn tại)
@@ -102,6 +105,9 @@ Cho $A$ là một ma trận cỡ $m \times n$ có các cột độc lập tuyế
 @thm:gram-schmidt cho $Q$ có các cột trực chuẩn và các số $r_{ij}$ với $i \le j$, trong đó $r_{jj} > 0$, và đẳng thức ở trên cho $A = QR$.
 
 Về tính duy nhất, cho $A = QR$ là một phân tích như vậy, với các cột $\mathbf{q}_j$ của $Q$. Ta chứng minh bằng quy nạp theo $j$ rằng cột $j$ của $Q$ và của $R$ trùng với các cột do quá trình tạo ra. Cột $j$ của $A = QR$ nói rằng $\mathbf{a}_j = \sum_{i \le j} r_{ij}\mathbf{q}_i$. Giả sử $\mathbf{q}_1, \dots, \mathbf{q}_{j-1}$ là các vectơ của quá trình. Tích vô hướng với $\mathbf{q}_i$, $i < j$, cho $r_{ij} = \mathbf{a}_j \cdot \mathbf{q}_i$, chính là số ở bước 5. Khi đó $r_{jj}\mathbf{q}_j = \mathbf{a}_j - \sum_{i<j} r_{ij}\mathbf{q}_i = \mathbf{v}_j$. Một vectơ đơn vị $\mathbf{q}_j$ và một số $r_{jj} > 0$ với $r_{jj}\mathbf{q}_j = \mathbf{v}_j$ buộc phải là $r_{jj} = \lVert \mathbf{v}_j \rVert$ và $\mathbf{q}_j = \mathbf{v}_j / \lVert \mathbf{v}_j \rVert$.
+:::
+
+::: lean thm:qr
 :::
 
 ::: example ex:orth-qr (Phân tích QR của ví dụ)

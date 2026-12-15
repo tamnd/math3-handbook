@@ -1,7 +1,7 @@
 ---
 title: Cơ sở trực chuẩn
 source: content/A1-linear-algebra/10-orthogonality/02-orthonormal-bases.md
-source_hash: "f09cb589"
+source_hash: "61be3a91"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,6 +76,9 @@ $$ \langle \mathbf{v}, \mathbf{w} \rangle = a_1 b_1 + \dots + a_n b_n \quad\text
 
 ::: proof
 Khai triển theo tính tuyến tính ở từng vị trí: $\langle \mathbf{v}, \mathbf{w} \rangle = \sum_i \sum_j a_i b_j \langle \mathbf{q}_i, \mathbf{q}_j \rangle$. Theo @eq:orth-orthonormal, chỉ còn lại các số hạng với $i = j$, và mỗi số hạng đó bằng $a_i b_i$. Đặt $\mathbf{w} = \mathbf{v}$ để được công thức thứ hai.
+:::
+
+::: lean prop:orth-parseval
 :::
 
 Với $\mathbf{v} = (2, 1)$ ở trên, $\lVert \mathbf{v} \rVert^2 = 2^2 + (-1)^2 = 5$, cũng bằng $2^2 + 1^2$ trong cơ sở chính tắc. Công thức @eq:orth-parseval là định lý Pythagoras với $n$ cạnh trực giao. Nó sai trong một cơ sở không trực chuẩn: trong cơ sở $(1, 0)$, $(1, 1)$, vectơ $(0, 1)$ có các tọa độ $-1$ và $1$, và $(-1)^2 + 1^2 = 2 \neq 1$.

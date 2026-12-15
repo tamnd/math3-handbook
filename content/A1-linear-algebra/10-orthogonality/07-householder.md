@@ -21,6 +21,9 @@ Let $H$ be the Householder reflection with the normal $\mathbf{v}$. Then $H^{\ma
 Write $P = \mathbf{v}\mathbf{v}^{\mathsf T}/\mathbf{v}^{\mathsf T}\mathbf{v}$, so $H = I - 2P$. Then $P^{\mathsf T} = P$ and $P^2 = P$, as for each projection matrix (@prop:orth-projection-matrix). So $H^{\mathsf T} = H$, and $H^2 = I - 4P + 4P^2 = I$. Next, $P\mathbf{v} = \mathbf{v}(\mathbf{v}^{\mathsf T}\mathbf{v})/(\mathbf{v}^{\mathsf T}\mathbf{v}) = \mathbf{v}$, so $H\mathbf{v} = \mathbf{v} - 2\mathbf{v} = -\mathbf{v}$. If $\mathbf{v}^{\mathsf T}\mathbf{w} = 0$, then $P\mathbf{w} = \mathbf{0}$ and $H\mathbf{w} = \mathbf{w}$.
 :::
 
+::: lean prop:orth-householder
+:::
+
 A reflection can send a vector to any other vector of the same length. The mirror is the plane halfway between them.
 
 ::: proposition prop:orth-householder-target (A reflection to a given vector)

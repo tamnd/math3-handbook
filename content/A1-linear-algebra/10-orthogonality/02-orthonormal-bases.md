@@ -74,6 +74,9 @@ $$ \langle \mathbf{v}, \mathbf{w} \rangle = a_1 b_1 + \dots + a_n b_n \quad\text
 Expand by linearity in each slot: $\langle \mathbf{v}, \mathbf{w} \rangle = \sum_i \sum_j a_i b_j \langle \mathbf{q}_i, \mathbf{q}_j \rangle$. By @eq:orth-orthonormal only the terms with $i = j$ are left, and each of them is $a_i b_i$. Put $\mathbf{w} = \mathbf{v}$ for the second formula.
 :::
 
+::: lean prop:orth-parseval
+:::
+
 For $\mathbf{v} = (2, 1)$ above, $\lVert \mathbf{v} \rVert^2 = 2^2 + (-1)^2 = 5$, which is also $2^2 + 1^2$ in the standard basis. The formula @eq:orth-parseval is Pythagoras with $n$ orthogonal sides. It is false in a basis that is not orthonormal: in the basis $(1, 0)$, $(1, 1)$ the vector $(0, 1)$ has the coordinates $-1$ and $1$, and $(-1)^2 + 1^2 = 2 \neq 1$.
 
 ## Matrices with orthonormal columns

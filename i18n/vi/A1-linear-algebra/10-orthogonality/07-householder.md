@@ -1,7 +1,7 @@
 ---
 title: Phép phản xạ Householder
 source: content/A1-linear-algebra/10-orthogonality/07-householder.md
-source_hash: "ebd43382"
+source_hash: "282db2d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Cho $H$ là phép phản xạ Householder với pháp tuyến $\mathbf{v}$. Khi 
 
 ::: proof
 Đặt $P = \mathbf{v}\mathbf{v}^{\mathsf T}/\mathbf{v}^{\mathsf T}\mathbf{v}$, khi đó $H = I - 2P$. Như mọi ma trận chiếu (@prop:orth-projection-matrix), $P^{\mathsf T} = P$ và $P^2 = P$. Do đó $H^{\mathsf T} = H$, và $H^2 = I - 4P + 4P^2 = I$. Tiếp theo, $P\mathbf{v} = \mathbf{v}(\mathbf{v}^{\mathsf T}\mathbf{v})/(\mathbf{v}^{\mathsf T}\mathbf{v}) = \mathbf{v}$, nên $H\mathbf{v} = \mathbf{v} - 2\mathbf{v} = -\mathbf{v}$. Nếu $\mathbf{v}^{\mathsf T}\mathbf{w} = 0$ thì $P\mathbf{w} = \mathbf{0}$ và $H\mathbf{w} = \mathbf{w}$.
+:::
+
+::: lean prop:orth-householder
 :::
 
 Một phép phản xạ có thể đưa một vectơ tới bất kỳ vectơ nào khác có cùng độ dài. Tấm gương là mặt phẳng nằm chính giữa hai vectơ đó.

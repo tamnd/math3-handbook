@@ -55,6 +55,9 @@ So $\mathbf{q}_j$ is orthogonal to $\mathbf{q}_1, \dots, \mathbf{q}_{j-1}$, and 
 For the spans: $\mathbf{q}_j = (\mathbf{a}_j - \sum_{i<j} r_{ij}\mathbf{q}_i)/r_{jj}$ is a combination of $\mathbf{a}_j$ and of vectors of $S$, so it lies in $\operatorname{span}(\mathbf{a}_1, \dots, \mathbf{a}_j)$. Conversely, $\mathbf{a}_j = r_{1j}\mathbf{q}_1 + \dots + r_{j-1,j}\mathbf{q}_{j-1} + r_{jj}\mathbf{q}_j$ lies in $\operatorname{span}(\mathbf{q}_1, \dots, \mathbf{q}_j)$. Each span contains the vectors of the other, so the two spans are equal.
 :::
 
+::: lean thm:gram-schmidt
+:::
+
 The proof shows more than the statement: the process can also detect dependence. If the input vectors are dependent, some $\mathbf{v}_j$ is $\mathbf{0}$, and the first such $j$ is the first $\mathbf{a}_j$ that lies in the span of the vectors before it.
 
 ::: corollary cor:orth-basis-exists (Orthonormal bases exist)
@@ -98,6 +101,9 @@ Let $A$ be an $m \times n$ matrix with linearly independent columns. Then there 
 @thm:gram-schmidt gives $Q$ with orthonormal columns and the numbers $r_{ij}$ for $i \le j$, with $r_{jj} > 0$, and the equation above gives $A = QR$.
 
 For uniqueness, let $A = QR$ be such a factorization, with columns $\mathbf{q}_j$ of $Q$. We show by induction on $j$ that column $j$ of $Q$ and of $R$ are the ones of the process. Column $j$ of $A = QR$ says $\mathbf{a}_j = \sum_{i \le j} r_{ij}\mathbf{q}_i$. Suppose $\mathbf{q}_1, \dots, \mathbf{q}_{j-1}$ are the vectors of the process. The dot product with $\mathbf{q}_i$ for $i < j$ gives $r_{ij} = \mathbf{a}_j \cdot \mathbf{q}_i$, the number of step 5. Then $r_{jj}\mathbf{q}_j = \mathbf{a}_j - \sum_{i<j} r_{ij}\mathbf{q}_i = \mathbf{v}_j$. A unit vector $\mathbf{q}_j$ and a number $r_{jj} > 0$ with $r_{jj}\mathbf{q}_j = \mathbf{v}_j$ must be $r_{jj} = \lVert \mathbf{v}_j \rVert$ and $\mathbf{q}_j = \mathbf{v}_j / \lVert \mathbf{v}_j \rVert$.
+:::
+
+::: lean thm:qr
 :::
 
 ::: example ex:orth-qr (The QR factorization of the example)

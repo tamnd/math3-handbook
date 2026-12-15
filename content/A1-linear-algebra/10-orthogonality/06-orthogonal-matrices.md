@@ -51,6 +51,9 @@ Let $Q$, $Q_1$ and $Q_2$ be orthogonal $n \times n$ matrices. Then $Q_1Q_2$ and 
 $(Q_1Q_2)^{\mathsf T}(Q_1Q_2) = Q_2^{\mathsf T}Q_1^{\mathsf T}Q_1Q_2 = Q_2^{\mathsf T}Q_2 = I$, by @prop:transpose-product. For the inverse, $(Q^{\mathsf T})^{\mathsf T}Q^{\mathsf T} = QQ^{\mathsf T} = I$ by part 2 of @prop:orthogonal-matrix. For the determinant, @thm:det-product and @prop:det-transpose give $1 = \det I = \det(Q^{\mathsf T}Q) = \det Q^{\mathsf T} \det Q = (\det Q)^2$.
 :::
 
+::: lean prop:orth-matrix-group
+:::
+
 Chapter 7 read $|\det A|$ as the factor by which $A$ scales volumes. An orthogonal matrix keeps lengths and angles, so it keeps the unit cube a unit cube, and the factor is 1. The sign tells whether $Q$ keeps the orientation ($\det Q = 1$) or turns it over ($\det Q = -1$).
 
 ## The plane

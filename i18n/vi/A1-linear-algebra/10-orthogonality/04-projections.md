@@ -1,7 +1,7 @@
 ---
 title: Phép chiếu trực giao
 source: content/A1-linear-algebra/10-orthogonality/04-projections.md
-source_hash: "335a5b77"
+source_hash: "18121a82"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,6 +89,9 @@ Ma trận $I - P$ bằng $\mathbf{n}\mathbf{n}^{\mathsf T}/3$ với $\mathbf{n} 
 Cho $W$ là một không gian con của không gian tích trong $V$, cho $\mathbf{b}$ thuộc $V$, và cho $\mathbf{p}$ là hình chiếu trực giao của $\mathbf{b}$ lên $W$. Khi đó với mọi $\mathbf{w}$ thuộc $W$,
 $$ \lVert \mathbf{b} - \mathbf{w} \rVert^2 = \lVert \mathbf{b} - \mathbf{p} \rVert^2 + \lVert \mathbf{p} - \mathbf{w} \rVert^2 . $$
 Do đó $\lVert \mathbf{b} - \mathbf{w} \rVert > \lVert \mathbf{b} - \mathbf{p} \rVert$ với mọi $\mathbf{w} \neq \mathbf{p}$ thuộc $W$: hình chiếu là điểm duy nhất của $W$ gần $\mathbf{b}$ nhất.
+:::
+
+::: lean thm:best-approximation
 :::
 
 @fig:best-approximation vẽ tam giác vuông trong chứng minh.

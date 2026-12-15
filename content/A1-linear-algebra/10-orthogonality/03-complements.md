@@ -73,6 +73,9 @@ The sum $W + W^{\perp}$ is direct by @thm:direct-sum-criterion, since $W \cap W^
 For the last claim, each $\mathbf{w}$ in $W$ is orthogonal to each vector of $W^{\perp}$, so $W \subseteq (W^{\perp})^{\perp}$. The second claim applied to $W^{\perp}$ gives $\dim (W^{\perp})^{\perp} = n - (n - k) = k = \dim W$. A subspace of $(W^{\perp})^{\perp}$ with the same dimension is all of it, by @prop:subspace-dimension.
 :::
 
+::: lean thm:complement
+:::
+
 The proof uses the dot product on $\mathbb{R}^n$ to turn $W^{\perp}$ into a null space. @cor:orth-complement-any of @sec:gram-schmidt proves the same three claims in each finite-dimensional inner product space, with an orthonormal basis in place of the matrix. In a space of infinite dimension the third claim can fail; A2 meets this.
 
 With $W = C(A^{\mathsf T})$, the theorem says that $N(A)$ and $C(A^{\mathsf T})$ split $\mathbb{R}^n$, and that the row space is the complement of the null space: $C(A^{\mathsf T}) = N(A)^{\perp}$. Each $\mathbf{x}$ in $\mathbb{R}^n$ is $\mathbf{x}_r + \mathbf{x}_n$ with $\mathbf{x}_r$ in the row space and $\mathbf{x}_n$ in the null space, and $A\mathbf{x} = A\mathbf{x}_r$. In the same way $\mathbb{R}^m = C(A) \oplus N(A^{\mathsf T})$. This is the promise of Chapter 5, and the picture of @fig:four-subspaces now has right angles in it.
