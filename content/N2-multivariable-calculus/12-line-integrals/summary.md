@@ -15,8 +15,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $ds$ | the arc length element of a curve, as in $\int_{\gamma} f \, ds$, the line integral of $f$ along $\gamma$ with respect to arc length | @sec:li-integrals |
-| $d\mathbf{r}$ | the vector line element of a curve, as in $\int_{\gamma} \mathbf{F} \cdot d\mathbf{r}$, the line integral of the vector field $\mathbf{F}$ along $\gamma$ | @sec:li-integrals |
+| $ds$ | the arc length element of a curve, the speed times dt | @sec:li-integrals |
+| $d\mathbf{r}$ | the vector line element of a curve, the velocity times dt | @sec:li-integrals |
 | $\oint$ | a line integral along a closed curve | @sec:li-reparametrization |
-| $\mathbf{A}$ | the angle field $(-y, x)/(x^2 + y^2)$ on the punctured plane | @sec:li-winding |
-| $w(\gamma, \mathbf{p})$ | the winding number of the closed curve $\gamma$ around the point $\mathbf{p}$ | @sec:li-winding |
+| $\mathbf{A}$ | the angle field (-y, x)/(x^2 + y^2) on the plane without the origin | @sec:li-winding |
+| $w(\gamma, \mathbf{p})$ | the winding number of a closed curve around a point | @sec:li-winding |
