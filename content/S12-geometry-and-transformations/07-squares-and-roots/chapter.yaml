@@ -1,0 +1,5 @@
+title: Squares and square roots
+budget: 22
+concepts: [square-root, cube-root]
+figures: [s12-sqr-opening, s12-sqr-area, s12-sqr-negative, s12-sqr-fraction, s12-sqr-bigger, s12-sqr-exists, s12-sqr-machine, s12-sqr-abs, s12-sqr-between, s12-sqr-squeeze, s12-sqr-product, s12-sqr-sum-not, s12-sqr-equation, s12-sqr-cubes, s12-sqr-cube-graph]
+sources: [oconnor2000z, oconnor2000py, oconnor2003nc, oconnor1999m, heath1921v1, cajori1928, mathlib2026, rusczyk2011, kodaira1992b, jacobs1979]

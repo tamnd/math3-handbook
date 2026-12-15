@@ -479,6 +479,14 @@ symbols:
   # S12 Chapter 6
 
   # S12 Chapter 7
+  - latex: '\sqrt{a}'
+    meaning: the square root of a number a >= 0, the number >= 0 whose square is a
+    concept: square-root
+    volume: S12
+  - latex: '\sqrt[3]{a}'
+    meaning: the cube root of a number a, the number whose cube is a
+    concept: cube-root
+    volume: S12
 
   # S12 Chapter 8
 
@@ -592,10 +600,6 @@ symbols:
   - latex: 'a^{-n}'
     meaning: the power of a nonzero number a with the negative exponent -n, equal to 1/a^n
     concept: negative-exponent
-    volume: S15
-  - latex: '\sqrt{a}'
-    meaning: the square root of a number a >= 0, the number >= 0 whose square is a
-    concept: surd
     volume: S15
   - latex: '\pm'
     meaning: plus or minus, for the two numbers with + and with -

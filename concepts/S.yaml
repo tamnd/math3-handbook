@@ -3491,6 +3491,23 @@
 # S12 Chapter 6
 
 # S12 Chapter 7
+- id: square-root
+  term:
+    en: square root
+    vi: căn bậc hai
+  forms:
+    en: [square roots]
+  home: S12/07-squares-and-roots/02-sqr-roots
+  prerequisites: [square-number, power-of-number]
+  mathlib: Real.sqrt
+- id: cube-root
+  term:
+    en: cube root
+    vi: căn bậc ba
+  forms:
+    en: [cube roots]
+  home: S12/07-squares-and-roots/05-sqr-cubes
+  prerequisites: [square-root, volume]
 
 # S12 Chapter 8
 
