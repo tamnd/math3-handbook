@@ -1,7 +1,7 @@
 ---
 title: Chia để trị
 source: content/D1-discrete-mathematics/16-asymptotics/05-master-theorem.md
-source_hash: "ae45c5fe"
+source_hash: "2485f21a"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,9 +66,7 @@ Cho $T(n)$ được định nghĩa với mọi $n \ge 1$ và không giảm, và 
 :::
 
 ::: proof
-Gọi $g$ là hàm trong kết luận: $n^d$, hoặc $n^d \log_b n$, hoặc $a^{\log_b n}$. Mỗi hàm này đều không giảm, và việc nhân $n$ với $b$ nhân $g(n)$ với không quá một hằng số $M$: với $b^d$, với không quá $2 b^d$ khi $n \ge b$, hoặc với $a$. Cho $b^k \le n < b^{k+1}$ với $k \ge 1$. Định lý cho $c_1$ và $C_1$ với $c_1 g(b^j) \le T(b^j) \le C_1 g(b^j)$ với mọi $j \ge 1$. Khi đó
-$$ T(n) \le T(b^{k+1}) \le C_1 \, g(b^{k+1}) \le C_1 M \, g(b^k) \le C_1 M \, g(n) , $$
-và theo cách tương tự $T(n) \ge T(b^k) \ge c_1 g(b^k) \ge (c_1/M) \, g(b^{k+1}) \ge (c_1/M) \, g(n)$.
+Chứng minh được để lại cho @exr:asy-master-all-n.
 :::
 
 Trong thực tế, bạn thường kiểm tra trực tiếp từ thuật toán rằng $T$ không giảm. Chẳng hạn, với tìm kiếm nhị phân, một đầu vào lớn hơn không bao giờ cần ít bước hơn trong trường hợp xấu nhất, vì khoảng của một danh sách dài hơn không bao giờ ngắn hơn. Với sắp xếp trộn, Mục 4 đã cho một cận với mọi $n$ mà không cần hệ quả này.

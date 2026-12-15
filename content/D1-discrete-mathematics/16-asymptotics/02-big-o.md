@@ -69,13 +69,7 @@ Let $f_1(n) = O(g_1(n))$ and $f_2(n) = O(g_2(n))$, and let $a$ be a real number.
 :::
 
 ::: proof
-Let $|f_1(n)| \le C_1 |g_1(n)|$ for $n \ge n_1$, and $|f_2(n)| \le C_2 |g_2(n)|$ for $n \ge n_2$. Let $N = \max(n_1, n_2)$.
-
-1. $|a f_1(n)| \le (|a| + 1) C_1 |g_1(n)|$ for $n \ge n_1$. We use $|a| + 1$ and not $|a|$, since the constant must be positive.
-2. By the triangle inequality, $|f_1(n) + f_2(n)| \le C_1 |g_1(n)| + C_2 |g_2(n)| \le \max(C_1, C_2) (|g_1(n)| + |g_2(n)|)$ for $n \ge N$. If also $|g_1(n)| \le |g_2(n)|$, the right side is at most $2 \max(C_1, C_2) |g_2(n)|$.
-3. $|f_1(n) f_2(n)| \le C_1 C_2 |g_1(n) g_2(n)|$ for $n \ge N$.
-4. Let $|g_1(n)| \le C_3 |h(n)|$ for $n \ge n_3$. Then $|f_1(n)| \le C_1 C_3 |h(n)|$ for $n \ge \max(n_1, n_3)$.
-5. $\bigl| \sum_{k=1}^{n} u(k) \bigr| \le \sum_{k=1}^{n} |u(k)| \le C \sum_{k=1}^{n} v(k)$ for all $n \ge 1$, and the right side is nonnegative.
+We leave the proof to @exr:asy-big-o-rules.
 :::
 
 Rule 2 says that in a sum the largest term wins. Rule 3 says that $O$ goes through products. Rule 4 says that bounds can be chained. Rule 5 lets you bound a loop term by term, but note that the constant $C$ must be the same for all $k$.

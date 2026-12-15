@@ -81,6 +81,16 @@ At the start $D(s) = 0$. Finishing $s$ gives $D(a) = 7$, $D(b) = 2$, $D(c) = 6$,
 The tree of shortest paths has the edges $sb$, $ba$, $sc$ and $ad$.
 :::
 
+::: solution exr:asy-big-o-rules
+Let $|f_1(n)| \le C_1 |g_1(n)|$ for $n \ge n_1$, and $|f_2(n)| \le C_2 |g_2(n)|$ for $n \ge n_2$. Let $N = \max(n_1, n_2)$.
+
+1. $|a f_1(n)| \le (|a| + 1) C_1 |g_1(n)|$ for $n \ge n_1$. We use $|a| + 1$ and not $|a|$, since the constant must be positive.
+2. By the triangle inequality, $|f_1(n) + f_2(n)| \le C_1 |g_1(n)| + C_2 |g_2(n)| \le \max(C_1, C_2) (|g_1(n)| + |g_2(n)|)$ for $n \ge N$. If also $|g_1(n)| \le |g_2(n)|$, the right side is at most $2 \max(C_1, C_2) |g_2(n)|$.
+3. $|f_1(n) f_2(n)| \le C_1 C_2 |g_1(n) g_2(n)|$ for $n \ge N$.
+4. Let $|g_1(n)| \le C_3 |h(n)|$ for $n \ge n_3$. Then $|f_1(n)| \le C_1 C_3 |h(n)|$ for $n \ge \max(n_1, n_3)$.
+5. $\bigl| \sum_{k=1}^{n} u(k) \bigr| \le \sum_{k=1}^{n} |u(k)| \le C \sum_{k=1}^{n} v(k)$ for all $n \ge 1$, and the right side is nonnegative.
+:::
+
 ::: solution exr:asy-binary-cost
 1. If $x < a_0$, then $a_{\mathit{mid}} > x$ in every round, so the round sets $\mathit{hi} = \mathit{mid}$, and the new length is the left part, $\lfloor L/2 \rfloor$. So the lengths are $n, \lfloor n/2 \rfloor, \lfloor n/4 \rfloor, \dots$, and round $t + 1$ takes place exactly when $\lfloor n / 2^t \rfloor \ge 1$, that is, $2^t \le n$. These are the rounds for $t = 0, 1, \dots, \lfloor \log_2 n \rfloor$, so there are $\lfloor \log_2 n \rfloor + 1$ rounds. With @prop:asy-binary-search, $R(n) = \lfloor \log_2 n \rfloor + 1$.
 2. If $L = 2^j - 1$ with $j \ge 1$, then $h = \lfloor L/2 \rfloor = 2^{j-1} - 1$, and the right part has the length $L - h - 1 = 2^{j-1} - 1$ as well. A search for a number not in the list never returns early. So the lengths are $2^k - 1, 2^{k-1} - 1, \dots, 1, 0$, and the search takes exactly $k$ rounds.
@@ -91,6 +101,12 @@ The tree of shortest paths has the edges $sb$, $ba$, $sc$ and $ad$.
 Before the first test, $j = i$, the first part is $a_0, \dots, a_{i-1} = b_0, \dots, b_{i-1}$, and the second part is empty. Suppose the invariant holds and the test succeeds, so $j > 0$ and $a_{j-1} = b_{j-1} > x$. Line 4 writes $b_{j-1}$ into position $j$ and lowers $j$ by 1. With the new value $j' = j - 1$, the positions $0, \dots, j' - 1$ are unchanged and hold $b_0, \dots, b_{j'-1}$. The positions $j' + 1, \dots, i$ hold $b_{j'}, b_{j'+1}, \dots, b_{i-1}$, and $b_{j'} > x$ by the test, so the invariant holds again.
 
 The loop stops, since $j$ goes down by 1 in each pass and the test fails for $j = 0$. When it stops, $j = 0$ or $a_{j-1} = b_{j-1} \le x$. In the second case, all of $b_0 \le \dots \le b_{j-1}$ are at most $x$, since the $b$'s are sorted. Line 5 puts $x$ at position $j$, so the list $a_0, \dots, a_i$ becomes $b_0, \dots, b_{j-1}, x, b_j, \dots, b_{i-1}$. It is sorted, since $b_{j-1} \le x < b_j$, and it holds the old elements and $x$.
+:::
+
+::: solution exr:asy-merge-proof
+The invariant of the loop is: the output consists of $x_0, \dots, x_{i-1}$ and $y_0, \dots, y_{j-1}$, it is sorted, and its last element is at most $x_i$ (if $i < p$) and at most $y_j$ (if $j < q$). It holds at the start, with an empty output. Suppose that $x_i \le y_j$, so the algorithm appends $x_i$. The output stays sorted, since its last element was at most $x_i$. The new last element $x_i$ is at most $x_{i+1}$, since $x$ is sorted, and at most $y_j$. The case $x_i > y_j$ is the same with the roles exchanged. When the loop stops, one list is used up, and the rest of the other list is sorted and starts with an element at least the last output. So the final output is sorted and contains all $p + q$ elements.
+
+Each comparison appends one element, and the last element is always appended without a comparison. So there are at most $p + q - 1$ comparisons.
 :::
 
 ::: solution exr:asy-merge-count
@@ -118,6 +134,30 @@ The loop stops, since $j$ goes down by 1 in each pass and the test fails for $j 
 1. The new weights are $w(sa) = 4$, $w(sb) = 5$ and $w(ab) = 0$. The shortest paths are $s, a$ of length 4 and $s, a, b$ of length 4. In the old graph, among the paths, $s, b, a$ of length 1 is shorter than $s, a$ of length 2. So the shortest path to $a$ changes.
 2. Let $w(st) = 3$, $w(sx) = 1$ and $w(xt) = 1$. The shortest path from $s$ to $t$ is $s, x, t$ of length 2. Add 2 to each weight: now $s, t$ has the length 5, and $s, x, t$ has the length 6. Adding a constant favours paths with few edges.
 3. When $u$ is finished, $D(u) \le D(v)$ for all unfinished $v$, by line 3. Line 5 sets new values $D(u) + w(uv) \ge D(u)$. So after the round all unfinished vertices still have $D \ge D(u)$, and the vertex finished next has a value at least $D(u)$. By induction the finished values never go down, and by @thm:dijkstra-correct they are the distances.
+:::
+
+::: solution exr:asy-growth-proof
+1. Write $c = 1 + h$ with $h > 0$. By the binomial theorem (@prop:bin-expansion), all terms of $(1 + h)^n$ are nonnegative, so $c^n \ge \binom{n}{k+1} h^{k+1}$ for $n \ge k + 1$. For $n \ge 2k + 2$ each of the factors $n, n - 1, \dots, n - k$ of $\binom{n}{k+1} = \frac{n (n-1) \cdots (n-k)}{(k+1)!}$ is at least $n/2$. So
+$$ \frac{n^k}{c^n} \le \frac{n^k \, (k+1)! \, 2^{k+1}}{n^{k+1} \, h^{k+1}} = \frac{D}{n} , \qquad D = \frac{(k+1)! \, 2^{k+1}}{h^{k+1}} . $$
+Given $\delta > 0$, we have $D/n < \delta$ for $n > D/\delta$. So $n^k / c^n \to 0$.
+2. Let $m$ be an integer with $m \ge 2c$. For $n > m$,
+$$ \frac{c^n}{n!} = \frac{c^m}{m!} \cdot \frac{c}{m+1} \cdot \frac{c}{m+2} \cdots \frac{c}{n} \le \frac{c^m}{m!} \Bigl(\frac{1}{2}\Bigr)^{n-m} , $$
+and the right side tends to 0. Next, $\frac{n!}{n^n} = \frac{1}{n} \cdot \frac{2}{n} \cdots \frac{n}{n} \le \frac{1}{n}$, since each factor after the first is at most 1.
+3. Let $m = \lfloor \log_2 n \rfloor$, so that $2^m \le n$ and $\log_2 n < m + 1$. Then $(\log_2 n)^k / n < (m+1)^k / 2^m$. By part 1 with $c = 2$, and since $(m+1)^k \le 2^k m^k$ for $m \ge 1$, the right side tends to 0 as $m$ grows, and $m$ grows with $n$.
+
+For the list: $\log_2 n / n \to 0$ is part 3 with $k = 1$. Next, $n / (n \log_2 n) = 1/\log_2 n \to 0$, since $\log_2 n > 1/\delta$ for $n > 2^{1/\delta}$. Then $n \log_2 n / n^2 = \log_2 n / n \to 0$ by part 3 again, and $n^2 / n^3 = 1/n \to 0$. Part 1 with $c = 2$ puts $n^3$ before $2^n$. Since $(2/3)^n \le n / (3/2)^n$, part 1 with $c = 3/2$ puts $2^n$ before $3^n$. Part 2 with $c = 3$ puts $3^n$ before $n!$, and $n!/n^n \to 0$ ends the list.
+:::
+
+::: solution exr:asy-master-all-n
+Let $g$ be the function of the conclusion: $n^d$, or $n^d \log_b n$, or $a^{\log_b n}$. Each of them is nondecreasing, and multiplying $n$ by $b$ multiplies $g(n)$ by at most a constant $M$: by $b^d$, by at most $2 b^d$ for $n \ge b$, or by $a$. Let $b^k \le n < b^{k+1}$ with $k \ge 1$. The theorem gives $c_1$ and $C_1$ with $c_1 g(b^j) \le T(b^j) \le C_1 g(b^j)$ for all $j \ge 1$. Then
+$$ T(n) \le T(b^{k+1}) \le C_1 \, g(b^{k+1}) \le C_1 M \, g(b^k) \le C_1 M \, g(n) , $$
+and in the same way $T(n) \ge T(b^k) \ge c_1 g(b^k) \ge (c_1/M) \, g(b^{k+1}) \ge (c_1/M) \, g(n)$.
+:::
+
+::: solution exr:asy-dijkstra-invariant
+Next, (I3) holds after the round. Let $v \notin F \cup \{u\}$, and let $W$ be a shortest $(F \cup \{u\})$-walk from $s$ to $v$. If $W$ does not pass through $u$, it is an $F$-walk, and its length is at least the old $D(v)$. If the vertex before $v$ on $W$ is $u$, its length is at least $d_w(s, u) + w(uv) = D(u) + w(uv)$. If $W$ passes through $u$ earlier, then the vertex $x$ before $v$ lies in $F$. Replace the part of $W$ up to $x$ by a shortest path from $s$ to $x$. By (I1) and (I2), applied when $x$ was finished, such a path runs along $P$ inside the vertices finished before $x$. The new walk is no longer and avoids $u$, so its length is again at least the old $D(v)$. So the smallest length of an $(F \cup \{u\})$-walk to $v$ is the minimum of the old $D(v)$ and $D(u) + w(uv)$, and this is the new $D(v)$ after lines 4 and 5. Line 5 also keeps (I1).
+
+The loop runs at most once for each vertex, so it stops. Then $D(v) = d_w(s, v)$ for $v \in F$, by (I2). Let $v \notin F$. Then $D(v) = \infty$ by the condition of line 2. If some walk led from $s$ to $v$, its first vertex $y$ outside $F$ would have $D(y) < \infty$ by (I3), and the loop would not have stopped. So $d_w(s, v) = \infty = D(v)$. Finally, by (I1) the values $D(P(v)), D(P(P(v))), \dots$ go down, or stay the same along edges of weight 0, and each $P$-step goes to a vertex finished earlier. So the walk back along $P$ reaches $s$ without repeating a vertex. Its length is $D(v) = d_w(s, v)$, so it is a shortest path.
 :::
 
 ::: solution exr:asy-timing

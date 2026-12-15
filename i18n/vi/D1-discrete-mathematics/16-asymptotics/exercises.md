@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D1-discrete-mathematics/16-asymptotics/exercises.md
-source_hash: "326f5c5a"
+source_hash: "08f0ea38"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,6 +47,10 @@ Với (c), một cận $O(n \log n)$ là đủ; sau đó hãy chỉ ra rằng n�
 Chạy thuật toán Dijkstra từ $s$ trên đồ thị có các đỉnh $s, a, b, c, d$ và các trọng số $w(sa) = 7$, $w(sb) = 2$, $w(sc) = 6$, $w(ab) = 3$, $w(bc) = 4$, $w(ad) = 2$, $w(cd) = 5$. Liệt kê các đỉnh theo thứ tự chúng được hoàn tất, cùng với $D$ và $P$ của mỗi đỉnh, và vẽ cây các đường đi ngắn nhất.
 :::
 
+::: exercise exr:asy-big-o-rules {level=1}
+Chứng minh @thm:big-o-rules từ @def:big-o. Bắt đầu từ các hằng số $C_1, n_1$ cho $f_1$ và $C_2, n_2$ cho $f_2$, và dùng $N = \max(n_1, n_2)$. Trong quy tắc 1, tại sao hằng số $|a|$ không phải lúc nào cũng đủ?
+:::
+
 ::: exercise exr:asy-binary-cost {level=2}
 Gọi $R(n)$ là số vòng lớn nhất mà tìm kiếm nhị phân thực hiện trên một danh sách đã sắp xếp có độ dài $n$.
 
@@ -62,6 +66,10 @@ Xét lượt của sắp xếp chèn với một $i$ cố định, và gọi $b_
 - $a_{j+1}, \dots, a_i$ là $b_j, \dots, b_{i-1}$, và mỗi số trong chúng lớn hơn $x$.
 
 Suy ra rằng, khi vòng lặp dừng, mọi số trong $a_0, \dots, a_{j-1}$ đều không quá $x$, và dòng 5 làm cho $a_0, \dots, a_i$ được sắp xếp. Vì sao vòng lặp trong dừng?
+:::
+
+::: exercise exr:asy-merge-proof {level=2}
+Chứng minh @lem:asy-merge. Chứng minh rằng vòng lặp giữ bất biến sau: đầu ra đã được sắp xếp, và phần tử cuối của nó không quá $x_i$ (nếu $i < p$) và không quá $y_j$ (nếu $j < q$). Sau đó đếm các phép so sánh.
 :::
 
 ::: exercise exr:asy-merge-count {level=2}
@@ -93,6 +101,25 @@ Với phần 3, số mũ $d = 1/2$ không phải là số nguyên; hãy kiểm t
 1. Trong đồ thị của @pit:asy-negative-weights, cộng 2 vào mỗi trọng số, để mọi trọng số đều không âm. Tìm các đường đi ngắn nhất từ $s$ trong đồ thị mới. Chúng có là các đường đi ngắn nhất trong đồ thị cũ không?
 2. Chỉ ra bằng một ví dụ rằng việc cộng cùng một hằng số vào mọi trọng số có thể thay đổi đường đi nào từ $s$ đến $t$ là ngắn nhất, ngay cả khi mọi trọng số đều dương.
 3. Chứng minh rằng thuật toán Dijkstra hoàn tất các đỉnh theo thứ tự khoảng cách của chúng: nếu $u$ được hoàn tất trước $v$, thì $d_w(s, u) \le d_w(s, v)$.
+:::
+
+::: exercise exr:asy-growth-proof {level=2}
+Chứng minh @prop:growth-hierarchy.
+1. Viết $c = 1 + h$ với $h > 0$, và chặn dưới $c^n$ bằng số hạng $\binom{n}{k+1} h^{k+1}$ của khai triển nhị thức.
+2. Với một số nguyên $m \ge 2c$, so sánh $c^n / n!$ với $(1/2)^{n-m}$.
+3. Đặt $m = \lfloor \log_2 n \rfloor$ và dùng phần 1 với $c = 2$.
+
+Sau đó chứng minh rằng mỗi hàm của danh sách tăng nhanh hơn hàm đứng trước nó.
+:::
+
+::: exercise exr:asy-master-all-n {level=2}
+Chứng minh @cor:asy-master-all-n. Gọi $g$ là hàm trong kết luận, và tìm một hằng số $M$ với $g(bn) \le M g(n)$ khi $n \ge b$. Sau đó so sánh $T(n)$ với $T(b^k)$ và $T(b^{k+1})$, trong đó $b^k \le n < b^{k+1}$.
+:::
+
+::: exercise exr:asy-dijkstra-invariant {level=2}
+Hoàn thành chứng minh của @thm:dijkstra-correct.
+1. Chứng minh rằng (I3) đúng sau vòng mà trong đó $u$ được thêm vào $F$. Lấy một $(F \cup \{u\})$-hành trình ngắn nhất $W$ từ $s$ đến $v$, và xét đỉnh đứng trước $v$ trên $W$.
+2. Chứng minh rằng $D(v) = d_w(s, v)$ với mọi đỉnh $v$ khi vòng lặp dừng, và rằng hành trình ngược từ $v$ theo $P$ đến được $s$ và cho một đường đi ngắn nhất.
 :::
 
 ::: exercise exr:asy-timing {level=2 compute=true}

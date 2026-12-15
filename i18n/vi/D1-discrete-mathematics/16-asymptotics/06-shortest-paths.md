@@ -1,7 +1,7 @@
 ---
 title: Đường đi ngắn nhất
 source: content/D1-discrete-mathematics/16-asymptotics/06-shortest-paths.md
-source_hash: "b35bbfb6"
+source_hash: "bff167cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,9 +57,7 @@ Lúc bắt đầu, $F$ rỗng, $D(s) = 0$ là độ dài của hành trình khô
 
 Trước hết, $D(u) = d_w(s, u)$. Trong vòng đầu tiên, $u = s$ và $D(s) = 0$. Trong một vòng sau đó, lấy một hành trình $W$ bất kỳ từ $s$ đến $u$. Nó bắt đầu trong $F$, vì $s$ được hoàn tất đầu tiên, và nó kết thúc ngoài $F$. Gọi $y$ là đỉnh đầu tiên của nó nằm ngoài $F$. Phần của $W$ từ $s$ đến $y$ là một $F$-hành trình, nên theo (I3), độ dài của nó ít nhất bằng $D(y)$, và $D(y) \ge D(u)$ theo cách chọn $u$ ở dòng 3. Phần còn lại của $W$ có độ dài ít nhất bằng 0, vì các trọng số không âm. Vậy $W$ có độ dài ít nhất bằng $D(u)$, và theo (I1), $D(u)$ là độ dài của một hành trình. Vậy $D(u) = d_w(s, u)$, và (I2) đúng với $F \cup \{u\}$.
 
-Tiếp theo, (I3) đúng sau vòng đó. Cho $v \notin F \cup \{u\}$, và gọi $W$ là một $(F \cup \{u\})$-hành trình ngắn nhất từ $s$ đến $v$. Nếu $W$ không đi qua $u$, nó là một $F$-hành trình, và độ dài của nó ít nhất bằng $D(v)$ cũ. Nếu đỉnh đứng trước $v$ trên $W$ là $u$, độ dài của nó ít nhất bằng $d_w(s, u) + w(uv) = D(u) + w(uv)$. Nếu $W$ đi qua $u$ sớm hơn, thì đỉnh $x$ đứng trước $v$ nằm trong $F$. Thay phần của $W$ cho đến $x$ bằng một đường đi ngắn nhất từ $s$ đến $x$. Theo (I1) và (I2), áp dụng vào lúc $x$ được hoàn tất, một đường đi như vậy chạy theo $P$ bên trong các đỉnh được hoàn tất trước $x$. Hành trình mới không dài hơn và tránh $u$, nên độ dài của nó lại ít nhất bằng $D(v)$ cũ. Vậy độ dài nhỏ nhất của một $(F \cup \{u\})$-hành trình tới $v$ là giá trị nhỏ hơn trong $D(v)$ cũ và $D(u) + w(uv)$, và đây là $D(v)$ mới sau các dòng 4 và 5. Dòng 5 cũng giữ (I1).
-
-Vòng lặp chạy nhiều nhất một lần cho mỗi đỉnh, nên nó dừng. Khi đó $D(v) = d_w(s, v)$ với $v \in F$, theo (I2). Cho $v \notin F$. Khi đó $D(v) = \infty$ theo điều kiện ở dòng 2. Nếu có một hành trình nào đó đi từ $s$ đến $v$, đỉnh đầu tiên $y$ của nó nằm ngoài $F$ sẽ có $D(y) < \infty$ theo (I3), và vòng lặp đã không dừng. Vậy $d_w(s, v) = \infty = D(v)$. Cuối cùng, theo (I1), các giá trị $D(P(v)), D(P(P(v))), \dots$ giảm xuống, hoặc giữ nguyên dọc theo các cạnh có trọng số 0, và mỗi bước theo $P$ đi tới một đỉnh được hoàn tất sớm hơn. Vậy hành trình ngược theo $P$ đến được $s$ mà không lặp lại đỉnh nào. Độ dài của nó là $D(v) = d_w(s, v)$, nên nó là một đường đi ngắn nhất.
+@exr:asy-dijkstra-invariant chứng minh rằng (I3) cũng đúng sau vòng đó, và rằng các hành trình ngược theo $P$ là các đường đi ngắn nhất khi vòng lặp dừng.
 :::
 
 ::: pitfall pit:asy-negative-weights (Trọng số âm)
@@ -70,24 +68,7 @@ Chứng minh dùng $w(e) \ge 0$ ở chỗ nói rằng phần còn lại của $W
 
 Giả sử đồ thị có $n$ đỉnh và $m$ cạnh. Vòng lặp chạy nhiều nhất $n$ lần. Nếu dòng 3 duyệt qua mọi đỉnh chưa hoàn tất, nó mất nhiều nhất $n$ bước mỗi vòng. Trong cả lần chạy, các dòng 4 và 5 xét mỗi cạnh nhiều nhất hai lần, một lần từ mỗi đầu. Vậy phiên bản đơn giản này mất $O(n^2 + m) = O(n^2)$ bước, vì $m \le \binom{n}{2}$.
 
-Với một đồ thị có ít cạnh, chẳng hạn một bản đồ đường sá, một cách nhanh hơn để tìm $D(u)$ nhỏ nhất sẽ có ích. Một [đống nhị phân]{.idx} giữ các cặp $(D(v), v)$ trong một cây nhị phân được lấp đầy theo từng tầng. Mỗi đỉnh của cây giữ một cặp có $D$ không lớn hơn giá trị ở các con của nó, nên gốc giữ cặp nhỏ nhất. Việc chèn một cặp và việc xóa gốc mỗi việc chỉ di chuyển các cặp dọc theo một đường đi từ gốc đến một lá. Một cây nhị phân có $N$ đỉnh, được lấp đầy theo từng tầng, có chiều cao $\lfloor \log_2 N \rfloor$ (so sánh @prop:tree-binary-height), nên mỗi thao tác này mất $O(\log N)$ bước. Hàm `ShortestPaths` của `examples/D1/dijkstra` dùng đống của thư viện Go. Khi $D(v)$ giảm, nó chèn một cặp mới, và nó bỏ qua các cặp cũ của các đỉnh đã hoàn tất:
-
-```go file=examples/D1/dijkstra/dijkstra.go region=dijkstra
-for h.Len() > 0 {
-    u := heap.Pop(h).(item).v // a vertex with the smallest tentative distance
-    if done[u] {
-        continue // an old entry, pushed before dist[u] went down
-    }
-    done[u] = true
-    order = append(order, u)
-    for _, e := range g[u] {
-        if d := dist[u] + e.W; !done[e.To] && d < dist[e.To] {
-            dist[e.To], prev[e.To] = d, u
-            heap.Push(h, item{e.To, d})
-        }
-    }
-}
-```
+Với một đồ thị có ít cạnh, chẳng hạn một bản đồ đường sá, một cách nhanh hơn để tìm $D(u)$ nhỏ nhất sẽ có ích. Một [đống nhị phân]{.idx} giữ các cặp $(D(v), v)$ trong một cây nhị phân được lấp đầy theo từng tầng. Mỗi đỉnh của cây giữ một cặp có $D$ không lớn hơn giá trị ở các con của nó, nên gốc giữ cặp nhỏ nhất. Việc chèn một cặp và việc xóa gốc mỗi việc chỉ di chuyển các cặp dọc theo một đường đi từ gốc đến một lá. Một cây nhị phân có $N$ đỉnh, được lấp đầy theo từng tầng, có chiều cao $\lfloor \log_2 N \rfloor$ (so sánh @prop:tree-binary-height), nên mỗi thao tác này mất $O(\log N)$ bước. Hàm `ShortestPaths` của `examples/D1/dijkstra` dùng đống của thư viện Go. Khi $D(v)$ giảm, nó chèn một cặp mới, và nó bỏ qua các cặp cũ của các đỉnh đã hoàn tất.
 
 Mỗi lần nới lỏng ở dòng 5 chèn một cặp, nên đống nhận nhiều nhất $1 + 2m$ cặp, và mỗi cặp bị xóa một lần. Với $\log(2m + 1) = O(\log n)$, thời gian chạy là $O((n + m) \log n)$. Với một bản đồ đường sá có một triệu thị trấn và vài triệu con đường, con số này là vài lần $10^7$ bước thay vì $10^{12}$.
 

@@ -1,7 +1,7 @@
 ---
 title: So sánh tốc độ tăng
 source: content/D1-discrete-mathematics/16-asymptotics/03-comparing-growth.md
-source_hash: "6d50fb2e"
+source_hash: "656b3b7e"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,18 +38,10 @@ mỗi hàm tăng nhanh hơn hàm đứng trước nó.
 :::
 
 ::: proof
-1. Viết $c = 1 + h$ với $h > 0$. Theo định lý nhị thức (@prop:bin-expansion), mọi số hạng của $(1 + h)^n$ đều không âm, nên $c^n \ge \binom{n}{k+1} h^{k+1}$ khi $n \ge k + 1$. Khi $n \ge 2k + 2$, mỗi thừa số $n, n - 1, \dots, n - k$ của $\binom{n}{k+1} = \frac{n (n-1) \cdots (n-k)}{(k+1)!}$ đều ít nhất bằng $n/2$. Vậy
-$$ \frac{n^k}{c^n} \le \frac{n^k \, (k+1)! \, 2^{k+1}}{n^{k+1} \, h^{k+1}} = \frac{D}{n} , \qquad D = \frac{(k+1)! \, 2^{k+1}}{h^{k+1}} . $$
-Cho trước $\delta > 0$, ta có $D/n < \delta$ khi $n > D/\delta$. Vậy $n^k / c^n \to 0$.
-2. Cho $m$ là một số nguyên với $m \ge 2c$. Với $n > m$,
-$$ \frac{c^n}{n!} = \frac{c^m}{m!} \cdot \frac{c}{m+1} \cdot \frac{c}{m+2} \cdots \frac{c}{n} \le \frac{c^m}{m!} \Bigl(\frac{1}{2}\Bigr)^{n-m} , $$
-và vế phải tiến tới 0. Tiếp theo, $\frac{n!}{n^n} = \frac{1}{n} \cdot \frac{2}{n} \cdots \frac{n}{n} \le \frac{1}{n}$, vì mỗi thừa số sau thừa số đầu tiên đều không quá 1.
-3. Đặt $m = \lfloor \log_2 n \rfloor$, để $2^m \le n$ và $\log_2 n < m + 1$. Khi đó $(\log_2 n)^k / n < (m+1)^k / 2^m$. Theo phần 1 với $c = 2$, và vì $(m+1)^k \le 2^k m^k$ khi $m \ge 1$, vế phải tiến tới 0 khi $m$ tăng, và $m$ tăng theo $n$.
-
-Với danh sách: $\log_2 n / n \to 0$ là phần 3 với $k = 1$. Tiếp theo, $n / (n \log_2 n) = 1/\log_2 n \to 0$, vì $\log_2 n > 1/\delta$ khi $n > 2^{1/\delta}$. Rồi $n \log_2 n / n^2 = \log_2 n / n \to 0$ lại theo phần 3, và $n^2 / n^3 = 1/n \to 0$. Phần 1 với $c = 2$ đặt $n^3$ trước $2^n$. Vì $(2/3)^n \le n / (3/2)^n$, phần 1 với $c = 3/2$ đặt $2^n$ trước $3^n$. Phần 2 với $c = 3$ đặt $3^n$ trước $n!$, và $n!/n^n \to 0$ kết thúc danh sách.
+Chứng minh được để lại cho @exr:asy-growth-proof.
 :::
 
-Cùng phương pháp đó cho thấy $(\log_2 n)^k / n^{\varepsilon} \to 0$ với mỗi số thực $\varepsilon > 0$: trong phần 3, dùng $c = 2^{\varepsilon}$ ở phần 1. Điều này dùng các lũy thừa thực, mà N1 định nghĩa. Vậy một logarit tăng chậm hơn mọi lũy thừa dương, dù nhỏ đến đâu. Các đường cong của @fig:growth-curves cho thấy danh sách này với $n$ nhỏ. Với $n$ nhỏ, thứ tự có thể khác, như $2^3 < 3^2$ cho thấy, và mệnh đề chỉ nói về $n$ lớn.
+Phương pháp của @exr:asy-growth-proof cũng cho thấy $(\log_2 n)^k / n^{\varepsilon} \to 0$ với mỗi số thực $\varepsilon > 0$: trong phần 3, dùng $c = 2^{\varepsilon}$ ở phần 1. Điều này dùng các lũy thừa thực, mà N1 định nghĩa. Vậy một logarit tăng chậm hơn mọi lũy thừa dương, dù nhỏ đến đâu. Các đường cong của @fig:growth-curves cho thấy danh sách này với $n$ nhỏ. Với $n$ nhỏ, thứ tự có thể khác, như $2^3 < 3^2$ cho thấy, và mệnh đề chỉ nói về $n$ lớn.
 
 ## Logarit
 

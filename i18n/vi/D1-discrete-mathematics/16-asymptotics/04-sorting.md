@@ -1,7 +1,7 @@
 ---
 title: Sắp xếp
 source: content/D1-discrete-mathematics/16-asymptotics/04-sorting.md
-source_hash: "196553b7"
+source_hash: "bc927d5e"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,23 +22,7 @@ Sắp xếp chèn làm việc theo cách nhiều người sắp một tay bài. 
 5. $\quad$ đặt $a_j = x$
 :::
 
-Dòng 4 dịch một phần tử lớn hơn sang phải một chỗ, và dòng 5 đặt $x$ vào chỗ trống. @fig:insertion-sort-trace cho thấy một lần chạy trên danh sách $5, 2, 4, 6, 1, 3$. Hàm `InsertionSort` của `examples/D1/sorting` đếm các phép so sánh ở dòng 3 giữa $a_{j-1}$ và $x$:
-
-```go file=examples/D1/sorting/sorting.go region=insertion
-for i := 1; i < len(a); i++ {
-    x := a[i] // a[0:i] is sorted; insert x into it
-    j := i
-    for j > 0 {
-        comps++
-        if a[j-1] <= x {
-            break
-        }
-        a[j] = a[j-1] // shift a larger element one place to the right
-        j--
-    }
-    a[j] = x
-}
-```
+Dòng 4 dịch một phần tử lớn hơn sang phải một chỗ, và dòng 5 đặt $x$ vào chỗ trống. @fig:insertion-sort-trace cho thấy một lần chạy trên danh sách $5, 2, 4, 6, 1, 3$. Hàm `InsertionSort` của `examples/D1/sorting` đếm các phép so sánh ở dòng 3 giữa $a_{j-1}$ và $x$.
 
 ::: figure fig:insertion-sort-trace {fig=d1-insertion-sort-trace width=0.9}
 Sắp xếp chèn trên $5, 2, 4, 6, 1, 3$. Mỗi hàng cho thấy danh sách trước lượt với $i = 1, \dots, 5$, và hàng cuối cho thấy kết quả. Phần tô đậm $a_0, \dots, a_{i-1}$ đã được sắp xếp. Vòng tròn đánh dấu $x = a_i$, và mũi tên đưa nó tới chỗ của nó; các phần tử mà nó đi qua dịch sang phải một chỗ. Các cột bên phải đếm số phép so sánh và số lần dịch của mỗi lượt, tổng cộng là 12 và 9.
@@ -64,13 +48,7 @@ Giả sử đầu vào có $I$ nghịch thế. Khi đó sắp xếp chèn thực
 Một lần dịch ở dòng 4 xảy ra khi $a_{j-1} > x$, và thực chất nó đổi chỗ hai phần tử kề nhau tạo thành một nghịch thế. Một lần đổi chỗ như vậy loại bỏ đúng nghịch thế này và không thay đổi cặp nào khác. Thuật toán dừng với một danh sách đã sắp xếp, không có nghịch thế nào. Vậy có đúng $I$ lần dịch. Mỗi phép so sánh ở dòng 3 được theo sau bởi một lần dịch, trừ phép so sánh cuối cùng của một lượt, khi vòng lặp dừng với $a_{j-1} \le x$. Có $n - 1$ lượt, nên số phép so sánh nằm giữa $I$ và $I + n - 1$. Danh sách theo thứ tự giảm dần có $I = \binom{n}{2}$, và trong mỗi lượt, mọi phép so sánh đều dẫn đến một lần dịch, nên nó cần $\binom{n}{2}$ phép so sánh. Không đầu vào nào cần nhiều hơn, vì mỗi lượt $i$ thực hiện nhiều nhất $i$ phép so sánh và $1 + 2 + \dots + (n-1) = \binom{n}{2}$.
 :::
 
-Vậy thời gian chạy của sắp xếp chèn là $\Theta(n^2)$. Trên một danh sách đã sắp xếp, nó chỉ thực hiện $n - 1$ phép so sánh, và trên một danh sách có ít nghịch thế, nó chạy nhanh. Điều gì xảy ra trên một đầu vào điển hình? Chương 15 trả lời câu hỏi này.
-
-::: example ex:asy-insertion-average (Số nghịch thế trung bình)
-Giả sử đầu vào là một thứ tự ngẫu nhiên đều của $n$ số phân biệt, để mỗi thứ tự trong $n!$ thứ tự có xác suất $1/n!$. Với các vị trí $i < j$, gọi $X_{ij}$ là biến chỉ báo (@def:indicator-variable) của biến cố $(i, j)$ là một nghịch thế. Đổi chỗ hai phần tử ở các vị trí $i$ và $j$ là một song ánh giữa các thứ tự trong đó $(i, j)$ là một nghịch thế và các thứ tự trong đó nó không phải. Vậy $\mathbb{E}[X_{ij}] = 1/2$. Theo tính tuyến tính (@thm:linearity-expectation-finite), số nghịch thế $I = \sum_{i<j} X_{ij}$ có kỳ vọng
-$$ \mathbb{E}[I] = \binom{n}{2} \cdot \frac{1}{2} = \frac{n(n-1)}{4} . $$
-Vậy trung bình sắp xếp chèn thực hiện khoảng $n^2/4$ phép so sánh, bằng một nửa trường hợp xấu nhất và vẫn là $\Theta(n^2)$.
-:::
+Vậy thời gian chạy của sắp xếp chèn là $\Theta(n^2)$. Trên một danh sách đã sắp xếp, nó chỉ thực hiện $n - 1$ phép so sánh, và trên một danh sách có ít nghịch thế, nó chạy nhanh. Trên một thứ tự ngẫu nhiên đều của $n$ số phân biệt, mỗi cặp là một nghịch thế với xác suất $1/2$. Vậy số nghịch thế trung bình là $n(n-1)/4$, và thời gian trung bình vẫn là $\Theta(n^2)$.
 
 ## Sắp xếp trộn
 
@@ -87,44 +65,14 @@ Sắp xếp trộn chia danh sách thành hai nửa, sắp xếp mỗi nửa b�
 Để trộn các danh sách đã sắp xếp $x_0 \le \dots \le x_{p-1}$ và $y_0 \le \dots \le y_{q-1}$: bắt đầu với $i = j = 0$ và một đầu ra rỗng. Chừng nào $i < p$ và $j < q$, so sánh $x_i$ với $y_j$, nối phần tử nhỏ hơn vào đầu ra (lấy $x_i$ nếu chúng bằng nhau) và đi qua nó. Cuối cùng, nối phần còn lại của danh sách chưa dùng hết.
 :::
 
-Trong Go, với một bộ đếm phép so sánh:
-
-```go file=examples/D1/sorting/sorting.go region=mergesort
-if len(a) <= 1 {
-    return append([]int(nil), a...), 0
-}
-m := len(a) / 2
-left, c1 := MergeSort(a[:m])
-right, c2 := MergeSort(a[m:])
-out, c3 := Merge(left, right)
-return out, c1 + c2 + c3
-```
-
-và phép trộn:
-
-```go file=examples/D1/sorting/sorting.go region=merge
-for i < len(x) && j < len(y) {
-    comps++
-    if x[i] <= y[j] {
-        out = append(out, x[i])
-        i++
-    } else {
-        out = append(out, y[j])
-        j++
-    }
-}
-out = append(out, x[i:]...) // one of the two rests is empty
-out = append(out, y[j:]...)
-```
+Các hàm `MergeSort` và `Merge` của `examples/D1/sorting` thực hiện các bước này và đếm các phép so sánh.
 
 ::: lemma lem:asy-merge (Trộn)
 Kết quả trộn của các danh sách đã sắp xếp $x$ và $y$ có độ dài $p$ và $q$ là một danh sách đã sắp xếp chứa các phần tử của $x$ và $y$. Nó cần nhiều nhất $p + q - 1$ phép so sánh, nếu $p + q \ge 1$.
 :::
 
 ::: proof
-Bất biến của vòng lặp là: đầu ra gồm $x_0, \dots, x_{i-1}$ và $y_0, \dots, y_{j-1}$, nó đã được sắp xếp, và phần tử cuối của nó không quá $x_i$ (nếu $i < p$) và không quá $y_j$ (nếu $j < q$). Nó đúng lúc bắt đầu, với một đầu ra rỗng. Giả sử $x_i \le y_j$, nên thuật toán nối $x_i$. Đầu ra vẫn đã được sắp xếp, vì phần tử cuối của nó không quá $x_i$. Phần tử cuối mới $x_i$ không quá $x_{i+1}$, vì $x$ đã được sắp xếp, và không quá $y_j$. Trường hợp $x_i > y_j$ cũng vậy, với vai trò đổi chỗ cho nhau. Khi vòng lặp dừng, một danh sách đã dùng hết, và phần còn lại của danh sách kia đã được sắp xếp và bắt đầu bằng một phần tử ít nhất bằng phần tử cuối của đầu ra. Vậy đầu ra cuối cùng đã được sắp xếp và chứa cả $p + q$ phần tử.
-
-Mỗi phép so sánh nối một phần tử, và phần tử cuối cùng luôn được nối mà không cần so sánh. Vậy có nhiều nhất $p + q - 1$ phép so sánh.
+Chứng minh được để lại cho @exr:asy-merge-proof.
 :::
 
 ::: theorem thm:merge-sort-correct (Sắp xếp trộn là đúng)

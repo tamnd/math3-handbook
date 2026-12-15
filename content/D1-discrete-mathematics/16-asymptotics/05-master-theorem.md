@@ -62,9 +62,7 @@ Let $T(n)$ be defined for all $n \ge 1$ and nondecreasing, and let it satisfy th
 :::
 
 ::: proof
-Let $g$ be the function of the conclusion: $n^d$, or $n^d \log_b n$, or $a^{\log_b n}$. Each of them is nondecreasing, and multiplying $n$ by $b$ multiplies $g(n)$ by at most a constant $M$: by $b^d$, by at most $2 b^d$ for $n \ge b$, or by $a$. Let $b^k \le n < b^{k+1}$ with $k \ge 1$. The theorem gives $c_1$ and $C_1$ with $c_1 g(b^j) \le T(b^j) \le C_1 g(b^j)$ for all $j \ge 1$. Then
-$$ T(n) \le T(b^{k+1}) \le C_1 \, g(b^{k+1}) \le C_1 M \, g(b^k) \le C_1 M \, g(n) , $$
-and in the same way $T(n) \ge T(b^k) \ge c_1 g(b^k) \ge (c_1/M) \, g(b^{k+1}) \ge (c_1/M) \, g(n)$.
+We leave the proof to @exr:asy-master-all-n.
 :::
 
 In practice you often check that $T$ is nondecreasing directly from the algorithm. A larger input never needs fewer steps in the worst case for binary search, for instance, since the interval of a longer list is never shorter. For merge sort, Section 4 gave a bound for all $n$ without the corollary.

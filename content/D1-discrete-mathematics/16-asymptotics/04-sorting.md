@@ -18,23 +18,7 @@ Insertion sort works the way many people sort a hand of cards. It takes the elem
 5. $\quad$ set $a_j = x$
 :::
 
-Line 4 shifts a larger element one place to the right, and line 5 puts $x$ into the gap. @fig:insertion-sort-trace shows a run on the list $5, 2, 4, 6, 1, 3$. The function `InsertionSort` of `examples/D1/sorting` counts the comparisons of line 3 between $a_{j-1}$ and $x$:
-
-```go file=examples/D1/sorting/sorting.go region=insertion
-for i := 1; i < len(a); i++ {
-    x := a[i] // a[0:i] is sorted; insert x into it
-    j := i
-    for j > 0 {
-        comps++
-        if a[j-1] <= x {
-            break
-        }
-        a[j] = a[j-1] // shift a larger element one place to the right
-        j--
-    }
-    a[j] = x
-}
-```
+Line 4 shifts a larger element one place to the right, and line 5 puts $x$ into the gap. @fig:insertion-sort-trace shows a run on the list $5, 2, 4, 6, 1, 3$. The function `InsertionSort` of `examples/D1/sorting` counts the comparisons of line 3 between $a_{j-1}$ and $x$.
 
 ::: figure fig:insertion-sort-trace {fig=d1-insertion-sort-trace width=0.9}
 Insertion sort on $5, 2, 4, 6, 1, 3$. Each row shows the list before the pass for $i = 1, \dots, 5$, and the last row shows the result. The shaded part $a_0, \dots, a_{i-1}$ is sorted. The ring marks $x = a_i$, and the arrow takes it to its place; the elements that it passes move one place to the right. The columns on the right count the comparisons and the shifts of each pass, 12 and 9 in total.
@@ -60,13 +44,7 @@ Let the input have $I$ inversions. Then insertion sort makes exactly $I$ shifts 
 A shift in line 4 happens when $a_{j-1} > x$, and in effect it exchanges two neighbours that form an inversion. Such an exchange removes this one inversion and changes no other pair. The algorithm stops with a sorted list, which has no inversions. So there are exactly $I$ shifts. Each comparison of line 3 is followed by a shift, except the last comparison of a pass, when the loop stops with $a_{j-1} \le x$. There are $n - 1$ passes, so the number of comparisons is between $I$ and $I + n - 1$. The list in decreasing order has $I = \binom{n}{2}$, and in each pass every comparison leads to a shift, so it takes $\binom{n}{2}$ comparisons. No input takes more, since each pass $i$ makes at most $i$ comparisons and $1 + 2 + \dots + (n-1) = \binom{n}{2}$.
 :::
 
-So the running time of insertion sort is $\Theta(n^2)$. On a sorted list it makes only $n - 1$ comparisons, and on a list with few inversions it is fast. What happens on a typical input? Chapter 15 answers this.
-
-::: example ex:asy-insertion-average (The average number of inversions)
-Let the input be a uniformly random ordering of $n$ distinct numbers, so that each of the $n!$ orders has the probability $1/n!$. For positions $i < j$, let $X_{ij}$ be the indicator variable (@def:indicator-variable) of the event that $(i, j)$ is an inversion. Exchanging the two elements at positions $i$ and $j$ is a bijection between the orders in which $(i, j)$ is an inversion and those in which it is not. So $\mathbb{E}[X_{ij}] = 1/2$. By linearity (@thm:linearity-expectation-finite), the number of inversions $I = \sum_{i<j} X_{ij}$ has the expectation
-$$ \mathbb{E}[I] = \binom{n}{2} \cdot \frac{1}{2} = \frac{n(n-1)}{4} . $$
-So on average insertion sort makes about $n^2/4$ comparisons, half of the worst case and still $\Theta(n^2)$.
-:::
+So the running time of insertion sort is $\Theta(n^2)$. On a sorted list it makes only $n - 1$ comparisons, and on a list with few inversions it is fast. On a uniformly random order of $n$ distinct numbers, each pair is an inversion with probability $1/2$. So the mean number of inversions is $n(n-1)/4$, and the average time is still $\Theta(n^2)$.
 
 ## Merge sort
 
@@ -83,44 +61,14 @@ To sort a list $a$ of length $n$:
 To merge sorted lists $x_0 \le \dots \le x_{p-1}$ and $y_0 \le \dots \le y_{q-1}$: start with $i = j = 0$ and an empty output. While $i < p$ and $j < q$, compare $x_i$ with $y_j$, append the smaller one to the output (take $x_i$ if they are equal) and move past it. At the end, append the rest of the list that is not used up.
 :::
 
-In Go, with a counter of comparisons:
-
-```go file=examples/D1/sorting/sorting.go region=mergesort
-if len(a) <= 1 {
-    return append([]int(nil), a...), 0
-}
-m := len(a) / 2
-left, c1 := MergeSort(a[:m])
-right, c2 := MergeSort(a[m:])
-out, c3 := Merge(left, right)
-return out, c1 + c2 + c3
-```
-
-and the merge:
-
-```go file=examples/D1/sorting/sorting.go region=merge
-for i < len(x) && j < len(y) {
-    comps++
-    if x[i] <= y[j] {
-        out = append(out, x[i])
-        i++
-    } else {
-        out = append(out, y[j])
-        j++
-    }
-}
-out = append(out, x[i:]...) // one of the two rests is empty
-out = append(out, y[j:]...)
-```
+The functions `MergeSort` and `Merge` of `examples/D1/sorting` do these steps and count the comparisons.
 
 ::: lemma lem:asy-merge (Merging)
 The merge of sorted lists $x$ and $y$ of lengths $p$ and $q$ is a sorted list that contains the elements of $x$ and $y$. It takes at most $p + q - 1$ comparisons, if $p + q \ge 1$.
 :::
 
 ::: proof
-The invariant of the loop is: the output consists of $x_0, \dots, x_{i-1}$ and $y_0, \dots, y_{j-1}$, it is sorted, and its last element is at most $x_i$ (if $i < p$) and at most $y_j$ (if $j < q$). It holds at the start, with an empty output. Suppose that $x_i \le y_j$, so the algorithm appends $x_i$. The output stays sorted, since its last element was at most $x_i$. The new last element $x_i$ is at most $x_{i+1}$, since $x$ is sorted, and at most $y_j$. The case $x_i > y_j$ is the same with the roles exchanged. When the loop stops, one list is used up, and the rest of the other list is sorted and starts with an element at least the last output. So the final output is sorted and contains all $p + q$ elements.
-
-Each comparison appends one element, and the last element is always appended without a comparison. So there are at most $p + q - 1$ comparisons.
+We leave the proof to @exr:asy-merge-proof.
 :::
 
 ::: theorem thm:merge-sort-correct (Merge sort is correct)

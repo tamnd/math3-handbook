@@ -43,6 +43,10 @@ For (c), a bound $O(n \log n)$ is enough; then show that it is also $\Omega(n \l
 Run Dijkstra's algorithm from $s$ on the graph with the vertices $s, a, b, c, d$ and the weights $w(sa) = 7$, $w(sb) = 2$, $w(sc) = 6$, $w(ab) = 3$, $w(bc) = 4$, $w(ad) = 2$, $w(cd) = 5$. List the vertices in the order in which they are finished, with $D$ and $P$ for each, and draw the tree of shortest paths.
 :::
 
+::: exercise exr:asy-big-o-rules {level=1}
+Prove @thm:big-o-rules from @def:big-o. Start from constants $C_1, n_1$ for $f_1$ and $C_2, n_2$ for $f_2$, and use $N = \max(n_1, n_2)$. In rule 1, why is the constant $|a|$ not always enough?
+:::
+
 ::: exercise exr:asy-binary-cost {level=2}
 Let $R(n)$ be the largest number of rounds that binary search makes on a sorted list of length $n$.
 
@@ -58,6 +62,10 @@ Consider the pass of insertion sort for a fixed $i$, and let $b_0 \le b_1 \le \d
 - $a_{j+1}, \dots, a_i$ are $b_j, \dots, b_{i-1}$, and each of them is larger than $x$.
 
 Deduce that, when the loop stops, all of $a_0, \dots, a_{j-1}$ are at most $x$, and that line 5 makes $a_0, \dots, a_i$ sorted. Why does the inner loop stop?
+:::
+
+::: exercise exr:asy-merge-proof {level=2}
+Prove @lem:asy-merge. Show that the loop keeps this invariant: the output is sorted, and its last element is at most $x_i$ (if $i < p$) and at most $y_j$ (if $j < q$). Then count the comparisons.
 :::
 
 ::: exercise exr:asy-merge-count {level=2}
@@ -89,6 +97,25 @@ For part 3, the exponent $d = 1/2$ is not an integer; check that the proof of th
 1. In the graph of @pit:asy-negative-weights, add 2 to each weight, so that all weights are nonnegative. Find the shortest paths from $s$ in the new graph. Are they shortest paths in the old graph?
 2. Show by an example that adding the same constant to all weights can change which path from $s$ to $t$ is the shortest, even when all weights are positive.
 3. Show that Dijkstra's algorithm finishes the vertices in the order of their distances: if $u$ is finished before $v$, then $d_w(s, u) \le d_w(s, v)$.
+:::
+
+::: exercise exr:asy-growth-proof {level=2}
+Prove @prop:growth-hierarchy.
+1. Write $c = 1 + h$ with $h > 0$, and bound $c^n$ from below by the term $\binom{n}{k+1} h^{k+1}$ of the binomial expansion.
+2. For an integer $m \ge 2c$, compare $c^n / n!$ with $(1/2)^{n-m}$.
+3. Put $m = \lfloor \log_2 n \rfloor$ and use part 1 with $c = 2$.
+
+Then show that each function of the list grows faster than the one before it.
+:::
+
+::: exercise exr:asy-master-all-n {level=2}
+Prove @cor:asy-master-all-n. Let $g$ be the function of the conclusion, and find a constant $M$ with $g(bn) \le M g(n)$ for $n \ge b$. Then compare $T(n)$ with $T(b^k)$ and $T(b^{k+1})$, where $b^k \le n < b^{k+1}$.
+:::
+
+::: exercise exr:asy-dijkstra-invariant {level=2}
+Complete the proof of @thm:dijkstra-correct.
+1. Show that (I3) holds after the round in which $u$ is added to $F$. Take a shortest $(F \cup \{u\})$-walk $W$ from $s$ to $v$, and look at the vertex before $v$ on $W$.
+2. Show that $D(v) = d_w(s, v)$ for every vertex $v$ when the loop stops, and that the walk back from $v$ along $P$ reaches $s$ and gives a shortest path.
 :::
 
 ::: exercise exr:asy-timing {level=2 compute=true}

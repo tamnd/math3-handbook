@@ -1,7 +1,7 @@
 ---
 title: Ký hiệu O, Ω và Θ
 source: content/D1-discrete-mathematics/16-asymptotics/02-big-o.md
-source_hash: "0da69be0"
+source_hash: "a3dc0cbb"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,13 +73,7 @@ Cho $f_1(n) = O(g_1(n))$ và $f_2(n) = O(g_2(n))$, và cho $a$ là một số th
 :::
 
 ::: proof
-Giả sử $|f_1(n)| \le C_1 |g_1(n)|$ với $n \ge n_1$, và $|f_2(n)| \le C_2 |g_2(n)|$ với $n \ge n_2$. Đặt $N = \max(n_1, n_2)$.
-
-1. $|a f_1(n)| \le (|a| + 1) C_1 |g_1(n)|$ với $n \ge n_1$. Ta dùng $|a| + 1$ chứ không phải $|a|$, vì hằng số phải dương.
-2. Theo bất đẳng thức tam giác, $|f_1(n) + f_2(n)| \le C_1 |g_1(n)| + C_2 |g_2(n)| \le \max(C_1, C_2) (|g_1(n)| + |g_2(n)|)$ với $n \ge N$. Nếu thêm $|g_1(n)| \le |g_2(n)|$, thì vế phải không quá $2 \max(C_1, C_2) |g_2(n)|$.
-3. $|f_1(n) f_2(n)| \le C_1 C_2 |g_1(n) g_2(n)|$ với $n \ge N$.
-4. Giả sử $|g_1(n)| \le C_3 |h(n)|$ với $n \ge n_3$. Khi đó $|f_1(n)| \le C_1 C_3 |h(n)|$ với $n \ge \max(n_1, n_3)$.
-5. $\bigl| \sum_{k=1}^{n} u(k) \bigr| \le \sum_{k=1}^{n} |u(k)| \le C \sum_{k=1}^{n} v(k)$ với mọi $n \ge 1$, và vế phải không âm.
+Chứng minh được để lại cho @exr:asy-big-o-rules.
 :::
 
 Quy tắc 2 nói rằng trong một tổng, số hạng lớn nhất thắng. Quy tắc 3 nói rằng $O$ đi qua các tích. Quy tắc 4 nói rằng các cận có thể nối tiếp nhau. Quy tắc 5 cho phép bạn chặn một vòng lặp từng số hạng một, nhưng hãy lưu ý rằng hằng số $C$ phải như nhau với mọi $k$.

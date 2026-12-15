@@ -34,18 +34,10 @@ each function grows faster than the one before it.
 :::
 
 ::: proof
-1. Write $c = 1 + h$ with $h > 0$. By the binomial theorem (@prop:bin-expansion), all terms of $(1 + h)^n$ are nonnegative, so $c^n \ge \binom{n}{k+1} h^{k+1}$ for $n \ge k + 1$. For $n \ge 2k + 2$ each of the factors $n, n - 1, \dots, n - k$ of $\binom{n}{k+1} = \frac{n (n-1) \cdots (n-k)}{(k+1)!}$ is at least $n/2$. So
-$$ \frac{n^k}{c^n} \le \frac{n^k \, (k+1)! \, 2^{k+1}}{n^{k+1} \, h^{k+1}} = \frac{D}{n} , \qquad D = \frac{(k+1)! \, 2^{k+1}}{h^{k+1}} . $$
-Given $\delta > 0$, we have $D/n < \delta$ for $n > D/\delta$. So $n^k / c^n \to 0$.
-2. Let $m$ be an integer with $m \ge 2c$. For $n > m$,
-$$ \frac{c^n}{n!} = \frac{c^m}{m!} \cdot \frac{c}{m+1} \cdot \frac{c}{m+2} \cdots \frac{c}{n} \le \frac{c^m}{m!} \Bigl(\frac{1}{2}\Bigr)^{n-m} , $$
-and the right side tends to 0. Next, $\frac{n!}{n^n} = \frac{1}{n} \cdot \frac{2}{n} \cdots \frac{n}{n} \le \frac{1}{n}$, since each factor after the first is at most 1.
-3. Let $m = \lfloor \log_2 n \rfloor$, so that $2^m \le n$ and $\log_2 n < m + 1$. Then $(\log_2 n)^k / n < (m+1)^k / 2^m$. By part 1 with $c = 2$, and since $(m+1)^k \le 2^k m^k$ for $m \ge 1$, the right side tends to 0 as $m$ grows, and $m$ grows with $n$.
-
-For the list: $\log_2 n / n \to 0$ is part 3 with $k = 1$. Next, $n / (n \log_2 n) = 1/\log_2 n \to 0$, since $\log_2 n > 1/\delta$ for $n > 2^{1/\delta}$. Then $n \log_2 n / n^2 = \log_2 n / n \to 0$ by part 3 again, and $n^2 / n^3 = 1/n \to 0$. Part 1 with $c = 2$ puts $n^3$ before $2^n$. Since $(2/3)^n \le n / (3/2)^n$, part 1 with $c = 3/2$ puts $2^n$ before $3^n$. Part 2 with $c = 3$ puts $3^n$ before $n!$, and $n!/n^n \to 0$ ends the list.
+We leave the proof to @exr:asy-growth-proof.
 :::
 
-The same method shows that $(\log_2 n)^k / n^{\varepsilon} \to 0$ for each real $\varepsilon > 0$: in part 3, use $c = 2^{\varepsilon}$ in part 1. This uses real powers, which N1 defines. So a logarithm grows slower than every positive power, however small. The curves of @fig:growth-curves show the list for small $n$. For small $n$ the order can be different, as $2^3 < 3^2$ shows, and the proposition only speaks about large $n$.
+The method of @exr:asy-growth-proof also shows that $(\log_2 n)^k / n^{\varepsilon} \to 0$ for each real $\varepsilon > 0$: in part 3, use $c = 2^{\varepsilon}$ in part 1. This uses real powers, which N1 defines. So a logarithm grows slower than every positive power, however small. The curves of @fig:growth-curves show the list for small $n$. For small $n$ the order can be different, as $2^3 < 3^2$ shows, and the proposition only speaks about large $n$.
 
 ## Logarithms
 

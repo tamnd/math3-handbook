@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D1-discrete-mathematics/16-asymptotics/solutions.md
-source_hash: "2f35fc55"
+source_hash: "5fd3b43a"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,6 +85,16 @@ Lúc bắt đầu $D(s) = 0$. Việc hoàn tất $s$ cho $D(a) = 7$, $D(b) = 2$,
 Cây các đường đi ngắn nhất có các cạnh $sb$, $ba$, $sc$ và $ad$.
 :::
 
+::: solution exr:asy-big-o-rules
+Giả sử $|f_1(n)| \le C_1 |g_1(n)|$ với $n \ge n_1$, và $|f_2(n)| \le C_2 |g_2(n)|$ với $n \ge n_2$. Đặt $N = \max(n_1, n_2)$.
+
+1. $|a f_1(n)| \le (|a| + 1) C_1 |g_1(n)|$ với $n \ge n_1$. Ta dùng $|a| + 1$ chứ không phải $|a|$, vì hằng số phải dương.
+2. Theo bất đẳng thức tam giác, $|f_1(n) + f_2(n)| \le C_1 |g_1(n)| + C_2 |g_2(n)| \le \max(C_1, C_2) (|g_1(n)| + |g_2(n)|)$ với $n \ge N$. Nếu thêm $|g_1(n)| \le |g_2(n)|$, thì vế phải không quá $2 \max(C_1, C_2) |g_2(n)|$.
+3. $|f_1(n) f_2(n)| \le C_1 C_2 |g_1(n) g_2(n)|$ với $n \ge N$.
+4. Giả sử $|g_1(n)| \le C_3 |h(n)|$ với $n \ge n_3$. Khi đó $|f_1(n)| \le C_1 C_3 |h(n)|$ với $n \ge \max(n_1, n_3)$.
+5. $\bigl| \sum_{k=1}^{n} u(k) \bigr| \le \sum_{k=1}^{n} |u(k)| \le C \sum_{k=1}^{n} v(k)$ với mọi $n \ge 1$, và vế phải không âm.
+:::
+
 ::: solution exr:asy-binary-cost
 1. Nếu $x < a_0$, thì $a_{\mathit{mid}} > x$ ở mọi vòng, nên mỗi vòng đặt $\mathit{hi} = \mathit{mid}$, và độ dài mới là phần bên trái, $\lfloor L/2 \rfloor$. Vậy các độ dài là $n, \lfloor n/2 \rfloor, \lfloor n/4 \rfloor, \dots$, và vòng $t + 1$ diễn ra khi và chỉ khi $\lfloor n / 2^t \rfloor \ge 1$, tức là $2^t \le n$. Đây là các vòng ứng với $t = 0, 1, \dots, \lfloor \log_2 n \rfloor$, nên có $\lfloor \log_2 n \rfloor + 1$ vòng. Cùng với @prop:asy-binary-search, $R(n) = \lfloor \log_2 n \rfloor + 1$.
 2. Nếu $L = 2^j - 1$ với $j \ge 1$, thì $h = \lfloor L/2 \rfloor = 2^{j-1} - 1$, và phần bên phải cũng có độ dài $L - h - 1 = 2^{j-1} - 1$. Một lần tìm một số không có trong danh sách không bao giờ trả về sớm. Vậy các độ dài là $2^k - 1, 2^{k-1} - 1, \dots, 1, 0$, và lần tìm mất đúng $k$ vòng.
@@ -95,6 +105,12 @@ Cây các đường đi ngắn nhất có các cạnh $sb$, $ba$, $sc$ và $ad$.
 Trước lần kiểm tra đầu tiên, $j = i$, phần thứ nhất là $a_0, \dots, a_{i-1} = b_0, \dots, b_{i-1}$, và phần thứ hai rỗng. Giả sử bất biến đúng và phép kiểm tra thành công, tức là $j > 0$ và $a_{j-1} = b_{j-1} > x$. Dòng 4 ghi $b_{j-1}$ vào vị trí $j$ và giảm $j$ đi 1. Với giá trị mới $j' = j - 1$, các vị trí $0, \dots, j' - 1$ không đổi và chứa $b_0, \dots, b_{j'-1}$. Các vị trí $j' + 1, \dots, i$ chứa $b_{j'}, b_{j'+1}, \dots, b_{i-1}$, và $b_{j'} > x$ theo phép kiểm tra, nên bất biến lại đúng.
 
 Vòng lặp dừng, vì $j$ giảm 1 trong mỗi lượt và phép kiểm tra thất bại khi $j = 0$. Khi nó dừng, $j = 0$ hoặc $a_{j-1} = b_{j-1} \le x$. Trong trường hợp thứ hai, mọi số trong $b_0 \le \dots \le b_{j-1}$ đều không quá $x$, vì các $b$ đã được sắp xếp. Dòng 5 đặt $x$ vào vị trí $j$, nên danh sách $a_0, \dots, a_i$ trở thành $b_0, \dots, b_{j-1}, x, b_j, \dots, b_{i-1}$. Danh sách này đã được sắp xếp, vì $b_{j-1} \le x < b_j$, và nó chứa các phần tử cũ cùng với $x$.
+:::
+
+::: solution exr:asy-merge-proof
+Bất biến của vòng lặp là: đầu ra gồm $x_0, \dots, x_{i-1}$ và $y_0, \dots, y_{j-1}$, nó đã được sắp xếp, và phần tử cuối của nó không quá $x_i$ (nếu $i < p$) và không quá $y_j$ (nếu $j < q$). Nó đúng lúc bắt đầu, với một đầu ra rỗng. Giả sử $x_i \le y_j$, nên thuật toán nối $x_i$. Đầu ra vẫn đã được sắp xếp, vì phần tử cuối của nó không quá $x_i$. Phần tử cuối mới $x_i$ không quá $x_{i+1}$, vì $x$ đã được sắp xếp, và không quá $y_j$. Trường hợp $x_i > y_j$ cũng vậy, với vai trò đổi chỗ cho nhau. Khi vòng lặp dừng, một danh sách đã dùng hết, và phần còn lại của danh sách kia đã được sắp xếp và bắt đầu bằng một phần tử ít nhất bằng phần tử cuối của đầu ra. Vậy đầu ra cuối cùng đã được sắp xếp và chứa cả $p + q$ phần tử.
+
+Mỗi phép so sánh nối một phần tử, và phần tử cuối cùng luôn được nối mà không cần so sánh. Vậy có nhiều nhất $p + q - 1$ phép so sánh.
 :::
 
 ::: solution exr:asy-merge-count
@@ -122,6 +138,30 @@ Vòng lặp dừng, vì $j$ giảm 1 trong mỗi lượt và phép kiểm tra th
 1. Các trọng số mới là $w(sa) = 4$, $w(sb) = 5$ và $w(ab) = 0$. Các đường đi ngắn nhất là $s, a$ có độ dài 4 và $s, a, b$ có độ dài 4. Trong đồ thị cũ, trong số các đường đi, $s, b, a$ có độ dài 1 ngắn hơn $s, a$ có độ dài 2. Vậy đường đi ngắn nhất tới $a$ thay đổi.
 2. Cho $w(st) = 3$, $w(sx) = 1$ và $w(xt) = 1$. Đường đi ngắn nhất từ $s$ đến $t$ là $s, x, t$ có độ dài 2. Cộng 2 vào mỗi trọng số: bây giờ $s, t$ có độ dài 5, và $s, x, t$ có độ dài 6. Việc cộng một hằng số ưu ái các đường đi có ít cạnh.
 3. Khi $u$ được hoàn tất, $D(u) \le D(v)$ với mọi $v$ chưa hoàn tất, theo dòng 3. Dòng 5 đặt các giá trị mới $D(u) + w(uv) \ge D(u)$. Vậy sau vòng đó mọi đỉnh chưa hoàn tất vẫn có $D \ge D(u)$, và đỉnh được hoàn tất tiếp theo có giá trị ít nhất bằng $D(u)$. Theo quy nạp, các giá trị đã hoàn tất không bao giờ giảm, và theo @thm:dijkstra-correct chúng là các khoảng cách.
+:::
+
+::: solution exr:asy-growth-proof
+1. Viết $c = 1 + h$ với $h > 0$. Theo định lý nhị thức (@prop:bin-expansion), mọi số hạng của $(1 + h)^n$ đều không âm, nên $c^n \ge \binom{n}{k+1} h^{k+1}$ khi $n \ge k + 1$. Khi $n \ge 2k + 2$, mỗi thừa số $n, n - 1, \dots, n - k$ của $\binom{n}{k+1} = \frac{n (n-1) \cdots (n-k)}{(k+1)!}$ đều ít nhất bằng $n/2$. Vậy
+$$ \frac{n^k}{c^n} \le \frac{n^k \, (k+1)! \, 2^{k+1}}{n^{k+1} \, h^{k+1}} = \frac{D}{n} , \qquad D = \frac{(k+1)! \, 2^{k+1}}{h^{k+1}} . $$
+Cho trước $\delta > 0$, ta có $D/n < \delta$ khi $n > D/\delta$. Vậy $n^k / c^n \to 0$.
+2. Cho $m$ là một số nguyên với $m \ge 2c$. Với $n > m$,
+$$ \frac{c^n}{n!} = \frac{c^m}{m!} \cdot \frac{c}{m+1} \cdot \frac{c}{m+2} \cdots \frac{c}{n} \le \frac{c^m}{m!} \Bigl(\frac{1}{2}\Bigr)^{n-m} , $$
+và vế phải tiến tới 0. Tiếp theo, $\frac{n!}{n^n} = \frac{1}{n} \cdot \frac{2}{n} \cdots \frac{n}{n} \le \frac{1}{n}$, vì mỗi thừa số sau thừa số đầu tiên đều không quá 1.
+3. Đặt $m = \lfloor \log_2 n \rfloor$, để $2^m \le n$ và $\log_2 n < m + 1$. Khi đó $(\log_2 n)^k / n < (m+1)^k / 2^m$. Theo phần 1 với $c = 2$, và vì $(m+1)^k \le 2^k m^k$ khi $m \ge 1$, vế phải tiến tới 0 khi $m$ tăng, và $m$ tăng theo $n$.
+
+Với danh sách: $\log_2 n / n \to 0$ là phần 3 với $k = 1$. Tiếp theo, $n / (n \log_2 n) = 1/\log_2 n \to 0$, vì $\log_2 n > 1/\delta$ khi $n > 2^{1/\delta}$. Rồi $n \log_2 n / n^2 = \log_2 n / n \to 0$ lại theo phần 3, và $n^2 / n^3 = 1/n \to 0$. Phần 1 với $c = 2$ đặt $n^3$ trước $2^n$. Vì $(2/3)^n \le n / (3/2)^n$, phần 1 với $c = 3/2$ đặt $2^n$ trước $3^n$. Phần 2 với $c = 3$ đặt $3^n$ trước $n!$, và $n!/n^n \to 0$ kết thúc danh sách.
+:::
+
+::: solution exr:asy-master-all-n
+Gọi $g$ là hàm trong kết luận: $n^d$, hoặc $n^d \log_b n$, hoặc $a^{\log_b n}$. Mỗi hàm này đều không giảm, và việc nhân $n$ với $b$ nhân $g(n)$ với không quá một hằng số $M$: với $b^d$, với không quá $2 b^d$ khi $n \ge b$, hoặc với $a$. Cho $b^k \le n < b^{k+1}$ với $k \ge 1$. Định lý cho $c_1$ và $C_1$ với $c_1 g(b^j) \le T(b^j) \le C_1 g(b^j)$ với mọi $j \ge 1$. Khi đó
+$$ T(n) \le T(b^{k+1}) \le C_1 \, g(b^{k+1}) \le C_1 M \, g(b^k) \le C_1 M \, g(n) , $$
+và theo cách tương tự $T(n) \ge T(b^k) \ge c_1 g(b^k) \ge (c_1/M) \, g(b^{k+1}) \ge (c_1/M) \, g(n)$.
+:::
+
+::: solution exr:asy-dijkstra-invariant
+Tiếp theo, (I3) đúng sau vòng đó. Cho $v \notin F \cup \{u\}$, và gọi $W$ là một $(F \cup \{u\})$-hành trình ngắn nhất từ $s$ đến $v$. Nếu $W$ không đi qua $u$, nó là một $F$-hành trình, và độ dài của nó ít nhất bằng $D(v)$ cũ. Nếu đỉnh đứng trước $v$ trên $W$ là $u$, độ dài của nó ít nhất bằng $d_w(s, u) + w(uv) = D(u) + w(uv)$. Nếu $W$ đi qua $u$ sớm hơn, thì đỉnh $x$ đứng trước $v$ nằm trong $F$. Thay phần của $W$ cho đến $x$ bằng một đường đi ngắn nhất từ $s$ đến $x$. Theo (I1) và (I2), áp dụng vào lúc $x$ được hoàn tất, một đường đi như vậy chạy theo $P$ bên trong các đỉnh được hoàn tất trước $x$. Hành trình mới không dài hơn và tránh $u$, nên độ dài của nó lại ít nhất bằng $D(v)$ cũ. Vậy độ dài nhỏ nhất của một $(F \cup \{u\})$-hành trình tới $v$ là giá trị nhỏ hơn trong $D(v)$ cũ và $D(u) + w(uv)$, và đây là $D(v)$ mới sau các dòng 4 và 5. Dòng 5 cũng giữ (I1).
+
+Vòng lặp chạy nhiều nhất một lần cho mỗi đỉnh, nên nó dừng. Khi đó $D(v) = d_w(s, v)$ với $v \in F$, theo (I2). Cho $v \notin F$. Khi đó $D(v) = \infty$ theo điều kiện ở dòng 2. Nếu có một hành trình nào đó đi từ $s$ đến $v$, đỉnh đầu tiên $y$ của nó nằm ngoài $F$ sẽ có $D(y) < \infty$ theo (I3), và vòng lặp đã không dừng. Vậy $d_w(s, v) = \infty = D(v)$. Cuối cùng, theo (I1), các giá trị $D(P(v)), D(P(P(v))), \dots$ giảm xuống, hoặc giữ nguyên dọc theo các cạnh có trọng số 0, và mỗi bước theo $P$ đi tới một đỉnh được hoàn tất sớm hơn. Vậy hành trình ngược theo $P$ đến được $s$ mà không lặp lại đỉnh nào. Độ dài của nó là $D(v) = d_w(s, v)$, nên nó là một đường đi ngắn nhất.
 :::
 
 ::: solution exr:asy-timing

@@ -53,9 +53,7 @@ At the start $F$ is empty, $D(s) = 0$ is the length of the walk with no edges, a
 
 First, $D(u) = d_w(s, u)$. In the first round $u = s$ and $D(s) = 0$. In a later round, take any walk $W$ from $s$ to $u$. It starts in $F$, since $s$ was finished first, and it ends outside $F$. Let $y$ be its first vertex outside $F$. The part of $W$ from $s$ to $y$ is an $F$-walk, so by (I3) its length is at least $D(y)$, and $D(y) \ge D(u)$ by the choice of $u$ in line 3. The rest of $W$ has a length at least 0, since the weights are nonnegative. So $W$ has a length at least $D(u)$, and by (I1) $D(u)$ is the length of a walk. So $D(u) = d_w(s, u)$, and (I2) holds for $F \cup \{u\}$.
 
-Next, (I3) holds after the round. Let $v \notin F \cup \{u\}$, and let $W$ be a shortest $(F \cup \{u\})$-walk from $s$ to $v$. If $W$ does not pass through $u$, it is an $F$-walk, and its length is at least the old $D(v)$. If the vertex before $v$ on $W$ is $u$, its length is at least $d_w(s, u) + w(uv) = D(u) + w(uv)$. If $W$ passes through $u$ earlier, then the vertex $x$ before $v$ lies in $F$. Replace the part of $W$ up to $x$ by a shortest path from $s$ to $x$. By (I1) and (I2), applied when $x$ was finished, such a path runs along $P$ inside the vertices finished before $x$. The new walk is no longer and avoids $u$, so its length is again at least the old $D(v)$. So the smallest length of an $(F \cup \{u\})$-walk to $v$ is the minimum of the old $D(v)$ and $D(u) + w(uv)$, and this is the new $D(v)$ after lines 4 and 5. Line 5 also keeps (I1).
-
-The loop runs at most once for each vertex, so it stops. Then $D(v) = d_w(s, v)$ for $v \in F$, by (I2). Let $v \notin F$. Then $D(v) = \infty$ by the condition of line 2. If some walk led from $s$ to $v$, its first vertex $y$ outside $F$ would have $D(y) < \infty$ by (I3), and the loop would not have stopped. So $d_w(s, v) = \infty = D(v)$. Finally, by (I1) the values $D(P(v)), D(P(P(v))), \dots$ go down, or stay the same along edges of weight 0, and each $P$-step goes to a vertex finished earlier. So the walk back along $P$ reaches $s$ without repeating a vertex. Its length is $D(v) = d_w(s, v)$, so it is a shortest path.
+@exr:asy-dijkstra-invariant shows that (I3) also holds after the round, and that the walks back along $P$ are shortest paths when the loop stops.
 :::
 
 ::: pitfall pit:asy-negative-weights (Negative weights)
@@ -66,24 +64,7 @@ The proof uses $w(e) \ge 0$ where it says that the rest of $W$ is not negative. 
 
 Let the graph have $n$ vertices and $m$ edges. The loop runs at most $n$ times. If line 3 looks through all unfinished vertices, it takes at most $n$ steps per round. In the whole run, lines 4 and 5 look at each edge at most twice, once from each end. So this simple version takes $O(n^2 + m) = O(n^2)$ steps, since $m \le \binom{n}{2}$.
 
-For a graph with few edges, such as a road map, a faster way to find the smallest $D(u)$ helps. A [binary heap]{.idx} keeps the pairs $(D(v), v)$ in a binary tree that is filled level by level. Each vertex of the tree holds a pair with a $D$ at most those of its children, so the root holds the smallest one. Inserting a pair and removing the root each move pairs only along one path from the root to a leaf. A binary tree with $N$ vertices, filled level by level, has the height $\lfloor \log_2 N \rfloor$ (compare @prop:tree-binary-height), so each of these operations takes $O(\log N)$ steps. The function `ShortestPaths` of `examples/D1/dijkstra` uses the heap of the Go library. When $D(v)$ goes down it inserts a new pair, and it skips old pairs of finished vertices:
-
-```go file=examples/D1/dijkstra/dijkstra.go region=dijkstra
-for h.Len() > 0 {
-    u := heap.Pop(h).(item).v // a vertex with the smallest tentative distance
-    if done[u] {
-        continue // an old entry, pushed before dist[u] went down
-    }
-    done[u] = true
-    order = append(order, u)
-    for _, e := range g[u] {
-        if d := dist[u] + e.W; !done[e.To] && d < dist[e.To] {
-            dist[e.To], prev[e.To] = d, u
-            heap.Push(h, item{e.To, d})
-        }
-    }
-}
-```
+For a graph with few edges, such as a road map, a faster way to find the smallest $D(u)$ helps. A [binary heap]{.idx} keeps the pairs $(D(v), v)$ in a binary tree that is filled level by level. Each vertex of the tree holds a pair with a $D$ at most those of its children, so the root holds the smallest one. Inserting a pair and removing the root each move pairs only along one path from the root to a leaf. A binary tree with $N$ vertices, filled level by level, has the height $\lfloor \log_2 N \rfloor$ (compare @prop:tree-binary-height), so each of these operations takes $O(\log N)$ steps. The function `ShortestPaths` of `examples/D1/dijkstra` uses the heap of the Go library. When $D(v)$ goes down it inserts a new pair, and it skips old pairs of finished vertices.
 
 Each relaxation in line 5 inserts one pair, so the heap receives at most $1 + 2m$ pairs, and each pair is removed once. With $\log(2m + 1) = O(\log n)$, the running time is $O((n + m) \log n)$. For a road map with a million towns and a few million roads, this is a few times $10^7$ steps instead of $10^{12}$.
 
