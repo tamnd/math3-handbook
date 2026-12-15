@@ -1,0 +1,10 @@
+key: nivenzuckerman1991
+type: book
+authors: [Ivan Niven, Herbert S. Zuckerman, Hugh L. Montgomery]
+title: An Introduction to the Theory of Numbers
+edition: 5
+publisher: Wiley
+year: 1991
+isbn: 978-0-471-62546-9
+open: false
+note: Chapter 2 treats congruences, the Chinese remainder theorem, polynomial congruences, Lagrange's theorem, Wilson's theorem and the lifting of roots to prime powers, with many exercises.

@@ -1,0 +1,12 @@
+key: garner1959
+type: article
+authors: [Harvey L. Garner]
+title: The Residue Number System
+journal: IRE Transactions on Electronic Computers
+volume: EC-8
+number: 2
+year: 1959
+pages: 140-147
+doi: 10.1109/TEC.1959.5219515
+open: false
+note: Represents an integer by its residues modulo several coprime moduli, so that sums and products are computed one modulus at a time, and gives the conversion back to the ordinary form through mixed-radix digits, the method now named after Garner.

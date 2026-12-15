@@ -1,0 +1,5 @@
+title: 'The ring $\mathbb{Z}/n\mathbb{Z}$ and its group of units'
+budget: 26
+concepts: [complete-residue-system, zero-divisor-mod-n, unit-mod-n, reduced-residue-system, linear-congruence, polynomial-congruence, lagrange-root-bound, wilson-theorem, hensel-lifting, modular-exponentiation]
+figures: [t1-zn-opening, t1-zn-units-clock, t1-zn-linear, t1-zn-crt-units, t1-zn-squares-mod-8, t1-zn-wilson-pairs, t1-zn-hensel-tree, t1-zn-root-counts, t1-zn-square-multiply]
+sources: [gauss1801, weil1984, hensel1897, garner1959, knuth1997, irelandrosen1990, nivenzuckerman1991]

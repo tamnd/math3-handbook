@@ -1,0 +1,86 @@
+# The concept registry of shelf T (docs/content-format.md, section 6; concepts/README.md).
+# One entry for each concept, with its home: the section that defines it, with the term in bold.
+# T1 recalls divisibility, the primes, congruences, Fermat's and Euler's theorems, the Chinese remainder theorem and
+# RSA from F1 (concepts/F.yaml), and polynomials from the school shelf (concepts/S.yaml).
+
+# T1 Elementary Number Theory, Chapter 1
+- id: complete-residue-system
+  term:
+    en: complete residue system
+    vi: hệ thặng dư đầy đủ
+  forms:
+    en: [complete residue systems]
+  home: T1/01-integers-mod-n/01-zn-residues
+  prerequisites: [residue-class]
+- id: zero-divisor-mod-n
+  term:
+    en: zero divisor modulo n
+    vi: ước của không modulo n
+  forms:
+    en: [zero divisor, zero divisors]
+  home: T1/01-integers-mod-n/01-zn-residues
+  prerequisites: [residue-class]
+- id: unit-mod-n
+  term:
+    en: unit modulo n
+    vi: phần tử khả nghịch modulo n
+  forms:
+    en: [units modulo n, unit, units]
+  home: T1/01-integers-mod-n/02-zn-units
+  prerequisites: [residue-class, modular-inverse]
+  mathlib: ZMod.unitOfCoprime
+- id: reduced-residue-system
+  term:
+    en: reduced residue system
+    vi: hệ thặng dư thu gọn
+  forms:
+    en: [reduced residue systems]
+  home: T1/01-integers-mod-n/02-zn-units
+  prerequisites: [complete-residue-system, unit-mod-n, euler-phi]
+- id: linear-congruence
+  term:
+    en: linear congruence
+    vi: phương trình đồng dư bậc nhất
+  forms:
+    en: [linear congruences]
+  home: T1/01-integers-mod-n/03-zn-linear
+  prerequisites: [congruence, greatest-common-divisor, extended-euclidean-algorithm]
+- id: polynomial-congruence
+  term:
+    en: polynomial congruence
+    vi: phương trình đồng dư đa thức
+  forms:
+    en: [polynomial congruences]
+  home: T1/01-integers-mod-n/05-zn-lagrange
+  prerequisites: [congruence, polynomial]
+- id: lagrange-root-bound
+  term:
+    en: "Lagrange's theorem on polynomial congruences"
+    vi: định lý Lagrange về phương trình đồng dư đa thức
+  home: T1/01-integers-mod-n/05-zn-lagrange
+  prerequisites: [polynomial-congruence, prime, euclid-lemma, polynomial-long-division]
+  mathlib: Polynomial.card_roots'
+- id: wilson-theorem
+  term:
+    en: "Wilson's theorem"
+    vi: định lý Wilson
+  home: T1/01-integers-mod-n/05-zn-lagrange
+  prerequisites: [unit-mod-n, lagrange-root-bound, factorial]
+  mathlib: ZMod.wilsons_lemma
+- id: hensel-lifting
+  term:
+    en: Hensel lifting
+    vi: nâng nghiệm Hensel
+  forms:
+    en: ["Hensel's lemma"]
+  home: T1/01-integers-mod-n/06-zn-hensel
+  prerequisites: [polynomial-congruence, unit-mod-n, chinese-remainder-theorem]
+  mathlib: Polynomial.hensels_lemma
+- id: modular-exponentiation
+  term:
+    en: modular exponentiation
+    vi: lũy thừa môđun
+  forms:
+    en: [repeated squaring]
+  home: T1/01-integers-mod-n/07-zn-computing
+  prerequisites: [congruence, base-representation]

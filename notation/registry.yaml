@@ -1847,3 +1847,12 @@ symbols:
   - latex: '\operatorname{inv}(.)'
     meaning: the number of inversions of a permutation p, as inv(p)
     volume: D11
+  # T1 Elementary Number Theory, Chapter 1
+  - latex: '\mathbb{Z}/n\mathbb{Z}'
+    meaning: the integers modulo n, the residue classes modulo n with their sum and product
+    concept: residue-class
+    volume: T1
+  - latex: '(\mathbb{Z}/n\mathbb{Z})^{\times}'
+    meaning: the units modulo n, the classes that have an inverse
+    concept: unit-mod-n
+    volume: T1
