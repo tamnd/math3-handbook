@@ -1453,27 +1453,34 @@
 - id: mixed-partial-derivative
   term:
     en: mixed partial derivative
+    vi: đạo hàm riêng hỗn hợp
   forms:
     en: [mixed partial derivatives]
+    vi: [các đạo hàm riêng hỗn hợp]
   home: N2/06-higher-derivatives/01-hder-hessian
   prerequisites: [partial-derivative, continuity]
 - id: hessian-matrix
   term:
     en: Hessian matrix
+    vi: ma trận Hesse
   forms:
     en: [Hessian matrices, Hessian]
+    vi: [các ma trận Hesse]
   home: N2/06-higher-derivatives/01-hder-hessian
   prerequisites: [mixed-partial-derivative, gradient, jacobian-matrix, symmetric-matrix]
 - id: multi-index
   term:
     en: multi-index
+    vi: đa chỉ số
   forms:
     en: [multi-indices]
+    vi: [các đa chỉ số]
   home: N2/06-higher-derivatives/05-hder-multi-index
   prerequisites: [natural-number, factorial, taylor-polynomial]
 - id: laplacian
   term:
     en: Laplacian
+    vi: toán tử Laplace
   forms:
     en: [Laplacians]
   home: N2/06-higher-derivatives/06-hder-laplacian
@@ -1481,8 +1488,10 @@
 - id: harmonic-function
   term:
     en: harmonic function
+    vi: hàm điều hòa
   forms:
     en: [harmonic functions, harmonic]
+    vi: [các hàm điều hòa, điều hòa]
   home: N2/06-higher-derivatives/06-hder-laplacian
   prerequisites: [laplacian]
 # N2 Multivariable Calculus, Chapter 9
