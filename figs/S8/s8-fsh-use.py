@@ -3,7 +3,7 @@
 fig:fsh-missing: Kim's test scores 6, 8 and 5, and a dashed fourth tower of 9 that makes the mean 7.
 fig:fsh-jumps: Kim's 3 long jumps, 105, 115 and 110 cm, and Ben's 4 jumps, 100, 110, 95 and 115 cm, as dots over
 two lines from 90 to 120 cm, with a wedge at each mean (110 and 105).
-fig:fsh-pocket: the pocket money of 5 children, 2, 2, 3, 3 and 40 pounds, and the mean 10 as a dashed line.
+fig:fsh-pocket: the pocket money of 5 children, 2, 2, 3, 3 and 40, and the mean 10 as a dashed line.
 fig:fsh-game: a round of "Make the mean": the die shows 6, the hand is 2, 9, 5, 10 and 4, and the cards 9, 5 and 4
 are chosen; their mean is 6.
 fig:fsh-practice: (a) towers of 5, 9, 2 and 8; (b) towers of 3, 7, 5, 6 and 4.

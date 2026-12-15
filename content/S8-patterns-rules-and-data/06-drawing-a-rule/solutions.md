@@ -15,15 +15,15 @@ title: Solutions
 :::
 
 ::: answer chk:drw-read
-1. 9 pounds and 17 pounds. Check: $2 \times 3 + 3 = 9$ and $2 \times 7 + 3 = 17$.
+1. 9 and 17. Check: $2 \times 3 + 3 = 9$ and $2 \times 7 + 3 = 17$.
 2. A ride of 5 km: $13 - 3 = 10$ and $10 \div 2 = 5$.
-3. A ride of 0 km still costs the 3 pounds to start. So the line meets the line going up at 3, not at 0.
+3. A ride of 0 km still costs the 3 to start. So the line meets the line going up at 3, not at 0.
 :::
 
 ::: answer chk:drw-two-rules
-1. Only for 1 km: B costs 4 pounds and A costs 6. For 2 km both cost 7 pounds, and after that A is cheaper.
+1. Only for 1 km: B costs 4 and A costs 6. For 2 km both cost 7, and after that A is cheaper.
 2. They cross at $(4, 8)$: $2 \times 4 = 8$ and $4 + 4 = 8$.
-3. Yes, for 1 km: C costs 4 pounds and A costs 6. For 2 km C costs 8 and A costs 7, and A stays cheaper after that.
+3. Yes, for 1 km: C costs 4 and A costs 6. For 2 km C costs 8 and A costs 7, and A stays cheaper after that.
 :::
 
 ::: answer chk:drw-join
@@ -69,7 +69,7 @@ They cross at $(3, 12)$. For the input 5, $4n$ gives 20 and $2n + 6$ gives 16, s
 :::
 
 ::: solution exr:drw-join-or-not
-(a) Join: the plant has a height at every moment, between the weeks too. (b) Leave apart: there are no half bicycles. (c) Leave apart: the money jumps by 2 pounds on the day you add it, and does not grow in between.
+(a) Join: the plant has a height at every moment, between the weeks too. (b) Leave apart: there are no half bicycles. (c) Leave apart: the money jumps by 2 on the day you add it, and does not grow in between.
 :::
 
 ::: solution exr:drw-down

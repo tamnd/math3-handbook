@@ -15,7 +15,7 @@ The rule of the legs can use any letter: $4t$, $4n$ or $4k$. Each one says "4 ti
 :::
 
 ::: pitfall pit:ltr-thing (A letter as a thing)
-In a shop, a pen costs 3 pounds. Ben writes "$3p$" and reads it as "3 pens". But in a rule, $p$ must be a number. If $p$ is the number of pens, then $3p$ is the number of pounds to pay: with $p = 4$ pens, $3p = 12$ pounds. Always say what number the letter stands for: "$p$ is the number of pens".
+In a shop, a pen costs 3. Ben writes "$3p$" and reads it as "3 pens". But in a rule, $p$ must be a number. If $p$ is the number of pens, then $3p$ is the price to pay: with $p = 4$ pens, $3p = 12$. Always say what number the letter stands for: "$p$ is the number of pens".
 :::
 
 ::: example ex:ltr-two-letters (Two numbers that change together)

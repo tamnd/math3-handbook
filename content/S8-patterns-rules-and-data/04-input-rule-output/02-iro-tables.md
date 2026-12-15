@@ -21,7 +21,7 @@ The inputs do not have to come in order, and they do not have to go up by 1. For
 :::
 
 ::: example ex:iro-shop (A table in a shop)
-Pencils cost 2 pounds each. The machine is "$\times 2$": the input is the number of pencils, and the output is the price in pounds. Input 3 gives output 6, and input 8 gives output 16.
+Pencils cost 2 each. The machine is "$\times 2$": the input is the number of pencils, and the output is the price. Input 3 gives output 6, and input 8 gives output 16.
 :::
 
 ::: pitfall pit:iro-rows (Mixing the rows)
@@ -31,5 +31,5 @@ Ben puts 4 in the machine "$\times 3$, then $+ 1$" and writes 13 in the top row.
 ::: check chk:iro-tables
 1. Fill the table of the machine "$\times 2$, then $+ 5$" for the inputs 1, 2, 3, 4 and 10.
 2. A table has the inputs 1, 2, 3 and the outputs 10, 20, 30. What is a rule that fits?
-3. Bus tickets cost 3 pounds each. Make a table for 1 to 5 tickets.
+3. Bus tickets cost 3 each. Make a table for 1 to 5 tickets.
 :::

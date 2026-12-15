@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.32pt" height="144.57pt" viewBox="0 0 353.32 144.57">
 <!-- figure s8-drw-join from figs/S8/s8-drw-reading.py, function join; fig:drw-join -->
-<metadata id="m3-figure">{"name": "s8-drw-join", "source": "figs/S8/s8-drw-reading.py", "function": "join", "labels": ["fig:drw-join"], "sha256": "4ed87fce830dcf31d729d8ba5941e540607bb7763b7badd982bb6e27c31cad9a"}</metadata>
+<metadata id="m3-figure">{"name": "s8-drw-join", "source": "figs/S8/s8-drw-reading.py", "function": "join", "labels": ["fig:drw-join"], "sha256": "a49e617e3bf7ca52c1b32af8febfaca1c0f6e679d0f5b9751b2f51a53a6fd690"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

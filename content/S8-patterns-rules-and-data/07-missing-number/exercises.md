@@ -43,7 +43,7 @@ Ben solves $\square \times 5 + 10 = 60$ like this: $60 \div 5 = 12$ and $12 - 10
 :::
 
 ::: exercise exr:mbx-trip {level=2}
-A class of 30 children goes to a museum. The bus costs 90 pounds, and each child's ticket costs the same. The whole trip costs 240 pounds. Write an equation, and find the price of one ticket.
+A class of 30 children goes to a museum. The bus costs 90, and each child's ticket costs the same. The whole trip costs 240. Write an equation, and find the price of one ticket.
 :::
 
 ::: exercise exr:mbx-cube {level=2}

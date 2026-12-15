@@ -63,8 +63,8 @@ def fares(c):
     check("fares", fares, [5, 7, 9, 11, 13])
     check("4 km", run(4, FARE)[-1], 11)
     check("10 km", run(10, FARE)[-1], 23)
-    check("19 pounds", run(19, [("-", 3), ("/", 2)])[-1], 8)
-    io_table(c, [["km"] + [str(k) for k in range(1, 6)], ["pounds"] + [str(v) for v in fares]],
+    check("fare 19", run(19, [("-", 3), ("/", 2)])[-1], 8)
+    io_table(c, [["km"] + [str(k) for k in range(1, 6)], ["fare"] + [str(v) for v in fares]],
              at=(-0.6, 0.45), w=0.95, head=1.6)
     c.label((-0.6 + 1.6 + 5 * 0.95 + 0.2, -0.25), r"\times 2,\ \text{then} + 3", pos="right", size="large",
             color="accent")

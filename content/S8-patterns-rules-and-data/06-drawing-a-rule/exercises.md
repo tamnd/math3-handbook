@@ -35,7 +35,7 @@ In @fig:drw-practice (b), which points are in a straight line: those of $P$, of 
 :::
 
 ::: exercise exr:drw-backwards {level=2}
-Use the graph of the taxi in @fig:drw-read. Which ride costs 17 pounds? Check with the rule.
+Use the graph of the taxi in @fig:drw-read. Which ride costs 17? Check with the rule.
 :::
 
 ::: exercise exr:drw-cross {level=2}
@@ -43,7 +43,7 @@ Draw the rules $4n$ and $2n + 6$ on one grid for the inputs 0 to 5. Where do the
 :::
 
 ::: exercise exr:drw-join-or-not {level=2}
-Join the points or not? Explain each answer. (a) The height of a plant measured each week. (b) The number of wheels on 1, 2, 3 and 4 bicycles. (c) The money in a jar when you add 2 pounds each week.
+Join the points or not? Explain each answer. (a) The height of a plant measured each week. (b) The number of wheels on 1, 2, 3 and 4 bicycles. (c) The money in a jar when you add 2 each week.
 :::
 
 ::: exercise exr:drw-down {level=2}
@@ -51,7 +51,7 @@ A bottle holds 12 glasses of juice. Each day Ben drinks 2 glasses. Make a table 
 :::
 
 ::: exercise exr:drw-phone {level=2}
-Phone plan A costs 10 pounds a month and 1 pound for each film. Plan B costs nothing a month and 3 pounds for each film. Draw both rules for 0 to 8 films. For how many films is plan B cheaper?
+Phone plan A costs 10 a month and 1 for each film. Plan B costs nothing a month and 3 for each film. Draw both rules for 0 to 8 films. For how many films is plan B cheaper?
 :::
 
 ::: exercise exr:drw-through-two {level=3}

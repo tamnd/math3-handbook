@@ -23,7 +23,7 @@ Find the mean. (a) 7, 8 (b) 3, 4, 4, 6 (c) 0, 1, 1, 0, 3
 :::
 
 ::: exercise exr:fsh-money {level=1}
-Five friends have 3, 5, 0, 8 and 4 pounds. They put their money together and share it fairly. How much does each friend get?
+Five friends have 3, 5, 0, 8 and 4 coins. They put their money together and share it fairly. How much does each friend get?
 :::
 
 ::: exercise exr:fsh-missing-a {level=1}

@@ -27,7 +27,7 @@ title: Solutions
 :::
 
 ::: answer chk:mbx-stories
-1. $20 - 5 \times \square = 5$. The stickers cost $20 - 5 = 15$ pounds, so $5 \times \square = 15$, and one sticker costs 3 pounds. Check: $20 - 15 = 5$.
+1. $20 - 5 \times \square = 5$. The stickers cost $20 - 5 = 15$, so $5 \times \square = 15$, and one sticker costs 3. Check: $20 - 15 = 5$.
 2. $29 + 3 = 32$ and $32 \div 4 = 8$. His number was 8.
 3. $4 \times \square + 5 = 41$. Then $41 - 5 = 36$ and $36 \div 4 = 9$. Ben is 9. Check: $4 \times 9 + 5 = 41$.
 :::
@@ -69,7 +69,7 @@ Check: $2 \times 5 + 10 = 20$, not 60, so 2 is wrong. Ben undid the inside step 
 :::
 
 ::: solution exr:mbx-trip
-Let one ticket cost $\square$ pounds. Then $30 \times \square + 90 = 240$. Undo "$+ 90$": 150. Undo "$\times 30$": 5. A ticket costs 5 pounds. Check: $30 \times 5 + 90 = 240$.
+Let one ticket cost $\square$. Then $30 \times \square + 90 = 240$. Undo "$+ 90$": 150. Undo "$\times 30$": 5. A ticket costs 5. Check: $30 \times 5 + 90 = 240$.
 :::
 
 ::: solution exr:mbx-cube
@@ -93,5 +93,5 @@ Call the first number $\square$. The next two are $\square + 1$ and $\square + 2
 :::
 
 ::: solution exr:mbx-story
-For example: "Kim buys 4 books at the same price and a bag for 3 pounds. She pays 31 pounds. What does one book cost?" Then $31 - 3 = 28$ and $28 \div 4 = 7$. One book costs 7 pounds. Check: $4 \times 7 + 3 = 31$.
+For example: "Kim buys 4 books at the same price and a bag for 3. She pays 31. What does one book cost?" Then $31 - 3 = 28$ and $28 \div 4 = 7$. One book costs 7. Check: $4 \times 7 + 3 = 31$.
 :::

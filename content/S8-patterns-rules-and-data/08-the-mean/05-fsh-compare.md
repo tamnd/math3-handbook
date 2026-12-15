@@ -17,11 +17,11 @@ Class A has 25 children, and they read 150 books this term. Class B has 30 child
 The mean does not always tell a good story. @fig:fsh-pocket shows the pocket money of five children in one week.
 
 ::: figure fig:fsh-pocket {fig=s8-fsh-pocket width=0.7}
-The pocket money of five children in one week, in pounds: 2, 2, 3, 3 and 40. The mean is 10 pounds, but four of the five children get less than 4 pounds.
+The pocket money of five children in one week: 2, 2, 3, 3 and 40. The mean is 10, but four of the five children get less than 4.
 :::
 
 ::: pitfall pit:fsh-one-large (One large number pulls the mean)
-The sum of the pocket money is 50 pounds, so the mean is $50 \div 5 = 10$ pounds. A new child who hears "the mean is 10 pounds" may think that most children get about 10 pounds. In fact four of the five get 2 or 3 pounds. One large number pulls the mean up. Before you use a mean, look at the numbers.
+The sum of the pocket money is 50, so the mean is $50 \div 5 = 10$. A new child who hears "the mean is 10" may think that most children get about 10. In fact four of the five get 2 or 3. One large number pulls the mean up. Before you use a mean, look at the numbers.
 :::
 
 In S13 (Data and Chance) you meet other ways to describe the middle of a list, which are not pulled so much by one large number.

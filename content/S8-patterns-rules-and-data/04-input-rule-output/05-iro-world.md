@@ -2,16 +2,16 @@
 title: Rules in the world
 ---
 
-Many prices follow a rule with two steps. A taxi in Lan's town costs 3 pounds to start, and 2 pounds for each kilometre. @fig:iro-taxi shows the fares.
+Many prices follow a rule with two steps. A taxi in Lan's town costs 3 to start, and 2 for each kilometre. @fig:iro-taxi shows the fares.
 
 ::: figure fig:iro-taxi {fig=s8-iro-taxi width=1}
-The fares of the taxi: 3 pounds to start and 2 pounds for each kilometre. The input is the number of kilometres, and the output is the fare in pounds.
+The fares of the taxi: 3 to start and 2 for each kilometre. The input is the number of kilometres, and the output is the fare.
 :::
 
-The rule is "$\times 2$, then $+ 3$", or $2k + 3$ with $k$ the number of kilometres. A ride of 4 km costs $2 \times 4 + 3 = 11$ pounds. A ride of 10 km costs 23 pounds.
+The rule is "$\times 2$, then $+ 3$", or $2k + 3$ with $k$ the number of kilometres. A ride of 4 km costs $2 \times 4 + 3 = 11$. A ride of 10 km costs 23.
 
 ::: example ex:iro-taxi-back (How far did she go?)
-Kim paid 19 pounds for a taxi ride. Run the rule backwards: $19 - 3 = 16$, and $16 \div 2 = 8$. She went 8 km.
+Kim paid 19 for a taxi ride. Run the rule backwards: $19 - 3 = 16$, and $16 \div 2 = 8$. She went 8 km.
 :::
 
 ::: example ex:iro-cook (Cooking time)
@@ -19,7 +19,7 @@ A recipe says: cook a chicken for 40 minutes for each kilogram, and then 20 minu
 :::
 
 ::: pitfall pit:iro-start (Forget the start price)
-Ben says: "1 km costs 2 pounds, so 5 km cost 10 pounds." He forgot the 3 pounds to start. A ride of 5 km costs $10 + 3 = 13$ pounds.
+Ben says: "1 km costs 2, so 5 km cost 10." He forgot the 3 to start. A ride of 5 km costs $10 + 3 = 13$.
 :::
 
 ## Game: Guess my rule
@@ -38,6 +38,6 @@ A round of "Guess my rule". Kim asked for the inputs 1, 2 and 5. What is the rul
 
 ::: check chk:iro-world
 1. In the game of @fig:iro-game, what is the rule? What is the output for 10?
-2. A gym costs 10 pounds to join and 5 pounds for each visit. Write the rule, and find the cost of 6 visits.
-3. A ride in Lan's taxi cost 27 pounds. How far was it?
+2. A gym costs 10 to join and 5 for each visit. Write the rule, and find the cost of 6 visits.
+3. A ride in Lan's taxi cost 27. How far was it?
 :::

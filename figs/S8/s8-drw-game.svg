@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.14pt" height="180.59pt" viewBox="0 0 254.14 180.59">
 <!-- figure s8-drw-game from figs/S8/s8-drw-reading.py, function game; fig:drw-game -->
-<metadata id="m3-figure">{"name": "s8-drw-game", "source": "figs/S8/s8-drw-reading.py", "function": "game", "labels": ["fig:drw-game"], "sha256": "4ed87fce830dcf31d729d8ba5941e540607bb7763b7badd982bb6e27c31cad9a"}</metadata>
+<metadata id="m3-figure">{"name": "s8-drw-game", "source": "figs/S8/s8-drw-reading.py", "function": "game", "labels": ["fig:drw-game"], "sha256": "a49e617e3bf7ca52c1b32af8febfaca1c0f6e679d0f5b9751b2f51a53a6fd690"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

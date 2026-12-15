@@ -17,7 +17,7 @@ A candle is 20 cm tall. Each hour it burns, it gets 2 cm shorter. After $h$ hour
 Ask: "Does a number between two inputs make sense?" If it does, join the points. If only whole numbers make sense, such as numbers of people, tickets or squares, leave the points apart.
 
 ::: pitfall pit:drw-join-all (Joining every time)
-Ben joins the points of the price of bus tickets: 1 ticket costs 3 pounds, 2 tickets cost 6 pounds. His line says that 1.5 tickets cost 4.50 pounds. No one sells half a ticket. Leave the points apart.
+Ben joins the points of the price of bus tickets: 1 ticket costs 3, 2 tickets cost 6. His line says that 1.5 tickets cost 4.5. No one sells half a ticket. Leave the points apart.
 :::
 
 ## Game: Name my line

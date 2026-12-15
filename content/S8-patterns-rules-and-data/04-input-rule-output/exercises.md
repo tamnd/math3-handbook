@@ -23,7 +23,7 @@ Fill the table of the machine "$\times 4$, then $- 1$" for the inputs 1, 2, 3, 4
 :::
 
 ::: exercise exr:iro-cinema {level=1}
-Cinema tickets cost 6 pounds each. Make an input-output table for 1 to 5 tickets. What is the rule?
+Cinema tickets cost 6 each. Make an input-output table for 1 to 5 tickets. What is the rule?
 :::
 
 ::: exercise exr:iro-find-add {level=1}
@@ -47,7 +47,7 @@ The machine is "$+ 2$, then $\times 5$". The output is 40. What went in? Check y
 :::
 
 ::: exercise exr:iro-taxi-two {level=2}
-In Kim's town, a taxi costs 5 pounds to start and 3 pounds for each kilometre. (a) Make a table for 1 to 5 km. (b) What does a ride of 10 km cost? (c) Kim paid 35 pounds. How far did she go?
+In Kim's town, a taxi costs 5 to start and 3 for each kilometre. (a) Make a table for 1 to 5 km. (b) What does a ride of 10 km cost? (c) Kim paid 35. How far did she go?
 :::
 
 ::: exercise exr:iro-chain {level=2}

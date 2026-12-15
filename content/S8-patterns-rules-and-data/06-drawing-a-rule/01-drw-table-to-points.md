@@ -11,7 +11,7 @@ The table of $3n + 1$ and its points. The column with input 3 and output 10 beco
 The outputs of the table go up to 16. A grid with one square for each 1 up would not fit on the page. So Kim uses a scale with a step of 2 on the line going up: each square up is 2 sticks. The point $(3, 10)$ is then 5 squares up. The scale going across still has a step of 1.
 
 ::: example ex:drw-plot-cards (Plot a table)
-A shop sells cards at 2 pounds each. The table has the inputs 1, 2, 3, 4 and the outputs 2, 4, 6, 8. The points are $(1, 2)$, $(2, 4)$, $(3, 6)$ and $(4, 8)$. With 0 cards you pay 0 pounds, so the origin $(0, 0)$ belongs to the rule too.
+A shop sells cards at 2 each. The table has the inputs 1, 2, 3, 4 and the outputs 2, 4, 6, 8. The points are $(1, 2)$, $(2, 4)$, $(3, 6)$ and $(4, 8)$. With 0 cards you pay 0, so the origin $(0, 0)$ belongs to the rule too.
 :::
 
 ::: example ex:drw-names (Names on the lines)

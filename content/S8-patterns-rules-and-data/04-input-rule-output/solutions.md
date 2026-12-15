@@ -28,7 +28,7 @@ title: Solutions
 
 ::: answer chk:iro-world
 1. The outputs 4, 7 and 16 go up by 3 for each 1 that the input goes up. So multiply by 3, and then add 1. The rule is "$\times 3$, then $+ 1$". The output for 10 is 31.
-2. "$\times 5$, then $+ 10$". Six visits cost $30 + 10 = 40$ pounds.
+2. "$\times 5$, then $+ 10$". Six visits cost $30 + 10 = 40$.
 3. $27 - 3 = 24$, and $24 \div 2 = 12$. It was 12 km.
 :::
 
@@ -51,7 +51,7 @@ For 4: $4 + 5 = 9$ and $9 \times 2 = 18$. For 10: $15 \times 2 = 30$.
 :::
 
 ::: solution exr:iro-cinema
-The outputs are 6, 12, 18, 24 and 30 pounds. The rule is "$\times 6$".
+The outputs are 6, 12, 18, 24 and 30. The rule is "$\times 6$".
 :::
 
 ::: solution exr:iro-find-add
@@ -75,7 +75,7 @@ The last step was "$\times 5$", so divide first: $40 \div 5 = 8$. Then $8 - 2 = 
 :::
 
 ::: solution exr:iro-taxi-two
-(a) 8, 11, 14, 17 and 20 pounds. (b) $30 + 5 = 35$ pounds. (c) $35 - 5 = 30$ and $30 \div 3 = 10$. She went 10 km.
+(a) 8, 11, 14, 17 and 20. (b) $30 + 5 = 35$. (c) $35 - 5 = 30$ and $30 \div 3 = 10$. She went 10 km.
 :::
 
 ::: solution exr:iro-chain

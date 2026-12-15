@@ -2,20 +2,20 @@
 title: From a story to an equation
 ---
 
-Ben buys 3 pens, all at the same price, and a notebook for 2 pounds. He pays 11 pounds in all. What does one pen cost? Ben follows five steps.
+Ben buys 3 pens, all at the same price, and a notebook for 2. He pays 11 in all. What does one pen cost? Ben follows five steps.
 
-1. Choose the unknown. The price of one pen, in pounds, is $\square$.
+1. Choose the unknown. The price of one pen is $\square$.
 2. Draw a bar of the story, as in @fig:mbx-story.
 3. Write the equation: $3 \times \square + 2 = 11$.
 4. Solve it. Undo "$+ 2$": $11 - 2 = 9$. Undo "$\times 3$": $9 \div 3 = 3$.
-5. Check in the story, and answer in words. Three pens at 3 pounds and the notebook cost $9 + 2 = 11$ pounds. One pen costs 3 pounds.
+5. Check in the story, and answer in words. Three pens at 3 and the notebook cost $9 + 2 = 11$. One pen costs 3.
 
 ::: figure fig:mbx-story {fig=s8-mbx-story width=1}
-The bar of Ben's story: three equal parts for the pens and a part of 2 pounds for the notebook make 11 pounds.
+The bar of Ben's story: three equal parts for the pens and a part of 2 for the notebook make 11.
 :::
 
 ::: example ex:mbx-cinema (Cinema tickets)
-Four friends buy 4 tickets for the cinema and a bucket of popcorn for 6 pounds. They pay 38 pounds. Let $t$ be the price of one ticket in pounds. Then $4t + 6 = 38$. Undo "$+ 6$": 32. Undo "$\times 4$": 8. One ticket costs 8 pounds. Check: $4 \times 8 + 6 = 38$. Here $t$ is the price in pounds, not a ticket (@sec:ltr-number).
+Four friends buy 4 tickets for the cinema and a bucket of popcorn for 6. They pay 38. Let $t$ be the price of one ticket. Then $4t + 6 = 38$. Undo "$+ 6$": 32. Undo "$\times 4$": 8. One ticket costs 8. Check: $4 \times 8 + 6 = 38$. Here $t$ is a price, not a ticket (@sec:ltr-number).
 :::
 
 ::: example ex:mbx-ages (Two ages)
@@ -42,7 +42,7 @@ A round of "Think of a number". Kim's secret number goes through "$\times 2$" an
 To make the game harder, use three steps, or a step such as "I multiply it by itself". Then B may need guess, check and improve.
 
 ::: check chk:mbx-stories
-1. Kim buys 5 stickers, all at the same price. She pays with a 20-pound note and gets 5 pounds back. Write an equation, and find the price of one sticker.
+1. Kim buys 5 stickers, all at the same price. She pays with a note of 20 and gets 5 back. Write an equation, and find the price of one sticker.
 2. In "Think of a number", Ben says, "I multiply it by 4. I take away 3. I get 29." What was his number?
 3. Ben's dad is 41. His age is 5 years more than 4 times Ben's age. How old is Ben?
 :::

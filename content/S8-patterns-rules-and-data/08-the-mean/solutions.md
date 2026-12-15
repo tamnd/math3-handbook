@@ -49,7 +49,7 @@ $3 + 7 + 5 + 6 + 4 = 25$ and $25 \div 5 = 5$. Over 5: $2 + 1 = 3$. Under 5: $2 +
 :::
 
 ::: solution exr:fsh-money
-$3 + 5 + 0 + 8 + 4 = 20$ pounds, and $20 \div 5 = 4$. Each friend gets 4 pounds.
+$3 + 5 + 0 + 8 + 4 = 20$, and $20 \div 5 = 4$. Each friend gets 4 coins.
 :::
 
 ::: solution exr:fsh-missing-a

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.27pt" height="92.27pt" viewBox="0 0 371.27 92.27">
 <!-- figure s8-mbx-game from figs/S8/s8-mbx-solve.py, function game; fig:mbx-game -->
-<metadata id="m3-figure">{"name": "s8-mbx-game", "source": "figs/S8/s8-mbx-solve.py", "function": "game", "labels": ["fig:mbx-game"], "sha256": "ab06c35094c7d563bbd94dbbcc6b0b663ac1da3d12ad0133630657e5e45701e4"}</metadata>
+<metadata id="m3-figure">{"name": "s8-mbx-game", "source": "figs/S8/s8-mbx-solve.py", "function": "game", "labels": ["fig:mbx-game"], "sha256": "1d505442ec6c18ee9f0bf9890d242c220a55c982eb071c7b762a51186ab90e04"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

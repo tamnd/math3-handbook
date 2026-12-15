@@ -1,7 +1,7 @@
 """S8, Chapter 6, fig:drw-read, fig:drw-two, fig:drw-join, fig:drw-game and fig:drw-practice.
 
-fig:drw-read: the taxi fares 2k + 3 for 0 to 8 km, with the guide for 6 km (15 pounds) and the dashed guide back
-from 11 pounds (4 km).
+fig:drw-read: the taxi fares 2k + 3 for 0 to 8 km, with the guide for 6 km (15) and the dashed guide back
+from 11 (4 km).
 fig:drw-two: firm A, k + 5, and firm B, 3k + 1, for 0 to 5 km; they cross at (2, 7).
 fig:drw-join: (a) the sticks 3n + 1 as separate dots; (b) the candle 20 - 2h for 0 to 10 hours, joined, with a candle.
 fig:drw-game: the line of 3n + 3 with the asked points (0, 3) and (4, 15).
@@ -22,11 +22,11 @@ def fare(k):
 @figure("s8-drw-read", size=(4.4, 3.0))
 def read(c):
     kid(c)
-    ch = Chart(c, 8, 20, ystep=2, ux=0.6, uy=0.24, xname="km", yname="pounds")
+    ch = Chart(c, 8, 20, ystep=2, ux=0.6, uy=0.24, xname="km", yname="fare")
     ch.rule(fare, 0, 8)
     ch.dots([(k, fare(k)) for k in range(0, 9)], r=1.8)
     check("6 km", fare(6), 15)
-    check("11 pounds", (11 - 3) // 2, 4)
+    check("fare 11", (11 - 3) // 2, 4)
     ch.guide(6, 15)
     ch.guide(4, 11, dash="dashed", back=True, color="ink")
 
@@ -38,7 +38,7 @@ def two(c):
     B = lambda k: 3 * k + 1
     cross = [k for k in range(0, 6) if A(k) == B(k)]
     check("crossing", cross, [2])
-    ch = Chart(c, 5, 16, ystep=2, ux=0.8, uy=0.3, xname="km", yname="pounds")
+    ch = Chart(c, 5, 16, ystep=2, ux=0.8, uy=0.3, xname="km", yname="fare")
     ch.rule(A, 0, 5, color="ink", width=1.0)
     ch.rule(B, 0, 5, color="accent", width=1.2)
     ch.rings([(k, A(k)) for k in range(0, 6)], r=2.0)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198.9pt" height="146.08pt" viewBox="0 0 198.9 146.08">
 <!-- figure s8-fsh-pocket from figs/S8/s8-fsh-use.py, function pocket; fig:fsh-pocket -->
-<metadata id="m3-figure">{"name": "s8-fsh-pocket", "source": "figs/S8/s8-fsh-use.py", "function": "pocket", "labels": ["fig:fsh-pocket"], "sha256": "bd89c0677a369350d17c689c5a5bcdceeaeab2c6e60af4f5f1eac54bbacd365f"}</metadata>
+<metadata id="m3-figure">{"name": "s8-fsh-pocket", "source": "figs/S8/s8-fsh-use.py", "function": "pocket", "labels": ["fig:fsh-pocket"], "sha256": "181f71f7486c91773a4b7700f9d40891e590bd20c6fc5ce444a69aa9f3435552"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

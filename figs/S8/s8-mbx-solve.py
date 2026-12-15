@@ -4,7 +4,7 @@ fig:mbx-wrap: the box wrapped first in "x 3" and then in "+ 4", with 19 outside;
 fig:mbx-guess: guess, check and improve for box x box + box = 90: (a) the table of the guesses 5, 10, 8 and 9 with
 their results; (b) the guesses on a number line, closing in on 9.
 fig:mbx-card: rectangles 3 cm longer than they are wide, for the widths 4, 6 and 5; the area 40 comes with 5.
-fig:mbx-story: the bar of 3 pens at the same price and a notebook of 2 pounds, 11 pounds in all.
+fig:mbx-story: the bar of 3 pens at the same price and a notebook of 2, 11 in all.
 fig:mbx-game: a round of "Think of a number": the hidden card, "x 2", "+ 5" and 31, and the undoing 31, 26, 13.
 fig:mbx-practice: three balances for the exercises: 2 bags and 3 cubes against 11 cubes; 4 bags and 2 cubes
 against a bag and 17 cubes; 3 bags and 5 cubes against 2 bags and 11 cubes.
@@ -114,7 +114,7 @@ def story(c):
     price, note, total = 3, 2, 11
     check("story", 3 * price + note, total)
     u = 0.7
-    end = strip(c, [price, price, price, note], [BOX, BOX, BOX, "2"], unit=u, total=r"11\ \text{pounds}",
+    end = strip(c, [price, price, price, note], [BOX, BOX, BOX, "2"], unit=u, total=r"11\ \text{in all}",
                 fills=[LIGHT, LIGHT, LIGHT, "white"], dashed=(0, 1, 2))
     for k, w in enumerate(["pen", "pen", "pen", "notebook"]):
         x = (k * price + (note if k == 3 else price) / 2) * u
