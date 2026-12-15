@@ -6,9 +6,9 @@ title: Notes
 
 The first tables of trigonometry were tables of chords, not of sines. Ptolemy of Alexandria, in his Almagest of about AD 150, gave the length of the chord of a circle for each angle from $\frac12^\circ$ to $180^\circ$ in steps of $\frac12^\circ$. To fill the table, he proved a theorem about four points on a circle, now called the theorem of Ptolemy. In modern words, it gives the chord of the sum and of the difference of two angles from the chords of the angles. So Ptolemy used the addition formulas, in the language of chords [@maor1998].
 
-The product formulas of @exr:afm-products had a second life in the sixteenth century. Astronomers had to multiply numbers with many digits. With a table of cosines, the formula $\cos a \cos b = \frac12\left(\cos(a - b) + \cos(a + b)\right)$ turns a product into a sum and a few look-ups in the table. This method, called prosthaphaeresis, was in use around 1580 at the observatory of Tycho Brahe, some decades before John Napier published his logarithms in 1614 [@maor1998]. Logarithms do the same work, as S18 shows, and they replaced the method.
+The product formulas of @exr:afm-products had a second life in the sixteenth century. Astronomers had to multiply numbers with many digits. With a table of cosines, the formula $\cos a \cos b = \frac12\left(\cos(a - b) + \cos(a + b)\right)$ turns a product into a sum and a few look-ups in the table. This method, called prosthaphaeresis, was in use from 1580 at the observatory of Tycho Brahe [@thoren1988]. John Napier published his logarithms in 1614 [@oconnor1998na]. Logarithms do the same work, as S18 shows, and they replaced the method.
 
-The maximum problem of @exr:afm-regiomontanus goes back to a letter of Regiomontanus from 1471. It is one of the first problems of the largest value of a quantity since antiquity.
+Regiomontanus posed the maximum problem of @exr:afm-regiomontanus in 1471 to Christian Roder, a professor at Erfurt. Dörrie calls it the first problem of a largest value in the history of mathematics since antiquity [@dorrie1965].
 
 ## Where it goes
 

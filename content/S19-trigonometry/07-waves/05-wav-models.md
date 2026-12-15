@@ -2,7 +2,7 @@
 title: "Waves in the world"
 ---
 
-Many quantities rise and fall again and again in the same way: the height of a seat on a wheel, the depth of the water in a harbour, the hours of daylight over a year. A sinusoid is often a good model for them. In this section we build such models from a description or from data, and we use them to answer questions.
+The height of a seat on a wheel, the depth of the water in a harbour and the hours of daylight rise and fall again and again. In this section we model them with sinusoids.
 
 ## How to build a model
 
@@ -58,7 +58,7 @@ $$ L(t) = 12 + 1.3\sin\frac{2\pi(t - 80)}{365} . $$
 It has its largest value a quarter of a year later, at $t = 80 + 91.25 \approx 171$, which is 20 June. On 15 May, day 135, the model gives $L(135) \approx 12 + 1.3 \cdot 0.81 \approx 13.1$ hours.
 :::
 
-In this model the numbers are approximate. The length of a day also depends on the bending of light in the air and on what we call sunrise. But the model shows the main features: the length changes fastest near the equinoxes, where the sinusoid crosses its midline, and slowest near the longest and the shortest day.
+The numbers of this model are approximate, but it shows the main features: the length changes fastest near the equinoxes, where the sinusoid crosses its midline, and slowest near the longest and the shortest day.
 
 ::: check chk:wav-models
 1. In @ex:wav-tide, at what times is the next low water after 15:24? What is the depth then?

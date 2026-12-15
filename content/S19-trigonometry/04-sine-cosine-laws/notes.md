@@ -4,9 +4,9 @@ title: Notes
 
 ## History
 
-Euclid has the law of cosines in the Elements, without the word cosine. Proposition II.12 says that the square on the side opposite an obtuse angle is larger than the sum of the squares on the other two sides by twice a certain rectangle. Proposition II.13 says that the square opposite an acute angle is smaller by twice such a rectangle. The rectangle has the sides $a$ and $b \cos C$, the projection of one side on the other.
+Euclid has the law of cosines in the Elements, without the word cosine. Proposition II.12 says that the square on the side opposite an obtuse angle is larger than the sum of the squares on the other two sides by twice a certain rectangle. Proposition II.13 says that the square opposite an acute angle is smaller by twice such a rectangle. The rectangle has the sides $a$ and $b \cos C$, the projection of one side on the other [@joyce1996ii12].
 
-The law of sines came later. Astronomers of the Islamic world in the tenth and eleventh centuries stated it for triangles on a sphere, where they needed it to find directions in the sky and on the earth. Nasir al-Din al-Tusi, in the thirteenth century, gave it for plane triangles in a book on trigonometry as a subject of its own. Regiomontanus, in his book on triangles written about 1464, gave a systematic treatment of the solution of plane and spherical triangles, and Europe learned trigonometry from it.
+The law of sines came later. Abu Nasr Mansur, about the year 1000, found it for triangles on a sphere, which astronomers needed for directions in the sky; Abu'l-Wafa may have found it first [@oconnor1999ma]. Nasir al-Din al-Tusi, in the thirteenth century, gave the law for plane triangles in his Treatise on the quadrilateral, which treats trigonometry as a subject of its own [@oconnor1999tu]. Regiomontanus wrote his book on triangles, De triangulis omnimodis, about 1464. It solves plane and spherical triangles with a system, and it states the law of sines. It was printed in 1533 [@oconnor2004rg; @oconnor1996tr].
 
 Surveyors use these laws to map land by triangulation. They measure one base line, and then only angles to far points. Each new triangle has one known side and two measured angles, so the law of sines gives its other sides. A chain of triangles can cover a whole country.
 

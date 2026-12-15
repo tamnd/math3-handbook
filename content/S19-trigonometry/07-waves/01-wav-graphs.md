@@ -2,7 +2,7 @@
 title: "The graphs of sine and cosine"
 ---
 
-By Chapter 6, the sine and the cosine are functions of a real number. In this section we draw their graphs and prove what the graphs show: the waves repeat, they stay between $-1$ and 1, and they reach every value in between.
+In this section we draw the graphs of the sine and the cosine and prove what they show: the waves repeat, and they take every value from $-1$ to 1.
 
 ## From the circle to the graph
 
@@ -33,8 +33,6 @@ Let $f$ be a function and $p > 0$ a number. Suppose that for every $x$ in the do
 
 If $p$ is a period of $f$, then $f(x + 2p) = f(x + p) = f(x)$. So $2p$, $3p$ and every whole multiple of $p$ are periods too. Thus a periodic function has many periods, and "the period" means the smallest one. A constant function is periodic, and every $p > 0$ is a period of it. It has no smallest period, so it has no period in our sense.
 
-The graph of a periodic function with the period $p$ is made of copies of one piece of the length $p$. If you know the graph on one interval of the length $p$, you can draw all of it.
-
 ::: theorem thm:wav-period (The period of the sine and the cosine)
 The sine and the cosine are periodic, and $2\pi$ is the period of each.
 :::
@@ -44,8 +42,6 @@ By @prop:rad-repeat, $2\pi$ is a period of both functions. Let $p > 0$ be a peri
 
 For the cosine, let $p > 0$ be a period. Then $\cos p = \cos 0 = 1$. The only point of the unit circle with $x = 1$ is $(1, 0)$, so $P(p) = P(0)$ and again $p = 2k\pi$ with $k \ge 1$.
 :::
-
-The proof uses one value where the function is largest. A point where the function takes its largest value comes back only after a full turn.
 
 ## Values, zeros and the largest value
 
@@ -95,7 +91,7 @@ By rule (e) of @prop:rad-symmetry, $\cos x = \sin\left(x + \frac{\pi}{2}\right)$
 The graph of $y = \cos x$ (solid) is the graph of $y = \sin x$ (dashed) moved $\frac{\pi}{2}$ to the left.
 :::
 
-The sine is odd and the cosine is even. So by @thm:eo-odd-graph the graph of the sine is symmetric about the origin, and by @thm:eo-even-graph the graph of the cosine is symmetric in the $y$-axis. The figures show both symmetries.
+The sine is odd and the cosine is even. So by @thm:eo-odd-graph the graph of the sine is symmetric about the origin, and by @thm:eo-even-graph the graph of the cosine is symmetric in the $y$-axis.
 
 ::: example ex:wav-compare (Compare without a calculator)
 Which is larger, $\sin 1$ or $\sin 1.5$? Which is larger, $\cos 2$ or $\cos 3$?

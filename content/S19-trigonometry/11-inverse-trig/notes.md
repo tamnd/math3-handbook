@@ -4,9 +4,9 @@ title: Notes
 
 ## History
 
-The tables of sines that astronomers used for many centuries were also tables of the inverse functions. To find an angle from its sine, one looked for the sine in the table and read the angle. The names $\arcsin$ and $\arctan$ come from the Latin word arcus, an arc: $\arcsin y$ is the arc of the unit circle whose sine is $y$. The notation became common in the nineteenth century. Calculators and many books use the label $\sin^{-1}$ instead.
+The tables of sines that astronomers used for many centuries were also tables of the inverse functions. To find an angle from its sine, one looked for the sine in the table and read the angle. The names $\arcsin$ and $\arctan$ come from the Latin word arcus, an arc: $\arcsin y$ is the arc of the unit circle whose sine is $y$. Lagrange wrote arc. sin in 1772, and John Herschel used the exponent $-1$ for an inverse function in 1813 [@miller2026trig]. Calculators and many books use the label $\sin^{-1}$.
 
-In 1706 John Machin computed 100 digits of $\pi$ with @eq:atr-machin. Other formulas of the same kind, such as those of @exr:atr-half-seventh and @exr:atr-one-seventh, were used for the same purpose. Computers used Machin's formula to find thousands and later millions of digits [@maor1998].
+In 1706 William Jones printed the formula @eq:atr-machin of John Machin, with $\pi$ to 100 places computed by Machin [@oconnor2003m]. Other formulas of the same kind, such as those of @exr:atr-half-seventh and @exr:atr-one-seventh, also give $\pi$.
 
 ## Where it goes
 

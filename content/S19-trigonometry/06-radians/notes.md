@@ -4,11 +4,11 @@ title: Notes
 
 ## History
 
-The division of a full turn into 360 parts comes from the astronomy of Babylon and from Greek astronomers who used its tables. Ptolemy's table of chords used a circle divided into 360 degrees, with a radius of 60 parts [@maor1998]. The size of the units had nothing to do with the length of the arc.
+The degree is old. Ptolemy's table of chords, in the second century AD, used a circle divided into 360 degrees, with a diameter of 120 parts [@maor1998; @oconnor1996tr]. The size of the units had nothing to do with the length of the arc.
 
 Mathematicians of the eighteenth century measured angles by arcs of a circle with the radius 1, as Euler did in his work on the sine and the cosine [@maor1998]. The name came much later. The word "radian" first appeared in print on 5 June 1873, in examination questions set by James Thomson at Queen's College, Belfast. The mathematician Thomas Muir also chose the word, after some doubt between "rad", "radial" and "radian" [@miller2026r].
 
-The bounds of @exr:rad-polygons with $n = 96$ are the bounds of Archimedes. He used polygons with 96 sides inside and outside a circle, and he found that $\pi$ lies between $3\frac{10}{71}$ and $3\frac17$.
+The bounds of @exr:rad-polygons with $n = 96$ are the bounds of Archimedes, in the third century BC. He used polygons with 96 sides inside and outside a circle, and he found that $\pi$ lies between $3\frac{10}{71}$ and $3\frac17$ [@heath1897].
 
 ## Where it goes
 

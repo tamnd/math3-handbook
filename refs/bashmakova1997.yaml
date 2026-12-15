@@ -1,0 +1,10 @@
+key: bashmakova1997
+type: book
+authors: [Isabella G. Bashmakova]
+title: Diophantus and Diophantine Equations
+publisher: Mathematical Association of America
+series: Dolciani Mathematical Expositions
+year: 1997
+isbn: 978-0-88385-526-3
+open: false
+note: Updated by Joseph Silverman, translated by Abe Shenitzer and Hardy Grant. Page 24 gives the solution of Arithmetica II.8, where Diophantus divides 16 into two squares by taking the side of the second square as 2x - 4, and finds 256/25 and 144/25.

@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Astronomers solved trigonometric equations long before anyone called them equations. In 1609 Johannes Kepler described the motion of a planet on its ellipse with the equation $M = E - e\sin E$. Here $M$ grows at a constant rate with the time, $e$ is a fixed number less than 1, and $E$ is an angle that gives the place of the planet. The equation has no formula for $E$, and neither has the equation $\cos x = x$ of the talk items. Astronomers solved it by trial and correction, and they tested many step by step methods on it first.
+Astronomers solved trigonometric equations long before anyone called them equations. Johannes Kepler published his Astronomia nova in 1609 [@oconnor1999ke]. His work on the orbit of Mars gives the equation $M = E - e\sin E$ for the motion of a planet on its ellipse. Here $M$ grows at a constant rate with the time, $e$ is a fixed number less than 1, and $E$ is an angle that gives the place of the planet. The equation has no formula for $E$, and neither has the equation $\cos x = x$ of the talk items. In 1621 Kepler solved it by repeated correction, a step by step method [@swerdlow2000].
 
 ## Where it goes
 

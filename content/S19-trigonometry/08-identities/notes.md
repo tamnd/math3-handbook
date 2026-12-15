@@ -4,9 +4,9 @@ title: Notes
 
 ## History
 
-The relation $\sin^2 + \cos^2 = 1$ is as old as the tables of sines. The early tables used a circle with a large radius, not the unit circle. The sine of the complement of an angle came from the sine of the angle by the theorem of Pythagoras in this circle. Ptolemy's table of chords used the same idea, written with chords instead of sines.
+The relation $\sin^2 + \cos^2 = 1$ is the theorem of Pythagoras in a circle. The early tables did not use the unit circle: Ptolemy's table of chords, in the second century AD, used a circle with the diameter 120 [@oconnor1996tr]. In such a circle the relation has a factor for the radius.
 
-The tenth book of Euclid's Elements gives a rule that produces Pythagorean triples. The rational points of @exr:idn-rational give the same triples. In our language, the parameter $m$ is the slope of the line through $(-1, 0)$ and the point $(x, y)$. The method of a line through a fixed point of a curve is often traced back to Diophantus.
+A lemma in the tenth book of Euclid's Elements gives a rule that produces Pythagorean triples [@joyce1996x29]. The rational points of @exr:idn-rational give the same triples. In our language, the parameter $m$ is the slope of the line through $(-1, 0)$ and the point $(x, y)$. Diophantus, in Problem II.8 of his Arithmetica, divided 16 into two squares. He took the side of the second square as $2x - 4$ and found $\frac{256}{25}$ and $\frac{144}{25}$ [@bashmakova1997]. Today we read his choice as the line with the slope 2 through the point $(0, -4)$ of the circle $x^2 + y^2 = 16$.
 
 ## Where it goes
 

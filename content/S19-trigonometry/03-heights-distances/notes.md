@@ -4,13 +4,13 @@ title: Notes
 
 ## History
 
-The Greek tradition says that Thales measured the height of a pyramid in Egypt from its shadow. He waited until the shadow of a stick was as long as the stick. At that moment the shadow of the pyramid, measured from its centre, was as long as the pyramid was high. This is @ex:hgt-sun with the angle $45^\circ$, and it uses similar triangles without any table.
+The Greek tradition says that Thales, about 600 BC, measured the height of a pyramid in Egypt from its shadow. Hieronymus, a pupil of Aristotle, reports that he waited until the shadow of a man was as long as the man was tall [@oconnor1999tl]. At that moment the shadow of the pyramid, measured from its centre, was as long as the pyramid was high. This is @ex:hgt-sun with the angle $45^\circ$, and it uses no table.
 
-Eratosthenes, in the third century BC, measured the earth with shadows. At noon on a day in summer, the sun was straight above Syene, in the south of Egypt. At Alexandria, to the north, the rays of the sun made an angle of about one fiftieth of a full turn with the vertical. So the distance from Syene to Alexandria was about one fiftieth of the circumference of the earth.
+Eratosthenes, in the third century BC, measured the earth with shadows. He compared the shadows at noon in midsummer at Syene, in the south of Egypt, and at Alexandria, to the north. He took the rays of the sun to be parallel. At Alexandria they made the angle $7^\circ 12'$, one fiftieth of a full turn, with the vertical, and at Syene almost none. So the distance from Syene to Alexandria was about one fiftieth of the circumference of the earth [@oconnor1999er].
 
-Al-Biruni, about the year 1020, used the dip of the horizon from a mountain, as in @ex:hgt-earth. He first found the height of the mountain, then he measured the dip, and from the two he found the radius of the earth. The dip is a small angle, and as we saw, a small error in it gives a large error in the radius.
+Al-Biruni, in the eleventh century, used the dip of the horizon from a hill at the fort of Nandana in the Punjab, as in @ex:hgt-earth. He first found the height of the hill from two angles, then he measured the dip from its top, and from the two he found the radius of the earth [@sparavigna2013]. The dip is a small angle, and as we saw, a small error in it gives a large error in the radius.
 
-From the sixteenth to the nineteenth century, surveyors mapped whole countries by triangulation. They measured one base line with great care, and then only angles to far points, such as towers and hill tops. Chapter 4 gives the laws for triangles that are not right triangles, which these surveys used.
+In 1617 Willebrord Snell published a measurement of the distance of about 130 km from Alkmaar to Bergen-op-Zoom, in Holland, with a chain of triangles [@oconnor2010sn]. In such a triangulation the surveyors measure one base line with great care, and then only angles to far points, such as towers and hill tops. Chapter 4 gives the laws for triangles that are not right triangles, which these surveys used.
 
 ## Where it goes
 
