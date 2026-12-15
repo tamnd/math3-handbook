@@ -1,0 +1,5 @@
+title: What can a small sample tell about a large group?
+budget: 24
+concepts: [population, sample-of-population, biased-sample, random-sample, sampling-variation]
+figures: [s13-smp-opening, s13-smp-bias, s13-smp-digits, s13-smp-means, s13-smp-funnel]
+sources: [freedman2007, rusczyk2011, rand1955]

@@ -4037,6 +4037,48 @@
   prerequisites: [box-plot]
 
 # S13 Chapter 6
+- id: population
+  term:
+    en: population
+    vi: tổng thể
+  forms:
+    en: [populations]
+  home: S13/06-samples/01-smp-population
+  prerequisites: [survey]
+
+- id: sample-of-population
+  term:
+    en: sample
+    vi: mẫu
+  forms:
+    en: [samples]
+  home: S13/06-samples/01-smp-population
+  prerequisites: [population]
+
+- id: biased-sample
+  term:
+    en: biased sample
+    vi: mẫu bị lệch
+  forms:
+    en: [biased samples]
+  home: S13/06-samples/02-smp-bias
+  prerequisites: [sample-of-population]
+
+- id: random-sample
+  term:
+    en: random sample
+    vi: mẫu ngẫu nhiên
+  forms:
+    en: [random samples]
+  home: S13/06-samples/03-smp-random
+  prerequisites: [sample-of-population]
+
+- id: sampling-variation
+  term:
+    en: sampling variation
+    vi: sự dao động của mẫu
+  home: S13/06-samples/04-smp-vary
+  prerequisites: [random-sample, measure-of-centre]
 
 # S13 Chapter 7
 - id: equally-likely-outcomes

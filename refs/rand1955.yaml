@@ -1,0 +1,10 @@
+key: rand1955
+type: book
+authors: [RAND Corporation]
+title: A Million Random Digits with 100,000 Normal Deviates
+publisher: The Free Press
+address: Glencoe, Illinois
+year: 1955
+url: https://www.rand.org/pubs/monograph_reports/MR1418.html
+open: true
+note: The book is a table of one million random digits. The introduction of the edition of 2001 (MR-1418) says that an electronic roulette wheel made the first table in 1947, and that the digits were then mixed to remove small biases. RAND gives the edition of 2001 free to read.
