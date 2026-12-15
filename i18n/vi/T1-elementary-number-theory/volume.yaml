@@ -1,0 +1,25 @@
+code: T1
+title: Lý thuyết số sơ cấp
+slug: elementary-number-theory
+level: undergraduate
+year: 2
+budget: 350
+prerequisites: [F1]
+lean_lib: T1
+chapters:
+  - 01-integers-mod-n
+  - 02-primitive-roots
+  - 03-quadratic-residues
+  - 04-reciprocity
+  - 05-arithmetic-functions
+  - 06-sums-of-squares
+  - 07-continued-fractions
+  - 08-pell
+  - 09-diophantine
+  - 10-chebyshev-bertrand
+  - 11-primality-factoring
+  - 12-olympiad-methods
+source: content/T1-elementary-number-theory/volume.yaml
+source_hash: "3b6e24e8"
+translator: agent
+reviewed_by: ""
