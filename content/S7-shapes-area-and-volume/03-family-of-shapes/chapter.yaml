@@ -1,0 +1,5 @@
+title: "Triangles and quadrilaterals: a family tree of shapes"
+budget: 19
+concepts: [polygon, pentagon, hexagon, octagon, regular-polygon, equilateral-triangle, isosceles-triangle, scalene-triangle, right-triangle, acute-triangle, obtuse-triangle, quadrilateral, trapezoid, parallelogram, rhombus, kite, diagonal]
+figures: [s7-shp-opening, s7-shp-polygon-or-not, s7-shp-polygon-names, s7-shp-regular, s7-shp-by-sides, s7-shp-iso-fold, s7-shp-by-angles, s7-shp-two-right, s7-shp-sort-table, s7-shp-quads, s7-shp-grid-draw, s7-shp-family-tree, s7-shp-diagonals, s7-shp-count-diagonals, s7-shp-game, s7-shp-practice]
+sources: [joyce1996c, oconnor1999c, clements2014, vandewalle2019]

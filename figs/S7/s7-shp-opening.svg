@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.61pt" height="122.24pt" viewBox="0 0 281.61 122.24">
+<!-- figure s7-shp-opening from figs/S7/s7-shp-opening.py, function shp_opening; fig:shp-opening -->
+<metadata id="m3-figure">{"name": "s7-shp-opening", "source": "figs/S7/s7-shp-opening.py", "function": "shp_opening", "labels": ["fig:shp-opening"], "sha256": "b5bcd15190d8255472ca1d5d8ac0200ec1dc4e057f5a64ca35cd37bc1f1725a5", "alt": "A kite with four sides and two cross sticks flies above a small house. Its string goes down to the ground and its tail has three bows. The house has a triangle roof, a square window and a rectangle door."}</metadata>
+<defs>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 0.68 25 L 97 25 L 97 82 L 0.68 82 Z M 0.68 25 "/>
+</clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 102 14 L 236 14 L 236 121.48 L 102 121.48 Z M 102 14 "/>
+</clipPath>
+<clipPath id="clip-2">
+<path clip-rule="nonzero" d="M 209 61 L 250 61 L 250 121.48 L 209 121.48 Z M 209 61 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 14.48 -117.35 L 291.52 -117.35 " transform="matrix(0.994, 0, 0, -0.994, -11.442, 2.43)"/>
+<path fill="#edeef0" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 23.41 -117.35 L 88.95 -117.35 L 88.95 -66.73 L 23.41 -66.73 Z M 23.41 -117.35 " transform="matrix(0.994, 0, 0, -0.994, -11.442, 2.43)"/>
+<path fill="#caa0d0" d="M 4.45 68.75 L 84.37 68.75 L 44.39 37.64 Z M 4.45 68.75 "/>
+<g clip-path="url(#clip-0)">
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 15.99 -66.73 L 96.41 -66.73 L 56.18 -35.43 Z M 15.99 -66.73 " transform="matrix(0.994, 0, 0, -0.994, -11.442, 2.43)"/>
+</g>
+<path fill="#ffffff" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 32.37 -95.02 L 51.73 -95.02 L 51.73 -75.66 L 32.37 -75.66 Z M 32.37 -95.02 " transform="matrix(0.994, 0, 0, -0.994, -11.442, 2.43)"/>
+<path fill="#eddfef" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 62.17 -117.35 L 80.02 -117.35 L 80.02 -83.11 L 62.17 -83.11 Z M 62.17 -117.35 " transform="matrix(0.994, 0, 0, -0.994, -11.442, 2.43)"/>
+<g clip-path="url(#clip-1)">
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 241.46 -19.05 C 241.46 -19.05 188.99 -56.07 172.38 -69.7 C 155.76 -83.34 121.72 -117.35 121.72 -117.35 " transform="matrix(0.994, 0, 0, -0.994, -11.442, 2.43)"/>
+</g>
+<path fill="#eddfef" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 241.46 -66.73 L 274.82 -19.05 L 241.46 0 L 208.12 -19.05 Z M 241.46 -66.73 " transform="matrix(0.994, 0, 0, -0.994, -11.442, 2.43)"/>
+<path fill="none" stroke-width="0.797" stroke="#892c96" stroke-miterlimit="10" d="M 241.46 -66.73 L 241.46 0 " transform="matrix(0.994, 0, 0, -0.994, -11.442, 2.43)"/>
+<path fill="none" stroke-width="0.797" stroke="#892c96" stroke-miterlimit="10" d="M 208.12 -19.05 L 274.82 -19.05 " transform="matrix(0.994, 0, 0, -0.994, -11.442, 2.43)"/>
+<g clip-path="url(#clip-2)">
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 241.46 -66.73 C 241.46 -66.73 228.21 -77.9 228.96 -81.61 C 229.71 -85.33 245.6 -90.01 246.84 -93.52 C 248.08 -97.03 236.65 -103.62 237.88 -106.93 C 239.13 -110.23 255.77 -117.35 255.77 -117.35 " transform="matrix(0.994, 0, 0, -0.994, -11.442, 2.43)"/>
+</g>
+<path fill="#caa0d0" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 224.79 -78.63 L 233.12 -84.59 L 233.12 -78.63 L 224.79 -84.59 Z M 224.79 -78.63 " transform="matrix(0.994, 0, 0, -0.994, -11.442, 2.43)"/>
+<path fill="#caa0d0" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 242.65 -90.54 L 251.01 -96.49 L 251.01 -90.54 L 242.65 -96.49 Z M 242.65 -90.54 " transform="matrix(0.994, 0, 0, -0.994, -11.442, 2.43)"/>
+<path fill="#caa0d0" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 233.72 -103.95 L 242.05 -109.9 L 242.05 -103.95 L 233.72 -109.9 Z M 233.72 -103.95 " transform="matrix(0.994, 0, 0, -0.994, -11.442, 2.43)"/>
+</svg>
