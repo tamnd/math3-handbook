@@ -19,6 +19,6 @@ chapters:
   - 10-large-projects
   - 11-math3-lean
 source: content/F4-formal-mathematics/volume.yaml
-source_hash: "65d770cc"
+source_hash: "0cccab43"
 translator: agent
 reviewed_by: ""

@@ -1,0 +1,12 @@
+# The labels of figs/F4/f4-srch-exact-output.py in Vietnamese.
+'Search.lean': 'Search.lean'
+'\texttt{import\ Mathlib}': '\texttt{import\ Mathlib}'
+'\texttt{example\ (a\ b\ c\ :\ $\mathbb{R}$)\ (h\ :\ a\ $\le$\ b)\ :}': '\texttt{example\ (a\ b\ c\ :\ $\mathbb{R}$)\ (h\ :\ a\ $\le$\ b)\ :}'
+'\texttt{\ \ \ \ a\ +\ c\ $\le$\ b\ +\ c\ :=\ by\ exact?}': '\texttt{\ \ \ \ a\ +\ c\ $\le$\ b\ +\ c\ :=\ by\ exact?}'
+'the cursor is on \texttt{exact?}': 'con trỏ đặt trên \texttt{exact?}'
+'Infoview': 'Khung infoview'
+'1 goal': '1 mục tiêu'
+'Messages': 'Thông báo'
+'\texttt{Try\ this:}': '\texttt{Try\ this:}'
+'\texttt{[apply]}': '\texttt{[apply]}'
+'\texttt{exact\ add\_le\_add\_left\ h\ c}': '\texttt{exact\ add\_le\_add\_left\ h\ c}'

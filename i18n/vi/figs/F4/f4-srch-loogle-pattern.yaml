@@ -1,0 +1,12 @@
+# The labels of figs/F4/f4-srch-loogle-pattern.py in Vietnamese.
+'710 use \texttt{Real.log}': '710 dùng \texttt{Real.log}'
+'34 use all the constants': '34 dùng mọi hằng'
+'step 1: constants': 'bước 1: các hằng'
+'1 contains the pattern': '1 chứa mẫu'
+'step 2: unification': 'bước 2: hợp nhất'
+'pattern': 'mẫu'
+'\texttt{Real.log\ }\textcolor{accent}{\texttt{?x}}\texttt{\ $\le$\ }\textcolor{accent}{\texttt{?x}}\texttt{\ -\ 1}': '\texttt{Real.log\ }\textcolor{accent}{\texttt{?x}}\texttt{\ $\le$\ }\textcolor{accent}{\texttt{?x}}\texttt{\ -\ 1}'
+'\texttt{Real.log\ x\ $\le$\ x\ -\ 1}': '\texttt{Real.log\ x\ $\le$\ x\ -\ 1}'
+'yes, \textcolor{accent}{\texttt{?x}} := \texttt{x}': 'có, \textcolor{accent}{\texttt{?x}} := \texttt{x}'
+'\texttt{1\ -\ x$^{-1}$\ $\le$\ Real.log\ x}': '\texttt{1\ -\ x$^{-1}$\ $\le$\ Real.log\ x}'
+'no: another form': 'không: một dạng khác'
