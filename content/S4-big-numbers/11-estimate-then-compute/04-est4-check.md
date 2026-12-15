@@ -22,7 +22,7 @@ Lan uses a calculator for $608 \times 7$, and it shows 476. Is that right?
 *Answer.* 608 is near 600, and $600 \times 7 = 4200$. The answer must be more than 4200, because 608 is more than 600. So 476 is wrong. Lan typed 68 and not 608: $68 \times 7 = 476$. The exact product is $608 \times 7 = 4256$.
 :::
 
-A calculator does each step without a mistake. But it uses the numbers that you type. If you miss a digit or press a key twice, it gives a wrong answer. An estimate finds this kind of mistake.
+A calculator does each step without a mistake. But it uses the numbers that you type. If you miss a digit or press a button twice, it gives a wrong answer. An estimate finds this kind of mistake.
 
 ## Check a written sum
 
@@ -46,16 +46,18 @@ Players: 2 or 3, and a caller. The caller has cards. Each card shows a product o
 4. If the answer and the estimate are right, the player wins the card. If not, the other players can try.
 5. After 10 cards, the player with the most cards wins. Then a new player is the caller.
 
+@fig:est4-game shows a card of the game.
+
 ::: figure fig:est4-game {fig=s4-est4-game width=0.85}
 A card of the game: $38 \times 24$, with the answers 91, 912 and 9120.
 :::
 
-In @fig:est4-game, the card is $38 \times 24$. Kim points at 912 and says "about $40 \times 20 = 800$". The answer 91 is too small, and 9120 is too big. Kim wins the card.
+On this card, the product is $38 \times 24$. Kim points at 912 and says "about $40 \times 20 = 800$". The answer 91 is too small, and 9120 is too big. Kim wins the card.
 
 Talk about the game. Why are the wrong answers on the cards ten times too big or ten times too small? Can an estimate choose between 912 and 921? Make three new cards for your friends.
 
 ::: pitfall pit:est4-trust-machine (A calculator is not always right)
-Lan says: "The calculator is always right." But the calculator only works with the keys that she presses. In the story, she typed 380 and not 38, and the calculator gave $380 \times 24 = 9120$. Estimate first, and then use the calculator.
+Lan says: "The calculator is always right." But the calculator only works with the buttons that she presses. In the story, she typed 380 and not 38, and the calculator gave $380 \times 24 = 9120$. Estimate first, and then use the calculator.
 :::
 
 ::: check chk:est4-check

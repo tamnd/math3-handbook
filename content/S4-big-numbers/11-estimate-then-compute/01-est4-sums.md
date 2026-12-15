@@ -10,13 +10,13 @@ A shop sold 4872 pencils in May and 3195 pencils in June. About how many pencils
 
 Round each number to the nearest thousand. 4872 is near 5000, and 3195 is near 3000. Then add the round numbers in your head: $5000 + 3000 = 8000$. So the shop sold about 8000 pencils.
 
-You can also round to the nearest hundred. 4872 is near 4900, and 3195 is near 3200. Then $4900 + 3200 = 8100$. This takes a little more work, but the estimate is nearer.
+You can also round to the nearest hundred. 4872 is near 4900, and 3195 is near 3200. Then $4900 + 3200 = 8100$. This takes a little more work, but the estimate is nearer. @fig:est4-sum-line shows both estimates.
 
 ::: figure fig:est4-sum-line {fig=s4-est4-sum-line width=0.9}
 A number line from 7800 to 8200. The estimate to the nearest thousand is $5000 + 3000 = 8000$. The estimate to the nearest hundred is $4900 + 3200 = 8100$. The exact sum is 8067.
 :::
 
-Now add on paper, in columns: $4872 + 3195 = 8067$. Look at @fig:est4-sum-line. Both estimates are near 8067, and the estimate to the nearest hundred is nearer.
+Now add on paper, in columns: $4872 + 3195 = 8067$. Both estimates are near 8067, and the estimate to the nearest hundred is nearer.
 
 ::: example ex:est4-sum (Estimate a sum and a difference)
 Estimate (a) $2908 + 6114$ and (b) $7031 - 2896$ by rounding to the nearest thousand. Then find the exact answers.

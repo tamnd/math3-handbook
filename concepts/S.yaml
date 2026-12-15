@@ -1283,7 +1283,7 @@
     ja: かだいなみつもり
   forms:
     en: [overestimates]
-  home: S4/11-estimate-first/05-est4-enough
+  home: S4/11-estimate-then-compute/05-est4-enough
   prerequisites: [estimate, round]
 - id: underestimate
   term:
@@ -1295,7 +1295,7 @@
     ja: かしょうなみつもり
   forms:
     en: [underestimates]
-  home: S4/11-estimate-first/05-est4-enough
+  home: S4/11-estimate-then-compute/05-est4-enough
   prerequisites: [estimate, round]
 
 # S5 Fractions

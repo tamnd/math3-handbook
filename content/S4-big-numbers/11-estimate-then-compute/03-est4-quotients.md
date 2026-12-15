@@ -6,13 +6,13 @@ To estimate a quotient, you use the table of the divisor and the numbers 10, 100
 
 ## Between two hundreds
 
-The school buys 936 apples for 6 classes. How many apples does each class get? Before you divide, estimate $936 \div 6$.
+The school buys 936 apples for 6 classes. How many apples does each class get? Before you divide, estimate $936 \div 6$ with the number line of @fig:est4-quotient.
 
 ::: figure fig:est4-quotient {fig=s4-est4-quotient width=0.9}
 A number line from 0 to 1200. The marks show $6 \times 100 = 600$ and $6 \times 200 = 1200$, and 936 lies between them. Near 936 is $6 \times 150 = 900$.
 :::
 
-Look at @fig:est4-quotient. $6 \times 100 = 600$ and $6 \times 200 = 1200$. The number 936 lies between 600 and 1200. So each class gets more than 100 apples and fewer than 200 apples. The quotient has 3 digits, and its first digit is 1.
+On the line, $6 \times 100 = 600$ and $6 \times 200 = 1200$. The number 936 lies between 600 and 1200. So each class gets more than 100 apples and fewer than 200 apples. The quotient has 3 digits, and its first digit is 1.
 
 For a nearer estimate, look for a product of 6 near 936. $6 \times 150 = 900$, so each class gets about 150 apples. On paper, as in Chapter 6, $936 \div 6 = 156$.
 
