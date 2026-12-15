@@ -1,0 +1,5 @@
+title: Dividing polynomials
+budget: 27
+concepts: [polynomial-long-division, polynomial-quotient, polynomial-remainder, monic-polynomial, synthetic-division, proper-algebraic-fraction, polynomial-gcd]
+figures: [s17-pdiv-opening, s17-pdiv-steps, s17-pdiv-number-line, s17-pdiv-graphs, s17-pdiv-compare, s17-pdiv-synthetic, s17-pdiv-mixed, s17-pdiv-fraction-graphs, s17-pdiv-euclid, s17-pdiv-gcd-roots]
+sources: [oconnor1999c, oconnor2005h, miller2026s, miller2026r, gelfand1993, rusczyk2008, gelfand1990b]

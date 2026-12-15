@@ -3052,6 +3052,23 @@
   home: S17/07-dividing-polynomials/05-pdiv-gcd
   prerequisites: [polynomial-remainder]
   mathlib: EuclideanDomain.gcd
+- id: monic-polynomial
+  term:
+    en: monic
+    vi: đa thức monic
+  forms:
+    en: [monic polynomial, monic polynomials]
+  home: S17/07-dividing-polynomials/02-pdiv-theorem
+  prerequisites: [leading-coefficient]
+  mathlib: Polynomial.Monic
+- id: proper-algebraic-fraction
+  term:
+    en: proper algebraic fraction
+    vi: phân thức thực sự
+  forms:
+    en: [proper algebraic fractions]
+  home: S17/07-dividing-polynomials/04-pdiv-fractions
+  prerequisites: [polynomial-quotient, polynomial-remainder]
 - id: remainder-theorem
   term:
     en: remainder theorem
