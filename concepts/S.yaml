@@ -809,6 +809,15 @@
     en: [expanded forms]
   home: S2/01-hundreds-tens-ones/04-hundreds-plus-tens
   prerequisites: [three-digit-number, addition]
+# Chapter 5
+- id: borrow
+  term:
+    en: borrow
+    vi: mượn
+  forms:
+    en: [borrows, borrowed, borrowing]
+  home: S2/05-break-a-ten/02-not-enough-ones
+  prerequisites: [subtraction, break-ten, place-value]
 
 # S5 Fractions
 - id: equal-parts
