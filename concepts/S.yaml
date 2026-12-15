@@ -910,6 +910,18 @@
     en: [unit segments]
   home: S5/02-number-line/01-zero-to-one
   prerequisites: [number-line, fraction]
+- id: least-common-denominator
+  term:
+    en: least common denominator
+    vi: mẫu số chung nhỏ nhất
+    zh-CN: 最小公分母
+    ja: 最小公分母
+  reading:
+    ja: さいしょうこうぶんぼ
+  forms:
+    en: [least common denominators]
+  home: S5/06-different-denominators/04-least-common-denominator
+  prerequisites: [common-denominator, denominator]
 # Chapter 8
 - id: fraction-of-a-number
   term:
