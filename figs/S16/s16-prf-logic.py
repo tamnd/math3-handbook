@@ -18,9 +18,9 @@ def ray(o, deg, r):
 def converse(c):
     c.region([ray((0, 0), t, 1.0) for t in range(0, 360, 6)], color="series1", edge="ink")
     c.circle((0, 0), 1.0, color="ink")
-    c.circle((0.35, -0.1), 0.45, color="series2", fill="white")
-    c.text((-0.45, 0.45), "rectangles", size="small")
-    c.text((0.35, -0.1), "squares", size="small", color="series2")
+    c.circle((0.4, -0.15), 0.52, color="series2", fill="white")
+    c.text((-0.3, 0.55), "rectangles", size="small")
+    c.text((0.4, -0.15), "squares", size="small", color="series2")
     c.point((-0.55, -0.35), "R", pos="right")
 
 
