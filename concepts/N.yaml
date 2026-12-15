@@ -2935,3 +2935,51 @@
     vi: [các hàm Weierstrass]
   home: N3/09-baire/04-baire-nowhere
   prerequisites: [uniform-convergence, differentiable]
+- id: equicontinuous-family
+  term:
+    en: equicontinuous family
+    vi: họ đồng liên tục
+  forms:
+    en: [equicontinuous, equicontinuity, equicontinuous families, equicontinuous at a point]
+    vi: [đồng liên tục, tính đồng liên tục]
+  home: N3/10-arzela-ascoli/01-asc-equicontinuous
+  prerequisites: [continuous-map, metric-space]
+  mathlib: Equicontinuous
+- id: uniformly-equicontinuous
+  term:
+    en: uniformly equicontinuous family
+    vi: họ đồng liên tục đều
+  forms:
+    en: [uniformly equicontinuous, uniform equicontinuity]
+    vi: [đồng liên tục đều, tính đồng liên tục đều]
+  home: N3/10-arzela-ascoli/01-asc-equicontinuous
+  prerequisites: [equicontinuous-family, uniformly-continuous-map]
+  mathlib: UniformEquicontinuous
+- id: pointwise-bounded
+  term:
+    en: pointwise bounded family
+    vi: họ bị chặn từng điểm
+  forms:
+    en: [pointwise bounded, bounded at each point, uniformly bounded]
+    vi: [bị chặn từng điểm, bị chặn đều]
+  home: N3/10-arzela-ascoli/02-asc-bounded
+  prerequisites: [bounded-set, normed-space]
+- id: relatively-compact
+  term:
+    en: relatively compact set
+    vi: tập compact tương đối
+  forms:
+    en: [relatively compact, relatively compact sets]
+    vi: [compact tương đối]
+  home: N3/10-arzela-ascoli/03-asc-theorem
+  prerequisites: [compact-set, closure]
+- id: compact-operator
+  term:
+    en: compact operator
+    vi: toán tử compact
+  forms:
+    en: [compact operators, compact linear map]
+    vi: [các toán tử compact, ánh xạ tuyến tính compact]
+  home: N3/10-arzela-ascoli/05-asc-compact-operators
+  prerequisites: [bounded-operator, relatively-compact]
+  mathlib: IsCompactOperator

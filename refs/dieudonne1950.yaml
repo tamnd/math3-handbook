@@ -1,0 +1,10 @@
+key: dieudonne1950
+type: article
+authors: [Jean Dieudonné]
+title: "Deux exemples singuliers d'équations différentielles"
+journal: "Acta Scientiarum Mathematicarum (Szeged)"
+volume: "12, pars B"
+year: 1950
+pages: 38-40
+open: false
+note: In French. Gives a continuous map on the Banach space c_0 of null sequences for which an initial value problem has no solution, so the theorem of Peano fails in infinite dimensions.

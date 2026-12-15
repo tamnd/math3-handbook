@@ -1,0 +1,5 @@
+title: Equicontinuity and the Arzelà-Ascoli theorem
+budget: 26
+concepts: [equicontinuous-family, uniformly-equicontinuous, pointwise-bounded, relatively-compact, compact-operator]
+figures: [n3-asc-opening, n3-asc-power-functions, n3-asc-equicontinuous-delta, n3-asc-diagonal, n3-asc-grid-proof, n3-asc-euler-polygons, n3-asc-peano-solutions, n3-asc-integral-operator]
+sources: [ascoli1884, arzela1895, arzela1895b, peano1890, frechet1906, fredholm1903, riesz1918, dieudonne1950, rudin1976, pugh2015, teschl2012, dieudonne1960, mathlib2026]
