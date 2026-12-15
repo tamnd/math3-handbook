@@ -6,7 +6,7 @@ The name $f(x)$ is short, and it carries much information. It names the function
 
 ## Values
 
-Let $f$ be a function and $a$ an element of its domain. The output $f(a)$ is the **value of f** at $a$. We read $f(a)$ as "$f$ of $a$". The brackets do not mean a product: $f(a)$ is not $f$ times $a$.
+Let $f$ be a function and $a$ an element of its domain. The output $f(a)$ is the **value of a function** $f$ at $a$, or the value of $f$ at $a$ for short. We read $f(a)$ as "$f$ of $a$". The brackets do not mean a product: $f(a)$ is not $f$ times $a$.
 
 ::: example ex:dom-values
 Let $f(x) = x^2 - 2x$ for all real $x$. Then

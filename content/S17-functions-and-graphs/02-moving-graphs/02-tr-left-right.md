@@ -53,7 +53,7 @@ Put $u(x) = f(x - h)$. Then $g(x) = u(x) + k$. By @thm:tr-horizontal, $(a, b)$ i
 :::
 
 ::: example ex:tr-delay
-A cyclist rides at a constant speed of 6 m per second. Her distance from a bridge, in metres, $t$ seconds after noon is $d(t) = 6t$. Her friend starts at the same place 3 seconds later, and starts 10 m behind it. The distance of the friend at time $t$ is $6(t - 3) - 10 = 6t - 28$ for $t \ge 3$. Its graph is the graph of $d$ moved 3 to the right and 10 down. The two lines are parallel, so the gap is always $6t - (6t - 28) = 28$ metres.
+A cyclist rides at a constant speed of 6 m per second. Her distance from a bridge, in metres, $t$ seconds after noon is $d(t) = 6t$. Her friend rides at the same speed, but starts 3 seconds later and 10 m behind the bridge. The distance of the friend at time $t$ is $6(t - 3) - 10 = 6t - 28$ for $t \ge 3$. Its graph is the graph of $d$ moved 3 to the right and 10 down. The two lines are parallel, so the gap is always $6t - (6t - 28) = 28$ metres.
 :::
 
 ::: pitfall pit:tr-inside-outside (Inside and outside)

@@ -14,7 +14,7 @@ title: Solutions
 ::: answer chk:abs-graphs
 1. $3|x + 2| - 6 = 3|x - (-2)| - 6$: the corner is $(-2, -6)$, the V opens upward, and the slopes are 3 and $-3$. The roots solve $|x + 2| = 2$, so $x = 0$ or $x = -4$.
 2. $|4 - 2x| = |-2(x - 2)| = 2|x - 2|$, so $y = 2|x - 2| + 1$.
-3. $y = |x^2 - 1|$ folds the arc of $x^2 - 1$ between $-1$ and 1 upward; the roots are $\pm 1$ and the local top is $(0, 1)$. $y = x^2 - 2|x|$ is even; for $x \ge 0$ it is $x^2 - 2x = x(x - 2)$. The roots are 0 and $\pm 2$, and the lowest points are $(\pm 1, -1)$.
+3. $y = |x^2 - 1|$ folds the arc of $x^2 - 1$ between $-1$ and 1 upward; the roots are $\pm 1$ and the local top is $(0, 1)$. The function $x^2 - 2|x|$ is even; for $x \ge 0$ it is $x^2 - 2x = x(x - 2)$. The roots are 0 and $\pm 2$, and the lowest points are $(\pm 1, -1)$.
 4. $y = a|x - 2| + 5$ with $a \cdot 2 + 5 = 1$, so $a = -2$ and $y = -2|x - 2| + 5$.
 :::
 
@@ -98,7 +98,7 @@ The corner gives $h = -1$ and $k = 3$. Then $a|1 + 1| + 3 = -1$ gives $2a = -4$,
 ::: solution exr:abs-fold-ex
 $x^2 - 2x - 3 = (x - 3)(x + 1)$ is negative between $-1$ and 3, with the lowest value $-4$ at $x = 1$. The graph of $|x^2 - 2x - 3|$ has the roots $-1$ and 3, corners there, and the local top $(1, 4)$.
 
-The graph of $x^2 - 2|x| - 3$ is even. For $x \ge 0$ it is $(x - 3)(x + 1)$ with the root 3 and the lowest point $(1, -4)$. So the roots are $\pm 3$, the lowest points are $(\pm 1, -4)$, and the graph crosses the $y$-axis at $-3$ with a corner there.
+The function $x^2 - 2|x| - 3$ is even. For $x \ge 0$ it is $(x - 3)(x + 1)$ with the root 3 and the lowest point $(1, -4)$. So the roots are $\pm 3$, the lowest points are $(\pm 1, -4)$, and the graph crosses the $y$-axis at $-3$ with a corner there.
 :::
 
 ::: solution exr:abs-floor-eq

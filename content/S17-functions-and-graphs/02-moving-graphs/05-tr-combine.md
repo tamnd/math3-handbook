@@ -22,7 +22,7 @@ Let $(p, q)$ be on the graph of $f$, so $p$ is in the domain of $f$ and $q = f(p
 Now let $(c, r)$ be on the graph of $g$. Put $p = b(c - h)$. Then $p$ is in the domain of $f$. Put $q = f(p)$. Then $r = g(c) = a f(p) + k = aq + k$, and $\frac{p}{b} + h = (c - h) + h = c$. So $(c, r)$ is the point $\left(\frac{p}{b} + h, aq + k\right)$ for a point $(p, q)$ of the graph of $f$.
 :::
 
-The four earlier theorems are special cases. The vertical shift has $a = b = 1$ and $h = 0$. The horizontal shift has $a = b = 1$ and $k = 0$. The stretches have $h = k = 0$, and the mirrors have $a = -1$ or $b = -1$.
+The earlier theorems are special cases. The vertical shift has $a = b = 1$ and $h = 0$. The horizontal shift has $a = b = 1$ and $k = 0$. The stretches have $h = k = 0$, and the mirrors have $a = -1$ or $b = -1$.
 
 ## The order of the moves
 

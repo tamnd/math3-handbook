@@ -85,7 +85,7 @@ This is a non-example. The polynomial $(x - 1)(x - 2)(x - 3) \cdots (x - 100)$ h
 :::
 
 ::: pitfall pit:rft-exactly-n
-The theorem says "at most $n$ roots", not "exactly $n$ roots". The cubic $x^3 + x$ has one real root, and the quadratic $x^2 + 1$ has none. Do not stop the search for roots when you have fewer than $n$, and do not look for more than $n$.
+The theorem says "at most $n$ roots", not "exactly $n$ roots". The cubic $x^3 + x$ has one real root, and the quadratic $x^2 + 1$ has none. A polynomial of degree $n$ can have fewer than $n$ roots, so a list of fewer than $n$ roots may be complete. But when you have found $n$ roots, there are no more.
 :::
 
 ::: check chk:rft-at-most-n

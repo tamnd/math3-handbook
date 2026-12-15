@@ -71,7 +71,7 @@ A function is a step function when its domain is split into intervals that do no
 Graphs of **step functions** are made of horizontal pieces. The floor function is one of them, and so is the phone plan of the last section on $0 \le m \le 100$. The taxi fare needs "round up". The ceiling $\lceil x \rceil$ of $x$ is the least integer that is greater than or equal to $x$. So $\lceil 3.2 \rceil = 4$, $\lceil 3 \rceil = 3$ and $\lceil -3.2 \rceil = -3$. In @exr:abs-ceiling you prove $\lceil x \rceil = -\lfloor -x \rfloor$.
 
 ::: example ex:abs-fare-formula (The taxi fare in one formula)
-The fare for a ride of $d$ km, with $d > 0$, is $F(d) = 10 + 2\lceil d \rceil$. For $d = 3$ this gives $10 + 6 = 16$, and for $d = 3.2$ it gives $10 + 8 = 18$, as in @ex:dom-fare. On each interval $3 < d \le 4$ the fare is constant, so $F$ is a step function. Its graph is panel (b) of @fig:abs-opening. Here the filled dots sit at the right ends of the steps.
+The fare for a ride of $d$ km, with $d > 0$, is $F(d) = 10 + 2\lceil d \rceil$. For $d = 3$ this gives $10 + 6 = 16$, and for $d = 3.2$ it gives $10 + 8 = 18$, as in @ex:dom-fare. On each interval such as $3 < d \le 4$ the fare is constant, so $F$ is a step function. Its graph is panel (b) of @fig:abs-opening. Here the filled dots sit at the right ends of the steps.
 :::
 
 ## The fractional part

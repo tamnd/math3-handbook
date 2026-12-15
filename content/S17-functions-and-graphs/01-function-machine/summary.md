@@ -21,10 +21,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $f \colon A \to B$ | a function from a domain to a codomain, as in f \colon A \to B | @sec:dom-machine |
-| $x \mapsto x^2$ | the function that sends each element to the given value, as in x \mapsto x^2 | @sec:dom-machine |
-| $f(x)$ | the value of f at an element, or the image of a set under f | @sec:dom-notation |
-| $\mathbb{R}$ | the field of the real numbers | @sec:dom-machine |
-| $[a, b]$ | the closed interval from a to b | @sec:dom-domain |
-| $(a, b)$ | the open interval from a to b | @sec:dom-domain |
-| $\infty$ | infinity, in the limit of a sequence that tends to infinity; not a real number | @sec:dom-domain |
+| $f \colon A \to B$ | a function $f$ from the domain $A$ to the codomain $B$ | @sec:dom-machine |
+| $x \mapsto x^2$ | the function that sends each $x$ to $x^2$ | @sec:dom-machine |
+| $f(x)$ | the value of $f$ at $x$ | @sec:dom-notation |
+| $\mathbb{R}$ | the set of the real numbers | @sec:dom-machine |
+| $[a, b]$ | the closed interval from $a$ to $b$ | @sec:dom-domain |
+| $(a, b)$ | the open interval from $a$ to $b$ | @sec:dom-domain |
+| $\infty$ | infinity, at the open end of an interval such as $[a, \infty)$; not a real number | @sec:dom-domain |

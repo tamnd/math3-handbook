@@ -15,3 +15,11 @@ title: Summary
 11. The floor $\lfloor x \rfloor$ is the greatest integer at most $x$. $\lfloor x \rfloor = n$ exactly when $n \le x < n + 1$, and $\lfloor x + m \rfloor = \lfloor x \rfloor + m$ for integers $m$.
 12. Among $1, 2, \dots, N$ there are $\left\lfloor \frac Nd \right\rfloor$ multiples of $d$.
 13. Step functions are constant on each of their intervals. The floor function, the ceiling and fares by started units are step functions. The fractional part $x - \lfloor x \rfloor$ lies in $[0, 1)$ and repeats after each step of 1.
+
+## Symbols
+
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $\lvert x \rvert$ | the absolute value of $x$, its distance from 0 | @sec:abs-distance |
+| $\lfloor x \rfloor$ | the floor of $x$, the greatest integer at most $x$ | @sec:abs-steps |
+| $\lceil x \rceil$ | the ceiling of $x$, the least integer at least $x$ | @sec:abs-steps |
