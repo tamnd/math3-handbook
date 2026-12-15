@@ -1,0 +1,17 @@
+from,to
+Mathlib.LinearAlgebra.FiniteDimensional.Lemmas,Mathlib.LinearAlgebra.Dimension.DivisionRing
+Mathlib.LinearAlgebra.FiniteDimensional.Lemmas,Mathlib.LinearAlgebra.Dimension.FreeAndStrongRankCondition
+Mathlib.LinearAlgebra.FiniteDimensional.Lemmas,Mathlib.LinearAlgebra.FiniteDimensional.Basic
+Mathlib.LinearAlgebra.FiniteDimensional.Lemmas,Mathlib.Tactic.IntervalCases
+Mathlib.LinearAlgebra.Dimension.DivisionRing,Mathlib.LinearAlgebra.Basis.VectorSpace
+Mathlib.LinearAlgebra.Dimension.DivisionRing,Mathlib.LinearAlgebra.Dimension.RankNullity
+Mathlib.LinearAlgebra.Dimension.DivisionRing,Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+Mathlib.LinearAlgebra.Dimension.FreeAndStrongRankCondition,Mathlib.LinearAlgebra.Dimension.Constructions
+Mathlib.LinearAlgebra.FiniteDimensional.Basic,Mathlib.Algebra.NoZeroSMulDivisors.Basic
+Mathlib.LinearAlgebra.FiniteDimensional.Basic,Mathlib.LinearAlgebra.Dimension.Finite
+Mathlib.LinearAlgebra.FiniteDimensional.Basic,Mathlib.LinearAlgebra.FiniteDimensional.Defs
+Mathlib.LinearAlgebra.FiniteDimensional.Basic,Mathlib.LinearAlgebra.Matrix.ToLin
+Mathlib.LinearAlgebra.FiniteDimensional.Basic,Mathlib.RingTheory.Finiteness.Lattice
+Mathlib.Tactic.IntervalCases,Mathlib.Tactic.Simps
+Mathlib.Tactic.IntervalCases,Mathlib.Data.Finset.Attr
+Mathlib.Tactic.IntervalCases,Mathlib.Tactic.NormNum

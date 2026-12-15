@@ -1753,3 +1753,35 @@
     vi: định lý suy diễn
   home: F2/03-propositional-deduction/07-pnd-hilbert
   prerequisites: [hilbert-system, implication]
+
+# F4 Chapter 5: The layout and the naming conventions of Mathlib
+- id: mathlib
+  term:
+    en: Mathlib
+    vi: Mathlib
+  home: F4/05-mathlib-layout/01-mlib-what
+  prerequisites: [proof-assistant, theorem]
+- id: import-graph
+  term:
+    en: import graph
+    vi: đồ thị import
+  forms:
+    en: [import graphs]
+  home: F4/05-mathlib-layout/03-mlib-imports
+  prerequisites: [mathlib, directed-graph]
+- id: namespace
+  term:
+    en: namespace
+    vi: không gian tên
+  forms:
+    en: [namespaces]
+  home: F4/05-mathlib-layout/04-mlib-namespaces
+  prerequisites: [typed-term]
+- id: naming-convention
+  term:
+    en: naming convention
+    vi: quy ước đặt tên
+  forms:
+    en: [naming conventions]
+  home: F4/05-mathlib-layout/05-mlib-naming
+  prerequisites: [mathlib, theorem]

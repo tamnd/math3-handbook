@@ -1,0 +1,11 @@
+key: mathlibport2023
+type: web
+authors: [The Lean community]
+last_names: [The Lean community]
+title: Mathlib porting status
+publisher: leanprover-community
+year: 2023
+url: https://leanprover-community.github.io/mathlib-port-status/
+accessed: 2026-12-15
+open: true
+note: The page that followed the port of Mathlib from Lean 3 to Lean 4, file by file. It says that the port was declared complete on 16 July 2023.

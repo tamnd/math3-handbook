@@ -1,0 +1,10 @@
+key: baanen2025
+type: article
+authors: [Anne Baanen, Matthew Robert Ballard, Johan Commelin, Bryan Gin-ge Chen, Michael Rothgang, Damiano Testa]
+last_names: [Baanen, Ballard, Commelin, Chen, Rothgang, Testa]
+title: "Growing Mathlib: maintenance of a large scale mathematical library"
+venue: arXiv:2508.21593
+year: 2025
+url: https://arxiv.org/abs/2508.21593
+open: true
+note: How Mathlib stays whole while it grows. Review by about 30 maintainers and a merge bot, deprecations with a grace period of several months, linters, refactors that cut the build time, and tools for triage.

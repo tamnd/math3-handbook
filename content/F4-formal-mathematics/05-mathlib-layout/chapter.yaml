@@ -1,0 +1,5 @@
+title: The layout and the naming conventions of Mathlib
+budget: 24
+concepts: [mathlib, import-graph, namespace, naming-convention]
+figures: [f4-mlib-opening, f4-mlib-growth, f4-mlib-a1-map, f4-mlib-import-depth, f4-mlib-imports-slice, f4-mlib-name-parts, f4-mlib-dot-notation, f4-mlib-review]
+sources: [mathlib2020, baanen2025, mathlibport2023, avigad2024tpil, avigad2020mil]
