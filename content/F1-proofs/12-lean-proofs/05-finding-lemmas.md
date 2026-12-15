@@ -55,7 +55,18 @@ example (a b : ℕ) (h : a ∣ b) (hb : 0 < b) : a ≤ b := by exact?
 example (x y : ℝ) : |x + y| ≤ |x| + |y| := by exact?
 ```
 
-For these three goals, Mathlib has the lemmas `Nat.Prime.two_le`, `Nat.le_of_dvd` and `abs_add_le`. With the lemmas in place of `exact?`, the lines read:
+For these three goals, Lean prints:
+
+```text
+Try this:
+  [apply] exact Nat.Prime.two_le hp
+Try this:
+  [apply] exact Nat.le_of_dvd hb h
+Try this:
+  [apply] exact abs_add_le x y
+```
+
+The mark `[apply]` is a button in the editor: a click on it puts the line in the file. With the lemmas in place of `exact?`, the lines read:
 
 ```lean
 example (p : ℕ) (hp : p.Prime) : 2 ≤ p := by exact Nat.Prime.two_le hp

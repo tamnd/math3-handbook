@@ -4,8 +4,10 @@ authors: [Leslie Lamport]
 title: How to write a proof
 journal: The American Mathematical Monthly
 volume: 102
+number: 7
 year: 1995
 pages: 600-608
+doi: 10.1080/00029890.1995.12004627
 url: https://lamport.azurewebsites.net/pubs/lamport-how-to-write.pdf
 open: true
 note: Structured proofs, in which each step is numbered and has its own short proof, so that a reader can check each step and see the plan.
