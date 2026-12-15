@@ -64,7 +64,7 @@ title: Solutions
 :::
 
 ::: solution exr:qf-error
-(a) The sign of $-b$ and of $-4ac$ are wrong. $D = 9 + 16 = 25$, and $x = \frac{3 \pm 5}{4}$, so $x = 2$ or $x = -\frac{1}{2}$.
+(a) The signs of $-b$ and of $-4ac$ are wrong. $D = 9 + 16 = 25$, and $x = \frac{3 \pm 5}{4}$, so $x = 2$ or $x = -\frac{1}{2}$.
 
 (b) The 2 was cancelled only with the 4, not with $\sqrt{12} = 2\sqrt{3}$. The roots are $2 \pm \sqrt{3}$.
 

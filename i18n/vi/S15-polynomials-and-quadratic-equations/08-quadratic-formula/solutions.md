@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/S15-polynomials-and-quadratic-equations/08-quadratic-formula/solutions.md
-source_hash: "61756a68"
+source_hash: "a94b4d4c"
 translator: agent
 reviewed_by: ""
 ---

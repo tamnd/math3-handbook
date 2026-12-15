@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/S15-polynomials-and-quadratic-equations/09-parabolas/solutions.md
-source_hash: "022fdb2a"
+source_hash: "d9336f94"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:par-sketch
-(a) Quay lên trên, đỉnh $(2, -4)$, trục $x = 2$, các giao điểm với các trục $(0, 0)$ và $(4, 0)$. Điểm đối xứng của giao điểm với trục $y$ là $(4, 0)$, đã có trong các giao điểm, nên hãy thêm $(1, -3)$ và $(3, -3)$. (b) Quay xuống dưới, đỉnh $(1, 4)$, các giao điểm với các trục $(-1, 0)$, $(3, 0)$ và $(0, 3)$, điểm đối xứng $(2, 3)$. (c) Quay lên trên, đỉnh $(-1, 1)$, $D = -8$, nên không có giao điểm với trục $x$; giao điểm với trục $y$ là $(0, 3)$ và điểm đối xứng là $(-2, 3)$. (d) Quay xuống dưới, các nghiệm $-1$ và $5$, trục $x = 2$, đỉnh $(2, 9)$, giao điểm với trục $y$ là $(0, 5)$, điểm đối xứng $(4, 5)$.
+(a) Quay lên trên, đỉnh $(2, -4)$, trục $x = 2$, các giao điểm với các trục $(0, 0)$ và $(4, 0)$. Điểm đối xứng của giao điểm với trục $y$ là giao điểm $(4, 0)$ với trục $x$, nên hãy thêm $(1, -3)$ và $(3, -3)$. (b) Quay xuống dưới, đỉnh $(1, 4)$, các giao điểm với các trục $(-1, 0)$, $(3, 0)$ và $(0, 3)$, điểm đối xứng $(2, 3)$. (c) Quay lên trên, đỉnh $(-1, 1)$, $D = -8$, nên không có giao điểm với trục $x$; giao điểm với trục $y$ là $(0, 3)$ và điểm đối xứng là $(-2, 3)$. (d) Quay xuống dưới, các nghiệm $-1$ và $5$, trục $x = 2$, đỉnh $(2, 9)$, giao điểm với trục $y$ là $(0, 5)$, điểm đối xứng $(4, 5)$.
 :::
 
 ::: solution exr:par-picture

@@ -54,7 +54,7 @@ title: Solutions
 :::
 
 ::: solution exr:par-sketch
-(a) Upward, vertex $(2, -4)$, axis $x = 2$, intercepts $(0, 0)$ and $(4, 0)$. The $y$-intercept is its own mirror partner $(4, 0)$, so add $(1, -3)$ and $(3, -3)$. (b) Downward, vertex $(1, 4)$, intercepts $(-1, 0)$, $(3, 0)$ and $(0, 3)$, mirror point $(2, 3)$. (c) Upward, vertex $(-1, 1)$, $D = -8$, so no $x$-intercept; $y$-intercept $(0, 3)$ and mirror point $(-2, 3)$. (d) Downward, roots $-1$ and $5$, axis $x = 2$, vertex $(2, 9)$, $y$-intercept $(0, 5)$, mirror point $(4, 5)$.
+(a) Upward, vertex $(2, -4)$, axis $x = 2$, intercepts $(0, 0)$ and $(4, 0)$. The mirror partner of the $y$-intercept is the $x$-intercept $(4, 0)$, so add $(1, -3)$ and $(3, -3)$. (b) Downward, vertex $(1, 4)$, intercepts $(-1, 0)$, $(3, 0)$ and $(0, 3)$, mirror point $(2, 3)$. (c) Upward, vertex $(-1, 1)$, $D = -8$, so no $x$-intercept; $y$-intercept $(0, 3)$ and mirror point $(-2, 3)$. (d) Downward, roots $-1$ and $5$, axis $x = 2$, vertex $(2, 9)$, $y$-intercept $(0, 5)$, mirror point $(4, 5)$.
 :::
 
 ::: solution exr:par-picture
