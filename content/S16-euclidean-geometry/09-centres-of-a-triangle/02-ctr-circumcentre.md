@@ -50,7 +50,7 @@ The circle with the diameter $AB$ has the centre $M$, and by @cor:cir-semicircle
 Here is a second proof, with the midpoint theorem. Let $N$ be the midpoint of $BC$. By the midpoint theorem (@thm:pgm-midpoint) in the triangle $BAC$, the line $MN$ is parallel to $AC$. The line $BC$ is perpendicular to $AC$, so it is perpendicular to $MN$ too (@cor:pll-perp-to-parallel). So $MN$ is the line through the midpoint $N$ of $BC$ perpendicular to $BC$, the perpendicular bisector of $BC$, and $MB = MC$ (@thm:iso-perp-bisector). Also $MA = MB$, because $M$ is the midpoint of $AB$.
 :::
 
-So in a right triangle the median to the hypotenuse is half the hypotenuse. The converse is also true: if the circumcentre of a triangle lies on the side $AB$, then $AB$ is a diameter of the circumcircle, and the angle at $C$ is a right angle by @cor:cir-semicircle (a). @exr:ctr-right-converse proves it again without circles. With the inscribed angle theorem (@thm:cir-inscribed) one can also prove the cases (a) and (c) of @fig:ctr-circumcentre (@exr:ctr-circumcentre-position).
+So in a right triangle the median to the hypotenuse is half the hypotenuse. The converse is also true. If the circumcentre of a triangle lies on the side $AB$, then $AB$ is a diameter of the circumcircle, and the angle at $C$ is a right angle by @cor:cir-semicircle (a). @exr:ctr-right-converse proves it again without circles. With the inscribed angle theorem (@thm:cir-inscribed) one can also prove the cases (a) and (c) of @fig:ctr-circumcentre (@exr:ctr-circumcentre-position).
 
 ::: check chk:ctr-circumcentre
 1. A right triangle has the legs 5 cm and 12 cm. Find its circumradius.
