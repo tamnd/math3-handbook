@@ -1,0 +1,9 @@
+title: Phép đối xứng và các tiên đề của nhóm
+budget: 30
+concepts: [symmetry, binary-operation, group, abelian-group, group-order, cayley-table, group-of-units, general-linear-group, klein-four-group, dihedral-group, symmetric-group, order-of-element, group-isomorphism]
+figures: [a3-grp-opening, a3-grp-compose-symmetries, a3-grp-triangle-table, a3-grp-snowflake, a3-grp-clock, a3-grp-units-table, a3-grp-dihedral-polygon, a3-grp-permutation-arrows, a3-grp-roots-of-unity, a3-grp-same-tables]
+sources: [cayley1854, klein1884, kleiner1986, armstrong1988, rotman1995]
+source: content/A3-groups/01-symmetries/chapter.yaml
+source_hash: "fc8b314c"
+translator: agent
+reviewed_by: ""

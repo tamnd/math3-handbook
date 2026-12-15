@@ -1948,6 +1948,7 @@
     vi: nhóm các phần tử khả nghịch modulo n
   forms:
     en: [groups of units]
+    vi: [nhóm các phần tử khả nghịch]
   home: A3/01-symmetries/03-grp-examples
   prerequisites: [group, residue-class, modular-inverse, euler-phi]
   mathlib: ZMod.unitsEquivCoprime
@@ -1993,6 +1994,7 @@
     vi: cấp của phần tử
   forms:
     en: [order, orders of elements]
+    vi: [cấp]
   home: A3/01-symmetries/06-grp-order
   prerequisites: [group]
   mathlib: orderOf
@@ -2002,6 +2004,7 @@
     vi: đẳng cấu nhóm
   forms:
     en: [isomorphism, isomorphisms, isomorphic]
+    vi: [đẳng cấu]
   home: A3/01-symmetries/07-grp-isomorphic
   prerequisites: [group, bijective]
   mathlib: MulEquiv
