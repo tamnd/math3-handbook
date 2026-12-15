@@ -1,0 +1,11 @@
+key: cantor1872
+type: article
+authors: [Georg Cantor]
+title: Ueber die Ausdehnung eines Satzes aus der Theorie der trigonometrischen Reihen
+journal: Mathematische Annalen
+volume: 5
+year: 1872
+pages: 123-132
+doi: 10.1007/BF01446327
+open: false
+note: In German. Extends the uniqueness theorem for trigonometric series to sets of exceptional points. On the way it names the limit point of a set of numbers and defines the derived set, the set of the limit points.

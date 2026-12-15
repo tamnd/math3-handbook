@@ -1,0 +1,11 @@
+key: kechris1995
+type: book
+authors: [Alexander S. Kechris]
+title: Classical Descriptive Set Theory
+publisher: Springer
+series: Graduate Texts in Mathematics
+year: 1995
+isbn: 978-1-4612-8692-9
+doi: 10.1007/978-1-4612-4190-4
+open: false
+note: The standard text on the Borel and analytic sets of complete separable metric spaces. Its first chapter proves that each uncountable closed set contains a copy of the Cantor set, and the theorem of Cantor and Bendixson.

@@ -506,6 +506,8 @@ symbols:
         scope: D1
       - meaning: the block of digits that repeats in a repeating decimal, as 0.\overline{3}
         scope: S6
+      - meaning: the closure of a set A of a metric space, as \overline{A}
+        scope: N3
   - latex: '\lvert . \rvert'
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus
@@ -1436,6 +1438,9 @@ symbols:
     meaning: the interior of a set A of R^n
     concept: interior
     volume: N2
+    local:
+      - meaning: the interior of a set A of a metric space
+        scope: N3
   - latex: '\partial A'
     meaning: the boundary of a set A of R^n
     concept: boundary
@@ -1443,6 +1448,8 @@ symbols:
     local:
       - scope: N2/16-differential-forms
         meaning: the boundary of a singular cube A, the chain of its faces with the signs (-1)^(i + alpha)
+      - scope: N3
+        meaning: the boundary of a set A of a metric space
   # N2 Multivariable Calculus, Chapter 3
   - latex: '\ell(.)'
     meaning: the length of the polygon inscribed in a curve with corners at the points of a partition P

@@ -2302,3 +2302,121 @@
     vi: [các mêtric tích]
   home: N3/01-metric-spaces/07-ms-isometries
   prerequisites: [metric-space, cartesian-product]
+- id: metric-open-set
+  term:
+    en: open set of a metric space
+    vi: tập mở trong không gian mêtric
+  forms:
+    en: [open set, open sets, open]
+    vi: [tập mở, mở]
+  home: N3/02-open-closed/01-mtop-open-sets
+  prerequisites: [metric-open-ball]
+  mathlib: IsOpen
+- id: metric-limit
+  term:
+    en: limit of a sequence in a metric space
+    vi: giới hạn của dãy trong không gian mêtric
+  forms:
+    en: [limit, limits]
+    vi: [giới hạn]
+  home: N3/02-open-closed/02-mtop-convergence
+  prerequisites: [metric-space, sequence, limit-of-sequence]
+  mathlib: Filter.Tendsto
+- id: metric-closed-set
+  term:
+    en: closed set of a metric space
+    vi: tập đóng trong không gian mêtric
+  forms:
+    en: [closed set, closed sets, closed]
+    vi: [tập đóng, đóng]
+  home: N3/02-open-closed/03-mtop-closed-sets
+  prerequisites: [metric-open-set, complement]
+  mathlib: IsClosed
+- id: limit-point
+  term:
+    en: limit point
+    vi: điểm giới hạn
+  forms:
+    en: [limit points, accumulation point]
+    vi: [điểm tụ]
+  home: N3/02-open-closed/03-mtop-closed-sets
+  prerequisites: [metric-open-ball]
+  mathlib: AccPt
+- id: isolated-point
+  term:
+    en: isolated point
+    vi: điểm cô lập
+  forms:
+    en: [isolated points]
+    vi: [các điểm cô lập]
+  home: N3/02-open-closed/03-mtop-closed-sets
+  prerequisites: [metric-open-ball]
+- id: metric-interior
+  term:
+    en: interior of a set in a metric space
+    vi: phần trong của một tập trong không gian mêtric
+  forms:
+    en: [interior, interiors]
+    vi: [phần trong]
+  home: N3/02-open-closed/04-mtop-closure
+  prerequisites: [metric-open-set]
+  mathlib: interior
+- id: metric-closure
+  term:
+    en: closure of a set in a metric space
+    vi: bao đóng của một tập trong không gian mêtric
+  forms:
+    en: [closure, closures]
+    vi: [bao đóng]
+  home: N3/02-open-closed/04-mtop-closure
+  prerequisites: [metric-closed-set, distance-to-set]
+  mathlib: closure
+- id: metric-boundary
+  term:
+    en: boundary of a set in a metric space
+    vi: biên của một tập trong không gian mêtric
+  forms:
+    en: [boundary, boundaries]
+    vi: [biên]
+  home: N3/02-open-closed/04-mtop-closure
+  prerequisites: [metric-interior, metric-closure]
+  mathlib: frontier
+- id: dense-subset
+  term:
+    en: dense subset
+    vi: tập con trù mật
+  forms:
+    en: [dense subsets, dense]
+    vi: [trù mật]
+  home: N3/02-open-closed/05-mtop-dense
+  prerequisites: [metric-closure, dense-set]
+  mathlib: Dense
+- id: separable-space
+  term:
+    en: separable space
+    vi: không gian khả li
+  forms:
+    en: [separable spaces, separable]
+    vi: [khả li]
+  home: N3/02-open-closed/05-mtop-dense
+  prerequisites: [dense-subset, countable-set]
+  mathlib: TopologicalSpace.SeparableSpace
+- id: equivalent-metrics
+  term:
+    en: equivalent metrics
+    vi: các mêtric tương đương
+  forms:
+    en: [equivalent metric]
+    vi: [mêtric tương đương]
+  home: N3/02-open-closed/06-mtop-equivalent
+  prerequisites: [metric-open-set]
+- id: relatively-open
+  term:
+    en: relatively open set
+    vi: tập mở tương đối
+  forms:
+    en: [relatively open, open in]
+    vi: [mở tương đối, mở trong]
+  home: N3/02-open-closed/07-mtop-subspaces
+  prerequisites: [metric-open-set, metric-subspace]
+  mathlib: isOpen_induced_iff
