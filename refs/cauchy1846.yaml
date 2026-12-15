@@ -1,0 +1,11 @@
+key: cauchy1846
+type: article
+authors: [Augustin-Louis Cauchy]
+title: Sur les intégrales qui s'étendent à tous les points d'une courbe fermée
+journal: Comptes Rendus Hebdomadaires des Séances de l'Académie des Sciences
+volume: 23
+year: 1846
+pages: 251-255
+url: https://fr.wikisource.org/wiki/Comptes_rendus_de_l%E2%80%99Acad%C3%A9mie_des_sciences/Tome_23,_1846/Table_des_mati%C3%A8res
+open: true
+note: In French. States Green's theorem in the plane without proof and uses it to prove Cauchy's theorem on the integral of a complex function around a closed curve. Reprinted in the Oeuvres, first series, volume 10, pages 70 to 74.

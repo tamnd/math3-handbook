@@ -1355,3 +1355,12 @@ symbols:
     meaning: the Laplacian of a function, the trace of its Hessian matrix
     concept: laplacian
     volume: N2
+  # N2 Multivariable Calculus, Chapter 13
+  - latex: '\operatorname{curl} \mathbf{F}'
+    meaning: the curl of a vector field F; in the plane the function Q_x - P_y for F = (P, Q)
+    concept: scalar-curl
+    volume: N2
+  - latex: '\operatorname{div} \mathbf{F}'
+    meaning: the divergence of a vector field F, the sum of the partial derivatives of its coordinates
+    concept: divergence
+    volume: N2

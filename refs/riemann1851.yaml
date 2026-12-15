@@ -1,0 +1,9 @@
+key: riemann1851
+type: thesis
+authors: [Bernhard Riemann]
+title: Grundlagen für eine allgemeine Theorie der Functionen einer veränderlichen complexen Grösse
+school: University of Göttingen
+year: 1851
+url: https://www.emis.de/classics/Riemann/
+open: true
+note: In German. Riemann's doctoral dissertation on functions of a complex variable. It proves Green's theorem in the plane, by integration along lines parallel to an axis, and uses it for functions of a complex variable. Reprinted in his Gesammelte mathematische Werke, pages 3 to 48.

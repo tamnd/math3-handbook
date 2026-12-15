@@ -1,0 +1,8 @@
+key: green1828
+type: book
+authors: [George Green]
+title: An Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism
+publisher: Printed for the author by T. Wheelhouse, Nottingham
+year: 1828
+open: true
+note: Introduces the potential and proves the identity in space that relates the integrals of u times the Laplacian of v and of v times the Laplacian of u over a solid to an integral over its boundary surface. Reprinted in the Mathematical Papers of the Late George Green, edited by N. M. Ferrers, Macmillan, 1871, pages 3 to 115.

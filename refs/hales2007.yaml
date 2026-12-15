@@ -1,0 +1,12 @@
+key: hales2007
+type: article
+authors: [Thomas C. Hales]
+title: The Jordan curve theorem, formally and informally
+journal: The American Mathematical Monthly
+volume: 114
+number: 10
+year: 2007
+pages: 882-894
+doi: 10.1080/00029890.2007.11920481
+open: false
+note: Describes a proof of the Jordan curve theorem that was checked by computer in the proof assistant HOL Light in 2005.

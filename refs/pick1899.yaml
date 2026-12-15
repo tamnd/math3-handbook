@@ -1,0 +1,11 @@
+key: pick1899
+type: article
+authors: [Georg Pick]
+title: Geometrisches zur Zahlenlehre
+journal: "Sitzungsberichte des deutschen naturwissenschaftlich-medicinischen Vereines für Böhmen \"Lotos\" in Prag, Neue Folge"
+volume: 19
+year: 1899
+pages: 311-319
+url: https://zbmath.org/?q=an:33.0216.01
+open: true
+note: In German. Proves that a lattice polygon with I lattice points inside and B on its boundary has the area I + B/2 - 1. JFM 33.0216.01.

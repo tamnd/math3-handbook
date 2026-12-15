@@ -1495,3 +1495,68 @@
     en: [conditions of Karush, Kuhn and Tucker, KKT conditions]
   home: N2/09-lagrange/05-lag-inequality
   prerequisites: [lagrange-multiplier, linear-independence]
+# N2 Multivariable Calculus, Chapter 13
+- id: positively-oriented-boundary
+  term:
+    en: positively oriented boundary
+  forms:
+    en: [positive orientation, positively oriented]
+  home: N2/13-green/01-green-rectangle
+  prerequisites: [boundary, parametrized-curve]
+- id: scalar-curl
+  term:
+    en: scalar curl
+  forms:
+    en: [scalar curls]
+  home: N2/13-green/01-green-rectangle
+  prerequisites: [partial-derivative]
+- id: greens-theorem
+  term:
+    en: Green's theorem
+  forms:
+    en: [Green theorem]
+  home: N2/13-green/01-green-rectangle
+  prerequisites: [scalar-curl, positively-oriented-boundary, riemann-integral]
+  mathlib: MeasureTheory.integral2_divergence_prod_of_hasFDerivAt
+- id: elementary-region
+  term:
+    en: elementary region
+  forms:
+    en: [elementary regions]
+  home: N2/13-green/02-green-elementary
+  prerequisites: [riemann-integral, boundary]
+- id: simple-closed-curve
+  term:
+    en: simple closed curve
+  forms:
+    en: [simple closed curves]
+  home: N2/13-green/04-green-general
+  prerequisites: [parametrized-curve]
+- id: jordan-curve-theorem
+  term:
+    en: Jordan curve theorem
+  forms:
+    en: []
+  home: N2/13-green/04-green-general
+  prerequisites: [simple-closed-curve, boundary]
+- id: shoelace-formula
+  term:
+    en: shoelace formula
+  forms:
+    en: [shoelace]
+  home: N2/13-green/05-green-area
+  prerequisites: [greens-theorem, determinant]
+- id: flux-plane
+  term:
+    en: flux
+  forms:
+    en: [flux across a curve]
+  home: N2/13-green/06-green-flux
+  prerequisites: [parametrized-curve, dot-product]
+- id: divergence
+  term:
+    en: divergence
+  forms:
+    en: [div]
+  home: N2/13-green/06-green-flux
+  prerequisites: [partial-derivative]
