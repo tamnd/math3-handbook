@@ -2926,7 +2926,7 @@
   term:
     en: absolute value function
     vi: hàm số giá trị tuyệt đối
-  home: S17/04-absolute-value/02-abs-graphs
+  home: S17/04-absolute-value-functions/02-abs-graphs
   prerequisites: [absolute-value-as-distance, function-machine]
   mathlib: abs
 - id: piecewise-function
@@ -2935,7 +2935,7 @@
     vi: hàm số cho bởi nhiều công thức
   forms:
     en: [piecewise functions, function in pieces, functions in pieces]
-  home: S17/04-absolute-value/04-abs-pieces
+  home: S17/04-absolute-value-functions/04-abs-pieces
   prerequisites: [function-machine]
 - id: floor-function
   term:
@@ -2943,7 +2943,7 @@
     vi: hàm phần nguyên
   forms:
     en: [floor functions]
-  home: S17/04-absolute-value/05-abs-steps
+  home: S17/04-absolute-value-functions/05-abs-steps
   prerequisites: [piecewise-function]
   mathlib: Int.floor
 - id: step-function
@@ -2952,7 +2952,7 @@
     vi: hàm bậc thang
   forms:
     en: [step functions]
-  home: S17/04-absolute-value/05-abs-steps
+  home: S17/04-absolute-value-functions/05-abs-steps
   prerequisites: [piecewise-function]
 - id: function-composition
   term:
@@ -2960,7 +2960,7 @@
     vi: hàm hợp
   forms:
     en: [composite function, composite functions]
-  home: S17/05-composition/01-fcomp-row
+  home: S17/05-composite-functions/01-fcomp-row
   prerequisites: [function-machine]
   mathlib: Function.comp
 - id: function-iterate
@@ -2969,7 +2969,7 @@
     vi: phép lặp
   forms:
     en: [iterates]
-  home: S17/05-composition/05-fcomp-iterate
+  home: S17/05-composite-functions/05-fcomp-iterate
   prerequisites: [function-composition]
   mathlib: Nat.iterate
 - id: fixed-point-of-function
@@ -2978,7 +2978,7 @@
     vi: điểm bất động
   forms:
     en: [fixed points]
-  home: S17/05-composition/05-fcomp-iterate
+  home: S17/05-composite-functions/05-fcomp-iterate
   prerequisites: [function-machine]
   mathlib: Function.IsFixedPt
 - id: one-to-one-function

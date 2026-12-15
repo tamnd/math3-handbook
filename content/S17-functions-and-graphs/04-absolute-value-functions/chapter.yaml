@@ -1,0 +1,5 @@
+title: "Absolute value and functions in pieces"
+budget: 27
+concepts: [absolute-value-function, piecewise-function, floor-function, step-function]
+figures: [s17-abs-opening, s17-abs-distance, s17-abs-v, s17-abs-family, s17-abs-fold, s17-abs-meet, s17-abs-sum, s17-abs-pieces, s17-abs-floor, s17-abs-frac]
+sources: [miller2026fn, gelfand1990b, rusczyk2008, kodaira1996, graham1994]
