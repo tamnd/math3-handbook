@@ -1,0 +1,24 @@
+code: F2
+title: Logic
+slug: logic
+level: undergraduate
+year: 2
+budget: 400
+prerequisites: [F1]
+lean_lib: F2
+chapters:
+  - 01-propositional-formulas
+  - 02-boolean-algebras-sat
+  - 03-propositional-deduction
+  - 04-propositional-completeness
+  - 05-first-order-languages
+  - 06-first-order-deduction
+  - 07-completeness
+  - 08-compactness-lowenheim-skolem
+  - 09-definability-theories
+  - 10-peano-arithmetic
+  - 11-incompleteness
+source: content/F2-logic/volume.yaml
+source_hash: "1a6d7761"
+translator: agent
+reviewed_by: ""
