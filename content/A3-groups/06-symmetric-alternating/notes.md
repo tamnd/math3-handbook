@@ -14,7 +14,7 @@ Otto Schreier proved the lemma of @lem:alt-schreier in 1927, in a paper on the s
 
 ## Where it goes
 
-Chapter 7 builds the cube group from its parts, as a product of a group of twists and a group of permutations, with the wreath products of semidirect products. Chapter 9 shows that every finite group is built from simple groups, and the simple groups $A_n$ of this chapter appear in the composition series of $S_n$. Chapter 10 shows that $S_n$ is not solvable for $n \geq 5$, because $A_n$ is simple and not abelian. The volume on Galois theory turns this into the theorem that the general equation of degree 5 is not solvable by radicals.
+Chapter 7 builds the cube group from its parts, as a product of a group of twists and a group of permutations, using wreath products, a kind of semidirect product. Chapter 9 shows that every finite group is built from simple groups, and the simple groups $A_n$ of this chapter appear in the composition series of $S_n$. Chapter 10 shows that $S_n$ is not solvable for $n \geq 5$, because $A_n$ is simple and not abelian. The volume on Galois theory turns this into the theorem that the general equation of degree 5 is not solvable by radicals.
 
 ## Other books
 

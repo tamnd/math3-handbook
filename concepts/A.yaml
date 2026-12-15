@@ -2368,6 +2368,7 @@
     vi: nhóm đơn
   forms:
     en: [simple groups, simple]
+    vi: [đơn]
   home: A3/06-symmetric-alternating/06-alt-simplicity
   prerequisites: [normal-subgroup]
   mathlib: IsSimpleGroup

@@ -1,0 +1,9 @@
+# The labels of figs/A3/a3-alt-icosahedron-classes.py in Vietnamese.
+'(a)~an axis of each kind': '(a)~mỗi loại một trục'
+'identity': 'phép đồng nhất'
+'half turns, edge axes': 'quay nửa vòng, trục qua cạnh'
+'turns by a third, face axes': 'quay một phần ba vòng, trục qua mặt'
+'turns by $\pm 2\pi/5$, vertex axes': 'quay $\pm 2\pi/5$, trục qua đỉnh'
+'turns by $\pm 4\pi/5$, vertex axes': 'quay $\pm 4\pi/5$, trục qua đỉnh'
+'rotations in all': 'tổng số phép quay'
+'(b)~the rotations by kind': '(b)~các phép quay theo loại'
