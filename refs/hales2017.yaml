@@ -1,0 +1,10 @@
+key: hales2017
+type: article
+authors: [Thomas Hales, Mark Adams, Gertrud Bauer, Tat Dat Dang, John Harrison, Le Truong Hoang, Cezary Kaliszyk, Victor Magron, Sean McLaughlin, Tat Thang Nguyen, Quang Truong Nguyen, Tobias Nipkow, Steven Obua, Joseph Pleso, Jason Rute, Alexey Solovyev, Thi Hoai An Ta, Nam Trung Tran, Thi Diep Trieu, Josef Urban, Ky Vu, Roland Zumkeller]
+title: A formal proof of the Kepler conjecture
+journal: Forum of Mathematics, Pi
+volume: 5
+year: 2017
+doi: 10.1017/fmp.2017.1
+open: true
+note: The Flyspeck project, which checked Hales's proof of 1998 on the packing of spheres with the proof assistants HOL Light and Isabelle.

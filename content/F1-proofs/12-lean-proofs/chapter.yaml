@@ -1,0 +1,5 @@
+title: Reading and writing proofs, with Lean
+budget: 24
+concepts: [tactic]
+figures: [f1-two-checks, f1-proof-outline, f1-draft-and-final, f1-fault-gallery, f1-lean-infoview, f1-tactic-goals, f1-mathlib-search, f1-statement-intent]
+sources: [joyce1996b, polya2014, lamport1995, gonthier2008, hales2017, demoura2021, mathlib2020, velleman2019, hammack2018, macbeth2023, buzzard2023, mathlib2026]

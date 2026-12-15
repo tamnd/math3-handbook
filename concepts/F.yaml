@@ -1202,3 +1202,12 @@
   home: F1/11-n-to-q/01-peano-axioms
   prerequisites: [peano-system, recursive-definition, function]
   mathlib: Nat.rec
+
+# F1 Chapter 12: Reading and writing proofs, with Lean
+- id: tactic
+  term:
+    en: tactic
+  forms:
+    en: [tactics]
+  home: F1/12-lean-proofs/04-paper-to-lean
+  prerequisites: [proof]
