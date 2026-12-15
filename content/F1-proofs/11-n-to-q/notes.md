@@ -1,0 +1,21 @@
+---
+title: Notes
+---
+
+## History
+
+For most of history, the natural numbers needed no foundation. Euclid proved facts about them, and nobody asked what they are. The question came in the nineteenth century, when the real numbers of calculus were put on a firm base. Richard Dedekind built the real numbers from the rationals by cuts in 1872 [@dedekind1872]. What remained was the start: the natural numbers.
+
+Hermann Grassmann had already defined addition and multiplication by recursion in a school textbook of 1861, and he proved their rules by induction. Dedekind went further in his book of 1888 [@dedekind1888]. He defined an *einfach unendliches System*, a "singly infinite system", which is our Peano system, and he saw that recursive definitions need a proof. He proved the recursion theorem, and he proved that any two such systems are the same up to the names of their elements (@exr:nq-peano-unique). Giuseppe Peano published his axioms one year later, in a short book written in Latin and in a new logical notation [@peano1889]. His axioms say the same as Dedekind's, and Peano credited Dedekind's book. The name "Peano axioms" stuck, in part because Peano's form was short and easy to quote.
+
+Leopold Kronecker said, as Heinrich Weber reported, that God made the integers and that all else is the work of man. The constructions of this chapter take him at his word, with "the natural numbers" for "the integers". John von Neumann gave in 1923 the set-theoretic natural numbers $0 = \varnothing$ and $s(n) = n \cup \{n\}$, so that each number is the set of the numbers below it. Edmund Landau's Grundlagen der Analysis of 1930 built the whole chain from the Peano axioms to the complex numbers in 301 numbered theorems, with no pictures and no motivation [@landau1930]. Its preface asks the student to forget what he has learned. Many later books, including this chapter, follow Landau's order.
+
+The gap at $\sqrt2$ is old too. The Babylonian clay tablet YBC 7289, from about 1800 to 1600 BCE, shows a square with its diagonal and the value of $\sqrt2$ in base 60 as $1;24,51,10$, which is about $1.4142130$. The method of @sec:gaps-in-q, replacing $b$ by the average of $b$ and $\frac{2}{b}$, gives such values, and Heron of Alexandria described it in the first century. The Greeks knew from the proof of @thm:no-rational-square-two that no ratio of whole numbers has the square 2. Eudoxus built a theory of ratios of lengths that avoided the problem, and historians compare Dedekind's cuts with this theory.
+
+## Where it goes
+
+N1, Chapter 1, takes the real numbers as a complete ordered field and proves the first results from this axiom. It states the gap of @prop:rationals-gap as @prop:reals-rationals-gap, with a different map: the proof there sends $q$ to $\frac{2q + 2}{q + 2}$, which moves a positive rational toward $\sqrt2$ in one step from either side. N1 also outlines the constructions by cuts and by Cauchy sequences. A1 works with fields in general. The proofs of @prop:nq-int-rules and @prop:rat-pair-field-ops are first cases of a construction of algebra, the field of fractions of an integral domain. S23 adds the complex numbers. Chapter 12 shows how a proof assistant checks proofs like those of this chapter, and why the inductive type `MyNat` of @sec:numbers-in-lean is a Peano system by construction.
+
+## Other books
+
+Tao's "Analysis I" starts with the Peano axioms and builds the integers, the rationals and the reals in its first chapters, with many exercises that ask you to prove each rule [@tao2016]. Landau's "Foundations of Analysis" gives every proof in full [@landau1930]. Dedekind's essay is still readable, and it is free in English translation [@dedekind1888]. Velleman's "How to Prove It" builds the integers and the rationals as quotient sets in its chapter on relations [@velleman2019], and Hammack's "Book of Proof" gives the same constructions in a shorter form [@hammack2018]. Halmos's "Naive Set Theory" builds the natural numbers from sets and proves the recursion theorem [@halmos1960]. The Natural Number Game lets you prove the rules of @sec:nat-arithmetic in Lean, in a web browser, one level at a time [@buzzard2023]. In Mathlib, the files `Mathlib/Data/Rat/Defs.lean` and `Mathlib/Data/Real/Basic.lean` hold the definitions of $\mathbb{Q}$ and $\mathbb{R}$ [@mathlib2026].

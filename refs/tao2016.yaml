@@ -1,0 +1,12 @@
+key: tao2016
+type: book
+authors: [Terence Tao]
+title: Analysis I
+edition: 3
+publisher: Springer
+series: Texts and Readings in Mathematics
+year: 2016
+isbn: 978-981-10-1789-6
+doi: 10.1007/978-981-10-1789-6
+open: false
+note: Chapters 2, 4 and 5 build the natural numbers from the Peano axioms, then the integers, the rationals and the reals, with many exercises.

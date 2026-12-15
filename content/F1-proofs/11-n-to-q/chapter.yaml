@@ -1,0 +1,5 @@
+title: From ℕ to ℚ
+budget: 30
+concepts: [peano-system, recursion-theorem]
+figures: [f1-number-towers, f1-peano-chain, f1-addition-recursion, f1-rational-lines, f1-decimal-expansion, f1-rationals-gap]
+sources: [dedekind1888, peano1889, dedekind1872, landau1930, tao2016, velleman2019, hammack2018, halmos1960, buzzard2023, mathlib2026]

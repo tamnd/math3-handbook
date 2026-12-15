@@ -1,0 +1,9 @@
+key: landau1930
+type: book
+authors: [Edmund Landau]
+title: Grundlagen der Analysis
+publisher: Akademische Verlagsgesellschaft
+year: 1930
+isbn: 978-0-8218-2693-5
+open: false
+note: In German. Builds the natural, rational, real and complex numbers from the Peano axioms, with every step proved. The ISBN is that of the English translation by F. Steinhardt, Foundations of Analysis, AMS Chelsea Publishing.

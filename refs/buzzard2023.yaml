@@ -1,0 +1,10 @@
+key: buzzard2023
+type: web
+authors: [Kevin Buzzard, Mohammad Pedramfar]
+title: Natural Number Game
+publisher: Lean Game Server, Heinrich Heine University Düsseldorf
+year: 2023
+url: https://adam.math.hhu.de/#/g/leanprover-community/nng4
+accessed: 2026-12-15
+open: true
+note: A game in the browser that builds the natural numbers in Lean 4 from zero and successor, and proves the rules of addition, multiplication and order with a few tactics.

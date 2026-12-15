@@ -1169,3 +1169,19 @@
     en: [public keys]
   home: F1/09-primes-congruences/07-rsa
   prerequisites: [rsa]
+
+# F1 Chapter 11: From N to Q
+- id: peano-system
+  term:
+    en: Peano system
+  forms:
+    en: [Peano systems]
+  home: F1/11-n-to-q/01-peano-axioms
+  prerequisites: [natural-number, successor, injective, proof-by-induction]
+  mathlib: Nat
+- id: recursion-theorem
+  term:
+    en: recursion theorem
+  home: F1/11-n-to-q/01-peano-axioms
+  prerequisites: [peano-system, recursive-definition, function]
+  mathlib: Nat.rec

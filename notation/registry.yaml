@@ -743,6 +743,9 @@ symbols:
     meaning: aleph zero, the size of the natural numbers and of each countably infinite set
     concept: countably-infinite
     volume: F1
+  - latex: '\mathbb{Z}^{*}'
+    meaning: the set of the integers other than 0
+    volume: F1
   # N1 Calculus
   - latex: '\sum_{n=1}^{\infty} .'
     meaning: the series with the terms a_n, as \sum_{n=1}^{\infty} a_n, and also its sum when it converges
