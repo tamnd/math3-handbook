@@ -27,6 +27,9 @@ Let $a, b > 0$ and $x, y \in \mathbb{R}$. Then
 4. $(ab)^x = \exp(x \ln a + x \ln b) = a^x b^x$, by @prop:log-rules and @thm:exp-add.
 :::
 
+::: lean prop:power-rules
+:::
+
 @fig:elem-power-family shows the graphs of $a^x$ for five bases. Each passes through $(0, 1)$. For $a > 1$, $\ln a > 0$ and $a^x$ is strictly increasing; for $0 < a < 1$, $\ln a < 0$ and $a^x$ is strictly decreasing; for $a = 1$ it is the constant 1. Since $(1/a)^x = a^{-x}$, the graphs of $2^x$ and $(\tfrac12)^x$ are mirror images in the $y$-axis.
 
 ::: figure fig:elem-power-family {fig=n1-power-family width=0.8}

@@ -29,6 +29,9 @@ $$ \frac{(-1)^k x^{2k-1}}{(2k - 1)!} = -\frac{(-1)^{k-1} x^{2(k-1)+1}}{(2(k - 1)
 which is minus the term of index $k - 1$ of the sine series.
 :::
 
+::: lean thm:sin-cos-derivatives
+:::
+
 So $\sin'' = -\sin$ and $\cos'' = -\cos$. Both functions solve the equation $y'' + y = 0$. Chapter 17 proves that every solution of this equation is $a \cos + b \sin$, and that $\sin$ and $\cos$ are the solutions with the starting values $y(0) = 0, y'(0) = 1$ and $y(0) = 1, y'(0) = 0$.
 
 The method of the next proof is worth learning. To show that two expressions are equal, show that their difference has derivative 0 and is 0 at one point.

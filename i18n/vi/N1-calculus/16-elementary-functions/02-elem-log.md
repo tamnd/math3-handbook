@@ -1,7 +1,7 @@
 ---
 title: Hàm lôgarit
 source: content/N1-calculus/16-elementary-functions/02-elem-log.md
-source_hash: "51b61aae"
+source_hash: "305e9a02"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Với $x, y > 0$ và mọi số nguyên $n$:
 2. Theo phần 1, $\ln x + \ln(1/x) = \ln 1 = 0$. Khi đó $\ln(x/y) = \ln x + \ln(1/y) = \ln x - \ln y$.
 3. Theo phần 4 của @prop:elem-exp-positive, $\exp(n \ln x) = (\exp \ln x)^n = x^n$.
 4. Thay $t = \ln x$ vào $\exp t \ge 1 + t$: $x \ge 1 + \ln x$. Đẳng thức $\exp t = 1 + t$ chỉ xảy ra khi $t = 0$: với $t > 0$, số hạng $t^2/2$ làm $\exp t$ lớn hơn, và với $t < 0$, chứng minh của @prop:elem-exp-positive cho một phần dư dương.
+:::
+
+::: lean prop:log-rules
 :::
 
 Phần 1 là lý do người ta phát minh ra lôgarit: một bảng lôgarit biến một tích thành một tổng. Chẳng hạn $\ln 6 = \ln 2 + \ln 3 = 0.693147 + 1.098612 = 1.791759$.

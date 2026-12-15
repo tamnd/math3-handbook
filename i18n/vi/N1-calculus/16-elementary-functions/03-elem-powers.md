@@ -1,7 +1,7 @@
 ---
 title: Lũy thừa với số mũ thực
 source: content/N1-calculus/16-elementary-functions/03-elem-powers.md
-source_hash: "ed3b3d67"
+source_hash: "76e2f196"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Cho $a, b > 0$ và $x, y \in \mathbb{R}$. Khi đó
 2. $\ln(a^x) = \ln \exp(x \ln a) = x \ln a$ theo @eq:elem-log-inverse.
 3. $(a^x)^y = \exp(y \ln(a^x)) = \exp(y x \ln a) = a^{xy}$, theo phần 2.
 4. $(ab)^x = \exp(x \ln a + x \ln b) = a^x b^x$, theo @prop:log-rules và @thm:exp-add.
+:::
+
+::: lean prop:power-rules
 :::
 
 @fig:elem-power-family cho thấy đồ thị của $a^x$ với năm cơ số. Mỗi đồ thị đều đi qua $(0, 1)$. Với $a > 1$, $\ln a > 0$ và $a^x$ tăng ngặt; với $0 < a < 1$, $\ln a < 0$ và $a^x$ giảm ngặt; với $a = 1$, nó là hằng số 1. Vì $(1/a)^x = a^{-x}$, đồ thị của $2^x$ và $(\tfrac12)^x$ đối xứng với nhau qua trục $y$.

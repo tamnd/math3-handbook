@@ -1,7 +1,7 @@
 ---
 title: Các hàm hypebolic
 source: content/N1-calculus/16-elementary-functions/08-elem-hyperbolic.md
-source_hash: "b519ac4c"
+source_hash: "b09ece76"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Với mọi số thực $x$ và $y$:
 Phần 1 suy ra từ $\exp' = \exp$ và quy tắc dây chuyền: $(e^{-x})' = -e^{-x}$. Với phần 2, $(\cosh x - \sinh x)(\cosh x + \sinh x) = e^{-x} e^x = 1$. Với phần 3, khai triển vế phải theo định nghĩa; với công thức thứ nhất,
 $$ \tfrac14 \big[(e^x - e^{-x})(e^y + e^{-y}) + (e^x + e^{-x})(e^y - e^{-y})\big] = \tfrac14 \big[2 e^{x+y} - 2 e^{-x-y}\big] = \sinh(x + y) , $$
 và công thức thứ hai được tính tương tự. Với phần 4, $\cosh x = 1 + x^2/2 + \dots \ge 1$ vì mọi số hạng đều không âm, nên $\sinh' = \cosh > 0$. Ngoài ra $\sinh x \ge x$ với $x \ge 0$, và $\sinh$ là hàm lẻ, nên $\sinh x \to \pm\infty$ khi $x \to \pm\infty$, và @thm:intermediate-value cho mọi giá trị thực.
+:::
+
+::: lean prop:elem-hyperbolic
 :::
 
 Hãy so sánh phần 2 với @prop:sin-sq-add-cos-sq. Điểm $(\cos t, \sin t)$ nằm trên đường tròn $x^2 + y^2 = 1$; điểm $(\cosh t, \sinh t)$ nằm trên hypebol $x^2 - y^2 = 1$, trên nhánh phải của nó vì $\cosh t \ge 1$. Đây là nguồn gốc của tên gọi; @fig:elem-sinh-cosh cho thấy cả hai hình. Khi $t$ chạy trên $\mathbb{R}$, điểm này chạy qua toàn bộ nhánh phải đúng một lần, theo phần 4 của mệnh đề.

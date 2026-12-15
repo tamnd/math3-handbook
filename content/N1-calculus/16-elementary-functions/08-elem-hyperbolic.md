@@ -31,6 +31,9 @@ $$ \tfrac14 \big[(e^x - e^{-x})(e^y + e^{-y}) + (e^x + e^{-x})(e^y - e^{-y})\big
 and the second is the same work. For part 4, $\cosh x = 1 + x^2/2 + \dots \ge 1$ since all terms are at least 0, so $\sinh' = \cosh > 0$. Also $\sinh x \ge x$ for $x \ge 0$, and $\sinh$ is odd, so $\sinh x \to \pm\infty$ as $x \to \pm\infty$, and @thm:intermediate-value gives every real value.
 :::
 
+::: lean prop:elem-hyperbolic
+:::
+
 Compare part 2 with @prop:sin-sq-add-cos-sq. The point $(\cos t, \sin t)$ lies on the circle $x^2 + y^2 = 1$; the point $(\cosh t, \sinh t)$ lies on the hyperbola $x^2 - y^2 = 1$, on its right branch since $\cosh t \ge 1$. This is the origin of the name; @fig:elem-sinh-cosh shows both pictures. As $t$ runs over $\mathbb{R}$ the point runs over the whole right branch once, by part 4 of the proposition.
 
 ::: figure fig:elem-sinh-cosh {fig=n1-sinh-cosh width=1}

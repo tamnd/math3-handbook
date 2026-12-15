@@ -1,7 +1,7 @@
 ---
 title: Hàm mũ
 source: content/N1-calculus/16-elementary-functions/01-elem-exp.md
-source_hash: "58657869"
+source_hash: "eea83312"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ $$ \exp(x + y) = \exp x \cdot \exp y . $$ {#eq:elem-exp-add}
 Cả hai chuỗi đều hội tụ tuyệt đối, nên theo @thm:cauchy-product, tích của chúng là tổng của tích Cauchy $\sum c_n$, với
 $$ c_n = \sum_{k=0}^n \frac{x^k}{k!} \cdot \frac{y^{n-k}}{(n-k)!} = \frac{1}{n!} \sum_{k=0}^n \binom{n}{k} x^k y^{n-k} = \frac{(x + y)^n}{n!} , $$
 theo định lý nhị thức. Tổng của các $c_n$ này là $\exp(x + y)$.
+:::
+
+::: lean thm:exp-add
 :::
 
 Nhiều sự kiện suy ra từ @eq:elem-exp-add mà không cần gì thêm.

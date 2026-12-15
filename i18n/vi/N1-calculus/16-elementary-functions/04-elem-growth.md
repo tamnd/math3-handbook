@@ -1,7 +1,7 @@
 ---
 title: Tốc độ tăng
 source: content/N1-calculus/16-elementary-functions/04-elem-growth.md
-source_hash: "50fb33a5"
+source_hash: "9625c78b"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ \lim_{x \to \infty} \frac{x^n}{e^x} = 0 . $$
 Với $x > 0$, mọi số hạng của chuỗi @eq:elem-exp-series đều dương, nên $e^x$ lớn hơn từng số hạng một. Dùng số hạng bậc $n + 1$,
 $$ 0 < \frac{x^n}{e^x} < \frac{x^n (n + 1)!}{x^{n+1}} = \frac{(n + 1)!}{x} , $$
 và vế phải dần tới 0 khi $x \to \infty$.
+:::
+
+::: lean prop:exp-dominates-polynomials
 :::
 
 Chứng minh thì ngắn, nhưng cận của nó thô. Với $n = 10$, nó cho $x^{10}/e^x < 11!/x = 39916800/x$, và số này chỉ nhỏ hơn 1 khi $x > 39916800$. Thực tế điều đó đến sớm hơn nhiều. @fig:elem-exp-growth vẽ hai hàm trên thang lôgarit, trong đó $e^x$ là một đường thẳng. Hai đường cong cắt nhau tại $x = 1.1183$ và tại $x = 35.7715$, và sau giao điểm thứ hai, $e^x$ luôn dẫn trước: $e^{35}/35^{10} = 0.575$ và $e^{40}/40^{10} = 22.4$.

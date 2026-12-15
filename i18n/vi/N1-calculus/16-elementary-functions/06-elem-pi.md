@@ -1,7 +1,7 @@
 ---
 title: Số pi
 source: content/N1-calculus/16-elementary-functions/06-elem-pi.md
-source_hash: "03009838"
+source_hash: "e5b27dbe"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Theo @eq:elem-sin-cos-bounds, $\cos 2 \le 1 - 2 + \tfrac{16}{24} = -\tfrac13 < 0
 Với $0 < x \le 2$, @eq:elem-sin-cos-bounds cho $\sin x \ge x - x^3/6 = x(1 - x^2/6) \ge x(1 - \tfrac46) > 0$. Vậy $\cos' = -\sin < 0$ trên $(0, 2]$, và theo @prop:derivative-sign-monotone, hàm côsin giảm ngặt trên $[0, 2]$. Vậy nó chỉ có một không điểm $z$ ở đó, và nó dương trên $[0, z)$.
 
 Về các cận, $\cos \sqrt 2 \ge 1 - \tfrac22 = 0$, và thực ra $\cos \sqrt 2 > 0$, vì trong chuỗi đan dấu, số hạng $x^4/24$ lớn hơn số hạng tiếp theo. Hàm côsin giảm, nên $z > \sqrt 2$. Đa thức bậc bốn $1 - x^2/2 + x^4/24$ có không điểm trong $[0, 2]$ tại $x^2 = 6 - 2\sqrt 3$, tức là tại $x = 1.59245$, và nó là một cận trên của $\cos$. Vậy $\cos 1.5925 < 0$, và $z < 1.5925$.
+:::
+
+::: lean thm:pi-well-defined
 :::
 
 ::: definition def:pi (Số pi)

@@ -1,7 +1,7 @@
 ---
 title: Hàm tang và hàm arctang
 source: content/N1-calculus/16-elementary-functions/07-elem-tan-arctan.md
-source_hash: "5553373d"
+source_hash: "ba733b56"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ Chính xác hơn, tổng riêng $S_n = \sum_{k=0}^{n-1} (-1)^k/(2k + 1)$ thỏa 
 Lấy tích phân @eq:elem-geometric-remainder từ 0 đến 1. Theo @eq:elem-arctan-integral và $\int_0^1 t^{2k}\,dt = 1/(2k + 1)$,
 $$ \frac\pi4 = S_n + (-1)^n \int_0^1 \frac{t^{2n}}{1 + t^2}\,dt . $$
 Trên $[0, 1]$, hàm dưới dấu tích phân nằm giữa 0 và $t^{2n}$, nên theo @thm:integral-properties, tích phân nằm giữa 0 và $\int_0^1 t^{2n}\,dt = 1/(2n + 1)$. Số này dần tới 0 khi $n \to \infty$.
+:::
+
+::: lean prop:leibniz-pi
 :::
 
 Chuỗi này ít có ích cho việc tính toán. Sai số của nó sau $n$ số hạng vào khoảng $1/(4n)$ đối với $\pi/4$, tức là khoảng $1/n$ đối với $\pi$, và mỗi chữ số mới của $\pi$ tốn số số hạng gấp mười lần. @fig:elem-leibniz-partial-sums cho thấy đường zíc zắc chậm chạp. Các số $4 S_n$ là:

@@ -33,6 +33,9 @@ For $x, y > 0$ and every integer $n$:
 4. Put $t = \ln x$ in $\exp t \ge 1 + t$: $x \ge 1 + \ln x$. Equality $\exp t = 1 + t$ holds only for $t = 0$: for $t > 0$ the term $t^2/2$ makes $\exp t$ larger, and for $t < 0$ the proof of @prop:elem-exp-positive gives a positive remainder.
 :::
 
+::: lean prop:log-rules
+:::
+
 Part 1 is the reason logarithms were invented: a table of logarithms turns a product into a sum. For example $\ln 6 = \ln 2 + \ln 3 = 0.693147 + 1.098612 = 1.791759$.
 
 ## The derivative

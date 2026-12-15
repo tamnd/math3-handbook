@@ -1,7 +1,7 @@
 ---
 title: Các cận của e và pi, và tính vô tỉ của chúng
 source: content/N1-calculus/16-elementary-functions/09-elem-irrational.md
-source_hash: "9f67b111"
+source_hash: "da4e4161"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Số $e$ là số vô tỉ.
 Giả sử $e = p/q$ với $p$ và $q$ là các số nguyên dương. Nhân @eq:elem-e-tail, với $n = q$, cho $q!$:
 $$ 0 < q!\,e - q!\,s_q < \frac{1}{q} \le 1 . $$
 Ở đây $q!\,e = (q - 1)!\,p$ là một số nguyên, và $q!\,s_q = \sum_{k=0}^q q!/k!$ là một số nguyên, vì $k!$ chia hết $q!$ khi $k \le q$. Vậy hiệu của chúng là một số nguyên nằm ngặt giữa 0 và 1. Không có số nguyên nào như vậy.
+:::
+
+::: lean prop:e-irrational
 :::
 
 Chứng minh này thành công vì chuỗi của $e$ hội tụ nhanh đến mức $q!$ nhân với phần đuôi vẫn nhỏ hơn 1. Phần lớn các chuỗi hội tụ quá chậm để dùng được mẹo này.

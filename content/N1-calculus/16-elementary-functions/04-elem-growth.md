@@ -15,6 +15,9 @@ $$ 0 < \frac{x^n}{e^x} < \frac{x^n (n + 1)!}{x^{n+1}} = \frac{(n + 1)!}{x} , $$
 and the right side tends to 0 as $x \to \infty$.
 :::
 
+::: lean prop:exp-dominates-polynomials
+:::
+
 The proof is short, but its bound is crude. For $n = 10$ it gives $x^{10}/e^x < 11!/x = 39916800/x$, which is less than 1 only for $x > 39916800$. The truth comes much earlier. @fig:elem-exp-growth plots both functions on a logarithmic scale, where $e^x$ is a straight line. The curves cross at $x = 1.1183$ and at $x = 35.7715$, and after the second crossing $e^x$ stays ahead: $e^{35}/35^{10} = 0.575$ and $e^{40}/40^{10} = 22.4$.
 
 ::: figure fig:elem-exp-growth {fig=n1-exp-growth width=0.8}

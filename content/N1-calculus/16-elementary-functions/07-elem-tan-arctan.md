@@ -45,6 +45,9 @@ $$ \frac\pi4 = S_n + (-1)^n \int_0^1 \frac{t^{2n}}{1 + t^2}\,dt . $$
 On $[0, 1]$ the integrand lies between 0 and $t^{2n}$, so by @thm:integral-properties the integral lies between 0 and $\int_0^1 t^{2n}\,dt = 1/(2n + 1)$. This tends to 0 as $n \to \infty$.
 :::
 
+::: lean prop:leibniz-pi
+:::
+
 The series is of little use for computing. Its error after $n$ terms is about $1/(4n)$ in $\pi/4$, so about $1/n$ in $\pi$, and each new digit of $\pi$ costs ten times as many terms. @fig:elem-leibniz-partial-sums shows the slow zigzag. The numbers $4 S_n$ are:
 
 | $n$ | 1 | 2 | 3 | 4 | 10 | 100 | 1000 |

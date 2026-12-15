@@ -1,7 +1,7 @@
 ---
 title: Sin và côsin
 source: content/N1-calculus/16-elementary-functions/05-elem-sin-cos.md
-source_hash: "aecc843e"
+source_hash: "80a08709"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $$ \sin' = \cos , \qquad \cos' = -\sin . $$
 Cả hai đều là chuỗi lũy thừa có bán kính hội tụ vô hạn. Theo @thm:power-series-differentiable, ta có thể lấy đạo hàm từng số hạng. Đạo hàm của số hạng $(-1)^k x^{2k+1}/(2k + 1)!$ là $(-1)^k x^{2k}/(2k)!$, số hạng của chuỗi côsin. Đạo hàm của $(-1)^k x^{2k}/(2k)!$ bằng 0 khi $k = 0$, và với $k \ge 1$ nó bằng
 $$ \frac{(-1)^k x^{2k-1}}{(2k - 1)!} = -\frac{(-1)^{k-1} x^{2(k-1)+1}}{(2(k - 1) + 1)!} , $$
 tức là số đối của số hạng có chỉ số $k - 1$ của chuỗi sin.
+:::
+
+::: lean thm:sin-cos-derivatives
 :::
 
 Vậy $\sin'' = -\sin$ và $\cos'' = -\cos$. Cả hai hàm đều là nghiệm của phương trình $y'' + y = 0$. Chương 17 chứng minh rằng mọi nghiệm của phương trình này có dạng $a \cos + b \sin$, và $\sin$ và $\cos$ là các nghiệm với giá trị ban đầu $y(0) = 0, y'(0) = 1$ và $y(0) = 1, y'(0) = 0$.

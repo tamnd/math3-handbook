@@ -16,6 +16,9 @@ For $0 < x \le 2$, @eq:elem-sin-cos-bounds gives $\sin x \ge x - x^3/6 = x(1 - x
 For the bounds, $\cos \sqrt 2 \ge 1 - \tfrac22 = 0$, and in fact $\cos \sqrt 2 > 0$, since in the alternating series the term $x^4/24$ is larger than the next one. The cosine is decreasing, so $z > \sqrt 2$. The quartic $1 - x^2/2 + x^4/24$ has its zero in $[0, 2]$ at $x^2 = 6 - 2\sqrt 3$, that is at $x = 1.59245$, and it is an upper bound for $\cos$. So $\cos 1.5925 < 0$, and $z < 1.5925$.
 :::
 
+::: lean thm:pi-well-defined
+:::
+
 ::: definition def:pi (The number pi)
 The number **pi** is $\pi = 2z$, where $z$ is the zero of the cosine in $[0, 2]$ from @thm:pi-well-defined. So $\cos(\pi/2) = 0$, and $2.828 < \pi < 3.185$.
 :::

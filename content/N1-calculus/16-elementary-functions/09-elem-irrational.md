@@ -20,6 +20,9 @@ $$ 0 < q!\,e - q!\,s_q < \frac{1}{q} \le 1 . $$
 Here $q!\,e = (q - 1)!\,p$ is an integer, and $q!\,s_q = \sum_{k=0}^q q!/k!$ is an integer, since $k!$ divides $q!$ for $k \le q$. So their difference is an integer strictly between 0 and 1. No such integer exists.
 :::
 
+::: lean prop:e-irrational
+:::
+
 The proof works because the series of $e$ converges so fast that $q!$ times the tail is still less than 1. Most series converge too slowly for this trick.
 
 ## Bounds on pi

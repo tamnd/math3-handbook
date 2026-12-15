@@ -32,6 +32,9 @@ $$ c_n = \sum_{k=0}^n \frac{x^k}{k!} \cdot \frac{y^{n-k}}{(n-k)!} = \frac{1}{n!}
 by the binomial theorem. The sum of these $c_n$ is $\exp(x + y)$.
 :::
 
+::: lean thm:exp-add
+:::
+
 Many facts follow from @eq:elem-exp-add and nothing else.
 
 ::: proposition prop:elem-exp-positive (Sign and order)
