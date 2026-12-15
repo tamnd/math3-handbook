@@ -9,4 +9,4 @@ year: 1935
 pages: 176-210
 doi: 10.1007/BF01201353
 open: false
-note: In German. Natural deduction, with rules to introduce and to use each connective and quantifier. Gentzen writes the universal quantifier as an upside-down A.
+note: In German. Natural deduction (the calculi NJ and NK), with rules to introduce and to use each connective and quantifier, and the calculus of sequents (LJ and LK). Gentzen writes the universal quantifier as an upside-down A.
