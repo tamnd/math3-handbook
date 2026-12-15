@@ -1353,6 +1353,402 @@
   home: S11/12-how-many-solutions/04-letters-in-the-question
   prerequisites: [linear-equation]
 
+# S15 Polynomials and Quadratic Equations
+- id: power
+  term:
+    en: power
+    vi: lũy thừa
+  forms:
+    en: [powers]
+  home: S15/01-exponents/01-exp-powers
+  prerequisites: []
+  mathlib: Monoid.npow
+- id: power-base
+  term:
+    en: base
+    vi: cơ số
+  forms:
+    en: [bases]
+  home: S15/01-exponents/01-exp-powers
+  prerequisites: [power]
+- id: exponent
+  term:
+    en: exponent
+    vi: số mũ
+  forms:
+    en: [exponents]
+  home: S15/01-exponents/01-exp-powers
+  prerequisites: [power]
+- id: laws-of-exponents
+  term:
+    en: laws of exponents
+    vi: quy tắc tính lũy thừa
+  forms:
+    en: [law of exponents]
+  home: S15/01-exponents/02-exp-laws
+  prerequisites: [power, exponent]
+  mathlib: pow_add
+- id: zero-exponent
+  term:
+    en: zero exponent
+    vi: số mũ không
+  home: S15/01-exponents/03-exp-zero-negative
+  prerequisites: [laws-of-exponents]
+  mathlib: pow_zero
+- id: negative-exponent
+  term:
+    en: negative exponent
+    vi: số mũ âm
+  forms:
+    en: [negative exponents]
+  home: S15/01-exponents/03-exp-zero-negative
+  prerequisites: [zero-exponent]
+  mathlib: zpow_neg
+- id: scientific-notation
+  term:
+    en: scientific notation
+    vi: kí hiệu khoa học
+  home: S15/01-exponents/04-exp-scientific
+  prerequisites: [negative-exponent]
+- id: surd
+  term:
+    en: surd
+    vi: căn thức
+  forms:
+    en: [surds]
+  home: S15/02-square-roots/01-surd-roots
+  prerequisites: []
+  mathlib: Real.sqrt
+- id: simplest-surd-form
+  term:
+    en: simplest surd form
+    vi: dạng căn thức tối giản
+  home: S15/02-square-roots/03-surd-simplest
+  prerequisites: [surd]
+- id: like-surds
+  term:
+    en: like surds
+    vi: căn thức đồng dạng
+  home: S15/02-square-roots/03-surd-simplest
+  prerequisites: [simplest-surd-form]
+- id: rationalize-denominator
+  term:
+    en: rationalize the denominator
+    vi: trục căn thức ở mẫu
+  forms:
+    en: [rationalizing the denominator, rationalize]
+  home: S15/02-square-roots/04-surd-denominators
+  prerequisites: [surd]
+- id: conjugate-surd
+  term:
+    en: conjugate surd
+    vi: biểu thức liên hợp
+  forms:
+    en: [conjugate surds]
+  home: S15/02-square-roots/04-surd-denominators
+  prerequisites: [surd]
+- id: monomial
+  term:
+    en: monomial
+    vi: đơn thức
+  forms:
+    en: [monomials]
+  home: S15/03-polynomials/01-poly-monomials
+  prerequisites: [power]
+  mathlib: Polynomial.monomial
+- id: degree-of-monomial
+  term:
+    en: degree of a monomial
+    vi: bậc của đơn thức
+  home: S15/03-polynomials/01-poly-monomials
+  prerequisites: [monomial]
+- id: polynomial
+  term:
+    en: polynomial
+    vi: đa thức
+  forms:
+    en: [polynomials]
+  home: S15/03-polynomials/02-poly-polynomials
+  prerequisites: [monomial]
+  mathlib: Polynomial
+- id: polynomial-degree
+  term:
+    en: degree of a polynomial
+    vi: bậc của đa thức
+  forms:
+    en: [degree of the polynomial]
+  home: S15/03-polynomials/02-poly-polynomials
+  prerequisites: [polynomial, degree-of-monomial]
+  mathlib: Polynomial.natDegree
+- id: leading-coefficient
+  term:
+    en: leading coefficient
+    vi: hệ số cao nhất
+  forms:
+    en: [leading coefficients]
+  home: S15/03-polynomials/02-poly-polynomials
+  prerequisites: [polynomial-degree]
+  mathlib: Polynomial.leadingCoeff
+- id: standard-form-polynomial
+  term:
+    en: standard form
+    vi: dạng chuẩn
+  home: S15/03-polynomials/02-poly-polynomials
+  prerequisites: [polynomial]
+- id: quadratic-polynomial
+  term:
+    en: quadratic polynomial
+    vi: đa thức bậc hai
+  forms:
+    en: [quadratic polynomials, quadratic]
+  home: S15/03-polynomials/02-poly-polynomials
+  prerequisites: [polynomial-degree]
+- id: special-product
+  term:
+    en: special product
+    vi: hằng đẳng thức đáng nhớ
+  forms:
+    en: [special products]
+  home: S15/04-special-products/01-sp-square-sum
+  prerequisites: [polynomial]
+- id: square-of-sum
+  term:
+    en: square of a sum
+    vi: bình phương của một tổng
+  forms:
+    en: [square of a difference]
+  home: S15/04-special-products/01-sp-square-sum
+  prerequisites: [special-product]
+  mathlib: add_sq
+- id: difference-of-squares
+  term:
+    en: difference of two squares
+    vi: hiệu hai bình phương
+  forms:
+    en: [difference of squares]
+  home: S15/04-special-products/02-sp-difference-squares
+  prerequisites: [special-product]
+  mathlib: sq_sub_sq
+- id: cube-of-sum
+  term:
+    en: cube of a sum
+    vi: lập phương của một tổng
+  forms:
+    en: [cube of a difference]
+  home: S15/04-special-products/03-sp-cubes
+  prerequisites: [square-of-sum]
+  mathlib: add_pow_three
+- id: sum-of-cubes
+  term:
+    en: sum of two cubes
+    vi: tổng hai lập phương
+  forms:
+    en: [difference of two cubes, sum of cubes]
+  home: S15/04-special-products/03-sp-cubes
+  prerequisites: [special-product]
+- id: factor-by-grouping
+  term:
+    en: factoring by grouping
+    vi: nhóm hạng tử
+  forms:
+    en: [grouping]
+  home: S15/05-factoring/01-fac-common
+  prerequisites: [polynomial]
+- id: quadratic-trinomial
+  term:
+    en: quadratic trinomial
+    vi: tam thức bậc hai
+  forms:
+    en: [quadratic trinomials]
+  home: S15/05-factoring/02-fac-trinomials
+  prerequisites: [quadratic-polynomial]
+- id: split-middle-term
+  term:
+    en: splitting the middle term
+    vi: tách hạng tử ở giữa
+  forms:
+    en: [split the middle term]
+  home: S15/05-factoring/03-fac-leading
+  prerequisites: [quadratic-trinomial, factor-by-grouping]
+- id: perfect-square-trinomial
+  term:
+    en: perfect square trinomial
+    vi: tam thức chính phương
+  forms:
+    en: [perfect square trinomials, perfect square]
+  home: S15/05-factoring/04-fac-special
+  prerequisites: [square-of-sum]
+- id: complete-factorization
+  term:
+    en: factored completely
+    vi: phân tích hoàn toàn
+  forms:
+    en: [factor completely, complete factorization]
+  home: S15/05-factoring/05-fac-strategy
+  prerequisites: [polynomial]
+- id: zero-product-property
+  term:
+    en: zero-product property
+    vi: tính chất tích bằng không
+  home: S15/06-zero-product/01-zp-property
+  prerequisites: []
+  mathlib: mul_eq_zero
+- id: quadratic-equation
+  term:
+    en: quadratic equation
+    vi: phương trình bậc hai
+  forms:
+    en: [quadratic equations]
+  home: S15/06-zero-product/02-zp-quadratic
+  prerequisites: [quadratic-polynomial]
+- id: root-of-polynomial
+  term:
+    en: root
+    vi: nghiệm của đa thức
+  forms:
+    en: [roots]
+  home: S15/06-zero-product/02-zp-quadratic
+  prerequisites: [polynomial]
+  mathlib: Polynomial.IsRoot
+- id: completing-the-square
+  term:
+    en: completing the square
+    vi: phương pháp hoàn thành bình phương
+  forms:
+    en: [complete the square]
+  home: S15/07-completing-square/02-cs-completing
+  prerequisites: [square-of-sum]
+- id: quadratic-formula
+  term:
+    en: quadratic formula
+    vi: công thức nghiệm
+  home: S15/08-quadratic-formula/01-qf-formula
+  prerequisites: [completing-the-square, quadratic-equation]
+  mathlib: quadratic_eq_zero_iff
+- id: discriminant
+  term:
+    en: discriminant
+    vi: biệt thức
+  forms:
+    en: [discriminants]
+  home: S15/08-quadratic-formula/02-qf-discriminant
+  prerequisites: [quadratic-formula]
+  mathlib: discrim
+- id: double-root
+  term:
+    en: double root
+    vi: nghiệm kép
+  forms:
+    en: [double roots]
+  home: S15/08-quadratic-formula/02-qf-discriminant
+  prerequisites: [discriminant]
+- id: reduced-discriminant
+  term:
+    en: reduced discriminant
+    vi: biệt thức thu gọn
+  home: S15/08-quadratic-formula/03-qf-even
+  prerequisites: [discriminant]
+- id: biquadratic-equation
+  term:
+    en: biquadratic equation
+    vi: phương trình trùng phương
+  forms:
+    en: [biquadratic equations]
+  home: S15/08-quadratic-formula/05-qf-reducible
+  prerequisites: [quadratic-equation]
+- id: quadratic-function
+  term:
+    en: quadratic function
+    vi: hàm số bậc hai
+  forms:
+    en: [quadratic functions]
+  home: S15/09-parabolas/01-par-basic
+  prerequisites: [quadratic-polynomial]
+- id: parabola
+  term:
+    en: parabola
+    vi: parabol
+  forms:
+    en: [parabolas]
+  home: S15/09-parabolas/01-par-basic
+  prerequisites: [quadratic-function]
+- id: vertex-of-parabola
+  term:
+    en: vertex
+    vi: đỉnh
+  forms:
+    en: [vertices]
+  home: S15/09-parabolas/01-par-basic
+  prerequisites: [parabola]
+- id: axis-of-symmetry
+  term:
+    en: axis of symmetry
+    vi: trục đối xứng
+  home: S15/09-parabolas/01-par-basic
+  prerequisites: [parabola]
+- id: vertex-form
+  term:
+    en: vertex form
+    vi: dạng đỉnh
+  home: S15/09-parabolas/02-par-shifts
+  prerequisites: [vertex-of-parabola, completing-the-square]
+- id: maximum-value
+  term:
+    en: maximum value
+    vi: giá trị lớn nhất
+  forms:
+    en: [maximum, greatest value]
+  home: S15/10-max-min/01-mm-values
+  prerequisites: [quadratic-function]
+- id: minimum-value
+  term:
+    en: minimum value
+    vi: giá trị nhỏ nhất
+  forms:
+    en: [minimum, least value]
+  home: S15/10-max-min/01-mm-values
+  prerequisites: [quadratic-function]
+- id: vieta-formulas
+  term:
+    en: Vieta's formulas
+    vi: hệ thức Vi-ét
+  forms:
+    en: [Vieta formulas]
+  home: S15/11-sum-product/01-vieta-formulas
+  prerequisites: [quadratic-formula]
+- id: symmetric-expression
+  term:
+    en: symmetric expression
+    vi: biểu thức đối xứng
+  forms:
+    en: [symmetric expressions]
+  home: S15/11-sum-product/03-vieta-symmetric
+  prerequisites: [vieta-formulas]
+- id: linear-quadratic-system
+  term:
+    en: linear-quadratic system
+    vi: hệ gồm một phương trình bậc nhất và một phương trình bậc hai
+  forms:
+    en: [linear-quadratic systems]
+  home: S15/12-line-meets-parabola/01-sys-substitution
+  prerequisites: [quadratic-equation]
+- id: tangent-to-parabola
+  term:
+    en: tangent
+    vi: tiếp tuyến
+  forms:
+    en: [tangents]
+  home: S15/12-line-meets-parabola/03-sys-tangent
+  prerequisites: [parabola, discriminant]
+- id: symmetric-system
+  term:
+    en: symmetric system
+    vi: hệ đối xứng
+  forms:
+    en: [symmetric systems]
+  home: S15/12-line-meets-parabola/04-sys-symmetric
+  prerequisites: [vieta-formulas, linear-quadratic-system]
+
 # S23 Vectors and Complex Numbers
 # Vector, zero vector, scalar multiple, linear combination, length, unit vector, dot product, angle, orthogonal, line, plane and normal vector have their home in A1, Chapter 1 (D5); S23 is where the reader first meets them.
 - id: directed-segment

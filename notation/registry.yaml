@@ -466,6 +466,40 @@ symbols:
     meaning: the n-th root of unity \cos(2\pi/n) + i\sin(2\pi/n), in S23 Chapter 10
     concept: root-of-unity
     volume: S23
+  # S15 Polynomials and Quadratic Equations
+  - latex: 'a^{n}'
+    meaning: the n-th power of a, the product of n factors each equal to a
+    concept: power
+    volume: S15
+  - latex: 'a \times 10^{n}'
+    meaning: a number in scientific notation, with 1 <= a < 10 and an integer n
+    concept: scientific-notation
+    volume: S15
+  - latex: 'a^{0}'
+    meaning: the zero power of a nonzero number a, equal to 1
+    concept: zero-exponent
+    volume: S15
+  - latex: 'a^{-n}'
+    meaning: the power of a nonzero number a with the negative exponent -n, equal to 1/a^n
+    concept: negative-exponent
+    volume: S15
+  - latex: '\sqrt{a}'
+    meaning: the square root of a number a >= 0, the number >= 0 whose square is a
+    concept: surd
+    volume: S15
+  - latex: '\pm'
+    meaning: plus or minus, for the two numbers with + and with -
+    concept: surd
+    volume: S15
+  - latex: 'D'
+    meaning: the discriminant b^2 - 4ac of the quadratic polynomial ax^2 + bx + c
+    concept: discriminant
+    volume: S15
+  - latex: "D'"
+    meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
+    concept: reduced-discriminant
+    volume: S15
+
   # F1 Proofs
   - latex: '\bigcup_{.} .'
     meaning: the union of an indexed family of sets
