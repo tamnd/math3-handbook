@@ -329,6 +329,8 @@ symbols:
     local:
       - meaning: two graphs are isomorphic
         scope: D1
+      - meaning: two figures are congruent, as in ABC \cong DEF
+        scope: S12
   - latex: 'p_{.}(.)'
     meaning: the characteristic polynomial \det(\lambda I - A) of a square matrix A
     concept: characteristic-polynomial
@@ -492,6 +494,7 @@ symbols:
   # S12 Chapter 4
 
   # S12 Chapter 5
+  # . \cong . has the local meaning "two figures are congruent" for S12, on its entry under A1
 
   # S12 Chapter 6
 

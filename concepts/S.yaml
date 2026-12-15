@@ -3637,6 +3637,40 @@
   prerequisites: [rotation-about-a-point]
 
 # S12 Chapter 5
+- id: congruent-figures
+  term:
+    en: congruent figures
+    vi: hai hình bằng nhau
+  forms:
+    en: [congruent figure]
+  home: S12/05-congruent-shapes/01-cng-same-size
+  prerequisites: [rigid-motion, translation, reflection-in-a-line, rotation-about-a-point]
+- id: corresponding-parts
+  term:
+    en: corresponding parts
+    vi: các yếu tố tương ứng
+  forms:
+    en: [corresponding part]
+  home: S12/05-congruent-shapes/01-cng-same-size
+  prerequisites: [congruent-figures, triangle]
+- id: sas-test
+  term:
+    en: SAS test
+    vi: trường hợp bằng nhau cạnh góc cạnh
+  home: S12/05-congruent-shapes/02-cng-sas-asa
+  prerequisites: [congruent-figures, triangle, angle-turn]
+- id: asa-test
+  term:
+    en: ASA test
+    vi: trường hợp bằng nhau góc cạnh góc
+  home: S12/05-congruent-shapes/02-cng-sas-asa
+  prerequisites: [congruent-figures, triangle, angle-turn]
+- id: sss-test
+  term:
+    en: SSS test
+    vi: trường hợp bằng nhau cạnh cạnh cạnh
+  home: S12/05-congruent-shapes/04-cng-sss
+  prerequisites: [congruent-figures, triangle, perpendicular-bisector]
 
 # S12 Chapter 6
 
