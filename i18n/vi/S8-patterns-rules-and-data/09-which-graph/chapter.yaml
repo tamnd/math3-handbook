@@ -1,0 +1,9 @@
+title: "Biểu đồ nào kể câu chuyện?"
+budget: 13
+concepts: [pie-chart]
+figures: [s8-wgr-opening, s8-wgr-pie, s8-wgr-two-pies, s8-wgr-draw, s8-wgr-day, s8-wgr-four, s8-wgr-cut, s8-wgr-picture, s8-wgr-game, s8-wgr-practice]
+sources: [vandewalle2019, playfair2005]
+source: content/S8-patterns-rules-and-data/09-which-graph/chapter.yaml
+source_hash: "c456ce8b"
+translator: agent
+reviewed_by: ""
