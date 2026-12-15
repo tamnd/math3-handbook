@@ -2140,6 +2140,32 @@
   home: S11/12-how-many-solutions/04-letters-in-the-question
   prerequisites: [linear-equation]
 
+# S14 Linear Functions
+- id: input
+  term:
+    en: input
+    vi: đầu vào
+  forms:
+    en: [inputs]
+  home: S14/01-rules-tables-graphs/01-fn-depends
+  prerequisites: [variable]
+- id: output
+  term:
+    en: output
+    vi: đầu ra
+  forms:
+    en: [outputs]
+  home: S14/01-rules-tables-graphs/01-fn-depends
+  prerequisites: [input]
+- id: linear-function
+  term:
+    en: linear function
+    vi: hàm số bậc nhất
+  forms:
+    en: [linear functions]
+  home: S14/01-rules-tables-graphs/02-fn-steps
+  prerequisites: [linear-expression, input, output]
+
 # S15 Polynomials and Quadratic Equations
 - id: power
   term:

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.45pt" height="176.74pt" viewBox="0 0 374.45 176.74">
 <!-- figure s14-front-two-rules from figs/S14/s14-front-two-rules.py, function two_rules; fig:front-two-rules -->
-<metadata id="m3-figure">{"name": "s14-front-two-rules", "source": "figs/S14/s14-front-two-rules.py", "function": "two_rules", "labels": ["fig:front-two-rules"], "sha256": "8a14ae09f947c4d043b78cbb558fc04ce1801cc952199ce607f080fe302aa7e2", "alt": "Two graphs side by side. (a) Distance in km across, from 0 to 8, and the fare up, from 0 to 40. A line goes up from (0, 12) to (8, 36), with dots at each whole kilometre. (b) Time in hours across, from 0 to 10, and the height of the candle in cm up, from 0 to 20. A line goes down from (0, 20) to (10, 0), with dots at each even hour."}</metadata>
+<metadata id="m3-figure">{"name": "s14-front-two-rules", "source": "figs/S14/s14-front-two-rules.py", "function": "two_rules", "labels": ["fig:front-two-rules"], "sha256": "35eff7f4c52816512270d2803248303addd63c65d21cc65530c38e300a04ace6", "alt": "Two graphs side by side. (a) Distance in km across, from 0 to 8, and the fare up, from 0 to 40. A line goes up from (0, 12) to (8, 36), with dots at each whole kilometre. (b) Time in hours across, from 0 to 10, and the height of the candle in cm up, from 0 to 20. A line goes down from (0, 20) to (10, 0), with dots at each even hour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

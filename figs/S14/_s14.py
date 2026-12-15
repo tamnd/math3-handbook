@@ -196,3 +196,38 @@ def meet(m1, b1, m2, b2):
     assert m1 != m2
     x = (b2 - b1) / (m1 - m2)
     return (x, m1 * x + b1)
+
+
+# ---------------------------------------------------------------------------------------------------- tables
+def table(c, rows, at=(0.0, 0.0), cw: float = 0.8, rh: float = 0.55, first: float | None = None,
+          size: str = "small", head: bool = True):
+    """A table of values with the top left corner at `at`: rows is a list of rows, each a list of cells (math).
+    The first column has the width `first` (default cw) and a light tint when head is True. Gives back the
+    function that turns (row, column) into the centre of that cell."""
+    x0, y0 = at
+    first = cw if first is None else first
+    n = len(rows[0])
+    xs = [x0] + [x0 + first + k * cw for k in range(n)]
+    w = xs[-1] - x0
+    if head:
+        c.polygon([(x0, y0), (x0 + first, y0), (x0 + first, y0 - rh * len(rows)), (x0, y0 - rh * len(rows))],
+                  fill=tint("accent", 0.88), color=None, layer=FILL)
+    for i in range(len(rows) + 1):
+        c.path([(x0, y0 - i * rh), (x0 + w, y0 - i * rh)], color="ink", width=0.6)
+    for x in xs:
+        c.path([(x, y0), (x, y0 - rh * len(rows))], color="ink", width=0.6)
+    centre = lambda i, j: ((xs[j] + xs[j + 1]) / 2, y0 - (i + 0.5) * rh)
+    for i, row in enumerate(rows):
+        assert len(row) == n
+        for j, cell in enumerate(row):
+            if cell != "":
+                c.label(centre(i, j), cell, pos="center", size=size)
+    return centre
+
+
+def hop(c, p, q, text: str, up: bool = True, h: float = 0.28, color: str = "accent", size: str = "footnotesize"):
+    """A small curved arrow from p to q (above when up, else below) with its label, for the steps of a table."""
+    s = 1 if up else -1
+    pts = [(p[0] + (q[0] - p[0]) * t, p[1] + s * 4 * h * t * (1 - t)) for t in [k / 20 for k in range(21)]]
+    c.path(pts, color=color, width=0.7, arrow="->")
+    c.label(((p[0] + q[0]) / 2, p[1] + s * h), text, pos="above" if up else "below", size=size, color=color, gap=1)

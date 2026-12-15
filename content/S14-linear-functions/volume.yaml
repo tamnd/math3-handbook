@@ -4,7 +4,7 @@ slug: linear-functions
 level: middle
 grades: [8]
 budget: 300
-prerequisites: [S12, S13]
+prerequisites: [S9, S10, S11, S12, S13]
 lean_lib: S14
 chapters:
   - 01-rules-tables-graphs
