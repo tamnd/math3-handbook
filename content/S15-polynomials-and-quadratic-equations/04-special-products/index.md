@@ -28,4 +28,4 @@ After this chapter you can:
 
 ## What you need
 
-You need the product of polynomials from Chapter 3: multiply each term of one polynomial by each term of the other, and collect like terms. You also need the laws of exponents of Chapter 1, the rules for surds of Chapter 2, and the area of a rectangle and the volume of a box.
+You need the product of polynomials from Chapter 3: multiply each term of one polynomial by each term of the other, and collect like terms. You also need the [[laws-of-exponents|laws of exponents]] of Chapter 1, the rules for surds of Chapter 2, and the area of a rectangle and the volume of a box.

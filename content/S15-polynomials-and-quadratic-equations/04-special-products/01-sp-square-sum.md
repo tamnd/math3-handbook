@@ -2,7 +2,7 @@
 title: The square of a sum
 ---
 
-In Chapter 3 we multiplied polynomials with a grid. Some products come so often that we want their result at once, without a grid. The first of them is the square of a sum, $(a + b)^2 = (a + b)(a + b)$.
+In Chapter 3 we multiplied [[polynomial|polynomials]] with a grid. Some products come so often that we want their result at once, without a grid. The first of them is the square of a sum, $(a + b)^2 = (a + b)(a + b)$.
 
 ::: definition def:sp-special-product (Special product)
 A **special product** is an identity that gives the expansion of a product of a fixed form, for all values of its letters. We learn it by heart, and we use it with any numbers or expressions in the place of the letters.
