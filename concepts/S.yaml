@@ -7380,21 +7380,21 @@
     vi: xác suất có điều kiện
   forms:
     en: [conditional probabilities]
-  home: S21/08-conditional-probability/02-cnd-definition
+  home: S21/08-given-information/02-cnd-definition
   prerequisites: [event-school, probability-of-event]
   mathlib: ProbabilityTheory.cond
 - id: multiplication-rule-probability
   term:
     en: multiplication rule
     vi: quy tắc nhân xác suất
-  home: S21/08-conditional-probability/03-cnd-product
+  home: S21/08-given-information/03-cnd-product
   prerequisites: [conditional-probability-school, tree-diagram]
   mathlib: ProbabilityTheory.cond_mul_eq_inter
 - id: total-probability-school
   term:
     en: law of total probability
     vi: công thức xác suất toàn phần
-  home: S21/08-conditional-probability/04-cnd-total
+  home: S21/08-given-information/04-cnd-total
   prerequisites: [multiplication-rule-probability, addition-rule-probability]
 # S21 Chapter 9
 - id: independent-events-school

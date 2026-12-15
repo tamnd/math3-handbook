@@ -14,7 +14,7 @@ chapters:
   - 05-binomial-expansion
   - 06-complements-inclusion-exclusion
   - 07-equally-likely
-  - 08-conditional-probability
+  - 08-given-information
   - 09-independent-events
   - 10-bayes-rule
   - 11-random-variables

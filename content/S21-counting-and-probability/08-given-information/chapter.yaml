@@ -1,0 +1,5 @@
+title: "When one event tells about another: conditional probability"
+budget: 22
+concepts: [conditional-probability-school, multiplication-rule-probability, total-probability-school]
+figures: [s21-cnd-opening, s21-cnd-restrict, s21-cnd-tree, s21-cnd-total, s21-cnd-reverse]
+sources: [demoivre1738, bayes1763, kolmogorov1933, grinstead1997, blitzstein2019, feller1968, patrick2007]
