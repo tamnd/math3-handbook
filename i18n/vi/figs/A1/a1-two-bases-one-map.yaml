@@ -1,0 +1,3 @@
+# The labels of figs/A1/a1-two-bases-one-map.py in Vietnamese.
+'(a)~standard basis: $\begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$': '(a)~cơ sở chính tắc: $\begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$'
+'(b)~basis $\mathbf{v}_1, \mathbf{v}_2$: $\begin{bmatrix} 3 & 0 \\ 0 & 1 \end{bmatrix}$': '(b)~cơ sở $\mathbf{v}_1, \mathbf{v}_2$: $\begin{bmatrix} 3 & 0 \\ 0 & 1 \end{bmatrix}$'

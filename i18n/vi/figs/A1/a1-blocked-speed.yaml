@@ -1,0 +1,5 @@
+# The labels of figs/A1/a1-blocked-speed.py in Vietnamese.
+billions of operations per second: tỉ phép tính mỗi giây
+by rows: theo hàng
+tiled, $t = 64$: theo ô, $t = 64$
+by entries: theo phần tử

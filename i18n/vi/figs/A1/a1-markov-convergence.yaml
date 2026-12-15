@@ -1,0 +1,4 @@
+# The labels of figs/A1/a1-markov-convergence.py in Vietnamese.
+sunny $(1, 0, 0)$: nắng $(1, 0, 0)$
+cloudy $(0, 1, 0)$: nhiều mây $(0, 1, 0)$
+rainy $(0, 0, 1)$: mưa $(0, 0, 1)$

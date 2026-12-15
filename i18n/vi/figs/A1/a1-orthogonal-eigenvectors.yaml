@@ -1,0 +1,3 @@
+# The labels of figs/A1/a1-orthogonal-eigenvectors.py in Vietnamese.
+(a)~$S = \left[\begin{smallmatrix} 2 & 1 \\ 1 & 2 \end{smallmatrix}\right]$, symmetric: (a)~$S = \left[\begin{smallmatrix} 2 & 1 \\ 1 & 2 \end{smallmatrix}\right]$, đối xứng
+(b)~$A = \left[\begin{smallmatrix} 2 & 1 \\ 0 & 1 \end{smallmatrix}\right]$, not symmetric: (b)~$A = \left[\begin{smallmatrix} 2 & 1 \\ 0 & 1 \end{smallmatrix}\right]$, không đối xứng

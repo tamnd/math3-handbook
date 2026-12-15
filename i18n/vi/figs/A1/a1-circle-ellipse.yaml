@@ -1,0 +1,4 @@
+# The labels of figs/A1/a1-circle-ellipse.py in Vietnamese.
+(a)~the unit circle, enlarged: (a)~đường tròn đơn vị, phóng to
+(b)~its image under $A$: (b)~ảnh của nó qua $A$
+(c)~$\lVert A\mathbf{x}\rVert$ at $\mathbf{x} = (\cos t, \sin t)$: (c)~$\lVert A\mathbf{x}\rVert$ tại $\mathbf{x} = (\cos t, \sin t)$
