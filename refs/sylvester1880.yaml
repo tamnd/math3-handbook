@@ -1,0 +1,11 @@
+key: sylvester1880
+type: article
+authors: [J. J. Sylvester]
+title: On a point in the theory of vulgar fractions
+journal: American Journal of Mathematics
+volume: 3
+year: 1880
+pages: 332-335
+doi: 10.2307/2369261
+open: false
+note: Writes each fraction between 0 and 1 as a sum of distinct unit fractions by taking the largest unit fraction that fits at each step, and proves that the process stops.

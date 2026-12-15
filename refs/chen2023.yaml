@@ -1,0 +1,10 @@
+key: chen2023
+type: web
+authors: [Evan Chen]
+title: "IMO 2023 Solution Notes"
+publisher: web.evanchen.cc
+year: 2023
+url: https://web.evanchen.cc/exams/IMO-2023-notes.pdf
+accessed: 2026-12-15
+open: true
+note: Solutions of the six problems of the 2023 olympiad. For Problem 5 it gives the construction with one red circle per block of rows and three proofs of the bound, among them the proof by the sums of the rows that the notes credit to Helio Ng.

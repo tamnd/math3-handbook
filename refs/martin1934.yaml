@@ -1,0 +1,11 @@
+key: martin1934
+type: article
+authors: [M. H. Martin]
+title: A problem in arrangements
+journal: Bulletin of the American Mathematical Society
+volume: 40
+year: 1934
+pages: 859-864
+doi: 10.1090/s0002-9904-1934-05988-3
+open: true
+note: Builds a sequence that contains every word of length n over an alphabet of k letters once, by a rule that prefers the largest letter at each step.

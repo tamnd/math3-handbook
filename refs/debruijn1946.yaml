@@ -1,0 +1,12 @@
+key: debruijn1946
+type: article
+authors: [N. G. de Bruijn]
+last_names: [de Bruijn]
+title: A combinatorial problem
+venue: Proceedings of the Section of Sciences, Koninklijke Nederlandse Akademie van Wetenschappen
+volume: 49
+year: 1946
+pages: 758-764
+url: https://research.tue.nl/en/publications/a-combinatorial-problem/
+open: true
+note: Counts the cyclic sequences of 2^n binary digits in which every word of length n appears once, and finds 2^(2^(n-1)-n) of them. The same paper appears in Indagationes Mathematicae 8 (1946), 461-467.

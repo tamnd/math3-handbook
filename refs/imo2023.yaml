@@ -1,0 +1,10 @@
+key: imo2023
+type: web
+authors: [International Mathematical Olympiad]
+title: "64th International Mathematical Olympiad, Chiba 2023: the problems"
+publisher: International Mathematical Olympiad
+year: 2023
+url: https://www.imo-official.org/assets/documents/problems/2023/2023_eng.pdf
+accessed: 2026-12-15
+open: true
+note: The official paper of the two days in English. Problem 5 asks for the largest k such that every Japanese triangle has a ninja path with at least k red circles.

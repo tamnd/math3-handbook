@@ -2124,6 +2124,10 @@ symbols:
   - latex: 'B'
     meaning: the number of lattice points on the boundary of a lattice polygon
     volume: D11
+  # D11 Olympiad Combinatorics, Chapter 11
+  - latex: 'G_d'
+    meaning: the binary reflected Gray code of length d
+    volume: D11
   # A2 Advanced Linear Algebra, Chapter 7
   - latex: 'V_T'
     meaning: the module over F[x] of an operator T
