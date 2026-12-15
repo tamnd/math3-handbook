@@ -16,6 +16,9 @@ $$ f'(a) = \lim_{h \to 0} \frac{f(a + h) - f(a)}{h} , $$ {#eq:der-derivative}
 when this limit exists.
 :::
 
+::: lean def:derivative
+:::
+
 ::: definition def:differentiable-at (Differentiable at a point)
 The function $f$ is **differentiable** at $a$ when the limit of @eq:der-derivative exists, that is, when $f$ has a derivative at $a$.
 :::

@@ -14,6 +14,9 @@ $$ f(a + h) - f(a) = \frac{f(a + h) - f(a)}{h} \cdot h . $$
 As $h \to 0$ the first factor tends to $f'(a)$ and the second tends to 0. By @prop:cont-limit-algebra the product tends to $f'(a) \cdot 0 = 0$. So $\lim_{h \to 0} f(a + h) = f(a)$, which is the continuity of $f$ at $a$.
 :::
 
+::: lean thm:differentiable-continuous
+:::
+
 The converse is false. A continuous function can fail to have a derivative in three ways, and @fig:der-corner shows two of them.
 
 ::: figure fig:der-corner {fig=n1-corner width=1}

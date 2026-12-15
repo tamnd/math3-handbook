@@ -1,7 +1,7 @@
 ---
 title: Hàm khả vi thì liên tục
 source: content/N1-calculus/07-derivative/03-der-continuity.md
-source_hash: "f5131d60"
+source_hash: "dbb4e78d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Nếu $f$ khả vi tại $a$ thì $f$ liên tục tại $a$.
 Với $h \ne 0$ gần 0,
 $$ f(a + h) - f(a) = \frac{f(a + h) - f(a)}{h} \cdot h . $$
 Khi $h \to 0$, thừa số thứ nhất dần tới $f'(a)$ và thừa số thứ hai dần tới 0. Theo @prop:cont-limit-algebra, tích dần tới $f'(a) \cdot 0 = 0$. Vậy $\lim_{h \to 0} f(a + h) = f(a)$, và đó chính là tính liên tục của $f$ tại $a$.
+:::
+
+::: lean thm:differentiable-continuous
 :::
 
 Mệnh đề đảo là sai. Một hàm liên tục có thể không có đạo hàm theo ba cách, và @fig:der-corner minh họa hai trong số đó.

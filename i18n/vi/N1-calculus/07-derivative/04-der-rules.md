@@ -1,7 +1,7 @@
 ---
 title: Các quy tắc tính đạo hàm
 source: content/N1-calculus/07-derivative/04-der-rules.md
-source_hash: "a5bf210e"
+source_hash: "bb23ab9a"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Với thương, $g$ liên tục tại $a$ và $g(a) \ne 0$, nên theo @prop:cont
 $$ \frac1h \Big( \frac{1}{g(a + h)} - \frac{1}{g(a)} \Big) = - \frac{g(a + h) - g(a)}{h} \cdot \frac{1}{g(a + h) \, g(a)} . $$
 Biểu thức này dần tới $-g'(a)/g(a)^2$. Vậy $(1/g)'(a) = -g'(a)/g(a)^2$. Khi đó quy tắc tích cho $f \cdot (1/g)$ cho ta
 $$ \Big( \frac fg \Big)'(a) = \frac{f'(a)}{g(a)} - \frac{f(a) g'(a)}{g(a)^2} = \frac{f'(a) g(a) - f(a) g'(a)}{g(a)^2} . $$
+:::
+
+::: lean thm:derivative-rules
 :::
 
 Quy tắc tích có một hình ảnh. Cho $f$ và $g$ dương, và hãy xem $f(x) g(x)$ là diện tích của một hình chữ nhật có các cạnh $f(x)$ và $g(x)$. Khi $x$ tăng thêm $h$, các cạnh tăng thêm $\Delta f = f(a + h) - f(a)$ và $\Delta g = g(a + h) - g(a)$, và @fig:der-product-rule-area vẽ diện tích mới. Phần diện tích tăng thêm là $\Delta f \, g(a) + f(a) \, \Delta g + \Delta f \, \Delta g$. Chia cho $h$, hai số hạng đầu cho quy tắc tích, còn phần góc $\Delta f \, \Delta g / h$ dần tới 0.

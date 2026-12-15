@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm của hàm ngược
 source: content/N1-calculus/07-derivative/05-der-inverse.md
-source_hash: "77ae57c5"
+source_hash: "b9f30897"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Giả sử $f$ tăng; với $f$ giảm, chứng minh tương tự. Theo @thm:con
 Đặt $Q(h) = \big(f(a + h) - f(a)\big)/h$ với $h \ne 0$ và $a + h \in I$, để $Q(h) \to f'(a)$ khi $h \to 0$. Cho $(k_n)$ là một dãy với $k_n \ne 0$, $b + k_n \in J$ và $k_n \to 0$. Đặt $h_n = g(b + k_n) - a$. Khi đó $h_n \ne 0$ vì $g$ là đơn ánh và $g(b) = a$, và $h_n \to 0$ vì $g$ liên tục tại $b$. Ngoài ra $f(a + h_n) = b + k_n$, nên
 $$ \frac{g(b + k_n) - g(b)}{k_n} = \frac{h_n}{f(a + h_n) - f(a)} = \frac{1}{Q(h_n)} . $$
 Theo @thm:sequential-criterion, $Q(h_n) \to f'(a)$, và vì $f'(a) \ne 0$, các quy tắc tính giới hạn cho $1/Q(h_n) \to 1/f'(a)$. Điều này đúng với mọi dãy $(k_n)$ như vậy, nên @thm:sequential-criterion cho $g'(b) = 1/f'(a)$.
+:::
+
+::: lean thm:inverse-derivative
 :::
 
 Điều kiện $f'(a) \ne 0$ là cần thiết. Hàm $x^3$ liên tục và tăng ngặt trên $\mathbb{R}$, với đạo hàm bằng 0 tại 0. Hàm ngược $\sqrt[3]{x}$ của nó có tiếp tuyến thẳng đứng tại 0 và không có đạo hàm tại đó (@sec:der-continuity). Qua phép đối xứng, một tiếp tuyến nằm ngang trở thành một tiếp tuyến thẳng đứng.

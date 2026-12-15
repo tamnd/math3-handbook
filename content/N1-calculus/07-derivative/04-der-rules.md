@@ -22,6 +22,9 @@ This tends to $-g'(a)/g(a)^2$. So $(1/g)'(a) = -g'(a)/g(a)^2$. The product rule 
 $$ \Big( \frac fg \Big)'(a) = \frac{f'(a)}{g(a)} - \frac{f(a) g'(a)}{g(a)^2} = \frac{f'(a) g(a) - f(a) g'(a)}{g(a)^2} . $$
 :::
 
+::: lean thm:derivative-rules
+:::
+
 The product rule has a picture. Let $f$ and $g$ be positive, and think of $f(x) g(x)$ as the area of a rectangle with the sides $f(x)$ and $g(x)$. When $x$ grows by $h$, the sides grow by $\Delta f = f(a + h) - f(a)$ and $\Delta g = g(a + h) - g(a)$, and @fig:der-product-rule-area shows the new area. The growth of the area is $\Delta f \, g(a) + f(a) \, \Delta g + \Delta f \, \Delta g$. Divided by $h$, the first two terms give the product rule, and the corner $\Delta f \, \Delta g / h$ tends to 0.
 
 ::: figure fig:der-product-rule-area {fig=n1-product-rule-area width=0.7}

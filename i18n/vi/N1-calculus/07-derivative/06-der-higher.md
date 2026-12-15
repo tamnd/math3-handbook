@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm cấp cao
 source: content/N1-calculus/07-derivative/06-der-higher.md
-source_hash: "8d19f8ab"
+source_hash: "689f433d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:higher-derivative (Đạo hàm cấp cao)
 Cho $f$ khả vi trên một khoảng mở $I$. Nếu $f'$ khả vi tại $a \in I$, đạo hàm của nó tại đó là **đạo hàm cấp hai** $f''(a) = (f')'(a)$. Tương tự, đạo hàm cấp $n$ là $f^{(n)} = \big(f^{(n - 1)}\big)'$, với $f^{(0)} = f$, $f^{(1)} = f'$ và $f^{(2)} = f''$. Ta nói $f$ khả vi $n$ lần trên $I$ khi $f^{(n)}$ tồn tại tại mọi điểm của $I$. Đây là các **đạo hàm cấp cao** của $f$.
+:::
+
+::: lean def:higher-derivative
 :::
 
 Leibniz viết $\frac{d^2 f}{dx^2}$ cho $f''$ và $\frac{d^n f}{dx^n}$ cho $f^{(n)}$. Dấu ngoặc trong $f^{(n)}$ phân biệt cấp của đạo hàm với số mũ: $f^{(2)}(x) = f''(x)$, còn $f^2(x)$ thường có nghĩa là $f(x)^2$.

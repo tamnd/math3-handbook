@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm tại một điểm
 source: content/N1-calculus/07-derivative/01-der-definition.md
-source_hash: "bc3d9443"
+source_hash: "56dbda04"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Tỉ sai phân là hệ số góc của cát tuyến đi qua $(a, f(a))$ và $(a
 Cho $f$ xác định trên một khoảng mở chứa $a$. **Đạo hàm** của $f$ tại $a$ là giới hạn
 $$ f'(a) = \lim_{h \to 0} \frac{f(a + h) - f(a)}{h} , $$ {#eq:der-derivative}
 khi giới hạn này tồn tại.
+:::
+
+::: lean def:derivative
 :::
 
 ::: definition def:differentiable-at (Khả vi tại một điểm)

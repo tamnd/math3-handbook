@@ -17,6 +17,9 @@ $$ \frac{f(a + h) - f(a)}{h} = L + \varepsilon(h) , $$
 which tends to $L$. So $f'(a) = L$.
 :::
 
+::: lean prop:linear-approximation
+:::
+
 The conditions $\varepsilon(0) = 0$ and $\varepsilon(h) \to 0$ say together that $\varepsilon$ is continuous at 0 with the value 0. The proof of the chain rule in @sec:der-rules uses $\varepsilon$ in this form. The error term $h\,\varepsilon(h)$ is small compared with $h$; Chapter 9 writes it as $o(h)$, read "little o of $h$".
 
 The proposition explains why the tangent line is the **linear approximation** of $f$ at $a$, and why it is the best one. A line through $(a, f(a))$ with a slope $M$ has the error $f(a + h) - f(a) - Mh = (L - M)h + h\,\varepsilon(h)$. Divided by $h$, this tends to $L - M$. So the tangent line is the only line through $(a, f(a))$ whose error is small compared with $h$. Each other line has an error of the size of $|L - M|\,|h|$ for small $h$. @fig:der-linear-approximation shows the error for the square root.

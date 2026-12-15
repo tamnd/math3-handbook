@@ -21,6 +21,9 @@ $$ \frac{g(b + k_n) - g(b)}{k_n} = \frac{h_n}{f(a + h_n) - f(a)} = \frac{1}{Q(h_
 By @thm:sequential-criterion, $Q(h_n) \to f'(a)$, and since $f'(a) \ne 0$, the limit rules give $1/Q(h_n) \to 1/f'(a)$. This holds for each such sequence $(k_n)$, so @thm:sequential-criterion gives $g'(b) = 1/f'(a)$.
 :::
 
+::: lean thm:inverse-derivative
+:::
+
 The condition $f'(a) \ne 0$ is needed. The function $x^3$ is continuous and strictly increasing on $\mathbb{R}$, with the derivative 0 at 0. Its inverse $\sqrt[3]{x}$ has a vertical tangent at 0 and no derivative there (@sec:der-continuity). In the mirror, a horizontal tangent becomes a vertical one.
 
 ::: example ex:der-roots (Roots)

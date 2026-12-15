@@ -8,6 +8,9 @@ The derivative $f'$ of a differentiable function is a new function, and it can h
 Let $f$ be differentiable on an open interval $I$. If $f'$ is differentiable at $a \in I$, its derivative there is the **second derivative** $f''(a) = (f')'(a)$. In the same way, the derivative of order $n$ is $f^{(n)} = \big(f^{(n - 1)}\big)'$, with $f^{(0)} = f$, $f^{(1)} = f'$ and $f^{(2)} = f''$. We say that $f$ is $n$ times differentiable on $I$ when $f^{(n)}$ exists at each point of $I$. These are the **higher derivatives** of $f$.
 :::
 
+::: lean def:higher-derivative
+:::
+
 Leibniz wrote $\frac{d^2 f}{dx^2}$ for $f''$ and $\frac{d^n f}{dx^n}$ for $f^{(n)}$. The brackets in $f^{(n)}$ separate the order of a derivative from a power: $f^{(2)}(x) = f''(x)$, while $f^2(x)$ often means $f(x)^2$.
 
 ::: example ex:der-higher (Higher derivatives)

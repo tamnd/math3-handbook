@@ -1,7 +1,7 @@
 ---
 title: Xấp xỉ tuyến tính tốt nhất
 source: content/N1-calculus/07-derivative/02-der-linear.md
-source_hash: "fb50389f"
+source_hash: "86d5b1c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ f(a + h) = f(a) + L h + h \, \varepsilon(h) , \qquad \varepsilon(0) = 0 , \qq
 Giả sử $f'(a) = L$. Với $h \ne 0$, đặt $\varepsilon(h) = \big(f(a + h) - f(a)\big)/h - L$, và đặt $\varepsilon(0) = 0$. Khi đó @eq:der-linear-approximation đúng với $h \ne 0$ theo định nghĩa của $\varepsilon$, và với $h = 0$ cả hai vế đều bằng $f(a)$. Theo @def:derivative, $\varepsilon(h) \to L - L = 0$. Ngược lại, giả sử $\varepsilon$ như trong @eq:der-linear-approximation. Với $h \ne 0$, ta chia cho $h$ và được
 $$ \frac{f(a + h) - f(a)}{h} = L + \varepsilon(h) , $$
 và biểu thức này dần tới $L$. Vậy $f'(a) = L$.
+:::
+
+::: lean prop:linear-approximation
 :::
 
 Hai điều kiện $\varepsilon(0) = 0$ và $\varepsilon(h) \to 0$ cùng nói rằng $\varepsilon$ liên tục tại 0 với giá trị 0. Chứng minh quy tắc dây chuyền trong @sec:der-rules dùng $\varepsilon$ ở dạng này. Số hạng sai số $h\,\varepsilon(h)$ nhỏ so với $h$; Chương 9 viết nó là $o(h)$, đọc là “o nhỏ của $h$”.
