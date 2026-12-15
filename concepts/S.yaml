@@ -3842,6 +3842,47 @@
 
 # S13 Chapter 9
 
+- id: two-stage-experiment
+  term:
+    en: two-stage experiment
+    vi: phép thử hai giai đoạn
+  forms:
+    en: [two-stage experiments]
+  home: S13/09-trees-tables/01-tre-table
+  prerequisites: [trial, equally-likely-outcomes]
+
+- id: table-of-outcomes
+  term:
+    en: table of outcomes
+    vi: bảng kết quả
+  forms:
+    en: [tables of outcomes]
+  home: S13/09-trees-tables/01-tre-table
+  prerequisites: [two-stage-experiment]
+
+- id: tree-diagram
+  term:
+    en: tree diagram
+    vi: sơ đồ cây
+  forms:
+    en: [tree diagrams]
+  home: S13/09-trees-tables/02-tre-tree
+  prerequisites: [two-stage-experiment]
+
+- id: with-replacement
+  term:
+    en: with replacement
+    vi: có hoàn lại
+  home: S13/09-trees-tables/02-tre-tree
+  prerequisites: [two-stage-experiment]
+
+- id: without-replacement
+  term:
+    en: without replacement
+    vi: không hoàn lại
+  home: S13/09-trees-tables/02-tre-tree
+  prerequisites: [two-stage-experiment]
+
 # S13 Chapter 10
 
 # S14 Linear Functions
