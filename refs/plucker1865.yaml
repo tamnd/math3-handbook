@@ -1,0 +1,11 @@
+key: plucker1865
+type: article
+authors: [Julius Plücker]
+title: On a new geometry of space
+journal: Philosophical Transactions of the Royal Society of London
+volume: 155
+year: 1865
+pages: 725-791
+doi: 10.1098/rstl.1865.0017
+open: true
+note: Plücker describes a line in space by six coordinates that satisfy one quadratic equation, and builds a geometry whose elements are lines.

@@ -1,0 +1,10 @@
+key: harris1992
+type: book
+authors: [Joe Harris]
+title: "Algebraic Geometry: A First Course"
+publisher: Springer
+series: Graduate Texts in Mathematics 133
+year: 1992
+doi: 10.1007/978-1-4757-2189-8
+open: false
+note: Lecture 6 treats the Grassmannians and their embedding by Plücker coordinates.

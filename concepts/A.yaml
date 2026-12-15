@@ -1564,3 +1564,74 @@
     en: [polar decompositions, polar factor, polar factors]
   home: A2/09-spectral/07-spec-polar-svd
   prerequisites: [unitary-operator, operator-square-root, svd]
+- id: multilinear-map
+  term:
+    en: multilinear map
+    vi: ánh xạ đa tuyến tính
+  forms:
+    en: [multilinear maps, k-linear map, multilinear form]
+  home: A2/12-exterior-algebra/01-wedge-multilinear
+  prerequisites: [bilinear-map]
+  mathlib: MultilinearMap
+- id: alternating-map
+  term:
+    en: alternating map
+    vi: ánh xạ thay phiên
+  forms:
+    en: [alternating maps, alternating]
+  home: A2/12-exterior-algebra/01-wedge-multilinear
+  prerequisites: [multilinear-map, determinant]
+  mathlib: AlternatingMap
+- id: exterior-power
+  term:
+    en: exterior power
+    vi: lũy thừa ngoài
+  forms:
+    en: [exterior powers]
+  home: A2/12-exterior-algebra/02-wedge-powers
+  prerequisites: [alternating-map, tensor-product]
+  mathlib: exteriorPower
+- id: wedge-product
+  term:
+    en: wedge product
+    vi: tích ngoài
+  home: A2/12-exterior-algebra/04-wedge-algebra
+  prerequisites: [exterior-power]
+  mathlib: ExteriorAlgebra.ιMulti
+- id: exterior-algebra
+  term:
+    en: exterior algebra
+    vi: đại số ngoài
+  home: A2/12-exterior-algebra/04-wedge-algebra
+  prerequisites: [wedge-product]
+  mathlib: ExteriorAlgebra
+- id: decomposable-k-vector
+  term:
+    en: decomposable k-vector
+    vi: k-vectơ khả phân
+  forms:
+    en: [decomposable]
+  home: A2/12-exterior-algebra/05-wedge-plucker
+  prerequisites: [exterior-power]
+- id: plucker-coordinates
+  term:
+    en: Plücker coordinates
+    vi: tọa độ Plücker
+  home: A2/12-exterior-algebra/05-wedge-plucker
+  prerequisites: [exterior-power, subspace, determinant]
+- id: hodge-star
+  term:
+    en: Hodge star
+    vi: toán tử sao Hodge
+  home: A2/12-exterior-algebra/06-wedge-volume
+  prerequisites: [exterior-power, inner-product, orthonormal-basis]
+  mathlib: exteriorPower.hodgeStar
+- id: symmetric-power
+  term:
+    en: symmetric power
+    vi: lũy thừa đối xứng
+  forms:
+    en: [symmetric powers]
+  home: A2/12-exterior-algebra/07-wedge-symmetric
+  prerequisites: [tensor-product, multilinear-map]
+  mathlib: SymmetricPower
