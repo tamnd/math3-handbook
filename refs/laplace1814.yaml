@@ -1,0 +1,9 @@
+key: laplace1814
+type: book
+authors: [Pierre-Simon Laplace]
+title: Essai philosophique sur les probabilités
+publisher: Courcier
+address: Paris
+year: 1814
+open: true
+note: In French. A book for the general reader without formulas, written up from lectures that Laplace gave at the École Normale in 1795. It defines the probability of an event as the number of favourable cases divided by the number of all possible cases, when the cases are equally possible. An English translation by Truscott and Emory, A Philosophical Essay on Probabilities, appeared with Wiley in 1902.

@@ -1,0 +1,5 @@
+title: "Probability with equally likely outcomes"
+budget: 22
+concepts: [sample-space-school, event-school, mutually-exclusive-events, addition-rule-probability]
+figures: [s21-eql-opening, s21-eql-dice, s21-eql-venn, s21-eql-sums]
+sources: [oconnor1998, oconnor1996p, oconnor2002f, laplace1812, laplace1814, kolmogorov1933, feller1968, mosteller1965, patrick2007, grinstead1997, blitzstein2019]
