@@ -282,6 +282,7 @@
 - id: relation
   term:
     en: relation
+    vi: quan hệ
   forms:
     en: [relations, binary relation, binary relations]
   home: F1/06-relations/01-relations-as-pairs
@@ -289,6 +290,7 @@
 - id: reflexive
   term:
     en: reflexive
+    vi: phản xạ
   forms:
     en: [reflexive relation, reflexive relations]
   home: F1/06-relations/02-relation-properties
@@ -297,6 +299,7 @@
 - id: symmetric-relation
   term:
     en: symmetric
+    vi: đối xứng
   forms:
     en: [symmetric relation, symmetric relations]
   home: F1/06-relations/02-relation-properties
@@ -305,6 +308,7 @@
 - id: antisymmetric
   term:
     en: antisymmetric
+    vi: phản đối xứng
   forms:
     en: [antisymmetric relation, antisymmetric relations]
   home: F1/06-relations/02-relation-properties
@@ -313,6 +317,7 @@
 - id: transitive
   term:
     en: transitive
+    vi: bắc cầu
   forms:
     en: [transitive relation, transitive relations]
   home: F1/06-relations/02-relation-properties
@@ -321,6 +326,7 @@
 - id: equivalence-relation
   term:
     en: equivalence relation
+    vi: quan hệ tương đương
   forms:
     en: [equivalence relations]
   home: F1/06-relations/03-equivalence-classes
@@ -329,6 +335,7 @@
 - id: equivalence-class
   term:
     en: equivalence class
+    vi: lớp tương đương
   forms:
     en: [equivalence classes]
   home: F1/06-relations/03-equivalence-classes
@@ -337,6 +344,7 @@
 - id: partition
   term:
     en: partition
+    vi: phân hoạch
   forms:
     en: [partitions]
   home: F1/06-relations/04-partitions
@@ -345,6 +353,7 @@
 - id: quotient-set
   term:
     en: quotient set
+    vi: tập thương
   forms:
     en: [quotient sets]
   home: F1/06-relations/05-quotient-sets
@@ -353,6 +362,7 @@
 - id: partial-order
   term:
     en: partial order
+    vi: thứ tự bộ phận
   forms:
     en: [partial orders, partially ordered set, partially ordered sets, poset, posets]
   home: F1/06-relations/06-orders-hasse
@@ -361,6 +371,7 @@
 - id: total-order
   term:
     en: total order
+    vi: thứ tự toàn phần
   forms:
     en: [total orders, linear order, linear orders]
   home: F1/06-relations/06-orders-hasse
@@ -369,6 +380,7 @@
 - id: hasse-diagram
   term:
     en: Hasse diagram
+    vi: biểu đồ Hasse
   forms:
     en: [Hasse diagrams]
   home: F1/06-relations/06-orders-hasse
@@ -376,6 +388,7 @@
 - id: greatest-element
   term:
     en: greatest element
+    vi: phần tử lớn nhất
   forms:
     en: [greatest elements]
   home: F1/06-relations/07-upper-bounds
@@ -384,6 +397,7 @@
 - id: maximal-element
   term:
     en: maximal element
+    vi: phần tử tối đại
   forms:
     en: [maximal elements]
   home: F1/06-relations/07-upper-bounds
@@ -392,6 +406,7 @@
 - id: upper-bound
   term:
     en: upper bound
+    vi: cận trên
   forms:
     en: [upper bounds]
   home: F1/06-relations/07-upper-bounds
@@ -400,6 +415,7 @@
 - id: lower-bound
   term:
     en: lower bound
+    vi: cận dưới
   forms:
     en: [lower bounds]
   home: F1/06-relations/07-upper-bounds
@@ -408,6 +424,7 @@
 - id: least-upper-bound
   term:
     en: least upper bound
+    vi: cận trên nhỏ nhất
   forms:
     en: [least upper bounds]
   home: F1/06-relations/07-upper-bounds
@@ -416,6 +433,7 @@
 - id: greatest-lower-bound
   term:
     en: greatest lower bound
+    vi: cận dưới lớn nhất
   forms:
     en: [greatest lower bounds]
   home: F1/06-relations/07-upper-bounds
