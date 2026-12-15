@@ -1,0 +1,214 @@
+# The concept registry of shelf P: Probability and statistics (concepts/README.md, docs/content-format.md section 6).
+# Each concept has one home: the section that defines it, with the term in bold.
+# The general concepts of P1 generalize the finite ones of D1, Chapter 15 (docs/plan/05_year_one.md, section 8).
+
+# P1 Probability, Chapter 1
+- id: sample-space
+  term:
+    en: sample space
+  forms:
+    en: [sample spaces]
+  home: P1/01-probability-spaces/01-ps-outcomes-events
+  prerequisites: [set]
+- id: outcome
+  term:
+    en: outcome
+  forms:
+    en: [outcomes]
+  home: P1/01-probability-spaces/01-ps-outcomes-events
+  prerequisites: [sample-space]
+- id: sigma-algebra
+  term:
+    en: σ-algebra
+  forms:
+    en: [σ-algebras, sigma-algebra, sigma-algebras]
+  home: P1/01-probability-spaces/03-ps-axioms
+  prerequisites: [power-set, complement, union]
+- id: measurable-space
+  term:
+    en: measurable space
+  forms:
+    en: [measurable spaces]
+  home: P1/01-probability-spaces/03-ps-axioms
+  prerequisites: [sigma-algebra]
+- id: event
+  term:
+    en: event
+  forms:
+    en: [events]
+  home: P1/01-probability-spaces/03-ps-axioms
+  prerequisites: [sigma-algebra, outcome]
+- id: probability-measure
+  term:
+    en: probability measure
+  forms:
+    en: [probability measures]
+  home: P1/01-probability-spaces/03-ps-axioms
+  prerequisites: [sigma-algebra, series]
+- id: probability-space
+  term:
+    en: probability space
+  forms:
+    en: [probability spaces]
+  home: P1/01-probability-spaces/03-ps-axioms
+  prerequisites: [probability-measure, sample-space, event]
+- id: discrete-probability-space
+  term:
+    en: discrete probability space
+  forms:
+    en: [discrete probability spaces]
+  home: P1/01-probability-spaces/06-ps-discrete
+  prerequisites: [probability-space, absolute-convergence]
+- id: uniform-probability
+  term:
+    en: uniform probability
+  forms:
+    en: [uniform probability on an interval]
+  home: P1/01-probability-spaces/07-ps-uniform-interval
+  prerequisites: [probability-space, interval]
+- id: vitali-set
+  term:
+    en: Vitali set
+  forms:
+    en: [Vitali sets]
+  home: P1/01-probability-spaces/08-ps-vitali
+  prerequisites: [uniform-probability, equivalence-class, rational-number]
+
+# P1 Probability, Chapter 2
+- id: conditional-probability
+  term:
+    en: conditional probability
+  forms:
+    en: [conditional probabilities]
+  home: P1/02-conditional-probability/01-cp-conditioning
+  prerequisites: [probability-space]
+- id: independent-events
+  term:
+    en: independent
+  forms:
+    en: [independent events]
+  home: P1/02-conditional-probability/03-cp-independence
+  prerequisites: [probability-space]
+- id: mutually-independent
+  term:
+    en: mutually independent
+  forms:
+    en: [mutual independence]
+  home: P1/02-conditional-probability/03-cp-independence
+  prerequisites: [independent-events]
+- id: pairwise-independent
+  term:
+    en: pairwise independent
+  forms:
+    en: [pairwise independence]
+  home: P1/02-conditional-probability/03-cp-independence
+  prerequisites: [independent-events]
+- id: limsup-of-events
+  term:
+    en: limit superior of events
+  forms:
+    en: [lim sup of events]
+  home: P1/02-conditional-probability/05-cp-borel-cantelli
+  prerequisites: [event]
+
+# P1 Probability, Chapter 3
+- id: measurable-function
+  term:
+    en: measurable function
+  forms:
+    en: [measurable functions, measurable]
+  home: P1/03-random-variables/01-rv-random-variables
+  prerequisites: [sigma-algebra, preimage]
+- id: random-variable
+  term:
+    en: random variable
+  forms:
+    en: [random variables]
+  home: P1/03-random-variables/01-rv-random-variables
+  prerequisites: [measurable-function, probability-space]
+- id: distribution
+  term:
+    en: distribution
+  forms:
+    en: [distributions, law]
+  home: P1/03-random-variables/02-rv-distributions
+  prerequisites: [random-variable]
+- id: distribution-function
+  term:
+    en: distribution function
+  forms:
+    en: [distribution functions, cumulative distribution function]
+  home: P1/03-random-variables/03-rv-distribution-functions
+  prerequisites: [distribution]
+- id: discrete-random-variable
+  term:
+    en: discrete random variable
+  forms:
+    en: [discrete random variables]
+  home: P1/03-random-variables/04-rv-discrete
+  prerequisites: [random-variable]
+- id: probability-mass-function
+  term:
+    en: probability mass function
+  forms:
+    en: [probability mass functions, pmf]
+  home: P1/03-random-variables/04-rv-discrete
+  prerequisites: [discrete-random-variable]
+- id: density
+  term:
+    en: density
+  forms:
+    en: [densities, probability density]
+  home: P1/03-random-variables/05-rv-densities
+  prerequisites: [distribution-function]
+- id: quantile-function
+  term:
+    en: quantile function
+  forms:
+    en: [quantile functions]
+  home: P1/03-random-variables/07-rv-quantiles
+  prerequisites: [distribution-function]
+- id: median
+  term:
+    en: median
+  forms:
+    en: [medians]
+  home: P1/03-random-variables/07-rv-quantiles
+  prerequisites: [distribution-function]
+
+# P1 Probability, Chapter 4
+- id: expectation
+  term:
+    en: expectation
+  forms:
+    en: [expectations, expected value, mean]
+  home: P1/04-expectation/01-exp-discrete
+  prerequisites: [discrete-random-variable, absolute-convergence]
+- id: integrable-random-variable
+  term:
+    en: integrable
+  forms:
+    en: [integrable random variable]
+  home: P1/04-expectation/03-exp-general
+  prerequisites: [expectation]
+- id: variance
+  term:
+    en: variance
+  forms:
+    en: [variances]
+  home: P1/04-expectation/05-exp-variance
+  prerequisites: [expectation]
+- id: standard-deviation
+  term:
+    en: standard deviation
+  forms:
+    en: [standard deviations]
+  home: P1/04-expectation/05-exp-variance
+  prerequisites: [variance]
+- id: moment
+  term:
+    en: moment
+  forms:
+    en: [moments]
+  home: P1/04-expectation/05-exp-variance
+  prerequisites: [expectation]

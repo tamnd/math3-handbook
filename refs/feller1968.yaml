@@ -1,0 +1,10 @@
+key: feller1968
+type: book
+authors: [William Feller]
+title: An Introduction to Probability Theory and Its Applications, Volume I
+edition: 3
+publisher: Wiley
+year: 1968
+isbn: 978-0-471-25708-0
+open: false
+note: The classic first course on discrete probability, with many worked problems on coin tossing, random walks and occupancy.

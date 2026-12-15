@@ -1,0 +1,10 @@
+key: kolmogorov1933
+type: book
+authors: [Andrey N. Kolmogorov]
+last_names: [Kolmogorov]
+title: Grundbegriffe der Wahrscheinlichkeitsrechnung
+publisher: Springer
+series: Ergebnisse der Mathematik und ihrer Grenzgebiete
+year: 1933
+open: false
+note: The short book that set probability on the axioms of a measure space with total mass 1. An English translation, Foundations of the Theory of Probability, appeared with Chelsea in 1950.
