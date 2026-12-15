@@ -1,0 +1,12 @@
+key: affeldt2020
+type: article
+authors: [Reynald Affeldt, Cyril Cohen, Marie Kerjean, Assia Mahboubi, Damien Rouhling, Kazuhiko Sakaguchi]
+last_names: [Affeldt, Cohen, Kerjean, Mahboubi, Rouhling, Sakaguchi]
+title: "Competing inheritance paths in dependent type theory: a case study in functional analysis"
+venue: "Automated Reasoning (IJCAR 2020), Lecture Notes in Computer Science 12167"
+publisher: Springer
+year: 2020
+pages: 3-20
+doi: 10.1007/978-3-030-51054-1_1
+open: false
+note: Diamonds in hierarchies of structures, and forgetful inheritance, the pattern that keeps the two paths of a diamond definitionally equal.

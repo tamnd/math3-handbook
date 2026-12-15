@@ -1604,3 +1604,71 @@
     vi: lan truyền đơn vị
   home: F2/02-boolean-algebras-sat/08-bool-dpll
   prerequisites: [clause, truth-assignment]
+- id: structure-type
+  term:
+    en: structure
+    vi: cấu trúc
+  forms:
+    en: [structures, structure type]
+  home: F4/04-structures-and-classes/01-cls-structures
+  prerequisites: [inductive-type, constructor]
+- id: subtype
+  term:
+    en: subtype
+    vi: kiểu con
+  forms:
+    en: [subtypes]
+  home: F4/04-structures-and-classes/02-cls-subtypes
+  prerequisites: [structure-type, proposition-type]
+- id: bundled-structure
+  term:
+    en: bundled
+    vi: đóng gói
+  forms:
+    en: [bundled structure, unbundled]
+  home: F4/04-structures-and-classes/02-cls-subtypes
+  prerequisites: [structure-type]
+- id: type-class
+  term:
+    en: type class
+    vi: lớp kiểu
+  forms:
+    en: [type classes, class, classes]
+  home: F4/04-structures-and-classes/03-cls-classes
+  prerequisites: [structure-type]
+- id: instance
+  term:
+    en: instance
+    vi: thể hiện
+  forms:
+    en: [instances]
+  home: F4/04-structures-and-classes/03-cls-classes
+  prerequisites: [type-class]
+- id: instance-search
+  term:
+    en: instance search
+    vi: tìm kiếm thể hiện
+  home: F4/04-structures-and-classes/04-cls-search
+  prerequisites: [instance]
+- id: algebraic-hierarchy
+  term:
+    en: algebraic hierarchy
+    vi: hệ thống cấp bậc đại số
+  home: F4/04-structures-and-classes/05-cls-hierarchy
+  prerequisites: [type-class, vector-space]
+- id: coercion
+  term:
+    en: coercion
+    vi: ép kiểu
+  forms:
+    en: [coercions]
+  home: F4/04-structures-and-classes/06-cls-coercions
+  prerequisites: [type-class]
+- id: decidable-proposition
+  term:
+    en: decidable
+    vi: quyết định được
+  forms:
+    en: [decidable proposition, decidable propositions]
+  home: F4/04-structures-and-classes/07-cls-decidable
+  prerequisites: [type-class, proposition-type]

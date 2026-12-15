@@ -1,0 +1,12 @@
+key: wadler1989
+type: article
+authors: [Philip Wadler, Stephen Blott]
+last_names: [Wadler, Blott]
+title: How to make ad-hoc polymorphism less ad hoc
+venue: "Conference Record of the 16th ACM Symposium on Principles of Programming Languages (POPL 1989)"
+publisher: ACM
+year: 1989
+pages: 60-76
+doi: 10.1145/75277.75283
+open: false
+note: The paper that brought type classes into functional programming, as the design for overloading in Haskell.

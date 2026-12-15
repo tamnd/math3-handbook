@@ -31,6 +31,7 @@ func Example() {
 	a, err := stlc.Check(stlc.Context{}, term)
 	fmt.Println(a, err, stlc.Equal(a, target))
 	// endregion
+
 	// Output:
 	// hpq : (p -> q)
 	// hqr : (q -> r)
@@ -110,6 +111,7 @@ func ExampleState_Assumption() {
 	a, _ := stlc.Check(stlc.Context{}, term)
 	fmt.Println(err, Show(term), stlc.Equal(a, target))
 	// endregion
+
 	// Output:
 	// <nil> fun h => fun hp => hp true
 }

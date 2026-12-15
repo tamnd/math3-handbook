@@ -1,0 +1,12 @@
+key: garillot2009
+type: article
+authors: [François Garillot, Georges Gonthier, Assia Mahboubi, Laurence Rideau]
+last_names: [Garillot, Gonthier, Mahboubi, Rideau]
+title: Packaging mathematical structures
+venue: "Theorem Proving in Higher Order Logics (TPHOLs 2009), Lecture Notes in Computer Science 5674"
+publisher: Springer
+year: 2009
+pages: 327-342
+doi: 10.1007/978-3-642-03359-9_23
+open: false
+note: Packed classes, the design of the algebraic hierarchy of the Mathematical Components library in Coq, with records, coercions and type inference.

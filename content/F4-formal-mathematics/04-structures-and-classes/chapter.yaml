@@ -1,0 +1,5 @@
+title: Structures, classes and instances
+budget: 30
+concepts: [structure-type, subtype, bundled-structure, type-class, instance, instance-search, algebraic-hierarchy, coercion, decidable-proposition]
+figures: [f4-cls-opening, f4-cls-structure-box, f4-cls-extends, f4-cls-bundled, f4-cls-notation, f4-cls-instance-chain, f4-cls-diamond, f4-cls-coercion-arrows, f4-cls-decidable]
+sources: [wadler1989, garillot2009, mathlib2020, selsam2020, affeldt2020, avigad2024tpil, avigad2020mil]

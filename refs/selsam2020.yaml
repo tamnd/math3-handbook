@@ -1,0 +1,10 @@
+key: selsam2020
+type: article
+authors: [Daniel Selsam, Sebastian Ullrich, Leonardo de Moura]
+last_names: [Selsam, Ullrich, de Moura]
+title: Tabled typeclass resolution
+venue: arXiv:2001.04301
+year: 2020
+url: https://arxiv.org/abs/2001.04301
+open: true
+note: The instance search of Lean 4. A table of solved goals avoids the exponential cost of towers of diamonds and the loops of cycles of instances.
