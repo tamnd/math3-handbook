@@ -581,6 +581,7 @@
 - id: predicate
   term:
     en: predicate
+    vi: vị từ
   forms:
     en: [predicates]
   home: F1/02-quantifiers/01-predicates
@@ -588,6 +589,7 @@
 - id: truth-set
   term:
     en: truth set
+    vi: tập chân lý
   forms:
     en: [truth sets]
   home: F1/02-quantifiers/01-predicates
@@ -595,6 +597,7 @@
 - id: universal-quantifier
   term:
     en: universal quantifier
+    vi: lượng từ phổ dụng
   forms:
     en: [universal quantifiers]
   home: F1/02-quantifiers/02-for-all-there-exists
@@ -602,6 +605,7 @@
 - id: existential-quantifier
   term:
     en: existential quantifier
+    vi: lượng từ tồn tại
   forms:
     en: [existential quantifiers]
   home: F1/02-quantifiers/02-for-all-there-exists
@@ -609,6 +613,7 @@
 - id: bound-variable
   term:
     en: bound variable
+    vi: biến ràng buộc
   forms:
     en: [bound variables]
   home: F1/02-quantifiers/02-for-all-there-exists
@@ -616,6 +621,7 @@
 - id: unique-existence
   term:
     en: unique existence
+    vi: tồn tại duy nhất
   forms:
     en: []
   home: F1/02-quantifiers/05-unique-existence
