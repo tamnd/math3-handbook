@@ -30,6 +30,9 @@ $$ \mu_X\Big(\bigcup_n B_n\Big) = \mathbb{P}\Big(\bigcup_n X^{-1}(B_n)\Big) = \s
 These are the two axioms of @def:probability-space.
 :::
 
+::: lean prop:rv-distribution-is-probability
+:::
+
 So a random variable carries the probability space $(\Omega, \mathcal{F}, \mathbb{P})$ to a new probability space $(\mathbb{R}, \mathcal{B}(\mathbb{R}), \mu_X)$. Every question about $X$ by itself is a question about $\mu_X$. Questions about two random variables at the same time, such as "is $X < Y$?", need more: Chapter 7 studies them.
 
 ::: example ex:rv-distributions (Distributions)

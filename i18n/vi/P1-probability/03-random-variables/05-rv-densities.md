@@ -1,7 +1,7 @@
 ---
 title: Mật độ
 source: content/P1-probability/03-random-variables/05-rv-densities.md
-source_hash: "3282d0df"
+source_hash: "02828162"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Ngược lại, cho $F$ là hàm phân phối của $X$. Nếu $F$ liên tục, 
 3. Đây là định lý cơ bản của giải tích (N1, Chương 11), áp dụng cho hàm $x \mapsto \int_{a}^{x} f(t) \, dt$ với một $a < x$ bất kỳ.
 
 Với chiều ngược lại, gọi các điểm ngoại lệ là $c_1 < \cdots < c_m$. Trên mỗi khoảng giữa chúng, $F$ có đạo hàm liên tục $f$, nên định lý cơ bản cho $F(y) - F(x) = \int_x^y f$ với $x < y$ trong khoảng đó. Hai vế đều liên tục theo $x$ và $y$, nên công thức cũng đúng trên khoảng đóng, và cộng các mảnh lại ta được công thức với mọi $x < y$. Cho $x \to -\infty$: khi đó $F(x) \to 0$, và do đó $F(y) = \int_{-\infty}^{y} f$.
+:::
+
+::: lean prop:rv-density-facts
 :::
 
 Phần 1 nói rằng một xác suất là một diện tích dưới đồ thị của mật độ. @fig:rv-density-area minh họa điều này với thời gian chờ của @sec:rv-distribution-functions, có hàm phân phối $1 - e^{-t}$ với đạo hàm $e^{-t}$ khi $t > 0$.

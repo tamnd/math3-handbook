@@ -36,6 +36,9 @@ $$ (a, b] = (-\infty, b] \setminus (-\infty, a], \qquad (a, b) = \bigcup_{n} \bi
 where the union and the intersection run over the $n$ with $\frac1n < b - a$. A σ-algebra is closed under differences, countable unions and countable intersections, so these intervals are in $\mathcal{G}$. In the same way $[a, b) = \bigcap_n (a - \frac1n, b)$, and the unbounded intervals are countable unions of bounded ones. So $\mathcal{G}$ is a σ-algebra that contains all the intervals. The Borel σ-algebra is the smallest such σ-algebra, by @prop:ps-generated, so $\mathcal{B}(\mathbb{R}) \subseteq \mathcal{G}$. This says that $X^{-1}(B) \in \mathcal{F}$ for each Borel set $B$.
 :::
 
+::: lean prop:rv-halflines
+:::
+
 The same proof works with $\{X < x\}$, or with $\{X > x\}$, in place of $\{X \le x\}$ (@exr:rv-halflines-other).
 
 ::: example ex:rv-examples (Random variables)

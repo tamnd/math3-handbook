@@ -1,7 +1,7 @@
 ---
 title: Phân phối
 source: content/P1-probability/03-random-variables/02-rv-distributions.md
-source_hash: "c6b0ffbf"
+source_hash: "3653c268"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Phân phối $\mu_X$ của một biến ngẫu nhiên $X$ là một độ đo x�
 Mỗi giá trị $\mu_X(B)$ là một xác suất, nên nó nằm trong $[0, 1]$. Tiếp theo, $\mu_X(\mathbb{R}) = \mathbb{P}(X^{-1}(\mathbb{R})) = \mathbb{P}(\Omega) = 1$. Cho $B_1, B_2, \ldots$ là các tập Borel đôi một rời nhau. Các nghịch ảnh của chúng cũng đôi một rời nhau: một kết cục $\omega$ thuộc $X^{-1}(B_j) \cap X^{-1}(B_k)$ sẽ có $X(\omega)$ thuộc $B_j \cap B_k = \varnothing$. Nghịch ảnh của một hợp là hợp của các nghịch ảnh. Vậy tính cộng tính đếm được của $\mathbb{P}$ cho
 $$ \mu_X\Big(\bigcup_n B_n\Big) = \mathbb{P}\Big(\bigcup_n X^{-1}(B_n)\Big) = \sum_n \mathbb{P}\big(X^{-1}(B_n)\big) = \sum_n \mu_X(B_n) . $$
 Đó là hai tiên đề của @def:probability-space.
+:::
+
+::: lean prop:rv-distribution-is-probability
 :::
 
 Như vậy một biến ngẫu nhiên chuyển không gian xác suất $(\Omega, \mathcal{F}, \mathbb{P})$ thành một không gian xác suất mới $(\mathbb{R}, \mathcal{B}(\mathbb{R}), \mu_X)$. Mọi câu hỏi chỉ về riêng $X$ đều là một câu hỏi về $\mu_X$. Các câu hỏi về hai biến ngẫu nhiên cùng lúc, chẳng hạn “có phải $X < Y$ không?”, cần nhiều hơn thế: Chương 7 nghiên cứu chúng.

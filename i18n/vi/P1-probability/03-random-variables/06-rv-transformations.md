@@ -1,7 +1,7 @@
 ---
 title: Hàm của một biến ngẫu nhiên
 source: content/P1-probability/03-random-variables/06-rv-transformations.md
-source_hash: "9163e08b"
+source_hash: "a8ad583a"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Xét [[composition]] $g \circ X$, một hàm trên $\Omega$. Theo @prop:rv-halfl
 Nếu $g$ không giảm và $x \in B$ thì mỗi $x' < x$ thỏa mãn $g(x') \le g(x) \le y$, nên $x' \in B$. Vậy $B$ là một khoảng không bị chặn bên trái, hoặc là $\emptyset$, hoặc là $\mathbb{R}$. Với $g$ không tăng, cùng lập luận đó cho một khoảng không bị chặn bên phải. Các khoảng là tập Borel.
 
 Nếu $g$ liên tục thì phần bù $U = g^{-1}((y, \infty))$ của $B$ là một tập mở, và mỗi tập con mở của $\mathbb{R}$ là một hợp đếm được của các khoảng mở có đầu mút hữu tỉ. Vậy $U$ là một tập Borel, và $B$ cũng vậy.
+:::
+
+::: lean prop:rv-function-of-rv
 :::
 
 Một hàm liên tục trừ tại hữu hạn điểm, chẳng hạn hàm phần nguyên $\lfloor x \rfloor$, cũng cho một biến ngẫu nhiên: chia $\mathbb{R}$ thành hữu hạn khoảng và dùng lập luận trên cho từng khoảng.

@@ -20,6 +20,9 @@ If $g$ is nondecreasing and $x \in B$, then each $x' < x$ has $g(x') \le g(x) \l
 If $g$ is continuous, the complement $U = g^{-1}((y, \infty))$ of $B$ is an open set, and each open subset of $\mathbb{R}$ is a countable union of open intervals with rational ends. So $U$ is a Borel set, and so is $B$.
 :::
 
+::: lean prop:rv-function-of-rv
+:::
+
 A function that is continuous except at finitely many points, such as the integer part $\lfloor x \rfloor$, also gives a random variable: split $\mathbb{R}$ into finitely many intervals and use the argument on each.
 
 ## Distribution functions first

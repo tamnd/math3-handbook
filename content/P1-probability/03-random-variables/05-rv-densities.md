@@ -36,6 +36,9 @@ Conversely, let $F$ be the distribution function of $X$. If $F$ is continuous, a
 For the converse, let the exceptional points be $c_1 < \cdots < c_m$. On each interval between them, $F$ has the continuous derivative $f$, so the fundamental theorem gives $F(y) - F(x) = \int_x^y f$ for $x < y$ in that interval. Both sides are continuous in $x$ and $y$, so the formula holds on the closed interval too, and adding the pieces gives it for all $x < y$. Let $x \to -\infty$: then $F(x) \to 0$, and so $F(y) = \int_{-\infty}^{y} f$.
 :::
 
+::: lean prop:rv-density-facts
+:::
+
 Part 1 says that a probability is an area under the graph of the density. @fig:rv-density-area shows it for the waiting time of @sec:rv-distribution-functions, whose distribution function $1 - e^{-t}$ has the derivative $e^{-t}$ for $t > 0$.
 
 ::: figure fig:rv-density-area {fig=p1-density-area width=1.0}

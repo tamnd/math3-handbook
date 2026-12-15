@@ -35,6 +35,9 @@ The set $S_u$ contains its infimum $q = F^{-1}(u)$. Take $y_n \in S_u$ with $y_n
 Now $u \le F(x)$ says that $x \in S_u$, and this is the same as $x \ge q$.
 :::
 
+::: lean prop:rv-quantile-switch
+:::
+
 Two facts that we use later follow at once. With $x = F^{-1}(u)$ the rule gives $F(F^{-1}(u)) \ge u$. And $F^{-1}$ is nondecreasing, since $u \le v$ gives $S_v \subseteq S_u$. @exr:rv-quantile-properties asks for more.
 
 ## Every distribution function comes from a random variable

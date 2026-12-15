@@ -57,6 +57,9 @@ Let $F$ be the distribution function of a random variable $X$. Then:
 4. The events $\{X \le x - \frac1n\}$ increase, and their union is $\{X < x\}$. Continuity from below gives $F(x - \frac1n) \to \mathbb{P}(X < x)$, and this limit is $F(x-)$. Then $\mathbb{P}(X = x) = \mathbb{P}(X \le x) - \mathbb{P}(X < x) = F(x) - F(x-)$.
 :::
 
+::: lean thm:cdf-properties
+:::
+
 Part 4 says that $F$ is continuous at $x$ exactly when $\mathbb{P}(X = x) = 0$. The waiting time $T$ has a continuous $F$, so each single value has the probability 0, as for the uniform point of Chapter 1.
 
 ## Probabilities of intervals

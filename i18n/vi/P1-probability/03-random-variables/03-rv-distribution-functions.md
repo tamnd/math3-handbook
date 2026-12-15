@@ -1,7 +1,7 @@
 ---
 title: Hàm phân phối
 source: content/P1-probability/03-random-variables/03-rv-distribution-functions.md
-source_hash: "e05a1c16"
+source_hash: "7cf14f52"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ Cho $F$ là hàm phân phối của một biến ngẫu nhiên $X$. Khi đó:
 3. Các biến cố $\{X \le -n\}$ giảm về $\varnothing$, vì mỗi số thực $X(\omega)$ đều lớn hơn $-n$ khi $n$ đủ lớn. Vậy $F(-n) \to \mathbb{P}(\varnothing) = 0$, và vì $F$ không giảm, $F(x) \to 0$ khi $x \to -\infty$. Tương tự, các biến cố $\{X \le n\}$ tăng lên $\Omega$, và tính liên tục từ dưới cho $F(n) \to 1$.
 
 4. Các biến cố $\{X \le x - \frac1n\}$ tăng, và hợp của chúng là $\{X < x\}$. Tính liên tục từ dưới cho $F(x - \frac1n) \to \mathbb{P}(X < x)$, và giới hạn này là $F(x-)$. Khi đó $\mathbb{P}(X = x) = \mathbb{P}(X \le x) - \mathbb{P}(X < x) = F(x) - F(x-)$.
+:::
+
+::: lean thm:cdf-properties
 :::
 
 Phần 4 nói rằng $F$ liên tục tại $x$ khi và chỉ khi $\mathbb{P}(X = x) = 0$. Thời gian chờ $T$ có hàm $F$ liên tục, nên mỗi trị riêng lẻ có xác suất 0, giống như điểm đều của Chương 1.

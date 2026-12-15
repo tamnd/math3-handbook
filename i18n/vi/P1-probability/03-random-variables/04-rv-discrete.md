@@ -1,7 +1,7 @@
 ---
 title: Biến ngẫu nhiên rời rạc
 source: content/P1-probability/03-random-variables/04-rv-discrete.md
-source_hash: "dd8047d5"
+source_hash: "28a29772"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Với $x \notin S$, biến cố $\{X = x\}$ nằm trong $\{X \notin S\}$, một 
 Cho $B$ là một tập Borel. Tập $B \cap S$ đếm được, và biến cố $\{X \in B \cap S\}$ là hợp rời nhau của các biến cố $\{X = x\}$ với $x \in B \cap S$. Tính cộng tính đếm được cho $\mathbb{P}(X \in B \cap S) = \sum_{x \in B \cap S} p_X(x)$. Các số hạng không âm, nên tổng không phụ thuộc vào thứ tự các số hạng (N1, Chương 4). Ngoài ra $\mathbb{P}(X \in B \setminus S) \le \mathbb{P}(X \notin S) = 0$, nên $\mathbb{P}(X \in B) = \mathbb{P}(X \in B \cap S)$. Với $B = \mathbb{R}$, ta được $\sum_{x \in S} p_X(x) = \mathbb{P}(X \in S) = 1$.
 
 Với chiều ngược lại, @def:discrete-probability-space của Chương 1 cho một không gian xác suất $(S, \mathcal{P}(S), \mathbb{P})$ với $\mathbb{P}(\{x\}) = p(x)$. Trên không gian đó, đặt $X(\omega) = \omega$. Trên một không gian đếm được mà mọi tập con đều là biến cố, mọi hàm đều là biến ngẫu nhiên, $\mathbb{P}(X \in S) = 1$, và $\mathbb{P}(X = x) = \mathbb{P}(\{x\}) = p(x)$.
+:::
+
+::: lean prop:pmf-sums-to-one
 :::
 
 Hàm phân phối của một biến ngẫu nhiên rời rạc là một tổng các bước nhảy:

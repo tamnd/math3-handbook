@@ -1,7 +1,7 @@
 ---
 title: Phân vị và mô phỏng
 source: content/P1-probability/03-random-variables/07-rv-quantiles.md
-source_hash: "2b4e9249"
+source_hash: "1d1873d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ $$ F^{-1}(u) \le x \iff u \le F(x) . $$
 Tập $S_u$ chứa cận dưới đúng $q = F^{-1}(u)$ của nó. Thật vậy, lấy $y_n \in S_u$ với $y_n \downarrow q$. Khi đó $F(y_n) \ge u$ với mọi $n$, và $F(y_n) \to F(q)$ vì $F$ liên tục bên phải. Do đó $F(q) \ge u$. Điều này chứng tỏ $S_u = [q, \infty)$.
 
 Bây giờ $u \le F(x)$ nghĩa là $x \in S_u$, và điều đó tương đương với $x \ge q$.
+:::
+
+::: lean prop:rv-quantile-switch
 :::
 
 Hai sự kiện mà ta dùng về sau suy ra ngay. Với $x = F^{-1}(u)$, quy tắc cho $F(F^{-1}(u)) \ge u$. Ngoài ra $F^{-1}$ không giảm, vì $u \le v$ kéo theo $S_v \subseteq S_u$. @exr:rv-quantile-properties yêu cầu chứng minh thêm các tính chất khác.

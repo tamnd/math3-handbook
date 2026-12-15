@@ -1,7 +1,7 @@
 ---
 title: Biến ngẫu nhiên
 source: content/P1-probability/03-random-variables/01-rv-random-variables.md
-source_hash: "1ca31a35"
+source_hash: "35d03054"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Do đó nếu $B$ và $B_1, B_2, \ldots$ thuộc $\mathcal{G}$ thì $\mathbb{R} 
 Theo giả thiết, $\mathcal{G}$ chứa mọi nửa đường thẳng $(-\infty, x]$. Ta chứng minh nó chứa mọi khoảng. Với $a < b$,
 $$ (a, b] = (-\infty, b] \setminus (-\infty, a], \qquad (a, b) = \bigcup_{n} \big(a, b - \tfrac1n\big], \qquad [a, b] = \bigcap_{n} \big(a - \tfrac1n, b\big] , $$
 trong đó hợp và giao lấy theo các $n$ với $\frac1n < b - a$. Một σ-đại số đóng với phép lấy hiệu, hợp đếm được và giao đếm được, nên các khoảng này thuộc $\mathcal{G}$. Tương tự, $[a, b) = \bigcap_n (a - \frac1n, b)$, và các khoảng không bị chặn là hợp đếm được của các khoảng bị chặn. Vậy $\mathcal{G}$ là một σ-đại số chứa mọi khoảng. Theo @prop:ps-generated, σ-đại số Borel là σ-đại số nhỏ nhất như vậy, nên $\mathcal{B}(\mathbb{R}) \subseteq \mathcal{G}$. Điều này nói rằng $X^{-1}(B) \in \mathcal{F}$ với mọi tập Borel $B$.
+:::
+
+::: lean prop:rv-halflines
 :::
 
 Chứng minh vẫn đúng nếu thay $\{X \le x\}$ bằng $\{X < x\}$, hoặc bằng $\{X > x\}$ (@exr:rv-halflines-other).

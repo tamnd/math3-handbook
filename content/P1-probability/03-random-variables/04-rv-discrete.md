@@ -32,6 +32,9 @@ Let $B$ be a Borel set. The set $B \cap S$ is countable, and the event $\{X \in 
 For the converse, @def:discrete-probability-space of Chapter 1 gives a probability space $(S, \mathcal{P}(S), \mathbb{P})$ with $\mathbb{P}(\{x\}) = p(x)$. On it, let $X(\omega) = \omega$. Every function on a countable space with all subsets as events is a random variable, $\mathbb{P}(X \in S) = 1$, and $\mathbb{P}(X = x) = \mathbb{P}(\{x\}) = p(x)$.
 :::
 
+::: lean prop:pmf-sums-to-one
+:::
+
 The distribution function of a discrete random variable is a sum of jumps:
 $$ F_X(x) = \sum_{s \in S, \, s \le x} p_X(s) . $$
 When the values can be listed in increasing order, as for the dice, $F_X$ is a staircase, as in @fig:rv-cdf-discrete.
