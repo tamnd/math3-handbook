@@ -1335,6 +1335,29 @@
     en: [decimal places]
   home: S6/02-decimal-places/02-places-after-the-point
   prerequisites: [decimal, decimal-point, place-value-chart]
+# Chapter 3
+- id: equivalent-decimals
+  term:
+    en: equivalent decimals
+    vi: số thập phân bằng nhau
+    zh-CN: 等值小数
+    ja: 同値な小数
+  reading:
+    ja: どうちなしょうすう
+  forms:
+    en: [equivalent decimal]
+  home: S6/03-comparing-rounding/01-rnd-equal-decimals
+  prerequisites: [decimal, equivalent-fractions]
+- id: approximately-equal
+  term:
+    en: approximately equal
+    vi: xấp xỉ bằng
+    zh-CN: 约等于
+    ja: 近似的に等しい
+  reading:
+    ja: きんじてきにひとしい
+  home: S6/03-comparing-rounding/04-rnd-nearest-whole
+  prerequisites: [round, decimal]
 # Chapter 7
 - id: terminating-decimal
   term:
