@@ -69,7 +69,7 @@ $5 \times 7 = 35$, $7 \times 5 = 35$, $35 \div 5 = 7$, $35 \div 7 = 5$.
 :::
 
 ::: solution exr:shr-share-or-group
-(a) Chia thành 4 đội: mỗi đội có $24 \div 4 = 6$ bạn. (b) Xếp thành các đội, mỗi đội 4 bạn: có $24 \div 4 = 6$ đội.
+(a) Phép chia đều thành 4 đội: mỗi đội có $24 \div 4 = 6$ bạn. (b) Phép chia theo nhóm, mỗi đội 4 bạn: có $24 \div 4 = 6$ đội.
 :::
 
 ::: solution exr:shr-coins-of-five

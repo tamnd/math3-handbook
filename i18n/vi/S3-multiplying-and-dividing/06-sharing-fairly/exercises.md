@@ -43,7 +43,7 @@ Viết bốn phép tính của nhóm phép tính gồm 5, 7 và 35.
 :::
 
 ::: exercise exr:shr-share-or-group {level=2}
-Với mỗi câu chuyện, hãy nói đó là chia thành các phần hay xếp thành các nhóm, rồi tìm đáp số. (a) 24 bạn nhỏ chia thành 4 đội bằng nhau: mỗi đội có bao nhiêu bạn? (b) 24 bạn nhỏ chia thành các đội, mỗi đội 4 bạn: có bao nhiêu đội?
+Với mỗi câu chuyện, hãy nói đó là phép chia đều hay phép chia theo nhóm, rồi tìm đáp số. (a) 24 bạn nhỏ chia thành 4 đội bằng nhau: mỗi đội có bao nhiêu bạn? (b) 24 bạn nhỏ chia thành các đội, mỗi đội 4 bạn: có bao nhiêu đội?
 :::
 
 ::: exercise exr:shr-coins-of-five {level=2}

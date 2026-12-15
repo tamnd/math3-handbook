@@ -16,4 +16,4 @@ Trong chương này, mọi lần chia đều chia hết. Ở Chương 7, bạn c
 
 ## Dành cho người lớn đọc sách cùng trẻ
 
-Hãy để trẻ chia những đồ vật thật trước khi viết dấu $\div$. Chia lần lượt từng cái một thì chậm, nhưng nó cho thấy vì sao các phần đều nhau. Sau một thời gian luyện tập, hãy đề nghị trẻ đoán trước mỗi phần được bao nhiêu trước khi chia, bằng bảng cửu chương [@vandewalle2019]. Hãy xen kẽ câu hỏi chia thành phần (“3 bạn chia nhau 12; mỗi bạn được bao nhiêu?”) với câu hỏi xếp thành nhóm (“12 cho vào các túi, mỗi túi 4; được bao nhiêu túi?”), để trẻ thấy rằng một dấu trả lời được cả hai.
+Hãy để trẻ chia những đồ vật thật trước khi viết dấu $\div$. Chia lần lượt từng cái một thì chậm, nhưng nó cho thấy vì sao các phần đều nhau. Sau một thời gian luyện tập, hãy đề nghị trẻ đoán trước mỗi phần được bao nhiêu trước khi chia, bằng bảng cửu chương [@vandewalle2019]. Hãy xen kẽ câu hỏi chia đều (“3 bạn chia nhau 12; mỗi bạn được bao nhiêu?”) với câu hỏi chia theo nhóm (“12 cho vào các túi, mỗi túi 4; được bao nhiêu túi?”), để trẻ thấy rằng một dấu trả lời được cả hai.
