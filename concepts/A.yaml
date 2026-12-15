@@ -2539,6 +2539,7 @@
     vi: nhân tử hợp thành
   forms:
     en: [composition factors]
+    vi: [các nhân tử hợp thành]
   home: A3/09-composition-series/01-jh-series
   prerequisites: [composition-series]
 - id: equivalent-series
@@ -2547,6 +2548,7 @@
     vi: dãy tương đương
   forms:
     en: [equivalent]
+    vi: [tương đương]
   home: A3/09-composition-series/02-jh-theorem
   prerequisites: [subnormal-series, group-isomorphism]
 - id: series-refinement
@@ -2555,6 +2557,7 @@
     vi: làm mịn của một dãy
   forms:
     en: [refinement, refinements]
+    vi: [làm mịn]
   home: A3/09-composition-series/03-jh-refinement
   prerequisites: [subnormal-series]
 - id: solvable-group

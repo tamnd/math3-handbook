@@ -1,0 +1,9 @@
+title: Dãy hợp thành và định lý Jordan-Hölder
+budget: 22
+concepts: [subnormal-series, composition-series, composition-factor, equivalent-series, series-refinement]
+figures: [a3-jh-opening, a3-jh-z12-paths, a3-jh-proof-diamond, a3-jh-butterfly, a3-jh-refinement-grid, a3-jh-s4-series, a3-jh-p-group-series, a3-jh-factor-bars]
+sources: [jordan1870, holder1889, schreier1928, zassenhaus1934, wilson2009, dummitfoote2004, rotman1995]
+source: content/A3-groups/09-composition-series/chapter.yaml
+source_hash: "80b0a574"
+translator: agent
+reviewed_by: ""
