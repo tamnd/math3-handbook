@@ -811,6 +811,14 @@ symbols:
     meaning: the derivative in the notation of Leibniz, as df/dx for f'
     concept: derivative
     volume: N1
+  # S5 Fractions
+  # a form with a dot finds the first entry that matches: the fraction \frac{.}{.} comes after the forms that start
+  # with \frac, as \frac{d.}{d.} of N1 above, and not in shelf order
+  - latex: '\frac{.}{.}'
+    meaning: the fraction with the numerator over the line and the denominator under it, as 3/5 for three fifths
+    concept: fraction
+    volume: S5
+  # N1 Calculus, Chapter 7, continued
   - latex: '.^{(.)}'
     meaning: the n-th derivative of a function, as f^{(n)}, with f^{(0)} = f
     concept: higher-derivative

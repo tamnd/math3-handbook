@@ -774,6 +774,83 @@
   home: S1/11-longer-later/04-read-the-clock
   prerequisites: [o-clock]
 
+# S5 Fractions
+- id: equal-parts
+  term:
+    en: equal parts
+    vi: phần bằng nhau
+    zh-CN: 相等的部分
+    ja: 等しい部分
+  reading:
+    ja: ひとしいぶぶん
+  forms:
+    en: [equal part]
+  home: S5/01-equal-parts/01-fair-shares
+  prerequisites: [whole]
+- id: half
+  term:
+    en: half
+    vi: một nửa
+    zh-CN: 一半
+    ja: 半分
+  reading:
+    ja: はんぶん
+  forms:
+    en: [halves]
+  home: S5/01-equal-parts/01-fair-shares
+  prerequisites: [equal-parts]
+- id: unit-fraction
+  term:
+    en: unit fraction
+    vi: phân số đơn vị
+    zh-CN: 单位分数
+    ja: 単位分数
+  reading:
+    ja: たんいぶんすう
+  forms:
+    en: [unit fractions]
+  home: S5/01-equal-parts/02-unit-fractions
+  prerequisites: [equal-parts]
+- id: fraction
+  term:
+    en: fraction
+    vi: phân số
+    zh-CN: 分数
+    ja: 分数
+  reading:
+    ja: ぶんすう
+  forms:
+    en: [fractions]
+  home: S5/01-equal-parts/03-more-parts
+  prerequisites: [unit-fraction]
+  mathlib: Rat
+- id: numerator
+  term:
+    en: numerator
+    vi: tử số
+    zh-CN: 分子
+    ja: 分子
+  reading:
+    ja: ぶんし
+  forms:
+    en: [numerators]
+  home: S5/01-equal-parts/03-more-parts
+  prerequisites: [fraction]
+  mathlib: Rat.num
+- id: denominator
+  term:
+    en: denominator
+    vi: mẫu số
+    zh-CN: 分母
+    ja: 分母
+  reading:
+    ja: ぶんぼ
+  forms:
+    en: [denominators]
+  home: S5/01-equal-parts/03-more-parts
+  prerequisites: [fraction]
+  mathlib: Rat.den
+
 # S9 Ratio and Rate
 # Chapter 1
 - id: ratio
