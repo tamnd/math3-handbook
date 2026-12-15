@@ -258,6 +258,9 @@ symbols:
     meaning: the intersection of two subspaces
     concept: subspace-sum
     volume: A1
+    local:
+      - meaning: the intersection of two sets or two events, the elements in both
+        scope: S21
   - latex: '. \oplus .'
     meaning: the direct sum of two subspaces
     concept: direct-sum
@@ -610,6 +613,8 @@ symbols:
         scope: D1
       - meaning: the absolute value of a number, its distance from 0 on the number line, as |-5| = 5
         scope: S10
+      - meaning: the number of elements of a finite set, as |A|; for a real number it is the absolute value
+        scope: S21
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
     concept: principal-argument
@@ -1314,6 +1319,8 @@ symbols:
     local:
       - meaning: the exponential series, the sum of x^n/n! over n
         scope: D1/07-generating-functions
+      - meaning: the expected value of the random variable X, the sum of its values times their probabilities
+        scope: S21
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -1560,6 +1567,8 @@ symbols:
     local:
       - meaning: the chromatic polynomial P(G, k) of the graph G, the number of proper colorings of G with k colors
         scope: D3
+      - meaning: the probability of the event A; with a bar, as P(A \mid B), the conditional probability of A given B
+        scope: S21
   - latex: 'P^n(.)'
     meaning: the n-step transition probability P^n(i, j), the probability to be at j after n steps from i
     concept: transition-matrix

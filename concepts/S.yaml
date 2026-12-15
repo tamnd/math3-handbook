@@ -7003,3 +7003,341 @@
   home: S19/12-trig-equations/01-teq-basic
   prerequisites: [trigonometric-equation, arcsine, arccosine]
   mathlib: Real.sin_eq_sin_iff
+# S21 Counting and Probability
+# S21 Chapter 1
+- id: multiplication-principle
+  term:
+    en: multiplication principle
+    vi: quy tắc nhân
+  home: S21/01-multiplication-principle/02-mpr-product
+  prerequisites: [tree-diagram, two-stage-experiment]
+  mathlib: Finset.card_product
+- id: addition-principle
+  term:
+    en: addition principle
+    vi: quy tắc cộng
+  home: S21/01-multiplication-principle/03-mpr-addition
+  prerequisites: [counting]
+  mathlib: Finset.card_union_of_disjoint
+- id: letter-string
+  term:
+    en: string
+    vi: xâu
+  forms:
+    en: [strings]
+  home: S21/01-multiplication-principle/04-mpr-words
+  prerequisites: [multiplication-principle]
+- id: school-subset
+  term:
+    en: subset
+    vi: tập con
+  forms:
+    en: [subsets]
+  home: S21/01-multiplication-principle/04-mpr-words
+  prerequisites: [multiplication-principle]
+  mathlib: Finset.card_powerset
+# S21 Chapter 2
+- id: arrangement
+  term:
+    en: arrangement
+    vi: cách sắp xếp
+  forms:
+    en: [arrangements]
+  home: S21/02-permutations/01-pmn-orders
+  prerequisites: [multiplication-principle]
+- id: n-factorial
+  term:
+    en: factorial
+    vi: giai thừa
+  forms:
+    en: [factorials]
+  home: S21/02-permutations/02-pmn-factorial
+  prerequisites: [arrangement]
+  mathlib: Nat.factorial
+- id: k-permutation
+  term:
+    en: permutation
+    vi: chỉnh hợp
+  forms:
+    en: [permutations]
+  home: S21/02-permutations/03-pmn-some
+  prerequisites: [n-factorial]
+  mathlib: Nat.descFactorial
+# S21 Chapter 3
+- id: combination-school
+  term:
+    en: combination
+    vi: tổ hợp
+  forms:
+    en: [combinations]
+  home: S21/03-combinations/02-cmb-formula
+  prerequisites: [k-permutation, school-subset]
+  mathlib: Finset.powersetCard
+- id: binomial-coefficient-school
+  term:
+    en: binomial coefficient
+    vi: hệ số nhị thức
+  forms:
+    en: [binomial coefficients]
+  home: S21/03-combinations/02-cmb-formula
+  prerequisites: [combination-school]
+  mathlib: Nat.choose
+- id: stars-and-bars
+  term:
+    en: stars and bars
+    vi: phương pháp chia kẹo
+  home: S21/03-combinations/05-cmb-stars
+  prerequisites: [binomial-coefficient-school]
+# S21 Chapter 4
+- id: pascal-triangle-school
+  term:
+    en: Pascal's triangle
+    vi: tam giác Pascal
+  home: S21/04-pascals-triangle/01-pas-rows
+  prerequisites: [binomial-coefficient-school]
+- id: pascals-rule
+  term:
+    en: Pascal's rule
+    vi: quy tắc Pascal
+  home: S21/04-pascals-triangle/02-pas-rule
+  prerequisites: [pascal-triangle-school]
+  mathlib: Nat.choose_succ_succ
+- id: grid-path
+  term:
+    en: lattice path
+    vi: đường đi trên lưới
+  forms:
+    en: [lattice paths]
+  home: S21/04-pascals-triangle/03-pas-paths
+  prerequisites: [binomial-coefficient-school]
+- id: hockey-stick-rule
+  term:
+    en: hockey stick identity
+    vi: đẳng thức cây gậy khúc côn cầu
+  home: S21/04-pascals-triangle/04-pas-patterns
+  prerequisites: [pascals-rule]
+  mathlib: Nat.sum_range_choose
+# S21 Chapter 5
+- id: binomial-theorem-school
+  term:
+    en: binomial theorem
+    vi: định lí nhị thức
+  home: S21/05-binomial-theorem/02-bnt-theorem
+  prerequisites: [binomial-coefficient-school, pascals-rule]
+  mathlib: add_pow
+- id: binomial-general-term
+  term:
+    en: general term
+    vi: số hạng tổng quát
+  home: S21/05-binomial-theorem/03-bnt-terms
+  prerequisites: [binomial-theorem-school]
+# S21 Chapter 6
+- id: complementary-counting
+  term:
+    en: complementary counting
+    vi: đếm phần bù
+  home: S21/06-complements-inclusion-exclusion/01-inx-complement
+  prerequisites: [addition-principle]
+- id: venn-diagram
+  term:
+    en: Venn diagram
+    vi: biểu đồ Venn
+  forms:
+    en: [Venn diagrams]
+  home: S21/06-complements-inclusion-exclusion/02-inx-two
+  prerequisites: [school-subset]
+- id: count-union
+  term:
+    en: union
+    vi: hợp
+  forms:
+    en: [unions]
+  home: S21/06-complements-inclusion-exclusion/02-inx-two
+  prerequisites: [venn-diagram]
+- id: count-intersection
+  term:
+    en: intersection
+    vi: giao
+  forms:
+    en: [intersections]
+  home: S21/06-complements-inclusion-exclusion/02-inx-two
+  prerequisites: [venn-diagram]
+- id: inclusion-exclusion-school
+  term:
+    en: inclusion-exclusion principle
+    vi: nguyên lí bao hàm và loại trừ
+  home: S21/06-complements-inclusion-exclusion/03-inx-three
+  prerequisites: [count-union, count-intersection]
+  mathlib: Finset.card_union_add_card_inter
+- id: derangement-school
+  term:
+    en: derangement
+    vi: hoán vị không điểm cố định
+  forms:
+    en: [derangements]
+  home: S21/06-complements-inclusion-exclusion/04-inx-derange
+  prerequisites: [inclusion-exclusion-school, n-factorial]
+  mathlib: numDerangements
+# S21 Chapter 7
+- id: sample-space-school
+  term:
+    en: sample space
+    vi: không gian mẫu
+  forms:
+    en: [sample spaces]
+  home: S21/07-equally-likely/01-eql-space
+  prerequisites: [equally-likely-outcomes]
+- id: event-school
+  term:
+    en: event
+    vi: biến cố
+  forms:
+    en: [events]
+  home: S21/07-equally-likely/01-eql-space
+  prerequisites: [sample-space-school, school-subset]
+- id: mutually-exclusive-events
+  term:
+    en: mutually exclusive
+    vi: xung khắc
+  home: S21/07-equally-likely/02-eql-rules
+  prerequisites: [event-school]
+- id: addition-rule-probability
+  term:
+    en: addition rule
+    vi: quy tắc cộng xác suất
+  home: S21/07-equally-likely/02-eql-rules
+  prerequisites: [mutually-exclusive-events, inclusion-exclusion-school]
+# S21 Chapter 8
+- id: conditional-probability-school
+  term:
+    en: conditional probability
+    vi: xác suất có điều kiện
+  forms:
+    en: [conditional probabilities]
+  home: S21/08-conditional-probability/02-cnd-definition
+  prerequisites: [event-school, probability-of-event]
+  mathlib: ProbabilityTheory.cond
+- id: multiplication-rule-probability
+  term:
+    en: multiplication rule
+    vi: quy tắc nhân xác suất
+  home: S21/08-conditional-probability/03-cnd-product
+  prerequisites: [conditional-probability-school, tree-diagram]
+  mathlib: ProbabilityTheory.cond_mul_eq_inter
+- id: total-probability-school
+  term:
+    en: law of total probability
+    vi: công thức xác suất toàn phần
+  home: S21/08-conditional-probability/04-cnd-total
+  prerequisites: [multiplication-rule-probability, addition-rule-probability]
+# S21 Chapter 9
+- id: independent-events-school
+  term:
+    en: independent
+    vi: độc lập
+  home: S21/09-independent-events/01-idp-definition
+  prerequisites: [conditional-probability-school]
+  mathlib: ProbabilityTheory.IndepSet
+- id: independent-trials
+  term:
+    en: independent trials
+    vi: các phép thử độc lập
+  home: S21/09-independent-events/03-idp-repeat
+  prerequisites: [independent-events-school, trial]
+# S21 Chapter 10
+- id: base-rate
+  term:
+    en: base rate
+    vi: tỉ lệ nền
+  forms:
+    en: [base rates]
+  home: S21/10-bayes-rule/01-bay-test
+  prerequisites: [probability-of-event]
+- id: false-positive
+  term:
+    en: false positive
+    vi: dương tính giả
+  forms:
+    en: [false positives]
+  home: S21/10-bayes-rule/01-bay-test
+  prerequisites: [conditional-probability-school]
+- id: test-sensitivity
+  term:
+    en: sensitivity
+    vi: độ nhạy
+  home: S21/10-bayes-rule/01-bay-test
+  prerequisites: [conditional-probability-school]
+- id: test-specificity
+  term:
+    en: specificity
+    vi: độ đặc hiệu
+  home: S21/10-bayes-rule/01-bay-test
+  prerequisites: [conditional-probability-school]
+- id: bayes-rule-school
+  term:
+    en: Bayes' rule
+    vi: công thức Bayes
+  home: S21/10-bayes-rule/02-bay-rule
+  prerequisites: [total-probability-school, multiplication-rule-probability]
+  mathlib: ProbabilityTheory.cond_eq_inv_mul_cond_mul
+# S21 Chapter 11
+- id: random-variable-school
+  term:
+    en: random variable
+    vi: biến ngẫu nhiên
+  forms:
+    en: [random variables]
+  home: S21/11-random-variables/01-rvr-numbers
+  prerequisites: [sample-space-school]
+- id: probability-distribution-school
+  term:
+    en: probability distribution
+    vi: phân phối xác suất
+  forms:
+    en: [probability distributions]
+  home: S21/11-random-variables/02-rvr-distribution
+  prerequisites: [random-variable-school]
+- id: linearity-of-expectation
+  term:
+    en: linearity of expectation
+    vi: tính tuyến tính của kì vọng
+  home: S21/11-random-variables/04-rvr-linearity
+  prerequisites: [expected-value, random-variable-school]
+- id: indicator-of-event
+  term:
+    en: indicator variable
+    vi: biến chỉ báo
+  forms:
+    en: [indicator variables]
+  home: S21/11-random-variables/04-rvr-linearity
+  prerequisites: [random-variable-school, event-school]
+- id: variance-school
+  term:
+    en: variance
+    vi: phương sai
+  home: S21/11-random-variables/05-rvr-spread
+  prerequisites: [expected-value, random-variable-school]
+- id: standard-deviation-school
+  term:
+    en: standard deviation
+    vi: độ lệch chuẩn
+  home: S21/11-random-variables/05-rvr-spread
+  prerequisites: [variance-school]
+# S21 Chapter 12
+- id: bernoulli-trial-school
+  term:
+    en: Bernoulli trial
+    vi: phép thử Bernoulli
+  forms:
+    en: [Bernoulli trials]
+  home: S21/12-binomial-distribution/01-bdi-trials
+  prerequisites: [independent-trials]
+- id: binomial-distribution-school
+  term:
+    en: binomial distribution
+    vi: phân phối nhị thức
+  forms:
+    en: [binomial distributions]
+  home: S21/12-binomial-distribution/02-bdi-formula
+  prerequisites: [bernoulli-trial-school, binomial-coefficient-school, probability-distribution-school]
+  mathlib: PMF.binomial

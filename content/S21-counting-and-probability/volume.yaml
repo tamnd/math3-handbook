@@ -1,0 +1,21 @@
+code: S21
+title: Counting and Probability
+slug: counting-and-probability
+level: high
+grades: [11, 12]
+budget: 320
+prerequisites: [S20]
+lean_lib: S21
+chapters:
+  - 01-multiplication-principle
+  - 02-permutations
+  - 03-combinations
+  - 04-pascals-triangle
+  - 05-binomial-theorem
+  - 06-complements-inclusion-exclusion
+  - 07-equally-likely
+  - 08-conditional-probability
+  - 09-independent-events
+  - 10-bayes-rule
+  - 11-random-variables
+  - 12-binomial-distribution
