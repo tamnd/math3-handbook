@@ -6320,6 +6320,30 @@
   prerequisites: [sine-of-angle, cosine-of-angle, tangent-of-angle]
 
 # S19 Chapter 2
+- id: special-angle
+  term:
+    en: special angle
+    vi: góc đặc biệt
+  forms:
+    en: [special angles]
+  home: S19/02-special-angles/01-spa-values
+  prerequisites: [sine-of-angle, cosine-of-angle, tangent-of-angle, equilateral-triangle]
+- id: exact-value
+  term:
+    en: exact value
+    vi: giá trị chính xác
+  forms:
+    en: [exact values]
+  home: S19/02-special-angles/02-spa-exact
+  prerequisites: [square-root, rationalize-denominator]
+- id: golden-triangle
+  term:
+    en: golden triangle
+    vi: tam giác vàng
+  forms:
+    en: [golden triangles]
+  home: S19/02-special-angles/04-spa-golden
+  prerequisites: [isosceles-triangle, similar-figures]
 
 # S19 Chapter 3
 
