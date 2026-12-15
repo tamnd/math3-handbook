@@ -1,0 +1,9 @@
+title: "Đường thẳng qua dữ liệu: biểu đồ phân tán và đường xu hướng"
+budget: 24
+concepts: [scatter-plot, trend-line]
+figures: [s14-trd-opening, s14-trd-patterns, s14-trd-groups, s14-trd-errors, s14-trd-plant]
+sources: [freedman2007, stigler1986, galton1886, legendre1805, gauss1809]
+source: content/S14-linear-functions/09-trend-lines/chapter.yaml
+source_hash: "83d6a559"
+translator: agent
+reviewed_by: ""
