@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P1-probability/07-joint-distributions/solutions.md
-source_hash: "7aca1573"
+source_hash: "a1245103"
 translator: agent
 reviewed_by: ""
 ---
@@ -142,7 +142,7 @@ Kết quả mô phỏng nằm trong phạm vi 2 độ lệch chuẩn, mỗi đ�
 :::
 
 ::: hint exr:jd-bertrand
-1. Với $\ell \in [0, 2]$: trong mô hình hai đầu mút $\mathbb{P}(L \le \ell) = \frac{2}{\pi} \arcsin \frac{\ell}{2}$; trong mô hình bán kính $1 - \sqrt{1 - \ell^2/4}$; trong mô hình trung điểm $\ell^2 / 4$. Tại $\ell = \sqrt 3$, các công thức này cho lại $\frac13$, $\frac12$ và $\frac14$.
+1. Với $\ell \in [0, 2]$: trong mô hình hai đầu mút $\mathbb{P}(L \le \ell) = \frac{2}{\pi} \arcsin \frac{\ell}{2}$; trong mô hình bán kính $1 - \sqrt{1 - \ell^2/4}$; trong mô hình trung điểm $\ell^2 / 4$. Tại $\ell = \sqrt 3$, các công thức này bằng $\frac23$, $\frac12$ và $\frac34$, và xác suất của một dây cung dài là $1 - \frac23 = \frac13$, $1 - \frac12 = \frac12$ và $1 - \frac34 = \frac14$.
 2. Jaynes đòi hỏi câu trả lời không thay đổi khi đường tròn được quay, co giãn hoặc dịch chuyển một chút so với các cọng rơm. Chỉ mô hình bán kính, với câu trả lời $\frac12$, thỏa mãn điều này, và thí nghiệm với cọng rơm của ông phù hợp với nó [@jaynes1973].
 3. Đếm các dây cung dài, và so sánh tỉ lệ với $\frac13$, $\frac12$ và $\frac14$ bằng độ lệch chuẩn $\sqrt{p(1-p)/n}$.
 :::

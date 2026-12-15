@@ -1,7 +1,7 @@
 ---
 title: Luật mạnh số lớn
 source: content/P1-probability/10-laws-of-large-numbers/04-lln-strong-law.md
-source_hash: "61bf04c7"
+source_hash: "d7fce458"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Chuỗi $\sum_n \frac{1}{n^2}$ hội tụ, nên $\sum_n \mathbb{P}(|\overline{X}
 Bất đẳng thức Chebyshev sẽ cho cận $\frac{\sigma^2}{n\varepsilon^2}$, và $\sum \frac1n$ phân kỳ. Mômen bậc bốn mua được thừa số $\frac1n$ làm cho chuỗi hội tụ. @fig:lln-borel-cantelli cho thấy cơ chế này trên một lượt: các thời điểm $n$ mà trung bình nằm ngoài dải $\mu \pm \varepsilon$ chỉ có hữu hạn.
 
 ::: figure fig:lln-borel-cantelli {fig=p1-borel-cantelli-strong width=1}
-Một lượt tung đồng xu cân đối, $n$ từ 1 đến 10000 trên thang lôga. (a) Tỉ lệ mặt ngửa, với dải $\frac12 \pm 0.02$. Các vạch màu nhấn dưới trục đánh dấu các thời điểm $n$ mà tỉ lệ nằm ngoài dải. Có 931 thời điểm như vậy, và thời điểm cuối cùng là $n = N = 1511$. (b) Hai cận cho xác suất tỉ lệ nằm ngoài dải tại thời điểm $n$, trên thang lôga. Cận Chebyshev $\frac{625}{n}$ (màu xám) có tổng vô hạn. Cận $\frac{3K}{\varepsilon^4 n^2}$ của chứng minh, với $K = \frac{1}{16}$ (màu nhấn), có tổng hữu hạn. Nó nhỏ hơn 1 từ $n = 1083$ trở đi, và nhỏ hơn cận thứ nhất từ $n = 1875$ trở đi.
+Một lượt tung đồng xu cân đối, $n$ từ 1 đến 10000 trên thang lôga. (a) Tỉ lệ mặt ngửa, với dải $\frac12 \pm 0.02$. Các vạch màu nhấn dưới trục đánh dấu các thời điểm $n$ mà tỉ lệ nằm ngoài dải. Có 931 thời điểm như vậy, và thời điểm cuối cùng là $n = N = 1511$. (b) Hai cận cho xác suất tỉ lệ nằm ngoài dải tại thời điểm $n$, trên thang lôga. Cận Chebyshev $\frac{625}{n}$ (màu xám) có tổng vô hạn. Cận $\frac{3K}{\varepsilon^4 n^2}$ của chứng minh, với $K = \frac{1}{16}$ (màu nhấn), có tổng hữu hạn. Nó nhỏ hơn 1 từ $n = 1083$ trở đi, và nhỏ hơn cận thứ nhất sau $n = 1875$, nơi hai cận bằng nhau.
 :::
 
 ## Tần suất

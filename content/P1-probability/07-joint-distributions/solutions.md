@@ -138,7 +138,7 @@ The simulation is within 2 standard deviations, $0.0005$ each, of this value. Ea
 :::
 
 ::: hint exr:jd-bertrand
-1. With $\ell \in [0, 2]$: in the model of the endpoints $\mathbb{P}(L \le \ell) = \frac{2}{\pi} \arcsin \frac{\ell}{2}$; in the model of the radius $1 - \sqrt{1 - \ell^2/4}$; in the model of the midpoint $\ell^2 / 4$. At $\ell = \sqrt 3$ these give back $\frac13$, $\frac12$ and $\frac14$.
+1. With $\ell \in [0, 2]$: in the model of the endpoints $\mathbb{P}(L \le \ell) = \frac{2}{\pi} \arcsin \frac{\ell}{2}$; in the model of the radius $1 - \sqrt{1 - \ell^2/4}$; in the model of the midpoint $\ell^2 / 4$. At $\ell = \sqrt 3$ these are $\frac23$, $\frac12$ and $\frac34$, and the probabilities of a long chord are $1 - \frac23 = \frac13$, $1 - \frac12 = \frac12$ and $1 - \frac34 = \frac14$.
 2. Jaynes asks that the answer does not change when the circle is turned, scaled or moved a little relative to the straws. Only the radius model, with the answer $\frac12$, passes, and his experiment with straws agreed with it [@jaynes1973].
 3. Count the long chords, and compare the fraction with $\frac13$, $\frac12$ and $\frac14$ by the standard deviation $\sqrt{p(1-p)/n}$.
 :::
