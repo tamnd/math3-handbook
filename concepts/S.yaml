@@ -1243,20 +1243,6 @@
     en: [hundredths]
   home: S6/01-tenths-and-hundredths/02-hundredths
   prerequisites: [tenth, fraction]
-# Chapter 8
-- id: metric-system
-  term:
-    en: metric system
-    vi: hệ mét
-    zh-CN: 公制
-    ja: メートル法
-  reading:
-    ja: めーとるほう
-  forms:
-    en: [metric systems]
-  home: S6/08-metric-system/01-metric-tens
-  prerequisites: [unit, measure, place-value, decimal]
-
 # Chapter 7
 - id: terminating-decimal
   term:
@@ -1282,6 +1268,20 @@
     en: [repeating decimals, recurring decimal, recurring decimals]
   home: S6/07-repeating-decimals/02-rep-one-third
   prerequisites: [decimal, fraction, terminating-decimal]
+# Chapter 8
+- id: metric-system
+  term:
+    en: metric system
+    vi: hệ mét
+    zh-CN: 公制
+    ja: メートル法
+  reading:
+    ja: めーとるほう
+  forms:
+    en: [metric systems]
+  home: S6/08-metric-system/01-metric-tens
+  prerequisites: [unit, measure, place-value, decimal]
+
 # S9 Ratio and Rate
 # Chapter 1
 - id: ratio
