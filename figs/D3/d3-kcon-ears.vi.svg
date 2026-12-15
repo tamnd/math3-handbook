@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="143.49pt" height="142.1pt" viewBox="0 0 143.49 142.1">
 <!-- figure d3-kcon-ears from figs/D3/d3-kcon-ears.py, function ears; fig:kcon-ears -->
-<metadata id="m3-figure">{"name": "d3-kcon-ears", "source": "figs/D3/d3-kcon-ears.py", "function": "ears", "labels": ["fig:kcon-ears"], "sha256": "99702d67704b4ff0d71366ed4df95138677f5e0334684e953bacccf7d924f8b3", "alt": "The Petersen graph: an outer pentagon 0 to 4, an inner five-pointed star 5 to 9, and five spokes. The outer pentagon is black and numbered 0. The other edges are colored in five colors and numbered 1 to 5: the path 0, 5, 7, 2 is 1, the path 1, 6, 8, 3 is 2, the path 4, 9, 7 is 3, the edge 9, 6 is 4 and the edge 8, 5 is 5."}</metadata>
+<metadata id="m3-figure">{"name": "d3-kcon-ears", "source": "figs/D3/d3-kcon-ears.py", "function": "ears", "labels": ["fig:kcon-ears"], "sha256": "b21960ea7111434a1b631de0632d13b9a40dab6ec8a5da6c27f64de72b431e71", "alt": "The Petersen graph: an outer pentagon 0 to 4, an inner five-pointed star 5 to 9, and five spokes. The outer pentagon is black and numbered 0. The other edges are colored in five colors and numbered 1 to 5: the path 0, 5, 7, 2 is 1, the path 1, 6, 8, 3 is 2, the path 4, 9, 7 is 3, the edge 9, 6 is 4 and the edge 8, 5 is 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

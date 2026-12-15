@@ -1,0 +1,9 @@
+title: "Cặp ghép trong đồ thị tổng quát: định lý Tutte và phân tích Gallai-Edmonds"
+budget: 30
+concepts: [maximum-matching, matching-number, odd-component, deficiency-of-graph, tutte-berge-formula, barrier-of-graph, factor-critical-graph, odd-ear-decomposition, gallai-edmonds-decomposition, alternating-tree, blossom, edge-cover]
+figures: [d3-gmat-opening, d3-gmat-odd-cycle, d3-gmat-tutte-proof, d3-gmat-barrier, d3-gmat-odd-ears, d3-gmat-gallai-edmonds, d3-gmat-alternating-tree, d3-gmat-blossom, d3-gmat-shrink, d3-gmat-edge-cover]
+sources: [tutte1947, berge1957, berge1958, gallai1959, gallai1964, edmonds1965, anderson1971, lovasz1972, micali1980, lovasz1986, diestel2017, west2001, schrijver2005]
+source: content/D3-graph-theory/02-general-matchings/chapter.yaml
+source_hash: "73a1a55b"
+translator: agent
+reviewed_by: ""

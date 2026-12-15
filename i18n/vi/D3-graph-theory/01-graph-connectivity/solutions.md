@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D3-graph-theory/01-graph-connectivity/solutions.md
-source_hash: "d29e1dae"
+source_hash: "ff895e4d"
 translator: agent
 reviewed_by: ""
 ---
@@ -120,9 +120,9 @@ Trong `Kappa`, biến `best` không bao giờ xuống dưới $k$. Đổi vòng 
 :::
 
 ::: solution exr:kcon-konig-menger
-Trong một đồ thị hai phía với hai phía $A$ và $B$, các đường đi $A$-$B$ là các cạnh. Các đường đi $A$-$B$ rời nhau tạo thành một cặp ghép, và một tập tách $A$ khỏi $B$ là một phủ đỉnh. Vậy phần thứ nhất của @thm:kcon-menger chính là định lý König.
+Trong một đồ thị hai phía với hai phía $A$ và $B$, các đường đi $A$-$B$ là các cạnh. Các đường đi $A$-$B$ rời nhau tạo thành một cặp ghép, và một tập tách $A$ khỏi $B$ là một phủ đỉnh. Vậy phần thứ nhất của @thm:kcon-menger chính là định lý Kőnig.
 
-Với định lý Hall, cho $C$ là một phủ đỉnh và $S = A \setminus C$. Khi đó $N(S) \subseteq C \cap B$, nên $\lvert C \rvert \ge \lvert A \rvert - \lvert S \rvert + \lvert N(S) \rvert \ge \lvert A \rvert$ dưới điều kiện Hall. Định lý König cho một cặp ghép có $\lvert A \rvert$ cạnh.
+Với định lý Hall, cho $C$ là một phủ đỉnh và $S = A \setminus C$. Khi đó $N(S) \subseteq C \cap B$, nên $\lvert C \rvert \ge \lvert A \rvert - \lvert S \rvert + \lvert N(S) \rvert \ge \lvert A \rvert$ dưới điều kiện Hall. Định lý Kőnig cho một cặp ghép có $\lvert A \rvert$ cạnh.
 :::
 
 ::: solution exr:kcon-goring-directed

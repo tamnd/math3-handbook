@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.94pt" height="86.1pt" viewBox="0 0 373.94 86.1">
 <!-- figure d3-kcon-augment from figs/D3/d3-kcon-augment.py, function augment; fig:kcon-augment -->
-<metadata id="m3-figure">{"name": "d3-kcon-augment", "source": "figs/D3/d3-kcon-augment.py", "function": "augment", "labels": ["fig:kcon-augment"], "sha256": "7dedc70e4a428ca0debb58126d2fd9cfa14684a42b2b4b60af6d41fcc5d86217", "alt": "Three drawings of six dots s, a, c, d, b, t with arrows. Left: the arrows s to a, s to c, a to b, a to d, c to b, b to t and d to t, with the path s, a, b, t thick. Middle: the residual graph, where the arrows of that path point backwards; the path s, c, b, a, d, t is thick and uses the arrow from b back to a. Right: two thick paths, s, a, d, t and s, c, b, t, and the arrow a to b is now thin."}</metadata>
+<metadata id="m3-figure">{"name": "d3-kcon-augment", "source": "figs/D3/d3-kcon-augment.py", "function": "augment", "labels": ["fig:kcon-augment"], "sha256": "3d0f0df23af4aaa58303deb3f56079edd9274217da3bc9d0114f57858ee31af4", "alt": "Three drawings of six dots s, a, c, d, b, t with arrows. Left: the arrows s to a, s to c, a to b, a to d, c to b, b to t and d to t, with the path s, a, b, t thick. Middle: the residual graph, where the arrows of that path point backwards; the path s, c, b, a, d, t is thick and uses the arrow from b back to a. Right: two thick paths, s, a, d, t and s, c, b, t, and the arrow a to b is now thin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

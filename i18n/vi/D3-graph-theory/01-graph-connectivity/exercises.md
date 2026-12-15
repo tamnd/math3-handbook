@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D3-graph-theory/01-graph-connectivity/exercises.md
-source_hash: "a359453e"
+source_hash: "5b564e21"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Cho $v_1, \dots, v_n$ là các đỉnh của một đồ thị $G$ không đầy
 :::
 
 ::: exercise exr:kcon-konig-menger {level=3}
-Suy ra định lý König (@thm:konig) từ phần thứ nhất của @thm:kcon-menger, và định lý Hall (@thm:hall) từ định lý König.
+Suy ra định lý Kőnig (@thm:konig) từ phần thứ nhất của @thm:kcon-menger, và định lý Hall (@thm:hall) từ định lý Kőnig.
 :::
 
 ::: exercise exr:kcon-goring-directed {level=4}

@@ -1,12 +1,12 @@
 ---
 title: Định lý Menger
 source: content/D3-graph-theory/01-graph-connectivity/05-kcon-menger.md
-source_hash: "c69872c5"
+source_hash: "0a75072b"
 translator: agent
 reviewed_by: ""
 ---
 
-Nhiều tuyến đường rời nhau giữa hai thị trấn buộc mọi tập thị trấn tách chúng phải lớn. Định lý Menger cho chiều ngược lại. Đó là định lý trung tâm của chương này, và các định lý König và Hall của D1 là những trường hợp riêng của nó.
+Nhiều tuyến đường rời nhau giữa hai thị trấn buộc mọi tập thị trấn tách chúng phải lớn. Định lý Menger cho chiều ngược lại. Đó là định lý trung tâm của chương này, và các định lý Kőnig và Hall của D1 là những trường hợp riêng của nó.
 
 ## Các đường đi rời nhau
 
