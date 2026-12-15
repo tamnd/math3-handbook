@@ -1,0 +1,9 @@
+key: laplace1812
+type: book
+authors: [Pierre-Simon Laplace]
+title: Théorie analytique des probabilités
+publisher: Courcier
+address: Paris
+year: 1812
+open: true
+note: In French. Extends the approximation of de Moivre to sums of many independent errors with a general law, the first form of the central limit theorem, and applies it to the method of least squares.

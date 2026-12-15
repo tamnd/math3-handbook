@@ -1,0 +1,9 @@
+key: esseen1942
+type: article
+authors: [Carl-Gustav Esseen]
+title: On the Liapounoff limit of error in the theory of probability
+journal: Arkiv för Matematik, Astronomi och Fysik
+volume: 28A
+pages: 1-19
+year: 1942
+note: Proves the bound of Berry independently, with the same order 1/sqrt(n), and gives a first value of the constant.

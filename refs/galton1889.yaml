@@ -1,0 +1,9 @@
+key: galton1889
+type: book
+authors: [Francis Galton]
+title: Natural Inheritance
+publisher: Macmillan
+address: London
+year: 1889
+open: true
+note: Describes the quincunx, a board of pins on which falling shot piles up in the shape of the normal curve, and uses it to explain the law of errors and regression.

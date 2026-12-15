@@ -562,3 +562,52 @@
     en: [Monte Carlo method]
   home: P1/10-laws-of-large-numbers/05-lln-monte-carlo
   prerequisites: [sample-mean, riemann-integral]
+# P1 Probability, Chapter 11
+- id: standardized-sum
+  term:
+    en: standardized sum
+    vi: tổng chuẩn hóa
+  forms:
+    en: [standardized sums]
+  home: P1/11-central-limit-theorem/01-clt-statement
+  prerequisites: [sample-mean, variance]
+- id: gumbel-distribution
+  term:
+    en: Gumbel law
+    vi: phân phối Gumbel
+  forms:
+    en: [Gumbel distribution]
+  home: P1/11-central-limit-theorem/02-clt-distribution
+  prerequisites: [convergence-in-distribution, exponential-distribution]
+- id: galton-board
+  term:
+    en: Galton board
+    vi: bảng Galton
+  forms:
+    en: [Galton boards, quincunx]
+  home: P1/11-central-limit-theorem/03-clt-de-moivre
+  prerequisites: [binomial-distribution]
+- id: continuity-correction
+  term:
+    en: continuity correction
+    vi: hiệu chỉnh liên tục
+  forms:
+    en: [continuity corrections]
+  home: P1/11-central-limit-theorem/07-clt-uses
+  prerequisites: [standardized-sum, normal-distribution]
+- id: standard-error
+  term:
+    en: standard error
+    vi: sai số chuẩn
+  forms:
+    en: [standard errors]
+  home: P1/11-central-limit-theorem/07-clt-uses
+  prerequisites: [sample-mean, variance]
+- id: confidence-interval
+  term:
+    en: confidence interval
+    vi: khoảng tin cậy
+  forms:
+    en: [confidence intervals]
+  home: P1/11-central-limit-theorem/07-clt-uses
+  prerequisites: [standardized-sum, sample-mean]

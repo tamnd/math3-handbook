@@ -1254,6 +1254,11 @@ symbols:
     meaning: the sample mean of the first n variables
     concept: sample-mean
     volume: P1
+  # P1 Probability, Chapter 11
+  - latex: 'Z_n'
+    meaning: the standardized sum (S_n - n mu) / (sigma sqrt n) of the first n variables
+    concept: standardized-sum
+    volume: P1
   # N2 Multivariable Calculus, Chapter 1
   - latex: 'd(. , .)'
     meaning: the Euclidean distance between two points of R^n, the norm of their difference

@@ -1,0 +1,10 @@
+key: lindeberg1922
+type: article
+authors: [Jarl Waldemar Lindeberg]
+title: Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung
+journal: Mathematische Zeitschrift
+volume: 15
+pages: 211-225
+year: 1922
+doi: 10.1007/BF01494395
+note: In German. Proves the central limit theorem for independent summands that need not have the same law, under the condition now named after Lindeberg, by replacing the summands with normal variables one at a time.

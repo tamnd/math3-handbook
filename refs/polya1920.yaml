@@ -1,0 +1,10 @@
+key: polya1920
+type: article
+authors: [George Pólya]
+title: Über den zentralen Grenzwertsatz der Wahrscheinlichkeitsrechnung und das Momentenproblem
+journal: Mathematische Zeitschrift
+volume: 8
+pages: 171-181
+year: 1920
+doi: 10.1007/BF01206525
+note: In German. Gives the theorem its name, the central limit theorem, and proves that convergence of distribution functions to a continuous limit is uniform.

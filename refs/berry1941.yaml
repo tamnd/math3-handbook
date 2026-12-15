@@ -1,0 +1,11 @@
+key: berry1941
+type: article
+authors: [Andrew C. Berry]
+title: The accuracy of the Gaussian approximation to the sum of independent variates
+journal: Transactions of the American Mathematical Society
+volume: 49
+pages: 122-136
+year: 1941
+doi: 10.1090/S0002-9947-1941-0003498-3
+open: true
+note: Bounds the distance between the distribution function of a standardized sum and the normal one by a constant times the third absolute moment divided by the square root of n.
