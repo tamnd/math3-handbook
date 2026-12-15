@@ -1,0 +1,9 @@
+key: bishop1967
+type: book
+authors: [Errett Bishop]
+last_names: [Bishop]
+title: Foundations of Constructive Analysis
+publisher: McGraw-Hill
+year: 1967
+open: false
+note: Analysis without the law of the excluded middle. It defines a set by the rule that constructs its members together with the relation of equality between them, the idea behind setoids in type theory.

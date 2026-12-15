@@ -2116,3 +2116,67 @@
     vi: định lý đầy đủ của Gödel
   home: F2/07-first-order-completeness/05-henk-completeness
   prerequisites: [model-existence-theorem, first-order-soundness, propositional-completeness]
+- id: set-as-predicate
+  term:
+    en: set as a predicate
+    vi: tập hợp như vị từ
+  forms:
+    en: [sets as predicates]
+  home: F4/08-sets-functions-quotients/01-sfq-sets
+  prerequisites: [set, predicate, function-type]
+- id: bundled-bijection
+  term:
+    en: bundled bijection
+    vi: song ánh đóng gói
+  forms:
+    en: [bundled bijections, equivalence of types]
+  home: F4/08-sets-functions-quotients/03-sfq-functions
+  prerequisites: [bijective, inverse-function, bundled-structure]
+- id: finset
+  term:
+    en: finset
+    vi: tập hữu hạn tường minh
+  forms:
+    en: [finsets]
+  home: F4/08-sets-functions-quotients/04-sfq-finite
+  prerequisites: [finite-set, set-as-predicate]
+- id: setoid
+  term:
+    en: setoid
+    vi: setoid
+  forms:
+    en: [setoids]
+  home: F4/08-sets-functions-quotients/06-sfq-quotients
+  prerequisites: [equivalence-relation, type-class]
+- id: quotient-type
+  term:
+    en: quotient type
+    vi: kiểu thương
+  forms:
+    en: [quotient types]
+  home: F4/08-sets-functions-quotients/06-sfq-quotients
+  prerequisites: [setoid, quotient-set, axiom]
+- id: quotient-lift
+  term:
+    en: quotient lift
+    vi: phép nâng qua thương
+  forms:
+    en: [quotient lifts]
+  home: F4/08-sets-functions-quotients/06-sfq-quotients
+  prerequisites: [quotient-type, function]
+- id: function-extensionality
+  term:
+    en: function extensionality
+    vi: tính ngoại diên của hàm
+  forms:
+    en: []
+  home: F4/08-sets-functions-quotients/07-sfq-extensionality
+  prerequisites: [function-type, definitional-equality, quotient-type]
+- id: propositional-extensionality
+  term:
+    en: propositional extensionality
+    vi: tính ngoại diên của mệnh đề
+  forms:
+    en: []
+  home: F4/08-sets-functions-quotients/07-sfq-extensionality
+  prerequisites: [propositions-as-types, axiom]

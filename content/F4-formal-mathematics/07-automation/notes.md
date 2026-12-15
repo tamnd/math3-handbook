@@ -12,7 +12,7 @@ Aesop is the work of Limperg and From, who call it a white-box best-first search
 
 ## Where it goes
 
-A1 solves systems of linear equations by elimination; Section 7.4 does the same for inequalities. The lemma of Farkas returns in C4, on optimization, where it gives the duality of linear programs. F8 proves that Presburger arithmetic is decidable by the elimination of quantifiers, and F5 proves that arithmetic with multiplication is not. Chapter 8 of this book shows the kernel that checks every proof that these tactics produce, and Chapters 9 to 11 use the tactics in larger proofs.
+A1 solves systems of linear equations by elimination; Section 7.4 does the same for inequalities. The lemma of Farkas returns in C4, on optimization, where it gives the duality of linear programs. F8 proves that Presburger arithmetic is decidable by the elimination of quantifiers, and F5 proves that arithmetic with multiplication is not. Section 3.7 showed the kernel that checks every proof that these tactics produce. Chapter 9 uses the tactics in a larger proof, and Chapter 10 in projects with many authors.
 
 ## Other books
 
