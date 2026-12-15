@@ -1,7 +1,7 @@
 ---
 title: "Đường thẳng song song và đường thẳng vuông góc"
 source: content/S14-linear-functions/05-parallel-perpendicular/index.md
-source_hash: "38a01dbf"
+source_hash: "ab59b6f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,4 +31,4 @@ Sau chương này, bạn có thể:
 
 ## Trước khi bắt đầu
 
-Từ Chương 2 đến Chương 4, bạn cần [[slope-of-line|hệ số góc]] của một đường thẳng, [[slope-intercept-form|dạng hệ số góc và tung độ gốc]] $y = mx + b$, và [[point-slope-form|dạng điểm và hệ số góc]] $y - y_1 = m(x - x_1)$. Từ S5, bạn cần số nghịch đảo của một phân số. Từ S12, bạn cần ba sự kiện hình học, mà ta nhắc lại bằng lời. Hai đường thẳng trong một mặt phẳng song song khi chúng không bao giờ gặp nhau, và vuông góc khi chúng gặp nhau theo một góc vuông (S12, Chương 1). Một phép quay quanh một điểm giữ nguyên độ dài và góc, và biến một hình thành một hình bằng nó (S12, Chương 4 và 5). Qua một điểm có đúng một đường thẳng vuông góc với một đường thẳng cho trước (S12, Chương 3).
+Từ Chương 2 đến Chương 4, bạn cần [[slope-of-line|hệ số góc]] của một đường thẳng, [[slope-intercept-form|dạng hệ số góc và tung độ gốc]] $y = mx + b$, và [[point-slope-form|dạng điểm và hệ số góc]] $y - y_1 = m(x - x_1)$. Từ S5, bạn cần số nghịch đảo của một phân số. Từ S12, bạn cần ba sự kiện hình học, mà ta nhắc lại bằng lời. Hai đường thẳng trong một mặt phẳng song song khi chúng không bao giờ gặp nhau, và vuông góc khi chúng gặp nhau theo một góc vuông (S12, Chương 1). Một phép quay quanh một điểm giữ nguyên độ dài và góc, và biến một hình thành một hình bằng nó (S12, Chương 4 và 5). Qua một điểm có đúng một đường thẳng vuông góc với một đường thẳng cho trước (S12, Chương 1 và 2).
