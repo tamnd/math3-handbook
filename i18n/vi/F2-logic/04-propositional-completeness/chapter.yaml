@@ -1,0 +1,9 @@
+title: "Tính đúng đắn và tính đầy đủ của logic mệnh đề"
+budget: 30
+concepts: [propositional-soundness, consistent-set, maximal-consistent-set, lindenbaum-lemma, propositional-completeness, finitely-satisfiable, propositional-compactness, string-tree, konig-lemma]
+figures: [f2-psc-opening, f2-psc-countermodel, f2-psc-three-valued, f2-psc-lindenbaum, f2-psc-truth-lemma, f2-psc-binary-tree, f2-psc-partial-assignments, f2-psc-tiles]
+sources: [post1921, craig1957, debruijn1951, vandalen2013, enderton2001]
+source: content/F2-logic/04-propositional-completeness/chapter.yaml
+source_hash: "3b6854f7"
+translator: agent
+reviewed_by: ""

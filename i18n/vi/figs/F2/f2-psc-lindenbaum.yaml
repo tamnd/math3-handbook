@@ -1,0 +1,9 @@
+# The labels of figs/F2/f2-psc-lindenbaum.py in Vietnamese.
+'list': 'danh sách'
+'step': 'bước'
+'skipped': 'bỏ qua'
+'$\text{with } \neg p\text{: } \bot$': '$\text{với } \neg p\text{: } \bot$'
+'added': 'thêm vào'
+'$\text{in } \Gamma_1 \text{ already}$': '$\text{đã có trong } \Gamma_1$'
+'$\text{with } q\text{: } \bot$': '$\text{với } q\text{: } \bot$'
+'$\text{with } q, \neg p\text{: } \bot$': '$\text{với } q, \neg p\text{: } \bot$'
