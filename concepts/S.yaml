@@ -1201,6 +1201,30 @@
   home: S4/06-long-division/02-ldiv-written
   prerequisites: [quotient, divisor, dividend, place-value, subtraction]
 
+# Chapter 7
+- id: brackets
+  term:
+    en: brackets
+    vi: dấu ngoặc
+    zh-CN: 括号
+    ja: 括弧
+  reading:
+    ja: かっこ
+  forms:
+    en: [bracket, round brackets, parentheses]
+  home: S4/07-which-comes-first/02-ord-brackets
+  prerequisites: [addition, multiplication]
+- id: order-of-operations
+  term:
+    en: order of operations
+    vi: thứ tự thực hiện phép tính
+    zh-CN: 运算顺序
+    ja: 計算の順序
+  reading:
+    ja: けいさんのじゅんじょ
+  home: S4/07-which-comes-first/03-ord-rules
+  prerequisites: [addition, subtraction, multiplication, division, brackets]
+
 # Chapter 9
 - id: prime-number
   term:
