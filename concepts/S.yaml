@@ -1006,6 +1006,16 @@
   home: S3/01-equal-groups/03-count-the-groups
   prerequisites: [multiplication]
 
+# Chapter 2
+- id: array
+  term:
+    en: array
+    vi: mảng
+  forms:
+    en: [arrays]
+  home: S3/02-arrays/01-rows-and-columns
+  prerequisites: [equal-groups, multiplication]
+
 # S5 Fractions
 - id: equal-parts
   term:

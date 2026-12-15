@@ -1,0 +1,5 @@
+title: "Rows and columns: arrays"
+budget: 14
+concepts: [array]
+figures: [s3-arr-opening, s3-arr-rows, s3-arr-count, s3-arr-build, s3-arr-game, s3-arr-grid, s3-arr-practice]
+sources: [vandewalle2019, shen1999, hart2011]
