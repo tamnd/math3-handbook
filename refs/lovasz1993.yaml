@@ -1,0 +1,10 @@
+key: lovasz1993
+type: book
+authors: [László Lovász]
+title: Combinatorial Problems and Exercises
+edition: 2
+publisher: North-Holland
+address: Amsterdam
+year: 1993
+open: false
+note: Exercise 5.17 is the theorem of T. Gallai that the vertices of every graph split into two sets, each of which induces a subgraph with all degrees even. Checked through the citation in Balister, Powierski, Scott and Tan, Random Structures and Algorithms 2022.

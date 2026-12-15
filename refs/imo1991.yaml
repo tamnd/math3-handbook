@@ -1,0 +1,10 @@
+key: imo1991
+type: web
+authors: [International Mathematical Olympiad]
+title: "32nd International Mathematical Olympiad, Sigtuna 1991: the problems"
+publisher: International Mathematical Olympiad
+year: 1991
+url: https://www.imo-official.org/assets/documents/problems/1991/1991_eng.pdf
+accessed: 2026-12-15
+open: true
+note: The official problems in English. Problem 4, the first problem of the second day, asks to label the k edges of a connected graph by 1 to k so that at each vertex on two or more edges the labels have greatest common divisor 1.

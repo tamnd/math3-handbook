@@ -1,0 +1,10 @@
+key: camion1959
+type: article
+authors: [Paul Camion]
+title: "Chemins et circuits hamiltoniens des graphes complets"
+journal: Comptes Rendus Hebdomadaires des Séances de l'Académie des Sciences (Paris)
+volume: 249
+year: 1959
+pages: 2151-2152
+open: true
+note: Proves that a tournament has a directed cycle through all its vertices exactly when each vertex can reach each other vertex.

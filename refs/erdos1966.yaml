@@ -1,0 +1,11 @@
+key: erdos1966
+type: article
+authors: [P. Erdős, A. Rényi, V. T. Sós]
+title: "On a problem of graph theory"
+journal: Studia Scientiarum Mathematicarum Hungarica
+volume: 1
+year: 1966
+pages: 215-235
+url: https://www.renyi.hu/~p_erdos/1966-06.pdf
+open: true
+note: Theorem 6 is the friendship theorem. If every two vertices of a finite graph have exactly one common neighbour, then the graph is a set of triangles with one common vertex.

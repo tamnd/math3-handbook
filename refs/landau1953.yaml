@@ -1,0 +1,12 @@
+key: landau1953
+type: article
+authors: [H. G. Landau]
+title: "On dominance relations and the structure of animal societies: III. The condition for a score structure"
+journal: Bulletin of Mathematical Biophysics
+volume: 15
+number: 2
+year: 1953
+pages: 143-148
+doi: 10.1007/BF02476378
+open: false
+note: Finds which sequences of integers are the scores of a tournament, and proves that every tournament has a member that beats each other member directly or through one intermediate member.
