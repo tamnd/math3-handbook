@@ -1,0 +1,9 @@
+title: "Nhân một số lớn với một số nhỏ"
+budget: 14
+concepts: []
+figures: [s3-bts-opening, s3-bts-tens, s3-bts-split, s3-bts-grid, s3-bts-carry, s3-bts-game, s3-bts-line, s3-bts-practice]
+sources: [vandewalle2019, sigler2002]
+source: content/S3-multiplying-and-dividing/08-big-times-small/chapter.yaml
+source_hash: "3d2e2324"
+translator: agent
+reviewed_by: ""
