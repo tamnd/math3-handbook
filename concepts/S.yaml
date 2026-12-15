@@ -923,6 +923,44 @@
   home: S2/10-coins-and-notes/04-change
   prerequisites: [coin, subtraction]
 
+# Chapter 11
+- id: minute
+  term:
+    en: minute
+    vi: phút
+  forms:
+    en: [minutes]
+  home: S2/11-what-time/01-minutes-and-hours
+  prerequisites: [minute-hand]
+- id: hour
+  term:
+    en: hour
+    vi: giờ
+  forms:
+    en: [hours]
+  home: S2/11-what-time/01-minutes-and-hours
+  prerequisites: [minute, hour-hand]
+- id: quarter-past
+  term:
+    en: quarter past
+    vi: giờ mười lăm phút
+  home: S2/11-what-time/02-quarter-hours
+  prerequisites: [half-past, minute]
+- id: quarter-to
+  term:
+    en: quarter to
+    vi: kém mười lăm phút
+  home: S2/11-what-time/02-quarter-hours
+  prerequisites: [quarter-past]
+- id: week
+  term:
+    en: week
+    vi: tuần
+  forms:
+    en: [weeks]
+  home: S2/11-what-time/05-days-and-weeks
+  prerequisites: []
+
 # S5 Fractions
 - id: equal-parts
   term:
