@@ -15,18 +15,18 @@ Hãy đọc một mệnh đề có các lượng từ lồng nhau từ trái san
 ::: example ex:quant-order-integers (Hai thứ tự trên các số nguyên)
 Cho $P(x, y)$ là “$x < y$” trên các cặp số nguyên.
 
-1. $\forall x \in \mathbb{Z}, \; \exists y \in \mathbb{Z}, \; x < y$. Với mỗi số nguyên $x$, mệnh đề $\exists y, \; x < y$ đúng, với phần tử chứng $y = x + 1$. Vậy cả mệnh đề là đúng: mỗi số nguyên đều có một số nguyên lớn hơn nó.
+1. $\forall x \in \mathbb{Z}, \; \exists y \in \mathbb{Z}, \; x < y$. Với mỗi số nguyên $x$, mệnh đề $\exists y, \; x < y$ đúng, với nhân chứng $y = x + 1$. Vậy cả mệnh đề là đúng: mỗi số nguyên đều có một số nguyên lớn hơn nó.
 2. $\exists y \in \mathbb{Z}, \; \forall x \in \mathbb{Z}, \; x < y$. Mệnh đề này nói rằng có một số nguyên $y$ lớn hơn mọi số nguyên. Nó sai. Với mỗi $y$, mệnh đề $\forall x, \; x < y$ không đúng, với phản ví dụ $x = y$.
 :::
 
-Hai mệnh đề có cùng các lượng từ và cùng vị từ. Chỉ có thứ tự là khác, và một mệnh đề đúng còn mệnh đề kia sai. Ở mục 1, phần tử chứng $y = x + 1$ phụ thuộc vào $x$: mỗi $x$ có $y$ riêng của nó. Ở mục 2, một $y$ phải dùng được cho mọi $x$ cùng một lúc. Đó là sự khác nhau giữa người quản lý và người dọn phòng.
+Hai mệnh đề có cùng các lượng từ và cùng vị từ. Chỉ có thứ tự là khác, và một mệnh đề đúng còn mệnh đề kia sai. Ở mục 1, nhân chứng $y = x + 1$ phụ thuộc vào $x$: mỗi $x$ có $y$ riêng của nó. Ở mục 2, một $y$ phải dùng được cho mọi $x$ cùng một lúc. Đó là sự khác nhau giữa người quản lý và người dọn phòng.
 
 ## Một hình vẽ trên lưới
 
 Trên một miền nhỏ, bạn có thể nhìn thấy sự khác nhau. Cho cả hai chữ chạy qua các số từ 1 đến 5, và vẽ một chấm tại điểm $(x, y)$ của một lưới khi $P(x, y)$ đúng. Khi đó $\forall x \, \exists y \, P(x, y)$ nói rằng mỗi cột có ít nhất một chấm. Mệnh đề $\exists y \, \forall x \, P(x, y)$ nói rằng có một hàng đầy chấm. @fig:quant-quantifier-grid cho thấy hai kiểu hình.
 
 ::: figure fig:quant-quantifier-grid {fig=f1-quantifier-grid width=0.9}
-Hai vị từ trên các cặp số từ 1 đến 5, với một chấm ở chỗ vị từ đúng. (a) Với $x + y = 6$, mỗi cột có một chấm, nên $\forall x \, \exists y$ đúng, nhưng không hàng nào đầy, nên $\exists y \, \forall x$ sai. (b) Với $x \le y$, hàng trên cùng đầy, nên $\exists y \, \forall x$ đúng, với phần tử chứng $y = 5$, và khi đó mỗi cột cũng có một chấm.
+Hai vị từ trên các cặp số từ 1 đến 5, với một chấm ở chỗ vị từ đúng. (a) Với $x + y = 6$, mỗi cột có một chấm, nên $\forall x \, \exists y$ đúng, nhưng không hàng nào đầy, nên $\exists y \, \forall x$ sai. (b) Với $x \le y$, hàng trên cùng đầy, nên $\exists y \, \forall x$ đúng, với nhân chứng $y = 5$, và khi đó mỗi cột cũng có một chấm.
 :::
 
 Một hàng đầy cho một chấm ở mỗi cột. Vậy “có một hàng đầy” kéo theo “mỗi cột có một chấm”. Điều này đúng với mọi vị từ, không chỉ trên một lưới.
@@ -36,7 +36,7 @@ Cho $P(x, y)$ là một vị từ có hai chữ. Nếu $\exists y \, \forall x \
 :::
 
 ::: proof
-Giả sử $\exists y \, \forall x \, P(x, y)$ đúng. Khi đó có một đối tượng $b$ sao cho $P(x, b)$ đúng với mỗi $x$. Bây giờ cho $a$ là một đối tượng tùy ý của miền của $x$. Khi đó $P(a, b)$ đúng, nên $b$ là một phần tử chứng cho $\exists y \, P(a, y)$. Vì $a$ tùy ý, $\forall x \, \exists y \, P(x, y)$ đúng.
+Giả sử $\exists y \, \forall x \, P(x, y)$ đúng. Khi đó có một đối tượng $b$ sao cho $P(x, b)$ đúng với mỗi $x$. Bây giờ cho $a$ là một đối tượng tùy ý của miền của $x$. Khi đó $P(a, b)$ đúng, nên $b$ là một nhân chứng cho $\exists y \, P(a, y)$. Vì $a$ tùy ý, $\forall x \, \exists y \, P(x, y)$ đúng.
 :::
 
 Chiều ngược lại sai. Vị từ $x + y = 6$ ở @fig:quant-quantifier-grid là một phản ví dụ, và $x < y$ trên $\mathbb{Z}$ ở @ex:quant-order-integers cũng vậy. Một khách sạn có thể có một thẻ cho mỗi cửa mà không có thẻ vạn năng nào.

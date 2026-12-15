@@ -39,7 +39,7 @@ Quy tắc đổi lượng từ. Dấu $\neg$ di chuyển sang phải, mỗi lầ
 Một phủ định chỉ có ích khi bạn đọc được nó. Hãy đẩy chữ “không” vào trong xa hết mức có thể, rồi nói kết quả bằng lời thường.
 
 ::: example ex:quant-negate-words (Phủ định các mệnh đề về số)
-1. “Mỗi số nguyên tố đều là số lẻ.” Bằng ký hiệu: $\forall n, \; n \text{ nguyên tố} \Rightarrow n \text{ lẻ}$. Phủ định là $\exists n, \; \neg(n \text{ nguyên tố} \Rightarrow n \text{ lẻ})$. Theo @ex:stmt-negate-implication, phủ định của một phép kéo theo là “giả thiết và không kết luận”. Vậy phủ định là $\exists n, \; n \text{ nguyên tố} \wedge n \text{ chẵn}$: “có một số nguyên tố là số chẵn”. Phủ định này đúng, và 2 là phần tử chứng của nó. Vậy mệnh đề ban đầu sai.
+1. “Mỗi số nguyên tố đều là số lẻ.” Bằng ký hiệu: $\forall n, \; n \text{ nguyên tố} \Rightarrow n \text{ lẻ}$. Phủ định là $\exists n, \; \neg(n \text{ nguyên tố} \Rightarrow n \text{ lẻ})$. Theo @ex:stmt-negate-implication, phủ định của một phép kéo theo là “giả thiết và không kết luận”. Vậy phủ định là $\exists n, \; n \text{ nguyên tố} \wedge n \text{ chẵn}$: “có một số nguyên tố là số chẵn”. Phủ định này đúng, và 2 là nhân chứng của nó. Vậy mệnh đề ban đầu sai.
 2. “Có một số tự nhiên lớn nhất.” Bằng ký hiệu: $\exists m \in \mathbb{N}, \; \forall n \in \mathbb{N}, \; n \le m$. Phủ định là $\forall m \in \mathbb{N}, \; \exists n \in \mathbb{N}, \; n > m$: “với mỗi số tự nhiên, có một số tự nhiên lớn hơn nó”. Phủ định này đúng: với mỗi $m$, số $m + 1$ lớn hơn $m$.
 3. “Mỗi số thực $x > 0$ đều có một căn bậc hai trong $\mathbb{Q}$.” Phủ định là “có một số thực $x > 0$ không có căn bậc hai nào trong $\mathbb{Q}$”. Chương 3 chứng minh rằng $x = 2$ là một số như vậy.
 :::
@@ -60,6 +60,6 @@ Phủ định của “với mỗi $\varepsilon > 0$, $P(\varepsilon)$” là �
 
 ::: check chk:quant-negation
 1. Hãy phủ định mỗi mệnh đề, và đẩy chữ “không” vào trong xa hết mức có thể. (a) $\forall x \in \mathbb{R}, \; x^2 > 0$. (b) $\exists n \in \mathbb{N}, \; n^2 = 2n$. (c) $\forall x > 0, \; \exists y > 0, \; y < x$.
-2. Với mỗi mệnh đề ở câu 1, mệnh đề đó hay phủ định của nó là mệnh đề đúng? Hãy đưa ra một phần tử chứng hoặc một phản ví dụ.
+2. Với mỗi mệnh đề ở câu 1, mệnh đề đó hay phủ định của nó là mệnh đề đúng? Hãy đưa ra một nhân chứng hoặc một phản ví dụ.
 3. Hãy phủ định câu “mỗi học sinh trong lớp đều đã đọc ít nhất một cuốn sách của Tolstoy”, bằng lời thường.
 :::

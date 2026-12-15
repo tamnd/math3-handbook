@@ -63,7 +63,7 @@ Ta thường viết tắt các mệnh đề như vậy. Ta viết $\forall x > 0
 
 Các định nghĩa cho bạn biết một chứng minh của mỗi loại mệnh đề phải làm gì.
 
-1. Để chứng minh $\exists x \, P(x)$, hãy tìm một đối tượng $a$ của miền và chỉ ra rằng $P(a)$ đúng. Ta gọi $a$ là một phần tử chứng. Với $\exists n \in \mathbb{N}, \; n^2 = 49$, phần tử chứng là 7.
+1. Để chứng minh $\exists x \, P(x)$, hãy tìm một đối tượng $a$ của miền và chỉ ra rằng $P(a)$ đúng. Ta gọi $a$ là một nhân chứng. Với $\exists n \in \mathbb{N}, \; n^2 = 49$, nhân chứng là 7.
 2. Để chứng minh $\forall x \, P(x)$ trên một miền vô hạn, bạn không thể kiểm tra từng đối tượng một. Bạn lấy một đối tượng $a$ tùy ý của miền, nghĩa là một đối tượng mà về nó bạn không giả sử gì ngoài việc nó thuộc miền. Sau đó bạn chứng minh $P(a)$ bằng những lý lẽ đúng với mọi $a$ như vậy. Mục 4 của @ex:quant-number-statements là một chứng minh loại này.
 3. Để chỉ ra rằng $\forall x \, P(x)$ sai, hãy đưa ra một đối tượng $a$ mà $P(a)$ sai. Một $a$ như vậy là một phản ví dụ, như trong đại số ở trường phổ thông. Mục 5 của @ex:quant-number-statements đã dùng phản ví dụ $\tfrac12$.
 4. Để chỉ ra rằng $\exists x \, P(x)$ sai, bạn phải chỉ ra rằng $P(a)$ sai với mỗi $a$. Đây là một mệnh đề có “với mọi”, và @sec:negating-quantifiers giải thích vì sao.

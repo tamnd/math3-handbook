@@ -14,7 +14,7 @@ $$ \exists x \, \bigl( P(x) \wedge \forall y \, (P(y) \Rightarrow y = x) \bigr) 
 Nó đúng khi tập chân lý của $P$ có đúng một đối tượng. Ta gọi mệnh đề này là sự **tồn tại duy nhất** của một $x$ sao cho $P(x)$.
 :::
 
-Định nghĩa có hai phần. Phần tử chứng $x$ có tính chất $P$, và mỗi $y$ có tính chất $P$ đều bằng $x$. Vậy có một đối tượng có tính chất đó, và không có đối tượng thứ hai. @fig:quant-unique-point cho thấy ba trường hợp có thể xảy ra với một tập chân lý: không có đối tượng nào, có đúng một đối tượng, và có nhiều hơn một.
+Định nghĩa có hai phần. Nhân chứng $x$ có tính chất $P$, và mỗi $y$ có tính chất $P$ đều bằng $x$. Vậy có một đối tượng có tính chất đó, và không có đối tượng thứ hai. @fig:quant-unique-point cho thấy ba trường hợp có thể xảy ra với một tập chân lý: không có đối tượng nào, có đúng một đối tượng, và có nhiều hơn một.
 
 ::: figure fig:quant-unique-point {fig=f1-unique-point width=1}
 Ba vị từ trên trục số, với tập chân lý của chúng được đánh dấu. (a) $x^2 = -1$: không có điểm nào, nên $\exists$ và $\exists!$ đều sai. (b) $2x + 1 = 7$: đúng một điểm, nên $\exists!$ đúng. (c) $x^2 = 4$: hai điểm, nên $\exists$ đúng còn $\exists!$ sai.

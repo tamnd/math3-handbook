@@ -15,22 +15,22 @@ reviewed_by: ""
 :::
 
 ::: answer chk:quant-for-all-exists
-1. (a) Đúng: $n + 1 > n$ với mỗi $n$. (b) Sai: $1^2 = 1$ và $2^2 = 4$, còn bình phương của các số nguyên khác bằng 0 hoặc ít nhất là 4. (c) Sai: với $x = \tfrac12$ ta có $x^3 = \tfrac18 < \tfrac12$. (d) Đúng, với phần tử chứng $x = \tfrac23$.
-2. $P(1) \vee P(2) \vee P(3) \vee P(4)$, trong đó $P(x)$ là “$x^2 = x + 2$”. Các mệnh đề là $1 = 3$, $4 = 4$, $9 = 5$ và $16 = 6$. Mệnh đề thứ hai đúng, nên phép “hoặc” đúng, với phần tử chứng 2.
+1. (a) Đúng: $n + 1 > n$ với mỗi $n$. (b) Sai: $1^2 = 1$ và $2^2 = 4$, còn bình phương của các số nguyên khác bằng 0 hoặc ít nhất là 4. (c) Sai: với $x = \tfrac12$ ta có $x^3 = \tfrac18 < \tfrac12$. (d) Đúng, với nhân chứng $x = \tfrac23$.
+2. $P(1) \vee P(2) \vee P(3) \vee P(4)$, trong đó $P(x)$ là “$x^2 = x + 2$”. Các mệnh đề là $1 = 3$, $4 = 4$, $9 = 5$ và $16 = 6$. Mệnh đề thứ hai đúng, nên phép “hoặc” đúng, với nhân chứng 2.
 3. $\forall n \in \mathbb{Z}, \; n \text{ lẻ} \Rightarrow n^2 \text{ lẻ}$.
 4. Chữ $y$ bị ràng buộc, còn $x$ thì không. Câu này nói $x + y > y$ với mỗi số thực $y$, tức là $x > 0$. Vậy câu này đúng với các số thực $x > 0$, và chỉ với các số đó.
 :::
 
 ::: answer chk:quant-negation
 1. (a) $\exists x \in \mathbb{R}, \; x^2 \le 0$. (b) $\forall n \in \mathbb{N}, \; n^2 \ne 2n$. (c) $\exists x > 0, \; \forall y > 0, \; y \ge x$.
-2. (a) Phủ định đúng, với phần tử chứng $x = 0$. (b) Mệnh đề đã cho đúng, với phần tử chứng $n = 2$ (hoặc $n = 0$). (c) Mệnh đề đã cho đúng: với $x > 0$, Người chứng minh đáp lại bằng $y = \tfrac{x}{2}$.
+2. (a) Phủ định đúng, với nhân chứng $x = 0$. (b) Mệnh đề đã cho đúng, với nhân chứng $n = 2$ (hoặc $n = 0$). (c) Mệnh đề đã cho đúng: với $x > 0$, Người chứng minh đáp lại bằng $y = \tfrac{x}{2}$.
 3. “Có một học sinh trong lớp chưa đọc cuốn sách nào của Tolstoy.”
 :::
 
 ::: answer chk:quant-nested
-1. (a) Đúng, với phần tử chứng $x = 0$. (b) Sai: với $y = 0$ không có số tự nhiên $x < 0$ nào. (c) Đúng: Người chứng minh đáp lại bằng $y = x^2$. (d) Sai: một $y$ không thể vừa bằng $0^2$ vừa bằng $1^2$.
+1. (a) Đúng, với nhân chứng $x = 0$. (b) Sai: với $y = 0$ không có số tự nhiên $x < 0$ nào. (c) Đúng: Người chứng minh đáp lại bằng $y = x^2$. (d) Sai: một $y$ không thể vừa bằng $0^2$ vừa bằng $1^2$.
 2. Ta cần $\tfrac1n < 0.003$, tức là $n > 333.3\ldots$ Vậy $N = 334$ thắng.
-3. $\exists x \in \mathbb{R}, \; \forall y \in \mathbb{R}, \; y^2 \ne x$. Phủ định đúng: $x = -1$ là một phần tử chứng, vì không có bình phương nào của một số thực là số âm.
+3. $\exists x \in \mathbb{R}, \; \forall y \in \mathbb{R}, \; y^2 \ne x$. Phủ định đúng: $x = -1$ là một nhân chứng, vì không có bình phương nào của một số thực là số âm.
 :::
 
 ::: answer chk:quant-unique
@@ -41,7 +41,7 @@ reviewed_by: ""
 
 ::: answer chk:quant-lean
 1. $\forall x \in \mathbb{Z}, \; \exists y \in \mathbb{Z}, \; y > x$. Nó đúng: Người chứng minh đáp lại bằng $y = x + 1$.
-2. Phần tử chứng là 4.
+2. Nhân chứng là 4.
 3. `∀ n, ∃ m, n < m`.
 :::
 
@@ -50,10 +50,10 @@ reviewed_by: ""
 ::: solution exr:quant-truth-values
 1. Đúng: một bình phương không bao giờ âm.
 2. Sai: $n + 5 \ge 5 > 2$ với mỗi số tự nhiên $n$.
-3. Đúng, với phần tử chứng $x = -3$.
+3. Đúng, với nhân chứng $x = -3$.
 4. Đúng: $x^2 \ge 0$, nên $x^2 + 1 \ge 1 > 0$.
 5. Đúng: $n^2 + n = n(n + 1)$, và một trong hai số liên tiếp là số chẵn.
-6. Đúng, với phần tử chứng $x = \tfrac32$.
+6. Đúng, với nhân chứng $x = \tfrac32$.
 7. Sai, với phản ví dụ $x = -1$: $|-1| = 1 \ne -1$.
 :::
 
@@ -86,32 +86,32 @@ reviewed_by: ""
 
 ::: solution exr:quant-lean-read
 1. Bốn mệnh đề là $\exists n \in \mathbb{N}, \; n + n = 10$; $\forall n \in \mathbb{N}, \; 0 + n = n$; mệnh đề $7 \cdot 0 = 0$ trong $\mathbb{Z}$, với giả thiết $\forall x \in \mathbb{Z}, \; x \cdot 0 = 0$; và $\exists n \in \mathbb{N}, \; n \cdot n = 10$.
-2. Phần tử chứng của dòng thứ nhất là 5. Trong dòng thứ ba, `h` được áp dụng cho số nguyên 7. Phần tử chứng của dòng cuối là 3.
-3. Lean bác bỏ dòng cuối, vì $3 \cdot 3 = 9 \ne 10$. Không phần tử chứng nào khác thỏa mãn: $3^2 = 9 < 10 < 16 = 4^2$, nên không có số tự nhiên nào có bình phương bằng 10, và mệnh đề sai.
+2. Nhân chứng của dòng thứ nhất là 5. Trong dòng thứ ba, `h` được áp dụng cho số nguyên 7. Nhân chứng của dòng cuối là 3.
+3. Lean bác bỏ dòng cuối, vì $3 \cdot 3 = 9 \ne 10$. Không nhân chứng nào khác thỏa mãn: $3^2 = 9 < 10 < 16 = 4^2$, nên không có số tự nhiên nào có bình phương bằng 10, và mệnh đề sai.
 :::
 
 ::: solution exr:quant-nested-truth
 1. Đúng. Người chứng minh đáp lại bằng $y = x + 1$.
-2. Đúng, với phần tử chứng $x = 0$: mỗi số tự nhiên đều lớn hơn hoặc bằng 0.
+2. Đúng, với nhân chứng $x = 0$: mỗi số tự nhiên đều lớn hơn hoặc bằng 0.
 3. Sai. Với mỗi $x$, Người hoài nghi đáp lại bằng $y = x - 1$, và $x - 1 \ge x$ sai.
 4. Đúng. Với $x < y$, Người chứng minh đáp lại bằng $z = \frac{x + y}{2}$, một số hữu tỉ nằm giữa $x$ và $y$.
 5. Đúng. Nếu $x$ chẵn, $x = 2y$ với một số nguyên $y$. Nếu $x$ lẻ, $x - 1$ chẵn, nên $x = 2y + 1$ với một số nguyên $y$.
 6. Đúng. Với $x \ne 0$, Người chứng minh đáp lại bằng $y = \frac1x$, một số hữu tỉ.
 7. Sai. Người hoài nghi chọn $x = 2$. Khi đó $xy = 2y$ là số chẵn với mỗi số nguyên $y$, nên $xy \ne 1$.
-8. Đúng, với phần tử chứng $x = 1$: $1 \cdot y = y$ với mỗi $y$.
+8. Đúng, với nhân chứng $x = 1$: $1 \cdot y = y$ với mỗi $y$.
 :::
 
 ::: solution exr:quant-negate-nested
 1. $\exists x \in \mathbb{R}, \; \forall y \in \mathbb{R}, \; x + y \ne 1$. Mệnh đề đã cho đúng: Người chứng minh đáp lại bằng $y = 1 - x$.
 2. $\forall M \in \mathbb{R}, \; \exists n \in \mathbb{N}, \; n > M$. Phủ định đúng: với mỗi $M$, có một số tự nhiên lớn hơn $M$. Vậy các số tự nhiên không có cận trên.
 3. $\exists \varepsilon > 0, \; \forall \delta > 0, \; \delta \ge \varepsilon$. Mệnh đề đã cho đúng: Người chứng minh đáp lại bằng $\delta = \frac{\varepsilon}{2}$.
-4. $\exists x \in \mathbb{Z}, \; x \text{ chẵn} \wedge \forall y \in \mathbb{Z}, \; x \ne 4y$. Phủ định đúng, với phần tử chứng $x = 2$: nó là số chẵn, và $4y = 2$ không có nghiệm nguyên.
+4. $\exists x \in \mathbb{Z}, \; x \text{ chẵn} \wedge \forall y \in \mathbb{Z}, \; x \ne 4y$. Phủ định đúng, với nhân chứng $x = 2$: nó là số chẵn, và $4y = 2$ không có nghiệm nguyên.
 :::
 
 ::: solution exr:quant-condition
 1. $\forall x, \; x > 0 \Rightarrow x^2 > x$. Sai, với phản ví dụ $x = 1$: $1 > 0$, nhưng $1^2 = 1$ không lớn hơn 1.
-2. $\exists x, \; x < 0 \wedge x^2 = 4$. Đúng, với phần tử chứng $x = -2$.
-3. Lấy $x = 0$. Giả thiết $0 > 100$ sai, nên phép kéo theo đúng, và 0 là một phần tử chứng. Mệnh đề này dùng sai phép nối cho câu “có một $x > 100$ có $x^2 < 0$”, câu này là $\exists x, \; x > 100 \wedge x^2 < 0$ và nó sai.
+2. $\exists x, \; x < 0 \wedge x^2 = 4$. Đúng, với nhân chứng $x = -2$.
+3. Lấy $x = 0$. Giả thiết $0 > 100$ sai, nên phép kéo theo đúng, và 0 là một nhân chứng. Mệnh đề này dùng sai phép nối cho câu “có một $x > 100$ có $x^2 < 0$”, câu này là $\exists x, \; x > 100 \wedge x^2 < 0$ và nó sai.
 4. Với $x = 0$, phần $x > 0$ sai, nên phép “và” sai, và 0 là một phản ví dụ. Mệnh đề này nói rằng mỗi số nguyên đều dương. Mệnh đề muốn nói là $\forall x, \; x > 0 \Rightarrow x^2 > 0$, và nó đúng.
 :::
 
@@ -155,7 +155,7 @@ Với các phần 1 và 2, hãy chỉ ra rằng mỗi vế sai khi và chỉ khi
 :::
 
 ::: hint exr:quant-unique-forms
-Từ dạng thứ nhất sang dạng thứ hai: phần tử chứng $x$ cho sự tồn tại, và hai đối tượng $b$ và $c$ có tính chất đó đều bằng $x$. Từ dạng thứ hai sang dạng thứ nhất: lấy phần tử chứng $x$ của phần đầu, và áp dụng phần sau cho $b = y$ và $c = x$.
+Từ dạng thứ nhất sang dạng thứ hai: nhân chứng $x$ cho sự tồn tại, và hai đối tượng $b$ và $c$ có tính chất đó đều bằng $x$. Từ dạng thứ hai sang dạng thứ nhất: lấy nhân chứng $x$ của phần đầu, và áp dụng phần sau cho $b = y$ và $c = x$.
 :::
 
 ::: hint exr:quant-bounded

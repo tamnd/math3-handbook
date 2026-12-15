@@ -125,8 +125,8 @@ và mệnh đề cuối cùng nói rằng $(x, y) \in (A \times B) \cup (A \time
 :::
 
 ::: solution exr:sets-lean-laws
-1. Sau `ext x`, mục tiêu là `x ∈ A ∩ (B ∪ C) ↔ x ∈ A ∩ B ∪ A ∩ C`. Chiến thuật `simp only [Set.mem_inter_iff, Set.mem_union]` biến mỗi quan hệ thuộc thành các mệnh đề `x ∈ A`, `x ∈ B` và `x ∈ C` được nối bằng `∧` và `∨`. Khi đó mục tiêu là một luật của logic, và chiến thuật `tauto` chứng minh nó. Mathlib có luật này dưới tên `Set.inter_union_distrib_left`.
-2. Sau `ext x`, chiến thuật `simp only [Set.mem_compl_iff, Set.mem_union, Set.mem_inter_iff]` cho mục tiêu `¬(x ∈ A ∨ x ∈ B) ↔ x ∉ A ∧ x ∉ B`, đó là luật De Morgan cho mệnh đề, và `tauto` chứng minh nó. Mathlib có luật này dưới tên `Set.compl_union`.
+1. Sau `ext x`, mục tiêu là `x ∈ A ∩ (B ∪ C) ↔ x ∈ A ∩ B ∪ A ∩ C`. Tactic `simp only [Set.mem_inter_iff, Set.mem_union]` biến mỗi quan hệ thuộc thành các mệnh đề `x ∈ A`, `x ∈ B` và `x ∈ C` được nối bằng `∧` và `∨`. Khi đó mục tiêu là một luật của logic, và tactic `tauto` chứng minh nó. Mathlib có luật này dưới tên `Set.inter_union_distrib_left`.
+2. Sau `ext x`, tactic `simp only [Set.mem_compl_iff, Set.mem_union, Set.mem_inter_iff]` cho mục tiêu `¬(x ∈ A ∨ x ∈ B) ↔ x ∉ A ∧ x ∉ B`, đó là luật De Morgan cho mệnh đề, và `tauto` chứng minh nó. Mathlib có luật này dưới tên `Set.compl_union`.
 :::
 
 ::: hint exr:sets-symmetric-difference

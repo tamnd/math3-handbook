@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:quant-truth-values {level=1}
-Hãy cho biết giá trị chân lý của mỗi mệnh đề. Với một mệnh đề đúng có $\exists$, hãy đưa ra một phần tử chứng. Với một mệnh đề sai có $\forall$, hãy đưa ra một phản ví dụ.
+Hãy cho biết giá trị chân lý của mỗi mệnh đề. Với một mệnh đề đúng có $\exists$, hãy đưa ra một nhân chứng. Với một mệnh đề sai có $\forall$, hãy đưa ra một phản ví dụ.
 
 1. $\forall n \in \mathbb{N}, \; n^2 \ge 0$.
 2. $\exists n \in \mathbb{N}, \; n + 5 = 2$.
@@ -62,12 +62,12 @@ example : ∃ n : ℕ, n * n = 10 := ⟨3, rfl⟩
 ```
 
 1. Hãy viết mệnh đề của mỗi dòng bằng các ký hiệu của sách này.
-2. Trong mỗi dòng có $\exists$, hãy chỉ ra phần tử chứng. Trong dòng thứ ba, hãy cho biết chứng minh `h` được áp dụng cho đối tượng nào.
-3. Lean bác bỏ một dòng. Đó là dòng nào, và vì sao không có phần tử chứng nào khác sửa được nó?
+2. Trong mỗi dòng có $\exists$, hãy chỉ ra nhân chứng. Trong dòng thứ ba, hãy cho biết chứng minh `h` được áp dụng cho đối tượng nào.
+3. Lean bác bỏ một dòng. Đó là dòng nào, và vì sao không có nhân chứng nào khác sửa được nó?
 :::
 
 ::: exercise exr:quant-nested-truth {level=2}
-Hãy cho biết giá trị chân lý của mỗi mệnh đề, kèm một lý do: một phần tử chứng, một quy tắc cho Người chứng minh, hoặc một nước đi thắng cho Người hoài nghi.
+Hãy cho biết giá trị chân lý của mỗi mệnh đề, kèm một lý do: một nhân chứng, một quy tắc cho Người chứng minh, hoặc một nước đi thắng cho Người hoài nghi.
 
 1. $\forall x \in \mathbb{N}, \; \exists y \in \mathbb{N}, \; y > x$.
 2. $\exists x \in \mathbb{N}, \; \forall y \in \mathbb{N}, \; y \ge x$.
