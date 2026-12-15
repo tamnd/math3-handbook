@@ -32,6 +32,9 @@ $$ \Big\lvert H(t + s) - H(t) - s \int_a^b \dot h(t, x) \, dx \Big\rvert \le M s
 We divide by $\lvert s \rvert$. The difference quotient $\frac{H(t + s) - H(t)}{s}$ differs from $\int_a^b \dot h(t, x) \, dx$ by at most $M \lvert s \rvert (b - a)$, which tends to 0 as $s \to 0$.
 :::
 
+::: lean lem:tech-differentiate-under
+:::
+
 ## The value of the integral
 
 ::: theorem thm:gaussian-integral (The Gaussian integral)

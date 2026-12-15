@@ -23,6 +23,9 @@ $$ \int_0^b t^n e^{-t} \, dt = \big[ -t^n e^{-t} \big]_0^b + n \int_0^b t^{n-1} 
 As $b \to \infty$, $b^n e^{-b} \to 0$ by @prop:exp-dominates-polynomials, and the integrals tend to $\Gamma(n + 1)$ and to $\Gamma(n)$. For $n = 1$ the last integral is $\int_0^b e^{-t} \, dt$, and the limit is again $\Gamma(1)$. So $\Gamma(n + 1) = n \, \Gamma(n)$, and induction from $\Gamma(1) = 1 = 0!$ gives $\Gamma(n + 1) = n!$.
 :::
 
+::: lean prop:gamma-factorial
+:::
+
 The same integration by parts on $[c, b]$ gives $\Gamma(x + 1) = x \, \Gamma(x)$ for each real $x > 0$ (@exr:tech-gamma-recursion). @fig:tech-gamma shows the graph through the factorials.
 
 ::: figure fig:tech-gamma {fig=n1-gamma width=0.9}

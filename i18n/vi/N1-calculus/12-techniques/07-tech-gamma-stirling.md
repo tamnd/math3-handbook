@@ -1,7 +1,7 @@
 ---
 title: Hàm gamma, tích Wallis và công thức Stirling
 source: content/N1-calculus/12-techniques/07-tech-gamma-stirling.md
-source_hash: "eaa8ca66"
+source_hash: "73785c31"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $\Gamma(1) = 1$, và $\Gamma(n + 1) = n \, \Gamma(n)$ với mọi số nguyên $
 $\Gamma(1) = \int_0^\infty e^{-t} \, dt = 1$ theo @ex:tech-exponential-tail. Cho $n \ge 1$. Với $n \ge 1$ hàm dưới dấu tích phân $t^n e^{-t}$ liên tục trên $[0, \infty)$, nên tích phân chỉ suy rộng tại $\infty$. Tích phân từng phần trên $[0, b]$, với $f(t) = t^n$ và $g(t) = -e^{-t}$:
 $$ \int_0^b t^n e^{-t} \, dt = \big[ -t^n e^{-t} \big]_0^b + n \int_0^b t^{n-1} e^{-t} \, dt = -b^n e^{-b} + n \int_0^b t^{n-1} e^{-t} \, dt . $$
 Khi $b \to \infty$, $b^n e^{-b} \to 0$ theo @prop:exp-dominates-polynomials, và các tích phân dần tới $\Gamma(n + 1)$ và $\Gamma(n)$. Với $n = 1$ tích phân cuối là $\int_0^b e^{-t} \, dt$, và giới hạn lại là $\Gamma(1)$. Vậy $\Gamma(n + 1) = n \, \Gamma(n)$, và quy nạp từ $\Gamma(1) = 1 = 0!$ cho $\Gamma(n + 1) = n!$.
+:::
+
+::: lean prop:gamma-factorial
 :::
 
 Cũng phép tích phân từng phần đó trên $[c, b]$ cho $\Gamma(x + 1) = x \, \Gamma(x)$ với mọi số thực $x > 0$ (@exr:tech-gamma-recursion). @fig:tech-gamma cho thấy đồ thị đi qua các giai thừa.

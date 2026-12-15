@@ -1,7 +1,7 @@
 ---
 title: Phân thức đơn giản
 source: content/N1-calculus/12-techniques/02-tech-partial-fractions.md
-source_hash: "cd9e0150"
+source_hash: "acf9359f"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ Q(x) = (x - a_1)^{m_1} \cdots (x - a_r)^{m_r} \, (x^2 + p_1 x + q_1)^{n_1} \c
 với các số thực $a_i$ phân biệt và các tam thức bậc hai bất khả quy $x^2 + p_j x + q_j$ phân biệt. Khi đó có các số thực $A_{ik}$, $B_{jk}$ và $C_{jk}$ sao cho
 $$ \frac{P(x)}{Q(x)} = \sum_{i=1}^{r} \sum_{k=1}^{m_i} \frac{A_{ik}}{(x - a_i)^k} + \sum_{j=1}^{s} \sum_{k=1}^{n_j} \frac{B_{jk} x + C_{jk}}{(x^2 + p_j x + q_j)^k} $$ {#eq:tech-partial-fractions}
 với mọi $x$ có $Q(x) \ne 0$.
+:::
+
+::: lean thm:partial-fractions
 :::
 
 Chứng minh tách ra từng phần đơn giản một. Mỗi bước là quy tắc che.

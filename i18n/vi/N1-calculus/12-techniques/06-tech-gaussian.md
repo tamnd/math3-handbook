@@ -1,7 +1,7 @@
 ---
 title: Tích phân Gauss
 source: content/N1-calculus/12-techniques/06-tech-gaussian.md
-source_hash: "7471aa25"
+source_hash: "5a4a44b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ $$ \big\lvert h(t + s, x) - h(t, x) - s \, \dot h(t, x) \big\rvert = \lvert s \r
 Điều này đúng với mọi $x \in [a, b]$. Ba hàm theo $x$ đều liên tục, nên chúng khả tích, và tính thứ tự của @thm:integral-properties cho
 $$ \Big\lvert H(t + s) - H(t) - s \int_a^b \dot h(t, x) \, dx \Big\rvert \le M s^2 (b - a) . $$
 Chia cho $\lvert s \rvert$. Tỉ sai phân $\frac{H(t + s) - H(t)}{s}$ sai khác $\int_a^b \dot h(t, x) \, dx$ không quá $M \lvert s \rvert (b - a)$, và lượng này dần tới 0 khi $s \to 0$.
+:::
+
+::: lean lem:tech-differentiate-under
 :::
 
 ## Giá trị của tích phân

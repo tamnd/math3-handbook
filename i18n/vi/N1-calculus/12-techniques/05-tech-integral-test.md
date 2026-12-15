@@ -1,7 +1,7 @@
 ---
 title: Tiêu chuẩn tích phân và các tổng điều hòa
 source: content/N1-calculus/12-techniques/05-tech-integral-test.md
-source_hash: "ae206952"
+source_hash: "27bbc2ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Nếu $\int_1^\infty f$ hội tụ thì các tổng riêng không vượt quá $
 Với khẳng định cuối, $d_n - d_{n+1} = \int_n^{n+1} f - f(n + 1) \ge 0$ theo @eq:tech-strip, nên $(d_n)$ giảm, và $d_1 = f(1)$. Ngoài ra
 $$ d_n = f(n) + \sum_{k=1}^{n-1} \Big( f(k) - \int_k^{k+1} f \Big) \ge f(n) \ge 0 . $$
 Một dãy giảm bị chặn dưới thì hội tụ (@thm:monotone-convergence), và giới hạn của nó nằm trong $[0, f(1)]$.
+:::
+
+::: lean thm:integral-test
 :::
 
 Định lý đúng, với cùng chứng minh, cho $f$ trên $[m, \infty)$ và chuỗi $\sum_{k \ge m} f(k)$, với mọi số nguyên $m$. Nó mở rộng chuỗi $p$ của Chương 4 cho các số mũ thực.

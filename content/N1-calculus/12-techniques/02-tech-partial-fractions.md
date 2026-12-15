@@ -27,6 +27,9 @@ $$ \frac{P(x)}{Q(x)} = \sum_{i=1}^{r} \sum_{k=1}^{m_i} \frac{A_{ik}}{(x - a_i)^k
 for all $x$ with $Q(x) \ne 0$.
 :::
 
+::: lean thm:partial-fractions
+:::
+
 The proof splits off one simple part at a time. Each step is the cover-up rule.
 
 ::: proof

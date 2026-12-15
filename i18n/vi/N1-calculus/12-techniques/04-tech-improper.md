@@ -1,7 +1,7 @@
 ---
 title: Tích phân suy rộng
 source: content/N1-calculus/12-techniques/04-tech-improper.md
-source_hash: "18467c96"
+source_hash: "0befd6ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,6 +72,9 @@ Cho $f$ và $g$ là các hàm trên $[a, \infty)$, khả tích trên $[a, b]$ v�
 
 ::: proof
 Đặt $F(b) = \int_a^b f$ và $G(b) = \int_a^b g$ với $b > a$. Vì $f \ge 0$, hàm $F$ tăng: với $b < b'$, $F(b') - F(b) = \int_b^{b'} f \ge 0$ theo tính thứ tự của @thm:integral-properties. Điều tương tự đúng với $G$, nên $G(b) \le \lim_{b' \to \infty} G(b') = \int_a^\infty g$ với mọi $b$. Theo tính thứ tự, $F(b) \le G(b) \le \int_a^\infty g$. Vậy $F$ tăng và bị chặn trên. Đặt $L = \sup_{b > a} F(b)$. Với $\varepsilon > 0$ có một $b_0$ với $F(b_0) > L - \varepsilon$, và với $b > b_0$ ta được $L - \varepsilon < F(b_0) \le F(b) \le L$. Vậy $F(b) \to L$ khi $b \to \infty$, đó là phần 1, với $L \le \int_a^\infty g$. Phần 2 là mệnh đề phản đảo của phần 1. Với các hàm trên $(a, b]$, hàm $c \mapsto \int_c^b f$ tăng khi $c$ giảm về $a$, và cùng chứng minh đó dùng được.
+:::
+
+::: lean prop:improper-comparison
 :::
 
 Chứng minh cho thấy nhiều hơn: với $f \ge 0$, tích phân $\int_a^\infty f$ hội tụ khi và chỉ khi các tích phân $\int_a^b f$ bị chặn. Hội tụ tuyệt đối kéo theo hội tụ, như với chuỗi (@prop:absolute-implies-convergent).

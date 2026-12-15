@@ -28,6 +28,9 @@ $$ d_n = f(n) + \sum_{k=1}^{n-1} \Big( f(k) - \int_k^{k+1} f \Big) \ge f(n) \ge 
 A decreasing sequence that is bounded below converges (@thm:monotone-convergence), and its limit lies in $[0, f(1)]$.
 :::
 
+::: lean thm:integral-test
+:::
+
 The theorem holds with the same proof for $f$ on $[m, \infty)$ and the series $\sum_{k \ge m} f(k)$, for each integer $m$. It extends the $p$-series of Chapter 4 to real exponents.
 
 ::: example ex:tech-p-series-real (Series of powers and of logarithms)

@@ -70,6 +70,9 @@ The same holds for functions on $(a, b]$ and the improper integral @eq:tech-impr
 Let $F(b) = \int_a^b f$ and $G(b) = \int_a^b g$ for $b > a$. Since $f \ge 0$, the function $F$ is increasing: for $b < b'$, $F(b') - F(b) = \int_b^{b'} f \ge 0$ by the order property of @thm:integral-properties. The same holds for $G$, so $G(b) \le \lim_{b' \to \infty} G(b') = \int_a^\infty g$ for each $b$. By the order property, $F(b) \le G(b) \le \int_a^\infty g$. So $F$ is increasing and bounded above. Let $L = \sup_{b > a} F(b)$. For $\varepsilon > 0$ there is a $b_0$ with $F(b_0) > L - \varepsilon$, and for $b > b_0$ we get $L - \varepsilon < F(b_0) \le F(b) \le L$. So $F(b) \to L$ as $b \to \infty$, which is part 1, with $L \le \int_a^\infty g$. Part 2 is the contrapositive of part 1. For functions on $(a, b]$, the function $c \mapsto \int_c^b f$ increases as $c$ decreases to $a$, and the same proof works.
 :::
 
+::: lean prop:improper-comparison
+:::
+
 The proof shows more: for $f \ge 0$, the integral $\int_a^\infty f$ converges exactly when the integrals $\int_a^b f$ are bounded. Absolute convergence implies convergence, as for series (@prop:absolute-implies-convergent).
 
 ::: proposition prop:tech-absolute-convergence (Absolute convergence implies convergence)

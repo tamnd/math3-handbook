@@ -1,7 +1,7 @@
 ---
 title: Bảng nguyên hàm
 source: content/N1-calculus/12-techniques/01-tech-table.md
-source_hash: "25f6c37b"
+source_hash: "26679a89"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Trong mỗi dòng của bảng trên, hàm $G$ là một nguyên hàm của $f$ 
 
 ::: proof
 Ta lấy đạo hàm $G$ trong từng dòng. Quy tắc lũy thừa (@prop:power-rule) cho $(x^{n+1})' = (n + 1) x^n$ với mọi số nguyên $n$, trên $\mathbb{R}$ khi $n \ge 0$ và ở ngoài 0 khi $n \le -2$. Ta chia cho $n + 1 \ne 0$. Với $r$ thực, @eq:elem-xr-derivative cho $(x^{r+1})' = (r + 1) x^r$ trên $(0, \infty)$. Trên $(0, \infty)$ ta có $\ln' x = 1/x$ theo @thm:elem-log-derivative. Trên $(-\infty, 0)$, quy tắc dây chuyền (@thm:chain-rule) cho $\big(\ln(-x)\big)' = \frac{1}{-x} \cdot (-1) = \frac1x$. Theo @thm:exp-derivative và quy tắc dây chuyền, $(e^{ax})' = a e^{ax}$. Các dòng của sin và côsin là @thm:sin-cos-derivatives: $(-\cos)' = \sin$ và $\sin' = \cos$. Các dòng của tang và arctang là @eq:elem-tan-derivative và @eq:elem-arctan-derivative. Dòng của arcsin là phần 2 của @exr:elem-arcsin. Ở dòng cuối, quy tắc tích (@thm:derivative-rules) cho $(x \ln x - x)' = \ln x + x \cdot \frac1x - 1 = \ln x$.
+:::
+
+::: lean prop:tech-table
 :::
 
 ## Ba quy tắc mở rộng bảng

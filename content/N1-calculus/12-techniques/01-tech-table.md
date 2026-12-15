@@ -26,6 +26,9 @@ In each row of the table above, the function $G$ is an antiderivative of $f$ on 
 We differentiate $G$ in each row. The power rule (@prop:power-rule) gives $(x^{n+1})' = (n + 1) x^n$ for each integer $n$, on $\mathbb{R}$ for $n \ge 0$ and away from 0 for $n \le -2$. We divide by $n + 1 \ne 0$. For a real $r$, @eq:elem-xr-derivative gives $(x^{r+1})' = (r + 1) x^r$ on $(0, \infty)$. On $(0, \infty)$ we have $\ln' x = 1/x$ by @thm:elem-log-derivative. On $(-\infty, 0)$ the chain rule (@thm:chain-rule) gives $\big(\ln(-x)\big)' = \frac{1}{-x} \cdot (-1) = \frac1x$. By @thm:exp-derivative and the chain rule, $(e^{ax})' = a e^{ax}$. The rows of the sine and the cosine are @thm:sin-cos-derivatives: $(-\cos)' = \sin$ and $\sin' = \cos$. The rows of the tangent and the arctangent are @eq:elem-tan-derivative and @eq:elem-arctan-derivative. The row of the arcsine is part 2 of @exr:elem-arcsin. In the last row the product rule (@thm:derivative-rules) gives $(x \ln x - x)' = \ln x + x \cdot \frac1x - 1 = \ln x$.
 :::
 
+::: lean prop:tech-table
+:::
+
 ## Three rules that extend the table
 
 The chain rule turns each entry into a family of entries.
