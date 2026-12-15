@@ -4677,6 +4677,30 @@
   prerequisites: [proof, axiom, theorem]
 
 # S16 Chapter 2
+- id: included-angle
+  term:
+    en: included angle
+    vi: góc xen giữa
+  forms:
+    en: [included angles]
+  home: S16/02-congruent-triangles/02-cgr-sas
+  prerequisites: [triangle, angle-turn]
+- id: base-angle
+  term:
+    en: base angle
+    vi: góc ở đáy
+  forms:
+    en: [base angles]
+  home: S16/02-congruent-triangles/03-cgr-base-angles
+  prerequisites: [isosceles-triangle]
+- id: included-side
+  term:
+    en: included side
+    vi: cạnh xen giữa
+  forms:
+    en: [included sides]
+  home: S16/02-congruent-triangles/04-cgr-asa
+  prerequisites: [triangle, angle-turn]
 
 # S16 Chapter 3
 
