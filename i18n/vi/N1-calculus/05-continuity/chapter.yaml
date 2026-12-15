@@ -1,0 +1,9 @@
+title: Giới hạn của hàm số và tính liên tục
+source: content/N1-calculus/05-continuity/chapter.yaml
+source_hash: "96cf9061"
+translator: agent
+reviewed_by: ""
+budget: 26
+concepts: [function-limit, one-sided-limit, limit-at-infinity, continuity, continuous-function, jump-discontinuity, removable-discontinuity, thomae-function]
+figures: [n1-epsilon-delta, n1-one-sided-limits, n1-limit-at-infinity, n1-composition-continuity, n1-continuity-failures, n1-dirichlet, n1-thomae, n1-x-sin-inv-x]
+sources: [rudin1976, abbott2015, bradley2009, russ1980, oconnor2005b, oconnor1998w, oconnor2000l, oconnor2006t, oconnor2013v]

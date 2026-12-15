@@ -66,7 +66,7 @@ Let $a$ have points of $D$ on both sides in each interval $(a - r, a + r)$. Then
 If $\lim_{x \to a} f(x) = L$, the $\delta$ for an $\varepsilon$ works for each side, because $a < x < a + \delta$ and $a - \delta < x < a$ both imply $0 < |x - a| < \delta$. Conversely, let the two one-sided limits be $L$, and let $\varepsilon > 0$. The two sides give $\delta_1$ and $\delta_2$. With $\delta = \min(\delta_1, \delta_2)$, each $x$ with $0 < |x - a| < \delta$ lies on one of the two sides, so $|f(x) - L| < \varepsilon$.
 :::
 
-The last kind of limit lets $x$ grow without bound. The function $f(x) = \dfrac{2x + 1}{x + 1}$ has the values $1.5$, $1.833\dots$, $1.9901\dots$ at $x = 1, 5, 100$. They approach 2, and @fig:cont-limit-at-infinity shows the graph entering a band around the level 2 and staying in it. Now the question is not "how close to $a$" but "how large".
+The last kind of limit lets $x$ grow without bound. The function $f(x) = \dfrac{2x + 1}{x + 1}$ has the values $1.5$, $1.833\dots$, $1.990\dots$ at $x = 1, 5, 100$. They approach 2, and @fig:cont-limit-at-infinity shows the graph entering a band around the level 2 and staying in it. Now the question is not "how close to $a$" but "how large".
 
 ::: figure fig:cont-limit-at-infinity {fig=n1-limit-at-infinity width=0.8}
 The graph of $f(x) = (2x + 1)/(x + 1) = 2 - 1/(x + 1)$. For $\varepsilon = 0.2$ the graph stays inside the band $|y - 2| < \varepsilon$ for all $x > M = 4$. A smaller $\varepsilon$ needs a larger $M$.

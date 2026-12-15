@@ -36,7 +36,7 @@ The function has period 1, because $p/q$ and $p/q + 1 = (p + q)/q$ have the same
 If $a$ is irrational, then $T(a) = 0$ equals the limit, and $T$ is continuous at $a$. If $a = p/q$ is rational, then $T(a) = 1/q > 0$ differs from the limit, and $T$ has a removable discontinuity at $a$.
 :::
 
-Thomae's function is continuous at the irrationals and nowhere else. The opposite is impossible: no function is continuous at the rationals and discontinuous at the irrationals. This is the level 4 exercise @exr:cont-thomae-volterra.
+Thomae's function is continuous at the irrationals and nowhere else. The opposite is impossible: no function is continuous at the rationals and discontinuous at the irrationals. This is @exr:cont-thomae-volterra, at level 4.
 
 The third function oscillates, but less and less. It uses $\sin$, which Chapter 16 defines; here we need only that $\sin$ is defined on $\mathbb{R}$ and that $|\sin t| \le 1$. Let
 $$ g(x) = x \sin(1/x) \text{ for } x \ne 0 , \qquad g(0) = 0 . $$
