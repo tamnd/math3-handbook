@@ -33,7 +33,7 @@ The roots $-3$, $-1$ and 2 are different, and $c = 1$. By @cor:sgn-alternate, th
 
 When a factor comes more than once, we collect it in a power. Then
 $$ f(x) = c(x - r_1)^{k_1}(x - r_2)^{k_2}\cdots(x - r_m)^{k_m}, $$
-with different roots $r_1 < r_2 < \cdots < r_m$ and whole numbers $k_i \ge 1$. The exponent $k_i$ is the multiplicity of the root $r_i$. Chapter 10 studies multiplicity with graphs. Here we need only the sign of a power.
+with different roots $r_1 < r_2 < \cdots < r_m$ and whole numbers $k_i \ge 1$. The exponent $k_i$ is the [[root-multiplicity|multiplicity]] of the root $r_i$ (@def:pgr-multiplicity). Chapter 10 studies multiplicity with graphs. Here we need only the sign of a power.
 
 ::: proposition prop:sgn-power (Odd and even powers)
 Let $r$ be a number, and let $k \ge 1$ be a whole number.
@@ -56,7 +56,7 @@ with $c \ne 0$, different roots $r_1 < r_2 < \cdots < r_m$, and whole numbers $k
 When we write each power as a product of equal factors, $f$ has the form of @thm:sgn-constant. So $f$ has a constant sign on each interval, and the sign of $c$ on $(r_m, \infty)$. Now let $x$ lie in the interval to the left of $r_i$, and $y$ in the interval to the right of $r_i$. For $j \ne i$, the root $r_j$ is not between $x$ and $y$, so $x - r_j$ and $y - r_j$ have the same sign. Then by @prop:sgn-power, the powers $(x - r_j)^{k_j}$ and $(y - r_j)^{k_j}$ have the same sign too. For $j = i$ we have $x - r_i < 0 < y - r_i$. By @prop:sgn-power, $(x - r_i)^{k_i}$ and $(y - r_i)^{k_i}$ have opposite signs if $k_i$ is odd, and are both positive if $k_i$ is even. So $f(x)$ and $f(y)$ have opposite signs exactly when $k_i$ is odd.
 :::
 
-Chapter 10 shows the same fact with graphs: the graph crosses the $x$-axis at a root of odd multiplicity, and it touches the axis without crossing at a root of even multiplicity. @fig:sgn-multiplicity shows both cases.
+Chapter 10 shows the same fact with graphs in @thm:pgr-cross-touch: the graph crosses the $x$-axis at a root of odd multiplicity, and it touches the axis without crossing at a root of even multiplicity. @fig:sgn-multiplicity shows both cases.
 
 ::: example ex:sgn-poly-repeated (A repeated root)
 Solve $x^3 - 3x - 2 > 0$ and $x^3 - 3x - 2 \le 0$.
