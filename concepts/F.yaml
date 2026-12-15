@@ -1073,6 +1073,7 @@
 - id: prime
   term:
     en: prime
+    vi: số nguyên tố
   forms:
     en: [primes, prime number, prime numbers]
   home: F1/09-primes-congruences/01-primes
@@ -1081,6 +1082,7 @@
 - id: composite
   term:
     en: composite
+    vi: hợp số
   forms:
     en: [composite number, composite numbers]
   home: F1/09-primes-congruences/01-primes
@@ -1088,17 +1090,20 @@
 - id: sieve-of-eratosthenes
   term:
     en: sieve of Eratosthenes
+    vi: sàng Eratosthenes
   home: F1/09-primes-congruences/01-primes
   prerequisites: [prime]
 - id: euclid-lemma
   term:
     en: "Euclid's lemma"
+    vi: bổ đề Euclid
   home: F1/09-primes-congruences/01-primes
   prerequisites: [prime, bezout-identity]
   mathlib: Nat.Prime.dvd_mul
 - id: prime-factorization
   term:
     en: prime factorization
+    vi: phân tích ra thừa số nguyên tố
   forms:
     en: [prime factorizations]
   home: F1/09-primes-congruences/03-unique-factorization
@@ -1107,12 +1112,14 @@
 - id: fundamental-theorem-of-arithmetic
   term:
     en: fundamental theorem of arithmetic
+    vi: định lý cơ bản của số học
   home: F1/09-primes-congruences/03-unique-factorization
   prerequisites: [prime-factorization, euclid-lemma, strong-induction]
   mathlib: Nat.primeFactorsList_unique
 - id: congruence
   term:
     en: congruent
+    vi: đồng dư
   forms:
     en: [congruence, congruences]
   home: F1/09-primes-congruences/04-congruences
@@ -1121,6 +1128,7 @@
 - id: residue-class
   term:
     en: residue class
+    vi: lớp đồng dư
   forms:
     en: [residue classes]
   home: F1/09-primes-congruences/04-congruences
@@ -1129,6 +1137,7 @@
 - id: modular-inverse
   term:
     en: modular inverse
+    vi: nghịch đảo môđun
   forms:
     en: [modular inverses]
   home: F1/09-primes-congruences/05-fermat-euler
@@ -1136,35 +1145,41 @@
 - id: fermat-little-theorem
   term:
     en: "Fermat's little theorem"
+    vi: định lý Fermat nhỏ
   home: F1/09-primes-congruences/05-fermat-euler
   prerequisites: [congruence, prime]
   mathlib: ZMod.pow_card_sub_one_eq_one
 - id: euler-phi
   term:
     en: "Euler's phi function"
+    vi: hàm phi Euler
   home: F1/09-primes-congruences/05-fermat-euler
   prerequisites: [coprime]
   mathlib: Nat.totient
 - id: euler-theorem
   term:
     en: "Euler's theorem"
+    vi: định lý Euler
   home: F1/09-primes-congruences/05-fermat-euler
   prerequisites: [euler-phi, modular-inverse]
   mathlib: Nat.ModEq.pow_totient
 - id: chinese-remainder-theorem
   term:
     en: Chinese remainder theorem
+    vi: định lý phần dư Trung Hoa
   home: F1/09-primes-congruences/06-chinese-remainder
   prerequisites: [congruence, bezout-identity]
   mathlib: Nat.chineseRemainder
 - id: rsa
   term:
     en: RSA
+    vi: RSA
   home: F1/09-primes-congruences/07-rsa
   prerequisites: [euler-theorem, chinese-remainder-theorem]
 - id: public-key
   term:
     en: public key
+    vi: khóa công khai
   forms:
     en: [public keys]
   home: F1/09-primes-congruences/07-rsa

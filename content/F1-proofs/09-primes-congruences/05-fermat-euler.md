@@ -85,7 +85,7 @@ Let $n \geq 2$ and $\gcd(a, n) = 1$. Then $a^{\varphi(n)} \equiv 1 \pmod{n}$.
 :::
 
 ::: proof
-Repeat the proof of Fermat's theorem with fewer numbers. Let $r_1, \dots, r_m$, with $m = \varphi(n)$, be the numbers from 1 to $n$ that are coprime to $n$. The numbers $ar_1, \dots, ar_m$ are coprime to $n$ too (@cor:div-coprime-product). No two of them are congruent, by @cor:pc-cancel. So their remainders are $r_1, \dots, r_m$ in some order, and
+Repeat the proof of Fermat's theorem with fewer numbers. Let $r_1, \dots, r_m$, with $m = \varphi(n)$, be the numbers from 1 to $n$ that are coprime to $n$. The numbers $ar_1, \dots, ar_m$ are coprime to $n$ too (@thm:euclid-lemma). No two of them are congruent, by @cor:pc-cancel. So their remainders are $r_1, \dots, r_m$ in some order, and
 $$ a^m \cdot r_1 \cdots r_m \equiv r_1 \cdots r_m \pmod{n} . $$
 The product $r_1 \cdots r_m$ is coprime to $n$, so we can cancel it, and $a^m \equiv 1$ remains.
 :::
