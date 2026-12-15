@@ -1271,3 +1271,16 @@ symbols:
     meaning: the gradient of a real function at a point, the vector of its partial derivatives
     concept: gradient
     volume: N2
+  # N2 Multivariable Calculus, Chapter 6
+  - latex: 'H_{.}(.)'
+    meaning: the Hessian matrix of a function f at a point a
+    concept: hessian-matrix
+    volume: N2
+  - latex: '\partial^{.}'
+    meaning: the partial derivative of the multi-index alpha
+    concept: multi-index
+    volume: N2
+  - latex: '\Delta'
+    meaning: the Laplacian of a function, the trace of its Hessian matrix
+    concept: laplacian
+    volume: N2

@@ -1,0 +1,13 @@
+key: axler2001
+type: book
+authors: [Sheldon Axler, Paul Bourdon, Wade Ramey]
+title: Harmonic Function Theory
+edition: 2
+publisher: Springer
+series: Graduate Texts in Mathematics 137
+year: 2001
+isbn: 978-1-4419-2911-2
+doi: 10.1007/978-1-4757-8137-3
+url: https://www.axler.net/HFT.pdf
+open: true
+note: A readable book on harmonic functions in R^n. Chapter 1 proves the mean value property and the maximum principle.

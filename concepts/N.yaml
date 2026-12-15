@@ -1389,3 +1389,39 @@
     en: [spherical coordinate]
   home: N2/05-chain-rule/06-chain-coordinates
   prerequisites: [polar-coordinates]
+# N2 Multivariable Calculus, Chapter 6
+- id: mixed-partial-derivative
+  term:
+    en: mixed partial derivative
+  forms:
+    en: [mixed partial derivatives]
+  home: N2/06-higher-derivatives/01-hder-hessian
+  prerequisites: [derivative, continuity]
+- id: hessian-matrix
+  term:
+    en: Hessian matrix
+  forms:
+    en: [Hessian matrices, Hessian]
+  home: N2/06-higher-derivatives/01-hder-hessian
+  prerequisites: [mixed-partial-derivative, matrix, symmetric-matrix]
+- id: multi-index
+  term:
+    en: multi-index
+  forms:
+    en: [multi-indices]
+  home: N2/06-higher-derivatives/05-hder-multi-index
+  prerequisites: [natural-number, factorial, taylor-polynomial]
+- id: laplacian
+  term:
+    en: Laplacian
+  forms:
+    en: [Laplacians]
+  home: N2/06-higher-derivatives/06-hder-laplacian
+  prerequisites: [hessian-matrix, trace]
+- id: harmonic-function
+  term:
+    en: harmonic function
+  forms:
+    en: [harmonic functions, harmonic]
+  home: N2/06-higher-derivatives/06-hder-laplacian
+  prerequisites: [laplacian]

@@ -1,0 +1,5 @@
+title: Higher derivatives and Taylor's formula
+budget: 24
+concepts: [mixed-partial-derivative, hessian-matrix, multi-index, laplacian, harmonic-function]
+figures: [n2-hessian-shapes, n2-mixed-partials, n2-schwarz-counterexample, n2-taylor-segment, n2-quadratic-approx, n2-multi-index-grid, n2-laplacian-stencil, n2-harmonic]
+sources: [spivak1965, rudin1976, hubbard2015, axler2001, evans2010, schwarz1873, genocchi1884, gauss1840]

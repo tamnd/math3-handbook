@@ -1,0 +1,12 @@
+key: evans2010
+type: book
+authors: [Lawrence C. Evans]
+title: Partial Differential Equations
+edition: 2
+publisher: American Mathematical Society
+series: Graduate Studies in Mathematics 19
+year: 2010
+isbn: 978-0-8218-4974-3
+doi: 10.1090/gsm/019
+open: false
+note: Chapter 2 treats Laplace's equation, with the mean value property, the maximum principle and the fundamental solution.
