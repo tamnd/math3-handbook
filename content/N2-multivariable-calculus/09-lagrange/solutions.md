@@ -97,6 +97,36 @@ The largest value is $\tfrac98$, at $(\pm\sqrt{15}/4, \tfrac14)$, with $\lambda 
 3. At $(1, 0)$, $\nabla g = \mathbf{0}$, so $\mu = 0$ and $\lambda = 1$ work. In general: if $\nabla g(\mathbf{a}) = \mathbf{0}$, take $\mu = 0$ and $\lambda = 1$. If not, @thm:lagrange-one-constraint gives $\lambda$ with $\nabla f = \lambda \nabla g$, and $\mu = 1$ works. This form is due to Fritz John (1948), and it is the form in which Mathlib states the theorem.
 :::
 
+::: solution exr:lag-lean
+First show that `ν ≠ 0`. If `ν = 0`, then `μ ≠ 0`, and the equation becomes `μ • g' = 0`, so `g' = 0`, which is false. Then divide by `ν`: from `ν • f' = -(μ • g')` we get `f' = -(μ / ν) • g'`. This proof was checked with Mathlib:
+
+```lean
+import Mathlib.Analysis.Calculus.LagrangeMultipliers
+
+example {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [CompleteSpace E]
+    {f g : E → ℝ} {a : E} {f' g' : StrongDual ℝ E}
+    (hext : IsLocalExtrOn f {x | g x = g a} a)
+    (hg : HasStrictFDerivAt g g' a) (hf : HasStrictFDerivAt f f' a) (hg0 : g' ≠ 0) :
+    ∃ c : ℝ, f' = c • g' := by
+  obtain ⟨μ, ν, hne, h⟩ := hext.exists_multipliers_of_hasStrictFDerivAt_1d hg hf
+  have hν : ν ≠ 0 := by
+    rintro rfl
+    have hμ : μ ≠ 0 := by
+      intro hμ
+      exact hne (by simp [hμ])
+    rw [zero_smul, add_zero] at h
+    exact hg0 ((smul_eq_zero.mp h).resolve_left hμ)
+  refine ⟨-(μ / ν), ?_⟩
+  have h2 : ν • f' = -(μ • g') := eq_neg_of_add_eq_zero_right h
+  calc f' = ν⁻¹ • (ν • f') := by rw [smul_smul, inv_mul_cancel₀ hν, one_smul]
+    _ = -(μ / ν) • g' := by
+      rw [h2, smul_neg, smul_smul, div_eq_inv_mul]
+      exact (neg_smul _ _).symm
+```
+
+The number `c = -(μ / ν)` is the multiplier $\lambda$. In $\mathbb{R}^n$, the linear map `f'` is $\mathbf{v} \mapsto \nabla f(\mathbf{a}) \cdot \mathbf{v}$, so `f' = c • g'` says $\nabla f(\mathbf{a}) = \lambda \nabla g(\mathbf{a})$.
+:::
+
 ::: solution exr:lag-second-order
 1. Let $\varphi(t) = f(\boldsymbol{\gamma}(t))$. By the chain rule twice, $\varphi''(0) = \mathbf{v} \cdot H_f(\mathbf{a}) \mathbf{v} + \nabla f(\mathbf{a}) \cdot \boldsymbol{\gamma}''(0)$. In the same way, $g(\boldsymbol{\gamma}(t)) = c$ gives $0 = \mathbf{v} \cdot H_g(\mathbf{a}) \mathbf{v} + \nabla g(\mathbf{a}) \cdot \boldsymbol{\gamma}''(0)$. Subtract $\lambda$ times the second from the first. The terms with $\boldsymbol{\gamma}''(0)$ cancel, since $\nabla f(\mathbf{a}) = \lambda \nabla g(\mathbf{a})$, and $H_f - \lambda H_g = H_L$.
 2. $\varphi'(0) = \nabla f(\mathbf{a}) \cdot \mathbf{v} = \lambda \nabla g(\mathbf{a}) \cdot \mathbf{v} = 0$, since $\nabla g(\mathbf{a}) \cdot \mathbf{v}$ is the derivative of $g(\boldsymbol{\gamma}(t)) = c$. So $\varphi'(0) = 0$ and $\varphi''(0) < 0$, and the second derivative test of N1 gives a strict local maximum.
@@ -116,6 +146,10 @@ For part 2, the theorem of Lagrange with two constraints gives $2A\mathbf{u} = 2
 
 ::: hint exr:lag-degenerate
 For part 2, the second equation forces $y = 0$ or $\lambda = -1$; try both. For part 3, split into the cases $\nabla g(\mathbf{a}) = \mathbf{0}$ and $\nabla g(\mathbf{a}) \ne \mathbf{0}$.
+:::
+
+::: hint exr:lag-lean
+Get `μ` and `ν` from the Mathlib theorem with `obtain`. Prove `ν ≠ 0` by contradiction with `smul_eq_zero`, and then take `c = -(μ / ν)`.
 :::
 
 ::: hint exr:lag-second-order
