@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S2-adding-and-subtracting/05-break-a-ten/solutions.md
-source_hash: "7a5b4910"
+source_hash: "4126941e"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Bằng cách tách: 83 là 7 chục và 13 đơn vị, nên $13 - 7 = 6$ và $7 
 :::
 
 ::: solution exr:brk-how-many-breaks
-(a) Không lần nào: 322. (b) Một lần, ở hàng đơn vị: 315. (c) Một lần, ở hàng chục: 279. (d) Hai lần, ở hàng đơn vị và ở hàng chục: 274.
+(a) Không lần nào: 322. (b) Một lần, ở hàng đơn vị: 315. (c) Hai lần, ở hàng đơn vị và ở hàng chục: 279. (d) Hai lần, ở hàng đơn vị và ở hàng chục: 274.
 :::
 
 ::: solution exr:brk-ben-says

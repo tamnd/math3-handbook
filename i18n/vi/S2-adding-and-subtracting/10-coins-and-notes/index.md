@@ -1,7 +1,7 @@
 ---
 title: Đồng xu và tờ tiền
 source: content/S2-adding-and-subtracting/10-coins-and-notes/index.md
-source_hash: "30718a24"
+source_hash: "da3efb4f"
 translator: agent
 reviewed_by: ""
 ---

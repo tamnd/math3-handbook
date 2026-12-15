@@ -2,7 +2,7 @@
 title: Coins and notes
 ---
 
-Ben wants a toy car. In the shop, the car has a price tag of 35. At home, Ben empties his money box. He finds seven coins. Look at @fig:money-opening. Ben says: "Seven coins. That is not enough for 35." His sister Lan says: "Count what the coins are worth, not how many there are."
+Ben wants a toy car. In the shop, the car has a price tag of 35. At home, Ben empties his money box. He finds seven coins. Look at @fig:money-opening. Ben says: "Seven coins. That is not enough for 35." His older sister Lan says: "Count what the coins are worth, not how many there are."
 
 ::: figure fig:money-opening {fig=s2-money-opening width=1}
 Ben's coins: 10, 10, 5, 5, 2, 2 and 1. The toy car costs 35.

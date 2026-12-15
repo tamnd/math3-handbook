@@ -28,10 +28,10 @@ Mỗi số gồm số trăm, số chục và số đơn vị của nó (@prop:hu
 
 ## Viết theo cột
 
-Bạn không cần lần nào cũng xếp các khối. Hãy viết các số thẳng hàng, số này dưới số kia, như trong @fig:carry-columns. Đơn vị thẳng dưới đơn vị, chục thẳng dưới chục và trăm thẳng dưới trăm. Các chữ cái nhỏ h, t và o cho biết các hàng: chúng là chữ cái đầu của các từ tiếng Anh chỉ trăm (hundreds), chục (tens) và đơn vị (ones). Kẻ một đường gạch ngang ở dưới các số.
+Bạn không cần lần nào cũng xếp các khối. Hãy viết các số thẳng hàng, số này dưới số kia, như trong @fig:carry-columns. Đơn vị thẳng dưới đơn vị, chục thẳng dưới chục và trăm thẳng dưới trăm. Các chữ cái nhỏ tr, ch và đv cho biết các hàng: trăm, chục và đơn vị. Kẻ một đường gạch ngang ở dưới các số.
 
 ::: figure fig:carry-columns {fig=s2-carry-columns width=0.3}
-$243 + 152$ theo cột. Các chữ cái h, t và o chỉ hàng trăm, hàng chục và hàng đơn vị.
+$243 + 152$ theo cột. Các chữ cái tr, ch và đv chỉ hàng trăm, hàng chục và hàng đơn vị.
 :::
 
 Bắt đầu từ hàng đơn vị: $3 + 2 = 5$. Viết 5 ở dưới gạch ngang, ở hàng đơn vị. Sau đó đến hàng chục: $4 + 5 = 9$. Sau đó đến hàng trăm: $2 + 1 = 3$. Vậy $243 + 152 = 395$.

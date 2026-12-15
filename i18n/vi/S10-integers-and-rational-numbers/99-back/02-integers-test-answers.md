@@ -44,4 +44,4 @@ reviewed_by: ""
 12. Số nghịch đảo của $-\tfrac{2}{5}$ là $-\tfrac{5}{2}$, vì $(-\tfrac{2}{5}) \times (-\tfrac{5}{2}) = 1$. Số 0 không có số nghịch đảo, vì 0 nhân với số nào cũng bằng 0, không bằng 1. (Chương 9.)
 13. $(-2)^{5} = -32$, $-3^{4} = -81$, $(-3)^{4} = 81$ và $(-\tfrac{2}{3})^{3} = -\tfrac{8}{27}$. (Chương 10.)
 14. $20 - 4 \times (3 - 5)^{2} \div 8 = 20 - 4 \times 4 \div 8 = 20 - 16 \div 8 = 20 - 2 = 18$. $(-6 + 2 \times 5)^{2} - 3^{3} = (-6 + 10)^{2} - 27 = 16 - 27 = -11$. (Chương 10.)
-15. Đỉnh thứ tư là $(-4, 1)$. Các cạnh dài $|-4 - 2| = 6$ và $|-3 - 1| = 4$, nên diện tích là $6 \times 4 = 24$ đơn vị vuông và chu vi là $2 \times (6 + 4) = 20$ đơn vị. Điểm $(-4, -3)$ nằm trong góc phần tư thứ III. Ảnh đối xứng của $(2, 1)$ qua gốc tọa độ là $(-2, -1)$. (Chương 11.)
+15. Đỉnh thứ tư là $(-4, 1)$. Các cạnh dài $|-4 - 2| = 6$ và $|-3 - 1| = 4$, nên diện tích là $6 \times 4 = 24$ đơn vị vuông và chu vi là $2 \times (6 + 4) = 20$ đơn vị. Điểm $(-4, -3)$ nằm trong góc phần tư III. Ảnh đối xứng của $(2, 1)$ qua gốc tọa độ là $(-2, -1)$. (Chương 11.)

@@ -75,7 +75,7 @@ With a break: 83 is 7 tens and 13 ones, so $13 - 7 = 6$ and $7 - 4 = 3$. Countin
 :::
 
 ::: solution exr:brk-how-many-breaks
-(a) None: 322. (b) One, in the ones: 315. (c) One, in the tens: 279. (d) Two, in the ones and in the tens: 274.
+(a) None: 322. (b) One, in the ones: 315. (c) Two, in the ones and in the tens: 279. (d) Two, in the ones and in the tens: 274.
 :::
 
 ::: solution exr:brk-ben-says
