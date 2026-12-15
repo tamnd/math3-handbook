@@ -19,7 +19,7 @@ The dual map. A functional $\psi$ on $W$ and the map $T$ combine into the functi
 
 The dual map is also called the transpose of $T$. Many books write $T^{*}$ or $T^{t}$ for it. This volume keeps $T^{*}$ for the adjoint of Chapter 8, a map that needs an inner product.
 
-::: example ex:dual-map-matrix-example (A dual map from R^3 to R^2)
+::: example ex:dual-map-matrix-example (The dual of a map from R^2 to R^3)
 Let $T \colon \mathbb{R}^2 \to \mathbb{R}^3$ be $T(x, y) = (x + y, 2y, x)$, and let $\psi(u, v, w) = u - w$ on $\mathbb{R}^3$. Then
 $$ T'(\psi)(x, y) = \psi(x + y, 2y, x) = (x + y) - x = y . $$
 In rows: $\psi$ is the row $(1, 0, -1)$, and $T'(\psi)$ is the row $(0, 1)$. That is the row of $\psi$ times the matrix of $T$:

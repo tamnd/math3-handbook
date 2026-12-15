@@ -1,7 +1,7 @@
 ---
 title: Trường
 source: content/A2-advanced-linear-algebra/01-vector-spaces/01-fld-fields.md
-source_hash: "200c9a43"
+source_hash: "1b8a94c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Với một số nguyên tố $p$, ta viết $\mathbb{F}_p$ cho trường $\math
 Trường $\mathbb{F}_5$. (a) Tổng $a + b$ ở hàng $a$ và cột $b$. (b) Tích $ab$. Mỗi giá trị có một màu riêng. Mỗi hàng, trừ hàng của 0 trong (b), chứa mỗi giá trị đúng một lần, và số 1 trong mỗi hàng khác không của (b), được khoanh tròn, đánh dấu nghịch đảo: $2 \cdot 3 = 1$ và $4 \cdot 4 = 1$.
 :::
 
-Chứng minh của @thm:fld-fp-field cũng cho cách tính nghịch đảo. Thuật toán Euclid mở rộng của F1 tìm $s$ và $t$ với $sa + tp = \gcd(a, p)$, và ta chỉ giữ lại $s$. Thuật toán giữ hai số dư $r_0$ và $r_1$, cùng các số $s_0$, $s_1$ với $r_i \equiv s_i a \pmod n$. Lúc đầu $r_0 = n = 0 \cdot a$ và $r_1 = a = 1 \cdot a$. Mỗi bước thay cặp số dư bằng $r_1$ và số dư $r_0 - qr_1$, và cùng một tổ hợp đó của $s_0$ và $s_1$ giữ cho hệ thức vẫn đúng.
+Chứng minh của @thm:fld-fp-field cũng cho cách tính nghịch đảo, và phương pháp này dùng được với mọi môđun $n$. Thuật toán Euclid mở rộng của F1 tìm $s$ và $t$ với $sa + tn = \gcd(a, n)$, và ta chỉ giữ lại $s$. Khi $\gcd(a, n) = 1$, số dư của $s$ là nghịch đảo của $a$ modulo $n$. Với một số nguyên tố $n = p$, điều này đúng với mọi $a$ từ 1 đến $p - 1$. Thuật toán giữ hai số dư $r_0$ và $r_1$, cùng các số $s_0$, $s_1$ với $r_i \equiv s_i a \pmod n$. Lúc đầu $r_0 = n = 0 \cdot a$ và $r_1 = a = 1 \cdot a$. Mỗi bước thay cặp số dư bằng $r_1$ và số dư $r_0 - qr_1$, và cùng một tổ hợp đó của $s_0$ và $s_1$ giữ cho hệ thức vẫn đúng.
 
 ::: algorithm alg:fld-inverse-mod-p (Nghịch đảo modulo n)
 1. đặt $(r_0, r_1) = (n, a)$ và $(s_0, s_1) = (0, 1)$

@@ -26,7 +26,7 @@ For a prime $p$ we write $\mathbb{F}_p$ for the field $\mathbb{Z}/p\mathbb{Z}$. 
 The field $\mathbb{F}_5$. (a) The sum $a + b$ in row $a$ and column $b$. (b) The product $ab$. Each value has its own colour. Each row except the row of 0 in (b) holds each value once, and the 1 in each nonzero row of (b), circled, marks the inverse: $2 \cdot 3 = 1$ and $4 \cdot 4 = 1$.
 :::
 
-The proof of @thm:fld-fp-field also computes inverses. The extended Euclidean algorithm of F1 finds $s$ and $t$ with $sa + tp = \gcd(a, p)$, and we keep only $s$. The algorithm keeps two remainders $r_0$ and $r_1$, and numbers $s_0$, $s_1$ with $r_i \equiv s_i a \pmod n$. At the start $r_0 = n = 0 \cdot a$ and $r_1 = a = 1 \cdot a$. Each step replaces the pair by $r_1$ and the remainder $r_0 - qr_1$, and the same combination of $s_0$ and $s_1$ keeps the relation true.
+The proof of @thm:fld-fp-field also computes inverses, and the method works for any modulus $n$. The extended Euclidean algorithm of F1 finds $s$ and $t$ with $sa + tn = \gcd(a, n)$, and we keep only $s$. When $\gcd(a, n) = 1$, the remainder of $s$ is the inverse of $a$ modulo $n$. For a prime $n = p$ this holds for every $a$ from 1 to $p - 1$. The algorithm keeps two remainders $r_0$ and $r_1$, and numbers $s_0$, $s_1$ with $r_i \equiv s_i a \pmod n$. At the start $r_0 = n = 0 \cdot a$ and $r_1 = a = 1 \cdot a$. Each step replaces the pair by $r_1$ and the remainder $r_0 - qr_1$, and the same combination of $s_0$ and $s_1$ keeps the relation true.
 
 ::: algorithm alg:fld-inverse-mod-p (Inverse modulo n)
 1. set $(r_0, r_1) = (n, a)$ and $(s_0, s_1) = (0, 1)$

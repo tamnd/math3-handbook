@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ đối ngẫu
 source: content/A2-advanced-linear-algebra/03-duality/05-dual-map.md
-source_hash: "f3dcfdb3"
+source_hash: "d24fa3d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Hợp thành $\psi \circ T$ là tuyến tính từ $V$ vào $F$, nên nó nằm 
 
 Ánh xạ đối ngẫu còn được gọi là chuyển vị của $T$. Nhiều sách viết nó là $T^{*}$ hoặc $T^{t}$. Tập này giữ $T^{*}$ cho ánh xạ liên hợp ở Chương 8, một ánh xạ cần đến tích trong.
 
-::: example ex:dual-map-matrix-example (Một ánh xạ đối ngẫu từ R^3 sang R^2)
+::: example ex:dual-map-matrix-example (Ánh xạ đối ngẫu của một ánh xạ từ R^2 sang R^3)
 Cho $T \colon \mathbb{R}^2 \to \mathbb{R}^3$ là $T(x, y) = (x + y, 2y, x)$, và cho $\psi(u, v, w) = u - w$ trên $\mathbb{R}^3$. Khi đó
 $$ T'(\psi)(x, y) = \psi(x + y, 2y, x) = (x + y) - x = y . $$
 Viết theo hàng: $\psi$ là hàng $(1, 0, -1)$, và $T'(\psi)$ là hàng $(0, 1)$. Đó là hàng của $\psi$ nhân với ma trận của $T$:
