@@ -1,0 +1,5 @@
+title: The Pythagorean theorem
+budget: 26
+concepts: [hypotenuse, leg-of-right-triangle, pythagorean-theorem, pythagorean-triple]
+figures: [s12-pyth-opening, s12-pyth-names, s12-pyth-grid, s12-pyth-tilted, s12-pyth-not-right, s12-pyth-proof, s12-pyth-corner, s12-pyth-ladder, s12-pyth-which, s12-pyth-rope, s12-pyth-converse, s12-pyth-acute-obtuse, s12-pyth-odd-triple, s12-pyth-spiral, s12-pyth-shortest]
+sources: [oconnor2000py, shen1999, heath1921v1, heath1908, joyce1996c, mathlib2026, kodaira1992b, kiselev2006, jacobs2003]

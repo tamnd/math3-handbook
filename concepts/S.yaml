@@ -3714,6 +3714,38 @@
   mathlib: Real
 
 # S12 Chapter 9
+- id: hypotenuse
+  term:
+    en: hypotenuse
+    vi: cạnh huyền
+  home: S12/09-pythagoras/01-pyth-squares
+  prerequisites: [right-triangle]
+- id: leg-of-right-triangle
+  term:
+    en: leg
+    vi: cạnh góc vuông
+  forms:
+    en: [legs]
+  home: S12/09-pythagoras/01-pyth-squares
+  prerequisites: [right-triangle]
+- id: pythagorean-theorem
+  term:
+    en: Pythagorean theorem
+    vi: định lý Pythagore
+  forms:
+    en: [theorem of Pythagoras]
+  home: S12/09-pythagoras/02-pyth-proof
+  prerequisites: [hypotenuse, leg-of-right-triangle, area, square-root]
+  mathlib: EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_iff_angle_eq_pi_div_two
+- id: pythagorean-triple
+  term:
+    en: Pythagorean triple
+    vi: bộ ba Pythagore
+  forms:
+    en: [Pythagorean triples]
+  home: S12/09-pythagoras/05-pyth-triples
+  prerequisites: [pythagorean-theorem]
+  mathlib: PythagoreanTriple
 
 # S12 Chapter 10
 
