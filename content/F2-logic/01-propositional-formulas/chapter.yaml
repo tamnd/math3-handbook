@@ -1,0 +1,5 @@
+title: Propositional formulas and truth tables
+budget: 30
+concepts: [propositional-variable, propositional-formula, formula-tree, unique-readability, induction-on-formulas, subformula, truth-assignment, satisfiable-formula, semantic-consequence]
+figures: [f2-plf-opening, f2-plf-object-meta, f2-plf-parenthesis-count, f2-plf-polish, f2-plf-subformulas, f2-plf-valuation-flow, f2-plf-consequence-sets, f2-plf-replacement, f2-plf-truth-function-growth]
+sources: [frege1879, post1921, vanheijenoort1967, enderton2001, vandalen2013]

@@ -521,6 +521,8 @@ symbols:
         scope: N3
       - meaning: the row of coins C read from right to left, with every coin turned over, as \overline{C}
         scope: D11
+      - meaning: the extension of a truth assignment v to all formulas, as \overline{v}
+        scope: F2
   - latex: '\lvert . \rvert'
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus
@@ -880,6 +882,9 @@ symbols:
     meaning: tends to, as a sequence tends to its limit
     concept: limit-of-sequence
     volume: N1
+    local:
+      - meaning: the connective of implication inside a formula
+        scope: F2
   - latex: '\infty'
     meaning: infinity, in the limit of a sequence that tends to infinity; not a real number
     concept: tends-to-infinity
@@ -2037,3 +2042,32 @@ symbols:
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
     concept: modulus-of-continuity
     volume: N3
+  # F2 Logic, Chapter 1
+  - latex: \bot
+    meaning: falsum, the constant formula with value 0
+    concept: propositional-formula
+    volume: F2
+  - latex: '. \leftrightarrow .'
+    meaning: the connective of the biconditional inside a formula
+    concept: propositional-formula
+    volume: F2
+  - latex: '\operatorname{Sub}(.)'
+    meaning: the set of the subformulas of a formula
+    concept: subformula
+    volume: F2
+  - latex: '\operatorname{var}(.)'
+    meaning: the set of the variables that occur in a formula
+    concept: propositional-variable
+    volume: F2
+  - latex: '. \models .'
+    meaning: the formula on the right is a semantic consequence of the set on the left
+    concept: semantic-consequence
+    volume: F2
+  - latex: '\models .'
+    meaning: the formula is a tautology
+    concept: semantic-consequence
+    volume: F2
+  - latex: '.[./.]'
+    meaning: the formula with each occurrence of a variable replaced by a formula
+    concept: subformula
+    volume: F2

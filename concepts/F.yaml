@@ -1405,3 +1405,71 @@
     vi: các tiên đề chuẩn
   home: F4/03-tactic-and-term-proofs/07-tac-kernel
   prerequisites: [proof-kernel, axiom]
+- id: propositional-variable
+  term:
+    en: propositional variable
+    vi: biến mệnh đề
+  forms:
+    en: [propositional variables]
+  home: F2/01-propositional-formulas/01-plf-formulas
+  prerequisites: [statement, truth-value]
+- id: propositional-formula
+  term:
+    en: propositional formula
+    vi: công thức mệnh đề
+  forms:
+    en: [propositional formulas]
+  home: F2/01-propositional-formulas/01-plf-formulas
+  prerequisites: [propositional-variable, connective, sequence]
+- id: formula-tree
+  term:
+    en: formation tree
+    vi: cây cấu tạo
+  forms:
+    en: [formation trees]
+  home: F2/01-propositional-formulas/02-plf-unique-readability
+  prerequisites: [propositional-formula]
+- id: unique-readability
+  term:
+    en: unique readability
+    vi: tính đọc duy nhất
+  home: F2/01-propositional-formulas/02-plf-unique-readability
+  prerequisites: [propositional-formula, formula-tree]
+- id: induction-on-formulas
+  term:
+    en: induction on formulas
+    vi: quy nạp theo công thức
+  home: F2/01-propositional-formulas/03-plf-induction
+  prerequisites: [propositional-formula, strong-induction, unique-readability]
+- id: subformula
+  term:
+    en: subformula
+    vi: công thức con
+  forms:
+    en: [subformulas]
+  home: F2/01-propositional-formulas/03-plf-induction
+  prerequisites: [propositional-formula, recursive-definition]
+- id: truth-assignment
+  term:
+    en: truth assignment
+    vi: phép gán chân trị
+  forms:
+    en: [truth assignments]
+  home: F2/01-propositional-formulas/04-plf-valuations
+  prerequisites: [propositional-variable, truth-value, function]
+- id: satisfiable-formula
+  term:
+    en: satisfiable
+    vi: thỏa được
+  forms:
+    en: [unsatisfiable]
+  home: F2/01-propositional-formulas/05-plf-consequence
+  prerequisites: [truth-assignment, propositional-formula]
+- id: semantic-consequence
+  term:
+    en: semantic consequence
+    vi: hệ quả ngữ nghĩa
+  forms:
+    en: [semantic consequences]
+  home: F2/01-propositional-formulas/05-plf-consequence
+  prerequisites: [truth-assignment, satisfiable-formula, tautology]

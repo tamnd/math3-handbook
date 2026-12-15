@@ -1,0 +1,11 @@
+key: vandalen2013
+type: book
+authors: [Dirk van Dalen]
+title: Logic and Structure
+edition: 5
+publisher: Springer
+year: 2013
+isbn: 978-1-4471-4557-8
+doi: 10.1007/978-1-4471-4558-5
+open: false
+note: Universitext. A course in propositional and predicate logic with natural deduction, completeness and an introduction to intuitionistic logic. Chapter 2 treats propositional logic, with formulas, induction on formulas and semantics.
