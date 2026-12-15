@@ -1,0 +1,12 @@
+key: gronwall1919
+type: article
+authors: [Thomas Hakon Grönwall]
+title: "Note on the derivatives with respect to a parameter of the solutions of a system of differential equations"
+journal: Annals of Mathematics
+volume: 20
+number: 4
+pages: 292-296
+year: 1919
+doi: 10.2307/1967124
+open: false
+note: Proves the inequality that now carries the name of Grönwall, and uses it to show that the solutions of a system depend smoothly on a parameter.

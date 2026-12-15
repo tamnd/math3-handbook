@@ -1,0 +1,12 @@
+key: hairer1993
+type: book
+authors: [Ernst Hairer, Syvert P. Nørsett, Gerhard Wanner]
+title: "Solving Ordinary Differential Equations I: Nonstiff Problems"
+edition: 2
+publisher: Springer
+series: Springer Series in Computational Mathematics 8
+year: 1993
+isbn: 978-3-540-56670-0
+doi: 10.1007/978-3-540-78862-1
+open: false
+note: Chapter I gives the classical theory of differential equations with much of its history, including the Euler polygons and the existence theorems. Chapter II treats the methods of Runge and Kutta and their errors.

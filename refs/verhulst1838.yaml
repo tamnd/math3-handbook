@@ -1,0 +1,11 @@
+key: verhulst1838
+type: article
+authors: [Pierre-François Verhulst]
+title: "Notice sur la loi que la population suit dans son accroissement"
+journal: Correspondance mathématique et physique
+volume: 10
+pages: 113-121
+year: 1838
+url: https://books.google.com/books?id=8GsEAAAAYAAJ
+open: true
+note: In French. Proposes a growth rate that falls as the population increases, which gives the logistic equation, and compares the solution with census figures.

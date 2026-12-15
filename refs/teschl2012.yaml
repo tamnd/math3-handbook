@@ -1,0 +1,12 @@
+key: teschl2012
+type: book
+authors: [Gerald Teschl]
+title: Ordinary Differential Equations and Dynamical Systems
+publisher: American Mathematical Society
+series: Graduate Studies in Mathematics 140
+year: 2012
+isbn: 978-0-8218-8328-0
+doi: 10.1090/gsm/140
+url: https://www.mat.univie.ac.at/~gerald/ftp/book-ode/
+open: true
+note: A graduate text. Chapter 2 proves the theorems of Picard and Lindelöf and of Peano and studies maximal solutions; later chapters treat linear systems, stability and chaos. The author gives a free version on his web page.

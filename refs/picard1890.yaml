@@ -1,0 +1,11 @@
+key: picard1890
+type: article
+authors: [Émile Picard]
+title: "Mémoire sur la théorie des équations aux dérivées partielles et la méthode des approximations successives"
+journal: Journal de Mathématiques Pures et Appliquées
+volume: 6
+pages: 145-210
+year: 1890
+url: http://www.numdam.org/item/JMPA_1890_4_6__145_0/
+open: true
+note: In French. Volume 6 of the fourth series. Introduces the method of successive approximations, in which each approximation is the integral of the right side along the one before, and uses it to prove that solutions exist.

@@ -1030,3 +1030,70 @@
   home: N1/12-techniques/07-tech-gamma-stirling
   prerequisites: [improper-integral, exponential-function]
   mathlib: Real.Gamma
+# N1 Calculus, Chapter 17
+- id: differential-equation
+  term:
+    en: differential equation
+  forms:
+    en: [differential equations]
+  home: N1/17-differential-equations/01-ode-intro
+  prerequisites: [derivative, function]
+  mathlib: HasDerivAt
+- id: initial-value-problem
+  term:
+    en: initial value problem
+  forms:
+    en: [initial value problems]
+  home: N1/17-differential-equations/01-ode-intro
+  prerequisites: [differential-equation]
+  mathlib: IsPicardLindelof
+- id: direction-field
+  term:
+    en: direction field
+  forms:
+    en: [direction fields]
+  home: N1/17-differential-equations/01-ode-intro
+  prerequisites: [differential-equation, tangent-line]
+- id: separable-equation
+  term:
+    en: separable equation
+  forms:
+    en: [separable equations]
+  home: N1/17-differential-equations/03-ode-separable
+  prerequisites: [differential-equation, chain-rule, riemann-integral]
+- id: logistic-equation
+  term:
+    en: logistic equation
+  home: N1/17-differential-equations/03-ode-separable
+  prerequisites: [separable-equation, exponential-function]
+- id: linear-differential-equation
+  term:
+    en: linear differential equation
+  forms:
+    en: [linear differential equations]
+  home: N1/17-differential-equations/04-ode-linear
+  prerequisites: [differential-equation, exponential-function]
+- id: integrating-factor
+  term:
+    en: integrating factor
+  forms:
+    en: [integrating factors]
+  home: N1/17-differential-equations/04-ode-linear
+  prerequisites: [linear-differential-equation, exponential-function]
+- id: lipschitz-condition
+  term:
+    en: Lipschitz condition
+  home: N1/17-differential-equations/06-ode-picard
+  prerequisites: [absolute-value, function]
+  mathlib: LipschitzWith
+- id: picard-iteration
+  term:
+    en: Picard iteration
+  home: N1/17-differential-equations/06-ode-picard
+  prerequisites: [initial-value-problem, lipschitz-condition, uniform-convergence, riemann-integral]
+  mathlib: IsPicardLindelof
+- id: euler-method
+  term:
+    en: Euler's method
+  home: N1/17-differential-equations/07-ode-euler
+  prerequisites: [initial-value-problem, tangent-line]

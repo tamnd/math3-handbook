@@ -1,0 +1,12 @@
+key: peano1890
+type: article
+authors: [Giuseppe Peano]
+title: "Démonstration de l'intégrabilité des équations différentielles ordinaires"
+journal: Mathematische Annalen
+volume: 37
+number: 2
+pages: 182-228
+year: 1890
+doi: 10.1007/BF01200235
+open: false
+note: In French. Proves that a system of differential equations with a continuous right side has a solution, without a Lipschitz condition, and shows that the solution need not be unique.
