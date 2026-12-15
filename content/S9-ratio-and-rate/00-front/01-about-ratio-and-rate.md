@@ -33,7 +33,7 @@ Each chapter has the same parts, so that you always know where you are.
 7. "Check yourself" at the end of each section: two to four short questions. Do them before you go on. The answers are at the end of the chapter.
 8. Notes: a little history, and where the ideas lead.
 9. A summary of the chapter.
-10. Exercises on a ladder of three steps. One star (★) is a direct use of the section. Two stars (★★) need a choice of method. Three stars (★★★) need an idea. Every exercise has an answer or a full solution at the back of the book.
+10. Exercises on a ladder of three steps. One star (★) is a direct use of the section. Two stars (★★) need a choice of method. Three stars (★★★) need an idea. Every exercise has an answer or a full solution at the end of the chapter.
 11. "Talk about it": questions to discuss with a friend or a group, an idea to explain to someone else, and a small project to show others.
 
 ## Read with a pencil

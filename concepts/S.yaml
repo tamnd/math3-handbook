@@ -988,6 +988,7 @@
 - id: ratio
   term:
     en: ratio
+    vi: tỉ số
   forms:
     en: [ratios]
   home: S9/01-ratio/01-for-every
@@ -995,6 +996,7 @@
 - id: part-to-part-ratio
   term:
     en: part-to-part ratio
+    vi: tỉ số phần với phần
   forms:
     en: [part-to-part ratios]
   home: S9/01-ratio/02-part-and-whole-ratios
@@ -1002,6 +1004,7 @@
 - id: part-to-whole-ratio
   term:
     en: part-to-whole ratio
+    vi: tỉ số phần với toàn thể
   forms:
     en: [part-to-whole ratios]
   home: S9/01-ratio/02-part-and-whole-ratios
@@ -1009,6 +1012,7 @@
 - id: share-in-a-ratio
   term:
     en: share in a ratio
+    vi: chia theo tỉ số
   forms:
     en: [shared in a ratio, sharing in a ratio]
   home: S9/01-ratio/04-sharing-in-a-ratio
@@ -1017,6 +1021,7 @@
 - id: equivalent-ratios
   term:
     en: equivalent ratios
+    vi: các tỉ số bằng nhau
   forms:
     en: [equivalent ratio, equivalent to]
   home: S9/02-equal-ratios/01-same-mix
@@ -1024,6 +1029,7 @@
 - id: simplest-form-of-ratio
   term:
     en: simplest form
+    vi: dạng tối giản
   forms:
     en: [simplest form of a ratio]
   home: S9/02-equal-ratios/02-simplest-form
@@ -1031,6 +1037,7 @@
 - id: ratio-table
   term:
     en: ratio table
+    vi: bảng tỉ số
   forms:
     en: [ratio tables]
   home: S9/02-equal-ratios/03-ratio-tables
@@ -1038,6 +1045,7 @@
 - id: value-of-ratio
   term:
     en: value of a ratio
+    vi: giá trị của tỉ số
   forms:
     en: [values of ratios, value of the ratio]
   home: S9/02-equal-ratios/04-comparing-ratios
@@ -1045,6 +1053,7 @@
 - id: proportion
   term:
     en: proportion
+    vi: tỉ lệ thức
   forms:
     en: [proportions]
   home: S9/02-equal-ratios/05-proportion
@@ -1053,6 +1062,7 @@
 - id: rate
   term:
     en: rate
+    vi: tỉ suất
   forms:
     en: [rates]
   home: S9/03-unit-rates/01-rates
@@ -1060,6 +1070,7 @@
 - id: unit-rate
   term:
     en: unit rate
+    vi: tỉ suất đơn vị
   forms:
     en: [unit rates]
   home: S9/03-unit-rates/02-unit-rate
@@ -1067,6 +1078,7 @@
 - id: unit-price
   term:
     en: unit price
+    vi: đơn giá
   forms:
     en: [unit prices]
   home: S9/03-unit-rates/03-better-buy
@@ -1074,6 +1086,7 @@
 - id: unitary-method
   term:
     en: unitary method
+    vi: phương pháp rút về đơn vị
   forms:
     en: []
   home: S9/03-unit-rates/04-unitary-method
@@ -1082,6 +1095,7 @@
 - id: speed
   term:
     en: speed
+    vi: vận tốc
   forms:
     en: [speeds, steady speed]
   home: S9/04-speed/01-how-fast
@@ -1089,6 +1103,7 @@
 - id: average-speed
   term:
     en: average speed
+    vi: vận tốc trung bình
   forms:
     en: [average speeds]
   home: S9/04-speed/04-average-speed
@@ -1096,6 +1111,7 @@
 - id: distance-time-graph
   term:
     en: distance-time graph
+    vi: đồ thị quãng đường theo thời gian
   forms:
     en: [distance-time graphs]
   home: S9/04-speed/05-distance-time-graphs
@@ -1104,6 +1120,7 @@
 - id: double-number-line
   term:
     en: double number line
+    vi: trục số kép
   forms:
     en: [double number lines]
   home: S9/05-double-number-lines/01-two-scales
@@ -1111,6 +1128,7 @@
 - id: conversion-factor
   term:
     en: conversion factor
+    vi: hệ số đổi đơn vị
   forms:
     en: [conversion factors]
   home: S9/05-double-number-lines/03-converting-units
@@ -1119,6 +1137,7 @@
 - id: percent
   term:
     en: percent
+    vi: phần trăm
   forms:
     en: [percents, percentage, percentages, per cent]
   home: S9/06-percent/01-percent-out-of-100
@@ -1126,6 +1145,7 @@
 - id: percent-bar
   term:
     en: percent bar
+    vi: thanh phần trăm
   forms:
     en: [percent bars]
   home: S9/06-percent/03-percent-of-a-quantity
@@ -1134,6 +1154,7 @@
 - id: percent-increase
   term:
     en: percent increase
+    vi: phần trăm tăng
   forms:
     en: [percent increases]
   home: S9/07-percent-change/01-percent-increase
@@ -1141,6 +1162,7 @@
 - id: multiplier
   term:
     en: multiplier
+    vi: hệ số nhân
   forms:
     en: [multipliers]
   home: S9/07-percent-change/01-percent-increase
@@ -1148,6 +1170,7 @@
 - id: percent-decrease
   term:
     en: percent decrease
+    vi: phần trăm giảm
   forms:
     en: [percent decreases]
   home: S9/07-percent-change/02-percent-decrease
@@ -1155,6 +1178,7 @@
 - id: percent-change
   term:
     en: percent change
+    vi: phần trăm thay đổi
   forms:
     en: [percent changes]
   home: S9/07-percent-change/03-finding-percent-change
@@ -1163,6 +1187,7 @@
 - id: principal
   term:
     en: principal
+    vi: tiền gốc
   forms:
     en: []
   home: S9/08-simple-interest/01-saving-and-borrowing
@@ -1170,6 +1195,7 @@
 - id: interest
   term:
     en: interest
+    vi: tiền lãi
   forms:
     en: []
   home: S9/08-simple-interest/01-saving-and-borrowing
@@ -1177,6 +1203,7 @@
 - id: interest-rate
   term:
     en: interest rate
+    vi: lãi suất
   forms:
     en: [interest rates, rate of interest]
   home: S9/08-simple-interest/01-saving-and-borrowing
@@ -1184,6 +1211,7 @@
 - id: simple-interest
   term:
     en: simple interest
+    vi: lãi đơn
   forms:
     en: []
   home: S9/08-simple-interest/02-interest-formula
@@ -1191,6 +1219,7 @@
 - id: compound-interest
   term:
     en: compound interest
+    vi: lãi kép
   forms:
     en: []
   home: S9/08-simple-interest/05-interest-on-interest
@@ -1199,6 +1228,7 @@
 - id: proportional-relationship
   term:
     en: proportional relationship
+    vi: quan hệ tỉ lệ thuận
   forms:
     en: [proportional relationships, proportional, directly proportional]
   home: S9/09-proportional/01-same-ratio-every-time
@@ -1206,6 +1236,7 @@
 - id: constant-of-proportionality
   term:
     en: constant of proportionality
+    vi: hệ số tỉ lệ
   forms:
     en: []
   home: S9/09-proportional/02-constant-of-proportionality
@@ -1214,6 +1245,7 @@
 - id: scale-drawing
   term:
     en: scale drawing
+    vi: hình vẽ theo tỉ lệ
   forms:
     en: [scale drawings]
   home: S9/10-scale-drawings/01-scale-of-a-drawing
@@ -1221,6 +1253,7 @@
 - id: scale
   term:
     en: scale
+    vi: tỉ lệ
   forms:
     en: [scales]
   home: S9/10-scale-drawings/01-scale-of-a-drawing
@@ -1228,6 +1261,7 @@
 - id: scale-bar
   term:
     en: scale bar
+    vi: thước tỉ lệ
   forms:
     en: [scale bars]
   home: S9/10-scale-drawings/02-maps-and-scale-bars
@@ -1235,6 +1269,7 @@
 - id: scale-factor
   term:
     en: scale factor
+    vi: tỉ số phóng
   forms:
     en: [scale factors]
   home: S9/10-scale-drawings/03-drawing-to-scale
@@ -1243,6 +1278,7 @@
 - id: inverse-proportion
   term:
     en: inverse proportion
+    vi: tỉ lệ nghịch
   forms:
     en: [inversely proportional, inverse proportions]
   home: S9/11-inverse-proportion/02-constant-product

@@ -1,0 +1,24 @@
+code: S9
+title: Tỉ số và tỉ lệ
+slug: ratio-and-rate
+level: middle
+grades: [6, 7]
+budget: 260
+prerequisites: [S8]
+lean_lib: S9
+chapters:
+  - 01-ratio
+  - 02-equal-ratios
+  - 03-unit-rates
+  - 04-speed
+  - 05-double-number-lines
+  - 06-percent
+  - 07-percent-change
+  - 08-simple-interest
+  - 09-proportional
+  - 10-scale-drawings
+  - 11-inverse-proportion
+source: content/S9-ratio-and-rate/volume.yaml
+source_hash: "64add6a5"
+translator: agent
+reviewed_by: ""
