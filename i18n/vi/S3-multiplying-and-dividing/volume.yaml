@@ -1,0 +1,26 @@
+code: S3
+title: Nhân và chia
+description: >-
+  Phép nhân là một cách nhanh để cộng các nhóm bằng nhau. Bạn sẽ học bảng cửu chương cùng các quy luật của nó, chia đều đồ vật, và giải các bài toán có lời văn với cả bốn phép tính.
+slug: multiplying-and-dividing
+level: elementary
+grades: [2, 3]
+budget: 200
+prerequisites: [S2]
+lean_lib: S3
+chapters:
+  - 01-equal-groups
+  - 02-arrays
+  - 03-tables-of-2-5-10
+  - 04-turn-around
+  - 05-more-tables
+  - 06-sharing-fairly
+  - 07-remainders
+  - 08-big-times-small
+  - 09-counting-squares
+  - 10-bar-graphs
+  - 11-stories-in-two-steps
+source: content/S3-multiplying-and-dividing/volume.yaml
+source_hash: "1796e836"
+translator: agent
+reviewed_by: ""
