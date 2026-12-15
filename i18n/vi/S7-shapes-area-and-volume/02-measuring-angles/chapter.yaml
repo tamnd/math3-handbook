@@ -1,0 +1,9 @@
+title: "Đo góc: độ và thước đo góc"
+budget: 18
+concepts: [degree, protractor]
+figures: [s7-prot-opening, s7-prot-full-turn, s7-prot-sixty, s7-prot-one-degree, s7-prot-parts, s7-prot-read, s7-prot-extend, s7-prot-draw-steps, s7-prot-benchmarks, s7-prot-reflex, s7-prot-game, s7-prot-on-a-line, s7-prot-around, s7-prot-opposite, s7-prot-tear, s7-prot-parallel, s7-prot-polygons, s7-prot-practice-measure, s7-prot-practice-missing]
+sources: [oconnor2000z, heath1921v1, clements2014, vandewalle2019]
+source: content/S7-shapes-area-and-volume/02-measuring-angles/chapter.yaml
+source_hash: "4d3b46f9"
+translator: agent
+reviewed_by: ""
