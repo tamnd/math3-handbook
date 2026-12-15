@@ -1,0 +1,9 @@
+title: "Cắt và ghép: hình bình hành, hình tam giác và hình thang"
+budget: 20
+concepts: [base-of-shape, height-of-shape]
+figures: [s7-cutm-opening, s7-cutm-base-height, s7-cutm-tri-heights, s7-cutm-para-cut, s7-cutm-para-same, s7-cutm-para-lean, s7-cutm-tri-double, s7-cutm-tri-right, s7-cutm-tri-obtuse, s7-cutm-tri-same, s7-cutm-trap-double, s7-cutm-trap-split, s7-cutm-grid-surround, s7-cutm-composite, s7-cutm-game, s7-cutm-practice, s7-cutm-practice-grid]
+sources: [robins1987, shen1999, heath1921v1, pick1899, clements2014, vandewalle2019]
+source: content/S7-shapes-area-and-volume/07-cut-and-move/chapter.yaml
+source_hash: "3b96bd5b"
+translator: agent
+reviewed_by: ""
