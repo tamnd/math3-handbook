@@ -1,0 +1,11 @@
+key: oeis2026
+type: web
+authors: [The OEIS Foundation]
+last_names: [OEIS Foundation]
+title: Welcome
+publisher: The On-Line Encyclopedia of Integer Sequences (OEIS wiki)
+year: 2026
+url: https://oeis.org/wiki/Welcome
+accessed: 2026-12-15
+open: true
+note: The welcome page of the encyclopedia. It tells how N. J. A. Sloane began the collection on file cards in 1964 as a graduate student at Cornell, the books of 1973 (2372 sequences) and 1995 (5487 sequences, with Simon Plouffe), and the move to the Internet in 1996. The front page oeis.org gives the present size, over 400 000 sequences.

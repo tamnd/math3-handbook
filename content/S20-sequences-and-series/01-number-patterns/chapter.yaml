@@ -1,0 +1,5 @@
+title: "Number patterns and their rules"
+budget: 20
+concepts: [number-sequence, sequence-term, nth-term, difference-sequence, second-differences, increasing-sequence, decreasing-sequence]
+figures: [s20-npt-opening, s20-npt-arrows, s20-npt-triangles, s20-npt-dots, s20-npt-term-test, s20-npt-table, s20-npt-rises, s20-npt-forks, s20-npt-wiggle, s20-npt-circles, s20-npt-kinds, s20-npt-settle, s20-npt-sticks, s20-npt-timeline]
+sources: [gelfand1993, graham1994, zeitz2017, guy1988, conway1996, oeis2026]
