@@ -11,6 +11,9 @@ Let $a$ and $b$ be integers with $b > 0$. There are unique integers $q$ and $r$ 
 $$ a = qb + r \quad \text{and} \quad 0 \leq r < b . $$
 :::
 
+::: lean thm:division-algorithm
+:::
+
 The integer $q$ is the **quotient** and $r$ is the **remainder** of $a$ on division by $b$. We write $a \bmod b$ for the remainder. So $23 \bmod 5 = 3$, $-7 \bmod 5 = 3$, and $20 \bmod 5 = 0$. The name "algorithm" is a tradition: the theorem says that $q$ and $r$ exist, and the proof shows how to find them.
 
 The theorem has two parts, existence and uniqueness, and the proof has two parts too. For the existence we use the picture: $r$ is the distance from $a$ down to the nearest multiple of $b$, that is, the least of the numbers $a - qb$ that are not negative. The well-ordering principle says that such a least number exists.

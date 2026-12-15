@@ -12,6 +12,9 @@ $$ ax + by = \gcd(a, b) . $$
 Moreover, $\gcd(a, b)$ is the least positive integer of the form $ax + by$ with $x, y \in \mathbb{Z}$.
 :::
 
+::: lean thm:bezout
+:::
+
 The equation $ax + by = \gcd(a, b)$ is **Bézout's identity**, and $x$ and $y$ are Bézout coefficients. For example, $\gcd(5, 3) = 1 = 5 \cdot 2 + 3 \cdot (-1)$, which is the saffron weighing, and $\gcd(30, 12) = 6 = 30 \cdot 1 + 12 \cdot (-2)$.
 
 The proof uses the well-ordering principle again, as the proof of @thm:division-algorithm did. We take the least positive integer combination of $a$ and $b$ and show that it is the gcd.

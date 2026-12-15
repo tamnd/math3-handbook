@@ -47,6 +47,9 @@ For all integers $a$, $b$, $c$, $x$ and $y$:
 5. If $b = 0$, then $a = bl = 0$ for some $l$, so $a = b$. If $b \neq 0$, then $a \neq 0$ too, since $0$ divides only $0$. By part 4, $\lvert a \rvert \leq \lvert b \rvert$ and $\lvert b \rvert \leq \lvert a \rvert$. So $\lvert a \rvert = \lvert b \rvert$, and $a = \pm b$.
 :::
 
+::: lean prop:divides-rules
+:::
+
 Part 3 is the rule that we use most often. An expression $bx + cy$ with integers $x$ and $y$ is an integer combination of $b$ and $c$, and the rule says: a common divisor of $b$ and $c$ divides each integer combination of them. Two special cases are $a \mid b + c$ and $a \mid b - c$. Part 4 says that a nonzero integer has only finitely many divisors, all between $-\lvert b \rvert$ and $\lvert b \rvert$. On the positive integers, parts 1, 2 and 5 say that divisibility is reflexive, transitive and antisymmetric: it is the partial order of @ex:rel-divides-order.
 
 ::: example ex:div-consecutive (Consecutive integers)

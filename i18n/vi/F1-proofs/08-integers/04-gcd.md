@@ -1,7 +1,7 @@
 ---
 title: Ước chung lớn nhất
 source: content/F1-proofs/08-integers/04-gcd.md
-source_hash: "7cd7d3de"
+source_hash: "02401591"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Cho $a$, $b$, $q$ và $r$ là các số nguyên với $a = qb + r$. Khi đó cá
 
 ::: proof
 Cho $d$ là một ước chung của $a$ và $b$. Khi đó $d$ chia hết $r = a - qb$, theo @prop:divides-rules, phần 3, nên $d$ là một ước chung của $b$ và $r$. Ngược lại, cho $d$ là một ước chung của $b$ và $r$. Khi đó $d$ chia hết $a = qb + r$, theo cùng quy tắc đó. Vậy hai cặp có cùng tập các ước chung, và cùng phần tử lớn nhất. Nếu $b = r = 0$ thì $a = 0$, và cả hai vế của đẳng thức đều là $\gcd(0, 0) = 0$.
+:::
+
+::: lean lem:gcd-step
 :::
 
 Lấy $a = 30$ và $b = 12$: $30 = 2 \cdot 12 + 6$, nên $\gcd(30, 12) = \gcd(12, 6)$. Rồi $12 = 2 \cdot 6 + 0$, nên $\gcd(12, 6) = \gcd(6, 0) = 6$. Hai phép chia đã cho đáp số, và ta không liệt kê ước nào.

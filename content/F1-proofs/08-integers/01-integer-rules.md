@@ -36,6 +36,9 @@ For all integers $a$ and $b$:
 4. By part 3 and rules 1 and 2, $(-a)(-b) = (-1)a(-1)b = (-1)(-1)ab$. By part 3, $(-1)(-1) = -(-1) = 1$. So $(-a)(-b) = ab$.
 :::
 
+::: lean prop:int-arith-rules
+:::
+
 Part 4 is the rule "minus times minus is plus" that puzzles many pupils. Here it is not a convention. It follows from the distributive law: if $(-1)(-1)$ were not 1, then $a(b + c) = ab + ac$ would fail for some integers.
 
 ## The rules of order

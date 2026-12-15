@@ -84,6 +84,9 @@ which is a representation $n = (e_j \dots e_0 r)_b$, since $0 \leq r < b$ and $e
 Uniqueness. Let $n = (d_k \dots d_0)_b$ be any representation. As we saw above the theorem, $n = (d_k b^{k-1} + \dots + d_1) b + d_0$ with $0 \leq d_0 < b$, so by the uniqueness in @thm:division-algorithm, $d_0 = r$, and $d_k b^{k-1} + \dots + d_1 = q$. If $k = 0$, then $q = 0$. If $k \geq 1$, then $q = (d_k \dots d_1)_b$ is a representation of $q$, so $q \geq 1$. By the induction hypothesis $q$ has one representation, so the digits $d_k, \dots, d_1$ are determined by $q$. In both cases all the digits are determined by $n$, so $n$ has only one representation.
 :::
 
+::: lean prop:base-representation-unique
+:::
+
 The proof has no separate base case. For $n = 1$, or any $n < b$, the induction hypothesis is not used: the quotient is 0, and the argument works directly.
 
 A consequence is a count of the digits. The number $n$ has $k + 1$ digits in base $b$ exactly when $b^k \leq n < b^{k+1}$. The largest number with $k + 1$ digits is $(b - 1)(b^k + \dots + b + 1) = b^{k+1} - 1$ by the geometric sum (@prop:finite-geometric-sum), and the smallest is $(10 \dots 0)_b = b^k$. So a number with 30 decimal digits has about $30 / \log_{10} 2 \approx 100$ binary digits. Euclid's algorithm on numbers with $k$ digits makes at most about $2 \log_2 10 \cdot k < 7k$ divisions by @prop:div-euclid-halving: its cost grows with the number of digits, not with the size of the numbers.

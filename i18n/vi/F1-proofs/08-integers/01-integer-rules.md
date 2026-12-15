@@ -1,7 +1,7 @@
 ---
 title: Các số nguyên
 source: content/F1-proofs/08-integers/01-integer-rules.md
-source_hash: "439dadec"
+source_hash: "c02211c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Với mọi số nguyên $a$ và $b$:
 2. Giả sử $a + x = 0$. Cộng $-a$ vào hai vế: $(-a) + (a + x) = (-a) + 0$. Theo các quy tắc 2, 1 và 5, vế trái là $((-a) + a) + x = 0 + x = x$, và vế phải là $-a$. Vậy $x = -a$.
 3. Ta có $a + (-1)a = 1 \cdot a + (-1) a = (1 + (-1)) a = 0 \cdot a = 0$, theo quy tắc 3 và phần 1. Theo phần 2, $(-1)a = -a$. Ngoài ra $(-a) + a = 0$, nên theo phần 2 với $-a$ thay cho $a$, số nguyên $a$ là số đối của $-a$, tức là $-(-a) = a$.
 4. Theo phần 3 và các quy tắc 1 và 2, $(-a)(-b) = (-1)a(-1)b = (-1)(-1)ab$. Theo phần 3, $(-1)(-1) = -(-1) = 1$. Vậy $(-a)(-b) = ab$.
+:::
+
+::: lean prop:int-arith-rules
 :::
 
 Phần 4 là quy tắc “âm nhân âm thành dương” khiến nhiều học sinh băn khoăn. Ở đây nó không phải là một quy ước. Nó suy ra từ luật phân phối: nếu $(-1)(-1)$ không bằng 1, thì $a(b + c) = ab + ac$ sẽ sai với một số số nguyên nào đó.

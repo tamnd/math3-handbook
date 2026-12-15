@@ -1,7 +1,7 @@
 ---
 title: Đẳng thức Bézout
 source: content/F1-proofs/08-integers/05-bezout.md
-source_hash: "8c2e1454"
+source_hash: "09089e4a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một cửa hàng có một cái cân đĩa và hai loại quả cân, loại 5 
 Cho $a$ và $b$ là các số nguyên không đồng thời bằng 0. Có các số nguyên $x$ và $y$ với
 $$ ax + by = \gcd(a, b) . $$
 Hơn nữa, $\gcd(a, b)$ là số nguyên dương nhỏ nhất có dạng $ax + by$ với $x, y \in \mathbb{Z}$.
+:::
+
+::: lean thm:bezout
 :::
 
 Phương trình $ax + by = \gcd(a, b)$ là **đẳng thức Bézout**, và $x$ và $y$ là các hệ số Bézout. Chẳng hạn, $\gcd(5, 3) = 1 = 5 \cdot 2 + 3 \cdot (-1)$, đó chính là phép cân nghệ tây, và $\gcd(30, 12) = 6 = 30 \cdot 1 + 12 \cdot (-2)$.

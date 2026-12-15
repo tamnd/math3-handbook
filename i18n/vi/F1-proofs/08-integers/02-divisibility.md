@@ -1,7 +1,7 @@
 ---
 title: Tính chia hết
 source: content/F1-proofs/08-integers/02-divisibility.md
-source_hash: "42e9beab"
+source_hash: "379b60a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Với mọi số nguyên $a$, $b$, $c$, $x$ và $y$:
 3. Đặt $b = ak$ và $c = al$. Khi đó $bx + cy = akx + aly = a(kx + ly)$, và $kx + ly$ là một số nguyên.
 4. Đặt $b = ak$. Vì $b \neq 0$, nên cả $a \neq 0$ và $k \neq 0$, do đó $\lvert a \rvert > 0$ và $\lvert k \rvert \geq 1$. Nhân $1 \leq \lvert k \rvert$ với $\lvert a \rvert$ (@prop:int-order-rules, phần 3): $\lvert a \rvert \leq \lvert a \rvert \lvert k \rvert = \lvert b \rvert$.
 5. Nếu $b = 0$ thì $a = bl = 0$ với một $l$ nào đó, nên $a = b$. Nếu $b \neq 0$ thì $a \neq 0$, vì $0$ chỉ chia hết $0$. Theo phần 4, $\lvert a \rvert \leq \lvert b \rvert$ và $\lvert b \rvert \leq \lvert a \rvert$. Vậy $\lvert a \rvert = \lvert b \rvert$, và $a = \pm b$.
+:::
+
+::: lean prop:divides-rules
 :::
 
 Phần 3 là quy tắc ta dùng nhiều nhất. Một biểu thức $bx + cy$ với các số nguyên $x$ và $y$ là một tổ hợp nguyên của $b$ và $c$, và quy tắc nói rằng: một ước chung của $b$ và $c$ chia hết mọi tổ hợp nguyên của chúng. Hai trường hợp riêng là $a \mid b + c$ và $a \mid b - c$. Phần 4 nói rằng một số nguyên khác 0 chỉ có hữu hạn ước, tất cả đều nằm giữa $-\lvert b \rvert$ và $\lvert b \rvert$. Trên các số nguyên dương, các phần 1, 2 và 5 nói rằng quan hệ chia hết có tính phản xạ, bắc cầu và phản đối xứng: đó là thứ tự bộ phận ở @ex:rel-divides-order.

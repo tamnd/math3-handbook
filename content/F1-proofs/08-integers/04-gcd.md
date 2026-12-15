@@ -32,6 +32,9 @@ Let $a$, $b$, $q$ and $r$ be integers with $a = qb + r$. Then $a$ and $b$ have t
 Let $d$ be a common divisor of $a$ and $b$. Then $d$ divides $r = a - qb$, by @prop:divides-rules, part 3, so $d$ is a common divisor of $b$ and $r$. Conversely, let $d$ be a common divisor of $b$ and $r$. Then $d$ divides $a = qb + r$, by the same rule. So the two pairs have the same set of common divisors, and the same largest element. If $b = r = 0$, then $a = 0$ too, and both sides of the equation are $\gcd(0, 0) = 0$.
 :::
 
+::: lean lem:gcd-step
+:::
+
 Take $a = 30$ and $b = 12$: $30 = 2 \cdot 12 + 6$, so $\gcd(30, 12) = \gcd(12, 6)$. Then $12 = 2 \cdot 6 + 0$, so $\gcd(12, 6) = \gcd(6, 0) = 6$. Two divisions gave the answer, and we listed no divisors.
 
 ## Euclid's algorithm

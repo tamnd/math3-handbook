@@ -1,7 +1,7 @@
 ---
 title: Thuật toán chia
 source: content/F1-proofs/08-integers/03-division-algorithm.md
-source_hash: "0054f22a"
+source_hash: "6a82e075"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Không phải số nguyên nào cũng chia hết mọi số nguyên khác, nên 
 ::: theorem thm:division-algorithm (Thuật toán chia)
 Cho $a$ và $b$ là các số nguyên với $b > 0$. Có duy nhất các số nguyên $q$ và $r$ với
 $$ a = qb + r \quad \text{và} \quad 0 \leq r < b . $$
+:::
+
+::: lean thm:division-algorithm
 :::
 
 Số nguyên $q$ là **thương** và $r$ là **số dư** của $a$ khi chia cho $b$. Ta viết $a \bmod b$ cho số dư. Vậy $23 \bmod 5 = 3$, $-7 \bmod 5 = 3$, và $20 \bmod 5 = 0$. Cái tên “thuật toán” là theo truyền thống: định lý nói rằng $q$ và $r$ tồn tại, và chứng minh chỉ ra cách tìm chúng.

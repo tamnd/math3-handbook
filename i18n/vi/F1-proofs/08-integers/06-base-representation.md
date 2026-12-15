@@ -1,7 +1,7 @@
 ---
 title: Biểu diễn theo cơ số b
 source: content/F1-proofs/08-integers/06-base-representation.md
-source_hash: "4fb9c8f1"
+source_hash: "1e54e547"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,6 +86,9 @@ $$ n = qb + r = e_j b^{j+1} + \dots + e_0 b + r , $$
 đây là một biểu diễn $n = (e_j \dots e_0 r)_b$, vì $0 \leq r < b$ và $e_j \neq 0$.
 
 Tính duy nhất. Cho $n = (d_k \dots d_0)_b$ là một biểu diễn bất kỳ. Như ta đã thấy ở trên định lý, $n = (d_k b^{k-1} + \dots + d_1) b + d_0$ với $0 \leq d_0 < b$, nên theo tính duy nhất trong @thm:division-algorithm, $d_0 = r$, và $d_k b^{k-1} + \dots + d_1 = q$. Nếu $k = 0$ thì $q = 0$. Nếu $k \geq 1$ thì $q = (d_k \dots d_1)_b$ là một biểu diễn của $q$, nên $q \geq 1$. Theo giả thiết quy nạp, $q$ có một biểu diễn duy nhất, nên các chữ số $d_k, \dots, d_1$ được xác định bởi $q$. Trong cả hai trường hợp, mọi chữ số đều được xác định bởi $n$, nên $n$ chỉ có một biểu diễn.
+:::
+
+::: lean prop:base-representation-unique
 :::
 
 Chứng minh không có bước cơ sở riêng. Với $n = 1$, hay với mọi $n < b$, giả thiết quy nạp không được dùng đến: thương bằng 0, và lập luận đi thẳng tới kết luận.
