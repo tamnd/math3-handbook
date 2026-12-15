@@ -1,0 +1,9 @@
+title: Chuỗi lũy thừa
+budget: 26
+concepts: [power-series, radius-of-convergence, interval-of-convergence, taylor-series, analytic-function, binomial-series]
+figures: [n1-geometric-partial-sums, n1-radius, n1-termwise-derivative, n1-analytic-vs-smooth, n1-binomial-series, n1-abel-limit, n1-arctan-series]
+sources: [abbott2015, rudin1976, spivak2008, knopp1990, hairer2008, cauchy1821, bradley2009, hadamard1892, abel1826, tauber1897, oconnor2000m, oconnor2000g, oconnor2003m]
+source: content/N1-calculus/15-power-series/chapter.yaml
+source_hash: "6e3b00ce"
+translator: agent
+reviewed_by: ""
