@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.53pt" height="69.6pt" viewBox="0 0 310.53 69.6">
 <!-- figure s6-front-ruler from figs/S6/s6-front-ruler.py, function front_ruler; fig:s6-front-ruler -->
-<metadata id="m3-figure">{"name": "s6-front-ruler", "source": "figs/S6/s6-front-ruler.py", "function": "front_ruler", "labels": ["fig:s6-front-ruler"], "sha256": "aaf5fff78a36bde9d6257789bd3dc78010a4f65797c6055f577a815c3c922d3e", "alt": "A ruler from 0 to 10 centimetres with millimetre ticks. A pencil above it reaches from 0 to 7.3 centimetres. A brace shows that 1 centimetre is 10 millimetres."}</metadata>
+<metadata id="m3-figure">{"name": "s6-front-ruler", "source": "figs/S6/s6-front-ruler.py", "function": "front_ruler", "labels": ["fig:s6-front-ruler"], "sha256": "88173b9c9278a27cf99cbd88798ed179702b2bcc5e5d11462dc3de7f4ffaaa39", "alt": "A ruler from 0 to 10 centimetres with millimetre ticks. A pencil above it reaches from 0 to 7.3 centimetres. A brace shows that 1 centimetre is 10 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

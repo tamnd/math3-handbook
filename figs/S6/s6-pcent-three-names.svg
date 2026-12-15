@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.54pt" height="74.94pt" viewBox="0 0 300.54 74.94">
 <!-- figure s6-pcent-three-names from figs/S6/s6-pcent-three-names.py, function three_names; fig:pcent-three-names -->
-<metadata id="m3-figure">{"name": "s6-pcent-three-names", "source": "figs/S6/s6-pcent-three-names.py", "function": "three_names", "labels": ["fig:pcent-three-names"], "sha256": "1c59ff5a2162c86b0adbe76ebce44eba6d3f8daf927db1b579e3a5fa8b7c1ac5", "alt": "A number line from 0 to 1. At 0, one quarter, one half, three quarters and 1 it shows the fraction above, and the decimal and the percent below."}</metadata>
+<metadata id="m3-figure">{"name": "s6-pcent-three-names", "source": "figs/S6/s6-pcent-three-names.py", "function": "three_names", "labels": ["fig:pcent-three-names"], "sha256": "7642de07698c5ef12aec89cfe97a65eee7d7cb5033ef72d056aa1acf6ea8ebf3", "alt": "A number line from 0 to 1. At 0, one quarter, one half, three quarters and 1 it shows the fraction above, and the decimal and the percent below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

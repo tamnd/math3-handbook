@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234.97pt" height="110.77pt" viewBox="0 0 234.97 110.77">
 <!-- figure s6-dadd-jumps from figs/S6/s6-dadd-jumps.py, function jumps; fig:dadd-jumps -->
-<metadata id="m3-figure">{"name": "s6-dadd-jumps", "source": "figs/S6/s6-dadd-jumps.py", "function": "jumps", "labels": ["fig:dadd-jumps"], "sha256": "6611552bd834701a896d59a62504ae2e4fadc6390642ac8675b53f523baf749c", "alt": "Two bars. Kim's bar is 2.85 metres long. Ben's bar is shorter by a hatched piece of 0.4 metres, and its length is marked with a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dadd-jumps", "source": "figs/S6/s6-dadd-jumps.py", "function": "jumps", "labels": ["fig:dadd-jumps"], "sha256": "91a6263fb5874311cd4a6c0942fe53a4b04faa548e94a00d98ad290d8a76599a", "alt": "Two bars. Kim's bar is 2.85 metres long. Ben's bar is shorter by a hatched piece of 0.4 metres, and its length is marked with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

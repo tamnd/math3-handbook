@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.04pt" height="131.6pt" viewBox="0 0 378.04 131.6">
 <!-- figure s6-tenth-squares from figs/S6/s6-tenth-squares.py, function squares; fig:tenth-squares -->
-<metadata id="m3-figure">{"name": "s6-tenth-squares", "source": "figs/S6/s6-tenth-squares.py", "function": "squares", "labels": ["fig:tenth-squares"], "sha256": "58629814eb8975c071a48adb339a3f0f59766749aa43a43b6bd3608ee0080f37", "alt": "Three hundred squares: one with 1 cell shaded, 0.01; one with a column of 10 cells shaded, 0.1; one with 3 columns and 5 cells shaded, 0.35."}</metadata>
+<metadata id="m3-figure">{"name": "s6-tenth-squares", "source": "figs/S6/s6-tenth-squares.py", "function": "squares", "labels": ["fig:tenth-squares"], "sha256": "a8d23c9fae7f939375b359649244a1fad406fe39a25197b28ee5ac62d721610d", "alt": "Three hundred squares: one with 1 cell shaded, 0.01; one with a column of 10 cells shaded, 0.1; one with 3 columns and 5 cells shaded, 0.35."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

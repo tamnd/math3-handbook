@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="261.97pt" height="140.14pt" viewBox="0 0 261.97 140.14">
 <!-- figure s6-tenth-chart from figs/S6/s6-tenth-chart.py, function chart; fig:tenth-chart -->
-<metadata id="m3-figure">{"name": "s6-tenth-chart", "source": "figs/S6/s6-tenth-chart.py", "function": "chart", "labels": ["fig:tenth-chart"], "sha256": "f2665c3a209d9dba663ba95c1c377e89247381f4fe80293f8541c502308ed1df", "alt": "A place value chart with columns ones, tenths and hundredths. The rows show 0.3, 0.35, 2.05 and 1.4."}</metadata>
+<metadata id="m3-figure">{"name": "s6-tenth-chart", "source": "figs/S6/s6-tenth-chart.py", "function": "chart", "labels": ["fig:tenth-chart"], "sha256": "1e3fa2fa996176cd77edf2d4e4925e6cb2f2e9af614606c8182b8577f36a08a9", "alt": "A place value chart with columns ones, tenths and hundredths. The rows show 0.3, 0.35, 2.05 and 1.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

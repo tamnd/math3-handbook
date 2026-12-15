@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.73pt" height="157.55pt" viewBox="0 0 294.73 157.55">
 <!-- figure s6-dmul-area-big from figs/S6/s6-dmul-area-big.py, function area_big; fig:dmul-area-big -->
-<metadata id="m3-figure">{"name": "s6-dmul-area-big", "source": "figs/S6/s6-dmul-area-big.py", "function": "area_big", "labels": ["fig:dmul-area-big"], "sha256": "e1fe5106cd1f5c7908e0eccaa9a19fc54601e4cf0796fe8c16c11fb3e87bdd95", "alt": "Two hundred squares side by side. The first 12 columns are tinted and the bottom 4 rows are hatched. The 48 cells that are in both are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dmul-area-big", "source": "figs/S6/s6-dmul-area-big.py", "function": "area_big", "labels": ["fig:dmul-area-big"], "sha256": "0b0c007cebae3fb507c08ab164b4a497d86591abd5fd31972bd3b03394e61841", "alt": "Two hundred squares side by side. The first 12 columns are tinted and the bottom 4 rows are hatched. The 48 cells that are in both are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

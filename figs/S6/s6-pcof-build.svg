@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="85.92pt" viewBox="0 0 302.16 85.92">
 <!-- figure s6-pcof-build from figs/S6/s6-pcof-build.py, function build; fig:pcof-build -->
-<metadata id="m3-figure">{"name": "s6-pcof-build", "source": "figs/S6/s6-pcof-build.py", "function": "build", "labels": ["fig:pcof-build"], "sha256": "9a976fc8b1838fe79ba623d0be6c28adbd4cb28a3bc1ab161c925ff203aefbe3", "alt": "A bar for 400 cut into 10 parts of 40. Three parts are shaded, 30 percent, which is 120. Half of the next part is hatched, 5 percent, which is 20."}</metadata>
+<metadata id="m3-figure">{"name": "s6-pcof-build", "source": "figs/S6/s6-pcof-build.py", "function": "build", "labels": ["fig:pcof-build"], "sha256": "23842eae490ba0bad1aac6155f868c36674602e764bf96a84d77b997803f9647", "alt": "A bar for 400 cut into 10 parts of 40. Three parts are shaded, 30 percent, which is 120. Half of the next part is hatched, 5 percent, which is 20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200.55pt" height="176.97pt" viewBox="0 0 200.55 176.97">
 <!-- figure s6-dmul-area-tenths from figs/S6/s6-dmul-area-tenths.py, function area_tenths; fig:dmul-area-tenths -->
-<metadata id="m3-figure">{"name": "s6-dmul-area-tenths", "source": "figs/S6/s6-dmul-area-tenths.py", "function": "area_tenths", "labels": ["fig:dmul-area-tenths"], "sha256": "08927cb8ed929397c5f9c55a290e33997937838395339b84b59c8aacf6813585", "alt": "A hundred square. The first 3 columns are tinted and the bottom 7 rows are hatched. The 21 cells that are in both are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dmul-area-tenths", "source": "figs/S6/s6-dmul-area-tenths.py", "function": "area_tenths", "labels": ["fig:dmul-area-tenths"], "sha256": "ff31cb6f4556d261ec5ca75feec9d63deff14b025e83ef2fd53e1526db31eb97", "alt": "A hundred square. The first 3 columns are tinted and the bottom 7 rows are hatched. The 21 cells that are in both are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

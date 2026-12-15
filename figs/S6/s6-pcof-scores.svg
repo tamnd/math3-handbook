@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.87pt" height="152.94pt" viewBox="0 0 290.87 152.94">
 <!-- figure s6-pcof-scores from figs/S6/s6-pcof-scores.py, function scores; fig:pcof-scores -->
-<metadata id="m3-figure">{"name": "s6-pcof-scores", "source": "figs/S6/s6-pcof-scores.py", "function": "scores", "labels": ["fig:pcof-scores"], "sha256": "75f12693c72e397545ac680913e570dff2b7c65229afd6cc7a1b42642cfc6eb6", "alt": "Two hundred squares. The first is cut into 20 blocks of 5 cells, with 17 blocks shaded. The second is cut into 25 blocks of 4 cells, with 21 blocks shaded."}</metadata>
+<metadata id="m3-figure">{"name": "s6-pcof-scores", "source": "figs/S6/s6-pcof-scores.py", "function": "scores", "labels": ["fig:pcof-scores"], "sha256": "896232aa080e97ab5ac73e3802c156b65a9a063b4b4dc509779879954ab48c1b", "alt": "Two hundred squares. The first is cut into 20 blocks of 5 cells, with 17 blocks shaded. The second is cut into 25 blocks of 4 cells, with 21 blocks shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

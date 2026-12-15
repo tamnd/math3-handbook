@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.63pt" height="116.4pt" viewBox="0 0 300.63 116.4">
 <!-- figure s6-dadd-carry-steps from figs/S6/s6-dadd-carry-steps.py, function steps; fig:dadd-carry-steps -->
-<metadata id="m3-figure">{"name": "s6-dadd-carry-steps", "source": "figs/S6/s6-dadd-carry-steps.py", "function": "steps", "labels": ["fig:dadd-carry-steps"], "sha256": "435017b9a55afa0ec936bf9e38b952d759143d73e2bb9d6eead133e25cd7a59a", "alt": "3.67 plus 2.85 in columns in three steps. The hundredths give 12, so 2 is written and 1 tenth is carried. The tenths give 15, so 5 is written and 1 one is carried. The ones give 6. The sum is 6.52."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dadd-carry-steps", "source": "figs/S6/s6-dadd-carry-steps.py", "function": "steps", "labels": ["fig:dadd-carry-steps"], "sha256": "73a9748d041941eafde8d694f6016c75daa27f6151829f6d1824b429ceb1ee70", "alt": "3.67 plus 2.85 in columns in three steps. The hundredths give 12, so 2 is written and 1 tenth is carried. The tenths give 15, so 5 is written and 1 one is carried. The ones give 6. The sum is 6.52."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.49pt" height="133.68pt" viewBox="0 0 276.49 133.68">
 <!-- figure s6-tenth-quarter from figs/S6/s6-tenth-quarter.py, function quarter; fig:tenth-quarter -->
-<metadata id="m3-figure">{"name": "s6-tenth-quarter", "source": "figs/S6/s6-tenth-quarter.py", "function": "quarter", "labels": ["fig:tenth-quarter"], "sha256": "33b1d5d53af7ef694293a1551603296b8874df3081306dc984529392f3be0be4", "alt": "Two hundred squares cut into quarters: one quarter shaded is 25 cells, 0.25; three quarters shaded are 75 cells, 0.75."}</metadata>
+<metadata id="m3-figure">{"name": "s6-tenth-quarter", "source": "figs/S6/s6-tenth-quarter.py", "function": "quarter", "labels": ["fig:tenth-quarter"], "sha256": "581c65582da670785c31114bbc457d7df137ba1270fb102fc349cea08e30ea95", "alt": "Two hundred squares cut into quarters: one quarter shaded is 25 cells, 0.25; three quarters shaded are 75 cells, 0.75."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

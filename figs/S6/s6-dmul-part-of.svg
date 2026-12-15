@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.5pt" height="138.17pt" viewBox="0 0 264.5 138.17">
 <!-- figure s6-dmul-part-of from figs/S6/s6-dmul-part-of.py, function part_of; fig:dmul-part-of -->
-<metadata id="m3-figure">{"name": "s6-dmul-part-of", "source": "figs/S6/s6-dmul-part-of.py", "function": "part_of", "labels": ["fig:dmul-part-of"], "sha256": "479c3e037cce616ce66b4e8342dbf48b0e2a63e867992c005d65157475eb57ef", "alt": "Two bars. The first bar is 8 long and cut into 2 halves; one half is shaded and is 4. The second bar is 20 long and cut into 10 equal parts of 2; three parts are shaded and make 6."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dmul-part-of", "source": "figs/S6/s6-dmul-part-of.py", "function": "part_of", "labels": ["fig:dmul-part-of"], "sha256": "97eded624470b95b48fc0d1d457824f7de6f7f50ceb9020cd71acf3e57efeb1b", "alt": "Two bars. The first bar is 8 long and cut into 2 halves; one half is shaded and is 4. The second bar is 20 long and cut into 10 equal parts of 2; three parts are shaded and make 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

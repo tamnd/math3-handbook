@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206.74pt" height="161.17pt" viewBox="0 0 206.74 161.17">
 <!-- figure s6-pcof-practice-bars from figs/S6/s6-pcof-practice-bars.py, function practice; fig:pcof-practice-bars -->
-<metadata id="m3-figure">{"name": "s6-pcof-practice-bars", "source": "figs/S6/s6-pcof-practice-bars.py", "function": "practice", "labels": ["fig:pcof-practice-bars"], "sha256": "dd0481b7154f9c799e82d6eca921856b75cb5ad4cc8ea482234dfcd6a7b7d2aa", "alt": "Three bars. A bar for 120 in 4 parts with 1 shaded. A bar for 90 in 10 parts with 3 shaded. A bar for 50 in 5 parts with 2 shaded."}</metadata>
+<metadata id="m3-figure">{"name": "s6-pcof-practice-bars", "source": "figs/S6/s6-pcof-practice-bars.py", "function": "practice", "labels": ["fig:pcof-practice-bars"], "sha256": "66ddea3cb369a776022fef00d31159291ff8942334b786880296e2831a0d1189", "alt": "Three bars. A bar for 120 in 4 parts with 1 shaded. A bar for 90 in 10 parts with 3 shaded. A bar for 50 in 5 parts with 2 shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

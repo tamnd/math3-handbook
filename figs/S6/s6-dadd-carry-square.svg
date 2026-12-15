@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="154.86pt" height="154.84pt" viewBox="0 0 154.86 154.84">
 <!-- figure s6-dadd-carry-square from figs/S6/s6-dadd-carry-square.py, function carry_square; fig:dadd-carry-square -->
-<metadata id="m3-figure">{"name": "s6-dadd-carry-square", "source": "figs/S6/s6-dadd-carry-square.py", "function": "carry_square", "labels": ["fig:dadd-carry-square"], "sha256": "85b47127a4c7104a9b8bde937e86868bf9907b81056aa5b6142f13e163b8e85b", "alt": "A hundred square with 47 shaded cells and 35 hatched cells after them. Together they fill 8 columns and 2 cells."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dadd-carry-square", "source": "figs/S6/s6-dadd-carry-square.py", "function": "carry_square", "labels": ["fig:dadd-carry-square"], "sha256": "42525b22d2c64bdbc0553f7e912ca51fd0e42f40d47b8be9ad772e17f071dd0d", "alt": "A hundred square with 47 shaded cells and 35 hatched cells after them. Together they fill 8 columns and 2 cells."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 57 132 L 83 132 L 83 154.68 L 57 154.68 Z M 57 132 "/>

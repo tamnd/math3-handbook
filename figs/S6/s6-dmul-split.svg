@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.73pt" height="150.91pt" viewBox="0 0 289.73 150.91">
 <!-- figure s6-dmul-split from figs/S6/s6-dmul-split.py, function split; fig:dmul-split -->
-<metadata id="m3-figure">{"name": "s6-dmul-split", "source": "figs/S6/s6-dmul-split.py", "function": "split", "labels": ["fig:dmul-split"], "sha256": "1f5bdd60a716c8e628232b9a0a45451bd3b0f0070830a3dfea86525f14ce0789", "alt": "A rectangle 2.3 wide and 1.4 high, cut into four parts by the widths 2 and 0.3 and the heights 1 and 0.4. The parts are 2, 0.3, 0.8 and 0.12."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dmul-split", "source": "figs/S6/s6-dmul-split.py", "function": "split", "labels": ["fig:dmul-split"], "sha256": "944bd062ee26ffc0cc49b99d8a7e9fa6f03d59452e666647ef3ca83d07103dcc", "alt": "A rectangle 2.3 wide and 1.4 high, cut into four parts by the widths 2 and 0.3 and the heights 1 and 0.4. The parts are 2, 0.3, 0.8 and 0.12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

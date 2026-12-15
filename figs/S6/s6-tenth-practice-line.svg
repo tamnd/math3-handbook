@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.26pt" height="99.35pt" viewBox="0 0 299.26 99.35">
 <!-- figure s6-tenth-practice-line from figs/S6/s6-tenth-practice-line.py, function practice_line; fig:tenth-practice-line -->
-<metadata id="m3-figure">{"name": "s6-tenth-practice-line", "source": "figs/S6/s6-tenth-practice-line.py", "function": "practice_line", "labels": ["fig:tenth-practice-line"], "sha256": "ff8e48a88052ddf90a0d42b7c3b263db16e2b11aa31c639f0cbc038ff1f207e8", "alt": "Two number lines. The first goes from 0 to 2 in tenths with points A, B and C. The second goes from 2.6 to 2.7 in hundredths with points D and E."}</metadata>
+<metadata id="m3-figure">{"name": "s6-tenth-practice-line", "source": "figs/S6/s6-tenth-practice-line.py", "function": "practice_line", "labels": ["fig:tenth-practice-line"], "sha256": "88cc0ec92cb7faffc00fcd5fb5b4203411561ba42b3e5591da52070a30b00fa8", "alt": "Two number lines. The first goes from 0 to 2 in tenths with points A, B and C. The second goes from 2.6 to 2.7 in hundredths with points D and E."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

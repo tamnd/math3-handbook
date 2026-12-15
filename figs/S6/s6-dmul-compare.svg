@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.69pt" height="67.76pt" viewBox="0 0 297.69 67.76">
 <!-- figure s6-dmul-compare from figs/S6/s6-dmul-compare.py, function compare; fig:dmul-compare -->
-<metadata id="m3-figure">{"name": "s6-dmul-compare", "source": "figs/S6/s6-dmul-compare.py", "function": "compare", "labels": ["fig:dmul-compare"], "sha256": "d8e2b1df380caee38d5cd8fcb1d461860cd445b624a7ee0877a9e3918af364bc", "alt": "A number line from 0 to 13. Three arrows start at 0. The first ends at 4 and is 8 times 0.5. The second ends at 8 and is 8 times 1. The third ends at 12 and is 8 times 1.5."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dmul-compare", "source": "figs/S6/s6-dmul-compare.py", "function": "compare", "labels": ["fig:dmul-compare"], "sha256": "f5e28b2d5af708b286c55ba0fa94ed1c4797f1b80bfb9363b6f84785c76d22f6", "alt": "A number line from 0 to 13. Three arrows start at 0. The first ends at 4 and is 8 times 0.5. The second ends at 8 and is 8 times 1. The third ends at 12 and is 8 times 1.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="244.53pt" height="140.44pt" viewBox="0 0 244.53 140.44">
 <!-- figure s6-tenth-game from figs/S6/s6-tenth-game.py, function game; fig:tenth-game -->
-<metadata id="m3-figure">{"name": "s6-tenth-game", "source": "figs/S6/s6-tenth-game.py", "function": "game", "labels": ["fig:tenth-game"], "sha256": "8e464445a1862c5578d82f18e354d95fe4be316be6fbe6c4c31928b72c3294d5", "alt": "A hundred square with 5 columns and 7 cells shaded, 0.57, and a die that shows 5."}</metadata>
+<metadata id="m3-figure">{"name": "s6-tenth-game", "source": "figs/S6/s6-tenth-game.py", "function": "game", "labels": ["fig:tenth-game"], "sha256": "6e1adc81b3622df27f5b2cdd46461363c7ef0dac1673a516225bcb876fb5e822", "alt": "A hundred square with 5 columns and 7 cells shaded, 0.57, and a die that shows 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

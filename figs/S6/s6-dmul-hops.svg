@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.47pt" height="48.28pt" viewBox="0 0 301.47 48.28">
 <!-- figure s6-dmul-hops from figs/S6/s6-dmul-hops.py, function hops; fig:dmul-hops -->
-<metadata id="m3-figure">{"name": "s6-dmul-hops", "source": "figs/S6/s6-dmul-hops.py", "function": "hops", "labels": ["fig:dmul-hops"], "sha256": "a881e3ef599873f9b12a979b9f1e7ce7a512022933abe4f9dfe3b7c825a3a1df", "alt": "A number line from 0 to 1.5 in tenths. Four hops of 0.3 go from 0 to 0.3, 0.6, 0.9 and 1.2."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dmul-hops", "source": "figs/S6/s6-dmul-hops.py", "function": "hops", "labels": ["fig:dmul-hops"], "sha256": "60ee8d8c52fe7b1cb0dcd5da00875f3be60fcc2c3d3961141defc5751b53c30f", "alt": "A number line from 0 to 1.5 in tenths. Four hops of 0.3 go from 0 to 0.3, 0.6, 0.9 and 1.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

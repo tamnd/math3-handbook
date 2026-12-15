@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.95pt" height="38.62pt" viewBox="0 0 305.95 38.62">
 <!-- figure s6-pcent-practice-line from figs/S6/s6-pcent-practice-line.py, function practice_line; fig:pcent-practice-line -->
-<metadata id="m3-figure">{"name": "s6-pcent-practice-line", "source": "figs/S6/s6-pcent-practice-line.py", "function": "practice_line", "labels": ["fig:pcent-practice-line"], "sha256": "c43fb0a87a4d6f1dc390f80a9a924868872245140a8fecbacbbeb51d7327cc96", "alt": "A number line from 0 to 200 percent with a tick at each 10 percent. Points A, B, C and D sit on it."}</metadata>
+<metadata id="m3-figure">{"name": "s6-pcent-practice-line", "source": "figs/S6/s6-pcent-practice-line.py", "function": "practice_line", "labels": ["fig:pcent-practice-line"], "sha256": "b1544b7b3c51e59fbd71e5d7ce7eee6d21e722b84c29c040421e89ff61735f12", "alt": "A number line from 0 to 200 percent with a tick at each 10 percent. Points A, B, C and D sit on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
