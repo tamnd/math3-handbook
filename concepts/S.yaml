@@ -863,6 +863,16 @@
   home: S2/06-columns/03-subtract-in-columns
   prerequisites: [borrow, place-value]
 
+# Chapter 7
+- id: round
+  term:
+    en: round
+    vi: làm tròn
+  forms:
+    en: [rounds, rounded, rounding]
+  home: S2/07-check-and-estimate/02-nearest-ten
+  prerequisites: [estimate, number-line, tens]
+
 # S5 Fractions
 - id: equal-parts
   term:
