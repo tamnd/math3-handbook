@@ -1,0 +1,10 @@
+key: khinchin1929
+type: article
+authors: [Aleksandr Khinchin]
+title: Sur la loi des grands nombres
+journal: Comptes rendus hebdomadaires des séances de l'Académie des sciences
+volume: 188
+pages: 477-479
+year: 1929
+open: true
+note: In French, under the name A. Khintchine. Proves the weak law of large numbers for independent identically distributed variables with a finite mean only, by truncation.

@@ -1161,6 +1161,23 @@ symbols:
     meaning: the Poisson distribution with the mean lambda
     concept: poisson-distribution
     volume: P1
+  # P1 Probability, Chapter 10
+  - latex: '\xrightarrow{\mathbb{P}}'
+    meaning: the sequence converges in probability
+    concept: convergence-in-probability
+    volume: P1
+  - latex: '\xrightarrow{\text{a.s.}}'
+    meaning: the sequence converges almost surely
+    concept: almost-sure-convergence
+    volume: P1
+  - latex: '\xrightarrow{d}'
+    meaning: the sequence converges in distribution
+    concept: convergence-in-distribution
+    volume: P1
+  - latex: '\overline{X}_n'
+    meaning: the sample mean of the first n variables
+    concept: sample-mean
+    volume: P1
   # N2 Multivariable Calculus, Chapter 1
   - latex: 'd(. , .)'
     meaning: the Euclidean distance between two points of R^n, the norm of their difference

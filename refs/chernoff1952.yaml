@@ -1,0 +1,11 @@
+key: chernoff1952
+type: article
+authors: [Herman Chernoff]
+title: A measure of asymptotic efficiency for tests of a hypothesis based on the sum of observations
+journal: Annals of Mathematical Statistics
+volume: 23
+pages: 493-507
+year: 1952
+doi: 10.1214/aoms/1177729330
+open: true
+note: Bounds the tails of a sum of independent variables with the moment generating function, and finds their exact exponential rate.

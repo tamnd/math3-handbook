@@ -1,0 +1,11 @@
+key: etemadi1981
+type: article
+authors: [Nasrollah Etemadi]
+title: An elementary proof of the strong law of large numbers
+journal: Zeitschrift für Wahrscheinlichkeitstheorie und verwandte Gebiete
+volume: 55
+pages: 119-122
+year: 1981
+doi: 10.1007/BF01013465
+open: false
+note: Proves the strong law for pairwise independent identically distributed variables with a finite mean, by truncation and subsequences. Mathlib follows this proof.

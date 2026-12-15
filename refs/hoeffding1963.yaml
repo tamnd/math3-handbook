@@ -1,0 +1,11 @@
+key: hoeffding1963
+type: article
+authors: [Wassily Hoeffding]
+title: Probability inequalities for sums of bounded random variables
+journal: Journal of the American Statistical Association
+volume: 58
+pages: 13-30
+year: 1963
+doi: 10.1080/01621459.1963.10500830
+open: false
+note: Proves the exponential bound for sums of independent bounded variables that now carries the name of Hoeffding, with the lemma on the mgf of a bounded variable.

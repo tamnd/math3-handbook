@@ -487,3 +487,44 @@
     en: [moment generating functions, mgf]
   home: P1/09-generating-functions/04-gf-mgf
   prerequisites: [expectation, exponential-function]
+# P1 Probability, Chapter 10
+- id: convergence-in-probability
+  term:
+    en: convergence in probability
+    vi: hội tụ theo xác suất
+  forms:
+    en: [converges in probability, converge in probability]
+  home: P1/10-laws-of-large-numbers/01-lln-modes
+  prerequisites: [random-variable, limit-of-sequence]
+- id: almost-sure-convergence
+  term:
+    en: almost sure convergence
+    vi: hội tụ hầu chắc chắn
+  forms:
+    en: [converges almost surely, converge almost surely]
+  home: P1/10-laws-of-large-numbers/01-lln-modes
+  prerequisites: [random-variable, limit-of-sequence]
+- id: convergence-in-distribution
+  term:
+    en: convergence in distribution
+    vi: hội tụ theo phân phối
+  forms:
+    en: [converges in distribution, converge in distribution]
+  home: P1/10-laws-of-large-numbers/01-lln-modes
+  prerequisites: [distribution-function, limit-of-sequence]
+- id: sample-mean
+  term:
+    en: sample mean
+    vi: trung bình mẫu
+  forms:
+    en: [sample means]
+  home: P1/10-laws-of-large-numbers/02-lln-weak-law
+  prerequisites: [independent-random-variables, expectation]
+- id: monte-carlo-integration
+  term:
+    en: Monte Carlo integration
+    vi: tích phân Monte Carlo
+  forms:
+    en: [Monte Carlo method]
+  home: P1/10-laws-of-large-numbers/05-lln-monte-carlo
+  prerequisites: [sample-mean, riemann-integral]

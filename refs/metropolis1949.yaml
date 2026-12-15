@@ -1,0 +1,11 @@
+key: metropolis1949
+type: article
+authors: [Nicholas Metropolis, Stanislaw Ulam]
+title: The Monte Carlo method
+journal: Journal of the American Statistical Association
+volume: 44
+pages: 335-341
+year: 1949
+doi: 10.1080/01621459.1949.10483310
+open: false
+note: The first published description of the Monte Carlo method, which estimates quantities of physics and mathematics by the means of random samples.

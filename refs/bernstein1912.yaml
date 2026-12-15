@@ -1,0 +1,10 @@
+key: bernstein1912
+type: article
+authors: [Sergei Bernstein]
+title: Démonstration du théorème de Weierstrass fondée sur le calcul des probabilités
+journal: Communications de la Société mathématique de Kharkow, 2e série
+volume: 13
+pages: 1-2
+year: 1912
+open: true
+note: In French. Defines the Bernstein polynomials and proves the Weierstrass approximation theorem with the law of large numbers for coin tossing.
