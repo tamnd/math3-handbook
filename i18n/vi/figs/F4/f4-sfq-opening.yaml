@@ -1,0 +1,8 @@
+# The labels of figs/F4/f4-sfq-opening.py in Vietnamese.
+'a region': 'một vùng'
+'a predicate': 'một vị từ'
+'\texttt{s\ :\ $\mathbb{N}$\ $\to$\ Prop}': '\texttt{s\ :\ $\mathbb{N}$\ $\to$\ Prop}'
+'\texttt{True}': '\texttt{True}'
+'\texttt{False}': '\texttt{False}'
+'a subtype': 'một kiểu con'
+'a number and a proof': 'một số và một chứng minh'

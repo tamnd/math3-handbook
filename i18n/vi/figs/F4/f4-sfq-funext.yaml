@@ -1,0 +1,7 @@
+# The labels of figs/F4/f4-sfq-funext.py in Vietnamese.
+'\texttt{fun\ x\ =>\ 0\ +\ x}': '\texttt{fun\ x\ =>\ 0\ +\ x}'
+'\texttt{fun\ x\ =>\ x}': '\texttt{fun\ x\ =>\ x}'
+'not equal by rfl': 'không bằng nhau bằng rfl'
+'value': 'giá trị'
+'\texttt{funext}': '\texttt{funext}'
+'one function': 'một hàm'

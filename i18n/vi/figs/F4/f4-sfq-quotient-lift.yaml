@@ -1,0 +1,5 @@
+# The labels of figs/F4/f4-sfq-quotient-lift.py in Vietnamese.
+'\texttt{Quotient\ s}': '\texttt{Quotient\ s}'
+'\texttt{Quotient.mk\ s}': '\texttt{Quotient.mk\ s}'
+'\texttt{lift\ f\ h}': '\texttt{lift\ f\ h}'
+'\texttt{Quotient.lift\ f\ h\ (Quotient.mk\ s\ a)\ =\ f\ a}': '\texttt{Quotient.lift\ f\ h\ (Quotient.mk\ s\ a)\ =\ f\ a}'

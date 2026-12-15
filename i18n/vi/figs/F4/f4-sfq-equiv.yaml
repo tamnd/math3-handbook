@@ -1,0 +1,10 @@
+# The labels of figs/F4/f4-sfq-equiv.py in Vietnamese.
+'\texttt{toFun\ x\ :=\ x\ +\ 1}': '\texttt{toFun\ x\ :=\ x\ +\ 1}'
+'\texttt{invFun\ y\ :=\ y\ -\ 1}': '\texttt{invFun\ y\ :=\ y\ -\ 1}'
+'\texttt{left\_inv}': '\texttt{left\_inv}'
+'\texttt{invFun\ (toFun\ x)\ =\ x}': '\texttt{invFun\ (toFun\ x)\ =\ x}'
+'\texttt{right\_inv}': '\texttt{right\_inv}'
+'\texttt{toFun\ (invFun\ y)\ =\ y}': '\texttt{toFun\ (invFun\ y)\ =\ y}'
+'\texttt{F4.shift\ :\ $\mathbb{Z}$\ $\simeq$\ $\mathbb{Z}$}': '\texttt{F4.shift\ :\ $\mathbb{Z}$\ $\simeq$\ $\mathbb{Z}$}'
+'four fields:': 'bốn trường:'
+'two maps, two proofs': 'hai ánh xạ, hai chứng minh'

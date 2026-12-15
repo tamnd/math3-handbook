@@ -1,0 +1,9 @@
+title: "Tập hợp, hàm và thương trong Lean"
+budget: 30
+concepts: [set-as-predicate, bundled-bijection, finset, setoid, quotient-type, quotient-lift, function-extensionality, propositional-extensionality]
+figures: [f4-sfq-opening, f4-sfq-image-preimage, f4-sfq-equiv, f4-sfq-finset, f4-sfq-subtype, f4-sfq-quotient-lift, f4-sfq-zmod, f4-sfq-rationals, f4-sfq-funext]
+sources: [avigad2024tpil, avigad2020mil, mathlib2020, church1940, bishop1967, martinlof1984, cantor1891]
+source: content/F4-formal-mathematics/08-sets-functions-quotients/chapter.yaml
+source_hash: "91c53c39"
+translator: agent
+reviewed_by: ""
