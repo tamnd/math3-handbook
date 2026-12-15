@@ -1,0 +1,9 @@
+title: "Biến đổi đồ thị: tịnh tiến, co giãn và đối xứng"
+budget: 27
+concepts: [vertical-shift, horizontal-shift, vertical-stretch, horizontal-stretch, reflection-x-axis, reflection-y-axis]
+figures: [s17-tr-opening, s17-tr-shape, s17-tr-up, s17-tr-right, s17-tr-vstretch, s17-tr-hstretch, s17-tr-squares, s17-tr-reflect, s17-tr-steps, s17-tr-root]
+sources: [oconnor2003o, oconnor1997d, gelfand1990b, rusczyk2008, kodaira1996]
+source: content/S17-functions-and-graphs/02-moving-graphs/chapter.yaml
+source_hash: "5f3c31ee"
+translator: agent
+reviewed_by: ""
