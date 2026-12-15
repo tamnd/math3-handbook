@@ -1073,3 +1073,20 @@ symbols:
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
     volume: N1
+  # N2 Multivariable Calculus, Chapter 2
+  - latex: 'B(\mathbf{a}, r)'
+    meaning: the open ball of radius r around a point a of R^n
+    concept: open-ball
+    volume: N2
+  - latex: '\overline{B}(\mathbf{a}, r)'
+    meaning: the closed ball of radius r around a point a of R^n
+    concept: closed-ball
+    volume: N2
+  - latex: '\operatorname{int} A'
+    meaning: the interior of a set A of R^n
+    concept: interior
+    volume: N2
+  - latex: '\partial A'
+    meaning: the boundary of a set A of R^n
+    concept: boundary
+    volume: N2

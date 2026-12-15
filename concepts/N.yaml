@@ -1097,3 +1097,92 @@
     en: Euler's method
   home: N1/17-differential-equations/07-ode-euler
   prerequisites: [initial-value-problem, tangent-line]
+# N2 Multivariable Calculus, Chapter 2
+- id: open-ball
+  term:
+    en: open ball
+  forms:
+    en: [open balls]
+  home: N2/02-open-sets-continuity/01-top-open-sets
+  prerequisites: [euclidean-distance]
+  mathlib: Metric.ball
+- id: closed-ball
+  term:
+    en: closed ball
+  forms:
+    en: [closed balls]
+  home: N2/02-open-sets-continuity/01-top-open-sets
+  prerequisites: [euclidean-distance]
+  mathlib: Metric.closedBall
+- id: open-set
+  term:
+    en: open set
+  forms:
+    en: [open sets, open]
+  home: N2/02-open-sets-continuity/01-top-open-sets
+  prerequisites: [open-ball]
+  mathlib: IsOpen
+- id: closed-set
+  term:
+    en: closed set
+  forms:
+    en: [closed sets, closed]
+  home: N2/02-open-sets-continuity/01-top-open-sets
+  prerequisites: [open-set]
+  mathlib: IsClosed
+- id: interior
+  term:
+    en: interior
+  forms:
+    en: [interiors]
+  home: N2/02-open-sets-continuity/01-top-open-sets
+  prerequisites: [open-set]
+  mathlib: interior
+- id: closure
+  term:
+    en: closure
+  forms:
+    en: [closures]
+  home: N2/02-open-sets-continuity/01-top-open-sets
+  prerequisites: [closed-set]
+  mathlib: closure
+- id: boundary
+  term:
+    en: boundary
+  forms:
+    en: [boundaries]
+  home: N2/02-open-sets-continuity/01-top-open-sets
+  prerequisites: [interior, closure]
+  mathlib: frontier
+- id: compact-set
+  term:
+    en: compact set
+  forms:
+    en: [compact sets, compact]
+  home: N2/02-open-sets-continuity/03-top-compact
+  prerequisites: [closed-set, bounded-set, subsequence]
+  mathlib: IsCompact
+- id: path
+  term:
+    en: path
+  forms:
+    en: [paths]
+  home: N2/02-open-sets-continuity/06-top-connected
+  prerequisites: [continuity]
+  mathlib: Path
+- id: path-connected
+  term:
+    en: path-connected
+  forms:
+    en: [path-connected set, path-connected sets]
+  home: N2/02-open-sets-continuity/06-top-connected
+  prerequisites: [path]
+  mathlib: IsPathConnected
+- id: convex-set
+  term:
+    en: convex set
+  forms:
+    en: [convex sets]
+  home: N2/02-open-sets-continuity/06-top-connected
+  prerequisites: [euclidean-distance]
+  mathlib: Convex
