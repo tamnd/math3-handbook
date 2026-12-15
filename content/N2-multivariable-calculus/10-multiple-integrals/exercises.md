@@ -18,6 +18,22 @@ Draw the region and compute the integral.
 3. The area of the region between the parabolas $y = x^2$ and $y = 2 - x^2$.
 :::
 
+::: exercise exr:mult-sums-practice {level=1}
+Let $f(x, y) = x + 2y$ on the square $Q = [0, 2] \times [0, 2]$, and let $P$ be the partition of $Q$ into four unit squares.
+
+1. Compute the lower sum $L(f, P)$ and the upper sum $U(f, P)$.
+2. Compute the midpoint sum, the Riemann sum with the centre of each square as its point.
+3. Compute $\iint_Q f \, dA$ by @thm:fubini-box. Check that it lies between $L(f, P)$ and $U(f, P)$, and explain why the midpoint sum gives it exactly.
+:::
+
+::: exercise exr:mult-mass-practice {level=1}
+A thin plate fills the square $[0, 1]^2$ and has the density $\rho(x, y) = 1 + x$.
+
+1. Find the mass of the plate.
+2. Find its centre of mass (@def:centre-of-mass). Is it to the left or to the right of the centre of the square, and why?
+3. Find its moment of inertia about the $z$-axis, the axis through the origin that is perpendicular to the plate (@def:moment-of-inertia).
+:::
+
 ::: exercise exr:mult-order-practice {level=2}
 Change the order of integration, and then compute.
 
@@ -42,6 +58,14 @@ Let $D$ be a body with mass $m$ and centre of mass $\bar{\mathbf{x}}$. Let $L$ b
 
 1. Prove the theorem of the parallel axis: $I_L = I_{L_0} + m s^2$. Put $L_0$ on the $z$-axis and $L$ through the point $(s, 0, 0)$, and use $\int_D x \rho = 0$.
 2. For the cube $[0, 1]^3$ with the density 1, compute the moment of inertia about the edge on the $z$-axis and about the parallel axis through its centre, and check part 1.
+:::
+
+::: exercise exr:mult-improper-practice {level=2}
+As in @chk:mult-improper, the integral of a continuous function $f \ge 0$ over $[1, \infty)^2$ is the limit of its integrals over the squares $[1, a]^2$ as $a \to \infty$, when this limit is finite. Let $p > 0$.
+
+1. Show that $\iint_{[1,\infty)^2} (xy)^{-p} \, dA$ is finite exactly when $p > 1$, and find its value then.
+2. Show that $\iint_{[1,\infty)^2} (x + y)^{-p} \, dA$ is finite when $p > 2$, and that it is $\frac14$ for $p = 3$.
+3. Show that the integral in part 2 is infinite for $p = 2$, and so for all $p \le 2$. Use the inequality $x + y \le xy + 1 \le 2xy$ on the region to explain why the integral in part 2 needs a larger power than the integral in part 1.
 :::
 
 ::: exercise exr:mult-differentiate-under {level=3}
@@ -84,3 +108,11 @@ This exercise proves that $\sum_{n=1}^\infty \frac{1}{n^2} = \frac{\pi^2}{6}$ wi
 4. Let $T$ be the open triangle $u > 0$, $v > 0$, $u + v < \pi/2$. Show that $\Phi(u, v) = \big( \frac{\sin u}{\cos v}, \frac{\sin v}{\cos u} \big)$ maps $T$ one to one onto the open square $(0, 1)^2$, and that its Jacobian determinant is $1 - x^2 y^2$ at the image point $(x, y)$. Conclude that $\iint_{[0,1]^2} \frac{dA}{1 - x^2 y^2}$ is the area of $T$, which is $\pi^2/8$.
 5. Conclude that $\sum_{n \ge 1} \frac{1}{n^2} = \frac{\pi^2}{6}$.
 :::
+
+## Talk about it
+
+- In @exr:mult-iterated-differ the two iterated integrals of the same function are different. Which hypothesis of @thm:fubini-box fails? Talk about how a program that computes only iterated integrals could give a wrong answer with no warning.
+- The set of the points of the square with both coordinates rational has no area in the sense of this chapter (@pit:mult-not-jordan), but it is a countable set. Discuss whether it should have the area 0, and what @rem:mult-lebesgue says about this.
+- The product midpoint rule needs $k^n$ points in dimension $n$, and Monte Carlo needs about $\sigma^2 / \varepsilon^2$ points for the standard error $\varepsilon$, in each dimension. Talk about the dimension where Monte Carlo starts to win.
+- Teach a friend how to change the order of integration in @ex:mult-order-swap. Draw the region, slice it first with vertical lines and then with horizontal lines, and read the new bounds from the drawing.
+- A small project: write a program that covers a region of the plane with a grid of small squares and adds the areas of the squares whose centres lie in the region. Use it to estimate the area of the unit disc and of the region between $y = x^2$ and $y = 2 - x^2$, and show how the error falls when the squares get smaller.

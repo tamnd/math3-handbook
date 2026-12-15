@@ -59,6 +59,19 @@ $$ \int_0^1 \int_0^x \sin(x^2) \, dy \, dx = \int_0^1 x \sin(x^2) \, dx = \Big[ 
 3. The parabolas meet where $x^2 = 2 - x^2$, at $x = \pm 1$. The area is $\int_{-1}^1 (2 - 2x^2) \, dx = 4 - \tfrac43 = \tfrac83$.
 :::
 
+::: solution exr:mult-sums-practice
+1. The function grows in both variables, so on each unit square it is smallest at the lower left corner and largest at the upper right corner. On the squares $[0,1] \times [0,1]$, $[1,2] \times [0,1]$, $[0,1] \times [1,2]$ and $[1,2] \times [1,2]$ the smallest values are $0, 1, 2, 3$ and the largest values are $3, 4, 5, 6$. Each square has the area 1, so $L(f, P) = 6$ and $U(f, P) = 18$.
+2. The centres are $(\tfrac12, \tfrac12)$, $(\tfrac32, \tfrac12)$, $(\tfrac12, \tfrac32)$ and $(\tfrac32, \tfrac32)$, with the values $\tfrac32, \tfrac52, \tfrac72, \tfrac92$. The midpoint sum is $12$.
+3. $\int_0^2 \int_0^2 (x + 2y) \, dy \, dx = \int_0^2 (2x + 4) \, dx = 4 + 8 = 12$, and $6 \le 12 \le 18$. The function has degree 1, so $f(\mathbf{c} + \mathbf{v}) - f(\mathbf{c}) = -\big( f(\mathbf{c} - \mathbf{v}) - f(\mathbf{c}) \big)$ for the centre $\mathbf{c}$ of a square. The points $\mathbf{c} + \mathbf{v}$ and $\mathbf{c} - \mathbf{v}$ are both in the square, so the integral over the square is its area times $f(\mathbf{c})$. This is also @prop:mult-midpoint-error with $M = 0$.
+:::
+
+::: solution exr:mult-mass-practice
+1. $m = \int_0^1 \int_0^1 (1 + x) \, dy \, dx = 1 + \tfrac12 = \tfrac32$.
+2. $\iint x (1 + x) \, dA = \tfrac12 + \tfrac13 = \tfrac56$, so $\bar x = \tfrac56 / \tfrac32 = \tfrac59$. By @ex:mult-product, $\iint y (1 + x) \, dA = \tfrac12 \cdot \tfrac32 = \tfrac34$, so $\bar y = \tfrac12$. The centre of mass $(\tfrac59, \tfrac12)$ is to the right of the centre $(\tfrac12, \tfrac12)$ of the square, because the density grows with $x$, so the right half is heavier. The density does not depend on $y$, so $\bar y$ is the centre in that direction.
+3. The square of the distance to the $z$-axis is $x^2 + y^2$. So
+$$ I = \iint (x^2 + y^2)(1 + x) \, dA = \int_0^1 (x^2 + x^3) \, dx + \int_0^1 (1 + x) \, dx \int_0^1 y^2 \, dy = \frac{7}{12} + \frac32 \cdot \frac13 = \frac{13}{12} . $$
+:::
+
 ::: solution exr:mult-order-practice
 1. The region is $0 \le y \le 1$, $\sqrt y \le x \le 1$, which is also $0 \le x \le 1$, $0 \le y \le x^2$. So the integral is $\int_0^1 x^2 \sqrt{1 + x^3} \, dx = \big[ \tfrac29 (1 + x^3)^{3/2} \big]_0^1 = \tfrac29 (2\sqrt2 - 1) \approx 0.4063$.
 2. The region is $0 \le x \le 1$, $0 \le y \le 2x$. So the integral is $\int_0^1 2x \, e^{x^2} \, dx = e - 1$.
@@ -85,6 +98,18 @@ and $\bar z = \frac{\pi/4}{2\pi/3} = \frac38$.
 $$ I_L = \int_D \big( (x - s)^2 + y^2 \big) \rho = \int_D (x^2 + y^2) \rho - 2s \int_D x \rho + s^2 \int_D \rho = I_{L_0} - 0 + m s^2 , $$
 because $\int_D x \rho = m \bar x = 0$ when the centre of mass is on the $z$-axis.
 2. About the edge, $I = \iiint (x^2 + y^2) \, dV = \tfrac13 + \tfrac13 = \tfrac23$. About the parallel axis through the centre, $I_0 = \iiint \big( (x - \tfrac12)^2 + (y - \tfrac12)^2 \big) dV = \tfrac{1}{12} + \tfrac{1}{12} = \tfrac16$. The two axes are at the distance $s = \sqrt2/2$, and $\tfrac16 + 1 \cdot \tfrac12 = \tfrac23$, as part 1 says.
+:::
+
+::: solution exr:mult-improper-practice
+1. By @ex:mult-product, $\iint_{[1,a]^2} (xy)^{-p} \, dA = \big( \int_1^a x^{-p} \, dx \big)^2$. For $p > 1$ the inner integral is $\frac{1 - a^{1-p}}{p - 1} \to \frac{1}{p - 1}$, so the integral is $\frac{1}{(p - 1)^2}$. For $p = 1$ it is $(\ln a)^2$, and for $p < 1$ it is $\big( \frac{a^{1-p} - 1}{1 - p} \big)^2$. Both tend to infinity.
+2. Let $p > 2$. For fixed $x$,
+$$ \int_1^a (x + y)^{-p} \, dy = \frac{(x + 1)^{1-p} - (x + a)^{1-p}}{p - 1} . $$
+The integral of the second term over $1 \le x \le a$ is at most $(a - 1)(a + 1)^{1-p}$, which tends to 0 because $p > 2$. So
+$$ \iint_{[1,\infty)^2} (x + y)^{-p} \, dA = \frac{1}{p - 1} \int_1^\infty (x + 1)^{1-p} \, dx = \frac{2^{2-p}}{(p - 1)(p - 2)} . $$
+For $p = 3$ this is $\frac{1/2}{2 \cdot 1} = \frac14$.
+3. For $p = 2$ the inner integral is $\frac{1}{x + 1} - \frac{1}{x + a}$, and
+$$ \int_1^a \Big( \frac{1}{x + 1} - \frac{1}{x + a} \Big) dx = \ln \frac{a + 1}{2} - \ln \frac{2a}{a + 1} = \ln \frac{(a + 1)^2}{4a} \to \infty . $$
+For $p < 2$ we have $(x + y)^{-p} \ge (x + y)^{-2}$, because $x + y \ge 2 > 1$, so the integrals are larger and tend to infinity too. For the comparison, $xy + 1 - x - y = (x - 1)(y - 1) \ge 0$ and $1 \le xy$ on the region, so $x + y \le 2xy$ and $(x + y)^{-p} \ge 2^{-p} (xy)^{-p}$. The integrand of part 2 is the larger one, up to the factor $2^{-p}$, so it needs a larger power to have a finite integral. In a picture: $x + y$ is about the larger of the two coordinates, while $xy$ is large as soon as both coordinates are moderately large. On the square $[1, a]^2$ the function $(x + y)^{-p}$ is at least $(2a)^{-p}$ on the whole area $(a - 1)^2$.
 :::
 
 ::: solution exr:mult-differentiate-under
