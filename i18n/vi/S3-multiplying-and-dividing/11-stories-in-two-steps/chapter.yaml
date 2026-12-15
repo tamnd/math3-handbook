@@ -1,0 +1,9 @@
+title: "Những bài toán hai bước"
+budget: 14
+concepts: []
+figures: [s3-tws-opening, s3-tws-equal, s3-tws-times, s3-tws-steps, s3-tws-choose, s3-tws-game, s3-tws-check, s3-tws-practice]
+sources: [vandewalle2019, robins1987, polya2014]
+source: content/S3-multiplying-and-dividing/11-stories-in-two-steps/chapter.yaml
+source_hash: "ef4e670a"
+translator: agent
+reviewed_by: ""
