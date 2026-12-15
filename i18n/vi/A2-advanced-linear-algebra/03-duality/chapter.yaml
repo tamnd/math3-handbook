@@ -1,0 +1,9 @@
+title: Đối ngẫu
+budget: 28
+concepts: [linear-functional, dual-space, dual-basis, double-dual, annihilator, dual-map, lagrange-basis]
+figures: [a2-dual-opening, a2-dual-functional-sum, a2-dual-basis-skew, a2-dual-double-dual, a2-dual-annihilator, a2-dual-map-diagram, a2-dual-hyperplanes-meet, a2-dual-lagrange-basis, a2-dual-simpson]
+sources: [waring1779, roman2008, halmos1958, axler2024, hoffmankunze1971, lang2002]
+source: content/A2-advanced-linear-algebra/03-duality/chapter.yaml
+source_hash: "21229ae0"
+translator: agent
+reviewed_by: ""
