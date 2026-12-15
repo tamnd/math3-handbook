@@ -31,7 +31,7 @@ In mathematics "or" always includes the case "both". So $A \cup B$ contains the 
 :::
 
 ::: example ex:sets-interval-operations (Operations on intervals)
-Let $I = [0, 2]$ and $J = [1, 3]$. A number lies in $I \cup J$ when $0 \leq x \leq 2$ or $1 \leq x \leq 3$, and this happens exactly when $0 \leq x \leq 3$. So $I \cup J = [0, 3]$. In the same way $I \cap J = [1, 2]$, $I \setminus J = [0, 1)$ and $J \setminus I = (2, 3]$. In $I \setminus J$ the end 1 is left out, because $1 \in J$. The intervals $[0, 1)$ and $[1, 2]$ are disjoint, and their union is $[0, 2]$.
+Let $I = [0, 2]$ and $J = [1, 3]$. A number $x$ lies in $I \cup J$ when $0 \leq x \leq 2$ or $1 \leq x \leq 3$, and this happens exactly when $0 \leq x \leq 3$. So $I \cup J = [0, 3]$. In the same way $I \cap J = [1, 2]$, $I \setminus J = [0, 1)$ and $J \setminus I = (2, 3]$. In $I \setminus J$ the end 1 is left out, because $1 \in J$. The intervals $[0, 1)$ and $[1, 2]$ are disjoint, and their union is $[0, 2]$.
 :::
 
 ## Venn diagrams and the complement

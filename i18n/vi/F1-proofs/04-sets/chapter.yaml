@@ -1,0 +1,9 @@
+title: Tập hợp
+budget: 24
+concepts: [set, element, empty-set, subset, proper-subset, union, intersection, disjoint, set-difference, universal-set, complement, indexed-family, power-set, ordered-pair, cartesian-product]
+figures: [f1-sets-opening, f1-subset-chain, f1-venn-two, f1-venn-three, f1-de-morgan-sets, f1-indexed-union, f1-indexed-intersection, f1-power-set-cube, f1-product-grid, f1-russell-table]
+sources: [cantor1895, venn1880, zermelo1908, vanheijenoort1967, halmos1960, velleman2019, hammack2018]
+source: content/F1-proofs/04-sets/chapter.yaml
+source_hash: "009e33bb"
+translator: agent
+reviewed_by: ""
