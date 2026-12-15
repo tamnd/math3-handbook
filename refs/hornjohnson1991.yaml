@@ -1,0 +1,10 @@
+key: hornjohnson1991
+type: book
+authors: [Roger A. Horn, Charles R. Johnson]
+title: Topics in Matrix Analysis
+publisher: Cambridge University Press
+year: 1991
+isbn: 978-0-521-46713-1
+doi: 10.1017/CBO9780511840371
+open: false
+note: Section 6.4 gives the conditions on the Jordan structure under which a singular matrix has a square root.

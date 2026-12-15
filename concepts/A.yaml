@@ -1822,3 +1822,62 @@
     en: [Hermitian forms]
   home: A2/10-forms/07-form-hermitian
   prerequisites: [hermitian-inner-product, signature]
+- id: generalized-eigenvector
+  term:
+    en: generalized eigenvector
+    vi: vectơ riêng suy rộng
+  forms:
+    en: [generalized eigenvectors]
+  home: A2/06-jordan-form/01-jor-generalized
+  prerequisites: [eigenvector, nilpotent-operator]
+  mathlib: Module.End.HasGenEigenvector
+- id: generalized-eigenspace
+  term:
+    en: generalized eigenspace
+    vi: không gian riêng suy rộng
+  forms:
+    en: [generalized eigenspaces]
+  home: A2/06-jordan-form/01-jor-generalized
+  prerequisites: [generalized-eigenvector, eigenspace, invariant-subspace]
+  mathlib: Module.End.maxGenEigenspace
+- id: dot-diagram
+  term:
+    en: dot diagram
+    vi: biểu đồ điểm
+  forms:
+    en: [dot diagrams]
+  home: A2/06-jordan-form/03-jor-nilpotent
+  prerequisites: [nilpotent-operator, rank-of-map]
+  mathlib: YoungDiagram
+- id: jordan-chain
+  term:
+    en: Jordan chain
+    vi: xích Jordan
+  forms:
+    en: [Jordan chains, chain basis, chain bases]
+  home: A2/06-jordan-form/03-jor-nilpotent
+  prerequisites: [nilpotent-operator, eigenvector, basis]
+- id: jordan-block
+  term:
+    en: Jordan block
+    vi: khối Jordan
+  forms:
+    en: [Jordan blocks]
+  home: A2/06-jordan-form/04-jor-existence
+  prerequisites: [eigenvalue, nilpotent-operator]
+- id: jordan-form
+  term:
+    en: Jordan form
+    vi: dạng Jordan
+  forms:
+    en: [Jordan forms, Jordan matrix, Jordan matrices, Jordan basis, Jordan normal form]
+  home: A2/06-jordan-form/04-jor-existence
+  prerequisites: [jordan-block, generalized-eigenspace, similar-matrices, direct-sum]
+- id: real-jordan-form
+  term:
+    en: real Jordan form
+    vi: dạng Jordan thực
+  forms:
+    en: [real Jordan forms, real Jordan block, real Jordan blocks]
+  home: A2/06-jordan-form/07-jor-functions
+  prerequisites: [jordan-form, complexification]

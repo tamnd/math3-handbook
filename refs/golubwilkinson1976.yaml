@@ -1,0 +1,12 @@
+key: golubwilkinson1976
+type: article
+authors: [Gene H. Golub, James H. Wilkinson]
+title: Ill-conditioned eigensystems and the computation of the Jordan canonical form
+journal: SIAM Review
+volume: 18
+number: 4
+year: 1976
+pages: 578-619
+doi: 10.1137/1018113
+open: false
+note: Why the Jordan form cannot be computed in floating point, and what can be computed instead.

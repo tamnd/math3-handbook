@@ -1667,6 +1667,9 @@ symbols:
     meaning: the k-th compound matrix of a matrix, the matrix of its minors of size k
     concept: exterior-power
     volume: A2
+    local:
+      - meaning: the real Jordan block with k diagonal blocks for the pair a ± bi
+        scope: A2/06-jordan-form
   - latex: '\mathrm{Gr}(., .)'
     meaning: the Grassmannian, the set of the k-dimensional subspaces of a vector space, as \mathrm{Gr}(k, V)
     concept: plucker-coordinates
@@ -1729,4 +1732,13 @@ symbols:
   - latex: '\operatorname{Pf}(.)'
     meaning: the Pfaffian of an alternating matrix of even order, with \det A = \operatorname{Pf}(A)^2
     concept: alternating-form
+    volume: A2
+  # A2 Advanced Linear Algebra, Chapter 6
+  - latex: 'G_{.}(.)'
+    meaning: the generalized eigenspace of T for the eigenvalue λ
+    concept: generalized-eigenspace
+    volume: A2
+  - latex: 'J_{.}(.)'
+    meaning: the Jordan block of size k with eigenvalue λ
+    concept: jordan-block
     volume: A2

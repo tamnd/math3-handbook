@@ -1,0 +1,5 @@
+title: The Jordan form
+budget: 32
+concepts: [generalized-eigenvector, generalized-eigenspace, jordan-chain, jordan-block, jordan-form, dot-diagram, real-jordan-form]
+figures: [a2-jor-opening, a2-jor-kernel-chain, a2-jor-generalized-spaces, a2-jor-chain-basis, a2-jor-dot-diagram, a2-jor-block-shape, a2-jor-unstable, a2-jor-degenerate-node, a2-jor-exp-entries, a2-jor-real-blocks]
+sources: [weierstrass1868, jordan1870, brechenmacher2007, golubwilkinson1976, hornjohnson1991, axler2024, hoffmankunze1971, hornjohnson2013, roman2008]

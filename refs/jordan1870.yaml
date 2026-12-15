@@ -1,0 +1,9 @@
+key: jordan1870
+type: book
+authors: [Camille Jordan]
+title: Traité des substitutions et des équations algébriques
+publisher: Gauthier-Villars, Paris
+year: 1870
+url: https://gallica.bnf.fr/ark:/12148/bpt6k26515m
+open: true
+note: In French. Book II, sections 157 to 160, reduces a linear substitution over a finite field to its canonical form, the first statement of the Jordan form.
