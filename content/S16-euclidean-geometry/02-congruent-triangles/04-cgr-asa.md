@@ -28,13 +28,13 @@ Look at @fig:cgr-asa.
 | 3. $DE = AB$ | given |
 | 4. $\triangle ABC \cong \triangle DEC'$ | SAS, @def:cgr-axiom-sas, with 1, 2 and 3 |
 | 5. $\angle DEC' = \angle ABC = \angle DEF$ | corresponding parts of 4; given |
-| 6. $C'$ and $F$ lie on the same side of the line $DE$ | they lie on one ray from $D$; @def:prf-axiom-plane |
+| 6. $C'$ and $F$ lie on the same side of the line $DE$ | they lie on one ray from $D$, @lem:prf-ray-one-side |
 | 7. The rays $EC'$ and $EF$ are the same ray | 5 and 6: on one side of the line $DE$ only one ray from $E$ makes this angle with $ED$, @def:prf-axiom-protractor |
 | 8. $C' = F$ | $C'$ and $F$ lie on the line $DF$ and on the line $EF$, which meet in one point only, @thm:prf-lines-meet-once |
 | 9. $\triangle ABC \cong \triangle DEF$ | 4 and 8 |
 :::
 
-Row 6 needs a word. The segment $C'F$ lies on the line $DF$, and it does not contain $D$, because $C'$ and $F$ are on the same ray from $D$. The line $DF$ meets the line $DE$ only at $D$. So the segment $C'F$ does not cross the line $DE$, and by plane separation $C'$ and $F$ are on the same side of it. In row 8 the lines $DF$ and $EF$ are different lines, since $D$, $E$ and $F$ are the corners of a triangle.
+In row 8 the lines $DF$ and $EF$ are different lines, since $D$, $E$ and $F$ are the corners of a triangle.
 
 So SAS, together with the axioms of Chapter 1, proves ASA. From now on we use ASA as freely as SAS.
 

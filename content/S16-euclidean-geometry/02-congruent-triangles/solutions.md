@@ -191,7 +191,7 @@ Use the axiom twice, once with the letters $B$ and $C$ swapped. For the third si
 ::: solution exr:cgr-hilbert
 Let $AB = DE$, $AC = DF$ and $\angle A = \angle D$. The axiom gives $\angle B = \angle E$. Applied to the triangles $ACB$ and $DFE$, with $AC = DF$, $AB = DE$ and $\angle A = \angle D$, it gives $\angle C = \angle F$.
 
-It remains to prove $BC = EF$. By the ruler axiom, the ray $EF$ has a point $G$ with $EG = BC$. Apply the axiom to the triangles $BAC$ and $EDG$: $BA = ED$, $BC = EG$, and $\angle ABC = \angle DEF = \angle DEG$, because $G$ is on the ray $EF$. So $\angle BAC = \angle EDG$. Then $\angle EDG = \angle EDF$. The points $G$ and $F$ lie on one ray from $E$, so they lie on the same side of the line $DE$. By the protractor axiom, the rays $DG$ and $DF$ are the same ray. So $G$ lies on the lines $DF$ and $EF$, which meet only at $F$, by @thm:prf-lines-meet-once. So $G = F$, and $EF = EG = BC$. All six parts are equal.
+It remains to prove $BC = EF$. By the ruler axiom, the ray $EF$ has a point $G$ with $EG = BC$. Apply the axiom to the triangles $BAC$ and $EDG$: $BA = ED$, $BC = EG$, and $\angle ABC = \angle DEF = \angle DEG$, because $G$ is on the ray $EF$. So $\angle BAC = \angle EDG$. Then $\angle EDG = \angle EDF$. The points $G$ and $F$ lie on one ray from $E$, so they lie on the same side of the line $DE$, by @lem:prf-ray-one-side. By the protractor axiom, the rays $DG$ and $DF$ are the same ray. So $G$ lies on the lines $DF$ and $EF$, which meet only at $F$, by @thm:prf-lines-meet-once. So $G = F$, and $EF = EG = BC$. All six parts are equal.
 :::
 
 ::: hint exr:cgr-quadrilateral-test
