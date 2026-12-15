@@ -6370,6 +6370,38 @@
   prerequisites: [isosceles-triangle, similar-figures]
 
 # S19 Chapter 3
+- id: angle-of-elevation
+  term:
+    en: angle of elevation
+    vi: góc nâng
+  forms:
+    en: [angles of elevation]
+  home: S19/03-heights-distances/01-hgt-elevation
+  prerequisites: [acute-angle, right-triangle, tangent-of-angle]
+- id: angle-of-depression
+  term:
+    en: angle of depression
+    vi: góc hạ
+  forms:
+    en: [angles of depression]
+  home: S19/03-heights-distances/01-hgt-elevation
+  prerequisites: [angle-of-elevation, alternate-angles]
+- id: bearing
+  term:
+    en: bearing
+    vi: phương vị
+  forms:
+    en: [bearings]
+  home: S19/03-heights-distances/03-hgt-bearings
+  prerequisites: [sine-of-angle, cosine-of-angle, right-triangle]
+- id: angle-line-plane
+  term:
+    en: angle with a plane
+    vi: góc với mặt phẳng
+  forms:
+    en: [angle with the plane, angles with a plane, angle between a line and a plane]
+  home: S19/03-heights-distances/04-hgt-space
+  prerequisites: [foot-of-perpendicular, perpendicular, right-triangle, tangent-of-angle]
 
 # S19 Chapter 4
 
