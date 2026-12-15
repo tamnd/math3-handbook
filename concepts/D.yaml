@@ -756,6 +756,7 @@
     vi: tô màu
   forms:
     en: [colorings, proper coloring, proper colorings, k-coloring, k-colorings, k-colorable]
+    vi: [cách tô màu, các cách tô màu]
   home: D1/13-colorings-planar/01-vertex-colorings
   prerequisites: [simple-graph, adjacent-vertices, function]
   mathlib: SimpleGraph.Coloring
@@ -832,6 +833,7 @@
     vi: tô màu cạnh
   forms:
     en: [edge colorings, proper edge coloring]
+    vi: [cách tô màu cạnh, các cách tô màu cạnh]
   home: D1/13-colorings-planar/08-edge-colorings
   prerequisites: [coloring, graph-edge]
   mathlib: SimpleGraph.EdgeLabeling
