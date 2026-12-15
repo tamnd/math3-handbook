@@ -2530,6 +2530,20 @@
   home: S8/04-input-rule-output/02-iro-tables
   prerequisites: [general-rule]
 # S8 Chapter 5
+- id: origin
+  term:
+    en: origin
+    vi: gốc toạ độ
+  home: S8/05-points-on-a-grid/01-pog-across-up
+  prerequisites: [number-line, point]
+- id: coordinates
+  term:
+    en: coordinates
+    vi: toạ độ
+  forms:
+    en: [coordinate]
+  home: S8/05-points-on-a-grid/01-pog-across-up
+  prerequisites: [origin, number-line]
 # S8 Chapter 6
 # S8 Chapter 7
 # S8 Chapter 8
