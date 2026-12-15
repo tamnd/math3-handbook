@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.48pt" height="166.73pt" viewBox="0 0 307.48 166.73">
 <!-- figure s13-ask-two-classes from figs/S13/s13-ask-two-classes.py, function two_classes; fig:ask-two-classes -->
-<metadata id="m3-figure">{"name": "s13-ask-two-classes", "source": "figs/S13/s13-ask-two-classes.py", "function": "two_classes", "labels": ["fig:ask-two-classes"], "sha256": "d99159ccd0ade214eac06fbce15cfbb925780ed5ed0adbcff4588abb09b372ba", "alt": "Two bar graphs. (a) The number of pupils who walk: class A 12, class B 10. (b) The percent of each class that walks: class A 40 percent, class B 50 percent."}</metadata>
+<metadata id="m3-figure">{"name": "s13-ask-two-classes", "source": "figs/S13/s13-ask-two-classes.py", "function": "two_classes", "labels": ["fig:ask-two-classes"], "sha256": "472e8f0b4b7a58b94f7f23f81a7931fc96f8ac5a3865df1bc49fe58cf020a3b3", "alt": "Two bar graphs. (a) The number of pupils who walk: class A 12, class B 10. (b) The percent of each class that walks: class A 40 percent, class B 50 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.26pt" height="122.11pt" viewBox="0 0 381.26 122.11">
 <!-- figure s13-front-two-questions from figs/S13/s13-front-two-questions.py, function two_questions; fig:front-two-questions -->
-<metadata id="m3-figure">{"name": "s13-front-two-questions", "source": "figs/S13/s13-front-two-questions.py", "function": "two_questions", "labels": ["fig:front-two-questions"], "sha256": "df437e4ae6d7809bd37345b92c470f7df880491be1cca3ec6bb5bf220d7dac3d", "alt": "Two pictures side by side. (a) A dot plot of the minutes that 20 pupils need to get to school, on a scale from 0 to 45. Most dots lie between 4 and 26, the tallest column has four dots at 16, and one dot sits far to the right, at 44. A dashed mark shows the median at 13. (b) A tree for two coins: two branches H and T, and from each of them two more branches H and T, ending in the four outcomes HH, HT, TH and TT."}</metadata>
+<metadata id="m3-figure">{"name": "s13-front-two-questions", "source": "figs/S13/s13-front-two-questions.py", "function": "two_questions", "labels": ["fig:front-two-questions"], "sha256": "d4d8fa711db22f8f4917a160c7a4896d3a5a408a27945559e4cacb35ee411fd3", "alt": "Two pictures side by side. (a) A dot plot of the minutes that 20 pupils need to get to school, on a scale from 0 to 45. Most dots lie between 4 and 26, the tallest column has four dots at 16, and one dot sits far to the right, at 44. A dashed mark shows the median at 13. (b) A tree for two coins: two branches H and T, and from each of them two more branches H and T, ending in the four outcomes HH, HT, TH and TT."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

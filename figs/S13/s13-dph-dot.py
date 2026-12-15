@@ -3,7 +3,7 @@ table of the same data."""
 
 from mhb.figlib import figure
 from _s13 import axis, dotplot, table
-from _dph import BOOKS
+from dph_data import BOOKS
 
 
 @figure("s13-dph-dot", size=(4.8, 1.8), alt="Left: a dot plot on a scale from 0 to 6 books. The columns have 2, 5, 7, 4, 3, 2 and 1 dots. Right: a frequency table with the same numbers, and the total 24.")

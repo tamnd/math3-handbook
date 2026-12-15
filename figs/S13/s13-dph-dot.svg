@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.26pt" height="122.73pt" viewBox="0 0 296.26 122.73">
 <!-- figure s13-dph-dot from figs/S13/s13-dph-dot.py, function dot; fig:dph-dot -->
-<metadata id="m3-figure">{"name": "s13-dph-dot", "source": "figs/S13/s13-dph-dot.py", "function": "dot", "labels": ["fig:dph-dot"], "sha256": "7cea1faf63c494c03ac45cdb5f1116602afa7975b06f40114dbc816c020cb6db", "alt": "Left: a dot plot on a scale from 0 to 6 books. The columns have 2, 5, 7, 4, 3, 2 and 1 dots. Right: a frequency table with the same numbers, and the total 24."}</metadata>
+<metadata id="m3-figure">{"name": "s13-dph-dot", "source": "figs/S13/s13-dph-dot.py", "function": "dot", "labels": ["fig:dph-dot"], "sha256": "5e4ffc30e355104a63b3d76b079a335f9d8401e967b2f01aeddfb299ae4f407e", "alt": "Left: a dot plot on a scale from 0 to 6 books. The columns have 2, 5, 7, 4, 3, 2 and 1 dots. Right: a frequency table with the same numbers, and the total 24."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

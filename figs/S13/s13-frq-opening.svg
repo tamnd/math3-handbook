@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.62pt" height="73.99pt" viewBox="0 0 377.62 73.99">
 <!-- figure s13-frq-opening from figs/S13/s13-frq-opening.py, function opening; fig:frq-opening -->
-<metadata id="m3-figure">{"name": "s13-frq-opening", "source": "figs/S13/s13-frq-opening.py", "function": "opening", "labels": ["fig:frq-opening"], "sha256": "19bb0732a35b3807b815abd1350f139b3f0a2f131ef20856f23c6612b0e4bb6d", "alt": "Left: a drawing pin lying flat on its head with the point up. Middle: a drawing pin on its side, resting on the edge of its head and on its point. Right: a table of Mai's 100 throws, 62 point up and 38 on its side."}</metadata>
+<metadata id="m3-figure">{"name": "s13-frq-opening", "source": "figs/S13/s13-frq-opening.py", "function": "opening", "labels": ["fig:frq-opening"], "sha256": "0124b22c564e81edd15da228911bf2efcc840bd5904f506e791b559bc0ca1efc", "alt": "Left: a drawing pin lying flat on its head with the point up. Middle: a drawing pin on its side, resting on the edge of its head and on its point. Right: a table of Mai's 100 throws, 62 point up and 38 on its side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.86pt" height="150.5pt" viewBox="0 0 327.86 150.5">
 <!-- figure s13-frq-settle from figs/S13/s13-frq-settle.py, function settle; fig:frq-settle -->
-<metadata id="m3-figure">{"name": "s13-frq-settle", "source": "figs/S13/s13-frq-settle.py", "function": "settle", "labels": ["fig:frq-settle"], "sha256": "c0a65262ce70a240c8845328bdaf18d8fa3b926cece2198fefbc3a2d8bcd7bfa", "alt": "A graph of the relative frequency of heads against the number of tosses, from 1 to 200. Mai's line, solid, starts high and jumps a lot in the first 20 tosses, then stays near one half and ends at 0.51. Leo's line, dashed, starts low, stays below one half for a long time and ends at 0.49. A dashed line marks one half."}</metadata>
+<metadata id="m3-figure">{"name": "s13-frq-settle", "source": "figs/S13/s13-frq-settle.py", "function": "settle", "labels": ["fig:frq-settle"], "sha256": "a8ab4856315bdce7590b0d7126c3b3b900e9de22c9191f01119313aeed60b041", "alt": "A graph of the relative frequency of heads against the number of tosses, from 1 to 200. Mai's line, solid, starts high and jumps a lot in the first 20 tosses, then stays near one half and ends at 0.51. Leo's line, dashed, starts low, stays below one half for a long time and ends at 0.49. A dashed line marks one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

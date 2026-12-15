@@ -3,7 +3,7 @@
 
 from mhb.figlib import figure
 from _s13 import bin_counts, histogram, plane
-from _dph import COUNTS5, EDGES5, HEIGHTS
+from dph_data import COUNTS5, EDGES5, HEIGHTS
 
 
 @figure("s13-dph-opening", size=(4.0, 2.4), alt="A histogram of the heights of 30 pupils. The bars stand side by side on intervals of 5 cm from 135 to 175 cm, with the heights 2, 3, 7, 8, 4, 3, 2 and 1. The tallest bar is from 150 to 155 cm.")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.14pt" height="164.65pt" viewBox="0 0 337.14 164.65">
 <!-- figure s13-prb-two-dice from figs/S13/s13-prb-two-dice.py, function two_dice; fig:prb-two-dice -->
-<metadata id="m3-figure">{"name": "s13-prb-two-dice", "source": "figs/S13/s13-prb-two-dice.py", "function": "two_dice", "labels": ["fig:prb-two-dice"], "sha256": "6852a8a6223e167d3841731872d040256a5c8541c34c5870b8b3ed7d58b23fe7", "alt": "(a) A table with the first die from 1 to 6 down the left and the second die from 1 to 6 across the top. Each cell holds the sum of the two dice. The six cells with the sum 7 run along a diagonal and are shaded. (b) A bar graph of the number of ways for each sum: 1 for 2, 2 for 3, 3 for 4, 4 for 5, 5 for 6, 6 for 7, then down again to 1 for 12."}</metadata>
+<metadata id="m3-figure">{"name": "s13-prb-two-dice", "source": "figs/S13/s13-prb-two-dice.py", "function": "two_dice", "labels": ["fig:prb-two-dice"], "sha256": "2b6b58dfd8a484694bfd758fa866a1ba037db3374d24d0da297e010eebe964fc", "alt": "(a) A table with the first die from 1 to 6 down the left and the second die from 1 to 6 across the top. Each cell holds the sum of the two dice. The six cells with the sum 7 run along a diagonal and are shaded. (b) A bar graph of the number of ways for each sum: 1 for 2, 2 for 3, 3 for 4, 4 for 5, 5 for 6, 6 for 7, then down again to 1 for 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

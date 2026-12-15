@@ -3,7 +3,7 @@ bars jump up and down; (b) 5 cm, the shape shows; (c) 20 cm, too wide, the shape
 
 from mhb.figlib import FULL, figure
 from _s13 import bin_counts, histogram, plane
-from _dph import HEIGHTS
+from dph_data import HEIGHTS
 
 PANELS = [("(a) 2 cm", list(range(134, 174, 2))), ("(b) 5 cm", list(range(135, 180, 5))),
           ("(c) 20 cm", [120, 140, 160, 180])]

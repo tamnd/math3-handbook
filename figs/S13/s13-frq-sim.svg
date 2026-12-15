@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.27pt" height="99.8pt" viewBox="0 0 366.27 99.8">
 <!-- figure s13-frq-sim from figs/S13/s13-frq-sim.py, function sim; fig:frq-sim -->
-<metadata id="m3-figure">{"name": "s13-frq-sim", "source": "figs/S13/s13-frq-sim.py", "function": "sim", "labels": ["fig:frq-sim"], "sha256": "9195be3702b0ccb3b8aa0bdcab77359c8576b5a612b89f42eac940b50f1840ee", "alt": "A table of 20 blocks of three digits in four rows of five: 906 790 377 420 875, 135 062 956 644 724, 527 379 609 032 348, 535 876 719 582 363. The seven blocks with no digit 7, 8 or 9 are shaded: 420, 135, 062, 644, 032, 535 and 363."}</metadata>
+<metadata id="m3-figure">{"name": "s13-frq-sim", "source": "figs/S13/s13-frq-sim.py", "function": "sim", "labels": ["fig:frq-sim"], "sha256": "b9e4ca9c378bef20bc901b93e7d2604a5bb8f47fc4ceca499bdda0f3ed525bde", "alt": "A table of 20 blocks of three digits in four rows of five: 906 790 377 420 875, 135 062 956 644 724, 527 379 609 032 348, 535 876 719 582 363. The seven blocks with no digit 7, 8 or 9 are shaded: 420, 135, 062, 644, 032, 535 and 363."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

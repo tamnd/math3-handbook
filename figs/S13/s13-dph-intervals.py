@@ -4,10 +4,10 @@ interval includes its left end and not its right end, so a height of 150 cm goes
 
 from mhb.figlib import FULL, figure
 from _s13 import axis, bin_counts, dotplot, nf
-from _dph import COUNTS5, EDGES5, HEIGHTS
+from dph_data import COUNTS5, EDGES5, HEIGHTS
 
 
-@figure("s13-dph-intervals", size=(FULL, 1.6), alt="A scale from 135 to 175 cm with a dot plot of the 30 heights. Dashed vertical lines cut the scale at every 5 cm. Under each interval its count is written: 2, 3, 7, 8, 4, 3, 2 and 1.")
+@figure("s13-dph-intervals", size=(FULL, 1.6), alt="A scale from 135 to 175 cm with a dot plot of the 30 heights. Dashed vertical lines cut the scale at every 5 cm. Above each interval its count is written: 2, 3, 7, 8, 4, 3, 2 and 1.")
 def intervals(c):
     assert bin_counts(HEIGHTS, EDGES5) == COUNTS5
     X = axis(c, 135, 175, ux=0.125, step=1, every=5, name="height in cm")

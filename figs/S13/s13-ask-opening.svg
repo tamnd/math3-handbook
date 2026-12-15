@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="227.03pt" height="166.65pt" viewBox="0 0 227.03 166.65">
 <!-- figure s13-ask-opening from figs/S13/s13-ask-opening.py, function opening; fig:ask-opening -->
-<metadata id="m3-figure">{"name": "s13-ask-opening", "source": "figs/S13/s13-ask-opening.py", "function": "opening", "labels": ["fig:ask-opening"], "sha256": "e5f9b170c38c8f2c3ec5576096d22d40f958e847265daa5287510751857cbeeb", "alt": "A bar graph with four bars: walk 12, bus 8, bicycle 6 and car 4. The scale for the number of pupils goes from 0 to 14 in steps of 2."}</metadata>
+<metadata id="m3-figure">{"name": "s13-ask-opening", "source": "figs/S13/s13-ask-opening.py", "function": "opening", "labels": ["fig:ask-opening"], "sha256": "fdc7fe140b51cb95df72e9323c8fc0a0ae4068569578729e00673b49811fcfc1", "alt": "A bar graph with four bars: walk 12, bus 8, bicycle 6 and car 4. The scale for the number of pupils goes from 0 to 14 in steps of 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
