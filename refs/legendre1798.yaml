@@ -1,0 +1,10 @@
+key: legendre1798
+type: book
+authors: [Adrien-Marie Legendre]
+title: Essai sur la théorie des nombres
+publisher: Duprat
+address: Paris
+year: 1798
+url: https://archive.org/details/essaisurlathor00lege
+open: true
+note: In French, dated an VI of the revolutionary calendar. Introduces the symbol (a/p) for the quadratic character of a modulo a prime and states the law of quadratic reciprocity in that notation.

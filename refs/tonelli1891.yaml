@@ -1,0 +1,9 @@
+key: tonelli1891
+type: article
+authors: [Alberto Tonelli]
+title: Bemerkung über die Auflösung quadratischer Congruenzen
+journal: Nachrichten von der Königlichen Gesellschaft der Wissenschaften und der Georg-Augusts-Universität zu Göttingen
+year: 1891
+pages: 344-346
+open: true
+note: In German. Gives a method that computes a square root modulo a prime from a known quadratic nonresidue, the method that Shanks found again in 1973.

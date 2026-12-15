@@ -164,3 +164,54 @@
     en: ["Artin's conjecture on primitive roots"]
   home: T1/02-primitive-roots/07-ord-decimals
   prerequisites: [primitive-root, prime]
+- id: quadratic-residue
+  term:
+    en: quadratic residue
+    vi: thặng dư bậc hai
+  forms:
+    en: [quadratic residues, residue modulo p, residues modulo p]
+    vi: [số chính phương modulo p]
+  home: T1/03-quadratic-residues/01-qres-squares
+  prerequisites: [congruence, prime, unit-mod-n]
+  mathlib: IsSquare
+- id: quadratic-nonresidue
+  term:
+    en: quadratic nonresidue
+    vi: phi thặng dư bậc hai
+  forms:
+    en: [quadratic nonresidues, nonresidue, nonresidues]
+  home: T1/03-quadratic-residues/01-qres-squares
+  prerequisites: [quadratic-residue]
+- id: legendre-symbol
+  term:
+    en: Legendre symbol
+    vi: ký hiệu Legendre
+  forms:
+    en: [Legendre symbols]
+  home: T1/03-quadratic-residues/02-qres-euler
+  prerequisites: [quadratic-residue, quadratic-nonresidue]
+  mathlib: legendreSym
+- id: euler-criterion
+  term:
+    en: "Euler's criterion"
+    vi: tiêu chuẩn Euler
+  home: T1/03-quadratic-residues/02-qres-euler
+  prerequisites: [legendre-symbol, fermat-little-theorem, lagrange-root-bound]
+  mathlib: ZMod.euler_criterion
+- id: gauss-lemma-residues
+  term:
+    en: "Gauss's lemma"
+    vi: bổ đề Gauss
+  forms:
+    en: ["Gauss's lemma on quadratic residues"]
+  home: T1/03-quadratic-residues/03-qres-minus-one-two
+  prerequisites: [legendre-symbol, euler-criterion]
+  mathlib: ZMod.gauss_lemma
+- id: tonelli-shanks
+  term:
+    en: Tonelli-Shanks algorithm
+    vi: thuật toán Tonelli-Shanks
+  forms:
+    en: [Tonelli-Shanks method, the method of Tonelli and Shanks]
+  home: T1/03-quadratic-residues/04-qres-roots
+  prerequisites: [quadratic-residue, multiplicative-order, modular-exponentiation]

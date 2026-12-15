@@ -1,0 +1,12 @@
+key: bach1990
+type: article
+authors: [Eric Bach]
+title: Explicit bounds for primality testing and related problems
+journal: Mathematics of Computation
+volume: 55
+number: 191
+year: 1990
+pages: 355-380
+doi: 10.1090/S0025-5718-1990-1023756-8
+open: true
+note: Assuming the generalized Riemann hypothesis, proves explicit bounds such as the least quadratic nonresidue modulo a prime p being below 2 (ln p)^2, which make several randomized algorithms deterministic.

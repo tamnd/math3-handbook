@@ -1,0 +1,12 @@
+key: burgess1957
+type: article
+authors: [David A. Burgess]
+title: The distribution of quadratic residues and non-residues
+journal: Mathematika
+volume: 4
+number: 2
+year: 1957
+pages: 106-112
+doi: 10.1112/S0025579300001157
+open: false
+note: Bounds the sums of Legendre symbols over short intervals and deduces that the least quadratic nonresidue modulo p is at most a constant times p to the power 1/(4 sqrt e) + epsilon, improving the exponent 1/(2 sqrt e) of Vinogradov.

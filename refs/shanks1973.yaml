@@ -1,0 +1,11 @@
+key: shanks1973
+type: inproceedings
+authors: [Daniel Shanks]
+title: Five number-theoretic algorithms
+venue: Proceedings of the Second Manitoba Conference on Numerical Mathematics
+publisher: Utilitas Mathematica
+address: Winnipeg
+pages: 51-70
+year: 1973
+open: false
+note: Among the five algorithms is RESSOL, a square root modulo a prime from a quadratic nonresidue, found independently of Tonelli and now called the Tonelli-Shanks algorithm.

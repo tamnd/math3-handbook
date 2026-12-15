@@ -1,0 +1,11 @@
+key: euler1761
+type: article
+authors: [Leonhard Euler]
+title: Theoremata circa residua ex divisione potestatum relicta
+journal: Novi Commentarii academiae scientiarum Petropolitanae
+volume: 7
+year: 1761
+pages: 49-82
+url: https://scholarlycommons.pacific.edu/euler-works/262/
+open: true
+note: In Latin. Enestroem number E262, Opera Omnia series 1, volume 2, pages 493-518; written in 1755. Euler studies the residues of the powers of a number modulo a prime and how often each one repeats, the setting of his criterion for quadratic residues.

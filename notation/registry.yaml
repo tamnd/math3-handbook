@@ -1937,3 +1937,8 @@ symbols:
     meaning: the Carmichael function, the largest order of a unit modulo n
     concept: carmichael-function
     volume: T1
+  # T1 Elementary Number Theory, Chapter 3
+  - latex: '\left(\frac{.}{.}\right)'
+    meaning: the Legendre symbol of a modulo an odd prime p, 1 for a residue, -1 for a nonresidue, 0 when p divides a
+    concept: legendre-symbol
+    volume: T1
