@@ -1,0 +1,13 @@
+# The labels of figs/F4/f4-cls-diamond.py in Vietnamese.
+'\texttt{Ring\ $\mathbb{Z}$}': '\texttt{Ring\ $\mathbb{Z}$}'
+'\texttt{AddCommGroup\ $\mathbb{Z}$}': '\texttt{AddCommGroup\ $\mathbb{Z}$}'
+'\texttt{Semiring\ $\mathbb{Z}$}': '\texttt{Semiring\ $\mathbb{Z}$}'
+'\texttt{NonAssocSemiring\ $\mathbb{Z}$}': '\texttt{NonAssocSemiring\ $\mathbb{Z}$}'
+'\texttt{NonUnitalNonAssocSemiring\ $\mathbb{Z}$}': '\texttt{NonUnitalNonAssocSemiring\ $\mathbb{Z}$}'
+'\texttt{AddCommMonoid\ $\mathbb{Z}$}': '\texttt{AddCommMonoid\ $\mathbb{Z}$}'
+'\texttt{toAddCommGroup}': '\texttt{toAddCommGroup}'
+'\texttt{toAddCommMonoid}': '\texttt{toAddCommMonoid}'
+'\texttt{toSemiring}': '\texttt{toSemiring}'
+'\texttt{toNonAssocSemiring}': '\texttt{toNonAssocSemiring}'
+'\texttt{toNonUnitalNonAssocSemiring}': '\texttt{toNonUnitalNonAssocSemiring}'
+'the two values are equal by \texttt{rfl}': 'hai giá trị bằng nhau theo \texttt{rfl}'

@@ -1,0 +1,11 @@
+# The labels of figs/F4/f4-cls-decidable.py in Vietnamese.
+'\texttt{Nat.Prime\ 97}': '\texttt{Nat.Prime\ 97}'
+'\texttt{Nat.decidablePrime\ 97}': '\texttt{Nat.decidablePrime\ 97}'
+'\texttt{true}': '\texttt{true}'
+'search': 'tìm kiếm'
+'\texttt{decide}': '\texttt{decide}'
+'\texttt{if}': '\texttt{if}'
+'then branch': 'nhánh then'
+'\texttt{of\_decide\_eq\_true}': '\texttt{of\_decide\_eq\_true}'
+'a proof of \texttt{Nat.Prime\ 97}': 'một chứng minh của \texttt{Nat.Prime\ 97}'
+'no instance': 'không có thể hiện'

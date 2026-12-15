@@ -1,0 +1,7 @@
+# The labels of figs/F4/f4-cls-coercion-arrows.py in Vietnamese.
+'\texttt{Nat.cast}': '\texttt{Nat.cast}'
+'\texttt{Int.cast}': '\texttt{Int.cast}'
+'\texttt{Rat.cast}': '\texttt{Rat.cast}'
+'\texttt{Complex.ofReal}': '\texttt{Complex.ofReal}'
+'equal to the path: \texttt{Int.cast\_natCast}': 'bằng con đường: \texttt{Int.cast\_natCast}'
+'equal to the path: \texttt{Rat.cast\_intCast}': 'bằng con đường: \texttt{Rat.cast\_intCast}'

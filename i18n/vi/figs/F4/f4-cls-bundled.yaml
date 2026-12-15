@@ -1,0 +1,8 @@
+# The labels of figs/F4/f4-cls-bundled.py in Vietnamese.
+'unbundled': 'không đóng gói'
+'\texttt{hf\ :\ IsLinearMap\ $\mathbb{R}$\ f}': '\texttt{hf\ :\ IsLinearMap\ $\mathbb{R}$\ f}'
+'about f': 'về f'
+'bundled': 'đóng gói'
+'\texttt{toFun}': '\texttt{toFun}'
+'\texttt{map\_add''}': '\texttt{map\_add''}'
+'\texttt{map\_smul''}': '\texttt{map\_smul''}'

@@ -1,0 +1,11 @@
+# The labels of figs/F4/f4-cls-structure-box.py in Vietnamese.
+'\texttt{F4.Frac}': '\texttt{F4.Frac}'
+'\texttt{num\ :\ $\mathbb{Z}$}': '\texttt{num\ :\ $\mathbb{Z}$}'
+'\texttt{den\ :\ $\mathbb{N}$}': '\texttt{den\ :\ $\mathbb{N}$}'
+'\texttt{den\_pos\ :\ 0\ <\ den}': '\texttt{den\_pos\ :\ 0\ <\ den}'
+'data': 'dữ liệu'
+'proofs': 'chứng minh'
+'\texttt{Rat}': '\texttt{Rat}'
+'\texttt{den\_nz\ :\ den\ $\ne$\ 0}': '\texttt{den\_nz\ :\ den\ $\ne$\ 0}'
+'\texttt{:=\ by\ decide}': '\texttt{:=\ by\ decide}'
+'\texttt{reduced\ :\ num.natAbs.Coprime\ den}': '\texttt{reduced\ :\ num.natAbs.Coprime\ den}'
