@@ -1747,27 +1747,34 @@
 - id: parametrized-surface
   term:
     en: parametrized surface
+    vi: mặt tham số hóa
   forms:
     en: [parametrized surfaces]
+    vi: [các mặt tham số hóa]
   home: N2/14-surfaces/01-surf-parametrized
   prerequisites: [class-c1-rn, parametrized-curve]
 - id: torus
   term:
     en: torus
+    vi: mặt xuyến
   forms:
     en: [tori]
+    vi: [các mặt xuyến]
   home: N2/14-surfaces/01-surf-parametrized
   prerequisites: [parametrized-surface]
 - id: surface-of-revolution
   term:
     en: surface of revolution
+    vi: mặt tròn xoay
   forms:
     en: [surfaces of revolution]
+    vi: [các mặt tròn xoay]
   home: N2/14-surfaces/01-surf-parametrized
   prerequisites: [parametrized-surface, parametrized-curve]
 - id: patch-normal
   term:
     en: normal vector of a patch
+    vi: vectơ pháp tuyến của mảnh
   forms:
     en: [normal vector of the patch]
   home: N2/14-surfaces/02-surf-normal
@@ -1775,50 +1782,64 @@
 - id: regular-surface-patch
   term:
     en: regular surface patch
+    vi: mảnh mặt chính quy
   forms:
     en: [regular surface patches, regular patch, regular patches]
+    vi: [các mảnh mặt chính quy, mảnh chính quy, các mảnh chính quy]
   home: N2/14-surfaces/02-surf-normal
   prerequisites: [parametrized-surface, patch-normal]
 - id: surface-area
   term:
     en: surface area
+    vi: diện tích mặt
   forms:
     en: [area of a surface]
+    vi: [diện tích của một mặt]
   home: N2/14-surfaces/03-surf-area
   prerequisites: [regular-surface-patch, riemann-integral, cross-product]
 - id: schwarz-lantern
   term:
     en: Schwarz lantern
+    vi: đèn lồng Schwarz
   forms:
     en: [Schwarz lanterns]
+    vi: [các đèn lồng Schwarz]
   home: N2/14-surfaces/03-surf-area
   prerequisites: [surface-area, cylinder]
 - id: surface-integral
   term:
     en: surface integral
+    vi: tích phân mặt
   forms:
     en: [surface integrals]
+    vi: [các tích phân mặt]
   home: N2/14-surfaces/04-surf-integral
   prerequisites: [surface-area]
 - id: surface-orientation
   term:
     en: orientation
+    vi: định hướng
   forms:
     en: [orientations]
+    vi: [các định hướng]
   home: N2/14-surfaces/05-surf-flux
   prerequisites: [regular-surface-patch, tangent-plane]
 - id: mobius-band
   term:
     en: Möbius band
+    vi: dải Möbius
   forms:
     en: [Möbius strip]
+    vi: [băng Möbius]
   home: N2/14-surfaces/05-surf-flux
   prerequisites: [surface-orientation]
 - id: flux-integral
   term:
     en: flux integral
+    vi: tích phân thông lượng
   forms:
     en: [flux integrals, flux through a surface]
+    vi: [các tích phân thông lượng, thông lượng qua một mặt]
   home: N2/14-surfaces/05-surf-flux
   prerequisites: [surface-integral, surface-orientation, dot-product]
 # N2 Multivariable Calculus, Chapter 11
