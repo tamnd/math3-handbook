@@ -1,0 +1,5 @@
+title: "Isosceles triangles and the perpendicular bisector"
+budget: 30
+concepts: [foot-of-perpendicular, distance-to-line, locus]
+figures: [s16-iso-opening, s16-iso-converse, s16-iso-larger-side, s16-iso-triangle-inequality, s16-iso-shortest, s16-iso-rhs, s16-iso-perp-bisector, s16-iso-angle-bisector]
+sources: [heath1908, kiselev2006, hadamard2008, jacobs2003, rusczyk2006]

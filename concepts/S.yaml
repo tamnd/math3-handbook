@@ -4898,6 +4898,30 @@
   prerequisites: [polygon]
 
 # S16 Chapter 4
+- id: foot-of-perpendicular
+  term:
+    en: foot of the perpendicular
+    vi: chân đường vuông góc
+  forms:
+    en: [feet of the perpendiculars, foot of a perpendicular]
+  home: S16/04-isosceles-and-bisectors/04-iso-shortest
+  prerequisites: [perpendicular, point, line]
+- id: distance-to-line
+  term:
+    en: distance to a line
+    vi: khoảng cách từ một điểm đến một đường thẳng
+  forms:
+    en: [distances to a line]
+  home: S16/04-isosceles-and-bisectors/04-iso-shortest
+  prerequisites: [foot-of-perpendicular, perpendicular]
+- id: locus
+  term:
+    en: locus
+    vi: quỹ tích
+  forms:
+    en: [loci]
+  home: S16/04-isosceles-and-bisectors/05-iso-perp-bisector
+  prerequisites: [point, set]
 
 # S16 Chapter 5
 
