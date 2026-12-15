@@ -2478,3 +2478,103 @@
   home: N3/03-complete-spaces/07-cmpl-reals-padics
   prerequisites: [completion, p-adic-absolute-value]
   mathlib: Padic
+- id: open-cover
+  term:
+    en: open cover
+    vi: phủ mở
+  forms:
+    en: [open covers]
+    vi: [các phủ mở]
+  home: N3/04-compactness/01-cpt-covers
+  prerequisites: [metric-open-set]
+  mathlib: isCompact_iff_finite_subcover
+- id: subcover
+  term:
+    en: subcover
+    vi: phủ con
+  forms:
+    en: [subcovers, finite subcover, finite subcovers]
+    vi: [các phủ con, phủ con hữu hạn]
+  home: N3/04-compactness/01-cpt-covers
+  prerequisites: [open-cover]
+  mathlib: isCompact_iff_finite_subcover
+- id: metric-compact-set
+  term:
+    en: compact set of a metric space
+    vi: tập compact trong không gian mêtric
+  forms:
+    en: [compact set, compact sets, compact, compact space, compact metric space]
+    vi: [tập compact, compact, không gian compact]
+  home: N3/04-compactness/01-cpt-covers
+  prerequisites: [open-cover, subcover, metric-space]
+  mathlib: IsCompact
+- id: sequentially-compact
+  term:
+    en: sequentially compact set
+    vi: tập compact theo dãy
+  forms:
+    en: [sequentially compact, sequentially compact sets, sequential compactness]
+    vi: [compact theo dãy]
+  home: N3/04-compactness/02-cpt-sequential
+  prerequisites: [subsequence, metric-limit]
+  mathlib: IsSeqCompact
+- id: epsilon-net
+  term:
+    en: ε-net
+    vi: ε-lưới
+  forms:
+    en: [ε-nets, epsilon-net, epsilon-nets]
+    vi: [các ε-lưới]
+  home: N3/04-compactness/03-cpt-totally-bounded
+  prerequisites: [metric-space]
+  mathlib: Metric.totallyBounded_iff
+- id: totally-bounded
+  term:
+    en: totally bounded set
+    vi: tập hoàn toàn bị chặn
+  forms:
+    en: [totally bounded, totally bounded sets, total boundedness]
+    vi: [hoàn toàn bị chặn]
+  home: N3/04-compactness/03-cpt-totally-bounded
+  prerequisites: [epsilon-net, metric-bounded-set]
+  mathlib: TotallyBounded
+- id: lebesgue-number
+  term:
+    en: Lebesgue number
+    vi: số Lebesgue
+  forms:
+    en: [Lebesgue numbers]
+    vi: [các số Lebesgue]
+  home: N3/04-compactness/04-cpt-equivalence
+  prerequisites: [open-cover]
+  mathlib: lebesgue_number_lemma_of_metric
+- id: finite-intersection-property
+  term:
+    en: finite intersection property
+    vi: tính chất giao hữu hạn
+  forms:
+    en: [the finite intersection property]
+    vi: [tính chất giao hữu hạn]
+  home: N3/04-compactness/06-cpt-products
+  prerequisites: [metric-closed-set]
+  mathlib: IsCompact.nonempty_iInter_of_directed_nonempty_isCompact_isClosed
+- id: hilbert-cube
+  term:
+    en: Hilbert cube
+    vi: khối lập phương Hilbert
+  forms:
+    en: [the Hilbert cube]
+    vi: [khối Hilbert]
+  home: N3/04-compactness/05-cpt-heine-borel
+  prerequisites: [sequence-space, metric-compact-set]
+  mathlib: none
+- id: cantor-set
+  term:
+    en: Cantor set
+    vi: tập Cantor
+  forms:
+    en: [the Cantor set, middle-thirds Cantor set]
+    vi: [tập Cantor ba phần]
+  home: N3/04-compactness/07-cpt-cantor-set
+  prerequisites: [metric-compact-set, uncountable-set, isolated-point]
+  mathlib: cantorSet

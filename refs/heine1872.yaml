@@ -1,0 +1,11 @@
+key: heine1872
+type: article
+authors: [Eduard Heine]
+title: "Die Elemente der Functionenlehre"
+journal: Journal für die reine und angewandte Mathematik
+volume: 74
+year: 1872
+pages: 172-188
+doi: 10.1515/crll.1872.74.172
+open: false
+note: In German. A course on the real numbers and on continuous functions, built from the fundamental sequences of Cantor. It proves that a function continuous on a closed bounded interval is uniformly continuous there.

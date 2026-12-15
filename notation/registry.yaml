@@ -240,6 +240,8 @@ symbols:
     local:
       - meaning: the neighbourhood of a vertex v, the set of its neighbours
         scope: D1
+      - meaning: the covering number, the least size of an ε-net of A with points of A
+        scope: N3
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -416,6 +418,9 @@ symbols:
     meaning: a Householder reflection
     concept: householder-reflection
     volume: A1
+    local:
+      - meaning: the Hilbert cube, the sequences x with 0 ≤ x_n ≤ 1/n, with the metric of ℓ^2
+        scope: N3
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1949,3 +1954,8 @@ symbols:
     meaning: the number of plane partitions in a box
     concept: plane-partition
     volume: D2
+  # N3 Real Analysis, Chapter 4
+  - latex: 'C'
+    meaning: the Cantor set, the points of [0, 1] with ternary digits 0 and 2
+    concept: cantor-set
+    volume: N3
