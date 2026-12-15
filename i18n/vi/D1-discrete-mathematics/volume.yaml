@@ -1,0 +1,29 @@
+code: D1
+title: Toán rời rạc
+slug: discrete-mathematics
+level: undergraduate
+year: 1
+budget: 450
+prerequisites: [F1]
+lean_lib: D1
+chapters:
+  - 01-counting
+  - 02-permutations-combinations
+  - 03-binomial
+  - 04-pigeonhole
+  - 05-inclusion-exclusion
+  - 06-recurrences
+  - 07-generating-functions
+  - 08-partitions-stirling
+  - 09-graphs
+  - 10-connectivity
+  - 11-trees
+  - 12-matchings
+  - 13-colorings-planar
+  - 14-ramsey
+  - 15-probability
+  - 16-asymptotics
+source: content/D1-discrete-mathematics/volume.yaml
+source_hash: "d5788271"
+translator: agent
+reviewed_by: ""
