@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.55pt" height="44.66pt" viewBox="0 0 291.55 44.66">
 <!-- figure s6-rep-power-of-ten from figs/S6/s6-rep-power-of-ten.py, function power_of_ten; fig:rep-power-of-ten -->
-<metadata id="m3-figure">{"name": "s6-rep-power-of-ten", "source": "figs/S6/s6-rep-power-of-ten.py", "function": "power_of_ten", "labels": ["fig:rep-power-of-ten"], "sha256": "a1f614bad66e15b474745c57a244e287786e4ead1cd00f7198e813a609d42dec", "alt": "Two fractions made into decimals. 7 twentieths times 5 over 5 is 35 hundredths, 0.35. 3 eighths times 125 over 125 is 375 thousandths, 0.375. Under them, 20 is 2 times 2 times 5 and 8 is 2 times 2 times 2."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rep-power-of-ten", "source": "figs/S6/s6-rep-power-of-ten.py", "function": "power_of_ten", "labels": ["fig:rep-power-of-ten"], "sha256": "b2ee8f9cea1b163ca4716f7133e68c66d8e7f9a340125e9639fe110629734b39", "alt": "Two fractions made into decimals. 7 twentieths times 5 over 5 is 35 hundredths, 0.35. 3 eighths times 125 over 125 is 375 thousandths, 0.375. Under them, 20 is 2 times 2 times 5 and 8 is 2 times 2 times 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

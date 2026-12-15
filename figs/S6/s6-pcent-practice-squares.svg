@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.06pt" height="98.61pt" viewBox="0 0 378.06 98.61">
 <!-- figure s6-pcent-practice-squares from figs/S6/s6-pcent-practice-squares.py, function practice_squares; fig:pcent-practice-squares -->
-<metadata id="m3-figure">{"name": "s6-pcent-practice-squares", "source": "figs/S6/s6-pcent-practice-squares.py", "function": "practice_squares", "labels": ["fig:pcent-practice-squares"], "sha256": "6ca3dc3c1a94190a0191020121404583811479ba26b9d78545281bcf21a2cbfb", "alt": "Four hundred squares with 45, 8, 100 and 70 cells shaded."}</metadata>
+<metadata id="m3-figure">{"name": "s6-pcent-practice-squares", "source": "figs/S6/s6-pcent-practice-squares.py", "function": "practice_squares", "labels": ["fig:pcent-practice-squares"], "sha256": "cca6c085aaab7e664275ca9f003fbda38cb89e1de331634fe9c8b19775a3b070", "alt": "Four hundred squares with 45, 8, 100 and 70 cells shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

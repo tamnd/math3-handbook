@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.27pt" height="171.79pt" viewBox="0 0 323.27 171.79">
 <!-- figure s6-ddiv-bigger from figs/S6/s6-ddiv-bigger.py, function bigger; fig:ddiv-bigger -->
-<metadata id="m3-figure">{"name": "s6-ddiv-bigger", "source": "figs/S6/s6-ddiv-bigger.py", "function": "bigger", "labels": ["fig:ddiv-bigger"], "sha256": "2a8cdf27cf0f1d8d18eb8e448aca126a200175bcf30fd48527a6e4114ba7f266", "alt": "Three number lines from 0 to 6. The first has 3 hops of 2, the second has 6 hops of 1, and the third has 12 hops of 0.5."}</metadata>
+<metadata id="m3-figure">{"name": "s6-ddiv-bigger", "source": "figs/S6/s6-ddiv-bigger.py", "function": "bigger", "labels": ["fig:ddiv-bigger"], "sha256": "a32bc1b9cb929509391b5eb415a25837a1e67f611170f059b5cbe8e5a299318f", "alt": "Three number lines from 0 to 6. The first has 3 hops of 2, the second has 6 hops of 1, and the third has 12 hops of 0.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

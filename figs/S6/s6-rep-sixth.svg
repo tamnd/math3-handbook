@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="121.27pt" height="198.97pt" viewBox="0 0 121.27 198.97">
 <!-- figure s6-rep-sixth from figs/S6/s6-rep-sixth.py, function sixth; fig:rep-sixth -->
-<metadata id="m3-figure">{"name": "s6-rep-sixth", "source": "figs/S6/s6-rep-sixth.py", "function": "sixth", "labels": ["fig:rep-sixth"], "sha256": "fa17f8b631609bf9de38cd2ada843c9d4f9d8a05f2417d39a405d4fef5f7b457", "alt": "The long division of 1.0000 by 6. The quotient is 0.1666. The first remainder is 4, and after each step the remainder is 4 again."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rep-sixth", "source": "figs/S6/s6-rep-sixth.py", "function": "sixth", "labels": ["fig:rep-sixth"], "sha256": "3b4cda8dc2ea07ec9ec04f606988e682e16f018c0c8bb2472c003642f5f4b5bf", "alt": "The long division of 1.0000 by 6. The quotient is 0.1666. The first remainder is 4, and after each step the remainder is 4 again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

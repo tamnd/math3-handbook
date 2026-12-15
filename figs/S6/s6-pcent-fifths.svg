@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="187.48pt" height="147.64pt" viewBox="0 0 187.48 147.64">
 <!-- figure s6-pcent-fifths from figs/S6/s6-pcent-fifths.py, function fifths; fig:pcent-fifths -->
-<metadata id="m3-figure">{"name": "s6-pcent-fifths", "source": "figs/S6/s6-pcent-fifths.py", "function": "fifths", "labels": ["fig:pcent-fifths"], "sha256": "054c6e0e1038eb8a8c31908e122d215c5ee08879cae0348e7d30f02f0b821dbe", "alt": "A hundred square cut into 5 equal bands of 20 cells. Three bands are shaded, 60 cells."}</metadata>
+<metadata id="m3-figure">{"name": "s6-pcent-fifths", "source": "figs/S6/s6-pcent-fifths.py", "function": "fifths", "labels": ["fig:pcent-fifths"], "sha256": "888ad37aa56f5029f7947fc3a1b109f647fa03944a36a4a12eae6249e707c1b5", "alt": "A hundred square cut into 5 equal bands of 20 cells. Three bands are shaded, 60 cells."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

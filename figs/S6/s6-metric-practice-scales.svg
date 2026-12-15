@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.51pt" height="141.85pt" viewBox="0 0 299.51 141.85">
 <!-- figure s6-metric-practice-scales from figs/S6/s6-metric-practice-scales.py, function practice_scales; fig:metric-practice-scales -->
-<metadata id="m3-figure">{"name": "s6-metric-practice-scales", "source": "figs/S6/s6-metric-practice-scales.py", "function": "practice_scales", "labels": ["fig:metric-practice-scales"], "sha256": "268d74140ca89ee8cacaf897f549951a7d9a8655729f5d0585660d9e67daf4b7", "alt": "A straight scale from 0 to 2 kilograms with a pointer, and a jug with marks every 100 millilitres and some water."}</metadata>
+<metadata id="m3-figure">{"name": "s6-metric-practice-scales", "source": "figs/S6/s6-metric-practice-scales.py", "function": "practice_scales", "labels": ["fig:metric-practice-scales"], "sha256": "57ba85f3d3873f95eb54a7e6eb6f1dda62e0cf949d1f14711eb092cbc4c09746", "alt": "A straight scale from 0 to 2 kilograms with a pointer, and a jug with marks every 100 millilitres and some water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

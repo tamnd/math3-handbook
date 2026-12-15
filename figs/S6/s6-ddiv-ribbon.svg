@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.56pt" height="67.45pt" viewBox="0 0 379.56 67.45">
 <!-- figure s6-ddiv-ribbon from figs/S6/s6-ddiv-ribbon.py, function ribbon; fig:ddiv-ribbon -->
-<metadata id="m3-figure">{"name": "s6-ddiv-ribbon", "source": "figs/S6/s6-ddiv-ribbon.py", "function": "ribbon", "labels": ["fig:ddiv-ribbon"], "sha256": "4bdf4b6e31f7b1f11c85efebc6fc886d12ff41756ed937356ba793bc969a1dc2", "alt": "A ribbon of 7 metres over a ruler from 0 to 7 metres. It is cut into 4 equal pieces of 1.75 metres."}</metadata>
+<metadata id="m3-figure">{"name": "s6-ddiv-ribbon", "source": "figs/S6/s6-ddiv-ribbon.py", "function": "ribbon", "labels": ["fig:ddiv-ribbon"], "sha256": "c3e2ac9655362fadc1cb91089cd5d6605154f401dd15fce7fe8393d912d51038", "alt": "A ribbon of 7 metres over a ruler from 0 to 7 metres. It is cut into 4 equal pieces of 1.75 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

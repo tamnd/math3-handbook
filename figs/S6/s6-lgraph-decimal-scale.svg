@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.87pt" height="205.63pt" viewBox="0 0 300.87 205.63">
 <!-- figure s6-lgraph-decimal-scale from figs/S6/s6-lgraph-decimal-scale.py, function decimal_scale; fig:lgraph-decimal-scale -->
-<metadata id="m3-figure">{"name": "s6-lgraph-decimal-scale", "source": "figs/S6/s6-lgraph-decimal-scale.py", "function": "decimal_scale", "labels": ["fig:lgraph-decimal-scale"], "sha256": "57b416bbce08f4a5f2a9f15dd7ee1b3accb3bdbe91b51adb99f8bb535f298e80", "alt": "A line graph of Kim's temperature from 8 to 18 o'clock. The scale starts at 36 after a zigzag break, with a line at each 0.2 degree and numbers at 36, 37, 38 and 39."}</metadata>
+<metadata id="m3-figure">{"name": "s6-lgraph-decimal-scale", "source": "figs/S6/s6-lgraph-decimal-scale.py", "function": "decimal_scale", "labels": ["fig:lgraph-decimal-scale"], "sha256": "30c8307423e58d06ec2dc190028c95653571d1f3cac0e2fddb9f46275f05653a", "alt": "A line graph of Kim's temperature from 8 to 18 o'clock. The scale starts at 36 after a zigzag break, with a line at each 0.2 degree and numbers at 36, 37, 38 and 39."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

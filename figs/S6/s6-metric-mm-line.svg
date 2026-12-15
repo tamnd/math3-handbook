@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.43pt" height="37.43pt" viewBox="0 0 306.43 37.43">
 <!-- figure s6-metric-mm-line from figs/S6/s6-metric-mm-line.py, function mm_line; fig:metric-mm-line -->
-<metadata id="m3-figure">{"name": "s6-metric-mm-line", "source": "figs/S6/s6-metric-mm-line.py", "function": "mm_line", "labels": ["fig:metric-mm-line"], "sha256": "c897e13b907e47939caae33ebe81c06d42aaad959bc93879e4eb4f9c8add4dc2", "alt": "A number line from 4 to 5 centimetres in tenths, with the millimetres 40 to 50 over the ticks and a dot at 4.6 centimetres."}</metadata>
+<metadata id="m3-figure">{"name": "s6-metric-mm-line", "source": "figs/S6/s6-metric-mm-line.py", "function": "mm_line", "labels": ["fig:metric-mm-line"], "sha256": "b1dcc81d72b78cac3d63a6a5ecfc1f4a867d784ba093362af6a9883828808a46", "alt": "A number line from 4 to 5 centimetres in tenths, with the millimetres 40 to 50 over the ticks and a dot at 4.6 centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

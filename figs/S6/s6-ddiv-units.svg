@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.67pt" height="88.26pt" viewBox="0 0 378.67 88.26">
 <!-- figure s6-ddiv-units from figs/S6/s6-ddiv-units.py, function units; fig:ddiv-units -->
-<metadata id="m3-figure">{"name": "s6-ddiv-units", "source": "figs/S6/s6-ddiv-units.py", "function": "units", "labels": ["fig:ddiv-units"], "sha256": "c5a829eafc2af0d3b5725ff2bb223b2d6fd8d94fea9f9a2b273bfe2e8e522a0a", "alt": "A ribbon of 1.2 metres cut into 4 pieces of 0.3 metres. A scale above it reads 0, 0.3, 0.6, 0.9 and 1.2 metres. A scale below reads 0, 30, 60, 90 and 120 centimetres."}</metadata>
+<metadata id="m3-figure">{"name": "s6-ddiv-units", "source": "figs/S6/s6-ddiv-units.py", "function": "units", "labels": ["fig:ddiv-units"], "sha256": "258f1086f562dbb28ef19c34056ed96ae0f3b54715b572bc927db286a82e6348", "alt": "A ribbon of 1.2 metres cut into 4 pieces of 0.3 metres. A scale above it reads 0, 0.3, 0.6, 0.9 and 1.2 metres. A scale below reads 0, 30, 60, 90 and 120 centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

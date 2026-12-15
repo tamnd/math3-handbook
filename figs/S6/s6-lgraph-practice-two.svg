@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.61pt" height="168.7pt" viewBox="0 0 295.61 168.7">
 <!-- figure s6-lgraph-practice-two from figs/S6/s6-lgraph-practice-two.py, function two; fig:lgraph-practice-two -->
-<metadata id="m3-figure">{"name": "s6-lgraph-practice-two", "source": "figs/S6/s6-lgraph-practice-two.py", "function": "two", "labels": ["fig:lgraph-practice-two"], "sha256": "9facd7bf5bd53ee4a3aca95b03aba07d207d280790fa193e9ab61d6a6c660f5c", "alt": "Two line graphs on one grid: the noon temperature for a week in Hilltown, a solid line, and in Seaside, a dashed line. The lines cross between Wednesday and Thursday."}</metadata>
+<metadata id="m3-figure">{"name": "s6-lgraph-practice-two", "source": "figs/S6/s6-lgraph-practice-two.py", "function": "two", "labels": ["fig:lgraph-practice-two"], "sha256": "7213c1eb094536eb7c23641d1b9c21dc85864e078059253dbf2d788edb89e5ee", "alt": "Two line graphs on one grid: the noon temperature for a week in Hilltown, a solid line, and in Seaside, a dashed line. The lines cross between Wednesday and Thursday."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

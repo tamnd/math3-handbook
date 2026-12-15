@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.14pt" height="79.82pt" viewBox="0 0 297.14 79.82">
 <!-- figure s6-metric-practice-ruler from figs/S6/s6-metric-practice-ruler.py, function practice_ruler; fig:metric-practice-ruler -->
-<metadata id="m3-figure">{"name": "s6-metric-practice-ruler", "source": "figs/S6/s6-metric-practice-ruler.py", "function": "practice_ruler", "labels": ["fig:metric-practice-ruler"], "sha256": "253e857a51986df5dec10d65e8defd5d4bdc83b01fecaea735768cb440bf436c", "alt": "A ruler from 0 to 10 centimetres with a pencil, a leaf and a nail over it, each starting at a different mark."}</metadata>
+<metadata id="m3-figure">{"name": "s6-metric-practice-ruler", "source": "figs/S6/s6-metric-practice-ruler.py", "function": "practice_ruler", "labels": ["fig:metric-practice-ruler"], "sha256": "42b1a82de7b90b6e80d3053469efe3e7f89975d5925df8cf44be870c532afd8c", "alt": "A ruler from 0 to 10 centimetres with a pencil, a leaf and a nail over it, each starting at a different mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="172.75pt" height="183.34pt" viewBox="0 0 172.75 183.34">
 <!-- figure s6-rep-cycle from figs/S6/s6-rep-cycle.py, function cycle; fig:rep-cycle -->
-<metadata id="m3-figure">{"name": "s6-rep-cycle", "source": "figs/S6/s6-rep-cycle.py", "function": "cycle", "labels": ["fig:rep-cycle"], "sha256": "e3756b5babb859fab2f4d604ab34805c0800fa849320fef93013271cd78d7135", "alt": "Six circles in a ring with the remainders 1, 3, 2, 6, 4 and 5. Arrows go from each remainder to the next and from 5 back to 1. The arrows carry the digits 1, 4, 2, 8, 5 and 7."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rep-cycle", "source": "figs/S6/s6-rep-cycle.py", "function": "cycle", "labels": ["fig:rep-cycle"], "sha256": "435cace08c2d87deb57cb7b5ee5cb66e35ac29bff26eee72a670ab4aeee514e1", "alt": "Six circles in a ring with the remainders 1, 3, 2, 6, 4 and 5. Arrows go from each remainder to the next and from 5 back to 1. The arrows carry the digits 1, 4, 2, 8, 5 and 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1310,6 +1310,31 @@
     en: [hundredths]
   home: S6/01-tenths-and-hundredths/02-hundredths
   prerequisites: [tenth, fraction]
+# Chapter 2
+- id: thousandth
+  term:
+    en: thousandth
+    vi: một phần nghìn
+    zh-CN: 千分之一
+    ja: 千分の一
+  reading:
+    ja: せんぶんのいち
+  forms:
+    en: [thousandths]
+  home: S6/02-decimal-places/01-thousandths
+  prerequisites: [hundredth, fraction]
+- id: decimal-place
+  term:
+    en: decimal place
+    vi: chữ số thập phân
+    zh-CN: 小数位
+    ja: 小数の位
+  reading:
+    ja: しょうすうのくらい
+  forms:
+    en: [decimal places]
+  home: S6/02-decimal-places/02-places-after-the-point
+  prerequisites: [decimal, decimal-point, place-value-chart]
 # Chapter 7
 - id: terminating-decimal
   term:

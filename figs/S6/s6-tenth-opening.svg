@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.51pt" height="74pt" viewBox="0 0 304.51 74">
 <!-- figure s6-tenth-opening from figs/S6/s6-tenth-opening.py, function opening; fig:tenth-opening -->
-<metadata id="m3-figure">{"name": "s6-tenth-opening", "source": "figs/S6/s6-tenth-opening.py", "function": "opening", "labels": ["fig:tenth-opening"], "sha256": "433ac4faa5f29abf012a919f4045839895bec52445f73af7609c823198e8b01e", "alt": "A tape from 0 to 2 metres marked in tenths. Ben's jump ends on the mark 1.3. Lan's jump ends between the marks 1.2 and 1.3."}</metadata>
+<metadata id="m3-figure">{"name": "s6-tenth-opening", "source": "figs/S6/s6-tenth-opening.py", "function": "opening", "labels": ["fig:tenth-opening"], "sha256": "37982e6f8e9a5d5561b5236b5280f026001fa90edcf33ce563661752b2595656", "alt": "A tape from 0 to 2 metres marked in tenths. Ben's jump ends on the mark 1.3. Lan's jump ends between the marks 1.2 and 1.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

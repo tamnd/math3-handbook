@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.15pt" height="77.38pt" viewBox="0 0 304.15 77.38">
 <!-- figure s6-pcent-estimate from figs/S6/s6-pcent-estimate.py, function estimate; fig:pcent-estimate -->
-<metadata id="m3-figure">{"name": "s6-pcent-estimate", "source": "figs/S6/s6-pcent-estimate.py", "function": "estimate", "labels": ["fig:pcent-estimate"], "sha256": "c63bd3e14180b0eb9233928d902edf8e281089b0956b323c8a0e8337a717f2a0", "alt": "Four battery boxes A to D, partly shaded: A half full, B a quarter full, C nearly full, D a bit less than three quarters full."}</metadata>
+<metadata id="m3-figure">{"name": "s6-pcent-estimate", "source": "figs/S6/s6-pcent-estimate.py", "function": "estimate", "labels": ["fig:pcent-estimate"], "sha256": "b709e8107da9d9d0d36d0cb4e80bf4296a7300d751a052ff4cb59255b4859ee8", "alt": "Four battery boxes A to D, partly shaded: A half full, B a quarter full, C nearly full, D a bit less than three quarters full."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

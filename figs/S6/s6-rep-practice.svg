@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.86pt" height="38.37pt" viewBox="0 0 374.86 38.37">
 <!-- figure s6-rep-practice from figs/S6/s6-rep-practice.py, function practice; fig:rep-practice -->
-<metadata id="m3-figure">{"name": "s6-rep-practice", "source": "figs/S6/s6-rep-practice.py", "function": "practice", "labels": ["fig:rep-practice"], "sha256": "41e7b1753204e221b12e91c2838f7c0e83f6b406868156651bc4dec3b7de2959", "alt": "A number line from 0.6 to 0.7 in hundredths. Three points A, B and C sit on the line."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rep-practice", "source": "figs/S6/s6-rep-practice.py", "function": "practice", "labels": ["fig:rep-practice"], "sha256": "b197f0c18327e0f68901f4cd98e41b495c3faa34f35d21b70310e67d3166e18b", "alt": "A number line from 0.6 to 0.7 in hundredths. Three points A, B and C sit on the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

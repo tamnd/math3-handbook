@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="140.76pt" height="140.73pt" viewBox="0 0 140.76 140.73">
 <!-- figure s6-ddiv-three-quarters from figs/S6/s6-ddiv-three-quarters.py, function three_quarters; fig:ddiv-three-quarters -->
-<metadata id="m3-figure">{"name": "s6-ddiv-three-quarters", "source": "figs/S6/s6-ddiv-three-quarters.py", "function": "three_quarters", "labels": ["fig:ddiv-three-quarters"], "sha256": "89993b279c19736f61fb4de472fc92963d2319025a330c532ce8bf460eef96a9", "alt": "A hundred square cut into four equal blocks of 25 cells. Three blocks, 75 cells, are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "s6-ddiv-three-quarters", "source": "figs/S6/s6-ddiv-three-quarters.py", "function": "three_quarters", "labels": ["fig:ddiv-three-quarters"], "sha256": "d9183069d7b75c4fc3ab1a9762241c5b09dc5e18dc0b90ac724a467f4028db16", "alt": "A hundred square cut into four equal blocks of 25 cells. Three blocks, 75 cells, are shaded."}</metadata>
 <path fill="#caa0d0" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 25.91 -13.52 L 39.46 -13.52 L 39.46 0 L 25.91 0 Z M 25.91 -13.52 " transform="matrix(0.998, 0, 0, -0.998, -23.159, 2.681)"/>
 <path fill="#caa0d0" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 39.46 -13.52 L 52.98 -13.52 L 52.98 0 L 39.46 0 Z M 39.46 -13.52 " transform="matrix(0.998, 0, 0, -0.998, -23.159, 2.681)"/>
 <path fill="#caa0d0" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 52.98 -13.52 L 66.53 -13.52 L 66.53 0 L 52.98 0 Z M 52.98 -13.52 " transform="matrix(0.998, 0, 0, -0.998, -23.159, 2.681)"/>

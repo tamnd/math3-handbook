@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="215.47pt" height="154.64pt" viewBox="0 0 215.47 154.64">
 <!-- figure s6-pcent-game from figs/S6/s6-pcent-game.py, function game; fig:pcent-game -->
-<metadata id="m3-figure">{"name": "s6-pcent-game", "source": "figs/S6/s6-pcent-game.py", "function": "game", "labels": ["fig:pcent-game"], "sha256": "031b3cb616d5b27078c0225e841c3b745e35190ed0628a812e4f4d81d518d76a", "alt": "Nine cards in a grid. They show three quarters, 0.75, 75 percent, one fifth, 0.2, 20 percent, one tenth, 0.1 and 10 percent in a mixed order."}</metadata>
+<metadata id="m3-figure">{"name": "s6-pcent-game", "source": "figs/S6/s6-pcent-game.py", "function": "game", "labels": ["fig:pcent-game"], "sha256": "e794f9e80bd36ced5de1d77c207cb9010f24056f2deb82808ed38a77e6b18db3", "alt": "Nine cards in a grid. They show three quarters, 0.75, 75 percent, one fifth, 0.2, 20 percent, one tenth, 0.1 and 10 percent in a mixed order."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

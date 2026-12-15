@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="46.65pt" viewBox="0 0 377.76 46.65">
 <!-- figure s6-rep-game-cards from figs/S6/s6-rep-game-cards.py, function game_cards; fig:rep-game-cards -->
-<metadata id="m3-figure">{"name": "s6-rep-game-cards", "source": "figs/S6/s6-rep-game-cards.py", "function": "game_cards", "labels": ["fig:rep-game-cards"], "sha256": "88d9b3a071686358d317b9173e14cd2cc2f3fdc79d7db6eed6c8f3c504f18011", "alt": "Eight fraction cards: 3 quarters, 2 thirds, 7 twentieths, 5 sixths, 9 twenty-fifths, 4 sevenths, 11 fortieths and 7 twelfths. The cards for 2 thirds, 5 sixths, 4 sevenths and 7 twelfths are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rep-game-cards", "source": "figs/S6/s6-rep-game-cards.py", "function": "game_cards", "labels": ["fig:rep-game-cards"], "sha256": "dce17210055805aac38bb19f6cb6a97afd2ef33b5f89743c4d32758e0bfab9b1", "alt": "Eight fraction cards: 3 quarters, 2 thirds, 7 twentieths, 5 sixths, 9 twenty-fifths, 4 sevenths, 11 fortieths and 7 twelfths. The cards for 2 thirds, 5 sixths, 4 sevenths and 7 twelfths are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

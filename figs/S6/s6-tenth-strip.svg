@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.79pt" height="68.05pt" viewBox="0 0 290.79 68.05">
 <!-- figure s6-tenth-strip from figs/S6/s6-tenth-strip.py, function tenth_strip; fig:tenth-strip -->
-<metadata id="m3-figure">{"name": "s6-tenth-strip", "source": "figs/S6/s6-tenth-strip.py", "function": "tenth_strip", "labels": ["fig:tenth-strip"], "sha256": "695a5a2e11dd65de837c00b0419e48368e38f2f68091595e44e836edbb6b4323", "alt": "Two strips, each cut into 10 equal parts. The first has 1 part shaded, labelled one tenth, 0.1. The second has 3 parts shaded, labelled three tenths, 0.3."}</metadata>
+<metadata id="m3-figure">{"name": "s6-tenth-strip", "source": "figs/S6/s6-tenth-strip.py", "function": "tenth_strip", "labels": ["fig:tenth-strip"], "sha256": "7aa6ca07801f5e68a561ac2dfb0f2e2166b717d0a61af7db0ec9277abac111a9", "alt": "Two strips, each cut into 10 equal parts. The first has 1 part shaded, labelled one tenth, 0.1. The second has 3 parts shaded, labelled three tenths, 0.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

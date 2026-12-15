@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="168.17pt" height="140.7pt" viewBox="0 0 168.17 140.7">
 <!-- figure s6-dadd-sub-columns from figs/S6/s6-dadd-sub-columns.py, function sub_columns; fig:dadd-sub-columns -->
-<metadata id="m3-figure">{"name": "s6-dadd-sub-columns", "source": "figs/S6/s6-dadd-sub-columns.py", "function": "sub_columns", "labels": ["fig:dadd-sub-columns"], "sha256": "cf5574a050fabb6f9c6f2b2f24d583970a7ad4095c9275ff4d30e3e73ca0e0e1", "alt": "5.20 minus 1.75 in columns. The 5 is crossed out and becomes 4, the 2 becomes 11 and the 0 becomes 10. The difference is 3.45."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dadd-sub-columns", "source": "figs/S6/s6-dadd-sub-columns.py", "function": "sub_columns", "labels": ["fig:dadd-sub-columns"], "sha256": "23955f3b8baced698c8e125a26a331b93ed3e1ff34dde4f118a1af7befa10223", "alt": "5.20 minus 1.75 in columns. The 5 is crossed out and becomes 4, the 2 becomes 11 and the 0 becomes 10. The difference is 3.45."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.31pt" height="40.08pt" viewBox="0 0 304.31 40.08">
 <!-- figure s6-pcent-line200 from figs/S6/s6-pcent-line200.py, function line200; fig:pcent-line200 -->
-<metadata id="m3-figure">{"name": "s6-pcent-line200", "source": "figs/S6/s6-pcent-line200.py", "function": "line200", "labels": ["fig:pcent-line200"], "sha256": "50d18f788095684b065f3d90950ecd9282523879bf50eeecaf5a89df44fa973d", "alt": "A number line from 0 to 2 with the decimals 0, 0.5, 1, 1.5 and 2 above and the percents 0, 50, 100, 150 and 200 percent below. A dot marks 1.3, that is 130 percent."}</metadata>
+<metadata id="m3-figure">{"name": "s6-pcent-line200", "source": "figs/S6/s6-pcent-line200.py", "function": "line200", "labels": ["fig:pcent-line200"], "sha256": "46ffca86c2692f6c84c19b0214ee4121cbde584a6aa7cf197dbd0ab7a33d89b3", "alt": "A number line from 0 to 2 with the decimals 0, 0.5, 1, 1.5 and 2 above and the percents 0, 50, 100, 150 and 200 percent below. A dot marks 1.3, that is 130 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="184.37pt" height="130.77pt" viewBox="0 0 184.37 130.77">
 <!-- figure s6-pcent-over from figs/S6/s6-pcent-over.py, function over; fig:pcent-over -->
-<metadata id="m3-figure">{"name": "s6-pcent-over", "source": "figs/S6/s6-pcent-over.py", "function": "over", "labels": ["fig:pcent-over"], "sha256": "9abb2387f1b1e0d568387091d51921049f2dc1d340e2a63027d05b4db8bd29e8", "alt": "Two hundred squares: the first is full, the second has 3 columns shaded. Together they show 130 bottles for a goal of 100."}</metadata>
+<metadata id="m3-figure">{"name": "s6-pcent-over", "source": "figs/S6/s6-pcent-over.py", "function": "over", "labels": ["fig:pcent-over"], "sha256": "0f147669ff38323b4fc00e82b9cc1c5758cb45d323dec5c2fc09cd2eb660cfd8", "alt": "Two hundred squares: the first is full, the second has 3 columns shaded. Together they show 130 bottles for a goal of 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

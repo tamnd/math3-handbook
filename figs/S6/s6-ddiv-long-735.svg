@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="89.35pt" height="163.02pt" viewBox="0 0 89.35 163.02">
 <!-- figure s6-ddiv-long-735 from figs/S6/s6-ddiv-long-735.py, function long_735; fig:ddiv-long-735 -->
-<metadata id="m3-figure">{"name": "s6-ddiv-long-735", "source": "figs/S6/s6-ddiv-long-735.py", "function": "long_735", "labels": ["fig:ddiv-long-735"], "sha256": "8150aaeea7f52b010fa846d6b871fa120dbaeff7d3a5ef2d40568f74efb29100", "alt": "ddiv-long-735. The long division 7.35 / 3 = 2.45, written in columns: the quotient over the bar, each product and each remainder under the digits.:The long division of 7.35 by 3. The quotient 2.45 is above the bar, with the point above the point of 7.35."}</metadata>
+<metadata id="m3-figure">{"name": "s6-ddiv-long-735", "source": "figs/S6/s6-ddiv-long-735.py", "function": "long_735", "labels": ["fig:ddiv-long-735"], "sha256": "943d07916f4e0dd77290e1478472e60824d485d2a324534fa2c1baccfc7f0a29", "alt": "ddiv-long-735. The long division 7.35 / 3 = 2.45, written in columns: the quotient over the bar, each product and each remainder under the digits.:The long division of 7.35 by 3. The quotient 2.45 is above the bar, with the point above the point of 7.35."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.37pt" height="66.68pt" viewBox="0 0 301.37 66.68">
 <!-- figure s6-dadd-count-up from figs/S6/s6-dadd-count-up.py, function count_up; fig:dadd-count-up -->
-<metadata id="m3-figure">{"name": "s6-dadd-count-up", "source": "figs/S6/s6-dadd-count-up.py", "function": "count_up", "labels": ["fig:dadd-count-up"], "sha256": "0d072dd9dc89d2d6384b6a251af70b45b1ef92ca4b4e776d7a75ead219ce01bd", "alt": "A number line from 1 to 6. Hops go from 1.75 to 2, from 2 to 5 and from 5 to 5.2. They are labelled 0.25, 3 and 0.2."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dadd-count-up", "source": "figs/S6/s6-dadd-count-up.py", "function": "count_up", "labels": ["fig:dadd-count-up"], "sha256": "eca3e9cbc2dd5e56485d0f21048fc010f4ad4b030dc988487f703ce6e2d64a1e", "alt": "A number line from 1 to 6. Hops go from 1.75 to 2, from 2 to 5 and from 5 to 5.2. They are labelled 0.25, 3 and 0.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

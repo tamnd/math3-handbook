@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="37.38pt" viewBox="0 0 377.76 37.38">
 <!-- figure s6-ddiv-game-cards from figs/S6/s6-ddiv-game-cards.py, function game_cards; fig:ddiv-game-cards -->
-<metadata id="m3-figure">{"name": "s6-ddiv-game-cards", "source": "figs/S6/s6-ddiv-game-cards.py", "function": "game_cards", "labels": ["fig:ddiv-game-cards"], "sha256": "d59feeb25463a4209fb142bf7154f2adaff7cc1ce838440325b42f26a6a37a78", "alt": "Six cards with divisions: 8 divided by 0.5, 8 divided by 4, 0.9 divided by 3, 0.9 divided by 0.3, 2.4 divided by 1.2 and 2.4 divided by 0.8. The cards with a quotient more than the first number are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "s6-ddiv-game-cards", "source": "figs/S6/s6-ddiv-game-cards.py", "function": "game_cards", "labels": ["fig:ddiv-game-cards"], "sha256": "33305970dfd9102cb860851c96607aeafaa0621d94500f17a3b738c26fbea65a", "alt": "Six cards with divisions: 8 divided by 0.5, 8 divided by 4, 0.9 divided by 3, 0.9 divided by 0.3, 2.4 divided by 1.2 and 2.4 divided by 0.8. The cards with a quotient more than the first number are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

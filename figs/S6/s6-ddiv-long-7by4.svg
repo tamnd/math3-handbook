@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="89.35pt" height="163.05pt" viewBox="0 0 89.35 163.05">
 <!-- figure s6-ddiv-long-7by4 from figs/S6/s6-ddiv-long-7by4.py, function long_7by4; fig:ddiv-long-7by4 -->
-<metadata id="m3-figure">{"name": "s6-ddiv-long-7by4", "source": "figs/S6/s6-ddiv-long-7by4.py", "function": "long_7by4", "labels": ["fig:ddiv-long-7by4"], "sha256": "e8f81037478e37474e215a79c6808f25577b8e5e3ce6acf63553deb9ec2749bf", "alt": "ddiv-long-7by4. The long division 7 / 4 written as 7.00 / 4 = 1.75: two zeros after the point let the division go on past the ones.:The long division of 7.00 by 4. The quotient 1.75 is above the bar."}</metadata>
+<metadata id="m3-figure">{"name": "s6-ddiv-long-7by4", "source": "figs/S6/s6-ddiv-long-7by4.py", "function": "long_7by4", "labels": ["fig:ddiv-long-7by4"], "sha256": "35624ef3f5678ce69b46b10a7ea265a7913cf10165f1593341d4f1b97f0a49e2", "alt": "ddiv-long-7by4. The long division 7 / 4 written as 7.00 / 4 = 1.75: two zeros after the point let the division go on past the ones.:The long division of 7.00 by 4. The quotient 1.75 is above the bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

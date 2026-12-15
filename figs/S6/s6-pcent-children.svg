@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="154.84pt" height="154.54pt" viewBox="0 0 154.84 154.54">
 <!-- figure s6-pcent-children from figs/S6/s6-pcent-children.py, function children; fig:pcent-children -->
-<metadata id="m3-figure">{"name": "s6-pcent-children", "source": "figs/S6/s6-pcent-children.py", "function": "children", "labels": ["fig:pcent-children"], "sha256": "b4c79b4627442c12c122f552c5f35e9e63eb8357e579cad57938a32a2351c37d", "alt": "One hundred counters in 10 rows of 10. Twenty three counters are full and the other 77 are rings."}</metadata>
+<metadata id="m3-figure">{"name": "s6-pcent-children", "source": "figs/S6/s6-pcent-children.py", "function": "children", "labels": ["fig:pcent-children"], "sha256": "a1f2ba5b3bfff6a7b9623579f598807110b017a529644cc156b880dffb6a3402", "alt": "One hundred counters in 10 rows of 10. Twenty three counters are full and the other 77 are rings."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.15 0 L 22 0 L 22 21 L 0.15 21 Z M 0.15 0 "/>

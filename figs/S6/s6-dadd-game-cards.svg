@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.24pt" height="105.87pt" viewBox="0 0 256.24 105.87">
 <!-- figure s6-dadd-game-cards from figs/S6/s6-dadd-game-cards.py, function game_cards; fig:dadd-game-cards -->
-<metadata id="m3-figure">{"name": "s6-dadd-game-cards", "source": "figs/S6/s6-dadd-game-cards.py", "function": "game_cards", "labels": ["fig:dadd-game-cards"], "sha256": "9135ae52101ccc30db5b3c46a3e20cd0bc1aabe99aa030b77d6563beb57ba5f6", "alt": "Eight cards in two rows. The cards show 2.5, 1.75, 3.2, 0.8, 4.05, 1.6, 2.25 and 0.45."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dadd-game-cards", "source": "figs/S6/s6-dadd-game-cards.py", "function": "game_cards", "labels": ["fig:dadd-game-cards"], "sha256": "489cad06cee400b30cd72e6dd77577181f8bec1703082c5fe09eebec864f3701", "alt": "Eight cards in two rows. The cards show 2.5, 1.75, 3.2, 0.8, 4.05, 1.6, 2.25 and 0.45."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

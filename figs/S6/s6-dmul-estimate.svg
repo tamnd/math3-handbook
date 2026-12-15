@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.06pt" height="44.57pt" viewBox="0 0 301.06 44.57">
 <!-- figure s6-dmul-estimate from figs/S6/s6-dmul-estimate.py, function estimate; fig:dmul-estimate -->
-<metadata id="m3-figure">{"name": "s6-dmul-estimate", "source": "figs/S6/s6-dmul-estimate.py", "function": "estimate", "labels": ["fig:dmul-estimate"], "sha256": "92e2b2021cc39f8e8effe6b8870495351e2622f3153881bc654b7e8eeaf15966", "alt": "A number line from 10 to 22. Hollow dots at 12 and 20 are marked 3 times 4 and 4 times 5. A full dot at 14.4 between them is marked 3.2 times 4.5."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dmul-estimate", "source": "figs/S6/s6-dmul-estimate.py", "function": "estimate", "labels": ["fig:dmul-estimate"], "sha256": "49fe505c06b17bf14125997b5b80c039f371b385d8226e678fbbceb5aca93ad6", "alt": "A number line from 10 to 22. Hollow dots at 12 and 20 are marked 3 times 4 and 4 times 5. A full dot at 14.4 between them is marked 3.2 times 4.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

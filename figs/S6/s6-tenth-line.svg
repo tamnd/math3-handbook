@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="36.41pt" viewBox="0 0 376.97 36.41">
 <!-- figure s6-tenth-line from figs/S6/s6-tenth-line.py, function tenth_line; fig:tenth-line -->
-<metadata id="m3-figure">{"name": "s6-tenth-line", "source": "figs/S6/s6-tenth-line.py", "function": "tenth_line", "labels": ["fig:tenth-line"], "sha256": "5ec851e90f2ebceca1381e7c82d2943571dc7dc528afab3e1a7b52acba8dde98", "alt": "A number line from 0 to 2 marked in tenths, from 0.1 up to 1.9, with dots at 0.7 and 1.3."}</metadata>
+<metadata id="m3-figure">{"name": "s6-tenth-line", "source": "figs/S6/s6-tenth-line.py", "function": "tenth_line", "labels": ["fig:tenth-line"], "sha256": "015b5cfd9eead6749509fb339ef5ad97ff2d6d39a15fa690d719489f5db838f1", "alt": "A number line from 0 to 2 marked in tenths, from 0.1 up to 1.9, with dots at 0.7 and 1.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

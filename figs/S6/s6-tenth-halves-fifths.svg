@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.27pt" height="116.44pt" viewBox="0 0 294.27 116.44">
 <!-- figure s6-tenth-halves-fifths from figs/S6/s6-tenth-halves-fifths.py, function halves_fifths; fig:tenth-halves-fifths -->
-<metadata id="m3-figure">{"name": "s6-tenth-halves-fifths", "source": "figs/S6/s6-tenth-halves-fifths.py", "function": "halves_fifths", "labels": ["fig:tenth-halves-fifths"], "sha256": "fff3a9882120573bd150f3661031c32180a33a20b9d709edcb5f3786f6191fe2", "alt": "Four strips: one half shaded above five tenths shaded, both 0.5; two fifths shaded above four tenths shaded, both 0.4."}</metadata>
+<metadata id="m3-figure">{"name": "s6-tenth-halves-fifths", "source": "figs/S6/s6-tenth-halves-fifths.py", "function": "halves_fifths", "labels": ["fig:tenth-halves-fifths"], "sha256": "b8b95eb138a9b020fb0b05cfef44694bce7f5b48f33cdb75d7cc35660d6639c7", "alt": "Four strips: one half shaded above five tenths shaded, both 0.5; two fifths shaded above four tenths shaded, both 0.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.87pt" height="187.88pt" viewBox="0 0 300.87 187.88">
 <!-- figure s6-lgraph-between from figs/S6/s6-lgraph-between.py, function between; fig:lgraph-between -->
-<metadata id="m3-figure">{"name": "s6-lgraph-between", "source": "figs/S6/s6-lgraph-between.py", "function": "between", "labels": ["fig:lgraph-between"], "sha256": "0e70a3e2ff6409e437beb0e1d549db8159457752e42a739a7f8342800f134c09", "alt": "The temperature graph with a dashed line up from 11 o'clock to the line and then across to the scale at 22 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "s6-lgraph-between", "source": "figs/S6/s6-lgraph-between.py", "function": "between", "labels": ["fig:lgraph-between"], "sha256": "f492e6a5bd8e096229bf71c7c76719573c280608e6c1f48f9db69b865cce424c", "alt": "The temperature graph with a dashed line up from 11 o'clock to the line and then across to the scale at 22 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

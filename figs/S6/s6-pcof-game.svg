@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="201.46pt" height="125.84pt" viewBox="0 0 201.46 125.84">
 <!-- figure s6-pcof-game from figs/S6/s6-pcof-game.py, function game; fig:pcof-game -->
-<metadata id="m3-figure">{"name": "s6-pcof-game", "source": "figs/S6/s6-pcof-game.py", "function": "game", "labels": ["fig:pcof-game"], "sha256": "899f331e3df6c1d721f80be1fd4448cb593ae8daf19c6245d72cf04b96d5dd0c", "alt": "Two players. Ben has the cards 80 and 25 percent. Lan has the cards 200 and 10 percent."}</metadata>
+<metadata id="m3-figure">{"name": "s6-pcof-game", "source": "figs/S6/s6-pcof-game.py", "function": "game", "labels": ["fig:pcof-game"], "sha256": "b8ea785ae3ca0083e0bd48b678efc666ac2602eeabcdcf2323b0686d61c889e7", "alt": "Two players. Ben has the cards 80 and 25 percent. Lan has the cards 200 and 10 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
