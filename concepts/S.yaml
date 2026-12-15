@@ -2571,6 +2571,15 @@
 # S8 Chapter 6
 # S8 Chapter 7
 # S8 Chapter 8
+- id: mean
+  term:
+    en: mean
+    vi: số trung bình cộng
+  forms:
+    en: [means]
+  home: S8/08-the-mean/01-fsh-level
+  prerequisites: [sum, division]
+  mathlib: Finset.expect
 # S8 Chapter 9
 # S8 Chapter 10
 # S8 Chapter 11
