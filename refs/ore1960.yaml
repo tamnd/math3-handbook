@@ -1,0 +1,11 @@
+key: ore1960
+type: article
+authors: [Øystein Ore]
+title: Note on Hamilton circuits
+journal: The American Mathematical Monthly
+volume: 67
+year: 1960
+pages: 55
+doi: 10.2307/2308928
+open: false
+note: A one-page proof that deg u + deg v >= n for all non-adjacent u and v gives a Hamiltonian cycle.

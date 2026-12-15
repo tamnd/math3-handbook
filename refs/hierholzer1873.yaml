@@ -1,0 +1,11 @@
+key: hierholzer1873
+type: article
+authors: [Carl Hierholzer, Christian Wiener]
+title: Ueber die Möglichkeit, einen Linienzug ohne Wiederholung und ohne Unterbrechung zu umfahren
+journal: Mathematische Annalen
+volume: 6
+year: 1873
+pages: 30-32
+doi: 10.1007/BF01442866
+open: false
+note: The first proof that a connected multigraph with all degrees even has a closed trail through every edge. Hierholzer died in 1871, and Wiener wrote the paper from what he remembered of a talk.

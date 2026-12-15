@@ -1,0 +1,11 @@
+key: bondy1976
+type: article
+authors: [John Adrian Bondy, Vašek Chvátal]
+title: A method in graph theory
+journal: Discrete Mathematics
+volume: 15
+year: 1976
+pages: 111-135
+doi: 10.1016/0012-365X(76)90078-9
+open: false
+note: Introduces the closure of a graph and shows that a graph is Hamiltonian when its closure is. The method gives many earlier conditions as special cases.

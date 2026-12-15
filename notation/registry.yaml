@@ -1156,6 +1156,9 @@ symbols:
     meaning: the Euclidean distance between two points of R^n, the norm of their difference
     concept: euclidean-distance
     volume: N2
+    local:
+      - meaning: the distance between two vertices of a graph, the length of a shortest path
+        scope: D1
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem

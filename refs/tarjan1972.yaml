@@ -1,0 +1,11 @@
+key: tarjan1972
+type: article
+authors: [Robert Tarjan]
+title: Depth-first search and linear graph algorithms
+journal: SIAM Journal on Computing
+volume: 1
+year: 1972
+pages: 146-160
+doi: 10.1137/0201010
+open: false
+note: Uses depth-first search and low numbers to find the biconnected components and the strongly connected components of a graph in linear time.

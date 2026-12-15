@@ -426,3 +426,114 @@
     en: [adjacency lists]
   home: D1/09-graphs/07-adjacency
   prerequisites: [neighbourhood]
+# Chapter 10 Walks, paths and connectivity
+- id: walk
+  term:
+    en: walk
+    vi: hành trình
+  forms:
+    en: [walks, closed walk, closed walks]
+  home: D1/10-connectivity/01-walks-trails-paths
+  prerequisites: [simple-graph, adjacent-vertices]
+  mathlib: SimpleGraph.Walk
+- id: trail
+  term:
+    en: trail
+    vi: đường đi không lặp cạnh
+  forms:
+    en: [trails]
+  home: D1/10-connectivity/01-walks-trails-paths
+  prerequisites: [walk]
+  mathlib: SimpleGraph.Walk.IsTrail
+- id: graph-path
+  term:
+    en: path
+    vi: đường đi
+  forms:
+    en: [paths]
+  home: D1/10-connectivity/01-walks-trails-paths
+  prerequisites: [trail]
+  mathlib: SimpleGraph.Walk.IsPath
+- id: graph-cycle
+  term:
+    en: cycle
+    vi: chu trình
+  forms:
+    en: [cycles]
+  home: D1/10-connectivity/01-walks-trails-paths
+  prerequisites: [walk]
+  mathlib: SimpleGraph.Walk.IsCycle
+- id: connected-graph
+  term:
+    en: connected
+    vi: liên thông
+  forms:
+    en: [connected graph, connected graphs]
+  home: D1/10-connectivity/02-connected-components
+  prerequisites: [walk]
+  mathlib: SimpleGraph.Connected
+- id: connected-component
+  term:
+    en: connected component
+    vi: thành phần liên thông
+  forms:
+    en: [connected components, component, components]
+  home: D1/10-connectivity/02-connected-components
+  prerequisites: [connected-graph, equivalence-class]
+  mathlib: SimpleGraph.ConnectedComponent
+- id: graph-distance
+  term:
+    en: distance
+    vi: khoảng cách
+  forms:
+    en: [distances]
+  home: D1/10-connectivity/03-breadth-first-search
+  prerequisites: [graph-path]
+  mathlib: SimpleGraph.dist
+- id: breadth-first-search
+  term:
+    en: breadth-first search
+    vi: tìm kiếm theo chiều rộng
+  home: D1/10-connectivity/03-breadth-first-search
+  prerequisites: [graph-distance, adjacency-list]
+- id: depth-first-search
+  term:
+    en: depth-first search
+    vi: tìm kiếm theo chiều sâu
+  home: D1/10-connectivity/04-depth-first-search
+  prerequisites: [adjacency-list]
+- id: bridge
+  term:
+    en: bridge
+    vi: cầu
+  forms:
+    en: [bridges]
+  home: D1/10-connectivity/04-depth-first-search
+  prerequisites: [connected-component]
+  mathlib: SimpleGraph.IsBridge
+- id: eulerian-trail
+  term:
+    en: Eulerian trail
+    vi: đường đi Euler
+  forms:
+    en: [Eulerian trails]
+  home: D1/10-connectivity/05-eulerian-trails
+  prerequisites: [trail, connected-graph]
+  mathlib: SimpleGraph.Walk.IsEulerian
+- id: eulerian-circuit
+  term:
+    en: Eulerian circuit
+    vi: chu trình Euler
+  forms:
+    en: [Eulerian circuits]
+  home: D1/10-connectivity/05-eulerian-trails
+  prerequisites: [eulerian-trail]
+- id: hamiltonian-cycle
+  term:
+    en: Hamiltonian cycle
+    vi: chu trình Hamilton
+  forms:
+    en: [Hamiltonian cycles]
+  home: D1/10-connectivity/06-hamiltonian-cycles
+  prerequisites: [graph-cycle]
+  mathlib: SimpleGraph.Walk.IsHamiltonianCycle

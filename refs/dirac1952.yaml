@@ -1,0 +1,11 @@
+key: dirac1952
+type: article
+authors: [Gabriel A. Dirac]
+title: Some theorems on abstract graphs
+journal: Proceedings of the London Mathematical Society
+volume: s3-2
+year: 1952
+pages: 69-81
+doi: 10.1112/plms/s3-2.1.69
+open: false
+note: Proves that a graph with n vertices and minimum degree at least n/2 has a Hamiltonian cycle, and gives bounds on the length of the longest cycle.
