@@ -1189,6 +1189,7 @@
 - id: peano-system
   term:
     en: Peano system
+    vi: hệ Peano
   forms:
     en: [Peano systems]
   home: F1/11-n-to-q/01-peano-axioms
@@ -1197,6 +1198,7 @@
 - id: recursion-theorem
   term:
     en: recursion theorem
+    vi: định lý đệ quy
   home: F1/11-n-to-q/01-peano-axioms
   prerequisites: [peano-system, recursive-definition, function]
   mathlib: Nat.rec
