@@ -1210,7 +1210,7 @@
 - id: decimal-point
   term:
     en: decimal point
-    vi: dấu phẩy thập phân
+    vi: dấu thập phân
     zh-CN: 小数点
     ja: 小数点
   reading:

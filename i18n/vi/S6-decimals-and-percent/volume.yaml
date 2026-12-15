@@ -1,0 +1,24 @@
+code: S6
+title: Số thập phân và phần trăm
+slug: decimals-and-percent
+level: elementary
+grades: [4, 5]
+budget: 200
+prerequisites: [S5]
+lean_lib: S6
+chapters:
+  - 01-tenths-and-hundredths
+  - 02-decimal-places
+  - 03-comparing-rounding
+  - 04-adding-subtracting-decimals
+  - 05-multiplying-decimals
+  - 06-dividing-decimals
+  - 07-repeating-decimals
+  - 08-metric-system
+  - 09-out-of-a-hundred
+  - 10-percent-of-amount
+  - 11-line-graphs
+source: content/S6-decimals-and-percent/volume.yaml
+source_hash: "a246e358"
+translator: agent
+reviewed_by: ""
