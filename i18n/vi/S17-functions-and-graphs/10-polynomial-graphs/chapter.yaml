@@ -1,0 +1,9 @@
+title: "Đồ thị của đa thức: hai đầu, nghiệm và dấu"
+budget: 27
+concepts: [end-behaviour, root-multiplicity]
+figures: [s17-pgr-opening, s17-pgr-ends, s17-pgr-zoom, s17-pgr-mult, s17-pgr-signs, s17-pgr-ivt, s17-pgr-cubic, s17-pgr-quartic, s17-pgr-read, s17-pgr-box]
+sources: [oconnor1996a, miller2026p, gelfand1990b, rusczyk2008, kodaira1996]
+source: content/S17-functions-and-graphs/10-polynomial-graphs/chapter.yaml
+source_hash: "02c37f85"
+translator: agent
+reviewed_by: ""
