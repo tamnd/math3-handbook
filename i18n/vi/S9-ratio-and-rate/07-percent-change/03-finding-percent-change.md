@@ -1,7 +1,7 @@
 ---
 title: "Tìm phần trăm thay đổi"
 source: content/S9-ratio-and-rate/07-percent-change/03-finding-percent-change.md
-source_hash: "4151c263"
+source_hash: "b29c38c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Một giá tiền đi từ 40 lên 50. Leo chia lượng thay đổi cho giá m�
 :::
 
 ::: pitfall pit:pch-points (Phần trăm và điểm phần trăm)
-Một ngân hàng năm ngoái trả 2 % một năm và năm nay trả 3 % một năm. Lãi suất đã tăng 1 điểm phần trăm, vì $3 - 2 = 1$. Nhưng phần trăm thay đổi của lãi suất là $\tfrac{1}{2} \times 100 = 50$ %. Một điểm phần trăm là hiệu của hai phần trăm. Một phần trăm thay đổi là một tỉ số với giá trị cũ.
+Một ngân hàng năm ngoái trả 2 % một năm và năm nay trả 3 % một năm. Lãi suất đã tăng 1 điểm phần trăm, vì $3 - 2 = 1$. Nhưng phần trăm thay đổi của lãi suất là $\tfrac{1}{2} \times 100 = 50$ %. Một điểm phần trăm là hiệu của hai phần trăm. Một phần trăm thay đổi là một [[ratio|tỉ số]] với giá trị cũ.
 :::
 
 ::: check chk:pch-change

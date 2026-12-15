@@ -1,7 +1,7 @@
 ---
 title: "Tìm tổng thể từ một phần"
 source: content/S9-ratio-and-rate/06-percent/04-whole-from-a-part.md
-source_hash: "1e1c0cca"
+source_hash: "7ce26d79"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Tìm tổng thể từ một phần. 30 % số học sinh là 42 học sinh. 10 
 
 Đi về 10 %: 30 % là 3 bước 10 %, nên một bước là $42 \div 3 = 14$ học sinh. Tổng thể là 10 bước 10 %, nên nó là $10 \times 14 = 140$ học sinh. Kiểm tra: 30 % của 140 là $0.3 \times 140 = 42$.
 
-Bảng tỉ số của @fig:pct-table cho thấy cùng các bước đi đó. Bảng có ích khi thanh sẽ quá chật.
+[[ratio-table|Bảng tỉ số]] của @fig:pct-table cho thấy cùng các bước đi đó. Bảng có ích khi thanh sẽ quá chật.
 
 ::: figure fig:pct-table {fig=s9-pct-table width=0.8}
 Cùng bài toán đó trong một bảng tỉ số. Chia cả hai hàng cho 3 để đi từ 30 % đến 10 %, rồi nhân cả hai hàng với 10 để đi từ 10 % đến 100 %.
