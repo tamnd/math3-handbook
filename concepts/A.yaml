@@ -2097,6 +2097,7 @@
     vi: hạt nhân của đồng cấu
   forms:
     en: [kernel, kernels]
+    vi: [hạt nhân]
   home: A3/03-homomorphisms-quotients/01-hom-homomorphisms
   prerequisites: [group-homomorphism]
   mathlib: MonoidHom.ker
@@ -2124,6 +2125,7 @@
     vi: liên hợp
   forms:
     en: [conjugates, conjugation, conjugate elements, Conjugation]
+    vi: [phép liên hợp]
   home: A3/03-homomorphisms-quotients/02-hom-automorphisms
   prerequisites: [group]
   mathlib: IsConj
@@ -2133,6 +2135,7 @@
     vi: tâm của nhóm
   forms:
     en: [centers, center of a group]
+    vi: [tâm]
   home: A3/03-homomorphisms-quotients/02-hom-automorphisms
   prerequisites: [subgroup]
   mathlib: Subgroup.center
