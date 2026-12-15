@@ -1,0 +1,12 @@
+key: katona1972
+type: article
+authors: [G. O. H. Katona]
+title: "A simple proof of the Erdős-Chao Ko-Rado theorem"
+journal: Journal of Combinatorial Theory, Series B
+volume: 13
+number: 2
+year: 1972
+pages: 183-184
+doi: 10.1016/0095-8956(72)90054-8
+open: false
+note: Proves the Erdős-Ko-Rado bound by placing the n elements around a circle and counting the arcs of length k that belong to the family.

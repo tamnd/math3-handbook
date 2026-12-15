@@ -1,0 +1,12 @@
+key: reiman1958
+type: article
+authors: [I. Reiman]
+title: "Über ein Problem von K. Zarankiewicz"
+journal: Acta Mathematica Academiae Scientiarum Hungaricae
+volume: 9
+number: 3-4
+year: 1958
+pages: 269-273
+doi: 10.1007/BF02020254
+open: false
+note: Bounds the number of 1s of an n by n matrix of 0s and 1s with no 2 by 2 block of 1s by n(1 + sqrt(4n - 3))/2, the problem of Zarankiewicz for 4-cycles. The bound n(1 + sqrt(4n - 3))/4 for the edges of a graph on n vertices with no 4-cycle is often credited to the same paper.

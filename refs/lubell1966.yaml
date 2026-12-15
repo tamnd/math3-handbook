@@ -1,0 +1,12 @@
+key: lubell1966
+type: article
+authors: [D. Lubell]
+title: "A short proof of Sperner's lemma"
+journal: Journal of Combinatorial Theory
+volume: 1
+number: 2
+year: 1966
+pages: 299
+doi: 10.1016/S0021-9800(66)80035-2
+open: false
+note: Proves Sperner's bound in one page by counting the maximal chains of subsets through the members of the family.

@@ -1,0 +1,12 @@
+key: kovari1954
+type: article
+authors: [T. Kővári, V. T. Sós, P. Turán]
+title: On a problem of K. Zarankiewicz
+journal: Colloquium Mathematicum
+volume: 3
+number: 1
+year: 1954
+pages: 50-57
+doi: 10.4064/cm-3-1-50-57
+open: false
+note: Bounds the number of edges of a bipartite graph with no complete bipartite subgraph K_{s,t}, by counting the stars of t edges in two ways.

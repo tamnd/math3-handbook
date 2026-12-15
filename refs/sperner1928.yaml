@@ -1,0 +1,11 @@
+key: sperner1928
+type: article
+authors: [Emanuel Sperner]
+title: "Ein Satz über Untermengen einer endlichen Menge"
+journal: Mathematische Zeitschrift
+volume: 27
+year: 1928
+pages: 544-548
+doi: 10.1007/BF01171114
+open: false
+note: Proves that a family of subsets of an n-set in which no set contains another has at most C(n, floor(n/2)) members.

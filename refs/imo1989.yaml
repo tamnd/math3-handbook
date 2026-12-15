@@ -1,0 +1,10 @@
+key: imo1989
+type: web
+authors: [International Mathematical Olympiad]
+title: "30th International Mathematical Olympiad, Braunschweig 1989: the problems"
+publisher: International Mathematical Olympiad
+year: 1989
+url: https://www.imo-official.org/assets/documents/problems/1989/1989_eng.pdf
+accessed: 2026-12-15
+open: true
+note: The official problems in English. Problem 3 has n points in the plane, no three on a line, each with at least k of the points at one distance from it, and asks to prove that k is less than 1/2 + sqrt(2n).

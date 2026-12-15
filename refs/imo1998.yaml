@@ -1,0 +1,10 @@
+key: imo1998
+type: web
+authors: [International Mathematical Olympiad]
+title: "39th International Mathematical Olympiad, Taipei 1998: the problems"
+publisher: International Mathematical Olympiad
+year: 1998
+url: https://www.imo-official.org/assets/documents/problems/1998/1998_eng.pdf
+accessed: 2026-12-15
+open: true
+note: The official problems in English. Problem 2 has a contestants and an odd number b of judges, any two of whom agree on at most k contestants, and asks to prove that k/a is at least (b - 1)/(2b).

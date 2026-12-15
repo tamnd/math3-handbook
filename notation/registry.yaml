@@ -331,6 +331,9 @@ symbols:
     meaning: the characteristic polynomial \det(\lambda I - A) of a square matrix A
     concept: characteristic-polynomial
     volume: A1
+    local:
+      - meaning: the number of permutations of 1, ..., n with exactly k fixed points, as p_n(k)
+        scope: D11
   - latex: '\operatorname{tr} .'
     meaning: the trace of a square matrix, the sum of its diagonal entries
     concept: trace
