@@ -33,14 +33,17 @@ jobs:
           python-version: "3.14"
           enable-cache: true
           cache-dependency-glob: EDITION
-      - name: Install pandoc and Tectonic
-        if: env.BUILD == '1'
+      - name: Install pandoc
+        # on every run: mhb check makes the pages of the web reader as a dry run (P001), which needs pandoc
         run: |
           curl -fsSL -o /tmp/pandoc.tar.gz "https://github.com/jgm/pandoc/releases/download/${PANDOC_VERSION}/pandoc-${PANDOC_VERSION}-linux-amd64.tar.gz"
           sudo tar -xzf /tmp/pandoc.tar.gz -C /usr/local --strip-components 1
+          pandoc --version | head -1
+      - name: Install Tectonic
+        if: env.BUILD == '1'
+        run: |
           curl -fsSL -o /tmp/tectonic.tar.gz "https://github.com/tectonic-typesetting/tectonic/releases/download/tectonic%40${TECTONIC_VERSION}/tectonic-${TECTONIC_VERSION}-x86_64-unknown-linux-musl.tar.gz"
           sudo tar -xzf /tmp/tectonic.tar.gz -C /usr/local/bin
-          pandoc --version | head -1
           tectonic --version
       - name: Cache the Tectonic bundle
         if: env.BUILD == '1'
