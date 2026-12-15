@@ -50,7 +50,7 @@ title: Solutions
 
 ::: solution exr:mtop-open-closed-practice
 1. $(0, 1]$ is neither: no interval about 1 lies in it, and $0$ is a limit of its points. $\mathbb{Z}$ is closed and not open. $\{1/n\}$ is neither, since it misses its limit point $0$. The irrational numbers form a set that is neither, since each interval contains rational and irrational numbers.
-2. $\{xy > 1\}$ is open, as the set where a continuous function exceeds 1; directly, if $xy > 1$ the product stays above 1 for points close enough. The punctured disc $\{x^2 + y^2 \le 1, x \ne 0\}$ is neither: $(1, 0)$ lies in it with points outside it nearby, and $(0, \tfrac12)$ is a limit of its points. $\mathbb{Q} \times \mathbb{Q}$ is neither.
+2. $\{xy > 1\}$ is open, as the set where a continuous function exceeds 1; directly, if $xy > 1$ the product stays above 1 for points close enough. The disc without its vertical diameter, $\{x^2 + y^2 \le 1, x \ne 0\}$ is neither: $(1, 0)$ lies in it with points outside it nearby, and $(0, \tfrac12)$ is a limit of its points. $\mathbb{Q} \times \mathbb{Q}$ is neither.
 3. $\{x_1 > 0\}$ is open: the ball of radius $x_1$ about $x$ lies in it. $\{x_k > 0 \text{ for each } k\}$ is neither. It is not open, as in @ex:mtop-open-sets with $x_k = 1/k$. It is not closed, since $\tfrac1n (1, 1, \dots) \to 0$.
 :::
 
