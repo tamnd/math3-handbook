@@ -53,7 +53,7 @@ Modulo 17, $2^4 = 16 \equiv -1$, so $2^8 \equiv 1$, and the order of 2 is 8. Nex
 :::
 
 ::: solution exr:ord-find-roots
-Modulo 13: 2, 6, 7 and 11, which is $\varphi(12) = 4$ roots. Modulo 17: 3, 5, 6, 7, 10, 11, 12 and 14, which is $\varphi(16) = 8$. Modulo 25: 2 is a primitive root modulo 5, and $2^4 = 16 \not\equiv 1 \pmod{25}$, so 2 is one modulo 25 by @prop:ord-lift-prime-power. The others are $2^k$ with $\gcd(k, 20) = 1$: 2, 3, 8, 12, 13, 17, 22 and 23, which is $\varphi(20) = 8$.
+Modulo 13: 2, 6, 7 and 11, which is $\varphi(12) = 4$ roots. Modulo 17: 3, 5, 6, 7, 10, 11, 12 and 14, which is $\varphi(16) = 8$. Modulo 25: 2 is a primitive root modulo 5, and $2^4 = 16 \not\equiv 1 \pmod{25}$, so 2 is one modulo 25 by @prop:ord-lift-prime-power. All the primitive roots modulo 25 are the $2^k$ with $\gcd(k, 20) = 1$: 2, 3, 8, 12, 13, 17, 22 and 23, which is $\varphi(20) = 8$.
 :::
 
 ::: solution exr:ord-small-periods
