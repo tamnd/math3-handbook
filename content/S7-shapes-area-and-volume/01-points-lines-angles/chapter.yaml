@@ -1,0 +1,5 @@
+title: "Points, lines and angles"
+budget: 18
+concepts: [point, line-segment, straight-line, ray, angle-turn, vertex-of-angle, right-angle, acute-angle, obtuse-angle, straight-angle, perpendicular, parallel, full-turn, clockwise, anticlockwise]
+figures: [s7-pla-opening, s7-pla-three-kinds, s7-pla-count-segments, s7-pla-door, s7-pla-angle-parts, s7-pla-long-arms, s7-pla-fold-tester, s7-pla-angle-kinds, s7-pla-tester-check, s7-pla-tilted, s7-pla-meet-or-not, s7-pla-draw-parallel, s7-pla-grid-lines, s7-pla-turns, s7-pla-compass, s7-pla-robot-game, s7-pla-practice-angles]
+sources: [joyce1996c, oconnor1999c, clements2014, vandewalle2019]
