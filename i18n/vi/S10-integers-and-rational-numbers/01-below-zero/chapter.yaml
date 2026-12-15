@@ -1,0 +1,9 @@
+title: "Bốn độ dưới không: số âm"
+budget: 20
+concepts: [negative-number, positive-number, integer-on-number-line]
+figures: [s10-bz-opening, s10-bz-scales, s10-bz-line-build, s10-bz-integers, s10-bz-order, s10-bz-halves, s10-bz-week, s10-bz-between, s10-bz-changes, s10-bz-reference]
+sources: [wu2020, rusczyk2011, kodaira1992, shen1999, smith1925, lang1971, vandewalle2019]
+source: content/S10-integers-and-rational-numbers/01-below-zero/chapter.yaml
+source_hash: "af5cfeef"
+translator: agent
+reviewed_by: ""
