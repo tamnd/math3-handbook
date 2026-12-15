@@ -1741,7 +1741,7 @@
     vi: số hữu tỉ
   forms:
     en: [rational numbers]
-  home: S10/09-rational-numbers/02-rational-numbers
+  home: S10/09-rational-numbers/02-the-rational-numbers
   prerequisites: [integer-on-number-line]
   mathlib: Rat
 # Chapter 10
