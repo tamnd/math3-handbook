@@ -70,4 +70,4 @@ Do not hurry. One section a day is enough. If a part is hard, go back to it the 
 
 ## Before you start
 
-Try the test "Are you ready?" on the next pages first (@sec:s8-are-you-ready). It takes about 20 minutes. If you get most of it right, start at Chapter 1. If not, the answers tell you which chapter of an earlier book to read again. At the end of the book, the milestone check shows what you can do after the book.
+Try the test "Are you ready?" on the next pages first (@sec:s8-are-you-ready). It takes about 20 minutes. If you get most of it right, start at Chapter 1. If not, the answers tell you which chapter of an earlier book to read again. At the end of the book, the milestone check (@sec:s8-milestone-check) shows what you can do after the book.
