@@ -32,7 +32,7 @@ Các phân phối nhị thức với $n = 10$ và các xác suất thành công 
 
 Bây giờ gọi $W$ là số thứ tự của phép thử có lần thành công đầu tiên, trong một chuỗi dài các phép thử. Lần thành công đầu tiên đến sau phép thử $k$ đúng khi $k$ phép thử đầu tiên đều thất bại, nên
 $$ \mathbb{P}(W > k) = (1 - q)^k \qquad \text{và} \qquad \mathbb{P}(W = k) = (1 - q)^{k - 1} q . $$ {#eq:dp-geometric}
-Đây là phân phối hình học. Trong một không gian gồm $n$ phép thử, $W$ chỉ được định nghĩa khi có một phép thử nào đó thành công. Vì vậy ta xét $W_n = \min(W, n + 1)$, bằng $n + 1$ khi cả $n$ phép thử đều thất bại. Một tổng các biến chỉ báo cho trung bình của nó.
+Đây là phân phối hình học. Trong một không gian gồm $n$ phép thử, $W$ chỉ được định nghĩa khi có một phép thử nào đó thành công. Vì vậy ta xét $W_n = \min(W, n + 1)$, bằng $n + 1$ khi cả $n$ phép thử đều thất bại. Một tổng các biến chỉ thị cho trung bình của nó.
 
 ::: proposition prop:dp-tail-sum (Trung bình từ các đuôi)
 Một biến ngẫu nhiên $Y$ với các giá trị trong $\{0, 1, \dots, m\}$ có $\mathbb{E}[Y] = \sum_{k=0}^{m-1} \mathbb{P}(Y > k)$. Đặc biệt
@@ -40,7 +40,7 @@ $$ \mathbb{E}[W_n] = \sum_{k=0}^{n} (1 - q)^k = \frac{1 - (1 - q)^{n+1}}{q} . $$
 :::
 
 ::: proof
-Tại mỗi kết cục, $Y = \sum_{k=0}^{m-1} \chi_{\{Y > k\}}$, vì đúng $Y$ biến chỉ báo bằng 1: những biến có $k < Y$. Lấy kỳ vọng theo tính tuyến tính. Với $W_n$, với $m = n + 1$, biến cố $\{W_n > k\}$ là “$k$ phép thử đầu tiên thất bại” khi $k \le n$, và tổng cấp số nhân cho dạng đóng.
+Tại mỗi kết cục, $Y = \sum_{k=0}^{m-1} \chi_{\{Y > k\}}$, vì đúng $Y$ biến chỉ thị bằng 1: những biến có $k < Y$. Lấy kỳ vọng theo tính tuyến tính. Với $W_n$, với $m = n + 1$, biến cố $\{W_n > k\}$ là “$k$ phép thử đầu tiên thất bại” khi $k \le n$, và tổng cấp số nhân cho dạng đóng.
 :::
 
 Khi $n$ tăng, $\mathbb{E}[W_n]$ tăng tới $1/q$. Vậy về lâu dài, bạn chờ $1/q$ phép thử để có một lần thành công với xác suất $q$: trung bình 6 lần gieo xúc xắc để được một mặt 6. Một không gian có vô hạn kết cục chứa được toàn bộ dãy phép thử và cho đúng $\mathbb{E}[W] = 1/q$. P1 xây dựng các không gian như vậy, và ta dùng giá trị $1/q$ ở dưới.

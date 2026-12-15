@@ -56,7 +56,7 @@ Chuỗi nhị thức cho $(1 - s)^{-3} = \sum_{j \ge 0} \binom{j + 2}{2} s^j$. T
 
 ## Tổng với số số hạng ngẫu nhiên
 
-Một con côn trùng đẻ $N$ trứng, và mỗi trứng nở với xác suất $p$, độc lập với các trứng khác và với $N$. Số trứng nở $S$ là một tổng $X_1 + \cdots + X_N$ của $N$ biến chỉ báo, và $N$ là ngẫu nhiên. Chương 8 đã tìm kỳ vọng của một tổng như vậy (@thm:wald-identity). Hàm sinh cho toàn bộ phân phối của nó.
+Một con côn trùng đẻ $N$ trứng, và mỗi trứng nở với xác suất $p$, độc lập với các trứng khác và với $N$. Số trứng nở $S$ là một tổng $X_1 + \cdots + X_N$ của $N$ biến chỉ thị, và $N$ là ngẫu nhiên. Chương 8 đã tìm kỳ vọng của một tổng như vậy (@thm:wald-identity). Hàm sinh cho toàn bộ phân phối của nó.
 
 ::: proposition prop:gf-random-sum (Hàm sinh xác suất của một tổng ngẫu nhiên)
 Cho $X_1, X_2, \ldots$ là các biến ngẫu nhiên nhận giá trị trong $\{0, 1, 2, \ldots\}$ với một hàm sinh xác suất chung $G_X$. Cho $N$ là một biến ngẫu nhiên nhận giá trị trong $\{0, 1, 2, \ldots\}$ với hàm sinh xác suất $G_N$, và cho $N, X_1, X_2, \ldots$ độc lập. Đặt $S = X_1 + \cdots + X_N$, với $S = 0$ khi $N = 0$. Khi đó

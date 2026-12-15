@@ -12,7 +12,7 @@ Năm 1654, một người chơi cờ bạc hỏi B. Pascal cách chia tiền cư
 36 kết cục của một lần gieo một con xúc xắc đỏ và một con xúc xắc xanh. Mỗi kết cục có xác suất $1/36$. Sáu ô tô đậm trên đường chéo tạo thành biến cố “tổng bằng 7”, với xác suất $6/36 = 1/6$. Các ô trong khung tạo thành biến cố “xúc xắc đỏ ra 6”.
 :::
 
-Ba mục đầu thiết lập ngôn ngữ. Một không gian xác suất hữu hạn là một tập hữu hạn với các trọng số có tổng bằng 1, và một biến cố là một tập con. Một mẩu thông tin thay đổi các trọng số bằng cách lấy điều kiện, và công thức Bayes đảo chiều một xác suất có điều kiện. Các biến cố độc lập nhân xác suất của chúng với nhau, và các phép thử độc lập tạo thành một không gian tích. Hai mục tiếp theo bàn về biến ngẫu nhiên, những con số mà một phép thử tạo ra. Kỳ vọng của chúng là tuyến tính, và sự kiện đơn giản này cùng với các biến chỉ báo tính được những giá trị trung bình mà khó tìm từ các phân phối. Phương sai đo độ trải rộng, và bất đẳng thức Chebyshev chặn khả năng xảy ra một độ lệch lớn.
+Ba mục đầu thiết lập ngôn ngữ. Một không gian xác suất hữu hạn là một tập hữu hạn với các trọng số có tổng bằng 1, và một biến cố là một tập con. Một mẩu thông tin thay đổi các trọng số bằng cách lấy điều kiện, và công thức Bayes đảo chiều một xác suất có điều kiện. Các biến cố độc lập nhân xác suất của chúng với nhau, và các phép thử độc lập tạo thành một không gian tích. Hai mục tiếp theo bàn về biến ngẫu nhiên, những con số mà một phép thử tạo ra. Kỳ vọng của chúng là tuyến tính, và sự kiện đơn giản này cùng với các biến chỉ thị tính được những giá trị trung bình mà khó tìm từ các phân phối. Phương sai đo độ trải rộng, và bất đẳng thức Chebyshev chặn khả năng xảy ra một độ lệch lớn.
 
 Hai mục cuối áp dụng các công cụ này. Bài toán ngày sinh cho thấy các lần trùng nhau xuất hiện sau khoảng $\sqrt{N}$ lần rút ngẫu nhiên từ $N$ giá trị, và người sưu tầm phiếu cần khoảng $n \ln n$ lần rút để thấy đủ $n$ giá trị. Chương kết thúc với phương pháp xác suất, phương pháp chứng minh một đối tượng tồn tại bằng cách chọn nó một cách ngẫu nhiên. Nó cho một lát cắt lớn trong mọi đồ thị, và các đồ thị không có clique lớn và không có tập độc lập lớn, như Chương 14 đã báo trước.
 
@@ -23,7 +23,7 @@ Học xong chương này, bạn có thể:
 - thiết lập một không gian xác suất hữu hạn cho một phép thử, và tính xác suất bằng cách đếm trong một không gian đều;
 - tính xác suất có điều kiện, và dùng công thức xác suất toàn phần và công thức Bayes, với một cây xác suất hoặc một bảng số đếm;
 - quyết định xem các biến cố có độc lập không, và dùng không gian tích cho các phép thử độc lập;
-- tính kỳ vọng bằng tính tuyến tính và các biến chỉ báo, và tính phương sai của tổng các biến ngẫu nhiên độc lập;
+- tính kỳ vọng bằng tính tuyến tính và các biến chỉ thị, và tính phương sai của tổng các biến ngẫu nhiên độc lập;
 - chặn các xác suất bằng các bất đẳng thức Markov và Chebyshev, và đánh giá sai số của một mô phỏng;
 - giải bài toán ngày sinh và bài toán người sưu tầm phiếu;
 - chứng minh một đối tượng tồn tại bằng phương pháp xác suất.

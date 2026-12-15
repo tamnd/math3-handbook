@@ -910,7 +910,7 @@
 - id: indicator-variable
   term:
     en: indicator variable
-    vi: biến chỉ báo
+    vi: biến chỉ thị
   forms:
     en: [indicator variables, indicator]
   home: D1/15-probability/04-expectation-finite

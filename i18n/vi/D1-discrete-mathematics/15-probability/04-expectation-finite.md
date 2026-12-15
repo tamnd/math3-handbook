@@ -16,14 +16,14 @@ Một **biến ngẫu nhiên** trên một không gian xác suất hữu hạn $
 
 Bản thân một biến ngẫu nhiên không có tính ngẫu nhiên; tính ngẫu nhiên nằm ở việc chọn kết cục. Với một giá trị $x$, ta viết $\{X = x\}$ cho biến cố $\{\omega \in \Omega : X(\omega) = x\}$, và $\mathbb{P}(X = x)$ cho xác suất của nó. Danh sách các giá trị của $X$ cùng với các xác suất này là phân phối của $X$. Tổng $S$ của hai con xúc xắc là một biến ngẫu nhiên trên 36 kết cục, với $\mathbb{P}(S = 7) = 6/36$ và $\mathbb{P}(S = 12) = 1/36$.
 
-::: definition def:indicator-variable (Biến chỉ báo)
-**Biến chỉ báo** của một biến cố $A$ là biến ngẫu nhiên $\chi_A$ với $\chi_A(\omega) = 1$ khi $\omega \in A$ và $\chi_A(\omega) = 0$ khi $\omega \notin A$.
+::: definition def:indicator-variable (Biến chỉ thị)
+**Biến chỉ thị** của một biến cố $A$ là biến ngẫu nhiên $\chi_A$ với $\chi_A(\omega) = 1$ khi $\omega \in A$ và $\chi_A(\omega) = 0$ khi $\omega \notin A$.
 :::
 
-Đây là hàm chỉ thị của Chương 1, cho tập con $A$ của $\Omega$. Các biến chỉ báo biến phép đếm thành tổng. Nếu $X$ đếm xem có bao nhiêu biến cố trong số $A_1, \dots, A_n$ xảy ra, thì $X = \chi_{A_1} + \dots + \chi_{A_n}$, vì tại mỗi kết cục, vế phải cộng 1 cho mỗi biến cố chứa kết cục đó, như @fig:indicator-sum cho thấy.
+Đây là hàm chỉ thị của Chương 1, cho tập con $A$ của $\Omega$. Các biến chỉ thị biến phép đếm thành tổng. Nếu $X$ đếm xem có bao nhiêu biến cố trong số $A_1, \dots, A_n$ xảy ra, thì $X = \chi_{A_1} + \dots + \chi_{A_n}$, vì tại mỗi kết cục, vế phải cộng 1 cho mỗi biến cố chứa kết cục đó, như @fig:indicator-sum cho thấy.
 
 ::: figure fig:indicator-sum {fig=d1-indicator-sum width=0.9}
-Một kết cục của mười lần tung một đồng xu, và các biến chỉ báo $\chi_{A_i}$ của các biến cố $A_i$ “lần tung thứ $i$ ra mặt ngửa”. Số lần ra mặt ngửa, ở đây là 6, là tổng của mười biến chỉ báo. Cùng đẳng thức đó đúng tại mọi kết cục, nên nó đúng với các biến ngẫu nhiên.
+Một kết cục của mười lần tung một đồng xu, và các biến chỉ thị $\chi_{A_i}$ của các biến cố $A_i$ “lần tung thứ $i$ ra mặt ngửa”. Số lần ra mặt ngửa, ở đây là 6, là tổng của mười biến chỉ thị. Cùng đẳng thức đó đúng tại mọi kết cục, nên nó đúng với các biến ngẫu nhiên.
 :::
 
 ## Kỳ vọng
@@ -44,7 +44,7 @@ trong đó $x$ chạy qua các giá trị của $X$.
 Các biến cố $\{X = x\}$ với các giá trị $x$ khác nhau đôi một rời nhau, và hợp của chúng là $\Omega$. Vậy tổng trên $\Omega$ tách thành các tổng trên các biến cố này. Trên $\{X = x\}$, số hạng $p(\omega) X(\omega)$ là $p(\omega) \, x$, và tổng của $p(\omega)$ trên biến cố đó là $\mathbb{P}(X = x)$.
 :::
 
-Với một con xúc xắc cân đối, @eq:dp-mean-values cho $\mathbb{E}[X] = (1 + 2 + \dots + 6)/6 = 7/2$. Kỳ vọng không nhất thiết là một giá trị của $X$; nó là khối tâm của phân phối, với trọng lượng $\mathbb{P}(X = x)$ đặt tại điểm $x$. Với một biến chỉ báo, $\mathbb{E}[\chi_A] = 1 \cdot \mathbb{P}(A) + 0 \cdot \mathbb{P}(A^c) = \mathbb{P}(A)$.
+Với một con xúc xắc cân đối, @eq:dp-mean-values cho $\mathbb{E}[X] = (1 + 2 + \dots + 6)/6 = 7/2$. Kỳ vọng không nhất thiết là một giá trị của $X$; nó là khối tâm của phân phối, với trọng lượng $\mathbb{P}(X = x)$ đặt tại điểm $x$. Với một biến chỉ thị, $\mathbb{E}[\chi_A] = 1 \cdot \mathbb{P}(A) + 0 \cdot \mathbb{P}(A^c) = \mathbb{P}(A)$.
 
 ## Tính tuyến tính
 
@@ -60,14 +60,14 @@ $$ \mathbb{E}[aX + bY] = a \, \mathbb{E}[X] + b \, \mathbb{E}[Y] . $$
 Theo @def:expectation-finite, $\mathbb{E}[aX + bY] = \sum_\omega p(\omega) \bigl(a X(\omega) + b Y(\omega)\bigr)$. Tách tổng thành hai tổng và đưa $a$ và $b$ ra ngoài. Khẳng định thứ hai suy ra bằng quy nạp theo $n$.
 :::
 
-Chứng minh chỉ có hai dòng, nhưng định lý mạnh vì $X$ và $Y$ có thể phụ thuộc vào nhau theo bất kỳ cách nào. Cùng với các biến chỉ báo, nó tính được kỳ vọng mà không cần phân phối: nếu $X$ đếm các biến cố trong số $A_1, \dots, A_n$ xảy ra, thì
+Chứng minh chỉ có hai dòng, nhưng định lý mạnh vì $X$ và $Y$ có thể phụ thuộc vào nhau theo bất kỳ cách nào. Cùng với các biến chỉ thị, nó tính được kỳ vọng mà không cần phân phối: nếu $X$ đếm các biến cố trong số $A_1, \dots, A_n$ xảy ra, thì
 $$ \mathbb{E}[X] = \mathbb{P}(A_1) + \dots + \mathbb{P}(A_n) . $$ {#eq:dp-count-mean}
 
 ::: example ex:dp-empty-boxes (Các hộp rỗng)
 Ném $n$ quả bóng vào $n$ cái hộp, mỗi quả vào một hộp chọn ngẫu nhiên đều, một cách độc lập. Trung bình có bao nhiêu hộp còn rỗng? Hộp $i$ rỗng khi cả $n$ quả bóng đều trượt nó, với xác suất $(1 - 1/n)^n$. Theo @eq:dp-count-mean, số hộp rỗng kỳ vọng là $n (1 - 1/n)^n$. Với $n = 100$, số này khoảng $36.6$, gần với $n/e$. Phân phối của số hộp rỗng phức tạp, nhưng ta không hề cần đến nó.
 :::
 
-Tổng của hai con xúc xắc có trung bình $7/2 + 7/2 = 7$, và $n$ phép thử với xác suất thành công $q$ cho trung bình $nq$ lần thành công, vì đó là tổng của $n$ biến chỉ báo, mỗi biến có trung bình $q$.
+Tổng của hai con xúc xắc có trung bình $7/2 + 7/2 = 7$, và $n$ phép thử với xác suất thành công $q$ cho trung bình $nq$ lần thành công, vì đó là tổng của $n$ biến chỉ thị, mỗi biến có trung bình $q$.
 
 ## Các biến ngẫu nhiên độc lập
 
@@ -101,7 +101,7 @@ Một máy tính có thể chạy một phép thử nhiều lần nhờ một b�
 5. trả về $h / T$
 :::
 
-Giá trị trả về là trung bình của $T$ biến chỉ báo của $A$ trong các lần chạy, nên kỳ vọng của nó là $\mathbb{P}(A)$ theo tính tuyến tính. Mục 5 chỉ ra rằng sai số của nó có bậc $1/\sqrt{T}$. Bản Go nhận phép thử dưới dạng một hàm và một bộ sinh có hạt giống, để một lần chạy với cùng hạt giống cho cùng một ước lượng.
+Giá trị trả về là trung bình của $T$ biến chỉ thị của $A$ trong các lần chạy, nên kỳ vọng của nó là $\mathbb{P}(A)$ theo tính tuyến tính. Mục 5 chỉ ra rằng sai số của nó có bậc $1/\sqrt{T}$. Bản Go nhận phép thử dưới dạng một hàm và một bộ sinh có hạt giống, để một lần chạy với cùng hạt giống cho cùng một ước lượng.
 
 ```go file=examples/D1/simulate/simulate.go region=estimate
 hits := 0

@@ -37,7 +37,7 @@ Các biến ngẫu nhiên $X - \mu$ và $Y - \nu$ độc lập, vì mỗi biến
 Chứng minh của phần 3 chỉ dùng việc $\mathbb{E}[XY] = \mathbb{E}[X] \, \mathbb{E}[Y]$ với mỗi cặp. Vậy phương sai của một tổng các biến ngẫu nhiên độc lập từng đôi là tổng các phương sai của chúng.
 
 ::: example ex:dp-variance-trials (Phương sai của số lần thành công)
-Một biến chỉ báo $\chi_A$ với $\mathbb{P}(A) = q$ thỏa mãn $\chi_A^2 = \chi_A$, nên $\operatorname{Var}(\chi_A) = q - q^2 = q(1 - q)$. Số lần thành công trong $n$ phép thử độc lập với xác suất thành công $q$ là một tổng của $n$ biến chỉ báo độc lập. Vậy nó có trung bình $nq$ và phương sai $nq(1 - q)$. Với một con xúc xắc cân đối, $\mathbb{E}[X^2] = 91/6$ và phương sai là $91/6 - 49/4 = 35/12$.
+Một biến chỉ thị $\chi_A$ với $\mathbb{P}(A) = q$ thỏa mãn $\chi_A^2 = \chi_A$, nên $\operatorname{Var}(\chi_A) = q - q^2 = q(1 - q)$. Số lần thành công trong $n$ phép thử độc lập với xác suất thành công $q$ là một tổng của $n$ biến chỉ thị độc lập. Vậy nó có trung bình $nq$ và phương sai $nq(1 - q)$. Với một con xúc xắc cân đối, $\mathbb{E}[X^2] = 91/6$ và phương sai là $91/6 - 49/4 = 35/12$.
 :::
 
 ## Markov và Chebyshev
@@ -66,7 +66,7 @@ Bất đẳng thức Chebyshev nói rằng một biến ngẫu nhiên hiếm khi
 
 ## Một mô phỏng tốt đến đâu?
 
-Gọi $\hat p$ là ước lượng của @alg:simulate-finite: trung bình của $T$ biến chỉ báo độc lập có trung bình $p = \mathbb{P}(A)$. Theo @prop:dp-variance-rules, $T \hat p$ có phương sai $T p (1 - p)$, nên $\hat p$ có phương sai $p(1 - p)/T \le 1/(4T)$, vì $p(1 - p) \le 1/4$. Bất đẳng thức Chebyshev cho
+Gọi $\hat p$ là ước lượng của @alg:simulate-finite: trung bình của $T$ biến chỉ thị độc lập có trung bình $p = \mathbb{P}(A)$. Theo @prop:dp-variance-rules, $T \hat p$ có phương sai $T p (1 - p)$, nên $\hat p$ có phương sai $p(1 - p)/T \le 1/(4T)$, vì $p(1 - p) \le 1/4$. Bất đẳng thức Chebyshev cho
 $$ \mathbb{P}\bigl(\lvert \hat p - p \rvert \ge \varepsilon\bigr) \le \frac{1}{4 T \varepsilon^2} . $$ {#eq:dp-simulation-error}
 Với $T = 100\,000$ lần chạy và $\varepsilon = 0.01$, cận là $0.025$: ước lượng lệch khỏi $p$ từ $0.01$ trở lên trong nhiều nhất một trên bốn mươi lần chạy toàn bộ mô phỏng. Để giảm $\varepsilon$ đi một nửa, bạn cần số lần chạy gấp bốn. Sai số của một mô phỏng giảm như $1/\sqrt{T}$, tức là chậm.
 

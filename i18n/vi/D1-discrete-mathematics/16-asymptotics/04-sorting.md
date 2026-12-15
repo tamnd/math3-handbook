@@ -110,7 +110,7 @@ Thời gian đo được của sắp xếp chèn (các hình vuông) và sắp x
 
 Hệ số góc của sắp xếp chèn gần bằng 2, như số đếm $\Theta(n^2)$ dự đoán. Sắp xếp trộn cho một hệ số góc gần bằng 1. Thừa số $\log_2 n$ tăng từ 10 đến 17 trên khoảng này, quá chậm để thấy được trong một hệ số góc, và các chương trình khác trên máy chủ làm nhiễu các lần chạy ngắn. Tại $n = 128\,000$, sắp xếp chèn mất 3.9 giây và sắp xếp trộn mất 0.06 giây. Với một triệu phần tử, sắp xếp trộn mất 0.42 giây và sắp xếp chèn mất 6 phút 54 giây.
 
-Còn nhiều thuật toán sắp xếp khác. Quicksort, một thuật toán được dùng rộng rãi, chọn ngẫu nhiên một phần tử và chia danh sách thành các phần tử nhỏ hơn và các phần tử lớn hơn. Nó thực hiện $\binom{n}{2}$ phép so sánh trong trường hợp xấu nhất, nhưng trung bình khoảng $2 n \ln n$, như @exr:dp-quicksort chỉ ra bằng các biến chỉ báo.
+Còn nhiều thuật toán sắp xếp khác. Quicksort, một thuật toán được dùng rộng rãi, chọn ngẫu nhiên một phần tử và chia danh sách thành các phần tử nhỏ hơn và các phần tử lớn hơn. Nó thực hiện $\binom{n}{2}$ phép so sánh trong trường hợp xấu nhất, nhưng trung bình khoảng $2 n \ln n$, như @exr:dp-quicksort chỉ ra bằng các biến chỉ thị.
 
 ::: check chk:asy-sorting
 1. Danh sách $3, 1, 2, 5, 4$ có bao nhiêu nghịch thế? Sắp xếp chèn thực hiện bao nhiêu phép so sánh trên nó?

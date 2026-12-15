@@ -53,7 +53,7 @@ Thay đổi trò chơi Monty Hall: người dẫn chương trình không biết 
 Một hoán vị $\sigma$ của $\{1, \dots, n\}$ được chọn ngẫu nhiên đều. Một điểm bất động là một $i$ với $\sigma(i) = i$.
 
 1. Chứng minh rằng số điểm bất động kỳ vọng bằng 1 với mọi $n \ge 1$.
-2. Chứng minh rằng phương sai của nó bằng 1 với $n \ge 2$. (Gợi ý: viết bình phương của một tổng các biến chỉ báo thành một tổng kép.)
+2. Chứng minh rằng phương sai của nó bằng 1 với $n \ge 2$. (Gợi ý: viết bình phương của một tổng các biến chỉ thị thành một tổng kép.)
 3. Dùng bất đẳng thức Chebyshev để chỉ ra rằng xác suất có ít nhất 4 điểm bất động không quá $1/9$.
 4. Theo @prop:ie-derangement-limit, xác suất không có điểm bất động nào tiến tới $1/e \approx 0.368$. Điều này có phù hợp với các phần 1 và 2 không?
 :::
@@ -83,7 +83,7 @@ def expect {Ω : Type} [Fintype Ω] (p : Ω → ℚ) (X : Ω → ℚ) : ℚ := �
 
 1. Chứng minh `expect p (X + Y) = expect p X + expect p Y`. (Dùng `Finset.sum_add_distrib` và `mul_add`.)
 2. Chứng minh `expect p (fun ω => c * X ω) = c * expect p X`. (Dùng `Finset.mul_sum`.)
-3. Với `A : Finset Ω`, chứng minh rằng kỳ vọng của biến chỉ báo `fun ω => if ω ∈ A then 1 else 0` là `∑ ω ∈ A, p ω`.
+3. Với `A : Finset Ω`, chứng minh rằng kỳ vọng của biến chỉ thị `fun ω => if ω ∈ A then 1 else 0` là `∑ ω ∈ A, p ω`.
 4. Chứng minh nào trong ba chứng minh dùng các điều kiện $p \ge 0$ và $\sum p = 1$?
 :::
 
