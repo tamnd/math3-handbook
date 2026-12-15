@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/S1-numbers-to-100/00-front/01-how-to-use.md
-source_hash: "9a6dbc37"
+source_hash: "f258b2c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,3 +56,7 @@ Mỗi chương có các phần sau.
 11. Cùng trò chuyện. Đây là những điều để bạn nói chuyện cùng gia đình hoặc bạn bè.
 
 Đừng vội. Mỗi ngày học một bài là đủ. Nếu có phần nào khó, hôm sau bạn hãy quay lại phần đó, và dùng đồ đếm của bạn.
+
+## Ở cuối sách
+
+Gần cuối sách là @sec:s1-milestone-check. Phần này có 15 câu hỏi lấy từ tất cả các chương. Khi bạn làm đúng gần hết các câu, bạn đã sẵn sàng cho cuốn sách tiếp theo. Đáp án nằm ngay sau bài kiểm tra, và mỗi đáp án ghi rõ bài cần đọc lại.

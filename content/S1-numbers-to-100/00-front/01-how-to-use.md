@@ -52,3 +52,7 @@ Each chapter has these parts.
 11. Talk about it. These are things to talk about with your family or your friends.
 
 Do not hurry. One section is enough for one day. If a part is hard, go back to it on the next day, and use your counters.
+
+## At the end of the book
+
+Near the end of the book is @sec:s1-milestone-check. It has 15 questions from all the chapters. When you get nearly all of them right, you are ready for the next book. The answers come after the check, and each answer names the section to read again.
