@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.36pt" height="114.45pt" viewBox="0 0 301.36 114.45">
 <!-- figure s3-eqg-times from figs/S3/s3-eqg-times.py, function times; fig:eqg-times -->
-<metadata id="m3-figure">{"name": "s3-eqg-times", "source": "figs/S3/s3-eqg-times.py", "function": "times", "labels": ["fig:eqg-times"], "sha256": "9975a0caf3bacf61e6dcf1ee0139d3406eb2a77494859e75b753849b13760764"}</metadata>
+<metadata id="m3-figure">{"name": "s3-eqg-times", "source": "figs/S3/s3-eqg-times.py", "function": "times", "labels": ["fig:eqg-times"], "sha256": "9d763db59a2128aee658f97f61eb49ec19c507d430a802949ad6c8321e75f17d"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

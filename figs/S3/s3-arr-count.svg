@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.52pt" height="133.73pt" viewBox="0 0 361.52 133.73">
 <!-- figure s3-arr-count from figs/S3/s3-arr-count.py, function count; fig:arr-count -->
-<metadata id="m3-figure">{"name": "s3-arr-count", "source": "figs/S3/s3-arr-count.py", "function": "count", "labels": ["fig:arr-count"], "sha256": "18d7de441e325c3f2940865124829be452bbaf61d1d5f00f76e6b8a6f7cc90b3"}</metadata>
+<metadata id="m3-figure">{"name": "s3-arr-count", "source": "figs/S3/s3-arr-count.py", "function": "count", "labels": ["fig:arr-count"], "sha256": "f61d91ff59e69f902b217c6d080c148f6dab4c3b505f7579dc754bc86d0cb454"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

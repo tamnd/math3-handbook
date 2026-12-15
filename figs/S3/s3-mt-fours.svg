@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="117.32pt" height="173.33pt" viewBox="0 0 117.32 173.33">
 <!-- figure s3-mt-fours from figs/S3/s3-mt-fours.py, function fours; fig:mt-fours -->
-<metadata id="m3-figure">{"name": "s3-mt-fours", "source": "figs/S3/s3-mt-fours.py", "function": "fours", "labels": ["fig:mt-fours"], "sha256": "3ddb5ad96d211b76400e7af7557e0841caf739b2c5badf47cff998c4f14f969b"}</metadata>
+<metadata id="m3-figure">{"name": "s3-mt-fours", "source": "figs/S3/s3-mt-fours.py", "function": "fours", "labels": ["fig:mt-fours"], "sha256": "31136a529373483c9c80853cb4225476025195580db8205d7de340b605e54f20"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

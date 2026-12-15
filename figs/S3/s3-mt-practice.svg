@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.94pt" height="102.62pt" viewBox="0 0 362.94 102.62">
 <!-- figure s3-mt-practice from figs/S3/s3-mt-practice.py, function practice; fig:mt-practice -->
-<metadata id="m3-figure">{"name": "s3-mt-practice", "source": "figs/S3/s3-mt-practice.py", "function": "practice", "labels": ["fig:mt-practice"], "sha256": "2f6b724561a9bd2f0bc38f4d998202d82e95d9065f3aa0d139e2713c2e662ab3"}</metadata>
+<metadata id="m3-figure">{"name": "s3-mt-practice", "source": "figs/S3/s3-mt-practice.py", "function": "practice", "labels": ["fig:mt-practice"], "sha256": "5c20a83fee7d7fee4ab86b56f78f41b083324e661ddec388c9c4ff8494c966c1"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.95pt" height="104.43pt" viewBox="0 0 271.95 104.43">
 <!-- figure s3-arr-rows from figs/S3/s3-arr-rows.py, function rows; fig:arr-rows -->
-<metadata id="m3-figure">{"name": "s3-arr-rows", "source": "figs/S3/s3-arr-rows.py", "function": "rows", "labels": ["fig:arr-rows"], "sha256": "2d37b8639e490c46de236533de36712407f29c82a87d4dad52f3069f356b2ae4"}</metadata>
+<metadata id="m3-figure">{"name": "s3-arr-rows", "source": "figs/S3/s3-arr-rows.py", "function": "rows", "labels": ["fig:arr-rows"], "sha256": "498e3f8ce2fc086a744b0a14b526b51925a3201f8134b98cc511907ba56e629a"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1036,6 +1036,16 @@
   home: S3/04-turn-around/02-name-the-factors
   prerequisites: [multiplication, product]
 
+# Chapter 6
+- id: division
+  term:
+    en: division
+    vi: phép chia
+  forms:
+    en: [divisions]
+  home: S3/06-sharing-fairly/02-division-sign
+  prerequisites: [multiplication, equal-groups]
+
 # S5 Fractions
 - id: equal-parts
   term:

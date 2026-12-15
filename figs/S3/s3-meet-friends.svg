@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="160.96pt" height="86.84pt" viewBox="0 0 160.96 86.84">
 <!-- figure s3-meet-friends from figs/S3/s3-meet-friends.py, function meet; fig:s3-friends -->
-<metadata id="m3-figure">{"name": "s3-meet-friends", "source": "figs/S3/s3-meet-friends.py", "function": "meet", "labels": ["fig:s3-friends"], "sha256": "0c2a184b90e1449a74cd0486fc7474b104b801740f8360f4be23183d3b586331"}</metadata>
+<metadata id="m3-figure">{"name": "s3-meet-friends", "source": "figs/S3/s3-meet-friends.py", "function": "meet", "labels": ["fig:s3-friends"], "sha256": "3762037f75afa2bb05f0da54f1c28c8f2784f2a585819ecbfdb4cc79984137b6"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

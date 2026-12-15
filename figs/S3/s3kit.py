@@ -20,6 +20,7 @@ The helpers:
     child                                  Lan, Ben and Kim
     group, group_points                    an equal group: counters on a plate
     squares                                a rectangle of unit squares, for arrays and area
+    berry, apple, plate, bag, fact_triangle    things to share, and the triangle of a fact family
 """
 
 from __future__ import annotations
@@ -438,6 +439,65 @@ def squares(c, rows: int, cols: int, at=(0.0, 0.0), u: float = 0.5, fill: str = 
     c.polygon([(x0, y0), (x0 + cols * u, y0), (x0 + cols * u, y0 - rows * u), (x0, y0 - rows * u)], color="ink",
               width=outline)
     return cols * u, rows * u
+
+
+# ---------------------------------------------------------------------------------------------- sharing
+def berry(c, x: float, y: float, s: float = 0.32, fill: str = FILL):
+    """A strawberry of height about s, centred at (x, y): a round body that narrows to a point at the bottom, and a
+    dark leaf on top."""
+    pts = [(x + 0.5 * s * math.cos(t), y + 0.12 * s + 0.4 * s * math.sin(t)) for t in np.linspace(0, math.pi, 13)]
+    pts += [(x, y - 0.5 * s)]
+    c.polygon(pts, color="ink", width=THIN, fill=fill)
+    top = y + 0.52 * s
+    c.polygon([(x - 0.22 * s, top - 0.04 * s), (x, top + 0.1 * s), (x + 0.22 * s, top - 0.04 * s), (x, top - 0.1 * s)],
+              color="ink", width=THIN, fill=tint("accent", 0.25))
+
+
+def apple(c, x: float, y: float, r: float = 0.2, fill: str = FILL):
+    """An apple of radius r centred at (x, y), with a stem and a leaf."""
+    c.circle((x, y), r, color="ink", width=THIN, fill=fill)
+    c.segment((x, y + r * 0.8), (x + 0.1 * r, y + 1.35 * r), color="ink", width=LINE)
+    c.polygon([(x + 0.1 * r, y + 1.15 * r), (x + 0.5 * r, y + 1.4 * r), (x + 0.75 * r, y + 1.2 * r),
+               (x + 0.4 * r, y + 1.05 * r)], color="ink", width=THIN, fill=tint("accent", 0.25))
+
+
+def plate(c, p, things: int, draw=None, r: float = 0.55, step: float = 0.3):
+    """A round white plate of radius r centred at p, with `things` things on it, in the places of group_points().
+    draw(c, x, y) draws one thing; the default is a strawberry. Gives back the number of things drawn."""
+    draw = draw or (lambda cc, x, y: berry(cc, x, y))
+    c.circle(p, r, color="ink", width=LINE, fill="white")
+    for a, b in group_points(things, step):
+        draw(c, p[0] + a, p[1] + b)
+    return things
+
+
+def bag(c, x: float, y: float, things: int, w: float = 0.9, h: float = 1.0, step: float = 0.3, draw=None) -> int:
+    """A paper bag with its lower left corner at (x, y): a rectangle with a zigzag top, and `things` strawberries in
+    it. Gives back the number of things drawn."""
+    draw = draw or (lambda cc, a, b: berry(cc, a, b))
+    n = 8
+    top = [(x + w - k * w / n, y + h + (0.08 if k % 2 else 0.0)) for k in range(n + 1)]
+    c.polygon([(x, y), (x + w, y)] + top, color="ink", width=LINE, fill="white")
+    for a, b in group_points(things, step):
+        draw(c, x + w / 2 + a, y + h / 2 + b - 0.05)
+    return things
+
+
+def fact_triangle(c, top: int, left: int, right: int, at=(0.0, 0.0), side: float = 2.2, hide: str | None = None):
+    """The card of a fact family: a triangle with the product at the top corner and the two factors at the bottom
+    corners, its lower left corner at `at`. hide="top", "left" or "right" covers that number with a thumb."""
+    x0, y0 = at
+    hgt = side * math.sqrt(3) / 2
+    corners = {"left": (x0 + 0.42, y0 + 0.3), "right": (x0 + side - 0.42, y0 + 0.3),
+               "top": (x0 + side / 2, y0 + hgt - 0.68)}
+    c.polygon([(x0, y0), (x0 + side, y0), (x0 + side / 2, y0 + hgt)], color="ink", width=LINE, fill="white")
+    for name, v in (("top", top), ("left", left), ("right", right)):
+        px, py = corners[name]
+        if name == hide:
+            c.rounded_rect(px - 0.24, py - 0.2, px + 0.24, py + 0.28, 0.2, color="ink", width=THIN, fill=FILL)
+            c.segment((px - 0.12, py + 0.12), (px + 0.12, py + 0.12), color="ink", width=THIN)
+        else:
+            c.text((px, py), str(v))
 
 
 def check(name: str, got, want):

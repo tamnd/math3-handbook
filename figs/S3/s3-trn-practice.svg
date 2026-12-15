@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.1pt" height="144.03pt" viewBox="0 0 305.1 144.03">
 <!-- figure s3-trn-practice from figs/S3/s3-trn-practice.py, function practice; fig:trn-practice -->
-<metadata id="m3-figure">{"name": "s3-trn-practice", "source": "figs/S3/s3-trn-practice.py", "function": "practice", "labels": ["fig:trn-practice"], "sha256": "65ab53dd17010bc3a0cc9638826409bf7205a2e6bbc9586de145f32842ce88d1"}</metadata>
+<metadata id="m3-figure">{"name": "s3-trn-practice", "source": "figs/S3/s3-trn-practice.py", "function": "practice", "labels": ["fig:trn-practice"], "sha256": "5a644104d44c6f0d78f5a01bbf19d31cf11339b4dbc0f394adaf60b22f00328c"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

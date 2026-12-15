@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="241.14pt" height="241.14pt" viewBox="0 0 241.14 241.14">
 <!-- figure s3-trn-square from figs/S3/s3-trn-square.py, function square; fig:trn-square -->
-<metadata id="m3-figure">{"name": "s3-trn-square", "source": "figs/S3/s3-trn-square.py", "function": "square", "labels": ["fig:trn-square"], "sha256": "9be168d2b5ea2e62925317f44961a3c2e24bf6dc29d5da517ae644cb32e6ddfe"}</metadata>
+<metadata id="m3-figure">{"name": "s3-trn-square", "source": "figs/S3/s3-trn-square.py", "function": "square", "labels": ["fig:trn-square"], "sha256": "d5d00a51508916d8767d4af82ce357b556c9ece7a8f16934aad3f85f99f713e7"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

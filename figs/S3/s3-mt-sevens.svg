@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="153.97pt" height="111.34pt" viewBox="0 0 153.97 111.34">
 <!-- figure s3-mt-sevens from figs/S3/s3-mt-sevens.py, function sevens; fig:mt-sevens -->
-<metadata id="m3-figure">{"name": "s3-mt-sevens", "source": "figs/S3/s3-mt-sevens.py", "function": "sevens", "labels": ["fig:mt-sevens"], "sha256": "e988176761de77103af5610d3dda18f75d60cdfb5b702cbc3bc61e68bb15039c"}</metadata>
+<metadata id="m3-figure">{"name": "s3-mt-sevens", "source": "figs/S3/s3-mt-sevens.py", "function": "sevens", "labels": ["fig:mt-sevens"], "sha256": "d42b81b6153e15c8ebd712b2751aac81ad851364751af081e93651c455ba3884"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

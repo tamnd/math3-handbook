@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.42pt" height="110.24pt" viewBox="0 0 301.42 110.24">
 <!-- figure s3-tab-twos from figs/S3/s3-tab-twos.py, function twos; fig:tab-twos -->
-<metadata id="m3-figure">{"name": "s3-tab-twos", "source": "figs/S3/s3-tab-twos.py", "function": "twos", "labels": ["fig:tab-twos"], "sha256": "eea6605c60f5119908c55aba0c8c301ada69fb522bd11454329b086ea985cf5d"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tab-twos", "source": "figs/S3/s3-tab-twos.py", "function": "twos", "labels": ["fig:tab-twos"], "sha256": "f8b41fd1cbca150064b36c6ada20c52b704dd507a23b22c26ba345ce89022754"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

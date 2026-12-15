@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="71.73pt" viewBox="0 0 369.77 71.73">
 <!-- figure s3-tab-coins from figs/S3/s3-tab-coins.py, function coins; fig:tab-coins -->
-<metadata id="m3-figure">{"name": "s3-tab-coins", "source": "figs/S3/s3-tab-coins.py", "function": "coins", "labels": ["fig:tab-coins"], "sha256": "db140f9480c726f86d7dde24693b0bcc2e9f95abb59c8a7732fe599156df9fe6"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tab-coins", "source": "figs/S3/s3-tab-coins.py", "function": "coins", "labels": ["fig:tab-coins"], "sha256": "2da65361709d50a850149c9d2d48558c06be2d849c09e78b9b7873e40f77884f"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

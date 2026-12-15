@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.94pt" height="91.07pt" viewBox="0 0 373.94 91.07">
 <!-- figure s3-eqg-game from figs/S3/s3-eqg-game.py, function game; fig:eqg-game -->
-<metadata id="m3-figure">{"name": "s3-eqg-game", "source": "figs/S3/s3-eqg-game.py", "function": "game", "labels": ["fig:eqg-game"], "sha256": "0d792e35c3d1a074858ca61aedcb7dfdf9fb6c64d8379019ba13dc39142c5754"}</metadata>
+<metadata id="m3-figure">{"name": "s3-eqg-game", "source": "figs/S3/s3-eqg-game.py", "function": "game", "labels": ["fig:eqg-game"], "sha256": "50ee40a8bb13d8c5c782c85df9bf677b71bf8bc0510f2c5fc48df02c32634f58"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

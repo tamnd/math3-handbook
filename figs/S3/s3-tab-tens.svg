@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.09pt" height="154.98pt" viewBox="0 0 323.09 154.98">
 <!-- figure s3-tab-tens from figs/S3/s3-tab-tens.py, function tens; fig:tab-tens -->
-<metadata id="m3-figure">{"name": "s3-tab-tens", "source": "figs/S3/s3-tab-tens.py", "function": "tens", "labels": ["fig:tab-tens"], "sha256": "2afe1ceaadd250ea609622d9fe18a776b7e1bf8bf57161b58ce5fcd67bdafc83"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tab-tens", "source": "figs/S3/s3-tab-tens.py", "function": "tens", "labels": ["fig:tab-tens"], "sha256": "455b350e4997113c34527a6804c29600bd604024199819c8c89581818f04dc49"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
