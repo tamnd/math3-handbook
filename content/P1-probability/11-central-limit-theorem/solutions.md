@@ -101,7 +101,7 @@ The test `TestBoardHundredRows` of the package does this with the seed $(2026, 2
 
 1. Bin 50 holds 7975 balls. Its mean is $7958.9$, and the local form gives $100000 \cdot \frac{\varphi(0)}{5} = 7978.8$. The standard deviation of the count is about $\sqrt{7958.9 \cdot 0.92} \approx 86$, so the count is well within the noise.
 2. The bins 31 to 69 have an expected count of at least 5; there are 39 of them. The statistic is $32.23$. Its mean for a correct board is about 38, so the value is normal.
-3. The bins $k \le 29$ and $k \ge 71$, 62 bins in all, have an expected count below 1. Bin 0 has the probability $2^{-100} \approx 7.9 \cdot 10^{-31}$, so one waits on average for $2^{100} \approx 1.3 \cdot 10^{30}$ balls.
+3. The bins $k \le 29$ and $k \ge 71$, 60 bins in all, have an expected count below 1. Bin 0 has the probability $2^{-100} \approx 7.9 \cdot 10^{-31}$, so one waits on average for $2^{100} \approx 1.3 \cdot 10^{30}$ balls.
 :::
 
 ::: solution exr:clt-sup-distance
@@ -129,7 +129,7 @@ The limit `Y` has the variance $\sigma^2$, not 1, so there is no division by $\s
 :::
 
 ::: solution exr:clt-berry-esseen-n
-For a die, $\frac{\rho}{\sigma^3} = 1.280$, and $\frac{0.4748 \cdot 1.280}{\sqrt n} < 0.01$ gives $n \ge 3693$. For the Bernoulli law with $p = 0.1$, the ratio is $2.733$ and $n \ge 16{,}839$. For the fair coin, $\frac{0.399}{\sqrt n} < 0.01$ gives $n \ge 1592$, while the bound asks for $n \ge 2255$. For the coin the bound is wasteful only by a factor of $1.4$ in $n$.
+For a die, $\frac{\rho}{\sigma^3} = 1.280$, and $\frac{0.4748 \cdot 1.280}{\sqrt n} < 0.01$ gives $n \ge 3693$. For the Bernoulli law with $p = 0.1$, the ratio is $2.733$ and $n \ge 16{,}843$. For the fair coin, $\frac{0.399}{\sqrt n} < 0.01$ gives $n \ge 1592$, while the bound asks for $n \ge 2255$. For the coin the bound is wasteful only by a factor of $1.4$ in $n$.
 :::
 
 ::: hint exr:clt-fixed-point

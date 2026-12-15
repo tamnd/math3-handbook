@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P1-probability/11-central-limit-theorem/solutions.md
-source_hash: "6d07464c"
+source_hash: "83561ae1"
 translator: agent
 reviewed_by: ""
 ---
@@ -105,7 +105,7 @@ Phép kiểm thử `TestBoardHundredRows` của gói làm việc này với hạ
 
 1. Ngăn 50 chứa 7975 viên bi. Kỳ vọng của nó là $7958.9$, và dạng địa phương cho $100000 \cdot \frac{\varphi(0)}{5} = 7978.8$. Độ lệch chuẩn của số đếm khoảng $\sqrt{7958.9 \cdot 0.92} \approx 86$, nên số đếm nằm gọn trong mức nhiễu.
 2. Các ngăn từ 31 đến 69 có số đếm kỳ vọng ít nhất là 5; có 39 ngăn như vậy. Thống kê bằng $32.23$. Kỳ vọng của nó với một bảng đúng khoảng 38, nên giá trị này bình thường.
-3. Các ngăn $k \le 29$ và $k \ge 71$, tổng cộng 62 ngăn, có số đếm kỳ vọng dưới 1. Ngăn 0 có xác suất $2^{-100} \approx 7.9 \cdot 10^{-31}$, nên trung bình phải chờ $2^{100} \approx 1.3 \cdot 10^{30}$ viên bi.
+3. Các ngăn $k \le 29$ và $k \ge 71$, tổng cộng 60 ngăn, có số đếm kỳ vọng dưới 1. Ngăn 0 có xác suất $2^{-100} \approx 7.9 \cdot 10^{-31}$, nên trung bình phải chờ $2^{100} \approx 1.3 \cdot 10^{30}$ viên bi.
 :::
 
 ::: solution exr:clt-sup-distance
@@ -133,7 +133,7 @@ Giới hạn `Y` có phương sai $\sigma^2$, không phải 1, nên không có p
 :::
 
 ::: solution exr:clt-berry-esseen-n
-Với một con xúc xắc, $\frac{\rho}{\sigma^3} = 1.280$, và $\frac{0.4748 \cdot 1.280}{\sqrt n} < 0.01$ cho $n \ge 3693$. Với phân phối Bernoulli có $p = 0.1$, tỉ số là $2.733$ và $n \ge 16{,}839$. Với đồng xu cân đối, $\frac{0.399}{\sqrt n} < 0.01$ cho $n \ge 1592$, trong khi cận đòi hỏi $n \ge 2255$. Với đồng xu, cận chỉ lãng phí một thừa số $1.4$ theo $n$.
+Với một con xúc xắc, $\frac{\rho}{\sigma^3} = 1.280$, và $\frac{0.4748 \cdot 1.280}{\sqrt n} < 0.01$ cho $n \ge 3693$. Với phân phối Bernoulli có $p = 0.1$, tỉ số là $2.733$ và $n \ge 16{,}843$. Với đồng xu cân đối, $\frac{0.399}{\sqrt n} < 0.01$ cho $n \ge 1592$, trong khi cận đòi hỏi $n \ge 2255$. Với đồng xu, cận chỉ lãng phí một thừa số $1.4$ theo $n$.
 :::
 
 ::: hint exr:clt-fixed-point
