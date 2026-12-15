@@ -1,0 +1,9 @@
+title: Xác suất có điều kiện và tính độc lập
+budget: 28
+concepts: [conditional-probability, independent-events, mutually-independent, pairwise-independent, limsup-of-events]
+figures: [p1-bayes-natural-frequencies, p1-conditioning-zoom, p1-total-probability, p1-bayes-tree, p1-pairwise-independent, p1-borel-cantelli, p1-infinite-monkey, p1-monty-hall-tree, p1-prosecutor]
+sources: [kolmogorov1933, feller1968, grimmett2020, blitzstein2019, grinstead1997, bayes1763, laplace1986, borel1909, cantelli1917, selvin1975, thompson1987, lindley1961, ferguson1989]
+source: content/P1-probability/02-conditional-probability/chapter.yaml
+source_hash: "13ab5b30"
+translator: agent
+reviewed_by: ""
