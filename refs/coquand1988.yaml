@@ -1,0 +1,12 @@
+key: coquand1988
+type: article
+authors: [Thierry Coquand, Gérard Huet]
+last_names: [Coquand, Huet]
+title: The calculus of constructions
+venue: Information and Computation
+volume: 76
+pages: 95-120
+year: 1988
+doi: 10.1016/0890-5401(88)90005-3
+open: false
+note: The calculus of constructions, a dependent type theory with an impredicative type of propositions. Its extension with inductive types is the logic of Coq and, with changes, of Lean.

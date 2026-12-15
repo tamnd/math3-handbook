@@ -1,0 +1,13 @@
+key: curry1934
+type: article
+authors: [H. B. Curry]
+last_names: [Curry]
+title: Functionality in combinatory logic
+journal: Proceedings of the National Academy of Sciences
+volume: 20
+number: 11
+pages: 584-590
+year: 1934
+doi: 10.1073/pnas.20.11.584
+open: true
+note: Gives each combinator a type, and sees that the types of the basic combinators are the axioms of implicational logic. This is the first form of propositions as types.

@@ -1,0 +1,14 @@
+key: hurkens1995
+type: chapter
+authors: [Antonius J. C. Hurkens]
+last_names: [Hurkens]
+title: A simplification of Girard's paradox
+booktitle: Typed Lambda Calculi and Applications, TLCA 1995
+publisher: Springer
+series: Lecture Notes in Computer Science
+volume: 902
+pages: 266-278
+year: 1995
+doi: 10.1007/BFb0014058
+open: false
+note: A short term of type False in a type theory with a type of all types, which makes Girard's paradox of 1972 small enough to check by hand.

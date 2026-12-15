@@ -1,0 +1,12 @@
+key: church1940
+type: article
+authors: [Alonzo Church]
+last_names: [Church]
+title: A formulation of the simple theory of types
+venue: Journal of Symbolic Logic
+volume: 5
+pages: 56-68
+year: 1940
+doi: 10.2307/2266170
+open: false
+note: The simple theory of types with the lambda notation for functions, the ancestor of the function types of Lean.

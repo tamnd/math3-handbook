@@ -1,0 +1,14 @@
+key: martinlof1975
+type: chapter
+authors: [Per Martin-Löf]
+last_names: [Martin-Löf]
+title: "An intuitionistic theory of types: predicative part"
+booktitle: "Logic Colloquium '73"
+publisher: North-Holland
+series: Studies in Logic and the Foundations of Mathematics
+volume: 80
+pages: 73-118
+year: 1975
+doi: 10.1016/S0049-237X(08)71945-1
+open: false
+note: The predicative type theory that Martin-Löf gave after Girard's paradox, with a sequence of universes in place of a type of all types.

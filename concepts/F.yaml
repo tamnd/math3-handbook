@@ -1242,3 +1242,107 @@
     vi: chỗ trống sorry
   home: F4/01-lean-and-the-editor/04-ide-errors
   prerequisites: [proof-assistant, goal]
+
+# F4 Chapter 2: Terms, types and propositions
+- id: typed-term
+  term:
+    en: typed term
+    vi: hạng có kiểu
+  forms:
+    en: [typed terms]
+  home: F4/02-terms-and-types/01-typ-terms
+  prerequisites: [proof-assistant]
+- id: function-type
+  term:
+    en: function type
+    vi: kiểu hàm
+  forms:
+    en: [function types]
+  home: F4/02-terms-and-types/02-typ-functions
+  prerequisites: [typed-term, function]
+- id: lambda-abstraction
+  term:
+    en: lambda abstraction
+    vi: trừu tượng hoá lambda
+  forms:
+    en: [lambda abstractions]
+  home: F4/02-terms-and-types/02-typ-functions
+  prerequisites: [function-type]
+- id: dependent-function-type
+  term:
+    en: dependent function type
+    vi: kiểu hàm phụ thuộc
+  forms:
+    en: [dependent function types]
+  home: F4/02-terms-and-types/03-typ-dependent
+  prerequisites: [function-type]
+- id: dependent-type-theory
+  term:
+    en: dependent type theory
+    vi: lý thuyết kiểu phụ thuộc
+  home: F4/02-terms-and-types/03-typ-dependent
+  prerequisites: [dependent-function-type]
+- id: universe-of-types
+  term:
+    en: universe
+    vi: vũ trụ kiểu
+  forms:
+    en: [universes]
+  home: F4/02-terms-and-types/04-typ-universes
+  prerequisites: [typed-term]
+- id: proposition-type
+  term:
+    en: type of propositions
+    vi: kiểu của các mệnh đề
+  home: F4/02-terms-and-types/04-typ-universes
+  prerequisites: [universe-of-types, statement]
+- id: propositions-as-types
+  term:
+    en: propositions as types
+    vi: mệnh đề là kiểu
+  home: F4/02-terms-and-types/05-typ-propositions
+  prerequisites: [proposition-type, dependent-function-type, proof]
+- id: proof-irrelevance
+  term:
+    en: proof irrelevance
+    vi: tính không phân biệt chứng minh
+  home: F4/02-terms-and-types/05-typ-propositions
+  prerequisites: [propositions-as-types]
+- id: inductive-type
+  term:
+    en: inductive type
+    vi: kiểu quy nạp
+  forms:
+    en: [inductive types]
+  home: F4/02-terms-and-types/06-typ-inductive
+  prerequisites: [typed-term, peano-system]
+- id: constructor
+  term:
+    en: constructor
+    vi: hàm tạo
+  forms:
+    en: [constructors]
+  home: F4/02-terms-and-types/06-typ-inductive
+  prerequisites: [inductive-type]
+- id: recursor
+  term:
+    en: recursor
+    vi: hàm đệ quy nguyên thủy
+  forms:
+    en: [recursors]
+  home: F4/02-terms-and-types/07-typ-recursion
+  prerequisites: [inductive-type, recursion-theorem]
+- id: structural-recursion
+  term:
+    en: structural recursion
+    vi: đệ quy cấu trúc
+  home: F4/02-terms-and-types/07-typ-recursion
+  prerequisites: [inductive-type, recursive-definition]
+- id: definitional-equality
+  term:
+    en: definitional equality
+    vi: đẳng thức định nghĩa
+  forms:
+    en: [definitionally equal]
+  home: F4/02-terms-and-types/08-typ-defeq
+  prerequisites: [typed-term, recursor]

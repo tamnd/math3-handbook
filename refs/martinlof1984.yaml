@@ -1,0 +1,13 @@
+key: martinlof1984
+type: book
+authors: [Per Martin-Löf]
+last_names: [Martin-Löf]
+title: Intuitionistic Type Theory
+publisher: Bibliopolis
+address: Naples
+series: Studies in Proof Theory, Lecture Notes
+volume: 1
+year: 1984
+isbn: 88-7088-105-9
+open: false
+note: Notes by Giovanni Sambin of lectures given in Padua in June 1980. The type theory with dependent function types, dependent pairs and identity types, in which a proposition is the type of its proofs.

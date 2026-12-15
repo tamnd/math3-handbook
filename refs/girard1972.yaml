@@ -1,0 +1,9 @@
+key: girard1972
+type: thesis
+authors: [Jean-Yves Girard]
+last_names: [Girard]
+title: Interprétation fonctionnelle et élimination des coupures de l'arithmétique d'ordre supérieur
+school: Université Paris VII (thèse d'État)
+year: 1972
+open: false
+note: The thesis that introduces System F, the polymorphic lambda calculus, and shows that a type theory with a type of all types is inconsistent (Girard's paradox).
