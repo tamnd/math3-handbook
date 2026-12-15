@@ -1,0 +1,25 @@
+code: N2
+title: Multivariable Calculus
+slug: multivariable-calculus
+level: undergraduate
+year: 1
+budget: 500
+prerequisites: [N1, A1]
+lean_lib: N2
+chapters:
+  - 01-rn
+  - 02-open-sets-continuity
+  - 03-curves
+  - 04-total-derivative
+  - 05-chain-rule
+  - 06-higher-derivatives
+  - 07-extrema
+  - 08-inverse-implicit
+  - 09-lagrange
+  - 10-multiple-integrals
+  - 11-change-of-variables
+  - 12-line-integrals
+  - 13-green
+  - 14-surfaces
+  - 15-stokes-gauss
+  - 16-differential-forms
