@@ -1474,3 +1474,133 @@
     en: [semantic consequences]
   home: F2/01-propositional-formulas/05-plf-consequence
   prerequisites: [truth-assignment, satisfiable-formula, tautology]
+# F2 Chapter 2 Normal forms, Boolean algebras and the satisfiability problem
+- id: literal
+  term:
+    en: literal
+    vi: literal
+  forms:
+    en: [literals]
+  home: F2/02-boolean-algebras-sat/01-bool-normal-forms
+  prerequisites: [propositional-variable, negation]
+- id: clause
+  term:
+    en: clause
+    vi: mệnh đề tuyển
+  forms:
+    en: [clauses]
+  home: F2/02-boolean-algebras-sat/01-bool-normal-forms
+  prerequisites: [literal, disjunction]
+- id: conjunctive-normal-form
+  term:
+    en: conjunctive normal form
+    vi: dạng chuẩn hội
+  home: F2/02-boolean-algebras-sat/01-bool-normal-forms
+  prerequisites: [clause, conjunction, logical-equivalence]
+- id: disjunctive-normal-form
+  term:
+    en: disjunctive normal form
+    vi: dạng chuẩn tuyển
+  home: F2/02-boolean-algebras-sat/01-bool-normal-forms
+  prerequisites: [literal, conjunction, disjunction, logical-equivalence]
+- id: boolean-function
+  term:
+    en: Boolean function
+    vi: hàm Boole
+  forms:
+    en: [Boolean functions]
+  home: F2/02-boolean-algebras-sat/02-bool-complete-sets
+  prerequisites: [function, truth-value]
+- id: functionally-complete-set
+  term:
+    en: functionally complete
+    vi: đầy đủ hàm
+  home: F2/02-boolean-algebras-sat/02-bool-complete-sets
+  prerequisites: [boolean-function, connective, propositional-formula]
+- id: boolean-algebra
+  term:
+    en: Boolean algebra
+    vi: đại số Boole
+  forms:
+    en: [Boolean algebras]
+  home: F2/02-boolean-algebras-sat/03-bool-algebras
+  prerequisites: [power-set, union, intersection, complement]
+  mathlib: BooleanAlgebra
+- id: lindenbaum-algebra
+  term:
+    en: Lindenbaum algebra
+    vi: đại số Lindenbaum
+  home: F2/02-boolean-algebras-sat/03-bool-algebras
+  prerequisites: [boolean-algebra, logical-equivalence, equivalence-class, quotient-set]
+- id: boolean-atom
+  term:
+    en: atom
+    vi: nguyên tử
+  forms:
+    en: [atoms]
+  home: F2/02-boolean-algebras-sat/04-bool-atoms
+  prerequisites: [boolean-algebra, partial-order]
+  mathlib: IsAtom
+- id: boolean-homomorphism
+  term:
+    en: homomorphism of Boolean algebras
+    vi: đồng cấu đại số Boole
+  forms:
+    en: [homomorphisms of Boolean algebras]
+  home: F2/02-boolean-algebras-sat/04-bool-atoms
+  prerequisites: [boolean-algebra, function]
+- id: boolean-filter
+  term:
+    en: filter
+    vi: lọc
+  forms:
+    en: [filters]
+  home: F2/02-boolean-algebras-sat/05-bool-ultrafilters
+  prerequisites: [boolean-algebra, partial-order]
+- id: ultrafilter
+  term:
+    en: ultrafilter
+    vi: siêu lọc
+  forms:
+    en: [ultrafilters]
+  home: F2/02-boolean-algebras-sat/05-bool-ultrafilters
+  prerequisites: [boolean-filter, maximal-element]
+  mathlib: Ultrafilter
+- id: stone-representation
+  term:
+    en: Stone representation
+    vi: biểu diễn Stone
+  home: F2/02-boolean-algebras-sat/05-bool-ultrafilters
+  prerequisites: [ultrafilter, boolean-homomorphism, power-set]
+- id: sat-problem
+  term:
+    en: satisfiability problem
+    vi: bài toán thỏa được
+  home: F2/02-boolean-algebras-sat/07-bool-sat
+  prerequisites: [conjunctive-normal-form, satisfiable-formula]
+- id: horn-formula
+  term:
+    en: Horn formula
+    vi: công thức Horn
+  forms:
+    en: [Horn formulas]
+  home: F2/02-boolean-algebras-sat/07-bool-sat
+  prerequisites: [clause, conjunctive-normal-form]
+- id: tseitin-transformation
+  term:
+    en: Tseitin transformation
+    vi: phép biến đổi Tseitin
+  home: F2/02-boolean-algebras-sat/07-bool-sat
+  prerequisites: [conjunctive-normal-form, formula-tree, satisfiable-formula]
+- id: dpll-algorithm
+  term:
+    en: DPLL algorithm
+    vi: thuật toán DPLL
+  home: F2/02-boolean-algebras-sat/08-bool-dpll
+  prerequisites: [sat-problem, unit-propagation]
+- id: unit-propagation
+  term:
+    en: unit propagation
+    vi: lan truyền đơn vị
+  home: F2/02-boolean-algebras-sat/08-bool-dpll
+  prerequisites: [clause, truth-assignment]

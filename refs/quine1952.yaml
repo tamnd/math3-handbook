@@ -1,0 +1,12 @@
+key: quine1952
+type: article
+authors: [W. V. Quine]
+title: The problem of simplifying truth functions
+venue: The American Mathematical Monthly
+volume: 59
+issue: 8
+year: 1952
+pages: 521-531
+doi: 10.1080/00029890.1952.11988183
+open: false
+note: Defines the prime implicants of a truth function and shows how to find a shortest disjunctive normal form among the disjunctions of prime implicants.

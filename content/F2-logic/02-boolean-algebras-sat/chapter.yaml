@@ -1,0 +1,5 @@
+title: Normal forms, Boolean algebras and the satisfiability problem
+budget: 32
+concepts: [literal, clause, conjunctive-normal-form, disjunctive-normal-form, boolean-function, functionally-complete-set, boolean-algebra, lindenbaum-algebra, boolean-atom, boolean-homomorphism, boolean-filter, ultrafilter, stone-representation, sat-problem, horn-formula, tseitin-transformation, dpll-algorithm, unit-propagation]
+figures: [f2-bool-opening, f2-bool-dnf-from-table, f2-bool-cnf-blowup, f2-bool-nand-gates, f2-bool-cube, f2-bool-lindenbaum, f2-bool-ultrafilter, f2-bool-horn-marking, f2-bool-tseitin, f2-bool-pigeonhole]
+sources: [huntington1904, stone1936, shannon1938, quine1952, davis1960, davis1962, cook1971, haken1985, boole1854, givant2009, enderton2001]

@@ -1,0 +1,12 @@
+key: stone1936
+type: article
+authors: [Marshall H. Stone]
+title: The theory of representations for Boolean algebras
+venue: Transactions of the American Mathematical Society
+volume: 40
+issue: 1
+year: 1936
+pages: 37-111
+doi: 10.1090/S0002-9947-1936-1501865-8
+open: true
+note: Proves that every Boolean algebra is isomorphic to an algebra of sets, and studies Boolean algebras as rings in which each element is its own square.

@@ -1,0 +1,12 @@
+key: davis1962
+type: article
+authors: [Martin Davis, George Logemann, Donald Loveland]
+title: A machine program for theorem-proving
+venue: Communications of the ACM
+volume: 5
+issue: 7
+year: 1962
+pages: 394-397
+doi: 10.1145/368273.368557
+open: false
+note: Replaces the elimination of a variable in the procedure of Davis and Putnam by splitting on the variable, which saves memory. The result is the DPLL procedure.

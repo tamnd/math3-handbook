@@ -2191,3 +2191,24 @@ symbols:
     meaning: the in-degree of a vertex v of a directed graph, the number of arcs that enter v
     concept: in-degree
     volume: D3
+  # F2 Logic, Chapter 2
+  - latex: '. \uparrow .'
+    meaning: the connective NAND, with value 0 only when both parts have value 1
+    concept: functionally-complete-set
+    volume: F2
+  - latex: '\mathbf{2}'
+    meaning: the Boolean algebra with the two elements 0 and 1
+    concept: boolean-algebra
+    volume: F2
+  - latex: '\mathcal{L}_{.}'
+    meaning: the Lindenbaum algebra of the formulas in a set of variables, modulo logical equivalence
+    concept: lindenbaum-algebra
+    volume: F2
+  - latex: '\operatorname{At}(.)'
+    meaning: the set of the atoms of a Boolean algebra
+    concept: boolean-atom
+    volume: F2
+  - latex: '\operatorname{Ult}(.)'
+    meaning: the set of the ultrafilters of a Boolean algebra
+    concept: ultrafilter
+    volume: F2

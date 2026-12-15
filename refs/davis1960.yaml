@@ -1,0 +1,12 @@
+key: davis1960
+type: article
+authors: [Martin Davis, Hilary Putnam]
+title: A computing procedure for quantification theory
+venue: Journal of the ACM
+volume: 7
+issue: 3
+year: 1960
+pages: 201-215
+doi: 10.1145/321033.321034
+open: false
+note: A procedure for the satisfiability of sets of clauses, with the rule for one-literal clauses, the rule for pure literals and the elimination of a variable by resolution.
