@@ -6986,3 +6986,20 @@
   mathlib: Real.arccos
 
 # S19 Chapter 12
+- id: trigonometric-equation
+  term:
+    en: trigonometric equation
+    vi: phương trình lượng giác
+  forms:
+    en: [trigonometric equations]
+  home: S19/12-trig-equations/01-teq-basic
+  prerequisites: [sine, cosine, equation]
+- id: trig-general-solution
+  term:
+    en: general solution
+    vi: nghiệm tổng quát
+  forms:
+    en: [general solutions]
+  home: S19/12-trig-equations/01-teq-basic
+  prerequisites: [trigonometric-equation, arcsine, arccosine]
+  mathlib: Real.sin_eq_sin_iff
