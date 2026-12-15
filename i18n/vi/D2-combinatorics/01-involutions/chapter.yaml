@@ -1,0 +1,9 @@
+title: Song ánh và phép đối hợp đổi dấu
+budget: 26
+concepts: [weighted-set, signed-set, involution, sign-reversing-involution, involution-principle, dyck-path, plane-tree, noncrossing-partition, cycle-lemma]
+figures: [d2-invol-opening, d2-invol-pairing, d2-invol-toggle, d2-invol-tournament, d2-invol-garsia-milne, d2-invol-catalan-family, d2-invol-plane-tree-dyck, d2-invol-noncrossing, d2-invol-cycle-lemma]
+sources: [gessel1979, garsiamilne1981a, garsiamilne1981, dvoretzky1947, raney1960, kreweras1972, straubing1983, catalan1838, stanley2012, stanley2015]
+source: content/D2-combinatorics/01-involutions/chapter.yaml
+source_hash: "2529fe43"
+translator: agent
+reviewed_by: ""
