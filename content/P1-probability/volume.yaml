@@ -15,7 +15,7 @@ chapters:
   - 06-continuous-distributions
   - 07-joint-distributions
   - 08-conditional-expectation
-  - 09-generating-functions
+  - 09-generating-functions-and-transforms
   - 10-laws-of-large-numbers
   - 11-central-limit-theorem
   - 12-markov-chains

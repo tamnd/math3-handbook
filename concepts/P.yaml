@@ -495,7 +495,7 @@
     vi: hàm sinh xác suất
   forms:
     en: [probability generating functions, pgf]
-  home: P1/09-generating-functions/01-gf-pgf
+  home: P1/09-generating-functions-and-transforms/01-gf-pgf
   prerequisites: [probability-mass-function, power-series, radius-of-convergence]
 - id: branching-process
   term:
@@ -503,7 +503,7 @@
     vi: quá trình phân nhánh
   forms:
     en: [branching processes, Galton-Watson process]
-  home: P1/09-generating-functions/03-gf-branching
+  home: P1/09-generating-functions-and-transforms/03-gf-branching
   prerequisites: [probability-generating-function, independent-random-variables]
 - id: extinction-probability
   term:
@@ -511,7 +511,7 @@
     vi: xác suất tuyệt chủng
   forms:
     en: [probability of extinction]
-  home: P1/09-generating-functions/03-gf-branching
+  home: P1/09-generating-functions-and-transforms/03-gf-branching
   prerequisites: [branching-process, fixed-point]
 - id: moment-generating-function
   term:
@@ -519,7 +519,7 @@
     vi: hàm sinh mômen
   forms:
     en: [moment generating functions, mgf]
-  home: P1/09-generating-functions/04-gf-mgf
+  home: P1/09-generating-functions-and-transforms/04-gf-mgf
   prerequisites: [expectation, exponential-function]
 # P1 Probability, Chapter 10
 - id: convergence-in-probability
