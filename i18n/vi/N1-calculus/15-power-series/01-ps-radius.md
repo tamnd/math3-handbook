@@ -1,7 +1,7 @@
 ---
 title: Chuỗi lũy thừa và bán kính hội tụ
 source: content/N1-calculus/15-power-series/01-ps-radius.md
-source_hash: "792b3fad"
+source_hash: "149929e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Nếu $\sum c_n x_0^n$ hội tụ thì $\sum c_n x^n$ hội tụ tuyệt đối 
 Các số hạng $c_n x_0^n$ dần tới 0 theo @prop:ser-terms-to-zero, nên chúng bị chặn: $|c_n x_0^n| \le B$ với mọi $n$. Cho $|x| < |x_0|$ và đặt $q = |x|/|x_0| < 1$. Khi đó
 $$ |c_n x^n| = |c_n x_0^n| \, q^n \le B q^n . $$
 Chuỗi hình học $\sum B q^n$ hội tụ, và $\sum |c_n x^n|$ hội tụ theo @thm:comparison-test.
+:::
+
+::: lean lem:ps-domination
 :::
 
 Vậy hội tụ tại một điểm kéo theo hội tụ tại mọi điểm gần 0 hơn, và biên giới là một số duy nhất.

@@ -24,6 +24,9 @@ $$ \frac{\bigl|\binom{\alpha}{n+1}\bigr|}{\bigl|\binom{\alpha}{n}\bigr|} = \frac
 @prop:ps-ratio-radius gives $R = 1$.
 :::
 
+::: lean lem:ps-binomial-radius
+:::
+
 For a rational $\alpha = p/q$, with integers $p$ and $q \ge 1$, and for $x > -1$, we write $(1 + x)^{p/q}$ for the positive $q$-th root of $(1 + x)^p$, as in @sec:int-inverse.
 
 ::: theorem thm:binomial-series (Binomial series)

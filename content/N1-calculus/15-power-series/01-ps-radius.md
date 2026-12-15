@@ -30,6 +30,9 @@ $$ |c_n x^n| = |c_n x_0^n| \, q^n \le B q^n . $$
 The geometric series $\sum B q^n$ converges, and $\sum |c_n x^n|$ converges by @thm:comparison-test.
 :::
 
+::: lean lem:ps-domination
+:::
+
 So convergence at one point gives convergence at all points nearer to 0, and the boundary is one number.
 
 ::: definition def:radius-of-convergence (Radius of convergence)

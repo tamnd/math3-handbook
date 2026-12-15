@@ -1,7 +1,7 @@
 ---
 title: Tích của các chuỗi lũy thừa
 source: content/N1-calculus/15-power-series/07-ps-products.md
-source_hash: "7f32d7d6"
+source_hash: "b83a91ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Khi đó $\sum d_n x^n$ hội tụ với $|x| < \min(R_1, R_2)$, có tổng $f(x
 Cho $|x| < \min(R_1, R_2)$. Theo @prop:ps-radius, cả hai chuỗi hội tụ tuyệt đối tại $x$. Tích Cauchy của chúng (@def:cauchy-product) có các số hạng
 $$ \sum_{k=0}^n a_k x^k \, b_{n-k} x^{n-k} = d_n x^n , $$
 và theo @thm:cauchy-product nó hội tụ, có tổng $f(x) g(x)$. Vì nó hội tụ tại mọi $x$ với $|x| < \min(R_1, R_2)$, bán kính ít nhất bằng giá trị nhỏ nhất này.
+:::
+
+::: lean prop:ps-product
 :::
 
 ::: example ex:ps-product-examples (Các tích)

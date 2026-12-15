@@ -1,7 +1,7 @@
 ---
 title: Định lý Abel
 source: content/N1-calculus/15-power-series/06-ps-abel.md
-source_hash: "20cf3757"
+source_hash: "d18dfb29"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ f(x) - s = (1 - x) \sum_{n=0}^\infty (s_n - s) x^n . $$ {#eq:ps-abel-identity
 Cho $\varepsilon > 0$. Chọn $N$ sao cho $|s_n - s| < \varepsilon/2$ với $n > N$, và đặt $C = \sum_{n=0}^N |s_n - s|$. Với $0 < x < 1$, tách chuỗi tại $N$:
 $$ |f(x) - s| \le (1 - x) C + (1 - x) \sum_{n > N} \frac{\varepsilon}{2} x^n \le (1 - x) C + \frac{\varepsilon}{2} , $$
 vì $(1 - x) \sum_{n > N} x^n \le (1 - x) \sum_{n \ge 0} x^n = 1$. Đặt $\delta = \varepsilon/(2C + 1)$. Với $1 - \delta < x < 1$ ta có $(1 - x) C < \varepsilon/2$, nên $|f(x) - s| < \varepsilon$. Đây là giới hạn một phía của @def:one-sided-limit.
+:::
+
+::: lean thm:abel
 :::
 
 Thay $x$ bằng $x/R$ hoặc $-x/R$, định lý đúng tại cả hai đầu mút với mọi bán kính $R$: tổng liên tục trên khoảng hội tụ, kể cả các đầu mút.

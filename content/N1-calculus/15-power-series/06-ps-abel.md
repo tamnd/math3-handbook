@@ -23,6 +23,9 @@ $$ |f(x) - s| \le (1 - x) C + (1 - x) \sum_{n > N} \frac{\varepsilon}{2} x^n \le
 because $(1 - x) \sum_{n > N} x^n \le (1 - x) \sum_{n \ge 0} x^n = 1$. Put $\delta = \varepsilon/(2C + 1)$. For $1 - \delta < x < 1$ we get $(1 - x) C < \varepsilon/2$, so $|f(x) - s| < \varepsilon$. This is the one-sided limit of @def:one-sided-limit.
 :::
 
+::: lean thm:abel
+:::
+
 With $x/R$ or $-x/R$ in place of $x$, the theorem holds at both ends of any radius $R$: the sum is continuous on the interval of convergence, end points included.
 
 ::: example ex:ps-log2-leibniz (Two classical sums)

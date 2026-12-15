@@ -1,7 +1,7 @@
 ---
 title: Lấy đạo hàm và tích phân từng số hạng
 source: content/N1-calculus/15-power-series/03-ps-termwise.md
-source_hash: "fe065e0f"
+source_hash: "e7dca7d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \rho = \limsup \sqrt[n]{|c_n|} , \qquad \limsup \sqrt[n]{n} \sqrt[n]{|c_n|} ,
 Ở đây $\sqrt[n]{n} \to 1$ theo @prop:seq-nth-root-n, và $\sqrt[n]{n + 1} \to 1$, vì $\sqrt[n]{n} \le \sqrt[n]{n + 1} \le \sqrt[n]{2} \sqrt[n]{n}$ và $\sqrt[n]{2} \to 1$ theo @prop:seq-root-of-constant.
 
 Còn lại phải chứng minh: nếu $u_n \ge 0$ và $v_n \to 1$ thì $\limsup u_n v_n = \limsup u_n = \rho$. Cho $0 < \varepsilon < 1$. Kể từ một chỉ số nào đó, $(1 - \varepsilon) u_n \le u_n v_n \le (1 + \varepsilon) u_n$, nên $(1 - \varepsilon)\rho \le \limsup u_n v_n \le (1 + \varepsilon)\rho$ khi $\rho < \infty$, và $\varepsilon$ là tùy ý. Khi $\rho = \infty$, bất đẳng thức bên trái cho thấy cả hai đều bằng $\infty$.
+:::
+
+::: lean lem:ps-derived-radius
 :::
 
 ::: theorem thm:power-series-differentiable (Lấy đạo hàm từng số hạng)

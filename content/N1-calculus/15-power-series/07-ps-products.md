@@ -16,6 +16,9 @@ $$ \sum_{k=0}^n a_k x^k \, b_{n-k} x^{n-k} = d_n x^n , $$
 and by @thm:cauchy-product it converges, with the sum $f(x) g(x)$. Since it converges at every $x$ with $|x| < \min(R_1, R_2)$, the radius is at least this minimum.
 :::
 
+::: lean prop:ps-product
+:::
+
 ::: example ex:ps-product-examples (Products)
 1. With $a_n = 1$ and $b_n = (-1)^n$: $d_n = \sum_{k=0}^n (-1)^{n-k}$, which is 1 for even $n$ and 0 for odd $n$. So $\frac{1}{1 - x} \cdot \frac{1}{1 + x} = \sum x^{2n}$, which is the geometric series for $\frac{1}{1 - x^2}$, as it must be.
 2. The product of $\sum x^n$ and $\sum_{n \ge 1} x^n/n$ has $d_n = 1 + \frac12 + \dots + \frac1n$, the harmonic sum $H_n$, for $n \ge 1$. So $\sum H_n x^n = \frac{1}{1 - x} \sum_{n \ge 1} \frac{x^n}{n}$ for $|x| < 1$. The second factor is $-L(-x) = -\ln(1 - x)$ by @eq:ps-log-series and Chapter 16.

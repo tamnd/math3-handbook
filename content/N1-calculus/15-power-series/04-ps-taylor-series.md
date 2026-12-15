@@ -37,6 +37,9 @@ $$ f(x) - T_n(x) = \frac{f^{(n+1)}(\xi)}{(n + 1)!} (x - a)^{n+1} . $$
 So $|f(x) - T_n(x)| \le M \, b^{n+1}/(n + 1)!$ with $b = K|x - a|$. For each $b \ge 0$ the series $\sum b^n/n!$ converges by @thm:ratio-test, since the ratio $b/(n + 1)$ tends to 0 (for $b = 0$ there is nothing to prove). Its terms tend to 0 by @prop:ser-terms-to-zero, so $T_n(x) \to f(x)$.
 :::
 
+::: lean thm:taylor-series-converges
+:::
+
 ::: example ex:ps-exp-sin-cos (Exponential, sine and cosine)
 With the functions of Chapter 16: all derivatives of $\exp$ are $\exp$, and on $(-r, r)$ they are at most $e^r$, so $M = e^r$ and $K = 1$ work. The derivatives of $\sin$ and $\cos$ are $\pm \sin$ and $\pm \cos$, bounded by $M = 1$ with $K = 1$, on every interval. So for all real $x$
 $$ e^x = \sum_{n=0}^\infty \frac{x^n}{n!} , \qquad \sin x = \sum_{n=0}^\infty \frac{(-1)^n x^{2n+1}}{(2n + 1)!} , \qquad \cos x = \sum_{n=0}^\infty \frac{(-1)^n x^{2n}}{(2n)!} . $$

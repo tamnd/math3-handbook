@@ -22,6 +22,9 @@ For part 1, put $M_k = |c_k| r^k$. For $|x| \le r$ we have $|c_k x^k| \le M_k$. 
 For part 2, let $|x_0| < R$ and pick $r$ with $|x_0| < r < R$. Each $s_n$ is a polynomial, so it is continuous. By part 1 and @thm:uniform-limit-continuous, $f$ is continuous on $[-r, r]$. Since $x_0$ lies inside $(-r, r)$, the function $f$ is continuous at $x_0$ as a function on $(-R, R)$.
 :::
 
+::: lean thm:ps-uniform
+:::
+
 Continuity holds at one point at a time, so uniform convergence near each point is enough.
 
 ::: example ex:ps-uniform-examples (Uniform convergence and its failure)

@@ -1,7 +1,7 @@
 ---
 title: Chuỗi Taylor
 source: content/N1-calculus/15-power-series/04-ps-taylor-series.md
-source_hash: "25cbb2e1"
+source_hash: "e691d655"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Khi đó chuỗi Taylor của $f$ tại $a$ hội tụ về $f(x)$ với mọi $
 Cho $x \in I$. Theo định lý Taylor với phần dư dạng Lagrange (@thm:taylor-lagrange), có một $\xi$ nằm giữa $a$ và $x$, nên $\xi \in I$, sao cho
 $$ f(x) - T_n(x) = \frac{f^{(n+1)}(\xi)}{(n + 1)!} (x - a)^{n+1} . $$
 Vậy $|f(x) - T_n(x)| \le M \, b^{n+1}/(n + 1)!$ với $b = K|x - a|$. Với mỗi $b \ge 0$, chuỗi $\sum b^n/n!$ hội tụ theo @thm:ratio-test, vì tỉ số $b/(n + 1)$ dần tới 0 (với $b = 0$ thì không có gì phải chứng minh). Các số hạng của nó dần tới 0 theo @prop:ser-terms-to-zero, nên $T_n(x) \to f(x)$.
+:::
+
+::: lean thm:taylor-series-converges
 :::
 
 ::: example ex:ps-exp-sin-cos (Hàm mũ, sin và cos)

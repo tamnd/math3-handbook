@@ -1,7 +1,7 @@
 ---
 title: Hội tụ đều trên các khoảng nhỏ hơn
 source: content/N1-calculus/15-power-series/02-ps-uniform.md
-source_hash: "d98a180d"
+source_hash: "1f9b4963"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ |f(x) - s_n(x)| \le \sum_{k=n+1}^\infty |c_k| r^k \qquad\text{với } |x| \le
 Với phần 1, đặt $M_k = |c_k| r^k$. Với $|x| \le r$, ta có $|c_k x^k| \le M_k$. Chuỗi $\sum M_k$ hội tụ, vì $r < R$ và chuỗi hội tụ tuyệt đối tại $x = r$ theo @prop:ps-radius. Tiêu chuẩn M Weierstrass (@thm:weierstrass-m-test) cho hội tụ đều trên $[-r, r]$. Chặn @eq:ps-tail-bound suy ra từ $|f(x) - s_n(x)| = \bigl|\sum_{k > n} c_k x^k\bigr| \le \sum_{k > n} M_k$.
 
 Với phần 2, cho $|x_0| < R$ và chọn $r$ với $|x_0| < r < R$. Mỗi $s_n$ là một đa thức, nên nó liên tục. Theo phần 1 và @thm:uniform-limit-continuous, $f$ liên tục trên $[-r, r]$. Vì $x_0$ nằm bên trong $(-r, r)$, hàm $f$ liên tục tại $x_0$ khi xem như một hàm trên $(-R, R)$.
+:::
+
+::: lean thm:ps-uniform
 :::
 
 Tính liên tục được xét tại từng điểm một, nên hội tụ đều ở gần mỗi điểm là đủ.

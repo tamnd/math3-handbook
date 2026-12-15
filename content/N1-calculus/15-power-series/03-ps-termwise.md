@@ -20,6 +20,9 @@ Here $\sqrt[n]{n} \to 1$ by @prop:seq-nth-root-n, and $\sqrt[n]{n + 1} \to 1$, s
 It remains to prove: if $u_n \ge 0$ and $v_n \to 1$, then $\limsup u_n v_n = \limsup u_n = \rho$. Let $0 < \varepsilon < 1$. From some index on, $(1 - \varepsilon) u_n \le u_n v_n \le (1 + \varepsilon) u_n$, so $(1 - \varepsilon)\rho \le \limsup u_n v_n \le (1 + \varepsilon)\rho$ when $\rho < \infty$, and $\varepsilon$ is arbitrary. When $\rho = \infty$, the left inequality shows that both are $\infty$.
 :::
 
+::: lean lem:ps-derived-radius
+:::
+
 ::: theorem thm:power-series-differentiable (Term by term differentiation)
 Let $f(x) = \sum_{n=0}^\infty c_n x^n$ have the radius of convergence $R > 0$. Then $f$ is differentiable on $(-R, R)$, and
 $$ f'(x) = \sum_{n=1}^\infty n c_n x^{n-1} \qquad\text{for } |x| < R , $$ {#eq:ps-derivative}

@@ -1,7 +1,7 @@
 ---
 title: Chuỗi nhị thức
 source: content/N1-calculus/15-power-series/05-ps-binomial.md
-source_hash: "6cdc13f8"
+source_hash: "91805f4a"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Nếu $\alpha$ không phải là số tự nhiên thì chuỗi nhị thức có 
 Không thừa số $\alpha - k$ nào bằng 0, nên mọi hệ số đều $\ne 0$, và
 $$ \frac{\bigl|\binom{\alpha}{n+1}\bigr|}{\bigl|\binom{\alpha}{n}\bigr|} = \frac{|\alpha - n|}{n + 1} \to 1 . $$
 @prop:ps-ratio-radius cho $R = 1$.
+:::
+
+::: lean lem:ps-binomial-radius
 :::
 
 Với $\alpha = p/q$ hữu tỉ, trong đó $p$ và $q \ge 1$ là các số nguyên, và với $x > -1$, ta viết $(1 + x)^{p/q}$ cho căn bậc $q$ dương của $(1 + x)^p$, như trong @sec:int-inverse.
