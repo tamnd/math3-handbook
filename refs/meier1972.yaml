@@ -1,0 +1,14 @@
+key: meier1972
+type: chapter
+authors: [Paul Meier]
+title: "The biggest public health experiment ever: the 1954 field trial of the Salk poliomyelitis vaccine"
+booktitle: "Statistics: A Guide to the Unknown"
+editors: [Judith M. Tanur, Frederick Mosteller, William H. Kruskal, Richard F. Link, Richard S. Pieters, Gerald R. Rising]
+publisher: Holden-Day
+address: San Francisco
+year: 1972
+pages: 2-13
+url: https://webpages.math.luc.edu/~mgb/courses/s335/MeierPolio.pdf
+accessed: 2026-12-16
+open: true
+note: Explains why the trial used a randomized, double-blind design with a placebo in about half of the areas, and why the plan with the second grade as the treated group and the first and third grades as controls was open to doubt. Table 1, adapted from the report of Francis (1955), gives the numbers of children and of polio cases in each group.

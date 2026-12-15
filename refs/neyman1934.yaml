@@ -1,0 +1,12 @@
+key: neyman1934
+type: article
+authors: [Jerzy Neyman]
+title: "On the two different aspects of the representative method: the method of stratified sampling and the method of purposive selection"
+journal: Journal of the Royal Statistical Society
+volume: 97
+number: 4
+year: 1934
+pages: 558-625
+doi: 10.2307/2342192
+open: false
+note: Compares a sample drawn at random within strata with a sample chosen by judgment to match the population, and gives the theory of stratified random sampling.

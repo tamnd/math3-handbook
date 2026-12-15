@@ -4892,6 +4892,100 @@
 # S22 Statistics
 
 # S22 Chapter 1
+- id: population-parameter
+  term:
+    en: parameter
+    vi: tham số
+  forms:
+    en: [parameters]
+  home: S22/01-studies-experiments/01-sty-population
+  prerequisites: [population]
+- id: sample-statistic
+  term:
+    en: statistic
+    vi: thống kê
+  forms:
+    en: [statistics]
+  home: S22/01-studies-experiments/01-sty-population
+  prerequisites: [sample-of-population]
+- id: simple-random-sample
+  term:
+    en: simple random sample
+    vi: mẫu ngẫu nhiên đơn giản
+  forms:
+    en: [simple random samples]
+  home: S22/01-studies-experiments/02-sty-random
+  prerequisites: [random-sample, combination-school]
+- id: sampling-frame
+  term:
+    en: sampling frame
+    vi: khung chọn mẫu
+  forms:
+    en: [sampling frames]
+  home: S22/01-studies-experiments/02-sty-random
+  prerequisites: [population, sample-of-population]
+- id: stratified-sample
+  term:
+    en: stratified sample
+    vi: mẫu phân tầng
+  forms:
+    en: [stratified samples, stratum, strata, proportional allocation]
+  home: S22/01-studies-experiments/02-sty-random
+  prerequisites: [simple-random-sample]
+- id: selection-bias
+  term:
+    en: selection bias
+    vi: sai lệch chọn mẫu
+  home: S22/01-studies-experiments/03-sty-bias
+  prerequisites: [biased-sample, sampling-frame]
+- id: nonresponse-bias
+  term:
+    en: nonresponse bias
+    vi: sai lệch do không trả lời
+  forms:
+    en: [response rate]
+  home: S22/01-studies-experiments/03-sty-bias
+  prerequisites: [biased-sample]
+- id: observational-study
+  term:
+    en: observational study
+    vi: nghiên cứu quan sát
+  forms:
+    en: [observational studies, treatment group, control group]
+  home: S22/01-studies-experiments/04-sty-observational
+  prerequisites: [population]
+- id: confounding-variable
+  term:
+    en: confounding variable
+    vi: biến gây nhiễu
+  forms:
+    en: [confounding variables, confounder, confounding]
+  home: S22/01-studies-experiments/04-sty-observational
+  prerequisites: [observational-study]
+- id: randomized-controlled-experiment
+  term:
+    en: randomized controlled experiment
+    vi: thí nghiệm có đối chứng ngẫu nhiên hóa
+  forms:
+    en: [randomized controlled experiments, experiment, randomized experiment]
+  home: S22/01-studies-experiments/05-sty-experiments
+  prerequisites: [observational-study, simple-random-sample]
+- id: placebo
+  term:
+    en: placebo
+    vi: giả dược
+  forms:
+    en: [placebos]
+  home: S22/01-studies-experiments/05-sty-experiments
+  prerequisites: [randomized-controlled-experiment]
+- id: double-blind-experiment
+  term:
+    en: double-blind experiment
+    vi: thí nghiệm mù đôi
+  forms:
+    en: [double-blind]
+  home: S22/01-studies-experiments/05-sty-experiments
+  prerequisites: [randomized-controlled-experiment]
 
 # S22 Chapter 2
 
