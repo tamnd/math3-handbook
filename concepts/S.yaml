@@ -6207,6 +6207,57 @@
 
 # S19 Trigonometry
 # S19 Chapter 1
+- id: opposite-side
+  term:
+    en: opposite side
+    vi: cạnh đối
+  forms:
+    en: [opposite sides, side opposite]
+  home: S19/01-right-triangles/01-rtt-sides
+  prerequisites: [hypotenuse, leg-of-right-triangle, acute-angle]
+- id: adjacent-side
+  term:
+    en: adjacent side
+    vi: cạnh kề
+  forms:
+    en: [adjacent sides, side adjacent]
+  home: S19/01-right-triangles/01-rtt-sides
+  prerequisites: [hypotenuse, leg-of-right-triangle, acute-angle]
+- id: sine-of-angle
+  term:
+    en: sine
+    vi: sin
+  forms:
+    en: [sines, sine of an angle]
+  home: S19/01-right-triangles/02-rtt-ratios
+  prerequisites: [opposite-side, hypotenuse, ratio, similar-figures]
+  mathlib: Real.sin
+- id: cosine-of-angle
+  term:
+    en: cosine
+    vi: côsin
+  forms:
+    en: [cosines, cosine of an angle]
+  home: S19/01-right-triangles/02-rtt-ratios
+  prerequisites: [adjacent-side, hypotenuse, ratio, similar-figures]
+  mathlib: Real.cos
+- id: tangent-of-angle
+  term:
+    en: tangent
+    vi: tang
+  forms:
+    en: [tangents, tangent of an angle]
+  home: S19/01-right-triangles/02-rtt-ratios
+  prerequisites: [opposite-side, adjacent-side, ratio, similar-figures]
+  mathlib: Real.tan
+- id: solving-a-triangle
+  term:
+    en: solve a triangle
+    vi: giải tam giác
+  forms:
+    en: [solving a triangle, solve the triangle, solved]
+  home: S19/01-right-triangles/04-rtt-solve
+  prerequisites: [sine-of-angle, cosine-of-angle, tangent-of-angle]
 
 # S19 Chapter 2
 
