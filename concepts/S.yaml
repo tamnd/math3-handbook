@@ -4577,6 +4577,54 @@
 
 # S16 Euclidean Geometry
 # S16 Chapter 1
+- id: undefined-term
+  term:
+    en: undefined term
+    vi: khái niệm không định nghĩa
+  forms:
+    en: [undefined terms]
+  home: S16/01-what-is-a-proof/02-prf-terms
+  prerequisites: [axiom, point, line]
+- id: collinear
+  term:
+    en: collinear
+    vi: thẳng hàng
+  forms:
+    en: [collinear points]
+  home: S16/01-what-is-a-proof/02-prf-terms
+  prerequisites: [point, line]
+- id: betweenness
+  term:
+    en: between
+    vi: nằm giữa
+  forms:
+    en: [betweenness]
+  home: S16/01-what-is-a-proof/03-prf-ruler
+  prerequisites: [collinear, point]
+- id: opposite-rays
+  term:
+    en: opposite rays
+    vi: hai tia đối nhau
+  forms:
+    en: [opposite ray]
+  home: S16/01-what-is-a-proof/03-prf-ruler
+  prerequisites: [ray, betweenness]
+- id: linear-pair
+  term:
+    en: linear pair
+    vi: hai góc kề bù
+  forms:
+    en: [linear pairs]
+  home: S16/01-what-is-a-proof/04-prf-angles
+  prerequisites: [angle, opposite-rays]
+- id: two-column-proof
+  term:
+    en: two-column proof
+    vi: chứng minh hai cột
+  forms:
+    en: [two-column proofs]
+  home: S16/01-what-is-a-proof/05-prf-first-theorems
+  prerequisites: [proof, axiom, theorem]
 
 # S16 Chapter 2
 
