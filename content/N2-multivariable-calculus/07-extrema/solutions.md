@@ -96,7 +96,7 @@ $E'(c) = 2\sum_{i=1}^{m} (c - y_i)$ is zero for $c = \bar y = (y_1 + \dots + y_m
 ::: solution exr:ext-descent-quadratic
 1. Since $A\mathbf{x}^* = \mathbf{b}$, $\nabla f(\mathbf{x}) = A\mathbf{x} - \mathbf{b} = A(\mathbf{x} - \mathbf{x}^*)$. So $\mathbf{x}_{k+1} - \mathbf{x}^* = \mathbf{x}_k - \mathbf{x}^* - tA(\mathbf{x}_k - \mathbf{x}^*) = (I - tA)(\mathbf{x}_k - \mathbf{x}^*)$.
 2. Write $\mathbf{x}_k - \mathbf{x}^*$ in an orthonormal basis of eigenvectors of $A$. At each step the coordinate along an eigenvector with the eigenvalue $\lambda$ is multiplied by $1 - t\lambda$. All coordinates tend to 0 from every start exactly when $|1 - t\lambda| < 1$ for each eigenvalue. Since $\lambda > 0$ and $t > 0$, $1 - t\lambda < 1$ always, and $1 - t\lambda > -1$ means $t < 2/\lambda$. The strongest condition is $t < 2/\lambda_{\max}$. If $t \ge 2/\lambda_{\max}$, a start $\mathbf{x}^* + \mathbf{q}$, with $\mathbf{q}$ an eigenvector of $\lambda_{\max}$, has the factor $1 - t\lambda_{\max} \le -1$ at each step, and the error does not tend to 0.
-3. The eigenvalues are 2 and 8, so the method converges for $0 < t < \tfrac14$. The best step is $t = 2/10 = \tfrac15$, and the factor is $(8 - 2)/(8 + 2) = \tfrac35$. The error falls by $10^{-6}$ when $(3/5)^k \le 10^{-6}$, that is $k \ge 6\ln 10 / \ln(5/3) \approx 27.05$, so after 28 steps.
+3. The eigenvalues are 2 and 8, so the method converges for $0 < t < \tfrac14$. The best step is $t = 2/10 = \tfrac15$, and the factor is $(8 - 2)/(8 + 2) = \tfrac35$. The error is divided by $10^{6}$ when $(3/5)^k \le 10^{-6}$, that is $k \ge 6\ln 10 / \ln(5/3) \approx 27.05$, so 28 steps.
 :::
 
 ::: solution exr:ext-hessian-necessary

@@ -67,7 +67,7 @@ Let $A$ be a symmetric positive definite $n \times n$ matrix, let $\mathbf{b} \i
 
 1. Show that gradient descent with a fixed step $t$ satisfies $\mathbf{x}_{k+1} - \mathbf{x}^* = (I - tA)(\mathbf{x}_k - \mathbf{x}^*)$.
 2. Deduce that the method converges from every start exactly when $0 < t < 2/\lambda_{\max}$.
-3. Let $A = \operatorname{diag}(2, 8)$. Find the range of the steps that converge, the best step, and its factor. How many steps reduce the error by $10^{-6}$?
+3. Let $A = \operatorname{diag}(2, 8)$. Find the range of the steps that converge, the best step, and its factor. How many steps divide the error by $10^{6}$?
 :::
 
 ::: exercise exr:ext-hessian-necessary {level=2}

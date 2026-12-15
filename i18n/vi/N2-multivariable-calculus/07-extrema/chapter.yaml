@@ -1,0 +1,9 @@
+title: Cực trị
+budget: 24
+concepts: [critical-point-rn, saddle-point, coercive-function, convex-function-rn, gradient-descent]
+figures: [n2-critical-points, n2-saddle, n2-monkey-saddle, n2-contour-classification, n2-compact-extrema, n2-least-squares-plane, n2-convex-bowl, n2-gradient-descent-path]
+sources: [hubbard2015, spivak1965, rudin1976, nocedal2006, boyd2004, legendre1805, gauss1809, sylvester1852, genocchi1884, cauchy1847, rosenbrock1960, armijo1966, courant1950, ambrosetti1973]
+source: content/N2-multivariable-calculus/07-extrema/chapter.yaml
+source_hash: "5fd29354"
+translator: agent
+reviewed_by: ""

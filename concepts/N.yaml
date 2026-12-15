@@ -1685,36 +1685,46 @@
 - id: critical-point-rn
   term:
     en: critical point
+    vi: điểm tới hạn
   forms:
     en: [critical points]
+    vi: [các điểm tới hạn]
   home: N2/07-extrema/01-ext-critical
   prerequisites: [gradient, local-maximum, local-minimum]
 - id: saddle-point
   term:
     en: saddle point
+    vi: điểm yên ngựa
   forms:
     en: [saddle points]
+    vi: [các điểm yên ngựa]
   home: N2/07-extrema/04-ext-saddle
   prerequisites: [critical-point-rn, local-maximum, local-minimum]
 - id: coercive-function
   term:
     en: coercive
+    vi: bức
   forms:
     en: [coercive function, coercive functions]
+    vi: [hàm bức, các hàm bức]
   home: N2/07-extrema/05-ext-compact
   prerequisites: [norm, limit-at-infinity]
 - id: convex-function-rn
   term:
     en: convex
+    vi: lồi
   forms:
     en: [convex function, convex functions, strictly convex]
+    vi: [hàm lồi, các hàm lồi, lồi ngặt]
   home: N2/07-extrema/07-ext-convex
   prerequisites: [convex-set, convex-function]
 - id: gradient-descent
   term:
     en: gradient descent
+    vi: hạ gradient
   forms:
     en: [method of steepest descent]
+    vi: [phương pháp hạ gradient, phương pháp đường dốc nhất]
   home: N2/07-extrema/07-ext-convex
   prerequisites: [gradient, directional-derivative]
 # N2 Multivariable Calculus, Chapter 14
