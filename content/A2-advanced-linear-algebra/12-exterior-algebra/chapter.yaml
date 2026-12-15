@@ -1,5 +1,5 @@
 title: Multilinear and exterior algebra
 budget: 26
-concepts: [multilinear-map, alternating-map, exterior-power, wedge-product, exterior-algebra, decomposable-k-vector, plucker-coordinates, hodge-star, symmetric-power]
+concepts: [multilinear-map, alternating-map, exterior-power, exterior-product, exterior-algebra, decomposable-k-vector, plucker-coordinates, hodge-star, symmetric-power]
 figures: [a2-wedge-opening, a2-wedge-projections, a2-wedge-subsets, a2-wedge-det-volume, a2-wedge-compound, a2-wedge-dependent, a2-wedge-same-plane, a2-wedge-gram, a2-wedge-hodge, a2-wedge-symmetric]
 sources: [grassmann1844, plucker1865, roman2008, lang2002, halmos1958, harris1992, flanders1963, spivak1965]

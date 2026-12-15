@@ -1591,9 +1591,9 @@
   home: A2/12-exterior-algebra/02-wedge-powers
   prerequisites: [alternating-map, tensor-product]
   mathlib: exteriorPower
-- id: wedge-product
+- id: exterior-product
   term:
-    en: wedge product
+    en: exterior product
     vi: tích ngoài
   home: A2/12-exterior-algebra/04-wedge-algebra
   prerequisites: [exterior-power]
@@ -1603,7 +1603,7 @@
     en: exterior algebra
     vi: đại số ngoài
   home: A2/12-exterior-algebra/04-wedge-algebra
-  prerequisites: [wedge-product]
+  prerequisites: [exterior-product]
   mathlib: ExteriorAlgebra
 - id: decomposable-k-vector
   term:

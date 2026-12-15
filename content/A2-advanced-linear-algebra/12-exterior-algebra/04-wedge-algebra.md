@@ -14,8 +14,8 @@ for all $v_1, \dots, v_k, w_1, \dots, w_l \in V$. For $k = 0$ or $l = 0$ it is t
 Fix $w_1, \dots, w_l$. The map $(v_1, \dots, v_k) \mapsto v_1 \wedge \dots \wedge v_k \wedge w_1 \wedge \dots \wedge w_l$ is $k$-linear and alternating, so @def:wedge-exterior-power gives a linear map $L_w : \Lambda^k V \to \Lambda^{k+l} V$ with this value on wedges. Now fix $\alpha \in \Lambda^k V$ and consider $(w_1, \dots, w_l) \mapsto L_w(\alpha)$. If $\alpha$ is a wedge, this map is $l$-linear and alternating, for the same reason. Every $\alpha$ is a sum of multiples of wedges, and $L_w(\alpha)$ is linear in $\alpha$, so the map is $l$-linear and alternating for every $\alpha$. The universal property gives a linear map $M_\alpha$ on $\Lambda^l V$, and we set $\alpha \wedge \beta = M_\alpha(\beta)$. It is linear in $\beta$ by construction and linear in $\alpha$ because each $L_w$ is. The wedges span $\Lambda^k V$ and $\Lambda^l V$, so a bilinear map is fixed by its values on pairs of wedges, and the map is unique.
 :::
 
-::: definition def:wedge-product (Wedge product)
-The map of @prop:wedge-product-exists is the **wedge product** of a $k$-vector and an $l$-vector.
+::: definition def:wedge-exterior-product (Exterior product)
+The map of @prop:wedge-product-exists is the **exterior product**, or wedge product, of a $k$-vector and an $l$-vector.
 :::
 
 ::: proposition prop:wedge-product-rules (Rules of the wedge product)
@@ -101,7 +101,7 @@ because the other two terms have a repeated vector and $e_3 \wedge e_4$ commutes
 ::: definition def:wedge-exterior-algebra (Exterior algebra)
 Let $V$ be a vector space of dimension $n$. The **exterior algebra** of $V$ is the direct sum
 $$ \Lambda V = \Lambda^0 V \oplus \Lambda^1 V \oplus \dots \oplus \Lambda^n V $$
-with the product that extends the wedge product of @def:wedge-product by bilinearity: $(\sum_k \alpha_k) \wedge (\sum_l \beta_l) = \sum_{k, l} \alpha_k \wedge \beta_l$, where $\alpha_k \wedge \beta_l = 0$ when $k + l > n$. An element of $\Lambda^k V$ is homogeneous of degree $k$.
+with the product that extends the wedge product of @def:wedge-exterior-product by bilinearity: $(\sum_k \alpha_k) \wedge (\sum_l \beta_l) = \sum_{k, l} \alpha_k \wedge \beta_l$, where $\alpha_k \wedge \beta_l = 0$ when $k + l > n$. An element of $\Lambda^k V$ is homogeneous of degree $k$.
 :::
 
 By @prop:wedge-product-rules the product on $\Lambda V$ is associative and bilinear, and $1 \in \Lambda^0 V$ is a unit. So $\Lambda V$ is an associative algebra over $F$ with unit, like the polynomials or the $n \times n$ matrices. By @thm:wedge-basis its dimension is $\sum_k \binom{n}{k} = 2^n$, and the $2^n$ elements $e_S$ form a basis, one for each subset of $\{1, \dots, n\}$, as in @fig:wedge-subsets. The product of two basis elements is 0 or $\pm$ a basis element, as for the matrix units $E_{ij}$. The algebra is not commutative, but the elements of even degree commute with everything, by part 2.
