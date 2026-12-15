@@ -1,13 +1,13 @@
 ---
 title: Tóm tắt
 source: content/P1-probability/05-discrete-distributions/summary.md
-source_hash: "b1c5a348"
+source_hash: "f2c8d743"
 translator: agent
 reviewed_by: ""
 ---
 
 - Một biến Bernoulli nhận giá trị 1 với xác suất $p$ và 0 trong trường hợp còn lại. Số lần thành công trong $n$ phép thử độc lập có phân phối $\operatorname{Bin}(n, p)$, với kỳ vọng $np$ và phương sai $np(1-p)$ (@def:binomial, @thm:binomial-mean-variance). Các xác suất nhị thức tăng đến $\lfloor (n+1)p \rfloor$ rồi giảm (@prop:dl-binomial-mode).
-- Số thứ tự của phép thử có lần thành công đầu tiên có phân phối $\operatorname{Geom}(p)$, với $\mathbb{P}(N > n) = (1-p)^n$, kỳ vọng $1/p$ và phương sai $(1-p)/p^2$ (@def:geometric, @prop:dl-geometric-mean-variance). Nó không nhớ, và đó là phân phối không nhớ duy nhất trên $\{1, 2, \ldots\}$ (@thm:geometric-memoryless, @exr:dl-memoryless-characterization).
+- Số thứ tự $T$ của phép thử có lần thành công đầu tiên có phân phối $\operatorname{Geom}(p)$, với $\mathbb{P}(T > n) = (1-p)^n$, kỳ vọng $1/p$ và phương sai $(1-p)/p^2$ (@def:geometric, @prop:dl-geometric-mean-variance). Nó không nhớ, và đó là phân phối không nhớ duy nhất trên $\{1, 2, \ldots\}$ (@thm:geometric-memoryless, @exr:dl-memoryless-characterization).
 - Số thứ tự của phép thử có lần thành công thứ $r$ có phân phối $\operatorname{NegBin}(r, p)$, là tổng của $r$ khoảng chờ hình học độc lập, với kỳ vọng $r/p$ (@def:negative-binomial, @prop:dl-negative-binomial-sum).
 - Các lần rút không hoàn lại cho phân phối $\operatorname{Hyp}(N, K, n)$. Kỳ vọng của nó là $np$ với $p = K/N$, như khi rút có hoàn lại, và phương sai của nó nhỏ hơn theo thừa số $\frac{N-n}{N-1}$ (@def:hypergeometric, @prop:dl-hypergeometric-mean-variance). Với một cái bình lớn, nó gần với phân phối nhị thức (@prop:hypergeometric-binomial-limit).
 - $\operatorname{Poisson}(\lambda)$ có $\mathbb{P}(X = k) = e^{-\lambda} \lambda^k / k!$, và kỳ vọng lẫn phương sai của nó đều bằng $\lambda$ (@def:poisson, @thm:poisson-mean-variance).
