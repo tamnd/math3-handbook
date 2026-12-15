@@ -1,0 +1,20 @@
+code: S18
+title: Exponentials and Logarithms
+slug: exponentials-and-logarithms
+level: high
+grades: [10, 11]
+budget: 280
+prerequisites: [S17]
+lean_lib: S18
+chapters:
+  - 01-doubling
+  - 02-fractional-exponents
+  - 03-real-exponents
+  - 04-exponential-functions
+  - 05-compound-interest
+  - 06-number-e
+  - 07-logarithms
+  - 08-laws-of-logarithms
+  - 09-exponential-equations
+  - 10-half-lives
+  - 11-log-scales

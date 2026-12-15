@@ -4915,3 +4915,320 @@
     en: [geometric means]
   home: S17/12-sign-charts/05-sgn-uses
   prerequisites: [surd]
+# S18 Exponentials and Logarithms
+# S18 Chapter 1
+- id: growth-factor
+  term:
+    en: growth factor
+    vi: hệ số tăng
+  forms:
+    en: [growth factors]
+  home: S18/01-doubling/02-dbl-growth-factor
+  prerequisites: [multiplier, power]
+- id: initial-value
+  term:
+    en: initial value
+    vi: giá trị ban đầu
+  forms:
+    en: [initial values, starting value]
+  home: S18/01-doubling/02-dbl-growth-factor
+  prerequisites: [growth-factor]
+- id: exponential-growth
+  term:
+    en: exponential growth
+    vi: tăng trưởng theo hàm mũ
+  forms:
+    en: [grows exponentially]
+  home: S18/01-doubling/02-dbl-growth-factor
+  prerequisites: [growth-factor, initial-value]
+- id: decay-factor
+  term:
+    en: decay factor
+    vi: hệ số giảm
+  forms:
+    en: [decay factors]
+  home: S18/01-doubling/03-dbl-halving
+  prerequisites: [growth-factor]
+- id: exponential-decay
+  term:
+    en: exponential decay
+    vi: suy giảm theo hàm mũ
+  forms:
+    en: [decays exponentially]
+  home: S18/01-doubling/03-dbl-halving
+  prerequisites: [decay-factor, initial-value]
+# S18 Chapter 2
+- id: cube-root
+  term:
+    en: cube root
+    vi: căn bậc ba
+  forms:
+    en: [cube roots]
+  home: S18/02-fractional-exponents/01-rtx-cube-roots
+  prerequisites: [power]
+- id: nth-root
+  term:
+    en: n-th root
+    vi: căn bậc n
+  forms:
+    en: [n-th roots, nth root, nth roots]
+  home: S18/02-fractional-exponents/02-rtx-nth-roots
+  prerequisites: [cube-root, surd]
+- id: index-of-root
+  term:
+    en: index of a root
+    vi: chỉ số căn
+  forms:
+    en: [index of the root]
+  home: S18/02-fractional-exponents/02-rtx-nth-roots
+  prerequisites: [nth-root]
+- id: radical
+  term:
+    en: radical
+    vi: căn thức
+  forms:
+    en: [radicals]
+  home: S18/02-fractional-exponents/02-rtx-nth-roots
+  prerequisites: [nth-root]
+- id: rational-exponent
+  term:
+    en: rational exponent
+    vi: số mũ hữu tỉ
+  forms:
+    en: [rational exponents, fractional exponent, fractional exponents]
+  home: S18/02-fractional-exponents/04-rtx-unit-fractions
+  prerequisites: [nth-root, laws-of-exponents]
+  mathlib: Real.rpow
+# S18 Chapter 3
+- id: real-exponent
+  term:
+    en: real exponent
+    vi: số mũ thực
+  forms:
+    en: [real exponents]
+  home: S18/03-real-exponents/02-rexp-squeeze
+  prerequisites: [rational-exponent]
+  mathlib: Real.rpow
+# S18 Chapter 4
+- id: exp-function
+  term:
+    en: exponential function
+    vi: hàm số mũ
+  forms:
+    en: [exponential functions]
+  home: S18/04-exponential-functions/01-expf-definition
+  prerequisites: [real-exponent, function-graph]
+  mathlib: Real.rpow
+- id: exponential-model
+  term:
+    en: exponential model
+    vi: mô hình hàm mũ
+  forms:
+    en: [exponential models]
+  home: S18/04-exponential-functions/04-expf-two-points
+  prerequisites: [exp-function, initial-value, growth-factor]
+# S18 Chapter 5
+- id: compounding-period
+  term:
+    en: compounding period
+    vi: kỳ ghép lãi
+  forms:
+    en: [compounding periods]
+  home: S18/05-compound-interest/02-cmpd-periods
+  prerequisites: [compound-interest, interest-rate]
+- id: effective-rate
+  term:
+    en: effective annual rate
+    vi: lãi suất thực tế hằng năm
+  forms:
+    en: [effective rate, effective rates]
+  home: S18/05-compound-interest/03-cmpd-effective
+  prerequisites: [compounding-period]
+- id: depreciation
+  term:
+    en: depreciation
+    vi: khấu hao
+  forms:
+    en: []
+  home: S18/05-compound-interest/05-cmpd-depreciation
+  prerequisites: [percent-decrease, exponential-decay]
+# S18 Chapter 6
+- id: number-e
+  term:
+    en: number e
+    vi: số e
+  forms:
+    en: [the number e]
+  home: S18/06-number-e/02-enum-limit
+  prerequisites: [compounding-period]
+  mathlib: Real.exp
+- id: continuous-compounding
+  term:
+    en: continuous compounding
+    vi: ghép lãi liên tục
+  forms:
+    en: [compounded continuously]
+  home: S18/06-number-e/03-enum-continuous
+  prerequisites: [number-e, compounding-period]
+- id: natural-exponential
+  term:
+    en: natural exponential function
+    vi: hàm mũ tự nhiên
+  forms:
+    en: [natural exponential]
+  home: S18/06-number-e/04-enum-natural-exp
+  prerequisites: [number-e, exp-function]
+  mathlib: Real.exp
+# S18 Chapter 7
+- id: logarithm
+  term:
+    en: logarithm
+    vi: lôgarit
+  forms:
+    en: [logarithms]
+  home: S18/07-logarithms/02-logd-definition
+  prerequisites: [exp-function, one-to-one-function]
+  mathlib: Real.logb
+- id: log-base
+  term:
+    en: base of a logarithm
+    vi: cơ số của lôgarit
+  forms:
+    en: []
+  home: S18/07-logarithms/02-logd-definition
+  prerequisites: [logarithm]
+- id: common-logarithm
+  term:
+    en: common logarithm
+    vi: lôgarit thập phân
+  forms:
+    en: [common logarithms, common log]
+  home: S18/07-logarithms/03-logd-common-natural
+  prerequisites: [logarithm]
+- id: natural-log
+  term:
+    en: natural logarithm
+    vi: lôgarit tự nhiên
+  forms:
+    en: [natural logarithms, natural log]
+  home: S18/07-logarithms/03-logd-common-natural
+  prerequisites: [logarithm, number-e]
+  mathlib: Real.log
+- id: log-function
+  term:
+    en: logarithmic function
+    vi: hàm số lôgarit
+  forms:
+    en: [logarithmic functions]
+  home: S18/07-logarithms/04-logd-graphs
+  prerequisites: [logarithm, inverse-of-function, vertical-asymptote]
+  mathlib: Real.logb
+# S18 Chapter 8
+- id: laws-of-logarithms
+  term:
+    en: laws of logarithms
+    vi: các quy tắc lôgarit
+  forms:
+    en: [law of logarithms]
+  home: S18/08-laws-of-logarithms/02-logl-quotient-power
+  prerequisites: [logarithm, laws-of-exponents]
+  mathlib: Real.log_mul
+- id: change-of-base
+  term:
+    en: change of base
+    vi: đổi cơ số
+  forms:
+    en: [change-of-base formula]
+  home: S18/08-laws-of-logarithms/03-logl-change-base
+  prerequisites: [laws-of-logarithms]
+# S18 Chapter 9
+- id: exponential-equation
+  term:
+    en: exponential equation
+    vi: phương trình mũ
+  forms:
+    en: [exponential equations]
+  home: S18/09-exponential-equations/01-xeq-same-base
+  prerequisites: [exp-function]
+- id: logarithmic-equation
+  term:
+    en: logarithmic equation
+    vi: phương trình lôgarit
+  forms:
+    en: [logarithmic equations]
+  home: S18/09-exponential-equations/04-xeq-log-equations
+  prerequisites: [logarithm, laws-of-logarithms]
+# S18 Chapter 10
+- id: doubling-time
+  term:
+    en: doubling time
+    vi: thời gian nhân đôi
+  forms:
+    en: [doubling times]
+  home: S18/10-half-lives/01-hlf-doubling-time
+  prerequisites: [exponential-growth, logarithm]
+- id: half-life
+  term:
+    en: half-life
+    vi: chu kỳ bán rã
+  forms:
+    en: [half-lives]
+  home: S18/10-half-lives/02-hlf-half-life
+  prerequisites: [exponential-decay, logarithm]
+- id: rule-of-seventy
+  term:
+    en: rule of 70
+    vi: quy tắc 70
+  forms:
+    en: [rule of seventy]
+  home: S18/10-half-lives/03-hlf-rule-of-70
+  prerequisites: [doubling-time, natural-log]
+- id: semi-log-graph
+  term:
+    en: semi-log graph
+    vi: đồ thị nửa lôgarit
+  forms:
+    en: [semi-log graphs, semi-log paper]
+  home: S18/10-half-lives/05-hlf-semi-log
+  prerequisites: [exp-function, common-logarithm]
+# S18 Chapter 11
+- id: order-of-magnitude
+  term:
+    en: order of magnitude
+    vi: bậc độ lớn
+  forms:
+    en: [orders of magnitude]
+  home: S18/11-log-scales/01-lsc-orders
+  prerequisites: [scientific-notation, common-logarithm]
+- id: logarithmic-scale
+  term:
+    en: logarithmic scale
+    vi: thang lôgarit
+  forms:
+    en: [logarithmic scales, log scale]
+  home: S18/11-log-scales/01-lsc-orders
+  prerequisites: [common-logarithm, number-line]
+- id: decibel
+  term:
+    en: decibel
+    vi: đêxiben
+  forms:
+    en: [decibels, dB]
+  home: S18/11-log-scales/02-lsc-decibels
+  prerequisites: [logarithmic-scale]
+- id: ph-value
+  term:
+    en: pH
+    vi: độ pH
+  forms:
+    en: [pH value]
+  home: S18/11-log-scales/03-lsc-ph
+  prerequisites: [logarithmic-scale]
+- id: earthquake-magnitude
+  term:
+    en: magnitude of an earthquake
+    vi: độ lớn động đất
+  forms:
+    en: [earthquake magnitude, Richter magnitude]
+  home: S18/11-log-scales/04-lsc-earthquakes
+  prerequisites: [logarithmic-scale]

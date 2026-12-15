@@ -617,6 +617,19 @@ symbols:
     concept: reduced-discriminant
     volume: S15
 
+  # S18 Exponentials and Logarithms
+  - latex: '\log_{.} .'
+    meaning: the logarithm of x to the base b, the exponent y with b^y = x, for b > 0, b != 1 and x > 0
+    concept: logarithm
+    volume: S18
+  - latex: '\log .'
+    meaning: the common logarithm, the logarithm to the base 10
+    concept: common-logarithm
+    volume: S18
+  - latex: '\mathrm{dB}'
+    meaning: decibel, the unit of a sound level, 10 log of a ratio of intensities
+    concept: decibel
+    volume: S18
   # F1 Proofs
   - latex: '\bigcup_{.} .'
     meaning: the union of an indexed family of sets
