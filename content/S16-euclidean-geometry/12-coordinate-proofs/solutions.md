@@ -20,6 +20,7 @@ title: Solutions
 1. A rectangle is fixed by two adjacent sides once the axes are chosen, so it needs 2 letters, for example $A = (0, 0)$, $B = (a, 0)$, $C = (a, c)$, $D = (0, c)$. A square needs 1 letter.
 2. The placement has only 2 letters, and it has a right angle at $A$. So the student has proved the fact only for rectangles.
 3. By @eq:cop-median, $AD^2 = \frac{2 \cdot 16 + 2 \cdot 36 - 64}{4} = 10$, so $AD = \sqrt{10} \approx 3.16$.
+4. $p = 4$, $q = 1$, $u = 1$, $v = 3$, so the area is $\frac12 |12 - 1| = \frac{11}{2}$.
 :::
 
 ::: answer chk:cop-centres
@@ -124,6 +125,12 @@ Here $a = 4$, $b = -2$ and $c = 6$. So $H = \left( 0, \frac{12}{4} \right) = (0,
 
 ::: solution exr:cop-trapezoid-midsegment
 Put $A = (0, 0)$, $B = (2a, 0)$, $D = (2c, 2h)$ and $C = (2b, 2h)$, with $a > 0$, $h \ne 0$ and $b > c$. Then $DC$ is horizontal, so $DC \parallel AB$. The midpoints are $M = (c, h)$ and $N = (a + b, h)$. So $MN$ is horizontal and parallel to $AB$, and $MN = a + b - c = \frac12 (2a + (2b - 2c)) = \frac12 (AB + DC)$. The placement has 4 letters: 4 points need $2 \cdot 4 - 3 = 5$, and the condition $AB \parallel DC$ removes one.
+:::
+
+::: solution exr:cop-shoelace
+(a) $p = 5$, $q = 2$, $u = 2$, $v = 7$, so the area is $\frac12 |35 - 4| = \frac{31}{2}$.
+
+(b) The four numbers $x_i y_{i+1} - x_{i+1} y_i$ are $2 - 7 = -5$, $42 - 12 = 30$, $30 - 12 = 18$ and $2 - 5 = -3$. Their sum is 40, so the area is 20.
 :::
 
 ::: solution exr:cop-thales-converse

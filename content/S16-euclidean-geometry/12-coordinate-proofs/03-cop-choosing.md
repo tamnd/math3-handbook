@@ -98,8 +98,28 @@ $$ AD^2 = \frac{2b^2 + 2c^2 - a^2}{4} . $$ {#eq:cop-median}
 A triangle has the sides $AB = 5$, $AC = 7$ and $BC = 6$. By @eq:cop-median, the median from $A$ has $AD^2 = \frac{50 + 98 - 36}{4} = 28$, so $AD = 2\sqrt7 \approx 5.29$.
 :::
 
+## Area from coordinates
+
+This part uses the formula $\frac12 \cdot \text{base} \cdot \text{height}$ for the area of a triangle, which Chapter 10 proves from the axiom of area.
+
+::: proposition prop:cop-triangle-area (The area of a triangle from its vertices)
+Let $A = (x_A, y_A)$, $B = (x_B, y_B)$ and $C = (x_C, y_C)$ be the vertices of a triangle. Write $p = x_B - x_A$, $q = y_B - y_A$, $u = x_C - x_A$ and $v = y_C - y_A$. Then
+$$ \operatorname{area}(ABC) = \tfrac12\,|pv - qu| . $$ {#eq:cop-triangle-area}
+:::
+
+::: proof
+The line $AB$ has the equation $qx - py = q x_A - p y_A$. The point $A$ satisfies it, and so does $B$, because $q(x_A + p) - p(y_A + q) = q x_A - p y_A$. By @exr:cop-distance-line (b), the height from $C$ is
+$$ h = \frac{|q x_C - p y_C - q x_A + p y_A|}{\sqrt{p^2 + q^2}} = \frac{|qu - pv|}{\sqrt{p^2 + q^2}} , $$
+and the base is $AB = \sqrt{p^2 + q^2}$. So the area is $\frac12 \cdot AB \cdot h = \frac12 |pv - qu|$.
+:::
+
+If we multiply out $pv - qu$, we get
+$$ (x_A y_B - x_B y_A) + (x_B y_C - x_C y_B) + (x_C y_A - x_A y_C) . $$
+The same pattern gives the area of a polygon $P_1 P_2 \dots P_n$ whose sides do not cross: it is $\frac12$ of the absolute value of the sum of the numbers $x_i y_{i+1} - x_{i+1} y_i$, where $P_{n+1}$ means $P_1$. This is the shoelace formula. We do not prove it here for $n > 3$; @exr:cop-shoelace checks it on an example of Chapter 10.
+
 ::: check chk:cop-choosing
 1. How many letters does a placement of a general rectangle need? Of a square?
 2. A student proves a fact about all parallelograms with $A = (0, 0)$, $B = (a, 0)$, $C = (a, c)$ and $D = (0, c)$. What has the student proved?
 3. A triangle has the sides $AB = 4$, $AC = 6$ and $BC = 8$. Find the length of the median from $A$.
+4. Find the area of the triangle with the vertices $(1, 1)$, $(5, 2)$ and $(2, 4)$.
 :::

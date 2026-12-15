@@ -94,6 +94,12 @@ Let $E$ be the enlargement $(x, y) \mapsto (3x, 3y)$ of @prop:cop-enlargement.
 A trapezoid $ABCD$ has $AB \parallel DC$. Let $M$ and $N$ be the midpoints of $AD$ and $BC$. Prove with coordinates that $MN \parallel AB$ and $MN = \frac12 (AB + DC)$. How many letters does your placement need?
 :::
 
+::: exercise exr:cop-shoelace {level=2}
+(a) Use @eq:cop-triangle-area to find the area of the triangle with the vertices $(2, 1)$, $(7, 3)$ and $(4, 8)$.
+
+(b) Use the shoelace formula of @sec:cop-choosing to find the area of the quadrilateral with the vertices $(1, 1)$, $(7, 2)$, $(6, 6)$ and $(2, 5)$, in this order. Chapter 10 found this area by cutting a rectangle; compare.
+:::
+
 ::: exercise exr:cop-thales-converse {level=2}
 Prove @cor:cir-semicircle (b) with coordinates. Let $A = (-r, 0)$ and $B = (r, 0)$, and let $P$ be a point with $\angle APB = 90^\circ$. Show that $P$ is on the circle $x^2 + y^2 = r^2$.
 :::

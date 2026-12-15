@@ -37,6 +37,8 @@ Put $y = x + 1$ into the equation of the circle: $x^2 + (x + 1)^2 = 25$, so $2x^
 
 A quadratic equation has two, one or no real roots, as its discriminant is positive, zero or negative. Each root gives one common point. So a line meets a circle at two points, at one point or not at all. Chapter 8 found the same three cases from the distance $d$ of the centre to the line (@prop:cir-line-distance). In coordinates the case of a tangent is the case of a discriminant equal to 0. @exr:cop-line-circle uses this to find the tangents in a family of lines.
 
+Two circles lead to the same work. Take the circles $x^2 + y^2 = 25$ and $(x - 6)^2 + y^2 = 25$. If we subtract the second equation from the first, the squares $x^2$ and $y^2$ cancel, and $12x - 36 = 0$ is left. So each common point is on the line $x = 3$, and then $y^2 = 16$: the circles meet at $(3, 4)$ and $(3, -4)$. In general, the difference of two equations of circles with different centres is the equation of a line, so the common points of two circles are the common points of a circle and a line. They come from one quadratic equation, and their coordinates need at most square roots. Chapter 11 uses this fact in its sketch of the lengths that a ruler and a compass can construct.
+
 ## The tangent at a point
 
 ::: proposition prop:cop-tangent (The tangent at a point of a circle)
