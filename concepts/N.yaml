@@ -575,3 +575,52 @@
     en: mesh
   home: N1/10-riemann-integral/07-ri-riemann-sums
   prerequisites: [interval-partition]
+# N1 Calculus, Chapter 14
+- id: pointwise-convergence
+  term:
+    en: pointwise convergence
+    vi: hội tụ điểm
+  forms:
+    en: [converges pointwise, converge pointwise, pointwise limit]
+    vi: [hội tụ từng điểm]
+  home: N1/14-function-series/01-fs-pointwise
+  prerequisites: [limit-of-sequence, function]
+- id: uniform-convergence
+  term:
+    en: uniform convergence
+    vi: hội tụ đều
+  forms:
+    en: [converges uniformly, converge uniformly, uniform limit]
+  home: N1/14-function-series/02-fs-uniform
+  prerequisites: [pointwise-convergence]
+  mathlib: TendstoUniformlyOn
+- id: uniform-norm
+  term:
+    en: uniform norm
+    vi: chuẩn đều
+  forms:
+    en: [sup norm, supremum norm]
+  home: N1/14-function-series/02-fs-uniform
+  prerequisites: [supremum, function]
+- id: series-of-functions
+  term:
+    en: series of functions
+    vi: chuỗi hàm
+  home: N1/14-function-series/05-fs-m-test
+  prerequisites: [series, partial-sum, pointwise-convergence]
+- id: takagi-function
+  term:
+    en: Takagi's function
+    vi: hàm Takagi
+  forms:
+    en: [Takagi function, blancmange function]
+  home: N1/14-function-series/06-fs-nowhere-differentiable
+  prerequisites: [series-of-functions, continuity]
+- id: bernstein-polynomial
+  term:
+    en: Bernstein polynomial
+    vi: đa thức Bernstein
+  forms:
+    en: [Bernstein polynomials]
+  home: N1/14-function-series/07-fs-approximation
+  prerequisites: [function, continuity]

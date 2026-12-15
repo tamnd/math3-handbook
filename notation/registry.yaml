@@ -765,3 +765,16 @@ symbols:
   - latex: '\deg(.)'
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
+  # N1 Calculus, Chapter 14
+  - latex: '\lVert . \rVert_{.}'
+    meaning: the uniform norm of a bounded function g on a set D, as \lVert g \rVert_D, the supremum of |g(x)| over x in D
+    concept: uniform-norm
+    volume: N1
+  - latex: 'B_{.} .'
+    meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
+    concept: bernstein-polynomial
+    volume: N1
+  - latex: 'b_{., .}'
+    meaning: the Bernstein basis polynomial \binom{n}{k} x^k (1 - x)^{n-k}, as b_{n,k}
+    concept: bernstein-polynomial
+    volume: N1

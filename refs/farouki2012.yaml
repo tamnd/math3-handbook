@@ -1,0 +1,12 @@
+key: farouki2012
+type: article
+authors: [Rida T. Farouki]
+title: "The Bernstein polynomial basis: a centennial retrospective"
+journal: Computer Aided Geometric Design
+volume: 29
+number: 6
+year: 2012
+pages: 379-419
+doi: 10.1016/j.cagd.2012.03.001
+open: false
+note: A survey of the Bernstein basis from Bernstein's proof of 1912 to its use in the design of curves and surfaces, with de Casteljau's algorithm of 1959 and its numerical stability.

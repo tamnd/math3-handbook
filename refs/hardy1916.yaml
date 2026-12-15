@@ -1,0 +1,12 @@
+key: hardy1916
+type: article
+authors: [G. H. Hardy]
+title: "Weierstrass's non-differentiable function"
+journal: Transactions of the American Mathematical Society
+volume: 17
+number: 3
+year: 1916
+pages: 301-325
+doi: 10.1090/S0002-9947-1916-1501044-1
+open: true
+note: Proves that the function of Weierstrass has no finite derivative at any point under a weaker condition on its two constants than the one of Weierstrass.

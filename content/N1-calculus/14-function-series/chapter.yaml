@@ -1,0 +1,5 @@
+title: Sequences and series of functions
+budget: 28
+concepts: [pointwise-convergence, uniform-convergence, uniform-norm, series-of-functions, takagi-function, bernstein-polynomial]
+figures: [n1-xn-pointwise, n1-moving-bump, n1-uniform-band, n1-dini, n1-uniform-not-derivative, n1-m-test, n1-blancmange, n1-weierstrass-function, n1-bernstein]
+sources: [rudin1976, abbott2015, spivak2008, pinkus2000, farouki2012, hardy1916, duboisreymond1875, allaart2012, bradley2009, oconnor1998w, oconnor2000u]
