@@ -1,0 +1,19 @@
+code: S13
+title: Data and Chance
+slug: data-and-chance
+level: middle
+grades: [6, 7, 8]
+budget: 240
+prerequisites: [S9]
+lean_lib: S13
+chapters:
+  - 01-asking-questions
+  - 02-dot-plots-histograms
+  - 03-mean-median-mode
+  - 04-range-quartiles
+  - 05-box-plots
+  - 06-samples
+  - 07-probability
+  - 08-experiments
+  - 09-trees-tables
+  - 10-fair-games
