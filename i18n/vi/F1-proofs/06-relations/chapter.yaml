@@ -1,0 +1,9 @@
+title: Quan hệ, quan hệ tương đương và thứ tự
+budget: 28
+concepts: [relation, reflexive, symmetric-relation, antisymmetric, transitive, equivalence-relation, equivalence-class, partition, quotient-set, partial-order, total-order, hasse-diagram, maximal-element, greatest-element, upper-bound, lower-bound, least-upper-bound, greatest-lower-bound]
+figures: [f1-clock-mod-12, f1-relation-grid, f1-relation-digraph, f1-relation-properties, f1-equivalence-classes, f1-int-from-pairs, f1-hasse-divisors-12, f1-hasse-subsets, f1-upper-bounds]
+sources: [velleman2019, hammack2018, halmos1960, szpilrajn1930, mathlib2026]
+source: content/F1-proofs/06-relations/chapter.yaml
+source_hash: "1beff68f"
+translator: agent
+reviewed_by: ""
