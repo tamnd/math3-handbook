@@ -1,0 +1,9 @@
+title: "Phần của một phần: nhân phân số"
+budget: 19
+concepts: []
+figures: [s5-mul-opening, s5-mul-half-of-half, s5-mul-half-of-third, s5-mul-unit-grid, s5-mul-area-steps, s5-mul-two-orders, s5-mul-ribbon, s5-mul-simplify-area, s5-mul-mixed-area, s5-mul-mixed-error, s5-mul-whole-mixed, s5-mul-scaling, s5-mul-game-cards, s5-mul-practice-areas]
+sources: [wu2011, vandewalle2019, oconnor1997]
+source: content/S5-fractions/09-multiplying/chapter.yaml
+source_hash: "57ac34f3"
+translator: agent
+reviewed_by: ""
