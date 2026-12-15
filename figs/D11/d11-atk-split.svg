@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.75pt" height="67.84pt" viewBox="0 0 307.75 67.84">
 <!-- figure d11-atk-split from figs/D11/d11-atk-split.py, function split_fig; fig:atk-split -->
-<metadata id="m3-figure">{"name": "d11-atk-split", "source": "figs/D11/d11-atk-split.py", "function": "split_fig", "labels": ["fig:atk-split"], "sha256": "b5da9fd9ab294ed2df1b12eeb5b2d51686ddb8cd282eab42b58c2dd9d71c970a", "alt": "Two rows of numbered cells. The first row has 1 to 8; the cells 1, 4, 5 and 8 are tinted. The second row has 1 to 11; the cells 1, 2, 4, 7, 8 and 11 are tinted. At the end of each row the two sums are written: 18 = 18 and 33 = 33."}</metadata>
+<metadata id="m3-figure">{"name": "d11-atk-split", "source": "figs/D11/d11-atk-split.py", "function": "split_fig", "labels": ["fig:atk-split"], "sha256": "f3fe967906d1e29c635e86b54b0edf00ea6330565f4104f71356a911663df56e", "alt": "Two rows of numbered cells. The first row has 1 to 8; the cells 1, 4, 5 and 8 are tinted. The second row has 1 to 11; the cells 1, 2, 4, 7, 8 and 11 are tinted. At the end of each row the two sums are written: 18 = 18 and 33 = 33."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

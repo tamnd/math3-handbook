@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.32pt" height="111.58pt" viewBox="0 0 336.32 111.58">
 <!-- figure d11-tile-knight from figs/D11/d11-tile-knight.py, function knight; fig:tile-knight -->
-<metadata id="m3-figure">{"name": "d11-tile-knight", "source": "figs/D11/d11-tile-knight.py", "function": "knight", "labels": ["fig:tile-knight"], "sha256": "c99d57cb5b42b40c22b1391c2869d8ef5c21a606c2b70f82435ddf877d5ee4ca", "alt": "Two boards of four rows and six columns. Left: a chessboard pattern, a knight square marked, and arrows to its six knight moves, all on squares of the other colour. Right: the top and bottom rows shaded and the two middle rows white; a knight square on the bottom row is marked, and its three knight moves all end in the middle rows."}</metadata>
+<metadata id="m3-figure">{"name": "d11-tile-knight", "source": "figs/D11/d11-tile-knight.py", "function": "knight", "labels": ["fig:tile-knight"], "sha256": "f3ead9fbf8cb6e5b5daec9055994f9714c39fef0a6f524eb6cb38781a7ffb9db", "alt": "Two boards of four rows and six columns. Left: a chessboard pattern, a knight square marked, and arrows to its six knight moves, all on squares of the other colour. Right: the top and bottom rows shaded and the two middle rows white; a knight square on the bottom row is marked, and its three knight moves all end in the middle rows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

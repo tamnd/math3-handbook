@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.22pt" height="126.23pt" viewBox="0 0 297.22 126.23">
 <!-- figure f1-number-towers from figs/F1/f1-number-towers.py, function towers; fig:number-towers -->
-<metadata id="m3-figure">{"name": "f1-number-towers", "source": "figs/F1/f1-number-towers.py", "function": "towers", "labels": ["fig:number-towers"], "sha256": "7a127b821e4840d1141862dcbbd85e51fe2955954f021225716529fd8c7c6b7c", "alt": "Four nested boxes. The inner box is N with 0, 1, 2, 3 and dots. Around it is Z, with -1 and -7 and the words subtraction. Around that is Q, with 1/2 and -2/3 and the word division. The outer box is R, with the square root of 2 and pi and the words least upper bounds."}</metadata>
+<metadata id="m3-figure">{"name": "f1-number-towers", "source": "figs/F1/f1-number-towers.py", "function": "towers", "labels": ["fig:number-towers"], "sha256": "9471b8cff65b9d60b97a40144029f2e8b942890502391b684171afc6dac934d0", "alt": "Four nested boxes. The inner box is N with 0, 1, 2, 3 and dots. Around it is Z, with -1 and -7 and the words subtraction. Around that is Q, with 1/2 and -2/3 and the word division. The outer box is R, with the square root of 2 and pi and the words least upper bounds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

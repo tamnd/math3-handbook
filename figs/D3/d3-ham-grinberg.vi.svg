@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="134.84pt" height="127.39pt" viewBox="0 0 134.84 127.39">
 <!-- figure d3-ham-grinberg from figs/D3/d3-ham-grinberg.py, function grinberg; fig:ham-grinberg -->
-<metadata id="m3-figure">{"name": "d3-ham-grinberg", "source": "figs/D3/d3-ham-grinberg.py", "function": "grinberg", "labels": ["fig:ham-grinberg"], "sha256": "0fbbe49dcc9d7ccf542e3a578960010d11d1d9ae328270e97f59153ace80b1fd", "alt": "The pentagonal prism drawn flat: an outer pentagon, an inner pentagon and five spokes. A colored cycle runs around four sides of the outer pentagon, down a spoke, around four sides of the inner pentagon, and up another spoke. The four quadrilaterals inside the cycle are shaded in one color and labeled 4; the fifth quadrilateral and the inner pentagon are shaded in a second color and labeled 4 and 5; the outer face is labeled 5."}</metadata>
+<metadata id="m3-figure">{"name": "d3-ham-grinberg", "source": "figs/D3/d3-ham-grinberg.py", "function": "grinberg", "labels": ["fig:ham-grinberg"], "sha256": "16a83b0cf6d8e5960561d20abf69fcb650058a79c13017e862d033a30127869f", "alt": "The pentagonal prism drawn flat: an outer pentagon, an inner pentagon and five spokes. A colored cycle runs around four sides of the outer pentagon, down a spoke, around four sides of the inner pentagon, and up another spoke. The four quadrilaterals inside the cycle are shaded in one color and labeled 4; the fifth quadrilateral and the inner pentagon are shaded in a second color and labeled 4 and 5; the outer face is labeled 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

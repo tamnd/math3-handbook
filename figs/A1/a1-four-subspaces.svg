@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="191.61pt" viewBox="0 0 378.1 191.61">
 <!-- figure a1-four-subspaces from figs/A1/a1-four-subspaces.py, function four; fig:four-subspaces -->
-<metadata id="m3-figure">{"name": "a1-four-subspaces", "source": "figs/A1/a1-four-subspaces.py", "function": "four", "labels": ["fig:four-subspaces"], "sha256": "0b12d46db699cfcf0586bcd0919023a8927894ce8bb0e080eefac88053a166e1", "alt": "Two crosses of rectangles. On the left, in R^n, the row space of dimension r sits above the origin and the null space of dimension n - r sits below it, at a right angle. On the right, in R^m, the column space of dimension r sits above and the left null space of dimension m - r below. Arrows marked A and A transpose go across."}</metadata>
+<metadata id="m3-figure">{"name": "a1-four-subspaces", "source": "figs/A1/a1-four-subspaces.py", "function": "four", "labels": ["fig:four-subspaces"], "sha256": "d22821e5341e7dd21ce76a147d05d5843e8450462aa525310aa25a246787706b", "alt": "Two crosses of rectangles. On the left, in R^n, the row space of dimension r sits above the origin and the null space of dimension n - r sits below it, at a right angle. On the right, in R^m, the column space of dimension r sits above and the left null space of dimension m - r below. Arrows marked A and A transpose go across."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

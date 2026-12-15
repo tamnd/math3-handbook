@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.27pt" height="154.83pt" viewBox="0 0 302.27 154.83">
 <!-- figure a1-function-angle from figs/A1/a1-function-angle.py, function function_angle; fig:function-angle -->
-<metadata id="m3-figure">{"name": "a1-function-angle", "source": "figs/A1/a1-function-angle.py", "function": "function_angle", "labels": ["fig:function-angle"], "sha256": "391926d7ca89298d82650241db402a67ec19537fdbda585d4b816405395f53e3", "alt": "Two graphs over the interval from 0 to 1. On the left the constant 1 and the line x, with the triangle under the line shaded: its area 1/2 is the inner product. On the right the constant 1 and the line x minus 1/2; the shaded triangle below the axis cancels the one above it, so the inner product is 0."}</metadata>
+<metadata id="m3-figure">{"name": "a1-function-angle", "source": "figs/A1/a1-function-angle.py", "function": "function_angle", "labels": ["fig:function-angle"], "sha256": "5b8d73464fe10bef4886f97fb55d63b46849675b69d9ec88b73a2ab1263abc8e", "alt": "Two graphs over the interval from 0 to 1. On the left the constant 1 and the line x, with the triangle under the line shaded: its area 1/2 is the inner product. On the right the constant 1 and the line x minus 1/2; the shaded triangle below the axis cancels the one above it, so the inner product is 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

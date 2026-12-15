@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.51pt" height="184.25pt" viewBox="0 0 359.51 184.25">
 <!-- figure a1-eigenbasis-grid from figs/A1/a1-eigenbasis-grid.py, function eigenbasis; fig:eigenbasis-grid -->
-<metadata id="m3-figure">{"name": "a1-eigenbasis-grid", "source": "figs/A1/a1-eigenbasis-grid.py", "function": "eigenbasis", "labels": ["fig:eigenbasis-grid"], "sha256": "f5b9f8fcd76a644b0d63f9c901fe40ad980ed8d0c0c653a2d187688b189294d0", "alt": "Two panels. Left: a slanted grid built on two short arrows along two lines through the origin, one cell tinted. Right: the image grid, with the cells stretched along the same two lines."}</metadata>
+<metadata id="m3-figure">{"name": "a1-eigenbasis-grid", "source": "figs/A1/a1-eigenbasis-grid.py", "function": "eigenbasis", "labels": ["fig:eigenbasis-grid"], "sha256": "d40a907ab8974aa77a91e1f8b15bff05e8fade7b75499cd37f9707308a390400", "alt": "Two panels. Left: a slanted grid built on two short arrows along two lines through the origin, one cell tinted. Right: the image grid, with the cells stretched along the same two lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

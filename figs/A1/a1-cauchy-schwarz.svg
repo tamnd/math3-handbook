@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.32pt" height="111.53pt" viewBox="0 0 343.32 111.53">
 <!-- figure a1-cauchy-schwarz from figs/A1/a1-cauchy-schwarz.py; fig:cauchy-schwarz -->
-<metadata id="m3-figure">{"name": "a1-cauchy-schwarz", "source": "figs/A1/a1-cauchy-schwarz.py", "function": "", "labels": ["fig:cauchy-schwarz"], "sha256": "dc07106b4ce87316a7d1f1930d7264eb088ae7a2a16d4f0f2e93d8f599e320e0"}</metadata>
+<metadata id="m3-figure">{"name": "a1-cauchy-schwarz", "source": "figs/A1/a1-cauchy-schwarz.py", "function": "", "labels": ["fig:cauchy-schwarz"], "sha256": "bde48cc97ae76693718c2b6890d616491f30ccb7a3ffd388e16911803f7810fb"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

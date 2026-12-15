@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.65pt" height="143.28pt" viewBox="0 0 336.65 143.28">
 <!-- figure d1-big-o-definition from figs/D1/d1-big-o-definition.py, function big_o; fig:big-o-definition -->
-<metadata id="m3-figure">{"name": "d1-big-o-definition", "source": "figs/D1/d1-big-o-definition.py", "function": "big_o", "labels": ["fig:big-o-definition"], "sha256": "c2679a4360b1e5f4a8ebcac37dd88e7699e41c6386b894c5a224338871725223", "alt": "A plot over n from 1 to 24. A grey line g rises slowly, and a dashed line C g rises twice as fast. Dots for the sequence f start near 11, above both lines, and rise slowly. The dashed line overtakes the dots, and from the marked place n_0 = 12 on all dots lie below the dashed line, though still above g."}</metadata>
+<metadata id="m3-figure">{"name": "d1-big-o-definition", "source": "figs/D1/d1-big-o-definition.py", "function": "big_o", "labels": ["fig:big-o-definition"], "sha256": "6af9d9c50bddc51144f013095de58e5013f7b323120af2cb59b74bae56031cea", "alt": "A plot over n from 1 to 24. A grey line g rises slowly, and a dashed line C g rises twice as fast. Dots for the sequence f start near 11, above both lines, and rise slowly. The dashed line overtakes the dots, and from the marked place n_0 = 12 on all dots lie below the dashed line, though still above g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

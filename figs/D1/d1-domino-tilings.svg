@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.2pt" height="116.56pt" viewBox="0 0 302.2 116.56">
 <!-- figure d1-domino-tilings from figs/D1/d1-domino-tilings.py, function dominoes; fig:rec-dominoes -->
-<metadata id="m3-figure">{"name": "d1-domino-tilings", "source": "figs/D1/d1-domino-tilings.py", "function": "dominoes", "labels": ["fig:rec-dominoes"], "sha256": "d99061f54bfcddffd9a7961809a35c0a93bf7546b9a337cdc2f8fb3df0bb0278", "alt": "Four rows of strips two cells high. Row 1 has one strip of width 1 with one upright domino. Row 2 has two strips of width 2, row 3 three strips of width 3, and row 4 five strips of width 4, each cut into dominoes in a different way."}</metadata>
+<metadata id="m3-figure">{"name": "d1-domino-tilings", "source": "figs/D1/d1-domino-tilings.py", "function": "dominoes", "labels": ["fig:rec-dominoes"], "sha256": "19d0e9dba4f72c93076b873934ec2ce1aea829685eb86057dfc916ce628d43e4", "alt": "Four rows of strips two cells high. Row 1 has one strip of width 1 with one upright domino. Row 2 has two strips of width 2, row 3 three strips of width 3, and row 4 five strips of width 4, each cut into dominoes in a different way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

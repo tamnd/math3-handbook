@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="170.89pt" viewBox="0 0 378.1 170.89">
 <!-- figure a1-rank-one-sum from figs/A1/a1-rank-one-sum.py, function rank_one; fig:rank-one-sum -->
-<metadata id="m3-figure">{"name": "a1-rank-one-sum", "source": "figs/A1/a1-rank-one-sum.py", "function": "rank_one", "labels": ["fig:rank-one-sum"], "sha256": "2790cb648f876e08932825d15c2114a41d3b85d3212111bba43351866950cb59", "alt": "Top row: three square grids of tinted cells, joined by plus signs and an equals sign to a grid that shows a window frame. Bottom row: the partial sums, a blurred frame after one piece, a closer one after two, and the exact window after three."}</metadata>
+<metadata id="m3-figure">{"name": "a1-rank-one-sum", "source": "figs/A1/a1-rank-one-sum.py", "function": "rank_one", "labels": ["fig:rank-one-sum"], "sha256": "c7ed7892248c57b8bf0bb022a9e45564564e1782b66010acad4b4186d1f2396c", "alt": "Top row: three square grids of tinted cells, joined by plus signs and an equals sign to a grid that shows a window frame. Bottom row: the partial sums, a blurred frame after one piece, a closer one after two, and the exact window after three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

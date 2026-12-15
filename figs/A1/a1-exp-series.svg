@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.5pt" height="212.47pt" viewBox="0 0 212.5 212.47">
 <!-- figure a1-exp-series from figs/A1/a1-exp-series.py, function exp_series; fig:exp-series -->
-<metadata id="m3-figure">{"name": "a1-exp-series", "source": "figs/A1/a1-exp-series.py", "function": "exp_series", "labels": ["fig:exp-series"], "sha256": "714953c836fabca25a11afd5c42bd9e0ef4aa7f40c96e9045d028803171ec5f6", "alt": "A unit circle and four curves that start at the point (1, 0) and follow the circle counterclockwise. The first curve leaves the circle after a quarter turn; each later curve follows it longer, the last one almost all the way round."}</metadata>
+<metadata id="m3-figure">{"name": "a1-exp-series", "source": "figs/A1/a1-exp-series.py", "function": "exp_series", "labels": ["fig:exp-series"], "sha256": "b734c22f1387ff3f19269450d5a28fa03e552d76ec5a1f546723d692ddf057e9", "alt": "A unit circle and four curves that start at the point (1, 0) and follow the circle counterclockwise. The first curve leaves the circle after a quarter turn; each later curve follows it longer, the last one almost all the way round."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

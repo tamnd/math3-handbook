@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="38.79pt" viewBox="0 0 377.76 38.79">
 <!-- figure s6-ddiv-scale-chain from figs/S6/s6-ddiv-scale-chain.py, function scale_chain; fig:ddiv-scale-chain -->
-<metadata id="m3-figure">{"name": "s6-ddiv-scale-chain", "source": "figs/S6/s6-ddiv-scale-chain.py", "function": "scale_chain", "labels": ["fig:ddiv-scale-chain"], "sha256": "25760d1dc0172cf0fc66dc7950f2d5083763750bbf5bd93ca222c779f87ab43d", "alt": "Three boxes in a row: 4.2 divided by 0.06, then 42 divided by 0.6, then 420 divided by 6 equals 70. The arrows between them say both times 10."}</metadata>
+<metadata id="m3-figure">{"name": "s6-ddiv-scale-chain", "source": "figs/S6/s6-ddiv-scale-chain.py", "function": "scale_chain", "labels": ["fig:ddiv-scale-chain"], "sha256": "f3e87fbb2abb8dfbb9bc78c4331917a2fe8833a47e168876a848362edec4ce12", "alt": "Three boxes in a row: 4.2 divided by 0.06, then 42 divided by 0.6, then 420 divided by 6 equals 70. The arrows between them say both times 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

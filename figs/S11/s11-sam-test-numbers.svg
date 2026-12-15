@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="164.54pt" height="51.15pt" viewBox="0 0 164.54 51.15">
 <!-- figure s11-sam-test-numbers from figs/S11/s11-sam-test-numbers.py; fig:sam-test-numbers -->
-<metadata id="m3-figure">{"name": "s11-sam-test-numbers", "source": "figs/S11/s11-sam-test-numbers.py", "function": "", "labels": ["fig:sam-test-numbers"], "sha256": "b5d3ad768182c58c69e3d2fb26f75882e6fe84f7dc13bf622c6fc3aa02760a10"}</metadata>
+<metadata id="m3-figure">{"name": "s11-sam-test-numbers", "source": "figs/S11/s11-sam-test-numbers.py", "function": "", "labels": ["fig:sam-test-numbers"], "sha256": "12907c7c1d993ef4e5c887db538aa7f028112c6168f71fddc9bf8562fff7ceb8"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

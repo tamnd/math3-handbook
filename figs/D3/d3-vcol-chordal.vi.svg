@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.8pt" height="95.7pt" viewBox="0 0 347.8 95.7">
 <!-- figure d3-vcol-chordal from figs/D3/d3-vcol-chordal.py, function chordal; fig:vcol-chordal -->
-<metadata id="m3-figure">{"name": "d3-vcol-chordal", "source": "figs/D3/d3-vcol-chordal.py", "function": "chordal", "labels": ["fig:vcol-chordal"], "sha256": "a3f068357d17e13ce68bf10a6aa5031602ee9a1216d6a4c3d6aafe6af1a10a5a", "alt": "Two drawings of a graph on eight vertices: a triangle on the left, four mutually joined vertices in the middle, a triangle on the right, and one more edge from the top middle vertex to the right triangle. (a) Each vertex shows its place 1 to 8 in a perfect elimination order. (b) Each vertex shows its color, 1 to 4."}</metadata>
+<metadata id="m3-figure">{"name": "d3-vcol-chordal", "source": "figs/D3/d3-vcol-chordal.py", "function": "chordal", "labels": ["fig:vcol-chordal"], "sha256": "216a4c5f00cccd3e04ddc130f1980a2e683a5be881339f7d07bc08d90fbefed1", "alt": "Two drawings of a graph on eight vertices: a triangle on the left, four mutually joined vertices in the middle, a triangle on the right, and one more edge from the top middle vertex to the right triangle. (a) Each vertex shows its place 1 to 8 in a perfect elimination order. (b) Each vertex shows its color, 1 to 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

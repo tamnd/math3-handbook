@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.43pt" height="49.86pt" viewBox="0 0 377.43 49.86">
 <!-- figure f1-unique-point from figs/F1/f1-unique-point.py, function unique; fig:quant-unique-point -->
-<metadata id="m3-figure">{"name": "f1-unique-point", "source": "figs/F1/f1-unique-point.py", "function": "unique", "labels": ["fig:quant-unique-point"], "sha256": "cdef8593e06099431deb2ef36169e67563e0ee938eb5ac3f691f09637261b752", "alt": "Three number lines from minus 4 to 4. (a) No point is marked. (b) The point 3 is marked. (c) The points minus 2 and 2 are marked."}</metadata>
+<metadata id="m3-figure">{"name": "f1-unique-point", "source": "figs/F1/f1-unique-point.py", "function": "unique", "labels": ["fig:quant-unique-point"], "sha256": "55c1aee2b9d4f92562a074c47814cc36879c5db394025df1f9b6373b21908207", "alt": "Three number lines from minus 4 to 4. (a) No point is marked. (b) The point 3 is marked. (c) The points minus 2 and 2 are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

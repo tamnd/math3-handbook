@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.46pt" height="162.62pt" viewBox="0 0 354.46 162.62">
 <!-- figure a1-not-linear from figs/A1/a1-not-linear.py, function not_linear; fig:not-linear -->
-<metadata id="m3-figure">{"name": "a1-not-linear", "source": "figs/A1/a1-not-linear.py", "function": "not_linear", "labels": ["fig:not-linear"], "sha256": "48ec75ef3d3fae73d22676cd1c3b2899c52b6c3e407b01df06151ba26b08a2f0"}</metadata>
+<metadata id="m3-figure">{"name": "a1-not-linear", "source": "figs/A1/a1-not-linear.py", "function": "not_linear", "labels": ["fig:not-linear"], "sha256": "49b31dfcc56f0480259367468802531f9965ce491a246ec124232b808f3219ec"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

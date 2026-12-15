@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.1pt" height="151.48pt" viewBox="0 0 277.1 151.48">
 <!-- figure s13-spr-opening from figs/S13/s13-spr-opening.py, function opening; fig:spr-opening -->
-<metadata id="m3-figure">{"name": "s13-spr-opening", "source": "figs/S13/s13-spr-opening.py", "function": "opening", "labels": ["fig:spr-opening"], "sha256": "dfaf7168a28eaf4af2b21cc0799ff6c0fea4b6338d8cb22e6d9a41b166eb20f2", "alt": "Two dot plots on scales from 0 to 10 minutes. Line A: nine dots packed between 5 and 7. Line B: nine dots spread from 1 to 10. A dashed line marks the mean 6 in both plots."}</metadata>
+<metadata id="m3-figure">{"name": "s13-spr-opening", "source": "figs/S13/s13-spr-opening.py", "function": "opening", "labels": ["fig:spr-opening"], "sha256": "68ad797c3564d898ef16bffb26046c67467b1aa9f92c70729d36d7fd5775bdba", "alt": "Two dot plots on scales from 0 to 10 minutes. Line A: nine dots packed between 5 and 7. Line B: nine dots spread from 1 to 10. A dashed line marks the mean 6 in both plots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

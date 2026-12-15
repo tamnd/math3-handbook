@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="251.41pt" height="164.06pt" viewBox="0 0 251.41 164.06">
 <!-- figure s13-dph-opening from figs/S13/s13-dph-opening.py, function opening; fig:dph-opening -->
-<metadata id="m3-figure">{"name": "s13-dph-opening", "source": "figs/S13/s13-dph-opening.py", "function": "opening", "labels": ["fig:dph-opening"], "sha256": "9c5a9b2da50df03475226ac178a6be49cf8091bda65df8a9aaa2ee4286b9e62b", "alt": "A histogram of the heights of 30 pupils. The bars stand side by side on intervals of 5 cm from 135 to 175 cm, with the heights 2, 3, 7, 8, 4, 3, 2 and 1. The tallest bar is from 150 to 155 cm."}</metadata>
+<metadata id="m3-figure">{"name": "s13-dph-opening", "source": "figs/S13/s13-dph-opening.py", "function": "opening", "labels": ["fig:dph-opening"], "sha256": "92b7b2ec20790d9cdbe7052ad8587c09b3514d6a68c6afa05f21c5ce65a844fe", "alt": "A histogram of the heights of 30 pupils. The bars stand side by side on intervals of 5 cm from 135 to 175 cm, with the heights 2, 3, 7, 8, 4, 3, 2 and 1. The tallest bar is from 150 to 155 cm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

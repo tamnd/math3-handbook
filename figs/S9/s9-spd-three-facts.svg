@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="107.1pt" viewBox="0 0 377.76 107.1">
 <!-- figure s9-spd-three-facts from figs/S9/s9-spd-three-facts.py, function facts; fig:spd-three-facts -->
-<metadata id="m3-figure">{"name": "s9-spd-three-facts", "source": "figs/S9/s9-spd-three-facts.py", "function": "facts", "labels": ["fig:spd-three-facts"], "sha256": "7c56913b8cf29c1d1faae245582ee4d3e5afb9b1cfafb652a8472ad14472cf4f", "alt": "Left: a bar of three boxes of 60 km, one for each hour, with a brace of 180 km. Right: a triangle with distance at the top and speed times time at the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "s9-spd-three-facts", "source": "figs/S9/s9-spd-three-facts.py", "function": "facts", "labels": ["fig:spd-three-facts"], "sha256": "70a35d169cb911f656c2a4ce2022e5639a24e83adc5ce578cdcbc6f6d8423e65", "alt": "Left: a bar of three boxes of 60 km, one for each hour, with a brace of 180 km. Right: a triangle with distance at the top and speed times time at the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

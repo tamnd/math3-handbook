@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200.55pt" height="176.97pt" viewBox="0 0 200.55 176.97">
 <!-- figure s6-dmul-zeros from figs/S6/s6-dmul-zeros.py, function zeros; fig:dmul-zeros -->
-<metadata id="m3-figure">{"name": "s6-dmul-zeros", "source": "figs/S6/s6-dmul-zeros.py", "function": "zeros", "labels": ["fig:dmul-zeros"], "sha256": "de849a9db8636019a5b4582e0cf85d714323546c899de3277907e8ce315e410d", "alt": "A hundred square. The first 2 columns are tinted and the bottom 4 rows are hatched. The 8 cells that are in both are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dmul-zeros", "source": "figs/S6/s6-dmul-zeros.py", "function": "zeros", "labels": ["fig:dmul-zeros"], "sha256": "df522f4bb2a741aae8965aac56df332dd5ef986f885448f4ed45f5b5be47413f", "alt": "A hundred square. The first 2 columns are tinted and the bottom 4 rows are hatched. The 8 cells that are in both are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

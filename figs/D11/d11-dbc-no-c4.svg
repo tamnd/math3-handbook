@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.12pt" height="170.83pt" viewBox="0 0 341.12 170.83">
 <!-- figure d11-dbc-no-c4 from figs/D11/d11-dbc-no-c4.py, function petersen; fig:dbc-no-c4 -->
-<metadata id="m3-figure">{"name": "d11-dbc-no-c4", "source": "figs/D11/d11-dbc-no-c4.py", "function": "petersen", "labels": ["fig:dbc-no-c4"], "sha256": "5c8559e52635bca3b653013b0fa41adf1e829f740238c56670af9ead4067a662", "alt": "The Petersen graph: an outer pentagon, an inner five-pointed star and five spokes joining them, ten dots in all. Two dots that are not joined are circled, and the single path of length 2 between them is drawn thick. The text beside the graph counts 30 such paths and 45 pairs of dots."}</metadata>
+<metadata id="m3-figure">{"name": "d11-dbc-no-c4", "source": "figs/D11/d11-dbc-no-c4.py", "function": "petersen", "labels": ["fig:dbc-no-c4"], "sha256": "dcafc3bcacc02255e2a219ea28e8efab27563dbd429de17fece27eca01b46692", "alt": "The Petersen graph: an outer pentagon, an inner five-pointed star and five spokes joining them, ten dots in all. Two dots that are not joined are circled, and the single path of length 2 between them is drawn thick. The text beside the graph counts 30 such paths and 45 pairs of dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

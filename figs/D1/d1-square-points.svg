@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="170.01pt" height="176.77pt" viewBox="0 0 170.01 176.77">
 <!-- figure d1-square-points from figs/D1/d1-square-points.py, function square; fig:square-points -->
-<metadata id="m3-figure">{"name": "d1-square-points", "source": "figs/D1/d1-square-points.py", "function": "square", "labels": ["fig:square-points"], "sha256": "761ea9e7fc075b00e6331a6201b857d8f3db01053816941eb3b6a5d9b984691d", "alt": "A unit square cut into nine equal squares by two dashed vertical and two dashed horizontal lines. Ten dots lie in it, one in each of eight small squares and two in the middle square of the top row, which is shaded. A segment joins the two dots in the shaded square."}</metadata>
+<metadata id="m3-figure">{"name": "d1-square-points", "source": "figs/D1/d1-square-points.py", "function": "square", "labels": ["fig:square-points"], "sha256": "c3601296abd61d88b1cbe469722e4dcec9763ce5034409fd37eeb45f81014633", "alt": "A unit square cut into nine equal squares by two dashed vertical and two dashed horizontal lines. Ten dots lie in it, one in each of eight small squares and two in the middle square of the top row, which is shaded. A segment joins the two dots in the shaded square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.82pt" height="142.62pt" viewBox="0 0 338.82 142.62">
 <!-- figure f1-indexed-intersection from figs/F1/f1-indexed-intersection.py, function indexed_intersection; fig:indexed-intersection -->
-<metadata id="m3-figure">{"name": "f1-indexed-intersection", "source": "figs/F1/f1-indexed-intersection.py", "function": "indexed_intersection", "labels": ["fig:indexed-intersection"], "sha256": "f8be1a164ba04edd764df9105b53f7b8d52964e16b5d88e29c33b91af3b71a40", "alt": "Seven bars above a number line from 0 to 1. The bar of n runs from 0 to 1 over n, open at both ends, so the bars shrink toward 0. A dashed vertical line at 0.3 crosses the first three bars and misses the rest."}</metadata>
+<metadata id="m3-figure">{"name": "f1-indexed-intersection", "source": "figs/F1/f1-indexed-intersection.py", "function": "indexed_intersection", "labels": ["fig:indexed-intersection"], "sha256": "fe42ca156f65b03ee624ea452bdc81be360a983e8b908625c59e590d89c4940f", "alt": "Seven bars above a number line from 0 to 1. The bar of n runs from 0 to 1 over n, open at both ends, so the bars shrink toward 0. A dashed vertical line at 0.3 crosses the first three bars and misses the rest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

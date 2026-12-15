@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.41pt" height="148.66pt" viewBox="0 0 348.41 148.66">
 <!-- figure d11-cgeo-red-blue from figs/D11/d11-cgeo-red-blue.py, function red_blue; fig:cgeo-red-blue -->
-<metadata id="m3-figure">{"name": "d11-cgeo-red-blue", "source": "figs/D11/d11-cgeo-red-blue.py", "function": "red_blue", "labels": ["fig:cgeo-red-blue"], "sha256": "114fd2017639dcb12d9680121c81a84a98a3e6faaca714ff2b5276d4086d5887", "alt": "Left: eight dots, four filled and four hollow. The lowest dot p is filled; the other seven carry the numbers 1 to 7 from right to left. A line runs from p through the hollow dot 5. Right: a walk of seven steps up and down on a grid, with heights 0, 1, 2, 1, 0, -1, 0, -1; a horizontal dashed line marks height -1, and the walk first touches it at step 5."}</metadata>
+<metadata id="m3-figure">{"name": "d11-cgeo-red-blue", "source": "figs/D11/d11-cgeo-red-blue.py", "function": "red_blue", "labels": ["fig:cgeo-red-blue"], "sha256": "3dd057cdcbe9434010e2ebc2b14f800e30f6e555e2d7117f01085d4c4758b7ae", "alt": "Left: eight dots, four filled and four hollow. The lowest dot p is filled; the other seven carry the numbers 1 to 7 from right to left. A line runs from p through the hollow dot 5. Right: a walk of seven steps up and down on a grid, with heights 0, 1, 2, 1, 0, -1, 0, -1; a horizontal dashed line marks height -1, and the walk first touches it at step 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

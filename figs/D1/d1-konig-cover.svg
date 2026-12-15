@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="225.57pt" height="127.59pt" viewBox="0 0 225.57 127.59">
 <!-- figure d1-konig-cover from figs/D1/d1-konig-cover.py, function konig_cover; fig:konig-cover -->
-<metadata id="m3-figure">{"name": "d1-konig-cover", "source": "figs/D1/d1-konig-cover.py", "function": "konig_cover", "labels": ["fig:konig-cover"], "sha256": "c04ca160e8e1c164af52f22e153b9918acdcdf2426da0274772aaea0aefc8bc7", "alt": "Two copies of a graph with two columns of five dots. Left: four coloured edges that share no end. Right: the four dots x1, x3, y1 and y3 are coloured, and every edge of the graph has a coloured end."}</metadata>
+<metadata id="m3-figure">{"name": "d1-konig-cover", "source": "figs/D1/d1-konig-cover.py", "function": "konig_cover", "labels": ["fig:konig-cover"], "sha256": "a9da6817521bc8ddbe371df75d64933d037bb77016dc80b41cf5655380de14da", "alt": "Two copies of a graph with two columns of five dots. Left: four coloured edges that share no end. Right: the four dots x1, x3, y1 and y3 are coloured, and every edge of the graph has a coloured end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

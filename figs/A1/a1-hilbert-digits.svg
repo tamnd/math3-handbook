@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="239.17pt" height="139.29pt" viewBox="0 0 239.17 139.29">
 <!-- figure a1-hilbert-digits from figs/A1/a1-hilbert-digits.py; fig:hilbert-digits -->
-<metadata id="m3-figure">{"name": "a1-hilbert-digits", "source": "figs/A1/a1-hilbert-digits.py", "function": "", "labels": ["fig:hilbert-digits"], "sha256": "a25b97f4261f6ab9f2eaba61b3259aaab5f2bc0700319d8e05a3f108b86de138"}</metadata>
+<metadata id="m3-figure">{"name": "a1-hilbert-digits", "source": "figs/A1/a1-hilbert-digits.py", "function": "", "labels": ["fig:hilbert-digits"], "sha256": "3e21412bb841d8edf73a2b163b55d6c0ea60a6b23185b64b378cfbae09061d42"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

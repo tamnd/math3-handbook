@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="101.62pt" viewBox="0 0 377.37 101.62">
 <!-- figure a1-subspace-lattice from figs/A1/a1-subspace-lattice.py, function lattice; fig:subspace-lattice -->
-<metadata id="m3-figure">{"name": "a1-subspace-lattice", "source": "figs/A1/a1-subspace-lattice.py", "function": "lattice", "labels": ["fig:subspace-lattice"], "sha256": "40b3565b572e1cfcb5749702a1f753f964417bd8207c8ba15df683dc806a9a19", "alt": "Four panels in space. A single dot at the origin; a line through the origin; a tilted plane through the origin that holds the line; and a shaded cube round the origin, standing for all of space, with the plane and the line inside."}</metadata>
+<metadata id="m3-figure">{"name": "a1-subspace-lattice", "source": "figs/A1/a1-subspace-lattice.py", "function": "lattice", "labels": ["fig:subspace-lattice"], "sha256": "531d6421a228691d45ddcf022002f325aac43a50327e7c3f2d63b4785c31f7af", "alt": "Four panels in space. A single dot at the origin; a line through the origin; a tilted plane through the origin that holds the line; and a shaded cube round the origin, standing for all of space, with the plane and the line inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="133.58pt" viewBox="0 0 302.16 133.58">
 <!-- figure s6-metric-ladder from figs/S6/s6-metric-ladder.py, function ladder; fig:metric-ladder -->
-<metadata id="m3-figure">{"name": "s6-metric-ladder", "source": "figs/S6/s6-metric-ladder.py", "function": "ladder", "labels": ["fig:metric-ladder"], "sha256": "02940d02f55a2424a5176cf4f21a8a77441822e2b1d4d554e930b203cf9195e5", "alt": "A staircase of the units km, m, cm and mm. Going down a step, multiply by 1000, 100 and 10. Going up a step, divide by the same numbers."}</metadata>
+<metadata id="m3-figure">{"name": "s6-metric-ladder", "source": "figs/S6/s6-metric-ladder.py", "function": "ladder", "labels": ["fig:metric-ladder"], "sha256": "c60ee15fca55a56a6626569f7c6598b72ee846c4e3be19e2bf2b5c3603b343ec", "alt": "A staircase of the units km, m, cm and mm. Going down a step, multiply by 1000, 100 and 10. Going up a step, divide by the same numbers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

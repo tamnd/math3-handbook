@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="211.65pt" height="211.65pt" viewBox="0 0 211.65 211.65">
 <!-- figure a1-conic-classification from figs/A1/a1-conic-classification.py, function conics; fig:conic-classification -->
-<metadata id="m3-figure">{"name": "a1-conic-classification", "source": "figs/A1/a1-conic-classification.py", "function": "conics", "labels": ["fig:conic-classification"], "sha256": "a8bf105cdf0a3c968b5519584d3ff221efaed19e82729506d887a891f4281b0f", "alt": "The (a, c) plane with the hyperbola ac = 1. The region above its right branch is shaded and marked ellipses; the region below its left branch is marked no points; the rest is marked hyperbolas."}</metadata>
+<metadata id="m3-figure">{"name": "a1-conic-classification", "source": "figs/A1/a1-conic-classification.py", "function": "conics", "labels": ["fig:conic-classification"], "sha256": "e7d37eae4fa6ecc9c69de254f906e2e11ea20f609785f593169396b9f125eca3", "alt": "The (a, c) plane with the hyperbola ac = 1. The region above its right branch is shaded and marked ellipses; the region below its left branch is marked no points; the rest is marked hyperbolas."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

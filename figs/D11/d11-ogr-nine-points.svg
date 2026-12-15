@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.64pt" height="167.22pt" viewBox="0 0 322.64 167.22">
 <!-- figure d11-ogr-nine-points from figs/D11/d11-ogr-nine-points.py, function nine_points; fig:ogr-nine-points -->
-<metadata id="m3-figure">{"name": "d11-ogr-nine-points", "source": "figs/D11/d11-ogr-nine-points.py", "function": "nine_points", "labels": ["fig:ogr-nine-points"], "sha256": "530874f7d9648732748488db2f10cc157bb826974a198183f809af9d14613bf4", "alt": "Left: a regular pentagon with its five sides in one colour and its five diagonals in a second colour. Right: nine numbered dots in five groups at the corners of a pentagon: two dots at each of four corners and one dot at the fifth. Dots in one group are not joined; dots in different groups are joined by an edge in the colour of the pentagon edge between their corners."}</metadata>
+<metadata id="m3-figure">{"name": "d11-ogr-nine-points", "source": "figs/D11/d11-ogr-nine-points.py", "function": "nine_points", "labels": ["fig:ogr-nine-points"], "sha256": "40ee68122bfc51d17c56af2d288ea06b60ee2f513165a25d64ecff55e046efb7", "alt": "Left: a regular pentagon with its five sides in one colour and its five diagonals in a second colour. Right: nine numbered dots in five groups at the corners of a pentagon: two dots at each of four corners and one dot at the fifth. Dots in one group are not joined; dots in different groups are joined by an edge in the colour of the pentagon edge between their corners."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

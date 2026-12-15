@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="392.4pt" height="83.79pt" viewBox="0 0 392.4 83.79">
 <!-- figure s9-rat-opening from figs/S9/s9-rat-opening.py, function opening; fig:rat-opening -->
-<metadata id="m3-figure">{"name": "s9-rat-opening", "source": "figs/S9/s9-rat-opening.py", "function": "opening", "labels": ["fig:rat-opening"], "sha256": "10de569364ca8e2f9d42709d451be4201eb5fc76d044b14b7492d5b01e1f189e", "alt": "One batch of 3 cups of flour and 2 eggs, and three batches with 9 cups and 6 eggs in three groups."}</metadata>
+<metadata id="m3-figure">{"name": "s9-rat-opening", "source": "figs/S9/s9-rat-opening.py", "function": "opening", "labels": ["fig:rat-opening"], "sha256": "236b2b5394b33028709a0b39c34d542eb8c0fce64dc533f52fcfa654d23f3108", "alt": "One batch of 3 cups of flour and 2 eggs, and three batches with 9 cups and 6 eggs in three groups."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

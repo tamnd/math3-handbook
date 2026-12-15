@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.39pt" height="122.5pt" viewBox="0 0 299.39 122.5">
 <!-- figure s6-dpl-divide-chart from figs/S6/s6-dpl-divide-chart.py, function divide_chart; fig:dpl-divide-chart -->
-<metadata id="m3-figure">{"name": "s6-dpl-divide-chart", "source": "figs/S6/s6-dpl-divide-chart.py", "function": "divide_chart", "labels": ["fig:dpl-divide-chart"], "sha256": "08ba8239a438c90a6d0ec12902c0c94b0c4f50cfec7fe304e13237f005c84c6e", "alt": "A place value chart from hundreds to thousandths with the rows 45, 4.5, 0.45 and 0.045. Arrows join each digit to the same digit one place to the right in the next row, with the label divided by 10."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dpl-divide-chart", "source": "figs/S6/s6-dpl-divide-chart.py", "function": "divide_chart", "labels": ["fig:dpl-divide-chart"], "sha256": "d7f514c36f84ebc8312764ee2607c25c54b25611c9769f5144f190efc0f14549", "alt": "A place value chart from hundreds to thousandths with the rows 45, 4.5, 0.45 and 0.045. Arrows join each digit to the same digit one place to the right in the next row, with the label divided by 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.92pt" viewBox="0 0 378.07 131.92">
 <!-- figure a1-pca-fails from figs/A1/a1-pca-fails.py, function fails; fig:pca-fails -->
-<metadata id="m3-figure">{"name": "a1-pca-fails", "source": "figs/A1/a1-pca-fails.py", "function": "fails", "labels": ["fig:pca-fails"], "sha256": "1ef5b0f0493efbbb0e7ce347551dbc5a706c6fb468f895edd10268af12e4fc83", "alt": "Three panels. Left: twelve points evenly spaced on a circle, a circle around them and two perpendicular arrows of equal length. Middle: nineteen points on three quarters of a circle, open at the bottom, with a long horizontal arrow and a shorter vertical arrow from the mean, which lies inside the arc. Right: the five points that rise to the right and one far point at (10, 0); the long arrow now points down to the right."}</metadata>
+<metadata id="m3-figure">{"name": "a1-pca-fails", "source": "figs/A1/a1-pca-fails.py", "function": "fails", "labels": ["fig:pca-fails"], "sha256": "c5c0b7333936e083ff57dbf19591299d7000c65b487bb4e539dbc9d441bcf60b", "alt": "Three panels. Left: twelve points evenly spaced on a circle, a circle around them and two perpendicular arrows of equal length. Middle: nineteen points on three quarters of a circle, open at the bottom, with a long horizontal arrow and a shorter vertical arrow from the mean, which lies inside the arc. Right: the five points that rise to the right and one far point at (10, 0); the long arrow now points down to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

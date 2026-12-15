@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.97pt" height="158.07pt" viewBox="0 0 284.97 158.07">
 <!-- figure s13-tre-three-coins from figs/S13/s13-tre-three-coins.py, function three_coins; fig:tre-three-coins -->
-<metadata id="m3-figure">{"name": "s13-tre-three-coins", "source": "figs/S13/s13-tre-three-coins.py", "function": "three_coins", "labels": ["fig:tre-three-coins"], "sha256": "e5b2f47138422a35a54c25dacd6f98938f0514030fdd604bef78803d4d7830bc", "alt": "A tree for three coins with three stages of branches H and T. The eight leaves are HHH with 3 heads, HHT, HTH and THH with 2 heads, HTT, THT and TTH with 1 head, and TTT with 0 heads."}</metadata>
+<metadata id="m3-figure">{"name": "s13-tre-three-coins", "source": "figs/S13/s13-tre-three-coins.py", "function": "three_coins", "labels": ["fig:tre-three-coins"], "sha256": "07b0ae29b738642eb1f647d558ab38cb93078c0b5e7a1c8d084fe444f43d6a90", "alt": "A tree for three coins with three stages of branches H and T. The eight leaves are HHH with 3 heads, HHT, HTH and THH with 2 heads, HTT, THT and TTH with 1 head, and TTT with 0 heads."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

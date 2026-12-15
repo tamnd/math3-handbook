@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.77pt" height="128.07pt" viewBox="0 0 374.77 128.07">
 <!-- figure a1-spectral-rank-one from figs/A1/a1-spectral-rank-one.py, function rank_one; fig:spectral-rank-one -->
-<metadata id="m3-figure">{"name": "a1-spectral-rank-one", "source": "figs/A1/a1-spectral-rank-one.py", "function": "rank_one", "labels": ["fig:spectral-rank-one"], "sha256": "ff4a83395065eb69e57f456345323f0110b9f4b552a2441bbd8fe67544d6f8f0", "alt": "Three panels. The vector x = (1, 0) is split into its parts along q1 and q2; the parts are stretched by 4 and by 2; the stretched parts add up to S x = (3, 1)."}</metadata>
+<metadata id="m3-figure">{"name": "a1-spectral-rank-one", "source": "figs/A1/a1-spectral-rank-one.py", "function": "rank_one", "labels": ["fig:spectral-rank-one"], "sha256": "ddf64ec1be45699a5834711a5aeb1978017b1d916e8f890ba6511d7a460a6d5c", "alt": "Three panels. The vector x = (1, 0) is split into its parts along q1 and q2; the parts are stretched by 4 and by 2; the stretched parts add up to S x = (3, 1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.71pt" height="162.6pt" viewBox="0 0 336.71 162.6">
 <!-- figure d1-timing-plot from figs/D1/d1-timing-plot.py, function timing; fig:timing-plot -->
-<metadata id="m3-figure">{"name": "d1-timing-plot", "source": "figs/D1/d1-timing-plot.py", "function": "timing", "labels": ["fig:timing-plot"], "sha256": "5503f2505853b8df51750ca01801853e6fccbc5885a054dab56568f05b02e420", "alt": "A plot with logarithmic scales on both axes: the length n from 1000 to 128000 across, the time in seconds from 0.0001 to 10 upward. Squares for insertion sort rise along a steep grey line to almost 4 seconds. Dots for merge sort rise along a flat grey line to about 0.06 seconds. At n = 1000 merge sort is a little slower."}</metadata>
+<metadata id="m3-figure">{"name": "d1-timing-plot", "source": "figs/D1/d1-timing-plot.py", "function": "timing", "labels": ["fig:timing-plot"], "sha256": "9b1efe8248099433719aacae8e10b80d53fc0c5fba673f10a962acc385d073f4", "alt": "A plot with logarithmic scales on both axes: the length n from 1000 to 128000 across, the time in seconds from 0.0001 to 10 upward. Squares for insertion sort rise along a steep grey line to almost 4 seconds. Dots for merge sort rise along a flat grey line to about 0.06 seconds. At n = 1000 merge sort is a little slower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

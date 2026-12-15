@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.27pt" height="255.24pt" viewBox="0 0 255.27 255.24">
 <!-- figure s10-imu-grid from figs/S10/s10-imu-grid.py, function grid; fig:imu-grid -->
-<metadata id="m3-figure">{"name": "s10-imu-grid", "source": "figs/S10/s10-imu-grid.py", "function": "grid", "labels": ["fig:imu-grid"], "sha256": "aee7fc58482dd6d2c50695c13d9a1b2d26b9c233f46d67b8a615d4695f3fe186", "alt": "A multiplication table for the numbers from -3 to 3. The cells with a negative product are shaded; they are in the upper left and lower right corners, where the signs of the two factors are different. The cells with a positive product are in the other two corners. The middle row and column are all 0."}</metadata>
+<metadata id="m3-figure">{"name": "s10-imu-grid", "source": "figs/S10/s10-imu-grid.py", "function": "grid", "labels": ["fig:imu-grid"], "sha256": "bc6730c7c301e129b5571cd20252670ac445f29e55cac0b17e392f89bee41bab", "alt": "A multiplication table for the numbers from -3 to 3. The cells with a negative product are shaded; they are in the upper left and lower right corners, where the signs of the two factors are different. The cells with a positive product are in the other two corners. The middle row and column are all 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

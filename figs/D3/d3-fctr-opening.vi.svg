@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="132.31pt" height="132.07pt" viewBox="0 0 132.31 132.07">
 <!-- figure d3-fctr-opening from figs/D3/d3-fctr-opening.py, function opening; fig:fctr-opening -->
-<metadata id="m3-figure">{"name": "d3-fctr-opening", "source": "figs/D3/d3-fctr-opening.py", "function": "opening", "labels": ["fig:fctr-opening"], "sha256": "dd2894d57dbbc3ad7b45dfc7cb71e8626034615fb1dabcad5d6577c079a42403", "alt": "Five dots 0 to 4 on a regular pentagon and a dot 5 at its center; all 15 lines between them are drawn. The lines come in five colors and dash patterns, three of each. Each color is one round: the line from the center to the dot r and the two chords perpendicular to it."}</metadata>
+<metadata id="m3-figure">{"name": "d3-fctr-opening", "source": "figs/D3/d3-fctr-opening.py", "function": "opening", "labels": ["fig:fctr-opening"], "sha256": "009b5c3d9ac9a273a02e974b17a8d80f18f00436f71507804797a700fe254c47", "alt": "Five dots 0 to 4 on a regular pentagon and a dot 5 at its center; all 15 lines between them are drawn. The lines come in five colors and dash patterns, three of each. Each color is one round: the line from the center to the dot r and the two chords perpendicular to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

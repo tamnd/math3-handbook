@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="144.8pt" height="168.32pt" viewBox="0 0 144.8 168.32">
 <!-- figure a1-column-space from figs/A1/a1-column-space.py, function column_space; fig:column-space -->
-<metadata id="m3-figure">{"name": "a1-column-space", "source": "figs/A1/a1-column-space.py", "function": "column_space", "labels": ["fig:column-space"], "sha256": "9273c65ccb03232d32dabba6a4b80f3bb1c6e7660cc757a71f8b9280ec6207fa", "alt": "A plane through the origin in space with the two columns of A as arrows in it. A point b in the plane is the sum of the two columns; a point c above the plane is joined to it by a dashed line."}</metadata>
+<metadata id="m3-figure">{"name": "a1-column-space", "source": "figs/A1/a1-column-space.py", "function": "column_space", "labels": ["fig:column-space"], "sha256": "0ca1457f3a7fdfdd7b187f988ac08d5d2a29ddaae19973a3b2136214a4a3be50", "alt": "A plane through the origin in space with the two columns of A as arrows in it. A point b in the plane is the sum of the two columns; a point c above the plane is joined to it by a dashed line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

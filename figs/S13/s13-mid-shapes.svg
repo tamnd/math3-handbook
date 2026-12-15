@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="135.11pt" viewBox="0 0 377.67 135.11">
 <!-- figure s13-mid-shapes from figs/S13/s13-mid-shapes.py, function shapes; fig:mid-shapes -->
-<metadata id="m3-figure">{"name": "s13-mid-shapes", "source": "figs/S13/s13-mid-shapes.py", "function": "shapes", "labels": ["fig:mid-shapes"], "sha256": "ebeda83d1d6c66ecb50d4f4cc531d1c38010864248ff35df3a0b89492fd6ee98", "alt": "Three dot plots on scales from 0 to 10, each with the mean and the median marked. (a) Symmetric: the mean and the median are both 5. (b) Skewed to the right: the median is 3 and the mean is 3.55, to the right of it. (c) Skewed to the left: the mean is 6.45 and the median is 7, to the right of the mean."}</metadata>
+<metadata id="m3-figure">{"name": "s13-mid-shapes", "source": "figs/S13/s13-mid-shapes.py", "function": "shapes", "labels": ["fig:mid-shapes"], "sha256": "8c3c9029016c1cfcb75814897ce83b24e0f57f4c9302c6b8ae5dca20c6df232c", "alt": "Three dot plots on scales from 0 to 10, each with the mean and the median marked. (a) Symmetric: the mean and the median are both 5. (b) Skewed to the right: the median is 3 and the mean is 3.55, to the right of it. (c) Skewed to the left: the mean is 6.45 and the median is 7, to the right of the mean."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

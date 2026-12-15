@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="117.18pt" height="73.9pt" viewBox="0 0 117.18 73.9">
 <!-- figure d1-hall-violator from figs/D1/d1-hall-violator.py, function hall_violator; fig:hall-violator -->
-<metadata id="m3-figure">{"name": "d1-hall-violator", "source": "figs/D1/d1-hall-violator.py", "function": "hall_violator", "labels": ["fig:hall-violator"], "sha256": "93f1521bc3c63dde0a8f12cd561b28206f8eee47706cbdd282022c623d3f067c", "alt": "Two columns of five dots joined by ten edges. On the left, the dots x2, x4 and x5 are marked with dashed boxes and labelled S. All their edges are coloured, and they all end at y1 or y3 on the right, which are marked with dashed boxes and labelled N(S). The other edges are light grey."}</metadata>
+<metadata id="m3-figure">{"name": "d1-hall-violator", "source": "figs/D1/d1-hall-violator.py", "function": "hall_violator", "labels": ["fig:hall-violator"], "sha256": "c30c6e1ac81dc2c54e7790417ead88e9a5d017e016ec3d768f2ffb14e1987038", "alt": "Two columns of five dots joined by ten edges. On the left, the dots x2, x4 and x5 are marked with dashed boxes and labelled S. All their edges are coloured, and they all end at y1 or y3 on the right, which are marked with dashed boxes and labelled N(S). The other edges are light grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

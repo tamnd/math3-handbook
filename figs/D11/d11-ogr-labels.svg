@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="185.8pt" height="154.36pt" viewBox="0 0 185.8 154.36">
 <!-- figure d11-ogr-labels from figs/D11/d11-ogr-labels.py, function labels; fig:ogr-labels -->
-<metadata id="m3-figure">{"name": "d11-ogr-labels", "source": "figs/D11/d11-ogr-labels.py", "function": "labels", "labels": ["fig:ogr-labels"], "sha256": "7606af500e9a29e4edcef24355f411acbf30c673ed5caa16ded3f73e78ca02fb", "alt": "A graph of seven dots: three in a bottom row, three in a middle row and one at the top, with ten edges. Each edge carries a number from 1 to 10. The first 5 numbers lie on a coloured walk that starts at the bottom left dot, marked v0."}</metadata>
+<metadata id="m3-figure">{"name": "d11-ogr-labels", "source": "figs/D11/d11-ogr-labels.py", "function": "labels", "labels": ["fig:ogr-labels"], "sha256": "11e6238765ba31655f87e25709f03eec699935ee2df79f59177a99fb9848ea13", "alt": "A graph of seven dots: three in a bottom row, three in a middle row and one at the top, with ten edges. Each edge carries a number from 1 to 10. The first 5 numbers lie on a coloured walk that starts at the bottom left dot, marked v0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

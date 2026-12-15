@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.59pt" height="76.51pt" viewBox="0 0 375.59 76.51">
 <!-- figure s9-scl-copy from figs/S9/s9-scl-copy.py, function copy; fig:scl-copy -->
-<metadata id="m3-figure">{"name": "s9-scl-copy", "source": "figs/S9/s9-scl-copy.py", "function": "copy", "labels": ["fig:scl-copy"], "sha256": "5f6cdb2eb9bcc08db98205267919d1b35e9cd95300fdc56a9e10149b740e8221", "alt": "Left: a path of 3 cm above a scale bar with 1 cm for 250 m; the path ends at 750 m. Right: the copy at twice the size, a path of 6 cm above a scale bar with 2 cm for 250 m; the path ends at 750 m too."}</metadata>
+<metadata id="m3-figure">{"name": "s9-scl-copy", "source": "figs/S9/s9-scl-copy.py", "function": "copy", "labels": ["fig:scl-copy"], "sha256": "81601731c29d530ffd5a84992c009e601ab5f31f38ef01ebcf141566a6102730", "alt": "Left: a path of 3 cm above a scale bar with 1 cm for 250 m; the path ends at 750 m. Right: the copy at twice the size, a path of 6 cm above a scale bar with 2 cm for 250 m; the path ends at 750 m too."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

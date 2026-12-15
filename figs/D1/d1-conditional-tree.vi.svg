@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.74pt" height="146.77pt" viewBox="0 0 289.74 146.77">
 <!-- figure d1-conditional-tree from figs/D1/d1-conditional-tree.py, function tree; fig:conditional-tree -->
-<metadata id="m3-figure">{"name": "d1-conditional-tree", "source": "figs/D1/d1-conditional-tree.py", "function": "tree", "labels": ["fig:conditional-tree"], "sha256": "83437fa8c7b82268bfbdc7d42e3b08d596198935eb20046017dcfc18da854aa5", "alt": "A tree that grows to the right. From the root, an edge with 3/5 goes to 'red' and an edge with 2/5 to 'blue'. From red, edges with 2/4 go to red and blue; from blue, an edge with 3/4 goes to red and one with 1/4 to blue. The leaves carry the products 6/20, 6/20, 6/20 and 2/20; the two leaves with a red second ball are marked."}</metadata>
+<metadata id="m3-figure">{"name": "d1-conditional-tree", "source": "figs/D1/d1-conditional-tree.py", "function": "tree", "labels": ["fig:conditional-tree"], "sha256": "0759a09a34cecf891b28345d1155a8d0b3c604db272f98c5dbd04804eb3d9821", "alt": "A tree that grows to the right. From the root, an edge with 3/5 goes to 'red' and an edge with 2/5 to 'blue'. From red, edges with 2/4 go to red and blue; from blue, an edge with 3/4 goes to red and one with 1/4 to blue. The leaves carry the products 6/20, 6/20, 6/20 and 2/20; the two leaves with a red second ball are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

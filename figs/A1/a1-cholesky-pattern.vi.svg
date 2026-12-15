@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="393.77pt" height="98.56pt" viewBox="0 0 393.77 98.56">
 <!-- figure a1-cholesky-pattern from figs/A1/a1-cholesky-pattern.py, function pattern; fig:cholesky-pattern -->
-<metadata id="m3-figure">{"name": "a1-cholesky-pattern", "source": "figs/A1/a1-cholesky-pattern.py", "function": "pattern", "labels": ["fig:cholesky-pattern"], "sha256": "cb0ddae3f3034a254ce6001a94ed6f6785934c3855fa3fe464aaa536c47bbcd3", "alt": "Four grids of 8 by 8 cells. An arrow matrix with its full row and column first, and its Cholesky factor, which is full below the diagonal. The same matrix with the full row and column last, and its factor, which has the same zeros as the matrix."}</metadata>
+<metadata id="m3-figure">{"name": "a1-cholesky-pattern", "source": "figs/A1/a1-cholesky-pattern.py", "function": "pattern", "labels": ["fig:cholesky-pattern"], "sha256": "365c10cd96c4a95544b7b8132a0e10e1b3a17d2b7d470662ecdf1a6de8bb9542", "alt": "Four grids of 8 by 8 cells. An arrow matrix with its full row and column first, and its Cholesky factor, which is full below the diagonal. The same matrix with the full row and column last, and its factor, which has the same zeros as the matrix."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

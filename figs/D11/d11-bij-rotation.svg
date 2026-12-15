@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.79pt" height="151.16pt" viewBox="0 0 357.79 151.16">
 <!-- figure d11-bij-rotation from figs/D11/d11-bij-rotation.py, function rotation; fig:bij-rotation -->
-<metadata id="m3-figure">{"name": "d11-bij-rotation", "source": "figs/D11/d11-bij-rotation.py", "function": "rotation", "labels": ["fig:bij-rotation"], "sha256": "4941de1d4b79e573e27953732443216030fa572db1898f308d54668359385284", "alt": "Six rows of three sets each, one row for each orbit of the shift, and a last row with the two fixed sets {1,2,3} and {4,5,6}. Under each set is its sum modulo 3. In each row of three, the remainders are 0, 1 and 2 in some order, and the set with remainder 0 is shaded. Both fixed sets are shaded too."}</metadata>
+<metadata id="m3-figure">{"name": "d11-bij-rotation", "source": "figs/D11/d11-bij-rotation.py", "function": "rotation", "labels": ["fig:bij-rotation"], "sha256": "e5b76f6ef3c0843cc09484155c5dc43f78b5566e2a73407e7ec4abd7bd6fcf0e", "alt": "Six rows of three sets each, one row for each orbit of the shift, and a last row with the two fixed sets {1,2,3} and {4,5,6}. Under each set is its sum modulo 3. In each row of three, the remainders are 0, 1 and 2 in some order, and the set with remainder 0 is shaded. Both fixed sets are shaded too."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

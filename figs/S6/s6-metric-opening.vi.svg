@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.31pt" height="136.56pt" viewBox="0 0 300.31 136.56">
 <!-- figure s6-metric-opening from figs/S6/s6-metric-opening.py, function opening; fig:metric-opening -->
-<metadata id="m3-figure">{"name": "s6-metric-opening", "source": "figs/S6/s6-metric-opening.py", "function": "opening", "labels": ["fig:metric-opening"], "sha256": "adbe2ab094362abb202e72875264d6ee2e0d1d132a306bccee3d780c46e60db4", "alt": "A height scale from 100 to 150 centimetres with a bar at 132 centimetres. Ben writes 1.32 m, Kim writes 132 cm and Lan writes 1320 mm."}</metadata>
+<metadata id="m3-figure">{"name": "s6-metric-opening", "source": "figs/S6/s6-metric-opening.py", "function": "opening", "labels": ["fig:metric-opening"], "sha256": "9acf25e19e360f979ed9db6acba374c28d11482e31f73d5bea5be868e79add27", "alt": "A height scale from 100 to 150 centimetres with a bar at 132 centimetres. Ben writes 1.32 m, Kim writes 132 cm and Lan writes 1320 mm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

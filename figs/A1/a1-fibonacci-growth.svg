@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.16pt" height="176.59pt" viewBox="0 0 376.16 176.59">
 <!-- figure a1-fibonacci-growth from figs/A1/a1-fibonacci-growth.py, function fibonacci; fig:fibonacci-growth -->
-<metadata id="m3-figure">{"name": "a1-fibonacci-growth", "source": "figs/A1/a1-fibonacci-growth.py", "function": "fibonacci", "labels": ["fig:fibonacci-growth"], "sha256": "ca1ef225e73f4d0362d2da2764490b0dd4100ebc7116ed6fd720c116a51337bc", "alt": "Two panels. Left: eight points in the first quadrant that lie close to a line through the origin, on alternate sides of it. Right: twelve ratios that jump above and below a dashed level near 1.618 and settle on it."}</metadata>
+<metadata id="m3-figure">{"name": "a1-fibonacci-growth", "source": "figs/A1/a1-fibonacci-growth.py", "function": "fibonacci", "labels": ["fig:fibonacci-growth"], "sha256": "d87e5c613622ca726e263036453cc05d9ffc72c7ca4eaf6b6a75def7dfc35e33", "alt": "Two panels. Left: eight points in the first quadrant that lie close to a line through the origin, on alternate sides of it. Right: twelve ratios that jump above and below a dashed level near 1.618 and settle on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

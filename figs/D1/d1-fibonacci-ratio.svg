@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.06pt" height="129.21pt" viewBox="0 0 298.06 129.21">
 <!-- figure d1-fibonacci-ratio from figs/D1/d1-fibonacci-ratio.py, function ratio; fig:rec-ratio -->
-<metadata id="m3-figure">{"name": "d1-fibonacci-ratio", "source": "figs/D1/d1-fibonacci-ratio.py", "function": "ratio", "labels": ["fig:rec-ratio"], "sha256": "3e679a1b9ef2225d5c6f518d0d1dd04ab9e7a1c8428dd733e6f9cdea968144e9", "alt": "Points at n = 1 to 12 for the quotients of consecutive Fibonacci numbers, joined by thin lines: 1, 2, 1.5, 1.67, 1.6, 1.625 and then so close to the dashed line at the golden ratio, about 1.618, that they lie on it."}</metadata>
+<metadata id="m3-figure">{"name": "d1-fibonacci-ratio", "source": "figs/D1/d1-fibonacci-ratio.py", "function": "ratio", "labels": ["fig:rec-ratio"], "sha256": "a76f15f87ce7b5c12fb53a46f91d7e3cfa80ecd559cb19a42c694a735d4b5376", "alt": "Points at n = 1 to 12 for the quotients of consecutive Fibonacci numbers, joined by thin lines: 1, 2, 1.5, 1.67, 1.6, 1.625 and then so close to the dashed line at the golden ratio, about 1.618, that they lie on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

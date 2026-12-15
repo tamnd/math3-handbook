@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.04pt" height="95.74pt" viewBox="0 0 226.04 95.74">
 <!-- figure a1-shear-preserves-area from figs/A1/a1-shear-preserves-area.py, function shear; fig:shear-preserves-area -->
-<metadata id="m3-figure">{"name": "a1-shear-preserves-area", "source": "figs/A1/a1-shear-preserves-area.py", "function": "shear", "labels": ["fig:shear-preserves-area"], "sha256": "083292ec3297e702c767978cad31a6885792a6aaa785c6b37936ea7981a06cca"}</metadata>
+<metadata id="m3-figure">{"name": "a1-shear-preserves-area", "source": "figs/A1/a1-shear-preserves-area.py", "function": "shear", "labels": ["fig:shear-preserves-area"], "sha256": "18dd01639876f8d542e994f390916cfc2de3ddb1bf4cf33bb5c8ad5d787a0b4c"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.69pt" height="97.89pt" viewBox="0 0 386.69 97.89">
 <!-- figure d3-ham-closure from figs/D3/d3-ham-closure.py, function closure; fig:ham-closure -->
-<metadata id="m3-figure">{"name": "d3-ham-closure", "source": "figs/D3/d3-ham-closure.py", "function": "closure", "labels": ["fig:ham-closure"], "sha256": "46e4d98149b1a6c94cd030e5ea81dd5e8b96f08c5d5bc2e5364baa8a75cfd041", "alt": "Four copies of seven dots on a circle. The first copy shows a graph with eleven edges. Each later copy adds the colored edges of one round, three, then four, then three, and the last copy is the complete graph."}</metadata>
+<metadata id="m3-figure">{"name": "d3-ham-closure", "source": "figs/D3/d3-ham-closure.py", "function": "closure", "labels": ["fig:ham-closure"], "sha256": "03f3be1e1d778f9ef858d15003eca57c6b21eefa7154c1ed1995e22b2675fd5c", "alt": "Four copies of seven dots on a circle. The first copy shows a graph with eleven edges. Each later copy adds the colored edges of one round, three, then four, then three, and the last copy is the complete graph."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

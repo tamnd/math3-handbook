@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.74pt" height="139.84pt" viewBox="0 0 242.74 139.84">
 <!-- figure d1-venn-two from figs/D1/d1-venn-two.py, function venn; fig:ie-venn-two -->
-<metadata id="m3-figure">{"name": "d1-venn-two", "source": "figs/D1/d1-venn-two.py", "function": "venn", "labels": ["fig:ie-venn-two"], "sha256": "2f1dfdbc6fee96f781deb1fcdd788fed4c9596056272c43e00d51e01a460c096", "alt": "A rectangle, the class of 30, holds two overlapping circles F and G. The part of F outside G shows 10, the overlap shows 8, the part of G outside F shows 7, and the space outside both circles shows 5."}</metadata>
+<metadata id="m3-figure">{"name": "d1-venn-two", "source": "figs/D1/d1-venn-two.py", "function": "venn", "labels": ["fig:ie-venn-two"], "sha256": "4e863e002e42e27c3a35891d46a69b9babd8308c366676cd6b0246d3f7358cf9", "alt": "A rectangle, the class of 30, holds two overlapping circles F and G. The part of F outside G shows 10, the overlap shows 8, the part of G outside F shows 7, and the space outside both circles shows 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

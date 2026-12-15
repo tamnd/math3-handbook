@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.95pt" height="131.72pt" viewBox="0 0 299.95 131.72">
 <!-- figure s13-mid-table from figs/S13/s13-mid-table.py, function tab; fig:mid-table -->
-<metadata id="m3-figure">{"name": "s13-mid-table", "source": "figs/S13/s13-mid-table.py", "function": "tab", "labels": ["fig:mid-table"], "sha256": "a8cc7d3ac27989b71c9af3dd8c84bceeb42a3c0f4f410de1a4c54dccadad9938", "alt": "Left: a dot plot of the goals in 20 matches, with columns of 3, 6, 5, 4 and 2 dots above 0 to 4. Right: a table with the columns goals, matches, and goals times matches. Its rows are 0, 3, 0; 1, 6, 6; 2, 5, 10; 3, 4, 12; 4, 2, 8; and the total row is 20 matches and 36 goals."}</metadata>
+<metadata id="m3-figure">{"name": "s13-mid-table", "source": "figs/S13/s13-mid-table.py", "function": "tab", "labels": ["fig:mid-table"], "sha256": "528b49f5363a64a41c631d8c70433815628f4b796c684b896aa72166b538a6c8", "alt": "Left: a dot plot of the goals in 20 matches, with columns of 3, 6, 5, 4 and 2 dots above 0 to 4. Right: a table with the columns goals, matches, and goals times matches. Its rows are 0, 3, 0; 1, 6, 6; 2, 5, 10; 3, 4, 12; 4, 2, 8; and the total row is 20 matches and 36 goals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

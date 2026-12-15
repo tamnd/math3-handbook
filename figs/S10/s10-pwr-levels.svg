@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.53pt" height="166.09pt" viewBox="0 0 301.53 166.09">
 <!-- figure s10-pwr-levels from figs/S10/s10-pwr-levels.py, function levels; fig:pwr-levels -->
-<metadata id="m3-figure">{"name": "s10-pwr-levels", "source": "figs/S10/s10-pwr-levels.py", "function": "levels", "labels": ["fig:pwr-levels"], "sha256": "e3f3168140227618bd8324d172ada8bbcba31e29d91cad888a4608116795e3eb", "alt": "Four boxes one under the other, joined by arrows down: 1, brackets first; 2, powers; 3, multiply and divide from left to right; 4, add and subtract from left to right."}</metadata>
+<metadata id="m3-figure">{"name": "s10-pwr-levels", "source": "figs/S10/s10-pwr-levels.py", "function": "levels", "labels": ["fig:pwr-levels"], "sha256": "dfba3e2a2088a2cc9a9d5fc39e939fa4bc23a2e759f21c84f1f566f4982b3cd2", "alt": "Four boxes one under the other, joined by arrows down: 1, brackets first; 2, powers; 3, multiply and divide from left to right; 4, add and subtract from left to right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

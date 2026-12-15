@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.33pt" height="99.55pt" viewBox="0 0 378.33 99.55">
 <!-- figure s6-ddiv-three-quarters from figs/S6/s6-ddiv-three-quarters.py, function three_quarters; fig:ddiv-three-quarters -->
-<metadata id="m3-figure">{"name": "s6-ddiv-three-quarters", "source": "figs/S6/s6-ddiv-three-quarters.py", "function": "three_quarters", "labels": ["fig:ddiv-three-quarters"], "sha256": "01ec717e7f9683a58bbffea637d1fce49a8ab5467ccdcdb1cfef9e4088ab59b1", "alt": "Three hundred squares, each cut into four equal blocks of 25 cells, with one block shaded in each. The three shaded blocks fill three quarters of one hundred square: 75 cells."}</metadata>
+<metadata id="m3-figure">{"name": "s6-ddiv-three-quarters", "source": "figs/S6/s6-ddiv-three-quarters.py", "function": "three_quarters", "labels": ["fig:ddiv-three-quarters"], "sha256": "c53e93b3a489f68c86dd8eeda7f3e8679fbd85825e3ba1c1e098b103cd874f30", "alt": "Three hundred squares, each cut into four equal blocks of 25 cells, with one block shaded in each. The three shaded blocks fill three quarters of one hundred square: 75 cells."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

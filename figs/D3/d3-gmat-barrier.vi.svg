@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.46pt" height="103.12pt" viewBox="0 0 224.46 103.12">
 <!-- figure d3-gmat-barrier from figs/D3/d3-gmat-barrier.py, function barrier; fig:gmat-barrier -->
-<metadata id="m3-figure">{"name": "d3-gmat-barrier", "source": "figs/D3/d3-gmat-barrier.py", "function": "barrier", "labels": ["fig:gmat-barrier"], "sha256": "0c8f64f9e94ca9a7f1971f3fc13e0222af8fe55000314591a2b8cdaacf9cfa7e", "alt": "Three dots s1, s2, s3 in a row at the top. Below them: three single dots u1, u2, u3; a triangle a, b, c; a triangle d, e, f; and an edge g, h drawn in gray. Thin lines join each lower group to some of s1, s2, s3."}</metadata>
+<metadata id="m3-figure">{"name": "d3-gmat-barrier", "source": "figs/D3/d3-gmat-barrier.py", "function": "barrier", "labels": ["fig:gmat-barrier"], "sha256": "1087aac4802e80d130785ddefc8d502aa6fdecee86295660d5bea1d65ea99d99", "alt": "Three dots s1, s2, s3 in a row at the top. Below them: three single dots u1, u2, u3; a triangle a, b, c; a triangle d, e, f; and an edge g, h drawn in gray. Thin lines join each lower group to some of s1, s2, s3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

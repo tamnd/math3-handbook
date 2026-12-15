@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="315.37pt" height="143.03pt" viewBox="0 0 315.37 143.03">
 <!-- figure d1-k5-k33 from figs/D1/d1-k5-k33.py, function k5_k33; fig:k5-k33 -->
-<metadata id="m3-figure">{"name": "d1-k5-k33", "source": "figs/D1/d1-k5-k33.py", "function": "k5_k33", "labels": ["fig:k5-k33"], "sha256": "683c39d50d274f9a4afc13c8118df43cc476666e12f0f248c996d72e261545dd", "alt": "Two drawings. (a) Five vertices: a triangle a, b, c, a vertex d inside it joined to a, b, c, and a vertex e below the side ab joined to a and b, to c by a curve around the left side, and to d by a straight edge that crosses ab; the crossing is ringed. (b) Six vertices on a hexagon, alternately u and w. Two long diagonals cross in the middle, ringed, and the third goes around the outside on the right."}</metadata>
+<metadata id="m3-figure">{"name": "d1-k5-k33", "source": "figs/D1/d1-k5-k33.py", "function": "k5_k33", "labels": ["fig:k5-k33"], "sha256": "eff516ae7194ef756bd2bb62b147a100d2415d73ebd33860f8b9f2c5e456b1a8", "alt": "Two drawings. (a) Five vertices: a triangle a, b, c, a vertex d inside it joined to a, b, c, and a vertex e below the side ab joined to a and b, to c by a curve around the left side, and to d by a straight edge that crosses ab; the crossing is ringed. (b) Six vertices on a hexagon, alternately u and w. Two long diagonals cross in the middle, ringed, and the third goes around the outside on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

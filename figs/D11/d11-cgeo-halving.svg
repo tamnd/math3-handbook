@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.29pt" height="180.87pt" viewBox="0 0 354.29 180.87">
 <!-- figure d11-cgeo-halving from figs/D11/d11-cgeo-halving.py, function halving; fig:cgeo-halving -->
-<metadata id="m3-figure">{"name": "d11-cgeo-halving", "source": "figs/D11/d11-cgeo-halving.py", "function": "halving", "labels": ["fig:cgeo-halving"], "sha256": "c4ef278b924ff81b76688e01ecc8629a5746c0a32fdece008e22e44ecd32d28c", "alt": "Left: seven dots, each with a short arrow through it in one common direction, and a number from 0 to 6 next to each dot; the arrow with 3 is drawn in a second colour. Right: the same dots. Three arrows pass through the dot Q in three directions, turning clockwise, with the numbers 1, 2 and 3 at their heads."}</metadata>
+<metadata id="m3-figure">{"name": "d11-cgeo-halving", "source": "figs/D11/d11-cgeo-halving.py", "function": "halving", "labels": ["fig:cgeo-halving"], "sha256": "0143bc77e6ccfdc72a33da5986441026c4deb05f2f3dd37bffeaa5b892b9a479", "alt": "Left: seven dots, each with a short arrow through it in one common direction, and a number from 0 to 6 next to each dot; the arrow with 3 is drawn in a second colour. Right: the same dots. Three arrows pass through the dot Q in three directions, turning clockwise, with the numbers 1, 2 and 3 at their heads."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

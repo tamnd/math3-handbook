@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.22pt" height="133.68pt" viewBox="0 0 308.22 133.68">
 <!-- figure a1-graph-laplacian from figs/A1/a1-graph-laplacian.py, function graph_laplacian; fig:graph-laplacian -->
-<metadata id="m3-figure">{"name": "a1-graph-laplacian", "source": "figs/A1/a1-graph-laplacian.py", "function": "graph_laplacian", "labels": ["fig:graph-laplacian"], "sha256": "f692d00e0d1fb9b73c22baa826c1a05c2892368fad0327a63e9f5162f2ba7d13", "alt": "Left: four vertices at the corners of a square with arrows along the four sides and one diagonal. Right: the 4 by 4 Laplacian matrix with the degrees 3, 2, 3, 2 on the tinted diagonal and -1 or 0 elsewhere."}</metadata>
+<metadata id="m3-figure">{"name": "a1-graph-laplacian", "source": "figs/A1/a1-graph-laplacian.py", "function": "graph_laplacian", "labels": ["fig:graph-laplacian"], "sha256": "4215eeb068474aa53452f92ecdf4ca60a2e36f508d970fe1baf337e0aed3a2ab", "alt": "Left: four vertices at the corners of a square with arrows along the four sides and one diagonal. Right: the 4 by 4 Laplacian matrix with the degrees 3, 2, 3, 2 on the tinted diagonal and -1 or 0 elsewhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

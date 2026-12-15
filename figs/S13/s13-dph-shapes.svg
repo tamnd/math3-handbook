@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="108.3pt" viewBox="0 0 377.67 108.3">
 <!-- figure s13-dph-shapes from figs/S13/s13-dph-shapes.py, function shapes; fig:dph-shapes -->
-<metadata id="m3-figure">{"name": "s13-dph-shapes", "source": "figs/S13/s13-dph-shapes.py", "function": "shapes", "labels": ["fig:dph-shapes"], "sha256": "125babf68ae6f036f0fb96d17fc286f6ed00e3383d3a6d11325860c6c00e043f", "alt": "Three dot plots. (a) The columns rise from 1 dot to 5 dots in the middle and fall back to 1, the same on both sides. (b) The tallest columns are on the left, and a few single dots trail off to the right. (c) Two groups of columns, from 1 to 4 and from 7 to 10, with nothing at 5 and 6."}</metadata>
+<metadata id="m3-figure">{"name": "s13-dph-shapes", "source": "figs/S13/s13-dph-shapes.py", "function": "shapes", "labels": ["fig:dph-shapes"], "sha256": "523b0e9309eb0fa677775d26170191675e60765f211ff3f12e9ca6545365a01d", "alt": "Three dot plots. (a) The columns rise from 1 dot to 5 dots in the middle and fall back to 1, the same on both sides. (b) The tallest columns are on the left, and a few single dots trail off to the right. (c) Two groups of columns, from 1 to 4 and from 7 to 10, with nothing at 5 and 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

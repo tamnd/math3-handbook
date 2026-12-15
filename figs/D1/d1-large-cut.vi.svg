@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.69pt" height="155.18pt" viewBox="0 0 372.69 155.18">
 <!-- figure d1-large-cut from figs/D1/d1-large-cut.py, function large_cut; fig:large-cut -->
-<metadata id="m3-figure">{"name": "d1-large-cut", "source": "figs/D1/d1-large-cut.py", "function": "large_cut", "labels": ["fig:large-cut"], "sha256": "c28b2f449b55a2423dd028ce73cecd2f7321bc616177e7c40237defd37a10767", "alt": "Two panels. Left: the Petersen graph, an outer pentagon, an inner five-pointed star and five spokes. Some vertices are light and some dark; the 9 edges that join a light and a dark vertex are thick, the other 6 thin. Right: a bar chart of the number of the 1024 choices of sides for each cut size from 0 to 12, centred near 7.5, with a dashed line at the mean 15/2."}</metadata>
+<metadata id="m3-figure">{"name": "d1-large-cut", "source": "figs/D1/d1-large-cut.py", "function": "large_cut", "labels": ["fig:large-cut"], "sha256": "2a8985c27124beded625d6fca95192058cb5adf0017b8c2f2e6e5e7cb4d1c6e2", "alt": "Two panels. Left: the Petersen graph, an outer pentagon, an inner five-pointed star and five spokes. Some vertices are light and some dark; the 9 edges that join a light and a dark vertex are thick, the other 6 thin. Right: a bar chart of the number of the 1024 choices of sides for each cut size from 0 to 12, centred near 7.5, with a dashed line at the mean 15/2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

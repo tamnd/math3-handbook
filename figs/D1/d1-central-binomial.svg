@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="318.92pt" height="174.03pt" viewBox="0 0 318.92 174.03">
 <!-- figure d1-central-binomial from figs/D1/d1-central-binomial.py, function central; fig:central-binomial -->
-<metadata id="m3-figure">{"name": "d1-central-binomial", "source": "figs/D1/d1-central-binomial.py", "function": "central", "labels": ["fig:central-binomial"], "sha256": "9a6850786c33b91e08c9e2bc57a1b4a337294425998b71ce3dc066aed3e1b23e", "alt": "A bar chart with 21 bars for k = 0 to 20. The bars rise from height 1 to the tallest bar 184756 at k = 10 and fall again, symmetric about the middle. A dashed horizontal line at height 49932 crosses the bars; the bars for k from 7 to 13 rise above it."}</metadata>
+<metadata id="m3-figure">{"name": "d1-central-binomial", "source": "figs/D1/d1-central-binomial.py", "function": "central", "labels": ["fig:central-binomial"], "sha256": "dbe1c4f78670de537573780c4dcb29e3e49fb3d33a6f59bce25ec13b78cd0585", "alt": "A bar chart with 21 bars for k = 0 to 20. The bars rise from height 1 to the tallest bar 184756 at k = 10 and fall again, symmetric about the middle. A dashed horizontal line at height 49932 crosses the bars; the bars for k from 7 to 13 rise above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

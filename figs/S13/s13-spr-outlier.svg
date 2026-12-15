@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.6pt" height="164.41pt" viewBox="0 0 299.6 164.41">
 <!-- figure s13-spr-outlier from figs/S13/s13-spr-outlier.py, function outl; fig:spr-outlier -->
-<metadata id="m3-figure">{"name": "s13-spr-outlier", "source": "figs/S13/s13-spr-outlier.py", "function": "outl", "labels": ["fig:spr-outlier"], "sha256": "662e8902c85b409b2b6b348d87e2150446a8bb7440c675a1025e8fa181f62758", "alt": "Two dot plots on scales from 15 to 85 minutes. Top: the 12 homework times from 20 to 44, with the range 24 and the interquartile range 10 marked. Bottom: the same times, but 44 is now 80. The range arrow is much longer, 60, and the interquartile range is still 10."}</metadata>
+<metadata id="m3-figure">{"name": "s13-spr-outlier", "source": "figs/S13/s13-spr-outlier.py", "function": "outl", "labels": ["fig:spr-outlier"], "sha256": "42e3b9fa870861f33ab1a0904b0faeded8562cfaa16f2ada42ca9dc1e6d642b0", "alt": "Two dot plots on scales from 15 to 85 minutes. Top: the 12 homework times from 20 to 44, with the range 24 and the interquartile range 10 marked. Bottom: the same times, but 44 is now 80. The range arrow is much longer, 60, and the interquartile range is still 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

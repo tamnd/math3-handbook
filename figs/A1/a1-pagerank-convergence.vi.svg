@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.35pt" height="178.02pt" viewBox="0 0 294.35 178.02">
 <!-- figure a1-pagerank-convergence from figs/A1/a1-pagerank-convergence.py, function pagerank_convergence; fig:pagerank-convergence -->
-<metadata id="m3-figure">{"name": "a1-pagerank-convergence", "source": "figs/A1/a1-pagerank-convergence.py", "function": "pagerank_convergence", "labels": ["fig:pagerank-convergence"], "sha256": "508981f75845c726d5f39b62d88f5f1f014ce154c8c36620ca5824d4ee77c6e4", "alt": "Three falling lines on a scale of powers of ten against the step number. The steepest, for 0.85, reaches about 10 to the -9 after 120 steps; the line for 0.99 falls only slightly."}</metadata>
+<metadata id="m3-figure">{"name": "a1-pagerank-convergence", "source": "figs/A1/a1-pagerank-convergence.py", "function": "pagerank_convergence", "labels": ["fig:pagerank-convergence"], "sha256": "d3d138abb05092e2357b97b33a272c8cd6e81777839253bfefea81eeb32ff26d", "alt": "Three falling lines on a scale of powers of ten against the step number. The steepest, for 0.85, reaches about 10 to the -9 after 120 steps; the line for 0.99 falls only slightly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

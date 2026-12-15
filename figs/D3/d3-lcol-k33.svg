@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.93pt" height="99.84pt" viewBox="0 0 284.93 99.84">
-<!-- figure d3-lcol-k33 from figs/D3/d3-lcol-k33.py, function k33; no label -->
-<metadata id="m3-figure">{"name": "d3-lcol-k33", "source": "figs/D3/d3-lcol-k33.py", "function": "k33", "labels": [], "sha256": "73f9d6fdbc8529de1c47d9d4511094bbf3509eac8558c5677770cd6eb7f5eccd", "alt": "Two panels, each with the six dots of the complete bipartite graph and the lists {1,2}, {1,3}, {2,3} in each row; the chosen color of a dot is printed in bold. (a) The top dots get 1, 1, 2; the bottom dot with the list {1,2} is hollow, since both its colors are used above. (b) The top dots get 2, 3, 3; the bottom dot with the list {2,3} is hollow."}</metadata>
+<!-- figure d3-lcol-k33 from figs/D3/d3-lcol-k33.py, function k33; fig:lcol-k33 -->
+<metadata id="m3-figure">{"name": "d3-lcol-k33", "source": "figs/D3/d3-lcol-k33.py", "function": "k33", "labels": ["fig:lcol-k33"], "sha256": "73f9d6fdbc8529de1c47d9d4511094bbf3509eac8558c5677770cd6eb7f5eccd", "alt": "Two panels, each with the six dots of the complete bipartite graph and the lists {1,2}, {1,3}, {2,3} in each row; the chosen color of a dot is printed in bold. (a) The top dots get 1, 1, 2; the bottom dot with the list {1,2} is hollow, since both its colors are used above. (b) The top dots get 2, 3, 3; the bottom dot with the list {2,3} is hollow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

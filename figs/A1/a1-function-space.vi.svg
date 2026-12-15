@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.33pt" height="147.95pt" viewBox="0 0 378.33 147.95">
 <!-- figure a1-function-space from figs/A1/a1-function-space.py, function functions; fig:function-space -->
-<metadata id="m3-figure">{"name": "a1-function-space", "source": "figs/A1/a1-function-space.py", "function": "functions", "labels": ["fig:function-space"], "sha256": "b276a660bea5982714d774d0a7befc0f66de51ac5039ae4a89214ec4a688224a", "alt": "Left: three dots above the points 1, 2, 3 at heights 2, -1 and 1.5. Right: a wave on the interval from 0 to 1 and the wave twice as high."}</metadata>
+<metadata id="m3-figure">{"name": "a1-function-space", "source": "figs/A1/a1-function-space.py", "function": "functions", "labels": ["fig:function-space"], "sha256": "b262d8d0193ab09040f9c9ca1eb87c5bbe7d4edf4e5b0ba8c723ffcf459f46fc", "alt": "Left: three dots above the points 1, 2, 3 at heights 2, -1 and 1.5. Right: a wave on the interval from 0 to 1 and the wave twice as high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

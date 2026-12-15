@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.93pt" height="168.74pt" viewBox="0 0 359.93 168.74">
 <!-- figure s13-ask-kinds from figs/S13/s13-ask-kinds.py, function kinds; fig:ask-kinds -->
-<metadata id="m3-figure">{"name": "s13-ask-kinds", "source": "figs/S13/s13-ask-kinds.py", "function": "kinds", "labels": ["fig:ask-kinds"], "sha256": "b646eb629614fe843fb7e5deafe92207d3b8ad4967a3874a73dc858f06c57e87", "alt": "A table with six rows, one for each of Mai, Leo, Kim, Ben, Sam and Minh, and five columns: the way to school, the minutes to school, the number of brothers and sisters, the month of birth and the shoe size. The heads of the columns for the way and the month are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "s13-ask-kinds", "source": "figs/S13/s13-ask-kinds.py", "function": "kinds", "labels": ["fig:ask-kinds"], "sha256": "302cb22679f1403f2868afbfcc28177437b8e479b796bc366ec1a794c1a9309e", "alt": "A table with six rows, one for each of Mai, Leo, Kim, Ben, Sam and Minh, and five columns: the way to school, the minutes to school, the number of brothers and sisters, the month of birth and the shoe size. The heads of the columns for the way and the month are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

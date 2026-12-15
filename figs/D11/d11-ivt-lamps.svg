@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.31pt" height="96.79pt" viewBox="0 0 303.31 96.79">
 <!-- figure d11-ivt-lamps from figs/D11/d11-ivt-lamps.py, function lamps; fig:ivt-lamps -->
-<metadata id="m3-figure">{"name": "d11-ivt-lamps", "source": "figs/D11/d11-ivt-lamps.py", "function": "lamps", "labels": ["fig:ivt-lamps"], "sha256": "e9e590599933929a4acfe66fa1d0fddd8fc861224e21716dd5459d212e77e11b", "alt": "Two rows of ten numbered squares, one above the other, each square holding a lamp drawn as a circle, filled when the lamp is on. The squares are in three shades by the remainder of the number on division by 3. In the top row the lamps 1, 4, 5 and 9 are on. A bracket marks the lamps 4, 5 and 6, and in the bottom row the lamps 1, 6 and 9 are on."}</metadata>
+<metadata id="m3-figure">{"name": "d11-ivt-lamps", "source": "figs/D11/d11-ivt-lamps.py", "function": "lamps", "labels": ["fig:ivt-lamps"], "sha256": "97df2445c644ce65d5b8c9edd4a5fe8170a85587d05a59fc3a088e6a1bf16f8f", "alt": "Two rows of ten numbered squares, one above the other, each square holding a lamp drawn as a circle, filled when the lamp is on. The squares are in three shades by the remainder of the number on division by 3. In the top row the lamps 1, 4, 5 and 9 are on. A bracket marks the lamps 4, 5 and 6, and in the bottom row the lamps 1, 6 and 9 are on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

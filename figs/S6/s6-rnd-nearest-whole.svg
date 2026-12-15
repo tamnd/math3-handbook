@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.75pt" height="68.34pt" viewBox="0 0 301.75 68.34">
 <!-- figure s6-rnd-nearest-whole from figs/S6/s6-rnd-nearest-whole.py, function nearest_whole; fig:rnd-nearest-whole -->
-<metadata id="m3-figure">{"name": "s6-rnd-nearest-whole", "source": "figs/S6/s6-rnd-nearest-whole.py", "function": "nearest_whole", "labels": ["fig:rnd-nearest-whole"], "sha256": "ba91191873f0a8f892019994a48d7cce45c50b1aec9323867bf27a0c4d7721a3", "alt": "A number line from 3 to 4 in tenths with a dashed line at 3.5. An arrow goes from 3.4 back to 3, and an arrow goes from 3.7 on to 4."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rnd-nearest-whole", "source": "figs/S6/s6-rnd-nearest-whole.py", "function": "nearest_whole", "labels": ["fig:rnd-nearest-whole"], "sha256": "b8d8ad5f09d7470b0eb342aad3b0929acfd5f0d83b201a07e80cefc4682560b0", "alt": "A number line from 3 to 4 in tenths with a dashed line at 3.5. An arrow goes from 3.4 back to 3, and an arrow goes from 3.7 on to 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

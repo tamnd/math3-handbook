@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="137.62pt" height="174.96pt" viewBox="0 0 137.62 174.96">
 <!-- figure a1-cross-area from figs/A1/a1-cross-area.py, function cross_area; fig:cross-area -->
-<metadata id="m3-figure">{"name": "a1-cross-area", "source": "figs/A1/a1-cross-area.py", "function": "cross_area", "labels": ["fig:cross-area"], "sha256": "880ecfe7ea673fe74450e13bdd207a3c6236e45c2062f75a2bdfb529e2b401b3"}</metadata>
+<metadata id="m3-figure">{"name": "a1-cross-area", "source": "figs/A1/a1-cross-area.py", "function": "cross_area", "labels": ["fig:cross-area"], "sha256": "c1a349f0ae1e3b3911cc0caaf33377b675d0e5a29ce9c9826b947bb32e823aa1"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

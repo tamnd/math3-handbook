@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.45pt" height="165.79pt" viewBox="0 0 310.45 165.79">
 <!-- figure a1-residuals-squares from figs/A1/a1-residuals-squares.py, function squares; fig:residuals-squares -->
-<metadata id="m3-figure">{"name": "a1-residuals-squares", "source": "figs/A1/a1-residuals-squares.py", "function": "squares", "labels": ["fig:residuals-squares"], "sha256": "77a6d9982d9c19f27c94020b4b5b719bcc503ac49617cf2ee7555c05d89f6bbe", "alt": "Two copies of the four points with a line through each copy. Each point carries a shaded square whose side is its vertical distance to the line. On the left, for the best line, the squares have total area 0.70. On the right, for the line y = 1 + 0.8 t, they have total area 0.76."}</metadata>
+<metadata id="m3-figure">{"name": "a1-residuals-squares", "source": "figs/A1/a1-residuals-squares.py", "function": "squares", "labels": ["fig:residuals-squares"], "sha256": "de1092b82966c62254bd3ec9a9ac3b5a8907bea70d3be3ec5d99ce0c76267e71", "alt": "Two copies of the four points with a line through each copy. Each point carries a shaded square whose side is its vertical distance to the line. On the left, for the best line, the squares have total area 0.70. On the right, for the line y = 1 + 0.8 t, they have total area 0.76."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

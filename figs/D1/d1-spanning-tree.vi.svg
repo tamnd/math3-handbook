@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="213.69pt" height="106.48pt" viewBox="0 0 213.69 106.48">
 <!-- figure d1-spanning-tree from figs/D1/d1-spanning-tree.py, function spanning; fig:spanning-tree -->
-<metadata id="m3-figure">{"name": "d1-spanning-tree", "source": "figs/D1/d1-spanning-tree.py", "function": "spanning", "labels": ["fig:spanning-tree"], "sha256": "12501a6d7e7434e4ca193c33e97d10b19630e2e9a69efcc506a8c7c0462f3ef7", "alt": "Two copies of a cube drawn as two overlapping squares, with eight dots and twelve edges. In each copy seven edges are coloured and the other five are light grey. Left: the coloured edges spread out from the corner s in three directions. Right: the coloured edges form one long path that starts at s and visits all corners."}</metadata>
+<metadata id="m3-figure">{"name": "d1-spanning-tree", "source": "figs/D1/d1-spanning-tree.py", "function": "spanning", "labels": ["fig:spanning-tree"], "sha256": "3825b2b8b0e81f5fe3bd044cbf38569e222cadaad00472756f8149f87bcbf89f", "alt": "Two copies of a cube drawn as two overlapping squares, with eight dots and twelve edges. In each copy seven edges are coloured and the other five are light grey. Left: the coloured edges spread out from the corner s in three directions. Right: the coloured edges form one long path that starts at s and visits all corners."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

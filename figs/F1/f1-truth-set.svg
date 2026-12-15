@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.55pt" height="117.54pt" viewBox="0 0 302.55 117.54">
 <!-- figure f1-truth-set from figs/F1/f1-truth-set.py, function truth_set; fig:quant-truth-set -->
-<metadata id="m3-figure">{"name": "f1-truth-set", "source": "figs/F1/f1-truth-set.py", "function": "truth_set", "labels": ["fig:quant-truth-set"], "sha256": "4324596b408579c85df581df540016e0e4469b84f445dd6a174ed788be217161", "alt": "Twenty-four dots in three rows of eight, numbered 1 to 24, inside a rounded frame marked D. The dots of the primes 2, 3, 5, 7, 11, 13, 17, 19 and 23 are filled and the other dots are hollow."}</metadata>
+<metadata id="m3-figure">{"name": "f1-truth-set", "source": "figs/F1/f1-truth-set.py", "function": "truth_set", "labels": ["fig:quant-truth-set"], "sha256": "88c5c07cdaa96ebc9799a06602331f6c6bda9829b94ceb913d16a4b229c29c70", "alt": "Twenty-four dots in three rows of eight, numbered 1 to 24, inside a rounded frame marked D. The dots of the primes 2, 3, 5, 7, 11, 13, 17, 19 and 23 are filled and the other dots are hollow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

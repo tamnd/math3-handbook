@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="238.54pt" height="104.93pt" viewBox="0 0 238.54 104.93">
-<!-- figure d3-tur-kst from figs/D3/d3-tur-kst.py, function kst; no label -->
-<metadata id="m3-figure">{"name": "d3-tur-kst", "source": "figs/D3/d3-tur-kst.py", "function": "kst", "labels": [], "sha256": "d174907857ede107f129cc0904a29613484a92ee37f50780c0a5f4d9b72a2e44", "alt": "Two panels. (a) A dot v above a row of four dots, joined to all four; the edges to the first and third dots are thick and colored, a star with two leaves. (b) Two dots x and y below three dots c1, c2, c3. The dots c1 and c2 are joined to both x and y by thick colored edges; c3 is joined to x only."}</metadata>
+<!-- figure d3-tur-kst from figs/D3/d3-tur-kst.py, function kst; fig:tur-kst -->
+<metadata id="m3-figure">{"name": "d3-tur-kst", "source": "figs/D3/d3-tur-kst.py", "function": "kst", "labels": ["fig:tur-kst"], "sha256": "d174907857ede107f129cc0904a29613484a92ee37f50780c0a5f4d9b72a2e44", "alt": "Two panels. (a) A dot v above a row of four dots, joined to all four; the edges to the first and third dots are thick and colored, a star with two leaves. (b) Two dots x and y below three dots c1, c2, c3. The dots c1 and c2 are joined to both x and y by thick colored edges; c3 is joined to x only."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

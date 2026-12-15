@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.42pt" height="154.11pt" viewBox="0 0 320.42 154.11">
 <!-- figure d11-ogr-model from figs/D11/d11-ogr-model.py, function model; fig:ogr-model -->
-<metadata id="m3-figure">{"name": "d11-ogr-model", "source": "figs/D11/d11-ogr-model.py", "function": "model", "labels": ["fig:ogr-model"], "sha256": "a94846feeca396e48f032cba836a0c8e833b365d9c5b617aeb55bcc799b73596", "alt": "Left: a three by three board. Hollow circles in the two top corners are the white knights, and filled circles in the two bottom corners are the black knights. Lines join the centres of the eight outer cells that are a knight move apart; they form a star-like closed path. Right: the same eight cells as the corners of an octagon, each joined to its two neighbours. Going round, the knights sit black, empty, black, empty, white, empty, white, empty."}</metadata>
+<metadata id="m3-figure">{"name": "d11-ogr-model", "source": "figs/D11/d11-ogr-model.py", "function": "model", "labels": ["fig:ogr-model"], "sha256": "7fcb1e844476f0915f4f95d8c97adcc0304775ad36804701ac9f62522d900deb", "alt": "Left: a three by three board. Hollow circles in the two top corners are the white knights, and filled circles in the two bottom corners are the black knights. Lines join the centres of the eight outer cells that are a knight move apart; they form a star-like closed path. Right: the same eight cells as the corners of an octagon, each joined to its two neighbours. Going round, the knights sit black, empty, black, empty, white, empty, white, empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

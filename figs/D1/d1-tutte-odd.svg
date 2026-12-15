@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="148.82pt" height="137.14pt" viewBox="0 0 148.82 137.14">
 <!-- figure d1-tutte-odd from figs/D1/d1-tutte-odd.py, function tutte_odd; fig:tutte-odd -->
-<metadata id="m3-figure">{"name": "d1-tutte-odd", "source": "figs/D1/d1-tutte-odd.py", "function": "tutte_odd", "labels": ["fig:tutte-odd"], "sha256": "4d653c186dbc88571483b6d19b26512eed0e3f78a7ec14154454958a79c7fc5c", "alt": "A dot s in the middle, coloured, with three edges to three groups of five dots, at the top, lower left and lower right. Each group is drawn in a dashed oval and is a square with both diagonals, one side of which is broken by the dot that is joined to s."}</metadata>
+<metadata id="m3-figure">{"name": "d1-tutte-odd", "source": "figs/D1/d1-tutte-odd.py", "function": "tutte_odd", "labels": ["fig:tutte-odd"], "sha256": "f29c2f2da5ab57cb2e0bacbe19b777f2007132cfd676b212296e3f5ad688c604", "alt": "A dot s in the middle, coloured, with three edges to three groups of five dots, at the top, lower left and lower right. Each group is drawn in a dashed oval and is a square with both diagonals, one side of which is broken by the dot that is joined to s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

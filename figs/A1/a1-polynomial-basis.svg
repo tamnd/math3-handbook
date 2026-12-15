@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.25pt" height="154.32pt" viewBox="0 0 341.25 154.32">
 <!-- figure a1-polynomial-basis from figs/A1/a1-polynomial-basis.py, function polys; fig:polynomial-basis -->
-<metadata id="m3-figure">{"name": "a1-polynomial-basis", "source": "figs/A1/a1-polynomial-basis.py", "function": "polys", "labels": ["fig:polynomial-basis"], "sha256": "612cb67d5ff66fb444ffbbeea35ff26c3ef5a175f05bfd9787801bd04ef4da3f", "alt": "Two panels of graphs. Left: the constant 1, the line x and the parabola x squared. Right: three parabolas L0, L1 and L2; each is 1 at one of the points 0, 1, 2 and 0 at the other two, marked with dots."}</metadata>
+<metadata id="m3-figure">{"name": "a1-polynomial-basis", "source": "figs/A1/a1-polynomial-basis.py", "function": "polys", "labels": ["fig:polynomial-basis"], "sha256": "ab4793b8ab3dc3593137d48e1bd7c6c913eaa25c0217bbd873df2b6c33ad28e2", "alt": "Two panels of graphs. Left: the constant 1, the line x and the parabola x squared. Right: three parabolas L0, L1 and L2; each is 1 at one of the points 0, 1, 2 and 0 at the other two, marked with dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

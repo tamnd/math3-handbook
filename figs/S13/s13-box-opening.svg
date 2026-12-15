@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.02pt" height="108.48pt" viewBox="0 0 369.02 108.48">
 <!-- figure s13-box-opening from figs/S13/s13-box-opening.py, function opening; fig:box-opening -->
-<metadata id="m3-figure">{"name": "s13-box-opening", "source": "figs/S13/s13-box-opening.py", "function": "opening", "labels": ["fig:box-opening"], "sha256": "d0af561e4c3a6dbb2050af54140cf26d3e358b65cc8dabf876726a2edc5ee652", "alt": "Two dot plots on scales from 110 to 190 centimetres. Class 7A: 15 dots spread from 128 to 182. Class 7B: 15 dots spread from 118 to 160. The two groups of dots overlap over most of their length."}</metadata>
+<metadata id="m3-figure">{"name": "s13-box-opening", "source": "figs/S13/s13-box-opening.py", "function": "opening", "labels": ["fig:box-opening"], "sha256": "4f43785d5ec8133a47239b01fec721764a5c99564535e5e03f2f992f68716310", "alt": "Two dot plots on scales from 110 to 190 centimetres. Class 7A: 15 dots spread from 128 to 182. Class 7B: 15 dots spread from 118 to 160. The two groups of dots overlap over most of their length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

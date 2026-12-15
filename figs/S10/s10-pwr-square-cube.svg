@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.19pt" height="130.47pt" viewBox="0 0 294.19 130.47">
 <!-- figure s10-pwr-square-cube from figs/S10/s10-pwr-square-cube.py, function square_cube; fig:pwr-square-cube -->
-<metadata id="m3-figure">{"name": "s10-pwr-square-cube", "source": "figs/S10/s10-pwr-square-cube.py", "function": "square_cube", "labels": ["fig:pwr-square-cube"], "sha256": "141aad1bd271f44eb46e7e8c52546146714ea2fe3ae4a94d9f9f94d52f21dc87", "alt": "Left: a square cut into 4 rows of 4 unit squares, labelled 4 squared equals 16. Right: a cube built from 2 layers of 2 by 2 unit cubes, labelled 2 cubed equals 8."}</metadata>
+<metadata id="m3-figure">{"name": "s10-pwr-square-cube", "source": "figs/S10/s10-pwr-square-cube.py", "function": "square_cube", "labels": ["fig:pwr-square-cube"], "sha256": "16e5a427f49db8fa40d1ff8863d7ec73d66f12e381c578d0c285487d895d7073", "alt": "Left: a square cut into 4 rows of 4 unit squares, labelled 4 squared equals 16. Right: a cube built from 2 layers of 2 by 2 unit cubes, labelled 2 cubed equals 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

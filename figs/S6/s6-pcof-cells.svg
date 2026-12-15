@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="217.81pt" height="149.19pt" viewBox="0 0 217.81 149.19">
 <!-- figure s6-pcof-cells from figs/S6/s6-pcof-cells.py, function cells_fig; fig:pcof-cells -->
-<metadata id="m3-figure">{"name": "s6-pcof-cells", "source": "figs/S6/s6-pcof-cells.py", "function": "cells_fig", "labels": ["fig:pcof-cells"], "sha256": "4918b8943a37618a70ea989c34ef5c3a22af5382f8800ddc54b8f79d27cefdd7", "alt": "A hundred square for 300 grams of rice. Each cell is 3 grams. 35 cells are shaded, which is 105 grams."}</metadata>
+<metadata id="m3-figure">{"name": "s6-pcof-cells", "source": "figs/S6/s6-pcof-cells.py", "function": "cells_fig", "labels": ["fig:pcof-cells"], "sha256": "79e9a0773d26fbfc3266026332db0f22c11fe9624c93d84d096b7c8475cc1fc9", "alt": "A hundred square for 300 grams of rice. Each cell is 3 grams. 35 cells are shaded, which is 105 grams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

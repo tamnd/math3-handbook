@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.42pt" height="100.16pt" viewBox="0 0 360.42 100.16">
 <!-- figure d11-cgeo-gallery from figs/D11/d11-cgeo-gallery.py, function gallery; fig:cgeo-gallery -->
-<metadata id="m3-figure">{"name": "d11-cgeo-gallery", "source": "figs/D11/d11-cgeo-gallery.py", "function": "gallery", "labels": ["fig:cgeo-gallery"], "sha256": "d9143d588f588b0212c6f4010194a19b949e7b97c0f412f21ce46c3c92ce1c82", "alt": "Left: a polygon with eleven corners cut into nine triangles by thin lines. Each corner is a dot of one of three kinds, and the three corners of every triangle have three different kinds; three corners are circled. Right: a comb, a long thin strip at the bottom with four tall triangular teeth, twelve corners in all."}</metadata>
+<metadata id="m3-figure">{"name": "d11-cgeo-gallery", "source": "figs/D11/d11-cgeo-gallery.py", "function": "gallery", "labels": ["fig:cgeo-gallery"], "sha256": "7e32c7589a2ddb1e7ce336aa230fc9b3c435af75ed6339fe2fbfbc64e4c826a1", "alt": "Left: a polygon with eleven corners cut into nine triangles by thin lines. Each corner is a dot of one of three kinds, and the three corners of every triangle have three different kinds; three corners are circled. Right: a comb, a long thin strip at the bottom with four tall triangular teeth, twelve corners in all."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

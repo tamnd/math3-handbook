@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="96.67pt" viewBox="0 0 302.16 96.67">
 <!-- figure s6-pcof-discount from figs/S6/s6-pcof-discount.py, function discount; fig:pcof-discount -->
-<metadata id="m3-figure">{"name": "s6-pcof-discount", "source": "figs/S6/s6-pcof-discount.py", "function": "discount", "labels": ["fig:pcof-discount"], "sha256": "9da8edd25ba5893e50efb85069ad267698310ec08c7ac541d3d33f3f3823192e", "alt": "A bar for a price of 80 cut into 5 parts of 16. Four parts are shaded: pay 64, which is 80 percent. One part is hatched: 16 off, which is 20 percent."}</metadata>
+<metadata id="m3-figure">{"name": "s6-pcof-discount", "source": "figs/S6/s6-pcof-discount.py", "function": "discount", "labels": ["fig:pcof-discount"], "sha256": "1c2021dbedfff5ceec114a7f7580c239e6ae736b3acebc3ec4979cd5454982fa", "alt": "A bar for a price of 80 cut into 5 parts of 16. Four parts are shaded: pay 64, which is 80 percent. One part is hatched: 16 off, which is 20 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

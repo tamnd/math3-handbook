@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.26pt" height="126.32pt" viewBox="0 0 302.26 126.32">
 <!-- figure s6-dpl-game-cards from figs/S6/s6-dpl-game-cards.py, function game_cards; fig:dpl-game-cards -->
-<metadata id="m3-figure">{"name": "s6-dpl-game-cards", "source": "figs/S6/s6-dpl-game-cards.py", "function": "game_cards", "labels": ["fig:dpl-game-cards"], "sha256": "db9d59ab832c106e2021b393cfcff042b3ce2b08e1663e67c120509e40349b21", "alt": "Six shaded cards: times 10, times 100, times 1000, divided by 10, divided by 100 and divided by 1000. Below them, a number card 4.8, a card face down, and a number card 0.048."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dpl-game-cards", "source": "figs/S6/s6-dpl-game-cards.py", "function": "game_cards", "labels": ["fig:dpl-game-cards"], "sha256": "9841a1fd55d0bfddc3f189824205b24c65367f8967912784a8bbe52a03212781", "alt": "Six shaded cards: times 10, times 100, times 1000, divided by 10, divided by 100 and divided by 1000. Below them, a number card 4.8, a card face down, and a number card 0.048."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

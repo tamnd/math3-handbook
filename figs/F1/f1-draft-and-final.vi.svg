@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.42pt" height="140.7pt" viewBox="0 0 365.42 140.7">
 <!-- figure f1-draft-and-final from figs/F1/f1-draft-and-final.py, function draft_final; fig:draft-and-final -->
-<metadata id="m3-figure">{"name": "f1-draft-and-final", "source": "figs/F1/f1-draft-and-final.py", "function": "draft_final", "labels": ["fig:draft-and-final"], "sha256": "4e865c24fc538a383b17774b4e533b0d2f9e28f8e85a816255bc2089704de6cc", "alt": "Two panels. (a) A draft in short notes: 'want: z in C is hit'; an arrow 'g onto' to 'y in B, g(y) = z'; an arrow 'f onto' to 'x in A, f(x) = y'; then 'g(f(x)) = z' and the word done. (b) The final proof in five lines: Let z in C. Since g is surjective, there is y in B with g(y) = z. Since f is surjective, there is x in A with f(x) = y. Then (g after f)(x) = g(f(x)) = g(y) = z. So g after f is surjective."}</metadata>
+<metadata id="m3-figure">{"name": "f1-draft-and-final", "source": "figs/F1/f1-draft-and-final.py", "function": "draft_final", "labels": ["fig:draft-and-final"], "sha256": "8a9d8921c582aa63578d5cf17387ddce2a250fd2b7f4e7fac46b296728232976", "alt": "Two panels. (a) A draft in short notes: 'want: z in C is hit'; an arrow 'g onto' to 'y in B, g(y) = z'; an arrow 'f onto' to 'x in A, f(x) = y'; then 'g(f(x)) = z' and the word done. (b) The final proof in five lines: Let z in C. Since g is surjective, there is y in B with g(y) = z. Since f is surjective, there is x in A with f(x) = y. Then (g after f)(x) = g(f(x)) = g(y) = z. So g after f is surjective."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

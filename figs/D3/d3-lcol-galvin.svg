@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="275.18pt" height="148.58pt" viewBox="0 0 275.18 148.58">
-<!-- figure d3-lcol-galvin from figs/D3/d3-lcol-galvin.py, function galvin; no label -->
-<metadata id="m3-figure">{"name": "d3-lcol-galvin", "source": "figs/D3/d3-lcol-galvin.py", "function": "galvin", "labels": [], "sha256": "c2efa8305afc71b51767c3ffb1eb03c22680e78247bc7894464c7f268cbce053", "alt": "Two panels. (a) The complete bipartite graph with x1, x2, x3 on the left and y1, y2, y3 on the right, its nine edges in three colors with three dash patterns. (b) Nine dots in three rows and three columns, one for each edge, each labelled with its color. In each row the arrows go from smaller to larger color, and in each column from larger to smaller; each dot has two arrows out. The three dots of color 3 are filled, and every other dot has an arrow to one of them."}</metadata>
+<!-- figure d3-lcol-galvin from figs/D3/d3-lcol-galvin.py, function galvin; fig:lcol-galvin -->
+<metadata id="m3-figure">{"name": "d3-lcol-galvin", "source": "figs/D3/d3-lcol-galvin.py", "function": "galvin", "labels": ["fig:lcol-galvin"], "sha256": "c2efa8305afc71b51767c3ffb1eb03c22680e78247bc7894464c7f268cbce053", "alt": "Two panels. (a) The complete bipartite graph with x1, x2, x3 on the left and y1, y2, y3 on the right, its nine edges in three colors with three dash patterns. (b) Nine dots in three rows and three columns, one for each edge, each labelled with its color. In each row the arrows go from smaller to larger color, and in each column from larger to smaller; each dot has two arrows out. The three dots of color 3 are filled, and every other dot has an arrow to one of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="207.09pt" height="170.52pt" viewBox="0 0 207.09 170.52">
 <!-- figure a1-traffic-network from figs/A1/a1-traffic-network.py; fig:traffic-network -->
-<metadata id="m3-figure">{"name": "a1-traffic-network", "source": "figs/A1/a1-traffic-network.py", "function": "", "labels": ["fig:traffic-network"], "sha256": "7401a24d9f28d112a262482aee410618ce6e38322ca2acebdd6c2ff1d3efe282"}</metadata>
+<metadata id="m3-figure">{"name": "a1-traffic-network", "source": "figs/A1/a1-traffic-network.py", "function": "", "labels": ["fig:traffic-network"], "sha256": "75e9fb304d5457bd51f61895432be2447974ad9917597df33ba94cd4edf19263"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

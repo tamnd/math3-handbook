@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.59pt" height="131.82pt" viewBox="0 0 379.59 131.82">
-<!-- figure d3-tur-turan-graph from figs/D3/d3-tur-turan-graph.py, function turan_graph; no label -->
-<metadata id="m3-figure">{"name": "d3-tur-turan-graph", "source": "figs/D3/d3-tur-turan-graph.py", "function": "turan_graph", "labels": [], "sha256": "68de874edb9c59d951a0c96be4f428b6b960695a717bbfef7d19f1fb5ee1d975", "alt": "Three panels. (a) Two columns of five dots, each dot joined to all five dots of the other column. (b) Three groups of four, three and three dots, each dot joined to all dots of the other groups. (c) Four groups of three, three, two and two dots, joined in the same way."}</metadata>
+<!-- figure d3-tur-turan-graph from figs/D3/d3-tur-turan-graph.py, function turan_graph; fig:tur-turan-graph -->
+<metadata id="m3-figure">{"name": "d3-tur-turan-graph", "source": "figs/D3/d3-tur-turan-graph.py", "function": "turan_graph", "labels": ["fig:tur-turan-graph"], "sha256": "68de874edb9c59d951a0c96be4f428b6b960695a717bbfef7d19f1fb5ee1d975", "alt": "Three panels. (a) Two columns of five dots, each dot joined to all five dots of the other column. (b) Three groups of four, three and three dots, each dot joined to all dots of the other groups. (c) Four groups of three, three, two and two dots, joined in the same way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

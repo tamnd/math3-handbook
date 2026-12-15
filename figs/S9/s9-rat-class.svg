@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.58pt" height="111.14pt" viewBox="0 0 298.58 111.14">
 <!-- figure s9-rat-class from figs/S9/s9-rat-class.py, function klass; fig:rat-class -->
-<metadata id="m3-figure">{"name": "s9-rat-class", "source": "figs/S9/s9-rat-class.py", "function": "klass", "labels": ["fig:rat-class"], "sha256": "e2c69dfcb93a1881ce3008b14c5a3efb74b248483d15ac390f6eb3b32aa36320", "alt": "28 counters in 4 rows of 7: 12 dark counters for the girls and 16 rings for the boys."}</metadata>
+<metadata id="m3-figure">{"name": "s9-rat-class", "source": "figs/S9/s9-rat-class.py", "function": "klass", "labels": ["fig:rat-class"], "sha256": "34d6ee19ab298eed02f9da2498b82f822a9b82e9e4583148b7ecf98ffa6e609b", "alt": "28 counters in 4 rows of 7: 12 dark counters for the girls and 16 rings for the boys."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

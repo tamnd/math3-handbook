@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="275.46pt" height="136.02pt" viewBox="0 0 275.46 136.02">
 <!-- figure s13-frq-pins from figs/S13/s13-frq-pins.py, function pins; fig:frq-pins -->
-<metadata id="m3-figure">{"name": "s13-frq-pins", "source": "figs/S13/s13-frq-pins.py", "function": "pins", "labels": ["fig:frq-pins"], "sha256": "40b3c310f342594e9b78a2dd6da981da0a10686ab3abde918fe4eaa8bf8d8e0d", "alt": "A bar graph of the relative frequency of point up for five groups of 20 throws each: 0.7, 0.55, 0.65, 0.45 and 0.75. A sixth, darker bar for all 100 throws together is at 0.62, and a dashed line at 0.62 runs across the graph."}</metadata>
+<metadata id="m3-figure">{"name": "s13-frq-pins", "source": "figs/S13/s13-frq-pins.py", "function": "pins", "labels": ["fig:frq-pins"], "sha256": "6d691bbaa34fab7efca050b125a70230cedd50cc5fe43e51fad8a20a61aaf444", "alt": "A bar graph of the relative frequency of point up for five groups of 20 throws each: 0.7, 0.55, 0.65, 0.45 and 0.75. A sixth, darker bar for all 100 throws together is at 0.62, and a dashed line at 0.62 runs across the graph."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

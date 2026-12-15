@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.34pt" height="165.17pt" viewBox="0 0 294.34 165.17">
 <!-- figure a1-blocked-speed from figs/A1/a1-blocked-speed.py, function blocked_speed; fig:blocked-speed -->
-<metadata id="m3-figure">{"name": "a1-blocked-speed", "source": "figs/A1/a1-blocked-speed.py", "function": "blocked_speed", "labels": ["fig:blocked-speed"], "sha256": "41c6004d0ad9465af5e555fde28bd82956a428760397c2ff9a13082329f5c807"}</metadata>
+<metadata id="m3-figure">{"name": "a1-blocked-speed", "source": "figs/A1/a1-blocked-speed.py", "function": "blocked_speed", "labels": ["fig:blocked-speed"], "sha256": "338336f13046d88ffda2aa9b8788775c64e7ff67a6751b0ce9ec13ec1a14c10d"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

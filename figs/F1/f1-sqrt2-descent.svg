@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="147.61pt" height="147.52pt" viewBox="0 0 147.61 147.52">
 <!-- figure f1-sqrt2-descent from figs/F1/f1-sqrt2-descent.py, function descent; fig:pf-descent -->
-<metadata id="m3-figure">{"name": "f1-sqrt2-descent", "source": "figs/F1/f1-sqrt2-descent.py", "function": "descent", "labels": ["fig:pf-descent"], "sha256": "b80052c480c3c65acb4a503f1ff972a43e85fd0c7eb658516a4267893ffa7c6d", "alt": "A large isosceles right triangle with the right angle at the bottom left, legs a and hypotenuse c. A smaller shaded isosceles right triangle sits in the bottom right corner, with the right angle on the hypotenuse; its legs are c minus a and its hypotenuse, on the bottom side, is 2a minus c. A dashed segment from the top corner marks the part a of the hypotenuse."}</metadata>
+<metadata id="m3-figure">{"name": "f1-sqrt2-descent", "source": "figs/F1/f1-sqrt2-descent.py", "function": "descent", "labels": ["fig:pf-descent"], "sha256": "14c1b3c5b27ff54337cbcbc555c6281babe05b9da50fab743035642318bc59fc", "alt": "A large isosceles right triangle with the right angle at the bottom left, legs a and hypotenuse c. A smaller shaded isosceles right triangle sits in the bottom right corner, with the right angle on the hypotenuse; its legs are c minus a and its hypotenuse, on the bottom side, is 2a minus c. A dashed segment from the top corner marks the part a of the hypotenuse."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

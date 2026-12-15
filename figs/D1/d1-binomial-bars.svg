@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.83pt" height="132.16pt" viewBox="0 0 373.83 132.16">
 <!-- figure d1-binomial-bars from figs/D1/d1-binomial-bars.py, function bars; fig:binomial-bars -->
-<metadata id="m3-figure">{"name": "d1-binomial-bars", "source": "figs/D1/d1-binomial-bars.py", "function": "bars", "labels": ["fig:binomial-bars"], "sha256": "760bbf72c68c06c456be438fb1517a76ce283a7158a3d8b66e36b69540a1e6fa", "alt": "Three bar charts side by side for n = 10. For q = 0.2 the bars peak at k = 2 with about 0.30 and fall off to the right. For q = 0.5 they are symmetric about k = 5, where the peak is about 0.25. For q = 0.8 the picture is the mirror image of the first, with the peak at k = 8. A small triangle over each chart marks the mean nq."}</metadata>
+<metadata id="m3-figure">{"name": "d1-binomial-bars", "source": "figs/D1/d1-binomial-bars.py", "function": "bars", "labels": ["fig:binomial-bars"], "sha256": "6997e032ebf9997571bc9c3a24427c61f7059aab4f4819f6c550e0a074dbbce2", "alt": "Three bar charts side by side for n = 10. For q = 0.2 the bars peak at k = 2 with about 0.30 and fall off to the right. For q = 0.5 they are symmetric about k = 5, where the peak is about 0.25. For q = 0.8 the picture is the mirror image of the first, with the peak at k = 8. A small triangle over each chart marks the mean nq."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

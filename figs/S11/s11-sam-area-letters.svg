@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="116.28pt" height="117.96pt" viewBox="0 0 116.28 117.96">
 <!-- figure s11-sam-area-letters from figs/S11/s11-sam-area-letters.py; fig:sam-area-letters -->
-<metadata id="m3-figure">{"name": "s11-sam-area-letters", "source": "figs/S11/s11-sam-area-letters.py", "function": "", "labels": ["fig:sam-area-letters"], "sha256": "28dd0bc16044ef4da6ba9b4c0f273434cd96f3533dafce9f4120528a498bb4e6"}</metadata>
+<metadata id="m3-figure">{"name": "s11-sam-area-letters", "source": "figs/S11/s11-sam-area-letters.py", "function": "", "labels": ["fig:sam-area-letters"], "sha256": "2abf7937f821b86649e8686d8a158cae1f67ecd806b2b25bd6e47445af1bd1c0"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

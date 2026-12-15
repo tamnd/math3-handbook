@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="126.9pt" height="134.4pt" viewBox="0 0 126.9 134.4">
 <!-- figure d3-gmat-odd-ears from figs/D3/d3-gmat-odd-ears.py, function odd_ears; fig:gmat-odd-ears -->
-<metadata id="m3-figure">{"name": "d3-gmat-odd-ears", "source": "figs/D3/d3-gmat-odd-ears.py", "function": "odd_ears", "labels": ["fig:gmat-odd-ears"], "sha256": "373c1d4d34bcf867c67f5231135dcbd755898260e3325b0f1aa8fcfa9775f0a5", "alt": "Seven dots. The dot w at the bottom center. A triangle w, x, y is drawn in the first color. A path x, p, q, y of three lines in the second color sits above it. A triangle w, s, t in the third color lies to the right. A single line q, s in the fourth color closes the drawing."}</metadata>
+<metadata id="m3-figure">{"name": "d3-gmat-odd-ears", "source": "figs/D3/d3-gmat-odd-ears.py", "function": "odd_ears", "labels": ["fig:gmat-odd-ears"], "sha256": "cf14da097a9429aa8386e9383e84b34c6753f164fc0b50afee3262408002f49e", "alt": "Seven dots. The dot w at the bottom center. A triangle w, x, y is drawn in the first color. A path x, p, q, y of three lines in the second color sits above it. A triangle w, s, t in the third color lies to the right. A single line q, s in the fourth color closes the drawing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

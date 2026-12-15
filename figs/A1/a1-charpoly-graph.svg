@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="252.88pt" height="175.84pt" viewBox="0 0 252.88 175.84">
 <!-- figure a1-charpoly-graph from figs/A1/a1-charpoly-graph.py, function charpoly; fig:charpoly-graph -->
-<metadata id="m3-figure">{"name": "a1-charpoly-graph", "source": "figs/A1/a1-charpoly-graph.py", "function": "charpoly", "labels": ["fig:charpoly-graph"], "sha256": "3385b7f146029402d593595e6c5e325e5d8ea9ea7345b5854a138a7fe605bb5a", "alt": "The graph of a cubic polynomial. It rises from below, crosses the horizontal axis at 1, turns down, crosses at 2, turns up and crosses at 4. It meets the vertical axis at -8."}</metadata>
+<metadata id="m3-figure">{"name": "a1-charpoly-graph", "source": "figs/A1/a1-charpoly-graph.py", "function": "charpoly", "labels": ["fig:charpoly-graph"], "sha256": "fd2740f93a383e05fe0d2a979d72e06e921ff2b19e2b3696833a8b31b80d7461", "alt": "The graph of a cubic polynomial. It rises from below, crosses the horizontal axis at 1, turns down, crosses at 2, turns up and crosses at 4. It meets the vertical axis at -8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

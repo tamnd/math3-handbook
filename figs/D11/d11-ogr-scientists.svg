@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.5pt" height="169.28pt" viewBox="0 0 287.5 169.28">
 <!-- figure d11-ogr-scientists from figs/D11/d11-ogr-scientists.py, function scientists; fig:ogr-scientists -->
-<metadata id="m3-figure">{"name": "d11-ogr-scientists", "source": "figs/D11/d11-ogr-scientists.py", "function": "scientists", "labels": ["fig:ogr-scientists"], "sha256": "78787bdf32abfc5855e393db599287b1fdb0956f862e120ba7c95199b9e18c7e", "alt": "Left: a dot v at the left and sixteen dots on an arc to its right, each joined to v by an edge in one of three colours: six in the first colour, five in the second and five in the third. The six dots of the first colour are circled. Right: six dots on a circle with all fifteen edges in the second and third colours only; the three edges of a triangle in the second colour are thick."}</metadata>
+<metadata id="m3-figure">{"name": "d11-ogr-scientists", "source": "figs/D11/d11-ogr-scientists.py", "function": "scientists", "labels": ["fig:ogr-scientists"], "sha256": "2bd4c3a4cd81a721f0bc4661900ca193a1c1658f8077af8bceeac103e38a4ddf", "alt": "Left: a dot v at the left and sixteen dots on an arc to its right, each joined to v by an edge in one of three colours: six in the first colour, five in the second and five in the third. The six dots of the first colour are circled. Right: six dots on a circle with all fifteen edges in the second and third colours only; the three edges of a triangle in the second colour are thick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

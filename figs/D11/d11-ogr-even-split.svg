@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.27pt" height="128.09pt" viewBox="0 0 306.27 128.09">
 <!-- figure d11-ogr-even-split from figs/D11/d11-ogr-even-split.py, function even_split; fig:ogr-even-split -->
-<metadata id="m3-figure">{"name": "d11-ogr-even-split", "source": "figs/D11/d11-ogr-even-split.py", "function": "even_split", "labels": ["fig:ogr-even-split"], "sha256": "b555ffe9b7759e9efe710571e1ddee56c374decb033f43ed27b1abe3b1089917", "alt": "Eight numbered dots. On the left, the dots 1, 4, 2 and 7 form a closed path of four coloured edges; on the right, the dots 0, 5, 3 and 6 form a closed path of four edges in a second colour. Six dashed grey edges cross between the two groups. Every dot has two edges of its own colour."}</metadata>
+<metadata id="m3-figure">{"name": "d11-ogr-even-split", "source": "figs/D11/d11-ogr-even-split.py", "function": "even_split", "labels": ["fig:ogr-even-split"], "sha256": "20cea15f371fa4d6f2c337ae79b6a32901363defa3ba0e7d6d1b3ee5f5d507bf", "alt": "Eight numbered dots. On the left, the dots 1, 4, 2 and 7 form a closed path of four coloured edges; on the right, the dots 0, 5, 3 and 6 form a closed path of four edges in a second colour. Six dashed grey edges cross between the two groups. Every dot has two edges of its own colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

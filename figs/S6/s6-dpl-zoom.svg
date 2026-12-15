@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.75pt" height="129.42pt" viewBox="0 0 296.75 129.42">
 <!-- figure s6-dpl-zoom from figs/S6/s6-dpl-zoom.py, function zoom; fig:dpl-zoom -->
-<metadata id="m3-figure">{"name": "s6-dpl-zoom", "source": "figs/S6/s6-dpl-zoom.py", "function": "zoom", "labels": ["fig:dpl-zoom"], "sha256": "35b63751ae2b3933a2e15d2257e4b8cf845e2b739977f74328eb862b67c3eb0b", "alt": "Three number lines. The top one goes from 0 to 1 in tenths. The middle one stretches 0.3 to 0.4 into hundredths. The bottom one stretches 0.34 to 0.35 into thousandths and has a dot at 0.347."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dpl-zoom", "source": "figs/S6/s6-dpl-zoom.py", "function": "zoom", "labels": ["fig:dpl-zoom"], "sha256": "84608fd0f4e245e1ed3408bf37ef0d465d9026128e52b51bbc561e382886f54e", "alt": "Three number lines. The top one goes from 0 to 1 in tenths. The middle one stretches 0.3 to 0.4 into hundredths. The bottom one stretches 0.34 to 0.35 into thousandths and has a dot at 0.347."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

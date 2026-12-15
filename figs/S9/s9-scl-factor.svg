@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.62pt" height="184.15pt" viewBox="0 0 340.62 184.15">
 <!-- figure s9-scl-factor from figs/S9/s9-scl-factor.py, function factor; fig:scl-factor -->
-<metadata id="m3-figure">{"name": "s9-scl-factor", "source": "figs/S9/s9-scl-factor.py", "function": "factor", "labels": ["fig:scl-factor"], "sha256": "396f90bb760c850a77b7e5a6134217dd595a0256d063547154cca62f7e9a3281", "alt": "A grid with three L shapes. Middle: the shape, 2 wide and 3 tall. Left: the enlargement with the scale factor 2, 4 wide and 6 tall. Right: the reduction with the scale factor one half, 1 wide and 1.5 tall."}</metadata>
+<metadata id="m3-figure">{"name": "s9-scl-factor", "source": "figs/S9/s9-scl-factor.py", "function": "factor", "labels": ["fig:scl-factor"], "sha256": "ae26aa7a2f9a3440340421e7699cff4d98ab4d4cd40a600f1405a4b4e717ea3e", "alt": "A grid with three L shapes. Middle: the shape, 2 wide and 3 tall. Left: the enlargement with the scale factor 2, 4 wide and 6 tall. Right: the reduction with the scale factor one half, 1 wide and 1.5 tall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="83.3pt" viewBox="0 0 302.16 83.3">
 <!-- figure d1-triangulations from figs/D1/d1-triangulations.py, function triangulations; fig:gf-triangulations -->
-<metadata id="m3-figure">{"name": "d1-triangulations", "source": "figs/D1/d1-triangulations.py", "function": "triangulations", "labels": ["fig:gf-triangulations"], "sha256": "35490d004d0a1aaf3dc9af955761df1cb1833e86bfd7c04462e5c02e40406f08", "alt": "Fourteen small hexagons in two rows of seven. In each hexagon three diagonals that do not cross cut it into four triangles; no two hexagons are cut in the same way."}</metadata>
+<metadata id="m3-figure">{"name": "d1-triangulations", "source": "figs/D1/d1-triangulations.py", "function": "triangulations", "labels": ["fig:gf-triangulations"], "sha256": "79b8ee9fbc63b2b8d6bb4392419372b07fe752fe70faa5b6aa7003597d08e59d", "alt": "Fourteen small hexagons in two rows of seven. In each hexagon three diagonals that do not cross cut it into four triangles; no two hexagons are cut in the same way."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.84 0 L 44 0 L 44 48 L 0.84 48 Z M 0.84 0 "/>

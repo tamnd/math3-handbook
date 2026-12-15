@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.29pt" height="176.99pt" viewBox="0 0 341.29 176.99">
 <!-- figure s13-spr-mad from figs/S13/s13-spr-mad.py, function madfig; fig:spr-mad -->
-<metadata id="m3-figure">{"name": "s13-spr-mad", "source": "figs/S13/s13-spr-mad.py", "function": "madfig", "labels": ["fig:spr-mad"], "sha256": "89cc18e82922e8e24b0636f9ef40dbac91bcb52501ab00bf38124b3a395eb192", "alt": "Two plots on scales from 0 to 12. Group A has the values 4, 5, 6, 7, 8 and group B the values 2, 3, 6, 9, 10, each drawn as a dot on its own level. From each dot a horizontal segment runs to the mean 6, with its length written on it: 2, 1, 0, 1, 2 for A and 4, 3, 0, 3, 4 for B."}</metadata>
+<metadata id="m3-figure">{"name": "s13-spr-mad", "source": "figs/S13/s13-spr-mad.py", "function": "madfig", "labels": ["fig:spr-mad"], "sha256": "81365bd409a6bcb3a98e5cd4e65eb3135b715e9e52b4705aefff22116f45a52e", "alt": "Two plots on scales from 0 to 12. Group A has the values 4, 5, 6, 7, 8 and group B the values 2, 3, 6, 9, 10, each drawn as a dot on its own level. From each dot a horizontal segment runs to the mean 6, with its length written on it: 2, 1, 0, 1, 2 for A and 4, 3, 0, 3, 4 for B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

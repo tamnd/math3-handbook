@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.93pt" height="150.19pt" viewBox="0 0 295.93 150.19">
-<!-- figure d3-lcol-thomassen-chord from figs/D3/d3-lcol-thomassen-chord.py, function split; no label -->
-<metadata id="m3-figure">{"name": "d3-lcol-thomassen-chord", "source": "figs/D3/d3-lcol-thomassen-chord.py", "function": "split", "labels": [], "sha256": "72532732c763a2e1ba290dbc631b59a3cda309359eeb472c31f1f7657cf22c2a", "alt": "Two panels with the near-triangulation of the previous figure. (a) The part below the chord from v3 to v6, with the outer cycle v1, v2, v3, v6, v7 drawn thick, the dot a inside, and v1, v2 filled; the part above is grey. (b) The part above the chord, with the outer cycle v3, v4, v5, v6 drawn thick and b, c inside; v3 and v6 are now filled with the colors they got in (a), and the part below is grey."}</metadata>
+<!-- figure d3-lcol-thomassen-chord from figs/D3/d3-lcol-thomassen-chord.py, function split; fig:lcol-thomassen-chord -->
+<metadata id="m3-figure">{"name": "d3-lcol-thomassen-chord", "source": "figs/D3/d3-lcol-thomassen-chord.py", "function": "split", "labels": ["fig:lcol-thomassen-chord"], "sha256": "72532732c763a2e1ba290dbc631b59a3cda309359eeb472c31f1f7657cf22c2a", "alt": "Two panels with the near-triangulation of the previous figure. (a) The part below the chord from v3 to v6, with the outer cycle v1, v2, v3, v6, v7 drawn thick, the dot a inside, and v1, v2 filled; the part above is grey. (b) The part above the chord, with the outer cycle v3, v4, v5, v6 drawn thick and b, c inside; v3 and v6 are now filled with the colors they got in (a), and the part below is grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.45pt" height="149.49pt" viewBox="0 0 303.45 149.49">
 <!-- figure s13-mid-shift from figs/S13/s13-mid-shift.py, function shift; fig:mid-shift -->
-<metadata id="m3-figure">{"name": "s13-mid-shift", "source": "figs/S13/s13-mid-shift.py", "function": "shift", "labels": ["fig:mid-shift"], "sha256": "d9b3125b6b68c3ba1a6c93a704db0847b3690124c7fe1a4e8c750a6df58c5b75", "alt": "Two dot plots on scales from 0 to 10. Top: the values 2, 3, 3, 4, 6, with the mean 3.6 marked. Bottom: the values 5, 6, 6, 7, 9, the same picture moved 3 to the right, with the mean 6.6 marked. An arrow labelled plus 3 goes from the first mean to the second."}</metadata>
+<metadata id="m3-figure">{"name": "s13-mid-shift", "source": "figs/S13/s13-mid-shift.py", "function": "shift", "labels": ["fig:mid-shift"], "sha256": "3ecadd1012d08593014c53046e244a935dd7cf93c6f21ea211e3285668c230c5", "alt": "Two dot plots on scales from 0 to 10. Top: the values 2, 3, 3, 4, 6, with the mean 3.6 marked. Bottom: the values 5, 6, 6, 7, 9, the same picture moved 3 to the right, with the mean 6.6 marked. An arrow labelled plus 3 goes from the first mean to the second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

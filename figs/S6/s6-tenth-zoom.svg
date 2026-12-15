@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.49pt" height="99.54pt" viewBox="0 0 298.49 99.54">
 <!-- figure s6-tenth-zoom from figs/S6/s6-tenth-zoom.py, function zoom; fig:tenth-zoom -->
-<metadata id="m3-figure">{"name": "s6-tenth-zoom", "source": "figs/S6/s6-tenth-zoom.py", "function": "zoom", "labels": ["fig:tenth-zoom"], "sha256": "4965ebe740f3e3c772743de6afec3963080af3ee030e1d14a2e42fe9e3ba62ac", "alt": "A number line from 0 to 1 in tenths. The piece from 0.3 to 0.4 is drawn larger below and cut into 10 hundredths. A dot marks 0.35 on both lines."}</metadata>
+<metadata id="m3-figure">{"name": "s6-tenth-zoom", "source": "figs/S6/s6-tenth-zoom.py", "function": "zoom", "labels": ["fig:tenth-zoom"], "sha256": "0280ecea2dbe2bdd298e5d846deea0582c5c93df2039e6cb2b5c87a0cc33f871", "alt": "A number line from 0 to 1 in tenths. The piece from 0.3 to 0.4 is drawn larger below and cut into 10 hundredths. A dot marks 0.35 on both lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="176.25pt" viewBox="0 0 376.97 176.25">
 <!-- figure d1-anagrams from figs/D1/d1-anagrams.py, function anagrams; fig:anagrams -->
-<metadata id="m3-figure">{"name": "d1-anagrams", "source": "figs/D1/d1-anagrams.py", "function": "anagrams", "labels": ["fig:anagrams"], "sha256": "4c1bf7e7c19c9eb0d25a2991bb2cfa4c2e5a1e65632937d51ce321a3698d3c46", "alt": "Twelve light boxes in three columns of four. Each box holds two arrangements of B, O1, O2, K that differ only by the order of O1 and O2, and an arrow to the anagram of BOOK they give. The anagrams are BKOO, BOKO, BOOK, KBOO, KOBO, KOOB, OBKO, OBOK, OKBO, OKOB, OOBK, OOKB."}</metadata>
+<metadata id="m3-figure">{"name": "d1-anagrams", "source": "figs/D1/d1-anagrams.py", "function": "anagrams", "labels": ["fig:anagrams"], "sha256": "a987bde0fefd253a95de2aaccc3a15aee688d1220f7c19d43ab6caeb2bffc5a3", "alt": "Twelve light boxes in three columns of four. Each box holds two arrangements of B, O1, O2, K that differ only by the order of O1 and O2, and an arrow to the anagram of BOOK they give. The anagrams are BKOO, BOKO, BOOK, KBOO, KOBO, KOOB, OBKO, OBOK, OKBO, OKOB, OOBK, OOKB."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

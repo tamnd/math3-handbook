@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.62pt" height="126.77pt" viewBox="0 0 377.62 126.77">
 <!-- figure s13-fair-spin-sums from figs/S13/s13-fair-spin-sums.py, function spin_sums; fig:fair-spin-sums -->
-<metadata id="m3-figure">{"name": "s13-fair-spin-sums", "source": "figs/S13/s13-fair-spin-sums.py", "function": "spin_sums", "labels": ["fig:fair-spin-sums"], "sha256": "8b6e76d6dffd30838af8e166a0992640b79d31aae98434b5888f4c10d0657132", "alt": "Left: two spinners, each with four equal parts numbered 1, 2, 3 and 4. Right: a table with spinner 1 from 1 to 4 down the left and spinner 2 from 1 to 4 across the top; each cell holds the sum. The six cells with a sum of 6, 7 or 8 are shaded for Mai. The four cells with the sum 5 run along a diagonal and are circled as draws. The other six cells, with a sum of 2, 3 or 4, are white for Leo."}</metadata>
+<metadata id="m3-figure">{"name": "s13-fair-spin-sums", "source": "figs/S13/s13-fair-spin-sums.py", "function": "spin_sums", "labels": ["fig:fair-spin-sums"], "sha256": "4b47643d1f6a7d97550107521a5659be4e4c7317d0d9125d05bd585be477a3f3", "alt": "Left: two spinners, each with four equal parts numbered 1, 2, 3 and 4. Right: a table with spinner 1 from 1 to 4 down the left and spinner 2 from 1 to 4 across the top; each cell holds the sum. The six cells with a sum of 6, 7 or 8 are shaded for Mai. The four cells with the sum 5 run along a diagonal and are circled as draws. The other six cells, with a sum of 2, 3 or 4, are white for Leo."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

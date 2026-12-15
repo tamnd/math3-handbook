@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="98.93pt" viewBox="0 0 378.1 98.93">
 <!-- figure a1-phase-gallery from figs/A1/a1-phase-gallery.py, function phase_gallery; fig:phase-gallery -->
-<metadata id="m3-figure">{"name": "a1-phase-gallery", "source": "figs/A1/a1-phase-gallery.py", "function": "phase_gallery", "labels": ["fig:phase-gallery"], "sha256": "0f82d7d555fb304a33a585097b965948e3a78fd7022017fd6e956a7daca00bbd", "alt": "Four phase portraits side by side: a saddle with curves bending away from one line, a node with curves running into the origin, a spiral winding into the origin, and a center with closed ellipses."}</metadata>
+<metadata id="m3-figure">{"name": "a1-phase-gallery", "source": "figs/A1/a1-phase-gallery.py", "function": "phase_gallery", "labels": ["fig:phase-gallery"], "sha256": "1b20363a9d09e06d1601789b3b2637bbbcc67c160d1b4f90da65b95fce69e113", "alt": "Four phase portraits side by side: a saddle with curves bending away from one line, a node with curves running into the origin, a spiral winding into the origin, and a center with closed ellipses."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

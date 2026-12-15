@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="80.79pt" viewBox="0 0 377.67 80.79">
 <!-- figure s13-dph-intervals from figs/S13/s13-dph-intervals.py, function intervals; fig:dph-intervals -->
-<metadata id="m3-figure">{"name": "s13-dph-intervals", "source": "figs/S13/s13-dph-intervals.py", "function": "intervals", "labels": ["fig:dph-intervals"], "sha256": "2f7ebf4b09c09329b2c5587041899d76b52fda39667766d9df4a9d3d56976ccc", "alt": "A scale from 135 to 175 cm with a dot plot of the 30 heights. Dashed vertical lines cut the scale at every 5 cm. Above each interval its count is written: 2, 3, 7, 8, 4, 3, 2 and 1."}</metadata>
+<metadata id="m3-figure">{"name": "s13-dph-intervals", "source": "figs/S13/s13-dph-intervals.py", "function": "intervals", "labels": ["fig:dph-intervals"], "sha256": "a56401e41ad0c61a1fd2ea659575152afbbc9874d08662a8e0e531e80093a5b8", "alt": "A scale from 135 to 175 cm with a dot plot of the 30 heights. Dashed vertical lines cut the scale at every 5 cm. Above each interval its count is written: 2, 3, 7, 8, 4, 3, 2 and 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

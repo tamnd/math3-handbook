@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.63pt" height="157.18pt" viewBox="0 0 342.63 157.18">
 <!-- figure f1-necklaces from figs/F1/f1-necklaces.py, function necklaces; fig:necklaces -->
-<metadata id="m3-figure">{"name": "f1-necklaces", "source": "figs/F1/f1-necklaces.py", "function": "necklaces", "labels": ["fig:necklaces"], "sha256": "cc1f8f68f10d0436f13fc0cdc950618600b06051ef9b66e4f060ebcd0e8aa431", "alt": "Two panels of small rings of beads, each bead filled in colour or hollow. Left, rings of three beads in four rows: one all hollow, three rings with one coloured bead in its three places, three rings with two coloured beads, one all coloured. Right, six rings of five beads, one for each group of five rotations."}</metadata>
+<metadata id="m3-figure">{"name": "f1-necklaces", "source": "figs/F1/f1-necklaces.py", "function": "necklaces", "labels": ["fig:necklaces"], "sha256": "814a260f73da113f24b9a78c2089e776317ff8e9cffc70f49d00e14a7862a52f", "alt": "Two panels of small rings of beads, each bead filled in colour or hollow. Left, rings of three beads in four rows: one all hollow, three rings with one coloured bead in its three places, three rings with two coloured beads, one all coloured. Right, six rings of five beads, one for each group of five rotations."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

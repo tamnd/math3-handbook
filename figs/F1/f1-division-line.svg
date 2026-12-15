@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="210.85pt" height="119.68pt" viewBox="0 0 210.85 119.68">
 <!-- figure f1-division-line from figs/F1/f1-division-line.py, function division; fig:division-line -->
-<metadata id="m3-figure">{"name": "f1-division-line", "source": "figs/F1/f1-division-line.py", "function": "division", "labels": ["fig:division-line"], "sha256": "e90707eacaaaaa758213849664ed4b4e5394862642b5c347ffbca6c64e2f6c24", "alt": "Two number lines. On the first, four arcs of length 5 go from 0 to 20, and a thick piece from 20 to 23 is marked r = 3. On the second, two arcs of length 5 go left from 0 to -10, and a thick piece from -10 to -7 is marked r = 3."}</metadata>
+<metadata id="m3-figure">{"name": "f1-division-line", "source": "figs/F1/f1-division-line.py", "function": "division", "labels": ["fig:division-line"], "sha256": "ca18d30e41b2747fa67498dff0f12c4a47800177d115556f9b79ed6c93af1080", "alt": "Two number lines. On the first, four arcs of length 5 go from 0 to 20, and a thick piece from 20 to 23 is marked r = 3. On the second, two arcs of length 5 go left from 0 to -10, and a thick piece from -10 to -7 is marked r = 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="272.13pt" height="108.44pt" viewBox="0 0 272.13 108.44">
 <!-- figure s6-mile-line from figs/S6/s6-mile-line.py, function line; fig:s6-mile-line -->
-<metadata id="m3-figure">{"name": "s6-mile-line", "source": "figs/S6/s6-mile-line.py", "function": "line", "labels": ["fig:s6-mile-line"], "sha256": "6a77bc7ec616f4babc0d29bc9e5279db2873ebb63e3e5f2ec2e40ae00aca248d", "alt": "Two number lines. The first goes from 0 to 1 in tenths, with points A and B. The second goes from 4.2 to 4.3 in hundredths, with point C."}</metadata>
+<metadata id="m3-figure">{"name": "s6-mile-line", "source": "figs/S6/s6-mile-line.py", "function": "line", "labels": ["fig:s6-mile-line"], "sha256": "207c29f63058c3b1f9d6e07fed3db6344c67d878951802f22b6b1a7b1da33ab1", "alt": "Two number lines. The first goes from 0 to 1 in tenths, with points A and B. The second goes from 4.2 to 4.3 in hundredths, with point C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

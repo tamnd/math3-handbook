@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.36pt" height="81.31pt" viewBox="0 0 363.36 81.31">
 <!-- figure s9-urt-opening from figs/S9/s9-urt-opening.py, function opening; fig:urt-opening -->
-<metadata id="m3-figure">{"name": "s9-urt-opening", "source": "figs/S9/s9-urt-opening.py", "function": "opening", "labels": ["fig:urt-opening"], "sha256": "cf3328ec2154752bc737858cd3645b380c33a0aaf93e3ee394612a5d019461fd", "alt": "A pack of 6 pots of yoghurt with the price 54, and a pack of 8 pots with the price 64."}</metadata>
+<metadata id="m3-figure">{"name": "s9-urt-opening", "source": "figs/S9/s9-urt-opening.py", "function": "opening", "labels": ["fig:urt-opening"], "sha256": "53ba509616f60d95f35e96e2280c64c1144fa57d6152ae0fc53d98d3c444d513", "alt": "A pack of 6 pots of yoghurt with the price 54, and a pack of 8 pots with the price 64."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

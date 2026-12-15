@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.25pt" height="75.61pt" viewBox="0 0 282.25 75.61">
 <!-- figure s14-sub-ratio from figs/S14/s14-sub-ratio.py, function ratio; fig:sub-ratio -->
-<metadata id="m3-figure">{"name": "s14-sub-ratio", "source": "figs/S14/s14-sub-ratio.py", "function": "ratio", "labels": ["fig:sub-ratio"], "sha256": "201d212e5c949e8fc70cab9dfa84333cf65274ca5706344eda32060e00cb7d21", "alt": "A bar cut into eight equal parts. The first three parts are shaded and labelled Lan, 3 parts; the last five parts are lighter and labelled Bao, 5 parts. Each part holds the number 5. A brace over the whole bar says 40. Under the bar: Lan gets 15 and Bao gets 25."}</metadata>
+<metadata id="m3-figure">{"name": "s14-sub-ratio", "source": "figs/S14/s14-sub-ratio.py", "function": "ratio", "labels": ["fig:sub-ratio"], "sha256": "663f3c109994b7a16140e9e040e9fcbaa67329bdce5b4101d8ab825f8da978d0", "alt": "A bar cut into eight equal parts. The first three parts are shaded and labelled Lan, 3 parts; the last five parts are lighter and labelled Bao, 5 parts. Each part holds the number 5. A brace over the whole bar says 40. Under the bar: Lan gets 15 and Bao gets 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

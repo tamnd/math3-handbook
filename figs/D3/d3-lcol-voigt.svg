@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="246.62pt" height="110.98pt" viewBox="0 0 246.62 110.98">
-<!-- figure d3-lcol-voigt from figs/D3/d3-lcol-voigt.py, function voigt; no label -->
-<metadata id="m3-figure">{"name": "d3-lcol-voigt", "source": "figs/D3/d3-lcol-voigt.py", "function": "voigt", "labels": [], "sha256": "121dd2a696ac4f6658ed666de0b7a45e15970193538ae400a128ba1edb7326ae", "alt": "A plane graph with nine dots: u at the top, v at the bottom, w in the center, x2 at the far left and y2 at the far right, with x1 and x3 between x2 and w, and y1 and y3 between w and y2. The triangles x1 x2 x3 and y1 y2 y3 are drawn thick. The lists are w {a,b,1,2}, x1 {a,1,3,4}, x2 {a,b,3,4}, x3 {b,1,3,4}, y1 {a,2,5,6}, y2 {a,b,5,6} and y3 {b,2,5,6}."}</metadata>
+<!-- figure d3-lcol-voigt from figs/D3/d3-lcol-voigt.py, function voigt; fig:lcol-voigt -->
+<metadata id="m3-figure">{"name": "d3-lcol-voigt", "source": "figs/D3/d3-lcol-voigt.py", "function": "voigt", "labels": ["fig:lcol-voigt"], "sha256": "121dd2a696ac4f6658ed666de0b7a45e15970193538ae400a128ba1edb7326ae", "alt": "A plane graph with nine dots: u at the top, v at the bottom, w in the center, x2 at the far left and y2 at the far right, with x1 and x3 between x2 and w, and y1 and y3 between w and y2. The triangles x1 x2 x3 and y1 y2 y3 are drawn thick. The lists are w {a,b,1,2}, x1 {a,1,3,4}, x2 {a,b,3,4}, x3 {b,1,3,4}, y1 {a,2,5,6}, y2 {a,b,5,6} and y3 {b,2,5,6}."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

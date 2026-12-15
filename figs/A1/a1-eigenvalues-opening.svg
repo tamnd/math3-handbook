@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.51pt" height="183.95pt" viewBox="0 0 337.51 183.95">
 <!-- figure a1-eigenvalues-opening from figs/A1/a1-eigenvalues-opening.py, function opening; fig:eigenvalues-opening -->
-<metadata id="m3-figure">{"name": "a1-eigenvalues-opening", "source": "figs/A1/a1-eigenvalues-opening.py", "function": "opening", "labels": ["fig:eigenvalues-opening"], "sha256": "58da564c962a57b314c79e821e610bd7d38dde1ca3b040dc550ed28c4ed7bdb6", "alt": "Two panels. Left: a square grid with two lines through the origin and three short arrows. Right: the grid after the matrix, slanted; the arrows on the two lines stretch along them, the third arrow leaves its line."}</metadata>
+<metadata id="m3-figure">{"name": "a1-eigenvalues-opening", "source": "figs/A1/a1-eigenvalues-opening.py", "function": "opening", "labels": ["fig:eigenvalues-opening"], "sha256": "d494d8d75bd4d2c26219e476b5d02300e3e3f5cd3680f9f065a12ff0fe71aff2", "alt": "Two panels. Left: a square grid with two lines through the origin and three short arrows. Right: the grid after the matrix, slanted; the arrows on the two lines stretch along them, the third arrow leaves its line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

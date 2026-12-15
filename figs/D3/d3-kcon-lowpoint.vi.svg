@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="162.69pt" height="209.19pt" viewBox="0 0 162.69 209.19">
 <!-- figure d3-kcon-lowpoint from figs/D3/d3-kcon-lowpoint.py, function lowpoint; fig:kcon-lowpoint -->
-<metadata id="m3-figure">{"name": "d3-kcon-lowpoint", "source": "figs/D3/d3-kcon-lowpoint.py", "function": "lowpoint", "labels": ["fig:kcon-lowpoint"], "sha256": "efc5e64560ef995f66e4e9c844ef69832799e98f13755fbc4e9a6355b242d950", "alt": "A tree drawn downwards from a at the top: a, b, c, d, e in a column, then e has three children f, g and k; g leads down to h, i, j and k to l. Each dot has its name and two numbers, its step in the search and its low-point. Dashed curves join c to a, e and f to c, j to g, and l to e."}</metadata>
+<metadata id="m3-figure">{"name": "d3-kcon-lowpoint", "source": "figs/D3/d3-kcon-lowpoint.py", "function": "lowpoint", "labels": ["fig:kcon-lowpoint"], "sha256": "8127554833e66710d7954054cae2823cacd80eb58a666cd01fd17feca6f38d27", "alt": "A tree drawn downwards from a at the top: a, b, c, d, e in a column, then e has three children f, g and k; g leads down to h, i, j and k to l. Each dot has its name and two numbers, its step in the search and its low-point. Dashed curves join c to a, e and f to c, j to g, and l to e."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

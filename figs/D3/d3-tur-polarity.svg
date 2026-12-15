@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180.34pt" height="166.88pt" viewBox="0 0 180.34 166.88">
-<!-- figure d3-tur-polarity from figs/D3/d3-tur-polarity.py, function polarity; no label -->
-<metadata id="m3-figure">{"name": "d3-tur-polarity", "source": "figs/D3/d3-tur-polarity.py", "function": "polarity", "labels": [], "sha256": "4179356a2d2cccf663f23bc42d14e718d920f7901cf543fdd24a608c04ed34fb", "alt": "Thirteen dots on a circle, each labelled by three digits from 0 to 2, such as 100 or 012. Each dot is joined to three or four others by straight edges. Four dots, of degree 3, are hollow."}</metadata>
+<!-- figure d3-tur-polarity from figs/D3/d3-tur-polarity.py, function polarity; fig:tur-polarity -->
+<metadata id="m3-figure">{"name": "d3-tur-polarity", "source": "figs/D3/d3-tur-polarity.py", "function": "polarity", "labels": ["fig:tur-polarity"], "sha256": "4179356a2d2cccf663f23bc42d14e718d920f7901cf543fdd24a608c04ed34fb", "alt": "Thirteen dots on a circle, each labelled by three digits from 0 to 2, such as 100 or 012. Each dot is joined to three or four others by straight edges. Four dots, of degree 3, are hollow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

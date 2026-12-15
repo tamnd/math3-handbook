@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.83pt" height="155.19pt" viewBox="0 0 370.83 155.19">
 <!-- figure f1-mathlib-search from figs/F1/f1-mathlib-search.py, function search; fig:mathlib-search -->
-<metadata id="m3-figure">{"name": "f1-mathlib-search", "source": "figs/F1/f1-mathlib-search.py", "function": "search", "labels": ["fig:mathlib-search"], "sha256": "70aebcf77703f8982b98993af1e7d45dd410cb72502a5f019ec2a9fd0c494a0c", "alt": "A flow chart. At the top a box with the statement: a divides b and 0 &lt; b give a at most b. An arrow leads to a row of three boxes, joined by arrows marked 'fails': guess the name from the rules; ask exact? or apply?; search the docs, Loogle, LeanSearch. From each of the three boxes an arrow marked 'a name' leads down to one box: test with #check, then use it. Beside the first box is the guess Nat.le_of_dvd."}</metadata>
+<metadata id="m3-figure">{"name": "f1-mathlib-search", "source": "figs/F1/f1-mathlib-search.py", "function": "search", "labels": ["fig:mathlib-search"], "sha256": "9272585469e27df3cc5387d6b7b7a6311691005dfeab1402c1794200eb11b307", "alt": "A flow chart. At the top a box with the statement: a divides b and 0 &lt; b give a at most b. An arrow leads to a row of three boxes, joined by arrows marked 'fails': guess the name from the rules; ask exact? or apply?; search the docs, Loogle, LeanSearch. From each of the three boxes an arrow marked 'a name' leads down to one box: test with #check, then use it. Beside the first box is the guess Nat.le_of_dvd."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

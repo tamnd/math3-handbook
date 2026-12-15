@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216.98pt" height="51.15pt" viewBox="0 0 216.98 51.15">
 <!-- figure s11-sam-curve-table from figs/S11/s11-sam-curve-table.py; fig:sam-curve-table -->
-<metadata id="m3-figure">{"name": "s11-sam-curve-table", "source": "figs/S11/s11-sam-curve-table.py", "function": "", "labels": ["fig:sam-curve-table"], "sha256": "045f6fea46b5078793bb50364736926572d8c992e1e06b9803f2d6a76b385057"}</metadata>
+<metadata id="m3-figure">{"name": "s11-sam-curve-table", "source": "figs/S11/s11-sam-curve-table.py", "function": "", "labels": ["fig:sam-curve-table"], "sha256": "6a57e634cbdddca7952510f0aa1b757231a1df7caa42cd1a1f6ebbc04f44fcc8"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

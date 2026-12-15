@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="102.39pt" viewBox="0 0 378.07 102.39">
 <!-- figure a1-inverse-undo from figs/A1/a1-inverse-undo.py, function inverse_undo; fig:inverse-undo -->
-<metadata id="m3-figure">{"name": "a1-inverse-undo", "source": "figs/A1/a1-inverse-undo.py", "function": "inverse_undo", "labels": ["fig:inverse-undo"], "sha256": "18384d8fc370683e588587044f951de46f3585554674bdabb1e5de168f97ef9a"}</metadata>
+<metadata id="m3-figure">{"name": "a1-inverse-undo", "source": "figs/A1/a1-inverse-undo.py", "function": "inverse_undo", "labels": ["fig:inverse-undo"], "sha256": "3d24bac5bb4a9ed328e2f9087793c3ba580851bc69085339476f566516187d5e"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206.5pt" height="106.28pt" viewBox="0 0 206.5 106.28">
 <!-- figure d3-gmat-gallai-edmonds from figs/D3/d3-gmat-gallai-edmonds.py, function gallai_edmonds_fig; fig:gmat-gallai-edmonds -->
-<metadata id="m3-figure">{"name": "d3-gmat-gallai-edmonds", "source": "figs/D3/d3-gmat-gallai-edmonds.py", "function": "gallai_edmonds_fig", "labels": ["fig:gmat-gallai-edmonds"], "sha256": "143d61619db8481b59627ca865410db9728cea0a84ec13389d3a521a2242bc56", "alt": "Eleven dots in three colors. In the first color, the set D: a triangle d1, d2, d3 and two single dots d4 and d5. In the second color, the set A: dots a1 and a2. In the third color, the set C: a square c1, c2, c3, c4. The dot a1 is joined to d1, d4 and c1; the dot a2 to d4, d5 and c4."}</metadata>
+<metadata id="m3-figure">{"name": "d3-gmat-gallai-edmonds", "source": "figs/D3/d3-gmat-gallai-edmonds.py", "function": "gallai_edmonds_fig", "labels": ["fig:gmat-gallai-edmonds"], "sha256": "3ba90838d5797ec2549a7722b3b66242c518e6b8b748639e2fed87db082abded", "alt": "Eleven dots in three colors. In the first color, the set D: a triangle d1, d2, d3 and two single dots d4 and d5. In the second color, the set A: dots a1 and a2. In the third color, the set C: a square c1, c2, c3, c4. The dot a1 is joined to d1, d4 and c1; the dot a2 to d4, d5 and c4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

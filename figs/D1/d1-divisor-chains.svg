@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.6pt" height="165.78pt" viewBox="0 0 358.6 165.78">
 <!-- figure d1-divisor-chains from figs/D1/d1-divisor-chains.py, function chains; fig:divisor-chains -->
-<metadata id="m3-figure">{"name": "d1-divisor-chains", "source": "figs/D1/d1-divisor-chains.py", "function": "chains", "labels": ["fig:divisor-chains"], "sha256": "5548bf6686eca4efaad9fbbbbed0cb50fe0a717b867dc46ff114157158306b4f", "alt": "Ten columns of numbers, one for each odd number from 1 to 19. The columns read, from bottom to top: 1, 2, 4, 8, 16; 3, 6, 12; 5, 10, 20; 7, 14; 9, 18; and then 11, 13, 15, 17 and 19 alone in their columns. Small arrows go up each column, from each number to its double."}</metadata>
+<metadata id="m3-figure">{"name": "d1-divisor-chains", "source": "figs/D1/d1-divisor-chains.py", "function": "chains", "labels": ["fig:divisor-chains"], "sha256": "706672e07ca71ce5c89b884799b7c7c7673e933f40933b95062d70c88d3a6a8d", "alt": "Ten columns of numbers, one for each odd number from 1 to 19. The columns read, from bottom to top: 1, 2, 4, 8, 16; 3, 6, 12; 5, 10, 20; 7, 14; 9, 18; and then 11, 13, 15, 17 and 19 alone in their columns. Small arrows go up each column, from each number to its double."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

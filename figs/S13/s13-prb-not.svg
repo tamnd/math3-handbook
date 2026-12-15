@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.81pt" height="70.86pt" viewBox="0 0 377.81 70.86">
 <!-- figure s13-prb-not from figs/S13/s13-prb-not.py, function not_a; fig:prb-not -->
-<metadata id="m3-figure">{"name": "s13-prb-not", "source": "figs/S13/s13-prb-not.py", "function": "not_a", "labels": ["fig:prb-not"], "sha256": "7c9e64be444bebb05768ef2b4ffa3ead4eed23b7bf227e18c26dc2e56356db83", "alt": "Six die faces in a row, from 1 to 6. The faces 5 and 6 are shaded and have a frame with the words A: 2 faces. The faces 1 to 4 have a dashed frame with the words not A: 4 faces."}</metadata>
+<metadata id="m3-figure">{"name": "s13-prb-not", "source": "figs/S13/s13-prb-not.py", "function": "not_a", "labels": ["fig:prb-not"], "sha256": "f4a354abf4feb8cb06c0c518f37b16a13e5553bf2a02d112c219f03ed7aa5673", "alt": "Six die faces in a row, from 1 to 6. The faces 5 and 6 are shaded and have a frame with the words A: 2 faces. The faces 1 to 4 have a dashed frame with the words not A: 4 faces."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

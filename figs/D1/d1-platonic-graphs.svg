@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.75pt" height="94.21pt" viewBox="0 0 382.75 94.21">
 <!-- figure d1-platonic-graphs from figs/D1/d1-platonic-graphs.py, function platonic; fig:platonic-graphs -->
-<metadata id="m3-figure">{"name": "d1-platonic-graphs", "source": "figs/D1/d1-platonic-graphs.py", "function": "platonic", "labels": ["fig:platonic-graphs"], "sha256": "9f683205d5d7491f3d4b73a3055b7ff93cc7c6d9bdfd4181b07e78c2668470ae", "alt": "Five plane graphs in a row. The tetrahedron: a triangle with a vertex in the middle, 4 - 6 + 4 = 2. The cube: a square inside a square with corners joined, 8 - 12 + 6 = 2. The octahedron: a triangle inside a triangle, 6 - 12 + 8 = 2. The dodecahedron: a pentagon outside with two rings of vertices inside, all faces pentagons, 20 - 30 + 12 = 2. The icosahedron: a triangle outside with smaller triangles packed inside, 12 - 30 + 20 = 2."}</metadata>
+<metadata id="m3-figure">{"name": "d1-platonic-graphs", "source": "figs/D1/d1-platonic-graphs.py", "function": "platonic", "labels": ["fig:platonic-graphs"], "sha256": "d34e4302e569d7bfe6ffb26676aaa763dfc31ad3a73b4f9bc50df8c19d3340c2", "alt": "Five plane graphs in a row. The tetrahedron: a triangle with a vertex in the middle, 4 - 6 + 4 = 2. The cube: a square inside a square with corners joined, 8 - 12 + 6 = 2. The octahedron: a triangle inside a triangle, 6 - 12 + 8 = 2. The dodecahedron: a pentagon outside with two rings of vertices inside, all faces pentagons, 20 - 30 + 12 = 2. The icosahedron: a triangle outside with smaller triangles packed inside, 12 - 30 + 20 = 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

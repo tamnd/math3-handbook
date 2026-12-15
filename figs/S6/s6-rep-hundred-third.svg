@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="140.46pt" height="140.44pt" viewBox="0 0 140.46 140.44">
 <!-- figure s6-rep-hundred-third from figs/S6/s6-rep-hundred-third.py, function hundred_third; fig:rep-hundred-third -->
-<metadata id="m3-figure">{"name": "s6-rep-hundred-third", "source": "figs/S6/s6-rep-hundred-third.py", "function": "hundred_third", "labels": ["fig:rep-hundred-third"], "sha256": "24d40412b9d5ec095c3a333436fcea7b96723e07cbc66e537e21ca61b8b10dff", "alt": "A hundred square shared by 3. 33 cells are shaded, 33 are hatched and 33 are white. One cell in the corner is grey: it is left over."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rep-hundred-third", "source": "figs/S6/s6-rep-hundred-third.py", "function": "hundred_third", "labels": ["fig:rep-hundred-third"], "sha256": "12e5c16282e2c49d3670b21555f77425715ba335df8d232c154fe3efd5ba2270", "alt": "A hundred square shared by 3. 33 cells are shaded, 33 are hatched and 33 are white. One cell in the corner is grey: it is left over."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 38 118 L 62 118 L 62 139.88 L 38 139.88 Z M 38 118 "/>

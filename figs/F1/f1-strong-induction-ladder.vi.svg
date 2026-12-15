@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.52pt" height="61.89pt" viewBox="0 0 376.52 61.89">
 <!-- figure f1-strong-induction-ladder from figs/F1/f1-strong-induction-ladder.py, function ladder; fig:strong-induction-ladder -->
-<metadata id="m3-figure">{"name": "f1-strong-induction-ladder", "source": "figs/F1/f1-strong-induction-ladder.py", "function": "ladder", "labels": ["fig:strong-induction-ladder"], "sha256": "872212b2e4d13c660e7f239d3ed5b9945ba222414af5bf855e506f87d0e81d71", "alt": "Two rows of seven dots numbered 0 to 6. In the first row an arrow goes from each dot to the next one. In the second row curved arrows go from each of the dots 0 to 5 to the dot 6, which is marked."}</metadata>
+<metadata id="m3-figure">{"name": "f1-strong-induction-ladder", "source": "figs/F1/f1-strong-induction-ladder.py", "function": "ladder", "labels": ["fig:strong-induction-ladder"], "sha256": "23857a01a898d457d43dd686c11b895c4487a57f67ebc2fb5a4c0c2843e3ce11", "alt": "Two rows of seven dots numbered 0 to 6. In the first row an arrow goes from each dot to the next one. In the second row curved arrows go from each of the dots 0 to 5 to the dot 6, which is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

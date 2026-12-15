@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="211.04pt" height="74.49pt" viewBox="0 0 211.04 74.49">
-<!-- figure d3-tur-caro-wei from figs/D3/d3-tur-caro-wei.py, function carowei; no label -->
-<metadata id="m3-figure">{"name": "d3-tur-caro-wei", "source": "figs/D3/d3-tur-caro-wei.py", "function": "carowei", "labels": [], "sha256": "18d2c25bde17e5e7306bfc35cf284920a7d4bc5dccd6cc94aed0760a991e4bda", "alt": "A graph with eight dots in a row of small triangles and a pendant dot at the left. Each dot carries a number from 1 to 8, its place in a random order. Three dots, numbered 1, 2 and 3, are filled in color: each of them has a smaller number than all its neighbours."}</metadata>
+<!-- figure d3-tur-caro-wei from figs/D3/d3-tur-caro-wei.py, function carowei; fig:tur-caro-wei -->
+<metadata id="m3-figure">{"name": "d3-tur-caro-wei", "source": "figs/D3/d3-tur-caro-wei.py", "function": "carowei", "labels": ["fig:tur-caro-wei"], "sha256": "18d2c25bde17e5e7306bfc35cf284920a7d4bc5dccd6cc94aed0760a991e4bda", "alt": "A graph with eight dots in a row of small triangles and a pendant dot at the left. Each dot carries a number from 1 to 8, its place in a random order. Three dots, numbered 1, 2 and 3, are filled in color: each of them has a smaller number than all its neighbours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

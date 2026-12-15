@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.18pt" height="117.61pt" viewBox="0 0 334.18 117.61">
 <!-- figure s13-spr-iqr from figs/S13/s13-spr-iqr.py, function iqr; fig:spr-iqr -->
-<metadata id="m3-figure">{"name": "s13-spr-iqr", "source": "figs/S13/s13-spr-iqr.py", "function": "iqr", "labels": ["fig:spr-iqr"], "sha256": "3bdf2daad1b147cbf96f2d104f65dd53057ce324da603c72aefa3cfd92f0e5c5", "alt": "A dot plot of 12 homework times from 20 to 44 minutes. A shaded band covers the middle half, from the lower quartile 26 to the upper quartile 36. Above the dots, a long arrow spans the range from 20 to 44, labelled range 24, and a shorter arrow spans the band, labelled interquartile range 10."}</metadata>
+<metadata id="m3-figure">{"name": "s13-spr-iqr", "source": "figs/S13/s13-spr-iqr.py", "function": "iqr", "labels": ["fig:spr-iqr"], "sha256": "10bd782998132f3c1347af2ab11941b93f0b715ff1e4a6fc0486b3dc0ddb52b4", "alt": "A dot plot of 12 homework times from 20 to 44 minutes. A shaded band covers the middle half, from the lower quartile 26 to the upper quartile 36. Above the dots, a long arrow spans the range from 20 to 44, labelled range 24, and a shorter arrow spans the band, labelled interquartile range 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

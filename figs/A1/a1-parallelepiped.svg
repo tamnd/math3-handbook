@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="186.77pt" height="109.55pt" viewBox="0 0 186.77 109.55">
 <!-- figure a1-parallelepiped from figs/A1/a1-parallelepiped.py, function parallelepiped; fig:parallelepiped -->
-<metadata id="m3-figure">{"name": "a1-parallelepiped", "source": "figs/A1/a1-parallelepiped.py", "function": "parallelepiped", "labels": ["fig:parallelepiped"], "sha256": "c287f671972b97651d12f6ca99645f52bce7da9a722fe03bc69c958f9d68e990"}</metadata>
+<metadata id="m3-figure">{"name": "a1-parallelepiped", "source": "figs/A1/a1-parallelepiped.py", "function": "parallelepiped", "labels": ["fig:parallelepiped"], "sha256": "1c1c7a74a3163f1af05f1cc5dbba65b9625238cc94d07fc16e26a2f95663ed73"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

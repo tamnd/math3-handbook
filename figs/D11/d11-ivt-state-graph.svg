@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.37pt" height="116.65pt" viewBox="0 0 306.37 116.65">
 <!-- figure d11-ivt-state-graph from figs/D11/d11-ivt-state-graph.py, function state_graph; fig:ivt-state-graph -->
-<metadata id="m3-figure">{"name": "d11-ivt-state-graph", "source": "figs/D11/d11-ivt-state-graph.py", "function": "state_graph", "labels": ["fig:ivt-state-graph"], "sha256": "fde14bceda2f193a9a6e5989bdb076e08b8cbba90e8c2de870fa2a5357f57a8d", "alt": "Two groups of four states each, drawn as squares with both diagonals. The left group, lightly shaded, holds TTT, HHT, HTH and THH, with an even number of heads. The right group, in a darker shade, holds HHH, HTT, THT and TTH, with an odd number of heads. Every two states in a group are joined, and no line joins the groups."}</metadata>
+<metadata id="m3-figure">{"name": "d11-ivt-state-graph", "source": "figs/D11/d11-ivt-state-graph.py", "function": "state_graph", "labels": ["fig:ivt-state-graph"], "sha256": "2fa1e4b8f7883b36456cc1235e62c98d978fe2b0c0c2322d5dcb3486622b185b", "alt": "Two groups of four states each, drawn as squares with both diagonals. The left group, lightly shaded, holds TTT, HHT, HTH and THH, with an even number of heads. The right group, in a darker shade, holds HHH, HTT, THT and TTH, with an odd number of heads. Every two states in a group are joined, and no line joins the groups."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

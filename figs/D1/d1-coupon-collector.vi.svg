@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.5pt" height="155.16pt" viewBox="0 0 373.5 155.16">
 <!-- figure d1-coupon-collector from figs/D1/d1-coupon-collector.py, function coupon; fig:coupon-collector -->
-<metadata id="m3-figure">{"name": "d1-coupon-collector", "source": "figs/D1/d1-coupon-collector.py", "function": "coupon", "labels": ["fig:coupon-collector"], "sha256": "d8aa642f7a2efbc7442f3804b8ef6abef8b36f290b7a171816169acca6627b92", "alt": "Two panels. Left: a plot against n from 1 to 50 of n times H_n, a solid curve rising to about 225 at n = 50, a dashed curve n ln n a little below it, and dots of simulated means on the solid curve. Right: ten bars for the stages 0 to 9 with n = 10, of heights 1, 1.11, 1.25, 1.43, 1.67, 2, 2.5, 3.33, 5 and 10."}</metadata>
+<metadata id="m3-figure">{"name": "d1-coupon-collector", "source": "figs/D1/d1-coupon-collector.py", "function": "coupon", "labels": ["fig:coupon-collector"], "sha256": "7df5861e2616c599366fa24439e4f553580b19c1947659547174f8287ed7f9d9", "alt": "Two panels. Left: a plot against n from 1 to 50 of n times H_n, a solid curve rising to about 225 at n = 50, a dashed curve n ln n a little below it, and dots of simulated means on the solid curve. Right: ten bars for the stages 0 to 9 with n = 10, of heights 1, 1.11, 1.25, 1.43, 1.67, 2, 2.5, 3.33, 5 and 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

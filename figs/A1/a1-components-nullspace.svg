@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.27pt" height="118.98pt" viewBox="0 0 365.27 118.98">
 <!-- figure a1-components-nullspace from figs/A1/a1-components-nullspace.py, function components_nullspace; fig:components-nullspace -->
-<metadata id="m3-figure">{"name": "a1-components-nullspace", "source": "figs/A1/a1-components-nullspace.py", "function": "components_nullspace", "labels": ["fig:components-nullspace"], "sha256": "c4fc3faf2a3b988c847ae36396b877918bf1726d09f7dd24fe0a96bd755f7cb0", "alt": "Two copies of a graph made of a triangle and a separate path of three vertices, with the values 1 on one piece and 0 on the other, and the 6 by 6 Laplacian matrix made of two diagonal blocks."}</metadata>
+<metadata id="m3-figure">{"name": "a1-components-nullspace", "source": "figs/A1/a1-components-nullspace.py", "function": "components_nullspace", "labels": ["fig:components-nullspace"], "sha256": "ccffe15dfbfe6dd8944469491863fd279d0fdb78531e2b212acee7429a61d6ed", "alt": "Two copies of a graph made of a triangle and a separate path of three vertices, with the values 1 on one piece and 0 on the other, and the 6 by 6 Laplacian matrix made of two diagonal blocks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

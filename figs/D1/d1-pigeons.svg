@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.01pt" height="115.29pt" viewBox="0 0 254.01 115.29">
 <!-- figure d1-pigeons from figs/D1/d1-pigeons.py, function pigeons; fig:pigeons -->
-<metadata id="m3-figure">{"name": "d1-pigeons", "source": "figs/D1/d1-pigeons.py", "function": "pigeons", "labels": ["fig:pigeons"], "sha256": "5e6f08c9a516746b94bb529cd95a10953f37f618000834b8623d2ca8c55f31c5", "alt": "Five dots labelled 1 to 5 in a row above four boxes labelled A, B, C and D. Arrows go from 1 to A, from 2 to B, from 3 to C, from 4 to C and from 5 to D. Box C, which receives the two arrows from 3 and 4, is highlighted."}</metadata>
+<metadata id="m3-figure">{"name": "d1-pigeons", "source": "figs/D1/d1-pigeons.py", "function": "pigeons", "labels": ["fig:pigeons"], "sha256": "970c690d570e757a54baf3a1ea21074a5919f9eb50b0b899da4ad07ae7e49c91", "alt": "Five dots labelled 1 to 5 in a row above four boxes labelled A, B, C and D. Arrows go from 1 to A, from 2 to B, from 3 to C, from 4 to C and from 5 to D. Box C, which receives the two arrows from 3 and 4, is highlighted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.02pt" height="154.81pt" viewBox="0 0 289.02 154.81">
 <!-- figure s6-pcent-opening from figs/S6/s6-pcent-opening.py, function opening; fig:pcent-opening -->
-<metadata id="m3-figure">{"name": "s6-pcent-opening", "source": "figs/S6/s6-pcent-opening.py", "function": "opening", "labels": ["fig:pcent-opening"], "sha256": "de4de900f9d99d7ea7de0c68c34e1ea679611929506e8f98905b3c596f510f23", "alt": "A garden cut into 100 equal plots: 35 plots of tomatoes shaded, 20 plots of beans hatched and 45 plots of flowers left white."}</metadata>
+<metadata id="m3-figure">{"name": "s6-pcent-opening", "source": "figs/S6/s6-pcent-opening.py", "function": "opening", "labels": ["fig:pcent-opening"], "sha256": "75797bdd2fedde87807e62721009b42c1473a58a377ce0c33baf265aeb1a9767", "alt": "A garden cut into 100 equal plots: 35 plots of tomatoes shaded, 20 plots of beans hatched and 45 plots of flowers left white."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

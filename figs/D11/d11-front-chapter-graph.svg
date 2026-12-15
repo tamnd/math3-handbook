@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="183.7pt" viewBox="0 0 377.57 183.7">
 <!-- figure d11-front-chapter-graph from figs/D11/d11-front-chapter-graph.py, function chapter_graph; fig:d11-chapter-graph -->
-<metadata id="m3-figure">{"name": "d11-front-chapter-graph", "source": "figs/D11/d11-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:d11-chapter-graph"], "sha256": "c98b5df799e6b0630c47889ec1d8d4951fbcdda4d17b1ba027c641753c1c5766", "alt": "Four rounded boxes, one for each part of the book, with the numbers and titles of its chapters. Part I is at the top left and Part II at the top right. Part IV is below Part I and Part III is below Part II. Arrows go from Part I to Parts II, III and IV, and from Part II to Part III."}</metadata>
+<metadata id="m3-figure">{"name": "d11-front-chapter-graph", "source": "figs/D11/d11-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:d11-chapter-graph"], "sha256": "887fd5de9dd85c832ad171ad894b10d15d775f6e732dc6dc8682d77f64f51638", "alt": "Four rounded boxes, one for each part of the book, with the numbers and titles of its chapters. Part I is at the top left and Part II at the top right. Part IV is below Part I and Part III is below Part II. Arrows go from Part I to Parts II, III and IV, and from Part II to Part III."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

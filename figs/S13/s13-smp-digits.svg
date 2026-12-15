@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.69pt" height="89.54pt" viewBox="0 0 350.69 89.54">
 <!-- figure s13-smp-digits from figs/S13/s13-smp-digits.py, function digits; fig:smp-digits -->
-<metadata id="m3-figure">{"name": "s13-smp-digits", "source": "figs/S13/s13-smp-digits.py", "function": "digits", "labels": ["fig:smp-digits"], "sha256": "1d7163c38c2d65f6dc13f27a4acf65aea688916e54ca9d2e513e0699b5da05d5", "alt": "A table of 3 rows of 8 three-digit numbers. Ten cells are shaded: 482, 056, 260 and 391 in the first row, 004, 127, 573 and 238 in the second, and 341 and 519 in the third. The second 482, the number 000 and the numbers above 600 are not shaded."}</metadata>
+<metadata id="m3-figure">{"name": "s13-smp-digits", "source": "figs/S13/s13-smp-digits.py", "function": "digits", "labels": ["fig:smp-digits"], "sha256": "15a3672eb199f2c9f3181a26f1fcaae0a3b1bf8723b042f173de87f3450581e2", "alt": "A table of 3 rows of 8 three-digit numbers. Ten cells are shaded: 482, 056, 260 and 391 in the first row, 004, 127, 573 and 238 in the second, and 341 and 519 in the third. The second 482, the number 000 and the numbers above 600 are not shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

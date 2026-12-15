@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.31pt" height="132.22pt" viewBox="0 0 354.31 132.22">
 <!-- figure s13-box-compare from figs/S13/s13-box-compare.py, function compare; fig:box-compare -->
-<metadata id="m3-figure">{"name": "s13-box-compare", "source": "figs/S13/s13-box-compare.py", "function": "compare", "labels": ["fig:box-compare"], "sha256": "64c71b1bbae863a3dfdf257ad071382ae7ddcd607448b41da4eecd2b1aace1dc", "alt": "Two box plots on one scale from 110 to 190 centimetres. Class 7A: whiskers from 128 to 142 and from 163 to 182, a box from 142 to 163 and the median 152. Class 7B: whiskers from 118 to 132 and from 148 to 160, a box from 132 to 148 and the median 140. A dashed line at 152 shows that the median of 7A lies to the right of the whole box of 7B."}</metadata>
+<metadata id="m3-figure">{"name": "s13-box-compare", "source": "figs/S13/s13-box-compare.py", "function": "compare", "labels": ["fig:box-compare"], "sha256": "a6d818a9824f4b2646a082991916a4c02f1d9561846f5e4198a97d67c40a9fa6", "alt": "Two box plots on one scale from 110 to 190 centimetres. Class 7A: whiskers from 128 to 142 and from 163 to 182, a box from 142 to 163 and the median 152. Class 7B: whiskers from 118 to 132 and from 148 to 160, a box from 132 to 148 and the median 140. A dashed line at 152 shows that the median of 7A lies to the right of the whole box of 7B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

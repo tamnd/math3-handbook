@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.18pt" height="184.25pt" viewBox="0 0 370.18 184.25">
 <!-- figure a1-symmetric-opening from figs/A1/a1-symmetric-opening.py, function opening; fig:symmetric-opening -->
-<metadata id="m3-figure">{"name": "a1-symmetric-opening", "source": "figs/A1/a1-symmetric-opening.py", "function": "opening", "labels": ["fig:symmetric-opening"], "sha256": "a1d569913ed224c023bc2a2930f0f9e28967714676fbea021a0a09dd28593130", "alt": "The unit circle and its image under S, an ellipse with its long axis along (1, 1) and its short axis along (-1, 1)."}</metadata>
+<metadata id="m3-figure">{"name": "a1-symmetric-opening", "source": "figs/A1/a1-symmetric-opening.py", "function": "opening", "labels": ["fig:symmetric-opening"], "sha256": "949019aa436b802df20e921a9df9232f0c1ebe935b4bca054e724a32a644cb27", "alt": "The unit circle and its image under S, an ellipse with its long axis along (1, 1) and its short axis along (-1, 1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.41pt" height="111.63pt" viewBox="0 0 226.41 111.63">
 <!-- figure d3-kcon-menger from figs/D3/d3-kcon-menger.py, function menger; fig:kcon-menger -->
-<metadata id="m3-figure">{"name": "d3-kcon-menger", "source": "figs/D3/d3-kcon-menger.py", "function": "menger", "labels": ["fig:kcon-menger"], "sha256": "b8b016cc327aac3a72e5597f8012991cb748aceb54718280e951e0ad982917e4", "alt": "A graph drawn left to right: s, then a column of four dots a1 to a4, a column of three dots x1 to x3, a column of four dots b1 to b4, and t. Three paths from s to t are drawn thick in three colors, one through each of x1, x2 and x3. The dots x1, x2 and x3 are hollow and larger."}</metadata>
+<metadata id="m3-figure">{"name": "d3-kcon-menger", "source": "figs/D3/d3-kcon-menger.py", "function": "menger", "labels": ["fig:kcon-menger"], "sha256": "2486aad760eb17e777d5355e697682c08cfbe1193ab01506584d05be2320f009", "alt": "A graph drawn left to right: s, then a column of four dots a1 to a4, a column of three dots x1 to x3, a column of four dots b1 to b4, and t. Three paths from s to t are drawn thick in three colors, one through each of x1, x2 and x3. The dots x1, x2 and x3 are hollow and larger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

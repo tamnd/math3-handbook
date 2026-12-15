@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.22pt" height="140.68pt" viewBox="0 0 363.22 140.68">
 <!-- figure a1-planes-meet from figs/A1/a1-planes-meet.py, function planes; fig:planes-meet -->
-<metadata id="m3-figure">{"name": "a1-planes-meet", "source": "figs/A1/a1-planes-meet.py", "function": "planes", "labels": ["fig:planes-meet"], "sha256": "67185e0b5ddd27144230b622ec53caa278699ad84c4c026de6a215c0a9f8bdf8"}</metadata>
+<metadata id="m3-figure">{"name": "a1-planes-meet", "source": "figs/A1/a1-planes-meet.py", "function": "planes", "labels": ["fig:planes-meet"], "sha256": "e4fa8b14cc1be59f274b010ccb1eb77414ef7662356d66ac57f2ee088c44d3b9"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

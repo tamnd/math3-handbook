@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="191.07pt" viewBox="0 0 377.57 191.07">
 <!-- figure s9-scl-map from figs/S9/s9-scl-map.py, function map_; fig:scl-map -->
-<metadata id="m3-figure">{"name": "s9-scl-map", "source": "figs/S9/s9-scl-map.py", "function": "map_", "labels": ["fig:scl-map"], "sha256": "380f8e43826cb5faac65675b834c1229fd848e668f4c5cbc3b7da695dfd671c3", "alt": "A map with a village on the left and a lake on the right, joined by a straight path marked 6.4 cm. Below, a scale bar with 0, 250 m, 500 m, 1 km and 1.5 km."}</metadata>
+<metadata id="m3-figure">{"name": "s9-scl-map", "source": "figs/S9/s9-scl-map.py", "function": "map_", "labels": ["fig:scl-map"], "sha256": "52da6f5e0f4350c2cc503eff247437fba6db77c5c23f584f48e77a6b0c90b299", "alt": "A map with a village on the left and a lake on the right, joined by a straight path marked 6.4 cm. Below, a scale bar with 0, 250 m, 500 m, 1 km and 1.5 km."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

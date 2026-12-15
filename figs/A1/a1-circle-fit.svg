@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="175.84pt" height="175.84pt" viewBox="0 0 175.84 175.84">
 <!-- figure a1-circle-fit from figs/A1/a1-circle-fit.py, function circle_fit; fig:circle-fit -->
-<metadata id="m3-figure">{"name": "a1-circle-fit", "source": "figs/A1/a1-circle-fit.py", "function": "circle_fit", "labels": ["fig:circle-fit"], "sha256": "0df65de7873664c1725376223cc3ad3e615ed6b81f4141ab9afa020156a48b04", "alt": "Five dots: four on the unit circle at the ends of the axes and one at (1, 1), outside it. A circle drawn in the accent colour passes near all five; its center, marked by a small cross, lies a little up and to the right of the origin, and its radius is about 1.07."}</metadata>
+<metadata id="m3-figure">{"name": "a1-circle-fit", "source": "figs/A1/a1-circle-fit.py", "function": "circle_fit", "labels": ["fig:circle-fit"], "sha256": "52a26b1eb263113cd7bcde47105a0c5972d82b5675d459b9930e0acd8d298444", "alt": "Five dots: four on the unit circle at the ends of the axes and one at (1, 1), outside it. A circle drawn in the accent colour passes near all five; its center, marked by a small cross, lies a little up and to the right of the origin, and its radius is about 1.07."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

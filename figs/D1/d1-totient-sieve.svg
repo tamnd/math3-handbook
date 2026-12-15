@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="93.69pt" viewBox="0 0 301.87 93.69">
 <!-- figure d1-totient-sieve from figs/D1/d1-totient-sieve.py, function sieve; fig:ie-totient-sieve -->
-<metadata id="m3-figure">{"name": "d1-totient-sieve", "source": "figs/D1/d1-totient-sieve.py", "function": "sieve", "labels": ["fig:ie-totient-sieve"], "sha256": "3938a2a12fa63e1d4a5a72af00c881508f0f28a9e7edddd05267892983d7e81f", "alt": "Thirty cells in three rows of ten hold the numbers 1 to 30. The even numbers have a stroke up to the right, the multiples of 3 a stroke down to the right, and the multiples of 5 a level stroke. The eight cells 1, 7, 11, 13, 17, 19, 23 and 29 have no stroke and are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "d1-totient-sieve", "source": "figs/D1/d1-totient-sieve.py", "function": "sieve", "labels": ["fig:ie-totient-sieve"], "sha256": "9e2ec1751783e508d5affad09680d65a30df97470a113b9f0677b62d906617ca", "alt": "Thirty cells in three rows of ten hold the numbers 1 to 30. The even numbers have a stroke up to the right, the multiples of 3 a stroke down to the right, and the multiples of 5 a level stroke. The eight cells 1, 7, 11, 13, 17, 19, 23 and 29 have no stroke and are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

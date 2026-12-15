@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="172.42pt" height="149.62pt" viewBox="0 0 172.42 149.62">
 <!-- figure a1-triple-product from figs/A1/a1-triple-product.py, function box; fig:triple-product -->
-<metadata id="m3-figure">{"name": "a1-triple-product", "source": "figs/A1/a1-triple-product.py", "function": "box", "labels": ["fig:triple-product"], "sha256": "518dbd42dd246f7f512782d5c0269db42aa91c5c25b6bca6b1717531b7b96736"}</metadata>
+<metadata id="m3-figure">{"name": "a1-triple-product", "source": "figs/A1/a1-triple-product.py", "function": "box", "labels": ["fig:triple-product"], "sha256": "5cacd36fa9328fc5a472ecb9937444414d81a8e95773c1c4a59a3df53b08cdf3"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.17pt" height="119.09pt" viewBox="0 0 281.17 119.09">
 <!-- figure s13-mid-opening from figs/S13/s13-mid-opening.py, function opening; fig:mid-opening -->
-<metadata id="m3-figure">{"name": "s13-mid-opening", "source": "figs/S13/s13-mid-opening.py", "function": "opening", "labels": ["fig:mid-opening"], "sha256": "3dd269922167a583a824990c2a86a2dab666942641a91e6caa0e0269c31ceda1", "alt": "A dot plot of the pocket money of 10 pupils on a scale from 0 to 120 coins. Nine dots lie between 5 and 25, and one dot stands far to the right at 120. Dashed lines mark the mode at 10, the median at 15 and the mean at 25."}</metadata>
+<metadata id="m3-figure">{"name": "s13-mid-opening", "source": "figs/S13/s13-mid-opening.py", "function": "opening", "labels": ["fig:mid-opening"], "sha256": "a1dfdf43c9a42e1b773891dd1af08cbdd583db33fa526101d45fb5fa7a53f2fb", "alt": "A dot plot of the pocket money of 10 pupils on a scale from 0 to 120 coins. Nine dots lie between 5 and 25, and one dot stands far to the right at 120. Dashed lines mark the mode at 10, the median at 15 and the mean at 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

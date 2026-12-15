@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.39pt" height="55.84pt" viewBox="0 0 295.39 55.84">
 <!-- figure d1-indicator-sum from figs/D1/d1-indicator-sum.py, function indicators; fig:indicator-sum -->
-<metadata id="m3-figure">{"name": "d1-indicator-sum", "source": "figs/D1/d1-indicator-sum.py", "function": "indicators", "labels": ["fig:indicator-sum"], "sha256": "3b03f5a7d0dbea98d5e1c0554cee2f9c73f98d0298b6b4c70ab07aae3d064920", "alt": "Two rows of ten cells. The top row shows the tosses H, T, H, H, T, H, T, H, H, T. The bottom row shows the values 1, 0, 1, 1, 0, 1, 0, 1, 1, 0 of the indicators of heads, with the cells of value 1 shaded. At the right, the sum of the bottom row is 6, the number of heads."}</metadata>
+<metadata id="m3-figure">{"name": "d1-indicator-sum", "source": "figs/D1/d1-indicator-sum.py", "function": "indicators", "labels": ["fig:indicator-sum"], "sha256": "30c25bd9b8136ac7363fe9911173d37c9690da3ccd8578c8f24b8ae4359a174f", "alt": "Two rows of ten cells. The top row shows the tosses H, T, H, H, T, H, T, H, H, T. The bottom row shows the values 1, 0, 1, 1, 0, 1, 0, 1, 1, 0 of the indicators of heads, with the cells of value 1 shaded. At the right, the sum of the bottom row is 6, the number of heads."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

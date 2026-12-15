@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.6pt" height="194.32pt" viewBox="0 0 320.6 194.32">
 <!-- figure s10-rq-sets from figs/S10/s10-rq-sets.py, function sets; fig:rq-sets -->
-<metadata id="m3-figure">{"name": "s10-rq-sets", "source": "figs/S10/s10-rq-sets.py", "function": "sets", "labels": ["fig:rq-sets"], "sha256": "11dc3c362ea1dc213db22bc9dae765d19e84d1a537c39c4c78d63483e1f01b35", "alt": "Three nested boxes. The outer box is the rational numbers, with minus three quarters, 2.5, one third, -1.5, minus seven halves and 0.01. Inside it the box of the integers holds -1, -5 and -40. Inside that the box of the whole numbers holds 0, 1, 2, 7 and 120."}</metadata>
+<metadata id="m3-figure">{"name": "s10-rq-sets", "source": "figs/S10/s10-rq-sets.py", "function": "sets", "labels": ["fig:rq-sets"], "sha256": "21ef354180bc052aeb91d0ffcc0b84f32834ef5d2ee8b61615a66e92459c5334", "alt": "Three nested boxes. The outer box is the rational numbers, with minus three quarters, 2.5, one third, -1.5, minus seven halves and 0.01. Inside it the box of the integers holds -1, -5 and -40. Inside that the box of the whole numbers holds 0, 1, 2, 7 and 120."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

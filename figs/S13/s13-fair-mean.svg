@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.03pt" height="151.92pt" viewBox="0 0 330.03 151.92">
 <!-- figure s13-fair-mean from figs/S13/s13-fair-mean.py, function mean_win; fig:fair-mean -->
-<metadata id="m3-figure">{"name": "s13-fair-mean", "source": "figs/S13/s13-fair-mean.py", "function": "mean_win", "labels": ["fig:fair-mean"], "sha256": "6bc0cbcbf90793b3cb4fe7dc88532f8fc364706542f704c3f4cde9ca886c5f15", "alt": "Left: a spinner with four equal parts that win 6, 2, 0 and 0. Right: a graph of the mean win per game against the number of games, from 1 to 400. The line starts at 6, falls to 3 after 10 games and to 1.36 after 50 games, then stays close to a dashed line at 2 and ends at 2.02."}</metadata>
+<metadata id="m3-figure">{"name": "s13-fair-mean", "source": "figs/S13/s13-fair-mean.py", "function": "mean_win", "labels": ["fig:fair-mean"], "sha256": "4ad2cbe8feb25718e35e472856a3134a992ba148524dc6d4de0bf5970247f442", "alt": "Left: a spinner with four equal parts that win 6, 2, 0 and 0. Right: a graph of the mean win per game against the number of games, from 1 to 400. The line starts at 6, falls to 3 after 10 games and to 1.36 after 50 games, then stays close to a dashed line at 2 and ends at 2.02."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

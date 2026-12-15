@@ -92,6 +92,7 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | W005 | No word of the list of informal words ("a lot", "kind of", "stuff") | warning |
 | W006 | No word that the banned list bans in one sense only, used in that sense | warning |
 | W007 | Spelling against a word list of US English plus the words of the registries | planned |
+| W008 | No subscript such as `S_4` in a box title outside `$...$` and backticks, because the PDF prints the underscore | warning |
 
 ### Budgets (B)
 
@@ -116,6 +117,7 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | Code | Check | Level |
 | --- | --- | --- |
 | P001 | The web reader makes the pages of each volume, in English and in each language of the site | fault |
+| P002 | The blurb of a volume in the plan ("Why read it.") is one the site can show: paired `$`, closed braces, TeX only inside `$...$`, and no dash | fault |
 
 ### Code listings (X)
 

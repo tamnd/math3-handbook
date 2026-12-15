@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.6pt" height="111.34pt" viewBox="0 0 369.6 111.34">
 <!-- figure d11-atk-polya-loop from figs/D11/d11-atk-polya-loop.py, function polya_loop; fig:atk-polya-loop -->
-<metadata id="m3-figure">{"name": "d11-atk-polya-loop", "source": "figs/D11/d11-atk-polya-loop.py", "function": "polya_loop", "labels": ["fig:atk-polya-loop"], "sha256": "77c926bb2b4820a40757027b182cfed8d76f82396d0207ab49bd4bbbab3c63dc", "alt": "Four rounded boxes in a square. Top left: Understand the problem. Top right: Make a plan. Bottom right: Carry out the plan. Bottom left: Look back. Arrows go clockwise from each box to the next, and from Look back up to Understand the problem. A dashed arrow goes from Carry out the plan back up to Make a plan."}</metadata>
+<metadata id="m3-figure">{"name": "d11-atk-polya-loop", "source": "figs/D11/d11-atk-polya-loop.py", "function": "polya_loop", "labels": ["fig:atk-polya-loop"], "sha256": "284f74fbe48d55ef6548cd68f71450ef8998b470b6c862a64200a4ce299f74e2", "alt": "Four rounded boxes in a square. Top left: Understand the problem. Top right: Make a plan. Bottom right: Carry out the plan. Bottom left: Look back. Arrows go clockwise from each box to the next, and from Look back up to Understand the problem. A dashed arrow goes from Carry out the plan back up to Make a plan."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="116.98pt" height="129.54pt" viewBox="0 0 116.98 129.54">
 <!-- figure d1-matching from figs/D1/d1-matching.py, function matching; fig:matching -->
-<metadata id="m3-figure">{"name": "d1-matching", "source": "figs/D1/d1-matching.py", "function": "matching", "labels": ["fig:matching"], "sha256": "111d74568289d329bdca1634ac49242c102fb3bd671a2daeae055dea7c31ae77", "alt": "Two columns of five dots, x1 to x5 on the left and y1 to y5 on the right, with ten edges between them. Four edges are coloured and share no end. The dots x5 and y5 are hollow: no coloured edge reaches them."}</metadata>
+<metadata id="m3-figure">{"name": "d1-matching", "source": "figs/D1/d1-matching.py", "function": "matching", "labels": ["fig:matching"], "sha256": "dc8116801fa123e2ada1f1a36484982c628edfe0b9b6c6190c99f7b94ef6a089", "alt": "Two columns of five dots, x1 to x5 on the left and y1 to y5 on the right, with ten edges between them. Four edges are coloured and share no end. The dots x5 and y5 are hollow: no coloured edge reaches them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.74pt" height="122.5pt" viewBox="0 0 297.74 122.5">
 <!-- figure s6-dpl-times-chart from figs/S6/s6-dpl-times-chart.py, function times_chart; fig:dpl-times-chart -->
-<metadata id="m3-figure">{"name": "s6-dpl-times-chart", "source": "figs/S6/s6-dpl-times-chart.py", "function": "times_chart", "labels": ["fig:dpl-times-chart"], "sha256": "7b31337a1305cd2ca9624524f5d1d19007f76dd89ec08e137da182ead61b1d04", "alt": "A place value chart from hundreds to thousandths with the rows 0.347, 3.47, 34.7 and 347. Arrows join each digit to the same digit one place to the left in the next row, with the label times 10."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dpl-times-chart", "source": "figs/S6/s6-dpl-times-chart.py", "function": "times_chart", "labels": ["fig:dpl-times-chart"], "sha256": "98e1eabc7b0e8b6d19b11992cc5ec90724e1f1011fa85b77c6c060d0883104ea", "alt": "A place value chart from hundreds to thousandths with the rows 0.347, 3.47, 34.7 and 347. Arrows join each digit to the same digit one place to the left in the next row, with the label times 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

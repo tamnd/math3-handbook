@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.91pt" height="239.88pt" viewBox="0 0 342.91 239.88">
 <!-- figure d11-cons-boxes from figs/D11/d11-cons-boxes.py, function boxes; fig:cons-boxes -->
-<metadata id="m3-figure">{"name": "d11-cons-boxes", "source": "figs/D11/d11-cons-boxes.py", "function": "boxes", "labels": ["fig:cons-boxes"], "sha256": "7d5e0c3d6c75332274b5e5b2559aaa220ddfe1f1996ccbdc57bba9b4fbc8c44c", "alt": "Left: eleven rows of six boxes with numbers. They go from 1 1 1 1 1 1 through 1 1 1 1 0 3 and so on to 0 3 0 0 0 0, then 0 0 16 0 0 0, then P 16 in the fourth box, A over 4 in the fourth box, A over 2 in the fifth box, and A in the sixth box. Right: six rows of three boxes: 3 0 0, 2 2 0, 2 0 4, 1 4 0, 1 0 8, 0 8 0."}</metadata>
+<metadata id="m3-figure">{"name": "d11-cons-boxes", "source": "figs/D11/d11-cons-boxes.py", "function": "boxes", "labels": ["fig:cons-boxes"], "sha256": "8a897ad71cfe947469ee91ac13828a33128ce7088321d023bbf69adbbe88ccdd", "alt": "Left: eleven rows of six boxes with numbers. They go from 1 1 1 1 1 1 through 1 1 1 1 0 3 and so on to 0 3 0 0 0 0, then 0 0 16 0 0 0, then P 16 in the fourth box, A over 4 in the fourth box, A over 2 in the fifth box, and A in the sixth box. Right: six rows of three boxes: 3 0 0, 2 2 0, 2 0 4, 1 4 0, 1 0 8, 0 8 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

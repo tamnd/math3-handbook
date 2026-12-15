@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.87pt" height="168.46pt" viewBox="0 0 300.87 168.46">
 <!-- figure s6-lgraph-game from figs/S6/s6-lgraph-game.py, function game; fig:lgraph-game -->
-<metadata id="m3-figure">{"name": "s6-lgraph-game", "source": "figs/S6/s6-lgraph-game.py", "function": "game", "labels": ["fig:lgraph-game"], "sha256": "f01ac66a959cd12af84b450e3154984f95210e067645ed29c75281298dff9748", "alt": "A graph of the depth of water in a bath over 18 minutes in six pieces: A rises to 20, B is flat, C jumps up to 28, D is flat, E drops to 20, F falls to 0."}</metadata>
+<metadata id="m3-figure">{"name": "s6-lgraph-game", "source": "figs/S6/s6-lgraph-game.py", "function": "game", "labels": ["fig:lgraph-game"], "sha256": "60d4aa563f5abb80ee0956d23705203b877a7082c65275993ff9d6264a4238e4", "alt": "A graph of the depth of water in a bath over 18 minutes in six pieces: A rises to 20, B is flat, C jumps up to 28, D is flat, E drops to 20, F falls to 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

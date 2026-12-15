@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="218.47pt" height="217.38pt" viewBox="0 0 218.47 217.38">
 <!-- figure f1-pairing-zigzag from figs/F1/f1-pairing-zigzag.py, function grid; fig:pairing-zigzag -->
-<metadata id="m3-figure">{"name": "f1-pairing-zigzag", "source": "figs/F1/f1-pairing-zigzag.py", "function": "grid", "labels": ["fig:pairing-zigzag"], "sha256": "45b269bd53125298692c6b685257431db80768c521415c4af2f3c29f9e353c4c", "alt": "A triangle of grid points with coordinates m and n from 0 to 7, each labelled with a number. The numbers run along the diagonals: 0 at the origin; 1 and 2 on the next diagonal; 3, 4, 5 on the next; up to 35 at (0, 7). The point (3, 4) with the number 32 is marked."}</metadata>
+<metadata id="m3-figure">{"name": "f1-pairing-zigzag", "source": "figs/F1/f1-pairing-zigzag.py", "function": "grid", "labels": ["fig:pairing-zigzag"], "sha256": "729305df45e576b1fc584483a30aac85ff330016e4a78bb277a0448f4d524505", "alt": "A triangle of grid points with coordinates m and n from 0 to 7, each labelled with a number. The numbers run along the diagonals: 0 at the origin; 1 and 2 on the next diagonal; 3, 4, 5 on the next; up to 35 at (0, 7). The point (3, 4) with the number 32 is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

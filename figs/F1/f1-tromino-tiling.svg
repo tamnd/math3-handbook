@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.84pt" height="131.5pt" viewBox="0 0 377.84 131.5">
 <!-- figure f1-tromino-tiling from figs/F1/f1-tromino-tiling.py, function trominoes; fig:tromino-tiling -->
-<metadata id="m3-figure">{"name": "f1-tromino-tiling", "source": "figs/F1/f1-tromino-tiling.py", "function": "trominoes", "labels": ["fig:tromino-tiling"], "sha256": "60604a3c23574bbc87850bdb53a87a35186c612b40a25dbeb03737d832f1c4d3", "alt": "Three square boards. (a) A 2 by 2 board with its top right square black and the other three squares one L-shaped piece. (b) A 4 by 4 board with one black square, cut into five L-shaped pieces; the piece at the centre is shaded. (c) An 8 by 8 board with one black square, cut into 21 L-shaped pieces; the piece at the centre is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "f1-tromino-tiling", "source": "figs/F1/f1-tromino-tiling.py", "function": "trominoes", "labels": ["fig:tromino-tiling"], "sha256": "7157eebdc2284dc72f1c820597df8b5042df63b0d6766e256dda9b4ad9b32cdd", "alt": "Three square boards. (a) A 2 by 2 board with its top right square black and the other three squares one L-shaped piece. (b) A 4 by 4 board with one black square, cut into five L-shaped pieces; the piece at the centre is shaded. (c) An 8 by 8 board with one black square, cut into 21 L-shaped pieces; the piece at the centre is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.44pt" height="146.64pt" viewBox="0 0 255.44 146.64">
 <!-- figure a1-three-vectors from figs/A1/a1-three-vectors.py, function third; fig:three-vectors -->
-<metadata id="m3-figure">{"name": "a1-three-vectors", "source": "figs/A1/a1-three-vectors.py", "function": "third", "labels": ["fig:three-vectors"], "sha256": "507f4006684cb54e1b6470330c0955dd73cc55fdc92e0ddb8668e2e80808b100"}</metadata>
+<metadata id="m3-figure">{"name": "a1-three-vectors", "source": "figs/A1/a1-three-vectors.py", "function": "third", "labels": ["fig:three-vectors"], "sha256": "a82e67c5f49687026e68c9cd727648ece9ce4a1d168e0b8a78c82efbde6a5705"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

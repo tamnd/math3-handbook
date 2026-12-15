@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="217.13pt" height="110.43pt" viewBox="0 0 217.13 110.43">
 <!-- figure f1-negation-swap from figs/F1/f1-negation-swap.py, function swap; fig:quant-negation-swap -->
-<metadata id="m3-figure">{"name": "f1-negation-swap", "source": "figs/F1/f1-negation-swap.py", "function": "swap", "labels": ["fig:quant-negation-swap"], "sha256": "2b536e800a1fae5061f9f0c4a31ff01ba4509dcda3355326cae08f44c34fa760", "alt": "Three lines stacked from top to bottom. Top: not, for all x, there exists y, P of x and y. Middle: there exists x, not, there exists y, P. Bottom: there exists x, for all y, not P. Curved arrows show the sign not jumping over one quantifier at each step, and the quantifier it jumps over is highlighted and changed."}</metadata>
+<metadata id="m3-figure">{"name": "f1-negation-swap", "source": "figs/F1/f1-negation-swap.py", "function": "swap", "labels": ["fig:quant-negation-swap"], "sha256": "6af106d46e3600e1caacdff5c866603bc3fa76ec317d480f277f9999c9a0c283", "alt": "Three lines stacked from top to bottom. Top: not, for all x, there exists y, P of x and y. Middle: there exists x, not, there exists y, P. Bottom: there exists x, for all y, not P. Curved arrows show the sign not jumping over one quantifier at each step, and the quantifier it jumps over is highlighted and changed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

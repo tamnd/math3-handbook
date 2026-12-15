@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="165.75pt" height="144.69pt" viewBox="0 0 165.75 144.69">
-<!-- figure d3-tur-opening from figs/D3/d3-tur-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "d3-tur-opening", "source": "figs/D3/d3-tur-opening.py", "function": "opening", "labels": [], "sha256": "1ac1849ca7b5213c4eb103f110bf587d37fb5bd1bb8326967f75f1d0aa7ab629", "alt": "Nine dots in three groups of three at the corners of a triangle; the groups are drawn in three colors. Every dot is joined to every dot of the two other groups, and no two dots of one group are joined."}</metadata>
+<!-- figure d3-tur-opening from figs/D3/d3-tur-opening.py, function opening; fig:tur-opening -->
+<metadata id="m3-figure">{"name": "d3-tur-opening", "source": "figs/D3/d3-tur-opening.py", "function": "opening", "labels": ["fig:tur-opening"], "sha256": "1ac1849ca7b5213c4eb103f110bf587d37fb5bd1bb8326967f75f1d0aa7ab629", "alt": "Nine dots in three groups of three at the corners of a triangle; the groups are drawn in three colors. Every dot is joined to every dot of the two other groups, and no two dots of one group are joined."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.05 0 L 115 0 L 115 109 L 0.05 109 Z M 0.05 0 "/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.92pt" height="156.87pt" viewBox="0 0 301.92 156.87">
 <!-- figure d1-recurrence-growth from figs/D1/d1-recurrence-growth.py, function growth; fig:rec-growth -->
-<metadata id="m3-figure">{"name": "d1-recurrence-growth", "source": "figs/D1/d1-recurrence-growth.py", "function": "growth", "labels": ["fig:rec-growth"], "sha256": "6b8f5793f8d8420a7ff96c14065333cd890ea29b816978420db0da1bf1f3e186", "alt": "A plot of the base 2 logarithm against n from 0 to 20. The values of 2 to the n lie on a straight line to 2 to the 20. The Fibonacci numbers lie near a lower straight line. The values of (n + 1) squared and of n + 1 rise fast at first and then flatten."}</metadata>
+<metadata id="m3-figure">{"name": "d1-recurrence-growth", "source": "figs/D1/d1-recurrence-growth.py", "function": "growth", "labels": ["fig:rec-growth"], "sha256": "d99bd1a030d45ff394ac671698db74e241016746b929b31392069f1892be0a22", "alt": "A plot of the base 2 logarithm against n from 0 to 20. The values of 2 to the n lie on a straight line to 2 to the 20. The Fibonacci numbers lie near a lower straight line. The values of (n + 1) squared and of n + 1 rise fast at first and then flatten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="135.35pt" viewBox="0 0 377.37 135.35">
 <!-- figure a1-dimension-opening from figs/A1/a1-dimension-opening.py, function opening; fig:dimension-opening -->
-<metadata id="m3-figure">{"name": "a1-dimension-opening", "source": "figs/A1/a1-dimension-opening.py", "function": "opening", "labels": ["fig:dimension-opening"], "sha256": "39379f9079a7e2e4534b22866aa3c92eafdc273e1ff36d9dbe73e3be2493f9ba", "alt": "Two panels in space. Left: a tilted plane holds three arrows u, v and w, so they span only the plane. Right: the same plane holds u and v, and a third arrow w stands out of it, so the three span all of space."}</metadata>
+<metadata id="m3-figure">{"name": "a1-dimension-opening", "source": "figs/A1/a1-dimension-opening.py", "function": "opening", "labels": ["fig:dimension-opening"], "sha256": "1ef55478a0126dcac56667dddeff67be4bd472bf3f9f02f5cacfc579c67cbac9", "alt": "Two panels in space. Left: a tilted plane holds three arrows u, v and w, so they span only the plane. Right: the same plane holds u and v, and a third arrow w stands out of it, so the three span all of space."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

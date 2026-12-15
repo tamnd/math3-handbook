@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="246.15pt" height="131.45pt" viewBox="0 0 246.15 131.45">
 <!-- figure a1-circuit from figs/A1/a1-circuit.py; fig:circuit -->
-<metadata id="m3-figure">{"name": "a1-circuit", "source": "figs/A1/a1-circuit.py", "function": "", "labels": ["fig:circuit"], "sha256": "bb89c540fe73c120a31089821ef48fc3d5eeab7e62c033cb265034e7b022ae29"}</metadata>
+<metadata id="m3-figure">{"name": "a1-circuit", "source": "figs/A1/a1-circuit.py", "function": "", "labels": ["fig:circuit"], "sha256": "9adedc66c9fcc36598fd065c34f4a0002b2b63d66422baa64497a8d80f4aa0f4"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.66pt" height="98.31pt" viewBox="0 0 378.66 98.31">
 <!-- figure s9-ivp-cookies from figs/S9/s9-ivp-cookies.py, function cookies; fig:ivp-cookies -->
-<metadata id="m3-figure">{"name": "s9-ivp-cookies", "source": "figs/S9/s9-ivp-cookies.py", "function": "cookies", "labels": ["fig:ivp-cookies"], "sha256": "c6daba520dac4fbe1f7d23f4b0434b896076acae6bec94c22ad51ce6b9ad18f8", "alt": "Arrays of 12 counters: 2 rows of 6, 3 rows of 4, 4 rows of 3 and 6 rows of 2."}</metadata>
+<metadata id="m3-figure">{"name": "s9-ivp-cookies", "source": "figs/S9/s9-ivp-cookies.py", "function": "cookies", "labels": ["fig:ivp-cookies"], "sha256": "1b81d80300783c51d22f45a531f158ee6b0a35ffaf5ba54368deb09903a8ad57", "alt": "Arrays of 12 counters: 2 rows of 6, 3 rows of 4, 4 rows of 3 and 6 rows of 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

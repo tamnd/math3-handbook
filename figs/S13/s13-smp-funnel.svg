@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270.2pt" height="181.16pt" viewBox="0 0 270.2 181.16">
 <!-- figure s13-smp-funnel from figs/S13/s13-smp-funnel.py, function funnel; fig:smp-funnel -->
-<metadata id="m3-figure">{"name": "s13-smp-funnel", "source": "figs/S13/s13-smp-funnel.py", "function": "funnel", "labels": ["fig:smp-funnel"], "sha256": "63df5a919da192c75dc26e338690ae6defcc304754793c0509bd1f316d249fcc", "alt": "Ten horizontal bars above a scale from 0 to 20, one for each sample size n from 1 at the top to 10 at the bottom. The bar for n = 1 runs from 2 to 19, the bar for n = 2 from 2.5 to 17, and so on; the bars get shorter, and the bar for n = 10 is a single point at 9. A dashed line at 9, the mean of the population, runs through all the bars."}</metadata>
+<metadata id="m3-figure">{"name": "s13-smp-funnel", "source": "figs/S13/s13-smp-funnel.py", "function": "funnel", "labels": ["fig:smp-funnel"], "sha256": "192a896ec95d1ee76e5318744190a4899e13ef52ae810605c57e0a986d299260", "alt": "Ten horizontal bars above a scale from 0 to 20, one for each sample size n from 1 at the top to 10 at the bottom. The bar for n = 1 runs from 2 to 19, the bar for n = 2 from 2.5 to 17, and so on; the bars get shorter, and the bar for n = 10 is a single point at 9. A dashed line at 9, the mean of the population, runs through all the bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

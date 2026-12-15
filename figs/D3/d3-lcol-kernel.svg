@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.92pt" height="122.13pt" viewBox="0 0 240.92 122.13">
-<!-- figure d3-lcol-kernel from figs/D3/d3-lcol-kernel.py, function kernel; no label -->
-<metadata id="m3-figure">{"name": "d3-lcol-kernel", "source": "figs/D3/d3-lcol-kernel.py", "function": "kernel", "labels": [], "sha256": "8420cbc5b076d93add195dbc6e2c7139539dbe8f1d5787fbbdf02751296b3c86", "alt": "Two panels. (a) Three dots with arrows around a triangle in one direction, none filled. (b) Six dots on a hexagon with arrows around it in one direction and one arrow across the middle; three dots in every other place are filled, and every hollow dot has an arrow to a filled one."}</metadata>
+<!-- figure d3-lcol-kernel from figs/D3/d3-lcol-kernel.py, function kernel; fig:lcol-kernel -->
+<metadata id="m3-figure">{"name": "d3-lcol-kernel", "source": "figs/D3/d3-lcol-kernel.py", "function": "kernel", "labels": ["fig:lcol-kernel"], "sha256": "8420cbc5b076d93add195dbc6e2c7139539dbe8f1d5787fbbdf02751296b3c86", "alt": "Two panels. (a) Three dots with arrows around a triangle in one direction, none filled. (b) Six dots on a hexagon with arrows around it in one direction and one arrow across the middle; three dots in every other place are filled, and every hollow dot has an arrow to a filled one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

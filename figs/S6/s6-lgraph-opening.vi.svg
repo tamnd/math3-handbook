@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.14pt" height="125.95pt" viewBox="0 0 302.14 125.95">
 <!-- figure s6-lgraph-opening from figs/S6/s6-lgraph-opening.py, function opening; fig:lgraph-opening -->
-<metadata id="m3-figure">{"name": "s6-lgraph-opening", "source": "figs/S6/s6-lgraph-opening.py", "function": "opening", "labels": ["fig:lgraph-opening"], "sha256": "c19df4e849189eebce27c2f265aad1ac7b96d7caeec3d9772cc846e7c3aa351c", "alt": "A table of the temperature at 6, 8, 10, 12, 14, 16 and 18 o'clock: 12, 16, 20, 24, 26, 21 and 18 degrees, and a grid with the first three readings drawn as points."}</metadata>
+<metadata id="m3-figure">{"name": "s6-lgraph-opening", "source": "figs/S6/s6-lgraph-opening.py", "function": "opening", "labels": ["fig:lgraph-opening"], "sha256": "5d4468b102b9f46c6fd0b7d4e88556368149fe66a8cd025add9d2a768de8df8f", "alt": "A table of the temperature at 6, 8, 10, 12, 14, 16 and 18 o'clock: 12, 16, 20, 24, 26, 21 and 18 degrees, and a grid with the first three readings drawn as points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

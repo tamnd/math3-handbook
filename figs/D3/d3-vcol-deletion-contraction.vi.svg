@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.18pt" height="99.06pt" viewBox="0 0 358.18 99.06">
 <!-- figure d3-vcol-deletion-contraction from figs/D3/d3-vcol-deletion-contraction.py, function deletion_contraction; fig:vcol-deletion-contraction -->
-<metadata id="m3-figure">{"name": "d3-vcol-deletion-contraction", "source": "figs/D3/d3-vcol-deletion-contraction.py", "function": "deletion_contraction", "labels": ["fig:vcol-deletion-contraction"], "sha256": "8f7c12978f7fabf979c83d026ff8a174b0d15090ced071e51a3eafc9550d9365", "alt": "Three small graphs. (a) A square whose top edge e, from u to v, is thick and colored. (b) The square with the top edge removed and drawn dashed: a path of four vertices. (c) The top two vertices merged into one: a triangle."}</metadata>
+<metadata id="m3-figure">{"name": "d3-vcol-deletion-contraction", "source": "figs/D3/d3-vcol-deletion-contraction.py", "function": "deletion_contraction", "labels": ["fig:vcol-deletion-contraction"], "sha256": "b326ce503ccb68fed89652d5bb4838baabfcc8224c8d92edb3fa00809ce66b07", "alt": "Three small graphs. (a) A square whose top edge e, from u to v, is thick and colored. (b) The square with the top edge removed and drawn dashed: a path of four vertices. (c) The top two vertices merged into one: a triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

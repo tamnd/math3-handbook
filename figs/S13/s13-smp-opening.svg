@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.27pt" height="135.93pt" viewBox="0 0 364.27 135.93">
 <!-- figure s13-smp-opening from figs/S13/s13-smp-opening.py, function opening; fig:smp-opening -->
-<metadata id="m3-figure">{"name": "s13-smp-opening", "source": "figs/S13/s13-smp-opening.py", "function": "opening", "labels": ["fig:smp-opening"], "sha256": "bc6e160b1879c1af9cb093aec987f8ee7ad98a9b46a9869caed7e57276c3d0a3", "alt": "600 small hollow dots in 15 rows of 40, one for each pupil of the school. 40 of them, scattered over the whole picture with no pattern, are filled: the pupils of the sample."}</metadata>
+<metadata id="m3-figure">{"name": "s13-smp-opening", "source": "figs/S13/s13-smp-opening.py", "function": "opening", "labels": ["fig:smp-opening"], "sha256": "23512bb0f5de0f659ccd9191fe93680de12f27aa39ab731a10575f0218f8d8e0", "alt": "600 small hollow dots in 15 rows of 40, one for each pupil of the school. 40 of them, scattered over the whole picture with no pattern, are filled: the pupils of the sample."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0 0.1 L 14 0.1 L 14 14 L 0 14 Z M 0 0.1 "/>

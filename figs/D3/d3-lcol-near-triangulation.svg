@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="153.97pt" height="154.23pt" viewBox="0 0 153.97 154.23">
-<!-- figure d3-lcol-near-triangulation from figs/D3/d3-lcol-near-triangulation.py, function near; no label -->
-<metadata id="m3-figure">{"name": "d3-lcol-near-triangulation", "source": "figs/D3/d3-lcol-near-triangulation.py", "function": "near", "labels": [], "sha256": "175d3555ade60e4006ac0ff69d9a63c2753beb8e14f03ac4fa687c3a78585c88", "alt": "A plane graph drawn inside a heptagon with corners v1 to v7, the outer cycle, drawn thick. Three dots a, b, c lie inside, and all inner faces are triangles. The dots v1 and v2 at the bottom are filled in two colors. The chord from v3 to v6 is dashed and crosses the inside from right to upper left."}</metadata>
+<!-- figure d3-lcol-near-triangulation from figs/D3/d3-lcol-near-triangulation.py, function near; fig:lcol-near-triangulation -->
+<metadata id="m3-figure">{"name": "d3-lcol-near-triangulation", "source": "figs/D3/d3-lcol-near-triangulation.py", "function": "near", "labels": ["fig:lcol-near-triangulation"], "sha256": "175d3555ade60e4006ac0ff69d9a63c2753beb8e14f03ac4fa687c3a78585c88", "alt": "A plane graph drawn inside a heptagon with corners v1 to v7, the outer cycle, drawn thick. Three dots a, b, c lie inside, and all inner faces are triangles. The dots v1 and v2 at the bottom are filled in two colors. The chord from v3 to v6 is dashed and crosses the inside from right to upper left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

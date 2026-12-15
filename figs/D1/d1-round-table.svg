@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.18pt" height="88.74pt" viewBox="0 0 378.18 88.74">
 <!-- figure d1-round-table from figs/D1/d1-round-table.py, function tables; fig:round-table -->
-<metadata id="m3-figure">{"name": "d1-round-table", "source": "figs/D1/d1-round-table.py", "function": "tables", "labels": ["fig:round-table"], "sha256": "2d701ccebce390a0e98924f68ceefa46ffdb36fd1ff05ed8f90db68d69c5471f", "alt": "Four round tables in a row, each with four seats at the top, right, bottom and left. The first table has A at the top, B at the right, C at the bottom and D at the left, and the word ABCD under it. Each next table is the one before turned by one seat clockwise, with the words DABC, CDAB and BCDA. Arrows join the tables."}</metadata>
+<metadata id="m3-figure">{"name": "d1-round-table", "source": "figs/D1/d1-round-table.py", "function": "tables", "labels": ["fig:round-table"], "sha256": "2cc1145fd8fe3d2b8f965452a51db0aee87a548c208ffb1667a31b0a0cf4af19", "alt": "Four round tables in a row, each with four seats at the top, right, bottom and left. The first table has A at the top, B at the right, C at the bottom and D at the left, and the word ABCD under it. Each next table is the one before turned by one seat clockwise, with the words DABC, CDAB and BCDA. Arrows join the tables."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

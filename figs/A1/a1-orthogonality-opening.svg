@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.77pt" height="177.12pt" viewBox="0 0 301.77 177.12">
 <!-- figure a1-orthogonality-opening from figs/A1/a1-orthogonality-opening.py, function opening; fig:orthogonality-opening -->
-<metadata id="m3-figure">{"name": "a1-orthogonality-opening", "source": "figs/A1/a1-orthogonality-opening.py", "function": "opening", "labels": ["fig:orthogonality-opening"], "sha256": "e5597e3779f0b3b471ce5bf970286dd6137b5c6d7a54f3538b6e5ef975e0dc48", "alt": "A tilted plane W through the origin. An arrow b leaves the origin and ends above the plane. Its shadow p lies in the plane, and the short error e goes from the tip of p up to the tip of b at a right angle."}</metadata>
+<metadata id="m3-figure">{"name": "a1-orthogonality-opening", "source": "figs/A1/a1-orthogonality-opening.py", "function": "opening", "labels": ["fig:orthogonality-opening"], "sha256": "0ccbb64736348bfd2a698181c3b3bde260849603373da9718625511e800377f2", "alt": "A tilted plane W through the origin. An arrow b leaves the origin and ends above the plane. Its shadow p lies in the plane, and the short error e goes from the tip of p up to the tip of b at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

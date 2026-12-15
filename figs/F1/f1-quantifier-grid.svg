@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.54pt" height="162.05pt" viewBox="0 0 334.54 162.05">
 <!-- figure f1-quantifier-grid from figs/F1/f1-quantifier-grid.py, function quant_grid; fig:quant-quantifier-grid -->
-<metadata id="m3-figure">{"name": "f1-quantifier-grid", "source": "figs/F1/f1-quantifier-grid.py", "function": "quant_grid", "labels": ["fig:quant-quantifier-grid"], "sha256": "be69417dca60bfb5531c3c06a118ad8f0956fe1b21e8f16c25e0a638da6eca45", "alt": "Two five by five grids of points with x across and y up. (a) Dots on the anti-diagonal where x plus y is 6: one in each column, and no full row. (b) Dots on and above the diagonal where x is at most y; the top row y equals 5 is full and is highlighted."}</metadata>
+<metadata id="m3-figure">{"name": "f1-quantifier-grid", "source": "figs/F1/f1-quantifier-grid.py", "function": "quant_grid", "labels": ["fig:quant-quantifier-grid"], "sha256": "a970651a27ca58780b9368228461108dd243e2167311e8752886431d900d6b63", "alt": "Two five by five grids of points with x across and y up. (a) Dots on the anti-diagonal where x plus y is 6: one in each column, and no full row. (b) Dots on and above the diagonal where x is at most y; the top row y equals 5 is full and is highlighted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

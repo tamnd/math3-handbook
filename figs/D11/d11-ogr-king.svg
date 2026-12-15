@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.09pt" height="159.85pt" viewBox="0 0 335.09 159.85">
 <!-- figure d11-ogr-king from figs/D11/d11-ogr-king.py, function king; fig:ogr-king -->
-<metadata id="m3-figure">{"name": "d11-ogr-king", "source": "figs/D11/d11-ogr-king.py", "function": "king", "labels": ["fig:ogr-king"], "sha256": "d748ce98e9bd4856263213675584acd18f1fa1794fc7f67917e36ff894d11812", "alt": "Left: six dots on a circle, numbered 0 to 5, with one arrow between each two. The arrows from 0 to 1, 2 and 3 are coloured; the arrows from 2 to 4 and from 3 to 5 are thick and black; the other arrows are grey. Right: a dot x, an oval with three dots that x beats, and a dot w with dashed arrows to x and to the three dots in the oval."}</metadata>
+<metadata id="m3-figure">{"name": "d11-ogr-king", "source": "figs/D11/d11-ogr-king.py", "function": "king", "labels": ["fig:ogr-king"], "sha256": "c142aff4cf29cc2977220888821eee92bf8b8c5308dcfa9e498d33c214c7eda5", "alt": "Left: six dots on a circle, numbered 0 to 5, with one arrow between each two. The arrows from 0 to 1, 2 and 3 are coloured; the arrows from 2 to 4 and from 3 to 5 are thick and black; the other arrows are grey. Right: a dot x, an oval with three dots that x beats, and a dot w with dashed arrows to x and to the three dots in the oval."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

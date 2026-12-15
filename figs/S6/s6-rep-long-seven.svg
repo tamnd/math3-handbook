@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="152.79pt" height="249.39pt" viewBox="0 0 152.79 249.39">
 <!-- figure s6-rep-long-seven from figs/S6/s6-rep-long-seven.py, function long_seven; fig:rep-long-seven -->
-<metadata id="m3-figure">{"name": "s6-rep-long-seven", "source": "figs/S6/s6-rep-long-seven.py", "function": "long_seven", "labels": ["fig:rep-long-seven"], "sha256": "79918a799e4d06301a68b0618b18eaaa1f98305baa42a24a0e4842e8f0659da2", "alt": "The long division of 1.000000 by 7. The quotient is 0.142857. The remainders are 3, 2, 6, 4, 5 and then 1 again."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rep-long-seven", "source": "figs/S6/s6-rep-long-seven.py", "function": "long_seven", "labels": ["fig:rep-long-seven"], "sha256": "30d93b84ae841cbd72cd581d7054eee9baabd5eee05b45b8333133e815bdd463", "alt": "The long division of 1.000000 by 7. The quotient is 0.142857. The remainders are 3, 2, 6, 4, 5 and then 1 again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

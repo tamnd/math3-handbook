@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="247.26pt" height="84.71pt" viewBox="0 0 247.26 84.71">
 <!-- figure f1-sequence-function from figs/F1/f1-sequence-function.py, function sequence; fig:sequence-function -->
-<metadata id="m3-figure">{"name": "f1-sequence-function", "source": "figs/F1/f1-sequence-function.py", "function": "sequence", "labels": ["fig:sequence-function"], "sha256": "6f0b3e8a01e21de2440b757bba5fed12ce5a567f73084ae2a3df3e946ce92e61", "alt": "Axes with n from 0 to 9 on the horizontal axis and values from 0 to 1 on the vertical axis. Ten separate dots at heights 1, 1/2, 1/3 and so on, falling toward the axis."}</metadata>
+<metadata id="m3-figure">{"name": "f1-sequence-function", "source": "figs/F1/f1-sequence-function.py", "function": "sequence", "labels": ["fig:sequence-function"], "sha256": "b2472c6a81fd040d3088569ab6132cb3e407fd6511502d76c3307462fa7bb6b1", "alt": "Axes with n from 0 to 9 on the horizontal axis and values from 0 to 1 on the vertical axis. Ten separate dots at heights 1, 1/2, 1/3 and so on, falling toward the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

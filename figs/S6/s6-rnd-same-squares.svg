@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.91pt" height="133.24pt" viewBox="0 0 260.91 133.24">
 <!-- figure s6-rnd-same-squares from figs/S6/s6-rnd-same-squares.py, function same_squares; fig:rnd-same-squares -->
-<metadata id="m3-figure">{"name": "s6-rnd-same-squares", "source": "figs/S6/s6-rnd-same-squares.py", "function": "same_squares", "labels": ["fig:rnd-same-squares"], "sha256": "af2aa918ed36746bd9cfa8462442d6e11a875209dc1f52488fc61cd512d76696", "alt": "Two equal squares. The first is cut into 10 columns with 3 columns shaded, labelled 0.3. The second is cut into 100 cells with 30 cells shaded, labelled 0.30. The shaded parts are the same."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rnd-same-squares", "source": "figs/S6/s6-rnd-same-squares.py", "function": "same_squares", "labels": ["fig:rnd-same-squares"], "sha256": "bd41903536bdc51dba4a17e82cca152a30db6a2795a01611debc2720a946a577", "alt": "Two equal squares. The first is cut into 10 columns with 3 columns shaded, labelled 0.3. The second is cut into 100 cells with 30 cells shaded, labelled 0.30. The shaded parts are the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

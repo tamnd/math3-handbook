@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.82pt" height="197.44pt" viewBox="0 0 276.82 197.44">
 <!-- figure a1-trace-det-stability from figs/A1/a1-trace-det-stability.py, function trace_det_stability; fig:trace-det-stability -->
-<metadata id="m3-figure">{"name": "a1-trace-det-stability", "source": "figs/A1/a1-trace-det-stability.py", "function": "trace_det_stability", "labels": ["fig:trace-det-stability"], "sha256": "f0f845dffed88cc98c817c1db8033f34379ae5f7b90fe93639c218e8dd7d813a", "alt": "The plane of trace and determinant with an upward parabola through the origin. The upper left quarter is tinted and marked stable. Four dots mark a saddle below the horizontal axis, a node, a spiral and a center."}</metadata>
+<metadata id="m3-figure">{"name": "a1-trace-det-stability", "source": "figs/A1/a1-trace-det-stability.py", "function": "trace_det_stability", "labels": ["fig:trace-det-stability"], "sha256": "b88f52df59542e1762ca1dda39e40bbfbfc1ea7efc777d89df8c1e205986c3bd", "alt": "The plane of trace and determinant with an upward parabola through the origin. The upper left quarter is tinted and marked stable. Four dots mark a saddle below the horizontal axis, a node, a spiral and a center."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

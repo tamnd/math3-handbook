@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="91.61pt" viewBox="0 0 378.1 91.61">
 <!-- figure a1-subspace-or-not from figs/A1/a1-subspace-or-not.py, function subspace_or_not; fig:subspace-or-not -->
-<metadata id="m3-figure">{"name": "a1-subspace-or-not", "source": "figs/A1/a1-subspace-or-not.py", "function": "subspace_or_not", "labels": ["fig:subspace-or-not"], "sha256": "3e866d81d83f76ab8769092e62011afe806bc838a67b01c1ca3335d0aee2cf52", "alt": "Four small pictures of the plane. A line through the origin with two points and their sum on it. A line that misses the origin, with two of its points whose sum lies off it. The two axes, with one point on each and their sum off both. The quarter plane, with a vector in it and its negative outside."}</metadata>
+<metadata id="m3-figure">{"name": "a1-subspace-or-not", "source": "figs/A1/a1-subspace-or-not.py", "function": "subspace_or_not", "labels": ["fig:subspace-or-not"], "sha256": "b2269c29c90580515478e0e1c2a9fa38fc773a125ce07051610d0cf3687d918b", "alt": "Four small pictures of the plane. A line through the origin with two points and their sum on it. A line that misses the origin, with two of its points whose sum lies off it. The two axes, with one point on each and their sum off both. The quarter plane, with a vector in it and its negative outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="245.92pt" height="185.06pt" viewBox="0 0 245.92 185.06">
 <!-- figure a1-complement-line-plane from figs/A1/a1-complement-line-plane.py, function complement; fig:complement-line-plane -->
-<metadata id="m3-figure">{"name": "a1-complement-line-plane", "source": "figs/A1/a1-complement-line-plane.py", "function": "complement", "labels": ["fig:complement-line-plane"], "sha256": "3f99de86c7597fea05ba19a782fc014577a93d70c51027000916303f29cab768", "alt": "A horizontal plane through the origin, the complement of a line L that stands up from it at a right angle. An arrow v = (3, 3, 0) leaves the origin above the plane. Dashed lines split it into a piece (1, 2, 2) along L and a piece (2, 1, -2) in the plane."}</metadata>
+<metadata id="m3-figure">{"name": "a1-complement-line-plane", "source": "figs/A1/a1-complement-line-plane.py", "function": "complement", "labels": ["fig:complement-line-plane"], "sha256": "ae36ab9eac51065fa63d8b2e339e0e4d118f33af667fde362a3390fc852ad4dd", "alt": "A horizontal plane through the origin, the complement of a line L that stands up from it at a right angle. An arrow v = (3, 3, 0) leaves the origin above the plane. Dashed lines split it into a piece (1, 2, 2) along L and a piece (2, 1, -2) in the plane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.6pt" height="173.4pt" viewBox="0 0 330.6 173.4">
 <!-- figure s13-smp-means from figs/S13/s13-smp-means.py, function means; fig:smp-means -->
-<metadata id="m3-figure">{"name": "s13-smp-means", "source": "figs/S13/s13-smp-means.py", "function": "means", "labels": ["fig:smp-means"], "sha256": "9b7ee7274c0098f055bdcae3d4d504f1b6672106e3e7382c79417265a2b2e232", "alt": "Two dot plots on scales from 0 to 160 minutes. Top: 30 dots for the means of samples of 4 pupils, spread from 30 to 145. Bottom: 30 dots for the means of samples of 16 pupils, packed between 50 and 85. A dashed line marks the mean of all 60 pupils, 70, in both plots."}</metadata>
+<metadata id="m3-figure">{"name": "s13-smp-means", "source": "figs/S13/s13-smp-means.py", "function": "means", "labels": ["fig:smp-means"], "sha256": "6b1a57f2691731fefbd8709323d428e84d0f3911ebe580cc2ac720b7f95146fc", "alt": "Two dot plots on scales from 0 to 160 minutes. Top: 30 dots for the means of samples of 4 pupils, spread from 30 to 145. Bottom: 30 dots for the means of samples of 16 pupils, packed between 50 and 85. A dashed line marks the mean of all 60 pupils, 70, in both plots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

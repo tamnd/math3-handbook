@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.75pt" height="36.1pt" viewBox="0 0 301.75 36.1">
 <!-- figure s6-rnd-practice-line from figs/S6/s6-rnd-practice-line.py, function practice_line; fig:rnd-practice-line -->
-<metadata id="m3-figure">{"name": "s6-rnd-practice-line", "source": "figs/S6/s6-rnd-practice-line.py", "function": "practice_line", "labels": ["fig:rnd-practice-line"], "sha256": "a3e3c0bd0e080751dc0d612d04d0860325ea979953a4ce3e09f01a2ede42e15d", "alt": "A number line from 5 to 6, with a tick at each 0.05 and a label at each tenth. The points A, B, C and D are on ticks."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rnd-practice-line", "source": "figs/S6/s6-rnd-practice-line.py", "function": "practice_line", "labels": ["fig:rnd-practice-line"], "sha256": "646fb19380bceab81aac780b746a6f483efda65ee40699a3a2c599c66189532b", "alt": "A number line from 5 to 6, with a tick at each 0.05 and a label at each tenth. The points A, B, C and D are on ticks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

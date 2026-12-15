@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.27pt" height="104.74pt" viewBox="0 0 354.27 104.74">
 <!-- figure d11-ogr-cards from figs/D11/d11-ogr-cards.py, function cards; fig:ogr-cards -->
-<metadata id="m3-figure">{"name": "d11-ogr-cards", "source": "figs/D11/d11-ogr-cards.py", "function": "cards", "labels": ["fig:ogr-cards"], "sha256": "f3dd903e89056cd851814809d4d9329865572a16777da9a761c24187ffa7f01b", "alt": "Two bipartite graphs. Left: three hands, 12, 13 and 23, in a top row and three cards, 1, 2 and 3, in a bottom row; each hand is joined to its two cards, and three coloured edges join 12 to 1, 23 to 2 and 13 to 3. Right: six hands of a deck of four cards in a top row and the four cards in a bottom row, each hand joined to its two cards, with no edge coloured."}</metadata>
+<metadata id="m3-figure">{"name": "d11-ogr-cards", "source": "figs/D11/d11-ogr-cards.py", "function": "cards", "labels": ["fig:ogr-cards"], "sha256": "6368e0b33fe6bedbda9a7bbcda12921315a9bed49b5cbf58986e1c08d76e4ea4", "alt": "Two bipartite graphs. Left: three hands, 12, 13 and 23, in a top row and three cards, 1, 2 and 3, in a bottom row; each hand is joined to its two cards, and three coloured edges join 12 to 1, 23 to 2 and 13 to 3. Right: six hands of a deck of four cards in a top row and the four cards in a bottom row, each hand joined to its two cards, with no edge coloured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

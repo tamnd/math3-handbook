@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="261.31pt" height="128.88pt" viewBox="0 0 261.31 128.88">
 <!-- figure s13-frq-die60 from figs/S13/s13-frq-die60.py, function die60; fig:frq-die60 -->
-<metadata id="m3-figure">{"name": "s13-frq-die60", "source": "figs/S13/s13-frq-die60.py", "function": "die60", "labels": ["fig:frq-die60"], "sha256": "01f3a5c655aef3e2b1db53134b28f5f764cb14ff86b3d6de058261103a541873", "alt": "A bar graph of Leo's 60 rolls of a die. The faces 1 to 6 have the frequencies 8, 11, 9, 12, 7 and 13. A dashed line at 10 marks one sixth of 60."}</metadata>
+<metadata id="m3-figure">{"name": "s13-frq-die60", "source": "figs/S13/s13-frq-die60.py", "function": "die60", "labels": ["fig:frq-die60"], "sha256": "fc9ebbbc877318b9e58dc0924600e5e771b48b57e76104de72e2854427a945dc", "alt": "A bar graph of Leo's 60 rolls of a die. The faces 1 to 6 have the frequencies 8, 11, 9, 12, 7 and 13. A dashed line at 10 marks one sixth of 60."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

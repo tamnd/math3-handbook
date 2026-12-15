@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="159.05pt" height="161.59pt" viewBox="0 0 159.05 161.59">
 <!-- figure f1-function-graph from figs/F1/f1-function-graph.py, function graph; fig:function-graph -->
-<metadata id="m3-figure">{"name": "f1-function-graph", "source": "figs/F1/f1-function-graph.py", "function": "graph", "labels": ["fig:function-graph"], "sha256": "9a7efe78f1927d861a23f80005132da0f1800c29f0e3fd2b451b9ce80a747551", "alt": "Axes with the parabola y = x^2 - 1 from x = -2 to 2, its lowest point at (0, -1). A dashed vertical line at x = 1.5 meets the parabola at one marked point, (1.5, 1.25)."}</metadata>
+<metadata id="m3-figure">{"name": "f1-function-graph", "source": "figs/F1/f1-function-graph.py", "function": "graph", "labels": ["fig:function-graph"], "sha256": "62185bc15ced496e7a40d4bbf8707f6a27ef1f292a7ddef4f9c65358f1c78f1e", "alt": "Axes with the parabola y = x^2 - 1 from x = -2 to 2, its lowest point at (0, -1). A dashed vertical line at x = 1.5 meets the parabola at one marked point, (1.5, 1.25)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

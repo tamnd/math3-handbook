@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.68pt" height="102.96pt" viewBox="0 0 294.68 102.96">
 <!-- figure s6-rnd-to-places from figs/S6/s6-rnd-to-places.py, function to_places; fig:rnd-to-places -->
-<metadata id="m3-figure">{"name": "s6-rnd-to-places", "source": "figs/S6/s6-rnd-to-places.py", "function": "to_places", "labels": ["fig:rnd-to-places"], "sha256": "ba19dee5a4dee0bf0a35ce3dba53272eb9e45195629d53af7ee2d54a2f9fbd09", "alt": "Two number lines. The first goes from 2.9 to 3.0 in hundredths, and an arrow takes 2.97 on to 3.0. The second goes from 0.34 to 0.35 in thousandths, and an arrow takes 0.348 on to 0.35."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rnd-to-places", "source": "figs/S6/s6-rnd-to-places.py", "function": "to_places", "labels": ["fig:rnd-to-places"], "sha256": "de9b26d3f51981773f3108e148e6c430eadc88667e4c63b7f0510d8c62807dde", "alt": "Two number lines. The first goes from 2.9 to 3.0 in hundredths, and an arrow takes 2.97 on to 3.0. The second goes from 0.34 to 0.35 in thousandths, and an arrow takes 0.348 on to 0.35."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

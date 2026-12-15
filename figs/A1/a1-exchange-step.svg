@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.18pt" height="93.61pt" viewBox="0 0 381.18 93.61">
 <!-- figure a1-exchange-step from figs/A1/a1-exchange-step.py, function exchange; fig:exchange-step -->
-<metadata id="m3-figure">{"name": "a1-exchange-step", "source": "figs/A1/a1-exchange-step.py", "function": "exchange", "labels": ["fig:exchange-step"], "sha256": "0239a6eaede67b17abab6bdfc210c6a9ee09f0a225fe468c66ee414794e6e9ba", "alt": "Two panels showing the same tilted plane W. Left: arrows w1 and w2 in the plane and their sum u. Right: w1 is now dashed, and the arrows u and w2 remain; they span the same plane."}</metadata>
+<metadata id="m3-figure">{"name": "a1-exchange-step", "source": "figs/A1/a1-exchange-step.py", "function": "exchange", "labels": ["fig:exchange-step"], "sha256": "0ef62065bc664731432c2b474659c53670dcdd2b0366d2e91e12eb5d6c40d5b3", "alt": "Two panels showing the same tilted plane W. Left: arrows w1 and w2 in the plane and their sum u. Right: w1 is now dashed, and the arrows u and w2 remain; they span the same plane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

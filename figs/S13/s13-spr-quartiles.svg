@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.81pt" height="128.57pt" viewBox="0 0 373.81 128.57">
 <!-- figure s13-spr-quartiles from figs/S13/s13-spr-quartiles.py, function quart; fig:spr-quartiles -->
-<metadata id="m3-figure">{"name": "s13-spr-quartiles", "source": "figs/S13/s13-spr-quartiles.py", "function": "quart", "labels": ["fig:spr-quartiles"], "sha256": "eabc07c875b74def32f1b7eebdc2e119ac08c4c77dd83455ab94cfc7010e6469", "alt": "Two rows of numbers in order. (a) 3, 5, 6, 8, 9, 10, 12, 13, 15, 18, 20: the median 10 is shaded dark, and the values 6 and 15 are shaded as the lower and the upper quartile. (b) 2, 4, 5, 7, 8, 10, 11, 13, 14, 17: the median is 9, between 8 and 10; the lower quartile is 5 and the upper quartile is 13."}</metadata>
+<metadata id="m3-figure">{"name": "s13-spr-quartiles", "source": "figs/S13/s13-spr-quartiles.py", "function": "quart", "labels": ["fig:spr-quartiles"], "sha256": "be871c6fa67f3a741631ad99aca2ac6b1c8722bd019ef53554c4f60fd8d549ab", "alt": "Two rows of numbers in order. (a) 3, 5, 6, 8, 9, 10, 12, 13, 15, 18, 20: the median 10 is shaded dark, and the values 6 and 15 are shaded as the lower and the upper quartile. (b) 2, 4, 5, 7, 8, 10, 11, 13, 14, 17: the median is 9, between 8 and 10; the lower quartile is 5 and the upper quartile is 13."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

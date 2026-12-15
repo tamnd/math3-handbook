@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="123.09pt" viewBox="0 0 378.07 123.09">
 <!-- figure d11-cgeo-opening from figs/D11/d11-cgeo-opening.py, function opening; fig:cgeo-opening -->
-<metadata id="m3-figure">{"name": "d11-cgeo-opening", "source": "figs/D11/d11-cgeo-opening.py", "function": "opening", "labels": ["fig:cgeo-opening"], "sha256": "36b1b955b0611cc7a82b71d1e34cb7cd4612c954feae228974cbe81f9ab6e278", "alt": "Three panels with the same seven dots. In each a long line passes through one dot, the pivot, with three dots on each side. Left: the line passes through the pivot P. Middle: the line has turned clockwise and now passes through P and a second dot Q. Right: the line passes through Q only, turned a little further."}</metadata>
+<metadata id="m3-figure">{"name": "d11-cgeo-opening", "source": "figs/D11/d11-cgeo-opening.py", "function": "opening", "labels": ["fig:cgeo-opening"], "sha256": "449127fbf8a528c4ccd61e48ab975ca6cdf1c0f6961c6cc6c453b918538cbfc1", "alt": "Three panels with the same seven dots. In each a long line passes through one dot, the pivot, with three dots on each side. Left: the line passes through the pivot P. Middle: the line has turned clockwise and now passes through P and a second dot Q. Right: the line passes through Q only, turned a little further."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

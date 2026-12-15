@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="248.75pt" height="148.26pt" viewBox="0 0 248.75 148.26">
-<!-- figure d3-tur-erdos-stone from figs/D3/d3-tur-erdos-stone.py, function erdos_stone; no label -->
-<metadata id="m3-figure">{"name": "d3-tur-erdos-stone", "source": "figs/D3/d3-tur-erdos-stone.py", "function": "erdos_stone", "labels": [], "sha256": "00bd486d8c8d5fd542d55e6f33182c7db3ba45bb361d90b3a5a5d23730badbe2", "alt": "A plot with n from 4 to 40 on the horizontal axis and the density from 0 to 1 on the vertical axis. A curve for K4 falls toward a dashed line at 2/3, a curve for K3 falls toward a dashed line at 1/2, and a curve for C4 falls toward 0, with three dots under it at n = 7, 13 and 31."}</metadata>
+<!-- figure d3-tur-erdos-stone from figs/D3/d3-tur-erdos-stone.py, function erdos_stone; fig:tur-erdos-stone -->
+<metadata id="m3-figure">{"name": "d3-tur-erdos-stone", "source": "figs/D3/d3-tur-erdos-stone.py", "function": "erdos_stone", "labels": ["fig:tur-erdos-stone"], "sha256": "00bd486d8c8d5fd542d55e6f33182c7db3ba45bb361d90b3a5a5d23730badbe2", "alt": "A plot with n from 4 to 40 on the horizontal axis and the density from 0 to 1 on the vertical axis. A curve for K4 falls toward a dashed line at 2/3, a curve for K3 falls toward a dashed line at 1/2, and a curve for C4 falls toward 0, with three dots under it at n = 7, 13 and 31."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

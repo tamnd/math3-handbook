@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="116.27pt" height="195.26pt" viewBox="0 0 116.27 195.26">
 <!-- figure s10-prm-ladder from figs/S10/s10-prm-ladder.py, function ladder; fig:prm-ladder -->
-<metadata id="m3-figure">{"name": "s10-prm-ladder", "source": "figs/S10/s10-prm-ladder.py", "function": "ladder", "labels": ["fig:prm-ladder"], "sha256": "5db184efaa052ca53e15b1b25af7d418befa0e767cb304dc228e254fa98e3845", "alt": "A ladder of divisions. On the right, the numbers 360, 180, 90, 45, 15, 5 and 1 go down. On the left of each number, except 1, is the smallest prime that divides it: 2, 2, 2, 3, 3 and 5. The primes are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "s10-prm-ladder", "source": "figs/S10/s10-prm-ladder.py", "function": "ladder", "labels": ["fig:prm-ladder"], "sha256": "954caeae808479a84b561ee97c13a552a8c3e6733f47bb58ee89d745b4635685", "alt": "A ladder of divisions. On the right, the numbers 360, 180, 90, 45, 15, 5 and 1 go down. On the left of each number, except 1, is the smallest prime that divides it: 2, 2, 2, 3, 3 and 5. The primes are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

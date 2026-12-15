@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.41pt" height="68.59pt" viewBox="0 0 305.41 68.59">
 <!-- figure d1-catalan-bijections from figs/D1/d1-catalan-bijections.py, function bijections; fig:gf-bijections -->
-<metadata id="m3-figure">{"name": "d1-catalan-bijections", "source": "figs/D1/d1-catalan-bijections.py", "function": "bijections", "labels": ["fig:gf-bijections"], "sha256": "db95ec20a594e6f30ae06971e7569f6c9d7d24dfb009d426634f8b5c8e60c59a", "alt": "Three panels. Left: a binary tree with a root and two children, drawn with filled dots, and four hollow leaves labelled a, b, c and d hanging from the empty places. Middle: the Dyck path up, up, down, down, up, down. Right: the bracketing (ab)(cd) of the product abcd."}</metadata>
+<metadata id="m3-figure">{"name": "d1-catalan-bijections", "source": "figs/D1/d1-catalan-bijections.py", "function": "bijections", "labels": ["fig:gf-bijections"], "sha256": "910653be80c741df1a2045d6c26d4abb1d570b3dbc916652de50eb1963ce58e6", "alt": "Three panels. Left: a binary tree with a root and two children, drawn with filled dots, and four hollow leaves labelled a, b, c and d hanging from the empty places. Middle: the Dyck path up, up, down, down, up, down. Right: the bracketing (ab)(cd) of the product abcd."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

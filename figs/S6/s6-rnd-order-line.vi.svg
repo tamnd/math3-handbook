@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.75pt" height="57.83pt" viewBox="0 0 301.75 57.83">
 <!-- figure s6-rnd-order-line from figs/S6/s6-rnd-order-line.py, function order_line; fig:rnd-order-line -->
-<metadata id="m3-figure">{"name": "s6-rnd-order-line", "source": "figs/S6/s6-rnd-order-line.py", "function": "order_line", "labels": ["fig:rnd-order-line"], "sha256": "49be097e0327a96bcd4db49d537e3440c20a46f752a990b73f4ca36f87784270", "alt": "A number line from 2 to 2.5 in hundredths. Dots at 2.08 for Kim, 2.25 for Ben and 2.3 for Lan, in this order from left to right."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rnd-order-line", "source": "figs/S6/s6-rnd-order-line.py", "function": "order_line", "labels": ["fig:rnd-order-line"], "sha256": "c7b298e1ed2854f38e3aae48a6b656d2cd35d087d7e24cf9693b114fbc6f2d30", "alt": "A number line from 2 to 2.5 in hundredths. Dots at 2.08 for Kim, 2.25 for Ben and 2.3 for Lan, in this order from left to right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.6pt" height="137.13pt" viewBox="0 0 303.6 137.13">
 <!-- figure s6-rnd-chart-compare from figs/S6/s6-rnd-chart-compare.py, function chart_compare; fig:rnd-chart-compare -->
-<metadata id="m3-figure">{"name": "s6-rnd-chart-compare", "source": "figs/S6/s6-rnd-chart-compare.py", "function": "chart_compare", "labels": ["fig:rnd-chart-compare"], "sha256": "b79ecf43a0986968ab7c37c66dca51cd91be00a8723f22c6921ebb11b3569ec3", "alt": "A place value chart with ones, tenths and hundredths. The rows are Lan 2.30, Ben 2.25 and Kim 2.08. The 0 at the end of 2.30 is grey. The tenths column is framed."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rnd-chart-compare", "source": "figs/S6/s6-rnd-chart-compare.py", "function": "chart_compare", "labels": ["fig:rnd-chart-compare"], "sha256": "5fa0c23969f0a866067976d2464af3916b3e230338203f79a3fed4a966dec91b", "alt": "A place value chart with ones, tenths and hundredths. The rows are Lan 2.30, Ben 2.25 and Kim 2.08. The 0 at the end of 2.30 is grey. The tenths column is framed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

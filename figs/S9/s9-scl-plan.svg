@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.2pt" height="127.16pt" viewBox="0 0 368.2 127.16">
 <!-- figure s9-scl-plan from figs/S9/s9-scl-plan.py, function plan; fig:scl-plan -->
-<metadata id="m3-figure">{"name": "s9-scl-plan", "source": "figs/S9/s9-scl-plan.py", "function": "plan", "labels": ["fig:scl-plan"], "sha256": "b0de3933790417406ebc703027a5f368f388d586a1f9b62b6340cad1779ad010", "alt": "A plan of a classroom 9 cm by 6 cm. A board 3 cm long is on the top wall and a door 1 cm wide is in the bottom wall. Beside it: at 1 to 100, 1 cm on the plan is 1 m, so the room is 9 m by 6 m."}</metadata>
+<metadata id="m3-figure">{"name": "s9-scl-plan", "source": "figs/S9/s9-scl-plan.py", "function": "plan", "labels": ["fig:scl-plan"], "sha256": "75ff0ec3268630cb8895ce81a9ce634c8ddd589132599948f7fc9f0226da02d8", "alt": "A plan of a classroom 9 cm by 6 cm. A board 3 cm long is on the top wall and a door 1 cm wide is in the bottom wall. Beside it: at 1 to 100, 1 cm on the plan is 1 m, so the room is 9 m by 6 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

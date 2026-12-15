@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190.9pt" height="190.87pt" viewBox="0 0 190.9 190.87">
 <!-- figure a1-projection-scores from figs/A1/a1-projection-scores.py, function scores; fig:projection-scores -->
-<metadata id="m3-figure">{"name": "a1-projection-scores", "source": "figs/A1/a1-projection-scores.py", "function": "scores", "labels": ["fig:projection-scores"], "sha256": "2ec8e854b13cd4b4839af6495b4b86928ee53c6b53b72fb1b33a1ad407b5e941", "alt": "Five points around the origin and a line through the origin at 45 degrees. Three points lie on the line. The two points (1, 3) and (3, 1) lie off it, on opposite sides, and short segments drop from each to the same foot on the line at (2, 2). The feet are marked with small hollow dots."}</metadata>
+<metadata id="m3-figure">{"name": "a1-projection-scores", "source": "figs/A1/a1-projection-scores.py", "function": "scores", "labels": ["fig:projection-scores"], "sha256": "4378c0e7dba6573a01aaff7713d48520d3f07daa2074072f833d76c55373a821", "alt": "Five points around the origin and a line through the origin at 45 degrees. Three points lie on the line. The two points (1, 3) and (3, 1) lie off it, on opposite sides, and short segments drop from each to the same foot on the line at (2, 2). The feet are marked with small hollow dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

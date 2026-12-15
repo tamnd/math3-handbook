@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="244.46pt" height="129.24pt" viewBox="0 0 244.46 129.24">
 <!-- figure d1-augmenting-path from figs/D1/d1-augmenting-path.py, function augmenting; fig:augmenting-path -->
-<metadata id="m3-figure">{"name": "d1-augmenting-path", "source": "figs/D1/d1-augmenting-path.py", "function": "augmenting", "labels": ["fig:augmenting-path"], "sha256": "9205ae00597d3789763fc371e4a28a8691b959723afc7a27db6d7a3f60a94f11", "alt": "Two copies of a graph with two columns of five dots. Left: three coloured edges form a matching, and a path from x4 to y4 zigzags between the columns, with dashed coloured edges between the solid ones. Right: after the switch, the dashed edges are solid and the old matching edges of the path are plain, four coloured edges."}</metadata>
+<metadata id="m3-figure">{"name": "d1-augmenting-path", "source": "figs/D1/d1-augmenting-path.py", "function": "augmenting", "labels": ["fig:augmenting-path"], "sha256": "4fb6388d5f15187601f59e3048bd8f39f121144bbb1bf02f9e79c3b5ee92c381", "alt": "Two copies of a graph with two columns of five dots. Left: three coloured edges form a matching, and a path from x4 to y4 zigzags between the columns, with dashed coloured edges between the solid ones. Right: after the switch, the dashed edges are solid and the old matching edges of the path are plain, four coloured edges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

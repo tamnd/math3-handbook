@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="309.7pt" height="123.44pt" viewBox="0 0 309.7 123.44">
 <!-- figure d3-fctr-euler-split from figs/D3/d3-fctr-euler-split.py, function euler_split; fig:fctr-euler-split -->
-<metadata id="m3-figure">{"name": "d3-fctr-euler-split", "source": "figs/D3/d3-fctr-euler-split.py", "function": "euler_split", "labels": ["fig:fctr-euler-split"], "sha256": "f1ef5f3ec370fdd1072ddeaa1f528b477c68330dbc6c273d38efef8eac5c5e00", "alt": "Left: six dots 0 to 5 on a hexagon, each joined to all but the opposite dot, and every line carries an arrow along an Euler circuit. Right: a top row of dots 0+ to 5+ and a bottom row 0- to 5-, with a line from u+ to v- for each arrow from u to v. Six of these lines are thick and form a perfect matching."}</metadata>
+<metadata id="m3-figure">{"name": "d3-fctr-euler-split", "source": "figs/D3/d3-fctr-euler-split.py", "function": "euler_split", "labels": ["fig:fctr-euler-split"], "sha256": "75e2fb0f4299ae6f7c645795788b94944498eab478c4b0dc89c6b47b5b317127", "alt": "Left: six dots 0 to 5 on a hexagon, each joined to all but the opposite dot, and every line carries an arrow along an Euler circuit. Right: a top row of dots 0+ to 5+ and a bottom row 0- to 5-, with a line from u+ to v- for each arrow from u to v. Six of these lines are thick and form a perfect matching."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

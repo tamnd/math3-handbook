@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="176.89pt" viewBox="0 0 357.18 176.89">
 <!-- figure a1-basis-grid from figs/A1/a1-basis-grid.py, function grid; fig:basis-grid -->
-<metadata id="m3-figure">{"name": "a1-basis-grid", "source": "figs/A1/a1-basis-grid.py", "function": "grid", "labels": ["fig:basis-grid"], "sha256": "2f0a3134868f7d4ac2076d621da3845338f78c6b83a393daec088c851ee08b65", "alt": "Two panels. Left: a slanted grid made from the arrows b1 = (2, 1) and b2 = (1, 2), with a path of one step along b1 and two steps along b2 to the point x = (4, 5). Right: the square grid, with a path of four steps to the right and five steps up to the same point."}</metadata>
+<metadata id="m3-figure">{"name": "a1-basis-grid", "source": "figs/A1/a1-basis-grid.py", "function": "grid", "labels": ["fig:basis-grid"], "sha256": "654b5a78f4c41aba5a0cc128eeeccb945bb0b37b485df4c250d610ebaa985899", "alt": "Two panels. Left: a slanted grid made from the arrows b1 = (2, 1) and b2 = (1, 2), with a path of one step along b1 and two steps along b2 to the point x = (4, 5). Right: the square grid, with a path of four steps to the right and five steps up to the same point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.14pt" height="117.25pt" viewBox="0 0 377.14 117.25">
 <!-- figure d1-ramsey-table from figs/D1/d1-ramsey-table.py, function table; fig:ramsey-table -->
-<metadata id="m3-figure">{"name": "d1-ramsey-table", "source": "figs/D1/d1-ramsey-table.py", "function": "table", "labels": ["fig:ramsey-table"], "sha256": "21707944a1578e94b9b81616d4357c87be23debdf17b0891b7f74180fede15c8", "alt": "A table with rows s = 3, 4, 5 and columns t = 3 to 9; only the cells with t at least s are filled. Row 3: 6, 9, 14, 18, 23, 28, 36. Row 4: 18, 25, then question marks. Row 5: 43 to 46, then question marks. Under each entry a grey binomial bound: 6, 10, 15, 21, 28, 36, 45 in row 3; 20, 35, 56, 84, 120, 165 in row 4; 70, 126, 210, 330, 495 in row 5."}</metadata>
+<metadata id="m3-figure">{"name": "d1-ramsey-table", "source": "figs/D1/d1-ramsey-table.py", "function": "table", "labels": ["fig:ramsey-table"], "sha256": "0fd65cef78e57c0c2caf7e399d620e48ae4e1b0c660edcc040ee5743560ed5d7", "alt": "A table with rows s = 3, 4, 5 and columns t = 3 to 9; only the cells with t at least s are filled. Row 3: 6, 9, 14, 18, 23, 28, 36. Row 4: 18, 25, then question marks. Row 5: 43 to 46, then question marks. Under each entry a grey binomial bound: 6, 10, 15, 21, 28, 36, 45 in row 3; 20, 35, 56, 84, 120, 165 in row 4; 70, 126, 210, 330, 495 in row 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.86pt" height="133.24pt" viewBox="0 0 299.86 133.24">
 <!-- figure s6-dadd-tenths-squares from figs/S6/s6-dadd-tenths-squares.py, function tenths_squares; fig:dadd-tenths-squares -->
-<metadata id="m3-figure">{"name": "s6-dadd-tenths-squares", "source": "figs/S6/s6-dadd-tenths-squares.py", "function": "tenths_squares", "labels": ["fig:dadd-tenths-squares"], "sha256": "8d6d285bbe922716b62d80b221e2264da2f08b24e5b4a75cea6d76355a8190fa", "alt": "Two hundred squares. The first has 6 shaded columns and 4 hatched columns. The second has 3 hatched columns. Together they show 1 whole and 3 tenths."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dadd-tenths-squares", "source": "figs/S6/s6-dadd-tenths-squares.py", "function": "tenths_squares", "labels": ["fig:dadd-tenths-squares"], "sha256": "adbadc5b7950ed141e2ce077768cbf51151a9a4bf4c4702dcb37c98dacfb97b5", "alt": "Two hundred squares. The first has 6 shaded columns and 4 hatched columns. The second has 3 hatched columns. Together they show 1 whole and 3 tenths."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 74 112 L 98 112 L 98 132.48 L 74 132.48 Z M 74 112 "/>

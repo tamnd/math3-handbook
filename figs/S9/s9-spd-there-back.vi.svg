@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="390.85pt" height="74.4pt" viewBox="0 0 390.85 74.4">
 <!-- figure s9-spd-there-back from figs/S9/s9-spd-there-back.py, function there_back; fig:spd-there-back -->
-<metadata id="m3-figure">{"name": "s9-spd-there-back", "source": "figs/S9/s9-spd-there-back.py", "function": "there_back", "labels": ["fig:spd-there-back"], "sha256": "08e945876de2e01b20861eefcef1ba15f46042fc2e1859573181f6ed5b3d0859", "alt": "Left: a bar of 5 hour boxes, two of 60 km and three of 40 km, 240 km in 5 hours. Right: a bar of 2 hour boxes, 60 km and 40 km, 100 km in 2 hours."}</metadata>
+<metadata id="m3-figure">{"name": "s9-spd-there-back", "source": "figs/S9/s9-spd-there-back.py", "function": "there_back", "labels": ["fig:spd-there-back"], "sha256": "3c30dd4b3e6fff8e98e9fba6439f7fc27fbc1f0ed8ff67aefe4b91a307d267cc", "alt": "Left: a bar of 5 hour boxes, two of 60 km and three of 40 km, 240 km in 5 hours. Right: a bar of 2 hour boxes, 60 km and 40 km, 100 km in 2 hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.35pt" height="132.65pt" viewBox="0 0 376.35 132.65">
 <!-- figure d1-k5-no-triangle from figs/D1/d1-k5-no-triangle.py, function k5; fig:k5-no-triangle -->
-<metadata id="m3-figure">{"name": "d1-k5-no-triangle", "source": "figs/D1/d1-k5-no-triangle.py", "function": "k5", "labels": ["fig:k5-no-triangle"], "sha256": "acff41c4f70aee6ef7754f350268b1de8e27868004e8eadd86ffcea0082e17dd", "alt": "Three drawings of five points on a circle, numbered 0 to 4. (a) The five red solid edges of the pentagon. (b) The five blue dashed edges of the five-pointed star. (c) All ten edges together."}</metadata>
+<metadata id="m3-figure">{"name": "d1-k5-no-triangle", "source": "figs/D1/d1-k5-no-triangle.py", "function": "k5", "labels": ["fig:k5-no-triangle"], "sha256": "5ff0b45fbcb325b9ae3ea459cf26e79491f5b3af7c97c578d996745ed54c7cc6", "alt": "Three drawings of five points on a circle, numbered 0 to 4. (a) The five red solid edges of the pentagon. (b) The five blue dashed edges of the five-pointed star. (c) All ten edges together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

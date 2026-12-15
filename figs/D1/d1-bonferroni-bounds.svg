@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.5pt" height="139.84pt" viewBox="0 0 300.5 139.84">
 <!-- figure d1-bonferroni-bounds from figs/D1/d1-bonferroni-bounds.py, function bounds; fig:ie-bonferroni -->
-<metadata id="m3-figure">{"name": "d1-bonferroni-bounds", "source": "figs/D1/d1-bonferroni-bounds.py", "function": "bounds", "labels": ["fig:ie-bonferroni"], "sha256": "14237a25dbcb7d00fb4ffa1c86acc06914ee1e789e045f8ca265886f4d3d06ce", "alt": "Five points at t = 0 to 4 for the partial sums 1000, -175, 303, 224 and 228, joined by thin lines, around a dashed level line at the true count 228. The points at even t lie on or above the line, those at odd t on or below it."}</metadata>
+<metadata id="m3-figure">{"name": "d1-bonferroni-bounds", "source": "figs/D1/d1-bonferroni-bounds.py", "function": "bounds", "labels": ["fig:ie-bonferroni"], "sha256": "947fdb8a79ad9a671f1951dad74974c7894c255ffa22b7489c741e42c4cbe3bc", "alt": "Five points at t = 0 to 4 for the partial sums 1000, -175, 303, 224 and 228, joined by thin lines, around a dashed level line at the true count 228. The points at even t lie on or above the line, those at odd t on or below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

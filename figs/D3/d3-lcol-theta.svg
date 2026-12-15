@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.5pt" height="136.42pt" viewBox="0 0 304.5 136.42">
-<!-- figure d3-lcol-theta from figs/D3/d3-lcol-theta.py, function theta; no label -->
-<metadata id="m3-figure">{"name": "d3-lcol-theta", "source": "figs/D3/d3-lcol-theta.py", "function": "theta", "labels": [], "sha256": "aa6a1a8f027c7d9680b84a9ac2c614567b098eeba6f30de1454c2489883aa806", "alt": "Two panels. (a) Two dots x and y at the left and right, each joined to four dots in a column between them. x has the list {1,2} and y the list {3,4}; the middle dots have {1,3}, {1,4}, {2,3}, {2,4}. (b) Two dots x and y joined by two paths of two edges and one path of four edges, each dot with a list of two colors; the chosen colors are in bold and fill the dots."}</metadata>
+<!-- figure d3-lcol-theta from figs/D3/d3-lcol-theta.py, function theta; fig:lcol-theta -->
+<metadata id="m3-figure">{"name": "d3-lcol-theta", "source": "figs/D3/d3-lcol-theta.py", "function": "theta", "labels": ["fig:lcol-theta"], "sha256": "aa6a1a8f027c7d9680b84a9ac2c614567b098eeba6f30de1454c2489883aa806", "alt": "Two panels. (a) Two dots x and y at the left and right, each joined to four dots in a column between them. x has the list {1,2} and y the list {3,4}; the middle dots have {1,3}, {1,4}, {2,3}, {2,4}. (b) Two dots x and y joined by two paths of two edges and one path of four edges, each dot with a list of two colors; the chosen colors are in bold and fill the dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

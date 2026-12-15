@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="148.94pt" height="155.2pt" viewBox="0 0 148.94 155.2">
 <!-- figure d1-plane-graph-faces from figs/D1/d1-plane-graph-faces.py, function plane_faces; fig:plane-graph-faces -->
-<metadata id="m3-figure">{"name": "d1-plane-graph-faces", "source": "figs/D1/d1-plane-graph-faces.py", "function": "plane_faces", "labels": ["fig:plane-graph-faces"], "sha256": "2b800cc4d43f1de144de178906ba9edaa0e0c0b798bcb5b37f242b800d760a24", "alt": "A house shape: a square with corners 0, 1, 2, 3, the diagonal from 0 to 2, and a roof vertex 4 above the top side. An extra edge goes from 1 out to a vertex 5, and an extra edge goes from 3 into the left triangle to a vertex 6. The three bounded faces are shaded and named f1 (the lower right triangle), f2 (the upper left triangle, which holds the edge to 6) and f3 (the roof). The unbounded face outside is f4."}</metadata>
+<metadata id="m3-figure">{"name": "d1-plane-graph-faces", "source": "figs/D1/d1-plane-graph-faces.py", "function": "plane_faces", "labels": ["fig:plane-graph-faces"], "sha256": "c7910cc7f0e4d61f87522f5da7a717f47a33aed9f96cfce238e925d0570b1d7e", "alt": "A house shape: a square with corners 0, 1, 2, 3, the diagonal from 0 to 2, and a roof vertex 4 above the top side. An extra edge goes from 1 out to a vertex 5, and an extra edge goes from 3 into the left triangle to a vertex 6. The three bounded faces are shaded and named f1 (the lower right triangle), f2 (the upper left triangle, which holds the edge to 6) and f3 (the roof). The unbounded face outside is f4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

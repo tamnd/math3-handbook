@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.94pt" height="169pt" viewBox="0 0 358.94 169">
 <!-- figure a1-two-bases-one-map from figs/A1/a1-two-bases-one-map.py, function two_bases; fig:two-bases-one-map -->
-<metadata id="m3-figure">{"name": "a1-two-bases-one-map", "source": "figs/A1/a1-two-bases-one-map.py", "function": "two_bases", "labels": ["fig:two-bases-one-map"], "sha256": "f3bcf92c917eac2c2dc8bc88a95e8c3cc794d00bf73e93c1191f59fe7c665043"}</metadata>
+<metadata id="m3-figure">{"name": "a1-two-bases-one-map", "source": "figs/A1/a1-two-bases-one-map.py", "function": "two_bases", "labels": ["fig:two-bases-one-map"], "sha256": "47a937148c13e2f057861b236d9336ff5bdcb7bb4c829bbabf3f1c2619366b67"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

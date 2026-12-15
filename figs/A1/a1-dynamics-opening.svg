@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.5pt" height="212.47pt" viewBox="0 0 212.5 212.47">
 <!-- figure a1-dynamics-opening from figs/A1/a1-dynamics-opening.py, function dynamics_opening; fig:dynamics-opening -->
-<metadata id="m3-figure">{"name": "a1-dynamics-opening", "source": "figs/A1/a1-dynamics-opening.py", "function": "dynamics_opening", "labels": ["fig:dynamics-opening"], "sha256": "c7361264b5486250245391204a4cebd68fa5ddfa7b7a44f892f53c82ddcb93dc", "alt": "Curves in the plane that come in along one straight line through the origin and bend away along a second straight line. The two lines are highlighted, with arrows pointing out on one and in on the other."}</metadata>
+<metadata id="m3-figure">{"name": "a1-dynamics-opening", "source": "figs/A1/a1-dynamics-opening.py", "function": "dynamics_opening", "labels": ["fig:dynamics-opening"], "sha256": "0585938f93c032bf58bac16f810ca2a71139d8b39774bed674770481a6647729", "alt": "Curves in the plane that come in along one straight line through the origin and bend away along a second straight line. The two lines are highlighted, with arrows pointing out on one and in on the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

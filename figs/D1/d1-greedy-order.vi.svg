@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.61pt" height="116.57pt" viewBox="0 0 356.61 116.57">
 <!-- figure d1-greedy-order from figs/D1/d1-greedy-order.py, function greedy_order; fig:greedy-order -->
-<metadata id="m3-figure">{"name": "d1-greedy-order", "source": "figs/D1/d1-greedy-order.py", "function": "greedy_order", "labels": ["fig:greedy-order"], "sha256": "c749a6dc75e3816d42a33546ac60e01d6922e051acea20111b00f1595fdd5bcf", "alt": "Two copies of a graph with four vertices a1 to a4 in a top row and four vertices b1 to b4 in a bottom row; each a is joined to every b except the one below it. Left: in the order a1, b1, a2, b2, and so on, greedy gives ai and bi the color i, four colors in all. Right: in the order a1 to a4 and then b1 to b4, all a get color 1 and all b get color 2."}</metadata>
+<metadata id="m3-figure">{"name": "d1-greedy-order", "source": "figs/D1/d1-greedy-order.py", "function": "greedy_order", "labels": ["fig:greedy-order"], "sha256": "2d2f425707a61c8c6823c6e2b01dab0cd7aa6ec2905396f9d77310c58da8c63f", "alt": "Two copies of a graph with four vertices a1 to a4 in a top row and four vertices b1 to b4 in a bottom row; each a is joined to every b except the one below it. Left: in the order a1, b1, a2, b2, and so on, greedy gives ai and bi the color i, four colors in all. Right: in the order a1 to a4 and then b1 to b4, all a get color 1 and all b get color 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

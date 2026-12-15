@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="205.54pt" height="114.82pt" viewBox="0 0 205.54 114.82">
 <!-- figure d1-union-find from figs/D1/d1-union-find.py, function union_find; fig:union-find -->
-<metadata id="m3-figure">{"name": "d1-union-find", "source": "figs/D1/d1-union-find.py", "function": "union_find", "labels": ["fig:union-find"], "sha256": "716c1eabac8027e48db8a149d9edd7a9f1cd45b490a605bd60e66deddee92c97", "alt": "Two rooted trees with eight numbered dots and arrows from each dot to its parent. Left: a tall tree with the root 1 at the top; a coloured chain of arrows goes from 5 up through 4, 3 and 2 to 1. Right: the same elements after the call; 2, 3, 4, 5 and 6 all point straight to 1, and 7 and 8 hang below 3 and 2."}</metadata>
+<metadata id="m3-figure">{"name": "d1-union-find", "source": "figs/D1/d1-union-find.py", "function": "union_find", "labels": ["fig:union-find"], "sha256": "bf87051b08d24ea1fa51ec4e03ec004f74e2eec2275bbcefafc9838175b944c1", "alt": "Two rooted trees with eight numbered dots and arrows from each dot to its parent. Left: a tall tree with the root 1 at the top; a coloured chain of arrows goes from 5 up through 4, 3 and 2 to 1. Right: the same elements after the call; 2, 3, 4, 5 and 6 all point straight to 1, and 7 and 8 hang below 3 and 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.28pt" height="135.67pt" viewBox="0 0 376.28 135.67">
 <!-- figure s13-box-same from figs/S13/s13-box-same.py, function same; fig:box-same -->
-<metadata id="m3-figure">{"name": "s13-box-same", "source": "figs/S13/s13-box-same.py", "function": "same", "labels": ["fig:box-same"], "sha256": "c1ff6d0737b6dceab2fb9112d009f6573ddaab8405aa50b8ab6e0f84626dd4ea", "alt": "Two dot plots on scales from 0 to 10, each with the same box plot to its right side. Data A: one dot at each whole number from 0 to 10. Data B: one dot at 0, four at 2, one at 5, four at 8 and one at 10. Both box plots have whiskers from 0 to 2 and from 8 to 10, a box from 2 to 8 and the median 5."}</metadata>
+<metadata id="m3-figure">{"name": "s13-box-same", "source": "figs/S13/s13-box-same.py", "function": "same", "labels": ["fig:box-same"], "sha256": "07c5d7e222c6315e3cf2f2c221bc6a6246141f9dbf12eb9daba4d588d2b14575", "alt": "Two dot plots on scales from 0 to 10, each with the same box plot to its right side. Data A: one dot at each whole number from 0 to 10. Data B: one dot at 0, four at 2, one at 5, four at 8 and one at 10. Both box plots have whiskers from 0 to 2 and from 8 to 10, a box from 2 to 8 and the median 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

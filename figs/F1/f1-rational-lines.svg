@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="227.85pt" height="183.04pt" viewBox="0 0 227.85 183.04">
 <!-- figure f1-rational-lines from figs/F1/f1-rational-lines.py, function lines; fig:rational-lines -->
-<metadata id="m3-figure">{"name": "f1-rational-lines", "source": "figs/F1/f1-rational-lines.py", "function": "lines", "labels": ["fig:rational-lines"], "sha256": "a1f4795752fd77d32e9449c3c260db1e7158044c956493250686b476a1d572c5", "alt": "Lattice points (b, a) for b from -4 to 4 without 0, and a from -3 to 3, with b to the right and a upwards. The column b = 0 is empty and the origin is a hollow circle. A coloured line through the origin passes through (2, 1), (4, 2), (-2, -1) and (-4, -2) and is marked 1/2. Grey lines through the origin are marked 1 and -2/3."}</metadata>
+<metadata id="m3-figure">{"name": "f1-rational-lines", "source": "figs/F1/f1-rational-lines.py", "function": "lines", "labels": ["fig:rational-lines"], "sha256": "a5d5ebd4d6b0d3d287cf0a23677facff8f367ad1a541638d4f1935d355aa52ce", "alt": "Lattice points (b, a) for b from -4 to 4 without 0, and a from -3 to 3, with b to the right and a upwards. The column b = 0 is empty and the origin is a hollow circle. A coloured line through the origin passes through (2, 1), (4, 2), (-2, -1) and (-4, -2) and is marked 1/2. Grey lines through the origin are marked 1 and -2/3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

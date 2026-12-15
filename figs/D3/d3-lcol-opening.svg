@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="162.31pt" height="97.76pt" viewBox="0 0 162.31 97.76">
-<!-- figure d3-lcol-opening from figs/D3/d3-lcol-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "d3-lcol-opening", "source": "figs/D3/d3-lcol-opening.py", "function": "opening", "labels": [], "sha256": "76627ef028136a16e7006ed617aa34db39f21fa799039712bf78de74105c5e6f", "alt": "The complete bipartite graph with three dots on top and three below, each top dot joined to each bottom dot. In each row the dots carry the lists {1,2}, {1,3} and {2,3}, from left to right."}</metadata>
+<!-- figure d3-lcol-opening from figs/D3/d3-lcol-opening.py, function opening; fig:lcol-opening -->
+<metadata id="m3-figure">{"name": "d3-lcol-opening", "source": "figs/D3/d3-lcol-opening.py", "function": "opening", "labels": ["fig:lcol-opening"], "sha256": "76627ef028136a16e7006ed617aa34db39f21fa799039712bf78de74105c5e6f", "alt": "The complete bipartite graph with three dots on top and three below, each top dot joined to each bottom dot. In each row the dots carry the lists {1,2}, {1,3} and {2,3}, from left to right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

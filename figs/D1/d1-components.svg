@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.69pt" height="89.44pt" viewBox="0 0 287.69 89.44">
 <!-- figure d1-components from figs/D1/d1-components.py, function components; fig:components -->
-<metadata id="m3-figure">{"name": "d1-components", "source": "figs/D1/d1-components.py", "function": "components", "labels": ["fig:components"], "sha256": "fcd60a5c3f065ff4cce98ba006106abb44cab8ae2b2d83e59463cbc7f003fb28", "alt": "Ten dots in three groups, each inside a dashed frame. Left: five dots joined in a pentagon with one diagonal. Middle: four dots joined in a zigzag path. Right: one dot with no edge."}</metadata>
+<metadata id="m3-figure">{"name": "d1-components", "source": "figs/D1/d1-components.py", "function": "components", "labels": ["fig:components"], "sha256": "20fe443db8e8feb723670ef989282ee41ff06546da967e5945a3f940965f2873", "alt": "Ten dots in three groups, each inside a dashed frame. Left: five dots joined in a pentagon with one diagonal. Middle: four dots joined in a zigzag path. Right: one dot with no edge."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.74 0 L 104 0 L 104 88.88 L 0.74 88.88 Z M 0.74 0 "/>

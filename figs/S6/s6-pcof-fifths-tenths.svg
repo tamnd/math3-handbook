@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.48pt" height="142.18pt" viewBox="0 0 226.48 142.18">
 <!-- figure s6-pcof-fifths-tenths from figs/S6/s6-pcof-fifths-tenths.py, function fifths_tenths; fig:pcof-fifths-tenths -->
-<metadata id="m3-figure">{"name": "s6-pcof-fifths-tenths", "source": "figs/S6/s6-pcof-fifths-tenths.py", "function": "fifths_tenths", "labels": ["fig:pcof-fifths-tenths"], "sha256": "7de065e26df909395ca18647f6efdd23d634c0f6672aa14fae136c33bd73079f", "alt": "Two bars of 60 kilograms. The top bar is cut into 5 parts of 12 kilograms with one part shaded. The bottom bar is cut into 10 parts of 6 kilograms with one part shaded."}</metadata>
+<metadata id="m3-figure">{"name": "s6-pcof-fifths-tenths", "source": "figs/S6/s6-pcof-fifths-tenths.py", "function": "fifths_tenths", "labels": ["fig:pcof-fifths-tenths"], "sha256": "cb108201f61dc65c491f017d6ed71f7b1b718e39d046102008b54f37ed8bbe7d", "alt": "Two bars of 60 kilograms. The top bar is cut into 5 parts of 12 kilograms with one part shaded. The bottom bar is cut into 10 parts of 6 kilograms with one part shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

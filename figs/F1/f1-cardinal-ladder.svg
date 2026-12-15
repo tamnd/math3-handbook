@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="182.36pt" height="201.21pt" viewBox="0 0 182.36 201.21">
 <!-- figure f1-cardinal-ladder from figs/F1/f1-cardinal-ladder.py, function ladder; fig:cardinal-ladder -->
-<metadata id="m3-figure">{"name": "f1-cardinal-ladder", "source": "figs/F1/f1-cardinal-ladder.py", "function": "ladder", "labels": ["fig:cardinal-ladder"], "sha256": "f5661a5d187c5bd53eda387c5c9f1cc6ccba7a2a5de96ac8870d58a6295bf85e", "alt": "A ladder with five rungs, from the bottom: the finite sizes 0, 1, 2, 3; N, Z and Q; the power set of N and R; the power set of the power set of N; and one more power set. Arrows between the rungs point up, and the ladder continues above the top rung."}</metadata>
+<metadata id="m3-figure">{"name": "f1-cardinal-ladder", "source": "figs/F1/f1-cardinal-ladder.py", "function": "ladder", "labels": ["fig:cardinal-ladder"], "sha256": "b496787ca7e9c8886959760afa2b3cfaee754e6efa0458e7d38720ee52b65449", "alt": "A ladder with five rungs, from the bottom: the finite sizes 0, 1, 2, 3; N, Z and Q; the power set of N and R; the power set of the power set of N; and one more power set. Arrows between the rungs point up, and the ladder continues above the top rung."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

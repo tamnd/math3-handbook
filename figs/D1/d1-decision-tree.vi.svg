@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.21pt" height="129.72pt" viewBox="0 0 320.21 129.72">
 <!-- figure d1-decision-tree from figs/D1/d1-decision-tree.py, function decision_tree; fig:decision-tree -->
-<metadata id="m3-figure">{"name": "d1-decision-tree", "source": "figs/D1/d1-decision-tree.py", "function": "decision_tree", "labels": ["fig:decision-tree"], "sha256": "22d78763a6fba5c8aa4ce961651e72d03dcae5b81caea5a6c697c535b5c2f8c9", "alt": "A binary tree of boxes. The root asks a &lt;= b. Its yes branch asks b &lt;= c; yes gives the leaf a b c, no asks a &lt;= c, with the leaves a c b for yes and c a b for no. The no branch of the root asks a &lt;= c; yes gives b a c, no asks b &lt;= c, with the leaves b c a and c b a. The tree has six leaves and height 3."}</metadata>
+<metadata id="m3-figure">{"name": "d1-decision-tree", "source": "figs/D1/d1-decision-tree.py", "function": "decision_tree", "labels": ["fig:decision-tree"], "sha256": "de8d96fa6daf698d057b573b9a2d31975d610c1ad61d76bcb1d44bc9901bb77e", "alt": "A binary tree of boxes. The root asks a &lt;= b. Its yes branch asks b &lt;= c; yes gives the leaf a b c, no asks a &lt;= c, with the leaves a c b for yes and c a b for no. The no branch of the root asks a &lt;= c; yes gives b a c, no asks b &lt;= c, with the leaves b c a and c b a. The tree has six leaves and height 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

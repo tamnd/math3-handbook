@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="139.94pt" height="205.14pt" viewBox="0 0 139.94 205.14">
 <!-- figure f1-equivalence-chain from figs/F1/f1-equivalence-chain.py, function chain; fig:stmt-equivalence-chain -->
-<metadata id="m3-figure">{"name": "f1-equivalence-chain", "source": "figs/F1/f1-equivalence-chain.py", "function": "chain", "labels": ["fig:stmt-equivalence-chain"], "sha256": "32c964cd37ad8c97d09b8896b2c97f93b9309f7f2d1c9a2355bc733dd6527e99", "alt": "Five boxes one under the other, joined by arrows: p implies q; not p or q; q or not p; not not q or not p; not q implies not p. The arrows are labelled with the laws: implication as an or, commutative law, double negation, implication as an or. The first and the last box are highlighted."}</metadata>
+<metadata id="m3-figure">{"name": "f1-equivalence-chain", "source": "figs/F1/f1-equivalence-chain.py", "function": "chain", "labels": ["fig:stmt-equivalence-chain"], "sha256": "22de438ccdbb6d6d8aac029670019f4a3b58977bb9deed4a72f819882ef87bdd", "alt": "Five boxes one under the other, joined by arrows: p implies q; not p or q; q or not p; not not q or not p; not q implies not p. The arrows are labelled with the laws: implication as an or, commutative law, double negation, implication as an or. The first and the last box are highlighted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.56pt" height="51.69pt" viewBox="0 0 226.56 51.69">
 <!-- figure s11-let-machine from figs/S11/s11-let-machine.py, function let_machine; fig:let-machine -->
-<metadata id="m3-figure">{"name": "s11-let-machine", "source": "figs/S11/s11-let-machine.py", "function": "let_machine", "labels": ["fig:let-machine"], "sha256": "3264088fff8574b437c29d519741b3586e24c100f9486941480fcc8d77de367c"}</metadata>
+<metadata id="m3-figure">{"name": "s11-let-machine", "source": "figs/S11/s11-let-machine.py", "function": "let_machine", "labels": ["fig:let-machine"], "sha256": "fb33528991a47d927b33af263ec68561a657e7a393d9a4b18545e82380c7a9f7"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="80.75pt" viewBox="0 0 302.16 80.75">
 <!-- figure d1-lines-regions from figs/D1/d1-lines-regions.py, function lines; fig:rec-lines -->
-<metadata id="m3-figure">{"name": "d1-lines-regions", "source": "figs/D1/d1-lines-regions.py", "function": "lines", "labels": ["fig:rec-lines"], "sha256": "6bf6119c734a7b34f5cf7c1e773fdc5e98fa8321a8b9d9c56fab3581962a6ed6", "alt": "Four square windows in a row. The first has one line and 2 regions, the second two crossing lines and 4 regions, the third three lines with three crossing points and 7 regions, the fourth four lines with six crossing points and 11 regions."}</metadata>
+<metadata id="m3-figure">{"name": "d1-lines-regions", "source": "figs/D1/d1-lines-regions.py", "function": "lines", "labels": ["fig:rec-lines"], "sha256": "6a1dad7312295b824e5a6918b5576f8c541a9b731cdc84a6a0f3fbb830fba437", "alt": "Four square windows in a row. The first has one line and 2 regions, the second two crossing lines and 4 regions, the third three lines with three crossing points and 7 regions, the fourth four lines with six crossing points and 11 regions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

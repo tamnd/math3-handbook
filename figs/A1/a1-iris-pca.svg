@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.5pt" height="149.83pt" viewBox="0 0 320.5 149.83">
 <!-- figure a1-iris-pca from figs/A1/a1-iris-pca.py, function iris_pca; fig:iris-pca -->
-<metadata id="m3-figure">{"name": "a1-iris-pca", "source": "figs/A1/a1-iris-pca.py", "function": "iris_pca", "labels": ["fig:iris-pca"], "sha256": "123cb69a6369867e15a45f34ec4218c87732c11bc183e450dc1574c85642f443", "alt": "A scatter plot of 150 points with the first score from -3.2 to 3.8 across and the second score from -1.3 to 1.4 up. The setosa flowers, filled circles, form a separate group on the left. The versicolor flowers, hollow circles, and the virginica flowers, crosses, form two groups on the right that overlap a little."}</metadata>
+<metadata id="m3-figure">{"name": "a1-iris-pca", "source": "figs/A1/a1-iris-pca.py", "function": "iris_pca", "labels": ["fig:iris-pca"], "sha256": "03ac7c5da5af445fe5323d490752234220d6a653a427216bd7940d1a9f82a216", "alt": "A scatter plot of 150 points with the first score from -3.2 to 3.8 across and the second score from -1.3 to 1.4 up. The setosa flowers, filled circles, form a separate group on the left. The versicolor flowers, hollow circles, and the virginica flowers, crosses, form two groups on the right that overlap a little."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

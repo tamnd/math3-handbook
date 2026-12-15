@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="160.82pt" height="115.12pt" viewBox="0 0 160.82 115.12">
 <!-- figure d1-tree-leaves from figs/D1/d1-tree-leaves.py, function tree_leaves; fig:tree-leaves -->
-<metadata id="m3-figure">{"name": "d1-tree-leaves", "source": "figs/D1/d1-tree-leaves.py", "function": "tree_leaves", "labels": ["fig:tree-leaves"], "sha256": "2d765c12a5fa326b146bcc398c57e34ccb5272a372227c626539a66d79b06ed0", "alt": "A tree with twelve dots. A horizontal spine of five dots has branches above and below; the seven leaves are drawn as hollow circles. A path of five coloured edges runs from a leaf at the bottom, up through the spine, to a leaf at the top right."}</metadata>
+<metadata id="m3-figure">{"name": "d1-tree-leaves", "source": "figs/D1/d1-tree-leaves.py", "function": "tree_leaves", "labels": ["fig:tree-leaves"], "sha256": "9377c06756bdc2b8d1bf6f83197a6c3d43dca82e74546964d8a9cf80cd46eb0b", "alt": "A tree with twelve dots. A horizontal spine of five dots has branches above and below; the seven leaves are drawn as hollow circles. A path of five coloured edges runs from a leaf at the bottom, up through the spine, to a leaf at the top right."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 39 61 L 103 61 L 103 114.25 L 39 114.25 Z M 39 61 "/>

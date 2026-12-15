@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="113.76pt" viewBox="0 0 377.67 113.76">
 <!-- figure s13-smp-bias from figs/S13/s13-smp-bias.py, function bias; fig:smp-bias -->
-<metadata id="m3-figure">{"name": "s13-smp-bias", "source": "figs/S13/s13-smp-bias.py", "function": "bias", "labels": ["fig:smp-bias"], "sha256": "ffdd5007db37a95af5064ac7db45af335ad1b2da362d6395be139159ed8f9e6f", "alt": "A dot plot of 60 reading times from 0 to 240 minutes, piled high between 0 and 100 and thin to the right. Ten dots are filled: the pupils in the library, at 45, 60, 90, 100, 120, 140, 160, 180, 210 and 240 minutes. Dashed lines mark the mean of all 60 pupils, 70, and the mean of the library pupils, 134.5."}</metadata>
+<metadata id="m3-figure">{"name": "s13-smp-bias", "source": "figs/S13/s13-smp-bias.py", "function": "bias", "labels": ["fig:smp-bias"], "sha256": "4948ff1821ac92bf4bb69fd3683701046012c8485bd57f11a176b5d16c578431", "alt": "A dot plot of 60 reading times from 0 to 240 minutes, piled high between 0 and 100 and thin to the right. Ten dots are filled: the pupils in the library, at 45, 60, 90, 100, 120, 140, 160, 180, 210 and 240 minutes. Dashed lines mark the mean of all 60 pupils, 70, and the mean of the library pupils, 134.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

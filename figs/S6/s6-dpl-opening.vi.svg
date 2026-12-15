@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.23pt" height="90.91pt" viewBox="0 0 306.23 90.91">
 <!-- figure s6-dpl-opening from figs/S6/s6-dpl-opening.py, function opening; fig:dpl-opening -->
-<metadata id="m3-figure">{"name": "s6-dpl-opening", "source": "figs/S6/s6-dpl-opening.py", "function": "opening", "labels": ["fig:dpl-opening"], "sha256": "d3b011926aff7eedd1fb01cb621be1a071aedfff1c0e0c6d7d9dfa0222ae4334", "alt": "Four stacks of paper seen from the side, drawn to scale. One sheet is 0.1 mm thick, 10 sheets are 1 mm, 100 sheets are 10 mm and 1000 sheets are 100 mm high."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dpl-opening", "source": "figs/S6/s6-dpl-opening.py", "function": "opening", "labels": ["fig:dpl-opening"], "sha256": "6f20bca27137acd51586f2813975c944087ae5e7fac4f31927463909ff89b73b", "alt": "Four stacks of paper seen from the side, drawn to scale. One sheet is 0.1 mm thick, 10 sheets are 1 mm, 100 sheets are 10 mm and 1000 sheets are 100 mm high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.5pt" height="124.29pt" viewBox="0 0 279.5 124.29">
 <!-- figure a1-fiedler-split from figs/A1/a1-fiedler-split.py, function fiedler_split; fig:fiedler-split -->
-<metadata id="m3-figure">{"name": "a1-fiedler-split", "source": "figs/A1/a1-fiedler-split.py", "function": "fiedler_split", "labels": ["fig:fiedler-split"], "sha256": "392764c0cb001313a6d832fab7c8d2131a21218de84bb9fad9ae2c7e14364a54", "alt": "Ten discs joined by edges in two groups of five, with two edges between the groups. The discs of the left group are filled, those of the right group hollow, and the discs far from the middle are the largest. A dashed line cuts the two middle edges."}</metadata>
+<metadata id="m3-figure">{"name": "a1-fiedler-split", "source": "figs/A1/a1-fiedler-split.py", "function": "fiedler_split", "labels": ["fig:fiedler-split"], "sha256": "b6fe19dcc95ab10d3d39ef6696280a62906bdd6d8dce9e1e6aa67200a508f870", "alt": "Ten discs joined by edges in two groups of five, with two edges between the groups. The discs of the left group are filled, those of the right group hollow, and the discs far from the middle are the largest. A dashed line cuts the two middle edges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

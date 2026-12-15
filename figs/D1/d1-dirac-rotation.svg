@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="238.97pt" height="76.36pt" viewBox="0 0 238.97 76.36">
 <!-- figure d1-dirac-rotation from figs/D1/d1-dirac-rotation.py, function rotation; fig:dirac-rotation -->
-<metadata id="m3-figure">{"name": "d1-dirac-rotation", "source": "figs/D1/d1-dirac-rotation.py", "function": "rotation", "labels": ["fig:dirac-rotation"], "sha256": "c159568fc1f2bbb39cce29bef1a75bf15593f55c27fa431aadbfc58555db179e", "alt": "Eight dots on a horizontal line, joined in order by a path v_1 to v_k. An arc above the line joins v_1 to v_{i+1}, and an arc below joins v_i to v_k. The edge between v_i and v_{i+1} is dashed. The arcs and the other path edges, in colour, form one cycle through all eight dots."}</metadata>
+<metadata id="m3-figure">{"name": "d1-dirac-rotation", "source": "figs/D1/d1-dirac-rotation.py", "function": "rotation", "labels": ["fig:dirac-rotation"], "sha256": "25378fd195193b0c8a5cc22ef13455bde7dde6592228873f156b2250d4fb15b4", "alt": "Eight dots on a horizontal line, joined in order by a path v_1 to v_k. An arc above the line joins v_1 to v_{i+1}, and an arc below joins v_i to v_k. The edge between v_i and v_{i+1} is dashed. The arcs and the other path edges, in colour, form one cycle through all eight dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

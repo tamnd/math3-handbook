@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.87pt" height="101.96pt" viewBox="0 0 282.87 101.96">
 <!-- figure s13-box-outlier from figs/S13/s13-box-outlier.py, function outlier; fig:box-outlier -->
-<metadata id="m3-figure">{"name": "s13-box-outlier", "source": "figs/S13/s13-box-outlier.py", "function": "outlier", "labels": ["fig:box-outlier"], "sha256": "2a314daf9dd2d227c7ca0044fac796b61483baa18ddee22bea43f41f351a3eef", "alt": "A box plot on a scale from 0 to 24 minutes. The left whisker runs from 4 to 5.5, the box from 5.5 to 8.5 with the median 7, and the right whisker from 8.5 to 10. Dashed lines mark the lower fence 1 and the upper fence 13. A hollow dot at 22 lies beyond the upper fence."}</metadata>
+<metadata id="m3-figure">{"name": "s13-box-outlier", "source": "figs/S13/s13-box-outlier.py", "function": "outlier", "labels": ["fig:box-outlier"], "sha256": "7e23469574b34316e094f247c692df9d0362a8d41b287540467eed9b0fb2e4d8", "alt": "A box plot on a scale from 0 to 24 minutes. The left whisker runs from 4 to 5.5, the box from 5.5 to 8.5 with the median 7, and the right whisker from 8.5 to 10. Dashed lines mark the lower fence 1 and the upper fence 13. A hollow dot at 22 lies beyond the upper fence."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

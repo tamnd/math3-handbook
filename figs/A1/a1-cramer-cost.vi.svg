@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.87pt" height="178.73pt" viewBox="0 0 325.87 178.73">
 <!-- figure a1-cramer-cost from figs/A1/a1-cramer-cost.py, function cramer_cost; fig:cramer-cost -->
-<metadata id="m3-figure">{"name": "a1-cramer-cost", "source": "figs/A1/a1-cramer-cost.py", "function": "cramer_cost", "labels": ["fig:cramer-cost"], "sha256": "685c263ec111d13006988da21c858d8825b70d35e1e9eeddd947e44d1b2a8ff4"}</metadata>
+<metadata id="m3-figure">{"name": "a1-cramer-cost", "source": "figs/A1/a1-cramer-cost.py", "function": "cramer_cost", "labels": ["fig:cramer-cost"], "sha256": "f647ea7b31bf7d61e9fbf40499e6a9daee90f30c5c7b8d51623ff01573337baa"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

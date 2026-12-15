@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270.03pt" height="132.79pt" viewBox="0 0 270.03 132.79">
 <!-- figure s10-prm-world from figs/S10/s10-prm-world.py, function world; fig:prm-world -->
-<metadata id="m3-figure">{"name": "s10-prm-world", "source": "figs/S10/s10-prm-world.py", "function": "world", "labels": ["fig:prm-world"], "sha256": "5de50ac6b12420d7fb1325df62b9a6e71e83783d12a9a9a3191af1908196deb9", "alt": "Top: the numbers 1, 4, 7, 10, 13, 16, 19, 22, 25, 28 and so on. Bottom: two trees of 100 in that world. The left tree splits 100 into 4 and 25. The right tree splits 100 into 10 and 10. The numbers 4, 25 and 10 are circled, because in that world they cannot be split."}</metadata>
+<metadata id="m3-figure">{"name": "s10-prm-world", "source": "figs/S10/s10-prm-world.py", "function": "world", "labels": ["fig:prm-world"], "sha256": "6c3fca3921441ac820454579219208f857eed40bf66ff0e4f1d136401fa7ff94", "alt": "Top: the numbers 1, 4, 7, 10, 13, 16, 19, 22, 25, 28 and so on. Bottom: two trees of 100 in that world. The left tree splits 100 into 4 and 25. The right tree splits 100 into 10 and 10. The numbers 4, 25 and 10 are circled, because in that world they cannot be split."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

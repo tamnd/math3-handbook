@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="110.55pt" viewBox="0 0 377.57 110.55">
 <!-- figure f1-two-checks from figs/F1/f1-two-checks.py, function two_checks; fig:two-checks -->
-<metadata id="m3-figure">{"name": "f1-two-checks", "source": "figs/F1/f1-two-checks.py", "function": "two_checks", "labels": ["fig:two-checks"], "sha256": "b31fcb8b852984041298dd5bf613eed159e18496cf63b5448e5ace1ef2e6a6b3", "alt": "Three boxes in a row, from left to right: 'what you mean', 'the statement' and 'the proof'. A dashed arrow marked 'you write it' goes from 'what you mean' to 'the statement', with the words 'only you check this' below it. A solid arrow marked 'proves' goes from 'the proof' to 'the statement'. Under the proof are two shaded boxes, 'a reader: each step, with some trust' and 'Lean: each step, with no trust', each with an arrow up to the proof."}</metadata>
+<metadata id="m3-figure">{"name": "f1-two-checks", "source": "figs/F1/f1-two-checks.py", "function": "two_checks", "labels": ["fig:two-checks"], "sha256": "d23575b569a0f1e268e9070212cb292a889f2b50dff787f1ba350d7a4a1b902a", "alt": "Three boxes in a row, from left to right: 'what you mean', 'the statement' and 'the proof'. A dashed arrow marked 'you write it' goes from 'what you mean' to 'the statement', with the words 'only you check this' below it. A solid arrow marked 'proves' goes from 'the proof' to 'the statement'. Under the proof are two shaded boxes, 'a reader: each step, with some trust' and 'Lean: each step, with no trust', each with an arrow up to the proof."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

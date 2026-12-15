@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180.32pt" height="86.66pt" viewBox="0 0 180.32 86.66">
 <!-- figure d3-fctr-gadget from figs/D3/d3-fctr-gadget.py, function gadget; fig:fctr-gadget -->
-<metadata id="m3-figure">{"name": "d3-fctr-gadget", "source": "figs/D3/d3-fctr-gadget.py", "function": "gadget", "labels": ["fig:fctr-gadget"], "sha256": "949f80700dcda9f9921e32837a3300e7a9349b8f99217c6fc82bff809a364a4c", "alt": "Left: a dot v with four lines e1 to e4 leaving it to the four corners. Right: four outer dots o1 to o4, each with its own line leaving to a corner, and two inner dots i1 and i2 in the middle, each joined to all four outer dots. Thick lines: i1 to o1, i2 to o3, and the outside lines of o2 and o4."}</metadata>
+<metadata id="m3-figure">{"name": "d3-fctr-gadget", "source": "figs/D3/d3-fctr-gadget.py", "function": "gadget", "labels": ["fig:fctr-gadget"], "sha256": "6010ce3c6f3bf7db193d265fb930cd8e10d3c15efc7ee0558d905799b2f49629", "alt": "Left: a dot v with four lines e1 to e4 leaving it to the four corners. Right: four outer dots o1 to o4, each with its own line leaving to a corner, and two inner dots i1 and i2 in the middle, each joined to all four outer dots. Thick lines: i1 to o1, i2 to o3, and the outside lines of o2 and o4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

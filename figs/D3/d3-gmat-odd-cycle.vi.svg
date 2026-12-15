@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="158pt" height="108.47pt" viewBox="0 0 158 108.47">
 <!-- figure d3-gmat-odd-cycle from figs/D3/d3-gmat-odd-cycle.py, function odd_cycle; fig:gmat-odd-cycle -->
-<metadata id="m3-figure">{"name": "d3-gmat-odd-cycle", "source": "figs/D3/d3-gmat-odd-cycle.py", "function": "odd_cycle", "labels": ["fig:gmat-odd-cycle"], "sha256": "03a88b4a38eea83d801a434e782c926f29058311d4a5aeeb0b267bf8c4a4d09f", "alt": "A pentagon r, a, b, c, d with an extra dot f to the right of a. The lines ab and cd are thick: they are the matching. Arrows run along the pentagon from r to a, a to b, b to c and c to d, the order of the search. No arrow reaches f."}</metadata>
+<metadata id="m3-figure">{"name": "d3-gmat-odd-cycle", "source": "figs/D3/d3-gmat-odd-cycle.py", "function": "odd_cycle", "labels": ["fig:gmat-odd-cycle"], "sha256": "864d48d1274b761f2a47fe6b1e8e6e2d834016fef9c8bd5fd59a9ef0a75b9188", "alt": "A pentagon r, a, b, c, d with an extra dot f to the right of a. The lines ab and cd are thick: they are the matching. Arrows run along the pentagon from r to a, a to b, b to c and c to d, the order of the search. No arrow reaches f."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

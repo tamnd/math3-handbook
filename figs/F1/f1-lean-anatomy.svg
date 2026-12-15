@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="38.77pt" viewBox="0 0 377.47 38.77">
 <!-- figure f1-lean-anatomy from figs/F1/f1-lean-anatomy.py, function anatomy; fig:stmt-lean-anatomy -->
-<metadata id="m3-figure">{"name": "f1-lean-anatomy", "source": "figs/F1/f1-lean-anatomy.py", "function": "anatomy", "labels": ["fig:stmt-lean-anatomy"], "sha256": "ca2ae5fc6c10e5a78fa36aef0a7159ec88c677f808062ca37c670b64805370e7", "alt": "The Lean line theorem swap_parts (p q : Prop) (h : p and q) : q and p := pair of h.2 and h.1, cut into boxes. Under the boxes the words keyword, name, hypotheses, statement and proof."}</metadata>
+<metadata id="m3-figure">{"name": "f1-lean-anatomy", "source": "figs/F1/f1-lean-anatomy.py", "function": "anatomy", "labels": ["fig:stmt-lean-anatomy"], "sha256": "e2dbe9848533b1a88afe06c5319d2bc511610f60c7f15be203d8d2d9ca31a5ec", "alt": "The Lean line theorem swap_parts (p q : Prop) (h : p and q) : q and p := pair of h.2 and h.1, cut into boxes. Under the boxes the words keyword, name, hypotheses, statement and proof."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.35pt" height="155.05pt" viewBox="0 0 373.35 155.05">
 <!-- figure d11-mono-bath-steps from figs/D11/d11-mono-bath-steps.py, function steps; fig:mono-bath-steps -->
-<metadata id="m3-figure">{"name": "d11-mono-bath-steps", "source": "figs/D11/d11-mono-bath-steps.py", "function": "steps", "labels": ["fig:mono-bath-steps"], "sha256": "6375be1d41e05d3d897a13305d6d4df3ad81b8177a7bea5d8b9a553eef42bb99", "alt": "A bar chart with one bar for each of the 16 strings of four letters H and T, from TTTT to HHHH. The letters of each string are written one above the other under its bar. The bar heights are the values of L, from 0 for TTTT to 10 for TTHH. The bars of the strings that end in H are darker. A dashed line at height 5 marks the average."}</metadata>
+<metadata id="m3-figure">{"name": "d11-mono-bath-steps", "source": "figs/D11/d11-mono-bath-steps.py", "function": "steps", "labels": ["fig:mono-bath-steps"], "sha256": "d89a3b50ff80d3ef2c5ab9f6a6f94b4bd48d63e4f6b7c5d4c90118331e6f4913", "alt": "A bar chart with one bar for each of the 16 strings of four letters H and T, from TTTT to HHHH. The letters of each string are written one above the other under its bar. The bar heights are the values of L, from 0 for TTTT to 10 for TTHH. The bars of the strings that end in H are darker. A dashed line at height 5 marks the average."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.77pt" height="124.94pt" viewBox="0 0 377.77 124.94">
 <!-- figure d11-bij-involution from figs/D11/d11-bij-involution.py, function involution; fig:bij-involution -->
-<metadata id="m3-figure">{"name": "d11-bij-involution", "source": "figs/D11/d11-bij-involution.py", "function": "involution", "labels": ["fig:bij-involution"], "sha256": "ba630996c796364552d17852ef5402d4c4b26bef0a5b7246830d443bab656bc4", "alt": "Three rows of sets. Top: the empty set, with sign plus. Middle: {1}, {2}, {3}, {4}, with sign minus. Bottom: the six sets of size 2, with sign plus. Orange lines join each set to the set made by adding or removing 1: the empty set with {1}, {2} with {1,2}, {3} with {1,3}, {4} with {1,4}. The sets {2,3}, {2,4}, {3,4} have no partner and are shaded; they give the sum 3."}</metadata>
+<metadata id="m3-figure">{"name": "d11-bij-involution", "source": "figs/D11/d11-bij-involution.py", "function": "involution", "labels": ["fig:bij-involution"], "sha256": "cf386bfb30fb4f8468bbc3c502299064b4f3288dc7c62c562b9aac30e1325e1c", "alt": "Three rows of sets. Top: the empty set, with sign plus. Middle: {1}, {2}, {3}, {4}, with sign minus. Bottom: the six sets of size 2, with sign plus. Orange lines join each set to the set made by adding or removing 1: the empty set with {1}, {2} with {1,2}, {3} with {1,3}, {4} with {1,4}. The sets {2,3}, {2,4}, {3,4} have no partner and are shaded; they give the sum 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

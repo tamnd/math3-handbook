@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.77pt" height="101.25pt" viewBox="0 0 342.77 101.25">
 <!-- figure f1-even-odd-dots from figs/F1/f1-even-odd-dots.py, function dots; fig:pf-even-odd -->
-<metadata id="m3-figure">{"name": "f1-even-odd-dots", "source": "figs/F1/f1-even-odd-dots.py", "function": "dots", "labels": ["fig:pf-even-odd"], "sha256": "0be287f2c0726ee0b563dea0bfeb2452b5b0aa2d53c698b0a2cc143f7484f661", "alt": "Two panels. (a) Six dots in two rows of three, labelled 6, even; below, seven dots: two rows of three and one dot on its own, labelled 7, odd. (b) Seven dots, two rows of three and one spare, next to five dots, two rows of two and one spare. The two spare dots are joined by an oval, and the label says 7 plus 5 equals 12, six pairs."}</metadata>
+<metadata id="m3-figure">{"name": "f1-even-odd-dots", "source": "figs/F1/f1-even-odd-dots.py", "function": "dots", "labels": ["fig:pf-even-odd"], "sha256": "fb8d52a154ed12bb8e726633ec16ddc5a110e07f2cc22fa6c616f0d31fb95685", "alt": "Two panels. (a) Six dots in two rows of three, labelled 6, even; below, seven dots: two rows of three and one dot on its own, labelled 7, odd. (b) Seven dots, two rows of three and one spare, next to five dots, two rows of two and one spare. The two spare dots are joined by an oval, and the label says 7 plus 5 equals 12, six pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

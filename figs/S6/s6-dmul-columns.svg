@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="130.13pt" height="139.54pt" viewBox="0 0 130.13 139.54">
 <!-- figure s6-dmul-columns from figs/S6/s6-dmul-columns.py, function columns; fig:dmul-columns -->
-<metadata id="m3-figure">{"name": "s6-dmul-columns", "source": "figs/S6/s6-dmul-columns.py", "function": "columns", "labels": ["fig:dmul-columns"], "sha256": "24c99d632f3270184851048c0074de289d623bc07b6028510edfa5aaa632fe69", "alt": "2.35 times 3 in columns, with the 3 under the 5. Small carries of 1 sit over the 3 and the 2. The product is 7.05."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dmul-columns", "source": "figs/S6/s6-dmul-columns.py", "function": "columns", "labels": ["fig:dmul-columns"], "sha256": "b51f3d31ed6ed7b8440d1ba9ac05cadb9a5ef3dffb2c0f03287a62a06d923dd3", "alt": "2.35 times 3 in columns, with the 3 under the 5. Small carries of 1 sit over the 3 and the 2. The product is 7.05."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

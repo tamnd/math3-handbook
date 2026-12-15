@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="202.11pt" height="197.3pt" viewBox="0 0 202.11 197.3">
 <!-- figure f1-relation-grid from figs/F1/f1-relation-grid.py, function grid; fig:relation-grid -->
-<metadata id="m3-figure">{"name": "f1-relation-grid", "source": "figs/F1/f1-relation-grid.py", "function": "grid", "labels": ["fig:relation-grid"], "sha256": "91c3a363e716a13139145349c2b07cde2cf97de29020a938a4c7c58da47c113a", "alt": "A table with six rows and six columns, both labelled 1 to 6. The entry in row a and column b is 1 when a divides b and 0 otherwise. The first row is all ones; the diagonal is shaded and holds only ones."}</metadata>
+<metadata id="m3-figure">{"name": "f1-relation-grid", "source": "figs/F1/f1-relation-grid.py", "function": "grid", "labels": ["fig:relation-grid"], "sha256": "ae813bf87993d5ff37e2f1b472413d3c7d7521f416633e79473b683c936e27a0", "alt": "A table with six rows and six columns, both labelled 1 to 6. The entry in row a and column b is 1 when a divides b and 0 otherwise. The first row is all ones; the diagonal is shaded and holds only ones."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

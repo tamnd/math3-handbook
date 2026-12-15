@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="161.41pt" viewBox="0 0 378.1 161.41">
 <!-- figure a1-determinants-opening from figs/A1/a1-determinants-opening.py, function opening; fig:determinants-opening -->
-<metadata id="m3-figure">{"name": "a1-determinants-opening", "source": "figs/A1/a1-determinants-opening.py", "function": "opening", "labels": ["fig:determinants-opening"], "sha256": "0bc713d1aeae4a9a007711bec7317dd1876ab623b629ea0550375667d8baa97f"}</metadata>
+<metadata id="m3-figure">{"name": "a1-determinants-opening", "source": "figs/A1/a1-determinants-opening.py", "function": "opening", "labels": ["fig:determinants-opening"], "sha256": "5cee5b61971dc91bd0f5bffca02736fbb72feaf903b3045c77009109ed6dd71e"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

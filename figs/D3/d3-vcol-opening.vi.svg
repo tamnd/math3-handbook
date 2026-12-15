@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="168.71pt" height="161.59pt" viewBox="0 0 168.71 161.59">
 <!-- figure d3-vcol-opening from figs/D3/d3-vcol-opening.py, function opening; fig:vcol-opening -->
-<metadata id="m3-figure">{"name": "d3-vcol-opening", "source": "figs/D3/d3-vcol-opening.py", "function": "opening", "labels": ["fig:vcol-opening"], "sha256": "e2db08f7e20f96daacb31037168093303d916985559bb2bc3d5b6b2105e0a162", "alt": "An outer pentagon of five disks colored 1, 2, 1, 2, 3, an inner ring of five disks with the same colors, each joined to the two outer neighbours of its partner, and a centre disk of color 4 joined to the inner five."}</metadata>
+<metadata id="m3-figure">{"name": "d3-vcol-opening", "source": "figs/D3/d3-vcol-opening.py", "function": "opening", "labels": ["fig:vcol-opening"], "sha256": "cdf8b0d5f39983c2de0f82b07423efafec14a5949fd22fb5fa4f4b1c95fae297", "alt": "An outer pentagon of five disks colored 1, 2, 1, 2, 3, an inner ring of five disks with the same colors, each joined to the two outer neighbours of its partner, and a centre disk of color 4 joined to the inner five."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

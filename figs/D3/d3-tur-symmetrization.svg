@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.37pt" height="97.53pt" viewBox="0 0 255.37 97.53">
-<!-- figure d3-tur-symmetrization from figs/D3/d3-tur-symmetrization.py, function symmetrization; no label -->
-<metadata id="m3-figure">{"name": "d3-tur-symmetrization", "source": "figs/D3/d3-tur-symmetrization.py", "function": "symmetrization", "labels": [], "sha256": "0b5588d20f934f9ba91c164f2f737ebc7fd90bf7329b3550972b316d130ac973", "alt": "Two panels with six dots. (a) A dot v at the left is joined to three dots a, b, c in a middle column; a dot u at the right is joined only to a dot d above it, and d is joined to a and b. (b) The edge from u to d is drawn dashed and grey, and u is now joined to a, b and c by colored edges, like v."}</metadata>
+<!-- figure d3-tur-symmetrization from figs/D3/d3-tur-symmetrization.py, function symmetrization; fig:tur-symmetrization -->
+<metadata id="m3-figure">{"name": "d3-tur-symmetrization", "source": "figs/D3/d3-tur-symmetrization.py", "function": "symmetrization", "labels": ["fig:tur-symmetrization"], "sha256": "0b5588d20f934f9ba91c164f2f737ebc7fd90bf7329b3550972b316d130ac973", "alt": "Two panels with six dots. (a) A dot v at the left is joined to three dots a, b, c in a middle column; a dot u at the right is joined only to a dot d above it, and d is joined to a and b. (b) The edge from u to d is drawn dashed and grey, and u is now joined to a, b and c by colored edges, like v."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

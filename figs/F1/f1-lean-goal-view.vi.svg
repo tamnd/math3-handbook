@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.22pt" height="111.68pt" viewBox="0 0 371.22 111.68">
 <!-- figure f1-lean-goal-view from figs/F1/f1-lean-goal-view.py, function goal_view; fig:pf-lean-goal -->
-<metadata id="m3-figure">{"name": "f1-lean-goal-view", "source": "figs/F1/f1-lean-goal-view.py", "function": "goal_view", "labels": ["fig:pf-lean-goal"], "sha256": "af536898c2997c168985b35e60f47eff5d887d9513e38fa9d8f96122f5211edf", "alt": "Two panels that look like a window of the Lean editor. (a) Lines: m n colon integers; hm colon Even m; hn colon Even n; then a turnstile and the goal Even of m plus n. (b) Lines: r s colon integers; then a turnstile and the goal Even of r plus r plus s plus s."}</metadata>
+<metadata id="m3-figure">{"name": "f1-lean-goal-view", "source": "figs/F1/f1-lean-goal-view.py", "function": "goal_view", "labels": ["fig:pf-lean-goal"], "sha256": "5f50a76e85da28adc330180a17f0df5b567bd87aa0bc40443047a1fb5493fb66", "alt": "Two panels that look like a window of the Lean editor. (a) Lines: m n colon integers; hm colon Even m; hn colon Even n; then a turnstile and the goal Even of m plus n. (b) Lines: r s colon integers; then a turnstile and the goal Even of r plus r plus s plus s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

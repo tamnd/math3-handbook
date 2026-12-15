@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="36.58pt" viewBox="0 0 377.76 36.58">
 <!-- figure s9-rat-beads from figs/S9/s9-rat-beads.py, function beads; fig:rat-beads -->
-<metadata id="m3-figure">{"name": "s9-rat-beads", "source": "figs/S9/s9-rat-beads.py", "function": "beads", "labels": ["fig:rat-beads"], "sha256": "f7620d5e73175a971bec1c75f810a79d6074e86cce838c624aa79718497224a6", "alt": "A string of 20 beads: 3 dark and 2 light, repeated four times, with a brace under each group of five."}</metadata>
+<metadata id="m3-figure">{"name": "s9-rat-beads", "source": "figs/S9/s9-rat-beads.py", "function": "beads", "labels": ["fig:rat-beads"], "sha256": "d4f2fb197d6a25e16a3f43fba9727b162b5c0b6c70b7ce21aeb14762e4411358", "alt": "A string of 20 beads: 3 dark and 2 light, repeated four times, with a brace under each group of five."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

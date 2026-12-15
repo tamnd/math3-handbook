@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.97pt" height="65.51pt" viewBox="0 0 297.97 65.51">
 <!-- figure f1-horses-flaw from figs/F1/f1-horses-flaw.py, function horses; fig:horses-flaw -->
-<metadata id="m3-figure">{"name": "f1-horses-flaw", "source": "figs/F1/f1-horses-flaw.py", "function": "horses", "labels": ["fig:horses-flaw"], "sha256": "18f1964a9018a99a945e42f9780bd25d32d82839ff31b11ef282c0ad83032a58", "alt": "Two rows of horses drawn as dots. (a) Four dots h1 to h4; a shaded band holds h1, h2, h3 and a second band below holds h2, h3, h4; the bands share h2 and h3. (b) Two dots h1 and h2; one band holds h1 and the other holds h2, and the bands share nothing."}</metadata>
+<metadata id="m3-figure">{"name": "f1-horses-flaw", "source": "figs/F1/f1-horses-flaw.py", "function": "horses", "labels": ["fig:horses-flaw"], "sha256": "7d4032871ecf7077fe796a8adb2347ad15c7eec4772c45b4ce6fb13fc077a02f", "alt": "Two rows of horses drawn as dots. (a) Four dots h1 to h4; a shaded band holds h1, h2, h3 and a second band below holds h2, h3, h4; the bands share h2 and h3. (b) Two dots h1 and h2; one band holds h1 and the other holds h2, and the bands share nothing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

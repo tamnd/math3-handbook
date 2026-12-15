@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.54pt" height="169.68pt" viewBox="0 0 329.54 169.68">
 <!-- figure a1-singular-flat from figs/A1/a1-singular-flat.py, function singular; fig:singular-flat -->
-<metadata id="m3-figure">{"name": "a1-singular-flat", "source": "figs/A1/a1-singular-flat.py", "function": "singular", "labels": ["fig:singular-flat"], "sha256": "8963469d3fa59a73cbc0c585818002fc3997db083be32d11b7276aa5432daec7"}</metadata>
+<metadata id="m3-figure">{"name": "a1-singular-flat", "source": "figs/A1/a1-singular-flat.py", "function": "singular", "labels": ["fig:singular-flat"], "sha256": "86e11ac254d63cf118268dd79f0d912d42bbca862584fc4842e2962c0e7a1d5a"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.05pt" height="156.46pt" viewBox="0 0 276.05 156.46">
 <!-- figure s6-tenth-count from figs/S6/s6-tenth-count.py, function count; fig:tenth-count -->
-<metadata id="m3-figure">{"name": "s6-tenth-count", "source": "figs/S6/s6-tenth-count.py", "function": "count", "labels": ["fig:tenth-count"], "sha256": "5e2c445158ea165dbd60b7e8eb30583290223b483847488da95d3e6f207b37ff", "alt": "A hundred square with 3 columns and 5 more cells shaded. The columns are counted 10, 20, 30 and the extra cells 31 to 35. Words say 3 tenths and 5 hundredths, 35 hundredths in all."}</metadata>
+<metadata id="m3-figure">{"name": "s6-tenth-count", "source": "figs/S6/s6-tenth-count.py", "function": "count", "labels": ["fig:tenth-count"], "sha256": "ba48e3503da12e93542d53ed7f56f89562d686a89cfcff46e8d67d8d67cc73d2", "alt": "A hundred square with 3 columns and 5 more cells shaded. The columns are counted 10, 20, 30 and the extra cells 31 to 35. Words say 3 tenths and 5 hundredths, 35 hundredths in all."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

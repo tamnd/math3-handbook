@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.69pt" height="120.68pt" viewBox="0 0 300.69 120.68">
 <!-- figure d1-fibonacci-rabbits from figs/D1/d1-fibonacci-rabbits.py, function rabbits; fig:rec-rabbits -->
-<metadata id="m3-figure">{"name": "d1-fibonacci-rabbits", "source": "figs/D1/d1-fibonacci-rabbits.py", "function": "rabbits", "labels": ["fig:rec-rabbits"], "sha256": "3f38d8776009a2097ac943a227d83ae61dc3794bebab2f9eec438cfa1e7f8e3d", "alt": "Six rows of dots for months 1 to 6, with 1, 1, 2, 3, 5 and 8 dots. Hollow dots are young pairs and filled dots are breeding pairs. Lines go down from each pair to the same pair and to its newborn pair in the next row. The counts are written on the right."}</metadata>
+<metadata id="m3-figure">{"name": "d1-fibonacci-rabbits", "source": "figs/D1/d1-fibonacci-rabbits.py", "function": "rabbits", "labels": ["fig:rec-rabbits"], "sha256": "404f9eb36a2e02efa77a6bd84d02a171b3215597e62bc8121d9dfc4afd8e32c5", "alt": "Six rows of dots for months 1 to 6, with 1, 1, 2, 3, 5 and 8 dots. Hollow dots are young pairs and filled dots are breeding pairs. Lines go down from each pair to the same pair and to its newborn pair in the next row. The counts are written on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

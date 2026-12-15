@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.39pt" height="87.38pt" viewBox="0 0 377.39 87.38">
 <!-- figure d1-kruskal-steps from figs/D1/d1-kruskal-steps.py, function kruskal_steps; fig:kruskal-steps -->
-<metadata id="m3-figure">{"name": "d1-kruskal-steps", "source": "figs/D1/d1-kruskal-steps.py", "function": "kruskal_steps", "labels": ["fig:kruskal-steps"], "sha256": "e14396c41268900c8035325d0e39eae0451a20178f7080273596bc0eb31999fa", "alt": "Four copies of a graph with seven dots a to g and eleven numbered edges. From left to right more edges are coloured: after the edges 1 and 2, the edges 1 and 2; after 4, also 3 and 4; after 6, also 5, while 6 is dashed; at the end, also 7, with 8 to 11 dashed. The coloured edges at the end form a tree of total weight 22."}</metadata>
+<metadata id="m3-figure">{"name": "d1-kruskal-steps", "source": "figs/D1/d1-kruskal-steps.py", "function": "kruskal_steps", "labels": ["fig:kruskal-steps"], "sha256": "d437d13477d8dfa8e5a41fd5a780b404cf0a9dc4a6bcf2bc020924347dd56f78", "alt": "Four copies of a graph with seven dots a to g and eleven numbered edges. From left to right more edges are coloured: after the edges 1 and 2, the edges 1 and 2; after 4, also 3 and 4; after 6, also 5, while 6 is dashed; at the end, also 7, with 8 to 11 dashed. The coloured edges at the end form a tree of total weight 22."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

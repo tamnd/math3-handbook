@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.13pt" height="81.8pt" viewBox="0 0 366.13 81.8">
 <!-- figure s13-mid-median from figs/S13/s13-mid-median.py, function med; fig:mid-median -->
-<metadata id="m3-figure">{"name": "s13-mid-median", "source": "figs/S13/s13-mid-median.py", "function": "med", "labels": ["fig:mid-median"], "sha256": "1174b31b94403baa50daf5468332e47f21bbaa12ddb7ab97136c746e5556495e", "alt": "Two rows of numbers in order. (a) 9, 11, 12, 14, 15, 18, 20: the middle box, 14, is shaded, and it is the median. (b) 9, 11, 12, 14, 15, 18, 20, 25: the boxes 14 and 15 are shaded, and the median is 14.5, halfway between them."}</metadata>
+<metadata id="m3-figure">{"name": "s13-mid-median", "source": "figs/S13/s13-mid-median.py", "function": "med", "labels": ["fig:mid-median"], "sha256": "002d648d2f2222650cccd7a464ccb52646b78da395cc90b4c3e8f9be7948e37a", "alt": "Two rows of numbers in order. (a) 9, 11, 12, 14, 15, 18, 20: the middle box, 14, is shaded, and it is the median. (b) 9, 11, 12, 14, 15, 18, 20, 25: the boxes 14 and 15 are shaded, and the median is 14.5, halfway between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

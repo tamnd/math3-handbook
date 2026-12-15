@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="142.56pt" height="164.27pt" viewBox="0 0 142.56 164.27">
 <!-- figure d11-ogr-opening from figs/D11/d11-ogr-opening.py, function opening; fig:ogr-opening -->
-<metadata id="m3-figure">{"name": "d11-ogr-opening", "source": "figs/D11/d11-ogr-opening.py", "function": "opening", "labels": ["fig:ogr-opening"], "sha256": "19ab1ddc373064d2819221a5930098c36076f473a335a7f1bf1b7e344787c246", "alt": "Six dots on a circle, numbered 0 to 5 clockwise from the top. Between each two dots there is one arrow, from the winner to the loser. Five arrows are thick and coloured; they form a path 4 to 0 to 1 to 2 to 3 to 5 that visits every dot once."}</metadata>
+<metadata id="m3-figure">{"name": "d11-ogr-opening", "source": "figs/D11/d11-ogr-opening.py", "function": "opening", "labels": ["fig:ogr-opening"], "sha256": "12d2d0c92b54b6e693827f91440b837f3cfb0243dcb016f6a8bef3730345806f", "alt": "Six dots on a circle, numbered 0 to 5 clockwise from the top. Between each two dots there is one arrow, from the winner to the loser. Five arrows are thick and coloured; they form a path 4 to 0 to 1 to 2 to 3 to 5 that visits every dot once."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.75pt" height="90.01pt" viewBox="0 0 296.75 90.01">
 <!-- figure s6-rnd-between from figs/S6/s6-rnd-between.py, function between; fig:rnd-between -->
-<metadata id="m3-figure">{"name": "s6-rnd-between", "source": "figs/S6/s6-rnd-between.py", "function": "between", "labels": ["fig:rnd-between"], "sha256": "229f6be26918ff29a6d2d8f7c6a4708790784cc71fe5dc34af9557736d4a1c73", "alt": "Two number lines. The top one goes from 0.3 to 0.4 in hundredths with a dot at 0.35. The bottom one stretches 0.35 to 0.36 into thousandths with a dot at 0.355."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rnd-between", "source": "figs/S6/s6-rnd-between.py", "function": "between", "labels": ["fig:rnd-between"], "sha256": "8bb1864970b74497dd246481646b0e4a2bece4b3420251411b8f46a11e65b750", "alt": "Two number lines. The top one goes from 0.3 to 0.4 in hundredths with a dot at 0.35. The bottom one stretches 0.35 to 0.36 into thousandths with a dot at 0.355."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="158.55pt" height="151.21pt" viewBox="0 0 158.55 151.21">
-<!-- figure d3-tur-blowup from figs/D3/d3-tur-blowup.py, function blowup; no label -->
-<metadata id="m3-figure">{"name": "d3-tur-blowup", "source": "figs/D3/d3-tur-blowup.py", "function": "blowup", "labels": [], "sha256": "24cffcd8ecfdb00b6afaa3f28dbd6f771cb13b968f08654db012b493869699d2", "alt": "Ten dots in five pairs at the corners of a pentagon. Each dot is joined to the four dots of the two neighbouring pairs, and the two dots of a pair are not joined. A 5-cycle through one dot of each pair is drawn thick and in color."}</metadata>
+<!-- figure d3-tur-blowup from figs/D3/d3-tur-blowup.py, function blowup; fig:tur-blowup -->
+<metadata id="m3-figure">{"name": "d3-tur-blowup", "source": "figs/D3/d3-tur-blowup.py", "function": "blowup", "labels": ["fig:tur-blowup"], "sha256": "24cffcd8ecfdb00b6afaa3f28dbd6f771cb13b968f08654db012b493869699d2", "alt": "Ten dots in five pairs at the corners of a pentagon. Each dot is joined to the four dots of the two neighbouring pairs, and the two dots of a pair are not joined. A 5-cycle through one dot of each pair is drawn thick and in color."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.19 24 L 91 24 L 91 70 L 0.19 70 Z M 0.19 24 "/>

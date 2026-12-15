@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="161.94pt" height="159.62pt" viewBox="0 0 161.94 159.62">
 <!-- figure d1-venn-three from figs/D1/d1-venn-three.py, function venn; fig:ie-venn-three -->
-<metadata id="m3-figure">{"name": "d1-venn-three", "source": "figs/D1/d1-venn-three.py", "function": "venn", "labels": ["fig:ie-venn-three"], "sha256": "49c4af2a22cd56800a84fb3bf342f340563a3233aa0941243489d4da535d5816", "alt": "Three overlapping circles A, B and C. Each of the seven regions shows how often the formula counts its points: 1 in the parts inside one circle, 2 - 1 in the parts inside two circles, and 3 - 3 + 1 in the middle, inside all three."}</metadata>
+<metadata id="m3-figure">{"name": "d1-venn-three", "source": "figs/D1/d1-venn-three.py", "function": "venn", "labels": ["fig:ie-venn-three"], "sha256": "58ad076e131384d2212572ebd0a771349b20509c8f071c0511d564de482b3142", "alt": "Three overlapping circles A, B and C. Each of the seven regions shows how often the formula counts its points: 1 in the parts inside one circle, 2 - 1 in the parts inside two circles, and 3 - 3 + 1 in the middle, inside all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

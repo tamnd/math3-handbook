@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="93.6pt" viewBox="0 0 302.16 93.6">
 <!-- figure s6-dpl-chart from figs/S6/s6-dpl-chart.py, function chart; fig:dpl-chart -->
-<metadata id="m3-figure">{"name": "s6-dpl-chart", "source": "figs/S6/s6-dpl-chart.py", "function": "chart", "labels": ["fig:dpl-chart"], "sha256": "5fd78af1be52378cb7a2a2d2ffb5cbc42326211204c718ec46232d853ceda41c", "alt": "A place value chart with the columns hundreds, tens, ones, tenths, hundredths and thousandths, and a point after the ones. The rows hold 2.345 and 306.07. Arrows over the headings say that each place is 10 times the place on its right."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dpl-chart", "source": "figs/S6/s6-dpl-chart.py", "function": "chart", "labels": ["fig:dpl-chart"], "sha256": "deacd9e5e86a166a39baed5710c2d0033e5e47c3b90608863bf14d2626a11134", "alt": "A place value chart with the columns hundreds, tens, ones, tenths, hundredths and thousandths, and a point after the ones. The rows hold 2.345 and 306.07. Arrows over the headings say that each place is 10 times the place on its right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

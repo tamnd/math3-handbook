@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.52pt" height="62.13pt" viewBox="0 0 233.52 62.13">
 <!-- figure s11-lik-tile-set from figs/S11/s11-lik-tile-set.py; fig:lik-tile-set -->
-<metadata id="m3-figure">{"name": "s11-lik-tile-set", "source": "figs/S11/s11-lik-tile-set.py", "function": "", "labels": ["fig:lik-tile-set"], "sha256": "774eb705705b45603145c4be92011f05c8a5fef974ea84740413727b570feef6"}</metadata>
+<metadata id="m3-figure">{"name": "s11-lik-tile-set", "source": "figs/S11/s11-lik-tile-set.py", "function": "", "labels": ["fig:lik-tile-set"], "sha256": "360bb7013400c57499df737369522d30a7d8aa799eed5975d9ffd4fbe94e7a39"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

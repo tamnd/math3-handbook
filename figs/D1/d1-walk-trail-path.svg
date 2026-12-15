@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.09pt" height="82.8pt" viewBox="0 0 342.09 82.8">
 <!-- figure d1-walk-trail-path from figs/D1/d1-walk-trail-path.py, function walks; fig:walk-trail-path -->
-<metadata id="m3-figure">{"name": "d1-walk-trail-path", "source": "figs/D1/d1-walk-trail-path.py", "function": "walks", "labels": ["fig:walk-trail-path"], "sha256": "3ff132c54b7c3df2476a9c38a6997f12e958e66be73da5dc832e8910bcee7c69", "alt": "Three copies of a graph with six dots: 1, 2, 3 in a bottom row, 6, 5, 4 in a top row, with the edges of two squares side by side and the middle edge 2-5. Left, a walk 1, 2, 5, 2, 3: the middle edge carries the steps 2 and 3. Middle, a trail 6, 1, 2, 3, 4, 5, 2 with the steps 1 to 6. Right, a path 6, 5, 4, 3 with the steps 1 to 3."}</metadata>
+<metadata id="m3-figure">{"name": "d1-walk-trail-path", "source": "figs/D1/d1-walk-trail-path.py", "function": "walks", "labels": ["fig:walk-trail-path"], "sha256": "9215cdb0af98bae679fa375e972e779c8a3ec21b589efe30f0a1bd75e99eb231", "alt": "Three copies of a graph with six dots: 1, 2, 3 in a bottom row, 6, 5, 4 in a top row, with the edges of two squares side by side and the middle edge 2-5. Left, a walk 1, 2, 5, 2, 3: the middle edge carries the steps 2 and 3. Middle, a trail 6, 1, 2, 3, 4, 5, 2 with the steps 1 to 6. Right, a path 6, 5, 4, 3 with the steps 1 to 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

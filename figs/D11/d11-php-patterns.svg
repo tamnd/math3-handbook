@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.76pt" height="171.17pt" viewBox="0 0 351.76 171.17">
 <!-- figure d11-php-patterns from figs/D11/d11-php-patterns.py, function patterns; fig:php-patterns -->
-<metadata id="m3-figure">{"name": "d11-php-patterns", "source": "figs/D11/d11-php-patterns.py", "function": "patterns", "labels": ["fig:php-patterns"], "sha256": "46d4806a853208cf79931ea0fd944692fdc65d96c938d3601466379c684bd866", "alt": "Left: five dots, three forming a large triangle and two inside it. A shaded quadrilateral joins the two inner dots and two corners of the triangle; it is convex. Right: six dots at heights 1, 4, 8, 0, 4, 7 from left to right. A cup through three of them bends upward and a cap through three bends downward; no four dots make a cup or a cap."}</metadata>
+<metadata id="m3-figure">{"name": "d11-php-patterns", "source": "figs/D11/d11-php-patterns.py", "function": "patterns", "labels": ["fig:php-patterns"], "sha256": "5910139371b7a213e752de8d59578160b0fabdf69f458957d782f077ca1bf9b5", "alt": "Left: five dots, three forming a large triangle and two inside it. A shaded quadrilateral joins the two inner dots and two corners of the triangle; it is convex. Right: six dots at heights 1, 4, 8, 0, 4, 7 from left to right. A cup through three of them bends upward and a cap through three bends downward; no four dots make a cup or a cap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

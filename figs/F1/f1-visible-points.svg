@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="189.29pt" height="187.15pt" viewBox="0 0 189.29 187.15">
 <!-- figure f1-visible-points from figs/F1/f1-visible-points.py, function visible; fig:visible-points -->
-<metadata id="m3-figure">{"name": "f1-visible-points", "source": "figs/F1/f1-visible-points.py", "function": "visible", "labels": ["fig:visible-points"], "sha256": "1ecea594a88ee4db591336da00ee772e00f34cfe9ad5f03d074dd26c32dafa8e", "alt": "A square of integer points from (1, 1) to (12, 12). The points with coprime coordinates are filled; the others are hollow. A ray from the origin through (6, 4) first meets the filled point (3, 2), which hides (6, 4) and (9, 6) and (12, 8)."}</metadata>
+<metadata id="m3-figure">{"name": "f1-visible-points", "source": "figs/F1/f1-visible-points.py", "function": "visible", "labels": ["fig:visible-points"], "sha256": "b8e816c15adf95b9cb90294efd9eba06e11c620d12c9eefc5a9a4018116bc228", "alt": "A square of integer points from (1, 1) to (12, 12). The points with coprime coordinates are filled; the others are hollow. A ray from the origin through (6, 4) first meets the filled point (3, 2), which hides (6, 4) and (9, 6) and (12, 8)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

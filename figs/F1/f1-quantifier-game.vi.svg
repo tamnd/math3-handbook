@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="388.13pt" height="137.15pt" viewBox="0 0 388.13 137.15">
 <!-- figure f1-quantifier-game from figs/F1/f1-quantifier-game.py, function games; fig:quant-quantifier-game -->
-<metadata id="m3-figure">{"name": "f1-quantifier-game", "source": "figs/F1/f1-quantifier-game.py", "function": "games", "labels": ["fig:quant-quantifier-game"], "sha256": "203d468cb2b64b82b3a9442027da4d58a8aa50c26b8ef421af30b86c6ae8408b", "alt": "Two panels, each with three boxes from top to bottom joined by arrows. (a) Doubter, for all x: x equals 17. Prover, there exists y: y equals minus 17. Check: 17 plus minus 17 equals 0, the Prover wins. (b) Prover, there exists y: y equals 5. Doubter, for all x: x equals minus 4. Check: minus 4 plus 5 equals 1, not 0, the Doubter wins."}</metadata>
+<metadata id="m3-figure">{"name": "f1-quantifier-game", "source": "figs/F1/f1-quantifier-game.py", "function": "games", "labels": ["fig:quant-quantifier-game"], "sha256": "fb48b4cee822922ccbe124f99d669d35971ddcad24f5245e77c613621f7d5ab2", "alt": "Two panels, each with three boxes from top to bottom joined by arrows. (a) Doubter, for all x: x equals 17. Prover, there exists y: y equals minus 17. Check: 17 plus minus 17 equals 0, the Prover wins. (b) Prover, there exists y: y equals 5. Doubter, for all x: x equals minus 4. Check: minus 4 plus 5 equals 1, not 0, the Doubter wins."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

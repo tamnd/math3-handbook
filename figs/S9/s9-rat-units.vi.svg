@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="383.62pt" height="70.13pt" viewBox="0 0 383.62 70.13">
 <!-- figure s9-rat-units from figs/S9/s9-rat-units.py, function units; fig:rat-units -->
-<metadata id="m3-figure">{"name": "s9-rat-units", "source": "figs/S9/s9-rat-units.py", "function": "units", "labels": ["fig:rat-units"], "sha256": "565ab651be2c252e3d8028cf81aa837c0d85aea7843adaeba4fa773e05df0a37", "alt": "A stick of 50 cm and a rope of 200 cm drawn to scale over a ruler from 0 to 200 cm; four sticks fit along the rope."}</metadata>
+<metadata id="m3-figure">{"name": "s9-rat-units", "source": "figs/S9/s9-rat-units.py", "function": "units", "labels": ["fig:rat-units"], "sha256": "15cd18414186cc634c292cf952587a3ae658262292df963b4a29a0bf31096423", "alt": "A stick of 50 cm and a rope of 200 cm drawn to scale over a ruler from 0 to 200 cm; four sticks fit along the rope."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

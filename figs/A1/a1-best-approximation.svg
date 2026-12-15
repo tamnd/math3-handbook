@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.77pt" height="163.15pt" viewBox="0 0 301.77 163.15">
 <!-- figure a1-best-approximation from figs/A1/a1-best-approximation.py, function best; fig:best-approximation -->
-<metadata id="m3-figure">{"name": "a1-best-approximation", "source": "figs/A1/a1-best-approximation.py", "function": "best", "labels": ["fig:best-approximation"], "sha256": "b421e4a5f45a699bb4b477802c76972ab0124da20ee3f76ce85f3e0d982e18fb", "alt": "The plane W, the point b above it and its projection p in it. A second point w of W lies on a dashed circle round p. The segments from b to p, from p to w and from b to w form a right triangle with the right angle at p, so b - w is the long side and is longer than b - p."}</metadata>
+<metadata id="m3-figure">{"name": "a1-best-approximation", "source": "figs/A1/a1-best-approximation.py", "function": "best", "labels": ["fig:best-approximation"], "sha256": "650159ff1bef1f3d6fa63fa3501a5f5b9ff2d6a3e32e6c2cade43ba2b96747cf", "alt": "The plane W, the point b above it and its projection p in it. A second point w of W lies on a dashed circle round p. The segments from b to p, from p to w and from b to w form a right triangle with the right angle at p, so b - w is the long side and is longer than b - p."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

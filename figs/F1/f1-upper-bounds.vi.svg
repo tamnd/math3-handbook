@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.07pt" height="62.26pt" viewBox="0 0 255.07 62.26">
 <!-- figure f1-upper-bounds from figs/F1/f1-upper-bounds.py, function bounds; fig:upper-bounds -->
-<metadata id="m3-figure">{"name": "f1-upper-bounds", "source": "figs/F1/f1-upper-bounds.py", "function": "bounds", "labels": ["fig:upper-bounds"], "sha256": "1efc2d57e27268910de01d1cb78d5bafada962eee7d7482e5ac29677f8078cd0", "alt": "A horizontal number line from -0.5 to 2.5 with ticks at 0, 1 and 2. A thick black segment from 0 to 1 is the set S, with a filled dot at 0 and a hollow dot at 1. Above the line, a coloured ray starts at 1 and goes to the right: the upper bounds. A filled coloured dot at 1 marks the least upper bound."}</metadata>
+<metadata id="m3-figure">{"name": "f1-upper-bounds", "source": "figs/F1/f1-upper-bounds.py", "function": "bounds", "labels": ["fig:upper-bounds"], "sha256": "b74a70afc917d1f46c51df7a2bccdc1e05bda3a6f2bd276f5356c58f8f403f34", "alt": "A horizontal number line from -0.5 to 2.5 with ticks at 0, 1 and 2. A thick black segment from 0 to 1 is the set S, with a filled dot at 0 and a hollow dot at 1. Above the line, a coloured ray starts at 1 and goes to the right: the upper bounds. A filled coloured dot at 1 marks the least upper bound."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="179.03pt" height="79.62pt" viewBox="0 0 179.03 79.62">
 <!-- figure d3-kcon-whitney-strict from figs/D3/d3-kcon-whitney-strict.py, function strict; fig:kcon-whitney-strict -->
-<metadata id="m3-figure">{"name": "d3-kcon-whitney-strict", "source": "figs/D3/d3-kcon-whitney-strict.py", "function": "strict", "labels": ["fig:kcon-whitney-strict"], "sha256": "0499639817c443a270b919498b890cd893ef77a22e479ab7de7a98a6cf27453f", "alt": "Two groups of four dots, each with all six lines between them, on the left and on the right. A dot v in the middle has lines to two dots of each group. The two lines from v to the left group are dashed and colored, and v is drawn hollow and larger."}</metadata>
+<metadata id="m3-figure">{"name": "d3-kcon-whitney-strict", "source": "figs/D3/d3-kcon-whitney-strict.py", "function": "strict", "labels": ["fig:kcon-whitney-strict"], "sha256": "d5abcd7291edddc358fec4eab348ac1fd1c0d5fa171f301167e706a8e3ce99ab", "alt": "Two groups of four dots, each with all six lines between them, on the left and on the right. A dot v in the middle has lines to two dots of each group. The two lines from v to the left group are dashed and colored, and v is drawn hollow and larger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

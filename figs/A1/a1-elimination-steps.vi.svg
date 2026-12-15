@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.49pt" height="154.01pt" viewBox="0 0 377.49 154.01">
 <!-- figure a1-elimination-steps from figs/A1/a1-elimination-steps.py, function elimination_steps; fig:elimination-steps -->
-<metadata id="m3-figure">{"name": "a1-elimination-steps", "source": "figs/A1/a1-elimination-steps.py", "function": "elimination_steps", "labels": ["fig:elimination-steps"], "sha256": "3c994b9f9a24eb87eb0929d28c71dccb78b7108f8a325fc81c858a8a7d1b269c"}</metadata>
+<metadata id="m3-figure">{"name": "a1-elimination-steps", "source": "figs/A1/a1-elimination-steps.py", "function": "elimination_steps", "labels": ["fig:elimination-steps"], "sha256": "9504f1946ee75fd260954e4d074c1cdc58c2e8021963c82e825ef6583782d07a"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

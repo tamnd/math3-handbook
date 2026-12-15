@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.16pt" height="54.67pt" viewBox="0 0 380.16 54.67">
 <!-- figure d1-ballot-paths from figs/D1/d1-ballot-paths.py, function ballots; fig:ballot-paths -->
-<metadata id="m3-figure">{"name": "d1-ballot-paths", "source": "figs/D1/d1-ballot-paths.py", "function": "ballots", "labels": ["fig:ballot-paths"], "sha256": "a139a5d869485d012cbca7e4936d62a07cd109d271ec2fb0b3b2da2fe8fe02d9", "alt": "Five small grids of 4 by 2 squares in a row. In each a path goes from the lower left corner to the upper right corner and stays strictly below the dashed diagonal after its first step. The words under the grids are AABABA, AABAAB, AAABBA, AAABAB, AAAABB."}</metadata>
+<metadata id="m3-figure">{"name": "d1-ballot-paths", "source": "figs/D1/d1-ballot-paths.py", "function": "ballots", "labels": ["fig:ballot-paths"], "sha256": "f85378592463aab4754881c57f5163d1b671ded37cd852b4bd02e71b4b3d596f", "alt": "Five small grids of 4 by 2 squares in a row. In each a path goes from the lower left corner to the upper right corner and stays strictly below the dashed diagonal after its first step. The words under the grids are AABABA, AABAAB, AAABBA, AAABAB, AAAABB."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.97pt" height="133.23pt" viewBox="0 0 377.97 133.23">
 <!-- figure a1-fourier-square-wave from figs/A1/a1-fourier-square-wave.py, function square_wave; fig:fourier-square-wave -->
-<metadata id="m3-figure">{"name": "a1-fourier-square-wave", "source": "figs/A1/a1-fourier-square-wave.py", "function": "square_wave", "labels": ["fig:fourier-square-wave"], "sha256": "a762511055a0e65cd121bfe134764aadfddee9309232e5037f08bf768e810af4", "alt": "Three panels with the same 32 dots of a square wave: up at 1 for the first half period and down at -1 for the second. A smooth curve through each panel is a partial Fourier sum: one sine wave on the left, two sines in the middle, four sines on the right, which follows the jumps more and more closely."}</metadata>
+<metadata id="m3-figure">{"name": "a1-fourier-square-wave", "source": "figs/A1/a1-fourier-square-wave.py", "function": "square_wave", "labels": ["fig:fourier-square-wave"], "sha256": "da42bc009385a97d7e40e0383f5f183b2f52d7318429ab8685869b260c53250d", "alt": "Three panels with the same 32 dots of a square wave: up at 1 for the first half period and down at -1 for the second. A smooth curve through each panel is a partial Fourier sum: one sine wave on the left, two sines in the middle, four sines on the right, which follows the jumps more and more closely."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

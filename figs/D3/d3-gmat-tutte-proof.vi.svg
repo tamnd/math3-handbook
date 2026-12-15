@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177.81pt" height="111.49pt" viewBox="0 0 177.81 111.49">
 <!-- figure d3-gmat-tutte-proof from figs/D3/d3-gmat-tutte-proof.py, function tutte_proof; fig:gmat-tutte-proof -->
-<metadata id="m3-figure">{"name": "d3-gmat-tutte-proof", "source": "figs/D3/d3-gmat-tutte-proof.py", "function": "tutte_proof", "labels": ["fig:gmat-tutte-proof"], "sha256": "9b0b2e50e4b1064ec5f9798234454d07bc408cf1dbf98c32812400f973a5ec93", "alt": "Two dots s1 and s2 at the top, each joined by a thin line to every other dot. Below them three groups: one dot x, a triangle a, b, c, and an edge d, e. Thick lines show the perfect matching s1x, s2a, bc and de."}</metadata>
+<metadata id="m3-figure">{"name": "d3-gmat-tutte-proof", "source": "figs/D3/d3-gmat-tutte-proof.py", "function": "tutte_proof", "labels": ["fig:gmat-tutte-proof"], "sha256": "9a7d392049443cfa7a8208d117b4adbae84888abac5f383bbd9887a7cb7a02ff", "alt": "Two dots s1 and s2 at the top, each joined by a thin line to every other dot. Below them three groups: one dot x, a triangle a, b, c, and an edge d, e. Thick lines show the perfect matching s1x, s2a, bc and de."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

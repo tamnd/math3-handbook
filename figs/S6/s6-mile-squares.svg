@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.34pt" height="145.64pt" viewBox="0 0 296.34 145.64">
 <!-- figure s6-mile-squares from figs/S6/s6-mile-squares.py, function squares; fig:s6-mile-squares -->
-<metadata id="m3-figure">{"name": "s6-mile-squares", "source": "figs/S6/s6-mile-squares.py", "function": "squares", "labels": ["fig:s6-mile-squares"], "sha256": "4f57aa4574f84c6e30eb1b44ba2517ea50edaf82ef7761e8d7ce89fb8426b59e", "alt": "Two hundred squares. The first has 4 full columns and 7 more cells shaded. The second has 6 cells shaded."}</metadata>
+<metadata id="m3-figure">{"name": "s6-mile-squares", "source": "figs/S6/s6-mile-squares.py", "function": "squares", "labels": ["fig:s6-mile-squares"], "sha256": "b5820f34d2f2d6a228741248238ea465a805d22150752e4f0404087617dd561f", "alt": "Two hundred squares. The first has 4 full columns and 7 more cells shaded. The second has 6 cells shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

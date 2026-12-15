@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="78.73pt" viewBox="0 0 301.87 78.73">
 <!-- figure d1-characteristic-roots from figs/D1/d1-characteristic-roots.py, function roots_fig; fig:rec-roots -->
-<metadata id="m3-figure">{"name": "d1-characteristic-roots", "source": "figs/D1/d1-characteristic-roots.py", "function": "roots_fig", "labels": ["fig:rec-roots"], "sha256": "2efdc3a0f3a58a956f40fb81f884bef9e8f556a7947e99b994e2c36ba4bbd564", "alt": "Three small coordinate planes. The first has two dots on the horizontal axis near 1.6 and -0.6. The second has one dot in a ring at 2 on the horizontal axis. The third has a dashed unit circle with two dots on it, at one half plus and minus about 0.87 times i."}</metadata>
+<metadata id="m3-figure">{"name": "d1-characteristic-roots", "source": "figs/D1/d1-characteristic-roots.py", "function": "roots_fig", "labels": ["fig:rec-roots"], "sha256": "fd25d64da80588ebb4bb98abb0ed714fdd1a29d1d84be5001fd0b01581ae9950", "alt": "Three small coordinate planes. The first has two dots on the horizontal axis near 1.6 and -0.6. The second has one dot in a ring at 2 on the horizontal axis. The third has a dashed unit circle with two dots on it, at one half plus and minus about 0.87 times i."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

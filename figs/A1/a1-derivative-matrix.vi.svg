@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.87pt" height="140.73pt" viewBox="0 0 371.87 140.73">
 <!-- figure a1-derivative-matrix from figs/A1/a1-derivative-matrix.py, function derivative_matrix; fig:derivative-matrix -->
-<metadata id="m3-figure">{"name": "a1-derivative-matrix", "source": "figs/A1/a1-derivative-matrix.py", "function": "derivative_matrix", "labels": ["fig:derivative-matrix"], "sha256": "e431df3f2f52eb50b8e08ac85e1cae77b6c20da39769579c5f0254d9ca9daacb"}</metadata>
+<metadata id="m3-figure">{"name": "a1-derivative-matrix", "source": "figs/A1/a1-derivative-matrix.py", "function": "derivative_matrix", "labels": ["fig:derivative-matrix"], "sha256": "d9be4d363e010e103a8d9f3994ce43dc26a934061d67dd3e11fdb4bb810bcfe1"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

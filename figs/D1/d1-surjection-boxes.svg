@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="95.76pt" viewBox="0 0 301.87 95.76">
 <!-- figure d1-surjection-boxes from figs/D1/d1-surjection-boxes.py, function boxes; fig:ie-surjections -->
-<metadata id="m3-figure">{"name": "d1-surjection-boxes", "source": "figs/D1/d1-surjection-boxes.py", "function": "boxes", "labels": ["fig:ie-surjections"], "sha256": "d7db8e63d0497cb6fceecf3f351acc133a42904c9458050572a1974d66f06d5d", "alt": "Six rows of three boxes in two columns. The boxes hold 12, 3, 4; 13, 2, 4; 14, 2, 3; 1, 23, 4; 1, 24, 3; and 1, 2, 34. Each row is one way to split four balls into three nonempty groups."}</metadata>
+<metadata id="m3-figure">{"name": "d1-surjection-boxes", "source": "figs/D1/d1-surjection-boxes.py", "function": "boxes", "labels": ["fig:ie-surjections"], "sha256": "38220fc2d94c58de8e6bcbd9415c63212771aeb9178c6c1517ea58f86dcd6b18", "alt": "Six rows of three boxes in two columns. The boxes hold 12, 3, 4; 13, 2, 4; 14, 2, 3; 1, 23, 4; 1, 24, 3; and 1, 2, 34. Each row is one way to split four balls into three nonempty groups."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

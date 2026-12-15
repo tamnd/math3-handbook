@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="197.71pt" height="193.24pt" viewBox="0 0 197.71 193.24">
 <!-- figure d1-monotone-subsequence from figs/D1/d1-monotone-subsequence.py, function monotone; fig:monotone-subsequence -->
-<metadata id="m3-figure">{"name": "d1-monotone-subsequence", "source": "figs/D1/d1-monotone-subsequence.py", "function": "monotone", "labels": ["fig:monotone-subsequence"], "sha256": "c713d017e790a9bfb9ce74c2c6004d9c39acbfb91be30f96b86e791805e725b8", "alt": "A scatter plot of 60 dots, a random permutation of 1 to 60. A coloured line joins 15 dots that rise from left to right, a longest increasing subsequence, and a dashed line joins 13 dots that fall, a longest decreasing subsequence. For comparison 2 times the square root of 60 is about 15.5."}</metadata>
+<metadata id="m3-figure">{"name": "d1-monotone-subsequence", "source": "figs/D1/d1-monotone-subsequence.py", "function": "monotone", "labels": ["fig:monotone-subsequence"], "sha256": "5f7e6de998aa2cb9d15020207c555937abf27c2d0b30c4430fe2d848d17f907c", "alt": "A scatter plot of 60 dots, a random permutation of 1 to 60. A coloured line joins 15 dots that rise from left to right, a longest increasing subsequence, and a dashed line joins 13 dots that fall, a longest decreasing subsequence. For comparison 2 times the square root of 60 is about 15.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

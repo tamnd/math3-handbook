@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.68pt" height="131.11pt" viewBox="0 0 313.68 131.11">
 <!-- figure s9-urt-rice from figs/S9/s9-urt-rice.py, function rice; fig:urt-rice -->
-<metadata id="m3-figure">{"name": "s9-urt-rice", "source": "figs/S9/s9-urt-rice.py", "function": "rice", "labels": ["fig:urt-rice"], "sha256": "bfc50b7e2d70cc59c2dfe292a34bb184ca1cd42c13f62ff2f0d146e47198e73e", "alt": "A bar chart of the price of 1 kg of rice for three bags: 18 for the bag of 1 kg, 16 for the bag of 2.5 kg and 15 for the bag of 4 kg."}</metadata>
+<metadata id="m3-figure">{"name": "s9-urt-rice", "source": "figs/S9/s9-urt-rice.py", "function": "rice", "labels": ["fig:urt-rice"], "sha256": "58c8e594ab6f3b348afbc39efd2a34a6cbf9bf8b36153af9a853e3f924f655fc", "alt": "A bar chart of the price of 1 kg of rice for three bags: 18 for the bag of 1 kg, 16 for the bag of 2.5 kg and 15 for the bag of 4 kg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

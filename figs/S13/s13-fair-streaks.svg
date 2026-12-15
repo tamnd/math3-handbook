@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.6pt" height="104.03pt" viewBox="0 0 328.6 104.03">
 <!-- figure s13-fair-streaks from figs/S13/s13-fair-streaks.py, function streaks; fig:fair-streaks -->
-<metadata id="m3-figure">{"name": "s13-fair-streaks", "source": "figs/S13/s13-fair-streaks.py", "function": "streaks", "labels": ["fig:fair-streaks"], "sha256": "bb8b6361156c3687bfe95664c58fee6d106c18bb792c2ff6e05eb9da6482f630", "alt": "Two rows of 40 small squares, shaded for a head and white for a tail. (a) Mai's real tosses: the colours change 20 times, and there are long blocks, the longest 6 tails in a row, marked by a brace. (b) Leo's made-up list: the colours change 30 times, and no block is longer than 2."}</metadata>
+<metadata id="m3-figure">{"name": "s13-fair-streaks", "source": "figs/S13/s13-fair-streaks.py", "function": "streaks", "labels": ["fig:fair-streaks"], "sha256": "743fec4d61a6580e84617d669ccda72a1428437e7199ea9e6c026e4909ff80ea", "alt": "Two rows of 40 small squares, shaded for a head and white for a tail. (a) Mai's real tosses: the colours change 20 times, and there are long blocks, the longest 6 tails in a row, marked by a brace. (b) Leo's made-up list: the colours change 30 times, and no block is longer than 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

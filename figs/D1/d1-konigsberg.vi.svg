@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.13pt" height="139.57pt" viewBox="0 0 355.13 139.57">
 <!-- figure d1-konigsberg from figs/D1/d1-konigsberg.py, function konigsberg; fig:konigsberg -->
-<metadata id="m3-figure">{"name": "d1-konigsberg", "source": "figs/D1/d1-konigsberg.py", "function": "konigsberg", "labels": ["fig:konigsberg"], "sha256": "060d59bab45f708f0ccda32a0e7ab092f99fb55c1283f5bbe386d8774cd66d0a", "alt": "Two panels. Left, a map: a river runs from left to right between an upper bank B and a lower bank C. An island A lies in the river, and to its right a tongue of land D lies between two branches of the river. Two bridges join A to B, two join A to C, one joins A to D, one joins B to D and one joins C to D. Right, the graph: four dots A, B, C, D, with two curved edges from A to B, two from A to C, and single edges A to D, B to D and C to D."}</metadata>
+<metadata id="m3-figure">{"name": "d1-konigsberg", "source": "figs/D1/d1-konigsberg.py", "function": "konigsberg", "labels": ["fig:konigsberg"], "sha256": "1b3f9f0f2728f4723f41db93ac94de240a6c04647fe773a00931f07a395d9972", "alt": "Two panels. Left, a map: a river runs from left to right between an upper bank B and a lower bank C. An island A lies in the river, and to its right a tongue of land D lies between two branches of the river. Two bridges join A to B, two join A to C, one joins A to D, one joins B to D and one joins C to D. Right, the graph: four dots A, B, C, D, with two curved edges from A to B, two from A to C, and single edges A to D, B to D and C to D."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

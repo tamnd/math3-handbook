@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.32pt" height="103.02pt" viewBox="0 0 334.32 103.02">
 <!-- figure s9-urt-tap from figs/S9/s9-urt-tap.py, function tap; fig:urt-tap -->
-<metadata id="m3-figure">{"name": "s9-urt-tap", "source": "figs/S9/s9-urt-tap.py", "function": "tap", "labels": ["fig:urt-tap"], "sha256": "e88b9ff734b8089c670cfa37c7f7302d60fd05ae8889b8430e081572c5762ceb", "alt": "Four tanks side by side after 0, 1, 2 and 3 minutes, filled with 0, 4, 8 and 12 litres of water."}</metadata>
+<metadata id="m3-figure">{"name": "s9-urt-tap", "source": "figs/S9/s9-urt-tap.py", "function": "tap", "labels": ["fig:urt-tap"], "sha256": "f1b55c3defc510a2d701070b7cf35a4b1ebe1a23fd40492ce8d15fe33bb192c0", "alt": "Four tanks side by side after 0, 1, 2 and 3 minutes, filled with 0, 4, 8 and 12 litres of water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

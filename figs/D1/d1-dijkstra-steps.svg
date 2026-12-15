@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.72pt" height="191.7pt" viewBox="0 0 322.72 191.7">
 <!-- figure d1-dijkstra-steps from figs/D1/d1-dijkstra-steps.py, function dijkstra_steps; fig:dijkstra-steps -->
-<metadata id="m3-figure">{"name": "d1-dijkstra-steps", "source": "figs/D1/d1-dijkstra-steps.py", "function": "dijkstra_steps", "labels": ["fig:dijkstra-steps"], "sha256": "a76abfb12b06c2dd831b8941b500c43ec475b4e215f06c91572cc542c611341a", "alt": "Four copies of a graph with six vertices: s on the left, a and c on top, b and d below, t on the right, and nine edges with weights. In each copy the finished vertices are filled and each vertex has its distance. First s is finished, with a at 4 and b at 1. Then b, and a drops to 3. Then a and c, with c at 8, d at 10 and t at 14. At the end all are finished, t has 13, and thick edges s b, b a, a c, c d, d t form a tree."}</metadata>
+<metadata id="m3-figure">{"name": "d1-dijkstra-steps", "source": "figs/D1/d1-dijkstra-steps.py", "function": "dijkstra_steps", "labels": ["fig:dijkstra-steps"], "sha256": "2ba80dbe5590562ee48a676f43246a2a81c7175ccc9073046340abbf4a1f6425", "alt": "Four copies of a graph with six vertices: s on the left, a and c on top, b and d below, t on the right, and nine edges with weights. In each copy the finished vertices are filled and each vertex has its distance. First s is finished, with a at 4 and b at 1. Then b, and a drops to 3. Then a and c, with c at 8, d at 10 and t at 14. At the end all are finished, t has 13, and thick edges s b, b a, a c, c d, d t form a tree."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

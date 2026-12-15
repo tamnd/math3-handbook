@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.24pt" height="131.75pt" viewBox="0 0 363.24 131.75">
 <!-- figure d11-ogr-timetable from figs/D11/d11-ogr-timetable.py, function timetable; fig:ogr-timetable -->
-<metadata id="m3-figure">{"name": "d11-ogr-timetable", "source": "figs/D11/d11-ogr-timetable.py", "function": "timetable", "labels": ["fig:ogr-timetable"], "sha256": "362d4673a5b78a94750fe85f700aa70737a9f93003e2f21bd18712e1fc9dfa16", "alt": "Left: three teacher dots t1, t2, t3 in a top row and three class dots c1, c2, c3 in a bottom row, joined by eight edges in three colours: two edges from t1 to c1, one from t1 to c2, one each from t2 to c2 and c3, one from t3 to c1 and two from t3 to c3. Right: a table with a row for each of the periods 1, 2, 3 and a column for each teacher. Its cells name the class that the teacher meets in that period, or stay empty, and each row has the colour of its period."}</metadata>
+<metadata id="m3-figure">{"name": "d11-ogr-timetable", "source": "figs/D11/d11-ogr-timetable.py", "function": "timetable", "labels": ["fig:ogr-timetable"], "sha256": "e6a9b2d90ffb57d61eea9855b20b2c9da358f52378ec873f201063aa4412ac45", "alt": "Left: three teacher dots t1, t2, t3 in a top row and three class dots c1, c2, c3 in a bottom row, joined by eight edges in three colours: two edges from t1 to c1, one from t1 to c2, one each from t2 to c2 and c3, one from t3 to c1 and two from t3 to c3. Right: a table with a row for each of the periods 1, 2, 3 and a column for each teacher. Its cells name the class that the teacher meets in that period, or stay empty, and each row has the colour of its period."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

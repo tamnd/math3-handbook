@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.71pt" height="156.84pt" viewBox="0 0 285.71 156.84">
 <!-- figure s13-mid-outlier from figs/S13/s13-mid-outlier.py, function outlier; fig:mid-outlier -->
-<metadata id="m3-figure">{"name": "s13-mid-outlier", "source": "figs/S13/s13-mid-outlier.py", "function": "outlier", "labels": ["fig:mid-outlier"], "sha256": "b76bd24990856cac775b0a755aee9b686619cf576ad03aaaec0b4583f6a7c51b", "alt": "Two dot plots on scales from 0 to 50 minutes. Top: nine times from 6 to 10, with the mean and the median both at 8. Bottom: the same times, but the 10 is now 46, far to the right. The median is still at 8, and the mean has moved to 12."}</metadata>
+<metadata id="m3-figure">{"name": "s13-mid-outlier", "source": "figs/S13/s13-mid-outlier.py", "function": "outlier", "labels": ["fig:mid-outlier"], "sha256": "49e566e94cb88c80456a359a437d33adf79fc8cb692c8b1b7fef78420824ce19", "alt": "Two dot plots on scales from 0 to 50 minutes. Top: nine times from 6 to 10, with the mean and the median both at 8. Bottom: the same times, but the 10 is now 46, far to the right. The median is still at 8, and the mean has moved to 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

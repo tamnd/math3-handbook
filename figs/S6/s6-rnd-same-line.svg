@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.98pt" height="83.72pt" viewBox="0 0 297.98 83.72">
 <!-- figure s6-rnd-same-line from figs/S6/s6-rnd-same-line.py, function same_line; fig:rnd-same-line -->
-<metadata id="m3-figure">{"name": "s6-rnd-same-line", "source": "figs/S6/s6-rnd-same-line.py", "function": "same_line", "labels": ["fig:rnd-same-line"], "sha256": "d1fbb340e5d3d7036e63c49c26bbd8aabaca8d836c490d4afd0e288c5e1b562f", "alt": "Two number lines from 0 to 1. The top one is cut into tenths with a dot at 0.3. The bottom one is cut into hundredths with a dot at 0.30. A dashed line shows that the dots are at the same place."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rnd-same-line", "source": "figs/S6/s6-rnd-same-line.py", "function": "same_line", "labels": ["fig:rnd-same-line"], "sha256": "d110238a32d6b5801fda381f9502e0e905c8fb1baaf284b954f2910ccad80f4f", "alt": "Two number lines from 0 to 1. The top one is cut into tenths with a dot at 0.3. The bottom one is cut into hundredths with a dot at 0.30. A dashed line shows that the dots are at the same place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

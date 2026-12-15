@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.78pt" height="144.49pt" viewBox="0 0 374.78 144.49">
 <!-- figure s6-rep-third-zoom from figs/S6/s6-rep-third-zoom.py, function third_zoom; fig:rep-third-zoom -->
-<metadata id="m3-figure">{"name": "s6-rep-third-zoom", "source": "figs/S6/s6-rep-third-zoom.py", "function": "third_zoom", "labels": ["fig:rep-third-zoom"], "sha256": "b924e9c6ee5bbc08d972ec91860e13032248c2891c3c046e6fa16b13574ff3aa", "alt": "Three number lines. The first goes from 0 to 1 in tenths, the second from 0.3 to 0.4 in hundredths, and the third from 0.33 to 0.34 in thousandths. On each line the point one third is between two ticks."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rep-third-zoom", "source": "figs/S6/s6-rep-third-zoom.py", "function": "third_zoom", "labels": ["fig:rep-third-zoom"], "sha256": "bd16880da21b060ef8bdad00a835ace1230e92da535c237a52772481b1d2e023", "alt": "Three number lines. The first goes from 0 to 1 in tenths, the second from 0.3 to 0.4 in hundredths, and the third from 0.33 to 0.34 in thousandths. On each line the point one third is between two ticks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

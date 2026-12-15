@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.57pt" height="240.54pt" viewBox="0 0 240.57 240.54">
 <!-- figure f1-sieve-100 from figs/F1/f1-sieve-100.py, function sieve; fig:sieve-100 -->
-<metadata id="m3-figure">{"name": "f1-sieve-100", "source": "figs/F1/f1-sieve-100.py", "function": "sieve", "labels": ["fig:sieve-100"], "sha256": "8ef64a40cc2dd8d26c51f35f0e2b55a7dd0cc308751fcc3c4f8fb5a5f1b95e5e", "alt": "A ten by ten grid of the numbers 1 to 100. The 25 primes 2, 3, 5, 7, 11, ..., 97 are in colour. Each other number from 4 on has one grey stroke: a rising diagonal for the multiples of 2, a falling diagonal for the other multiples of 3, a horizontal stroke for the other multiples of 5, and a vertical stroke for 49, 77 and 91, the other multiples of 7."}</metadata>
+<metadata id="m3-figure">{"name": "f1-sieve-100", "source": "figs/F1/f1-sieve-100.py", "function": "sieve", "labels": ["fig:sieve-100"], "sha256": "ae51241bbccd7fd4e7c528af7ae0b86c4f4411cbe6a2f25682e0e9bebe2e22e7", "alt": "A ten by ten grid of the numbers 1 to 100. The 25 primes 2, 3, 5, 7, 11, ..., 97 are in colour. Each other number from 4 on has one grey stroke: a rising diagonal for the multiples of 2, a falling diagonal for the other multiples of 3, a horizontal stroke for the other multiples of 5, and a vertical stroke for 49, 77 and 91, the other multiples of 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

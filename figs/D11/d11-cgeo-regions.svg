@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="194.81pt" height="183.67pt" viewBox="0 0 194.81 183.67">
 <!-- figure d11-cgeo-regions from figs/D11/d11-cgeo-regions.py, function regions; fig:cgeo-regions -->
-<metadata id="m3-figure">{"name": "d11-cgeo-regions", "source": "figs/D11/d11-cgeo-regions.py", "function": "regions", "labels": ["fig:cgeo-regions"], "sha256": "70ab4a5f673bef63cc17092c8b40bc1df83a1f68b5c3af236b93d39a8ce08e1b", "alt": "Four long lines cross in six points inside a circle. Three small regions between the lines are shaded. The lines meet the circle in eight points, marked with dots."}</metadata>
+<metadata id="m3-figure">{"name": "d11-cgeo-regions", "source": "figs/D11/d11-cgeo-regions.py", "function": "regions", "labels": ["fig:cgeo-regions"], "sha256": "e4d555bc1067a8d7e3c4375a61d13fd4246a7befffcd7c499f308aeebb56b104", "alt": "Four long lines cross in six points inside a circle. Three small regions between the lines are shaded. The lines meet the circle in eight points, marked with dots."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 88 1.98 L 145 1.98 L 145 181.36 L 88 181.36 Z M 88 1.98 "/>

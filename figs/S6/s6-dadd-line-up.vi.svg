@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="257.03pt" height="119.54pt" viewBox="0 0 257.03 119.54">
 <!-- figure s6-dadd-line-up from figs/S6/s6-dadd-line-up.py, function line_up; fig:dadd-line-up -->
-<metadata id="m3-figure">{"name": "s6-dadd-line-up", "source": "figs/S6/s6-dadd-line-up.py", "function": "line_up", "labels": ["fig:dadd-line-up"], "sha256": "d05f3b08a432bc190e787b986be2fd78d0105959f3730a9ab3a7432ddfe68e5e", "alt": "Two ways to write 2.35 plus 1.4 in columns. In the first, the last digits are under each other and the sum is 2.49, which is wrong. In the second, the points are under each other, 1.4 is written as 1.40, and the sum is 3.75."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dadd-line-up", "source": "figs/S6/s6-dadd-line-up.py", "function": "line_up", "labels": ["fig:dadd-line-up"], "sha256": "e79e8340e15e194e8081ca54502510e1593755693f981842454ce6575e724b60", "alt": "Two ways to write 2.35 plus 1.4 in columns. In the first, the last digits are under each other and the sum is 2.49, which is wrong. In the second, the points are under each other, 1.4 is written as 1.40, and the sum is 3.75."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

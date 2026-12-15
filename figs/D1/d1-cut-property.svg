@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="135.29pt" height="103.65pt" viewBox="0 0 135.29 103.65">
 <!-- figure d1-cut-property from figs/D1/d1-cut-property.py, function cut_property; fig:cut-property -->
-<metadata id="m3-figure">{"name": "d1-cut-property", "source": "figs/D1/d1-cut-property.py", "function": "cut_property", "labels": ["fig:cut-property"], "sha256": "7d93f6da7e6fafbbe6d5ee7aa0e98fa3b0be13ab62a2830fc8dddb6837195f2a", "alt": "Seven dots a to g with eleven edges, each with a number from 1 to 11. A dashed frame surrounds c and f at the top right. The four edges that leave the frame are dark; the edge from a to c, with the number 7, is coloured. The other edges, some with smaller numbers, are light grey."}</metadata>
+<metadata id="m3-figure">{"name": "d1-cut-property", "source": "figs/D1/d1-cut-property.py", "function": "cut_property", "labels": ["fig:cut-property"], "sha256": "4f324c9110c2233c85453ea7840b7c331998d95ac57bea3700fae7fd13f4ed2a", "alt": "Seven dots a to g with eleven edges, each with a number from 1 to 11. A dashed frame surrounds c and f at the top right. The four edges that leave the frame are dark; the edge from a to c, with the number 7, is coloured. The other edges, some with smaller numbers, are light grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.5pt" height="212.47pt" viewBox="0 0 212.5 212.47">
 <!-- figure a1-av-circle from figs/A1/a1-av-circle.py, function av_circle; fig:av-circle -->
-<metadata id="m3-figure">{"name": "a1-av-circle", "source": "figs/A1/a1-av-circle.py", "function": "av_circle", "labels": ["fig:av-circle"], "sha256": "a8567c59f042ae56aa20eb7c3f6e051b3099ef0516a395e83306eaadc3d78d11", "alt": "A circle with arrows from points on it. Most arrows lean away from the radius; on two lines through the centre the arrows point straight along the radius."}</metadata>
+<metadata id="m3-figure">{"name": "a1-av-circle", "source": "figs/A1/a1-av-circle.py", "function": "av_circle", "labels": ["fig:av-circle"], "sha256": "889c2468a07e6e4f2eb23bd08c457ef580868d332c61f8484cb2c5585a4ef624", "alt": "A circle with arrows from points on it. Most arrows lean away from the radius; on two lines through the centre the arrows point straight along the radius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="265.92pt" height="153.15pt" viewBox="0 0 265.92 153.15">
 <!-- figure d1-bell-triangle from figs/D1/d1-bell-triangle.py, function bell; fig:ptn-bell-triangle -->
-<metadata id="m3-figure">{"name": "d1-bell-triangle", "source": "figs/D1/d1-bell-triangle.py", "function": "bell", "labels": ["fig:ptn-bell-triangle"], "sha256": "8e3d9ae56daeabd32d6f079733234fd74c8bbd181d31bef09e5b6df1d52e961d", "alt": "A triangle of numbers in rows 0 to 6. Row 0: 1. Row 1: 1, 2. Row 2: 2, 3, 5. Row 3: 5, 7, 10, 15. Row 4: 15, 20, 27, 37, 52. Row 5: 52, 67, 87, 114, 151, 203. Row 6: 203, 255, 322, 409, 523, 674, 877. The first column 1, 1, 2, 5, 15, 52, 203 is shaded: these are the Bell numbers. Arrows show that 37 is 27, to its left, plus 10, above 27."}</metadata>
+<metadata id="m3-figure">{"name": "d1-bell-triangle", "source": "figs/D1/d1-bell-triangle.py", "function": "bell", "labels": ["fig:ptn-bell-triangle"], "sha256": "bd54ec2884da1776ce86bc9493d2f057ea02274ddc1c98710d74ba83b775a8be", "alt": "A triangle of numbers in rows 0 to 6. Row 0: 1. Row 1: 1, 2. Row 2: 2, 3, 5. Row 3: 5, 7, 10, 15. Row 4: 15, 20, 27, 37, 52. Row 5: 52, 67, 87, 114, 151, 203. Row 6: 203, 255, 322, 409, 523, 674, 877. The first column 1, 1, 2, 5, 15, 52, 203 is shaded: these are the Bell numbers. Arrows show that 37 is 27, to its left, plus 10, above 27."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

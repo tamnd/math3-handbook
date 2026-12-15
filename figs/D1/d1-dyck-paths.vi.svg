@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="40.36pt" viewBox="0 0 301.87 40.36">
 <!-- figure d1-dyck-paths from figs/D1/d1-dyck-paths.py, function dyck_paths; fig:gf-dyck -->
-<metadata id="m3-figure">{"name": "d1-dyck-paths", "source": "figs/D1/d1-dyck-paths.py", "function": "dyck_paths", "labels": ["fig:gf-dyck"], "sha256": "5d067bd92d0f4b5b2bff3d315a0a0e83343aadc190a03ca765db93a4ba8570c3", "alt": "Five zigzag paths side by side. Each starts and ends on a base line, uses six steps up or down, and never goes below the base line. The words under them are UUUDDD, UUDUDD, UUDDUD, UDUUDD and UDUDUD."}</metadata>
+<metadata id="m3-figure">{"name": "d1-dyck-paths", "source": "figs/D1/d1-dyck-paths.py", "function": "dyck_paths", "labels": ["fig:gf-dyck"], "sha256": "3bbe5663afcd601a9b7fb21def2d602967a19020a3d741084189371ce4ab8aee", "alt": "Five zigzag paths side by side. Each starts and ends on a base line, uses six steps up or down, and never goes below the base line. The words under them are UUUDDD, UUDUDD, UUDDUD, UDUUDD and UDUDUD."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

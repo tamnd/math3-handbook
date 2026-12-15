@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.77pt" height="158.87pt" viewBox="0 0 301.77 158.87">
 <!-- figure a1-sum-of-lines from figs/A1/a1-sum-of-lines.py, function sum_of_lines; fig:sum-of-lines -->
-<metadata id="m3-figure">{"name": "a1-sum-of-lines", "source": "figs/A1/a1-sum-of-lines.py", "function": "sum_of_lines", "labels": ["fig:sum-of-lines"], "sha256": "34f28e10b8e3156f7ee9625e9e93751308482961f28362079c9cb7912871375c", "alt": "Two lines through the origin in space, U and W, drawn in colour, and the plane that holds both, light. An arrow u on U and an arrow w on W add to the arrow u + w in the plane."}</metadata>
+<metadata id="m3-figure">{"name": "a1-sum-of-lines", "source": "figs/A1/a1-sum-of-lines.py", "function": "sum_of_lines", "labels": ["fig:sum-of-lines"], "sha256": "6ca7066eda61c01f760bc75a25e5e4f0fc8691ca85876e6a87994c6d90951753", "alt": "Two lines through the origin in space, U and W, drawn in colour, and the plane that holds both, light. An arrow u on U and an arrow w on W add to the arrow u + w in the plane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

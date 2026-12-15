@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.3pt" height="157.97pt" viewBox="0 0 297.3 157.97">
 <!-- figure d1-partition-growth from figs/D1/d1-partition-growth.py, function growth; fig:gf-partition-growth -->
-<metadata id="m3-figure">{"name": "d1-partition-growth", "source": "figs/D1/d1-partition-growth.py", "function": "growth", "labels": ["fig:gf-partition-growth"], "sha256": "ea5d58accd697e33e28705da9ee75b7e1f421fae57022160e8f96c8e7baca82c", "alt": "A plot with n from 0 to 200 across and the powers of ten from 1 to 10 to the 12 up. Dots for log p(n) rise fast at first and then more slowly, like a square root. A smooth curve for the Hardy and Ramanujan estimate runs a little above the dots and meets them for large n."}</metadata>
+<metadata id="m3-figure">{"name": "d1-partition-growth", "source": "figs/D1/d1-partition-growth.py", "function": "growth", "labels": ["fig:gf-partition-growth"], "sha256": "636d7bf6cbad9eba213aad077d1cd01e8b6a67ceae311b2d845be438b8bfa2b9", "alt": "A plot with n from 0 to 200 across and the powers of ten from 1 to 10 to the 12 up. Dots for log p(n) rise fast at first and then more slowly, like a square root. A smooth curve for the Hardy and Ramanujan estimate runs a little above the dots and meets them for large n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.33pt" height="123.08pt" viewBox="0 0 357.33 123.08">
 <!-- figure s13-dph-widths from figs/S13/s13-dph-widths.py, function widths; fig:dph-widths -->
-<metadata id="m3-figure">{"name": "s13-dph-widths", "source": "figs/S13/s13-dph-widths.py", "function": "widths", "labels": ["fig:dph-widths"], "sha256": "af67820ea82048596875dc1adbc0e325a43213580a5423b8a242e49e16a35690", "alt": "Three histograms of the same 30 heights. (a) Intervals of 2 cm: many thin bars of heights 0 to 4 that go up and down. (b) Intervals of 5 cm: the bars rise to a peak at 150 to 155 cm and fall. (c) Intervals of 20 cm: three wide bars of 2, 22 and 6."}</metadata>
+<metadata id="m3-figure">{"name": "s13-dph-widths", "source": "figs/S13/s13-dph-widths.py", "function": "widths", "labels": ["fig:dph-widths"], "sha256": "cc19f5bd1b0589a2a82a817e6ba1fcef420ae564cc232627ca75a76a8b551b8d", "alt": "Three histograms of the same 30 heights. (a) Intervals of 2 cm: many thin bars of heights 0 to 4 that go up and down. (b) Intervals of 5 cm: the bars rise to a peak at 150 to 155 cm and fall. (c) Intervals of 20 cm: three wide bars of 2, 22 and 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

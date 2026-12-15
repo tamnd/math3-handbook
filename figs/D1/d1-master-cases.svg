@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.65pt" height="86.97pt" viewBox="0 0 376.65 86.97">
 <!-- figure d1-master-cases from figs/D1/d1-master-cases.py, function master_cases; fig:master-cases -->
-<metadata id="m3-figure">{"name": "d1-master-cases", "source": "figs/D1/d1-master-cases.py", "function": "master_cases", "labels": ["fig:master-cases"], "sha256": "b616862a8cdad319f535b73c2cd60b127b6359c7ea4dd5208ed52e5378ffe42a", "alt": "Three trees of dots, each with three levels, and bars to their right. Left: a binary tree, with the work n^2, n^2/2, n^2/4 on its levels; the bars get shorter downward. Middle: a binary tree with work n on each level; the bars are equal. Right: a tree with four children per vertex, 1, 4 and 16 dots, with work n, 2n, 4n; the bars get longer downward."}</metadata>
+<metadata id="m3-figure">{"name": "d1-master-cases", "source": "figs/D1/d1-master-cases.py", "function": "master_cases", "labels": ["fig:master-cases"], "sha256": "2a36daec4024bbb061978f386bd1277c39f00571d46b3551c52e0cdfb9ad74f2", "alt": "Three trees of dots, each with three levels, and bars to their right. Left: a binary tree, with the work n^2, n^2/2, n^2/4 on its levels; the bars get shorter downward. Middle: a binary tree with work n on each level; the bars are equal. Right: a tree with four children per vertex, 1, 4 and 16 dots, with work n, 2n, 4n; the bars get longer downward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

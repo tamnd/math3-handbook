@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.16pt" height="137.76pt" viewBox="0 0 297.16 137.76">
 <!-- figure s6-dpl-expanded from figs/S6/s6-dpl-expanded.py, function expanded; fig:dpl-expanded -->
-<metadata id="m3-figure">{"name": "s6-dpl-expanded", "source": "figs/S6/s6-dpl-expanded.py", "function": "expanded", "labels": ["fig:dpl-expanded"], "sha256": "78ca749354378d6f4247216a51b70a2cd45c7f834370de6ce9bc3169dc236a89", "alt": "A place value chart with ones, tenths, hundredths and thousandths. Rows hold 2, 0.3, 0.04 and 0.005, with plus signs, and the last row holds their sum 2.345."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dpl-expanded", "source": "figs/S6/s6-dpl-expanded.py", "function": "expanded", "labels": ["fig:dpl-expanded"], "sha256": "cd4b8ae65fb531ae59834ca71f74f8dda4db76fbaedd1ef010b32b2b49d9ee79", "alt": "A place value chart with ones, tenths, hundredths and thousandths. Rows hold 2, 0.3, 0.04 and 0.005, with plus signs, and the last row holds their sum 2.345."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

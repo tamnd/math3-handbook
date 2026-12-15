@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.23pt" height="171.17pt" viewBox="0 0 353.23 171.17">
 <!-- figure d11-cgeo-pick from figs/D11/d11-cgeo-pick.py, function pick; fig:cgeo-pick -->
-<metadata id="m3-figure">{"name": "d11-cgeo-pick", "source": "figs/D11/d11-cgeo-pick.py", "function": "pick", "labels": ["fig:cgeo-pick"], "sha256": "eb4b8861a91a0502aa4e91e496c07e66df03c8fcf59be35139f8905778dc6383", "alt": "Left: a polygon with nine corners on a square grid. Grid points inside it are filled dots and grid points on its boundary are hollow dots. Right: a triangle with corners on the grid inside a five by four rectangle; the three right triangles between the triangle and the rectangle are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "d11-cgeo-pick", "source": "figs/D11/d11-cgeo-pick.py", "function": "pick", "labels": ["fig:cgeo-pick"], "sha256": "381326f9123bd824f685c4f755e2eae6b8a0fe5e18a59d40421796672ba8edf8", "alt": "Left: a polygon with nine corners on a square grid. Grid points inside it are filled dots and grid points on its boundary are hollow dots. Right: a triangle with corners on the grid inside a five by four rectangle; the three right triangles between the triangle and the rectangle are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

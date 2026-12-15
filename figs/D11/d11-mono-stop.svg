@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.8pt" height="152.37pt" viewBox="0 0 370.8 152.37">
 <!-- figure d11-mono-stop from figs/D11/d11-mono-stop.py, function stop; fig:mono-stop -->
-<metadata id="m3-figure">{"name": "d11-mono-stop", "source": "figs/D11/d11-mono-stop.py", "function": "stop", "labels": ["fig:mono-stop"], "sha256": "e2b880adcbfd0158a4fcfac635e3c71b1dd1b6a4a5b7fa42b84cfae8a017008f", "alt": "A staircase of 22 steps going down from left to right. The horizontal axis counts the steps of the pentagon process from 0 to 21, the vertical axis shows the value of f, from 92 at step 0 down to 2 at step 21. A dashed line at height 0 is labelled floor."}</metadata>
+<metadata id="m3-figure">{"name": "d11-mono-stop", "source": "figs/D11/d11-mono-stop.py", "function": "stop", "labels": ["fig:mono-stop"], "sha256": "3041763ba81f2ad108313ce0548153e378716cd4410a362ec9fb132aedb4167a", "alt": "A staircase of 22 steps going down from left to right. The horizontal axis counts the steps of the pentagon process from 0 to 21, the vertical axis shows the value of f, from 92 at step 0 down to 2 at step 21. A dashed line at height 0 is labelled floor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

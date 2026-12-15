@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.27pt" height="169.55pt" viewBox="0 0 367.27 169.55">
 <!-- figure a1-shear-defective from figs/A1/a1-shear-defective.py, function shear_defective; fig:shear-defective -->
-<metadata id="m3-figure">{"name": "a1-shear-defective", "source": "figs/A1/a1-shear-defective.py", "function": "shear_defective", "labels": ["fig:shear-defective"], "sha256": "0daee50daca209c60edac5ab69c01c9801749a007d54c1e99568f860c041be52", "alt": "Two panels with arrows from points of a circle. Left: every arrow points straight out from the centre. Right: the arrows lean to the right above the centre and to the left below it, except at the two points on the horizontal axis."}</metadata>
+<metadata id="m3-figure">{"name": "a1-shear-defective", "source": "figs/A1/a1-shear-defective.py", "function": "shear_defective", "labels": ["fig:shear-defective"], "sha256": "7607efa9e50dd5f0eb8098dd2f28a07e0140b52ecfe418a3872e8ad319f784f8", "alt": "Two panels with arrows from points of a circle. Left: every arrow points straight out from the centre. Right: the arrows lean to the right above the centre and to the left below it, except at the two points on the horizontal axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
