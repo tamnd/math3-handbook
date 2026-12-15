@@ -77,7 +77,7 @@ The test needs a fixed law. Sometimes the parameters of $F$, such as the mean an
 
 A number such as $D_n$ says how far a sample is from a law, but not in which way. A picture shows it. Sort the sample, $x_{(1)} \le \dots \le x_{(n)}$, and plot the points
 $$ \Big( F^{-1}\Big( \frac{k - \frac12}{n} \Big), \ x_{(k)} \Big) , \qquad k = 1, \dots, n . $$
-The $k$-th smallest of $n$ values should be near the quantile of the order $\frac{k - 1/2}{n}$, so for a sample from $F$ the points lie near the line $y = x$. This is the quantile-quantile plot, or Q-Q plot. The shape of a departure tells its kind. A convex curve, above the line at both ends, means a long right tail and a short left tail. The law is skewed to the right. An S-shaped curve means tails that are too heavy or too light on both sides. A line with another slope means a wrong scale.
+The $k$-th smallest of $n$ values should be near the quantile of the order $\frac{k - 1/2}{n}$, so for a sample from $F$ the points lie near the line $y = x$. This is the quantile-quantile plot, or Q-Q plot (@fig:qq-plot). The shape of a departure tells its kind. A convex curve, above the line at both ends, means a long right tail and a short left tail. The law is skewed to the right. An S-shaped curve means tails that are too heavy or too light on both sides. A line with another slope means a wrong scale.
 
 ::: figure fig:qq-plot {fig=p1-qq-plot width=0.9}
 Quantile-quantile plots against $\mathcal N(0, 1)$, with the line $y = x$ (dashed). (a) 200 Box-Muller samples: the points follow the line. (b) 200 samples $E - 1$ with $E \sim \operatorname{Exp}(1)$, of the mean 0 and the variance 1. The left end stays above $-1$, and the right end rises far above the line, the sign of a long right tail.
