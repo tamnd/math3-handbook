@@ -1,0 +1,5 @@
+# The labels of figs/P1/p1-mgf-curves.py in Vietnamese.
+'$\text{normal}$': '$\text{chuẩn}$'
+'$\text{uniform}$': '$\text{đều}$'
+'(a)~mean 0, variance 1': '(a)~kỳ vọng 0, phương sai 1'
+'(b)~$\operatorname{Exp}(1)$ and $\operatorname{Gamma}(2, 1)$': '(b)~$\operatorname{Exp}(1)$ và $\operatorname{Gamma}(2, 1)$'
