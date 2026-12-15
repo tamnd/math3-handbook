@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.55pt" height="164.97pt" viewBox="0 0 242.55 164.97">
 <!-- figure s10-gcl-squares from figs/S10/s10-gcl-squares.py, function squares; fig:gcl-squares -->
-<metadata id="m3-figure">{"name": "s10-gcl-squares", "source": "figs/S10/s10-gcl-squares.py", "function": "squares", "labels": ["fig:gcl-squares"], "sha256": "e3b6499738b5bceefe0e0bdbd0fc3ee8bcf9f6bafb2f9f1b59c53d15b102135c", "alt": "A rectangle of 18 by 12 small squares. A square of side 12 is cut off on the left. The strip of 6 by 12 that is left splits into two squares of side 6, one above the other. The squares are shaded in turn and marked 12, 6 and 6."}</metadata>
+<metadata id="m3-figure">{"name": "s10-gcl-squares", "source": "figs/S10/s10-gcl-squares.py", "function": "squares", "labels": ["fig:gcl-squares"], "sha256": "d9b683e06a11c20e0101afbfc27281d9f6c99b092e28697fbd4a94149017a37f", "alt": "A rectangle of 18 by 12 small squares. A square of side 12 is cut off on the left. The strip of 6 by 12 that is left splits into two squares of side 6, one above the other. The squares are shaded in turn and marked 12, 6 and 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

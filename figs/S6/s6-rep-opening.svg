@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="121.27pt" height="198.95pt" viewBox="0 0 121.27 198.95">
 <!-- figure s6-rep-opening from figs/S6/s6-rep-opening.py, function opening; fig:rep-opening -->
-<metadata id="m3-figure">{"name": "s6-rep-opening", "source": "figs/S6/s6-rep-opening.py", "function": "opening", "labels": ["fig:rep-opening"], "sha256": "d3b60b0ff8e88ce7edc45074f7a24fec1972805e683f42c24c0da173fe54cf4b", "alt": "The long division of 1.0000 by 3. The quotient is 0.3333. After each step the remainder is 1 again."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rep-opening", "source": "figs/S6/s6-rep-opening.py", "function": "opening", "labels": ["fig:rep-opening"], "sha256": "b58b2d2fe5fc6f9f679b7d37bdc3cd0abd78f62ee05aa1a0a5caaac321830aaa", "alt": "The long division of 1.0000 by 3. The quotient is 0.3333. After each step the remainder is 1 again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

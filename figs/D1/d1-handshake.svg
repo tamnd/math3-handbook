@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="182.26pt" height="117.56pt" viewBox="0 0 182.26 117.56">
 <!-- figure d1-handshake from figs/D1/d1-handshake.py, function handshake; fig:handshake -->
-<metadata id="m3-figure">{"name": "d1-handshake", "source": "figs/D1/d1-handshake.py", "function": "handshake", "labels": ["fig:handshake"], "sha256": "678698bf9631e6afaad9822479e0122d999ea5e0475853d209216f3a2f465218", "alt": "A graph with six dots and seven edges. Next to each dot is its degree: 2, 3, 2, 2, 4 and 1. Each edge has a short thick coloured piece at each of its two ends. The two dots of odd degree, 3 and 1, are hollow."}</metadata>
+<metadata id="m3-figure">{"name": "d1-handshake", "source": "figs/D1/d1-handshake.py", "function": "handshake", "labels": ["fig:handshake"], "sha256": "72b7f24e9f766bc4864d262f274f581cda88fd15c1b03e3237220e5b9bcce1c2", "alt": "A graph with six dots and seven edges. Next to each dot is its degree: 2, 3, 2, 2, 4 and 1. Each edge has a short thick coloured piece at each of its two ends. The two dots of odd degree, 3 and 1, are hollow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

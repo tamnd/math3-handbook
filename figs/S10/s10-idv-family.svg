@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.22pt" height="140.34pt" viewBox="0 0 284.22 140.34">
 <!-- figure s10-idv-family from figs/S10/s10-idv-family.py, function family; fig:idv-family -->
-<metadata id="m3-figure">{"name": "s10-idv-family", "source": "figs/S10/s10-idv-family.py", "function": "family", "labels": ["fig:idv-family"], "sha256": "14ba5ef058cb27685ccdbb10a853b563026ee872668aaf99ce21dd751b6e6f1b", "alt": "A triangle with the number -12 at the top corner and the numbers -4 and 3 at the bottom corners. Beside it three facts: -4 times 3 is -12, -12 divided by 3 is -4, and -12 divided by -4 is 3."}</metadata>
+<metadata id="m3-figure">{"name": "s10-idv-family", "source": "figs/S10/s10-idv-family.py", "function": "family", "labels": ["fig:idv-family"], "sha256": "0817d5a10f3f8492a6dae01441d80132bfd7c2d597f398725ed611e3f1b70792", "alt": "A triangle with the number -12 at the top corner and the numbers -4 and 3 at the bottom corners. Beside it three facts: -4 times 3 is -12, -12 divided by 3 is -4, and -12 divided by -4 is 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

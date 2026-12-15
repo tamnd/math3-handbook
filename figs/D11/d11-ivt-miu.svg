@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.76pt" height="158.33pt" viewBox="0 0 289.76 158.33">
 <!-- figure d11-ivt-miu from figs/D11/d11-ivt-miu.py, function miu; fig:ivt-miu -->
-<metadata id="m3-figure">{"name": "d11-ivt-miu", "source": "figs/D11/d11-ivt-miu.py", "function": "miu", "labels": ["fig:ivt-miu"], "sha256": "cce0b30eac68217c84f7a1dfe1b987975b5401635edb467f9ff99fe5437a9c02", "alt": "A tree with four levels. MI at the top has the children MIU and MII. MIU has the child MIUIU; MII has the children MIIU and MIIII. On the last level MIUIU has the child MIUIUIUIU, MIIU has MIIUIIU, and MIIII has MIIIIU, MIIIIIIII, MUI and MIU. Under each string is its count of I modulo 3, always 1 or 2, never 0."}</metadata>
+<metadata id="m3-figure">{"name": "d11-ivt-miu", "source": "figs/D11/d11-ivt-miu.py", "function": "miu", "labels": ["fig:ivt-miu"], "sha256": "7e29b893c938ee93b11b389da8379e2e31a80a97fa4e91988dbf42d462859246", "alt": "A tree with four levels. MI at the top has the children MIU and MII. MIU has the child MIUIU; MII has the children MIIU and MIIII. On the last level MIUIU has the child MIUIUIUIU, MIIU has MIIUIIU, and MIIII has MIIIIU, MIIIIIIII, MUI and MIU. Under each string is its count of I modulo 3, always 1 or 2, never 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

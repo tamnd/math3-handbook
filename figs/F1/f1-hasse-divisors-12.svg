@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="127.1pt" height="178.59pt" viewBox="0 0 127.1 178.59">
 <!-- figure f1-hasse-divisors-12 from figs/F1/f1-hasse-divisors-12.py, function hasse; fig:hasse-divisors-12 -->
-<metadata id="m3-figure">{"name": "f1-hasse-divisors-12", "source": "figs/F1/f1-hasse-divisors-12.py", "function": "hasse", "labels": ["fig:hasse-divisors-12"], "sha256": "09caee3260c066096cde79276f4d86a2a1ccae947576a7cda235032a836d21d4", "alt": "Six dots in four levels. At the bottom 1; above it 2 and 3; above those 4 and 6; at the top 12. Lines join 1 to 2 and 3, 2 to 4 and 6, 3 to 6, and 4 and 6 to 12."}</metadata>
+<metadata id="m3-figure">{"name": "f1-hasse-divisors-12", "source": "figs/F1/f1-hasse-divisors-12.py", "function": "hasse", "labels": ["fig:hasse-divisors-12"], "sha256": "50e85b7a55fd296975600f11bcb23e13540a79b904df64bf9b2d4d380eb36862", "alt": "Six dots in four levels. At the bottom 1; above it 2 and 3; above those 4 and 6; at the top 12. Lines join 1 to 2 and 3, 2 to 4 and 6, 3 to 6, and 4 and 6 to 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

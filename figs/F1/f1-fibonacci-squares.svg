@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.07pt" height="132.3pt" viewBox="0 0 212.07 132.3">
 <!-- figure f1-fibonacci-squares from figs/F1/f1-fibonacci-squares.py, function squares; fig:fibonacci-squares -->
-<metadata id="m3-figure">{"name": "f1-fibonacci-squares", "source": "figs/F1/f1-fibonacci-squares.py", "function": "squares", "labels": ["fig:fibonacci-squares"], "sha256": "49eafeb32e103f687e1c416d5d543d44e24feef19437a9086da9fb795df160d0", "alt": "A rectangle 13 units wide and 8 units high, cut into squares with sides 1, 1, 2, 3, 5 and 8. The two squares of side 1 sit near the middle, and the larger squares wind around them; each square carries its side."}</metadata>
+<metadata id="m3-figure">{"name": "f1-fibonacci-squares", "source": "figs/F1/f1-fibonacci-squares.py", "function": "squares", "labels": ["fig:fibonacci-squares"], "sha256": "43094ef7b48fa84277cf0ee3ba92898e27b286f12ebd65859d92ce9f0dbd0fc8", "alt": "A rectangle 13 units wide and 8 units high, cut into squares with sides 1, 1, 2, 3, 5 and 8. The two squares of side 1 sit near the middle, and the larger squares wind around them; each square carries its side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

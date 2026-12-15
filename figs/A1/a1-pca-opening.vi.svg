@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.7pt" height="158.07pt" viewBox="0 0 321.7 158.07">
 <!-- figure a1-pca-opening from figs/A1/a1-pca-opening.py, function opening; fig:pca-opening -->
-<metadata id="m3-figure">{"name": "a1-pca-opening", "source": "figs/A1/a1-pca-opening.py", "function": "opening", "labels": ["fig:pca-opening"], "sha256": "e092016149c3153d77c94f06447f2d9d0b32f82df1185f41db919e88fcdab924", "alt": "A cloud of 150 points with the petal length from 1 to 7 cm across and the sepal length from 4.3 to 7.9 cm up. A small group sits at the lower left and a longer band runs up to the right. From the mean point a long coloured arrow points up the band, and a short black arrow points across it. A thin ellipse surrounds most points."}</metadata>
+<metadata id="m3-figure">{"name": "a1-pca-opening", "source": "figs/A1/a1-pca-opening.py", "function": "opening", "labels": ["fig:pca-opening"], "sha256": "7a173cb22dfebbe47b63ae409d83a9611f9538316d3621a4c1c0f03d6f529f07", "alt": "A cloud of 150 points with the petal length from 1 to 7 cm across and the sepal length from 4.3 to 7.9 cm up. A small group sits at the lower left and a longer band runs up to the right. From the mean point a long coloured arrow points up the band, and a short black arrow points across it. A thin ellipse surrounds most points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

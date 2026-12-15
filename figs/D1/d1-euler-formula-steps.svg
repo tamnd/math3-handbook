@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="389.52pt" height="123.97pt" viewBox="0 0 389.52 123.97">
 <!-- figure d1-euler-formula-steps from figs/D1/d1-euler-formula-steps.py, function euler_steps; fig:euler-formula-steps -->
-<metadata id="m3-figure">{"name": "d1-euler-formula-steps", "source": "figs/D1/d1-euler-formula-steps.py", "function": "euler_steps", "labels": ["fig:euler-formula-steps"], "sha256": "9238124863d7042fda312dbab47e08d302f61b56dc0842acd84d49f01321ad6c", "alt": "Three panels. (a) A plane graph with 6 vertices and 8 edges: a square, a roof triangle, a diagonal of the square drawn dashed, and a pendant edge; the two triangles on the sides of the dashed diagonal are shaded differently. (b) The same drawing without the diagonal: the square is now one face. (c) A tree with 6 vertices whose leaf edge at the top right is dashed."}</metadata>
+<metadata id="m3-figure">{"name": "d1-euler-formula-steps", "source": "figs/D1/d1-euler-formula-steps.py", "function": "euler_steps", "labels": ["fig:euler-formula-steps"], "sha256": "d1d56659936f9134086ff11c5255785cd0adb0ea35c1c083ac375a66bd99f319", "alt": "Three panels. (a) A plane graph with 6 vertices and 8 edges: a square, a roof triangle, a diagonal of the square drawn dashed, and a pendant edge; the two triangles on the sides of the dashed diagonal are shaded differently. (b) The same drawing without the diagonal: the square is now one face. (c) A tree with 6 vertices whose leaf edge at the top right is dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216pt" height="134.72pt" viewBox="0 0 216 134.72">
 <!-- figure f1-crt-grid from figs/F1/f1-crt-grid.py, function grid; fig:crt-grid -->
-<metadata id="m3-figure">{"name": "f1-crt-grid", "source": "figs/F1/f1-crt-grid.py", "function": "grid", "labels": ["fig:crt-grid"], "sha256": "8d010e0a9a4c0dcb35cdeba80e8862864f5eb6dc1b17ffe5920af90ab0045cbe", "alt": "A grid with 3 rows, labelled 0, 1, 2 for the remainder mod 3, and 5 columns, labelled 0 to 4 for the remainder mod 5. The cells hold the numbers 0 to 14, each once: row 0 reads 0, 6, 12, 3, 9; row 1 reads 10, 1, 7, 13, 4; row 2 reads 5, 11, 2, 8, 14. The cell of 8, in row 2 and column 3, is in colour, and grey arrows join 0 to 1 and 1 to 2 diagonally."}</metadata>
+<metadata id="m3-figure">{"name": "f1-crt-grid", "source": "figs/F1/f1-crt-grid.py", "function": "grid", "labels": ["fig:crt-grid"], "sha256": "571d1c9633046c5042b665c291d9cfaa6787b889f68736929703086fb1fe216e", "alt": "A grid with 3 rows, labelled 0, 1, 2 for the remainder mod 3, and 5 columns, labelled 0 to 4 for the remainder mod 5. The cells hold the numbers 0 to 14, each once: row 0 reads 0, 6, 12, 3, 9; row 1 reads 10, 1, 7, 13, 4; row 2 reads 5, 11, 2, 8, 14. The cell of 8, in row 2 and column 3, is in colour, and grey arrows join 0 to 1 and 1 to 2 diagonally."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

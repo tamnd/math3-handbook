@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.63pt" height="105.81pt" viewBox="0 0 377.63 105.81">
 <!-- figure s9-scl-bar from figs/S9/s9-scl-bar.py, function bar; fig:scl-bar -->
-<metadata id="m3-figure">{"name": "s9-scl-bar", "source": "figs/S9/s9-scl-bar.py", "function": "bar", "labels": ["fig:scl-bar"], "sha256": "3073d760bef786c5316e78423f1d48872a974b51d870df7153f9b10a9b32b69c", "alt": "A scale bar with marks 0, 500 m, 1 km, 1.5 km and 2 km, each 2 cm apart. Above it a strip of paper from 0 to 6.4 cm. The end of the strip points to 1.6 km on the bar."}</metadata>
+<metadata id="m3-figure">{"name": "s9-scl-bar", "source": "figs/S9/s9-scl-bar.py", "function": "bar", "labels": ["fig:scl-bar"], "sha256": "85b2b804af98a50a5aaeda694355745f453869a9833cc88016f4ce3ba011f9c3", "alt": "A scale bar with marks 0, 500 m, 1 km, 1.5 km and 2 km, each 2 cm apart. Above it a strip of paper from 0 to 6.4 cm. The end of the strip points to 1.6 km on the bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.09pt" height="151.36pt" viewBox="0 0 212.09 151.36">
 <!-- figure s10-gcl-divisors from figs/S10/s10-gcl-divisors.py, function divisors; fig:gcl-divisors -->
-<metadata id="m3-figure">{"name": "s10-gcl-divisors", "source": "figs/S10/s10-gcl-divisors.py", "function": "divisors", "labels": ["fig:gcl-divisors"], "sha256": "87cbea1931c4cf32525011e40de9965b7b156264fd56638850fb842e7653a20a", "alt": "Two overlapping circles. The left circle is marked divisors of 12, and the right circle divisors of 18. The overlap holds 1, 2, 3 and 6. The left part alone holds 4 and 12. The right part alone holds 9 and 18."}</metadata>
+<metadata id="m3-figure">{"name": "s10-gcl-divisors", "source": "figs/S10/s10-gcl-divisors.py", "function": "divisors", "labels": ["fig:gcl-divisors"], "sha256": "6500756543b3a1d33368a09787c689cbb64c38c3c4a2df6e174f9c8017183f6c", "alt": "Two overlapping circles. The left circle is marked divisors of 12, and the right circle divisors of 18. The overlap holds 1, 2, 3 and 6. The left part alone holds 4 and 12. The right part alone holds 9 and 18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

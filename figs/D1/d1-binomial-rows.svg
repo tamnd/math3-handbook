@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.36pt" height="136.42pt" viewBox="0 0 372.36 136.42">
 <!-- figure d1-binomial-rows from figs/D1/d1-binomial-rows.py, function rows; fig:binomial-rows -->
-<metadata id="m3-figure">{"name": "d1-binomial-rows", "source": "figs/D1/d1-binomial-rows.py", "function": "rows", "labels": ["fig:binomial-rows"], "sha256": "3cefef382ea0eb6ffca1b9c43532157859fcbcd166a100415b229922389f8c66", "alt": "Two panels of curves. (a) Three peaked curves over the interval from 0 to 1, for rows 10, 40 and 160, all with the peak at one half; the curve for row 10 is the lowest and widest, with a peak near 0.25, and the curve for row 160 is the highest and narrowest. (b) After shifting and scaling, the three rows nearly lie on one dashed bell curve over t from minus 3 to 3, with peak about 0.4."}</metadata>
+<metadata id="m3-figure">{"name": "d1-binomial-rows", "source": "figs/D1/d1-binomial-rows.py", "function": "rows", "labels": ["fig:binomial-rows"], "sha256": "72dd876757cc5f10524859847836138d2923b331d6e1cea19aa7fc21276d8868", "alt": "Two panels of curves. (a) Three peaked curves over the interval from 0 to 1, for rows 10, 40 and 160, all with the peak at one half; the curve for row 10 is the lowest and widest, with a peak near 0.25, and the curve for row 160 is the highest and narrowest. (b) After shifting and scaling, the three rows nearly lie on one dashed bell curve over t from minus 3 to 3, with peak about 0.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

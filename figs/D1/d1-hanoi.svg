@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="89.75pt" viewBox="0 0 302.16 89.75">
 <!-- figure d1-hanoi from figs/D1/d1-hanoi.py, function hanoi; fig:rec-hanoi -->
-<metadata id="m3-figure">{"name": "d1-hanoi", "source": "figs/D1/d1-hanoi.py", "function": "hanoi", "labels": ["fig:rec-hanoi"], "sha256": "9cf5f061def6d62b094d063b9efc45379d7e027a45e378ee928c92cf0ceba8e0", "alt": "Eight small panels in two rows of four. Each shows three pegs on a base. The first panel has three discs on the left peg; the next seven show the pegs after moves 1 to 7, and the last has the tower on the right peg."}</metadata>
+<metadata id="m3-figure">{"name": "d1-hanoi", "source": "figs/D1/d1-hanoi.py", "function": "hanoi", "labels": ["fig:rec-hanoi"], "sha256": "5b0941f48a9822e2dc947b935963093ab48f301c3263e407f1c54225d1107847", "alt": "Eight small panels in two rows of four. Each shows three pegs on a base. The first panel has three discs on the left peg; the next seven show the pegs after moves 1 to 7, and the last has the tower on the right peg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

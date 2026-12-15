@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="114.89pt" viewBox="0 0 378.07 114.89">
 <!-- figure a1-elementary-matrices from figs/A1/a1-elementary-matrices.py, function elementary; fig:elementary-matrices -->
-<metadata id="m3-figure">{"name": "a1-elementary-matrices", "source": "figs/A1/a1-elementary-matrices.py", "function": "elementary", "labels": ["fig:elementary-matrices"], "sha256": "7628e1c7dbcae1f48460d802073f6a9212681390a7e11520cd45de491e2c24d3"}</metadata>
+<metadata id="m3-figure">{"name": "a1-elementary-matrices", "source": "figs/A1/a1-elementary-matrices.py", "function": "elementary", "labels": ["fig:elementary-matrices"], "sha256": "995f02c69321ea942a492853c4575197ca51b666f4f5281e13f9af53e0c087e7"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

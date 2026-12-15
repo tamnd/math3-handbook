@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.48pt" height="103.91pt" viewBox="0 0 369.48 103.91">
 <!-- figure s10-imu-running from figs/S10/s10-imu-running.py, function running; fig:imu-running -->
-<metadata id="m3-figure">{"name": "s10-imu-running", "source": "figs/S10/s10-imu-running.py", "function": "running", "labels": ["fig:imu-running"], "sha256": "5e3883c266592905e9689b0dcd61811f788cd3c8fb17cb114badfa6720428274", "alt": "A top row of four boxes with the factors -2, 3, -1 and -4. Under each, a box with the product so far: -2, -6, 6 and -24. Arrows go from each product to the next. The boxes with negative numbers are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "s10-imu-running", "source": "figs/S10/s10-imu-running.py", "function": "running", "labels": ["fig:imu-running"], "sha256": "907c284a1bebfc4dd54ad5f4551c07273c50f3409b4eb687c7709b76cb15b511", "alt": "A top row of four boxes with the factors -2, 3, -1 and -4. Under each, a box with the product so far: -2, -6, 6 and -24. Arrows go from each product to the next. The boxes with negative numbers are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

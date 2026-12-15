@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.66pt" height="153.08pt" viewBox="0 0 375.66 153.08">
 <!-- figure a1-roundoff from figs/A1/a1-roundoff.py; fig:roundoff -->
-<metadata id="m3-figure">{"name": "a1-roundoff", "source": "figs/A1/a1-roundoff.py", "function": "", "labels": ["fig:roundoff"], "sha256": "d7eb9c571f8d479b34c0eae66881cf2ce30aa975f6393acdbdf06a363e62c596"}</metadata>
+<metadata id="m3-figure">{"name": "a1-roundoff", "source": "figs/A1/a1-roundoff.py", "function": "", "labels": ["fig:roundoff"], "sha256": "c84d05e2657c9394c5c711ba2044efaf6a2d10634a1f962b0e6744489b4073e8"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

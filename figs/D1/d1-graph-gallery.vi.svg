@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.5pt" height="210.68pt" viewBox="0 0 379.5 210.68">
 <!-- figure d1-graph-gallery from figs/D1/d1-graph-gallery.py, function gallery; fig:graph-gallery -->
-<metadata id="m3-figure">{"name": "d1-graph-gallery", "source": "figs/D1/d1-graph-gallery.py", "function": "gallery", "labels": ["fig:graph-gallery"], "sha256": "c0c6ffd58eec6de28391d900478e4685d77faa668793b10ffc0ddc18c161122f", "alt": "Six small graphs in two rows of three. K_5: five dots on a circle with all ten edges. C_6: six dots on a circle joined in a ring. P_4: four dots in a row joined one to the next. K_{3,3}: three dots above three dots, each upper dot joined to each lower dot. Q_3: the eight corners and twelve edges of a cube. The Petersen graph: an outer pentagon, an inner five-pointed star, and five spokes between them."}</metadata>
+<metadata id="m3-figure">{"name": "d1-graph-gallery", "source": "figs/D1/d1-graph-gallery.py", "function": "gallery", "labels": ["fig:graph-gallery"], "sha256": "4580b58294d512fa90dee784a5c72f95f8d92d66eb2ae70c0126900fc05d6952", "alt": "Six small graphs in two rows of three. K_5: five dots on a circle with all ten edges. C_6: six dots on a circle joined in a ring. P_4: four dots in a row joined one to the next. K_{3,3}: three dots above three dots, each upper dot joined to each lower dot. Q_3: the eight corners and twelve edges of a cube. The Petersen graph: an outer pentagon, an inner five-pointed star, and five spokes between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.42pt" height="86.53pt" viewBox="0 0 361.42 86.53">
 <!-- figure s9-eqr-gcf from figs/S9/s9-eqr-gcf.py, function gcf; fig:eqr-gcf -->
-<metadata id="m3-figure">{"name": "s9-eqr-gcf", "source": "figs/S9/s9-eqr-gcf.py", "function": "gcf", "labels": ["fig:eqr-gcf"], "sha256": "434bf758a01939431bbf943c66e9462446ff2fc0d9a3818ca764a4fae62197b0", "alt": "A bar of 12 small units and a bar of 18 small units, each cut into big boxes of 6 units: 2 boxes and 3 boxes."}</metadata>
+<metadata id="m3-figure">{"name": "s9-eqr-gcf", "source": "figs/S9/s9-eqr-gcf.py", "function": "gcf", "labels": ["fig:eqr-gcf"], "sha256": "bd25f9b86491a9c91ac05392c9d3b675181dbd69f5dbcdbb7a3d319e9fb4416e", "alt": "A bar of 12 small units and a bar of 18 small units, each cut into big boxes of 6 units: 2 boxes and 3 boxes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

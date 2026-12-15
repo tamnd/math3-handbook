@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.6pt" height="53.46pt" viewBox="0 0 377.6 53.46">
 <!-- figure f1-contrapositive-arrows from figs/F1/f1-contrapositive-arrows.py, function contra; fig:pf-contrapositive -->
-<metadata id="m3-figure">{"name": "f1-contrapositive-arrows", "source": "figs/F1/f1-contrapositive-arrows.py", "function": "contra", "labels": ["fig:pf-contrapositive"], "sha256": "87456cb6b7368c51e6195fcb05f9f9151195916638336160b1de73aab4834c1b", "alt": "Two rows of the numbers 0 to 9 with n squared written below each. (a) The numbers whose square is even are framed, and the frames are exactly the even numbers, labelled n squared even implies n even. (b) The odd numbers are framed, and their squares 1, 9, 25, 49, 81 are odd, labelled n odd implies n squared odd."}</metadata>
+<metadata id="m3-figure">{"name": "f1-contrapositive-arrows", "source": "figs/F1/f1-contrapositive-arrows.py", "function": "contra", "labels": ["fig:pf-contrapositive"], "sha256": "e996806554df1878799dbdb9241e8e73fffb870ec36f95b4b099e418f0b044dd", "alt": "Two rows of the numbers 0 to 9 with n squared written below each. (a) The numbers whose square is even are framed, and the frames are exactly the even numbers, labelled n squared even implies n even. (b) The odd numbers are framed, and their squares 1, 9, 25, 49, 81 are odd, labelled n odd implies n squared odd."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

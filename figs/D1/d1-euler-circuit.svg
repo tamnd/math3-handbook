@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.83pt" height="118.78pt" viewBox="0 0 361.83 118.78">
 <!-- figure d1-euler-circuit from figs/D1/d1-euler-circuit.py, function euler; fig:euler-circuit -->
-<metadata id="m3-figure">{"name": "d1-euler-circuit", "source": "figs/D1/d1-euler-circuit.py", "function": "euler", "labels": ["fig:euler-circuit"], "sha256": "8402935cb2478cd2fd7beccfd6b3792f3824d1cb9867a83a3684adf2b1168016", "alt": "Three copies of the complete graph on five dots 0 to 4 at the corners of a pentagon. Left: six edges in colour, numbered 1 to 6 along the closed trail 0, 1, 2, 0, 3, 4, 0. Middle: the other four edges in thick black, numbered 1 to 4 along 1, 3, 2, 4, 1. Right: all ten edges numbered 1 to 10 along the circuit 0, 1, 3, 2, 4, 1, 2, 0, 3, 4, 0."}</metadata>
+<metadata id="m3-figure">{"name": "d1-euler-circuit", "source": "figs/D1/d1-euler-circuit.py", "function": "euler", "labels": ["fig:euler-circuit"], "sha256": "50e9f7f236cc97e86cfd5533b06148d7ae9c79bc2b8d3e507be6f41471e81644", "alt": "Three copies of the complete graph on five dots 0 to 4 at the corners of a pentagon. Left: six edges in colour, numbered 1 to 6 along the closed trail 0, 1, 2, 0, 3, 4, 0. Middle: the other four edges in thick black, numbered 1 to 4 along 1, 3, 2, 4, 1. Right: all ten edges numbered 1 to 10 along the circuit 0, 1, 3, 2, 4, 1, 2, 0, 3, 4, 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.1pt" height="141.91pt" viewBox="0 0 280.1 141.91">
 <!-- figure a1-pagerank-web from figs/A1/a1-pagerank-web.py, function pagerank_web; fig:pagerank-web -->
-<metadata id="m3-figure">{"name": "a1-pagerank-web", "source": "figs/A1/a1-pagerank-web.py", "function": "pagerank_web", "labels": ["fig:pagerank-web"], "sha256": "52b8617aa868c7c5dc08e9d1378d87d06462848472c81f5dbf22b910fd3e737a", "alt": "Eight discs of different sizes joined by arrows. Four discs on the left link to each other and one arrow leads to a group of four on the right, where the largest disc, page 5, exchanges links with three others."}</metadata>
+<metadata id="m3-figure">{"name": "a1-pagerank-web", "source": "figs/A1/a1-pagerank-web.py", "function": "pagerank_web", "labels": ["fig:pagerank-web"], "sha256": "b4d2beb97f549f30bda122aeba8e66333f987059db1fa8cdfdb24f4cbd940a55", "alt": "Eight discs of different sizes joined by arrows. Four discs on the left link to each other and one arrow leads to a group of four on the right, where the largest disc, page 5, exchanges links with three others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.58pt" height="92.77pt" viewBox="0 0 379.58 92.77">
 <!-- figure a1-eigen-gallery from figs/A1/a1-eigen-gallery.py, function gallery; fig:eigen-gallery -->
-<metadata id="m3-figure">{"name": "a1-eigen-gallery", "source": "figs/A1/a1-eigen-gallery.py", "function": "gallery", "labels": ["fig:eigen-gallery"], "sha256": "de4d791936d9448b64c44225a4d7fe57fae04e6266f006d3593e7a158e80bac2", "alt": "Four small panels: a projection onto a line, a reflection across it, a shear and a quarter turn. The arrows that keep their line are coloured; the rotation has none."}</metadata>
+<metadata id="m3-figure">{"name": "a1-eigen-gallery", "source": "figs/A1/a1-eigen-gallery.py", "function": "gallery", "labels": ["fig:eigen-gallery"], "sha256": "9d496dab1afd24db3b897d8e1c5fd242e4d0caacaaf2eaf16088fa24ae6c0242", "alt": "Four small panels: a projection onto a line, a reflection across it, a shear and a quarter turn. The arrows that keep their line are coloured; the rotation has none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="154.86pt" height="154.84pt" viewBox="0 0 154.86 154.84">
 <!-- figure s6-dadd-one-minus from figs/S6/s6-dadd-one-minus.py, function one_minus; fig:dadd-one-minus -->
-<metadata id="m3-figure">{"name": "s6-dadd-one-minus", "source": "figs/S6/s6-dadd-one-minus.py", "function": "one_minus", "labels": ["fig:dadd-one-minus"], "sha256": "a44779ff3c2e263d263fbc943e38988071e45536178a39d0659849f2d97fc5bc", "alt": "A hundred square. The first 37 cells are hatched and the other 63 cells are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dadd-one-minus", "source": "figs/S6/s6-dadd-one-minus.py", "function": "one_minus", "labels": ["fig:dadd-one-minus"], "sha256": "8127c6755fc77517dedb7d36dcf0efccff32c714eacad593a3b0ae97a5bedb9a", "alt": "A hundred square. The first 37 cells are hatched and the other 63 cells are shaded."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.01 0 L 20 0 L 20 20 L 0.01 20 Z M 0.01 0 "/>

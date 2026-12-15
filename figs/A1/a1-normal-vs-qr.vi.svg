@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.78pt" height="180.7pt" viewBox="0 0 310.78 180.7">
 <!-- figure a1-normal-vs-qr from figs/A1/a1-normal-vs-qr.py, function normal_vs_qr; fig:normal-vs-qr -->
-<metadata id="m3-figure">{"name": "a1-normal-vs-qr", "source": "figs/A1/a1-normal-vs-qr.py", "function": "normal_vs_qr", "labels": ["fig:normal-vs-qr"], "sha256": "53ce9659a0e8e6f63bb08c60196b771fcdc6f3258a21bce98a1ca9bdbab88dda", "alt": "A plot on scales of powers of 10: the condition number of the matrix across, from about 1 to 10 to the power 10, and the relative error up. The points of QR climb slowly and stay below 10 to the power -6. The points of the normal equations climb about twice as fast and reach errors near 1 and above at the right."}</metadata>
+<metadata id="m3-figure">{"name": "a1-normal-vs-qr", "source": "figs/A1/a1-normal-vs-qr.py", "function": "normal_vs_qr", "labels": ["fig:normal-vs-qr"], "sha256": "a04d127aa8ac58a736307e2455b9b29d4b03301ce53c6d45eeb5ab8e998aafff", "alt": "A plot on scales of powers of 10: the condition number of the matrix across, from about 1 to 10 to the power 10, and the relative error up. The points of QR climb slowly and stay below 10 to the power -6. The points of the normal equations climb about twice as fast and reach errors near 1 and above at the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

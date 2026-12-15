@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.5pt" height="128.62pt" viewBox="0 0 293.5 128.62">
 <!-- figure d1-non-isomorphic from figs/D1/d1-non-isomorphic.py, function nonisomorphic; fig:non-isomorphic -->
-<metadata id="m3-figure">{"name": "d1-non-isomorphic", "source": "figs/D1/d1-non-isomorphic.py", "function": "nonisomorphic", "labels": ["fig:non-isomorphic"], "sha256": "b9935da7b1fab4d29b02065e8857db752a75baf8e190bb5ef06aea88e17c4ae3", "alt": "Two panels. Left: a hexagon with its three long diagonals, the graph K_{3,3}. Right: the prism, two tinted triangles side by side, a left one and a right one, with three edges that join their corners in pairs. Each graph has six dots, nine edges and three edges at each dot."}</metadata>
+<metadata id="m3-figure">{"name": "d1-non-isomorphic", "source": "figs/D1/d1-non-isomorphic.py", "function": "nonisomorphic", "labels": ["fig:non-isomorphic"], "sha256": "7e8a2e4a54e88f2ab6d6ddd7dc3db986df343f19fc413b69ebeacc572ada9126", "alt": "Two panels. Left: a hexagon with its three long diagonals, the graph K_{3,3}. Right: the prism, two tinted triangles side by side, a left one and a right one, with three edges that join their corners in pairs. Each graph has six dots, nine edges and three edges at each dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

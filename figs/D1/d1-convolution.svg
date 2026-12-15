@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.55pt" height="179.85pt" viewBox="0 0 290.55 179.85">
 <!-- figure d1-convolution from figs/D1/d1-convolution.py, function convolution; fig:gf-convolution -->
-<metadata id="m3-figure">{"name": "d1-convolution", "source": "figs/D1/d1-convolution.py", "function": "convolution", "labels": ["fig:gf-convolution"], "sha256": "70af400febc6d38a665fd9459314f7b85b015d3127658c93a9faefe1d9c009a5", "alt": "A square grid of six by six cells. Column i and row j meet in a cell labelled a i b j. The cells with i plus j equal to 4 lie on a diagonal from the top left to the bottom right and are shaded. The cells below the diagonal i plus j equal to 5 are tinted. To the right, c 0 to c 5 are written as sums along the diagonals."}</metadata>
+<metadata id="m3-figure">{"name": "d1-convolution", "source": "figs/D1/d1-convolution.py", "function": "convolution", "labels": ["fig:gf-convolution"], "sha256": "2b66c042239caddb1631e6c8d31329ecf8dddb7725864b2e102cb13da47b4f07", "alt": "A square grid of six by six cells. Column i and row j meet in a cell labelled a i b j. The cells with i plus j equal to 4 lie on a diagonal from the top left to the bottom right and are shaded. The cells below the diagonal i plus j equal to 5 are tinted. To the right, c 0 to c 5 are written as sums along the diagonals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.51pt" height="171.27pt" viewBox="0 0 297.51 171.27">
 <!-- figure d1-derangements-hats from figs/D1/d1-derangements-hats.py, function hats; fig:ie-hats -->
-<metadata id="m3-figure">{"name": "d1-derangements-hats", "source": "figs/D1/d1-derangements-hats.py", "function": "hats", "labels": ["fig:ie-hats"], "sha256": "04264801cac4124435163008f93c7ecf06ff42089468f0afc3150041e9bed46c", "alt": "Nine small panels in three rows. Each shows four dots for the owners above four dots for the hats, with a line from each owner to a hat that is not their own. The words under the panels read 2143, 2341, 2413, 3142, 3412, 3421, 4123, 4312 and 4321."}</metadata>
+<metadata id="m3-figure">{"name": "d1-derangements-hats", "source": "figs/D1/d1-derangements-hats.py", "function": "hats", "labels": ["fig:ie-hats"], "sha256": "5c93064305ae73d8a55b62fdfb8f9c10875a0c419c9e6aecb58fc6cd8632dab6", "alt": "Nine small panels in three rows. Each shows four dots for the owners above four dots for the hats, with a line from each owner to a hat that is not their own. The words under the panels read 2143, 2341, 2413, 3142, 3412, 3421, 4123, 4312 and 4321."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

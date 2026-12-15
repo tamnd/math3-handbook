@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.25pt" height="176.81pt" viewBox="0 0 323.25 176.81">
 <!-- figure a1-columns-image from figs/A1/a1-columns-image.py, function columns_image; fig:columns-image -->
-<metadata id="m3-figure">{"name": "a1-columns-image", "source": "figs/A1/a1-columns-image.py", "function": "columns_image", "labels": ["fig:columns-image"], "sha256": "1c49100a36bd3b03ffecb6b4e2e385677167c639f0653e97106cbd3d2b5f3bf4"}</metadata>
+<metadata id="m3-figure">{"name": "a1-columns-image", "source": "figs/A1/a1-columns-image.py", "function": "columns_image", "labels": ["fig:columns-image"], "sha256": "fc2c6f186238a2cd96b9d225d2c4066b42d44e9d28d0b4a2462dae49732b96f7"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

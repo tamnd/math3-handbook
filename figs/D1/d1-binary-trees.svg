@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.55pt" height="47.12pt" viewBox="0 0 306.55 47.12">
 <!-- figure d1-binary-trees from figs/D1/d1-binary-trees.py, function binary_trees; fig:gf-binary-trees -->
-<metadata id="m3-figure">{"name": "d1-binary-trees", "source": "figs/D1/d1-binary-trees.py", "function": "binary_trees", "labels": ["fig:gf-binary-trees"], "sha256": "b5ba434c29c0dced089e7ce9c40ed2b818b5082efc741159273b1f8e6a456709", "alt": "Five small trees in a row, each with three nodes joined by edges. The first is a path that goes down to the right twice, the second goes right and then left, the third is a root with a left and a right child, the fourth goes left and then right, and the fifth goes left twice."}</metadata>
+<metadata id="m3-figure">{"name": "d1-binary-trees", "source": "figs/D1/d1-binary-trees.py", "function": "binary_trees", "labels": ["fig:gf-binary-trees"], "sha256": "a1c03e900e8f935394a37241cfeaca50a903a0fc7cd52b7caf5911c101b81bac", "alt": "Five small trees in a row, each with three nodes joined by edges. The first is a path that goes down to the right twice, the second goes right and then left, the third is a root with a left and a right child, the fourth goes left and then right, and the fifth goes left twice."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.59 0 L 35 0 L 35 35 L 2.59 35 Z M 2.59 0 "/>

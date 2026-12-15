@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="175.32pt" height="95.61pt" viewBox="0 0 175.32 95.61">
 <!-- figure d1-stable-blocking from figs/D1/d1-stable-blocking.py, function stable_blocking; fig:stable-blocking -->
-<metadata id="m3-figure">{"name": "d1-stable-blocking", "source": "figs/D1/d1-stable-blocking.py", "function": "stable_blocking", "labels": ["fig:stable-blocking"], "sha256": "2ecbb2ceb5aa71152ec3118a0b5958be9560a58ddfd3a77dbbfcc8767f3340d8", "alt": "Three dots A, B, C on the left with their lists and three dots 1, 2, 3 on the right with theirs. Solid lines join A to 1, B to 3 and C to 2. A dashed coloured line joins B to 1."}</metadata>
+<metadata id="m3-figure">{"name": "d1-stable-blocking", "source": "figs/D1/d1-stable-blocking.py", "function": "stable_blocking", "labels": ["fig:stable-blocking"], "sha256": "c8ba7ff1d2c0daae8d139d5da878a901c3960728ddf7601aef8b7db91c569b1d", "alt": "Three dots A, B, C on the left with their lists and three dots 1, 2, 3 on the right with theirs. Solid lines join A to 1, B to 3 and C to 2. A dashed coloured line joins B to 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="218.73pt" height="169.59pt" viewBox="0 0 218.73 169.59">
 <!-- figure a1-markov-convergence from figs/A1/a1-markov-convergence.py, function markov_convergence; fig:markov-convergence -->
-<metadata id="m3-figure">{"name": "a1-markov-convergence", "source": "figs/A1/a1-markov-convergence.py", "function": "markov_convergence", "labels": ["fig:markov-convergence"], "sha256": "c900a748cc40732204646563ecf1b66267983136f7c69f42de8b7f1cd5d2c0d0", "alt": "A triangle with corners marked sunny, cloudy and rainy. From each corner a row of dots runs on a straight line to a common point inside, marked q, with the dots getting closer together near q."}</metadata>
+<metadata id="m3-figure">{"name": "a1-markov-convergence", "source": "figs/A1/a1-markov-convergence.py", "function": "markov_convergence", "labels": ["fig:markov-convergence"], "sha256": "31abed5a83b0f63dde1402a3a22dcc0f4e965d15398a378ab7d0b90c2e59048d", "alt": "A triangle with corners marked sunny, cloudy and rainy. From each corner a row of dots runs on a straight line to a common point inside, marked q, with the dots getting closer together near q."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

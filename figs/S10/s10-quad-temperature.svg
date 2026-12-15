@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.14pt" height="223.26pt" viewBox="0 0 280.14 223.26">
 <!-- figure s10-quad-temperature from figs/S10/s10-quad-temperature.py, function temperature; fig:quad-temperature -->
-<metadata id="m3-figure">{"name": "s10-quad-temperature", "source": "figs/S10/s10-quad-temperature.py", "function": "temperature", "labels": ["fig:quad-temperature"], "sha256": "e78b4c9c6f2ba43c0ee8f03ea548e2ecbc6275a6aa47f8c07eb45e1814327071", "alt": "A graph with the time in hours across, from 0 to 21 in steps of 3, and the temperature in degrees up, from -7 to 5. Eight points joined by straight lines: (0, -4), (3, -6), (6, -5), (9, -1), (12, 3), (15, 4), (18, 1) and (21, -2). The line crosses the time axis between 9 and 12 hours and again between 18 and 21 hours."}</metadata>
+<metadata id="m3-figure">{"name": "s10-quad-temperature", "source": "figs/S10/s10-quad-temperature.py", "function": "temperature", "labels": ["fig:quad-temperature"], "sha256": "7e717375a42f4a8379125c3a970ec104d21d8200f7405f22ed760edbf76efc6d", "alt": "A graph with the time in hours across, from 0 to 21 in steps of 3, and the temperature in degrees up, from -7 to 5. Eight points joined by straight lines: (0, -4), (3, -6), (6, -5), (9, -1), (12, 3), (15, 4), (18, 1) and (21, -2). The line crosses the time axis between 9 and 12 hours and again between 18 and 21 hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

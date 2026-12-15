@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.43pt" height="82.16pt" viewBox="0 0 351.43 82.16">
 <!-- figure a1-block-structure from figs/A1/a1-block-structure.py, function block_structure; fig:block-structure -->
-<metadata id="m3-figure">{"name": "a1-block-structure", "source": "figs/A1/a1-block-structure.py", "function": "block_structure", "labels": ["fig:block-structure"], "sha256": "d6b85f7fbde8ef6d0b491fca58e4b70f551c392847ef15f4b04d05ea5c69c03d"}</metadata>
+<metadata id="m3-figure">{"name": "a1-block-structure", "source": "figs/A1/a1-block-structure.py", "function": "block_structure", "labels": ["fig:block-structure"], "sha256": "bdb415087d42c85689c05f233a5f9e2ce133d5b1114dd982d9b6041356d21fed"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

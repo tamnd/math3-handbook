@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="67.88pt" viewBox="0 0 377.76 67.88">
 <!-- figure s9-sint-chain from figs/S9/s9-sint-chain.py, function chain; fig:sint-chain -->
-<metadata id="m3-figure">{"name": "s9-sint-chain", "source": "figs/S9/s9-sint-chain.py", "function": "chain", "labels": ["fig:sint-chain"], "sha256": "c8ac4de8b3d51b0862b1ba3b14d12cada9a51387e8af162da5d5439d5c3fea7c", "alt": "Three boxes joined by arrows: 2000, the principal; times 5 over 100 gives 100, the interest for 1 year; times 4 gives 400, the interest for 4 years."}</metadata>
+<metadata id="m3-figure">{"name": "s9-sint-chain", "source": "figs/S9/s9-sint-chain.py", "function": "chain", "labels": ["fig:sint-chain"], "sha256": "49d60b8fe1688348320dec9c6c4e6305f090c540ae583754b5822d35f21e77bb", "alt": "Three boxes joined by arrows: 2000, the principal; times 5 over 100 gives 100, the interest for 1 year; times 4 gives 400, the interest for 4 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

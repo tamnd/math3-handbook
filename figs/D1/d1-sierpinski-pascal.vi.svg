@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="218.54pt" height="218.54pt" viewBox="0 0 218.54 218.54">
 <!-- figure d1-sierpinski-pascal from figs/D1/d1-sierpinski-pascal.py, function sierpinski; fig:sierpinski-pascal -->
-<metadata id="m3-figure">{"name": "d1-sierpinski-pascal", "source": "figs/D1/d1-sierpinski-pascal.py", "function": "sierpinski", "labels": ["fig:sierpinski-pascal"], "sha256": "4a050652a34d3becce27afe71a4fd3f97e623d9f8ef1237ec54340aefc9bd593", "alt": "A large triangle made of small dark squares, 64 rows high. It is the Sierpinski pattern: three copies of a triangle of 32 rows, two at the bottom and one on top, around an empty upside-down triangle in the middle, and each copy is made the same way from three smaller copies, down to single squares."}</metadata>
+<metadata id="m3-figure">{"name": "d1-sierpinski-pascal", "source": "figs/D1/d1-sierpinski-pascal.py", "function": "sierpinski", "labels": ["fig:sierpinski-pascal"], "sha256": "070fc1142922d577066529fa85422b630f4a6113d309d2901d8fdab56d1669f0", "alt": "A large triangle made of small dark squares, 64 rows high. It is the Sierpinski pattern: three copies of a triangle of 32 rows, two at the bottom and one on top, around an empty upside-down triangle in the middle, and each copy is made the same way from three smaller copies, down to single squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

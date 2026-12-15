@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.22pt" height="104.84pt" viewBox="0 0 372.22 104.84">
 <!-- figure f1-rsa-flow from figs/F1/f1-rsa-flow.py, function flow; fig:rsa-flow -->
-<metadata id="m3-figure">{"name": "f1-rsa-flow", "source": "figs/F1/f1-rsa-flow.py", "function": "flow", "labels": ["fig:rsa-flow"], "sha256": "0d64133742994eda5820ccaf11bc3d141508011a520228a2ad4a227ca0ef06d4", "alt": "Three boxes in a row. Left, Alice with the message m = 65. Middle, the open channel, carrying c = 2790. Right, Bob, who recovers 65. An arrow from Alice to the channel is labelled c = m^17 mod 3233, and an arrow from the channel to Bob is labelled m = c^2753 mod 3233. Above, Bob's public key (3233, 17) goes to Alice; below Bob's box, the secret 61, 53 and 2753."}</metadata>
+<metadata id="m3-figure">{"name": "f1-rsa-flow", "source": "figs/F1/f1-rsa-flow.py", "function": "flow", "labels": ["fig:rsa-flow"], "sha256": "6154f079cc95478e486a3e136b2c6d3db04fb72afb3d1fa9f7b0601e536a8e26", "alt": "Three boxes in a row. Left, Alice with the message m = 65. Middle, the open channel, carrying c = 2790. Right, Bob, who recovers 65. An arrow from Alice to the channel is labelled c = m^17 mod 3233, and an arrow from the channel to Bob is labelled m = c^2753 mod 3233. Above, Bob's public key (3233, 17) goes to Alice; below Bob's box, the secret 61, 53 and 2753."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

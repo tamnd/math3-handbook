@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234.03pt" height="142.54pt" viewBox="0 0 234.03 142.54">
 <!-- figure a1-markov-weather from figs/A1/a1-markov-weather.py, function markov_weather; fig:markov-weather -->
-<metadata id="m3-figure">{"name": "a1-markov-weather", "source": "figs/A1/a1-markov-weather.py", "function": "markov_weather", "labels": ["fig:markov-weather"], "sha256": "00673b5f8c59d774d1ecbca9fa43f61b537d9b7ea8fcc636f90516c8bd89cc53", "alt": "Three circles labelled sunny, cloudy and rainy, joined by pairs of curved arrows in both directions, each with a probability, and a loop with a probability at each circle."}</metadata>
+<metadata id="m3-figure">{"name": "a1-markov-weather", "source": "figs/A1/a1-markov-weather.py", "function": "markov_weather", "labels": ["fig:markov-weather"], "sha256": "d7d6e601839eb4d6bbc4a79ccff2f9b08165d64c2d2495943b562a22ba9ca857", "alt": "Three circles labelled sunny, cloudy and rainy, joined by pairs of curved arrows in both directions, each with a probability, and a loop with a probability at each circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

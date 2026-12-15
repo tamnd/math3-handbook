@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234.61pt" height="239.38pt" viewBox="0 0 234.61 239.38">
 <!-- figure s10-prm-sieve from figs/S10/s10-prm-sieve.py, function grid; fig:prm-sieve -->
-<metadata id="m3-figure">{"name": "s10-prm-sieve", "source": "figs/S10/s10-prm-sieve.py", "function": "grid", "labels": ["fig:prm-sieve"], "sha256": "ac6b1d7c5fadf1b1169be7bbd3c2608c84264dd29b697b1937dc056bc4c53d46", "alt": "The numbers from 1 to 100 in ten rows of ten. The 25 primes, 2, 3, 5, 7, 11, 13 and so on up to 97, are in shaded circles. All the other numbers are in grey."}</metadata>
+<metadata id="m3-figure">{"name": "s10-prm-sieve", "source": "figs/S10/s10-prm-sieve.py", "function": "grid", "labels": ["fig:prm-sieve"], "sha256": "c0711295fc9e62a01e203a62c7b7219878d124b94b28c4922b4110a83cecef8f", "alt": "The numbers from 1 to 100 in ten rows of ten. The 25 primes, 2, 3, 5, 7, 11, 13 and so on up to 97, are in shaded circles. All the other numbers are in grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

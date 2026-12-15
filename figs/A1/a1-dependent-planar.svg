@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="203.32pt" height="140.47pt" viewBox="0 0 203.32 140.47">
 <!-- figure a1-dependent-planar from figs/A1/a1-dependent-planar.py, function dependent; fig:dependent-planar -->
-<metadata id="m3-figure">{"name": "a1-dependent-planar", "source": "figs/A1/a1-dependent-planar.py", "function": "dependent", "labels": ["fig:dependent-planar"], "sha256": "98e6aec3662a3f4ab6aed24866c1a42a297a8ef940ca9ae7902d8a6f8fcddeeb", "alt": "Three arrows from the origin in the plane, u, v and w. A dashed path runs along u to twice u and then back along minus v, and it ends at the tip of w."}</metadata>
+<metadata id="m3-figure">{"name": "a1-dependent-planar", "source": "figs/A1/a1-dependent-planar.py", "function": "dependent", "labels": ["fig:dependent-planar"], "sha256": "ad01b5d517050f47399ebf95050d94dc67f297c26b6cb9886f88471f2893def6", "alt": "Three arrows from the origin in the plane, u, v and w. A dashed path runs along u to twice u and then back along minus v, and it ends at the tip of w."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.76pt" height="120.16pt" viewBox="0 0 360.76 120.16">
 <!-- figure a1-gram-schmidt-steps from figs/A1/a1-gram-schmidt-steps.py, function steps; fig:gram-schmidt-steps -->
-<metadata id="m3-figure">{"name": "a1-gram-schmidt-steps", "source": "figs/A1/a1-gram-schmidt-steps.py", "function": "steps", "labels": ["fig:gram-schmidt-steps"], "sha256": "b1c7fddc738ceee4c6bcfca4be8ecee038fc6f0cdde128e0da60638323ab6a90", "alt": "Three panels in space. In the first, a1 is scaled down to the unit vector q1. In the second, a2 drops its shadow on the line of q1, and the rest v2 stands at a right angle to q1. In the third, a3 drops its shadow on the plane of q1 and q2, and the rest v3 stands at a right angle to that plane."}</metadata>
+<metadata id="m3-figure">{"name": "a1-gram-schmidt-steps", "source": "figs/A1/a1-gram-schmidt-steps.py", "function": "steps", "labels": ["fig:gram-schmidt-steps"], "sha256": "8685a5203265a13d10538d7598e6351d4c9dacb0d3180841ce7881fb96c50590", "alt": "Three panels in space. In the first, a1 is scaled down to the unit vector q1. In the second, a2 drops its shadow on the line of q1, and the rest v2 stands at a right angle to q1. In the third, a3 drops its shadow on the plane of q1 and q2, and the rest v3 stands at a right angle to that plane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

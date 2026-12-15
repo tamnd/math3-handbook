@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="192pt" height="161.39pt" viewBox="0 0 192 161.39">
 <!-- figure a1-orthonormal-coordinates from figs/A1/a1-orthonormal-coordinates.py, function coords; fig:orthonormal-coordinates -->
-<metadata id="m3-figure">{"name": "a1-orthonormal-coordinates", "source": "figs/A1/a1-orthonormal-coordinates.py", "function": "coords", "labels": ["fig:orthonormal-coordinates"], "sha256": "cfa2a5a9d9383721d566c0b54223cc0196abb7ab2d41716d4ce35425eb9fe3d7", "alt": "Two unit arrows q1 and q2 at a right angle, turned away from the axes, and an arrow v to the point (2, 1). Dashed lines from the tip of v meet the line of q1 at 2 q1 and the line of q2 at minus q2, so v is the diagonal of a rectangle with sides 2 q1 and minus q2."}</metadata>
+<metadata id="m3-figure">{"name": "a1-orthonormal-coordinates", "source": "figs/A1/a1-orthonormal-coordinates.py", "function": "coords", "labels": ["fig:orthonormal-coordinates"], "sha256": "b85c19d58aeb8bae2eef598bebe250a31cab3907accadc1eaa149616ba56ddb5", "alt": "Two unit arrows q1 and q2 at a right angle, turned away from the axes, and an arrow v to the point (2, 1). Dashed lines from the tip of v meet the line of q1 at 2 q1 and the line of q2 at minus q2, so v is the diagonal of a rectangle with sides 2 q1 and minus q2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

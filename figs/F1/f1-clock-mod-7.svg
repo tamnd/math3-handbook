@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="167.44pt" height="164.73pt" viewBox="0 0 167.44 164.73">
 <!-- figure f1-clock-mod-7 from figs/F1/f1-clock-mod-7.py, function clock; fig:clock-mod-7 -->
-<metadata id="m3-figure">{"name": "f1-clock-mod-7", "source": "figs/F1/f1-clock-mod-7.py", "function": "clock", "labels": ["fig:clock-mod-7"], "sha256": "54cca2a37c89637bb893f1b08f7c080a5ceda90b36e1c946bff477e623e4e3ef", "alt": "A circle with the hours 0 to 6, 0 at the top. Coloured arrows inside the circle go from 1 to 3, 3 to 2, 2 to 6, 6 to 4, 4 to 5 and 5 back to 1: the powers of 3 modulo 7."}</metadata>
+<metadata id="m3-figure">{"name": "f1-clock-mod-7", "source": "figs/F1/f1-clock-mod-7.py", "function": "clock", "labels": ["fig:clock-mod-7"], "sha256": "8a4b3c8a11ee0cca3e63d4063ac5073e860a3f87dd0edab3247a6e14c975c42b", "alt": "A circle with the hours 0 to 6, 0 at the top. Coloured arrows inside the circle go from 1 to 3, 3 to 2, 2 to 6, 6 to 4, 4 to 5 and 5 back to 1: the powers of 3 modulo 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

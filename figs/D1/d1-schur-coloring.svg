@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.51pt" height="70.98pt" viewBox="0 0 377.51 70.98">
 <!-- figure d1-schur-coloring from figs/D1/d1-schur-coloring.py, function schur; fig:schur-coloring -->
-<metadata id="m3-figure">{"name": "d1-schur-coloring", "source": "figs/D1/d1-schur-coloring.py", "function": "schur", "labels": ["fig:schur-coloring"], "sha256": "03bf5ed6f80fbd19551038680271555574b7f65d5bca6830eb464461a7a9f524", "alt": "A row of fourteen numbered disks, 1 to 14. The disks 1, 4, 10, 13 have the first color, 2, 3, 11, 12 the second, and 5 to 9 the third; 14 is white. Three nested arcs above the row join 1 and 13, 2 and 12, and 5 and 9, each in the color of its class, and the label below the row says that each pair has the sum 14."}</metadata>
+<metadata id="m3-figure">{"name": "d1-schur-coloring", "source": "figs/D1/d1-schur-coloring.py", "function": "schur", "labels": ["fig:schur-coloring"], "sha256": "916c2fbbdb3bdda4fb04e61adbe7239ca2e23e4ab778bad4057f6fd22e9b85ef", "alt": "A row of fourteen numbered disks, 1 to 14. The disks 1, 4, 10, 13 have the first color, 2, 3, 11, 12 the second, and 5 to 9 the third; 14 is white. Three nested arcs above the row join 1 and 13, 2 and 12, and 5 and 9, each in the color of its class, and the label below the row says that each pair has the sum 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

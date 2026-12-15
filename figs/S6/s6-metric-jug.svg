@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="167.75pt" height="183.64pt" viewBox="0 0 167.75 183.64">
 <!-- figure s6-metric-jug from figs/S6/s6-metric-jug.py, function jug; fig:metric-jug -->
-<metadata id="m3-figure">{"name": "s6-metric-jug", "source": "figs/S6/s6-metric-jug.py", "function": "jug", "labels": ["fig:metric-jug"], "sha256": "39c5db233853cdb19b763f706c58b5d739e68294c4a726d4691324f281415a13", "alt": "A measuring jug with marks every 100 millilitres, numbered in millilitres on the right and in litres on the left. The water is at 700 millilitres, which is 0.7 litres."}</metadata>
+<metadata id="m3-figure">{"name": "s6-metric-jug", "source": "figs/S6/s6-metric-jug.py", "function": "jug", "labels": ["fig:metric-jug"], "sha256": "eff0f19b94cb55e444f76141b7157ed663c9b20d4b16bbba58950ca8353b81d8", "alt": "A measuring jug with marks every 100 millilitres, numbered in millilitres on the right and in litres on the left. The water is at 700 millilitres, which is 0.7 litres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

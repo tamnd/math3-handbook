@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.19pt" height="98.32pt" viewBox="0 0 377.19 98.32">
 <!-- figure a1-quadratic-surfaces from figs/A1/a1-quadratic-surfaces.py, function surfaces; fig:quadratic-surfaces -->
-<metadata id="m3-figure">{"name": "a1-quadratic-surfaces", "source": "figs/A1/a1-quadratic-surfaces.py", "function": "surfaces", "labels": ["fig:quadratic-surfaces"], "sha256": "c2ad8fc5f96bfd36a2ddc42272d43902438684185d7973d2c8420047818c21a0", "alt": "Three surfaces over a square: a bowl that rises in every direction, a saddle that rises in one direction and falls in the other, and a trough that is flat along one line."}</metadata>
+<metadata id="m3-figure">{"name": "a1-quadratic-surfaces", "source": "figs/A1/a1-quadratic-surfaces.py", "function": "surfaces", "labels": ["fig:quadratic-surfaces"], "sha256": "7ba63963a457673ed448186d77a2b1d95b73859f2d06f7f1cbc507a946eb1e3d", "alt": "Three surfaces over a square: a bowl that rises in every direction, a saddle that rises in one direction and falls in the other, and a trough that is flat along one line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

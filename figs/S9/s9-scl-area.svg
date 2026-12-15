@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.04pt" height="117.65pt" viewBox="0 0 312.04 117.65">
 <!-- figure s9-scl-area from figs/S9/s9-scl-area.py, function area; fig:scl-area -->
-<metadata id="m3-figure">{"name": "s9-scl-area", "source": "figs/S9/s9-scl-area.py", "function": "area", "labels": ["fig:scl-area"], "sha256": "6f2ee976e369508abd686958a46c4e3e4dac785e6eba9f1b3131386ad7666a86", "alt": "Three squares. A square of side 1 holds 1 small square. A square of side 2 holds 4 small squares. A square of side 3 holds 9 small squares."}</metadata>
+<metadata id="m3-figure">{"name": "s9-scl-area", "source": "figs/S9/s9-scl-area.py", "function": "area", "labels": ["fig:scl-area"], "sha256": "dd1b70270b453983abf8cd2a370a7a8b39d1f2cd3fa4cd6dee0841b3fa574920", "alt": "Three squares. A square of side 1 holds 1 small square. A square of side 2 holds 4 small squares. A square of side 3 holds 9 small squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

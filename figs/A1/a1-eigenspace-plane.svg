@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="232.24pt" height="209pt" viewBox="0 0 232.24 209">
 <!-- figure a1-eigenspace-plane from figs/A1/a1-eigenspace-plane.py, function eigenspace; fig:eigenspace-plane -->
-<metadata id="m3-figure">{"name": "a1-eigenspace-plane", "source": "figs/A1/a1-eigenspace-plane.py", "function": "eigenspace", "labels": ["fig:eigenspace-plane"], "sha256": "cefbf4ec97ec37f83fee7d7d8bc1e30fbfe179ab1fa32681cd62e206e9dc2912", "alt": "A tinted plane through the origin in space and a line through the origin that crosses it. An arrow lies in the plane; a short arrow along the line and a long arrow, four times as long, along the same line."}</metadata>
+<metadata id="m3-figure">{"name": "a1-eigenspace-plane", "source": "figs/A1/a1-eigenspace-plane.py", "function": "eigenspace", "labels": ["fig:eigenspace-plane"], "sha256": "1583a27af0b062132439ef8c5960a50a82e25390b63749c6124e5ef65b3b9aed", "alt": "A tinted plane through the origin in space and a line through the origin that crosses it. An arrow lies in the plane; a short arrow along the line and a long arrow, four times as long, along the same line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

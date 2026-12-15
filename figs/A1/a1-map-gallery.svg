@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="60.37pt" viewBox="0 0 378.1 60.37">
 <!-- figure a1-map-gallery from figs/A1/a1-map-gallery.py, function gallery; fig:map-gallery -->
-<metadata id="m3-figure">{"name": "a1-map-gallery", "source": "figs/A1/a1-map-gallery.py", "function": "gallery", "labels": ["fig:map-gallery"], "sha256": "0f130d18a516f996d25ac00d4ac36cddf7ab1de9d7f9ef8c12c1c712b5de78ba"}</metadata>
+<metadata id="m3-figure">{"name": "a1-map-gallery", "source": "figs/A1/a1-map-gallery.py", "function": "gallery", "labels": ["fig:map-gallery"], "sha256": "f20dc76f2eef9af177f9865d1bdba5f35ef954536044a1a998c6c64199315c67"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

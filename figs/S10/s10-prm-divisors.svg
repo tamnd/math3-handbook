@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="164.78pt" height="204.84pt" viewBox="0 0 164.78 204.84">
 <!-- figure s10-prm-divisors from figs/S10/s10-prm-divisors.py, function table; fig:prm-divisors -->
-<metadata id="m3-figure">{"name": "s10-prm-divisors", "source": "figs/S10/s10-prm-divisors.py", "function": "table", "labels": ["fig:prm-divisors"], "sha256": "01f5ceca313034009cf7c26bca761256ef44dd0e0fded0bf92871c330f691663", "alt": "A table with a times sign in the corner. The column heads are 1, 3 and 9. The row heads are 1, 2, 4 and 8. The cells hold the products: 1, 3, 9; 2, 6, 18; 4, 12, 36; 8, 24, 72. These 12 numbers are all the divisors of 72."}</metadata>
+<metadata id="m3-figure">{"name": "s10-prm-divisors", "source": "figs/S10/s10-prm-divisors.py", "function": "table", "labels": ["fig:prm-divisors"], "sha256": "8b8e41eccbf88a29f09ba2bd5514acf66e357479d61b00a93853daa5834a5975", "alt": "A table with a times sign in the corner. The column heads are 1, 3 and 9. The row heads are 1, 2, 4 and 8. The cells hold the products: 1, 3, 9; 2, 6, 18; 4, 12, 36; 8, 24, 72. These 12 numbers are all the divisors of 72."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

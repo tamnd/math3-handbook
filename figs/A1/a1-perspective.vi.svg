@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.73pt" height="96.25pt" viewBox="0 0 377.73 96.25">
 <!-- figure a1-perspective from figs/A1/a1-perspective.py, function perspective_fig; fig:perspective -->
-<metadata id="m3-figure">{"name": "a1-perspective", "source": "figs/A1/a1-perspective.py", "function": "perspective_fig", "labels": ["fig:perspective"], "sha256": "59968dbfc74c1971e49e10519f9e7c2cabcef996d934bfcb48ce0c77f9941465"}</metadata>
+<metadata id="m3-figure">{"name": "a1-perspective", "source": "figs/A1/a1-perspective.py", "function": "perspective_fig", "labels": ["fig:perspective"], "sha256": "41fcaaa32318da724e876202bf567eb148c6e657f8bdb6623b4d89e9c85a6e20"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

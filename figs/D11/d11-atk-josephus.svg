@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.16pt" height="161.03pt" viewBox="0 0 331.16 161.03">
 <!-- figure d11-atk-josephus from figs/D11/d11-atk-josephus.py, function josephus; fig:atk-josephus -->
-<metadata id="m3-figure">{"name": "d11-atk-josephus", "source": "figs/D11/d11-atk-josephus.py", "function": "josephus", "labels": ["fig:atk-josephus"], "sha256": "5135aab5bcf118992d9fe2be4385eb88dc02efb2bd671d6655bd8a1fdfffd7a4", "alt": "Left: ten numbered dots round a circle, 1 at the top and the numbers going clockwise. Small numbers next to the dots give the turn at which each person leaves: 2 leaves first, then 4, 6, 8, 10, 3, 7, 1 and 9. The dot 5 is in the accent colour. Right: a plot of J(n) against n for n from 1 to 40. The points climb in steps of 2 and fall back to 1 at n = 1, 2, 4, 8, 16 and 32, like the teeth of a saw."}</metadata>
+<metadata id="m3-figure">{"name": "d11-atk-josephus", "source": "figs/D11/d11-atk-josephus.py", "function": "josephus", "labels": ["fig:atk-josephus"], "sha256": "57db44ecbf65a5e21374fb17e0e6d0856b44ae58e0da1d4c5e5bae0523b03c64", "alt": "Left: ten numbered dots round a circle, 1 at the top and the numbers going clockwise. Small numbers next to the dots give the turn at which each person leaves: 2 leaves first, then 4, 6, 8, 10, 3, 7, 1 and 9. The dot 5 is in the accent colour. Right: a plot of J(n) against n for n from 1 to 40. The points climb in steps of 2 and fall back to 1 at n = 1, 2, 4, 8, 16 and 32, like the teeth of a saw."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

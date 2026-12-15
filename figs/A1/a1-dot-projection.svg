@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="176.64pt" height="145.92pt" viewBox="0 0 176.64 145.92">
 <!-- figure a1-dot-projection from figs/A1/a1-dot-projection.py; fig:dot-shadow -->
-<metadata id="m3-figure">{"name": "a1-dot-projection", "source": "figs/A1/a1-dot-projection.py", "function": "", "labels": ["fig:dot-shadow"], "sha256": "ef9204ce3da44f002489a7cc444d3c6f2582cfc6af7c3311f8e21713931aff2b"}</metadata>
+<metadata id="m3-figure">{"name": "a1-dot-projection", "source": "figs/A1/a1-dot-projection.py", "function": "", "labels": ["fig:dot-shadow"], "sha256": "e421d8c3153cea2a2a372f2f786e975dd03cecab21b77df81beebc9c1e3fe5db"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

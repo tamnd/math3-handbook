@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.78pt" height="164.73pt" viewBox="0 0 301.78 164.73">
 <!-- figure a1-singular-value-decay from figs/A1/a1-singular-value-decay.py, function decay; fig:singular-value-decay -->
-<metadata id="m3-figure">{"name": "a1-singular-value-decay", "source": "figs/A1/a1-singular-value-decay.py", "function": "decay", "labels": ["fig:singular-value-decay"], "sha256": "9268a3212a63dc3a83d612da56dba789a39808566ac7fccbd40bb493bc7a2880", "alt": "Two falling sequences of points on a log scale against k from 1 to 128. The picture's values fall below 1e-3 of the first by k = 50 and stop at k = 66. The noise values drop once after the first and then stay between 1e-1 and 1e-3 of the first up to k = 128."}</metadata>
+<metadata id="m3-figure">{"name": "a1-singular-value-decay", "source": "figs/A1/a1-singular-value-decay.py", "function": "decay", "labels": ["fig:singular-value-decay"], "sha256": "63f390cf686412acdae9dfee9a98bda29116dca9097e5aac1d9b82974f2588c2", "alt": "Two falling sequences of points on a log scale against k from 1 to 128. The picture's values fall below 1e-3 of the first by k = 50 and stop at k = 66. The noise values drop once after the first and then stay between 1e-1 and 1e-3 of the first up to k = 128."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

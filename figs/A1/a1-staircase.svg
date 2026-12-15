@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.73pt" height="107.28pt" viewBox="0 0 262.73 107.28">
 <!-- figure a1-staircase from figs/A1/a1-staircase.py; fig:echelon-staircase -->
-<metadata id="m3-figure">{"name": "a1-staircase", "source": "figs/A1/a1-staircase.py", "function": "", "labels": ["fig:echelon-staircase"], "sha256": "44c9eefb7bdf7cb61404a8b3be4442629a1b911aa73a653ebd117d6865c494bd"}</metadata>
+<metadata id="m3-figure">{"name": "a1-staircase", "source": "figs/A1/a1-staircase.py", "function": "", "labels": ["fig:echelon-staircase"], "sha256": "007429eae8450e36cc45f60f2a48f72301425c9d04bc7a3eddc0a6eb15e4d01a"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

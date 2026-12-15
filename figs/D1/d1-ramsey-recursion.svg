@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198.31pt" height="158.82pt" viewBox="0 0 198.31 158.82">
 <!-- figure d1-ramsey-recursion from figs/D1/d1-ramsey-recursion.py, function recursion; fig:ramsey-recursion -->
-<metadata id="m3-figure">{"name": "d1-ramsey-recursion", "source": "figs/D1/d1-ramsey-recursion.py", "function": "recursion", "labels": ["fig:ramsey-recursion"], "sha256": "cdad6e2767ed32b1c22b7c7cf389eebafaf50ccdefa6e5297aaadbaba7abd5ac", "alt": "A point v on the left. Above right, an oval A with four points, each joined to v by a red solid edge; three of them form a thick red triangle, and their edges to v are thick. Below right, an oval B with four points, each joined to v by a blue dashed edge; three of them form a thick blue dashed triangle."}</metadata>
+<metadata id="m3-figure">{"name": "d1-ramsey-recursion", "source": "figs/D1/d1-ramsey-recursion.py", "function": "recursion", "labels": ["fig:ramsey-recursion"], "sha256": "1ffb06e2bfb4db3c999475027e40c54f6c5bfd540d6d98cbac26730a2bafb5db", "alt": "A point v on the left. Above right, an oval A with four points, each joined to v by a red solid edge; three of them form a thick red triangle, and their edges to v are thick. Below right, an oval B with four points, each joined to v by a blue dashed edge; three of them form a thick blue dashed triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

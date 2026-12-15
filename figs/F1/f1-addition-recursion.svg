@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="221.75pt" height="147.75pt" viewBox="0 0 221.75 147.75">
 <!-- figure f1-addition-recursion from figs/F1/f1-addition-recursion.py, function table; fig:addition-recursion -->
-<metadata id="m3-figure">{"name": "f1-addition-recursion", "source": "figs/F1/f1-addition-recursion.py", "function": "table", "labels": ["fig:addition-recursion"], "sha256": "56be3d5fd543f8febc561706ec986aa990f282c1ee9dfc4f182ac37f216d433b", "alt": "A table with rows m = 0 to 4 and columns n = 0 to 4; the cell in row m and column n holds m + n. The first column is shaded and holds 0, 1, 2, 3, 4. Small arrows marked s lead from each cell to the cell on its right. In row 3 the cells 3, 4 and 5 of the columns 0, 1 and 2 are in colour."}</metadata>
+<metadata id="m3-figure">{"name": "f1-addition-recursion", "source": "figs/F1/f1-addition-recursion.py", "function": "table", "labels": ["fig:addition-recursion"], "sha256": "6654c2e3c77c1249368f0808fc8fb19d3c6852d5b16da6ab6117f77c5ff728aa", "alt": "A table with rows m = 0 to 4 and columns n = 0 to 4; the cell in row m and column n holds m + n. The first column is shaded and holds 0, 1, 2, 3, 4. Small arrows marked s lead from each cell to the cell on its right. In row 3 the cells 3, 4 and 5 of the columns 0, 1 and 2 are in colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

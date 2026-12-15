@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.36pt" height="80.54pt" viewBox="0 0 305.36 80.54">
 <!-- figure f1-dominoes from figs/F1/f1-dominoes.py, function dominoes; fig:dominoes -->
-<metadata id="m3-figure">{"name": "f1-dominoes", "source": "figs/F1/f1-dominoes.py", "function": "dominoes", "labels": ["fig:dominoes"], "sha256": "b6f4a6221515597d8aef4dea0d8fad4f686c41d7902881a3cf53537afe4524ae", "alt": "A row of nine dominoes numbered 0 to 8 standing on a line. An arrow pushes domino 0. Dominoes 0, 1 and 2 are falling to the right, each resting on the next one, and they are shaded; dominoes 3 to 8 still stand."}</metadata>
+<metadata id="m3-figure">{"name": "f1-dominoes", "source": "figs/F1/f1-dominoes.py", "function": "dominoes", "labels": ["fig:dominoes"], "sha256": "01227e9365049146bd5d70dba5dc0287e23abf75dfa706e1a55b9140c7c97146", "alt": "A row of nine dominoes numbered 0 to 8 standing on a line. An arrow pushes domino 0. Dominoes 0, 1 and 2 are falling to the right, each resting on the next one, and they are shaded; dominoes 3 to 8 still stand."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

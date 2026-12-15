@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.66pt" height="176.28pt" viewBox="0 0 373.66 176.28">
 <!-- figure d1-set-partitions from figs/D1/d1-set-partitions.py, function set_parts; fig:ptn-set-partitions -->
-<metadata id="m3-figure">{"name": "d1-set-partitions", "source": "figs/D1/d1-set-partitions.py", "function": "set_parts", "labels": ["fig:ptn-set-partitions"], "sha256": "836c1b001ed5d31a75e312d6e1574b19db84ac0ee1edc4cf58bedc2ed945a6db", "alt": "Four rows of small squares of four points, 1 top left, 2 top right, 3 bottom right and 4 bottom left. Points of one block are joined by lines and shaded. Row 1, one block: one picture with all four points joined. Row 2, two blocks: seven pictures. Row 3, three blocks: six pictures with one pair joined. Row 4, four blocks: one picture with no lines. Under each picture its blocks are written, as 13|24."}</metadata>
+<metadata id="m3-figure">{"name": "d1-set-partitions", "source": "figs/D1/d1-set-partitions.py", "function": "set_parts", "labels": ["fig:ptn-set-partitions"], "sha256": "d1155d83e603128b527ecc5a1e002e5d8d1a21192ea0fdd7844ec30d2b9308d8", "alt": "Four rows of small squares of four points, 1 top left, 2 top right, 3 bottom right and 4 bottom left. Points of one block are joined by lines and shaded. Row 1, one block: one picture with all four points joined. Row 2, two blocks: seven pictures. Row 3, three blocks: six pictures with one pair joined. Row 4, four blocks: one picture with no lines. Under each picture its blocks are written, as 13|24."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

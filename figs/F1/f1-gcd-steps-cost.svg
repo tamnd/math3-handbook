@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.87pt" height="169.5pt" viewBox="0 0 356.87 169.5">
 <!-- figure f1-gcd-steps-cost from figs/F1/f1-gcd-steps-cost.py, function cost; fig:gcd-steps-cost -->
-<metadata id="m3-figure">{"name": "f1-gcd-steps-cost", "source": "figs/F1/f1-gcd-steps-cost.py", "function": "cost", "labels": ["fig:gcd-steps-cost"], "sha256": "ababa868b9b66999486100cab0fe7b3df0e005e816e1d4bac4cb5bea83c99b4b", "alt": "Two panels. The first is a triangle of small squares, one for each pair b &lt; a &lt;= 40, shaded by the number of steps; dots mark the Fibonacci pairs such as (34, 21), which are the darkest. The second is a staircase for n up to 100 that rises by one step at 2, 3, 5, 8, 13, 21, 34, 55 and 89, up to 9 divisions."}</metadata>
+<metadata id="m3-figure">{"name": "f1-gcd-steps-cost", "source": "figs/F1/f1-gcd-steps-cost.py", "function": "cost", "labels": ["fig:gcd-steps-cost"], "sha256": "2af883e56d9c65513da5d852aad770e915a56bfb130734f9d2ca6ee9afe84659", "alt": "Two panels. The first is a triangle of small squares, one for each pair b &lt; a &lt;= 40, shaded by the number of steps; dots mark the Fibonacci pairs such as (34, 21), which are the darkest. The second is a staircase for n up to 100 that rises by one step at 2, 3, 5, 8, 13, 21, 34, 55 and 89, up to 9 divisions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351pt" height="111.77pt" viewBox="0 0 351 111.77">
 <!-- figure d1-odd-cycle-colors from figs/D1/d1-odd-cycle-colors.py, function odd_cycle; fig:odd-cycle-colors -->
-<metadata id="m3-figure">{"name": "d1-odd-cycle-colors", "source": "figs/D1/d1-odd-cycle-colors.py", "function": "odd_cycle", "labels": ["fig:odd-cycle-colors"], "sha256": "c0afce553fb5ed6be9c824a6875fe0671f9502b4e5771c402b1b8b094acfc1fc", "alt": "Three cycles. (a) A hexagon with vertices colored 1, 2, 1, 2, 1, 2 around. (b) A pentagon colored 1, 2, 1, 2 clockwise from the top, with the fifth vertex marked by a question mark; its two dashed edges go to a vertex of color 2 and a vertex of color 1. (c) The pentagon colored 1, 2, 1, 2, 3."}</metadata>
+<metadata id="m3-figure">{"name": "d1-odd-cycle-colors", "source": "figs/D1/d1-odd-cycle-colors.py", "function": "odd_cycle", "labels": ["fig:odd-cycle-colors"], "sha256": "783b8b13d618433658377b8f2e3a4f519a0f2261c7c845bca9058e219c55a651", "alt": "Three cycles. (a) A hexagon with vertices colored 1, 2, 1, 2, 1, 2 around. (b) A pentagon colored 1, 2, 1, 2 clockwise from the top, with the fifth vertex marked by a question mark; its two dashed edges go to a vertex of color 2 and a vertex of color 1. (c) The pentagon colored 1, 2, 1, 2, 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

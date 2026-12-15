@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.58pt" height="162.48pt" viewBox="0 0 365.58 162.48">
 <!-- figure s9-ivp-tiles from figs/S9/s9-ivp-tiles.py, function tiles; fig:ivp-tiles -->
-<metadata id="m3-figure">{"name": "s9-ivp-tiles", "source": "figs/S9/s9-ivp-tiles.py", "function": "tiles", "labels": ["fig:ivp-tiles"], "sha256": "174971d04d62db59a8c2b49cda6bba7704fd65b85ac052a50e27336c06f6f54b", "alt": "Three copies of a floor of 120 by 180 cm: with 54 small tiles, 24 middle tiles and 6 big tiles."}</metadata>
+<metadata id="m3-figure">{"name": "s9-ivp-tiles", "source": "figs/S9/s9-ivp-tiles.py", "function": "tiles", "labels": ["fig:ivp-tiles"], "sha256": "538309ead384f910cdd9cb295c331e8c4601478da72b137765b415223671632a", "alt": "Three copies of a floor of 120 by 180 cm: with 54 small tiles, 24 middle tiles and 6 big tiles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

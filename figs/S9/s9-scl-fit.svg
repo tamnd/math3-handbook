@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.66pt" height="103.03pt" viewBox="0 0 369.66 103.03">
 <!-- figure s9-scl-fit from figs/S9/s9-scl-fit.py, function fit; fig:scl-fit -->
-<metadata id="m3-figure">{"name": "s9-scl-fit", "source": "figs/S9/s9-scl-fit.py", "function": "fit", "labels": ["fig:scl-fit"], "sha256": "3735012bed142831271ee5d9f8e6e551a95fbfeb520aa4878dc1ee8b9305da42", "alt": "Three copies of a space 20 cm by 15 cm. Left: a garden of 24 cm by 16 cm at 1 to 50 sticks out of the space. Middle: a garden of 12 cm by 8 cm at 1 to 100 fits. Right: a garden of 6 cm by 4 cm at 1 to 200 fits but is small."}</metadata>
+<metadata id="m3-figure">{"name": "s9-scl-fit", "source": "figs/S9/s9-scl-fit.py", "function": "fit", "labels": ["fig:scl-fit"], "sha256": "6e6674b37f62c9b30d1dca68d3fbe1ef42c9bb05dd94af337261051f02a4719d", "alt": "Three copies of a space 20 cm by 15 cm. Left: a garden of 24 cm by 16 cm at 1 to 50 sticks out of the space. Middle: a garden of 12 cm by 8 cm at 1 to 100 fits. Right: a garden of 6 cm by 4 cm at 1 to 200 fits but is small."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

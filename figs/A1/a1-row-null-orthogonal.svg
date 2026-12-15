@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.6pt" height="181.29pt" viewBox="0 0 282.6 181.29">
 <!-- figure a1-row-null-orthogonal from figs/A1/a1-row-null-orthogonal.py, function row_null; fig:row-null-orthogonal -->
-<metadata id="m3-figure">{"name": "a1-row-null-orthogonal", "source": "figs/A1/a1-row-null-orthogonal.py", "function": "row_null", "labels": ["fig:row-null-orthogonal"], "sha256": "4e7d5ec60e5660ebd0dd738eb20b1650d953358f2db59a6b052422a0eb9a0424", "alt": "A horizontal plane, the row space of A, holding the two rows r1 = (1, 0, -1) and r2 = (1, 1, 1) as arrows. A line, the null space N(A), stands on the plane at a right angle, with the arrow x = (1, -2, 1) along it."}</metadata>
+<metadata id="m3-figure">{"name": "a1-row-null-orthogonal", "source": "figs/A1/a1-row-null-orthogonal.py", "function": "row_null", "labels": ["fig:row-null-orthogonal"], "sha256": "d5c3e6f9b5c6246a7c1d19bc9be9ce502e7f0c3d39263a918c239f13a1ac8f38", "alt": "A horizontal plane, the row space of A, holding the two rows r1 = (1, 0, -1) and r2 = (1, 1, 1) as arrows. A line, the null space N(A), stands on the plane at a right angle, with the arrow x = (1, -2, 1) along it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

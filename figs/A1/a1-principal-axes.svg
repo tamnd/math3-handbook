@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="184.22pt" viewBox="0 0 364.38 184.22">
 <!-- figure a1-principal-axes from figs/A1/a1-principal-axes.py, function principal_axes; fig:principal-axes -->
-<metadata id="m3-figure">{"name": "a1-principal-axes", "source": "figs/A1/a1-principal-axes.py", "function": "principal_axes", "labels": ["fig:principal-axes"], "sha256": "9200cb76878e2531b6a4c611ae103ea77f016569223ed8d9f0d392743a340d0f", "alt": "Left, a tilted ellipse in the x, y plane with its two axes drawn as the u and v axes. Right, the same ellipse in the u, v plane, where its axes lie along the coordinate axes."}</metadata>
+<metadata id="m3-figure">{"name": "a1-principal-axes", "source": "figs/A1/a1-principal-axes.py", "function": "principal_axes", "labels": ["fig:principal-axes"], "sha256": "e05e4d9ba741b428d4a2d24b59b224abdbe51ccb549d695c0566c89dddf4d40c", "alt": "Left, a tilted ellipse in the x, y plane with its two axes drawn as the u and v axes. Right, the same ellipse in the u, v plane, where its axes lie along the coordinate axes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

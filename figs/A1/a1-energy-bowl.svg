@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.62pt" viewBox="0 0 378.1 140.62">
 <!-- figure a1-energy-bowl from figs/A1/a1-energy-bowl.py, function bowl; fig:energy-bowl -->
-<metadata id="m3-figure">{"name": "a1-energy-bowl", "source": "figs/A1/a1-energy-bowl.py", "function": "bowl", "labels": ["fig:energy-bowl"], "sha256": "5c081950792d1b3f28ff87e97ce5393e3cf7d393ab93ea7d448c85eb16d5f5e1", "alt": "Two panels of level ellipses with a zigzag path toward the centre. On the round bowl the path reaches the centre in a few steps; on the long bowl it zigzags many times."}</metadata>
+<metadata id="m3-figure">{"name": "a1-energy-bowl", "source": "figs/A1/a1-energy-bowl.py", "function": "bowl", "labels": ["fig:energy-bowl"], "sha256": "420fa4b6e6b5707185c261a3176cf86393e105a1978dce19ce4cc32c2e47235e", "alt": "Two panels of level ellipses with a zigzag path toward the centre. On the round bowl the path reaches the centre in a few steps; on the long bowl it zigzags many times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

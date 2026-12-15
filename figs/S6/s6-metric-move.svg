@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.46pt" height="71.25pt" viewBox="0 0 299.46 71.25">
 <!-- figure s6-metric-move from figs/S6/s6-metric-move.py, function move; fig:metric-move -->
-<metadata id="m3-figure">{"name": "s6-metric-move", "source": "figs/S6/s6-metric-move.py", "function": "move", "labels": ["fig:metric-move"], "sha256": "55c90903e00fd31e038abb5fa2de8faeba1e158d082674c775ae0777b92b3248", "alt": "A place value chart. The row 2.45 metres becomes 245 centimetres: each digit moves two places to the left."}</metadata>
+<metadata id="m3-figure">{"name": "s6-metric-move", "source": "figs/S6/s6-metric-move.py", "function": "move", "labels": ["fig:metric-move"], "sha256": "2bff8e62ce878eb081295515acdfdf04e426437040688974ba702faf64b30cf0", "alt": "A place value chart. The row 2.45 metres becomes 245 centimetres: each digit moves two places to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

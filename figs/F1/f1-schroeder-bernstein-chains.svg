@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.58pt" height="81.52pt" viewBox="0 0 378.58 81.52">
 <!-- figure f1-schroeder-bernstein-chains from figs/F1/f1-schroeder-bernstein-chains.py, function chains; fig:schroeder-bernstein-chains -->
-<metadata id="m3-figure">{"name": "f1-schroeder-bernstein-chains", "source": "figs/F1/f1-schroeder-bernstein-chains.py", "function": "chains", "labels": ["fig:schroeder-bernstein-chains"], "sha256": "74826f012b19d29771b51a09a45c4712b1b7ab95a71eae6ea8f0d5a3f016d4c4", "alt": "Two panels, each with a top row of dots A numbered 0 to 9 and a bottom row B numbered 0 to 9. In the first panel, arrows go from each top dot n down to bottom dot n + 1, and from each bottom dot n up to top dot n + 1; the zigzag that starts at top dot 0 is in colour. In the second panel the arrows go from top 0 to bottom 1, top 1 to bottom 0, top 2 to bottom 3, top 3 to bottom 2, and so on."}</metadata>
+<metadata id="m3-figure">{"name": "f1-schroeder-bernstein-chains", "source": "figs/F1/f1-schroeder-bernstein-chains.py", "function": "chains", "labels": ["fig:schroeder-bernstein-chains"], "sha256": "0a272aeaeabaa9cd27f522a96440a2d40c886c26e9f456b933ac619c680bc1ad", "alt": "Two panels, each with a top row of dots A numbered 0 to 9 and a bottom row B numbered 0 to 9. In the first panel, arrows go from each top dot n down to bottom dot n + 1, and from each bottom dot n up to top dot n + 1; the zigzag that starts at top dot 0 is in colour. In the second panel the arrows go from top 0 to bottom 1, top 1 to bottom 0, top 2 to bottom 3, top 3 to bottom 2, and so on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

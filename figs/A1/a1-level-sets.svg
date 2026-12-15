@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.89pt" viewBox="0 0 378.07 131.89">
 <!-- figure a1-level-sets from figs/A1/a1-level-sets.py, function level_sets; fig:level-sets -->
-<metadata id="m3-figure">{"name": "a1-level-sets", "source": "figs/A1/a1-level-sets.py", "function": "level_sets", "labels": ["fig:level-sets"], "sha256": "04c3e1dd873afb248f78ec96715d299e36cf8d0d4537afeeb422ba2ab9da3d41", "alt": "Three panels of level curves: nested ellipses; hyperbolas around two crossing lines; parallel lines on both sides of one line."}</metadata>
+<metadata id="m3-figure">{"name": "a1-level-sets", "source": "figs/A1/a1-level-sets.py", "function": "level_sets", "labels": ["fig:level-sets"], "sha256": "e9992f56dea1d86f5c7ce2f25f4ed95c5e80135d87509be765ae65fd93b82905", "alt": "Three panels of level curves: nested ellipses; hyperbolas around two crossing lines; parallel lines on both sides of one line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

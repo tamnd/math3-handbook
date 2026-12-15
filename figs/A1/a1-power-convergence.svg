@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.98pt" height="176.93pt" viewBox="0 0 291.98 176.93">
 <!-- figure a1-power-convergence from figs/A1/a1-power-convergence.py, function power_convergence; fig:power-convergence -->
-<metadata id="m3-figure">{"name": "a1-power-convergence", "source": "figs/A1/a1-power-convergence.py", "function": "power_convergence", "labels": ["fig:power-convergence"], "sha256": "96fed703e884bd6c7ad47f2c66444c933ab56d66aa3077a2fb6b2048bf36b155", "alt": "Three falling lines on a scale of powers of ten against the step number. The steepest reaches about 10 to the -12 after 30 steps, the middle one 10 to the -9, and the flattest only about 10 to the -1.5."}</metadata>
+<metadata id="m3-figure">{"name": "a1-power-convergence", "source": "figs/A1/a1-power-convergence.py", "function": "power_convergence", "labels": ["fig:power-convergence"], "sha256": "98c0d211a4d19aaa7f664bea1e6ca56577b4dea2b8bcc489e0c064993f52bb9c", "alt": "Three falling lines on a scale of powers of ten against the step number. The steepest reaches about 10 to the -12 after 30 steps, the middle one 10 to the -9, and the flattest only about 10 to the -1.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

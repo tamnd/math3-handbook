@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.89pt" height="95.35pt" viewBox="0 0 299.89 95.35">
 <!-- figure d1-bfs-layers from figs/D1/d1-bfs-layers.py, function layers; fig:bfs-layers -->
-<metadata id="m3-figure">{"name": "d1-bfs-layers", "source": "figs/D1/d1-bfs-layers.py", "function": "layers", "labels": ["fig:bfs-layers"], "sha256": "40106512358a3898419c97af3a4c81bb46cab30060effa77b91684811e97fd5b", "alt": "A graph drawn in five columns. The column on the left holds only the vertex s. The next columns hold the vertices at distance 1, 2, 3 and 4 from s, with 3, 3, 2 and 2 vertices; the distance is written under each column. Coloured edges form a tree that reaches each vertex from the previous column; grey edges join vertices of one column or of two neighbouring columns."}</metadata>
+<metadata id="m3-figure">{"name": "d1-bfs-layers", "source": "figs/D1/d1-bfs-layers.py", "function": "layers", "labels": ["fig:bfs-layers"], "sha256": "22d14b032c481f6aa522ed9e63905ff709855af969cfd592231f38df4de86ee8", "alt": "A graph drawn in five columns. The column on the left holds only the vertex s. The next columns hold the vertices at distance 1, 2, 3 and 4 from s, with 3, 3, 2 and 2 vertices; the distance is written under each column. Coloured edges form a tree that reaches each vertex from the previous column; grey edges join vertices of one column or of two neighbouring columns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

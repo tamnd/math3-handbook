@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.11pt" height="137.18pt" viewBox="0 0 371.11 137.18">
 <!-- figure a1-product-rule from figs/A1/a1-product-rule.py, function product; fig:product-rule -->
-<metadata id="m3-figure">{"name": "a1-product-rule", "source": "figs/A1/a1-product-rule.py", "function": "product", "labels": ["fig:product-rule"], "sha256": "60ac1dc329e641b47d4fbb4ecc7e7b8ee49e25132417e597d8fb2aeb30bf6f68"}</metadata>
+<metadata id="m3-figure">{"name": "a1-product-rule", "source": "figs/A1/a1-product-rule.py", "function": "product", "labels": ["fig:product-rule"], "sha256": "2597229cdf109a7cd04de458b3a2d3d0d533ab5209bfcf88e5e89587674daadd"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

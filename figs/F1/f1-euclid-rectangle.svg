@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.63pt" height="101.23pt" viewBox="0 0 356.63 101.23">
 <!-- figure f1-euclid-rectangle from figs/F1/f1-euclid-rectangle.py, function rect; fig:euclid-rectangle -->
-<metadata id="m3-figure">{"name": "f1-euclid-rectangle", "source": "figs/F1/f1-euclid-rectangle.py", "function": "rect", "labels": ["fig:euclid-rectangle"], "sha256": "605cee481728b191012a837b4edaed632b8b61e7b5bd918cb98ddd75a2d2879d", "alt": "Two rectangles cut into squares. The first, 30 by 12, holds two squares of side 12 and two of side 6. The second, 21 by 13, holds squares of sides 13, 8, 5, 3, 2, 1 and 1, which get smaller in a spiral."}</metadata>
+<metadata id="m3-figure">{"name": "f1-euclid-rectangle", "source": "figs/F1/f1-euclid-rectangle.py", "function": "rect", "labels": ["fig:euclid-rectangle"], "sha256": "080080d69c05f532dc0d897d577c6ad85726022b7d650eb598487c71bf1171e0", "alt": "Two rectangles cut into squares. The first, 30 by 12, holds two squares of side 12 and two of side 6. The second, 21 by 13, holds squares of sides 13, 8, 5, 3, 2, 1 and 1, which get smaller in a spiral."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

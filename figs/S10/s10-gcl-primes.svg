@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.98pt" height="164.97pt" viewBox="0 0 233.98 164.97">
 <!-- figure s10-gcl-primes from figs/S10/s10-gcl-primes.py, function primes_fig; fig:gcl-primes -->
-<metadata id="m3-figure">{"name": "s10-gcl-primes", "source": "figs/S10/s10-gcl-primes.py", "function": "primes_fig", "labels": ["fig:gcl-primes"], "sha256": "12c72da7b65aeff380f9f442c9b776e90f8a267d87c4e52bc1b98e2786bb5df9", "alt": "Two overlapping circles. The left circle is marked 360 and the right circle 84. The overlap holds the primes 2, 2 and 3. The left part alone holds 2, 3 and 5. The right part alone holds 7."}</metadata>
+<metadata id="m3-figure">{"name": "s10-gcl-primes", "source": "figs/S10/s10-gcl-primes.py", "function": "primes_fig", "labels": ["fig:gcl-primes"], "sha256": "0f09d68e83e7117ab8a6ba4e8c05c27dc992bc5bb0b1724f8706bce7ff5ae1c5", "alt": "Two overlapping circles. The left circle is marked 360 and the right circle 84. The overlap holds the primes 2, 2 and 3. The left part alone holds 2, 3 and 5. The right part alone holds 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

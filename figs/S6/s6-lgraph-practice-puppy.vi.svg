@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.16pt" height="203.38pt" viewBox="0 0 299.16 203.38">
 <!-- figure s6-lgraph-practice-puppy from figs/S6/s6-lgraph-practice-puppy.py, function puppy; fig:lgraph-practice-puppy -->
-<metadata id="m3-figure">{"name": "s6-lgraph-practice-puppy", "source": "figs/S6/s6-lgraph-practice-puppy.py", "function": "puppy", "labels": ["fig:lgraph-practice-puppy"], "sha256": "22bb75eee19f2708e358bd2de2e84b0c665b462cecd227c6d134b6ed70865da0", "alt": "A line graph of the mass of a puppy from month 2 to month 7, with a scale from 0 to 8 kilograms and a line at each half kilogram."}</metadata>
+<metadata id="m3-figure">{"name": "s6-lgraph-practice-puppy", "source": "figs/S6/s6-lgraph-practice-puppy.py", "function": "puppy", "labels": ["fig:lgraph-practice-puppy"], "sha256": "a93568810e72b4094546e9ea4afe465b7d732c311aae2d6246111530dff9d3bb", "alt": "A line graph of the mass of a puppy from month 2 to month 7, with a scale from 0 to 8 kilograms and a line at each half kilogram."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

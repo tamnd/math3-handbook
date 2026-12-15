@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="146.16pt" viewBox="0 0 378.1 146.16">
 <!-- figure a1-volume-scaling from figs/A1/a1-volume-scaling.py, function scaling; fig:volume-scaling -->
-<metadata id="m3-figure">{"name": "a1-volume-scaling", "source": "figs/A1/a1-volume-scaling.py", "function": "scaling", "labels": ["fig:volume-scaling"], "sha256": "bdf66cab46db483e31d6aa66cfd8060ea22a814b0447d2e07cb127e966fab6a1"}</metadata>
+<metadata id="m3-figure">{"name": "a1-volume-scaling", "source": "figs/A1/a1-volume-scaling.py", "function": "scaling", "labels": ["fig:volume-scaling"], "sha256": "d689dd2de6d0d9ac286873c259e82d5c332bdd46b52f59104834d7910d14fcff"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

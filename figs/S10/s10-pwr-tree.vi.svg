@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.01pt" height="144.26pt" viewBox="0 0 319.01 144.26">
 <!-- figure s10-pwr-tree from figs/S10/s10-pwr-tree.py, function tree; fig:pwr-tree -->
-<metadata id="m3-figure">{"name": "s10-pwr-tree", "source": "figs/S10/s10-pwr-tree.py", "function": "tree", "labels": ["fig:pwr-tree"], "sha256": "d2aeee2868717b750d953eee0b967e5fe401cc7da24be287f223c067a39ab255", "alt": "A tree of four boxes. At the bottom right, step 1: 5 minus 7 equals minus 2. Above it, step 3: 2 times minus 2 equals minus 4. At the left, step 2: 3 squared equals 9. At the top, step 4: 9 plus minus 4 equals 5."}</metadata>
+<metadata id="m3-figure">{"name": "s10-pwr-tree", "source": "figs/S10/s10-pwr-tree.py", "function": "tree", "labels": ["fig:pwr-tree"], "sha256": "8e6dede48c43124eb46cf5a53153d2b006221991447cb6f85c6681299bef6ec4", "alt": "A tree of four boxes. At the bottom right, step 1: 5 minus 7 equals minus 2. Above it, step 3: 2 times minus 2 equals minus 4. At the left, step 2: 3 squared equals 9. At the top, step 4: 9 plus minus 4 equals 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="139.87pt" height="139.84pt" viewBox="0 0 139.87 139.84">
 <!-- figure f1-odd-squares from figs/F1/f1-odd-squares.py, function odd; fig:odd-squares -->
-<metadata id="m3-figure">{"name": "f1-odd-squares", "source": "figs/F1/f1-odd-squares.py", "function": "odd", "labels": ["fig:odd-squares"], "sha256": "0eaa99824eb8e41a5ce1078bb61356658685001e93f81b3649d64f10ad67980c", "alt": "A five by five square of small squares, cut into L-shapes that grow from the bottom left corner. The shapes have 1, 3, 5, 7 and 9 squares and are shaded and white in turn; the number of squares is written at the corner of each L."}</metadata>
+<metadata id="m3-figure">{"name": "f1-odd-squares", "source": "figs/F1/f1-odd-squares.py", "function": "odd", "labels": ["fig:odd-squares"], "sha256": "136601c7550237a1367ba63eec16aa663f2e7669569980eb332eec20269370cc", "alt": "A five by five square of small squares, cut into L-shapes that grow from the bottom left corner. The shapes have 1, 3, 5, 7 and 9 squares and are shaded and white in turn; the number of squares is written at the corner of each L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.09pt" height="169.59pt" viewBox="0 0 375.09 169.59">
 <!-- figure a1-variance-direction from figs/A1/a1-variance-direction.py, function var_dir; fig:variance-direction -->
-<metadata id="m3-figure">{"name": "a1-variance-direction", "source": "figs/A1/a1-variance-direction.py", "function": "var_dir", "labels": ["fig:variance-direction"], "sha256": "6547bbe54d98c8c78a18e8fe27516dbb7436c93190ad52f68ccc7685de1688f0", "alt": "Left: five points around the origin and a closed curve shaped like a peanut, long along the line y = x, where it reaches distance 3, and pinched along y = -x, where it reaches distance one third. Right: a wave that starts at 5 at angle 0, rises to 9 at 45 degrees, falls to 1 at 135 degrees and returns to 5 at 180 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "a1-variance-direction", "source": "figs/A1/a1-variance-direction.py", "function": "var_dir", "labels": ["fig:variance-direction"], "sha256": "60a60cbd37af20ff0f9b32370ce871b692696d53c864c5bf0fbf0733473baff5", "alt": "Left: five points around the origin and a closed curve shaped like a peanut, long along the line y = x, where it reaches distance 3, and pinched along y = -x, where it reaches distance one third. Right: a wave that starts at 5 at angle 0, rises to 9 at 45 degrees, falls to 1 at 135 degrees and returns to 5 at 180 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.96pt" height="182.07pt" viewBox="0 0 292.96 182.07">
 <!-- figure d1-sample-space-dice from figs/D1/d1-sample-space-dice.py, function dice; fig:sample-space-dice -->
-<metadata id="m3-figure">{"name": "d1-sample-space-dice", "source": "figs/D1/d1-sample-space-dice.py", "function": "dice", "labels": ["fig:sample-space-dice"], "sha256": "ed782137bade6d13057505820123815533fddcb71bbb1a33334469ff4155d8c3", "alt": "A six by six grid of cells. The columns are the numbers 1 to 6 of the blue die, the rows the numbers 1 to 6 of the red die, with 1 at the bottom. The six cells on the diagonal from the top left to the bottom right, where the sum is 7, are shaded. The top row, where the red die shows 6, has a thick frame."}</metadata>
+<metadata id="m3-figure">{"name": "d1-sample-space-dice", "source": "figs/D1/d1-sample-space-dice.py", "function": "dice", "labels": ["fig:sample-space-dice"], "sha256": "fa8d41cd84ef84d072250afc39b5d8b24e158478366d696800d25d74687287e5", "alt": "A six by six grid of cells. The columns are the numbers 1 to 6 of the blue die, the rows the numbers 1 to 6 of the red die, with 1 at the bottom. The six cells on the diagonal from the top left to the bottom right, where the sum is 7, are shaded. The top row, where the red die shows 6, has a thick frame."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

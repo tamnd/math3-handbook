@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.45pt" height="154.83pt" viewBox="0 0 376.45 154.83">
 <!-- figure a1-orthogonal-maps from figs/A1/a1-orthogonal-maps.py, function orthogonal_maps; fig:orthogonal-maps -->
-<metadata id="m3-figure">{"name": "a1-orthogonal-maps", "source": "figs/A1/a1-orthogonal-maps.py", "function": "orthogonal_maps", "labels": ["fig:orthogonal-maps"], "sha256": "3c71f8292a0b87afa8cc72c9a64a5de49ab439307e85957a31755a703e201651", "alt": "Two panels with a small flag near the origin. On the left the flag is turned by 60 degrees about the origin and still points the same way round. On the right it is reflected across a dashed line at 30 degrees, and the reflected flag points the other way round."}</metadata>
+<metadata id="m3-figure">{"name": "a1-orthogonal-maps", "source": "figs/A1/a1-orthogonal-maps.py", "function": "orthogonal_maps", "labels": ["fig:orthogonal-maps"], "sha256": "40028e986f2fd6065805a1c7d4ee47f04a018b2c84cad2f82be56cc2960a3116", "alt": "Two panels with a small flag near the origin. On the left the flag is turned by 60 degrees about the origin and still points the same way round. On the right it is reflected across a dashed line at 30 degrees, and the reflected flag points the other way round."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

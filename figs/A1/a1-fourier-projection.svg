@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.77pt" height="101.64pt" viewBox="0 0 301.77 101.64">
 <!-- figure a1-fourier-projection from figs/A1/a1-fourier-projection.py, function projection; fig:fourier-projection -->
-<metadata id="m3-figure">{"name": "a1-fourier-projection", "source": "figs/A1/a1-fourier-projection.py", "function": "projection", "labels": ["fig:fourier-projection"], "sha256": "5a8784038a9dd5760e1bed26ad158ea5ceb96fd10b7badb79f4b8f9b671d920c", "alt": "A plane drawn in perspective, spanned by two directions labelled sin t and sin 3t. A long arrow f leaves the origin and ends a little above the plane. Its projection p lies in the plane, mostly along sin t and a little along sin 3t, and a short dashed segment from p up to f meets the plane at a right angle."}</metadata>
+<metadata id="m3-figure">{"name": "a1-fourier-projection", "source": "figs/A1/a1-fourier-projection.py", "function": "projection", "labels": ["fig:fourier-projection"], "sha256": "11dbfce915fb557ba4e0de0fc9c8dca5459b0c763d58295037c8f26711170fd2", "alt": "A plane drawn in perspective, spanned by two directions labelled sin t and sin 3t. A long arrow f leaves the origin and ends a little above the plane. Its projection p lies in the plane, mostly along sin t and a little along sin 3t, and a short dashed segment from p up to f meets the plane at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

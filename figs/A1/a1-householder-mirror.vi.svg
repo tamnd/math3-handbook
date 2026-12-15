@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.92pt" height="113.91pt" viewBox="0 0 373.92 113.91">
 <!-- figure a1-householder-mirror from figs/A1/a1-householder-mirror.py, function mirror; fig:householder-mirror -->
-<metadata id="m3-figure">{"name": "a1-householder-mirror", "source": "figs/A1/a1-householder-mirror.py", "function": "mirror", "labels": ["fig:householder-mirror"], "sha256": "72f6e38eec17c67b721dd8b1b915ffada7effc60ab6f56f07a924a21aa1726bb", "alt": "Two panels with the arrow x = (3, 4). On the left a dashed mirror line through the origin, at a right angle to v = (-2, 4), reflects x onto (5, 0). On the right another mirror, at a right angle to v = (8, 4), reflects x onto (-5, 0). An arc of radius 5 joins x to its image in each panel."}</metadata>
+<metadata id="m3-figure">{"name": "a1-householder-mirror", "source": "figs/A1/a1-householder-mirror.py", "function": "mirror", "labels": ["fig:householder-mirror"], "sha256": "2ba77625297852a1ed5991b9abd201c782337f005e9e55242ed1b86d550efaff", "alt": "Two panels with the arrow x = (3, 4). On the left a dashed mirror line through the origin, at a right angle to v = (-2, 4), reflects x onto (5, 0). On the right another mirror, at a right angle to v = (8, 4), reflects x onto (-5, 0). An arc of radius 5 joins x to its image in each panel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.42pt" height="134.77pt" viewBox="0 0 349.42 134.77">
 <!-- figure f1-peano-chain from figs/F1/f1-peano-chain.py, function peano; fig:peano-chain -->
-<metadata id="m3-figure">{"name": "f1-peano-chain", "source": "figs/F1/f1-peano-chain.py", "function": "peano", "labels": ["fig:peano-chain"], "sha256": "943f5dec4fefb1c95e125c72cd353aec48b40426e48463f52b8ee9b780c6cc16", "alt": "Four rows of dots joined by arrows. Row a: 0, 1, 2, 3, 4, 5 and dots, each arrow to the next number. Row b: 0, 1, 2, 3, and an arrow from 3 back to 1. Row c: 0, 1, 2, and an arrow from 2 back to 0. Row d: the chain 0, 1, 2, 3, 4, 5 and dots, and below it a second chain 1/2, 3/2, 5/2, 7/2, 9/2 and dots, not joined to the first."}</metadata>
+<metadata id="m3-figure">{"name": "f1-peano-chain", "source": "figs/F1/f1-peano-chain.py", "function": "peano", "labels": ["fig:peano-chain"], "sha256": "fa168dfab5590496dd670677278297e61eb04e758a57a5d7b12253bbf0523bf8", "alt": "Four rows of dots joined by arrows. Row a: 0, 1, 2, 3, 4, 5 and dots, each arrow to the next number. Row b: 0, 1, 2, 3, and an arrow from 3 back to 1. Row c: 0, 1, 2, and an arrow from 2 back to 0. Row d: the chain 0, 1, 2, 3, 4, 5 and dots, and below it a second chain 1/2, 3/2, 5/2, 7/2, 9/2 and dots, not joined to the first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

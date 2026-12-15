@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="98.62pt" viewBox="0 0 378.1 98.62">
 <!-- figure a1-svd-opening from figs/A1/a1-svd-opening.py, function opening; fig:svd-opening -->
-<metadata id="m3-figure">{"name": "a1-svd-opening", "source": "figs/A1/a1-svd-opening.py", "function": "opening", "labels": ["fig:svd-opening"], "sha256": "3b73bc669446d7bfd19d03688798fdaa097cb3bdf32cb6f0de974519500c5d27", "alt": "Four panels. The unit circle with v1 and v2; the same circle turned so that v1 and v2 lie on the axes; an ellipse stretched along the axes; the ellipse turned so that its axes lie along u1 and u2."}</metadata>
+<metadata id="m3-figure">{"name": "a1-svd-opening", "source": "figs/A1/a1-svd-opening.py", "function": "opening", "labels": ["fig:svd-opening"], "sha256": "558ca89196913d7242a42eb5088fcb9c0531116438b63149b9bbe1b5f31238c8", "alt": "Four panels. The unit circle with v1 and v2; the same circle turned so that v1 and v2 lie on the axes; an ellipse stretched along the axes; the ellipse turned so that its axes lie along u1 and u2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

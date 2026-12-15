@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.42pt" height="135.67pt" viewBox="0 0 375.42 135.67">
 <!-- figure d11-xtr-matching from figs/D11/d11-xtr-matching.py, function matching; fig:xtr-matching -->
-<metadata id="m3-figure">{"name": "d11-xtr-matching", "source": "figs/D11/d11-xtr-matching.py", "function": "matching", "labels": ["fig:xtr-matching"], "sha256": "3390da79b1a313114da0b59c3e1018630314380dedb182b4a6e44d75874ff34c", "alt": "Two panels with the same five red points, drawn filled, and five blue points, drawn hollow. Left, the matching where the uncrossing process stops, total length 8.03: no two segments cross. Right, the matching of least total length, 6.51, with shorter segments, none crossing."}</metadata>
+<metadata id="m3-figure">{"name": "d11-xtr-matching", "source": "figs/D11/d11-xtr-matching.py", "function": "matching", "labels": ["fig:xtr-matching"], "sha256": "331b08dd76dd7f9ab2407a9e35d03416b78b7a4184296d4921386804bdb762cc", "alt": "Two panels with the same five red points, drawn filled, and five blue points, drawn hollow. Left, the matching where the uncrossing process stops, total length 8.03: no two segments cross. Right, the matching of least total length, 6.51, with shorter segments, none crossing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

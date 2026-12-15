@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.02pt" height="150.07pt" viewBox="0 0 283.02 150.07">
 <!-- figure s6-ddiv-shrink from figs/S6/s6-ddiv-shrink.py, function shrink; fig:ddiv-shrink -->
-<metadata id="m3-figure">{"name": "s6-ddiv-shrink", "source": "figs/S6/s6-ddiv-shrink.py", "function": "shrink", "labels": ["fig:ddiv-shrink"], "sha256": "5bf682a8b38a6852356297a31d9f1170220f4b1bbf3adeb02bc5ea5e37f5aa35", "alt": "Five bars for 3 divided by 3, 1.5, 1, 0.5 and 0.25. Their lengths are 1, 2, 3, 6 and 12. A dashed line at 3 shows that the last two bars are longer than 3."}</metadata>
+<metadata id="m3-figure">{"name": "s6-ddiv-shrink", "source": "figs/S6/s6-ddiv-shrink.py", "function": "shrink", "labels": ["fig:ddiv-shrink"], "sha256": "d80e0182f2ca59b682d9dc1bb5e418627c555f6fa066e1a3edfa0dced3c019d3", "alt": "Five bars for 3 divided by 3, 1.5, 1, 0.5 and 0.25. Their lengths are 1, 2, 3, 6 and 12. A dashed line at 3 shows that the last two bars are longer than 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

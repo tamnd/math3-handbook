@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.5pt" height="135.33pt" viewBox="0 0 320.5 135.33">
 <!-- figure a1-signed-area from figs/A1/a1-signed-area.py, function signed_area; fig:signed-area -->
-<metadata id="m3-figure">{"name": "a1-signed-area", "source": "figs/A1/a1-signed-area.py", "function": "signed_area", "labels": ["fig:signed-area"], "sha256": "437134058d3dd667a1693edd65c3afb55606da6363c92c57beb9d76c10e2336e"}</metadata>
+<metadata id="m3-figure">{"name": "a1-signed-area", "source": "figs/A1/a1-signed-area.py", "function": "signed_area", "labels": ["fig:signed-area"], "sha256": "3cc4ca1ac5d171c446db9cb78d259dc61426f84d1f734392b07dbd0900a6ace9"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

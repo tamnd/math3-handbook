@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.32pt" height="49.9pt" viewBox="0 0 285.32 49.9">
 <!-- figure d1-egf-derangements from figs/D1/d1-egf-derangements.py, function egf_derangements; fig:gf-egf-derangements -->
-<metadata id="m3-figure">{"name": "d1-egf-derangements", "source": "figs/D1/d1-egf-derangements.py", "function": "egf_derangements", "labels": ["fig:gf-egf-derangements"], "sha256": "2e9840dbf149e2b5b158459724983261ba4a95dbcd70438560ab598c9234391a", "alt": "Two rows of the numbers 1 to 7, one above the other. Arrows go from each number in the top row to its image in the bottom row. The arrows from 2 and from 5 go straight down and are grey; the other five arrows cross and are coloured. Labels name 2 and 5 the fixed points and the rest a derangement of 1, 3, 4, 6 and 7."}</metadata>
+<metadata id="m3-figure">{"name": "d1-egf-derangements", "source": "figs/D1/d1-egf-derangements.py", "function": "egf_derangements", "labels": ["fig:gf-egf-derangements"], "sha256": "341d8620c960296ed918a40942a3d08be8573726b4c54eb823eabec25d9318a2", "alt": "Two rows of the numbers 1 to 7, one above the other. Arrows go from each number in the top row to its image in the bottom row. The arrows from 2 and from 5 go straight down and are grey; the other five arrows cross and are coloured. Labels name 2 and 5 the fixed points and the rest a derangement of 1, 3, 4, 6 and 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

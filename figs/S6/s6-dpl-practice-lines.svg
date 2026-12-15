@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.22pt" height="80.12pt" viewBox="0 0 294.22 80.12">
 <!-- figure s6-dpl-practice-lines from figs/S6/s6-dpl-practice-lines.py, function practice_lines; fig:dpl-practice-lines -->
-<metadata id="m3-figure">{"name": "s6-dpl-practice-lines", "source": "figs/S6/s6-dpl-practice-lines.py", "function": "practice_lines", "labels": ["fig:dpl-practice-lines"], "sha256": "e50a4226aaa4a470db53a788014dbaa48430f077703bf324bcdfad879e8b9871", "alt": "Two number lines. The first goes from 0.6 to 0.7 in hundredths, with points A and B. The second goes from 2.4 to 2.41 in thousandths, with points C and D."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dpl-practice-lines", "source": "figs/S6/s6-dpl-practice-lines.py", "function": "practice_lines", "labels": ["fig:dpl-practice-lines"], "sha256": "b420c7803aee379382382c882a1da20d7e9df490b55245fa9d1931ad8ef9f3e3", "alt": "Two number lines. The first goes from 0.6 to 0.7 in hundredths, with points A and B. The second goes from 2.4 to 2.41 in thousandths, with points C and D."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="210.92pt" height="171.66pt" viewBox="0 0 210.92 171.66">
 <!-- figure s11-for-taxi-graph from figs/S11/s11-for-taxi-graph.py; fig:for-taxi-graph -->
-<metadata id="m3-figure">{"name": "s11-for-taxi-graph", "source": "figs/S11/s11-for-taxi-graph.py", "function": "", "labels": ["fig:for-taxi-graph"], "sha256": "8430d08a4c1fc17ddbe0fa4229855dc5b565b5a292a78d83f4c0d4363f47bb91"}</metadata>
+<metadata id="m3-figure">{"name": "s11-for-taxi-graph", "source": "figs/S11/s11-for-taxi-graph.py", "function": "", "labels": ["fig:for-taxi-graph"], "sha256": "27fe9bd570dab3d75eca2fbdab1579305f12435dfc6bdf0658f5bcb64d0de330"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

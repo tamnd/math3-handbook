@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.06pt" height="108.28pt" viewBox="0 0 306.06 108.28">
 <!-- figure s6-lgraph-draw-steps from figs/S6/s6-lgraph-draw-steps.py, function steps; fig:lgraph-draw-steps -->
-<metadata id="m3-figure">{"name": "s6-lgraph-draw-steps", "source": "figs/S6/s6-lgraph-draw-steps.py", "function": "steps", "labels": ["fig:lgraph-draw-steps"], "sha256": "d87d7e0e8dd170abd2b8ab3a6a36ede3bb5f3a0f3ba241f670b666f1a72484ac", "alt": "Three steps of a line graph of a bean plant: first the axes with a scale, then the points from the table, then the points joined by straight lines."}</metadata>
+<metadata id="m3-figure">{"name": "s6-lgraph-draw-steps", "source": "figs/S6/s6-lgraph-draw-steps.py", "function": "steps", "labels": ["fig:lgraph-draw-steps"], "sha256": "b4b71b1e949eee325bef0560b540ee00e7339cc1c2e1d748318803de1a01ae27", "alt": "Three steps of a line graph of a bean plant: first the axes with a scale, then the points from the table, then the points joined by straight lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

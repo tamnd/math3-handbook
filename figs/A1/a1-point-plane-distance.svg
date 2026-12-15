@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.59pt" height="161.62pt" viewBox="0 0 254.59 161.62">
 <!-- figure a1-point-plane-distance from figs/A1/a1-point-plane-distance.py, function distance; fig:point-plane-distance -->
-<metadata id="m3-figure">{"name": "a1-point-plane-distance", "source": "figs/A1/a1-point-plane-distance.py", "function": "distance", "labels": ["fig:point-plane-distance"], "sha256": "82e4a3d59ff4a47e6bff89486d80023c378289b6a8b4a16b385d92b3bdca9a8b"}</metadata>
+<metadata id="m3-figure">{"name": "a1-point-plane-distance", "source": "figs/A1/a1-point-plane-distance.py", "function": "distance", "labels": ["fig:point-plane-distance"], "sha256": "27cd1974f16bb9c3681dbe9388cc28dd950aba61efb96c225657cdff93690e49"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

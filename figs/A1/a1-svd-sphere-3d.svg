@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.84pt" height="124.14pt" viewBox="0 0 329.84 124.14">
 <!-- figure a1-svd-sphere-3d from figs/A1/a1-svd-sphere-3d.py, function sphere; fig:svd-sphere-3d -->
-<metadata id="m3-figure">{"name": "a1-svd-sphere-3d", "source": "figs/A1/a1-svd-sphere-3d.py", "function": "sphere", "labels": ["fig:svd-sphere-3d"], "sha256": "927a1774e59567c0b27034538c6c1dff886f0a9800dc08642c6811a878b4366f", "alt": "Left: a wire sphere with three perpendicular unit vectors v1, v2, v3. Right: a wire ellipsoid, long in one direction, middle in another and thin in the third, with its three axes drawn as sigma_i u_i."}</metadata>
+<metadata id="m3-figure">{"name": "a1-svd-sphere-3d", "source": "figs/A1/a1-svd-sphere-3d.py", "function": "sphere", "labels": ["fig:svd-sphere-3d"], "sha256": "c6b2100977e9dc44efc1b427efb50454f78a3f1a21da2f8996b8a3de4e879cce", "alt": "Left: a wire sphere with three perpendicular unit vectors v1, v2, v3. Right: a wire ellipsoid, long in one direction, middle in another and thin in the third, with its three axes drawn as sigma_i u_i."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="219.82pt" height="66.75pt" viewBox="0 0 219.82 66.75">
 <!-- figure s11-sam-chain from figs/S11/s11-sam-chain.py; fig:sam-chain -->
-<metadata id="m3-figure">{"name": "s11-sam-chain", "source": "figs/S11/s11-sam-chain.py", "function": "", "labels": ["fig:sam-chain"], "sha256": "ae7ebfa9b3353821c943efc283d1efec9919df63a249721bce998cd359ba16eb"}</metadata>
+<metadata id="m3-figure">{"name": "s11-sam-chain", "source": "figs/S11/s11-sam-chain.py", "function": "", "labels": ["fig:sam-chain"], "sha256": "ceb0a76648931d1ed35bcc9818dbd265f4a8666fabd3edc79e702fc4300c8292"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

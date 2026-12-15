@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="92.43pt" viewBox="0 0 302.16 92.43">
 <!-- figure s6-metric-game from figs/S6/s6-metric-game.py, function game; fig:metric-game -->
-<metadata id="m3-figure">{"name": "s6-metric-game", "source": "figs/S6/s6-metric-game.py", "function": "game", "labels": ["fig:metric-game"], "sha256": "58f4066f3da434d5c2f1613d16fdeaf7d209640a5f1931a49459b6accd48897d", "alt": "Eight cards in two rows: 0.5 m, 0.35 kg, 2.5 L, 1200 m, 350 g, 50 cm, 2500 mL and 1.2 km."}</metadata>
+<metadata id="m3-figure">{"name": "s6-metric-game", "source": "figs/S6/s6-metric-game.py", "function": "game", "labels": ["fig:metric-game"], "sha256": "913dfebbb4b8b2e812eea0c2d82748f4172838a73b4353e55de4378cf1266508", "alt": "Eight cards in two rows: 0.5 m, 0.35 kg, 2.5 L, 1200 m, 350 g, 50 cm, 2500 mL and 1.2 km."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

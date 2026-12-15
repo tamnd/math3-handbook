@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.46pt" height="100.94pt" viewBox="0 0 302.46 100.94">
 <!-- figure s6-rnd-practice-squares from figs/S6/s6-rnd-practice-squares.py, function practice_squares; fig:rnd-practice-squares -->
-<metadata id="m3-figure">{"name": "s6-rnd-practice-squares", "source": "figs/S6/s6-rnd-practice-squares.py", "function": "practice_squares", "labels": ["fig:rnd-practice-squares"], "sha256": "3470e8812dcc063b6fedc9819aed1f7b27dc0c488aa2386d693f4c03f636da55", "alt": "Three hundred squares, labelled a, b and c, with some cells shaded in each."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rnd-practice-squares", "source": "figs/S6/s6-rnd-practice-squares.py", "function": "practice_squares", "labels": ["fig:rnd-practice-squares"], "sha256": "c49b17493a10299c700500726a7674db1427336bc212da1a870f974e076b1428", "alt": "Three hundred squares, labelled a, b and c, with some cells shaded in each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

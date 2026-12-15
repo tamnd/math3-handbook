@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.6pt" height="136.41pt" viewBox="0 0 297.6 136.41">
 <!-- figure d1-derangement-ratio from figs/D1/d1-derangement-ratio.py, function ratio; fig:ie-ratio -->
-<metadata id="m3-figure">{"name": "d1-derangement-ratio", "source": "figs/D1/d1-derangement-ratio.py", "function": "ratio", "labels": ["fig:ie-ratio"], "sha256": "d9171720129b596e9b0c5a290d3cb5a26eff3f81a9dd52ea40f62611b0c0a233", "alt": "Points at n = 1 to 10 for the proportion of derangements, joined by thin lines: 0, 0.5, 0.33, 0.375, 0.367, and then so close to the dashed line at 1/e, about 0.368, that they lie on it."}</metadata>
+<metadata id="m3-figure">{"name": "d1-derangement-ratio", "source": "figs/D1/d1-derangement-ratio.py", "function": "ratio", "labels": ["fig:ie-ratio"], "sha256": "b879bbc5dcea875e3b0d68089dfbdd9ae215f2bcc1b6c9c15eddcef77177e8ed", "alt": "Points at n = 1 to 10 for the proportion of derangements, joined by thin lines: 0, 0.5, 0.33, 0.375, 0.367, and then so close to the dashed line at 1/e, about 0.368, that they lie on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

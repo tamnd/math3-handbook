@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="191.32pt" height="166.82pt" viewBox="0 0 191.32 166.82">
 <!-- figure f1-lean-forall from figs/F1/f1-lean-forall.py, function lean_forall; fig:quant-lean-forall -->
-<metadata id="m3-figure">{"name": "f1-lean-forall", "source": "figs/F1/f1-lean-forall.py", "function": "lean_forall", "labels": ["fig:quant-lean-forall"], "sha256": "398e6f357ba75772aec25ffe0a2ddfcb30dbb99e5cf4b685c184066549f7db90", "alt": "Left: the numbers 0, 1, 2, 3 and dots below them. Right: boxes labelled a proof of P 0, a proof of P 1, a proof of P 2, a proof of P 3, and dots. Arrows go from each number to its box, and above the arrows the label h colon for all n, P n. Below: a box split in two, the witness 7 and a proof of 7 times 7 equals 49, labelled a proof of there exists n with n times n equal to 49."}</metadata>
+<metadata id="m3-figure">{"name": "f1-lean-forall", "source": "figs/F1/f1-lean-forall.py", "function": "lean_forall", "labels": ["fig:quant-lean-forall"], "sha256": "1e17c2dffa6479ee84ee918ae35479b2c21645518245dad06ec57f3aec96448d", "alt": "Left: the numbers 0, 1, 2, 3 and dots below them. Right: boxes labelled a proof of P 0, a proof of P 1, a proof of P 2, a proof of P 3, and dots. Arrows go from each number to its box, and above the arrows the label h colon for all n, P n. Below: a box split in two, the witness 7 and a proof of 7 times 7 equals 49, labelled a proof of there exists n with n times n equal to 49."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

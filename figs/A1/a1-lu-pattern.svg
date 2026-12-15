@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="98.31pt" viewBox="0 0 377.47 98.31">
 <!-- figure a1-lu-pattern from figs/A1/a1-lu-pattern.py, function lu_pattern; fig:lu-pattern -->
-<metadata id="m3-figure">{"name": "a1-lu-pattern", "source": "figs/A1/a1-lu-pattern.py", "function": "lu_pattern", "labels": ["fig:lu-pattern"], "sha256": "010072bcb13da0112116b22a7b0cc9ff0ba53848e464de4aeb41ca74009849b7"}</metadata>
+<metadata id="m3-figure">{"name": "a1-lu-pattern", "source": "figs/A1/a1-lu-pattern.py", "function": "lu_pattern", "labels": ["fig:lu-pattern"], "sha256": "aaa033c94c1f116379be97389056a13d52eb75a1814812f6e651adee4588c6f9"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

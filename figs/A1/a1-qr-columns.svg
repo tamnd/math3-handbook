@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="193.34pt" height="114.18pt" viewBox="0 0 193.34 114.18">
 <!-- figure a1-qr-columns from figs/A1/a1-qr-columns.py, function qr_columns; fig:qr-columns -->
-<metadata id="m3-figure">{"name": "a1-qr-columns", "source": "figs/A1/a1-qr-columns.py", "function": "qr_columns", "labels": ["fig:qr-columns"], "sha256": "a290ac7a21579849654ef761dd89131edc7ada1296d4dedee4c10050f899b792", "alt": "Three blocks of cells: a tall block A of 5 rows and 3 columns, an equals sign, a tall block Q of the same shape, and a square block R of 3 by 3 with zeros below its diagonal. Column 2 of A, columns 1 and 2 of Q and the top two entries of column 2 of R are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "a1-qr-columns", "source": "figs/A1/a1-qr-columns.py", "function": "qr_columns", "labels": ["fig:qr-columns"], "sha256": "5ca642e9f8f1b192b58f5576f7ca35a36f95a306b135f4bc563676aa9d4b06e3", "alt": "Three blocks of cells: a tall block A of 5 rows and 3 columns, an equals sign, a tall block Q of the same shape, and a square block R of 3 by 3 with zeros below its diagonal. Column 2 of A, columns 1 and 2 of Q and the top two entries of column 2 of R are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

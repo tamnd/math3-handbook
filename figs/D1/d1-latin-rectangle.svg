@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="272.58pt" height="135.8pt" viewBox="0 0 272.58 135.8">
 <!-- figure d1-latin-rectangle from figs/D1/d1-latin-rectangle.py, function latin; fig:latin-rectangle -->
-<metadata id="m3-figure">{"name": "d1-latin-rectangle", "source": "figs/D1/d1-latin-rectangle.py", "function": "latin", "labels": ["fig:latin-rectangle"], "sha256": "0d07f20fa553d57534245afa90d4458a55480a08eb6c168eec238d4ab0ab60b9", "alt": "Left: a grid of three rows and five columns of numbers; the first two rows read 1 2 3 4 5 and 3 1 4 5 2, the third row is coloured. Right: five dots c1 to c5 joined to five dots 1 to 5, three edges at each dot, with five coloured edges that form a perfect matching and spell the third row."}</metadata>
+<metadata id="m3-figure">{"name": "d1-latin-rectangle", "source": "figs/D1/d1-latin-rectangle.py", "function": "latin", "labels": ["fig:latin-rectangle"], "sha256": "fe7427e8570be03dcfb19b9477c0a3b347a2d6a90a89e7e3c015873454e56c11", "alt": "Left: a grid of three rows and five columns of numbers; the first two rows read 1 2 3 4 5 and 3 1 4 5 2, the third row is coloured. Right: five dots c1 to c5 joined to five dots 1 to 5, three edges at each dot, with five coloured edges that form a perfect matching and spell the third row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

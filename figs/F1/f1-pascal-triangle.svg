@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="230.74pt" height="157.06pt" viewBox="0 0 230.74 157.06">
 <!-- figure f1-pascal-triangle from figs/F1/f1-pascal-triangle.py, function pascal; fig:pascal-triangle -->
-<metadata id="m3-figure">{"name": "f1-pascal-triangle", "source": "figs/F1/f1-pascal-triangle.py", "function": "pascal", "labels": ["fig:pascal-triangle"], "sha256": "89f1b1680ddb2cbf2ef3dab53d30c164be6f485d3c9fa6c16f556b33b4615556", "alt": "Pascal's triangle with eight rows, from 1 at the top to 1 7 21 35 35 21 7 1 at the bottom. In row 4, which reads 1 4 6 4 1, the numbers 4 and 6 are marked, and two arrows lead from them to the number 10 below them in row 5."}</metadata>
+<metadata id="m3-figure">{"name": "f1-pascal-triangle", "source": "figs/F1/f1-pascal-triangle.py", "function": "pascal", "labels": ["fig:pascal-triangle"], "sha256": "d7f10f4a19506b0bbf1e85be812eff9b67afeabff0562c5daa10c7f8fd13f1be", "alt": "Pascal's triangle with eight rows, from 1 at the top to 1 7 21 35 35 21 7 1 at the bottom. In row 4, which reads 1 4 6 4 1, the numbers 4 and 6 are marked, and two arrows lead from them to the number 10 below them in row 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

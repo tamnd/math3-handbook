@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="142.73pt" height="136.12pt" viewBox="0 0 142.73 136.12">
 <!-- figure d1-hamilton-dodecahedron from figs/D1/d1-hamilton-dodecahedron.py, function dodecahedron; fig:hamilton-dodecahedron -->
-<metadata id="m3-figure">{"name": "d1-hamilton-dodecahedron", "source": "figs/D1/d1-hamilton-dodecahedron.py", "function": "dodecahedron", "labels": ["fig:hamilton-dodecahedron"], "sha256": "02665342604b54454ea98a801625f8d23190c3ff88b920c685d46e6afeff1979", "alt": "A flat drawing of the dodecahedron: a pentagon outside, a ring of ten dots in the middle and a small pentagon inside, with thirty edges and three edges at each dot. Twenty coloured edges form one cycle that passes through all twenty dots; the other ten edges are grey."}</metadata>
+<metadata id="m3-figure">{"name": "d1-hamilton-dodecahedron", "source": "figs/D1/d1-hamilton-dodecahedron.py", "function": "dodecahedron", "labels": ["fig:hamilton-dodecahedron"], "sha256": "e1493c0549ea229b415a859d7152af7fe17bffb197f62de0865dcf42cb7baf71", "alt": "A flat drawing of the dodecahedron: a pentagon outside, a ring of ten dots in the middle and a small pentagon inside, with thirty edges and three edges at each dot. Twenty coloured edges form one cycle that passes through all twenty dots; the other ten edges are grey."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.32 0 L 94 0 L 94 75 L 0.32 75 Z M 0.32 0 "/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.96pt" height="34.23pt" viewBox="0 0 374.96 34.23">
 <!-- figure s6-rep-calculator from figs/S6/s6-rep-calculator.py, function calculator; fig:rep-calculator -->
-<metadata id="m3-figure">{"name": "s6-rep-calculator", "source": "figs/S6/s6-rep-calculator.py", "function": "calculator", "labels": ["fig:rep-calculator"], "sha256": "9823e493def2acbe250c0efeb10a62fb86017343ae61539349b6c72a84e7a68c", "alt": "Two calculator screens. The first, for 1 divided by 3, shows 0.3333333. The second, for 2 divided by 3, shows 0.6666667."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rep-calculator", "source": "figs/S6/s6-rep-calculator.py", "function": "calculator", "labels": ["fig:rep-calculator"], "sha256": "51eb9d28c7f45f272a78fb57c2b75a9ace5480fef0fb53aa15788710cc52bc8a", "alt": "Two calculator screens. The first, for 1 divided by 3, shows 0.3333333. The second, for 2 divided by 3, shows 0.6666667."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

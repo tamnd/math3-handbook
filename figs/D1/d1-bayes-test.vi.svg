@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="251.28pt" height="130.9pt" viewBox="0 0 251.28 130.9">
 <!-- figure d1-bayes-test from figs/D1/d1-bayes-test.py, function table; fig:bayes-test -->
-<metadata id="m3-figure">{"name": "d1-bayes-test", "source": "figs/D1/d1-bayes-test.py", "function": "table", "labels": ["fig:bayes-test"], "sha256": "dbb0aa599fa6b7c5478f8c0fa83f6d3237018d1b48a8e5937b53809f3f4f639b", "alt": "A table with two rows, ill and healthy, and two columns, positive and negative. Ill: 95 positive, 5 negative, 100 in all. Healthy: 495 positive, 9405 negative, 9900 in all. The positive column is shaded and its total, 590, is written under it; 95 of the 590 are ill."}</metadata>
+<metadata id="m3-figure">{"name": "d1-bayes-test", "source": "figs/D1/d1-bayes-test.py", "function": "table", "labels": ["fig:bayes-test"], "sha256": "89b378d84e1d01e978e9678c7b961480cd3036c348a1485ce27fcda42b2f5fa0", "alt": "A table with two rows, ill and healthy, and two columns, positive and negative. Ill: 95 positive, 5 negative, 100 in all. Healthy: 495 positive, 9405 negative, 9900 in all. The positive column is shaded and its total, 590, is written under it; 95 of the 590 are ill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.09pt" height="155.95pt" viewBox="0 0 333.09 155.95">
 <!-- figure f1-indexed-union from figs/F1/f1-indexed-union.py, function indexed_union; fig:indexed-union -->
-<metadata id="m3-figure">{"name": "f1-indexed-union", "source": "figs/F1/f1-indexed-union.py", "function": "indexed_union", "labels": ["fig:indexed-union"], "sha256": "fe89b9d3df4a4ff0e62cac2257705771585ec026ed7b39a820c4c36f7d5c8f8a", "alt": "Seven horizontal bars above a number line from 0 to 1. The bar of n runs from 1 over n, open, to 1, closed; the bars get longer as n grows. A bar at the bottom runs from 0, open, to 1, closed."}</metadata>
+<metadata id="m3-figure">{"name": "f1-indexed-union", "source": "figs/F1/f1-indexed-union.py", "function": "indexed_union", "labels": ["fig:indexed-union"], "sha256": "733b7cad33aeb963a4373351802d977309d6a29c25eaa06c705fcfb64427f07c", "alt": "Seven horizontal bars above a number line from 0 to 1. The bar of n runs from 1 over n, open, to 1, closed; the bars get longer as n grows. A bar at the bottom runs from 0, open, to 1, closed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

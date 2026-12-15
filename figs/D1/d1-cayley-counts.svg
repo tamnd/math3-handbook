@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.96pt" height="81.23pt" viewBox="0 0 300.96 81.23">
 <!-- figure d1-cayley-counts from figs/D1/d1-cayley-counts.py, function cayley_counts; fig:cayley-counts -->
-<metadata id="m3-figure">{"name": "d1-cayley-counts", "source": "figs/D1/d1-cayley-counts.py", "function": "cayley_counts", "labels": ["fig:cayley-counts"], "sha256": "352390e26e399bd8be6d1c8635ab9705e585e3d3ea1d334cf8423500bdc18229", "alt": "Sixteen small squares in two rows of eight, each with the numbers 1 to 4 at its corners and three edges that join all four corners. The first four are stars, with all edges at one corner; the other twelve are paths through the four corners in different orders."}</metadata>
+<metadata id="m3-figure">{"name": "d1-cayley-counts", "source": "figs/D1/d1-cayley-counts.py", "function": "cayley_counts", "labels": ["fig:cayley-counts"], "sha256": "5a0f3c8328ec1517d77448c1a8c4083952d730e60a7d4b7a9e99c334c7c818ac", "alt": "Sixteen small squares in two rows of eight, each with the numbers 1 to 4 at its corners and three edges that join all four corners. The first four are stars, with all edges at one corner; the other twelve are paths through the four corners in different orders."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

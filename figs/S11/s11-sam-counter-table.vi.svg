@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="188.64pt" height="85.64pt" viewBox="0 0 188.64 85.64">
 <!-- figure s11-sam-counter-table from figs/S11/s11-sam-counter-table.py; fig:sam-counter-table -->
-<metadata id="m3-figure">{"name": "s11-sam-counter-table", "source": "figs/S11/s11-sam-counter-table.py", "function": "", "labels": ["fig:sam-counter-table"], "sha256": "733322c2bbc53fa44c87e93c0639c7fd2b11503cf3eea9cad87d11768f5f912c"}</metadata>
+<metadata id="m3-figure">{"name": "s11-sam-counter-table", "source": "figs/S11/s11-sam-counter-table.py", "function": "", "labels": ["fig:sam-counter-table"], "sha256": "2add4e65c5271495f3495460978118a2e839e261030341bf1da9f2dc37040d8d"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

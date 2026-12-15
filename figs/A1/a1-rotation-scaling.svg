@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="184.2pt" viewBox="0 0 364.38 184.2">
 <!-- figure a1-rotation-scaling from figs/A1/a1-rotation-scaling.py, function rotation_scaling; fig:rotation-scaling -->
-<metadata id="m3-figure">{"name": "a1-rotation-scaling", "source": "figs/A1/a1-rotation-scaling.py", "function": "rotation_scaling", "labels": ["fig:rotation-scaling"], "sha256": "7bfe795b0db77c6849b64363e70bf969b7da21e386a06261b137cb35a21ad369", "alt": "Two panels. Left: points that spiral inward on nested ellipses. Right: the same points in other coordinates, spiralling inward on nested circles."}</metadata>
+<metadata id="m3-figure">{"name": "a1-rotation-scaling", "source": "figs/A1/a1-rotation-scaling.py", "function": "rotation_scaling", "labels": ["fig:rotation-scaling"], "sha256": "0b9a697fa399e15ce6c95ec48d0c3cdf0d9cdf29ed963dfe7ecc8a2ce8878762", "alt": "Two panels. Left: points that spiral inward on nested ellipses. Right: the same points in other coordinates, spiralling inward on nested circles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

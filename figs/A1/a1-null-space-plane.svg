@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="152.19pt" height="174.55pt" viewBox="0 0 152.19 174.55">
 <!-- figure a1-null-space-plane from figs/A1/a1-null-space-plane.py, function null_plane; fig:null-space-plane -->
-<metadata id="m3-figure">{"name": "a1-null-space-plane", "source": "figs/A1/a1-null-space-plane.py", "function": "null_plane", "labels": ["fig:null-space-plane"], "sha256": "65d7916c643ae1f0e994073a93aa9e2db7d0bcdf0e97eb2502f9d467e70d751f", "alt": "A tilted plane through the origin in space with two arrows lying in it, s1 and s2, and a third arrow, the row of A, standing on the plane at a right angle."}</metadata>
+<metadata id="m3-figure">{"name": "a1-null-space-plane", "source": "figs/A1/a1-null-space-plane.py", "function": "null_plane", "labels": ["fig:null-space-plane"], "sha256": "fa7f89040b1c2ed141e775ad35c7236539e6ec361992ee61147bd14c3822f349", "alt": "A tilted plane through the origin in space with two arrows lying in it, s1 and s2, and a third arrow, the row of A, standing on the plane at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

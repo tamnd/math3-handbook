@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.32pt" height="184.22pt" viewBox="0 0 340.32 184.22">
 <!-- figure a1-singular-collapse from figs/A1/a1-singular-collapse.py, function collapse; fig:singular-collapse -->
-<metadata id="m3-figure">{"name": "a1-singular-collapse", "source": "figs/A1/a1-singular-collapse.py", "function": "collapse", "labels": ["fig:singular-collapse"], "sha256": "4b8ccd05d6680ea6bcdc3c8322d5c47cab940e8eb418832c178cbea317494e9b"}</metadata>
+<metadata id="m3-figure">{"name": "a1-singular-collapse", "source": "figs/A1/a1-singular-collapse.py", "function": "collapse", "labels": ["fig:singular-collapse"], "sha256": "1e6150376bc394b55e06268e359618acdb1cf8da15391fddb402e0cc794e7f9d"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="78.34pt" height="131.09pt" viewBox="0 0 78.34 131.09">
 <!-- figure s11-bot-candles from figs/S11/s11-bot-candles.py; fig:bot-candles -->
-<metadata id="m3-figure">{"name": "s11-bot-candles", "source": "figs/S11/s11-bot-candles.py", "function": "", "labels": ["fig:bot-candles"], "sha256": "a5a6e35080426995789aeea056f91ad62b40edfe7ea11a41140b90f6989965c4"}</metadata>
+<metadata id="m3-figure">{"name": "s11-bot-candles", "source": "figs/S11/s11-bot-candles.py", "function": "", "labels": ["fig:bot-candles"], "sha256": "a86beadcb485bfca8eeaf87487245d88c61a17e97d4261d889312cb5a477d788"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.3pt" height="72.34pt" viewBox="0 0 301.3 72.34">
 <!-- figure s6-ddiv-share-tenths from figs/S6/s6-ddiv-share-tenths.py, function share_tenths; fig:ddiv-share-tenths -->
-<metadata id="m3-figure">{"name": "s6-ddiv-share-tenths", "source": "figs/S6/s6-ddiv-share-tenths.py", "function": "share_tenths", "labels": ["fig:ddiv-share-tenths"], "sha256": "450395d40b11a45fb57e7402effd5926da6f91dce78c00b67f7f22dc547a2873", "alt": "A strip of one whole cut into ten tenths with six tenths shaded. Braces under the shaded part show three groups of two tenths, each 0.2."}</metadata>
+<metadata id="m3-figure">{"name": "s6-ddiv-share-tenths", "source": "figs/S6/s6-ddiv-share-tenths.py", "function": "share_tenths", "labels": ["fig:ddiv-share-tenths"], "sha256": "6b0dbb919f470d64100bb5ccb05e240dcab2bd7c87f9358165ba60ee8b0fe0e2", "alt": "A strip of one whole cut into ten tenths with six tenths shaded. Braces under the shaded part show three groups of two tenths, each 0.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

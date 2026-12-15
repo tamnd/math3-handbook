@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="184.65pt" height="179.1pt" viewBox="0 0 184.65 179.1">
 <!-- figure f1-divisor-lattice-60 from figs/F1/f1-divisor-lattice-60.py, function lattice; fig:divisor-lattice-60 -->
-<metadata id="m3-figure">{"name": "f1-divisor-lattice-60", "source": "figs/F1/f1-divisor-lattice-60.py", "function": "lattice", "labels": ["fig:divisor-lattice-60"], "sha256": "cad1d2eb349881efb33463f713915ec5a605a3b3dfc9ad56bd312c6d92187380", "alt": "A diagram of the twelve divisors of 60: 1 at the bottom, 60 at the top, joined by twenty lines, each a multiplication by 2, 3 or 5. The divisors 12 and 20 are marked, and so are 4, the highest divisor under both, and 60, the lowest divisor over both."}</metadata>
+<metadata id="m3-figure">{"name": "f1-divisor-lattice-60", "source": "figs/F1/f1-divisor-lattice-60.py", "function": "lattice", "labels": ["fig:divisor-lattice-60"], "sha256": "23b036f3a33c7a88de97800dc3b37e6043089cb52e92988c32ee5da15240e5fd", "alt": "A diagram of the twelve divisors of 60: 1 at the bottom, 60 at the top, joined by twenty lines, each a multiplication by 2, 3 or 5. The divisors 12 and 20 are marked, and so are 4, the highest divisor under both, and 60, the lowest divisor over both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

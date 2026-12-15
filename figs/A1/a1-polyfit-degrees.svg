@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.97pt" height="147.63pt" viewBox="0 0 377.97 147.63">
 <!-- figure a1-polyfit-degrees from figs/A1/a1-polyfit-degrees.py, function degrees; fig:polyfit-degrees -->
-<metadata id="m3-figure">{"name": "a1-polyfit-degrees", "source": "figs/A1/a1-polyfit-degrees.py", "function": "degrees", "labels": ["fig:polyfit-degrees"], "sha256": "6e1623e564ca5bbe7a85194e0c502eabc168b7f91bb894620a2b31550b7358db", "alt": "Three panels with the same ten points that follow one period of a sine wave with some noise. On the left a straight line misses the wave. In the middle a cubic follows the wave closely. On the right a polynomial of degree 9 passes through every point but swings up and down between the points near the ends."}</metadata>
+<metadata id="m3-figure">{"name": "a1-polyfit-degrees", "source": "figs/A1/a1-polyfit-degrees.py", "function": "degrees", "labels": ["fig:polyfit-degrees"], "sha256": "0269d17cc5d1e437d2d66061b5c0e447652fd92c3fa3305b06e5f2b350a14008", "alt": "Three panels with the same ten points that follow one period of a sine wave with some noise. On the left a straight line misses the wave. In the middle a cubic follows the wave closely. On the right a polynomial of degree 9 passes through every point but swings up and down between the points near the ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190.9pt" height="190.87pt" viewBox="0 0 190.9 190.87">
 <!-- figure a1-covariance-ellipse from figs/A1/a1-covariance-ellipse.py, function cov_ellipse; fig:covariance-ellipse -->
-<metadata id="m3-figure">{"name": "a1-covariance-ellipse", "source": "figs/A1/a1-covariance-ellipse.py", "function": "cov_ellipse", "labels": ["fig:covariance-ellipse"], "sha256": "2684e965db9a6c217343153d47bd2108204e1959ec3fda41e0d8f51c5355a2fc", "alt": "Five points on a grid around the origin, and a tilted ellipse centred at the origin with its long axis along the line y = x. Two arrows from the origin mark the half-axes: one of length 3 along (1, 1) and one of length 1 along (-1, 1)."}</metadata>
+<metadata id="m3-figure">{"name": "a1-covariance-ellipse", "source": "figs/A1/a1-covariance-ellipse.py", "function": "cov_ellipse", "labels": ["fig:covariance-ellipse"], "sha256": "0180e2ed2c48a0708e0da41fbdf0dd44e528788f3a0ebcf16295e31d27487526", "alt": "Five points on a grid around the origin, and a tilted ellipse centred at the origin with its long axis along the line y = x. Two arrows from the origin mark the half-axes: one of length 3 along (1, 1) and one of length 1 along (-1, 1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="196.85pt" height="97.61pt" viewBox="0 0 196.85 97.61">
 <!-- figure d1-odd-cycle-bipartite from figs/D1/d1-odd-cycle-bipartite.py, function parity; fig:odd-cycle-bipartite -->
-<metadata id="m3-figure">{"name": "d1-odd-cycle-bipartite", "source": "figs/D1/d1-odd-cycle-bipartite.py", "function": "parity", "labels": ["fig:odd-cycle-bipartite"], "sha256": "d0836c1f04903882fe62a85df944ca4e0becec3f71df7f95ee0a5a8f996344d3", "alt": "Two hexagons with the vertices 0 to 5, each with one chord; each vertex is marked with its distance from the top vertex 0, and vertices at odd distance are hollow. Left: the chord joins 0 and 3, and each edge joins a filled and a hollow dot. Right: the chord joins 1 and 5; it joins two hollow dots, and the triangle 0, 1, 5 is in colour."}</metadata>
+<metadata id="m3-figure">{"name": "d1-odd-cycle-bipartite", "source": "figs/D1/d1-odd-cycle-bipartite.py", "function": "parity", "labels": ["fig:odd-cycle-bipartite"], "sha256": "3822514ba8c86b955a6a659137ccc2681292ca65fbab7403af8c9aaf79053ea0", "alt": "Two hexagons with the vertices 0 to 5, each with one chord; each vertex is marked with its distance from the top vertex 0, and vertices at odd distance are hollow. Left: the chord joins 0 and 3, and each edge joins a filled and a hollow dot. Right: the chord joins 1 and 5; it joins two hollow dots, and the triangle 0, 1, 5 is in colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

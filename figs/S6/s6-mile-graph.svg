@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.34pt" height="181pt" viewBox="0 0 271.34 181">
 <!-- figure s6-mile-graph from figs/S6/s6-mile-graph.py, function graph; fig:s6-mile-graph -->
-<metadata id="m3-figure">{"name": "s6-mile-graph", "source": "figs/S6/s6-mile-graph.py", "function": "graph", "labels": ["fig:s6-mile-graph"], "sha256": "f035186c0e22b3425f6dedea7f6091afbe945e6ea6c5982d67d53dbe9863da78", "alt": "A line graph of the temperature from 6 to 18 o'clock. It rises from 12 degrees to 25 degrees at 14 o'clock and then falls to 20 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "s6-mile-graph", "source": "figs/S6/s6-mile-graph.py", "function": "graph", "labels": ["fig:s6-mile-graph"], "sha256": "f0838928c73ec16122921e8125d00c81494d2d61d0ce4c5820fbdd8d36f66573", "alt": "A line graph of the temperature from 6 to 18 o'clock. It rises from 12 degrees to 25 degrees at 14 o'clock and then falls to 20 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

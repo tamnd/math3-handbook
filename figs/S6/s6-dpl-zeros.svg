@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="235.28pt" height="126.07pt" viewBox="0 0 235.28 126.07">
 <!-- figure s6-dpl-zeros from figs/S6/s6-dpl-zeros.py, function zeros; fig:dpl-zeros -->
-<metadata id="m3-figure">{"name": "s6-dpl-zeros", "source": "figs/S6/s6-dpl-zeros.py", "function": "zeros", "labels": ["fig:dpl-zeros"], "sha256": "523166e54bb3c2aa7b646cc13574a7b06e0a76fa1f5162e9c0d396c86fea5eac", "alt": "Two hundred squares. In the first, 50 cells are shaded for 0.5. In the second, 5 cells are shaded for 0.05."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dpl-zeros", "source": "figs/S6/s6-dpl-zeros.py", "function": "zeros", "labels": ["fig:dpl-zeros"], "sha256": "92743af59c2547f67ac13b121f2ab836e90609ceec72ab418288fd7e13097e55", "alt": "Two hundred squares. In the first, 50 cells are shaded for 0.5. In the second, 5 cells are shaded for 0.05."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

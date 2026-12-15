@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270.77pt" height="122.98pt" viewBox="0 0 270.77 122.98">
 <!-- figure d1-isomorphic-pair from figs/D1/d1-isomorphic-pair.py, function pair; fig:isomorphic-pair -->
-<metadata id="m3-figure">{"name": "d1-isomorphic-pair", "source": "figs/D1/d1-isomorphic-pair.py", "function": "pair", "labels": ["fig:isomorphic-pair"], "sha256": "b6d697c00c4f4bccddc9fda0765d9ec34ec6d9c587e02f4a83312bf51a9205b0", "alt": "Two panels. Left: dots 1, 3, 5 in an upper row and 2, 4, 6 in a lower row, each upper dot joined to each lower dot. Right: dots 1 to 6 around a hexagon, joined along the six sides and along the three long diagonals 1-4, 2-5 and 3-6. The two drawings have the same edges."}</metadata>
+<metadata id="m3-figure">{"name": "d1-isomorphic-pair", "source": "figs/D1/d1-isomorphic-pair.py", "function": "pair", "labels": ["fig:isomorphic-pair"], "sha256": "d425f1001910b301a7d74459159f8f84ed8c58d7a119ab349a8ddfdcada90220", "alt": "Two panels. Left: dots 1, 3, 5 in an upper row and 2, 4, 6 in a lower row, each upper dot joined to each lower dot. Right: dots 1 to 6 around a hexagon, joined along the six sides and along the three long diagonals 1-4, 2-5 and 3-6. The two drawings have the same edges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

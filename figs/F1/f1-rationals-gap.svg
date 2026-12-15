@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="101.08pt" viewBox="0 0 377.47 101.08">
 <!-- figure f1-rationals-gap from figs/F1/f1-rationals-gap.py, function gap; fig:rationals-gap -->
-<metadata id="m3-figure">{"name": "f1-rationals-gap", "source": "figs/F1/f1-rationals-gap.py", "function": "gap", "labels": ["fig:rationals-gap"], "sha256": "7435bcf72f4094ca480034b8fb963962b853afe48d46f210e27150a64d310899", "alt": "Two number lines. The top line runs from 0.9 to 2.1. Coloured dots at 1 and 4/3 lie left of a hollow circle near 1.414; black dots at 3/2 and 2 lie right of it. The bottom line enlarges the part from 1.39 to 1.43: 24/17 on the left, 17/12 on the right and the hollow circle between them. Dashed lines join the ends of the enlarged part on the two lines."}</metadata>
+<metadata id="m3-figure">{"name": "f1-rationals-gap", "source": "figs/F1/f1-rationals-gap.py", "function": "gap", "labels": ["fig:rationals-gap"], "sha256": "a082a97a0a8d8a4a879ad8ba3b57e335269325512da394b54ffc84f06b707e07", "alt": "Two number lines. The top line runs from 0.9 to 2.1. Coloured dots at 1 and 4/3 lie left of a hollow circle near 1.414; black dots at 3/2 and 2 lie right of it. The bottom line enlarges the part from 1.39 to 1.43: 24/17 on the left, 17/12 on the right and the hollow circle between them. Dashed lines join the ends of the enlarged part on the two lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

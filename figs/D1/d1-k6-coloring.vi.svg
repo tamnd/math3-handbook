@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.52pt" height="156.9pt" viewBox="0 0 317.52 156.9">
 <!-- figure d1-k6-coloring from figs/D1/d1-k6-coloring.py, function k6; fig:k6-coloring -->
-<metadata id="m3-figure">{"name": "d1-k6-coloring", "source": "figs/D1/d1-k6-coloring.py", "function": "k6", "labels": ["fig:k6-coloring"], "sha256": "0b9455a28aba8fdce7d42b7dc0c253485a10fdcb8fcea51950e22f048f4c9c2f", "alt": "Two drawings of six points on a hexagon, v at the top, then x, a, b, c, y clockwise. (a) All 15 edges, 8 red and solid, 7 blue and dashed. (b) The same points: the red edges from v to a, b and c are drawn thick, the triangle a, b, c is drawn thick and blue, and the other edges are thin and grey."}</metadata>
+<metadata id="m3-figure">{"name": "d1-k6-coloring", "source": "figs/D1/d1-k6-coloring.py", "function": "k6", "labels": ["fig:k6-coloring"], "sha256": "3224e7b33890ef5cc63aca6b69863c21dd7b50139844ec940052675d2ca09260", "alt": "Two drawings of six points on a hexagon, v at the top, then x, a, b, c, y clockwise. (a) All 15 edges, 8 red and solid, 7 blue and dashed. (b) The same points: the red edges from v to a, b and c are drawn thick, the triangle a, b, c is drawn thick and blue, and the other edges are thin and grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

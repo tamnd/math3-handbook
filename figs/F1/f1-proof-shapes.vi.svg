@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.08pt" height="85.93pt" viewBox="0 0 364.08 85.93">
 <!-- figure f1-proof-shapes from figs/F1/f1-proof-shapes.py, function shapes; fig:pf-proof-shapes -->
-<metadata id="m3-figure">{"name": "f1-proof-shapes", "source": "figs/F1/f1-proof-shapes.py", "function": "shapes", "labels": ["fig:pf-proof-shapes"], "sha256": "3ead927a5fdd25e47bd2328711e31fcafa1877cba83a8718da34382060278c02", "alt": "Four small diagrams from top to bottom. (a) Direct: a box P, an arrow to dots, an arrow to a box Q. (b) Contrapositive: a box not Q, an arrow to dots, an arrow to a box not P. (c) Contradiction: a box P and not Q, an arrow to dots, an arrow to a box false. (d) Cases: a box P with two arrows, to case 1 and to case 2, and an arrow from each case to one box Q."}</metadata>
+<metadata id="m3-figure">{"name": "f1-proof-shapes", "source": "figs/F1/f1-proof-shapes.py", "function": "shapes", "labels": ["fig:pf-proof-shapes"], "sha256": "ee7186ba2346420f2eb424bcbfe76c5cf78ebbf20a2e892e1107b6e37d692989", "alt": "Four small diagrams from top to bottom. (a) Direct: a box P, an arrow to dots, an arrow to a box Q. (b) Contrapositive: a box not Q, an arrow to dots, an arrow to a box not P. (c) Contradiction: a box P and not Q, an arrow to dots, an arrow to a box false. (d) Cases: a box P with two arrows, to case 1 and to case 2, and an arrow from each case to one box Q."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

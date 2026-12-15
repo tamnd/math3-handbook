@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="391.32pt" height="120.81pt" viewBox="0 0 391.32 120.81">
 <!-- figure a1-graph-walks from figs/A1/a1-graph-walks.py, function graph_walks; fig:graph-walks -->
-<metadata id="m3-figure">{"name": "a1-graph-walks", "source": "figs/A1/a1-graph-walks.py", "function": "graph_walks", "labels": ["fig:graph-walks"], "sha256": "74ed35c803e61b16ff562db3534a3f5ebb27f81cf89dc9906e19e6fe3f709042"}</metadata>
+<metadata id="m3-figure">{"name": "a1-graph-walks", "source": "figs/A1/a1-graph-walks.py", "function": "graph_walks", "labels": ["fig:graph-walks"], "sha256": "58d76c43ce6d56ae87f741035fb235b55a4bd69ad39271f1dd9be23f8e0c250d"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.36pt" height="75.98pt" viewBox="0 0 302.36 75.98">
 <!-- figure s6-pcof-tags from figs/S6/s6-pcof-tags.py, function tags; fig:pcof-tags -->
-<metadata id="m3-figure">{"name": "s6-pcof-tags", "source": "figs/S6/s6-pcof-tags.py", "function": "tags", "labels": ["fig:pcof-tags"], "sha256": "ada69930de280c481ca8d6feba4866246f9a14e4d5a85bc65ba809323e1646f8", "alt": "Four price tags. A: 60, 50 percent off. B: 80, 25 percent off. C: 120, 10 percent off. D: 250, 20 percent off."}</metadata>
+<metadata id="m3-figure">{"name": "s6-pcof-tags", "source": "figs/S6/s6-pcof-tags.py", "function": "tags", "labels": ["fig:pcof-tags"], "sha256": "28fa206a5a1378921971fe8af91526807f8b9101ec987229d950f64d565d84c8", "alt": "Four price tags. A: 60, 50 percent off. B: 80, 25 percent off. C: 120, 10 percent off. D: 250, 20 percent off."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

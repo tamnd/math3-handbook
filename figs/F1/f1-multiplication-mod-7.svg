@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="176.12pt" height="175.89pt" viewBox="0 0 176.12 175.89">
 <!-- figure f1-multiplication-mod-7 from figs/F1/f1-multiplication-mod-7.py, function table; fig:multiplication-mod-7 -->
-<metadata id="m3-figure">{"name": "f1-multiplication-mod-7", "source": "figs/F1/f1-multiplication-mod-7.py", "function": "table", "labels": ["fig:multiplication-mod-7"], "sha256": "cc7fe4bf84435cf050a856b76a3637d461555cc927406dbbae8f9c450ba188bb", "alt": "A six by six table with rows and columns 1 to 6. The cell in row a and column b holds a times b modulo 7, shaded by its value. Each row and each column holds 1, 2, 3, 4, 5, 6 once. The row of 3, which reads 3, 6, 2, 5, 1, 4, is framed."}</metadata>
+<metadata id="m3-figure">{"name": "f1-multiplication-mod-7", "source": "figs/F1/f1-multiplication-mod-7.py", "function": "table", "labels": ["fig:multiplication-mod-7"], "sha256": "1780b4e8474c15657aa5b01b358a47a52f1ff1eaff050b36f9cb718d80192d8d", "alt": "A six by six table with rows and columns 1 to 6. The cell in row a and column b holds a times b modulo 7, shaded by its value. Each row and each column holds 1, 2, 3, 4, 5, 6 once. The row of 3, which reads 3, 6, 2, 5, 1, 4, is framed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

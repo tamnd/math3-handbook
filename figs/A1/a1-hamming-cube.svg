@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198.19pt" height="161.99pt" viewBox="0 0 198.19 161.99">
 <!-- figure a1-hamming-cube from figs/A1/a1-hamming-cube.py, function fano; fig:hamming-cube -->
-<metadata id="m3-figure">{"name": "a1-hamming-cube", "source": "figs/A1/a1-hamming-cube.py", "function": "fano", "labels": ["fig:hamming-cube"], "sha256": "086e5c524ba3c9eef7b7901f8449f183979f61e5902b3ca46fa715cd4195a2b0", "alt": "A triangle with its three corners, the midpoints of its sides and its centre: seven dots marked 1 to 7. Seven lines join them: the three sides, the three medians and the circle through the midpoints. The side through 1, 3 and 2 is coloured."}</metadata>
+<metadata id="m3-figure">{"name": "a1-hamming-cube", "source": "figs/A1/a1-hamming-cube.py", "function": "fano", "labels": ["fig:hamming-cube"], "sha256": "f49207eae55222dcaa0e309a5a0102bf426618fd465ee9e826bdc286c78a3a41", "alt": "A triangle with its three corners, the midpoints of its sides and its centre: seven dots marked 1 to 7. Seven lines join them: the three sides, the three medians and the circle through the midpoints. The side through 1, 3 and 2 is coloured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

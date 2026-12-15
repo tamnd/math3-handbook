@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.61pt" height="155.66pt" viewBox="0 0 262.61 155.66">
 <!-- figure f1-euler-polynomial from figs/F1/f1-euler-polynomial.py, function euler; fig:pf-euler -->
-<metadata id="m3-figure">{"name": "f1-euler-polynomial", "source": "figs/F1/f1-euler-polynomial.py", "function": "euler", "labels": ["fig:pf-euler"], "sha256": "759cb3ae131a44dd58e146ca4efa6283a6c873f69f57081e841c6c90c2b042d1", "alt": "A plot with n from 0 to 40 on the horizontal axis and the value of n squared plus n plus 41 from 0 to 1700 on the vertical axis. Forty filled dots rise on a parabola from 41 to 1601; they are all primes. The last dot, at n equal to 40 with value 1681, is hollow and marked 41 times 41."}</metadata>
+<metadata id="m3-figure">{"name": "f1-euler-polynomial", "source": "figs/F1/f1-euler-polynomial.py", "function": "euler", "labels": ["fig:pf-euler"], "sha256": "ef1dba299b4b674ae8ce090427e983a9972fdea3385755fb0474217ae97e9360", "alt": "A plot with n from 0 to 40 on the horizontal axis and the value of n squared plus n plus 41 from 0 to 1700 on the vertical axis. Forty filled dots rise on a parabola from 41 to 1601; they are all primes. The last dot, at n equal to 40 with value 1681, is hollow and marked 41 times 41."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

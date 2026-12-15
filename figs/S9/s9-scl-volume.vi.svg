@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="405.4pt" height="112.84pt" viewBox="0 0 405.4 112.84">
 <!-- figure s9-scl-volume from figs/S9/s9-scl-volume.py, function volume; fig:scl-volume -->
-<metadata id="m3-figure">{"name": "s9-scl-volume", "source": "figs/S9/s9-scl-volume.py", "function": "volume", "labels": ["fig:scl-volume"], "sha256": "a36592275f18b4a54a51d08f822bba66cc998d9e70cd933aa3baae94510d9a0e", "alt": "A small cube of side 1, and a large cube of side 2 drawn as 8 small cubes in 2 layers of 4."}</metadata>
+<metadata id="m3-figure">{"name": "s9-scl-volume", "source": "figs/S9/s9-scl-volume.py", "function": "volume", "labels": ["fig:scl-volume"], "sha256": "36509dba206fda34290f6a999be3e8bdf72d9a594aee2919b4cf203f91e2c70a", "alt": "A small cube of side 1, and a large cube of side 2 drawn as 8 small cubes in 2 layers of 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

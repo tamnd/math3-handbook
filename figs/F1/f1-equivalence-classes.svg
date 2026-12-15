@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.36pt" height="130.21pt" viewBox="0 0 255.36 130.21">
 <!-- figure f1-equivalence-classes from figs/F1/f1-equivalence-classes.py, function classes; fig:equivalence-classes -->
-<metadata id="m3-figure">{"name": "f1-equivalence-classes", "source": "figs/F1/f1-equivalence-classes.py", "function": "classes", "labels": ["fig:equivalence-classes"], "sha256": "5931e56eaa9564fd2948fe44b29fec809c636f6590c308f4ecb32a55641b56bb", "alt": "An oval cut by three vertical lines into four slices. The slices hold the dots 4, 8, 12; 1, 5, 9; 2, 6, 10; and 3, 7, 11. The slice of 1, 5 and 9 is shaded, and 5 is marked as its representative."}</metadata>
+<metadata id="m3-figure">{"name": "f1-equivalence-classes", "source": "figs/F1/f1-equivalence-classes.py", "function": "classes", "labels": ["fig:equivalence-classes"], "sha256": "1a74c2fd02592d1527b4ed123497023aec1c8c546ced0f3cd37e244b21b6c988", "alt": "An oval cut by three vertical lines into four slices. The slices hold the dots 4, 8, 12; 1, 5, 9; 2, 6, 10; and 3, 7, 11. The slice of 1, 5 and 9 is shaded, and 5 is marked as its representative."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

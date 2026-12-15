@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.49pt" height="157.97pt" viewBox="0 0 300.49 157.97">
 <!-- figure d1-birthday-curve from figs/D1/d1-birthday-curve.py, function birthday; fig:birthday-curve -->
-<metadata id="m3-figure">{"name": "d1-birthday-curve", "source": "figs/D1/d1-birthday-curve.py", "function": "birthday", "labels": ["fig:birthday-curve"], "sha256": "61793b649375f27d1cf607d1f3d78f28ecbf1dbd90eac0eaa2e248fd167174e5", "alt": "A plot of the probability of a shared birthday against the number n of people, from 1 to 60. The solid curve rises slowly at first, passes 1/2 at n = 23, and is above 0.97 at n = 50. A dashed curve lies a little below it. Dots from a simulation at n = 5, 10, ..., 60 lie on the solid curve."}</metadata>
+<metadata id="m3-figure">{"name": "d1-birthday-curve", "source": "figs/D1/d1-birthday-curve.py", "function": "birthday", "labels": ["fig:birthday-curve"], "sha256": "9c9346db08b53d4dca673621e864e384fb9ae9eb76c2fd4da72cb6d9ccccb9ce", "alt": "A plot of the probability of a shared birthday against the number n of people, from 1 to 60. The solid curve rises slowly at first, passes 1/2 at n = 23, and is above 0.97 at n = 50. A dashed curve lies a little below it. Dots from a simulation at n = 5, 10, ..., 60 lie on the solid curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

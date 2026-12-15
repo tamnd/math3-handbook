@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.56pt" height="212.47pt" viewBox="0 0 258.56 212.47">
 <!-- figure a1-svd-factors from figs/A1/a1-svd-factors.py, function factors; fig:svd-factors -->
-<metadata id="m3-figure">{"name": "a1-svd-factors", "source": "figs/A1/a1-svd-factors.py", "function": "factors", "labels": ["fig:svd-factors"], "sha256": "057be6db3eb45bae1fe66d9646d0f5d134894788d1beda634875ca9816e46333", "alt": "Three rows of block pictures A = U Sigma V transpose: a tall, a square and a wide matrix. In U the first r columns are dark, in V transpose the first r rows are dark, and Sigma has r dark cells on its diagonal."}</metadata>
+<metadata id="m3-figure">{"name": "a1-svd-factors", "source": "figs/A1/a1-svd-factors.py", "function": "factors", "labels": ["fig:svd-factors"], "sha256": "ff470c384e4371fb94333b5f1da7006b6f92151e76530022ef69d9d0a7f551da", "alt": "Three rows of block pictures A = U Sigma V transpose: a tall, a square and a wide matrix. In U the first r columns are dark, in V transpose the first r rows are dark, and Sigma has r dark cells on its diagonal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

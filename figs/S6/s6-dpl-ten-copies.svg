@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.33pt" height="134.95pt" viewBox="0 0 301.33 134.95">
 <!-- figure s6-dpl-ten-copies from figs/S6/s6-dpl-ten-copies.py, function ten_copies; fig:dpl-ten-copies -->
-<metadata id="m3-figure">{"name": "s6-dpl-ten-copies", "source": "figs/S6/s6-dpl-ten-copies.py", "function": "ten_copies", "labels": ["fig:dpl-ten-copies"], "sha256": "eac5efa6b72d01e5418233313fe878dcce9a80a3d467f3fa187d48dbd5340a17", "alt": "Two hundred squares. In the first, 4 cells at the top of each of the 10 columns are shaded: ten copies of 0.04. In the second, the same 40 cells fill 4 whole columns: 0.4."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dpl-ten-copies", "source": "figs/S6/s6-dpl-ten-copies.py", "function": "ten_copies", "labels": ["fig:dpl-ten-copies"], "sha256": "4658370d671221064021f58647da770ca3532c494c80c0d2ddc6ee246bc7b680", "alt": "Two hundred squares. In the first, 4 cells at the top of each of the 10 columns are shaded: ten copies of 0.04. In the second, the same 40 cells fill 4 whole columns: 0.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

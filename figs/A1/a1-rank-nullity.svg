@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.93pt" height="129.15pt" viewBox="0 0 277.93 129.15">
 <!-- figure a1-rank-nullity from figs/A1/a1-rank-nullity.py, function rank_nullity; fig:rank-nullity -->
-<metadata id="m3-figure">{"name": "a1-rank-nullity", "source": "figs/A1/a1-rank-nullity.py", "function": "rank_nullity", "labels": ["fig:rank-nullity"], "sha256": "30d8ff888242bbe7a913cdd59b37e38b55752b621b4099c15dac72d4a5b7755c"}</metadata>
+<metadata id="m3-figure">{"name": "a1-rank-nullity", "source": "figs/A1/a1-rank-nullity.py", "function": "rank_nullity", "labels": ["fig:rank-nullity"], "sha256": "2a7ea4f686679b04261f11e3302c09f3518ac1fea703788c054d66cd04816820"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

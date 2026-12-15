@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="49.62pt" viewBox="0 0 377.47 49.62">
 <!-- figure f1-least-element from figs/F1/f1-least-element.py, function least; fig:least-element -->
-<metadata id="m3-figure">{"name": "f1-least-element", "source": "figs/F1/f1-least-element.py", "function": "least", "labels": ["fig:least-element"], "sha256": "b1db4bc848f80de83f71fd78cf7d0d91d54de575bb082d57bcfe144ec412141a", "alt": "Two number lines. In the first the dots 3, 5, 6, 9, 10 and 14 are marked, and 3 is drawn larger as the least element. In the second the points 1, 1/2, 1/3, 1/4 and so on crowd toward 0, which is drawn as a hollow dot."}</metadata>
+<metadata id="m3-figure">{"name": "f1-least-element", "source": "figs/F1/f1-least-element.py", "function": "least", "labels": ["fig:least-element"], "sha256": "d89b8ceecc417d07eefc192bd4546dd793083bd741461f044e0d7d4882f9e52d", "alt": "Two number lines. In the first the dots 3, 5, 6, 9, 10 and 14 are marked, and 3 is drawn larger as the least element. In the second the points 1, 1/2, 1/3, 1/4 and so on crowd toward 0, which is drawn as a hollow dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="94.75pt" viewBox="0 0 302.16 94.75">
 <!-- figure s6-dpl-practice-blocks from figs/S6/s6-dpl-practice-blocks.py, function practice_blocks; fig:dpl-practice-blocks -->
-<metadata id="m3-figure">{"name": "s6-dpl-practice-blocks", "source": "figs/S6/s6-dpl-practice-blocks.py", "function": "practice_blocks", "labels": ["fig:dpl-practice-blocks"], "sha256": "34b7442c84ff54d3981089d3a6b5c3746c6c1b1c2c764ade1339b424ee63bd2f", "alt": "Base ten blocks with the big cube as one: 1 big cube, 3 flats and 4 small cubes."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dpl-practice-blocks", "source": "figs/S6/s6-dpl-practice-blocks.py", "function": "practice_blocks", "labels": ["fig:dpl-practice-blocks"], "sha256": "e36fcb95e078be7d19b7473cb0087c79485b44bd4cc911498e04421ebe0c1fbd", "alt": "Base ten blocks with the big cube as one: 1 big cube, 3 flats and 4 small cubes."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0 0.01 L 104 0.01 L 104 36 L 0 36 Z M 0 0.01 "/>

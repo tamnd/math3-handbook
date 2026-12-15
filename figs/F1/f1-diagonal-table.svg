@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="215.89pt" height="180.86pt" viewBox="0 0 215.89 180.86">
 <!-- figure f1-diagonal-table from figs/F1/f1-diagonal-table.py, function table; fig:diagonal-table -->
-<metadata id="m3-figure">{"name": "f1-diagonal-table", "source": "figs/F1/f1-diagonal-table.py", "function": "table", "labels": ["fig:diagonal-table"], "sha256": "33b08e13d922928b5690085f647f0d03743f5ee3139b13375c28dc78aff2ba51", "alt": "A table with six rows f(0) to f(5) and eight columns 0 to 7 of zeros and ones; the diagonal entries are shaded. Below the table a row d holds the six diagonal entries with 0 and 1 exchanged."}</metadata>
+<metadata id="m3-figure">{"name": "f1-diagonal-table", "source": "figs/F1/f1-diagonal-table.py", "function": "table", "labels": ["fig:diagonal-table"], "sha256": "f679a25a4d6cd11964986107f2ac45cfaf90f8ff009e078cdf58cf3119c11b6b", "alt": "A table with six rows f(0) to f(5) and eight columns 0 to 7 of zeros and ones; the diagonal entries are shaded. Below the table a row d holds the six diagonal entries with 0 and 1 exchanged."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

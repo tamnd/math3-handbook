@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.54pt" height="89.74pt" viewBox="0 0 333.54 89.74">
 <!-- figure s9-urt-per-100g from figs/S9/s9-urt-per-100g.py, function per100; fig:urt-per-100g -->
-<metadata id="m3-figure">{"name": "s9-urt-per-100g", "source": "figs/S9/s9-urt-per-100g.py", "function": "per100", "labels": ["fig:urt-per-100g"], "sha256": "a947b7ff22bfdfdc15c6915b6c62f3e7bf42f89952441d5497226cc457af5416", "alt": "Two bars of 250 g and 400 g cut into pieces of 100 g. The pieces of jar A are labelled 12 and the pieces of jar B are labelled 11."}</metadata>
+<metadata id="m3-figure">{"name": "s9-urt-per-100g", "source": "figs/S9/s9-urt-per-100g.py", "function": "per100", "labels": ["fig:urt-per-100g"], "sha256": "4460adf94348df3b0efaf22d2d78ed1d51bd13a7a7a211e9d9eda0da99c890be", "alt": "Two bars of 250 g and 400 g cut into pieces of 100 g. The pieces of jar A are labelled 12 and the pieces of jar B are labelled 11."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

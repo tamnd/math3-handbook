@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="184.34pt" height="125.52pt" viewBox="0 0 184.34 125.52">
 <!-- figure s9-pch-square from figs/S9/s9-pch-square.py, function square; fig:pch-square -->
-<metadata id="m3-figure">{"name": "s9-pch-square", "source": "figs/S9/s9-pch-square.py", "function": "square", "labels": ["fig:pch-square"], "sha256": "17786eb19165c48e589fe8770254d8626853d26719eb87a6a237ddc8d6c01ba4", "alt": "A unit square with a strip of height r cut from its top and a strip of width r added on its right; the corner square of side r is lost."}</metadata>
+<metadata id="m3-figure">{"name": "s9-pch-square", "source": "figs/S9/s9-pch-square.py", "function": "square", "labels": ["fig:pch-square"], "sha256": "558fb598ee1f7c5b2a8d05ad1e32308acab91173ca634d85543f65551cfc2b40", "alt": "A unit square with a strip of height r cut from its top and a strip of width r added on its right; the corner square of side r is lost."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.97pt" height="131.13pt" viewBox="0 0 292.97 131.13">
 <!-- figure s6-lgraph-parts from figs/S6/s6-lgraph-parts.py, function parts; fig:lgraph-parts -->
-<metadata id="m3-figure">{"name": "s6-lgraph-parts", "source": "figs/S6/s6-lgraph-parts.py", "function": "parts", "labels": ["fig:lgraph-parts"], "sha256": "f47340abaccba8e61192c1111cd38f7f07d23f625f398d8d103ac75516feb179", "alt": "The line graph of the temperature in the schoolyard, with labels for the title, the time axis, the temperature axis and its scale, a point and a line piece."}</metadata>
+<metadata id="m3-figure">{"name": "s6-lgraph-parts", "source": "figs/S6/s6-lgraph-parts.py", "function": "parts", "labels": ["fig:lgraph-parts"], "sha256": "b2842f6416c1b13230c4141cc49080a55f5be9354533804bc41118cdd28f2de0", "alt": "The line graph of the temperature in the schoolyard, with labels for the title, the time axis, the temperature axis and its scale, a point and a line piece."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

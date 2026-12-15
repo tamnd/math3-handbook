@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.09pt" height="122.53pt" viewBox="0 0 344.09 122.53">
 <!-- figure f1-quantifiers-opening from figs/F1/f1-quantifiers-opening.py, function hotel; fig:quant-opening -->
-<metadata id="m3-figure">{"name": "f1-quantifiers-opening", "source": "figs/F1/f1-quantifiers-opening.py", "function": "hotel", "labels": ["fig:quant-opening"], "sha256": "3be2e484d1e17e6aad74905e501015e67aa66cfb8d50064951c6a476533af751", "alt": "Two panels. (a) Three cards on the left, labelled 1, 2 and 3, and three doors on the right, labelled 1, 2 and 3. Each card has one arrow to the door with the same number. (b) One card on the left, labelled M, with three arrows, one to each of the three doors."}</metadata>
+<metadata id="m3-figure">{"name": "f1-quantifiers-opening", "source": "figs/F1/f1-quantifiers-opening.py", "function": "hotel", "labels": ["fig:quant-opening"], "sha256": "fce74e82622c639ca8f3259e34092740764efc0b219977d1ef89ffa1a794db13", "alt": "Two panels. (a) Three cards on the left, labelled 1, 2 and 3, and three doors on the right, labelled 1, 2 and 3. Each card has one arrow to the door with the same number. (b) One card on the left, labelled M, with three arrows, one to each of the three doors."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

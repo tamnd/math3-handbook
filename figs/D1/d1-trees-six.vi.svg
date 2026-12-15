@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.35pt" height="122.29pt" viewBox="0 0 305.35 122.29">
 <!-- figure d1-trees-six from figs/D1/d1-trees-six.py, function trees_six; fig:trees-six -->
-<metadata id="m3-figure">{"name": "d1-trees-six", "source": "figs/D1/d1-trees-six.py", "function": "trees_six", "labels": ["fig:trees-six"], "sha256": "74b4dc3ba76ce5d7f4ca44a0a3e2f12ae07ee5628f41bfe798f0b05deb69075a", "alt": "Six small trees, each with six dots, in two rows of three. Top row: a path of six dots; a path of five dots with one more dot above the second; a path of five dots with one more dot above the middle. Bottom row: two joined centres with two leaves each; a centre with three leaves and one path of two edges; a star with five leaves. Under each tree: its number of leaves, 2, 3, 3, 4, 4 and 5."}</metadata>
+<metadata id="m3-figure">{"name": "d1-trees-six", "source": "figs/D1/d1-trees-six.py", "function": "trees_six", "labels": ["fig:trees-six"], "sha256": "820de3187239916e6ebe2a8263ab746d6d78950ede18c3bda6e782f7f1b8cff8", "alt": "Six small trees, each with six dots, in two rows of three. Top row: a path of six dots; a path of five dots with one more dot above the second; a path of five dots with one more dot above the middle. Bottom row: two joined centres with two leaves each; a centre with three leaves and one path of two edges; a star with five leaves. Under each tree: its number of leaves, 2, 3, 3, 4, 4 and 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

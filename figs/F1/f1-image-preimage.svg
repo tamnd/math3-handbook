@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.8pt" height="162.33pt" viewBox="0 0 338.8 162.33">
 <!-- figure f1-image-preimage from figs/F1/f1-image-preimage.py, function image_preimage; fig:image-preimage -->
-<metadata id="m3-figure">{"name": "f1-image-preimage", "source": "figs/F1/f1-image-preimage.py", "function": "image_preimage", "labels": ["fig:image-preimage"], "sha256": "e091a19a54ed0349e8521a5d790a84e70ca541648898d2368094b12cc7b54205", "alt": "Two panels with the parabola y = x^2. (a) A thick segment from -1 to 2 on the x-axis, and the thick segment from 0 to 4 on the y-axis that it fills. (b) A thick segment from 1 to 4 on the y-axis, and the two thick segments from -2 to -1 and from 1 to 2 on the x-axis that map into it."}</metadata>
+<metadata id="m3-figure">{"name": "f1-image-preimage", "source": "figs/F1/f1-image-preimage.py", "function": "image_preimage", "labels": ["fig:image-preimage"], "sha256": "3e7fe13b2f531e66d98ec17a49e12c05e3fa9a065fdd7bdbde41f90d6cec8dee", "alt": "Two panels with the parabola y = x^2. (a) A thick segment from -1 to 2 on the x-axis, and the thick segment from 0 to 4 on the y-axis that it fills. (b) A thick segment from 1 to 4 on the y-axis, and the two thick segments from -2 to -1 and from 1 to 2 on the x-axis that map into it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="152.42pt" height="146.16pt" viewBox="0 0 152.42 146.16">
 <!-- figure f1-gauss-staircase from figs/F1/f1-gauss-staircase.py, function staircase; fig:gauss-staircase -->
-<metadata id="m3-figure">{"name": "f1-gauss-staircase", "source": "figs/F1/f1-gauss-staircase.py", "function": "staircase", "labels": ["fig:gauss-staircase"], "sha256": "eca9be185e892223f9de8d62e44ffbc404d092d62398d0fa457802e173539dce", "alt": "A rectangle five squares wide and six squares high. The shaded squares form a staircase with columns of 1, 2, 3, 4 and 5 squares from the bottom. The white squares above them form the same staircase upside down. A brace marks the width n = 5 and another the height n + 1 = 6."}</metadata>
+<metadata id="m3-figure">{"name": "f1-gauss-staircase", "source": "figs/F1/f1-gauss-staircase.py", "function": "staircase", "labels": ["fig:gauss-staircase"], "sha256": "a3dea746b0cac820f21e2614095905abe36a9de77b2f729fb70bbe3915a07cb2", "alt": "A rectangle five squares wide and six squares high. The shaded squares form a staircase with columns of 1, 2, 3, 4 and 5 squares from the bottom. The white squares above them form the same staircase upside down. A brace marks the width n = 5 and another the height n + 1 = 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

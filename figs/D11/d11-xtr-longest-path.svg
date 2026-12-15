@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.56pt" height="154.56pt" viewBox="0 0 242.56 154.56">
 <!-- figure d11-xtr-longest-path from figs/D11/d11-xtr-longest-path.py, function longest; fig:xtr-longest-path -->
-<metadata id="m3-figure">{"name": "d11-xtr-longest-path", "source": "figs/D11/d11-xtr-longest-path.py", "function": "longest", "labels": ["fig:xtr-longest-path"], "sha256": "07ca877f2dd1766a794107f57bd6e7f0b798b2b2e14a56d800342a6854d861ec", "alt": "Seven vertices v0 to v6 in a row, joined by a thick path from left to right. Above the row, two arcs join v0 to v2 and to v4, and the region under the arc from v0 to v4 is shaded: the cycle v0, v1, v2, v3, v4. Below the row, thin arcs show the other six edges of the graph."}</metadata>
+<metadata id="m3-figure">{"name": "d11-xtr-longest-path", "source": "figs/D11/d11-xtr-longest-path.py", "function": "longest", "labels": ["fig:xtr-longest-path"], "sha256": "45894a307ad0a1729012ad197af60ac8d5931af9b981d1549bfea66b0d4ff888", "alt": "Seven vertices v0 to v6 in a row, joined by a thick path from left to right. Above the row, two arcs join v0 to v2 and to v4, and the region under the arc from v0 to v4 is shaded: the cycle v0, v1, v2, v3, v4. Below the row, thin arcs show the other six edges of the graph."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

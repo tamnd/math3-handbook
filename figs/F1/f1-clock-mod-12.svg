@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="185pt" height="136.72pt" viewBox="0 0 185 136.72">
 <!-- figure f1-clock-mod-12 from figs/F1/f1-clock-mod-12.py, function clock; fig:clock-mod-12 -->
-<metadata id="m3-figure">{"name": "f1-clock-mod-12", "source": "figs/F1/f1-clock-mod-12.py", "function": "clock", "labels": ["fig:clock-mod-12"], "sha256": "fda9a5b08d71899c6938a007f4118ba4eb6b0d8dd9057413597e7d150ba1304d", "alt": "A circle with the hours 0 to 11 like a clock, 0 at the top. The hour 2 is in colour, and next to it stand the numbers 14, 26 and -10, which land on the same place."}</metadata>
+<metadata id="m3-figure">{"name": "f1-clock-mod-12", "source": "figs/F1/f1-clock-mod-12.py", "function": "clock", "labels": ["fig:clock-mod-12"], "sha256": "6626af30d1a086e55194db88137e45fd2fca4d2042e3e2b2a9ac20c3073a1131", "alt": "A circle with the hours 0 to 11 like a clock, 0 at the top. The hour 2 is in colour, and next to it stand the numbers 14, 26 and -10, which land on the same place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

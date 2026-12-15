@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.68pt" height="67.97pt" viewBox="0 0 369.68 67.97">
 <!-- figure s9-eqr-add-same from figs/S9/s9-eqr-add-same.py, function add_same; fig:eqr-add-same -->
-<metadata id="m3-figure">{"name": "s9-eqr-add-same", "source": "figs/S9/s9-eqr-add-same.py", "function": "add_same", "labels": ["fig:eqr-add-same"], "sha256": "3879313b8edf664ba03c16dc8962a2626bfbd76bd16d8fd4b7c4c5fcca01f8bc", "alt": "Two strips of the same length. The first has 2 of 5 parts tinted, the second has 4 of 9 parts tinted, and its tinted part is longer."}</metadata>
+<metadata id="m3-figure">{"name": "s9-eqr-add-same", "source": "figs/S9/s9-eqr-add-same.py", "function": "add_same", "labels": ["fig:eqr-add-same"], "sha256": "fe8d933eb8daa4da559b66627844fa4424c89887a8562210ceb908e6f75abef3", "alt": "Two strips of the same length. The first has 2 of 5 parts tinted, the second has 4 of 9 parts tinted, and its tinted part is longer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="81.94pt" viewBox="0 0 377.47 81.94">
 <!-- figure s10-prm-pairs from figs/S10/s10-prm-pairs.py, function pairs; fig:prm-pairs -->
-<metadata id="m3-figure">{"name": "s10-prm-pairs", "source": "figs/S10/s10-prm-pairs.py", "function": "pairs", "labels": ["fig:prm-pairs"], "sha256": "5effd45506fa6a6ce82b141755922dd037e3741b13220e1eaa0d075155e3aaa4", "alt": "The divisors of 36 in a row: 1, 2, 3, 4, 6, 9, 12, 18 and 36. Arcs join 1 with 36, 2 with 18, 3 with 12 and 4 with 9. The number 6 is in a shaded box, because 6 times 6 is 36. In each pair, the smaller number is on the left of 6."}</metadata>
+<metadata id="m3-figure">{"name": "s10-prm-pairs", "source": "figs/S10/s10-prm-pairs.py", "function": "pairs", "labels": ["fig:prm-pairs"], "sha256": "60930dab9faf95391b9596c07174f3c11ee7fcfc4c55e1987c03fc275986607f", "alt": "The divisors of 36 in a row: 1, 2, 3, 4, 6, 9, 12, 18 and 36. Arcs join 1 with 36, 2 with 18, 3 with 12 and 4 with 9. The number 6 is in a shaded box, because 6 times 6 is 36. In each pair, the smaller number is on the left of 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

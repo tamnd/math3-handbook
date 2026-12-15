@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="394.48pt" height="141.2pt" viewBox="0 0 394.48 141.2">
 <!-- figure s9-scl-opening from figs/S9/s9-scl-opening.py, function opening; fig:scl-opening -->
-<metadata id="m3-figure">{"name": "s9-scl-opening", "source": "figs/S9/s9-scl-opening.py", "function": "opening", "labels": ["fig:scl-opening"], "sha256": "7db21e06d91a8a10125a8791df22eba744d685184e900331f0b1b8ab443926df", "alt": "A plan of a room 8 cm by 6 cm with a bed 4 cm by 2 cm in one corner. Beside it: 1 cm on the plan is 50 cm in the room, so the room is 4 m by 3 m and the bed is 2 m by 1 m."}</metadata>
+<metadata id="m3-figure">{"name": "s9-scl-opening", "source": "figs/S9/s9-scl-opening.py", "function": "opening", "labels": ["fig:scl-opening"], "sha256": "79d7f493e4e5c8aa5fda053564621bde464a4cf9914d954ff80e67850d50564d", "alt": "A plan of a room 8 cm by 6 cm with a bed 4 cm by 2 cm in one corner. Beside it: 1 cm on the plan is 50 cm in the room, so the room is 4 m by 3 m and the bed is 2 m by 1 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.06pt" height="164.48pt" viewBox="0 0 303.06 164.48">
 <!-- figure a1-jacobi-sweeps from figs/A1/a1-jacobi-sweeps.py, function sweeps; fig:jacobi-sweeps -->
-<metadata id="m3-figure">{"name": "a1-jacobi-sweeps", "source": "figs/A1/a1-jacobi-sweeps.py", "function": "sweeps", "labels": ["fig:jacobi-sweeps"], "sha256": "d649594977732af775c9bea30d98627d6d46447aeab3f6acd1292d82d515d015", "alt": "Two falling curves of log10 of the off-diagonal size against the sweep number, for orders 10 and 50. Both fall slowly for two or three sweeps and then drop fast to 1e-16 by sweep 7 to 10."}</metadata>
+<metadata id="m3-figure">{"name": "a1-jacobi-sweeps", "source": "figs/A1/a1-jacobi-sweeps.py", "function": "sweeps", "labels": ["fig:jacobi-sweeps"], "sha256": "396650a4a14d130f89439cba673108ce3e682bf45076a10025cea089146b2fc4", "alt": "Two falling curves of log10 of the off-diagonal size against the sweep number, for orders 10 and 50. Both fall slowly for two or three sweeps and then drop fast to 1e-16 by sweep 7 to 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

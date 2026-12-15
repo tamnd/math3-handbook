@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="182.63pt" height="145pt" viewBox="0 0 182.63 145">
 <!-- figure f1-russell-table from figs/F1/f1-russell-table.py, function table; fig:russell-table -->
-<metadata id="m3-figure">{"name": "f1-russell-table", "source": "figs/F1/f1-russell-table.py", "function": "table", "labels": ["fig:russell-table"], "sha256": "f1fee4735135b70b91b1199dfb99bc91aaf219e5cea325abea8d8ab0f9d666ff", "alt": "A five by five table of zeros and ones, rows and columns labelled s1 to s5, with the diagonal entries marked. A sixth column R stands apart on the right; it holds the diagonal entries with 0 and 1 exchanged."}</metadata>
+<metadata id="m3-figure">{"name": "f1-russell-table", "source": "figs/F1/f1-russell-table.py", "function": "table", "labels": ["fig:russell-table"], "sha256": "5f16fd98f2ed55f6b763e72a306e8dced5ba4d4f091d54bc9fe9f0620eb881c4", "alt": "A five by five table of zeros and ones, rows and columns labelled s1 to s5, with the diagonal entries marked. A sixth column R stands apart on the right; it holds the diagonal entries with 0 and 1 exchanged."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

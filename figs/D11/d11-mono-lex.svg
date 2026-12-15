@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="253.94pt" height="164.77pt" viewBox="0 0 253.94 164.77">
 <!-- figure d11-mono-lex from figs/D11/d11-mono-lex.py, function lex; fig:mono-lex -->
-<metadata id="m3-figure">{"name": "d11-mono-lex", "source": "figs/D11/d11-mono-lex.py", "function": "lex", "labels": ["fig:mono-lex"], "sha256": "019ee0d452e0edcfe7f3c77f02f786c849f5b7aa4d8a9d7b5a1ead98761cf07c", "alt": "A grid of points with the first entry a from 0 to 4 across and the second entry b from 0 to 8 up. Arrows join the pairs (3, 2), (3, 0), (2, 7), (2, 1), (1, 8), (1, 3), (0, 5) and (0, 0) in this order: down inside a column, then a jump to the column on the left, to any height."}</metadata>
+<metadata id="m3-figure">{"name": "d11-mono-lex", "source": "figs/D11/d11-mono-lex.py", "function": "lex", "labels": ["fig:mono-lex"], "sha256": "71d727085619b425badd88a95307a182c6f9da07c434cc9be17f921eefc57068", "alt": "A grid of points with the first entry a from 0 to 4 across and the second entry b from 0 to 8 up. Arrows join the pairs (3, 2), (3, 0), (2, 7), (2, 1), (1, 8), (1, 3), (0, 5) and (0, 0) in this order: down inside a column, then a jump to the column on the left, to any height."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

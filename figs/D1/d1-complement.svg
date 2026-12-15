@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.42pt" height="129.22pt" viewBox="0 0 269.42 129.22">
 <!-- figure d1-complement from figs/D1/d1-complement.py, function complement; fig:complement -->
-<metadata id="m3-figure">{"name": "d1-complement", "source": "figs/D1/d1-complement.py", "function": "complement", "labels": ["fig:complement"], "sha256": "55bb51a3d24ec274abeafd5b9f0e0ceb05e80cfe78dd8e937058c47ad528680b", "alt": "Two panels with five dots 1 to 5 on a circle. Left, G: the ring 1-2-3-4-5-1 and the chord 1-3. Right, the complement: the edges 1-4, 2-4, 2-5 and 3-5 in colour, with the edges of G faint."}</metadata>
+<metadata id="m3-figure">{"name": "d1-complement", "source": "figs/D1/d1-complement.py", "function": "complement", "labels": ["fig:complement"], "sha256": "c682359d1627703b6f0bc1cc7c515b92be473cde00140375e4dbb1bb2b6f5ae3", "alt": "Two panels with five dots 1 to 5 on a circle. Left, G: the ring 1-2-3-4-5-1 and the chord 1-3. Right, the complement: the edges 1-4, 2-4, 2-5 and 3-5 in colour, with the edges of G faint."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

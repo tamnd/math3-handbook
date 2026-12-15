@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.89pt" height="180.52pt" viewBox="0 0 345.89 180.52">
 <!-- figure a1-best-line from figs/A1/a1-best-line.py, function best_line; fig:best-line -->
-<metadata id="m3-figure">{"name": "a1-best-line", "source": "figs/A1/a1-best-line.py", "function": "best_line", "labels": ["fig:best-line"], "sha256": "d7d95c864df5892a6bf515507101ca8c2fe116ed976b700481147c8acfecaedb", "alt": "Two panels with the same five points. Left: the line y = x + 1 and short perpendicular segments from the points to it. Right: a flatter line y = 0.8x + 1.8 with vertical segments from the points to it, a steeper dashed line, and a thin line between them; all three lines cross at the point (4, 5)."}</metadata>
+<metadata id="m3-figure">{"name": "a1-best-line", "source": "figs/A1/a1-best-line.py", "function": "best_line", "labels": ["fig:best-line"], "sha256": "680b535ec5cbd8f8eedd783fb12ec01c82324bb8641df170d0ddd13b5c5208b7", "alt": "Two panels with the same five points. Left: the line y = x + 1 and short perpendicular segments from the points to it. Right: a flatter line y = 0.8x + 1.8 with vertical segments from the points to it, a steeper dashed line, and a thin line between them; all three lines cross at the point (4, 5)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

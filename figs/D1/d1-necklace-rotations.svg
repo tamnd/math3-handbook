@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323pt" height="179.37pt" viewBox="0 0 323 179.37">
 <!-- figure d1-necklace-rotations from figs/D1/d1-necklace-rotations.py, function necklaces; fig:necklace-rotations -->
-<metadata id="m3-figure">{"name": "d1-necklace-rotations", "source": "figs/D1/d1-necklace-rotations.py", "function": "necklaces", "labels": ["fig:necklace-rotations"], "sha256": "6a8652ac86221d85ec402363473825d758eb4a43edb4357786b31841215f0ef3", "alt": "Six columns, one for each necklace, each in a light box. Each word is a ring of four beads, dark for 1 and white for 0. Column 1: 0000, size 1. Column 2: the four turns of 0001, size 4. Column 3: the four turns of 0011, size 4. Column 4: 0101 and 1010, size 2. Column 5: the four turns of 0111, size 4. Column 6: 1111, size 1. Under the columns: 1 + 4 + 4 + 2 + 4 + 1 = 16 words, 6 necklaces."}</metadata>
+<metadata id="m3-figure">{"name": "d1-necklace-rotations", "source": "figs/D1/d1-necklace-rotations.py", "function": "necklaces", "labels": ["fig:necklace-rotations"], "sha256": "b357f865e3d60b1d42f5cb9fa0f1fc3320f4f88bff5cc6d7155a6847bb2e322c", "alt": "Six columns, one for each necklace, each in a light box. Each word is a ring of four beads, dark for 1 and white for 0. Column 1: 0000, size 1. Column 2: the four turns of 0001, size 4. Column 3: the four turns of 0011, size 4. Column 4: 0101 and 1010, size 2. Column 5: the four turns of 0111, size 4. Column 6: 1111, size 1. Under the columns: 1 + 4 + 4 + 2 + 4 + 1 = 16 words, 6 necklaces."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

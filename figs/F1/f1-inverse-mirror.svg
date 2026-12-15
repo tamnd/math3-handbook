@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="173.72pt" height="176.14pt" viewBox="0 0 173.72 176.14">
 <!-- figure f1-inverse-mirror from figs/F1/f1-inverse-mirror.py, function mirror; fig:inverse-mirror -->
-<metadata id="m3-figure">{"name": "f1-inverse-mirror", "source": "figs/F1/f1-inverse-mirror.py", "function": "mirror", "labels": ["fig:inverse-mirror"], "sha256": "f2e2bcd584e03dd2c101051c2152973527efe633019a8cda99df432ebfeff353", "alt": "Axes from 0 to 4. The curve y = x^2 from (0, 0) to (2, 4) in colour, the curve y = square root of x from (0, 0) to (4, 2) in black, and the dashed line y = x between them. A dotted segment joins the point (1.5, 2.25) on the first curve to its mirror point (2.25, 1.5) on the second; it crosses y = x at a right angle."}</metadata>
+<metadata id="m3-figure">{"name": "f1-inverse-mirror", "source": "figs/F1/f1-inverse-mirror.py", "function": "mirror", "labels": ["fig:inverse-mirror"], "sha256": "5f2632a6567d785cca3b2fe39146218194376104d0c4dd21c9faaf5ef9723751", "alt": "Axes from 0 to 4. The curve y = x^2 from (0, 0) to (2, 4) in colour, the curve y = square root of x from (0, 0) to (4, 2) in black, and the dashed line y = x between them. A dotted segment joins the point (1.5, 2.25) on the first curve to its mirror point (2.25, 1.5) on the second; it crosses y = x at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

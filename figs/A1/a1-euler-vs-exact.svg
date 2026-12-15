@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="209.97pt" height="186.37pt" viewBox="0 0 209.97 186.37">
 <!-- figure a1-euler-vs-exact from figs/A1/a1-euler-vs-exact.py, function euler_vs_exact; fig:euler-vs-exact -->
-<metadata id="m3-figure">{"name": "a1-euler-vs-exact", "source": "figs/A1/a1-euler-vs-exact.py", "function": "euler_vs_exact", "labels": ["fig:euler-vs-exact"], "sha256": "f8b4eeb4219a66b15248853669099407c1fa4abb002e18d47fb08763378770ca", "alt": "A unit circle with evenly spaced dots on it, and two spirals of dots and lines that start at (1, 0) and wind outward away from the circle; the one with the larger step grows faster."}</metadata>
+<metadata id="m3-figure">{"name": "a1-euler-vs-exact", "source": "figs/A1/a1-euler-vs-exact.py", "function": "euler_vs_exact", "labels": ["fig:euler-vs-exact"], "sha256": "bff8d67fe940cc6680a80068db802cae1af8b9b16b5c7cbf7907d4ee041134e9", "alt": "A unit circle with evenly spaced dots on it, and two spirals of dots and lines that start at (1, 0) and wind outward away from the circle; the one with the larger step grows faster."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

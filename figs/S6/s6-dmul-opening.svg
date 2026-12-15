@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="192.27pt" height="167.73pt" viewBox="0 0 192.27 167.73">
 <!-- figure s6-dmul-opening from figs/S6/s6-dmul-opening.py, function opening; fig:dmul-opening -->
-<metadata id="m3-figure">{"name": "s6-dmul-opening", "source": "figs/S6/s6-dmul-opening.py", "function": "opening", "labels": ["fig:dmul-opening"], "sha256": "983088dd4c1a74d08fd3324528ff13f5620e70a40f7245ec7b3aba5cd4c17bd1", "alt": "A square of 1 metre by 1 metre cut into 100 small squares. A shaded garden bed of 0.6 metres by 0.4 metres covers 24 small squares in the bottom left corner."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dmul-opening", "source": "figs/S6/s6-dmul-opening.py", "function": "opening", "labels": ["fig:dmul-opening"], "sha256": "dae3cd65a6b7c52c8f3911b08931f7aeee541d0f03940f0746f98fb2219c0a1f", "alt": "A square of 1 metre by 1 metre cut into 100 small squares. A shaded garden bed of 0.6 metres by 0.4 metres covers 24 small squares in the bottom left corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

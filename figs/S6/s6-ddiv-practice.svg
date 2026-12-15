@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.16pt" height="134.99pt" viewBox="0 0 369.16 134.99">
 <!-- figure s6-ddiv-practice from figs/S6/s6-ddiv-practice.py, function practice; fig:ddiv-practice -->
-<metadata id="m3-figure">{"name": "s6-ddiv-practice", "source": "figs/S6/s6-ddiv-practice.py", "function": "practice", "labels": ["fig:ddiv-practice"], "sha256": "b5d885112758f491d9ac0c115ea4732e4e25ba1201475083e512cc806aec23ef", "alt": "Two number lines. (a) From 0 to 3 in tenths, with 5 hops of 0.6. (b) From 0 to 1 in steps of 0.05, with 4 hops of 0.25."}</metadata>
+<metadata id="m3-figure">{"name": "s6-ddiv-practice", "source": "figs/S6/s6-ddiv-practice.py", "function": "practice", "labels": ["fig:ddiv-practice"], "sha256": "cda714bb3c876ad9ab76a304fa445225d6d75b787571f3218ea97fbe44d71785", "alt": "Two number lines. (a) From 0 to 3 in tenths, with 5 hops of 0.6. (b) From 0 to 1 in steps of 0.05, with 4 hops of 0.25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

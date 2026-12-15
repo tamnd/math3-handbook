@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.9pt" height="131.83pt" viewBox="0 0 226.9 131.83">
 <!-- figure a1-fibers from figs/A1/a1-fibers.py, function fibers; fig:fibers -->
-<metadata id="m3-figure">{"name": "a1-fibers", "source": "figs/A1/a1-fibers.py", "function": "fibers", "labels": ["fig:fibers"], "sha256": "571a6d595e526529ad51c4621921b00d8d9915189e932a3b7d4b303f3b34f9e2"}</metadata>
+<metadata id="m3-figure">{"name": "a1-fibers", "source": "figs/A1/a1-fibers.py", "function": "fibers", "labels": ["fig:fibers"], "sha256": "9ad011a08e64afe0f315ff3eebad847134540b17cfb08ef2a6c64a66686f6ac4"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.33pt" height="133.46pt" viewBox="0 0 258.33 133.46">
 <!-- figure f1-square-diagonal from figs/F1/f1-square-diagonal.py, function diag; fig:pf-square-diagonal -->
-<metadata id="m3-figure">{"name": "f1-square-diagonal", "source": "figs/F1/f1-square-diagonal.py", "function": "diag", "labels": ["fig:pf-square-diagonal"], "sha256": "18c1f793002151493d5e8dd396db02db879b16ab45651036dcac08248184dca4", "alt": "Left: a unit square with sides 1 and its diagonal d. Right: the same square with a tilted square drawn on the diagonal. The tilted square is cut into four right triangles, each half of a unit square, so its area is 2."}</metadata>
+<metadata id="m3-figure">{"name": "f1-square-diagonal", "source": "figs/F1/f1-square-diagonal.py", "function": "diag", "labels": ["fig:pf-square-diagonal"], "sha256": "c222c2c90fd011a7b38ecdaead3d6ade4ac877a4a990c1e53435be348cfa0ae5", "alt": "Left: a unit square with sides 1 and its diagonal d. Right: the same square with a tilted square drawn on the diagonal. The tilted square is cut into four right triangles, each half of a unit square, so its area is 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

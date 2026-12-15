@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.42pt" height="111.93pt" viewBox="0 0 369.42 111.93">
 <!-- figure s6-ready-pictures from figs/S6/s6-ready-pictures.py, function ready_pictures; fig:s6-ready-pictures -->
-<metadata id="m3-figure">{"name": "s6-ready-pictures", "source": "figs/S6/s6-ready-pictures.py", "function": "ready_pictures", "labels": ["fig:s6-ready-pictures"], "sha256": "8d6feba1e9ea56ae9a5adcb2a4eaef50be735428bbdad75aff86f6b33e3addb2", "alt": "A square cut into 10 equal columns with 3 shaded, and a number line from 0 to 1 cut into 5 equal steps with a dot on the third tick."}</metadata>
+<metadata id="m3-figure">{"name": "s6-ready-pictures", "source": "figs/S6/s6-ready-pictures.py", "function": "ready_pictures", "labels": ["fig:s6-ready-pictures"], "sha256": "7d818300254f1fc1afa0001c8b1e30149f2bb5790a8a5f0b49db0c186b5709b6", "alt": "A square cut into 10 equal columns with 3 shaded, and a number line from 0 to 1 cut into 5 equal steps with a dot on the third tick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

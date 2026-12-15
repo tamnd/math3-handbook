@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.19pt" height="73.16pt" viewBox="0 0 304.19 73.16">
 <!-- figure s6-pcof-quarters from figs/S6/s6-pcof-quarters.py, function quarters; fig:pcof-quarters -->
-<metadata id="m3-figure">{"name": "s6-pcof-quarters", "source": "figs/S6/s6-pcof-quarters.py", "function": "quarters", "labels": ["fig:pcof-quarters"], "sha256": "9644573983e8775aa1fcddfe65594595563acc403855f2d120653b39886cf7cc", "alt": "Three bars of 80 litres, each cut into 4 parts of 20 litres. The first has 2 parts shaded, 40 litres. The second has 1 part shaded, 20 litres. The third has 3 parts shaded, 60 litres."}</metadata>
+<metadata id="m3-figure">{"name": "s6-pcof-quarters", "source": "figs/S6/s6-pcof-quarters.py", "function": "quarters", "labels": ["fig:pcof-quarters"], "sha256": "bdadc897b22bf70fd033b2223ca77992490d2730f502fa0910ca1dd4e51f5965", "alt": "Three bars of 80 litres, each cut into 4 parts of 20 litres. The first has 2 parts shaded, 40 litres. The second has 1 part shaded, 20 litres. The third has 3 parts shaded, 60 litres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

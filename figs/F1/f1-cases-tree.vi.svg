@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="253.95pt" height="158.14pt" viewBox="0 0 253.95 158.14">
 <!-- figure f1-cases-tree from figs/F1/f1-cases-tree.py, function tree; fig:pf-cases-tree -->
-<metadata id="m3-figure">{"name": "f1-cases-tree", "source": "figs/F1/f1-cases-tree.py", "function": "tree", "labels": ["fig:pf-cases-tree"], "sha256": "0a8d6206d70579a32ad88c0427ffaa67140dd41c617c59474f7f2135c903eb65", "alt": "A tree. At the top a box: n is an integer. Two arrows go down to two boxes: n is even, n equals 2k; and n is odd, n equals 2k plus 1. Below each a box with the computation: n times n plus 1 equals 2 times k times 2k plus 1, and n times n plus 1 equals 2k plus 1 times 2 times k plus 1. Both arrows end at one box: n times n plus 1 is even."}</metadata>
+<metadata id="m3-figure">{"name": "f1-cases-tree", "source": "figs/F1/f1-cases-tree.py", "function": "tree", "labels": ["fig:pf-cases-tree"], "sha256": "b34a44e990185def095fa3570f0a517ba1b82e56e186209d76339d1fd47ec66a", "alt": "A tree. At the top a box: n is an integer. Two arrows go down to two boxes: n is even, n equals 2k; and n is odd, n equals 2k plus 1. Below each a box with the computation: n times n plus 1 equals 2 times k times 2k plus 1, and n times n plus 1 equals 2k plus 1 times 2 times k plus 1. Both arrows end at one box: n times n plus 1 is even."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

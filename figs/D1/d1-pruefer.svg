@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.87pt" height="99.63pt" viewBox="0 0 300.87 99.63">
 <!-- figure d1-pruefer from figs/D1/d1-pruefer.py, function pruefer; fig:pruefer -->
-<metadata id="m3-figure">{"name": "d1-pruefer", "source": "figs/D1/d1-pruefer.py", "function": "pruefer", "labels": ["fig:pruefer"], "sha256": "c9d4ecc1daf30795e769847e5d9acf8231bdd7f661fdf41a7a9202195d54659d", "alt": "Seven small drawings of a tree with the vertices 1 to 8, in a row of four and a row of three. In each drawing the smallest leaf is hollow and its edge is coloured, and the leaves removed earlier are gone. Under the drawings the code grows: empty, then 6, then 6, 4, and so on up to 6, 4, 6, 8, 4, 8. The last drawing is the single edge from 7 to 8."}</metadata>
+<metadata id="m3-figure">{"name": "d1-pruefer", "source": "figs/D1/d1-pruefer.py", "function": "pruefer", "labels": ["fig:pruefer"], "sha256": "5901c740feb07aaa227ae660505c97fc4e4dec83c0337768d6b2dcb59e320012", "alt": "Seven small drawings of a tree with the vertices 1 to 8, in a row of four and a row of three. In each drawing the smallest leaf is hollow and its edge is coloured, and the leaves removed earlier are gone. Under the drawings the code grows: empty, then 6, then 6, 4, and so on up to 6, 4, 6, 8, 4, 8. The last drawing is the single edge from 7 to 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

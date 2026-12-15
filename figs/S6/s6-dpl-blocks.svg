@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.71pt" height="98.65pt" viewBox="0 0 298.71 98.65">
 <!-- figure s6-dpl-blocks from figs/S6/s6-dpl-blocks.py, function blocks; fig:dpl-blocks -->
-<metadata id="m3-figure">{"name": "s6-dpl-blocks", "source": "figs/S6/s6-dpl-blocks.py", "function": "blocks", "labels": ["fig:dpl-blocks"], "sha256": "94a4021f1cc9a759dcc2dbc3550c1b12be74ec89edc1614f9599b4b2ceecc775", "alt": "Four base ten blocks: a big cube labelled 1, a flat labelled 0.1, a rod labelled 0.01 and a small cube labelled 0.001."}</metadata>
+<metadata id="m3-figure">{"name": "s6-dpl-blocks", "source": "figs/S6/s6-dpl-blocks.py", "function": "blocks", "labels": ["fig:dpl-blocks"], "sha256": "d298d7e96845270e39423736888ec5ac27afced9b6c3ccda539d2aed7eb4b866", "alt": "Four base ten blocks: a big cube labelled 1, a flat labelled 0.1, a rod labelled 0.01 and a small cube labelled 0.001."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

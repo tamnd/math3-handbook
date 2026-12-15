@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.43pt" height="102.64pt" viewBox="0 0 183.43 102.64">
 <!-- figure s11-sam-square-sum from figs/S11/s11-sam-square-sum.py; fig:sam-square-sum -->
-<metadata id="m3-figure">{"name": "s11-sam-square-sum", "source": "figs/S11/s11-sam-square-sum.py", "function": "", "labels": ["fig:sam-square-sum"], "sha256": "af19bb3fa31058439e4be7fa98092c850866d28a231e1619d32a80dca845ff8c"}</metadata>
+<metadata id="m3-figure">{"name": "s11-sam-square-sum", "source": "figs/S11/s11-sam-square-sum.py", "function": "", "labels": ["fig:sam-square-sum"], "sha256": "d7d1faf50d535aa07889f4f64921a24044497e3fd441a9d389a2a95c2c2d6b36"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

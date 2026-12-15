@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="125.49pt" viewBox="0 0 302.16 125.49">
 <!-- figure s6-rnd-game-cards from figs/S6/s6-rnd-game-cards.py, function game_cards; fig:rnd-game-cards -->
-<metadata id="m3-figure">{"name": "s6-rnd-game-cards", "source": "figs/S6/s6-rnd-game-cards.py", "function": "game_cards", "labels": ["fig:rnd-game-cards"], "sha256": "5d4c18f04bef68b0cff0f22fa8235d6581816336998ce8dd1f8d038c45e1c569", "alt": "Three digit cards, 6, 2 and 9. Under them, two boards. Lan's board shows 6.92 and Ben's board shows 2.69."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rnd-game-cards", "source": "figs/S6/s6-rnd-game-cards.py", "function": "game_cards", "labels": ["fig:rnd-game-cards"], "sha256": "c7b8bd662cf420fc868fad23d1ace2444d36eb0fd220b30ea22c8e07f1228a7e", "alt": "Three digit cards, 6, 2 and 9. Under them, two boards. Lan's board shows 6.92 and Ben's board shows 2.69."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

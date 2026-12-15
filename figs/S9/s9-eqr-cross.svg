@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.73pt" height="111.63pt" viewBox="0 0 335.73 111.63">
 <!-- figure s9-eqr-cross from figs/S9/s9-eqr-cross.py, function cross; fig:eqr-cross -->
-<metadata id="m3-figure">{"name": "s9-eqr-cross", "source": "figs/S9/s9-eqr-cross.py", "function": "cross", "labels": ["fig:eqr-cross"], "sha256": "e74dc7e75bf38338a3686d5eb6ed75300ad4a2d548fb4a311925da4273a79e8c", "alt": "A rectangle of 6 by 2 squares and a rectangle of 4 by 3 squares; both have 12 squares."}</metadata>
+<metadata id="m3-figure">{"name": "s9-eqr-cross", "source": "figs/S9/s9-eqr-cross.py", "function": "cross", "labels": ["fig:eqr-cross"], "sha256": "1f1f52a6a20fede7e2ff7d3fd633cb57a2eeb91de14ac1084a4cb066198af700", "alt": "A rectangle of 6 by 2 squares and a rectangle of 4 by 3 squares; both have 12 squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

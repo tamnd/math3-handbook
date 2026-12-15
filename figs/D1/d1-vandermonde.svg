@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.59pt" height="150.92pt" viewBox="0 0 377.59 150.92">
 <!-- figure d1-vandermonde from figs/D1/d1-vandermonde.py, function vandermonde; fig:vandermonde -->
-<metadata id="m3-figure">{"name": "d1-vandermonde", "source": "figs/D1/d1-vandermonde.py", "function": "vandermonde", "labels": ["fig:vandermonde"], "sha256": "ed908b2d15f4f1d3d38806ad82bb8dcc07e5a0d3767d594ec2ff3f4cf46991a2", "alt": "Two panels. (a) Four circles labelled W1 to W4 inside a box headed 4 women, and three squares labelled M1 to M3 inside a box headed 3 men; W2, W3 and M1 are filled. (b) A bar chart over j = 0, 1, 2, 3 with bars of heights 1, 12, 18 and 4, each labelled with its product of binomial coefficients, and the total 35."}</metadata>
+<metadata id="m3-figure">{"name": "d1-vandermonde", "source": "figs/D1/d1-vandermonde.py", "function": "vandermonde", "labels": ["fig:vandermonde"], "sha256": "d8ab5f41251036e251dd501032c42652735d8cb356c237936ef154be2cd4061e", "alt": "Two panels. (a) Four circles labelled W1 to W4 inside a box headed 4 women, and three squares labelled M1 to M3 inside a box headed 3 men; W2, W3 and M1 are filled. (b) A bar chart over j = 0, 1, 2, 3 with bars of heights 1, 12, 18 and 4, each labelled with its product of binomial coefficients, and the total 35."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

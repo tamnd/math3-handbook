@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="251.69pt" height="78.89pt" viewBox="0 0 251.69 78.89">
 <!-- figure f1-base-two-blocks from figs/F1/f1-base-two-blocks.py, function blocks; fig:base-two-blocks -->
-<metadata id="m3-figure">{"name": "f1-base-two-blocks", "source": "figs/F1/f1-base-two-blocks.py", "function": "blocks", "labels": ["fig:base-two-blocks"], "sha256": "c142c4b7c62e3e9b8bda4d17da98b705e7a16d8ac5e5d41ba943c15de87d9d21", "alt": "Four blocks of unit squares: 8 squares, 4 squares, a dashed block of 2 squares, and 1 square. Under them the place values 2 cubed, 2 squared, 2 and 1, and the digits 1, 1, 0, 1."}</metadata>
+<metadata id="m3-figure">{"name": "f1-base-two-blocks", "source": "figs/F1/f1-base-two-blocks.py", "function": "blocks", "labels": ["fig:base-two-blocks"], "sha256": "79b2f124a0ceddc074af99f4a8781ba1119df20157c14ca7a0ddd2d7851aacbe", "alt": "Four blocks of unit squares: 8 squares, 4 squares, a dashed block of 2 squares, and 1 square. Under them the place values 2 cubed, 2 squared, 2 and 1, and the digits 1, 1, 0, 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

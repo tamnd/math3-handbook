@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="196.02pt" height="173.91pt" viewBox="0 0 196.02 173.91">
 <!-- figure a1-intersection-planes from figs/A1/a1-intersection-planes.py, function meet; fig:intersection-planes -->
-<metadata id="m3-figure">{"name": "a1-intersection-planes", "source": "figs/A1/a1-intersection-planes.py", "function": "meet", "labels": ["fig:intersection-planes"], "sha256": "a32fca68617f2b95a6368f2581c84d74f123469eb8b0214d7c2a5b221879fa6e", "alt": "Two planes through the origin in space that cross each other. Where they meet there is a line, drawn in colour, with the point (1, 1, -2) marked on it."}</metadata>
+<metadata id="m3-figure">{"name": "a1-intersection-planes", "source": "figs/A1/a1-intersection-planes.py", "function": "meet", "labels": ["fig:intersection-planes"], "sha256": "14d9706e205316115c8b4ceea3c825f843b1343472f964ec7f7707f6e91835e1", "alt": "Two planes through the origin in space that cross each other. Where they meet there is a line, drawn in colour, with the point (1, 1, -2) marked on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

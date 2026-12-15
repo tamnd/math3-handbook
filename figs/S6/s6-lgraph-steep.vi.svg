@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.87pt" height="187.1pt" viewBox="0 0 300.87 187.1">
 <!-- figure s6-lgraph-steep from figs/S6/s6-lgraph-steep.py, function steep; fig:lgraph-steep -->
-<metadata id="m3-figure">{"name": "s6-lgraph-steep", "source": "figs/S6/s6-lgraph-steep.py", "function": "steep", "labels": ["fig:lgraph-steep"], "sha256": "2bba2fa03550c14bcd495abeb54ed3190b5ce4ca4bd0e9349abb1fd828c577b9", "alt": "The line graph of the bean plant. Under each piece a dashed step shows the growth of that week: 1.5, 2.5, 4.5, 3.5, 1.5 and 0.5 centimetres. The piece from week 2 to week 3 is the steepest."}</metadata>
+<metadata id="m3-figure">{"name": "s6-lgraph-steep", "source": "figs/S6/s6-lgraph-steep.py", "function": "steep", "labels": ["fig:lgraph-steep"], "sha256": "33f2552d337217f62318294e4ec5cbdea1cebf9bf3a8dffe9f9580d6c0b5b02f", "alt": "The line graph of the bean plant. Under each piece a dashed step shows the growth of that week: 1.5, 2.5, 4.5, 3.5, 1.5 and 0.5 centimetres. The piece from week 2 to week 3 is the steepest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

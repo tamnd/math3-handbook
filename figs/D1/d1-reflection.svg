@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="253.19pt" height="171.76pt" viewBox="0 0 253.19 171.76">
 <!-- figure d1-reflection from figs/D1/d1-reflection.py, function reflection; fig:reflection -->
-<metadata id="m3-figure">{"name": "d1-reflection", "source": "figs/D1/d1-reflection.py", "function": "reflection", "labels": ["fig:reflection"], "sha256": "2e68fbfe21cee386e5a728d3270d39dd5b8b05c896e22e5d06073b4ec2be9585", "alt": "A grid from x = -1 to 7 and y = 0 to 5 with the diagonal line L: y = x + 1. A solid path starts at A = (0, 0), goes right, then up twice to the point P = (1, 2) on L, and then continues right and up to B = (7, 5). A dashed path, the mirror image of the first part, goes from A' = (-1, 1) up and right to P."}</metadata>
+<metadata id="m3-figure">{"name": "d1-reflection", "source": "figs/D1/d1-reflection.py", "function": "reflection", "labels": ["fig:reflection"], "sha256": "3de52eddcc932646cf071fee7633424b507c7bf8d02cddee21e78d029cc0eeab", "alt": "A grid from x = -1 to 7 and y = 0 to 5 with the diagonal line L: y = x + 1. A solid path starts at A = (0, 0), goes right, then up twice to the point P = (1, 2) on L, and then continues right and up to B = (7, 5). A dashed path, the mirror image of the first part, goes from A' = (-1, 1) up and right to P."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

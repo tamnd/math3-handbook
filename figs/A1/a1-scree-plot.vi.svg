@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.73pt" height="161.08pt" viewBox="0 0 375.73 161.08">
 <!-- figure a1-scree-plot from figs/A1/a1-scree-plot.py, function scree; fig:scree-plot -->
-<metadata id="m3-figure">{"name": "a1-scree-plot", "source": "figs/A1/a1-scree-plot.py", "function": "scree", "labels": ["fig:scree-plot"], "sha256": "b8060931c83d8ed9eb401ceac993895e50fc307b436445c9a1511739e6c181cb", "alt": "Two bar charts of four bars each, with a rising line of the running total. Left, raw data: one tall bar of 92.5 percent and three short bars. Right, standardized data: bars of 73.0, 22.9, 3.7 and 0.5 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a1-scree-plot", "source": "figs/A1/a1-scree-plot.py", "function": "scree", "labels": ["fig:scree-plot"], "sha256": "c08371928c8f01bf36377d789c7e797d0cd67427080e9b1c8ada71b04d12cf40", "alt": "Two bar charts of four bars each, with a rising line of the running total. Left, raw data: one tall bar of 92.5 percent and three short bars. Right, standardized data: bars of 73.0, 22.9, 3.7 and 0.5 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

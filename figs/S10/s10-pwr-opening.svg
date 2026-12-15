@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.4pt" height="89.32pt" viewBox="0 0 376.4 89.32">
 <!-- figure s10-pwr-opening from figs/S10/s10-pwr-opening.py, function opening; fig:pwr-opening -->
-<metadata id="m3-figure">{"name": "s10-pwr-opening", "source": "figs/S10/s10-pwr-opening.py", "function": "opening", "labels": ["fig:pwr-opening"], "sha256": "1228b8ad4a7615f47c667d0cee1f74ee291e58dbea339759702244e4d7d76273", "alt": "Five groups of dots, for 1 to 5 hours. The groups have 2, 4, 8, 16 and 32 dots, in grids of 1 by 2, 2 by 2, 2 by 4, 4 by 4 and 4 by 8. Under them: 2, 2 squared is 4, 2 cubed is 8, 2 to the 4 is 16, 2 to the 5 is 32."}</metadata>
+<metadata id="m3-figure">{"name": "s10-pwr-opening", "source": "figs/S10/s10-pwr-opening.py", "function": "opening", "labels": ["fig:pwr-opening"], "sha256": "dda96a4a40bf8a2638888e453534d570699cc3078fd7343d5e726c65005d2723", "alt": "Five groups of dots, for 1 to 5 hours. The groups have 2, 4, 8, 16 and 32 dots, in grids of 1 by 2, 2 by 2, 2 by 4, 4 by 4 and 4 by 8. Under them: 2, 2 squared is 4, 2 cubed is 8, 2 to the 4 is 16, 2 to the 5 is 32."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

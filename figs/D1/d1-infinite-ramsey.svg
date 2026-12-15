@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.51pt" height="60.11pt" viewBox="0 0 376.51 60.11">
 <!-- figure d1-infinite-ramsey from figs/D1/d1-infinite-ramsey.py, function infinite; fig:infinite-ramsey -->
-<metadata id="m3-figure">{"name": "d1-infinite-ramsey", "source": "figs/D1/d1-infinite-ramsey.py", "function": "infinite", "labels": ["fig:infinite-ramsey"], "sha256": "80e8babe733f58c8ee5d317a08df7b03963a5f4ac09abe501abd7c9b2f8b0642", "alt": "Four rows of dots for the numbers 0 to 27, each row ending in three dots. Row 1 has all 28 numbers; 0 is ringed in red, and 15 of the others are filled red. Row 2 has those 15; the least is ringed in blue, and 8 are filled blue. Row 3 has those 8; the least is ringed in blue, and 4 are filled blue. Row 4 has those 4; the least is ringed in red, and 3 are filled red. Labels on the left name the sets X_0 to X_3, and on the right the colors c_1 to c_4."}</metadata>
+<metadata id="m3-figure">{"name": "d1-infinite-ramsey", "source": "figs/D1/d1-infinite-ramsey.py", "function": "infinite", "labels": ["fig:infinite-ramsey"], "sha256": "6f33fa072cc98074bdae565ad0f0d84770886a925c5e57fff791f1aefdea2a6f", "alt": "Four rows of dots for the numbers 0 to 27, each row ending in three dots. Row 1 has all 28 numbers; 0 is ringed in red, and 15 of the others are filled red. Row 2 has those 15; the least is ringed in blue, and 8 are filled blue. Row 3 has those 8; the least is ringed in blue, and 4 are filled blue. Row 4 has those 4; the least is ringed in red, and 3 are filled red. Labels on the left name the sets X_0 to X_3, and on the right the colors c_1 to c_4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

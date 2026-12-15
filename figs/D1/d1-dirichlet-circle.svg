@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="181.52pt" height="179.1pt" viewBox="0 0 181.52 179.1">
 <!-- figure d1-dirichlet-circle from figs/D1/d1-dirichlet-circle.py, function circle; fig:dirichlet-circle -->
-<metadata id="m3-figure">{"name": "d1-dirichlet-circle", "source": "figs/D1/d1-dirichlet-circle.py", "function": "circle", "labels": ["fig:dirichlet-circle"], "sha256": "9b49902bf5fe4e7fa27a099264791975aa310cb973d5fcf0721bd294cf07bf37", "alt": "A circle with eight dots labelled 0 to 7, the fractional parts of k times pi, placed clockwise from the top at the fractions 0, 0.14, 0.28, 0.42, 0.57, 0.71, 0.85 and 0.99 of a turn. Eight short ticks cut the circle into eight equal arcs. The dots 0 and 7 are highlighted; they sit close together on either side of the top."}</metadata>
+<metadata id="m3-figure">{"name": "d1-dirichlet-circle", "source": "figs/D1/d1-dirichlet-circle.py", "function": "circle", "labels": ["fig:dirichlet-circle"], "sha256": "13a46f107891671021b83b18fe4a9e8aea99ff2e394f28c4f66b4c587b0fe473", "alt": "A circle with eight dots labelled 0 to 7, the fractional parts of k times pi, placed clockwise from the top at the fractions 0, 0.14, 0.28, 0.42, 0.57, 0.71, 0.85 and 0.99 of a turn. Eight short ticks cut the circle into eight equal arcs. The dots 0 and 7 are highlighted; they sit close together on either side of the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

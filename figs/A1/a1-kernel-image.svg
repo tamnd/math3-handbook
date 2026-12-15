@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.81pt" height="169.48pt" viewBox="0 0 328.81 169.48">
 <!-- figure a1-kernel-image from figs/A1/a1-kernel-image.py, function kernel_image; fig:kernel-image -->
-<metadata id="m3-figure">{"name": "a1-kernel-image", "source": "figs/A1/a1-kernel-image.py", "function": "kernel_image", "labels": ["fig:kernel-image"], "sha256": "07428e501bcd56ee3f246cbeafeaf3cd35a90e755df628065d61b00ca344f44b"}</metadata>
+<metadata id="m3-figure">{"name": "a1-kernel-image", "source": "figs/A1/a1-kernel-image.py", "function": "kernel_image", "labels": ["fig:kernel-image"], "sha256": "4b27e1c1902e1660b96cda314bc140eb6b54dd58573bb7ced0056c2efc593728"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

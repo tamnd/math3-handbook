@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="229.32pt" height="94.46pt" viewBox="0 0 229.32 94.46">
 <!-- figure d1-conjugate-partition from figs/D1/d1-conjugate-partition.py, function conjugate; fig:ptn-conjugate -->
-<metadata id="m3-figure">{"name": "d1-conjugate-partition", "source": "figs/D1/d1-conjugate-partition.py", "function": "conjugate", "labels": ["fig:ptn-conjugate"], "sha256": "1ec960bbee7249170d906793c3f66b4b38204376242826eca04eeef5879656f5", "alt": "Two diagrams of square cells. Left: rows of 5, 3, 3 and 1 cells, flush left, with the first column of 4 cells shaded. Right: rows of 4, 3, 3, 1 and 1 cells, with the first row of 4 cells shaded. An arrow goes from the left diagram to the right one. Under them: 5 + 3 + 3 + 1 and 4 + 3 + 3 + 1 + 1."}</metadata>
+<metadata id="m3-figure">{"name": "d1-conjugate-partition", "source": "figs/D1/d1-conjugate-partition.py", "function": "conjugate", "labels": ["fig:ptn-conjugate"], "sha256": "90c6609492d03d1b1c934b2faee381d15a9de74aa98a562a229a14bebf18cbe3", "alt": "Two diagrams of square cells. Left: rows of 5, 3, 3 and 1 cells, flush left, with the first column of 4 cells shaded. Right: rows of 4, 3, 3, 1 and 1 cells, with the first row of 4 cells shaded. An arrow goes from the left diagram to the right one. Under them: 5 + 3 + 3 + 1 and 4 + 3 + 3 + 1 + 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

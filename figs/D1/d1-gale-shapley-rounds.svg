@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="388.6pt" height="74.69pt" viewBox="0 0 388.6 74.69">
 <!-- figure d1-gale-shapley-rounds from figs/D1/d1-gale-shapley-rounds.py, function gs_rounds; fig:gale-shapley-rounds -->
-<metadata id="m3-figure">{"name": "d1-gale-shapley-rounds", "source": "figs/D1/d1-gale-shapley-rounds.py", "function": "gs_rounds", "labels": ["fig:gale-shapley-rounds"], "sha256": "2c0793befab715efefafc45a707b7550d51816d48f0e49801141d40003d9dfdb", "alt": "Three panels, rounds 1 to 3. In each, A, B and C stand on the left with their lists, and 1, 2 and 3 on the right with theirs. Round 1: arrows from A and B to 1 and from C to 2; the arrow from A is dashed. Round 2: an arrow from A to 2; the old pair C2 is gone. Round 3: an arrow from C to 3. The final pairs are A2, B1, C3."}</metadata>
+<metadata id="m3-figure">{"name": "d1-gale-shapley-rounds", "source": "figs/D1/d1-gale-shapley-rounds.py", "function": "gs_rounds", "labels": ["fig:gale-shapley-rounds"], "sha256": "2bcbb98239550160677eb0c27252f55009b489f930802409b68d729faabbb78e", "alt": "Three panels, rounds 1 to 3. In each, A, B and C stand on the left with their lists, and 1, 2 and 3 on the right with theirs. Round 1: arrows from A and B to 1 and from C to 2; the arrow from A is dashed. Round 2: an arrow from A to 2; the old pair C2 is gone. Round 3: an arrow from C to 3. The final pairs are A2, B1, C3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="190.24pt" viewBox="0 0 378.07 190.24">
 <!-- figure a1-composition from figs/A1/a1-composition.py, function composition; fig:composition -->
-<metadata id="m3-figure">{"name": "a1-composition", "source": "figs/A1/a1-composition.py", "function": "composition", "labels": ["fig:composition"], "sha256": "c7fef382db456cf8e9f6dfe97e7a7822fd2c3b39e96f67efa3340c1c78eb9d5e"}</metadata>
+<metadata id="m3-figure">{"name": "a1-composition", "source": "figs/A1/a1-composition.py", "function": "composition", "labels": ["fig:composition"], "sha256": "fbe6ba3d612c2da54cadd8eced51a9cd9d5700ff27b45116947695617d2ee7d8"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

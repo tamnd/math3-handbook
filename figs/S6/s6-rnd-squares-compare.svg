@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.91pt" height="133.27pt" viewBox="0 0 260.91 133.27">
 <!-- figure s6-rnd-squares-compare from figs/S6/s6-rnd-squares-compare.py, function squares_compare; fig:rnd-squares-compare -->
-<metadata id="m3-figure">{"name": "s6-rnd-squares-compare", "source": "figs/S6/s6-rnd-squares-compare.py", "function": "squares_compare", "labels": ["fig:rnd-squares-compare"], "sha256": "1ba4a3b65b141671de45ec859d79495e85543610ccfc2e415c08dfef163e0c0d", "alt": "Two hundred squares. The first shows 0.3 with 3 full columns shaded. The second shows 0.25 with 2 full columns and 5 more cells shaded. The first has more shaded."}</metadata>
+<metadata id="m3-figure">{"name": "s6-rnd-squares-compare", "source": "figs/S6/s6-rnd-squares-compare.py", "function": "squares_compare", "labels": ["fig:rnd-squares-compare"], "sha256": "08cde8cb7648213dbbbfca3937749642c03f9746606c0be96b5a37b894539f51", "alt": "Two hundred squares. The first shows 0.3 with 3 full columns shaded. The second shows 0.25 with 2 full columns and 5 more cells shaded. The first has more shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

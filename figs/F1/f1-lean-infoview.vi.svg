@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.54pt" height="117.01pt" viewBox="0 0 377.54 117.01">
 <!-- figure f1-lean-infoview from figs/F1/f1-lean-infoview.py, function infoview; fig:lean-infoview -->
-<metadata id="m3-figure">{"name": "f1-lean-infoview", "source": "figs/F1/f1-lean-infoview.py", "function": "infoview", "labels": ["fig:lean-infoview"], "sha256": "6f2046a38f867dbadfd295a983b00c9ebdcb3c649fddec6b7b9d376199e943f7", "alt": "Three panels that look like the info panel of the Lean editor. (a) Lines: a b c colon natural numbers; h1 colon a divides b; h2 colon b divides c; then a turnstile and the goal a divides c. (b) Lines: a b c k colon natural numbers; hk colon b = a times k; l colon natural number; hl colon c = b times l; then the goal a divides c. (c) The same lines, and the goal c = a times (k times l)."}</metadata>
+<metadata id="m3-figure">{"name": "f1-lean-infoview", "source": "figs/F1/f1-lean-infoview.py", "function": "infoview", "labels": ["fig:lean-infoview"], "sha256": "145c1ec915169c87bc9c5bf72e8c69777fd5e09b9ef46582a853df33b71c598f", "alt": "Three panels that look like the info panel of the Lean editor. (a) Lines: a b c colon natural numbers; h1 colon a divides b; h2 colon b divides c; then a turnstile and the goal a divides c. (b) Lines: a b c k colon natural numbers; hk colon b = a times k; l colon natural number; hl colon c = b times l; then the goal a divides c. (c) The same lines, and the goal c = a times (k times l)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

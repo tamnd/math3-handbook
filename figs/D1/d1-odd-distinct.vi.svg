@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="245.65pt" height="139.2pt" viewBox="0 0 245.65 139.2">
 <!-- figure d1-odd-distinct from figs/D1/d1-odd-distinct.py, function odd_distinct; fig:gf-glaisher -->
-<metadata id="m3-figure">{"name": "d1-odd-distinct", "source": "figs/D1/d1-odd-distinct.py", "function": "odd_distinct", "labels": ["fig:gf-glaisher"], "sha256": "d59ae8fe7dc8b4ffbd1645b7e94805c12a50e6999f7ac8224c3f23998fa1613d", "alt": "Left: seven bars of cells for the parts 5, 3, 3, 1, 1, 1 and 1, in three groups by their length. Right: three bars of 5, 6 and 4 cells, where the two bars of 3 are joined into one bar of 6 and the four bars of 1 into one bar of 4. Arrows go from each group to its bar."}</metadata>
+<metadata id="m3-figure">{"name": "d1-odd-distinct", "source": "figs/D1/d1-odd-distinct.py", "function": "odd_distinct", "labels": ["fig:gf-glaisher"], "sha256": "f61c4eda5f7f021db6729bc386d41fecf740fe45141fe0c6ede0c48d81eaca6d", "alt": "Left: seven bars of cells for the parts 5, 3, 3, 1, 1, 1 and 1, in three groups by their length. Right: three bars of 5, 6 and 4 cells, where the two bars of 3 are joined into one bar of 6 and the four bars of 1 into one bar of 4. Arrows go from each group to its bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

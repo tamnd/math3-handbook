@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.99pt" height="184.02pt" viewBox="0 0 240.99 184.02">
 <!-- figure a1-orbit-fit from figs/A1/a1-orbit-fit.py, function orbit; fig:orbit-fit -->
-<metadata id="m3-figure">{"name": "a1-orbit-fit", "source": "figs/A1/a1-orbit-fit.py", "function": "orbit", "labels": ["fig:orbit-fit"], "sha256": "8794bdb5ff18ec46f4ce4492fac8386f9e181600eafcea1b8a101ab0f628286f", "alt": "An ellipse drawn dashed, the true orbit, with the sun at a focus at the origin. Fifteen dots lie along the right and upper part of it, the observations. A solid ellipse fitted to the dots follows the true orbit closely where the dots are and drifts a little away from it on the far side, where there are no dots."}</metadata>
+<metadata id="m3-figure">{"name": "a1-orbit-fit", "source": "figs/A1/a1-orbit-fit.py", "function": "orbit", "labels": ["fig:orbit-fit"], "sha256": "0c52abb7405dc8085310b33041ee9caff99bbc3514792382863327adf6585d99", "alt": "An ellipse drawn dashed, the true orbit, with the sun at a focus at the origin. Fifteen dots lie along the right and upper part of it, the observations. A solid ellipse fitted to the dots follows the true orbit closely where the dots are and drifts a little away from it on the far side, where there are no dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

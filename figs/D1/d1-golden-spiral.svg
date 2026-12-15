@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.61pt" height="183.73pt" viewBox="0 0 293.61 183.73">
 <!-- figure d1-golden-spiral from figs/D1/d1-golden-spiral.py, function spiral; fig:rec-spiral -->
-<metadata id="m3-figure">{"name": "d1-golden-spiral", "source": "figs/D1/d1-golden-spiral.py", "function": "spiral", "labels": ["fig:rec-spiral"], "sha256": "26591d6a53dfd7b5d8ea8e8f6c2c915bdeb545c91f227a54baf5a161936a0380", "alt": "A rectangle of 21 by 13 cut into squares with sides 1, 1, 2, 3, 5, 8 and 13, each labelled with its side. A spiral of quarter circles, one in each square, winds out from the smallest squares in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "d1-golden-spiral", "source": "figs/D1/d1-golden-spiral.py", "function": "spiral", "labels": ["fig:rec-spiral"], "sha256": "c6ce8a74ac823369568265674e5b49b4392926d05e9d82886390c8033284d114", "alt": "A rectangle of 21 by 13 cut into squares with sides 1, 1, 2, 3, 5, 8 and 13, each labelled with its side. A spiral of quarter circles, one in each square, winds out from the smallest squares in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

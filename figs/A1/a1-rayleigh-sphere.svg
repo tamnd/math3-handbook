@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="182pt" height="157.61pt" viewBox="0 0 182 157.61">
 <!-- figure a1-rayleigh-sphere from figs/A1/a1-rayleigh-sphere.py, function rayleigh; fig:rayleigh-sphere -->
-<metadata id="m3-figure">{"name": "a1-rayleigh-sphere", "source": "figs/A1/a1-rayleigh-sphere.py", "function": "rayleigh", "labels": ["fig:rayleigh-sphere"], "sha256": "5d2888cfa282da8eb41b8ae9df9b96caf5bd5bb14940482914ace96e5a3a076b", "alt": "A sphere shaded by the value of the Rayleigh quotient: darkest at the points on the first axis, lightest at the poles on the third axis, and a saddle point on the second axis."}</metadata>
+<metadata id="m3-figure">{"name": "a1-rayleigh-sphere", "source": "figs/A1/a1-rayleigh-sphere.py", "function": "rayleigh", "labels": ["fig:rayleigh-sphere"], "sha256": "7fe563c71ed5adf014d85f39741326d861943327c2d353e2a766cb5a80439035", "alt": "A sphere shaded by the value of the Rayleigh quotient: darkest at the points on the first axis, lightest at the poles on the third axis, and a saddle point on the second axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

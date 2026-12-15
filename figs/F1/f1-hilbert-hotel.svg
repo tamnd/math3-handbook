@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.57pt" height="145.48pt" viewBox="0 0 271.57 145.48">
 <!-- figure f1-hilbert-hotel from figs/F1/f1-hilbert-hotel.py, function hotel; fig:hilbert-hotel -->
-<metadata id="m3-figure">{"name": "f1-hilbert-hotel", "source": "figs/F1/f1-hilbert-hotel.py", "function": "hotel", "labels": ["fig:hilbert-hotel"], "sha256": "1ec7f346e756d6e57a2290b09507dbf878ddade6032418b619e697158de68182", "alt": "Two rows of nine hotel rooms numbered 1 to 9. In the top row arcs go from each room to the next one, and room 1 is left empty. In the bottom row arcs go from room 1 to 2, 2 to 4, 3 to 6 and 4 to 8, and the odd rooms 1, 3, 5, 7, 9 are shaded as free."}</metadata>
+<metadata id="m3-figure">{"name": "f1-hilbert-hotel", "source": "figs/F1/f1-hilbert-hotel.py", "function": "hotel", "labels": ["fig:hilbert-hotel"], "sha256": "631dd00efc6434a011b9986847e885ccb9ec0abda4ae3fc02a70765cfc3804cd", "alt": "Two rows of nine hotel rooms numbered 1 to 9. In the top row arcs go from each room to the next one, and room 1 is left empty. In the bottom row arcs go from room 1 to 2, 2 to 4, 3 to 6 and 4 to 8, and the odd rooms 1, 3, 5, 7, 9 are shaded as free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

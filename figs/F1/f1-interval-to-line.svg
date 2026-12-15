@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="91.86pt" viewBox="0 0 302.5 91.86">
 <!-- figure f1-interval-to-line from figs/F1/f1-interval-to-line.py, function picture; fig:interval-to-line -->
-<metadata id="m3-figure">{"name": "f1-interval-to-line", "source": "figs/F1/f1-interval-to-line.py", "function": "picture", "labels": ["fig:interval-to-line"], "sha256": "2a40d116561ce0cf2d1dd5fe4359b81e96455c7539788c7f97b4067f7f27867c", "alt": "A horizontal segment from -1 to 1 at height 1, with the lower half of a circle hanging below it and touching the number line at 0. Five points of the segment drop down to the half circle; rays from the centre of the circle through these points meet the number line, the outer rays far from 0."}</metadata>
+<metadata id="m3-figure">{"name": "f1-interval-to-line", "source": "figs/F1/f1-interval-to-line.py", "function": "picture", "labels": ["fig:interval-to-line"], "sha256": "f760c13d42ad66cd8257ad14cafbec61a094452b2d7294e5741b777807a06bc8", "alt": "A horizontal segment from -1 to 1 at height 1, with the lower half of a circle hanging below it and touching the number line at 0. Five points of the segment drop down to the half circle; rays from the centre of the circle through these points meet the number line, the outer rays far from 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

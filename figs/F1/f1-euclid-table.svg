@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="157.76pt" height="106.69pt" viewBox="0 0 157.76 106.69">
 <!-- figure f1-euclid-table from figs/F1/f1-euclid-table.py, function table; fig:euclid-table -->
-<metadata id="m3-figure">{"name": "f1-euclid-table", "source": "figs/F1/f1-euclid-table.py", "function": "table", "labels": ["fig:euclid-table"], "sha256": "d8763166127f3d20085605d258796fba5a722ebe070a2f570ba2c84d62913f95", "alt": "Four rows: 252 = 1 times 198 + 54, 198 = 3 times 54 + 36, 54 = 1 times 36 + 18, 36 = 2 times 18 + 0. Arrows go from each divisor down-left to the next row's dividend, and from each remainder to the next row's divisor. The remainder 18 is marked as the gcd."}</metadata>
+<metadata id="m3-figure">{"name": "f1-euclid-table", "source": "figs/F1/f1-euclid-table.py", "function": "table", "labels": ["fig:euclid-table"], "sha256": "8c90d1e046a6da8a64a06dfd4b7dc897892c8709e7b1f2c5913362b88563aec0", "alt": "Four rows: 252 = 1 times 198 + 54, 198 = 3 times 54 + 36, 54 = 1 times 36 + 18, 36 = 2 times 18 + 0. Arrows go from each divisor down-left to the next row's dividend, and from each remainder to the next row's divisor. The remainder 18 is marked as the gcd."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.04pt" height="128.84pt" viewBox="0 0 372.04 128.84">
 <!-- figure s10-gcl-opening from figs/S10/s10-gcl-opening.py, function opening; fig:gcl-opening -->
-<metadata id="m3-figure">{"name": "s10-gcl-opening", "source": "figs/S10/s10-gcl-opening.py", "function": "opening", "labels": ["fig:gcl-opening"], "sha256": "e8bddbbd1adbb5f11013f17ee7ec1c5ddbbd76ca21a095fba6289db098e7e6b9", "alt": "Two rectangles of 18 by 12 small squares. The left one is covered with 6 square tiles of side 6, in 3 columns and 2 rows. The right one tries tiles of side 4: they fit the side 12 but not the side 18, and a strip of width 2 is left over."}</metadata>
+<metadata id="m3-figure">{"name": "s10-gcl-opening", "source": "figs/S10/s10-gcl-opening.py", "function": "opening", "labels": ["fig:gcl-opening"], "sha256": "c5ffbe24260a9ed995d5ec12d0d8fa3f46eca59a2aaae7726a4867254a7f4bc5", "alt": "Two rectangles of 18 by 12 small squares. The left one is covered with 6 square tiles of side 6, in 3 columns and 2 rows. The right one tries tiles of side 4: they fit the side 12 but not the side 18, and a strip of width 2 is left over."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

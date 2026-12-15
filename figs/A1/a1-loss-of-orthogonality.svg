@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.04pt" height="172.21pt" viewBox="0 0 321.04 172.21">
 <!-- figure a1-loss-of-orthogonality from figs/A1/a1-loss-of-orthogonality.py, function loss_plot; fig:loss-of-orthogonality -->
-<metadata id="m3-figure">{"name": "a1-loss-of-orthogonality", "source": "figs/A1/a1-loss-of-orthogonality.py", "function": "loss_plot", "labels": ["fig:loss-of-orthogonality"], "sha256": "444a4c2ff15a01e5c10b41881cf7856f85df245b7959c16e02b2a31c3b126213", "alt": "A plot on a scale of powers of 10 of the loss of orthogonality against the size n of the Hilbert matrix, from 2 to 12. Classical Gram-Schmidt climbs fastest and reaches about 1 at n = 7. Modified Gram-Schmidt climbs more slowly. Householder stays flat near 10 to the power -15."}</metadata>
+<metadata id="m3-figure">{"name": "a1-loss-of-orthogonality", "source": "figs/A1/a1-loss-of-orthogonality.py", "function": "loss_plot", "labels": ["fig:loss-of-orthogonality"], "sha256": "7835f2ee9f300985fd5bf9d7b4bed87f98455e977a7ce8400a93813ade4995b8", "alt": "A plot on a scale of powers of 10 of the loss of orthogonality against the size n of the Hilbert matrix, from 2 to 12. Classical Gram-Schmidt climbs fastest and reaches about 1 at n = 7. Modified Gram-Schmidt climbs more slowly. Householder stays flat near 10 to the power -15."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

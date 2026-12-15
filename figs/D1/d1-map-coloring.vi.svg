@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.62pt" height="153.74pt" viewBox="0 0 377.62 153.74">
 <!-- figure d1-map-coloring from figs/D1/d1-map-coloring.py, function map_coloring; fig:map-coloring -->
-<metadata id="m3-figure">{"name": "d1-map-coloring", "source": "figs/D1/d1-map-coloring.py", "function": "map_coloring", "labels": ["fig:map-coloring"], "sha256": "112d5b0d42286d5c64d2d9f2398baa74e971e2e8ac626b0f348699ac3fa682b5", "alt": "Two panels. (a) A rectangle cut into eleven countries with straight borders, each country filled with one of four colors and the color number written in it; countries that share a border have different colors. (b) The same countries drawn faintly, with a vertex in each country and an edge across each shared border; the graph has 22 edges, and each vertex carries the color of its country."}</metadata>
+<metadata id="m3-figure">{"name": "d1-map-coloring", "source": "figs/D1/d1-map-coloring.py", "function": "map_coloring", "labels": ["fig:map-coloring"], "sha256": "c7ce6a5087dd3d95d2218cdd07638260d507d92faa7f0c41153ca64d8c67b7bf", "alt": "Two panels. (a) A rectangle cut into eleven countries with straight borders, each country filled with one of four colors and the color number written in it; countries that share a border have different colors. (b) The same countries drawn faintly, with a vertex in each country and an edge across each shared border; the graph has 22 edges, and each vertex carries the color of its country."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

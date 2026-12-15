@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="187.34pt" height="190.87pt" viewBox="0 0 187.34 190.87">
 <!-- figure f1-int-from-pairs from figs/F1/f1-int-from-pairs.py, function pairs; fig:int-from-pairs -->
-<metadata id="m3-figure">{"name": "f1-int-from-pairs", "source": "figs/F1/f1-int-from-pairs.py", "function": "pairs", "labels": ["fig:int-from-pairs"], "sha256": "99a0b8463e2ccf279a8c21d9aaf91832d2a89eba906148956c502767e7eb3c6f", "alt": "A grid of dots (a, b) for a and b from 0 to 5, with a to the right and b upwards. Dashed lines join the dots with the same difference a - b, and each line carries its difference, from -2 to 2. The line through (2, 0), (3, 1), (4, 2) and (5, 3) is in colour and marked 2."}</metadata>
+<metadata id="m3-figure">{"name": "f1-int-from-pairs", "source": "figs/F1/f1-int-from-pairs.py", "function": "pairs", "labels": ["fig:int-from-pairs"], "sha256": "8f06546a66468e205597238ff347c2a84b579f9b474711298dd9a8e65d911004", "alt": "A grid of dots (a, b) for a and b from 0 to 5, with a to the right and b upwards. Dashed lines join the dots with the same difference a - b, and each line carries its difference, from -2 to 2. The line through (2, 0), (3, 1), (4, 2) and (5, 3) is in colour and marked 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

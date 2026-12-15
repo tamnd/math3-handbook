@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.28pt" height="172.87pt" viewBox="0 0 334.28 172.87">
 <!-- figure a1-centring from figs/A1/a1-centring.py, function centring; fig:centring -->
-<metadata id="m3-figure">{"name": "a1-centring", "source": "figs/A1/a1-centring.py", "function": "centring", "labels": ["fig:centring"], "sha256": "53da4dbf156508d2ddeb38aabb940cadf83aa80ad239ee5b786dbe69312e5375", "alt": "Two panels with the same cloud of 150 points. In the left panel the axes start at 0 and the cloud sits far from the origin, with its mean marked by a hollow dot near (3.8, 5.8). In the right panel the cloud is the same shape, but its mean is at the origin."}</metadata>
+<metadata id="m3-figure">{"name": "a1-centring", "source": "figs/A1/a1-centring.py", "function": "centring", "labels": ["fig:centring"], "sha256": "0fe2f70cf73dc2b789047381b94be0f77774f090bfd4566b019cdb0e51fdd27b", "alt": "Two panels with the same cloud of 150 points. In the left panel the axes start at 0 and the cloud sits far from the origin, with its mean marked by a hollow dot near (3.8, 5.8). In the right panel the cloud is the same shape, but its mean is at the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

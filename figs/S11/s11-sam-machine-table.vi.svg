@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="267.94pt" height="66.75pt" viewBox="0 0 267.94 66.75">
 <!-- figure s11-sam-machine-table from figs/S11/s11-sam-machine-table.py; fig:sam-machine-table -->
-<metadata id="m3-figure">{"name": "s11-sam-machine-table", "source": "figs/S11/s11-sam-machine-table.py", "function": "", "labels": ["fig:sam-machine-table"], "sha256": "c9de8041cef4bc573245574d2a4d77d9626a6b022a9746a79506716929faa13a"}</metadata>
+<metadata id="m3-figure">{"name": "s11-sam-machine-table", "source": "figs/S11/s11-sam-machine-table.py", "function": "", "labels": ["fig:sam-machine-table"], "sha256": "4b0797e6c758e155a42b7d4dbfecb7156e7291c65fb512f9fd8f691fe6fa6557"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

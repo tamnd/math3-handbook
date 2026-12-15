@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.13pt" height="99.05pt" viewBox="0 0 376.13 99.05">
 <!-- figure d11-xtr-kelly from figs/D11/d11-xtr-kelly.py, function kelly; fig:xtr-kelly -->
-<metadata id="m3-figure">{"name": "d11-xtr-kelly", "source": "figs/D11/d11-xtr-kelly.py", "function": "kelly", "labels": ["fig:xtr-kelly"], "sha256": "5a528aa414a764b085a75f163f4b18947e4e9e57e290aef5e761126edf4b8299", "alt": "Two panels, each with a horizontal line l holding three points C, B, A, a point P above the line and the foot Q of the perpendicular from P. A line m runs from P down to A. A short thick segment from B meets m at a right angle, and it is shorter than PQ. On the left B lies between Q and A; on the right B is Q."}</metadata>
+<metadata id="m3-figure">{"name": "d11-xtr-kelly", "source": "figs/D11/d11-xtr-kelly.py", "function": "kelly", "labels": ["fig:xtr-kelly"], "sha256": "615ea7febbec23117565f75a353cc2fc8040ea25f95345fb33f33ce2816610c6", "alt": "Two panels, each with a horizontal line l holding three points C, B, A, a point P above the line and the foot Q of the perpendicular from P. A line m runs from P down to A. A short thick segment from B meets m at a right angle, and it is shorter than PQ. On the left B lies between Q and A; on the right B is Q."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

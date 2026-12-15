@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.86pt" height="71.33pt" viewBox="0 0 376.86 71.33">
 <!-- figure f1-statement-intent from figs/F1/f1-statement-intent.py, function intent; fig:statement-intent -->
-<metadata id="m3-figure">{"name": "f1-statement-intent", "source": "figs/F1/f1-statement-intent.py", "function": "intent", "labels": ["fig:statement-intent"], "sha256": "047b70ca649e98e4dfc1008e8cab94776c44bad796683adbd14b4fb3ff296dbf", "alt": "Two panels, each with a number line from 0 to 20 and dots at the primes 2, 3, 5, 7, 11, 13, 17, 19. (a) Above the line: theorem infinitely_many_primes : there is p with p prime. The dot at 2 is in colour and marked 'the proof: 2'. (b) Above the line: theorem exists_prime_gt : for each n there is p with n &lt; p and p prime. Arcs lead from 3 to 5, from 8 to 11 and from 14 to 17."}</metadata>
+<metadata id="m3-figure">{"name": "f1-statement-intent", "source": "figs/F1/f1-statement-intent.py", "function": "intent", "labels": ["fig:statement-intent"], "sha256": "34c054ba1808f4f2003515f1d31255cea1f99fed69d4c7d65937cc6adcac3fb5", "alt": "Two panels, each with a number line from 0 to 20 and dots at the primes 2, 3, 5, 7, 11, 13, 17, 19. (a) Above the line: theorem infinitely_many_primes : there is p with p prime. The dot at 2 is in colour and marked 'the proof: 2'. (b) Above the line: theorem exists_prime_gt : for each n there is p with n &lt; p and p prime. Arcs lead from 3 to 5, from 8 to 11 and from 14 to 17."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

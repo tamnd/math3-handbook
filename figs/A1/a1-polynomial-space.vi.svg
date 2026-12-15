@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.19pt" height="155.45pt" viewBox="0 0 303.19 155.45">
 <!-- figure a1-polynomial-space from figs/A1/a1-polynomial-space.py, function polys; fig:polynomial-space -->
-<metadata id="m3-figure">{"name": "a1-polynomial-space", "source": "figs/A1/a1-polynomial-space.py", "function": "polys", "labels": ["fig:polynomial-space"], "sha256": "17985fc6b099b4f79fcb3c017b73b9d2e6fbdb71ea8da5ee9be926ddaca2dcb5", "alt": "Left: two parabolas and the line that is their sum. Right: a parabola and its multiples by 2, one half and minus one."}</metadata>
+<metadata id="m3-figure">{"name": "a1-polynomial-space", "source": "figs/A1/a1-polynomial-space.py", "function": "polys", "labels": ["fig:polynomial-space"], "sha256": "d668bb812cd3ab77fb59ae5742534e8cee0df365b0312e1abffbd4e9195a26a4", "alt": "Left: two parabolas and the line that is their sum. Right: a parabola and its multiples by 2, one half and minus one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

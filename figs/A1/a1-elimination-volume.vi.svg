@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.23pt" height="125.32pt" viewBox="0 0 354.23 125.32">
 <!-- figure a1-elimination-volume from figs/A1/a1-elimination-volume.py, function elimination; fig:elimination-volume -->
-<metadata id="m3-figure">{"name": "a1-elimination-volume", "source": "figs/A1/a1-elimination-volume.py", "function": "elimination", "labels": ["fig:elimination-volume"], "sha256": "c76ac58f25475b44e3b634b704f9aed0899301cf07083d12f86ae3941bc08c0b"}</metadata>
+<metadata id="m3-figure">{"name": "a1-elimination-volume", "source": "figs/A1/a1-elimination-volume.py", "function": "elimination", "labels": ["fig:elimination-volume"], "sha256": "ba8fe204896fc9b116a525c98877067aac78e3970ae5b3b719ac40cf5cc81f03"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

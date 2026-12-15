@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.71pt" height="137.45pt" viewBox="0 0 374.71 137.45">
 <!-- figure f1-bezout-line from figs/F1/f1-bezout-line.py, function bezout; fig:bezout-line -->
-<metadata id="m3-figure">{"name": "f1-bezout-line", "source": "figs/F1/f1-bezout-line.py", "function": "bezout", "labels": ["fig:bezout-line"], "sha256": "14e74bd2617e5ae97cb2b3fd77a9bc7c21a83bc31be74377e094e607019dce1c", "alt": "Two grids of integer points. In the first, the line 3x + 5y = 1 passes through the marked points (-3, 2), (2, -1) and (7, -4). In the second, a closer view, the line 4x + 6y = 1 passes between the points and meets none of them; the dashed parallel line 4x + 6y = 2 passes through the hollow points (-1, 1) and (2, -1)."}</metadata>
+<metadata id="m3-figure">{"name": "f1-bezout-line", "source": "figs/F1/f1-bezout-line.py", "function": "bezout", "labels": ["fig:bezout-line"], "sha256": "d24f229e6a83d3a065ca58a28c29370d8b981ae05a7d3e41b1bee801b16765f5", "alt": "Two grids of integer points. In the first, the line 3x + 5y = 1 passes through the marked points (-3, 2), (2, -1) and (7, -4). In the second, a closer view, the line 4x + 6y = 1 passes between the points and meets none of them; the dashed parallel line 4x + 6y = 2 passes through the hollow points (-1, 1) and (2, -1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

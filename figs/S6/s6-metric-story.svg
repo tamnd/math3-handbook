@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="48.16pt" viewBox="0 0 302.16 48.16">
 <!-- figure s6-metric-story from figs/S6/s6-metric-story.py, function story; fig:metric-story -->
-<metadata id="m3-figure">{"name": "s6-metric-story", "source": "figs/S6/s6-metric-story.py", "function": "story", "labels": ["fig:metric-story"], "sha256": "f119b16d831e71ce722e96ada26ba0d60706ee58eea5a37b8b352f2b13db8c63", "alt": "A bar of 2 metres in three parts: 0.75 metres, 85 centimetres and an unknown rest."}</metadata>
+<metadata id="m3-figure">{"name": "s6-metric-story", "source": "figs/S6/s6-metric-story.py", "function": "story", "labels": ["fig:metric-story"], "sha256": "3110766781a563959de9009a127609b9f486159acf25eeafe01a7084d402f601", "alt": "A bar of 2 metres in three parts: 0.75 metres, 85 centimetres and an unknown rest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

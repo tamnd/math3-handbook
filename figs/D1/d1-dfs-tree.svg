@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="66.28pt" height="148.84pt" viewBox="0 0 66.28 148.84">
 <!-- figure d1-dfs-tree from figs/D1/d1-dfs-tree.py, function dfs; fig:dfs-tree -->
-<metadata id="m3-figure">{"name": "d1-dfs-tree", "source": "figs/D1/d1-dfs-tree.py", "function": "dfs", "labels": ["fig:dfs-tree"], "sha256": "1d26c1182cef8ab3fe10ae8e34f7a4803af46c6e8a97372b04716948fa996cfb", "alt": "A tree drawn downwards from the vertex s at the top, with coloured edges; the vertices carry the numbers 1 to 10 in the order in which depth-first search reached them. Dashed edges, curved, join some vertices to vertices higher up on their own branch. Two tree edges, from 3 down to 4 and from 2 down to 8, have no dashed edge over them."}</metadata>
+<metadata id="m3-figure">{"name": "d1-dfs-tree", "source": "figs/D1/d1-dfs-tree.py", "function": "dfs", "labels": ["fig:dfs-tree"], "sha256": "a0e132d8d6b998ed9340e1ed5d0beba181dc4bacd4795f50a1dc26cc73b52e3e", "alt": "A tree drawn downwards from the vertex s at the top, with coloured edges; the vertices carry the numbers 1 to 10 in the order in which depth-first search reached them. Dashed edges, curved, join some vertices to vertices higher up on their own branch. Two tree edges, from 3 down to 4 and from 2 down to 8, have no dashed edge over them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

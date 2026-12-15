@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.35pt" height="89pt" viewBox="0 0 301.35 89">
 <!-- figure a1-least-squares-opening from figs/A1/a1-least-squares-opening.py, function opening; fig:least-squares-opening -->
-<metadata id="m3-figure">{"name": "a1-least-squares-opening", "source": "figs/A1/a1-least-squares-opening.py", "function": "opening", "labels": ["fig:least-squares-opening"], "sha256": "80906ebf6333acea4f8256a87b05c09f4aec9e360f282a28c968788e33ceac3f", "alt": "A tilted plane through the origin, the column space of A, with the two columns a1 and a2 drawn in it. The arrow b leaves the origin and ends above the plane. The point p = A x-hat lies in the plane under b, and the short residual r goes from p up to b at a right angle to the plane."}</metadata>
+<metadata id="m3-figure">{"name": "a1-least-squares-opening", "source": "figs/A1/a1-least-squares-opening.py", "function": "opening", "labels": ["fig:least-squares-opening"], "sha256": "b64ca485d37b45cd8e2db5e3c188a6e130c2c7058ea3a416bd90f9f6b8a1415a", "alt": "A tilted plane through the origin, the column space of A, with the two columns a1 and a2 drawn in it. The arrow b leaves the origin and ends above the plane. The point p = A x-hat lies in the plane under b, and the short residual r goes from p up to b at a right angle to the plane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
