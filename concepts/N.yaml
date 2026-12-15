@@ -1396,14 +1396,14 @@
   forms:
     en: [mixed partial derivatives]
   home: N2/06-higher-derivatives/01-hder-hessian
-  prerequisites: [derivative, continuity]
+  prerequisites: [partial-derivative, continuity]
 - id: hessian-matrix
   term:
     en: Hessian matrix
   forms:
     en: [Hessian matrices, Hessian]
   home: N2/06-higher-derivatives/01-hder-hessian
-  prerequisites: [mixed-partial-derivative, matrix, symmetric-matrix]
+  prerequisites: [mixed-partial-derivative, gradient, jacobian-matrix, symmetric-matrix]
 - id: multi-index
   term:
     en: multi-index
