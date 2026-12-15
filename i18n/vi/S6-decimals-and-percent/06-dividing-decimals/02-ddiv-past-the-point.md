@@ -1,7 +1,7 @@
 ---
 title: "Chia tiếp qua dấu thập phân"
 source: content/S6-decimals-and-percent/06-dividing-decimals/02-ddiv-past-the-point.md
-source_hash: "6c31e8c4"
+source_hash: "bec0eefa"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,10 +42,10 @@ Lan chia đều 9 kg gạo vào 8 túi. Hãy viết 9 thành 9.000. Rồi tính 
 
 Ở S5, Chương 10, bạn đã thấy rằng một phân số là một phép chia: $\frac{3}{4} = 3 \div 4$. Vậy một phép chia biến một phân số thành một số thập phân. Hãy viết 3 thành 3.00. Rồi $3 \div 4 = 0.75$, và $\frac{3}{4} = 0.75$.
 
-@fig:ddiv-three-quarters cho thấy cùng kết quả đó trên hình vuông một trăm ô. Hình vuông được cắt thành 4 khối bằng nhau, và mỗi khối có 25 ô. Ba khối là 75 ô trong 100 ô.
+@fig:ddiv-three-quarters cho thấy cùng kết quả đó với các hình vuông một trăm ô. Hãy chia đều 3 cái nguyên cho 4. Cắt mỗi cái nguyên thành 4 khối bằng nhau, mỗi khối 25 ô, và đưa cho một phần chia một khối của mỗi cái nguyên. Phần chia đó được 3 khối. Ghép chúng lại trên một hình vuông một trăm ô: chúng lấp đầy 75 ô trong 100 ô.
 
-::: figure fig:ddiv-three-quarters {fig=s6-ddiv-three-quarters width=0.4}
-Một hình vuông một trăm ô được cắt thành 4 khối bằng nhau, mỗi khối 25 ô. Ba khối được tô màu: 75 phần trăm.
+::: figure fig:ddiv-three-quarters {fig=s6-ddiv-three-quarters width=0.95}
+(a) Ba cái nguyên. Mỗi hình vuông một trăm ô được cắt thành 4 khối bằng nhau, mỗi khối 25 ô, và một khối của mỗi cái nguyên được tô màu: phần dành cho một phần chia. (b) 3 khối của phần chia đó được ghép lại trên một hình vuông một trăm ô: 75 phần trăm.
 :::
 
 ::: proposition prop:ddiv-fraction-division (Một phân số là một phép chia)
@@ -53,7 +53,7 @@ Với các số tự nhiên $a$ và $b$, $b$ khác 0, phân số $\frac{a}{b}$ v
 :::
 
 ::: proof (Vì sao lại như vậy)
-Hãy chia đều $a$ cái nguyên thành $b$ phần bằng nhau. Cắt mỗi cái nguyên thành $b$ phần bằng nhau, và đưa cho mỗi phần chia một phần của mỗi cái nguyên. Vậy mỗi phần chia là $a$ phần có kích thước $\frac{1}{b}$, tức là $\frac{a}{b}$. Ở @fig:ddiv-three-quarters, 3 cái nguyên chia đều cho 4 thì mỗi phần chia được $\frac{3}{4}$. Phép chia theo cột tìm cùng phần chia đó theo phần mười, phần trăm và phần nghìn.
+Hãy chia đều $a$ cái nguyên thành $b$ phần bằng nhau. Cắt mỗi cái nguyên thành $b$ phần bằng nhau, và đưa cho mỗi phần chia một phần của mỗi cái nguyên. Vậy mỗi phần chia là $a$ phần có kích thước $\frac{1}{b}$, tức là $\frac{a}{b}$. Ở @fig:ddiv-three-quarters, 3 cái nguyên được chia đều cho 4. Một phần chia được một khối của mỗi cái nguyên, tức là 3 khối $\frac{1}{4}$, và đó là $\frac{3}{4}$. Ghép lại, 3 khối lấp đầy 75 ô của một hình vuông một trăm ô, nên $\frac{3}{4} = 0.75$. Phép chia theo cột tìm cùng phần chia đó theo phần mười, phần trăm và phần nghìn.
 :::
 
 Đây là thêm một số phân số mà phép chia biến thành số thập phân:

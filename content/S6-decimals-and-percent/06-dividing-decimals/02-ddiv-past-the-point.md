@@ -38,10 +38,10 @@ Lan shares 9 kg of rice into 8 equal bags. Write 9 as 9.000. Then $9 \div 8$: 9 
 
 In S5, Chapter 10, you saw that a fraction is a division: $\frac{3}{4} = 3 \div 4$. So a division turns a fraction into a decimal. Write 3 as 3.00. Then $3 \div 4 = 0.75$, and $\frac{3}{4} = 0.75$.
 
-@fig:ddiv-three-quarters shows the same result on a hundred square. The square is cut into 4 equal blocks, and each block has 25 cells. Three blocks are 75 cells of 100.
+@fig:ddiv-three-quarters shows the same result with hundred squares. Share 3 wholes by 4. Cut each whole into 4 equal blocks of 25 cells, and give one block of each whole to one share. The share gets 3 blocks. Put them together on one hundred square: they fill 75 cells of 100.
 
-::: figure fig:ddiv-three-quarters {fig=s6-ddiv-three-quarters width=0.4}
-A hundred square cut into 4 equal blocks of 25 cells. Three blocks are shaded: 75 hundredths.
+::: figure fig:ddiv-three-quarters {fig=s6-ddiv-three-quarters width=0.95}
+(a) Three wholes. Each hundred square is cut into 4 equal blocks of 25 cells, and one block of each whole is shaded: the part for one share. (b) The 3 blocks of the share put together on one hundred square: 75 hundredths.
 :::
 
 ::: proposition prop:ddiv-fraction-division (A fraction is a division)
@@ -49,7 +49,7 @@ For whole numbers $a$ and $b$, with $b$ not 0, the fraction $\frac{a}{b}$ and th
 :::
 
 ::: proof (Why it works)
-Share $a$ wholes into $b$ equal shares. Cut each whole into $b$ equal parts, and give one part of each whole to each share. So each share is $a$ parts of size $\frac{1}{b}$, which is $\frac{a}{b}$. In @fig:ddiv-three-quarters, 3 wholes shared by 4 give $\frac{3}{4}$ to each share. The long division finds the same share in tenths, hundredths and thousandths.
+Share $a$ wholes into $b$ equal shares. Cut each whole into $b$ equal parts, and give one part of each whole to each share. So each share is $a$ parts of size $\frac{1}{b}$, which is $\frac{a}{b}$. In @fig:ddiv-three-quarters, 3 wholes are shared by 4. One share gets one block of each whole, so 3 blocks of $\frac{1}{4}$, which is $\frac{3}{4}$. Together the 3 blocks fill 75 cells of one hundred square, so $\frac{3}{4} = 0.75$. The long division finds the same share in tenths, hundredths and thousandths.
 :::
 
 Here are more fractions that the division turns into decimals:
