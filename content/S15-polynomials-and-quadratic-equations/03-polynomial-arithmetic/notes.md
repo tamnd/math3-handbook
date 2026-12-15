@@ -16,7 +16,7 @@ The word "polynomial" joins the Greek poly, "many", and the Latin nomen, "name" 
 
 Chapter 4 gives short formulas for products such as $(a + b)^2$, and Chapter 5 undoes multiplication: it writes a polynomial as a product. In Chapter 6 the fact that a product is 0 only when a factor is 0 (@cor:poly-product-nonzero for polynomials, and the same fact for numbers) becomes the main tool to solve equations. From Chapter 7 on, the quadratic polynomial $ax^2 + bx + c$ is the main object: its roots, its graph and its largest or smallest value.
 
-In S16 polynomials are divided with a remainder, as whole numbers are, and the remainder theorem links the value $p(r)$ to the division by $x - r$. In later books polynomials of high degree approximate other functions, such as $\sin x$ and $e^x$, and the link to place value of Section 5 returns: fast computer methods multiply large numbers as polynomials.
+In S17 polynomials are divided with a remainder, as whole numbers are, and the remainder theorem links the value $p(r)$ to the division by $x - r$. In later books polynomials of high degree approximate other functions, such as $\sin x$ and $e^x$, and the link to place value of Section 5 returns: fast computer methods multiply large numbers as polynomials.
 
 ## Other books
 
