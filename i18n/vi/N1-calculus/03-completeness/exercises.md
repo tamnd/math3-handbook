@@ -41,7 +41,7 @@ Dùng @def:cauchy-sequence, hoặc @prop:cpl-geometric-steps, để xác định
 :::
 
 ::: exercise exr:cpl-e-variants {level=2}
-Tìm mỗi giới hạn sau từ @def:euler-number và các phép toán về giới hạn.
+Tìm mỗi giới hạn sau từ @def:euler-number và các quy tắc tính giới hạn.
 
 1. $(1 + 1/n)^{2n}$.
 2. $(1 + 1/n)^{n + 5}$.

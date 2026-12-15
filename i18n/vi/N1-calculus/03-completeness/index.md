@@ -30,4 +30,4 @@ Học xong chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Bạn cần Chương 1, trước hết là cận trên đúng và tiên đề đầy đủ (@def:reals-supremum, @def:reals-complete-field) cùng các khoảng lồng nhau (@prop:reals-nested-intervals). Từ Chương 2, bạn cần định nghĩa giới hạn (@def:sequence-limit), các phép toán về giới hạn (@thm:limit-algebra), các quy tắc về thứ tự (@prop:limit-preserves-le) và định lý kẹp (@thm:squeeze). Từ F1, bạn cần phép quy nạp và bất đẳng thức Bernoulli (F1, Chương 7).
+Bạn cần Chương 1, trước hết là cận trên đúng và tiên đề đầy đủ (@def:reals-supremum, @def:reals-complete-field) cùng các khoảng lồng nhau (@prop:reals-nested-intervals). Từ Chương 2, bạn cần định nghĩa giới hạn (@def:sequence-limit), các quy tắc tính giới hạn (@thm:limit-algebra), các quy tắc về thứ tự (@prop:limit-preserves-le) và định lý kẹp (@thm:squeeze). Từ F1, bạn cần phép quy nạp và bất đẳng thức Bernoulli (F1, Chương 7).

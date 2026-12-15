@@ -49,7 +49,7 @@ Cho $a_1 = 1$ và $a_{n+1} = \sqrt{2 + a_n}$. Các số hạng là $1, 1.7321, 1
 
 1. Bị chặn. Nếu $0 < a_n < 2$ thì $2 < 2 + a_n < 4$, nên $0 < a_{n+1} < 2$. Theo quy nạp, $0 < a_n < 2$ với mọi $n$.
 2. Đơn điệu. $a_{n+1}^2 - a_n^2 = 2 + a_n - a_n^2 = (2 - a_n)(1 + a_n) > 0$, nên $a_{n+1} > a_n$.
-3. Giới hạn. Theo @thm:monotone-convergence, dãy có giới hạn $L$, và $1 \le L \le 2$ theo @prop:limit-preserves-le. Dãy dịch chỉ số $(a_{n+1})$ có cùng giới hạn, nên áp dụng các phép toán về giới hạn cho $a_{n+1}^2 = 2 + a_n$ ta được $L^2 = 2 + L$. Phương trình này có các nghiệm $2$ và $-1$, do đó $L = 2$.
+3. Giới hạn. Theo @thm:monotone-convergence, dãy có giới hạn $L$, và $1 \le L \le 2$ theo @prop:limit-preserves-le. Dãy dịch chỉ số $(a_{n+1})$ có cùng giới hạn, nên áp dụng các quy tắc tính giới hạn cho $a_{n+1}^2 = 2 + a_n$ ta được $L^2 = 2 + L$. Phương trình này có các nghiệm $2$ và $-1$, do đó $L = 2$.
 :::
 
 ::: pitfall pit:cpl-limit-first (Chứng minh giới hạn tồn tại trước)
@@ -74,7 +74,7 @@ $$ x_{n+1} - \sqrt{c} = \frac{(x_n - \sqrt{c})^2}{2 x_n} . $$ {#eq:cpl-heron-err
 ::: proof
 Theo quy nạp, mọi số hạng đều dương. Khai triển bình phương:
 $$ x_{n+1}^2 - c = \frac{1}{4} \Bigl( x_n^2 + 2c + \frac{c^2}{x_n^2} \Bigr) - c = \frac{1}{4} \Bigl( x_n - \frac{c}{x_n} \Bigr)^2 \ge 0 . $$
-Vậy $x_n^2 \ge c$ với $n \ge 2$. Khi đó $c/x_n \le x_n$, và trung bình $x_{n+1}$ của hai số này không vượt quá $x_n$. Từ $n = 2$ trở đi, dãy giảm và bị chặn dưới bởi 0, nên theo @thm:monotone-convergence nó có giới hạn $L$. Từ $x_n^2 \ge c$ ta được $L^2 \ge c$, nên $L > 0$. Áp dụng các phép toán về giới hạn cho $2 x_n x_{n+1} = x_n^2 + c$ ta được $2L^2 = L^2 + c$, nên $L^2 = c$ và $L = \sqrt{c}$. Với @eq:cpl-heron-error, ta có $2 x_n (x_{n+1} - \sqrt{c}) = x_n^2 + c - 2 x_n \sqrt{c} = (x_n - \sqrt{c})^2$.
+Vậy $x_n^2 \ge c$ với $n \ge 2$. Khi đó $c/x_n \le x_n$, và trung bình $x_{n+1}$ của hai số này không vượt quá $x_n$. Từ $n = 2$ trở đi, dãy giảm và bị chặn dưới bởi 0, nên theo @thm:monotone-convergence nó có giới hạn $L$. Từ $x_n^2 \ge c$ ta được $L^2 \ge c$, nên $L > 0$. Áp dụng các quy tắc tính giới hạn cho $2 x_n x_{n+1} = x_n^2 + c$ ta được $2L^2 = L^2 + c$, nên $L^2 = c$ và $L = \sqrt{c}$. Với @eq:cpl-heron-error, ta có $2 x_n (x_{n+1} - \sqrt{c}) = x_n^2 + c - 2 x_n \sqrt{c} = (x_n - \sqrt{c})^2$.
 :::
 
 Theo @eq:cpl-heron-error, sau mỗi bước sai số được bình phương, sai khác một hệ số $1/(2x_n) \approx 0.35$. Trong thực tế, số chữ số đúng tăng gấp đôi sau mỗi bước. Với $c = 2$ và $x_1 = 2$:

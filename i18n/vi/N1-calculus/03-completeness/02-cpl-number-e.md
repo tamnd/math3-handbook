@@ -12,7 +12,7 @@ Cộng lãi càng nhiều lần thì tiền càng nhiều: $e_4 = 2.4414$, $e_{1
 
 ## Hai dãy đơn điệu
 
-Khi $n$ tăng, mỗi thừa số $1 + 1/n$ càng gần 1, trong khi số thừa số tăng lên. Hai tác động này kéo theo hai hướng ngược nhau, nên các phép toán về giới hạn không cho ta biết gì ở đây. Ta so sánh $e_n$ với một dãy thứ hai,
+Khi $n$ tăng, mỗi thừa số $1 + 1/n$ càng gần 1, trong khi số thừa số tăng lên. Hai tác động này kéo theo hai hướng ngược nhau, nên các quy tắc tính giới hạn không cho ta biết gì ở đây. Ta so sánh $e_n$ với một dãy thứ hai,
 $$ f_n = \Bigl( 1 + \frac{1}{n} \Bigr)^{n+1} = e_n \Bigl( 1 + \frac{1}{n} \Bigr) . $$
 Công cụ cho cả hai dãy là bất đẳng thức Bernoulli ở F1, Chương 7: $(1 + x)^m \ge 1 + mx$ với $x \ge -1$ và mọi số nguyên $m \ge 1$, với bất đẳng thức ngặt khi $x \ne 0$ và $m \ge 2$.
 
