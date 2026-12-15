@@ -1453,12 +1453,21 @@ symbols:
     volume: N2
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
-    meaning: the curl of a vector field F; in the plane the function Q_x - P_y for F = (P, Q)
+    meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
     concept: scalar-curl
     volume: N2
   - latex: '\operatorname{div} \mathbf{F}'
     meaning: the divergence of a vector field F, the sum of the partial derivatives of its coordinates
     concept: divergence
+    volume: N2
+  # N2 Multivariable Calculus, Chapter 15
+  - latex: '\nabla \times \mathbf{F}'
+    meaning: the curl of a vector field F in space, written with the operator nabla
+    concept: curl
+    volume: N2
+  - latex: '\nabla \cdot \mathbf{F}'
+    meaning: the divergence of a vector field F, written with the operator nabla
+    concept: nabla-operator
     volume: N2
   # N2 Multivariable Calculus, Chapter 10
   - latex: 'v(.)'

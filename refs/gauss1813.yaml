@@ -1,0 +1,9 @@
+key: gauss1813
+type: article
+authors: [Carl Friedrich Gauss]
+title: Theoria attractionis corporum sphaeroidicorum ellipticorum homogeneorum methodo nova tractata
+journal: Commentationes Societatis Regiae Scientiarum Gottingensis Recentiores
+volume: 2
+year: 1813
+open: true
+note: In Latin. Computes the attraction of a homogeneous solid ellipsoid with integrals over its boundary surface, and proves special cases of the divergence theorem for this purpose. The volume of the Commentationes paginates each class on its own, so the page numbers differ between sources. Reprinted in the Werke, volume 5, Göttingen, 1867, pages 1 to 22.

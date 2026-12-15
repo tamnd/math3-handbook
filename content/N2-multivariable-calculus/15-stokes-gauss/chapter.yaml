@@ -1,0 +1,5 @@
+title: The theorems of Stokes and Gauss
+budget: 32
+concepts: [curl, nabla-operator, stokes-theorem, induced-orientation, divergence-theorem, elementary-solid, gauss-law, continuity-equation, heat-equation, vector-potential]
+figures: [n2-stokes-same-boundary, n2-curl-paddle, n2-divergence-source, n2-stokes-patch, n2-stokes-cancellation, n2-gauss-box, n2-gauss-elementary, n2-gauss-law, n2-continuity-equation, n2-vector-identities]
+sources: [spivak1965, hubbard2015, gauss1813, ostrogradsky1831, green1828, stokes1905, hankel1861, maxwell1873, katz1979, crowe1967, mathlib2026]

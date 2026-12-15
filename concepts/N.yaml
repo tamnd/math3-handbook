@@ -1911,3 +1911,66 @@
     en: [winding numbers]
   home: N2/12-line-integrals/06-li-winding
   prerequisites: [angle-field, closed-curve, line-integral]
+# N2 Multivariable Calculus, Chapter 15
+- id: curl
+  term:
+    en: curl
+  forms:
+    en: [curls]
+  home: N2/15-stokes-gauss/01-sg-curl-div
+  prerequisites: [scalar-curl, partial-derivative, cross-product]
+- id: nabla-operator
+  term:
+    en: nabla operator
+  forms:
+    en: [nabla]
+  home: N2/15-stokes-gauss/01-sg-curl-div
+  prerequisites: [partial-derivative, gradient]
+- id: stokes-theorem
+  term:
+    en: Stokes's theorem
+  forms:
+    en: [theorem of Stokes, Stokes theorem]
+  home: N2/15-stokes-gauss/02-sg-stokes-patch
+  prerequisites: [curl, flux-integral, greens-theorem]
+- id: induced-orientation
+  term:
+    en: induced orientation
+  home: N2/15-stokes-gauss/03-sg-stokes-surface
+  prerequisites: [surface-orientation, cross-product]
+- id: elementary-solid
+  term:
+    en: elementary solid
+  forms:
+    en: [elementary solids]
+  home: N2/15-stokes-gauss/04-sg-gauss-box
+  prerequisites: [elementary-region, regular-surface-patch]
+- id: divergence-theorem
+  term:
+    en: divergence theorem
+  forms:
+    en: [Gauss's theorem, theorem of Gauss]
+  home: N2/15-stokes-gauss/05-sg-general
+  prerequisites: [divergence, flux-integral, multiple-integral, iterated-integral]
+- id: gauss-law
+  term:
+    en: Gauss's law
+  home: N2/15-stokes-gauss/06-sg-applications
+  prerequisites: [divergence-theorem]
+- id: continuity-equation
+  term:
+    en: continuity equation
+  home: N2/15-stokes-gauss/06-sg-applications
+  prerequisites: [divergence-theorem]
+- id: heat-equation
+  term:
+    en: heat equation
+  home: N2/15-stokes-gauss/06-sg-applications
+  prerequisites: [divergence-theorem, laplacian]
+- id: vector-potential
+  term:
+    en: vector potential
+  forms:
+    en: [vector potentials]
+  home: N2/15-stokes-gauss/07-sg-identities
+  prerequisites: [curl, divergence]
