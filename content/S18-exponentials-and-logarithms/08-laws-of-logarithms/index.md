@@ -26,6 +26,6 @@ After this chapter you can:
 
 ## What you need
 
-From Chapter 3 you need the laws of exponents for real exponents (@thm:rexp-laws). From Chapter 7 you need the logarithm: for $b > 0$ with $b \ne 1$ and $x > 0$, the number $\log_b x$ is the exponent $y$ with $b^y = x$. So
+From Chapter 3 you need the laws of exponents for real exponents (@thm:rexp-laws). From Chapter 7 you need the [[logarithm]]: for $b > 0$ with $b \ne 1$ and $x > 0$, the number $\log_b x$ is the exponent $y$ with $b^y = x$. So
 $$ b^{\log_b x} = x \quad \text{for } x > 0, \qquad \log_b b^y = y \quad \text{for every real } y. $$
-You also need the common logarithm $\log x = \log_{10} x$ and the natural logarithm $\ln x = \log_e x$, and the fact that equal logarithms have equal arguments: if $\log_b x = \log_b y$, then $x = y$.
+You also need the [[common-logarithm|common logarithm]] $\log x = \log_{10} x$ and the [[natural-log|natural logarithm]] $\ln x = \log_e x$, and the fact that equal logarithms have equal arguments: if $\log_b x = \log_b y$, then $x = y$.
