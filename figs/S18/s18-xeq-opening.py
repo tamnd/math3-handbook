@@ -1,0 +1,26 @@
+"""S18, Chapter 9, fig:xeq-opening (index.md).
+
+y = 3 * 2^x and the line y = 50. They meet at x = log2(50/3) ~ 4.059; the points at x = 4 (48) and x = 5 (96) lie
+below and above the line.
+"""
+import math
+
+from mhb.figlib import FULL, figure
+
+XS = math.log2(50 / 3)
+assert abs(XS - 4.059) < 1e-3 and abs(3 * 2 ** XS - 50) < 1e-9
+assert 3 * 2 ** 4 == 48 < 50 < 96 == 3 * 2 ** 5
+XE = math.log2(75 / 3)
+
+
+@figure("s18-xeq-opening", size=(FULL * 0.8, 2.3), aspect="auto", alt="A rising curve y = 3 times 2 to the x, starting near the x-axis on the left. A horizontal line at height 50 meets it once, at x about 4.059. The point (4, 48) is a little below the line, and the curve passes above the line before x = 5.")
+def opening(c):
+    c.axes(-1, 5.6, 0, 80, xticks=[1, 2, 3, 4, 5], yticks=[25, 50])
+    c.function(lambda x: 3 * 2 ** x, -1, XE, n=201, color="accent")
+    c.segment((-1, 50), (5.6, 50), color="muted", dash="dashed")
+    c.label((5.6, 50), "y = 50", pos="above left", color="muted")
+    c.point((4, 48), color="ink", label="(4, 48)", pos="below right")
+    c.point((XS, 50), color="accent", hollow=True)
+    c.segment((XS, 0), (XS, 50), color="light", dash="dotted")
+    c.label((XS, 0), r"4.059", pos="above left", size="footnotesize", color="accent")
+    c.label((2, 12), r"y = 3 \cdot 2^x", pos="above left", color="accent")
