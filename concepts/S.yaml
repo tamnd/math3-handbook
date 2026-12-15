@@ -6868,6 +6868,21 @@
   prerequisites: [sinusoid, horizontal-shift]
 
 # S19 Chapter 8
+- id: pythagorean-identity
+  term:
+    en: Pythagorean identity
+    vi: hằng đẳng thức Pythagore
+  home: S19/08-identities/01-idn-pythagorean
+  prerequisites: [unit-circle, trigonometric-function, pythagorean-theorem]
+  mathlib: Real.sin_sq_add_cos_sq
+- id: trigonometric-identity
+  term:
+    en: trigonometric identity
+    vi: đẳng thức lượng giác
+  forms:
+    en: [trigonometric identities]
+  home: S19/08-identities/03-idn-proving
+  prerequisites: [identity, trigonometric-function, pythagorean-identity]
 
 # S19 Chapter 9
 - id: addition-formulas

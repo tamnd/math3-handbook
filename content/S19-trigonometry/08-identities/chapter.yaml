@@ -1,0 +1,5 @@
+title: '$\sin^2 x + \cos^2 x = 1$ and other identities'
+budget: 24
+concepts: [pythagorean-identity, trigonometric-identity]
+figures: [s19-idn-opening, s19-idn-quadrants, s19-idn-sample, s19-idn-fourth, s19-idn-ellipse]
+sources: [gelfand2001, axler2012, lang1971, maor1998]
