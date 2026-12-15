@@ -1,0 +1,7 @@
+# The labels of figs/P1/p1-continuous-laws.py in Vietnamese.
+'(a)~uniform: a rounding error': '(a)~đều: một sai số làm tròn'
+'(b)~exponential: a wait': '(b)~mũ: một thời gian chờ'
+'(c)~normal: an error of measurement': '(c)~chuẩn: một sai số đo'
+'(d)~gamma: the wait for the third event': '(d)~gamma: thời gian chờ biến cố thứ ba'
+'(e)~beta: a proportion': '(e)~beta: một tỉ lệ'
+'(f)~Cauchy: heavy tails': '(f)~Cauchy: đuôi nặng'

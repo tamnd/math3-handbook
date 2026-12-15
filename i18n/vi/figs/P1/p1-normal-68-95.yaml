@@ -1,0 +1,4 @@
+# The labels of figs/P1/p1-normal-68-95.py in Vietnamese.
+'(a)~within $\sigma$ of $\mu$': '(a)~cách $\mu$ không quá $\sigma$'
+'(b)~within $2\sigma$ of $\mu$': '(b)~cách $\mu$ không quá $2\sigma$'
+'(c)~within $3\sigma$ of $\mu$': '(c)~cách $\mu$ không quá $3\sigma$'

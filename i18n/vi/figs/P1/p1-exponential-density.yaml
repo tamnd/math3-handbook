@@ -1,0 +1,3 @@
+# The labels of figs/P1/p1-exponential-density.py in Vietnamese.
+'(a)~the density $\lambda e^{-\lambda t}$': '(a)~hàm mật độ $\lambda e^{-\lambda t}$'
+'(b)~$\mathbb{P}(G_n / n > t)$ for $n = 3, 12$': '(b)~$\mathbb{P}(G_n / n > t)$ với $n = 3, 12$'

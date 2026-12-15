@@ -1,0 +1,5 @@
+# The labels of figs/P1/p1-cauchy-normal.py in Vietnamese.
+'$\text{normal}$': '$\text{chuẩn}$'
+'$\text{Cauchy}$': '$\text{Cauchy}$'
+'(a)~the densities': '(a)~các hàm mật độ'
+'(b)~$\mathbb{P}(\lvert X \rvert > x)$, log scale': '(b)~$\mathbb{P}(\lvert X \rvert > x)$, thang lôgarit'
