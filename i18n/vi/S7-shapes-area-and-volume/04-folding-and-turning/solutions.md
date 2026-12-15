@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S7-shapes-area-and-volume/04-folding-and-turning/solutions.md
-source_hash: "e070e120"
+source_hash: "944e980b"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,11 +51,11 @@ B, hình thoi: bậc 2. C, hình bình hành: bậc 2. E, bát giác đều: b�
 :::
 
 ::: solution exr:symm-complete-grid
-Các hình đã hoàn thành có trong @fig:symm-practice-answers. Ở (a), một ô mà giữa nó với đường thẳng có $k$ ô đi tới ô ở phía bên kia mà giữa nó với đường thẳng cũng có $k$ ô, trên cùng hàng. Ở (b), ô ở 3 sang ngang và 2 lên trên đi tới ô ở 2 sang ngang và 3 lên trên, và cứ thế với mỗi ô.
-:::
+Các hình đã hoàn thành ở bên dưới. Ở (a), một ô mà giữa nó với đường thẳng có $k$ ô đi tới ô ở phía bên kia mà giữa nó với đường thẳng cũng có $k$ ô, trên cùng hàng. Ở (b), ô ở 3 sang ngang và 2 lên trên đi tới ô ở 2 sang ngang và 3 lên trên, và cứ thế với mỗi ô.
 
-::: figure fig:symm-practice-answers {fig=s7-symm-practice-answers width=0.6}
+::: figure {fig=s7-symm-practice-answers width=0.6}
 Các hình đã hoàn thành của @exr:symm-complete-grid. Các ô màu nhạt hơn là các ảnh.
+:::
 :::
 
 ::: solution exr:symm-digits
