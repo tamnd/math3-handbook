@@ -1470,3 +1470,52 @@
   home: A2/11-tensor-products/06-tp-extension
   prerequisites: [tensor-product, complex-number, eigenvalue]
   mathlib: LinearMap.baseChange
+- id: coset
+  term:
+    en: coset
+    vi: lớp kề
+  forms:
+    en: [cosets]
+  home: A2/02-quotients/01-quo-cosets
+  prerequisites: [subspace, equivalence-relation]
+- id: quotient-space
+  term:
+    en: quotient space
+    vi: không gian thương
+  forms:
+    en: [quotient spaces]
+  home: A2/02-quotients/02-quo-quotient-space
+  prerequisites: [coset, vector-space, quotient-set]
+  mathlib: Submodule.Quotient.mk
+- id: quotient-map
+  term:
+    en: quotient map
+    vi: ánh xạ thương
+  forms:
+    en: [quotient maps]
+  home: A2/02-quotients/02-quo-quotient-space
+  prerequisites: [quotient-space, linear-map]
+  mathlib: Submodule.mkQ
+- id: codimension
+  term:
+    en: codimension
+    vi: đối chiều
+  home: A2/02-quotients/05-quo-codimension
+  prerequisites: [quotient-space, dimension]
+- id: exact-sequence
+  term:
+    en: exact sequence
+    vi: dãy khớp
+  forms:
+    en: [exact sequences]
+  home: A2/02-quotients/06-quo-exact-sequences
+  prerequisites: [kernel, image, linear-map]
+  mathlib: Function.Exact
+- id: short-exact-sequence
+  term:
+    en: short exact sequence
+    vi: dãy khớp ngắn
+  forms:
+    en: [short exact sequences]
+  home: A2/02-quotients/06-quo-exact-sequences
+  prerequisites: [exact-sequence]

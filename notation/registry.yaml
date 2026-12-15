@@ -1640,3 +1640,12 @@ symbols:
     meaning: the tensor of matrix multiplication, as \langle m, n, p \rangle for an m by n times an n by p matrix
     concept: tensor-rank
     volume: A2
+  # A2 Advanced Linear Algebra, Chapter 2
+  - latex: 'V/W'
+    meaning: the quotient of a vector space by a subspace
+    concept: quotient-space
+    volume: A2
+  - latex: '\operatorname{codim} .'
+    meaning: the codimension of a subspace
+    concept: codimension
+    volume: A2

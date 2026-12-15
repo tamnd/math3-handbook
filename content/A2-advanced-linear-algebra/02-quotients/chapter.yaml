@@ -1,0 +1,5 @@
+title: Quotients
+budget: 24
+concepts: [coset, quotient-space, quotient-map, codimension, exact-sequence, short-exact-sequence]
+figures: [a2-quo-opening, a2-quo-cosets-planes, a2-quo-coset-sum, a2-quo-normal-form, a2-quo-first-isomorphism, a2-quo-diamond, a2-quo-third-isomorphism, a2-quo-exact-bars]
+sources: [noether1927, kelley1947, hamming1950, roman2008, halmos1958, axler2024]
