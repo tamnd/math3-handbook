@@ -1,0 +1,9 @@
+title: "Parabol: đồ thị của $y = ax^2 + bx + c$"
+budget: 28
+concepts: [quadratic-function, parabola, vertex-of-parabola, axis-of-symmetry, vertex-form]
+figures: [s15-par-opening, s15-par-table, s15-par-family, s15-par-shifts, s15-par-vertex-form, s15-par-cases-up, s15-par-cases-down, s15-par-sketch, s15-par-factored, s15-par-three-points]
+sources: [heath1921, galilei1914, gelfand1993, rusczyk2007, jacobs1979, kodaira1992b]
+source: content/S15-polynomials-and-quadratic-equations/09-parabolas/chapter.yaml
+source_hash: "e602fb6c"
+translator: agent
+reviewed_by: ""
