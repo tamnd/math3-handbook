@@ -26,7 +26,7 @@ Nhiều người học chia độ dời ngang cho độ dời dọc, hoặc tr�
 
 ### Nhầm lẫn hai giao điểm với hai trục
 
-Với $y = 2x + 6$, đồ thị cắt trục $y$ tại 6, và cắt trục $x$ tại $-3$. Người học thường nói 6 là “giao điểm” rồi dừng ở đó, hoặc đặt điểm 6 trên nhầm trục. Chương 3 tìm giao điểm với trục $y$ bằng cách cho $x = 0$, tìm giao điểm với trục $x$ bằng cách cho $y = 0$, và yêu cầu người học biểu diễn cả hai điểm.
+Với $y = 2x + 6$, đồ thị cắt trục $y$ tại 6, và cắt trục $x$ tại $-3$. Người học thường nói 6 là “giao điểm” rồi dừng ở đó, hoặc đặt điểm 6 trên nhầm trục. Chương 3 tìm tung độ gốc bằng cách cho $x = 0$, tìm hoành độ giao điểm với trục hoành bằng cách cho $y = 0$, và yêu cầu người học biểu diễn cả hai điểm.
 
 ### Hệ vô nghiệm hoặc có vô số nghiệm
 
