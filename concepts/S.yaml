@@ -2261,6 +2261,30 @@
   prerequisites: [area, net]
 # S8 Patterns, Rules and Data
 # S8 Chapter 1
+- id: repeating-pattern
+  term:
+    en: repeating pattern
+    vi: mẫu lặp lại
+  forms:
+    en: [repeating patterns]
+  home: S8/01-what-comes-next/01-nxt-repeat
+  prerequisites: [counting]
+- id: core-of-a-pattern
+  term:
+    en: core
+    vi: phần lặp
+  forms:
+    en: [cores]
+  home: S8/01-what-comes-next/01-nxt-repeat
+  prerequisites: [repeating-pattern]
+- id: step-rule
+  term:
+    en: step rule
+    vi: quy tắc bước
+  forms:
+    en: [step rules]
+  home: S8/01-what-comes-next/03-nxt-step-rule
+  prerequisites: [skip-counting]
 # S8 Chapter 2
 # S8 Chapter 3
 # S8 Chapter 4
