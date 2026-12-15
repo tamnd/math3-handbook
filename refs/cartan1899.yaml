@@ -1,0 +1,12 @@
+key: cartan1899
+type: article
+authors: [Élie Cartan]
+title: Sur certaines expressions différentielles et le problème de Pfaff
+journal: Annales scientifiques de l'École Normale Supérieure, série 3
+volume: 16
+year: 1899
+pages: 239-332
+doi: 10.24033/asens.467
+url: http://www.numdam.org/item?id=ASENS_1899_3_16__239_0
+open: true
+note: Cartan multiplies differentials with the rule that two of them change sign when they change places, and defines the derived expression dA_1 dx_1 + ... + dA_n dx_n of a 1-form.

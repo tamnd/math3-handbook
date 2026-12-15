@@ -611,6 +611,9 @@ symbols:
     meaning: and, the conjunction of two statements
     concept: conjunction
     volume: F1
+    local:
+      - scope: N2/16-differential-forms
+        meaning: the wedge product of two differential forms
   - latex: '. \vee .'
     meaning: or (inclusive), the disjunction of two statements
     concept: disjunction
@@ -1396,6 +1399,9 @@ symbols:
     meaning: the boundary of a set A of R^n
     concept: boundary
     volume: N2
+    local:
+      - scope: N2/16-differential-forms
+        meaning: the boundary of a singular cube A, the chain of its faces with the signs (-1)^(i + alpha)
   # N2 Multivariable Calculus, Chapter 3
   - latex: '\ell(.)'
     meaning: the length of the polygon inscribed in a curve with corners at the points of a partition P
@@ -1471,6 +1477,19 @@ symbols:
   - latex: '\nabla \cdot \mathbf{F}'
     meaning: the divergence of a vector field F, written with the operator nabla
     concept: nabla-operator
+    volume: N2
+  # N2 Multivariable Calculus, Chapter 16
+  - latex: 'dx_{.}'
+    meaning: the 1-form that takes a vector to its i-th coordinate, as dx_i; for an increasing list I, dx_I is the wedge product of the dx_i with i in I
+    concept: one-form
+    volume: N2
+  - latex: 'd\omega'
+    meaning: the exterior derivative of a differential form omega
+    concept: exterior-derivative
+    volume: N2
+  - latex: '\boldsymbol{\varphi}^{*} \omega'
+    meaning: the pullback of a differential form omega by a smooth map phi
+    concept: pullback-form
     volume: N2
   # N2 Multivariable Calculus, Chapter 10
   - latex: 'v(.)'

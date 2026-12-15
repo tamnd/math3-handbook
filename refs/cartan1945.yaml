@@ -1,0 +1,9 @@
+key: cartan1945
+type: book
+authors: [Élie Cartan]
+title: Les systèmes différentiels extérieurs et leurs applications géométriques
+publisher: Hermann
+address: Paris
+year: 1945
+open: false
+note: The book of Cartan's Paris course of 1936-37. It states the Stokes formula for a form of degree p and a domain of dimension p + 1 in its general shape.

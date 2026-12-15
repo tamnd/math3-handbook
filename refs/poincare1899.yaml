@@ -1,0 +1,10 @@
+key: poincare1899
+type: book
+authors: [Henri Poincaré]
+title: Les méthodes nouvelles de la mécanique céleste, tome III
+publisher: Gauthier-Villars
+address: Paris
+year: 1899
+url: https://archive.org/details/lesmthodesnouv03poin
+open: true
+note: Chapter 22 on integral invariants states, without proof, that an integral of order p whose integrability conditions hold is equal to an integral of order p - 1, and it states the general Stokes formula in a short form.

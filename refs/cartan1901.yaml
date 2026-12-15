@@ -1,0 +1,12 @@
+key: cartan1901
+type: article
+authors: [Élie Cartan]
+title: Sur l'intégration de certains systèmes de Pfaff de caractère deux
+journal: Bulletin de la Société Mathématique de France
+volume: 29
+year: 1901
+pages: 233-302
+doi: 10.24033/bsmf.647
+url: https://www.numdam.org/item?id=BSMF_1901__29__233_0
+open: true
+note: Cartan defines the derivative of a differential form of each degree, with the rule dx_i dx_k = -dx_k dx_i.

@@ -1,0 +1,5 @@
+title: A first look at differential forms
+budget: 24
+concepts: [one-form, differential-form, wedge-product, exterior-derivative, closed-form, exact-form, pullback-form, singular-cube, chain-of-cubes]
+figures: [n2-stokes-unified, n2-one-form-levels, n2-wedge-area, n2-forms-table, n2-pullback, n2-cube-boundary, n2-closed-not-exact, n2-star-shaped-homotopy]
+sources: [spivak1965, hubbard2015, munkres1991, grassmann1844, poincare1887, volterra1889a, volterra1889b, poincare1899, cartan1899, cartan1901, cartan1945, derham1931, samelson2001, katz1979, mathlib2026]
