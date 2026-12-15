@@ -1,0 +1,11 @@
+key: lipschitz1864
+type: article
+authors: [Rudolf Lipschitz]
+title: "De explicatione per series trigonometricas instituenda functionum unius variabilis arbitrariarum, et praecipue earum, quae per variabilis spatium finitum valorum maximorum et minimorum numerum habent infinitum, disquisitio"
+journal: Journal für die reine und angewandte Mathematik
+volume: 63
+year: 1864
+pages: 296-308
+doi: 10.1515/crll.1864.63.296
+open: false
+note: In Latin. A study of the convergence of Fourier series. It proves convergence for functions with a bound of the form |f(x + h) - f(x)| ≤ B h^α, which is the condition now named after Lipschitz when α = 1 and after Hölder for other α.

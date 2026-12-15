@@ -2578,3 +2578,73 @@
   home: N3/04-compactness/07-cpt-cantor-set
   prerequisites: [metric-compact-set, uncountable-set, isolated-point]
   mathlib: cantorSet
+- id: continuous-map
+  term:
+    en: continuous map
+    vi: ánh xạ liên tục
+  forms:
+    en: [continuous maps, continuous map between metric spaces]
+    vi: [ánh xạ liên tục giữa các không gian mêtric]
+  home: N3/05-continuous-maps/01-mcont-continuity
+  prerequisites: [metric-space, continuity, metric-open-ball]
+  mathlib: Continuous
+- id: homeomorphism
+  term:
+    en: homeomorphism
+    vi: phép đồng phôi
+  forms:
+    en: [homeomorphisms, homeomorphic]
+    vi: [đồng phôi]
+  home: N3/05-continuous-maps/03-mcont-homeomorphisms
+  prerequisites: [continuous-map, bijective]
+  mathlib: Homeomorph
+- id: topological-property
+  term:
+    en: topological property
+    vi: tính chất tô pô
+  forms:
+    en: [topological properties]
+    vi: [các tính chất tô pô]
+  home: N3/05-continuous-maps/03-mcont-homeomorphisms
+  prerequisites: [homeomorphism]
+  mathlib: none
+- id: uniformly-continuous-map
+  term:
+    en: uniformly continuous map
+    vi: ánh xạ liên tục đều
+  forms:
+    en: [uniformly continuous maps]
+    vi: [các ánh xạ liên tục đều]
+  home: N3/05-continuous-maps/05-mcont-uniform
+  prerequisites: [continuous-map, uniform-continuity]
+  mathlib: UniformContinuous
+- id: lipschitz-map
+  term:
+    en: Lipschitz map
+    vi: ánh xạ Lipschitz
+  forms:
+    en: [Lipschitz maps, Lipschitz constant, Lipschitz function]
+    vi: [hằng số Lipschitz, hàm Lipschitz]
+  home: N3/05-continuous-maps/05-mcont-uniform
+  prerequisites: [metric-space, lipschitz-condition]
+  mathlib: LipschitzWith
+- id: holder-continuous
+  term:
+    en: Hölder continuous
+    vi: liên tục Hölder
+  forms:
+    en: [Hölder continuous map, Hölder exponent, Hölder continuity]
+    vi: [số mũ Hölder, ánh xạ liên tục Hölder]
+  home: N3/05-continuous-maps/05-mcont-uniform
+  prerequisites: [lipschitz-map]
+  mathlib: HolderWith
+- id: modulus-of-continuity
+  term:
+    en: modulus of continuity
+    vi: môđun liên tục
+  forms:
+    en: [moduli of continuity]
+    vi: [các môđun liên tục]
+  home: N3/05-continuous-maps/05-mcont-uniform
+  prerequisites: [uniformly-continuous-map, supremum]
+  mathlib: none

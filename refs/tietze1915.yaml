@@ -1,0 +1,11 @@
+key: tietze1915
+type: article
+authors: [Heinrich Tietze]
+title: "Über Funktionen, die auf einer abgeschlossenen Menge stetig sind"
+journal: Journal für die reine und angewandte Mathematik
+volume: 145
+year: 1915
+pages: 9-14
+doi: 10.1515/crll.1915.145.9
+open: false
+note: In German. Proves that a continuous real function on a closed set of a metric space extends to a continuous function on the whole space, with the same bounds when it is bounded. Brouwer and Lebesgue had proved special cases in Euclidean space.

@@ -2032,3 +2032,8 @@ symbols:
     meaning: the Cantor set, the points of [0, 1] with ternary digits 0 and 2
     concept: cantor-set
     volume: N3
+  # N3 Real Analysis, Chapter 5
+  - latex: '\omega_f(.)'
+    meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
+    concept: modulus-of-continuity
+    volume: N3
