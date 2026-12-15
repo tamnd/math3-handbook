@@ -1230,84 +1230,108 @@
 - id: parametrized-curve
   term:
     en: parametrized curve
+    vi: đường cong tham số hóa
   forms:
     en: [parametrized curves]
+    vi: [các đường cong tham số hóa]
   home: N2/03-curves/01-cur-parametrized
   prerequisites: [path]
 - id: velocity
   term:
     en: velocity
+    vi: vận tốc
   forms:
     en: [velocities]
+    vi: [các vận tốc]
   home: N2/03-curves/01-cur-parametrized
   prerequisites: [parametrized-curve, derivative]
   mathlib: HasDerivAt
 - id: regular-curve
   term:
     en: regular
+    vi: chính quy
   forms:
     en: [regular curve, regular curves]
+    vi: [đường cong chính quy, các đường cong chính quy]
   home: N2/03-curves/01-cur-parametrized
   prerequisites: [velocity]
 - id: arc-length
   term:
     en: arc length
+    vi: độ dài cung
   forms:
     en: [arc lengths]
+    vi: [các độ dài cung]
   home: N2/03-curves/02-cur-arc-length
   prerequisites: [parametrized-curve, supremum, euclidean-distance]
   mathlib: eVariationOn
 - id: rectifiable-curve
   term:
     en: rectifiable
+    vi: khả trường
   forms:
     en: [rectifiable curve, rectifiable curves]
+    vi: [đường cong khả trường, các đường cong khả trường]
   home: N2/03-curves/02-cur-arc-length
   prerequisites: [arc-length]
   mathlib: BoundedVariationOn
 - id: reparametrization
   term:
     en: reparametrization
+    vi: tham số hóa lại
   forms:
     en: [reparametrizations]
+    vi: [các tham số hóa lại, phép tham số hóa lại]
   home: N2/03-curves/03-cur-arc-parameter
   prerequisites: [parametrized-curve]
 - id: arc-length-function
   term:
     en: arc length function
+    vi: hàm độ dài cung
   forms:
     en: [arc length functions]
+    vi: [các hàm độ dài cung]
   home: N2/03-curves/03-cur-arc-parameter
   prerequisites: [arc-length, riemann-integral]
 - id: unit-speed
   term:
     en: unit speed
+    vi: tốc độ đơn vị
   home: N2/03-curves/03-cur-arc-parameter
   prerequisites: [velocity]
 - id: curvature
   term:
     en: curvature
+    vi: độ cong
   forms:
     en: [curvatures]
+    vi: [các độ cong]
   home: N2/03-curves/04-cur-curvature
   prerequisites: [unit-speed]
 - id: osculating-circle
   term:
     en: osculating circle
+    vi: đường tròn mật tiếp
   forms:
     en: [osculating circles]
+    vi: [các đường tròn mật tiếp]
   home: N2/03-curves/04-cur-curvature
   prerequisites: [curvature, circle]
 - id: frenet-frame
   term:
     en: Frenet frame
+    vi: hệ khung Frenet
   forms:
     en: [Frenet frames]
+    vi: [các hệ khung Frenet]
   home: N2/03-curves/05-cur-frenet
   prerequisites: [curvature, cross-product, orthonormal-basis]
 - id: torsion
   term:
     en: torsion
+    vi: độ xoắn
+  forms:
+    vi: [các độ xoắn]
   home: N2/03-curves/05-cur-frenet
   prerequisites: [frenet-frame]
 # N2 Multivariable Calculus, Chapter 4
