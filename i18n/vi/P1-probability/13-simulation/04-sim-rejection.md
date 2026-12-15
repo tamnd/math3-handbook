@@ -1,7 +1,7 @@
 ---
 title: Lấy mẫu loại bỏ
 source: content/P1-probability/13-simulation/04-sim-rejection.md
-source_hash: "c7d99d02"
+source_hash: "71a627b1"
 translator: agent
 reviewed_by: ""
 ---

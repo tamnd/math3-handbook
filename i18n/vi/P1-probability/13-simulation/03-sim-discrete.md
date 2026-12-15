@@ -1,7 +1,7 @@
 ---
 title: Các phân phối rời rạc
 source: content/P1-probability/13-simulation/03-sim-discrete.md
-source_hash: "2de86386"
+source_hash: "3e37efd6"
 translator: agent
 reviewed_by: ""
 ---

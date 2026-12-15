@@ -1,7 +1,7 @@
 ---
 title: Kiểm định một bộ sinh và một bộ lấy mẫu
 source: content/P1-probability/13-simulation/08-sim-testing.md
-source_hash: "62fb6062"
+source_hash: "de31a919"
 translator: agent
 reviewed_by: ""
 ---

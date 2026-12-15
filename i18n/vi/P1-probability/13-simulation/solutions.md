@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P1-probability/13-simulation/solutions.md
-source_hash: "c8eb5090"
+source_hash: "659abd36"
 translator: agent
 reviewed_by: ""
 ---

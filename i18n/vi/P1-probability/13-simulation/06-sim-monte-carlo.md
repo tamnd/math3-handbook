@@ -1,7 +1,7 @@
 ---
 title: Ước lượng Monte Carlo và sai số của chúng
 source: content/P1-probability/13-simulation/06-sim-monte-carlo.md
-source_hash: "c0aa158d"
+source_hash: "72c002db"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P1-probability/13-simulation/summary.md
-source_hash: "7c671986"
+source_hash: "6a71cd5d"
 translator: agent
 reviewed_by: ""
 ---

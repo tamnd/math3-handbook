@@ -1,7 +1,7 @@
 ---
 title: Xích Markov và thuật toán Metropolis
 source: content/P1-probability/13-simulation/07-sim-metropolis.md
-source_hash: "46b45401"
+source_hash: "5e3fd108"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/13-simulation/exercises.md
-source_hash: "6a27351a"
+source_hash: "2727e3ff"
 translator: agent
 reviewed_by: ""
 ---

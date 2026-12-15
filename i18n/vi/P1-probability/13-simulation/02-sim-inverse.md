@@ -1,7 +1,7 @@
 ---
 title: Phép biến đổi ngược
 source: content/P1-probability/13-simulation/02-sim-inverse.md
-source_hash: "e78665a0"
+source_hash: "d8296428"
 translator: agent
 reviewed_by: ""
 ---

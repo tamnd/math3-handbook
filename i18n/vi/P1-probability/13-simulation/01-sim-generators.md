@@ -1,7 +1,7 @@
 ---
 title: Số giả ngẫu nhiên
 source: content/P1-probability/13-simulation/01-sim-generators.md
-source_hash: "69ace0d5"
+source_hash: "bd23462c"
 translator: agent
 reviewed_by: ""
 ---

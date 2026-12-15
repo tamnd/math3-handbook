@@ -1,7 +1,7 @@
 ---
 title: Mẫu chuẩn
 source: content/P1-probability/13-simulation/05-sim-normal.md
-source_hash: "0ab9a5ec"
+source_hash: "1a32ef8a"
 translator: agent
 reviewed_by: ""
 ---

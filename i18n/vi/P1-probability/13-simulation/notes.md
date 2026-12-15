@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/P1-probability/13-simulation/notes.md
-source_hash: "b6c0c4de"
+source_hash: "da8fe5ba"
 translator: agent
 reviewed_by: ""
 ---
