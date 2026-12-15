@@ -1,0 +1,11 @@
+key: freedman2007
+type: book
+authors: [David Freedman, Robert Pisani, Roger Purves]
+title: Statistics
+edition: 4th
+publisher: W. W. Norton
+address: New York
+year: 2007
+isbn: 978-0-393-92972-0
+open: false
+note: Part III, Correlation and Regression, reads scatter diagrams, the point of averages and the regression line, with many warnings about prediction and cause.

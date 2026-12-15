@@ -3460,6 +3460,20 @@
   home: S14/08-elimination-method/01-elm-adding
   prerequisites: [system-of-equations, equivalent-equations]
 
+- id: scatter-plot
+  term:
+    en: scatter plot
+    vi: biểu đồ phân tán
+  home: S14/09-trend-lines/01-trd-scatter
+  prerequisites: [coordinates]
+
+- id: trend-line
+  term:
+    en: trend line
+    vi: đường xu hướng
+  home: S14/09-trend-lines/02-trd-line
+  prerequisites: [scatter-plot, slope-intercept-form]
+
 # S15 Polynomials and Quadratic Equations
 - id: power
   term:

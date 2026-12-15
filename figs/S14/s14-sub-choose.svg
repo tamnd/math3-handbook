@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.56pt" height="35.47pt" viewBox="0 0 358.56 35.47">
 <!-- figure s14-sub-choose from figs/S14/s14-sub-choose.py, function choose; fig:sub-choose -->
-<metadata id="m3-figure">{"name": "s14-sub-choose", "source": "figs/S14/s14-sub-choose.py", "function": "choose", "labels": ["fig:sub-choose"], "sha256": "76e1dba23401209af033f08de7956c21e67a1a6a8aa4cfb4fd0063ba5ad465a1", "alt": "Five boxes in a row, joined by arrows numbered 1 to 4 for the four steps. The first box holds the system 3x + y = 5 and 2x - 3y = 7. An arrow labelled 1 leads to y = 5 - 3x. An arrow labelled 2 leads to 2x - 3(5 - 3x) = 7. An arrow labelled 3 leads to 11x = 22 and x = 2. An arrow labelled 4 leads to y = 5 - 3 times 2 and y = -1."}</metadata>
+<metadata id="m3-figure">{"name": "s14-sub-choose", "source": "figs/S14/s14-sub-choose.py", "function": "choose", "labels": ["fig:sub-choose"], "sha256": "a4334033b3c2ed84eae0333c3eca6d9efaf976a002de642ba459cc07e84f8e32", "alt": "Five boxes in a row, joined by arrows numbered 1 to 4 for the four steps. The first box holds the system 3x + y = 5 and 2x - 3y = 7. An arrow labelled 1 leads to y = 5 - 3x. An arrow labelled 2 leads to 2x - 3(5 - 3x) = 7. An arrow labelled 3 leads to 11x = 22 and x = 2. An arrow labelled 4 leads to y = 5 - 3 times 2 and y = -1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

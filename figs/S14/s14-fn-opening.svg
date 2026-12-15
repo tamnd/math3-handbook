@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.43pt" height="84.81pt" viewBox="0 0 301.43 84.81">
 <!-- figure s14-fn-opening from figs/S14/s14-fn-opening.py, function opening; fig:fn-opening -->
-<metadata id="m3-figure">{"name": "s14-fn-opening", "source": "figs/S14/s14-fn-opening.py", "function": "opening", "labels": ["fig:fn-opening"], "sha256": "114f3a2455fd22863b636f5067ceadc87967b77ca4bba7f1f09e8dd3a9722dec", "alt": "A row of two machines joined by arrows. The letter h goes into the first machine, which says times 4. Out comes 4h, which goes into the second machine, which says plus 6. Out comes 4h + 6. Under the arrows, in colour: 7, then 28, then 34."}</metadata>
+<metadata id="m3-figure">{"name": "s14-fn-opening", "source": "figs/S14/s14-fn-opening.py", "function": "opening", "labels": ["fig:fn-opening"], "sha256": "5a3f6a0391d28dc587df1c49dc1c2b2e7d7861398632edac5506b797f24b9486", "alt": "A row of two machines joined by arrows. The letter h goes into the first machine, which says times 4. Out comes 4h, which goes into the second machine, which says plus 6. Out comes 4h + 6. Under the arrows, in colour: 7, then 28, then 34."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
