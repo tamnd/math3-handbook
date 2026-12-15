@@ -774,6 +774,271 @@
   home: S1/11-longer-later/04-read-the-clock
   prerequisites: [o-clock]
 
+# S9 Ratio and Rate
+# Chapter 1
+- id: ratio
+  term:
+    en: ratio
+  forms:
+    en: [ratios]
+  home: S9/01-ratio/01-for-every
+  prerequisites: [number]
+- id: part-to-part-ratio
+  term:
+    en: part-to-part ratio
+  forms:
+    en: [part-to-part ratios]
+  home: S9/01-ratio/02-part-and-whole-ratios
+  prerequisites: [ratio, part, whole]
+- id: part-to-whole-ratio
+  term:
+    en: part-to-whole ratio
+  forms:
+    en: [part-to-whole ratios]
+  home: S9/01-ratio/02-part-and-whole-ratios
+  prerequisites: [ratio, part, whole]
+- id: share-in-a-ratio
+  term:
+    en: share in a ratio
+  forms:
+    en: [shared in a ratio, sharing in a ratio]
+  home: S9/01-ratio/04-sharing-in-a-ratio
+  prerequisites: [ratio, part-to-whole-ratio]
+# Chapter 2
+- id: equivalent-ratios
+  term:
+    en: equivalent ratios
+  forms:
+    en: [equivalent ratio, equivalent to]
+  home: S9/02-equal-ratios/01-same-mix
+  prerequisites: [ratio]
+- id: simplest-form-of-ratio
+  term:
+    en: simplest form
+  forms:
+    en: [simplest form of a ratio]
+  home: S9/02-equal-ratios/02-simplest-form
+  prerequisites: [equivalent-ratios]
+- id: ratio-table
+  term:
+    en: ratio table
+  forms:
+    en: [ratio tables]
+  home: S9/02-equal-ratios/03-ratio-tables
+  prerequisites: [equivalent-ratios]
+- id: value-of-ratio
+  term:
+    en: value of a ratio
+  forms:
+    en: [values of ratios, value of the ratio]
+  home: S9/02-equal-ratios/04-comparing-ratios
+  prerequisites: [ratio]
+- id: proportion
+  term:
+    en: proportion
+  forms:
+    en: [proportions]
+  home: S9/02-equal-ratios/05-proportion
+  prerequisites: [equivalent-ratios, value-of-ratio]
+# Chapter 3
+- id: rate
+  term:
+    en: rate
+  forms:
+    en: [rates]
+  home: S9/03-unit-rates/01-rates
+  prerequisites: [ratio, unit]
+- id: unit-rate
+  term:
+    en: unit rate
+  forms:
+    en: [unit rates]
+  home: S9/03-unit-rates/02-unit-rate
+  prerequisites: [rate]
+- id: unit-price
+  term:
+    en: unit price
+  forms:
+    en: [unit prices]
+  home: S9/03-unit-rates/03-better-buy
+  prerequisites: [unit-rate]
+- id: unitary-method
+  term:
+    en: unitary method
+  forms:
+    en: []
+  home: S9/03-unit-rates/04-unitary-method
+  prerequisites: [unit-rate]
+# Chapter 4
+- id: speed
+  term:
+    en: speed
+  forms:
+    en: [speeds, steady speed]
+  home: S9/04-speed/01-how-fast
+  prerequisites: [rate, length]
+- id: average-speed
+  term:
+    en: average speed
+  forms:
+    en: [average speeds]
+  home: S9/04-speed/04-average-speed
+  prerequisites: [speed]
+- id: distance-time-graph
+  term:
+    en: distance-time graph
+  forms:
+    en: [distance-time graphs]
+  home: S9/04-speed/05-distance-time-graphs
+  prerequisites: [speed]
+# Chapter 5
+- id: double-number-line
+  term:
+    en: double number line
+  forms:
+    en: [double number lines]
+  home: S9/05-double-number-lines/01-two-scales
+  prerequisites: [number-line, equivalent-ratios]
+- id: conversion-factor
+  term:
+    en: conversion factor
+  forms:
+    en: [conversion factors]
+  home: S9/05-double-number-lines/03-converting-units
+  prerequisites: [unit-rate, unit]
+# Chapter 6
+- id: percent
+  term:
+    en: percent
+  forms:
+    en: [percents, percentage, percentages, per cent]
+  home: S9/06-percent/01-percent-out-of-100
+  prerequisites: [ratio, part-to-whole-ratio]
+- id: percent-bar
+  term:
+    en: percent bar
+  forms:
+    en: [percent bars]
+  home: S9/06-percent/03-percent-of-a-quantity
+  prerequisites: [percent, double-number-line]
+# Chapter 7
+- id: percent-increase
+  term:
+    en: percent increase
+  forms:
+    en: [percent increases]
+  home: S9/07-percent-change/01-percent-increase
+  prerequisites: [percent]
+- id: multiplier
+  term:
+    en: multiplier
+  forms:
+    en: [multipliers]
+  home: S9/07-percent-change/01-percent-increase
+  prerequisites: [percent]
+- id: percent-decrease
+  term:
+    en: percent decrease
+  forms:
+    en: [percent decreases]
+  home: S9/07-percent-change/02-percent-decrease
+  prerequisites: [percent, multiplier]
+- id: percent-change
+  term:
+    en: percent change
+  forms:
+    en: [percent changes]
+  home: S9/07-percent-change/03-finding-percent-change
+  prerequisites: [percent-increase, percent-decrease]
+# Chapter 8
+- id: principal
+  term:
+    en: principal
+  forms:
+    en: []
+  home: S9/08-simple-interest/01-saving-and-borrowing
+  prerequisites: []
+- id: interest
+  term:
+    en: interest
+  forms:
+    en: []
+  home: S9/08-simple-interest/01-saving-and-borrowing
+  prerequisites: [principal]
+- id: interest-rate
+  term:
+    en: interest rate
+  forms:
+    en: [interest rates, rate of interest]
+  home: S9/08-simple-interest/01-saving-and-borrowing
+  prerequisites: [interest, percent]
+- id: simple-interest
+  term:
+    en: simple interest
+  forms:
+    en: []
+  home: S9/08-simple-interest/02-interest-formula
+  prerequisites: [interest-rate]
+- id: compound-interest
+  term:
+    en: compound interest
+  forms:
+    en: []
+  home: S9/08-simple-interest/05-interest-on-interest
+  prerequisites: [simple-interest, multiplier]
+# Chapter 9
+- id: proportional-relationship
+  term:
+    en: proportional relationship
+  forms:
+    en: [proportional relationships, proportional, directly proportional]
+  home: S9/09-proportional/01-same-ratio-every-time
+  prerequisites: [equivalent-ratios, ratio-table]
+- id: constant-of-proportionality
+  term:
+    en: constant of proportionality
+  forms:
+    en: []
+  home: S9/09-proportional/02-constant-of-proportionality
+  prerequisites: [proportional-relationship, value-of-ratio]
+# Chapter 10
+- id: scale-drawing
+  term:
+    en: scale drawing
+  forms:
+    en: [scale drawings]
+  home: S9/10-scale-drawings/01-scale-of-a-drawing
+  prerequisites: [ratio, length]
+- id: scale
+  term:
+    en: scale
+  forms:
+    en: [scales]
+  home: S9/10-scale-drawings/01-scale-of-a-drawing
+  prerequisites: [scale-drawing]
+- id: scale-bar
+  term:
+    en: scale bar
+  forms:
+    en: [scale bars]
+  home: S9/10-scale-drawings/02-maps-and-scale-bars
+  prerequisites: [scale]
+- id: scale-factor
+  term:
+    en: scale factor
+  forms:
+    en: [scale factors]
+  home: S9/10-scale-drawings/03-drawing-to-scale
+  prerequisites: [scale, multiplier]
+# Chapter 11
+- id: inverse-proportion
+  term:
+    en: inverse proportion
+  forms:
+    en: [inversely proportional, inverse proportions]
+  home: S9/11-inverse-proportion/02-constant-product
+  prerequisites: [proportional-relationship]
+
 # S11 Expressions and Equations
 - id: variable
   term:

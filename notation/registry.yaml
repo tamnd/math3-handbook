@@ -44,6 +44,16 @@ symbols:
     meaning: minus, written between two numbers when the second is taken away from the first, as in 7 - 2
     concept: minus-sign
     volume: S1
+  # S9 Ratio and Rate
+  - latex: ". : ."
+    meaning: "the ratio of two quantities, read \"to\", as in 3 : 2 for 3 cups of flour to 2 eggs"
+    concept: ratio
+    volume: S9
+  - latex: '\%'
+    macro: '\%'
+    meaning: percent, a ratio to 100, as in 15 % for 15 out of every 100
+    concept: percent
+    volume: S9
   # S11 Expressions and Equations
   - latex: \cdot
     macro: \cdot
