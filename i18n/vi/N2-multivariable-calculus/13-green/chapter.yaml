@@ -1,0 +1,9 @@
+title: Định lý Green
+budget: 24
+concepts: [positively-oriented-boundary, scalar-curl, greens-theorem, elementary-region, simple-closed-curve, jordan-curve-theorem, shoelace-formula, flux-plane, divergence]
+figures: [n2-circulation-cells, n2-green-rectangle, n2-green-elementary, n2-green-cancellation, n2-green-annulus, n2-green-hole, n2-shoelace, n2-planimeter, n2-flux-boundary]
+sources: [spivak1965, hubbard2015, green1828, cauchy1846, riemann1851, katz1979, jordan1887, veblen1905, hales2007, pick1899, mathlib2026]
+source: content/N2-multivariable-calculus/13-green/chapter.yaml
+source_hash: "516c6191"
+translator: agent
+reviewed_by: ""

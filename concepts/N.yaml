@@ -1537,20 +1537,25 @@
 - id: positively-oriented-boundary
   term:
     en: positively oriented boundary
+    vi: biên định hướng dương
   forms:
     en: [positive orientation, positively oriented]
+    vi: [định hướng dương]
   home: N2/13-green/01-green-rectangle
   prerequisites: [boundary, parametrized-curve]
 - id: scalar-curl
   term:
     en: scalar curl
+    vi: rot vô hướng
   forms:
     en: [scalar curls]
+    vi: [các rot vô hướng]
   home: N2/13-green/01-green-rectangle
   prerequisites: [partial-derivative]
 - id: greens-theorem
   term:
     en: Green's theorem
+    vi: định lý Green
   forms:
     en: [Green theorem]
   home: N2/13-green/01-green-rectangle
@@ -1559,20 +1564,25 @@
 - id: elementary-region
   term:
     en: elementary region
+    vi: miền sơ cấp
   forms:
     en: [elementary regions]
+    vi: [các miền sơ cấp]
   home: N2/13-green/02-green-elementary
   prerequisites: [riemann-integral, boundary]
 - id: simple-closed-curve
   term:
     en: simple closed curve
+    vi: đường cong đóng đơn
   forms:
     en: [simple closed curves]
+    vi: [các đường cong đóng đơn]
   home: N2/13-green/04-green-general
   prerequisites: [parametrized-curve]
 - id: jordan-curve-theorem
   term:
     en: Jordan curve theorem
+    vi: định lý đường cong Jordan
   forms:
     en: []
   home: N2/13-green/04-green-general
@@ -1580,22 +1590,28 @@
 - id: shoelace-formula
   term:
     en: shoelace formula
+    vi: công thức dây giày
   forms:
     en: [shoelace]
+    vi: [dây giày]
   home: N2/13-green/05-green-area
   prerequisites: [greens-theorem, determinant]
 - id: flux-plane
   term:
     en: flux
+    vi: thông lượng
   forms:
     en: [flux across a curve]
+    vi: [thông lượng qua một đường cong]
   home: N2/13-green/06-green-flux
   prerequisites: [parametrized-curve, dot-product]
 - id: divergence
   term:
     en: divergence
+    vi: độ phân kỳ
   forms:
     en: [div]
+    vi: [div]
   home: N2/13-green/06-green-flux
   prerequisites: [partial-derivative]
 # N2 Multivariable Calculus, Chapter 10
