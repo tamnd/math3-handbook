@@ -2057,64 +2057,82 @@
 - id: one-form
   term:
     en: 1-form
+    vi: 1-dạng
   forms:
     en: [1-forms, differential 1-form, differential 1-forms]
+    vi: [các 1-dạng, 1-dạng vi phân, các 1-dạng vi phân]
   home: N2/16-differential-forms/02-df-one-forms
   prerequisites: [line-integral, gradient]
 - id: differential-form
   term:
     en: differential form
+    vi: dạng vi phân
   forms:
     en: [differential forms]
+    vi: [các dạng vi phân]
   home: N2/16-differential-forms/03-df-k-forms
   prerequisites: [one-form, determinant]
 - id: wedge-product
   term:
     en: wedge product
+    vi: tích ngoài
   forms:
     en: [wedge products]
+    vi: [các tích ngoài]
   home: N2/16-differential-forms/03-df-k-forms
   prerequisites: [differential-form, determinant]
 - id: exterior-derivative
   term:
     en: exterior derivative
+    vi: đạo hàm ngoài
   forms:
     en: [exterior derivatives]
+    vi: [các đạo hàm ngoài]
   home: N2/16-differential-forms/04-df-exterior-derivative
   prerequisites: [differential-form, wedge-product, partial-derivative]
 - id: closed-form
   term:
     en: closed form
+    vi: dạng đóng
   forms:
     en: [closed forms]
+    vi: [các dạng đóng]
   home: N2/16-differential-forms/04-df-exterior-derivative
   prerequisites: [exterior-derivative, closed-field]
 - id: exact-form
   term:
     en: exact form
+    vi: dạng khớp
   forms:
     en: [exact forms]
+    vi: [các dạng khớp]
   home: N2/16-differential-forms/04-df-exterior-derivative
   prerequisites: [exterior-derivative, conservative-field]
 - id: pullback-form
   term:
     en: pullback
+    vi: kéo lùi
   forms:
     en: [pullbacks]
+    vi: [các kéo lùi]
   home: N2/16-differential-forms/05-df-pullback
   prerequisites: [differential-form, chain-rule, jacobian-determinant]
 - id: singular-cube
   term:
     en: singular cube
+    vi: hình lập phương kỳ dị
   forms:
     en: [singular cubes]
+    vi: [các hình lập phương kỳ dị]
   home: N2/16-differential-forms/06-df-stokes-cubes
   prerequisites: [differential-form, pullback-form]
 - id: chain-of-cubes
   term:
     en: chain of cubes
+    vi: xích lập phương
   forms:
     en: [chains of cubes]
+    vi: [các xích lập phương]
   home: N2/16-differential-forms/06-df-stokes-cubes
   prerequisites: [singular-cube]
 # N2 Multivariable Calculus, Chapter 8
