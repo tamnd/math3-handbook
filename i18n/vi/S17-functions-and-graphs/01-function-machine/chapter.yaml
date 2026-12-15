@@ -1,0 +1,9 @@
+title: "Hàm số là một cỗ máy: tập xác định và tập giá trị"
+budget: 27
+concepts: [function-machine, function-domain, function-codomain, function-range, function-value, function-graph, vertical-line-test, interval-of-numbers, natural-domain]
+figures: [s17-dom-opening, s17-dom-temperature, s17-dom-arrows, s17-dom-height, s17-dom-secant, s17-dom-vlt, s17-dom-read, s17-dom-intervals, s17-dom-natural, s17-dom-range]
+sources: [oconnor2005fn, euler1748, kleiner1989, gelfand1990b, rusczyk2008, kodaira1996]
+source: content/S17-functions-and-graphs/01-function-machine/chapter.yaml
+source_hash: "998aa4a4"
+translator: agent
+reviewed_by: ""
