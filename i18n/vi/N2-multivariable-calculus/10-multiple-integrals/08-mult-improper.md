@@ -1,7 +1,7 @@
 ---
 title: Tích phân suy rộng và tích phân Lebesgue
 source: content/N2-multivariable-calculus/10-multiple-integrals/08-mult-improper.md
-source_hash: "661b7352"
+source_hash: "2aeeb753"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Với các hàm đổi dấu, giới hạn có thể phụ thuộc vào các mi�
 Tích phân của chương này là tích phân Riemann nhiều biến. Nó đủ cho các hàm liên tục trên các miền có biên mỏng, và đủ cho tập này. Nhưng nó có những hạn chế quan trọng trong giải tích và trong xác suất, và tích phân Lebesgue loại bỏ chúng. Tập N6 Độ đo xây dựng tích phân đó. Dưới đây là những gì thay đổi.
 
 ::: remark rem:mult-lebesgue (Tích phân Lebesgue)
-Lebesgue đo các tập bằng đếm được hộp thay vì hữu hạn hộp. Mỗi tập có độ đo không (@rem:mult-measure-zero) đều không đáng kể, nên hàm bằng 1 tại các điểm hữu tỉ của hình vuông có tích phân bằng 0. Nhiều tập hơn có thể tích, và nhiều hàm hơn khả tích, trong đó có mọi hàm bị chặn liên tục ngoài một tập có độ đo không. Giới hạn hoạt động tốt: nếu $f_k \to f$ tại mỗi điểm và $|f_k| \le g$ với $\int g$ hữu hạn, thì $\int f_k \to \int f$. Các hàm không bị chặn và các tập không bị chặn không cần giới hạn riêng. Định lý Fubini đúng với mọi hàm khả tích trên $\mathbb{R}^{m+k}$, và định lý Tonelli cho phép mọi thứ tự với các hàm không âm. Mathlib dùng tích phân này. Ở đó, định lý Fubini là `MeasureTheory.integral_prod`, và việc đổi thứ tự là `MeasureTheory.integral_integral_swap`. Với các hàm liên tục trên các hộp, cả hai tích phân cho cùng một số, nên mọi phép tính của chương này vẫn đúng.
+Lebesgue đo các tập bằng đếm được hộp thay vì hữu hạn hộp. Mỗi tập có độ đo không (@rem:mult-measure-zero) đều không đáng kể, nên hàm bằng 1 tại các điểm hữu tỉ của hình vuông có tích phân bằng 0. Nhiều tập hơn có thể tích, và nhiều hàm hơn khả tích. Hàm ở trên là một ví dụ: nó bị chặn, nhưng không liên tục tại điểm nào của hình vuông, nên theo tiêu chuẩn của @rem:mult-measure-zero nó không có tích phân theo nghĩa Riemann. Giới hạn hoạt động tốt: nếu $f_k \to f$ tại mỗi điểm và $|f_k| \le g$ với $\int g$ hữu hạn, thì $\int f_k \to \int f$. Các hàm không bị chặn và các tập không bị chặn không cần giới hạn riêng. Định lý Fubini đúng với mọi hàm khả tích trên $\mathbb{R}^{m+k}$, và định lý Tonelli cho phép mọi thứ tự với các hàm không âm. Mathlib dùng tích phân này. Ở đó, định lý Fubini là `MeasureTheory.integral_prod`, và việc đổi thứ tự là `MeasureTheory.integral_integral_swap`. Với các hàm liên tục trên các hộp, cả hai tích phân cho cùng một số, nên mọi phép tính của chương này vẫn đúng.
 :::
 
 ::: check chk:mult-improper
