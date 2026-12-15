@@ -54,7 +54,7 @@ In a triangle $ABC$:
 :::
 
 ::: proof
-First, where is $H$? It is not $C$, because the angle at $C$ is not right. So $BHC$ is a triangle with a right angle at $H$, and its angle at $C$ is acute, because the angle sum is $180^\circ$ (Chapter 2). If $H$ is on the ray from $C$ through $A$, this acute angle is the angle $ACB$. If $H$ is on the other side of $C$, the angle $ACB$ is the supplement of this acute angle, so it is obtuse. So an acute angle at $C$ gives the case (a), and an obtuse angle gives the case (b). In both cases $x > 0$.
+First, where is $H$? It is not $C$, because the angle at $C$ is not right. So $BHC$ is a triangle with a right angle at $H$, and its angle at $C$ is acute, because the angle sum is $180^\circ$ (@thm:asum-triangle-sum). If $H$ is on the ray from $C$ through $A$, this acute angle is the angle $ACB$. If $H$ is on the other side of $C$, the angle $ACB$ is the supplement of this acute angle, so it is obtuse. So an acute angle at $C$ gives the case (a), and an obtuse angle gives the case (b). In both cases $x > 0$.
 
 Use the theorem in the right triangle $BHC$: $a^2 = x^2 + h^2$.
 

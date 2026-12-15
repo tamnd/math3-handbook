@@ -34,7 +34,7 @@ The inner shape has four sides of length $c$. Below, we show that its angles are
 
 A shape with four equal sides is not always a square. A rhombus has four equal sides and no right angle. So the proof must show that each angle of the inner shape is a right angle. A picture that looks square is not enough.
 
-Call the acute angles of the right triangle $\alpha$ and $\beta$, with $\alpha$ opposite the leg $a$ and $\beta$ opposite the leg $b$. By the angle sum of a triangle (Chapter 2), $\alpha + \beta + 90^\circ = 180^\circ$. So
+Call the acute angles of the right triangle $\alpha$ and $\beta$, with $\alpha$ opposite the leg $a$ and $\beta$ opposite the leg $b$. By the angle sum of a triangle (@thm:asum-triangle-sum), $\alpha + \beta + 90^\circ = 180^\circ$. So
 $$
 \alpha + \beta = 90^\circ .
 $$

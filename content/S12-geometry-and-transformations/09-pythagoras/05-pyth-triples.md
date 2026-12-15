@@ -56,7 +56,7 @@ The rule gives a new triple for each odd number:
 | 9 | 40 | 41 | $81 + 1600 = 1681$ |
 | 11 | 60 | 61 | $121 + 3600 = 3721$ |
 
-So there are infinitely many Pythagorean triples, and infinitely many shapes of right triangle with whole sides. Not every triple comes from this rule. In the triple 8, 15, 17, the hypotenuse is two more than the longer leg. Exercise @exr:pyth-even-rule finds a rule for triples of this kind.
+So there are infinitely many Pythagorean triples, and infinitely many shapes of right triangle with whole sides. Not every triple comes from this rule. In the triple 8, 15, 17, the hypotenuse is two more than the longer leg. @exr:pyth-even-rule finds a rule for triples of this kind.
 
 ## A spiral of roots
 
