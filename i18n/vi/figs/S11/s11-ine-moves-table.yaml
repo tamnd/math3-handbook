@@ -1,0 +1,13 @@
+# The labels of figs/S11/s11-ine-moves-table.py in Vietnamese.
+'move': 'bước'
+'left': 'trái'
+'sign': 'dấu'
+'right': 'phải'
+'start': 'bắt đầu'
+'add $3$': 'cộng $3$'
+'take away $7$': 'trừ $7$'
+'multiply by $3$': 'nhân với $3$'
+'divide by $2$': 'chia cho $2$'
+'multiply by $-1$': 'nhân với $-1$'
+'multiply by $-3$': 'nhân với $-3$'
+'divide by $-2$': 'chia cho $-2$'
