@@ -1,0 +1,10 @@
+key: frechet1911
+type: article
+authors: [Maurice Fréchet]
+title: Sur la notion de différentielle
+journal: Comptes Rendus de l'Académie des Sciences de Paris
+volume: 152
+year: 1911
+pages: 845-847
+open: true
+note: In French. Defines the differential of a function of several variables as a linear function that approximates the increment up to a term small compared with the increment, and gives examples where the directional derivatives do not suffice.

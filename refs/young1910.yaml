@@ -1,0 +1,10 @@
+key: young1910
+type: book
+authors: [William Henry Young]
+title: The Fundamental Theorems of the Differential Calculus
+publisher: Cambridge University Press
+address: Cambridge
+year: 1910
+series: Cambridge Tracts in Mathematics and Mathematical Physics 11
+open: true
+note: A short tract that takes the total differential, a linear approximation of the increment, as the basic notion of the calculus of several variables.

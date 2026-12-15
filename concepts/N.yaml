@@ -1272,6 +1272,62 @@
     en: torsion
   home: N2/03-curves/05-cur-frenet
   prerequisites: [frenet-frame]
+# N2 Multivariable Calculus, Chapter 4
+- id: partial-derivative
+  term:
+    en: partial derivative
+  forms:
+    en: [partial derivatives]
+  home: N2/04-total-derivative/01-tot-partial
+  prerequisites: [derivative, euclidean-norm]
+  mathlib: lineDeriv
+- id: directional-derivative
+  term:
+    en: directional derivative
+  forms:
+    en: [directional derivatives]
+  home: N2/04-total-derivative/01-tot-partial
+  prerequisites: [partial-derivative]
+  mathlib: lineDeriv
+- id: total-derivative
+  term:
+    en: total derivative
+  forms:
+    en: [total derivatives]
+  home: N2/04-total-derivative/03-tot-derivative
+  prerequisites: [linear-map, linear-approximation, euclidean-norm, open-set]
+  mathlib: fderiv
+- id: jacobian-matrix
+  term:
+    en: Jacobian matrix
+  forms:
+    en: [Jacobian matrices]
+  home: N2/04-total-derivative/04-tot-jacobian
+  prerequisites: [total-derivative, partial-derivative, matrix-of-map]
+  mathlib: LinearMap.toMatrix'
+- id: class-c1-rn
+  term:
+    en: continuously differentiable map
+  forms:
+    en: [continuously differentiable maps]
+  home: N2/04-total-derivative/05-tot-c1
+  prerequisites: [partial-derivative, total-derivative]
+  mathlib: ContDiff
+- id: gradient
+  term:
+    en: gradient
+  forms:
+    en: [gradients]
+  home: N2/04-total-derivative/06-tot-gradient
+  prerequisites: [partial-derivative, dot-product]
+  mathlib: gradient
+- id: tangent-plane
+  term:
+    en: tangent plane
+  forms:
+    en: [tangent planes]
+  home: N2/04-total-derivative/06-tot-gradient
+  prerequisites: [gradient, total-derivative]
 # N2 Multivariable Calculus, Chapter 5
 - id: mean-value-inequality
   term:
