@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.19pt" height="160.06pt" viewBox="0 0 357.19 160.06">
 <!-- figure s3-tab-fives from figs/S3/s3-tab-fives.py, function fives; fig:tab-fives -->
-<metadata id="m3-figure">{"name": "s3-tab-fives", "source": "figs/S3/s3-tab-fives.py", "function": "fives", "labels": ["fig:tab-fives"], "sha256": "78f9b58756c69e814f68ac8518f8a284f8557ff341f1d87b9fb6a9229d19ee51"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tab-fives", "source": "figs/S3/s3-tab-fives.py", "function": "fives", "labels": ["fig:tab-fives"], "sha256": "782ba1878f0ddf2163daebce2d2ae23c612495bf705dcbf8e06888eef9982c79"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

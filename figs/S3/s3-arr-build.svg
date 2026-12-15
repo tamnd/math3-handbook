@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.64pt" height="63.98pt" viewBox="0 0 366.64 63.98">
 <!-- figure s3-arr-build from figs/S3/s3-arr-build.py, function build; fig:arr-build -->
-<metadata id="m3-figure">{"name": "s3-arr-build", "source": "figs/S3/s3-arr-build.py", "function": "build", "labels": ["fig:arr-build"], "sha256": "dd9bece006f8d8ad1668664aae6304987083dfe121b1564020a69c0d72fd97fe"}</metadata>
+<metadata id="m3-figure">{"name": "s3-arr-build", "source": "figs/S3/s3-arr-build.py", "function": "build", "labels": ["fig:arr-build"], "sha256": "fffe578b471e46f01a6621318aaebd587005ebf8fbbc5e36371ac74958f1eebc"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

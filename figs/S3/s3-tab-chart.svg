@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.6pt" height="128.55pt" viewBox="0 0 373.6 128.55">
 <!-- figure s3-tab-chart from figs/S3/s3-tab-chart.py, function chart; fig:tab-chart -->
-<metadata id="m3-figure">{"name": "s3-tab-chart", "source": "figs/S3/s3-tab-chart.py", "function": "chart", "labels": ["fig:tab-chart"], "sha256": "053c7433a0a43bfb3f9d236cced1d45c2f01eec64e181ec9b545338627e8aff5"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tab-chart", "source": "figs/S3/s3-tab-chart.py", "function": "chart", "labels": ["fig:tab-chart"], "sha256": "2289ad5a49cde188af423fef0dd92106bfc843cab917dc2c10d5a1a68813fc78"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

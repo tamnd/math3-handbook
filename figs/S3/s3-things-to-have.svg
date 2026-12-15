@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="179.16pt" viewBox="0 0 377.76 179.16">
 <!-- figure s3-things-to-have from figs/S3/s3-things-to-have.py, function things; fig:s3-things -->
-<metadata id="m3-figure">{"name": "s3-things-to-have", "source": "figs/S3/s3-things-to-have.py", "function": "things", "labels": ["fig:s3-things"], "sha256": "acde950c09acc74b2f414c6339c97690ea8833e7b802182df6adb9bd392342b9"}</metadata>
+<metadata id="m3-figure">{"name": "s3-things-to-have", "source": "figs/S3/s3-things-to-have.py", "function": "things", "labels": ["fig:s3-things"], "sha256": "b6ebf57172c54857fd29591f937285f16c1072a609c9abb29e1013987ed9f760"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1046,6 +1046,16 @@
   home: S3/06-sharing-fairly/02-division-sign
   prerequisites: [multiplication, equal-groups]
 
+# Chapter 9
+- id: area
+  term:
+    en: area
+    vi: diện tích
+  forms:
+    en: [areas]
+  home: S3/09-counting-squares/02-area-in-squares
+  prerequisites: [square, rectangle, multiplication]
+
 # S5 Fractions
 - id: equal-parts
   term:

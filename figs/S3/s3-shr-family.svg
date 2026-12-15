@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="238.7pt" height="109.04pt" viewBox="0 0 238.7 109.04">
 <!-- figure s3-shr-family from figs/S3/s3-shr-family.py, function family; fig:shr-family -->
-<metadata id="m3-figure">{"name": "s3-shr-family", "source": "figs/S3/s3-shr-family.py", "function": "family", "labels": ["fig:shr-family"], "sha256": "4d6d9c23210c06fa11f9ad10d6c1d04f7f41984a198f71bb4918289628eeb007"}</metadata>
+<metadata id="m3-figure">{"name": "s3-shr-family", "source": "figs/S3/s3-shr-family.py", "function": "family", "labels": ["fig:shr-family"], "sha256": "d876a08742a8f0ae4b414fbd6ecd2e2f71f8d49ef7f79498e5073fcb13c96e8a"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

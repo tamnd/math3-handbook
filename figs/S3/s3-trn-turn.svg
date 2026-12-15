@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.8pt" height="140.43pt" viewBox="0 0 290.8 140.43">
 <!-- figure s3-trn-turn from figs/S3/s3-trn-turn.py, function turn; fig:trn-turn -->
-<metadata id="m3-figure">{"name": "s3-trn-turn", "source": "figs/S3/s3-trn-turn.py", "function": "turn", "labels": ["fig:trn-turn"], "sha256": "670bd77a854e51c8741c817247243e3e66d4a775a8fe2a3681d307f048b44be1"}</metadata>
+<metadata id="m3-figure">{"name": "s3-trn-turn", "source": "figs/S3/s3-trn-turn.py", "function": "turn", "labels": ["fig:trn-turn"], "sha256": "998fcbb965a0275e13b2119587c38504140d0f971b2c0ea24a32d63bf1211f34"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

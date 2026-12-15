@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.69pt" height="39.74pt" viewBox="0 0 375.69 39.74">
 <!-- figure s3-bts-line from figs/S3/s3-bts-line.py, function line; fig:bts-line -->
-<metadata id="m3-figure">{"name": "s3-bts-line", "source": "figs/S3/s3-bts-line.py", "function": "line", "labels": ["fig:bts-line"], "sha256": "004b7ee62a8546115eed010329758b02f410a3e7c557f5d9656562b4e061eab2"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bts-line", "source": "figs/S3/s3-bts-line.py", "function": "line", "labels": ["fig:bts-line"], "sha256": "df2ba1fa834ad18657a12dda809561d499303c3cccd5771694ad1a20f39fedd1"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

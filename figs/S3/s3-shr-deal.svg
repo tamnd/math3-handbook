@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.74pt" height="62.23pt" viewBox="0 0 377.74 62.23">
 <!-- figure s3-shr-deal from figs/S3/s3-shr-deal.py, function deal; fig:shr-deal -->
-<metadata id="m3-figure">{"name": "s3-shr-deal", "source": "figs/S3/s3-shr-deal.py", "function": "deal", "labels": ["fig:shr-deal"], "sha256": "0662e33f2b7d0dbcd5e26e155473c8458466f532ba02651d000078d6cb2643c8"}</metadata>
+<metadata id="m3-figure">{"name": "s3-shr-deal", "source": "figs/S3/s3-shr-deal.py", "function": "deal", "labels": ["fig:shr-deal"], "sha256": "11d46f2daa2b18e48a3b1ea4b41f2ed464279d21b224d4d13ebd5064efc7c40e"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

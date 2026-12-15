@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.81pt" height="87.7pt" viewBox="0 0 368.81 87.7">
 <!-- figure s3-ready-pictures from figs/S3/s3-ready-pictures.py, function ready; fig:s3-ready -->
-<metadata id="m3-figure">{"name": "s3-ready-pictures", "source": "figs/S3/s3-ready-pictures.py", "function": "ready", "labels": ["fig:s3-ready"], "sha256": "1421bf89e5bbb56b1bc5c5253a9589b1dfbd5060c510e4e875f215ebafcd0e85"}</metadata>
+<metadata id="m3-figure">{"name": "s3-ready-pictures", "source": "figs/S3/s3-ready-pictures.py", "function": "ready", "labels": ["fig:s3-ready"], "sha256": "f9ef69e0fe85a4dc328a38838b98b375d93ff0910aa522cded5d7e808fe6013f"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

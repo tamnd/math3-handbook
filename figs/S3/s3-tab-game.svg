@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="318.27pt" height="133.38pt" viewBox="0 0 318.27 133.38">
 <!-- figure s3-tab-game from figs/S3/s3-tab-game.py, function game; fig:tab-game -->
-<metadata id="m3-figure">{"name": "s3-tab-game", "source": "figs/S3/s3-tab-game.py", "function": "game", "labels": ["fig:tab-game"], "sha256": "4cb5422fd1401db96e45bab851e60e34d3c863012e27a8a19d113abda57b04f1"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tab-game", "source": "figs/S3/s3-tab-game.py", "function": "game", "labels": ["fig:tab-game"], "sha256": "2b98b95dd35ed23ecb4e9892ecc2d21b2e7c71260e030ad99e2b291b40d68b78"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

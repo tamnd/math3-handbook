@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.02pt" height="75.99pt" viewBox="0 0 302.02 75.99">
 <!-- figure s3-rem-bags from figs/S3/s3-rem-bags.py, function bags; fig:rem-bags -->
-<metadata id="m3-figure">{"name": "s3-rem-bags", "source": "figs/S3/s3-rem-bags.py", "function": "bags", "labels": ["fig:rem-bags"], "sha256": "d5110e224811673e0e5cef4f7041f5c26e1e73f3f5d1d567c100fa6625ba921b"}</metadata>
+<metadata id="m3-figure">{"name": "s3-rem-bags", "source": "figs/S3/s3-rem-bags.py", "function": "bags", "labels": ["fig:rem-bags"], "sha256": "b285c5f050545b338a3efaf69e94fa5e331ad13c1dc66e93108cffce32f2d143"}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0 0.12 L 73 0.12 L 73 75.86 L 0 75.86 Z M 0 0.12 "/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100.81pt" height="151.18pt" viewBox="0 0 100.81 151.18">
 <!-- figure s3-bts-split from figs/S3/s3-bts-split.py, function split; fig:bts-split -->
-<metadata id="m3-figure">{"name": "s3-bts-split", "source": "figs/S3/s3-bts-split.py", "function": "split", "labels": ["fig:bts-split"], "sha256": "76634d54216a5841a85ba191b031cd5077cfba19fc1be1eac383642170a251c8"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bts-split", "source": "figs/S3/s3-bts-split.py", "function": "split", "labels": ["fig:bts-split"], "sha256": "402ba790ea34b7dea8dbb9bc922c4475739a44285e209d3fd9dd44af5c491956"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.02pt" height="64.55pt" viewBox="0 0 366.02 64.55">
 <!-- figure s3-rem-smaller from figs/S3/s3-rem-smaller.py, function smaller; fig:rem-smaller -->
-<metadata id="m3-figure">{"name": "s3-rem-smaller", "source": "figs/S3/s3-rem-smaller.py", "function": "smaller", "labels": ["fig:rem-smaller"], "sha256": "4a8adec0eca4f6d12f6c07641f0e634274fc6cc29569696eb9eb6d72a1362369"}</metadata>
+<metadata id="m3-figure">{"name": "s3-rem-smaller", "source": "figs/S3/s3-rem-smaller.py", "function": "smaller", "labels": ["fig:rem-smaller"], "sha256": "2c7c3854b9fa40740ba5cec41cdfd6db1ad654a08d4dfe29f4697092af7bf1c4"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

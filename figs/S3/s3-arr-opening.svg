@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180.5pt" height="111.19pt" viewBox="0 0 180.5 111.19">
 <!-- figure s3-arr-opening from figs/S3/s3-arr-opening.py, function opening; fig:arr-opening -->
-<metadata id="m3-figure">{"name": "s3-arr-opening", "source": "figs/S3/s3-arr-opening.py", "function": "opening", "labels": ["fig:arr-opening"], "sha256": "31bbe72d2a54f4e8a2fc665b0785a41ff7baa008d23b0b53547cec53d35960ca"}</metadata>
+<metadata id="m3-figure">{"name": "s3-arr-opening", "source": "figs/S3/s3-arr-opening.py", "function": "opening", "labels": ["fig:arr-opening"], "sha256": "5437233b39e2266b577feb16a60cf011bb5562c6c093cfcb019b02c2dfa7748c"}</metadata>
 <path fill="#ffffff" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 67.01 -14.94 L 89.43 -14.94 L 89.43 0 L 67.01 0 Z M 67.01 -14.94 " transform="matrix(0.993, 0, 0, -0.993, -61.891, 2.228)"/>
 <path fill="#caa0d0" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 65.14 -19.81 L 91.31 -19.81 L 91.31 -14.94 L 65.14 -14.94 Z M 65.14 -19.81 " transform="matrix(0.993, 0, 0, -0.993, -61.891, 2.228)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 67.75 -19.81 L 67.75 -31.77 " transform="matrix(0.993, 0, 0, -0.993, -61.891, 2.228)"/>

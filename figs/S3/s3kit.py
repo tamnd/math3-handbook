@@ -19,8 +19,9 @@ The helpers:
     coin, note                             money: round coins and paper notes with their values
     child                                  Lan, Ben and Kim
     group, group_points                    an equal group: counters on a plate
-    squares                                a rectangle of unit squares, for arrays and area
+    squares, cells                         a rectangle of unit squares, and a shape made of unit squares
     berry, apple, plate, bag, fact_triangle    things to share, and the triangle of a fact family
+    bar_graph                              a bar graph with a scale, standing or on its side
 """
 
 from __future__ import annotations
@@ -441,6 +442,16 @@ def squares(c, rows: int, cols: int, at=(0.0, 0.0), u: float = 0.5, fill: str = 
     return cols * u, rows * u
 
 
+
+def cells(c, places, at=(0.0, 0.0), u: float = 0.5, fill: str = FILL, width: float = THIN) -> int:
+    """A shape made of unit squares of side u: one square for each (row, column) in places, row 0 at the top and
+    column 0 at the left, with the top left corner of square (0, 0) at `at`. Gives back the number of squares."""
+    x0, y0 = at
+    for i, j in places:
+        x, y = x0 + j * u, y0 - i * u
+        c.polygon([(x, y), (x + u, y), (x + u, y - u), (x, y - u)], color="ink", width=width, fill=fill)
+    return len(set(places))
+
 # ---------------------------------------------------------------------------------------------- sharing
 def berry(c, x: float, y: float, s: float = 0.32, fill: str = FILL):
     """A strawberry of height about s, centred at (x, y): a round body that narrows to a point at the bottom, and a
@@ -499,6 +510,49 @@ def fact_triangle(c, top: int, left: int, right: int, at=(0.0, 0.0), side: float
         else:
             c.text((px, py), str(v))
 
+
+
+# ---------------------------------------------------------------------------------------------- bar graphs
+def bar_graph(c, values, names, step: int, top: int, sh: float = 0.3, w: float = 0.6, gap: float = 0.4,
+              side: bool = False, squares: bool = False, every: int = 1, title: str | None = None,
+              size: str = "small", fill: str = FILL) -> list[float]:
+    """A bar graph with its corner at (0, 0): a scale from 0 to `top` in steps of `step`, each step `sh` long, with
+    a number at each `every`-th mark and a light line across the graph at each mark; one bar for each value, w wide
+    with gaps of `gap`, and its name under it (or at its left when side is True, for bars on their side). With
+    squares True the bars and the gaps are one step wide and light lines cut the graph into squares, as squared
+    paper. The title is centred over the graph. Gives back the middle of each bar along the base line."""
+    if squares:
+        w = gap = sh
+    n = len(values)
+    length = gap + n * (w + gap)
+    height = top / step * sh
+    def P(a, b):                       # a along the base line, b along the scale
+        return (b, a) if side else (a, b)
+
+    for k in range(int(top / step) + 1):
+        b = k * sh
+        if k:
+            c.segment(P(0, b), P(length, b), color="muted", width=0.25)
+        c.segment(P(-0.08, b), P(0, b), color="ink", width=0.5)
+        if k % every == 0:
+            c.label(P(-0.12, b), str(k * step), pos="below" if side else "left", size=size, gap=1.0)
+    if squares:
+        for j in range(1, round(length / sh) + 1):
+            c.segment(P(j * sh, 0), P(j * sh, height), color="muted", width=0.25)
+    mids = []
+    for i, (v, name) in enumerate(zip(values, names)):
+        a0 = gap + ((n - 1 - i) if side else i) * (w + gap)      # on its side, the first bar is at the top
+        b = v / step * sh
+        c.polygon([P(a0, 0), P(a0 + w, 0), P(a0 + w, b), P(a0, b)], color="ink", width=LINE, fill=fill)
+        mids.append(a0 + w / 2)
+        if side:
+            c.text((-0.15, a0 + w / 2), name, pos="left", size=size)
+        else:
+            c.text((a0 + w / 2, -0.3), name, size=size)
+    c.path([P(0, height + 0.25), P(0, 0), P(length + 0.1, 0)], color="ink", width=0.8)
+    if title:
+        c.text((length / 2, height + 0.5) if not side else (height / 2, length + 0.45), title, size="normalsize")
+    return mids
 
 def check(name: str, got, want):
     """Stop the drawing when a count in the picture is not the count of the text."""

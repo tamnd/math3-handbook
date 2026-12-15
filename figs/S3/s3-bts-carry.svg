@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="99.08pt" height="105.29pt" viewBox="0 0 99.08 105.29">
 <!-- figure s3-bts-carry from figs/S3/s3-bts-carry.py, function carry; fig:bts-carry -->
-<metadata id="m3-figure">{"name": "s3-bts-carry", "source": "figs/S3/s3-bts-carry.py", "function": "carry", "labels": ["fig:bts-carry"], "sha256": "8fd96079e820eb82eac9d310e828af0a7e8f3733076e8980bfe2fb6798a8c08b"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bts-carry", "source": "figs/S3/s3-bts-carry.py", "function": "carry", "labels": ["fig:bts-carry"], "sha256": "ac2809574fcdf6cb0a266a92701e817865f0f177b2b7745f56f6ea4dbcb3b15d"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

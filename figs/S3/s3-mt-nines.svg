@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="265.12pt" height="166.83pt" viewBox="0 0 265.12 166.83">
 <!-- figure s3-mt-nines from figs/S3/s3-mt-nines.py, function nines; fig:mt-nines -->
-<metadata id="m3-figure">{"name": "s3-mt-nines", "source": "figs/S3/s3-mt-nines.py", "function": "nines", "labels": ["fig:mt-nines"], "sha256": "a4f484432f97acf28f892b44882fe445fe66a15bcab16553e41a0e4cc3219cf3"}</metadata>
+<metadata id="m3-figure">{"name": "s3-mt-nines", "source": "figs/S3/s3-mt-nines.py", "function": "nines", "labels": ["fig:mt-nines"], "sha256": "54c2a536fdcf335ab5ebcf80d40b1f25e9250988e3577bce3f58ea26c4652c6c"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

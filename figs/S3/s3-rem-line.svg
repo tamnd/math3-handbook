@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377pt" height="56.57pt" viewBox="0 0 377 56.57">
 <!-- figure s3-rem-line from figs/S3/s3-rem-line.py, function line; fig:rem-line -->
-<metadata id="m3-figure">{"name": "s3-rem-line", "source": "figs/S3/s3-rem-line.py", "function": "line", "labels": ["fig:rem-line"], "sha256": "f252d8548e559034c88c1f3374c48d07754bdd6eee7df8dac5d2ef49eeaf5a09"}</metadata>
+<metadata id="m3-figure">{"name": "s3-rem-line", "source": "figs/S3/s3-rem-line.py", "function": "line", "labels": ["fig:rem-line"], "sha256": "4c72df91bbfd9e3a8408120c87f94f308a26547622ecf97bf96f4ab4a240969f"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

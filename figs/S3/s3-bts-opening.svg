@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="66.01pt" viewBox="0 0 377.76 66.01">
 <!-- figure s3-bts-opening from figs/S3/s3-bts-opening.py, function opening; fig:bts-opening -->
-<metadata id="m3-figure">{"name": "s3-bts-opening", "source": "figs/S3/s3-bts-opening.py", "function": "opening", "labels": ["fig:bts-opening"], "sha256": "dd69240982091ef062644f212d49bf9738e1b48b38edce9bf8e22600cc0b992c"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bts-opening", "source": "figs/S3/s3-bts-opening.py", "function": "opening", "labels": ["fig:bts-opening"], "sha256": "41142552828c7a3d39614ac8fe55ed6eb3497d7b1a1423cf14de01b6de997637"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

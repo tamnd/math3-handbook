@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="170.07pt" height="101.17pt" viewBox="0 0 170.07 101.17">
 <!-- figure s3-shr-sign from figs/S3/s3-shr-sign.py, function sign; fig:shr-sign -->
-<metadata id="m3-figure">{"name": "s3-shr-sign", "source": "figs/S3/s3-shr-sign.py", "function": "sign", "labels": ["fig:shr-sign"], "sha256": "7490a668eba60bd9cb6b1ac26915f4b57fe0e59fd16a0d9876863c1ca4d29f6f"}</metadata>
+<metadata id="m3-figure">{"name": "s3-shr-sign", "source": "figs/S3/s3-shr-sign.py", "function": "sign", "labels": ["fig:shr-sign"], "sha256": "f914f21dee5a83e928a8ec447b17367d4c4f02df25284f392ebb3a464c910075"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

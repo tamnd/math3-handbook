@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="33.36pt" viewBox="0 0 302.16 33.36">
 <!-- figure s3-mt-opening from figs/S3/s3-mt-opening.py, function opening; fig:mt-opening -->
-<metadata id="m3-figure">{"name": "s3-mt-opening", "source": "figs/S3/s3-mt-opening.py", "function": "opening", "labels": ["fig:mt-opening"], "sha256": "ff2771651b4e2bd65125489cdce5dc83c7ed1e26d4fcea9937caa380eb7fc424"}</metadata>
+<metadata id="m3-figure">{"name": "s3-mt-opening", "source": "figs/S3/s3-mt-opening.py", "function": "opening", "labels": ["fig:mt-opening"], "sha256": "8d9229fb437e312b1e729aacb0da75c66af5ba01a456b9f9654c8739c31cc3bc"}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.43 0 L 48 0 L 48 21 L 2.43 21 Z M 2.43 0 "/>

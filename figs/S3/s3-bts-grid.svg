@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.94pt" height="94.94pt" viewBox="0 0 300.94 94.94">
 <!-- figure s3-bts-grid from figs/S3/s3-bts-grid.py, function grid; fig:bts-grid -->
-<metadata id="m3-figure">{"name": "s3-bts-grid", "source": "figs/S3/s3-bts-grid.py", "function": "grid", "labels": ["fig:bts-grid"], "sha256": "0d88d0dc0e4018fb9cf3293576528a25fbf150118640c22147b561b3266493eb"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bts-grid", "source": "figs/S3/s3-bts-grid.py", "function": "grid", "labels": ["fig:bts-grid"], "sha256": "4cc7be51770abf0fc486a1614abcf4090630be3715a12d9215d6eeff4f5b3369"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

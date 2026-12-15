@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.56pt" height="127.33pt" viewBox="0 0 361.56 127.33">
 <!-- figure s3-eqg-skip from figs/S3/s3-eqg-skip.py, function skip; fig:eqg-skip -->
-<metadata id="m3-figure">{"name": "s3-eqg-skip", "source": "figs/S3/s3-eqg-skip.py", "function": "skip", "labels": ["fig:eqg-skip"], "sha256": "c18e54086710dd01d92f0153b453ba68b2e25bf979c8d7c1100e3d48586e79de"}</metadata>
+<metadata id="m3-figure">{"name": "s3-eqg-skip", "source": "figs/S3/s3-eqg-skip.py", "function": "skip", "labels": ["fig:eqg-skip"], "sha256": "bd0eb389ec868289100294323f618f538c2f8aa889550c64baaf2fa92084347c"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.21pt" height="99.19pt" viewBox="0 0 368.21 99.19">
 <!-- figure s3-rem-game from figs/S3/s3-rem-game.py, function game; fig:rem-game -->
-<metadata id="m3-figure">{"name": "s3-rem-game", "source": "figs/S3/s3-rem-game.py", "function": "game", "labels": ["fig:rem-game"], "sha256": "366f49a25289add9dd68f57ab5ae10ea87c174111b43370b6eb454b094853b5d"}</metadata>
+<metadata id="m3-figure">{"name": "s3-rem-game", "source": "figs/S3/s3-rem-game.py", "function": "game", "labels": ["fig:rem-game"], "sha256": "1ab0ab488fdf702fd3eb49cb699548e374b38db025f7921f7b2b7b4b97ec6284"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
