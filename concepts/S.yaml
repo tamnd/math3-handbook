@@ -956,6 +956,32 @@
     en: [fractions of a number]
   home: S5/08-fraction-of-number/01-one-part-of-a-number
   prerequisites: [fraction]
+- id: equivalent-fractions
+  term:
+    en: equivalent fractions
+    vi: phân số bằng nhau
+    zh-CN: 等值分数
+    ja: 同値な分数
+  reading:
+    ja: どうちなぶんすう
+  forms:
+    en: [equivalent fraction]
+  home: S5/03-equivalent/01-same-point
+  prerequisites: [fraction, number-line]
+  mathlib: Rat.divInt_eq_divInt
+- id: simplest-form
+  term:
+    en: simplest form
+    vi: phân số tối giản
+    zh-CN: 最简分数
+    ja: 既約分数
+  reading:
+    ja: きやくぶんすう
+  forms:
+    en: [simplest form of a fraction, lowest terms]
+  home: S5/03-equivalent/03-simplest-fraction
+  prerequisites: [equivalent-fractions, numerator, denominator]
+  mathlib: Rat.reduced
 
 # S9 Ratio and Rate
 # Chapter 1
