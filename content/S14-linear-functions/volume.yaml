@@ -1,0 +1,20 @@
+code: S14
+title: Linear Functions
+slug: linear-functions
+level: middle
+grades: [8]
+budget: 300
+prerequisites: [S12, S13]
+lean_lib: S14
+chapters:
+  - 01-rules-tables-graphs
+  - 02-how-steep
+  - 03-slope-intercept
+  - 04-two-points
+  - 05-parallel-perpendicular
+  - 06-two-conditions
+  - 07-substitution-method
+  - 08-elimination-method
+  - 09-trend-lines
+  - 10-cheaper-plan
+  - 11-half-planes
