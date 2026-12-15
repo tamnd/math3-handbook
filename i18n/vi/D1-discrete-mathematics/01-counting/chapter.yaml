@@ -1,0 +1,9 @@
+title: Các nguyên lý đếm
+budget: 22
+concepts: [sum-rule, product-rule, word, bijective-proof, double-counting]
+figures: [d1-product-tree, d1-sum-rule, d1-licence-plates, d1-function-arrows, d1-subsets-bits, d1-bijection-proof, d1-double-count-matrix]
+sources: [lovasz2003, levin2019, stanley2012, aigner2018, benjamin2003, euler1741, anand1966]
+source: content/D1-discrete-mathematics/01-counting/chapter.yaml
+source_hash: "b4179a69"
+translator: agent
+reviewed_by: ""
