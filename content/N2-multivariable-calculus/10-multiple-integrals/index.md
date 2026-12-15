@@ -2,7 +2,11 @@
 title: Multiple integrals
 ---
 
-A tent stands on a square of ground, and its roof is the graph of a function $f(x, y)$ over the square. How much air is inside? In N1 the area under a graph came from thin rectangles. Here the volume under a graph comes from thin columns: cut the square into small squares, put on each a column whose height is a value of $f$ there, and add the volumes of the columns. @fig:mult-riemann-boxes shows sixteen columns under a curved roof. As the squares get smaller, the sum of the volumes of the columns approaches one number, the integral of $f$ over the square.
+A tent stands on a square of ground, and its roof is the graph of a function $f(x, y)$ over the square. How much air is inside? In N1 the area under a graph came from thin rectangles. Here the volume under a graph comes from thin columns. Cut the square into small squares, put on each a column whose height is a value of $f$ there, and add the volumes of the columns. @fig:mult-riemann-boxes shows sixteen columns under a curved roof. As the squares get smaller, the sum of the volumes of the columns approaches one number, the integral of $f$ over the square.
+
+::: figure fig:mult-riemann-boxes {fig=n2-riemann-boxes width=0.6}
+The lower sum of $f(x, y) = 2.2 - (x^2 + y^2)/4$ on $[0, 2] \times [0, 2]$ for the partition into 16 equal squares. Over each square the column has the smallest value of $f$ on the square as its height, which is the value at the corner farthest from the origin. The columns lie under the graph. Their total volume is $L(f, P) = 5.05$, and the integral is $8.8 - 8/3 \approx 6.133$.
+:::
 
 The definition is a copy of the definition of N1, Chapter 10, with boxes in place of intervals. The new work is in two places. First, a region of the plane such as a disc is not a box, and its edge is curved. To integrate over it we extend the function by 0 to a box, and we must show that the jumps on the edge do no harm. They do none when the edge is small in a precise sense: it has content zero. Second, a definition by sums is no way to compute. Fubini's theorem computes a double integral as two integrals in one variable, one after the other, and then the fundamental theorem of calculus applies to each.
 

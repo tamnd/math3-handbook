@@ -47,11 +47,7 @@ Let $f \colon Q \to \mathbb{R}$ be bounded. For each sub-box $R$ of a partition 
 $$ m_R(f) = \inf \{ f(\mathbf{x}) : \mathbf{x} \in R \} , \qquad M_R(f) = \sup \{ f(\mathbf{x}) : \mathbf{x} \in R \} . $$
 The lower sum and the upper sum of $f$ for $P$ are
 $$ L(f, P) = \sum_R m_R(f) \, v(R) , \qquad U(f, P) = \sum_R M_R(f) \, v(R) , $$ {#eq:mult-sums}
-with one term for each sub-box $R$ of $P$. When $f \ge 0$ and $n = 2$, the term $m_R(f) \, v(R)$ is the volume of a column with base $R$ that lies under the graph of $f$, as in @fig:mult-riemann-boxes. So the lower sum is the volume of a solid of columns under the graph, and the upper sum is the volume of a solid of columns that contains the region under the graph.
-
-::: figure fig:mult-riemann-boxes {fig=n2-riemann-boxes width=0.6}
-The lower sum of $f(x, y) = 2.2 - (x^2 + y^2)/4$ on $[0, 2] \times [0, 2]$ for the partition into 16 equal squares. Over each square the column has the smallest value of $f$ on the square as its height, which is the value at the corner farthest from the origin. The columns lie under the graph. Their total volume is $L(f, P) = 5.05$, and the integral is $8.8 - 8/3 \approx 6.133$.
-:::
+with one term for each sub-box $R$ of $P$. When $f \ge 0$ and $n = 2$, the term $m_R(f) \, v(R)$ is the volume of a column with base $R$ that lies under the graph of $f$, as in @fig:mult-riemann-boxes at the start of this chapter. So the lower sum is the volume of a solid of columns under the graph, and the upper sum is the volume of a solid of columns that contains the region under the graph.
 
 ::: lemma lem:mult-refinement (Refinement)
 Let $f \colon Q \to \mathbb{R}$ be bounded.
