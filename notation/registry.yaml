@@ -2212,3 +2212,20 @@ symbols:
     meaning: the set of the ultrafilters of a Boolean algebra
     concept: ultrafilter
     volume: F2
+  # D2 Combinatorics, Chapter 4
+  - latex: '[.]_{q}'
+    meaning: the q-integer 1 + q + ... + q^(n-1)
+    concept: q-integer
+    volume: D2
+  - latex: '[.]_{q}!'
+    meaning: the q-factorial [1]_q [2]_q ... [n]_q
+    concept: q-factorial
+    volume: D2
+  - latex: '\binom{.}{.}_{q}'
+    meaning: the Gaussian binomial coefficient
+    concept: gaussian-binomial
+    volume: D2
+  - latex: '\binom{.}{., \dots, .}_{q}'
+    meaning: the q-multinomial coefficient
+    concept: q-multinomial
+    volume: D2

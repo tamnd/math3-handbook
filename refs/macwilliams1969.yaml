@@ -1,0 +1,12 @@
+key: macwilliams1969
+type: article
+authors: [Jessie MacWilliams]
+title: "Orthogonal matrices over finite fields"
+journal: The American Mathematical Monthly
+volume: 76
+number: 2
+year: 1969
+pages: 152-164
+doi: 10.2307/2317262
+open: false
+note: Counts the symmetric matrices of each rank over a finite field, and the orthogonal matrices, by recurrences in the size of the matrix.

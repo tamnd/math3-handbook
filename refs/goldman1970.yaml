@@ -1,0 +1,12 @@
+key: goldman1970
+type: article
+authors: [Jay Goldman, Gian-Carlo Rota]
+title: "On the foundations of combinatorial theory IV: finite vector spaces and Eulerian generating functions"
+journal: Studies in Applied Mathematics
+volume: 49
+number: 3
+year: 1970
+pages: 239-258
+doi: 10.1002/sapm1970493239
+open: false
+note: Counts subspaces, flags and linear maps over a finite field, and makes the Gaussian coefficients the basis of a calculus of generating functions in q.

@@ -1,0 +1,12 @@
+key: sylvester1878b
+type: article
+authors: [James Joseph Sylvester]
+title: "Proof of the hitherto undemonstrated fundamental theorem of invariants"
+journal: "The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science"
+volume: 5
+number: 30
+year: 1878
+pages: 178-188
+doi: 10.1080/14786447808639408
+open: false
+note: Proves that the coefficients of the Gaussian polynomials are unimodal, as a step in the count of the invariants of binary forms that Cayley had conjectured.

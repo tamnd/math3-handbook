@@ -1419,3 +1419,58 @@
     vi: [các đồ thị thặng dư]
   home: D3/01-graph-connectivity/06-kcon-directed
   prerequisites: [directed-graph, augmenting-path]
+# D2 Combinatorics, Chapter 4: q-analogues and the Gaussian binomial coefficients
+- id: q-analogue
+  term:
+    en: q-analogue
+    vi: q-tương tự
+  forms:
+    en: [q-analogues]
+    vi: [các q-tương tự]
+  home: D2/04-q-analogues/01-qan-integers
+  prerequisites: [factorial, binomial-coefficient]
+- id: q-integer
+  term:
+    en: q-integer
+    vi: q-số nguyên
+  forms:
+    en: [q-integers]
+    vi: [các q-số nguyên]
+  home: D2/04-q-analogues/01-qan-integers
+  prerequisites: [q-analogue]
+- id: q-factorial
+  term:
+    en: q-factorial
+    vi: q-giai thừa
+  forms:
+    en: [q-factorials]
+    vi: [các q-giai thừa]
+  home: D2/04-q-analogues/01-qan-integers
+  prerequisites: [q-integer, factorial, inversion-of-permutation]
+- id: gaussian-binomial
+  term:
+    en: Gaussian binomial coefficient
+    vi: hệ số nhị thức Gauss
+  forms:
+    en: [Gaussian binomial coefficients, Gaussian binomial, Gaussian binomials, Gaussian coefficient, Gaussian coefficients]
+    vi: [các hệ số nhị thức Gauss, nhị thức Gauss]
+  home: D2/04-q-analogues/02-qan-gaussian-binomial
+  prerequisites: [q-factorial, binomial-coefficient]
+- id: q-binomial-theorem
+  term:
+    en: q-binomial theorem
+    vi: định lý q-nhị thức
+  forms:
+    en: [q-binomial theorems]
+    vi: [các định lý q-nhị thức]
+  home: D2/04-q-analogues/05-qan-binomial-theorem
+  prerequisites: [gaussian-binomial, formal-power-series]
+- id: q-multinomial
+  term:
+    en: q-multinomial coefficient
+    vi: hệ số q-đa thức
+  forms:
+    en: [q-multinomial coefficients, q-multinomial]
+    vi: [các hệ số q-đa thức]
+  home: D2/04-q-analogues/06-qan-chains
+  prerequisites: [gaussian-binomial, multinomial-coefficient]

@@ -1,0 +1,5 @@
+title: "q-analogues and the Gaussian binomial coefficients"
+budget: 28
+concepts: [q-analogue, q-integer, q-factorial, gaussian-binomial, q-binomial-theorem, q-multinomial]
+figures: [d2-qan-opening, d2-qan-q-pascal, d2-qan-coefficients, d2-qan-box-paths, d2-qan-q-vandermonde, d2-qan-fano, d2-qan-rref, d2-qan-chains, d2-qan-dictionary]
+sources: [euler1748, sylvester1878b, macmahon1917, goldman1970, ohara1990, macwilliams1969, andrews1976, stanley2012, kac2002]
