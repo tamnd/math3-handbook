@@ -1,7 +1,7 @@
 ---
 title: Dần tới vô cùng
 source: content/N1-calculus/02-sequences/07-seq-infinity.md
-source_hash: "545c78a3"
+source_hash: "d2f597ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,5 +63,5 @@ Không có quy tắc nào cho $\infty - \infty$ hay $0 \cdot \infty$. Với $a_n
 ::: check chk:seq-infinity
 1. Chứng minh từ định nghĩa rằng $n^2 - 10n \to \infty$.
 2. Cho một ví dụ với $a_n \to \infty$ và $b_n \to \infty$ sao cho $a_n - b_n$ không có giới hạn, hữu hạn hay vô hạn.
-3. Dãy $n \sin(n\pi/2)$ có dần tới vô cùng không? Nó có bị chặn không?
+3. (Dùng $\sin$ và $\pi$ như ở phổ thông; Chương 16 định nghĩa chúng.) Dãy $n \sin(n\pi/2)$ có dần tới vô cùng không? Nó có bị chặn không?
 :::
