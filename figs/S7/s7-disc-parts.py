@@ -1,4 +1,4 @@
-"""S7, Chapter 9, fig:disc-parts. Parts of a circle. (a) A half circle of radius 4 cm: 3.14 x 4 x 4 / 2 = 25.12 square
+"""S7, Chapter 9, fig:disc-parts. Parts of a circle. (a) A semicircle of radius 4 cm: 3.14 x 4 x 4 / 2 = 25.12 square
 centimetres. (b) A quarter circle of radius 6 cm: 3.14 x 6 x 6 / 4 = 28.26. (c) A sector that is one sixth of a
 circle of radius 6 cm, with an angle of 60 degrees: 3.14 x 6 x 6 / 6 = 18.84.
 
@@ -23,14 +23,14 @@ for p, r, k in ((HALF, 4, 2), (QUART, 6, 4), (SIXTH, 6, 6)):
     assert abs(shoelace(p) - math.pi * r * r / k) < 0.05
 
 
-@figure("s7-disc-parts", size=(FULL, 1.35), panels=3, ratios=(8, 6, 6), share=True, alt="(a) A half circle with a radius of 4 cm. (b) A quarter circle with a radius of 6 cm and a square corner. (c) A sector with an angle of 60 degrees and a radius of 6 cm.")
+@figure("s7-disc-parts", size=(FULL, 1.35), panels=3, ratios=(8, 6, 6), share=True, alt="(a) A semicircle with a radius of 4 cm. (b) A quarter circle with a radius of 6 cm and a square corner. (c) A sector with an angle of 60 degrees and a radius of 6 cm.")
 def disc_parts(a, b, c):
     for k in (a, b, c):
         kid(k)
     a.polygon(HALF, fill=LIGHT, width=0.9)
     a.point((0, 0), r=1.4)
     a.text((2, 0), "4 cm", pos="below")
-    a.caption = "a half circle"
+    a.caption = "a semicircle"
     b.polygon(QUART, fill=LIGHT, width=0.9)
     b.right_angle((0, 0), (6, 0), (0, 6), s=6)
     b.text((3, 0), "6 cm", pos="below")

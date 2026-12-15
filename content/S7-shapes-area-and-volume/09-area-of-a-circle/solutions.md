@@ -22,9 +22,9 @@ title: Solutions
 :::
 
 ::: answer chk:disc-parts
-1. The radius is 10 cm. The whole circle is $314\ \text{cm}^2$, and the half circle is $157\ \text{cm}^2$.
+1. The radius is 10 cm. The whole circle is $314\ \text{cm}^2$, and the semicircle is $157\ \text{cm}^2$.
 2. $3.14 \times 10 \times 10 - 3.14 \times 6 \times 6 = 314 - 113.04 = 200.96\ \text{cm}^2$. The short way gives $3.14 \times (100 - 36) = 3.14 \times 64 = 200.96\ \text{cm}^2$.
-3. The rectangle is $6 \times 4 = 24\ \text{m}^2$. The half circle has a diameter of 4 m, so its radius is 2 m. It is $3.14 \times 2 \times 2 \div 2 = 6.28\ \text{m}^2$. The garden is $24 + 6.28 = 30.28\ \text{m}^2$.
+3. The rectangle is $6 \times 4 = 24\ \text{m}^2$. The semicircle has a diameter of 4 m, so its radius is 2 m. It is $3.14 \times 2 \times 2 \div 2 = 6.28\ \text{m}^2$. The garden is $24 + 6.28 = 30.28\ \text{m}^2$.
 4. $90 \div 360 = 1/4$, so it is a quarter of a circle. Its area is $3.14 \times 2 \times 2 \div 4 = 3.14\ \text{cm}^2$.
 :::
 
@@ -35,7 +35,7 @@ title: Solutions
 :::
 
 ::: solution exr:disc-practice
-(a) $3.14 \times 7 \times 7 = 3.14 \times 49 = 153.86\ \text{cm}^2$. (b) The radius is 6 cm: $3.14 \times 36 = 113.04\ \text{cm}^2$. (c) The radius is 10 cm. The whole circle is $314\ \text{cm}^2$, so the half circle is $157\ \text{cm}^2$. (d) The whole circle is $3.14 \times 16 = 50.24\ \text{cm}^2$, so the quarter circle is $50.24 \div 4 = 12.56\ \text{cm}^2$.
+(a) $3.14 \times 7 \times 7 = 3.14 \times 49 = 153.86\ \text{cm}^2$. (b) The radius is 6 cm: $3.14 \times 36 = 113.04\ \text{cm}^2$. (c) The radius is 10 cm. The whole circle is $314\ \text{cm}^2$, so the semicircle is $157\ \text{cm}^2$. (d) The whole circle is $3.14 \times 16 = 50.24\ \text{cm}^2$, so the quarter circle is $50.24 \div 4 = 12.56\ \text{cm}^2$.
 :::
 
 ::: solution exr:disc-table
@@ -55,7 +55,7 @@ The whole circle is $3.14 \times 36 = 113.04\ \text{cm}^2$. (a) $90^\circ$ is a 
 :::
 
 ::: solution exr:disc-parts
-(a) The rectangle is $10 \times 6 = 60\ \text{cm}^2$. The half circle has a radius of 3 cm, so it is $3.14 \times 9 \div 2 = 14.13\ \text{cm}^2$. The shape is $60 + 14.13 = 74.13\ \text{cm}^2$. (b) The square is $64\ \text{cm}^2$ and the hole is $3.14 \times 4 = 12.56\ \text{cm}^2$. The shape is $64 - 12.56 = 51.44\ \text{cm}^2$. (c) The rectangle is $80\ \text{cm}^2$. The half circle has a radius of 5 cm, so it is $3.14 \times 25 \div 2 = 39.25\ \text{cm}^2$. The shape is $80 - 39.25 = 40.75\ \text{cm}^2$.
+(a) The rectangle is $10 \times 6 = 60\ \text{cm}^2$. The semicircle has a radius of 3 cm, so it is $3.14 \times 9 \div 2 = 14.13\ \text{cm}^2$. The shape is $60 + 14.13 = 74.13\ \text{cm}^2$. (b) The square is $64\ \text{cm}^2$ and the hole is $3.14 \times 4 = 12.56\ \text{cm}^2$. The shape is $64 - 12.56 = 51.44\ \text{cm}^2$. (c) The rectangle is $80\ \text{cm}^2$. The semicircle has a radius of 5 cm, so it is $3.14 \times 25 \div 2 = 39.25\ \text{cm}^2$. The shape is $80 - 39.25 = 40.75\ \text{cm}^2$.
 :::
 
 ::: solution exr:disc-pond-path

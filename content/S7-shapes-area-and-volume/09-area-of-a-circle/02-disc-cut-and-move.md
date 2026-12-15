@@ -38,16 +38,16 @@ How high is the shape? Each sector stands from its point to its curved side, so 
 (a) A circle of radius $r$. The top half of its edge is dark, and the bottom half is grey. (b) With more and more sectors, the shape becomes a rectangle with a height of $r$. Its top side is the dark half of the edge and its bottom side is the grey half.
 :::
 
-In Chapter 8 you learned that the circumference is about $2 \times 3.14 \times r$. Half of it is $3.14 \times r$. So the rectangle is $3.14 \times r$ long and $r$ high, and its area is $3.14 \times r \times r$.
+In Chapter 8 you learned that the circumference is $2 \times \pi \times r$. Half of it is $\pi \times r$. So the rectangle is $\pi \times r$ long and $r$ high, and its area is $\pi \times r \times r$. With 3.14 for $\pi$, that is about $3.14 \times r \times r$.
 
 ::: proposition prop:disc-area (The area of a circle)
 The area of a circle with radius $r$ is
-$$\text{area} = 3.14 \times r \times r.$$
-More exactly, the area is the number pi times $r \times r$. The number pi is the same one that gives the circumference, and 3.14 is a value close to it.
+$$\text{area} = \pi \times r \times r.$$
+With 3.14 for $\pi$, the area is about $3.14 \times r \times r$.
 :::
 
 ::: proof (Why it works)
-Cut the circle into many sectors that are the same, and lay them side by side with their points up and down in turn. The pieces keep their area, so the new shape has the area of the circle. Its base is half of the circumference, which is pi times $r$, and its height is almost $r$. The more sectors we cut, the closer the shape comes to a parallelogram with this base and this height. So the area of the circle is as close as we like to base times height, pi times $r$ times $r$ (Chapter 7). The area cannot be bigger or smaller than this, so it is equal to it.
+Cut the circle into many sectors that are the same, and lay them side by side with their points up and down in turn. The pieces keep their area, so the new shape has the area of the circle. Its base is half of the circumference, which is $\pi \times r$, and its height is almost $r$. The more sectors we cut, the closer the shape comes to a parallelogram with this base and this height. So the area of the circle is as close as we like to base times height, $\pi \times r \times r$ (Chapter 7). The area cannot be bigger or smaller than this, so it is equal to it.
 :::
 
 The rule says that a circle covers about 3.14 radius squares, as in @fig:disc-radius-squares (b).

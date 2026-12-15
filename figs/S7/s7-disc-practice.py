@@ -1,5 +1,5 @@
 """S7, Chapter 9, fig:disc-practice, for the exercises. (a) A circle of radius 7 cm: 153.86. (b) A circle with a
-diameter of 12 cm: 113.04. (c) A half circle with a diameter of 20 cm: 157. (d) A quarter circle of radius 4 cm: 12.56.
+diameter of 12 cm: 113.04. (c) A semicircle with a diameter of 20 cm: 157. (d) A quarter circle of radius 4 cm: 12.56.
 All areas in square centimetres, with 3.14.
 
 Method: drawn to the same scale (1 unit = 1 cm). The asserts check the four answers of the exercise.
@@ -16,7 +16,7 @@ from mhb.figlib import FULL, figure  # noqa: E402
 assert close(circ(7), 153.86) and close(circ(6), 113.04) and close(circ(10) / 2, 157) and close(circ(4) / 4, 12.56)
 
 
-@figure("s7-disc-practice", size=(FULL, 1.25), panels=4, ratios=(14, 12, 20, 6), share=True, alt="Four shapes. (a) A circle with a radius of 7 cm. (b) A circle with a diameter of 12 cm. (c) A half circle with a diameter of 20 cm. (d) A quarter circle with a radius of 4 cm.")
+@figure("s7-disc-practice", size=(FULL, 1.25), panels=4, ratios=(14, 12, 20, 6), share=True, alt="Four shapes. (a) A circle with a radius of 7 cm. (b) A circle with a diameter of 12 cm. (c) A semicircle with a diameter of 20 cm. (d) A quarter circle with a radius of 4 cm.")
 def disc_practice(a, b, c, d):
     for k in (a, b, c, d):
         kid(k)

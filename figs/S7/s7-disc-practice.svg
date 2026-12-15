@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.13pt" height="86.6pt" viewBox="0 0 364.13 86.6">
 <!-- figure s7-disc-practice from figs/S7/s7-disc-practice.py, function disc_practice; fig:disc-practice -->
-<metadata id="m3-figure">{"name": "s7-disc-practice", "source": "figs/S7/s7-disc-practice.py", "function": "disc_practice", "labels": ["fig:disc-practice"], "sha256": "0c44949f39cf8b4df4bdd139e5052308abc730d123348f8548b12d3c15ed3f48", "alt": "Four shapes. (a) A circle with a radius of 7 cm. (b) A circle with a diameter of 12 cm. (c) A half circle with a diameter of 20 cm. (d) A quarter circle with a radius of 4 cm."}</metadata>
+<metadata id="m3-figure">{"name": "s7-disc-practice", "source": "figs/S7/s7-disc-practice.py", "function": "disc_practice", "labels": ["fig:disc-practice"], "sha256": "229640810fe8a9fa3ef9e937f551a4580418b8e2e458b73057d8e4951d8bef0d", "alt": "Four shapes. (a) A circle with a radius of 7 cm. (b) A circle with a diameter of 12 cm. (c) A semicircle with a diameter of 20 cm. (d) A quarter circle with a radius of 4 cm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

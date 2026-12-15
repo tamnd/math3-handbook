@@ -1,6 +1,6 @@
 """S7, Chapter 9, fig:disc-composite. Shapes made of rectangles and parts of circles. (a) A sports field: a rectangle
-100 m by 60 m with a half circle of radius 30 m at each end. Area 6000 + 3.14 x 30 x 30 = 8826 square metres. (b) A
-window: a rectangle 60 cm wide and 80 cm high with a half circle of radius 30 cm on top. Area 4800 + 3.14 x 30 x 30 / 2
+100 m by 60 m with a semicircle of radius 30 m at each end. Area 6000 + 3.14 x 30 x 30 = 8826 square metres. (b) A
+window: a rectangle 60 cm wide and 80 cm high with a semicircle of radius 30 cm on top. Area 4800 + 3.14 x 30 x 30 / 2
 = 6213 square centimetres. (c) A square of 8 cm with a quarter circle of radius 8 cm taken away. Area 64 - 50.24 =
 13.76 square centimetres.
 
@@ -31,7 +31,7 @@ assert abs(shoelace(WINDOW) - (4800 + math.pi * 450)) < 3
 assert abs(shoelace(CORNER) - (64 - math.pi * 16)) < 0.1
 
 
-@figure("s7-disc-composite", size=(FULL, 1.45), panels=3, ratios=(2.2, 1, 1), share=False, alt="(a) A sports field: a rectangle 100 m long and 60 m wide with a half circle at each end. (b) A window: a rectangle 60 cm wide and 80 cm high with a half circle on top. (c) A square of 8 cm with a quarter circle cut away from one corner.")
+@figure("s7-disc-composite", size=(FULL, 1.45), panels=3, ratios=(2.2, 1, 1), share=False, alt="(a) A sports field: a rectangle 100 m long and 60 m wide with a semicircle at each end. (b) A window: a rectangle 60 cm wide and 80 cm high with a semicircle on top. (c) A square of 8 cm with a quarter circle cut away from one corner.")
 def disc_composite(a, b, c):
     for k in (a, b, c):
         kid(k)

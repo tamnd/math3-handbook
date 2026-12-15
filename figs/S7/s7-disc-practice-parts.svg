@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.9pt" height="78.68pt" viewBox="0 0 322.9 78.68">
 <!-- figure s7-disc-practice-parts from figs/S7/s7-disc-practice-parts.py, function disc_practice_parts; fig:disc-practice-parts -->
-<metadata id="m3-figure">{"name": "s7-disc-practice-parts", "source": "figs/S7/s7-disc-practice-parts.py", "function": "disc_practice_parts", "labels": ["fig:disc-practice-parts"], "sha256": "1aacb77781ddb80e78841c9100ddc4452bcc1db67a0e934d36ea4f4f4905ca0e", "alt": "Three shapes. (a) A rectangle 10 cm long and 6 cm high with a half circle on its right side. (b) A square of 8 cm with a round hole of radius 2 cm in the middle. (c) A rectangle 10 cm long and 8 cm high with a half circle of diameter 10 cm cut out of its top side."}</metadata>
+<metadata id="m3-figure">{"name": "s7-disc-practice-parts", "source": "figs/S7/s7-disc-practice-parts.py", "function": "disc_practice_parts", "labels": ["fig:disc-practice-parts"], "sha256": "56932d8997dda515dbebae9f84825fb8822d54096e61564cce8cfd1270c49757", "alt": "Three shapes. (a) A rectangle 10 cm long and 6 cm high with a semicircle on its right side. (b) A square of 8 cm with a round hole of radius 2 cm in the middle. (c) A rectangle 10 cm long and 8 cm high with a semicircle of diameter 10 cm cut out of its top side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

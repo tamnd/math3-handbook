@@ -1,6 +1,6 @@
-"""S7, Chapter 9, fig:disc-practice-parts, for the exercises. (a) A rectangle 10 cm by 6 cm with a half circle of
+"""S7, Chapter 9, fig:disc-practice-parts, for the exercises. (a) A rectangle 10 cm by 6 cm with a semicircle of
 diameter 6 cm on its right side: 60 + 14.13 = 74.13. (b) A square of 8 cm with a round hole of radius 2 cm: 64 - 12.56
-= 51.44. (c) A rectangle 10 cm by 8 cm with a half circle of diameter 10 cm cut from its top: 80 - 39.25 = 40.75.
+= 51.44. (c) A rectangle 10 cm by 8 cm with a semicircle of diameter 10 cm cut from its top: 80 - 39.25 = 40.75.
 All in square centimetres, with 3.14.
 
 Method: drawn to the same scale. The asserts check the answers, and compare the polygon areas with pi within a small
@@ -27,7 +27,7 @@ assert close(60 + circ(3) / 2, 74.13) and close(64 - circ(2), 51.44) and close(8
 assert abs(shoelace(A) - (60 + math.pi * 4.5)) < 0.05 and abs(shoelace(C) - (80 - math.pi * 12.5)) < 0.1
 
 
-@figure("s7-disc-practice-parts", size=(FULL, 1.3), panels=3, ratios=(13, 8, 10), share=True, alt="Three shapes. (a) A rectangle 10 cm long and 6 cm high with a half circle on its right side. (b) A square of 8 cm with a round hole of radius 2 cm in the middle. (c) A rectangle 10 cm long and 8 cm high with a half circle of diameter 10 cm cut out of its top side.")
+@figure("s7-disc-practice-parts", size=(FULL, 1.3), panels=3, ratios=(13, 8, 10), share=True, alt="Three shapes. (a) A rectangle 10 cm long and 6 cm high with a semicircle on its right side. (b) A square of 8 cm with a round hole of radius 2 cm in the middle. (c) A rectangle 10 cm long and 8 cm high with a semicircle of diameter 10 cm cut out of its top side.")
 def disc_practice_parts(a, b, c):
     for k in (a, b, c):
         kid(k)

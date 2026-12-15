@@ -55,7 +55,7 @@ The square round the circle is made of 4 radius squares, as in @fig:disc-radius-
 
 For the circle of radius 5 cm, the radius square is $5 \times 5 = 25\ \text{cm}^2$. The count gave about $80\ \text{cm}^2$, and $80 \div 25 = 3.2$. So the circle covers a little more than 3 radius squares. If you draw a bigger circle on the same squares, the count gets closer. A circle with a radius of 10 cm covers 316 squares by the rule of more than half. Its radius square is $100\ \text{cm}^2$, so it covers about $316 \div 100 = 3.16$ radius squares.
 
-In Chapter 8 you found that the circumference is about 3.14 times the diameter. In Section 2 you see that the number here is the same 3.14.
+In Chapter 8 you found that the circumference is $\pi$ times the diameter, and $\pi$ is about 3.14. In Section 2 you see that the number here is the same $\pi$.
 
 ::: check chk:disc-count
 1. A circle on squares of 1 cm covers 45 whole squares. There are 24 cut squares, and 12 of them have more than half inside. Estimate the area of the circle.

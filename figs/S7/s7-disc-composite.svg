@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="396.5pt" height="101.3pt" viewBox="0 0 396.5 101.3">
 <!-- figure s7-disc-composite from figs/S7/s7-disc-composite.py, function disc_composite; fig:disc-composite -->
-<metadata id="m3-figure">{"name": "s7-disc-composite", "source": "figs/S7/s7-disc-composite.py", "function": "disc_composite", "labels": ["fig:disc-composite"], "sha256": "9a031590d9337cf8eb99e65d2b7aae1a06a3fc716b776735381094715262a418", "alt": "(a) A sports field: a rectangle 100 m long and 60 m wide with a half circle at each end. (b) A window: a rectangle 60 cm wide and 80 cm high with a half circle on top. (c) A square of 8 cm with a quarter circle cut away from one corner."}</metadata>
+<metadata id="m3-figure">{"name": "s7-disc-composite", "source": "figs/S7/s7-disc-composite.py", "function": "disc_composite", "labels": ["fig:disc-composite"], "sha256": "6e00ba14224bb0f17e01f9d52c119cf5b4b40ac21a0956cf8b41f18db90a9b92", "alt": "(a) A sports field: a rectangle 100 m long and 60 m wide with a semicircle at each end. (b) A window: a rectangle 60 cm wide and 80 cm high with a semicircle on top. (c) A square of 8 cm with a quarter circle cut away from one corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

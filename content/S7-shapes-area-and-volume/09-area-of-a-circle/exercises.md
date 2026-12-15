@@ -2,14 +2,14 @@
 title: Exercises
 ---
 
-Use 3.14 for pi in all the exercises.
+Use 3.14 for $\pi$ in all the exercises.
 
 ::: exercise exr:disc-practice {level=1}
 Find the area of each shape (a), (b), (c) and (d) in @fig:disc-practice.
 :::
 
 ::: figure fig:disc-practice {fig=s7-disc-practice width=0.75}
-Four shapes. (a) A circle with a radius of 7 cm. (b) A circle with a diameter of 12 cm. (c) A half circle with a diameter of 20 cm. (d) A quarter circle with a radius of 4 cm.
+Four shapes. (a) A circle with a radius of 7 cm. (b) A circle with a diameter of 12 cm. (c) A semicircle with a diameter of 20 cm. (d) A quarter circle with a radius of 4 cm.
 :::
 
 ::: exercise exr:disc-table {level=1}
@@ -33,7 +33,7 @@ Find the area of each shape (a), (b) and (c) in @fig:disc-practice-parts.
 :::
 
 ::: figure fig:disc-practice-parts {fig=s7-disc-practice-parts width=0.85}
-Three shapes made of rectangles, squares and parts of circles. (a) A rectangle 10 cm by 6 cm with a half circle on its short side. (b) A square with sides of 8 cm and a round hole with a radius of 2 cm. (c) A rectangle 10 cm by 8 cm with a half circle cut out of its long side.
+Three shapes made of rectangles, squares and parts of circles. (a) A rectangle 10 cm by 6 cm with a semicircle on its short side. (b) A square with sides of 8 cm and a round hole with a radius of 2 cm. (c) A rectangle 10 cm by 8 cm with a semicircle cut out of its long side.
 :::
 
 ::: exercise exr:disc-pond-path {level=2}
