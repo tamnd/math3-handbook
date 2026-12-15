@@ -942,3 +942,62 @@
   home: N1/09-taylor/05-tay-little-o
   prerequisites: [function-limit]
   mathlib: Asymptotics.IsLittleO
+# N2 Multivariable Calculus, Chapter 1
+- id: euclidean-norm
+  term:
+    en: Euclidean norm
+  forms:
+    en: [Euclidean norms]
+  home: N2/01-rn/02-rn-norm
+  prerequisites: [vector-length, dot-product]
+  mathlib: EuclideanSpace.norm_eq
+- id: euclidean-distance
+  term:
+    en: distance
+  forms:
+    en: [distances, Euclidean distance]
+  home: N2/01-rn/02-rn-norm
+  prerequisites: [euclidean-norm]
+  mathlib: EuclideanSpace.dist_eq
+- id: norm
+  term:
+    en: norm
+  forms:
+    en: [norms]
+  home: N2/01-rn/03-rn-other-norms
+  prerequisites: [euclidean-norm]
+  mathlib: NormedAddCommGroup
+- id: max-norm
+  term:
+    en: max norm
+  forms:
+    en: [maximum norm]
+  home: N2/01-rn/03-rn-other-norms
+  prerequisites: [norm]
+- id: one-norm
+  term:
+    en: 1-norm
+  home: N2/01-rn/03-rn-other-norms
+  prerequisites: [norm]
+- id: equivalent-norms
+  term:
+    en: equivalent norms
+  forms:
+    en: [equivalent]
+  home: N2/01-rn/03-rn-other-norms
+  prerequisites: [norm]
+- id: operator-norm
+  term:
+    en: operator norm
+  forms:
+    en: [operator norms]
+  home: N2/01-rn/04-rn-linear-maps
+  prerequisites: [linear-map, euclidean-norm, supremum]
+  mathlib: ContinuousLinearMap.opNorm
+- id: hyperplane
+  term:
+    en: hyperplane
+  forms:
+    en: [hyperplanes]
+  home: N2/01-rn/05-rn-hyperplanes
+  prerequisites: [plane, normal-vector, dot-product]

@@ -1,0 +1,5 @@
+title: The space $\mathbb{R}^n$
+budget: 22
+concepts: [euclidean-norm, euclidean-distance, norm, max-norm, one-norm, equivalent-norms, operator-norm, hyperplane]
+figures: [n2-unit-balls, n2-vectors-r3, n2-cauchy-schwarz, n2-norm-equivalence, n2-operator-norm, n2-hyperplane-normal, n2-distance-point-plane]
+sources: [spivak1965, rudin1976, lebl2023, steele2004, grassmann1844, cauchy1821, minkowski1896, frechet1906, mathlib2026]

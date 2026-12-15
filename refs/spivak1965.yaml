@@ -1,0 +1,9 @@
+key: spivak1965
+type: book
+authors: [Michael Spivak]
+title: "Calculus on Manifolds: A Modern Approach to Classical Theorems of Advanced Calculus"
+publisher: W. A. Benjamin
+year: 1965
+isbn: 978-0-8053-9021-6
+open: false
+note: A short book on the calculus of several variables. Chapter 1 treats norms, inner products and the topology of R^n, and the last chapters prove the theorem of Stokes with differential forms.

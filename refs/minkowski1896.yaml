@@ -1,0 +1,8 @@
+key: minkowski1896
+type: book
+authors: [Hermann Minkowski]
+title: Geometrie der Zahlen
+publisher: B. G. Teubner, Leipzig
+year: 1896
+open: true
+note: In German. Minkowski studies lattices of points with convex bodies, and finds that each convex body with a centre gives a norm. The first part appeared in 1896 and the complete book in 1910.

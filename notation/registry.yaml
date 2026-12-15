@@ -121,6 +121,8 @@ symbols:
     local:
       - scope: A1/13-svd
         meaning: the spectral norm of a matrix, its largest singular value
+      - scope: N2
+        meaning: the Euclidean norm of a vector of R^n, and the operator norm of a linear map or a matrix
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
@@ -878,6 +880,9 @@ symbols:
     meaning: the uniform norm of a bounded function g on a set D, as \lVert g \rVert_D, the supremum of |g(x)| over x in D
     concept: uniform-norm
     volume: N1
+    local:
+      - scope: N2/01-rn
+        meaning: a norm of a vector of R^n named by its subscript, the max norm with \infty and the 1-norm with 1
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -1021,3 +1026,8 @@ symbols:
     meaning: the standard deviation of a random variable, the square root of its variance
     concept: standard-deviation
     volume: P1
+  # N2 Multivariable Calculus, Chapter 1
+  - latex: 'd(. , .)'
+    meaning: the Euclidean distance between two points of R^n, the norm of their difference
+    concept: euclidean-distance
+    volume: N2
