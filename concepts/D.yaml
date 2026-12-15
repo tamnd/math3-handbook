@@ -213,3 +213,191 @@
     en: [surjection numbers]
   home: D1/05-inclusion-exclusion/04-surjections
   prerequisites: [surjective, inclusion-exclusion]
+# Chapter 9 Graphs
+- id: multigraph
+  term:
+    en: multigraph
+    vi: đa đồ thị
+  forms:
+    en: [multigraphs]
+  home: D1/09-graphs/01-graphs-as-models
+  prerequisites: [set]
+- id: simple-graph
+  term:
+    en: simple graph
+    vi: đồ thị đơn
+  forms:
+    en: [simple graphs, graph, graphs]
+  home: D1/09-graphs/02-simple-graphs
+  prerequisites: [set, subset]
+  mathlib: SimpleGraph
+- id: graph-vertex
+  term:
+    en: vertex
+    vi: đỉnh
+  forms:
+    en: [vertices]
+  home: D1/09-graphs/02-simple-graphs
+  prerequisites: [simple-graph]
+- id: graph-edge
+  term:
+    en: edge
+    vi: cạnh
+  forms:
+    en: [edges]
+  home: D1/09-graphs/02-simple-graphs
+  prerequisites: [simple-graph]
+  mathlib: SimpleGraph.edgeSet
+- id: adjacent-vertices
+  term:
+    en: adjacent
+    vi: kề nhau
+  forms:
+    en: [adjacent vertices]
+  home: D1/09-graphs/02-simple-graphs
+  prerequisites: [graph-edge]
+  mathlib: SimpleGraph.Adj
+- id: neighbourhood
+  term:
+    en: neighbourhood
+    vi: lân cận
+  forms:
+    en: [neighbourhoods]
+  home: D1/09-graphs/02-simple-graphs
+  prerequisites: [adjacent-vertices]
+  mathlib: SimpleGraph.neighborFinset
+- id: vertex-degree
+  term:
+    en: degree
+    vi: bậc
+  forms:
+    en: [degrees]
+  home: D1/09-graphs/02-simple-graphs
+  prerequisites: [neighbourhood, finite-set]
+  mathlib: SimpleGraph.degree
+- id: degree-sequence
+  term:
+    en: degree sequence
+    vi: dãy bậc
+  forms:
+    en: [degree sequences]
+  home: D1/09-graphs/02-simple-graphs
+  prerequisites: [vertex-degree]
+- id: regular-graph
+  term:
+    en: regular graph
+    vi: đồ thị chính quy
+  forms:
+    en: [regular, regular graphs]
+  home: D1/09-graphs/02-simple-graphs
+  prerequisites: [vertex-degree]
+  mathlib: SimpleGraph.IsRegularOfDegree
+- id: complete-graph
+  term:
+    en: complete graph
+    vi: đồ thị đầy đủ
+  forms:
+    en: [complete graphs]
+  home: D1/09-graphs/04-special-graphs
+  prerequisites: [simple-graph]
+  mathlib: SimpleGraph.completeGraph
+- id: path-graph
+  term:
+    en: path graph
+    vi: đồ thị đường đi
+  forms:
+    en: [path]
+  home: D1/09-graphs/04-special-graphs
+  prerequisites: [simple-graph]
+  mathlib: SimpleGraph.pathGraph
+- id: cycle-graph
+  term:
+    en: cycle graph
+    vi: đồ thị chu trình
+  forms:
+    en: [cycle]
+  home: D1/09-graphs/04-special-graphs
+  prerequisites: [path-graph]
+  mathlib: SimpleGraph.cycleGraph
+- id: bipartite-graph
+  term:
+    en: bipartite graph
+    vi: đồ thị hai phía
+  forms:
+    en: [bipartite, bipartite graphs]
+  home: D1/09-graphs/04-special-graphs
+  prerequisites: [simple-graph]
+- id: complete-bipartite-graph
+  term:
+    en: complete bipartite graph
+    vi: đồ thị hai phía đầy đủ
+  forms:
+    en: [complete bipartite graphs]
+  home: D1/09-graphs/04-special-graphs
+  prerequisites: [bipartite-graph]
+  mathlib: completeBipartiteGraph
+- id: hypercube-graph
+  term:
+    en: hypercube
+    vi: đồ thị siêu lập phương
+  forms:
+    en: [hypercubes]
+  home: D1/09-graphs/04-special-graphs
+  prerequisites: [simple-graph, word]
+- id: petersen-graph
+  term:
+    en: Petersen graph
+    vi: đồ thị Petersen
+  home: D1/09-graphs/04-special-graphs
+  prerequisites: [simple-graph, subset]
+- id: subgraph
+  term:
+    en: subgraph
+    vi: đồ thị con
+  forms:
+    en: [subgraphs]
+  home: D1/09-graphs/05-subgraphs-complements
+  prerequisites: [simple-graph, subset]
+  mathlib: SimpleGraph.Subgraph
+- id: induced-subgraph
+  term:
+    en: induced subgraph
+    vi: đồ thị con cảm sinh
+  forms:
+    en: [induced, induced subgraphs]
+  home: D1/09-graphs/05-subgraphs-complements
+  prerequisites: [subgraph]
+  mathlib: SimpleGraph.induce
+- id: complement-graph
+  term:
+    en: complement of a graph
+    vi: đồ thị bù
+  forms:
+    en: [complement]
+  home: D1/09-graphs/05-subgraphs-complements
+  prerequisites: [simple-graph]
+- id: graph-isomorphism
+  term:
+    en: graph isomorphism
+    vi: đẳng cấu đồ thị
+  forms:
+    en: [isomorphism, isomorphic, isomorphisms]
+  home: D1/09-graphs/06-isomorphism
+  prerequisites: [simple-graph, bijective]
+  mathlib: SimpleGraph.Iso
+- id: graph-invariant
+  term:
+    en: graph invariant
+    vi: bất biến đồ thị
+  forms:
+    en: [invariant, invariants]
+  home: D1/09-graphs/06-isomorphism
+  prerequisites: [graph-isomorphism]
+- id: adjacency-list
+  term:
+    en: adjacency list
+    vi: danh sách kề
+  forms:
+    en: [adjacency lists]
+  home: D1/09-graphs/07-adjacency
+  prerequisites: [neighbourhood]

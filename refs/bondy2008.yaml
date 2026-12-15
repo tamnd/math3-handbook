@@ -1,0 +1,11 @@
+key: bondy2008
+type: book
+authors: [J. A. Bondy, U. S. R. Murty]
+title: Graph Theory
+publisher: Springer
+series: Graduate Texts in Mathematics 244
+year: 2008
+isbn: 978-1-84628-969-9
+doi: 10.1007/978-1-84628-970-5
+open: false
+note: A graduate text with many figures and exercises. Chapter 1 covers graphs, subgraphs, isomorphism and degrees.

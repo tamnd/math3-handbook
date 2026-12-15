@@ -1,0 +1,11 @@
+key: havel1955
+type: article
+authors: [Václav Havel]
+title: Poznámka o existenci konečných grafů
+journal: Časopis pro pěstování matematiky
+volume: 80
+year: 1955
+pages: 477-480
+doi: 10.21136/CPM.1955.108220
+open: true
+note: In Czech, "A remark on the existence of finite graphs". The test of a list of degrees by the removal of one vertex.

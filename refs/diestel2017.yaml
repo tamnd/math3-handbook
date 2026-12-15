@@ -1,0 +1,12 @@
+key: diestel2017
+type: book
+authors: [Reinhard Diestel]
+title: Graph Theory
+edition: 5
+publisher: Springer
+series: Graduate Texts in Mathematics 173
+year: 2017
+isbn: 978-3-662-53621-6
+doi: 10.1007/978-3-662-53622-3
+open: false
+note: A graduate text. Chapter 1, "The basics", defines graphs, subgraphs, degrees, paths and trees in a few dense pages.

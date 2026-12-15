@@ -1,0 +1,10 @@
+key: west2001
+type: book
+authors: [Douglas B. West]
+title: Introduction to Graph Theory
+edition: 2
+publisher: Prentice Hall
+year: 2001
+isbn: 0-13-014400-2
+open: false
+note: The standard first course in graph theory. Chapter 1 covers graphs, degrees, the Havel-Hakimi test and isomorphism, with many exercises.

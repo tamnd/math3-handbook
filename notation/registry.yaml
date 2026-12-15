@@ -183,6 +183,9 @@ symbols:
     meaning: the elementary matrix that swaps rows i and j
     concept: elementary-matrix
     volume: A1
+    local:
+      - meaning: the path graph with n vertices, as P_n
+        scope: D1
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -218,6 +221,9 @@ symbols:
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
     volume: A1
+    local:
+      - meaning: the neighbourhood of a vertex v, the set of its neighbours
+        scope: D1
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -266,6 +272,9 @@ symbols:
     meaning: the cofactor (-1)^{i+j} M_{ij} of a square matrix
     concept: cofactor
     volume: A1
+    local:
+      - meaning: the cycle graph with n vertices, as C_n
+        scope: D1
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -286,6 +295,9 @@ symbols:
     meaning: two vector spaces are isomorphic
     concept: isomorphism
     volume: A1
+    local:
+      - meaning: two graphs are isomorphic
+        scope: D1
   - latex: 'p_{.}(.)'
     meaning: the characteristic polynomial \det(\lambda I - A) of a square matrix A
     concept: characteristic-polynomial
@@ -453,6 +465,9 @@ symbols:
     meaning: the conjugate of a complex number, as \overline{z}
     concept: complex-conjugate
     volume: S23
+    local:
+      - meaning: the complement of a graph G, as \overline{G}
+        scope: D1
   - latex: '\lvert . \rvert'
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus
@@ -994,6 +1009,39 @@ symbols:
   - latex: '\operatorname{Sur}(., .)'
     meaning: the number of surjections from an n-set onto a k-set, as \operatorname{Sur}(n, k)
     concept: surjection-count
+    volume: D1
+  # D1 Discrete Mathematics, Chapter 9
+  - latex: 'K_{.,.}'
+    meaning: the complete bipartite graph with sides of p and q vertices, as K_{p,q}
+    concept: complete-bipartite-graph
+    volume: D1
+  - latex: 'K_{.}'
+    meaning: the complete graph on n vertices, as K_n
+    concept: complete-graph
+    volume: D1
+  - latex: 'Q_{.}'
+    meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
+    concept: hypercube-graph
+    volume: D1
+  - latex: 'V(.)'
+    meaning: the vertex set of a graph G
+    concept: graph-vertex
+    volume: D1
+  - latex: 'E(.)'
+    meaning: the edge set of a graph G
+    concept: graph-edge
+    volume: D1
+  - latex: '\delta(.)'
+    meaning: the smallest degree of a vertex of a graph G
+    concept: vertex-degree
+    volume: D1
+  - latex: '\Delta(.)'
+    meaning: the largest degree of a vertex of a graph G
+    concept: vertex-degree
+    volume: D1
+  - latex: 'G[.]'
+    meaning: the subgraph of G induced by a set S of vertices, as G[S]
+    concept: induced-subgraph
     volume: D1
   # N1 Calculus, Chapter 13
   - latex: '\operatorname{fl}(.)'
