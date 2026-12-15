@@ -1,0 +1,24 @@
+code: S4
+title: Các số lớn
+slug: big-numbers
+level: elementary
+grades: [3, 4]
+budget: 200
+prerequisites: [S3]
+lean_lib: S4
+chapters:
+  - 01-thousand-and-million
+  - 02-reading-big-numbers
+  - 03-rounding-big-numbers
+  - 04-multiply-by-ten
+  - 05-long-multiplication
+  - 06-long-division
+  - 07-which-comes-first
+  - 08-factors-and-multiples
+  - 09-prime-numbers
+  - 10-kilograms-litres-kilometres
+  - 11-estimate-then-compute
+source: content/S4-big-numbers/volume.yaml
+source_hash: "a01fb893"
+translator: agent
+reviewed_by: ""
