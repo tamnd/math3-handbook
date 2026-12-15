@@ -1,0 +1,5 @@
+title: Finitely generated abelian groups
+budget: 30
+concepts: [finitely-generated-group, torsion-subgroup, free-abelian-group, abelian-rank, integer-smith-form, abelian-invariant-factors, abelian-elementary-divisors, group-exponent]
+figures: [a3-fab-opening, a3-fab-lattice-bases, a3-fab-smith-steps, a3-fab-torus, a3-fab-two-forms, a3-fab-partitions, a3-fab-count-orders, a3-fab-units, a3-fab-crt-grid]
+sources: [gauss1801, smith1861, frobenius1879, frobeniusstickelberger1879, dummitfoote2004, rotman1995]

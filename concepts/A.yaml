@@ -2436,6 +2436,75 @@
     en: [hyperoctahedral groups, group of signed permutations]
   home: A3/07-products/06-sdp-wreath
   prerequisites: [wreath-product]
+- id: finitely-generated-group
+  term:
+    en: finitely generated
+    vi: hữu hạn sinh
+  forms:
+    en: [finitely generated group, finitely generated abelian group, finitely generated abelian groups]
+  home: A3/08-abelian-groups/01-fab-additive
+  prerequisites: [abelian-group, subgroup-generated]
+  mathlib: AddGroup.FG
+- id: torsion-subgroup
+  term:
+    en: torsion subgroup
+    vi: nhóm con xoắn
+  forms:
+    en: [torsion subgroups, torsion element, torsion elements, torsion-free]
+  home: A3/08-abelian-groups/01-fab-additive
+  prerequisites: [abelian-group, order-of-element]
+  mathlib: CommGroup.torsion
+- id: free-abelian-group
+  term:
+    en: free abelian group
+    vi: nhóm abel tự do
+  forms:
+    en: [free abelian groups, basis of a free abelian group]
+  home: A3/08-abelian-groups/02-fab-free
+  prerequisites: [abelian-group, basis]
+  mathlib: FreeAbelianGroup
+- id: abelian-rank
+  term:
+    en: rank
+    vi: hạng
+  forms:
+    en: [rank of a free abelian group, rank of an abelian group]
+  home: A3/08-abelian-groups/02-fab-free
+  prerequisites: [free-abelian-group]
+  mathlib: Module.finrank
+- id: integer-smith-form
+  term:
+    en: Smith form
+    vi: dạng Smith
+  forms:
+    en: [Smith form over the integers, Smith normal form of an integer matrix]
+  home: A3/08-abelian-groups/03-fab-smith
+  prerequisites: [elementary-matrix, determinant, greatest-common-divisor]
+- id: abelian-invariant-factors
+  term:
+    en: invariant factors
+    vi: các nhân tử bất biến
+  forms:
+    en: [invariant factor, invariant factors of an abelian group]
+  home: A3/08-abelian-groups/04-fab-structure
+  prerequisites: [integer-smith-form, quotient-group, cyclic-group]
+- id: abelian-elementary-divisors
+  term:
+    en: elementary divisors
+    vi: các ước sơ cấp
+  forms:
+    en: [elementary divisor, elementary divisors of an abelian group]
+  home: A3/08-abelian-groups/05-fab-elementary-divisors
+  prerequisites: [abelian-invariant-factors, chinese-remainder-theorem]
+- id: group-exponent
+  term:
+    en: exponent
+    vi: số mũ của nhóm
+  forms:
+    en: [exponent of a group]
+  home: A3/08-abelian-groups/06-fab-applications
+  prerequisites: [order-of-element, abelian-group]
+  mathlib: Monoid.exponent
 - id: module-of-operator
   term:
     en: module of the operator
