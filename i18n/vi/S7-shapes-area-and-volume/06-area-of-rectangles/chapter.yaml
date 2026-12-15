@@ -1,0 +1,9 @@
+title: "Bao nhiêu ô vuông phủ kín nó? Diện tích hình chữ nhật"
+budget: 19
+concepts: [square-metre, hectare, square-kilometre, composite-shape]
+figures: [s7-arect-opening, s7-arect-decimal, s7-arect-fraction, s7-arect-square-metre, s7-arect-hectare, s7-arect-ladder, s7-arect-missing, s7-arect-area-24, s7-arect-composite, s7-arect-missing-lengths, s7-arect-frame, s7-arect-plan, s7-arect-same-perimeter, s7-arect-square-wins, s7-arect-game, s7-arect-practice]
+sources: [shen1999, heath1921v1, alder2002, joyce1996, clements2014, vandewalle2019]
+source: content/S7-shapes-area-and-volume/06-area-of-rectangles/chapter.yaml
+source_hash: "3dd4ee04"
+translator: agent
+reviewed_by: ""
