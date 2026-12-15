@@ -1,0 +1,11 @@
+key: trefethen2019
+type: book
+authors: [Lloyd N. Trefethen]
+title: Approximation Theory and Approximation Practice
+edition: Extended
+publisher: SIAM
+year: 2019
+isbn: 978-1-611975-93-2
+doi: 10.1137/1.9781611975949
+open: false
+note: Polynomial approximation and fast quadrature rules.

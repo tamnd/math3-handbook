@@ -782,3 +782,50 @@
     en: [antiderivatives]
   home: N1/11-fundamental-theorem-calculus/03-ftc-second
   prerequisites: [derivative]
+# N1 Calculus, Chapter 13
+- id: floating-point-number
+  term:
+    en: floating point number
+  forms:
+    en: [floating point numbers]
+  home: N1/13-numerical/01-num-floating
+  prerequisites: [real-number]
+- id: order-of-convergence
+  term:
+    en: order of convergence
+  forms:
+    en: [linear convergence, quadratic convergence]
+  home: N1/13-numerical/02-num-bisection
+  prerequisites: [limit-of-sequence]
+- id: contraction
+  term:
+    en: contraction
+  forms:
+    en: [contractions]
+  home: N1/13-numerical/03-num-fixed-point
+  prerequisites: [fixed-point, interval]
+- id: newton-method
+  term:
+    en: Newton's method
+  home: N1/13-numerical/04-num-newton
+  prerequisites: [limit-of-sequence, bisection-method]
+- id: trapezoidal-rule
+  term:
+    en: trapezoidal rule
+  home: N1/13-numerical/05-num-quadrature
+  prerequisites: [function, interval]
+- id: simpson-rule
+  term:
+    en: Simpson's rule
+  home: N1/13-numerical/05-num-quadrature
+  prerequisites: [trapezoidal-rule]
+- id: richardson-extrapolation
+  term:
+    en: Richardson extrapolation
+  home: N1/13-numerical/06-num-richardson
+  prerequisites: [limit-of-sequence]
+- id: romberg-method
+  term:
+    en: Romberg's method
+  home: N1/13-numerical/06-num-richardson
+  prerequisites: [richardson-extrapolation, trapezoidal-rule]

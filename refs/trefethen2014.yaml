@@ -1,0 +1,12 @@
+key: trefethen2014
+type: article
+authors: [Lloyd N. Trefethen, J. A. C. Weideman]
+title: "The exponentially convergent trapezoidal rule"
+journal: SIAM Review
+volume: 56
+number: 3
+year: 2014
+pages: 385-458
+doi: 10.1137/130932132
+open: false
+note: The fast convergence of the trapezoidal rule for smooth periodic functions.

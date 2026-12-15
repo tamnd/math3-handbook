@@ -1,0 +1,11 @@
+key: ortega2000
+type: book
+authors: [J. M. Ortega, W. C. Rheinboldt]
+title: Iterative Solution of Nonlinear Equations in Several Variables
+publisher: SIAM
+series: Classics in Applied Mathematics
+year: 2000
+isbn: 978-0-89871-461-6
+doi: 10.1137/1.9780898719468
+open: false
+note: Newton's method in several variables, with the Kantorovich theorem.

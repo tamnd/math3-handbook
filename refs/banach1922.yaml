@@ -1,0 +1,11 @@
+key: banach1922
+type: article
+authors: [Stefan Banach]
+title: "Sur les opérations dans les ensembles abstraits et leur application aux équations intégrales"
+journal: Fundamenta Mathematicae
+volume: 3
+year: 1922
+pages: 133-181
+doi: 10.4064/fm-3-1-133-181
+open: true
+note: Defines complete normed spaces and proves the contraction mapping theorem.

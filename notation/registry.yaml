@@ -332,6 +332,9 @@ symbols:
     meaning: the Rayleigh quotient of a symmetric matrix at a nonzero vector
     concept: rayleigh-quotient
     volume: A1
+    local:
+      - meaning: the entry R(k, j) in row k and column j of the Romberg table
+        scope: N1/13-numerical
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -939,3 +942,16 @@ symbols:
     meaning: the falling factorial n (n-1) ... (n-k+1), with k factors
     concept: falling-factorial
     volume: D1
+  # N1 Calculus, Chapter 13
+  - latex: '\operatorname{fl}(.)'
+    meaning: the floating point number nearest to a real number x
+    concept: floating-point-number
+    volume: N1
+  - latex: 'T_{.}(.)'
+    meaning: the trapezoidal rule with n panels for the integral of f, as T_n(f)
+    concept: trapezoidal-rule
+    volume: N1
+  - latex: 'S_{.}(.)'
+    meaning: Simpson's rule with n panels for the integral of f, n even, as S_n(f)
+    concept: simpson-rule
+    volume: N1

@@ -1,0 +1,5 @@
+title: Numerical methods
+budget: 24
+concepts: [floating-point-number, order-of-convergence, contraction, newton-method, trapezoidal-rule, simpson-rule, richardson-extrapolation, romberg-method]
+figures: [n1-newton-error-log, n1-float-difference, n1-cobweb, n1-newton-tangents, n1-newton-failures, n1-trapezoid, n1-simpson-parabolas, n1-quadrature-errors, n1-romberg-table]
+sources: [suli2003, trefethen2019, higham2002, goldberg1991, ypma1995, banach1922, richardson1911, richardson1927, ortega2000, trefethen2014, oconnor2005s, oconnor2013r]
