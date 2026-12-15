@@ -75,7 +75,7 @@ In a triangle $ABC$, $\angle A = 70^\circ$ and $\angle B = 50^\circ$. The bisect
 :::
 
 ::: pitfall pit:pll-circular (A circle of proofs)
-Here is a "proof" of the angle sum. "By the exterior angle theorem, $\angle ACD = \angle A + \angle B$. Add $\angle ACB$ to both sides: $180^\circ = \angle A + \angle B + \angle ACB$." Each step is correct, but the exterior angle theorem was proved from the angle sum in @cor:pll-exterior-angle. So the proof uses what it must prove. It is a proof only if the exterior angle theorem has a proof of its own, such as the one in @fig:pll-exterior-angle. When you cite a theorem, check that its proof did not use the statement that you are proving.
+Here is a "proof" of the angle sum. "By the exterior angle theorem, $\angle ACD = \angle A + \angle B$. Add $\angle ACB$ to both sides: $180^\circ = \angle A + \angle B + \angle ACB$." Each step is correct, but the exterior angle theorem was proved from the angle sum in @cor:pll-exterior-angle. So the proof uses what it must prove, the error of @pit:prf-circular. It is a proof only if the exterior angle theorem has a proof of its own, such as the one in @fig:pll-exterior-angle. When you cite a theorem, check that its proof did not use the statement that you are proving.
 :::
 
 ::: remark rem:pll-sum-and-axiom (The angle sum and Axiom 6)
