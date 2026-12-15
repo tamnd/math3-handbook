@@ -1441,6 +1441,166 @@
   home: S9/11-inverse-proportion/02-constant-product
   prerequisites: [proportional-relationship]
 
+# S10 Integers and Rational Numbers
+# Chapter 1
+- id: negative-number
+  term:
+    en: negative number
+    vi: số âm
+  forms:
+    en: [negative numbers]
+  home: S10/01-below-zero/01-colder-than-zero
+  prerequisites: [number-line]
+- id: positive-number
+  term:
+    en: positive number
+    vi: số dương
+  forms:
+    en: [positive numbers]
+  home: S10/01-below-zero/01-colder-than-zero
+  prerequisites: [number-line]
+- id: integer-on-number-line
+  term:
+    en: integer
+    vi: số nguyên
+  forms:
+    en: [integers]
+  home: S10/01-below-zero/02-the-line-both-ways
+  prerequisites: [negative-number, positive-number]
+  mathlib: Int
+# Chapter 2
+- id: opposite-number
+  term:
+    en: opposite
+    vi: số đối
+  forms:
+    en: [opposites, opposite number, opposite numbers]
+  home: S10/02-opposites-absolute-value/01-opposites
+  prerequisites: [integer-on-number-line]
+  mathlib: Neg.neg
+- id: absolute-value-as-distance
+  term:
+    en: absolute value
+    vi: giá trị tuyệt đối
+  forms:
+    en: [absolute values]
+  home: S10/02-opposites-absolute-value/02-absolute-value
+  prerequisites: [opposite-number]
+  mathlib: abs
+# Chapter 3
+- id: zero-pair
+  term:
+    en: zero pair
+    vi: cặp triệt tiêu
+  forms:
+    en: [zero pairs]
+  home: S10/03-adding/02-zero-pairs
+  prerequisites: [opposite-number]
+# Chapter 4
+- id: distance-between-numbers
+  term:
+    en: distance between two numbers
+    vi: khoảng cách giữa hai số
+  forms:
+    en: [distance between]
+  home: S10/04-subtracting/04-distance-between-numbers
+  prerequisites: [absolute-value-as-distance]
+# Chapter 7
+- id: factor-tree
+  term:
+    en: factor tree
+    vi: cây thừa số
+  forms:
+    en: [factor trees]
+  home: S10/07-primes/02-factor-trees
+  prerequisites: []
+- id: factorization-into-primes
+  term:
+    en: prime factorization
+    vi: phân tích ra thừa số nguyên tố
+  forms:
+    en: [prime factorizations]
+  home: S10/07-primes/02-factor-trees
+  prerequisites: [factor-tree]
+  mathlib: Nat.primeFactorsList
+# Chapter 8
+- id: gcd-of-numbers
+  term:
+    en: greatest common divisor
+    vi: ước chung lớn nhất
+  forms:
+    en: [greatest common divisors]
+  home: S10/08-gcd-lcm/01-common-divisors
+  prerequisites: [factorization-into-primes]
+  mathlib: Nat.gcd
+- id: coprime-numbers
+  term:
+    en: coprime
+    vi: nguyên tố cùng nhau
+  home: S10/08-gcd-lcm/01-common-divisors
+  prerequisites: [gcd-of-numbers]
+  mathlib: Nat.Coprime
+- id: lcm-of-numbers
+  term:
+    en: least common multiple
+    vi: bội chung nhỏ nhất
+  forms:
+    en: [least common multiples]
+  home: S10/08-gcd-lcm/02-common-multiples
+  prerequisites: [factorization-into-primes]
+  mathlib: Nat.lcm
+# Chapter 9
+- id: rational-number-on-line
+  term:
+    en: rational number
+    vi: số hữu tỉ
+  forms:
+    en: [rational numbers]
+  home: S10/09-rational-numbers/02-rational-numbers
+  prerequisites: [integer-on-number-line]
+  mathlib: Rat
+# Chapter 10
+- id: power-of-number
+  term:
+    en: power
+    vi: lũy thừa
+  forms:
+    en: [powers]
+  home: S10/10-powers-order/01-powers
+  prerequisites: [integer-on-number-line]
+  mathlib: Monoid.npow
+- id: exponent-of-power
+  term:
+    en: exponent
+    vi: số mũ
+  forms:
+    en: [exponents]
+  home: S10/10-powers-order/01-powers
+  prerequisites: [power-of-number]
+- id: base-of-power
+  term:
+    en: base
+    vi: cơ số
+  forms:
+    en: [bases]
+  home: S10/10-powers-order/01-powers
+  prerequisites: [power-of-number]
+# Chapter 11
+- id: coordinate-plane
+  term:
+    en: coordinate plane
+    vi: mặt phẳng tọa độ
+  home: S10/11-coordinate-plane/01-the-full-plane
+  prerequisites: [integer-on-number-line]
+- id: quadrant
+  term:
+    en: quadrant
+    vi: góc phần tư
+  forms:
+    en: [quadrants]
+  home: S10/11-coordinate-plane/02-quadrants
+  prerequisites: [coordinate-plane]
+
 # S11 Expressions and Equations
 - id: variable
   term:

@@ -1,0 +1,20 @@
+code: S10
+title: Integers and Rational Numbers
+slug: integers-and-rational-numbers
+level: middle
+grades: [6, 7]
+budget: 240
+prerequisites: [S8]
+lean_lib: S10
+chapters:
+  - 01-below-zero
+  - 02-opposites-absolute-value
+  - 03-adding
+  - 04-subtracting
+  - 05-multiplying
+  - 06-dividing
+  - 07-primes
+  - 08-gcd-lcm
+  - 09-rational-numbers
+  - 10-powers-order
+  - 11-coordinate-plane

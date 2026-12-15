@@ -54,6 +54,11 @@ symbols:
     meaning: percent, a ratio to 100, as in 15 % for 15 out of every 100
     concept: percent
     volume: S9
+  # S10 Integers and Rational Numbers
+  - latex: '-.'
+    meaning: the opposite of a number a, the number at the same distance from 0 on the other side, as -5 for 5 and -(-5) = 5
+    concept: opposite-number
+    volume: S10
   # S11 Expressions and Equations
   - latex: \cdot
     macro: \cdot
@@ -244,6 +249,9 @@ symbols:
     meaning: the field of the rational numbers
     concept: field
     volume: A1
+    local:
+      - meaning: the set of the rational numbers, the numbers a/b with integers a and b and b not 0
+        scope: S10
   - latex: '\dim .'
     meaning: the dimension of a vector space, the number of vectors in a basis
     concept: dimension
@@ -480,6 +488,8 @@ symbols:
         scope: F1
       - meaning: the number of elements of a finite set, as |A|; for a real number it is the absolute value
         scope: D1
+      - meaning: the absolute value of a number, its distance from 0 on the number line, as |-5| = 5
+        scope: S10
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
     concept: principal-argument
