@@ -1,0 +1,4 @@
+# The labels of figs/N2/n2-divergence-source.py in Vietnamese.
+'(a)~$(x, y, 0)$, div $2$': '(a)~$(x, y, 0)$, div $2$'
+'(b)~$(-x, -y, 0)$, div $-2$': '(b)~$(-x, -y, 0)$, div $-2$'
+'(c)~$(-y, x, 0)$, div $0$': '(c)~$(-y, x, 0)$, div $0$'

@@ -1979,20 +1979,25 @@
 - id: curl
   term:
     en: curl
+    vi: rot
   forms:
     en: [curls]
+    vi: [các rot]
   home: N2/15-stokes-gauss/01-sg-curl-div
   prerequisites: [scalar-curl, partial-derivative, cross-product]
 - id: nabla-operator
   term:
     en: nabla operator
+    vi: toán tử nabla
   forms:
     en: [nabla]
+    vi: [nabla]
   home: N2/15-stokes-gauss/01-sg-curl-div
   prerequisites: [partial-derivative, gradient]
 - id: stokes-theorem
   term:
     en: Stokes's theorem
+    vi: định lý Stokes
   forms:
     en: [theorem of Stokes, Stokes theorem]
   home: N2/15-stokes-gauss/02-sg-stokes-patch
@@ -2000,42 +2005,52 @@
 - id: induced-orientation
   term:
     en: induced orientation
+    vi: định hướng cảm sinh
   home: N2/15-stokes-gauss/03-sg-stokes-surface
   prerequisites: [surface-orientation, cross-product]
 - id: elementary-solid
   term:
     en: elementary solid
+    vi: khối sơ cấp
   forms:
     en: [elementary solids]
+    vi: [các khối sơ cấp]
   home: N2/15-stokes-gauss/04-sg-gauss-box
   prerequisites: [elementary-region, regular-surface-patch]
 - id: divergence-theorem
   term:
     en: divergence theorem
+    vi: định lý divergence
   forms:
     en: [Gauss's theorem, theorem of Gauss]
+    vi: [định lý Gauss]
   home: N2/15-stokes-gauss/05-sg-general
   prerequisites: [divergence, flux-integral, multiple-integral, iterated-integral]
 - id: gauss-law
   term:
     en: Gauss's law
+    vi: định luật Gauss
   home: N2/15-stokes-gauss/06-sg-applications
   prerequisites: [divergence-theorem]
 - id: continuity-equation
   term:
     en: continuity equation
+    vi: phương trình liên tục
   home: N2/15-stokes-gauss/06-sg-applications
   prerequisites: [divergence-theorem]
 - id: heat-equation
   term:
     en: heat equation
+    vi: phương trình truyền nhiệt
   home: N2/15-stokes-gauss/06-sg-applications
   prerequisites: [divergence-theorem, laplacian]
 - id: vector-potential
   term:
     en: vector potential
+    vi: thế vectơ
   forms:
     en: [vector potentials]
+    vi: [các thế vectơ]
   home: N2/15-stokes-gauss/07-sg-identities
   prerequisites: [curl, divergence]
 # N2 Multivariable Calculus, Chapter 16
