@@ -130,15 +130,15 @@ reviewed_by: ""
 :::
 
 ::: solution exr:yeq-sign-error
-Từ $4x - 2y = 6$ ta được $-2y = -4x + 6$. Bây giờ chia mọi số hạng cho $-2$: $y = 2x - 3$. Mai đã chia $-4x$ cho $-2$ đúng, nhưng bạn ấy không đổi dấu của 6. Kiểm tra với $x = 0$: khi đó $y = -3$, và $4 \times 0 - 2 \times (-3) = 6$.
+Từ $4x - 2y = 6$ ta được $-2y = -4x + 6$. Bây giờ chia mọi hạng tử cho $-2$: $y = 2x - 3$. Mai đã chia $-4x$ cho $-2$ đúng, nhưng bạn ấy không đổi dấu của 6. Kiểm tra với $x = 0$: khi đó $y = -3$, và $4 \times 0 - 2 \times (-3) = 6$.
 :::
 
 ::: hint exr:yeq-intercept-form
-Tìm hệ số góc từ $(a, 0)$ đến $(0, b)$, viết phương trình ở dạng hệ số góc và tung độ gốc, rồi chia mọi số hạng cho $b$.
+Tìm hệ số góc từ $(a, 0)$ đến $(0, b)$, viết phương trình ở dạng hệ số góc và tung độ gốc, rồi chia mọi hạng tử cho $b$.
 :::
 
 ::: solution exr:yeq-intercept-form
-Đường thẳng đi qua $(a, 0)$ và $(0, b)$. Vì $a \neq 0$, hai điểm này khác nhau, và đường thẳng không thẳng đứng. Hệ số góc của nó là $\frac{b - 0}{0 - a} = -\tfrac{b}{a}$, và tung độ gốc của nó là $b$. Vậy phương trình của nó là $y = -\tfrac{b}{a}x + b$. Chia mọi số hạng cho $b$, vốn khác 0: $\tfrac{y}{b} = -\tfrac{x}{a} + 1$. Cộng $\tfrac{x}{a}$ vào hai vế: $\tfrac{x}{a} + \tfrac{y}{b} = 1$.
+Đường thẳng đi qua $(a, 0)$ và $(0, b)$. Vì $a \neq 0$, hai điểm này khác nhau, và đường thẳng không thẳng đứng. Hệ số góc của nó là $\frac{b - 0}{0 - a} = -\tfrac{b}{a}$, và tung độ gốc của nó là $b$. Vậy phương trình của nó là $y = -\tfrac{b}{a}x + b$. Chia mọi hạng tử cho $b$, vốn khác 0: $\tfrac{y}{b} = -\tfrac{x}{a} + 1$. Cộng $\tfrac{x}{a}$ vào hai vế: $\tfrac{x}{a} + \tfrac{y}{b} = 1$.
 
 Với hoành độ giao điểm với trục hoành 3 và tung độ gốc 5, phương trình là $\tfrac{x}{3} + \tfrac{y}{5} = 1$. Nhân với 15: $5x + 3y = 15$.
 :::

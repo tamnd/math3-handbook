@@ -14,7 +14,7 @@ reviewed_by: ""
 - Mọi đường thẳng không thẳng đứng là đồ thị của đúng một phương trình $y = mx + b$.
 - Để vẽ $y = mx + b$, đánh dấu $(0, b)$ rồi đi theo hệ số góc. Để viết phương trình của một đường thẳng, đọc $b$ và tìm hệ số góc từ hai điểm.
 - Một phương trình $px + qy = r$, với $p$ và $q$ không đồng thời bằng 0, là một phương trình bậc nhất hai ẩn. Các nghiệm của nó là các cặp số, và chúng tạo thành một đường thẳng. Với $q \neq 0$, đó là đường thẳng $y = -\tfrac{p}{q}x + \tfrac{r}{q}$, và với $q = 0$, đó là một đường thẳng đứng.
-- Khi giải tìm $y$, hãy chia mọi số hạng của vế đó.
+- Khi giải tìm $y$, hãy chia mọi hạng tử của vế đó.
 - Đường thẳng nằm ngang qua $(a, k)$ là $y = k$, và đường thẳng đứng qua $(k, a)$ là $x = k$.
 - Các đường thẳng $y = mx + b$ có cùng $b$ đi qua một điểm của trục thẳng đứng. Thay đổi $m$ làm đường thẳng quay quanh điểm đó.
 - Các đường thẳng có cùng $m$ và khác $b$ không bao giờ gặp nhau. Thay đổi $b$ một lượng $k$ sẽ dời đường thẳng lên $k$ đơn vị, và không làm thay đổi độ dốc.

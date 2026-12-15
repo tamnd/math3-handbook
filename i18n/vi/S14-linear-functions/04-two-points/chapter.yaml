@@ -1,0 +1,9 @@
+title: "Đường thẳng qua hai điểm"
+budget: 26
+concepts: [point-slope-form, linear-interpolation]
+figures: [s14-tpt-opening, s14-tpt-point-slope, s14-tpt-two-points, s14-tpt-vertical, s14-tpt-spring, s14-tpt-between, s14-tpt-beyond]
+sources: [wu2020, gelfand1990, rusczyk2007, kodaira1992c, vandewalle2019, meijering2002]
+source: content/S14-linear-functions/04-two-points/chapter.yaml
+source_hash: "af5d7eb8"
+translator: agent
+reviewed_by: ""
