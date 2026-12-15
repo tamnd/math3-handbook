@@ -28,7 +28,7 @@ If $[G : H] = 2$, then $g^2 \in H$ for every $g$ in $G$.
 If $g \in H$, then $g^2 \in H$. Let $g \notin H$. The two left cosets are $H$ and $gH$, and $gH$ is the set of elements outside $H$. Suppose $g^2 \notin H$. Then $g^2 \in gH$, so $g^2 = gh$ for some $h$ in $H$, and cancelling $g$ gives $g = h \in H$, a contradiction. So $g^2 \in H$.
 :::
 
-::: proposition prop:cos-a4-no-six (A_4 has no subgroup of order 6)
+::: proposition prop:cos-a4-no-six ($A_4$ has no subgroup of order 6)
 The group $A_4$ of order 12 has no subgroup of order 6.
 :::
 

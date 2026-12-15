@@ -1,7 +1,7 @@
 ---
 title: Mệnh đề đảo sai
 source: content/A3-groups/02-subgroups-cosets/06-cos-converse.md
-source_hash: "8103d0fb"
+source_hash: "5e190242"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Nếu $[G : H] = 2$ thì $g^2 \in H$ với mọi $g$ thuộc $G$.
 Nếu $g \in H$ thì $g^2 \in H$. Cho $g \notin H$. Hai lớp kề trái là $H$ và $gH$, và $gH$ là tập các phần tử nằm ngoài $H$. Giả sử $g^2 \notin H$. Khi đó $g^2 \in gH$, nên $g^2 = gh$ với một $h$ nào đó thuộc $H$, và giản ước $g$ cho $g = h \in H$, mâu thuẫn. Vậy $g^2 \in H$.
 :::
 
-::: proposition prop:cos-a4-no-six (A_4 không có nhóm con cấp 6)
+::: proposition prop:cos-a4-no-six ($A_4$ không có nhóm con cấp 6)
 Nhóm $A_4$ cấp 12 không có nhóm con cấp 6.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Sự đồng dạng không phụ thuộc vào trường
 source: content/A2-advanced-linear-algebra/07-rational-form/07-rcf-field.md
-source_hash: "e967f886"
+source_hash: "d3ae0604"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Vậy câu hỏi "$A$ và $B$ có đồng dạng không?" có một câu trả l
 
 @thm:rcf-field-independent cũng giải thích một sự kiện ở Chương 6. Một ma trận thực và dạng Jordan thực của nó (@def:jor-real-form) đồng dạng trên $\mathbb{C}$, vì chúng có cùng dạng Jordan phức. Vậy chúng đồng dạng trên $\mathbb{R}$.
 
-::: example ex:rcf-field-finite (Một ma trận trên F_2)
+::: example ex:rcf-field-finite (Một ma trận trên $\mathbb{F}_2$)
 Trên $\mathbb{F}_2$, cho $A = \begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix}$. Khi đó $\chi_A = x^2 + x + 1$, không có nghiệm trong $\mathbb{F}_2$: $0 + 0 + 1 = 1$ và $1 + 1 + 1 = 1$. Vậy $x^2 + x + 1$ bất khả quy, $m_A = \chi_A$, và dạng chính tắc hữu tỉ là $C(x^2 + x + 1) = \begin{bmatrix} 0 & 1 \\ 1 & 1 \end{bmatrix}$, vì $-1 = 1$ trong $\mathbb{F}_2$. Dạng Jordan của $A$ cần trường $\mathbb{F}_4$, nơi $x^2 + x + 1$ có hai nghiệm. Dạng chính tắc hữu tỉ vẫn ở trong $\mathbb{F}_2$.
 :::
 

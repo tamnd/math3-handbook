@@ -1,7 +1,7 @@
 ---
 title: Phép co cạnh và đồ thị 3-liên thông
 source: content/D3-graph-theory/01-graph-connectivity/04-kcon-three-connected.md
-source_hash: "57010452"
+source_hash: "9d53d7c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Các đỉnh trong $x$ và $y$ khác $w$ nằm trong cùng một thành phần l
 
 Vậy co các cạnh tốt dẫn từ bất kỳ đồ thị 3-liên thông nào xuống $K_4$. Đường đi ngược lên là một [phép tách đỉnh]{.idx}, phép ngược của một phép co, và nó giữ đồ thị 3-liên thông.
 
-::: corollary cor:kcon-from-k4 (Mọi đồ thị 3-liên thông đều đến từ K_4)
+::: corollary cor:kcon-from-k4 (Mọi đồ thị 3-liên thông đều đến từ $K_4$)
 Một đồ thị $G$ là 3-liên thông khi và chỉ khi có một dãy đồ thị $G_0 = K_4, G_1, \dots, G_k = G$ sao cho mỗi $G_{i+1}$ có một cạnh $xy$, với cả hai đầu có bậc ít nhất 3, mà $G_{i+1}/xy = G_i$.
 :::
 

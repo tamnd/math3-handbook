@@ -1,7 +1,7 @@
 ---
 title: Không gian con trên một trường hữu hạn
 source: content/D2-combinatorics/04-q-analogues/04-qan-subspaces.md
-source_hash: "7dfb7017"
+source_hash: "9798a31a"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Với $n = 2$ định lý cho $(p^2 - 1)(p^2 - p)$ ma trận khả nghịch, t�
 
 ## Đếm các không gian con
 
-::: theorem thm:qan-subspace-count (Không gian con trên F_p)
+::: theorem thm:qan-subspace-count (Không gian con trên $\mathbb{F}_p$)
 Với $0 \le k \le n$, số không gian con số chiều $k$ của $\mathbb{F}_p^n$ là $\binom{n}{k}_p$, giá trị của hệ số nhị thức Gauss tại $q = p$.
 :::
 

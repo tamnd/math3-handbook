@@ -46,7 +46,7 @@ The vertices $x$ and $y$ that are not $w$ lie in one component of $G - \{z, v, w
 
 So contracting good edges leads from any 3-connected graph down to $K_4$. The way back up is a [vertex split]{.idx}, the inverse of a contraction, and it keeps the graph 3-connected.
 
-::: corollary cor:kcon-from-k4 (Every 3-connected graph comes from K_4)
+::: corollary cor:kcon-from-k4 (Every 3-connected graph comes from $K_4$)
 A graph $G$ is 3-connected if and only if there is a sequence of graphs $G_0 = K_4, G_1, \dots, G_k = G$ such that each $G_{i+1}$ has an edge $xy$, with both ends of degree at least 3, for which $G_{i+1}/xy = G_i$.
 :::
 

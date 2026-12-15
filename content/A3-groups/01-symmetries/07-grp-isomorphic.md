@@ -60,7 +60,7 @@ The three invariants can agree for groups that are not isomorphic. The smallest 
 
 To prove $G \cong H$, write down a bijection and check @eq:grp-hom-rule. For groups given by generators, the check is short. The next example shows this for the triangle.
 
-::: example ex:grp-d3-s3 (The triangle group is S_3)
+::: example ex:grp-d3-s3 (The triangle group is $S_3$)
 Send each symmetry of the triangle to the permutation of the places 1, 2, 3 that it makes. The turn $r$ goes to $(1\ 2\ 3)$, and the reflection $s$ in the axis through the place 1 goes to $(2\ 3)$. A symmetry is fixed by what it does to three corners that do not lie on a line (@lem:grp-three-points). So different symmetries give different permutations, and the map is one to one. Both groups have six elements, so it is a bijection. The product rule holds because composing the moves composes their effect on the places. Hence $D_3 \cong S_3$. For $n \geq 4$ the same map is one to one but not onto, since $2n < n!$.
 :::
 

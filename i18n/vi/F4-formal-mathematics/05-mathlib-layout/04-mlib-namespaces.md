@@ -1,7 +1,7 @@
 ---
 title: Không gian tên và ký hiệu dấu chấm
 source: content/F4-formal-mathematics/05-mathlib-layout/04-mlib-namespaces.md
-source_hash: "b0aa997a"
+source_hash: "e25876b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -149,7 +149,7 @@ Lean in `h.le` thành `LT.lt.le h`, dạng đã được elaborate của nó, nh
 
 nên `h.le` và `le_of_lt h` là cùng một chứng minh.
 
-::: proposition prop:mlib-dot-notation (h.le là le_of_lt h)
+::: proposition prop:mlib-dot-notation (`h.le` là `le_of_lt h`)
 Cho `a b` là các phần tử của một tiền thứ tự và `h : a < b`. Khi đó `h.le` là hạng thức `le_of_lt h`.
 :::
 

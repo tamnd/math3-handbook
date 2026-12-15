@@ -24,7 +24,7 @@ The **dihedral group** $D_n$ is the group of the symmetries of a regular $n$-gon
 
 The turn $r$ sends each corner $p_k$ to $p_{k+1}$. The reflection $s$ fixes $p_1$ and sends $p_k$ to $p_{2-k}$: it swaps $p_2$ with $p_n$, $p_3$ with $p_{n-1}$, and so on. Some books write $D_{2n}$ for this group, with its order in the index. The name comes from the Greek for "two faces": a regular polygon cut from card has two faces, and the reflections turn it over.
 
-::: theorem thm:grp-dihedral-elements (The elements of D_n)
+::: theorem thm:grp-dihedral-elements (The elements of $D_n$)
 The group $D_n$ has exactly $2n$ elements,
 $$ e, \ r, \ r^2, \ \dots, \ r^{n-1}, \qquad s, \ rs, \ r^2 s, \ \dots, \ r^{n-1} s . $$
 The $r^k$ are the turns by $360k/n$ degrees, and the $r^k s$ are reflections.
@@ -42,7 +42,7 @@ So every symmetry is in the list. The $2n$ elements of the list are distinct, si
 
 A product in $D_n$ can be computed from three rules.
 
-::: proposition prop:grp-dihedral-relations (The rules of D_n)
+::: proposition prop:grp-dihedral-relations (The rules of $D_n$)
 In $D_n$,
 $$ r^n = e, \qquad s^2 = e, \qquad srs = r^{-1} . $$
 Hence $s r^k = r^{-k} s$ for every integer $k$, and every reflection $r^k s$ is its own inverse.

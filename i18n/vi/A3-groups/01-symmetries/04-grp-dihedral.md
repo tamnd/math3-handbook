@@ -1,7 +1,7 @@
 ---
 title: Nhóm nhị diện
 source: content/A3-groups/01-symmetries/04-grp-dihedral.md
-source_hash: "d01b5532"
+source_hash: "5a66e91f"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Cho $n \geq 3$, và cho $P$ là một đa giác đều $n$ cạnh có tâm $O$. 
 
 Phép quay $r$ gửi mỗi đỉnh $p_k$ tới $p_{k+1}$. Phép phản xạ $s$ giữ cố định $p_1$ và gửi $p_k$ tới $p_{2-k}$: nó đổi chỗ $p_2$ với $p_n$, $p_3$ với $p_{n-1}$, và cứ thế. Một số sách viết $D_{2n}$ cho nhóm này, với cấp của nó ở chỉ số. Tên gọi đến từ tiếng Hy Lạp có nghĩa là “hai mặt”: một đa giác đều cắt từ bìa cứng có hai mặt, và các phép phản xạ lật nó lại.
 
-::: theorem thm:grp-dihedral-elements (Các phần tử của D_n)
+::: theorem thm:grp-dihedral-elements (Các phần tử của $D_n$)
 Nhóm $D_n$ có đúng $2n$ phần tử,
 $$ e, \ r, \ r^2, \ \dots, \ r^{n-1}, \qquad s, \ rs, \ r^2 s, \ \dots, \ r^{n-1} s . $$
 Các $r^k$ là các phép quay một góc $360k/n$ độ, và các $r^k s$ là các phép phản xạ.
@@ -46,7 +46,7 @@ Vậy mọi phép đối xứng đều có trong danh sách. $2n$ phần tử c�
 
 Một tích trong $D_n$ có thể được tính từ ba quy tắc.
 
-::: proposition prop:grp-dihedral-relations (Các quy tắc của D_n)
+::: proposition prop:grp-dihedral-relations (Các quy tắc của $D_n$)
 Trong $D_n$,
 $$ r^n = e, \qquad s^2 = e, \qquad srs = r^{-1} . $$
 Do đó $s r^k = r^{-k} s$ với mọi số nguyên $k$, và mọi phép phản xạ $r^k s$ là nghịch đảo của chính nó.

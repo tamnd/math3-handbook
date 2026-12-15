@@ -1,7 +1,7 @@
 ---
 title: Cơ sở đối ngẫu
 source: content/A2-advanced-linear-algebra/03-duality/02-dual-basis.md
-source_hash: "5e9610ef"
+source_hash: "6fc59e02"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ nên $\varphi_1(x, y) = x - y$ và $\varphi_2(x, y) = -x + 2y$. Kiểm tra: $\va
 Cơ sở đối ngẫu của $b_1 = (2, 1)$, $b_2 = (1, 1)$. (a) Các đường mức của $\varphi_1 = x - y$ song song với $b_2$; đường $\varphi_1 = 0$ chứa $b_2$ và đường $\varphi_1 = 1$ chứa đầu mút của $b_1$. (b) Các đường mức của $\varphi_2 = -x + 2y$ song song với $b_1$, với vai trò được đổi cho nhau.
 :::
 
-::: pitfall pit:dual-depends-on-all (Phiếm hàm phi_1 phụ thuộc vào toàn bộ cơ sở)
+::: pitfall pit:dual-depends-on-all (Phiếm hàm $\varphi_1$ phụ thuộc vào toàn bộ cơ sở)
 Dễ nghĩ rằng $\varphi_1$ được xác định bởi $b_1$. Không phải vậy. Giữ $b_1 = (2, 1)$ từ @ex:dual-skew và thay $b_2$ bằng $(0, 1)$. Ma trận nghịch đảo mới cho $\varphi_1(x, y) = x/2$, không phải $x - y$. Các đường mức của $\varphi_1$ song song với $b_2$, nên chúng xoay khi $b_2$ xoay. Không có cái gọi là “phiếm hàm đối ngẫu với vectơ $b_1$” nếu không có phần còn lại của cơ sở.
 :::
 

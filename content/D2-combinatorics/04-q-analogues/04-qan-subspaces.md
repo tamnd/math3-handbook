@@ -31,7 +31,7 @@ For $n = 2$ the theorem gives $(p^2 - 1)(p^2 - p)$ invertible matrices, which is
 
 ## Counting subspaces
 
-::: theorem thm:qan-subspace-count (Subspaces over F_p)
+::: theorem thm:qan-subspace-count (Subspaces over $\mathbb{F}_p$)
 For $0 \le k \le n$, the number of subspaces of dimension $k$ of $\mathbb{F}_p^n$ is $\binom{n}{k}_p$, the value of the Gaussian binomial coefficient at $q = p$.
 :::
 

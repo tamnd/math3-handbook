@@ -1,7 +1,7 @@
 ---
 title: Định lý quỹ đạo-nhóm con ổn định
 source: content/A3-groups/04-group-actions/03-act-orbit-stabilizer.md
-source_hash: "8dc33fa9"
+source_hash: "bbead7e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Các trục cũng phân loại 24 phép quay theo kiểu (@fig:act-cube-axes). D
 Các trục của các phép quay của một hình lập phương. Đi qua tâm của hai mặt đối diện: 3 trục, mỗi trục có 3 phép quay khác phép đồng nhất. Đi qua hai đỉnh đối diện: 4 trục, mỗi trục có 2 phép quay. Đi qua trung điểm của hai cạnh đối diện: 6 trục, mỗi trục có 1 phép quay. Cùng với phép đồng nhất, $1 + 9 + 8 + 6 = 24$.
 :::
 
-::: example ex:act-cube-s4 (Các phép quay của hình lập phương tạo thành S_4)
+::: example ex:act-cube-s4 (Các phép quay của hình lập phương tạo thành $S_4$)
 Ta kiểm tra rằng không có phép quay nào khác phép đồng nhất giữ cố định cả bốn đường chéo. Một phép quay một phần tư vòng quanh trục qua mặt di chuyển bốn đường chéo theo một chu trình độ dài 4. Một phép quay nửa vòng quanh trục qua mặt đổi chỗ chúng theo hai cặp. Một phép quay quanh một đường chéo dài giữ cố định đường chéo đó và di chuyển ba đường chéo còn lại theo một chu trình độ dài 3. Một phép quay nửa vòng quanh trục qua cạnh giữ cố định hai đường chéo vuông góc với trục của nó và đổi chỗ hai đường chéo còn lại. Vậy tác động lên các đường chéo là trung thành, và nhóm các phép quay đẳng cấu với một nhóm con cấp 24 của $S_4$, tức là toàn bộ $S_4$.
 :::
 

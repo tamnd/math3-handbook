@@ -145,7 +145,7 @@ Lean prints `h.le` as `LT.lt.le h`, its elaborated form, but prints `f.ker` back
 
 so `h.le` and `le_of_lt h` are the same proof.
 
-::: proposition prop:mlib-dot-notation (h.le is le_of_lt h)
+::: proposition prop:mlib-dot-notation (`h.le` is `le_of_lt h`)
 Let `a b` be elements of a preorder and `h : a < b`. Then `h.le` is the term `le_of_lt h`.
 :::
 

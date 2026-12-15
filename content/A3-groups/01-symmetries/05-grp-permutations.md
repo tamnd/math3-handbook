@@ -12,7 +12,7 @@ Let $X$ be a set. The **symmetric group** $S_X$ is the set of all [[bijective|bi
 
 This is a group. The composite of two bijections is a bijection (@cor:fun-comp-bijective), and composition is associative (@prop:fun-comp-assoc). The [[identity-function|identity map]] of $X$ is the identity of the group. Each bijection has an [[inverse-function|inverse function]], which is a bijection (@thm:bijective-iff-inverse). As for symmetries, the product $\sigma\tau$ is $\sigma \circ \tau$: first $\tau$, then $\sigma$.
 
-::: proposition prop:grp-symmetric-order (The order of S_n)
+::: proposition prop:grp-symmetric-order (The order of $S_n$)
 The group $S_n$ has $n!$ elements.
 :::
 

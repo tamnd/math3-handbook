@@ -1,7 +1,7 @@
 ---
 title: Lũy thừa và cấp
 source: content/A3-groups/01-symmetries/06-grp-order.md
-source_hash: "c31d1758"
+source_hash: "905931f8"
 translator: agent
 reviewed_by: ""
 ---
@@ -111,7 +111,7 @@ return k
 
 Chi phí là $O(n)$ bước để tìm các chu trình, cộng thêm một lần tính gcd cho mỗi chu trình. Nhân $\sigma$ với chính nó cho tới khi trở lại $e$ sẽ cần $\operatorname{ord}(\sigma)$ phép nhân, mỗi phép $n$ bước, và cấp có thể rất lớn. Trong $S_{30}$, hoán vị có các chu trình rời nhau độ dài $2, 3, 5, 7$ và $13$ dùng hết 30 điểm và có cấp $2 \cdot 3 \cdot 5 \cdot 7 \cdot 13 = 2730$.
 
-::: example ex:grp-order-of-permutation (Các cấp trong S_5)
+::: example ex:grp-order-of-permutation (Các cấp trong $S_5$)
 Hoán vị $\sigma = (1\ 3\ 5)(2\ 4)$ của @fig:grp-permutation-arrows có cấp $\operatorname{lcm}(3, 2) = 6$. Bình phương của nó $\sigma^2 = (1\ 5\ 3)$ có cấp $3$, và lập phương của nó $\sigma^3 = (2\ 4)$ có cấp $2$, đúng như @prop:grp-order-of-power dự đoán: $6/\gcd(6, 2) = 3$ và $6/\gcd(6, 3) = 2$. Không phần tử nào của $S_5$ có cấp lớn hơn $6$, vì tổng độ dài của các chu trình rời nhau không vượt quá 5.
 :::
 

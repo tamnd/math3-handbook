@@ -1,7 +1,7 @@
 ---
 title: Hoán vị
 source: content/A3-groups/01-symmetries/05-grp-permutations.md
-source_hash: "9bdb55e5"
+source_hash: "0529a2a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $X$ là một tập. **Nhóm đối xứng** $S_X$ là tập mọi [[bijecti
 
 Đây là một nhóm. Hợp của hai song ánh là một song ánh (@cor:fun-comp-bijective), và phép hợp có tính kết hợp (@prop:fun-comp-assoc). [[identity-function|Ánh xạ đồng nhất]] của $X$ là phần tử đơn vị của nhóm. Mỗi song ánh có một [[inverse-function|hàm ngược]], và hàm ngược đó là một song ánh (@thm:bijective-iff-inverse). Như với các phép đối xứng, tích $\sigma\tau$ là $\sigma \circ \tau$: trước hết $\tau$, rồi đến $\sigma$.
 
-::: proposition prop:grp-symmetric-order (Cấp của S_n)
+::: proposition prop:grp-symmetric-order (Cấp của $S_n$)
 Nhóm $S_n$ có $n!$ phần tử.
 :::
 

@@ -107,7 +107,7 @@ return k
 
 The cost is $O(n)$ steps to find the cycles, plus one gcd for each cycle. Multiplying $\sigma$ by itself until it returns to $e$ would take $\operatorname{ord}(\sigma)$ products of $n$ steps each, and the order can be huge. In $S_{30}$, the permutation with disjoint cycles of the lengths $2, 3, 5, 7$ and $13$ uses all 30 points and has order $2 \cdot 3 \cdot 5 \cdot 7 \cdot 13 = 2730$.
 
-::: example ex:grp-order-of-permutation (Orders in S_5)
+::: example ex:grp-order-of-permutation (Orders in $S_5$)
 The permutation $\sigma = (1\ 3\ 5)(2\ 4)$ of @fig:grp-permutation-arrows has order $\operatorname{lcm}(3, 2) = 6$. Its square $\sigma^2 = (1\ 5\ 3)$ has order $3$, and its cube $\sigma^3 = (2\ 4)$ has order $2$, as @prop:grp-order-of-power predicts: $6/\gcd(6, 2) = 3$ and $6/\gcd(6, 3) = 2$. No element of $S_5$ has order more than $6$, since the lengths of disjoint cycles add up to at most 5.
 :::
 

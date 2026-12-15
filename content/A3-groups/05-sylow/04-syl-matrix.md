@@ -28,7 +28,7 @@ This is the order of a Sylow $p$-subgroup. Look for a subgroup with this many el
 An $n \times n$ matrix is upper unitriangular when its entries below the diagonal are 0 and its entries on the diagonal are 1. The **unitriangular group** $U_n(\mathbb{F})$ is the set of the upper unitriangular $n \times n$ matrices over a field $\mathbb{F}$, with the matrix product.
 :::
 
-::: proposition prop:syl-unitriangular (A Sylow subgroup of GL_n)
+::: proposition prop:syl-unitriangular (A Sylow subgroup of $\mathrm{GL}_n$)
 $U_n(\mathbb{F})$ is a subgroup of $\mathrm{GL}_n(\mathbb{F})$. Over $\mathbb{F}_p$ it has $p^{n(n-1)/2}$ elements, so it is a Sylow $p$-subgroup of $\mathrm{GL}_n(\mathbb{F}_p)$.
 :::
 

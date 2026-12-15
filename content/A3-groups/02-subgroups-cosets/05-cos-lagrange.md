@@ -30,7 +30,7 @@ Let $G$ be a finite group and $g \in G$. Then $\operatorname{ord}(g)$ divides $|
 By @prop:cos-cyclic-order the subgroup $\langle g \rangle$ has $\operatorname{ord}(g)$ elements, and by @thm:cos-lagrange this number divides $|G|$. Write $|G| = m \operatorname{ord}(g)$. Then $g^{|G|} = (g^{\operatorname{ord}(g)})^m = e$.
 :::
 
-::: example ex:cos-orders-s4 (Orders in S_4)
+::: example ex:cos-orders-s4 (Orders in $S_4$)
 The 24 elements of $S_4$ have the orders 1 (one element), 2 (nine), 3 (eight) and 4 (six), as @exr:grp-closure-compute finds. All divide 24. No element has order 6, 8, 12 or 24, although these orders also divide 24. So $S_4$ is not cyclic, and the corollary gives a condition that is necessary, not sufficient.
 :::
 

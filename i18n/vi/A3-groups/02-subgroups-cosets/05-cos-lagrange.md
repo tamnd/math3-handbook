@@ -1,7 +1,7 @@
 ---
 title: Định lý Lagrange
 source: content/A3-groups/02-subgroups-cosets/05-cos-lagrange.md
-source_hash: "f08ee1ec"
+source_hash: "6aeac389"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Cho $G$ là một nhóm hữu hạn và $g \in G$. Khi đó $\operatorname{ord}(
 Theo @prop:cos-cyclic-order nhóm con $\langle g \rangle$ có $\operatorname{ord}(g)$ phần tử, và theo @thm:cos-lagrange số này chia hết $|G|$. Viết $|G| = m \operatorname{ord}(g)$. Khi đó $g^{|G|} = (g^{\operatorname{ord}(g)})^m = e$.
 :::
 
-::: example ex:cos-orders-s4 (Cấp của các phần tử trong S_4)
+::: example ex:cos-orders-s4 (Cấp của các phần tử trong $S_4$)
 24 phần tử của $S_4$ có cấp 1 (một phần tử), 2 (chín phần tử), 3 (tám phần tử) và 4 (sáu phần tử), như @exr:grp-closure-compute tìm ra. Tất cả đều chia hết 24. Không phần tử nào có cấp 6, 8, 12 hoặc 24, mặc dù các cấp này cũng chia hết 24. Vậy $S_4$ không phải là nhóm cyclic, và hệ quả này cho một điều kiện cần, không phải điều kiện đủ.
 :::
 

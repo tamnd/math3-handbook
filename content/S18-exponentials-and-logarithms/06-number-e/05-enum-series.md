@@ -15,7 +15,7 @@ $$ a_3 = 1 + 3 \cdot \frac13 + 3 \cdot \frac19 + 1 \cdot \frac{1}{27} = \frac{64
 The eight ways to choose 1 or $\frac13$ from each of the three brackets of $\left(1 + \frac13\right)^3$. The column on the right sorts them by the number of factors $\frac13$: 1 way with none, 3 with one, 3 with two and 1 with three. The sum is $\frac{64}{27} \approx 2.370$.
 :::
 
-::: proposition prop:enum-expand (The brackets of a_n opened)
+::: proposition prop:enum-expand (The brackets of $a_n$ opened)
 For every whole number $n \ge 1$,
 $$ a_n = 1 + 1 + \frac{1}{2!}\left(1 - \frac1n\right) + \frac{1}{3!}\left(1 - \frac1n\right)\left(1 - \frac2n\right) + \dots + \frac{1}{n!}\left(1 - \frac1n\right)\cdots\left(1 - \frac{n-1}{n}\right). $$
 :::

@@ -47,7 +47,7 @@ The axes also sort the 24 rotations by kind (@fig:act-cube-axes). This list lets
 The axes of the rotations of a cube. Through the centres of opposite faces: 3 axes, each with 3 rotations other than the identity. Through opposite corners: 4 axes with 2 each. Through the midpoints of opposite edges: 6 axes with 1 each. With the identity, $1 + 9 + 8 + 6 = 24$.
 :::
 
-::: example ex:act-cube-s4 (The rotations of a cube form S_4)
+::: example ex:act-cube-s4 (The rotations of a cube form $S_4$)
 We check that no rotation other than the identity fixes all four diagonals. A quarter turn about a face axis moves the four diagonals in a cycle of length 4. A half turn about a face axis swaps them in two pairs. A turn about a long diagonal fixes that diagonal and moves the other three in a cycle of length 3. A half turn about an edge axis fixes the two diagonals that are perpendicular to its axis and swaps the other two. So the action on the diagonals is faithful, and the rotation group is isomorphic to a subgroup of $S_4$ of order 24, which is all of $S_4$.
 :::
 

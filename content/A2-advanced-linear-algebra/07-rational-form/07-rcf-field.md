@@ -28,7 +28,7 @@ So the question "are $A$ and $B$ similar?" has one answer, in the smallest field
 
 @thm:rcf-field-independent also explains a fact from Chapter 6. A real matrix and its real Jordan form (@def:jor-real-form) are similar over $\mathbb{C}$, since they have the same complex Jordan form. So they are similar over $\mathbb{R}$.
 
-::: example ex:rcf-field-finite (A matrix over F_2)
+::: example ex:rcf-field-finite (A matrix over $\mathbb{F}_2$)
 Over $\mathbb{F}_2$, let $A = \begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix}$. Then $\chi_A = x^2 + x + 1$, which has no root in $\mathbb{F}_2$: $0 + 0 + 1 = 1$ and $1 + 1 + 1 = 1$. So $x^2 + x + 1$ is irreducible, $m_A = \chi_A$, and the rational canonical form is $C(x^2 + x + 1) = \begin{bmatrix} 0 & 1 \\ 1 & 1 \end{bmatrix}$, since $-1 = 1$ in $\mathbb{F}_2$. The Jordan form of $A$ needs the field $\mathbb{F}_4$, where $x^2 + x + 1$ has two roots. The rational canonical form stays in $\mathbb{F}_2$.
 :::
 

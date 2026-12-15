@@ -72,7 +72,7 @@ so $\varphi_1(x, y) = x - y$ and $\varphi_2(x, y) = -x + 2y$. Check: $\varphi_1(
 The dual basis of $b_1 = (2, 1)$, $b_2 = (1, 1)$. (a) The level lines of $\varphi_1 = x - y$ are parallel to $b_2$; the line $\varphi_1 = 0$ contains $b_2$ and the line $\varphi_1 = 1$ contains the tip of $b_1$. (b) The level lines of $\varphi_2 = -x + 2y$ are parallel to $b_1$, with the same roles exchanged.
 :::
 
-::: pitfall pit:dual-depends-on-all (The functional phi_1 depends on the whole basis)
+::: pitfall pit:dual-depends-on-all (The functional $\varphi_1$ depends on the whole basis)
 It is natural to think that $\varphi_1$ is fixed by $b_1$. It is not. Keep $b_1 = (2, 1)$ from @ex:dual-skew and replace $b_2$ by $(0, 1)$. The new inverse matrix gives $\varphi_1(x, y) = x/2$, not $x - y$. The level lines of $\varphi_1$ are parallel to $b_2$, so they turn when $b_2$ turns. There is no such thing as "the functional dual to the vector $b_1$" without the rest of the basis.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Khi nào hai nhóm là một
 source: content/A3-groups/01-symmetries/07-grp-isomorphic.md
-source_hash: "d4abe527"
+source_hash: "5b08de2a"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Ba bất biến có thể trùng nhau cho những nhóm không đẳng cấu. C�
 
 Để chứng minh $G \cong H$, hãy viết ra một song ánh và kiểm tra @eq:grp-hom-rule. Với các nhóm cho bằng phần tử sinh, việc kiểm tra rất ngắn. Ví dụ tiếp theo minh họa điều này cho tam giác.
 
-::: example ex:grp-d3-s3 (Nhóm của tam giác là S_3)
+::: example ex:grp-d3-s3 (Nhóm của tam giác là $S_3$)
 Gửi mỗi phép đối xứng của tam giác tới hoán vị của các vị trí 1, 2, 3 mà nó tạo ra. Phép quay $r$ được gửi tới $(1\ 2\ 3)$, và phép phản xạ $s$ qua trục đi qua vị trí 1 được gửi tới $(2\ 3)$. Một phép đối xứng được xác định bởi tác dụng của nó lên ba đỉnh không nằm trên một đường thẳng (@lem:grp-three-points). Vậy các phép đối xứng khác nhau cho các hoán vị khác nhau, và ánh xạ là đơn ánh. Cả hai nhóm đều có sáu phần tử, nên nó là một song ánh. Quy tắc về tích đúng vì hợp các phép biến đổi thì hợp tác dụng của chúng lên các vị trí. Do đó $D_3 \cong S_3$. Với $n \geq 4$, cùng ánh xạ đó là đơn ánh nhưng không là toàn ánh, vì $2n < n!$.
 :::
 
