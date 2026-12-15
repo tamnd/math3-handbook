@@ -1,0 +1,9 @@
+title: "Phân tích đa thức thành nhân tử: làm ngược phép nhân"
+budget: 28
+concepts: [factor-by-grouping, quadratic-trinomial, split-middle-term, perfect-square-trinomial, complete-factorization]
+figures: [s15-fac-opening, s15-fac-common, s15-fac-grouping, s15-fac-pairs, s15-fac-signs, s15-fac-tiles-two, s15-fac-split-grid, s15-fac-perfect, s15-fac-fail, s15-fac-plan]
+sources: [gelfand1993, rusczyk2007, jacobs1979, kodaira1992b, heath1921v1, oconnor1999a, oconnor2002f, oconnor1998e]
+source: content/S15-polynomials-and-quadratic-equations/05-factoring/chapter.yaml
+source_hash: "18980f1a"
+translator: agent
+reviewed_by: ""
