@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="253.2pt" height="139.79pt" viewBox="0 0 253.2 139.79">
 <!-- figure d11-mono-oslo from figs/D11/d11-mono-oslo.py, function oslo; fig:mono-oslo -->
-<metadata id="m3-figure">{"name": "d11-mono-oslo", "source": "figs/D11/d11-mono-oslo.py", "function": "oslo", "labels": ["fig:mono-oslo"], "sha256": "9cfe9dad0a625a829367c4b1374c5d48bb2bf23811df8dc0ee7dce6c6f00dd14", "alt": "Four rows of eight coins, each coin a circle with the letter A or B, the A coins light and the B coins dark. The rows are ABBABAAB, BABBAAAB, AAABABBB and AAAABBBB. A small triangle above the fifth place marks the coin k = 5. In the first three rows the chain that contains the fifth coin is outlined. Each row is the result of the step on the row above. At the right of each row the number of chains is written: 6, 5, 4, 2."}</metadata>
+<metadata id="m3-figure">{"name": "d11-mono-oslo", "source": "figs/D11/d11-mono-oslo.py", "function": "oslo", "labels": ["fig:mono-oslo"], "sha256": "8c2b5658d4e5df1bd7a7b8af050fd03b8bab0eb41d7ecefdc13bc1be1899848f", "alt": "Four rows of eight coins, each coin a circle with the letter A or B, the A coins light and the B coins dark. The rows are ABBABAAB, BABBAAAB, AAABABBB and AAAABBBB. A small triangle above the fifth place marks the coin k = 5. In the first three rows the chain that contains the fifth coin is outlined. Each row is the result of the step on the row above. At the right of each row the number of chains is written: 6, 5, 4, 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

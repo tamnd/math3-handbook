@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.27pt" height="156.68pt" viewBox="0 0 335.27 156.68">
 <!-- figure d11-atk-circle-six from figs/D11/d11-atk-circle-six.py, function circle_six; fig:atk-circle-six -->
-<metadata id="m3-figure">{"name": "d11-atk-circle-six", "source": "figs/D11/d11-atk-circle-six.py", "function": "circle_six", "labels": ["fig:atk-circle-six"], "sha256": "d164230af2df91d54850efd463db7f789427eb8f07518ede2b305b562950234c", "alt": "Two circles with six points each and all fifteen chords. In the left circle the points are uneven and the fifteen crossing points of the chords are marked with dots; it has 31 regions. In the right circle the points are the corners of a regular hexagon, the three long diagonals meet at the centre, which is marked, and it has 30 regions."}</metadata>
+<metadata id="m3-figure">{"name": "d11-atk-circle-six", "source": "figs/D11/d11-atk-circle-six.py", "function": "circle_six", "labels": ["fig:atk-circle-six"], "sha256": "ce6cdda258c7aabeaca486cc1e5cca54bef8621cc9e392ce330aa619c33c40d2", "alt": "Two circles with six points each and all fifteen chords. In the left circle the points are uneven and the fifteen crossing points of the chords are marked with dots; it has 31 regions. In the right circle the points are the corners of a regular hexagon, the three long diagonals meet at the centre, which is marked, and it has 30 regions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

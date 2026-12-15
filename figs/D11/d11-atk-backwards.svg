@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="43.8pt" viewBox="0 0 377.47 43.8">
 <!-- figure d11-atk-backwards from figs/D11/d11-atk-backwards.py, function backwards; fig:atk-backwards -->
-<metadata id="m3-figure">{"name": "d11-atk-backwards", "source": "figs/D11/d11-atk-backwards.py", "function": "backwards", "labels": ["fig:atk-backwards"], "sha256": "a50d7a9c7270cf34f3f85c4955a70a342ab153c434bbc53ab860a2eddb4a0ea3", "alt": "A number line from 0 to 100 with a tick at every ten. Dots in the accent colour mark 1, 12, 23, 34, 45, 56, 67, 78, 89 and 100. Arcs above the line join each marked number to the next one, and each arc carries the number 11."}</metadata>
+<metadata id="m3-figure">{"name": "d11-atk-backwards", "source": "figs/D11/d11-atk-backwards.py", "function": "backwards", "labels": ["fig:atk-backwards"], "sha256": "500daea9b71657a0e1e05649a4d963eeb8422cc091236a8bf6305fba3ed21214", "alt": "A number line from 0 to 100 with a tick at every ten. Dots in the accent colour mark 1, 12, 23, 34, 45, 56, 67, 78, 89 and 100. Arcs above the line join each marked number to the next one, and each arc carries the number 11."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

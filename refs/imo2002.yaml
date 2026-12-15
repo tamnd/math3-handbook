@@ -1,0 +1,10 @@
+key: imo2002
+type: web
+authors: [International Mathematical Olympiad]
+title: "43rd International Mathematical Olympiad, Glasgow 2002: the problems"
+publisher: International Mathematical Olympiad
+year: 2002
+url: https://www.imo-official.org/assets/documents/problems/2002/2002_eng.pdf
+accessed: 2026-12-15
+open: true
+note: The official problems in English. Problem 1 colours the points (h, k) with h + k < n red and blue, with the red points closed downwards, and asks to show that the sets of n blue points with different first members and those with different second members are equally many.

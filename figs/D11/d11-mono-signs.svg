@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.91pt" height="118.78pt" viewBox="0 0 297.91 118.78">
 <!-- figure d11-mono-signs from figs/D11/d11-mono-signs.py, function signs; fig:mono-signs -->
-<metadata id="m3-figure">{"name": "d11-mono-signs", "source": "figs/D11/d11-mono-signs.py", "function": "signs", "labels": ["fig:mono-signs"], "sha256": "dd62dfce2ad251760e7ef5d7d3a0a9f8c4e36f53549bb4fade1c5915880183a8", "alt": "Two tables of 3 rows and 4 columns with the row sums at the right and the column sums below. Left, the start: rows 1, -2, 3, -4 and -3, 2, 0, 1 and 2, -1, -2, 1, row sums -2, 0, 0, column sums 0, -1, 1, -2, total -2. Right, the end after 4 sign changes: rows 1, 2, 3, 4 and 3, 2, 0, 1 and 2, 1, -2, -1, row sums 10, 6, 0, column sums 6, 5, 1, 4, total 16. The rows 1 and 3 and the columns 1 and 3 are shaded on the right."}</metadata>
+<metadata id="m3-figure">{"name": "d11-mono-signs", "source": "figs/D11/d11-mono-signs.py", "function": "signs", "labels": ["fig:mono-signs"], "sha256": "9cbc5866056ae97f7af3b88906c75a345bdb81b74ecfd49822de30a1527b5b1e", "alt": "Two tables of 3 rows and 4 columns with the row sums at the right and the column sums below. Left, the start: rows 1, -2, 3, -4 and -3, 2, 0, 1 and 2, -1, -2, 1, row sums -2, 0, 0, column sums 0, -1, 1, -2, total -2. Right, the end after 4 sign changes: rows 1, 2, 3, 4 and 3, 2, 0, 1 and 2, 1, -2, -1, row sums 10, 6, 0, column sums 6, 5, 1, 4, total 16. The rows 1 and 3 and the columns 1 and 3 are shaded on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

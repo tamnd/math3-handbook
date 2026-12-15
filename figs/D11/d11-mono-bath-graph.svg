@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="77.07pt" viewBox="0 0 377.47 77.07">
 <!-- figure d11-mono-bath-graph from figs/D11/d11-mono-bath-graph.py, function bath; fig:mono-bath-graph -->
-<metadata id="m3-figure">{"name": "d11-mono-bath-graph", "source": "figs/D11/d11-mono-bath-graph.py", "function": "bath", "labels": ["fig:mono-bath-graph"], "sha256": "d6dc0b4a603684b90c8f8bacccb4fd515897344dd91dd0859b19d20c55448ef2", "alt": "Eight boxes labelled by strings of three letters H and T, in seven columns by their value of L from 0 to 6. Arrows go from each box to the next configuration: THH to TTH to HTH to HHH to HHT to HTT to TTT, and THT to HHT, so that HHH and THT share the column L = 3. Under the columns the values L = 0 to 6 are written."}</metadata>
+<metadata id="m3-figure">{"name": "d11-mono-bath-graph", "source": "figs/D11/d11-mono-bath-graph.py", "function": "bath", "labels": ["fig:mono-bath-graph"], "sha256": "dd134064b1f54e5fa5c70847395debf3d9da7dcd0ee1f19dc2a125c88c34b55a", "alt": "Eight boxes labelled by strings of three letters H and T, in seven columns by their value of L from 0 to 6. Arrows go from each box to the next configuration: THH to TTH to HTH to HHH to HHT to HTT to TTT, and THT to HHT, so that HHH and THT share the column L = 3. Under the columns the values L = 0 to 6 are written."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1332,6 +1332,9 @@ symbols:
     meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
     concept: little-o-at-point
     volume: N1
+    local:
+      - meaning: the number of partitions of n into an odd number of distinct parts, as o(n)
+        scope: D11
   - latex: 'O(.)'
     meaning: a function that is at most a constant times g near a point, as f(x) = O(g(x)) for x \to a
     concept: little-o-at-point
@@ -2309,3 +2312,7 @@ symbols:
     meaning: the edge cover number of a graph G, the smallest size of an edge cover
     concept: edge-cover
     volume: D3
+  # D11 Olympiad Combinatorics, Chapter 7
+  - latex: 'e(.)'
+    meaning: the number of partitions of n into an even number of distinct parts, as e(n)
+    volume: D11

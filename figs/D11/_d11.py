@@ -107,3 +107,95 @@ def sliding_board(c, x0: float, y0: float, rows, s: float = 0.32, mark=(), fill=
             f = tint("accent", 0.65) if t in mark else (fill or tint("accent", 0.9))
             c.polygon([(x, y), (x + s, y), (x + s, y + s), (x, y + s)], color="ink", width=0.5, fill=f)
             c.label((x + s / 2, y + s / 2), str(t), pos="center", size=size)
+
+
+# The Catalan objects of Chapter 7, as in examples/D11/catalan. A binary tree is None or a pair (L, R).
+
+def dyck_words(n: int):
+    """The Dyck words of length 2n in the letters U and D, in alphabetical order."""
+    out = []
+
+    def grow(w, up, down):
+        if up == down == n:
+            out.append(w)
+            return
+        if down < up:
+            grow(w + "D", up, down + 1)
+        if up < n:
+            grow(w + "U", up + 1, down)
+
+    grow("", 0, 0)
+    return out
+
+
+def parse_dyck(w: str):
+    """The binary tree of a Dyck word: cut w = U w1 D w2 at its first return to the axis."""
+    if not w:
+        return None
+    h = 0
+    for i, ch in enumerate(w):
+        h += 1 if ch == "U" else -1
+        if h == 0:
+            return (parse_dyck(w[1:i]), parse_dyck(w[i + 1:]))
+    raise ValueError(w)
+
+
+def tree_word(t) -> str:
+    """The Dyck word U w(L) D w(R) of a binary tree."""
+    return "" if t is None else "U" + tree_word(t[0]) + "D" + tree_word(t[1])
+
+
+def tree_size(t) -> int:
+    return 0 if t is None else 1 + tree_size(t[0]) + tree_size(t[1])
+
+
+def tree_triangles(t, i: int = 0, j: int | None = None):
+    """The triangulation of the polygon with corners i, ..., j for the tree t: the root is the triangle on the side
+    (i, j), with third corner k = i + 1 + size(L)."""
+    if j is None:
+        j = tree_size(t) + 1
+    if t is None:
+        return []
+    k = i + 1 + tree_size(t[0])
+    return [(i, k, j)] + tree_triangles(t[0], i, k) + tree_triangles(t[1], k, j)
+
+
+def tree_bracket(t, leaves: str = "abcdefghij") -> str:
+    """The bracketing of a product of leaves for the tree t: a node is (X Y) of its left and right parts."""
+    def go(t, start):
+        if t is None:
+            return leaves[start], start + 1
+        x, s = go(t[0], start)
+        y, s = go(t[1], s)
+        return "(" + x + y + ")", s
+    return go(t, 0)[0]
+
+
+def tree_layout(t, x0: float = 0.0, dx: float = 1.0, dy: float = 1.0):
+    """Places for the nodes of a binary tree, in the order of the inner walk (left, node, right), and its edges.
+    Returns (places, edges, root place) with the root at height 0 and children below it."""
+    places, edges = [], []
+
+    def go(t, depth):
+        if t is None:
+            return None
+        left = go(t[0], depth + 1)
+        me = (x0 + dx * len(places), -dy * depth)
+        places.append(me)
+        right = go(t[1], depth + 1)
+        for ch in (left, right):
+            if ch is not None:
+                edges.append((me, ch))
+        return me
+
+    root = go(t, 0)
+    return places, edges, root
+
+
+def dyck_points(w: str, x0: float = 0.0, y0: float = 0.0, s: float = 1.0):
+    """The corners of the path of a Dyck word, with steps (s, s) and (s, -s)."""
+    pts = [(x0, y0)]
+    for ch in w:
+        x, y = pts[-1]
+        pts.append((x + s, y + (s if ch == "U" else -s)))
+    return pts

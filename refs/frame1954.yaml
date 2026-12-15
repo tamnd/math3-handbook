@@ -1,0 +1,11 @@
+key: frame1954
+type: article
+authors: [J. S. Frame, G. de B. Robinson, R. M. Thrall]
+title: "The hook graphs of the symmetric group"
+journal: Canadian Journal of Mathematics
+volume: 6
+year: 1954
+pages: 316-324
+doi: 10.4153/CJM-1954-030-1
+open: false
+note: Proves the hook length formula, which gives the number of standard Young tableaux of a shape as n! divided by the product of the hook lengths of its cells.

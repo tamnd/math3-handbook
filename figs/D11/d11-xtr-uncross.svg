@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.15pt" height="132.23pt" viewBox="0 0 375.15 132.23">
 <!-- figure d11-xtr-uncross from figs/D11/d11-xtr-uncross.py, function uncross; fig:xtr-uncross -->
-<metadata id="m3-figure">{"name": "d11-xtr-uncross", "source": "figs/D11/d11-xtr-uncross.py", "function": "uncross", "labels": ["fig:xtr-uncross"], "sha256": "c8c841970c78f3d205a355b919f0b642f7db146bf57e789683f383488d99416a", "alt": "Left, two red points R1, R2 drawn filled and two blue points B1, B2 drawn hollow, with the segments R1B1 and R2B2 crossing at a point O. Right, the same points with the new segments R1B2 and R2B1, which do not cross; the old segments are drawn thin and dashed."}</metadata>
+<metadata id="m3-figure">{"name": "d11-xtr-uncross", "source": "figs/D11/d11-xtr-uncross.py", "function": "uncross", "labels": ["fig:xtr-uncross"], "sha256": "92f4419ef353b057c656af0addfce045fccc22714ed598d6fd4cdee53c128e7d", "alt": "Left, two red points R1, R2 drawn filled and two blue points B1, B2 drawn hollow, with the segments R1B1 and R2B2 crossing at a point O. Right, the same points with the new segments R1B2 and R2B1, which do not cross; the old segments are drawn thin and dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

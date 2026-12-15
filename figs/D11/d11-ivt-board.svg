@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.42pt" height="132.64pt" viewBox="0 0 331.42 132.64">
 <!-- figure d11-ivt-board from figs/D11/d11-ivt-board.py, function board_fig; fig:ivt-board -->
-<metadata id="m3-figure">{"name": "d11-ivt-board", "source": "figs/D11/d11-ivt-board.py", "function": "board_fig", "labels": ["fig:ivt-board"], "sha256": "d8cf54a4501dd216900b29daa96605c28969abf81be10d8d124e8a2d96869930", "alt": "Five rows of boxes. The first row holds the numbers 1 to 10 with sum 55. Each later row has one box less: two numbers are erased and their difference is written at the end. The erased pair of each row is shaded. The sums at the end of the rows are all odd."}</metadata>
+<metadata id="m3-figure">{"name": "d11-ivt-board", "source": "figs/D11/d11-ivt-board.py", "function": "board_fig", "labels": ["fig:ivt-board"], "sha256": "9ca9e8a009d42a9b4c102bfab62ae1e7ee6d94db25f4093de00a1550a55ef6e6", "alt": "Five rows of boxes. The first row holds the numbers 1 to 10 with sum 55. Each later row has one box less: two numbers are erased and their difference is written at the end. The erased pair of each row is shaded. The sums at the end of the rows are all odd."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

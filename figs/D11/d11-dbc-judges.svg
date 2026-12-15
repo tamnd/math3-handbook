@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.35pt" height="127.46pt" viewBox="0 0 350.35 127.46">
 <!-- figure d11-dbc-judges from figs/D11/d11-dbc-judges.py, function judges; fig:dbc-judges -->
-<metadata id="m3-figure">{"name": "d11-dbc-judges", "source": "figs/D11/d11-dbc-judges.py", "function": "judges", "labels": ["fig:dbc-judges"], "sha256": "9903fdc49d7ccde28540b9486b20ed49cbb5d5d482f73d383f80039fd37425b7", "alt": "A table of 5 rows, the judges, and 8 columns, the contestants. Each column has two or three shaded cells for a pass. Under each column is the number of pairs of judges that agree on it, 4 in every column, 32 in all. Ten pairs of judges share these 32 agreements, so some pair agrees on at least 4 contestants."}</metadata>
+<metadata id="m3-figure">{"name": "d11-dbc-judges", "source": "figs/D11/d11-dbc-judges.py", "function": "judges", "labels": ["fig:dbc-judges"], "sha256": "acf62c9a52245d8a017fd15f382b02cc2831527455f50173a4ba25d04b235b05", "alt": "A table of 5 rows, the judges, and 8 columns, the contestants. Each column has two or three shaded cells for a pass. Under each column is the number of pairs of judges that agree on it, 4 in every column, 32 in all. Ten pairs of judges share these 32 agreements, so some pair agrees on at least 4 contestants."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

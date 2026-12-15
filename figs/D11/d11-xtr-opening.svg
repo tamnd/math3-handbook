@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190.35pt" height="184.83pt" viewBox="0 0 190.35 184.83">
 <!-- figure d11-xtr-opening from figs/D11/d11-xtr-opening.py, function opening; fig:xtr-opening -->
-<metadata id="m3-figure">{"name": "d11-xtr-opening", "source": "figs/D11/d11-xtr-opening.py", "function": "opening", "labels": ["fig:xtr-opening"], "sha256": "95dcb8d3a91e690c4934655bc2884adf093cc5f516e990e4dd4dc3fa1154b84c", "alt": "A triangle with its three medians meeting at the centroid G. The midpoints of the sides are marked, and the three lines through two midpoints are drawn dashed. The dashed line through the midpoints of the two upper sides is drawn thick, and a short segment with a right angle mark joins G to it: G and this line are the closest pair of a point and a line."}</metadata>
+<metadata id="m3-figure">{"name": "d11-xtr-opening", "source": "figs/D11/d11-xtr-opening.py", "function": "opening", "labels": ["fig:xtr-opening"], "sha256": "1ee1bb97f27b726994c817d96f96c3b8d44f8867373a69625c0627f2783aed6e", "alt": "A triangle with its three medians meeting at the centroid G. The midpoints of the sides are marked, and the three lines through two midpoints are drawn dashed. The dashed line through the midpoints of the two upper sides is drawn thick, and a short segment with a right angle mark joins G to it: G and this line are the closest pair of a point and a line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

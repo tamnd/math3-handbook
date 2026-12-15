@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.21pt" height="183.54pt" viewBox="0 0 334.21 183.54">
 <!-- figure d11-php-board from figs/D11/d11-php-board.py, function board; fig:php-board -->
-<metadata id="m3-figure">{"name": "d11-php-board", "source": "figs/D11/d11-php-board.py", "function": "board", "labels": ["fig:php-board"], "sha256": "fc3d9e426de2f3743ff2e88e4790d9050720934781dcbe78e95b16a0e20873f5", "alt": "An eight by eight board with the numbers 1 to 64 in a random order. The squares holding 1 and 64 are outlined. A path of shaded squares goes from 1 along its row and then along the column of 64. The step of the path with the largest difference between neighbours is drawn as a thick arrow."}</metadata>
+<metadata id="m3-figure">{"name": "d11-php-board", "source": "figs/D11/d11-php-board.py", "function": "board", "labels": ["fig:php-board"], "sha256": "9020cfad45c0df94e27695c14ddce024ab2a9183ee62be5214ae93079e3aad49", "alt": "An eight by eight board with the numbers 1 to 64 in a random order. The squares holding 1 and 64 are outlined. A path of shaded squares goes from 1 along its row and then along the column of 64. The step of the path with the largest difference between neighbours is drawn as a thick arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

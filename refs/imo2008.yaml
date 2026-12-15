@@ -1,0 +1,10 @@
+key: imo2008
+type: web
+authors: [International Mathematical Olympiad]
+title: "49th International Mathematical Olympiad, Madrid 2008: the problems"
+publisher: International Mathematical Olympiad
+year: 2008
+url: https://www.imo-official.org/assets/documents/problems/2008/2008_eng.pdf
+accessed: 2026-12-15
+open: true
+note: The official problems in English. Problem 5 compares the sequences of k switches of 2n lamps that end with lamps 1 to n on and the others off, with and without the condition that lamps n + 1 to 2n are never switched on, and asks for the ratio N/M.

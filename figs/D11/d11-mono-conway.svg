@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.59pt" height="175.74pt" viewBox="0 0 288.59 175.74">
 <!-- figure d11-mono-conway from figs/D11/d11-mono-conway.py, function conway; fig:mono-conway -->
-<metadata id="m3-figure">{"name": "d11-mono-conway", "source": "figs/D11/d11-mono-conway.py", "function": "conway", "labels": ["fig:mono-conway"], "sha256": "aaa33e455c94f6b2c4e728dc602948183cca6702819c95aee2d9629210c1bffc", "alt": "A grid of 11 columns and 8 rows. The bottom three rows, below a thick line, are shaded and hold a dot in each square: the soldiers. The square five rows above the line in the middle column is marked T. Every square shows its taxicab distance to T, from 0 at T to 12 in the bottom corners."}</metadata>
+<metadata id="m3-figure">{"name": "d11-mono-conway", "source": "figs/D11/d11-mono-conway.py", "function": "conway", "labels": ["fig:mono-conway"], "sha256": "ff165f8336c7f861ae9a85a9f5f1a0d55ae935b01257a58d12b3edbba3855f13", "alt": "A grid of 11 columns and 8 rows. The bottom three rows, below a thick line, are shaded and hold a dot in each square: the soldiers. The square five rows above the line in the middle column is marked T. Every square shows its taxicab distance to T, from 0 at T to 12 in the bottom corners."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

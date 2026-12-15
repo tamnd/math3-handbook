@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="171.98pt" height="172.99pt" viewBox="0 0 171.98 172.99">
 <!-- figure d11-php-square-points from figs/D11/d11-php-square-points.py, function square_points; fig:php-square-points -->
-<metadata id="m3-figure">{"name": "d11-php-square-points", "source": "figs/D11/d11-php-square-points.py", "function": "square_points", "labels": ["fig:php-square-points"], "sha256": "4a4e3e50fa258d42bfa19baddffd8bb5f8a124412d98c528b0fb11561922e2b9", "alt": "A square cut into a five by five grid of small squares, with 51 dots scattered over it. One small square is shaded; it holds at least three dots. A circle of radius one seventh around its centre passes just outside the corners of the shaded square."}</metadata>
+<metadata id="m3-figure">{"name": "d11-php-square-points", "source": "figs/D11/d11-php-square-points.py", "function": "square_points", "labels": ["fig:php-square-points"], "sha256": "284bd4c49570d18dbb9ceb425b02d54985d965380e6dda0abd42a351a0d4dab8", "alt": "A square cut into a five by five grid of small squares, with 51 dots scattered over it. One small square is shaded; it holds at least three dots. A circle of radius one seventh around its centre passes just outside the corners of the shaded square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
