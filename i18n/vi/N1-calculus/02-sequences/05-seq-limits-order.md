@@ -1,7 +1,7 @@
 ---
 title: Giới hạn và thứ tự
 source: content/N1-calculus/02-sequences/05-seq-limits-order.md
-source_hash: "f709e962"
+source_hash: "72957c4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $a_n \to a$ và $b_n \to b$, và giả sử $a_n \le b_n$ với mọi $n$ k�
 Giả sử $a > b$ và đặt $\varepsilon = (a - b)/2$. Với mọi $n$ đủ lớn, ta có cả $\lvert a_n - a \rvert < \varepsilon$ lẫn $\lvert b_n - b \rvert < \varepsilon$, do đó
 $$ a_n > a - \varepsilon = \frac{a + b}{2} = b + \varepsilon > b_n . $$
 Lấy một $n$ như vậy mà cũng thỏa $n \ge K$. Khi đó $a_n > b_n$, trái với giả thiết. Vậy $a \le b$.
+:::
+
+::: lean prop:limit-preserves-le
 :::
 
 Khi một vế là dãy hằng: nếu $a_n \le c$ với mọi $n$ đủ lớn và $a_n \to a$, thì $a \le c$. Tương tự, $a_n \ge c$ cho $a \ge c$.

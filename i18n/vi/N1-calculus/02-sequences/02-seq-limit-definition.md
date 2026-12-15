@@ -1,7 +1,7 @@
 ---
 title: Định nghĩa giới hạn
 source: content/N1-calculus/02-sequences/02-seq-limit-definition.md
-source_hash: "1da30b7b"
+source_hash: "2faeb2ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Vậy khoảng cách tới 2 nhỏ hơn $0.25$ khi $n + 1 > 4$, tức là với 
 Cho $(a_n)$ là một dãy số thực và $L \in \mathbb{R}$. Dãy dần tới $L$, và $L$ là **giới hạn** của $(a_n)$, nếu với mọi $\varepsilon > 0$ có một chỉ số $N$ sao cho
 $$ \lvert a_n - L \rvert < \varepsilon \quad \text{với mọi } n \ge N . $$
 Ta viết $a_n \to L$ hoặc $\lim_{n \to \infty} a_n = L$.
+:::
+
+::: lean def:sequence-limit
 :::
 
 Viết bằng ký hiệu, $a_n \to L$ có nghĩa là

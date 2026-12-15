@@ -12,6 +12,9 @@ $$ \lvert a_n - L \rvert < \varepsilon \quad \text{for all } n \ge N . $$
 We write $a_n \to L$ or $\lim_{n \to \infty} a_n = L$.
 :::
 
+::: lean def:sequence-limit
+:::
+
 In symbols, $a_n \to L$ means
 $$ \forall \varepsilon > 0 \;\; \exists N \;\; \forall n \ge N : \;\; \lvert a_n - L \rvert < \varepsilon . $$ {#eq:seq-limit-quantifiers}
 By @eq:reals-abs-interval the inequality $\lvert a_n - L \rvert < \varepsilon$ says $L - \varepsilon < a_n < L + \varepsilon$: the term lies in the open band of half-width $\varepsilon$ round $L$. @fig:seq-epsilon-band draws the band for two values of $\varepsilon$. The smaller $\varepsilon$ is, the later the index $N$ from which the terms stay inside.

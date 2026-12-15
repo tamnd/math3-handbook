@@ -14,6 +14,9 @@ $$ a_n > a - \varepsilon = \frac{a + b}{2} = b + \varepsilon > b_n . $$
 Take such an $n$ with $n \ge K$ as well. Then $a_n > b_n$, which contradicts the hypothesis. So $a \le b$.
 :::
 
+::: lean prop:limit-preserves-le
+:::
+
 With a constant sequence on one side: if $a_n \le c$ for all large $n$ and $a_n \to a$, then $a \le c$. In the same way $a_n \ge c$ gives $a \ge c$.
 
 ::: pitfall pit:seq-strict-not-preserved

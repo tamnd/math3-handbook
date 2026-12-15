@@ -1,7 +1,7 @@
 ---
 title: Dần tới vô cùng
 source: content/N1-calculus/02-sequences/07-seq-infinity.md
-source_hash: "d2f597ed"
+source_hash: "66c009a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Một dãy không bị chặn có số hạng nằm trên mỗi $M$, nhưng ch�
 ::: proof
 1. Cho $\varepsilon > 0$. Lấy $N$ sao cho $a_n > 1/\varepsilon$ với $n \ge N$. Khi đó $0 < 1/a_n < \varepsilon$ với $n \ge N$.
 2. Cho $M > 0$. Lấy $N$ sao cho $\lvert a_n \rvert < 1/M$ với $n \ge N$. Khi đó $0 < a_n < 1/M$, nên $1/a_n > M$ với $n \ge N$. Với $M \le 0$, mọi số hạng $1/a_n$ đều nằm trên $M$.
+:::
+
+::: lean prop:seq-reciprocal-infinity
 :::
 
 Điều kiện $a_n > 0$ ở phần 2 là cần thiết. Dãy $(-1)^n/n$ dần tới 0, nhưng $1/a_n = (-1)^n n$ nhận cả những giá trị dương lớn lẫn những giá trị âm lớn, và nó không dần tới $\infty$ cũng không dần tới $-\infty$.

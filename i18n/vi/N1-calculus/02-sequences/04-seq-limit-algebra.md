@@ -1,7 +1,7 @@
 ---
 title: Các quy tắc tính giới hạn
 source: content/N1-calculus/02-sequences/04-seq-limit-algebra.md
-source_hash: "f329b587"
+source_hash: "e940d572"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $$ \lvert a_n b_n - a b \rvert \le M \lvert b_n - b \rvert + \lvert b \rvert \lv
 4. Theo phần 3, chỉ cần chứng minh $1/b_n \to 1/b$. Lấy $\varepsilon = \lvert b \rvert / 2$ trong định nghĩa: có $N_1$ để $\lvert b_n - b \rvert < \lvert b \rvert / 2$ với $n \ge N_1$, và khi đó $\lvert b_n \rvert \ge \lvert b \rvert - \lvert b - b_n \rvert > \lvert b \rvert / 2$. Với các $n$ này,
 $$ \left\lvert \frac{1}{b_n} - \frac{1}{b} \right\rvert = \frac{\lvert b - b_n \rvert}{\lvert b_n \rvert \lvert b \rvert} < \frac{2}{\lvert b \rvert^2} \lvert b_n - b \rvert . $$
 Cho $\varepsilon > 0$, chọn $N_2$ sao cho $\lvert b_n - b \rvert < \varepsilon \lvert b \rvert^2 / 2$ với $n \ge N_2$. Với $n \ge \max(N_1, N_2)$, vế trái nhỏ hơn $\varepsilon$.
+:::
+
+::: lean thm:limit-algebra
 :::
 
 Chứng minh phần 3 tách sai số của tích thành hai phần, mỗi phần là một thừa số bị chặn nhân với một thừa số nhỏ. @fig:seq-limit-product vẽ @eq:seq-product-split dưới dạng diện tích.

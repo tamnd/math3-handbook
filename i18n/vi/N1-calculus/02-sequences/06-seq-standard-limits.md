@@ -1,7 +1,7 @@
 ---
 title: Các giới hạn cơ bản
 source: content/N1-calculus/02-sequences/06-seq-standard-limits.md
-source_hash: "b76ec096"
+source_hash: "66acd7e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Vế phải dần tới 0 theo @thm:limit-algebra, và định lý kẹp cho $\l
 2. Dãy là dãy hằng.
 
 3. Với $r = -1$, đây là @ex:seq-alternating-diverges. Nếu $\lvert r \rvert > 1$, viết $\lvert r \rvert = 1 + h$ với $h > 0$. Khi đó $\lvert r^n \rvert \ge 1 + nh$, số này lớn hơn mọi $M$ cho trước khi $n > M/h$. Vậy $(r^n)$ không bị chặn, và nó phân kỳ theo @prop:convergent-bounded.
+:::
+
+::: lean prop:geometric-sequence-limit
 :::
 
 Cận $1/(nh)$ trong chứng minh còn rất xa giá trị thật. Với $r = 0.5$ ta có $h = 1$, và tại $n = 10$ cận bằng $0.1$ trong khi $0.5^{10} \approx 0.00098$. Một cận yếu là đủ, vì nó dần tới 0. @fig:seq-geometric-sequences cho thấy ba kiểu dáng điệu.

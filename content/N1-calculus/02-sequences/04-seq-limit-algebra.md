@@ -29,6 +29,9 @@ $$ \left\lvert \frac{1}{b_n} - \frac{1}{b} \right\rvert = \frac{\lvert b - b_n \
 Given $\varepsilon > 0$, choose $N_2$ with $\lvert b_n - b \rvert < \varepsilon \lvert b \rvert^2 / 2$ for $n \ge N_2$. For $n \ge \max(N_1, N_2)$ the left side is less than $\varepsilon$.
 :::
 
+::: lean thm:limit-algebra
+:::
+
 The proof of part 3 splits the error of the product into two pieces, each a bounded factor times a small one. @fig:seq-limit-product draws @eq:seq-product-split as areas.
 
 ::: figure fig:seq-limit-product {fig=n1-limit-product width=0.62}

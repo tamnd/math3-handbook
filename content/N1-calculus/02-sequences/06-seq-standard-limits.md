@@ -28,6 +28,9 @@ The right side tends to 0 by @thm:limit-algebra, and the squeeze theorem gives $
 3. For $r = -1$ this is @ex:seq-alternating-diverges. If $\lvert r \rvert > 1$, write $\lvert r \rvert = 1 + h$ with $h > 0$. Then $\lvert r^n \rvert \ge 1 + nh$, which is larger than any given $M$ once $n > M/h$. So $(r^n)$ is unbounded, and it diverges by @prop:convergent-bounded.
 :::
 
+::: lean prop:geometric-sequence-limit
+:::
+
 The bound $1/(nh)$ in the proof is far from sharp. For $r = 0.5$ we have $h = 1$, and at $n = 10$ the bound is $0.1$ while $0.5^{10} \approx 0.00098$. A weak bound is enough, since it tends to 0. @fig:seq-geometric-sequences shows the three kinds of behaviour.
 
 ::: figure fig:seq-geometric-sequences {fig=n1-geometric-sequences width=1}

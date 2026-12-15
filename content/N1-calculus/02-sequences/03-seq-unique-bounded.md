@@ -14,6 +14,9 @@ $$ \lvert L - M \rvert \le \lvert L - a_n \rvert + \lvert a_n - M \rvert < 2 \va
 which is impossible. So $L = M$.
 :::
 
+::: lean thm:limit-unique
+:::
+
 @fig:seq-limit-unique shows the idea. The two bands of half-width $\lvert L - M \rvert / 2$ do not meet, and a tail of the sequence cannot lie in both at once.
 
 ::: figure fig:seq-limit-unique {fig=n1-limit-unique width=1}

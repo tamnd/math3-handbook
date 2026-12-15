@@ -38,6 +38,9 @@ An unbounded sequence has terms above each $M$, but only some of them. Tending t
 2. Let $M > 0$. Take $N$ with $\lvert a_n \rvert < 1/M$ for $n \ge N$. Then $0 < a_n < 1/M$, so $1/a_n > M$ for $n \ge N$. For $M \le 0$ every term $1/a_n$ is above $M$.
 :::
 
+::: lean prop:seq-reciprocal-infinity
+:::
+
 The condition $a_n > 0$ in part 2 is needed. The sequence $(-1)^n/n$ tends to 0, but $1/a_n = (-1)^n n$ takes large positive and large negative values, and it tends neither to $\infty$ nor to $-\infty$.
 
 ::: proposition prop:seq-infinity-rules (Rules for infinite limits)

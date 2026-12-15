@@ -1,7 +1,7 @@
 ---
 title: Tính duy nhất và tính bị chặn
 source: content/N1-calculus/02-sequences/03-seq-unique-bounded.md
-source_hash: "2447a6c7"
+source_hash: "ad8cb8fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Nếu $a_n \to L$ và $a_n \to M$, thì $L = M$.
 Giả sử $L \neq M$ và đặt $\varepsilon = \lvert L - M \rvert / 2 > 0$. Vì $a_n \to L$, có $N_1$ để $\lvert a_n - L \rvert < \varepsilon$ với $n \ge N_1$. Vì $a_n \to M$, có $N_2$ để $\lvert a_n - M \rvert < \varepsilon$ với $n \ge N_2$. Lấy $n = \max(N_1, N_2)$. Theo bất đẳng thức tam giác,
 $$ \lvert L - M \rvert \le \lvert L - a_n \rvert + \lvert a_n - M \rvert < 2 \varepsilon = \lvert L - M \rvert , $$
 điều này vô lý. Vậy $L = M$.
+:::
+
+::: lean thm:limit-unique
 :::
 
 @fig:seq-limit-unique minh họa ý tưởng này. Hai dải nửa bề rộng $\lvert L - M \rvert / 2$ không giao nhau, và một phần đuôi của dãy không thể nằm trong cả hai dải cùng lúc.
