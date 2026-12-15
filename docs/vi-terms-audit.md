@@ -179,9 +179,27 @@ A2 writes "cosin" once. Recommendation: use "côsin" when the A2 translator next
 
 - **irreducible.** P1 "xích tối giản" (Markov chains) and A2 "đa thức bất khả quy" are two concepts. The words follow the Vietnamese books of each field.
 - **remainder.** "số dư" (division of integers and of polynomials) and "phần dư" (the residual of least squares in A1 and the remainder of Taylor in N1) are different concepts.
-- **remainder theorem.** S17 "định lí Bézout" is the only use. F1 "định lý phần dư Trung Hoa" is the Chinese remainder theorem, a different theorem.
+- **remainder theorem.** S17 "định lý Bézout" is the only use. F1 "định lý phần dư Trung Hoa" is the Chinese remainder theorem, a different theorem.
 - **module of software.** "mô-đun Lean" in A1 Ch2 notes and P1 Ch12 notes is a software module, not the modulus. It keeps the hyphen.
 - **lognormal.** P1 "phân phối lôga chuẩn" (8 uses) is the usual Vietnamese name. It stays.
 - **maps onto.** "ánh xạ lên" in N2 (2) and A2 (7) is the verb "maps onto", not the noun "toàn ánh".
 - **recursion.** N2 Ch11 "công thức truy hồi" names a recursion formula, not the registry concept "hệ thức truy hồi tuyến tính".
 - **geometric series.** "chuỗi hình học" is used the same way in D1, N1, N2 and P1. Many Vietnamese books write "chuỗi cấp số nhân". A change would touch 81 uses and the N1 registry term; decide it in a separate pull request, if at all.
+
+## 4. Status of the recommendations
+
+The coordinator decided the open items in #826. These pull requests apply the decisions:
+
+- 2.1 "y" spelling: #839 (S1), #843 (S2), #847 (S5), #849 (S6), #853 (S9), #854 (S10), #856 (S11), #862 (S15, with the registry term "ký hiệu khoa học") and #865 (S17, with the three "định lý" registry terms). S3, S23 and S14 had no "i" forms. All vi text and the registry now use "y". "sĩ" and "tỉ" stay.
+- 2.2 indicator: #871 ("biến chỉ thị" in the registry, D1 and P1).
+- 2.3 number line: #849 changes the 24 uses of "tia số" in S6 to "trục số". S1 to S3 keep "tia số". The new registry concept for "trục số" is still open.
+- 2.5 less than: #843 (S2 "bé hơn") and #849 (S6 "nhỏ hơn"). S5 keeps "bé hơn", because the registry term proper-fraction is "phân số bé hơn 1".
+- 2.7 place value: #849 (S6, with the label of s6-front-pictures) and #862 (S15).
+- 2.9 constant term: #867 (S23). S17 changed in #844.
+- 2.10 distributive law: #862 (S15). A1 and A2 are still open.
+- 2.11 rational function: #865 (S17).
+- 2.12 factor theorem: #867 (S23 uses the registry term).
+- 2.13 row reduction and 2.18 cosine: #835 (A2).
+- 2.14 average speed: #856 (S11). S11 keeps "tốc độ" for plain speed.
+- 2.17 closed curve: #867 (S23).
+- Still open: 2.4, 2.6, 2.8, 2.15 and 2.16 (registry forms and concepts, and "hệ số góc"), and the S14 terms, which the S14 translator applies as it translates.
