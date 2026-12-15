@@ -7,7 +7,7 @@ budget: 400
 prerequisites: [D1, A1]
 lean_lib: D3
 chapters:
-  - 01-connectivity
+  - 01-graph-connectivity
   - 02-general-matchings
   - 03-factors
   - 04-hamiltonian-cycles
@@ -20,6 +20,6 @@ chapters:
   - 11-strongly-regular
   - 12-kuratowski
 source: content/D3-graph-theory/volume.yaml
-source_hash: "7d24197e"
+source_hash: "b6c40513"
 translator: agent
 reviewed_by: ""

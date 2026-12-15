@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/D3-graph-theory/00-front/01-d3-how-to-use.md
-source_hash: "90cad4df"
+source_hash: "68759917"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Mười hai chương của cuốn sách này với tên ngắn, tô màu theo ph
 
 ## Vì sao nên đọc
 
-Đồ thị mô hình hóa các mạng lưới đường sá, máy tính, phân tử, con người và công việc. Một câu hỏi về một mạng lưới thường là một câu hỏi về một đồ thị: bao nhiêu liên kết có thể hỏng trước khi mạng rời ra từng mảnh, ghép cặp các nút thế nào, xếp lịch các công việc xung đột nhau thế nào, vẽ mạng thế nào để không có giao điểm. Các định lý của cuốn sách này trả lời chính xác những câu hỏi như vậy, và nhiều chứng minh của chúng cũng là thuật toán. Cuốn sách chuẩn bị cho bạn đọc D4 Phương pháp xác suất, D7 Tổ hợp cực trị, D10 Lý thuyết đồ thị cấu trúc và D12 Thuật toán. Sách cũng chuẩn bị cho bạn đọc D13 Tập sắp thứ tự, dàn và matroid, D22 Lý thuyết đồ thị phổ và đồ thị giãn nở, và C7 Tối ưu tổ hợp.
+Đồ thị mô hình hóa các mạng lưới đường sá, máy tính, phân tử, con người và công việc. Một câu hỏi về một mạng lưới thường là một câu hỏi về một đồ thị. Bao nhiêu liên kết có thể hỏng trước khi mạng rời ra từng mảnh? Ta ghép cặp các nút, xếp lịch các công việc xung đột nhau, hay vẽ mạng mà không có giao điểm như thế nào? Các định lý của cuốn sách này trả lời chính xác những câu hỏi như vậy, và nhiều chứng minh của chúng cũng là thuật toán. Cuốn sách chuẩn bị cho bạn đọc D4 Phương pháp xác suất, D7 Tổ hợp cực trị, D10 Lý thuyết đồ thị cấu trúc và D12 Thuật toán. Sách cũng chuẩn bị cho bạn đọc D13 Tập sắp thứ tự, dàn và matroid, D22 Lý thuyết đồ thị phổ và đồ thị giãn nở, và C7 Tối ưu tổ hợp.
 
 D1 phát biểu năm định lý mà không chứng minh, và cuốn sách này chứng minh tất cả. Đó là định lý Tutte về cặp ghép hoàn hảo (Chương 2), định lý Brooks (Chương 5), định lý Vizing (Chương 6), định lý ma trận và cây (Chương 10) và định lý Kuratowski (Chương 12).
 
