@@ -1435,16 +1435,760 @@
 
 # S7 Shapes, Area and Volume
 # S7 Chapter 1
+- id: point
+  term:
+    en: point
+    vi: điểm
+    zh-CN: 点
+    ja: 点
+  reading:
+    ja: てん
+  forms:
+    en: [points]
+  home: S7/01-points-lines-angles/01-pla-points-and-lines
+  prerequisites: []
+- id: line-segment
+  term:
+    en: line segment
+    vi: đoạn thẳng
+    zh-CN: 线段
+    ja: 線分
+  reading:
+    ja: せんぶん
+  forms:
+    en: [line segments, segment, segments]
+  home: S7/01-points-lines-angles/01-pla-points-and-lines
+  prerequisites: [point, length]
+  mathlib: segment
+- id: straight-line
+  term:
+    en: line
+    vi: đường thẳng
+    zh-CN: 直线
+    ja: 直線
+  reading:
+    ja: ちょくせん
+  forms:
+    en: [lines]
+  home: S7/01-points-lines-angles/01-pla-points-and-lines
+  prerequisites: [line-segment]
+  mathlib: AffineSubspace
+- id: ray
+  term:
+    en: ray
+    vi: tia
+    zh-CN: 射线
+    ja: 半直線
+  reading:
+    ja: はんちょくせん
+  forms:
+    en: [rays]
+  home: S7/01-points-lines-angles/01-pla-points-and-lines
+  prerequisites: [point, straight-line]
+- id: angle-turn
+  term:
+    en: angle
+    vi: góc
+    zh-CN: 角
+    ja: 角
+  reading:
+    ja: かく
+  forms:
+    en: [angles]
+  home: S7/01-points-lines-angles/02-pla-angles
+  prerequisites: [ray]
+  mathlib: EuclideanGeometry.angle
+- id: vertex-of-angle
+  term:
+    en: vertex
+    vi: đỉnh
+    zh-CN: 顶点
+    ja: 頂点
+  reading:
+    ja: ちょうてん
+  forms:
+    en: [vertices]
+  home: S7/01-points-lines-angles/02-pla-angles
+  prerequisites: [angle-turn]
+- id: right-angle
+  term:
+    en: right angle
+    vi: góc vuông
+    zh-CN: 直角
+    ja: 直角
+  reading:
+    ja: ちょっかく
+  forms:
+    en: [right angles]
+  home: S7/01-points-lines-angles/03-pla-right-angles
+  prerequisites: [angle-turn]
+- id: acute-angle
+  term:
+    en: acute angle
+    vi: góc nhọn
+    zh-CN: 锐角
+    ja: 鋭角
+  reading:
+    ja: えいかく
+  forms:
+    en: [acute angles]
+  home: S7/01-points-lines-angles/03-pla-right-angles
+  prerequisites: [right-angle]
+- id: obtuse-angle
+  term:
+    en: obtuse angle
+    vi: góc tù
+    zh-CN: 钝角
+    ja: 鈍角
+  reading:
+    ja: どんかく
+  forms:
+    en: [obtuse angles]
+  home: S7/01-points-lines-angles/03-pla-right-angles
+  prerequisites: [right-angle, straight-angle]
+- id: straight-angle
+  term:
+    en: straight angle
+    vi: góc bẹt
+    zh-CN: 平角
+    ja: 平角
+  reading:
+    ja: へいかく
+  forms:
+    en: [straight angles]
+  home: S7/01-points-lines-angles/03-pla-right-angles
+  prerequisites: [angle-turn, straight-line]
+- id: perpendicular
+  term:
+    en: perpendicular
+    vi: vuông góc
+    zh-CN: 垂直
+    ja: 垂直
+  reading:
+    ja: すいちょく
+  home: S7/01-points-lines-angles/04-pla-perpendicular-parallel
+  prerequisites: [straight-line, right-angle]
+- id: parallel
+  term:
+    en: parallel
+    vi: song song
+    zh-CN: 平行
+    ja: 平行
+  reading:
+    ja: へいこう
+  home: S7/01-points-lines-angles/04-pla-perpendicular-parallel
+  prerequisites: [straight-line]
+  mathlib: AffineSubspace.Parallel
+- id: full-turn
+  term:
+    en: full turn
+    vi: một vòng
+    zh-CN: 一周
+    ja: 一回転
+  reading:
+    ja: いっかいてん
+  forms:
+    en: [full turns]
+  home: S7/01-points-lines-angles/05-pla-turns
+  prerequisites: [angle-turn]
+- id: clockwise
+  term:
+    en: clockwise
+    vi: theo chiều kim đồng hồ
+    zh-CN: 顺时针
+    ja: 時計回り
+  reading:
+    ja: とけいまわり
+  home: S7/01-points-lines-angles/05-pla-turns
+  prerequisites: [full-turn]
+- id: anticlockwise
+  term:
+    en: anticlockwise
+    vi: ngược chiều kim đồng hồ
+    zh-CN: 逆时针
+    ja: 反時計回り
+  reading:
+    ja: はんとけいまわり
+  home: S7/01-points-lines-angles/05-pla-turns
+  prerequisites: [clockwise]
 # S7 Chapter 2
+- id: degree
+  term:
+    en: degree
+    vi: độ
+    zh-CN: 度
+    ja: 度
+  reading:
+    ja: ど
+  forms:
+    en: [degrees]
+  home: S7/02-measuring-angles/01-prot-degrees
+  prerequisites: [full-turn, angle-turn]
+- id: protractor
+  term:
+    en: protractor
+    vi: thước đo góc
+    zh-CN: 量角器
+    ja: 分度器
+  reading:
+    ja: ぶんどき
+  forms:
+    en: [protractors]
+  home: S7/02-measuring-angles/02-prot-reading
+  prerequisites: [degree]
 # S7 Chapter 3
+- id: polygon
+  term:
+    en: polygon
+    vi: đa giác
+    zh-CN: 多边形
+    ja: 多角形
+  reading:
+    ja: たかくけい
+  forms:
+    en: [polygons]
+  home: S7/03-family-of-shapes/01-shp-polygons
+  prerequisites: [line-segment, vertex-of-angle, side]
+- id: pentagon
+  term:
+    en: pentagon
+    vi: hình ngũ giác
+    zh-CN: 五边形
+    ja: 五角形
+  reading:
+    ja: ごかくけい
+  forms:
+    en: [pentagons]
+  home: S7/03-family-of-shapes/01-shp-polygons
+  prerequisites: [polygon]
+- id: hexagon
+  term:
+    en: hexagon
+    vi: hình lục giác
+    zh-CN: 六边形
+    ja: 六角形
+  reading:
+    ja: ろっかくけい
+  forms:
+    en: [hexagons]
+  home: S7/03-family-of-shapes/01-shp-polygons
+  prerequisites: [polygon]
+- id: octagon
+  term:
+    en: octagon
+    vi: hình bát giác
+    zh-CN: 八边形
+    ja: 八角形
+  reading:
+    ja: はっかくけい
+  forms:
+    en: [octagons]
+  home: S7/03-family-of-shapes/01-shp-polygons
+  prerequisites: [polygon]
+- id: regular-polygon
+  term:
+    en: regular polygon
+    vi: đa giác đều
+    zh-CN: 正多边形
+    ja: 正多角形
+  reading:
+    ja: せいたかくけい
+  forms:
+    en: [regular polygons]
+  home: S7/03-family-of-shapes/01-shp-polygons
+  prerequisites: [polygon, degree]
+- id: equilateral-triangle
+  term:
+    en: equilateral triangle
+    vi: tam giác đều
+    zh-CN: 等边三角形
+    ja: 正三角形
+  reading:
+    ja: せいさんかくけい
+  forms:
+    en: [equilateral triangles]
+  home: S7/03-family-of-shapes/02-shp-triangles-by-sides
+  prerequisites: [triangle]
+- id: isosceles-triangle
+  term:
+    en: isosceles triangle
+    vi: tam giác cân
+    zh-CN: 等腰三角形
+    ja: 二等辺三角形
+  reading:
+    ja: にとうへんさんかくけい
+  forms:
+    en: [isosceles triangles]
+  home: S7/03-family-of-shapes/02-shp-triangles-by-sides
+  prerequisites: [triangle]
+- id: scalene-triangle
+  term:
+    en: scalene triangle
+    vi: tam giác thường
+    zh-CN: 不等边三角形
+    ja: 不等辺三角形
+  reading:
+    ja: ふとうへんさんかくけい
+  forms:
+    en: [scalene triangles]
+  home: S7/03-family-of-shapes/02-shp-triangles-by-sides
+  prerequisites: [triangle]
+- id: right-triangle
+  term:
+    en: right triangle
+    vi: tam giác vuông
+    zh-CN: 直角三角形
+    ja: 直角三角形
+  reading:
+    ja: ちょっかくさんかくけい
+  forms:
+    en: [right triangles]
+  home: S7/03-family-of-shapes/03-shp-triangles-by-angles
+  prerequisites: [triangle, right-angle]
+- id: acute-triangle
+  term:
+    en: acute triangle
+    vi: tam giác nhọn
+    zh-CN: 锐角三角形
+    ja: 鋭角三角形
+  reading:
+    ja: えいかくさんかくけい
+  forms:
+    en: [acute triangles]
+  home: S7/03-family-of-shapes/03-shp-triangles-by-angles
+  prerequisites: [triangle, acute-angle]
+- id: obtuse-triangle
+  term:
+    en: obtuse triangle
+    vi: tam giác tù
+    zh-CN: 钝角三角形
+    ja: 鈍角三角形
+  reading:
+    ja: どんかくさんかくけい
+  forms:
+    en: [obtuse triangles]
+  home: S7/03-family-of-shapes/03-shp-triangles-by-angles
+  prerequisites: [triangle, obtuse-angle]
+- id: quadrilateral
+  term:
+    en: quadrilateral
+    vi: tứ giác
+    zh-CN: 四边形
+    ja: 四角形
+  reading:
+    ja: しかくけい
+  forms:
+    en: [quadrilaterals]
+  home: S7/03-family-of-shapes/04-shp-quadrilaterals
+  prerequisites: [polygon]
+- id: trapezoid
+  term:
+    en: trapezoid
+    vi: hình thang
+    zh-CN: 梯形
+    ja: 台形
+  reading:
+    ja: だいけい
+  forms:
+    en: [trapezoids]
+  home: S7/03-family-of-shapes/04-shp-quadrilaterals
+  prerequisites: [quadrilateral, parallel]
+- id: parallelogram
+  term:
+    en: parallelogram
+    vi: hình bình hành
+    zh-CN: 平行四边形
+    ja: 平行四辺形
+  reading:
+    ja: へいこうしへんけい
+  forms:
+    en: [parallelograms]
+  home: S7/03-family-of-shapes/04-shp-quadrilaterals
+  prerequisites: [quadrilateral, parallel]
+- id: rhombus
+  term:
+    en: rhombus
+    vi: hình thoi
+    zh-CN: 菱形
+    ja: ひし形
+  reading:
+    ja: ひしがた
+  forms:
+    en: [rhombuses]
+  home: S7/03-family-of-shapes/04-shp-quadrilaterals
+  prerequisites: [parallelogram]
+- id: kite
+  term:
+    en: kite
+    vi: hình cánh diều
+    zh-CN: 筝形
+    ja: たこ形
+  reading:
+    ja: たこがた
+  forms:
+    en: [kites]
+  home: S7/03-family-of-shapes/04-shp-quadrilaterals
+  prerequisites: [quadrilateral]
+- id: diagonal
+  term:
+    en: diagonal
+    vi: đường chéo
+    zh-CN: 对角线
+    ja: 対角線
+  reading:
+    ja: たいかくせん
+  forms:
+    en: [diagonals]
+  home: S7/03-family-of-shapes/05-shp-family-tree
+  prerequisites: [polygon, line-segment]
 # S7 Chapter 4
+- id: line-of-symmetry
+  term:
+    en: line of symmetry
+    vi: trục đối xứng
+    zh-CN: 对称轴
+    ja: 対称の軸
+  reading:
+    ja: たいしょうのじく
+  forms:
+    en: [lines of symmetry]
+  home: S7/04-symmetry/01-symm-fold
+  prerequisites: [straight-line, flat-shape]
+- id: line-symmetric
+  term:
+    en: symmetric
+    vi: đối xứng
+    zh-CN: 轴对称
+    ja: 線対称
+  reading:
+    ja: せんたいしょう
+  home: S7/04-symmetry/01-symm-fold
+  prerequisites: [line-of-symmetry]
+- id: turn-symmetry
+  term:
+    en: turn symmetry
+    vi: đối xứng quay
+    zh-CN: 旋转对称
+    ja: 回転対称
+  reading:
+    ja: かいてんたいしょう
+  home: S7/04-symmetry/04-symm-turn
+  prerequisites: [full-turn, flat-shape]
 # S7 Chapter 5
+- id: perimeter
+  term:
+    en: perimeter
+    vi: chu vi
+    zh-CN: 周长
+    ja: 周りの長さ
+  reading:
+    ja: まわりのながさ
+  forms:
+    en: [perimeters]
+  home: S7/05-perimeter/01-perim-around
+  prerequisites: [length, flat-shape]
 # S7 Chapter 6
+- id: square-metre
+  term:
+    en: square metre
+    vi: mét vuông
+    zh-CN: 平方米
+    ja: 平方メートル
+  reading:
+    ja: へいほうメートル
+  forms:
+    en: [square metres]
+  home: S7/06-area-of-rectangles/02-arect-square-metres
+  prerequisites: [area, metre]
+- id: hectare
+  term:
+    en: hectare
+    vi: héc-ta
+    zh-CN: 公顷
+    ja: ヘクタール
+  reading:
+    ja: ヘクタール
+  forms:
+    en: [hectares]
+  home: S7/06-area-of-rectangles/02-arect-square-metres
+  prerequisites: [square-metre]
+- id: square-kilometre
+  term:
+    en: square kilometre
+    vi: ki-lô-mét vuông
+    zh-CN: 平方千米
+    ja: 平方キロメートル
+  reading:
+    ja: へいほうキロメートル
+  forms:
+    en: [square kilometres]
+  home: S7/06-area-of-rectangles/02-arect-square-metres
+  prerequisites: [square-metre]
+- id: composite-shape
+  term:
+    en: composite shape
+    vi: hình ghép
+    zh-CN: 组合图形
+    ja: 複合図形
+  reading:
+    ja: ふくごうずけい
+  forms:
+    en: [composite shapes]
+  home: S7/06-area-of-rectangles/04-arect-composite
+  prerequisites: [area, rectangle]
 # S7 Chapter 7
+- id: base-of-shape
+  term:
+    en: base
+    vi: đáy
+    zh-CN: 底
+    ja: 底辺
+  reading:
+    ja: ていへん
+  forms:
+    en: [bases]
+  home: S7/07-cut-and-move/01-cutm-base-and-height
+  prerequisites: [side, parallelogram]
+- id: height-of-shape
+  term:
+    en: height
+    vi: chiều cao
+    zh-CN: 高
+    ja: 高さ
+  reading:
+    ja: たかさ
+  forms:
+    en: [heights]
+  home: S7/07-cut-and-move/01-cutm-base-and-height
+  prerequisites: [base-of-shape, perpendicular]
 # S7 Chapter 8
+- id: centre-of-circle
+  term:
+    en: centre
+    vi: tâm
+    zh-CN: 圆心
+    ja: 中心
+  reading:
+    ja: ちゅうしん
+  forms:
+    en: [centres]
+  home: S7/08-around-a-circle/01-circum-parts
+  prerequisites: [circle, point]
+- id: radius
+  term:
+    en: radius
+    vi: bán kính
+    zh-CN: 半径
+    ja: 半径
+  reading:
+    ja: はんけい
+  forms:
+    en: [radii]
+  home: S7/08-around-a-circle/01-circum-parts
+  prerequisites: [centre-of-circle, line-segment]
+- id: diameter
+  term:
+    en: diameter
+    vi: đường kính
+    zh-CN: 直径
+    ja: 直径
+  reading:
+    ja: ちょっけい
+  forms:
+    en: [diameters]
+  home: S7/08-around-a-circle/01-circum-parts
+  prerequisites: [radius]
+- id: circumference
+  term:
+    en: circumference
+    vi: chu vi hình tròn
+    zh-CN: 圆周长
+    ja: 円周
+  reading:
+    ja: えんしゅう
+  forms:
+    en: [circumferences]
+  home: S7/08-around-a-circle/02-circum-measure
+  prerequisites: [circle, perimeter]
+- id: pi-ratio
+  term:
+    en: pi
+    vi: số pi
+    zh-CN: 圆周率
+    ja: 円周率
+  reading:
+    ja: えんしゅうりつ
+  home: S7/08-around-a-circle/03-circum-pi
+  prerequisites: [circumference, diameter]
+  mathlib: Real.pi
+- id: semicircle
+  term:
+    en: semicircle
+    vi: nửa hình tròn
+    zh-CN: 半圆
+    ja: 半円
+  reading:
+    ja: はんえん
+  forms:
+    en: [semicircles]
+  home: S7/08-around-a-circle/05-circum-parts-of-circles
+  prerequisites: [circle, diameter]
 # S7 Chapter 9
+- id: sector
+  term:
+    en: sector
+    vi: hình quạt
+    zh-CN: 扇形
+    ja: おうぎ形
+  reading:
+    ja: おうぎがた
+  forms:
+    en: [sectors]
+  home: S7/09-area-of-a-circle/02-disc-cut-and-move
+  prerequisites: [circle, radius]
 # S7 Chapter 10
+- id: volume
+  term:
+    en: volume
+    vi: thể tích
+    zh-CN: 体积
+    ja: 体積
+  reading:
+    ja: たいせき
+  forms:
+    en: [volumes]
+  home: S7/10-volume-of-boxes/01-cubv-fill-with-cubes
+  prerequisites: [solid-shape, cube]
+  mathlib: MeasureTheory.volume
+- id: unit-cube
+  term:
+    en: unit cube
+    vi: hình lập phương đơn vị
+    zh-CN: 单位立方体
+    ja: 単位立方体
+  reading:
+    ja: たんいりっぽうたい
+  forms:
+    en: [unit cubes]
+  home: S7/10-volume-of-boxes/01-cubv-fill-with-cubes
+  prerequisites: [cube, volume]
+- id: cubic-centimetre
+  term:
+    en: cubic centimetre
+    vi: xăng-ti-mét khối
+    zh-CN: 立方厘米
+    ja: 立方センチメートル
+  reading:
+    ja: りっぽうセンチメートル
+  forms:
+    en: [cubic centimetres]
+  home: S7/10-volume-of-boxes/02-cubv-cubic-units
+  prerequisites: [unit-cube, centimetre]
+- id: cubic-metre
+  term:
+    en: cubic metre
+    vi: mét khối
+    zh-CN: 立方米
+    ja: 立方メートル
+  reading:
+    ja: りっぽうメートル
+  forms:
+    en: [cubic metres]
+  home: S7/10-volume-of-boxes/02-cubv-cubic-units
+  prerequisites: [cubic-centimetre, metre]
+- id: cuboid
+  term:
+    en: cuboid
+    vi: hình hộp chữ nhật
+    zh-CN: 长方体
+    ja: 直方体
+  reading:
+    ja: ちょくほうたい
+  forms:
+    en: [cuboids]
+  home: S7/10-volume-of-boxes/03-cubv-layers
+  prerequisites: [rectangle, face, solid-shape]
+- id: capacity
+  term:
+    en: capacity
+    vi: dung tích
+    zh-CN: 容积
+    ja: 容積
+  reading:
+    ja: ようせき
+  home: S7/10-volume-of-boxes/04-cubv-litres
+  prerequisites: [volume]
 # S7 Chapter 11
+- id: edge-of-solid
+  term:
+    en: edge
+    vi: cạnh
+    zh-CN: 棱
+    ja: 辺
+  reading:
+    ja: へん
+  forms:
+    en: [edges]
+  home: S7/11-nets-and-surface-area/01-nets-faces-edges-vertices
+  prerequisites: [face, solid-shape]
+- id: vertex-of-solid
+  term:
+    en: vertex
+    vi: đỉnh
+    zh-CN: 顶点
+    ja: 頂点
+  reading:
+    ja: ちょうてん
+  forms:
+    en: [vertices]
+  home: S7/11-nets-and-surface-area/01-nets-faces-edges-vertices
+  prerequisites: [edge-of-solid]
+- id: prism
+  term:
+    en: prism
+    vi: hình lăng trụ
+    zh-CN: 棱柱
+    ja: 角柱
+  reading:
+    ja: かくちゅう
+  forms:
+    en: [prisms]
+  home: S7/11-nets-and-surface-area/01-nets-faces-edges-vertices
+  prerequisites: [polygon, face]
+- id: pyramid
+  term:
+    en: pyramid
+    vi: hình chóp
+    zh-CN: 棱锥
+    ja: 角錐
+  reading:
+    ja: かくすい
+  forms:
+    en: [pyramids]
+  home: S7/11-nets-and-surface-area/01-nets-faces-edges-vertices
+  prerequisites: [polygon, face]
+- id: net
+  term:
+    en: net
+    vi: hình khai triển
+    zh-CN: 展开图
+    ja: 展開図
+  reading:
+    ja: てんかいず
+  forms:
+    en: [nets]
+  home: S7/11-nets-and-surface-area/02-nets-of-a-cube
+  prerequisites: [face, cube]
+- id: surface-area-of-solid
+  term:
+    en: surface area
+    vi: diện tích toàn phần
+    zh-CN: 表面积
+    ja: 表面積
+  reading:
+    ja: ひょうめんせき
+  home: S7/11-nets-and-surface-area/04-nets-surface-area
+  prerequisites: [area, net]
 # S9 Ratio and Rate
 # Chapter 1
 - id: ratio
