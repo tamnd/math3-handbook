@@ -1,0 +1,11 @@
+key: bayes1763
+type: article
+authors: [Thomas Bayes]
+title: An essay towards solving a problem in the doctrine of chances
+venue: Philosophical Transactions of the Royal Society of London
+volume: "53"
+pages: 370-418
+year: 1763
+doi: 10.1098/rstl.1763.0053
+open: true
+note: Published after the death of Bayes by Richard Price. It finds the probability of a cause from an observed effect, the problem that Bayes's rule solves.

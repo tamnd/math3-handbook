@@ -702,6 +702,9 @@ symbols:
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
     volume: N1
+    local:
+      - scope: P1
+        meaning: the limit superior of a sequence of events, the event that infinitely many of them happen
   - latex: '\liminf .'
     meaning: the limit inferior of a sequence, the limit of the infima of its tails
     concept: limit-inferior
@@ -788,7 +791,7 @@ symbols:
     concept: sigma-algebra
     volume: P1
   - latex: '\mathbb{P}(.)'
-    meaning: the probability of the event A
+    meaning: the probability of the event A; with a bar, as \mathbb{P}(A \mid B), the conditional probability of A given B (Chapter 2)
     concept: probability-measure
     volume: P1
   - latex: '\sigma(.)'

@@ -1,0 +1,11 @@
+key: borel1909
+type: article
+authors: [Émile Borel]
+title: Les probabilités dénombrables et leurs applications arithmétiques
+venue: Rendiconti del Circolo Matematico di Palermo
+volume: "27"
+pages: 247-271
+year: 1909
+doi: 10.1007/BF03019651
+open: false
+note: Borel's paper on infinite sequences of independent trials, with the first form of the lemma of Borel and Cantelli and the strong law for coin tossing.

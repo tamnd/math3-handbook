@@ -1,0 +1,12 @@
+key: lindley1961
+type: article
+authors: [Dennis V. Lindley]
+title: Dynamic programming and decision theory
+venue: Applied Statistics
+volume: "10"
+number: "1"
+pages: 39-51
+year: 1961
+doi: 10.2307/2985407
+open: false
+note: Among other problems, Lindley solves the secretary problem by backward induction and finds the rule with the limit 1/e.
