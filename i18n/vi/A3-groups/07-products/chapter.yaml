@@ -1,0 +1,9 @@
+title: Tích trực tiếp và tích nửa trực tiếp
+budget: 28
+concepts: [direct-product, internal-direct-product, semidirect-product, subgroup-complement, group-extension, split-extension, wreath-product, hyperoctahedral-group]
+figures: [a3-sdp-opening, a3-sdp-torus-grid, a3-sdp-crt-diagonal, a3-sdp-dihedral-twist, a3-sdp-affine-line, a3-sdp-plane-isometries, a3-sdp-q8-lattice, a3-sdp-signed-permutations, a3-sdp-rubik-twists]
+sources: [holder1893, schur1904, zassenhaus1937, kaloujnine1948, joyner2008, gap-rubik, dummitfoote2004, rotman1995]
+source: content/A3-groups/07-products/chapter.yaml
+source_hash: "8ef4f4ae"
+translator: agent
+reviewed_by: ""

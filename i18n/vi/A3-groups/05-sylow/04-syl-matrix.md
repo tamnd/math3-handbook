@@ -1,7 +1,7 @@
 ---
 title: Nhóm con Sylow của các nhóm ma trận
 source: content/A3-groups/05-sylow/04-syl-matrix.md
-source_hash: "50a2baa8"
+source_hash: "e972c47c"
 translator: agent
 reviewed_by: ""
 ---
