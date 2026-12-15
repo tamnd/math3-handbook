@@ -1,7 +1,7 @@
 ---
 title: O nhỏ và phần dư dạng Peano
 source: content/N1-calculus/09-taylor/05-tay-little-o.md
-source_hash: "455b9f70"
+source_hash: "85a3c1c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Cho $m$ và $n$ là các số tự nhiên, và mọi khẳng định đều xét
 1. Cho $\varepsilon > 0$, lấy $\delta$ ứng với $\varepsilon/2$ cho cả $f$ và $g$, và lấy số nhỏ hơn trong hai số đó. Khi đó $|f + g| \le \varepsilon |x - a|^n$.
 2. Giả sử $|g(x)| \le C |x - a|^m$ khi $0 < |x - a| < \delta_1$. Cho $\varepsilon > 0$, lấy $\delta_2$ sao cho $|f(x)| \le (\varepsilon/C) |x - a|^n$. Khi $|x - a|$ nhỏ hơn cả hai số, $|f g| \le \varepsilon |x - a|^{m+n}$.
 3. Ta có $|x - a|^m = |x - a|^{m-n} |x - a|^n \le \varepsilon |x - a|^n$ khi $|x - a| < \min(1, \varepsilon)$, vì $m - n \ge 1$. Phần thứ hai suy ra từ đó, vì $|x - a|^m \le |x - a|^n$ khi $|x - a| < 1$.
+:::
+
+::: lean prop:tay-o-rules
 :::
 
 Với mỗi $n$, dạng Lagrange cho $R_n(x) = O\big((x - a)^{n+1}\big)$ khi $f^{(n+1)}$ bị chặn ở gần $a$, và do đó $R_n(x) = o\big((x - a)^n\big)$. Định lý tiếp theo nhận được cùng kết luận chỉ từ $n$ đạo hàm, và đạo hàm cuối cùng chỉ cần tồn tại tại điểm $a$.

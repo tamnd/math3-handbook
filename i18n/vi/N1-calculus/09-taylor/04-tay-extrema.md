@@ -1,7 +1,7 @@
 ---
 title: Cực trị và cấp tiếp xúc
 source: content/N1-calculus/09-taylor/04-tay-extrema.md
-source_hash: "bcd9f09a"
+source_hash: "c10b893e"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Cho $f$ khả vi trên một khoảng mở $I$ chứa $c$, cho $f'(c) = 0$, và 
 Giả sử $f''(c) > 0$. Vì $f'(c) = 0$,
 $$ f''(c) = \lim_{x \to c} \frac{f'(x) - f'(c)}{x - c} = \lim_{x \to c} \frac{f'(x)}{x - c} > 0 . $$
 Vậy tồn tại $\delta > 0$ với $(c - \delta, c + \delta) \subseteq I$ sao cho $f'(x)/(x - c) > 0$ khi $0 < |x - c| < \delta$. Khi đó $f'(x) < 0$ với $c - \delta < x < c$, và $f'(x) > 0$ với $c < x < c + \delta$. Theo @prop:derivative-sign-monotone, $f$ giảm ngặt trên khoảng $(c - \delta, c]$ và tăng ngặt trên khoảng $[c, c + \delta)$. Vậy $f(x) > f(c)$ khi $0 < |x - c| < \delta$. Với phần 2, áp dụng phần 1 cho $-f$.
+:::
+
+::: lean thm:second-derivative-test
 :::
 
 Chứng minh không dùng tính liên tục của $f''$. Nếu $f''$ liên tục, định lý Taylor cho một chứng minh ngắn hơn: $f(x) - f(c) = \tfrac12 f''(\xi)(x - c)^2$ với $\xi$ giữa $c$ và $x$, và $f''(\xi) > 0$ khi $x$ gần $c$.

@@ -47,3 +47,4 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - `EDITION` pins math3-lean v0.2.5 (commit `4af81dc8b443f22ae65bad1f5c5a5c918c26b8e1`), which adds N1 Chapters 7 to 11, and `lean/book.json` is the `book.json` of that release.
 - N1 Chapter 7 has its `::: lean` boxes, for the 13 ties that math3-lean v0.2.5 adds.
 - N1 Chapter 8 has its `::: lean` boxes, for the 19 ties that math3-lean v0.2.5 adds.
+- N1 Chapter 9 has its `::: lean` boxes, for the 12 ties that math3-lean v0.2.5 adds.

@@ -12,6 +12,9 @@ Let $p(x) = \sum_{k=0}^{n} c_k (x - a)^k$. Then $p^{(k)}(a) = k!\, c_k$ for $0 \
 By @prop:power-rule and the chain rule, the derivative of order $k$ of $(x - a)^j$ is $j(j - 1) \cdots (j - k + 1)(x - a)^{j - k}$ for $k \le j$, and 0 for $k > j$. At $x = a$ this is 0 unless $k = j$, and for $k = j$ it is $k!$. So only the term with $j = k$ contributes to $p^{(k)}(a)$, and it gives $k!\, c_k$.
 :::
 
+::: lean lem:tay-coefficients
+:::
+
 So $c_k = p^{(k)}(a)/k!$, and a polynomial of degree at most $n$ is determined by its value and its first $n$ derivatives at one point. This gives the polynomial we want.
 
 ::: definition def:taylor-polynomial (Taylor polynomial)

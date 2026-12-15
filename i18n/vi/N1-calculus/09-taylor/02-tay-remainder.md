@@ -1,7 +1,7 @@
 ---
 title: Phần dư
 source: content/N1-calculus/09-taylor/02-tay-remainder.md
-source_hash: "184a7d79"
+source_hash: "1277d90c"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Với $n = 0$, đa thức $T_0$ là hằng số $f(a)$, và định lý giá tr�
 ::: theorem thm:taylor-lagrange (Định lý Taylor với phần dư dạng Lagrange)
 Cho $f$ khả vi $n + 1$ lần trên một khoảng mở $I$, và cho $a, x \in I$ với $x \ne a$. Khi đó tồn tại $\xi$ nằm thực sự giữa $a$ và $x$ sao cho
 $$ f(x) = T_n(x) + \frac{f^{(n+1)}(\xi)}{(n+1)!} (x - a)^{n+1} . $$ {#eq:tay-lagrange}
+:::
+
+::: lean thm:taylor-lagrange
 :::
 
 ::: theorem thm:taylor-cauchy (Định lý Taylor với phần dư dạng Cauchy)

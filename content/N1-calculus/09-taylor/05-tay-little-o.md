@@ -30,6 +30,9 @@ Let $m$ and $n$ be natural numbers, and let all statements be for $x \to a$.
 3. We have $|x - a|^m = |x - a|^{m-n} |x - a|^n \le \varepsilon |x - a|^n$ when $|x - a| < \min(1, \varepsilon)$, since $m - n \ge 1$. The second part follows, since $|x - a|^m \le |x - a|^n$ for $|x - a| < 1$.
 :::
 
+::: lean prop:tay-o-rules
+:::
+
 For each $n$ the Lagrange form gives $R_n(x) = O\big((x - a)^{n+1}\big)$ when $f^{(n+1)}$ is bounded near $a$, and so $R_n(x) = o\big((x - a)^n\big)$. The next theorem gets the same conclusion from only $n$ derivatives, and the last one only at the point $a$.
 
 ::: theorem thm:taylor-peano (Taylor's theorem with the Peano remainder)

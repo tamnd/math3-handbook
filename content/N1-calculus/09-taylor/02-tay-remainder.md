@@ -9,6 +9,9 @@ Let $f$ be $n + 1$ times differentiable on an open interval $I$, and let $a, x \
 $$ f(x) = T_n(x) + \frac{f^{(n+1)}(\xi)}{(n+1)!} (x - a)^{n+1} . $$ {#eq:tay-lagrange}
 :::
 
+::: lean thm:taylor-lagrange
+:::
+
 ::: theorem thm:taylor-cauchy (Taylor's theorem with the Cauchy remainder)
 Under the hypotheses of @thm:taylor-lagrange there is a $\xi$ strictly between $a$ and $x$ with
 $$ R_n(x) = \frac{f^{(n+1)}(\xi)}{n!} (x - \xi)^n (x - a) . $$ {#eq:tay-cauchy}

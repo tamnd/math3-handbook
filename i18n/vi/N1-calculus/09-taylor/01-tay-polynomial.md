@@ -1,7 +1,7 @@
 ---
 title: Đa thức Taylor
 source: content/N1-calculus/09-taylor/01-tay-polynomial.md
-source_hash: "81ba8fa1"
+source_hash: "271d3a5f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $p(x) = \sum_{k=0}^{n} c_k (x - a)^k$. Khi đó $p^{(k)}(a) = k!\, c_k$ vớ
 
 ::: proof
 Theo @prop:power-rule và quy tắc dây chuyền, đạo hàm cấp $k$ của $(x - a)^j$ là $j(j - 1) \cdots (j - k + 1)(x - a)^{j - k}$ với $k \le j$, và bằng 0 với $k > j$. Tại $x = a$, đạo hàm này bằng 0 trừ khi $k = j$, và với $k = j$ nó bằng $k!$. Vậy chỉ có số hạng với $j = k$ đóng góp vào $p^{(k)}(a)$, và nó cho $k!\, c_k$.
+:::
+
+::: lean lem:tay-coefficients
 :::
 
 Vậy $c_k = p^{(k)}(a)/k!$, và một đa thức bậc không quá $n$ được xác định bởi giá trị và $n$ đạo hàm đầu tiên của nó tại một điểm. Điều này cho ta đa thức cần tìm.

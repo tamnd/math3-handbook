@@ -17,6 +17,9 @@ $$ \exp(-1/x^2) < m!\, x^{2m} . $$
 By @ex:tay-exp-remainder, $\exp(s) > s^m/m!$ for all $s > 0$. Put $s = 1/x^2$. Then $\exp(1/x^2) > 1/(m!\, x^{2m})$, and we take reciprocals.
 :::
 
+::: lean lem:tay-exp-small
+:::
+
 So $|x|^{-j} \exp(-1/x^2) < m!\, |x|^{2m - j}$, and for $2m > j$ the right side tends to 0 as $x \to 0$. A negative power of $|x|$ does not prevent $\exp(-1/x^2)$ from tending to 0.
 
 ::: example ex:tay-flat (A smooth function with all derivatives 0 at 0)

@@ -1,7 +1,7 @@
 ---
 title: Khi phần dư không dần tới 0
 source: content/N1-calculus/09-taylor/06-tay-flat.md
-source_hash: "d1b6fbef"
+source_hash: "57f6f45e"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ \exp(-1/x^2) < m!\, x^{2m} . $$
 
 ::: proof
 Theo @ex:tay-exp-remainder, $\exp(s) > s^m/m!$ với mọi $s > 0$. Đặt $s = 1/x^2$. Khi đó $\exp(1/x^2) > 1/(m!\, x^{2m})$, và ta lấy nghịch đảo hai vế.
+:::
+
+::: lean lem:tay-exp-small
 :::
 
 Vậy $|x|^{-j} \exp(-1/x^2) < m!\, |x|^{2m - j}$, và khi $2m > j$ vế phải dần tới 0 khi $x \to 0$. Một lũy thừa âm của $|x|$ không ngăn được $\exp(-1/x^2)$ dần tới 0.

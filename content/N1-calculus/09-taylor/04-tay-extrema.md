@@ -17,6 +17,9 @@ $$ f''(c) = \lim_{x \to c} \frac{f'(x) - f'(c)}{x - c} = \lim_{x \to c} \frac{f'
 So there is a $\delta > 0$ with $(c - \delta, c + \delta) \subseteq I$ such that $f'(x)/(x - c) > 0$ for $0 < |x - c| < \delta$. Then $f'(x) < 0$ for $c - \delta < x < c$, and $f'(x) > 0$ for $c < x < c + \delta$. By @prop:derivative-sign-monotone, $f$ is strictly decreasing on the interval $(c - \delta, c]$ and strictly increasing on the interval $[c, c + \delta)$. So $f(x) > f(c)$ for $0 < |x - c| < \delta$. For 2, apply 1 to $-f$.
 :::
 
+::: lean thm:second-derivative-test
+:::
+
 The proof does not use the continuity of $f''$. If $f''$ is continuous, Taylor's theorem gives a shorter proof: $f(x) - f(c) = \tfrac12 f''(\xi)(x - c)^2$ with $\xi$ between $c$ and $x$, and $f''(\xi) > 0$ for $x$ near $c$.
 
 ::: example ex:tay-second-test (A cubic)
