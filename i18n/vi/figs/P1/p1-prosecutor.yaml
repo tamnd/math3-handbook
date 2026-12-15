@@ -1,0 +1,8 @@
+# The labels of figs/P1/p1-prosecutor.py in Vietnamese.
+'1 000 000 innocent': '1 000 000 người vô tội'
+'10 match': '10 khớp'
+'(a)~$\mathbb{P}(\text{match} \mid \text{innocent}) = 1/100000$': '(a)~$\mathbb{P}(\text{khớp} \mid \text{vô tội}) = 1/100000$'
+'$\text{10 innocent}$': '$\text{10 vô tội}$'
+'$\text{guilty}$': '$\text{có tội}$'
+'the 11 people who match': '11 người khớp'
+'(b)~$\mathbb{P}(\text{innocent} \mid \text{match}) = 10/11$': '(b)~$\mathbb{P}(\text{vô tội} \mid \text{khớp}) = 10/11$'

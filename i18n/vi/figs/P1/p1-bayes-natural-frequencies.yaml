@@ -1,0 +1,7 @@
+# The labels of figs/P1/p1-bayes-natural-frequencies.py in Vietnamese.
+'1 sick, test negative': '1 bệnh, âm tính'
+'19 sick, test positive': '19 bệnh, dương tính'
+'49 healthy, test positive': '49 khỏe, dương tính'
+'931 healthy, test negative': '931 khỏe, âm tính'
+'positive: 19 + 49 = 68': 'dương tính: 19 + 49 = 68'
+'sick among them: 19': 'trong đó bị bệnh: 19'
