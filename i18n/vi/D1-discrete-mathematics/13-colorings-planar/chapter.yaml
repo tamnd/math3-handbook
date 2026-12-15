@@ -1,0 +1,9 @@
+title: Tô màu và đồ thị phẳng
+budget: 24
+concepts: [coloring, chromatic-number, clique, independent-set, greedy-coloring, plane-graph, planar-graph, face-of-plane-graph, kempe-chain, edge-coloring, chromatic-index]
+figures: [d1-map-coloring, d1-greedy-order, d1-odd-cycle-colors, d1-plane-graph-faces, d1-euler-formula-steps, d1-k5-k33, d1-five-color-kempe, d1-platonic-graphs]
+sources: [west2001, diestel2017, aigner2018, lovasz2003, wilson2014, appel1977, robertson1997, gonthier2008, kempe1879, brooks1941, mycielski1955, welsh1967, kuratowski1930, richeson2008]
+source: content/D1-discrete-mathematics/13-colorings-planar/chapter.yaml
+source_hash: "6b066151"
+translator: agent
+reviewed_by: ""
