@@ -1,0 +1,21 @@
+code: S12
+title: Geometry and Transformations
+slug: geometry-and-transformations
+level: middle
+grades: [7, 8]
+budget: 300
+prerequisites: [S11]
+lean_lib: S12
+chapters:
+  - 01-angles-and-parallels
+  - 02-triangle-angle-sum
+  - 03-ruler-and-compass
+  - 04-slides-flips-turns
+  - 05-congruent-shapes
+  - 06-similar-shapes
+  - 07-squares-and-roots
+  - 08-root-two
+  - 09-pythagoras
+  - 10-distance-in-the-plane
+  - 11-prisms-and-cylinders
+  - 12-cones-and-spheres

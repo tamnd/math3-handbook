@@ -463,6 +463,31 @@ symbols:
     concept: sample-covariance
     volume: A1
 
+  # S12 Geometry and Transformations
+  # S12 Chapter 1
+
+  # S12 Chapter 2
+
+  # S12 Chapter 3
+
+  # S12 Chapter 4
+
+  # S12 Chapter 5
+
+  # S12 Chapter 6
+
+  # S12 Chapter 7
+
+  # S12 Chapter 8
+
+  # S12 Chapter 9
+
+  # S12 Chapter 10
+
+  # S12 Chapter 11
+
+  # S12 Chapter 12
+
   # S23 Vectors and Complex Numbers
   - latex: '\overrightarrow{.}'
     meaning: the vector of the directed segment from one point to another, as \overrightarrow{AB}
