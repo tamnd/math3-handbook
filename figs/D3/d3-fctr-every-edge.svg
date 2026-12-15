@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="116.43pt" height="119.95pt" viewBox="0 0 116.43 119.95">
-<!-- figure d3-fctr-every-edge from figs/D3/d3-fctr-every-edge.py, function every_edge; no label -->
-<metadata id="m3-figure">{"name": "d3-fctr-every-edge", "source": "figs/D3/d3-fctr-every-edge.py", "function": "every_edge", "labels": [], "sha256": "49d08c5b59dd9c63a5c41fff6a786740228321647c21e4b1dec6b302bcf798fa", "alt": "The Petersen graph: an outer pentagon, an inner five-pointed star and five spokes. The top dot x and the dot y below it on the spoke are marked; the spoke xy is drawn thick in the accent color. The two outer lines at x are dashed. Four more thick lines complete a perfect matching."}</metadata>
+<!-- figure d3-fctr-every-edge from figs/D3/d3-fctr-every-edge.py, function every_edge; fig:fctr-every-edge -->
+<metadata id="m3-figure">{"name": "d3-fctr-every-edge", "source": "figs/D3/d3-fctr-every-edge.py", "function": "every_edge", "labels": ["fig:fctr-every-edge"], "sha256": "49d08c5b59dd9c63a5c41fff6a786740228321647c21e4b1dec6b302bcf798fa", "alt": "The Petersen graph: an outer pentagon, an inner five-pointed star and five spokes. The top dot x and the dot y below it on the spoke are marked; the spoke xy is drawn thick in the accent color. The two outer lines at x are dashed. Four more thick lines complete a perfect matching."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

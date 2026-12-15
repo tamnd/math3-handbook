@@ -2031,6 +2031,9 @@ symbols:
     meaning: the conjugacy class of an element x
     concept: conjugacy-class
     volume: A3
+    local:
+      - scope: D3
+        meaning: the closure of the graph G
   - latex: 'C_G(.)'
     meaning: the centralizer of an element x in G
     concept: centralizer
@@ -2362,6 +2365,11 @@ symbols:
   - latex: "\\beta'(.)"
     meaning: the edge cover number of a graph G, the smallest size of an edge cover
     concept: edge-cover
+    volume: D3
+  # D3 Graph Theory, Chapter 4
+  - latex: 't(.)'
+    meaning: the toughness of the graph G
+    concept: graph-toughness
     volume: D3
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'

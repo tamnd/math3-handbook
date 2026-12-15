@@ -1,0 +1,12 @@
+key: bellman1962
+type: article
+authors: [Richard Bellman]
+title: Dynamic programming treatment of the travelling salesman problem
+journal: Journal of the ACM
+volume: 9
+number: 1
+year: 1962
+pages: 61-63
+doi: 10.1145/321105.321111
+open: false
+note: Solves the traveling salesman problem by a dynamic program over the subsets of the cities, in time about 2^n n^2.

@@ -1,0 +1,12 @@
+key: tutte1946
+type: article
+authors: [William Thomas Tutte]
+title: On Hamiltonian circuits
+journal: Journal of the London Mathematical Society
+volume: s1-21
+number: 2
+year: 1946
+pages: 98-101
+doi: 10.1112/jlms/s1-21.2.98
+open: false
+note: Gives a 3-connected cubic plane graph without a Hamiltonian cycle, which disproves a conjecture of Tait.

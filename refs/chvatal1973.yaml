@@ -1,0 +1,12 @@
+key: chvatal1973
+type: article
+authors: [Vašek Chvátal]
+title: Tough graphs and Hamiltonian circuits
+journal: Discrete Mathematics
+volume: 5
+number: 3
+year: 1973
+pages: 215-228
+doi: 10.1016/0012-365X(73)90138-6
+open: false
+note: Defines the toughness of a graph, shows that Hamiltonian graphs are 1-tough, and conjectures that some fixed toughness forces a Hamiltonian cycle.

@@ -10,7 +10,7 @@ chapters:
   - 01-graph-connectivity
   - 02-general-matchings
   - 03-factors
-  - 04-hamiltonian-cycles
+  - 04-hamiltonicity
   - 05-vertex-coloring
   - 06-edge-coloring
   - 07-list-coloring

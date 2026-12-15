@@ -1,0 +1,12 @@
+key: bauer2000
+type: article
+authors: [Douglas Bauer, Hajo Broersma, Henk Jan Veldman]
+title: Not every 2-tough graph is Hamiltonian
+journal: Discrete Applied Mathematics
+volume: 99
+number: 1-3
+year: 2000
+pages: 317-321
+doi: 10.1016/S0166-218X(99)00141-9
+open: false
+note: Builds, for every positive epsilon, a graph with toughness at least 9/4 - epsilon that has no Hamiltonian cycle.

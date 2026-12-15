@@ -1,0 +1,12 @@
+key: held1962
+type: article
+authors: [Michael Held, Richard M. Karp]
+title: A dynamic programming approach to sequencing problems
+journal: Journal of the Society for Industrial and Applied Mathematics
+volume: 10
+number: 1
+year: 1962
+pages: 196-210
+doi: 10.1137/0110015
+open: false
+note: The dynamic program over subsets for the traveling salesman problem and other problems of ordering, found independently of Bellman.

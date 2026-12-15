@@ -1,0 +1,12 @@
+key: chvatal1972
+type: article
+authors: [Vašek Chvátal, Paul Erdős]
+title: A note on Hamiltonian circuits
+journal: Discrete Mathematics
+volume: 2
+number: 2
+year: 1972
+pages: 111-113
+doi: 10.1016/0012-365X(72)90079-9
+open: false
+note: Proves that a graph with at least three vertices whose connectivity is at least its independence number is Hamiltonian, by a longest cycle and Menger's theorem.

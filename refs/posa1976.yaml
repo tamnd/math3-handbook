@@ -1,0 +1,12 @@
+key: posa1976
+type: article
+authors: [Lajos Pósa]
+title: Hamiltonian circuits in random graphs
+journal: Discrete Mathematics
+volume: 14
+number: 4
+year: 1976
+pages: 359-364
+doi: 10.1016/0012-365X(76)90068-6
+open: false
+note: Introduces the rotations of a longest path and uses them to show that a random graph with about C n log n edges is Hamiltonian with high probability.

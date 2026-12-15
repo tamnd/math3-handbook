@@ -1664,3 +1664,59 @@
     vi: [các f-nhân tử]
   home: D3/03-factors/05-fctr-f-factor
   prerequisites: [graph-factor, vertex-degree]
+# D3 Chapter 4 Hamiltonian cycles
+- id: hamiltonian-path
+  term:
+    en: Hamiltonian path
+    vi: đường đi Hamilton
+  forms:
+    en: [Hamiltonian paths]
+    vi: [các đường đi Hamilton]
+  home: D3/04-hamiltonicity/01-ham-ore
+  prerequisites: [graph-path]
+- id: hamiltonian-graph
+  term:
+    en: Hamiltonian graph
+    vi: đồ thị Hamilton
+  forms:
+    en: [Hamiltonian graphs, Hamiltonian]
+    vi: [các đồ thị Hamilton]
+  home: D3/04-hamiltonicity/01-ham-ore
+  prerequisites: [hamiltonian-cycle]
+  mathlib: SimpleGraph.IsHamiltonian
+- id: traceable-graph
+  term:
+    en: traceable graph
+    vi: đồ thị có đường đi Hamilton
+  forms:
+    en: [traceable graphs, traceable]
+    vi: [có đường đi Hamilton]
+  home: D3/04-hamiltonicity/01-ham-ore
+  prerequisites: [hamiltonian-path]
+- id: hamiltonian-closure
+  term:
+    en: closure of a graph
+    vi: bao đóng của đồ thị
+  forms:
+    en: [closure, Bondy-Chvátal closure, closures]
+    vi: [bao đóng]
+  home: D3/04-hamiltonicity/02-ham-closure
+  prerequisites: [vertex-degree, hamiltonian-graph]
+- id: graph-toughness
+  term:
+    en: toughness
+    vi: độ bền của đồ thị
+  forms:
+    en: [tough, t-tough, 1-tough]
+    vi: [độ bền]
+  home: D3/04-hamiltonicity/04-ham-toughness
+  prerequisites: [connected-component, k-connected-graph]
+- id: grinberg-formula
+  term:
+    en: Grinberg's formula
+    vi: công thức Grinberg
+  forms:
+    en: [Grinberg formula]
+    vi: [công thức Grinberg]
+  home: D3/04-hamiltonicity/05-ham-obstructions
+  prerequisites: [plane-graph, hamiltonian-cycle]
