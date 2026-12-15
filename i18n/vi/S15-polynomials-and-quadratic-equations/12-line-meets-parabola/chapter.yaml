@@ -1,0 +1,9 @@
+title: "Đường thẳng gặp parabol: hệ phương trình có một phương trình bậc hai"
+budget: 28
+concepts: [linear-quadratic-system, tangent-to-parabola, symmetric-system]
+figures: [s15-sys-opening, s15-sys-substitution, s15-sys-three-lines, s15-sys-vertical, s15-sys-tangents, s15-sys-from-point, s15-sys-lines-origin, s15-sys-circle, s15-sys-rectangle, s15-sys-two-parabolas]
+sources: [oconnor2002f, oconnor1997d, heath1897, gelfand1993, rusczyk2007, jacobs1979, kodaira1992b]
+source: content/S15-polynomials-and-quadratic-equations/12-line-meets-parabola/chapter.yaml
+source_hash: "98917c13"
+translator: agent
+reviewed_by: ""
