@@ -3349,6 +3349,13 @@
   home: S14/06-two-conditions/01-tcs-systems
   prerequisites: [system-of-equations, solution]
 
+- id: substitution-method
+  term:
+    en: substitution method
+    vi: phương pháp thế
+  home: S14/07-substitution-method/01-sub-method
+  prerequisites: [system-of-equations, substitution]
+
 # S15 Polynomials and Quadratic Equations
 - id: power
   term:
