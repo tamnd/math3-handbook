@@ -1,0 +1,11 @@
+key: cantor1884
+type: article
+authors: [Georg Cantor]
+title: "De la puissance des ensembles parfaits de points"
+journal: Acta Mathematica
+volume: 4
+year: 1884
+pages: 381-392
+doi: 10.1007/BF02418423
+open: false
+note: In French, an extract of a letter to the editor. Builds the function that is constant on each middle third removed from [0, 1], now called the Cantor function.

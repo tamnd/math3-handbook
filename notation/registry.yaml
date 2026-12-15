@@ -966,3 +966,28 @@ symbols:
     meaning: Simpson's rule with n panels for the integral of f, n even, as S_n(f)
     concept: simpson-rule
     volume: N1
+  # P1 Probability, Chapter 3
+  - latex: '\mu_X'
+    meaning: the distribution of the random variable X, the probability B ↦ P(X ∈ B) on the Borel sets
+    concept: distribution
+    volume: P1
+  - latex: 'X \sim \mu'
+    meaning: the random variable X has the distribution μ
+    concept: distribution
+    volume: P1
+  - latex: 'F_X(.)'
+    meaning: the distribution function of X, the function x ↦ P(X ≤ x)
+    concept: distribution-function
+    volume: P1
+  - latex: 'p_X(.)'
+    meaning: the probability mass function of X, the function x ↦ P(X = x)
+    concept: probability-mass-function
+    volume: P1
+  - latex: 'f_X(.)'
+    meaning: a density of X
+    concept: density
+    volume: P1
+  - latex: 'F_X^{-1}(.)'
+    meaning: 'the quantile function of X, the function u ↦ inf {x : F_X(x) ≥ u} on (0, 1)'
+    concept: quantile-function
+    volume: P1
