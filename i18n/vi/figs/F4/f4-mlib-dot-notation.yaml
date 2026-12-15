@@ -1,0 +1,13 @@
+# The labels of figs/F4/f4-mlib-dot-notation.py in Vietnamese.
+'what you write': 'điều bạn viết'
+'\texttt{h.trans\ h''}': '\texttt{h.trans\ h''}'
+'\texttt{f.ker}': '\texttt{f.ker}'
+'the head of the type of h or f': 'đầu của kiểu của h hoặc f'
+'\texttt{h\ :\ LT.lt\ a\ b}': '\texttt{h\ :\ LT.lt\ a\ b}'
+'\texttt{f\ :\ LinearMap\ (RingHom.id\ $\mathbb{R}$)\ V\ W}': '\texttt{f\ :\ LinearMap\ (RingHom.id\ $\mathbb{R}$)\ V\ W}'
+'the head and the field name': 'đầu và tên trường'
+'\texttt{LT.lt.trans}': '\texttt{LT.lt.trans}'
+'\texttt{LinearMap.ker}': '\texttt{LinearMap.ker}'
+'what Lean elaborates': 'điều Lean elaborate ra'
+'\texttt{LT.lt.trans\ h\ h''}': '\texttt{LT.lt.trans\ h\ h''}'
+'\texttt{LinearMap.ker\ f}': '\texttt{LinearMap.ker\ f}'

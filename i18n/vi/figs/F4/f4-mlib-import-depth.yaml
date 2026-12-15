@@ -1,0 +1,6 @@
+# The labels of figs/F4/f4-mlib-import-depth.py in Vietnamese.
+'$\text{depth}$': '$\text{độ sâu}$'
+'files': 'số tệp'
+'mean 77.7': 'trung bình 77.7'
+'193 files import only \texttt{Mathlib.Init}': '193 tệp chỉ import \texttt{Mathlib.Init}'
+'\texttt{FiniteDimensional.Lemmas}, depth 85': '\texttt{FiniteDimensional.Lemmas}, độ sâu 85'
