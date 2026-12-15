@@ -1067,6 +1067,52 @@
   prerequisites: [picture-graph]
 
 # S4 Big Numbers
+# Chapter 1
+- id: four-digit-number
+  term:
+    en: four-digit number
+    vi: số có bốn chữ số
+    zh-CN: 四位数
+    ja: 四桁の数
+  reading:
+    ja: よんけたのかず
+  forms:
+    en: [four-digit numbers]
+  home: S4/01-thousand-and-million/01-mil-thousands
+  prerequisites: [place-value, thousand, digit]
+  mathlib: Nat.digits
+- id: ten-thousand
+  term:
+    en: ten thousand
+    vi: mười nghìn
+    zh-CN: 一万
+    ja: 一万
+  reading:
+    ja: いちまん
+  home: S4/01-thousand-and-million/02-mil-ten-thousand
+  prerequisites: [thousand]
+- id: hundred-thousand
+  term:
+    en: hundred thousand
+    vi: một trăm nghìn
+    zh-CN: 十万
+    ja: 十万
+  reading:
+    ja: じゅうまん
+  home: S4/01-thousand-and-million/02-mil-ten-thousand
+  prerequisites: [ten-thousand]
+- id: million
+  term:
+    en: million
+    vi: một triệu
+    zh-CN: 百万
+    ja: 百万
+  reading:
+    ja: ひゃくまん
+  forms:
+    en: [millions]
+  home: S4/01-thousand-and-million/03-mil-million
+  prerequisites: [hundred-thousand, thousand]
 
 # Chapter 5
 - id: partial-product
