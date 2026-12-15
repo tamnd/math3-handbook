@@ -1016,6 +1016,16 @@
   home: S3/02-arrays/01-rows-and-columns
   prerequisites: [equal-groups, multiplication]
 
+# Chapter 3
+- id: times-table
+  term:
+    en: times table
+    vi: bảng cửu chương
+  forms:
+    en: [times tables]
+  home: S3/03-tables-of-2-5-10/01-table-of-two
+  prerequisites: [multiplication, product, skip-counting]
+
 # S5 Fractions
 - id: equal-parts
   term:
