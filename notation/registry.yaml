@@ -637,6 +637,9 @@ symbols:
     meaning: the binomial coefficient n choose k
     concept: binomial-coefficient
     volume: F1
+    local:
+      - scope: N1/15-power-series
+        meaning: the binomial coefficient of a real number alpha and an integer n >= 0
   - latex: '\mathbb{Z}'
     meaning: the set of the integers
     concept: integer

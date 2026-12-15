@@ -1,0 +1,11 @@
+key: abel1826
+type: article
+authors: [Niels Henrik Abel]
+title: "Untersuchungen über die Reihe: 1 + (m/1)x + (m(m-1)/(1.2))x^2 + (m(m-1)(m-2)/(1.2.3))x^3 + u.s.w."
+journal: Journal für die reine und angewandte Mathematik
+volume: 1
+year: 1826
+pages: 311-339
+doi: 10.1515/crll.1826.1.311
+open: false
+note: In German. Proves the binomial series with full care for convergence, and Abel's theorem.

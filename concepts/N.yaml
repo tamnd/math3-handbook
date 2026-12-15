@@ -839,3 +839,50 @@
     en: Romberg's method
   home: N1/13-numerical/06-num-richardson
   prerequisites: [richardson-extrapolation, trapezoidal-rule]
+
+# N1 Calculus, Chapter 15
+- id: power-series
+  term:
+    en: power series
+    vi: chuỗi lũy thừa
+  home: N1/15-power-series/01-ps-radius
+  prerequisites: [series]
+  mathlib: FormalMultilinearSeries
+- id: radius-of-convergence
+  term:
+    en: radius of convergence
+    vi: bán kính hội tụ
+  forms:
+    en: [radii of convergence]
+  home: N1/15-power-series/01-ps-radius
+  prerequisites: [power-series, limit-superior]
+  mathlib: FormalMultilinearSeries.radius
+- id: interval-of-convergence
+  term:
+    en: interval of convergence
+    vi: khoảng hội tụ
+  forms:
+    en: [intervals of convergence]
+  home: N1/15-power-series/01-ps-radius
+  prerequisites: [power-series, radius-of-convergence]
+- id: taylor-series
+  term:
+    en: Taylor series
+    vi: chuỗi Taylor
+  home: N1/15-power-series/04-ps-taylor-series
+  prerequisites: [power-series]
+- id: analytic-function
+  term:
+    en: analytic
+    vi: giải tích
+  forms:
+    en: [analytic function, analytic functions]
+  home: N1/15-power-series/04-ps-taylor-series
+  prerequisites: [power-series, taylor-series]
+  mathlib: AnalyticAt
+- id: binomial-series
+  term:
+    en: binomial series
+    vi: chuỗi nhị thức
+  home: N1/15-power-series/05-ps-binomial
+  prerequisites: [power-series]
