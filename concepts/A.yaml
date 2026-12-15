@@ -2610,6 +2610,58 @@
   home: A3/10-solvable-nilpotent/04-solv-nilpotent
   prerequisites: [nilpotent-group, lower-central-series]
   mathlib: Group.nilpotencyClass
+- id: reduced-word
+  term:
+    en: reduced word
+    vi: từ rút gọn
+  forms:
+    en: [reduced words, reduced, reduced form]
+  home: A3/11-free-groups/01-pres-words
+  prerequisites: [word, group]
+  mathlib: FreeGroup.reduce
+- id: free-group
+  term:
+    en: free group
+    vi: nhóm tự do
+  forms:
+    en: [free groups, free]
+  home: A3/11-free-groups/02-pres-free-group
+  prerequisites: [reduced-word, group-homomorphism]
+  mathlib: FreeGroup
+- id: normal-closure
+  term:
+    en: normal closure
+    vi: bao đóng chuẩn tắc
+  forms:
+    en: [normal closures]
+  home: A3/11-free-groups/03-pres-presentations
+  prerequisites: [normal-subgroup, subgroup-generated]
+  mathlib: Subgroup.normalClosure
+- id: group-presentation
+  term:
+    en: presentation
+    vi: phép trình bày nhóm
+  forms:
+    en: [presentations, group presentation, group presentations, presented group]
+  home: A3/11-free-groups/03-pres-presentations
+  prerequisites: [free-group, normal-closure, quotient-group]
+  mathlib: PresentedGroup
+- id: relator
+  term:
+    en: relator
+    vi: từ quan hệ
+  forms:
+    en: [relators, relation, relations]
+  home: A3/11-free-groups/03-pres-presentations
+  prerequisites: [free-group]
+- id: coset-enumeration
+  term:
+    en: coset enumeration
+    vi: liệt kê lớp kề
+  forms:
+    en: [Todd-Coxeter method, coset table, coset tables]
+  home: A3/11-free-groups/04-pres-todd-coxeter
+  prerequisites: [group-presentation, coset, group-action]
 - id: module-of-operator
   term:
     en: module of the operator

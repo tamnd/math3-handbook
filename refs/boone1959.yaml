@@ -1,0 +1,11 @@
+key: boone1959
+type: article
+authors: [William W. Boone]
+title: The word problem
+journal: Annals of Mathematics
+volume: 70
+year: 1959
+pages: 207-
+doi: 10.2307/1970103
+open: false
+note: Gives a finitely presented group whose word problem has no algorithm. Novikov proved the same result independently in 1955.
