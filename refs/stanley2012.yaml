@@ -1,0 +1,12 @@
+key: stanley2012
+type: book
+authors: [Richard P. Stanley]
+title: Enumerative Combinatorics, Volume 1
+edition: 2
+publisher: Cambridge University Press
+series: Cambridge Studies in Advanced Mathematics 49
+year: 2012
+isbn: 978-1-107-60262-5
+url: https://math.mit.edu/~rstan/ec/
+open: false
+note: The standard graduate text on counting. Chapter 1 has the basic methods, the twelvefold way and many exercises; Chapter 4 counts the matrices with given row and column sums.

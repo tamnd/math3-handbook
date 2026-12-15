@@ -1,0 +1,11 @@
+key: levin2019
+type: book
+authors: [Oscar Levin]
+title: "Discrete Mathematics: An Open Introduction"
+edition: 3
+publisher: Independently published
+year: 2019
+isbn: 978-1792901690
+url: https://discrete.openmathbooks.org/
+open: true
+note: A free textbook for a first course. Chapter 1 counts with the additive and multiplicative principles, and later chapters treat combinatorial proofs, recurrences and graphs.

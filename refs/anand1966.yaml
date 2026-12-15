@@ -1,0 +1,12 @@
+key: anand1966
+type: article
+authors: [Harsh Anand, Vishwa Chander Dumir, Hansraj Gupta]
+title: A combinatorial distribution problem
+journal: Duke Mathematical Journal
+volume: 33
+number: 4
+year: 1966
+pages: 757-769
+doi: 10.1215/S0012-7094-66-03391-6
+open: false
+note: Counts the n by n matrices of nonnegative integers with all row and column sums equal to r. For r = 2 the authors find the counts by generating functions, and they conjecture that for fixed n the count is a polynomial in r.

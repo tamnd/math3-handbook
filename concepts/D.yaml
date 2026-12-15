@@ -1,0 +1,50 @@
+# The concept registry of shelf D (concepts/README.md, docs/content-format.md section 6).
+# Each concept has one home: the section that defines it, with the term in bold.
+
+# D1 Discrete Mathematics
+# Chapter 1 Counting principles
+- id: sum-rule
+  term:
+    en: sum rule
+    vi: quy tắc cộng
+  forms:
+    en: [rule of sum, addition principle]
+  home: D1/01-counting/02-sum-rule
+  prerequisites: [union, disjoint, bijective]
+  mathlib: Finset.card_union_of_disjoint
+- id: product-rule
+  term:
+    en: product rule
+    vi: quy tắc nhân
+  forms:
+    en: [rule of product, multiplication principle]
+  home: D1/01-counting/03-rule-of-product
+  prerequisites: [cartesian-product, sum-rule]
+  mathlib: Fintype.card_prod
+- id: word
+  term:
+    en: word
+    vi: từ
+  forms:
+    en: [words]
+    vi: [các từ]
+  home: D1/01-counting/04-functions-subsets-words
+  prerequisites: [sequence, function]
+- id: bijective-proof
+  term:
+    en: bijective proof
+    vi: chứng minh song ánh
+  forms:
+    en: [bijective proofs, proof by bijection]
+  home: D1/01-counting/05-double-counting
+  prerequisites: [bijective]
+  mathlib: Finset.card_bij
+- id: double-counting
+  term:
+    en: double counting
+    vi: đếm bằng hai cách
+  forms:
+    en: [counting in two ways]
+  home: D1/01-counting/05-double-counting
+  prerequisites: [relation, sum-rule]
+  mathlib: Finset.sum_comm

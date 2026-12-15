@@ -1,0 +1,11 @@
+key: benjamin2003
+type: book
+authors: [Arthur T. Benjamin, Jennifer J. Quinn]
+title: "Proofs that Really Count: The Art of Combinatorial Proof"
+publisher: Mathematical Association of America
+series: Dolciani Mathematical Expositions 27
+year: 2003
+isbn: 978-0-88385-333-7
+doi: 10.5948/9781614442080
+open: false
+note: Proves hundreds of identities by counting one set in two ways or by a bijection, with Fibonacci numbers, binomial coefficients and harmonic numbers as the main examples.

@@ -434,6 +434,8 @@ symbols:
     local:
       - meaning: the number of elements of a finite set, as |A|; for a real number it is the absolute value
         scope: F1
+      - meaning: the number of elements of a finite set, as |A|; for a real number it is the absolute value
+        scope: D1
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
     concept: principal-argument
@@ -738,3 +740,20 @@ symbols:
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
     volume: N1
+  # D1 Discrete Mathematics, Chapter 1
+  - latex: '[n]'
+    meaning: the set {1, 2, ..., n} of the first n positive integers
+    volume: D1
+  - latex: 'A^{k}'
+    meaning: the set of words of length k over the alphabet A
+    concept: word
+    volume: D1
+  - latex: 'B^{A}'
+    meaning: the set of functions from A to B
+    volume: D1
+  - latex: '\chi_{.}'
+    meaning: the indicator function of a subset, with the value 1 on the subset and 0 off it
+    volume: D1
+  - latex: '\deg(.)'
+    meaning: the degree of a vertex, the number of edges that contain it
+    volume: D1

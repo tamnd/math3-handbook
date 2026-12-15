@@ -1,0 +1,11 @@
+key: euler1741
+type: article
+authors: [Leonhard Euler]
+title: Solutio problematis ad geometriam situs pertinentis
+journal: Commentarii academiae scientiarum Petropolitanae
+volume: 8
+year: 1741
+pages: 128-140
+url: https://scholarlycommons.pacific.edu/euler-works/53/
+open: true
+note: The bridges of Koenigsberg (Enestroem number E53), written in 1735 and printed in the volume for 1736, which appeared in 1741. Euler notes that the numbers of bridges that touch the regions add up to twice the number of bridges.
