@@ -1,0 +1,24 @@
+code: S8
+title: Mẫu, quy tắc và dữ liệu
+slug: patterns-rules-and-data
+level: elementary
+grades: [5]
+budget: 180
+prerequisites: [S7]
+lean_lib: S8
+chapters:
+  - 01-what-comes-next
+  - 02-growing-patterns
+  - 03-a-letter-for-a-number
+  - 04-input-rule-output
+  - 05-points-on-a-grid
+  - 06-drawing-a-rule
+  - 07-missing-number
+  - 08-the-mean
+  - 09-which-graph
+  - 10-likely-or-unlikely
+  - 11-puzzles-with-rules
+source: content/S8-patterns-rules-and-data/volume.yaml
+source_hash: "51879426"
+translator: agent
+reviewed_by: ""
