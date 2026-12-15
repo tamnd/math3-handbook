@@ -1,0 +1,9 @@
+title: "Kết quả của tớ có đúng không? Kiểm tra và ước lượng"
+budget: 14
+concepts: [round]
+figures: [s2-est-opening, s2-est-undo, s2-est-round-ten, s2-est-round-hundred, s2-est-near, s2-est-game, s2-est-practice]
+sources: [sigler2002, polya2014, vandewalle2019, clements2014, dehaene2011]
+source: content/S2-adding-and-subtracting/07-check-and-estimate/chapter.yaml
+source_hash: "8284b0cd"
+translator: agent
+reviewed_by: ""
