@@ -1,0 +1,9 @@
+# The labels of figs/D1/d1-hanoi.py in Vietnamese.
+'start': 'ban đầu'
+'move 1: peg 1 to 3': 'bước 1: cọc 1 sang 3'
+'move 2: peg 1 to 2': 'bước 2: cọc 1 sang 2'
+'move 3: peg 3 to 2': 'bước 3: cọc 3 sang 2'
+'move 4: peg 1 to 3': 'bước 4: cọc 1 sang 3'
+'move 5: peg 2 to 1': 'bước 5: cọc 2 sang 1'
+'move 6: peg 2 to 3': 'bước 6: cọc 2 sang 3'
+'move 7: peg 1 to 3': 'bước 7: cọc 1 sang 3'
