@@ -1456,3 +1456,12 @@ symbols:
     meaning: the conditional density of Y given X = x
     concept: conditional-density
     volume: P1
+  # P1 Probability, Chapter 9
+  - latex: 'G_X(.)'
+    meaning: the probability generating function of a count X, the expectation of s to the power X
+    concept: probability-generating-function
+    volume: P1
+  - latex: 'M_X(.)'
+    meaning: the moment generating function of X, the expectation of e to the power tX
+    concept: moment-generating-function
+    volume: P1

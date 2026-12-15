@@ -1,0 +1,11 @@
+key: watson1875
+type: article
+authors: [Henry William Watson, Francis Galton]
+title: "On the probability of the extinction of families"
+journal: The Journal of the Anthropological Institute of Great Britain and Ireland
+volume: 4
+year: 1875
+pages: 138-144
+doi: 10.2307/2841222
+open: true
+note: Galton states the problem of the extinction of family names, and Watson solves it by iterating the generating function of the number of sons. Watson's conclusion that every name dies out was wrong; the smallest fixed point gives the answer.

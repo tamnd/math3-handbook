@@ -1,0 +1,5 @@
+title: Generating functions and transforms
+budget: 26
+concepts: [probability-generating-function, branching-process, extinction-probability, moment-generating-function]
+figures: [p1-branching-tree, p1-pgf-curve, p1-sum-of-dice-pgf, p1-extinction-fixed-point, p1-mgf-curves, p1-mgf-moments, p1-mgf-sum, p1-mgf-infinite]
+sources: [feller1968, grimmett2020, blitzstein2019, graham1994, watson1875, kendall1966]
