@@ -126,7 +126,7 @@ Let $X$ have a continuous distribution function $F$.
 
 1. Show that $\mathbb{P}(F(X) \le u) = u$ for each $u \in (0, 1)$. Hint: let $x$ be the largest point with $F(x) = u$.
 2. Conclude that $F(X)$ is uniform on $[0, 1]$.
-3. Let $X$ show a head of a fair coin, with $X = 1$ for a head and $X = 0$ for a tail. Find the distribution of $F(X)$, and show that it is not uniform.
+3. Let $X$ be the number of heads in one toss of a fair coin, with $X = 1$ for a head and $X = 0$ for a tail. Find the distribution of $F(X)$, and show that it is not uniform.
 :::
 
 ::: exercise exr:rv-jumps-countable {level=3}

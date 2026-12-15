@@ -104,7 +104,7 @@ The tests of the package run the program with fixed seeds. They check the distan
 | 10000 | 0.0052 | 0.518 |
 | 100000 | 0.0033 | 1.033 |
 
-The distance goes to 0, and it goes at about the speed $\frac{1}{\sqrt n}$: the last column stays near 1. That the distance goes to 0 with probability 1 is a theorem, and $\sqrt{n} \, D_n$ has a known limit distribution. The tools for such results come in Chapters 10 and 11, and Chapter 13 uses $D_n$ to test a sampler. For now the table is a test of the program: had we used a wrong quantile function, $D_n$ would stop near a positive number.
+The distance goes to 0, and it goes at about the speed $\frac{1}{\sqrt n}$: the last column does not grow or go to 0, and its values stay between 0.5 and 1.1. That the distance goes to 0 with probability 1 is a theorem, and $\sqrt{n} \, D_n$ has a known limit distribution. The tools for such results come in Chapters 10 and 11, and Chapter 13 uses $D_n$ to test a sampler. For now the table is a test of the program: had we used a wrong quantile function, $D_n$ would stop near a positive number.
 
 ::: pitfall pit:rv-quantile-inverse (Inverting a function that has no inverse)
 To simulate the traffic light, one might try to solve $F(x) = u$ for $x$. For $u = 0.2$ there is no solution, because $F$ jumps over $0.2$ at 0. For a die and $u = \frac12$ there are many, all of $[3, 4)$. The quantile function with "$\inf$" and "$\ge$" fixes both problems at once. If you code it with "$>$" in place of "$\ge$", the flat parts move the answer to the right end, and the switching rule fails.

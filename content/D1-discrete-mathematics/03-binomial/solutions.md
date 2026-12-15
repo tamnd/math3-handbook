@@ -81,7 +81,7 @@ title: Solutions
 
 ::: solution exr:bin-hockey-algebra
 1. For $n = k$ both sides are 1. If the identity holds for $n$, then $\sum_{j=k}^{n+1}\binom{j}{k} = \binom{n+1}{k+1} + \binom{n+1}{k} = \binom{n+2}{k+1}$ by Pascal's rule.
-2. By symmetry $\binom{n+j}{j} = \binom{n+j}{n}$, so the sum is $\sum_{i=n}^{n+k}\binom{i}{n} = \binom{n+k+1}{n+1} = \binom{n+k+1}{k}$, by the first hockey stick and symmetry. In the triangle it runs down the other diagonal, from $\binom{n}{0}$ at the left edge, and ends above and to the left of $\binom{n+k+1}{k}$; it is the mirror image of the first stick.
+2. By symmetry $\binom{n+j}{j} = \binom{n+j}{n}$, so the sum is $\sum_{i=n}^{n+k}\binom{i}{n} = \binom{n+k+1}{n+1} = \binom{n+k+1}{k}$, by the first hockey stick and symmetry. In the triangle it runs down the other diagonal, from $\binom{n}{0}$ at the left edge, and ends above and to the right of $\binom{n+k+1}{k}$; it is the mirror image of the first stick.
 3. $j(j+1)(j+2) = 6\binom{j+2}{3}$, so the sum is $6\sum_{i=3}^{n+2}\binom{i}{3} = 6\binom{n+3}{4} = \frac{n(n+1)(n+2)(n+3)}{4}$.
 :::
 

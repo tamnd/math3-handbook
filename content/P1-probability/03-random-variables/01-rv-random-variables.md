@@ -50,7 +50,7 @@ A non-example shows what can go wrong. Roll one die, so $\Omega = \{1, \ldots, 6
 
 We add, multiply and compare random variables all the time. The next result shows that this is safe.
 
-::: proposition prop:rv-sums (Sums, products and maxima)
+::: proposition prop:rv-sums (Sums, multiples and maxima)
 Let $X$ and $Y$ be random variables on $(\Omega, \mathcal{F}, \mathbb{P})$ and $c \in \mathbb{R}$. Then $cX$, $X + Y$, $\max(X, Y)$ and $\min(X, Y)$ are random variables.
 :::
 

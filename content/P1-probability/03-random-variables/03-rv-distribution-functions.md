@@ -20,7 +20,7 @@ The distribution function of the number of heads in three tosses. It jumps at 0,
 
 For a point $\omega$ uniform in $[0, 1]$ and $X(\omega) = \omega$, we get $F(x) = \mathbb{P}([0, x]) = x$ for $0 \le x \le 1$, with $F = 0$ to the left and $F = 1$ to the right. For a waiting time, take the same $\omega$ in $[0, 1)$ and let $T(\omega) = -\ln(1 - \omega)$. For $t \ge 0$, the event $\{T \le t\}$ is $\{1 - \omega \ge e^{-t}\} = [0, 1 - e^{-t}]$, so
 $$ F_T(t) = 1 - e^{-t} \quad (t \ge 0), \qquad F_T(t) = 0 \quad (t < 0) . $$
-@fig:rv-cdf-continuous shows the two graphs. They have no jumps, because no single value has a positive probability. We call $T$ a waiting time with the rate 1. Chapter 6 explains why it models the wait for an event without memory, such as a click of a Geiger counter.
+@fig:rv-cdf-continuous shows the two graphs. They have no jumps, because no single value has a positive probability. We call $T$ a waiting time with the rate 1. Chapter 6 explains why it models a waiting time without memory, such as the wait for a click of a Geiger counter.
 
 ::: figure fig:rv-cdf-continuous {fig=p1-cdf-continuous width=1.0}
 Two distribution functions without jumps. (a) A point uniform in $[0, 1]$: $F(x) = x$ on $[0, 1]$. (b) The waiting time $T$ with $F(t) = 1 - e^{-t}$ for $t \ge 0$; it approaches 1 but never reaches it.
@@ -63,7 +63,8 @@ Part 4 says that $F$ is continuous at $x$ exactly when $\mathbb{P}(X = x) = 0$. 
 
 The distribution function gives the probability of each interval, by differences and by @thm:cdf-properties. For $a < b$:
 $$ \mathbb{P}(a < X \le b) = F(b) - F(a), \qquad \mathbb{P}(X > a) = 1 - F(a), $$
-$$ \mathbb{P}(a \le X \le b) = F(b) - F(a-), \qquad \mathbb{P}(a < X < b) = F(b-) - F(a) . $$
+$$ \mathbb{P}(a \le X \le b) = F(b) - F(a-), \qquad \mathbb{P}(a < X < b) = F(b-) - F(a), $$
+$$ \mathbb{P}(a \le X < b) = F(b-) - F(a-) . $$
 The first one holds because $\{X \le b\}$ is the disjoint union of $\{X \le a\}$ and $\{a < X \le b\}$. The others follow in the same way with part 4. When $F$ is continuous, the four intervals with the ends $a$ and $b$ all have the probability $F(b) - F(a)$.
 
 ::: example ex:rv-traffic-light (A worked example: the traffic light)

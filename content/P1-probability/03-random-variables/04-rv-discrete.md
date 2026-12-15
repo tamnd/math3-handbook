@@ -53,7 +53,7 @@ The binomial theorem gives $\sum_k p_X(k) = (p + (1 - p))^n = 1$. This is the bi
 Two probability mass functions as bars. (a) The number of heads in four tosses of a fair coin, with $p(k) = \binom{4}{k} / 16$. (b) The toss of the first head with a fair coin, with $p(n) = 2^{-n}$: infinitely many bars, each half the one before, with the total height 1.
 :::
 
-A discrete random variable may have a dense set of values. List the rational numbers of $[0, 1]$ as $q_1, q_2, q_3, \ldots$ and let $X$ take the value $q_n$ with the probability $2^{-n}$. Then $X$ is discrete, and its distribution function jumps at every rational number of $[0, 1]$. No interval of $[0, 1]$, however short, has a step on which $F_X$ is constant. So "discrete" means a countable set of values, not values that are far apart.
+A discrete random variable may have a dense set of values. List the rational numbers of $[0, 1]$ as $q_1, q_2, q_3, \ldots$ and let $X$ take the value $q_n$ with the probability $2^{-n}$. Then $X$ is discrete, and its distribution function jumps at every rational number of $[0, 1]$. So $F_X$ is constant on no subinterval of $[0, 1]$, however short. So "discrete" means a countable set of values, not values that are far apart.
 
 The uniform point of $[0, 1]$ is not discrete. Each value has the probability 0, so for any countable set $S$, countable additivity gives $\mathbb{P}(X \in S) = \sum_{x \in S} 0 = 0$, not 1. The traffic light wait $W$ of @sec:rv-distribution-functions is not discrete either: it has the value 0 with the probability $\frac13$, and the rest of its probability is spread over $(0, 2]$ with no further jumps.
 
