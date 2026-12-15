@@ -1,0 +1,11 @@
+key: borel1895
+type: article
+authors: [Émile Borel]
+title: "Sur quelques points de la théorie des fonctions"
+journal: Annales scientifiques de l'École Normale Supérieure (3)
+volume: 12
+year: 1895
+pages: 9-55
+doi: 10.24033/asens.406
+open: true
+note: In French. The thesis of Borel. Among other results it proves that each sequence of real numbers is the sequence of the derivatives at a point of an infinitely differentiable function, and contains the covering theorem of Heine and Borel.

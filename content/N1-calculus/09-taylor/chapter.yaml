@@ -1,0 +1,5 @@
+title: Taylor's theorem
+budget: 24
+concepts: [taylor-polynomial, taylor-remainder, order-of-contact, little-o-at-point]
+figures: [n1-taylor-polys-exp, n1-taylor-polys-sin, n1-remainder-band, n1-second-derivative-test, n1-flat-function, n1-taylor-sqrt, n1-taylor-order-contact, n1-little-o]
+sources: [spivak2008, abbott2015, rudin1976, hairer2008, oconnor2000t, oconnor1999l, oconnor2008b, borel1895]

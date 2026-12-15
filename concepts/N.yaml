@@ -905,3 +905,38 @@
     vi: chuỗi nhị thức
   home: N1/15-power-series/05-ps-binomial
   prerequisites: [power-series]
+# N1 Calculus, Chapter 9
+- id: taylor-polynomial
+  term:
+    en: Taylor polynomial
+    vi: đa thức Taylor
+  forms:
+    en: [Taylor polynomials]
+  home: N1/09-taylor/01-tay-polynomial
+  prerequisites: [higher-derivative]
+  mathlib: taylorWithinEval
+- id: taylor-remainder
+  term:
+    en: Taylor remainder
+    vi: phần dư Taylor
+  forms:
+    en: [Taylor remainders]
+  home: N1/09-taylor/01-tay-polynomial
+  prerequisites: [taylor-polynomial]
+- id: order-of-contact
+  term:
+    en: order of contact
+    vi: cấp tiếp xúc
+  forms:
+    en: [contact of order]
+  home: N1/09-taylor/04-tay-extrema
+  prerequisites: [taylor-polynomial]
+- id: little-o-at-point
+  term:
+    en: little o
+    vi: o nhỏ
+  forms:
+    en: [big O]
+  home: N1/09-taylor/05-tay-little-o
+  prerequisites: [function-limit]
+  mathlib: Asymptotics.IsLittleO
