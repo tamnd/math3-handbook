@@ -1,0 +1,9 @@
+title: "Giải hệ bằng phương pháp cộng đại số"
+budget: 24
+concepts: [elimination-method]
+figures: [s14-elm-opening, s14-elm-family, s14-elm-multiply, s14-elm-cases, s14-elm-boat]
+sources: [wu2020, gelfand1990, rusczyk2007, kodaira1992c, oconnor1996]
+source: content/S14-linear-functions/08-elimination-method/chapter.yaml
+source_hash: "3e6a6a8c"
+translator: agent
+reviewed_by: ""
