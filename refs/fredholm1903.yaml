@@ -1,0 +1,11 @@
+key: fredholm1903
+type: article
+authors: [Ivar Fredholm]
+title: Sur une classe d'équations fonctionnelles
+journal: Acta Mathematica
+volume: 27
+year: 1903
+pages: 365-390
+doi: 10.1007/BF02421317
+open: true
+note: In French. Solves the integral equations of the second kind with a continuous kernel by determinants, as limits of finite linear systems.

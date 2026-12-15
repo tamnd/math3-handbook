@@ -1,0 +1,12 @@
+key: brouwer1911
+type: article
+authors: [Luitzen Egbertus Jan Brouwer]
+title: Über Abbildung von Mannigfaltigkeiten
+journal: Mathematische Annalen
+volume: 71
+number: 1
+year: 1911
+pages: 97-115
+doi: 10.1007/BF01456931
+open: false
+note: In German. Defines the degree of a continuous map between manifolds, and proves that each continuous map of a closed ball of R^n into itself has a fixed point.

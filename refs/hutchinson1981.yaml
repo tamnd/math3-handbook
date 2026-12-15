@@ -1,0 +1,12 @@
+key: hutchinson1981
+type: article
+authors: [John E. Hutchinson]
+title: Fractals and self similarity
+journal: Indiana University Mathematics Journal
+volume: 30
+number: 5
+year: 1981
+pages: 713-747
+doi: 10.1512/iumj.1981.30.30055
+open: false
+note: Shows that a finite family of contractions of a complete metric space has exactly one nonempty compact set that is the union of its images, through the contraction principle for the Hausdorff distance. Under the open set condition, computes the Hausdorff dimension of this self-similar set.

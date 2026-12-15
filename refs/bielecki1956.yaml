@@ -1,0 +1,10 @@
+key: bielecki1956
+type: article
+authors: [Adam Bielecki]
+title: "Une remarque sur la méthode de Banach-Cacciopoli-Tikhonov dans la théorie des équations différentielles ordinaires"
+journal: Bulletin de l'Académie Polonaise des Sciences, Classe III
+volume: 4
+year: 1956
+pages: 261-264
+open: false
+note: In French. Replaces the maximum norm on the continuous functions on an interval by a norm with the weight exp(-kt). For this norm the Picard operator of an equation with a Lipschitz right side is a contraction on the whole interval, so the solution exists there without a division of the interval into short pieces. MR0082073.

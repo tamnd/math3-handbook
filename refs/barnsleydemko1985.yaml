@@ -1,0 +1,12 @@
+key: barnsleydemko1985
+type: article
+authors: [Michael F. Barnsley, Stephen Demko]
+title: Iterated function systems and the global construction of fractals
+journal: Proceedings of the Royal Society of London. Series A
+volume: 399
+number: 1817
+year: 1985
+pages: 243-275
+doi: 10.1098/rspa.1985.0057
+open: false
+note: Introduces the name iterated function system, and draws the attractor by random iteration, in which each step applies one of the maps chosen at random.

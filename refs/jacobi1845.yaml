@@ -1,0 +1,12 @@
+key: jacobi1845
+type: article
+authors: [Carl Gustav Jacob Jacobi]
+title: Ueber eine neue Auflösungsart der bei der Methode der kleinsten Quadrate vorkommenden lineären Gleichungen
+journal: Astronomische Nachrichten
+volume: 22
+number: 20
+year: 1845
+pages: 297-306
+doi: 10.1002/asna.18450222002
+open: false
+note: In German. Solves the normal equations of least squares by iteration. A rotation first makes the diagonal large, and then each step solves each equation for its diagonal unknown.

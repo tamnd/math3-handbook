@@ -2798,3 +2798,63 @@
   home: N3/07-normed-spaces/05-nsp-operators
   prerequisites: [bounded-operator, operator-norm]
   mathlib: ContinuousLinearMap.opNorm
+- id: metric-contraction
+  term:
+    en: contraction mapping
+    vi: ánh xạ co trên không gian mêtric
+  forms:
+    en: [contraction mappings, contraction of a metric space, contraction principle]
+    vi: [nguyên lý ánh xạ co]
+  home: N3/08-contractions/01-cmap-banach
+  prerequisites: [contraction, lipschitz-map, complete-metric-space]
+  mathlib: ContractingWith
+- id: neumann-series
+  term:
+    en: Neumann series
+    vi: chuỗi Neumann
+  home: N3/08-contractions/02-cmap-linear
+  prerequisites: [operator-space, banach-space]
+  mathlib: NormedRing.inverse_one_sub
+- id: integral-equation
+  term:
+    en: integral equation
+    vi: phương trình tích phân
+  forms:
+    en: [integral equations, Fredholm equation, Volterra equation]
+    vi: [các phương trình tích phân]
+  home: N3/08-contractions/03-cmap-integral-equations
+  prerequisites: [banach-space, metric-contraction]
+- id: weighted-sup-norm
+  term:
+    en: weighted sup norm
+    vi: chuẩn sup có trọng
+  forms:
+    en: [Bielecki norm]
+    vi: [chuẩn Bielecki]
+  home: N3/08-contractions/04-cmap-picard
+  prerequisites: [normed-space, initial-value-problem]
+- id: hausdorff-distance
+  term:
+    en: Hausdorff distance
+    vi: khoảng cách Hausdorff
+  home: N3/08-contractions/06-cmap-fractals
+  prerequisites: [compact-set, complete-metric-space]
+  mathlib: Metric.hausdorffDist
+- id: iterated-function-system
+  term:
+    en: iterated function system
+    vi: hệ hàm lặp
+  forms:
+    en: [iterated function systems, IFS]
+    vi: [các hệ hàm lặp]
+  home: N3/08-contractions/06-cmap-fractals
+  prerequisites: [metric-contraction, hausdorff-distance]
+- id: attractor
+  term:
+    en: attractor
+    vi: tập hút
+  forms:
+    en: [attractors]
+    vi: [các tập hút]
+  home: N3/08-contractions/06-cmap-fractals
+  prerequisites: [iterated-function-system]

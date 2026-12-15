@@ -1,0 +1,12 @@
+key: edelstein1962
+type: article
+authors: [Michael Edelstein]
+title: On fixed and periodic points under contractive mappings
+journal: Journal of the London Mathematical Society
+volume: s1-37
+number: 1
+year: 1962
+pages: 74-79
+doi: 10.1112/jlms/s1-37.1.74
+open: false
+note: Proves that a map of a compact metric space with d(f(x), f(y)) < d(x, y) for all x different from y has exactly one fixed point, and that its iterates converge to it.
