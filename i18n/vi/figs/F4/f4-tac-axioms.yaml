@@ -1,0 +1,13 @@
+# The labels of figs/F4/f4-tac-axioms.py in Vietnamese.
+'\texttt{propext}': '\texttt{propext}'
+'\texttt{Quot.sound}': '\texttt{Quot.sound}'
+'\texttt{Classical.choice}': '\texttt{Classical.choice}'
+'\texttt{native\ code}': '\texttt{native\ code}'
+'\texttt{Nat.add\_comm}': '\texttt{Nat.add\_comm}'
+'\texttt{F4.and\_swap2}': '\texttt{F4.and\_swap2}'
+'\texttt{Nat.Prime.two\_le}': '\texttt{Nat.Prime.two\_le}'
+'\texttt{F4.funext\_use}': '\texttt{F4.funext\_use}'
+'\texttt{Classical.em}': '\texttt{Classical.em}'
+'\texttt{irrational\_sqrt\_two}': '\texttt{irrational\_sqrt\_two}'
+'\texttt{F4.prime\_97}': '\texttt{F4.prime\_97}'
+'\texttt{F4.prime\_big}': '\texttt{F4.prime\_big}'

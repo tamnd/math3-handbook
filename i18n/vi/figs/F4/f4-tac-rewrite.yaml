@@ -1,0 +1,8 @@
+# The labels of figs/F4/f4-tac-rewrite.py in Vietnamese.
+'\texttt{fun\ \_a\ =>\ \_a\ +\ 1\ =\ b\ +\ 1}': '\texttt{fun\ \_a\ =>\ \_a\ +\ 1\ =\ b\ +\ 1}'
+'abstract the a': 'trừu tượng hóa a'
+'apply to b': 'áp dụng vào b'
+'closed by \texttt{rfl}': 'đóng bằng \texttt{rfl}'
+'\texttt{congrArg\ (fun\ \_a\ =>\ $\dots$)\ h}': '\texttt{congrArg\ (fun\ \_a\ =>\ $\dots$)\ h}'
+'\texttt{Eq.mpr\ ($\dots$)\ (Eq.refl\ (b\ +\ 1))}': '\texttt{Eq.mpr\ ($\dots$)\ (Eq.refl\ (b\ +\ 1))}'
+'the old goal is proved from the new one': 'mục tiêu cũ được chứng minh từ mục tiêu mới'

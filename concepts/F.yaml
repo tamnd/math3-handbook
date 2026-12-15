@@ -1351,7 +1351,7 @@
 - id: tactic-state
   term:
     en: tactic state
-    vi: trạng thái chiến thuật
+    vi: trạng thái tactic
   forms:
     en: [tactic states]
   home: F4/03-tactic-and-term-proofs/01-tac-state
@@ -1359,7 +1359,7 @@
 - id: proof-term
   term:
     en: proof term
-    vi: hạng chứng minh
+    vi: hạng thức chứng minh
   forms:
     en: [proof terms]
   home: F4/03-tactic-and-term-proofs/01-tac-state
@@ -1367,7 +1367,7 @@
 - id: tactic-proof
   term:
     en: tactic proof
-    vi: chứng minh bằng chiến thuật
+    vi: chứng minh bằng tactic
   forms:
     en: [tactic proofs]
   home: F4/03-tactic-and-term-proofs/01-tac-state
@@ -1375,7 +1375,7 @@
 - id: term-proof
   term:
     en: term proof
-    vi: chứng minh bằng hạng
+    vi: chứng minh bằng hạng thức
   forms:
     en: [term proofs]
   home: F4/03-tactic-and-term-proofs/03-tac-terms

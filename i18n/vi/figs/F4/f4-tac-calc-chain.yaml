@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-tac-calc-chain.py in Vietnamese.
+'\texttt{calc}': '\texttt{calc}'
+'\texttt{:=\ by\ ring}': '\texttt{:=\ by\ ring}'
+'\texttt{:=\ by\ gcongr;\ positivity}': '\texttt{:=\ by\ gcongr;\ positivity}'

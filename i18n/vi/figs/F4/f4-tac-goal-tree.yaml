@@ -1,0 +1,12 @@
+# The labels of figs/F4/f4-tac-goal-tree.py in Vietnamese.
+'\texttt{$\vdash$\ 2\ *\ $\Sigma$\ i\ $\in$\ range\ (n\ +\ 1),\ i\ =\ n\ *\ (n\ +\ 1)}': '\texttt{$\vdash$\ 2\ *\ $\Sigma$\ i\ $\in$\ range\ (n\ +\ 1),\ i\ =\ n\ *\ (n\ +\ 1)}'
+'\texttt{induction\ n\ with}': '\texttt{induction\ n\ with}'
+'\texttt{case\ zero}': '\texttt{case\ zero}'
+'\texttt{$\vdash$\ 2\ *\ $\Sigma$\ i\ $\in$\ range\ (0\ +\ 1),\ i\ =\ 0\ *\ (0\ +\ 1)}': '\texttt{$\vdash$\ 2\ *\ $\Sigma$\ i\ $\in$\ range\ (0\ +\ 1),\ i\ =\ 0\ *\ (0\ +\ 1)}'
+'\texttt{case\ succ}': '\texttt{case\ succ}'
+'\texttt{ih\ :\ 2\ *\ $\Sigma$\ i\ $\in$\ range\ (k\ +\ 1),\ i\ =\ k\ *\ (k\ +\ 1)}': '\texttt{ih\ :\ 2\ *\ $\Sigma$\ i\ $\in$\ range\ (k\ +\ 1),\ i\ =\ k\ *\ (k\ +\ 1)}'
+'\texttt{$\vdash$\ 2\ *\ $\Sigma$\ i\ $\in$\ range\ (k\ +\ 1\ +\ 1),\ i\ =\ (k\ +\ 1)\ *\ (k\ +\ 1\ +\ 1)}': '\texttt{$\vdash$\ 2\ *\ $\Sigma$\ i\ $\in$\ range\ (k\ +\ 1\ +\ 1),\ i\ =\ (k\ +\ 1)\ *\ (k\ +\ 1\ +\ 1)}'
+'\texttt{simp}': '\texttt{simp}'
+'\texttt{no\ goals}': '\texttt{no\ goals}'
+'\texttt{rw\ [sum\_range\_succ,\ mul\_add,\ ih]}': '\texttt{rw\ [sum\_range\_succ,\ mul\_add,\ ih]}'
+'\texttt{ring}': '\texttt{ring}'

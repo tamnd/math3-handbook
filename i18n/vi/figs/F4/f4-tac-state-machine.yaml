@@ -1,0 +1,11 @@
+# The labels of figs/F4/f4-tac-state-machine.py in Vietnamese.
+'\texttt{p\ q\ :\ Prop}': '\texttt{p\ q\ :\ Prop}'
+'\texttt{hp\ :\ p}': '\texttt{hp\ :\ p}'
+'\texttt{hq\ :\ q}': '\texttt{hq\ :\ q}'
+'\texttt{case\ left}': '\texttt{case\ left}'
+'\texttt{case\ right}': '\texttt{case\ right}'
+'same hypotheses in each': 'cùng giả thiết ở mỗi mục tiêu'
+'\texttt{no\ goals}': '\texttt{no\ goals}'
+'\texttt{constructor}': '\texttt{constructor}'
+'\texttt{exact\ hp}': '\texttt{exact\ hp}'
+'\texttt{exact\ hq}': '\texttt{exact\ hq}'

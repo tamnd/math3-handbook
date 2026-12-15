@@ -1,0 +1,8 @@
+# The labels of figs/F4/f4-tac-intro-apply.py in Vietnamese.
+'\texttt{hpq\ :\ p\ $\to$\ q}': '\texttt{hpq\ :\ p\ $\to$\ q}'
+'\texttt{hqr\ :\ q\ $\to$\ r}': '\texttt{hqr\ :\ q\ $\to$\ r}'
+'\texttt{hp\ :\ p}': '\texttt{hp\ :\ p}'
+'\texttt{intro\ hp}': '\texttt{intro\ hp}'
+'p moves into the context': 'p đi vào ngữ cảnh'
+'\texttt{apply\ hqr}': '\texttt{apply\ hqr}'
+'r matches; q is left': 'r khớp; còn lại q'

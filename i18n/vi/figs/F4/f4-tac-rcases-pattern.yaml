@@ -1,0 +1,9 @@
+# The labels of figs/F4/f4-tac-rcases-pattern.py in Vietnamese.
+'\texttt{hp}': '\texttt{hp}'
+'\texttt{hq\ \textbar{}\ hr}': '\texttt{hq\ \textbar{}\ hr}'
+'pattern \texttt{$\langle$x,\ hp,\ hq\ \textbar{}\ hr$\rangle$}': 'mẫu \texttt{$\langle$x,\ hp,\ hq\ \textbar{}\ hr$\rangle$}'
+'\texttt{case\ inl}': '\texttt{case\ inl}'
+'\texttt{hp\ :\ P\ x}': '\texttt{hp\ :\ P\ x}'
+'\texttt{hq\ :\ Q\ x}': '\texttt{hq\ :\ Q\ x}'
+'\texttt{case\ inr}': '\texttt{case\ inr}'
+'\texttt{hr\ :\ R\ x}': '\texttt{hr\ :\ R\ x}'

@@ -1,0 +1,12 @@
+# The labels of figs/F4/f4-tac-opening.py in Vietnamese.
+'the tactic script': 'kịch bản tactic'
+'the proof term so far': 'hạng thức chứng minh đến lúc này'
+'\texttt{by}': '\texttt{by}'
+'\texttt{intro\ hp}': '\texttt{intro\ hp}'
+'\texttt{apply\ hqr}': '\texttt{apply\ hqr}'
+'\texttt{apply\ hpq}': '\texttt{apply\ hpq}'
+'\texttt{exact\ hp}': '\texttt{exact\ hp}'
+'\texttt{fun\ hp\ =>\ ?m}': '\texttt{fun\ hp\ =>\ ?m}'
+'\texttt{fun\ hp\ =>\ hqr\ ?m}': '\texttt{fun\ hp\ =>\ hqr\ ?m}'
+'\texttt{fun\ hp\ =>\ hqr\ (hpq\ ?m)}': '\texttt{fun\ hp\ =>\ hqr\ (hpq\ ?m)}'
+'\texttt{fun\ hp\ =>\ hqr\ (hpq\ hp)}': '\texttt{fun\ hp\ =>\ hqr\ (hpq\ hp)}'
