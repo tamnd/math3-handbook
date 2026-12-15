@@ -1795,6 +1795,7 @@
     en: [flux integrals, flux through a surface]
   home: N2/14-surfaces/05-surf-flux
   prerequisites: [surface-integral, surface-orientation, dot-product]
+# N2 Multivariable Calculus, Chapter 11
 - id: diffeomorphism
   term:
     en: diffeomorphism
