@@ -1,0 +1,9 @@
+title: Ánh xạ liên tục giữa các không gian mêtric
+budget: 26
+concepts: [continuous-map, homeomorphism, topological-property, uniformly-continuous-map, lipschitz-map, holder-continuous, modulus-of-continuity]
+figures: [n3-mcont-opening, n3-mcont-preimage, n3-mcont-line-homeomorphism, n3-mcont-circle-bijection, n3-mcont-extreme-value, n3-mcont-sqrt-modulus, n3-mcont-holder, n3-mcont-urysohn]
+sources: [frechet1906, hausdorff1914, oconnor2006h, heine1872, lipschitz1864, holder1882, cantor1878, peano1890b, hilbert1891, tietze1915, hardy1916, rudin1976, pugh2015, tao2016b, searcoid2006, munkres2000, mathlib2026]
+source: content/N3-real-analysis/05-continuous-maps/chapter.yaml
+source_hash: "6b056c5d"
+translator: agent
+reviewed_by: ""
