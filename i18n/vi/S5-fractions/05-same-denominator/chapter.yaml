@@ -1,0 +1,9 @@
+title: "Cộng và trừ phân số cùng mẫu số"
+budget: 18
+concepts: [like-fractions]
+figures: [s5-same-opening, s5-same-join, s5-same-not-fourteenths, s5-same-hops, s5-same-take-away, s5-same-hop-back, s5-same-past-one, s5-same-past-one-line, s5-same-one-minus, s5-same-story-bar, s5-same-race-track, s5-same-practice-strips, s5-same-practice-line]
+sources: [wu2011, vandewalle2019, ni2005, cajori1928, clements2014]
+source: content/S5-fractions/05-same-denominator/chapter.yaml
+source_hash: "2812967b"
+translator: agent
+reviewed_by: ""
