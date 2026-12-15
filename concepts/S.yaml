@@ -3829,6 +3829,39 @@
   prerequisites: [numerical-data, dot-plot]
 
 # S13 Chapter 4
+- id: data-range
+  term:
+    en: range
+    vi: khoảng biến thiên
+  forms:
+    en: [ranges]
+  home: S13/04-range-quartiles/01-spr-range
+  prerequisites: [numerical-data]
+
+- id: quartile
+  term:
+    en: quartile
+    vi: tứ phân vị
+  forms:
+    en: [quartiles]
+  home: S13/04-range-quartiles/02-spr-quartiles
+  prerequisites: [data-median]
+
+- id: interquartile-range
+  term:
+    en: interquartile range
+    vi: khoảng tứ phân vị
+  forms:
+    en: [interquartile ranges]
+  home: S13/04-range-quartiles/03-spr-iqr
+  prerequisites: [quartile, data-range]
+
+- id: mean-absolute-deviation
+  term:
+    en: mean absolute deviation
+    vi: độ lệch tuyệt đối trung bình
+  home: S13/04-range-quartiles/04-spr-mad
+  prerequisites: [mean]
 
 # S13 Chapter 5
 

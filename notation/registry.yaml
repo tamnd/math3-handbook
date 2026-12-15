@@ -515,6 +515,17 @@ symbols:
 
   # S12 Chapter 12
 
+  # S13 Data and Chance
+  # S13 Chapter 4
+  - latex: 'Q_{1}'
+    meaning: the lower quartile, the median of the lower half of the data in order
+    concept: quartile
+    volume: S13
+  - latex: 'Q_{3}'
+    meaning: the upper quartile, the median of the upper half of the data in order
+    concept: quartile
+    volume: S13
+
   # S23 Vectors and Complex Numbers
   - latex: '\overrightarrow{.}'
     meaning: the vector of the directed segment from one point to another, as \overrightarrow{AB}

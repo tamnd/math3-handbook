@@ -1,0 +1,5 @@
+title: "How spread out? Range and quartiles"
+budget: 24
+concepts: [data-range, quartile, interquartile-range, mean-absolute-deviation]
+figures: [s13-spr-opening, s13-spr-quartiles, s13-spr-iqr, s13-spr-outlier, s13-spr-mad]
+sources: [freedman2007, rusczyk2011, kodaira1992, miller2026q]
