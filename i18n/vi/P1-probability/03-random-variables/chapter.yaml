@@ -1,0 +1,9 @@
+title: Biến ngẫu nhiên và phân phối
+budget: 31
+concepts: [measurable-function, random-variable, distribution, distribution-function, discrete-random-variable, probability-mass-function, density, quantile-function, median]
+figures: [p1-random-variable-map, p1-distribution-pushforward, p1-cdf-discrete, p1-cdf-continuous, p1-cdf-mixed, p1-pmf-bars, p1-density-area, p1-cantor-function, p1-density-transform, p1-quantile, p1-ecdf]
+sources: [kolmogorov1933, feller1968, grimmett2020, billingsley1995, blitzstein2019, grinstead1997, cantor1884, lebesgue1904]
+source: content/P1-probability/03-random-variables/chapter.yaml
+source_hash: "e00b2ecb"
+translator: agent
+reviewed_by: ""
