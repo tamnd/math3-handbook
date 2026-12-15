@@ -1,0 +1,9 @@
+title: Hệ số nhị thức
+budget: 24
+concepts: [hockey-stick-identity, vandermonde-identity, central-binomial, lattice-path, reflection-principle, ballot-problem]
+figures: [d1-subset-chain, d1-pascal-identities, d1-vandermonde, d1-binomial-rows, d1-central-binomial, d1-reflection, d1-ballot-paths, d1-sierpinski-pascal]
+sources: [graham1994, aigner2018, feller1968, renault2008, stanley2012, lovasz2003, knuth2011, lucas1878]
+source: content/D1-discrete-mathematics/03-binomial/chapter.yaml
+source_hash: "ed6f4947"
+translator: agent
+reviewed_by: ""
