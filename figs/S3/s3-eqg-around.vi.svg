@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.01pt" height="75.25pt" viewBox="0 0 369.01 75.25">
 <!-- figure s3-eqg-around from figs/S3/s3-eqg-around.py, function around; fig:eqg-around -->
-<metadata id="m3-figure">{"name": "s3-eqg-around", "source": "figs/S3/s3-eqg-around.py", "function": "around", "labels": ["fig:eqg-around"], "sha256": "a1f40e41f54efca5538b81a7395823dccd75983208b7fb62a486a935a66c5642"}</metadata>
+<metadata id="m3-figure">{"name": "s3-eqg-around", "source": "figs/S3/s3-eqg-around.py", "function": "around", "labels": ["fig:eqg-around"], "sha256": "4c09a4665da6cad55e48b2456d5f4e37629a87fac01f9baed27610059356dd0e"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

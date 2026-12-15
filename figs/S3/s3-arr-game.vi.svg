@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.62pt" height="104.83pt" viewBox="0 0 377.62 104.83">
 <!-- figure s3-arr-game from figs/S3/s3-arr-game.py, function game; fig:arr-game -->
-<metadata id="m3-figure">{"name": "s3-arr-game", "source": "figs/S3/s3-arr-game.py", "function": "game", "labels": ["fig:arr-game"], "sha256": "9227173045590ee2f252aa0e3e9826c93e4c616d081d10abe7c3a45b3ba270bd"}</metadata>
+<metadata id="m3-figure">{"name": "s3-arr-game", "source": "figs/S3/s3-arr-game.py", "function": "game", "labels": ["fig:arr-game"], "sha256": "3c505b1ef84347cb492c28a333ca1febcccedf86b496c0ea499305a84a6610e7"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
