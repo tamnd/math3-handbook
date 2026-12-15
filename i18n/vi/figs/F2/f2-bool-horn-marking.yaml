@@ -1,0 +1,5 @@
+# The labels of figs/F2/f2-bool-horn-marking.py in Vietnamese.
+'$\text{step 1}$': '$\text{bước 1}$'
+'$\text{step 2}$': '$\text{bước 2}$'
+'$\text{fact}$': '$\text{sự kiện}$'
+'$\text{goal } \neg t\text{: satisfied}$': '$\text{mục tiêu } \neg t\text{: được thỏa}$'

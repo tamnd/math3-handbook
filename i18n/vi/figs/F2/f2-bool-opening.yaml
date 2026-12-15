@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-bool-opening.py in Vietnamese.
+'$\text{unit clauses } r \text{ and } \neg r\text{: closed}$': '$\text{mệnh đề tuyển đơn vị } r \text{ và } \neg r\text{: đóng}$'
+'$\text{unit propagation: } q = 1, s = 1, r = 1$': '$\text{lan truyền đơn vị: } q = 1, s = 1, r = 1$'
+'$\text{all clauses satisfied}$': '$\text{mọi mệnh đề tuyển được thỏa}$'
