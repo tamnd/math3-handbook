@@ -9,6 +9,9 @@ Let $A$ have the reduced SVD @eq:svd-reduced, and for $k < r$ let $A_k = \sigma_
 $$ \lVert A - B \rVert \ge \lVert A - A_k \rVert = \sigma_{k+1} \qquad\text{and}\qquad \lVert A - B \rVert_F \ge \lVert A - A_k \rVert_F = \sqrt{\sigma_{k+1}^2 + \dots + \sigma_r^2} . $$ {#eq:eckart-young}
 :::
 
+::: lean thm:eckart-young
+:::
+
 The two equalities come first. The difference $A - A_k = \sigma_{k+1}\mathbf{u}_{k+1}\mathbf{v}_{k+1}^{\mathsf T} + \dots + \sigma_r\mathbf{u}_r\mathbf{v}_r^{\mathsf T}$ is itself in the form of a reduced SVD, with the singular values $\sigma_{k+1}, \dots, \sigma_r$. So @thm:norm-sigma gives both norms. The work is in the two inequalities.
 
 ::: proof

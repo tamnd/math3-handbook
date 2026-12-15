@@ -1,7 +1,7 @@
 ---
 title: Xấp xỉ tốt nhất với hạng thấp hơn
 source: content/A1-linear-algebra/13-svd/06-low-rank.md
-source_hash: "20b5c7f1"
+source_hash: "c22fbcec"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Các tổng riêng $A_k$ của @sec:reading-the-svd giữ lại $k$ mảnh lớn
 ::: theorem thm:eckart-young (Eckart và Young)
 Cho $A$ có SVD rút gọn @eq:svd-reduced, và với $k < r$, đặt $A_k = \sigma_1\mathbf{u}_1\mathbf{v}_1^{\mathsf T} + \dots + \sigma_k\mathbf{u}_k\mathbf{v}_k^{\mathsf T}$. Với mọi ma trận $B$ cùng cỡ có $\operatorname{rank} B \le k$,
 $$ \lVert A - B \rVert \ge \lVert A - A_k \rVert = \sigma_{k+1} \qquad\text{và}\qquad \lVert A - B \rVert_F \ge \lVert A - A_k \rVert_F = \sqrt{\sigma_{k+1}^2 + \dots + \sigma_r^2} . $$ {#eq:eckart-young}
+:::
+
+::: lean thm:eckart-young
 :::
 
 Trước hết là hai đẳng thức. Hiệu $A - A_k = \sigma_{k+1}\mathbf{u}_{k+1}\mathbf{v}_{k+1}^{\mathsf T} + \dots + \sigma_r\mathbf{u}_r\mathbf{v}_r^{\mathsf T}$ tự nó đã có dạng một SVD rút gọn, với các giá trị kỳ dị $\sigma_{k+1}, \dots, \sigma_r$. Vậy @thm:norm-sigma cho cả hai chuẩn. Phần khó nằm ở hai bất đẳng thức.

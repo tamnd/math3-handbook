@@ -50,6 +50,9 @@ $$ A\mathbf{x} = y_1\sigma_1\mathbf{u}_1 + \dots + y_n\sigma_n\mathbf{u}_n , $$
 with the coordinates $z_i = \sigma_iy_i$ in the basis of the $\mathbf{u}_i$. Then $\sum z_i^2/\sigma_i^2 = \sum y_i^2 = 1$. Conversely, a point with coordinates $z_i$ on the ellipsoid is the image of the unit vector with $y_i = z_i/\sigma_i$.
 :::
 
+::: lean prop:ellipse
+:::
+
 The proposition works in every dimension. @fig:svd-sphere-3d draws it in $\mathbb{R}^3$: three perpendicular unit vectors on the sphere go to the three axes of an ellipsoid. For a matrix that is not invertible, some $\sigma_i$ are 0, and the ellipsoid is flat in those directions: the sphere goes to a filled ellipse, a segment or a point.
 
 ::: figure fig:svd-sphere-3d {fig=a1-svd-sphere-3d width=0.95}

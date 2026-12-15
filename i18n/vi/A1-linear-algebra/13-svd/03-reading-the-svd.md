@@ -1,7 +1,7 @@
 ---
 title: Đọc phân tích
 source: content/A1-linear-algebra/13-svd/03-reading-the-svd.md
-source_hash: "c444d83e"
+source_hash: "2554f994"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Vì $V$ trực giao, $AV = U\Sigma$ cho $A\mathbf{v}_i = \sigma_i\mathbf{u}_i$ v
 Các vectơ $A\mathbf{v}_1, \dots, A\mathbf{v}_n$ sinh ra $C(A)$, và chúng là $\sigma_1\mathbf{u}_1, \dots, \sigma_r\mathbf{u}_r$ cùng các vectơ không. Vậy $\mathbf{u}_1, \dots, \mathbf{u}_r$ sinh ra $C(A)$, và vì trực chuẩn nên chúng độc lập tuyến tính. Điều này chứng minh khẳng định 3 và $r = \operatorname{rank} A$. Lập luận tương tự với $A^{\mathsf T}$ chứng minh khẳng định 1.
 
 Các vectơ $\mathbf{v}_{r+1}, \dots, \mathbf{v}_n$ nằm trong $N(A)$ và trực chuẩn, nên độc lập tuyến tính. Số lượng của chúng là $n - r$, và theo @thm:rank-nullity, đó là $\dim N(A)$. Vậy chúng là một cơ sở của $N(A)$, đó là khẳng định 2. Khẳng định 4 là khẳng định 2 áp dụng cho $A^{\mathsf T}$, ma trận có không gian null với số chiều $m - r$.
+:::
+
+::: lean thm:svd-rank
 :::
 
 Định lý cho các cơ sở trực chuẩn của cả bốn không gian con cùng một lúc, và ghép chúng thành từng cặp. @fig:svd-subspaces là hình vẽ các không gian con cơ bản ở Chương 5 cùng với các cơ sở này. Ma trận $A$ biến vectơ cơ sở $\mathbf{v}_i$ của không gian hàng thành $\sigma_i$ lần vectơ cơ sở $\mathbf{u}_i$ của không gian cột. Trong các cơ sở này, thu hẹp của $A$ lên không gian hàng là ma trận đường chéo $\Sigma_r$, và phần còn lại của $\mathbb{R}^n$ biến thành không. Tính trực giao của không gian hàng và không gian null ở @prop:fundamental-orthogonality hiện ra qua tính trực giao của các cột của $V$.

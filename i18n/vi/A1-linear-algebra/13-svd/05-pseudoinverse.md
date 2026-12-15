@@ -1,7 +1,7 @@
 ---
 title: Giả nghịch đảo
 source: content/A1-linear-algebra/13-svd/05-pseudoinverse.md
-source_hash: "42b49722"
+source_hash: "c061c373"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Với mỗi $\mathbf{b}$ thuộc $\mathbb{R}^m$, vectơ $\mathbf{x}^{+} = A^{+}\
 Đặt $\mathbf{y} = V^{\mathsf T}\mathbf{x}$ và $\mathbf{c} = U^{\mathsf T}\mathbf{b}$. Các ma trận trực giao giữ nguyên độ dài, nên
 $$ \lVert A\mathbf{x} - \mathbf{b} \rVert^2 = \lVert U^{\mathsf T}(U\Sigma V^{\mathsf T}\mathbf{x} - \mathbf{b}) \rVert^2 = \lVert \Sigma\mathbf{y} - \mathbf{c} \rVert^2 = \sum_{i=1}^{r} (\sigma_iy_i - c_i)^2 + \sum_{i=r+1}^{m} c_i^2 . $$
 Tổng cuối không phụ thuộc vào $\mathbf{y}$. Tổng đầu bằng không khi và chỉ khi $y_i = c_i/\sigma_i$ với $i \le r$, còn $y_{r+1}, \dots, y_n$ tùy ý. Vậy các vectơ làm cực tiểu là các vectơ $\mathbf{x} = V\mathbf{y}$ với $y_1, \dots, y_r$ như trên và các thành phần còn lại tùy ý. Vì $\lVert \mathbf{x} \rVert = \lVert \mathbf{y} \rVert$, vectơ ngắn nhất có $y_{r+1} = \dots = y_n = 0$. Vectơ đó là $\mathbf{x} = \sum_{i \le r} (c_i/\sigma_i)\mathbf{v}_i = \sum_{i \le r} \mathbf{v}_i(\mathbf{u}_i^{\mathsf T}\mathbf{b})/\sigma_i = A^{+}\mathbf{b}$. Nó là vectơ làm cực tiểu duy nhất nằm trong bao tuyến tính của $\mathbf{v}_1, \dots, \mathbf{v}_r$, mà theo @thm:svd-rank, đó chính là không gian hàng.
+:::
+
+::: lean thm:pseudoinverse
 :::
 
 @fig:pseudoinverse-geometry minh họa định lý cho một ma trận suy biến cỡ $2 \times 2$. Trong $\mathbb{R}^m$, vectơ $\mathbf{b}$ không thuộc không gian cột, và điểm tốt nhất ta đạt được là hình chiếu $\mathbf{p}$ của nó. Trong $\mathbb{R}^n$, mọi nghiệm của $A\mathbf{x} = \mathbf{p}$ tạo thành một đường thẳng song song với không gian null. Giả nghịch đảo chọn điểm của đường thẳng đó gần gốc tọa độ nhất, chính là giao điểm của đường thẳng với không gian hàng.

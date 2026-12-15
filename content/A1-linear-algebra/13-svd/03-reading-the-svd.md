@@ -20,6 +20,9 @@ The vectors $A\mathbf{v}_1, \dots, A\mathbf{v}_n$ span $C(A)$, and they are $\si
 The vectors $\mathbf{v}_{r+1}, \dots, \mathbf{v}_n$ lie in $N(A)$ and are orthonormal, so they are independent. Their number is $n - r$, which is $\dim N(A)$ by @thm:rank-nullity. So they are a basis of $N(A)$, which is item 2. Item 4 is item 2 for $A^{\mathsf T}$, whose null space has dimension $m - r$.
 :::
 
+::: lean thm:svd-rank
+:::
+
 The theorem gives orthonormal bases of all four subspaces at once, and it pairs them. @fig:svd-subspaces is the picture of the fundamental subspaces from Chapter 5 with the bases drawn in. The matrix $A$ sends the basis vector $\mathbf{v}_i$ of the row space to $\sigma_i$ times the basis vector $\mathbf{u}_i$ of the column space. In these bases, the restriction of $A$ to the row space is the diagonal matrix $\Sigma_r$, and the rest of $\mathbb{R}^n$ goes to zero. The orthogonality of row space and null space from @prop:fundamental-orthogonality is visible as the orthogonality of the columns of $V$.
 
 ::: figure fig:svd-subspaces {fig=a1-svd-subspaces width=0.9}

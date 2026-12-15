@@ -26,6 +26,9 @@ Both norms are unchanged when $A$ is multiplied on the left or the right by an o
 By @eq:svd-length-squared, $\lVert A\mathbf{x} \rVert^2 = \mathbf{x}^{\mathsf T}A^{\mathsf T}A\mathbf{x}$. On unit vectors $\mathbf{x}$ this is the Rayleigh quotient of the symmetric matrix $A^{\mathsf T}A$, and its maximum is the largest eigenvalue $\lambda_1 = \sigma_1^2$ by @thm:rayleigh. So $\lVert A \rVert = \sigma_1$. The formula for $\lVert A \rVert_F$ is @exr:svd-norm-sigma. Multiplying by orthogonal matrices does not change the singular values, since $(QAR)^{\mathsf T}(QAR) = R^{\mathsf T}A^{\mathsf T}AR$ has the eigenvalues of $A^{\mathsf T}A$ when $Q$ and $R$ are orthogonal.
 :::
 
+::: lean thm:norm-sigma
+:::
+
 For the running example $A = \begin{bmatrix} 3 & 0 \\ 4 & 5 \end{bmatrix}$, the spectral norm is $\sigma_1 = 3\sqrt5 \approx 6.71$, the length of the longest semi-axis of the ellipse in @fig:circle-ellipse. The Frobenius norm is $\sqrt{9 + 16 + 25} = \sqrt{50}$, and indeed $\sigma_1^2 + \sigma_2^2 = 45 + 5 = 50$. The spectral norm is always at most the Frobenius norm, and the Frobenius norm is at most $\sqrt{p}$ times the spectral norm.
 
 ::: remark rem:frobenius-cheap

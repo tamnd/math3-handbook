@@ -26,6 +26,9 @@ By @cor:orth-basis-exists the list $\mathbf{u}_1, \dots, \mathbf{u}_s$ extends t
 It remains to show $s = r$. The vectors $A\mathbf{v}_1, \dots, A\mathbf{v}_n$ span the column space $C(A)$, because the $\mathbf{v}_i$ are a basis of $\mathbb{R}^n$. Of them, $\sigma_1\mathbf{u}_1, \dots, \sigma_s\mathbf{u}_s$ are independent and the rest are zero. So $s = \dim C(A) = r$. Finally, $A^{\mathsf T}\mathbf{u}_i = A^{\mathsf T}A\mathbf{v}_i/\sigma_i = \sigma_i\mathbf{v}_i$, so the $\mathbf{u}_i$ and $\mathbf{v}_i$ are singular vectors.
 :::
 
+::: lean thm:svd
+:::
+
 ::: definition def:svd (Singular value decomposition)
 A factorization @eq:svd of $A$ is a **singular value decomposition** of $A$, and the columns of $U$ and $V$ are its left and right singular vectors. Keeping only the first $r$ columns of $U$ and of $V$ gives the **reduced singular value decomposition**
 $$ A = U_r\Sigma_rV_r^{\mathsf T} = \sigma_1\mathbf{u}_1\mathbf{v}_1^{\mathsf T} + \sigma_2\mathbf{u}_2\mathbf{v}_2^{\mathsf T} + \dots + \sigma_r\mathbf{u}_r\mathbf{v}_r^{\mathsf T} , $$ {#eq:svd-reduced}

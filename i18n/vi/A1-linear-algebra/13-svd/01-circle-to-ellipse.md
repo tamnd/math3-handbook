@@ -1,7 +1,7 @@
 ---
 title: Đường tròn và elip
 source: content/A1-linear-algebra/13-svd/01-circle-to-ellipse.md
-source_hash: "4636b567"
+source_hash: "054c3566"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ Theo định lý phổ @thm:spectral-real, ma trận đối xứng $A^{\mathsf T
 Theo @prop:orth-parseval, một vectơ đơn vị có dạng $\mathbf{x} = y_1\mathbf{v}_1 + \dots + y_n\mathbf{v}_n$ với $y_1^2 + \dots + y_n^2 = 1$. Ảnh của nó là
 $$ A\mathbf{x} = y_1\sigma_1\mathbf{u}_1 + \dots + y_n\sigma_n\mathbf{u}_n , $$
 có các tọa độ $z_i = \sigma_iy_i$ trong cơ sở gồm các $\mathbf{u}_i$. Khi đó $\sum z_i^2/\sigma_i^2 = \sum y_i^2 = 1$. Ngược lại, một điểm có tọa độ $z_i$ trên elipxoit là ảnh của vectơ đơn vị có $y_i = z_i/\sigma_i$.
+:::
+
+::: lean prop:ellipse
 :::
 
 Mệnh đề đúng trong mọi số chiều. @fig:svd-sphere-3d vẽ nó trong $\mathbb{R}^3$: ba vectơ đơn vị vuông góc với nhau trên mặt cầu biến thành ba trục của một elipxoit. Với một ma trận không khả nghịch, một số $\sigma_i$ bằng 0, và elipxoit bị dẹt theo các phương đó: mặt cầu biến thành một hình elip đặc, một đoạn thẳng hoặc một điểm.

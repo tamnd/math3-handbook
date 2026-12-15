@@ -1,7 +1,7 @@
 ---
 title: Phân tích
 source: content/A1-linear-algebra/13-svd/02-decomposition.md
-source_hash: "30dd424c"
+source_hash: "ddaa578b"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Ma trận $A^{\mathsf T}A$ cấp $n$ là ma trận đối xứng. Theo @thm:spec
 Theo @cor:orth-basis-exists, danh sách $\mathbf{u}_1, \dots, \mathbf{u}_s$ bổ sung được thành một cơ sở trực chuẩn $\mathbf{u}_1, \dots, \mathbf{u}_m$ của $\mathbb{R}^m$. Gọi $U$ và $V$ là các ma trận có các cột là hai cơ sở này. Khi đó $AV$ có các cột $\sigma_1\mathbf{u}_1, \dots, \sigma_s\mathbf{u}_s, \mathbf{0}, \dots, \mathbf{0}$, và $U\Sigma$ cũng vậy, từng cột một. Vậy $AV = U\Sigma$, và $A = U\Sigma V^{\mathsf T}$ vì $VV^{\mathsf T} = I$.
 
 Còn phải chứng minh $s = r$. Các vectơ $A\mathbf{v}_1, \dots, A\mathbf{v}_n$ sinh ra không gian cột $C(A)$, vì các $\mathbf{v}_i$ là một cơ sở của $\mathbb{R}^n$. Trong số đó, $\sigma_1\mathbf{u}_1, \dots, \sigma_s\mathbf{u}_s$ độc lập tuyến tính và các vectơ còn lại bằng không. Vậy $s = \dim C(A) = r$. Cuối cùng, $A^{\mathsf T}\mathbf{u}_i = A^{\mathsf T}A\mathbf{v}_i/\sigma_i = \sigma_i\mathbf{v}_i$, nên các $\mathbf{u}_i$ và $\mathbf{v}_i$ là các vectơ kỳ dị.
+:::
+
+::: lean thm:svd
 :::
 
 ::: definition def:svd (Phân tích giá trị kỳ dị)

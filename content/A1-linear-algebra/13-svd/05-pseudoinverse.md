@@ -24,6 +24,9 @@ $$ \lVert A\mathbf{x} - \mathbf{b} \rVert^2 = \lVert U^{\mathsf T}(U\Sigma V^{\m
 The last sum does not depend on $\mathbf{y}$. The first sum is zero exactly when $y_i = c_i/\sigma_i$ for $i \le r$, and $y_{r+1}, \dots, y_n$ are free. So the minimizers are the vectors $\mathbf{x} = V\mathbf{y}$ with these $y_1, \dots, y_r$ and any other entries. Since $\lVert \mathbf{x} \rVert = \lVert \mathbf{y} \rVert$, the shortest one has $y_{r+1} = \dots = y_n = 0$. That vector is $\mathbf{x} = \sum_{i \le r} (c_i/\sigma_i)\mathbf{v}_i = \sum_{i \le r} \mathbf{v}_i(\mathbf{u}_i^{\mathsf T}\mathbf{b})/\sigma_i = A^{+}\mathbf{b}$. It is the only minimizer in the span of $\mathbf{v}_1, \dots, \mathbf{v}_r$, which is the row space by @thm:svd-rank.
 :::
 
+::: lean thm:pseudoinverse
+:::
+
 @fig:pseudoinverse-geometry shows the theorem for a singular $2 \times 2$ matrix. In $\mathbb{R}^m$, the vector $\mathbf{b}$ is not in the column space, and the best we can reach is its projection $\mathbf{p}$. In $\mathbb{R}^n$, all solutions of $A\mathbf{x} = \mathbf{p}$ form a line parallel to the null space. The pseudoinverse picks the point of that line closest to the origin, which is where the line crosses the row space.
 
 ::: figure fig:pseudoinverse-geometry {fig=a1-pseudoinverse-geometry width=0.9}
