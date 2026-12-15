@@ -1,0 +1,11 @@
+# The labels of figs/S7/s7-shp-polygon-names.py in Vietnamese.
+'triangle': 'tam giác'
+'3 sides': '3 cạnh'
+'quadrilateral': 'tứ giác'
+'4 sides': '4 cạnh'
+'pentagon': 'ngũ giác'
+'5 sides': '5 cạnh'
+'hexagon': 'lục giác'
+'6 sides': '6 cạnh'
+'octagon': 'bát giác'
+'8 sides': '8 cạnh'
