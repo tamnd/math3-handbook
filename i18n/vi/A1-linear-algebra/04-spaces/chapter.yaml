@@ -4,6 +4,6 @@ concepts: [vector-space, subspace, column-space, null-space, subspace-sum, direc
 figures: [a1-spaces-opening, a1-function-space, a1-polynomial-space, a1-subspace-or-not, a1-span-smallest, a1-null-space-plane, a1-column-space, a1-sum-of-lines, a1-intersection-planes, a1-hamming-cube]
 sources: [peano2000, moore1995, axler2024, hefferon2020, hamming1950, roman2008, strang2023]
 source: content/A1-linear-algebra/04-spaces/chapter.yaml
-source_hash: "46afc1bb"
+source_hash: "448d5e91"
 translator: agent
 reviewed_by: ""

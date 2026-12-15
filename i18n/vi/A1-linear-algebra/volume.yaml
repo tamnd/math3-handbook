@@ -22,6 +22,6 @@ chapters:
   - 13-svd
   - 14-data-pca
 source: content/A1-linear-algebra/volume.yaml
-source_hash: "12acee7e"
+source_hash: "e314b1e9"
 translator: agent
 reviewed_by: ""
