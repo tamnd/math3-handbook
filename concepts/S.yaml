@@ -3779,6 +3779,35 @@
   mathlib: PythagoreanTriple
 
 # S12 Chapter 10
+- id: distance-formula
+  term:
+    en: distance formula
+    vi: công thức khoảng cách
+  home: S12/10-distance-in-the-plane/01-dist-two-points
+  prerequisites: [coordinate-plane, pythagorean-theorem, square-root]
+  mathlib: EuclideanSpace.dist_eq
+- id: midpoint-formula
+  term:
+    en: midpoint formula
+    vi: công thức trung điểm
+  home: S12/10-distance-in-the-plane/02-dist-midpoint
+  prerequisites: [midpoint, distance-formula, mean]
+- id: equation-of-circle
+  term:
+    en: equation of a circle
+    vi: phương trình đường tròn
+  forms:
+    en: [equation of the circle, equations of circles]
+  home: S12/10-distance-in-the-plane/03-dist-circles
+  prerequisites: [circle, radius, distance-formula]
+- id: space-diagonal
+  term:
+    en: space diagonal
+    vi: đường chéo của hình hộp
+  forms:
+    en: [space diagonals]
+  home: S12/10-distance-in-the-plane/05-dist-space
+  prerequisites: [cuboid, pythagorean-theorem]
 
 # S12 Chapter 11
 - id: cross-section

@@ -1,0 +1,5 @@
+title: Distance in the coordinate plane
+budget: 24
+concepts: [distance-formula, midpoint-formula, equation-of-circle, space-diagonal]
+figures: [s12-dist-opening, s12-dist-legs, s12-dist-example, s12-dist-origin, s12-dist-midpoint, s12-dist-mid-example, s12-dist-circle, s12-dist-circle-example, s12-dist-lattice, s12-dist-mast, s12-dist-right-test, s12-dist-parallelogram, s12-dist-box, s12-dist-space]
+sources: [oconnor1997d, oconnor2002f, stillwell2010, gelfand1990, mathlib2026, kodaira1996, jacobs2003]
