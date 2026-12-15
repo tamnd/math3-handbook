@@ -1,7 +1,7 @@
 ---
 title: "Biệt thức"
 source: content/S15-polynomials-and-quadratic-equations/08-quadratic-formula/02-qf-discriminant.md
-source_hash: "de8c856a"
+source_hash: "33d5f6f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Nếu $ax^2 + bx + c = a(x - r)^2$ với $a \ne 0$, thì $r$ là một **nghiệ
 
 Vậy một phương trình bậc hai có nghiệm kép khi và chỉ khi biệt thức của nó bằng 0. Ví dụ, $4x^2 - 12x + 9 = (2x - 3)^2 = 4\left(x - \frac{3}{2}\right)^2$ có nghiệm kép $\frac{3}{2}$, và $D = 144 - 144 = 0$.
 
-Vì sao gọi là “kép”? Hãy thay đổi hạng tử tự do một chút. Phương trình $x^2 - 6x + 9 = 0$ có nghiệm kép 3. Phương trình $x^2 - 6x + 8.99 = 0$ có hai nghiệm $3 \pm 0.1$, tức là 2.9 và 3.1. Khi hạng tử tự do tăng tới 9, hai nghiệm dịch lại gần nhau và gặp nhau tại 3. Theo một nghĩa nào đó, nghiệm kép là hai nghiệm ở cùng một chỗ. Chương 11 đếm một nghiệm kép hai lần, và Chương 12 dùng nghiệm kép để tìm tiếp tuyến.
+Vì sao gọi là “kép”? Hãy thay đổi hạng tử tự do một chút. Phương trình $x^2 - 6x + 9 = 0$ có nghiệm kép 3. Phương trình $x^2 - 6x + 8.99 = 0$ có hai nghiệm $3 \pm 0.1$, tức là 2.9 và 3.1. Khi hạng tử tự do tăng tới 9, hai nghiệm dịch lại gần nhau và gặp nhau tại 3. Theo một nghĩa nào đó, nghiệm kép là hai nghiệm ở cùng một chỗ. Chương 11 đếm một nghiệm kép hai lần, và Chương 12 dùng nghiệm kép để tìm tiếp tuyến (@def:sys-tangent).
 
 ## Tính đối xứng của hai nghiệm
 

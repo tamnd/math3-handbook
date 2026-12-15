@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/S15-polynomials-and-quadratic-equations/00-front/01-s15-how-to-use.md
-source_hash: "d7b94197"
+source_hash: "c075a089"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,3 +50,7 @@ Khi giải một bài tập, hãy viết cả các lí do của bạn. Một đ�
 ## Trước khi bắt đầu
 
 Hãy làm bài kiểm tra “Bạn đã sẵn sàng chưa?” ở những trang tiếp theo. Bài này cho bạn biết bạn cần xem lại những phần nào của các cuốn sách trước.
+
+## Ở cuối sách
+
+Ở cuối sách có @sec:s15-milestone-check, với cùng độ dài như bài kiểm tra “Bạn đã sẵn sàng chưa?”. Đáp án của nó nằm trong @sec:s15-answers. Nếu bạn vượt qua bài kiểm tra cột mốc, bạn đã sẵn sàng cho S16 Hình học Euclid và S17 Hàm số và đồ thị.

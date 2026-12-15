@@ -1,0 +1,9 @@
+title: "Cao nhất và thấp nhất: bài toán giá trị lớn nhất và giá trị nhỏ nhất"
+budget: 28
+concepts: [maximum-value, minimum-value]
+figures: [s15-mm-opening, s15-mm-values, s15-mm-pen-graph, s15-mm-field, s15-mm-ball, s15-mm-revenue, s15-mm-cinema, s15-mm-interval, s15-mm-wall, s15-mm-distance]
+sources: [oconnor2002f, joyce1996vi27, gelfand1993, rusczyk2007, jacobs1979, kodaira1992b]
+source: content/S15-polynomials-and-quadratic-equations/10-max-min/chapter.yaml
+source_hash: "301787dd"
+translator: agent
+reviewed_by: ""

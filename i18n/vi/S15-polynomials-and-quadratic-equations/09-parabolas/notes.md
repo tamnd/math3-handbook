@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/S15-polynomials-and-quadratic-equations/09-parabolas/notes.md
-source_hash: "311519cd"
+source_hash: "c1ccee36"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Galileo Galilei mô tả quỹ đạo của một vật bị ném trong cuốn s
 
 ## Kiến thức này dẫn tới đâu
 
-Đỉnh là điểm cao nhất hoặc thấp nhất của đồ thị. Chương 10 dùng nó để tìm giá trị lớn nhất và giá trị nhỏ nhất của một hàm số bậc hai, trong các bài toán về diện tích, lợi nhuận và chuyển động. Chương 11 tìm tổng và tích của các nghiệm, và trục $x = -\frac{b}{2a}$ là trung bình cộng của hai nghiệm. Chương 12 cắt một parabol bằng một đường thẳng. Một đường thẳng chỉ gặp parabol tại một điểm và không cắt ngang nó là một tiếp tuyến.
+Đỉnh là điểm cao nhất hoặc thấp nhất của đồ thị. Chương 10 dùng nó để tìm giá trị lớn nhất và giá trị nhỏ nhất của một hàm số bậc hai, trong các bài toán về diện tích, lợi nhuận và chuyển động. Chương 11 tìm tổng và tích của các nghiệm, và trục $x = -\frac{b}{2a}$ là trung bình cộng của hai nghiệm. Chương 12 cắt một parabol bằng một đường thẳng (@thm:sys-line-parabola) và tìm các tiếp tuyến của nó (@prop:sys-tangent-general). Một đường thẳng chỉ gặp parabol tại một điểm và không cắt ngang nó là một tiếp tuyến.
 
 @exr:par-focus mô tả parabol bằng một điểm và một đường thẳng, tiêu điểm và đường chuẩn. Ánh sáng đi tới song song với trục được một gương parabol phản xạ tới tiêu điểm. Ăng-ten chảo và bếp năng lượng mặt trời dùng tính chất này. Các tập sau nghiên cứu parabol, elip và hypebol cùng nhau, với các tiêu điểm của chúng.
 

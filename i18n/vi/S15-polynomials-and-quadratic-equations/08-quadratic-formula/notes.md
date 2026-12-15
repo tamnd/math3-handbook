@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/S15-polynomials-and-quadratic-equations/08-quadratic-formula/notes.md
-source_hash: "39ec92d0"
+source_hash: "b08217e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Thomas Harriot, ở Anh vào khoảng năm 1600, dùng một cách kí hiệu đ
 
 ## Kiến thức này dẫn tới đâu
 
-Chương 9 vẽ đồ thị của $y = ax^2 + bx + c$. Các nghiệm là các điểm tại đó đồ thị gặp trục $x$, và ba trường hợp của biệt thức là ba hình của @fig:qf-three-cases. Chương 10 dùng công thức trong các bài toán về chuyển động và diện tích. Chương 11 tìm tổng $-\frac{b}{a}$ và tích $\frac{c}{a}$ của hai nghiệm ngay từ công thức, và Chương 12 dùng biệt thức để xác định một đường thẳng có gặp một đường cong hay không.
+Chương 9 vẽ đồ thị của $y = ax^2 + bx + c$. Các nghiệm là các điểm tại đó đồ thị gặp trục $x$, và ba trường hợp của biệt thức là ba hình của @fig:qf-three-cases. Chương 10 dùng công thức trong các bài toán về chuyển động và diện tích. Chương 11 tìm tổng $-\frac{b}{a}$ và tích $\frac{c}{a}$ của hai nghiệm ngay từ công thức, và Chương 12 dùng biệt thức để xác định một đường thẳng có gặp một đường cong hay không (@thm:sys-line-parabola).
 
 Khi $D < 0$, không có nghiệm thực. Tập S23 thêm một số mới $i$ với $i^2 = -1$. Với số đó, $\sqrt{D}$ có nghĩa với mọi $D$, và mọi phương trình bậc hai đều có nghiệm. Khi đó công thức của chương này dùng được mà không cần thay đổi gì.
 
