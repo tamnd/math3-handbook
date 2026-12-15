@@ -13,6 +13,9 @@ $$ A = \{ q \in \mathbb{Q} : q^2 < 2 \} . $$
 So $A$ has no least upper bound in $\mathbb{Q}$.
 :::
 
+::: lean prop:rationals-gap
+:::
+
 The proof uses one map. For a rational $b > 0$, let
 $$ N(b) = \frac{b^2 + 2}{2b} = \frac12 \left( b + \frac{2}{b} \right) , $$
 the average of $b$ and $\frac{2}{b}$. If $b$ is too large, in the sense $b^2 > 2$, then $\frac{2}{b}$ is too small, and the average lies between them. Two lines of algebra give

@@ -1,7 +1,7 @@
 ---
 title: Các tiên đề Peano và định lý đệ quy
 source: content/F1-proofs/11-n-to-q/01-peano-axioms.md
-source_hash: "2163a1d7"
+source_hash: "cd7017b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Với mỗi $n \in \mathbb{N}$, hoặc $n = 0$, hoặc $n = s(m)$ với một $m
 
 ::: proof
 Gọi $S$ là tập các số $n$ bằng 0 hoặc là một giá trị của $s$. Khi đó $0 \in S$. Với mỗi $n \in S$, số $s(n)$ là một giá trị của $s$, nên $s(n) \in S$. Theo tiên đề quy nạp, $S = \mathbb{N}$.
+:::
+
+::: lean lem:nq-zero-or-successor
 :::
 
 ## Định lý đệ quy

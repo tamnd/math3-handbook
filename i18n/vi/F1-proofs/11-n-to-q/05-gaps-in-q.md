@@ -1,7 +1,7 @@
 ---
 title: Các lỗ hổng trong ℚ
 source: content/F1-proofs/11-n-to-q/05-gaps-in-q.md
-source_hash: "fd874f82"
+source_hash: "a5e025d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $$ A = \{ q \in \mathbb{Q} : q^2 < 2 \} . $$
 3. Tập các cận trên của $A$ trong $\mathbb{Q}$ không có phần tử nhỏ nhất.
 
 Vậy $A$ không có cận trên nhỏ nhất trong $\mathbb{Q}$.
+:::
+
+::: lean prop:rationals-gap
 :::
 
 Chứng minh dùng một ánh xạ. Với một số hữu tỉ $b > 0$, đặt

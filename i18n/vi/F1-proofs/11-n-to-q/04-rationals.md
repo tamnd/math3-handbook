@@ -1,7 +1,7 @@
 ---
 title: Số hữu tỉ là tập thương của các cặp
 source: content/F1-proofs/11-n-to-q/04-rationals.md
-source_hash: "addddd66"
+source_hash: "fb9d479f"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Với tích, ta phải chứng minh $(ac, bd) \sim (a'c, b'd)$: $ac \cdot b'd = 
 3. Nếu $a = 0$ thì $(a, b) \sim (0, 1)$, vì $0 \cdot 1 = b \cdot 0$. Vậy $x \neq 0$ cho $a \neq 0$, và $(b, a)$ là một cặp trong $\mathbb{Z} \times \mathbb{Z}^{*}$. Khi đó $\frac{a}{b} \cdot \frac{b}{a} = \frac{ab}{ba} = \frac11$, vì $ab \cdot 1 = ba \cdot 1$.
 
 4. Nếu $\frac{a}{1} = \frac{a'}{1}$ thì $a \cdot 1 = 1 \cdot a'$. Và $\frac{a}{1} + \frac{a'}{1} = \frac{a + a'}{1}$ và $\frac{a}{1} \cdot \frac{a'}{1} = \frac{aa'}{1}$.
+:::
+
+::: lean prop:rat-pair-field-ops
 :::
 
 Một tập có một phép cộng và một phép nhân tuân theo các quy tắc của phần 2 và phần 3 là một trường. Các số hữu tỉ là trường đầu tiên của cuốn sách này. Như trước, ta đồng nhất số nguyên $a$ với $\frac{a}{1}$. Khi đó $\frac{a}{b} = a \cdot b^{-1}$, nên phân số $\frac{a}{b}$ là thương $a \div b$, và cách viết khớp với trường phổ thông. Giờ đây mỗi phương trình $bx = a$ với $b \neq 0$ có nghiệm $x = \frac{a}{b}$.

@@ -1,7 +1,7 @@
 ---
 title: Phép cộng, phép nhân và thứ tự trên ℕ
 source: content/F1-proofs/11-n-to-q/02-nat-arithmetic.md
-source_hash: "eb630ace"
+source_hash: "6b8fd167"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Với mọi $m, n \in \mathbb{N}$:
 2. Cố định $m$, và dùng quy nạp theo $n$. Với $n = 0$: $s(m) + 0 = s(m) = s(m + 0)$. Nếu $s(m) + k = s(m + k)$ thì
 $$ s(m) + s(k) = s(s(m) + k) = s(s(m + k)) = s(m + s(k)) , $$
 trong đó bước đầu và bước cuối dùng @eq:nq-add, còn bước giữa dùng giả thiết quy nạp.
+:::
+
+::: lean lem:nq-add-left
 :::
 
 ::: proposition prop:nat-add-comm (Phép cộng có tính giao hoán)

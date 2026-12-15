@@ -42,6 +42,9 @@ For each $n \in \mathbb{N}$, either $n = 0$ or $n = s(m)$ for some $m \in \mathb
 Let $S$ be the set of the numbers $n$ that are 0 or a value of $s$. Then $0 \in S$. For each $n \in S$, the number $s(n)$ is a value of $s$, so $s(n) \in S$. By the induction axiom, $S = \mathbb{N}$.
 :::
 
+::: lean lem:nq-zero-or-successor
+:::
+
 ## The recursion theorem
 
 Chapter 7 defined sequences by recursion and proved that each recursion has at most one solution (@prop:recursion-unique). It left open the question of existence. The answer "compute $f(0)$, then $f(1)$, and go on" is right, but it is not yet a proof. A function on $\mathbb{N}$ is a set of pairs (@def:function), and each step of the computation gives only finitely many pairs. We need one set that holds all the pairs at once, and we must prove that it is the graph of a function. The **recursion theorem** says that this set exists and that it is unique.

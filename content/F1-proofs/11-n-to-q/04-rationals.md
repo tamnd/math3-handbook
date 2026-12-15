@@ -47,6 +47,9 @@ For the product we must show $(ac, bd) \sim (a'c, b'd)$: $ac \cdot b'd = (ab') c
 4. If $\frac{a}{1} = \frac{a'}{1}$, then $a \cdot 1 = 1 \cdot a'$. And $\frac{a}{1} + \frac{a'}{1} = \frac{a + a'}{1}$ and $\frac{a}{1} \cdot \frac{a'}{1} = \frac{aa'}{1}$.
 :::
 
+::: lean prop:rat-pair-field-ops
+:::
+
 A set with an addition and a multiplication that obey the rules of parts 2 and 3 is a field. The rational numbers are the first field of this book. As before, we identify the integer $a$ with $\frac{a}{1}$. Then $\frac{a}{b} = a \cdot b^{-1}$, so the fraction $\frac{a}{b}$ is the quotient $a \div b$, and the notation agrees with school. Each equation $bx = a$ with $b \neq 0$ now has the solution $x = \frac{a}{b}$.
 
 ## Order and lowest terms

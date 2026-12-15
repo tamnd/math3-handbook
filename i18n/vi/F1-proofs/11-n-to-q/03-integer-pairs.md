@@ -1,7 +1,7 @@
 ---
 title: Số nguyên là một tập thương
 source: content/F1-proofs/11-n-to-q/03-integer-pairs.md
-source_hash: "17ca5a2d"
+source_hash: "23936144"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ (ac + bd, ad + bc) \sim (a'c' + b'd', a'd' + b'c') . $$
 Ta thay từng cặp một. Trước hết, cho $(a, b) \sim (a', b')$, tức là $a + b' = a' + b$. Gọi số này là $t$. Ta phải chứng minh
 $$ (ac + bd) + (a'd + b'c) = (ad + bc) + (a'c + b'd) . $$
 Gom các số hạng chứa $c$ và các số hạng chứa $d$. Vế trái là $(a + b')c + (a' + b)d = tc + td$. Vế phải là $(a + b')d + (a' + b)c = td + tc$. Vậy hai vế bằng nhau. Công thức @eq:nq-int-mul không thay đổi khi ta đổi chỗ hai cặp, vì phép nhân trong $\mathbb{N}$ có tính giao hoán. Vậy cùng lập luận đó thay được cặp thứ hai. Thực hiện lần lượt hai lần thay, ta được khẳng định, theo tính bắc cầu.
+:::
+
+::: lean prop:nq-int-mul
 :::
 
 Bây giờ ta tính toán được với các dấu. Với $2 = [(2, 0)]$, $-2 = [(0, 2)]$ và $-3 = [(0, 3)]$:

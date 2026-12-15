@@ -31,6 +31,9 @@ $$ (ac + bd) + (a'd + b'c) = (ad + bc) + (a'c + b'd) . $$
 Collect the terms with $c$ and the terms with $d$. The left side is $(a + b')c + (a' + b)d = tc + td$. The right side is $(a + b')d + (a' + b)c = td + tc$. So the two sides are equal. The formula @eq:nq-int-mul does not change when we swap the two pairs, since multiplication in $\mathbb{N}$ is commutative. So the same argument changes the second pair. Doing the two changes one after the other gives the claim, by transitivity.
 :::
 
+::: lean prop:nq-int-mul
+:::
+
 Now we can compute with signs. With $2 = [(2, 0)]$, $-2 = [(0, 2)]$ and $-3 = [(0, 3)]$:
 $$ 2 \cdot (-3) = [(2 \cdot 0 + 0 \cdot 3, \; 2 \cdot 3 + 0 \cdot 0)] = [(0, 6)] = -6, \qquad (-2) \cdot (-3) = [(0 \cdot 0 + 2 \cdot 3, \; 0 \cdot 3 + 2 \cdot 0)] = [(6, 0)] = 6 . $$
 Minus times minus is plus because the product of the two second entries, $2 \cdot 3$, lands in the first entry of the result. It is not an extra rule. It follows from the definition, and the definition is the only one that keeps the distributive law (@exr:nq-minus-times-minus).

@@ -33,6 +33,9 @@ $$ s(m) + s(k) = s(s(m) + k) = s(s(m + k)) = s(m + s(k)) , $$
 where the first and the last steps use @eq:nq-add and the middle step uses the induction hypothesis.
 :::
 
+::: lean lem:nq-add-left
+:::
+
 ::: proposition prop:nat-add-comm (Addition is commutative)
 For all $m, n \in \mathbb{N}$, $m + n = n + m$.
 :::
