@@ -1,0 +1,5 @@
+title: Lagrange multipliers
+budget: 22
+concepts: [constrained-extremum, lagrange-multiplier, lagrange-function, karush-kuhn-tucker-conditions]
+figures: [n2-lagrange-tangency, n2-lagrange-gradients, n2-lagrange-failure, n2-two-constraints, n2-box-in-ellipsoid, n2-distance-to-curve, n2-rayleigh-sphere, n2-lagrange-disc]
+sources: [lagrange1788, karush1939, kuhn1951, heath1921, spivak1965, lebl2023, mathlib2026]

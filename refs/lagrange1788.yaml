@@ -1,0 +1,9 @@
+key: lagrange1788
+type: book
+authors: [Joseph-Louis Lagrange]
+title: Méchanique analitique
+publisher: Veuve Desaint
+address: Paris
+year: 1788
+open: true
+note: The mechanics of systems of bodies from one principle. The fourth section of the first part writes the equilibrium of a system with constraints by adding each constraint times an unknown factor, the method of multipliers.

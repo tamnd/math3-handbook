@@ -1,0 +1,10 @@
+key: kuhn1951
+type: inproceedings
+authors: [Harold W. Kuhn, Albert W. Tucker]
+title: Nonlinear Programming
+venue: Proceedings of the Second Berkeley Symposium on Mathematical Statistics and Probability
+publisher: University of California Press
+year: 1951
+pages: 481-492
+open: true
+note: The paper that made the conditions for an extremum under inequality constraints widely known, with the multipliers as the solution of a related saddle point problem.

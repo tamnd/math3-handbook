@@ -335,6 +335,8 @@ symbols:
     local:
       - scope: N1/17-differential-equations
         meaning: a Lipschitz constant of f in y
+      - scope: N2/09-lagrange
+        meaning: the Lagrange function of f and a constraint g = c
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
