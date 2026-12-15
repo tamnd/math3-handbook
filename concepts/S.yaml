@@ -6501,6 +6501,51 @@
   prerequisites: [radian, trigonometric-function]
 
 # S19 Chapter 7
+- id: periodic-function
+  term:
+    en: periodic function
+    vi: hàm số tuần hoàn
+  forms:
+    en: [periodic, periodic functions]
+  home: S19/07-waves/01-wav-graphs
+  prerequisites: [trigonometric-function]
+- id: function-period
+  term:
+    en: period
+    vi: chu kỳ
+  forms:
+    en: [periods]
+  home: S19/07-waves/01-wav-graphs
+  prerequisites: [periodic-function]
+  mathlib: Function.Periodic
+- id: amplitude
+  term:
+    en: amplitude
+    vi: biên độ
+  home: S19/07-waves/02-wav-stretch
+  prerequisites: [periodic-function, vertical-stretch]
+- id: sinusoid
+  term:
+    en: sinusoid
+    vi: hàm sin tổng quát
+  forms:
+    en: [sinusoids]
+  home: S19/07-waves/03-wav-shift
+  prerequisites: [amplitude, function-period, horizontal-shift, vertical-shift]
+- id: midline
+  term:
+    en: midline
+    vi: đường trung bình
+  home: S19/07-waves/03-wav-shift
+  prerequisites: [sinusoid]
+- id: phase-shift
+  term:
+    en: phase shift
+    vi: độ lệch pha
+  forms:
+    en: [phase shifts]
+  home: S19/07-waves/03-wav-shift
+  prerequisites: [sinusoid, horizontal-shift]
 
 # S19 Chapter 8
 
