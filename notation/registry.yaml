@@ -1465,3 +1465,12 @@ symbols:
     meaning: the moment generating function of X, the expectation of e to the power tX
     concept: moment-generating-function
     volume: P1
+  # N2 Multivariable Calculus, Chapter 14
+  - latex: 'dS'
+    meaning: the area element of a surface, the length of r_u x r_v times du dv
+    concept: surface-area
+    volume: N2
+  - latex: 'd\mathbf{S}'
+    meaning: the vector area element of an oriented surface, (r_u x r_v) du dv, equal to n dS
+    concept: flux-integral
+    volume: N2

@@ -1,0 +1,9 @@
+key: serret1868
+type: book
+authors: [Joseph Alfred Serret]
+title: "Cours de calcul différentiel et intégral, Tome second: Calcul intégral"
+publisher: Gauthier-Villars
+address: Paris
+year: 1868
+open: true
+note: In French. A course of calculus. On page 296 it defines the area of a curved surface as the limit of the areas of inscribed polyhedra, the definition that the Schwarz lantern refutes.

@@ -1699,3 +1699,81 @@
     en: [method of steepest descent]
   home: N2/07-extrema/07-ext-convex
   prerequisites: [gradient, directional-derivative]
+# N2 Multivariable Calculus, Chapter 14
+- id: parametrized-surface
+  term:
+    en: parametrized surface
+  forms:
+    en: [parametrized surfaces]
+  home: N2/14-surfaces/01-surf-parametrized
+  prerequisites: [class-c1-rn, parametrized-curve]
+- id: torus
+  term:
+    en: torus
+  forms:
+    en: [tori]
+  home: N2/14-surfaces/01-surf-parametrized
+  prerequisites: [parametrized-surface]
+- id: surface-of-revolution
+  term:
+    en: surface of revolution
+  forms:
+    en: [surfaces of revolution]
+  home: N2/14-surfaces/01-surf-parametrized
+  prerequisites: [parametrized-surface, parametrized-curve]
+- id: patch-normal
+  term:
+    en: normal vector of a patch
+  forms:
+    en: [normal vector of the patch]
+  home: N2/14-surfaces/02-surf-normal
+  prerequisites: [parametrized-surface, cross-product, partial-derivative]
+- id: regular-surface-patch
+  term:
+    en: regular surface patch
+  forms:
+    en: [regular surface patches, regular patch, regular patches]
+  home: N2/14-surfaces/02-surf-normal
+  prerequisites: [parametrized-surface, patch-normal]
+- id: surface-area
+  term:
+    en: surface area
+  forms:
+    en: [area of a surface]
+  home: N2/14-surfaces/03-surf-area
+  prerequisites: [regular-surface-patch, riemann-integral, cross-product]
+- id: schwarz-lantern
+  term:
+    en: Schwarz lantern
+  forms:
+    en: [Schwarz lanterns]
+  home: N2/14-surfaces/03-surf-area
+  prerequisites: [surface-area, cylinder]
+- id: surface-integral
+  term:
+    en: surface integral
+  forms:
+    en: [surface integrals]
+  home: N2/14-surfaces/04-surf-integral
+  prerequisites: [surface-area]
+- id: surface-orientation
+  term:
+    en: orientation
+  forms:
+    en: [orientations]
+  home: N2/14-surfaces/05-surf-flux
+  prerequisites: [regular-surface-patch, tangent-plane]
+- id: mobius-band
+  term:
+    en: Möbius band
+  forms:
+    en: [Möbius strip]
+  home: N2/14-surfaces/05-surf-flux
+  prerequisites: [surface-orientation]
+- id: flux-integral
+  term:
+    en: flux integral
+  forms:
+    en: [flux integrals, flux through a surface]
+  home: N2/14-surfaces/05-surf-flux
+  prerequisites: [surface-integral, surface-orientation, dot-product]
