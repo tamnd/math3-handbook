@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.28pt" height="130.86pt" viewBox="0 0 374.28 130.86">
-<!-- figure d11-cgt-subtraction from figs/D11/d11-cgt-subtraction.py, function subtraction; no label -->
-<metadata id="m3-figure">{"name": "d11-cgt-subtraction", "source": "figs/D11/d11-cgt-subtraction.py", "function": "subtraction", "labels": [], "sha256": "11c299fcd7fe8516ec7d8673e40197527762a093e1dbb1212c23ee453a49cd54", "alt": "Left: a table of the numbers 0 to 34 in five rows of seven; the first and third columns, the numbers 0, 2, 7, 9 and so on, are shaded. Right: a table of the numbers 0 to 71 in six rows of twelve; the cells 0, 3, 8, 11, 32, 35, 56, 59, 64 and 67 are shaded."}</metadata>
+<!-- figure d11-cgt-subtraction from figs/D11/d11-cgt-subtraction.py, function subtraction; fig:cgt-subtraction -->
+<metadata id="m3-figure">{"name": "d11-cgt-subtraction", "source": "figs/D11/d11-cgt-subtraction.py", "function": "subtraction", "labels": ["fig:cgt-subtraction"], "sha256": "11c299fcd7fe8516ec7d8673e40197527762a093e1dbb1212c23ee453a49cd54", "alt": "Left: a table of the numbers 0 to 34 in five rows of seven; the first and third columns, the numbers 0, 2, 7, 9 and so on, are shaded. Right: a table of the numbers 0 to 71 in six rows of twelve; the cells 0, 3, 8, 11, 32, 35, 56, 59, 64 and 67 are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

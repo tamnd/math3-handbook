@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.89pt" height="154.83pt" viewBox="0 0 308.89 154.83">
-<!-- figure d11-cgt-nim from figs/D11/d11-cgt-nim.py, function nim; no label -->
-<metadata id="m3-figure">{"name": "d11-cgt-nim", "source": "figs/D11/d11-cgt-nim.py", "function": "nim", "labels": [], "sha256": "076b18655e5994da0696767172064acedce441009d0a3433240acbb31c5207f5", "alt": "Left: three columns of 7, 9 and 12 discs; the top 2 discs of the first column are hollow. Right: a table with columns 8, 4, 2, 1 and rows 7 = 0 1 1 1, 9 = 1 0 0 1, 12 = 1 1 0 0, and a last row, the nim-sum, 0 0 1 0. The column 2 is shaded."}</metadata>
+<!-- figure d11-cgt-nim from figs/D11/d11-cgt-nim.py, function nim; fig:cgt-nim -->
+<metadata id="m3-figure">{"name": "d11-cgt-nim", "source": "figs/D11/d11-cgt-nim.py", "function": "nim", "labels": ["fig:cgt-nim"], "sha256": "076b18655e5994da0696767172064acedce441009d0a3433240acbb31c5207f5", "alt": "Left: three columns of 7, 9 and 12 discs; the top 2 discs of the first column are hollow. Right: a table with columns 8, 4, 2, 1 and rows 7 = 0 1 1 1, 9 = 1 0 0 1, 12 = 1 1 0 0, and a last row, the nim-sum, 0 0 1 0. The column 2 is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

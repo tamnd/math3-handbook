@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="133.29pt" viewBox="0 0 377.76 133.29">
-<!-- figure d11-cgt-hex from figs/D11/d11-cgt-hex.py, function hexes; no label -->
-<metadata id="m3-figure">{"name": "d11-cgt-hex", "source": "figs/D11/d11-cgt-hex.py", "function": "hexes", "labels": [], "sha256": "dce40d813b42013f93d90cdad16988fe131c10d9fdf3b42f901e714ba92c8ec0", "alt": "Two rhombus-shaped boards of 7 by 7 hexagons, each hexagon dark or light. Left: a chain of dark hexagons, marked with dots joined by lines, runs from the top side to the bottom side. Right: a chain of light hexagons, marked the same way, runs from the left side to the right side."}</metadata>
+<!-- figure d11-cgt-hex from figs/D11/d11-cgt-hex.py, function hexes; fig:cgt-hex -->
+<metadata id="m3-figure">{"name": "d11-cgt-hex", "source": "figs/D11/d11-cgt-hex.py", "function": "hexes", "labels": ["fig:cgt-hex"], "sha256": "dce40d813b42013f93d90cdad16988fe131c10d9fdf3b42f901e714ba92c8ec0", "alt": "Two rhombus-shaped boards of 7 by 7 hexagons, each hexagon dark or light. Left: a chain of dark hexagons, marked with dots joined by lines, runs from the top side to the bottom side. Right: a chain of light hexagons, marked the same way, runs from the left side to the right side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
