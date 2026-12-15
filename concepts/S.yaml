@@ -7453,7 +7453,7 @@
     vi: biến ngẫu nhiên
   forms:
     en: [random variables]
-  home: S21/11-random-variables/01-rvr-numbers
+  home: S21/11-numbers-from-chance/01-rvr-numbers
   prerequisites: [sample-space-school]
 - id: probability-distribution-school
   term:
@@ -7461,13 +7461,13 @@
     vi: phân phối xác suất
   forms:
     en: [probability distributions]
-  home: S21/11-random-variables/02-rvr-distribution
+  home: S21/11-numbers-from-chance/02-rvr-distribution
   prerequisites: [random-variable-school]
 - id: linearity-of-expectation
   term:
     en: linearity of expectation
     vi: tính tuyến tính của kì vọng
-  home: S21/11-random-variables/04-rvr-linearity
+  home: S21/11-numbers-from-chance/04-rvr-linearity
   prerequisites: [expected-value, random-variable-school]
 - id: indicator-of-event
   term:
@@ -7475,19 +7475,19 @@
     vi: biến chỉ báo
   forms:
     en: [indicator variables]
-  home: S21/11-random-variables/04-rvr-linearity
+  home: S21/11-numbers-from-chance/04-rvr-linearity
   prerequisites: [random-variable-school, event-school]
 - id: variance-school
   term:
     en: variance
     vi: phương sai
-  home: S21/11-random-variables/05-rvr-spread
+  home: S21/11-numbers-from-chance/05-rvr-spread
   prerequisites: [expected-value, random-variable-school]
 - id: standard-deviation-school
   term:
     en: standard deviation
     vi: độ lệch chuẩn
-  home: S21/11-random-variables/05-rvr-spread
+  home: S21/11-numbers-from-chance/05-rvr-spread
   prerequisites: [variance-school]
 # S21 Chapter 12
 - id: bernoulli-trial-school

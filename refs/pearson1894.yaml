@@ -1,0 +1,11 @@
+key: pearson1894
+type: article
+authors: [Karl Pearson]
+title: "Contributions to the mathematical theory of evolution"
+journal: Philosophical Transactions of the Royal Society of London. A
+volume: 185
+year: 1894
+pages: 71-110
+doi: 10.1098/rsta.1894.0003
+open: true
+note: "Splits a distribution into two normal curves. It uses the name standard deviation in print: Then σ will be termed its standard-deviation (error of mean square)."

@@ -1,0 +1,5 @@
+title: "Random variables and expected value"
+budget: 22
+concepts: [random-variable-school, probability-distribution-school, linearity-of-expectation, indicator-of-event, variance-school, standard-deviation-school]
+figures: [s21-rvr-opening, s21-rvr-dice, s21-rvr-balance, s21-rvr-table, s21-rvr-spread]
+sources: [huygens1657, miller2026r, kolmogorov1933, fisher1918, miller2026v, pearson1894, miller2026s, grinstead1997, blitzstein2019, feller1968, mosteller1965]
