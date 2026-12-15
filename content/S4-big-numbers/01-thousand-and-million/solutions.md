@@ -93,7 +93,7 @@ How much does Kim need to reach $10\,000$? Which moves can one roll of a die mak
 :::
 
 ::: solution exr:mil-game-win
-Kim needs $10\,000 - 9300 = 700$. One roll moves 100, 200, 300, 400, 500 or 600, or a number of thousands. None of these is 700, so she cannot win on her next turn. In two turns she can move 300 and then 400, because $300 + 400 = 700$. Other pairs also work: 100 and 600, or 200 and 500.
+Kim needs $10\,000 - 9300 = 700$. One roll moves 100, 200, 300, 400, 500 or 600, or 1000 to 6000. None of these is 700, so she cannot win on her next turn. In two turns she can move 300 and then 400, because $300 + 400 = 700$. Other pairs also work: 100 and 600, or 200 and 500.
 :::
 
 ::: hint exr:mil-stadium

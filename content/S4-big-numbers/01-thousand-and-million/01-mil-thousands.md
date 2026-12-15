@@ -12,7 +12,7 @@ Look at @fig:mil-thousand. On the left are 10 flats. Each flat is 100 small cube
 (a) Ten flats of 100 small cubes, side by side: 10 hundreds. (b) The same 10 flats, one behind the other, make a big cube: 1000 small cubes.
 :::
 
-The big cube has 10 rows of 10 small cubes on its front, and it is 10 cubes deep. So it holds 10 hundreds, which is 1000 small cubes. We say "one thousand". Each edge of the big cube is 10 small cubes long. A small cube is 1 cm on each side, so the big cube is 10 cm on each side. This is the cube in Ben's hand.
+The big cube has 10 rows of 10 small cubes on its front, and 10 such layers from the front to the back. So it holds 10 hundreds, which is 1000 small cubes. We say "one thousand". Each edge of the big cube is 10 small cubes long. A small cube is 1 cm on each side, so the big cube is 10 cm on each side. This is the cube in Ben's hand.
 
 Now count big cubes. One big cube is 1000. Two big cubes are 2000, and we say "two thousand". Count on: 3000, 4000, 5000, 6000, 7000, 8000, 9000. Each step adds one big cube, so each step adds 1000.
 

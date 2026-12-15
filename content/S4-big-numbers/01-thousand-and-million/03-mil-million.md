@@ -14,7 +14,7 @@ A cube made of big cubes, with 10 big cubes along each edge. It holds $1\,000\,0
 
 This cube holds 10 hundred thousands. We call this number a million. A **million** is 10 hundred thousands, or a thousand thousands. We write it as $1\,000\,000$: a 1 and six zeros, in two groups of three.
 
-How many big cubes are in the cube of a million? The front of the cube has 10 rows of 10 big cubes, which is 100 big cubes. The cube is 10 big cubes deep, so it has 10 such layers: $10 \times 100 = 1000$ big cubes. Each big cube is a thousand small cubes, so the cube holds a thousand thousands.
+How many big cubes are in the cube of a million? The front of the cube has 10 rows of 10 big cubes, which is 100 big cubes. There are 10 such layers, from the front to the back: $10 \times 100 = 1000$ big cubes. Each big cube is a thousand small cubes, so the cube holds a thousand thousands.
 
 ::: proposition prop:mil-thousand-thousands (A million is a thousand thousands)
 Each place is worth 10 times the place to its right. A thousand is $10 \times 10 \times 10$ ones, and a million is $10 \times 10 \times 10$ thousands. So
