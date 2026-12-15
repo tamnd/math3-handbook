@@ -1,0 +1,9 @@
+title: "Đầu vào, quy tắc, đầu ra: các bảng"
+budget: 14
+concepts: [input-output-table]
+figures: [s8-iro-opening, s8-iro-one, s8-iro-two, s8-iro-table, s8-iro-find, s8-iro-back, s8-iro-taxi, s8-iro-game, s8-iro-practice]
+sources: [vandewalle2019, oconnor2005fn]
+source: content/S8-patterns-rules-and-data/04-input-rule-output/chapter.yaml
+source_hash: "60ab8e5e"
+translator: agent
+reviewed_by: ""
