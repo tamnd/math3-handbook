@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=history}
-Người ở nhiều nơi trên thế giới đếm theo chục, và lí do ở ngay trước mặt bạn: hai bàn tay, mỗi bàn tay năm ngón. Nhiều hệ đếm thời xưa có từ hoặc kí hiệu riêng cho năm và cho mười, và có nơi đếm trên ngón tay của cả hai bàn tay giống như cách khung mười ô biểu diễn một số [@ifrah2000].
+Người ở nhiều nơi trên thế giới đếm theo chục, và lý do ở ngay trước mặt bạn: hai bàn tay, mỗi bàn tay năm ngón. Nhiều hệ đếm thời xưa có từ hoặc ký hiệu riêng cho năm và cho mười, và có nơi đếm trên ngón tay của cả hai bàn tay giống như cách khung mười ô biểu diễn một số [@ifrah2000].
 :::
 
 ## Tiếp theo là gì

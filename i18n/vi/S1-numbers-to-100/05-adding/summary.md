@@ -13,6 +13,6 @@ reviewed_by: ""
 - Cộng với số không thì được chính số đó (@prop:add-zero). Phép cộng gấp đôi là cộng một số với chính nó, như $3 + 3 = 6$.
 - Một phép tính như $3 + 4 = 7$ kể một câu chuyện bằng số và dấu. Dấu bằng cho biết hai bên là cùng một số.
 
-| Kí hiệu | Ý nghĩa | Bài |
+| Ký hiệu | Ý nghĩa | Bài |
 | --- | --- | --- |
 | $+$ | cộng | @sec:put-together |

@@ -14,7 +14,7 @@ reviewed_by: ""
 - Dấu so sánh mở về phía số lớn hơn. Dấu bằng cho biết hai vế là cùng một số.
 - Số thứ tự (thứ nhất, thứ hai, thứ ba) cho biết vị trí của một đồ vật trong một thứ tự.
 
-| Kí hiệu | Ý nghĩa | Bài |
+| Ký hiệu | Ý nghĩa | Bài |
 | --- | --- | --- |
 | $=$ | bằng | @sec:signs-to-compare |
 | $>$ | lớn hơn | @sec:signs-to-compare |

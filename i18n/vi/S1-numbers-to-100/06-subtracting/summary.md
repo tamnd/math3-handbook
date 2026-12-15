@@ -14,7 +14,7 @@ reviewed_by: ""
 - Hiệu của hai số cũng cho biết số lớn hơn nhiều hơn bao nhiêu.
 - Ba số của một sơ đồ tách gộp cho một nhóm phép tính gồm bốn phép tính (@prop:fact-family). Để tìm $9 - 7$, hãy nghĩ “7 với mấy được 9?”
 
-| Kí hiệu | Ý nghĩa | Bài |
+| Ký hiệu | Ý nghĩa | Bài |
 | --- | --- | --- |
 | $+$ | cộng | Chương 5 |
 | $-$ | trừ, lấy đi | @sec:take-away |

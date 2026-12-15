@@ -16,4 +16,4 @@ Dấu cộng $+$ được in lần đầu năm 1489, trong một cuốn sách s�
 
 ## Dành cho người lớn đọc sách cùng trẻ
 
-Trẻ đi từ đếm tất cả, đến đếm thêm từ số thứ nhất, đến đếm thêm từ số lớn hơn, rồi đến các phép tính đã thuộc. Các bước này được mô tả kèm hoạt động trong [@clements2014] và trong [@vandewalle2019]. Một trình bày cẩn thận cho người lớn về ý nghĩa của phép cộng, là gộp hai nhóm lại, và về lí do thứ tự không quan trọng, có trong [@wu2011]. Sách giáo khoa của Nhật Bản xây dựng mỗi phép cộng trong phạm vi 10 từ các cách tách 10, và tránh đếm dài; xem bản tiếng Anh của một cuốn sách lớp 1 [@hironaka2006].
+Trẻ đi từ đếm tất cả, đến đếm thêm từ số thứ nhất, đến đếm thêm từ số lớn hơn, rồi đến các phép tính đã thuộc. Các bước này được mô tả kèm hoạt động trong [@clements2014] và trong [@vandewalle2019]. Một trình bày cẩn thận cho người lớn về ý nghĩa của phép cộng, là gộp hai nhóm lại, và về lý do thứ tự không quan trọng, có trong [@wu2011]. Sách giáo khoa của Nhật Bản xây dựng mỗi phép cộng trong phạm vi 10 từ các cách tách 10, và tránh đếm dài; xem bản tiếng Anh của một cuốn sách lớp 1 [@hironaka2006].

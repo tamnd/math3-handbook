@@ -11,7 +11,7 @@ Các chữ số từ 0 đến 9 ta dùng ngày nay có nguồn gốc từ Ấn �
 :::
 
 ::: note {for=history}
-Trong một thời gian dài, con người không có kí hiệu cho “không có gì”. Số không, với tư cách một chữ số và một số, cũng có nguồn gốc từ Ấn Độ [@ifrah2000]. Ngày nay, số không có mặt trong mọi chiếc đồng hồ, điện thoại và máy tính bỏ túi.
+Trong một thời gian dài, con người không có ký hiệu cho “không có gì”. Số không, với tư cách một chữ số và một số, cũng có nguồn gốc từ Ấn Độ [@ifrah2000]. Ngày nay, số không có mặt trong mọi chiếc đồng hồ, điện thoại và máy tính bỏ túi.
 :::
 
 ## Tiếp theo là gì

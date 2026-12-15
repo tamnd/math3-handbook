@@ -24,7 +24,7 @@ Một hình phẳng có các cạnh thẳng thì có số đỉnh bằng số c�
 Hãy đi vòng quanh hình. Sau mỗi cạnh, bạn đến một đỉnh. Sau cạnh cuối cùng, bạn trở về đỉnh đầu tiên. Vậy mỗi cạnh có một đỉnh ở cuối, và mỗi cạnh ứng với một đỉnh.
 :::
 
-Một hình tam giác có thể cao hoặc rộng, to hoặc nhỏ, và có thể nằm theo bất kì hướng nào. Hãy nhìn @fig:triangles-circles (a). Bốn hình trông khác nhau, nhưng mỗi hình đều có 3 cạnh thẳng và 3 đỉnh. Vậy mỗi hình đều là một hình tam giác. Các hình tròn ở hình (b) có cỡ khác nhau, nhưng mỗi hình đều tròn, không có cạnh và không có đỉnh.
+Một hình tam giác có thể cao hoặc rộng, to hoặc nhỏ, và có thể nằm theo bất kỳ hướng nào. Hãy nhìn @fig:triangles-circles (a). Bốn hình trông khác nhau, nhưng mỗi hình đều có 3 cạnh thẳng và 3 đỉnh. Vậy mỗi hình đều là một hình tam giác. Các hình tròn ở hình (b) có cỡ khác nhau, nhưng mỗi hình đều tròn, không có cạnh và không có đỉnh.
 
 ::: figure fig:triangles-circles {fig=s1-triangles-circles width=1.00}
 (a) Bốn hình tam giác. (b) Ba hình tròn.

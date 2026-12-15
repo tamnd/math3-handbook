@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=history}
-Từ rất lâu, người ở nhiều nơi viết số bằng một kí hiệu cho một, một kí hiệu cho mười, một kí hiệu cho một trăm, và cứ thế. Ở Ai Cập, một số như 34 được viết bằng ba kí hiệu mười và bốn kí hiệu một, giống như các bó que và que tính trong chương này. Cách ta viết số ngày nay, trong đó vị trí của một chữ số cho biết giá trị của nó và chữ số 0 giữ chỗ cho một hàng trống, đến từ Ấn Độ. Phải mất nhiều trăm năm cách viết này mới lan ra khắp thế giới [@ifrah2000].
+Từ rất lâu, người ở nhiều nơi viết số bằng một ký hiệu cho một, một ký hiệu cho mười, một ký hiệu cho một trăm, và cứ thế. Ở Ai Cập, một số như 34 được viết bằng ba ký hiệu mười và bốn ký hiệu một, giống như các bó que và que tính trong chương này. Cách ta viết số ngày nay, trong đó vị trí của một chữ số cho biết giá trị của nó và chữ số 0 giữ chỗ cho một hàng trống, đến từ Ấn Độ. Phải mất nhiều trăm năm cách viết này mới lan ra khắp thế giới [@ifrah2000].
 :::
 
 ## Tiếp theo là gì
