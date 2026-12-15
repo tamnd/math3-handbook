@@ -1,0 +1,6 @@
+# The labels of figs/S9/s9-spd-graph-steady.py in Vietnamese.
+'time (h)': 'thời gian (h)'
+'distance (km)': 'quãng đường (km)'
+'walk, 4 km/h': 'đi bộ, 4 km/h'
+'bike, 12 km/h': 'xe đạp, 12 km/h'
+'scooter, 20 km/h': 'xe máy, 20 km/h'

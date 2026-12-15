@@ -46,7 +46,7 @@ A chart of speeds: metres per second on the top line and kilometres per hour on 
 :::
 
 ::: example ex:spd-not-speed (A rate that is not a speed)
-A car uses 1 litre of fuel for every 15 km. People write this as 15 km/l, "15 kilometres per litre". The unit has a slash, and it is a rate, but it is not a speed. Its second unit is a volume, not a time. The car goes 15 km for each litre of fuel, at any speed. You cannot change 15 km/l to km/h, because the rate says nothing about time. A unit of speed always has a unit of time after the slash.
+A car uses 1 litre of fuel for every 15 km. People write this as 15 km/L, "15 kilometres per litre". The unit has a slash, and it is a rate, but it is not a speed. Its second unit is a volume, not a time. The car goes 15 km for each litre of fuel, at any speed. You cannot change 15 km/L to km/h, because the rate says nothing about time. A unit of speed always has a unit of time after the slash.
 :::
 
 ## Changing any unit of speed
