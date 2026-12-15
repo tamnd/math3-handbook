@@ -16,7 +16,7 @@ Hãy lấy một hình vuông và gọi nó là một cái nguyên. Chia nó th�
 Ba hình vuông một trăm ô. Mỗi hình vuông là một cái nguyên được chia thành 100 ô bằng nhau. (a) 1 ô được tô màu: một phần trăm, 0.01. (b) 1 cột gồm 10 ô được tô màu: một phần mười, 0.1. (c) 3 cột và 5 ô nữa được tô màu: 0.35.
 :::
 
-Một **phần trăm** là một trong 100 phần bằng nhau của một cái nguyên. Ta viết một phần trăm là $\frac{1}{100}$ hoặc là 0.01. Phần trăm nằm ở vị trí thứ hai sau dấu thập phân. Vậy 0.01 có 0 cái nguyên, 0 phần mười và 1 phần trăm.
+Một trong 100 phần bằng nhau của một cái nguyên là **một phần trăm**. Ta viết một phần trăm là $\frac{1}{100}$ hoặc là 0.01. Phần trăm nằm ở vị trí thứ hai sau dấu thập phân. Vậy 0.01 có 0 cái nguyên, 0 phần mười và 1 phần trăm.
 
 Ở hình vuông (b), một cột được tô màu. Cột có 10 ô, vậy một phần mười là 10 phần trăm: $0.1 = \frac{10}{100}$.
 

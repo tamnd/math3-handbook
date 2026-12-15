@@ -16,7 +16,7 @@ Hãy nhìn dải giấy ở trên trong @fig:tenth-strip. Dải giấy là một
 Hai dải giấy cùng độ dài. Mỗi dải giấy là một cái nguyên được chia thành 10 phần bằng nhau. Dải giấy ở trên có 1 phần được tô màu: $\frac{1}{10}$, hay 0.1. Dải giấy ở dưới có 3 phần được tô màu: $\frac{3}{10}$, hay 0.3.
 :::
 
-Một **phần mười** là một trong 10 phần bằng nhau của một cái nguyên. Ta viết một phần mười là $\frac{1}{10}$ hoặc là 0.1. Ta đọc 0.1 là “không phẩy một” hoặc là “một phần mười”.
+Một trong 10 phần bằng nhau của một cái nguyên là **một phần mười**. Ta viết một phần mười là $\frac{1}{10}$ hoặc là 0.1. Ta đọc 0.1 là “không phẩy một” hoặc là “một phần mười”.
 
 Dải giấy ở dưới có 3 phần mười được tô màu. Ta viết $\frac{3}{10}$ là 0.3, và ta đọc nó là “không phẩy ba” hoặc là “ba phần mười”.
 
