@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N2-multivariable-calculus/10-multiple-integrals/solutions.md
-source_hash: "1f020caa"
+source_hash: "affc5937"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,6 +63,19 @@ $$ \int_0^1 \int_0^x \sin(x^2) \, dy \, dx = \int_0^1 x \sin(x^2) \, dx = \Big[ 
 3. Các parabol cắt nhau khi $x^2 = 2 - x^2$, tại $x = \pm 1$. Diện tích là $\int_{-1}^1 (2 - 2x^2) \, dx = 4 - \tfrac43 = \tfrac83$.
 :::
 
+::: solution exr:mult-sums-practice
+1. Hàm tăng theo cả hai biến, nên trên mỗi hình vuông đơn vị nó nhỏ nhất tại góc dưới bên trái và lớn nhất tại góc trên bên phải. Trên các hình vuông $[0,1] \times [0,1]$, $[1,2] \times [0,1]$, $[0,1] \times [1,2]$ và $[1,2] \times [1,2]$, các giá trị nhỏ nhất là $0, 1, 2, 3$ và các giá trị lớn nhất là $3, 4, 5, 6$. Mỗi hình vuông có diện tích 1, nên $L(f, P) = 6$ và $U(f, P) = 18$.
+2. Các tâm là $(\tfrac12, \tfrac12)$, $(\tfrac32, \tfrac12)$, $(\tfrac12, \tfrac32)$ và $(\tfrac32, \tfrac32)$, với các giá trị $\tfrac32, \tfrac52, \tfrac72, \tfrac92$. Tổng trung điểm bằng $12$.
+3. $\int_0^2 \int_0^2 (x + 2y) \, dy \, dx = \int_0^2 (2x + 4) \, dx = 4 + 8 = 12$, và $6 \le 12 \le 18$. Hàm có bậc 1, nên $f(\mathbf{c} + \mathbf{v}) - f(\mathbf{c}) = -\big( f(\mathbf{c} - \mathbf{v}) - f(\mathbf{c}) \big)$ với tâm $\mathbf{c}$ của một hình vuông. Hai điểm $\mathbf{c} + \mathbf{v}$ và $\mathbf{c} - \mathbf{v}$ đều nằm trong hình vuông, nên tích phân trên hình vuông bằng diện tích của nó nhân với $f(\mathbf{c})$. Đây cũng là @prop:mult-midpoint-error với $M = 0$.
+:::
+
+::: solution exr:mult-mass-practice
+1. $m = \int_0^1 \int_0^1 (1 + x) \, dy \, dx = 1 + \tfrac12 = \tfrac32$.
+2. $\iint x (1 + x) \, dA = \tfrac12 + \tfrac13 = \tfrac56$, nên $\bar x = \tfrac56 / \tfrac32 = \tfrac59$. Theo @ex:mult-product, $\iint y (1 + x) \, dA = \tfrac12 \cdot \tfrac32 = \tfrac34$, nên $\bar y = \tfrac12$. Khối tâm $(\tfrac59, \tfrac12)$ nằm bên phải tâm $(\tfrac12, \tfrac12)$ của hình vuông, vì mật độ tăng theo $x$, nên nửa bên phải nặng hơn. Mật độ không phụ thuộc vào $y$, nên $\bar y$ là tâm theo hướng đó.
+3. Bình phương khoảng cách tới trục $z$ là $x^2 + y^2$. Vậy
+$$ I = \iint (x^2 + y^2)(1 + x) \, dA = \int_0^1 (x^2 + x^3) \, dx + \int_0^1 (1 + x) \, dx \int_0^1 y^2 \, dy = \frac{7}{12} + \frac32 \cdot \frac13 = \frac{13}{12} . $$
+:::
+
 ::: solution exr:mult-order-practice
 1. Miền là $0 \le y \le 1$, $\sqrt y \le x \le 1$, cũng chính là $0 \le x \le 1$, $0 \le y \le x^2$. Vậy tích phân bằng $\int_0^1 x^2 \sqrt{1 + x^3} \, dx = \big[ \tfrac29 (1 + x^3)^{3/2} \big]_0^1 = \tfrac29 (2\sqrt2 - 1) \approx 0.4063$.
 2. Miền là $0 \le x \le 1$, $0 \le y \le 2x$. Vậy tích phân bằng $\int_0^1 2x \, e^{x^2} \, dx = e - 1$.
@@ -89,6 +102,18 @@ và $\bar z = \frac{\pi/4}{2\pi/3} = \frac38$.
 $$ I_L = \int_D \big( (x - s)^2 + y^2 \big) \rho = \int_D (x^2 + y^2) \rho - 2s \int_D x \rho + s^2 \int_D \rho = I_{L_0} - 0 + m s^2 , $$
 vì $\int_D x \rho = m \bar x = 0$ khi khối tâm nằm trên trục $z$.
 2. Đối với cạnh, $I = \iiint (x^2 + y^2) \, dV = \tfrac13 + \tfrac13 = \tfrac23$. Đối với trục song song đi qua tâm, $I_0 = \iiint \big( (x - \tfrac12)^2 + (y - \tfrac12)^2 \big) dV = \tfrac{1}{12} + \tfrac{1}{12} = \tfrac16$. Hai trục cách nhau $s = \sqrt2/2$, và $\tfrac16 + 1 \cdot \tfrac12 = \tfrac23$, đúng như phần 1 nói.
+:::
+
+::: solution exr:mult-improper-practice
+1. Theo @ex:mult-product, $\iint_{[1,a]^2} (xy)^{-p} \, dA = \big( \int_1^a x^{-p} \, dx \big)^2$. Với $p > 1$, tích phân bên trong bằng $\frac{1 - a^{1-p}}{p - 1} \to \frac{1}{p - 1}$, nên tích phân bằng $\frac{1}{(p - 1)^2}$. Với $p = 1$ nó bằng $(\ln a)^2$, và với $p < 1$ nó bằng $\big( \frac{a^{1-p} - 1}{1 - p} \big)^2$. Cả hai đều dần tới vô cùng.
+2. Cho $p > 2$. Với $x$ cố định,
+$$ \int_1^a (x + y)^{-p} \, dy = \frac{(x + 1)^{1-p} - (x + a)^{1-p}}{p - 1} . $$
+Tích phân của số hạng thứ hai trên $1 \le x \le a$ không quá $(a - 1)(a + 1)^{1-p}$, đại lượng này dần tới 0 vì $p > 2$. Vậy
+$$ \iint_{[1,\infty)^2} (x + y)^{-p} \, dA = \frac{1}{p - 1} \int_1^\infty (x + 1)^{1-p} \, dx = \frac{2^{2-p}}{(p - 1)(p - 2)} . $$
+Với $p = 3$, giá trị này là $\frac{1/2}{2 \cdot 1} = \frac14$.
+3. Với $p = 2$, tích phân bên trong bằng $\frac{1}{x + 1} - \frac{1}{x + a}$, và
+$$ \int_1^a \Big( \frac{1}{x + 1} - \frac{1}{x + a} \Big) dx = \ln \frac{a + 1}{2} - \ln \frac{2a}{a + 1} = \ln \frac{(a + 1)^2}{4a} \to \infty . $$
+Với $p < 2$ ta có $(x + y)^{-p} \ge (x + y)^{-2}$, vì $x + y \ge 2 > 1$, nên các tích phân lớn hơn và cũng dần tới vô cùng. Để so sánh, $xy + 1 - x - y = (x - 1)(y - 1) \ge 0$ và $1 \le xy$ trên miền này, nên $x + y \le 2xy$ và $(x + y)^{-p} \ge 2^{-p} (xy)^{-p}$. Hàm dưới dấu tích phân của phần 2 là hàm lớn hơn, sai khác thừa số $2^{-p}$, nên nó cần một lũy thừa lớn hơn để có tích phân hữu hạn. Hình dung như sau: $x + y$ xấp xỉ tọa độ lớn hơn trong hai tọa độ, còn $xy$ đã lớn ngay khi cả hai tọa độ lớn vừa phải. Trên hình vuông $[1, a]^2$, hàm $(x + y)^{-p}$ không nhỏ hơn $(2a)^{-p}$ trên toàn bộ diện tích $(a - 1)^2$.
 :::
 
 ::: solution exr:mult-differentiate-under

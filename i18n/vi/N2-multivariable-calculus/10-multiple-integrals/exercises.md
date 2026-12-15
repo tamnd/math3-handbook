@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N2-multivariable-calculus/10-multiple-integrals/exercises.md
-source_hash: "4e4a39d1"
+source_hash: "52f604dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,22 @@ Vẽ miền và tính tích phân.
 1. $\iint_D (x + y) \, dA$, trong đó $D$ là tam giác có các đỉnh $(0, 0)$, $(2, 0)$ và $(0, 2)$.
 2. $\iint_D y \, dA$, trong đó $D$ được giới hạn bởi $y = \sqrt{x}$, $y = 0$ và $x = 4$.
 3. Diện tích của miền nằm giữa các parabol $y = x^2$ và $y = 2 - x^2$.
+:::
+
+::: exercise exr:mult-sums-practice {level=1}
+Cho $f(x, y) = x + 2y$ trên hình vuông $Q = [0, 2] \times [0, 2]$, và cho $P$ là phân hoạch của $Q$ thành bốn hình vuông đơn vị.
+
+1. Tính tổng dưới $L(f, P)$ và tổng trên $U(f, P)$.
+2. Tính tổng trung điểm, tức là tổng Riemann với điểm được chọn là tâm của mỗi hình vuông.
+3. Tính $\iint_Q f \, dA$ bằng @thm:fubini-box. Kiểm tra rằng nó nằm giữa $L(f, P)$ và $U(f, P)$, và giải thích vì sao tổng trung điểm cho đúng giá trị đó.
+:::
+
+::: exercise exr:mult-mass-practice {level=1}
+Một tấm mỏng phủ hình vuông $[0, 1]^2$ và có mật độ $\rho(x, y) = 1 + x$.
+
+1. Tìm khối lượng của tấm.
+2. Tìm khối tâm của nó (@def:centre-of-mass). Khối tâm nằm bên trái hay bên phải tâm của hình vuông, và vì sao?
+3. Tìm mômen quán tính của nó đối với trục $z$, trục đi qua gốc tọa độ và vuông góc với tấm (@def:moment-of-inertia).
 :::
 
 ::: exercise exr:mult-order-practice {level=2}
@@ -46,6 +62,14 @@ Cho $D$ là một vật có khối lượng $m$ và khối tâm $\bar{\mathbf{x}
 
 1. Chứng minh định lý trục song song: $I_L = I_{L_0} + m s^2$. Đặt $L_0$ trên trục $z$ và $L$ đi qua điểm $(s, 0, 0)$, và dùng $\int_D x \rho = 0$.
 2. Với hình lập phương $[0, 1]^3$ có mật độ 1, tính mômen quán tính đối với cạnh nằm trên trục $z$ và đối với trục song song đi qua tâm của nó, và kiểm tra phần 1.
+:::
+
+::: exercise exr:mult-improper-practice {level=2}
+Như trong @chk:mult-improper, tích phân của một hàm liên tục $f \ge 0$ trên $[1, \infty)^2$ là giới hạn của các tích phân của nó trên các hình vuông $[1, a]^2$ khi $a \to \infty$, nếu giới hạn này hữu hạn. Cho $p > 0$.
+
+1. Chứng tỏ rằng $\iint_{[1,\infty)^2} (xy)^{-p} \, dA$ hữu hạn khi và chỉ khi $p > 1$, và khi đó hãy tìm giá trị của nó.
+2. Chứng tỏ rằng $\iint_{[1,\infty)^2} (x + y)^{-p} \, dA$ hữu hạn khi $p > 2$, và nó bằng $\frac14$ với $p = 3$.
+3. Chứng tỏ rằng tích phân trong phần 2 bằng vô cùng với $p = 2$, và do đó với mọi $p \le 2$. Dùng bất đẳng thức $x + y \le xy + 1 \le 2xy$ trên miền này để giải thích vì sao tích phân trong phần 2 cần một lũy thừa lớn hơn tích phân trong phần 1.
 :::
 
 ::: exercise exr:mult-differentiate-under {level=3}
@@ -88,3 +112,11 @@ Bài tập này chứng minh $\sum_{n=1}^\infty \frac{1}{n^2} = \frac{\pi^2}{6}$
 4. Cho $T$ là tam giác mở $u > 0$, $v > 0$, $u + v < \pi/2$. Chứng minh rằng $\Phi(u, v) = \big( \frac{\sin u}{\cos v}, \frac{\sin v}{\cos u} \big)$ ánh xạ $T$ một đối một lên hình vuông mở $(0, 1)^2$, và rằng định thức Jacobi của nó bằng $1 - x^2 y^2$ tại điểm ảnh $(x, y)$. Suy ra $\iint_{[0,1]^2} \frac{dA}{1 - x^2 y^2}$ là diện tích của $T$, bằng $\pi^2/8$.
 5. Suy ra $\sum_{n \ge 1} \frac{1}{n^2} = \frac{\pi^2}{6}$.
 :::
+
+## Cùng trao đổi
+
+- Trong @exr:mult-iterated-differ, hai tích phân lặp của cùng một hàm khác nhau. Giả thiết nào của @thm:fubini-box không thỏa mãn? Hãy trao đổi về việc một chương trình chỉ tính các tích phân lặp có thể cho một đáp số sai mà không có cảnh báo nào.
+- Tập các điểm của hình vuông có cả hai tọa độ hữu tỉ không có diện tích theo nghĩa của chương này (@pit:mult-not-jordan), nhưng nó là một tập đếm được. Hãy thảo luận xem nó có nên có diện tích 0 hay không, và @rem:mult-lebesgue nói gì về điều này.
+- Công thức trung điểm tích cần $k^n$ điểm trong số chiều $n$, còn Monte Carlo cần khoảng $\sigma^2 / \varepsilon^2$ điểm để có sai số chuẩn $\varepsilon$, trong mọi số chiều. Hãy trao đổi về số chiều mà từ đó Monte Carlo bắt đầu thắng.
+- Hãy dạy một người bạn cách đổi thứ tự lấy tích phân trong @ex:mult-order-swap. Vẽ miền, cắt nó trước bằng các đường thẳng đứng rồi bằng các đường nằm ngang, và đọc các cận mới từ hình vẽ.
+- Một dự án nhỏ: viết một chương trình phủ một miền của mặt phẳng bằng một lưới các hình vuông nhỏ và cộng diện tích của các hình vuông có tâm nằm trong miền. Dùng nó để ước lượng diện tích của hình tròn đơn vị và của miền nằm giữa $y = x^2$ và $y = 2 - x^2$, và cho thấy sai số giảm như thế nào khi các hình vuông nhỏ đi.
