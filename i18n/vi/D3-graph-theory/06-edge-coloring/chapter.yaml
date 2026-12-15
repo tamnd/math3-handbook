@@ -1,0 +1,9 @@
+title: "Tô màu cạnh và định lý Vizing"
+budget: 26
+concepts: [graph-line-graph, vizing-fan, class-one-graph, class-two-graph, overfull-graph, snark, tait-coloring]
+figures: [d3-ecol-opening, d3-ecol-line-graph, d3-ecol-konig, d3-ecol-fan, d3-ecol-rotation, d3-ecol-path-swap, d3-ecol-overfull, d3-ecol-shannon, d3-ecol-tait]
+sources: [konig1916, vizing1964, misra1992, shannon1949, holyer1981, tait1880, petersen1898, isaacs1975, appel1977, robertson1997, tutte1946, west2001, diestel2017, bondy2008]
+source: content/D3-graph-theory/06-edge-coloring/chapter.yaml
+source_hash: "2f24c19d"
+translator: agent
+reviewed_by: ""
