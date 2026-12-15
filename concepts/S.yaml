@@ -979,6 +979,33 @@
   home: S2/12-picture-graphs/02-picture-graph
   prerequisites: [tally-chart]
 
+# S3 Multiplying and Dividing
+# Chapter 1
+- id: equal-groups
+  term:
+    en: equal groups
+    vi: các nhóm bằng nhau
+  forms:
+    en: [equal group]
+  home: S3/01-equal-groups/01-same-size-groups
+  prerequisites: [skip-counting]
+- id: multiplication
+  term:
+    en: multiplication
+    vi: phép nhân
+  forms:
+    en: [multiply, multiplies, multiplying, multiplied]
+  home: S3/01-equal-groups/02-times-sign
+  prerequisites: [equal-groups, addition]
+- id: product
+  term:
+    en: product
+    vi: tích
+  forms:
+    en: [products]
+  home: S3/01-equal-groups/03-count-the-groups
+  prerequisites: [multiplication]
+
 # S5 Fractions
 - id: equal-parts
   term:
