@@ -1,0 +1,9 @@
+title: "Hàm số ngược: một cỗ máy chạy ngược"
+budget: 27
+concepts: [one-to-one-function, increasing-function, decreasing-function, inverse-of-function, domain-restriction]
+figures: [s17-finv-opening, s17-finv-hline, s17-finv-arrows, s17-finv-mirror, s17-finv-cube, s17-finv-meet, s17-finv-restrict, s17-finv-quad, s17-finv-socks, s17-finv-self]
+sources: [miller2026trig, miller2026i, miller2026fn, gelfand1990b, rusczyk2008, kodaira1996]
+source: content/S17-functions-and-graphs/06-inverse/chapter.yaml
+source_hash: "95fd4b99"
+translator: agent
+reviewed_by: ""
