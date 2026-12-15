@@ -3,7 +3,7 @@ source: content/A1-linear-algebra/09-markov-graphs-odes/chapter.yaml
 source_hash: "4ce93b1b"
 translator: agent
 reviewed_by: ""
-budget: 33
+budget: 36
 concepts: [stochastic-matrix, markov-chain, steady-state, regular-chain, pagerank, incidence-matrix, graph-laplacian, matrix-exponential, stable]
 figures: [a1-dynamics-opening, a1-markov-weather, a1-markov-convergence, a1-pagerank-web, a1-pagerank-convergence, a1-graph-laplacian, a1-components-nullspace, a1-fiedler-split, a1-phase-gallery, a1-trace-det-stability, a1-exp-series, a1-euler-vs-exact]
 sources: [markov1906, perron1907, brin1998, kirchhoff1847, fiedler1973, molervanloan2003, hirsch2013, strang2023]

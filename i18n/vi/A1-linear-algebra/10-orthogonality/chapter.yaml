@@ -3,7 +3,7 @@ source: content/A1-linear-algebra/10-orthogonality/chapter.yaml
 source_hash: "639876c8"
 translator: agent
 reviewed_by: ""
-budget: 32
+budget: 38
 concepts: [inner-product, inner-product-space, orthogonal-set, orthonormal, orthonormal-basis, orthogonal-complement, orthogonal-projection, projection-matrix, gram-schmidt, qr-factorization, orthogonal-matrix, householder-reflection]
 figures: [a1-orthogonality-opening, a1-function-angle, a1-orthonormal-coordinates, a1-complement-line-plane, a1-row-null-orthogonal, a1-projection-line, a1-best-approximation, a1-gram-schmidt-steps, a1-qr-columns, a1-orthogonal-maps, a1-householder-mirror, a1-loss-of-orthogonality]
 sources: [gram1883, schmidt1907, householder1958, leon2013, gallier2011, axler2024, strang2023, trefethenbau1997, higham2002]

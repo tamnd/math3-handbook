@@ -3,7 +3,7 @@ source: content/A1-linear-algebra/13-svd/chapter.yaml
 source_hash: "59a988af"
 translator: agent
 reviewed_by: ""
-budget: 30
+budget: 32
 concepts: [singular-value, singular-vectors, svd, spectral-norm, frobenius-norm, condition-number, pseudoinverse]
 figures: [a1-svd-opening, a1-circle-ellipse, a1-svd-sphere-3d, a1-svd-factors, a1-svd-subspaces, a1-rank-one-sum, a1-condition-ellipse, a1-pseudoinverse-geometry, a1-eckart-young-error, a1-compression-ranks, a1-singular-value-decay]
 sources: [strang2023, trefethenbau1997, golubvanloan2013, hornjohnson2013, higham2002, beltrami1873, jordan1874, eckart1936, golub1965, hestenes1958, penrose1955, stewart1993, halko2011]
