@@ -3023,7 +3023,7 @@
     vi: đơn ánh
   forms:
     en: [one-to-one function, one-to-one functions]
-  home: S17/06-inverse/01-inv-one-to-one
+  home: S17/06-inverse/01-finv-one-to-one
   prerequisites: [function-machine]
   mathlib: Function.Injective
 - id: increasing-function
@@ -3032,7 +3032,7 @@
     vi: đồng biến
   forms:
     en: [increasing function, increasing functions]
-  home: S17/06-inverse/01-inv-one-to-one
+  home: S17/06-inverse/01-finv-one-to-one
   prerequisites: [function-machine]
   mathlib: StrictMono
 - id: decreasing-function
@@ -3041,7 +3041,7 @@
     vi: nghịch biến
   forms:
     en: [decreasing function, decreasing functions]
-  home: S17/06-inverse/01-inv-one-to-one
+  home: S17/06-inverse/01-finv-one-to-one
   prerequisites: [function-machine]
   mathlib: StrictAnti
 - id: inverse-of-function
@@ -3050,7 +3050,7 @@
     vi: hàm số ngược
   forms:
     en: [inverse, inverse functions]
-  home: S17/06-inverse/02-inv-inverse
+  home: S17/06-inverse/02-finv-inverse
   prerequisites: [one-to-one-function]
   mathlib: Function.invFun
 - id: domain-restriction
@@ -3059,7 +3059,7 @@
     vi: thu hẹp
   forms:
     en: [restrictions]
-  home: S17/06-inverse/04-inv-restrict
+  home: S17/06-inverse/04-finv-restrict
   prerequisites: [function-domain]
 - id: polynomial-long-division
   term:

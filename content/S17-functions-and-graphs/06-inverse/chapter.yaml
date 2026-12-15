@@ -1,0 +1,5 @@
+title: "Inverse functions: a machine run backwards"
+budget: 27
+concepts: [one-to-one-function, increasing-function, decreasing-function, inverse-of-function, domain-restriction]
+figures: [s17-finv-opening, s17-finv-hline, s17-finv-arrows, s17-finv-mirror, s17-finv-cube, s17-finv-meet, s17-finv-restrict, s17-finv-quad, s17-finv-socks, s17-finv-self]
+sources: [miller2026trig, miller2026i, miller2026fn, gelfand1990b, rusczyk2008, kodaira1996]
