@@ -25,7 +25,7 @@ To check, $\mathbf{g}(\mathbf{f}(s, t)) = \big( st^3, \ st + (s + t)^2 \big)$. I
 
 ## Three special cases
 
-*A function along a curve.* Let $\boldsymbol{\gamma} \colon I \to U$ be a differentiable curve on an open interval $I$ and $f \colon U \to \mathbb{R}$ differentiable. Then $J_{\boldsymbol{\gamma}}(t)$ is the column $\boldsymbol{\gamma}'(t)$ and $J_f$ is the row $\nabla f^{\mathsf T}$. Their product is a number:
+*A function along a curve.* Let $\boldsymbol{\gamma} \colon I \to U$ be a differentiable curve on an open interval $I$ and $f \colon U \to \mathbb{R}$ differentiable. Then $J_{\boldsymbol{\gamma}}(t)$ is the column $\boldsymbol{\gamma}'(t)$, the velocity of @def:cur-velocity, and $J_f$ is the row $\nabla f^{\mathsf T}$. Their product is a number:
 $$ (f \circ \boldsymbol{\gamma})'(t) = \nabla f(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t) = \sum_{k=1}^{n} \frac{\partial f}{\partial x_k}(\boldsymbol{\gamma}(t)) \, \gamma_k'(t) . $$ {#eq:chain-along-curve}
 @sec:chain-classical draws this formula and uses it on level sets.
 
