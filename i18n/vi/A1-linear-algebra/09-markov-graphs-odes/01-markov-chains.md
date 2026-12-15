@@ -1,7 +1,7 @@
 ---
 title: Xích Markov
 source: content/A1-linear-algebra/09-markov-graphs-odes/01-markov-chains.md
-source_hash: "447a2e41"
+source_hash: "2b20c473"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Nếu $P$ là một ma trận ngẫu nhiên và $\mathbf{x}$ là một vectơ x�
 
 ::: proof
 Các thành phần của $P\mathbf{x}$ là tổng của các tích những số không âm, nên chúng không âm. Tổng của chúng là $\mathbf{1}^{\mathsf T}P\mathbf{x} = \mathbf{1}^{\mathsf T}\mathbf{x} = 1$. Với hai ma trận ngẫu nhiên $P$ và $Q$, mỗi cột của $PQ$ là $P$ nhân với một cột của $Q$, nên là một vectơ xác suất theo phần đầu. Quy nạp theo $k$ cho khẳng định với $P^k$.
+:::
+
+::: lean prop:mk-probability
 :::
 
 ::: example ex:mk-city (Thành phố và ngoại ô)

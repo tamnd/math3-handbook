@@ -24,6 +24,9 @@ Let $A$ be a real $n \times n$ matrix that is diagonalizable over the complex nu
 2. The same argument with $\lambda_i^k$ in place of $e^{\lambda_i t}$, of size $|\lambda_i|^k$.
 :::
 
+::: lean prop:stability
+:::
+
 The proposition also holds for each $A$, diagonalizable or not, but the proof needs the Jordan form of @rem:eig-jordan. For the matrix $\lambda I + N$ of @ex:dyn-exp-examples, the solutions contain $te^{\lambda t}$, which tends to 0 when $\lambda < 0$, since the exponential wins over the factor $t$. Volume A2 gives the general proof.
 
 ## The trace and the determinant

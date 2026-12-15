@@ -23,6 +23,9 @@ Let $a$ and $x_0$ be real numbers. The only function $x$ on $\mathbb{R}$ with $x
 The function $x_0e^{at}$ is a solution. Let $x$ be any solution, and put $y(t) = e^{-at}x(t)$. By the product rule, $y' = -ae^{-at}x + e^{-at}x' = -ae^{-at}x + e^{-at}ax = 0$. So $y$ is constant, and $y(t) = y(0) = x_0$. Then $x(t) = e^{at}y(t) = x_0e^{at}$.
 :::
 
+::: lean prop:dyn-scalar
+:::
+
 For $a > 0$ the solution grows, for $a < 0$ it decays to 0, and for $a = 0$ it is constant. The sign of $a$ decides the long run. For a system, the eigenvalues of $A$ play the part of $a$.
 
 ## Systems

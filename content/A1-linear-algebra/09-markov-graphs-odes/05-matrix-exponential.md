@@ -48,6 +48,9 @@ $$ \sum_{k=0}^{N} \frac{t^kA^k}{k!} = P\Bigl(\sum_{k=0}^{N} \frac{t^kD^k}{k!}\Bi
 Each entry of the right side is a fixed combination of the entries of the middle sum, with coefficients from $P$ and $P^{-1}$, so it converges to the same combination of the entries of $e^{tD}$. As $N \to \infty$, both sides converge, and $e^{tA} = Pe^{tD}P^{-1}$. The value of $e^{tD}$ is the first case of @ex:dyn-exp-examples.
 :::
 
+::: lean thm:exp-diagonal
+:::
+
 ::: example ex:dyn-exp-saddle (The exponential of the saddle)
 For $A = \begin{bmatrix} 1 & 1 \\ 4 & 1 \end{bmatrix}$ of @ex:dyn-saddle, $P = \begin{bmatrix} 1 & 1 \\ 2 & -2 \end{bmatrix}$ and $P^{-1} = \frac14\begin{bmatrix} 2 & 1 \\ 2 & -1 \end{bmatrix}$. Then
 $$ e^{tA} = P\begin{bmatrix} e^{3t} & 0 \\ 0 & e^{-t} \end{bmatrix}P^{-1} = \begin{bmatrix} (e^{3t} + e^{-t})/2 & (e^{3t} - e^{-t})/4 \\ e^{3t} - e^{-t} & (e^{3t} + e^{-t})/2 \end{bmatrix} . $$

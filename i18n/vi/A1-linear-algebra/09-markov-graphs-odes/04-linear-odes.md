@@ -1,7 +1,7 @@
 ---
 title: Hệ phương trình vi phân
 source: content/A1-linear-algebra/09-markov-graphs-odes/04-linear-odes.md
-source_hash: "753d92c8"
+source_hash: "a1376d17"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Cho $a$ và $x_0$ là các số thực. Hàm số duy nhất $x$ trên $\mathbb{
 
 ::: proof
 Hàm số $x_0e^{at}$ là một nghiệm. Cho $x$ là một nghiệm bất kỳ, và đặt $y(t) = e^{-at}x(t)$. Theo quy tắc đạo hàm của tích, $y' = -ae^{-at}x + e^{-at}x' = -ae^{-at}x + e^{-at}ax = 0$. Vậy $y$ là hằng số, và $y(t) = y(0) = x_0$. Khi đó $x(t) = e^{at}y(t) = x_0e^{at}$.
+:::
+
+::: lean prop:dyn-scalar
 :::
 
 Với $a > 0$, nghiệm tăng; với $a < 0$, nó giảm dần về 0; và với $a = 0$, nó là hằng số. Dấu của $a$ quyết định dáng điệu về lâu dài. Với một hệ, các trị riêng của $A$ đóng vai trò của $a$.

@@ -36,6 +36,9 @@ Let $M$ be a stochastic matrix, $0 \le \alpha < 1$, and $G$ as in @eq:mk-google.
 Let $G\mathbf{v} = \lambda\mathbf{v}$ with $\mathbf{v} \ne \mathbf{0}$ and $\lambda \ne 1$. Since $\mathbf{1}^{\mathsf T}G = \mathbf{1}^{\mathsf T}$, we get $\lambda\,\mathbf{1}^{\mathsf T}\mathbf{v} = \mathbf{1}^{\mathsf T}G\mathbf{v} = \mathbf{1}^{\mathsf T}\mathbf{v}$, and so $\mathbf{1}^{\mathsf T}\mathbf{v} = 0$. Then $J\mathbf{v} = \mathbf{1}(\mathbf{1}^{\mathsf T}\mathbf{v}) = \mathbf{0}$, and $\lambda\mathbf{v} = G\mathbf{v} = \alpha M\mathbf{v}$. If $\lambda = 0$ there is nothing to prove. If not, then $\alpha \ne 0$, and $\mathbf{v}$ is an eigenvector of $M$ for the eigenvalue $\lambda/\alpha$. By @thm:stochastic-eigenvalue, $|\lambda/\alpha| \le 1$.
 :::
 
+::: lean prop:mk-pagerank-rate
+:::
+
 By @eq:mk-expansion the power method on $G$ gains at least a factor $\alpha$ at each step, whatever the web is. With $\alpha = 0.85$, fifty steps reduce the error by $0.85^{50} \approx 3 \cdot 10^{-4}$, and 142 steps by $10^{-10}$. This holds for a web of eight pages and for a web of billions.
 
 ::: example ex:mk-four-damped (The four pages with damping)

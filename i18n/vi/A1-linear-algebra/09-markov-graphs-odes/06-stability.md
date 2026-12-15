@@ -1,7 +1,7 @@
 ---
 title: Tính ổn định
 source: content/A1-linear-algebra/09-markov-graphs-odes/06-stability.md
-source_hash: "7aecb531"
+source_hash: "e3eb867c"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Cho $A$ là một ma trận thực cỡ $n \times n$ chéo hóa được trên t
 ::: proof
 1. Viết $\mathbf{x}_0 = \sum c_i\mathbf{v}_i$ trong một cơ sở gồm các vectơ riêng. Nghiệm $\mathbf{x}(t) = \sum c_ie^{\lambda_i t}\mathbf{v}_i$ có các số hạng với độ lớn $|c_i|e^{(\operatorname{Re}\lambda_i)t}\|\mathbf{v}_i\|$. Nếu mọi phần thực đều âm thì mỗi số hạng dần tới $\mathbf{0}$, và $\mathbf{x}(t)$ cũng vậy. Nếu có một $\lambda = a + bi$ với $a \ge 0$, với vectơ riêng $\mathbf{v}$, thì $e^{\lambda t}\mathbf{v}$ là một nghiệm có độ lớn $e^{at}\|\mathbf{v}\| \ge \|\mathbf{v}\|$. Phần thực và phần ảo của nó là các nghiệm thực, vì $A$ thực. Chúng không thể cùng dần tới $\mathbf{0}$, vì $e^{\lambda t}\mathbf{v}$ thì không. Vậy hệ không ổn định.
 2. Lập luận tương tự với $\lambda_i^k$ thay cho $e^{\lambda_i t}$, có độ lớn $|\lambda_i|^k$.
+:::
+
+::: lean prop:stability
 :::
 
 Mệnh đề này cũng đúng với mọi $A$, chéo hóa được hay không, nhưng chứng minh cần đến dạng Jordan trong @rem:eig-jordan. Với ma trận $\lambda I + N$ trong @ex:dyn-exp-examples, các nghiệm chứa $te^{\lambda t}$, đại lượng này dần tới 0 khi $\lambda < 0$, vì hàm mũ lấn át thừa số $t$. Tập A2 đưa ra chứng minh tổng quát.

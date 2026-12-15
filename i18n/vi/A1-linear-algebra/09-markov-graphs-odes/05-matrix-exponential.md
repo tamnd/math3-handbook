@@ -1,7 +1,7 @@
 ---
 title: Hàm mũ ma trận
 source: content/A1-linear-algebra/09-markov-graphs-odes/05-matrix-exponential.md
-source_hash: "3e1efa98"
+source_hash: "c0f5f08c"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ $$ e^{tA} = Pe^{tD}P^{-1}, \qquad e^{tD} = \operatorname{diag}(e^{\lambda_1 t}, 
 Với mỗi $k$, $A^k = PD^kP^{-1}$ (@sec:diagonalization). Vậy các tổng riêng thỏa
 $$ \sum_{k=0}^{N} \frac{t^kA^k}{k!} = P\Bigl(\sum_{k=0}^{N} \frac{t^kD^k}{k!}\Bigr)P^{-1} . $$
 Mỗi phần tử của vế phải là một tổ hợp cố định của các phần tử của tổng ở giữa, với các hệ số lấy từ $P$ và $P^{-1}$, nên nó hội tụ tới cùng tổ hợp đó của các phần tử của $e^{tD}$. Khi $N \to \infty$, cả hai vế đều hội tụ, và $e^{tA} = Pe^{tD}P^{-1}$. Giá trị của $e^{tD}$ là trường hợp thứ nhất của @ex:dyn-exp-examples.
+:::
+
+::: lean thm:exp-diagonal
 :::
 
 ::: example ex:dyn-exp-saddle (Hàm mũ của điểm yên ngựa)

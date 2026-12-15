@@ -28,6 +28,9 @@ If $P$ is a stochastic matrix and $\mathbf{x}$ is a probability vector, then $P\
 The entries of $P\mathbf{x}$ are sums of products of numbers at least 0, so they are at least 0. Their sum is $\mathbf{1}^{\mathsf T}P\mathbf{x} = \mathbf{1}^{\mathsf T}\mathbf{x} = 1$. For two stochastic matrices $P$ and $Q$, each column of $PQ$ is $P$ times a column of $Q$, a probability vector by the first part. Induction on $k$ gives the claim for $P^k$.
 :::
 
+::: lean prop:mk-probability
+:::
+
 ::: example ex:mk-city (City and suburbs)
 The matrix $P$ of @eq:mk-city has the trace 1.7 and the determinant $0.72 - 0.02 = 0.7$. Its characteristic polynomial is $\lambda^2 - 1.7\lambda + 0.7 = (\lambda - 1)(\lambda - 0.7)$. For $\lambda = 1$ the null space of $P - I = \begin{bmatrix} -0.1 & 0.2 \\ 0.1 & -0.2 \end{bmatrix}$ is spanned by $(2, 1)$, and for $\lambda = 0.7$ the null space of $P - 0.7I$ is spanned by $(1, -1)$. The start is
 $$ \begin{bmatrix} 1 \\ 0 \end{bmatrix} = \frac13 \begin{bmatrix} 2 \\ 1 \end{bmatrix} + \frac13 \begin{bmatrix} 1 \\ -1 \end{bmatrix}, \qquad \text{so} \qquad \mathbf{x}_k = \begin{bmatrix} 2/3 \\ 1/3 \end{bmatrix} + \frac{0.7^k}{3} \begin{bmatrix} 1 \\ -1 \end{bmatrix} $$

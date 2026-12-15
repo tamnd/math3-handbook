@@ -1,7 +1,7 @@
 ---
 title: Đồ thị và ma trận Laplace
 source: content/A1-linear-algebra/09-markov-graphs-odes/03-laplacian.md
-source_hash: "1266269a"
+source_hash: "8c874d7b"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Với mọi cách chọn hướng của các cạnh, ma trận liên thuộc $B$
 
 ::: proof
 Phần tử $(i, j)$ của $B^{\mathsf T}B$ là $\sum_k b_{ki}b_{kj}$, tích vô hướng của các cột $i$ và $j$ của $B$. Với $i = j$, mỗi cạnh tại $i$ góp $(\pm 1)^2 = 1$, và tổng bằng $d_i$. Với $i \ne j$, tích $b_{ki}b_{kj}$ chỉ khác không với một cạnh $k$ có hai đầu là $i$ và $j$, và khi đó nó bằng $(-1)(1) = -1$. Vậy phần tử $(i, j)$ bằng $-1$ nếu $i$ và $j$ được nối với nhau và bằng 0 nếu không, tức là bằng $-a_{ij}$.
+:::
+
+::: lean prop:lap-incidence
 :::
 
 ::: proposition prop:laplacian-form (Dạng toàn phương của ma trận Laplace)

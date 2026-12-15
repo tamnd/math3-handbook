@@ -40,6 +40,9 @@ For each choice of the directions of the edges, the incidence matrix $B$ and the
 Entry $(i, j)$ of $B^{\mathsf T}B$ is $\sum_k b_{ki}b_{kj}$, the dot product of the columns $i$ and $j$ of $B$. For $i = j$, each edge at $i$ adds $(\pm 1)^2 = 1$, and the sum is $d_i$. For $i \ne j$, the product $b_{ki}b_{kj}$ is not zero only for an edge $k$ with the ends $i$ and $j$, and then it is $(-1)(1) = -1$. So entry $(i, j)$ is $-1$ if $i$ and $j$ are joined and 0 if not, which is $-a_{ij}$.
 :::
 
+::: lean prop:lap-incidence
+:::
+
 ::: proposition prop:laplacian-form (The quadratic form of the Laplacian)
 For each vector $\mathbf{x} \in \mathbb{R}^n$,
 $$ \mathbf{x}^{\mathsf T}L\mathbf{x} = \sum_{\text{edges } \{i, j\}} (x_i - x_j)^2 . $$

@@ -1,7 +1,7 @@
 ---
 title: Xếp hạng các trang web
 source: content/A1-linear-algebra/09-markov-graphs-odes/02-pagerank.md
-source_hash: "abc28299"
+source_hash: "1ac19e04"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Cho $M$ là một ma trận ngẫu nhiên, $0 \le \alpha < 1$, và $G$ như tron
 
 ::: proof
 Giả sử $G\mathbf{v} = \lambda\mathbf{v}$ với $\mathbf{v} \ne \mathbf{0}$ và $\lambda \ne 1$. Vì $\mathbf{1}^{\mathsf T}G = \mathbf{1}^{\mathsf T}$, ta có $\lambda\,\mathbf{1}^{\mathsf T}\mathbf{v} = \mathbf{1}^{\mathsf T}G\mathbf{v} = \mathbf{1}^{\mathsf T}\mathbf{v}$, và do đó $\mathbf{1}^{\mathsf T}\mathbf{v} = 0$. Khi đó $J\mathbf{v} = \mathbf{1}(\mathbf{1}^{\mathsf T}\mathbf{v}) = \mathbf{0}$, và $\lambda\mathbf{v} = G\mathbf{v} = \alpha M\mathbf{v}$. Nếu $\lambda = 0$ thì không có gì phải chứng minh. Nếu không, $\alpha \ne 0$, và $\mathbf{v}$ là một vectơ riêng của $M$ ứng với trị riêng $\lambda/\alpha$. Theo @thm:stochastic-eigenvalue, $|\lambda/\alpha| \le 1$.
+:::
+
+::: lean prop:mk-pagerank-rate
 :::
 
 Theo @eq:mk-expansion, phương pháp lũy thừa trên $G$ giảm sai số ít nhất theo hệ số $\alpha$ sau mỗi bước, bất kể mạng web ra sao. Với $\alpha = 0.85$, năm mươi bước giảm sai số đi $0.85^{50} \approx 3 \cdot 10^{-4}$ lần, và 142 bước giảm đi $10^{-10}$ lần. Điều này đúng cho một mạng tám trang cũng như cho một mạng hàng tỉ trang.
