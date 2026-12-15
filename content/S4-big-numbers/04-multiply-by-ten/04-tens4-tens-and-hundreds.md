@@ -42,11 +42,13 @@ Players: 2 or more. You need cards with the digits 1 to 9, and for each player a
 4. The player whose product is nearest to $10\,000$ wins the round.
 5. Put the digit cards back, mix them, and play again.
 
+@fig:tens4-game shows a round of the game.
+
 ::: figure fig:tens4-game {fig=s4-tens4-game width=0.95}
 (a) Ben chose the cards 3 and 4: $30 \times 400 = 12\,000$, which is 2000 more than the target. (b) Kim chose the cards 2 and 5: $20 \times 500 = 10\,000$, right on the target.
 :::
 
-In @fig:tens4-game, Ben had the cards 3, 4 and 7. He chose 3 and 4, because $3 \times 4 = 12$ is near 10. Kim had 2, 5 and 8, and $2 \times 5 = 10$. Kim wins this round.
+In this round, Ben had the cards 3, 4 and 7. He chose 3 and 4, because $3 \times 4 = 12$ is near 10. Kim had 2, 5 and 8, and $2 \times 5 = 10$. Kim wins this round.
 
 Talk about the game. Does it matter which digit gets the 00 card? Try $30 \times 400$ and $300 \times 40$. Which two digits should you choose to come near $10\,000$?
 
