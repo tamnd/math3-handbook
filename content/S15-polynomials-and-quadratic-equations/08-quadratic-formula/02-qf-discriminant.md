@@ -43,13 +43,13 @@ How many roots has each equation? Do not solve.
 (d) $3x^2 + 5x - 7 = 0$: $D = 25 + 84 = 109 > 0$. Two roots.
 :::
 
-In (d) we did not compute $\sqrt{109}$. A glance at the signs is enough: when $a$ and $c$ have opposite signs, $-4ac$ is positive, so $D = b^2 - 4ac > 0$. Every equation in which $a$ and $c$ have opposite signs has two roots.
+In (d) we did not compute $\sqrt{109}$. A glance at the signs is enough: when $a$ and $c$ have opposite signs, $-4ac$ is positive, so $D = b^2 - 4ac > 0$. Every equation in which $a$ and $c$ have opposite signs has two roots. @fig:qf-three-cases shows the three cases with graphs.
 
 ::: figure fig:qf-three-cases {fig=s15-qf-three-cases width=1}
 Three graphs with $a = 1$ and $b = -4$. (a) $y = x^2 - 4x + 3$, with $D = 4 > 0$, crosses the $x$-axis twice, at 1 and 3. (b) $y = x^2 - 4x + 4$, with $D = 0$, touches it once, at 2. (c) $y = x^2 - 4x + 5$, with $D = -4 < 0$, stays above it.
 :::
 
-@fig:qf-three-cases shows the three cases with graphs. The roots of $ax^2 + bx + c = 0$ are the numbers where the graph of $y = ax^2 + bx + c$ meets the $x$-axis. Chapter 9 explains why the graph has this shape. Here it is enough that a cup can cross a line twice, touch it once, or miss it.
+The roots of $ax^2 + bx + c = 0$ are the numbers where the graph of $y = ax^2 + bx + c$ meets the $x$-axis. Chapter 9 explains why the graph has this shape. Here it is enough that a cup can cross a line twice, touch it once, or miss it.
 
 ::: pitfall pit:qf-minus-square
 The discriminant has $b^2$, and $b^2$ is never negative. For $b = -4$, $b^2 = (-4)^2 = 16$, not $-16$. On a calculator, $-4^2$ often means $-(4^2) = -16$, so type $(-4)^2$ with brackets.
@@ -94,7 +94,7 @@ For which numbers $k$ has $x^2 + kx + 9 = 0$ a double root?
 
 $D = k^2 - 36$. A double root needs $D = 0$, so $k^2 = 36$ and $k = 6$ or $k = -6$. For $k = 6$ the equation is $(x + 3)^2 = 0$, with the double root $-3$. For $k = -6$ it is $(x - 3)^2 = 0$, with the double root 3.
 
-The equation has two roots when $k^2 > 36$, that is, when $k > 6$ or $k < -6$. It has no root when $-6 < k < 6$.
+The equation has two roots when $k^2 > 36$, that is, when $k > 6$ or $k < -6$. It has no root when $-6 < k < 6$. @fig:qf-family shows three members of the family.
 :::
 
 ::: figure fig:qf-family {fig=s15-qf-family width=0.8}

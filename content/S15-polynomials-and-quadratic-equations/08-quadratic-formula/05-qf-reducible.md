@@ -19,14 +19,14 @@ Solve $x^4 - 5x^2 + 4 = 0$.
 
 Put $t = x^2$: $t^2 - 5t + 4 = 0$, that is, $(t - 1)(t - 4) = 0$. So $t = 1$ or $t = 4$.
 
-From $x^2 = 1$: $x = 1$ or $x = -1$. From $x^2 = 4$: $x = 2$ or $x = -2$. The equation has four roots: $-2$, $-1$, $1$, $2$.
+From $x^2 = 1$: $x = 1$ or $x = -1$. From $x^2 = 4$: $x = 2$ or $x = -2$. The equation has four roots: $-2$, $-1$, $1$, $2$ (@fig:qf-biquadratic).
 :::
 
 ::: figure fig:qf-biquadratic {fig=s15-qf-biquadratic width=0.8}
 The graph of $y = x^4 - 5x^2 + 4$. It crosses the $x$-axis at $-2$, $-1$, $1$ and $2$. The graph is symmetric about the $y$-axis, because $x$ and $-x$ give the same $x^2$.
 :::
 
-@fig:qf-biquadratic shows the graph with its four crossings. The roots come in pairs $\pm x$, because only $x^2$ appears in the equation.
+The roots come in pairs $\pm x$, because only $x^2$ appears in the equation.
 
 ::: example ex:qf-biquadratic-reject
 Solve $x^4 + 3x^2 - 4 = 0$.
@@ -81,14 +81,14 @@ Check: $4 - 5 \cdot 2 + 6 = 0$ and $9 - 5 \cdot 3 + 6 = 0$.
 ::: example ex:qf-fraction
 Solve $x + \dfrac{6}{x} = 5$.
 
-The fraction needs $x \ne 0$. Multiply both sides by $x$: $x^2 + 6 = 5x$, that is, $x^2 - 5x + 6 = 0$. So $x = 2$ or $x = 3$. Neither is 0, so both are roots. Check: $2 + 3 = 5$ and $3 + 2 = 5$.
+The fraction needs $x \ne 0$. Multiply both sides by $x$: $x^2 + 6 = 5x$, that is, $x^2 - 5x + 6 = 0$. So $x = 2$ or $x = 3$. Neither is 0, so both are roots. Check: $2 + 3 = 5$ and $3 + 2 = 5$. @fig:qf-fraction shows the two solutions as meeting points.
 :::
 
 ::: figure fig:qf-fraction {fig=s15-qf-fraction width=0.75}
 The graph of $y = x + \frac{6}{x}$ for $x > 0$, and the line $y = 5$. They meet at $x = 2$ and $x = 3$, the roots of $x + \frac{6}{x} = 5$. The lowest point of the curve is at $x = \sqrt{6}$, with $y = 2\sqrt{6} \approx 4.9$.
 :::
 
-@fig:qf-fraction shows the two meeting points. To multiply by $x$ is a safe step only for $x \ne 0$. When the denominator contains $x$, a root of the new equation can make the old denominator 0. Such a number is not a root of the old equation.
+To multiply by $x$ is a safe step only for $x \ne 0$. When the denominator contains $x$, a root of the new equation can make the old denominator 0. Such a number is not a root of the old equation.
 
 ::: example ex:qf-fraction-false
 Solve $\dfrac{x^2}{x - 1} = \dfrac{1}{x - 1}$.

@@ -43,7 +43,7 @@ Put $D = b^2 - 4ac$, so $D \ge 0$.
 The sign $\iff$ means that the two lines have the same solutions. So the solutions of the first line are exactly the two numbers of the last line.
 :::
 
-When $D = 0$, the two numbers $x_1$ and $x_2$ are the same number $-\frac{b}{2a}$, and the equation has only one root. Section 2 looks at this case and at the case $D < 0$.
+When $D = 0$, the two numbers $x_1$ and $x_2$ are the same number $-\frac{b}{2a}$, and the equation has only one root. Section 2 looks at this case and at the case $D < 0$. @fig:qf-steps collects the steps of the derivation.
 
 ::: figure fig:qf-steps {fig=s15-qf-steps width=1}
 The derivation of the quadratic formula in five steps. Each arrow is a step that keeps the solutions: divide by $a$, move the constant term, add the square of half the coefficient of $x$, write the square, and take the square root.

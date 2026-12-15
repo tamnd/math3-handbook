@@ -13,3 +13,10 @@ title: Summary
 9. With integer coefficients, the roots are rational exactly when $D$ is a perfect square. Exactly then the split method of Chapter 5 finds a pair, namely $\frac{b \pm \sqrt{D}}{2}$.
 10. A biquadratic equation $ax^4 + bx^2 + c = 0$ becomes quadratic with $t = x^2$. Each root $t > 0$ gives two roots $\pm\sqrt{t}$, $t = 0$ gives one, and $t < 0$ gives none.
 11. Clearing fractions can add roots that make a denominator 0, and squaring can add roots of $A = -B$. Write the forbidden values first, and check every candidate.
+
+## Symbols
+
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $D$ | the discriminant b^2 - 4ac of the quadratic polynomial ax^2 + bx + c | @sec:qf-discriminant |
+| $D'$ | the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c | @sec:qf-even |
