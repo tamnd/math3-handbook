@@ -3634,6 +3634,38 @@
 # S12 Chapter 10
 
 # S12 Chapter 11
+- id: cross-section
+  term:
+    en: cross-section
+    vi: mặt cắt
+  forms:
+    en: [cross-sections]
+  home: S12/11-prisms-and-cylinders/01-cyl-prisms
+  prerequisites: [prism, cylinder]
+- id: volume-of-prism
+  term:
+    en: volume of a prism
+    vi: thể tích hình lăng trụ
+  home: S12/11-prisms-and-cylinders/02-cyl-prism-volume
+  prerequisites: [volume, prism, cuboid]
+- id: cavalieri-principle
+  term:
+    en: principle of Cavalieri
+    vi: nguyên lý Cavalieri
+  home: S12/11-prisms-and-cylinders/03-cyl-cavalieri
+  prerequisites: [volume, cross-section]
+- id: volume-of-cylinder
+  term:
+    en: volume of a cylinder
+    vi: thể tích hình trụ
+  home: S12/11-prisms-and-cylinders/04-cyl-cylinder-volume
+  prerequisites: [cylinder, volume, pi-ratio, cavalieri-principle]
+- id: surface-area-of-cylinder
+  term:
+    en: surface area of a cylinder
+    vi: diện tích toàn phần của hình trụ
+  home: S12/11-prisms-and-cylinders/05-cyl-surface
+  prerequisites: [cylinder, net, surface-area-of-solid, circumference]
 
 # S12 Chapter 12
 
