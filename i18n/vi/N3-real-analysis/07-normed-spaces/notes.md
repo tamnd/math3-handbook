@@ -1,0 +1,23 @@
+---
+title: Ghi chú
+source: content/N3-real-analysis/07-normed-spaces/notes.md
+source_hash: "e5f72483"
+translator: agent
+reviewed_by: ""
+---
+
+## Lịch sử
+
+Sự hội tụ đều đi vào giải tích qua một sai lầm. Trong cuốn Cours d'analyse năm 1821, Augustin-Louis Cauchy phát biểu rằng tổng của một chuỗi hội tụ các hàm liên tục là liên tục [@cauchy1821; @bradley2009]. N1 kể lại cách các chuỗi sin có tổng nhảy bậc mâu thuẫn với khẳng định đó. Năm 1847, Philipp Ludwig von Seidel và George Gabriel Stokes xem xét các chuỗi như vậy gần một bước nhảy. Mỗi người, theo cách diễn đạt riêng của mình, đều tìm ra rằng sự hội tụ ở đó trở nên chậm tùy ý [@viertel2021]. Đây là sự thất bại của điều kiện đều trong @thm:nsp-uniform-limit.
+
+Karl Weierstrass biến hội tụ đều thành một khái niệm chuẩn, trong các bài giảng của ông ở Berlin từ năm 1856 trở đi [@oconnor1998w]. Một bài báo của ông về chuỗi lũy thừa ghi ngày năm 1841 và dùng thuật ngữ này, nhưng nó chỉ được in trong tuyển tập công trình của ông. Klaus Viertel lần theo khái niệm này qua các bản ghi chép của học trò Weierstrass, và lập luận rằng bài báo này có dạng cuối cùng muộn hơn năm 1841 rất nhiều [@viertel2021]. Ulisse Dini chứng minh định lý của @prop:nsp-dini cho một khoảng trong cuốn sách năm 1878 của ông [@oconnor2000u].
+
+Các không gian hàm có chuẩn xuất hiện trong những thập niên đầu của thế kỷ hai mươi. Frigyes Riesz nghiên cứu các phương trình $x - Tx = y$ trong không gian các hàm liên tục với chuẩn max, trong đó $T$ gửi hình cầu đơn vị vào một tập compact. Bài báo năm 1918 của ông chứa bổ đề của @thm:nsp-riesz-lemma và kết quả của @cor:nsp-compact-ball [@riesz1918]. Stefan Banach đưa ra các tiên đề của một không gian định chuẩn đầy đủ trong luận án của ông, in năm 1922 [@banach1922]. Hans Hahn và Norbert Wiener đến với không gian định chuẩn vào khoảng cùng thời gian đó, và Albrecht Pietsch kể lại các hướng đi này đã gặp nhau như thế nào [@pietsch2007]. Luận án của Banach cũng chứng minh nguyên lý ánh xạ co của Chương 8. Năm 1935, Pascual Jordan và John von Neumann tìm ra những chuẩn nào đến từ một tích trong: đó là các chuẩn thỏa mãn luật hình bình hành [@jordanvonneumann1935], như trong @exr:nsp-parallelogram.
+
+## Đi tiếp từ đây
+
+Chương 8 chứng minh nguyên lý ánh xạ co trong các không gian mêtric đầy đủ, và áp dụng nó trong các không gian Banach các hàm liên tục: cho chuỗi Neumann, cho các phương trình tích phân và cho định lý Picard-Lindelöf. Chương 9 dùng tính đầy đủ của $C[0, 1]$ để chỉ ra rằng hầu hết các hàm liên tục không có đạo hàm tại bất kỳ điểm nào. Chương 10 tìm các tập compact của $C(K)$ bằng định lý Arzelà-Ascoli, đó là câu trả lời cho @cor:nsp-compact-ball trong không gian này. Chương 11 định nghĩa đạo hàm của một ánh xạ giữa các không gian Banach như một phần tử của $L(V, W)$. Chương 14 chứng minh định lý Stone-Weierstrass trong $C(K)$, và tìm các xấp xỉ tốt nhất bằng đa thức nhờ tính compact của @exr:nsp-riesz-best. Trên kệ N, tập sách về độ đo xây dựng các không gian Banach $L^p$, là bổ sung đầy đủ của $C[a, b]$ đối với các chuẩn $\lVert f \rVert_p$. Tập sách về giải tích hàm, N7, nghiên cứu các không gian Banach và các ánh xạ tuyến tính bị chặn một cách tổng quát. Tập đó trình bày các không gian đối ngẫu như đối ngẫu của $c_0$ trong @exr:nsp-dual-c0, các định lý Hahn-Banach, và các toán tử compact của Riesz.
+
+## Sách khác
+
+[@rudin1976, Chapter 7] trình bày sự hội tụ đều, mối liên hệ của nó với tích phân và đạo hàm, và không gian $C(X)$ với chuẩn sup. [@pugh2015, Chapter 4] trình bày các không gian hàm, với sự hội tụ đều, tiêu chuẩn M và định lý Dini, và nhiều hình vẽ. [@tao2016b, Chapters 3 and 4] trình bày sự hội tụ đều cho các ánh xạ giữa các không gian mêtric, và mêtric đều. [@searcoid2006] trình bày các không gian định chuẩn và tính đầy đủ của các không gian hàm với nhiều ví dụ. Mathlib xây dựng một không gian định chuẩn từ `NormedAddCommGroup` và `NormedSpace`. Sự hội tụ đều là `TendstoUniformly` và `TendstoUniformlyOn`, với `TendstoUniformly.continuous` cho @thm:nsp-uniform-limit và `UniformCauchySeqOn` cho @def:nsp-uniformly-cauchy. Các hàm liên tục bị chặn là `BoundedContinuousFunction`, đầy đủ theo instance `BoundedContinuousFunction.instCompleteSpace`. Tiêu chuẩn M là `tendstoUniformlyOn_tsum`, và định lý Dini là `Monotone.tendstoUniformly_of_forall_tendsto`. Các ánh xạ tuyến tính bị chặn là `ContinuousLinearMap`, với chuẩn `ContinuousLinearMap.opNorm` và cận `ContinuousLinearMap.opNorm_le_bound`. Trong không gian hữu hạn chiều, `LinearMap.continuous_of_finiteDimensional` và `FiniteDimensional.complete` cho @cor:nsp-finite-dim, và bổ đề Riesz là `riesz_lemma`. Hàm mũ của một toán tử là `NormedSpace.exp` [@mathlib2026].

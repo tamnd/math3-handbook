@@ -44,7 +44,7 @@ Let $\varepsilon > 0$. Choose $n$ with $d(f_n(x), f(x)) < \varepsilon/3$ for all
 $$ d\big( f(x), f(a) \big) \le d\big( f(x), f_n(x) \big) + d\big( f_n(x), f_n(a) \big) + d\big( f_n(a), f(a) \big) < \varepsilon . $$
 :::
 
-Continuity at $a$ needs only the values near $a$. So the theorem also holds when each point of $X$ has a ball on which $f_n \to f$ uniformly. The geometric series $\sum x^k$ converges uniformly on $[-r, r]$ for each $r < 1$, since the tail after $n$ terms is at most $r^{n+1}/(1 - r)$ there. It does not converge uniformly on $(-1, 1)$, since its sum $1/(1 - x)$ is not bounded there. Each point of $(-1, 1)$ lies inside some $[-r, r]$, so the sum is continuous on $(-1, 1)$.
+Continuity at $a$ needs only the values near $a$. So the theorem also holds when each point of $X$ has a ball on which $f_n \to f$ uniformly. The geometric series $\sum x^k$ converges uniformly on $[-r, r]$ for each $r < 1$, since the tail after the term $x^n$ is at most $r^{n+1}/(1 - r)$ there. It does not converge uniformly on $(-1, 1)$, since its sum $1/(1 - x)$ is not bounded there. Each point of $(-1, 1)$ lies inside some $[-r, r]$, so the sum is continuous on $(-1, 1)$.
 
 To show that a sequence converges uniformly without knowing its limit, we need a Cauchy condition.
 
