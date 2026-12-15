@@ -1,0 +1,10 @@
+key: imo2011
+type: web
+authors: [International Mathematical Olympiad]
+title: "52nd International Mathematical Olympiad, Amsterdam 2011: the problems"
+publisher: International Mathematical Olympiad
+year: 2011
+url: https://www.imo-official.org/assets/documents/problems/2011/2011_eng.pdf
+accessed: 2026-12-15
+open: true
+note: The official paper of the two days in English. Problem 4 asks in how many ways the weights 1, 2, 4, ..., 2^(n-1) can be put on a balance, one at a time, so that the right pan is never heavier than the left.

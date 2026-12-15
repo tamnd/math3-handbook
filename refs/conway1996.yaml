@@ -1,0 +1,10 @@
+key: conway1996
+type: book
+authors: [John H. Conway, Richard K. Guy]
+title: The Book of Numbers
+publisher: Copernicus, Springer
+year: 1996
+isbn: 978-0-387-97993-9
+doi: 10.1007/978-1-4612-4072-3
+open: false
+note: The section "How many regions?", pages 76 to 79, counts the regions of a circle cut by the chords between n points, 1 + C(n, 2) + C(n, 4), and shows the six points that give 31 and not 32.

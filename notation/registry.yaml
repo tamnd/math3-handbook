@@ -372,6 +372,8 @@ symbols:
         scope: N1/13-numerical
       - meaning: the Ramsey number R(s, t), the least n such that every coloring of the edges of K_n in red and blue has a red K_s or a blue K_t
         scope: D1
+      - meaning: the number of regions of a disc cut by the chords between n points in general position on its circle, as R(n)
+        scope: D11/01-attack
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -1780,3 +1782,7 @@ symbols:
     meaning: the order of an element of a group
     concept: order-of-element
     volume: A3
+  # D11 Olympiad Combinatorics, Chapter 1
+  - latex: 'J(.)'
+    meaning: the survivor of the Josephus circle of n people, as J(n)
+    volume: D11
