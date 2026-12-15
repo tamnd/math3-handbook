@@ -1,0 +1,9 @@
+title: "Giải hệ bằng phương pháp thế"
+budget: 24
+concepts: [substitution-method]
+figures: [s14-sub-opening, s14-sub-choose, s14-sub-fractions, s14-sub-cases, s14-sub-field, s14-sub-ratio]
+sources: [wu2020, gelfand1990, rusczyk2007, kodaira1992c, oconnor1996]
+source: content/S14-linear-functions/07-substitution-method/chapter.yaml
+source_hash: "51ff09ce"
+translator: agent
+reviewed_by: ""
