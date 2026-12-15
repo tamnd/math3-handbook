@@ -1,0 +1,13 @@
+# The labels of figs/D2/d2-qan-dictionary.py in Vietnamese.
+'sets': 'tập hợp'
+'subspaces': 'không gian con'
+'$\text{the set } [n]$': '$\text{tập } [n]$'
+'$\text{the space } \mathbb{F}_q^n$': '$\text{không gian } \mathbb{F}_q^n$'
+'$\text{elements: } n$': '$\text{phần tử: } n$'
+'$\text{lines: } [n]_q = \tfrac{q^n - 1}{q - 1}$': '$\text{đường thẳng: } [n]_q = \tfrac{q^n - 1}{q - 1}$'
+'$k\text{-subsets: } \binom{n}{k}$': '$\text{tập con } k \text{ phần tử: } \binom{n}{k}$'
+'$k\text{-subspaces: } \binom{n}{k}_q$': '$\text{không gian con } k \text{ chiều: } \binom{n}{k}_q$'
+'$\text{orderings: } n!$': '$\text{cách sắp thứ tự: } n!$'
+'$\text{maximal chains: } [n]_q!$': '$\text{xích tối đại: } [n]_q!$'
+'$\text{inclusion of subsets}$': '$\text{bao hàm giữa tập con}$'
+'$\text{inclusion of subspaces}$': '$\text{bao hàm giữa không gian con}$'
