@@ -1,0 +1,4 @@
+# The labels of figs/S23/s23-dot-sign.py in Vietnamese.
+'(a) acute, $\mathbf{u} \cdot \mathbf{v} > 0$': '(a) góc nhọn, $\mathbf{u} \cdot \mathbf{v} > 0$'
+'(b) right, $\mathbf{u} \cdot \mathbf{v} = 0$': '(b) góc vuông, $\mathbf{u} \cdot \mathbf{v} = 0$'
+'(c) obtuse, $\mathbf{u} \cdot \mathbf{v} < 0$': '(c) góc tù, $\mathbf{u} \cdot \mathbf{v} < 0$'
