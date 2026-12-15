@@ -1498,31 +1498,39 @@
 - id: constrained-extremum
   term:
     en: constrained extremum
+    vi: cực trị có điều kiện
   forms:
     en: [constrained extrema, constrained maximum, constrained minimum]
+    vi: [các cực trị có điều kiện, cực đại có điều kiện, cực tiểu có điều kiện]
   home: N2/09-lagrange/01-lag-curve
   prerequisites: [local-maximum, subset]
   mathlib: IsLocalExtrOn
 - id: lagrange-multiplier
   term:
     en: Lagrange multiplier
+    vi: nhân tử Lagrange
   forms:
     en: [Lagrange multipliers]
+    vi: [các nhân tử Lagrange]
   home: N2/09-lagrange/02-lag-theorem
   prerequisites: [constrained-extremum, chain-rule, critical-point]
   mathlib: IsLocalExtrOn.exists_multipliers_of_hasStrictFDerivAt
 - id: lagrange-function
   term:
     en: Lagrange function
+    vi: hàm Lagrange
   forms:
     en: [Lagrange functions]
+    vi: [các hàm Lagrange]
   home: N2/09-lagrange/02-lag-theorem
   prerequisites: [lagrange-multiplier]
 - id: karush-kuhn-tucker-conditions
   term:
     en: Karush-Kuhn-Tucker conditions
+    vi: điều kiện Karush-Kuhn-Tucker
   forms:
     en: [conditions of Karush, Kuhn and Tucker, KKT conditions]
+    vi: [các điều kiện Karush-Kuhn-Tucker, các điều kiện Karush, Kuhn và Tucker, điều kiện KKT]
   home: N2/09-lagrange/05-lag-inequality
   prerequisites: [lagrange-multiplier, linear-independence]
 # N2 Multivariable Calculus, Chapter 13
