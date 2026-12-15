@@ -886,6 +886,18 @@
   home: S5/01-equal-parts/03-more-parts
   prerequisites: [fraction]
   mathlib: Rat.den
+- id: common-denominator
+  term:
+    en: common denominator
+    vi: mẫu số chung
+    zh-CN: 公分母
+    ja: 公分母
+  reading:
+    ja: こうぶんぼ
+  forms:
+    en: [common denominators]
+  home: S5/04-comparing/04-common-denominator
+  prerequisites: [fraction, denominator]
 
 # S9 Ratio and Rate
 # Chapter 1
