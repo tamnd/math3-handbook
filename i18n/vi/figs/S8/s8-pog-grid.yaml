@@ -1,0 +1,11 @@
+# The labels of figs/S8/s8-pog-grid.py in Vietnamese.
+'gate': 'cổng'
+'fence': 'hàng rào'
+'pond': 'ao'
+'bench': 'ghế dài'
+'treasure': 'kho báu'
+'origin': 'gốc tọa độ'
+'$3\text{ across}$': '$\text{ngang } 3$'
+'$2\text{ up}$': '$\text{lên } 2$'
+'$4\text{ across}$': '$\text{ngang } 4$'
+'$3\text{ up}$': '$\text{lên } 3$'
