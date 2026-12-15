@@ -1,0 +1,9 @@
+title: "Lũy thừa và thứ tự thực hiện các phép tính"
+budget: 22
+concepts: [power-of-number, exponent-of-power, base-of-power]
+figures: [s10-pwr-opening, s10-pwr-square-cube, s10-pwr-negative, s10-pwr-levels, s10-pwr-tree]
+sources: [wu2020, kodaira1992, rusczyk2011, vandewalle2019, cajori1928, joyce1996b]
+source: content/S10-integers-and-rational-numbers/10-powers-order/chapter.yaml
+source_hash: "7268e97a"
+translator: agent
+reviewed_by: ""
