@@ -9,7 +9,7 @@ Chapter 8 of the *Nine Chapters on the Mathematical Art* contains a rule for add
 In his book of 628, Brahmagupta gave rules for sums of fortunes, debts and zero [@smith1925]. In modern words, the sum of two debts is a debt, and the sum of a fortune and a debt is their difference. A fortune plus an equal debt gives zero.
 
 ::: note {for=history}
-Did you know? Counters with two colours are an old idea. The rods of the *Nine Chapters* were red for positive numbers and black for negative numbers [@shen1999]. Many banks and shops still print a debt in red, and people say that an account "is in the red" when it is below 0.
+Did you know? Counters with two colours are an old idea. The rods of the *Nine Chapters* were red for positive numbers and black for negative numbers [@shen1999]. Today the colours are the other way round. Many banks and shops print a debt in red, and people say that an account "is in the red" when it is below 0.
 :::
 
 ## Where this leads
