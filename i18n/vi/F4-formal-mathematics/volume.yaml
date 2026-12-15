@@ -1,0 +1,24 @@
+code: F4
+title: Toán học hình thức
+slug: formal-mathematics
+level: undergraduate
+year: 2
+budget: 350
+prerequisites: [F1, A1]
+lean_lib: F4
+chapters:
+  - 01-lean-and-the-editor
+  - 02-terms-and-types
+  - 03-tactic-and-term-proofs
+  - 04-structures-and-classes
+  - 05-mathlib-layout
+  - 06-finding-lemmas
+  - 07-automation
+  - 08-sets-functions-quotients
+  - 09-formalizing-linear-maps
+  - 10-large-projects
+  - 11-math3-lean
+source: content/F4-formal-mathematics/volume.yaml
+source_hash: "65d770cc"
+translator: agent
+reviewed_by: ""
