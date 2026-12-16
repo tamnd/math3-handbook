@@ -29,7 +29,7 @@ When you finish the book, you can:
 
 The book is for students in the second year of university who have finished F1 Proofs. It is also for adults who learn on their own and want to know what the infinite sets of mathematics are made of. F9 Forcing and the later books on set theory start from it, and many other books cite its Chapter 7 for Zorn's lemma.
 
-You need all of F1. This book uses six of its chapters most. They are Chapter 4 on sets, Chapters 5 and 6 on functions and relations, Chapter 7 on induction and recursion, Chapter 10 on cardinality, and Chapter 11 on the Peano system. The Lean sections use Chapter 12. Many readers have also read F2 Logic, A2 Abstract Algebra and F4 Formal Mathematics. This book does not need them, but it says where they meet it. Take the test @sec:f3-are-you-ready first. It takes about 40 minutes. Each answer names the section of F1 that teaches the skill, so a wrong answer tells you what to read before you start.
+You need all of F1. This book uses six of its chapters most. They are Chapter 4 on sets, Chapters 5 and 6 on functions and relations, Chapter 7 on induction and recursion, Chapter 10 on cardinality, and Chapter 11 on the Peano system. The Lean sections use Chapter 12. Many readers have also read F2 Logic, A2 Advanced Linear Algebra and F4 Formal Mathematics. This book does not need them, but it says where they meet it. Take the test @sec:f3-are-you-ready first. It takes about 40 minutes. Each answer names the section of F1 that teaches the skill, so a wrong answer tells you what to read before you start.
 
 ## How a chapter goes
 

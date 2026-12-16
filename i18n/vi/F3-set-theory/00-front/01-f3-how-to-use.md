@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/F3-set-theory/00-front/01-f3-how-to-use.md
-source_hash: "223ef2e5"
+source_hash: "e34abcd8"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Khi đọc xong cuốn sách, bạn có thể:
 
 Cuốn sách dành cho sinh viên năm thứ hai đại học đã học xong F1 Chứng minh. Nó cũng dành cho người lớn tự học muốn biết các tập vô hạn của toán học được làm từ gì. F9 Phương pháp forcing và các cuốn sau về lý thuyết tập hợp bắt đầu từ nó, và nhiều cuốn khác dẫn Chương 7 của nó cho bổ đề Zorn.
 
-Bạn cần toàn bộ F1. Cuốn sách này dùng sáu chương của F1 nhiều nhất. Đó là Chương 4 về tập hợp, Chương 5 và 6 về hàm và quan hệ, Chương 7 về quy nạp và đệ quy, Chương 10 về lực lượng, và Chương 11 về hệ Peano. Các mục Lean dùng Chương 12. Nhiều bạn đọc cũng đã đọc F2 Logic, A2 Đại số trừu tượng và F4 Toán học hình thức. Cuốn sách này không cần chúng, nhưng nó nói chỗ chúng gặp nhau. Hãy làm bài kiểm tra @sec:f3-are-you-ready trước. Bài mất khoảng 40 phút. Mỗi đáp án nêu tên mục của F1 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
+Bạn cần toàn bộ F1. Cuốn sách này dùng sáu chương của F1 nhiều nhất. Đó là Chương 4 về tập hợp, Chương 5 và 6 về hàm và quan hệ, Chương 7 về quy nạp và đệ quy, Chương 10 về lực lượng, và Chương 11 về hệ Peano. Các mục Lean dùng Chương 12. Nhiều bạn đọc cũng đã đọc F2 Logic, A2 Đại số tuyến tính nâng cao và F4 Toán học hình thức. Cuốn sách này không cần chúng, nhưng nó nói chỗ chúng gặp nhau. Hãy làm bài kiểm tra @sec:f3-are-you-ready trước. Bài mất khoảng 40 phút. Mỗi đáp án nêu tên mục của F1 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
 ## Một chương diễn ra thế nào
 
