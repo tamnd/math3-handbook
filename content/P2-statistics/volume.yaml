@@ -11,7 +11,7 @@ chapters:
   - 02-sampling-laws
   - 03-point-estimation
   - 04-maximum-likelihood
-  - 05-confidence-intervals
+  - 05-interval-estimation
   - 06-hypothesis-tests
   - 07-bayesian-inference
   - 08-rank-permutation-tests

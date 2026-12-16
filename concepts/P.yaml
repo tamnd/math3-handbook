@@ -1190,3 +1190,101 @@
     en: [profile log-likelihood, profile likelihoods]
   home: P2/04-maximum-likelihood/08-mle-standard-errors
   prerequisites: [likelihood-function, maximum-likelihood-estimator]
+
+# P2 Statistics, Chapter 5
+- id: coverage-probability
+  term:
+    en: coverage probability
+    vi: xác suất phủ
+  forms:
+    en: [coverage probabilities]
+  home: P2/05-interval-estimation/01-cint-meaning
+  prerequisites: [confidence-interval, statistical-model]
+- id: statistical-pivot
+  term:
+    en: pivot
+    vi: đại lượng trục
+  forms:
+    en: [pivots, pivotal quantity, pivotal quantities]
+  home: P2/05-interval-estimation/02-cint-pivots
+  prerequisites: [statistical-model, confidence-interval]
+- id: t-interval
+  term:
+    en: t interval
+    vi: khoảng t
+  forms:
+    en: [t intervals, Student t interval]
+  home: P2/05-interval-estimation/02-cint-pivots
+  prerequisites: [statistical-pivot, t-distribution, sample-variance]
+- id: pooled-variance
+  term:
+    en: pooled variance
+    vi: phương sai gộp
+  forms:
+    en: [pooled variances, pooled sample variance]
+  home: P2/05-interval-estimation/03-cint-two-samples
+  prerequisites: [sample-variance]
+- id: welch-interval
+  term:
+    en: Welch interval
+    vi: khoảng Welch
+  forms:
+    en: [Welch intervals, Welch's interval]
+  home: P2/05-interval-estimation/03-cint-two-samples
+  prerequisites: [t-interval, sample-variance]
+- id: wald-interval
+  term:
+    en: Wald interval
+    vi: khoảng Wald
+  forms:
+    en: [Wald intervals]
+  home: P2/05-interval-estimation/04-cint-proportion
+  prerequisites: [confidence-interval, standard-error]
+- id: wilson-score-interval
+  term:
+    en: Wilson score interval
+    vi: khoảng điểm Wilson
+  forms:
+    en: [Wilson score intervals, Wilson interval, Wilson intervals]
+  home: P2/05-interval-estimation/04-cint-proportion
+  prerequisites: [binomial-distribution, coverage-probability]
+- id: clopper-pearson-interval
+  term:
+    en: Clopper-Pearson interval
+    vi: khoảng Clopper-Pearson
+  forms:
+    en: [Clopper-Pearson intervals, exact binomial interval]
+  home: P2/05-interval-estimation/04-cint-proportion
+  prerequisites: [binomial-distribution, coverage-probability]
+- id: variance-stabilizing-transformation
+  term:
+    en: variance-stabilizing transformation
+    vi: phép biến đổi ổn định phương sai
+  forms:
+    en: [variance-stabilizing transformations, variance-stabilizing transform]
+  home: P2/05-interval-estimation/05-cint-wald
+  prerequisites: [delta-method, fisher-information]
+- id: likelihood-interval
+  term:
+    en: likelihood interval
+    vi: khoảng hợp lý
+  forms:
+    en: [likelihood intervals]
+  home: P2/05-interval-estimation/06-cint-likelihood
+  prerequisites: [log-likelihood, maximum-likelihood-estimator, chi-squared-distribution]
+- id: prediction-interval
+  term:
+    en: prediction interval
+    vi: khoảng dự báo
+  forms:
+    en: [prediction intervals]
+  home: P2/05-interval-estimation/07-cint-prediction
+  prerequisites: [t-interval]
+- id: simultaneous-coverage
+  term:
+    en: simultaneous coverage
+    vi: độ phủ đồng thời
+  forms:
+    en: [simultaneous confidence level, simultaneous level]
+  home: P2/05-interval-estimation/08-cint-simultaneous
+  prerequisites: [coverage-probability]

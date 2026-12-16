@@ -1,0 +1,12 @@
+key: brown2001
+type: article
+authors: [Lawrence D. Brown, T. Tony Cai, Anirban DasGupta]
+title: "Interval estimation for a binomial proportion"
+journal: Statistical Science
+volume: 16
+number: 2
+year: 2001
+pages: 101-133
+doi: 10.1214/ss/1009213286
+open: false
+note: Shows that the erratic coverage of the Wald interval for a proportion persists for large samples, and recommends the Wilson or Jeffreys interval for small n and the Agresti-Coull interval for larger n.

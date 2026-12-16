@@ -239,6 +239,8 @@ symbols:
         scope: A2/07-rational-form
       - meaning: the set of rational points of the curve C
         scope: T1/09-diophantine
+      - meaning: a confidence set, a set of parameter values computed from the data X, as C(X)
+        scope: P2/05-interval-estimation
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -2823,6 +2825,9 @@ symbols:
     meaning: the genus of a connected graph G, the least genus of a rotation system of G, as gamma(G)
     concept: graph-genus
     volume: D3
+    local:
+      - meaning: the coverage probability of a confidence set at the parameter value theta, as gamma(theta)
+        scope: P2/05-interval-estimation
   - latex: 'H(.)'
     meaning: the Heawood number of the genus g, the floor of (7 + sqrt(1 + 48g))/2, as H(g)
     concept: heawood-number
@@ -3220,3 +3225,8 @@ symbols:
     meaning: a path joins x to y
     concept: path-component
     volume: G1
+  # P2 Statistics, Chapter 5
+  - latex: 'S_p^2'
+    meaning: the pooled variance of two samples, their sample variances weighted by their degrees of freedom
+    concept: pooled-variance
+    volume: P2

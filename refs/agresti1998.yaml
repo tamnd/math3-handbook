@@ -1,0 +1,12 @@
+key: agresti1998
+type: article
+authors: [Alan Agresti, Brent A. Coull]
+title: "Approximate is better than \"exact\" for interval estimation of binomial proportions"
+journal: The American Statistician
+volume: 52
+number: 2
+year: 1998
+pages: 119-126
+doi: 10.1080/00031305.1998.10480550
+open: false
+note: The exact interval covers too often and the Wald interval too rarely. The score interval, and the Wald interval after adding two successes and two failures, cover close to the level.
