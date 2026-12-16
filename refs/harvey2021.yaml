@@ -1,0 +1,12 @@
+key: harvey2021
+type: article
+authors: [David Harvey, Joris van der Hoeven]
+title: Integer multiplication in time O(n log n)
+journal: Annals of Mathematics
+volume: "193"
+number: "2"
+pages: 563-617
+year: 2021
+doi: 10.4007/annals.2021.193.2.4
+open: false
+note: Multiplies two numbers of n bits in O(n log n) bit operations, with transforms in many dimensions. The introduction surveys the history of fast multiplication since Karatsuba.

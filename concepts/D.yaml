@@ -2571,6 +2571,61 @@
     vi: [phương pháp trung vị của các trung vị]
   home: D12/02-sorting-selection/06-srt-selection
   prerequisites: [order-statistic]
+# Chapter 3 Divide and conquer
+- id: recursion-tree
+  term:
+    en: recursion tree
+    vi: cây đệ quy
+  forms:
+    en: [recursion trees]
+    vi: [các cây đệ quy]
+  home: D12/03-divide-conquer/01-dac-pattern
+  prerequisites: [rooted-tree, running-time]
+- id: closest-pair-problem
+  term:
+    en: closest pair problem
+    vi: bài toán cặp điểm gần nhất
+  forms:
+    en: [closest pair of points]
+    vi: [cặp điểm gần nhất]
+  home: D12/03-divide-conquer/02-dac-closest-pair
+  prerequisites: [distance-formula]
+- id: akra-bazzi-theorem
+  term:
+    en: Akra-Bazzi theorem
+    vi: định lý Akra-Bazzi
+  forms:
+    en: [Akra-Bazzi method]
+    vi: [phương pháp Akra-Bazzi]
+  home: D12/03-divide-conquer/03-dac-akra-bazzi
+  prerequisites: [big-theta-notation, riemann-integral, recursion-tree]
+- id: karatsuba-algorithm
+  term:
+    en: Karatsuba algorithm
+    vi: thuật toán Karatsuba
+  forms:
+    en: [Karatsuba multiplication]
+    vi: [phép nhân Karatsuba]
+  home: D12/03-divide-conquer/05-dac-karatsuba
+  prerequisites: [polynomial, running-time]
+- id: point-value-representation
+  term:
+    en: point-value representation
+    vi: biểu diễn bằng giá trị tại các điểm
+  forms:
+    en: [point-value representations, point-value form]
+    vi: [dạng giá trị tại các điểm]
+  home: D12/03-divide-conquer/06-dac-point-value
+  prerequisites: [polynomial, polynomial-degree]
+- id: fast-fourier-transform
+  term:
+    en: fast Fourier transform
+    vi: biến đổi Fourier nhanh
+  forms:
+    en: [FFT, fast Fourier transforms]
+    vi: [thuật toán FFT]
+  home: D12/03-divide-conquer/07-dac-fft
+  prerequisites: [primitive-root-of-unity, point-value-representation, running-time]
 # D3 Chapter 10 Graphs and matrices
 - id: graph-spectrum
   term:

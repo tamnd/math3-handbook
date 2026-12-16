@@ -1,0 +1,12 @@
+key: schonhage1971
+type: article
+authors: [Arnold Schönhage, Volker Strassen]
+title: Schnelle Multiplikation großer Zahlen
+journal: Computing
+volume: "7"
+number: "3-4"
+pages: 281-292
+year: 1971
+doi: 10.1007/BF02242355
+open: false
+note: In German. Multiplies two numbers of n bits in O(n log n log log n) bit operations, with the fast Fourier transform modulo numbers of the form 2^m + 1.
