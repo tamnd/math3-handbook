@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-set-theory/07-axiom-of-choice/solutions.md
-source_hash: "77f1bd7f"
+source_hash: "6bb75ee0"
 translator: agent
 reviewed_by: ""
 ---
@@ -123,7 +123,7 @@ Cho $S$ là tập các dãy hữu hạn $(a_0, \dots, a_{n-1})$ với $a_i \in A
 :::
 
 ::: solution exr:cho-zorn-paper
-Đây là một bài tập đọc. Hãy viết nguyên lý đó bằng các từ xích, cận trên và phần tử tối đại của Mục 7.3. Với mỗi ứng dụng, hãy tìm họ tập, xích, và hợp đóng vai trò cận trên, như trong chứng minh của mục liên kết về cơ sở.
+Đây là một bài tập đọc. Hãy viết nguyên lý đó bằng các từ xích, cận trên và phần tử tối đại của Mục 7.3. Với mỗi ứng dụng, hãy tìm họ tập, xích, và hợp đóng vai trò cận trên. Chứng minh của bổ đề Tukey (@prop:cho-tukey), bổ đề mà Mục 7.5 dùng cho các cơ sở của không gian vectơ, là mẫu để làm theo.
 :::
 
 ::: solution exr:cho-kuratowski-paper

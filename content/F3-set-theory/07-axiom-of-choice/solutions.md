@@ -119,7 +119,7 @@ This is a reading exercise. Compare where each proof introduces the choice funct
 :::
 
 ::: solution exr:cho-zorn-paper
-This is a reading exercise. Write the principle with the words chain, upper bound and maximal element of Section 7.3. For each application, find the family of sets, the chain, and the union that serves as an upper bound, as in the proof of the Link section on bases.
+This is a reading exercise. Write the principle with the words chain, upper bound and maximal element of Section 7.3. For each application, find the family of sets, the chain, and the union that serves as an upper bound. The proof of Tukey's lemma (@prop:cho-tukey), which Section 7.5 uses for bases of vector spaces, is the model.
 :::
 
 ::: solution exr:cho-kuratowski-paper

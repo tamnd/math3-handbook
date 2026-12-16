@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-set-theory/10-cumulative-hierarchy/solutions.md
-source_hash: "254c0561"
+source_hash: "789b6144"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cum-reflection
-1. Có với công thức đầu: $V_\omega$ bắc cầu, nên một phần tử của $x \in V_\omega$ thuộc $V_\omega$. Không với công thức thứ hai: nó đúng trong $V$, nhưng mỗi phần tử của $V_\omega$ là hữu hạn, và các song ánh chỉ ra điều đó nằm trong $V_\omega$. Vậy nó sai trong $V_\omega$.
+1. Có với công thức đầu: $V_\omega$ bắc cầu, nên một phần tử của $x \in V_\omega$ thuộc $V_\omega$. Không với công thức thứ hai: câu này đúng trong $V$ nhưng sai trong $V_\omega$. Mỗi phần tử $x$ của $V_\omega$ là hữu hạn, và một song ánh từ một $n \in \omega$ nào đó lên $x$ cũng là một phần tử của $V_\omega$, nên $x$ cũng hữu hạn trong $V_\omega$.
 2. Nó đúng trong $V_{\omega + \omega}$ theo @prop:cum-zermelo-model, và đúng trong $V$. Nó không có tham số, nên $V_{\omega + \omega}$ phản chiếu nó.
 3. Chứng minh cần một câu $\sigma$ chứng minh được toàn bộ ZFC. ZFC chứng minh được rằng mỗi phần hữu hạn của ZFC có một mô hình $V_\alpha$, từng phần hữu hạn một. Nó không chứng minh được rằng một $V_\alpha$ là mô hình của mọi tiên đề.
 :::

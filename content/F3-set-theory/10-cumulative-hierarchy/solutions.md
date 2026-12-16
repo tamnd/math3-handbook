@@ -34,7 +34,7 @@ title: Solutions
 :::
 
 ::: answer chk:cum-reflection
-1. Yes for the first: $V_\omega$ is transitive, so a member of $x \in V_\omega$ is in $V_\omega$. No for the second: it is true in $V$, but each member of $V_\omega$ is finite, and the bijections that show it are in $V_\omega$. So it is false in $V_\omega$.
+1. Yes for the first: $V_\omega$ is transitive, so a member of $x \in V_\omega$ is in $V_\omega$. No for the second: the sentence is true in $V$ but false in $V_\omega$. Each member $x$ of $V_\omega$ is finite, and a bijection from some $n \in \omega$ onto $x$ is itself a member of $V_\omega$, so $x$ is finite in $V_\omega$ too.
 2. It is true in $V_{\omega + \omega}$ by @prop:cum-zermelo-model, and true in $V$. It has no parameters, so $V_{\omega + \omega}$ reflects it.
 3. The proof needs one sentence $\sigma$ that proves all of ZFC. ZFC proves that each finite part of ZFC has a model $V_\alpha$, one finite part at a time. It does not prove that one $V_\alpha$ is a model of all the axioms.
 :::
