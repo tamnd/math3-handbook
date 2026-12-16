@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.95pt" height="62.65pt" viewBox="0 0 208.95 62.65">
+<!-- figure d3-gmx-cospectral from figs/D3/d3-gmx-cospectral.py, function cospectral; fig:gmx-cospectral -->
+<metadata id="m3-figure">{"name": "d3-gmx-cospectral", "source": "figs/D3/d3-gmx-cospectral.py", "function": "cospectral", "labels": ["fig:gmx-cospectral"], "sha256": "1acb0f32c3619bbe11234de51c0fea943a1581cc34161c2862b99804313a1633", "alt": "Two graphs side by side. Left: a center dot joined to four outer dots, the star. Right: four dots joined in a square, and a fifth dot on its own."}</metadata>
+<defs>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 0.55 0 L 49 0 L 49 48 L 0.55 48 Z M 0.55 0 "/>
+</clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 0.55 14 L 49 14 L 49 62.3 L 0.55 62.3 Z M 0.55 14 "/>
+</clipPath>
+<clipPath id="clip-2">
+<path clip-rule="nonzero" d="M 14 14 L 76 14 L 76 62.3 L 14 62.3 Z M 14 14 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 31.27 -26.93 L 58.2 0 " transform="matrix(0.994, 0, 0, -0.994, 0.63, 4.355)"/>
+<g clip-path="url(#clip-0)">
+<path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 31.27 -26.93 L 4.31 0 " transform="matrix(0.994, 0, 0, -0.994, 0.63, 4.355)"/>
+</g>
+<g clip-path="url(#clip-1)">
+<path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 31.27 -26.93 L 4.31 -53.89 " transform="matrix(0.994, 0, 0, -0.994, 0.63, 4.355)"/>
+</g>
+<g clip-path="url(#clip-2)">
+<path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 31.27 -26.93 L 58.2 -53.89 " transform="matrix(0.994, 0, 0, -0.994, 0.63, 4.355)"/>
+</g>
+<path fill="none" stroke-width="1.196" stroke="#b45309" stroke-miterlimit="10" d="M 119.79 0 L 173.68 0 " transform="matrix(0.994, 0, 0, -0.994, 0.63, 4.355)"/>
+<path fill="none" stroke-width="1.196" stroke="#b45309" stroke-miterlimit="10" d="M 173.68 0 L 173.68 -53.89 " transform="matrix(0.994, 0, 0, -0.994, 0.63, 4.355)"/>
+<path fill="none" stroke-width="1.196" stroke="#b45309" stroke-miterlimit="10" d="M 173.68 -53.89 L 119.79 -53.89 " transform="matrix(0.994, 0, 0, -0.994, 0.63, 4.355)"/>
+<path fill="none" stroke-width="1.196" stroke="#b45309" stroke-miterlimit="10" d="M 119.79 -53.89 L 119.79 0 " transform="matrix(0.994, 0, 0, -0.994, 0.63, 4.355)"/>
+<path fill="#1f2328" d="M 34.1 31.14 C 34.1 29.82 33.04 28.76 31.72 28.76 C 30.41 28.76 29.34 29.82 29.34 31.14 C 29.34 32.45 30.41 33.51 31.72 33.51 C 33.04 33.51 34.1 32.45 34.1 31.14 Z M 34.1 31.14 "/>
+<path fill="#1f2328" d="M 60.88 4.36 C 60.88 3.04 59.82 1.98 58.5 1.98 C 57.19 1.98 56.12 3.04 56.12 4.36 C 56.12 5.67 57.19 6.73 58.5 6.73 C 59.82 6.73 60.88 5.67 60.88 4.36 Z M 60.88 4.36 "/>
+<path fill="#1f2328" d="M 7.29 4.36 C 7.29 3.04 6.23 1.98 4.91 1.98 C 3.6 1.98 2.54 3.04 2.54 4.36 C 2.54 5.67 3.6 6.73 4.91 6.73 C 6.23 6.73 7.29 5.67 7.29 4.36 Z M 7.29 4.36 "/>
+<path fill="#1f2328" d="M 7.29 57.95 C 7.29 56.63 6.23 55.57 4.91 55.57 C 3.6 55.57 2.54 56.63 2.54 57.95 C 2.54 59.26 3.6 60.32 4.91 60.32 C 6.23 60.32 7.29 59.26 7.29 57.95 Z M 7.29 57.95 "/>
+<path fill="#1f2328" d="M 60.88 57.95 C 60.88 56.63 59.82 55.57 58.5 55.57 C 57.19 55.57 56.12 56.63 56.12 57.95 C 56.12 59.26 57.19 60.32 58.5 60.32 C 59.82 60.32 60.88 59.26 60.88 57.95 Z M 60.88 57.95 "/>
+<path fill="#1f2328" d="M 122.14 4.36 C 122.14 3.04 121.07 1.98 119.76 1.98 C 118.45 1.98 117.38 3.04 117.38 4.36 C 117.38 5.67 118.45 6.73 119.76 6.73 C 121.07 6.73 122.14 5.67 122.14 4.36 Z M 122.14 4.36 "/>
+<path fill="#1f2328" d="M 175.72 4.36 C 175.72 3.04 174.66 1.98 173.35 1.98 C 172.03 1.98 170.97 3.04 170.97 4.36 C 170.97 5.67 172.03 6.73 173.35 6.73 C 174.66 6.73 175.72 5.67 175.72 4.36 Z M 175.72 4.36 "/>
+<path fill="#1f2328" d="M 175.72 57.95 C 175.72 56.63 174.66 55.57 173.35 55.57 C 172.03 55.57 170.97 56.63 170.97 57.95 C 170.97 59.26 172.03 60.32 173.35 60.32 C 174.66 60.32 175.72 59.26 175.72 57.95 Z M 175.72 57.95 "/>
+<path fill="#1f2328" d="M 122.14 57.95 C 122.14 56.63 121.07 55.57 119.76 55.57 C 118.45 55.57 117.38 56.63 117.38 57.95 C 117.38 59.26 118.45 60.32 119.76 60.32 C 121.07 60.32 122.14 59.26 122.14 57.95 Z M 122.14 57.95 "/>
+<path fill="#1f2328" d="M 206.37 31.14 C 206.37 29.82 205.3 28.76 203.99 28.76 C 202.68 28.76 201.61 29.82 201.61 31.14 C 201.61 32.45 202.68 33.51 203.99 33.51 C 205.3 33.51 206.37 32.45 206.37 31.14 Z M 206.37 31.14 "/>
+</svg>
