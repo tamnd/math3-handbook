@@ -1,0 +1,12 @@
+key: clenshaw1960
+type: article
+authors: [C. W. Clenshaw, A. R. Curtis]
+title: A method for numerical integration on an automatic computer
+journal: Numerische Mathematik
+volume: 2
+number: 1
+year: 1960
+pages: 197-205
+doi: 10.1007/BF01386223
+open: false
+note: Integrates the Chebyshev expansion of the integrand term by term, the rule now called Clenshaw-Curtis quadrature.

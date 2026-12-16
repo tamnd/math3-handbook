@@ -1,0 +1,10 @@
+key: davis1984
+type: book
+authors: [Philip J. Davis, Philip Rabinowitz]
+title: Methods of Numerical Integration
+edition: 2
+publisher: Academic Press
+year: 1984
+isbn: 978-0-486-45339-2
+open: false
+note: The standard reference on quadrature, with Newton-Cotes, Gauss and adaptive rules, error theory and many tables. Reprinted by Dover in 2007.

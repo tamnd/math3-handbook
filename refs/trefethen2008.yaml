@@ -1,0 +1,12 @@
+key: trefethen2008
+type: article
+authors: [Lloyd N. Trefethen]
+title: Is Gauss quadrature better than Clenshaw-Curtis?
+journal: SIAM Review
+volume: 50
+number: 1
+year: 2008
+pages: 67-87
+doi: 10.1137/060659831
+open: false
+note: Compares Gauss and Clenshaw-Curtis quadrature and shows that for most functions they converge at about the same rate, with the reason in terms of rational approximation.

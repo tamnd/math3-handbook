@@ -1,0 +1,12 @@
+key: golub1969
+type: article
+authors: [Gene H. Golub, John H. Welsch]
+title: Calculation of Gauss quadrature rules
+journal: Mathematics of Computation
+volume: 23
+number: 106
+year: 1969
+pages: 221-230
+doi: 10.1090/S0025-5718-69-99647-1
+open: true
+note: Computes the nodes of a Gauss rule as the eigenvalues of the symmetric tridiagonal Jacobi matrix and the weights from the first components of its eigenvectors.

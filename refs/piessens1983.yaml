@@ -1,0 +1,12 @@
+key: piessens1983
+type: book
+authors: [Robert Piessens, Elise de Doncker-Kapenga, Christoph W. Überhuber, David K. Kahaner]
+title: "QUADPACK: A subroutine package for automatic integration"
+publisher: Springer
+series: Springer Series in Computational Mathematics
+volume: 1
+year: 1983
+isbn: 978-3-540-12553-2
+doi: 10.1007/978-3-642-61786-7
+open: false
+note: The QUADPACK library and its description, with the Gauss-Kronrod pairs, the adaptive strategy and the extrapolation for singular integrands.

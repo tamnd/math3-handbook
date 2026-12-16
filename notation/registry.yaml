@@ -3248,6 +3248,23 @@ symbols:
     meaning: the circular convolution of two vectors of length N
     concept: circular-convolution
     volume: C1
+  # C1 Numerical Analysis, Chapter 6
+  - latex: 'Q_{.}(.)'
+    meaning: a quadrature rule with n nodes applied to f, the weighted sum of the values of f at the nodes, as Q_n(f)
+    concept: degree-of-exactness
+    volume: C1
+  - latex: 'K(.)'
+    meaning: the Peano kernel of a quadrature error functional, as K(t)
+    concept: peano-kernel
+    volume: C1
+  - latex: 'B_{.}'
+    meaning: the Bernoulli number with index k, as B_k
+    concept: bernoulli-number
+    volume: C1
+  - latex: 'B_{.}(.)'
+    meaning: the Bernoulli polynomial of degree k, as B_k(x)
+    concept: bernoulli-number
+    volume: C1
   # G1 Topology, Chapter 1
   - latex: '\mathcal{T}'
     meaning: a topology on a set X, the family of its open sets

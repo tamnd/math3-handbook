@@ -1,0 +1,12 @@
+key: squire1998
+type: article
+authors: [William Squire, George Trapp]
+title: Using complex variables to estimate derivatives of real functions
+journal: SIAM Review
+volume: 40
+number: 1
+year: 1998
+pages: 110-112
+doi: 10.1137/S003614459631241X
+open: false
+note: The complex step derivative Im f(x + ih)/h, which has no subtractive cancellation, with examples.

@@ -1,0 +1,5 @@
+title: Numerical differentiation and quadrature
+budget: 32
+concepts: [finite-difference-formula, complex-step-derivative, degree-of-exactness, newton-cotes-formula, peano-kernel, bernoulli-number, euler-maclaurin-formula, gaussian-quadrature, clenshaw-curtis-quadrature, adaptive-quadrature]
+figures: [c1-qdr-opening, c1-qdr-newton-cotes-weights, c1-qdr-peano-kernels, c1-qdr-bernoulli, c1-qdr-trapezoid-periodic, c1-qdr-romberg, c1-qdr-gauss-nodes, c1-qdr-gauss-vs-cc, c1-qdr-adaptive, c1-qdr-spike-miss, c1-qdr-singular, c1-qdr-dimension]
+sources: [davis1984, trefethen2008, golub1969, clenshaw1960, squire1998, lynessmoler1967, gander2000, piessens1983, suli2003, trefethen2019, higham2002]

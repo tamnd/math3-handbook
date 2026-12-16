@@ -1,0 +1,12 @@
+key: gander2000
+type: article
+authors: [Walter Gander, Walter Gautschi]
+title: Adaptive quadrature, revisited
+journal: BIT Numerical Mathematics
+volume: 40
+number: 1
+year: 2000
+pages: 84-101
+doi: 10.1023/A:1022318402393
+open: false
+note: Shows how simple adaptive Simpson and Lobatto codes fail, and gives robust versions with a global stopping test.
