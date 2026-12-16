@@ -1,0 +1,5 @@
+title: "Space curves: torsion and the fundamental theorem"
+budget: 28
+concepts: [proper-rigid-motion, improper-rigid-motion, osculating-plane, rectifying-plane, normal-plane-of-curve, generalized-helix, bertrand-curve, involute, evolute, spherical-curve]
+figures: [g3-scv-opening, g3-scv-twisted-cubic, g3-scv-canonical, g3-scv-osculating-cross, g3-scv-rigid, g3-scv-helix-family, g3-scv-spherical, g3-scv-involute, g3-scv-rebuild]
+sources: [frenet1852, serret1851, lancret1806, bertrand1850, picard1890, lindelof1894, docarmo2016, pressley2010, montiel2009]

@@ -449,3 +449,97 @@
   home: G1/04-connected-spaces/05-tcon-local
   prerequisites: [path-connected-space, top-neighbourhood]
   mathlib: LocallyPathConnectedSpace
+
+# G3 Curves and Surfaces
+# Chapter 1 Space curves
+- id: osculating-plane
+  term:
+    en: osculating plane
+    vi: mặt phẳng mật tiếp
+  forms:
+    en: [osculating planes]
+    vi: [các mặt phẳng mật tiếp]
+  home: G3/01-space-curves/02-scv-canonical
+  prerequisites: [frenet-frame, plane]
+- id: normal-plane-of-curve
+  term:
+    en: normal plane
+    vi: mặt phẳng pháp
+  forms:
+    en: [normal planes]
+    vi: [các mặt phẳng pháp]
+  home: G3/01-space-curves/02-scv-canonical
+  prerequisites: [frenet-frame, plane]
+- id: rectifying-plane
+  term:
+    en: rectifying plane
+    vi: mặt phẳng trực đạc
+  forms:
+    en: [rectifying planes]
+    vi: [các mặt phẳng trực đạc]
+  home: G3/01-space-curves/02-scv-canonical
+  prerequisites: [frenet-frame, plane]
+- id: proper-rigid-motion
+  term:
+    en: proper rigid motion
+    vi: phép dời hình thuận
+  forms:
+    en: [proper rigid motions]
+    vi: [các phép dời hình thuận]
+  home: G3/01-space-curves/03-scv-rigid-motions
+  prerequisites: [rigid-motion, orthogonal-matrix, determinant]
+  mathlib: Matrix.specialOrthogonalGroup
+- id: improper-rigid-motion
+  term:
+    en: improper rigid motion
+    vi: phép dời hình nghịch
+  forms:
+    en: [improper rigid motions]
+    vi: [các phép dời hình nghịch]
+  home: G3/01-space-curves/03-scv-rigid-motions
+  prerequisites: [rigid-motion, orthogonal-matrix, determinant]
+- id: spherical-curve
+  term:
+    en: spherical curve
+    vi: đường cong cầu
+  forms:
+    en: [spherical curves]
+    vi: [các đường cong cầu]
+  home: G3/01-space-curves/06-scv-special
+  prerequisites: [parametrized-curve, sphere]
+- id: generalized-helix
+  term:
+    en: generalized helix
+    vi: đường đinh ốc tổng quát
+  forms:
+    en: [generalized helices]
+    vi: [các đường đinh ốc tổng quát]
+  home: G3/01-space-curves/06-scv-special
+  prerequisites: [unit-speed, frenet-frame]
+- id: bertrand-curve
+  term:
+    en: Bertrand curve
+    vi: đường cong Bertrand
+  forms:
+    en: [Bertrand curves]
+    vi: [các đường cong Bertrand]
+  home: G3/01-space-curves/06-scv-special
+  prerequisites: [frenet-frame, curvature]
+- id: involute
+  term:
+    en: involute
+    vi: đường thân khai
+  forms:
+    en: [involutes]
+    vi: [các đường thân khai]
+  home: G3/01-space-curves/06-scv-special
+  prerequisites: [unit-speed, frenet-frame]
+- id: evolute
+  term:
+    en: evolute
+    vi: đường túc bế
+  forms:
+    en: [evolutes]
+    vi: [các đường túc bế]
+  home: G3/01-space-curves/06-scv-special
+  prerequisites: [osculating-circle, curvature]

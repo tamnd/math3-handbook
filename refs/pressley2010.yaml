@@ -1,0 +1,12 @@
+key: pressley2010
+type: book
+authors: [Andrew Pressley]
+title: "Elementary Differential Geometry"
+edition: 2
+publisher: Springer
+series: Springer Undergraduate Mathematics Series
+year: 2010
+doi: 10.1007/978-1-84882-891-9
+isbn: 978-1-84882-890-2
+open: false
+note: A first text on curves and surfaces with many worked examples. Chapter 2 treats curvature and torsion, and the later chapters treat surfaces, geodesics and the Gauss-Bonnet theorem.

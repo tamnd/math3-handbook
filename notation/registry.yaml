@@ -492,6 +492,8 @@ symbols:
         meaning: the curvature of a curve at the parameter s
       - scope: D3
         meaning: the connectivity of a graph G, the least number of vertices whose removal disconnects G or leaves one vertex
+      - scope: G3
+        meaning: the curvature of a curve at the parameter s
   - latex: 'A^{+}'
     meaning: the pseudoinverse of a matrix
     concept: pseudoinverse
