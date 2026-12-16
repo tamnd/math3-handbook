@@ -1,0 +1,9 @@
+title: Vành, iđêan và đồng cấu
+budget: 32
+concepts: [ring, commutative-ring, ring-unit, zero-divisor, nilpotent-element, idempotent-element, division-ring, subring, ring-homomorphism, ring-isomorphism, ring-kernel, ideal, generated-ideal, principal-ideal]
+figures: [a4-rng-opening, a4-rng-two-tables, a4-rng-gaussian-lattice, a4-rng-units-zn, a4-rng-nilpotent, a4-rng-subset-ring, a4-rng-reduction, a4-rng-evaluation, a4-rng-ideal-z, a4-rng-ideal-lattice]
+sources: [hamilton1844, wedderburn1905, witt1931, kleiner1998, noether1921, dummitfoote2004]
+source: content/A4-rings/01-rings-ideals/chapter.yaml
+source_hash: "9967b416"
+translator: agent
+reviewed_by: ""
