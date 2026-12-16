@@ -1,0 +1,14 @@
+key: meyer2003
+type: incollection
+authors: [Mark Meyer, Mathieu Desbrun, Peter Schröder, Alan H. Barr]
+title: Discrete Differential-Geometry Operators for Triangulated 2-Manifolds
+booktitle: Visualization and Mathematics III
+series: Mathematics and Visualization
+publisher: Springer
+address: Berlin, Heidelberg
+year: 2003
+pages: 35-57
+doi: 10.1007/978-3-662-05105-4_2
+open: true
+url: https://geometry.caltech.edu/pubs/DMSB_III.pdf
+note: Derives the cotangent formula for the mean curvature normal from the gradient of the 1-ring area (Eq. 5 and 6, noting the same formula in Pinkall and Polthier 1993), defines 2π minus the sum of the vertex angles divided by an area as the discrete Gauss curvature, and introduces the mixed Voronoi area of a vertex so that the operators stay valid on obtuse triangles.

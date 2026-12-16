@@ -1,0 +1,11 @@
+---
+title: Summary
+---
+
+- The Gauss curvature is $K = \det W_{\mathbf{p}} = k_1k_2$ and the mean curvature is $H = \frac12\operatorname{tr} W_{\mathbf{p}} = \frac12(k_1 + k_2)$ (@def:gcv-gauss-curvature, @def:gcv-mean-curvature). In a chart $K = (eg - f^2)/(EG - F^2)$ and $H = (eG - 2fF + gE)/(2(EG - F^2))$ (@thm:gcv-formulas). The sign of $K$ does not depend on the normal, and the principal curvatures are $H \pm \sqrt{H^2 - K}$ (@prop:gcv-principal-from-kh).
+- A graph $z = h(u, v)$ has $K = (h_{uu}h_{vv} - h_{uv}^2)/w^4$ (@prop:gcv-graph). Where $K > 0$ the surface lies on one side of its tangent plane, and where $K < 0$ it crosses it (@thm:gcv-local-shape).
+- A surface of revolution with a unit speed profile has $K = -\varphi''/\varphi$ (@prop:gcv-revolution). The total curvature $\iint K\,dA$ (@def:gcv-total-curvature) of a zone is $-2\pi(\varphi'(b) - \varphi'(a))$. The sphere has $4\pi$, and the torus has $4\pi$ outside, $-4\pi$ inside and $0$ in all (@prop:gcv-torus-total).
+- $\mathbf{N}_u \times \mathbf{N}_v = K\,\mathbf{x}_u \times \mathbf{x}_v$ (@lem:gcv-normal-cross), so $\lvert K(\mathbf{p}) \rvert$ is the limit of the ratio of the area of the Gauss image to the area of a small region (@thm:gcv-area-ratio). This was Gauss's definition.
+- Each compact surface has a point with $K > 0$ (@thm:gcv-compact-elliptic). So no compact surface has $K \le 0$ at all points, and no compact surface is minimal (@cor:gcv-no-compact-nonpositive, @cor:gcv-no-compact-minimal).
+- The parallel surface $\mathbf{x} + t\mathbf{N}$ (@def:gcv-parallel-surface) has the area element multiplied by $1 - 2Ht + Kt^2$ and the principal curvatures $k_i/(1 - tk_i)$ (@prop:gcv-parallel). For a compact surface, the area of the parallel surface and the volume of the layer are polynomials in $t$ with the coefficients $A$, $\iint H\,dA$ and $\iint K\,dA$, which is Steiner's formula (@thm:gcv-steiner).
+- On a triangle mesh, the angle defect $D_i = 2\pi - \sum\theta_j$ divided by a third of the area of the triangles at a vertex approximates $K$ (@def:gcv-angle-defect). The gradient of the area is the cotangent formula (@prop:gcv-cotangent), and $\mathbf{L}_i/A_i$ approximates $2H\mathbf{N}$. On regular meshes of the torus both errors fall like $1/n^2$, but on irregular meshes they need not fall at single vertices (@alg:gcv-discrete).

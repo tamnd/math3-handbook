@@ -2381,3 +2381,66 @@
     vi: []
   home: G3/05-gauss-map/05-gmap-lines
   prerequisites: [principal-curvature]
+- id: gauss-curvature
+  term:
+    en: Gauss curvature
+    vi: độ cong Gauss
+  forms:
+    en: [Gaussian curvature, measure of curvature]
+    vi: []
+  home: G3/06-gauss-curvature/01-gcv-definitions
+  prerequisites: [shape-operator, principal-curvature, determinant]
+- id: mean-curvature
+  term:
+    en: mean curvature
+    vi: độ cong trung bình
+  forms:
+    en: []
+    vi: []
+  home: G3/06-gauss-curvature/01-gcv-definitions
+  prerequisites: [shape-operator, principal-curvature, trace]
+- id: total-gauss-curvature
+  term:
+    en: total curvature
+    vi: độ cong toàn phần
+  forms:
+    en: [total Gauss curvature, integral curvature]
+    vi: []
+  home: G3/06-gauss-curvature/03-gcv-revolution
+  prerequisites: [gauss-curvature, surface-area]
+- id: parallel-surface
+  term:
+    en: parallel surface
+    vi: mặt song song
+  forms:
+    en: [parallel surfaces]
+    vi: []
+  home: G3/06-gauss-curvature/06-gcv-parallel
+  prerequisites: [unit-normal-field, gauss-curvature, mean-curvature]
+- id: steiner-formula
+  term:
+    en: Steiner formula
+    vi: công thức Steiner
+  forms:
+    en: [Steiner's formula]
+    vi: []
+  home: G3/06-gauss-curvature/06-gcv-parallel
+  prerequisites: [parallel-surface, total-gauss-curvature]
+- id: angle-defect
+  term:
+    en: angle defect
+    vi: khuyết góc
+  forms:
+    en: [angle defects, discrete Gauss curvature]
+    vi: []
+  home: G3/06-gauss-curvature/07-gcv-discrete
+  prerequisites: [gauss-curvature]
+- id: discrete-mean-curvature
+  term:
+    en: discrete mean curvature
+    vi: độ cong trung bình rời rạc
+  forms:
+    en: [cotangent formula]
+    vi: []
+  home: G3/06-gauss-curvature/07-gcv-discrete
+  prerequisites: [mean-curvature, angle-defect]

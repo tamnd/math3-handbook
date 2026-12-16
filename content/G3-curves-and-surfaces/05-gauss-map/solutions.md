@@ -79,8 +79,8 @@ title: Solutions
 
 ::: solution exr:gmap-revolution-lines
 1. By @ex:gmap-revolution, $F = f = 0$, so by @sec:gmap-coordinates the coordinate curves are lines of curvature. These are the parallels ($v$ constant) and the meridians ($u$ constant).
-2. A parallel is asymptotic where its principal curvature $e/E = -\psi'/\phi$ is $0$, that is where $\psi' = 0$.
-3. A meridian is asymptotic on an interval exactly when $g = \phi''\psi' - \phi'\psi'' = 0$ there. This is minus the signed curvature of the unit speed profile, and a plane curve with curvature $0$ on an interval is a segment of a line there.
+2. A parallel is asymptotic where its principal curvature $e/E = -\psi'/\varphi$ is $0$, that is where $\psi' = 0$.
+3. A meridian is asymptotic on an interval exactly when $g = \varphi''\psi' - \varphi'\psi'' = 0$ there. This is minus the signed curvature of the unit speed profile, and a plane curve with curvature $0$ on an interval is a segment of a line there.
 :::
 
 ::: solution exr:gmap-umbilical-proof

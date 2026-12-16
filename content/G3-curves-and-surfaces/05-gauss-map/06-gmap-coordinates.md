@@ -42,17 +42,17 @@ When $F = f = 0$, the equation @eq:gmap-lines-equation becomes $(gE - eG)\,ab = 
 
 ## Surfaces of revolution and the torus
 
-Here $e$, $f$, $g$ name the coefficients of the second form, so we write the profile curve of @eq:rsf-revolution as $(\phi(v), \psi(v))$, with $\phi > 0$ and unit speed, $\phi'^2 + \psi'^2 = 1$.
+Here $e$, $f$, $g$ name the coefficients of the second form, so we write the profile curve of @eq:rsf-revolution as $(\varphi(v), \psi(v))$, with $\varphi > 0$ and unit speed, $\varphi'^2 + \psi'^2 = 1$.
 
 ::: example ex:gmap-revolution (A surface of revolution)
-The chart $\mathbf{x}(u, v) = (\phi(v)\cos u, \ \phi(v)\sin u, \ \psi(v))$ has $E = \phi^2$, $F = 0$, $G = 1$ by @prop:ffm-revolution. Its partial derivatives are $\mathbf{x}_u = (-\phi\sin u, \phi\cos u, 0)$ and $\mathbf{x}_v = (\phi'\cos u, \phi'\sin u, \psi')$, with
-$$ \mathbf{x}_u \times \mathbf{x}_v = \phi\,(\psi'\cos u, \ \psi'\sin u, \ -\phi') , \qquad \mathbf{N} = (\psi'\cos u, \ \psi'\sin u, \ -\phi') . $$
-From $\mathbf{x}_{uu} = (-\phi\cos u, -\phi\sin u, 0)$, $\mathbf{x}_{uv} = (-\phi'\sin u, \phi'\cos u, 0)$ and $\mathbf{x}_{vv} = (\phi''\cos u, \phi''\sin u, \psi'')$,
-$$ e = -\phi\,\psi' , \qquad f = 0 , \qquad g = \phi''\psi' - \phi'\psi'' . $$
-So the principal curvatures are $-\psi'/\phi$ along the parallels and $\phi''\psi' - \phi'\psi''$ along the meridians. The second is minus the signed curvature of the profile curve in the $xz$-plane.
+The chart $\mathbf{x}(u, v) = (\varphi(v)\cos u, \ \varphi(v)\sin u, \ \psi(v))$ has $E = \varphi^2$, $F = 0$, $G = 1$ by @prop:ffm-revolution. Its partial derivatives are $\mathbf{x}_u = (-\varphi\sin u, \varphi\cos u, 0)$ and $\mathbf{x}_v = (\varphi'\cos u, \varphi'\sin u, \psi')$, with
+$$ \mathbf{x}_u \times \mathbf{x}_v = \varphi\,(\psi'\cos u, \ \psi'\sin u, \ -\varphi') , \qquad \mathbf{N} = (\psi'\cos u, \ \psi'\sin u, \ -\varphi') . $$
+From $\mathbf{x}_{uu} = (-\varphi\cos u, -\varphi\sin u, 0)$, $\mathbf{x}_{uv} = (-\varphi'\sin u, \varphi'\cos u, 0)$ and $\mathbf{x}_{vv} = (\varphi''\cos u, \varphi''\sin u, \psi'')$,
+$$ e = -\varphi\,\psi' , \qquad f = 0 , \qquad g = \varphi''\psi' - \varphi'\psi'' . $$
+So the principal curvatures are $-\psi'/\varphi$ along the parallels and $\varphi''\psi' - \varphi'\psi''$ along the meridians. The second is minus the signed curvature of the profile curve in the $xz$-plane.
 :::
 
-The torus with $\phi = A + R\cos v$ and $\psi = R\sin v$, $A > R > 0$, does not have a unit speed profile, so we compute it directly. Its chart normal is $\mathbf{N} = (\cos v\cos u, \ \cos v\sin u, \ \sin v)$, the outward normal, and
+The torus with $\varphi = A + R\cos v$ and $\psi = R\sin v$, $A > R > 0$, does not have a unit speed profile, so we compute it directly. Its chart normal is $\mathbf{N} = (\cos v\cos u, \ \cos v\sin u, \ \sin v)$, the outward normal, and
 $$ E = (A + R\cos v)^2 , \quad F = 0 , \quad G = R^2 , \qquad e = -\cos v\,(A + R\cos v) , \quad f = 0 , \quad g = -R . $$ {#eq:gmap-torus}
 The principal curvatures are $-\cos v/(A + R\cos v)$ along the parallels and $-1/R$ along the meridians. Their product $\cos v / (R(A + R\cos v))$ has the sign of $\cos v$. So the outer half of the torus is elliptic, the inner half is hyperbolic, and the top and bottom circles $v = \pm\pi/2$ are parabolic, as @fig:gmap-point-types shows. The asymptotic curves of @fig:gmap-asymptotic solve @eq:gmap-asymptotic-equation, which here reads $\cos v\,(A + R\cos v)\,u'^2 + R\,v'^2 = 0$.
 

@@ -1,0 +1,10 @@
+key: steiner1840
+type: article
+authors: [Jakob Steiner]
+title: Über parallele Flächen
+journal: Monatsbericht der Akademie der Wissenschaften zu Berlin
+year: 1840
+pages: 114-118
+url: https://archive.org/details/jacobsteinersge00steigoog
+open: true
+note: In German. Read at the Berlin Academy on 14 May 1840; reprinted in Jacob Steiner's Gesammelte Werke, volume 2 (Berlin, 1882), pages 171 to 176, which the link holds. Steiner rolls a ball of radius h over a convex polyhedral surface A. Its centre traces the parallel surface B, made of copies of the faces, pieces of cylinders along the edges and pieces of spheres at the corners. This gives B and the volume between A and B as polynomials in h, with the sum of the edges times their outer dihedral angles and the sum of the polar solid angles of the corners as coefficients. He then passes to curved surfaces, writes the area element of B with the principal radii of curvature r and r_1, and notes that Gauss's integral curvature is the corner part of the total.
