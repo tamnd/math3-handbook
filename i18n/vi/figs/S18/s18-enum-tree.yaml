@@ -1,0 +1,6 @@
+# The labels of figs/S18/s18-enum-tree.py in Vietnamese.
+'$k = 0:\ 1\ \text{way},\ 1$': '$k = 0:\ 1\ \text{cách},\ 1$'
+'$k = 1:\ 3\ \text{ways},\ 3 \cdot \tfrac13 = 1$': '$k = 1:\ 3\ \text{cách},\ 3 \cdot \tfrac13 = 1$'
+'$k = 2:\ 3\ \text{ways},\ 3 \cdot \tfrac19 = \tfrac13$': '$k = 2:\ 3\ \text{cách},\ 3 \cdot \tfrac19 = \tfrac13$'
+'$k = 3:\ 1\ \text{way},\ \tfrac{1}{27}$': '$k = 3:\ 1\ \text{cách},\ \tfrac{1}{27}$'
+'$\text{sum } \tfrac{64}{27}$': '$\text{tổng } \tfrac{64}{27}$'

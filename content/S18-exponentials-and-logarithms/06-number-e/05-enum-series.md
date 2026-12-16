@@ -52,7 +52,7 @@ The bound $\frac{1}{j! \, j}$ shrinks fast. For $j = 10$ it is less than $0.000\
 | $j$ | 2 | 4 | 6 | 8 | 10 |
 |---|---|---|---|---|---|
 | $s_j$ | 2.5 | 2.708 33 | 2.718 06 | 2.718 279 | 2.718 281 80 |
-| $\frac{1}{j! \, j}$ | 0.25 | 0.0105 | 0.000 23 | 0.000 003 1 | 0.000 000 028 |
+| $\frac{1}{j! \, j}$ | 0.25 | 0.0104 | 0.000 23 | 0.000 003 1 | 0.000 000 028 |
 
 ::: figure fig:enum-race {fig=s18-enum-race width=0.85}
 Two roads to $e$. The sums $s_j$ for $j = 1, \dots, 8$ (squares) reach the dashed line $y = e$ in a few steps. The amounts $a_n$ for $n = 1, \dots, 8$ (dots) are still far below it.
