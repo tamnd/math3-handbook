@@ -1,0 +1,4 @@
+# The labels of figs/S22/s22-tst-coins.py in Vietnamese.
+'$\text{heads}$': '$\text{số lần ngửa}$'
+'$\text{share of runs}$': '$\text{phần các lượt}$'
+'61 or more: 18 runs': '61 trở lên: 18 lượt'
