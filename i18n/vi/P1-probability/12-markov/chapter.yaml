@@ -1,9 +1,9 @@
 title: Xích Markov
-budget: 34
+budget: 38
 concepts: [transition-matrix, markov-property, transition-graph, simple-random-walk, communicating-class, closed-class, absorbing-state, irreducible-chain, period, aperiodic-chain, hitting-probability, first-step-analysis, recurrent-state, transient-state, positive-recurrent-state, stationary-distribution, total-variation-distance, coupling, detailed-balance, reversible-chain]
 figures: [p1-chain-diagram, p1-weather-chain, p1-n-step, p1-classes, p1-periodic-chain, p1-gamblers-ruin, p1-random-walk-2d-3d, p1-coupling, p1-convergence-tv, p1-random-walk-graph]
 sources: [norris1997, levin2017, grimmett2020, feller1968, grinstead1997, markov1906, ehrenfest1907, polya1921, watson1939, doeblin1938, kac1947, brin1998, meyn2009]
 source: content/P1-probability/12-markov/chapter.yaml
-source_hash: "8e27224d"
+source_hash: "2d026154"
 translator: agent
 reviewed_by: ""

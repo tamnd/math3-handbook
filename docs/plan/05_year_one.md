@@ -14,8 +14,8 @@ The page budgets are those of the roadmap ([roadmap/](roadmap/README.md)). A vol
 | N1 | Calculus | 1 | none | 550 | 17 | 470 | 80 | 148 |
 | N2 | Multivariable Calculus | 1 | N1, A1 | 500 | 16 | 425 | 75 | 136 |
 | D1 | Discrete Mathematics | 1 | F1 | 450 | 16 | 387 | 63 | 123 |
-| P1 | Probability | 1 | N1, D1 | 450 | 13 | 389 | 61 | 120 |
-| Total | | | | 2,300 | 74 | 1,971 | 329 | 621 |
+| P1 | Probability | 1 | N1, D1 | 450 | 13 | 393 | 57 | 120 |
+| Total | | | | 2,300 | 74 | 1,975 | 325 | 621 |
 
 A chapter has 20 to 34 pages, inside the range of [writing.md](../writing.md). The apparatus share is 14 to 15 percent of each volume; the solutions of the ★ and ★★ exercises take most of it.
 
@@ -1170,7 +1170,7 @@ The reader has finished school algebra and trigonometry. F1 teaches the reader t
 - Algorithms: `examples/P1/galton/` (`alg:galton-board`).
 - Lean: module `Math3/P1/Ch11CentralLimit.lean`. Mathlib has the central limit theorem for independent identically distributed real variables with finite variance, by characteristic functions: `ProbabilityTheory.tendstoInDistribution_inv_sqrt_mul_sum` and `ProbabilityTheory.tendstoInDistribution_inv_sqrt_mul_sum_sub`, proved in Mathlib with characteristic functions (`ProbabilityTheory.charFun_inv_sqrt_mul_sum`, `MeasureTheory.taylorWithinEval_charFun_two_zero`). `thm:clt` maps to these. The book's proof `thm:clt-mgf` follows the roadmap (proof by mgf) and is proved in `Math3.P1` from `thm:mgf-continuity`; `thm:mgf-continuity` is `def MgfContinuityTheorem : Prop` unless a proof is in reach, so `thm:clt-mgf` is a corollary of `thm:clt` in Lean if it is not. The Lean proof of `thm:mgf-continuity`, if it is written, may use `MeasureTheory.tendstoInDistribution_iff_tendsto_charFun` (Lévy's continuity theorem) inside the proof. `thm:de-moivre-laplace` is a corollary of `thm:clt` in Lean, and the book's proof by Stirling is in the text. `prop:berry-esseen` is `def BerryEsseen : Prop`. Other names: `MeasureTheory.TendstoInDistribution`, `ProbabilityTheory.HasLaw`, `ProbabilityTheory.gaussianReal`, `ProbabilityTheory.iIndepFun`, `ProbabilityTheory.IdentDistrib`.
 
-**P1.C12 Markov chains.** 34 pages.
+**P1.C12 Markov chains.** 38 pages: 34 for the text, and 4 for the eight `::: lean` boxes, which the Lean ties added (the PDF build went from 40 to 44 pages with 37 more words).
 
 - Sections:
   - 12.1 The Markov property; transition probabilities on a finite or countable state space; the chain as a random walk on a weighted directed graph (D1).

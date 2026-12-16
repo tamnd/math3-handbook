@@ -85,3 +85,4 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - P1 Chapter 12 has its `::: lean` boxes, for the 37 ties that math3-lean v0.2.11 adds.
 - D1 Chapter 7 has its `::: lean` boxes, for the 23 ties that math3-lean v0.2.11 adds.
 - D1 Chapter 8 has its `::: lean` boxes, for the 18 ties that math3-lean v0.2.11 adds.
+- P1 Chapter 12 has a budget of 38 pages, not 34, in `chapter.yaml`, its vi copy and the plan: its eight Lean boxes take 4 pages, and the PDF build counts 44 pages (B001 was a fault at 29 percent over).
