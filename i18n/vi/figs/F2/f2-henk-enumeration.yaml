@@ -1,0 +1,8 @@
+# The labels of figs/F2/f2-henk-enumeration.py in Vietnamese.
+'list': 'danh sách'
+'step': 'bước'
+'skipped': 'bỏ qua'
+'added': 'thêm vào'
+'$\text{with } P(a), \neg P(b)\text{: } \bot$': '$\text{với } P(a), \neg P(b)\text{: } \bot$'
+'${\forall}\mathrm{E} \text{ with } b$': '${\forall}\mathrm{E} \text{ với } b$'
+'$\text{witness } d\text{: } d = a$': '$\text{nhân chứng } d\text{: } d = a$'

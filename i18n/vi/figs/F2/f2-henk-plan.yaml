@@ -1,0 +1,10 @@
+# The labels of figs/F2/f2-henk-plan.py in Vietnamese.
+'$\text{in } \mathcal{L}$': '$\text{trong } \mathcal{L}$'
+'1. witnesses': '1. nhân chứng'
+'$\text{in } \mathcal{L}^{+}$': '$\text{trong } \mathcal{L}^{+}$'
+'2. Lindenbaum': '2. Lindenbaum'
+'$\text{maximal, Henkin}$': '$\text{tối đại, Henkin}$'
+'3. terms': '3. hạng thức'
+'$\text{term model}$': '$\text{mô hình hạng thức}$'
+'4. truth lemma': '4. bổ đề chân trị'
+'$\text{so } \mathfrak{A} \models T$': '$\text{nên } \mathfrak{A} \models T$'

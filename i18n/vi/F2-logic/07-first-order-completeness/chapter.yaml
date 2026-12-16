@@ -1,0 +1,9 @@
+title: "Định lý đầy đủ của Gödel theo phương pháp Henkin"
+budget: 34
+concepts: [henkin-witness, henkin-theory, term-model, model-existence-theorem, goedel-completeness-theorem]
+figures: [f2-henk-opening, f2-henk-plan, f2-henk-witness-chain, f2-henk-enumeration, f2-henk-quotient, f2-henk-truth-lemma, f2-henk-two-directions, f2-henk-listing]
+sources: [godel1930, henkin1949, church1936, turing1937, smullyan1968, vandalen2013, enderton2001, ebbinghaus2021]
+source: content/F2-logic/07-first-order-completeness/chapter.yaml
+source_hash: "e17e5574"
+translator: agent
+reviewed_by: ""

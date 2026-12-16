@@ -1,0 +1,9 @@
+# The labels of figs/F2/f2-henk-two-directions.py in Vietnamese.
+'$\text{a finite tree}$': '$\text{một cây hữu hạn}$'
+'$\text{true in all models}$': '$\text{đúng trong mọi mô hình}$'
+'$\text{soundness (Chapter 6)}$': '$\text{tính đúng đắn (Chương 6)}$'
+'$\text{completeness}$': '$\text{tính đầy đủ}$'
+'$T \text{ is consistent}$': '$T \text{ phi mâu thuẫn}$'
+'$T \text{ has a model}$': '$T \text{ có mô hình}$'
+'$\text{completeness, form (B)}$': '$\text{tính đầy đủ, dạng (B)}$'
+'$\text{soundness}$': '$\text{tính đúng đắn}$'

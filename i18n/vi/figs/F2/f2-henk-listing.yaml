@@ -1,0 +1,12 @@
+# The labels of figs/F2/f2-henk-listing.py in Vietnamese.
+'strings in order': 'các xâu theo thứ tự'
+'checker of Chapter 6': 'bộ kiểm tra của Chương 6'
+'derivation, no open assumptions?': 'phép suy dẫn, không có giả thiết mở?'
+'print its conclusion': 'in kết luận của nó'
+'$\text{yes}$': '$\text{có}$'
+'$\text{no}$': '$\text{không}$'
+'reject; next string': 'loại; xâu kế tiếp'
+'$\sigma \text{ valid}$': '$\sigma \text{ hằng đúng logic}$'
+'printed at some step': 'sẽ được in ra'
+'$\sigma \text{ not valid}$': '$\sigma \text{ không hằng đúng logic}$'
+'never printed': 'không bao giờ được in'
