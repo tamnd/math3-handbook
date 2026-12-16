@@ -2,9 +2,10 @@
 
 Two unit squares, where area is probability. Left: A and B are disjoint vertical strips (P(A) = 0.3, P(B) = 0.4),
 so P(A and B) = 0. Right: A is a vertical strip of width 0.3 and B a horizontal strip of height 0.4; they cross in
-a rectangle of area 0.12 = 0.3 * 0.4.
+a rectangle of area 0.12 = 0.3 * 0.4. B is drawn half transparent, and the crossing has its own outline, so the
+crossing shows.
 """
-from mhb.figlib import FULL, figure
+from mhb.figlib import FILL, FULL, figure, tint
 
 pa, pb = 0.3, 0.4
 assert abs(pa * pb - 0.12) < 1e-12 and pa + pb <= 1
@@ -28,7 +29,9 @@ def square(c):
     # right: independent
     x0 = S + GAP
     c.region(rect(x0, 0, x0 + pa * S, S), color="series1", k=0.45)
-    c.region(rect(x0, (1 - pb) * S, x0 + S, S), color="series2", k=0.45)
+    c.path(rect(x0, (1 - pb) * S, x0 + S, S), color=None, closed=True, fill=tint("series2", 0.45), opacity=0.55,
+           layer=FILL)
+    c.polygon(rect(x0, (1 - pb) * S, x0 + pa * S, S), color="ink")
     c.polygon(rect(x0, 0, x0 + S, S), color="ink")
     c.label((x0 + pa * S / 2, 0.3 * S), "A", pos="center")
     c.label((x0 + 0.65 * S, (1 - pb / 2) * S), "B", pos="center")

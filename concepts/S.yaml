@@ -7033,7 +7033,7 @@
 - id: sigma-notation
   term:
     en: sigma notation
-    vi: kí hiệu tổng sigma
+    vi: ký hiệu tổng sigma
   home: S20/06-sigma-notation/01-sig-symbol
   prerequisites: [sum-of-first-terms]
   mathlib: Finset.sum

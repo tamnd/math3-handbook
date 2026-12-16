@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.48pt" height="131.91pt" viewBox="0 0 296.48 131.91">
 <!-- figure s21-idp-square from figs/S21/s21-idp-square.py, function square; fig:idp-square -->
-<metadata id="m3-figure">{"name": "s21-idp-square", "source": "figs/S21/s21-idp-square.py", "function": "square", "labels": ["fig:idp-square"], "sha256": "d921419c8a1554e9a839dbf6e668e6a8074c0d44a98f0ce3a0f5826d1c129b35", "alt": "Two squares of side one. In the left square, two vertical strips A and B lie side by side and do not meet. In the right square, a vertical strip A of width P of A crosses a horizontal strip B of height P of B. The crossing is a small dark rectangle of area P of A times P of B."}</metadata>
+<metadata id="m3-figure">{"name": "s21-idp-square", "source": "figs/S21/s21-idp-square.py", "function": "square", "labels": ["fig:idp-square"], "sha256": "3d5edad701304a2367b5da159dcc03e872584d4a986f2dae001d33982436cd86", "alt": "Two squares of side one. In the left square, two vertical strips A and B lie side by side and do not meet. In the right square, a vertical strip A of width P of A crosses a horizontal strip B of height P of B. The crossing is a small dark rectangle of area P of A times P of B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -72,8 +72,9 @@
 <path fill="#839eea" d="M 2.39 111.17 L 35.01 111.17 L 35.01 2.45 L 2.39 2.45 Z M 2.39 111.17 "/>
 <path fill="#d6a078" d="M 62.18 111.17 L 105.67 111.17 L 105.67 2.45 L 62.18 2.45 Z M 62.18 111.17 "/>
 <path fill="#839eea" d="M 161.84 111.17 L 194.44 111.17 L 194.44 2.45 L 161.84 2.45 Z M 161.84 111.17 "/>
-<path fill="#d6a078" d="M 161.84 45.95 L 270.53 45.95 L 270.53 2.45 L 161.84 2.45 Z M 161.84 45.95 "/>
+<path fill="#d6a078" fill-opacity="0.55" d="M 161.84 45.95 L 270.53 45.95 L 270.53 2.45 L 161.84 2.45 Z M 161.84 45.95 "/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 4.31 -108.91 L 113.22 -108.91 L 113.22 0 L 4.31 0 Z M 4.31 -108.91 " transform="matrix(0.998, 0, 0, -0.998, -1.914, 2.453)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 164.04 -43.57 L 196.7 -43.57 L 196.7 0 L 164.04 0 Z M 164.04 -43.57 " transform="matrix(0.998, 0, 0, -0.998, -1.914, 2.453)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 164.04 -108.91 L 272.92 -108.91 L 272.92 0 L 164.04 0 Z M 164.04 -108.91 " transform="matrix(0.998, 0, 0, -0.998, -1.914, 2.453)"/>
 <g fill="#000000">
 <use xlink:href="#glyph-0-0" x="170.133" y="102.329"/>
