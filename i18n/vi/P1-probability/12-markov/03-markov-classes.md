@@ -1,7 +1,7 @@
 ---
 title: Các lớp và chu kỳ
 source: content/P1-probability/12-markov/03-markov-classes.md
-source_hash: "ddf5f097"
+source_hash: "4bcee41d"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Quan hệ $\leftrightarrow$ là một [[equivalence-relation|quan hệ tương �
 
 ::: proof
 Nó có tính phản xạ, vì $i \to i$. Nó có tính đối xứng, vì định nghĩa của $i \leftrightarrow j$ đối xứng theo $i$ và $j$. Về tính bắc cầu, chỉ cần chứng minh rằng $i \to j$ và $j \to k$ cho $i \to k$. Lấy $m$ và $n$ với $P^m(i, j) > 0$ và $P^n(j, k) > 0$. Theo @eq:markov-ck, $P^{m+n}(i, k) = \sum_l P^m(i, l) P^n(l, k) \ge P^m(i, j) P^n(j, k) > 0$, vì mọi số hạng của tổng đều không âm.
+:::
+
+::: lean prop:markov-communicate-equivalence
 :::
 
 Bất đẳng thức trong chứng minh này được dùng lặp đi lặp lại trong chương này: với mọi trạng thái $i, j, k$ và mọi $m, n \ge 0$,

@@ -1,7 +1,7 @@
 ---
 title: Các bước độ dài n
 source: content/P1-probability/12-markov/02-markov-n-step.md
-source_hash: "265273fa"
+source_hash: "214a1d5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $$ \mathbb{P}(X_n = j) = \sum_i \mu(i) \sum_{k_1, \dots, k_{n-1}} P(i, k_1) \cdo
 Phần 1. Theo @prop:markov-restart với $A = \{X_m = i\}$, xích sau thời điểm $m$ là xích bắt đầu tại $i$. Phần 2 cho xích này, với $\mu$ là khối lượng điểm tại $i$, cho $\mathbb{P}(X_{m+n} = j \mid X_m = i) = \mathbb{P}_i(X_n = j) = P^n(i, j)$.
 
 Phần 3. Tách mỗi hành trình độ dài $m + n$ từ $i$ đến $j$ trong @eq:markov-paths tại trạng thái $k$ của nó sau $m$ bước. Các hành trình với một $k$ cho trước đóng góp tích của tổng theo $m$ bước đầu, là $P^m(i, k)$, và tổng theo $n$ bước cuối, là $P^n(k, j)$.
+:::
+
+::: lean thm:chapman-kolmogorov
 :::
 
 Sydney Chapman viết các phương trình dạng này năm 1928 cho chuyển động của các hạt, và Andrey Kolmogorov biến chúng thành nền tảng cho lý thuyết các quá trình Markov của ông năm 1931. Nói bằng lời, @eq:markov-ck nói: để đi từ $i$ đến $j$ trong $m + n$ bước, phải ở đâu đó tại thời điểm $m$.

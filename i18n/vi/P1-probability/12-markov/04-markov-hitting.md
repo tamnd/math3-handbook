@@ -1,7 +1,7 @@
 ---
 title: Xác suất chạm và phân tích bước đầu
 source: content/P1-probability/12-markov/04-markov-hitting.md
-source_hash: "9318cfbc"
+source_hash: "ecbf9cc3"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ $$ x_i = \sum_j P(i, j) \, x_j \ge \sum_j P(i, j) \, \mathbb{P}_j(H_A \le n) = \
 Các biến cố $\{H_A \le n\}$ tăng theo $n$, và hợp của chúng là $\{H_A < \infty\}$. Theo tính liên tục của xác suất (@thm:continuity-of-probability), $\mathbb{P}_i(H_A \le n) \to h_i$, nên $x_i \ge h_i$.
 
 Phần 2 dùng công thức đuôi (@prop:tail-formula) và cùng lập luận bước đầu. Phần này được để lại cho @exr:markov-mean-time-eq.
+:::
+
+::: lean thm:first-step-analysis
 :::
 
 Phương pháp này là **phân tích bước đầu**. Tính nhỏ nhất có ý nghĩa khi các phương trình có nhiều hơn một nghiệm. Điều này xảy ra khi từ một số trạng thái xích có thể tránh $A$ mãi mãi.

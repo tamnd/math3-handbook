@@ -1,7 +1,7 @@
 ---
 title: Hồi quy và tạm thời
 source: content/P1-probability/12-markov/05-markov-recurrence.md
-source_hash: "284b62d6"
+source_hash: "d9641487"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Cho $R_i$ là số thời điểm $n \ge 1$ với $X_n = i$. Khi đó $\mathbb{P
 Quy nạp theo $k$; trường hợp $k = 0$ là hiển nhiên. Cho $A_m$ là biến cố lần quay lại thứ $k$ về $i$ xảy ra tại thời điểm $m$. Nó chỉ phụ thuộc vào $X_0, \dots, X_m$, và $A_m \subset \{X_m = i\}$. Biết $A_m$ với $\mathbb{P}_i(A_m) > 0$, xích sau $m$ là xích bắt đầu tại $i$, theo @prop:markov-restart. Vậy nó quay lại thêm một lần với xác suất $f_i$, và
 $$ \mathbb{P}_i(R_i \ge k + 1) = \sum_m \mathbb{P}_i(A_m) \, f_i = \mathbb{P}_i(R_i \ge k) \, f_i = f_i^{k+1} . $$
 Biến cố $\{R_i = \infty\}$ là giao của các biến cố $\{R_i \ge k\}$, giảm theo $k$. Theo tính liên tục của xác suất, $\mathbb{P}_i(R_i = \infty) = \lim f_i^k$, bằng 1 khi $f_i = 1$ và bằng 0 khi $f_i < 1$. Phân phối và kỳ vọng của $R_i$ khi $f_i < 1$ suy ra từ $\mathbb{P}_i(R_i = k) = f_i^k - f_i^{k+1}$ và công thức đuôi (@prop:tail-formula): $\mathbb{E}_i[R_i] = \sum_{k \ge 1} f_i^k = \frac{f_i}{1 - f_i}$.
+:::
+
+::: lean prop:markov-returns-geometric
 :::
 
 Xác suất quay lại $f_i$ khó tính trực tiếp. Các số $P^n(i, i)$ dễ tính hơn, và định lý tiếp theo nối hai đại lượng này.

@@ -30,6 +30,9 @@ Part 1. By @prop:markov-restart with $A = \{X_m = i\}$, the chain after time $m$
 Part 3. Split each walk of length $m + n$ from $i$ to $j$ in @eq:markov-paths at its state $k$ after $m$ steps. The walks with a given $k$ contribute the product of the sum over the first $m$ steps, which is $P^m(i, k)$, and the sum over the last $n$ steps, which is $P^n(k, j)$.
 :::
 
+::: lean thm:chapman-kolmogorov
+:::
+
 Sydney Chapman wrote equations of this form in 1928 for the motion of particles, and Andrey Kolmogorov made them the base of his theory of Markov processes in 1931. In words, @eq:markov-ck says: to go from $i$ to $j$ in $m + n$ steps, be somewhere at time $m$.
 
 ::: example ex:markov-weather-two (Two days ahead)

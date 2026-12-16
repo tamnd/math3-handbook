@@ -26,6 +26,9 @@ $$ \mathbb{P}_i(R_i \ge k + 1) = \sum_m \mathbb{P}_i(A_m) \, f_i = \mathbb{P}_i(
 The event $\{R_i = \infty\}$ is the intersection of the events $\{R_i \ge k\}$, which decrease in $k$. By the continuity of probability, $\mathbb{P}_i(R_i = \infty) = \lim f_i^k$, which is 1 for $f_i = 1$ and 0 for $f_i < 1$. The law and the mean of $R_i$ for $f_i < 1$ follow from $\mathbb{P}_i(R_i = k) = f_i^k - f_i^{k+1}$ and the tail formula (@prop:tail-formula): $\mathbb{E}_i[R_i] = \sum_{k \ge 1} f_i^k = \frac{f_i}{1 - f_i}$.
 :::
 
+::: lean prop:markov-returns-geometric
+:::
+
 The return probability $f_i$ is hard to compute directly. The numbers $P^n(i, i)$ are easier, and the next theorem connects the two.
 
 ::: theorem thm:recurrence-criterion (Recurrence criterion)

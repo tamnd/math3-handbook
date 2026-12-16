@@ -1,7 +1,7 @@
 ---
 title: Tính chất Markov
 source: content/P1-probability/12-markov/01-markov-property.md
-source_hash: "d4fff880"
+source_hash: "a19e603a"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ theo tính chất Markov, và giả thiết quy nạp cho công thức với $A_
 
 Với chiều ngược lại, lấy một biến cố $A_n$ với $\mathbb{P}(A_n) > 0$ và trạng thái cuối $i_n = i$ của nó. Định nghĩa xác suất có điều kiện (@def:conditional-probability) và @eq:markov-path với $n$ và $n + 1$ cho
 $$ \mathbb{P}(X_{n+1} = j \mid A_n) = \frac{\mathbb{P}(A_n \cap \{X_{n+1} = j\})}{\mathbb{P}(A_n)} = \frac{\mu(i_0) P(i_0, i_1) \cdots P(i_{n-1}, i) P(i, j)}{\mu(i_0) P(i_0, i_1) \cdots P(i_{n-1}, i)} = P(i, j) . $$
+:::
+
+::: lean prop:markov-path
 :::
 
 Vậy cặp $(\mu, P)$ xác định phân phối của mỗi đoạn hữu hạn của đường đi. Hai xích Markov với cùng $\mu$ và $P$ có cùng xác suất cho mọi biến cố chỉ phụ thuộc vào hữu hạn thời điểm. Ta viết $\mathbb{P}_i$ cho các xác suất của xích với phân phối ban đầu đặt khối lượng 1 tại trạng thái $i$, và $\mathbb{E}_i$ cho các kỳ vọng của nó. “Xích bắt đầu tại $i$” nghĩa là xích này.

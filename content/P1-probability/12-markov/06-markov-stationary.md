@@ -40,6 +40,9 @@ Let the chain be irreducible on a finite set $S$, and let $k$ be a state. There 
 We leave the proof to @exr:markov-geometric-tail.
 :::
 
+::: lean lem:markov-geometric-tail
+:::
+
 ::: theorem thm:stationary-exists-unique (Existence and uniqueness of the stationary law)
 An irreducible chain on a finite set $S$ has exactly one stationary distribution $\pi$. It has $\pi(k) > 0$ for each $k$, and
 $$ \pi(k) = \frac{1}{\mathbb{E}_k[T_k]} . $$ {#eq:markov-kac}

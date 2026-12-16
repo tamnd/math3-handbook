@@ -41,6 +41,9 @@ For the converse, take an event $A_n$ with $\mathbb{P}(A_n) > 0$ and its last st
 $$ \mathbb{P}(X_{n+1} = j \mid A_n) = \frac{\mathbb{P}(A_n \cap \{X_{n+1} = j\})}{\mathbb{P}(A_n)} = \frac{\mu(i_0) P(i_0, i_1) \cdots P(i_{n-1}, i) P(i, j)}{\mu(i_0) P(i_0, i_1) \cdots P(i_{n-1}, i)} = P(i, j) . $$
 :::
 
+::: lean prop:markov-path
+:::
+
 So the pair $(\mu, P)$ fixes the law of each finite piece of the path. Two Markov chains with the same $\mu$ and $P$ have the same probabilities for all events that depend on finitely many times. We write $\mathbb{P}_i$ for probabilities of the chain with the initial law that puts mass 1 on the state $i$, and $\mathbb{E}_i$ for its expectations. "The chain started at $i$" means this chain.
 
 Each pair $(\mu, P)$ has a chain. The next algorithm builds one from independent uniform numbers, and it is also the way to simulate a chain on a computer.

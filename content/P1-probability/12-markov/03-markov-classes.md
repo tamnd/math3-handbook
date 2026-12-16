@@ -20,6 +20,9 @@ The relation $\leftrightarrow$ is an [[equivalence-relation|equivalence relation
 It is reflexive, since $i \to i$. It is symmetric, since the definition of $i \leftrightarrow j$ is symmetric in $i$ and $j$. For transitivity, it is enough to show that $i \to j$ and $j \to k$ give $i \to k$. Take $m$ and $n$ with $P^m(i, j) > 0$ and $P^n(j, k) > 0$. By @eq:markov-ck, $P^{m+n}(i, k) = \sum_l P^m(i, l) P^n(l, k) \ge P^m(i, j) P^n(j, k) > 0$, because all the terms of the sum are nonnegative.
 :::
 
+::: lean prop:markov-communicate-equivalence
+:::
+
 The inequality in this proof is used again and again in this chapter: for all states $i, j, k$ and all $m, n \ge 0$,
 $$ P^{m+n}(i, k) \ge P^m(i, j) \, P^n(j, k) . $$ {#eq:markov-ck-lower}
 In words: one way to go from $i$ to $k$ in $m + n$ steps is to go through $j$ at time $m$.

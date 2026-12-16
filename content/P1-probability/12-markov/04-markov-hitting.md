@@ -37,6 +37,9 @@ The events $\{H_A \le n\}$ increase with $n$, and their union is $\{H_A < \infty
 Part 2 uses the tail formula (@prop:tail-formula) and the same first step argument. We leave it to @exr:markov-mean-time-eq.
 :::
 
+::: lean thm:first-step-analysis
+:::
+
 This method is **first step analysis**. The minimality matters when the equations have more than one solution. This happens when the chain can avoid $A$ for ever from some states.
 
 ::: example ex:markov-hitting (Hitting an absorbing state)

@@ -18,6 +18,9 @@ $$ \frac{\tau_{V_n}}{V_n} < \frac{n}{V_n} \le \frac{\tau_{V_n + 1}}{V_n + 1} \cd
 Both sides tend to $\mathbb{E}_k[T_k]$, so $\frac{V_n}{n} \to \frac{1}{\mathbb{E}_k[T_k]} = \pi(k)$ by @eq:markov-kac.
 :::
 
+::: lean thm:markov-ergodic
+:::
+
 The theorem needs irreducibility but not aperiodicity. The Ehrenfest chain spends the fraction $\frac38$ of its time in the state 1 in the long run, although the law of $X_n$ does not converge. The theorem is the law of large numbers for a dependent sequence, and it is the result that Markov wanted in 1906.
 
 The test `TestOccupationMatchesStationary` runs the weather chain for $10^6$ days. The fractions of sunny, cloudy and rainy days are $0.4562$, $0.2823$ and $0.2614$, against $0.4565$, $0.2826$ and $0.2609$. This is the reason to call $\pi$ the long run law of the weather.

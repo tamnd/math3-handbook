@@ -1,7 +1,7 @@
 ---
 title: Hội tụ về phân phối dừng
 source: content/P1-probability/12-markov/07-markov-convergence.md
-source_hash: "8c13f6e0"
+source_hash: "79237c8f"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ d_{TV}(\mu, \nu) = \mu(B^*) - \nu(B^*) = \frac12 \sum_{i \in S} |\mu(i) - \nu
 
 ::: proof
 Chứng minh được để lại cho @exr:markov-tv-formula.
+:::
+
+::: lean prop:markov-tv-formula
 :::
 
 Hàm `TV` của gói Go tính @eq:markov-tv. Trong xích thời tiết, các phân phối sau một bước từ nắng và từ mưa là $(0.7, 0.2, 0.1)$ và $(0.2, 0.3, 0.5)$. Khoảng cách của chúng là $\frac12 (0.5 + 0.1 + 0.4) = 0.5$, đạt được tại biến cố “nắng”.

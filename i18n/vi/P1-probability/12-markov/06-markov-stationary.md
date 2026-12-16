@@ -1,7 +1,7 @@
 ---
 title: Phân phối dừng
 source: content/P1-probability/12-markov/06-markov-stationary.md
-source_hash: "7385e25b"
+source_hash: "82da6bd3"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Cho xích tối giản trên một tập hữu hạn $S$, và cho $k$ là một 
 
 ::: proof
 Chứng minh được để lại cho @exr:markov-geometric-tail.
+:::
+
+::: lean lem:markov-geometric-tail
 :::
 
 ::: theorem thm:stationary-exists-unique (Sự tồn tại và tính duy nhất của phân phối dừng)

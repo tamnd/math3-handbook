@@ -22,6 +22,9 @@ $$ d_{TV}(\mu, \nu) = \mu(B^*) - \nu(B^*) = \frac12 \sum_{i \in S} |\mu(i) - \nu
 We leave the proof to @exr:markov-tv-formula.
 :::
 
+::: lean prop:markov-tv-formula
+:::
+
 The function `TV` of the Go package computes @eq:markov-tv. In the weather chain, the laws after one step from sunny and from rainy are $(0.7, 0.2, 0.1)$ and $(0.2, 0.3, 0.5)$. Their distance is $\frac12 (0.5 + 0.1 + 0.4) = 0.5$, attained by the event "sunny".
 
 ## Coupling
