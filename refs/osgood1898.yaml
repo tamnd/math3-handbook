@@ -1,0 +1,11 @@
+key: osgood1898
+type: article
+authors: [William F. Osgood]
+title: "Beweis der Existenz einer Lösung der Differentialgleichung dy/dx = f(x, y) ohne Hinzunahme der Cauchy-Lipschitz'schen Bedingung"
+journal: Monatshefte für Mathematik und Physik
+volume: 9
+year: 1898
+pages: 331-345
+doi: 10.1007/BF01707876
+open: false
+note: In German. Proves that dy/dx = f(x, y) has a solution for a continuous f without the Lipschitz condition, and gives a weaker condition on f that still makes the solution unique.

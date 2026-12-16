@@ -4530,3 +4530,79 @@
   home: N4/02-linear-systems/07-lsys-laplace
   prerequisites: [improper-integral, differential-equation]
   mathlib: none
+# N4 Ordinary Differential Equations, Chapter 3
+- id: locally-lipschitz
+  term:
+    en: locally Lipschitz
+    vi: Lipschitz địa phương
+  home: N4/03-existence-uniqueness/01-exu-ivp
+  prerequisites: [lipschitz-condition, open-set]
+  mathlib: LipschitzOnWith
+- id: maximal-solution
+  term:
+    en: maximal solution
+    vi: nghiệm cực đại
+  forms:
+    en: [maximal solutions]
+  home: N4/03-existence-uniqueness/03-exu-maximal
+  prerequisites: [initial-value-problem, locally-lipschitz]
+  mathlib: none
+- id: maximal-interval
+  term:
+    en: maximal interval
+    vi: khoảng cực đại
+  forms:
+    en: [maximal intervals]
+  home: N4/03-existence-uniqueness/03-exu-maximal
+  prerequisites: [maximal-solution]
+  mathlib: none
+- id: finite-time-blow-up
+  term:
+    en: finite-time blow-up
+    vi: bùng nổ trong thời gian hữu hạn
+  home: N4/03-existence-uniqueness/04-exu-blowup
+  prerequisites: [maximal-solution, compact-set]
+  mathlib: none
+- id: osgood-condition
+  term:
+    en: Osgood condition
+    vi: điều kiện Osgood
+  home: N4/03-existence-uniqueness/05-exu-peano
+  prerequisites: [lipschitz-condition, improper-integral]
+  mathlib: none
+- id: ode-flow
+  term:
+    en: flow
+    vi: dòng
+  forms:
+    en: [flows]
+  home: N4/03-existence-uniqueness/06-exu-flow
+  prerequisites: [maximal-solution, vector-field]
+  mathlib: Flow
+- id: ode-orbit
+  term:
+    en: orbit
+    vi: quỹ đạo
+  forms:
+    en: [orbits]
+  home: N4/03-existence-uniqueness/06-exu-flow
+  prerequisites: [ode-flow]
+  mathlib: Flow.orbit
+- id: invariant-set
+  term:
+    en: invariant set
+    vi: tập bất biến
+  forms:
+    en: [invariant sets]
+  home: N4/03-existence-uniqueness/06-exu-flow
+  prerequisites: [ode-flow, ode-orbit]
+  mathlib: IsInvariant
+- id: first-integral
+  term:
+    en: first integral
+    vi: tích phân đầu
+  forms:
+    en: [first integrals]
+  home: N4/03-existence-uniqueness/07-exu-time-change
+  prerequisites: [ode-flow, gradient]
+  mathlib: none

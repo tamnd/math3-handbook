@@ -10,7 +10,7 @@ Two masses coupled by a weak spring, with $x_1'' = -x_1 + 0.1(x_2 - x_1)$ and $x
 
 This chapter solves all linear systems $\mathbf{x}' = A\mathbf{x} + \mathbf{b}(t)$ with a constant matrix $A$. A1 and A2 gave the tools: the exponential $e^{tA}$, the eigenvalues, and the Jordan form. Here they become a theory of differential equations. The exponential solves the system without a forcing term, and an integral against $e^{(t - s)A}$ adds the forcing. In the plane, the trace and the determinant of $A$ fix the picture of all solutions. An equation of order $n$ with constant coefficients is a system in disguise, so its solutions are sums of terms $t^k e^{\lambda t}$, and a periodic force near a natural frequency gives resonance. The Laplace transform turns the same problems into algebra.
 
-The linear systems are also the first step for the nonlinear ones. Near an equilibrium a nonlinear system looks like its linear part, and Chapter 10 shows when the pictures of this chapter describe it.
+The linear systems are also the first step for the nonlinear ones. Near an equilibrium a nonlinear system looks like its linear part, and Chapter 9 shows when the pictures of this chapter describe it.
 
 ## Goals
 
