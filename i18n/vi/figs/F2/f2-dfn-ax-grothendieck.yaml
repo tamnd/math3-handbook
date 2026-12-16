@@ -1,0 +1,8 @@
+# The labels of figs/F2/f2-dfn-ax-grothendieck.py in Vietnamese.
+'$\text{finite field}$': '$\text{trường hữu hạn}$'
+'union': 'hợp'
+'$\text{closure of } \mathbb{F}_p$': '$\text{bao đóng của } \mathbb{F}_p$'
+'completeness': 'tính đầy đủ'
+'$\text{each prime } p$': '$\text{mỗi số nguyên tố } p$'
+'compactness': 'tính compact'
+'$\text{characteristic } 0$': '$\text{đặc số } 0$'

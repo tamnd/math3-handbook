@@ -1,0 +1,9 @@
+title: "Tập định nghĩa được, lý thuyết và phép diễn giải"
+budget: 34
+concepts: [definable-set, deductively-closed-theory, axiomatizable-class, complete-theory, theory-of-structure, categorical-theory, dense-linear-order, back-and-forth, ehrenfeucht-fraisse-game, quantifier-rank, quantifier-elimination, first-order-interpretation]
+figures: [f2-dfn-opening, f2-dfn-definable-sets, f2-dfn-automorphism, f2-dfn-theory-models, f2-dfn-back-and-forth, f2-dfn-ef-game, f2-dfn-qe-step, f2-dfn-intervals, f2-dfn-interpretation, f2-dfn-ax-grothendieck]
+sources: [cantor1895, langford1926, presburger1929, tarski1951, vaught1954, ehrenfeucht1961, ax1969, ebbinghaus2021, enderton2001, vandalen2013]
+source: content/F2-logic/09-definability-theories/chapter.yaml
+source_hash: "b8456475"
+translator: agent
+reviewed_by: ""
