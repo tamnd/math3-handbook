@@ -2271,3 +2271,113 @@
     en: [Löwenheim-Skolem theorems]
   home: F2/08-compactness-lowenheim-skolem/05-lsk-downward
   prerequisites: [skolem-function, tarski-vaught-test, countable-set, cardinality, compactness-theorem]
+# F3 Chapter 1 The paradoxes and the axioms of ZFC
+- id: russell-paradox
+  term:
+    en: Russell's paradox
+    vi: nghịch lý Russell
+  home: F3/01-paradoxes-axioms/01-zfc-russell
+  prerequisites: [set, element]
+- id: class-of-sets
+  term:
+    en: class
+    vi: lớp
+  forms:
+    en: [classes]
+  home: F3/01-paradoxes-axioms/02-zfc-language
+  prerequisites: [set, predicate]
+  mathlib: ZFClass
+- id: proper-class
+  term:
+    en: proper class
+    vi: lớp thực sự
+  forms:
+    en: [proper classes]
+  home: F3/01-paradoxes-axioms/02-zfc-language
+  prerequisites: [class-of-sets]
+- id: axiom-of-extensionality
+  term:
+    en: axiom of extensionality
+    vi: tiên đề mở rộng
+  home: F3/01-paradoxes-axioms/03-zfc-separation
+  prerequisites: [set, element]
+  mathlib: ZFSet.ext
+- id: axiom-schema-of-separation
+  term:
+    en: axiom schema of separation
+    vi: sơ đồ tiên đề tách
+  home: F3/01-paradoxes-axioms/03-zfc-separation
+  prerequisites: [set, class-of-sets]
+  mathlib: ZFSet.sep
+- id: axiom-of-pairing
+  term:
+    en: axiom of pairing
+    vi: tiên đề cặp
+  home: F3/01-paradoxes-axioms/04-zfc-pairing-union
+  prerequisites: [set, element]
+  mathlib: ZFSet.mem_pair
+- id: axiom-of-union
+  term:
+    en: axiom of union
+    vi: tiên đề hợp
+  home: F3/01-paradoxes-axioms/04-zfc-pairing-union
+  prerequisites: [set, union]
+  mathlib: ZFSet.mem_sUnion
+- id: axiom-of-power-set
+  term:
+    en: axiom of power set
+    vi: tiên đề tập lũy thừa
+  home: F3/01-paradoxes-axioms/04-zfc-pairing-union
+  prerequisites: [power-set]
+  mathlib: ZFSet.mem_powerset
+- id: inductive-set
+  term:
+    en: inductive set
+    vi: tập quy nạp
+  forms:
+    en: [inductive sets]
+  home: F3/01-paradoxes-axioms/05-zfc-infinity-replacement
+  prerequisites: [set, empty-set, union]
+- id: axiom-of-infinity
+  term:
+    en: axiom of infinity
+    vi: tiên đề vô hạn
+  home: F3/01-paradoxes-axioms/05-zfc-infinity-replacement
+  prerequisites: [inductive-set]
+  mathlib: ZFSet.omega
+- id: axiom-schema-of-replacement
+  term:
+    en: axiom schema of replacement
+    vi: sơ đồ tiên đề thay thế
+  home: F3/01-paradoxes-axioms/05-zfc-infinity-replacement
+  prerequisites: [class-of-sets, function]
+  mathlib: ZFSet.image
+- id: axiom-of-foundation
+  term:
+    en: axiom of foundation
+    vi: tiên đề chính quy
+  home: F3/01-paradoxes-axioms/06-zfc-foundation-choice
+  prerequisites: [set, element, empty-set]
+  mathlib: ZFSet.regularity
+- id: axiom-of-choice
+  term:
+    en: axiom of choice
+    vi: tiên đề chọn
+  home: F3/01-paradoxes-axioms/06-zfc-foundation-choice
+  prerequisites: [function, empty-set]
+  mathlib: Classical.choice
+- id: zfc
+  term:
+    en: ZFC
+    vi: ZFC
+  home: F3/01-paradoxes-axioms/06-zfc-foundation-choice
+  prerequisites: [axiom-of-extensionality, axiom-schema-of-separation, axiom-of-pairing, axiom-of-union, axiom-of-power-set, axiom-of-infinity, axiom-schema-of-replacement, axiom-of-foundation, axiom-of-choice]
+  mathlib: ZFSet
+- id: hereditarily-finite-set
+  term:
+    en: hereditarily finite set
+    vi: tập hữu hạn di truyền
+  forms:
+    en: [hereditarily finite sets]
+  home: F3/01-paradoxes-axioms/07-zfc-hereditarily-finite
+  prerequisites: [finite-set, power-set]

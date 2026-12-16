@@ -1,0 +1,11 @@
+key: ackermann1937
+type: article
+authors: [Wilhelm Ackermann]
+title: Die Widerspruchsfreiheit der allgemeinen Mengenlehre
+journal: Mathematische Annalen
+volume: 114
+year: 1937
+pages: 305-315
+doi: 10.1007/BF01594179
+open: false
+note: In German. Codes the hereditarily finite sets by natural numbers, with the members of a set given by the 1-bits of its code.

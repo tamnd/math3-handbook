@@ -1,0 +1,11 @@
+key: fraenkel1922
+type: article
+authors: [Abraham Fraenkel]
+title: Zu den Grundlagen der Cantor-Zermeloschen Mengenlehre
+journal: Mathematische Annalen
+volume: 86
+year: 1922
+pages: 230-237
+doi: 10.1007/BF01457986
+open: false
+note: In German. Points out that Zermelo's axioms of 1908 do not give the set of the sets ω, P(ω), P(P(ω)) and so on, and proposes the axiom of replacement.

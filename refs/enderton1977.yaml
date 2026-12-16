@@ -1,0 +1,9 @@
+key: enderton1977
+type: book
+authors: [Herbert B. Enderton]
+title: Elements of Set Theory
+publisher: Academic Press
+year: 1977
+isbn: 978-0-12-238440-0
+open: false
+note: An undergraduate text that builds the number systems, ordinals and cardinals from the axioms of ZFC, at the level of this book.

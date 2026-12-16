@@ -728,6 +728,8 @@ symbols:
     local:
       - meaning: the exponent of matrix multiplication
         scope: A2/11-tensor-products
+      - meaning: the least inductive set, the set of the natural numbers of ZF and the least infinite ordinal
+        scope: F3
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -1177,6 +1179,8 @@ symbols:
     local:
       - scope: D1
         meaning: the Stirling number of the second kind, the number of partitions of an n-set into k blocks, as S(n, k)
+      - meaning: the successor x \cup \{x\} of a set x, as S(x)
+        scope: F3
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -1460,6 +1464,9 @@ symbols:
     meaning: the number of permutations of [n] with k cycles, as c(n, k)
     concept: stirling-first-kind
     volume: D1
+    local:
+      - meaning: the Ackermann code of a hereditarily finite set, as c(x)
+        scope: F3/01-paradoxes-axioms
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -1700,6 +1707,8 @@ symbols:
         scope: N3
       - meaning: the distance from a point P to a line, the least distance from P to a point of the line
         scope: D11
+      - meaning: the set with Ackermann code n, as d(n)
+        scope: F3/01-paradoxes-axioms
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -2687,3 +2696,20 @@ symbols:
     meaning: the arccosine of y, the angle in [0, pi] whose cosine is y
     concept: arccosine
     volume: S19
+  # F3 Set Theory, Chapter 1
+  - latex: '\bigcup .'
+    meaning: the union of a set of sets, the set of the elements of its elements
+    concept: axiom-of-union
+    volume: F3
+  - latex: '\bigcap .'
+    meaning: the intersection of a nonempty set of sets
+    concept: intersection
+    volume: F3
+  - latex: '.[.]'
+    meaning: the image F[A] of a set A under a class function F
+    concept: axiom-schema-of-replacement
+    volume: F3
+  - latex: '\mathrm{HF}'
+    meaning: the class of the hereditarily finite sets
+    concept: hereditarily-finite-set
+    volume: F3

@@ -1,0 +1,5 @@
+title: The paradoxes and the axioms of ZFC
+budget: 30
+concepts: [russell-paradox, class-of-sets, proper-class, axiom-of-extensionality, axiom-schema-of-separation, axiom-of-pairing, axiom-of-union, axiom-of-power-set, inductive-set, axiom-of-infinity, axiom-schema-of-replacement, axiom-of-foundation, axiom-of-choice, zfc, hereditarily-finite-set]
+figures: [f3-zfc-opening, f3-zfc-russell, f3-zfc-separation, f3-zfc-pairing-union, f3-zfc-replacement, f3-zfc-foundation, f3-zfc-hf-trees, f3-zfc-axiom-map]
+sources: [vanheijenoort1967, zermelo1904, zermelo1908, fraenkel1922, kanamori2012, mirimanoff1917, zermelo1930, ackermann1937, russell1908, kunen2011, enderton1977, halmos1960]
