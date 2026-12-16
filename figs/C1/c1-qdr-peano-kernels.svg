@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.58pt" height="133.5pt" viewBox="0 0 377.58 133.5">
-<!-- figure c1-qdr-peano-kernels from figs/C1/c1-qdr-peano-kernels.py, function kernels; no label -->
-<metadata id="m3-figure">{"name": "c1-qdr-peano-kernels", "source": "figs/C1/c1-qdr-peano-kernels.py", "function": "kernels", "labels": [], "sha256": "a93e35429a1a46a9739e2f38561743bb1df9b03ce0e7794f940c46d0e5724015", "alt": "Two panels. (a) Over t from 0 to 1, the trapezoidal kernel is a parabola below the axis, zero at both ends and lowest, -1/8, at t = 1/2. (b) Over t from -1 to 1, the Simpson kernel is a bell shape below the axis, zero at both ends and lowest, -1/72, at t = 0. Both kernels keep one sign."}</metadata>
+<!-- figure c1-qdr-peano-kernels from figs/C1/c1-qdr-peano-kernels.py, function kernels; fig:qdr-peano-kernels -->
+<metadata id="m3-figure">{"name": "c1-qdr-peano-kernels", "source": "figs/C1/c1-qdr-peano-kernels.py", "function": "kernels", "labels": ["fig:qdr-peano-kernels"], "sha256": "a93e35429a1a46a9739e2f38561743bb1df9b03ce0e7794f940c46d0e5724015", "alt": "Two panels. (a) Over t from 0 to 1, the trapezoidal kernel is a parabola below the axis, zero at both ends and lowest, -1/8, at t = 1/2. (b) Over t from -1 to 1, the Simpson kernel is a bell shape below the axis, zero at both ends and lowest, -1/72, at t = 0. Both kernels keep one sign."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

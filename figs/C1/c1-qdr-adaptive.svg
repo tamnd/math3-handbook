@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.03pt" height="139.75pt" viewBox="0 0 377.03 139.75">
-<!-- figure c1-qdr-adaptive from figs/C1/c1-qdr-adaptive.py, function adaptive; no label -->
-<metadata id="m3-figure">{"name": "c1-qdr-adaptive", "source": "figs/C1/c1-qdr-adaptive.py", "function": "adaptive", "labels": [], "sha256": "2c8c983d5d40f519f828e3fee3bd0913d088a612b7d41486b4a13d1b521b27d8", "alt": "Above, the graph of log10 f over [0, 1]: a sharp peak at x = 0.3 reaching 10^4, and low values near 1 elsewhere. Below, the 84 intervals of adaptive Simpson as short vertical ticks on a line: they are packed tightly around 0.3 and far apart elsewhere, the longest a quarter of the interval."}</metadata>
+<!-- figure c1-qdr-adaptive from figs/C1/c1-qdr-adaptive.py, function adaptive; fig:qdr-adaptive -->
+<metadata id="m3-figure">{"name": "c1-qdr-adaptive", "source": "figs/C1/c1-qdr-adaptive.py", "function": "adaptive", "labels": ["fig:qdr-adaptive"], "sha256": "2c8c983d5d40f519f828e3fee3bd0913d088a612b7d41486b4a13d1b521b27d8", "alt": "Above, the graph of log10 f over [0, 1]: a sharp peak at x = 0.3 reaching 10^4, and low values near 1 elsewhere. Below, the 84 intervals of adaptive Simpson as short vertical ticks on a line: they are packed tightly around 0.3 and far apart elsewhere, the longest a quarter of the interval."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

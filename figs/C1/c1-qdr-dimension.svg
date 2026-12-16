@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.43pt" height="142.12pt" viewBox="0 0 378.43 142.12">
-<!-- figure c1-qdr-dimension from figs/C1/c1-qdr-dimension.py, function dimension; no label -->
-<metadata id="m3-figure">{"name": "c1-qdr-dimension", "source": "figs/C1/c1-qdr-dimension.py", "function": "dimension", "labels": [], "sha256": "1dae100f3af4db35d5079eb16555482421cf6f70f0b18d38563c20483db4c0cb", "alt": "A plot of the number of nodes against the dimension d from 1 to 10, the number on a scale of powers of ten. Three straight lines of dots rise from 3, 5 and 10 at d = 1 to 3^10, 5^10 and 10^10 at d = 10. A dashed horizontal line at 10^9 marks a billion values; the line for m = 10 crosses it at d = 9."}</metadata>
+<!-- figure c1-qdr-dimension from figs/C1/c1-qdr-dimension.py, function dimension; fig:qdr-dimension -->
+<metadata id="m3-figure">{"name": "c1-qdr-dimension", "source": "figs/C1/c1-qdr-dimension.py", "function": "dimension", "labels": ["fig:qdr-dimension"], "sha256": "1dae100f3af4db35d5079eb16555482421cf6f70f0b18d38563c20483db4c0cb", "alt": "A plot of the number of nodes against the dimension d from 1 to 10, the number on a scale of powers of ten. Three straight lines of dots rise from 3, 5 and 10 at d = 1 to 3^10, 5^10 and 10^10 at d = 10. A dashed horizontal line at 10^9 marks a billion values; the line for m = 10 crosses it at d = 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.78pt" height="143.33pt" viewBox="0 0 374.78 143.33">
-<!-- figure c1-qdr-singular from figs/C1/c1-qdr-singular.py, function singular; no label -->
-<metadata id="m3-figure">{"name": "c1-qdr-singular", "source": "figs/C1/c1-qdr-singular.py", "function": "singular", "labels": [], "sha256": "c076510274f76cd5af787cd8244f1f6e684109d5bca964fa4ac57cbffd2266af", "alt": "A plot of the error against the number of nodes n from 2 to 128, both on scales of powers of ten. The black dots for x^(-1/2) cos x fall along a straight line of slope -1, from 0.35 to about 0.007. The accent dots after the change of variable fall steeply to 10^-14 at n = 8 and stay at the rounding level."}</metadata>
+<!-- figure c1-qdr-singular from figs/C1/c1-qdr-singular.py, function singular; fig:qdr-singular -->
+<metadata id="m3-figure">{"name": "c1-qdr-singular", "source": "figs/C1/c1-qdr-singular.py", "function": "singular", "labels": ["fig:qdr-singular"], "sha256": "c076510274f76cd5af787cd8244f1f6e684109d5bca964fa4ac57cbffd2266af", "alt": "A plot of the error against the number of nodes n from 2 to 128, both on scales of powers of ten. The black dots for x^(-1/2) cos x fall along a straight line of slope -1, from 0.35 to about 0.007. The accent dots after the change of variable fall steeply to 10^-14 at n = 8 and stay at the rounding level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

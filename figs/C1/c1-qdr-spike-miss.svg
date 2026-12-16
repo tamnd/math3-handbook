@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.77pt" height="122.01pt" viewBox="0 0 300.77 122.01">
-<!-- figure c1-qdr-spike-miss from figs/C1/c1-qdr-spike-miss.py, function spike; no label -->
-<metadata id="m3-figure">{"name": "c1-qdr-spike-miss", "source": "figs/C1/c1-qdr-spike-miss.py", "function": "spike", "labels": [], "sha256": "2f891786e5acdf0a2a842ce37c5d733457e21d4ae56f1b71f6e929ed4191daf5", "alt": "The graph of f over [0, 1]: zero everywhere except a narrow spike of height 1 at x = 0.3. Five accent dots on the x axis at 0, 1/4, 1/2, 3/4 and 1 mark the points where the program looks; none of them is near the spike."}</metadata>
+<!-- figure c1-qdr-spike-miss from figs/C1/c1-qdr-spike-miss.py, function spike; fig:qdr-spike-miss -->
+<metadata id="m3-figure">{"name": "c1-qdr-spike-miss", "source": "figs/C1/c1-qdr-spike-miss.py", "function": "spike", "labels": ["fig:qdr-spike-miss"], "sha256": "2f891786e5acdf0a2a842ce37c5d733457e21d4ae56f1b71f6e929ed4191daf5", "alt": "The graph of f over [0, 1]: zero everywhere except a narrow spike of height 1 at x = 0.3. Five accent dots on the x axis at 0, 1/4, 1/2, 3/4 and 1 mark the points where the program looks; none of them is near the spike."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
