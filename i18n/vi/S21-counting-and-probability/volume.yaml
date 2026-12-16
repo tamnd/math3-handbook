@@ -1,0 +1,27 @@
+code: S21
+title: Đếm và xác suất
+description: >-
+  Có bao nhiêu mật khẩu gồm tám ký tự? Có bao nhiêu cách xếp chỗ cho mười người khách? Một kết quả xét nghiệm dương tính cho bạn biết điều gì? Phép đếm trả lời những câu hỏi đầu, còn xác suất trả lời câu hỏi cuối.
+slug: counting-and-probability
+level: high
+grades: [11, 12]
+budget: 320
+prerequisites: [S20]
+lean_lib: S21
+chapters:
+  - 01-multiplication-principle
+  - 02-lining-up
+  - 03-choosing-subsets
+  - 04-pascals-triangle
+  - 05-binomial-expansion
+  - 06-complements-inclusion-exclusion
+  - 07-equally-likely
+  - 08-given-information
+  - 09-independent-events
+  - 10-bayes-rule
+  - 11-numbers-from-chance
+  - 12-binomial-distribution
+source: content/S21-counting-and-probability/volume.yaml
+source_hash: "0c931326"
+translator: agent
+reviewed_by: ""
