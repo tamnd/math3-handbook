@@ -1,0 +1,5 @@
+title: "Sums of squares and cubes"
+budget: 20
+concepts: [square-pyramidal-number, tetrahedral-number]
+figures: [s20-sqc-opening, s20-sqc-ratio, s20-sqc-differences, s20-sqc-layers, s20-sqc-triangles, s20-sqc-cannonball, s20-sqc-cube-shell, s20-sqc-volume, s20-sqc-nicomachus, s20-sqc-times-table, s20-sqc-gnomon-square, s20-sqc-tetra, s20-sqc-split-layers]
+sources: [heath1897, heath1921v1, clark1930, oconnor2000b, pletser2014, anglin1990, graham1994, gelfand1993, rusczyk2008, mathlib2026]

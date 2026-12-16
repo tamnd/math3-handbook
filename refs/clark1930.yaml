@@ -1,0 +1,9 @@
+key: clark1930
+type: book
+authors: [Walter Eugene Clark]
+title: "The Aryabhatiya of Aryabhata: An Ancient Indian Work on Mathematics and Astronomy"
+publisher: University of Chicago Press
+year: 1930
+url: https://archive.org/details/The_Aryabhatiya_of_Aryabhata_Clark_1930
+open: true
+note: An English translation with notes. Stanza 21 of the chapter on mathematics (page 37) gives n(n+1)(n+2)/6 for a pile of balls with a triangular base. Stanza 22 (pages 37 and 38) gives the sum of the squares as n(n+1)(2n+1)/6 and the sum of the cubes as the square of the sum. Page 55 takes 499 AD as the date of the work.

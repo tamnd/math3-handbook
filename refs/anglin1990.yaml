@@ -1,0 +1,12 @@
+key: anglin1990
+type: article
+authors: [W. S. Anglin]
+title: The square pyramid puzzle
+journal: The American Mathematical Monthly
+volume: 97
+number: 2
+year: 1990
+pages: 120-124
+doi: 10.1080/00029890.1990.11995558
+open: false
+note: A later proof that 1^2 + 2^2 + ... + n^2 is a square only for n = 1 and n = 24, where the sum is 4900 = 70^2.
