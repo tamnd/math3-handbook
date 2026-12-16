@@ -1,0 +1,11 @@
+# The labels of figs/S16/s16-ara-basics.py in Vietnamese.
+'(a)~area $3$': '(a)~diện tích $3$'
+'(b)~side $\sqrt{3}$': '(b)~cạnh $\sqrt{3}$'
+'(a)~$D''$ between $A$ and $B$': '(a)~$D''$ nằm giữa $A$ và $B$'
+'(b)~$D''$ beyond $B$': '(b)~$B$ nằm giữa $A$ và $D''$'
+'(a)~6 unit squares': '(a)~6 hình vuông đơn vị'
+'(a)~five triangles': '(a)~năm tam giác'
+'(b)~four triangles': '(b)~bốn tam giác'
+'(a)~equal areas': '(a)~diện tích bằng nhau'
+'(a)~half of $ABDC$': '(a)~một nửa của $ABDC$'
+'(b)~the height outside': '(b)~chiều cao ở ngoài'
