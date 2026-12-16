@@ -1,0 +1,15 @@
+---
+title: Tóm tắt
+source: content/N3-real-analysis/10-arzela-ascoli/summary.md
+source_hash: "82f78e21"
+translator: agent
+reviewed_by: ""
+---
+
+- Một họ hàm là đồng liên tục tại một điểm khi, với một $\varepsilon$ cho trước, một $\delta$ dùng được cho mọi hàm của họ (@def:asc-equicontinuous-at, @def:asc-equicontinuous). Họ là đồng liên tục đều khi một $\delta$ dùng được cho mọi điểm nữa (@def:asc-uniformly-equicontinuous). Một họ có chung một hằng số Lipschitz thì đồng liên tục đều (@prop:asc-lipschitz-family). Trên một không gian compact, tính đồng liên tục là đều (@thm:asc-uniform-equicontinuity). Các lũy thừa $x^n$ trên $[0, 1]$ đồng liên tục tại mọi điểm trừ $1$ (@ex:asc-equicontinuous).
+- Một họ bị chặn từng điểm không nhất thiết bị chặn đều (@def:asc-pointwise-bounded, @ex:asc-pointwise-not-uniform). Trên một không gian compact, một họ đồng liên tục bị chặn tại mỗi điểm thì bị chặn đều (@prop:asc-uniform-bound). Giới hạn từng điểm giữ nguyên tính đồng liên tục và các cận từng điểm (@lem:asc-closure).
+- Một tập là compact tương đối khi bao đóng của nó compact (@def:asc-relatively-compact). Trong một không gian đầy đủ, điều này có nghĩa là hoàn toàn bị chặn (@prop:asc-relatively-compact). Lập luận đường chéo làm cho một dãy con hội tụ trên một tập đếm được (@prop:asc-diagonal), và tính đồng liên tục lan sự hội tụ từ một tập trù mật thành hội tụ đều (@lem:asc-dense-convergence).
+- Định lý Arzelà-Ascoli: với một không gian mêtric compact $K$, một tập của $C(K)$ là compact tương đối đúng khi nó bị chặn và đồng liên tục, và compact đúng khi nó còn đóng nữa (@thm:asc-arzela-ascoli). Các tập hàm có chung một hằng số Lipschitz và một cận là compact tương đối, còn hình cầu đơn vị của $C[0, 1]$ thì không (@ex:asc-compact-sets).
+- Các đa giác Euler cho $y' = f(t, y)$ với $f$ liên tục nằm trong một hình chữ nhật và có độ dốc nhiều nhất là $M$ (@lem:asc-euler-polygons). Một dãy con hội tụ tới một nghiệm, đó là định lý tồn tại Peano (@thm:asc-peano). Nếu nghiệm duy nhất thì mọi đa giác đều hội tụ tới nó (@cor:asc-euler-convergence). Bài toán $y' = \sqrt{|y|}$, $y(0) = 0$ có vô số nghiệm (@ex:asc-sqrt-solutions). Chương trình chia đôi bước và kiểm tra hình hộp cùng cận của các độ dốc (@alg:asc-euler-polygon).
+- Một ánh xạ tuyến tính là một toán tử compact khi nó biến hình cầu đơn vị thành một tập compact tương đối (@def:asc-compact-operator). Các toán tử hạng hữu hạn và các ánh xạ chéo với trọng số tiến tới $0$ là compact, còn ánh xạ đồng nhất của một không gian vô hạn chiều thì không (@ex:asc-compact-operators). Các toán tử tích phân với nhân liên tục là compact trên $C[a, b]$ (@thm:asc-integral-operator), và giới hạn theo chuẩn của các toán tử compact là compact (@prop:asc-compact-limit).
+- Một tập của $c_0$ là compact tương đối đúng khi nó bị chặn và có phần đuôi nhỏ đều (@prop:asc-c0-compact). Độ dài là nửa liên tục dưới đối với sự hội tụ đều (@lem:asc-length-lsc), vì thế trong số các đường cong trong một tập compact có chung một hằng số Lipschitz có một đường ngắn nhất (@thm:asc-shortest-curve), dù nó không nhất thiết duy nhất (@ex:asc-shortest-curve).
