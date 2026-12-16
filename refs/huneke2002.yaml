@@ -1,0 +1,11 @@
+key: huneke2002
+type: article
+authors: [Craig Huneke]
+title: "The friendship theorem"
+journal: The American Mathematical Monthly
+volume: 109
+number: 2
+year: 2002
+pages: 192-194
+open: false
+note: Two short proofs of the friendship theorem. The first counts the closed walks of prime length p and works modulo p; the second mixes this count with linear algebra.

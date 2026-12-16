@@ -1,0 +1,12 @@
+key: hoffmansingleton1960
+type: article
+authors: [A. J. Hoffman, R. R. Singleton]
+title: "On Moore graphs with diameters 2 and 3"
+journal: IBM Journal of Research and Development
+volume: 4
+number: 5
+year: 1960
+pages: 497-504
+doi: 10.1147/rd.45.0497
+open: false
+note: Shows that a Moore graph of diameter 2 has degree 2, 3, 7 or 57, that the graphs of degree 3 and 7 are unique, and that there is no Moore graph of diameter 3 other than the 7-cycle.

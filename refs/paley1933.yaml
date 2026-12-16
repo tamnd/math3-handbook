@@ -1,0 +1,11 @@
+key: paley1933
+type: article
+authors: [R. E. A. C. Paley]
+title: "On orthogonal matrices"
+journal: Journal of Mathematics and Physics
+volume: 12
+year: 1933
+pages: 311-320
+doi: 10.1002/sapm1933121311
+open: false
+note: Builds Hadamard matrices from the squares in a finite field. The Paley graphs come from the same construction.

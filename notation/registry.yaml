@@ -1692,6 +1692,8 @@ symbols:
     local:
       - meaning: the chromatic polynomial P(G, k) of the graph G, the number of proper colorings of G with k colors
         scope: D3
+      - scope: D3/11-strongly-regular
+        meaning: the Paley graph P(p) of a prime p with p = 1 (mod 4)
       - meaning: the probability of the event A; with a bar, as P(A \mid B), the conditional probability of A given B
         scope: S21
   - latex: 'P^n(.)'
@@ -2263,6 +2265,8 @@ symbols:
         meaning: the number of domino tilings of the board of m rows and n columns
       - scope: D3/10-graphs-and-matrices
         meaning: the Tutte matrix of a graph G, with the variable x_ij at (i, j) and -x_ij at (j, i) for each edge ij
+      - scope: D3/11-strongly-regular
+        meaning: the triangular graph T(m), the line graph of the complete graph K_m
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)

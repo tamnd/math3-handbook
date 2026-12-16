@@ -2689,3 +2689,83 @@
     vi: [các vectơ Fiedler]
   home: D3/10-graphs-and-matrices/07-gmx-algebraic-connectivity
   prerequisites: [algebraic-connectivity, eigenvector]
+# D3 Chapter 11 Strongly regular graphs and the friendship theorem
+- id: strongly-regular-graph
+  term:
+    en: strongly regular graph
+    vi: đồ thị chính quy mạnh
+  forms:
+    en: [strongly regular graphs, strongly regular]
+    vi: [chính quy mạnh]
+  home: D3/11-strongly-regular/01-srg-definition
+  prerequisites: [regular-graph, adjacent-vertices]
+  mathlib: SimpleGraph.IsSRGWith
+- id: rook-graph
+  term:
+    en: rook's graph
+    vi: đồ thị quân xe
+  forms:
+    en: [rook's graphs]
+    vi: [các đồ thị quân xe]
+  home: D3/11-strongly-regular/01-srg-definition
+  prerequisites: [strongly-regular-graph]
+- id: triangular-graph
+  term:
+    en: triangular graph
+    vi: đồ thị tam giác
+  forms:
+    en: [triangular graphs]
+    vi: [các đồ thị tam giác]
+  home: D3/11-strongly-regular/01-srg-definition
+  prerequisites: [graph-line-graph, complete-graph]
+- id: conference-graph
+  term:
+    en: conference graph
+    vi: đồ thị hội nghị
+  forms:
+    en: [conference graphs]
+    vi: [các đồ thị hội nghị]
+  home: D3/11-strongly-regular/03-srg-integrality
+  prerequisites: [strongly-regular-graph]
+- id: paley-graph
+  term:
+    en: Paley graph
+    vi: đồ thị Paley
+  forms:
+    en: [Paley graphs]
+    vi: [các đồ thị Paley]
+  home: D3/11-strongly-regular/04-srg-paley
+  prerequisites: [congruence, prime, strongly-regular-graph]
+- id: moore-graph
+  term:
+    en: Moore graph
+    vi: đồ thị Moore
+  forms:
+    en: [Moore graphs]
+    vi: [các đồ thị Moore]
+  home: D3/11-strongly-regular/05-srg-moore
+  prerequisites: [girth, graph-distance]
+- id: hoffman-singleton-graph
+  term:
+    en: Hoffman-Singleton graph
+    vi: đồ thị Hoffman-Singleton
+  home: D3/11-strongly-regular/05-srg-moore
+  prerequisites: [moore-graph]
+- id: windmill-graph
+  term:
+    en: windmill graph
+    vi: đồ thị cối xay gió
+  forms:
+    en: [windmill graphs, windmill, windmills]
+    vi: [cối xay gió]
+  home: D3/11-strongly-regular/06-srg-friendship
+  prerequisites: [complete-graph]
+- id: friendship-graph
+  term:
+    en: friendship graph
+    vi: đồ thị tình bạn
+  forms:
+    en: [friendship graphs]
+    vi: [các đồ thị tình bạn]
+  home: D3/11-strongly-regular/06-srg-friendship
+  prerequisites: [adjacent-vertices]

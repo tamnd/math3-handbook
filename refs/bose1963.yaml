@@ -1,0 +1,12 @@
+key: bose1963
+type: article
+authors: [R. C. Bose]
+title: "Strongly regular graphs, partial geometries and partially balanced designs"
+journal: Pacific Journal of Mathematics
+volume: 13
+number: 2
+year: 1963
+pages: 389-419
+doi: 10.2140/pjm.1963.13.389
+open: true
+note: Introduces the name strongly regular graph and the parameters, and builds strongly regular graphs from partial geometries.

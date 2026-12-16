@@ -1,0 +1,5 @@
+title: Strongly regular graphs and the friendship theorem
+budget: 26
+concepts: [strongly-regular-graph, rook-graph, triangular-graph, conference-graph, paley-graph, moore-graph, hoffman-singleton-graph, windmill-graph, friendship-graph]
+figures: [d3-srg-opening, d3-srg-examples, d3-srg-double-count, d3-srg-paley, d3-srg-moore-tree, d3-srg-hoffman-singleton, d3-srg-windmill, d3-srg-friendship-proof]
+sources: [erdos1966, bose1963, paley1933, hoffmansingleton1960, huneke2002, brouwer2012, godsil2001, aigner2018]
