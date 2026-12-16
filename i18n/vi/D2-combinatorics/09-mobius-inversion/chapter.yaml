@@ -1,0 +1,9 @@
+title: Tập sắp thứ tự, đại số liên thuộc và nghịch đảo Möbius
+budget: 30
+concepts: [poset-chain, antichain, poset-interval, locally-finite-poset, graded-poset, lattice-order, boolean-lattice, divisor-lattice, partition-lattice, incidence-algebra, zeta-function-poset, mobius-function-poset, mobius-inversion-poset, primitive-necklace, lyndon-word]
+figures: [d2-mob-opening, d2-mob-chains, d2-mob-boolean, d2-mob-divisor, d2-mob-subspace, d2-mob-incidence-matrix, d2-mob-recursion, d2-mob-product, d2-mob-hall-chains, d2-mob-lyndon]
+sources: [mobius1832, weisner1935, hall1936, rota1964, crapo1966, lyndon1954, chen1958, duval1983, stanley2012, lidl1997, flajolet2009]
+source: content/D2-combinatorics/09-mobius-inversion/chapter.yaml
+source_hash: "3d6a9148"
+translator: agent
+reviewed_by: ""
