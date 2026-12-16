@@ -2,7 +2,7 @@
 title: Statistics and their laws
 ---
 
-Lan weighs 16 bags of rice from a large delivery and computes the mean weight. The number she gets depends on which 16 bags she picked. Another 16 bags would give another mean. Before she weighs, the mean is a random variable, and it has a law. This law tells Lan how far her mean can be from the mean of the whole delivery. This section names these objects and computes the mean and the variance of the two most used summaries.
+Lan weighs 16 bags of rice from a large delivery and computes the mean weight. The number she gets depends on which 16 bags she picked. Another 16 bags would give another mean. Before she weighs, the mean is a random variable, and it has a law. This law tells Lan how far her mean can be from the mean of the whole delivery.
 
 ## Statistics
 
@@ -12,18 +12,18 @@ A sample is a list of random variables $X_1, \ldots, X_n$. In most of this book 
 Let $X_1, \ldots, X_n$ be a sample. A **statistic** is a random variable $T = g(X_1, \ldots, X_n)$, where $g$ is a fixed function from $\mathbb{R}^n$ to $\mathbb{R}^m$ that does not depend on unknown parameters.
 :::
 
-A statistic is a number, or a list of numbers, that we can compute once we see the data. The sample mean and the sample variance of Chapter 1 are statistics:
+A statistic is a number, or a list of numbers, that we can compute once we see the data. The sample mean and the [[sample-variance|sample variance]] of Chapter 1 (@def:desc-sample-variance) are statistics:
 $$ \overline{X} = \frac1n \sum_{i=1}^n X_i , \qquad S^2 = \frac{1}{n - 1} \sum_{i=1}^n (X_i - \overline{X})^2 . $$ {#eq:sdist-mean-variance}
-So are the largest value $\max_i X_i$, the median, and the pair $(\overline{X}, S^2)$. When we need the size of the sample, we write $\overline{X}_n$ and $S_n^2$. The function $g$ must be measurable, so that $T$ is a random variable. All the functions in this book are continuous or piecewise continuous, and they are measurable.
+So are the largest value $\max_i X_i$, the median, and the pair $(\overline{X}, S^2)$. When we need the size of the sample, we write $\overline{X}_n$ and $S_n^2$. The function $g$ must be measurable; all functions in this book are.
 
 ::: definition def:sdist-sampling-distribution (Sampling distribution)
 The **sampling distribution** of a statistic $T$ is the law of $T$ as a random variable: the probabilities $\mathbb{P}(T \in B)$ for the sets $B$ of values.
 :::
 
-The sampling distribution depends on the law of the sample and on $n$. For a fixed law, it tells how $T$ varies from one sample to the next. A sampling distribution is a law like any other, with a distribution function, a mean and a variance. The word "sampling" only reminds us where the randomness comes from.
+The sampling distribution depends on the law of the sample and on $n$. For a fixed law, it tells how $T$ varies from one sample to the next.
 
 ::: pitfall pit:sdist-statistic-parameter (A statistic cannot contain an unknown parameter)
-The quantity $\frac{\overline{X} - \mu}{\sigma / \sqrt n}$ is a random variable, but it is not a statistic when $\mu$ or $\sigma$ is unknown: we cannot compute it from the data. We use such quantities often, because their law is often known when the law of the statistic is not. Chapter 5 calls them pivots. The difference matters: a statistic gives a number, and a pivot gives a statement about a parameter.
+The quantity $\frac{\overline{X} - \mu}{\sigma / \sqrt n}$ is a random variable, but it is not a statistic when $\mu$ or $\sigma$ is unknown: we cannot compute it from the data. We use such quantities often, because their law is often known when the law of the statistic is not. Chapter 5 calls them pivots.
 :::
 
 ## The mean and the variance of the sample mean
@@ -52,7 +52,7 @@ $$ \sum_{i=1}^n (X_i - \overline{X})^2 = \sum_{i=1}^n (X_i - \mu)^2 - n (\overli
 Take expectations. Each $\mathbb{E}[(X_i - \mu)^2]$ is $\sigma^2$, and $\mathbb{E}[(\overline{X} - \mu)^2] = \operatorname{Var}(\overline{X}) = \frac{\sigma^2}{n}$ by @prop:sdist-mean-of-mean. The right side has the mean $n\sigma^2 - \sigma^2 = (n - 1)\sigma^2$. Divide by $n - 1$.
 :::
 
-The proof explains the divisor $n - 1$. The deviations $X_i - \overline{X}$ are measured from the sample mean, which sits in the middle of the data, so they are on average smaller than the deviations from $\mu$. The loss is one variance of $\overline{X}$ for each of the $n$ terms, $n \cdot \frac{\sigma^2}{n} = \sigma^2$ in all. With the divisor $n$, the mean would be $\frac{n - 1}{n} \sigma^2$, a little too small. Chapter 3 calls an estimator with the right mean unbiased.
+The proof explains the divisor $n - 1$. The deviations from $\overline{X}$, which sits in the middle of the data, are on average smaller than the deviations from $\mu$. The loss is one variance of $\overline{X}$ for each of the $n$ terms, $\sigma^2$ in all. Chapter 3 calls an estimator with the right mean unbiased.
 
 ::: example ex:sdist-two-dice (The exact law of the mean of two dice)
 Minh rolls a fair die twice. The mean $\overline{X} = \frac{X_1 + X_2}{2}$ takes the values $1, 1.5, \ldots, 6$. The 36 outcomes are equally likely, and the number of outcomes with the sum $s$ is $6 - |s - 7|$, so
@@ -62,7 +62,7 @@ This is the whole sampling distribution: a tent with its top at 3.5. One die has
 
 ## Sampling distributions by simulation
 
-For two dice we could list all the outcomes. For 16 bags of rice we cannot, and the exact sampling distribution is often out of reach. A computer can still show it. As in S22, Chapter 8, we repeat these steps many times: draw a sample of size $n$ from the law, compute the statistic, and record its value. The histogram of the recorded values approximates the density of the sampling distribution, and its quality grows with the number of repetitions by the law of large numbers.
+For two dice we could list the outcomes; for 16 bags of rice we cannot. As in S22, Chapter 8, a computer can still show the law: draw a sample of size $n$, compute the statistic, record its value, and repeat many times. The histogram of the values approximates the density of the sampling distribution.
 
 @fig:sdist-mean-histograms shows the result for the mean of exponential samples. A single draw has a skewed law with a long right tail. The mean of 4 draws is less skewed, and the mean of 16 draws is close to a normal curve. The spread shrinks like $\frac{1}{\sqrt n}$, as @prop:sdist-mean-of-mean predicts.
 

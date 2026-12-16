@@ -119,7 +119,5 @@ Use the package `examples/P2/dist` in Go.
 ## Talk about it
 
 - Explain to a friend why the mean and the spread of a normal sample are independent, with the picture of @fig:sdist-helmert and no formulas. Why does the picture break for exponential data?
-- Gosset worked with samples of four. Today data sets have millions of points. Discuss with a partner whether the exact $t$ law still matters, and where small samples still occur.
 - A colleague says: "the $F$ test for two variances and the $t$ test for two means need the same assumptions, so they are equally safe." Use @pit:sdist-variance-not-robust and @fig:sdist-slutsky to answer.
-- The $t$ table of a textbook stops at 30 degrees of freedom and then gives the normal points. Is that a good rule? Use @cor:sdist-t-limit and the table of @exr:sdist-tables-compute.
 - Explain the words "degrees of freedom" to someone who knows only the formula for $S^2$. Use the fact that the deviations add to 0.

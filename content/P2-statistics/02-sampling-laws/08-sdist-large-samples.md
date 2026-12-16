@@ -2,7 +2,7 @@
 title: Large samples
 ---
 
-The exact laws of the previous sections need normal data. Real data are often skewed or have heavy tails, and then the studentized mean does not have the $t$ law. For a large sample the central limit theorem helps: $\frac{\sqrt n(\overline{X} - \mu)}{\sigma}$ is close to $\mathcal{N}(0, 1)$ for any law with a finite variance. But $\sigma$ is unknown, and we replace it by $S$. Does the ratio stay close to $\mathcal{N}(0, 1)$? **Slutsky's theorem** says yes, and the delta method extends the answer to smooth functions of $\overline{X}$. We write $\xrightarrow{d}$ for convergence in distribution (@def:convergence-in-distribution) and $\xrightarrow{\mathbb{P}}$ for convergence in probability (@def:convergence-in-probability).
+The exact laws of the previous sections need normal data. For a large sample the central limit theorem helps: $\frac{\sqrt n(\overline{X} - \mu)}{\sigma}$ is close to $\mathcal{N}(0, 1)$ for any law with a finite variance. But $\sigma$ is unknown, and we replace it by $S$. Does the ratio stay close to $\mathcal{N}(0, 1)$? **Slutsky's theorem** says yes, and the delta method extends the answer to smooth functions of $\overline{X}$. We write $\xrightarrow{d}$ for convergence in distribution (@def:convergence-in-distribution) and $\xrightarrow{\mathbb{P}}$ for convergence in probability (@def:convergence-in-probability).
 
 ## Slutsky's theorem
 
@@ -48,10 +48,10 @@ The variables $X_i^2$ are i.i.d. with the finite mean $\sigma^2 + \mu^2$. By the
 The corollary is the reason why $t$ intervals and $t$ tests work for many laws other than the normal law. For a large $n$, the points of $t(n - 1)$ and of $\mathcal{N}(0, 1)$ are close (@cor:sdist-t-limit), and both describe the studentized mean well. The corollary says nothing about the speed. @fig:sdist-slutsky shows that for skewed data the speed can be slow.
 
 ::: figure fig:sdist-slutsky {fig=p2-sdist-slutsky width=1}
-The distribution function of the studentized mean $\frac{\sqrt n(\overline{X} - \mu)}{S}$ for exponential samples of size $n = 5, 20, 80$, each from 40000 simulated samples, with the standard normal $\Phi$ as a dashed curve. The law is skewed to the left, because a sample with a small mean also tends to have a small $S$. The largest distance from $\Phi$ is 0.12, 0.06 and 0.03.
+The distribution function of the studentized mean $\frac{\sqrt n(\overline{X} - \mu)}{S}$ for exponential samples of size $n = 5, 20, 80$, each from 40000 simulated samples, with the standard normal $\Phi$ as a dashed curve. The law is skewed to the left, because a sample with a small mean also tends to have a small $S$. The largest distance from $\Phi$ is 0.16, 0.07 and 0.03.
 :::
 
-For the exponential law, $\mathbb{P}(T \le -1.96)$ with $n = 20$ is about 0.06, against 0.025 for the normal law. The left tail is too heavy, for the reason that @fig:sdist-opening shows: $\overline{X}$ and $S$ move together, so a small $\overline{X}$ is divided by a small $S$. The error decreases like $\frac{1}{\sqrt n}$, with a constant proportional to the skewness of the law. Chapter 9 uses the bootstrap to correct for it.
+For the exponential law, $\mathbb{P}(T \le -1.96)$ with $n = 20$ is about 0.09, against 0.025 for the normal law. The left tail is too heavy, for the reason that @fig:sdist-opening shows: $\overline{X}$ and $S$ move together, so a small $\overline{X}$ is divided by a small $S$. The error decreases like $\frac{1}{\sqrt n}$.
 
 ## The delta method
 
@@ -74,7 +74,7 @@ and part 2 of @thm:sdist-slutsky, with the factor $g'(\theta) + r(Y_n) \xrightar
 @fig:sdist-delta shows the idea. Near $\theta$, the graph of $g$ is close to its tangent, and a narrow law around $\theta$ only sees this part of the graph. The tangent is a linear map, which takes a normal law to a normal law with the standard deviation multiplied by $|g'(\theta)|$.
 
 ::: figure fig:sdist-delta {fig=p2-sdist-delta width=1}
-The graph of $g(y) = \ln y$ near $\theta = 2$ with its tangent. Below the horizontal axis, the density of $Y \sim \mathcal{N}(2, 0.2^2)$. Left of the vertical axis, the density of $g(Y)$, solid, and the normal density with the mean $\ln 2$ and the standard deviation $|g'(2)| \cdot 0.2 = 0.1$ that the delta method gives, dashed. The two curves differ by at most 0.13 in height, on a peak of 4.0.
+The graph of $g(y) = \ln y$ near $\theta = 2$ with its tangent. Below the horizontal axis, the density of $Y \sim \mathcal{N}(2, 0.2^2)$. Left of the vertical axis, the density of $g(Y)$, solid, and the normal density with the mean $\ln 2$ and the standard deviation $|g'(2)| \cdot 0.2 = 0.1$ that the delta method gives, dashed. The two curves differ by at most 0.17 in height, on a peak of 4.0.
 :::
 
 ::: example ex:sdist-rate (Estimating a rate)
@@ -85,19 +85,19 @@ With $n = 50$ waiting times and the mean 4 minutes, the estimate is 0.25 buses p
 
 ## The sample quantile
 
-The same idea gives the law of a sample quantile for a large sample. Let $F$ be the distribution function of the law, and let $\xi_p = F^{-1}(p)$ be its quantile of the order $p$ (@def:quantile-function). The sample quantile $\hat\xi_p$ is the order statistic $X_{(\lceil np \rceil)}$ of Chapter 1.
+The same idea gives the law of a sample quantile for a large sample. Let $F$ be the distribution function of the law, and let $\xi_p = F^{-1}(p)$ be its quantile of the order $p$ (@def:quantile-function). The sample quantile $\hat\xi_p$ is the order statistic $X_{(\lceil np \rceil)}$ (@def:desc-order-statistics).
 
 ::: proposition prop:sdist-quantile-asymptotic (The sample quantile is approximately normal)
 Let $X_1, X_2, \ldots$ be i.i.d. with the distribution function $F$, let $0 < p < 1$, and let $F$ have a density $f$ that is continuous and positive at $\xi_p$. Then
 $$ \sqrt n(\hat\xi_p - \xi_p) \xrightarrow{d} \mathcal{N}\Big(0, \frac{p(1 - p)}{f(\xi_p)^2}\Big) . $$
 :::
 
-We state the proposition without a full proof; van der Vaart proves it as Corollary 21.5 [@vandervaart1998]. The idea is this. The event $\hat\xi_p \le \xi_p + \frac{x}{\sqrt n}$ says that at least $\lceil np \rceil$ of the $X_i$ are at most $\xi_p + \frac{x}{\sqrt n}$. The number of these $X_i$ is binomial with the probability $F(\xi_p + \frac{x}{\sqrt n}) \approx p + f(\xi_p)\frac{x}{\sqrt n}$, and the central limit theorem for the binomial count gives the normal limit. The variance $p(1 - p)$ of one indicator is divided by $f(\xi_p)^2$: where the density is high, the data are dense and the quantile is well determined.
+We state the proposition without proof [@vandervaart1998, Corollary 21.5]. The idea: $\hat\xi_p \le \xi_p + \frac{x}{\sqrt n}$ when at least $\lceil np \rceil$ of the $X_i$ are at most $\xi_p + \frac{x}{\sqrt n}$, a binomial count with the probability about $p + f(\xi_p)\frac{x}{\sqrt n}$, and the central limit theorem applies to the count.
 
-For the median of a normal sample, $p = \frac12$ and $f(\mu) = \frac{1}{\sigma\sqrt{2\pi}}$, so the variance of the limit is $\frac14 \cdot 2\pi\sigma^2 = \frac{\pi}{2}\sigma^2$. The mean has the variance $\sigma^2$. For normal data the median needs about $\frac\pi2 \approx 1.57$ times as many observations as the mean for the same precision. For data with heavy tails the order can reverse, as @exr:sdist-median shows.
+For the median of a normal sample, $f(\mu) = \frac{1}{\sigma\sqrt{2\pi}}$ and the variance of the limit is $\frac{\pi}{2}\sigma^2$, against $\sigma^2$ for the mean: the median needs about 1.57 times as many observations for the same precision. For data with heavy tails the order can reverse (@exr:sdist-median).
 
 ::: pitfall pit:sdist-slutsky-constant (Slutsky's theorem needs a constant limit)
-Let $Z$ be standard normal, $X_n = Z$ and $Y_n = -Z$ for all $n$. Then $X_n \xrightarrow{d} Z$ and $Y_n \xrightarrow{d} Z$, since $-Z$ has the law of $Z$. But $X_n + Y_n = 0$, while $Z + Z = 2Z$ has the law $\mathcal{N}(0, 4)$. Convergence in distribution of each sequence says nothing about their joint law. Slutsky's theorem escapes this because a sequence that converges to a constant fixes its joint law with anything in the limit.
+Let $Z$ be standard normal, $X_n = Z$ and $Y_n = -Z$ for all $n$. Then $X_n \xrightarrow{d} Z$ and $Y_n \xrightarrow{d} Z$, since $-Z$ has the law of $Z$. But $X_n + Y_n = 0$, while $Z + Z = 2Z$ has the law $\mathcal{N}(0, 4)$. Slutsky's theorem escapes this because a limit that is a constant fixes the joint law.
 :::
 
 ::: check chk:sdist-large-samples

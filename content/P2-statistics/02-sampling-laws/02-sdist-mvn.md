@@ -2,7 +2,7 @@
 title: The multivariate normal law
 ---
 
-A sample $X_1, \ldots, X_n$ is a random vector $\mathbf{X}$ in $\mathbb{R}^n$. To study $\overline{X}$ and $S^2$ together, we need the joint law of the whole vector and of the vectors that linear maps make from it. For normal samples there is one family of laws that contains all of these: the multivariate normal laws. P1 met the case of two variables (@def:bivariate-normal). This section builds the general case from independent standard normal variables, in the way that P1 built the normal law $\mathcal{N}(\mu, \sigma^2)$ as $\mu + \sigma Z$.
+A sample $X_1, \ldots, X_n$ is a random vector $\mathbf{X}$ in $\mathbb{R}^n$. To study $\overline{X}$ and $S^2$ together, we need the joint law of $\mathbf{X}$ and of its linear images. For normal samples, the multivariate normal laws contain all of these. P1 met the case of two variables (@def:bivariate-normal); this section builds the general case from independent standard normal variables, as P1 built $\mathcal{N}(\mu, \sigma^2)$ as $\mu + \sigma Z$.
 
 ## Mean vectors and covariance matrices
 
@@ -22,7 +22,7 @@ A standard normal vector in $\mathbb{R}^k$ is a vector $\mathbf{Z} = (Z_1, \ldot
 A random vector $\mathbf{X}$ in $\mathbb{R}^p$ has a **multivariate normal distribution** if $\mathbf{X} = \boldsymbol{\mu} + A\mathbf{Z}$ for a vector $\boldsymbol{\mu}$ in $\mathbb{R}^p$, a $p \times k$ matrix $A$ and a standard normal vector $\mathbf{Z}$ in $\mathbb{R}^k$. With $\Sigma = AA^{\mathsf T}$, we write $\mathbf{X} \sim \mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$.
 :::
 
-By @eq:sdist-cov-rule, $\boldsymbol{\mu}$ is the mean of $\mathbf{X}$ and $\Sigma = A I_k A^{\mathsf T}$ is its covariance matrix. Two questions come at once. Many matrices $A$ give one $\Sigma$: does the law depend on the choice? And which matrices $\Sigma$ occur? The moment generating function answers the first. For a random vector, it is $M_{\mathbf{X}}(\mathbf{t}) = \mathbb{E}[e^{\mathbf{t}^{\mathsf T}\mathbf{X}}]$ for $\mathbf{t}$ in $\mathbb{R}^p$. Put $\mathbf{s} = A^{\mathsf T}\mathbf{t}$, so that $\mathbf{t}^{\mathsf T} A \mathbf{Z} = \mathbf{s}^{\mathsf T}\mathbf{Z} = \sum_j s_j Z_j$. The $Z_j$ are independent, and $\mathbb{E}[e^{sZ_j}] = e^{s^2/2}$ (@prop:mgf-normal), so
+By @eq:sdist-cov-rule, $\boldsymbol{\mu}$ is the mean of $\mathbf{X}$ and $\Sigma = A I_k A^{\mathsf T}$ is its covariance matrix. Many matrices $A$ give one $\Sigma$; the moment generating function shows that the law depends only on $\Sigma$. For a random vector, it is $M_{\mathbf{X}}(\mathbf{t}) = \mathbb{E}[e^{\mathbf{t}^{\mathsf T}\mathbf{X}}]$ for $\mathbf{t}$ in $\mathbb{R}^p$. Put $\mathbf{s} = A^{\mathsf T}\mathbf{t}$, so that $\mathbf{t}^{\mathsf T} A \mathbf{Z} = \mathbf{s}^{\mathsf T}\mathbf{Z} = \sum_j s_j Z_j$. The $Z_j$ are independent, and $\mathbb{E}[e^{sZ_j}] = e^{s^2/2}$ (@prop:mgf-normal), so
 $$ M_{\mathbf{X}}(\mathbf{t}) = e^{\mathbf{t}^{\mathsf T}\boldsymbol{\mu}} \prod_{j=1}^k e^{s_j^2 / 2} = \exp\Big(\mathbf{t}^{\mathsf T}\boldsymbol{\mu} + \frac12 \mathbf{t}^{\mathsf T}\Sigma\mathbf{t}\Big) , $$ {#eq:sdist-mvn-mgf}
 because $\sum_j s_j^2 = \mathbf{s}^{\mathsf T}\mathbf{s} = \mathbf{t}^{\mathsf T}AA^{\mathsf T}\mathbf{t}$. The mgf depends on $\boldsymbol{\mu}$ and $\Sigma$ only. The uniqueness theorem (@thm:mgf-uniqueness) holds for random vectors: two vectors whose mgfs are finite and equal near $\mathbf{0}$ have the same law. We use it without proof; the proof goes through characteristic functions in $\mathbb{R}^p$ [@billingsley1995]. So the law $\mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$ is well defined.
 
@@ -43,13 +43,13 @@ Write $\mathbf{X} = \boldsymbol{\mu} + A\mathbf{Z}$ with $AA^{\mathsf T} = \Sigm
 The theorem says that the family is closed under affine maps, and that the parameters move by the rules of @eq:sdist-cov-rule. For $p = 1$ it is the rule that $a X + b$ is normal (@thm:normal-affine). @fig:sdist-affine shows the map at work on a cloud of points.
 
 ::: figure fig:sdist-affine {fig=p2-sdist-affine width=1}
-Left: 1500 draws of a standard normal vector $\mathbf{Z}$ in the plane, with the circle $\lVert \mathbf{z} \rVert = 2$. Right: the image $\boldsymbol{\mu} + A\mathbf{Z}$ of the same points, with $\boldsymbol{\mu} = (1, 2)^{\mathsf T}$ and the rows $(1.5, 0)$ and $(0.9, 0.6)$ of $A$, and the image of the circle. The covariance matrix is $\Sigma = AA^{\mathsf T}$ with the rows $(2.25, 1.35)$ and $(1.35, 1.17)$. The sample covariance matrix of the 1500 image points is within 0.12 of $\Sigma$ in each entry.
+Left: 1500 draws of a standard normal vector $\mathbf{Z}$ in the plane, with the circle $\lVert \mathbf{z} \rVert = 2$. Right: the image $\boldsymbol{\mu} + A\mathbf{Z}$ of the same points, with $\boldsymbol{\mu} = (1, 2)^{\mathsf T}$ and the rows $(1.5, 0)$ and $(0.9, 0.6)$ of $A$, and the image of the circle. The covariance matrix is $\Sigma = AA^{\mathsf T}$ with the rows $(2.25, 1.35)$ and $(1.35, 1.17)$. The sample covariance matrix of the 1500 image points is within 0.05 of $\Sigma$ in each entry.
 :::
 
 ::: example ex:sdist-two-tests (Which test is higher?)
 The scores of a student on two tests are $(X_1, X_2) \sim \mathcal{N}_2(\boldsymbol{\mu}, \Sigma)$ with $\boldsymbol{\mu} = (60, 65)^{\mathsf T}$, the standard deviations 10 and 12, and the correlation 0.6. So $\Sigma$ has the rows $(100, 72)$ and $(72, 144)$. What is the probability that Minh, a student taken at random, scores higher on the second test? The difference is $X_2 - X_1 = \mathbf{a}^{\mathsf T}\mathbf{X}$ with $\mathbf{a} = (-1, 1)^{\mathsf T}$. By @thm:sdist-mvn-affine it is normal with the mean $65 - 60 = 5$ and the variance
 $$ \mathbf{a}^{\mathsf T}\Sigma\mathbf{a} = 100 - 2 \cdot 72 + 144 = 100 . $$
-So $\mathbb{P}(X_2 > X_1) = \mathbb{P}(\mathcal{N}(5, 100) > 0) = \Phi(0.5) \approx 0.691$. The correlation helps: with independent tests the variance would be 244, and the probability $\Phi(5/\sqrt{244}) \approx 0.626$.
+So $\mathbb{P}(X_2 > X_1) = \mathbb{P}(\mathcal{N}(5, 100) > 0) = \Phi(0.5) \approx 0.691$.
 :::
 
 ## The density
@@ -62,7 +62,7 @@ $$ f(\mathbf{x}) = \frac{1}{(2\pi)^{p/2} \sqrt{\det \Sigma}} \exp\Big(-\frac12 (
 :::
 
 ::: proof
-Since the law depends only on $\boldsymbol{\mu}$ and $\Sigma$, we may take $\mathbf{X} = \boldsymbol{\mu} + A\mathbf{Z}$ with a square invertible $A$, for example the Cholesky factor, so that $k = p$. The vector $\mathbf{Z}$ has the density $\prod_j \frac{1}{\sqrt{2\pi}} e^{-z_j^2/2} = (2\pi)^{-p/2} e^{-\mathbf{z}^{\mathsf T}\mathbf{z}/2}$, a product because the $Z_j$ are independent. The map $\mathbf{z} \mapsto \boldsymbol{\mu} + A\mathbf{z}$ is a bijection of $\mathbb{R}^p$ with the inverse $\mathbf{x} \mapsto A^{-1}(\mathbf{x} - \boldsymbol{\mu})$, whose Jacobian matrix is $A^{-1}$. By the change of variables (@thm:change-of-variables), in the form of @thm:jd-change-of-variables for $p$ variables, $\mathbf{X}$ has the density
+Since the law depends only on $\boldsymbol{\mu}$ and $\Sigma$, we may take $\mathbf{X} = \boldsymbol{\mu} + A\mathbf{Z}$ with a square invertible $A$, for example the Cholesky factor, so that $k = p$. The vector $\mathbf{Z}$ has the density $(2\pi)^{-p/2} e^{-\mathbf{z}^{\mathsf T}\mathbf{z}/2}$. The map $\mathbf{z} \mapsto \boldsymbol{\mu} + A\mathbf{z}$ is a bijection of $\mathbb{R}^p$ with the inverse $\mathbf{x} \mapsto A^{-1}(\mathbf{x} - \boldsymbol{\mu})$, whose Jacobian matrix is $A^{-1}$. By the change of variables (@thm:change-of-variables), in the form of @thm:jd-change-of-variables for $p$ variables, $\mathbf{X}$ has the density
 $$ f(\mathbf{x}) = (2\pi)^{-p/2} \exp\Big(-\frac12 \lVert A^{-1}(\mathbf{x} - \boldsymbol{\mu}) \rVert^2\Big) \, |\det A^{-1}| . $$
 Now $\lVert A^{-1}\mathbf{y} \rVert^2 = \mathbf{y}^{\mathsf T}(A^{-1})^{\mathsf T}A^{-1}\mathbf{y} = \mathbf{y}^{\mathsf T}(AA^{\mathsf T})^{-1}\mathbf{y} = \mathbf{y}^{\mathsf T}\Sigma^{-1}\mathbf{y}$, and $\det \Sigma = (\det A)^2$, so $|\det A^{-1}| = (\det \Sigma)^{-1/2}$.
 :::
@@ -84,13 +84,13 @@ Let $\mathbf{X} \sim \mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$, and split $\mathb
 ::: proof
 If the blocks are independent, the covariance of a component of one block with a component of the other is 0 (@thm:expectation-product-independent). Conversely, let $\Sigma_{12} = 0$; then $\Sigma_{21} = \Sigma_{12}^{\mathsf T} = 0$. Split $\mathbf{t}$ into $\mathbf{t}_1$ and $\mathbf{t}_2$. The quadratic form in @eq:sdist-mvn-mgf has no cross terms: $\mathbf{t}^{\mathsf T}\Sigma\mathbf{t} = \mathbf{t}_1^{\mathsf T}\Sigma_{11}\mathbf{t}_1 + \mathbf{t}_2^{\mathsf T}\Sigma_{22}\mathbf{t}_2$. So
 $$ M_{\mathbf{X}}(\mathbf{t}) = \exp\Big(\mathbf{t}_1^{\mathsf T}\boldsymbol{\mu}_1 + \frac12 \mathbf{t}_1^{\mathsf T}\Sigma_{11}\mathbf{t}_1\Big) \exp\Big(\mathbf{t}_2^{\mathsf T}\boldsymbol{\mu}_2 + \frac12 \mathbf{t}_2^{\mathsf T}\Sigma_{22}\mathbf{t}_2\Big) . $$
-By @thm:sdist-mvn-affine, $\mathbf{X}_1 \sim \mathcal{N}_{p_1}(\boldsymbol{\mu}_1, \Sigma_{11})$ and $\mathbf{X}_2 \sim \mathcal{N}_{p_2}(\boldsymbol{\mu}_2, \Sigma_{22})$. Let $\mathbf{Y}_1$ and $\mathbf{Y}_2$ be independent vectors with these two laws. The mgf of the pair $(\mathbf{Y}_1, \mathbf{Y}_2)$ is the product of their mgfs, which is the right side above. By the uniqueness theorem, $\mathbf{X}$ has the law of $(\mathbf{Y}_1, \mathbf{Y}_2)$, so its two blocks are independent. For more blocks, the same argument factors the mgf into one factor for each block.
+By @thm:sdist-mvn-affine, $\mathbf{X}_1 \sim \mathcal{N}_{p_1}(\boldsymbol{\mu}_1, \Sigma_{11})$ and $\mathbf{X}_2 \sim \mathcal{N}_{p_2}(\boldsymbol{\mu}_2, \Sigma_{22})$. Let $\mathbf{Y}_1$ and $\mathbf{Y}_2$ be independent vectors with these two laws. The mgf of the pair $(\mathbf{Y}_1, \mathbf{Y}_2)$ is the product of their mgfs, which is the right side above. By uniqueness, the two blocks of $\mathbf{X}$ are independent.
 :::
 
 With blocks of size 1: the components of a normal vector with a diagonal $\Sigma$ are independent. P1 proved this for two components from the density (@thm:jd-bivariate-normal-independence). The theorem needs the joint law to be normal, as the next pitfall shows.
 
 ::: pitfall pit:sdist-normal-margins (Normal components are not a normal vector)
-Let $Z$ be standard normal and let $\varepsilon = \pm 1$ with the probabilities $\frac12$, independent of $Z$. Put $W = \varepsilon Z$. Then $W$ is standard normal, and $\operatorname{Cov}(Z, W) = \mathbb{E}[\varepsilon] \, \mathbb{E}[Z^2] = 0$. But $Z$ and $W$ are not independent, since $|W| = |Z|$. The vector $(Z, W)$ is not normal: the combination $Z + W$ is 0 with the probability $\frac12$, so it is not a normal variable, against @thm:sdist-mvn-affine. Each component being normal is not enough: P1 made the same point in @pit:jd-normal-marginals. In a sample, the joint normality comes from the independence of normal $X_i$.
+Let $Z$ be standard normal and let $\varepsilon = \pm 1$ with the probabilities $\frac12$, independent of $Z$. Put $W = \varepsilon Z$. Then $W$ is standard normal, and $\operatorname{Cov}(Z, W) = \mathbb{E}[\varepsilon] \, \mathbb{E}[Z^2] = 0$. But $|W| = |Z|$, so they are not independent. The vector $(Z, W)$ is not normal: $Z + W$ is 0 with the probability $\frac12$, against @thm:sdist-mvn-affine. P1 made the same point in @pit:jd-normal-marginals.
 :::
 
 ::: check chk:sdist-mvn

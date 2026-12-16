@@ -2,7 +2,7 @@
 title: Snedecor's F
 ---
 
-Tom and Lan run two machines that cut steel rods. Do the machines have the same precision? Each takes a sample of rods and computes a sample variance. By @thm:sdist-normal-sample, each sample variance is a multiple of a chi-squared variable, and the two are independent. The ratio of two independent chi-squared variables, each divided by its degrees of freedom, has the $F$ law of this section. The same ratio compares the parts of the variation in the analysis of variance of Chapter 11 and in the linear model of Chapter 12. The section also computes the distribution functions of $t$ and $F$ and the points of all the tables.
+Tom and Lan run two machines that cut steel rods. Do the machines have the same precision? Each takes a sample of rods and computes a sample variance. By @thm:sdist-normal-sample, each sample variance is a multiple of a chi-squared variable, and the two are independent. The ratio of two independent chi-squared variables, each divided by its degrees of freedom, has the $F$ law of this section. Chapters 11 and 12 use the same ratio.
 
 ## The definition and the density
 
@@ -33,7 +33,7 @@ which is the density of $\operatorname{Beta}(\frac m2, \frac n2)$ (@def:beta-law
 @fig:sdist-f-densities shows four of the densities. For $m = 1$ and $m = 2$ the density is largest at 0. For $m \ge 3$ it has a peak at $\frac{m - 2}{m} \frac{n}{n + 2}$, below 1.
 
 ::: figure fig:sdist-f-densities {fig=p2-sdist-f-densities width=1}
-The densities of $F(1, 10)$, $F(3, 20)$, $F(10, 10)$ and $F(30, 60)$ on $0 < x \le 4$. The upper 5 percent point of each law is marked on the axis: 4.965, 3.098, 2.978 and 1.649. As both degrees of freedom grow, the law concentrates near 1.
+The densities of $F(1, 10)$, $F(3, 20)$, $F(10, 10)$ and $F(30, 60)$ on $0 < x \le 5.2$. The upper 5 percent point of each law is marked on the axis: 4.965, 3.098, 2.978 and 1.649. As both degrees of freedom grow, the law concentrates near 1.
 :::
 
 ## Two identities
@@ -60,11 +60,11 @@ $$ \frac{S_1^2 / \sigma_1^2}{S_2^2 / \sigma_2^2} \sim F(n_1 - 1, n_2 - 1) . $$ {
 When $\sigma_1 = \sigma_2$, the ratio $\frac{S_1^2}{S_2^2}$ of the two sample variances has the law $F(n_1 - 1, n_2 - 1)$, whatever the common value of $\sigma$ and the means.
 
 ::: example ex:sdist-two-machines (Comparing two machines)
-Tom measures 10 rods from his machine and Lan measures 15 rods from hers. They find $s_1^2 = 0.042$ and $s_2^2 = 0.020$ square millimetres, a ratio of 2.10. If the machines have the same $\sigma$, the ratio is a value of $F(9, 14)$. The upper and lower 2.5 percent points are $F_{9,14,0.025} = 3.209$ and $F_{9,14,0.975} = \frac{1}{F_{14,9,0.025}} = \frac{1}{3.798} = 0.263$. The value 2.10 lies between them: $\mathbb{P}(F > 2.10) = 0.103$ for $F \sim F(9, 14)$. Ten and fifteen rods cannot tell a ratio of 2 in the variances from chance.
+Tom measures 10 rods from his machine and Lan measures 15 rods from hers. They find $s_1^2 = 0.042$ and $s_2^2 = 0.020$ square millimetres, a ratio of 2.10. If the machines have the same $\sigma$, the ratio is a value of $F(9, 14)$. The upper and lower 2.5 percent points are $F_{9,14,0.025} = 3.209$ and $F_{9,14,0.975} = \frac{1}{F_{14,9,0.025}} = \frac{1}{3.798} = 0.263$. The value 2.10 lies between them: $\mathbb{P}(F > 2.10) = 0.103$ for $F \sim F(9, 14)$.
 :::
 
 ::: pitfall pit:sdist-f-order (Which degrees of freedom come first)
-$F(9, 14)$ and $F(14, 9)$ are different laws: their upper 2.5 percent points are 3.209 and 3.798. The first number belongs to the variance in the numerator. A common error in the example above is to put Lan's sample in the numerator and keep Tom's degrees of freedom first. A second error is to look up a lower point in a table of upper points; use $F_{m,n,1-\alpha} = \frac{1}{F_{n,m,\alpha}}$ with the degrees exchanged. The ratio of variances is also not robust: for data with heavy tails its law is far from $F$, for the reason of @pit:sdist-variance-not-robust.
+$F(9, 14)$ and $F(14, 9)$ are different laws: their upper 2.5 percent points are 3.209 and 3.798. The first number belongs to the variance in the numerator. A common error is to put one sample in the numerator and the degrees of freedom of the other first. Another is to look up a lower point in a table of upper points; use $F_{m,n,1-\alpha} = \frac{1}{F_{n,m,\alpha}}$ with the degrees exchanged. For data with heavy tails the law of the ratio is far from $F$, for the reason of @pit:sdist-variance-not-robust.
 :::
 
 ## Computing the distribution functions
@@ -89,47 +89,11 @@ Input: $a > 0$, $b > 0$ and $0 \le x \le 1$. Output: $I_x(a, b)$.
 5. Return $\frac{wh}{a}$.
 :::
 
-As in @alg:sdist-incomplete-gamma, a value 0 of $C$ or of $1 + dD$ is replaced by $10^{-300}$. The Go code:
-
-```go file=examples/P2/dist/incbeta.go region=incbeta
-switch {
-case x <= 0:
-    return 0
-case x >= 1:
-    return 1
-case x < (a+1)/(a+b+2): // the fraction converges fast on this side
-    return betaFront(a, b, x) * betaFraction(a, b, x) / a
-default: // use I_x(a, b) = 1 - I_{1-x}(b, a)
-    return 1 - betaFront(a, b, x)*betaFraction(b, a, 1-x)/b
-}
-```
-
-```go file=examples/P2/dist/incbeta.go region=incbeta-cf
-c := 1.0
-d := 1 / nonzero(1-(a+b)*x/(a+1)) // the step with d1
-h := d
-for m := 1; m < maxIter; m++ {
-    fm := float64(m)
-    for _, dm := range [2]float64{
-        fm * (b - fm) * x / ((a + 2*fm - 1) * (a + 2*fm)),            // d(2m)
-        -(a + fm) * (a + b + fm) * x / ((a + 2*fm) * (a + 2*fm + 1)), // d(2m+1)
-    } {
-        d = 1 / nonzero(1+dm*d)
-        c = nonzero(1 + dm/c)
-        h *= d * c
-    }
-    if math.Abs(d*c-1) < eps { // the last factor is 1 to the precision
-        break
-    }
-}
-return h
-```
-
-The tests check $I_x(3, 1) = x^3$, $I_x(1, b) = 1 - (1 - x)^b$ and $I_x(\frac12, \frac12) = \frac2\pi\arcsin\sqrt x$, and the $t$ functions against $t(1)$, the Cauchy law with $\mathbb{P}(T \le x) = \frac12 + \frac1\pi\arctan x$, and $t(2)$, with $\mathbb{P}(T \le x) = \frac12 + \frac{x}{2\sqrt{x^2 + 2}}$.
+As in @alg:sdist-incomplete-gamma, a value 0 of $C$ or of $1 + dD$ is replaced by $10^{-300}$. The Go code in `examples/P2/dist/incbeta.go` follows the algorithm line by line, and the tests check it against $I_x(1, b) = 1 - (1 - x)^b$, $I_x(\frac12, \frac12) = \frac2\pi\arcsin\sqrt x$ and the Cauchy law $t(1)$.
 
 ## Computing the points
 
-An upper point is the root of an equation such as $\mathbb{P}(T > x) = \alpha$. The tail is a decreasing function of $x$ whose derivative is minus the density, so Newton's method applies: from a guess $x$, the step is $x + \frac{\mathbb{P}(T > x) - \alpha}{f(x)}$. Newton's method converges fast near the root, but from a poor start it can jump out of the range. Bisection always converges, but slowly. The algorithm keeps an interval that contains the root and takes a Newton step when the step lands inside it, and a bisection step otherwise.
+An upper point is the root of an equation such as $\mathbb{P}(T > x) = \alpha$. The tail decreases in $x$ and its derivative is minus the density, so Newton's method applies, but from a poor start it can jump out of the range. Bisection always converges, but slowly. The algorithm keeps an interval that contains the root, takes the Newton step when it lands inside the interval, and halves the interval otherwise.
 
 ::: algorithm alg:sdist-quantile (Points by Newton steps inside a bracket)
 Input: an increasing continuous function $g$ on $[\ell, \infty)$ with $g(\ell) \le 0$, its derivative $g'$ and a starting point $h > \ell$. Output: the root $x$ of $g$.
@@ -141,34 +105,7 @@ Input: an increasing continuous function $g$ on $[\ell, \infty)$ with $g(\ell) \
 5. | If $|x' - x| \le 4 \cdot 10^{-16}|x'|$ or $h - \ell \le 4 \cdot 10^{-16} h$, return $x'$. Otherwise set $x = x'$.
 :::
 
-```go file=examples/P2/dist/dist.go region=quantile
-for g(hi) < 0 { // step 1: find a bracket [lo, hi] with a sign change
-    lo, hi = hi, 2*hi
-}
-x := lo + (hi-lo)/2
-for range 500 {
-    v := g(x)
-    if v == 0 {
-        return x
-    }
-    if v < 0 { // step 2: keep the root inside [lo, hi]
-        lo = x
-    } else {
-        hi = x
-    }
-    next := x - v/dg(x) // step 3: a Newton step
-    if !(next > lo && next < hi) {
-        next = lo + (hi-lo)/2 // step 4: a bisection step instead
-    }
-    if math.Abs(next-x) <= 4e-16*math.Abs(next) || hi-lo <= 4e-16*hi {
-        return next
-    }
-    x = next
-}
-return x
-```
-
-For the upper point $t_{k,\alpha}$ the program solves $g(x) = \alpha - \mathbb{P}(T > x) = 0$ on $[0, \infty)$, with $g' = f_k$. For $\chi^2$ and $F$ it solves on the smaller tail: for $\alpha = 10^{-10}$, the equation $\mathbb{P}(V \le x) = 1 - 10^{-10}$ keeps only about six digits of the tail, since $1 - 10^{-10}$ is stored with an error near $10^{-16}$, and the equation $\mathbb{P}(V > x) = 10^{-10}$ keeps all sixteen. The package `examples/P2/dist` exports `UpperT`, `UpperChiSquared`, `UpperF` and `UpperZ`, the quantile functions `TQuantile`, `ChiSquaredQuantile` and `FQuantile`, and the distribution functions. It gives $t_{10,0.025} = 2.2281388520$, $\chi^2_{1,0.05} = 3.8414588207$ and $F_{3,20,0.05} = 3.0983912121$. The tests compare the points with closed forms, $t_{1,\alpha} = \cot(\pi\alpha)$, $\chi^2_{2,\alpha} = -2\ln\alpha$ and $F_{2,2,\alpha} = \frac{1 - \alpha}{\alpha}$, for $\alpha$ down to $10^{-10}$, with a relative error below $10^{-10}$.
+For the upper point $t_{k,\alpha}$ the program solves $g(x) = \alpha - \mathbb{P}(T > x) = 0$ on $[0, \infty)$, with $g' = f_k$. For $\chi^2$ and $F$ it solves on the smaller tail: for $\alpha = 10^{-10}$, the equation $\mathbb{P}(V \le x) = 1 - 10^{-10}$ keeps only about six digits of the tail, because $1 - 10^{-10}$ is stored with an error near $10^{-16}$. The equation $\mathbb{P}(V > x) = 10^{-10}$ keeps all sixteen. The package `examples/P2/dist` exports `UpperT`, `UpperChiSquared`, `UpperF` and `UpperZ`, the quantile functions `TQuantile`, `ChiSquaredQuantile` and `FQuantile`, and the distribution functions. It gives $t_{10,0.025} = 2.2281388520$, $\chi^2_{1,0.05} = 3.8414588207$ and $F_{3,20,0.05} = 3.0983912121$. The tests compare the points with closed forms, $t_{1,\alpha} = \cot(\pi\alpha)$, $\chi^2_{2,\alpha} = -2\ln\alpha$ and $F_{2,2,\alpha} = \frac{1 - \alpha}{\alpha}$, for $\alpha$ down to $10^{-10}$, with a relative error below $10^{-10}$.
 
 ::: check chk:sdist-f
 1. Use $t_{20,0.025} = 2.086$ to find $F_{1,20,0.05}$.
