@@ -1,0 +1,9 @@
+title: "Tam giác vuông đồng dạng: sin, côsin và tang"
+budget: 24
+concepts: [opposite-side, adjacent-side, sine-of-angle, cosine-of-angle, tangent-of-angle, solving-a-triangle]
+figures: [s19-rtt-opening, s19-rtt-sides, s19-rtt-shadow, s19-rtt-similar, s19-rtt-unit, s19-rtt-growth, s19-rtt-ramp]
+sources: [gelfand2001, kodaira1996, lang1971, maor1998, axler2012]
+source: content/S19-trigonometry/01-right-triangles/chapter.yaml
+source_hash: "59cc1856"
+translator: agent
+reviewed_by: ""

@@ -1,0 +1,12 @@
+# The labels of figs/S19/s19-rtt-figs.py in Vietnamese.
+'wall': 'tường'
+'ground': 'mặt đất'
+'opposite $a$': 'cạnh đối $a$'
+'adjacent $b$': 'cạnh kề $b$'
+'(a)~seen from $A$': '(a)~nhìn từ $A$'
+'adjacent $a$': 'cạnh kề $a$'
+'opposite $b$': 'cạnh đối $b$'
+'(b)~seen from $B$': '(b)~nhìn từ $B$'
+'(a)~hypotenuse 1': '(a)~cạnh huyền 1'
+'(b)~hypotenuse $c$': '(b)~cạnh huyền $c$'
+'(b)~the sine grows, the cosine falls': '(b)~sin tăng, côsin giảm'
