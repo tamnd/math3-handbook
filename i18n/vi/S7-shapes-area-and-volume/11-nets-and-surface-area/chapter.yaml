@@ -1,0 +1,9 @@
+title: "Mở một cái hộp: hình khai triển và diện tích toàn phần"
+budget: 18
+concepts: [edge-of-solid, vertex-of-solid, prism, pyramid, net, surface-area-of-solid]
+figures: [s7-nets-opening, s7-nets-parts, s7-nets-solids, s7-nets-fold, s7-nets-dice, s7-nets-eleven, s7-nets-not, s7-nets-box-net, s7-nets-prism-net, s7-nets-pyramid-net, s7-nets-cube-grid, s7-nets-pairs, s7-nets-room, s7-nets-twelve, s7-nets-practice, s7-nets-practice-solids]
+sources: [richeson2008, clements2014, vandewalle2019]
+source: content/S7-shapes-area-and-volume/11-nets-and-surface-area/chapter.yaml
+source_hash: "2ad83425"
+translator: agent
+reviewed_by: ""
