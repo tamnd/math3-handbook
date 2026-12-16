@@ -1,0 +1,9 @@
+title: Tính liên thông và liên thông đường
+budget: 24
+concepts: [top-connected-space, top-component, quasi-component, path-connected-space, path-component, locally-connected, locally-path-connected]
+figures: [g1-tcon-opening, g1-tcon-separation, g1-tcon-chain, g1-tcon-quasi, g1-tcon-comb, g1-tcon-local, g1-tcon-open-set, g1-tcon-cut-points]
+sources: [lennes1911, hausdorff1914, knasterkuratowski1921, engelking1989, munkres2000, mathlib2026]
+source: content/G1-topology/04-connected-spaces/chapter.yaml
+source_hash: "ad7f8d10"
+translator: agent
+reviewed_by: ""
