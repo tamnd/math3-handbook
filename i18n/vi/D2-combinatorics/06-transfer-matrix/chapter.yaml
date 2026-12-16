@@ -1,0 +1,9 @@
+title: Hàm sinh hữu tỉ và phương pháp ma trận chuyển
+budget: 28
+concepts: [quasipolynomial, transfer-matrix, transfer-matrix-method, domino-tiling, finite-automaton, regular-language, correlation-polynomial]
+figures: [d2-tfm-opening, d2-tfm-coins, d2-tfm-state-graph, d2-tfm-cycle-colourings, d2-tfm-domino-states, d2-tfm-kasteleyn, d2-tfm-automaton, d2-tfm-penney, d2-tfm-growth]
+sources: [kasteleyn1961, temperley1961, perron1907, frobenius1912, kleene1956, rabinscott1959, knuthmorrispratt1977, guibasodlyzko1981, stanley2012, flajolet2009]
+source: content/D2-combinatorics/06-transfer-matrix/chapter.yaml
+source_hash: "7853f2a6"
+translator: agent
+reviewed_by: ""
