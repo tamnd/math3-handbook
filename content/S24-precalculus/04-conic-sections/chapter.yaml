@@ -1,0 +1,5 @@
+title: "Slicing a cone: circles, ellipses, parabolas and hyperbolas"
+budget: 24
+concepts: [conic-section, ellipse, focus-of-conic, major-axis, hyperbola]
+figures: [s24-con-opening, s24-con-curves, s24-con-degenerate, s24-con-string, s24-con-ellipse-parts, s24-con-dandelin, s24-con-hyperbola, s24-con-xy, s24-con-parabolas-similar, s24-con-family, s24-con-general]
+sources: [heath1921v1, heath1921, stillwell2010, gelfand1990, axler2012, simmons1981, rusczyk2009, wu2020c]
