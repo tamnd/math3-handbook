@@ -1,0 +1,12 @@
+key: markowitz1957
+type: article
+authors: [Harry M. Markowitz]
+title: The elimination form of the inverse and its application to linear programming
+journal: Management Science
+volume: 3
+number: 3
+year: 1957
+pages: 255-269
+doi: 10.1287/mnsc.3.3.255
+open: false
+note: Chooses the pivots of sparse elimination to keep the product of the row and column counts small, the first ordering rule against fill-in.

@@ -1,0 +1,12 @@
+key: tinneywalker1967
+type: article
+authors: [W. F. Tinney, J. W. Walker]
+title: Direct solutions of sparse network equations by optimally ordered triangular factorization
+journal: Proceedings of the IEEE
+volume: 55
+number: 11
+year: 1967
+pages: 1801-1809
+doi: 10.1109/PROC.1967.6011
+open: false
+note: Orders the equations of power networks for sparse elimination; its second scheme is the minimum degree order.

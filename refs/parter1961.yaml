@@ -1,0 +1,12 @@
+key: parter1961
+type: article
+authors: [Seymour Parter]
+title: The use of linear graphs in Gauss elimination
+journal: SIAM Review
+volume: 3
+number: 2
+year: 1961
+pages: 119-130
+doi: 10.1137/1003021
+open: false
+note: Describes elimination on a symmetric matrix as the removal of vertices from its graph, with the neighbours of each removed vertex joined to each other.

@@ -1,0 +1,12 @@
+key: lauchli1961
+type: article
+authors: [Peter Läuchli]
+title: Jordan-Elimination und Ausgleichung nach kleinsten Quadraten
+journal: Numerische Mathematik
+volume: 3
+number: 1
+year: 1961
+pages: 226-240
+doi: 10.1007/BF01386022
+open: false
+note: Gives the example of a least squares problem whose normal equations are singular in floating point although the matrix has full rank.

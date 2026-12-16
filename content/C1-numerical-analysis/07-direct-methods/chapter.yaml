@@ -1,0 +1,5 @@
+title: Direct methods for linear systems
+budget: 30
+concepts: [forward-substitution, complete-pivoting, pivot-growth-factor, iterative-refinement, band-matrix, tridiagonal-matrix, thomas-algorithm, strictly-diagonally-dominant, sparse-matrix, fill-in]
+figures: [c1-dls-opening, c1-dls-elimination-steps, c1-dls-flops, c1-dls-growth, c1-dls-backward, c1-dls-refinement, c1-dls-band, c1-dls-arrow, c1-dls-graph-elimination, c1-dls-laplacian-fill, c1-dls-least-squares]
+sources: [higham2002, wilkinson1961, wilkinson1963, trefethenbau1997, golubvanloan2013, bjorck1996, turing1948, vonneumanngoldstine1947, moler1967, markowitz1957, parter1961, tinneywalker1967, golub1965b, lauchli1961]

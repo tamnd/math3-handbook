@@ -3275,6 +3275,11 @@ symbols:
     meaning: the Bernoulli polynomial of degree k, as B_k(x)
     concept: bernoulli-number
     volume: C1
+  # C1 Numerical Analysis, Chapter 7
+  - latex: '\rho_{.}'
+    meaning: the pivot growth factor rho_n of elimination on a matrix of order n, the largest entry of all the intermediate matrices divided by the largest entry of A
+    concept: pivot-growth-factor
+    volume: C1
   # G1 Topology, Chapter 1
   - latex: '\mathcal{T}'
     meaning: a topology on a set X, the family of its open sets

@@ -1,0 +1,12 @@
+key: vonneumanngoldstine1947
+type: article
+authors: [John von Neumann, H. H. Goldstine]
+title: Numerical inverting of matrices of high order
+journal: Bulletin of the American Mathematical Society
+volume: 53
+number: 11
+year: 1947
+pages: 1021-1099
+doi: 10.1090/S0002-9904-1947-08909-6
+open: true
+note: The first long error analysis of elimination in fixed point arithmetic, for symmetric positive definite matrices; it introduces the condition number in its modern sense.

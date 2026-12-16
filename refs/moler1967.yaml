@@ -1,0 +1,12 @@
+key: moler1967
+type: article
+authors: [Cleve B. Moler]
+title: Iterative refinement in floating point
+journal: Journal of the ACM
+volume: 14
+number: 2
+year: 1967
+pages: 316-321
+doi: 10.1145/321386.321394
+open: false
+note: Proves that iterative refinement with residuals in double precision converges to the solution rounded to working precision when the matrix is not too ill conditioned.
