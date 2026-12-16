@@ -3234,3 +3234,8 @@ symbols:
     meaning: the pooled variance of two samples, their sample variances weighted by their degrees of freedom
     concept: pooled-variance
     volume: P2
+  # G1 Topology, Chapter 5
+  - latex: 'X^*'
+    meaning: the one-point compactification of a space X
+    concept: one-point-compactification
+    volume: G1

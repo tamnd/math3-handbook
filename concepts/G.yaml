@@ -543,3 +543,75 @@
     vi: [các đường túc bế]
   home: G3/01-space-curves/06-scv-special
   prerequisites: [osculating-circle, curvature]
+# G1 Topology, Chapter 5: Compactness.
+# top-compact-space generalizes metric-compact-set (N3), so metric-compact-set is a prerequisite.
+- id: top-compact-space
+  term:
+    en: compact space
+    vi: không gian compact
+  forms:
+    en: [compact, compact spaces, compact topological space]
+    vi: [compact, không gian tôpô compact]
+  home: G1/05-compact-spaces/01-tcpt-covers
+  prerequisites: [topology, subspace-topology, metric-compact-set]
+  mathlib: CompactSpace
+- id: hausdorff-space
+  term:
+    en: Hausdorff space
+    vi: không gian Hausdorff
+  forms:
+    en: [Hausdorff spaces, Hausdorff]
+    vi: [Hausdorff]
+  home: G1/05-compact-spaces/02-tcpt-hausdorff
+  prerequisites: [topology, top-open-set]
+  mathlib: T2Space
+- id: limit-point-compact
+  term:
+    en: limit point compact
+    vi: compact theo điểm tụ
+  forms:
+    en: [limit point compact space, limit point compactness]
+    vi: [không gian compact theo điểm tụ]
+  home: G1/05-compact-spaces/04-tcpt-variants
+  prerequisites: [top-limit-point, top-compact-space]
+  mathlib: none
+- id: countably-compact
+  term:
+    en: countably compact
+    vi: compact đếm được
+  forms:
+    en: [countably compact space, countable compactness]
+    vi: [không gian compact đếm được]
+  home: G1/05-compact-spaces/04-tcpt-variants
+  prerequisites: [top-compact-space, countable-set]
+  mathlib: none
+- id: locally-compact
+  term:
+    en: locally compact
+    vi: compact địa phương
+  forms:
+    en: [locally compact space, locally compact spaces, local compactness]
+    vi: [không gian compact địa phương]
+  home: G1/05-compact-spaces/05-tcpt-local
+  prerequisites: [top-compact-space, top-neighbourhood]
+  mathlib: LocallyCompactSpace
+- id: one-point-compactification
+  term:
+    en: one-point compactification
+    vi: compact hóa một điểm
+  forms:
+    en: [one-point compactifications, Alexandroff compactification]
+    vi: [compact hóa Alexandroff]
+  home: G1/05-compact-spaces/05-tcpt-local
+  prerequisites: [locally-compact, hausdorff-space]
+  mathlib: OnePoint
+- id: proper-map
+  term:
+    en: proper map
+    vi: ánh xạ riêng
+  forms:
+    en: [proper, proper maps]
+    vi: [riêng]
+  home: G1/05-compact-spaces/06-tcpt-proper
+  prerequisites: [top-compact-space, top-continuous-map]
+  mathlib: IsProperMap

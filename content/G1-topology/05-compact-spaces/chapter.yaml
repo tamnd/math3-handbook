@@ -1,0 +1,5 @@
+title: Compactness
+budget: 28
+concepts: [top-compact-space, hausdorff-space, limit-point-compact, countably-compact, locally-compact, one-point-compactification, proper-map]
+figures: [g1-tcpt-opening, g1-tcpt-fip, g1-tcpt-separate, g1-tcpt-tube, g1-tcpt-variants, g1-tcpt-omega-one, g1-tcpt-sphere, g1-tcpt-onepoint-n, g1-tcpt-proper]
+sources: [frechet1906, hausdorff1914, alexandroffurysohn1924, alexandroff1924, munkres2000, engelking1989, mathlib2026]
