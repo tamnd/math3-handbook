@@ -1,0 +1,9 @@
+title: "Tiền tự sinh ra tiền: lãi kép"
+budget: 20
+concepts: [compounding-period, effective-rate, depreciation]
+figures: [s18-cmpd-opening, s18-cmpd-ladder, s18-cmpd-race, s18-cmpd-steps, s18-cmpd-split, s18-cmpd-often, s18-cmpd-offers, s18-cmpd-card, s18-cmpd-deposits, s18-cmpd-savings, s18-cmpd-loan, s18-cmpd-car, s18-cmpd-inflation, s18-cmpd-question]
+sources: [oconnor2004st, maor1994, simmons1981, axler2012, wu2020c]
+source: content/S18-exponentials-and-logarithms/05-compound-interest/chapter.yaml
+source_hash: "18fd038a"
+translator: agent
+reviewed_by: ""
