@@ -14,7 +14,7 @@ Felix Hausdorff định nghĩa tính liên tục giữa các không gian tôpô 
 
 ## Đi tiếp từ đây
 
-Chương 3 dựng các không gian con, các tích và các thương như những tôpô đầu và tôpô cuối, và chứng minh rằng một ánh xạ liên tục vào một tích là một họ các ánh xạ liên tục vào các thừa số. Chương 4 và Chương 5 chứng minh rằng ánh xạ liên tục giữ nguyên tính liên thông và tính compact, và rằng một song ánh liên tục từ một không gian compact lên một không gian Hausdorff là một phép đồng phôi. Chương 6 tìm những không gian mà trong đó các dãy quyết định được tính liên tục, và Chương 8 thay các dãy bằng các lưới và các bộ lọc, những thứ quyết định được tính liên tục trong mọi không gian. Chương 12 đặt một tôpô lên tập các ánh xạ liên tục giữa hai không gian.
+Chương 3 dựng các không gian con, các tích và các thương như những tôpô đầu và tôpô cuối, và chứng minh rằng một ánh xạ liên tục vào một tích là một họ các ánh xạ liên tục vào các nhân tử. Chương 4 và Chương 5 chứng minh rằng ánh xạ liên tục giữ nguyên tính liên thông và tính compact, và rằng một song ánh liên tục từ một không gian compact lên một không gian Hausdorff là một phép đồng phôi. Chương 6 tìm những không gian mà trong đó các dãy quyết định được tính liên tục, và Chương 8 thay các dãy bằng các lưới và các bộ lọc, những thứ quyết định được tính liên tục trong mọi không gian. Chương 12 đặt một tôpô lên tập các ánh xạ liên tục giữa hai không gian.
 
 ## Sách khác
 

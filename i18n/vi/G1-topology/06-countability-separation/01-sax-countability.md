@@ -16,7 +16,7 @@ Một họ $\mathcal{B}_x$ các lân cận của một điểm $x$ là một cơ
 Một không gian là một **không gian thỏa tiên đề đếm được thứ hai** khi tôpô của nó có một cơ sở đếm được (@def:tsp-basis).
 :::
 
-Một không gian mêtric thỏa tiên đề đếm được thứ nhất, với các hình cầu $B(x, 1/n)$. Không gian $\mathbb{R}^n$ thỏa tiên đề đếm được thứ hai: các hình cầu có tâm hữu tỷ và bán kính hữu tỷ tạo thành một cơ sở đếm được. Một không gian con của một không gian thỏa tiên đề đếm được thứ hai cũng thỏa tiên đề đếm được thứ hai, vì các vết $B \cap A$ của một cơ sở đếm được tạo thành một cơ sở của không gian con $A$ (@def:spq-subspace).
+Một không gian mêtric thỏa tiên đề đếm được thứ nhất, với các hình cầu $B(x, 1/n)$. Không gian $\mathbb{R}^n$ thỏa tiên đề đếm được thứ hai: các hình cầu có tâm hữu tỉ và bán kính hữu tỉ tạo thành một cơ sở đếm được. Một không gian con của một không gian thỏa tiên đề đếm được thứ hai cũng thỏa tiên đề đếm được thứ hai, vì các vết $B \cap A$ của một cơ sở đếm được tạo thành một cơ sở của không gian con $A$ (@def:spq-subspace).
 
 N3 gọi một không gian mêtric là khả li khi nó có một tập con đếm được trù mật (@def:mtop-separable). Cùng những chữ đó có nghĩa trong mọi không gian tôpô: một tập $D \subseteq X$ là trù mật khi $\overline{D} = X$, và $X$ là một [[separable-space]] khi nó có một tập con đếm được trù mật. Tính chất đếm được cuối cùng làm yếu tính compact.
 
@@ -58,11 +58,11 @@ Phần 1 là @exr:sax-second-countable-proof. Với phần 2, một không gian 
 :::
 
 ::: proof
-Các khoảng $[x, x + 1/n)$ tạo thành một cơ sở lân cận đếm được tại $x$. Mỗi khoảng $[a, b)$ với $a < b$ chứa một số hữu tỷ, nên $\mathbb{Q}$ trù mật.
+Các khoảng $[x, x + 1/n)$ tạo thành một cơ sở lân cận đếm được tại $x$. Mỗi khoảng $[a, b)$ với $a < b$ chứa một số hữu tỉ, nên $\mathbb{Q}$ trù mật.
 
 Cho $\mathcal{B}$ là một cơ sở. Với mỗi $x$, tập $[x, x + 1)$ mở và chứa $x$, nên có một $B_x \in \mathcal{B}$ với $x \in B_x \subseteq [x, x + 1)$. Khi đó $x$ là phần tử nhỏ nhất của $B_x$, nên các điểm $x$ khác nhau cho các tập $B_x$ khác nhau. Vậy $\mathcal{B}$ không đếm được.
 
-Cho $\mathcal{U}$ là một phủ mở. Với mỗi $x$, chọn $U_x \in \mathcal{U}$ và $b_x > x$ với $[x, b_x) \subseteq U_x$. Cho $W$ là hợp của các khoảng mở $(x, b_x)$. Nó là một không gian con của $\mathbb{R}$ với tôpô thông thường, nên nó thỏa tiên đề đếm được thứ hai, và theo phần 1 của @thm:sax-second-countable, đếm được khoảng $(x_k, b_{x_k})$ phủ $W$. Cho $C = \mathbb{R} \setminus W$. Với $x < x'$ trong $C$ ta có $b_x \le x'$, vì $x' \notin (x, b_x)$. Vậy các khoảng $(x, b_x)$ với $x \in C$ đôi một không giao nhau. Mỗi khoảng chứa một số hữu tỷ, nên $C$ đếm được. Các tập $U_{x_k}$ phủ $W$, và các tập $U_x$ với $x \in C$ phủ $C$. Gộp lại, chúng tạo thành một phủ con đếm được.
+Cho $\mathcal{U}$ là một phủ mở. Với mỗi $x$, chọn $U_x \in \mathcal{U}$ và $b_x > x$ với $[x, b_x) \subseteq U_x$. Cho $W$ là hợp của các khoảng mở $(x, b_x)$. Nó là một không gian con của $\mathbb{R}$ với tôpô thông thường, nên nó thỏa tiên đề đếm được thứ hai, và theo phần 1 của @thm:sax-second-countable, đếm được khoảng $(x_k, b_{x_k})$ phủ $W$. Cho $C = \mathbb{R} \setminus W$. Với $x < x'$ trong $C$ ta có $b_x \le x'$, vì $x' \notin (x, b_x)$. Vậy các khoảng $(x, b_x)$ với $x \in C$ đôi một không giao nhau. Mỗi khoảng chứa một số hữu tỉ, nên $C$ đếm được. Các tập $U_{x_k}$ phủ $W$, và các tập $U_x$ với $x \in C$ phủ $C$. Gộp lại, chúng tạo thành một phủ con đếm được.
 :::
 
 Vậy đường thẳng Sorgenfrey không khả mêtric: theo phần 2 của @thm:sax-second-countable, một không gian mêtric khả li thì thỏa tiên đề đếm được thứ hai.

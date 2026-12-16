@@ -44,7 +44,7 @@ Cho $Y$ là một tập sắp thứ tự toàn phần với tôpô thứ tự c�
 :::
 
 ::: exercise exr:tcpt-product-factors {level=2}
-Cho $X \times Y$ là compact, và cho $Y$ khác rỗng. Chứng minh rằng $X$ là compact. Sau đó dùng bổ đề ống để chứng minh rằng phép chiếu $X \times Y \to X$ là một ánh xạ đóng khi $Y$ compact, và tìm một tập đóng của $\mathbb{R} \times \mathbb{R}$ có hình chiếu lên thừa số thứ nhất không đóng.
+Cho $X \times Y$ là compact, và cho $Y$ khác rỗng. Chứng minh rằng $X$ là compact. Sau đó dùng bổ đề ống để chứng minh rằng phép chiếu $X \times Y \to X$ là một ánh xạ đóng khi $Y$ compact, và tìm một tập đóng của $\mathbb{R} \times \mathbb{R}$ có hình chiếu lên nhân tử thứ nhất không đóng.
 :::
 
 ::: exercise exr:tcpt-lean {level=2 lean=true}
