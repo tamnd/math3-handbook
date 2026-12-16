@@ -1,0 +1,9 @@
+title: Hệ tuyến tính hệ số hằng và hàm mũ ma trận
+budget: 32
+concepts: [linear-system-constant-coefficients, phase-portrait, saddle-equilibrium, node-equilibrium, focus-equilibrium, center-equilibrium, trace-determinant-plane, variation-of-constants, characteristic-equation-ode, ode-undetermined-coefficients, resonance, laplace-transform]
+figures: [n4-lsys-opening, n4-lsys-saddle, n4-lsys-nodes, n4-lsys-spirals, n4-lsys-trace-det, n4-lsys-jordan-shear, n4-lsys-putzer, n4-lsys-forced, n4-lsys-resonance, n4-lsys-beats, n4-lsys-laplace-step]
+sources: [euler1743, laplace1812, putzer1966, molervanloan2003, deakin1981, deakin1982, deakin1992, hirsch2013, teschl2012, mathlib2026]
+source: content/N4-ordinary-differential-equations/02-linear-systems/chapter.yaml
+source_hash: "051795e6"
+translator: agent
+reviewed_by: ""
