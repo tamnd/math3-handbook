@@ -97,7 +97,7 @@ vì phần lẻ có tích phân bằng $0$. Ánh xạ $z \mapsto iz$ đưa mỗi
 :::
 
 ::: solution exr:cint-two-paths
-1. Trên nửa mặt phẳng phải, nhánh chính của logarit là một nguyên hàm, nên nửa bên phải cho $\log i - \log(-i) = \pi i$. Nửa bên trái là $e^{it}$ với $t$ đi từ $-\frac{\pi}{2}$ xuống $-\frac{3\pi}{2}$, và cho $\int i \, dt = -\pi i$.
+1. Trên nửa mặt phẳng phải, nhánh chính của lôgarit là một nguyên hàm, nên nửa bên phải cho $\log i - \log(-i) = \pi i$. Nửa bên trái là $e^{it}$ với $t$ đi từ $-\frac{\pi}{2}$ xuống $-\frac{3\pi}{2}$, và cho $\int i \, dt = -\pi i$.
 2. Đặt $L(z) = \log |z| + i\theta$ với $z = |z| e^{i\theta}$ và $0 < \theta < 2\pi$. Hàm này chỉnh hình trên mặt phẳng bị cắt dọc $[0, \infty)$, với $L' = 1/z$ và $L(-1) = \pi i$. Nửa bên trái của đường tròn nằm trong mặt phẳng này. Vậy tích phân bằng $L(i) - L(-i) = \frac{\pi i}{2} - \frac{3\pi i}{2} = -\pi i$.
 3. Tích phân bằng $\int_{-\pi/2}^{5\pi/2} i \, dt = 3\pi i$. Nếu $\gamma_1$ và $\gamma_2$ đi từ $-i$ tới $i$ thì $\gamma_1 - \gamma_2$ là đường cong đóng, và tích phân dọc nó bằng $2\pi i$ nhân chỉ số của nó đối với $0$. Vậy mọi giá trị đều nằm trong $\pi i + 2\pi i \mathbb{Z}$. Mỗi giá trị $\pi i + 2\pi i k$ đều xuất hiện: lấy nửa bên phải nối sau $k$ vòng quanh $C(0, 1)$ từ $-i$, đi ngược lại nếu $k < 0$.
 :::

@@ -23,7 +23,7 @@ Cho $f$ liên tục trên $S_R$ với mọi $R$ đủ lớn, và đặt $M(R) = 
 @fig:res-half-circle so sánh cận này với độ lớn thực sự của tích phân cho $f(z) = \frac{1}{1 + z^4}$. Trên $S_R$ với $R > 1$ ta có $|1 + z^4| \ge R^4 - 1$, nên $M(R) \le \frac{1}{R^4 - 1}$, và cận $\frac{\pi R}{R^4 - 1}$ giảm như $R^{-3}$.
 
 ::: figure fig:res-half-circle {fig=n5-res-half-circle width=0.6}
-Với $f(z) = \frac{1}{1 + z^4}$, cận $\frac{\pi R}{R^4 - 1}$ của @prop:res-arc-estimate (đường cong trên) và môđun của $\int_{S_R} f \, dz$ (đường cong dưới), với $1.5 \le R \le 6$, trên thang logarit. Tại $R = 2$ cận là $0.419$ và tích phân có môđun $0.081$. Cả hai đều giảm như $R^{-3}$.
+Với $f(z) = \frac{1}{1 + z^4}$, cận $\frac{\pi R}{R^4 - 1}$ của @prop:res-arc-estimate (đường cong trên) và môđun của $\int_{S_R} f \, dz$ (đường cong dưới), với $1.5 \le R \le 6$, trên thang lôgarit. Tại $R = 2$ cận là $0.419$ và tích phân có môđun $0.081$. Cả hai đều giảm như $R^{-3}$.
 :::
 
 ## Hàm hữu tỉ

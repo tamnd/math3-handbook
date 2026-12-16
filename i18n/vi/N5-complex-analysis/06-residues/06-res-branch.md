@@ -10,7 +10,7 @@ Các tích phân như $\int_0^\infty \frac{x^{a-1}}{1 + x} \, dx$ với $a$ khô
 
 ## Lũy thừa trên mặt phẳng có vết cắt
 
-Cho $\log$ là nhánh của logarit trên $\mathbb{C} \setminus [0, \infty)$ với $0 < \arg z < 2\pi$ (@def:cps-branch-log), sao cho $\log z = \ln |z| + i \arg z$. Đặt $z^{a-1} = e^{(a-1) \log z}$ trên cùng tập đó (@def:cps-power). Với $x > 0$, các giới hạn từ hai phía của vết cắt là
+Cho $\log$ là nhánh của lôgarit trên $\mathbb{C} \setminus [0, \infty)$ với $0 < \arg z < 2\pi$ (@def:cps-branch-log), sao cho $\log z = \ln |z| + i \arg z$. Đặt $z^{a-1} = e^{(a-1) \log z}$ trên cùng tập đó (@def:cps-power). Với $x > 0$, các giới hạn từ hai phía của vết cắt là
 $$ \lim_{y \to 0^+} (x + iy)^{a-1} = x^{a-1} , \qquad \lim_{y \to 0^-} (x + iy)^{a-1} = x^{a-1} e^{2\pi i (a - 1)} = x^{a-1} e^{2\pi i a} , $$ {#eq:res-two-edges}
 vì $\arg z \to 0$ từ phía trên và $\arg z \to 2\pi$ từ phía dưới.
 
@@ -36,9 +36,9 @@ Với $a = \frac12$ giá trị là $\pi$, điều mà phép thế $x = t^2$ xác
 
 Cùng phương pháp đó dùng được cho $\int_0^\infty x^{a-1} R(x) \, dx$ với một hàm hữu tỉ $R$ không có cực điểm trên $[0, \infty)$, khi tích phân hội tụ. Đáp số là $\frac{2\pi i}{1 - e^{2\pi i a}}$ nhân với tổng các thặng dư của $z^{a-1} R(z)$ (@exr:res-prove-keyhole).
 
-## Logarit
+## Lôgarit
 
-Một logarit trong hàm dưới dấu tích phân cho một bước nhảy khác, và thường có một tích phân chưa biết thứ hai xuất hiện cùng với nó. Khi đó một chu tuyến cho ra hai tích phân.
+Một lôgarit trong hàm dưới dấu tích phân cho một bước nhảy khác, và thường có một tích phân chưa biết thứ hai xuất hiện cùng với nó. Khi đó một chu tuyến cho ra hai tích phân.
 
 ::: example ex:res-log-integral (Tích phân của $\ln x/(1 + x^2)$)
 Ta tính $I = \int_0^\infty \frac{\ln x}{1 + x^2} \, dx$. Cho $\log$ là nhánh trên $\mathbb{C}$ bỏ đi trục ảo âm, với $-\frac{\pi}{2} < \arg z < \frac{3\pi}{2}$. Với $x > 0$ nó cho $\log x = \ln x$ và $\log(-x) = \ln x + i\pi$. Lấy tích phân $f(z) = \frac{\log z}{1 + z^2}$ dọc chu tuyến có vết lõm của @fig:res-indented. Cực điểm duy nhất bên trong là $i$, với thặng dư $\frac{\log i}{2i} = \frac{i\pi/2}{2i} = \frac{\pi}{4}$. Hai đoạn thẳng cộng lại cho
