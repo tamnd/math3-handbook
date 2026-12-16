@@ -1,0 +1,11 @@
+key: math3lean2026
+type: software
+authors: [The math3-lean contributors]
+last_names: [The math3-lean contributors]
+title: "math3-lean: the Lean library of the Math 3.0 handbook"
+version: v0.2.8
+commit: 58fce46914a4e237680aecf00e44d60c7614a55e
+year: 2026
+url: https://github.com/tamnd/math3-lean
+open: true
+note: The Lake package Math3 with one library for each volume, the libraries Exercises and Solutions, the attribute book in Math3/Core/Book.lean, the programs bookexport, checkaxioms and checkimports, and the script scripts/ci.sh. Lean and Mathlib v4.36.0.

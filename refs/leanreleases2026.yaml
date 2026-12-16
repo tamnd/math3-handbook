@@ -1,0 +1,11 @@
+key: leanreleases2026
+type: web
+authors: [Lean FRO]
+last_names: [Lean FRO]
+title: "Release notes, in: The Lean Language Reference"
+publisher: Lean FRO
+year: 2026
+url: https://lean-lang.org/doc/reference/latest/releases/
+accessed: 2026-12-16
+open: true
+note: The notes of each release of Lean 4 with its date, among them v4.35.0 of 12 October 2026, v4.36.0 of 16 November 2026 and v4.37.0 of 14 December 2026.

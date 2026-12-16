@@ -1,0 +1,10 @@
+key: elan2026
+type: software
+authors: [The elan contributors]
+last_names: [The elan contributors]
+title: "elan: the Lean version manager"
+version: v4.5.0
+year: 2026
+url: https://github.com/leanprover/elan
+open: true
+note: The small tool that installs versions of Lean and picks, in each folder, the version named in the file lean-toolchain, downloading it first if needed. Its README calls it a fork of rustup, the version manager of Rust.

@@ -2213,6 +2213,28 @@
     en: [dependency graphs]
   home: F4/10-large-projects/02-blue-blueprint
   prerequisites: [directed-acyclic-graph, formalization]
+- id: book-tie
+  term:
+    en: book tie
+    vi: liên kết sách
+  forms:
+    en: [book ties]
+  home: F4/11-math3-lean/02-m3l-attribute
+  prerequisites: [formal-statement, namespace]
+- id: continuous-integration
+  term:
+    en: continuous integration
+    vi: tích hợp liên tục
+  home: F4/11-math3-lean/03-m3l-checks
+  prerequisites: [standard-axioms, sorry-placeholder, import-graph]
+- id: toolchain-pin
+  term:
+    en: toolchain pin
+    vi: ghim bộ công cụ
+  forms:
+    en: [toolchain pins]
+  home: F4/11-math3-lean/04-m3l-pin
+  prerequisites: [mathlib]
 - id: compactness-theorem
   term:
     en: compactness theorem for first-order logic

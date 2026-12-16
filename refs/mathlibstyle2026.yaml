@@ -1,0 +1,11 @@
+key: mathlibstyle2026
+type: web
+authors: [The mathlib Community]
+last_names: [The mathlib Community]
+title: Library style guidelines
+publisher: Mathlib
+year: 2026
+url: https://mathlib.org/contribute/style.html
+accessed: 2026-12-16
+open: true
+note: The rules for code in Mathlib. The part on deprecation says that a renamed declaration keeps a deprecated alias to the new name, that the attribute deprecated needs the date of the deprecation, and that deprecated declarations can be deleted after six months.
