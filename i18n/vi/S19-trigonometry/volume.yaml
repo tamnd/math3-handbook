@@ -1,0 +1,25 @@
+code: S19
+title: Lượng giác
+slug: trigonometry
+level: high
+grades: [10, 11]
+budget: 340
+prerequisites: [S16, S17]
+lean_lib: S19
+chapters:
+  - 01-right-triangles
+  - 02-special-angles
+  - 03-heights-distances
+  - 04-sine-cosine-laws
+  - 05-any-angle
+  - 06-radians
+  - 07-waves
+  - 08-identities
+  - 09-addition-formulas
+  - 10-double-half-angles
+  - 11-inverse-trig
+  - 12-trig-equations
+source: content/S19-trigonometry/volume.yaml
+source_hash: "8b85371a"
+translator: agent
+reviewed_by: ""

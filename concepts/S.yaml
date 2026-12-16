@@ -7309,7 +7309,7 @@
 - id: law-of-cosines
   term:
     en: law of cosines
-    vi: định lý cosin
+    vi: định lý côsin
   forms:
     en: [cosine rule]
   home: S19/04-sine-cosine-laws/03-law-cosines
