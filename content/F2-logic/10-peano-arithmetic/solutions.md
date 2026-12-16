@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:pa-two-kinds
 1. The successor is injective on $\mathbb{N}$ and maps $\infty$ to itself, so it is injective, and $0$ is not a value. The induction axiom fails: $\mathbb{N}$ contains $0$ and is closed under $s$, but it misses $\infty$.
 2. The sentence is $\bigl( (0 = 0 \vee \exists y \, (0 = S(y))) \wedge \forall x \, (\varphi(x) \to \varphi(S(x))) \bigr) \to \forall x \, \varphi(x)$. It is true in $\mathfrak{N}$ because its conclusion is true: each $n$ is $0$ or $m + 1$.
-3. With parameters $\bar{b}$, the sentence $\mathrm{I}_\varphi$ starts with $\forall \bar{y}$, and it is true in $\mathfrak{N}$, so it holds in $\mathfrak{M}$ for each choice of $\bar{b}$. If $\varphi(x, \bar{b})$ defined the set $S$, it would hold at $0$ and pass from $x$ to $S(x)$, so $\mathrm{I}_\varphi$ would make it hold at $c$.
+3. With parameters $\bar{b}$, the sentence $\mathrm{I}_\varphi$ starts with $\forall \bar{y}$, and it is true in $\mathfrak{N}$, so it holds in $\mathfrak{M}$ for each choice of $\bar{b}$. If $\varphi(x, \bar{b})$ defined the set $A$, it would hold at $0$ and pass from $x$ to $S(x)$, so $\mathrm{I}_\varphi$ would make it hold at $c$.
 :::
 
 ::: answer chk:pa-axioms

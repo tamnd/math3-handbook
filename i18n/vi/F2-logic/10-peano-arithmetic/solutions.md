@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F2-logic/10-peano-arithmetic/solutions.md
-source_hash: "c11014b2"
+source_hash: "8c672023"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:pa-two-kinds
 1. Hàm kế tiếp là đơn ánh trên $\mathbb{N}$ và biến $\infty$ thành chính nó, nên nó là đơn ánh, và $0$ không là một giá trị. Tiên đề quy nạp không đúng: $\mathbb{N}$ chứa $0$ và đóng với $s$, nhưng không chứa $\infty$.
 2. Câu đó là $\bigl( (0 = 0 \vee \exists y \, (0 = S(y))) \wedge \forall x \, (\varphi(x) \to \varphi(S(x))) \bigr) \to \forall x \, \varphi(x)$. Nó đúng trong $\mathfrak{N}$ vì kết luận của nó đúng: mỗi $n$ là $0$ hoặc là $m + 1$.
-3. Với các tham số $\bar{b}$, câu $\mathrm{I}_\varphi$ bắt đầu bằng $\forall \bar{y}$, và nó đúng trong $\mathfrak{N}$, nên nó đúng trong $\mathfrak{M}$ với mỗi cách chọn $\bar{b}$. Nếu $\varphi(x, \bar{b})$ định nghĩa tập $S$, nó sẽ đúng tại $0$ và truyền từ $x$ sang $S(x)$, nên $\mathrm{I}_\varphi$ sẽ buộc nó đúng tại $c$.
+3. Với các tham số $\bar{b}$, câu $\mathrm{I}_\varphi$ bắt đầu bằng $\forall \bar{y}$, và nó đúng trong $\mathfrak{N}$, nên nó đúng trong $\mathfrak{M}$ với mỗi cách chọn $\bar{b}$. Nếu $\varphi(x, \bar{b})$ định nghĩa tập $A$, nó sẽ đúng tại $0$ và truyền từ $x$ sang $S(x)$, nên $\mathrm{I}_\varphi$ sẽ buộc nó đúng tại $c$.
 :::
 
 ::: answer chk:pa-axioms

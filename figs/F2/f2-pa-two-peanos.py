@@ -1,8 +1,8 @@
 """F2, Chapter 10, fig:pa-two-peanos. Left: in a Peano system, a set that contains the start and is closed under the
-successor is everything. Right: in a nonstandard model M, the set S of values of numerals contains 0 and is closed
+successor is everything. Right: in a nonstandard model M, the set A of values of numerals contains 0 and is closed
 under S but misses the block of c.
 
-The program checks that the region S on the right contains the standard points and none of the points of the block.
+The program checks that the region A on the right contains the standard points and none of the points of the block.
 """
 
 from mhb.figlib import FULL, figure
@@ -10,13 +10,13 @@ from mhb.figlib import FULL, figure
 H_IN = 1.45
 STD = [0.6 + 0.75 * k for k in range(4)]
 BLOCK = [4.6, 5.3, 6.0]
-S_RIGHT = (0.3, 3.75)
-assert all(S_RIGHT[0] < x < S_RIGHT[1] for x in STD) and all(not S_RIGHT[0] < x < S_RIGHT[1] for x in BLOCK)
+A_RIGHT = (0.3, 3.75)
+assert all(A_RIGHT[0] < x < A_RIGHT[1] for x in STD) and all(not A_RIGHT[0] < x < A_RIGHT[1] for x in BLOCK)
 
 ALT = ("Two panels. Left, titled Peano system: points 0, 1, 2, 3 joined by successor arrows and followed by dots, "
-       "all inside one shaded box labelled S equals P. Right, titled nonstandard model M: points 0, 1, 2, 3 with "
-       "arrows inside a dashed accent box labelled S, and further right outside the box the points c minus 1, c, "
-       "c plus 1 of a nonstandard block. A note says that S contains 0 and is closed under S, but S is not M.")
+       "all inside one shaded box labelled A equals P. Right, titled nonstandard model M: points 0, 1, 2, 3 with "
+       "arrows inside a dashed accent box labelled A, and further right outside the box the points c minus 1, c, "
+       "c plus 1 of a nonstandard block. A note says that A contains 0 and is closed under S, but A is not M.")
 
 
 @figure("f2-pa-two-peanos", size=(FULL, H_IN), alt=ALT)
@@ -31,11 +31,11 @@ def two_peanos(c):
         c.point((x, y), label=rf"{i}", pos="below", size="footnotesize")
         c.arrow((x + 0.12, y + 0.05), (x + 0.63, y + 0.05), color="muted", width=0.5)
     c.label((3.95, y), r"\cdots", pos="center", size="footnotesize")
-    c.label((2.4, y - 0.55), r"S = P", pos="below", size="footnotesize", color="accent")
+    c.label((2.4, y - 0.55), r"A = P", pos="below", size="footnotesize", color="accent")
     # right panel
     x0 = 6.6
     c.text((x0 + 3.2, H - 0.2), "nonstandard model M", pos="below", size="footnotesize")
-    c.rounded_rect(x0 + S_RIGHT[0], y - 0.5, x0 + S_RIGHT[1], y + 0.4, 0.2, color="accent", dash="dashed",
+    c.rounded_rect(x0 + A_RIGHT[0], y - 0.5, x0 + A_RIGHT[1], y + 0.4, 0.2, color="accent", dash="dashed",
                    width=0.6)
     for i, x in enumerate(STD):
         c.point((x0 + x, y), label=rf"{i}", pos="below", size="footnotesize")
@@ -46,6 +46,6 @@ def two_peanos(c):
         c.point((x0 + x, y), label=lab, pos="below", size="footnotesize")
     c.label((x0 + 4.1, y), r"\cdots", pos="center", size="footnotesize")
     c.label((x0 + 6.45, y), r"\cdots", pos="center", size="footnotesize")
-    c.label((x0 + 2.0, y - 0.5), r"S", pos="below", size="footnotesize", color="accent")
-    c.label((x0 + 3.2, 0.25), r"0 \in S,\ S \text{ closed under } S,\ S \neq M", size="footnotesize",
+    c.label((x0 + 2.0, y - 0.5), r"A", pos="below", size="footnotesize", color="accent")
+    c.label((x0 + 3.2, 0.25), r"0 \in A,\ A \text{ closed under } S,\ A \neq M", size="footnotesize",
             pos="center")
