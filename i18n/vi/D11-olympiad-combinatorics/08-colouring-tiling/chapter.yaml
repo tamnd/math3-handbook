@@ -1,0 +1,9 @@
+title: "Lập luận tô màu và cách lát"
+budget: 28
+concepts: [board-tiling, colouring-argument, polyomino]
+figures: [d11-tile-opening, d11-tile-gomory, d11-tile-strips, d11-tile-tromino, d11-tile-t-tetromino, d11-tile-integer-side, d11-tile-solitaire, d11-tile-knight, d11-tile-two-by-n, d11-tile-three-by-n]
+sources: [golomb1954, golomb1994, honsberger1973, debruijn1969, walkup1965, wagon1987, imo1993, imo2004, kasteleyn1961, temperley1961, schwenk1991, engel1998]
+source: content/D11-olympiad-combinatorics/08-colouring-tiling/chapter.yaml
+source_hash: "f347c049"
+translator: agent
+reviewed_by: ""
