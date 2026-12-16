@@ -25,6 +25,9 @@ By @eq:gf-convolution, the coefficient of $x^n$ in $\hat{A}(x) \hat{B}(x)$ is
 $$ \sum_{k=0}^{n} \frac{a_k}{k!} \cdot \frac{b_{n-k}}{(n-k)!} = \frac{1}{n!} \sum_{k=0}^{n} \frac{n!}{k! \, (n-k)!} a_k b_{n-k} = \frac{c_n}{n!} . $$
 :::
 
+::: lean prop:gf-binomial-convolution
+:::
+
 The counting meaning is the labelled form of the product rule. Suppose that $a_k$ counts the structures of a kind $\mathcal{A}$ on each set of $k$ labels, and $b_k$ the structures of a kind $\mathcal{B}$. On the set $[n]$, choose the set $S$ of labels for the $\mathcal{A}$ part, put an $\mathcal{A}$ structure on $S$ and a $\mathcal{B}$ structure on $[n] \setminus S$. If $\lvert S \rvert = k$, there are $\binom{n}{k}$ choices of $S$, then $a_k$ choices on $S$ and $b_{n-k}$ choices on the rest. So the number of such pairs of structures on $[n]$ is $c_n$, and their exponential generating function is $\hat{A}(x)\hat{B}(x)$.
 
 By induction the product of $j$ exponential generating functions counts the ways to split $[n]$ into $j$ labelled sets $S_1, \dots, S_j$, some possibly empty, and to put a structure of the $i$th kind on $S_i$.

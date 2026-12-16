@@ -1,7 +1,7 @@
 ---
 title: Các số Catalan
 source: content/D1-discrete-mathematics/07-generating-functions/04-catalan-numbers.md
-source_hash: "0f1eddb6"
+source_hash: "fb3d816a"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ C(x) = 1 + x \, C(x)^2 . $$ {#eq:gf-catalan-equation}
 
 ::: proof
 Theo @eq:gf-convolution, hệ số của $x^n$ trong $C(x)^2$ là $\sum_{k=0}^n C_k C_{n-k} = C_{n+1}$. Vậy hệ số của $x^{n+1}$ trong $x C(x)^2$ là $C_{n+1}$ với mỗi $n \ge 0$, và hệ số tự do của nó bằng 0. Cộng thêm 1 cho hệ số tự do $C_0 = 1$.
+:::
+
+::: lean prop:gf-catalan-equation
 :::
 
 ## Công thức

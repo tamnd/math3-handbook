@@ -41,6 +41,9 @@ $$ \sum_{k + l = n} \Bigl( \sum_{i + j = k} a_i b_j \Bigr) c_l = \sum_{i + j + l
 a sum over the triples $(i, j, l)$ of integers $i, j, l \ge 0$ with $i + j + l = n$. The same computation for $A(x) (B(x) C(x))$ gives the same sum, so the product is associative. The coefficient of $x^n$ in $A(x)(B(x) + C(x))$ is $\sum a_k (b_{n-k} + c_{n-k})$, which is the coefficient in $A(x) B(x) + A(x) C(x)$. Last, the product with $1$ has $c_n = 1 \cdot a_n$.
 :::
 
+::: lean prop:convolution-product
+:::
+
 A sequence $(c_n)$ made from $(a_n)$ and $(b_n)$ by @eq:gf-convolution is the convolution of the two sequences. @fig:gf-convolution shows where its terms come from. Write the products $a_i b_j$ in a table, with $i$ along the columns and $j$ along the rows. Then $c_n$ is the sum of the table entries on the diagonal $i + j = n$.
 
 ::: figure fig:gf-convolution {fig=d1-convolution width=0.85}

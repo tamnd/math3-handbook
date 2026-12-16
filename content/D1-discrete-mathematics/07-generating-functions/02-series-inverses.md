@@ -16,6 +16,9 @@ In particular $(1 - x)(1 + x + x^2 + \dots) = 1$.
 By @eq:gf-convolution with $a_0 = 1$, $a_1 = -c$ and $a_k = 0$ for $k \ge 2$, the coefficient of $x^n$ in the product is $c^n - c \cdot c^{n-1} = 0$ for $n \ge 1$, and $1$ for $n = 0$.
 :::
 
+::: lean thm:geometric-series-formal
+:::
+
 With finite sums this is the school formula $(1 - c)(1 + c + \dots + c^{n-1}) = 1 - c^n$. In the formal world the term $c^n x^n$ moves to higher and higher powers of $x$ and does not appear in any fixed coefficient, so the right side is exactly 1.
 
 ## Inverses

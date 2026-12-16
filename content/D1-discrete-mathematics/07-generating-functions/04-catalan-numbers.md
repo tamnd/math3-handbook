@@ -21,6 +21,9 @@ $$ C(x) = 1 + x \, C(x)^2 . $$ {#eq:gf-catalan-equation}
 By @eq:gf-convolution, the coefficient of $x^n$ in $C(x)^2$ is $\sum_{k=0}^n C_k C_{n-k} = C_{n+1}$. So the coefficient of $x^{n+1}$ in $x C(x)^2$ is $C_{n+1}$ for each $n \ge 0$, and its constant term is 0. Adding 1 gives the constant term $C_0 = 1$.
 :::
 
+::: lean prop:gf-catalan-equation
+:::
+
 ## The formula
 
 With numbers in place of series, the quadratic formula would solve @eq:gf-catalan-equation as $C = \frac{1 - \sqrt{1 - 4x}}{2x}$. We have no square roots of series in this chapter, but the idea behind the formula still works. The quadratic formula comes from completing the square, and so does the next proof.

@@ -31,6 +31,9 @@ The generating function of the partition numbers is
 $$ \sum_{n \ge 0} p(n) \, x^n = \prod_{k \ge 1} \frac{1}{1 - x^k} = \frac{1}{(1 - x)(1 - x^2)(1 - x^3) \cdots} . $$ {#eq:gf-euler-product}
 :::
 
+::: lean thm:euler-partition-product
+:::
+
 The same argument counts the partitions with other conditions on the parts. If the parts must lie in a set $S$ of positive integers, keep only the factors $\frac{1}{1 - x^k}$ with $k \in S$. If each part may occur at most once, a part $k$ is used $m_k = 0$ or $1$ times. Then the factor for $k$ is $1 + x^k$, and
 $$ \sum_{n \ge 0} q(n) \, x^n = \prod_{k \ge 1} (1 + x^k) , $$ {#eq:gf-distinct-product}
 where $q(n)$ counts the partitions of $n$ into distinct parts. The coefficient of $x^n$ in $\prod_{k=1}^{K} (1 + x^k)$ again stops changing when $K \ge n$.

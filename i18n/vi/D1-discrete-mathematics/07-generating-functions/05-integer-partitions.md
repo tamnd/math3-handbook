@@ -1,7 +1,7 @@
 ---
 title: Phân hoạch số nguyên
 source: content/D1-discrete-mathematics/07-generating-functions/05-integer-partitions.md
-source_hash: "4a2e6417"
+source_hash: "d6ac0d92"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Ta dùng điều này để định nghĩa một tích vô hạn các chuỗi. C
 ::: theorem thm:euler-partition-product (Tích Euler cho phân hoạch)
 Hàm sinh của các số phân hoạch là
 $$ \sum_{n \ge 0} p(n) \, x^n = \prod_{k \ge 1} \frac{1}{1 - x^k} = \frac{1}{(1 - x)(1 - x^2)(1 - x^3) \cdots} . $$ {#eq:gf-euler-product}
+:::
+
+::: lean thm:euler-partition-product
 :::
 
 Cùng lập luận đó đếm các phân hoạch với các điều kiện khác trên các phần. Nếu các phần phải nằm trong một tập $S$ các số nguyên dương, chỉ giữ các nhân tử $\frac{1}{1 - x^k}$ với $k \in S$. Nếu mỗi phần xuất hiện nhiều nhất một lần, một phần $k$ được dùng $m_k = 0$ hoặc $1$ lần. Khi đó nhân tử cho $k$ là $1 + x^k$, và

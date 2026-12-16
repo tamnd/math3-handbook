@@ -1,7 +1,7 @@
 ---
 title: Dãy như chuỗi lũy thừa
 source: content/D1-discrete-mathematics/07-generating-functions/01-formal-power-series.md
-source_hash: "7e4aff65"
+source_hash: "8c791d15"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Tích này khớp với tích của các đa thức, và nó giao hoán và kế
 Với các đa thức, hệ số của $x^n$ trong tích là cùng tổng đó, với $a_k = 0$ hoặc $b_{n-k} = 0$ cho các chỉ số lớn. Tổng @eq:gf-convolution là tổng của $a_i b_j$ trên các cặp $(i, j)$ số nguyên $i, j \ge 0$ với $i + j = n$. Mô tả này không đổi khi ta hoán đổi $A$ và $B$, nên tích giao hoán. Hệ số của $x^n$ trong $(A(x) B(x)) C(x)$ là
 $$ \sum_{k + l = n} \Bigl( \sum_{i + j = k} a_i b_j \Bigr) c_l = \sum_{i + j + l = n} a_i b_j c_l , $$
 một tổng trên các bộ ba $(i, j, l)$ số nguyên $i, j, l \ge 0$ với $i + j + l = n$. Cùng phép tính đó cho $A(x) (B(x) C(x))$ cho cùng tổng, nên tích kết hợp. Hệ số của $x^n$ trong $A(x)(B(x) + C(x))$ là $\sum a_k (b_{n-k} + c_{n-k})$, chính là hệ số trong $A(x) B(x) + A(x) C(x)$. Cuối cùng, tích với $1$ có $c_n = 1 \cdot a_n$.
+:::
+
+::: lean prop:convolution-product
 :::
 
 Một dãy $(c_n)$ tạo từ $(a_n)$ và $(b_n)$ bằng @eq:gf-convolution là tích chập của hai dãy. @fig:gf-convolution cho thấy các số hạng của nó đến từ đâu. Viết các tích $a_i b_j$ vào một bảng, với $i$ theo các cột và $j$ theo các hàng. Khi đó $c_n$ là tổng các phần tử của bảng trên đường chéo $i + j = n$.

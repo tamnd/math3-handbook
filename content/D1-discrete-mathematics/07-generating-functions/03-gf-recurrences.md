@@ -29,6 +29,9 @@ exactly when $A(x) Q(x)$ is a polynomial $P(x)$ of degree less than $k$. Then $A
 Set $a_m = 0$ for $m < 0$. By @eq:gf-convolution, the coefficient of $x^n$ in $A(x) Q(x)$ is $a_n - c_1 a_{n-1} - \dots - c_k a_{n-k}$. This coefficient is 0 for each $n \ge k$ exactly when the rule holds for each $n \ge k$, and this is what it means for $A(x)Q(x)$ to be a polynomial of degree less than $k$. Since $Q$ has the constant term 1, it has an inverse (@prop:gf-inverse), and $A = P/Q$. The coefficients of $P$ are the coefficients of $x^n$ in $AQ$ for $n < k$, and they use $a_0, \dots, a_{n}$ only.
 :::
 
+::: lean thm:gf-rational
+:::
+
 The polynomial $Q$ is the characteristic polynomial of Chapter 6 written backwards. The characteristic polynomial of the rule is $\chi(x) = x^k - c_1 x^{k-1} - \dots - c_k$ (@def:recurrence-characteristic-polynomial), and $Q(x) = x^k \chi(1/x)$. If $\chi(x) = (x - r_1)^{m_1} \cdots (x - r_s)^{m_s}$ with distinct roots $r_i$, then
 $$ Q(x) = x^{m_1}\Bigl(\frac{1}{x} - r_1\Bigr)^{m_1} \cdots \, x^{m_s} \Bigl(\frac{1}{x} - r_s\Bigr)^{m_s} = (1 - r_1 x)^{m_1} \cdots (1 - r_s x)^{m_s} , $$
 since $m_1 + \dots + m_s = k$. So the roots of $\chi$ appear in $Q$ as factors $1 - r x$. If $c_k \ne 0$, no root is 0.

@@ -1,7 +1,7 @@
 ---
 title: Hàm sinh mũ
 source: content/D1-discrete-mathematics/07-generating-functions/06-exponential-gf.md
-source_hash: "dda65885"
+source_hash: "26176b06"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ c_n = \sum_{k=0}^{n} \binom{n}{k} a_k b_{n-k} . $$ {#eq:gf-binomial-convoluti
 ::: proof
 Theo @eq:gf-convolution, hệ số của $x^n$ trong $\hat{A}(x) \hat{B}(x)$ là
 $$ \sum_{k=0}^{n} \frac{a_k}{k!} \cdot \frac{b_{n-k}}{(n-k)!} = \frac{1}{n!} \sum_{k=0}^{n} \frac{n!}{k! \, (n-k)!} a_k b_{n-k} = \frac{c_n}{n!} . $$
+:::
+
+::: lean prop:gf-binomial-convolution
 :::
 
 Ý nghĩa đếm là dạng có nhãn của quy tắc nhân. Giả sử $a_k$ đếm các cấu trúc loại $\mathcal{A}$ trên mỗi tập $k$ nhãn, và $b_k$ đếm các cấu trúc loại $\mathcal{B}$. Trên tập $[n]$, chọn tập $S$ các nhãn cho phần $\mathcal{A}$, đặt một cấu trúc $\mathcal{A}$ lên $S$ và một cấu trúc $\mathcal{B}$ lên $[n] \setminus S$. Nếu $\lvert S \rvert = k$, có $\binom{n}{k}$ cách chọn $S$, rồi $a_k$ lựa chọn trên $S$ và $b_{n-k}$ lựa chọn trên phần còn lại. Vậy số các cặp cấu trúc như vậy trên $[n]$ là $c_n$, và hàm sinh mũ của chúng là $\hat{A}(x)\hat{B}(x)$.

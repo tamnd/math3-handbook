@@ -1,7 +1,7 @@
 ---
 title: Hệ thức truy hồi và phân thức đơn giản
 source: content/D1-discrete-mathematics/07-generating-functions/03-gf-recurrences.md
-source_hash: "e6e38503"
+source_hash: "3eef4309"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ khi và chỉ khi $A(x) Q(x)$ là một đa thức $P(x)$ bậc nhỏ hơn $k$. 
 
 ::: proof
 Đặt $a_m = 0$ với $m < 0$. Theo @eq:gf-convolution, hệ số của $x^n$ trong $A(x) Q(x)$ là $a_n - c_1 a_{n-1} - \dots - c_k a_{n-k}$. Hệ số này bằng 0 với mọi $n \ge k$ khi và chỉ khi quy tắc đúng với mọi $n \ge k$, và đó chính là điều kiện để $A(x)Q(x)$ là một đa thức bậc nhỏ hơn $k$. Vì $Q$ có hệ số tự do 1, nó có nghịch đảo (@prop:gf-inverse), và $A = P/Q$. Các hệ số của $P$ là các hệ số của $x^n$ trong $AQ$ với $n < k$, và chúng chỉ dùng $a_0, \dots, a_{n}$.
+:::
+
+::: lean thm:gf-rational
 :::
 
 Đa thức $Q$ là đa thức đặc trưng của Chương 6 viết theo thứ tự ngược. Đa thức đặc trưng của quy tắc là $\chi(x) = x^k - c_1 x^{k-1} - \dots - c_k$ (@def:recurrence-characteristic-polynomial), và $Q(x) = x^k \chi(1/x)$. Nếu $\chi(x) = (x - r_1)^{m_1} \cdots (x - r_s)^{m_s}$ với các nghiệm phân biệt $r_i$ thì

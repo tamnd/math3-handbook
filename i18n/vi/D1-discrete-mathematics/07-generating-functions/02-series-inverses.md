@@ -1,7 +1,7 @@
 ---
 title: Chuỗi hình học và các họ hàng của nó
 source: content/D1-discrete-mathematics/07-generating-functions/02-series-inverses.md
-source_hash: "87ddef28"
+source_hash: "6d93895d"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ (1 - cx) \sum_{n \ge 0} c^n x^n = 1 . $$
 
 ::: proof
 Theo @eq:gf-convolution với $a_0 = 1$, $a_1 = -c$ và $a_k = 0$ với $k \ge 2$, hệ số của $x^n$ trong tích là $c^n - c \cdot c^{n-1} = 0$ với $n \ge 1$, và là $1$ với $n = 0$.
+:::
+
+::: lean thm:geometric-series-formal
 :::
 
 Với các tổng hữu hạn, đây là công thức phổ thông $(1 - c)(1 + c + \dots + c^{n-1}) = 1 - c^n$. Trong thế giới hình thức, số hạng $c^n x^n$ dời lên các lũy thừa ngày càng cao của $x$ và không xuất hiện trong bất kỳ hệ số cố định nào, nên vế phải đúng bằng 1.
