@@ -1,0 +1,9 @@
+title: "Sóng: đồ thị của sin và côsin"
+budget: 24
+concepts: [periodic-function, function-period, amplitude, midline, sinusoid, phase-shift]
+figures: [s19-wav-opening, s19-wav-unwrap, s19-wav-sine, s19-wav-cosine, s19-wav-stretch, s19-wav-shift, s19-wav-tangent, s19-wav-tide]
+sources: [gelfand2001, axler2012, lang1971, maor1998]
+source: content/S19-trigonometry/07-waves/chapter.yaml
+source_hash: "a0efc2cd"
+translator: agent
+reviewed_by: ""
