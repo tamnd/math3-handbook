@@ -1,0 +1,5 @@
+title: Labelled structures and the exponential formula
+budget: 30
+concepts: [labelled-class, labelled-product, set-construction, labelled-cycle-construction, exponential-formula, connected-labelled-graph, functional-graph, alternating-permutation, euler-zigzag-number]
+figures: [d2-lbl-opening, d2-lbl-relabel, d2-lbl-dictionary, d2-lbl-components, d2-lbl-connected-table, d2-lbl-permutation-cycles, d2-lbl-mapping, d2-lbl-alternating, d2-lbl-boustrophedon, d2-lbl-tree-equation]
+sources: [andre1879, riddell1953, gilbert1956, joyal1981, millar1996, dobinski1877, flajolet2009, stanley1999, stanley2012, wilf2006, cayley1889]

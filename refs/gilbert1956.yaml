@@ -1,0 +1,10 @@
+key: gilbert1956
+type: article
+authors: [E. N. Gilbert]
+title: "Enumeration of Labelled Graphs"
+journal: Canadian Journal of Mathematics
+volume: 8
+year: 1956
+pages: 405-411
+doi: 10.4153/CJM-1956-046-2
+note: Counts the connected graphs on labelled vertices by their number of lines, with variants that allow slings and multiple lines.

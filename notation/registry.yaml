@@ -2650,6 +2650,15 @@ symbols:
     meaning: the class CYC(B) of the nonempty sequences of objects of a class B up to rotation
     concept: cycle-construction
     volume: D2
+  # D2 Combinatorics, Chapter 8
+  - latex: '. \star .'
+    meaning: the labelled product A * B of two labelled classes, with the labels shared out in all ways
+    concept: labelled-product
+    volume: D2
+  - latex: '\operatorname{SET}(.)'
+    meaning: the class SET(A) of the finite sets of objects of a labelled class A, with the labels shared out
+    concept: set-construction
+    volume: D2
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices

@@ -1726,6 +1726,87 @@
     vi: [các cây có gốc không gán nhãn]
   home: D2/07-symbolic-method/06-smb-trees
   prerequisites: [rooted-tree, multiset-construction]
+- id: labelled-class
+  term:
+    en: labelled class
+    vi: lớp gán nhãn
+  forms:
+    en: [labelled classes]
+    vi: [các lớp gán nhãn]
+  home: D2/08-labelled-structures/01-lbl-classes
+  prerequisites: [exponential-generating-function, combinatorial-class]
+- id: labelled-product
+  term:
+    en: labelled product
+    vi: tích gán nhãn
+  forms:
+    en: [labelled products]
+    vi: [các tích gán nhãn]
+  home: D2/08-labelled-structures/02-lbl-constructions
+  prerequisites: [labelled-class, binomial-coefficient]
+- id: set-construction
+  term:
+    en: set construction
+    vi: phép dựng tập hợp
+  forms:
+    en: [set constructions]
+    vi: [các phép dựng tập hợp]
+  home: D2/08-labelled-structures/02-lbl-constructions
+  prerequisites: [labelled-product]
+- id: labelled-cycle-construction
+  term:
+    en: labelled cycle construction
+    vi: phép dựng chu trình gán nhãn
+  forms:
+    en: [labelled cycle constructions]
+    vi: [các phép dựng chu trình gán nhãn]
+  home: D2/08-labelled-structures/02-lbl-constructions
+  prerequisites: [labelled-product, cycle-decomposition]
+- id: exponential-formula
+  term:
+    en: exponential formula
+    vi: công thức mũ
+  forms:
+    en: [exponential formulas]
+    vi: [các công thức mũ]
+  home: D2/08-labelled-structures/03-lbl-exponential-formula
+  prerequisites: [set-construction]
+- id: connected-labelled-graph
+  term:
+    en: connected labelled graph
+    vi: đồ thị gán nhãn liên thông
+  forms:
+    en: [connected labelled graphs]
+    vi: [các đồ thị gán nhãn liên thông]
+  home: D2/08-labelled-structures/03-lbl-exponential-formula
+  prerequisites: [connected-graph, exponential-formula]
+- id: functional-graph
+  term:
+    en: functional graph
+    vi: đồ thị hàm
+  forms:
+    en: [functional graphs]
+    vi: [các đồ thị hàm]
+  home: D2/08-labelled-structures/05-lbl-trees
+  prerequisites: [rooted-tree, set-construction]
+- id: alternating-permutation
+  term:
+    en: alternating permutation
+    vi: hoán vị luân phiên
+  forms:
+    en: [alternating permutations]
+    vi: [các hoán vị luân phiên]
+  home: D2/08-labelled-structures/06-lbl-alternating
+  prerequisites: [labelled-class]
+- id: euler-zigzag-number
+  term:
+    en: Euler zigzag number
+    vi: số zigzag Euler
+  forms:
+    en: [Euler zigzag numbers]
+    vi: [các số zigzag Euler]
+  home: D2/08-labelled-structures/06-lbl-alternating
+  prerequisites: [alternating-permutation]
 - id: maximum-matching
   term:
     en: maximum matching
