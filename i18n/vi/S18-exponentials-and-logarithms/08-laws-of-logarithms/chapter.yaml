@@ -2,8 +2,8 @@ title: "Các quy tắc lôgarit"
 budget: 20
 concepts: [laws-of-logarithms, change-of-base]
 figures: [s18-logl-opening, s18-logl-bridge, s18-logl-ruler, s18-logl-power, s18-logl-digits, s18-logl-bases, s18-logl-ratio, s18-logl-sum, s18-logl-square, s18-logl-abs, s18-logl-table, s18-logl-gunter, s18-logl-slide, s18-logl-timeline]
-sources: [oconnor1998na, oconnor1999bg, oconnor2017o, maor1994, simmons1981, axler2012]
+sources: [oconnor1998na, oconnor1999bg, oconnor2017o, maor1994, simmons1981, axler2012, oconnor2017gu, baron1974, miller2026l, oconnor1999ke, smithsonian2026a, smithsonian2026b, oconnor2001e]
 source: content/S18-exponentials-and-logarithms/08-laws-of-logarithms/chapter.yaml
-source_hash: "e2c8b893"
+source_hash: "e8563f5a"
 translator: agent
 reviewed_by: ""

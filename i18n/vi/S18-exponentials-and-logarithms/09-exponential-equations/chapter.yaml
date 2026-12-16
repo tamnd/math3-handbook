@@ -2,8 +2,8 @@ title: "Giải phương trình mũ"
 budget: 20
 concepts: [exponential-equation, logarithmic-equation]
 figures: [s18-xeq-opening, s18-xeq-four-eight, s18-xeq-quadratic-exponent, s18-xeq-undo, s18-xeq-savings, s18-xeq-two-bases, s18-xeq-two-steps, s18-xeq-reject, s18-xeq-symmetric, s18-xeq-domains, s18-xeq-ineq-bases, s18-xeq-medicine, s18-xeq-log-line, s18-xeq-methods]
-sources: [axler2012, simmons1981, maor1994, rusczyk2008]
+sources: [axler2012, simmons1981, maor1994, rusczyk2008, lewin2019]
 source: content/S18-exponentials-and-logarithms/09-exponential-equations/chapter.yaml
-source_hash: "e6f4d019"
+source_hash: "d055b14f"
 translator: agent
 reviewed_by: ""

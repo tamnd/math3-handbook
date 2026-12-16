@@ -2,8 +2,8 @@ title: "Chu kỳ bán rã và thời gian nhân đôi"
 budget: 20
 concepts: [doubling-time, half-life, rule-of-seventy, semi-log-graph]
 figures: [s18-hlf-opening, s18-hlf-same-time, s18-hlf-halves, s18-hlf-doses, s18-hlf-atoms, s18-hlf-ln-bounds, s18-hlf-rule-error, s18-hlf-carbon-cycle, s18-hlf-carbon-curve, s18-hlf-isotopes, s18-hlf-semilog-pair, s18-hlf-semilog-paper, s18-hlf-dice, s18-hlf-timeline]
-sources: [vacca1915, malthus1798, arnold1949, godwin1962, simmons1981, axler2012, maor1994]
+sources: [vacca1915, malthus1798, arnold1949, godwin1962, simmons1981, axler2012, maor1994, rutherford1900, rutherford1905, rutherford1902]
 source: content/S18-exponentials-and-logarithms/10-half-lives/chapter.yaml
-source_hash: "107849e7"
+source_hash: "95e7f790"
 translator: agent
 reviewed_by: ""

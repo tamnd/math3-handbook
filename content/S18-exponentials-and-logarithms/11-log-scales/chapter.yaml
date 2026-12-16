@@ -2,4 +2,4 @@ title: "Scales that multiply: decibels, pH and earthquake magnitudes"
 budget: 20
 concepts: [order-of-magnitude, logarithmic-scale, decibel, ph-value, earthquake-magnitude]
 figures: [s18-lsc-opening, s18-lsc-linear, s18-lsc-orders, s18-lsc-db-ruler, s18-lsc-two-sources, s18-lsc-safe-time, s18-lsc-ph-scale, s18-lsc-ph-dilute, s18-lsc-seismogram, s18-lsc-energy, s18-lsc-count, s18-lsc-stars, s18-lsc-semitones]
-sources: [richter1935, gutenberg1956, hanks1979, sorensen1909, pogson1856, martin1929, abramson2021]
+sources: [richter1935, gutenberg1956, hanks1979, sorensen1909, pogson1856, martin1929, abramson2021, niosh1998, usgs2026, malik1985]

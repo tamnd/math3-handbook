@@ -2,8 +2,8 @@ title: "Hàm số mũ và đồ thị"
 budget: 20
 concepts: [exp-function, exponential-model]
 figures: [s18-expf-opening, s18-expf-table, s18-expf-bacteria, s18-expf-family, s18-expf-hline, s18-expf-asymptote, s18-expf-bisection, s18-expf-same-curve, s18-expf-sketch, s18-expf-two-points, s18-expf-data, s18-expf-ladder, s18-expf-race, s18-expf-slow]
-sources: [axler2012, simmons1981, maor1994, rusczyk2008, euler1748, malthus1798]
+sources: [axler2012, simmons1981, maor1994, rusczyk2008, euler1748, malthus1798, oconnor2001e, euler1748bruce]
 source: content/S18-exponentials-and-logarithms/04-exponential-functions/chapter.yaml
-source_hash: "23ab7e37"
+source_hash: "38a4573a"
 translator: agent
 reviewed_by: ""

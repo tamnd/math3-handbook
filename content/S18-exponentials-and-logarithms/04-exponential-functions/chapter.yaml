@@ -2,4 +2,4 @@ title: "Exponential functions and their graphs"
 budget: 20
 concepts: [exp-function, exponential-model]
 figures: [s18-expf-opening, s18-expf-table, s18-expf-bacteria, s18-expf-family, s18-expf-hline, s18-expf-asymptote, s18-expf-bisection, s18-expf-same-curve, s18-expf-sketch, s18-expf-two-points, s18-expf-data, s18-expf-ladder, s18-expf-race, s18-expf-slow]
-sources: [axler2012, simmons1981, maor1994, rusczyk2008, euler1748, malthus1798]
+sources: [axler2012, simmons1981, maor1994, rusczyk2008, euler1748, malthus1798, oconnor2001e, euler1748bruce]
