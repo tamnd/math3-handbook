@@ -1,0 +1,5 @@
+title: "Maximum likelihood"
+budget: 34
+concepts: [likelihood-function, log-likelihood, maximum-likelihood-estimator, score-function, fisher-information, cramer-rao-bound, efficient-estimator, kullback-leibler-divergence, asymptotically-normal-estimator, fisher-scoring, observed-information, profile-likelihood]
+figures: [p2-mle-opening, p2-mle-likelihood-n, p2-mle-normal-surface, p2-mle-uniform, p2-mle-score, p2-mle-information, p2-mle-cramer-rao, p2-mle-kl, p2-mle-asymptotic, p2-mle-newton, p2-mle-cauchy, p2-mle-profile]
+sources: [fisher1922, aldrich1997, stigler2007, rao1945, cramer1946, kannan2021, kullback1951, wald1949, reeds1985, dempster1977, lehmann1998, wasserman2004, vandervaart1998, efron2016]

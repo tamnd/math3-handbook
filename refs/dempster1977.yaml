@@ -1,0 +1,12 @@
+key: dempster1977
+type: article
+authors: [A. P. Dempster, N. M. Laird, D. B. Rubin]
+title: Maximum likelihood from incomplete data via the EM algorithm
+journal: "Journal of the Royal Statistical Society: Series B (Methodological)"
+volume: 39
+number: 1
+year: 1977
+pages: 1-22
+doi: 10.1111/j.2517-6161.1977.tb01600.x
+open: false
+note: "Summary: a broadly applicable algorithm for maximum likelihood estimates from incomplete data; the likelihood does not decrease along the iterations; examples include finite mixture models."

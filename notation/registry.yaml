@@ -1517,6 +1517,9 @@ symbols:
     meaning: Simpson's rule with n panels for the integral of f, n even, as S_n(f)
     concept: simpson-rule
     volume: N1
+    local:
+      - scope: P2/04-maximum-likelihood
+        meaning: the score of a sample of size n, the derivative of the log-likelihood in the parameter
   # N1 Calculus, Chapter 9
   - latex: 'T_{.}'
     meaning: the Taylor polynomial of degree n of f at a point a, as T_n, T_n f or T_{n,a} f
@@ -3091,3 +3094,32 @@ symbols:
     meaning: the Lebesgue constant Lambda_n of n + 1 interpolation points, the largest value of the Lebesgue function
     concept: lebesgue-constant
     volume: C1
+  # P2 Statistics, Chapter 4
+  - latex: 'L_n(.)'
+    meaning: the likelihood of a sample of size n, the joint density or mass function of the data as a function of the parameter
+    concept: likelihood-function
+    volume: P2
+  - latex: '\ell_n(.)'
+    meaning: the log-likelihood of a sample of size n, the logarithm of the likelihood
+    concept: log-likelihood
+    volume: P2
+  - latex: 'I(.)'
+    meaning: the Fisher information of one observation, the variance of its score
+    concept: fisher-information
+    volume: P2
+  - latex: 'I_n(.)'
+    meaning: the Fisher information of a sample of size n, n times the information of one observation
+    concept: fisher-information
+    volume: P2
+  - latex: 'J_n(.)'
+    meaning: the observed information of a sample of size n, minus the second derivative of the log-likelihood
+    concept: observed-information
+    volume: P2
+  - latex: 'D(.)'
+    meaning: the Kullback-Leibler divergence D(f \| g) of a density or mass function g from f
+    concept: kullback-leibler-divergence
+    volume: P2
+  - latex: '\ell_p(.)'
+    meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
+    concept: profile-likelihood
+    volume: P2

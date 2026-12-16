@@ -1,0 +1,12 @@
+key: wald1949
+type: article
+authors: [Abraham Wald]
+title: Note on the consistency of the maximum likelihood estimate
+journal: The Annals of Mathematical Statistics
+volume: 20
+number: 4
+year: 1949
+pages: 595-601
+doi: 10.1214/aoms/1177729952
+open: true
+note: Proves the consistency of the maximum likelihood estimate under general conditions, without derivatives of the density.

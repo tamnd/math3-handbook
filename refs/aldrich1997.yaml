@@ -1,0 +1,12 @@
+key: aldrich1997
+type: article
+authors: [John Aldrich]
+title: "R. A. Fisher and the making of maximum likelihood 1912-1922"
+journal: Statistical Science
+volume: 12
+number: 3
+year: 1997
+pages: 162-176
+doi: 10.1214/ss/1030037906
+open: true
+note: "Abstract: in 1922 Fisher introduced the method of maximum likelihood; he first presented the numerical procedure in 1912. Follows the concepts he built around it: likelihood, sufficiency, efficiency and information."

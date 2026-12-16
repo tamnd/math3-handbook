@@ -1,0 +1,13 @@
+key: stigler2007
+type: article
+authors: [Stephen M. Stigler]
+title: The epic story of maximum likelihood
+journal: Statistical Science
+volume: 22
+number: 4
+year: 2007
+pages: 598-620
+doi: 10.1214/07-STS249
+url: https://arxiv.org/abs/0804.2996
+open: true
+note: A history of maximum likelihood from Lagrange and Bernoulli to Fisher, Hotelling and Wald, with the failed attempts to prove its optimality.

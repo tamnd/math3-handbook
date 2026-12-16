@@ -1,0 +1,13 @@
+key: kannan2021
+type: article
+authors: [Nandini Kannan, Debasis Kundu]
+title: "C. Radhakrishna Rao: a century in statistical science"
+journal: International Statistical Review
+volume: 89
+number: 2
+year: 2021
+pages: 216-236
+doi: 10.1111/insr.12467
+url: https://home.iitk.ac.in/~kundu/CRRao-ISR-Final.pdf
+open: true
+note: "Section 2.1: Rao's paper of 1945 proved the information bound for unbiased estimators by the Cauchy-Schwarz inequality; Cramér found it independently in his book of 1946; Darmois and Fréchet had similar results."

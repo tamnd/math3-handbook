@@ -1092,3 +1092,101 @@
     vi: phương pháp delta
   home: P2/02-sampling-laws/08-sdist-large-samples
   prerequisites: [convergence-in-distribution, derivative, slutsky-theorem]
+# P2 Statistics, Chapter 4
+- id: likelihood-function
+  term:
+    en: likelihood
+    vi: hàm hợp lý
+  forms:
+    en: [likelihood function, likelihood functions, likelihoods]
+  home: P2/04-maximum-likelihood/01-mle-likelihood
+  prerequisites: [statistical-model, joint-density, probability-mass-function]
+- id: log-likelihood
+  term:
+    en: log-likelihood
+    vi: hàm log hợp lý
+  forms:
+    en: [log-likelihoods, log-likelihood function]
+  home: P2/04-maximum-likelihood/01-mle-likelihood
+  prerequisites: [likelihood-function]
+- id: maximum-likelihood-estimator
+  term:
+    en: maximum likelihood estimator
+    vi: ước lượng hợp lý cực đại
+  forms:
+    en: [maximum likelihood estimators, maximum likelihood estimate, maximum likelihood estimates, MLE]
+  home: P2/04-maximum-likelihood/02-mle-estimators
+  prerequisites: [likelihood-function, estimator]
+- id: score-function
+  term:
+    en: score
+    vi: hàm điểm
+  forms:
+    en: [score function, score functions, scores]
+  home: P2/04-maximum-likelihood/03-mle-information
+  prerequisites: [log-likelihood]
+- id: fisher-information
+  term:
+    en: Fisher information
+    vi: thông tin Fisher
+  forms:
+    en: [Fisher information matrix, information matrix]
+  home: P2/04-maximum-likelihood/03-mle-information
+  prerequisites: [score-function, variance]
+- id: cramer-rao-bound
+  term:
+    en: Cramér-Rao bound
+    vi: cận Cramér-Rao
+  forms:
+    en: [Cramér-Rao inequality, information inequality, Cramer-Rao bound]
+  home: P2/04-maximum-likelihood/04-mle-cramer-rao
+  prerequisites: [fisher-information, unbiased-estimator]
+- id: efficient-estimator
+  term:
+    en: efficient estimator
+    vi: ước lượng hiệu quả
+  forms:
+    en: [efficient estimators]
+  home: P2/04-maximum-likelihood/04-mle-cramer-rao
+  prerequisites: [cramer-rao-bound]
+- id: kullback-leibler-divergence
+  term:
+    en: Kullback-Leibler divergence
+    vi: độ phân kỳ Kullback-Leibler
+  forms:
+    en: [KL divergence, relative entropy, Kullback-Leibler divergences]
+  home: P2/04-maximum-likelihood/05-mle-consistency
+  prerequisites: [expectation, density]
+  mathlib: InformationTheory.klDiv
+- id: asymptotically-normal-estimator
+  term:
+    en: asymptotically normal estimator
+    vi: ước lượng chuẩn tiệm cận
+  forms:
+    en: [asymptotically normal estimators, asymptotically normal, asymptotic normality]
+  home: P2/04-maximum-likelihood/06-mle-asymptotic
+  prerequisites: [estimator, convergence-in-distribution, normal-distribution]
+- id: fisher-scoring
+  term:
+    en: Fisher scoring
+    vi: phương pháp điểm Fisher
+  forms:
+    en: [method of scoring]
+  home: P2/04-maximum-likelihood/07-mle-computing
+  prerequisites: [fisher-information, newton-method]
+- id: observed-information
+  term:
+    en: observed information
+    vi: thông tin quan sát
+  forms:
+    en: [observed Fisher information]
+  home: P2/04-maximum-likelihood/08-mle-standard-errors
+  prerequisites: [log-likelihood, fisher-information]
+- id: profile-likelihood
+  term:
+    en: profile likelihood
+    vi: hàm hợp lý profile
+  forms:
+    en: [profile log-likelihood, profile likelihoods]
+  home: P2/04-maximum-likelihood/08-mle-standard-errors
+  prerequisites: [likelihood-function, maximum-likelihood-estimator]

@@ -1,0 +1,12 @@
+key: rao1945
+type: article
+authors: [C. Radhakrishna Rao]
+title: Information and the accuracy attainable in the estimation of statistical parameters
+journal: Bulletin of the Calcutta Mathematical Society
+volume: 37
+number: 3
+year: 1945
+pages: 81-91
+url: https://mathscinet.ams.org/mathscinet/relay-station?mr=15748
+open: false
+note: "Proves the lower bound 1/I for the variance of an unbiased estimator by the Cauchy-Schwarz inequality, and the improvement of an estimator by conditioning on a sufficient statistic. MR0015748. Reprinted in Breakthroughs in Statistics, volume 1 (1992)."

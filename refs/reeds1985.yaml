@@ -1,0 +1,12 @@
+key: reeds1985
+type: article
+authors: [James A. Reeds]
+title: Asymptotic number of roots of Cauchy location likelihood equations
+journal: The Annals of Statistics
+volume: 13
+number: 2
+year: 1985
+pages: 775-784
+doi: 10.1214/aos/1176349554
+open: true
+note: "Abstract: the number of local maxima of the Cauchy location likelihood which are not global maxima is asymptotically Poisson distributed with mean 1/pi."

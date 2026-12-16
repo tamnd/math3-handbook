@@ -1,0 +1,10 @@
+key: cramer1946
+type: book
+authors: [Harald Cramér]
+title: Mathematical Methods of Statistics
+publisher: Princeton University Press
+series: Princeton Mathematical Series 9
+year: 1946
+doi: 10.1515/9781400883868
+open: false
+note: A text of mathematical statistics that proves the lower bound for the variance of an unbiased estimator, found independently of Rao (see kannan2021).

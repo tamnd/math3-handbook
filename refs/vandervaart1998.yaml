@@ -3,7 +3,8 @@ type: book
 authors: [A. W. van der Vaart]
 title: Asymptotic Statistics
 publisher: Cambridge University Press
+series: Cambridge Series in Statistical and Probabilistic Mathematics
 year: 1998
 doi: 10.1017/CBO9780511802256
 open: false
-note: The graduate text on large-sample theory. Chapter 2 has Slutsky's lemma, Chapter 3 the delta method, and Corollary 21.5 the asymptotic normality of sample quantiles.
+note: The graduate text on large-sample theory. Chapter 2 has Slutsky's lemma, Chapter 3 the delta method, Chapter 5 the consistency and asymptotic normality of M-estimators and the maximum likelihood estimator, and Corollary 21.5 the asymptotic normality of sample quantiles.
