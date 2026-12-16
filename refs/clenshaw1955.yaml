@@ -1,0 +1,10 @@
+key: clenshaw1955
+type: article
+authors: [C. W. Clenshaw]
+title: A note on the summation of Chebyshev series
+journal: Mathematical Tables and Other Aids to Computation
+volume: 9
+year: 1955
+pages: 118-120
+open: true
+note: The backward recurrence that evaluates a finite Chebyshev series in about 2n operations without forming the powers of x.
