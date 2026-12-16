@@ -12,7 +12,7 @@ The half-open intervals as a basis appear in a short note of Robert Sorgenfrey f
 
 ## Where it goes
 
-Chapter 2 builds new spaces from old ones, as subspaces, products and quotients, and defines continuous maps by open sets. Chapter 3 studies connected spaces, and Chapter 6 the axioms of separation, with $\mathbb{R}_{\ell}$ and $[0, \omega_1)$ as test cases. Chapter 8 replaces sequences by nets and filters, which find the closure in each space, unlike sequences in @prop:tsp-cocountable-sequences.
+Chapter 2 defines continuous maps by open sets, and Chapter 3 builds new spaces from old ones, as subspaces, products and quotients. Chapter 4 studies connected spaces, and Chapter 6 the axioms of separation, with $\mathbb{R}_{\ell}$ and $[0, \omega_1)$ as test cases. Chapter 8 replaces sequences by nets and filters, which find the closure in each space, unlike sequences in @prop:tsp-cocountable-sequences.
 
 ## Other books
 

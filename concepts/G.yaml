@@ -179,7 +179,7 @@
     vi: tôpô mịn hơn
   forms:
     en: [finer, coarser, strictly finer]
-    vi: [mịn hơn, thô hơn]
+    vi: [mịn hơn, thô hơn, mịn hơn thực sự]
   home: G1/01-spaces-and-bases/04-tsp-bases
   prerequisites: [topology]
 - id: sorgenfrey-line
