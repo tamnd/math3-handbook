@@ -3295,6 +3295,7 @@ symbols:
   - latex: '\operatorname{CV}'
     meaning: the leave-one-out cross-validation error of a model
     concept: cross-validation
+    volume: P2
   # P2 Statistics, Chapter 9
   - latex: 'P^{*}'
     meaning: the probability under resampling from the data, given the data; E^{*} and \operatorname{Var}^{*} are its mean and variance

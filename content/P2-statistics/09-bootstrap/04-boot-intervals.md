@@ -2,7 +2,7 @@
 title: Bootstrap intervals
 ---
 
-P1 built a [[confidence-interval|confidence interval]] for a mean from the central limit theorem (@def:confidence-interval), and Chapter 5 builds exact intervals for normal samples. The bootstrap gives intervals for any statistic, from the quantiles of its replicates. There are several recipes, and they differ when the bootstrap law is skewed. This section gives four of them and compares their coverage.
+P1 built a [[confidence-interval|confidence interval]] for a mean from the central limit theorem (@def:confidence-interval), and Chapter 5 builds exact intervals for normal samples from a [[statistical-pivot|pivot]], such as the [[t-interval|t interval]] (@thm:cint-t-interval). The bootstrap gives intervals for any statistic, from the quantiles of its replicates. There are several recipes, and they differ when the bootstrap law is skewed. This section gives four of them and compares their coverage.
 
 Throughout, $\hat\theta_1^*, \dots, \hat\theta_B^*$ are the replicates, $1 - \alpha$ is the level, and $q_p^*$ is the [[sample-quantile|sample quantile]] of order $p$ of the replicates (@def:desc-sample-quantile): the replicate number $\lceil pB \rceil$ in increasing order.
 
@@ -96,7 +96,7 @@ The normal and the basic intervals lack this property, since $m(2\hat\theta - q)
 
 ## Coverage
 
-The level of a bootstrap interval is only approximate. A simulation shows how good the approximation is. @fig:boot-coverage draws samples from the exponential law with the mean 1, a skewed law, and counts how often each 95% interval contains 1.
+The [[coverage-probability|coverage probability]] of a bootstrap interval (@def:cint-coverage) is only approximately its level. A simulation shows how good the approximation is. @fig:boot-coverage draws samples from the exponential law with the mean 1, a skewed law, and counts how often each 95% interval contains 1.
 
 ::: figure fig:boot-coverage {fig=p2-boot-coverage width=0.68}
 The coverage of three 95% bootstrap intervals for the mean of an exponential law, against the sample size $n$, from 1000 samples for each $n$ and $B = 1000$ resamples for each sample. The Monte Carlo standard error of each point is about 0.007.
