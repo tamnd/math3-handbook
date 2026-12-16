@@ -1,0 +1,13 @@
+key: osgood1900
+type: article
+authors: [William Fogg Osgood]
+title: On the existence of the Green's function for the most general simply connected plane region
+journal: Transactions of the American Mathematical Society
+volume: 1
+number: 3
+year: 1900
+pages: 310-314
+doi: 10.1090/S0002-9947-1900-1500539-2
+publisher: American Mathematical Society
+open: true
+note: Osgood proves, with methods of Poincaré, that every simply connected plane region with at least two boundary points has a Green's function. From this he gets the first complete proof of the Riemann mapping theorem. A correction followed in volume 2 (1901), pages 484 to 485.

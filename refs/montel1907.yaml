@@ -1,0 +1,12 @@
+key: montel1907
+type: article
+authors: [Paul Montel]
+title: "Sur les suites infinies de fonctions"
+journal: Annales scientifiques de l'École Normale Supérieure
+volume: 24
+year: 1907
+pages: 233-334
+doi: 10.24033/asens.580
+publisher: Gauthier-Villars
+open: true
+note: In French. The doctoral thesis of Montel. It proves that a sequence of holomorphic functions bounded on compact sets has a subsequence that converges uniformly on compact sets. The name normal family came later, in a note of Montel from 1911.

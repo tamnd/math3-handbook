@@ -1,0 +1,11 @@
+key: debranges1985
+type: article
+authors: [Louis de Branges]
+title: A proof of the Bieberbach conjecture
+journal: Acta Mathematica
+volume: 154
+year: 1985
+pages: 137-152
+doi: 10.1007/BF02392821
+open: false
+note: Proves that the n-th coefficient of a normalized univalent map of the disc has modulus at most n.
