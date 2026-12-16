@@ -1,0 +1,9 @@
+title: Xây dựng và thuật toán làm chứng minh
+budget: 22
+concepts: []
+figures: [d11-cons-opening, d11-cons-gray, d11-cons-de-bruijn, d11-cons-greedy, d11-cons-boxes, d11-cons-magician, d11-cons-japanese, d11-cons-stones]
+sources: [imo2014, imo2010, imo2000, imo2023, imo2018, debruijn1946, martin1934, sylvester1880, sigler2002, chen2023, engel1998, zeitz2017, gray1953, debruijn1975, caro1979, wei1981]
+source: content/D11-olympiad-combinatorics/11-construction-proofs/chapter.yaml
+source_hash: "121a61fd"
+translator: agent
+reviewed_by: ""
