@@ -2,7 +2,7 @@
 title: The chi-squared law
 ---
 
-P1 defined the chi-squared law $\chi^2(k)$ as the gamma law $\operatorname{Gamma}(\frac{k}{2}, \frac12)$ (@def:cl-chi-squared). This section proves that it is the law of a sum of $k$ squared standard normal variables, and more: the squared length of the projection of a standard normal vector onto a subspace of dimension $r$ has the law $\chi^2(r)$.
+P1 defined the chi-squared law $\chi^2(k)$ as the gamma law $\operatorname{Gamma}(\frac{k}{2}, \frac12)$ (@def:cl-chi-squared). This section proves that it is the law of a sum of $k$ squared standard normal variables. It proves more: the squared length of the projection of a standard normal vector onto a subspace of dimension $r$ has the law $\chi^2(r)$.
 
 ## Sums of squares
 
