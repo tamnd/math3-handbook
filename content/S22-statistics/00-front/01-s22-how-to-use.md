@@ -37,7 +37,7 @@ Each chapter has the same parts.
 
 ## Proofs and computations
 
-Each statement in this book comes with a proof, with three exceptions that the text names. The formula of the normal curve, the fact that the area under it is 1, and the central limit theorem of Chapter 8 need calculus and the probability of P1. This book states them, checks them with numbers and pictures, and uses them. All other statements are proved with the algebra of sums from S20 and the probability of S21. For example, Chapter 7 finds the best line by completing the square, as in S15, and needs no calculus.
+Each statement in this book comes with a proof, with four exceptions that the text names. The formula of the normal curve, the fact that the area under it is 1, and the central limit theorem of Chapter 8 need calculus and the probability of P1. The fourth is the t distribution of Chapter 9 for small samples, which P2 derives. This book states these facts, checks them with numbers and pictures, and uses them. All other statements are proved with the algebra of sums from S20 and the probability of S21. For example, Chapter 7 finds the best line by completing the square, as in S15, and needs no calculus.
 
 The computations of statistics are long but simple. Do the small examples by hand, so that you see each step. For real data, use a calculator with a statistics mode or a spreadsheet. A spreadsheet is also good for simulation: it can draw a thousand random samples in a second, and Chapter 8 asks you to do this.
 

@@ -14,7 +14,7 @@ At the end of the book, the student can compute and explain a confidence interva
 
 The statements of the book have complete proofs, with the algebra of sums from S20 and the probability of S21. Examples are the facts that the deviations from the mean add up to 0, that the correlation coefficient lies between $-1$ and 1, and that the least-squares line passes through the point of the means. The least-squares line is found by completing the square, with no calculus. The formula for the standard error of a sample proportion comes from the binomial distribution.
 
-Three facts are used without proof, and the text says so each time: the formula of the normal curve, the value 1 of the area under it, and the central limit theorem. Their proofs need calculus and the probability of P1. The book checks them with tables and simulations, so that students see that they hold before they use them.
+Three facts are used without proof, and the text says so each time: the formula of the normal curve, the value 1 of the area under it, and the central limit theorem. Chapter 9 also uses the t distribution for small samples without proof. Their proofs need calculus and the probability of P1. The book checks them with tables and simulations, so that students see that they hold before they use them.
 
 ## Four usual difficulties
 

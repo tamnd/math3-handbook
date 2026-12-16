@@ -1,0 +1,12 @@
+key: lehmann1993
+type: article
+authors: [E. L. Lehmann]
+title: "The Fisher, Neyman-Pearson theories of testing hypotheses: one theory or two?"
+journal: Journal of the American Statistical Association
+volume: 88
+number: 424
+year: 1993
+pages: 1242-1249
+doi: 10.1080/01621459.1993.10476404
+open: false
+note: Lehmann compares the test of significance of Fisher with the decision rule of Neyman and Pearson, and the long dispute between them, and he argues that the two can be joined into one theory.
