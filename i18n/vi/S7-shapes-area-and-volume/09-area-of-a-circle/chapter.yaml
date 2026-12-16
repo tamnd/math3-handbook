@@ -1,0 +1,9 @@
+title: "Cần bao nhiêu sơn cho một hình tròn?"
+budget: 19
+concepts: [sector]
+figures: [s7-disc-opening, s7-disc-grid, s7-disc-bounds, s7-disc-radius-squares, s7-disc-sectors, s7-disc-rearrange, s7-disc-limit, s7-disc-pitfall, s7-disc-pizzas, s7-disc-parts, s7-disc-ring, s7-disc-composite, s7-disc-double, s7-disc-same-fence, s7-disc-practice, s7-disc-practice-parts]
+sources: [heath1897, robins1987, shen1999, clements2014, vandewalle2019]
+source: content/S7-shapes-area-and-volume/09-area-of-a-circle/chapter.yaml
+source_hash: "b7ea2a7b"
+translator: agent
+reviewed_by: ""
