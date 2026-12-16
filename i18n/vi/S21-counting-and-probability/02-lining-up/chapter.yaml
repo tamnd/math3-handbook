@@ -1,0 +1,9 @@
+title: "Các cách sắp xếp: hoán vị và n!"
+budget: 22
+concepts: [arrangement, n-factorial, k-permutation]
+figures: [s21-pmn-opening, s21-pmn-banana, s21-pmn-circle]
+sources: [oconnor2009lg, oconnor2005me, oconnor2012kr, patrick2007, graham1994]
+source: content/S21-counting-and-probability/02-lining-up/chapter.yaml
+source_hash: "b5c69e69"
+translator: agent
+reviewed_by: ""
