@@ -557,12 +557,19 @@ symbols:
     volume: S22
 
   # S22 Chapter 3
+  - latex: 's'
+    meaning: the sample standard deviation, with the divisor n - 1
+    concept: sample-standard-deviation
+    volume: S22
 
   # S22 Chapter 4
   - latex: '\mu'
     meaning: the mean of a normal curve
     concept: normal-curve
     volume: S22
+    local:
+      - scope: S22/03-standard-deviation
+        meaning: the mean of a list that is a whole population
 
   # S22 Chapter 5
   - latex: 'z'
@@ -1503,6 +1510,8 @@ symbols:
     concept: standard-deviation
     volume: P1
     local:
+      - scope: S22/03-standard-deviation
+        meaning: the standard deviation of a list, with the divisor n
       - scope: S22/04-normal-curve
         meaning: the standard deviation of a normal curve
   # P1 Probability, Chapter 5

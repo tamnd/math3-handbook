@@ -5044,6 +5044,32 @@
   prerequisites: [list-mean, data-median]
 
 # S22 Chapter 3
+- id: root-mean-square
+  term:
+    en: root-mean-square
+    vi: căn bậc hai của trung bình bình phương
+  home: S22/03-standard-deviation/01-sdv-rms
+  prerequisites: [list-mean]
+- id: list-variance
+  term:
+    en: variance of a list
+    vi: phương sai của dãy số liệu
+  home: S22/03-standard-deviation/02-sdv-sd
+  prerequisites: [root-mean-square, deviation-from-mean]
+- id: list-standard-deviation
+  term:
+    en: standard deviation of a list
+    vi: độ lệch chuẩn của dãy số liệu
+  home: S22/03-standard-deviation/02-sdv-sd
+  prerequisites: [list-variance]
+- id: sample-standard-deviation
+  term:
+    en: sample standard deviation
+    vi: độ lệch chuẩn mẫu
+  forms:
+    en: [sample standard deviations]
+  home: S22/03-standard-deviation/05-sdv-sample
+  prerequisites: [list-standard-deviation]
 
 # S22 Chapter 4
 - id: density-curve
