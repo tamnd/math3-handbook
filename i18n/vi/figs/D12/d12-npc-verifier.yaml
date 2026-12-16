@@ -1,0 +1,6 @@
+# The labels of figs/D12/d12-npc-verifier.py in Vietnamese.
+'instance: G and k = 4': 'thể hiện: G và k = 4'
+'certificate: 1, 2, 4, 5': 'chứng chỉ: 1, 2, 4, 5'
+'verifier V': 'bộ kiểm chứng V'
+'at most p(n) steps': 'nhiều nhất p(n) bước'
+'yes': 'có'

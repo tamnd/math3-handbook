@@ -1,0 +1,11 @@
+# The labels of figs/D12/d12-npc-landscape.py in Vietnamese.
+'NP-complete': 'NP-đầy đủ'
+'clique': 'clique'
+'Hamiltonian': 'chu trình'
+'cycle': 'Hamilton'
+'subset sum': 'tổng tập con'
+'coNP-complete': 'coNP-đầy đủ'
+'no': 'không có'
+'shortest paths': 'đường đi ngắn nhất'
+'primes': 'số nguyên tố'
+'factoring ?': 'phân tích thừa số ?'

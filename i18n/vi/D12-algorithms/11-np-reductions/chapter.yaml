@@ -1,0 +1,9 @@
+title: "Thời gian đa thức, NP và phép quy dẫn"
+budget: 30
+concepts: [decision-problem, instance-encoding, turing-machine, polynomial-time, complexity-class-p, np-verifier, complexity-class-np, polynomial-time-reduction, np-hard, np-complete, complexity-class-conp, p-versus-np]
+figures: [d12-npc-opening, d12-npc-turing, d12-npc-verifier, d12-npc-reduction, d12-npc-complement, d12-npc-path-cycle, d12-npc-landscape, d12-npc-search]
+sources: [turing1937, hartmanis1965, hennie1965, cobham1965, edmonds1965, cook1971, levin1973, karp1972, ladner1975, baker1975, pratt1975, agrawal2004, fortnow2009, kleinberg2006, cormen2022]
+source: content/D12-algorithms/11-np-reductions/chapter.yaml
+source_hash: "a27ec01d"
+translator: agent
+reviewed_by: ""
