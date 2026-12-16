@@ -1,0 +1,825 @@
+# The concept registry of shelf C (concepts/README.md, docs/content-format.md section 6).
+# Each concept has one home: the section that defines it, with the term in bold.
+# Terms in other languages come in the pull request that fixes the terms of a volume for that language.
+
+# C1 Numerical Analysis
+# Chapter 1 Floating point arithmetic and rounding error
+- id: ieee-double
+  term:
+    en: double precision
+  forms:
+    en: [IEEE double precision, binary64]
+  home: C1/01-floating-point/01-flp-numbers
+  prerequisites: [floating-point-number]
+- id: unit-in-the-last-place
+  term:
+    en: unit in the last place
+  forms:
+    en: [ulp, units in the last place]
+  home: C1/01-floating-point/01-flp-numbers
+  prerequisites: [floating-point-number]
+- id: subnormal-number
+  term:
+    en: subnormal number
+  forms:
+    en: [subnormal numbers, subnormal]
+  home: C1/01-floating-point/01-flp-numbers
+  prerequisites: [floating-point-number]
+- id: unit-roundoff
+  term:
+    en: unit roundoff
+  home: C1/01-floating-point/01-flp-numbers
+  prerequisites: [floating-point-number, machine-epsilon]
+- id: standard-model-floating-point
+  term:
+    en: standard model of floating point arithmetic
+  home: C1/01-floating-point/02-flp-rounding
+  prerequisites: [unit-roundoff, round-off-error]
+- id: catastrophic-cancellation
+  term:
+    en: catastrophic cancellation
+  forms:
+    en: [cancellation]
+  home: C1/01-floating-point/04-flp-cancellation
+  prerequisites: [standard-model-floating-point]
+- id: compensated-summation
+  term:
+    en: compensated summation
+  forms:
+    en: [Kahan summation]
+  home: C1/01-floating-point/03-flp-sums
+  prerequisites: [standard-model-floating-point]
+- id: relative-condition-number
+  term:
+    en: relative condition number
+  forms:
+    en: [relative condition numbers]
+  home: C1/01-floating-point/05-flp-conditioning
+  prerequisites: [condition-number]
+- id: forward-error
+  term:
+    en: forward error
+  forms:
+    en: [forward errors]
+  home: C1/01-floating-point/06-flp-stability
+  prerequisites: [relative-condition-number]
+- id: backward-error
+  term:
+    en: backward error
+  forms:
+    en: [backward errors]
+  home: C1/01-floating-point/06-flp-stability
+  prerequisites: [forward-error, backward-stability]
+- id: horner-method
+  term:
+    en: Horner's method
+  forms:
+    en: [Horner's rule, Horner scheme]
+  home: C1/01-floating-point/07-flp-horner
+  prerequisites: [polynomial, backward-error]
+# Chapter 2 Solving one equation: bisection, Newton's method and fixed points
+- id: regula-falsi
+  term:
+    en: regula falsi
+  forms:
+    en: [method of false position, false position]
+  home: C1/02-nonlinear-equations/01-nle-brackets
+  prerequisites: [bisection-method]
+- id: superlinear-convergence
+  term:
+    en: superlinear convergence
+  forms:
+    en: [converges superlinearly, superlinearly convergent]
+  home: C1/02-nonlinear-equations/02-nle-fixed-point
+  prerequisites: [order-of-convergence]
+- id: asymptotic-error-constant
+  term:
+    en: asymptotic error constant
+  forms:
+    en: [asymptotic error constants]
+  home: C1/02-nonlinear-equations/02-nle-fixed-point
+  prerequisites: [order-of-convergence]
+- id: aitken-extrapolation
+  term:
+    en: Aitken's Δ² process
+  forms:
+    en: [Aitken extrapolation, Aitken's process]
+  home: C1/02-nonlinear-equations/02-nle-fixed-point
+  prerequisites: [order-of-convergence]
+- id: steffensen-method
+  term:
+    en: Steffensen's method
+  home: C1/02-nonlinear-equations/02-nle-fixed-point
+  prerequisites: [aitken-extrapolation, contraction]
+- id: secant-method
+  term:
+    en: secant method
+  home: C1/02-nonlinear-equations/04-nle-secant
+  prerequisites: [newton-method]
+- id: inverse-quadratic-interpolation
+  term:
+    en: inverse quadratic interpolation
+  home: C1/02-nonlinear-equations/05-nle-brent
+  prerequisites: [secant-method, interpolating-polynomial]
+- id: brent-method
+  term:
+    en: Brent's method
+  home: C1/02-nonlinear-equations/05-nle-brent
+  prerequisites: [inverse-quadratic-interpolation, bisection-method]
+- id: newton-method-systems
+  term:
+    en: Newton's method for systems
+  home: C1/02-nonlinear-equations/07-nle-systems
+  prerequisites: [newton-method, jacobian-matrix]
+# Chapter 3 Polynomial interpolation and the Runge phenomenon
+- id: vandermonde-matrix
+  term:
+    en: Vandermonde matrix
+  forms:
+    en: [Vandermonde matrices]
+  home: C1/03-interpolation/01-itp-problem
+  prerequisites: [interpolating-polynomial]
+- id: node-polynomial
+  term:
+    en: node polynomial
+  home: C1/03-interpolation/02-itp-barycentric
+  prerequisites: [interpolating-polynomial]
+- id: barycentric-formula
+  term:
+    en: barycentric formula
+  forms:
+    en: [barycentric interpolation formula, barycentric weights]
+  home: C1/03-interpolation/02-itp-barycentric
+  prerequisites: [node-polynomial, lagrange-basis]
+- id: divided-difference
+  term:
+    en: divided difference
+  forms:
+    en: [divided differences]
+  home: C1/03-interpolation/03-itp-newton
+  prerequisites: [interpolating-polynomial]
+- id: newton-form
+  term:
+    en: Newton form
+  forms:
+    en: [Newton form of the interpolating polynomial]
+  home: C1/03-interpolation/03-itp-newton
+  prerequisites: [divided-difference]
+- id: lebesgue-constant
+  term:
+    en: Lebesgue constant
+  forms:
+    en: [Lebesgue constants, Lebesgue function]
+  home: C1/03-interpolation/05-itp-runge
+  prerequisites: [lagrange-basis, uniform-norm]
+- id: runge-phenomenon
+  term:
+    en: Runge phenomenon
+  home: C1/03-interpolation/05-itp-runge
+  prerequisites: [interpolating-polynomial]
+- id: chebyshev-points
+  term:
+    en: Chebyshev points
+  forms:
+    en: [Chebyshev nodes]
+  home: C1/03-interpolation/05-itp-runge
+  prerequisites: [interpolating-polynomial]
+- id: hermite-interpolation
+  term:
+    en: Hermite interpolation
+  forms:
+    en: [Hermite interpolant]
+  home: C1/03-interpolation/06-itp-hermite
+  prerequisites: [divided-difference]
+- id: cubic-spline
+  term:
+    en: cubic spline
+  forms:
+    en: [cubic splines, spline, splines]
+  home: C1/03-interpolation/07-itp-splines
+  prerequisites: [interpolating-polynomial]
+- id: natural-spline
+  term:
+    en: natural cubic spline
+  forms:
+    en: [natural spline, natural splines]
+  home: C1/03-interpolation/07-itp-splines
+  prerequisites: [cubic-spline]
+# Chapter 4 Best approximation and Chebyshev polynomials
+- id: best-approximation-subspace
+  term:
+    en: best approximation from a subspace
+  home: C1/04-best-approximation/01-bap-normed
+  prerequisites: [norm, uniform-norm]
+- id: hilbert-matrix
+  term:
+    en: Hilbert matrix
+  forms:
+    en: [Hilbert matrices]
+  home: C1/04-best-approximation/02-bap-least-squares
+  prerequisites: [normal-equations]
+- id: orthogonal-polynomial
+  term:
+    en: orthogonal polynomials
+  forms:
+    en: [orthogonal polynomial]
+  home: C1/04-best-approximation/02-bap-least-squares
+  prerequisites: [gram-schmidt]
+- id: three-term-recurrence
+  term:
+    en: three-term recurrence
+  home: C1/04-best-approximation/02-bap-least-squares
+  prerequisites: [orthogonal-polynomial]
+- id: legendre-polynomial
+  term:
+    en: Legendre polynomials
+  forms:
+    en: [Legendre polynomial]
+  home: C1/04-best-approximation/02-bap-least-squares
+  prerequisites: [orthogonal-polynomial]
+- id: minimax-approximation
+  term:
+    en: minimax approximation
+  forms:
+    en: [minimax polynomial]
+  home: C1/04-best-approximation/04-bap-minimax
+  prerequisites: [best-approximation-subspace, uniform-norm]
+- id: equioscillation-theorem
+  term:
+    en: equioscillation theorem
+  forms:
+    en: [alternation theorem]
+  home: C1/04-best-approximation/04-bap-minimax
+  prerequisites: [minimax-approximation]
+- id: remez-algorithm
+  term:
+    en: Remez algorithm
+  forms:
+    en: [Remez exchange algorithm]
+  home: C1/04-best-approximation/04-bap-minimax
+  prerequisites: [equioscillation-theorem]
+- id: chebyshev-series
+  term:
+    en: Chebyshev series
+  forms:
+    en: [Chebyshev coefficients]
+  home: C1/04-best-approximation/05-bap-series
+  prerequisites: [fourier-coefficient]
+- id: bernstein-ellipse
+  term:
+    en: Bernstein ellipse
+  forms:
+    en: [Bernstein ellipses]
+  home: C1/04-best-approximation/05-bap-series
+  prerequisites: [chebyshev-series]
+# Chapter 5 Trigonometric interpolation and the fast Fourier transform
+- id: trigonometric-interpolant
+  term:
+    en: trigonometric interpolant
+  forms:
+    en: [trigonometric interpolation]
+  home: C1/05-trigonometric-fft/01-tgi-interpolation
+  prerequisites: [discrete-fourier-transform]
+- id: aliasing
+  term:
+    en: aliasing
+  home: C1/05-trigonometric-fft/02-tgi-aliasing
+  prerequisites: [trigonometric-interpolant]
+- id: butterfly-operation
+  term:
+    en: butterfly
+  forms:
+    en: [butterflies, butterfly operation]
+  home: C1/05-trigonometric-fft/03-tgi-fft
+  prerequisites: [discrete-fourier-transform]
+- id: bit-reversal-permutation
+  term:
+    en: bit-reversal permutation
+  forms:
+    en: [bit reversal]
+  home: C1/05-trigonometric-fft/03-tgi-fft
+  prerequisites: [butterfly-operation]
+- id: circular-convolution
+  term:
+    en: circular convolution
+  forms:
+    en: [cyclic convolution]
+  home: C1/05-trigonometric-fft/04-tgi-convolution
+  prerequisites: [discrete-fourier-transform]
+- id: convolution-theorem
+  term:
+    en: convolution theorem
+  home: C1/05-trigonometric-fft/04-tgi-convolution
+  prerequisites: [circular-convolution]
+- id: zero-padding
+  term:
+    en: zero padding
+  home: C1/05-trigonometric-fft/04-tgi-convolution
+  prerequisites: [circular-convolution]
+- id: spectral-differentiation
+  term:
+    en: spectral differentiation
+  forms:
+    en: [spectral derivative]
+  home: C1/05-trigonometric-fft/05-tgi-spectral
+  prerequisites: [trigonometric-interpolant]
+- id: discrete-cosine-transform
+  term:
+    en: discrete cosine transform
+  forms:
+    en: [DCT]
+  home: C1/05-trigonometric-fft/06-tgi-chebyshev
+  prerequisites: [discrete-fourier-transform, chebyshev-series]
+# Chapter 6 Numerical differentiation and quadrature
+- id: finite-difference-formula
+  term:
+    en: finite difference
+  forms:
+    en: [finite differences, finite difference formula]
+  home: C1/06-quadrature/01-qdr-differences
+  prerequisites: [taylor-remainder]
+- id: complex-step-derivative
+  term:
+    en: complex step derivative
+  forms:
+    en: [complex step]
+  home: C1/06-quadrature/01-qdr-differences
+  prerequisites: [finite-difference-formula]
+- id: degree-of-exactness
+  term:
+    en: degree of exactness
+  home: C1/06-quadrature/02-qdr-interpolatory
+  prerequisites: [polynomial]
+- id: newton-cotes-formula
+  term:
+    en: Newton-Cotes formula
+  forms:
+    en: [Newton-Cotes formulas, Newton-Cotes rule, Newton-Cotes rules]
+  home: C1/06-quadrature/02-qdr-interpolatory
+  prerequisites: [degree-of-exactness, interpolating-polynomial]
+- id: peano-kernel
+  term:
+    en: Peano kernel
+  forms:
+    en: [Peano kernels]
+  home: C1/06-quadrature/03-qdr-peano
+  prerequisites: [degree-of-exactness, taylor-remainder]
+- id: bernoulli-number
+  term:
+    en: Bernoulli numbers
+  forms:
+    en: [Bernoulli number, Bernoulli polynomials]
+  home: C1/06-quadrature/04-qdr-euler-maclaurin
+  prerequisites: [taylor-polynomial]
+- id: euler-maclaurin-formula
+  term:
+    en: Euler-Maclaurin formula
+  home: C1/06-quadrature/04-qdr-euler-maclaurin
+  prerequisites: [bernoulli-number, trapezoidal-rule]
+- id: gaussian-quadrature
+  term:
+    en: Gaussian quadrature
+  forms:
+    en: [Gauss rule, Gauss rules, Gauss quadrature]
+  home: C1/06-quadrature/05-qdr-gauss
+  prerequisites: [orthogonal-polynomial, degree-of-exactness]
+- id: clenshaw-curtis-quadrature
+  term:
+    en: Clenshaw-Curtis quadrature
+  forms:
+    en: [Clenshaw-Curtis rule]
+  home: C1/06-quadrature/06-qdr-clenshaw-curtis
+  prerequisites: [chebyshev-points, discrete-cosine-transform]
+- id: adaptive-quadrature
+  term:
+    en: adaptive quadrature
+  forms:
+    en: [adaptive Simpson]
+  home: C1/06-quadrature/07-qdr-adaptive
+  prerequisites: [simpson-rule]
+# Chapter 7 Direct methods for linear systems
+- id: forward-substitution
+  term:
+    en: forward substitution
+  home: C1/07-direct-methods/01-dls-lu
+  prerequisites: [lu-factorization]
+- id: pivot-growth-factor
+  term:
+    en: pivot growth factor
+  forms:
+    en: [growth factor of elimination]
+  home: C1/07-direct-methods/02-dls-pivoting
+  prerequisites: [partial-pivoting]
+- id: complete-pivoting
+  term:
+    en: complete pivoting
+  home: C1/07-direct-methods/02-dls-pivoting
+  prerequisites: [partial-pivoting]
+- id: iterative-refinement
+  term:
+    en: iterative refinement
+  home: C1/07-direct-methods/04-dls-refinement
+  prerequisites: [lu-factorization, backward-error]
+- id: band-matrix
+  term:
+    en: band matrix
+  forms:
+    en: [band matrices, banded matrix, bandwidth]
+  home: C1/07-direct-methods/05-dls-band
+  prerequisites: [lu-factorization]
+- id: tridiagonal-matrix
+  term:
+    en: tridiagonal matrix
+  forms:
+    en: [tridiagonal matrices, tridiagonal]
+  home: C1/07-direct-methods/05-dls-band
+  prerequisites: [band-matrix]
+- id: thomas-algorithm
+  term:
+    en: Thomas algorithm
+  home: C1/07-direct-methods/05-dls-band
+  prerequisites: [tridiagonal-matrix]
+- id: strictly-diagonally-dominant
+  term:
+    en: strictly diagonally dominant
+  forms:
+    en: [diagonally dominant]
+  home: C1/07-direct-methods/05-dls-band
+  prerequisites: [gaussian-elimination]
+- id: sparse-matrix
+  term:
+    en: sparse matrix
+  forms:
+    en: [sparse matrices, sparse]
+  home: C1/07-direct-methods/06-dls-sparse
+  prerequisites: [gaussian-elimination]
+- id: fill-in
+  term:
+    en: fill-in
+  home: C1/07-direct-methods/06-dls-sparse
+  prerequisites: [sparse-matrix, lu-factorization]
+# Chapter 8 Iterative methods for linear systems
+- id: discrete-laplacian
+  term:
+    en: discrete Laplacian
+  forms:
+    en: [model problem]
+  home: C1/08-iterative-methods/01-itm-model
+  prerequisites: [finite-difference-formula]
+- id: matrix-splitting
+  term:
+    en: splitting
+  forms:
+    en: [splittings, matrix splitting]
+  home: C1/08-iterative-methods/02-itm-splitting
+  prerequisites: [spectral-radius]
+- id: jacobi-iteration
+  term:
+    en: Jacobi iteration
+  forms:
+    en: [Jacobi method]
+  home: C1/08-iterative-methods/03-itm-jacobi-gs
+  prerequisites: [matrix-splitting]
+- id: gauss-seidel-iteration
+  term:
+    en: Gauss-Seidel iteration
+  forms:
+    en: [Gauss-Seidel method]
+  home: C1/08-iterative-methods/03-itm-jacobi-gs
+  prerequisites: [matrix-splitting]
+- id: successive-over-relaxation
+  term:
+    en: successive over-relaxation
+  forms:
+    en: [SOR]
+  home: C1/08-iterative-methods/04-itm-sor
+  prerequisites: [gauss-seidel-iteration]
+- id: preconditioner
+  term:
+    en: preconditioner
+  forms:
+    en: [preconditioners, preconditioning]
+  home: C1/08-iterative-methods/07-itm-preconditioning
+  prerequisites: [conjugate-gradient]
+- id: gmres-method
+  term:
+    en: GMRES
+  forms:
+    en: [GMRES method]
+  home: C1/08-iterative-methods/07-itm-preconditioning
+  prerequisites: [krylov-subspace]
+# Chapter 9 A first look at eigenvalue computation
+- id: eigenvalue-condition-number
+  term:
+    en: condition number of an eigenvalue
+  forms:
+    en: [eigenvalue condition number]
+  home: C1/09-eigenvalues/01-evc-conditioning
+  prerequisites: [eigenvalue, condition-number]
+- id: power-method
+  term:
+    en: power method
+  forms:
+    en: [power iteration]
+  home: C1/09-eigenvalues/02-evc-power
+  prerequisites: [eigenvalue]
+- id: inverse-iteration
+  term:
+    en: inverse iteration
+  home: C1/09-eigenvalues/03-evc-inverse
+  prerequisites: [power-method]
+- id: rayleigh-quotient-iteration
+  term:
+    en: Rayleigh quotient iteration
+  home: C1/09-eigenvalues/03-evc-inverse
+  prerequisites: [inverse-iteration, rayleigh-quotient]
+- id: simultaneous-iteration
+  term:
+    en: simultaneous iteration
+  forms:
+    en: [subspace iteration]
+  home: C1/09-eigenvalues/04-evc-qr
+  prerequisites: [power-method, qr-factorization]
+- id: matrix-deflation
+  term:
+    en: deflation
+  home: C1/09-eigenvalues/04-evc-qr
+  prerequisites: [eigenvalue]
+- id: wilkinson-shift
+  term:
+    en: Wilkinson shift
+  home: C1/09-eigenvalues/04-evc-qr
+  prerequisites: [hessenberg-matrix]
+- id: sturm-sequence
+  term:
+    en: Sturm sequence
+  forms:
+    en: [Sturm sequences]
+  home: C1/09-eigenvalues/05-evc-sturm
+  prerequisites: [tridiagonal-matrix]
+- id: jacobi-eigenvalue-method
+  term:
+    en: Jacobi eigenvalue method
+  home: C1/09-eigenvalues/05-evc-sturm
+  prerequisites: [eigenvalue]
+# Chapter 10 One-step methods for ODEs: Euler and Runge-Kutta
+- id: one-step-method
+  term:
+    en: one-step method
+  forms:
+    en: [one-step methods]
+  home: C1/10-one-step-methods/02-osm-one-step
+  prerequisites: [initial-value-problem, euler-method]
+- id: local-truncation-error
+  term:
+    en: local truncation error
+  forms:
+    en: [truncation error]
+  home: C1/10-one-step-methods/02-osm-one-step
+  prerequisites: [one-step-method]
+- id: global-error
+  term:
+    en: global error
+  home: C1/10-one-step-methods/02-osm-one-step
+  prerequisites: [one-step-method]
+- id: consistent-method
+  term:
+    en: consistent method
+  forms:
+    en: [consistent methods]
+  home: C1/10-one-step-methods/02-osm-one-step
+  prerequisites: [local-truncation-error]
+- id: order-of-a-method
+  term:
+    en: order of a method
+  forms:
+    en: [order of the method]
+  home: C1/10-one-step-methods/02-osm-one-step
+  prerequisites: [local-truncation-error]
+- id: convergent-method
+  term:
+    en: convergent method
+  forms:
+    en: [convergent methods]
+  home: C1/10-one-step-methods/02-osm-one-step
+  prerequisites: [global-error]
+- id: discrete-gronwall-lemma
+  term:
+    en: discrete Gronwall lemma
+  home: C1/10-one-step-methods/02-osm-one-step
+  prerequisites: [global-error]
+- id: taylor-method
+  term:
+    en: Taylor method
+  forms:
+    en: [Taylor methods]
+  home: C1/10-one-step-methods/03-osm-taylor
+  prerequisites: [one-step-method, taylor-polynomial]
+- id: runge-kutta-method
+  term:
+    en: Runge-Kutta method
+  forms:
+    en: [Runge-Kutta methods]
+  home: C1/10-one-step-methods/04-osm-runge-kutta
+  prerequisites: [one-step-method]
+- id: butcher-tableau
+  term:
+    en: Butcher tableau
+  forms:
+    en: [Butcher tableaux]
+  home: C1/10-one-step-methods/04-osm-runge-kutta
+  prerequisites: [runge-kutta-method]
+- id: classical-runge-kutta-method
+  term:
+    en: classical Runge-Kutta method
+  forms:
+    en: [RK4]
+  home: C1/10-one-step-methods/04-osm-runge-kutta
+  prerequisites: [runge-kutta-method]
+- id: embedded-runge-kutta-pair
+  term:
+    en: embedded pair
+  forms:
+    en: [embedded pairs, embedded Runge-Kutta pair]
+  home: C1/10-one-step-methods/05-osm-step-control
+  prerequisites: [runge-kutta-method]
+- id: step-size-control
+  term:
+    en: step size control
+  home: C1/10-one-step-methods/05-osm-step-control
+  prerequisites: [embedded-runge-kutta-pair]
+- id: implicit-euler-method
+  term:
+    en: implicit Euler method
+  forms:
+    en: [backward Euler method]
+  home: C1/10-one-step-methods/06-osm-implicit
+  prerequisites: [euler-method]
+- id: trapezoidal-method
+  term:
+    en: trapezoidal method
+  home: C1/10-one-step-methods/06-osm-implicit
+  prerequisites: [one-step-method, trapezoidal-rule]
+# Chapter 11 Linear multistep methods and Dahlquist's equivalence theorem
+- id: adams-bashforth-method
+  term:
+    en: Adams-Bashforth method
+  forms:
+    en: [Adams-Bashforth methods]
+  home: C1/11-multistep-methods/01-lmm-adams
+  prerequisites: [interpolating-polynomial, one-step-method]
+- id: adams-moulton-method
+  term:
+    en: Adams-Moulton method
+  forms:
+    en: [Adams-Moulton methods]
+  home: C1/11-multistep-methods/01-lmm-adams
+  prerequisites: [adams-bashforth-method]
+- id: predictor-corrector-method
+  term:
+    en: predictor-corrector method
+  forms:
+    en: [predictor-corrector methods]
+  home: C1/11-multistep-methods/01-lmm-adams
+  prerequisites: [adams-moulton-method]
+- id: linear-multistep-method
+  term:
+    en: linear multistep method
+  forms:
+    en: [linear multistep methods, multistep method]
+  home: C1/11-multistep-methods/02-lmm-general
+  prerequisites: [adams-bashforth-method]
+- id: characteristic-polynomials-lmm
+  term:
+    en: characteristic polynomials of a multistep method
+  forms:
+    en: [first characteristic polynomial, second characteristic polynomial]
+  home: C1/11-multistep-methods/02-lmm-general
+  prerequisites: [linear-multistep-method]
+- id: error-constant
+  term:
+    en: error constant
+  home: C1/11-multistep-methods/02-lmm-general
+  prerequisites: [characteristic-polynomials-lmm, order-of-a-method]
+- id: backward-differentiation-formula
+  term:
+    en: backward differentiation formula
+  forms:
+    en: [backward differentiation formulas, BDF]
+  home: C1/11-multistep-methods/02-lmm-general
+  prerequisites: [linear-multistep-method]
+- id: linear-difference-equation
+  term:
+    en: linear difference equation
+  forms:
+    en: [linear difference equations]
+  home: C1/11-multistep-methods/04-lmm-zero-stability
+  prerequisites: [companion-matrix]
+- id: root-condition
+  term:
+    en: root condition
+  home: C1/11-multistep-methods/04-lmm-zero-stability
+  prerequisites: [characteristic-polynomials-lmm]
+- id: zero-stability
+  term:
+    en: zero-stable
+  forms:
+    en: [zero-stability]
+  home: C1/11-multistep-methods/04-lmm-zero-stability
+  prerequisites: [root-condition]
+- id: dahlquist-equivalence-theorem
+  term:
+    en: Dahlquist's equivalence theorem
+  home: C1/11-multistep-methods/05-lmm-equivalence
+  prerequisites: [zero-stability, consistent-method, convergent-method]
+- id: dahlquist-first-barrier
+  term:
+    en: first Dahlquist barrier
+  home: C1/11-multistep-methods/06-lmm-first-barrier
+  prerequisites: [zero-stability, order-of-a-method]
+# Chapter 12 Stiffness, stability regions and the second Dahlquist barrier
+- id: stiff-problem
+  term:
+    en: stiff
+  forms:
+    en: [stiffness, stiff problem, stiff problems]
+  home: C1/12-stiffness/01-stf-stiffness
+  prerequisites: [initial-value-problem]
+- id: dahlquist-test-equation
+  term:
+    en: test equation
+  forms:
+    en: [Dahlquist test equation]
+  home: C1/12-stiffness/02-stf-regions
+  prerequisites: [initial-value-problem]
+- id: stability-function
+  term:
+    en: stability function
+  home: C1/12-stiffness/02-stf-regions
+  prerequisites: [runge-kutta-method, dahlquist-test-equation]
+- id: region-of-absolute-stability
+  term:
+    en: region of absolute stability
+  forms:
+    en: [stability region, stability regions]
+  home: C1/12-stiffness/02-stf-regions
+  prerequisites: [stability-function]
+- id: boundary-locus
+  term:
+    en: boundary locus
+  home: C1/12-stiffness/03-stf-multistep-regions
+  prerequisites: [region-of-absolute-stability, characteristic-polynomials-lmm]
+- id: a-stability
+  term:
+    en: A-stable
+  forms:
+    en: [A-stability]
+  home: C1/12-stiffness/04-stf-a-stability
+  prerequisites: [region-of-absolute-stability]
+- id: l-stability
+  term:
+    en: L-stable
+  forms:
+    en: [L-stability]
+  home: C1/12-stiffness/04-stf-a-stability
+  prerequisites: [a-stability]
+- id: a-alpha-stability
+  term:
+    en: A(α)-stable
+  forms:
+    en: [A(α)-stability]
+  home: C1/12-stiffness/04-stf-a-stability
+  prerequisites: [a-stability]
+- id: dahlquist-second-barrier
+  term:
+    en: second Dahlquist barrier
+  home: C1/12-stiffness/05-stf-second-barrier
+  prerequisites: [a-stability, linear-multistep-method, error-constant]
+- id: order-star
+  term:
+    en: order star
+  forms:
+    en: [order stars]
+  home: C1/12-stiffness/05-stf-second-barrier
+  prerequisites: [stability-function]
+- id: collocation-method
+  term:
+    en: collocation method
+  forms:
+    en: [collocation methods]
+  home: C1/12-stiffness/06-stf-implicit-rk
+  prerequisites: [runge-kutta-method, interpolating-polynomial]
+- id: gauss-runge-kutta-method
+  term:
+    en: Gauss method
+  forms:
+    en: [Gauss methods, Gauss-Legendre method]
+  home: C1/12-stiffness/06-stf-implicit-rk
+  prerequisites: [collocation-method, gaussian-quadrature]
+- id: radau-iia-method
+  term:
+    en: Radau IIA method
+  forms:
+    en: [Radau IIA methods]
+  home: C1/12-stiffness/06-stf-implicit-rk
+  prerequisites: [collocation-method, l-stability]
