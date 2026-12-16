@@ -1,0 +1,12 @@
+# The labels of figs/F4/f4-blue-colours.py in Vietnamese.
+'\textbf{waits}': '\textbf{chờ}'
+'a node that it uses': 'một nút mà nó dùng'
+'is not proved': 'chưa được chứng minh'
+'\textbf{ready}': '\textbf{sẵn sàng}'
+'all nodes that it uses': 'mọi nút mà nó dùng'
+'are proved': 'đã được chứng minh'
+'\textbf{stated}': '\textbf{đã phát biểu}'
+'statement in Lean,': 'phát biểu có trong Lean,'
+'not ready': 'chưa sẵn sàng'
+'\textbf{proved}': '\textbf{đã chứng minh}'
+'proof in Lean': 'chứng minh có trong Lean'

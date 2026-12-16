@@ -1,0 +1,13 @@
+# The labels of figs/F4/f4-blue-flt-plan.py in Vietnamese.
+'FLT': 'FLT'
+'prime $p \ge 5$': 'nguyên tố $p \ge 5$'
+'Frey package': 'gói Frey'
+'no Frey package': 'không có gói Frey'
+'irreducible': 'bất khả quy'
+'reducible': 'khả quy'
+'hardly ramified': 'ít phân nhánh'
+'h.\,r.\ $\Rightarrow$ reducible': 'h.\,r.\ $\Rightarrow$ khả quy'
+'Frey curve': 'đường cong Frey'
+'lift': 'nâng'
+'family': 'họ'
+'3-adic case': 'trường hợp 3-adic'

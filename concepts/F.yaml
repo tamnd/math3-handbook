@@ -2184,7 +2184,7 @@
 - id: formalization
   term:
     en: formalization
-    vi: hình thức hoá
+    vi: hình thức hóa
   forms:
     en: [formalizations]
   home: F4/09-formalizing-linear-maps/01-fla-plan
@@ -2200,7 +2200,7 @@
 - id: blueprint
   term:
     en: blueprint
-    vi: bản thiết kế hình thức hoá
+    vi: bản thiết kế
   forms:
     en: [blueprints]
   home: F4/10-large-projects/02-blue-blueprint

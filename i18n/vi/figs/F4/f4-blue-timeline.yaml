@@ -1,0 +1,9 @@
+# The labels of figs/F4/f4-blue-timeline.py in Vietnamese.
+'\textbf{Grundlagen}, Automath': '\textbf{Grundlagen}, Automath'
+'\textbf{four colour theorem}, Coq': '\textbf{định lý bốn màu}, Coq'
+'\textbf{odd order theorem}, Coq': '\textbf{định lý cấp lẻ}, Coq'
+'\textbf{Kepler conjecture}, HOL Light, Isabelle': '\textbf{giả thuyết Kepler}, HOL Light, Isabelle'
+'\textbf{Liquid Tensor Experiment}, Lean 3': '\textbf{Liquid Tensor Experiment}, Lean 3'
+'\textbf{PFR conjecture}, Lean 4': '\textbf{giả thuyết PFR}, Lean 4'
+'\textbf{FLT project}, Lean 4': '\textbf{dự án FLT}, Lean 4'
+'\textbf{FLT by an AI model}, Lean 4': '\textbf{FLT bởi một mô hình AI}, Lean 4'
