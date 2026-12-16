@@ -1,0 +1,9 @@
+title: Đạo hàm trong không gian định chuẩn và định lý hàm ngược
+budget: 32
+concepts: [frechet-derivative, gateaux-derivative, strict-derivative, c1-map, local-inverse]
+figures: [n3-bder-opening, n3-bder-remainder, n3-bder-gateaux-fail, n3-bder-mean-value, n3-bder-contraction-inverse, n3-bder-inverse-balls, n3-bder-implicit, n3-bder-roots-move, n3-bder-newton-bvp, n3-bder-quadratic]
+sources: [young1910, frechet1911, frechet1912, gateaux1919, hildebrandtgraves1927, graves1950, kantorovich1948, ortega2000, dieudonne1960, rudin1976, pugh2015, mathlib2026]
+source: content/N3-real-analysis/11-banach-derivatives/chapter.yaml
+source_hash: "90ed2643"
+translator: agent
+reviewed_by: ""

@@ -39,7 +39,7 @@ Let $f(x, y) = x^3 y / (x^6 + y^2)$ for $(x, y) \ne (0, 0)$, and $f(0, 0) = 0$. 
 
 ::: proof
 Let $v = (u, w) \ne 0$. For $t \ne 0$,
-$$ \frac{f(t u, t w)}{t} = \frac{t^3 u^3 w}{t^4 u^6 + w^2} . $$
+$$ \frac{f(t u, t w)}{t} = \frac{t u^3 w}{t^4 u^6 + w^2} . $$
 For $w = 0$ the quotient is $0$. For $w \ne 0$ it tends to $0 / w^2 = 0$ as $t \to 0$. So $\partial_v f(0) = 0$ for each $v$, and the zero map is linear and bounded. On the curve $y = s x^3$ with $x \ne 0$,
 $$ f(x, s x^3) = \frac{s x^6}{x^6 + s^2 x^6} = \frac{s}{1 + s^2} . $$
 For $s = 1$ this is $\frac12$, at points as near to the origin as we wish. So $f$ is not continuous at $0$, and by @prop:bder-unique it is not differentiable there.
