@@ -1,0 +1,12 @@
+key: frobenius1873
+type: article
+authors: [G. Frobenius]
+title: Ueber die Integration der linearen Differentialgleichungen durch Reihen
+journal: Journal für die reine und angewandte Mathematik
+volume: 76
+year: 1873
+pages: 214-235
+doi: 10.1515/crll.1873.76.214
+url: https://archive.org/details/sim_journal-fuer-die-reine-und-angewandte-mathematik_1873_76
+open: true
+note: In German. Starts from the results of Fuchs and Thomé on solutions of the form x^ρ(g_0 + g_1 log x + ...) near a singular point. Frobenius computes the coefficients directly from a series g(x, ρ) whose image under the equation is f(ρ) g_0 x^ρ, proves that the series converges uniformly in ρ, and gets the logarithmic solutions by differentiation with respect to ρ at the multiple roots.

@@ -4751,3 +4751,102 @@
   home: N4/05-variable-coefficients/07-lvar-hill
   prerequisites: [hill-equation]
   mathlib: none
+- id: ordinary-point
+  term:
+    en: ordinary point
+    vi: điểm thường
+  forms:
+    en: [ordinary points]
+  home: N4/06-series-solutions/01-frob-ordinary
+  prerequisites: [linear-differential-equation, analytic-function]
+  mathlib: none
+- id: legendre-equation
+  term:
+    en: Legendre's equation
+    vi: phương trình Legendre
+  forms:
+    en: [Legendre equation, Legendre's equations]
+  home: N4/06-series-solutions/02-frob-legendre
+  prerequisites: [ordinary-point, power-series]
+  mathlib: none
+- id: legendre-polynomial-ode
+  term:
+    en: Legendre polynomials
+    vi: đa thức Legendre
+  forms:
+    en: [Legendre polynomial]
+  home: N4/06-series-solutions/02-frob-legendre
+  prerequisites: [legendre-equation]
+  mathlib: Polynomial.shiftedLegendre
+- id: hermite-equation
+  term:
+    en: Hermite's equation
+    vi: phương trình Hermite
+  forms:
+    en: [Hermite equation, Hermite polynomials, Hermite polynomial]
+  home: N4/06-series-solutions/03-frob-hermite-airy
+  prerequisites: [ordinary-point, power-series]
+  mathlib: Polynomial.hermite
+- id: airy-equation
+  term:
+    en: Airy's equation
+    vi: phương trình Airy
+  forms:
+    en: [Airy equation, Airy functions, Airy function]
+  home: N4/06-series-solutions/03-frob-hermite-airy
+  prerequisites: [ordinary-point, power-series]
+  mathlib: none
+- id: regular-singular-point
+  term:
+    en: regular singular point
+    vi: điểm kỳ dị chính quy
+  forms:
+    en: [regular singular points]
+  home: N4/06-series-solutions/04-frob-regular-singular
+  prerequisites: [ordinary-point, euler-cauchy-equation]
+  mathlib: none
+- id: irregular-singular-point
+  term:
+    en: irregular singular point
+    vi: điểm kỳ dị không chính quy
+  forms:
+    en: [irregular singular points]
+  home: N4/06-series-solutions/04-frob-regular-singular
+  prerequisites: [regular-singular-point]
+  mathlib: none
+- id: indicial-equation
+  term:
+    en: indicial equation
+    vi: phương trình chỉ số
+  forms:
+    en: [indicial equations, indicial polynomial]
+  home: N4/06-series-solutions/04-frob-regular-singular
+  prerequisites: [regular-singular-point, euler-cauchy-equation]
+  mathlib: none
+- id: frobenius-series
+  term:
+    en: Frobenius series
+    vi: chuỗi Frobenius
+  forms:
+    en: [Frobenius series solution, method of Frobenius]
+  home: N4/06-series-solutions/05-frob-method
+  prerequisites: [indicial-equation, power-series]
+  mathlib: none
+- id: bessel-equation
+  term:
+    en: Bessel's equation
+    vi: phương trình Bessel
+  forms:
+    en: [Bessel equation]
+  home: N4/06-series-solutions/06-frob-bessel
+  prerequisites: [regular-singular-point, frobenius-series]
+  mathlib: none
+- id: bessel-function
+  term:
+    en: Bessel function
+    vi: hàm Bessel
+  forms:
+    en: [Bessel functions, Bessel function of the first kind, Bessel function of the second kind]
+  home: N4/06-series-solutions/06-frob-bessel
+  prerequisites: [bessel-equation, gamma-function]
+  mathlib: none

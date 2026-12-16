@@ -1,0 +1,10 @@
+key: watson1922
+type: book
+authors: [G. N. Watson]
+title: A Treatise on the Theory of Bessel Functions
+publisher: Cambridge University Press
+address: Cambridge
+year: 1922
+url: https://archive.org/details/treatiseontheory00watsuoft
+open: true
+note: Chapter I gives the history. Daniel Bernoulli met a Bessel series in 1738 for the oscillations of a heavy chain; Euler reached Bessel's equation in 1764 for the vibrating membrane; Fourier used the function of order zero for heat in a solid cylinder; Bessel studied the integral of cos(hu - k sin u) in a memoir of 1824 on planetary perturbations. Section 2.1 defines J_n by the generating function, 2.2 proves Bessel's integral, 3.11 treats the orders that are half an odd integer, and 17.2 gives Bessel's solution of Kepler's problem by a series of the J_n(ne).

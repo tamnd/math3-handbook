@@ -1,0 +1,5 @@
+title: "Series solutions, regular singular points and Bessel's equation"
+budget: 30
+concepts: [ordinary-point, legendre-equation, legendre-polynomial-ode, hermite-equation, airy-equation, regular-singular-point, irregular-singular-point, indicial-equation, frobenius-series, bessel-equation, bessel-function]
+figures: [n4-frob-opening, n4-frob-partial-sums, n4-frob-legendre, n4-frob-hermite, n4-frob-airy, n4-frob-indicial, n4-frob-bessel-j, n4-frob-bessel-y, n4-frob-bessel-asymptotic]
+sources: [fuchs1866, frobenius1873, watson1922, olver2026, teschl2012, mathlib2026]
