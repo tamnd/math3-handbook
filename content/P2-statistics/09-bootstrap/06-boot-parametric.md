@@ -30,7 +30,7 @@ have exactly the same law, for every $n$. The parametric bootstrap reproduces th
 
 ## Testing a model
 
-Chapter 6 treats tests and p-values in full. Here we need one idea. A test statistic $T$ is large when the data disagree with a hypothesis $H_0$. The p-value of the observed value $t$ is $P(T \ge t)$, computed under $H_0$. A small p-value is evidence against $H_0$. When the law of $T$ under $H_0$ has no formula, the parametric bootstrap estimates it: draw samples from the fitted law under $H_0$ and count how often $T^* \ge t$.
+Chapter 6 treats tests and p-values in full. Here we need one idea. A [[test-statistic|test statistic]] $T$ is large when the data disagree with a [[null-hypothesis|hypothesis]] $H_0$. The [[p-value]] of the observed value $t$ is $P(T \ge t)$ (@def:hyt-p-value), computed under $H_0$. A small p-value is evidence against $H_0$. When the law of $T$ under $H_0$ has no formula, the parametric bootstrap estimates it: draw samples from the fitted law under $H_0$ and count how often $T^* \ge t$.
 
 ::: example ex:boot-exponential-test (Is the law exponential?)
 For the exponential law the standard deviation equals the mean, so the coefficient of variation $T = \frac{S}{\bar X}$ should be near 1. For the 20 waiting times of @ex:boot-parametric-median it is $t = 0.921$. We draw $B = 999$ samples of size 20 from the exponential law with the mean 1.018 (seed 41) and compute $T^*$ for each. Of them, 517 have $T^* \ge 0.921$, so the bootstrap p-value is $\frac{1 + 517}{1 + 999} = 0.518$. The data give no evidence against the exponential model.

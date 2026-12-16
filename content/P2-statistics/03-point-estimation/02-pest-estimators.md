@@ -10,7 +10,7 @@ A factory numbers its machines $1, 2, \dots, N$ in the order it makes them. Sara
 Let $\{P_\theta : \theta \in \Theta\}$ be a model for the data $X$, and let $g(\theta)$ be the number we want to know. An **estimator** of $g(\theta)$ is a statistic $T = t(X)$ used to guess $g(\theta)$. Here $t$ is a known function on the sample space, and it does not depend on $\theta$. The value $t(x)$ at the observed data is the estimate.
 :::
 
-The definition asks little. The constant $T = 7$ is an estimator, and so is the first observation. The definition only excludes rules that use the unknown $\theta$. The quality of an estimator is not in the definition. It comes from the law of $T$ under each $P_\theta$, which Chapter 2 calls the sampling distribution of $T$. An estimator of $\theta$ is often written $\hat\theta$, and $\hat\theta_n$ when we want to show the size $n$ of the sample.
+The definition asks little. The constant $T = 7$ is an estimator, and so is the first observation. The definition only excludes rules that use the unknown $\theta$. The quality of an estimator is not in the definition. It comes from the law of $T$ under each $P_\theta$, which Chapter 2 calls the [[sampling-distribution|sampling distribution]] of $T$ (@def:sdist-sampling-distribution). An estimator of $\theta$ is often written $\hat\theta$, and $\hat\theta_n$ when we want to show the size $n$ of the sample.
 
 ::: definition def:pest-bias (Bias and unbiased estimators)
 Let $T$ be an estimator of $g(\theta)$ with $E_\theta |T| < \infty$ for each $\theta$. The **bias** of $T$ is the function
@@ -68,7 +68,7 @@ Four sampling densities of an estimator of $\theta = 0$, each normal with the bi
 
 ## Bias against variance: estimating a normal variance
 
-For a normal sample the law of $W = \sum_i (X_i - \bar X_n)^2$ is known. Chapter 2 proves that $W / \sigma^2$ has the chi-squared law with $n - 1$ degrees of freedom. This is the gamma law with the shape $\frac{n-1}{2}$ and the rate $\frac12$, so $E W = (n - 1)\sigma^2$ and $\operatorname{Var} W = 2(n - 1)\sigma^4$ by @thm:gamma-mean-variance.
+For a normal sample the law of $W = \sum_i (X_i - \bar X_n)^2$ is known. Chapter 2 proves that $W / \sigma^2$ has the [[chi-squared-distribution|chi-squared law]] with $n - 1$ degrees of freedom (@thm:sdist-normal-sample). This is the gamma law with the shape $\frac{n-1}{2}$ and the rate $\frac12$, so $E W = (n - 1)\sigma^2$ and $\operatorname{Var} W = 2(n - 1)\sigma^4$ by @thm:gamma-mean-variance.
 
 ::: proposition prop:pest-s2-mse (Estimators of a normal variance)
 Let $X_1, \dots, X_n$ be a normal sample with $n \ge 2$, and for $d > 0$ let $V_d = W / d$. Then

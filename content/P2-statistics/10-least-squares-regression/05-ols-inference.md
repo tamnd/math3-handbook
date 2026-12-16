@@ -32,7 +32,7 @@ Let $t_{k, \alpha/2}$ be the point with $P(T > t_{k, \alpha/2}) = \frac\alpha2$ 
 $$ \hat\beta_j \pm t_{n-p, \alpha/2} \, \operatorname{se}_j , \qquad \operatorname{se}_j = s\sqrt{c_{jj}} , $$ {#eq:ols-coef-interval}
 which covers $\beta_j$ with the probability $1 - \alpha$.
 
-To test whether the regressor $j$ has any effect, given the others, compare $t_j = \frac{\hat\beta_j}{\operatorname{se}_j}$ with $t_{n-p, \alpha/2}$. The hypothesis $\beta_j = 0$ is rejected at the level $\alpha$ exactly when 0 lies outside @eq:ols-coef-interval. Regression programs print $t_j$ and the probability $2P(T > |t_j|)$, for $T \sim t(n - p)$, next to each coefficient. Chapters 5 and 6 treat intervals and tests in general.
+To test whether the regressor $j$ has any effect, given the others, compare $t_j = \frac{\hat\beta_j}{\operatorname{se}_j}$ with $t_{n-p, \alpha/2}$. The [[null-hypothesis|hypothesis]] $\beta_j = 0$ is rejected at the [[significance-level|level]] $\alpha$ exactly when 0 lies outside @eq:ols-coef-interval. Regression programs print $t_j$ and the [[p-value]] $2P(T > |t_j|)$, for $T \sim t(n - p)$, next to each coefficient. Chapters 5 and 6 treat intervals and tests in general.
 
 ::: example ex:ols-spring-interval (Is the spring linear through the origin?)
 For the spring, $n - p = 3$ and $t_{3, 0.025} = 3.182$. With the standard errors of @ex:ols-spring-se, the 95% interval for the slope is $0.9 \pm 3.182 \cdot 0.252 = [0.10, 1.70]$, and for the intercept it is $1.3 \pm 3.182 \cdot 0.835 = [-1.36, 3.96]$. The interval for the intercept contains 0, so the five readings agree with Hooke's law. The interval for the slope is wide: five readings are few.
