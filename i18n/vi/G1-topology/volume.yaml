@@ -1,0 +1,25 @@
+code: G1
+title: Tôpô
+slug: topology
+level: undergraduate
+year: 2
+budget: 400
+prerequisites: [N3, F3]
+lean_lib: G1
+chapters:
+  - 01-spaces-and-bases
+  - 02-maps-and-homeomorphisms
+  - 03-subspaces-products-quotients
+  - 04-connected-spaces
+  - 05-compact-spaces
+  - 06-countability-separation
+  - 07-urysohn-tietze
+  - 08-filters-nets
+  - 09-tychonoff
+  - 10-metrization
+  - 11-complete-baire
+  - 12-function-spaces
+source: content/G1-topology/volume.yaml
+source_hash: "aadc8ab6"
+translator: agent
+reviewed_by: ""

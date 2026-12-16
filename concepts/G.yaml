@@ -267,7 +267,7 @@
 - id: initial-topology
   term:
     en: initial topology
-    vi: tô pô đầu
+    vi: tôpô đầu
   forms:
     en: [initial topologies]
     vi: []
@@ -277,7 +277,7 @@
 - id: final-topology
   term:
     en: final topology
-    vi: tô pô cuối
+    vi: tôpô cuối
   forms:
     en: [final topologies]
     vi: []
@@ -289,10 +289,10 @@
 - id: subspace-topology
   term:
     en: subspace topology
-    vi: tô pô con
+    vi: tôpô con
   forms:
     en: [topological subspace]
-    vi: [không gian con tô pô]
+    vi: [không gian con tôpô]
   home: G1/03-subspaces-products-quotients/01-spq-subspaces
   prerequisites: [topology, initial-topology, relatively-open]
   mathlib: instTopologicalSpaceSubtype
@@ -300,7 +300,7 @@
 - id: product-topology
   term:
     en: product topology
-    vi: tô pô tích
+    vi: tôpô tích
   forms:
     en: [product of spaces, product space]
     vi: [không gian tích]
@@ -310,7 +310,7 @@
 - id: box-topology
   term:
     en: box topology
-    vi: tô pô hộp
+    vi: tôpô hộp
   forms:
     en: []
     vi: []
@@ -319,7 +319,7 @@
 - id: quotient-topology
   term:
     en: quotient topology
-    vi: tô pô thương
+    vi: tôpô thương
   forms:
     en: [quotient space, quotient spaces]
     vi: [không gian thương]
@@ -358,7 +358,7 @@
 - id: topological-group
   term:
     en: topological group
-    vi: nhóm tô pô
+    vi: nhóm tôpô
   forms:
     en: [topological groups]
     vi: []
@@ -1159,7 +1159,7 @@
 - id: topological-manifold
   term:
     en: topological manifold
-    vi: đa tạp tô pô
+    vi: đa tạp tôpô
   forms:
     en: [topological manifolds, manifold, manifolds, chart, charts]
     vi: [đa tạp, bản đồ]
