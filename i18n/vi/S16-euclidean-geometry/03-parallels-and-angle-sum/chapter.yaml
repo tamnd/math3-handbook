@@ -1,0 +1,9 @@
+title: "Đường thẳng song song và tổng các góc, nay có chứng minh"
+budget: 30
+concepts: [remote-interior-angle, parallel-postulate, convex-polygon]
+figures: [s16-pll-opening, s16-pll-exterior-proof, s16-pll-angle-names, s16-pll-alternate-proof, s16-pll-perpendicular, s16-pll-playfair, s16-pll-angle-sum, s16-pll-exterior-angle, s16-pll-polygon, s16-pll-ssa, s16-pll-zigzag, s16-pll-star]
+sources: [heath1908, kiselev2006, jacobs2003, hadamard2008, heath1921v1, hilbert1902, rusczyk2006, scholz2004, oconnor1999pl, oconnor2009sa, oconnor1999le, oconnor1996ne, oconnor2000lo, oconnor2004bo, miller1972, breitenberger1984]
+source: content/S16-euclidean-geometry/03-parallels-and-angle-sum/chapter.yaml
+source_hash: "9d499742"
+translator: agent
+reviewed_by: ""
