@@ -1,0 +1,12 @@
+key: cayley1857
+type: article
+authors: [Arthur Cayley]
+title: On the theory of the analytical forms called trees
+journal: Philosophical Magazine
+volume: 13
+number: 85
+year: 1857
+pages: 172-176
+doi: 10.1080/14786445708642275
+open: false
+note: Counts the unlabelled rooted trees by an infinite product, the first use of a generating function for trees.

@@ -2633,6 +2633,23 @@ symbols:
     meaning: the correlation polynomial c_w(x) of a word w, the sum of the x^i over the shifts i at which w agrees with itself
     concept: correlation-polynomial
     volume: D2
+  # D2 Combinatorics, Chapter 7
+  - latex: '\operatorname{SEQ}(.)'
+    meaning: the class SEQ(B) of the finite sequences of objects of a class B
+    concept: sequence-construction
+    volume: D2
+  - latex: '\operatorname{MSET}(.)'
+    meaning: the class MSET(B) of the finite multisets of objects of a class B
+    concept: multiset-construction
+    volume: D2
+  - latex: '\operatorname{PSET}(.)'
+    meaning: the class PSET(B) of the finite sets of objects of a class B
+    concept: powerset-construction
+    volume: D2
+  - latex: '\operatorname{CYC}(.)'
+    meaning: the class CYC(B) of the nonempty sequences of objects of a class B up to rotation
+    concept: cycle-construction
+    volume: D2
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices

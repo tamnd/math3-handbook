@@ -1630,6 +1630,102 @@
     vi: [các đa thức tương quan]
   home: D2/06-transfer-matrix/05-tfm-automata
   prerequisites: [word, polynomial]
+- id: combinatorial-class
+  term:
+    en: combinatorial class
+    vi: lớp tổ hợp
+  forms:
+    en: [combinatorial classes]
+    vi: [các lớp tổ hợp]
+  home: D2/07-symbolic-method/01-smb-classes
+  prerequisites: [set, ordinary-generating-function]
+- id: admissible-construction
+  term:
+    en: admissible construction
+    vi: phép dựng chấp nhận được
+  forms:
+    en: [admissible constructions]
+    vi: [các phép dựng chấp nhận được]
+  home: D2/07-symbolic-method/01-smb-classes
+  prerequisites: [combinatorial-class]
+- id: sequence-construction
+  term:
+    en: sequence construction
+    vi: phép dựng dãy
+  home: D2/07-symbolic-method/02-smb-sequence
+  prerequisites: [combinatorial-class, sequence]
+- id: composition-of-integer
+  term:
+    en: composition of an integer
+    vi: hợp thành của một số nguyên
+  forms:
+    en: [compositions of an integer, compositions of integers]
+    vi: [các hợp thành của một số nguyên]
+  home: D2/07-symbolic-method/02-smb-sequence
+  prerequisites: [sequence]
+- id: multiset-construction
+  term:
+    en: multiset construction
+    vi: phép dựng đa tập
+  home: D2/07-symbolic-method/03-smb-multiset
+  prerequisites: [combinatorial-class, multiset-selection]
+- id: powerset-construction
+  term:
+    en: powerset construction
+    vi: phép dựng tập con
+  home: D2/07-symbolic-method/03-smb-multiset
+  prerequisites: [combinatorial-class, subset]
+- id: cycle-construction
+  term:
+    en: cycle construction
+    vi: phép dựng vòng
+  home: D2/07-symbolic-method/03-smb-multiset
+  prerequisites: [sequence-construction]
+- id: motzkin-number
+  term:
+    en: Motzkin number
+    vi: số Motzkin
+  forms:
+    en: [Motzkin numbers]
+    vi: [các số Motzkin]
+  home: D2/07-symbolic-method/04-smb-recursive
+  prerequisites: [lattice-path, catalan-number]
+- id: schroeder-number
+  term:
+    en: large Schröder number
+    vi: số Schröder lớn
+  forms:
+    en: [large Schröder numbers, Schröder number, Schröder numbers]
+    vi: [các số Schröder lớn, số Schröder]
+  home: D2/07-symbolic-method/04-smb-recursive
+  prerequisites: [lattice-path]
+- id: bivariate-generating-function
+  term:
+    en: bivariate generating function
+    vi: hàm sinh hai biến
+  forms:
+    en: [bivariate generating functions]
+    vi: [các hàm sinh hai biến]
+  home: D2/07-symbolic-method/05-smb-parameters
+  prerequisites: [combinatorial-class, formal-power-series]
+- id: narayana-number
+  term:
+    en: Narayana number
+    vi: số Narayana
+  forms:
+    en: [Narayana numbers]
+    vi: [các số Narayana]
+  home: D2/07-symbolic-method/05-smb-parameters
+  prerequisites: [plane-tree, catalan-number]
+- id: unlabelled-rooted-tree
+  term:
+    en: unlabelled rooted tree
+    vi: cây có gốc không gán nhãn
+  forms:
+    en: [unlabelled rooted trees]
+    vi: [các cây có gốc không gán nhãn]
+  home: D2/07-symbolic-method/06-smb-trees
+  prerequisites: [rooted-tree, multiset-construction]
 - id: maximum-matching
   term:
     en: maximum matching

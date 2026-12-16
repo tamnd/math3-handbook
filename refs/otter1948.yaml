@@ -1,0 +1,12 @@
+key: otter1948
+type: article
+authors: [Richard Otter]
+title: The Number of Trees
+journal: Annals of Mathematics
+volume: 49
+number: 3
+year: 1948
+pages: 583-599
+doi: 10.2307/1969046
+open: false
+note: Proves the dissimilarity characteristic theorem, which counts the free trees from the rooted trees, and finds the growth of both counts.
