@@ -1,0 +1,9 @@
+title: Bản số và lực lượng của tích và hợp
+budget: 30
+concepts: [initial-ordinal, cardinal-number, hartogs-number, aleph, cardinal-addition, cardinal-multiplication, cardinal-exponentiation, beth-number]
+figures: [f3-crd-opening, f3-crd-cardinal-line, f3-crd-hartogs, f3-crd-canonical-square, f3-crd-disjoint-union, f3-crd-exponent-tree, f3-crd-union-bound, f3-crd-beth-ladder, f3-crd-pairing]
+sources: [cantor1878, cantor1895, cantor1897, hartogs1915, hessenberg1906, tarski1924, jech2003, kunen2011, enderton1977]
+source: content/F3-set-theory/06-cardinals/chapter.yaml
+source_hash: "93b6a2a2"
+translator: agent
+reviewed_by: ""
