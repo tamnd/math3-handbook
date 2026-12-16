@@ -2941,3 +2941,40 @@
   home: A4/01-rings-ideals/06-rng-ideals
   prerequisites: [generated-ideal]
   mathlib: Submodule.IsPrincipal
+# A4 Rings, Chapter 2: Quotient rings and the isomorphism theorems.
+- id: quotient-ring
+  term:
+    en: quotient ring
+    vi: vành thương
+  forms:
+    en: [quotient rings]
+  home: A4/02-quotient-rings/01-rquo-quotients
+  prerequisites: [ideal, quotient-group]
+  mathlib: Ideal.Quotient.mk
+- id: prime-ideal
+  term:
+    en: prime ideal
+    vi: iđêan nguyên tố
+  forms:
+    en: [prime ideals]
+  home: A4/02-quotient-rings/04-rquo-prime-maximal
+  prerequisites: [ideal, commutative-ring]
+  mathlib: Ideal.IsPrime
+- id: maximal-ideal
+  term:
+    en: maximal ideal
+    vi: iđêan tối đại
+  forms:
+    en: [maximal ideals]
+  home: A4/02-quotient-rings/04-rquo-prime-maximal
+  prerequisites: [ideal, commutative-ring]
+  mathlib: Ideal.IsMaximal
+- id: adjoined-root
+  term:
+    en: adjoined root
+    vi: nghiệm ghép thêm
+  forms:
+    en: [adjoined roots]
+  home: A4/02-quotient-rings/06-rquo-adjoin
+  prerequisites: [quotient-ring, irreducible-polynomial]
+  mathlib: AdjoinRoot.root
