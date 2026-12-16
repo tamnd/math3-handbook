@@ -1,0 +1,9 @@
+key: bondymurty1976
+type: book
+authors: [J. A. Bondy, U. S. R. Murty]
+title: Graph Theory with Applications
+publisher: North-Holland
+year: 1976
+isbn: 0-444-19451-7
+open: false
+note: An undergraduate text. Chapter 9 treats planar graphs, duals and Kuratowski's theorem, and its Section 9.8 proves the planarity algorithm of Demoucron, Malgrange and Pertuiset.

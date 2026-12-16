@@ -1,0 +1,10 @@
+key: wernicke1904
+type: article
+authors: [Paul Wernicke]
+title: Über den kartographischen Vierfarbensatz
+journal: Mathematische Annalen
+volume: 58
+year: 1904
+pages: 413-426
+open: false
+note: In German. Shows that a triangulation with no vertex of degree less than 5 has two adjacent vertices of degree 5, or a vertex of degree 5 next to one of degree 6, an early unavoidable set.

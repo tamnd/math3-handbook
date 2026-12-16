@@ -1,0 +1,11 @@
+key: birkhoff1913
+type: article
+authors: [George D. Birkhoff]
+title: The reducibility of maps
+journal: American Journal of Mathematics
+volume: 35
+number: 2
+year: 1913
+pages: 115-128
+open: false
+note: Shows that certain configurations cannot occur in a smallest map that needs five colors, the start of the method of reducible configurations.

@@ -1,0 +1,10 @@
+key: demoucron1964
+type: article
+authors: [G. Demoucron, Y. Malgrange, R. Pertuiset]
+title: "Graphes planaires : reconnaissance et construction de représentations planaires topologiques"
+journal: Revue Française de Recherche Opérationnelle
+volume: 8
+year: 1964
+pages: 33-47
+open: false
+note: In French. Tests planarity by adding paths of the fragments of a plane subgraph to its faces, one at a time, with a forced choice first.

@@ -1,0 +1,10 @@
+key: heawood1890
+type: article
+authors: [Percy J. Heawood]
+title: Map-colour theorem
+journal: Quarterly Journal of Pure and Applied Mathematics
+volume: 24
+year: 1890
+pages: 332-338
+open: false
+note: Finds the gap in Kempe's proof of the four color theorem, proves that five colors suffice, and bounds the number of colors that the maps on a surface with g handles need.

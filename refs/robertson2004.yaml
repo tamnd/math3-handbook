@@ -1,0 +1,13 @@
+key: robertson2004
+type: article
+authors: [Neil Robertson, Paul D. Seymour]
+last_names: [Robertson, Seymour]
+title: "Graph minors. XX. Wagner's conjecture"
+journal: Journal of Combinatorial Theory, Series B
+volume: 92
+number: 2
+year: 2004
+pages: 325-357
+doi: 10.1016/j.jctb.2004.08.001
+open: false
+note: Proves that in every infinite set of finite graphs one graph is a minor of another, so that every minor-closed family is described by a finite list of excluded minors.

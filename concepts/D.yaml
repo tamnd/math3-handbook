@@ -3047,3 +3047,147 @@
     vi: [phương pháp địa chỉ mở]
   home: D12/04-data-structures/07-dst-open-addressing
   prerequisites: [hash-table, load-factor]
+- id: plane-dual-graph
+  term:
+    en: dual graph
+    vi: đồ thị đối ngẫu
+  forms:
+    en: [dual, duals, dual graphs]
+    vi: [đối ngẫu]
+  home: D3/12-kuratowski/01-kur-plane-graphs
+  prerequisites: [plane-graph, face-of-plane-graph, multigraph]
+- id: plane-triangulation
+  term:
+    en: plane triangulation
+    vi: tam giác phân phẳng
+  forms:
+    en: [plane triangulations, triangulation, triangulations]
+    vi: [các tam giác phân phẳng, tam giác phân]
+  home: D3/12-kuratowski/01-kur-plane-graphs
+  prerequisites: [plane-graph, face-of-plane-graph]
+- id: maximal-planar-graph
+  term:
+    en: maximal planar graph
+    vi: đồ thị phẳng cực đại
+  forms:
+    en: [maximal planar graphs, maximal planar]
+    vi: [các đồ thị phẳng cực đại]
+  home: D3/12-kuratowski/01-kur-plane-graphs
+  prerequisites: [planar-graph]
+- id: graph-subdivision
+  term:
+    en: subdivision
+    vi: phép chia nhỏ
+  forms:
+    en: [subdivisions, branch vertex, branch vertices]
+    vi: [đồ thị chia nhỏ, đỉnh nhánh]
+  home: D3/12-kuratowski/02-kur-minors
+  prerequisites: [graph-path, simple-graph]
+- id: topological-minor
+  term:
+    en: topological minor
+    vi: minor tô pô
+  forms:
+    en: [topological minors]
+    vi: [các minor tô pô]
+  home: D3/12-kuratowski/02-kur-minors
+  prerequisites: [graph-subdivision, subgraph]
+- id: graph-minor
+  term:
+    en: minor
+    vi: minor của đồ thị
+  forms:
+    en: [minors, branch set, branch sets]
+    vi: [các minor, tập nhánh]
+  home: D3/12-kuratowski/02-kur-minors
+  prerequisites: [edge-contraction, subgraph]
+- id: minor-closed-family
+  term:
+    en: minor-closed
+    vi: đóng với minor
+  forms:
+    en: [minor-closed family, minor-closed families, minor-closed class]
+    vi: [họ đóng với minor]
+  home: D3/12-kuratowski/02-kur-minors
+  prerequisites: [graph-minor]
+- id: convex-drawing
+  term:
+    en: convex drawing
+    vi: cách vẽ lồi
+  forms:
+    en: [convex drawings]
+    vi: [các cách vẽ lồi]
+  home: D3/12-kuratowski/04-kur-tutte-embedding
+  prerequisites: [plane-graph]
+- id: planarity-test
+  term:
+    en: planarity test
+    vi: kiểm tra tính phẳng
+  forms:
+    en: [planarity tests, planarity testing]
+    vi: [thuật toán kiểm tra tính phẳng]
+  home: D3/12-kuratowski/05-kur-planarity-test
+  prerequisites: [planar-graph]
+- id: cycle-fragment
+  term:
+    en: fragment
+    vi: mảnh
+  forms:
+    en: [fragments, attachment, attachments]
+    vi: [các mảnh, điểm gắn]
+  home: D3/12-kuratowski/05-kur-planarity-test
+  prerequisites: [subgraph, connected-graph]
+- id: discharging-method
+  term:
+    en: discharging
+    vi: phương pháp phóng điện
+  forms:
+    en: [discharging method]
+    vi: [phóng điện]
+  home: D3/12-kuratowski/06-kur-four-color
+  prerequisites: [plane-triangulation]
+- id: reducible-configuration
+  term:
+    en: reducible configuration
+    vi: cấu hình khả quy
+  forms:
+    en: [reducible configurations, configuration, configurations]
+    vi: [các cấu hình khả quy, cấu hình]
+  home: D3/12-kuratowski/06-kur-four-color
+  prerequisites: [plane-triangulation, coloring]
+- id: unavoidable-set
+  term:
+    en: unavoidable set
+    vi: tập không tránh được
+  forms:
+    en: [unavoidable sets]
+    vi: [các tập không tránh được]
+  home: D3/12-kuratowski/06-kur-four-color
+  prerequisites: [reducible-configuration]
+- id: rotation-system
+  term:
+    en: rotation system
+    vi: hệ quay
+  forms:
+    en: [rotation systems, face walk, face walks]
+    vi: [các hệ quay, đường đi mặt]
+  home: D3/12-kuratowski/07-kur-heawood
+  prerequisites: [simple-graph]
+- id: graph-genus
+  term:
+    en: genus
+    vi: giống
+  forms:
+    en: [genera, genus of a graph]
+    vi: [giống của đồ thị]
+  home: D3/12-kuratowski/07-kur-heawood
+  prerequisites: [rotation-system]
+- id: heawood-number
+  term:
+    en: Heawood number
+    vi: số Heawood
+  forms:
+    en: [Heawood numbers]
+    vi: [các số Heawood]
+  home: D3/12-kuratowski/07-kur-heawood
+  prerequisites: [graph-genus, chromatic-number]

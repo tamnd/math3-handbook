@@ -1,0 +1,11 @@
+key: wagner1937
+type: article
+authors: [Klaus Wagner]
+title: Über eine Eigenschaft der ebenen Komplexe
+journal: Mathematische Annalen
+volume: 114
+year: 1937
+pages: 570-590
+doi: 10.1007/BF01594196
+open: false
+note: In German. Proves that a graph is planar exactly when it has neither K5 nor K3,3 as a minor, and describes the graphs without a K5 minor.

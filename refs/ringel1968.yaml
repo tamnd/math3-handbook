@@ -1,0 +1,12 @@
+key: ringel1968
+type: article
+authors: [Gerhard Ringel, J. W. T. Youngs]
+title: Solution of the Heawood map-coloring problem
+journal: Proceedings of the National Academy of Sciences of the USA
+volume: 60
+number: 2
+year: 1968
+pages: 438-445
+doi: 10.1073/pnas.60.2.438
+open: true
+note: Announces the end of the proof that the complete graph K_n has genus the ceiling of (n - 3)(n - 4)/12, so that Heawood's bound is the chromatic number of every orientable surface other than the sphere.

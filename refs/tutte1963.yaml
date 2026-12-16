@@ -1,0 +1,11 @@
+key: tutte1963
+type: article
+authors: [William T. Tutte]
+title: How to draw a graph
+journal: Proceedings of the London Mathematical Society
+volume: "3rd series, 13"
+year: 1963
+pages: 743-767
+doi: 10.1112/plms/s3-13.1.743
+open: false
+note: Fixes the outer cycle of a 3-connected planar graph on a convex polygon and puts each other vertex at the average of its neighbours. The result is a drawing with straight edges and convex faces.

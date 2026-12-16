@@ -1,0 +1,12 @@
+key: thomassen1981
+type: article
+authors: [Carsten Thomassen]
+title: Kuratowski's theorem
+journal: Journal of Graph Theory
+volume: 5
+number: 3
+year: 1981
+pages: 225-241
+doi: 10.1002/jgt.3190050304
+open: false
+note: Three short proofs of Kuratowski's theorem. One of them contracts an edge of a 3-connected graph and extends a drawing with convex faces, as in Chapter 12 of D3.

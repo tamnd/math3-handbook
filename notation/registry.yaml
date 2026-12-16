@@ -2719,6 +2719,19 @@ symbols:
     meaning: the number of Euler circuits of a directed graph
     concept: best-theorem
     volume: D3
+  # D3 Graph Theory, Chapter 12
+  - latex: 'G^{*}'
+    meaning: the dual of a plane graph G, with a vertex in each face of G and an edge across each edge of G
+    concept: plane-dual-graph
+    volume: D3
+  - latex: '\gamma(.)'
+    meaning: the genus of a connected graph G, the least genus of a rotation system of G, as gamma(G)
+    concept: graph-genus
+    volume: D3
+  - latex: 'H(.)'
+    meaning: the Heawood number of the genus g, the floor of (7 + sqrt(1 + 48g))/2, as H(g)
+    concept: heawood-number
+    volume: D3
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)

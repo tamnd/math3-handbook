@@ -1,0 +1,5 @@
+title: Kuratowski's theorem
+budget: 38
+concepts: [plane-dual-graph, plane-triangulation, maximal-planar-graph, graph-subdivision, topological-minor, graph-minor, minor-closed-family, convex-drawing, planarity-test, cycle-fragment, discharging-method, reducible-configuration, unavoidable-set, rotation-system, graph-genus, heawood-number]
+figures: [d3-kur-opening, d3-kur-dual, d3-kur-subdivision, d3-kur-minor, d3-kur-thomassen, d3-kur-thomassen-cases, d3-kur-tutte-embedding, d3-kur-fragments, d3-kur-dmp, d3-kur-discharging, d3-kur-torus, d3-kur-heawood]
+sources: [kuratowski1930, thomassen1980, thomassen1981, wagner1937, tutte1963, fary1948, demoucron1964, bondymurty1976, hopcroft1974, kempe1879, heawood1890, birkhoff1913, wernicke1904, appel1977, robertson1997, robertson2004, ringel1968, gonthier2008, diestel2017]

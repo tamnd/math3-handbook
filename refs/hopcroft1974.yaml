@@ -1,0 +1,12 @@
+key: hopcroft1974
+type: article
+authors: [John Hopcroft, Robert Tarjan]
+title: Efficient planarity testing
+journal: Journal of the ACM
+volume: 21
+number: 4
+year: 1974
+pages: 549-568
+doi: 10.1145/321850.321852
+open: false
+note: Tests whether a graph is planar in time proportional to the number of vertices, with depth-first search and a careful order in which the paths are added.
