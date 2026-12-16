@@ -1,0 +1,9 @@
+title: "Nguyên lý ánh xạ co và các ứng dụng"
+budget: 28
+concepts: [metric-contraction, neumann-series, integral-equation, weighted-sup-norm, hausdorff-distance, iterated-function-system, attractor]
+figures: [n3-cmap-opening, n3-cmap-shrinking-images, n3-cmap-jacobi, n3-cmap-picard-iterates, n3-cmap-weighted-norm, n3-cmap-hausdorff-distance, n3-cmap-sierpinski, n3-cmap-fern, n3-cmap-chaos-game]
+sources: [picard1890, lindelof1894, banach1922, caccioppoli1930, jachymski2024, jacobi1845, fredholm1903, bielecki1956, gronwall1919, hausdorff1914, hutchinson1981, barnsleydemko1985, barnsley1993, edelstein1962, brouwer1911, rudin1976, pugh2015, tao2016b, searcoid2006, mathlib2026]
+source: content/N3-real-analysis/08-contractions/chapter.yaml
+source_hash: "69cbf3f1"
+translator: agent
+reviewed_by: ""

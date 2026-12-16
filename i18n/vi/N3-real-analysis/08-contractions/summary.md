@@ -1,0 +1,15 @@
+---
+title: Tóm tắt
+source: content/N3-real-analysis/08-contractions/summary.md
+source_hash: "7b85f6eb"
+translator: agent
+reviewed_by: ""
+---
+
+- Một ánh xạ co của một không gian mêtric thu nhỏ mọi khoảng cách theo một hệ số $L < 1$ (@def:cmap-contraction). Trên một không gian mêtric đầy đủ không rỗng, nó có đúng một điểm bất động, các bước lặp từ mỗi điểm hội tụ về điểm đó, và cận tiên nghiệm @eq:cmap-apriori cho biết hội tụ nhanh đến đâu (@thm:cmap-banach). Cận hậu nghiệm $d(x, p) \le d(x, f(x))/(1 - L)$ cho một phép thử để dừng (@prop:cmap-a-posteriori). Không có tính đầy đủ, hoặc chỉ có $d(f(x), f(y)) < d(x, y)$, thì điểm bất động có thể không tồn tại (@ex:cmap-no-fixed-point).
+- Trong một không gian Banach, $I - T$ có nghịch đảo $\sum T^k$ khi $\sum \lVert T^k \rVert < \infty$, đặc biệt khi $\lVert T \rVert < 1$ (@prop:cmap-neumann). Các toán tử có nghịch đảo bị chặn tạo thành một tập mở (@cor:cmap-invertible-open). Phép lặp Jacobi giải một hệ chéo trội ngặt như điểm bất động của một ánh xạ co (@ex:cmap-jacobi).
+- Các phương trình tích phân Fredholm và Volterra là các bài toán điểm bất động trong $C[a, b]$ (@def:cmap-integral-equation). Một phương trình Fredholm với $\lambda$ nhỏ có một nghiệm, và một phương trình Volterra có một nghiệm với mỗi $\lambda$, vì các lũy thừa của toán tử của nó giảm như $M^n (t - a)^n/n!$ (@thm:cmap-volterra).
+- Bài toán giá trị ban đầu $y' = f(t, y)$, $y(a) = y_0$ là phương trình tích phân @eq:cmap-ivp-integral. Với chuẩn có trọng $\max_t e^{-K(t - a)} |y(t)|$ và $K = 2L$, toán tử Picard là một ánh xạ co với hằng số $\tfrac12$ (@def:cmap-weighted-norm). Vậy một điều kiện Lipschitz theo $y$ cho đúng một nghiệm trên toàn bộ đoạn (@thm:cmap-picard-lindelof), và một điều kiện Lipschitz địa phương cho một nghiệm trên một đoạn ngắn (@thm:cmap-picard-local). Trên một lưới, phép lặp với công thức hình thang dừng theo cận hậu nghiệm (@alg:cmap-picard).
+- Điểm bất động của một họ ánh xạ co có chung một hằng số phụ thuộc liên tục vào tham số (@prop:cmap-parameter). Nghiệm của hai bài toán giá trị ban đầu sai khác nhau không quá $(|y_0 - z_0| + \varepsilon (t - a)) e^{L(t - a)}$ (@thm:cmap-dependence).
+- Khoảng cách Hausdorff làm cho các tập con compact không rỗng của một không gian mêtric thành một không gian mêtric (@def:cmap-hausdorff-distance, @prop:cmap-hausdorff-metric), đầy đủ khi không gian ban đầu đầy đủ (@thm:cmap-hausdorff-complete). Toán tử Hutchinson của một hệ hàm lặp là một ánh xạ co của không gian này (@def:cmap-ifs, @thm:cmap-hutchinson), và điểm bất động của nó là tập hút (@def:cmap-attractor). Tập Cantor, tam giác Sierpiński và cây dương xỉ Barnsley là các tập hút. Trò chơi hỗn loạn và phép lặp trên các tập điểm ảnh vẽ ra chúng (@alg:cmap-chaos-game, @alg:cmap-set-iteration).
+- Trên một không gian compact, $d(f(x), f(y)) < d(x, y)$ với $x \ne y$ là đủ để có một điểm bất động duy nhất (@prop:cmap-edelstein), dù các bước lặp có thể hội tụ chậm (@ex:cmap-sine). Mỗi ánh xạ liên tục của một hình cầu đóng của $\mathbb{R}^n$ vào chính nó có một điểm bất động (@thm:cmap-brouwer), nhưng chứng minh không tính ra nó.

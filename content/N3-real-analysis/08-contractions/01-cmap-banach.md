@@ -60,7 +60,7 @@ Consider the system
 $$ x = \tfrac13 \sin(x + y) , \qquad y = \tfrac13 \cos(x - y) . $$
 Let $f(x, y) = \big( \tfrac13 \sin(x + y), \tfrac13 \cos(x - y) \big)$ on $\mathbb{R}^2$. The sine and the cosine are Lipschitz functions with the constant $1$, so
 $$ \tfrac13 |\sin(x + y) - \sin(x' + y')| \le \tfrac13 \big( |x - x'| + |y - y'| \big) \le \tfrac23 \, |(x, y) - (x', y')|_\infty , $$
-and the same bound holds for the second coordinate. So $f$ is a contraction of the complete space $(\mathbb{R}^2, d_\infty)$ with $L = \tfrac23$, and the system has exactly one solution. From $(0, 0)$ the first iterate is $(0, \tfrac13)$, so the a priori bound needs $(\tfrac23)^n \le 10^{-6}/3$ for an error below $10^{-6}$, that is, $n \ge 35$. The a posteriori bound $2 \, d_\infty(x_{n-1}, x_n)$ falls below $10^{-6}$ at $n = 14$. The solution is $(0.154873, 0.328331)$, to six places.
+and the same bound holds for the second coordinate. So $f$ is a contraction of the complete space $(\mathbb{R}^2, d_\infty)$ with $L = \tfrac23$, and the system has exactly one solution. From $(0, 0)$ the first iterate is $(0, \tfrac13)$, so the a priori bound needs $(\tfrac23)^n \le 10^{-6}$ for an error below $10^{-6}$, that is, $n \ge 35$. The a posteriori bound $2 \, d_\infty(x_{n-1}, x_n)$ falls below $10^{-6}$ at $n = 14$. The solution is $(0.154873, 0.328331)$, to six places.
 :::
 
 ## The two conditions

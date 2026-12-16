@@ -55,7 +55,7 @@ A linear system $y' = A(t) y + g(t)$, with continuous matrix entries and a conti
 ::: example ex:cmap-picard-gauss (Picard iterates of $y' = -2ty$)
 Take $y' = -2ty$, $y(0) = 1$ on $[0, \tfrac32]$, with $L = 3$. The iterates from $\varphi_0 = 1$ are
 $$ \varphi_1(t) = 1 - t^2 , \qquad \varphi_2(t) = 1 - t^2 + \frac{t^4}{2} , \qquad \varphi_k(t) = \sum_{j=0}^{k} \frac{(-t^2)^j}{j!} , $$
-by induction. They converge to $e^{-t^2}$, the solution. @fig:cmap-picard-iterates shows that they are good near $0$ first. At $t = \tfrac32$ the values $\varphi_1, \dots, \varphi_6$ are about $-1.25$, $1.28$, $-0.62$, $0.45$, $-0.03$ and $0.11$, while $e^{-9/4} \approx 0.105$.
+by induction. They converge to $e^{-t^2}$, the solution. @fig:cmap-picard-iterates shows that they are good near $0$ first. At $t = \tfrac32$ the values $\varphi_1, \dots, \varphi_6$ are about $-1.25$, $1.28$, $-0.62$, $0.45$, $-0.03$ and $0.15$, while $e^{-9/4} \approx 0.105$.
 :::
 
 ::: figure fig:cmap-picard-iterates {fig=n3-cmap-picard-iterates width=0.65}

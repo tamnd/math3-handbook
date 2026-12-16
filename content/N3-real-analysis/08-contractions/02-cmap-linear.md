@@ -49,7 +49,7 @@ and @thm:cmap-banach gives the following. If $A$ is strictly diagonally dominant
 ::: example ex:cmap-jacobi (A Jacobi iteration)
 Take the system $4x + y = 9$, $2x + 5y = 9$, with the solution $(2, 1)$. The matrix is strictly diagonally dominant by rows, with $L = \max(\tfrac14, \tfrac25) = \tfrac25$. The step is
 $$ (x, y) \mapsto \big( \tfrac14 (9 - y), \ \tfrac15 (9 - 2x) \big) . $$
-From $(0, 0)$ the iterates are $(2.25, 1.8)$, $(1.8, 0.9)$, $(2.025, 1.08)$, $(1.98, 0.99)$ and $(2.0025, 1.008)$. @fig:cmap-jacobi shows them. The last step has the size $0.018$, so the a posteriori bound is $\tfrac{0.4}{0.6} \cdot 0.018 = 0.012$. The true error is $0.008$.
+From $(0, 0)$ the iterates are $(2.25, 1.8)$, $(1.8, 0.9)$, $(2.025, 1.08)$, $(1.98, 0.99)$ and $(2.0025, 1.008)$. @fig:cmap-jacobi shows them. The last step has the size $0.0225$, so the a posteriori bound is $\tfrac{0.4}{0.6} \cdot 0.0225 = 0.015$. The true error is $0.008$.
 :::
 
 ::: figure fig:cmap-jacobi {fig=n3-cmap-jacobi width=0.6}
