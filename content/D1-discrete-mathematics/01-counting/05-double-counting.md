@@ -18,6 +18,9 @@ Let $n \ge 1$. Then $[n]$ has as many subsets of even size as of odd size, namel
 Let $E$ and $O$ be the sets of subsets of $[n]$ of even and of odd size. For a subset $S$, let $t(S) = S \setminus \{1\}$ if $1 \in S$ and $t(S) = S \cup \{1\}$ if $1 \notin S$. Then $\lvert t(S) \rvert = \lvert S \rvert \pm 1$, so $t$ maps $E$ into $O$ and $O$ into $E$. Also $t(t(S)) = S$, since toggling 1 twice changes nothing. So $t$ restricted to $E$ is a bijection from $E$ to $O$, with the inverse $t$ restricted to $O$. By @prop:cnt-same-size, $\lvert E \rvert = \lvert O \rvert$. The two sets are disjoint and together hold all $2^n$ subsets (@thm:count-subsets), so the sum rule gives $\lvert E \rvert + \lvert O \rvert = 2^n$, and each is $2^{n-1}$.
 :::
 
+::: lean prop:cnt-even-odd
+:::
+
 The proof shows a method. A **bijective proof** shows that two finite sets have the same size by a bijection between them, and so moves a count from a set we do not know to one we know. A good bijection also explains why the sizes agree, which a computation often does not. The condition $n \ge 1$ is needed: for $n = 0$ the only subset is $\varnothing$, which is even, and the map $t$ needs the element 1 to exist.
 
 ::: example ex:cnt-complement-bijection (Large and small subsets)

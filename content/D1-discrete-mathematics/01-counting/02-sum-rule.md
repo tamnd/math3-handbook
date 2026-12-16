@@ -26,6 +26,9 @@ The map $h$ is injective. Let $h(i) = h(i')$. If $i$ and $i'$ are both at most $
 So $h$ is a bijection and $\lvert A \cup B \rvert = m + n$. For $k$ sets we use induction on $k$. The case $k = 1$ has nothing to prove. For $k \ge 2$, the set $A_1 \cup \dots \cup A_{k-1}$ is disjoint from $A_k$, because $A_k$ is disjoint from each $A_i$ with $i < k$. The case of two sets and the case $k - 1$ give $\lvert A_1 \cup \dots \cup A_k \rvert = (\lvert A_1 \rvert + \dots + \lvert A_{k-1} \rvert) + \lvert A_k \rvert$.
 :::
 
+::: lean thm:sum-rule
+:::
+
 The theorem is the **sum rule**. In practice it says: to count a set, split it into cases that do not overlap and that leave nothing out, count each case, and add.
 
 ::: example ex:cnt-grid-squares (Squares in a grid)

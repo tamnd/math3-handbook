@@ -1,7 +1,7 @@
 ---
 title: Hàm, tập con và từ
 source: content/D1-discrete-mathematics/01-counting/04-functions-subsets-words.md
-source_hash: "575ced76"
+source_hash: "031d1f0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Cho $A$ và $B$ là các tập hữu hạn với $\lvert A \rvert = m$ và $\lve
 
 ::: proof
 Liệt kê các phần tử của $A$ là $a_1, \dots, a_m$. Một hàm $f \colon A \to B$ cho danh sách $(f(a_1), \dots, f(a_m))$, và mỗi danh sách $(b_1, \dots, b_m)$ các phần tử của $B$ đến từ đúng một hàm, đó là hàm có $f(a_i) = b_i$. Vậy $f \mapsto (f(a_1), \dots, f(a_m))$ là một song ánh từ $B^A$ tới tập các danh sách độ dài $m$ trên $B$. Mỗi vị trí của một danh sách như thế có $n$ khả năng, bất kể các vị trí khác chứa gì, nên quy tắc nhân (@thm:product-rule) đếm được $n^m$ danh sách. @prop:cnt-same-size cho $\lvert B^A \rvert = n^m$. Các từ độ dài $k$ trên $A$ là các hàm từ $[k]$ tới $A$, nên $\lvert A^k \rvert = \lvert A \rvert^k$.
+:::
+
+::: lean thm:count-functions
 :::
 
 Định lý này giải thích ký hiệu $B^A$: số phần tử của nó là $\lvert B \rvert^{\lvert A \rvert}$. Hãy chú ý chiều: cơ số là số phần tử của tập đích. Một hàm từ một tập 3 phần tử tới một tập 4 phần tử thực hiện 3 lựa chọn, mỗi lựa chọn có 4 khả năng, nên có $4^3 = 64$ hàm như thế, trong khi có $3^4 = 81$ hàm theo chiều ngược lại.

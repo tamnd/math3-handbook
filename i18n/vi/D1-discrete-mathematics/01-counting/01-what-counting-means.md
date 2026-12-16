@@ -1,7 +1,7 @@
 ---
 title: Đếm nghĩa là gì
 source: content/D1-discrete-mathematics/01-counting/01-what-counting-means.md
-source_hash: "d0467584"
+source_hash: "2d4136da"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Cho $A$ là một tập hữu hạn và $g \colon A \to B$ là một song ánh. 
 
 ::: proof
 Đặt $n = \lvert A \rvert$ và lấy một song ánh $f \colon [n] \to A$. Hàm hợp $g \circ f \colon [n] \to B$ là một song ánh, vì hợp của các song ánh là một song ánh (F1 Chương 5). Vậy $B$ hữu hạn và có $n$ phần tử.
+:::
+
+::: lean prop:cnt-same-size
 :::
 
 Không phải danh sách nào cũng là một phép đếm. Từ MISSISSIPPI có 11 chữ cái, nhưng tập các chữ cái của nó là $\{\mathrm{M}, \mathrm{I}, \mathrm{S}, \mathrm{P}\}$, có 4 phần tử. Một danh sách có lặp không phải là song ánh lên tập các giá trị của nó, nên độ dài của danh sách không cho biết trực tiếp số phần tử của tập đó. Trong chương này ta luôn phân biệt hai thứ: một tập không có thứ tự và không có phần tử lặp, còn một từ, ở @sec:functions-subsets-words, có cả hai.

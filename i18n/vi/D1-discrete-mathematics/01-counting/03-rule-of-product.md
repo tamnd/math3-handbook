@@ -1,7 +1,7 @@
 ---
 title: Quy tắc nhân
 source: content/D1-discrete-mathematics/01-counting/03-rule-of-product.md
-source_hash: "43a7fa7c"
+source_hash: "f690320b"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Cho $k \ge 2$, và gọi $S'$ là tập các phần đầu $(x_1, \dots, x_{k-1}
 Với mỗi $p \in S'$, gọi $S_p$ là tập các danh sách của $S$ bắt đầu bằng $p$. Ánh xạ $(p, x_k) \mapsto x_k$ là một song ánh từ $S_p$ tới tập các phần tử cuối hoàn thiện $p$. Theo giả thiết với $i = k$, tập đó có $n_k$ phần tử, nên $\lvert S_p \rvert = n_k$. Mỗi danh sách của $S$ thuộc đúng một tập $S_p$, cụ thể là tập ứng với phần đầu của chính nó. Vậy các tập $S_p$ rời nhau và hợp của chúng là $S$. Quy tắc cộng (@thm:sum-rule) cho
 $$ \lvert S \rvert = \sum_{p \in S'} \lvert S_p \rvert = \lvert S' \rvert \cdot n_k = n_1 \cdots n_{k-1} n_k . $$
 Phần 1 là trường hợp $k = 2$ với $S = A \times B$, $n_1 = \lvert A \rvert$ và $n_2 = \lvert B \rvert$: mỗi $a \in A$ là phần đầu của các cặp $(a, b)$ với $\lvert B \rvert$ phần tử $b \in B$.
+:::
+
+::: lean thm:product-rule
 :::
 
 Định lý trên là **quy tắc nhân**. Hãy đọc phần 2 như một quy trình. Mô tả mỗi đối tượng như kết quả của $k$ bước. Kiểm tra rằng bước $i$ có cùng một số khả năng $n_i$ tại mọi nút của cây. Rồi nhân lại.

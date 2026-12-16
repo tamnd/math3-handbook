@@ -30,6 +30,9 @@ Let $A$ be a finite set and let $g \colon A \to B$ be a bijection. Then $B$ is f
 Let $n = \lvert A \rvert$ and let $f \colon [n] \to A$ be a bijection. The composition $g \circ f \colon [n] \to B$ is a bijection, since a composition of bijections is a bijection (F1 Chapter 5). So $B$ is finite with $n$ elements.
 :::
 
+::: lean prop:cnt-same-size
+:::
+
 Not every list is a count. The word MISSISSIPPI has 11 letters, but the set of its letters is $\{\mathrm{M}, \mathrm{I}, \mathrm{S}, \mathrm{P}\}$, with 4 elements. A list with repeats is not a bijection onto its set of values, so its length says nothing direct about the size of that set. In this chapter we keep the two apart: a set has no order and no repeats, and a word, in @sec:functions-subsets-words, has both.
 
 ::: pitfall pit:cnt-fencepost (One too few)

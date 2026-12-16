@@ -23,6 +23,9 @@ $$ \lvert S \rvert = \sum_{p \in S'} \lvert S_p \rvert = \lvert S' \rvert \cdot 
 Part 1 is the case $k = 2$ with $S = A \times B$, $n_1 = \lvert A \rvert$ and $n_2 = \lvert B \rvert$: each $a \in A$ begins the pairs $(a, b)$ for the $\lvert B \rvert$ elements $b \in B$.
 :::
 
+::: lean thm:product-rule
+:::
+
 The theorem is the **product rule**. Read part 2 as a recipe. Describe each object as the result of $k$ steps. Check that step $i$ has the same number $n_i$ of options at each node of the tree. Then multiply.
 
 ::: example ex:cnt-plates (Licence plates)

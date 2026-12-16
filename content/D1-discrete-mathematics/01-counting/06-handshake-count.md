@@ -17,6 +17,9 @@ $$ \sum_{p \in P} \deg(p) = 2 \lvert H \rvert . $$ {#eq:cnt-handshake}
 Let $R$ be the set of pairs $(p, h)$ with $p \in P$, $h \in H$ and $p \in h$. Count $R$ by people. The person $p$ is in $\deg(p)$ handshakes, so $\lvert R \rvert = \sum_p \deg(p)$. Count $R$ by handshakes. Each handshake has exactly two people, so $\lvert R \rvert = 2 \lvert H \rvert$. By @thm:double-counting the two counts agree.
 :::
 
+::: lean prop:handshake-count
+:::
+
 ::: corollary cor:cnt-odd-handshakes (Odd counts come in pairs)
 In any meeting, the number of people who shook an odd number of hands is even.
 :::

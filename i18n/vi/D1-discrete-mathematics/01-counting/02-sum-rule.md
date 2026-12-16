@@ -1,7 +1,7 @@
 ---
 title: Quy tắc cộng
 source: content/D1-discrete-mathematics/01-counting/02-sum-rule.md
-source_hash: "60b498ef"
+source_hash: "438f12b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Tổng quát hơn, nếu $A_1, \dots, A_k$ là các tập hữu hạn và $A_i \
 Ánh xạ $h$ là đơn ánh. Giả sử $h(i) = h(i')$. Nếu cả $i$ và $i'$ đều không vượt quá $m$, thì $f(i) = f(i')$, và $i = i'$ vì $f$ là đơn ánh. Nếu cả hai đều lớn hơn $m$, thì $g(i - m) = g(i' - m)$ và lại có $i = i'$. Nếu $i \le m < i'$, thì $h(i)$ thuộc $A$ còn $h(i')$ thuộc $B$, nên chúng khác nhau vì $A \cap B = \varnothing$. Trường hợp này không thể xảy ra.
 
 Vậy $h$ là một song ánh và $\lvert A \cup B \rvert = m + n$. Với $k$ tập, ta quy nạp theo $k$. Trường hợp $k = 1$ không có gì phải chứng minh. Với $k \ge 2$, tập $A_1 \cup \dots \cup A_{k-1}$ rời với $A_k$, vì $A_k$ rời với mỗi $A_i$ có $i < k$. Trường hợp hai tập và trường hợp $k - 1$ cho ta $\lvert A_1 \cup \dots \cup A_k \rvert = (\lvert A_1 \rvert + \dots + \lvert A_{k-1} \rvert) + \lvert A_k \rvert$.
+:::
+
+::: lean thm:sum-rule
 :::
 
 Định lý trên là **quy tắc cộng**. Trong thực hành, nó nói: để đếm một tập, hãy chia tập đó thành các trường hợp không chồng lên nhau và không bỏ sót gì, đếm từng trường hợp, rồi cộng lại.

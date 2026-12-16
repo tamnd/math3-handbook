@@ -28,6 +28,9 @@ Let $A$ and $B$ be finite sets with $\lvert A \rvert = m$ and $\lvert B \rvert =
 List the elements of $A$ as $a_1, \dots, a_m$. A function $f \colon A \to B$ gives the list $(f(a_1), \dots, f(a_m))$, and each list $(b_1, \dots, b_m)$ of elements of $B$ comes from exactly one function, the one with $f(a_i) = b_i$. So $f \mapsto (f(a_1), \dots, f(a_m))$ is a bijection from $B^A$ to the set of lists of length $m$ over $B$. Each place of such a list has $n$ options, whatever the other places hold, so the product rule (@thm:product-rule) counts $n^m$ lists. @prop:cnt-same-size gives $\lvert B^A \rvert = n^m$. The words of length $k$ over $A$ are the functions from $[k]$ to $A$, so $\lvert A^k \rvert = \lvert A \rvert^k$.
 :::
 
+::: lean thm:count-functions
+:::
+
 The theorem explains the notation $B^A$: its size is $\lvert B \rvert^{\lvert A \rvert}$. Mind the direction: the base is the size of the target. A function from a set of 3 to a set of 4 makes 3 choices with 4 options each, so there are $4^3 = 64$ such functions, while there are $3^4 = 81$ functions in the other direction.
 
 The small cases follow the same rule. If $A = \varnothing$ there is exactly one function from $A$ to $B$, the empty function, and $n^0 = 1$. If $A$ is not empty and $B = \varnothing$, there is no function, and $0^m = 0$ for $m \ge 1$. The case $A = B = \varnothing$ has one function, which is why counting takes $0^0 = 1$.

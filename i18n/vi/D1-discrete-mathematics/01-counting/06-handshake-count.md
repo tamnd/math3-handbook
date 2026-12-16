@@ -1,7 +1,7 @@
 ---
 title: Phép đếm bắt tay
 source: content/D1-discrete-mathematics/01-counting/06-handshake-count.md
-source_hash: "8a1c22ff"
+source_hash: "9a743290"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ \sum_{p \in P} \deg(p) = 2 \lvert H \rvert . $$ {#eq:cnt-handshake}
 
 ::: proof
 Gọi $R$ là tập các cặp $(p, h)$ với $p \in P$, $h \in H$ và $p \in h$. Đếm $R$ theo người. Người $p$ có mặt trong $\deg(p)$ cái bắt tay, nên $\lvert R \rvert = \sum_p \deg(p)$. Đếm $R$ theo cái bắt tay. Mỗi cái bắt tay có đúng hai người, nên $\lvert R \rvert = 2 \lvert H \rvert$. Theo @thm:double-counting, hai cách đếm cho cùng một kết quả.
+:::
+
+::: lean prop:handshake-count
 :::
 
 ::: corollary cor:cnt-odd-handshakes (Số đếm lẻ đi theo cặp)

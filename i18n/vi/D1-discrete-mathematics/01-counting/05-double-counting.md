@@ -1,7 +1,7 @@
 ---
 title: Song ánh và đếm bằng hai cách
 source: content/D1-discrete-mathematics/01-counting/05-double-counting.md
-source_hash: "c6688737"
+source_hash: "30e90441"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $n \ge 1$. Khi đó số tập con có số phần tử chẵn của $[n]$ b
 
 ::: proof
 Gọi $E$ và $O$ lần lượt là tập các tập con của $[n]$ có số phần tử chẵn và có số phần tử lẻ. Với một tập con $S$, đặt $t(S) = S \setminus \{1\}$ nếu $1 \in S$ và $t(S) = S \cup \{1\}$ nếu $1 \notin S$. Khi đó $\lvert t(S) \rvert = \lvert S \rvert \pm 1$, nên $t$ gửi $E$ vào $O$ và gửi $O$ vào $E$. Ngoài ra $t(t(S)) = S$, vì đảo phần tử 1 hai lần thì không thay đổi gì. Vậy thu hẹp của $t$ trên $E$ là một song ánh từ $E$ tới $O$, có ánh xạ ngược là thu hẹp của $t$ trên $O$. Theo @prop:cnt-same-size, $\lvert E \rvert = \lvert O \rvert$. Hai tập này rời nhau và cùng nhau chứa tất cả $2^n$ tập con (@thm:count-subsets), nên quy tắc cộng cho $\lvert E \rvert + \lvert O \rvert = 2^n$, và mỗi tập có $2^{n-1}$ phần tử.
+:::
+
+::: lean prop:cnt-even-odd
 :::
 
 Chứng minh trên cho thấy một phương pháp. Một **chứng minh song ánh** chỉ ra hai tập hữu hạn có cùng số phần tử bằng một song ánh giữa chúng, và như vậy chuyển việc đếm từ một tập ta chưa biết sang một tập ta đã biết. Một song ánh tốt còn giải thích vì sao hai số phần tử bằng nhau, điều mà một phép tính thường không làm được. Điều kiện $n \ge 1$ là cần thiết: với $n = 0$, tập con duy nhất là $\varnothing$, có số phần tử chẵn, và ánh xạ $t$ cần phần tử 1 tồn tại.
