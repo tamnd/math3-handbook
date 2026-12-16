@@ -2401,3 +2401,112 @@
     vi: phương pháp thế năng
   home: D12/01-ram-amortized/06-amz-potential
   prerequisites: [amortized-cost]
+# Chapter 2 Sorting and selection
+- id: stable-sort
+  term:
+    en: stable sort
+    vi: sắp xếp ổn định
+  forms:
+    en: [stable sorts, stable sorting]
+    vi: [thuật toán sắp xếp ổn định]
+  home: D12/02-sorting-selection/01-srt-problem
+  prerequisites: [total-order, running-time]
+- id: in-place-algorithm
+  term:
+    en: in-place algorithm
+    vi: thuật toán tại chỗ
+  forms:
+    en: [in-place algorithms, in place]
+    vi: [các thuật toán tại chỗ]
+  home: D12/02-sorting-selection/01-srt-problem
+  prerequisites: [running-time, big-o-notation]
+- id: sequence-inversion
+  term:
+    en: inversion of a sequence
+    vi: nghịch thế của dãy
+  forms:
+    en: [inversions of a sequence]
+    vi: [các nghịch thế của dãy]
+  home: D12/02-sorting-selection/01-srt-problem
+  prerequisites: [total-order]
+- id: binary-heap
+  term:
+    en: binary heap
+    vi: đống nhị phân
+  forms:
+    en: [binary heaps, heap, heaps]
+    vi: [đống, các đống nhị phân]
+  home: D12/02-sorting-selection/02-srt-heapsort
+  prerequisites: [rooted-tree, total-order]
+- id: heapsort
+  term:
+    en: heapsort
+    vi: sắp xếp vun đống
+  forms:
+    en: [heap sort]
+    vi: [thuật toán sắp xếp vun đống]
+  home: D12/02-sorting-selection/02-srt-heapsort
+  prerequisites: [binary-heap, in-place-algorithm, loop-invariant]
+- id: quicksort
+  term:
+    en: quicksort
+    vi: sắp xếp nhanh
+  forms:
+    en: [quick sort]
+    vi: [thuật toán sắp xếp nhanh]
+  home: D12/02-sorting-selection/03-srt-quicksort
+  prerequisites: [loop-invariant, running-time]
+- id: randomized-algorithm
+  term:
+    en: randomized algorithm
+    vi: thuật toán ngẫu nhiên hóa
+  forms:
+    en: [randomized algorithms]
+    vi: [các thuật toán ngẫu nhiên hóa]
+  home: D12/02-sorting-selection/03-srt-quicksort
+  prerequisites: [random-variable-finite, expectation-finite, running-time]
+- id: counting-sort
+  term:
+    en: counting sort
+    vi: sắp xếp đếm
+  forms:
+    en: [sorting by counting]
+    vi: [thuật toán sắp xếp đếm]
+  home: D12/02-sorting-selection/05-srt-linear
+  prerequisites: [stable-sort, running-time]
+- id: radix-sort
+  term:
+    en: radix sort
+    vi: sắp xếp theo cơ số
+  forms:
+    en: [radix sorting]
+    vi: [thuật toán sắp xếp theo cơ số]
+  home: D12/02-sorting-selection/05-srt-linear
+  prerequisites: [counting-sort, stable-sort, base-representation]
+- id: bucket-sort
+  term:
+    en: bucket sort
+    vi: sắp xếp theo thùng
+  forms:
+    en: [bucket sorting]
+    vi: [thuật toán sắp xếp theo thùng]
+  home: D12/02-sorting-selection/05-srt-linear
+  prerequisites: [indicator-variable, expectation-finite]
+- id: order-statistic
+  term:
+    en: order statistic
+    vi: thống kê thứ tự
+  forms:
+    en: [order statistics]
+    vi: [các thống kê thứ tự]
+  home: D12/02-sorting-selection/06-srt-selection
+  prerequisites: [total-order]
+- id: median-of-medians
+  term:
+    en: median of medians
+    vi: trung vị của các trung vị
+  forms:
+    en: [medians of medians]
+    vi: [phương pháp trung vị của các trung vị]
+  home: D12/02-sorting-selection/06-srt-selection
+  prerequisites: [order-statistic]

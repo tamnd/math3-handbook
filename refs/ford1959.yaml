@@ -1,0 +1,12 @@
+key: ford1959
+type: article
+authors: [Lester R. Ford, Selmer M. Johnson]
+title: A tournament problem
+journal: The American Mathematical Monthly
+volume: 66
+number: 5
+year: 1959
+pages: 387-389
+doi: 10.1080/00029890.1959.11989306
+open: false
+note: Merge insertion, a sorting method that uses fewer comparisons than binary insertion and meets the bound of the decision tree for small numbers of elements.

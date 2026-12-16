@@ -1,0 +1,12 @@
+key: floyd1964
+type: article
+authors: [Robert W. Floyd]
+title: "Algorithm 245: Treesort 3"
+journal: Communications of the ACM
+volume: 7
+number: 12
+year: 1964
+pages: 701
+doi: 10.1145/355588.365103
+open: false
+note: Heapsort with the heap built from the bottom up by sifting down, the method that builds a heap in linear time.

@@ -1,0 +1,12 @@
+key: hoare1961
+type: article
+authors: [C. A. R. Hoare]
+title: "Algorithm 65: Find"
+journal: Communications of the ACM
+volume: 4
+number: 7
+year: 1961
+pages: 321-322
+doi: 10.1145/366622.366647
+open: false
+note: Finds the element of a given rank by partitioning around a pivot and continuing in one part only, the selection method of quicksort.

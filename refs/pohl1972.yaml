@@ -1,0 +1,12 @@
+key: pohl1972
+type: article
+authors: [Ira Pohl]
+title: A sorting problem and its complexity
+journal: Communications of the ACM
+volume: 15
+number: 6
+year: 1972
+pages: 462-464
+doi: 10.1145/361405.361423
+open: false
+note: Finds the largest and the smallest of n elements with about 3n/2 - 2 comparisons and proves that no method uses fewer.

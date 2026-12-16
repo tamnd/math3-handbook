@@ -1,0 +1,12 @@
+key: williams1964
+type: article
+authors: [J. W. J. Williams]
+title: "Algorithm 232: Heapsort"
+journal: Communications of the ACM
+volume: 7
+number: 6
+year: 1964
+pages: 347-348
+doi: 10.1145/512274.3734138
+open: false
+note: Introduces the heap stored in an array and heapsort, with procedures to insert an element into a heap and to remove its largest element.

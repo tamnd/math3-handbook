@@ -1,0 +1,5 @@
+title: 'Sorting and selection'
+budget: 32
+concepts: [stable-sort, in-place-algorithm, sequence-inversion, binary-heap, heapsort, quicksort, randomized-algorithm, counting-sort, radix-sort, bucket-sort, order-statistic, median-of-medians]
+figures: [d12-srt-opening, d12-srt-heap, d12-srt-build-heap, d12-srt-partition, d12-srt-quicksort-pairs, d12-srt-decision-average, d12-srt-radix, d12-srt-median-of-medians]
+sources: [williams1964, floyd1964, hoare1961, hoare1962, blum1973, ford1959, pohl1972, knuth1998, cormen2022]
