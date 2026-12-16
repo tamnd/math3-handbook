@@ -1,0 +1,9 @@
+title: "Kiểm định hạng và kiểm định hoán vị"
+budget: 30
+concepts: [exchangeable, rank-statistic, permutation-distribution, sign-test, wilcoxon-signed-rank-test, hodges-lehmann-estimator, rank-sum-test, permutation-test, kruskal-wallis-test, spearman-rank-correlation, kendall-tau, kolmogorov-smirnov-test, asymptotic-relative-efficiency]
+figures: [p2-perm-opening, p2-perm-sign, p2-perm-signed-rank-null, p2-perm-walsh, p2-perm-rank-sum, p2-perm-u-grid, p2-perm-mc-pvalue, p2-perm-spearman, p2-perm-ks, p2-perm-kolmogorov, p2-perm-power, p2-perm-kruskal]
+sources: [fisher1935, wilcoxon1945, mann1947, hodges1956, kruskal1952, lehmann2006, vandervaart1998]
+source: content/P2-statistics/08-rank-permutation-tests/chapter.yaml
+source_hash: "c3e46990"
+translator: agent
+reviewed_by: ""
