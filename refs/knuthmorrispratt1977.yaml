@@ -1,0 +1,12 @@
+key: knuthmorrispratt1977
+type: article
+authors: [Donald E. Knuth, James H. Morris Jr., Vaughan R. Pratt]
+title: Fast Pattern Matching in Strings
+journal: SIAM Journal on Computing
+volume: 6
+number: 2
+year: 1977
+pages: 323-350
+doi: 10.1137/0206024
+open: false
+note: Finds the occurrences of a pattern in a text in linear time, with a table of failure links computed from the pattern.

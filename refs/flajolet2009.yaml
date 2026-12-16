@@ -1,0 +1,11 @@
+key: flajolet2009
+type: book
+authors: [Philippe Flajolet, Robert Sedgewick]
+title: Analytic Combinatorics
+publisher: Cambridge University Press
+year: 2009
+isbn: 978-0-521-89806-5
+doi: 10.1017/CBO9780511801655
+url: https://algo.inria.fr/flajolet/Publications/book.pdf
+open: true
+note: The symbolic method and the asymptotics of the coefficients of generating functions. Chapter V treats rational functions, transfer matrices, automata and words that avoid patterns.

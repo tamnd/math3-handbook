@@ -1,0 +1,12 @@
+key: guibasodlyzko1981
+type: article
+authors: [L. J. Guibas, A. M. Odlyzko]
+title: "String overlaps, pattern matching, and nontransitive games"
+journal: Journal of Combinatorial Theory, Series A
+volume: 30
+number: 2
+year: 1981
+pages: 183-208
+doi: 10.1016/0097-3165(81)90005-4
+open: false
+note: Introduces the correlation polynomial of a word, finds the generating function of the words that avoid a pattern, and proves Conway's rule for Penney's game.

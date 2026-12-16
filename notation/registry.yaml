@@ -2617,6 +2617,11 @@ symbols:
     meaning: the q-Pochhammer symbol (a;q)_n, the product of the n factors 1 - a q^i for 0 <= i < n
     concept: q-pochhammer-symbol
     volume: D2
+  # D2 Combinatorics, Chapter 6
+  - latex: 'c_{.}(.)'
+    meaning: the correlation polynomial c_w(x) of a word w, the sum of the x^i over the shifts i at which w agrees with itself
+    concept: correlation-polynomial
+    volume: D2
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices

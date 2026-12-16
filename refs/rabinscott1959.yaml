@@ -1,0 +1,12 @@
+key: rabinscott1959
+type: article
+authors: [M. O. Rabin, D. Scott]
+title: Finite Automata and Their Decision Problems
+journal: IBM Journal of Research and Development
+volume: 3
+number: 2
+year: 1959
+pages: 114-125
+doi: 10.1147/rd.32.0114
+open: false
+note: Defines finite automata as machines with a finite set of states, and proves that nondeterministic automata accept the same languages as deterministic ones.

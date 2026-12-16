@@ -1569,6 +1569,67 @@
     vi: [đẳng thức Rogers-Ramanujan]
   home: D2/05-partition-identities/06-ptid-rogers-ramanujan
   prerequisites: [q-pochhammer-symbol, integer-partition]
+# D2 Combinatorics, Chapter 6: Rational generating functions and the transfer matrix method
+- id: quasipolynomial
+  term:
+    en: quasipolynomial
+    vi: tựa đa thức
+  forms:
+    en: [quasipolynomials]
+    vi: [các tựa đa thức]
+  home: D2/06-transfer-matrix/01-tfm-rational
+  prerequisites: [ordinary-generating-function, linear-recurrence]
+- id: transfer-matrix
+  term:
+    en: transfer matrix
+    vi: ma trận chuyển
+  forms:
+    en: [transfer matrices]
+    vi: [các ma trận chuyển]
+  home: D2/06-transfer-matrix/03-tfm-method
+  prerequisites: [adjacency-matrix, walk]
+- id: transfer-matrix-method
+  term:
+    en: transfer matrix method
+    vi: phương pháp ma trận chuyển
+  home: D2/06-transfer-matrix/03-tfm-method
+  prerequisites: [transfer-matrix, ordinary-generating-function, determinant]
+- id: domino-tiling
+  term:
+    en: domino tiling
+    vi: phép lát domino
+  forms:
+    en: [domino tilings]
+    vi: [các phép lát domino]
+  home: D2/06-transfer-matrix/04-tfm-tilings
+  prerequisites: [perfect-matching]
+- id: finite-automaton
+  term:
+    en: finite automaton
+    vi: ôtômat hữu hạn
+  forms:
+    en: [finite automata]
+    vi: [các ôtômat hữu hạn]
+  home: D2/06-transfer-matrix/05-tfm-automata
+  prerequisites: [word]
+- id: regular-language
+  term:
+    en: regular language
+    vi: ngôn ngữ chính quy
+  forms:
+    en: [regular languages]
+    vi: [các ngôn ngữ chính quy]
+  home: D2/06-transfer-matrix/05-tfm-automata
+  prerequisites: [finite-automaton]
+- id: correlation-polynomial
+  term:
+    en: correlation polynomial
+    vi: đa thức tương quan
+  forms:
+    en: [correlation polynomials]
+    vi: [các đa thức tương quan]
+  home: D2/06-transfer-matrix/05-tfm-automata
+  prerequisites: [word, polynomial]
 - id: maximum-matching
   term:
     en: maximum matching

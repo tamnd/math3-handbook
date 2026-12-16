@@ -1,0 +1,14 @@
+key: kleene1956
+type: incollection
+authors: [S. C. Kleene]
+title: Representation of Events in Nerve Nets and Finite Automata
+booktitle: Automata Studies
+series: Annals of Mathematics Studies
+volume: 34
+editors: [C. E. Shannon, J. McCarthy]
+publisher: Princeton University Press
+year: 1956
+pages: 3-42
+doi: 10.1515/9781400882618-002
+open: false
+note: Introduces the regular events, now called regular languages, and proves that they are the languages of finite automata.
