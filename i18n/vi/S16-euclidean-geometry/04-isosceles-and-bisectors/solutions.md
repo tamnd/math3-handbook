@@ -172,7 +172,7 @@ Dùng quy nạp theo $n$, và bất đẳng thức $AB + BC \ge AC$ với ba đi
 ::: solution exr:iso-polygon-inequality
 Với $n = 2$, cả hai vế đều bằng $A_1A_2$. Giả sử khẳng định đúng với $n$ điểm, và lấy $n + 1$ điểm. Theo khẳng định cho $A_1, \ldots, A_n$,
 $$A_1A_n \le A_1A_2 + \cdots + A_{n-1}A_n.$$
-Với ba điểm bất kỳ, $A_1A_{n+1} \le A_1A_n + A_nA_{n+1}$: đây là bất đẳng thức tam giác khi ba điểm không thẳng hàng, và nó suy ra từ tiên đề thước đo (Tiên đề 2) khi ba điểm thẳng hàng. Vậy
+Với ba điểm bất kỳ, $A_1A_{n+1} \le A_1A_n + A_nA_{n+1}$: đây là bất đẳng thức tam giác khi ba điểm không thẳng hàng, và nó suy ra từ tiên đề thước thẳng (Tiên đề 2) khi ba điểm thẳng hàng. Vậy
 $$A_1A_{n+1} \le A_1A_2 + \cdots + A_{n-1}A_n + A_nA_{n+1}.$$
 :::
 
