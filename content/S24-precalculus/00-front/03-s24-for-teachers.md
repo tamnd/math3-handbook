@@ -24,7 +24,7 @@ Students take the logarithm of a negative number, divide by a quantity that can 
 
 ### The signs in the equations of the conics
 
-The equations $\frac{x^2}{9} + \frac{y^2}{4} = 1$ and $\frac{x^2}{9} - \frac{y^2}{4} = 1$ differ in one sign, and the curves differ in shape: an ellipse and a hyperbola. After a shift, a lost sign moves the center to the wrong place. Chapter 4 completes the square in a fixed order, and checks each center by substitution. Ask students to find two points of the curve from the equation, and to check that they lie on the sketch.
+The equations $\frac{x^2}{9} + \frac{y^2}{4} = 1$ and $\frac{x^2}{9} - \frac{y^2}{4} = 1$ differ in one sign, and the curves differ in shape: an ellipse and a hyperbola. After a shift, a lost sign moves the centre to the wrong place. Chapter 4 completes the square in a fixed order, and checks each centre by substitution. Ask students to find two points of the curve from the equation, and to check that they lie on the sketch.
 
 ### Points of a polar curve with a negative radius
 

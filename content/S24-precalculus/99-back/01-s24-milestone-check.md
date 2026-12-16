@@ -14,7 +14,7 @@ This check tests the milestone of the book. You can take a function built from p
 ## Curves
 
 5. Sketch the ellipse $\frac{x^2}{9} + \frac{y^2}{4} = 1$. Give its four vertices and its two foci.
-6. Show that $4x^2 - 9y^2 - 16x - 18y - 29 = 0$ is a hyperbola. Find its center and its asymptotes.
+6. Show that $4x^2 - 9y^2 - 16x - 18y - 29 = 0$ is a hyperbola. Find its centre and its asymptotes.
 7. A satellite dish has the cross-section $y = \frac{x^2}{8}$, in decimeters. Where should the receiver be? Find the focus and the directrix of the parabola. Then find the eccentricity of the ellipse $\frac{x^2}{25} + \frac{y^2}{16} = 1$.
 8. A point moves with $x = 2 \cos t$ and $y = 3 \sin t$ for $0 \le t \le 2\pi$. Eliminate $t$, name the curve, and say in which direction the point goes around it.
 9. Write the point with the Cartesian coordinates $(-1, \sqrt{3})$ in polar coordinates. Then sketch the curve $r = 1 + \cos \theta$, with the points for $\theta = 0$, $\frac{\pi}{2}$, $\pi$ and $\frac{3\pi}{2}$.

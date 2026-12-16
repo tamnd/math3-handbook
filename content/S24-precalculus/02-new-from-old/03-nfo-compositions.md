@@ -12,7 +12,7 @@ Think of a function as a machine that takes a number and returns a number. The c
 Left: the input $x = 1.5$ goes through three machines, "square", "change the sign" and "$e$ to the power", and comes out as $e^{-2.25} \approx 0.105$. Right: the graph of $y = e^{-x^2}$, with the point $(1.5, 0.105)$ marked.
 :::
 
-The chain explains the shape of the bell. The first machine gives $x^2$, which is 0 at $x = 0$ and grows on both sides. The second turns this into $-x^2$, which is 0 at the center and falls on both sides. The third applies $e^u$, which is 1 at $u = 0$, increases, and stays positive. So $e^{-x^2}$ is 1 at $x = 0$, falls on both sides, and stays above the axis. Since $x^2$ is even, the bell is symmetric. Far out, $-x^2$ is a large negative number and $e^{-x^2}$ is close to 0.
+The chain explains the shape of the bell. The first machine gives $x^2$, which is 0 at $x = 0$ and grows on both sides. The second turns this into $-x^2$, which is 0 at the centre and falls on both sides. The third applies $e^u$, which is 1 at $u = 0$, increases, and stays positive. So $e^{-x^2}$ is 1 at $x = 0$, falls on both sides, and stays above the axis. Since $x^2$ is even, the bell is symmetric. Far out, $-x^2$ is a large negative number and $e^{-x^2}$ is close to 0.
 
 The last step of this argument is a general rule.
 

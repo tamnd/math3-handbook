@@ -36,7 +36,7 @@ Each chapter has the same parts.
 
 ## Proofs and numbers
 
-Each statement in this book comes with a proof. Some proofs use algebra, as when we complete a square to find the center of an ellipse. Some use geometry, as when we show that a parabola reflects each ray parallel to its axis to its focus. Some use induction from S20.
+Each statement in this book comes with a proof. Some proofs use algebra, as when we complete a square to find the centre of an ellipse. Some use geometry, as when we show that a parabola reflects each ray parallel to its axis to its focus. Some use induction from S20.
 
 Chapters 8 to 10 are different. They ask what happens when a step gets smaller and smaller, or when a sequence goes on forever. The exact answer to such a question is a limit, and limits have their home in N1. In this book we work with tables of numbers and with pictures, and we prove what we can with the tools of algebra. When the book says that the slope of $y = x^2$ at $x = 3$ is 6, it shows that the slopes of the secant lines come as close to 6 as we like. N1 makes this exact.
 

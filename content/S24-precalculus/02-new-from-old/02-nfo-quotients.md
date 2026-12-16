@@ -71,7 +71,7 @@ $$ \cos x < \frac{\sin x}{x} < 1. $$
 :::
 
 ::: proof
-Both sides are even functions of $x$, so let $0 < x < \frac{\pi}{2}$. Draw the unit circle with the center $O$, the point $A = (1, 0)$, the point $P = (\cos x, \sin x)$ at the angle $x$, and the point $T = (1, \tan x)$ where the line $OP$ meets the vertical line through $A$. The triangle $OAP$ lies inside the sector $OAP$, and the sector lies inside the triangle $OAT$. The three areas are $\frac{1}{2} \sin x$, $\frac{1}{2} x$ and $\frac{1}{2} \tan x$, because a sector of angle $x$ in a circle of radius 1 has the area $\frac{x}{2}$. So
+Both sides are even functions of $x$, so let $0 < x < \frac{\pi}{2}$. Draw the unit circle with the centre $O$, the point $A = (1, 0)$, the point $P = (\cos x, \sin x)$ at the angle $x$, and the point $T = (1, \tan x)$ where the line $OP$ meets the vertical line through $A$. The triangle $OAP$ lies inside the sector $OAP$, and the sector lies inside the triangle $OAT$. The three areas are $\frac{1}{2} \sin x$, $\frac{1}{2} x$ and $\frac{1}{2} \tan x$, because a sector of angle $x$ in a circle of radius 1 has the area $\frac{x}{2}$. So
 $$ \sin x < x < \frac{\sin x}{\cos x}. $$
 The first inequality gives $\frac{\sin x}{x} < 1$. Multiply the second by the positive number $\frac{\cos x}{x}$ to get $\cos x < \frac{\sin x}{x}$.
 :::

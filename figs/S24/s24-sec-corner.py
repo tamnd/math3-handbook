@@ -22,7 +22,7 @@ def corner(a, b):
         a.point((x, abs(x)), color="muted", r=1.4)
     a.point((0, 0), color="ink")
     a.text((1.3, 1.3), "slope 1", pos="below right", size="footnotesize")
-    a.text((-1.3, 1.3), "slope -1", pos="below left", size="footnotesize")
+    a.text((-1.3, 1.3), "slope $-1$", pos="below left", size="footnotesize")
     a.caption = "the graph of $|x|$"
     b.axes(-1.15, 1.15, -1.4, 1.4, xlabel="h", ylabel="m", xticks=[-1, 1], yticks=[])
     for h in HS:

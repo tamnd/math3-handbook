@@ -11,7 +11,7 @@ This book uses the functions and graphs of S17, the exponentials and the logarit
 3. Find the inverse of the function $f(x) = \dfrac{2x + 1}{x - 3}$, for $x \neq 3$.
 4. Describe how to get the graph of $y = (x - 2)^2 - 1$ from the graph of $y = x^2$. Give the vertex.
 5. Solve the inequality $x^2 - 5x + 6 < 0$.
-6. Find the center and the radius of the circle $x^2 + 6x + y^2 - 4y = 12$.
+6. Find the centre and the radius of the circle $x^2 + 6x + y^2 - 4y = 12$.
 7. Find the vertical and the horizontal asymptotes of $y = \dfrac{2x + 1}{x - 1}$.
 8. Solve $3 \cdot 2^x = 48$. Then solve $\log_2 x + \log_2 (x - 2) = 3$.
 9. Simplify $e^{2 \ln 3}$ and $\ln \sqrt{e}$.
@@ -29,7 +29,7 @@ This book uses the functions and graphs of S17, the exponentials and the logarit
 3. Solve $y = \frac{2x + 1}{x - 3}$ for $x$: $xy - 3y = 2x + 1$, so $x(y - 2) = 3y + 1$ and $x = \frac{3y + 1}{y - 2}$. The inverse is $f^{-1}(x) = \frac{3x + 1}{x - 2}$, for $x \neq 2$. See S17, Chapter 6.
 4. Move the graph of $y = x^2$ by 2 to the right and by 1 down. The vertex is $(2, -1)$. See S17, Chapter 2, and S15, Chapter 9.
 5. $x^2 - 5x + 6 = (x - 2)(x - 3)$. The product is negative when one factor is negative and the other is positive, that is, for $2 < x < 3$. See S17, Chapter 12.
-6. Complete the squares: $(x + 3)^2 + (y - 2)^2 = 12 + 9 + 4 = 25$. The center is $(-3, 2)$ and the radius is 5. See S15, Chapter 7, and S12, Chapter 10.
+6. Complete the squares: $(x + 3)^2 + (y - 2)^2 = 12 + 9 + 4 = 25$. The centre is $(-3, 2)$ and the radius is 5. See S15, Chapter 7, and S12, Chapter 10.
 7. The denominator is 0 at $x = 1$, and the numerator is 3 there, so $x = 1$ is a vertical asymptote. For large $x$ the quotient is close to $\frac{2x}{x} = 2$, so $y = 2$ is the horizontal asymptote. See S17, Chapter 11.
 8. $2^x = 16 = 2^4$, so $x = 4$. For the second equation, $\log_2 (x(x - 2)) = 3$, so $x^2 - 2x = 8$ and $x = 4$ or $x = -2$. Only $x = 4$ is in the domain, because $\log_2 x$ needs $x > 0$. See S18, Chapters 8 and 9.
 9. $e^{2 \ln 3} = (e^{\ln 3})^2 = 9$, and $\ln \sqrt{e} = \ln e^{1/2} = \frac{1}{2}$. See S18, Chapters 6 and 8.
