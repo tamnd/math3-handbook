@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.7pt" height="183.67pt" viewBox="0 0 183.7 183.67">
 <!-- figure n4-lsys-saddle from figs/N4/n4-lsys-saddle.py, function saddle; fig:lsys-saddle -->
-<metadata id="m3-figure">{"name": "n4-lsys-saddle", "source": "figs/N4/n4-lsys-saddle.py", "function": "saddle", "labels": ["fig:lsys-saddle"], "sha256": "466d86a7bcbdddeabf5904164772127518e61425c479376f3c74f366ffcc5a52", "alt": "A square window with two straight lines through the origin: one along (1, 2) with arrows pointing away from the origin, and one along (1, -2) with arrows pointing toward it. The other orbits are curves like hyperbolas: they come in near the second line, pass the origin, and leave near the first."}</metadata>
+<metadata id="m3-figure">{"name": "n4-lsys-saddle", "source": "figs/N4/n4-lsys-saddle.py", "function": "saddle", "labels": ["fig:lsys-saddle"], "sha256": "a072cc76decd07a00a2cd38b437d623c82765adefa5cb936c086c540c64d059f", "alt": "A square window with two straight lines through the origin: one along (1, 2) with arrows pointing away from the origin, and one along (1, -2) with arrows pointing toward it. The other orbits are curves like hyperbolas: they come in near the second line, pass the origin, and leave near the first."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2 91 L 181.4 91 L 181.4 92 L 2 92 Z M 2 91 "/>

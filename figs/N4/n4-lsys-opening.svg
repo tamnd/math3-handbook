@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="168.48pt" viewBox="0 0 378.1 168.48">
 <!-- figure n4-lsys-opening from figs/N4/n4-lsys-opening.py, function opening; fig:lsys-opening -->
-<metadata id="m3-figure">{"name": "n4-lsys-opening", "source": "figs/N4/n4-lsys-opening.py", "function": "opening", "labels": ["fig:lsys-opening"], "sha256": "668034b41e36d07646b31fe4422f67a6f669a96bb8127d61e6438554a5dc36b7", "alt": "Two stacked plots against time from 0 to 70. Top: the first mass oscillates fast with an amplitude that shrinks to zero near t = 33 and grows back, inside dashed envelope curves. Bottom: the second mass starts at rest, its amplitude grows to 1 near t = 33 and shrinks again."}</metadata>
+<metadata id="m3-figure">{"name": "n4-lsys-opening", "source": "figs/N4/n4-lsys-opening.py", "function": "opening", "labels": ["fig:lsys-opening"], "sha256": "750770026973a2d1d402c86d9a51294dabec62d77d59c7cd43ab6fa6abe07933", "alt": "Two stacked plots against time from 0 to 70. Top: the first mass oscillates fast with an amplitude that shrinks to zero near t = 33 and grows back, inside dashed envelope curves. Bottom: the second mass starts at rest, its amplitude grows to 1 near t = 33 and shrinks again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

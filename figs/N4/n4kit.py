@@ -152,3 +152,64 @@ def portrait(c, A, box, starts=None, t1: float = 12.0, n: int = 600, at: float =
         draw_orbit(c, pts, box, at=at, color=color, width=width)
         orbits.append(pts)
     return orbits
+
+
+def lorenz(t: float, X):
+    """The Lorenz field with sigma = 10, rho = 28, beta = 8/3, on a vector of 3k numbers: k points of R^3 one after
+    the other, so that rk4 moves several solutions at once."""
+    X = np.asarray(X, float)
+    x, y, z = X[0::3], X[1::3], X[2::3]
+    out = np.empty_like(X)
+    out[0::3] = 10 * (y - x)
+    out[1::3] = x * (28 - z) - y
+    out[2::3] = x * y - 8 / 3 * z
+    return out
+
+
+def lorenz_start():
+    """The point that the solution of the Lorenz system from (1, 1, 1) reaches at the time 20, by 20000 steps of
+    rk4. It lies near the attractor."""
+    _, xs = rk4(lorenz, [1.0, 1.0, 1.0], 0.0, 20.0, 20000)
+    return xs[-1]
+
+
+DP_C = [0, 1 / 5, 3 / 10, 4 / 5, 8 / 9, 1, 1]
+DP_A = [[], [1 / 5], [3 / 40, 9 / 40], [44 / 45, -56 / 15, 32 / 9],
+        [19372 / 6561, -25360 / 2187, 64448 / 6561, -212 / 729],
+        [9017 / 3168, -355 / 33, 46732 / 5247, 49 / 176, -5103 / 18656],
+        [35 / 384, 0, 500 / 1113, 125 / 192, -2187 / 6784, 11 / 84]]
+DP_B5 = [35 / 384, 0, 500 / 1113, 125 / 192, -2187 / 6784, 11 / 84, 0]
+DP_B4 = [5179 / 57600, 0, 7571 / 16695, 393 / 640, -92097 / 339200, 187 / 2100, 1 / 40]
+
+
+def dp54(f, t: float, y, h: float):
+    """One step of the Dormand-Prince pair, as DP54 of the Go package examples/N4/rk: the value of order 5 and the
+    estimate max_i |z5_i - z4_i| / (1 + |y_i|)."""
+    y = np.asarray(y, float)
+    k = [np.asarray(f(t, y), float)]
+    for i in range(1, 7):
+        yi = y + h * sum(a * kj for a, kj in zip(DP_A[i], k))
+        k.append(np.asarray(f(t + DP_C[i] * h, yi), float))
+    s5 = sum(b * kj for b, kj in zip(DP_B5, k))
+    s4 = sum(b * kj for b, kj in zip(DP_B4, k))
+    return y + h * s5, float(np.max(np.abs(h * (s5 - s4)) / (1 + np.abs(y))))
+
+
+def adaptive(f, t0: float, t1: float, y0, tol: float, h0: float):
+    """The solver Adaptive of examples/N4/rk: accepted times, values and the number of rejected steps."""
+    t, y, h = t0, np.asarray(y0, float), h0
+    ts, ys, rejected = [t], [y], 0
+    while t < t1:
+        last = t + h >= t1
+        if last:
+            h = t1 - t
+        z, est = dp54(f, t, y, h)
+        if est <= tol:
+            t, y = (t1 if last else t + h), z
+            ts.append(t)
+            ys.append(y)
+        else:
+            rejected += 1
+        fac = 0.9 * (est / tol) ** -0.2 if est > 0 else 5.0
+        h *= min(5.0, max(0.2, fac))
+    return np.array(ts), np.array(ys), rejected

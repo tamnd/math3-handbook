@@ -1,0 +1,11 @@
+key: liouville1838
+type: article
+authors: [Joseph Liouville]
+title: "Note sur la théorie de la variation des constantes arbitraires"
+journal: Journal de Mathématiques Pures et Appliquées
+volume: 3
+pages: 342-349
+year: 1838
+url: http://www.numdam.org/item?id=JMPA_1838_1_3__342_0
+open: true
+note: In French. For an equation of order n solved for the highest derivative, proves that the determinant of the derivatives of x, x', ..., x^(n-1) with respect to the initial values is constant when the right side does not depend on x^(n-1), and that in general its logarithmic derivative is the partial derivative of the right side with respect to x^(n-1).

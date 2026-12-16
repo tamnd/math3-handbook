@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.31pt" height="151.14pt" viewBox="0 0 378.31 151.14">
 <!-- figure n4-lsys-forced from figs/N4/n4-lsys-forced.py, function forced; fig:lsys-forced -->
-<metadata id="m3-figure">{"name": "n4-lsys-forced", "source": "figs/N4/n4-lsys-forced.py", "function": "forced", "labels": ["fig:lsys-forced"], "sha256": "0a5b2e73bc77c50440fa02256e12252ab3ecfea848ff149a64ec70c51fe130ce", "alt": "A curve against t from 0 to 40 that starts at 2, swings with decaying irregular amplitude, and after about t = 25 runs on top of a dashed sine-like curve of amplitude about 0.72, the steady state."}</metadata>
+<metadata id="m3-figure">{"name": "n4-lsys-forced", "source": "figs/N4/n4-lsys-forced.py", "function": "forced", "labels": ["fig:lsys-forced"], "sha256": "a572a7c50d336814c3696a5d4e8a74c2647cd017f3f1c342cd9666949139ab52", "alt": "A curve against t from 0 to 40 that starts at 2, swings with decaying irregular amplitude, and after about t = 25 runs on top of a dashed sine-like curve of amplitude about 0.72, the steady state."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

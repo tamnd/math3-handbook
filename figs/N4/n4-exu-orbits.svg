@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.16pt" viewBox="0 0 378.1 162.16">
 <!-- figure n4-exu-orbits from figs/N4/n4-exu-orbits.py, function orbits; fig:exu-orbits -->
-<metadata id="m3-figure">{"name": "n4-exu-orbits", "source": "figs/N4/n4-exu-orbits.py", "function": "orbits", "labels": ["fig:exu-orbits"], "sha256": "cd38b4b555b7efba54dbe7ee2614131d9c97f99f1de59640f017ffeb2b4d8c69", "alt": "A wide picture of the plane of x1 and x2. Around each of the points (-2 pi, 0), (0, 0) and (2 pi, 0) lie four nested closed curves. A curve in the accent colour shaped like a chain of eyes joins the points (-pi, 0) and (pi, 0), drawn as open circles. Above and below it two wavy curves run across the whole picture. Arrows point to the right on the upper curves and to the left on the lower ones."}</metadata>
+<metadata id="m3-figure">{"name": "n4-exu-orbits", "source": "figs/N4/n4-exu-orbits.py", "function": "orbits", "labels": ["fig:exu-orbits"], "sha256": "fb18e690255e7f48d6c32d24c98ac6d62c640aeb3953faf443af25e15bc5c4ca", "alt": "A wide picture of the plane of x1 and x2. Around each of the points (-2 pi, 0), (0, 0) and (2 pi, 0) lie four nested closed curves. A curve in the accent colour shaped like a chain of eyes joins the points (-pi, 0) and (pi, 0), drawn as open circles. Above and below it two wavy curves run across the whole picture. Arrows point to the right on the upper curves and to the left on the lower ones."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

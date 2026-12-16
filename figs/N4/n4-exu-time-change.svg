@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="184.25pt" viewBox="0 0 364.38 184.25">
 <!-- figure n4-exu-time-change from figs/N4/n4-exu-time-change.py, function time_change; fig:exu-time-change -->
-<metadata id="m3-figure">{"name": "n4-exu-time-change", "source": "figs/N4/n4-exu-time-change.py", "function": "time_change", "labels": ["fig:exu-time-change"], "sha256": "3bbf787f801051258dde06bb6c53ee6e20f11bd830205731560eeaec554f605f", "alt": "Two panels with the same closed curve in the positive quadrant, around the point (1, 1), with dots along it. Left: the dots are far apart at the upper right of the curve and crowded near the axes. Right: the dots are close together at the upper right and far apart near the axes."}</metadata>
+<metadata id="m3-figure">{"name": "n4-exu-time-change", "source": "figs/N4/n4-exu-time-change.py", "function": "time_change", "labels": ["fig:exu-time-change"], "sha256": "fb257cae342c2dce6ed8996819d214e1c0216904bcb3b6c67f3124a6fea31884", "alt": "Two panels with the same closed curve in the positive quadrant, around the point (1, 1), with dots along it. Left: the dots are far apart at the upper right of the curve and crowded near the axes. Right: the dots are close together at the upper right and far apart near the axes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

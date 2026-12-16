@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="230.99pt" viewBox="0 0 378.1 230.99">
 <!-- figure n4-lsys-trace-det from figs/N4/n4-lsys-trace-det.py, function trace_det; fig:lsys-trace-det -->
-<metadata id="m3-figure">{"name": "n4-lsys-trace-det", "source": "figs/N4/n4-lsys-trace-det.py", "function": "trace_det", "labels": ["fig:lsys-trace-det"], "sha256": "5fe83ec40b2150d7f7681c44e17c98e8ac7ed8b1eb9be627b273a98f45fe62fe", "alt": "A plane with the trace T across and the determinant D up. An upward parabola D = T^2/4 touches the origin. Six small phase portraits: a saddle below the T axis; a stable node and an unstable node below the parabola on the left and the right; a stable spiral and an unstable spiral inside the parabola on the left and the right; and closed ellipses, a center, on the positive D axis."}</metadata>
+<metadata id="m3-figure">{"name": "n4-lsys-trace-det", "source": "figs/N4/n4-lsys-trace-det.py", "function": "trace_det", "labels": ["fig:lsys-trace-det"], "sha256": "6e38b31ebca7397b8f4cf370b080d9167e30d96591eba60c96d72db9c1b9be7e", "alt": "A plane with the trace T across and the determinant D up. An upward parabola D = T^2/4 touches the origin. Six small phase portraits: a saddle below the T axis; a stable node and an unstable node below the parabola on the left and the right; a stable spiral and an unstable spiral inside the parabola on the left and the right; and closed ellipses, a center, on the positive D axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

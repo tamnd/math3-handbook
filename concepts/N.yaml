@@ -4606,3 +4606,50 @@
   home: N4/03-existence-uniqueness/07-exu-time-change
   prerequisites: [ode-flow, gradient]
   mathlib: none
+
+# N4 Ordinary Differential Equations, Chapter 4
+- id: gronwall-inequality
+  term:
+    en: Grönwall's inequality
+    vi: bất đẳng thức Grönwall
+  forms:
+    en: [Grönwall inequality, Gronwall's inequality]
+  home: N4/04-dependence/01-dep-gronwall
+  prerequisites: [continuous-function, differential-equation]
+  mathlib: norm_le_gronwallBound_of_norm_deriv_right_le
+- id: variational-equation
+  term:
+    en: variational equation
+    vi: phương trình biến phân
+  forms:
+    en: [variational equations]
+  home: N4/04-dependence/03-dep-variational
+  prerequisites: [ode-flow, jacobian-matrix]
+  mathlib: none
+- id: liouville-formula
+  term:
+    en: Liouville's formula
+    vi: công thức Liouville
+  forms:
+    en: [Liouville formula]
+  home: N4/04-dependence/05-dep-liouville
+  prerequisites: [variational-equation, divergence, determinant, trace]
+  mathlib: none
+- id: adaptive-step-size
+  term:
+    en: adaptive step size
+    vi: bước thích nghi
+  forms:
+    en: [adaptive step sizes, adaptive steps]
+  home: N4/04-dependence/07-dep-step-control
+  prerequisites: [initial-value-problem, euler-method]
+  mathlib: none
+- id: sensitive-dependence
+  term:
+    en: sensitive dependence on initial conditions
+    vi: sự phụ thuộc nhạy cảm vào điều kiện ban đầu
+  forms:
+    en: [sensitive dependence]
+  home: N4/04-dependence/08-dep-sensitive
+  prerequisites: [ode-flow, invariant-set]
+  mathlib: none

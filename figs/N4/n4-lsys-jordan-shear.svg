@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.95pt" height="140.75pt" viewBox="0 0 335.95 140.75">
 <!-- figure n4-lsys-jordan-shear from figs/N4/n4-lsys-jordan-shear.py, function jordan_shear; fig:lsys-jordan-shear -->
-<metadata id="m3-figure">{"name": "n4-lsys-jordan-shear", "source": "figs/N4/n4-lsys-jordan-shear.py", "function": "jordan_shear", "labels": ["fig:lsys-jordan-shear"], "sha256": "38dd183fd2d6a1b4e2aa454fa1191c2f2494a6d8d67a5748eebc5abb6ce681f1", "alt": "Left: the unit square and two parallelograms, its images after times 1 and 2, leaning further right each time; horizontal lines with arrows to the right above the axis and to the left below it. Right: orbits that all run into the origin and turn to come in along the horizontal axis, drawn in the accent colour."}</metadata>
+<metadata id="m3-figure">{"name": "n4-lsys-jordan-shear", "source": "figs/N4/n4-lsys-jordan-shear.py", "function": "jordan_shear", "labels": ["fig:lsys-jordan-shear"], "sha256": "2c634e7fd509158b93fe63ce75539ad972dc54cce9f4ad31710510f1ddbc794f", "alt": "Left: the unit square and two parallelograms, its images after times 1 and 2, leaning further right each time; horizontal lines with arrows to the right above the axis and to the left below it. Right: orbits that all run into the origin and turn to come in along the horizontal axis, drawn in the accent colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

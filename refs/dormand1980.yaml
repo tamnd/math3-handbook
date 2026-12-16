@@ -1,0 +1,12 @@
+key: dormand1980
+type: article
+authors: [John R. Dormand, Peter J. Prince]
+title: "A family of embedded Runge-Kutta formulae"
+journal: Journal of Computational and Applied Mathematics
+volume: 6
+number: 1
+pages: 19-26
+year: 1980
+doi: 10.1016/0771-050X(80)90013-3
+open: false
+note: Gives embedded pairs of Runge-Kutta methods, with a method of order 5 for the step and one of order 4 for the estimate of the error.

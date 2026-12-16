@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.74pt" height="183.67pt" viewBox="0 0 301.74 183.67">
 <!-- figure n4-exu-gluing from figs/N4/n4-exu-gluing.py, function gluing; fig:exu-gluing -->
-<metadata id="m3-figure">{"name": "n4-exu-gluing", "source": "figs/N4/n4-exu-gluing.py", "function": "gluing", "labels": ["fig:exu-gluing"], "sha256": "f05841b7898adeee59fddbb9a7cf48777c14abc1865feb47dc7802034be88e15", "alt": "A curve against t from -2 to 4 that rises from about -3.5, reaches a top near 0.6 and falls to about -1.9. The left part to t = 0.5 is solid blue, the right part from t = -0.5 is dashed orange, and they overlap on a shaded band from -0.5 to 0.5. Two bars below the axis show the intervals [-2, 0.5] and [-0.5, 4]."}</metadata>
+<metadata id="m3-figure">{"name": "n4-exu-gluing", "source": "figs/N4/n4-exu-gluing.py", "function": "gluing", "labels": ["fig:exu-gluing"], "sha256": "4f71c093d2a24d82ed152e806f4dfec376ee707210f2a040ae68a492bf4914c7", "alt": "A curve against t from -2 to 4 that rises from about -3.5, reaches a top near 0.6 and falls to about -1.9. The left part to t = 0.5 is solid blue, the right part from t = -0.5 is dashed orange, and they overlap on a shaded band from -0.5 to 0.5. Two bars below the axis show the intervals [-2, 0.5] and [-0.5, 4]."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.92pt" viewBox="0 0 378.07 131.92">
 <!-- figure n4-lsys-nodes from figs/N4/n4-lsys-nodes.py, function nodes; fig:lsys-nodes -->
-<metadata id="m3-figure">{"name": "n4-lsys-nodes", "source": "figs/N4/n4-lsys-nodes.py", "function": "nodes", "labels": ["fig:lsys-nodes"], "sha256": "5b7ae1043e30567740df129d7b149fab9d24c5ab5627ebca505266927f8d06bc", "alt": "Three square panels of orbits that all run into the origin. Left: curves that bend to come in along the diagonal line through (1, 1), drawn in the accent colour together with the line through (1, -1). Middle: straight rays into the origin. Right: curves that turn and come in along the horizontal axis, the one eigenline."}</metadata>
+<metadata id="m3-figure">{"name": "n4-lsys-nodes", "source": "figs/N4/n4-lsys-nodes.py", "function": "nodes", "labels": ["fig:lsys-nodes"], "sha256": "6b3ca70fb2d12e7462a634db7446b69060a2a3c40e34849cde134212c4b15449", "alt": "Three square panels of orbits that all run into the origin. Left: curves that bend to come in along the diagonal line through (1, 1), drawn in the accent colour together with the line through (1, -1). Middle: straight rays into the origin. Right: curves that turn and come in along the horizontal axis, the one eigenline."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.19pt" height="185.29pt" viewBox="0 0 300.19 185.29">
 <!-- figure n4-exu-opening from figs/N4/n4-exu-opening.py, function opening; fig:exu-opening -->
-<metadata id="m3-figure">{"name": "n4-exu-opening", "source": "figs/N4/n4-exu-opening.py", "function": "opening", "labels": ["fig:exu-opening"], "sha256": "2535612e16ca43ff81ae3db4046f50b2478db1fd983c076d5fd9208ae0303294", "alt": "Three increasing curves against t that start near 0 at the left and rise steeply to the top of the picture. Each one approaches a dashed vertical line, at t = 1/4, 1/2 and 1, without crossing it."}</metadata>
+<metadata id="m3-figure">{"name": "n4-exu-opening", "source": "figs/N4/n4-exu-opening.py", "function": "opening", "labels": ["fig:exu-opening"], "sha256": "3c40ecc789ebd0211178889aa122a110642a06f6ecce7a1493528343398248b2", "alt": "Three increasing curves against t that start near 0 at the left and rise steeply to the top of the picture. Each one approaches a dashed vertical line, at t = 1/4, 1/2 and 1, without crossing it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

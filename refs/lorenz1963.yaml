@@ -1,0 +1,12 @@
+key: lorenz1963
+type: article
+authors: [Edward N. Lorenz]
+title: "Deterministic nonperiodic flow"
+journal: Journal of the Atmospheric Sciences
+volume: 20
+number: 2
+pages: 130-141
+year: 1963
+doi: 10.1175/1520-0469(1963)020<0130:DNF>2.0.CO;2
+open: false
+note: Studies a system of three equations obtained from a model of convection, and finds by numerical integration that its solutions are not periodic and that small differences in the initial state grow until the solutions are unrelated.

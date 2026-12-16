@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="149.74pt" viewBox="0 0 302.5 149.74">
 <!-- figure n4-lsys-laplace-step from figs/N4/n4-lsys-laplace-step.py, function laplace_step; fig:lsys-laplace-step -->
-<metadata id="m3-figure">{"name": "n4-lsys-laplace-step", "source": "figs/N4/n4-lsys-laplace-step.py", "function": "laplace_step", "labels": ["fig:lsys-laplace-step"], "sha256": "3e9ff2e64893a501da7458bc645902e363718f8de7d222440ac6247a68b4b51b", "alt": "Against t from 0 to 20: a dashed step that jumps from 0 to 1 at t = 0, and a solid curve that starts at 0, rises past 1 to a peak of about 1.44 near t = 3.2, and settles at 1 with decaying oscillations."}</metadata>
+<metadata id="m3-figure">{"name": "n4-lsys-laplace-step", "source": "figs/N4/n4-lsys-laplace-step.py", "function": "laplace_step", "labels": ["fig:lsys-laplace-step"], "sha256": "833fbc3b3d9f06a3954ca021aafd96547a94e1483fc4e35a27a904ef27a2e52b", "alt": "Against t from 0 to 20: a dashed step that jumps from 0 to 1 at t = 0, and a solid curve that starts at 0, rises past 1 to a peak of about 1.44 near t = 3.2, and settles at 1 with decaying oscillations."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

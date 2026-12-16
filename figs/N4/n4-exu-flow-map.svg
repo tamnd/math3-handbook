@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="227.04pt" height="205.27pt" viewBox="0 0 227.04 205.27">
 <!-- figure n4-exu-flow-map from figs/N4/n4-exu-flow-map.py, function flow_map; fig:exu-flow-map -->
-<metadata id="m3-figure">{"name": "n4-exu-flow-map", "source": "figs/N4/n4-exu-flow-map.py", "function": "flow_map", "labels": ["fig:exu-flow-map"], "sha256": "b0ff6cac38e2cd51cd5cba5f2ccb8793c610349a13d7e6920365e07bcfe11af3", "alt": "Four regions on closed orbits around the origin. A grey disc sits at the top, above the origin. Its images after the times 1, 2 and 3 move clockwise along the orbits: a blue region to the upper right, an orange region at the right on the axis, and a green region at the lower right that is drawn out into a long curved strip. Three thin closed curves show the orbits."}</metadata>
+<metadata id="m3-figure">{"name": "n4-exu-flow-map", "source": "figs/N4/n4-exu-flow-map.py", "function": "flow_map", "labels": ["fig:exu-flow-map"], "sha256": "6f79a6c0b0a3d968accdeee7e574e9312733a4a16694f6d32f94522f9e2d78d3", "alt": "Four regions on closed orbits around the origin. A grey disc sits at the top, above the origin. Its images after the times 1, 2 and 3 move clockwise along the orbits: a blue region to the upper right, an orange region at the right on the axis, and a green region at the lower right that is drawn out into a long curved strip. Three thin closed curves show the orbits."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.88pt" height="136.74pt" viewBox="0 0 377.88 136.74">
 <!-- figure n4-lsys-beats from figs/N4/n4-lsys-beats.py, function beats; fig:lsys-beats -->
-<metadata id="m3-figure">{"name": "n4-lsys-beats", "source": "figs/N4/n4-lsys-beats.py", "function": "beats", "labels": ["fig:lsys-beats"], "sha256": "08aacac4c2e7fce71ef0c16becc3e2e5ca7d240f463d1791e0c252fb4676e4c2", "alt": "A fast oscillation against t from 0 to 20 pi whose amplitude grows from 0 to about 10.5 at the middle and falls back to 0 at the end, inside a dashed envelope shaped like one arch of a sine curve and its mirror image."}</metadata>
+<metadata id="m3-figure">{"name": "n4-lsys-beats", "source": "figs/N4/n4-lsys-beats.py", "function": "beats", "labels": ["fig:lsys-beats"], "sha256": "987ed6ef42f4217b8a68606318b2f24ead800769e1fd5b617d9522889d29a467", "alt": "A fast oscillation against t from 0 to 20 pi whose amplitude grows from 0 to about 10.5 at the middle and falls back to 0 at the end, inside a dashed envelope shaped like one arch of a sine curve and its mirror image."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

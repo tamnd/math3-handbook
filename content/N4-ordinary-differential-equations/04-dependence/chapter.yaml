@@ -1,0 +1,5 @@
+title: "Dependence on initial data and Grönwall's inequality"
+budget: 30
+concepts: [gronwall-inequality, variational-equation, liouville-formula, adaptive-step-size, sensitive-dependence]
+figures: [n4-dep-opening, n4-dep-gronwall, n4-dep-tube, n4-dep-variational, n4-dep-liouville, n4-dep-local-global, n4-dep-order, n4-dep-adaptive, n4-dep-lorenz, n4-dep-error-growth]
+sources: [gronwall1919, liouville1838, runge1895, kutta1901, dormand1980, lorenz1963, hairer1993, teschl2012, hirsch2013, mathlib2026]

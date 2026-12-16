@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.62pt" height="147.95pt" viewBox="0 0 290.62 147.95">
 <!-- figure n4-lsys-spirals from figs/N4/n4-lsys-spirals.py, function spirals; fig:lsys-spirals -->
-<metadata id="m3-figure">{"name": "n4-lsys-spirals", "source": "figs/N4/n4-lsys-spirals.py", "function": "spirals", "labels": ["fig:lsys-spirals"], "sha256": "b4404bab6333f3a4253404acb0e5c5966d14905f8510e24e505183f4916d1265", "alt": "Two square panels. Left: spirals that wind counterclockwise into the origin. Right: four nested ellipses around the origin, taller than wide, with arrows showing clockwise motion."}</metadata>
+<metadata id="m3-figure">{"name": "n4-lsys-spirals", "source": "figs/N4/n4-lsys-spirals.py", "function": "spirals", "labels": ["fig:lsys-spirals"], "sha256": "e23af216c4c79ea05f497cfa75fff5d215a3ad6c9f6692eab05fd54755330561", "alt": "Two square panels. Left: spirals that wind counterclockwise into the origin. Right: four nested ellipses around the origin, taller than wide, with arrows showing clockwise motion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
