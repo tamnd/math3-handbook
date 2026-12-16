@@ -98,6 +98,7 @@ entries:
     group: false-ease
     reason: It tells the reader that a step is easy; a reader who finds it hard feels lost.
     use: delete
+    context: "as false ease; 'simply connected' in topology is allowed"
   - phrase: just
     group: false-ease
     reason: It tells the reader that a step is easy; a reader who finds it hard feels lost.
