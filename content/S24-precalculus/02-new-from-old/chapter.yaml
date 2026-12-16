@@ -1,0 +1,5 @@
+title: "New functions from old: sums, products, quotients and compositions"
+budget: 24
+concepts: [sum-of-functions, product-of-functions, quotient-of-functions]
+figures: [s24-nfo-opening, s24-nfo-add-heights, s24-nfo-damped, s24-nfo-hole, s24-nfo-quotient-sign, s24-nfo-sinc, s24-nfo-machines, s24-nfo-order, s24-nfo-transform, s24-nfo-abs-log, s24-nfo-domain]
+sources: [euler1748, kleiner1989, cajori1928, axler2012, simmons1981, rusczyk2009, wu2020c]
