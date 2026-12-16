@@ -1,0 +1,9 @@
+title: "Tập hợp trong Lean: kiểu, Set, Cardinal, Ordinal và ZFSet"
+budget: 22
+concepts: [universe-level, pre-set]
+figures: [f3-stl-opening, f3-stl-set-as-predicate, f3-stl-cardinal-quotient, f3-stl-pset-tree, f3-stl-universes, f3-stl-milestone-proof]
+sources: [mathlib2020, demoura2021, han2020]
+source: content/F3-set-theory/11-sets-in-lean/chapter.yaml
+source_hash: "b11eadeb"
+translator: agent
+reviewed_by: ""
