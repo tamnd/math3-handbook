@@ -1,0 +1,9 @@
+title: "Ta chắc chắn đến đâu? Khoảng tin cậy"
+budget: 24
+concepts: [margin-of-error, unbiased-estimate-school, confidence-interval-school, confidence-level, critical-value-school, t-distribution-school, degrees-of-freedom-school]
+figures: [s22-cfi-opening, s22-cfi-turn, s22-cfi-fifty, s22-cfi-levels, s22-cfi-size, s22-cfi-t, s22-cfi-two]
+sources: [freedman2007, diez2019, neyman1937, student1908, wilson1927]
+source: content/S22-statistics/09-confidence-intervals/chapter.yaml
+source_hash: "330d4148"
+translator: agent
+reviewed_by: ""
