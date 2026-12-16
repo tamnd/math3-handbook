@@ -2757,3 +2757,60 @@
   home: F3/05-ordinal-arithmetic/06-oar-computing
   prerequisites: [ordinal-exponentiation, cantor-normal-form]
   mathlib: Ordinal.epsilon
+# F2 Chapter 11: incompleteness
+- id: godel-numbering
+  term:
+    en: Gödel numbering
+    vi: đánh số Gödel
+  forms:
+    en: [Gödel number, Gödel numbers]
+  home: F2/11-incompleteness/01-inc-numbering
+  prerequisites: [first-order-formula, first-order-derivation, fundamental-theorem-of-arithmetic]
+- id: godel-beta-function
+  term:
+    en: Gödel's $\beta$ function
+    vi: hàm β của Gödel
+  forms:
+    en: [$\beta$ function]
+  home: F2/11-incompleteness/02-inc-beta
+  prerequisites: [remainder, chinese-remainder-theorem, standard-model-of-arithmetic]
+- id: representable-function
+  term:
+    en: representable function
+    vi: hàm biểu diễn được
+  forms:
+    en: [representable functions, represents]
+  home: F2/11-incompleteness/03-inc-representable
+  prerequisites: [robinson-arithmetic, godel-beta-function]
+- id: diagonal-lemma
+  term:
+    en: diagonal lemma
+    vi: bổ đề đường chéo
+  forms:
+    en: []
+  home: F2/11-incompleteness/04-inc-diagonal
+  prerequisites: [godel-numbering, representable-function, diagonal-argument]
+- id: undefinability-of-truth
+  term:
+    en: undefinability of truth
+    vi: tính không định nghĩa được của chân lý
+  forms:
+    en: []
+  home: F2/11-incompleteness/05-inc-tarski
+  prerequisites: [diagonal-lemma, definable-set, satisfaction-relation]
+- id: provability-predicate
+  term:
+    en: provability predicate
+    vi: vị từ khả chứng
+  forms:
+    en: [provability predicates]
+  home: F2/11-incompleteness/06-inc-statements
+  prerequisites: [godel-numbering, representable-function, first-order-derivation]
+- id: incompleteness-theorem
+  term:
+    en: incompleteness theorem
+    vi: định lý bất toàn
+  forms:
+    en: [incompleteness theorems]
+  home: F2/11-incompleteness/06-inc-statements
+  prerequisites: [provability-predicate, diagonal-lemma, consistent-theory, complete-theory]

@@ -1,0 +1,11 @@
+key: smith2013
+type: book
+authors: [Peter Smith]
+last_names: [Smith]
+title: An Introduction to Gödel's Theorems
+publisher: Cambridge University Press
+edition: 2
+year: 2013
+doi: 10.1017/CBO9781139149105
+open: false
+note: A textbook on the incompleteness theorems. It proves them in detail for Robinson arithmetic and Peano arithmetic, with the primitive recursive functions, the diagonal lemma, Rosser's theorem and the derivability conditions.

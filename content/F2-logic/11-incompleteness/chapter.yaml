@@ -1,0 +1,5 @@
+title: A statement of the incompleteness theorems, with the road to F5
+budget: 26
+concepts: [godel-numbering, godel-beta-function, representable-function, diagonal-lemma, undefinability-of-truth, provability-predicate, incompleteness-theorem]
+figures: [f2-inc-opening, f2-inc-coding, f2-inc-beta, f2-inc-diagonal, f2-inc-tarski, f2-inc-goedel-sentence, f2-inc-map, f2-inc-road]
+sources: [godel1931, rosser1936, church1936, turing1937, tarski1971, smith2013, kaye1991, enderton2001, ebbinghaus2021]

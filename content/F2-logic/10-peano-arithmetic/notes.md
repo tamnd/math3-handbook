@@ -8,7 +8,7 @@ R. Dedekind characterized the natural numbers by the induction property in 1888,
 
 ## Where it goes
 
-Chapter 11 codes formulas and proofs by numbers. It shows that each computable function is defined in $\mathfrak{N}$ by a $\Sigma_1$ formula, and it uses the fact of @sec:pa-proves that $\mathsf{Q}$ proves each true $\Sigma_1$ sentence. From these it states Gödel's incompleteness theorems, which give sentences that $\mathsf{PA}$ does not decide. F3, Set Theory, builds the ordinals below $\varepsilon_0$ and proves part 1 of @thm:pa-goodstein with them. F5, Computability, defines the computable functions of @sec:pa-independent. F8, Model Theory, studies the models of $\mathsf{PA}$ further. F13, Proof Theory, measures the strength of $\mathsf{PA}$ by the ordinal $\varepsilon_0$, which explains the results on Goodstein sequences.
+Chapter 11 codes formulas and proofs by numbers. It states that each computable function is defined in $\mathfrak{N}$ by a $\Sigma_1$ formula, and it uses the fact of @sec:pa-proves that $\mathsf{Q}$ proves each true $\Sigma_1$ sentence. From these it states Gödel's incompleteness theorems, which give sentences that $\mathsf{PA}$ does not decide. F3, Set Theory, builds the ordinals below $\varepsilon_0$ and proves part 1 of @thm:pa-goodstein with them. F5, Computability, defines the computable functions of @sec:pa-independent. F8, Model Theory, studies the models of $\mathsf{PA}$ further. F13, Proof Theory, measures the strength of $\mathsf{PA}$ by the ordinal $\varepsilon_0$, which explains the results on Goodstein sequences.
 
 ## Other books
 
