@@ -1,0 +1,9 @@
+title: "Độ đo không, tiêu chuẩn Lebesgue và một tích phân Lebesgue đầu tiên"
+budget: 28
+concepts: [measure-zero, oscillation, fat-cantor-set, almost-everywhere, interval-step-function, upper-function, lebesgue-integrable, lebesgue-integral]
+figures: [n3-leb-opening, n3-leb-oscillation, n3-leb-criterion-proof, n3-leb-thomae, n3-leb-fat-cantor, n3-leb-l1-not-complete, n3-leb-upper-functions, n3-leb-slicing, n3-leb-integrable-classes]
+sources: [riemann1867, hankel1882, smith1875, volterra1881, jordan1892, borel1895, lebesgue1902, lebesgue1904, daniell1918, riesz1920, riesznagy1955, hawkins1970, bressoud2008, apostol1974, rudin1976, mathlib2026]
+source: content/N3-real-analysis/13-lebesgue/chapter.yaml
+source_hash: "f6473520"
+translator: agent
+reviewed_by: ""
