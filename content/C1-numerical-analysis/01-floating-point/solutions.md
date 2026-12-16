@@ -83,7 +83,7 @@ Let $x > 0$ and $\beta^{e} \le x < \beta^{e + 1}$, so $\lvert \operatorname{fl}(
 :::
 
 ::: solution exr:flp-sterbenz-fails
-1. $x = 7$ and $y = 5/4$: $x - y = 23/4 = (101.11)_2$ needs four digits, so it is not in the system. Here $x > 2y$.
+1. $x = 7$ and $y = 5/4$: $x - y = 23/4 = (101.11)_2$ needs five digits, so it is not in the system. Here $x > 2y$.
 2. $x = 7$ and $y = 5/2$: $2y = 5 < 7 \le 7.5 = 3y$, and $x - y = 9/2 = (100.1)_2$ needs four digits.
 3. The proof uses only that $x$ and $y$ are integer multiples of $\beta^{e - p + 1}$ and that $0 \le M_x - M_y \le M_y < \beta^{p}$. Both hold in any base. In base 10 with $p = 3$, take $x = 100$ and $y = 0.123$: $x - y = 99.877$ needs five digits.
 :::

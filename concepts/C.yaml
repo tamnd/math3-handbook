@@ -7,20 +7,25 @@
 - id: ieee-double
   term:
     en: double precision
+    vi: độ chính xác kép
   forms:
     en: [IEEE double precision, binary64]
+    vi: [độ chính xác kép IEEE, binary64]
   home: C1/01-floating-point/01-flp-numbers
   prerequisites: [floating-point-number]
 - id: unit-in-the-last-place
   term:
     en: unit in the last place
+    vi: đơn vị ở vị trí cuối
   forms:
     en: [ulp, units in the last place]
+    vi: [ulp]
   home: C1/01-floating-point/01-flp-numbers
   prerequisites: [floating-point-number]
 - id: subnormal-number
   term:
     en: subnormal number
+    vi: số dưới chuẩn
   forms:
     en: [subnormal numbers, subnormal]
   home: C1/01-floating-point/01-flp-numbers
@@ -28,30 +33,37 @@
 - id: unit-roundoff
   term:
     en: unit roundoff
+    vi: đơn vị làm tròn
   home: C1/01-floating-point/01-flp-numbers
   prerequisites: [floating-point-number, machine-epsilon]
 - id: standard-model-floating-point
   term:
     en: standard model of floating point arithmetic
+    vi: mô hình chuẩn của số học dấu phẩy động
   home: C1/01-floating-point/02-flp-rounding
   prerequisites: [unit-roundoff, round-off-error]
 - id: catastrophic-cancellation
   term:
     en: catastrophic cancellation
+    vi: triệt tiêu nghiêm trọng
   forms:
     en: [cancellation]
+    vi: [triệt tiêu, sự triệt tiêu]
   home: C1/01-floating-point/04-flp-cancellation
   prerequisites: [standard-model-floating-point]
 - id: compensated-summation
   term:
     en: compensated summation
+    vi: phép cộng có bù
   forms:
     en: [Kahan summation]
+    vi: [phép cộng Kahan, tổng có bù]
   home: C1/01-floating-point/03-flp-sums
   prerequisites: [standard-model-floating-point]
 - id: relative-condition-number
   term:
     en: relative condition number
+    vi: số điều kiện tương đối
   forms:
     en: [relative condition numbers]
   home: C1/01-floating-point/05-flp-conditioning
@@ -59,6 +71,7 @@
 - id: forward-error
   term:
     en: forward error
+    vi: sai số thuận
   forms:
     en: [forward errors]
   home: C1/01-floating-point/06-flp-stability
@@ -66,6 +79,7 @@
 - id: backward-error
   term:
     en: backward error
+    vi: sai số ngược
   forms:
     en: [backward errors]
   home: C1/01-floating-point/06-flp-stability
@@ -73,8 +87,10 @@
 - id: horner-method
   term:
     en: Horner's method
+    vi: lược đồ Horner
   forms:
     en: [Horner's rule, Horner scheme]
+    vi: [quy tắc Horner, phương pháp Horner]
   home: C1/01-floating-point/07-flp-horner
   prerequisites: [polynomial, backward-error]
 # Chapter 2 Solving one equation: bisection, Newton's method and fixed points
