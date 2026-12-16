@@ -2577,6 +2577,7 @@
     vi: số thứ tự (von Neumann)
   forms:
     en: [ordinals]
+    vi: [số thứ tự]
   home: F3/03-well-orders-ordinals/04-wo-ordinals
   prerequisites: [well-order, transitive, set]
   mathlib: ZFSet.IsOrdinal

@@ -1,0 +1,5 @@
+# The labels of figs/F3/f3-zfc-russell.py in Vietnamese.
+'fails the test': 'không qua phép thử'
+'(a)~assume $R \in R$': '(a)~giả sử $R \in R$'
+'passes the test': 'qua phép thử'
+'(b)~assume $R \notin R$': '(b)~giả sử $R \notin R$'
