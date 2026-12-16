@@ -3356,3 +3356,18 @@
     en: [elementary divisor of a module]
   home: A4/09-pid-modules/06-snf-elementary
   prerequisites: [module-invariant-factors, ring-chinese-remainder, abelian-elementary-divisors, elementary-divisors]
+# A4 Rings, Chapter 10: The canonical forms of A2 recovered.
+- id: operator-presentation
+  term:
+    en: presentation of an operator
+    vi: biểu diễn của một toán tử
+  forms:
+    en: [presentations of an operator]
+  home: A4/10-canonical-forms/02-canf-presentation
+  prerequisites: [module-presentation, module-of-operator]
+- id: similarity-invariants
+  term:
+    en: similarity invariants
+    vi: các bất biến đồng dạng
+  home: A4/10-canonical-forms/04-canf-similarity
+  prerequisites: [invariant-factors, similar-matrices]

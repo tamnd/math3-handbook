@@ -1,0 +1,5 @@
+title: The canonical forms of A2 recovered
+budget: 34
+concepts: [operator-presentation, similarity-invariants]
+figures: [a4-canf-opening, a4-canf-cyclic-vectors, a4-canf-presentation, a4-canf-companion-blocks, a4-canf-similar-pair, a4-canf-jordan-blocks, a4-canf-ranks, a4-canf-field-change, a4-canf-dictionary, a4-canf-gl2-classes]
+sources: [jordan1870, weierstrass1868, frobenius1879, noether1927, brechenmacher2007, dummitfoote2004, hoffmankunze1971, lang2002]
