@@ -1170,6 +1170,8 @@ symbols:
         meaning: the identity element of a group
       - scope: S24/05-focus-directrix
         meaning: the eccentricity of a conic, the ratio PF / d(P, l) of the distances to the focus and to the directrix
+      - scope: S24/07-polar-curves
+        meaning: the eccentricity of a conic, the ratio PF / d(P, l) of the distances to the focus and to the directrix
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
@@ -1815,6 +1817,8 @@ symbols:
         scope: D11
       - meaning: the distance from a point P to a line, measured along the perpendicular
         scope: S24/05-focus-directrix
+      - meaning: the distance from a point P to a line, measured along the perpendicular
+        scope: S24/07-polar-curves
       - meaning: the set with Ackermann code n, as d(n)
         scope: F3/01-paradoxes-axioms
       - meaning: the spherical distance arccos <x, y> of two points of the unit sphere
