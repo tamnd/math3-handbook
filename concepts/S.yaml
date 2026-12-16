@@ -7162,7 +7162,7 @@
 - id: divergent-infinite-series
   term:
     en: divergent series
-    vi: chuỗi phân kì
+    vi: chuỗi phân kỳ
   forms:
     en: [divergent series]
   home: S20/10-infinite-sums/03-inf-without-bound
