@@ -1,0 +1,9 @@
+title: Vành thương và các định lý đẳng cấu
+budget: 30
+concepts: [quotient-ring, prime-ideal, maximal-ideal, adjoined-root]
+figures: [a4-rquo-opening, a4-rquo-cosets-z, a4-rquo-first-iso, a4-rquo-complex, a4-rquo-gaussian-classes, a4-rquo-correspondence, a4-rquo-prime-chain, a4-rquo-spec-z, a4-rquo-f4-table, a4-rquo-f9-cycle]
+sources: [noether1927, kronecker1887, krull1929, zorn1935, steinitz1910, dummitfoote2004]
+source: content/A4-rings/02-quotient-rings/chapter.yaml
+source_hash: "8725067f"
+translator: agent
+reviewed_by: ""
