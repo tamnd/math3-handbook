@@ -48,6 +48,9 @@ Let $a_k \ge 0$, and let $f(s) = \sum_{k \ge 0} a_k s^k$ converge for $0 \le s <
 Each term $a_k s^k$ increases with $s$, so $f$ is increasing on $[0, 1)$, and its limit $L$ at 1 exists in $[0, \infty]$. Each term is at most $a_k$, so $f(s) \le \sum a_k$ and $L \le \sum a_k$. Fix $N$. Then $f(s) \ge \sum_{k \le N} a_k s^k$, and this finite sum tends to $\sum_{k \le N} a_k$ as $s \to 1$. So $L \ge \sum_{k \le N} a_k$ for each $N$, and $L \ge \sum a_k$.
 :::
 
+::: lean lem:gf-limit-at-one
+:::
+
 ::: proposition prop:gf-pgf-properties (Properties of a pgf)
 Let $X$ have values in $\{0, 1, 2, \ldots\}$, with $p_k = \mathbb{P}(X = k)$ and the pgf $G$.
 

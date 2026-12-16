@@ -1,7 +1,7 @@
 ---
 title: Tổng của các biến độc lập
 source: content/P1-probability/09-generating-functions-and-transforms/02-gf-sums.md
-source_hash: "b639e062"
+source_hash: "2b4049eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ với mọi $s$ mà cả hai hàm sinh xác suất hội tụ tuyệt đối, v�
 Đặt $p_k = \mathbb{P}(X = k)$ và $r_j = \mathbb{P}(Y = j)$. Biến cố $\{X + Y = n\}$ là hợp rời của các biến cố $\{X = k, Y = n - k\}$ với $k = 0, \ldots, n$. Theo tính độc lập (@def:independent-random-variables),
 $$ \mathbb{P}(X + Y = n) = \sum_{k=0}^{n} p_k \, r_{n-k} . $$
 Đây là hệ số của $s^n$ trong tích của các chuỗi $\sum p_k s^k$ và $\sum r_j s^j$. Ở nơi cả hai chuỗi hội tụ tuyệt đối, chuỗi tích của chúng hội tụ tuyệt đối đến tích của các tổng (@prop:ps-product). Vậy $G_X(s) G_Y(s) = \sum_n \mathbb{P}(X + Y = n) s^n = G_{X+Y}(s)$.
+:::
+
+::: lean thm:pgf-sum-independent
 :::
 
 Một chứng minh thứ hai chỉ dài một dòng. Các biến $s^X$ và $s^Y$ là hàm của các biến độc lập, nên chúng độc lập (@prop:jd-functions-independent). Với $|s| \le 1$ chúng bị chặn, và kỳ vọng của tích các biến độc lập là tích các kỳ vọng (@thm:expectation-product-independent). Vậy $\mathbb{E}[s^{X+Y}] = \mathbb{E}[s^X s^Y] = \mathbb{E}[s^X] \, \mathbb{E}[s^Y]$.

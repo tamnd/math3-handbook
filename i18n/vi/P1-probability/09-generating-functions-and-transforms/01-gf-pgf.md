@@ -1,7 +1,7 @@
 ---
 title: Hàm sinh xác suất
 source: content/P1-probability/09-generating-functions-and-transforms/01-gf-pgf.md
-source_hash: "7cdddfce"
+source_hash: "680ba1ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ Cho $a_k \ge 0$, và cho $f(s) = \sum_{k \ge 0} a_k s^k$ hội tụ với $0 \le
 
 ::: proof
 Mỗi số hạng $a_k s^k$ tăng theo $s$, nên $f$ tăng trên $[0, 1)$, và giới hạn $L$ của nó tại 1 tồn tại trong $[0, \infty]$. Mỗi số hạng không vượt quá $a_k$, nên $f(s) \le \sum a_k$ và $L \le \sum a_k$. Cố định $N$. Khi đó $f(s) \ge \sum_{k \le N} a_k s^k$, và tổng hữu hạn này dần tới $\sum_{k \le N} a_k$ khi $s \to 1$. Vậy $L \ge \sum_{k \le N} a_k$ với mọi $N$, và $L \ge \sum a_k$.
+:::
+
+::: lean lem:gf-limit-at-one
 :::
 
 ::: proposition prop:gf-pgf-properties (Các tính chất của một hàm sinh xác suất)

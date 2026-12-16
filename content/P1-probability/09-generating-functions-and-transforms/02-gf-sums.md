@@ -26,6 +26,9 @@ $$ \mathbb{P}(X + Y = n) = \sum_{k=0}^{n} p_k \, r_{n-k} . $$
 This is the coefficient of $s^n$ in the product of the series $\sum p_k s^k$ and $\sum r_j s^j$. Where both series converge absolutely, their product series converges absolutely to the product of the sums (@prop:ps-product). So $G_X(s) G_Y(s) = \sum_n \mathbb{P}(X + Y = n) s^n = G_{X+Y}(s)$.
 :::
 
+::: lean thm:pgf-sum-independent
+:::
+
 A second proof is one line. The variables $s^X$ and $s^Y$ are functions of independent variables, so they are independent (@prop:jd-functions-independent). For $|s| \le 1$ they are bounded, and the expectation of a product of independent variables is the product of the expectations (@thm:expectation-product-independent). So $\mathbb{E}[s^{X+Y}] = \mathbb{E}[s^X s^Y] = \mathbb{E}[s^X] \, \mathbb{E}[s^Y]$.
 
 The sum $X_1 + \cdots + X_{n-1}$ is a function of the first $n - 1$ variables, so it is independent of $X_n$ when $X_1, \ldots, X_n$ are independent (Chapter 7). By induction on $n$, the theorem extends to $n$ terms.

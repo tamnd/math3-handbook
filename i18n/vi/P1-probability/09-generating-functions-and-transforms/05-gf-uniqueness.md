@@ -1,7 +1,7 @@
 ---
 title: Hàm sinh mômen xác định phân phối
 source: content/P1-probability/09-generating-functions-and-transforms/05-gf-uniqueness.md
-source_hash: "4d03bd84"
+source_hash: "ec0c6f19"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một hàm sinh xác suất xác định phân phối của một số đếm, v
 
 ::: theorem thm:mgf-uniqueness (Tính duy nhất của hàm sinh mômen)
 Cho $h > 0$, và cho $X$ và $Y$ là các biến ngẫu nhiên với $M_X(t) = M_Y(t) < \infty$ với mọi $t$ trong $(-h, h)$. Khi đó $X$ và $Y$ có cùng phân phối: $F_X = F_Y$.
+:::
+
+::: lean thm:mgf-uniqueness
 :::
 
 Chứng minh cần giải tích phức hoặc biến đổi Fourier, và nó nằm ở Tập P3 Chương 6. Với các số đếm, nó suy ra từ @prop:gf-pgf-properties: đặt $s = e^t$, và các hàm sinh xác suất trùng nhau trên khoảng $(e^{-h}, e^h)$, khoảng này chứa $[e^{-h}, 1]$. Với các biến tổng quát, trong sách này ta dùng định lý mà không chứng minh, và ta đánh dấu mỗi lần dùng.

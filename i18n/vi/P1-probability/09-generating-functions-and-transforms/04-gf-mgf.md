@@ -1,7 +1,7 @@
 ---
 title: Hàm sinh mômen
 source: content/P1-probability/09-generating-functions-and-transforms/04-gf-mgf.md
-source_hash: "449d1235"
+source_hash: "e2956351"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Nếu $X \sim \mathcal{N}(\mu, \sigma^2)$ thì $M_X(t) = \exp\big( \mu t + \tfra
 Trước hết cho $Z \sim \mathcal{N}(0, 1)$. Hoàn thành bình phương: $tz - \frac12 z^2 = \frac12 t^2 - \frac12 (z - t)^2$. Vậy
 $$ M_Z(t) = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{\infty} e^{tz - z^2/2} \, dz = e^{t^2/2} \cdot \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{\infty} e^{-(z - t)^2/2} \, dz = e^{t^2/2} , $$
 vì tích phân cuối là tích phân của mật độ của $\mathcal{N}(t, 1)$ (@thm:normal-density-integrates). Theo @thm:normal-affine, $X$ có cùng phân phối với $\mu + \sigma Z$. Quy tắc cho phép tịnh tiến và co giãn cho $M_X(t) = e^{\mu t} M_Z(\sigma t) = e^{\mu t + \sigma^2 t^2 / 2}$.
+:::
+
+::: lean prop:mgf-normal
 :::
 
 @fig:gf-mgf-curves cho thấy hàm sinh mômen của cả hai loại. Ba phân phối với kỳ vọng 0 và phương sai 1 có các hàm sinh mômen tiếp xúc nhau tại $t = 0$ với cùng hệ số góc và cùng độ cong. Hàm sinh mômen của phân phối mũ và phân phối gamma chỉ hữu hạn ở bên trái $t = \lambda$.

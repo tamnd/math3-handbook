@@ -40,6 +40,9 @@ $$ M_Z(t) = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{\infty} e^{tz - z^2/2} \, dz =
 because the last integral is the integral of the density of $\mathcal{N}(t, 1)$ (@thm:normal-density-integrates). By @thm:normal-affine, $X$ has the same law as $\mu + \sigma Z$. The rule for a shift and scale gives $M_X(t) = e^{\mu t} M_Z(\sigma t) = e^{\mu t + \sigma^2 t^2 / 2}$.
 :::
 
+::: lean prop:mgf-normal
+:::
+
 @fig:gf-mgf-curves shows mgfs of both kinds. Three laws with the mean 0 and the variance 1 have mgfs that touch at $t = 0$ with the same slope and the same curvature. The exponential and gamma mgfs are finite only to the left of $t = \lambda$.
 
 ::: figure fig:gf-mgf-curves {fig=p1-mgf-curves width=1}

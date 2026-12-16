@@ -25,6 +25,9 @@ Let $G_n$ be the $n$-th iterate of $G$: $G_0(s) = s$ and $G_{n+1}(s) = G_n(G(s))
 The first claim is the induction above. Composition of functions is associative, so the iterate $G \circ G \circ \cdots \circ G$ with $n + 1$ factors is both $G_n \circ G$ and $G \circ G_n$. For the mean, @prop:gf-random-sum and Wald's identity (@thm:wald-identity) give $\mathbb{E}[Z_{n+1}] = \mathbb{E}[Z_n] \, \mu$, and $\mathbb{E}[Z_0] = 1$.
 :::
 
+::: lean prop:gf-generation-pgf
+:::
+
 ## The probability of extinction
 
 Once $Z_n = 0$, all later generations are empty. So the events $\{Z_n = 0\}$ increase with $n$, and their union is the event of extinction. By the continuity of probability (@thm:continuity-of-probability),

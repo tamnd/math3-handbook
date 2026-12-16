@@ -1,7 +1,7 @@
 ---
 title: Quá trình phân nhánh
 source: content/P1-probability/09-generating-functions-and-transforms/03-gf-branching.md
-source_hash: "85124cd8"
+source_hash: "437a5aad"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Cho $G_n$ là phép lặp thứ $n$ của $G$: $G_0(s) = s$ và $G_{n+1}(s) = G_
 
 ::: proof
 Khẳng định đầu tiên là phép quy nạp ở trên. Phép hợp thành các hàm có tính kết hợp, nên phép lặp $G \circ G \circ \cdots \circ G$ với $n + 1$ thừa số vừa là $G_n \circ G$ vừa là $G \circ G_n$. Với kỳ vọng, @prop:gf-random-sum và đẳng thức Wald (@thm:wald-identity) cho $\mathbb{E}[Z_{n+1}] = \mathbb{E}[Z_n] \, \mu$, và $\mathbb{E}[Z_0] = 1$.
+:::
+
+::: lean prop:gf-generation-pgf
 :::
 
 ## Xác suất tuyệt chủng

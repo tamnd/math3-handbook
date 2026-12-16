@@ -8,6 +8,9 @@ A pgf fixes the law of a count, because its coefficients are the probabilities (
 Let $h > 0$, and let $X$ and $Y$ be random variables with $M_X(t) = M_Y(t) < \infty$ for all $t$ in $(-h, h)$. Then $X$ and $Y$ have the same law: $F_X = F_Y$.
 :::
 
+::: lean thm:mgf-uniqueness
+:::
+
 The proof needs complex analysis or the Fourier transform, and it comes in P3 Chapter 6. For counts it follows from @prop:gf-pgf-properties: put $s = e^t$, and the pgfs agree on the interval $(e^{-h}, e^h)$, which contains $[e^{-h}, 1]$. For general variables we use the theorem without proof in this book, and we mark each use.
 
 The theorem turns @thm:mgf-sum-independent into a way to find the law of a sum. Compute the product of the mgfs, and recognise the result in a table.
