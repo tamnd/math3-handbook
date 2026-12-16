@@ -97,13 +97,16 @@
 - id: regula-falsi
   term:
     en: regula falsi
+    vi: phương pháp dây cung
   forms:
     en: [method of false position, false position]
+    vi: [regula falsi, phương pháp vị trí sai]
   home: C1/02-nonlinear-equations/01-nle-brackets
   prerequisites: [bisection-method]
 - id: superlinear-convergence
   term:
     en: superlinear convergence
+    vi: hội tụ siêu tuyến tính
   forms:
     en: [converges superlinearly, superlinearly convergent]
   home: C1/02-nonlinear-equations/02-nle-fixed-point
@@ -111,6 +114,7 @@
 - id: asymptotic-error-constant
   term:
     en: asymptotic error constant
+    vi: hằng số sai số tiệm cận
   forms:
     en: [asymptotic error constants]
   home: C1/02-nonlinear-equations/02-nle-fixed-point
@@ -118,33 +122,40 @@
 - id: aitken-extrapolation
   term:
     en: Aitken's Δ² process
+    vi: quá trình Δ² của Aitken
   forms:
     en: [Aitken extrapolation, Aitken's process]
+    vi: [ngoại suy Aitken, quá trình Aitken]
   home: C1/02-nonlinear-equations/02-nle-fixed-point
   prerequisites: [order-of-convergence]
 - id: steffensen-method
   term:
     en: Steffensen's method
+    vi: phương pháp Steffensen
   home: C1/02-nonlinear-equations/02-nle-fixed-point
   prerequisites: [aitken-extrapolation, contraction]
 - id: secant-method
   term:
     en: secant method
+    vi: phương pháp cát tuyến
   home: C1/02-nonlinear-equations/04-nle-secant
   prerequisites: [newton-method]
 - id: inverse-quadratic-interpolation
   term:
     en: inverse quadratic interpolation
+    vi: nội suy bậc hai ngược
   home: C1/02-nonlinear-equations/05-nle-brent
   prerequisites: [secant-method, interpolating-polynomial]
 - id: brent-method
   term:
     en: Brent's method
+    vi: phương pháp Brent
   home: C1/02-nonlinear-equations/05-nle-brent
   prerequisites: [inverse-quadratic-interpolation, bisection-method]
 - id: newton-method-systems
   term:
     en: Newton's method for systems
+    vi: phương pháp Newton cho hệ
   home: C1/02-nonlinear-equations/07-nle-systems
   prerequisites: [newton-method, jacobian-matrix]
 # Chapter 3 Polynomial interpolation and the Runge phenomenon

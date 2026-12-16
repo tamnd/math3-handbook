@@ -1,0 +1,8 @@
+# The labels of figs/C1/c1-nle-orders.py in Vietnamese.
+'$\text{evaluations}$': '$\text{số lần tính}$'
+'$\text{bisection}$': '$\text{chia đôi}$'
+'$\text{regula falsi}$': '$\text{dây cung}$'
+'$\text{Illinois}$': '$\text{Illinois}$'
+'$\text{secant}$': '$\text{cát tuyến}$'
+'$\text{Newton}$': '$\text{Newton}$'
+'$\text{Brent}$': '$\text{Brent}$'
