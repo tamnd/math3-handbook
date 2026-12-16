@@ -1,0 +1,9 @@
+title: Số học số thứ tự và dạng chuẩn Cantor
+budget: 30
+concepts: [ordinal-addition, ordinal-multiplication, ordinal-exponentiation, cantor-normal-form, epsilon-number]
+figures: [f3-oar-opening, f3-oar-one-plus-omega, f3-oar-omega-times-two, f3-oar-not-right-distributive, f3-oar-finite-support, f3-oar-cnf-tree, f3-oar-epsilon-tower, f3-oar-goodstein-growth, f3-oar-hereditary-base]
+sources: [cantor1883, cantor1895, cantor1897, goodstein1944, kirby1982, gentzen1936, rathjen2015, oeisa056193, jech2003, kunen2011, enderton1977]
+source: content/F3-set-theory/05-ordinal-arithmetic/chapter.yaml
+source_hash: "81d4eb3c"
+translator: agent
+reviewed_by: ""
