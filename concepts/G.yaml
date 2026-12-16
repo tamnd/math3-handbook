@@ -615,3 +615,113 @@
   home: G1/05-compact-spaces/06-tcpt-proper
   prerequisites: [top-compact-space, top-continuous-map]
   mathlib: IsProperMap
+# G2 Classical Geometry, Chapter 1: Axioms from Euclid to Hilbert.
+- id: playfair-axiom
+  term:
+    en: Playfair's axiom
+    vi: tiên đề Playfair
+  forms:
+    en: [Playfair axiom, axiom of Playfair]
+    vi: []
+  home: G2/01-hilbert-axioms/01-hax-euclid
+  prerequisites: [axiom]
+- id: incidence-geometry
+  term:
+    en: incidence geometry
+    vi: hình học liên thuộc
+  forms:
+    en: [incidence geometries, axioms of incidence, incidence axioms]
+    vi: []
+  home: G2/01-hilbert-axioms/02-hax-incidence
+  prerequisites: [axiom, set]
+- id: model-of-axioms
+  term:
+    en: model of an axiom system
+    vi: mô hình của một hệ tiên đề
+  forms:
+    en: [models of an axiom system]
+    vi: []
+  home: G2/01-hilbert-axioms/02-hax-incidence
+  prerequisites: [axiom, incidence-geometry]
+- id: betweenness-axioms
+  term:
+    en: axioms of order
+    vi: các tiên đề thứ tự
+  forms:
+    en: [order axioms, betweenness axioms, axiom of order]
+    vi: []
+  home: G2/01-hilbert-axioms/03-hax-betweenness
+  prerequisites: [incidence-geometry]
+  mathlib: Wbtw
+- id: pasch-axiom
+  term:
+    en: Pasch's axiom
+    vi: tiên đề Pasch
+  forms:
+    en: [Pasch axiom, axiom of Pasch]
+    vi: []
+  home: G2/01-hilbert-axioms/03-hax-betweenness
+  prerequisites: [betweenness-axioms]
+- id: plane-separation
+  term:
+    en: side of a line
+    vi: phía của một đường thẳng
+  forms:
+    en: [sides of a line, sides of the line, side of the line]
+    vi: []
+  home: G2/01-hilbert-axioms/03-hax-betweenness
+  prerequisites: [pasch-axiom]
+- id: crossbar-theorem
+  term:
+    en: crossbar theorem
+    vi: định lý thanh ngang
+  forms:
+    en: []
+    vi: []
+  home: G2/01-hilbert-axioms/03-hax-betweenness
+  prerequisites: [plane-separation]
+- id: hilbert-plane
+  term:
+    en: Hilbert plane
+    vi: mặt phẳng Hilbert
+  forms:
+    en: [Hilbert planes]
+    vi: []
+  home: G2/01-hilbert-axioms/04-hax-congruence
+  prerequisites: [incidence-geometry, betweenness-axioms, pasch-axiom]
+- id: neutral-geometry
+  term:
+    en: neutral geometry
+    vi: hình học trung tính
+  forms:
+    en: []
+    vi: []
+  home: G2/01-hilbert-axioms/05-hax-neutral
+  prerequisites: [hilbert-plane, playfair-axiom]
+- id: archimedes-axiom
+  term:
+    en: axiom of Archimedes
+    vi: tiên đề Archimedes
+  forms:
+    en: [Archimedes' axiom, Archimedean axiom]
+    vi: []
+  home: G2/01-hilbert-axioms/05-hax-neutral
+  prerequisites: [hilbert-plane]
+- id: saccheri-quadrilateral
+  term:
+    en: Saccheri quadrilateral
+    vi: tứ giác Saccheri
+  forms:
+    en: [Saccheri quadrilaterals]
+    vi: []
+  home: G2/01-hilbert-axioms/05-hax-neutral
+  prerequisites: [hilbert-plane]
+- id: finite-affine-plane
+  term:
+    en: finite affine plane
+    vi: mặt phẳng afin hữu hạn
+  forms:
+    en: [finite affine planes]
+    vi: []
+  home: G2/01-hilbert-axioms/07-hax-finite-models
+  prerequisites: [incidence-geometry, playfair-axiom, field, prime-field]

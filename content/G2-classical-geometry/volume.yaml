@@ -7,7 +7,7 @@ budget: 350
 prerequisites: [A2, A3, G24]
 lean_lib: G2
 chapters:
-  - 01-axioms
+  - 01-hilbert-axioms
   - 02-plane-isometries
   - 03-space-isometries
   - 04-wallpaper-groups

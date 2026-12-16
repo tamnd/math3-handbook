@@ -1,0 +1,9 @@
+key: pasch1882
+type: book
+authors: [Moritz Pasch]
+title: Vorlesungen über neuere Geometrie
+publisher: Teubner
+address: Leipzig
+year: 1882
+open: false
+note: The first book that builds geometry from axioms that say nothing about pictures. It states the axioms of order, among them the axiom on a line that enters a triangle, which now carries Pasch's name.

@@ -354,6 +354,8 @@ symbols:
         scope: S12
       - meaning: two topological spaces are homeomorphic
         scope: G1
+      - meaning: two segments, angles or triangles are congruent
+        scope: G2
   - latex: 'p_{.}(.)'
     meaning: the characteristic polynomial \det(\lambda I - A) of a square matrix A
     concept: characteristic-polynomial
@@ -3324,3 +3326,6 @@ symbols:
     meaning: the ideal bootstrap standard error, the standard deviation of the bootstrap distribution
     concept: bootstrap-standard-error
     volume: P2
+  - latex: 'd_T(P, Q)'
+    meaning: the taxicab distance |p_1 - q_1| + |p_2 - q_2| of two points of the plane
+    volume: G2

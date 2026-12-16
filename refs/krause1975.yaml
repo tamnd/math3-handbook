@@ -1,0 +1,8 @@
+key: krause1975
+type: book
+authors: [Eugene F. Krause]
+title: "Taxicab Geometry: An Adventure in Non-Euclidean Geometry"
+publisher: Addison-Wesley
+year: 1975
+open: false
+note: A short book for students on the plane with the distance |x1 - x2| + |y1 - y2|. It compares this plane with the plane of Euclid, and shows that the congruence test SAS fails in it. Dover reprinted it in 1986.

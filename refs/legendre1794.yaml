@@ -1,0 +1,9 @@
+key: legendre1794
+type: book
+authors: [Adrien-Marie Legendre]
+title: Éléments de géométrie
+publisher: Firmin Didot
+address: Paris
+year: 1794
+open: false
+note: A school text that replaced Euclid in much of Europe. Legendre gave in it and in its later editions several attempted proofs of the parallel postulate, and among them the proof that the angle sum of a triangle is at most two right angles.

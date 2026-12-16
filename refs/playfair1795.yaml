@@ -1,0 +1,9 @@
+key: playfair1795
+type: book
+authors: [John Playfair]
+title: Elements of Geometry
+publisher: Bell & Bradfute
+address: Edinburgh
+year: 1795
+open: false
+note: An edition of the first six books of Euclid for students. It replaces the fifth postulate by the statement that two lines that meet cannot both be parallel to one line, which is now called Playfair's axiom.
