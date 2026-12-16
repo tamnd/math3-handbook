@@ -1,0 +1,23 @@
+---
+title: Notes
+---
+
+## History
+
+Cauchy found the integral formula while he lived in Turin. In a memoir presented to the Academy of Turin in 1831, he wrote the value of a function inside a circle as an integral over the circle [@cauchy1831]. He expanded the kernel $1/(\zeta - z)$ in a geometric series as in @thm:cif-analytic, and so obtained the power series of the function. He used the bound of the integral to bound the coefficients, as in @thm:cif-estimates. He called the method the calculus of limits, and he applied it to the series of celestial mechanics, where the question was whether a series of perturbations converges.
+
+The theorem that bounded entire functions are constant carries the name of Liouville, who used it in 1847 in his lectures on doubly periodic functions. Notes of these lectures were published by Borchardt only in 1880 [@borchardt1880]. Cauchy had already published the general statement in 1844, so the name is a matter of custom. Most books on complex analysis prove the fundamental theorem of algebra with @thm:cif-liouville, as in @sec:cif-liouville.
+
+Giacinto Morera proved the converse of Cauchy's theorem in 1886, in a short note on a fundamental theorem of the theory of functions [@morera1886]. Weierstrass showed in 1880 that the limit of a series of analytic functions that converges uniformly on each compact set is analytic, with the series of derivatives converging to the derivative [@weierstrass1880]. In the same paper he gave a series whose sum is one analytic function on one region and a different one on another, which showed that a formula need not define a single analytic function.
+
+The proof of @thm:cif-general-formula in @sec:cif-general is due to John Dixon [@dixon1971]. Earlier proofs of Cauchy's theorem for cycles used grids of squares or the topology of the region, and Dixon's proof uses only the formula on a disc and Liouville's theorem. The use of the trapezoid rule on a circle to compute derivatives goes back at least to Lyness and Moler [@lynessmoler1967], who studied the aliasing error. Trefethen and Weideman survey the fast convergence of the trapezoid rule for periodic and analytic integrands, with Cauchy integrals as a main example [@trefethen2014].
+
+## Where it goes
+
+Chapter 5 expands the two integrals of @eq:cif-annulus into a Laurent series and classifies isolated singular points. Chapter 6 turns the general formula into the residue theorem. Chapter 7 counts zeros with the argument principle and uses @thm:cif-weierstrass to prove Hurwitz's theorem. Chapter 8 starts from @prop:cif-mean-value and from the Poisson formula of @exr:cif-poisson. Chapter 9 proves Schwarz's lemma with the maximum modulus principle. Chapter 10 uses Cauchy's estimates to prove Montel's theorem on normal families, the main step towards the Riemann mapping theorem. Chapter 11 grows the estimates into the theory of entire functions of finite order, and Chapter 12 uses @thm:cif-weierstrass and @thm:cif-identity to define the gamma and zeta functions and to continue them. The discrete formula of @sec:cif-computing is the basis of many programs that compute derivatives, zeros and contour integrals of analytic functions.
+
+## Other books
+
+[@ahlfors1979, Chapter 4] proves Cauchy's theorem for cycles with the condition on the index, and derives the integral formula, the Taylor series and the local properties of analytic functions. [@steinshakarchi2003, Chapter 2] reaches the integral formula, Liouville's theorem, Morera's theorem and the identity theorem in a few pages, with the theorem on discs and toy contours. [@trefethen2014] gives many numerical examples of the trapezoid rule on circles.
+
+In Mathlib [@mathlib2026], Cauchy's formula on a disc is `DiffContOnCl.two_pi_i_inv_smul_circleIntegral_sub_inv_smul`, and the power series on a ball is `DifferentiableOn.hasFPowerSeriesOnBall`, with the Cauchy power series of `hasSum_two_pi_I_cauchyPowerSeries_integral`. The estimate for the derivative is `Complex.norm_deriv_le_of_forall_mem_sphere_norm_le`. Liouville's theorem is `Differentiable.apply_eq_apply_of_bounded`, its polynomial form is `Differentiable.exists_eq_polynomial_eval_of_isBigO_pow`, and the fundamental theorem of algebra is `Complex.exists_root`. Morera's theorem is in `Complex.isConservativeOn_and_continuousOn_iff_isDifferentiableOn`, and the theorem of Weierstrass is `TendstoLocallyUniformlyOn.differentiableOn` with `TendstoLocallyUniformlyOn.deriv`. The order of a zero is `analyticOrderAt`, and the identity theorem is `AnalyticOnNhd.eqOn_of_preconnected_of_frequently_eq`. The maximum modulus principle is `Complex.eqOn_of_isPreconnected_of_isMaxOn_norm` and `Complex.norm_le_of_forall_mem_frontier_norm_le`.

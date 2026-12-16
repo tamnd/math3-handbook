@@ -1,0 +1,12 @@
+key: lynessmoler1967
+type: article
+authors: [J. N. Lyness, C. B. Moler]
+title: Numerical differentiation of analytic functions
+journal: SIAM Journal on Numerical Analysis
+volume: 4
+number: 2
+year: 1967
+pages: 202-210
+doi: 10.1137/0704019
+open: false
+note: Derivatives of an analytic function from its values on a circle by the trapezoid rule, with the error analysis and the choice of the radius.

@@ -1,0 +1,12 @@
+---
+title: Summary
+---
+
+- If $\bar D(a, r)$ lies in the open set where $f$ is holomorphic, then $f(z) = \frac{1}{2\pi i} \oint_{C(a, r)} \frac{f(\zeta)}{\zeta - z} \, d\zeta$ for $|z - a| < r$ (@thm:cif-integral-formula). At the centre this says that $f(a)$ is the mean of $f$ on the circle (@prop:cif-mean-value).
+- A holomorphic function is analytic: its Taylor series at $a$ converges to it on the largest disc about $a$ in its domain, with coefficients given by integrals (@thm:cif-analytic). It has derivatives of all orders, given by @eq:cif-derivatives (@cor:cif-smooth, @thm:cif-derivative-formula).
+- Cauchy's estimates bound $|f^{(n)}(a)|$ by $n! M_r/r^n$ (@thm:cif-estimates). They give Liouville's theorem, that bounded entire functions are constant (@thm:cif-liouville), its polynomial form (@prop:cif-polynomial-growth) and the fundamental theorem of algebra (@thm:cif-fta).
+- A continuous function whose integral over each triangle is $0$ is holomorphic (@thm:cif-morera). A locally uniform limit of holomorphic functions is holomorphic, and the derivatives converge too (@def:cif-locally-uniform, @thm:cif-weierstrass, @cor:cif-series). Integrals with a holomorphic parameter are holomorphic (@prop:cif-integral-holomorphic).
+- Each zero of a holomorphic function that is not $0$ near it has a finite order, and $f(z) = (z - a)^m g(z)$ with $g(a) \ne 0$ (@def:cif-order-of-zero, @prop:cif-factor). Zeros are isolated, and two holomorphic functions on a region that agree on a set with a limit point in the region are equal (@prop:cif-zeros-isolated, @thm:cif-identity).
+- On a region, $|f|$ has no local maximum unless $f$ is constant, so on a compact closure the maximum lies on the boundary (@thm:cif-maximum-modulus, @cor:cif-maximum-boundary). Without zeros, the same holds for the minimum (@cor:cif-minimum-modulus).
+- If the cycle $\Gamma$ winds around no point outside $U$, then $n(\Gamma, z) f(z) = \frac{1}{2\pi i} \oint_\Gamma \frac{f(\zeta)}{\zeta - z} \, d\zeta$ and $\oint_\Gamma f = 0$. Dixon's proof uses the continuity of the difference quotient and Liouville's theorem (@lem:cif-difference-quotient, @thm:cif-general-formula).
+- The trapezoid rule with $N$ points on a circle gives the Taylor coefficients as a discrete Fourier sum (@alg:cif-coefficients). Its error is the aliasing sum of @eq:cif-aliasing, which falls like $(r/\rho)^N$ (@prop:cif-trapezoid-error), plus a rounding error of about $\varepsilon \max |f|/r^n$ (@eq:cif-rounding).

@@ -3601,7 +3601,7 @@
   mathlib: Differentiable.apply_eq_apply_of_bounded
 - id: fta-liouville
   term:
-    en: fundamental theorem of algebra by Liouville's theorem
+    en: Liouville's proof of the fundamental theorem
     vi: định lý cơ bản của đại số qua định lý Liouville
   home: N5/04-integral-formula/03-cif-liouville
   prerequisites: [liouville-theorem, polynomial]

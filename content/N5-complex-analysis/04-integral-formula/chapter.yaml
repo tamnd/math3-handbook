@@ -1,0 +1,5 @@
+title: Cauchy's integral formula and its consequences
+budget: 30
+concepts: [cauchy-integral-formula, cauchy-estimates, liouville-theorem, fta-liouville, morera-theorem, locally-uniform-convergence, order-of-zero, identity-theorem, maximum-modulus-principle]
+figures: [n5-cif-opening, n5-cif-mean-value, n5-cif-taylor-disc, n5-cif-liouville, n5-cif-weierstrass, n5-cif-zeros, n5-cif-maximum, n5-cif-cycle, n5-cif-trapezoid-error]
+sources: [cauchy1831, borchardt1880, morera1886, weierstrass1880, dixon1971, lynessmoler1967, trefethen2014, ahlfors1979, steinshakarchi2003, mathlib2026]
