@@ -1,0 +1,6 @@
+# The labels of figs/D12/d12-srt-opening.py in Vietnamese.
+'$\text{insertion sort}$': '$\text{sắp xếp chèn}$'
+'$\text{heapsort}$': '$\text{sắp xếp vun đống}$'
+'$\text{quicksort}$': '$\text{sắp xếp nhanh}$'
+'$\text{merge sort}$': '$\text{sắp xếp trộn}$'
+'$\text{comparisons}$': '$\text{số phép so sánh}$'
