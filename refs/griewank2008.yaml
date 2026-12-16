@@ -1,0 +1,11 @@
+key: griewank2008
+type: book
+authors: [Andreas Griewank, Andrea Walther]
+title: "Evaluating Derivatives: Principles and Techniques of Algorithmic Differentiation"
+edition: 2
+publisher: Society for Industrial and Applied Mathematics
+year: 2008
+isbn: 978-0-89871-659-7
+doi: 10.1137/1.9780898717761
+open: false
+note: Automatic differentiation in the forward and the reverse mode; Chapter 13 computes Taylor coefficients of the solution of a differential equation.

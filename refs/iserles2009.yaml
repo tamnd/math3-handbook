@@ -1,0 +1,11 @@
+key: iserles2009
+type: book
+authors: [Arieh Iserles]
+title: A First Course in the Numerical Analysis of Differential Equations
+edition: 2
+publisher: Cambridge University Press
+year: 2009
+isbn: 978-0-521-73490-5
+doi: 10.1017/CBO9780511995569
+open: false
+note: A short course on methods for ordinary and partial differential equations; Chapters 1 to 4 treat Euler, multistep and Runge-Kutta methods and stiffness.

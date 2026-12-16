@@ -1718,6 +1718,8 @@ symbols:
         meaning: the area under the standard normal curve to the left of z
       - scope: D12
         meaning: the potential of a data structure D, a number that is at least 0 and is 0 for the start state
+      - scope: C1/10-one-step-methods
+        meaning: the increment function of a one-step method, as Phi(t, y; h)
   - latex: '\operatorname{Gamma}(.)'
     meaning: the gamma distribution with the shape alpha and the rate lambda
     concept: gamma-distribution
@@ -1852,6 +1854,8 @@ symbols:
     local:
       - scope: C1/08-iterative-methods
         meaning: the mesh width 1/(m + 1) of the model problem on the unit square
+      - scope: C1/10-one-step-methods
+        meaning: the step size of a one-step method
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -3597,6 +3601,9 @@ symbols:
     meaning: the translation of the plane by the vector v, as \tau_{\mathbf{v}}
     concept: translation
     volume: G2
+    local:
+      - scope: C1/10-one-step-methods
+        meaning: the local truncation error of a one-step method at step n
   - latex: '\rho_{.}'
     meaning: the rotation of the plane about the point P by the angle \theta, as \rho_{P, \theta}
     concept: rotation-about-a-point

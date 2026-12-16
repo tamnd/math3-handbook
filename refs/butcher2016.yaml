@@ -1,0 +1,11 @@
+key: butcher2016
+type: book
+authors: [John C. Butcher]
+title: Numerical Methods for Ordinary Differential Equations
+edition: 3
+publisher: Wiley
+year: 2016
+isbn: 978-1-119-12150-3
+doi: 10.1002/9781119121534
+open: false
+note: Chapter 3 treats Runge-Kutta methods, with the order conditions from rooted trees and the barriers on the order of explicit methods.
