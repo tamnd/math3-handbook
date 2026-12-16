@@ -476,6 +476,8 @@ symbols:
     local:
       - scope: S22
         meaning: the standard deviation of the x-values, or of the y-values, of a list of pairs
+      - scope: G2/07-spherical-geometry
+        meaning: the reflection of the unit sphere in the great circle C
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -1789,6 +1791,8 @@ symbols:
         scope: D11
       - meaning: the set with Ackermann code n, as d(n)
         scope: F3/01-paradoxes-axioms
+      - meaning: the spherical distance arccos <x, y> of two points of the unit sphere
+        scope: G2/07-spherical-geometry
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -3452,3 +3456,8 @@ symbols:
     meaning: the two-sample Kolmogorov-Smirnov statistic, the largest distance between two empirical distribution functions
     concept: kolmogorov-smirnov-test
     volume: P2
+  # G2 Classical Geometry, Chapter 7
+  - latex: 'S^2'
+    meaning: the unit sphere of R^3, the vectors of length 1
+    concept: sphere
+    volume: G2

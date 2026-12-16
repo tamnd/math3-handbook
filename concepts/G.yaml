@@ -852,6 +852,120 @@
   home: G2/05-affine-geometry/06-afg-convexity
   prerequisites: [affine-combination]
   mathlib: convexHull
+# G2 Classical Geometry, Chapter 7: Spherical geometry.
+# angle-excess is the spherical excess of a triangle; G3 plans angle-defect for a mesh.
+- id: great-circle
+  term:
+    en: great circle
+    vi: đường tròn lớn
+  forms:
+    en: [great circles]
+    vi: []
+  home: G2/07-spherical-geometry/01-sph-great-circles
+  prerequisites: [inner-product]
+- id: spherical-distance
+  term:
+    en: spherical distance
+    vi: khoảng cách cầu
+  forms:
+    en: [great circle distance, distance on the sphere]
+    vi: []
+  home: G2/07-spherical-geometry/01-sph-great-circles
+  prerequisites: [great-circle, inner-product]
+  mathlib: InnerProductGeometry.angle
+- id: antipodal-point
+  term:
+    en: antipodal points
+    vi: điểm xuyên tâm đối
+  forms:
+    en: [antipodal point, antipode, antipodes]
+    vi: []
+  home: G2/07-spherical-geometry/01-sph-great-circles
+  prerequisites: [great-circle]
+- id: spherical-isometry
+  term:
+    en: isometry of the sphere
+    vi: phép đẳng cự của mặt cầu
+  forms:
+    en: [isometries of the sphere, spherical isometry, spherical isometries]
+    vi: []
+  home: G2/07-spherical-geometry/02-sph-isometries
+  prerequisites: [spherical-distance, orthogonal-matrix]
+  mathlib: Matrix.orthogonalGroup
+- id: spherical-reflection
+  term:
+    en: reflection in a great circle
+    vi: phép đối xứng qua một đường tròn lớn
+  forms:
+    en: [reflections in great circles, spherical reflection]
+    vi: []
+  home: G2/07-spherical-geometry/02-sph-isometries
+  prerequisites: [spherical-isometry, householder-reflection]
+  mathlib: reflection
+- id: spherical-triangle
+  term:
+    en: spherical triangle
+    vi: tam giác cầu
+  forms:
+    en: [spherical triangles]
+    vi: []
+  home: G2/07-spherical-geometry/03-sph-trigonometry
+  prerequisites: [great-circle, spherical-distance]
+- id: polar-triangle
+  term:
+    en: polar triangle
+    vi: tam giác cực
+  forms:
+    en: [polar triangles]
+    vi: []
+  home: G2/07-spherical-geometry/03-sph-trigonometry
+  prerequisites: [spherical-triangle, cross-product]
+- id: lune
+  term:
+    en: lune
+    vi: múi cầu
+  forms:
+    en: [lunes]
+    vi: []
+  home: G2/07-spherical-geometry/04-sph-area
+  prerequisites: [great-circle, antipodal-point]
+- id: angle-excess
+  term:
+    en: spherical excess
+    vi: số dư cầu
+  forms:
+    en: [angle excess, excess of a triangle]
+    vi: []
+  home: G2/07-spherical-geometry/04-sph-area
+  prerequisites: [spherical-triangle]
+- id: girard-theorem
+  term:
+    en: Girard's theorem
+    vi: định lý Girard
+  forms:
+    en: [Girard theorem, theorem of Girard]
+    vi: []
+  home: G2/07-spherical-geometry/04-sph-area
+  prerequisites: [lune, angle-excess]
+- id: stereographic-projection-sphere
+  term:
+    en: stereographic projection
+    vi: phép chiếu nổi
+  forms:
+    en: [stereographic projections]
+    vi: []
+  home: G2/07-spherical-geometry/05-sph-stereographic
+  prerequisites: [great-circle]
+  mathlib: stereographic
+- id: elliptic-plane
+  term:
+    en: elliptic plane
+    vi: mặt phẳng eliptic
+  forms:
+    en: [elliptic geometry]
+    vi: []
+  home: G2/07-spherical-geometry/06-sph-elliptic
+  prerequisites: [antipodal-point, playfair-axiom]
 - id: signed-curvature
   term:
     en: signed curvature
