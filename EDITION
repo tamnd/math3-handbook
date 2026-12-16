@@ -10,5 +10,5 @@ lean_toolchain: leanprover/lean4:v4.36.0
 
 # The tooling. mhb warns when its version differs from agent_version.
 agent_repo: tamnd/math3-agent
-agent_version: v0.2.27           # a release tag of math3-agent
+agent_version: v0.2.28           # a release tag of math3-agent
 python: "3.14"                   # the Python of the figure environment, from math3-agent
