@@ -1,0 +1,5 @@
+title: Integral domains and fields of fractions
+budget: 28
+concepts: [integral-domain, quadratic-integer-ring, ring-norm, frobenius-map, field-of-fractions, multiplicative-set, ring-of-fractions]
+figures: [a4-idom-opening, a4-idom-cancellation, a4-idom-units-sqrt2, a4-idom-norms, a4-idom-characteristic, a4-idom-frobenius, a4-idom-pairs, a4-idom-universal, a4-idom-tower, a4-idom-localization]
+sources: [gauss1801, lenstra2002, steinitz1910, kleiner1998, dummitfoote2004]

@@ -2978,3 +2978,67 @@
   home: A4/02-quotient-rings/06-rquo-adjoin
   prerequisites: [quotient-ring, irreducible-polynomial]
   mathlib: AdjoinRoot.root
+# A4 Rings, Chapter 3: Integral domains and fields of fractions.
+- id: integral-domain
+  term:
+    en: integral domain
+    vi: miền nguyên
+  forms:
+    en: [integral domains]
+  home: A4/03-domains-fractions/01-idom-domains
+  prerequisites: [commutative-ring, zero-divisor]
+  mathlib: IsDomain
+- id: quadratic-integer-ring
+  term:
+    en: quadratic integer ring
+    vi: vành số nguyên bậc hai
+  forms:
+    en: [quadratic integer rings]
+  home: A4/03-domains-fractions/02-idom-quadratic
+  prerequisites: [integral-domain, subring]
+  mathlib: Zsqrtd
+- id: ring-norm
+  term:
+    en: norm
+    vi: chuẩn
+  forms:
+    en: [norms]
+  home: A4/03-domains-fractions/02-idom-quadratic
+  prerequisites: [quadratic-integer-ring]
+  mathlib: Zsqrtd.norm
+- id: frobenius-map
+  term:
+    en: Frobenius map
+    vi: ánh xạ Frobenius
+  forms:
+    en: [Frobenius maps]
+  home: A4/03-domains-fractions/04-idom-frobenius
+  prerequisites: [characteristic, ring-homomorphism, binomial-coefficient]
+  mathlib: frobenius
+- id: field-of-fractions
+  term:
+    en: field of fractions
+    vi: trường các thương
+  forms:
+    en: [fields of fractions]
+  home: A4/03-domains-fractions/05-idom-fractions
+  prerequisites: [integral-domain, equivalence-class, field]
+  mathlib: FractionRing
+- id: multiplicative-set
+  term:
+    en: multiplicative set
+    vi: tập nhân
+  forms:
+    en: [multiplicative sets]
+  home: A4/03-domains-fractions/07-idom-localization
+  prerequisites: [commutative-ring]
+  mathlib: Submonoid
+- id: ring-of-fractions
+  term:
+    en: ring of fractions
+    vi: vành các thương
+  forms:
+    en: [rings of fractions]
+  home: A4/03-domains-fractions/07-idom-localization
+  prerequisites: [multiplicative-set, field-of-fractions, subring]
+  mathlib: Localization

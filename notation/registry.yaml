@@ -250,6 +250,8 @@ symbols:
         scope: T1/06-sums-of-squares
       - meaning: the norm x^2 - d y^2 of x + y sqrt(d)
         scope: T1/08-pell
+      - meaning: the norm a^2 - d b^2 of a + b sqrt(d)
+        scope: A4/03-domains-fractions
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -2842,6 +2844,23 @@ symbols:
   - latex: 'a + I'
     meaning: the class of a in R/I, the coset of the ideal I that contains a
     concept: quotient-ring
+    volume: A4
+  # A4 Rings, Chapter 3
+  - latex: '\operatorname{Fr}'
+    meaning: the Frobenius map a ↦ a^p of a ring of characteristic p
+    concept: frobenius-map
+    volume: A4
+  - latex: '\operatorname{Frac} .'
+    meaning: the field of fractions of an integral domain R
+    concept: field-of-fractions
+    volume: A4
+  - latex: 'S^{-1}R'
+    meaning: the ring of fractions of R with denominators in S
+    concept: ring-of-fractions
+    volume: A4
+  - latex: '\mathbb{Z}_{(.)}'
+    meaning: the ring of the fractions a/b with b prime to p
+    concept: ring-of-fractions
     volume: A4
   # F3 Set Theory, Chapter 4
   - latex: '\operatorname{pred}_{.}(.)'
