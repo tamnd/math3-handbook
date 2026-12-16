@@ -3154,3 +3154,34 @@
   home: A4/05-polynomial-rings/05-pring-gauss-lemma
   prerequisites: [primitive-polynomial, prime-ideal]
   mathlib: Polynomial.IsPrimitive.mul
+# A4 Rings, Chapter 6: Irreducibility tests for polynomials.
+- id: reduction-mod-p
+  term:
+    en: reduction modulo p
+    vi: rút gọn modulo p
+  forms:
+    en: [reduction modulo $p$, reductions modulo p]
+    vi: [rút gọn modulo $p$]
+  home: A4/06-irreducibility/02-irrt-mod-p
+  prerequisites: [polynomial-ring, ring-homomorphism, irreducible-polynomial]
+  mathlib: Polynomial.map
+- id: eisenstein-criterion
+  term:
+    en: Eisenstein's criterion
+    vi: tiêu chuẩn Eisenstein
+  forms:
+    en: [Eisenstein criterion, Eisenstein polynomial, Eisenstein polynomials]
+    vi: [đa thức Eisenstein]
+  home: A4/06-irreducibility/03-irrt-eisenstein
+  prerequisites: [reduction-mod-p, gauss-lemma, prime]
+  mathlib: Polynomial.IsEisensteinAt
+- id: irreducible-count
+  term:
+    en: number of irreducible polynomials
+    vi: số đa thức bất khả quy
+  forms:
+    en: [Gauss's formula, numbers of irreducible polynomials]
+    vi: [công thức Gauss]
+  home: A4/06-irreducibility/04-irrt-finite-fields
+  prerequisites: [irreducible-polynomial, frobenius-map, prime-field]
+  mathlib: GaloisField

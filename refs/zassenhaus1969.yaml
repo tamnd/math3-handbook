@@ -1,0 +1,12 @@
+key: zassenhaus1969
+type: article
+authors: [Hans Zassenhaus]
+title: On Hensel factorization, I
+journal: Journal of Number Theory
+volume: 1
+number: 3
+year: 1969
+pages: 291-311
+doi: 10.1016/0022-314X(69)90047-X
+open: false
+note: Factors a polynomial with integer coefficients by factoring it modulo a prime, lifting the factors to a high power of the prime with Hensel's lemma, and testing products of the lifted factors for true divisors.

@@ -1,0 +1,12 @@
+key: berlekamp1967
+type: article
+authors: [Elwyn R. Berlekamp]
+title: Factoring Polynomials Over Finite Fields
+journal: Bell System Technical Journal
+volume: 46
+number: 8
+year: 1967
+pages: 1853-1859
+doi: 10.1002/j.1538-7305.1967.tb03174.x
+open: false
+note: Factors a polynomial over a finite field by linear algebra. The polynomials g with g^p congruent to g modulo f form a vector space whose dimension is the number of irreducible factors of a squarefree f, and gcds with f of the elements of this space split f.

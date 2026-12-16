@@ -1,0 +1,5 @@
+title: Irreducibility tests for polynomials
+budget: 30
+concepts: [reduction-mod-p, eisenstein-criterion, irreducible-count]
+figures: [a4-irrt-opening, a4-irrt-roots-cubic, a4-irrt-mod-p-degrees, a4-irrt-eisenstein-newton, a4-irrt-shift, a4-irrt-count, a4-irrt-f2-tree, a4-irrt-x4-plus-1, a4-irrt-factor-bound, a4-irrt-cyclotomic-coeffs]
+sources: [schonemann1846, eisenstein1850, gauss1801, berlekamp1967, zassenhaus1969, knuth1997, lidl1997, cox2011, dummitfoote2004]

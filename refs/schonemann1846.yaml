@@ -1,0 +1,11 @@
+key: schonemann1846
+type: article
+authors: [Theodor Schönemann]
+title: Von denjenigen Moduln, welche Potenzen von Primzahlen sind (Fortsetzung)
+journal: Journal für die reine und angewandte Mathematik
+volume: 32
+year: 1846
+pages: 93-105
+doi: 10.1515/crll.1846.32.93
+open: false
+note: In German. Studies congruences modulo powers of a prime, and proves that a polynomial of the form (x - a)^n + p F(x) is irreducible modulo p^2 and over the integers when F(a) is not divisible by p. This is the criterion that Eisenstein published four years later.

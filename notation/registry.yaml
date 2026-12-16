@@ -707,6 +707,8 @@ symbols:
         scope: F2
       - meaning: the reduction of a polynomial f modulo a prime, coefficient by coefficient, as \overline{f}
         scope: A4/05-polynomial-rings
+      - meaning: the reduction modulo a prime p of a polynomial f with integer coefficients, as \overline{f}
+        scope: A4/06-irreducibility
   - latex: '\lvert . \rvert'
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus
@@ -2956,6 +2958,11 @@ symbols:
   - latex: '\operatorname{cont}(.)'
     meaning: the content of a polynomial f over a UFD, a gcd of its coefficients
     concept: polynomial-content
+    volume: A4
+  # A4 Rings, Chapter 6
+  - latex: 'N_{.}(.)'
+    meaning: the number of monic irreducible polynomials of degree n over F_p, as N_p(n)
+    concept: irreducible-count
     volume: A4
   # F3 Set Theory, Chapter 4
   - latex: '\operatorname{pred}_{.}(.)'

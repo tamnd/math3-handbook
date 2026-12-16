@@ -1,0 +1,12 @@
+key: cox2011
+type: article
+authors: [David A. Cox]
+title: Why Eisenstein Proved the Eisenstein Criterion and Why Schönemann Discovered It First
+journal: The American Mathematical Monthly
+volume: 118
+number: 1
+year: 2011
+pages: 3-21
+doi: 10.4169/amer.math.monthly.118.01.003
+open: false
+note: Tells the history of the criterion. Schönemann found it in 1846 while studying congruences modulo prime powers, and Eisenstein found it in 1850 for the division of the lemniscate, where he needed it over the Gaussian integers.
