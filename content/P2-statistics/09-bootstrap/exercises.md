@@ -4,8 +4,7 @@ title: Exercises
 
 ::: exercise exr:boot-small-laws {level=1}
 1. For the data 1, 2, 6 of @ex:boot-three-points, find the bootstrap law of the largest value $X_{(3)}^*$ of a resample, and of the smallest value $X_{(1)}^*$.
-2. For the data 3, 7, list the four ordered resamples and find the bootstrap law of the plug-in variance $\hat\sigma^{2*}$ of a resample.
-3. Compare $E^* \hat\sigma^{2*}$ with $\hat\sigma^2$ for the data 3, 7. What is the bootstrap estimate of the bias of $\hat\sigma^2$?
+2. For the data 3, 7, find the bootstrap law of the plug-in variance $\hat\sigma^{2*}$ of a resample, and the bootstrap estimate of the bias of $\hat\sigma^2$.
 :::
 
 ::: exercise exr:boot-plug-in-data {level=1}
@@ -27,7 +26,6 @@ Twenty bootstrap means of the sleep data were drawn and sorted. The first ten ar
 ::: exercise exr:boot-count-resamples {level=2}
 1. How many ordered resamples of $n$ points are there? Compare with the number $\binom{2n-1}{n}$ of distinct resamples of @thm:boot-distinct-resamples for $n = 5$.
 2. Use @eq:boot-multinomial to show that among the distinct resamples of $n$ distinct values, the data themselves, with all counts 1, have the largest probability.
-3. Use Stirling's formula to show that this largest probability $\frac{n!}{n^n}$ is close to $\sqrt{2\pi n}\, e^{-n}$ for large $n$.
 :::
 
 ::: exercise exr:boot-median-three {level=2}
@@ -35,7 +33,6 @@ Take the data 1, 2, 6 again, and the median $\hat\theta = x_{(2)} = 2$.
 
 1. Show that the median of a resample is 1 with the probability $\frac{7}{27}$, 6 with the probability $\frac{7}{27}$ and 2 with the probability $\frac{13}{27}$.
 2. Find the ideal bootstrap standard error and the bootstrap estimate of the bias of the median.
-3. Compare the standard error with that of the mean, $\sqrt{14}/3$, from @ex:boot-three-points.
 :::
 
 ::: exercise exr:boot-jackknife-linear {level=2}
@@ -56,8 +53,7 @@ Let $\hat\theta = \hat\sigma_n^2$, the plug-in variance of @prop:boot-plug-in-va
 
 ::: exercise exr:boot-percentile-monotone {level=2}
 1. The 95% percentile interval for the mean of the sleep data is $[0.96, 2.42]$, from @ex:boot-sleep-intervals. Use @prop:boot-percentile-invariance to write the percentile interval for $e^{\mu}$ from the same resamples.
-2. Suppose $\hat\theta = 0$, $q_{0.025}^* = -1$ and $q_{0.975}^* = 3$. Find the basic interval for $\theta$, and the basic interval for $e^\theta$ from the replicates $e^{\hat\theta_b^*}$.
-3. Compare the second interval with the image of the first under $u \mapsto e^u$. Which interval contains values that $e^\theta$ cannot take?
+2. Suppose $\hat\theta = 0$, $q_{0.025}^* = -1$ and $q_{0.975}^* = 3$. Find the basic interval for $\theta$, and the basic interval for $e^\theta$ from the replicates $e^{\hat\theta_b^*}$. Is the second the image of the first under $u \mapsto e^u$?
 :::
 
 ::: exercise exr:boot-bias-correction {level=2}
@@ -70,8 +66,7 @@ Let $\hat\theta = \hat\sigma_n^2$, the plug-in variance of @prop:boot-plug-in-va
 Use the package `examples/P2/bootstrap` to estimate the coverage of 95% intervals by simulation. For each of $R = 1000$ samples, call `Percentile` and `BootstrapT` with $B = 999$, and form the basic interval from the percentile interval and the estimate. Draw the samples with `rng.ExpFloat64` or `rng.Float64` from `math/rand/v2`.
 
 1. For the mean of exponential samples with the mean 1 and $n = 10$, estimate the coverage of the percentile, basic and bootstrap-t intervals. Compare with @fig:boot-coverage.
-2. Repeat for the mean of uniform samples on $(0, 1)$, with $n = 10$ and the true mean $\frac12$. Does a symmetric law help?
-3. For the median of exponential samples with $n = 11$, the true median is $\log 2$. Estimate the coverage of the percentile and basic intervals, with the statistic `Median`.
+2. For the median of exponential samples with $n = 11$, the true median is $\log 2$. Estimate the coverage of the percentile and basic intervals, with the statistic `Median`.
 :::
 
 ::: exercise exr:boot-max-general {level=3}
@@ -79,7 +74,6 @@ Let $X_1, \dots, X_n$ be i.i.d. from a law with a continuous distribution functi
 
 1. Show that $P^*(X_{(n)}^* = X_{(n)}) \to 1 - e^{-1}$, as in @thm:boot-max-fails, for every such law.
 2. Show that the second largest value of a resample equals $X_{(n)}$ with the probability $1 - (1 - \frac1n)^n - (1 - \frac1n)^{n-1}$, and find its limit.
-3. For a uniform sample on $(0, \theta)$, show that the parametric bootstrap of @sec:boot-parametric reproduces the law of $\frac{X_{(n-1)}}{\theta}$ exactly.
 :::
 
 ::: exercise exr:boot-jackknife-square {level=3}
@@ -112,7 +106,6 @@ Efron's first example of the bootstrap was the median [@efron1979, Section 3]. L
 1. Show that $P^*(X_{(m)}^* > x_{(l)}) = P\big( \operatorname{Bin}(n, \frac ln) \le m - 1 \big)$ for $l = 1, \dots, n$.
 2. Deduce a formula for $P^*(X_{(m)}^* = x_{(l)})$ and for the ideal bootstrap standard error of the median, with no resampling.
 3. For Efron's case $n = 13$, compute $P^*(X_{(7)}^* = x_{(7)})$.
-4. Explain why the jackknife fails here: how many distinct values do the leave-one-out medians take?
 :::
 
 ::: exercise exr:boot-bickel-freedman {level=4 source=bickel1981}
@@ -128,11 +121,10 @@ Quenouille's bias correction combines estimates from the sample and from smaller
 
 1. Let $\hat\theta_{(\cdot\cdot)}$ be the mean of the statistic over the $\binom n2$ samples without two of the values. Find weights $w_0, w_1, w_2$ with $w_0 \hat\theta + w_1 \hat\theta_{(\cdot)} + w_2 \hat\theta_{(\cdot\cdot)}$ free of the terms in $a$ and $b$.
 2. Show that the weights are $\frac{n^2}{2}$, $-(n-1)^2$ and $\frac{(n-2)^2}{2}$, and find the remaining bias.
-3. Apply the second-order correction to $\hat\sigma_n^2$, which has $b = c = 0$. Does it change the answer of @exr:boot-jackknife-variance? Discuss the price in variance.
 :::
 
 ## Talk about it
 
-- The bootstrap uses the computer in place of a formula. Some people distrust an answer that depends on a random seed. Discuss what a reader needs to know to trust a bootstrap standard error, and what a report should state.
+- A bootstrap answer depends on a random seed. Discuss what a report should state so that a reader can trust a bootstrap standard error.
 - Resampling the data treats the sample as if it were the population. Discuss a case where a sample of 1000 is a poor picture of its population, and what the bootstrap then tells us.
 - The jackknife and the bootstrap agree for smooth statistics and disagree for the median. Discuss in a group how you would choose between two methods that give different answers, before you see the answers.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.32pt" height="107.74pt" viewBox="0 0 322.32 107.74">
-<!-- figure p2-boot-two-worlds from figs/P2/p2-boot-two-worlds.py, function worlds; no label -->
-<metadata id="m3-figure">{"name": "p2-boot-two-worlds", "source": "figs/P2/p2-boot-two-worlds.py", "function": "worlds", "labels": [], "sha256": "51487c630249d2957a97069b3be06c53dbffdccf2bc2439344af16d629478b91", "alt": "Two rows of three boxes joined by arrows. Top row: F, then the sample x 1 to x n, then theta hat equals T of F n. Bottom row: F n, then the bootstrap sample x star 1 to x star n, then theta hat star. An arrow goes down from the sample to F n. The top row is labelled the real world and the bottom row the bootstrap world."}</metadata>
+<!-- figure p2-boot-two-worlds from figs/P2/p2-boot-two-worlds.py, function worlds; fig:boot-two-worlds -->
+<metadata id="m3-figure">{"name": "p2-boot-two-worlds", "source": "figs/P2/p2-boot-two-worlds.py", "function": "worlds", "labels": ["fig:boot-two-worlds"], "sha256": "51487c630249d2957a97069b3be06c53dbffdccf2bc2439344af16d629478b91", "alt": "Two rows of three boxes joined by arrows. Top row: F, then the sample x 1 to x n, then theta hat equals T of F n. Bottom row: F n, then the bootstrap sample x star 1 to x star n, then theta hat star. An arrow goes down from the sample to F n. The top row is labelled the real world and the bottom row the bootstrap world."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

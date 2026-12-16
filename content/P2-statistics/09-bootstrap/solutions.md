@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:boot-standard-error
 1. The mean of the replicates is 4, and the squared deviations add to 10, so $\widehat{\operatorname{se}}_{\mathrm{boot}} = \sqrt{10/4} = 1.581$. The bias estimate is $4 - 3.5 = 0.5$.
-2. The correlation depends on how the two coordinates vary together. Resampling the two columns separately breaks the pairs and gives replicates near 0, whatever the correlation of the data.
+2. The correlation depends on how the two coordinates vary together. Resampling the columns separately gives replicates near 0.
 3. By @eq:boot-se-mc, $\frac{0.2}{\sqrt{2B}} \le 0.005$ gives $\sqrt{2B} \ge 40$, so $B \ge 800$.
 :::
 
@@ -30,7 +30,7 @@ title: Solutions
 
 ::: answer chk:boot-consistency
 1. $1 - 0.95^{20} = 0.6415$.
-2. Given the data, a resample is drawn from $F_n$, whose mean is $\bar X_n$ and not $\mu$. The third absolute moment of $F_n$ is taken about its own mean.
+2. Given the data, a resample is drawn from $F_n$, whose mean is $\bar X_n$ and not $\mu$.
 3. No. The first part needs only that the data are distinct. The uniform law enters only through the true law of $n(\theta - X_{(n)})$.
 :::
 
@@ -56,14 +56,13 @@ title: Solutions
 
 ::: solution exr:boot-small-laws
 1. $X_{(3)}^* \le 2$ when all three draws are 1 or 2, with the probability $\frac{8}{27}$. So the largest value is 1, 2 and 6 with the probabilities $\frac{1}{27}$, $\frac{7}{27}$ and $\frac{19}{27}$. By symmetry the smallest value is 6, 2 and 1 with the probabilities $\frac{1}{27}$, $\frac{7}{27}$ and $\frac{19}{27}$.
-2. The resamples $(3, 3)$, $(3, 7)$, $(7, 3)$ and $(7, 7)$ have the plug-in variances 0, 4, 4 and 0. So $\hat\sigma^{2*}$ is 0 or 4, each with the probability $\frac12$.
-3. $E^* \hat\sigma^{2*} = 2$ and $\hat\sigma^2 = 4$, so the bootstrap bias estimate is $-2 = -\frac{\hat\sigma^2}{n}$, as @exr:boot-bias-correction shows in general.
+2. The resamples $(3, 3)$, $(3, 7)$, $(7, 3)$ and $(7, 7)$ have the plug-in variances 0, 4, 4 and 0. So $\hat\sigma^{2*}$ is 0 or 4, each with the probability $\frac12$. Then $E^* \hat\sigma^{2*} = 2$ and $\hat\sigma^2 = 4$, so the bootstrap bias estimate is $-2 = -\frac{\hat\sigma^2}{n}$, as @exr:boot-bias-correction shows in general.
 :::
 
 ::: solution exr:boot-plug-in-data
 1. The mean is 8. The deviations are $-5, -3, -3, -2, 0, 1, 4, 8$, with the squares adding to 128, so $\hat\sigma^2 = 16$ and $s^2 = \frac{128}{7} \approx 18.29$. The plug-in median is $x_{(4)} = 6$, while the usual median is 7.
 2. Two of the eight values exceed 10, so the estimate is $0.25$.
-3. The cubed deviations add to 390, so the third central moment is $\frac{390}{8} = 48.75$, and the skewness is $\frac{48.75}{4^3} \approx 0.76$. The positive value reflects the long right tail.
+3. The cubed deviations add to 390, so the third central moment is $\frac{390}{8} = 48.75$, and the skewness is $\frac{48.75}{4^3} \approx 0.76$.
 :::
 
 ::: solution exr:boot-percentile-given
@@ -75,13 +74,11 @@ title: Solutions
 ::: solution exr:boot-count-resamples
 1. Each of the $n$ draws has $n$ choices, so there are $n^n$ ordered resamples. For $n = 5$ this is 3125, against $\binom{9}{5} = 126$ distinct resamples.
 2. A resample with the counts $m_i$ has the probability $\frac{n!}{m_1! \cdots m_n!} \, n^{-n}$. The product $m_1! \cdots m_n!$ is at least 1, with equality only when every $m_i$ is 0 or 1. Since the counts add to $n$, this means all $m_i = 1$.
-3. Stirling's formula $n! \approx \sqrt{2\pi n}\, (n/e)^n$ gives $\frac{n!}{n^n} \approx \sqrt{2\pi n}\, e^{-n}$. For $n = 10$ this gives 0.00036, as in @sec:boot-idea.
 :::
 
 ::: solution exr:boot-median-three
 1. The median of three draws is 1 when at least two draws are 1. This has the probability $3 \cdot \frac19 \cdot \frac23 + \frac{1}{27} = \frac{7}{27}$. By symmetry the median is 6 with the probability $\frac{7}{27}$, and otherwise it is 2.
 2. $E^* \hat\theta^* = \frac{7 + 26 + 42}{27} = \frac{25}{9}$ and $E^* \hat\theta^{*2} = \frac{7 + 52 + 252}{27} = \frac{311}{27}$. So $\operatorname{Var}^* \hat\theta^* = \frac{311}{27} - \frac{625}{81} = \frac{308}{81}$, $\operatorname{se}_{\mathrm{boot}} = \frac{\sqrt{308}}{9} \approx 1.95$, and the bias estimate is $\frac{25}{9} - 2 = \frac79$.
-3. The mean has $\operatorname{se}_{\mathrm{boot}} = \frac{\sqrt{14}}{3} \approx 1.25$. The median jumps between the three data values, so its bootstrap law is more spread out.
 :::
 
 ::: solution exr:boot-jackknife-linear
@@ -98,8 +95,7 @@ title: Solutions
 
 ::: solution exr:boot-percentile-monotone
 1. The map $u \mapsto e^u$ is increasing, so the interval is $[e^{0.96}, e^{2.42}] = [2.61, 11.25]$.
-2. For $\theta$ the basic interval is $[0 - 3, \; 0 + 1] = [-3, 1]$. For $e^\theta$ the estimate is 1 and the quantiles are $e^{-1} = 0.37$ and $e^3 = 20.09$, so the basic interval is $[2 - 20.09, \; 2 - 0.37] = [-18.09, 1.63]$.
-3. The image of $[-3, 1]$ is $[0.05, 2.72]$. The second interval is not this image, and it contains negative values, which $e^\theta$ cannot take.
+2. For $\theta$ the basic interval is $[0 - 3, \; 0 + 1] = [-3, 1]$. For $e^\theta$ the estimate is 1 and the quantiles are $e^{-1} = 0.37$ and $e^3 = 20.09$, so the basic interval is $[2 - 20.09, \; 2 - 0.37] = [-18.09, 1.63]$. The image of $[-3, 1]$ is $[0.05, 2.72]$, and the second interval even contains negative values, which $e^\theta$ cannot take.
 :::
 
 ::: solution exr:boot-bias-correction
@@ -112,12 +108,11 @@ title: Solutions
 For each sample call `Percentile(rng, x, bootstrap.Mean, 999, 0.05)` and `BootstrapT(rng, x, bootstrap.Mean, bootstrap.MeanSE, 999, 0.05)`. The basic interval is $[2\hat\theta - \mathrm{hi}, \; 2\hat\theta - \mathrm{lo}]$. Count the intervals that contain the true value. The Monte Carlo standard deviation of a coverage near 0.9 is $\sqrt{0.9 \cdot 0.1 / 1000} \approx 0.01$. One run of the same simulation with another generator gave the following values; yours should agree within about 0.03.
 
 1. Percentile 0.86, basic 0.83 and bootstrap-t 0.95, close to the points at $n = 10$ in @fig:boot-coverage.
-2. Percentile 0.92, basic 0.90 and bootstrap-t 0.97. The symmetric law helps the first two, and all three are still off for $n = 10$.
-3. Percentile 0.94 and basic 0.76. The bootstrap law of the median is lumpy and skewed, and reflecting it about $\hat\theta$ puts the basic interval on the wrong side.
+2. Percentile 0.94 and basic 0.76. The bootstrap law of the median is lumpy and skewed, and reflecting it about $\hat\theta$ puts the basic interval on the wrong side.
 :::
 
 ::: hint exr:boot-max-general
-1. The proof of @thm:boot-max-fails uses only that the largest value appears once in the data. 2. The second largest value of a resample is $X_{(n)}$ when $X_{(n)}$ is drawn at least twice. The complement is "never" or "exactly once", with the probabilities $(1 - \frac1n)^n$ and $(1 - \frac1n)^{n-1}$. The limit is $1 - 2e^{-1} \approx 0.264$. 3. Given the data, $\frac{X_{(n-1)}^*}{X_{(n)}}$ is the second largest of $n$ uniform variables on $(0, 1)$, and so is $\frac{X_{(n-1)}}{\theta}$.
+1. The proof of @thm:boot-max-fails uses only that the largest value appears once in the data. 2. The second largest value of a resample is $X_{(n)}$ when $X_{(n)}$ is drawn at least twice. The complement is "never" or "exactly once", with the probabilities $(1 - \frac1n)^n$ and $(1 - \frac1n)^{n-1}$. The limit is $1 - 2e^{-1} \approx 0.264$.
 :::
 
 ::: hint exr:boot-jackknife-square
@@ -133,7 +128,7 @@ For 1, write $m$ for the mean of the law and $V_B = \frac{1}{B-1}\sum_b (\hat\th
 :::
 
 ::: hint exr:boot-efron-median
-For 1, $X_{(m)}^* > x_{(l)}$ exactly when at most $m - 1$ draws are at most $x_{(l)}$, and each draw is at most $x_{(l)}$ with the probability $\frac ln$. For 2, subtract the values for $l - 1$ and $l$. For 3, $P(\operatorname{Bin}(13, \frac{6}{13}) \le 6) - P(\operatorname{Bin}(13, \frac{7}{13}) \le 6) \approx 0.611 - 0.389 = 0.223$. For 4, the leave-one-out medians take at most three values, all near the middle, so they carry little information about the spread; compare @prop:boot-jackknife-median.
+For 1, $X_{(m)}^* > x_{(l)}$ exactly when at most $m - 1$ draws are at most $x_{(l)}$, and each draw is at most $x_{(l)}$ with the probability $\frac ln$. For 2, subtract the values for $l - 1$ and $l$. For 3, $P(\operatorname{Bin}(13, \frac{6}{13}) \le 6) - P(\operatorname{Bin}(13, \frac{7}{13}) \le 6) \approx 0.611 - 0.389 = 0.223$.
 :::
 
 ::: hint exr:boot-bickel-freedman
@@ -141,5 +136,5 @@ For 1, given the data, $E^* S_n^{*2} = \hat\sigma_n^2$, and $\operatorname{Var}^
 :::
 
 ::: hint exr:boot-quenouille
-For 1, $E\, \hat\theta_{(\cdot\cdot)} = \theta + \frac{a}{n-2} + \frac{b}{(n-2)^2} + \frac{c}{(n-2)^3}$. The weights must satisfy $\sum w_j = 1$, $\sum \frac{w_j}{n-j} = 0$ and $\sum \frac{w_j}{(n-j)^2} = 0$. For 2, check the three equations, and find the remaining bias $\frac{c}{n(n-1)(n-2)}$. For 3, the combination is again $S_n^2$, so nothing changes. In general the weights grow like $n^2$, which can raise the variance by a large factor.
+For 1, $E\, \hat\theta_{(\cdot\cdot)} = \theta + \frac{a}{n-2} + \frac{b}{(n-2)^2} + \frac{c}{(n-2)^3}$. The weights must satisfy $\sum w_j = 1$, $\sum \frac{w_j}{n-j} = 0$ and $\sum \frac{w_j}{(n-j)^2} = 0$. For 2, check the three equations, and find the remaining bias $\frac{c}{n(n-1)(n-2)}$. The weights grow like $n^2$, which can raise the variance by a large factor.
 :::

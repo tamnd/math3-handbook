@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.38pt" height="125.88pt" viewBox="0 0 373.38 125.88">
-<!-- figure p2-boot-median from figs/P2/p2-boot-median.py, function median; no label -->
-<metadata id="m3-figure">{"name": "p2-boot-median", "source": "figs/P2/p2-boot-median.py", "function": "median", "labels": [], "sha256": "65db409c3d574c3887e12f564fcc1ae33f8446d65c2690f75b1e5986c92f5a91", "alt": "A stem plot of the bootstrap law of the median of the sleep data, on a scale from 0.5 to 2.5. The stems crowd between 0.8 and 1.9. The tallest stem, about 0.31, is at 1.3; stems of about 0.13 stand at 1.25 and 1.35. The other stems are short, and a few tiny ones reach 2.4."}</metadata>
+<!-- figure p2-boot-median from figs/P2/p2-boot-median.py, function median; fig:boot-median -->
+<metadata id="m3-figure">{"name": "p2-boot-median", "source": "figs/P2/p2-boot-median.py", "function": "median", "labels": ["fig:boot-median"], "sha256": "65db409c3d574c3887e12f564fcc1ae33f8446d65c2690f75b1e5986c92f5a91", "alt": "A stem plot of the bootstrap law of the median of the sleep data, on a scale from 0.5 to 2.5. The stems crowd between 0.8 and 1.9. The tallest stem, about 0.31, is at 1.3; stems of about 0.13 stand at 1.25 and 1.35. The other stems are short, and a few tiny ones reach 2.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -70,7 +70,7 @@ $$ v_J = \frac{n-1}{n} \sum_{i=1}^n \frac{(x_i - \bar x)^2}{(n-1)^2} = \frac1n \
 
 For the sleep data, the leave-one-out means are $\frac{15.8 - x_i}{9}$, from 1.24 to 1.76, and the jackknife standard error is $\frac{s}{\sqrt{10}} = 0.389$. For smooth statistics, such as a ratio of means or a correlation, the jackknife and the bootstrap standard errors are close. Efron described the jackknife as a linear approximation to the bootstrap [@efron1979, p. 1]. @fig:boot-jackknife shows the leave-one-out means of the sleep data, and also the medians.
 
-::: figure fig:boot-jackknife {fig=p2-boot-jackknife width=0.85}
+::: figure fig:boot-jackknife {fig=p2-boot-jackknife width=0.68}
 The leave-one-out estimates of the sleep data. Top: the ten means, around the dashed line at $\bar x = 1.58$; two of them coincide. Bottom: the ten medians, all equal to 1.3.
 :::
 
@@ -92,7 +92,7 @@ Put $u = (1 - d) w$. The integral becomes $(1 - d)^{2m} \int_0^1 w^{m-1} (1 - w)
 Then $P(nD > y) = (1 - \frac yn)^n \to e^{-y}$ by @lem:clt-exp-limit, so $nD$ converges in law to $E$. Since $n v_J = \frac{n-1}{4n} (nD)^2$, Slutsky's theorem (@thm:sdist-slutsky) and the continuous map $y \mapsto y^2$ give the limit $\frac{E^2}{4}$. The last claim is @prop:sdist-quantile-asymptotic with $p = \frac12$ and the density 1.
 :::
 
-So $\frac{n v_J}{1/4}$ tends to the random variable $E^2$, with the mean 2 and the variance 20, instead of to 1. Efron gives this limit and contrasts it with the bootstrap, which estimates the variance of the median correctly [@efron1979, Section 3]. The jackknife looks at the statistic only near the data. The median jumps between neighbouring order statistics, and $n$ small changes do not see the size of the jump.
+So $\frac{n v_J}{1/4}$ tends to the random variable $E^2$, with the mean 2 and the variance 20, instead of to 1. Efron gives this limit and contrasts it with the bootstrap, which estimates the variance of the median correctly [@efron1979, Section 3]. The median jumps between neighbouring order statistics, and the $n$ small changes of the jackknife do not see the size of the jump.
 
 ::: pitfall pit:boot-jackknife-unsmooth (The jackknife needs a smooth statistic)
 Use the jackknife standard error only for statistics that change smoothly with the data: means, ratios of means, correlations, smooth functions of moments. For medians, quantiles and maxima, use the bootstrap. Efron and Hastie call the bootstrap more dependable than the jackknife for unsmooth statistics [@efron2016, Section 10.2].

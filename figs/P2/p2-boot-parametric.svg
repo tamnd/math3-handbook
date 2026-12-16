@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.2pt" height="133.23pt" viewBox="0 0 376.2 133.23">
-<!-- figure p2-boot-parametric from figs/P2/p2-boot-parametric.py, function parametric; no label -->
-<metadata id="m3-figure">{"name": "p2-boot-parametric", "source": "figs/P2/p2-boot-parametric.py", "function": "parametric", "labels": [], "sha256": "4c6381a90ff20cc4329370633261e168cab2a8adeabf5fb7f060210923c089cc", "alt": "Two histograms of bootstrap medians on a common scale from 0 to 2. The left one, parametric, is smooth and a little skewed to the right. The right one, nonparametric, is ragged, with tall bars at a few values, because the median of a resample can take only values near the middle of the data."}</metadata>
+<!-- figure p2-boot-parametric from figs/P2/p2-boot-parametric.py, function parametric; fig:boot-parametric -->
+<metadata id="m3-figure">{"name": "p2-boot-parametric", "source": "figs/P2/p2-boot-parametric.py", "function": "parametric", "labels": ["fig:boot-parametric"], "sha256": "4c6381a90ff20cc4329370633261e168cab2a8adeabf5fb7f060210923c089cc", "alt": "Two histograms of bootstrap medians on a common scale from 0 to 2. The left one, parametric, is smooth and a little skewed to the right. The right one, nonparametric, is ragged, with tall bars at a few values, because the median of a resample can take only values near the middle of the data."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

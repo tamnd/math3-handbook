@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.2pt" height="133.19pt" viewBox="0 0 373.2 133.19">
-<!-- figure p2-boot-coverage from figs/P2/p2-boot-coverage.py, function coverage; no label -->
-<metadata id="m3-figure">{"name": "p2-boot-coverage", "source": "figs/P2/p2-boot-coverage.py", "function": "coverage", "labels": [], "sha256": "d0b7abfb89a88a3f07d266b9392aca9eb269a1b740c188eb9e74087ba3b6daf7", "alt": "Three broken lines of coverage against the sample size n, on a logarithmic scale from 5 to 80, with a dashed line at the nominal level 0.95. The bootstrap-t line stays near 0.93 to 0.95. The percentile and basic lines start lower, near 0.78 and 0.76 at n equal to 5, and rise toward 0.95, with the basic line the lowest."}</metadata>
+<!-- figure p2-boot-coverage from figs/P2/p2-boot-coverage.py, function coverage; fig:boot-coverage -->
+<metadata id="m3-figure">{"name": "p2-boot-coverage", "source": "figs/P2/p2-boot-coverage.py", "function": "coverage", "labels": ["fig:boot-coverage"], "sha256": "d0b7abfb89a88a3f07d266b9392aca9eb269a1b740c188eb9e74087ba3b6daf7", "alt": "Three broken lines of coverage against the sample size n, on a logarithmic scale from 5 to 80, with a dashed line at the nominal level 0.95. The bootstrap-t line stays near 0.93 to 0.95. The percentile and basic lines start lower, near 0.78 and 0.76 at n equal to 5, and rise toward 0.95, with the basic line the lowest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

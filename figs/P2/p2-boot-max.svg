@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.26pt" height="129.17pt" viewBox="0 0 371.26 129.17">
-<!-- figure p2-boot-max from figs/P2/p2-boot-max.py, function maxplot; no label -->
-<metadata id="m3-figure">{"name": "p2-boot-max", "source": "figs/P2/p2-boot-max.py", "function": "maxplot", "labels": [], "sha256": "778a6809549b873604d7acf8fa82121ac8c53d3ba8b3b790fe3700c136033bcb", "alt": "Two distribution functions on t from 0 to 5. The smooth curve rises from 0 like 1 minus e to the minus t. The step curve, the bootstrap law, jumps at once to 0.636 at t equal to 0, then climbs in steps above the smooth curve."}</metadata>
+<!-- figure p2-boot-max from figs/P2/p2-boot-max.py, function maxplot; fig:boot-max -->
+<metadata id="m3-figure">{"name": "p2-boot-max", "source": "figs/P2/p2-boot-max.py", "function": "maxplot", "labels": ["fig:boot-max"], "sha256": "778a6809549b873604d7acf8fa82121ac8c53d3ba8b3b790fe3700c136033bcb", "alt": "Two distribution functions on t from 0 to 5. The smooth curve rises from 0 like 1 minus e to the minus t. The step curve, the bootstrap law, jumps at once to 0.636 at t equal to 0, then climbs in steps above the smooth curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

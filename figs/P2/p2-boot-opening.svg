@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.27pt" height="154.83pt" viewBox="0 0 372.27 154.83">
-<!-- figure p2-boot-opening from figs/P2/p2-boot-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "p2-boot-opening", "source": "figs/P2/p2-boot-opening.py", "function": "opening", "labels": [], "sha256": "37fe31c7551fa8b3caef758e38ad0120de9873e18e62e3eef2737bafff2ed7dd", "alt": "Left: four rows of dots on a scale from 0 to 5. The top row is the data, ten dots with two at 1.3 and one far right at 4.6. The three rows below are bootstrap samples: some data values appear as stacks of two or three dots and others are missing. Right: a histogram of 2000 bootstrap means, from about 0.7 to 3, peaked near 1.5 with a longer right tail, and a dashed line at the data mean 1.58."}</metadata>
+<!-- figure p2-boot-opening from figs/P2/p2-boot-opening.py, function opening; fig:boot-opening -->
+<metadata id="m3-figure">{"name": "p2-boot-opening", "source": "figs/P2/p2-boot-opening.py", "function": "opening", "labels": ["fig:boot-opening"], "sha256": "37fe31c7551fa8b3caef758e38ad0120de9873e18e62e3eef2737bafff2ed7dd", "alt": "Left: four rows of dots on a scale from 0 to 5. The top row is the data, ten dots with two at 1.3 and one far right at 4.6. The three rows below are bootstrap samples: some data values appear as stacks of two or three dots and others are missing. Right: a histogram of 2000 bootstrap means, from about 0.7 to 3, peaked near 1.5 with a longer right tail, and a dashed line at the data mean 1.58."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

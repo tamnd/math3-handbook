@@ -16,11 +16,11 @@ The only change is the law we draw from. In the Go package, `Resample` draws fro
 Twenty waiting times are simulated from the exponential law with the mean 1 (seed 32). Their mean is $\bar x = 1.018$ and their median is 0.730. In the exponential model the maximum likelihood estimate of the mean is $\bar x$. The parametric bootstrap draws 2000 samples of size 20 from the exponential law with the mean 1.018 and gives the standard error 0.225 for the median. The nonparametric bootstrap, with 2000 resamples of the data, gives 0.190. @fig:boot-parametric shows the two bootstrap laws.
 :::
 
-::: figure fig:boot-parametric {fig=p2-boot-parametric width=1}
+::: figure fig:boot-parametric {fig=p2-boot-parametric width=0.82}
 Bootstrap laws of the median of 20 exponential waiting times, from 2000 replicates each. (a) The parametric bootstrap, from the fitted exponential law, is smooth. (b) The nonparametric bootstrap sits on a few values near the middle of the data. The dashed lines mark the sample median 0.730.
 :::
 
-Which answer is closer to the truth? The large sample formula of @prop:sdist-quantile-asymptotic gives the standard error $\frac{1}{2 f(m)\sqrt n}$ for a median $m$. For the exponential law with the mean $\mu$, the median is $\mu \log 2$ and the density there is $\frac{1}{2\mu}$, so the formula gives $\frac{\mu}{\sqrt n}$. Its plug-in value is $\frac{1.018}{\sqrt{20}} = 0.228$. The parametric bootstrap agrees with it, because both use the model. The nonparametric value differs more, because it rests on 20 points only.
+Which answer is closer to the truth? The large sample formula of @prop:sdist-quantile-asymptotic gives the standard error $\frac{1}{2 f(m)\sqrt n}$ for a median $m$. For the exponential law with the mean $\mu$, the median is $\mu \log 2$ and the density there is $\frac{1}{2\mu}$, so the formula gives $\frac{\mu}{\sqrt n}$. Its plug-in value is $\frac{1.018}{\sqrt{20}} = 0.228$. The parametric bootstrap agrees with it, because both use the model.
 
 ## The maximum again
 

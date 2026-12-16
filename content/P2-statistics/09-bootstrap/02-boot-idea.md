@@ -4,7 +4,7 @@ title: The bootstrap idea
 
 Let $X_1, \dots, X_n$ be i.i.d. from $F$ and let $\hat\theta = s(X_1, \dots, X_n)$ be a statistic. Its sampling distribution depends on $F$, which we do not know. Its standard error, its bias and the quantiles of $\hat\theta - \theta$ are all functionals of $F$. The bootstrap estimates each of them by its plug-in value: the same quantity computed as if the data came from $F_n$ (@fig:boot-two-worlds).
 
-::: figure fig:boot-two-worlds {fig=p2-boot-two-worlds width=0.85}
+::: figure fig:boot-two-worlds {fig=p2-boot-two-worlds width=0.68}
 The real world (top) and the bootstrap world (bottom). In the real world an unknown law $F$ gives the sample and the estimate $\hat\theta$. In the bootstrap world the empirical law $F_n$ of the data plays the part of $F$. It gives bootstrap samples and replicates $\hat\theta^*$, and we can draw as many of them as we like.
 :::
 
@@ -35,7 +35,7 @@ $$ E^* \bar X^* = \tfrac{1}{27}\big( 1 + 2 + 6 \big) + \tfrac{3}{27}\big( \tfrac
 and the variance $\frac{14}{9} = \frac{\hat\sigma^2}{3}$. This is no accident: the $X_j^*$ are i.i.d. with the mean $\bar x$ and the variance $\hat\sigma^2$ under $P^*$, so $E^* \bar X^* = \bar x$ and $\operatorname{Var}^* \bar X^* = \frac{\hat\sigma^2}{n}$ for every data set.
 :::
 
-::: figure fig:boot-exact-n3 {fig=p2-boot-exact-n3 width=0.85}
+::: figure fig:boot-exact-n3 {fig=p2-boot-exact-n3 width=0.68}
 The exact bootstrap law of the mean of the data 1, 2, 6. Each stem is one of the 10 distinct resamples, labelled by its values, at its mean, with the height $27 P^*$.
 :::
 
@@ -68,7 +68,7 @@ $$ \operatorname{Var} \hat G_B(x) = E\big[\operatorname{Var}(\hat G_B(x) \mid \t
 which is the last formula.
 :::
 
-The first term does not depend on $B$. For the mean and other smooth statistics it is of order $\frac1n$, for $x$ on the scale $\frac{1}{\sqrt n}$ of the error. The second term falls like $\frac1B$. So once $B$ is large compared with $n$, more resamples do not help: the statistical error dominates.
+The first term does not depend on $B$, and the second falls like $\frac1B$. So once $B$ is large compared with $n$, more resamples do not help: the statistical error dominates.
 
 ::: pitfall pit:boot-no-new-data (Resampling makes no new data)
 Bootstrap samples contain no information beyond the data. The bootstrap law of $\hat\theta^*$ is centred near $\hat\theta$, not near $\theta$, so the mean of the replicates is not a better estimate of $\theta$. The bootstrap estimates the spread and the shape of the error $\hat\theta - \theta$, not the value of $\theta$.

@@ -6,7 +6,7 @@ Student's sleep data are ten differences of hours of sleep: 1.2, 2.4, 1.3, 1.3, 
 
 The bootstrap answers with a computation. Draw ten values from the data with replacement, so that some values appear twice and others not at all, and compute the statistic. Do it again and again. The spread of the results estimates the spread of the statistic. @fig:boot-opening shows three such resamples and the means of 2000 of them. Their standard deviation is 0.371, close to the formula. The same computation, with the median in place of the mean, gives a standard error of about 0.23 for the median.
 
-::: figure fig:boot-opening {fig=p2-boot-opening width=1}
+::: figure fig:boot-opening {fig=p2-boot-opening width=0.82}
 (a) The sleep data (top row) and three bootstrap samples, each ten draws with replacement from the data. A value drawn twice or more is a stack of dots. (b) The histogram of the means of 2000 bootstrap samples, with the data mean 1.58. The histogram has a longer right tail, which comes from the value 4.6.
 :::
 
@@ -20,11 +20,9 @@ After this chapter you can:
 
 - write a parameter as a functional $T(F)$ and find its plug-in estimate;
 - describe the bootstrap distribution of a statistic, compute it exactly for small samples and by Monte Carlo for large ones, and separate the statistical error from the Monte Carlo error;
-- compute the bootstrap standard error and the bootstrap estimate of bias, and choose the number of resamples;
-- compute the normal, percentile, basic and bootstrap-t intervals, and know which keep their level under a change of parameter;
+- compute bootstrap standard errors, biases and intervals, and choose the number of resamples;
 - prove that the bootstrap of the mean is consistent, and that the bootstrap of the maximum is not;
-- use the parametric bootstrap and the jackknife, and know where the jackknife fails;
-- test a hypothesis by resampling from a law that satisfies it;
+- use the parametric bootstrap, the jackknife and bootstrap tests;
 - write these methods in Go with a seeded generator.
 
 ## Prerequisites

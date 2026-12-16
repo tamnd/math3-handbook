@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.73pt" height="179.57pt" viewBox="0 0 378.73 179.57">
-<!-- figure p2-boot-intervals from figs/P2/p2-boot-intervals.py, function intervals; no label -->
-<metadata id="m3-figure">{"name": "p2-boot-intervals", "source": "figs/P2/p2-boot-intervals.py", "function": "intervals", "labels": [], "sha256": "0cf339e5089efe8517b1b68bd7e15b7adfcba1af63d66e8088e596b311472598", "alt": "A histogram of 2000 bootstrap means of the sleep data, from about 0.7 to 3, skewed to the right. Below it five horizontal bars: the normal interval from 0.85 to 2.31, the percentile interval from 0.96 to 2.42, the basic interval from 0.74 to 2.20, the bootstrap-t interval from 0.93 to 3.05, which reaches farthest to the right, and Student's t interval from 0.70 to 2.46."}</metadata>
+<!-- figure p2-boot-intervals from figs/P2/p2-boot-intervals.py, function intervals; fig:boot-intervals -->
+<metadata id="m3-figure">{"name": "p2-boot-intervals", "source": "figs/P2/p2-boot-intervals.py", "function": "intervals", "labels": ["fig:boot-intervals"], "sha256": "0cf339e5089efe8517b1b68bd7e15b7adfcba1af63d66e8088e596b311472598", "alt": "A histogram of 2000 bootstrap means of the sleep data, from about 0.7 to 3, skewed to the right. Below it five horizontal bars: the normal interval from 0.85 to 2.31, the percentile interval from 0.96 to 2.42, the basic interval from 0.74 to 2.20, the bootstrap-t interval from 0.93 to 3.05, which reaches farthest to the right, and Student's t interval from 0.70 to 2.46."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

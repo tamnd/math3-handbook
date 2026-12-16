@@ -35,7 +35,7 @@ the variance with the divisor $n$ of @def:desc-sample-variance. For the median, 
 For the sleep data, the plug-in mean is $\bar x = 1.58$ and the plug-in variance is $\hat\sigma^2 = 1.3616$. The sample variance is $s^2 = \frac{10}{9} \cdot 1.3616 = 1.5129$, so $s = 1.230$. The plug-in median is $x_{(5)} = 1.3$, and here the usual median $\frac12(x_{(5)} + x_{(6)})$ is also 1.3, because $x_{(5)} = x_{(6)} = 1.3$.
 :::
 
-The usual sample median of an even sample is the mean of the two middle values. It is not exactly a plug-in estimate, but it differs from $x_{(m)}$ by at most the gap between two neighbouring order statistics, which is small for large $n$. The bootstrap does not need the plug-in form: it works with any statistic $\hat\theta = s(x_1, \dots, x_n)$. The plug-in form helps to see why it works.
+The usual median of an even sample, the mean of the two middle values, is not exactly a plug-in estimate. The bootstrap does not need the plug-in form: it works with any statistic $\hat\theta = s(x_1, \dots, x_n)$. The plug-in form helps to see why it works.
 
 ## The bias of a plug-in estimate
 

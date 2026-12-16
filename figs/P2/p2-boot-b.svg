@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.69pt" height="133.91pt" viewBox="0 0 374.69 133.91">
-<!-- figure p2-boot-b from figs/P2/p2-boot-b.py, function bplot; no label -->
-<metadata id="m3-figure">{"name": "p2-boot-b", "source": "figs/P2/p2-boot-b.py", "function": "bplot", "labels": [], "sha256": "7b0b96a7b5756255bc2f3bc0ab029b076bc22523f513d337bb6a909a4067b229", "alt": "Three jagged curves of the bootstrap standard error against the number B of resamples, on a logarithmic scale from 10 to 2000. They start far apart, between about 0.06 and 0.2, and settle near a dashed line at 0.229, the exact value, ending between 0.21 and 0.24. Two grey curves above and below the line form a funnel that narrows like one over the square root of B."}</metadata>
+<!-- figure p2-boot-b from figs/P2/p2-boot-b.py, function bplot; fig:boot-b -->
+<metadata id="m3-figure">{"name": "p2-boot-b", "source": "figs/P2/p2-boot-b.py", "function": "bplot", "labels": ["fig:boot-b"], "sha256": "7b0b96a7b5756255bc2f3bc0ab029b076bc22523f513d337bb6a909a4067b229", "alt": "Three jagged curves of the bootstrap standard error against the number B of resamples, on a logarithmic scale from 10 to 2000. They start far apart, between about 0.06 and 0.2, and settle near a dashed line at 0.229, the exact value, ending between 0.21 and 0.24. Two grey curves above and below the line form a funnel that narrows like one over the square root of B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

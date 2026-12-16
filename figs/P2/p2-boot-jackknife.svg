@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.71pt" height="100.41pt" viewBox="0 0 378.71 100.41">
-<!-- figure p2-boot-jackknife from figs/P2/p2-boot-jackknife.py, function jack; no label -->
-<metadata id="m3-figure">{"name": "p2-boot-jackknife", "source": "figs/P2/p2-boot-jackknife.py", "function": "jack", "labels": [], "sha256": "6fd7f41b51c268a4099ac7d03b4580de70c9a0d17d8c894973ca4e4001f3aed3", "alt": "Two rows of dots on a scale from 1.1 to 1.9. Top row: ten leave-one-out means spread from 1.24 to 1.76 around a mark at 1.58, with two dots on top of each other at 1.61. Bottom row: all ten leave-one-out medians fall on one point at 1.3, drawn as a stack."}</metadata>
+<!-- figure p2-boot-jackknife from figs/P2/p2-boot-jackknife.py, function jack; fig:boot-jackknife -->
+<metadata id="m3-figure">{"name": "p2-boot-jackknife", "source": "figs/P2/p2-boot-jackknife.py", "function": "jack", "labels": ["fig:boot-jackknife"], "sha256": "6fd7f41b51c268a4099ac7d03b4580de70c9a0d17d8c894973ca4e4001f3aed3", "alt": "Two rows of dots on a scale from 1.1 to 1.9. Top row: ten leave-one-out means spread from 1.24 to 1.76 around a mark at 1.58, with two dots on top of each other at 1.61. Bottom row: all ten leave-one-out medians fall on one point at 1.3, drawn as a stack."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

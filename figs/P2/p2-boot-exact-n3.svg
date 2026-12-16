@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.48pt" height="125.98pt" viewBox="0 0 371.48 125.98">
-<!-- figure p2-boot-exact-n3 from figs/P2/p2-boot-exact-n3.py, function exact; no label -->
-<metadata id="m3-figure">{"name": "p2-boot-exact-n3", "source": "figs/P2/p2-boot-exact-n3.py", "function": "exact", "labels": [], "sha256": "818b990b376f90c76505e216a7b634b5ed1bd2313c1fb530b916bdc5e9baca9a", "alt": "A stem plot on a scale from 1 to 6. Ten stems stand at the means of the ten resamples of the data 1, 2, 6. The tallest stem, of height 6 over 27, is at 3, for the resample 1 2 6. Six stems of height 3 over 27 stand at 4/3, 5/3, 8/3, 10/3, 13/3 and 14/3, and three stems of height 1 over 27 at 1, 2 and 6. Each stem is labelled with its resample."}</metadata>
+<!-- figure p2-boot-exact-n3 from figs/P2/p2-boot-exact-n3.py, function exact; fig:boot-exact-n3 -->
+<metadata id="m3-figure">{"name": "p2-boot-exact-n3", "source": "figs/P2/p2-boot-exact-n3.py", "function": "exact", "labels": ["fig:boot-exact-n3"], "sha256": "818b990b376f90c76505e216a7b634b5ed1bd2313c1fb530b916bdc5e9baca9a", "alt": "A stem plot on a scale from 1 to 6. Ten stems stand at the means of the ten resamples of the data 1, 2, 6. The tallest stem, of height 6 over 27, is at 3, for the resample 1 2 6. Six stems of height 3 over 27 stand at 4/3, 5/3, 8/3, 10/3, 13/3 and 14/3, and three stems of height 1 over 27 at 1, 2 and 6. Each stem is labelled with its resample."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

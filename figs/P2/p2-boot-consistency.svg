@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.47pt" height="133.23pt" viewBox="0 0 373.47 133.23">
-<!-- figure p2-boot-consistency from figs/P2/p2-boot-consistency.py, function consistency; no label -->
-<metadata id="m3-figure">{"name": "p2-boot-consistency", "source": "figs/P2/p2-boot-consistency.py", "function": "consistency", "labels": [], "sha256": "c7ef61cdf10b6a1ea3e1b8506ac98cc648e13982a55361a05f2b3ddbe493cc9f", "alt": "Three panels for n equal to 10, 50 and 250. Each shows a smooth distribution function, the true law of the scaled mean error, and a step curve, the bootstrap law from one sample. At n equal to 10 the two curves are visibly apart; at 50 they are closer, and at 250 they nearly coincide."}</metadata>
+<!-- figure p2-boot-consistency from figs/P2/p2-boot-consistency.py, function consistency; fig:boot-consistency -->
+<metadata id="m3-figure">{"name": "p2-boot-consistency", "source": "figs/P2/p2-boot-consistency.py", "function": "consistency", "labels": ["fig:boot-consistency"], "sha256": "c7ef61cdf10b6a1ea3e1b8506ac98cc648e13982a55361a05f2b3ddbe493cc9f", "alt": "Three panels for n equal to 10, 50 and 250. Each shows a smooth distribution function, the true law of the scaled mean error, and a step curve, the bootstrap law from one sample. At n equal to 10 the two curves are visibly apart; at 50 they are closer, and at 250 they nearly coincide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

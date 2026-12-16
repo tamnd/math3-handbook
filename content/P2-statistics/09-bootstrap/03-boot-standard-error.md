@@ -18,7 +18,7 @@ The bias estimate is the plug-in principle once more. The bias $E_F\, s(X) - T(F
 
 For ten values the 92378 distinct resamples can all be listed, with their probabilities from @eq:boot-multinomial. Adding the probabilities of the resamples with equal medians gives the exact bootstrap law of the median, in @fig:boot-median. It sits on only 35 values, because the median of a resample is a data value or the mean of two data values.
 
-::: figure fig:boot-median {fig=p2-boot-median width=0.85}
+::: figure fig:boot-median {fig=p2-boot-median width=0.68}
 The exact bootstrap law of the median of the sleep data, from all 92378 distinct resamples. The atom at 1.3 has the mass 0.308, and the atoms at 1.25 and 1.35 have 0.133 each.
 :::
 
@@ -26,11 +26,7 @@ The exact bootstrap law of the median of the sleep data, from all 92378 distinct
 The bootstrap law of @fig:boot-median has the mean 1.3288 and the standard deviation 0.2286. So the ideal bootstrap standard error of the median is $\operatorname{se}_{\mathrm{boot}} = 0.229$, and the bias estimate is $1.329 - 1.3 = 0.029$. With $B = 200$ resamples, one run with a fixed seed gives $\widehat{\operatorname{se}}_{\mathrm{boot}} = 0.220$, and with $B = 2000$ it gives 0.239. Both are close to the exact value, and the difference between them is Monte Carlo error.
 :::
 
-A bias estimate of 0.029 next to a standard error of 0.229 says that the bias does not matter here. The bias-corrected estimate $\hat\theta - (\bar\theta^* - \hat\theta) = 2\hat\theta - \bar\theta^*$ would be $1.271$. Its own estimate $\bar\theta^*$ carries Monte Carlo error, and the correction adds variance.
-
-::: pitfall pit:boot-bias-correction (A bias correction can raise the error)
-The corrected estimate $2\hat\theta - \bar\theta^*$ has a smaller bias, but often a larger variance than $\hat\theta$. By @thm:pest-bias-variance it lowers the mean squared error only when the bias is large compared with the standard error. When the bias estimate is a small fraction of $\widehat{\operatorname{se}}_{\mathrm{boot}}$, report $\hat\theta$ and its standard error, and do not correct.
-:::
+A bias estimate of 0.029 next to a standard error of 0.229 says that the bias does not matter here. The bias-corrected estimate $\hat\theta - (\bar\theta^* - \hat\theta) = 2\hat\theta - \bar\theta^*$ would be $1.271$. Its own estimate $\bar\theta^*$ carries Monte Carlo error, and the correction adds variance. By @thm:pest-bias-variance a correction lowers the mean squared error only when the bias is large compared with the standard error.
 
 ## The correlation of 15 pairs
 
@@ -40,7 +36,7 @@ The bootstrap of a statistic of pairs resamples pairs, so that each $x_i$ stays 
 Fifteen pairs are simulated from a normal law on $\mathbb{R}^2$ with the correlation 0.6 (seed 15). Their sample correlation is $r = 0.569$. With $B = 2000$ resamples of pairs, $\widehat{\operatorname{se}}_{\mathrm{boot}} = 0.202$. For normal pairs, the delta method of Chapter 2 (@prop:sdist-delta-method) gives the approximation $\frac{1 - \rho^2}{\sqrt n}$, and its plug-in value is $\frac{1 - 0.569^2}{\sqrt{15}} = 0.175$. The bootstrap does not assume normal pairs. @fig:boot-correlation shows the pairs and the replicates.
 :::
 
-::: figure fig:boot-correlation {fig=p2-boot-correlation width=1}
+::: figure fig:boot-correlation {fig=p2-boot-correlation width=0.82}
 (a) Fifteen simulated pairs with the sample correlation $r = 0.569$. (b) The histogram of $r^*$ for 2000 bootstrap samples of pairs. The law is skewed to the left: $r^*$ cannot pass 1, and a few resamples give values below 0.
 :::
 
@@ -52,7 +48,7 @@ By @prop:boot-mc-error the Monte Carlo error falls like $\frac{1}{\sqrt B}$. For
 $$ \operatorname{sd}\big(\widehat{\operatorname{se}}_{\mathrm{boot}} \mid \text{data}\big) \approx \frac{\sqrt{\mu_4 - \sigma^4}}{2\sigma\sqrt B} , $$ {#eq:boot-se-mc}
 which is $\frac{\sigma}{\sqrt{2B}}$ for a normal law (@exr:boot-mc-se). @fig:boot-b shows three runs for the sleep median.
 
-::: figure fig:boot-b {fig=p2-boot-b width=0.85}
+::: figure fig:boot-b {fig=p2-boot-b width=0.68}
 The bootstrap standard error of the median of the sleep data against the number $B$ of resamples, for three runs, on a logarithmic scale. The dashed line is the exact value 0.229. The grey curves are 0.229 plus or minus two Monte Carlo standard deviations from @eq:boot-se-mc.
 :::
 

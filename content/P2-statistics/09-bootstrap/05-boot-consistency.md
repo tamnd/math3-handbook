@@ -37,9 +37,9 @@ almost surely, again by the strong law. So $\hat\rho_n$ stays bounded, $\hat\sig
 Finally put $u = \frac{x}{\sigma}$ and $c = \frac{\sigma}{\hat\sigma_n}$ in @lem:boot-normal-scale. Since $c \to 1$ almost surely, $\sup_x |\Phi(\frac{x}{\hat\sigma_n}) - \Phi(\frac{x}{\sigma})| \to 0$. By the triangle inequality, $\sup_x |\hat H_n(x) - H_n(x)|$ is at most the sum of the three distances, and each tends to 0 almost surely.
 :::
 
-The proof gives a rate: the distance is of order $\frac{1}{\sqrt n}$ times a factor that settles down. The normal approximation $\Phi(\frac{x}{\hat\sigma_n})$ has the same order of error. A finer analysis shows that the bootstrap of the studentized mean does better than the normal approximation for skewed laws, which agrees with the coverage of the bootstrap-t interval in @fig:boot-coverage. We do not prove this. @fig:boot-consistency compares the two functions for exponential samples.
+The proof gives a distance of order $\frac{1}{\sqrt n}$, the same order as the error of the normal approximation. A finer analysis shows that the bootstrap of the studentized mean does better than the normal approximation for skewed laws, which agrees with the coverage of the bootstrap-t interval in @fig:boot-coverage. We do not prove this. @fig:boot-consistency compares the two functions for exponential samples.
 
-::: figure fig:boot-consistency {fig=p2-boot-consistency width=1}
+::: figure fig:boot-consistency {fig=p2-boot-consistency width=0.82}
 The true distribution function of $\sqrt n(\bar X_n - 1)$ for the exponential law with the mean 1 (black) and the bootstrap distribution function from one sample, with $B = 4000$ (blue), for $n = 10$, 50 and 250. The largest vertical distances are about 0.065, 0.038 and 0.010.
 :::
 
@@ -63,7 +63,7 @@ For the true law, $n(\theta - X_{(n)}) > t$ exactly when all $X_i < \theta - \fr
 
 @fig:boot-max shows the jump at 0 for one sample.
 
-::: figure fig:boot-max {fig=p2-boot-max width=0.85}
+::: figure fig:boot-max {fig=p2-boot-max width=0.68}
 For one uniform sample with $n = 50$ and $\theta = 1$: the bootstrap distribution function of $n(X_{(n)} - X_{(n)}^*)$, a step function with a jump of 0.636 at 0, and the true distribution function $1 - (1 - \frac tn)^n$ of $n(1 - X_{(n)})$.
 :::
 

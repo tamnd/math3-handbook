@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.88pt" height="140.43pt" viewBox="0 0 376.88 140.43">
-<!-- figure p2-boot-correlation from figs/P2/p2-boot-correlation.py, function correlation; no label -->
-<metadata id="m3-figure">{"name": "p2-boot-correlation", "source": "figs/P2/p2-boot-correlation.py", "function": "correlation", "labels": [], "sha256": "4b59e41e5be841ac2c41006959508b90c61a54f3da7169c8e13fef91653484a2", "alt": "Left: a scatter of 15 points rising from lower left to upper right. Right: a histogram of 2000 bootstrap correlations between about minus 0.7 and 0.95, with a peak near 0.65 and a long tail to the left. A dashed line marks the sample correlation 0.569."}</metadata>
+<!-- figure p2-boot-correlation from figs/P2/p2-boot-correlation.py, function correlation; fig:boot-correlation -->
+<metadata id="m3-figure">{"name": "p2-boot-correlation", "source": "figs/P2/p2-boot-correlation.py", "function": "correlation", "labels": ["fig:boot-correlation"], "sha256": "4b59e41e5be841ac2c41006959508b90c61a54f3da7169c8e13fef91653484a2", "alt": "Left: a scatter of 15 points rising from lower left to upper right. Right: a histogram of 2000 bootstrap correlations between about minus 0.7 and 0.95, with a peak near 0.65 and a long tail to the left. A dashed line marks the sample correlation 0.569."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
