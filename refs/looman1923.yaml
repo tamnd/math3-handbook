@@ -1,0 +1,9 @@
+key: looman1923
+type: article
+authors: [Herman Looman]
+title: Über die Cauchy-Riemannschen Differentialgleichungen
+journal: Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse
+year: 1923
+pages: 97-108
+open: true
+note: In German. States that a continuous function whose partial derivatives exist everywhere and satisfy the Cauchy-Riemann equations is holomorphic, and gives the function exp(-z^-4) to show that continuity is needed.

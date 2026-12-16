@@ -1,0 +1,9 @@
+key: hurwitz1898
+type: article
+authors: [Adolf Hurwitz]
+title: Über die Composition der quadratischen Formen von beliebig vielen Variabeln
+journal: Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse
+year: 1898
+pages: 309-316
+open: true
+note: In German. Proves that a product of two sums of n squares is a sum of n squares by a bilinear formula only for n = 1, 2, 4 and 8.

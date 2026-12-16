@@ -1,0 +1,5 @@
+title: Complex numbers and holomorphic functions
+budget: 30
+concepts: [complex-field, complex-conjugation, complex-modulus, complex-argument, principal-value-argument, complex-region, extended-complex-plane, riemann-sphere, stereographic-projection, chordal-distance, complex-differentiable, complex-derivative, cauchy-riemann-equations, wirtinger-derivatives, holomorphic-function, entire-function]
+figures: [n5-hol-opening, n5-hol-multiplication, n5-hol-roots, n5-hol-principal-arg, n5-hol-stereographic, n5-hol-sphere-circles, n5-hol-small-square, n5-hol-conjugate, n5-hol-level-curves, n5-hol-inversion]
+sources: [wessel1799, argand1806, gauss1831, riemann1851, looman1923, hurwitz1898, ahlfors1979, steinshakarchi2003, needham2023, mathlib2026]
