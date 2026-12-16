@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.72pt" height="143.57pt" viewBox="0 0 282.72 143.57">
-<!-- figure c1-bap-chebyshev-t from figs/C1/c1-bap-chebyshev-t.py, function chebyshev_t; no label -->
-<metadata id="m3-figure">{"name": "c1-bap-chebyshev-t", "source": "figs/C1/c1-bap-chebyshev-t.py", "function": "chebyshev_t", "labels": [], "sha256": "ca4bff73fc0f2028b2c46bdaec05a91d2bebd6f46a093f2e154dd8c37eef4389", "alt": "A plot over x from -1 to 1 of the Chebyshev polynomials T_1 to T_5. Each one stays between -1 and 1. T_1 is the diagonal and T_k swings k times from one of the lines y = 1, y = -1 to the other. T_5 is drawn in the accent colour, with its five zeros as hollow circles and its six extreme points, at both ends and at four points inside, as dots on the lines y = 1 and y = -1."}</metadata>
+<!-- figure c1-bap-chebyshev-t from figs/C1/c1-bap-chebyshev-t.py, function chebyshev_t; fig:bap-chebyshev-t -->
+<metadata id="m3-figure">{"name": "c1-bap-chebyshev-t", "source": "figs/C1/c1-bap-chebyshev-t.py", "function": "chebyshev_t", "labels": ["fig:bap-chebyshev-t"], "sha256": "ca4bff73fc0f2028b2c46bdaec05a91d2bebd6f46a093f2e154dd8c37eef4389", "alt": "A plot over x from -1 to 1 of the Chebyshev polynomials T_1 to T_5. Each one stays between -1 and 1. T_1 is the diagonal and T_k swings k times from one of the lines y = 1, y = -1 to the other. T_5 is drawn in the accent colour, with its five zeros as hollow circles and its six extreme points, at both ends and at four points inside, as dots on the lines y = 1 and y = -1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

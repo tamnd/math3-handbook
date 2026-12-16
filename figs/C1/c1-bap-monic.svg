@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.87pt" height="136.37pt" viewBox="0 0 281.87 136.37">
-<!-- figure c1-bap-monic from figs/C1/c1-bap-monic.py, function monic; no label -->
-<metadata id="m3-figure">{"name": "c1-bap-monic", "source": "figs/C1/c1-bap-monic.py", "function": "monic", "labels": [], "sha256": "c81d3c527724c61b0ae5fe76d05e32f0c626c0716ad7c999095227e1df2fed92", "alt": "A plot over x from -1 to 1 of two curves of degree 5 that both start with x^5. The accent curve, 2^-4 T_5, swings evenly between the dashed lines at plus and minus 1/16 and touches them six times. The black curve, with equally spaced zeros at -1, -1/2, 0, 1/2 and 1, stays small in the middle but swings out to 0.11 near the two ends."}</metadata>
+<!-- figure c1-bap-monic from figs/C1/c1-bap-monic.py, function monic; fig:bap-monic -->
+<metadata id="m3-figure">{"name": "c1-bap-monic", "source": "figs/C1/c1-bap-monic.py", "function": "monic", "labels": ["fig:bap-monic"], "sha256": "c81d3c527724c61b0ae5fe76d05e32f0c626c0716ad7c999095227e1df2fed92", "alt": "A plot over x from -1 to 1 of two curves of degree 5 that both start with x^5. The accent curve, 2^-4 T_5, swings evenly between the dashed lines at plus and minus 1/16 and touches them six times. The black curve, with equally spaced zeros at -1, -1/2, 0, 1/2 and 1, stays small in the middle but swings out to 0.11 near the two ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

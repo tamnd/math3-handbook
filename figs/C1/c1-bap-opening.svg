@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.13pt" height="135.3pt" viewBox="0 0 378.13 135.3">
-<!-- figure c1-bap-opening from figs/C1/c1-bap-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "c1-bap-opening", "source": "figs/C1/c1-bap-opening.py", "function": "opening", "labels": [], "sha256": "1c2e91c219081d753eb4aa63f1ad7b5612e36f45793acd4a4a112d30f78231b5", "alt": "A plot over x from -1 to 1 of a wavy error curve between two dashed horizontal lines at plus and minus 5.47 times 10^-4. The curve touches the lines six times, alternately the upper and the lower one, at both ends and at four points inside; these six points are marked with dots."}</metadata>
+<!-- figure c1-bap-opening from figs/C1/c1-bap-opening.py, function opening; fig:bap-opening -->
+<metadata id="m3-figure">{"name": "c1-bap-opening", "source": "figs/C1/c1-bap-opening.py", "function": "opening", "labels": ["fig:bap-opening"], "sha256": "1c2e91c219081d753eb4aa63f1ad7b5612e36f45793acd4a4a112d30f78231b5", "alt": "A plot over x from -1 to 1 of a wavy error curve between two dashed horizontal lines at plus and minus 5.47 times 10^-4. The curve touches the lines six times, alternately the upper and the lower one, at both ends and at four points inside; these six points are marked with dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

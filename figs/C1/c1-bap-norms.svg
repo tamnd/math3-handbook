@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.85pt" height="143.57pt" viewBox="0 0 374.85 143.57">
-<!-- figure c1-bap-norms from figs/C1/c1-bap-norms.py, function norms; no label -->
-<metadata id="m3-figure">{"name": "c1-bap-norms", "source": "figs/C1/c1-bap-norms.py", "function": "norms", "labels": [], "sha256": "d14c5a8a8402f110fdd7aa55e9580a49fe57650be1a0cf38a3e9c2923701ccb6", "alt": "A plot over x from -1 to 1 of three error curves, each shaped like a U that is lower in the middle. The accent curve, of the best line in the max norm, stays between -0.28 and 0.28 and touches these values three times, at the three dots. The black curve, of the least squares line, reaches 0.44 at x = 1. The dashed curve, of the best line in the 1-norm, crosses zero at -1/2 and 1/2 and reaches 0.55 at x = 1."}</metadata>
+<!-- figure c1-bap-norms from figs/C1/c1-bap-norms.py, function norms; fig:bap-norms -->
+<metadata id="m3-figure">{"name": "c1-bap-norms", "source": "figs/C1/c1-bap-norms.py", "function": "norms", "labels": ["fig:bap-norms"], "sha256": "d14c5a8a8402f110fdd7aa55e9580a49fe57650be1a0cf38a3e9c2923701ccb6", "alt": "A plot over x from -1 to 1 of three error curves, each shaped like a U that is lower in the middle. The accent curve, of the best line in the max norm, stays between -0.28 and 0.28 and touches these values three times, at the three dots. The black curve, of the least squares line, reaches 0.44 at x = 1. The dashed curve, of the best line in the 1-norm, crosses zero at -1/2 and 1/2 and reaches 0.55 at x = 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

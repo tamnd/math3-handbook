@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.78pt" height="150.75pt" viewBox="0 0 374.78 150.75">
-<!-- figure c1-bap-near-best from figs/C1/c1-bap-near-best.py, function near_best; no label -->
-<metadata id="m3-figure">{"name": "c1-bap-near-best", "source": "figs/C1/c1-bap-near-best.py", "function": "near_best", "labels": [], "sha256": "f0e5f671853fb2ce21017582046287324ac6ac8c8e2c3f97150fa45ce381ec6e", "alt": "A plot against n from 0 to 40 on a scale of powers of ten from 10^-16 to 1. For e^x the dots for the best error and the hollow dots for the Chebyshev interpolant fall steeply together and reach 10^-14 by n = 12. For Runge's function, in the accent colour, both fall slowly along straight lines to about 10^-4 at n = 40. In both cases the interpolant error is at most about twice the best error."}</metadata>
+<!-- figure c1-bap-near-best from figs/C1/c1-bap-near-best.py, function near_best; fig:bap-near-best -->
+<metadata id="m3-figure">{"name": "c1-bap-near-best", "source": "figs/C1/c1-bap-near-best.py", "function": "near_best", "labels": ["fig:bap-near-best"], "sha256": "f0e5f671853fb2ce21017582046287324ac6ac8c8e2c3f97150fa45ce381ec6e", "alt": "A plot against n from 0 to 40 on a scale of powers of ten from 10^-16 to 1. For e^x the dots for the best error and the hollow dots for the Chebyshev interpolant fall steeply together and reach 10^-14 by n = 12. For Runge's function, in the accent colour, both fall slowly along straight lines to about 10^-4 at n = 40. In both cases the interpolant error is at most about twice the best error."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

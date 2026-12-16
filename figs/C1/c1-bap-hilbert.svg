@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.63pt" height="142.5pt" viewBox="0 0 279.63 142.5">
-<!-- figure c1-bap-hilbert from figs/C1/c1-bap-hilbert.py, function hilbert; no label -->
-<metadata id="m3-figure">{"name": "c1-bap-hilbert", "source": "figs/C1/c1-bap-hilbert.py", "function": "hilbert", "labels": [], "sha256": "ba347b0cc1e3baebcfc406e30b09d8b1208e85c894aae6c8770a788132133013", "alt": "A plot of the condition number of the Hilbert matrix against n from 1 to 14 on a scale of powers of ten from 1 to 10^20. The dots lie close to a straight line and pass 10^16, the inverse of the unit roundoff, at n = 12. A dashed horizontal line marks 10^16."}</metadata>
+<!-- figure c1-bap-hilbert from figs/C1/c1-bap-hilbert.py, function hilbert; fig:bap-hilbert -->
+<metadata id="m3-figure">{"name": "c1-bap-hilbert", "source": "figs/C1/c1-bap-hilbert.py", "function": "hilbert", "labels": ["fig:bap-hilbert"], "sha256": "ba347b0cc1e3baebcfc406e30b09d8b1208e85c894aae6c8770a788132133013", "alt": "A plot of the condition number of the Hilbert matrix against n from 1 to 14 on a scale of powers of ten from 1 to 10^20. The dots lie close to a straight line and pass 10^16, the inverse of the unit roundoff, at n = 12. A dashed horizontal line marks 10^16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

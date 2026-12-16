@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.13pt" height="142.92pt" viewBox="0 0 281.13 142.92">
-<!-- figure c1-bap-legendre from figs/C1/c1-bap-legendre.py, function legendre; no label -->
-<metadata id="m3-figure">{"name": "c1-bap-legendre", "source": "figs/C1/c1-bap-legendre.py", "function": "legendre", "labels": [], "sha256": "2b6bd63ce0d8c0f8123d64658cd9bf89afd4dca5d58d306370ec6d26d6c6db75", "alt": "A plot over x from -1 to 1 of six polynomial curves, all equal to 1 at x = 1. The constant P_0 is a horizontal line at 1 and P_1 is the diagonal. The curve P_k crosses zero k times and wiggles between -1 and 1; P_5 is drawn in the accent colour."}</metadata>
+<!-- figure c1-bap-legendre from figs/C1/c1-bap-legendre.py, function legendre; fig:bap-legendre -->
+<metadata id="m3-figure">{"name": "c1-bap-legendre", "source": "figs/C1/c1-bap-legendre.py", "function": "legendre", "labels": ["fig:bap-legendre"], "sha256": "2b6bd63ce0d8c0f8123d64658cd9bf89afd4dca5d58d306370ec6d26d6c6db75", "alt": "A plot over x from -1 to 1 of six polynomial curves, all equal to 1 at x = 1. The constant P_0 is a horizontal line at 1 and P_1 is the diagonal. The curve P_k crosses zero k times and wiggles between -1 and 1; P_5 is drawn in the accent colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

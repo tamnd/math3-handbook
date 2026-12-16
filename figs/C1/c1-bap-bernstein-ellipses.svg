@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.74pt" height="168.64pt" viewBox="0 0 256.74 168.64">
-<!-- figure c1-bap-bernstein-ellipses from figs/C1/c1-bap-bernstein-ellipses.py, function ellipses; no label -->
-<metadata id="m3-figure">{"name": "c1-bap-bernstein-ellipses", "source": "figs/C1/c1-bap-bernstein-ellipses.py", "function": "ellipses", "labels": [], "sha256": "2cc9db2fc41fa703779b087149c0f6300c650118befe90f24df7bed3d9e26e5f", "alt": "The complex plane from -1.4 to 1.4 across and -0.8 to 0.8 up. The interval from -1 to 1 on the real axis is drawn thick. Around it lie three nested ellipses with foci -1 and 1, labelled rho = 1.22, 1.5 and 2 from the inside out. The inner one, in the accent colour, passes through the two marked poles at i/5 and -i/5."}</metadata>
+<!-- figure c1-bap-bernstein-ellipses from figs/C1/c1-bap-bernstein-ellipses.py, function ellipses; fig:bap-bernstein-ellipses -->
+<metadata id="m3-figure">{"name": "c1-bap-bernstein-ellipses", "source": "figs/C1/c1-bap-bernstein-ellipses.py", "function": "ellipses", "labels": ["fig:bap-bernstein-ellipses"], "sha256": "2cc9db2fc41fa703779b087149c0f6300c650118befe90f24df7bed3d9e26e5f", "alt": "The complex plane from -1.4 to 1.4 across and -0.8 to 0.8 up. The interval from -1 to 1 on the real axis is drawn thick. Around it lie three nested ellipses with foci -1 and 1, labelled rho = 1.22, 1.5 and 2 from the inside out. The inner one, in the accent colour, passes through the two marked poles at i/5 and -i/5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
