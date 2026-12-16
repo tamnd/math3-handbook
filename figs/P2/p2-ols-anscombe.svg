@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.67pt" height="104.59pt" viewBox="0 0 376.67 104.59">
-<!-- figure p2-ols-anscombe from figs/P2/p2-ols-anscombe.py, function anscombe; no label -->
-<metadata id="m3-figure">{"name": "p2-ols-anscombe", "source": "figs/P2/p2-ols-anscombe.py", "function": "anscombe", "labels": [], "sha256": "aa9d76ee45edfe851ea41ac1e2f543a3e71f6232e44127daae6803ef4400aa7e", "alt": "Four small scatter plots, each with the same rising line. (a) Points scattered round the line. (b) Points on a smooth arch. (c) Ten points on a straight line of smaller slope and one point far above it, ringed. (d) Ten points stacked at x equal to 8 and one point far to the right at x equal to 19, ringed."}</metadata>
+<!-- figure p2-ols-anscombe from figs/P2/p2-ols-anscombe.py, function anscombe; fig:ols-anscombe -->
+<metadata id="m3-figure">{"name": "p2-ols-anscombe", "source": "figs/P2/p2-ols-anscombe.py", "function": "anscombe", "labels": ["fig:ols-anscombe"], "sha256": "aa9d76ee45edfe851ea41ac1e2f543a3e71f6232e44127daae6803ef4400aa7e", "alt": "Four small scatter plots, each with the same rising line. (a) Points scattered round the line. (b) Points on a smooth arch. (c) Ten points on a straight line of smaller slope and one point far above it, ringed. (d) Ten points stacked at x equal to 8 and one point far to the right at x equal to 19, ringed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

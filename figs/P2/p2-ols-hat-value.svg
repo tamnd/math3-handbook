@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.67pt" height="129.79pt" viewBox="0 0 376.67 129.79">
-<!-- figure p2-ols-hat-value from figs/P2/p2-ols-hat-value.py, function hat_value; no label -->
-<metadata id="m3-figure">{"name": "p2-ols-hat-value", "source": "figs/P2/p2-ols-hat-value.py", "function": "hat_value", "labels": [], "sha256": "7b3f31faf9122b0025053b85b4dbd8f9a979739b679873213d72e7c953e30378", "alt": "Two scatter plots of the same eleven points with a dashed line, plus a twelfth point far to the right at x equal to 24. (a) The new point lies on the dashed line, and the solid fit with it is the same line. (b) The new point lies far below the dashed line, and the solid fit with it is pulled down to an almost flat line that passes near it."}</metadata>
+<!-- figure p2-ols-hat-value from figs/P2/p2-ols-hat-value.py, function hat_value; fig:ols-hat-value -->
+<metadata id="m3-figure">{"name": "p2-ols-hat-value", "source": "figs/P2/p2-ols-hat-value.py", "function": "hat_value", "labels": ["fig:ols-hat-value"], "sha256": "7b3f31faf9122b0025053b85b4dbd8f9a979739b679873213d72e7c953e30378", "alt": "Two scatter plots of the same eleven points with a dashed line, plus a twelfth point far to the right at x equal to 24. (a) The new point lies on the dashed line, and the solid fit with it is the same line. (b) The new point lies far below the dashed line, and the solid fit with it is pulled down to an almost flat line that passes near it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

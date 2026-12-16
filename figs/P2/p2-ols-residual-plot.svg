@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.51pt" height="119.28pt" viewBox="0 0 376.51 119.28">
-<!-- figure p2-ols-residual-plot from figs/P2/p2-ols-residual-plot.py, function residual_plot; no label -->
-<metadata id="m3-figure">{"name": "p2-ols-residual-plot", "source": "figs/P2/p2-ols-residual-plot.py", "function": "residual_plot", "labels": [], "sha256": "260598caf393201817a2a7e1f98a74ca8355c4e48523cb2d240f588a5e6b283b", "alt": "Three panels. (a) Eleven points on an arch that rises and then flattens, with a straight line and a parabola; the parabola passes through every point. (b) The residuals of the line against x lie on an arch: negative at both ends and positive in the middle. (c) The residuals of the parabola all lie on the zero line."}</metadata>
+<!-- figure p2-ols-residual-plot from figs/P2/p2-ols-residual-plot.py, function residual_plot; fig:ols-residual-plot -->
+<metadata id="m3-figure">{"name": "p2-ols-residual-plot", "source": "figs/P2/p2-ols-residual-plot.py", "function": "residual_plot", "labels": ["fig:ols-residual-plot"], "sha256": "260598caf393201817a2a7e1f98a74ca8355c4e48523cb2d240f588a5e6b283b", "alt": "Three panels. (a) Eleven points on an arch that rises and then flattens, with a straight line and a parabola; the parabola passes through every point. (b) The residuals of the line against x lie on an arch: negative at both ends and positive in the middle. (c) The residuals of the parabola all lie on the zero line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

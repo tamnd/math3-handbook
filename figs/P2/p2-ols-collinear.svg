@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.07pt" height="170.58pt" viewBox="0 0 348.07 170.58">
-<!-- figure p2-ols-collinear from figs/P2/p2-ols-collinear.py, function collinear; no label -->
-<metadata id="m3-figure">{"name": "p2-ols-collinear", "source": "figs/P2/p2-ols-collinear.py", "function": "collinear", "labels": [], "sha256": "ca911540b6d93b744af880ad89302578b40a334dfd0e2e42b9ffe7a91734a5d8", "alt": "Two scatter plots of 200 estimated pairs b1, b2, each with an ellipse. (a) A small round cloud near the point (1, 1). (b) A long thin cloud along a falling diagonal through (1, 1), reaching from about -1 to 3 on each axis."}</metadata>
+<!-- figure p2-ols-collinear from figs/P2/p2-ols-collinear.py, function collinear; fig:ols-collinear -->
+<metadata id="m3-figure">{"name": "p2-ols-collinear", "source": "figs/P2/p2-ols-collinear.py", "function": "collinear", "labels": ["fig:ols-collinear"], "sha256": "ca911540b6d93b744af880ad89302578b40a334dfd0e2e42b9ffe7a91734a5d8", "alt": "Two scatter plots of 200 estimated pairs b1, b2, each with an ellipse. (a) A small round cloud near the point (1, 1). (b) A long thin cloud along a falling diagonal through (1, 1), reaching from about -1 to 3 on each axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

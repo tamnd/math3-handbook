@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.32pt" height="130.09pt" viewBox="0 0 374.32 130.09">
-<!-- figure p2-ols-overfit from figs/P2/p2-ols-overfit.py, function overfit; no label -->
-<metadata id="m3-figure">{"name": "p2-ols-overfit", "source": "figs/P2/p2-ols-overfit.py", "function": "overfit", "labels": [], "sha256": "f00f7c4f98e082e9e7fa1c695bbae734092e24adf4129d37f699b5c067fcc5f6", "alt": "Two panels. (a) Fifteen points that follow a sine shape on the interval from -0.7 to 0.9, with a straight line that misses the bends, a cubic that follows them, and a degree 9 curve that bends to pass close to each point. (b) Against the degree 0 to 9, the training error falls all the way, while the cross-validation error falls to its lowest value 0.045 at degree 3 and then rises to 0.87 at degree 9."}</metadata>
+<!-- figure p2-ols-overfit from figs/P2/p2-ols-overfit.py, function overfit; fig:ols-overfit -->
+<metadata id="m3-figure">{"name": "p2-ols-overfit", "source": "figs/P2/p2-ols-overfit.py", "function": "overfit", "labels": ["fig:ols-overfit"], "sha256": "f00f7c4f98e082e9e7fa1c695bbae734092e24adf4129d37f699b5c067fcc5f6", "alt": "Two panels. (a) Fifteen points that follow a sine shape on the interval from -0.7 to 0.9, with a straight line that misses the bends, a cubic that follows them, and a degree 9 curve that bends to pass close to each point. (b) Against the degree 0 to 9, the training error falls all the way, while the cross-validation error falls to its lowest value 0.045 at degree 3 and then rises to 0.87 at degree 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

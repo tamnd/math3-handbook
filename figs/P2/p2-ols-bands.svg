@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.11pt" height="147.35pt" viewBox="0 0 374.11 147.35">
-<!-- figure p2-ols-bands from figs/P2/p2-ols-bands.py, function bands; no label -->
-<metadata id="m3-figure">{"name": "p2-ols-bands", "source": "figs/P2/p2-ols-bands.py", "function": "bands", "labels": [], "sha256": "f080951d4da1bcd432e35f165a819927bd802fffe0e22eefa7b68f989687b7d6", "alt": "Eleven points with a rising line. A narrow band round the line is waist-shaped, narrowest at x equal to 9 and wider at the ends. A wide band round it holds all eleven points."}</metadata>
+<!-- figure p2-ols-bands from figs/P2/p2-ols-bands.py, function bands; fig:ols-bands -->
+<metadata id="m3-figure">{"name": "p2-ols-bands", "source": "figs/P2/p2-ols-bands.py", "function": "bands", "labels": ["fig:ols-bands"], "sha256": "f080951d4da1bcd432e35f165a819927bd802fffe0e22eefa7b68f989687b7d6", "alt": "Eleven points with a rising line. A narrow band round the line is waist-shaped, narrowest at x equal to 9 and wider at the ends. A wide band round it holds all eleven points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

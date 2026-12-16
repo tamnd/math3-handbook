@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.94pt" height="157pt" viewBox="0 0 375.94 157">
-<!-- figure p2-ols-opening from figs/P2/p2-ols-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "p2-ols-opening", "source": "figs/P2/p2-ols-opening.py", "function": "opening", "labels": [], "sha256": "43ae1793a2ea45607e73f4623a8381702765dad05bb7652bc7908bc8d96e3e05", "alt": "A cloud of 150 points, the height of a father across and the height of his son up, both from 150 to 200 cm. A solid line rises through the cloud at about half the slope of a dashed line; the two lines cross at the centre of the cloud."}</metadata>
+<!-- figure p2-ols-opening from figs/P2/p2-ols-opening.py, function opening; fig:ols-opening -->
+<metadata id="m3-figure">{"name": "p2-ols-opening", "source": "figs/P2/p2-ols-opening.py", "function": "opening", "labels": ["fig:ols-opening"], "sha256": "43ae1793a2ea45607e73f4623a8381702765dad05bb7652bc7908bc8d96e3e05", "alt": "A cloud of 150 points, the height of a father across and the height of his son up, both from 150 to 200 cm. A solid line rises through the cloud at about half the slope of a dashed line; the two lines cross at the centre of the cloud."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

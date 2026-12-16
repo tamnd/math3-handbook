@@ -41,18 +41,18 @@ Written by `mhb figs --index --volume P2`; do not edit. Each picture is drawn fr
 | <img src="p2-mle-profile.svg" width="220" alt="p2-mle-profile"><br>p2-mle-profile | [p2-mle-profile.py `profile`](p2-mle-profile.py#L49) | fig:mle-profile | [P2-statistics/04-maximum-likelihood/08-mle-standard-errors.md:52](../../content/P2-statistics/04-maximum-likelihood/08-mle-standard-errors.md#L52) |
 | <img src="p2-mle-score.svg" width="220" alt="p2-mle-score"><br>p2-mle-score | [p2-mle-score.py `score_fig`](p2-mle-score.py#L43) | fig:mle-score | [P2-statistics/04-maximum-likelihood/03-mle-information.md:21](../../content/P2-statistics/04-maximum-likelihood/03-mle-information.md#L21) |
 | <img src="p2-mle-uniform.svg" width="220" alt="p2-mle-uniform"><br>p2-mle-uniform | [p2-mle-uniform.py `uniform`](p2-mle-uniform.py#L31) | fig:mle-uniform | [P2-statistics/04-maximum-likelihood/02-mle-estimators.md:51](../../content/P2-statistics/04-maximum-likelihood/02-mle-estimators.md#L51) |
-| <img src="p2-ols-anscombe.svg" width="220" alt="p2-ols-anscombe"><br>p2-ols-anscombe | [p2-ols-anscombe.py `anscombe`](p2-ols-anscombe.py#L30) |  |  |
-| <img src="p2-ols-bands.svg" width="220" alt="p2-ols-bands"><br>p2-ols-bands | [p2-ols-bands.py `bands`](p2-ols-bands.py#L48) |  |  |
-| <img src="p2-ols-collinear.svg" width="220" alt="p2-ols-collinear"><br>p2-ols-collinear | [p2-ols-collinear.py `collinear`](p2-ols-collinear.py#L46) |  |  |
-| <img src="p2-ols-cooks.svg" width="220" alt="p2-ols-cooks"><br>p2-ols-cooks | [p2-ols-cooks.py `cooks`](p2-ols-cooks.py#L31) |  |  |
-| <img src="p2-ols-geometry.svg" width="220" alt="p2-ols-geometry"><br>p2-ols-geometry | [p2-ols-geometry.py `geometry`](p2-ols-geometry.py#L47) |  |  |
-| <img src="p2-ols-hat-value.svg" width="220" alt="p2-ols-hat-value"><br>p2-ols-hat-value | [p2-ols-hat-value.py `hat_value`](p2-ols-hat-value.py#L33) |  |  |
-| <img src="p2-ols-opening.svg" width="220" alt="p2-ols-opening"><br>p2-ols-opening | [p2-ols-opening.py `opening`](p2-ols-opening.py#L32) |  |  |
-| <img src="p2-ols-overfit.svg" width="220" alt="p2-ols-overfit"><br>p2-ols-overfit | [p2-ols-overfit.py `overfit`](p2-ols-overfit.py#L42) |  |  |
-| <img src="p2-ols-residual-plot.svg" width="220" alt="p2-ols-residual-plot"><br>p2-ols-residual-plot | [p2-ols-residual-plot.py `residual_plot`](p2-ols-residual-plot.py#L28) |  |  |
-| <img src="p2-ols-residuals.svg" width="220" alt="p2-ols-residuals"><br>p2-ols-residuals | [p2-ols-residuals.py `residuals`](p2-ols-residuals.py#L27) |  |  |
-| <img src="p2-ols-ridge-path.svg" width="220" alt="p2-ols-ridge-path"><br>p2-ols-ridge-path | [p2-ols-ridge-path.py `ridge_path`](p2-ols-ridge-path.py#L50) |  |  |
-| <img src="p2-ols-sampling.svg" width="220" alt="p2-ols-sampling"><br>p2-ols-sampling | [p2-ols-sampling.py `sampling`](p2-ols-sampling.py#L40) |  |  |
+| <img src="p2-ols-anscombe.svg" width="220" alt="p2-ols-anscombe"><br>p2-ols-anscombe | [p2-ols-anscombe.py `anscombe`](p2-ols-anscombe.py#L30) | fig:ols-anscombe | [P2-statistics/10-least-squares-regression/06-ols-diagnostics.md:11](../../content/P2-statistics/10-least-squares-regression/06-ols-diagnostics.md#L11) |
+| <img src="p2-ols-bands.svg" width="220" alt="p2-ols-bands"><br>p2-ols-bands | [p2-ols-bands.py `bands`](p2-ols-bands.py#L48) | fig:ols-bands | [P2-statistics/10-least-squares-regression/05-ols-inference.md:73](../../content/P2-statistics/10-least-squares-regression/05-ols-inference.md#L73) |
+| <img src="p2-ols-collinear.svg" width="220" alt="p2-ols-collinear"><br>p2-ols-collinear | [p2-ols-collinear.py `collinear`](p2-ols-collinear.py#L46) | fig:ols-collinear | [P2-statistics/10-least-squares-regression/07-ols-ridge.md:13](../../content/P2-statistics/10-least-squares-regression/07-ols-ridge.md#L13) |
+| <img src="p2-ols-cooks.svg" width="220" alt="p2-ols-cooks"><br>p2-ols-cooks | [p2-ols-cooks.py `cooks`](p2-ols-cooks.py#L31) | fig:ols-cooks | [P2-statistics/10-least-squares-regression/06-ols-diagnostics.md:83](../../content/P2-statistics/10-least-squares-regression/06-ols-diagnostics.md#L83) |
+| <img src="p2-ols-geometry.svg" width="220" alt="p2-ols-geometry"><br>p2-ols-geometry | [p2-ols-geometry.py `geometry`](p2-ols-geometry.py#L47) | fig:ols-geometry | [P2-statistics/10-least-squares-regression/03-ols-estimator.md:76](../../content/P2-statistics/10-least-squares-regression/03-ols-estimator.md#L76) |
+| <img src="p2-ols-hat-value.svg" width="220" alt="p2-ols-hat-value"><br>p2-ols-hat-value | [p2-ols-hat-value.py `hat_value`](p2-ols-hat-value.py#L33) | fig:ols-hat-value | [P2-statistics/10-least-squares-regression/06-ols-diagnostics.md:41](../../content/P2-statistics/10-least-squares-regression/06-ols-diagnostics.md#L41) |
+| <img src="p2-ols-opening.svg" width="220" alt="p2-ols-opening"><br>p2-ols-opening | [p2-ols-opening.py `opening`](p2-ols-opening.py#L32) | fig:ols-opening | [P2-statistics/10-least-squares-regression/index.md:7](../../content/P2-statistics/10-least-squares-regression/index.md#L7) |
+| <img src="p2-ols-overfit.svg" width="220" alt="p2-ols-overfit"><br>p2-ols-overfit | [p2-ols-overfit.py `overfit`](p2-ols-overfit.py#L42) | fig:ols-overfit | [P2-statistics/10-least-squares-regression/08-ols-model-choice.md:13](../../content/P2-statistics/10-least-squares-regression/08-ols-model-choice.md#L13) |
+| <img src="p2-ols-residual-plot.svg" width="220" alt="p2-ols-residual-plot"><br>p2-ols-residual-plot | [p2-ols-residual-plot.py `residual_plot`](p2-ols-residual-plot.py#L28) | fig:ols-residual-plot | [P2-statistics/10-least-squares-regression/02-ols-model.md:37](../../content/P2-statistics/10-least-squares-regression/02-ols-model.md#L37) |
+| <img src="p2-ols-residuals.svg" width="220" alt="p2-ols-residuals"><br>p2-ols-residuals | [p2-ols-residuals.py `residuals`](p2-ols-residuals.py#L27) | fig:ols-residuals | [P2-statistics/10-least-squares-regression/01-ols-line.md:29](../../content/P2-statistics/10-least-squares-regression/01-ols-line.md#L29) |
+| <img src="p2-ols-ridge-path.svg" width="220" alt="p2-ols-ridge-path"><br>p2-ols-ridge-path | [p2-ols-ridge-path.py `ridge_path`](p2-ols-ridge-path.py#L50) | fig:ols-ridge-path | [P2-statistics/10-least-squares-regression/07-ols-ridge.md:75](../../content/P2-statistics/10-least-squares-regression/07-ols-ridge.md#L75) |
+| <img src="p2-ols-sampling.svg" width="220" alt="p2-ols-sampling"><br>p2-ols-sampling | [p2-ols-sampling.py `sampling`](p2-ols-sampling.py#L40) | fig:ols-sampling | [P2-statistics/10-least-squares-regression/04-ols-moments.md:67](../../content/P2-statistics/10-least-squares-regression/04-ols-moments.md#L67) |
 | <img src="p2-pest-bias-variance.svg" width="220" alt="p2-pest-bias-variance"><br>p2-pest-bias-variance | [p2-pest-bias-variance.py `bias_variance`](p2-pest-bias-variance.py#L29) | fig:pest-bias-variance | [P2-statistics/03-point-estimation/02-pest-estimators.md:65](../../content/P2-statistics/03-point-estimation/02-pest-estimators.md#L65) |
 | <img src="p2-pest-capture.svg" width="220" alt="p2-pest-capture"><br>p2-pest-capture | [p2-pest-capture.py `capture`](p2-pest-capture.py#L35) | fig:pest-capture | [P2-statistics/03-point-estimation/01-pest-models.md:11](../../content/P2-statistics/03-point-estimation/01-pest-models.md#L11) |
 | <img src="p2-pest-consistency.svg" width="220" alt="p2-pest-consistency"><br>p2-pest-consistency | [p2-pest-consistency.py `consistency`](p2-pest-consistency.py#L37) | fig:pest-consistency | [P2-statistics/03-point-estimation/03-pest-consistency.md:7](../../content/P2-statistics/03-point-estimation/03-pest-consistency.md#L7) |
@@ -80,15 +80,4 @@ Written by `mhb figs --index --volume P2`; do not edit. Each picture is drawn fr
 
 ## Figures no text uses
 
-- p2-ols-anscombe
-- p2-ols-bands
-- p2-ols-collinear
-- p2-ols-cooks
-- p2-ols-geometry
-- p2-ols-hat-value
-- p2-ols-opening
-- p2-ols-overfit
-- p2-ols-residual-plot
-- p2-ols-residuals
-- p2-ols-ridge-path
-- p2-ols-sampling
+None.

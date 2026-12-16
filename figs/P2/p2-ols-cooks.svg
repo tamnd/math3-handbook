@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.49pt" height="109.9pt" viewBox="0 0 371.49 109.9">
-<!-- figure p2-ols-cooks from figs/P2/p2-ols-cooks.py, function cooks; no label -->
-<metadata id="m3-figure">{"name": "p2-ols-cooks", "source": "figs/P2/p2-ols-cooks.py", "function": "cooks", "labels": [], "sha256": "2ec4de3fd990463fd81e514049a2985e87d66b53923ac55195bcebd17c15bf76", "alt": "Two stem plots of Cook's distance against the index of the point, 1 to 11. (a) Set 1: all stems below 0.5. (b) Set 3: one stem, at index 3, rises to 1.39, and all others stay below 0.31."}</metadata>
+<!-- figure p2-ols-cooks from figs/P2/p2-ols-cooks.py, function cooks; fig:ols-cooks -->
+<metadata id="m3-figure">{"name": "p2-ols-cooks", "source": "figs/P2/p2-ols-cooks.py", "function": "cooks", "labels": ["fig:ols-cooks"], "sha256": "2ec4de3fd990463fd81e514049a2985e87d66b53923ac55195bcebd17c15bf76", "alt": "Two stem plots of Cook's distance against the index of the point, 1 to 11. (a) Set 1: all stems below 0.5. (b) Set 3: one stem, at index 3, rises to 1.39, and all others stay below 0.31."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

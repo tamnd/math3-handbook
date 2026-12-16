@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.41pt" height="135.83pt" viewBox="0 0 380.41 135.83">
-<!-- figure p2-ols-ridge-path from figs/P2/p2-ols-ridge-path.py, function ridge_path; no label -->
-<metadata id="m3-figure">{"name": "p2-ols-ridge-path", "source": "figs/P2/p2-ols-ridge-path.py", "function": "ridge_path", "labels": [], "sha256": "a7c85a9d5206461b9c2c64fc2edff1cc45e9f7311305b016f2362e2e6a40cc9c", "alt": "Two panels against log base 10 of lambda from -2 to 3. (a) Three coefficient curves start at 0.35, 1.54 and 1.20, come together near 0.8 to 0.9 when lambda is about 10, and fall to 0 as lambda grows. (b) The mean squared error curve starts at 1.11, falls to a minimum of 0.10 near lambda 5, then rises; it is the sum of a falling variance curve and a rising squared bias curve."}</metadata>
+<!-- figure p2-ols-ridge-path from figs/P2/p2-ols-ridge-path.py, function ridge_path; fig:ols-ridge-path -->
+<metadata id="m3-figure">{"name": "p2-ols-ridge-path", "source": "figs/P2/p2-ols-ridge-path.py", "function": "ridge_path", "labels": ["fig:ols-ridge-path"], "sha256": "a7c85a9d5206461b9c2c64fc2edff1cc45e9f7311305b016f2362e2e6a40cc9c", "alt": "Two panels against log base 10 of lambda from -2 to 3. (a) Three coefficient curves start at 0.35, 1.54 and 1.20, come together near 0.8 to 0.9 when lambda is about 10, and fall to 0 as lambda grows. (b) The mean squared error curve starts at 1.11, falls to a minimum of 0.10 near lambda 5, then rises; it is the sum of a falling variance curve and a rising squared bias curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

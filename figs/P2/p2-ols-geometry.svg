@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="160.91pt" viewBox="0 0 377.37 160.91">
-<!-- figure p2-ols-geometry from figs/P2/p2-ols-geometry.py, function geometry; no label -->
-<metadata id="m3-figure">{"name": "p2-ols-geometry", "source": "figs/P2/p2-ols-geometry.py", "function": "geometry", "labels": [], "sha256": "65cca523189cd1a4ff82961b1a8fa322fe856aef1c6a39a4d02a0a7fe9973d6d", "alt": "A tilted plane through the origin, labelled the column space of X, with two arrows in it for the columns. An arrow y leaves the plane. Its foot in the plane is the arrow y-hat, and the segment e from y-hat up to y meets the plane at a right angle."}</metadata>
+<!-- figure p2-ols-geometry from figs/P2/p2-ols-geometry.py, function geometry; fig:ols-geometry -->
+<metadata id="m3-figure">{"name": "p2-ols-geometry", "source": "figs/P2/p2-ols-geometry.py", "function": "geometry", "labels": ["fig:ols-geometry"], "sha256": "65cca523189cd1a4ff82961b1a8fa322fe856aef1c6a39a4d02a0a7fe9973d6d", "alt": "A tilted plane through the origin, labelled the column space of X, with two arrows in it for the columns. An arrow y leaves the plane. Its foot in the plane is the arrow y-hat, and the segment e from y-hat up to y meets the plane at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

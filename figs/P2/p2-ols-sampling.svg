@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.04pt" height="142.05pt" viewBox="0 0 372.04 142.05">
-<!-- figure p2-ols-sampling from figs/P2/p2-ols-sampling.py, function sampling; no label -->
-<metadata id="m3-figure">{"name": "p2-ols-sampling", "source": "figs/P2/p2-ols-sampling.py", "function": "sampling", "labels": [], "sha256": "bf21bc3d63fc3c898e62d5afd3fc5672f876252f43b01a1ca8d06e935b338a3c", "alt": "Two panels. (a) Thirty thin straight lines that fan out around a thick true line, closer together in the middle of the x range than at its ends. (b) Thirty points scattered along a tilted ellipse that falls from upper left to lower right, with the true pair of coefficients at its centre."}</metadata>
+<!-- figure p2-ols-sampling from figs/P2/p2-ols-sampling.py, function sampling; fig:ols-sampling -->
+<metadata id="m3-figure">{"name": "p2-ols-sampling", "source": "figs/P2/p2-ols-sampling.py", "function": "sampling", "labels": ["fig:ols-sampling"], "sha256": "bf21bc3d63fc3c898e62d5afd3fc5672f876252f43b01a1ca8d06e935b338a3c", "alt": "Two panels. (a) Thirty thin straight lines that fan out around a thick true line, closer together in the middle of the x range than at its ends. (b) Thirty points scattered along a tilted ellipse that falls from upper left to lower right, with the true pair of coefficients at its centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
