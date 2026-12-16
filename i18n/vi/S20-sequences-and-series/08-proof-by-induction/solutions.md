@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S20-sequences-and-series/08-proof-by-induction/solutions.md
-source_hash: "dce3e795"
+source_hash: "5c54eafe"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ reviewed_by: ""
 1. Nếu $n = n + 1$, cộng 1 vào cả hai vế: $n + 1 = n + 2$, đó là $P(n + 1)$. Nhưng $P(1)$ nói rằng $1 = 2$, nên không có bước cơ sở.
 2. Với $n \ge 2$, khi nhóm gồm $n + 1 \ge 3$ con ngựa có một con ngựa ở giữa.
 3. $84 = 4 \cdot 21$, $4 = 2 \cdot 2$, $21 = 3 \cdot 7$, nên $84 = 2 \cdot 2 \cdot 3 \cdot 7$.
-4. $\varphi^3 = \varphi^2 + \varphi = 2\varphi + 1$ và $\varphi^4 = 2\varphi^2 + \varphi = 3\varphi + 2$.
+4. $F_{10} F_8 - F_9^2 = 55 \cdot 21 - 34^2 = 1155 - 1156 = -1$, và $(-1)^9 = -1$.
 :::
 
 ## Bài tập

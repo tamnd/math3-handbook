@@ -6,7 +6,7 @@ When all the terms of a series are positive, the partial sums only go up. Then t
 
 ## Bounded partial sums
 
-If $a_k \ge 0$ for every $k$, then $S_{n+1} = S_n + a_{n+1} \ge S_n$. So the partial sums form an increasing sequence in the sense of @def:npt-monotone. They cannot jump as in @sec:inf-no-sum.
+If $a_k \ge 0$ for every $k$, then $S_{n+1} = S_n + a_{n+1} \ge S_n$. So the partial sums never go down: they form a nondecreasing sequence. This is weaker than an increasing sequence in the sense of @def:npt-monotone, because a term $a_{n+1} = 0$ gives $S_{n+1} = S_n$. The partial sums cannot jump as in @sec:inf-no-sum.
 
 ::: theorem thm:inf-bounded (Bounded partial sums)
 Let $a_k \ge 0$ for every $k$. If there is a number $M$ such that $S_n \le M$ for every $n$, then the series $a_1 + a_2 + \dots$ has a sum $S$, and $S \le M$.
@@ -17,7 +17,7 @@ We build closed intervals $[L_0, R_0]$, $[L_1, R_1]$, $\dots$, each inside the o
 
 The widths are $\frac{M - S_1}{2^j}$, and they go down to 0. By @rem:rexp-complete, exactly one real number $S$ lies in all the intervals. It is in $[S_1, M]$, so $S \le M$.
 
-Now let $\varepsilon > 0$. Choose $j$ so that the width of $[L_j, R_j]$ is less than $\varepsilon$. Some partial sum $S_N$ is at least $L_j$. The partial sums increase, so $S_n \ge L_j$ for every $n \ge N$. Also $S_n \le R_j$. So $S_n$ and $S$ both lie in $[L_j, R_j]$, and $|S_n - S| < \varepsilon$ for every $n \ge N$.
+Now let $\varepsilon > 0$. Choose $j$ so that the width of $[L_j, R_j]$ is less than $\varepsilon$. Some partial sum $S_N$ is at least $L_j$. The partial sums never go down, so $S_n \ge L_j$ for every $n \ge N$. Also $S_n \le R_j$. So $S_n$ and $S$ both lie in $[L_j, R_j]$, and $|S_n - S| < \varepsilon$ for every $n \ge N$.
 :::
 
 The proof rests on @rem:rexp-complete, which S18 took on trust. Without it, the theorem fails: in a world of fractions only, a series of fractions with bounded partial sums can have no sum that is a fraction. The decimals of $\sqrt2$ give one: $1 + 0.4 + 0.01 + 0.004 + \dots$
@@ -70,7 +70,7 @@ Let $0 \le a_k \le b_k$ for every $k$.
 ::: proof
 Let $S_n$ and $T_n$ be the partial sums of $\sum a_k$ and $\sum b_k$. Then $S_n \le T_n$ for every $n$.
 
-1. Let $B$ be the sum of $\sum b_k$. First, $T_m \le B$ for every $m$. If $T_m > B$ for some $m$, then $T_n \ge T_m$ for $n \ge m$, since the $T_n$ increase. So the tolerance $T_m - B$ fails for every $N$, which is impossible. So $S_n \le T_n \le B$ for every $n$, and @thm:inf-bounded gives a sum for $\sum a_k$.
+1. Let $B$ be the sum of $\sum b_k$. First, $T_m \le B$ for every $m$. If $T_m > B$ for some $m$, then $T_n \ge T_m$ for $n \ge m$, since the $T_n$ never go down. So the tolerance $T_m - B$ fails for every $N$, which is impossible. So $S_n \le T_n \le B$ for every $n$, and @thm:inf-bounded gives a sum for $\sum a_k$.
 2. If $\sum b_k$ had a sum, part 1 would give a sum for $\sum a_k$.
 :::
 

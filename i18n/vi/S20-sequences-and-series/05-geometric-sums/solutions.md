@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S20-sequences-and-series/05-geometric-sums/solutions.md
-source_hash: "f03df7f0"
+source_hash: "bed062e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ Theo @prop:gsm-difference, $x - y$ là ước của $x^n - y^n$. (a) $7 - 1 = 6$
 :::
 
 ::: solution exr:gsm-pension
-(a) Giá trị hiện tại của lương hưu: $1500 \cdot \frac{1 - 1.003^{-240}}{0.003} \approx 256\,361.41$. (b) $P \cdot \frac{1.004^{420} - 1}{0.004} = 256\,361.41$ cho $P \approx 176.90$ mỗi tháng.
+(a) Giá trị hiện tại của lương hưu: $1500 \cdot \frac{1 - 1.003^{-240}}{0.003} \approx 256\,361.41$. (b) $P \cdot \frac{1.004^{420} - 1}{0.004} = 256\,361.41$ cho $P \approx 235.86$ mỗi tháng.
 :::
 
 ::: solution exr:gsm-how-long-loan

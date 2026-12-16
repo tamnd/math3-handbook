@@ -105,7 +105,7 @@ Sara wins at her $k$-th roll if the first $2(k - 1)$ rolls are not 6 and her rol
 :::
 
 ::: hint exr:igs-weighted
-By @exr:gsm-weighted-sum the partial sums are $\frac{1 - (n + 1)r^n + nr^{n+1}}{(1 - r)^2}$. Write $\frac{1}{|r|} = 1 + h$. For $n \ge 2$ the binomial expansion gives $(1 + h)^n \ge \frac{n(n - 1)}{2}h^2$, so $n|r|^n \le \frac{2}{(n - 1)h^2}$.
+By @exr:gsm-weighted-sum the partial sums are $\frac{1 - (n + 1)r^n + nr^{n+1}}{(1 - r)^2}$. If $r = 0$, the series is $1 + 0 + 0 + \dots = 1$. If $r \ne 0$, write $\frac{1}{|r|} = 1 + h$ with $h > 0$. For $n \ge 2$ the binomial expansion gives $(1 + h)^n \ge \frac{n(n - 1)}{2}h^2$, so $n|r|^n \le \frac{2}{(n - 1)h^2}$.
 :::
 
 ::: hint exr:igs-not-fraction

@@ -1,7 +1,7 @@
 ---
 title: "Các số hạng dương và phép so sánh"
 source: content/S20-sequences-and-series/10-infinite-sums/05-inf-compare.md
-source_hash: "0fff6d37"
+source_hash: "3227ce4a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Khi mọi số hạng của một chuỗi đều dương, các tổng riêng ch�
 
 ## Các tổng riêng bị chặn
 
-Nếu $a_k \ge 0$ với mọi $k$, thì $S_{n+1} = S_n + a_{n+1} \ge S_n$. Vậy các tổng riêng tạo thành một dãy số tăng theo nghĩa của @def:npt-monotone. Chúng không thể nhảy như trong @sec:inf-no-sum.
+Nếu $a_k \ge 0$ với mọi $k$, thì $S_{n+1} = S_n + a_{n+1} \ge S_n$. Vậy các tổng riêng không bao giờ giảm: chúng tạo thành một dãy không giảm. Điều này yếu hơn một dãy số tăng theo nghĩa của @def:npt-monotone, vì một số hạng $a_{n+1} = 0$ cho $S_{n+1} = S_n$. Các tổng riêng không thể nhảy như trong @sec:inf-no-sum.
 
 ::: theorem thm:inf-bounded (Các tổng riêng bị chặn)
 Cho $a_k \ge 0$ với mọi $k$. Nếu có một số $M$ sao cho $S_n \le M$ với mọi $n$, thì chuỗi $a_1 + a_2 + \dots$ có một tổng $S$, và $S \le M$.
@@ -21,7 +21,7 @@ Ta dựng các đoạn $[L_0, R_0]$, $[L_1, R_1]$, $\dots$, mỗi đoạn nằm 
 
 Độ rộng của các đoạn là $\frac{M - S_1}{2^j}$, và chúng giảm về 0. Theo @rem:rexp-complete, có đúng một số thực $S$ nằm trong tất cả các đoạn. Nó nằm trong $[S_1, M]$, nên $S \le M$.
 
-Bây giờ cho $\varepsilon > 0$. Chọn $j$ sao cho độ rộng của $[L_j, R_j]$ nhỏ hơn $\varepsilon$. Có một tổng riêng $S_N$ ít nhất bằng $L_j$. Các tổng riêng tăng, nên $S_n \ge L_j$ với mọi $n \ge N$. Ngoài ra $S_n \le R_j$. Vậy $S_n$ và $S$ đều nằm trong $[L_j, R_j]$, và $|S_n - S| < \varepsilon$ với mọi $n \ge N$.
+Bây giờ cho $\varepsilon > 0$. Chọn $j$ sao cho độ rộng của $[L_j, R_j]$ nhỏ hơn $\varepsilon$. Có một tổng riêng $S_N$ ít nhất bằng $L_j$. Các tổng riêng không bao giờ giảm, nên $S_n \ge L_j$ với mọi $n \ge N$. Ngoài ra $S_n \le R_j$. Vậy $S_n$ và $S$ đều nằm trong $[L_j, R_j]$, và $|S_n - S| < \varepsilon$ với mọi $n \ge N$.
 :::
 
 Chứng minh dựa trên @rem:rexp-complete, tính chất mà S18 đã thừa nhận. Không có nó, định lý sai: trong một thế giới chỉ có các phân số, một chuỗi các phân số với các tổng riêng bị chặn có thể không có tổng nào là một phân số. Các chữ số thập phân của $\sqrt2$ cho một chuỗi như vậy: $1 + 0.4 + 0.01 + 0.004 + \dots$
@@ -74,7 +74,7 @@ Cho $0 \le a_k \le b_k$ với mọi $k$.
 ::: proof
 Gọi $S_n$ và $T_n$ là các tổng riêng của $\sum a_k$ và $\sum b_k$. Khi đó $S_n \le T_n$ với mọi $n$.
 
-1. Gọi $B$ là tổng của $\sum b_k$. Trước hết, $T_m \le B$ với mọi $m$. Nếu $T_m > B$ với một $m$ nào đó, thì $T_n \ge T_m$ với $n \ge m$, vì các $T_n$ tăng. Vậy với sai số cho phép $T_m - B$, không có $N$ nào dùng được, điều này không thể xảy ra. Vậy $S_n \le T_n \le B$ với mọi $n$, và @thm:inf-bounded cho một tổng của $\sum a_k$.
+1. Gọi $B$ là tổng của $\sum b_k$. Trước hết, $T_m \le B$ với mọi $m$. Nếu $T_m > B$ với một $m$ nào đó, thì $T_n \ge T_m$ với $n \ge m$, vì các $T_n$ không bao giờ giảm. Vậy với sai số cho phép $T_m - B$, không có $N$ nào dùng được, điều này không thể xảy ra. Vậy $S_n \le T_n \le B$ với mọi $n$, và @thm:inf-bounded cho một tổng của $\sum a_k$.
 2. Nếu $\sum b_k$ có tổng, thì phần 1 sẽ cho một tổng của $\sum a_k$.
 :::
 

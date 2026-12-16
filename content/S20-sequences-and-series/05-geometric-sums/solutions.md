@@ -83,7 +83,7 @@ By @prop:gsm-difference, $x - y$ divides $x^n - y^n$. (a) $7 - 1 = 6$. (b) $11 -
 :::
 
 ::: solution exr:gsm-pension
-(a) The present value of the pension: $1500 \cdot \frac{1 - 1.003^{-240}}{0.003} \approx 256\,361.41$. (b) $P \cdot \frac{1.004^{420} - 1}{0.004} = 256\,361.41$ gives $P \approx 176.90$ a month.
+(a) The present value of the pension: $1500 \cdot \frac{1 - 1.003^{-240}}{0.003} \approx 256\,361.41$. (b) $P \cdot \frac{1.004^{420} - 1}{0.004} = 256\,361.41$ gives $P \approx 235.86$ a month.
 :::
 
 ::: solution exr:gsm-how-long-loan

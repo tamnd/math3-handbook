@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S20-sequences-and-series/11-infinite-geometric-series/solutions.md
-source_hash: "4beffb12"
+source_hash: "e84bbe4c"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,7 +109,7 @@ Sara thắng ở lần gieo thứ $k$ của bạn ấy nếu $2(k - 1)$ lần gi
 :::
 
 ::: hint exr:igs-weighted
-Gợi ý. Theo @exr:gsm-weighted-sum, các tổng riêng là $\frac{1 - (n + 1)r^n + nr^{n+1}}{(1 - r)^2}$. Viết $\frac{1}{|r|} = 1 + h$. Với $n \ge 2$, khai triển nhị thức cho $(1 + h)^n \ge \frac{n(n - 1)}{2}h^2$, nên $n|r|^n \le \frac{2}{(n - 1)h^2}$.
+Gợi ý. Theo @exr:gsm-weighted-sum, các tổng riêng là $\frac{1 - (n + 1)r^n + nr^{n+1}}{(1 - r)^2}$. Nếu $r = 0$, chuỗi là $1 + 0 + 0 + \dots = 1$. Nếu $r \ne 0$, viết $\frac{1}{|r|} = 1 + h$ với $h > 0$. Với $n \ge 2$, khai triển nhị thức cho $(1 + h)^n \ge \frac{n(n - 1)}{2}h^2$, nên $n|r|^n \le \frac{2}{(n - 1)h^2}$.
 :::
 
 ::: hint exr:igs-not-fraction

@@ -36,7 +36,7 @@ title: Solutions
 1. If $n = n + 1$, add 1 to both sides: $n + 1 = n + 2$, which is $P(n + 1)$. But $P(1)$ says $1 = 2$, so there is no base case.
 2. For $n \ge 2$, when the group of $n + 1 \ge 3$ horses has a horse in the middle.
 3. $84 = 4 \cdot 21$, $4 = 2 \cdot 2$, $21 = 3 \cdot 7$, so $84 = 2 \cdot 2 \cdot 3 \cdot 7$.
-4. $\varphi^3 = \varphi^2 + \varphi = 2\varphi + 1$ and $\varphi^4 = 2\varphi^2 + \varphi = 3\varphi + 2$.
+4. $F_{10} F_8 - F_9^2 = 55 \cdot 21 - 34^2 = 1155 - 1156 = -1$, and $(-1)^9 = -1$.
 :::
 
 ## Exercises

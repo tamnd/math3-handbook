@@ -2,8 +2,8 @@ title: "Nguyên lý domino: chứng minh quy nạp"
 budget: 20
 concepts: [mathematical-induction, induction-base, induction-step, induction-assumption]
 figures: [s20-dmn-opening, s20-dmn-euler, s20-dmn-dominoes, s20-dmn-chain, s20-dmn-gauss-step, s20-dmn-odd-step, s20-dmn-halves, s20-dmn-race, s20-dmn-horses, s20-dmn-primes]
-sources: [cajori1918, euler1772, euler1738, oconnor2018p, oconnor2010ma, sominskii1961, hammack2018, graham1994]
+sources: [cajori1918, wallis1656, euler1772, euler1738, oconnor2018p, oconnor2010ma, sominskii1961, hammack2018, graham1994]
 source: content/S20-sequences-and-series/08-proof-by-induction/chapter.yaml
-source_hash: "3e243ad9"
+source_hash: "a9bdd114"
 translator: agent
 reviewed_by: ""
