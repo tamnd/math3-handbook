@@ -1,0 +1,25 @@
+code: D11
+title: Tổ hợp Olympic
+slug: olympiad-combinatorics
+level: undergraduate
+year: 1
+budget: 350
+prerequisites: [D1]
+lean_lib: D11
+chapters:
+  - 01-attack
+  - 02-invariants
+  - 03-monovariants
+  - 04-extremal
+  - 05-pigeonhole-arguments
+  - 06-counting-twice
+  - 07-bijections
+  - 08-colouring-tiling
+  - 09-olympiad-graphs
+  - 10-combinatorial-geometry
+  - 11-construction-proofs
+  - 12-games
+source: content/D11-olympiad-combinatorics/volume.yaml
+source_hash: "fd9087ce"
+translator: agent
+reviewed_by: ""
