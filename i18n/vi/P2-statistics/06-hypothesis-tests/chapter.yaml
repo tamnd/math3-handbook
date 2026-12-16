@@ -1,0 +1,9 @@
+title: "Kiểm định giả thuyết và giá trị p"
+budget: 34
+concepts: [statistical-hypothesis, null-hypothesis, alternative-hypothesis, test-statistic, rejection-region, size-of-test, significance-level, power-function, p-value, randomized-test, neyman-pearson-lemma, uniformly-most-powerful-test, monotone-likelihood-ratio, t-test, two-sample-t-test, welch-test, likelihood-ratio-test, wilks-theorem, goodness-of-fit-test, chi-squared-independence-test, family-wise-error-rate, holm-procedure]
+figures: [p2-hyt-opening, p2-hyt-power, p2-hyt-p-uniform, p2-hyt-np-region, p2-hyt-randomized, p2-hyt-mlr, p2-hyt-two-sided, p2-hyt-t-power, p2-hyt-wilks, p2-hyt-table, p2-hyt-duality, p2-hyt-multiple]
+sources: [arbuthnot1710, pearson1900, fisher1922b, fisher1925, fisher1935, neyman1933, karlin1956, wilks1938, holm1979, bonferroni1936, wasserstein2016, lehmann1993, miller2026d, miller2026h, miller2026l, miller2026n, miller2026p]
+source: content/P2-statistics/06-hypothesis-tests/chapter.yaml
+source_hash: "6f432c32"
+translator: agent
+reviewed_by: ""
