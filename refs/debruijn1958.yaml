@@ -1,0 +1,10 @@
+key: debruijn1958
+type: book
+authors: [N. G. de Bruijn]
+last_names: [de Bruijn]
+title: Asymptotic Methods in Analysis
+publisher: North-Holland
+address: Amsterdam
+year: 1958
+open: false
+note: A short book on asymptotic estimates, with the saddle point method, Laplace's method and the asymptotics of sums and of implicit functions. Dover reprinted the third edition in 1981.

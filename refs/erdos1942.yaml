@@ -1,0 +1,12 @@
+key: erdos1942
+type: article
+authors: [Paul Erdős]
+title: On an Elementary Proof of Some Asymptotic Formulas in the Theory of Partitions
+journal: Annals of Mathematics
+volume: 43
+number: 3
+year: 1942
+pages: 437-450
+doi: 10.2307/1968802
+open: false
+note: Proves log p(n) ~ π √(2n/3) without complex analysis, from the identity n p(n) = Σ σ(k) p(n - k), and shows that p(n) n e^(-π √(2n/3)) tends to a constant, without finding the constant.

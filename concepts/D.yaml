@@ -1997,6 +1997,57 @@
     vi: [định lý Pólya]
   home: D2/10-polya/04-pol-polya
   prerequisites: [cycle-index, pattern-inventory]
+- id: exponential-growth-rate
+  term:
+    en: exponential growth rate
+    vi: tốc độ tăng mũ
+  forms:
+    en: [growth rate, growth rates, exponential growth rates]
+    vi: [tốc độ tăng]
+  home: D2/11-coefficient-asymptotics/01-acf-exponential-growth
+  prerequisites: [big-o-notation]
+- id: dominant-singularity
+  term:
+    en: dominant singularity
+    vi: điểm kỳ dị trội
+  forms:
+    en: [dominant singularities]
+    vi: [các điểm kỳ dị trội]
+  home: D2/11-coefficient-asymptotics/03-acf-poles
+  prerequisites: [exponential-growth-rate, ordinary-generating-function]
+- id: saddle-point-bound
+  term:
+    en: saddle point bound
+    vi: chặn điểm yên ngựa
+  forms:
+    en: [saddle point bounds]
+    vi: [các chặn điểm yên ngựa]
+  home: D2/11-coefficient-asymptotics/04-acf-saddle-bound
+  prerequisites: [exponential-growth-rate, exponential-generating-function]
+- id: saddle-point-method
+  term:
+    en: saddle point method
+    vi: phương pháp điểm yên ngựa
+  forms:
+    en: [saddle point methods]
+    vi: [các phương pháp điểm yên ngựa]
+  home: D2/11-coefficient-asymptotics/05-acf-saddle-point
+  prerequisites: [saddle-point-bound]
+- id: singularity-analysis
+  term:
+    en: singularity analysis
+    vi: giải tích kỳ dị
+  home: D2/11-coefficient-asymptotics/06-acf-singularity
+  prerequisites: [dominant-singularity]
+- id: transfer-theorem
+  term:
+    en: transfer theorem
+    vi: định lý chuyển
+  forms:
+    en: [transfer theorems]
+    vi: [các định lý chuyển]
+  home: D2/11-coefficient-asymptotics/06-acf-singularity
+  prerequisites: [singularity-analysis]
 - id: maximum-matching
   term:
     en: maximum matching

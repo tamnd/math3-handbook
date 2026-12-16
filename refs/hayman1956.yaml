@@ -1,0 +1,11 @@
+key: hayman1956
+type: article
+authors: [W. K. Hayman]
+title: A Generalisation of Stirling's Formula
+journal: Journal für die reine und angewandte Mathematik
+volume: 196
+year: 1956
+pages: 67-95
+doi: 10.1515/crll.1956.196.67
+open: false
+note: Defines the admissible functions and proves the saddle point formula for their coefficients, with Stirling's formula as the case of e^z. Shows that the class contains e^z and is closed under the exponential.

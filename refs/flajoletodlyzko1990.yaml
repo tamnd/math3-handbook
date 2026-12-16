@@ -1,0 +1,12 @@
+key: flajoletodlyzko1990
+type: article
+authors: [Philippe Flajolet, Andrew Odlyzko]
+title: Singularity Analysis of Generating Functions
+journal: SIAM Journal on Discrete Mathematics
+volume: 3
+number: 2
+year: 1990
+pages: 216-240
+doi: 10.1137/0403019
+open: false
+note: Proves the transfer theorems, which turn an expansion of a function near its dominant singularity in powers of (1 - z) and of log 1/(1 - z) into an expansion of its coefficients, for functions analytic in a Delta domain.

@@ -1010,6 +1010,8 @@ symbols:
         scope: S12
       - meaning: a and b are associates, a = ub for a unit u
         scope: A4/04-factorization-domains
+      - meaning: a_n is asymptotic to b_n, the quotient a_n/b_n tends to 1 as n tends to infinity
+        scope: D2/11-coefficient-asymptotics
   - latex: 'a \equiv b \pmod{n}'
     meaning: a is congruent to b modulo n, that is, n divides a - b
     concept: equivalence-relation

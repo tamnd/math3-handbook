@@ -1,0 +1,10 @@
+key: moserwyman1955
+type: article
+authors: [Leo Moser, Max Wyman]
+title: An asymptotic formula for the Bell numbers
+journal: Transactions of the Royal Society of Canada, Section III
+volume: 49
+year: 1955
+pages: 49-54
+open: false
+note: Finds the asymptotic expansion of the Bell numbers from the integral of the coefficient over a circle through the saddle point r, with r e^r = n. MR 0078489.
