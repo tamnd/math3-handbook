@@ -2,4 +2,4 @@ title: The cumulative hierarchy and the reflection principle
 budget: 26
 concepts: [cumulative-hierarchy, transitive-closure, set-rank, epsilon-induction, inaccessible-cardinal, zf-reflection-principle]
 figures: [f3-cum-opening, f3-cum-small-stages, f3-cum-stage-sizes, f3-cum-rank, f3-cum-transitive-closure, f3-cum-where, f3-cum-inaccessible, f3-cum-reflection]
-sources: [zermelo1930, levy1960, jech2003, kunen2011]
+sources: [zermelo1930, levy1960, montague1961, jech2003, kunen2011]

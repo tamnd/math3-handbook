@@ -6,7 +6,7 @@ title: Notes
 
 Ernst Zermelo published the cumulative hierarchy in 1930, in a paper on the models of his axioms [@zermelo1930]. The paper takes in both replacement and foundation, and it studies the inaccessible cardinals as the heights of these models. Wacław Sierpiński and Alfred Tarski introduced the same cardinals in the same year. The name "von Neumann hierarchy" is common, but Zermelo's paper is the first publication of the hierarchy. Von Neumann proved in 1928 that definitions by transfinite recursion work in set theory, the tool that the stages need.
 
-Azriel Lévy studied reflection principles in 1960, in a paper on axiom schemata of strong infinity [@levy1960]. Richard Montague proved a form of reflection in ZF in 1961, and the theorem of Section 10.6 is often called the Lévy-Montague reflection principle.
+Azriel Lévy studied reflection principles in 1960, in a paper on axiom schemata of strong infinity [@levy1960]. Richard Montague studied reflection in 1961, in a paper on Fraenkel's axiom of replacement [@montague1961]. So the theorem of Section 10.6 is often called the Lévy-Montague reflection principle.
 
 ## Where it goes
 
