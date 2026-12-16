@@ -1,0 +1,12 @@
+key: wedderburn1905
+type: article
+authors: [J. H. Maclagan-Wedderburn]
+title: A theorem on finite algebras
+journal: Transactions of the American Mathematical Society
+volume: 6
+number: 3
+year: 1905
+pages: 349-352
+doi: 10.1090/S0002-9947-1905-1500717-7
+open: true
+note: Proves that a finite division algebra is commutative, so that each finite division ring is a field.
