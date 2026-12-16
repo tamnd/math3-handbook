@@ -16,6 +16,9 @@ Let $(u_n)$ be one solution of a linear recurrence. Then a sequence $(a_n)$ is a
 Write the rule for $a_n$ and for $u_n$ and subtract. The terms $f(n)$ cancel, and what remains is the homogeneous rule for $a_n - u_n$. The same computation read backwards proves the converse: if $a_n - u_n$ obeys the homogeneous rule, then adding the rule for $u_n$ gives the full rule for $a_n$.
 :::
 
+::: lean thm:inhomogeneous-solution
+:::
+
 A single solution $(u_n)$ is called a particular solution. So the solutions are
 $$ a_n = u_n + h_n , $$
 where $(h_n)$ runs through the solutions of the homogeneous part, which Sections 2 and 3 describe. The start values fix the constants in $h_n$ at the end, after the particular solution is found.

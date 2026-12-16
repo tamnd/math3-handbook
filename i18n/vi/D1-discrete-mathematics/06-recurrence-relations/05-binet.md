@@ -1,7 +1,7 @@
 ---
 title: Công thức Binet và tỉ số vàng
 source: content/D1-discrete-mathematics/06-recurrence-relations/05-binet.md
-source_hash: "1b216cf6"
+source_hash: "8a21bcab"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $$ F_n = \frac{\phi^n - \psi^n}{\sqrt{5}} . $$ {#eq:rec-binet}
 
 ::: proof
 Các nghiệm $\phi$ và $\psi$ của $x^2 - x - 1$ phân biệt. Theo @thm:distinct-roots-solution, $F_n = b_1 \phi^n + b_2 \psi^n$ với các số $b_1$ và $b_2$ nào đó. Các giá trị ban đầu cho $b_1 + b_2 = F_0 = 0$ và $b_1 \phi + b_2 \psi = F_1 = 1$. Vậy $b_2 = -b_1$ và $b_1 (\phi - \psi) = 1$, tức là $b_1 = 1/\sqrt{5}$.
+:::
+
+::: lean thm:binet
 :::
 
 F1 Chương 7 chứng minh cùng công thức này bằng quy nạp mạnh (@exr:ind-binet), nhưng chứng minh ở đó cần biết công thức trước. Ở đây công thức tự xuất hiện từ phương pháp. Đó là một công thức lạ: vế phải chứa căn bậc hai của 5, nhưng giá trị của nó là một số nguyên với mọi $n$. Số hạng thứ hai nhỏ, và điều này cho một công thức đơn giản hơn.

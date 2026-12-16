@@ -25,6 +25,9 @@ Take a linear recurrence of order $k$.
 Part 1 is a [[recursive-definition|recursive definition]] with $k$ start values: the rule gives each term from earlier ones, so there is exactly one such sequence (@prop:recursion-unique). For part 2, multiply the rule for $a_n$ by $s$ and the rule for $b_n$ by $t$, and add.
 :::
 
+::: lean prop:rec-solutions
+:::
+
 So a solution is fixed by its first $k$ terms, and to solve a recurrence means to find a formula for the solution with given first terms. Part 2 lets us build solutions from simple ones.
 
 ## Geometric solutions

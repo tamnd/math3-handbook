@@ -1,7 +1,7 @@
 ---
 title: Tháp Hà Nội, đường thẳng và thỏ
 source: content/D1-discrete-mathematics/06-recurrence-relations/01-first-examples.md
-source_hash: "d1db4da1"
+source_hash: "e4570cbd"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Trước hết, $2T_{n-1} + 1$ bước là đủ. Chuyển $n - 1$ đĩa phía t
 Tiếp theo, ít bước hơn thì không đủ. Chiếc đĩa lớn nhất phải di chuyển ít nhất một lần. Khi nó di chuyển lần đầu, nó rời khỏi cọc của mình để lại cọc trống và đi tới một cọc trống, nên $n - 1$ đĩa kia đều nằm trên cọc thứ ba. Để đưa chúng tới đó cần ít nhất $T_{n-1}$ bước. Khi chiếc đĩa lớn nhất di chuyển lần cuối, nó đi tới cọc cuối cùng của nó, và sau đó $n - 1$ đĩa phải được chuyển lên trên nó từ một cọc khác, việc này cần thêm ít nhất $T_{n-1}$ bước. Vậy mỗi lời giải có ít nhất $T_{n-1} + 1 + T_{n-1}$ bước.
 
 Công thức suy ra bằng quy nạp: $T_0 = 2^0 - 1$, và nếu $T_{n-1} = 2^{n-1} - 1$ thì $T_n = 2(2^{n-1} - 1) + 1 = 2^n - 1$.
+:::
+
+::: lean prop:hanoi-moves
 :::
 
 Vậy 64 đĩa cần $2^{64} - 1 \approx 1.8 \cdot 10^{19}$ bước. Với mỗi giây một bước, việc đó mất hơn $5 \cdot 10^{11}$ năm. Chứng minh cũng cho thuật toán mà @fig:rec-hanoi làm theo: một hàm chuyển $n$ đĩa gọi chính nó hai lần cho $n - 1$ đĩa.

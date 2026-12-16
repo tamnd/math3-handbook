@@ -1,7 +1,7 @@
 ---
 title: Nghiệm bội
 source: content/D1-discrete-mathematics/06-recurrence-relations/03-repeated-roots.md
-source_hash: "98fd9bac"
+source_hash: "b25256c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ với các nghiệm phân biệt $r_1, \dots, r_s$ và các bội $m_1 + \dots +
 ::: theorem thm:repeated-roots-solution (Nghiệm bội)
 Xét một hệ thức truy hồi tuyến tính thuần nhất có đa thức đặc trưng với các nghiệm phân biệt $r_1, \dots, r_s$ có bội lần lượt là $m_1, \dots, m_s$. Một dãy $(a_n)$ là một nghiệm khi và chỉ khi có các đa thức $q_1, \dots, q_s$, với $q_j$ có bậc nhỏ hơn $m_j$, sao cho
 $$ a_n = q_1(n) r_1^n + q_2(n) r_2^n + \dots + q_s(n) r_s^n \qquad \text{với mọi } n \ge 0 . $$
+:::
+
+::: lean thm:repeated-roots-solution
 :::
 
 Khi mọi nghiệm đều là nghiệm đơn, mỗi $q_j$ là một hằng số, và định lý trở thành @thm:distinct-roots-solution. Với quy tắc $a_n = 4a_{n-1} - 4a_{n-2}$, nó cho các nghiệm $(b_1 + b_2 n) 2^n$ mà ta đã tìm bằng tay. Các $q_j$ có tất cả $m_1 + \dots + m_s = k$ hệ số, mỗi hệ số ứng với một giá trị ban đầu.

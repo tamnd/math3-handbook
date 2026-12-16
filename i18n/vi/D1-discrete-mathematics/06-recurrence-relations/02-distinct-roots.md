@@ -1,7 +1,7 @@
 ---
 title: Hệ thức truy hồi tuyến tính và nghiệm phân biệt
 source: content/D1-discrete-mathematics/06-recurrence-relations/02-distinct-roots.md
-source_hash: "8daa6d5d"
+source_hash: "da7a0101"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Xét một hệ thức truy hồi tuyến tính cấp $k$.
 
 ::: proof
 Phần 1 là một [[recursive-definition|định nghĩa đệ quy]] với $k$ giá trị ban đầu: quy tắc cho mỗi số hạng từ các số hạng trước đó, nên có đúng một dãy như vậy (@prop:recursion-unique). Với phần 2, nhân quy tắc cho $a_n$ với $s$ và quy tắc cho $b_n$ với $t$, rồi cộng lại.
+:::
+
+::: lean prop:rec-solutions
 :::
 
 Vậy một nghiệm được xác định bởi $k$ số hạng đầu tiên của nó, và giải một hệ thức truy hồi nghĩa là tìm một công thức cho nghiệm với các số hạng đầu đã cho. Phần 2 cho phép ta dựng các nghiệm từ những nghiệm đơn giản.

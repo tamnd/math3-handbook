@@ -29,6 +29,9 @@ $$ F_n = \frac{\phi^n - \psi^n}{\sqrt{5}} . $$ {#eq:rec-binet}
 The roots $\phi$ and $\psi$ of $x^2 - x - 1$ are distinct. By @thm:distinct-roots-solution, $F_n = b_1 \phi^n + b_2 \psi^n$ for some numbers $b_1$ and $b_2$. The start values give $b_1 + b_2 = F_0 = 0$ and $b_1 \phi + b_2 \psi = F_1 = 1$. So $b_2 = -b_1$ and $b_1 (\phi - \psi) = 1$, that is, $b_1 = 1/\sqrt{5}$.
 :::
 
+::: lean thm:binet
+:::
+
 F1 Chapter 7 proves the same formula by strong induction (@exr:ind-binet), but the proof there needs the formula first. Here the formula comes out of the method. It is a strange formula: the right side has square roots of 5, but its value is an integer for each $n$. The second term is small, and this gives a simpler formula.
 
 ::: proposition prop:rec-fib-nearest (The nearest integer)

@@ -17,6 +17,9 @@ Take a homogeneous linear recurrence whose characteristic polynomial has the dis
 $$ a_n = q_1(n) r_1^n + q_2(n) r_2^n + \dots + q_s(n) r_s^n \qquad \text{for each } n \ge 0 . $$
 :::
 
+::: lean thm:repeated-roots-solution
+:::
+
 When all the roots are simple, each $q_j$ is a constant, and the theorem becomes @thm:distinct-roots-solution. For the rule $a_n = 4a_{n-1} - 4a_{n-2}$ it gives the solutions $(b_1 + b_2 n) 2^n$ that we found by hand. The $q_j$ have $m_1 + \dots + m_s = k$ coefficients in all, one for each start value.
 
 ::: example ex:rec-double-root (A double root)

@@ -20,6 +20,9 @@ Next, fewer moves are not enough. The largest disc must move at least once. When
 The formula follows by induction: $T_0 = 2^0 - 1$, and if $T_{n-1} = 2^{n-1} - 1$, then $T_n = 2(2^{n-1} - 1) + 1 = 2^n - 1$.
 :::
 
+::: lean prop:hanoi-moves
+:::
+
 So 64 discs need $2^{64} - 1 \approx 1.8 \cdot 10^{19}$ moves. At one move each second, that is more than $5 \cdot 10^{11}$ years. The proof also gives the algorithm that @fig:rec-hanoi follows: a function that moves $n$ discs calls itself twice for $n - 1$ discs.
 
 ## Lines in the plane

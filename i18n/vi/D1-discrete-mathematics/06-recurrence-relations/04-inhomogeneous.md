@@ -1,7 +1,7 @@
 ---
 title: Hệ thức truy hồi có thêm một số hạng
 source: content/D1-discrete-mathematics/06-recurrence-relations/04-inhomogeneous.md
-source_hash: "e5d6f133"
+source_hash: "0c8c5c0b"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $(u_n)$ là một nghiệm của một hệ thức truy hồi tuyến tính.
 
 ::: proof
 Viết quy tắc cho $a_n$ và cho $u_n$ rồi trừ đi. Các số hạng $f(n)$ triệt tiêu nhau, và phần còn lại là quy tắc thuần nhất cho $a_n - u_n$. Cũng phép tính đó đọc theo chiều ngược lại chứng minh chiều đảo: nếu $a_n - u_n$ tuân theo quy tắc thuần nhất, thì cộng thêm quy tắc cho $u_n$ ta được quy tắc đầy đủ cho $a_n$.
+:::
+
+::: lean thm:inhomogeneous-solution
 :::
 
 Một nghiệm $(u_n)$ đơn lẻ được gọi là một nghiệm riêng. Vậy các nghiệm là
