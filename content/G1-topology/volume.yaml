@@ -1,0 +1,21 @@
+code: G1
+title: Topology
+slug: topology
+level: undergraduate
+year: 2
+budget: 400
+prerequisites: [N3, F3]
+lean_lib: G1
+chapters:
+  - 01-spaces-and-bases
+  - 02-continuous-maps
+  - 03-subspaces-products-quotients
+  - 04-connectedness
+  - 05-compactness
+  - 06-countability-separation
+  - 07-urysohn-tietze
+  - 08-filters-nets
+  - 09-tychonoff
+  - 10-metrization
+  - 11-complete-baire
+  - 12-function-spaces
