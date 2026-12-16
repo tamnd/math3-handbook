@@ -1,0 +1,5 @@
+title: Integrals along curves and Cauchy's theorem
+budget: 30
+concepts: [contour-integral, length-estimate, complex-primitive, goursat-theorem, cauchy-theorem, index-of-curve, curve-homotopy, simply-connected-region]
+figures: [n5-cint-opening, n5-cint-curves, n5-cint-circle-powers, n5-cint-goursat, n5-cint-star, n5-cint-index, n5-cint-homotopy, n5-cint-annulus, n5-cint-hole, n5-cint-keyhole-general]
+sources: [cauchy1825, cauchy1846, goursat1900, pringsheim1901, dixon1971, trefethen2014, ahlfors1979, steinshakarchi2003, needham2023, mathlib2026]

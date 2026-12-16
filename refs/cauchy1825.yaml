@@ -1,0 +1,10 @@
+key: cauchy1825
+type: book
+authors: [Augustin-Louis Cauchy]
+title: Mémoire sur les intégrales définies, prises entre des limites imaginaires
+publisher: De Bure frères
+address: Paris
+year: 1825
+url: https://archive.org/details/mmoiresurlesin00cauc
+open: true
+note: In French. Defines the integral between two complex limits and shows that it does not depend on the path.
