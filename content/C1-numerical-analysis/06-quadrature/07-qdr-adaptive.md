@@ -82,7 +82,7 @@ An integrable singularity at an end slows every rule of this chapter. Adaptive p
 
 A double integral over a square can be computed by a product rule: if $\sum_i w_i g(x_i)$ is a rule with $m$ nodes on $[0, 1]$, then
 $$ \int_0^1 \!\! \int_0^1 f(x, y) \, dx \, dy \approx \sum_{i = 1}^{m} \sum_{j = 1}^{m} w_i w_j f(x_i, y_j) $$
-uses $m^{2}$ values. In dimension $d$ the product rule uses $m^{d}$ values. For $e^{x_1 + \dots + x_d}$ on the unit cube, product Gauss with $m = 5$ has the relative error about $10^{-10}$ for $d \le 10$, with about $10^{7}$ values in dimension 10 (@fig:qdr-dimension).
+uses $m^{2}$ values. In dimension $d$ the product rule uses $m^{d}$ values. For $e^{x_1 + \dots + x_d}$ on the unit cube, product Gauss with $m = 5$ has the relative error below $10^{-11}$ for $d \le 10$, with about $10^{7}$ values in dimension 10 (@fig:qdr-dimension).
 
 ::: figure fig:qdr-dimension {fig=c1-qdr-dimension width=0.85}
 The number $m^{d}$ of nodes of a product rule with $m = 3, 5, 10$ nodes in each direction against the dimension $d$, on a log scale. The dashed line at $10^{9}$ is about the number of values that one computer gives in a few seconds.

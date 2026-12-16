@@ -404,67 +404,85 @@
 - id: finite-difference-formula
   term:
     en: finite difference
+    vi: sai phân hữu hạn
   forms:
     en: [finite differences, finite difference formula]
+    vi: [công thức sai phân hữu hạn, các sai phân hữu hạn]
   home: C1/06-quadrature/01-qdr-differences
   prerequisites: [taylor-remainder]
 - id: complex-step-derivative
   term:
     en: complex step derivative
+    vi: đạo hàm bước phức
   forms:
     en: [complex step]
+    vi: [bước phức]
   home: C1/06-quadrature/01-qdr-differences
   prerequisites: [finite-difference-formula]
 - id: degree-of-exactness
   term:
     en: degree of exactness
+    vi: bậc chính xác
   home: C1/06-quadrature/02-qdr-interpolatory
   prerequisites: [polynomial]
 - id: newton-cotes-formula
   term:
     en: Newton-Cotes formula
+    vi: công thức Newton-Cotes
   forms:
     en: [Newton-Cotes formulas, Newton-Cotes rule, Newton-Cotes rules]
+    vi: [các công thức Newton-Cotes]
   home: C1/06-quadrature/02-qdr-interpolatory
   prerequisites: [degree-of-exactness, interpolating-polynomial]
 - id: peano-kernel
   term:
     en: Peano kernel
+    vi: nhân Peano
   forms:
     en: [Peano kernels]
+    vi: [các nhân Peano]
   home: C1/06-quadrature/03-qdr-peano
   prerequisites: [degree-of-exactness, taylor-remainder]
 - id: bernoulli-number
   term:
     en: Bernoulli numbers
+    vi: số Bernoulli
   forms:
     en: [Bernoulli number, Bernoulli polynomials]
+    vi: [các số Bernoulli, đa thức Bernoulli, các đa thức Bernoulli]
   home: C1/06-quadrature/04-qdr-euler-maclaurin
   prerequisites: [taylor-polynomial]
 - id: euler-maclaurin-formula
   term:
     en: Euler-Maclaurin formula
+    vi: công thức Euler-Maclaurin
   home: C1/06-quadrature/04-qdr-euler-maclaurin
   prerequisites: [bernoulli-number, trapezoidal-rule]
 - id: gaussian-quadrature
   term:
     en: Gaussian quadrature
+    vi: cầu phương Gauss
   forms:
     en: [Gauss rule, Gauss rules, Gauss quadrature]
+    vi: [công thức Gauss, các công thức Gauss]
   home: C1/06-quadrature/05-qdr-gauss
   prerequisites: [orthogonal-polynomial, degree-of-exactness]
 - id: clenshaw-curtis-quadrature
   term:
     en: Clenshaw-Curtis quadrature
+    vi: cầu phương Clenshaw-Curtis
   forms:
     en: [Clenshaw-Curtis rule]
+    vi: [công thức Clenshaw-Curtis]
   home: C1/06-quadrature/06-qdr-clenshaw-curtis
   prerequisites: [chebyshev-points, discrete-cosine-transform]
 - id: adaptive-quadrature
   term:
     en: adaptive quadrature
+    vi: cầu phương thích nghi
   forms:
     en: [adaptive Simpson]
+    vi: [Simpson thích nghi]
   home: C1/06-quadrature/07-qdr-adaptive
   prerequisites: [simpson-rule]
 # Chapter 7 Direct methods for linear systems
