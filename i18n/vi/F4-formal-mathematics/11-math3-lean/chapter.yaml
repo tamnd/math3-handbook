@@ -1,0 +1,9 @@
+title: "math3-lean được dựng, liên kết với sách và kiểm tra như thế nào"
+budget: 16
+concepts: [book-tie, continuous-integration, toolchain-pin]
+figures: [f4-m3l-opening, f4-m3l-libraries, f4-m3l-attribute, f4-m3l-ci, f4-m3l-pin-bump, f4-m3l-exercise-flow, f4-m3l-coverage]
+sources: [math3lean2026, mathlib2026, mathlibstyle2026, elan2026, leanreleases2026, massot2021]
+source: content/F4-formal-mathematics/11-math3-lean/chapter.yaml
+source_hash: "b6188ccd"
+translator: agent
+reviewed_by: ""

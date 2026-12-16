@@ -1,0 +1,8 @@
+# The labels of figs/F4/f4-m3l-libraries.py in Vietnamese.
+'Lean and Mathlib': 'Lean và Mathlib'
+'\texttt{Math3Core}: the attribute \texttt{book}': '\texttt{Math3Core}: thuộc tính \texttt{book}'
+'school volumes': 'các tập phổ thông'
+'no library yet': 'chưa có thư viện'
+'\texttt{Exercises}': '\texttt{Exercises}'
+'\texttt{Solutions}': '\texttt{Solutions}'
+'imports the volumes': 'import các tập'
