@@ -1,0 +1,11 @@
+key: douglas1931
+type: article
+authors: [Jesse Douglas]
+title: "Solution of the problem of Plateau"
+journal: Transactions of the American Mathematical Society
+volume: 33
+year: 1931
+pages: 263-321
+doi: 10.1090/S0002-9947-1931-1501590-9
+open: true
+note: Proves that each Jordan curve in space bounds a minimal surface of the type of the disc. The surface comes from the minimum of a functional on the boundary maps, now called the Douglas functional.

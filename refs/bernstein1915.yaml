@@ -1,0 +1,10 @@
+key: bernstein1915
+type: article
+authors: [Sergei Bernstein]
+title: "Sur un théorème de géométrie et ses applications aux équations aux dérivées partielles du type elliptique"
+journal: Communications de la Société mathématique de Kharkow, 2e série
+volume: 15
+year: 1915
+pages: 38-45
+open: true
+note: In French. Proves that a surface of nonpositive curvature that is a graph over the whole plane and is bounded on one side is a cylinder, and that a minimal graph over the whole plane is a plane.

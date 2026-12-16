@@ -1,0 +1,10 @@
+key: lagrange1760
+type: article
+authors: [Joseph-Louis Lagrange]
+title: "Essai d'une nouvelle méthode pour déterminer les maxima et les minima des formules intégrales indéfinies"
+journal: Miscellanea Taurinensia
+volume: 2
+year: 1760
+pages: 173-195
+open: true
+note: In French. Lagrange's method of variations for integrals. As an example he finds the equation of a graph with the least area among graphs with a given boundary, the minimal surface equation.

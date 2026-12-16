@@ -1,0 +1,11 @@
+key: rado1930
+type: article
+authors: [Tibor Radó]
+title: "On Plateau's problem"
+journal: Annals of Mathematics
+volume: 31
+year: 1930
+pages: 457-469
+doi: 10.2307/1968237
+open: false
+note: Solves Plateau's problem for a Jordan curve in space by an approximation with polygons and the conformal maps of the disc.

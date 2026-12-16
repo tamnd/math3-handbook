@@ -1,0 +1,11 @@
+key: bombieri1969
+type: article
+authors: [Enrico Bombieri, Ennio De Giorgi, Enrico Giusti]
+title: "Minimal cones and the Bernstein problem"
+journal: Inventiones Mathematicae
+volume: 7
+year: 1969
+pages: 243-268
+doi: 10.1007/BF01404309
+open: false
+note: Shows that the cone over a product of two spheres of dimension three is area minimizing in eight dimensions, and builds from it a minimal graph over all of R^8 that is not a hyperplane.

@@ -1,0 +1,5 @@
+title: "Minimal surfaces"
+budget: 28
+concepts: [normal-variation, minimal-surface, minimal-surface-equation, catenoid, helicoid, scherk-surface, enneper-surface, weierstrass-enneper-representation, associate-family, plateau-problem, bernstein-theorem]
+figures: [g3-msf-opening, g3-msf-variation, g3-msf-catenoid, g3-msf-helicoid, g3-msf-scherk, g3-msf-enneper, g3-msf-associate, g3-msf-gauss-map, g3-msf-catenoid-break, g3-msf-relaxation]
+sources: [lagrange1760, meusnier1785, scherk1835, catalan1842, enneper1864, weierstrass1866, plateau1873, bernstein1915, rado1930, douglas1931, osserman1964, bombieri1969, jorge1983, costa1984, hoffman1985, docarmo2016, pressley2010, mathlib2026]

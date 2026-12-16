@@ -1,0 +1,11 @@
+key: osserman1964
+type: article
+authors: [Robert Osserman]
+title: "Global properties of minimal surfaces in E^3 and E^n"
+journal: Annals of Mathematics
+volume: 80
+year: 1964
+pages: 340-364
+doi: 10.2307/1970396
+open: false
+note: Proves that the Gauss map of a complete minimal surface that is not a plane omits only a set of capacity zero, and that a complete minimal surface of finite total curvature is a compact Riemann surface with finitely many points removed.

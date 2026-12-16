@@ -1,0 +1,11 @@
+key: hoffman1985
+type: article
+authors: [David Hoffman, William H. Meeks III]
+title: "A complete embedded minimal surface in R^3 with genus one and three ends"
+journal: Journal of Differential Geometry
+volume: 21
+year: 1985
+pages: 109-127
+doi: 10.4310/jdg/1214439467
+open: false
+note: Proves that the surface found by Costa has no self-intersections, using its symmetries and computer pictures as a guide.

@@ -2444,3 +2444,102 @@
     vi: []
   home: G3/06-gauss-curvature/07-gcv-discrete
   prerequisites: [mean-curvature, angle-defect]
+- id: normal-variation
+  term:
+    en: normal variation
+    vi: biến phân pháp tuyến
+  forms:
+    en: [normal variations]
+    vi: []
+  home: G3/11-minimal-surfaces/01-msf-variation
+  prerequisites: [regular-surface, surface-area]
+- id: minimal-surface
+  term:
+    en: minimal surface
+    vi: mặt cực tiểu
+  forms:
+    en: [minimal surfaces]
+    vi: []
+  home: G3/11-minimal-surfaces/01-msf-variation
+  prerequisites: [normal-variation]
+- id: minimal-surface-equation
+  term:
+    en: minimal surface equation
+    vi: phương trình mặt cực tiểu
+  forms:
+    en: [equation of minimal surfaces]
+    vi: []
+  home: G3/11-minimal-surfaces/01-msf-variation
+  prerequisites: [minimal-surface]
+- id: catenoid
+  term:
+    en: catenoid
+    vi: mặt dây xích
+  forms:
+    en: [catenoids]
+    vi: []
+  home: G3/11-minimal-surfaces/02-msf-examples
+  prerequisites: [minimal-surface, surface-of-revolution]
+- id: helicoid
+  term:
+    en: helicoid
+    vi: mặt đinh ốc
+  forms:
+    en: [helicoids]
+    vi: []
+  home: G3/11-minimal-surfaces/02-msf-examples
+  prerequisites: [minimal-surface, ruled-surface]
+- id: scherk-surface
+  term:
+    en: Scherk's surface
+    vi: mặt Scherk
+  forms:
+    en: [Scherk surface]
+    vi: []
+  home: G3/11-minimal-surfaces/02-msf-examples
+  prerequisites: [minimal-surface-equation]
+- id: enneper-surface
+  term:
+    en: Enneper's surface
+    vi: mặt Enneper
+  forms:
+    en: [Enneper surface]
+    vi: []
+  home: G3/11-minimal-surfaces/02-msf-examples
+  prerequisites: [minimal-surface]
+- id: weierstrass-enneper-representation
+  term:
+    en: Weierstrass-Enneper representation
+    vi: biểu diễn Weierstrass-Enneper
+  forms:
+    en: [Weierstrass data, Weierstrass-Enneper formulas]
+    vi: [dữ liệu Weierstrass]
+  home: G3/11-minimal-surfaces/04-msf-weierstrass
+  prerequisites: [minimal-surface, isothermal-coordinates, harmonic-function]
+- id: associate-family
+  term:
+    en: associate family
+    vi: họ liên kết
+  forms:
+    en: [associate families]
+    vi: []
+  home: G3/11-minimal-surfaces/04-msf-weierstrass
+  prerequisites: [weierstrass-enneper-representation, local-isometry]
+- id: plateau-problem
+  term:
+    en: Plateau's problem
+    vi: bài toán Plateau
+  forms:
+    en: [Plateau problem]
+    vi: []
+  home: G3/11-minimal-surfaces/06-msf-plateau
+  prerequisites: [minimal-surface]
+- id: bernstein-theorem
+  term:
+    en: Bernstein's theorem
+    vi: định lý Bernstein
+  forms:
+    en: [Bernstein theorem]
+    vi: []
+  home: G3/11-minimal-surfaces/06-msf-plateau
+  prerequisites: [minimal-surface-equation]
