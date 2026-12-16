@@ -1,0 +1,7 @@
+# The labels of figs/C1/c1-itm-work.py in Vietnamese.
+'Jacobi': 'Jacobi'
+'Gauss-Seidel': 'Gauss-Seidel'
+'Cholesky': 'Cholesky'
+'SOR': 'SOR'
+'CG': 'CG'
+'IC(0) CG': 'CG với IC(0)'

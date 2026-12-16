@@ -174,7 +174,7 @@ Với phần 2, nhân đa thức nút với một đa thức bậc nhỏ hơn $n
 
 ::: solution exr:qdr-no-degree-2n
 1. Cho $q(x) = \prod_j (x - x_j)^{2}$, bậc $2n$. Công thức cho $0$, vì $q$ triệt tiêu tại mọi nút. Nhưng $q \ge 0$ và nó dương trừ tại $n$ điểm, nên $\int \omega q > 0$.
-2. Cho $r(x) = \prod_j (x - x_j)$ và cho $p$ có bậc nhỏ hơn $n$. Khi đó $rp$ có bậc không quá $2n - 1$, nên $\int \omega rp = \sum_j w_j r(x_j) p(x_j) = 0$. Vậy $r$ là một đa thức đơn khởi bậc $n$ trực giao với mọi đa thức bậc thấp hơn, và theo tính duy nhất của Chương 4, nó là $p_n$. Các nút là các không điểm của $p_n$, và công thức chính xác trên mỗi $\ell_j$, nên $w_j = \int \omega \ell_j$: công thức là công thức Gauss.
+2. Cho $r(x) = \prod_j (x - x_j)$ và cho $p$ có bậc nhỏ hơn $n$. Khi đó $rp$ có bậc không quá $2n - 1$, nên $\int \omega rp = \sum_j w_j r(x_j) p(x_j) = 0$. Vậy $r$ là một đa thức monic bậc $n$ trực giao với mọi đa thức bậc thấp hơn, và theo tính duy nhất của Chương 4, nó là $p_n$. Các nút là các không điểm của $p_n$, và công thức chính xác trên mỗi $\ell_j$, nên $w_j = \int \omega \ell_j$: công thức là công thức Gauss.
 :::
 
 ::: hint exr:qdr-golub-welsch-weights

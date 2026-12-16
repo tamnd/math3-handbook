@@ -10,7 +10,7 @@ Một công thức nội suy với $n$ nút có bậc ít nhất $n - 1$, dù c�
 
 ## Công thức
 
-Cho $\omega \ge 0$ là một hàm trọng trên $[a, b]$ với $\int_a^b \omega > 0$, và cho $I(f) = \int_a^b \omega f$; các $w_j$ là các trọng số của công thức. Tích trong $\langle f, g \rangle = \int_a^b \omega f g$ có các đa thức trực giao đơn khởi $p_0, p_1, \dots$ của @def:bap-orthogonal-polynomials. Theo @prop:bap-zeros-real, các không điểm của $p_n$ là thực, đơn và nằm trong $(a, b)$.
+Cho $\omega \ge 0$ là một hàm trọng trên $[a, b]$ với $\int_a^b \omega > 0$, và cho $I(f) = \int_a^b \omega f$; các $w_j$ là các trọng số của công thức. Tích trong $\langle f, g \rangle = \int_a^b \omega f g$ có các đa thức trực giao monic $p_0, p_1, \dots$ của @def:bap-orthogonal-polynomials. Theo @prop:bap-zeros-real, các không điểm của $p_n$ là thực, đơn và nằm trong $(a, b)$.
 
 ::: definition def:qdr-gauss (Công thức Gauss)
 Công thức Gauss với $n$ nút cho hàm trọng $\omega$ là công thức nội suy (@prop:qdr-interpolatory) có các nút $x_1, \dots, x_n$ là các không điểm của $p_n$. Phép lấy tích phân bằng các công thức Gauss được gọi là **cầu phương Gauss**. Với $\omega = 1$ trên $[-1, 1]$, khi $p_n$ là một bội của đa thức Legendre $P_n$, nó được gọi là cầu phương Gauss-Legendre.
@@ -107,7 +107,7 @@ return x, w
 Phép thử Go kiểm tra các nút với $n = 5$ so với các bảng đến $10^{-15}$. Với các hàm trọng tổng quát, hệ thức truy hồi ba số hạng cho một phương pháp gọn hơn.
 
 ::: proposition prop:qdr-golub-welsch (Golub-Welsch)
-Cho các đa thức trực giao đơn khởi thỏa mãn @eq:bap-three-term với các số $\alpha_k$ và $\beta_k > 0$, và cho $J_n$ là ma trận ba đường chéo đối xứng với đường chéo $\alpha_0, \dots, \alpha_{n - 1}$ và các phần tử ngoài đường chéo $\sqrt{\beta_1}, \dots, \sqrt{\beta_{n - 1}}$. Khi đó các nút của công thức Gauss với $n$ nút là các giá trị riêng của $J_n$. Nếu $v^{(j)}$ là một vectơ riêng đơn vị ứng với $x_j$ thì trọng số là $w_j = \bigl( \int \omega \bigr) (v^{(j)}_1)^{2}$.
+Cho các đa thức trực giao monic thỏa mãn @eq:bap-three-term với các số $\alpha_k$ và $\beta_k > 0$, và cho $J_n$ là ma trận ba đường chéo đối xứng với đường chéo $\alpha_0, \dots, \alpha_{n - 1}$ và các phần tử ngoài đường chéo $\sqrt{\beta_1}, \dots, \sqrt{\beta_{n - 1}}$. Khi đó các nút của công thức Gauss với $n$ nút là các giá trị riêng của $J_n$. Nếu $v^{(j)}$ là một vectơ riêng đơn vị ứng với $x_j$ thì trọng số là $w_j = \bigl( \int \omega \bigr) (v^{(j)}_1)^{2}$.
 :::
 
 ::: proof

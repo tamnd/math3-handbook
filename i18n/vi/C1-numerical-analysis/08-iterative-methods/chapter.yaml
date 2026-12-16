@@ -1,0 +1,9 @@
+title: Phương pháp lặp cho hệ tuyến tính
+budget: 31
+concepts: [discrete-laplacian, matrix-splitting, jacobi-iteration, gauss-seidel-iteration, successive-over-relaxation, preconditioner, gmres-method]
+figures: [c1-itm-opening, c1-itm-laplacian, c1-itm-eigenvectors, c1-itm-smoothing, c1-itm-sor-omega, c1-itm-spectral-radius, c1-itm-zigzag, c1-itm-cg-bound, c1-itm-clusters, c1-itm-preconditioning, c1-itm-work]
+sources: [hestenes1952, jacobi1845, seidel1874, richardson1911, young1954, frankel1950, kahan1958, reich1949, ostrowski1954, kantorovich1948, meijerink1977, saad1986, varga2000, saad2003, greenbaum1997, meurantstrakos2006, trefethenbau1997, golubvanloan2013]
+source: content/C1-numerical-analysis/08-iterative-methods/chapter.yaml
+source_hash: "6d2cf71d"
+translator: agent
+reviewed_by: ""

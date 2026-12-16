@@ -570,50 +570,64 @@
 - id: discrete-laplacian
   term:
     en: discrete Laplacian
+    vi: toán tử Laplace rời rạc
   forms:
     en: [model problem]
+    vi: [bài toán mẫu]
   home: C1/08-iterative-methods/01-itm-model
   prerequisites: [finite-difference-formula]
 - id: matrix-splitting
   term:
     en: splitting
+    vi: phép tách
   forms:
     en: [splittings, matrix splitting]
+    vi: [các phép tách, phép tách ma trận]
   home: C1/08-iterative-methods/02-itm-splitting
   prerequisites: [spectral-radius]
 - id: jacobi-iteration
   term:
     en: Jacobi iteration
+    vi: phép lặp Jacobi
   forms:
     en: [Jacobi method]
+    vi: [phương pháp Jacobi]
   home: C1/08-iterative-methods/03-itm-jacobi-gs
   prerequisites: [matrix-splitting]
 - id: gauss-seidel-iteration
   term:
     en: Gauss-Seidel iteration
+    vi: phép lặp Gauss-Seidel
   forms:
     en: [Gauss-Seidel method]
+    vi: [phương pháp Gauss-Seidel]
   home: C1/08-iterative-methods/03-itm-jacobi-gs
   prerequisites: [matrix-splitting]
 - id: successive-over-relaxation
   term:
     en: successive over-relaxation
+    vi: giảm dư liên tiếp
   forms:
     en: [SOR]
+    vi: [phương pháp giảm dư liên tiếp, SOR]
   home: C1/08-iterative-methods/04-itm-sor
   prerequisites: [gauss-seidel-iteration]
 - id: preconditioner
   term:
     en: preconditioner
+    vi: bộ tiền điều kiện
   forms:
     en: [preconditioners, preconditioning]
+    vi: [các bộ tiền điều kiện, tiền điều kiện, phép tiền điều kiện]
   home: C1/08-iterative-methods/07-itm-preconditioning
   prerequisites: [conjugate-gradient]
 - id: gmres-method
   term:
     en: GMRES
+    vi: GMRES
   forms:
     en: [GMRES method]
+    vi: [phương pháp GMRES]
   home: C1/08-iterative-methods/07-itm-preconditioning
   prerequisites: [krylov-subspace]
 # Chapter 9 A first look at eigenvalue computation
