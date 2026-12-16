@@ -26,10 +26,10 @@ Bài tập này cho một chứng minh thứ hai của @prop:desc-median-minimiz
 :::
 
 ::: exercise exr:desc-maximum {level=2}
-Cho $X_1, \ldots, X_n$ là các thời gian chờ độc lập cùng phân phối với tham số 1, nên $F(x) = 1 - e^{-x}$ với $x \ge 0$.
+Cho $X_1, \ldots, X_n$ là các thời gian chờ độc lập cùng phân phối với tốc độ 1, nên $F(x) = 1 - e^{-x}$ với $x \ge 0$.
 
 1. Tìm hàm phân phối của $X_{(n)}$ và trung vị của nó với $n = 5$.
-2. Chứng minh rằng giá trị nhỏ nhất $X_{(1)}$ là một thời gian chờ với tham số $n$.
+2. Chứng minh rằng giá trị nhỏ nhất $X_{(1)}$ là một thời gian chờ với tốc độ $n$.
 3. Chứng minh rằng $\mathbb{P}(X_{(n)} - \ln n \le x) \to \exp(-e^{-x})$ với mọi số thực $x$ khi $n \to \infty$.
 :::
 

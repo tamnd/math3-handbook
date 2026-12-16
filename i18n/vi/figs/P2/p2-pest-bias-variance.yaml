@@ -1,0 +1,5 @@
+# The labels of figs/P2/p2-pest-bias-variance.py in Vietnamese.
+'$\text{small bias, small variance}$': '$\text{độ chệch nhỏ, phương sai nhỏ}$'
+'$\text{large bias, small variance}$': '$\text{độ chệch lớn, phương sai nhỏ}$'
+'$\text{small bias, large variance}$': '$\text{độ chệch nhỏ, phương sai lớn}$'
+'$\text{large bias, large variance}$': '$\text{độ chệch lớn, phương sai lớn}$'
