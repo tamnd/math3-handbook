@@ -42,7 +42,7 @@ theorem two_pow_ten : (2 : ℕ) ^ 10 = 1024 := by
 'two_pow_ten' depends on axioms: [propext, two_pow_ten._native.native_decide.ax_1_1]
 ```
 
-Vậy `checkaxioms` từ chối `native_decide`. Tactic `decide` chứng minh cùng sự kiện đó trong hạt nhân, với `propext` là tiên đề duy nhất của nó.
+Vậy `checkaxioms` từ chối `native_decide`. Tactic `decide` chứng minh cùng sự kiện đó trong nhân, với `propext` là tiên đề duy nhất của nó.
 
 ## Các import
 

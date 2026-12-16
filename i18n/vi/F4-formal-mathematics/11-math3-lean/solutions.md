@@ -89,7 +89,7 @@ Lean in ra như sau. Bên trong không gian tên, nó viết tên của các ti�
 'F4.Sol.by_decide' depends on axioms: [propext]
 ```
 
-`checkaxioms` sẽ từ chối cả `by_axiom` và `by_native`, vì mỗi định lý dùng một tiên đề ngoài ba tiên đề chuẩn. Bước tìm trong văn bản sẽ dừng kịch bản còn sớm hơn, tại dòng `axiom` và tại `native_decide`. Chứng minh bằng `decide` vượt qua: hạt nhân tự tính $2^{10}$.
+`checkaxioms` sẽ từ chối cả `by_axiom` và `by_native`, vì mỗi định lý dùng một tiên đề ngoài ba tiên đề chuẩn. Bước tìm trong văn bản sẽ dừng kịch bản còn sớm hơn, tại dòng `axiom` và tại `native_decide`. Chứng minh bằng `decide` vượt qua: nhân tự tính $2^{10}$.
 :::
 
 ::: solution exr:m3l-stub
