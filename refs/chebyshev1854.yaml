@@ -1,0 +1,10 @@
+key: chebyshev1854
+type: article
+authors: [Pafnuty Chebyshev]
+title: Théorie des mécanismes connus sous le nom de parallélogrammes
+journal: Mémoires présentés à l'Académie impériale des sciences de St.-Pétersbourg par divers savants
+volume: 7
+year: 1854
+pages: 539-568
+open: true
+note: In French. Starts from the design of linkages for steam engines, asks for the polynomial of given degree that deviates least from zero, and finds the polynomials now named after Chebyshev.

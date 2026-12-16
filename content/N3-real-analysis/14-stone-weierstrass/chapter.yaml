@@ -1,0 +1,5 @@
+title: The Stone-Weierstrass theorem
+budget: 28
+concepts: [function-subalgebra, separates-points, function-lattice, trigonometric-polynomial, best-uniform-approximation, equioscillation, chebyshev-polynomial]
+figures: [n3-sw-opening, n3-sw-landau, n3-sw-separation, n3-sw-square-root, n3-sw-lattice-max, n3-sw-proof-cover, n3-sw-trigonometric, n3-sw-chebyshev, n3-sw-remez-error]
+sources: [weierstrass1885, lebesgue1898, landau1908, bernstein1912, stone1937, stone1948, debranges1959, muntz1914, chebyshev1854, remez1934, pinkus2000, trefethen2019, rudin1976, mathlib2026]

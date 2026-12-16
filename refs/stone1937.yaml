@@ -1,0 +1,11 @@
+key: stone1937
+type: article
+authors: [Marshall H. Stone]
+title: Applications of the theory of Boolean rings to general topology
+journal: Transactions of the American Mathematical Society
+volume: 41
+year: 1937
+pages: 375-481
+doi: 10.1090/S0002-9947-1937-1501905-7
+open: true
+note: Studies the rings of continuous functions on compact spaces, and proves that an algebra of continuous functions that contains the constants and separates points is dense, the first form of the Stone-Weierstrass theorem.

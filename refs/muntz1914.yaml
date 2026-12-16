@@ -1,0 +1,10 @@
+key: muntz1914
+type: incollection
+authors: [Herman Müntz]
+title: Über den Approximationssatz von Weierstrass
+booktitle: Mathematische Abhandlungen Hermann Amandus Schwarz zu seinem fünfzigjährigen Doktorjubiläum gewidmet
+publisher: Springer
+year: 1914
+pages: 303-312
+open: false
+note: In German. Proves that the powers x^(lambda_k) with exponents lambda_k increasing to infinity span a dense subspace of C[0, 1] together with the constants exactly when the series of the reciprocals 1/lambda_k diverges, a question of Bernstein.

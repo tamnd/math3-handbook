@@ -3203,3 +3203,71 @@
   home: N3/13-lebesgue/04-leb-consequences
   prerequisites: [cantor-set, measure-zero]
   mathlib: none
+# N3 Real Analysis, Chapter 14
+- id: function-subalgebra
+  term:
+    en: algebra of functions
+    vi: đại số hàm
+  forms:
+    en: [algebras of functions, subalgebra of C(K), subalgebras of C(K)]
+    vi: [các đại số hàm]
+  home: N3/14-stone-weierstrass/02-sw-algebras
+  prerequisites: [normed-space, continuous-map]
+  mathlib: Subalgebra.topologicalClosure
+- id: separates-points
+  term:
+    en: separates points
+    vi: tách điểm
+  forms:
+    en: [separate points, separating points]
+  home: N3/14-stone-weierstrass/02-sw-algebras
+  prerequisites: [function-subalgebra]
+  mathlib: Subalgebra.SeparatesPoints
+- id: function-lattice
+  term:
+    en: lattice of functions
+    vi: dàn hàm
+  forms:
+    en: [lattices of functions]
+    vi: [các dàn hàm]
+  home: N3/14-stone-weierstrass/03-sw-lattices
+  prerequisites: [continuous-map]
+  mathlib: ContinuousMap.sublattice_closure_eq_top
+- id: trigonometric-polynomial
+  term:
+    en: trigonometric polynomial
+    vi: đa thức lượng giác
+  forms:
+    en: [trigonometric polynomials]
+    vi: [các đa thức lượng giác]
+  home: N3/14-stone-weierstrass/05-sw-complex
+  prerequisites: [cosine, complex-number]
+  mathlib: fourier
+- id: best-uniform-approximation
+  term:
+    en: best uniform approximation
+    vi: xấp xỉ đều tốt nhất
+  forms:
+    en: [best uniform approximations]
+  home: N3/14-stone-weierstrass/07-sw-chebyshev
+  prerequisites: [uniform-norm, polynomial]
+  mathlib: none
+- id: equioscillation
+  term:
+    en: equioscillation
+    vi: dao động đều
+  forms:
+    en: [equioscillates]
+  home: N3/14-stone-weierstrass/07-sw-chebyshev
+  prerequisites: [best-uniform-approximation]
+  mathlib: none
+- id: chebyshev-polynomial
+  term:
+    en: Chebyshev polynomial
+    vi: đa thức Chebyshev
+  forms:
+    en: [Chebyshev polynomials]
+    vi: [các đa thức Chebyshev]
+  home: N3/14-stone-weierstrass/07-sw-chebyshev
+  prerequisites: [polynomial, cosine]
+  mathlib: Polynomial.Chebyshev.T

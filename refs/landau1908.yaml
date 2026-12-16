@@ -1,0 +1,11 @@
+key: landau1908
+type: article
+authors: [Edmund Landau]
+title: Über die Approximation einer stetigen Funktion durch eine ganze rationale Funktion
+journal: Rendiconti del Circolo Matematico di Palermo
+volume: 25
+year: 1908
+pages: 337-345
+doi: 10.1007/BF03029135
+open: false
+note: In German. Proves the approximation theorem of Weierstrass with the integrals of the function against the polynomial kernels (1 - t^2)^n, the Landau kernels.

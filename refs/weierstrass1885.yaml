@@ -1,0 +1,9 @@
+key: weierstrass1885
+type: article
+authors: [Karl Weierstrass]
+title: Über die analytische Darstellbarkeit sogenannter willkürlicher Functionen einer reellen Veränderlichen
+journal: Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften zu Berlin
+year: 1885
+pages: 633-639, 789-805
+open: true
+note: In German, in two parts. Proves that each continuous function on a closed bounded interval is a uniform limit of polynomials, by smoothing the function with the heat kernel, and proves the same for trigonometric polynomials and periodic functions.

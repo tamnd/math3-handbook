@@ -1,0 +1,10 @@
+key: lebesgue1898
+type: article
+authors: [Henri Lebesgue]
+title: Sur l'approximation des fonctions
+journal: Bulletin des Sciences Mathématiques, 2e série
+volume: 22
+year: 1898
+pages: 278-287
+open: true
+note: In French. Lebesgue's first paper. Proves the approximation theorem of Weierstrass by approximating the single function |x| by polynomials, and each continuous function by broken lines, which are sums of translates of |x|.
