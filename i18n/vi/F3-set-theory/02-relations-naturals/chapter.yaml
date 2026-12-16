@@ -1,0 +1,9 @@
+title: Quan hệ, hàm và các số tự nhiên bên trong ZFC
+budget: 26
+concepts: [kuratowski-pair, transitive-set, von-neumann-natural]
+figures: [f3-zrel-opening, f3-zrel-kuratowski, f3-zrel-product-inside, f3-zrel-function-graph, f3-zrel-transitive, f3-zrel-omega-inductive, f3-zrel-recursion-approx, f3-zrel-number-tower]
+sources: [kuratowski1921, hausdorff1914, dedekind1888, dedekind1872, zermelo1908, enderton1977, halmos1960]
+source: content/F3-set-theory/02-relations-naturals/chapter.yaml
+source_hash: "e03429c8"
+translator: agent
+reviewed_by: ""

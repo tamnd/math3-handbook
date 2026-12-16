@@ -1,0 +1,4 @@
+# The labels of figs/F3/f3-zrel-product-inside.py in Vietnamese.
+'(a)~the subsets of $A \cup B$': '(a)~các tập con của $A \cup B$'
+'$\mathcal{P}(\mathcal{P}(A \cup B)),\ 256 \text{ elements}$': '$\mathcal{P}(\mathcal{P}(A \cup B)),\ 256 \text{ phần tử}$'
+'(b)~$A \times B$, cut out by separation': '(b)~$A \times B$, tách ra bằng tiên đề tách'
