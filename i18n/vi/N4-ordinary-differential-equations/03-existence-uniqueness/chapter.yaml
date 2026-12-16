@@ -1,0 +1,9 @@
+title: "Sự tồn tại và tính duy nhất: định lý Picard-Lindelöf"
+budget: 28
+concepts: [locally-lipschitz, maximal-solution, maximal-interval, finite-time-blow-up, osgood-condition, ode-flow, ode-orbit, invariant-set, first-integral]
+figures: [n4-exu-opening, n4-exu-picard-box, n4-exu-gluing, n4-exu-maximal, n4-exu-nonunique, n4-exu-osgood, n4-exu-flow-map, n4-exu-orbits, n4-exu-time-change]
+sources: [picard1890, lindelof1894, peano1890, osgood1898, hairer1993, teschl2012, hirsch2013, mathlib2026]
+source: content/N4-ordinary-differential-equations/03-existence-uniqueness/chapter.yaml
+source_hash: "77681358"
+translator: agent
+reviewed_by: ""
