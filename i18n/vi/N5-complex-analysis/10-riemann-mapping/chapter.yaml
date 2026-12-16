@@ -1,0 +1,9 @@
+title: Họ chuẩn tắc và định lý ánh xạ Riemann
+budget: 28
+concepts: [locally-bounded-family, normal-family, montel-theorem, riemann-mapping-theorem, koebe-function, koebe-quarter-theorem]
+figures: [n5-rmt-opening, n5-rmt-exhaustion, n5-rmt-montel, n5-rmt-square-root, n5-rmt-koebe-step, n5-rmt-koebe-function, n5-rmt-square, n5-rmt-koebe-iteration]
+sources: [riemann1851, osgood1900, montel1907, koebe1907, koebe1912, caratheodory1913, rado1923, bieberbach1916, debranges1985, rodinsullivan1987, gray1994, ahlfors1979, steinshakarchi2003, mathlib2026]
+source: content/N5-complex-analysis/10-riemann-mapping/chapter.yaml
+source_hash: "e3516283"
+translator: agent
+reviewed_by: ""
