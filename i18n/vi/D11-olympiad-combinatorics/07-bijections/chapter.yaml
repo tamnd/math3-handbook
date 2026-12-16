@@ -1,0 +1,9 @@
+title: "Song ánh và đẳng thức tổ hợp"
+budget: 24
+concepts: []
+figures: [d11-bij-opening, d11-bij-lamps, d11-bij-catalan-family, d11-bij-cycle-lemma, d11-bij-involution, d11-bij-glaisher, d11-bij-franklin, d11-bij-rotation]
+sources: [stanley2015, stanley2012, benjamin2003, andrews1976, zeitz2017, imo2008, imo1989, imo1995, imo2002, dvoretzky1947, raney1960, catalan1838, glaisher1883, franklin1881, garsiamilne1981, frame1954]
+source: content/D11-olympiad-combinatorics/07-bijections/chapter.yaml
+source_hash: "14dfabef"
+translator: agent
+reviewed_by: ""
