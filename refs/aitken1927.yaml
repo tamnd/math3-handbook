@@ -1,0 +1,11 @@
+key: aitken1927
+type: article
+authors: [A. C. Aitken]
+title: "On Bernoulli's numerical solution of algebraic equations"
+journal: Proceedings of the Royal Society of Edinburgh
+volume: 46
+year: 1927
+pages: 289-305
+doi: 10.1017/S0370164600022070
+open: false
+note: Introduces the delta-squared process to speed up the linearly convergent quotients of Bernoulli's method for the largest root of a polynomial. The paper was read in 1926.

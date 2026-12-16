@@ -1,0 +1,5 @@
+title: "Solving one equation: bisection, Newton's method and fixed points"
+budget: 30
+concepts: [regula-falsi, superlinear-convergence, asymptotic-error-constant, aitken-extrapolation, steffensen-method, secant-method, inverse-quadratic-interpolation, brent-method, newton-method-systems]
+figures: [c1-nle-opening, c1-nle-regula-falsi, c1-nle-cobweb-orders, c1-nle-aitken, c1-nle-newton-basins, c1-nle-multiple-root, c1-nle-orders, c1-nle-brent, c1-nle-deflation, c1-nle-system]
+sources: [ypma1995, brent1973, brent1971, dowell1971, aitken1927, steffensen1933, peterswilkinson1971, kantorovich1948, ortega2000, broyden1965, kelley2003, suli2003, wilkinson1963]

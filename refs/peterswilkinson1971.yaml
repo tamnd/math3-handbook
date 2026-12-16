@@ -1,0 +1,12 @@
+key: peterswilkinson1971
+type: article
+authors: [G. Peters, J. H. Wilkinson]
+title: Practical problems arising in the solution of polynomial equations
+journal: IMA Journal of Applied Mathematics
+volume: 8
+number: 1
+year: 1971
+pages: 16-35
+doi: 10.1093/imamat/8.1.16
+open: false
+note: Shows that deflation is stable when the roots are removed in increasing order of size with forward deflation, or in decreasing order with backward deflation.

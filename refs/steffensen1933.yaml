@@ -1,0 +1,12 @@
+key: steffensen1933
+type: article
+authors: [J. F. Steffensen]
+title: Remarks on iteration
+journal: Skandinavisk Aktuarietidskrift
+volume: 1933
+number: 1
+year: 1933
+pages: 64-72
+doi: 10.1080/03461238.1933.10419209
+open: false
+note: Applies the delta-squared idea inside a fixed-point iteration, which gives a method of order two that uses no derivative.

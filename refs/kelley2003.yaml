@@ -1,0 +1,9 @@
+key: kelley2003
+type: book
+authors: [C. T. Kelley]
+title: "Solving Nonlinear Equations with Newton's Method"
+publisher: SIAM
+year: 2003
+doi: 10.1137/1.9780898718898
+open: false
+note: A short practical book on Newton's method for systems, with the chord method, finite-difference Jacobians, Broyden's method and line searches.

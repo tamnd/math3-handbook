@@ -1,0 +1,12 @@
+key: dowell1971
+type: article
+authors: [M. Dowell, P. Jarratt]
+title: A modified regula falsi method for computing the root of an equation
+journal: BIT
+volume: 11
+number: 2
+year: 1971
+pages: 168-174
+doi: 10.1007/BF01934364
+open: false
+note: Analyses the Illinois change to regula falsi, which halves the function value kept at an end that stays fixed, and shows that its order is the cube root of 3, about 1.442.

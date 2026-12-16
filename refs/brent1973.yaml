@@ -1,0 +1,9 @@
+key: brent1973
+type: book
+authors: [Richard P. Brent]
+title: Algorithms for Minimization without Derivatives
+publisher: Prentice-Hall
+year: 1973
+isbn: 0-486-41998-3
+open: false
+note: Chapter 4 gives the zero finder that mixes bisection, the secant method and inverse quadratic interpolation, and proves that it never needs more than about the square of the number of bisection steps. Dover reprinted the book in 2002; the ISBN is of the reprint.

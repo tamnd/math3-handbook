@@ -1,0 +1,12 @@
+key: broyden1965
+type: article
+authors: [C. G. Broyden]
+title: A class of methods for solving nonlinear simultaneous equations
+journal: Mathematics of Computation
+volume: 19
+number: 92
+year: 1965
+pages: 577-593
+doi: 10.1090/S0025-5718-1965-0198670-6
+open: true
+note: Replaces the Jacobian in Newton's method by a matrix changed by a rank-one update at each step, the start of the quasi-Newton methods.
