@@ -1,0 +1,9 @@
+title: "Radian: đo góc bằng cung"
+budget: 24
+concepts: [radian, angular-speed, trigonometric-function, small-angle-approximation]
+figures: [s19-rad-opening, s19-rad-one-radian, s19-rad-special, s19-rad-sector, s19-rad-gears, s19-rad-wrap, s19-rad-squeeze, s19-rad-small]
+sources: [gelfand2001, axler2012, lang1971, maor1998]
+source: content/S19-trigonometry/06-radians/chapter.yaml
+source_hash: "bf0487b7"
+translator: agent
+reviewed_by: ""
