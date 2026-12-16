@@ -1,0 +1,9 @@
+title: "Định lý Mantel và định lý Turán"
+budget: 26
+concepts: [extremal-number, turan-graph, complete-multipartite-graph, zykov-symmetrization, caro-wei-bound, polarity-graph, turan-density]
+figures: [d3-tur-opening, d3-tur-mantel, d3-tur-turan-graph, d3-tur-symmetrization, d3-tur-caro-wei, d3-tur-blowup, d3-tur-kst, d3-tur-polarity, d3-tur-erdos-stone]
+sources: [mantel1907, turan1941, zykov1949, caro1979, wei1981, motzkin1965, andrasfai1974, kovari1954, reiman1958, erdos1966, brown1966, erdosstone1946, erdossimonovits1966, aigner2018, west2001, diestel2017, bondy2008]
+source: content/D3-graph-theory/08-turan/chapter.yaml
+source_hash: "b23cdecc"
+translator: agent
+reviewed_by: ""
