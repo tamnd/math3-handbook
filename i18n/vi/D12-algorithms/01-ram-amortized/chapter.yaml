@@ -1,0 +1,9 @@
+title: "Mô hình RAM, bất biến và phân tích khấu hao"
+budget: 30
+concepts: [word-ram, loop-variant, worst-case-cost, average-case-cost, amortized-cost, aggregate-analysis, dynamic-array, accounting-method, potential-method]
+figures: [d12-amz-opening, d12-amz-ram, d12-amz-dutch-flag, d12-amz-sum-integral, d12-amz-counter, d12-amz-two-stacks, d12-amz-potential, d12-amz-records]
+sources: [cormen2022, knuth1968, knuth1976, tarjan1985, hoare1969, dijkstra1976, cook1973]
+source: content/D12-algorithms/01-ram-amortized/chapter.yaml
+source_hash: "4d3b0352"
+translator: agent
+reviewed_by: ""

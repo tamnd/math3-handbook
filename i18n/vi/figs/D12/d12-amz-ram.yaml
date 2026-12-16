@@ -1,0 +1,6 @@
+# The labels of figs/D12/d12-amz-ram.py in Vietnamese.
+'$w \text{ bits}$': '$w \text{ bit}$'
+'processor': 'bộ xử lý'
+'compare, jump': 'so sánh, nhảy'
+'memory': 'bộ nhớ'
+'read a[3]': 'đọc a[3]'
