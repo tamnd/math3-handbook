@@ -1,7 +1,7 @@
 ---
 title: Các phân phối suy ra từ phân phối chuẩn
 source: content/P1-probability/06-continuous-distributions/05-cl-normal-functions.md
-source_hash: "a847d4dd"
+source_hash: "6480e05d"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ $$ F(x) = \frac12 + \frac1\pi \arctan\Big( \frac{x - x_0}{\gamma} \Big) . $$
 Áp dụng @thm:density-transform với $I = (-\frac\pi2, \frac\pi2)$, mật độ $\frac1\pi$ của $\Theta$ trên $I$, và $g(\theta) = x_0 + \gamma \tan\theta$. Khi đó $g'(\theta) = \gamma / \cos^2\theta > 0$, $J = \mathbb{R}$, và hàm ngược là $h(x) = \arctan\big( (x - x_0)/\gamma \big)$, với
 $$ h'(x) = \frac{1}{\gamma} \cdot \frac{1}{1 + (x - x_0)^2 / \gamma^2} = \frac{\gamma}{\gamma^2 + (x - x_0)^2} . $$
 Vậy mật độ của $g(\Theta)$ là $\frac1\pi h'(x)$, chính là mật độ Cauchy. Vì $h$ tăng nên $\mathbb{P}(g(\Theta) \le x) = \mathbb{P}(\Theta \le h(x)) = \big( h(x) + \frac\pi2 \big) / \pi$, đó là công thức của $F$.
+:::
+
+::: lean prop:cl-cauchy-tangent
 :::
 
 Mật độ Cauchy trông giống một mật độ chuẩn: nó đối xứng và có một đỉnh (@fig:cl-cauchy-normal). Các đuôi của nó nặng hơn nhiều. Với phân phối Cauchy tiêu chuẩn, $\mathbb{P}(\lvert X \rvert > x) = 1 - \frac2\pi \arctan x$, và đại lượng này xấp xỉ $\frac{2}{\pi x}$ khi $x$ lớn. Tại $x = 3$, nó bằng 0.205, so với 0.0027 của phân phối chuẩn tắc. Các đuôi này là lý do phân phối Cauchy không có kỳ vọng (@ex:exp-cauchy). Trung vị $x_0$ và các tứ phân vị $x_0 \pm \gamma$ tồn tại, và chúng mô tả phân phối thay cho kỳ vọng và độ lệch chuẩn.

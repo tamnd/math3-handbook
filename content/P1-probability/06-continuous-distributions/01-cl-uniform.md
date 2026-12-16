@@ -47,6 +47,9 @@ Let $X \sim \operatorname{Unif}(a, b)$.
 3. First let $U \sim \operatorname{Unif}(0, 1)$. Then $\mathbb{E}[U] = \int_0^1 u \, du = \frac12$, and $\mathbb{E}[U^2] = \int_0^1 u^2 \, du = \frac13$ by @thm:lotus. So $\operatorname{Var}(U) = \frac13 - \frac14 = \frac1{12}$ by @prop:variance-formula. By part 2, $X$ has the same law as $a + (b - a) U$, and the mean and the variance depend only on the law. Linearity (@thm:linearity-expectation) gives $\mathbb{E}[X] = a + \frac{b - a}{2} = \frac{a + b}{2}$, and @prop:variance-formula gives $\operatorname{Var}(X) = (b - a)^2 \cdot \frac1{12}$.
 :::
 
+::: lean prop:cl-uniform-facts
+:::
+
 The mean is the midpoint, as symmetry suggests. The standard deviation is $(b - a)/\sqrt{12} \approx 0.29 \, (b - a)$. Part 2 also works in the other direction: if $X \sim \operatorname{Unif}(a, b)$, then $(X - a)/(b - a) \sim \operatorname{Unif}(0, 1)$. So each uniform law is a stretched and moved copy of $\operatorname{Unif}(0, 1)$, the standard uniform law.
 
 ::: example ex:cl-uniform-stick (A worked example: the nearer end)

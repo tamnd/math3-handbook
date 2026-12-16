@@ -55,6 +55,9 @@ $$ h'(x) = \frac{1}{\gamma} \cdot \frac{1}{1 + (x - x_0)^2 / \gamma^2} = \frac{\
 So the density of $g(\Theta)$ is $\frac1\pi h'(x)$, which is the Cauchy density. Since $h$ is increasing, $\mathbb{P}(g(\Theta) \le x) = \mathbb{P}(\Theta \le h(x)) = \big( h(x) + \frac\pi2 \big) / \pi$, which is the formula for $F$.
 :::
 
+::: lean prop:cl-cauchy-tangent
+:::
+
 The Cauchy density looks like a normal density: it is symmetric, with one peak (@fig:cl-cauchy-normal). Its tails are much heavier. For the standard Cauchy law, $\mathbb{P}(\lvert X \rvert > x) = 1 - \frac2\pi \arctan x$, which behaves like $\frac{2}{\pi x}$ for large $x$. At $x = 3$ this is 0.205, against 0.0027 for the standard normal law. These tails are the reason why the Cauchy law has no mean (@ex:exp-cauchy). The median $x_0$ and the quartiles $x_0 \pm \gamma$ exist, and they describe the law instead of a mean and a standard deviation.
 
 ::: figure fig:cl-cauchy-normal {fig=p1-cauchy-normal width=1}

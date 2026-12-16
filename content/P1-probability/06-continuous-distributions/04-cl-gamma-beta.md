@@ -40,6 +40,9 @@ $$ \mathbb{E}[X^s] = \frac{\lambda^\alpha}{\Gamma(\alpha)} \int_0^\infty x^{\alp
 where the integral converges because $\alpha + s > 0$. For the mean and the variance we need $\Gamma(x + 1) = x \Gamma(x)$ for real $x > 0$. Integrate $t^x e^{-t}$ by parts on $[c, b]$ with $0 < c < b$, as in the proof of @prop:gamma-factorial: the boundary terms $c^x e^{-c}$ and $b^x e^{-b}$ tend to 0, and $x \int_c^b t^{x-1} e^{-t} \, dt$ tends to $x \Gamma(x)$ (@exr:tech-gamma-recursion). So $\mathbb{E}[X] = \Gamma(\alpha + 1) / (\Gamma(\alpha) \lambda) = \alpha / \lambda$ and $\mathbb{E}[X^2] = (\alpha + 1) \alpha / \lambda^2$. By @prop:variance-formula, $\operatorname{Var}(X) = (\alpha^2 + \alpha - \alpha^2) / \lambda^2 = \alpha / \lambda^2$.
 :::
 
+::: lean thm:gamma-mean-variance
+:::
+
 For the wait for the $r$-th call, the mean and the variance are $r$ times those of one wait. Chapter 7 explains this with sums of independent waits.
 
 ::: example ex:cl-third-call (A worked example: the third call)

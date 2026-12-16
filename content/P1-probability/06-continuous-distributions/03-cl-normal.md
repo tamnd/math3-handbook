@@ -25,6 +25,9 @@ $$ \int_a^b f(x) \, dx = \frac{\sigma \sqrt 2}{\sigma \sqrt{2\pi}} \int_{a'}^{b'
 with $a' = (a - \mu)/(\sigma\sqrt2)$ and $b' = (b - \mu)/(\sigma\sqrt2)$. As $a \to -\infty$ and $b \to \infty$, also $a' \to -\infty$ and $b' \to \infty$. The right side tends to $\frac{1}{\sqrt\pi} \cdot \sqrt\pi = 1$ by the Gaussian integral @eq:tech-gaussian (@thm:gaussian-integral).
 :::
 
+::: lean thm:normal-density-integrates
+:::
+
 So $f$ is a density, and by @thm:quantile-transform there is a random variable with this density. The density is symmetric about $\mu$, it has its largest value $1/(\sigma\sqrt{2\pi})$ at $\mu$, and it falls fast on both sides. Its second derivative is $f''(x) = \sigma^{-4} \big( (x - \mu)^2 - \sigma^2 \big) f(x)$, so the curve changes from concave to convex at the two points $\mu \pm \sigma$. In @fig:cl-normal-family, $\mu$ moves the bell, and $\sigma$ makes it wider and lower.
 
 ::: figure fig:cl-normal-family {fig=p1-normal-family width=1}

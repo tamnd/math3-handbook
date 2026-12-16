@@ -1,7 +1,7 @@
 ---
 title: Phân phối chuẩn
 source: content/P1-probability/06-continuous-distributions/03-cl-normal.md
-source_hash: "bcf8dccf"
+source_hash: "d1d25304"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Với mọi $\mu \in \mathbb{R}$ và $\sigma > 0$, hàm $f$ trong @eq:cl-normal-
 Hàm $f$ dương và liên tục. Đổi biến $x = \mu + \sigma \sqrt 2 \, u$ trên một khoảng bị chặn (@cor:ftc-linear-substitution). Khi đó $(x - \mu)^2 / (2\sigma^2) = u^2$ và $dx = \sigma \sqrt 2 \, du$, nên với $a < b$
 $$ \int_a^b f(x) \, dx = \frac{\sigma \sqrt 2}{\sigma \sqrt{2\pi}} \int_{a'}^{b'} e^{-u^2} \, du = \frac{1}{\sqrt \pi} \int_{a'}^{b'} e^{-u^2} \, du , $$
 với $a' = (a - \mu)/(\sigma\sqrt2)$ và $b' = (b - \mu)/(\sigma\sqrt2)$. Khi $a \to -\infty$ và $b \to \infty$, ta cũng có $a' \to -\infty$ và $b' \to \infty$. Vế phải tiến tới $\frac{1}{\sqrt\pi} \cdot \sqrt\pi = 1$ theo tích phân Gauss @eq:tech-gaussian (@thm:gaussian-integral).
+:::
+
+::: lean thm:normal-density-integrates
 :::
 
 Vậy $f$ là một mật độ, và theo @thm:quantile-transform có một biến ngẫu nhiên với mật độ này. Mật độ đối xứng qua $\mu$, đạt giá trị lớn nhất $1/(\sigma\sqrt{2\pi})$ tại $\mu$, và giảm nhanh ở cả hai phía. Đạo hàm cấp hai của nó là $f''(x) = \sigma^{-4} \big( (x - \mu)^2 - \sigma^2 \big) f(x)$, nên đường cong chuyển từ lõm sang lồi tại hai điểm $\mu \pm \sigma$. Trong @fig:cl-normal-family, $\mu$ dịch chuyển quả chuông, còn $\sigma$ làm nó rộng hơn và thấp hơn.

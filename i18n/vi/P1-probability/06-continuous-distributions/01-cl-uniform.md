@@ -1,7 +1,7 @@
 ---
 title: Phân phối đều
 source: content/P1-probability/06-continuous-distributions/01-cl-uniform.md
-source_hash: "7c383ce3"
+source_hash: "af81f25b"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Cho $X \sim \operatorname{Unif}(a, b)$.
 1. Theo @prop:rv-density-facts, xác suất bằng $\int_c^d \frac{dx}{b - a} = \frac{d - c}{b - a}$.
 2. Áp dụng @thm:density-transform với $I = (0, 1)$ và $g(u) = a + (b - a) u$. Mật độ của $U$ bằng 1 trên $I$, và $g'(u) = b - a \neq 0$. Vậy $J = (a, b)$, hàm ngược là $h(y) = (y - a)/(b - a)$, và $h'(y) = 1/(b - a)$. Định lý cho mật độ $1 \cdot \frac{1}{b - a}$ trên $(a, b)$, và 0 ở chỗ khác.
 3. Trước hết cho $U \sim \operatorname{Unif}(0, 1)$. Khi đó $\mathbb{E}[U] = \int_0^1 u \, du = \frac12$, và $\mathbb{E}[U^2] = \int_0^1 u^2 \, du = \frac13$ theo @thm:lotus. Vậy $\operatorname{Var}(U) = \frac13 - \frac14 = \frac1{12}$ theo @prop:variance-formula. Theo phần 2, $X$ có cùng phân phối với $a + (b - a) U$, và kỳ vọng cùng phương sai chỉ phụ thuộc vào phân phối. Tính tuyến tính (@thm:linearity-expectation) cho $\mathbb{E}[X] = a + \frac{b - a}{2} = \frac{a + b}{2}$, và @prop:variance-formula cho $\operatorname{Var}(X) = (b - a)^2 \cdot \frac1{12}$.
+:::
+
+::: lean prop:cl-uniform-facts
 :::
 
 Kỳ vọng là trung điểm, đúng như tính đối xứng gợi ý. Độ lệch chuẩn bằng $(b - a)/\sqrt{12} \approx 0.29 \, (b - a)$. Phần 2 cũng đúng theo chiều ngược lại: nếu $X \sim \operatorname{Unif}(a, b)$ thì $(X - a)/(b - a) \sim \operatorname{Unif}(0, 1)$. Vậy mỗi phân phối đều là một bản sao được kéo giãn và tịnh tiến của $\operatorname{Unif}(0, 1)$, phân phối đều tiêu chuẩn.

@@ -1,7 +1,7 @@
 ---
 title: Phân phối gamma và phân phối beta
 source: content/P1-probability/06-continuous-distributions/04-cl-gamma-beta.md
-source_hash: "20007205"
+source_hash: "7045e80b"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Nói riêng, $\mathbb{E}[X] = \dfrac{\alpha}{\lambda}$ và $\operatorname{Var}(X
 Theo @thm:lotus và phép đổi biến $t = \lambda x$,
 $$ \mathbb{E}[X^s] = \frac{\lambda^\alpha}{\Gamma(\alpha)} \int_0^\infty x^{\alpha + s - 1} e^{-\lambda x} \, dx = \frac{\lambda^\alpha}{\Gamma(\alpha)} \cdot \frac{1}{\lambda^{\alpha + s}} \int_0^\infty t^{\alpha + s - 1} e^{-t} \, dt = \frac{\Gamma(\alpha + s)}{\Gamma(\alpha) \, \lambda^s} , $$
 trong đó tích phân hội tụ vì $\alpha + s > 0$. Để tính kỳ vọng và phương sai, ta cần $\Gamma(x + 1) = x \Gamma(x)$ với mọi số thực $x > 0$. Lấy tích phân từng phần $t^x e^{-t}$ trên $[c, b]$ với $0 < c < b$, như trong chứng minh của @prop:gamma-factorial: các số hạng biên $c^x e^{-c}$ và $b^x e^{-b}$ tiến tới 0, và $x \int_c^b t^{x-1} e^{-t} \, dt$ tiến tới $x \Gamma(x)$ (@exr:tech-gamma-recursion). Vậy $\mathbb{E}[X] = \Gamma(\alpha + 1) / (\Gamma(\alpha) \lambda) = \alpha / \lambda$ và $\mathbb{E}[X^2] = (\alpha + 1) \alpha / \lambda^2$. Theo @prop:variance-formula, $\operatorname{Var}(X) = (\alpha^2 + \alpha - \alpha^2) / \lambda^2 = \alpha / \lambda^2$.
+:::
+
+::: lean thm:gamma-mean-variance
 :::
 
 Với thời gian chờ cuộc gọi thứ $r$, kỳ vọng và phương sai bằng $r$ lần kỳ vọng và phương sai của một lần chờ. Chương 7 giải thích điều này bằng tổng của các thời gian chờ độc lập.

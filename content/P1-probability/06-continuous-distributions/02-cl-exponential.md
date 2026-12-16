@@ -43,6 +43,9 @@ $$ \int_0^\infty x^s \lambda e^{-\lambda x} \, dx = \int_0^\infty \Big( \frac{t}
 The last integral converges since $s + 1 > 0$. With $s = 1$ and $s = 2$ we get $\mathbb{E}[X] = 1/\lambda$ and $\mathbb{E}[X^2] = 2/\lambda^2$, so $\operatorname{Var}(X) = 2/\lambda^2 - 1/\lambda^2 = 1/\lambda^2$ by @prop:variance-formula.
 :::
 
+::: lean prop:cl-exponential-moments
+:::
+
 So the rate is the reciprocal of the mean wait, and the standard deviation equals the mean. The median $m$ solves $e^{-\lambda m} = \frac12$, so $m = \ln 2 / \lambda$, which is about 69% of the mean. For a radioactive atom the median is the half-life.
 
 ## The limit of geometric laws

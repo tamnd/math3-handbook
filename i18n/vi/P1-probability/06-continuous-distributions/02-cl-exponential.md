@@ -1,7 +1,7 @@
 ---
 title: Phân phối mũ
 source: content/P1-probability/06-continuous-distributions/02-cl-exponential.md
-source_hash: "21d35bc8"
+source_hash: "59906ba1"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ Nói riêng, $\mathbb{E}[X^k] = k! / \lambda^k$ với mọi số nguyên $k \ge 
 Biến $X^s$ không âm, nên theo @thm:lotus kỳ vọng của nó bằng $\int_0^\infty x^s \lambda e^{-\lambda x} \, dx$. Đổi biến $t = \lambda x$ trên $[c, b]$ với $0 < c < b$ (@cor:ftc-linear-substitution), rồi cho $c \to 0^+$ và $b \to \infty$:
 $$ \int_0^\infty x^s \lambda e^{-\lambda x} \, dx = \int_0^\infty \Big( \frac{t}{\lambda} \Big)^s e^{-t} \, dt = \frac{1}{\lambda^s} \int_0^\infty t^{(s+1) - 1} e^{-t} \, dt = \frac{\Gamma(s + 1)}{\lambda^s} . $$
 Tích phân cuối hội tụ vì $s + 1 > 0$. Với $s = 1$ và $s = 2$ ta được $\mathbb{E}[X] = 1/\lambda$ và $\mathbb{E}[X^2] = 2/\lambda^2$, nên $\operatorname{Var}(X) = 2/\lambda^2 - 1/\lambda^2 = 1/\lambda^2$ theo @prop:variance-formula.
+:::
+
+::: lean prop:cl-exponential-moments
 :::
 
 Vậy tốc độ là nghịch đảo của thời gian chờ trung bình, và độ lệch chuẩn bằng kỳ vọng. Trung vị $m$ là nghiệm của $e^{-\lambda m} = \frac12$, nên $m = \ln 2 / \lambda$, vào khoảng 69% của kỳ vọng. Với một nguyên tử phóng xạ, trung vị chính là chu kỳ bán rã.
