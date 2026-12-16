@@ -77,7 +77,7 @@ Modulo 257 the powers $3^{2^k}$ for $k = 0, \dots, 7$ are $3, 9, 81, 136, 249, 6
 :::
 
 ::: solution exr:prt-chain-prime
-By @thm:fermat-little, $a^{2^s d} = a^{n-1} \equiv 1$. Suppose $a^d \not\equiv 1$, and let $r$ be the least index with $a^{2^{r+1} d} \equiv 1$, so $r < s$. Then $x = a^{2^r d}$ has $x^2 \equiv 1$ and $x \not\equiv 1$. Modulo a prime this forces $x \equiv -1$. So every base satisfies the condition of @def:prt-strong-pseudoprime, and a composite $n$ that fails it for some base cannot be prime.
+By @thm:fermat-little, $a^{2^s d} = a^{n-1} \equiv 1$. Suppose $a^d \not\equiv 1$, and let $r$ be the least index with $a^{2^{r+1} d} \equiv 1$, so $r < s$. Then $x = a^{2^r d}$ has $x^2 \equiv 1$ and $x \not\equiv 1$. Modulo a prime this forces $x \equiv -1$. So every base satisfies the condition of @def:prt-strong-pseudoprime, and an $n$ that fails it for some base cannot be prime.
 :::
 
 ::: solution exr:prt-chernick

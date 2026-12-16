@@ -1,0 +1,8 @@
+# The labels of figs/T1/t1-prt-cost.py in Vietnamese.
+'$\text{digits}$': '$\text{chữ số}$'
+'$\log_{10} \text{seconds}$': '$\log_{10} \text{giây}$'
+'one second': 'một giây'
+'one year': 'một năm'
+'age of the universe': 'tuổi của vũ trụ'
+'trial division': 'phép chia thử'
+'Miller-Rabin, 20 bases': 'Miller-Rabin, 20 cơ sở'

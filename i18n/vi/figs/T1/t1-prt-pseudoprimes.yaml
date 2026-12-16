@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-prt-pseudoprimes.py in Vietnamese.
+'$\log_{10} \text{count}$': '$\log_{10} \text{số lượng}$'
+'$\text{primes}, 78498$': '$\text{số nguyên tố}, 78498$'
+'$\text{base-2 pseudoprimes}, 245$': '$\text{số giả nguyên tố cơ sở 2}, 245$'
+'$\text{Carmichael}, 43$': '$\text{số Carmichael}, 43$'
