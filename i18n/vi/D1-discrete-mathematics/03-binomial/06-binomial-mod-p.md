@@ -1,7 +1,7 @@
 ---
 title: Hệ số nhị thức theo môđun một số nguyên tố
 source: content/D1-discrete-mathematics/03-binomial/06-binomial-mod-p.md
-source_hash: "b46a2365"
+source_hash: "bb5f3dd2"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Cho $0 < k < p$. Theo @eq:bin-factorial-formula, $\binom{p}{k}\,k!\,(p-k)! = p!$
 
 Với trường hợp tổng quát, ta quy nạp theo $j$; trường hợp $j = 0$ là $1 + x \equiv 1 + x$. Nếu $(1 + x)^{p^j} \equiv 1 + x^{p^j}$ thì nâng cả hai vế lên lũy thừa $p$ vẫn giữ đồng dư, và trường hợp $j = 1$ đã chứng minh ở trên, với $x^{p^j}$ thay cho $x$, cho
 $$ (1 + x)^{p^{j+1}} = \bigl((1 + x)^{p^j}\bigr)^p \equiv \bigl(1 + x^{p^j}\bigr)^p \equiv 1 + x^{p^{j+1}} \pmod{p} . $$
+:::
+
+::: lean prop:bin-prime-row
 :::
 
 Hàng 7 là $1, 7, 21, 35, 35, 21, 7, 1$, và mọi số bên trong của nó đều là bội của 7. Khi chỉ số $n$ của hàng không phải là số nguyên tố, điều này không nhất thiết đúng: hàng 4 có số 6, mà 6 không chia hết cho 4.

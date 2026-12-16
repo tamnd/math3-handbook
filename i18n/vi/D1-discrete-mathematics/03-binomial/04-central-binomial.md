@@ -1,7 +1,7 @@
 ---
 title: Hệ số nhị thức trung tâm
 source: content/D1-discrete-mathematics/03-binomial/04-central-binomial.md
-source_hash: "8edc2b95"
+source_hash: "bd250cfb"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Do đó $\binom{n}{k} < \binom{n}{k+1}$ khi $k < (n-1)/2$, hai số bằng nhau 
 Theo @eq:bin-factorial-formula,
 $$ \frac{\binom{n}{k+1}}{\binom{n}{k}} = \frac{n!}{(k+1)!\,(n-k-1)!} \cdot \frac{k!\,(n-k)!}{n!} = \frac{n-k}{k+1} . $$
 Tỉ số lớn hơn 1 khi và chỉ khi $n - k > k + 1$, tức là khi $k < (n-1)/2$, và nó bằng 1 khi và chỉ khi $k = (n-1)/2$.
+:::
+
+::: lean prop:bin-unimodal
 :::
 
 Vậy mỗi hàng tăng dần tới phần giữa rồi giảm dần, như trong @fig:binomial-rows. Trong một hàng chẵn $2n$, phần tăng dừng ở $k = n$, và $\binom{2n}{n}$ lớn hơn mọi số khác của hàng. Trong một hàng lẻ, hai số ở giữa bằng nhau và lớn nhất. Một dãy tăng lên rồi giảm xuống được gọi là dãy đơn đỉnh.

@@ -20,6 +20,9 @@ Each set has exactly one subset with 0 elements, the empty set, so $s(n, 0) = 1$
 For Pascal's rule, let $A$ have $n + 1$ elements and fix one of them, $a$. Split the $(k+1)$-subsets $S$ of $A$ into two classes. If $a \notin S$, then $S$ is a $(k+1)$-subset of $A \setminus \{a\}$, a set with $n$ elements; there are $s(n, k+1)$ such $S$. If $a \in S$, then $S \setminus \{a\}$ is a $k$-subset of $A \setminus \{a\}$, and the map $S \mapsto S \setminus \{a\}$ is a bijection onto the $k$-subsets of $A \setminus \{a\}$, with inverse $T \mapsto T \cup \{a\}$. There are $s(n, k)$ such $S$. The two classes are disjoint and cover all $(k+1)$-subsets, so the sum rule gives $s(n+1, k+1) = s(n, k) + s(n, k+1)$.
 :::
 
+::: lean thm:choose-counts-subsets
+:::
+
 F1 Chapter 7 proved the same fact for the set $\{1, \dots, n\}$, with $n + 1$ as the fixed element. The proof above works for any finite set, which is the form we use. The idea of the proof, to fix one element and ask whether a subset contains it, is the first tool for binomial identities. @fig:subset-layers shows it for $n + 1 = 3$ and $a = 3$. Of the three 2-subsets, one lies on the grey face and avoids 3, and two lie on the coloured face and contain 3, so $\binom{3}{2} = \binom{2}{2} + \binom{2}{1}$.
 
 Three facts now follow at once. First, @thm:count-combinations of Chapter 2 gives

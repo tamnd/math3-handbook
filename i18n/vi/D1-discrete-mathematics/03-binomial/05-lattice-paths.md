@@ -1,7 +1,7 @@
 ---
 title: Đường đi trên lưới và bài toán lá phiếu
 source: content/D1-discrete-mathematics/03-binomial/05-lattice-paths.md
-source_hash: "d2e64781"
+source_hash: "731baad4"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Cho $P_0, \dots, P_r$ là một đường đi từ $A$ tới $B$ chạm $L$, và
 Bây giờ lấy một đường đi trên lưới bất kỳ $Q_0, \dots, Q_r$ từ $A'$ tới $B$. Mỗi bước làm $y - x$ thay đổi đúng 1. Đường đi bắt đầu phía trên $L$ và kết thúc ở phía dưới, nên trên đường đi $y - x$ phải qua giá trị $t$: đường đi chạm $L$. Cho $Q_j$ là điểm đầu tiên của nó trên $L$, và lấy đối xứng phần trước $Q_j$. Ta được một đường đi từ $A$ tới $B$ chạm $L$; gọi ánh xạ này là $\Psi$.
 
 Các điểm trước lần chạm đầu tiên nằm ngoài $L$, và $\sigma$ giữ chúng ở ngoài $L$. Vậy lần chạm đầu tiên của $\Phi(P)$ vẫn là $P_j$, và $\Psi(\Phi(P)) = P$ vì $\sigma$ là ánh xạ ngược của chính nó. Tương tự, $\Phi(\Psi(Q)) = Q$. Vậy $\Phi$ là một song ánh, và hai tập có cùng số phần tử.
+:::
+
+::: lean thm:reflection-principle
 :::
 
 @fig:reflection minh họa song ánh này. **Nguyên lý phản xạ** biến một câu hỏi về các đường đi tránh một đường thẳng thành hiệu của hai số đếm các đường đi bất kỳ, và số tất cả các đường đi được cho bởi @eq:bin-paths-count.

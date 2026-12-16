@@ -1,7 +1,7 @@
 ---
 title: Hai nghĩa của một hệ số nhị thức
 source: content/D1-discrete-mathematics/03-binomial/01-two-meanings.md
-source_hash: "c47bca54"
+source_hash: "7d677970"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Ký hiệu $s(A, k)$ là số tập con $k$ phần tử của $A$. Theo @prop:cn
 Mỗi tập có đúng một tập con có 0 phần tử, đó là tập rỗng, nên $s(n, 0) = 1$. Tập rỗng không có tập con nào có $k + 1$ phần tử, nên $s(0, k + 1) = 0$.
 
 Với quy tắc Pascal, cho $A$ có $n + 1$ phần tử và cố định một phần tử $a$ của nó. Chia các tập con $(k+1)$ phần tử $S$ của $A$ thành hai lớp. Nếu $a \notin S$ thì $S$ là một tập con $(k+1)$ phần tử của $A \setminus \{a\}$, một tập có $n$ phần tử; có $s(n, k+1)$ tập $S$ như thế. Nếu $a \in S$ thì $S \setminus \{a\}$ là một tập con $k$ phần tử của $A \setminus \{a\}$, và ánh xạ $S \mapsto S \setminus \{a\}$ là một song ánh lên tập các tập con $k$ phần tử của $A \setminus \{a\}$, có ánh xạ ngược là $T \mapsto T \cup \{a\}$. Có $s(n, k)$ tập $S$ như thế. Hai lớp rời nhau và phủ hết các tập con $(k+1)$ phần tử, nên quy tắc cộng cho $s(n+1, k+1) = s(n, k) + s(n, k+1)$.
+:::
+
+::: lean thm:choose-counts-subsets
 :::
 
 F1 Chương 7 đã chứng minh cùng sự kiện này cho tập $\{1, \dots, n\}$, với $n + 1$ là phần tử cố định. Chứng minh trên đúng cho mọi tập hữu hạn, và đó là dạng ta sẽ dùng. Ý tưởng của chứng minh, cố định một phần tử và hỏi xem một tập con có chứa nó hay không, là công cụ đầu tiên để chứng minh các đẳng thức nhị thức. @fig:subset-layers minh họa ý tưởng này với $n + 1 = 3$ và $a = 3$. Trong ba tập con 2 phần tử, một tập nằm trên mặt màu xám và không chứa 3, hai tập nằm trên mặt có màu và chứa 3, nên $\binom{3}{2} = \binom{2}{2} + \binom{2}{1}$.

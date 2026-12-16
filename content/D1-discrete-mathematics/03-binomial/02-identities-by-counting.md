@@ -19,6 +19,9 @@ $$ \binom{n}{k} = \binom{n}{n-k} . $$
 Let $A$ be an $n$-set. The complement map $S \mapsto A \setminus S$ sends a $k$-subset to an $(n-k)$-subset. It is its own inverse, so it is a bijection between the two families. By @thm:choose-counts-subsets the families have $\binom{n}{k}$ and $\binom{n}{n-k}$ members.
 :::
 
+::: lean prop:bin-symmetry
+:::
+
 Chapter 2 counted committees with a chair in two ways and found $k \binom{n}{k} = n \binom{n-1}{k-1}$ (@exr:sel-chair-identity). This identity is called absorption, since the factor $k$ is absorbed into the coefficient. It is the tool for sums such as $\sum_k k \binom{n}{k}$ in the next section.
 
 ## The hockey stick

@@ -25,6 +25,9 @@ For the general case use induction on $j$; the case $j = 0$ is $1 + x \equiv 1 +
 $$ (1 + x)^{p^{j+1}} = \bigl((1 + x)^{p^j}\bigr)^p \equiv \bigl(1 + x^{p^j}\bigr)^p \equiv 1 + x^{p^{j+1}} \pmod{p} . $$
 :::
 
+::: lean prop:bin-prime-row
+:::
+
 Row 7 is $1, 7, 21, 35, 35, 21, 7, 1$, and all its inner entries are multiples of 7. A row $n$ that is not prime need not behave this way: row 4 has the entry 6, which 4 does not divide.
 
 ## The triangle modulo 2

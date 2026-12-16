@@ -1,7 +1,7 @@
 ---
 title: Chứng minh đẳng thức bằng định lý nhị thức
 source: content/D1-discrete-mathematics/03-binomial/03-identities-by-algebra.md
-source_hash: "16119d9e"
+source_hash: "57406d74"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ (1 + x)^n = \sum_{k=0}^{n} \binom{n}{k} x^k . $$ {#eq:bin-expansion}
 
 ::: proof
 Viết $(1 + x)^n$ thành tích của $n$ thừa số $(1 + x)$, đánh số từ 1 đến $n$, rồi nhân ra. Mỗi số hạng của tích chọn từ mỗi thừa số hoặc 1 hoặc $x$, nên các số hạng ứng với các tập con $S$ của $[n]$, trong đó $S$ là tập các thừa số cho $x$. Số hạng của $S$ là $x^{\lvert S \rvert}$. Vậy hệ số của $x^k$ là số tập con $k$ phần tử của $[n]$, bằng $\binom{n}{k}$ theo @thm:choose-counts-subsets.
+:::
+
+::: lean prop:bin-expansion
 :::
 
 Đây là trường hợp $a = x$, $b = 1$ của định lý nhị thức ở F1 Chương 7, và là trường hợp hai chữ cái của định lý đa thức ở @thm:sel-multinomial-theorem. Chứng minh ở đây dùng phép đếm; chứng minh ở F1 dùng quy nạp và quy tắc Pascal. Dù theo cách nào, @eq:bin-expansion là một đẳng thức giữa các đa thức, nên nó đúng với mọi số thực $x$, và cũng đúng với $x$ trong mọi bối cảnh mà phép nhân giao hoán, chẳng hạn các số nguyên theo môđun $p$ ở Mục 6.

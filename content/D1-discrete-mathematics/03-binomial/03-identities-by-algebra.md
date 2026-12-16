@@ -15,6 +15,9 @@ $$ (1 + x)^n = \sum_{k=0}^{n} \binom{n}{k} x^k . $$ {#eq:bin-expansion}
 Write $(1 + x)^n$ as a product of $n$ factors $(1 + x)$, numbered 1 to $n$, and multiply out. Each term of the product picks, from each factor, either 1 or $x$, so the terms match the subsets $S$ of $[n]$, with $S$ the set of factors that give $x$. The term of $S$ is $x^{\lvert S \rvert}$. So the coefficient of $x^k$ is the number of $k$-subsets of $[n]$, which is $\binom{n}{k}$ by @thm:choose-counts-subsets.
 :::
 
+::: lean prop:bin-expansion
+:::
+
 This is the case $a = x$, $b = 1$ of the binomial theorem of F1 Chapter 7, and the case of two letters of the multinomial theorem in @thm:sel-multinomial-theorem. The proof here is by counting; the proof in F1 is by induction and Pascal's rule. Either way, @eq:bin-expansion is an identity of polynomials, so it holds for each real number $x$, and also for $x$ in any setting where products commute, such as the integers modulo $p$ of Section 6.
 
 ## Values of $x$

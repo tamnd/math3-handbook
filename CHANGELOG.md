@@ -75,3 +75,4 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - D1 Chapter 1: part 2 of the product rule (`thm:product-rule`) now asks that the set $S$ of lists is nonempty. Without this hypothesis the empty set satisfies the hypothesis for any numbers $n_1, \dots, n_k$, and the statement is false. The proof now says where it uses the hypothesis. The vi copy has the same fix.
 - `EDITION` pins math3-lean v0.2.10 (commit `48f86a9d6aa2021c430cb91ba0efd6cfae2535c2`), which adds D1 Chapters 2 to 5 and the fix of the D1 product rule, and `lean/book.json` is the `book.json` of that release.
 - D1 Chapter 2 has its `::: lean` boxes, for the 16 ties that math3-lean v0.2.10 adds.
+- D1 Chapter 3 has its `::: lean` boxes, for the 19 ties that math3-lean v0.2.10 adds.

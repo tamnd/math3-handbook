@@ -1,7 +1,7 @@
 ---
 title: Chứng minh đẳng thức bằng phép đếm
 source: content/D1-discrete-mathematics/03-binomial/02-identities-by-counting.md
-source_hash: "f8b0c414"
+source_hash: "e107a29e"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ \binom{n}{k} = \binom{n}{n-k} . $$
 
 ::: proof
 Cho $A$ là một tập $n$ phần tử. Ánh xạ lấy phần bù $S \mapsto A \setminus S$ biến một tập con $k$ phần tử thành một tập con $(n-k)$ phần tử. Nó là ánh xạ ngược của chính nó, nên nó là một song ánh giữa hai họ tập. Theo @thm:choose-counts-subsets, hai họ này có $\binom{n}{k}$ và $\binom{n}{n-k}$ phần tử.
+:::
+
+::: lean prop:bin-symmetry
 :::
 
 Chương 2 đã đếm theo hai cách các ủy ban có chủ tịch và tìm được $k \binom{n}{k} = n \binom{n-1}{k-1}$ (@exr:sel-chair-identity). Đẳng thức này được gọi là đẳng thức hấp thụ, vì thừa số $k$ được hấp thụ vào hệ số. Nó là công cụ để tính các tổng như $\sum_k k \binom{n}{k}$ ở mục sau.

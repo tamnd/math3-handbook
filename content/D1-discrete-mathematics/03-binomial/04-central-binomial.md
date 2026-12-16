@@ -26,6 +26,9 @@ $$ \frac{\binom{n}{k+1}}{\binom{n}{k}} = \frac{n!}{(k+1)!\,(n-k-1)!} \cdot \frac
 The ratio is larger than 1 exactly when $n - k > k + 1$, that is, when $k < (n-1)/2$, and it is 1 exactly when $k = (n-1)/2$.
 :::
 
+::: lean prop:bin-unimodal
+:::
+
 So each row climbs to its middle and then falls, as in @fig:binomial-rows. In an even row $2n$ the climb ends at $k = n$, and $\binom{2n}{n}$ is larger than every other entry of the row. In an odd row the two middle entries are equal and largest. A sequence that rises and then falls is called unimodal.
 
 ## Bounds by powers of 4

@@ -32,6 +32,9 @@ Now take any lattice path $Q_0, \dots, Q_r$ from $A'$ to $B$. Each step changes 
 The points before the first touch are off $L$, and $\sigma$ keeps them off $L$. So the first touch of $\Phi(P)$ is still $P_j$, and $\Psi(\Phi(P)) = P$ because $\sigma$ undoes itself. In the same way $\Phi(\Psi(Q)) = Q$. So $\Phi$ is a bijection, and the two sets have the same size.
 :::
 
+::: lean thm:reflection-principle
+:::
+
 @fig:reflection shows the bijection. The **reflection principle** turns a question about paths that avoid a line into the difference of two counts of all paths, and the count of all paths is @eq:bin-paths-count.
 
 ::: figure fig:reflection {fig=d1-reflection width=0.85}
