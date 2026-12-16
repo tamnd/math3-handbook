@@ -63,7 +63,7 @@ Chứng minh chỉ dùng chỉ số qua hai sự kiện: nó là một số nguy
 
 ## Hai trường hợp đặc biệt
 
-Nếu mọi đường cong đóng $\gamma$ trong $U$ đều đồng luân với một điểm, thì $n(\gamma, a) = 0$ với $a \notin U$ theo @thm:cint-homotopy, và công thức đúng với mọi đường cong đóng trong $U$. Với một hình vành khăn $A = \{ r < |z - c| < R \}$ và $r < \rho_1 < \rho_2 < R$, chu trình $C(c, \rho_2) - C(c, \rho_1)$ thỏa điều kiện, như @sec:cint-general đã chứng tỏ. Vậy với $\rho_1 < |z - c| < \rho_2$,
+Nếu mọi đường cong đóng $\gamma$ trong $U$ đều đồng luân không, thì $n(\gamma, a) = 0$ với $a \notin U$ theo @thm:cint-homotopy, và công thức đúng với mọi đường cong đóng trong $U$. Với một hình vành khăn $A = \{ r < |z - c| < R \}$ và $r < \rho_1 < \rho_2 < R$, chu trình $C(c, \rho_2) - C(c, \rho_1)$ thỏa điều kiện, như @sec:cint-general đã chứng tỏ. Vậy với $\rho_1 < |z - c| < \rho_2$,
 $$ f(z) = \frac{1}{2\pi i} \oint_{C(c, \rho_2)} \frac{f(\zeta)}{\zeta - z} \, d\zeta - \frac{1}{2\pi i} \oint_{C(c, \rho_1)} \frac{f(\zeta)}{\zeta - z} \, d\zeta . $$ {#eq:cif-annulus}
 Chương 5 khai triển hai tích phân theo lũy thừa của $z - c$ và của $1/(z - c)$, như trong @thm:cif-analytic, và tìm ra chuỗi Laurent của $f$.
 
