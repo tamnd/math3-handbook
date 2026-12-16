@@ -3443,10 +3443,10 @@
 - id: complex-sine-cosine
   term:
     en: complex sine and cosine
-    vi: sin và cosin phức
+    vi: sin và côsin phức
   forms:
     en: [complex sine, complex cosine]
-    vi: [sin phức, cosin phức]
+    vi: [sin phức, côsin phức]
   home: N5/02-complex-power-series/05-cps-trigonometric
   prerequisites: [sine, cosine, complex-exponential]
   mathlib: Complex.sin
@@ -3983,10 +3983,10 @@
 - id: hyperbolic-distance-disc
   term:
     en: hyperbolic distance on the disc
-    vi: khoảng cách hyperbolic trên đĩa
+    vi: khoảng cách hypebolic trên đĩa
   forms:
     en: [hyperbolic distance, hyperbolic metric]
-    vi: [khoảng cách hyperbolic]
+    vi: [khoảng cách hypebolic]
   home: N5/09-conformal/05-conf-schwarz
   prerequisites: [schwarz-pick-lemma, metric-space]
 - id: joukowski-map
