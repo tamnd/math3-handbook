@@ -68,9 +68,9 @@ Vậy $\ln y = x$ nghĩa là $e^x = y$. Đặc biệt, $\ln 1 = 0$, $\ln e = 1$ 
 
 Chương 6 đã tìm hệ số góc của $y = e^x$ tại điểm $(0, 1)$: nó bằng 1. Với cơ số 2, các dây cung từ $(0, 1)$ đến $(h, 2^h)$ có hệ số góc tiến gần đến $0.693$.
 
-| $h$ | 1 | 0.5 | 0.1 | 0.01 | 0.001 |
+| $h$ | 1 | 0,5 | 0,1 | 0,01 | 0,001 |
 |---|---|---|---|---|---|
-| $\frac{2^h - 1}{h}$ | 1 | 0.828 | 0.718 | 0.696 | 0.6934 |
+| $\frac{2^h - 1}{h}$ | 1 | 0,828 | 0,718 | 0,696 | 0,6934 |
 
 Lôgarit tự nhiên giải thích con số này. Vì $2 = e^{\ln 2}$, mọi lũy thừa của 2 là một lũy thừa của $e$: $2^h = \left(e^{\ln 2}\right)^h = e^{h \ln 2}$. Vậy đồ thị của $2^x$ là đồ thị của $e^x$ với trục $x$ được giãn ra, và hệ số góc của nó tại $(0, 1)$ bằng $\ln 2$ lần hệ số góc của $e^x$. Mệnh đề sau làm điều này trở nên chính xác cho một dãy dây cung.
 

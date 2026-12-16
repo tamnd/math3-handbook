@@ -53,13 +53,13 @@ Ví dụ cuối cho thấy một tính chất của lôgarit thập phân. Nhân
 
 ## Một cái thước biết nhân
 
-@fig:logl-ruler cho thấy một cái thước trên đó mỗi số $x$ nằm ở khoảng cách $\log x$ tính từ đầu bên trái, với 10 cm cho lôgarit bằng 1. Số 1 nằm ở 0, vì $\log 1 = 0$. Số 2 nằm ở 3.01 cm, và số 3 ở 4.77 cm. Theo quy tắc tích, khoảng cách của 6 bằng tổng hai khoảng cách này. Vậy trên cái thước này ta nhân hai số bằng cách đặt nối tiếp hai độ dài.
+@fig:logl-ruler cho thấy một cái thước trên đó mỗi số $x$ nằm ở khoảng cách $\log x$ tính từ đầu bên trái, với 10 cm cho lôgarit bằng 1. Số 1 nằm ở 0, vì $\log 1 = 0$. Số 2 nằm ở 3,01 cm, và số 3 ở 4,77 cm. Theo quy tắc tích, khoảng cách của 6 bằng tổng hai khoảng cách này. Vậy trên cái thước này ta nhân hai số bằng cách đặt nối tiếp hai độ dài.
 
 ::: figure fig:logl-ruler {fig=s18-logl-ruler width=1}
 Một cái thước có thang lôgarit từ 1 đến 10. Mỗi số $x$ nằm ở khoảng cách $10 \log x$ cm tính từ vạch 1. Độ dài từ 1 đến 2 và độ dài từ 1 đến 3 gộp lại cho độ dài từ 1 đến 6, vì $\log 2 + \log 3 = \log 6$.
 :::
 
-Các vạch trên cái thước này không cách đều nhau. Khoảng từ 1 đến 2 rộng hơn khoảng từ 9 đến 10. Nhưng các tỉ số bằng nhau có các khoảng bằng nhau: khoảng từ 1 đến 2, từ 2 đến 4 và từ 4 đến 8 đều bằng nhau, 3.01 cm, vì mỗi bước nhân với 2. Chương 11 dùng những thang kiểu này cho âm thanh và cho động đất.
+Các vạch trên cái thước này không cách đều nhau. Khoảng từ 1 đến 2 rộng hơn khoảng từ 9 đến 10. Nhưng các tỉ số bằng nhau có các khoảng bằng nhau: khoảng từ 1 đến 2, từ 2 đến 4 và từ 4 đến 8 đều bằng nhau, 3,01 cm, vì mỗi bước nhân với 2. Chương 11 dùng những thang kiểu này cho âm thanh và cho động đất.
 
 ## Lôgarit của 1 và của một nghịch đảo
 

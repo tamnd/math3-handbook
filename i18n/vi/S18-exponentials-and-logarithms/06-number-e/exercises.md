@@ -31,7 +31,7 @@ Hôm nay bạn phải gửi vào ngân hàng bao nhiêu để có 5000 sau 6 nă
 :::
 
 ::: exercise exr:enum-offers {level=1}
-Ba ngân hàng đưa ra lời mời cho một năm: 7 % trả một lần, 6.8 % ghép lãi liên tục, và 6.9 % ghép lãi hằng tháng. Hãy cho mức tăng thực tế của mỗi lời mời. Lời mời nào tốt nhất?
+Ba ngân hàng đưa ra lời mời cho một năm: 7 % trả một lần; 6,8 % ghép lãi liên tục; và 6,9 % ghép lãi hằng tháng. Hãy cho mức tăng thực tế của mỗi lời mời. Lời mời nào tốt nhất?
 :::
 
 ::: exercise exr:enum-chord-bounds {level=1}

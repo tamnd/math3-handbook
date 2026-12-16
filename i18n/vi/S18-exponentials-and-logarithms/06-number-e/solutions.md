@@ -24,7 +24,7 @@ reviewed_by: ""
 
 ::: answer chk:enum-continuous
 1. $2000 e^{0.12} \approx 2254.99$.
-2. Hệ số của một năm là $e^{0.1} \approx 1.105\,17$, nên lãi suất là khoảng 10.517 %.
+2. Hệ số của một năm là $e^{0.1} \approx 1.105\,17$, nên lãi suất là khoảng 10,517 %.
 3. $\frac{0.5}{n} = \frac{1}{2n} = \frac1m$ và $n = \frac{m}{2}$, nên số tiền là $a_m^{0.5}$.
 4. Hằng tháng: $1.005^{12} \approx 1.061\,68$. Liên tục: $e^{0.059} \approx 1.060\,78$. Lời mời 6 % cho nhiều hơn.
 :::

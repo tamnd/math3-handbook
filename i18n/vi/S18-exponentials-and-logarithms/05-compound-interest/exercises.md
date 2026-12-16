@@ -15,7 +15,7 @@ Tìm giá trị hiện tại của 15 000 sau 10 năm, với lãi suất 3 % m�
 :::
 
 ::: exercise exr:cmpd-effective-rates {level=1}
-Tìm lãi suất thực tế hằng năm của mỗi lời mời: (a) 9 % một năm cộng hằng tháng, (b) 9 % một năm cộng mỗi nửa năm, (c) 2.5 % một quý.
+Tìm lãi suất thực tế hằng năm của mỗi lời mời: (a) 9 % một năm cộng hằng tháng, (b) 9 % một năm cộng mỗi nửa năm, (c) 2,5 % một quý.
 :::
 
 ::: exercise exr:cmpd-sums {level=1}
@@ -43,7 +43,7 @@ Lãi suất năm nào làm một khoản tiền tăng gấp đôi trong 8 năm? 
 :::
 
 ::: exercise exr:cmpd-three-offers {level=2}
-Lời mời A trả 7 % một năm, cộng mỗi năm một lần. Lời mời B trả 6.8 % một năm, cộng hằng tháng. Lời mời C trả 6.85 % một năm, cộng hằng ngày, với $n = 365$. Hãy xếp hạng các lời mời.
+Lời mời A trả 7 % một năm, cộng mỗi năm một lần. Lời mời B trả 6,8 % một năm, cộng hằng tháng. Lời mời C trả 6,85 % một năm, cộng hằng ngày, với $n = 365$. Hãy xếp hạng các lời mời.
 :::
 
 ::: exercise exr:cmpd-monthly-plan {level=2}
@@ -55,7 +55,7 @@ Một khoản vay 15 000 để mua ô tô kéo dài 3 năm với lãi suất 6 %
 :::
 
 ::: exercise exr:cmpd-real-growth {level=2}
-Một tài khoản tiết kiệm trả 4 % một năm, và giá cả tăng 2.5 % một năm. Giá trị thực của tiền tiết kiệm tăng theo hệ số nào mỗi năm? Gửi 10 000 bây giờ thì sau 10 năm có giá trị bao nhiêu, tính theo tiền của hôm nay?
+Một tài khoản tiết kiệm trả 4 % một năm, và giá cả tăng 2,5 % một năm. Giá trị thực của tiền tiết kiệm tăng theo hệ số nào mỗi năm? Gửi 10 000 bây giờ thì sau 10 năm có giá trị bao nhiêu, tính theo tiền của hôm nay?
 :::
 
 ::: exercise exr:cmpd-half-value {level=2}
@@ -82,7 +82,7 @@ Một quỹ giữ $L$ với lãi suất $r$ một năm, và chi ra $R$ ở cuố
 ::: exercise exr:cmpd-ceiling {level=3}
 Cho $0 < r < 1$. Chứng tỏ rằng với mọi số tự nhiên $n \ge 1$,
 $$ \left(1 + \frac{r}{n}\right)^n < \frac{1}{1 - r}. $$
-Vậy 1000 với lãi suất 12 % một năm không bao giờ có thể tăng quá khoảng 1136.36 trong một năm, dù tiền lãi được cộng thường xuyên đến đâu.
+Vậy 1000 với lãi suất 12 % một năm không bao giờ có thể tăng quá khoảng 1136,36 trong một năm, dù tiền lãi được cộng thường xuyên đến đâu.
 :::
 
 ## Cùng trao đổi

@@ -58,7 +58,7 @@ Dãy 3, 6, 12, 24, 48. Các tỉ số ở phía trên đều bằng 2, nên dãy
 ::: example ex:dbl-which-table
 Những dãy nào tăng theo một hệ số cố định? Hãy cho quy tắc.
 
-(a) 5, 15, 45, 135 (b) 2, 6, 10, 14 (c) 80, 88, 96.8, 106.48
+(a) 5; 15; 45; 135 (b) 2; 6; 10; 14 (c) 80; 88; 96,8; 106,48
 
 (a) Các tỉ số là $\frac{15}{5} = \frac{45}{15} = \frac{135}{45} = 3$. Vậy $Q_n = 5 \cdot 3^n$. (b) Các tỉ số là 3, rồi $\frac{10}{6}$, chúng khác nhau. Các hiệu đều bằng 4, nên dãy này là bậc nhất: $Q_n = 2 + 4n$. (c) Các tỉ số là $\frac{88}{80} = 1.1$, $\frac{96.8}{88} = 1.1$ và $\frac{106.48}{96.8} = 1.1$. Vậy $Q_n = 80 \cdot 1.1^n$.
 :::
@@ -74,16 +74,16 @@ Hệ số là $b = 1.03$, nên số dân sau $n$ năm là $20\,000 \cdot 1.03^n$
 :::
 
 ::: pitfall pit:dbl-add-percents (Các phần trăm không cộng dồn)
-“Thị trấn tăng 10 % mỗi năm, nên trong ba năm nó tăng 30 %.” Điều này sai. Hệ số của ba năm là $1.1^3 = 1.331$, nên mức tăng là 33.1 %. Mỗi năm thêm 10 % của một số lớn hơn năm trước (@fig:dbl-percents). Các mức tăng của nhiều bước nhân với nhau; chúng không cộng lại.
+“Thị trấn tăng 10 % mỗi năm, nên trong ba năm nó tăng 30 %.” Điều này sai. Hệ số của ba năm là $1.1^3 = 1.331$, nên mức tăng là 33,1 %. Mỗi năm thêm 10 % của một số lớn hơn năm trước (@fig:dbl-percents). Các mức tăng của nhiều bước nhân với nhau; chúng không cộng lại.
 :::
 
 ::: figure fig:dbl-percents {fig=s18-dbl-percents width=0.75}
-Một đại lượng bằng 100 tăng 10 % mỗi năm. Các cột cho thấy 100, 110, 121 và 133.1. Đường nét đứt ở mức 130 là câu trả lời sai của @pit:dbl-add-percents. Mỗi năm thêm nhiều hơn năm trước: 10, rồi 11, rồi 12.1.
+Một đại lượng bằng 100 tăng 10 % mỗi năm. Các cột cho thấy 100; 110; 121 và 133,1. Đường nét đứt ở mức 130 là câu trả lời sai của @pit:dbl-add-percents. Mỗi năm thêm nhiều hơn năm trước: 10, rồi 11, rồi 12,1.
 :::
 
 ::: check chk:dbl-growth-factor
 1. Một đại lượng có giá trị ban đầu 7 và hệ số tăng 2. Hãy viết giá trị của nó sau $n$ bước, và tính giá trị đó với $n = 5$.
-2. Dãy 4, 6, 9, 13.5 có tăng theo một hệ số cố định không? Nếu có, hãy cho quy tắc.
+2. Dãy 4; 6; 9; 13,5 có tăng theo một hệ số cố định không? Nếu có, hãy cho quy tắc.
 3. Hãy cho hệ số tăng của mức tăng 8 % mỗi năm, và của mức tăng 100 % mỗi năm.
 4. Một giá tiền tăng 5 % mỗi năm trong hai năm. Tổng cộng nó đã tăng bao nhiêu phần trăm?
 :::

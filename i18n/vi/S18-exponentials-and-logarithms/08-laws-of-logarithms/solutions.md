@@ -89,7 +89,7 @@ $40 \cdot 0.84510 \approx 33.80$, nên $7^{40}$ có 34 chữ số. $1000 \cdot 0
 :::
 
 ::: solution exr:logl-paper-rule
-Các kết quả là 6, 7.5 và 3.2. Để chia 8 cho 2.5, hãy đặt số 2.5 của thang C trên số 8 của thang D, và đọc thang D dưới số 1 của thang C.
+Các kết quả là 6; 7,5 và 3,2. Để chia 8 cho 2,5, hãy đặt số 2,5 của thang C trên số 8 của thang D, và đọc thang D dưới số 1 của thang C.
 :::
 
 ::: solution exr:logl-chain
@@ -121,7 +121,7 @@ Gợi ý. Vì $\log_2 3 > 0$, giả sử $\log_2 3 = \frac{p}{q}$ với $p, q \g
 :::
 
 ::: hint exr:logl-squares-scale
-Gợi ý. Vạch $x^2$ của thang A ở khoảng cách $\frac{k}{2} \log x^2 = k \log x$. Với $\sqrt{20}$, hãy tìm 20 trên nửa bên phải của thang A, và đọc được khoảng 4.47 trên thang D.
+Gợi ý. Vạch $x^2$ của thang A ở khoảng cách $\frac{k}{2} \log x^2 = k \log x$. Với $\sqrt{20}$, hãy tìm 20 trên nửa bên phải của thang A, và đọc được khoảng 4,47 trên thang D.
 :::
 
 ::: hint exr:logl-product-base

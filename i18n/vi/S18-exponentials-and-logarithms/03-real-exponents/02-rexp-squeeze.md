@@ -16,11 +16,11 @@ Mỗi cận là một phân số, chẳng hạn $1.41 = \frac{141}{100}$, nên 2
 
 | số mũ | lũy thừa dưới | lũy thừa trên | độ rộng |
 |---|---|---|---|
-| 1.4 và 1.5 | 2.639016 | 2.828427 | 0.19 |
-| 1.41 và 1.42 | 2.657372 | 2.675855 | 0.018 |
-| 1.414 và 1.415 | 2.664750 | 2.666597 | 0.0018 |
-| 1.4142 và 1.4143 | 2.665119 | 2.665304 | 0.00018 |
-| 1.41421 và 1.41422 | 2.665138 | 2.665156 | 0.000018 |
+| 1,4 và 1,5 | 2,639016 | 2,828427 | 0,19 |
+| 1,41 và 1,42 | 2,657372 | 2,675855 | 0,018 |
+| 1,414 và 1,415 | 2,664750 | 2,666597 | 0,0018 |
+| 1,4142 và 1,4143 | 2,665119 | 2,665304 | 0,00018 |
+| 1,41421 và 1,41422 | 2,665138 | 2,665156 | 0,000018 |
 
 Mỗi hàng xác định thêm một chữ số thập phân của đáp số. Bảng cho biết $2^{\sqrt{2}} = 2.66514\ldots$ @fig:rexp-nested cho thấy ba hàng đầu tiên dưới dạng các khoảng, và @fig:rexp-zoom cho thấy chúng trên đồ thị.
 
@@ -75,7 +75,7 @@ Cho $b > 1$, và cho $x$ là một số thực. Lũy thừa $b^x$ là số thự
 Với $x$ hữu tỉ, định nghĩa cho lại lũy thừa cũ: $b^x$ cũ nằm giữa $b^r$ và $b^s$ theo quy tắc thứ tự, và chỉ có một số như vậy. Vậy nghĩa mới khớp với Chương 2 ở mọi chỗ mà Chương 2 đã cho một nghĩa.
 
 ::: example ex:rexp-three-pi
-Kẹp $3^{\pi}$ với hai chữ số thập phân. Từ $3.14 < \pi < 3.15$ ta được $3^{3.14} < 3^{\pi} < 3^{3.15}$, tức là $31.489 < 3^{\pi} < 31.837$. Độ rộng khoảng 0.35. Với cận $3.141 < \pi < 3.142$, máy tính cho $31.52 < 3^{\pi} < 31.56$, nên $3^{\pi} = 31.5\ldots$
+Kẹp $3^{\pi}$ với hai chữ số thập phân. Từ $3.14 < \pi < 3.15$ ta được $3^{3.14} < 3^{\pi} < 3^{3.15}$, tức là $31.489 < 3^{\pi} < 31.837$. Độ rộng khoảng 0,35. Với cận $3.141 < \pi < 3.142$, máy tính cho $31.52 < 3^{\pi} < 31.56$, nên $3^{\pi} = 31.5\ldots$
 :::
 
 Khi mọi số mũ thực đều được phép, các điểm $(x, 2^x)$ lấp đầy một đường cong không có lỗ hổng. @fig:rexp-curve cho thấy đường cong đó.

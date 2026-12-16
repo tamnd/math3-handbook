@@ -15,7 +15,7 @@ Trong mỗi phần của năm, ngân hàng trả lãi suất $\frac{r}{n}$. Vậ
 ::: example ex:enum-six-percent (6 % một năm, ngày càng dày)
 Một khoản tiền 1000 được hưởng lãi 6 % một năm. Tìm số tiền sau một năm khi tiền lãi được cộng một lần, hai lần, 12 lần và 365 lần.
 
-Một lần: $1000 \cdot 1.06 = 1060$. Hai lần: $1000 \cdot 1.03^2 = 1060.90$. 12 lần: $1000 \cdot 1.005^{12} \approx 1061.68$. 365 lần: $1000 \cdot \left(1 + \frac{0.06}{365}\right)^{365} \approx 1061.83$. Mỗi lần trả thêm đều có ích, nhưng phần lợi thêm khi đi từ 12 lên 365 phần chỉ là 0.15.
+Một lần: $1000 \cdot 1.06 = 1060$. Hai lần: $1000 \cdot 1.03^2 = 1060.90$. 12 lần: $1000 \cdot 1.005^{12} \approx 1061.68$. 365 lần: $1000 \cdot \left(1 + \frac{0.06}{365}\right)^{365} \approx 1061.83$. Mỗi lần trả thêm đều có ích, nhưng phần lợi thêm khi đi từ 12 lên 365 phần chỉ là 0,15.
 :::
 
 Hiệu ứng lớn nhất đến với lãi suất lớn nhất, nên ta lấy $r = 1$, tức là 100 %, và $P = 1$. Khi đó số tiền sau một năm là
@@ -23,12 +23,12 @@ $$ a_n = \left(1 + \frac1n\right)^n. $$
 
 | $n$ | 1 | 2 | 4 | 12 | 100 | 365 | 10 000 |
 |---|---|---|---|---|---|---|---|
-| $a_n$ | 2 | 2.25 | 2.441 | 2.613 | 2.705 | 2.715 | 2.718 |
+| $a_n$ | 2 | 2,25 | 2,441 | 2,613 | 2,705 | 2,715 | 2,718 |
 
 @fig:enum-steps cho thấy số tiền tăng thế nào trong năm. Với nhiều phần hơn, các bậc nhỏ hơn nhưng đến dày hơn, và số tiền cuối năm lớn hơn.
 
 ::: figure fig:enum-steps {fig=s18-enum-steps width=0.85}
-Một đồng với lãi suất 100 % một năm. Số tiền trong năm khi tiền lãi được cộng một lần (vào cuối năm), hai lần, bốn lần và 12 lần. Mỗi bậc nhân số tiền với $1 + \frac1n$. Các số tiền cuối cùng là 2, 2.25, 2.441 và 2.613.
+Một đồng với lãi suất 100 % một năm. Số tiền trong năm khi tiền lãi được cộng một lần (vào cuối năm), hai lần, bốn lần và 12 lần. Mỗi bậc nhân số tiền với $1 + \frac1n$. Các số tiền cuối cùng là 2; 2,25; 2,441 và 2,613.
 :::
 
 ## Số tiền tăng

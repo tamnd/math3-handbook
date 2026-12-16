@@ -39,7 +39,7 @@ Với mỗi bảng, hãy quyết định nó khớp với mô hình tuyến tín
 
 | $t$ | 0 | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|---|
-| $P$ | 80 | 60 | 45 | 33.75 | 25.3125 |
+| $P$ | 80 | 60 | 45 | 33,75 | 25,3125 |
 | $R$ | 80 | 65 | 50 | 35 | 20 |
 :::
 
@@ -68,11 +68,11 @@ Chứng minh bằng một cái thang rằng $2^n > n^3$ với mọi số nguyên
 :::
 
 ::: exercise exr:expf-paper {level=2}
-Một tờ giấy dày 0.1 mm. Sau $x$ lần gấp nó dày $0.1 \cdot 2^x$ mm. Sau bao nhiêu lần gấp thì nó dày hơn 1 m? Dày hơn 100 km? Giấy thật không thể gấp quá khoảng 7 hoặc 8 lần. Phần nào của mô hình không còn đúng?
+Một tờ giấy dày 0,1 mm. Sau $x$ lần gấp nó dày $0.1 \cdot 2^x$ mm. Sau bao nhiêu lần gấp thì nó dày hơn 1 m? Dày hơn 100 km? Giấy thật không thể gấp quá khoảng 7 hoặc 8 lần. Phần nào của mô hình không còn đúng?
 :::
 
 ::: exercise exr:expf-world {level=2}
-Thế giới có khoảng 2.5 tỉ người vào năm 1950 và khoảng 5 tỉ người vào năm 1987. Tìm mô hình hàm mũ đi qua hai dữ liệu này, với $t$ là số năm sau 1950. Mô hình dự đoán gì cho năm 2022? Con số thật năm 2022 là khoảng 8 tỉ. Điều này cho biết gì về mô hình?
+Thế giới có khoảng 2,5 tỉ người vào năm 1950 và khoảng 5 tỉ người vào năm 1987. Tìm mô hình hàm mũ đi qua hai dữ liệu này, với $t$ là số năm sau 1950. Mô hình dự đoán gì cho năm 2022? Con số thật năm 2022 là khoảng 8 tỉ. Điều này cho biết gì về mô hình?
 :::
 
 ::: exercise exr:expf-three {level=3}

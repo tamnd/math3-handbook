@@ -72,7 +72,7 @@ Với $A$ các hiệu đều bằng 35, nên $A(t) = 100 + 35t$. Với $B$ các 
 :::
 
 ::: figure fig:expf-data {fig=s18-expf-data width=0.92}
-Các bảng của @ex:expf-which. (a) Dữ liệu của $A$ nằm trên một đường thẳng, và các bước đi lên bằng nhau. (b) Dữ liệu của $B$ nằm trên đường cong $y = 100 \cdot 1.35^t$, và mỗi bước đi lên gấp 1.35 lần bước trước. (c) Cả hai mô hình cho tới $t = 10$: đường cong bỏ xa đường thẳng.
+Các bảng của @ex:expf-which. (a) Dữ liệu của $A$ nằm trên một đường thẳng, và các bước đi lên bằng nhau. (b) Dữ liệu của $B$ nằm trên đường cong $y = 100 \cdot 1.35^t$, và mỗi bước đi lên gấp 1,35 lần bước trước. (c) Cả hai mô hình cho tới $t = 10$: đường cong bỏ xa đường thẳng.
 :::
 
 Một mô hình là một công cụ, không phải một quy luật của tự nhiên. Không đàn vi khuẩn nào tăng gấp đôi mãi mãi, vì thức ăn và chỗ ở sẽ cạn. Một mô hình khớp với vài điểm dữ liệu thì tốt ở gần các điểm đó, và nó có thể sai ở xa chúng. Phần bài tập yêu cầu bạn kiểm tra các mô hình trên dữ liệu thực.
@@ -80,6 +80,6 @@ Một mô hình là một công cụ, không phải một quy luật của tự 
 ::: check chk:expf-two-points
 1. Tìm đường cong $y = a \cdot b^x$ đi qua $(0, 5)$ và $(2, 45)$.
 2. Tìm đường cong $y = a \cdot b^x$ đi qua $(2, 1)$ và $(4, \frac{1}{4})$. Đây là tăng hay giảm?
-3. Một thị trấn có 8000 người và tăng 2.5 % mỗi năm. Viết mô hình, và cho biết dân số sau 10 năm.
-4. Các giá trị 50, 60, 72, 86.4 được đo tại các bước thời gian bằng nhau. Mô hình tuyến tính hay mô hình hàm mũ tốt hơn? Cho biết mô hình.
+3. Một thị trấn có 8000 người và tăng 2,5 % mỗi năm. Viết mô hình, và cho biết dân số sau 10 năm.
+4. Các giá trị 50; 60; 72; 86,4 được đo tại các bước thời gian bằng nhau. Mô hình tuyến tính hay mô hình hàm mũ tốt hơn? Cho biết mô hình.
 :::

@@ -19,7 +19,7 @@ reviewed_by: ""
 1. $7 \cdot 2^n$, và $7 \cdot 2^5 = 224$.
 2. Các tỉ số là $\frac64 = \frac96 = \frac{13.5}{9} = 1.5$. Vậy là có: $Q_n = 4 \cdot 1.5^n$.
 3. $1.08$, và $2$.
-4. $1.05^2 = 1.1025$, nên giá tiền đã tăng 10.25 %.
+4. $1.05^2 = 1.1025$, nên giá tiền đã tăng 10,25 %.
 :::
 
 ::: answer chk:dbl-halving

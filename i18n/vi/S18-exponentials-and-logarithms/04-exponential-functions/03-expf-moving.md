@@ -25,7 +25,7 @@ Vậy đồ thị của $y = b^x$ tịnh tiến sang trái $h$ đơn vị chính
 :::
 
 ::: figure fig:expf-same-curve {fig=s18-expf-same-curve width=0.9}
-(a) Tịnh tiến đồ thị của $y = 2^x$ sang trái một đơn vị cho cùng một đường cong như khi nhân đôi mọi chiều cao: đường cong $y = 2^{x + 1} = 2 \cdot 2^x$. (b) Đường cong $y = 3 \cdot 2^x$ là đồ thị của $y = 2^x$ tịnh tiến sang trái khoảng 1.585.
+(a) Tịnh tiến đồ thị của $y = 2^x$ sang trái một đơn vị cho cùng một đường cong như khi nhân đôi mọi chiều cao: đường cong $y = 2^{x + 1} = 2 \cdot 2^x$. (b) Đường cong $y = 3 \cdot 2^x$ là đồ thị của $y = 2^x$ tịnh tiến sang trái khoảng 1,585.
 :::
 
 Vậy mọi đường cong $y = a \cdot b^x$ với $a > 0$ và cùng một cơ số $b$ đều có cùng một hình dạng: mỗi đường là một phép tịnh tiến theo phương ngang của $y = b^x$. Điều này không đúng với parabol: $y = 2x^2$ hẹp hơn $y = x^2$, và không có phép tịnh tiến nào biến đường này thành đường kia.

@@ -34,7 +34,7 @@ Kim gửi tiết kiệm 5000 trong 3 năm với lãi suất 4 % một năm, cộ
 @fig:cmpd-steps cho thấy số tiền của 1000 với lãi suất 12 % trong hai năm, với tiền lãi cộng mỗi năm một lần, mỗi quý và mỗi tháng. Giữa hai kỳ, số tiền không đổi, nên mỗi đồ thị là một cầu thang.
 
 ::: figure fig:cmpd-steps {fig=s18-cmpd-steps width=0.9}
-1000 với lãi suất 12 % một năm trong 2 năm. Cầu thang theo năm có 2 bậc và kết thúc ở 1254.40. Cầu thang theo quý có 8 bậc và kết thúc ở 1266.77. Cầu thang theo tháng có 24 bậc nhỏ và kết thúc ở 1269.73.
+1000 với lãi suất 12 % một năm trong 2 năm. Cầu thang theo năm có 2 bậc và kết thúc ở 1254,40. Cầu thang theo quý có 8 bậc và kết thúc ở 1266,77. Cầu thang theo tháng có 24 bậc nhỏ và kết thúc ở 1269,73.
 :::
 
 ::: pitfall pit:cmpd-rate-per-period (Lãi suất của một kỳ)
@@ -47,7 +47,7 @@ Bảng cho thấy 1000 sau một năm với lãi suất 12 %, với một vài g
 
 | $n$ | 1 | 2 | 4 | 12 | 52 | 365 |
 |---|---|---|---|---|---|---|
-| số tiền | 1120.00 | 1123.60 | 1125.51 | 1126.83 | 1127.34 | 1127.47 |
+| số tiền | 1120,00 | 1123,60 | 1125,51 | 1126,83 | 1127,34 | 1127,47 |
 
 Vì sao một kỳ ngắn hơn lại trả nhiều hơn? Chia một kỳ có lãi suất $s$ thành hai nửa, mỗi nửa có lãi suất $\frac{s}{2}$. Một kỳ cho hệ số $1 + s$. Hai nửa cho
 $$ \left(1 + \frac{s}{2}\right)^2 = 1 + s + \frac{s^2}{4}. $$
@@ -75,7 +75,7 @@ Vậy tiền lãi hằng tháng hơn tiền lãi hằng quý ($k = 3$), và ti�
 @fig:cmpd-often vẽ số tiền sau một năm theo $n$. Các điểm đi lên, nhưng có vẻ chúng vẫn ở dưới 1128. Chúng có dừng lại ở một mức trần nào đó không, hay chúng tăng mãi nếu ngân hàng cộng tiền lãi mỗi giờ, mỗi giây, hay còn thường xuyên hơn nữa? Ta sẽ trở lại câu hỏi này ở cuối chương.
 
 ::: figure fig:cmpd-often {fig=s18-cmpd-often width=0.85}
-Số tiền của 1000 sau một năm với lãi suất 12 %, cộng $n$ lần một năm, với $n = 1, 2, 3, \dots, 24$ và với $n = 52$ và $n = 365$. Các điểm đi lên ngày càng chậm. Đường nét đứt ở mức 1127.50.
+Số tiền của 1000 sau một năm với lãi suất 12 %, cộng $n$ lần một năm, với $n = 1, 2, 3, \dots, 24$ và với $n = 52$ và $n = 365$. Các điểm đi lên ngày càng chậm. Đường nét đứt ở mức 1127,50.
 :::
 
 ::: check chk:cmpd-periods

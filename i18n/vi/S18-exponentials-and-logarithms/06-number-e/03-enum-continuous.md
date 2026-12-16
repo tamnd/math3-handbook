@@ -27,8 +27,8 @@ Tỉ số $\left(1 + \frac1m\right)^r$ đến gần 1 khi $m$ lớn dần (@exr:
 
 | $m$ | 10 | 100 | 1000 |
 |---|---|---|---|
-| $a_m^{0.05}$ | 1.048 81 | 1.051 01 | 1.051 24 |
-| $b_m^{0.05}$ | 1.053 82 | 1.051 53 | 1.051 30 |
+| $a_m^{0.05}$ | 1,048 81 | 1,051 01 | 1,051 24 |
+| $b_m^{0.05}$ | 1,053 82 | 1,051 53 | 1,051 30 |
 
 và $e^{0.05} = 1.051\,27\ldots$ Khi $r = \frac1k$ với một số tự nhiên $k$, cùng các bước với $m = kn$ dùng được với mọi $n$. Với các lãi suất khác, chứng minh cần các công cụ của N1 Giải tích, và ta thừa nhận kết quả.
 
@@ -51,10 +51,10 @@ Hằng năm: $1000 \cdot 1.05^{10} \approx 1628.89$. Hằng tháng: $1000 \cdot 
 Một khoản tiền 1000 với lãi suất 5 % một năm trong 10 năm. Ghép lãi hằng năm cho các điểm; ghép lãi liên tục cho đường cong $y = 1000 e^{0.05t}$, nằm phía trên các điểm. Sau 10 năm khoảng cách là khoảng 20.
 :::
 
-Trong một năm, tiền lãi liên tục với lãi suất 5 % nhân số tiền với $e^{0.05} \approx 1.051\,27$. Vậy nó có cùng tác dụng như lãi suất 5.127 % cộng một lần mỗi năm. @fig:enum-rates so sánh mức tăng trong một năm với lãi suất 5 % và các số phần khác nhau.
+Trong một năm, tiền lãi liên tục với lãi suất 5 % nhân số tiền với $e^{0.05} \approx 1.051\,27$. Vậy nó có cùng tác dụng như lãi suất 5,127 % cộng một lần mỗi năm. @fig:enum-rates so sánh mức tăng trong một năm với lãi suất 5 % và các số phần khác nhau.
 
 ::: figure fig:enum-rates {fig=s18-enum-rates width=0.85}
-Mức tăng trong một năm, tính theo phần trăm, của một khoản tiền với lãi suất 5 % một năm, khi tiền lãi được cộng một lần, hai lần, 4 lần, 12 lần, 365 lần và liên tục. Các cột tăng từ 5 % về phía 5.127 % và không bao giờ vượt quá mức đó.
+Mức tăng trong một năm, tính theo phần trăm, của một khoản tiền với lãi suất 5 % một năm, khi tiền lãi được cộng một lần, hai lần, 4 lần, 12 lần, 365 lần và liên tục. Các cột tăng từ 5 % về phía 5,127 % và không bao giờ vượt quá mức đó.
 :::
 
 ::: example ex:enum-backwards (Phải gửi bao nhiêu ngay bây giờ?)
@@ -67,5 +67,5 @@ Ta cần $P e^{0.04 \cdot 5} = 10\,000$, nên $P = 10\,000 \cdot e^{-0.2} \appro
 1. Tính $2000 e^{0.03 \cdot 4}$, số tiền sau 4 năm với lãi suất 3 % ghép lãi liên tục.
 2. Với lãi suất nào, cộng một lần mỗi năm, một khoản tiền tăng nhiều bằng khi hưởng 10 % ghép lãi liên tục?
 3. Viết $\left(1 + \frac{0.5}{n}\right)^n$ thành một lũy thừa của $a_m$, với $m = 2n$.
-4. Cách nào cho nhiều hơn: 6 % ghép lãi mỗi tháng, hay 5.9 % ghép lãi liên tục?
+4. Cách nào cho nhiều hơn: 6 % ghép lãi mỗi tháng, hay 5,9 % ghép lãi liên tục?
 :::

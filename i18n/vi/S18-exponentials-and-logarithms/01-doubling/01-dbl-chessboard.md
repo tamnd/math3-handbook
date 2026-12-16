@@ -63,7 +63,7 @@ Một tờ giấy được gấp đôi lặp đi lặp lại, nhìn từ bên c�
 :::
 
 ::: example ex:dbl-paper-moon
-Một tờ giấy dày 0.1 mm. Chồng giấy dày bao nhiêu sau 42 lần gấp, nếu ta gấp được nhiều lần như vậy?
+Một tờ giấy dày 0,1 mm. Chồng giấy dày bao nhiêu sau 42 lần gấp, nếu ta gấp được nhiều lần như vậy?
 
 Chồng giấy có $2^{42}$ lớp, và $2^{42} = 4\,398\,046\,511\,104 \approx 4.4 \times 10^{12}$. Bề dày của nó là $4.4 \times 10^{12} \cdot 0.1 \text{ mm} = 4.4 \times 10^{11} \text{ mm}$. Một kilômét là $10^6$ mm, nên chồng giấy dày khoảng $440\,000$ km. Mặt Trăng cách Trái Đất khoảng $384\,000$ km. Chồng giấy sẽ vươn quá Mặt Trăng.
 :::

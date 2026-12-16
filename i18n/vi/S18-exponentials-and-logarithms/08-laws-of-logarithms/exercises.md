@@ -52,7 +52,7 @@ Dùng $\log 2 \approx 0.30103$ và $\log 7 \approx 0.84510$ để tìm số ch�
 :::
 
 ::: exercise exr:logl-paper-rule {level=1}
-Hãy làm một thước trượt từ hai dải giấy kẻ ô. Dùng 10 cm cho một đơn vị của lôgarit thập phân, và đánh dấu 1, 1.5, 2, 3, ..., 10 trên mỗi dải. Dùng thước để tính $1.5 \cdot 4$, $2.5 \cdot 3$ và $\frac{8}{2.5}$.
+Hãy làm một thước trượt từ hai dải giấy kẻ ô. Dùng 10 cm cho một đơn vị của lôgarit thập phân, và đánh dấu 1; 1,5; 2; 3; ...; 10 trên mỗi dải. Dùng thước để tính $1.5 \cdot 4$, $2.5 \cdot 3$ và $\frac{8}{2.5}$.
 :::
 
 ::: exercise exr:logl-chain {level=2}

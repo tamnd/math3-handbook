@@ -55,7 +55,7 @@ Hệ số cho nửa giờ là $\sqrt{2} \approx 1.414$, nên đàn vi khuẩn t�
 
 ## Nhiều cơ số
 
-@fig:expf-family cho thấy các hàm số mũ với cơ số $1.5$, $2$, $3$ và $5$. Tất cả đều đi qua $(0, 1)$, vì $b^0 = 1$. Ở bên phải trục $y$, cơ số lớn hơn cho đường cong cao hơn, và ở bên trái thì cho đường cong thấp hơn. Đây là quy tắc “cơ số lớn hơn, lũy thừa lớn hơn” của @prop:rexp-base-order. Một cơ số gần 1 cho một đường cong thoải: $1.5^x$ cần khoảng 1.7 bước để tăng gấp đôi, còn $5^x$ nhân với 5 sau mỗi bước.
+@fig:expf-family cho thấy các hàm số mũ với cơ số $1.5$, $2$, $3$ và $5$. Tất cả đều đi qua $(0, 1)$, vì $b^0 = 1$. Ở bên phải trục $y$, cơ số lớn hơn cho đường cong cao hơn, và ở bên trái thì cho đường cong thấp hơn. Đây là quy tắc “cơ số lớn hơn, lũy thừa lớn hơn” của @prop:rexp-base-order. Một cơ số gần 1 cho một đường cong thoải: $1.5^x$ cần khoảng 1,7 bước để tăng gấp đôi, còn $5^x$ nhân với 5 sau mỗi bước.
 
 ::: figure fig:expf-family {fig=s18-expf-family width=0.7}
 Các hàm số mũ với cơ số $1.5$, $2$, $3$ và $5$. Tất cả đều đi qua $(0, 1)$. Với $x > 0$ cơ số lớn hơn thì cao hơn, và với $x < 0$ thì thấp hơn.

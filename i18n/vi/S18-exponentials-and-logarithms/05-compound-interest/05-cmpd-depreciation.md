@@ -35,7 +35,7 @@ Giá trị giảm từ $V_0(1 - d)^t$ xuống $V_0(1 - d)^{t+1}$, nên khoản m
 ::: example ex:cmpd-find-rate (Tìm tỉ lệ)
 Một chiếc máy giá 20 000 và sau 3 năm có giá trị 11 000. Tìm tỉ lệ khấu hao, nếu chiếc máy mất cùng một phần trăm mỗi năm.
 
-Ta cần $(1 - d)^3 = \frac{11\,000}{20\,000} = 0.55$. Vậy $1 - d = 0.55^{1/3} \approx 0.8193$, và $d \approx 0.181$. Chiếc máy mất khoảng 18.1 % giá trị mỗi năm.
+Ta cần $(1 - d)^3 = \frac{11\,000}{20\,000} = 0.55$. Vậy $1 - d = 0.55^{1/3} \approx 0.8193$, và $d \approx 0.181$. Chiếc máy mất khoảng 18,1 % giá trị mỗi năm.
 :::
 
 ::: pitfall pit:cmpd-up-down (Giảm rồi tăng lại)
@@ -47,7 +47,7 @@ Một cổ phiếu giảm 20 % trong một năm và tăng 20 % vào năm sau. N�
 Giá cả cũng thay đổi theo phần trăm. Nếu giá cả tăng 3 % một năm, một giỏ hàng hóa bây giờ giá 100 sẽ giá $100 \cdot 1.03^t$ sau $t$ năm. Sự tăng giá này là lạm phát. Hãy đảo câu hỏi lại: 100 mua được gì trong tương lai? Cùng số tiền đó mua được $\frac{1}{1.03^t} = \left(\frac{1}{1.03}\right)^t$ của giỏ hàng, nên giá trị của tiền giảm theo hệ số $\frac{1}{1.03} \approx 0.971$ mỗi năm (@fig:cmpd-inflation).
 
 ::: figure fig:cmpd-inflation {fig=s18-cmpd-inflation width=0.85}
-Giá trị của 100 tính theo hàng hóa của hôm nay, khi giá cả tăng 3 % một năm. Các điểm $100 \cdot 1.03^{-t}$ giảm xuống 74.4 sau 10 năm, 55.4 sau 20 năm và 41.2 sau 30 năm.
+Giá trị của 100 tính theo hàng hóa của hôm nay, khi giá cả tăng 3 % một năm. Các điểm $100 \cdot 1.03^{-t}$ giảm xuống 74,4 sau 10 năm; 55,4 sau 20 năm và 41,2 sau 30 năm.
 :::
 
 Vậy tiền tiết kiệm với lãi suất 2 % một năm mất giá trị khi giá cả tăng 3 % một năm. Sau một năm, 100 đã tăng thành 102, nhưng giỏ hàng giá 103. Hệ số tăng thực là $\frac{1.02}{1.03} \approx 0.990$, tức là mất khoảng 1 % một năm.
@@ -58,12 +58,12 @@ Hãy quay lại @fig:cmpd-often. Lấy những số đơn giản nhất: 1 với
 
 | $n$ | 1 | 2 | 4 | 12 | 365 | 1000 |
 |---|---|---|---|---|---|---|
-| $\left(1 + \frac1n\right)^n$ | 2 | 2.25 | 2.4414 | 2.6130 | 2.7146 | 2.7169 |
+| $\left(1 + \frac1n\right)^n$ | 2 | 2,25 | 2,4414 | 2,6130 | 2,7146 | 2,7169 |
 
 Theo @prop:cmpd-split các số này tăng khi $n$ được nhân với một số nguyên. Chúng có tăng mãi không, để một ngân hàng cộng lãi mỗi giây sẽ trả bất kỳ số tiền nào bạn muốn? Hay chúng dừng lại dưới một mức trần nào đó? @fig:cmpd-question cho thấy các giá trị đầu tiên. Jacob Bernoulli đã đặt câu hỏi này năm 1683 [@maor1994], và Chương 6 trả lời nó.
 
 ::: figure fig:cmpd-question {fig=s18-cmpd-question width=0.85}
-Các điểm $\left(n, \left(1 + \frac1n\right)^n\right)$ với $n = 1, 2, \dots, 40$. Chúng bắt đầu ở 2 và 2.25, tăng ngày càng chậm, và luôn ở dưới 2.72.
+Các điểm $\left(n, \left(1 + \frac1n\right)^n\right)$ với $n = 1, 2, \dots, 40$. Chúng bắt đầu ở 2 và 2,25, tăng ngày càng chậm, và luôn ở dưới 2,72.
 :::
 
 ::: check chk:cmpd-depreciation

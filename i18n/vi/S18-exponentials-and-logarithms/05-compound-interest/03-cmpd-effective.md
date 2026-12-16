@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ba ngân hàng đưa ra lời mời cho một tài khoản tiết kiệm. Ngân hàng A trả 6 % một năm, cộng hằng tháng. Ngân hàng B trả 6.1 % một năm, cộng mỗi năm một lần. Ngân hàng C trả 6.05 % một năm, cộng hằng quý. Các lãi suất danh nghĩa khác nhau, và các kỳ cũng khác nhau, nên ta không thể so sánh các lời mời bằng lãi suất của chúng. Ta cần một con số cho mỗi lời mời, nói rõ nó trả bao nhiêu trong cả một năm.
+Ba ngân hàng đưa ra lời mời cho một tài khoản tiết kiệm. Ngân hàng A trả 6 % một năm, cộng hằng tháng. Ngân hàng B trả 6,1 % một năm, cộng mỗi năm một lần. Ngân hàng C trả 6,05 % một năm, cộng hằng quý. Các lãi suất danh nghĩa khác nhau, và các kỳ cũng khác nhau, nên ta không thể so sánh các lời mời bằng lãi suất của chúng. Ta cần một con số cho mỗi lời mời, nói rõ nó trả bao nhiêu trong cả một năm.
 
 ## Lãi suất thực tế hằng năm
 
@@ -33,20 +33,20 @@ Vậy hai lời mời có cùng lãi suất thực tế cho cùng số tiền sa
 ::: example ex:cmpd-three-banks (Ba ngân hàng)
 Tìm lãi suất thực tế của ba lời mời ở đầu mục, và chọn lời mời tốt nhất.
 
-Ngân hàng A: $i = 1.005^{12} - 1 \approx 0.06168$, tức 6.168 %. Ngân hàng B: $i = 0.061$, tức 6.1 %. Ngân hàng C: $i = \left(1 + \frac{0.0605}{4}\right)^4 - 1 \approx 0.06189$, tức 6.189 %. Ngân hàng C tốt nhất, rồi đến ngân hàng A, rồi đến ngân hàng B. Lãi suất danh nghĩa cao nhất, ở ngân hàng B, lại là lời mời tệ nhất. @fig:cmpd-offers cho thấy ba lãi suất này.
+Ngân hàng A: $i = 1.005^{12} - 1 \approx 0.06168$, tức 6,168 %. Ngân hàng B: $i = 0.061$, tức 6,1 %. Ngân hàng C: $i = \left(1 + \frac{0.0605}{4}\right)^4 - 1 \approx 0.06189$, tức 6,189 %. Ngân hàng C tốt nhất, rồi đến ngân hàng A, rồi đến ngân hàng B. Lãi suất danh nghĩa cao nhất, ở ngân hàng B, lại là lời mời tệ nhất. @fig:cmpd-offers cho thấy ba lãi suất này.
 :::
 
 ::: figure fig:cmpd-offers {fig=s18-cmpd-offers width=0.9}
-Ba lời mời của @ex:cmpd-three-banks. Mỗi cặp cột cho thấy lãi suất danh nghĩa (màu nhạt) và lãi suất thực tế hằng năm (màu đậm), tính theo phần trăm. Trục đứng bắt đầu từ 5.9 % để thấy rõ những chênh lệch nhỏ.
+Ba lời mời của @ex:cmpd-three-banks. Mỗi cặp cột cho thấy lãi suất danh nghĩa (màu nhạt) và lãi suất thực tế hằng năm (màu đậm), tính theo phần trăm. Trục đứng bắt đầu từ 5,9 % để thấy rõ những chênh lệch nhỏ.
 :::
 
-Các chênh lệch trông có vẻ nhỏ: với 1000 trong một năm, ngân hàng C trả nhiều hơn ngân hàng B khoảng 0.89. Với những khoản tiền lớn hơn và qua nhiều năm, chúng lớn lên. Với 50 000 trong 20 năm, số tiền là $50\,000 \cdot 1.06189^{20} \approx 166\,162$ ở ngân hàng C và $50\,000 \cdot 1.061^{20} \approx 163\,410$ ở ngân hàng B.
+Các chênh lệch trông có vẻ nhỏ: với 1000 trong một năm, ngân hàng C trả nhiều hơn ngân hàng B khoảng 0,89. Với những khoản tiền lớn hơn và qua nhiều năm, chúng lớn lên. Với 50 000 trong 20 năm, số tiền là $50\,000 \cdot 1.06189^{20} \approx 166\,162$ ở ngân hàng C và $50\,000 \cdot 1.061^{20} \approx 163\,410$ ở ngân hàng B.
 
 ## Khoản vay và thẻ
 
 Cùng một lãi suất đó chống lại bạn khi bạn đi vay. Một thẻ mua sắm tính 2 % một tháng trên số tiền bạn còn nợ. Lãi suất danh nghĩa của nó là $12 \cdot 2 = 24$ % một năm. Lãi suất thực tế của nó là
 $$ i = 1.02^{12} - 1 \approx 0.2682, $$
-tức khoảng 26.8 %. Một khoản nợ 1000 mà bạn không trả sẽ tăng lên khoảng 1268 trong một năm. @fig:cmpd-card cho thấy khoản nợ qua từng tháng.
+tức khoảng 26,8 %. Một khoản nợ 1000 mà bạn không trả sẽ tăng lên khoảng 1268 trong một năm. @fig:cmpd-card cho thấy khoản nợ qua từng tháng.
 
 ::: figure fig:cmpd-card {fig=s18-cmpd-card width=0.85}
 Một khoản nợ 1000 trên một thẻ với lãi suất 2 % một tháng, trong 24 tháng. Các điểm là $1000 \cdot 1.02^m$ sau $m$ tháng. Đường nét đứt là khoản nợ với lãi đơn 24 % một năm. Sau 24 tháng, khoản nợ khoảng 1608, so với 1480 khi tính lãi đơn.
@@ -64,7 +64,7 @@ Với $i = 5$ %, $j = 1.05^{1/12} - 1 \approx 0.4074$ %. Khi đó hệ số cho 
 
 ::: check chk:cmpd-effective
 1. Tìm lãi suất thực tế hằng năm của 8 % một năm, cộng hằng quý.
-2. Lời mời nào tốt hơn, 4.9 % cộng hằng tháng hay 5 % cộng mỗi năm một lần?
-3. Một khoản vay có giá 1.5 % một tháng. Tìm lãi suất thực tế hằng năm của nó.
+2. Lời mời nào tốt hơn, 4,9 % cộng hằng tháng hay 5 % cộng mỗi năm một lần?
+3. Một khoản vay có giá 1,5 % một tháng. Tìm lãi suất thực tế hằng năm của nó.
 4. Một tài khoản có lãi suất thực tế 6 % một năm. Tìm số tiền sau 9 tháng của 2000.
 :::

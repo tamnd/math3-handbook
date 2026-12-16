@@ -24,7 +24,7 @@ Mỗi năm nhân số tiền với $1 + r$. Vậy số tiền tăng theo hệ s�
 Vậy tiền gốc là [[initial-value|giá trị ban đầu]] và $1 + r$ là [[growth-factor|hệ số tăng]]. Lãi kép là [[exponential-growth|tăng trưởng theo hàm mũ]] với mỗi năm một bước. @fig:cmpd-ladder cho thấy các bước với 1000 ở lãi suất 5 %.
 
 ::: figure fig:cmpd-ladder {fig=s18-cmpd-ladder width=0.95}
-1000 với lãi suất 5 % một năm. (a) Tiến theo thời gian: mỗi năm nhân số tiền với 1.05. (b) Lùi theo thời gian: mỗi năm lùi lại chia cho 1.05. Số tiền 1000 bây giờ có giá trị 952.38 một năm trước đó và 907.03 hai năm trước đó.
+1000 với lãi suất 5 % một năm. (a) Tiến theo thời gian: mỗi năm nhân số tiền với 1,05. (b) Lùi theo thời gian: mỗi năm lùi lại chia cho 1,05. Số tiền 1000 bây giờ có giá trị 952,38 một năm trước đó và 907,03 hai năm trước đó.
 :::
 
 ## Lãi đơn và lãi kép trong thời gian dài
@@ -46,7 +46,7 @@ Vậy bất đẳng thức truyền từ mỗi $t$ sang $t + 1$, và nó đúng 
 Khoảng chênh lệch nhỏ lúc đầu và lớn về sau. @fig:cmpd-race cho thấy 1000 với lãi suất 6 % trong 30 năm. Với lãi đơn, số tiền đạt 2800. Với lãi kép, nó đạt $1000 \cdot 1.06^{30} \approx 5743.49$, hơn gấp đôi.
 
 ::: figure fig:cmpd-race {fig=s18-cmpd-race width=0.85}
-1000 với lãi suất 6 % một năm trong 30 năm. Lãi đơn cho đường thẳng $1000(1 + 0.06t)$, và lãi kép cho các điểm $1000 \cdot 1.06^t$. Khoảng tô màu là tiền lãi sinh ra từ tiền lãi. Sau 30 năm, nó là 2943.49.
+1000 với lãi suất 6 % một năm trong 30 năm. Lãi đơn cho đường thẳng $1000(1 + 0.06t)$, và lãi kép cho các điểm $1000 \cdot 1.06^t$. Khoảng tô màu là tiền lãi sinh ra từ tiền lãi. Sau 30 năm, nó là 2943,49.
 :::
 
 ## Giá trị hiện tại
@@ -65,16 +65,16 @@ Giá trị hiện tại của 6000 sau 4 năm là $6000 \cdot 1.04^{-4} \approx 
 
 Lãi suất hằng năm nào làm một khoản tiền tăng gấp đôi trong 10 năm? Ta cần $(1 + r)^{10} = 2$. Số $1 + r$ dương, nên nó là căn bậc mười dương của 2, mà Chương 2 viết thành một lũy thừa:
 $$ 1 + r = 2^{1/10} \approx 1.0718, \qquad r \approx 0.0718. $$
-Một lãi suất khoảng 7.18 % làm số tiền tăng gấp đôi trong 10 năm. Cũng như vậy, nếu $P$ tăng thành $A$ trong $t$ năm, thì $1 + r = \left(\frac{A}{P}\right)^{1/t}$.
+Một lãi suất khoảng 7,18 % làm số tiền tăng gấp đôi trong 10 năm. Cũng như vậy, nếu $P$ tăng thành $A$ trong $t$ năm, thì $1 + r = \left(\frac{A}{P}\right)^{1/t}$.
 
 ::: example ex:cmpd-house (Sự tăng của một giá nhà)
 Một căn hộ có giá 80 000 năm 2010 và 125 000 năm 2022. Giả sử giá tăng cùng một phần trăm mỗi năm. Hãy tìm phần trăm đó.
 
-Có 12 năm, nên $(1 + r)^{12} = \frac{125\,000}{80\,000} = 1.5625$. Khi đó $1 + r = 1.5625^{1/12} \approx 1.0379$. Giá đã tăng khoảng 3.8 % mỗi năm.
+Có 12 năm, nên $(1 + r)^{12} = \frac{125\,000}{80\,000} = 1.5625$. Khi đó $1 + r = 1.5625^{1/12} \approx 1.0379$. Giá đã tăng khoảng 3,8 % mỗi năm.
 :::
 
 ::: pitfall pit:cmpd-divide-growth (Đừng chia mức tăng cho số năm)
-“Giá đã tăng 56.25 % trong 12 năm, nên mỗi năm nó tăng $\frac{56.25}{12} \approx 4.69$ %.” Đây là quy tắc của lãi đơn. Hãy kiểm tra: $1.0469^{12} \approx 1.73$, chứ không phải $1.5625$. Các hệ số hằng năm nhân với nhau, nên ta lấy căn, chứ không lấy thương.
+“Giá đã tăng 56,25 % trong 12 năm, nên mỗi năm nó tăng $\frac{56.25}{12} \approx 4.69$ %.” Đây là quy tắc của lãi đơn. Hãy kiểm tra: $1.0469^{12} \approx 1.73$, chứ không phải $1.5625$. Các hệ số hằng năm nhân với nhau, nên ta lấy căn, chứ không lấy thương.
 :::
 
 Câu hỏi “sau bao nhiêu năm thì số tiền tăng gấp đôi?” khó hơn. Ta cần $t$ trong $1.05^t = 2$, và ẩn số nằm ở số mũ. Hiện giờ ta chỉ có thể thử các giá trị: $1.05^{14} \approx 1.98$ và $1.05^{15} \approx 2.08$, nên số tiền tăng gấp đôi trong năm thứ mười lăm. Chương 9 giải những phương trình như vậy bằng lôgarit.

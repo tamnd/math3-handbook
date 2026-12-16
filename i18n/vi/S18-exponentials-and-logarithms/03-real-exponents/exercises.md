@@ -57,7 +57,7 @@ Số nào lớn hơn, $\sqrt{2}^{\,\sqrt{3}}$ hay $\sqrt{3}^{\,\sqrt{2}}$? Hãy 
 :::
 
 ::: exercise exr:rexp-width {level=2}
-Ta kẹp $3^{\sqrt{2}}$ bằng các chữ số thập phân của $\sqrt{2}$, như trong @sec:rexp-squeeze. Chứng tỏ rằng hàng có $k$ chữ số thập phân có độ rộng nhỏ hơn $\frac{11}{10^k}$. Cần bao nhiêu chữ số thập phân để độ rộng nhỏ hơn 0.001?
+Ta kẹp $3^{\sqrt{2}}$ bằng các chữ số thập phân của $\sqrt{2}$, như trong @sec:rexp-squeeze. Chứng tỏ rằng hàng có $k$ chữ số thập phân có độ rộng nhỏ hơn $\frac{11}{10^k}$. Cần bao nhiêu chữ số thập phân để độ rộng nhỏ hơn 0,001?
 :::
 
 ::: exercise exr:rexp-solve-real {level=2}

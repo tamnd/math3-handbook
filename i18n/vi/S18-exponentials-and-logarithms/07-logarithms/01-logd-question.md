@@ -15,10 +15,10 @@ Vì $2^3 = 8 < 10 < 16 = 2^4$, quy tắc thứ tự (@prop:rexp-order-real) cho 
 | số mũ | lũy thừa dưới | lũy thừa trên |
 |---|---|---|
 | 3 và 4 | 8 | 16 |
-| 3.3 và 3.4 | 9.849 | 10.556 |
-| 3.32 và 3.33 | 9.987 | 10.056 |
-| 3.321 và 3.322 | 9.9936 | 10.0005 |
-| 3.3219 và 3.3220 | 9.99981 | 10.00050 |
+| 3,3 và 3,4 | 9,849 | 10,556 |
+| 3,32 và 3,33 | 9,987 | 10,056 |
+| 3,321 và 3,322 | 9,9936 | 10,0005 |
+| 3,3219 và 3,3220 | 9,99981 | 10,00050 |
 
 Mỗi hàng chốt thêm một chữ số thập phân của số mũ: $x = 3.3219\ldots$ Đây là phép kẹp của Chương 3, chạy theo chiều ngược lại. Ở đó ta biết số mũ và kẹp lũy thừa. Ở đây ta biết lũy thừa và kẹp số mũ. @fig:logd-search cho thấy ba bước đầu tiên.
 

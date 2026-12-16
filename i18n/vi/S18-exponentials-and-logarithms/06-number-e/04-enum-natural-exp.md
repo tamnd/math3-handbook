@@ -15,7 +15,7 @@ Số $e$ nằm giữa 2 và 3, nên nó là một cơ số như mọi cơ số k
 Vì $2 < e < 3$, quy tắc “cơ số lớn hơn, lũy thừa lớn hơn” (@prop:rexp-base-order) cho $2^x < e^x < 3^x$ với $x > 0$, và thứ tự ngược lại với $x < 0$. Vậy đồ thị của $y = e^x$ chạy giữa đồ thị của $y = 2^x$ và $y = 3^x$, và cả ba đều đi qua $(0, 1)$ (@fig:enum-graphs).
 
 ::: figure fig:enum-graphs {fig=s18-enum-graphs width=1}
-(a) Đồ thị của $y = 2^x$, $y = e^x$ và $y = 3^x$. Cả ba đều đi qua $(0, 1)$, và đồ thị của $e^x$ chạy giữa hai đồ thị kia. (b) Gần $(0, 1)$, mỗi đồ thị gần với một đường thẳng đi qua điểm này. Hệ số góc của các đường thẳng là khoảng 0.69 với $2^x$, đúng bằng 1 với $e^x$, và khoảng 1.10 với $3^x$.
+(a) Đồ thị của $y = 2^x$, $y = e^x$ và $y = 3^x$. Cả ba đều đi qua $(0, 1)$, và đồ thị của $e^x$ chạy giữa hai đồ thị kia. (b) Gần $(0, 1)$, mỗi đồ thị gần với một đường thẳng đi qua điểm này. Hệ số góc của các đường thẳng là khoảng 0,69 với $2^x$, đúng bằng 1 với $e^x$, và khoảng 1,10 với $3^x$.
 :::
 
 ## Hệ số góc tại (0, 1)
@@ -23,11 +23,11 @@ Vì $2 < e < 3$, quy tắc “cơ số lớn hơn, lũy thừa lớn hơn” (@p
 Hãy nhìn phần (b) của @fig:enum-graphs. Gần điểm $(0, 1)$, mỗi đồ thị trông gần như thẳng. Ở đó nó dốc đến đâu? Ta không thể lấy hai điểm của đồ thị tại cùng một chỗ, nên ta lấy một điểm thứ hai $(h, b^h)$ gần $(0, 1)$, và tính hệ số góc của dây cung nối chúng:
 $$ \text{hệ số góc của dây cung} = \frac{b^h - 1}{h}. $$
 
-| $h$ | 0.1 | 0.01 | 0.001 |
+| $h$ | 0,1 | 0,01 | 0,001 |
 |---|---|---|---|
-| $\frac{2^h - 1}{h}$ | 0.7177 | 0.6956 | 0.6934 |
-| $\frac{e^h - 1}{h}$ | 1.0517 | 1.0050 | 1.0005 |
-| $\frac{3^h - 1}{h}$ | 1.1612 | 1.1047 | 1.0992 |
+| $\frac{2^h - 1}{h}$ | 0,7177 | 0,6956 | 0,6934 |
+| $\frac{e^h - 1}{h}$ | 1,0517 | 1,0050 | 1,0005 |
+| $\frac{3^h - 1}{h}$ | 1,1612 | 1,1047 | 1,0992 |
 
 Với cơ số 2, hệ số góc dừng lại gần $0.693$, và với cơ số 3 gần $1.099$. Với cơ số $e$, chúng dừng lại ở 1. Bây giờ ta chứng minh điều này cho cơ số $e$, không dùng máy tính.
 

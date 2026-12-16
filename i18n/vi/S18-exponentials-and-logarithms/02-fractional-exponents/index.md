@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong S12, Chương 7, bạn đã tìm cạnh của một bể hình lập phương chứa được $2 \text{ m}^3$. Đó là căn bậc ba của 2, viết là $\sqrt[3]{2}$, khoảng 1.26 m. Trong S15 bạn đã học các lũy thừa $2^3$, $2^0$ và $2^{-3}$, với số mũ nguyên. @fig:rtx-opening cho thấy cái bể và các lũy thừa này của 2.
+Trong S12, Chương 7, bạn đã tìm cạnh của một bể hình lập phương chứa được $2 \text{ m}^3$. Đó là căn bậc ba của 2, viết là $\sqrt[3]{2}$, khoảng 1,26 m. Trong S15 bạn đã học các lũy thừa $2^3$, $2^0$ và $2^{-3}$, với số mũ nguyên. @fig:rtx-opening cho thấy cái bể và các lũy thừa này của 2.
 
 ::: figure fig:rtx-opening {fig=s18-rtx-opening width=1}
 (a) Một hình lập phương có thể tích $2 \text{ m}^3$ bên cạnh một hình lập phương có thể tích $1 \text{ m}^3$. Cạnh của nó là $\sqrt[3]{2} \approx 1.26$ m. (b) Các điểm $\left(n, 2^n\right)$ với số mũ nguyên $n$ từ $-2$ đến 2. Điểm rỗng tại $x = \frac{1}{3}$ có chiều cao $\sqrt[3]{2}$. Nó có phải là một lũy thừa của 2 không?

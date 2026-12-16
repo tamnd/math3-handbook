@@ -55,8 +55,8 @@ Cận $\frac{1}{j! \, j}$ giảm rất nhanh. Với $j = 10$ nó nhỏ hơn $0.0
 
 | $j$ | 2 | 4 | 6 | 8 | 10 |
 |---|---|---|---|---|---|
-| $s_j$ | 2.5 | 2.708 33 | 2.718 06 | 2.718 279 | 2.718 281 80 |
-| $\frac{1}{j! \, j}$ | 0.25 | 0.0104 | 0.000 23 | 0.000 003 1 | 0.000 000 028 |
+| $s_j$ | 2,5 | 2,708 33 | 2,718 06 | 2,718 279 | 2,718 281 80 |
+| $\frac{1}{j! \, j}$ | 0,25 | 0,0104 | 0,000 23 | 0,000 003 1 | 0,000 000 028 |
 
 ::: figure fig:enum-race {fig=s18-enum-race width=0.85}
 Hai con đường tới $e$. Các tổng $s_j$ với $j = 1, \dots, 8$ (hình vuông) chạm tới đường nét đứt $y = e$ sau vài bước. Các số tiền $a_n$ với $n = 1, \dots, 8$ (chấm tròn) vẫn còn ở xa phía dưới nó.

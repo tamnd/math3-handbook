@@ -19,7 +19,7 @@ Những dãy nào tăng hoặc giảm theo một hệ số cố định? Với m
 ::: exercise exr:dbl-factors {level=1}
 Hãy cho hệ số của mỗi sự thay đổi, và cho biết đó là tăng hay giảm.
 
-(a) tăng 12 % (b) giảm 12 % (c) tăng 200 % (d) giảm 2.5 %
+(a) tăng 12 % (b) giảm 12 % (c) tăng 200 % (d) giảm 2,5 %
 :::
 
 ::: exercise exr:dbl-values {level=1}
@@ -31,7 +31,7 @@ Một đại lượng bằng $Q(t) = 48 \cdot 2^t$ tại thời điểm $t$ tín
 :::
 
 ::: exercise exr:dbl-fold-metre {level=1}
-Một tờ giấy dày 0.1 mm. Chồng giấy dày bao nhiêu sau 7 lần gấp? Sau bao nhiêu lần gấp thì chồng giấy lần đầu dày hơn 1 m?
+Một tờ giấy dày 0,1 mm. Chồng giấy dày bao nhiêu sau 7 lần gấp? Sau bao nhiêu lần gấp thì chồng giấy lần đầu dày hơn 1 m?
 :::
 
 ::: exercise exr:dbl-half-sum {level=2}

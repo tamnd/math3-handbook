@@ -25,7 +25,7 @@ $$ \log 28.6 = \log(10 \cdot 2.86) = 1 + \log 2.86 \approx 1 + 0.4564 = 1.4564. 
 Số nguyên cho biết số chữ số, và bảng cho các chữ số thập phân. Sách cũ gọi số nguyên đó là đặc số và phần thập phân là định trị. Với một số nhỏ hơn 1, đặc số âm: $\log 0.0286 = -2 + 0.4564$. Briggs chọn cơ số 10 vì lý do này. Với một cơ số khác, mỗi số sẽ cần phần thập phân riêng của nó. @fig:logl-table cho thấy một phần của một bảng như vậy.
 
 ::: figure fig:logl-table {fig=s18-logl-table width=1}
-Một phần của một bảng lôgarit thập phân với bốn chữ số thập phân. Hàng 2.4 và cột 7 cho $\log 2.47 \approx 0.3927$. Hàng 2.8 và cột 6 cho $\log 2.86 \approx 0.4564$.
+Một phần của một bảng lôgarit thập phân với bốn chữ số thập phân. Hàng 2,4 và cột 7 cho $\log 2.47 \approx 0.3927$. Hàng 2,8 và cột 6 cho $\log 2.86 \approx 0.4564$.
 :::
 
 ::: example ex:logl-table-product (Một phép nhân bằng bảng)
@@ -59,7 +59,7 @@ William Oughtred, một giáo viên toán người Anh, đặt hai thang lôgari
 Trên một thước trượt hiện đại, thang cố định là thang D và thang trượt là thang C. Cả hai đều chạy từ 1 đến 10. Để nhân $x$ với $y$, hãy dịch thang C sao cho số 1 của nó nằm trên vạch $x$ của thang D. Rồi đọc thang D ở dưới vạch $y$ của thang C (@fig:logl-slide).
 
 ::: figure fig:logl-slide {fig=s18-logl-slide width=1}
-Một thước trượt được đặt cho $2 \cdot 3.5 = 7$. Số 1 của thang C (ở trên) nằm trên số 2 của thang D (ở dưới). Dưới số 3.5 của thang C, thang D chỉ 7. Ở cùng vị trí đó thước cho $2 \cdot 2 = 4$, $2 \cdot 3 = 6$ và $2 \cdot 4.5 = 9$.
+Một thước trượt được đặt cho $2 \cdot 3.5 = 7$. Số 1 của thang C (ở trên) nằm trên số 2 của thang D (ở dưới). Dưới số 3,5 của thang C, thang D chỉ 7. Ở cùng vị trí đó thước cho $2 \cdot 2 = 4$, $2 \cdot 3 = 6$ và $2 \cdot 4.5 = 9$.
 :::
 
 ::: proposition prop:logl-slide (Thước trượt làm phép nhân)
@@ -75,6 +75,6 @@ Một thước trượt cho ba chữ số, và người dùng tự đặt dấu 
 ::: check chk:logl-tables
 1. Dùng @fig:logl-table để tìm $\log 2.93$ và $\log 0.0293$.
 2. Dùng bảng để tính $\log 2.2 + \log 2.5$. So sánh tổng với $\log 5.5 \approx 0.7404$, và giải thích kết quả.
-3. Trên một thước trượt, số 1 của thang C nằm trên số 3 của thang D. Số nào của thang D nằm dưới số 2.5 của thang C?
+3. Trên một thước trượt, số 1 của thang C nằm trên số 3 của thang D. Số nào của thang D nằm dưới số 2,5 của thang C?
 4. Vì sao thang của một thước trượt không đều, với khoảng từ vạch 1 đến vạch 2 rộng hơn khoảng từ vạch 9 đến vạch 10?
 :::
