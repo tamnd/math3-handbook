@@ -1,0 +1,12 @@
+key: sorgenfrey1947
+type: article
+authors: [R. H. Sorgenfrey]
+title: On the topological product of paracompact spaces
+journal: Bulletin of the American Mathematical Society
+volume: 53
+year: 1947
+pages: 631-632
+doi: 10.1090/S0002-9904-1947-08858-3
+url: https://www.ams.org/journals/bull/1947-53-06/S0002-9904-1947-08858-3/
+open: true
+note: Gives the real line with the half-open intervals [a, b) as a basis, and shows that the product of this space with itself is not normal, so a product of two paracompact spaces need not be paracompact.

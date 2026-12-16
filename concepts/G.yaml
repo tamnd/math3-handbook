@@ -1,0 +1,213 @@
+# The concept registry of shelf G (concepts/README.md, docs/content-format.md section 6).
+# Each concept has one home: the section that defines it, with the term in bold.
+# Terms in other languages come in the pull request that fixes the terms of a volume for that language.
+# The schema has no generalizes field: a G1 concept that generalizes an N3 concept takes it as a prerequisite.
+
+# G1 Topology, Chapter 1
+# topology generalizes the open sets of a metric space (N3), so metric-open-set is a prerequisite.
+- id: topology
+  term:
+    en: topology
+    vi: tôpô
+  forms:
+    en: [topologies]
+    vi: [tôpô]
+  home: G1/01-spaces-and-bases/01-tsp-axioms
+  prerequisites: [metric-open-set, power-set, union, intersection]
+  mathlib: TopologicalSpace
+- id: topological-space
+  term:
+    en: topological space
+    vi: không gian tôpô
+  forms:
+    en: [topological spaces, space, spaces]
+    vi: [không gian]
+  home: G1/01-spaces-and-bases/01-tsp-axioms
+  prerequisites: [topology]
+  mathlib: TopologicalSpace
+- id: top-open-set
+  term:
+    en: open set of a topological space
+    vi: tập mở trong không gian tôpô
+  forms:
+    en: [open set, open sets, open]
+    vi: [tập mở, mở]
+  home: G1/01-spaces-and-bases/01-tsp-axioms
+  prerequisites: [topological-space, metric-open-set]
+  mathlib: IsOpen
+- id: discrete-topology
+  term:
+    en: discrete topology
+    vi: tôpô rời rạc
+  forms:
+    en: [discrete space, discrete]
+    vi: [không gian rời rạc]
+  home: G1/01-spaces-and-bases/01-tsp-axioms
+  prerequisites: [topology, power-set]
+  mathlib: DiscreteTopology
+- id: indiscrete-topology
+  term:
+    en: indiscrete topology
+    vi: tôpô thô
+  forms:
+    en: [indiscrete space, indiscrete]
+    vi: [không gian thô]
+  home: G1/01-spaces-and-bases/01-tsp-axioms
+  prerequisites: [topology]
+- id: cofinite-topology
+  term:
+    en: cofinite topology
+    vi: tôpô đối hữu hạn
+  forms:
+    en: [cofinite]
+    vi: [đối hữu hạn]
+  home: G1/01-spaces-and-bases/01-tsp-axioms
+  prerequisites: [topology, finite-set, complement]
+  mathlib: CofiniteTopology
+- id: cocountable-topology
+  term:
+    en: cocountable topology
+    vi: tôpô đối đếm được
+  forms:
+    en: [cocountable]
+    vi: [đối đếm được]
+  home: G1/01-spaces-and-bases/01-tsp-axioms
+  prerequisites: [topology, countable-set, complement]
+- id: sierpinski-space
+  term:
+    en: Sierpiński space
+    vi: không gian Sierpiński
+  forms:
+    en: []
+    vi: []
+  home: G1/01-spaces-and-bases/01-tsp-axioms
+  prerequisites: [topological-space]
+  mathlib: sierpinskiSpace
+# top-closed-set, top-closure, top-interior, top-boundary and top-limit-point generalize the N3 concepts they take as prerequisites.
+- id: top-closed-set
+  term:
+    en: closed set of a topological space
+    vi: tập đóng trong không gian tôpô
+  forms:
+    en: [closed set, closed sets, closed]
+    vi: [tập đóng, đóng]
+  home: G1/01-spaces-and-bases/02-tsp-closed
+  prerequisites: [top-open-set, complement, metric-closed-set]
+  mathlib: IsClosed
+- id: top-closure
+  term:
+    en: closure of a set of a topological space
+    vi: bao đóng của một tập trong không gian tôpô
+  forms:
+    en: [closure, closures]
+    vi: [bao đóng]
+  home: G1/01-spaces-and-bases/02-tsp-closed
+  prerequisites: [top-closed-set, metric-closure]
+  mathlib: closure
+- id: top-interior
+  term:
+    en: interior of a set of a topological space
+    vi: phần trong của một tập trong không gian tôpô
+  forms:
+    en: [interior]
+    vi: [phần trong]
+  home: G1/01-spaces-and-bases/02-tsp-closed
+  prerequisites: [top-open-set, metric-interior]
+  mathlib: interior
+- id: top-boundary
+  term:
+    en: boundary of a set of a topological space
+    vi: biên của một tập trong không gian tôpô
+  forms:
+    en: [boundary]
+    vi: [biên]
+  home: G1/01-spaces-and-bases/02-tsp-closed
+  prerequisites: [top-closure, top-interior, metric-boundary]
+  mathlib: frontier
+- id: top-limit-point
+  term:
+    en: limit point of a set of a topological space
+    vi: điểm giới hạn của một tập trong không gian tôpô
+  forms:
+    en: [limit point, limit points]
+    vi: [điểm giới hạn]
+  home: G1/01-spaces-and-bases/02-tsp-closed
+  prerequisites: [top-open-set, limit-point]
+  mathlib: AccPt
+- id: kuratowski-closure-operator
+  term:
+    en: Kuratowski closure operator
+    vi: toán tử bao đóng Kuratowski
+  forms:
+    en: [closure operator, closure operators]
+    vi: [toán tử bao đóng]
+  home: G1/01-spaces-and-bases/02-tsp-closed
+  prerequisites: [top-closure, power-set]
+- id: top-neighbourhood
+  term:
+    en: neighbourhood of a point of a topological space
+    vi: lân cận của một điểm trong không gian tôpô
+  forms:
+    en: [neighbourhood, neighbourhoods]
+    vi: [lân cận]
+  home: G1/01-spaces-and-bases/03-tsp-neighbourhoods
+  prerequisites: [top-open-set]
+  mathlib: nhds
+- id: top-convergent-sequence
+  term:
+    en: convergent sequence of a topological space
+    vi: dãy hội tụ trong không gian tôpô
+  forms:
+    en: [converges, convergent, limit, limits]
+    vi: [hội tụ, giới hạn]
+  home: G1/01-spaces-and-bases/03-tsp-neighbourhoods
+  prerequisites: [top-neighbourhood, sequence, metric-limit]
+  mathlib: Filter.Tendsto
+- id: topology-basis
+  term:
+    en: basis for a topology
+    vi: cơ sở của tôpô
+  forms:
+    en: [basis, bases, basis sets]
+    vi: [cơ sở]
+  home: G1/01-spaces-and-bases/04-tsp-bases
+  prerequisites: [topology]
+  mathlib: TopologicalSpace.IsTopologicalBasis
+- id: finer-topology
+  term:
+    en: finer topology
+    vi: tôpô mịn hơn
+  forms:
+    en: [finer, coarser, strictly finer]
+    vi: [mịn hơn, thô hơn]
+  home: G1/01-spaces-and-bases/04-tsp-bases
+  prerequisites: [topology]
+- id: sorgenfrey-line
+  term:
+    en: Sorgenfrey line
+    vi: đường thẳng Sorgenfrey
+  forms:
+    en: []
+    vi: []
+  home: G1/01-spaces-and-bases/04-tsp-bases
+  prerequisites: [topology-basis, finer-topology]
+- id: subbasis
+  term:
+    en: subbasis
+    vi: tiền cơ sở
+  forms:
+    en: [subbases]
+    vi: [tiền cơ sở]
+  home: G1/01-spaces-and-bases/05-tsp-subbases
+  prerequisites: [topology-basis]
+  mathlib: TopologicalSpace.generateFrom
+- id: order-topology
+  term:
+    en: order topology
+    vi: tôpô thứ tự
+  forms:
+    en: []
+    vi: []
+  home: G1/01-spaces-and-bases/05-tsp-subbases
+  prerequisites: [subbasis, total-order]
+  mathlib: OrderTopology

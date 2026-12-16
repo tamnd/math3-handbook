@@ -709,6 +709,8 @@ symbols:
         scope: S6
       - meaning: the closure of a set A of a metric space, as \overline{A}
         scope: N3
+      - meaning: the closure of a set A of a topological space, as \overline{A}
+        scope: G1
       - meaning: the row of coins C read from right to left, with every coin turned over, as \overline{C}
         scope: D11
       - meaning: the extension of a truth assignment v to all formulas, as \overline{v}
@@ -1788,6 +1790,8 @@ symbols:
     local:
       - meaning: the interior of a set A of a metric space
         scope: N3
+      - meaning: the interior of a set A of a topological space
+        scope: G1
   - latex: '\partial A'
     meaning: the boundary of a set A of R^n
     concept: boundary
@@ -1797,6 +1801,8 @@ symbols:
         meaning: the boundary of a singular cube A, the chain of its faces with the signs (-1)^(i + alpha)
       - scope: N3
         meaning: the boundary of a set A of a metric space
+      - scope: G1
+        meaning: the boundary of a set A of a topological space
   # N2 Multivariable Calculus, Chapter 3
   - latex: '\ell(.)'
     meaning: the length of the polygon inscribed in a curve with corners at the points of a partition P
@@ -3153,3 +3159,12 @@ symbols:
     meaning: the Aitken value x_n - (\Delta x_n)^2/\Delta^2 x_n computed from x_n, x_{n+1}, x_{n+2}
     concept: aitken-extrapolation
     volume: C1
+  # G1 Topology, Chapter 1
+  - latex: '\mathcal{T}'
+    meaning: a topology on a set X, the family of its open sets
+    concept: topology
+    volume: G1
+  - latex: '\mathbb{R}_{\ell}'
+    meaning: the Sorgenfrey line, the real line with the half-open intervals [a, b) as a basis
+    concept: sorgenfrey-line
+    volume: G1

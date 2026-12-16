@@ -1,0 +1,5 @@
+title: Topological spaces and bases
+budget: 28
+concepts: [topology, topological-space, top-open-set, discrete-topology, indiscrete-topology, cofinite-topology, cocountable-topology, sierpinski-space, top-closed-set, top-closure, top-interior, top-boundary, top-limit-point, kuratowski-closure-operator, top-neighbourhood, top-convergent-sequence, topology-basis, finer-topology, sorgenfrey-line, subbasis, order-topology]
+figures: [g1-tsp-opening, g1-tsp-closure-interior, g1-tsp-fourteen, g1-tsp-neighbourhoods, g1-tsp-basis-criterion, g1-tsp-count, g1-tsp-sorgenfrey, g1-tsp-comparison, g1-tsp-ordered-square]
+sources: [frechet1906, hausdorff1914, kuratowski1922a, sorgenfrey1947, munkres2000, mathlib2026]
