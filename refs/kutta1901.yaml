@@ -1,0 +1,10 @@
+key: kutta1901
+type: article
+authors: [Wilhelm Kutta]
+title: "Beitrag zur näherungsweisen Integration totaler Differentialgleichungen"
+journal: Zeitschrift für Mathematik und Physik
+volume: 46
+pages: 435-453
+year: 1901
+open: true
+note: In German. Derives the conditions for the methods with several slopes in a step up to order 4, and gives the classical method of order 4.

@@ -1,0 +1,10 @@
+key: strogatz2018
+type: book
+authors: [Steven H. Strogatz]
+title: "Nonlinear Dynamics and Chaos: With Applications to Physics, Biology, Chemistry, and Engineering"
+edition: 2
+publisher: CRC Press
+year: 2018
+doi: 10.1201/9780429492563
+open: false
+note: Chapters 2 and 3 treat flows on the line, the phase line and the bifurcations of equations of first order, with many models.

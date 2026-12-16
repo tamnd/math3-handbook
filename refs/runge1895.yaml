@@ -1,0 +1,11 @@
+key: runge1895
+type: article
+authors: [Carl Runge]
+title: "Ueber die numerische Auflösung von Differentialgleichungen"
+journal: Mathematische Annalen
+volume: 46
+pages: 167-178
+year: 1895
+doi: 10.1007/BF01446807
+open: false
+note: In German. Extends the midpoint and trapezoidal rules of quadrature to differential equations, with slopes taken at points inside the step.

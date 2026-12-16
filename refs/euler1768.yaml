@@ -1,0 +1,10 @@
+key: euler1768
+type: book
+authors: [Leonhard Euler]
+title: "Institutionum calculi integralis volumen primum"
+publisher: Academia Imperialis Scientiarum
+address: Saint Petersburg
+year: 1768
+url: https://scholarlycommons.pacific.edu/euler-works/342/
+open: true
+note: In Latin. Eneström number E342. The second section treats differential equations of first order, with a chapter on their integration by multipliers, the integrating factors.

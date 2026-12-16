@@ -1,0 +1,5 @@
+title: First-order equations and their solution methods
+budget: 30
+concepts: [isocline, exact-equation, homogeneous-first-order-equation, bernoulli-equation, riccati-equation, autonomous-equation, equilibrium-point, phase-line, bifurcation, saddle-node-bifurcation, pitchfork-bifurcation, bifurcation-diagram]
+figures: [n4-foe-opening, n4-foe-cooling, n4-foe-isoclines, n4-foe-exact-levels, n4-foe-bernoulli, n4-foe-phase-line, n4-foe-harvest, n4-foe-saddle-node, n4-foe-hysteresis, n4-foe-rk-errors]
+sources: [bernoulli1695, parker2013, riccati1724, euler1768, newton1701, runge1895, kutta1901, hairer1993, hubbard1991, strogatz2018, teschl2012, hirsch2013, mathlib2026]

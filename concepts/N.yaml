@@ -4313,3 +4313,114 @@
     vi: [bất biến modula]
   home: N5/13-elliptic/07-ell-modular
   prerequisites: [modular-group, eisenstein-series]
+# N4 Ordinary Differential Equations, Chapter 1
+- id: isocline
+  term:
+    en: isocline
+    vi: đường đẳng tà
+  forms:
+    en: [isoclines]
+    vi: [các đường đẳng tà]
+  home: N4/01-first-order/02-foe-isoclines
+  prerequisites: [direction-field]
+  mathlib: none
+- id: exact-equation
+  term:
+    en: exact equation
+    vi: phương trình vi phân toàn phần
+  forms:
+    en: [exact equations, exact]
+  home: N4/01-first-order/03-foe-exact
+  prerequisites: [differential-equation, conservative-field, potential-function]
+  mathlib: none
+- id: homogeneous-first-order-equation
+  term:
+    en: homogeneous equation
+    vi: phương trình đẳng cấp
+  forms:
+    en: [homogeneous equations]
+  home: N4/01-first-order/04-foe-substitutions
+  prerequisites: [separable-equation]
+  mathlib: none
+- id: bernoulli-equation
+  term:
+    en: Bernoulli equation
+    vi: phương trình Bernoulli
+  forms:
+    en: [Bernoulli equations]
+  home: N4/01-first-order/04-foe-substitutions
+  prerequisites: [linear-differential-equation]
+  mathlib: none
+- id: riccati-equation
+  term:
+    en: Riccati equation
+    vi: phương trình Riccati
+  forms:
+    en: [Riccati equations]
+  home: N4/01-first-order/04-foe-substitutions
+  prerequisites: [linear-differential-equation, bernoulli-equation]
+  mathlib: none
+- id: autonomous-equation
+  term:
+    en: autonomous equation
+    vi: phương trình ôtônôm
+  forms:
+    en: [autonomous equations, autonomous]
+  home: N4/01-first-order/05-foe-phase-line
+  prerequisites: [differential-equation]
+  mathlib: IsIntegralCurve
+- id: equilibrium-point
+  term:
+    en: equilibrium
+    vi: điểm cân bằng
+  forms:
+    en: [equilibria, equilibrium point]
+    vi: [các điểm cân bằng]
+  home: N4/01-first-order/05-foe-phase-line
+  prerequisites: [autonomous-equation]
+  mathlib: none
+- id: phase-line
+  term:
+    en: phase line
+    vi: đường pha
+  forms:
+    en: [phase lines]
+  home: N4/01-first-order/05-foe-phase-line
+  prerequisites: [autonomous-equation, equilibrium-point]
+  mathlib: none
+- id: bifurcation
+  term:
+    en: bifurcation
+    vi: rẽ nhánh
+  forms:
+    en: [bifurcations]
+  home: N4/01-first-order/06-foe-bifurcations
+  prerequisites: [phase-line, equilibrium-point]
+  mathlib: none
+- id: bifurcation-diagram
+  term:
+    en: bifurcation diagram
+    vi: biểu đồ rẽ nhánh
+  forms:
+    en: [bifurcation diagrams]
+  home: N4/01-first-order/06-foe-bifurcations
+  prerequisites: [bifurcation]
+  mathlib: none
+- id: saddle-node-bifurcation
+  term:
+    en: saddle-node bifurcation
+    vi: rẽ nhánh yên-nút
+  forms:
+    en: [saddle-node bifurcations]
+  home: N4/01-first-order/06-foe-bifurcations
+  prerequisites: [bifurcation, implicit-function]
+  mathlib: none
+- id: pitchfork-bifurcation
+  term:
+    en: pitchfork bifurcation
+    vi: rẽ nhánh chĩa ba
+  forms:
+    en: [pitchfork bifurcations, pitchfork]
+  home: N4/01-first-order/06-foe-bifurcations
+  prerequisites: [bifurcation]
+  mathlib: none

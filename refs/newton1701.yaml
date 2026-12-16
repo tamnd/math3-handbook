@@ -1,0 +1,12 @@
+key: newton1701
+type: article
+authors: [Isaac Newton]
+title: "Scala graduum caloris"
+journal: Philosophical Transactions of the Royal Society of London
+volume: 22
+number: 270
+pages: 824-829
+year: 1701
+doi: 10.1098/rstl.1700.0082
+open: true
+note: In Latin, printed without the author's name. A scale of temperatures, with the rule that a hot body cools at a rate proportional to the excess of its heat over that of the surroundings.
