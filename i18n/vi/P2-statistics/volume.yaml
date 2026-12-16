@@ -1,0 +1,27 @@
+code: P2
+title: Thống kê
+description: >-
+  Thống kê biến dữ liệu thành kết luận và cho biết ta có thể tin các kết luận đó đến mức nào. Tập sách này dạy các phương pháp chính (ước lượng, khoảng tin cậy, kiểm định, hồi quy, cập nhật Bayes, bootstrap) cùng các định lý biện minh cho chúng, để bạn biết một giá trị p hay một khoảng tin cậy nói gì và không nói gì.
+slug: statistics
+level: undergraduate
+year: 2
+budget: 450
+prerequisites: [P1, N2, A2]
+lean_lib: P2
+chapters:
+  - 01-descriptive-statistics
+  - 02-sampling-laws
+  - 03-point-estimation
+  - 04-maximum-likelihood
+  - 05-interval-estimation
+  - 06-hypothesis-tests
+  - 07-bayesian-inference
+  - 08-rank-permutation-tests
+  - 09-bootstrap
+  - 10-least-squares-regression
+  - 11-analysis-of-variance
+  - 12-normal-linear-model
+source: content/P2-statistics/volume.yaml
+source_hash: "81b5166e"
+translator: agent
+reviewed_by: ""
