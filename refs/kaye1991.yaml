@@ -1,0 +1,11 @@
+key: kaye1991
+type: book
+authors: [Richard Kaye]
+last_names: [Kaye]
+title: Models of Peano Arithmetic
+publisher: Oxford University Press
+series: Oxford Logic Guides
+year: 1991
+doi: 10.1093/oso/9780198532132.001.0001
+open: false
+note: A course on the models of first-order Peano arithmetic. It treats the order type of countable nonstandard models, overspill, the arithmetized completeness theorem, Tennenbaum's theorem and the independence results of Paris and Harrington.

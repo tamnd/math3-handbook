@@ -1,0 +1,14 @@
+key: paris1977
+type: incollection
+authors: [Jeff Paris, Leo Harrington]
+last_names: [Paris, Harrington]
+title: A mathematical incompleteness in Peano arithmetic
+booktitle: Handbook of Mathematical Logic
+series: Studies in Logic and the Foundations of Mathematics
+volume: 90
+publisher: North-Holland
+year: 1977
+pages: 1133-1142
+doi: 10.1016/S0049-237X(08)71130-3
+open: false
+note: States a strengthened finite Ramsey theorem that is true in the natural numbers and not provable in Peano arithmetic, the first such statement of a combinatorial kind.

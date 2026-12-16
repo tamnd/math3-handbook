@@ -1,0 +1,5 @@
+title: Peano arithmetic and its nonstandard models
+budget: 32
+concepts: [robinson-arithmetic, axiom-schema, induction-schema, peano-arithmetic, numeral, standard-model-of-arithmetic, delta-zero-formula, overspill, presburger-arithmetic, goodstein-sequence]
+figures: [f2-pa-opening, f2-pa-two-peanos, f2-pa-q-countermodel, f2-pa-induction-schema, f2-pa-z-blocks, f2-pa-standard-cut, f2-pa-overspill, f2-pa-presburger-sets, f2-pa-goodstein]
+sources: [dedekind1888, peano1889, skolem1934, presburger1929, goodstein1944, paris1977, kirby1982, kaye1991, ebbinghaus2021, enderton2001, vandalen2013]

@@ -2576,3 +2576,84 @@
   home: F3/03-well-orders-ordinals/06-wo-burali-forti
   prerequisites: [ordinal]
   mathlib: not_small_ordinal
+# F2 Chapter 10 Peano arithmetic and its nonstandard models
+- id: standard-model-of-arithmetic
+  term:
+    en: standard model of arithmetic
+    vi: mô hình chuẩn của số học
+  forms:
+    en: [standard model]
+  home: F2/10-peano-arithmetic/02-pa-axioms
+  prerequisites: [first-order-structure, first-order-language]
+- id: numeral
+  term:
+    en: numeral
+    vi: số hạng số
+  forms:
+    en: [numerals]
+  home: F2/10-peano-arithmetic/02-pa-axioms
+  prerequisites: [first-order-term]
+- id: robinson-arithmetic
+  term:
+    en: Robinson arithmetic
+    vi: số học Robinson
+  forms:
+    en: []
+  home: F2/10-peano-arithmetic/02-pa-axioms
+  prerequisites: [first-order-sentence, standard-model-of-arithmetic]
+- id: induction-schema
+  term:
+    en: induction schema
+    vi: lược đồ quy nạp
+  forms:
+    en: [induction axiom schema]
+  home: F2/10-peano-arithmetic/02-pa-axioms
+  prerequisites: [peano-system, first-order-formula, definable-set]
+- id: axiom-schema
+  term:
+    en: axiom schema
+    vi: lược đồ tiên đề
+  forms:
+    en: [axiom schemas]
+  home: F2/10-peano-arithmetic/02-pa-axioms
+  prerequisites: [first-order-formula, first-order-sentence]
+- id: peano-arithmetic
+  term:
+    en: Peano arithmetic
+    vi: số học Peano
+  forms:
+    en: []
+  home: F2/10-peano-arithmetic/02-pa-axioms
+  prerequisites: [robinson-arithmetic, induction-schema]
+- id: delta-zero-formula
+  term:
+    en: bounded formula
+    vi: công thức bị chặn
+  forms:
+    en: [bounded formulas]
+  home: F2/10-peano-arithmetic/03-pa-proves
+  prerequisites: [first-order-formula, standard-model-of-arithmetic]
+- id: overspill
+  term:
+    en: overspill
+    vi: tràn
+  forms:
+    en: []
+  home: F2/10-peano-arithmetic/05-pa-overspill
+  prerequisites: [nonstandard-model, peano-arithmetic, definable-set]
+- id: presburger-arithmetic
+  term:
+    en: Presburger arithmetic
+    vi: số học Presburger
+  forms:
+    en: []
+  home: F2/10-peano-arithmetic/06-pa-presburger
+  prerequisites: [induction-schema, complete-theory, quantifier-elimination]
+- id: goodstein-sequence
+  term:
+    en: Goodstein sequence
+    vi: dãy Goodstein
+  forms:
+    en: [Goodstein sequences]
+  home: F2/10-peano-arithmetic/07-pa-independent
+  prerequisites: [peano-arithmetic]

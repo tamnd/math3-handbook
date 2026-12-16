@@ -1,0 +1,13 @@
+key: goodstein1944
+type: article
+authors: [R. L. Goodstein]
+last_names: [Goodstein]
+title: On the restricted ordinal theorem
+venue: Journal of Symbolic Logic
+volume: 9
+number: 2
+pages: 33-41
+year: 1944
+doi: 10.2307/2268019
+open: false
+note: Introduces the sequences now named for Goodstein and proves that each of them reaches 0, by an argument with ordinals.

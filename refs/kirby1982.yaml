@@ -1,0 +1,13 @@
+key: kirby1982
+type: article
+authors: [Laurie Kirby, Jeff Paris]
+last_names: [Kirby, Paris]
+title: Accessible independence results for Peano arithmetic
+venue: Bulletin of the London Mathematical Society
+volume: 14
+number: 4
+pages: 285-293
+year: 1982
+doi: 10.1112/blms/14.4.285
+open: false
+note: Proves that the statement that each Goodstein sequence reaches 0 is true but not provable in Peano arithmetic, and gives a game of the hydra with the same property.
