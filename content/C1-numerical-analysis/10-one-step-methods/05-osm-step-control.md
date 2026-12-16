@@ -80,7 +80,7 @@ The Arenstorf orbit over one period, in coordinates that turn with the earth (le
 The step sizes chosen by the Dormand-Prince pair on the Arenstorf orbit, against $t$, on a logarithmic scale, with $\mathrm{tol} = 10^{-6}$ (black) and $\mathrm{tol} = 10^{-10}$ (accent). Hollow points mark the rejected steps of the first run. The steps are small at both ends of the period, near the moon, and dip at the passes near the earth.
 :::
 
-The control pays. @fig:osm-work compares the work and the error after one period of the Kepler problem with the eccentricity $0.8$, where the planet passes close to the sun. Euler's method still has an error near $0.5$ with a million evaluations. RK4 with a fixed step needs 16,384 evaluations for the error $1.5 \cdot 10^{-6}$. The Dormand-Prince pair reaches $3 \cdot 10^{-6}$ with 883 evaluations, about 18 times fewer for a similar error, and $1.5 \cdot 10^{-9}$ with 3,511.
+The control pays. @fig:osm-work compares the work and the error after one period of the Kepler problem with the eccentricity $0.8$, where the planet passes close to the sun. Euler's method still has an error of $0.15$ with a million evaluations. RK4 with a fixed step needs 16,384 evaluations for the error $1.5 \cdot 10^{-6}$. The Dormand-Prince pair reaches $3 \cdot 10^{-6}$ with 883 evaluations, about 18 times fewer for a similar error, and $1.5 \cdot 10^{-9}$ with 3,511.
 
 ::: figure fig:osm-work {fig=c1-osm-work width=0.8}
 The error after one period of the Kepler problem with the eccentricity $0.8$, against the number of evaluations of $f$, on logarithmic scales. Euler's method and RK4 use fixed steps, and the Dormand-Prince pair uses $\mathrm{tol} = 10^{-3}, \dots, 10^{-12}$. The adaptive pair needs far fewer evaluations for the same error.

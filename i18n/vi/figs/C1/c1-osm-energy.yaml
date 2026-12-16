@@ -1,0 +1,7 @@
+# The labels of figs/C1/c1-osm-energy.py in Vietnamese.
+'$\text{periods}$': '$\text{chu kỳ}$'
+'$\text{energy error}$': '$\text{sai số năng lượng}$'
+'$\text{Euler}$': '$\text{Euler}$'
+'$\text{RK4}$': '$\text{RK4}$'
+'$\text{trapezoidal}$': '$\text{hình thang}$'
+'$\text{symplectic Euler}$': '$\text{Euler symplectic}$'

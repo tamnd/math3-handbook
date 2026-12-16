@@ -703,13 +703,16 @@
 - id: one-step-method
   term:
     en: one-step method
+    vi: phương pháp một bước
   forms:
     en: [one-step methods]
+    vi: [các phương pháp một bước]
   home: C1/10-one-step-methods/02-osm-one-step
   prerequisites: [initial-value-problem, euler-method]
 - id: local-truncation-error
   term:
     en: local truncation error
+    vi: sai số chặt cụt địa phương
   forms:
     en: [truncation error]
   home: C1/10-one-step-methods/02-osm-one-step
@@ -717,18 +720,22 @@
 - id: global-error
   term:
     en: global error
+    vi: sai số toàn cục
   home: C1/10-one-step-methods/02-osm-one-step
   prerequisites: [one-step-method]
 - id: consistent-method
   term:
     en: consistent method
+    vi: phương pháp nhất quán
   forms:
     en: [consistent methods]
+    vi: [các phương pháp nhất quán]
   home: C1/10-one-step-methods/02-osm-one-step
   prerequisites: [local-truncation-error]
 - id: order-of-a-method
   term:
     en: order of a method
+    vi: bậc của phương pháp
   forms:
     en: [order of the method]
   home: C1/10-one-step-methods/02-osm-one-step
@@ -736,65 +743,82 @@
 - id: convergent-method
   term:
     en: convergent method
+    vi: phương pháp hội tụ
   forms:
     en: [convergent methods]
+    vi: [các phương pháp hội tụ]
   home: C1/10-one-step-methods/02-osm-one-step
   prerequisites: [global-error]
 - id: discrete-gronwall-lemma
   term:
     en: discrete Gronwall lemma
+    vi: bổ đề Gronwall rời rạc
   home: C1/10-one-step-methods/02-osm-one-step
   prerequisites: [global-error]
 - id: taylor-method
   term:
     en: Taylor method
+    vi: phương pháp Taylor
   forms:
     en: [Taylor methods]
+    vi: [các phương pháp Taylor]
   home: C1/10-one-step-methods/03-osm-taylor
   prerequisites: [one-step-method, taylor-polynomial]
 - id: runge-kutta-method
   term:
     en: Runge-Kutta method
+    vi: phương pháp Runge-Kutta
   forms:
     en: [Runge-Kutta methods]
+    vi: [các phương pháp Runge-Kutta]
   home: C1/10-one-step-methods/04-osm-runge-kutta
   prerequisites: [one-step-method]
 - id: butcher-tableau
   term:
     en: Butcher tableau
+    vi: bảng Butcher
   forms:
     en: [Butcher tableaux]
+    vi: [các bảng Butcher]
   home: C1/10-one-step-methods/04-osm-runge-kutta
   prerequisites: [runge-kutta-method]
 - id: classical-runge-kutta-method
   term:
     en: classical Runge-Kutta method
+    vi: phương pháp Runge-Kutta cổ điển
   forms:
     en: [RK4]
+    vi: [RK4]
   home: C1/10-one-step-methods/04-osm-runge-kutta
   prerequisites: [runge-kutta-method]
 - id: embedded-runge-kutta-pair
   term:
     en: embedded pair
+    vi: cặp nhúng
   forms:
     en: [embedded pairs, embedded Runge-Kutta pair]
+    vi: [các cặp nhúng, cặp Runge-Kutta nhúng]
   home: C1/10-one-step-methods/05-osm-step-control
   prerequisites: [runge-kutta-method]
 - id: step-size-control
   term:
     en: step size control
+    vi: điều khiển cỡ bước
   home: C1/10-one-step-methods/05-osm-step-control
   prerequisites: [embedded-runge-kutta-pair]
 - id: implicit-euler-method
   term:
     en: implicit Euler method
+    vi: phương pháp Euler ẩn
   forms:
     en: [backward Euler method]
+    vi: [phương pháp Euler lùi]
   home: C1/10-one-step-methods/06-osm-implicit
   prerequisites: [euler-method]
 - id: trapezoidal-method
   term:
     en: trapezoidal method
+    vi: phương pháp hình thang
   home: C1/10-one-step-methods/06-osm-implicit
   prerequisites: [one-step-method, trapezoidal-rule]
 # Chapter 11 Linear multistep methods and Dahlquist's equivalence theorem

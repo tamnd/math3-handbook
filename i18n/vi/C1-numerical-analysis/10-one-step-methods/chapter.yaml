@@ -1,0 +1,9 @@
+title: "Phương pháp một bước cho phương trình vi phân thường: Euler và Runge-Kutta"
+budget: 30
+concepts: [one-step-method, local-truncation-error, global-error, consistent-method, order-of-a-method, convergent-method, discrete-gronwall-lemma, taylor-method, runge-kutta-method, butcher-tableau, classical-runge-kutta-method, embedded-runge-kutta-pair, step-size-control, implicit-euler-method, trapezoidal-method]
+figures: [c1-osm-opening, c1-osm-pendulum, c1-osm-local-global, c1-osm-gronwall, c1-osm-rounding, c1-osm-stages, c1-osm-order-check, c1-osm-arenstorf, c1-osm-step-sizes, c1-osm-work, c1-osm-implicit, c1-osm-energy]
+sources: [euler1768, runge1895, kutta1901, butcher1963, butcher1964, dormand1980, hairer1993, hairer2006, butcher2016, iserles2009, suli2003, griewank2008, gronwall1919, picard1890, lindelof1894, lipschitz1864]
+source: content/C1-numerical-analysis/10-one-step-methods/chapter.yaml
+source_hash: "14bff71c"
+translator: agent
+reviewed_by: ""

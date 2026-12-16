@@ -1,0 +1,6 @@
+# The labels of figs/C1/c1-osm-order-check.py in Vietnamese.
+'$\text{error}$': '$\text{sai số}$'
+'$\text{Euler, implicit Euler: } 1.00, 1.00$': '$\text{Euler, Euler ẩn: } 1.00, 1.00$'
+'$\text{Heun, trapezoidal: } 2.00, 2.00$': '$\text{Heun, hình thang: } 2.00, 2.00$'
+'$\text{Heun 3: } 2.96$': '$\text{Heun 3: } 2.96$'
+'$\text{RK4: } 4.00$': '$\text{RK4: } 4.00$'

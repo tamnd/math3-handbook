@@ -1,0 +1,6 @@
+# The labels of figs/C1/c1-osm-work.py in Vietnamese.
+'$\text{evaluations}$': '$\text{số lần tính}$'
+'$\text{error}$': '$\text{sai số}$'
+'$\text{Euler}$': '$\text{Euler}$'
+'$\text{RK4}$': '$\text{RK4}$'
+'$\text{Dormand-Prince}$': '$\text{Dormand-Prince}$'

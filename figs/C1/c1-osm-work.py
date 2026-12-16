@@ -40,10 +40,10 @@ assert EULER[-1][1] > 0.1, EULER[-1]
 assert min(n for n, e in RK4 if e < 1e-5) > 10000 and min(n for n, e in DP if e < 1e-5) < 1000, (RK4, DP)
 
 ALT = ("A plot of the error after one orbit against the number of evaluations of f, both on scales of powers of ten, "
-       "evaluations from 100 to 2 x 10^6 and error from 10^-10 to 10. Euler's method is a nearly flat line high up: its "
-       "error is still 0.5 after a million evaluations. The classical Runge-Kutta method falls steeply with slope -4 "
-       "from 1.8 at 512 evaluations to 10^-7 at 130,000. The Dormand-Prince pair lies left of it: it reaches the same "
-       "errors with about ten times fewer evaluations, down to 1.5 x 10^-9 at 3,500 evaluations.")
+       "evaluations from 100 to 2 x 10^6 and error from 10^-10 to 10. Euler's method falls slowly and stays high: its "
+       "error is still 0.15 after a million evaluations. The classical Runge-Kutta method falls steeply with slope -4 "
+       "from 1.8 at 512 evaluations to 3.5 x 10^-10 at 130,000. The Dormand-Prince pair lies left of it: it reaches "
+       "the same errors with about ten times fewer evaluations, down to 1.5 x 10^-9 at 3,500 evaluations.")
 
 
 @figure("c1-osm-work", size=(WIDE, 2.4), aspect="auto", alt=ALT)
