@@ -1,0 +1,9 @@
+title: "Định lý nhị thức"
+budget: 22
+concepts: [binomial-theorem-school, binomial-general-term]
+figures: [s21-bnt-opening, s21-bnt-tree, s21-bnt-row-ten]
+sources: [oconnor1999ka, edwards2002, miller2026o, oconnor2002w, wallis1656, patrick2007, graham1994, benjamin2003]
+source: content/S21-counting-and-probability/05-binomial-expansion/chapter.yaml
+source_hash: "444331ea"
+translator: agent
+reviewed_by: ""
