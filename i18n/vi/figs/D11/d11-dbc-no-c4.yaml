@@ -1,0 +1,4 @@
+# The labels of figs/D11/d11-dbc-no-c4.py in Vietnamese.
+'$10 \cdot \tbinom{3}{2} = 30 \text{ cherries}$': '$10 \cdot \tbinom{3}{2} = 30 \text{ quả anh đào}$'
+'$\tbinom{10}{2} = 45 \text{ pairs of vertices}$': '$\tbinom{10}{2} = 45 \text{ cặp đỉnh}$'
+'$\text{each pair ends at most one cherry}$': '$\text{mỗi cặp là đầu mút của nhiều nhất một quả anh đào}$'

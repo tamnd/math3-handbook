@@ -1,0 +1,9 @@
+title: "Đếm bằng hai cách và ma trận liên thuộc"
+budget: 26
+concepts: []
+figures: [d11-dbc-opening, d11-dbc-judges, d11-dbc-fixed-points, d11-dbc-cherries, d11-dbc-no-c4, d11-dbc-chains, d11-dbc-katona]
+sources: [engel1998, zeitz2017, aigner2018, imo1987, imo1998, imo1989, reiman1958, kovari1954, sperner1928, lubell1966, ekr1961, katona1972]
+source: content/D11-olympiad-combinatorics/06-counting-twice/chapter.yaml
+source_hash: "05ae4d09"
+translator: agent
+reviewed_by: ""

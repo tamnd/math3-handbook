@@ -1,0 +1,5 @@
+# The labels of figs/D11/d11-dbc-katona.py in Vietnamese.
+'$A = \{0, 1, 2\} \text{ (thick)}$': '$A = \{0, 1, 2\} \text{ (nét đậm)}$'
+'$\{1, 2, 3\} \text{ and } \{5, 6, 0\} \text{ are disjoint (orange)}$': '$\{1, 2, 3\} \text{ và } \{5, 6, 0\} \text{ rời nhau (cam)}$'
+'$\{2, 3, 4\} \text{ and } \{6, 0, 1\} \text{ are disjoint (blue)}$': '$\{2, 3, 4\} \text{ và } \{6, 0, 1\} \text{ rời nhau (xanh)}$'
+'$\text{so at most } 1 + 2 = 3 \text{ arcs}$': '$\text{nên nhiều nhất } 1 + 2 = 3 \text{ cung}$'
