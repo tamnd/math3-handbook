@@ -2414,6 +2414,8 @@ symbols:
     local:
       - scope: D3
         meaning: the multiplicity of a multigraph G, the largest number of edges that join two vertices
+      - scope: D2
+        meaning: the Möbius function mu(s, t) of a locally finite poset at an interval [s, t]; mu(n) of the integers is mu(1, n) of the divisor lattice
   - latex: '\omega(.)'
     meaning: the number of the distinct prime factors of n
     volume: T1
@@ -2668,6 +2670,19 @@ symbols:
   - latex: '\operatorname{SET}(.)'
     meaning: the class SET(A) of the finite sets of objects of a labelled class A, with the labels shared out
     concept: set-construction
+    volume: D2
+  # D2 Combinatorics, Chapter 9
+  - latex: '\zeta(., .)'
+    meaning: the zeta function of a locally finite poset, equal to 1 when s <= t, as zeta(s, t)
+    concept: zeta-function-poset
+    volume: D2
+  - latex: '\Pi_{.}'
+    meaning: the lattice of the set partitions of [n], ordered by refinement, as Pi_n
+    concept: partition-lattice
+    volume: D2
+  - latex: '\hat{0}'
+    meaning: the least element of a poset; \hat{1} is the greatest element
+    concept: graded-poset
     volume: D2
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'

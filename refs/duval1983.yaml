@@ -1,0 +1,12 @@
+key: duval1983
+type: article
+authors: [Jean-Pierre Duval]
+title: "Factorizing words over an ordered alphabet"
+journal: Journal of Algorithms
+volume: 4
+number: 4
+year: 1983
+pages: 363-381
+doi: 10.1016/0196-6774(83)90017-2
+open: false
+note: Gives a linear time algorithm for the factorization of a word into a nonincreasing product of Lyndon words, and an algorithm that lists the Lyndon words in order.

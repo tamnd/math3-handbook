@@ -1,0 +1,12 @@
+key: rota1964
+type: article
+authors: [Gian-Carlo Rota]
+title: "On the foundations of combinatorial theory I. Theory of Möbius Functions"
+journal: Zeitschrift für Wahrscheinlichkeitstheorie und Verwandte Gebiete
+volume: 2
+number: 4
+year: 1964
+pages: 340-368
+doi: 10.1007/BF00531932
+open: false
+note: Founds the theory of Möbius functions of locally finite posets, with the incidence algebra, the product theorem, Galois connections and the chromatic polynomial through the lattice of bonds.

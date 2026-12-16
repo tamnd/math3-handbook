@@ -1,0 +1,12 @@
+key: crapo1966
+type: article
+authors: [Henry H. Crapo]
+title: "The Möbius function of a lattice"
+journal: Journal of Combinatorial Theory
+volume: 1
+number: 1
+year: 1966
+pages: 126-131
+doi: 10.1016/S0021-9800(66)80009-1
+open: true
+note: Proves the complementation theorem, which writes the Möbius function of a finite lattice as a sum over the pairs of complements of an element.

@@ -1807,6 +1807,142 @@
     vi: [các số zigzag Euler]
   home: D2/08-labelled-structures/06-lbl-alternating
   prerequisites: [alternating-permutation]
+# The same idea as chain-in-order (A2) and chain-in-poset (F3), homed here for the finite posets of D2.
+- id: poset-chain
+  term:
+    en: chain
+    vi: xích
+  forms:
+    en: [chains, chain in a poset]
+    vi: [các xích]
+  home: D2/09-mobius-inversion/01-mob-posets
+  prerequisites: [partial-order, total-order]
+- id: antichain
+  term:
+    en: antichain
+    vi: phản xích
+  forms:
+    en: [antichains]
+    vi: [các phản xích]
+  home: D2/09-mobius-inversion/01-mob-posets
+  prerequisites: [partial-order]
+- id: poset-interval
+  term:
+    en: interval
+    vi: đoạn
+  forms:
+    en: [intervals, interval of a poset]
+    vi: [các đoạn]
+  home: D2/09-mobius-inversion/01-mob-posets
+  prerequisites: [partial-order]
+- id: locally-finite-poset
+  term:
+    en: locally finite poset
+    vi: tập sắp thứ tự hữu hạn địa phương
+  forms:
+    en: [locally finite, locally finite posets]
+    vi: [hữu hạn địa phương]
+  home: D2/09-mobius-inversion/01-mob-posets
+  prerequisites: [poset-interval]
+- id: graded-poset
+  term:
+    en: graded poset
+    vi: tập sắp thứ tự phân bậc
+  forms:
+    en: [graded, graded posets, rank function]
+    vi: [phân bậc]
+  home: D2/09-mobius-inversion/01-mob-posets
+  prerequisites: [poset-chain, hasse-diagram]
+- id: lattice-order
+  term:
+    en: lattice
+    vi: dàn
+  forms:
+    en: [lattices]
+    vi: [các dàn]
+  home: D2/09-mobius-inversion/02-mob-lattices
+  prerequisites: [partial-order, least-upper-bound]
+- id: boolean-lattice
+  term:
+    en: Boolean lattice
+    vi: dàn Boole
+  forms:
+    en: [Boolean lattices]
+    vi: [các dàn Boole]
+  home: D2/09-mobius-inversion/02-mob-lattices
+  prerequisites: [lattice-order, power-set]
+- id: divisor-lattice
+  term:
+    en: divisor lattice
+    vi: dàn ước
+  forms:
+    en: [divisor lattices]
+    vi: [các dàn ước]
+  home: D2/09-mobius-inversion/02-mob-lattices
+  prerequisites: [lattice-order, divides]
+- id: partition-lattice
+  term:
+    en: partition lattice
+    vi: dàn phân hoạch
+  forms:
+    en: [partition lattices]
+    vi: [các dàn phân hoạch]
+  home: D2/09-mobius-inversion/02-mob-lattices
+  prerequisites: [lattice-order, partition]
+- id: incidence-algebra
+  term:
+    en: incidence algebra
+    vi: đại số liên thuộc
+  forms:
+    en: [incidence algebras]
+    vi: [các đại số liên thuộc]
+  home: D2/09-mobius-inversion/03-mob-incidence-algebra
+  prerequisites: [locally-finite-poset, matrix-product]
+- id: zeta-function-poset
+  term:
+    en: zeta function of a poset
+    vi: hàm zeta của tập sắp thứ tự
+  forms:
+    en: [zeta function]
+    vi: [hàm zeta]
+  home: D2/09-mobius-inversion/03-mob-incidence-algebra
+  prerequisites: [incidence-algebra]
+- id: mobius-function-poset
+  term:
+    en: Möbius function of a poset
+    vi: hàm Möbius của tập sắp thứ tự
+  forms:
+    en: [Möbius function of the poset, Möbius functions of posets]
+    vi: [hàm Möbius của một tập sắp thứ tự]
+  home: D2/09-mobius-inversion/04-mob-mobius-function
+  prerequisites: [zeta-function-poset, mobius-function]
+- id: mobius-inversion-poset
+  term:
+    en: Möbius inversion on a poset
+    vi: nghịch đảo Möbius trên tập sắp thứ tự
+  forms:
+    en: [Möbius inversion on posets]
+    vi: [nghịch đảo Möbius trên một tập sắp thứ tự]
+  home: D2/09-mobius-inversion/04-mob-mobius-function
+  prerequisites: [mobius-function-poset, mobius-inversion]
+- id: primitive-necklace
+  term:
+    en: primitive necklace
+    vi: vòng cổ nguyên thủy
+  forms:
+    en: [primitive necklaces, primitive]
+    vi: [các vòng cổ nguyên thủy]
+  home: D2/09-mobius-inversion/06-mob-hall
+  prerequisites: [word]
+- id: lyndon-word
+  term:
+    en: Lyndon word
+    vi: từ Lyndon
+  forms:
+    en: [Lyndon words]
+    vi: [các từ Lyndon]
+  home: D2/09-mobius-inversion/06-mob-hall
+  prerequisites: [primitive-necklace]
 - id: maximum-matching
   term:
     en: maximum matching

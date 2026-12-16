@@ -1,0 +1,12 @@
+key: lyndon1954
+type: article
+authors: [R. C. Lyndon]
+title: "On Burnside's problem"
+journal: Transactions of the American Mathematical Society
+volume: 77
+number: 2
+year: 1954
+pages: 202-215
+doi: 10.1090/S0002-9947-1954-0064049-X
+open: true
+note: Introduces the standard sequences, now called Lyndon words, and uses them to build bases for the quotients of the lower central series of a free group.
