@@ -31,7 +31,7 @@ On the left, the region under $f(t) = t^2$ from 0 to $x$, whose area is $A(x) = 
 
 Look at the table again: the area function of $t^2$ is $\frac{x^3}{3}$, and that of $t^3$ is $\frac{x^4}{4}$. Where $f$ is large, $A$ grows fast, and where $f$ is small, $A$ grows slowly. Where $f$ is negative, $A$ goes down. How fast does $A$ grow at $x$? Move the right end from $x$ to $x + h$, for a small $h > 0$. The area grows by the thin strip of the region from $x$ to $x + h$, and this strip is almost a rectangle of height $f(x)$ and width $h$:
 $$ A(x + h) - A(x) \approx f(x)\,h, \qquad \text{so} \qquad \frac{A(x + h) - A(x)}{h} \approx f(x). $$
-The left side is the slope of the chord of the graph of $A$ from $x$ to $x + h$, as in Chapter 9. The next theorem makes the "almost" precise for an increasing $f$.
+The left side is the slope of the chord of the graph of $A$ from $x$ to $x + h$, as in @sec:sec-average-rate. The next theorem makes the "almost" precise for an increasing $f$.
 
 ::: theorem thm:are-slope-height (The slope of the area is the height)
 Let $f \ge 0$ be increasing on an interval, let $A$ be its area function from $a$, and let $x$ and $x + h$ lie in the interval, with $h > 0$. Then
@@ -48,7 +48,7 @@ The same holds for a decreasing $f$, with the inequalities turned round, and for
 ::: example ex:are-cube-slope (The slope of x cubed over 3)
 For $A(x) = \frac{x^3}{3}$, the area function of $t^2$, the slope of the chord is
 $$ \frac{A(x + h) - A(x)}{h} = \frac{(x + h)^3 - x^3}{3h} = \frac{3x^2 h + 3x h^2 + h^3}{3h} = x^2 + xh + \frac{h^2}{3}. $$
-As $h = \frac1n \to 0$, this tends to $x^2 = f(x)$. At $x = 1$ the slope is 1, which @fig:are-area-function shows as the line that touches the graph of $A$ at $\left(1, \frac13\right)$.
+As $h = \frac1n \to 0$, this tends to $x^2 = f(x)$, as @thm:sec-power predicts. At $x = 1$ the slope is 1, which @fig:are-area-function shows as the line that touches the graph of $A$ at $\left(1, \frac13\right)$.
 :::
 
 ## Areas from slopes
