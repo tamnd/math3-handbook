@@ -1,0 +1,5 @@
+title: Formalizing a chapter of A1 end to end
+budget: 36
+concepts: [formalization, formal-statement]
+figures: [f4-fla-opening, f4-fla-two-definitions, f4-fla-kernel-image, f4-fla-matrix-map, f4-fla-basis-extension, f4-fla-images-basis, f4-fla-proof-outline, f4-fla-quotient-proof, f4-fla-file-size]
+sources: [axler2024, mathlib2020, avigad2020mil, avigad2024tpil, halmos1958]

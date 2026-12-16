@@ -2181,6 +2181,22 @@
   home: F4/08-sets-functions-quotients/07-sfq-extensionality
   prerequisites: [propositions-as-types, axiom]
 # F2 Chapter 8 Compactness and the Löwenheim-Skolem theorems
+- id: formalization
+  term:
+    en: formalization
+    vi: hình thức hoá
+  forms:
+    en: [formalizations]
+  home: F4/09-formalizing-linear-maps/01-fla-plan
+  prerequisites: [proof-assistant, mathlib, propositions-as-types]
+- id: formal-statement
+  term:
+    en: formal statement
+    vi: phát biểu hình thức
+  forms:
+    en: [formal statements]
+  home: F4/09-formalizing-linear-maps/01-fla-plan
+  prerequisites: [formalization, statement, propositions-as-types]
 - id: compactness-theorem
   term:
     en: compactness theorem for first-order logic
