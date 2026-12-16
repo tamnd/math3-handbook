@@ -7630,6 +7630,20 @@
   home: S21/10-bayes-rule/02-bay-rule
   prerequisites: [total-probability-school, multiplication-rule-probability]
   mathlib: ProbabilityTheory.cond_eq_inv_mul_cond_mul
+- id: odds-school
+  term:
+    en: odds
+    vi: tỉ số cược
+  home: S21/10-bayes-rule/04-bay-update
+  prerequisites: [probability-of-event]
+- id: likelihood-ratio-school
+  term:
+    en: likelihood ratio
+    vi: tỉ số khả năng
+  forms:
+    en: [likelihood ratios]
+  home: S21/10-bayes-rule/04-bay-update
+  prerequisites: [bayes-rule-school, odds-school]
 # S21 Chapter 11
 - id: random-variable-school
   term:
