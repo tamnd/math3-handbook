@@ -1,0 +1,11 @@
+key: weiner1973
+type: inproceedings
+authors: [Peter Weiner]
+title: Linear pattern matching algorithms
+booktitle: 14th Annual Symposium on Switching and Automata Theory (SWAT 1973)
+publisher: IEEE
+year: 1973
+pages: 1-11
+doi: 10.1109/SWAT.1973.13
+open: false
+note: Builds a compacted tree of all suffixes of a text in linear time, the first form of the suffix tree.

@@ -1,0 +1,12 @@
+key: karkkainen2006
+type: article
+authors: [Juha Kärkkäinen, Peter Sanders, Stefan Burkhardt]
+title: Linear work suffix array construction
+journal: Journal of the ACM
+volume: 53
+number: 6
+year: 2006
+pages: 918-936
+doi: 10.1145/1217856.1217858
+open: false
+note: Builds the suffix array in linear time by sorting the suffixes at positions not divisible by 3 recursively and then merging in the others.

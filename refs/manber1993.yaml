@@ -1,0 +1,12 @@
+key: manber1993
+type: article
+authors: [Udi Manber, Gene Myers]
+title: "Suffix Arrays: A New Method for On-Line String Searches"
+journal: SIAM Journal on Computing
+volume: 22
+number: 5
+year: 1993
+pages: 935-948
+doi: 10.1137/0222058
+open: false
+note: Introduces the suffix array, builds it by prefix doubling in O(n log n) time, and searches it for a pattern of length m in O(m + log n) time with the help of the longest common prefixes.

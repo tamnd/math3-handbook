@@ -1,0 +1,10 @@
+key: gusfield1997
+type: book
+authors: [Dan Gusfield]
+title: "Algorithms on Strings, Trees and Sequences: Computer Science and Computational Biology"
+publisher: Cambridge University Press
+year: 1997
+isbn: 978-0-521-58519-4
+doi: 10.1017/CBO9780511574931
+open: false
+note: A long treatment of exact and inexact matching, suffix trees and their uses, written with the needs of computational biology in view.

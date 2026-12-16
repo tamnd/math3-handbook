@@ -1,0 +1,12 @@
+key: karp1987
+type: article
+authors: [Richard M. Karp, Michael O. Rabin]
+title: Efficient randomized pattern-matching algorithms
+journal: IBM Journal of Research and Development
+volume: 31
+number: 2
+year: 1987
+pages: 249-260
+doi: 10.1147/rd.312.0249
+open: false
+note: Matches a pattern by comparing fingerprints of the windows of the text, with a fingerprint function chosen at random, and bounds the probability of a false match.

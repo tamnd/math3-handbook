@@ -1,0 +1,12 @@
+key: fine1965
+type: article
+authors: [N. J. Fine, H. S. Wilf]
+title: Uniqueness theorems for periodic functions
+journal: Proceedings of the American Mathematical Society
+volume: 16
+number: 1
+year: 1965
+pages: 109-114
+doi: 10.1090/S0002-9939-1965-0174934-9
+open: true
+note: Proves that two periodic sequences of periods p and q that agree on p + q - gcd(p, q) consecutive terms agree everywhere, shows that the bound is sharp, and gives a version for functions of a real variable.

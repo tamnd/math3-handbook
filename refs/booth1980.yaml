@@ -1,0 +1,12 @@
+key: booth1980
+type: article
+authors: [Kellogg S. Booth]
+title: Lexicographically least circular substrings
+journal: Information Processing Letters
+volume: 10
+number: 4-5
+year: 1980
+pages: 240-242
+doi: 10.1016/0020-0190(80)90149-0
+open: false
+note: Finds the lexicographically smallest rotation of a word in linear time with a variant of the failure function of Knuth, Morris and Pratt.

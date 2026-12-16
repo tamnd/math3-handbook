@@ -3737,6 +3737,106 @@
     vi: [lưu thông]
   home: D12/09-network-flows/07-flw-applications
   prerequisites: [network-flow]
+# Chapter 10 String algorithms
+- id: string-matching
+  term:
+    en: string matching
+    vi: so khớp xâu
+  forms:
+    en: [pattern matching, string-matching problem]
+    vi: [bài toán so khớp xâu, so khớp mẫu]
+  home: D12/10-strings/01-str-naive
+  prerequisites: [letter-string, running-time]
+- id: string-fingerprint
+  term:
+    en: fingerprint
+    vi: dấu vân tay
+  forms:
+    en: [fingerprints, rolling fingerprint]
+    vi: [dấu vân tay của xâu]
+  home: D12/10-strings/02-str-rabin-karp
+  prerequisites: [letter-string, congruence]
+- id: rabin-karp-algorithm
+  term:
+    en: Rabin-Karp algorithm
+    vi: thuật toán Rabin-Karp
+  forms:
+    en: [algorithm of Karp and Rabin, Karp-Rabin algorithm]
+    vi: [thuật toán Karp-Rabin]
+  home: D12/10-strings/02-str-rabin-karp
+  prerequisites: [string-matching, string-fingerprint, expectation]
+- id: string-border
+  term:
+    en: border
+    vi: biên
+  forms:
+    en: [borders, border of a word]
+    vi: [biên của từ, các biên]
+  home: D12/10-strings/03-str-prefix-function
+  prerequisites: [word]
+- id: prefix-function
+  term:
+    en: prefix function
+    vi: hàm tiền tố
+  forms:
+    en: [failure function, failure links]
+    vi: [hàm thất bại]
+  home: D12/10-strings/03-str-prefix-function
+  prerequisites: [string-border]
+- id: knuth-morris-pratt-algorithm
+  term:
+    en: Knuth-Morris-Pratt algorithm
+    vi: thuật toán Knuth-Morris-Pratt
+  forms:
+    en: [KMP, KMP algorithm]
+    vi: [thuật toán KMP]
+  home: D12/10-strings/04-str-kmp
+  prerequisites: [string-matching, prefix-function, amortized-cost]
+- id: string-period
+  term:
+    en: period of a word
+    vi: chu kỳ của từ
+  forms:
+    en: [period, periods, periods of a word]
+    vi: [chu kỳ]
+  home: D12/10-strings/05-str-periods
+  prerequisites: [word, string-border]
+- id: fine-wilf-theorem
+  term:
+    en: theorem of Fine and Wilf
+    vi: định lý Fine-Wilf
+  forms:
+    en: [Fine-Wilf theorem, periodicity lemma]
+    vi: [bổ đề tuần hoàn]
+  home: D12/10-strings/05-str-periods
+  prerequisites: [string-period, greatest-common-divisor]
+- id: suffix-array
+  term:
+    en: suffix array
+    vi: mảng hậu tố
+  forms:
+    en: [suffix arrays]
+    vi: [các mảng hậu tố]
+  home: D12/10-strings/06-str-suffix-array
+  prerequisites: [word, radix-sort]
+- id: lcp-array
+  term:
+    en: lcp array
+    vi: mảng tiền tố chung dài nhất
+  forms:
+    en: [LCP array, longest common prefix array]
+    vi: [mảng LCP]
+  home: D12/10-strings/07-str-lcp
+  prerequisites: [suffix-array]
+- id: suffix-tree
+  term:
+    en: suffix tree
+    vi: cây hậu tố
+  forms:
+    en: [suffix trees]
+    vi: [các cây hậu tố]
+  home: D12/10-strings/07-str-lcp
+  prerequisites: [suffix-array, lcp-array]
 - id: plane-dual-graph
   term:
     en: dual graph

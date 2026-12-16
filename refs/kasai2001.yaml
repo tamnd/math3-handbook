@@ -1,0 +1,12 @@
+key: kasai2001
+type: inproceedings
+authors: [Toru Kasai, Gunho Lee, Hiroki Arimura, Setsuo Arikawa, Kunsoo Park]
+title: Linear-Time Longest-Common-Prefix Computation in Suffix Arrays and Its Applications
+booktitle: Combinatorial Pattern Matching, CPM 2001
+series: Lecture Notes in Computer Science 2089
+publisher: Springer
+year: 2001
+pages: 181-192
+doi: 10.1007/3-540-48194-X_17
+open: false
+note: Computes the longest common prefixes of neighbouring suffixes in a suffix array in linear time, from the fact that the value drops by at most one from a suffix to the next in text order.

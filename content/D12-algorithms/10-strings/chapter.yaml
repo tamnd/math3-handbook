@@ -1,0 +1,5 @@
+title: 'String algorithms: Knuth-Morris-Pratt and suffix arrays'
+budget: 30
+concepts: [string-matching, string-fingerprint, rabin-karp-algorithm, string-border, prefix-function, knuth-morris-pratt-algorithm, string-period, fine-wilf-theorem, suffix-array, lcp-array, suffix-tree]
+figures: [d12-str-opening, d12-str-rolling, d12-str-borders, d12-str-kmp-shift, d12-str-automaton, d12-str-fine-wilf, d12-str-suffix-array, d12-str-doubling]
+sources: [knuthmorrispratt1977, karp1987, fine1965, weiner1973, manber1993, kasai2001, karkkainen2006, booth1980, gusfield1997, cormen2022]
