@@ -79,7 +79,7 @@ $$ \varphi'' = \frac{g - d\nu^2 \cos \nu t}{\ell} \, \varphi . $$
 With the new time $s = \nu t/2$ this is the Mathieu equation with $a = -4g/(\ell\nu^2)$ and $q = -2d/\ell$. The sign of $q$ does not matter, since the shift $s \mapsto s + \pi/2$ changes it. So $a = -0.1$, $|q| = 0.5$ means $d = \ell/4$ and $\nu^2 = 40 g/\ell$. A fast enough vibration of the pivot makes the upright position stable, as @fig:lvar-pumped shows.
 
 ::: figure fig:lvar-pumped {fig=n4-lvar-pumped width=0.8}
-Two solutions of the Mathieu equation with $y(0) = 1$ and $y'(0) = 0$ on $[0, 6\pi]$. Solid: $a = -0.1$, $q = 0.5$, with $\Delta = 1.762$, a bounded solution that oscillates with two time scales. Dashed: $a = -0.1$, $q = 0.4$, with $\Delta = 2.232$ and the multiplier $1.611$, a solution that grows to $10.3$ at $t = 6\pi$. A weaker vibration of the pivot does not stabilize the inverted pendulum.
+Two solutions of the Mathieu equation with $y(0) = 1$ and $y'(0) = 0$ on $[0, 6\pi]$. Solid: $a = -0.1$, $q = 0.5$, with $\Delta = 1.762$, a bounded solution that oscillates with two time scales. Dashed: $a = -0.1$, $q = 0.4$, with $\Delta = 2.232$ and the multiplier $1.611$, a solution that reaches $10.3$ near $t = 5.5\pi$. A weaker vibration of the pivot does not stabilize the inverted pendulum.
 :::
 
 ::: check chk:lvar-hill
