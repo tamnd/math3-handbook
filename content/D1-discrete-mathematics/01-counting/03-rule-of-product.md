@@ -8,15 +8,15 @@ The tree also shows a more general process. A first choice is made, then a secon
 
 ::: theorem thm:product-rule (The product rule)
 1. Let $A$ and $B$ be finite sets. Then $\lvert A \times B \rvert = \lvert A \rvert \cdot \lvert B \rvert$.
-2. Let $S$ be a finite set of lists $(x_1, \dots, x_k)$ of length $k \ge 1$, and let $n_1, \dots, n_k$ be integers at least 0. Suppose that for each $i$ from 1 to $k$, and for each list $(x_1, \dots, x_{i-1})$ that begins some list of $S$, exactly $n_i$ elements $x_i$ make $(x_1, \dots, x_i)$ the beginning of some list of $S$. Then $\lvert S \rvert = n_1 n_2 \cdots n_k$.
+2. Let $S$ be a nonempty finite set of lists $(x_1, \dots, x_k)$ of length $k \ge 1$, and let $n_1, \dots, n_k$ be integers at least 0. Suppose that for each $i$ from 1 to $k$, and for each list $(x_1, \dots, x_{i-1})$ that begins some list of $S$, exactly $n_i$ elements $x_i$ make $(x_1, \dots, x_i)$ the beginning of some list of $S$. Then $\lvert S \rvert = n_1 n_2 \cdots n_k$.
 :::
 
 ::: proof
-We prove part 2 by induction on $k$. For $i = 1$ the beginning $(x_1, \dots, x_{i-1})$ is the empty list, which begins each list of $S$.
+We prove part 2 by induction on $k$. For $i = 1$ the beginning $(x_1, \dots, x_{i-1})$ is the empty list, which begins each list of $S$, and $S$ has at least one list.
 
 For $k = 1$ the lists of $S$ are $(x_1)$ for exactly $n_1$ elements $x_1$, so $\lvert S \rvert = n_1$.
 
-Let $k \ge 2$, and let $S'$ be the set of the beginnings $(x_1, \dots, x_{k-1})$ of the lists of $S$. A list that begins a list of $S'$ also begins a list of $S$, so $S'$ satisfies the hypothesis with $n_1, \dots, n_{k-1}$. By induction, $\lvert S' \rvert = n_1 \cdots n_{k-1}$.
+Let $k \ge 2$, and let $S'$ be the set of the beginnings $(x_1, \dots, x_{k-1})$ of the lists of $S$. The set $S'$ is nonempty because $S$ is nonempty. A list that begins a list of $S'$ also begins a list of $S$, so $S'$ satisfies the hypothesis with $n_1, \dots, n_{k-1}$. By induction, $\lvert S' \rvert = n_1 \cdots n_{k-1}$.
 
 For each $p \in S'$, let $S_p$ be the set of lists of $S$ that begin with $p$. The map $(p, x_k) \mapsto x_k$ is a bijection from $S_p$ to the set of the last entries that complete $p$. By the hypothesis for $i = k$, that set has $n_k$ elements, so $\lvert S_p \rvert = n_k$. Each list of $S$ lies in exactly one $S_p$, namely the one for its own beginning. So the sets $S_p$ are disjoint and their union is $S$. The sum rule (@thm:sum-rule) gives
 $$ \lvert S \rvert = \sum_{p \in S'} \lvert S_p \rvert = \lvert S' \rvert \cdot n_k = n_1 \cdots n_{k-1} n_k . $$

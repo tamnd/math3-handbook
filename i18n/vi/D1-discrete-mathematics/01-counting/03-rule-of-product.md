@@ -1,7 +1,7 @@
 ---
 title: Quy tắc nhân
 source: content/D1-discrete-mathematics/01-counting/03-rule-of-product.md
-source_hash: "f690320b"
+source_hash: "3d280e7f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,15 +12,15 @@ Cây còn cho thấy một quá trình tổng quát hơn. Ta thực hiện lựa
 
 ::: theorem thm:product-rule (Quy tắc nhân)
 1. Cho $A$ và $B$ là các tập hữu hạn. Khi đó $\lvert A \times B \rvert = \lvert A \rvert \cdot \lvert B \rvert$.
-2. Cho $S$ là một tập hữu hạn các danh sách $(x_1, \dots, x_k)$ có độ dài $k \ge 1$, và cho $n_1, \dots, n_k$ là các số nguyên không âm. Giả sử với mỗi $i$ từ 1 đến $k$, và với mỗi danh sách $(x_1, \dots, x_{i-1})$ là phần đầu của một danh sách nào đó của $S$, có đúng $n_i$ phần tử $x_i$ làm cho $(x_1, \dots, x_i)$ là phần đầu của một danh sách nào đó của $S$. Khi đó $\lvert S \rvert = n_1 n_2 \cdots n_k$.
+2. Cho $S$ là một tập hữu hạn khác rỗng các danh sách $(x_1, \dots, x_k)$ có độ dài $k \ge 1$, và cho $n_1, \dots, n_k$ là các số nguyên không âm. Giả sử với mỗi $i$ từ 1 đến $k$, và với mỗi danh sách $(x_1, \dots, x_{i-1})$ là phần đầu của một danh sách nào đó của $S$, có đúng $n_i$ phần tử $x_i$ làm cho $(x_1, \dots, x_i)$ là phần đầu của một danh sách nào đó của $S$. Khi đó $\lvert S \rvert = n_1 n_2 \cdots n_k$.
 :::
 
 ::: proof
-Ta chứng minh phần 2 bằng quy nạp theo $k$. Với $i = 1$, phần đầu $(x_1, \dots, x_{i-1})$ là danh sách rỗng, và nó là phần đầu của mọi danh sách của $S$.
+Ta chứng minh phần 2 bằng quy nạp theo $k$. Với $i = 1$, phần đầu $(x_1, \dots, x_{i-1})$ là danh sách rỗng, và nó là phần đầu của mọi danh sách của $S$, mà $S$ có ít nhất một danh sách.
 
 Với $k = 1$, các danh sách của $S$ là $(x_1)$ với đúng $n_1$ phần tử $x_1$, nên $\lvert S \rvert = n_1$.
 
-Cho $k \ge 2$, và gọi $S'$ là tập các phần đầu $(x_1, \dots, x_{k-1})$ của các danh sách của $S$. Một danh sách là phần đầu của một danh sách của $S'$ thì cũng là phần đầu của một danh sách của $S$, nên $S'$ thỏa mãn giả thiết với $n_1, \dots, n_{k-1}$. Theo giả thiết quy nạp, $\lvert S' \rvert = n_1 \cdots n_{k-1}$.
+Cho $k \ge 2$, và gọi $S'$ là tập các phần đầu $(x_1, \dots, x_{k-1})$ của các danh sách của $S$. Tập $S'$ khác rỗng vì $S$ khác rỗng. Một danh sách là phần đầu của một danh sách của $S'$ thì cũng là phần đầu của một danh sách của $S$, nên $S'$ thỏa mãn giả thiết với $n_1, \dots, n_{k-1}$. Theo giả thiết quy nạp, $\lvert S' \rvert = n_1 \cdots n_{k-1}$.
 
 Với mỗi $p \in S'$, gọi $S_p$ là tập các danh sách của $S$ bắt đầu bằng $p$. Ánh xạ $(p, x_k) \mapsto x_k$ là một song ánh từ $S_p$ tới tập các phần tử cuối hoàn thiện $p$. Theo giả thiết với $i = k$, tập đó có $n_k$ phần tử, nên $\lvert S_p \rvert = n_k$. Mỗi danh sách của $S$ thuộc đúng một tập $S_p$, cụ thể là tập ứng với phần đầu của chính nó. Vậy các tập $S_p$ rời nhau và hợp của chúng là $S$. Quy tắc cộng (@thm:sum-rule) cho
 $$ \lvert S \rvert = \sum_{p \in S'} \lvert S_p \rvert = \lvert S' \rvert \cdot n_k = n_1 \cdots n_{k-1} n_k . $$
