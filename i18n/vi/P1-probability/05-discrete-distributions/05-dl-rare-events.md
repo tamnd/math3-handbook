@@ -1,7 +1,7 @@
 ---
 title: Các biến cố hiếm theo thời gian
 source: content/P1-probability/05-discrete-distributions/05-dl-rare-events.md
-source_hash: "45f3cd06"
+source_hash: "34431a18"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Cho $\lambda > 0$ và $t > 0$.
 1. Số đếm là số mặt ngửa trong $\lfloor nt \rfloor$ phép thử độc lập, mỗi phép thử có xác suất $\lambda / n$. Vì $nt - 1 < \lfloor nt \rfloor \le nt$, tích $\lfloor nt \rfloor \cdot \lambda / n$ tiến tới $\lambda t$. Bây giờ áp dụng @thm:poisson-limit dọc theo các số $m = \lfloor nt \rfloor$.
 2. Khe của biến cố đầu tiên là số thứ tự của phép thử có mặt ngửa đầu tiên, có phân phối $\operatorname{Geom}(\lambda / n)$. Theo @eq:dl-geometric-tail, $\mathbb{P}(T_n > t) = \mathbb{P}(n T_n > \lfloor nt \rfloor) = (1 - \lambda / n)^{\lfloor nt \rfloor}$. Như trong chứng minh của @thm:poisson-limit, $\lfloor nt \rfloor \log(1 - \lambda / n) \to -\lambda t$, nên đại lượng này tiến tới $e^{-\lambda t}$.
 3. Các khoảng thời gian rời nhau chứa các tập khe rời nhau, không kể các khe ở hai đầu của chúng. Các biến cố xác định bởi các khối phép thử độc lập rời nhau là độc lập, theo @exr:cp-blocks.
+:::
+
+::: lean prop:dl-slots-limit
 :::
 
 Vậy trong giới hạn, số biến cố trong một khoảng có độ dài $t$ có phân phối $\operatorname{Poisson}(\lambda t)$, số đếm trong các khoảng rời nhau là độc lập, và thời gian chờ biến cố đầu tiên có đuôi $e^{-\lambda t}$. Giới hạn này là quá trình Poisson. Chương 6 lấy giới hạn của thời gian chờ và tìm ra phân phối mũ, phân phối liên tục tương ứng với phân phối hình học (@prop:exponential-geometric-limit). Tính không nhớ của phân phối hình học vẫn còn sau khi qua giới hạn.

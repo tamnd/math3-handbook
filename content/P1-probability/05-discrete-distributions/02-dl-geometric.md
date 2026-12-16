@@ -29,6 +29,9 @@ $$ \mathbb{E}[T(T-1)] = \sum_{n \ge 2} n(n-1) q^{n-1} p = pq \cdot \frac{2}{p^3}
 So $\operatorname{Var}(T) = \mathbb{E}[T(T-1)] + \mathbb{E}[T] - \mathbb{E}[T]^2 = \frac{2q}{p^2} + \frac{p}{p^2} - \frac{1}{p^2} = \frac{q}{p^2}$, since $2q + p - 1 = q$. For $p = 1$ both sides of the claim are 1 and 0.
 :::
 
+::: lean prop:dl-geometric-mean-variance
+:::
+
 A fair die needs 6 rolls on average for the first six, and the standard deviation of the wait is $\sqrt{30} \approx 5.5$ rolls. The spread is large: by @eq:dl-geometric-tail the chance that 12 rolls give no six is $(\frac56)^{12} \approx 0.11$.
 
 ## No memory

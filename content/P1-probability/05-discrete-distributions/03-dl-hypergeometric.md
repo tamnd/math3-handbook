@@ -43,6 +43,9 @@ $$ \operatorname{Var}(X) = np \Big( \frac{(n - 1)(K - 1) + (N - 1) - np(N - 1)}{
 With $K = pN$ the numerator is $nK - n - K + 1 + N - 1 - npN + np = N - n - K + np = (N - n)(1 - p)$. This gives the formula.
 :::
 
+::: lean prop:dl-hypergeometric-mean-variance
+:::
+
 The mean is the same as for draws with replacement. The variance is smaller by the factor $\frac{N - n}{N - 1}$, called the finite population correction. Without replacement, each red ball drawn makes the next red ball less likely, and the count spreads less. If we draw all $N$ balls, the factor is 0: then $X = K$ for sure.
 
 ## When the urn is large

@@ -24,6 +24,9 @@ $$ \mathbb{E}[X] = \sum_{k=1}^{\infty} k \, e^{-\lambda} \frac{\lambda^k}{k!} = 
 In the same way, the terms $k = 0$ and $k = 1$ of $\mathbb{E}[X(X-1)]$ are 0, and $k(k-1)/k! = 1/(k-2)!$ for $k \ge 2$. So $\mathbb{E}[X(X-1)] = \lambda^2$ by @thm:lotus. Then $\mathbb{E}[X^2] = \lambda^2 + \lambda$, and @prop:variance-formula gives $\operatorname{Var}(X) = \lambda^2 + \lambda - \lambda^2 = \lambda$.
 :::
 
+::: lean thm:poisson-mean-variance
+:::
+
 The mean and the variance are equal. This is a test for count data: if the sample mean and the sample variance are far apart, the Poisson law does not fit. The next section applies the test to the horse kicks.
 
 The shape follows from the ratio of two neighbouring probabilities. With $p(k) = \mathbb{P}(X = k)$,

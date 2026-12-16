@@ -49,6 +49,9 @@ because the last sum is the total of the $\operatorname{Bin}(n - 1, p)$ probabil
 $$ \operatorname{Var}(X) = \mathbb{E}[X(X - 1)] + \mathbb{E}[X] - \mathbb{E}[X]^2 = n(n-1)p^2 + np - n^2 p^2 = np(1 - p) . $$
 :::
 
+::: lean thm:binomial-mean-variance
+:::
+
 The standard deviation $\sqrt{np(1-p)}$ grows like $\sqrt{n}$, while the mean grows like $n$. So the fraction $X/n$ of successes has the mean $p$ and the standard deviation $\sqrt{p(1-p)/n}$, which tends to 0. This is the first sign of the law of large numbers of Chapter 10.
 
 ## The shape

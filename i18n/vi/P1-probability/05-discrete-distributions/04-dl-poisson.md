@@ -1,7 +1,7 @@
 ---
 title: Phân phối Poisson
 source: content/P1-probability/05-discrete-distributions/04-dl-poisson.md
-source_hash: "aba68b24"
+source_hash: "fadced1f"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Cho $X \sim \operatorname{Poisson}(\lambda)$. Khi đó $\mathbb{E}[X] = \lambda$
 Số hạng $k = 0$ của tổng cho kỳ vọng bằng 0. Với $k \ge 1$, $k / k! = 1 / (k-1)!$. Vậy
 $$ \mathbb{E}[X] = \sum_{k=1}^{\infty} k \, e^{-\lambda} \frac{\lambda^k}{k!} = \lambda \sum_{k=1}^{\infty} e^{-\lambda} \frac{\lambda^{k-1}}{(k-1)!} = \lambda \sum_{j=0}^{\infty} e^{-\lambda} \frac{\lambda^{j}}{j!} = \lambda . $$
 Tương tự, các số hạng $k = 0$ và $k = 1$ của $\mathbb{E}[X(X-1)]$ bằng 0, và $k(k-1)/k! = 1/(k-2)!$ với $k \ge 2$. Vậy $\mathbb{E}[X(X-1)] = \lambda^2$ theo @thm:lotus. Khi đó $\mathbb{E}[X^2] = \lambda^2 + \lambda$, và @prop:variance-formula cho $\operatorname{Var}(X) = \lambda^2 + \lambda - \lambda^2 = \lambda$.
+:::
+
+::: lean thm:poisson-mean-variance
 :::
 
 Kỳ vọng và phương sai bằng nhau. Đây là một phép kiểm tra cho dữ liệu đếm: nếu trung bình mẫu và phương sai mẫu cách xa nhau thì phân phối Poisson không khớp. Mục tiếp theo áp dụng phép kiểm tra này cho số liệu ngựa đá.

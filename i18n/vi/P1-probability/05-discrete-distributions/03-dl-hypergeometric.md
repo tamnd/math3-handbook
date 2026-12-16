@@ -1,7 +1,7 @@
 ---
 title: Phân phối siêu bội
 source: content/P1-probability/05-discrete-distributions/03-dl-hypergeometric.md
-source_hash: "d9f6bcf9"
+source_hash: "6dd874ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ $$ \mathbb{E}[X(X-1)] = n(n-1) \frac{K(K-1)}{N(N-1)} = n(n-1) \, p \, \frac{K - 
 Khi đó $\operatorname{Var}(X) = \mathbb{E}[X(X-1)] + np - n^2 p^2$. Đưa $np$ ra ngoài và quy đồng phần còn lại với mẫu số $N - 1$:
 $$ \operatorname{Var}(X) = np \Big( \frac{(n - 1)(K - 1) + (N - 1) - np(N - 1)}{N - 1} \Big) . $$
 Với $K = pN$, tử số là $nK - n - K + 1 + N - 1 - npN + np = N - n - K + np = (N - n)(1 - p)$. Điều này cho công thức cần chứng minh.
+:::
+
+::: lean prop:dl-hypergeometric-mean-variance
 :::
 
 Kỳ vọng giống như khi rút có hoàn lại. Phương sai nhỏ hơn theo thừa số $\frac{N - n}{N - 1}$, gọi là hệ số hiệu chỉnh tổng thể hữu hạn. Khi không hoàn lại, mỗi quả đỏ được rút làm cho quả đỏ tiếp theo khó xuất hiện hơn, và số đếm ít phân tán hơn. Nếu ta rút cả $N$ quả bóng, thừa số này bằng 0: khi đó chắc chắn $X = K$.

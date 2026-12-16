@@ -24,6 +24,9 @@ Let $\lambda > 0$ and $t > 0$.
 3. Disjoint intervals of time contain disjoint sets of slots, up to the slots at their ends. Events defined by disjoint blocks of independent trials are independent, by @exr:cp-blocks.
 :::
 
+::: lean prop:dl-slots-limit
+:::
+
 So in the limit the number of events in an interval of length $t$ is $\operatorname{Poisson}(\lambda t)$, the counts in disjoint intervals are independent, and the wait for the first event has the tail $e^{-\lambda t}$. This limit is the Poisson process. Chapter 6 takes the limit of the wait and finds the exponential distribution, the continuous partner of the geometric law (@prop:exponential-geometric-limit). The memoryless property of the geometric law survives the limit.
 
 For the help desk, $\lambda = 3$ per minute. The number of calls in two minutes is $\operatorname{Poisson}(6)$, with the mean 6. The chance of no call for 20 seconds is $e^{-3/3} = e^{-1} \approx 0.37$. In the slot model with $n = 10$ slots per minute this chance is $(1 - 0.3)^{3} \approx 0.343$, and with $n = 100$ it is $0.97^{33} \approx 0.366$.

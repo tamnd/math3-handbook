@@ -1,7 +1,7 @@
 ---
 title: Phân phối Bernoulli và phân phối nhị thức
 source: content/P1-probability/05-discrete-distributions/01-dl-binomial.md
-source_hash: "6dda865b"
+source_hash: "968fce9e"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ Với $1 \le k \le n$, ta có $k \binom{n}{k} = n \binom{n-1}{k-1}$, vì cả ha
 $$ \mathbb{E}[X] = \sum_{k=1}^{n} n \binom{n-1}{k-1} p^k (1-p)^{n-k} = np \sum_{j=0}^{n-1} \binom{n-1}{j} p^j (1-p)^{n-1-j} = np , $$
 vì tổng cuối cùng là tổng các xác suất của $\operatorname{Bin}(n - 1, p)$. Tương tự, $k(k-1) \binom{n}{k} = n(n-1) \binom{n-2}{k-2}$ với $2 \le k \le n$, và các bước giống hệt cho $\mathbb{E}[X(X-1)] = n(n-1) p^2$. (Với $n = 1$, cả hai vế đều bằng 0.) Vậy, theo @prop:variance-formula,
 $$ \operatorname{Var}(X) = \mathbb{E}[X(X - 1)] + \mathbb{E}[X] - \mathbb{E}[X]^2 = n(n-1)p^2 + np - n^2 p^2 = np(1 - p) . $$
+:::
+
+::: lean thm:binomial-mean-variance
 :::
 
 Độ lệch chuẩn $\sqrt{np(1-p)}$ tăng như $\sqrt{n}$, trong khi kỳ vọng tăng như $n$. Vậy tỉ lệ thành công $X/n$ có kỳ vọng $p$ và độ lệch chuẩn $\sqrt{p(1-p)/n}$, tiến tới 0. Đây là dấu hiệu đầu tiên của luật số lớn ở Chương 10.

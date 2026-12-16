@@ -1,7 +1,7 @@
 ---
 title: Phân phối hình học và phân phối nhị thức âm
 source: content/P1-probability/05-discrete-distributions/02-dl-geometric.md
-source_hash: "3b5a6583"
+source_hash: "6319430c"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $$ \mathbb{E}[T] = \sum_{n \ge 1} \mathbb{P}(T \ge n) = \sum_{n \ge 1} q^{n-1} =
 Với phương sai, lấy đạo hàm hai lần chuỗi lũy thừa $\sum_{n \ge 0} x^n = (1 - x)^{-1}$ trên $(-1, 1)$, từng số hạng một (@thm:power-series-differentiable): $\sum_{n \ge 2} n(n-1) x^{n-2} = 2 (1 - x)^{-3}$. Với $x = q$, ta được
 $$ \mathbb{E}[T(T-1)] = \sum_{n \ge 2} n(n-1) q^{n-1} p = pq \cdot \frac{2}{p^3} = \frac{2q}{p^2} . $$
 Vậy $\operatorname{Var}(T) = \mathbb{E}[T(T-1)] + \mathbb{E}[T] - \mathbb{E}[T]^2 = \frac{2q}{p^2} + \frac{p}{p^2} - \frac{1}{p^2} = \frac{q}{p^2}$, vì $2q + p - 1 = q$. Với $p = 1$, hai vế của khẳng định lần lượt là 1 và 0.
+:::
+
+::: lean prop:dl-geometric-mean-variance
 :::
 
 Một con xúc xắc cân đối cần trung bình 6 lần gieo để ra mặt sáu đầu tiên, và độ lệch chuẩn của thời gian chờ là $\sqrt{30} \approx 5.5$ lần gieo. Độ phân tán khá lớn: theo @eq:dl-geometric-tail, khả năng 12 lần gieo không ra mặt sáu nào là $(\frac56)^{12} \approx 0.11$.
