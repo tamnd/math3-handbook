@@ -1,0 +1,9 @@
+title: Đặt một câu hỏi mà dữ liệu có thể trả lời
+budget: 24
+concepts: [statistical-question, categorical-data, numerical-data, frequency, frequency-table, survey]
+figures: [s13-ask-opening, s13-ask-vary, s13-ask-kinds, s13-ask-tally, s13-ask-two-classes, s13-ask-steps]
+sources: [freedman2007, rusczyk2011, kodaira1992, oconnor2003ng]
+source: content/S13-data-and-chance/01-asking-questions/chapter.yaml
+source_hash: "8a0dcedb"
+translator: agent
+reviewed_by: ""
