@@ -28,13 +28,13 @@ Học xong cuốn sách, bạn có thể:
 - giải phương trình Diophantus bằng phân tích thành nhân tử, bằng đồng dư và bằng phương pháp xuống thang vô hạn;
 - chứng minh các chặn Chebyshev cho số các số nguyên tố không vượt quá $x$, và định đề Bertrand;
 - kiểm tra tính nguyên tố của một số nguyên có hàng trăm chữ số, phân tích các số nhỏ ra thừa số, và giải thích vì sao RSA hoạt động và điều gì có thể phá được nó;
-- dùng cấp, bổ đề nâng lũy thừa, bước nhảy Vieta và định lý Zsigmondy cho các bài toán olympic.
+- dùng cấp, bổ đề nâng lũy thừa, bước nhảy Vi-ét và định lý Zsigmondy cho các bài toán olympic.
 
 ## Cuốn sách này dành cho ai
 
 Cuốn sách dành cho sinh viên năm thứ hai đại học đã học xong F1 Chứng minh. Sách cũng dành cho các học sinh trung học giỏi chuẩn bị cho các kỳ thi olympic toán, và cho người lớn muốn học phần lý thuyết số mà mật mã học và phần còn lại của toán học dùng đến. Đây là cuốn sách đầu tiên của kệ sách lý thuyết số. T2 Lý thuyết số đại số, T3 Lý thuyết số giải tích và T4 Đường cong elliptic bắt đầu từ nó.
 
-Bạn cần F1, nhất là Chương 8 và 9: tính chia hết, thuật toán Euclid và đẳng thức Bézout, số nguyên tố và tính duy nhất của phân tích ra thừa số nguyên tố, đồng dư, các định lý Fermat và Euler, định lý phần dư Trung Hoa và RSA. Từ F1 bạn cũng cần các chứng minh bằng phản chứng của Chương 3, các quan hệ tương đương của Chương 6, quy nạp và hệ số nhị thức từ Chương 7, và nguyên lý chuồng bồ câu của Chương 10. Từ chương trình phổ thông bạn cần phương trình bậc hai và hệ thức Vieta (S15), và các căn của đơn vị trong mặt phẳng phức (S23, Chương 10). Nhiều người đọc cũng đã đọc D1 Toán rời rạc, N1 Giải tích và A3 Nhóm. Cuốn sách này không cần đến chúng, nhưng có nói chỗ nào chúng gặp nhau. Hãy làm bài kiểm tra @sec:t1-are-you-ready trước. Bài này mất khoảng 40 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
+Bạn cần F1, nhất là Chương 8 và 9: tính chia hết, thuật toán Euclid và đẳng thức Bézout, số nguyên tố và tính duy nhất của phân tích ra thừa số nguyên tố, đồng dư, các định lý Fermat và Euler, định lý phần dư Trung Hoa và RSA. Từ F1 bạn cũng cần các chứng minh bằng phản chứng của Chương 3, các quan hệ tương đương của Chương 6, quy nạp và hệ số nhị thức từ Chương 7, và nguyên lý chuồng bồ câu của Chương 10. Từ chương trình phổ thông bạn cần phương trình bậc hai và hệ thức Vi-ét (S15), và các căn của đơn vị trong mặt phẳng phức (S23, Chương 10). Nhiều người đọc cũng đã đọc D1 Toán rời rạc, N1 Giải tích và A3 Nhóm. Cuốn sách này không cần đến chúng, nhưng có nói chỗ nào chúng gặp nhau. Hãy làm bài kiểm tra @sec:t1-are-you-ready trước. Bài này mất khoảng 40 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
 ## Một chương diễn ra thế nào
 

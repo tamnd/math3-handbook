@@ -125,5 +125,5 @@ $x^3 + y^3 = (x + y)(x^2 - xy + y^2) = 33 - z^3$, so $d = x + y$ divides $33 - z
 :::
 
 ::: solution exr:oly-compute-primitive
-There is exactly one for 34 values of $n \leq 60$: $n = 2, 3, 4, 5, 7, 8, 9, 10, 12$ to $22$ except $11$, and $24, 26, 27, 30, 31, 32, 33, 34, 38, 40, 42, 46, 49, 54, 56$. There is none for $n = 6$. For odd $n$, $2 \equiv (2^{(n+1)/2})^2$ is a square modulo $p$, so the order $n$ divides $(p - 1)/2$, and $p \equiv 1 \pmod{2n}$. For example $2^{49} - 1$ has the single primitive prime $4432676798593 = 1 + 98 \cdot 45231395904$.
+There is exactly one for 34 values of $n \leq 60$: $n = 2, 3, 4, 5, 7, 8, 9, 10, 12$ to $22$, and $24, 26, 27, 30, 31, 32, 33, 34, 38, 40, 42, 46, 49, 54, 56$. There is none for $n = 6$. For odd $n$, $2 \equiv (2^{(n+1)/2})^2$ is a square modulo $p$, so the order $n$ divides $(p - 1)/2$, and $p \equiv 1 \pmod{2n}$. For example $2^{49} - 1$ has the single primitive prime $4432676798593 = 1 + 98 \cdot 45231395904$.
 :::

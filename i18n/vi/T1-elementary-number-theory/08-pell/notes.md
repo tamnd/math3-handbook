@@ -14,7 +14,7 @@ Lessing công bố bài toán đàn gia súc năm 1773. Amthor đưa nó về $D
 
 ## Đi tiếp từ đây
 
-Chương 9 giải các phương trình Diophantus bậc 2 khác và dùng phương trình Pell cho một số trong chúng. Chương 12 gặp phương trình Pell trong các bài toán olympic, thường sau một bước nhảy Vieta. Trong T2, nghiệm cơ bản trở thành một đơn vị của vành các số nguyên của trường bậc hai thực $\mathbb{Q}(\sqrt d)$, và các lớp của @prop:pell-general-classes trở thành các lớp iđêan. Bài tổng quan của Lenstra giải thích vì sao độ lớn của nghiệm cơ bản, đo bằng $\log \varepsilon$, chi phối chi phí của mọi phương pháp viết nghiệm ra bằng các chữ số [@lenstra2002].
+Chương 9 giải các phương trình Diophantus bậc 2 khác và dùng phương trình Pell cho một số trong chúng. Chương 12 gặp phương trình Pell trong các bài toán olympic, thường sau một bước nhảy Vi-ét. Trong T2, nghiệm cơ bản trở thành một đơn vị của vành các số nguyên của trường bậc hai thực $\mathbb{Q}(\sqrt d)$, và các lớp của @prop:pell-general-classes trở thành các lớp iđêan. Bài tổng quan của Lenstra giải thích vì sao độ lớn của nghiệm cơ bản, đo bằng $\log \varepsilon$, chi phối chi phí của mọi phương pháp viết nghiệm ra bằng các chữ số [@lenstra2002].
 
 ## Sách khác
 

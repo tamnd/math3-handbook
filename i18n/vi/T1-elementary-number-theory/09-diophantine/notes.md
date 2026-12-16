@@ -14,7 +14,7 @@ V. A. Lebesgue giải $x^m = y^2 + 1$ năm 1850 [@lebesgue1850]. Catalan phát b
 
 ## Đi tiếp từ đây
 
-Chương 12 dùng phân tích nhân tử, đồng dư và phương pháp xuống thang cho các bài toán olympic, trong đó bước nhảy Vieta là một dạng của phương pháp xuống thang. Trong T2, các vành $\mathbb{Z}[i]$, $\mathbb{Z}[\sqrt{-2}]$ và $\mathbb{Z}[\zeta]$ trở thành vành các số nguyên của các trường số, và các số lý tưởng của Kummer trở thành các iđêan. Nguyên lý Hasse của @sec:dio-conics xuất hiện lại cùng với các số $p$-adic. Trong T4, các phương trình $y^2 = x^3 + k$ và phương trình $y^2 = x^3 - n^2 x$ của các số đồng dư trở thành các đường cong elliptic, mà các điểm hữu tỉ của chúng tạo thành một nhóm.
+Chương 12 dùng phân tích nhân tử, đồng dư và phương pháp xuống thang cho các bài toán olympic, trong đó bước nhảy Vi-ét là một dạng của phương pháp xuống thang. Trong T2, các vành $\mathbb{Z}[i]$, $\mathbb{Z}[\sqrt{-2}]$ và $\mathbb{Z}[\zeta]$ trở thành vành các số nguyên của các trường số, và các số lý tưởng của Kummer trở thành các iđêan. Nguyên lý Hasse của @sec:dio-conics xuất hiện lại cùng với các số $p$-adic. Trong T4, các phương trình $y^2 = x^3 + k$ và phương trình $y^2 = x^3 - n^2 x$ của các số đồng dư trở thành các đường cong elliptic, mà các điểm hữu tỉ của chúng tạo thành một nhóm.
 
 ## Sách khác
 
