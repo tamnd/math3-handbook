@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="168.9pt" height="162.07pt" viewBox="0 0 168.9 162.07">
+<!-- figure n5-harm-conjugate from figs/N5/n5-harm-conjugate.py, function conjugate; fig:harm-conjugate -->
+<metadata id="m3-figure">{"name": "n5-harm-conjugate", "source": "figs/N5/n5-harm-conjugate.py", "function": "conjugate", "labels": ["fig:harm-conjugate"], "sha256": "8e878b53de0b6179b3e58d3ea4e020c429b4ec41630983433723dcdfed73f851", "alt": "Four circles about the origin of radii 0.5, 1, 1.5 and 2, and twelve rays from the origin at angles of 30 degrees. The ray along the negative real axis is dashed. Circles and rays cross at right angles."}</metadata>
+<defs>
+<g>
+<g id="glyph-0-0">
+<path d="M 0.42 -3.25 C 0.42 -3.09 0.56 -2.97 0.7 -2.97 C 0.81 -2.97 1.03 -3.09 1.03 -3.25 C 1.03 -3.31 1.02 -3.34 1 -3.41 C 0.98 -3.45 0.94 -3.52 0.94 -3.56 C 0.94 -3.73 1.12 -3.98 1.62 -3.98 C 1.88 -3.98 2.23 -3.81 2.23 -3.16 C 2.23 -2.7 2.08 -2.34 1.67 -1.92 L 1.16 -1.42 C 0.47 -0.73 0.36 -0.39 0.36 0.02 C 0.36 0.02 0.72 0 0.94 0 L 2.16 0 C 2.38 0 2.69 0.02 2.69 0.02 C 2.78 -0.36 2.84 -0.88 2.86 -1.08 C 2.81 -1.11 2.72 -1.12 2.66 -1.11 C 2.55 -0.62 2.42 -0.45 2.17 -0.45 L 0.94 -0.45 C 0.94 -0.78 1.42 -1.25 1.45 -1.3 L 2.16 -1.97 C 2.55 -2.34 2.84 -2.66 2.84 -3.17 C 2.84 -3.92 2.23 -4.23 1.67 -4.23 C 0.91 -4.23 0.42 -3.66 0.42 -3.25 Z M 0.42 -3.25 "/>
+</g>
+<g id="glyph-0-1">
+<path d="M 2 -0.84 L 2 -3.25 C 2 -3.67 2 -4.09 2.02 -4.19 C 2.02 -4.22 2 -4.22 1.98 -4.22 C 1.59 -3.98 1.23 -3.81 0.62 -3.53 C 0.62 -3.45 0.66 -3.38 0.72 -3.34 C 1.05 -3.47 1.19 -3.52 1.33 -3.52 C 1.44 -3.52 1.47 -3.34 1.47 -3.11 L 1.47 -0.84 C 1.47 -0.27 1.28 -0.23 0.8 -0.22 C 0.75 -0.17 0.75 -0.03 0.8 0.02 C 1.12 0 1.38 0 1.75 0 C 2.09 0 2.25 0 2.61 0.02 C 2.64 -0.03 2.64 -0.17 2.61 -0.22 C 2.11 -0.23 2 -0.27 2 -0.84 Z M 2 -0.84 "/>
+</g>
+</g>
+</defs>
+<path fill="none" stroke-width="0.697" stroke="#1d4ed8" stroke-miterlimit="10" d="M 110.67 -78.46 C 110.67 -69.04 103.02 -61.4 93.6 -61.4 C 84.17 -61.4 76.54 -69.04 76.54 -78.46 C 76.54 -87.89 84.17 -95.53 93.6 -95.53 C 103.02 -95.53 110.67 -87.89 110.67 -78.46 Z M 110.67 -78.46 " transform="matrix(0.994, 0, 0, -0.994, -8.663, 2.542)"/>
+<path fill="none" stroke-width="0.697" stroke="#1d4ed8" stroke-miterlimit="10" d="M 127.73 -78.46 C 127.73 -59.62 112.45 -44.34 93.6 -44.34 C 74.75 -44.34 59.47 -59.62 59.47 -78.46 C 59.47 -97.31 74.75 -112.59 93.6 -112.59 C 112.45 -112.59 127.73 -97.31 127.73 -78.46 Z M 127.73 -78.46 " transform="matrix(0.994, 0, 0, -0.994, -8.663, 2.542)"/>
+<path fill="none" stroke-width="0.697" stroke="#1d4ed8" stroke-miterlimit="10" d="M 144.79 -78.46 C 144.79 -50.19 121.87 -27.27 93.6 -27.27 C 65.33 -27.27 42.41 -50.19 42.41 -78.46 C 42.41 -106.74 65.33 -129.66 93.6 -129.66 C 121.87 -129.66 144.79 -106.74 144.79 -78.46 Z M 144.79 -78.46 " transform="matrix(0.994, 0, 0, -0.994, -8.663, 2.542)"/>
+<path fill="none" stroke-width="0.697" stroke="#1d4ed8" stroke-miterlimit="10" d="M 161.83 -78.46 C 161.83 -40.78 131.28 -10.23 93.6 -10.23 C 55.92 -10.23 25.37 -40.78 25.37 -78.46 C 25.37 -116.15 55.92 -146.69 93.6 -146.69 C 131.28 -146.69 161.83 -116.15 161.83 -78.46 Z M 161.83 -78.46 " transform="matrix(0.994, 0, 0, -0.994, -8.663, 2.542)"/>
+<path fill="none" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 93.6 -78.46 L 168.66 -78.46 " transform="matrix(0.994, 0, 0, -0.994, -8.663, 2.542)"/>
+<path fill="none" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 93.6 -78.46 L 158.6 -40.93 " transform="matrix(0.994, 0, 0, -0.994, -8.663, 2.542)"/>
+<path fill="none" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 93.6 -78.46 L 131.13 -13.46 " transform="matrix(0.994, 0, 0, -0.994, -8.663, 2.542)"/>
+<path fill="none" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 93.6 -78.46 L 93.6 -3.4 " transform="matrix(0.994, 0, 0, -0.994, -8.663, 2.542)"/>
+<path fill="none" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 93.6 -78.46 L 56.07 -13.46 " transform="matrix(0.994, 0, 0, -0.994, -8.663, 2.542)"/>
+<path fill="none" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 93.6 -78.46 L 28.6 -40.93 " transform="matrix(0.994, 0, 0, -0.994, -8.663, 2.542)"/>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 93.6 -78.46 L 18.54 -78.46 " transform="matrix(0.994, 0, 0, -0.994, -8.663, 2.542)"/>
+<path fill="none" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 93.6 -78.46 L 28.6 -116.02 " transform="matrix(0.994, 0, 0, -0.994, -8.663, 2.542)"/>
+<path fill="none" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 93.6 -78.46 L 56.07 -143.49 " transform="matrix(0.994, 0, 0, -0.994, -8.663, 2.542)"/>
+<path fill="none" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 93.6 -78.46 L 93.6 -153.55 " transform="matrix(0.994, 0, 0, -0.994, -8.663, 2.542)"/>
+<path fill="none" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 93.6 -78.46 L 131.13 -143.49 " transform="matrix(0.994, 0, 0, -0.994, -8.663, 2.542)"/>
+<path fill="none" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 93.6 -78.46 L 158.6 -116.02 " transform="matrix(0.994, 0, 0, -0.994, -8.663, 2.542)"/>
+<path fill="#1f2328" d="M 85.69 80.56 C 85.69 79.85 85.11 79.27 84.4 79.27 C 83.69 79.27 83.12 79.85 83.12 80.56 C 83.12 81.27 83.69 81.85 84.4 81.85 C 85.11 81.85 85.69 81.27 85.69 80.56 Z M 85.69 80.56 "/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-0" x="155.48" y="88.022"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-1" x="121.544" y="88.008"/>
+</g>
+</svg>
