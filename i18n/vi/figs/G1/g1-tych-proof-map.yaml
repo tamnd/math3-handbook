@@ -1,0 +1,8 @@
+# The labels of figs/G1/g1-tych-proof-map.py in Vietnamese.
+'$\mathcal{U} \text{ on } X$': '$\mathcal{U} \text{ trên } X$'
+'$p_i(\mathcal{U}) \text{ ultrafilters}$': '$p_i(\mathcal{U}) \text{ là siêu lọc}$'
+'$p_i(\mathcal{U}) \text{ converge}$': '$p_i(\mathcal{U}) \text{ hội tụ}$'
+'$\text{choose a limit } x_i$': '$\text{chọn một giới hạn } x_i$'
+'choice of the limits': 'chọn các giới hạn'
+'$X \text{ compact}$': '$X \text{ compact}$'
+'ultrafilter lemma': 'bổ đề siêu lọc'
