@@ -1,0 +1,9 @@
+title: "Thuật toán đồ thị: thành phần liên thông mạnh, thứ tự tô pô và đường đi ngắn nhất"
+budget: 34
+concepts: [dfs-arc-classes, topological-sort, kosaraju-sharir-algorithm, shortest-path-weight, negative-cycle, edge-relaxation, bellman-ford-algorithm, floyd-warshall-algorithm, graph-transitive-closure, johnson-reweighting, difference-constraints]
+figures: [d12-gra-opening, d12-gra-dfs-intervals, d12-gra-arc-classes, d12-gra-kahn, d12-gra-strong-components, d12-gra-bellman-ford, d12-gra-floyd-warshall, d12-gra-difference-constraints]
+sources: [tarjan1972, sharir1981, kahn1962, moore1959, bellman1958, dijkstra1959, floyd1962, warshall1962, johnson1977, aspvall1979, karp1990, fredman1987, schrijver2005, knuth1968, cormen2022]
+source: content/D12-algorithms/06-graph-algorithms/chapter.yaml
+source_hash: "aff7ba39"
+translator: agent
+reviewed_by: ""

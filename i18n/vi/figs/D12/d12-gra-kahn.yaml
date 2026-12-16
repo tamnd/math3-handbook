@@ -1,0 +1,5 @@
+# The labels of figs/D12/d12-gra-kahn.py in Vietnamese.
+'$\text{output: }\text{none}$': '$\text{đầu ra: }\text{rỗng}$'
+'$\text{output: }a$': '$\text{đầu ra: }a$'
+'$\text{output: }a, b, d$': '$\text{đầu ra: }a, b, d$'
+'$\text{output: }a, b, d, c, e$': '$\text{đầu ra: }a, b, d, c, e$'
