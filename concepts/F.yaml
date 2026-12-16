@@ -3113,3 +3113,53 @@
   home: F3/09-filters-clubs/06-club-fodor
   prerequisites: [regressive-function, stationary-set]
   mathlib: exists_isStationary_preimage_singleton
+- id: cumulative-hierarchy
+  term:
+    en: cumulative hierarchy
+    vi: phân cấp tích lũy
+  forms:
+    en: [von Neumann hierarchy, stage of the cumulative hierarchy, stages]
+  home: F3/10-cumulative-hierarchy/01-cum-stages
+  prerequisites: [power-set, transfinite-recursion, limit-ordinal]
+  mathlib: ZFSet.vonNeumann
+- id: transitive-closure
+  term:
+    en: transitive closure
+    vi: bao đóng bắc cầu
+  home: F3/10-cumulative-hierarchy/02-cum-rank
+  prerequisites: [transitive-set, von-neumann-natural]
+- id: set-rank
+  term:
+    en: rank
+    vi: hạng
+  forms:
+    en: [rank of a set, ranks]
+  home: F3/10-cumulative-hierarchy/02-cum-rank
+  prerequisites: [cumulative-hierarchy, axiom-of-foundation, ordinal]
+  mathlib: ZFSet.rank
+- id: epsilon-induction
+  term:
+    en: ∈-induction
+    vi: quy nạp theo ∈
+  forms:
+    en: [epsilon-induction, ∈-recursion]
+  home: F3/10-cumulative-hierarchy/03-cum-epsilon-induction
+  prerequisites: [axiom-of-foundation, well-founded-relation, transfinite-recursion]
+  mathlib: ZFSet.inductionOn
+- id: inaccessible-cardinal
+  term:
+    en: inaccessible cardinal
+    vi: bản số không đạt tới được
+  forms:
+    en: [inaccessible cardinals, strongly inaccessible cardinal, inaccessible]
+  home: F3/10-cumulative-hierarchy/05-cum-inaccessible
+  prerequisites: [regular-cardinal, strong-limit-cardinal]
+  mathlib: Cardinal.IsInaccessible
+- id: zf-reflection-principle
+  term:
+    en: reflection principle
+    vi: nguyên lý phản chiếu
+  forms:
+    en: [Lévy reflection principle]
+  home: F3/10-cumulative-hierarchy/06-cum-reflection
+  prerequisites: [cumulative-hierarchy, zfc]
