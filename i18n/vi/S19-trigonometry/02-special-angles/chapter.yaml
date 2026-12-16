@@ -1,0 +1,9 @@
+title: "Góc đặc biệt và giá trị chính xác"
+budget: 24
+concepts: [special-angle, exact-value, golden-triangle]
+figures: [s19-spa-opening, s19-spa-special, s19-spa-quarter, s19-spa-fifteen, s19-spa-golden]
+sources: [gelfand2001, kodaira1996, maor1998, lang1971]
+source: content/S19-trigonometry/02-special-angles/chapter.yaml
+source_hash: "879ce6d1"
+translator: agent
+reviewed_by: ""
