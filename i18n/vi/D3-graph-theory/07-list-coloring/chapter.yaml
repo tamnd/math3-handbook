@@ -1,0 +1,9 @@
+title: "Tô màu theo danh sách và định lý năm-chọn-được của Thomassen"
+budget: 26
+concepts: [list-assignment, list-coloring, k-choosable-graph, choice-number, near-triangulation, graph-orientation, digraph-kernel, kernel-perfect-digraph, list-chromatic-index]
+figures: [d3-lcol-opening, d3-lcol-k33, d3-lcol-theta, d3-lcol-near-triangulation, d3-lcol-thomassen-chord, d3-lcol-thomassen-no-chord, d3-lcol-voigt, d3-lcol-kernel, d3-lcol-galvin]
+sources: [erdos1979, vizing1976, thomassen1994, voigt1993, gutner1996, kratochvil1994, alon1992, galvin1995, gale1962, west2001, diestel2017, bondy2008]
+source: content/D3-graph-theory/07-list-coloring/chapter.yaml
+source_hash: "e55d88d6"
+translator: agent
+reviewed_by: ""
