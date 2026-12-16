@@ -1,0 +1,9 @@
+title: "Ký hiệu tổng sigma"
+budget: 20
+concepts: [sigma-notation, summation-index, telescoping-sum]
+figures: [s20-sig-opening, s20-sig-parts, s20-sig-unfold, s20-sig-count, s20-sig-shift, s20-sig-reverse, s20-sig-add, s20-sig-split, s20-sig-product, s20-sig-linear, s20-sig-telescope, s20-sig-unit]
+sources: [graham1994, gelfand1993, rusczyk2008, abramson2021, euler1755, euler1755bruce, cajori1928, mathlib2026]
+source: content/S20-sequences-and-series/06-sigma-notation/chapter.yaml
+source_hash: "d00e68b6"
+translator: agent
+reviewed_by: ""

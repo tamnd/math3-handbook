@@ -1,0 +1,4 @@
+# The labels of figs/S20/s20-sig-linear.py in Vietnamese.
+'dark: $3(1 + 2 + \dots + 5) = 45$': 'đậm: $3(1 + 2 + \dots + 5) = 45$'
+'light: $5 \cdot 2 = 10$': 'nhạt: $5 \cdot 2 = 10$'
+'all: $10 + 45 = 55$': 'tất cả: $10 + 45 = 55$'
