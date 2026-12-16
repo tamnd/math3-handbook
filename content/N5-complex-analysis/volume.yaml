@@ -1,0 +1,22 @@
+code: N5
+title: Complex Analysis
+slug: complex-analysis
+level: undergraduate
+year: 2
+budget: 450
+prerequisites: [N2, N3]
+lean_lib: N5
+chapters:
+  - 01-holomorphic
+  - 02-power-series
+  - 03-cauchy-theorem
+  - 04-integral-formula
+  - 05-laurent
+  - 06-residues
+  - 07-argument-principle
+  - 08-harmonic
+  - 09-conformal
+  - 10-riemann-mapping
+  - 11-entire
+  - 12-gamma-zeta
+  - 13-elliptic

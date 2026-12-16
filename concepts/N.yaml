@@ -3271,3 +3271,1045 @@
   home: N3/14-stone-weierstrass/07-sw-chebyshev
   prerequisites: [polynomial, cosine]
   mathlib: Polynomial.Chebyshev.T
+# N5 Complex Analysis, Chapter 1
+- id: complex-field
+  term:
+    en: field of complex numbers
+    vi: trường số phức
+  forms:
+    en: [complex number, complex numbers]
+    vi: [số phức]
+  home: N5/01-holomorphic/01-hol-complex-field
+  prerequisites: [field, real-number]
+  first_met: S23/06-square-minus-one/02-complex-numbers
+  mathlib: Complex
+- id: complex-conjugation
+  term:
+    en: complex conjugation
+    vi: phép liên hợp phức
+  forms:
+    en: [conjugate, conjugates, complex conjugate]
+    vi: [số phức liên hợp]
+  home: N5/01-holomorphic/01-hol-complex-field
+  prerequisites: [complex-field]
+  first_met: S23/06-square-minus-one/04-conjugate
+  mathlib: starRingEnd
+- id: complex-modulus
+  term:
+    en: modulus of a complex number
+    vi: môđun của số phức
+  forms:
+    en: [modulus, moduli]
+    vi: [môđun]
+  home: N5/01-holomorphic/01-hol-complex-field
+  prerequisites: [complex-field, absolute-value]
+  first_met: S23/07-complex-plane/02-modulus
+  mathlib: Complex.normSq
+- id: complex-argument
+  term:
+    en: argument of a complex number
+    vi: acgumen của số phức
+  forms:
+    en: [argument, arguments]
+    vi: [acgumen]
+  home: N5/01-holomorphic/02-hol-polar
+  prerequisites: [complex-modulus, cosine, sine, pi]
+  first_met: S23/08-polar-form/01-argument
+- id: principal-value-argument
+  term:
+    en: principal argument
+    vi: acgumen chính
+  forms:
+    en: [principal value of the argument]
+    vi: [giá trị chính của acgumen]
+  home: N5/01-holomorphic/02-hol-polar
+  prerequisites: [complex-argument]
+  mathlib: Complex.arg
+- id: complex-region
+  term:
+    en: region
+    vi: miền
+  forms:
+    en: [regions]
+    vi: [các miền]
+  home: N5/01-holomorphic/03-hol-plane-topology
+  prerequisites: [metric-open-set, connected-set, complex-field]
+- id: extended-complex-plane
+  term:
+    en: extended complex plane
+    vi: mặt phẳng phức mở rộng
+  forms:
+    en: [extended plane]
+    vi: [mặt phẳng mở rộng]
+  home: N5/01-holomorphic/04-hol-riemann-sphere
+  prerequisites: [complex-field]
+  mathlib: OnePoint
+- id: riemann-sphere
+  term:
+    en: Riemann sphere
+    vi: mặt cầu Riemann
+  home: N5/01-holomorphic/04-hol-riemann-sphere
+  prerequisites: [extended-complex-plane]
+- id: stereographic-projection
+  term:
+    en: stereographic projection
+    vi: phép chiếu nổi
+  home: N5/01-holomorphic/04-hol-riemann-sphere
+  prerequisites: [riemann-sphere]
+  mathlib: stereographic'
+- id: chordal-distance
+  term:
+    en: chordal distance
+    vi: khoảng cách dây cung
+  home: N5/01-holomorphic/04-hol-riemann-sphere
+  prerequisites: [stereographic-projection, metric-space]
+- id: complex-differentiable
+  term:
+    en: complex differentiable
+    vi: khả vi phức
+  forms:
+    en: [differentiable in the complex sense]
+  home: N5/01-holomorphic/05-hol-complex-derivative
+  prerequisites: [complex-field, derivative]
+  mathlib: DifferentiableAt
+- id: complex-derivative
+  term:
+    en: complex derivative
+    vi: đạo hàm phức
+  forms:
+    en: [complex derivatives]
+    vi: [các đạo hàm phức]
+  home: N5/01-holomorphic/05-hol-complex-derivative
+  prerequisites: [complex-differentiable]
+  mathlib: HasDerivAt
+- id: cauchy-riemann-equations
+  term:
+    en: Cauchy-Riemann equations
+    vi: phương trình Cauchy-Riemann
+  forms:
+    en: [Cauchy-Riemann equation]
+    vi: [các phương trình Cauchy-Riemann]
+  home: N5/01-holomorphic/06-hol-cauchy-riemann
+  prerequisites: [complex-derivative, partial-derivative, total-derivative]
+- id: wirtinger-derivatives
+  term:
+    en: Wirtinger derivatives
+    vi: đạo hàm Wirtinger
+  forms:
+    en: [Wirtinger derivative]
+  home: N5/01-holomorphic/06-hol-cauchy-riemann
+  prerequisites: [cauchy-riemann-equations]
+- id: holomorphic-function
+  term:
+    en: holomorphic function
+    vi: hàm chỉnh hình
+  forms:
+    en: [holomorphic, holomorphic functions]
+    vi: [chỉnh hình, các hàm chỉnh hình]
+  home: N5/01-holomorphic/07-hol-holomorphic
+  prerequisites: [complex-differentiable, metric-open-set]
+  mathlib: DifferentiableOn
+- id: entire-function
+  term:
+    en: entire function
+    vi: hàm nguyên
+  forms:
+    en: [entire functions, entire]
+    vi: [các hàm nguyên]
+  home: N5/01-holomorphic/07-hol-holomorphic
+  prerequisites: [holomorphic-function]
+  mathlib: Differentiable
+# N5 Complex Analysis, Chapter 2
+- id: disc-of-convergence
+  term:
+    en: disc of convergence
+    vi: đĩa hội tụ
+  forms:
+    en: [discs of convergence]
+    vi: [các đĩa hội tụ]
+  home: N5/02-power-series/02-cps-disc
+  prerequisites: [power-series, radius-of-convergence, complex-modulus]
+  mathlib: FormalMultilinearSeries.radius
+- id: complex-exponential
+  term:
+    en: complex exponential function
+    vi: hàm mũ phức
+  forms:
+    en: [complex exponential]
+    vi: [mũ phức]
+  home: N5/02-power-series/04-cps-exponential
+  prerequisites: [exponential-function, disc-of-convergence]
+  mathlib: Complex.exp
+- id: complex-sine-cosine
+  term:
+    en: complex sine and cosine
+    vi: sin và cosin phức
+  forms:
+    en: [complex sine, complex cosine]
+    vi: [sin phức, cosin phức]
+  home: N5/02-power-series/05-cps-trigonometric
+  prerequisites: [sine, cosine, complex-exponential]
+  mathlib: Complex.sin
+- id: branch-of-logarithm
+  term:
+    en: branch of the logarithm
+    vi: nhánh của lôgarit
+  forms:
+    en: [branches of the logarithm, branch of log, branch]
+    vi: [các nhánh của lôgarit, nhánh]
+  home: N5/02-power-series/06-cps-logarithm
+  prerequisites: [complex-exponential, complex-region, natural-logarithm]
+- id: principal-logarithm
+  term:
+    en: principal logarithm
+    vi: lôgarit chính
+  forms:
+    en: [principal branch of the logarithm]
+    vi: [nhánh chính của lôgarit]
+  home: N5/02-power-series/06-cps-logarithm
+  prerequisites: [branch-of-logarithm, principal-value-argument]
+  mathlib: Complex.log
+- id: complex-power
+  term:
+    en: complex power
+    vi: lũy thừa phức
+  forms:
+    en: [complex powers, principal power]
+    vi: [các lũy thừa phức, lũy thừa chính]
+  home: N5/02-power-series/07-cps-powers
+  prerequisites: [branch-of-logarithm]
+  mathlib: Complex.cpow
+- id: principal-root
+  term:
+    en: principal square root
+    vi: căn bậc hai chính
+  forms:
+    en: [principal root]
+    vi: [căn chính]
+  home: N5/02-power-series/07-cps-powers
+  prerequisites: [complex-power, principal-logarithm]
+- id: complex-analytic
+  term:
+    en: analytic function of a complex variable
+    vi: hàm giải tích biến phức
+  forms:
+    en: [complex analytic, analytic]
+    vi: [giải tích phức, giải tích]
+  home: N5/02-power-series/08-cps-analytic
+  prerequisites: [analytic-function, disc-of-convergence, complex-region]
+  mathlib: AnalyticAt
+# N5 Complex Analysis, Chapter 3
+- id: contour-integral
+  term:
+    en: contour integral
+    vi: tích phân chu tuyến
+  forms:
+    en: [contour integrals, integral along a curve]
+    vi: [các tích phân chu tuyến]
+  home: N5/03-cauchy-theorem/02-cint-contour-integral
+  prerequisites: [piecewise-smooth-curve, line-integral, complex-field]
+  mathlib: curveIntegral
+- id: length-estimate
+  term:
+    en: length estimate
+    vi: ước lượng theo độ dài
+  forms:
+    en: [estimate by length]
+    vi: [ước lượng độ dài]
+  home: N5/03-cauchy-theorem/02-cint-contour-integral
+  prerequisites: [contour-integral, arc-length]
+- id: complex-primitive
+  term:
+    en: primitive of a complex function
+    vi: nguyên hàm của hàm phức
+  forms:
+    en: [primitive, primitives]
+    vi: [nguyên hàm]
+  home: N5/03-cauchy-theorem/03-cint-primitives
+  prerequisites: [contour-integral, antiderivative, complex-derivative]
+- id: goursat-theorem
+  term:
+    en: Goursat's theorem
+    vi: định lý Goursat
+  forms:
+    en: [theorem of Goursat]
+  home: N5/03-cauchy-theorem/04-cint-goursat
+  prerequisites: [contour-integral, holomorphic-function]
+- id: cauchy-theorem
+  term:
+    en: Cauchy's theorem
+    vi: định lý Cauchy
+  forms:
+    en: [Cauchy's integral theorem]
+    vi: [định lý tích phân Cauchy]
+  home: N5/03-cauchy-theorem/05-cint-disc
+  prerequisites: [goursat-theorem, complex-primitive, star-shaped]
+- id: index-of-curve
+  term:
+    en: index of a closed curve
+    vi: chỉ số của đường cong đóng
+  forms:
+    en: [index, indices]
+    vi: [chỉ số]
+  home: N5/03-cauchy-theorem/06-cint-index
+  prerequisites: [contour-integral, winding-number, closed-curve]
+- id: curve-homotopy
+  term:
+    en: homotopy of closed curves
+    vi: đồng luân của các đường cong đóng
+  forms:
+    en: [homotopy, homotopies, homotopic]
+    vi: [đồng luân]
+  home: N5/03-cauchy-theorem/07-cint-homotopy
+  prerequisites: [closed-curve, continuous-map, complex-region]
+  mathlib: ContinuousMap.HomotopyRel
+- id: simply-connected-region
+  term:
+    en: simply connected region
+    vi: miền đơn liên
+  forms:
+    en: [simply connected, simply connected regions]
+    vi: [đơn liên]
+  home: N5/03-cauchy-theorem/07-cint-homotopy
+  prerequisites: [curve-homotopy, complex-region]
+# N5 Complex Analysis, Chapter 4
+- id: cauchy-integral-formula
+  term:
+    en: Cauchy's integral formula
+    vi: công thức tích phân Cauchy
+  forms:
+    en: [integral formula]
+    vi: [công thức tích phân]
+  home: N5/04-integral-formula/01-cif-formula
+  prerequisites: [cauchy-theorem, index-of-curve]
+- id: cauchy-estimates
+  term:
+    en: Cauchy's estimates
+    vi: các ước lượng Cauchy
+  forms:
+    en: [Cauchy estimates, Cauchy's estimate]
+    vi: [ước lượng Cauchy]
+  home: N5/04-integral-formula/03-cif-liouville
+  prerequisites: [cauchy-integral-formula]
+  mathlib: Complex.norm_deriv_le_of_forall_mem_sphere_norm_le
+- id: liouville-theorem
+  term:
+    en: Liouville's theorem
+    vi: định lý Liouville
+  home: N5/04-integral-formula/03-cif-liouville
+  prerequisites: [cauchy-estimates, entire-function]
+  mathlib: Differentiable.apply_eq_apply_of_bounded
+- id: fta-liouville
+  term:
+    en: fundamental theorem of algebra by Liouville's theorem
+    vi: định lý cơ bản của đại số qua định lý Liouville
+  home: N5/04-integral-formula/03-cif-liouville
+  prerequisites: [liouville-theorem, polynomial]
+  first_met: S23/11-every-polynomial/02-fundamental-theorem
+  mathlib: Complex.exists_root
+- id: morera-theorem
+  term:
+    en: Morera's theorem
+    vi: định lý Morera
+  home: N5/04-integral-formula/04-cif-morera
+  prerequisites: [cauchy-integral-formula, complex-primitive]
+- id: locally-uniform-convergence
+  term:
+    en: locally uniform convergence
+    vi: hội tụ đều địa phương
+  forms:
+    en: [converges locally uniformly, locally uniformly]
+    vi: [hội tụ đều trên các tập compact]
+  home: N5/04-integral-formula/04-cif-morera
+  prerequisites: [uniform-convergence-metric, metric-compact-set]
+  mathlib: TendstoLocallyUniformlyOn
+- id: order-of-zero
+  term:
+    en: order of a zero
+    vi: cấp của không điểm
+  forms:
+    en: [multiplicity of a zero, simple zero, zero of order]
+    vi: [không điểm đơn, bội của không điểm]
+  home: N5/04-integral-formula/05-cif-zeros
+  prerequisites: [holomorphic-function, taylor-series]
+  mathlib: analyticOrderAt
+- id: identity-theorem
+  term:
+    en: identity theorem
+    vi: định lý đồng nhất
+  home: N5/04-integral-formula/05-cif-zeros
+  prerequisites: [order-of-zero, connected-set, limit-point]
+  mathlib: AnalyticOnNhd.eqOn_of_preconnected_of_frequently_eq
+- id: maximum-modulus-principle
+  term:
+    en: maximum modulus principle
+    vi: nguyên lý môđun cực đại
+  forms:
+    en: [maximum principle]
+    vi: [nguyên lý cực đại]
+  home: N5/04-integral-formula/06-cif-maximum
+  prerequisites: [cauchy-integral-formula, complex-modulus]
+  mathlib: Complex.eqOn_of_isPreconnected_of_isMaxOn_norm
+# N5 Complex Analysis, Chapter 5
+- id: laurent-series
+  term:
+    en: Laurent series
+    vi: chuỗi Laurent
+  home: N5/05-laurent/01-laur-annulus
+  prerequisites: [annulus, cauchy-integral-formula, series]
+- id: annulus
+  term:
+    en: annulus
+    vi: hình vành khăn
+  forms:
+    en: [annuli]
+    vi: [các hình vành khăn]
+  home: N5/05-laurent/01-laur-annulus
+  prerequisites: [complex-modulus]
+- id: isolated-singularity
+  term:
+    en: isolated singularity
+    vi: điểm bất thường cô lập
+  forms:
+    en: [isolated singularities, singularity, singularities]
+    vi: [các điểm bất thường cô lập]
+  home: N5/05-laurent/03-laur-classification
+  prerequisites: [holomorphic-function, isolated-point]
+- id: removable-singularity
+  term:
+    en: removable singularity
+    vi: điểm bất thường bỏ được
+  forms:
+    en: [removable singularities, removable]
+    vi: [bỏ được]
+  home: N5/05-laurent/03-laur-classification
+  prerequisites: [isolated-singularity]
+  mathlib: Complex.differentiableOn_update_limUnder_of_bddAbove
+- id: pole
+  term:
+    en: pole
+    vi: cực điểm
+  forms:
+    en: [poles]
+    vi: [các cực điểm]
+  home: N5/05-laurent/03-laur-classification
+  prerequisites: [isolated-singularity, laurent-series]
+- id: essential-singularity
+  term:
+    en: essential singularity
+    vi: điểm bất thường cốt yếu
+  forms:
+    en: [essential singularities]
+    vi: [các điểm bất thường cốt yếu]
+  home: N5/05-laurent/03-laur-classification
+  prerequisites: [isolated-singularity, laurent-series]
+- id: principal-part
+  term:
+    en: principal part
+    vi: phần chính
+  forms:
+    en: [principal parts]
+    vi: [các phần chính]
+  home: N5/05-laurent/03-laur-classification
+  prerequisites: [laurent-series]
+- id: order-of-pole
+  term:
+    en: order of a pole
+    vi: cấp của cực điểm
+  forms:
+    en: [simple pole, simple poles, double pole]
+    vi: [cực điểm đơn, cực điểm kép]
+  home: N5/05-laurent/04-laur-poles
+  prerequisites: [pole, order-of-zero]
+- id: meromorphic-function
+  term:
+    en: meromorphic function
+    vi: hàm phân hình
+  forms:
+    en: [meromorphic, meromorphic functions]
+    vi: [phân hình, các hàm phân hình]
+  home: N5/05-laurent/04-laur-poles
+  prerequisites: [pole, complex-region]
+  mathlib: MeromorphicOn
+- id: casorati-weierstrass-theorem
+  term:
+    en: Casorati-Weierstrass theorem
+    vi: định lý Casorati-Weierstrass
+  forms:
+    en: [theorem of Casorati and Weierstrass]
+  home: N5/05-laurent/05-laur-essential
+  prerequisites: [essential-singularity]
+# N5 Complex Analysis, Chapter 6
+- id: residue
+  term:
+    en: residue
+    vi: thặng dư
+  forms:
+    en: [residues]
+    vi: [các thặng dư]
+  home: N5/06-residues/01-res-residues
+  prerequisites: [laurent-series, pole]
+- id: residue-theorem
+  term:
+    en: residue theorem
+    vi: định lý thặng dư
+  home: N5/06-residues/02-res-theorem
+  prerequisites: [residue, index-of-curve, cauchy-theorem]
+- id: cauchy-principal-value
+  term:
+    en: Cauchy principal value
+    vi: giá trị chính Cauchy
+  forms:
+    en: [principal value, principal values]
+    vi: [giá trị chính]
+  home: N5/06-residues/04-res-rational
+  prerequisites: [improper-integral]
+- id: jordan-lemma
+  term:
+    en: Jordan's lemma
+    vi: bổ đề Jordan
+  home: N5/06-residues/05-res-fourier
+  prerequisites: [contour-integral, length-estimate]
+- id: indented-contour
+  term:
+    en: indented contour
+    vi: chu tuyến có vết lõm
+  forms:
+    en: [indented contours]
+  home: N5/06-residues/05-res-fourier
+  prerequisites: [contour-integral, residue]
+- id: keyhole-contour
+  term:
+    en: keyhole contour
+    vi: chu tuyến lỗ khóa
+  forms:
+    en: [keyhole contours]
+  home: N5/06-residues/06-res-branch
+  prerequisites: [contour-integral, branch-of-logarithm]
+# N5 Complex Analysis, Chapter 7
+- id: logarithmic-derivative
+  term:
+    en: logarithmic derivative
+    vi: đạo hàm lôgarit
+  forms:
+    en: [logarithmic derivatives]
+  home: N5/07-argument-principle/01-argp-log-derivative
+  prerequisites: [meromorphic-function, residue]
+  mathlib: logDeriv
+- id: argument-principle
+  term:
+    en: argument principle
+    vi: nguyên lý acgumen
+  home: N5/07-argument-principle/02-argp-principle
+  prerequisites: [logarithmic-derivative, index-of-curve, residue-theorem]
+- id: rouche-theorem
+  term:
+    en: Rouché's theorem
+    vi: định lý Rouché
+  forms:
+    en: [theorem of Rouché]
+  home: N5/07-argument-principle/03-argp-rouche
+  prerequisites: [argument-principle]
+- id: open-mapping-theorem
+  term:
+    en: open mapping theorem for holomorphic functions
+    vi: định lý ánh xạ mở cho hàm chỉnh hình
+  forms:
+    en: [open mapping theorem]
+    vi: [định lý ánh xạ mở]
+  home: N5/07-argument-principle/04-argp-open-mapping
+  prerequisites: [argument-principle, metric-open-set]
+  mathlib: AnalyticOnNhd.is_constant_or_isOpen
+- id: univalent-function
+  term:
+    en: univalent function
+    vi: hàm đơn diệp
+  forms:
+    en: [univalent, univalent functions]
+    vi: [đơn diệp, các hàm đơn diệp]
+  home: N5/07-argument-principle/04-argp-open-mapping
+  prerequisites: [holomorphic-function, open-mapping-theorem]
+- id: hurwitz-theorem
+  term:
+    en: Hurwitz's theorem on zeros
+    vi: định lý Hurwitz về không điểm
+  forms:
+    en: [Hurwitz's theorem]
+    vi: [định lý Hurwitz]
+  home: N5/07-argument-principle/05-argp-hurwitz
+  prerequisites: [argument-principle, locally-uniform-convergence]
+# N5 Complex Analysis, Chapter 8
+- id: harmonic-conjugate
+  term:
+    en: harmonic conjugate
+    vi: liên hợp điều hòa
+  forms:
+    en: [harmonic conjugates]
+    vi: [các liên hợp điều hòa]
+  home: N5/08-harmonic/01-harm-conjugates
+  prerequisites: [harmonic-function, holomorphic-function, cauchy-riemann-equations]
+- id: mean-value-property
+  term:
+    en: mean value property
+    vi: tính chất giá trị trung bình
+  home: N5/08-harmonic/02-harm-mean-value
+  prerequisites: [harmonic-function, cauchy-integral-formula]
+  mathlib: Real.circleAverage
+- id: dirichlet-problem
+  term:
+    en: Dirichlet problem
+    vi: bài toán Dirichlet
+  forms:
+    en: [Dirichlet problems]
+  home: N5/08-harmonic/02-harm-mean-value
+  prerequisites: [harmonic-function, continuous-map]
+- id: poisson-kernel
+  term:
+    en: Poisson kernel
+    vi: nhân Poisson
+  home: N5/08-harmonic/03-harm-poisson
+  prerequisites: [harmonic-function, cosine]
+  mathlib: poissonKernel
+- id: poisson-integral
+  term:
+    en: Poisson integral
+    vi: tích phân Poisson
+  forms:
+    en: [Poisson formula]
+    vi: [công thức Poisson]
+  home: N5/08-harmonic/03-harm-poisson
+  prerequisites: [poisson-kernel, dirichlet-problem]
+- id: harnack-inequality
+  term:
+    en: Harnack's inequality
+    vi: bất đẳng thức Harnack
+  forms:
+    en: [Harnack's principle]
+    vi: [nguyên lý Harnack]
+  home: N5/08-harmonic/05-harm-harnack
+  prerequisites: [poisson-integral]
+- id: schwarz-reflection-principle
+  term:
+    en: Schwarz reflection principle
+    vi: nguyên lý phản xạ Schwarz
+  forms:
+    en: [reflection principle]
+    vi: [nguyên lý phản xạ]
+  home: N5/08-harmonic/06-harm-reflection
+  prerequisites: [harmonic-function, holomorphic-function, mean-value-property]
+- id: complex-potential
+  term:
+    en: complex potential
+    vi: thế phức
+  forms:
+    en: [complex potentials]
+  home: N5/08-harmonic/07-harm-physics
+  prerequisites: [harmonic-conjugate, potential-function]
+# N5 Complex Analysis, Chapter 9
+- id: conformal-map
+  term:
+    en: conformal map
+    vi: ánh xạ bảo giác
+  forms:
+    en: [conformal maps, conformal]
+    vi: [các ánh xạ bảo giác, bảo giác]
+  home: N5/09-conformal/01-conf-conformal
+  prerequisites: [holomorphic-function, angle]
+  mathlib: ConformalAt
+- id: conformally-equivalent
+  term:
+    en: conformally equivalent
+    vi: tương đương bảo giác
+  forms:
+    en: [conformal equivalence]
+  home: N5/09-conformal/01-conf-conformal
+  prerequisites: [conformal-map, complex-region]
+- id: mobius-transformation
+  term:
+    en: Möbius transformation
+    vi: phép biến đổi Möbius
+  forms:
+    en: [Möbius transformations, Möbius map, Möbius maps, linear fractional transformation]
+    vi: [các phép biến đổi Möbius, ánh xạ Möbius]
+  home: N5/09-conformal/02-conf-mobius
+  prerequisites: [riemann-sphere, matrix]
+- id: cross-ratio
+  term:
+    en: cross-ratio
+    vi: tỉ số kép
+  forms:
+    en: [cross-ratios]
+  home: N5/09-conformal/03-conf-cross-ratio
+  prerequisites: [mobius-transformation]
+- id: symmetric-points
+  term:
+    en: symmetric points with respect to a circle
+    vi: các điểm đối xứng qua một đường tròn
+  forms:
+    en: [symmetric points, symmetric with respect to]
+    vi: [điểm đối xứng]
+  home: N5/09-conformal/03-conf-cross-ratio
+  prerequisites: [cross-ratio]
+- id: cayley-transform
+  term:
+    en: Cayley transform
+    vi: phép biến đổi Cayley
+  home: N5/09-conformal/04-conf-disc
+  prerequisites: [mobius-transformation]
+- id: disc-automorphism
+  term:
+    en: automorphism of the disc
+    vi: tự đẳng cấu của đĩa
+  forms:
+    en: [automorphisms of the disc, disc automorphism]
+    vi: [các tự đẳng cấu của đĩa]
+  home: N5/09-conformal/04-conf-disc
+  prerequisites: [mobius-transformation, holomorphic-function]
+- id: schwarz-lemma
+  term:
+    en: Schwarz lemma
+    vi: bổ đề Schwarz
+  forms:
+    en: [Schwarz's lemma]
+  home: N5/09-conformal/05-conf-schwarz
+  prerequisites: [maximum-modulus-principle]
+  mathlib: Complex.norm_le_norm_of_mapsTo_ball
+- id: schwarz-pick-lemma
+  term:
+    en: Schwarz-Pick lemma
+    vi: bổ đề Schwarz-Pick
+  home: N5/09-conformal/05-conf-schwarz
+  prerequisites: [schwarz-lemma, disc-automorphism]
+- id: hyperbolic-distance-disc
+  term:
+    en: hyperbolic distance on the disc
+    vi: khoảng cách hyperbolic trên đĩa
+  forms:
+    en: [hyperbolic distance, hyperbolic metric]
+    vi: [khoảng cách hyperbolic]
+  home: N5/09-conformal/05-conf-schwarz
+  prerequisites: [schwarz-pick-lemma, metric-space]
+- id: joukowski-map
+  term:
+    en: Joukowski map
+    vi: ánh xạ Joukowski
+  forms:
+    en: [Joukowski transformation]
+  home: N5/09-conformal/07-conf-catalogue
+  prerequisites: [conformal-map]
+- id: schwarz-christoffel-formula
+  term:
+    en: Schwarz-Christoffel formula
+    vi: công thức Schwarz-Christoffel
+  forms:
+    en: [Schwarz-Christoffel map, Schwarz-Christoffel maps]
+  home: N5/09-conformal/08-conf-schwarz-christoffel
+  prerequisites: [conformal-map, complex-power]
+# N5 Complex Analysis, Chapter 10
+- id: locally-bounded-family
+  term:
+    en: locally bounded family
+    vi: họ bị chặn địa phương
+  forms:
+    en: [locally bounded]
+    vi: [bị chặn địa phương]
+  home: N5/10-riemann-mapping/02-rmt-montel
+  prerequisites: [holomorphic-function, metric-compact-set]
+- id: normal-family
+  term:
+    en: normal family
+    vi: họ chuẩn tắc
+  forms:
+    en: [normal families, normal]
+    vi: [các họ chuẩn tắc]
+  home: N5/10-riemann-mapping/02-rmt-montel
+  prerequisites: [locally-uniform-convergence]
+- id: montel-theorem
+  term:
+    en: Montel's theorem
+    vi: định lý Montel
+  home: N5/10-riemann-mapping/02-rmt-montel
+  prerequisites: [normal-family, locally-bounded-family, equicontinuous-family, cauchy-estimates]
+- id: riemann-mapping-theorem
+  term:
+    en: Riemann mapping theorem
+    vi: định lý ánh xạ Riemann
+  home: N5/10-riemann-mapping/04-rmt-theorem
+  prerequisites: [simply-connected-region, conformally-equivalent]
+- id: koebe-function
+  term:
+    en: Koebe function
+    vi: hàm Koebe
+  home: N5/10-riemann-mapping/07-rmt-boundary
+  prerequisites: [univalent-function]
+- id: koebe-quarter-theorem
+  term:
+    en: Koebe quarter theorem
+    vi: định lý một phần tư Koebe
+  forms:
+    en: [Koebe one-quarter theorem]
+  home: N5/10-riemann-mapping/07-rmt-boundary
+  prerequisites: [koebe-function]
+# N5 Complex Analysis, Chapter 11
+- id: infinite-product
+  term:
+    en: infinite product
+    vi: tích vô hạn
+  forms:
+    en: [infinite products]
+    vi: [các tích vô hạn]
+  home: N5/11-entire/01-ent-products
+  prerequisites: [absolute-convergence, complex-field]
+  mathlib: HasProd
+- id: weierstrass-elementary-factor
+  term:
+    en: elementary factor
+    vi: nhân tử sơ cấp
+  forms:
+    en: [elementary factors, Weierstrass elementary factor]
+    vi: [các nhân tử sơ cấp]
+  home: N5/11-entire/03-ent-weierstrass
+  prerequisites: [infinite-product, complex-exponential]
+- id: weierstrass-factorization-theorem
+  term:
+    en: Weierstrass factorization theorem
+    vi: định lý phân tích Weierstrass
+  forms:
+    en: [Weierstrass product theorem]
+  home: N5/11-entire/03-ent-weierstrass
+  prerequisites: [weierstrass-elementary-factor, entire-function, order-of-zero]
+- id: mittag-leffler-theorem
+  term:
+    en: Mittag-Leffler theorem
+    vi: định lý Mittag-Leffler
+  forms:
+    en: [theorem of Mittag-Leffler]
+  home: N5/11-entire/04-ent-mittag-leffler
+  prerequisites: [meromorphic-function, principal-part]
+- id: jensen-formula
+  term:
+    en: Jensen's formula
+    vi: công thức Jensen
+  home: N5/11-entire/05-ent-jensen
+  prerequisites: [mean-value-property, order-of-zero]
+  mathlib: MeromorphicOn.circleAverage_log_norm
+- id: order-of-entire-function
+  term:
+    en: order of an entire function
+    vi: cấp của hàm nguyên
+  forms:
+    en: [finite order]
+    vi: [cấp hữu hạn]
+  home: N5/11-entire/06-ent-order
+  prerequisites: [entire-function, complex-modulus]
+- id: exponent-of-convergence
+  term:
+    en: exponent of convergence
+    vi: số mũ hội tụ
+  home: N5/11-entire/06-ent-order
+  prerequisites: [order-of-entire-function, series]
+- id: hadamard-factorization-theorem
+  term:
+    en: Hadamard factorization theorem
+    vi: định lý phân tích Hadamard
+  forms:
+    en: [Hadamard's factorization theorem]
+  home: N5/11-entire/07-ent-hadamard
+  prerequisites: [weierstrass-factorization-theorem, order-of-entire-function, jensen-formula]
+- id: blaschke-product
+  term:
+    en: Blaschke product
+    vi: tích Blaschke
+  forms:
+    en: [Blaschke products, finite Blaschke product]
+    vi: [các tích Blaschke]
+  home: N5/11-entire/08-ent-blaschke
+  prerequisites: [disc-automorphism, infinite-product]
+# N5 Complex Analysis, Chapter 12
+- id: function-element
+  term:
+    en: function element
+    vi: phần tử hàm
+  forms:
+    en: [function elements]
+    vi: [các phần tử hàm]
+  home: N5/12-gamma-zeta/01-gz-continuation
+  prerequisites: [holomorphic-function, complex-region]
+- id: analytic-continuation
+  term:
+    en: analytic continuation
+    vi: thác triển giải tích
+  forms:
+    en: [direct analytic continuation, continuation, continued analytically]
+    vi: [thác triển]
+  home: N5/12-gamma-zeta/01-gz-continuation
+  prerequisites: [function-element, identity-theorem]
+- id: continuation-along-path
+  term:
+    en: analytic continuation along a path
+    vi: thác triển giải tích dọc một đường
+  forms:
+    en: [continuation along a path]
+    vi: [thác triển dọc đường]
+  home: N5/12-gamma-zeta/01-gz-continuation
+  prerequisites: [analytic-continuation, path]
+- id: monodromy-theorem
+  term:
+    en: monodromy theorem
+    vi: định lý đơn đạo
+  home: N5/12-gamma-zeta/02-gz-monodromy
+  prerequisites: [continuation-along-path, curve-homotopy]
+- id: natural-boundary
+  term:
+    en: natural boundary
+    vi: biên tự nhiên
+  forms:
+    en: [natural boundaries]
+  home: N5/12-gamma-zeta/03-gz-natural-boundary
+  prerequisites: [analytic-continuation, disc-of-convergence]
+- id: beta-function
+  term:
+    en: beta function
+    vi: hàm beta
+  home: N5/12-gamma-zeta/05-gz-gamma-product
+  prerequisites: [gamma-function, improper-integral]
+  mathlib: Complex.betaIntegral
+- id: riemann-zeta-function
+  term:
+    en: Riemann zeta function
+    vi: hàm zeta Riemann
+  forms:
+    en: [zeta function]
+    vi: [hàm zeta]
+  home: N5/12-gamma-zeta/06-gz-zeta
+  prerequisites: [series, analytic-continuation]
+  mathlib: riemannZeta
+- id: euler-product
+  term:
+    en: Euler product
+    vi: tích Euler
+  forms:
+    en: [Euler product formula]
+    vi: [công thức tích Euler]
+  home: N5/12-gamma-zeta/06-gz-zeta
+  prerequisites: [riemann-zeta-function, infinite-product, prime-number]
+  mathlib: riemannZeta_eulerProduct_tprod
+- id: theta-function
+  term:
+    en: theta function
+    vi: hàm theta
+  forms:
+    en: [Jacobi theta function, theta functions]
+    vi: [hàm theta Jacobi]
+  home: N5/12-gamma-zeta/07-gz-functional-equation
+  prerequisites: [series, complex-exponential]
+  mathlib: jacobiTheta
+- id: riemann-hypothesis
+  term:
+    en: Riemann hypothesis
+    vi: giả thuyết Riemann
+  home: N5/12-gamma-zeta/08-gz-primes
+  prerequisites: [riemann-zeta-function]
+  mathlib: RiemannHypothesis
+# N5 Complex Analysis, Chapter 13
+- id: period-lattice
+  term:
+    en: lattice of periods
+    vi: dàn chu kỳ
+  forms:
+    en: [lattice, lattices, period lattice]
+    vi: [dàn]
+  home: N5/13-elliptic/01-ell-lattices
+  prerequisites: [complex-field]
+- id: elliptic-function
+  term:
+    en: elliptic function
+    vi: hàm eliptic
+  forms:
+    en: [elliptic functions, doubly periodic function]
+    vi: [các hàm eliptic, hàm tuần hoàn kép]
+  home: N5/13-elliptic/01-ell-lattices
+  prerequisites: [period-lattice, meromorphic-function]
+- id: fundamental-parallelogram
+  term:
+    en: fundamental parallelogram
+    vi: hình bình hành cơ bản
+  forms:
+    en: [fundamental parallelograms, period parallelogram]
+  home: N5/13-elliptic/01-ell-lattices
+  prerequisites: [period-lattice]
+- id: complex-torus
+  term:
+    en: complex torus
+    vi: xuyến phức
+  forms:
+    en: [complex tori]
+    vi: [các xuyến phức]
+  home: N5/13-elliptic/01-ell-lattices
+  prerequisites: [period-lattice, fundamental-parallelogram]
+- id: order-of-elliptic-function
+  term:
+    en: order of an elliptic function
+    vi: cấp của hàm eliptic
+  home: N5/13-elliptic/02-ell-liouville
+  prerequisites: [elliptic-function, pole, residue]
+- id: weierstrass-p-function
+  term:
+    en: Weierstrass elliptic function
+    vi: hàm eliptic Weierstrass
+  forms:
+    en: [Weierstrass ℘-function]
+    vi: [hàm ℘ Weierstrass]
+  home: N5/13-elliptic/03-ell-weierstrass-p
+  prerequisites: [elliptic-function, meromorphic-function]
+  mathlib: PeriodPair.weierstrassP
+- id: eisenstein-series
+  term:
+    en: Eisenstein series
+    vi: chuỗi Eisenstein
+  home: N5/13-elliptic/03-ell-weierstrass-p
+  prerequisites: [period-lattice, series]
+  mathlib: EisensteinSeries.eisensteinSeriesSIF
+- id: elliptic-curve
+  term:
+    en: elliptic curve
+    vi: đường cong eliptic
+  forms:
+    en: [elliptic curves]
+    vi: [các đường cong eliptic]
+  home: N5/13-elliptic/05-ell-curves
+  prerequisites: [weierstrass-p-function, complex-torus]
+  mathlib: WeierstrassCurve
+- id: elliptic-integral
+  term:
+    en: elliptic integral
+    vi: tích phân eliptic
+  forms:
+    en: [elliptic integrals]
+    vi: [các tích phân eliptic]
+  home: N5/13-elliptic/06-ell-integrals
+  prerequisites: [weierstrass-p-function, improper-integral]
+- id: arithmetic-geometric-mean
+  term:
+    en: arithmetic-geometric mean
+    vi: trung bình cộng-nhân
+  forms:
+    en: [arithmetic-geometric means]
+  home: N5/13-elliptic/06-ell-integrals
+  prerequisites: [elliptic-integral, monotone-sequence]
+- id: modular-group
+  term:
+    en: modular group
+    vi: nhóm modula
+  home: N5/13-elliptic/07-ell-modular
+  prerequisites: [group, mobius-transformation]
+  mathlib: Matrix.SpecialLinearGroup
+- id: j-invariant
+  term:
+    en: j-invariant
+    vi: bất biến j
+  forms:
+    en: [modular invariant, Klein's j-invariant]
+    vi: [bất biến modula]
+  home: N5/13-elliptic/07-ell-modular
+  prerequisites: [modular-group, eisenstein-series]
