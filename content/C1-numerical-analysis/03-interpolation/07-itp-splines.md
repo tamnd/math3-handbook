@@ -2,10 +2,10 @@
 title: Cubic splines
 ---
 
-The data of @fig:itp-spline is a step: $0, 0, 0, 1, 1, 1, \frac{1}{2}, \frac{1}{2}$ at $x = 0, 1, \dots, 7$. The polynomial of degree 7 through it rises to $0.95$ between the first two points, where the data is flat. The broken line through the points has no such swings, and its error for smooth $f$ is at most $h^2 \lVert f'' \rVert_\infty/8$ by @eq:itp-error. But it has corners. A cubic spline keeps the low degree on each piece and removes the corners.
+The data of @fig:itp-spline is a step: $0, 0, 0, 1, 1, 1, \frac{1}{2}, \frac{1}{2}$ at $x = 0, 1, \dots, 7$. The polynomial of degree 7 through it rises to $0.96$ between the first two points, where the data is flat. The broken line through the points has no such swings, and its error for smooth $f$ is at most $h^2 \lVert f'' \rVert_\infty/8$ by @eq:itp-error. But it has corners. A cubic spline keeps the low degree on each piece and removes the corners.
 
 ::: figure fig:itp-spline {fig=c1-itp-spline width=0.9}
-Eight data points at $x = 0, \dots, 7$. Black: the interpolating polynomial of degree 7, with swings to $0.95$, $-0.36$ and $-0.28$ where the data is flat. Accent: the natural cubic spline through the same points, which stays between $-0.2$ and $1.2$.
+Eight data points at $x = 0, \dots, 7$. Black: the interpolating polynomial of degree 7, with swings to $0.96$, $-0.36$ and $-0.29$ where the data is flat. Accent: the natural cubic spline through the same points, which stays between $-0.2$ and $1.2$.
 :::
 
 ## Definition

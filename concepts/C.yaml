@@ -162,6 +162,7 @@
 - id: vandermonde-matrix
   term:
     en: Vandermonde matrix
+    vi: ma trận Vandermonde
   forms:
     en: [Vandermonde matrices]
   home: C1/03-interpolation/01-itp-problem
@@ -169,18 +170,22 @@
 - id: node-polynomial
   term:
     en: node polynomial
+    vi: đa thức nút
   home: C1/03-interpolation/02-itp-barycentric
   prerequisites: [interpolating-polynomial]
 - id: barycentric-formula
   term:
     en: barycentric formula
+    vi: công thức trọng tâm
   forms:
     en: [barycentric interpolation formula, barycentric weights]
+    vi: [công thức nội suy trọng tâm, trọng số trọng tâm]
   home: C1/03-interpolation/02-itp-barycentric
   prerequisites: [node-polynomial, lagrange-basis]
 - id: divided-difference
   term:
     en: divided difference
+    vi: tỉ sai phân
   forms:
     en: [divided differences]
   home: C1/03-interpolation/03-itp-newton
@@ -188,6 +193,7 @@
 - id: newton-form
   term:
     en: Newton form
+    vi: dạng Newton
   forms:
     en: [Newton form of the interpolating polynomial]
   home: C1/03-interpolation/03-itp-newton
@@ -195,41 +201,52 @@
 - id: lebesgue-constant
   term:
     en: Lebesgue constant
+    vi: hằng số Lebesgue
   forms:
     en: [Lebesgue constants, Lebesgue function]
+    vi: [hàm Lebesgue]
   home: C1/03-interpolation/05-itp-runge
   prerequisites: [lagrange-basis, uniform-norm]
 - id: runge-phenomenon
   term:
     en: Runge phenomenon
+    vi: hiện tượng Runge
   home: C1/03-interpolation/05-itp-runge
   prerequisites: [interpolating-polynomial]
 - id: chebyshev-points
   term:
     en: Chebyshev points
+    vi: điểm Chebyshev
   forms:
     en: [Chebyshev nodes]
+    vi: [nút Chebyshev]
   home: C1/03-interpolation/05-itp-runge
   prerequisites: [interpolating-polynomial]
 - id: hermite-interpolation
   term:
     en: Hermite interpolation
+    vi: nội suy Hermite
   forms:
     en: [Hermite interpolant]
+    vi: [đa thức nội suy Hermite]
   home: C1/03-interpolation/06-itp-hermite
   prerequisites: [divided-difference]
 - id: cubic-spline
   term:
     en: cubic spline
+    vi: spline bậc ba
   forms:
     en: [cubic splines, spline, splines]
+    vi: [spline]
   home: C1/03-interpolation/07-itp-splines
   prerequisites: [interpolating-polynomial]
 - id: natural-spline
   term:
     en: natural cubic spline
+    vi: spline bậc ba tự nhiên
   forms:
     en: [natural spline, natural splines]
+    vi: [spline tự nhiên]
   home: C1/03-interpolation/07-itp-splines
   prerequisites: [cubic-spline]
 # Chapter 4 Best approximation and Chebyshev polynomials
