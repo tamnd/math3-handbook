@@ -1,0 +1,11 @@
+key: euler1743
+type: article
+authors: [Leonhard Euler]
+title: "De integratione aequationum differentialium altiorum graduum"
+journal: Miscellanea Berolinensia
+volume: 7
+year: 1743
+pages: 193-242
+url: https://scholarlycommons.pacific.edu/euler-works/62/
+open: true
+note: In Latin. Eneström number E62. Solves linear differential equations of any order with constant coefficients and right side zero.

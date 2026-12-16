@@ -1,0 +1,12 @@
+key: putzer1966
+type: article
+authors: [E. J. Putzer]
+title: Avoiding the Jordan canonical form in the discussion of linear systems with constant coefficients
+journal: American Mathematical Monthly
+volume: 73
+number: 1
+year: 1966
+pages: 2-7
+doi: 10.1080/00029890.1966.11970714
+open: false
+note: Writes e^{tA} as a finite sum of products of A minus its eigenvalues, with scalar coefficients that solve a triangular system of linear equations of first order.

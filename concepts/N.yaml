@@ -4424,3 +4424,109 @@
   home: N4/01-first-order/06-foe-bifurcations
   prerequisites: [bifurcation]
   mathlib: none
+# N4 Ordinary Differential Equations, Chapter 2
+- id: linear-system-constant-coefficients
+  term:
+    en: linear system with constant coefficients
+    vi: hệ tuyến tính hệ số hằng
+  forms:
+    en: [linear systems with constant coefficients]
+  home: N4/02-linear-systems/01-lsys-systems
+  prerequisites: [linear-differential-equation, system-of-equations]
+  mathlib: Matrix.mulVec
+- id: phase-portrait
+  term:
+    en: phase portrait
+    vi: chân dung pha
+  forms:
+    en: [phase portraits]
+  home: N4/02-linear-systems/04-lsys-planar
+  prerequisites: [linear-system-constant-coefficients, equilibrium-point]
+  mathlib: none
+- id: saddle-equilibrium
+  term:
+    en: saddle
+    vi: điểm yên ngựa
+  forms:
+    en: [saddles]
+  home: N4/02-linear-systems/04-lsys-planar
+  prerequisites: [phase-portrait, eigenvalue]
+  mathlib: none
+- id: node-equilibrium
+  term:
+    en: node
+    vi: điểm nút
+  forms:
+    en: [nodes, stable node, unstable node]
+  home: N4/02-linear-systems/04-lsys-planar
+  prerequisites: [phase-portrait, eigenvalue]
+  mathlib: none
+- id: focus-equilibrium
+  term:
+    en: focus
+    vi: điểm tiêu
+  forms:
+    en: [foci, spiral point, spiral points]
+  home: N4/02-linear-systems/04-lsys-planar
+  prerequisites: [phase-portrait, eigenvalue]
+  mathlib: none
+- id: center-equilibrium
+  term:
+    en: center
+    vi: tâm
+  forms:
+    en: [centers]
+  home: N4/02-linear-systems/04-lsys-planar
+  prerequisites: [phase-portrait, eigenvalue]
+  mathlib: none
+- id: trace-determinant-plane
+  term:
+    en: trace-determinant plane
+    vi: mặt phẳng vết-định thức
+  home: N4/02-linear-systems/04-lsys-planar
+  prerequisites: [trace, determinant, phase-portrait]
+  mathlib: none
+- id: variation-of-constants
+  term:
+    en: variation of constants
+    vi: biến thiên hằng số
+  forms:
+    en: [variation of parameters]
+  home: N4/02-linear-systems/05-lsys-forced
+  prerequisites: [linear-system-constant-coefficients, matrix-exponential]
+  mathlib: none
+- id: characteristic-equation-ode
+  term:
+    en: characteristic equation
+    vi: phương trình đặc trưng
+  forms:
+    en: [characteristic equations]
+  home: N4/02-linear-systems/06-lsys-order-n
+  prerequisites: [linear-differential-equation, characteristic-polynomial]
+  mathlib: none
+- id: ode-undetermined-coefficients
+  term:
+    en: undetermined coefficients
+    vi: hệ số bất định
+  home: N4/02-linear-systems/06-lsys-order-n
+  prerequisites: [characteristic-equation-ode, polynomial]
+  mathlib: none
+- id: resonance
+  term:
+    en: resonance
+    vi: cộng hưởng
+  forms:
+    en: [resonances]
+  home: N4/02-linear-systems/06-lsys-order-n
+  prerequisites: [characteristic-equation-ode, amplitude]
+  mathlib: none
+- id: laplace-transform
+  term:
+    en: Laplace transform
+    vi: biến đổi Laplace
+  forms:
+    en: [Laplace transforms]
+    vi: [phép biến đổi Laplace]
+  home: N4/02-linear-systems/07-lsys-laplace
+  prerequisites: [improper-integral, differential-equation]
+  mathlib: none
