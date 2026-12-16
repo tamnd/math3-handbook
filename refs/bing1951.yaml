@@ -1,0 +1,11 @@
+key: bing1951
+type: article
+authors: [R. H. Bing]
+title: "Metrization of topological spaces"
+journal: Canadian Journal of Mathematics
+volume: 3
+year: 1951
+pages: 175-186
+doi: 10.4153/CJM-1951-022-3
+open: true
+note: A regular space is metrizable exactly when it has a sigma-discrete basis. Found at the same time as the theorem of Nagata and Smirnov.

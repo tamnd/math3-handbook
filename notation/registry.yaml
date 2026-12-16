@@ -392,6 +392,8 @@ symbols:
         meaning: the Lagrange function of f and a constraint g = c
       - scope: D3/07-list-coloring
         meaning: a list assignment, which gives each vertex a set of colors
+      - scope: G1/10-metrization
+        meaning: the long line, a copy of [0, 1) for each countable ordinal
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential

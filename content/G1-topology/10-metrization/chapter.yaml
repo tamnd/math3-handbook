@@ -1,0 +1,5 @@
+title: Metrization theorems
+budget: 24
+concepts: [metrizable-space, locally-finite-family, paracompact-space, sigma-locally-finite]
+figures: [g1-metz-opening, g1-metz-necessary, g1-metz-hilbert-cube, g1-metz-weights, g1-metz-locally-finite, g1-metz-refinement, g1-metz-rudin, g1-metz-theorems, g1-metz-long-line]
+sources: [urysohn1925a, tychonoff1926, dieudonne1944, stone1948para, rudin1969, nagata1950, smirnov1951dokl, bing1951, smirnov1951, munkres2000, engelking1989, mathlib2026]

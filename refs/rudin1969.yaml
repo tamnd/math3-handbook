@@ -1,0 +1,11 @@
+key: rudin1969
+type: article
+authors: [Mary Ellen Rudin]
+title: "A new proof that metric spaces are paracompact"
+journal: Proceedings of the American Mathematical Society
+volume: 20
+year: 1969
+pages: 603
+doi: 10.1090/S0002-9939-1969-0236876-3
+open: true
+note: A one-page proof of A. H. Stone's theorem, with a well-ordering of the cover and balls of radius 1/2^n.

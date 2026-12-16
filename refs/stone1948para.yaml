@@ -1,0 +1,11 @@
+key: stone1948para
+type: article
+authors: [Arthur H. Stone]
+title: "Paracompactness and product spaces"
+journal: Bulletin of the American Mathematical Society
+volume: 54
+year: 1948
+pages: 977-982
+doi: 10.1090/S0002-9904-1948-09118-2
+open: true
+note: Proves that each metric space is paracompact, and that a Hausdorff space is paracompact exactly when each open cover has an open star refinement.

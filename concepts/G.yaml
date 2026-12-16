@@ -1283,6 +1283,46 @@
   home: G1/09-tychonoff/05-tych-stone-cech
   prerequisites: [completely-regular-space, top-compact-space, hausdorff-space]
   mathlib: StoneCech
+# G1 Topology, Chapter 10: Metrization theorems.
+- id: metrizable-space
+  term:
+    en: metrizable space
+    vi: không gian khả mêtric
+  forms:
+    en: [metrizable, metrizable spaces]
+    vi: [khả mêtric]
+  home: G1/10-metrization/01-metz-question
+  prerequisites: [metric-space, topological-space]
+  mathlib: TopologicalSpace.MetrizableSpace
+- id: locally-finite-family
+  term:
+    en: locally finite family
+    vi: họ hữu hạn địa phương
+  forms:
+    en: [locally finite, locally finite families]
+    vi: [hữu hạn địa phương]
+  home: G1/10-metrization/04-metz-paracompact
+  prerequisites: [top-neighbourhood]
+  mathlib: LocallyFinite
+- id: paracompact-space
+  term:
+    en: paracompact space
+    vi: không gian paracompact
+  forms:
+    en: [paracompact, paracompact spaces]
+    vi: [paracompact]
+  home: G1/10-metrization/04-metz-paracompact
+  prerequisites: [locally-finite-family, open-cover, top-compact-space]
+  mathlib: ParacompactSpace
+- id: sigma-locally-finite
+  term:
+    en: σ-locally finite
+    vi: σ-hữu hạn địa phương
+  forms:
+    en: [sigma-locally finite, σ-locally finite family, σ-locally finite families]
+    vi: [họ σ-hữu hạn địa phương]
+  home: G1/10-metrization/05-metz-nagata-smirnov
+  prerequisites: [locally-finite-family, topology-basis]
 # G2 Classical Geometry, Chapter 8: The projective plane.
 - id: point-at-infinity
   term:

@@ -1,0 +1,10 @@
+key: smirnov1951dokl
+type: article
+authors: [Yu. M. Smirnov]
+title: "A necessary and sufficient condition for metrizability of a topological space"
+journal: Doklady Akademii Nauk SSSR
+volume: 77
+year: 1951
+pages: 197-200
+open: false
+note: In Russian. A regular space is metrizable exactly when it has a sigma-locally finite basis, found at the same time as Nagata.

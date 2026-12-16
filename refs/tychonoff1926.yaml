@@ -1,0 +1,11 @@
+key: tychonoff1926
+type: article
+authors: [Andrey Tychonoff]
+title: "Über einen Metrisationssatz von P. Urysohn"
+journal: Mathematische Annalen
+volume: 95
+year: 1926
+pages: 139-142
+doi: 10.1007/BF01206602
+open: true
+note: "In German. On a metrization theorem of P. Urysohn. Tychonoff shows that Urysohn's theorem holds for regular second countable spaces, because such spaces are normal."
