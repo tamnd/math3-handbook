@@ -1,0 +1,10 @@
+key: smith1875
+type: article
+authors: [Henry J. Stephen Smith]
+title: On the integration of discontinuous functions
+journal: Proceedings of the London Mathematical Society
+volume: 6
+year: 1875
+pages: 140-153
+doi: 10.1112/plms/s1-6.1.140
+note: Studies Riemann's condition for integrability, and constructs nowhere dense sets that cannot be covered by finitely many intervals of small total length. Such a set is the set of discontinuities of a function that is not integrable.

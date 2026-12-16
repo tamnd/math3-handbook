@@ -1,0 +1,9 @@
+key: volterra1881
+type: article
+authors: [Vito Volterra]
+title: Sui principii del calcolo integrale
+journal: Giornale di Matematiche
+volume: 19
+year: 1881
+pages: 333-372
+note: In Italian. Written while Volterra was a student at Pisa. Constructs a function with a bounded derivative that is not Riemann integrable, on a nowhere dense set of positive outer content.

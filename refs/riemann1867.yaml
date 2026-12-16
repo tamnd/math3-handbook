@@ -1,0 +1,11 @@
+key: riemann1867
+type: article
+authors: [Bernhard Riemann]
+title: Ueber die Darstellbarkeit einer Function durch eine trigonometrische Reihe
+journal: Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen
+volume: 13
+year: 1867
+pages: 87-132
+url: https://www.emis.de/classics/Riemann/
+open: true
+note: In German. Riemann's Habilitationsschrift of 1854, published after his death by Dedekind. Section 4 defines the integral by sums over partitions and gives a condition for its existence in terms of the oscillation of the function on the pieces.

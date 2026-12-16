@@ -3123,3 +3123,83 @@
   home: N3/12-bounded-variation/04-bv-stieltjes
   prerequisites: [riemann-stieltjes-sum]
   mathlib: none
+- id: measure-zero
+  term:
+    en: measure zero
+    vi: độ đo không
+  forms:
+    en: [set of measure zero, sets of measure zero, null set, null sets]
+    vi: [tập có độ đo không, tập không đáng kể]
+  home: N3/13-lebesgue/01-leb-measure-zero
+  prerequisites: [countable-set, interval]
+  mathlib: Set.Countable.measure_zero
+- id: oscillation
+  term:
+    en: oscillation
+    vi: dao độ
+  forms:
+    en: [oscillations, oscillation of a function]
+    vi: [dao độ của hàm số]
+  home: N3/13-lebesgue/02-leb-oscillation
+  prerequisites: [supremum, continuity]
+  mathlib: none
+- id: almost-everywhere
+  term:
+    en: almost everywhere
+    vi: hầu khắp nơi
+  forms:
+    en: [a.e.]
+    vi: [h.k.n.]
+  home: N3/13-lebesgue/05-leb-almost-everywhere
+  prerequisites: [measure-zero]
+  mathlib: MeasureTheory.ae
+- id: interval-step-function
+  term:
+    en: step function on an interval
+    vi: hàm bậc thang trên một khoảng
+  forms:
+    en: [step functions on an interval]
+    vi: [các hàm bậc thang trên một khoảng]
+  home: N3/13-lebesgue/05-leb-almost-everywhere
+  prerequisites: [interval-partition]
+  mathlib: MeasureTheory.SimpleFunc
+- id: upper-function
+  term:
+    en: upper function
+    vi: hàm trên
+  forms:
+    en: [upper functions]
+    vi: [các hàm trên]
+  home: N3/13-lebesgue/06-leb-riesz-integral
+  prerequisites: [interval-step-function, almost-everywhere]
+  mathlib: none
+- id: lebesgue-integrable
+  term:
+    en: Lebesgue integrable
+    vi: khả tích Lebesgue
+  forms:
+    en: [Lebesgue integrable function, Lebesgue integrable functions]
+    vi: [hàm khả tích Lebesgue]
+  home: N3/13-lebesgue/06-leb-riesz-integral
+  prerequisites: [upper-function]
+  mathlib: MeasureTheory.Integrable
+- id: lebesgue-integral
+  term:
+    en: Lebesgue integral
+    vi: tích phân Lebesgue
+  forms:
+    en: [Lebesgue integrals]
+    vi: [các tích phân Lebesgue]
+  home: N3/13-lebesgue/06-leb-riesz-integral
+  prerequisites: [lebesgue-integrable, upper-function]
+  mathlib: MeasureTheory.integral
+- id: fat-cantor-set
+  term:
+    en: fat Cantor set
+    vi: tập Cantor béo
+  forms:
+    en: [fat Cantor sets, Smith-Volterra-Cantor set]
+    vi: [tập Smith-Volterra-Cantor]
+  home: N3/13-lebesgue/04-leb-consequences
+  prerequisites: [cantor-set, measure-zero]
+  mathlib: none

@@ -1,0 +1,10 @@
+key: riesz1920
+type: article
+authors: [Frigyes Riesz]
+title: "Sur l'intégrale de Lebesgue"
+journal: Acta Mathematica
+volume: 42
+year: 1920
+pages: 191-205
+doi: 10.1007/BF02404407
+note: In French. Builds the Lebesgue integral from step functions and their monotone limits, with sets of measure zero as the only notion of measure.
