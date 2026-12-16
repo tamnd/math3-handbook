@@ -1,0 +1,11 @@
+# The labels of figs/S16/s16-cns-figs.py in Vietnamese.
+'(a)~a segment': '(a)~một đoạn thẳng'
+'(b)~an angle': '(b)~một góc'
+'(a)~the angle': '(a)~góc đã cho'
+'(b)~the copy': '(b)~góc được sao chép'
+'(a)~bisect: easy': '(a)~chia đôi: dễ'
+'(b)~trisect: ?': '(b)~chia ba: ?'
+'(a)~the perpendicular from $P$': '(a)~đường vuông góc kẻ từ $P$'
+'(b)~the parallel through $P$': '(b)~đường song song qua $P$'
+'(a)~equilateral': '(a)~tam giác đều'
+'(b)~three sides': '(b)~ba cạnh'
