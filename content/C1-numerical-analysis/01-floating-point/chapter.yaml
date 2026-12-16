@@ -1,0 +1,5 @@
+title: Floating point arithmetic and rounding error
+budget: 32
+concepts: [ieee-double, unit-in-the-last-place, subnormal-number, unit-roundoff, standard-model-floating-point, compensated-summation, catastrophic-cancellation, relative-condition-number, forward-error, backward-error, horner-method]
+figures: [c1-flp-opening, c1-flp-spacing, c1-flp-rounding, c1-flp-summation, c1-flp-cancellation, c1-flp-quadratic, c1-flp-wilkinson, c1-flp-error-model, c1-flp-recurrence, c1-flp-horner]
+sources: [higham2002, goldberg1991, overton2001, muller2018, kahan1965, wilkinson1959, wilkinson1963, ieee2019, knuth1997, trefethenbau1997]

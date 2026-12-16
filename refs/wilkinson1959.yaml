@@ -1,0 +1,11 @@
+key: wilkinson1959
+type: article
+authors: [James H. Wilkinson]
+title: "The evaluation of the zeros of ill-conditioned polynomials. Part I"
+journal: Numerische Mathematik
+volume: 1
+year: 1959
+pages: 150-166
+doi: 10.1007/BF01386381
+open: false
+note: The polynomial with the zeros 1, ..., 20 and the large move of its zeros under a small change of one coefficient.

@@ -2990,3 +2990,20 @@ symbols:
     meaning: the mean squared error of an estimator T of g(\theta), the mean of (T - g(\theta))^2 under P_\theta
     concept: mean-squared-error
     volume: P2
+  # C1 Numerical Analysis, Chapter 1
+  - latex: 'u'
+    meaning: the unit roundoff of a floating point format, half the machine epsilon; 2^-53 in double precision
+    concept: unit-roundoff
+    volume: C1
+  - latex: '\operatorname{ulp}(.)'
+    meaning: the unit in the last place of x, the gap from |x| to the next larger floating point number
+    concept: unit-in-the-last-place
+    volume: C1
+  - latex: '\gamma_{.}'
+    meaning: the constant gamma_n = nu/(1 - nu) that bounds the product of n rounding factors
+    concept: standard-model-floating-point
+    volume: C1
+  - latex: '\kappa_{.}(.)'
+    meaning: the relative condition number kappa_f(x) of a function f at x
+    concept: relative-condition-number
+    volume: C1

@@ -1,0 +1,10 @@
+key: overton2001
+type: book
+authors: [Michael L. Overton]
+title: Numerical Computing with IEEE Floating Point Arithmetic
+publisher: SIAM
+year: 2001
+isbn: 978-0-89871-482-1
+doi: 10.1137/1.9780898718072
+open: false
+note: A short introduction to the IEEE formats, rounding, exceptions and the condition of a problem.

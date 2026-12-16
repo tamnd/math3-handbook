@@ -1,0 +1,12 @@
+key: kahan1965
+type: article
+authors: [William Kahan]
+title: "Pracniques: further remarks on reducing truncation errors"
+journal: Communications of the ACM
+volume: 8
+number: 1
+year: 1965
+pages: "40"
+doi: 10.1145/363707.363723
+open: false
+note: The one-page note that gives compensated summation.

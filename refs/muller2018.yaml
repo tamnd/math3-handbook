@@ -1,0 +1,11 @@
+key: muller2018
+type: book
+authors: [Jean-Michel Muller, Nicolas Brunie, Florent de Dinechin, Claude-Pierre Jeannerod, Mioara Joldes, Vincent Lefèvre, Guillaume Melquiond, Nathalie Revol, Serge Torres]
+title: Handbook of Floating-Point Arithmetic
+edition: 2
+publisher: Birkhäuser
+year: 2018
+isbn: 978-3-319-76525-9
+doi: 10.1007/978-3-319-76526-6
+open: false
+note: The reference on floating point formats and on error-free transformations such as the exact sum of two numbers.

@@ -1,0 +1,9 @@
+key: ieee2019
+type: book
+authors: [IEEE Computer Society]
+title: "IEEE Standard for Floating-Point Arithmetic (IEEE Std 754-2019)"
+publisher: IEEE
+year: 2019
+doi: 10.1109/IEEESTD.2019.8766229
+open: false
+note: The standard that fixes the formats binary32 and binary64, rounding to nearest with ties to even, and the correctly rounded operations.
