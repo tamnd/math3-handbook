@@ -1,0 +1,9 @@
+title: Phương pháp ký hiệu cho các cấu trúc không gán nhãn
+budget: 30
+concepts: [combinatorial-class, admissible-construction, sequence-construction, composition-of-integer, multiset-construction, powerset-construction, cycle-construction, motzkin-number, schroeder-number, bivariate-generating-function, narayana-number, unlabelled-rooted-tree]
+figures: [d2-smb-opening, d2-smb-sum-product, d2-smb-compositions, d2-smb-multiset, d2-smb-motzkin, d2-smb-schroeder, d2-smb-narayana, d2-smb-parameter, d2-smb-rooted-trees, d2-smb-alkanes]
+sources: [cayley1857, otter1948, motzkin1948, stanley1997, polya1937, flajolet2009, stanley1999, stanley2015]
+source: content/D2-combinatorics/07-symbolic-method/chapter.yaml
+source_hash: "6f4e617b"
+translator: agent
+reviewed_by: ""
