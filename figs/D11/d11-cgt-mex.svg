@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="168.71pt" height="168.74pt" viewBox="0 0 168.71 168.74">
 <!-- figure d11-cgt-mex from figs/D11/d11-cgt-mex.py, function mexfig; fig:cgt-mex -->
-<metadata id="m3-figure">{"name": "d11-cgt-mex", "source": "figs/D11/d11-cgt-mex.py", "function": "mexfig", "labels": ["fig:cgt-mex"], "sha256": "69f5e96d689600c56aff694a9317fd51738ad5207db1cf2539d5573fc89069f3", "alt": "A graph of ten vertices in five levels with arrows pointing down. Each vertex shows a number: from the bottom, 0 and 0; then 1 and 1; then 2, 0 and 2; then 3 and 1; and 2 at the top. The three vertices with 0 are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "d11-cgt-mex", "source": "figs/D11/d11-cgt-mex.py", "function": "mexfig", "labels": ["fig:cgt-mex"], "sha256": "c406b18cadc0d0adb76a95c4b35071930c3381736debffd2edd0fec30dd7b429", "alt": "A graph of ten vertices in five levels with arrows pointing down. Each vertex shows a number: from the bottom, 0 and 0; then 1 and 1; then 2, 0 and 2; then 3 and 1; and 2 at the top. The three vertices with 0 are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

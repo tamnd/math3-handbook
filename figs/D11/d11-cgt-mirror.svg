@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.59pt" height="149.82pt" viewBox="0 0 377.59 149.82">
 <!-- figure d11-cgt-mirror from figs/D11/d11-cgt-mirror.py, function mirror; fig:cgt-mirror -->
-<metadata id="m3-figure">{"name": "d11-cgt-mirror", "source": "figs/D11/d11-cgt-mirror.py", "function": "mirror", "labels": ["fig:cgt-mirror"], "sha256": "c459808f204c8494ca5003a6f972dc6f10f560ffbe6c23fef7f02adadaace24c", "alt": "Left: three rows of ten holes, pegs drawn as discs, with brackets under the pairs of holes. The first row has pegs in holes 1 to 4; the second has pegs in 1, 3, 4, 7 with an arrow from 2 to 7; the third has pegs in 3, 4, 7, 8 with an arrow from 1 to 8. Right: a round table with a coin at the centre and three pairs of coins, each pair placed opposite each other through the centre, joined by dashed lines."}</metadata>
+<metadata id="m3-figure">{"name": "d11-cgt-mirror", "source": "figs/D11/d11-cgt-mirror.py", "function": "mirror", "labels": ["fig:cgt-mirror"], "sha256": "ece1da5b2ecc17e0c2d54e644a62c0f48def4fa9e6c91023f44b09c5f7e63bde", "alt": "Left: three rows of ten holes, pegs drawn as discs, with brackets under the pairs of holes. The first row has pegs in holes 1 to 4; the second has pegs in 1, 3, 4, 7 with an arrow from 2 to 7; the third has pegs in 3, 4, 7, 8 with an arrow from 1 to 8. Right: a round table with a coin at the centre and three pairs of coins, each pair placed opposite each other through the centre, joined by dashed lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

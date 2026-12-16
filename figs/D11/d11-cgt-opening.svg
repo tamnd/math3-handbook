@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.54pt" height="167.12pt" viewBox="0 0 377.54 167.12">
 <!-- figure d11-cgt-opening from figs/D11/d11-cgt-opening.py, function opening; fig:cgt-opening -->
-<metadata id="m3-figure">{"name": "d11-cgt-opening", "source": "figs/D11/d11-cgt-opening.py", "function": "opening", "labels": ["fig:cgt-opening"], "sha256": "27853037632bc0d1d83a2d3d050809a561f7020375b7f54903634e217ffb29ec", "alt": "Left: a tree with root 4. Its children are 3 and 2; the children of 3 are 2 and 1, and so on down to leaves 0. Each node carries P or N: the nodes 0 and 3 carry P, the others N. Right: the numbers 0 to 7 in a row with arrows from each number to the numbers one and two less; 0, 3 and 6 are shaded and marked P."}</metadata>
+<metadata id="m3-figure">{"name": "d11-cgt-opening", "source": "figs/D11/d11-cgt-opening.py", "function": "opening", "labels": ["fig:cgt-opening"], "sha256": "66745d671824ddd95527aea8acffc473f9f85b564bf25ec0d1add4728c6e5c1f", "alt": "Left: a tree with root 4. Its children are 3 and 2; the children of 3 are 2 and 1, and so on down to leaves 0. Each node carries P or N: the nodes 0 and 3 carry P, the others N. Right: the numbers 0 to 7 in a row with arrows from each number to the numbers one and two less; 0, 3 and 6 are shaded and marked P."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

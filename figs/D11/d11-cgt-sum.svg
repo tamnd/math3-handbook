@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.27pt" height="150.9pt" viewBox="0 0 378.27 150.9">
 <!-- figure d11-cgt-sum from figs/D11/d11-cgt-sum.py, function sumfig; fig:cgt-sum -->
-<metadata id="m3-figure">{"name": "d11-cgt-sum", "source": "figs/D11/d11-cgt-sum.py", "function": "sumfig", "labels": ["fig:cgt-sum"], "sha256": "6fceb3635b64657ada5ba5dca6f43f977cedccab36ba26a9e0f9fe97f4ab6099", "alt": "Left: two rows of numbered circles: G with positions 0 to 5 and values 0 1 2 0 1 2 under them, H with positions 0 to 7 and values 0 1 2 3 0 1 2 3. Right: a table of 6 rows and 8 columns of nim-sums; the twelve cells with 0 are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "d11-cgt-sum", "source": "figs/D11/d11-cgt-sum.py", "function": "sumfig", "labels": ["fig:cgt-sum"], "sha256": "ba06317a4c50f666b2d7fcadda27c109f6948d7ee3420db863672c4a0441702b", "alt": "Left: two rows of numbered circles: G with positions 0 to 5 and values 0 1 2 0 1 2 under them, H with positions 0 to 7 and values 0 1 2 3 0 1 2 3. Right: a table of 6 rows and 8 columns of nim-sums; the twelve cells with 0 are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.66pt" height="208.73pt" viewBox="0 0 372.66 208.73">
 <!-- figure d11-cgt-kayles from figs/D11/d11-cgt-kayles.py, function kayles; fig:cgt-kayles -->
-<metadata id="m3-figure">{"name": "d11-cgt-kayles", "source": "figs/D11/d11-cgt-kayles.py", "function": "kayles", "labels": ["fig:cgt-kayles"], "sha256": "dc373a9cf0de98dcfa9cc34432ba735a852f716b49af9b9458088d516d1bb668", "alt": "Top: eleven pins in a row; the fourth and fifth are knocked over. Bottom: a table of 7 rows and 12 columns with the values of Kayles from 0 to 83; the first row is 0 1 2 3 1 4 3 2 1 4 2 6 and the last row is 4 1 2 8 1 4 7 2 1 8 2 7. The cells whose value differs from the last row of their column are shaded; there are 14 of them, the last at 70."}</metadata>
+<metadata id="m3-figure">{"name": "d11-cgt-kayles", "source": "figs/D11/d11-cgt-kayles.py", "function": "kayles", "labels": ["fig:cgt-kayles"], "sha256": "8af96c596c25a309e95796f0416a0200f1ee78780aa209b407dfc5118b331b89", "alt": "Top: eleven pins in a row; the fourth and fifth are knocked over. Bottom: a table of 7 rows and 12 columns with the values of Kayles from 0 to 83; the first row is 0 1 2 3 1 4 3 2 1 4 2 6 and the last row is 4 1 2 8 1 4 7 2 1 8 2 7. The cells whose value differs from the last row of their column are shaded; there are 14 of them, the last at 70."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
