@@ -1,0 +1,5 @@
+title: Isometries of the plane
+budget: 24
+concepts: [euclidean-isometry, euclidean-reflection, orthogonal-group, special-orthogonal-group, euclidean-group, direct-isometry, opposite-isometry, glide-reflection, similarity-transformation, dilation, spiral-similarity]
+figures: [g2-ipl-opening, g2-ipl-three-point, g2-ipl-three-reflections, g2-ipl-two-reflections, g2-ipl-glide, g2-ipl-rotations, g2-ipl-leonardo, g2-ipl-spiral]
+sources: [heath1908, chasles1830, weyl1952, mazurulam1932, coxeter1967, armstrong1988, martin1982, hartshorne2000, mathlib2026]

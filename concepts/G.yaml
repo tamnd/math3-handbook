@@ -1522,3 +1522,109 @@
     vi: []
   home: G2/09-projective-maps/06-pmap-pascal
   prerequisites: [projective-conic]
+
+# G2 Classical Geometry, Chapter 2: Isometries of the plane.
+# euclidean-isometry is the isometry of the Euclidean plane; N3 homes isometry of metric spaces, which is not in the closure of G2.
+- id: euclidean-isometry
+  term:
+    en: isometry of the plane
+    vi: phép đẳng cự của mặt phẳng
+  forms:
+    en: [isometries of the plane, plane isometry, plane isometries]
+    vi: []
+  home: G2/02-plane-isometries/01-ipl-isometries
+  prerequisites: [dot-product]
+- id: euclidean-reflection
+  term:
+    en: reflection of the plane
+    vi: phép phản xạ của mặt phẳng
+  forms:
+    en: [reflections of the plane, reflection in a line of the plane]
+    vi: []
+  home: G2/02-plane-isometries/02-ipl-reflections
+  prerequisites: [euclidean-isometry]
+  mathlib: EuclideanGeometry.reflection
+- id: orthogonal-group
+  term:
+    en: orthogonal group
+    vi: nhóm trực giao
+  forms:
+    en: [orthogonal groups]
+    vi: []
+  home: G2/02-plane-isometries/03-ipl-affine
+  prerequisites: [orthogonal-matrix, group]
+  mathlib: Matrix.orthogonalGroup
+- id: special-orthogonal-group
+  term:
+    en: special orthogonal group
+    vi: nhóm trực giao đặc biệt
+  forms:
+    en: [special orthogonal groups]
+    vi: []
+  home: G2/02-plane-isometries/03-ipl-affine
+  prerequisites: [orthogonal-group, determinant]
+  mathlib: Matrix.specialOrthogonalGroup
+- id: euclidean-group
+  term:
+    en: Euclidean group
+    vi: nhóm Euclid
+  forms:
+    en: [Euclidean groups]
+    vi: []
+  home: G2/02-plane-isometries/03-ipl-affine
+  prerequisites: [euclidean-isometry, group]
+- id: direct-isometry
+  term:
+    en: direct isometry
+    vi: phép đẳng cự thuận
+  forms:
+    en: [direct isometries]
+    vi: []
+  home: G2/02-plane-isometries/03-ipl-affine
+  prerequisites: [euclidean-isometry, determinant]
+- id: opposite-isometry
+  term:
+    en: opposite isometry
+    vi: phép đẳng cự nghịch
+  forms:
+    en: [opposite isometries]
+    vi: []
+  home: G2/02-plane-isometries/03-ipl-affine
+  prerequisites: [direct-isometry]
+- id: glide-reflection
+  term:
+    en: glide reflection
+    vi: phép đối xứng trượt
+  forms:
+    en: [glide reflections]
+    vi: []
+  home: G2/02-plane-isometries/04-ipl-classification
+  prerequisites: [euclidean-reflection]
+- id: similarity-transformation
+  term:
+    en: similarity transformation
+    vi: phép đồng dạng
+  forms:
+    en: [similarity transformations]
+    vi: []
+  home: G2/02-plane-isometries/06-ipl-similarities
+  prerequisites: [euclidean-isometry]
+- id: dilation
+  term:
+    en: dilation
+    vi: phép vị tự
+  forms:
+    en: [dilations, homothety, homotheties]
+    vi: []
+  home: G2/02-plane-isometries/06-ipl-similarities
+  prerequisites: [similarity-transformation]
+  mathlib: AffineMap.homothety
+- id: spiral-similarity
+  term:
+    en: spiral similarity
+    vi: phép đồng dạng xoắn
+  forms:
+    en: [spiral similarities]
+    vi: []
+  home: G2/02-plane-isometries/06-ipl-similarities
+  prerequisites: [similarity-transformation, dilation]

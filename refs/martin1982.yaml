@@ -1,0 +1,9 @@
+key: martin1982
+type: book
+authors: [George E. Martin]
+title: "Transformation Geometry: An Introduction to Symmetry"
+publisher: Springer
+address: New York
+year: 1982
+open: false
+note: A textbook for undergraduates that builds the isometries and similarities of the plane from reflections, and goes on to the frieze and wallpaper groups.

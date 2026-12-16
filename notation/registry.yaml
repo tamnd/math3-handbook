@@ -478,6 +478,8 @@ symbols:
         meaning: the standard deviation of the x-values, or of the y-values, of a list of pairs
       - scope: G2/07-spherical-geometry
         meaning: the reflection of the unit sphere in the great circle C
+      - scope: G2
+        meaning: the reflection in the line \ell, as \sigma_\ell
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -1492,6 +1494,8 @@ symbols:
         scope: D1/07-generating-functions
       - meaning: the expected value of the random variable X, the sum of its values times their probabilities
         scope: S21
+      - scope: G2
+        meaning: the Euclidean group of the plane, as E(2)
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -1589,6 +1593,8 @@ symbols:
     local:
       - scope: D1
         meaning: a sequence that is at most a constant times the absolute value of g(n) for all large n
+      - scope: G2
+        meaning: the orthogonal group of n \times n matrices, as O(2)
   # P1 Probability, Chapter 3
   - latex: '\mu_X'
     meaning: the distribution of the random variable X, the probability B ↦ P(X ∈ B) on the Borel sets
@@ -3490,4 +3496,21 @@ symbols:
   - latex: 'S^2'
     meaning: the unit sphere of R^3, the vectors of length 1
     concept: sphere
+    volume: G2
+  # G2 Classical Geometry, Chapter 2
+  - latex: '\tau_{.}'
+    meaning: the translation of the plane by the vector v, as \tau_{\mathbf{v}}
+    concept: translation
+    volume: G2
+  - latex: '\rho_{.}'
+    meaning: the rotation of the plane about the point P by the angle \theta, as \rho_{P, \theta}
+    concept: rotation-about-a-point
+    volume: G2
+  - latex: 'SO(.)'
+    meaning: the special orthogonal group of n \times n matrices, as SO(2)
+    concept: special-orthogonal-group
+    volume: G2
+  - latex: '\delta_{.}'
+    meaning: the dilation with centre C and factor k, as \delta_{C, k}
+    concept: dilation
     volume: G2

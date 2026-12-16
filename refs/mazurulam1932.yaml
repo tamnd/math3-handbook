@@ -1,0 +1,10 @@
+key: mazurulam1932
+type: article
+authors: [Stanisław Mazur, Stanisław Ulam]
+title: Sur les transformations isométriques d'espaces vectoriels normés
+journal: Comptes Rendus de l'Académie des Sciences de Paris
+volume: 194
+year: 1932
+pages: 946-948
+open: false
+note: Mazur and Ulam prove that an isometry of one real normed space onto another keeps midpoints, so that it is an affine map.
