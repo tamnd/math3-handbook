@@ -1,0 +1,11 @@
+key: meusnier1785
+type: article
+authors: [Jean-Baptiste Meusnier]
+title: Mémoire sur la courbure des surfaces
+journal: Mémoires de mathématique et de physique, présentés à l'Académie royale des sciences, par divers savans
+volume: 10
+year: 1785
+pages: 477-510
+url: https://archive.org/details/mmoiresdemath10acad
+open: true
+note: In French. Read to the Academy on 14 and 21 February 1776. Articles 16 and 17 restate Euler's sections of greatest and least curvature and their perpendicularity. Article 18 finds that an oblique section has the radius R' sin omega, where R' is the radius of the normal section with the same tangent and omega the angle of the cutting plane with the tangent plane, and describes the sphere on which all these circles lie. Meusnier shows that the sphere is the only surface with its two radii equal at all points, and finds the catenoid and the helicoid as surfaces whose two radii are equal and opposite.

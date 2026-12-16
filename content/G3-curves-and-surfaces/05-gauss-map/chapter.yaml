@@ -1,0 +1,5 @@
+title: "The Gauss map and the second fundamental form"
+budget: 28
+concepts: [gauss-map, shape-operator, second-fundamental-form, normal-curvature, meusnier-theorem, principal-curvature, principal-direction-surface, umbilical-point, line-of-curvature, asymptotic-direction, asymptotic-curve, dupin-indicatrix, elliptic-point, hyperbolic-point, parabolic-point, planar-point]
+figures: [g3-gmap-opening, g3-gmap-images, g3-gmap-meusnier, g3-gmap-normal-sections, g3-gmap-euler, g3-gmap-lines-curvature, g3-gmap-asymptotic, g3-gmap-dupin, g3-gmap-point-types, g3-gmap-monkey]
+sources: [euler1767b, meusnier1785, dupin1813, gauss1827, docarmo2016, pressley2010, mathlib2026]

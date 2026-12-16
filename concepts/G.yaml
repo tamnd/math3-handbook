@@ -2127,3 +2127,147 @@
     vi: []
   home: G3/12-constant-curvature/06-ccs-beyond
   prerequisites: [isometry-of-surfaces]
+- id: gauss-map
+  term:
+    en: Gauss map
+    vi: ánh xạ Gauss
+  forms:
+    en: [Gauss maps, spherical image]
+    vi: []
+  home: G3/05-gauss-map/01-gmap-gauss-map
+  prerequisites: [orientable-surface, unit-normal-field]
+- id: shape-operator
+  term:
+    en: shape operator
+    vi: toán tử hình dạng
+  forms:
+    en: [shape operators, Weingarten map]
+    vi: []
+  home: G3/05-gauss-map/02-gmap-shape-operator
+  prerequisites: [gauss-map, differential-of-map, self-adjoint-operator]
+- id: second-fundamental-form
+  term:
+    en: second fundamental form
+    vi: dạng cơ bản thứ hai
+  forms:
+    en: [second fundamental forms]
+    vi: []
+  home: G3/05-gauss-map/02-gmap-shape-operator
+  prerequisites: [shape-operator, quadratic-form, first-fundamental-form]
+- id: normal-curvature
+  term:
+    en: normal curvature
+    vi: độ cong pháp tuyến
+  forms:
+    en: [normal curvatures]
+    vi: []
+  home: G3/05-gauss-map/03-gmap-normal-curvature
+  prerequisites: [curvature, second-fundamental-form]
+- id: meusnier-theorem
+  term:
+    en: "Meusnier's theorem"
+    vi: định lý Meusnier
+  forms:
+    en: [Meusnier theorem, Meusnier sphere]
+    vi: []
+  home: G3/05-gauss-map/03-gmap-normal-curvature
+  prerequisites: [normal-curvature, osculating-circle]
+- id: principal-curvature
+  term:
+    en: principal curvature
+    vi: độ cong chính
+  forms:
+    en: [principal curvatures]
+    vi: []
+  home: G3/05-gauss-map/04-gmap-principal
+  prerequisites: [shape-operator, eigenvalue, spectral-decomposition]
+- id: principal-direction-surface
+  term:
+    en: principal direction
+    vi: phương chính
+  forms:
+    en: [principal directions]
+    vi: []
+  home: G3/05-gauss-map/04-gmap-principal
+  prerequisites: [principal-curvature, eigenvector]
+- id: umbilical-point
+  term:
+    en: umbilical point
+    vi: điểm rốn
+  forms:
+    en: [umbilical points, umbilic, umbilics]
+    vi: []
+  home: G3/05-gauss-map/04-gmap-principal
+  prerequisites: [principal-curvature]
+- id: line-of-curvature
+  term:
+    en: line of curvature
+    vi: đường cong chính
+  forms:
+    en: [lines of curvature]
+    vi: []
+  home: G3/05-gauss-map/05-gmap-lines
+  prerequisites: [principal-direction-surface, regular-curve]
+- id: asymptotic-direction
+  term:
+    en: asymptotic direction
+    vi: phương tiệm cận
+  forms:
+    en: [asymptotic directions]
+    vi: []
+  home: G3/05-gauss-map/05-gmap-lines
+  prerequisites: [second-fundamental-form]
+- id: asymptotic-curve
+  term:
+    en: asymptotic curve
+    vi: đường tiệm cận
+  forms:
+    en: [asymptotic curves]
+    vi: []
+  home: G3/05-gauss-map/05-gmap-lines
+  prerequisites: [asymptotic-direction, regular-curve]
+- id: dupin-indicatrix
+  term:
+    en: Dupin indicatrix
+    vi: chỉ đồ Dupin
+  forms:
+    en: ["Dupin's indicatrix", indicatrix of Dupin]
+    vi: []
+  home: G3/05-gauss-map/05-gmap-lines
+  prerequisites: [second-fundamental-form, principal-curvature]
+- id: elliptic-point
+  term:
+    en: elliptic point
+    vi: điểm eliptic
+  forms:
+    en: [elliptic points]
+    vi: []
+  home: G3/05-gauss-map/05-gmap-lines
+  prerequisites: [principal-curvature]
+- id: hyperbolic-point
+  term:
+    en: hyperbolic point
+    vi: điểm hyperbolic
+  forms:
+    en: [hyperbolic points]
+    vi: []
+  home: G3/05-gauss-map/05-gmap-lines
+  prerequisites: [principal-curvature]
+- id: parabolic-point
+  term:
+    en: parabolic point
+    vi: điểm parabolic
+  forms:
+    en: [parabolic points]
+    vi: []
+  home: G3/05-gauss-map/05-gmap-lines
+  prerequisites: [principal-curvature]
+- id: planar-point
+  term:
+    en: planar point
+    vi: điểm dẹt
+  forms:
+    en: [planar points]
+    vi: []
+  home: G3/05-gauss-map/05-gmap-lines
+  prerequisites: [principal-curvature]

@@ -1,0 +1,11 @@
+key: euler1767b
+type: article
+authors: [Leonhard Euler]
+title: Recherches sur la courbure des surfaces
+journal: Mémoires de l'académie des sciences de Berlin
+volume: 16
+year: 1767
+pages: 119-143
+url: https://archive.org/details/berlin-histoire-1760-pub1767
+open: true
+note: In French. The volume for 1760, printed in 1767; Eneström number E333, reprinted in the Opera Omnia, series I, volume 28, pages 1 to 22. Euler cuts a surface by the planes through its normal at a point. In section 23 he finds that the curvature of the section at the angle phi has the form L + M cos 2phi + N sin 2phi, and in section 25 that three sections determine all the others. The third Réflexion states that the sections of greatest and least curvature are perpendicular, and the sixth writes the radius of each section in terms of the greatest and the least radius.
