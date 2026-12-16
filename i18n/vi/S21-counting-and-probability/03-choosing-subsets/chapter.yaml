@@ -1,0 +1,9 @@
+title: "Chọn: tổ hợp"
+budget: 22
+concepts: [combination-school, binomial-coefficient-school, stars-and-bars]
+figures: [s21-cmb-opening, s21-cmb-symmetry, s21-cmb-stars]
+sources: [oconnor2000mv, bernoulli1713, miller2026st, patrick2007, benjamin2003]
+source: content/S21-counting-and-probability/03-choosing-subsets/chapter.yaml
+source_hash: "be3a451b"
+translator: agent
+reviewed_by: ""
