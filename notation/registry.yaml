@@ -3203,6 +3203,15 @@ symbols:
     meaning: the Aitken value x_n - (\Delta x_n)^2/\Delta^2 x_n computed from x_n, x_{n+1}, x_{n+2}
     concept: aitken-extrapolation
     volume: C1
+  # C1 Numerical Analysis, Chapter 5
+  - latex: '\tilde{c}_{.}'
+    meaning: the discrete Fourier coefficient F_k/N of N equispaced samples
+    concept: trigonometric-interpolant
+    volume: C1
+  - latex: '. \circledast .'
+    meaning: the circular convolution of two vectors of length N
+    concept: circular-convolution
+    volume: C1
   # G1 Topology, Chapter 1
   - latex: '\mathcal{T}'
     meaning: a topology on a set X, the family of its open sets
