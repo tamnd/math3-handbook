@@ -1,0 +1,4 @@
+# The labels of figs/D11/d11-ivt-eight-puzzle.py in Vietnamese.
+'solvable': 'giải được'
+'not solvable': 'không giải được'
+'moves to the solved board': 'số nước đi tới bàn đã giải xong'

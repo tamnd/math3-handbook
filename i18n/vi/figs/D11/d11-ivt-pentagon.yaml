@@ -1,0 +1,4 @@
+# The labels of figs/D11/d11-ivt-pentagon.py in Vietnamese.
+'before': 'trước'
+'$\text{sum } 2011,\quad \textstyle\sum i\,x_i \equiv 3 \pmod 5$': '$\text{tổng } 2011,\quad \textstyle\sum i\,x_i \equiv 3 \pmod 5$'
+'after the turn at 0 with $m = 100$': 'sau lượt chơi tại 0 với $m = 100$'
