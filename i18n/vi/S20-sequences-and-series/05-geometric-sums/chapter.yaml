@@ -1,0 +1,9 @@
+title: "Tổng của cấp số nhân: tiết kiệm và vay"
+budget: 20
+concepts: [geometric-sum, annuity, present-value, repayment-table]
+figures: [s20-gsm-opening, s20-gsm-rhind, s20-gsm-shift, s20-gsm-sums, s20-gsm-early, s20-gsm-present, s20-gsm-split, s20-gsm-months, s20-gsm-offers]
+sources: [chace1927, heath1908, halley1693, abramson2021, rusczyk2008]
+source: content/S20-sequences-and-series/05-geometric-sums/chapter.yaml
+source_hash: "67f67df6"
+translator: agent
+reviewed_by: ""
