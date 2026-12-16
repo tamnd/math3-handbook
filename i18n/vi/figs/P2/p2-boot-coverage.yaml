@@ -1,0 +1,5 @@
+# The labels of figs/P2/p2-boot-coverage.py in Vietnamese.
+'$\text{coverage}$': '$\text{xác suất phủ}$'
+'percentile': 'phân vị'
+'basic': 'cơ bản'
+'bootstrap-t': 'bootstrap-t'

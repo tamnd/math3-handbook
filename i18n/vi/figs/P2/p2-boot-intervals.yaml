@@ -1,0 +1,6 @@
+# The labels of figs/P2/p2-boot-intervals.py in Vietnamese.
+'normal': 'chuẩn'
+'percentile': 'phân vị'
+'basic': 'cơ bản'
+'bootstrap-t': 'bootstrap-t'
+'Student t': 't Student'
