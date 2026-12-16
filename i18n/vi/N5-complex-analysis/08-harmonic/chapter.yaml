@@ -1,0 +1,9 @@
+title: Hàm điều hòa và bài toán Dirichlet trong đĩa
+budget: 26
+concepts: [harmonic-conjugate, mean-value-property, dirichlet-problem, poisson-kernel, poisson-integral, harnack-inequality, schwarz-reflection-principle, complex-potential]
+figures: [n5-harm-opening, n5-harm-conjugate, n5-harm-mean-value, n5-harm-poisson-kernel, n5-harm-radius, n5-harm-harnack, n5-harm-reflection, n5-harm-flow, n5-harm-half-plane]
+sources: [riemann1851, schwarz1870, harnack1887, hilbert1900, perron1923, ahlfors1979, axler2001]
+source: content/N5-complex-analysis/08-harmonic/chapter.yaml
+source_hash: "cc63640c"
+translator: agent
+reviewed_by: ""
