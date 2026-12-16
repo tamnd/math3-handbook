@@ -1,0 +1,13 @@
+# The labels of figs/D12/d12-ckl-tableau.py in Vietnamese.
+'row 0': 'hàng 0'
+'$\text{even},1$': '$\text{even},1$'
+'row 1': 'hàng 1'
+'$\text{odd},0$': '$\text{odd},0$'
+'row 2': 'hàng 2'
+'$\text{odd},\sqcup$': '$\text{odd},\sqcup$'
+'row 3': 'hàng 3'
+'$\text{yes},\sqcup$': '$\text{yes},\sqcup$'
+'cell 0': 'ô 0'
+'cell 1': 'ô 1'
+'cell 2': 'ô 2'
+'cell 3': 'ô 3'
