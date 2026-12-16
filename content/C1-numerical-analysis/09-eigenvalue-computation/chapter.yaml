@@ -1,0 +1,5 @@
+title: A first look at eigenvalue computation
+budget: 26
+concepts: [eigenvalue-condition-number, power-method, inverse-iteration, rayleigh-quotient-iteration, simultaneous-iteration, matrix-deflation, wilkinson-shift, sturm-sequence, jacobi-eigenvalue-method]
+figures: [c1-evc-opening, c1-evc-jordan, c1-evc-power, c1-evc-power-vectors, c1-evc-inverse, c1-evc-rqi, c1-evc-qr, c1-evc-sturm, c1-evc-jacobi, c1-evc-gauss-nodes]
+sources: [misespollaczek1929, ostrowski1957, francis1961, francis1962, kublanovskaya1962, wilkinson1965, wilkinson1968, bauerfike1960, jacobi1846, householder1958, golub1969, good1961, edelmanmurakami1995, parlett1998, trefethenbau1997, golubvanloan2013]

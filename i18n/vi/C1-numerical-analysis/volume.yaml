@@ -17,7 +17,7 @@ chapters:
   - 06-quadrature
   - 07-direct-methods
   - 08-iterative-methods
-  - 09-eigenvalues
+  - 09-eigenvalue-computation
   - 10-one-step-methods
   - 11-multistep-methods
   - 12-stiffness

@@ -512,6 +512,8 @@ symbols:
         meaning: the connectivity of a graph G, the least number of vertices whose removal disconnects G or leaves one vertex
       - scope: G3
         meaning: the curvature of a curve at the parameter s
+      - scope: C1/09-eigenvalue-computation
+        meaning: the condition number of a simple eigenvalue lambda, the ratio of the lengths of its eigenvectors to the size of their product
   - latex: 'A^{+}'
     meaning: the pseudoinverse of a matrix
     concept: pseudoinverse
@@ -1295,6 +1297,9 @@ symbols:
     meaning: the largest size of a matching of G
     concept: matching
     volume: D1
+    local:
+      - scope: C1/09-eigenvalue-computation
+        meaning: the Sturm count nu(x), the number of eigenvalues of a symmetric tridiagonal matrix less than x
   - latex: '\beta(.)'
     meaning: the smallest size of a vertex cover of G
     concept: vertex-cover

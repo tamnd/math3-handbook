@@ -1,0 +1,12 @@
+key: edelmanmurakami1995
+type: article
+authors: [Alan Edelman, H. Murakami]
+title: Polynomial roots from companion matrix eigenvalues
+journal: Mathematics of Computation
+volume: 64
+number: 210
+year: 1995
+pages: 763-776
+doi: 10.1090/S0025-5718-1995-1262279-2
+open: true
+note: Shows that the roots found by the QR algorithm on the companion matrix are the exact roots of a polynomial with slightly changed coefficients.

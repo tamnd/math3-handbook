@@ -1,0 +1,12 @@
+key: wilkinson1968
+type: article
+authors: [J. H. Wilkinson]
+title: Global convergence of tridiagonal QR algorithm with origin shifts
+journal: Linear Algebra and its Applications
+volume: 1
+number: 3
+year: 1968
+pages: 409-420
+doi: 10.1016/0024-3795(68)90017-7
+open: false
+note: Proves that the QR algorithm with the Wilkinson shift converges for every symmetric tridiagonal matrix.

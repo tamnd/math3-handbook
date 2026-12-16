@@ -1,0 +1,11 @@
+key: ostrowski1957
+type: article
+authors: [Alexander M. Ostrowski]
+title: On the convergence of the Rayleigh quotient iteration for the computation of the characteristic roots and vectors. I
+journal: Archive for Rational Mechanics and Analysis
+volume: 1
+year: 1957
+pages: 233-241
+doi: 10.1007/BF00298007
+open: false
+note: The first paper of a series of six; it proves that the Rayleigh quotient iteration converges cubically for a symmetric matrix.

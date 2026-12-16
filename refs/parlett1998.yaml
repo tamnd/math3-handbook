@@ -1,0 +1,11 @@
+key: parlett1998
+type: book
+authors: [Beresford N. Parlett]
+title: The Symmetric Eigenvalue Problem
+publisher: SIAM
+series: Classics in Applied Mathematics
+year: 1998
+isbn: 978-0-89871-402-9
+doi: 10.1137/1.9781611971163
+open: false
+note: A reprint of the book of 1980. The standard account of the methods for symmetric matrices, with the Rayleigh quotient iteration, Sturm bisection, the QL and QR algorithms and the Lanczos method.
