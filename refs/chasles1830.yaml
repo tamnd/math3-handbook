@@ -6,5 +6,6 @@ journal: Bulletin des Sciences Mathématiques, Astronomiques, Physiques et Chimi
 volume: 14
 year: 1830
 pages: 321-326
-open: false
-note: A short note in the bulletin of Férussac. Chasles shows that each displacement of a rigid body in space is a rotation about an axis followed by a slide along that axis. The case of the plane is the classification of the direct isometries.
+url: https://archive.org/details/bulletindesscie08unkngoog
+open: true
+note: A short note in the bulletin of Férussac, tome XIV (the volume for 1830), article 198. The note says that Chasles read it to the Société philomatique on 5 February 1831. Chasles shows that each displacement of a rigid body in space is a rotation about an axis followed by a slide along that axis. The case of the plane is the classification of the direct isometries.
