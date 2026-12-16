@@ -1,0 +1,10 @@
+key: oxley2011
+type: book
+authors: [James Oxley]
+title: Matroid Theory
+edition: 2
+publisher: Oxford University Press
+year: 2011
+isbn: 978-0-19-960339-8
+open: false
+note: The standard text on matroids. Chapter 1 gives the axioms of independent sets, bases, rank and circuits, and Section 1.8 the greedy algorithm.

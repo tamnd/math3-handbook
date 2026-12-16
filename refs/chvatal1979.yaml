@@ -1,0 +1,12 @@
+key: chvatal1979
+type: article
+authors: [Vašek Chvátal]
+title: A greedy heuristic for the set-covering problem
+journal: Mathematics of Operations Research
+volume: 4
+number: 3
+year: 1979
+pages: 233-235
+doi: 10.1287/moor.4.3.233
+open: false
+note: Proves that the greedy choice of the set with the least cost per new element covers at a cost at most H(d) times the optimum, where d is the size of the largest set.

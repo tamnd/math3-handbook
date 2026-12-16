@@ -1,0 +1,12 @@
+key: huffman1952
+type: article
+authors: [David A. Huffman]
+title: A method for the construction of minimum-redundancy codes
+journal: Proceedings of the IRE
+volume: 40
+number: 9
+year: 1952
+pages: 1098-1101
+doi: 10.1109/JRPROC.1952.273898
+open: false
+note: Builds a prefix code of least mean length by merging the two least probable messages again and again, and proves that the code is optimal.

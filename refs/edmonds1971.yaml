@@ -1,0 +1,12 @@
+key: edmonds1971
+type: article
+authors: [Jack Edmonds]
+title: Matroids and the greedy algorithm
+journal: Mathematical Programming
+volume: 1
+number: 1
+year: 1971
+pages: 127-136
+doi: 10.1007/BF01584082
+open: false
+note: Shows that the greedy algorithm finds an independent set of largest weight for every choice of weights exactly when the system of independent sets is a matroid, and describes the matroid polytope.

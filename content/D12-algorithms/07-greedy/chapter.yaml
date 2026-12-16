@@ -1,0 +1,5 @@
+title: 'Greedy algorithms and exchange arguments'
+budget: 30
+concepts: [greedy-algorithm, interval-scheduling, exchange-argument, prefix-code, kraft-inequality, huffman-code, matroid, graphic-matroid, matroid-base]
+figures: [d12-grd-opening, d12-grd-stays-ahead, d12-grd-rooms, d12-grd-lateness, d12-grd-huffman, d12-grd-boruvka, d12-grd-matroid-exchange, d12-grd-coins]
+sources: [huffman1952, edmonds1971, rado1957, gale1968, graham1985, boruvka1926, jarnik1930, kruskal1956, prim1957, whitney1935, shannon1948, kraft1949, jackson1955, smith1956, chvatal1979, kleinberg2006, karger1995, oxley2011, cormen2022, schrijver2005]

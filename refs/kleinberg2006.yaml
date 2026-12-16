@@ -1,0 +1,9 @@
+key: kleinberg2006
+type: book
+authors: [Jon Kleinberg, Éva Tardos]
+title: Algorithm Design
+publisher: Pearson Addison-Wesley
+year: 2006
+isbn: 978-0-321-29535-4
+open: false
+note: Chapter 4 treats greedy algorithms with the two kinds of proof, "greedy stays ahead" and exchange arguments, on interval scheduling, interval partitioning, lateness, shortest paths, spanning trees and Huffman codes.

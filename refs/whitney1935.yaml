@@ -1,0 +1,12 @@
+key: whitney1935
+type: article
+authors: [Hassler Whitney]
+title: On the abstract properties of linear dependence
+journal: American Journal of Mathematics
+volume: 57
+number: 3
+year: 1935
+pages: 509-533
+doi: 10.2307/2371182
+open: false
+note: Introduces matroids by axioms for independent sets, bases, rank and circuits, with the matroids of the columns of a matrix and of the edges of a graph as examples.

@@ -3402,6 +3402,87 @@
     vi: [ràng buộc hiệu]
   home: D12/06-graph-algorithms/07-gra-difference-constraints
   prerequisites: [bellman-ford-algorithm, negative-cycle]
+# Chapter 7 Greedy algorithms and exchange arguments
+- id: greedy-algorithm
+  term:
+    en: greedy algorithm
+    vi: thuật toán tham lam
+  forms:
+    en: [greedy algorithms, greedy rule, greedy]
+    vi: [các thuật toán tham lam, quy tắc tham lam]
+  home: D12/07-greedy/01-grd-greedy
+  prerequisites: []
+- id: interval-scheduling
+  term:
+    en: interval scheduling
+    vi: bài toán lập lịch khoảng
+  forms:
+    en: [interval scheduling problem]
+    vi: [lập lịch khoảng]
+  home: D12/07-greedy/01-grd-greedy
+  prerequisites: [greedy-algorithm]
+- id: exchange-argument
+  term:
+    en: exchange argument
+    vi: lập luận trao đổi
+  forms:
+    en: [exchange arguments]
+    vi: [các lập luận trao đổi]
+  home: D12/07-greedy/02-grd-exchange
+  prerequisites: [greedy-algorithm]
+- id: prefix-code
+  term:
+    en: prefix code
+    vi: mã tiền tố
+  forms:
+    en: [prefix codes, prefix-free code]
+    vi: [các mã tiền tố]
+  home: D12/07-greedy/03-grd-huffman
+  prerequisites: [rooted-tree]
+- id: kraft-inequality
+  term:
+    en: Kraft inequality
+    vi: bất đẳng thức Kraft
+  forms:
+    en: [inequality of Kraft]
+  home: D12/07-greedy/03-grd-huffman
+  prerequisites: [prefix-code]
+- id: huffman-code
+  term:
+    en: Huffman code
+    vi: mã Huffman
+  forms:
+    en: [Huffman codes, Huffman coding, Huffman's algorithm]
+    vi: [các mã Huffman, thuật toán Huffman]
+  home: D12/07-greedy/03-grd-huffman
+  prerequisites: [prefix-code, greedy-algorithm, priority-queue]
+- id: matroid
+  term:
+    en: matroid
+    vi: matroid
+  forms:
+    en: [matroids, independence system]
+    vi: [các matroid]
+  home: D12/07-greedy/05-grd-matroids
+  prerequisites: [forest]
+- id: graphic-matroid
+  term:
+    en: graphic matroid
+    vi: matroid đồ thị
+  forms:
+    en: [graphic matroids, cycle matroid]
+    vi: [các matroid đồ thị]
+  home: D12/07-greedy/05-grd-matroids
+  prerequisites: [matroid, forest]
+- id: matroid-base
+  term:
+    en: base of a matroid
+    vi: cơ sở của matroid
+  forms:
+    en: [bases of a matroid, matroid base, rank of a matroid]
+    vi: [cơ sở matroid]
+  home: D12/07-greedy/05-grd-matroids
+  prerequisites: [matroid]
 - id: plane-dual-graph
   term:
     en: dual graph

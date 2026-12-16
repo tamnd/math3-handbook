@@ -1,0 +1,8 @@
+key: kraft1949
+type: thesis
+authors: [Leon G. Kraft]
+title: A device for quantizing, grouping, and coding amplitude-modulated pulses
+school: Massachusetts Institute of Technology
+year: 1949
+open: false
+note: Master's thesis. Proves that a prefix code with word lengths l_1, ..., l_n over an alphabet of r letters exists exactly when the sum of r to the power -l_i is at most 1.

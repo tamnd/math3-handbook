@@ -1,0 +1,12 @@
+key: karger1995
+type: article
+authors: [David R. Karger, Philip N. Klein, Robert E. Tarjan]
+title: A randomized linear-time algorithm to find minimum spanning trees
+journal: Journal of the ACM
+volume: 42
+number: 2
+year: 1995
+pages: 321-328
+doi: 10.1145/201019.201022
+open: false
+note: Alternates Borůvka phases with a random sample of the edges and a test that removes the heavy edges, for an expected time linear in the number of edges.

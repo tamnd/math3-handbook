@@ -1,0 +1,12 @@
+key: shannon1948
+type: article
+authors: [Claude E. Shannon]
+title: A mathematical theory of communication
+journal: Bell System Technical Journal
+volume: 27
+number: 3
+year: 1948
+pages: 379-423
+doi: 10.1002/j.1538-7305.1948.tb01338.x
+open: false
+note: Defines the entropy of a source and proves that its messages can be coded with a mean length close to the entropy and no shorter. Part II is in the same volume, pages 623 to 656.

@@ -1,0 +1,12 @@
+key: graham1985
+type: article
+authors: [Ronald L. Graham, Pavol Hell]
+title: On the history of the minimum spanning tree problem
+journal: Annals of the History of Computing
+volume: 7
+number: 1
+year: 1985
+pages: 43-57
+doi: 10.1109/MAHC.1985.10011
+open: false
+note: Traces the minimum spanning tree problem from Borůvka in 1926 and Jarník in 1930 to the algorithms of Kruskal, Prim and Dijkstra and to the fast algorithms of the 1970s.

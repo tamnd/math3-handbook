@@ -1,0 +1,12 @@
+key: gale1968
+type: article
+authors: [David Gale]
+title: "Optimal assignments in an ordered set: an application of matroid theory"
+journal: Journal of Combinatorial Theory
+volume: 4
+number: 2
+year: 1968
+pages: 176-180
+doi: 10.1016/S0021-9800(68)80039-0
+open: false
+note: Proves that the greedy basis of a matroid is optimal in a strong sense, element by element, for every order of preference, and applies it to assignment problems.

@@ -1,0 +1,12 @@
+key: rado1957
+type: article
+authors: [Richard Rado]
+title: Note on independence functions
+journal: Proceedings of the London Mathematical Society
+volume: s3-7
+number: 1
+year: 1957
+pages: 300-320
+doi: 10.1112/plms/s3-7.1.300
+open: false
+note: Studies independence structures in the sense of Whitney and proves that the greedy choice gives a basis of largest weight in a matroid.
