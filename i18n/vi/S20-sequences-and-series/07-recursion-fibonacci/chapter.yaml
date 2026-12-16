@@ -1,0 +1,9 @@
+title: "Mỗi số hạng từ số hạng đứng trước: truy hồi và các số Fibonacci"
+budget: 20
+concepts: [recursive-rule, explicit-formula, fibonacci-sequence, golden-number]
+figures: [s20-rcs-opening, s20-rcs-hanoi, s20-rcs-pond, s20-rcs-margin, s20-rcs-stairs, s20-rcs-tilings, s20-rcs-split, s20-rcs-squares, s20-rcs-parity, s20-rcs-puzzle, s20-rcs-ratios, s20-rcs-rectangle, s20-rcs-binet]
+sources: [sigler2002, oconnor1998fi, singh1985, oconnor2001gr, oconnor2015bi, binet1843, lucas1878, graham1994, gelfand1993, rusczyk2008, abramson2021, mathlib2026]
+source: content/S20-sequences-and-series/07-recursion-fibonacci/chapter.yaml
+source_hash: "75a6b493"
+translator: agent
+reviewed_by: ""
