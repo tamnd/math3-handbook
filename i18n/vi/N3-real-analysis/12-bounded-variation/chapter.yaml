@@ -1,0 +1,9 @@
+title: "Biến phân bị chặn và tích phân Riemann-Stieltjes"
+budget: 30
+concepts: [total-variation, bounded-variation, variation-function, jordan-decomposition, jump-function, cantor-function, riemann-stieltjes-sum, riemann-stieltjes-integral, integrator]
+figures: [n3-bv-opening, n3-bv-xsin, n3-bv-jordan, n3-bv-jumps, n3-bv-cantor-function, n3-bv-rs-sum, n3-bv-parts, n3-bv-distribution, n3-bv-arc-length]
+sources: [jordan1881, cantor1884, stieltjes1894, riesz1909, young1936, gray1984, apostol1974, rudin1976, mathlib2026]
+source: content/N3-real-analysis/12-bounded-variation/chapter.yaml
+source_hash: "2aae0826"
+translator: agent
+reviewed_by: ""
