@@ -1,0 +1,9 @@
+title: "Những sai lầm với thống kê"
+budget: 24
+concepts: [truncated-axis, pictogram, simpsons-paradox, post-hoc-fallacy, bonferroni-correction]
+figures: [s22-mis-opening, s22-mis-axis, s22-mis-pictogram, s22-mis-shares, s22-mis-regression, s22-mis-pvalue, s22-mis-prior]
+sources: [freedman2007, diez2019, huff1954, bickel1975, simpson1951, galton1886, ioannidis2005, wasserstein2016, bonferroni1936]
+source: content/S22-statistics/11-mistakes/chapter.yaml
+source_hash: "49e5a904"
+translator: agent
+reviewed_by: ""

@@ -40,6 +40,6 @@ Máy tính có hai phím độ lệch chuẩn, với số chia $n$ và $n - 1$. 
 
 ## Cách dùng cuốn sách trên lớp
 
-Mỗi chương có bốn hoặc năm mục, mỗi mục vừa cho hai hoặc ba tiết học. Các câu hỏi “Tự kiểm tra” ở cuối mỗi mục là một phần khởi động ngắn cho tiết học sau. Các bài tập một sao và hai sao là bài luyện tập cho mọi học sinh. Các bài ba sao hợp với một nhóm cùng làm. Các câu hỏi “Cùng thảo luận” ở cuối mỗi chương dùng để thảo luận theo cặp hoặc cả lớp. Mỗi chương kết thúc bằng một dự án nhỏ với dữ liệu thật, mà học sinh có thể trình bày cho người khác.
+Mỗi chương có bốn hoặc năm mục, mỗi mục vừa cho hai hoặc ba tiết học. Các câu hỏi “Tự kiểm tra” ở cuối mỗi mục là một phần khởi động ngắn cho tiết học sau. Các bài tập một sao và hai sao là bài luyện tập cho mọi học sinh. Các bài ba sao hợp với một nhóm cùng làm. Các câu hỏi “Cùng trao đổi” ở cuối mỗi chương dùng để thảo luận theo cặp hoặc cả lớp. Mỗi chương kết thúc bằng một dự án nhỏ với dữ liệu thật, mà học sinh có thể trình bày cho người khác.
 
 Thống kê được học tốt nhất với dữ liệu do chính học sinh thu thập. Một lớp có thể đo chiều cao và sải tay của mình cho Chương 2 đến Chương 7, tung đồng xu cho Chương 8, và tổ chức một cuộc thăm dò nhỏ trong trường cho Chương 9 và Chương 10. Một bảng tính làm cho các phép tính nhanh, và các số ngẫu nhiên của nó làm cho việc mô phỏng dễ dàng.

@@ -1,0 +1,5 @@
+# The labels of figs/S22/s22-mis-pvalue.py in Vietnamese.
+'real, significant: 80': 'thật, có ý nghĩa: 80'
+'real, missed: 20': 'thật, bị bỏ sót: 20'
+'null, significant: 45': '$H_0$ đúng, có ý nghĩa: 45'
+'null, not significant: 855': '$H_0$ đúng, không có ý nghĩa: 855'

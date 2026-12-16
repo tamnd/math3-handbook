@@ -37,7 +37,7 @@ Mỗi chương có các phần giống nhau.
 5. Ghi chú. Phần này kể lịch sử của các ý tưởng, và cho biết các ý tưởng đi tiếp đến đâu trong các cuốn sách sau.
 6. Một bản tóm tắt, và một bảng các ký hiệu mới.
 7. Bài tập. Một sao ★ chỉ một bài tập thông thường, và hai sao ★★ chỉ một bài tập cần suy nghĩ một chút. Ba sao ★★★ chỉ một bài toán cần một ý tưởng. Bốn sao ★★★★ chỉ một bài thử thách, thường lấy từ một cuốn sách kinh điển. Lời giải của các bài một sao và hai sao ở cuối chương, và các bài ba sao và bốn sao có gợi ý hoặc lời giải ở đó.
-8. Cùng thảo luận. Đây là những câu hỏi để bàn với một người bạn hoặc trong lớp, và một dự án nhỏ với dữ liệu thật.
+8. Cùng trao đổi. Đây là những câu hỏi để trao đổi với một người bạn hoặc trong lớp, và một dự án nhỏ với dữ liệu thật.
 
 ## Chứng minh và tính toán
 
