@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.42pt" height="135.19pt" viewBox="0 0 369.42 135.19">
-<!-- figure d12-ufd-percolation from figs/D12/d12-ufd-percolation.py, function percolation; fig:ufd-percolation -->
-<metadata id="m3-figure">{"name": "d12-ufd-percolation", "source": "figs/D12/d12-ufd-percolation.py", "function": "percolation", "labels": ["fig:ufd-percolation"], "sha256": "a76bcbd152c52af884650cfe65d6e5b013f76dead67d2e6d9337b8af9c01a927", "alt": "Three square grids of 40 by 40 cells side by side, for p = 0.45, 0.59 and 0.70. Open cells are coloured and closed cells are white. At 0.45 the open cells form many small clusters in light colours and a dark largest cluster that does not cross the square. At 0.59 the dark cluster is thin and branched, and it reaches from the top edge to the bottom edge. At 0.70 nearly all open cells are dark."}</metadata>
+<!-- figure d12-dsu-percolation from figs/D12/d12-dsu-percolation.py, function percolation; fig:dsu-percolation -->
+<metadata id="m3-figure">{"name": "d12-dsu-percolation", "source": "figs/D12/d12-dsu-percolation.py", "function": "percolation", "labels": ["fig:dsu-percolation"], "sha256": "ae2d234a6dd498f7c5852647528a5f1a5ff19337be4efe9c205ea8b92c6a6204", "alt": "Three square grids of 40 by 40 cells side by side, for p = 0.45, 0.59 and 0.70. Open cells are coloured and closed cells are white. At 0.45 the open cells form many small clusters in light colours and a dark largest cluster that does not cross the square. At 0.59 the dark cluster is thin and branched, and it reaches from the top edge to the bottom edge. At 0.70 nearly all open cells are dark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

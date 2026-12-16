@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.83pt" height="178.07pt" viewBox="0 0 359.83 178.07">
-<!-- figure d12-ufd-kruskal from figs/D12/d12-ufd-kruskal.py, function kruskal; fig:ufd-kruskal -->
-<metadata id="m3-figure">{"name": "d12-ufd-kruskal", "source": "figs/D12/d12-ufd-kruskal.py", "function": "kruskal", "labels": ["fig:ufd-kruskal"], "sha256": "3e7bf8b4b38041170850d03edf53e263d413692ca1b862fed341b440777d440a", "alt": "Two panels, each an 8 by 8 grid of dots with the grid edges in light grey. On the left, the 40 lightest tree edges, which form five trees of 21, 14, 6, 2 and 2 vertices, each in its own colour; 19 dots are single and grey. On the right, the 63 edges of the minimum spanning tree in black, which join all 64 dots without a cycle."}</metadata>
+<!-- figure d12-dsu-kruskal from figs/D12/d12-dsu-kruskal.py, function kruskal; fig:dsu-kruskal -->
+<metadata id="m3-figure">{"name": "d12-dsu-kruskal", "source": "figs/D12/d12-dsu-kruskal.py", "function": "kruskal", "labels": ["fig:dsu-kruskal"], "sha256": "d68704ecb2423464929c2a8f226bb436eeaa3ab6154b5ff9407b6a46ec4494a4", "alt": "Two panels, each an 8 by 8 grid of dots with the grid edges in light grey. On the left, the 40 lightest tree edges, which form five trees of 21, 14, 6, 2 and 2 vertices, each in its own colour; 19 dots are single and grey. On the right, the 63 edges of the minimum spanning tree in black, which join all 64 dots without a cycle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

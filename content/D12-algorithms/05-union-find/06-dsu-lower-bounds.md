@@ -4,7 +4,7 @@ title: Variants and lower bounds
 
 Path compression climbs each path twice: once to find the root and once to change the parents. Two variants change the parents in the first climb. Path halving makes every other node of the path a child of its grandparent. Path splitting makes every node of the path a child of its grandparent.
 
-::: algorithm alg:ufd-halving (Find with path halving)
+::: algorithm alg:dsu-halving (Find with path halving)
 Input: an element $x$ of a disjoint-set forest.
 
 1. while $p(x) \neq x$:
@@ -31,9 +31,9 @@ for f.parent[x] != x {
 return x
 ```
 
-R. E. Tarjan and J. van Leeuwen proved that path halving and path splitting with union by rank keep the bound $O(m \, \alpha(n))$ of @thm:ufd-alpha [@tarjan1984]. They also proved the same bounds for union by size, the rule of D1. @exr:ufd-halving-log-star proves the weaker bound $O(m \log^{*} n)$ for path halving, with the blocks of @sec:ufd-log-star.
+R. E. Tarjan and J. van Leeuwen proved that path halving and path splitting with union by rank keep the bound $O(m \, \alpha(n))$ of @thm:dsu-alpha [@tarjan1984]. They also proved the same bounds for union by size, the rule of D1. @exr:dsu-halving-log-star proves the weaker bound $O(m \log^{*} n)$ for path halving, with the blocks of @sec:dsu-log-star.
 
-Path compression without union by rank is also fast, and Tarjan and van Leeuwen analysed it as well [@tarjan1984]. @exr:ufd-compression-only proves the bound $O(m \log n)$ for it. The opening figure shows that such a structure is slower than with ranks, but only by a small factor on random unions.
+Path compression without union by rank is also fast, and Tarjan and van Leeuwen analysed it as well [@tarjan1984]. @exr:dsu-compression-only proves the bound $O(m \log n)$ for it. The opening figure shows that such a structure is slower than with ranks, but only by a small factor on random unions.
 
 ## Lower bounds
 
@@ -41,17 +41,17 @@ Is the factor $\alpha(n)$ needed, or can a better analysis remove it? The answer
 
 A pointer algorithm keeps the sets in nodes that point to other nodes. Each element has a node, and a find must follow pointers from the node of the element to the node of the name of its set. The forests of this chapter are pointer algorithms. Tarjan's theorem needs a condition called separability, which roughly says that the nodes of different sets do not point to each other. All the forests of this chapter satisfy it.
 
-::: theorem thm:ufd-lower-bound (Lower bounds for disjoint sets)
+::: theorem thm:dsu-lower-bound (Lower bounds for disjoint sets)
 1. Each separable pointer algorithm for the disjoint-set problem needs $\Omega(m \, \alpha(m, n))$ steps for some sequence of $n - 1$ unions and $m \geq n$ finds on $n$ elements [@tarjan1979].
 2. In the cell probe model with cells of $\log_2 n$ bits, each disjoint-set structure needs $\Omega(m \, \alpha(m, n))$ cell probes for some sequence of $m \geq n$ operations on $n$ elements [@fredman1989].
 :::
 
-The cell probe model counts only the reads and writes of memory cells, and the rest of the computation is free. So the second bound holds for all structures on a word RAM with words of $\log_2 n$ bits, including those that compute addresses by arithmetic. Tarjan's paper of 1975 also proves the upper bound $O(m \, \alpha(m, n))$ for $m \geq n$ [@tarjan1975], the sharper form of @thm:ufd-alpha. So union by rank with path compression is optimal up to a constant factor.
+The cell probe model counts only the reads and writes of memory cells, and the rest of the computation is free. So the second bound holds for all structures on a word RAM with words of $\log_2 n$ bits, including those that compute addresses by arithmetic. Tarjan's paper of 1975 also proves the upper bound $O(m \, \alpha(m, n))$ for $m \geq n$ [@tarjan1975], the sharper form of @thm:dsu-alpha. So union by rank with path compression is optimal up to a constant factor.
 
 The proofs of the lower bounds construct hard sequences of unions and finds, and they take many pages. R. Seidel and M. Sharir found a shorter proof of the upper bound in 2005 [@seidel2005]. It splits the forest into a top part and a bottom part by rank, and it bounds the cost of the finds in each part by a recurrence. That analysis is called top-down. Repeated splits lead to the same $O(m \, \alpha(n))$ bound.
 
-::: check chk:ufd-lower-bounds
+::: check chk:dsu-lower-bounds
 1. Run path halving from $x_0$ on the path $x_0, x_1, \dots, x_5$ with the root $x_5$. Which parents change?
-2. Why does the bound of @thm:ufd-lower-bound not contradict the bound $O(1)$ for one find in the lists of @sec:ufd-problem?
+2. Why does the bound of @thm:dsu-lower-bound not contradict the bound $O(1)$ for one find in the lists of @sec:dsu-problem?
 3. Does the cell probe model count the comparisons of ranks?
 :::

@@ -18,9 +18,9 @@ for _, e := range sorted { // the edges by increasing weight
 }
 ```
 
-The loop does $n$ MakeSet operations and $m$ unions, so it costs $O(m \, \alpha(n))$ by @thm:ufd-alpha. The sort costs $O(m \log m)$ steps and dominates. So Kruskal's algorithm takes $O(m \log m)$ steps, and $O(m \, \alpha(n))$ steps if the edges come sorted. @fig:ufd-kruskal shows the trees of the forest during a run on a grid.
+The loop does $n$ MakeSet operations and $m$ unions, so it costs $O(m \, \alpha(n))$ by @thm:dsu-alpha. The sort costs $O(m \log m)$ steps and dominates. So Kruskal's algorithm takes $O(m \log m)$ steps, and $O(m \, \alpha(n))$ steps if the edges come sorted. @fig:dsu-kruskal shows the trees of the forest during a run on a grid.
 
-::: figure fig:ufd-kruskal {fig=d12-ufd-kruskal width=0.9}
+::: figure fig:dsu-kruskal {fig=d12-dsu-kruskal width=0.9}
 Kruskal's algorithm on an 8 by 8 grid graph with random weights. On the left, the forest after the first 40 edges of the tree, with each tree in its own colour and the single vertices in grey. On the right, the minimum spanning tree with its 63 edges.
 :::
 
@@ -28,7 +28,7 @@ Kruskal's algorithm on an 8 by 8 grid graph with random weights. On the left, th
 
 In a rooted tree, the least common ancestor of two nodes $u$ and $v$ is the deepest node that is an ancestor of both. A node is an ancestor of itself. In the offline problem, the tree and a list of $q$ pairs are given in advance, and the answers may come in any order. The following algorithm visits the tree once in depth-first order. CLRS calls it Tarjan's offline algorithm [@cormen2022, Problem 19-3]. It keeps the nodes of each finished subtree in a set, together with the ancestor $\mathrm{anc}$ that names the set.
 
-::: algorithm alg:ufd-offline-lca (Offline least common ancestors)
+::: algorithm alg:dsu-offline-lca (Offline least common ancestors)
 Input: a rooted tree with $n$ nodes, and a list of pairs $\{u, v\}$ of nodes.
 
 1. Visit($u$):
@@ -60,8 +60,8 @@ for _, i := range ask[u] {
 }
 ```
 
-::: theorem thm:ufd-lca (Offline least common ancestors)
-@alg:ufd-offline-lca gives the least common ancestor of each pair of the list. For a tree of $n$ nodes and $q$ pairs, it takes $O((n + q) \, \alpha(n))$ steps.
+::: theorem thm:dsu-lca (Offline least common ancestors)
+@alg:dsu-offline-lca gives the least common ancestor of each pair of the list. For a tree of $n$ nodes and $q$ pairs, it takes $O((n + q) \, \alpha(n))$ steps.
 :::
 
 ::: proof
@@ -71,7 +71,7 @@ The claim holds after line 2, when $u$ becomes $a_d$ with $S_d = \{u\}$. When Vi
 
 Now take the pair $\{u, v\}$ in line 8. There $u = a_d$ and $v$ is finished. Let $v$ lie in $S_i$. If $i = d$, then $v$ lies in the subtree of $u$, and the answer is $u$. If $i < d$, then $v$ lies in the subtree of $a_i$ but not in the subtree of its child $a_{i+1}$, which holds $u$. In both cases $a_i$ is the least common ancestor. Each pair gets its answer at the end of the visit of its second node, since the first node is then finished.
 
-The visit costs $O(n + q)$ steps outside the forest. The forest does $n$ MakeSet operations, $n - 1$ unions and at most $n - 1 + q$ further finds. By @thm:ufd-alpha, these cost $O((n + q) \, \alpha(n))$ steps.
+The visit costs $O(n + q)$ steps outside the forest. The forest does $n$ MakeSet operations, $n - 1$ unions and at most $n - 1 + q$ further finds. By @thm:dsu-alpha, these cost $O((n + q) \, \alpha(n))$ steps.
 :::
 
 A. V. Aho, J. E. Hopcroft and J. D. Ullman also solved the offline problem with disjoint sets in 1976 [@aho1976].
@@ -82,7 +82,7 @@ Open each site of an $L$ by $L$ grid with the probability $p$, independently. Tw
 
 M. E. J. Newman and R. M. Ziff opened the sites one at a time in a random order and kept the clusters in a disjoint-set forest [@newman2000]. Each new open site joins its open neighbours by unions. Two extra elements stand for the top row and the bottom row, so one test tells whether a cluster crosses.
 
-::: algorithm alg:ufd-percolation (Percolation threshold of one run)
+::: algorithm alg:dsu-percolation (Percolation threshold of one run)
 Input: the size $L$ of a grid with $L^2$ sites.
 
 1. make a set for each site, and two sets $\mathit{top}$ and $\mathit{bottom}$
@@ -117,18 +117,18 @@ for k, x := range rnd.Perm(L * L) { // open the sites in a random order
 }
 ```
 
-A run costs $O(L^2 \, \alpha(L^2))$ steps, so it costs about one step for each site. It returns the fraction of open sites at the moment when the first crossing appears. The mean of this fraction over many runs estimates $p_c$. Newman and Ziff found $p_c \approx 0.59274621$ for this grid [@newman2000]. @fig:ufd-percolation shows the clusters at three values of $p$, and @exr:ufd-percolation-compute estimates $p_c$ from 1,000 runs.
+A run costs $O(L^2 \, \alpha(L^2))$ steps, so it costs about one step for each site. It returns the fraction of open sites at the moment when the first crossing appears. The mean of this fraction over many runs estimates $p_c$. Newman and Ziff found $p_c \approx 0.59274621$ for this grid [@newman2000]. @fig:dsu-percolation shows the clusters at three values of $p$, and @exr:dsu-percolation-compute estimates $p_c$ from 1,000 runs.
 
-::: figure fig:ufd-percolation {fig=d12-ufd-percolation width=0.9}
+::: figure fig:dsu-percolation {fig=d12-dsu-percolation width=0.9}
 A 40 by 40 grid with the sites opened in one random order, at the densities $p = 0.45$, $0.59$ and $0.70$. The open sites have the colours of their clusters, as union-find finds them, and the largest cluster is dark. At $p = 0.45$ the clusters are small. At $p = 0.59$, near $p_c$, the largest cluster is thin, but it crosses from top to bottom. At $p = 0.70$ one cluster holds most open sites.
 :::
 
 ## Components of an image
 
-A black and white image is a grid of pixels, and the black pixels that share a side form regions. The same unions label the regions. Join each black pixel to its black neighbours on the right and below, then name each pixel by the root of its tree. The function `Clusters` of examples/D12/unionfind does this, and @fig:ufd-percolation was coloured by it. It visits each pixel twice, and it costs $O(N \, \alpha(N))$ steps for $N$ pixels.
+A black and white image is a grid of pixels, and the black pixels that share a side form regions. The same unions label the regions. Join each black pixel to its black neighbours on the right and below, then name each pixel by the root of its tree. The function `Clusters` of examples/D12/unionfind does this, and @fig:dsu-percolation was coloured by it. It visits each pixel twice, and it costs $O(N \, \alpha(N))$ steps for $N$ pixels.
 
-::: check chk:ufd-applications
+::: check chk:dsu-applications
 1. Kruskal's algorithm runs on a graph whose edges come sorted by weight. What is its cost?
-2. In @alg:ufd-offline-lca for a path $1, 2, 3$ with the root 1, when is the pair $\{1, 3\}$ answered, and what is the answer?
-3. Why does @alg:ufd-percolation need the two extra sets, and not a search of the top row?
+2. In @alg:dsu-offline-lca for a path $1, 2, 3$ with the root 1, when is the pair $\{1, 3\}$ answered, and what is the answer?
+3. Why does @alg:dsu-percolation need the two extra sets, and not a search of the top row?
 :::

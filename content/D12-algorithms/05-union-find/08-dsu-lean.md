@@ -2,13 +2,13 @@
 title: Union-find in Lean
 ---
 
-## Disjoint sets and Ackermann's function in Lean {#sec:ufd-lean-link link=F4}
+## Disjoint sets and Ackermann's function in Lean {#sec:dsu-lean-link link=F4}
 
 This section links the chapter to F4, and the rest of the book does not depend on it. The library Batteries has a disjoint-set forest with union by rank and path compression, and Mathlib has a form of Ackermann's function. The listings below compile as one file with the header `import Mathlib` and `set_option autoImplicit false`, under Lean 4.36.0. The bounds $O(m \log^{*} n)$ and $O(m \, \alpha(n))$ are not in the libraries.
 
 ## The structure of Batteries
 
-`Batteries.UnionFind` keeps an array of nodes, each with a parent and a rank. The structure also holds two proofs: each parent is an index of the array, and each rank is less than the rank of the parent. The second proof is property 1 of @prop:ufd-rank-properties. The operations have these types:
+`Batteries.UnionFind` keeps an array of nodes, each with a parent and a rank. The structure also holds two proofs: each parent is an index of the array, and each rank is less than the rank of the parent. The second proof is property 1 of @prop:dsu-rank-properties. The operations have these types:
 
 ```lean
 UnionFind.union : (self : UnionFind) → Fin self.size → Fin self.size → UnionFind
@@ -44,7 +44,7 @@ example (u : UnionFind) (i : ℕ) (h : u.parent i ≠ i) : u.rank i < u.rank (u.
 
 ## Ackermann's function
 
-The next listing defines $A_k(j)$ as in @def:ufd-ackermann. The notation `f^[i]` is the $i$-th iterate of `f`. It proves the formulas for $A_1$ and $A_2$ of @prop:ufd-ackermann-values, and computes $\alpha(n)$ for the values of @sec:ufd-ackermann.
+The next listing defines $A_k(j)$ as in @def:dsu-ackermann. The notation `f^[i]` is the $i$-th iterate of `f`. It proves the formulas for $A_1$ and $A_2$ of @prop:dsu-ackermann-values, and computes $\alpha(n)$ for the values of @sec:dsu-ackermann.
 
 ```lean
 /-- Ackermann's function in the form of the chapter. -/
@@ -73,7 +73,7 @@ def alpha (n : ℕ) : ℕ := ((List.range 4).find? (fun k => n ≤ A k 1)).getD 
 #eval [1, 2, 3, 4, 7, 8, 2047, 2048].map alpha   -- [0, 0, 1, 2, 2, 3, 3, 4]
 ```
 
-`Nat.succ_iterate` says that $j + 1$ applied $i$ times gives $j + i$. The proof of `A_one_iterate` is the induction of @prop:ufd-ackermann-values, with the identity $A_1^{(i)}(j) + 1 = 2^i(j + 1)$ that avoids subtraction. The function `alpha` does not compute $A_4(1)$, which no computer could hold.
+`Nat.succ_iterate` says that $j + 1$ applied $i$ times gives $j + i$. The proof of `A_one_iterate` is the induction of @prop:dsu-ackermann-values, with the identity $A_1^{(i)}(j) + 1 = 2^i(j + 1)$ that avoids subtraction. The function `alpha` does not compute $A_4(1)$, which no computer could hold.
 
 ## The function of Mathlib
 
@@ -86,4 +86,4 @@ Mathlib's `ack` has two arguments: `ack 0 n = n + 1`, `ack (m + 1) 0 = ack m 1` 
 #eval (ack 3 5, ack 4 0)   -- (253, 13)
 ```
 
-`ack_three` gives the row 3 in closed form, and `ack_strictMono_left` says that each column grows strictly with the row, like property 2 of @prop:ufd-ackermann-values for $j \ge 1$. `not_primrec₂_ack` is the theorem of @sec:ufd-ackermann: `ack` is not a primitive recursive function of two arguments. Its proof in Mathlib shows that each primitive recursive function lies below some row of `ack`.
+`ack_three` gives the row 3 in closed form, and `ack_strictMono_left` says that each column grows strictly with the row, like property 2 of @prop:dsu-ackermann-values for $j \ge 1$. `not_primrec₂_ack` is the theorem of @sec:dsu-ackermann: `ack` is not a primitive recursive function of two arguments. Its proof in Mathlib shows that each primitive recursive function lies below some row of `ack`.

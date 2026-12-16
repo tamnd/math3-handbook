@@ -3055,19 +3055,19 @@
   forms:
     en: [disjoint-set structures, union-find, union-find structure]
     vi: [cấu trúc hợp và tìm]
-  home: D12/05-union-find/01-ufd-problem
+  home: D12/05-union-find/01-dsu-problem
   prerequisites: [partition, rooted-tree, amortized-cost]
 - id: union-by-rank
   term:
     en: union by rank
     vi: hợp theo hạng
-  home: D12/05-union-find/02-ufd-rank
+  home: D12/05-union-find/02-dsu-rank
   prerequisites: [disjoint-set-structure]
 - id: path-compression
   term:
     en: path compression
     vi: nén đường đi
-  home: D12/05-union-find/03-ufd-log-star
+  home: D12/05-union-find/03-dsu-log-star
   prerequisites: [disjoint-set-structure, union-by-rank]
 - id: iterated-logarithm
   term:
@@ -3075,7 +3075,7 @@
     vi: lôgarit lặp
   forms:
     en: [iterated logarithms, log star]
-  home: D12/05-union-find/03-ufd-log-star
+  home: D12/05-union-find/03-dsu-log-star
   prerequisites: [logarithm, function-iterate]
 - id: ackermann-function
   term:
@@ -3083,13 +3083,13 @@
     vi: hàm Ackermann
   forms:
     en: [Ackermann function]
-  home: D12/05-union-find/04-ufd-ackermann
+  home: D12/05-union-find/04-dsu-ackermann
   prerequisites: [function-iterate, iterated-logarithm]
 - id: inverse-ackermann-function
   term:
     en: inverse Ackermann function
     vi: hàm Ackermann ngược
-  home: D12/05-union-find/04-ufd-ackermann
+  home: D12/05-union-find/04-dsu-ackermann
   prerequisites: [ackermann-function]
 - id: plane-dual-graph
   term:

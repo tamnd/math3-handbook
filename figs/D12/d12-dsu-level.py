@@ -1,4 +1,4 @@
-"""D12, Chapter 5, fig:ufd-level. The level and the iteration of a node of rank 2 whose parent has rank 20.
+"""D12, Chapter 5, fig:dsu-level. The level and the iteration of a node of rank 2 whose parent has rank 20.
 
 The program computes A_k by its definition, A_0(j) = j + 1 and A_k(j) = A_{k-1}^{(j+1)}(j). It finds the level, the
 largest k with A_k(2) <= 20, and the iteration, the largest i with A_level^{(i)}(2) <= 20. It checks the numbers of
@@ -41,7 +41,7 @@ def hop(c, a, b, h, color, dash="solid"):
     c.path(pts, color=color, width=style.VECTOR, dash=dash, arrow="->")
 
 
-@figure("d12-ufd-level", size=(FULL, 1.7), alt=ALT, aspect="auto")
+@figure("d12-dsu-level", size=(FULL, 1.7), alt=ALT, aspect="auto")
 def level(c):
     c.number_line(0, 24, step=1, every=5, arrows="->", over=0.6)
     for i in range(3):

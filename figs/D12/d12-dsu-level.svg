@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="118.18pt" viewBox="0 0 377.47 118.18">
-<!-- figure d12-ufd-level from figs/D12/d12-ufd-level.py, function level; fig:ufd-level -->
-<metadata id="m3-figure">{"name": "d12-ufd-level", "source": "figs/D12/d12-ufd-level.py", "function": "level", "labels": ["fig:ufd-level"], "sha256": "493e8a7543d62f68cbc5e787b595b7e37bfb94fe40a21f17153126634bee27ba", "alt": "A line of ranks from 0 to 24 with a dot for x at 2 and a dot for its parent at 20. Above the line, three arcs jump with the steps of A_1 from 2 to 5, from 5 to 11, and from 11 to 23; the first two stay left of 20, the third passes it and is dashed. Below the line, an arc from 2 to 3 marks A_0(2) = 3, and a dashed arc from 2 to 23 marks A_2(2) = 23, past the parent."}</metadata>
+<!-- figure d12-dsu-level from figs/D12/d12-dsu-level.py, function level; fig:dsu-level -->
+<metadata id="m3-figure">{"name": "d12-dsu-level", "source": "figs/D12/d12-dsu-level.py", "function": "level", "labels": ["fig:dsu-level"], "sha256": "e90705c901aff2b9619e05cafff1903674e8f9d4ce52eaa9a1ecbc5f912e8c92", "alt": "A line of ranks from 0 to 24 with a dot for x at 2 and a dot for its parent at 20. Above the line, three arcs jump with the steps of A_1 from 2 to 5, from 5 to 11, and from 11 to 23; the first two stay left of 20, the third passes it and is dashed. Below the line, an arc from 2 to 3 marks A_0(2) = 3, and a dashed arc from 2 to 23 marks A_2(2) = 23, past the parent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,4 +1,4 @@
-"""D12, Chapter 5, fig:ufd-rank-blocks. The ranks 0 to 65536 cut into the blocks of log*.
+"""D12, Chapter 5, fig:dsu-rank-blocks. The ranks 0 to 65536 cut into the blocks of log*.
 
 The rank r >= 1 lies in the block log* r, and the rank 0 in the block 0. The program computes log* r for each r up to
 65536 and checks that the block j >= 1 is the interval from t(j-1)+1 to t(j), with t(0) = 1 and t(j) = 2^t(j-1). It
@@ -45,7 +45,7 @@ ALT = ("A horizontal bar cut into five blocks, numbered 0 to 4. Block 0 holds th
        "the charges to each node, 1, 2, 4, 16 and 65536.")
 
 
-@figure("d12-ufd-rank-blocks", size=(FULL, 1.3), alt=ALT, aspect="auto")
+@figure("d12-dsu-rank-blocks", size=(FULL, 1.3), alt=ALT, aspect="auto")
 def blocks(c):
     for j in range(5):
         a, b = EDGE[j], EDGE[j + 1]

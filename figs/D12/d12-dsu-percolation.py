@@ -1,4 +1,4 @@
-"""D12, Chapter 5, fig:ufd-percolation. The clusters of open sites on a 40 by 40 grid at three densities.
+"""D12, Chapter 5, fig:dsu-percolation. The clusters of open sites on a 40 by 40 grid at three densities.
 
 The program opens the sites of the grid in one random order, from random.Random(7), and stops after the first
 round(p * 1600) sites for p = 0.45, 0.59 and 0.70. It joins each open site to its open neighbours on the right and
@@ -86,7 +86,7 @@ def draw(c, state, p):
     c.label((L / 2, 0), f"p = {p:.2f}", pos="above", size="footnotesize")
 
 
-@figure("d12-ufd-percolation", size=(FULL, 1.95), panels=3, alt=ALT)
+@figure("d12-dsu-percolation", size=(FULL, 1.95), panels=3, alt=ALT)
 def percolation(a, b, c):
     for canvas, state, p in zip((a, b, c), STATES, PS):
         draw(canvas, state, p)

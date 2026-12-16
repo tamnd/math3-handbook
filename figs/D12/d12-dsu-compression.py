@@ -1,7 +1,7 @@
-"""D12, Chapter 5, fig:ufd-compression. A find with path compression on a path of five nodes.
+"""D12, Chapter 5, fig:dsu-compression. A find with path compression on a path of five nodes.
 
 The path is x_0, x_1, x_2, x_3, x_4 with the root x_4, and the subtree T_i hangs off x_i for i < 4. The program runs the
-two loops of Algorithm alg:ufd-find on the parent array of the path: the first climbs to the root, the second sets the
+two loops of Algorithm alg:dsu-find on the parent array of the path: the first climbs to the root, the second sets the
 parent of each node of the path to the root. It checks that afterwards each x_i with i < 4 is a child of x_4, that the
 find returned x_4, that the ranks grow along the old path, and that the ranks do not change.
 """
@@ -40,7 +40,7 @@ def subtree(c, p, i, dx):
     c.label((x + dx, y - 0.95 * DY - 0.12), f"T_{i}", pos="center", size="scriptsize")
 
 
-@figure("d12-ufd-compression", size=(FULL, 2.2), panels=2, alt=ALT)
+@figure("d12-dsu-compression", size=(FULL, 2.2), panels=2, alt=ALT)
 def compression(left, right):
     pos = {i: (0.42 * i, i * DY) for i in range(5)}
     for i in range(4):

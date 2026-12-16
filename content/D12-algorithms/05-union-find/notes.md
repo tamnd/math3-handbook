@@ -14,4 +14,4 @@ Chapters 6, 7 and 9 import the package `unionfind`. Chapter 7 uses it for Kruska
 
 ## Other books
 
-T. H. Cormen, C. E. Leiserson, R. L. Rivest and C. Stein [@cormen2022, Chapter 19] treat disjoint-set forests, and their proof of the bound with $\alpha(n)$ is the one of @sec:ufd-alpha. D. E. Knuth [@knuth1997, Section 2.3.3] treats the algorithm of Galler and Fischer for equivalence relations.
+T. H. Cormen, C. E. Leiserson, R. L. Rivest and C. Stein [@cormen2022, Chapter 19] treat disjoint-set forests, and their proof of the bound with $\alpha(n)$ is the one of @sec:dsu-alpha. D. E. Knuth [@knuth1997, Section 2.3.3] treats the algorithm of Galler and Fischer for equivalence relations.

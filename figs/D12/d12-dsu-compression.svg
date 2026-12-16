@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.14pt" height="154.8pt" viewBox="0 0 323.14 154.8">
-<!-- figure d12-ufd-compression from figs/D12/d12-ufd-compression.py, function compression; fig:ufd-compression -->
-<metadata id="m3-figure">{"name": "d12-ufd-compression", "source": "figs/D12/d12-ufd-compression.py", "function": "compression", "labels": ["fig:ufd-compression"], "sha256": "709354095226cdc2b4e04742482cc9e8bdf740c840583cfd657ddfdf1175d435", "alt": "Two panels. On the left, a path of five circles x0 to x4 climbs from the bottom left to the root x4 at the top; the ranks 1, 2, 3, 5 and 6 are in the circles, and a small triangle T0 to T3 hangs below and to the right of each of x0 to x3. On the right, after the find, x0, x1, x2 and x3 sit in a row as children of the root x4, each with its triangle below it."}</metadata>
+<!-- figure d12-dsu-compression from figs/D12/d12-dsu-compression.py, function compression; fig:dsu-compression -->
+<metadata id="m3-figure">{"name": "d12-dsu-compression", "source": "figs/D12/d12-dsu-compression.py", "function": "compression", "labels": ["fig:dsu-compression"], "sha256": "b2c36fcbffc5c87230748ae5a95f03105da8a5e77949e2df1ea97d034bc29dab", "alt": "Two panels. On the left, a path of five circles x0 to x4 climbs from the bottom left to the root x4 at the top; the ranks 1, 2, 3, 5 and 6 are in the circles, and a small triangle T0 to T3 hangs below and to the right of each of x0 to x3. On the right, after the find, x0, x1, x2 and x3 sit in a row as children of the root x4, each with its triangle below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

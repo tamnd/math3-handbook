@@ -1,5 +1,5 @@
 title: 'Union-find and the inverse Ackermann bound'
 budget: 28
 concepts: [disjoint-set-structure, union-by-rank, path-compression, iterated-logarithm, ackermann-function, inverse-ackermann-function]
-figures: [d12-ufd-opening, d12-ufd-forest, d12-ufd-compression, d12-ufd-rank-blocks, d12-ufd-ackermann, d12-ufd-level, d12-ufd-kruskal, d12-ufd-percolation]
+figures: [d12-dsu-opening, d12-dsu-forest, d12-dsu-compression, d12-dsu-rank-blocks, d12-dsu-ackermann, d12-dsu-level, d12-dsu-kruskal, d12-dsu-percolation]
 sources: [tarjan1975, hopcroft1973b, tarjan1979, tarjan1984, fredman1989, seidel2005, ackermann1928, galler1964, kruskal1956, aho1976, broadbent1957, newman2000, cormen2022, knuth1997]

@@ -6,7 +6,7 @@ Kruskal's algorithm (@alg:kruskal) takes the edges of a graph in the order of th
 
 ## Operations on disjoint sets
 
-::: definition def:ufd-disjoint-sets (Disjoint-set structure)
+::: definition def:dsu-disjoint-sets (Disjoint-set structure)
 A **disjoint-set structure** keeps a family of disjoint sets. Each set has one of its elements as its representative. The structure has three operations:
 
 1. $\mathrm{MakeSet}(x)$ adds the new set $\{x\}$, for an element $x$ that is in no set yet;
@@ -42,7 +42,7 @@ l.members[a] = append(l.members[a], l.members[b]...)
 l.members[b] = nil
 ```
 
-::: proposition prop:ufd-lists (Lists with the smaller list relabelled)
+::: proposition prop:dsu-lists (Lists with the smaller list relabelled)
 With linked lists and the rule that the shorter list is relabelled, a sequence of $m$ operations that contains $n$ MakeSet operations costs $O(m + n \log n)$ steps.
 :::
 
@@ -52,8 +52,8 @@ A MakeSet and a Find cost $O(1)$ steps each. A union costs $O(1)$ steps plus one
 
 The bound is tight for this structure. Start with $n = 2^k$ sets of one element and join them in pairs, then the pairs in pairs, and so on, as in a tournament. Each of the $k$ rounds relabels $n/2$ elements, so the $n - 1$ unions relabel $\frac{n}{2} \log_2 n$ elements. The rest of the chapter replaces the lists by trees, in which a union is cheap and a find does the work.
 
-::: check chk:ufd-problem
+::: check chk:dsu-problem
 1. Start from the sets $\{1\}, \dots, \{6\}$ and do $\mathrm{Union}(1, 2)$, $\mathrm{Union}(3, 4)$, $\mathrm{Union}(2, 4)$ and $\mathrm{Union}(5, 6)$. Which sets are left?
-2. In the lists of @prop:ufd-lists, how many relabels do the unions of question 1 make?
+2. In the lists of @prop:dsu-lists, how many relabels do the unions of question 1 make?
 3. Which questions of Kruskal's algorithm are finds, and which steps are unions?
 :::

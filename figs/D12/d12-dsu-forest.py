@@ -1,4 +1,4 @@
-"""D12, Chapter 5, fig:ufd-forest. A forest before and after two unions by rank.
+"""D12, Chapter 5, fig:dsu-forest. A forest before and after two unions by rank.
 
 The program builds the forest on the elements 0 to 7 from singletons by union by rank: Union(1, 2), Union(0, 3),
 Union(0, 1) and Union(4, 5). That is the left panel: a tree of rank 2 with root 0, a tree of rank 1 with root 4, and
@@ -77,7 +77,7 @@ def draw(c, state, pos, new):
         c.label((xx, yy * DY), str(rk[x]), pos="center", size="footnotesize")
 
 
-@figure("d12-ufd-forest", size=(FULL, 1.75), panels=2, alt=ALT)
+@figure("d12-dsu-forest", size=(FULL, 1.75), panels=2, alt=ALT)
 def forest(before, after):
     draw(before, BEFORE, POS_BEFORE, ())
     before.text((2.1, 0.55), "before", size="footnotesize")

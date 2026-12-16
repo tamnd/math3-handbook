@@ -1,4 +1,4 @@
-"""D12, Chapter 5, fig:ufd-opening. The mean length of a find path during random unions, for three variants.
+"""D12, Chapter 5, fig:dsu-opening. The mean length of a find path during random unions, for three variants.
 
 The program starts with n = 10^6 singletons and does 2n unions of random pairs (x, y). Each union runs Find(x) and
 Find(y) and links the two roots. It counts the nodes on each find path, root included, and takes the mean over each
@@ -62,7 +62,7 @@ ALT = ("A plot of the mean number of nodes on a find path against the number of 
        "for both rules rises to about 2.1 and stays near 2.")
 
 
-@figure("d12-ufd-opening", size=(FULL, 2.4), alt=ALT, aspect="auto")
+@figure("d12-dsu-opening", size=(FULL, 2.4), alt=ALT, aspect="auto")
 def opening(c):
     c.axes(0, 2.0, 0, YMAX, xlabel=r"\text{unions } (10^6)", ylabel="", xticks=[0.5, 1.0, 1.5, 2.0],
            yticks=[1, 2, 3, 4, 5, 6], over=0.08, grid=True)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.32pt" height="86pt" viewBox="0 0 371.32 86">
-<!-- figure d12-ufd-rank-blocks from figs/D12/d12-ufd-rank-blocks.py, function blocks; fig:ufd-rank-blocks -->
-<metadata id="m3-figure">{"name": "d12-ufd-rank-blocks", "source": "figs/D12/d12-ufd-rank-blocks.py", "function": "blocks", "labels": ["fig:ufd-rank-blocks"], "sha256": "ece52755a5f490e887de301d4a09c322df35bcc6098a294bfa8a85889d41ca0b", "alt": "A horizontal bar cut into five blocks, numbered 0 to 4. Block 0 holds the ranks 0 and 1, block 1 the rank 2, block 2 the ranks 3 and 4, block 3 the ranks 5 to 16, and block 4 the ranks 17 to 65536. Two rows under the bar give for each block the bound on its nodes, n, n/2, n/4, n/16 and n/65536, and the bound on the charges to each node, 1, 2, 4, 16 and 65536."}</metadata>
+<!-- figure d12-dsu-rank-blocks from figs/D12/d12-dsu-rank-blocks.py, function blocks; fig:dsu-rank-blocks -->
+<metadata id="m3-figure">{"name": "d12-dsu-rank-blocks", "source": "figs/D12/d12-dsu-rank-blocks.py", "function": "blocks", "labels": ["fig:dsu-rank-blocks"], "sha256": "ff839671eb80b50ce310bb12ff05031d50dc3759ed60e432b1833818ca8fe56c", "alt": "A horizontal bar cut into five blocks, numbered 0 to 4. Block 0 holds the ranks 0 and 1, block 1 the rank 2, block 2 the ranks 3 and 4, block 3 the ranks 5 to 16, and block 4 the ranks 17 to 65536. Two rows under the bar give for each block the bound on its nodes, n, n/2, n/4, n/16 and n/65536, and the bound on the charges to each node, 1, 2, 4, 16 and 65536."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

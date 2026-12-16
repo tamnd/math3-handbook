@@ -1,4 +1,4 @@
-"""D12, Chapter 5, fig:ufd-kruskal. Kruskal's algorithm on an 8 by 8 grid graph with random weights.
+"""D12, Chapter 5, fig:dsu-kruskal. Kruskal's algorithm on an 8 by 8 grid graph with random weights.
 
 The 112 edges of the grid get weights from random.Random(1062). The program sorts them and runs Kruskal's algorithm
 with union by rank and path compression. The left panel is the forest of the first 40 tree edges: each tree with two
@@ -99,7 +99,7 @@ def draw(c, edges, colored):
         c.point(xy(v), color=COLOR.get(v, "muted") if colored else "ink", r=1.9)
 
 
-@figure("d12-ufd-kruskal", size=(FULL, 2.5), panels=2, alt=ALT)
+@figure("d12-dsu-kruskal", size=(FULL, 2.5), panels=2, alt=ALT)
 def kruskal(left, right):
     draw(left, TREE[:40], True)
     draw(right, TREE, False)

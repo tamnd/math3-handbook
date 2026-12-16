@@ -1,4 +1,4 @@
-"""D12, Chapter 5, fig:ufd-ackermann. The values A_k(j) for k <= 3 and j <= 6 on a log* scale.
+"""D12, Chapter 5, fig:dsu-ackermann. The values A_k(j) for k <= 3 and j <= 6 on a log* scale.
 
 A_0(j) = j + 1 and A_k(j) = A_{k-1}^{(j+1)}(j). The program computes A_0, A_1 and A_2 exactly and checks the closed
 forms A_1(j) = 2j + 1 and A_2(j) = 2^(j+1)(j+1) - 1 and the values A_3(0) = 1 and A_3(1) = 2047. Larger values are
@@ -80,7 +80,7 @@ ALT = ("A plot of the smooth log star of A_k(j) against j from 0 to 6, with one 
        "top points up to A_4(1), whose value on this scale is about 2050.")
 
 
-@figure("d12-ufd-ackermann", size=(FULL, 2.4), alt=ALT, aspect="auto")
+@figure("d12-dsu-ackermann", size=(FULL, 2.4), alt=ALT, aspect="auto")
 def ackermann(c):
     c.axes(0, 6.4, 0, YMAX, xlabel="j", ylabel="", xticks=list(J), yticks=[0, 2, 4, 6, 8, 10], over=0.15,
            grid=True)

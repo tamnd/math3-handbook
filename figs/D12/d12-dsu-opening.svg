@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.77pt" height="164.46pt" viewBox="0 0 371.77 164.46">
-<!-- figure d12-ufd-opening from figs/D12/d12-ufd-opening.py, function opening; fig:ufd-opening -->
-<metadata id="m3-figure">{"name": "d12-ufd-opening", "source": "figs/D12/d12-ufd-opening.py", "function": "opening", "labels": ["fig:ufd-opening"], "sha256": "74b2a38ca7be23decf818f3b36f44995dd03d72cc48f19c12f42304d345162f4", "alt": "A plot of the mean number of nodes on a find path against the number of unions, from 0 to 2 million. All three curves start near 1. The curve for union by rank rises to about 3 and stays there. The curve for path compression only rises to about 6 near 1 million unions and then falls to about 5. The curve for both rules rises to about 2.1 and stays near 2."}</metadata>
+<!-- figure d12-dsu-opening from figs/D12/d12-dsu-opening.py, function opening; fig:dsu-opening -->
+<metadata id="m3-figure">{"name": "d12-dsu-opening", "source": "figs/D12/d12-dsu-opening.py", "function": "opening", "labels": ["fig:dsu-opening"], "sha256": "d70102e862e6af0543074923d17df5299c7dc75aa57e7998451647d7f6799f39", "alt": "A plot of the mean number of nodes on a find path against the number of unions, from 0 to 2 million. All three curves start near 1. The curve for union by rank rises to about 3 and stays there. The curve for path compression only rises to about 6 near 1 million unions and then falls to about 5. The curve for both rules rises to about 2.1 and stays near 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,9 +2,9 @@
 title: Union-find and the inverse Ackermann bound
 ---
 
-Start with $n = 10^6$ elements, each in a set of its own, and join the sets of random pairs of elements, $2n$ times. Keep each set as a tree, and answer "which set holds $x$?" by a climb from $x$ to the root. @fig:ufd-opening shows the mean number of nodes on such a climb. With union by rank, the climbs stay short, and the mean grows to about 3. Path compression hangs each node of a climb below the root, and the mean then stays near 2. With neither rule, the trees grow tall, and the mean climb has about 1,150 nodes already for $n = 10^4$.
+Start with $n = 10^6$ elements, each in a set of its own, and join the sets of random pairs of elements, $2n$ times. Keep each set as a tree, and answer "which set holds $x$?" by a climb from $x$ to the root. @fig:dsu-opening shows the mean number of nodes on such a climb. With union by rank, the climbs stay short, and the mean grows to about 3. Path compression hangs each node of a climb below the root, and the mean then stays near 2. With neither rule, the trees grow tall, and the mean climb has about 1,150 nodes already for $n = 10^4$.
 
-::: figure fig:ufd-opening {fig=d12-ufd-opening width=0.9}
+::: figure fig:dsu-opening {fig=d12-dsu-opening width=0.9}
 The mean number of nodes on a find path during $2 \cdot 10^6$ unions of random pairs on $n = 10^6$ elements, in 40 blocks of $5 \cdot 10^4$ unions. The three curves are union by rank without path compression, path compression without union by rank, and both together.
 :::
 
