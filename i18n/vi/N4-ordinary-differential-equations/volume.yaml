@@ -1,0 +1,25 @@
+code: N4
+title: Phương trình vi phân thường
+slug: ordinary-differential-equations
+level: undergraduate
+year: 2
+budget: 400
+prerequisites: [N2, N3, A2]
+lean_lib: N4
+chapters:
+  - 01-first-order
+  - 02-linear-systems
+  - 03-existence-uniqueness
+  - 04-dependence
+  - 05-variable-coefficients
+  - 06-series-solutions
+  - 07-boundary-value
+  - 08-sturm-liouville
+  - 09-linearization
+  - 10-lyapunov
+  - 11-phase-plane
+  - 12-poincare-bendixson
+source: content/N4-ordinary-differential-equations/volume.yaml
+source_hash: "78fea163"
+translator: agent
+reviewed_by: ""
