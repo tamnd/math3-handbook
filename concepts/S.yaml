@@ -7954,3 +7954,360 @@
   home: S21/12-binomial-distribution/02-bdi-formula
   prerequisites: [bernoulli-trial-school, binomial-coefficient-school, probability-distribution-school]
   mathlib: PMF.binomial
+
+# S24 Precalculus
+# S24 Chapter 1
+- id: basic-function
+  term:
+    en: basic function
+    vi: hàm số cơ bản
+  forms:
+    en: [basic functions]
+  home: S24/01-twelve-functions/01-twf-powers
+  prerequisites: [function-graph]
+- id: logistic-function
+  term:
+    en: logistic function
+    vi: hàm logistic
+  forms:
+    en: [logistic functions]
+  home: S24/01-twelve-functions/02-twf-exp-log
+  prerequisites: [natural-exponential]
+- id: bounded-function
+  term:
+    en: bounded function
+    vi: hàm số bị chặn
+  forms:
+    en: [bounded functions, bounded]
+  home: S24/01-twelve-functions/05-twf-features
+  prerequisites: [function-range]
+- id: end-behavior
+  term:
+    en: end behavior
+    vi: dáng điệu ở vô cực
+  home: S24/01-twelve-functions/05-twf-features
+  prerequisites: [horizontal-asymptote]
+# S24 Chapter 2
+- id: sum-of-functions
+  term:
+    en: sum of two functions
+    vi: tổng của hai hàm số
+  forms:
+    en: [sum of functions]
+  home: S24/02-new-from-old/01-nfo-sums-products
+  prerequisites: [function-value]
+- id: product-of-functions
+  term:
+    en: product of two functions
+    vi: tích của hai hàm số
+  forms:
+    en: [product of functions]
+  home: S24/02-new-from-old/01-nfo-sums-products
+  prerequisites: [function-value]
+- id: quotient-of-functions
+  term:
+    en: quotient of two functions
+    vi: thương của hai hàm số
+  forms:
+    en: [quotient of functions]
+  home: S24/02-new-from-old/02-nfo-quotients
+  prerequisites: [rational-function]
+- id: graph-hole
+  term:
+    en: hole in a graph
+    vi: lỗ trên đồ thị
+  forms:
+    en: [hole, holes]
+  home: S24/02-new-from-old/02-nfo-quotients
+  prerequisites: [quotient-of-functions]
+# S24 Chapter 3
+- id: absolute-value-inequality
+  term:
+    en: absolute value inequality
+    vi: bất phương trình chứa giá trị tuyệt đối
+  forms:
+    en: [absolute value inequalities]
+  home: S24/03-inequalities/02-ieq-absolute
+  prerequisites: [absolute-value-function, interval-of-numbers]
+- id: triangle-inequality-absolute
+  term:
+    en: triangle inequality for absolute values
+    vi: bất đẳng thức tam giác cho giá trị tuyệt đối
+  home: S24/03-inequalities/03-ieq-triangle
+  prerequisites: [absolute-value-as-distance]
+  mathlib: abs_add
+- id: am-gm-inequality
+  term:
+    en: mean inequality
+    vi: bất đẳng thức giữa trung bình cộng và trung bình nhân
+  forms:
+    en: [AM-GM inequality]
+  home: S24/03-inequalities/04-ieq-am-gm
+  prerequisites: [geometric-mean]
+  mathlib: Real.geom_mean_le_arith_mean2_weighted
+# S24 Chapter 4
+- id: conic-section
+  term:
+    en: conic section
+    vi: đường cônic
+  forms:
+    en: [conic sections, conic, conics]
+  home: S24/04-conic-sections/01-con-slices
+  prerequisites: [equation-of-circle, parabola]
+- id: ellipse
+  term:
+    en: ellipse
+    vi: đường elip
+  forms:
+    en: [ellipses]
+  home: S24/04-conic-sections/02-con-ellipse
+  prerequisites: [conic-section]
+- id: focus-of-conic
+  term:
+    en: focus
+    vi: tiêu điểm
+  forms:
+    en: [foci]
+  home: S24/04-conic-sections/02-con-ellipse
+  prerequisites: [ellipse]
+- id: major-axis
+  term:
+    en: major axis
+    vi: trục lớn
+  forms:
+    en: [minor axis]
+  home: S24/04-conic-sections/02-con-ellipse
+  prerequisites: [ellipse]
+- id: hyperbola
+  term:
+    en: hyperbola
+    vi: đường hypebol
+  forms:
+    en: [hyperbolas]
+  home: S24/04-conic-sections/03-con-hyperbola
+  prerequisites: [conic-section, focus-of-conic]
+# S24 Chapter 5
+- id: directrix
+  term:
+    en: directrix
+    vi: đường chuẩn
+  forms:
+    en: [directrices]
+  home: S24/05-focus-directrix/01-fdx-parabola
+  prerequisites: [parabola, focus-of-conic]
+- id: reflection-property
+  term:
+    en: reflection property
+    vi: tính chất phản xạ
+  home: S24/05-focus-directrix/02-fdx-reflection
+  prerequisites: [directrix, tangent-to-parabola]
+- id: eccentricity
+  term:
+    en: eccentricity
+    vi: tâm sai
+  home: S24/05-focus-directrix/03-fdx-eccentricity
+  prerequisites: [directrix]
+# S24 Chapter 6
+- id: parametric-curve
+  term:
+    en: parametric curve
+    vi: đường cong tham số
+  forms:
+    en: [parametric curves]
+  home: S24/06-parametric-curves/01-pmc-motion
+  prerequisites: [parametric-equations]
+- id: parameter-elimination
+  term:
+    en: eliminating the parameter
+    vi: khử tham số
+  forms:
+    en: [eliminate the parameter]
+  home: S24/06-parametric-curves/02-pmc-eliminate
+  prerequisites: [parametric-curve]
+- id: cycloid
+  term:
+    en: cycloid
+    vi: đường xicloit
+  forms:
+    en: [cycloids]
+  home: S24/06-parametric-curves/03-pmc-cycloid
+  prerequisites: [parametric-curve]
+- id: lissajous-curve
+  term:
+    en: Lissajous curve
+    vi: đường Lissajous
+  forms:
+    en: [Lissajous curves]
+  home: S24/06-parametric-curves/04-pmc-lissajous
+  prerequisites: [parametric-curve, trigonometric-function]
+# S24 Chapter 7
+- id: polar-coordinates-school
+  term:
+    en: polar coordinates
+    vi: tọa độ cực
+  home: S24/07-polar-curves/01-plr-coordinates
+  prerequisites: [radian, polar-form]
+  mathlib: polarCoord
+- id: polar-curve
+  term:
+    en: polar curve
+    vi: đường cong trong tọa độ cực
+  forms:
+    en: [polar curves]
+  home: S24/07-polar-curves/03-plr-curves
+  prerequisites: [polar-coordinates-school]
+- id: cardioid
+  term:
+    en: cardioid
+    vi: đường hình tim
+  forms:
+    en: [cardioids]
+  home: S24/07-polar-curves/03-plr-curves
+  prerequisites: [polar-curve]
+- id: archimedean-spiral
+  term:
+    en: Archimedean spiral
+    vi: đường xoắn ốc Archimedes
+  forms:
+    en: [spiral of Archimedes]
+  home: S24/07-polar-curves/03-plr-curves
+  prerequisites: [polar-curve]
+- id: rose-curve
+  term:
+    en: rose curve
+    vi: đường hoa hồng
+  forms:
+    en: [rose, roses]
+  home: S24/07-polar-curves/04-plr-roses
+  prerequisites: [polar-curve]
+# S24 Chapter 8
+- id: limit-of-sequence-school
+  term:
+    en: limit of a sequence
+    vi: giới hạn của dãy số
+  forms:
+    en: [limit, limits]
+  home: S24/08-sequence-limits/02-sql-tends
+  prerequisites: [number-sequence]
+- id: tends-to-infinity-school
+  term:
+    en: tends to infinity
+    vi: dần tới vô cực
+  home: S24/08-sequence-limits/04-sql-growth
+  prerequisites: [limit-of-sequence-school]
+# S24 Chapter 9
+- id: average-rate-of-change
+  term:
+    en: average rate of change
+    vi: tốc độ thay đổi trung bình
+  home: S24/09-secant-slopes/01-sec-average-rate
+  prerequisites: [slope-of-line]
+- id: secant-slope
+  term:
+    en: slope of a secant line
+    vi: hệ số góc của cát tuyến
+  forms:
+    en: [secant slope, secant slopes]
+  home: S24/09-secant-slopes/01-sec-average-rate
+  prerequisites: [average-rate-of-change, secant-line]
+- id: slope-of-curve
+  term:
+    en: slope of a curve
+    vi: hệ số góc của đường cong
+  forms:
+    en: [slope of the curve]
+  home: S24/09-secant-slopes/02-sec-shrinking
+  prerequisites: [secant-slope]
+- id: slope-function
+  term:
+    en: slope function
+    vi: hàm hệ số góc
+  home: S24/09-secant-slopes/05-sec-slope-function
+  prerequisites: [slope-of-curve]
+# S24 Chapter 10
+- id: left-sum
+  term:
+    en: left sum
+    vi: tổng trái
+  forms:
+    en: [left sums]
+  home: S24/10-area-rectangles/01-are-rectangles
+  prerequisites: [area, sigma-notation]
+- id: right-sum
+  term:
+    en: right sum
+    vi: tổng phải
+  forms:
+    en: [right sums]
+  home: S24/10-area-rectangles/01-are-rectangles
+  prerequisites: [area, sigma-notation]
+- id: midpoint-sum
+  term:
+    en: midpoint sum
+    vi: tổng điểm giữa
+  forms:
+    en: [midpoint sums]
+  home: S24/10-area-rectangles/03-are-midpoint-trapezoid
+  prerequisites: [left-sum]
+- id: trapezoid-sum
+  term:
+    en: trapezoid sum
+    vi: tổng hình thang
+  forms:
+    en: [trapezoid sums]
+  home: S24/10-area-rectangles/03-are-midpoint-trapezoid
+  prerequisites: [left-sum, right-sum]
+- id: signed-area
+  term:
+    en: signed area
+    vi: diện tích có dấu
+  home: S24/10-area-rectangles/04-are-distance
+  prerequisites: [left-sum]
+- id: area-function
+  term:
+    en: area function
+    vi: hàm diện tích
+  home: S24/10-area-rectangles/05-are-area-function
+  prerequisites: [signed-area]
+# S24 Chapter 11
+- id: semilog-plot
+  term:
+    en: semi-log plot
+    vi: đồ thị nửa logarit
+  forms:
+    en: [semi-log plots]
+  home: S24/11-fitting-models/02-fit-ratios
+  prerequisites: [logarithmic-scale, exponential-model]
+- id: log-log-plot
+  term:
+    en: log-log plot
+    vi: đồ thị log-log
+  forms:
+    en: [log-log plots]
+  home: S24/11-fitting-models/03-fit-power-laws
+  prerequisites: [semilog-plot]
+- id: power-model
+  term:
+    en: power model
+    vi: mô hình lũy thừa
+  forms:
+    en: [power models]
+  home: S24/11-fitting-models/03-fit-power-laws
+  prerequisites: [log-log-plot]
+# S24 Chapter 12
+- id: bisection-school
+  term:
+    en: bisection method
+    vi: phương pháp chia đôi
+  forms:
+    en: [bisection]
+  home: S24/12-ready-for-calculus/02-rfc-equations
+  prerequisites: [function-value]
+- id: linear-approximation-school
+  term:
+    en: linear approximation
+    vi: xấp xỉ tuyến tính
+  forms:
+    en: [linear approximations]
+  home: S24/12-ready-for-calculus/04-rfc-approximation
+  prerequisites: [slope-of-curve]
