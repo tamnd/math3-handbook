@@ -1,0 +1,10 @@
+key: borwein2000
+type: inproceedings
+authors: [Peter Borwein]
+title: An efficient algorithm for the Riemann zeta function
+booktitle: Constructive, Experimental, and Nonlinear Analysis
+series: CMS Conference Proceedings 27
+publisher: American Mathematical Society
+year: 2000
+pages: 29-34
+note: The accelerated alternating series for the zeta function.

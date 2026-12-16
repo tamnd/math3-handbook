@@ -1,0 +1,10 @@
+key: lanczos1964
+type: article
+authors: [Cornelius Lanczos]
+title: A precision approximation of the gamma function
+journal: "Journal of the Society for Industrial and Applied Mathematics, Series B: Numerical Analysis"
+volume: 1
+year: 1964
+pages: 86-96
+doi: 10.1137/0701008
+note: A rational series for the gamma function, accurate in the whole right half plane.

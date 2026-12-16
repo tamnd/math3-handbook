@@ -1,0 +1,14 @@
+---
+title: Summary
+---
+
+- A function element is a holomorphic function on a disc. A continuation along a path is a chain of elements on discs that cover the path, and its end does not depend on the chain (@def:gz-function-element, @def:gz-continuation-path, @thm:gz-uniqueness).
+- Continuations along homotopic paths with fixed ends agree. On a simply connected region, an element that continues along every path extends to the whole region (@thm:gz-monodromy). Along paths around $0$, $\log z$ and $\sqrt z$ change their values.
+- A series may have its circle of convergence as a natural boundary, as $\sum z^{2^n}$ does (@def:gz-natural-boundary, @prop:gz-lacunary). Hadamard's gap theorem gives many more (@thm:gz-gap).
+- Euler's integral defines $\Gamma$ on $\operatorname{Re} z > 0$, and $\Gamma(z + 1) = z \Gamma(z)$ continues it to $\mathbb{C}$ minus the integers $n \le 0$, where it has simple poles with the residues $\frac{(-1)^n}{n!}$ (@thm:gz-gamma-continuation, @prop:gz-gamma-residues).
+- Gauss's limit and the Weierstrass product show that $\frac1\Gamma$ is entire, so $\Gamma$ has no zeros (@thm:gz-gamma-product, @cor:gz-gamma-no-zeros). The reflection formula $\Gamma(z) \Gamma(1 - z) = \frac{\pi}{\sin \pi z}$ and the duplication formula follow (@thm:gz-reflection, @thm:gz-duplication). The beta function is $\frac{\Gamma(a) \Gamma(b)}{\Gamma(a + b)}$ (@def:gz-beta, @prop:gz-beta-gamma).
+- The zeta function $\sum n^{-s}$ is holomorphic on $\operatorname{Re} s > 1$ and equals the Euler product over the primes, so it has no zeros there (@def:gz-zeta, @thm:gz-euler-product). It continues to $\operatorname{Re} s > 0$ with a simple pole at $1$ of residue $1$ (@thm:gz-zeta-continuation).
+- The theta function satisfies $\theta(\frac1t) = \sqrt t \, \theta(t)$ (@def:gz-theta, @prop:gz-theta). With Riemann's integral it gives the functional equation $\Lambda(s) = \Lambda(1 - s)$ for $\Lambda(s) = \pi^{-s/2} \Gamma(\frac s2) \zeta(s)$, and the continuation of $\zeta$ to $\mathbb{C} \setminus \{1\}$ (@thm:gz-functional-equation).
+- $\zeta$ has the trivial zeros $-2, -4, -6, \dots$, and $\zeta(-n) = (-1)^n \frac{B_{n + 1}}{n + 1}$ (@prop:gz-zeta-bernoulli). Its other zeros lie in the strip $0 \le \operatorname{Re} s \le 1$, symmetric about the line $\operatorname{Re} s = \frac12$.
+- $\zeta(1 + it) \ne 0$, by the inequality $3 + 4 \cos \phi + \cos 2\phi \ge 0$ (@thm:gz-no-zeros-line). This is the analytic input of the prime number theorem $\pi(x) \sim \frac{x}{\ln x}$ (@thm:gz-prime-number). The Riemann hypothesis says that all the zeros in the strip lie on the line $\operatorname{Re} s = \frac12$.
+- Lanczos's series with the reflection formula computes $\Gamma$, and Borwein's weights compute $\zeta$. The sign changes of the Hardy function find the zeros $14.1347$, $21.0220$ and $25.0109$ on the critical line (@alg:gz-lanczos, @alg:gz-zeta).
