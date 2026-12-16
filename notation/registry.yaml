@@ -1787,6 +1787,8 @@ symbols:
     local:
       - meaning: the number of spanning trees of a graph
         scope: D1
+      - scope: D3/10-graphs-and-matrices
+        meaning: the number of spanning trees of a graph
       - scope: T1
         meaning: the number of the positive divisors of n
   # N2 Multivariable Calculus, Chapter 4
@@ -2257,6 +2259,8 @@ symbols:
     local:
       - scope: D11/08-colouring-tiling
         meaning: the number of domino tilings of the board of m rows and n columns
+      - scope: D3/10-graphs-and-matrices
+        meaning: the Tutte matrix of a graph G, with the variable x_ij at (i, j) and -x_ij at (j, i) for each edge ij
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
@@ -2658,6 +2662,23 @@ symbols:
   - latex: '\operatorname{ER}_{.}'
     meaning: the polarity graph of the projective plane over the field with p elements
     concept: polarity-graph
+    volume: D3
+  # D3 Graph Theory, Chapter 10
+  - latex: '\lambda_{.}'
+    meaning: the i-th largest eigenvalue of the adjacency matrix of a graph, as lambda_i
+    concept: graph-spectrum
+    volume: D3
+  - latex: '\mu_{.}'
+    meaning: the i-th smallest eigenvalue of the Laplacian matrix of a graph, as mu_i
+    concept: graph-spectrum
+    volume: D3
+  - latex: '\tau_{.}(.)'
+    meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
+    concept: arborescence
+    volume: D3
+  - latex: '\operatorname{ec}(.)'
+    meaning: the number of Euler circuits of a directed graph
+    concept: best-theorem
     volume: D3
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'

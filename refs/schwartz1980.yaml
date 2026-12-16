@@ -1,0 +1,12 @@
+key: schwartz1980
+type: article
+authors: [Jacob T. Schwartz]
+title: Fast probabilistic algorithms for verification of polynomial identities
+journal: Journal of the ACM
+volume: 27
+number: 4
+year: 1980
+pages: 701-717
+doi: 10.1145/322217.322225
+open: false
+note: Proves that a nonzero polynomial of total degree d vanishes at a random point of S^n with probability at most d/|S|, and uses it to test identities between polynomials by random evaluation.

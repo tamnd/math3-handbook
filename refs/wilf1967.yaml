@@ -1,0 +1,12 @@
+key: wilf1967
+type: article
+authors: [Herbert S. Wilf]
+title: The eigenvalues of a graph and its chromatic number
+journal: Journal of the London Mathematical Society
+volume: s1-42
+number: 1
+year: 1967
+pages: 330-332
+doi: 10.1112/jlms/s1-42.1.330
+open: false
+note: Proves that the chromatic number of a graph is at most one more than the largest eigenvalue of its adjacency matrix.

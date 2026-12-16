@@ -1,0 +1,12 @@
+key: smith1941
+type: article
+authors: [Cedric A. B. Smith, William T. Tutte]
+title: On unicursal paths in a network of degree 4
+journal: The American Mathematical Monthly
+volume: 48
+number: 4
+year: 1941
+pages: 233-237
+doi: 10.1080/00029890.1941.11991103
+open: false
+note: Relates the Euler circuits of a directed graph with in-degree and out-degree 2 at each vertex to its spanning trees directed to a root, a first case of the BEST theorem.

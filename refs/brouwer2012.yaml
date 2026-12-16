@@ -1,0 +1,12 @@
+key: brouwer2012
+type: book
+authors: [Andries E. Brouwer, Willem H. Haemers]
+title: Spectra of Graphs
+series: Universitext
+publisher: Springer
+address: New York
+year: 2012
+doi: 10.1007/978-1-4614-1939-6
+open: true
+url: https://homepages.cwi.nl/~aeb/math/ipm/
+note: A book on the eigenvalues of graphs. Chapter 1 gives the spectra of the standard graphs and the matrix-tree theorem, Chapter 3 the bounds on the chromatic and the independence number, Chapter 4 the Laplacian and the algebraic connectivity. The authors keep a free version on the web.

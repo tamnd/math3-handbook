@@ -1,0 +1,12 @@
+key: nikiforov2002
+type: article
+authors: [Vladimir Nikiforov]
+title: Some inequalities for the largest eigenvalue of a graph
+journal: Combinatorics, Probability and Computing
+volume: 11
+number: 2
+year: 2002
+pages: 179-189
+doi: 10.1017/S0963548301004928
+open: false
+note: Proves that a graph with m edges and no complete subgraph on r + 1 vertices has largest eigenvalue at most the square root of 2m(1 - 1/r), which gives Turán's theorem again since the largest eigenvalue is at least the average degree.

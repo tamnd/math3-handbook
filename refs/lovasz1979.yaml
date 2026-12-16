@@ -1,0 +1,11 @@
+key: lovasz1979
+type: inproceedings
+authors: [László Lovász]
+title: On determinants, matchings, and random algorithms
+booktitle: Fundamentals of Computation Theory, FCT 1979
+publisher: Akademie-Verlag
+address: Berlin
+year: 1979
+pages: 565-574
+open: false
+note: Proposes to test a graph for a perfect matching by putting random numbers into the Tutte matrix, and proves that the rank of the Tutte matrix is twice the largest size of a matching.

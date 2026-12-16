@@ -1,0 +1,12 @@
+key: alon1986
+type: article
+authors: [Noga Alon]
+title: Eigenvalues and expanders
+journal: Combinatorica
+volume: 6
+number: 2
+year: 1986
+pages: 83-96
+doi: 10.1007/BF02579166
+open: false
+note: Proves that a regular graph is a good expander if and only if the gap between its two largest eigenvalues is large, a discrete form of Cheeger's inequality.

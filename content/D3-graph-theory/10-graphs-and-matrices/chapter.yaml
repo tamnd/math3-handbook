@@ -1,0 +1,5 @@
+title: Graphs and matrices
+budget: 32
+concepts: [graph-spectrum, cospectral-graphs, cauchy-binet-formula, matrix-tree-theorem, spanning-tree-count, arborescence, best-theorem, tutte-matrix, schwartz-zippel-lemma, eigenvalue-interlacing, ratio-bound, algebraic-connectivity, fiedler-vector]
+figures: [d3-gmx-opening, d3-gmx-spectra, d3-gmx-cospectral, d3-gmx-cauchy-binet, d3-gmx-arborescence, d3-gmx-best, d3-gmx-tutte-matrix, d3-gmx-dominoes, d3-gmx-interlacing, d3-gmx-fiedler]
+sources: [kirchhoff1847, borchardt1860, tutte1947, vanaardenne1951, smith1941, lovasz1979, schwartz1980, zippel1979, kasteleyn1961, temperley1961, wilf1967, wilf1986, hoffman1970, nikiforov2002, fiedler1973, alon1986, brouwer2012, godsil2001, aigner2018, west2001]

@@ -1,0 +1,12 @@
+key: zippel1979
+type: inproceedings
+authors: [Richard Zippel]
+title: Probabilistic algorithms for sparse polynomials
+booktitle: Symbolic and Algebraic Computation, EUROSAM 1979
+series: Lecture Notes in Computer Science 72
+publisher: Springer
+year: 1979
+pages: 216-226
+doi: 10.1007/3-540-09519-5_73
+open: false
+note: Gives the bound on the zeros of a polynomial at random points, independently of Schwartz, and uses it to interpolate sparse polynomials.

@@ -1,0 +1,11 @@
+key: godsil2001
+type: book
+authors: [Chris Godsil, Gordon Royle]
+title: Algebraic Graph Theory
+series: Graduate Texts in Mathematics 207
+publisher: Springer
+address: New York
+year: 2001
+doi: 10.1007/978-1-4613-0163-9
+open: false
+note: A book on graphs through their matrices and groups. Chapters 8, 9 and 13 cover the eigenvalues of graphs, interlacing and the Laplacian, Chapter 10 strongly regular graphs.

@@ -1,0 +1,12 @@
+key: wilf1986
+type: article
+authors: [Herbert S. Wilf]
+title: Spectral bounds for the clique and independence numbers of graphs
+journal: Journal of Combinatorial Theory, Series B
+volume: 40
+number: 1
+year: 1986
+pages: 113-117
+doi: 10.1016/0095-8956(86)90069-9
+open: false
+note: Proves from the theorem of Motzkin and Straus that the largest eigenvalue of a graph on n vertices with clique number omega is at most n(1 - 1/omega).

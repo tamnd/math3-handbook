@@ -1,0 +1,12 @@
+key: hoffman1970
+type: incollection
+authors: [Alan J. Hoffman]
+title: On eigenvalues and colorings of graphs
+booktitle: Graph Theory and its Applications
+editors: [Bernard Harris]
+publisher: Academic Press
+address: New York
+year: 1970
+pages: 79-91
+open: false
+note: Proves the lower bound 1 - lambda_1 / lambda_n on the chromatic number from the largest and the smallest eigenvalue of the adjacency matrix.

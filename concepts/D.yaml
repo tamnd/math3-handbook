@@ -2510,3 +2510,121 @@
     vi: [phương pháp trung vị của các trung vị]
   home: D12/02-sorting-selection/06-srt-selection
   prerequisites: [order-statistic]
+# D3 Chapter 10 Graphs and matrices
+- id: graph-spectrum
+  term:
+    en: spectrum of a graph
+    vi: phổ của đồ thị
+  forms:
+    en: [spectrum, spectra of graphs]
+    vi: [phổ]
+  home: D3/10-graphs-and-matrices/01-gmx-matrices
+  prerequisites: [adjacency-matrix, eigenvalue, symmetric-matrix]
+- id: cospectral-graphs
+  term:
+    en: cospectral graphs
+    vi: đồ thị đồng phổ
+  forms:
+    en: [cospectral, cospectral graph]
+    vi: [đồng phổ]
+  home: D3/10-graphs-and-matrices/01-gmx-matrices
+  prerequisites: [graph-spectrum]
+- id: cauchy-binet-formula
+  term:
+    en: Cauchy-Binet formula
+    vi: công thức Cauchy-Binet
+  forms:
+    en: [Cauchy-Binet]
+    vi: [Cauchy-Binet]
+  home: D3/10-graphs-and-matrices/02-gmx-matrix-tree
+  prerequisites: [determinant, minor]
+- id: matrix-tree-theorem
+  term:
+    en: matrix-tree theorem
+    vi: định lý ma trận-cây
+  forms:
+    en: [matrix-tree theorems]
+    vi: [định lý cây-ma trận]
+  home: D3/10-graphs-and-matrices/02-gmx-matrix-tree
+  prerequisites: [graph-laplacian, spanning-tree, cauchy-binet-formula]
+- id: spanning-tree-count
+  term:
+    en: number of spanning trees
+    vi: số cây khung
+  forms:
+    en: [tree number]
+    vi: [số các cây khung]
+  home: D3/10-graphs-and-matrices/02-gmx-matrix-tree
+  prerequisites: [spanning-tree]
+- id: arborescence
+  term:
+    en: arborescence
+    vi: cây có hướng về gốc
+  forms:
+    en: [arborescences]
+    vi: [các cây có hướng về gốc]
+  home: D3/10-graphs-and-matrices/03-gmx-best
+  prerequisites: [directed-graph, spanning-tree, out-degree]
+- id: best-theorem
+  term:
+    en: BEST theorem
+    vi: định lý BEST
+  forms:
+    en: [BEST]
+    vi: [BEST]
+  home: D3/10-graphs-and-matrices/03-gmx-best
+  prerequisites: [arborescence, eulerian-digraph]
+- id: tutte-matrix
+  term:
+    en: Tutte matrix
+    vi: ma trận Tutte
+  forms:
+    en: [Tutte matrices]
+    vi: [các ma trận Tutte]
+  home: D3/10-graphs-and-matrices/04-gmx-tutte-matrix
+  prerequisites: [perfect-matching, determinant, polynomial]
+- id: schwartz-zippel-lemma
+  term:
+    en: Schwartz-Zippel lemma
+    vi: bổ đề Schwartz-Zippel
+  forms:
+    en: [Schwartz-Zippel]
+    vi: [Schwartz-Zippel]
+  home: D3/10-graphs-and-matrices/04-gmx-tutte-matrix
+  prerequisites: [polynomial, finite-probability-space]
+- id: eigenvalue-interlacing
+  term:
+    en: interlacing
+    vi: tính đan xen
+  forms:
+    en: [interlace, interlaces, eigenvalue interlacing]
+    vi: [đan xen]
+  home: D3/10-graphs-and-matrices/05-gmx-eigenvalues
+  prerequisites: [graph-spectrum, rayleigh-quotient]
+- id: ratio-bound
+  term:
+    en: ratio bound
+    vi: cận tỉ số
+  forms:
+    en: [ratio bounds]
+    vi: [các cận tỉ số]
+  home: D3/10-graphs-and-matrices/06-gmx-bounds
+  prerequisites: [graph-spectrum, independent-set, regular-graph]
+- id: algebraic-connectivity
+  term:
+    en: algebraic connectivity
+    vi: độ liên thông đại số
+  forms:
+    en: [algebraic connectivities]
+    vi: [liên thông đại số]
+  home: D3/10-graphs-and-matrices/07-gmx-algebraic-connectivity
+  prerequisites: [graph-laplacian, vertex-connectivity]
+- id: fiedler-vector
+  term:
+    en: Fiedler vector
+    vi: vectơ Fiedler
+  forms:
+    en: [Fiedler vectors]
+    vi: [các vectơ Fiedler]
+  home: D3/10-graphs-and-matrices/07-gmx-algebraic-connectivity
+  prerequisites: [algebraic-connectivity, eigenvector]

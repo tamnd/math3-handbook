@@ -1,0 +1,10 @@
+key: vanaardenne1951
+type: article
+authors: [Tatyana van Aardenne-Ehrenfest, Nicolaas G. de Bruijn]
+title: Circuits and trees in oriented linear graphs
+journal: Simon Stevin
+volume: 28
+year: 1951
+pages: 203-217
+open: false
+note: Counts the Euler circuits of a directed graph with equal in-degree and out-degree at each vertex by the number of its arborescences, the theorem now called BEST, and so counts de Bruijn sequences over every alphabet.
