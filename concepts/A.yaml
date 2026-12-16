@@ -3109,3 +3109,48 @@
   home: A4/04-factorization-domains/05-ufd-ufd
   prerequisites: [irreducible-element, associate-elements, prime-factorization]
   mathlib: UniqueFactorizationMonoid
+# A4 Rings, Chapter 5: Polynomial rings and Gauss's lemma.
+- id: polynomial-ring
+  term:
+    en: polynomial ring
+    vi: vành đa thức
+  forms:
+    en: [polynomial rings, ring of polynomials]
+  home: A4/05-polynomial-rings/01-pring-polynomials
+  prerequisites: [commutative-ring, polynomial]
+  mathlib: Polynomial
+- id: multivariate-polynomial-ring
+  term:
+    en: polynomial ring in several variables
+    vi: vành đa thức nhiều biến
+  forms:
+    en: [polynomial rings in several variables, multivariate polynomial ring]
+  home: A4/05-polynomial-rings/03-pring-several
+  prerequisites: [polynomial-ring]
+  mathlib: MvPolynomial
+- id: polynomial-content
+  term:
+    en: content of a polynomial
+    vi: nội dung của đa thức
+  forms:
+    en: [content]
+    vi: [nội dung]
+  home: A4/05-polynomial-rings/04-pring-content
+  prerequisites: [polynomial-ring, ring-gcd, unique-factorization-domain]
+  mathlib: Polynomial.content
+- id: primitive-polynomial
+  term:
+    en: primitive polynomial
+    vi: đa thức nguyên bản
+  forms:
+    en: [primitive polynomials, primitive]
+  home: A4/05-polynomial-rings/04-pring-content
+  prerequisites: [polynomial-content]
+  mathlib: Polynomial.IsPrimitive
+- id: gauss-lemma
+  term:
+    en: "Gauss's lemma for polynomials"
+    vi: bổ đề Gauss về đa thức
+  home: A4/05-polynomial-rings/05-pring-gauss-lemma
+  prerequisites: [primitive-polynomial, prime-ideal]
+  mathlib: Polynomial.IsPrimitive.mul

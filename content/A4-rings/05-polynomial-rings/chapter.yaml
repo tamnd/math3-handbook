@@ -1,0 +1,5 @@
+title: Polynomial rings and Gauss's lemma
+budget: 32
+concepts: [polynomial-ring, multivariate-polynomial-ring, polynomial-content, primitive-polynomial, gauss-lemma]
+figures: [a4-pring-opening, a4-pring-coefficients, a4-pring-long-division, a4-pring-roots-z8, a4-pring-monomials, a4-pring-not-principal, a4-pring-content, a4-pring-mod-p, a4-pring-hierarchy, a4-pring-rational-roots]
+sources: [gauss1801, dummitfoote2004]
