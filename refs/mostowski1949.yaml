@@ -1,0 +1,11 @@
+key: mostowski1949
+type: article
+authors: [Andrzej Mostowski]
+title: An undecidable arithmetical statement
+journal: Fundamenta Mathematicae
+volume: 36
+year: 1949
+pages: 143-164
+doi: 10.4064/fm-36-1-143-164
+open: true
+note: Theorem 3 is the collapse theorem, that a well-founded extensional relation is isomorphic to membership on a transitive set.

@@ -1364,6 +1364,8 @@ symbols:
     local:
       - scope: P1/12-markov
         meaning: a stationary distribution of a Markov chain, a law on the states with sum_i pi(i) P(i, j) = pi(j)
+      - scope: F3/04-transfinite-recursion
+        meaning: the Mostowski collapse of a well-founded extensional relation
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -2789,3 +2791,12 @@ symbols:
     meaning: the class of a in R/I, the coset of the ideal I that contains a
     concept: quotient-ring
     volume: A4
+  # F3 Set Theory, Chapter 4
+  - latex: '\operatorname{pred}_{.}(.)'
+    meaning: the set of the predecessors of x under a relation R
+    concept: well-founded-relation
+    volume: F3
+  - latex: '\operatorname{rk}_{.}(.)'
+    meaning: the rank of x in a well-founded relation R
+    concept: well-founded-relation
+    volume: F3

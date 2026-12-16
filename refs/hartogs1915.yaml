@@ -1,0 +1,11 @@
+key: hartogs1915
+type: article
+authors: [Friedrich Hartogs]
+title: Über das Problem der Wohlordnung
+journal: Mathematische Annalen
+volume: 76
+year: 1915
+pages: 438-443
+doi: 10.1007/BF01458215
+open: false
+note: In German. Works in Zermelo's axioms without the axiom of choice, gives for each set a well-ordered set that does not inject into it, and shows that the comparability of any two sets implies the well-ordering theorem.

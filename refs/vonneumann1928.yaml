@@ -1,0 +1,11 @@
+key: vonneumann1928
+type: article
+authors: [John von Neumann]
+title: Über die Definition durch transfinite Induktion und verwandte Fragen der allgemeinen Mengenlehre
+journal: Mathematische Annalen
+volume: 99
+year: 1928
+pages: 373-391
+doi: 10.1007/BF01459102
+open: false
+note: In German. Proves the transfinite recursion theorem on the ordinals with the axiom of replacement.

@@ -2592,6 +2592,45 @@
   home: F3/03-well-orders-ordinals/06-wo-burali-forti
   prerequisites: [ordinal]
   mathlib: not_small_ordinal
+# F3 Chapter 4 Transfinite induction and recursion
+- id: transfinite-induction
+  term:
+    en: transfinite induction
+    vi: quy nạp siêu hạn
+  home: F3/04-transfinite-recursion/01-tfr-induction
+  prerequisites: [well-order, ordinal, strong-induction]
+  mathlib: WellFoundedLT.induction
+- id: well-founded-relation
+  term:
+    en: well-founded relation
+    vi: quan hệ bị chặn dưới tốt
+  forms:
+    en: [well-founded, well-founded relations]
+  home: F3/04-transfinite-recursion/02-tfr-well-founded
+  prerequisites: [relation, axiom-of-foundation]
+  mathlib: WellFounded
+- id: transfinite-recursion
+  term:
+    en: transfinite recursion
+    vi: đệ quy siêu hạn
+  home: F3/04-transfinite-recursion/03-tfr-recursion
+  prerequisites: [transfinite-induction, recursion-theorem, axiom-schema-of-replacement]
+  mathlib: WellFounded.fix
+- id: normal-function
+  term:
+    en: normal function
+    vi: hàm chuẩn tắc
+  forms:
+    en: [normal functions]
+  home: F3/04-transfinite-recursion/05-tfr-normal
+  prerequisites: [transfinite-recursion, limit-ordinal, increasing-function, fixed-point]
+  mathlib: Order.IsNormal
+- id: mostowski-collapse
+  term:
+    en: Mostowski collapse
+    vi: phép co Mostowski
+  home: F3/04-transfinite-recursion/06-tfr-mostowski
+  prerequisites: [well-founded-relation, transitive-set, axiom-of-extensionality, transfinite-recursion]
 # F2 Chapter 10 Peano arithmetic and its nonstandard models
 - id: standard-model-of-arithmetic
   term:
