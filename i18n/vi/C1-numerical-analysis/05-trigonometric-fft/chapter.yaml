@@ -1,0 +1,9 @@
+title: Nội suy lượng giác và biến đổi Fourier nhanh
+budget: 28
+concepts: [trigonometric-interpolant, aliasing, butterfly-operation, bit-reversal-permutation, circular-convolution, convolution-theorem, zero-padding, spectral-differentiation, discrete-cosine-transform]
+figures: [c1-tgi-opening, c1-tgi-aliasing, c1-tgi-coefficients, c1-tgi-convergence, c1-tgi-cost, c1-tgi-bit-reversal, c1-tgi-butterfly, c1-tgi-convolution, c1-tgi-spectral, c1-tgi-chebyshev, c1-tgi-rounding]
+sources: [trefethen2014, trefethen2019, cooley1965, heideman1984, higham2002, schonhage1971, harvey2021]
+source: content/C1-numerical-analysis/05-trigonometric-fft/chapter.yaml
+source_hash: "88804ae8"
+translator: agent
+reviewed_by: ""
