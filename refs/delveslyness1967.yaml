@@ -1,0 +1,12 @@
+key: delveslyness1967
+type: article
+authors: [L. M. Delves, J. N. Lyness]
+title: "A numerical method for locating the zeros of an analytic function"
+journal: Mathematics of Computation
+volume: 21
+number: 100
+year: 1967
+pages: 543-560
+doi: 10.1090/S0025-5718-1967-0228165-4
+open: true
+note: Computes the number of zeros of an analytic function in a disc and their power sums by numerical integration of z^p f'(z)/f(z) along the circle, and then the zeros as the roots of a polynomial. Large discs are cut into smaller ones until each holds few zeros.

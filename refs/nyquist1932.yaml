@@ -1,0 +1,11 @@
+key: nyquist1932
+type: article
+authors: [Harry Nyquist]
+title: "Regeneration theory"
+journal: Bell System Technical Journal
+volume: 11
+number: 1
+year: 1932
+pages: 126-147
+doi: 10.1002/j.1538-7305.1932.tb02344.x
+note: The stability criterion for amplifiers with feedback. The closed loop is stable when the image of the imaginary axis under the open-loop gain does not wind around the point 1, a use of the argument principle.

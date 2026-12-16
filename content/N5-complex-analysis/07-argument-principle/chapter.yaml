@@ -1,0 +1,5 @@
+title: The argument principle and Rouché's theorem
+budget: 24
+concepts: [logarithmic-derivative, argument-principle, rouche-theorem, open-mapping-theorem, univalent-function, hurwitz-theorem]
+figures: [n5-argp-opening, n5-argp-count, n5-argp-rouche, n5-argp-local-form, n5-argp-open, n5-argp-szego, n5-argp-annulus, n5-argp-nyquist]
+sources: [rouche1862, hurwitz1889, hurwitz1895, nyquist1932, szego1924, delveslyness1967, ahlfors1979, steinshakarchi2003, mathlib2026]

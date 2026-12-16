@@ -1,0 +1,10 @@
+key: szego1924
+type: article
+authors: [Gábor Szegő]
+title: "Über eine Eigenschaft der Exponentialreihe"
+journal: Sitzungsberichte der Berliner Mathematischen Gesellschaft
+volume: 23
+year: 1924
+pages: 50-64
+publisher: Berliner Mathematische Gesellschaft
+note: In German. Proves that the zeros of the partial sums of the exponential series, divided by the degree n, tend to the curve |z exp(1 - z)| = 1 with |z| at most 1, and that each point of that curve is such a limit.

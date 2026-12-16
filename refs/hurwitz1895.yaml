@@ -1,0 +1,12 @@
+key: hurwitz1895
+type: article
+authors: [Adolf Hurwitz]
+title: "Ueber die Bedingungen, unter welchen eine Gleichung nur Wurzeln mit negativen reellen Theilen besitzt"
+journal: Mathematische Annalen
+volume: 46
+number: 2
+year: 1895
+pages: 273-284
+doi: 10.1007/BF01446812
+open: true
+note: In German. Gives the conditions on the coefficients of a real polynomial under which all its roots have negative real parts, by the signs of a sequence of determinants. The question came from the engineer Aurel Stodola and the regulation of turbines.

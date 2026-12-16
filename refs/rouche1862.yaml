@@ -1,0 +1,12 @@
+key: rouche1862
+type: article
+authors: [Eugène Rouché]
+title: "Mémoire sur la série de Lagrange"
+journal: Journal de l'École Impériale Polytechnique
+volume: 22
+number: 39
+year: 1862
+pages: 193-224
+publisher: École polytechnique
+open: true
+note: In French. A memoir on the series of Lagrange for the root of an equation. On page 217 it proves that two functions with |g| < |f| on a closed curve have the same number of zeros inside, the result now called the theorem of Rouché.

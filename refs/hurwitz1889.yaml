@@ -1,0 +1,11 @@
+key: hurwitz1889
+type: article
+authors: [Adolf Hurwitz]
+title: "Ueber die Nullstellen der Bessel'schen Function"
+journal: Mathematische Annalen
+volume: 33
+year: 1889
+pages: 246-266
+doi: 10.1007/BF01443855
+open: true
+note: In German. Studies the real and complex zeros of the Bessel functions. On the way it proves that the zeros of a uniform limit of holomorphic functions are the limits of the zeros of the functions, the theorem now named after Hurwitz.
