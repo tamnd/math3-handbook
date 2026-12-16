@@ -1,0 +1,12 @@
+key: rosenblatt1956
+type: article
+authors: [Murray Rosenblatt]
+title: Remarks on some nonparametric estimates of a density function
+journal: The Annals of Mathematical Statistics
+volume: 27
+number: 3
+year: 1956
+pages: 832-837
+doi: 10.1214/aoms/1177728190
+open: true
+note: Introduces the kernel estimate of a density, finds its bias and variance, and shows that no estimate of a density can be unbiased for all continuous densities.

@@ -1,0 +1,10 @@
+key: silverman1986
+type: book
+authors: [Bernard W. Silverman]
+title: Density Estimation for Statistics and Data Analysis
+publisher: Chapman and Hall
+address: London
+year: 1986
+doi: 10.1201/9781315140919
+open: false
+note: Kernel estimates of densities, the choice of the bandwidth and its rules of thumb (pages 45 to 48), and adaptive estimates. The DOI is that of the reissue of 2018.

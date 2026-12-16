@@ -1,0 +1,12 @@
+key: dvoretzky1956
+type: article
+authors: [Aryeh Dvoretzky, Jack Kiefer, Jacob Wolfowitz]
+title: Asymptotic minimax character of the sample distribution function and of the classical multinomial estimator
+journal: The Annals of Mathematical Statistics
+volume: 27
+number: 3
+year: 1956
+pages: 642-669
+doi: 10.1214/aoms/1177728174
+open: true
+note: Proves that the probability that the largest distance between the empirical distribution function and F exceeds epsilon is at most C exp(-2 n epsilon^2), with a constant C that the paper does not give.

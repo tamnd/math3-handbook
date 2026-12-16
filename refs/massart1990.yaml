@@ -1,0 +1,12 @@
+key: massart1990
+type: article
+authors: [Pascal Massart]
+title: The tight constant in the Dvoretzky-Kiefer-Wolfowitz inequality
+journal: The Annals of Probability
+volume: 18
+number: 3
+year: 1990
+pages: 1269-1283
+doi: 10.1214/aop/1176990746
+open: true
+note: Proves the inequality of Dvoretzky, Kiefer and Wolfowitz with the constant C = 2, the least possible, for every n and every continuous F.

@@ -1,0 +1,12 @@
+key: welford1962
+type: article
+authors: [B. P. Welford]
+title: Note on a method for calculating corrected sums of squares and products
+journal: Technometrics
+volume: 4
+number: 3
+year: 1962
+pages: 419-420
+doi: 10.1080/00401706.1962.10490022
+open: false
+note: Updates the mean and the sum of squared deviations one value at a time, which avoids the loss of digits in the textbook formula for the variance.

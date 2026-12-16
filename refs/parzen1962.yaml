@@ -1,0 +1,12 @@
+key: parzen1962
+type: article
+authors: [Emanuel Parzen]
+title: On estimation of a probability density function and mode
+journal: The Annals of Mathematical Statistics
+volume: 33
+number: 3
+year: 1962
+pages: 1065-1076
+doi: 10.1214/aoms/1177704472
+open: true
+note: Proves that kernel estimates of a density are consistent and asymptotically normal when the bandwidth tends to 0 more slowly than 1/n, and estimates the mode.

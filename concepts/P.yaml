@@ -815,3 +815,90 @@
     vi: thống kê khi bình phương
   home: P1/13-simulation/08-sim-testing
   prerequisites: [binomial-distribution, chi-squared-distribution]
+# P2 Statistics, Chapter 1
+- id: iid-sample
+  term:
+    en: i.i.d. sample
+    vi: mẫu độc lập cùng phân phối
+  forms:
+    en: [i.i.d. samples, iid sample]
+  home: P2/01-descriptive-statistics/01-desc-samples
+  prerequisites: [independent-random-variables, distribution-function]
+- id: sample-variance
+  term:
+    en: sample variance
+    vi: phương sai mẫu
+  forms:
+    en: [sample variances]
+  home: P2/01-descriptive-statistics/02-desc-summaries
+  prerequisites: [iid-sample, sample-mean, variance]
+- id: trimmed-mean
+  term:
+    en: trimmed mean
+    vi: trung bình cắt tỉa
+  forms:
+    en: [trimmed means]
+  home: P2/01-descriptive-statistics/02-desc-summaries
+  prerequisites: [sample-mean, median]
+- id: median-absolute-deviation
+  term:
+    en: median absolute deviation
+    vi: độ lệch tuyệt đối trung vị
+  forms:
+    en: [median absolute deviations, MAD]
+  home: P2/01-descriptive-statistics/02-desc-summaries
+  prerequisites: [median]
+- id: sample-order-statistic
+  term:
+    en: order statistic
+    vi: thống kê thứ tự
+  forms:
+    en: [order statistics]
+  home: P2/01-descriptive-statistics/03-desc-order
+  prerequisites: [iid-sample]
+- id: sample-quantile
+  term:
+    en: sample quantile
+    vi: phân vị mẫu
+  forms:
+    en: [sample quantiles]
+  home: P2/01-descriptive-statistics/03-desc-order
+  prerequisites: [sample-order-statistic, quantile-function]
+- id: empirical-distribution-function
+  term:
+    en: empirical distribution function
+    vi: hàm phân phối thực nghiệm
+  forms:
+    en: [empirical distribution functions]
+  home: P2/01-descriptive-statistics/04-desc-ecdf
+  prerequisites: [iid-sample, distribution-function]
+- id: glivenko-cantelli-theorem
+  term:
+    en: Glivenko-Cantelli theorem
+    vi: định lý Glivenko-Cantelli
+  home: P2/01-descriptive-statistics/05-desc-glivenko
+  prerequisites: [empirical-distribution-function, almost-sure-convergence]
+- id: kernel-density-estimate
+  term:
+    en: kernel density estimate
+    vi: ước lượng mật độ hạt nhân
+  forms:
+    en: [kernel density estimates]
+  home: P2/01-descriptive-statistics/06-desc-density
+  prerequisites: [iid-sample, density]
+- id: bandwidth
+  term:
+    en: bandwidth
+    vi: độ rộng băng
+  forms:
+    en: [bandwidths]
+  home: P2/01-descriptive-statistics/06-desc-density
+  prerequisites: [kernel-density-estimate]
+- id: quantile-quantile-plot
+  term:
+    en: quantile-quantile plot
+    vi: biểu đồ phân vị-phân vị
+  forms:
+    en: [quantile-quantile plots, Q-Q plot, QQ plot]
+  home: P2/01-descriptive-statistics/07-desc-qq
+  prerequisites: [sample-quantile, quantile-function]

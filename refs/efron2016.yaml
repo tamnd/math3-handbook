@@ -1,0 +1,11 @@
+key: efron2016
+type: book
+authors: [Bradley Efron, Trevor Hastie]
+title: "Computer Age Statistical Inference: Algorithms, Evidence, and Data Science"
+publisher: Cambridge University Press
+address: Cambridge
+year: 2016
+isbn: 978-1-107-14989-2
+doi: 10.1017/CBO9781316576533
+open: false
+note: Statistics after the computer, from the classical methods to the bootstrap, empirical Bayes and learning.

@@ -1,0 +1,11 @@
+key: cantelli1933
+type: article
+authors: [Francesco Paolo Cantelli]
+title: Sulla determinazione empirica delle leggi di probabilità
+journal: Giornale dell'Istituto Italiano degli Attuari
+volume: 4
+year: 1933
+pages: 421-424
+url: https://zbmath.org/?q=an:59.1166.05
+open: false
+note: Extends Glivenko's theorem on the uniform convergence of the empirical distribution function to every distribution function, with jumps allowed. The paper has the same title as Glivenko's.

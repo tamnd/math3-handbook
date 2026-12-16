@@ -1,0 +1,11 @@
+key: glivenko1933
+type: article
+authors: [Valery Glivenko]
+title: Sulla determinazione empirica delle leggi di probabilità
+journal: Giornale dell'Istituto Italiano degli Attuari
+volume: 4
+year: 1933
+pages: 92-99
+url: https://zbmath.org/?q=an:0006.17403
+open: false
+note: Proves that the empirical distribution function converges to F uniformly on the line, almost surely, when F is continuous. The paper follows Kolmogorov's paper on the limit law of the distance in the same volume.

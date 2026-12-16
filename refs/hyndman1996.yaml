@@ -1,0 +1,12 @@
+key: hyndman1996
+type: article
+authors: [Rob J. Hyndman, Yanan Fan]
+title: Sample quantiles in statistical packages
+journal: The American Statistician
+volume: 50
+number: 4
+year: 1996
+pages: 361-365
+doi: 10.1080/00031305.1996.10473566
+open: false
+note: Compares nine definitions of the sample quantile used by statistical programs, and lists the properties that each one has.
