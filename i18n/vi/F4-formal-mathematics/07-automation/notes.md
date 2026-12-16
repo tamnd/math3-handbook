@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F4-formal-mathematics/07-automation/notes.md
-source_hash: "c82bf3a3"
+source_hash: "b7c81a12"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Aesop là công trình của Limperg và From, những người gọi nó là m�
 
 ## Đi tiếp từ đây
 
-A1 giải các hệ phương trình tuyến tính bằng phép khử; Mục 7.4 làm điều tương tự cho các bất đẳng thức. Bổ đề Farkas trở lại trong C4, về tối ưu hóa, nơi nó cho tính đối ngẫu của các quy hoạch tuyến tính. F8 chứng minh rằng số học Presburger quyết định được bằng phép khử lượng từ, và F5 chứng minh rằng số học có phép nhân thì không. Chương 8 của cuốn sách này trình bày nhân kiểm tra mọi chứng minh mà các tactic này tạo ra, và Chương 9 đến 11 dùng các tactic trong những chứng minh lớn hơn.
+A1 giải các hệ phương trình tuyến tính bằng phép khử; Mục 7.4 làm điều tương tự cho các bất đẳng thức. Bổ đề Farkas trở lại trong C4, về tối ưu hóa, nơi nó cho tính đối ngẫu của các quy hoạch tuyến tính. F8 chứng minh rằng số học Presburger quyết định được bằng phép khử lượng từ, và F5 chứng minh rằng số học có phép nhân thì không. Mục 3.7 đã trình bày nhân kiểm tra mọi chứng minh mà các tactic này tạo ra. Chương 9 dùng các tactic trong một chứng minh lớn hơn, và Chương 10 trong các dự án có nhiều tác giả.
 
 ## Sách khác
 

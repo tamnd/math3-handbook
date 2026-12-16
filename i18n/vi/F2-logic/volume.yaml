@@ -13,12 +13,12 @@ chapters:
   - 04-propositional-completeness
   - 05-first-order-languages
   - 06-first-order-deduction
-  - 07-completeness
+  - 07-first-order-completeness
   - 08-compactness-lowenheim-skolem
   - 09-definability-theories
   - 10-peano-arithmetic
   - 11-incompleteness
 source: content/F2-logic/volume.yaml
-source_hash: "1a6d7761"
+source_hash: "861c0bbc"
 translator: agent
 reviewed_by: ""
