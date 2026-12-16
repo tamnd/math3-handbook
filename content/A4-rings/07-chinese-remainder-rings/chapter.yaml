@@ -1,0 +1,5 @@
+title: The Chinese remainder theorem for rings
+budget: 26
+concepts: [coprime-ideals, product-ring, ring-chinese-remainder]
+figures: [a4-rcrt-opening, a4-rcrt-coprime, a4-rcrt-not-coprime, a4-rcrt-idempotents, a4-rcrt-interpolation, a4-rcrt-hermite, a4-rcrt-multimodular, a4-rcrt-units-grid, a4-rcrt-square-roots]
+sources: [oconnor2003sz, oconnor2003qj, gauss1801, garner1959, knuth1997, dummitfoote2004]

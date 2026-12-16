@@ -613,6 +613,9 @@ symbols:
     meaning: the residual of the point (x_i, y_i)
     volume: S22
     concept: data-residual
+    local:
+      - meaning: the element that is 1 modulo I_i and 0 modulo the other ideals, in the proof of the Chinese remainder theorem
+        scope: A4/07-chinese-remainder-rings
 
   # S22 Chapter 8
   - latex: '\hat{p}'
@@ -3123,3 +3126,8 @@ symbols:
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
     volume: P2
+  # A4 Rings, Chapter 7
+  - latex: 'l_i'
+    meaning: the Lagrange basis polynomial of the node a_i, with the value 1 at a_i and 0 at the other nodes
+    concept: lagrange-basis
+    volume: A4

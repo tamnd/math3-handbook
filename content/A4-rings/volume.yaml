@@ -13,7 +13,7 @@ chapters:
   - 04-factorization-domains
   - 05-polynomial-rings
   - 06-irreducibility
-  - 07-chinese-remainder
+  - 07-chinese-remainder-rings
   - 08-modules
   - 09-pid-modules
   - 10-canonical-forms

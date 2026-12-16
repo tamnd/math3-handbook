@@ -3185,3 +3185,30 @@
   home: A4/06-irreducibility/04-irrt-finite-fields
   prerequisites: [irreducible-polynomial, frobenius-map, prime-field]
   mathlib: GaloisField
+# A4 Rings, Chapter 7: The Chinese remainder theorem for rings.
+- id: coprime-ideals
+  term:
+    en: coprime ideals
+    vi: các iđêan nguyên tố cùng nhau
+  forms:
+    en: [coprime ideal, comaximal ideals, pairwise coprime ideals]
+  home: A4/07-chinese-remainder-rings/01-rcrt-coprime
+  prerequisites: [ideal, coprime]
+  mathlib: IsCoprime
+- id: product-ring
+  term:
+    en: product of rings
+    vi: tích của các vành
+  forms:
+    en: [products of rings, product ring, product rings]
+    vi: [vành tích]
+  home: A4/07-chinese-remainder-rings/03-rcrt-products
+  prerequisites: [ring, direct-product]
+  mathlib: Prod.instRing
+- id: ring-chinese-remainder
+  term:
+    en: Chinese remainder theorem for rings
+    vi: định lý phần dư Trung Hoa cho vành
+  home: A4/07-chinese-remainder-rings/02-rcrt-theorem
+  prerequisites: [coprime-ideals, product-ring, quotient-ring, chinese-remainder-theorem]
+  mathlib: Ideal.quotientInfRingEquivPiQuotient
