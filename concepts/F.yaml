@@ -2712,3 +2712,48 @@
     en: [Goodstein sequences]
   home: F2/10-peano-arithmetic/07-pa-independent
   prerequisites: [peano-arithmetic]
+- id: ordinal-addition
+  term:
+    en: ordinal addition
+    vi: phép cộng số thứ tự
+  forms:
+    en: [sum of ordinals, ordinal sum]
+  home: F3/05-ordinal-arithmetic/01-oar-addition
+  prerequisites: [ordinal, order-type, limit-ordinal]
+  mathlib: Ordinal.type_sum_lex
+- id: ordinal-multiplication
+  term:
+    en: ordinal multiplication
+    vi: phép nhân số thứ tự
+  forms:
+    en: [product of ordinals, ordinal product]
+  home: F3/05-ordinal-arithmetic/02-oar-multiplication
+  prerequisites: [ordinal-addition]
+  mathlib: Ordinal.type_prod_lex
+- id: ordinal-exponentiation
+  term:
+    en: ordinal exponentiation
+    vi: phép lũy thừa số thứ tự
+  forms:
+    en: [power of ordinals, ordinal power]
+  home: F3/05-ordinal-arithmetic/03-oar-exponentiation
+  prerequisites: [ordinal-multiplication]
+  mathlib: Ordinal.opow_add_one
+- id: cantor-normal-form
+  term:
+    en: Cantor normal form
+    vi: dạng chuẩn Cantor
+  forms:
+    en: [normal form of an ordinal]
+  home: F3/05-ordinal-arithmetic/05-oar-cantor-normal-form
+  prerequisites: [ordinal-exponentiation]
+  mathlib: Ordinal.CNF
+- id: epsilon-number
+  term:
+    en: epsilon number
+    vi: số epsilon
+  forms:
+    en: [epsilon numbers]
+  home: F3/05-ordinal-arithmetic/06-oar-computing
+  prerequisites: [ordinal-exponentiation, cantor-normal-form]
+  mathlib: Ordinal.epsilon

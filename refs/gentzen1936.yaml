@@ -1,0 +1,12 @@
+key: gentzen1936
+type: article
+authors: [Gerhard Gentzen]
+title: Die Widerspruchsfreiheit der reinen Zahlentheorie
+journal: Mathematische Annalen
+volume: 112
+issue: 1
+year: 1936
+pages: 493-565
+doi: 10.1007/BF01565428
+open: false
+note: In German. Gentzen's proof that the arithmetic of the natural numbers is consistent, by transfinite induction up to the ordinal epsilon-zero.

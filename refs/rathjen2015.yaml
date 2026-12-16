@@ -1,0 +1,11 @@
+key: rathjen2015
+type: chapter
+authors: [Michael Rathjen]
+title: Goodstein's theorem revisited
+booktitle: "Gentzen's Centenary: The Quest for Consistency"
+publisher: Springer
+year: 2015
+pages: 229-242
+doi: 10.1007/978-3-319-10103-3_9
+open: false
+note: Tells how Goodstein's paper of 1944 grew out of Gentzen's consistency proof, and gives an elementary proof of the result of Kirby and Paris. A preprint is arXiv 1405.4484.

@@ -1,0 +1,11 @@
+key: oeisa056193
+type: web
+authors: [The OEIS Foundation]
+last_names: [OEIS Foundation]
+title: "A056193: Goodstein sequence starting with 4"
+publisher: The On-Line Encyclopedia of Integer Sequences
+year: 2026
+url: https://oeis.org/A056193
+accessed: 2026-12-16
+open: true
+note: Gives the terms 4, 26, 41, 60, 83, 109 and so on, and says that the term with index 3 times 2 to the power 402653211, minus 3, is the first term equal to 0.
