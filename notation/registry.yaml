@@ -1520,6 +1520,9 @@ symbols:
     meaning: the conjugate (1 - \sqrt{5})/2 of the golden ratio, the other root of x^2 - x - 1
     concept: golden-ratio
     volume: D1
+    local:
+      - meaning: a contrast of the group means, a combination sum c_i mu_i with sum c_i = 0
+        scope: P2/11-analysis-of-variance
   # D1 Discrete Mathematics, Chapter 7
   - latex: '[x^n]'
     meaning: the coefficient of x^n in a formal power series, as [x^n] A(x)
@@ -3514,3 +3517,40 @@ symbols:
     meaning: the dilation with centre C and factor k, as \delta_{C, k}
     concept: dilation
     volume: G2
+  # P2 Statistics, Chapter 11
+  - latex: '\overline{Y}_{i\cdot}'
+    meaning: the mean of the responses in group i
+    concept: one-way-anova
+    volume: P2
+  - latex: '\alpha_i'
+    meaning: the treatment effect of group i
+    concept: treatment-effect
+    volume: P2
+  - latex: '\operatorname{SST}'
+    meaning: the total sum of squares about the grand mean
+    concept: between-group-sum-of-squares
+    volume: P2
+  - latex: '\operatorname{SSB}'
+    meaning: the sum of squares between the groups
+    concept: between-group-sum-of-squares
+    volume: P2
+  - latex: '\operatorname{SSW}'
+    meaning: the sum of squares within the groups
+    concept: within-group-sum-of-squares
+    volume: P2
+  - latex: '\operatorname{MSB}'
+    meaning: the mean square between the groups, SSB/(k - 1)
+    concept: mean-square
+    volume: P2
+  - latex: '\operatorname{MSW}'
+    meaning: the mean square within the groups, SSW/(N - k)
+    concept: mean-square
+    volume: P2
+  - latex: 'q_{k,\nu,\alpha}'
+    meaning: the upper alpha point of the studentized range law
+    concept: tukey-method
+    volume: P2
+  - latex: '\gamma_{ij}'
+    meaning: the interaction of the cell (i, j) of a two-way layout
+    concept: interaction-effect
+    volume: P2

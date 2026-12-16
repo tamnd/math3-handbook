@@ -1885,3 +1885,116 @@
     en: [Pitman efficiency, relative efficiency]
   home: P2/08-rank-permutation-tests/08-perm-efficiency
   prerequisites: [sign-test, wilcoxon-signed-rank-test, variance]
+# P2 Statistics, Chapter 11
+- id: one-way-anova
+  term:
+    en: one-way analysis of variance
+    vi: phân tích phương sai một nhân tố
+  forms:
+    en: [one-way ANOVA, analysis of variance, ANOVA]
+  home: P2/11-analysis-of-variance/01-anova-one-way
+  prerequisites: [normal-distribution, sample-mean, variance]
+- id: treatment-effect
+  term:
+    en: treatment effect
+    vi: hiệu ứng xử lý
+  forms:
+    en: [treatment effects, effect of a treatment]
+  home: P2/11-analysis-of-variance/01-anova-one-way
+  prerequisites: [one-way-anova, expectation]
+- id: between-group-sum-of-squares
+  term:
+    en: between-group sum of squares
+    vi: tổng bình phương giữa các nhóm
+  forms:
+    en: [sum of squares between groups, between sum of squares]
+  home: P2/11-analysis-of-variance/02-anova-sums-of-squares
+  prerequisites: [one-way-anova, sample-mean]
+- id: within-group-sum-of-squares
+  term:
+    en: within-group sum of squares
+    vi: tổng bình phương trong nhóm
+  forms:
+    en: [sum of squares within groups, within sum of squares]
+  home: P2/11-analysis-of-variance/02-anova-sums-of-squares
+  prerequisites: [one-way-anova, sample-variance]
+- id: mean-square
+  term:
+    en: mean square
+    vi: bình phương trung bình
+  forms:
+    en: [mean squares]
+  home: P2/11-analysis-of-variance/02-anova-sums-of-squares
+  prerequisites: [between-group-sum-of-squares, within-group-sum-of-squares]
+- id: anova-table
+  term:
+    en: ANOVA table
+    vi: bảng ANOVA
+  forms:
+    en: [ANOVA tables, analysis of variance table]
+  home: P2/11-analysis-of-variance/02-anova-sums-of-squares
+  prerequisites: [mean-square, f-distribution]
+- id: f-test
+  term:
+    en: F test
+    vi: kiểm định F
+  forms:
+    en: [F tests, F-test]
+  home: P2/11-analysis-of-variance/02-anova-sums-of-squares
+  prerequisites: [f-distribution, mean-square, test-statistic, null-hypothesis]
+- id: contrast
+  term:
+    en: contrast
+    vi: tương phản
+  forms:
+    en: [contrasts, orthogonal contrasts]
+  home: P2/11-analysis-of-variance/04-anova-contrasts
+  prerequisites: [one-way-anova, confidence-interval]
+- id: tukey-method
+  term:
+    en: 'Tukey''s method'
+    vi: phương pháp Tukey
+  forms:
+    en: [Tukey method, studentized range, Tukey intervals]
+  home: P2/11-analysis-of-variance/04-anova-contrasts
+  prerequisites: [contrast, family-wise-error-rate]
+- id: scheffe-method
+  term:
+    en: 'Scheffé''s method'
+    vi: phương pháp Scheffé
+  forms:
+    en: [Scheffe method, Scheffé intervals]
+  home: P2/11-analysis-of-variance/04-anova-contrasts
+  prerequisites: [contrast, f-distribution, family-wise-error-rate]
+- id: two-way-anova
+  term:
+    en: two-way analysis of variance
+    vi: phân tích phương sai hai nhân tố
+  forms:
+    en: [two-way ANOVA, two-way layout]
+  home: P2/11-analysis-of-variance/05-anova-two-way
+  prerequisites: [one-way-anova, f-test]
+- id: interaction-effect
+  term:
+    en: interaction effect
+    vi: hiệu ứng tương tác
+  forms:
+    en: [interaction, interactions]
+  home: P2/11-analysis-of-variance/05-anova-two-way
+  prerequisites: [two-way-anova]
+- id: balanced-design
+  term:
+    en: balanced design
+    vi: thiết kế cân bằng
+  forms:
+    en: [balanced, balanced designs]
+  home: P2/11-analysis-of-variance/05-anova-two-way
+  prerequisites: [two-way-anova]
+- id: randomized-block-design
+  term:
+    en: randomized block design
+    vi: thiết kế khối ngẫu nhiên
+  forms:
+    en: [randomized block designs, block design, blocking]
+  home: P2/11-analysis-of-variance/06-anova-blocks
+  prerequisites: [two-way-anova, f-test]

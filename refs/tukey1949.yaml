@@ -1,0 +1,12 @@
+key: tukey1949
+type: article
+authors: [John W. Tukey]
+title: Comparing individual means in the analysis of variance
+journal: Biometrics
+volume: 5
+number: 2
+year: 1949
+pages: 99-114
+doi: 10.2307/3001913
+open: false
+note: Proposes a way to split the means of an analysis of variance into groups after the F test, from the gaps between ordered means. Crossref gives the title, the volume, the issue and the first page.

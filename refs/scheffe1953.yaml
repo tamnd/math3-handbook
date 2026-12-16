@@ -1,0 +1,12 @@
+key: scheffe1953
+type: article
+authors: [Henry Scheffé]
+title: A method for judging all contrasts in the analysis of variance
+journal: Biometrika
+volume: 40
+number: 1-2
+year: 1953
+pages: 87-104
+doi: 10.2307/2333100
+open: false
+note: Gives intervals that hold at the same time for all contrasts of the treatment means, with the multiplier from the F law. Crossref gives the title, the volume, the issue and the first page; a correction appeared in Biometrika 56 (1969), p. 229.
