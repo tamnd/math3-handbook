@@ -1,0 +1,9 @@
+title: "Mô tả một phân phối"
+budget: 24
+concepts: [data-distribution, density-scale, unimodal-distribution, bimodal-distribution, list-mean, deviation-from-mean, weighted-mean, resistant-statistic]
+figures: [s22-dst-opening, s22-dst-unequal, s22-dst-shapes, s22-dst-mixture, s22-dst-balance, s22-dst-absdev, s22-dst-skew]
+sources: [freedman2007, diez2019, azzalini1990, chambers1983, vonhippel2005, miller2026h, miller2026m]
+source: content/S22-statistics/02-distributions/chapter.yaml
+source_hash: "153abff1"
+translator: agent
+reviewed_by: ""
