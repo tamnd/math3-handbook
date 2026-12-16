@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:lsk-uses
 1. Nó cho một thứ tự tuyến tính vô hạn, chẳng hạn $(\mathbb{N}, <)$, mà ta đã biết từ trước.
 2. Có. Trong một trường đặc số $0$, $1 + 1 \neq 0$ có nghịch đảo, và $x + x = (1 + 1) \cdot x = 0$ cho $x = 0$. Điều tương tự đúng trong $\mathbb{F}_p$ với $p > 2$. Trong $\mathbb{F}_2$, phần tử $x = 1$ thỏa $x + x = 0$ và $x \neq 0$. Vậy $\sigma$ đúng với mọi $p > 2$, như @prop:lsk-char-p dự báo với $N = 2$.
-3. Câu $\forall x \, (x < x + x \vee x = x + x)$ đúng trong $\mathfrak{N}$, nên $c \leq c + c$ trong $\mathfrak{M}$, và $c + c$ nằm trên mọi chữ số hình thức. Câu $\forall x \, \exists y \, (y + y = x \vee S(y + y) = x)$ đúng trong $\mathfrak{N}$, nên một $d$ như vậy tồn tại trong $\mathfrak{M}$.
+3. Câu $\forall x \, (x < x + x \vee x = x + x)$ đúng trong $\mathfrak{N}$, nên $c \leq c + c$ trong $\mathfrak{M}$, và $c + c$ nằm trên mọi số hạng số. Câu $\forall x \, \exists y \, (y + y = x \vee S(y + y) = x)$ đúng trong $\mathfrak{N}$, nên một $d$ như vậy tồn tại trong $\mathfrak{M}$.
 :::
 
 ::: answer chk:lsk-ultraproducts

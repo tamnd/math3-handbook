@@ -56,7 +56,7 @@ $$ \exists x \, \exists y \, (x \cdot x + y \cdot y + 1 = 0) $$
 
 ## Một mô hình không chuẩn của số học
 
-Đặt $\mathcal{L}_A = \{0, S, +, \cdot, <\}$ với một ký hiệu hằng $0$, một ký hiệu hàm một ngôi $S$, hai ký hiệu hàm hai ngôi và một ký hiệu quan hệ hai ngôi. Gọi $\mathfrak{N}$ là $\mathcal{L}_A$-cấu trúc có miền $\mathbb{N}$, với số $0$, ánh xạ $n \mapsto n + 1$, phép cộng, phép nhân và thứ tự thông thường. Với mỗi $n \in \mathbb{N}$, *chữ số hình thức* $\bar{n}$ là hạng thức đóng $S(S(\cdots S(0) \cdots))$ với $n$ ký hiệu $S$, và giá trị của nó trong $\mathfrak{N}$ là $n$. Với một cấu trúc $\mathfrak{A}$, *lý thuyết* của $\mathfrak{A}$ là tập $\operatorname{Th}(\mathfrak{A})$ gồm mọi câu đúng trong $\mathfrak{A}$. Vậy $\operatorname{Th}(\mathfrak{N})$ là tập các câu đúng của số học.
+Đặt $\mathcal{L}_A = \{0, S, +, \cdot, <\}$ với một ký hiệu hằng $0$, một ký hiệu hàm một ngôi $S$, hai ký hiệu hàm hai ngôi và một ký hiệu quan hệ hai ngôi. Gọi $\mathfrak{N}$ là $\mathcal{L}_A$-cấu trúc có miền $\mathbb{N}$, với số $0$, ánh xạ $n \mapsto n + 1$, phép cộng, phép nhân và thứ tự thông thường. Với mỗi $n \in \mathbb{N}$, *số hạng số* $\bar{n}$ là hạng thức đóng $S(S(\cdots S(0) \cdots))$ với $n$ ký hiệu $S$, và giá trị của nó trong $\mathfrak{N}$ là $n$. Với một cấu trúc $\mathfrak{A}$, *lý thuyết* của $\mathfrak{A}$ là tập $\operatorname{Th}(\mathfrak{A})$ gồm mọi câu đúng trong $\mathfrak{A}$. Vậy $\operatorname{Th}(\mathfrak{N})$ là tập các câu đúng của số học.
 
 ::: definition def:lsk-nonstandard-model (Mô hình không chuẩn)
 Một **mô hình không chuẩn** của số học là một mô hình của $\operatorname{Th}(\mathfrak{N})$ không đẳng cấu với $\mathfrak{N}$.
@@ -69,13 +69,13 @@ Có một mô hình $\mathfrak{M}$ của $\operatorname{Th}(\mathfrak{N})$ với
 ::: proof
 Thêm một ký hiệu hằng mới $c$ vào $\mathcal{L}_A$, và đặt $T = \operatorname{Th}(\mathfrak{N}) \cup \{\bar{n} < c : n \in \mathbb{N}\}$. Một tập con hữu hạn của $T$ chỉ chứa $\bar{n} < c$ với $n$ không vượt quá một $m$ nào đó. Cấu trúc $\mathfrak{N}$ với $c$ được diễn giải là $m + 1$ là một mô hình của tập con này. Theo @thm:lsk-compactness, $T$ có một mô hình, và vì ngôn ngữ đếm được, nó có một mô hình đếm được theo @cor:henk-countable-model. Bỏ cách diễn giải của $c$ đi, và gọi kết quả là $\mathfrak{M}$, với $c$ chỉ phần tử $c^{\mathfrak{M}}$.
 
-Giả sử $h$ là một đẳng cấu từ $\mathfrak{N}$ tới $\mathfrak{M}$. Bằng quy nạp theo $n$, $h(n) = \bar{n}^{\mathfrak{M}}$: $h(0) = 0^{\mathfrak{M}}$, và $h(n + 1) = S^{\mathfrak{M}}(h(n))$. Vậy mỗi phần tử của $\mathfrak{M}$ là giá trị của một chữ số hình thức. Nhưng $c$ thì không: nếu $c = \bar{n}^{\mathfrak{M}}$, thì $\bar{n}^{\mathfrak{M}} <^{\mathfrak{M}} \bar{n}^{\mathfrak{M}}$, trong khi $\neg (\bar{n} < \bar{n})$ đúng trong $\mathfrak{N}$ và do đó đúng trong $\mathfrak{M}$.
+Giả sử $h$ là một đẳng cấu từ $\mathfrak{N}$ tới $\mathfrak{M}$. Bằng quy nạp theo $n$, $h(n) = \bar{n}^{\mathfrak{M}}$: $h(0) = 0^{\mathfrak{M}}$, và $h(n + 1) = S^{\mathfrak{M}}(h(n))$. Vậy mỗi phần tử của $\mathfrak{M}$ là giá trị của một số hạng số. Nhưng $c$ thì không: nếu $c = \bar{n}^{\mathfrak{M}}$, thì $\bar{n}^{\mathfrak{M}} <^{\mathfrak{M}} \bar{n}^{\mathfrak{M}}$, trong khi $\neg (\bar{n} < \bar{n})$ đúng trong $\mathfrak{N}$ và do đó đúng trong $\mathfrak{M}$.
 :::
 
-Mô hình $\mathfrak{M}$ thỏa mỗi câu đúng của số học. Chẳng hạn, $\forall x \, (x = 0 \vee \exists y \, (x = S(y)))$ đúng trong $\mathfrak{N}$, nên $c$ có một phần tử liền trước trong $\mathfrak{M}$, và phần tử liền trước đó cũng nằm trên mọi chữ số hình thức. Câu nói rằng “$<$ là một thứ tự tuyến tính với phần tử nhỏ nhất $0$, và $S(x)$ là phần tử ngay sau $x$” cũng đúng. Chương 10 nghiên cứu thứ tự của các mô hình như vậy. Ngay cả tập mọi câu đúng cũng không xác định riêng được $\mathbb{N}$.
+Mô hình $\mathfrak{M}$ thỏa mỗi câu đúng của số học. Chẳng hạn, $\forall x \, (x = 0 \vee \exists y \, (x = S(y)))$ đúng trong $\mathfrak{N}$, nên $c$ có một phần tử liền trước trong $\mathfrak{M}$, và phần tử liền trước đó cũng nằm trên mọi số hạng số. Câu nói rằng “$<$ là một thứ tự tuyến tính với phần tử nhỏ nhất $0$, và $S(x)$ là phần tử ngay sau $x$” cũng đúng. Chương 10 nghiên cứu thứ tự của các mô hình như vậy. Ngay cả tập mọi câu đúng cũng không xác định riêng được $\mathbb{N}$.
 
 ::: check chk:lsk-uses
 1. Lý thuyết các thứ tự tuyến tính có mô hình ở mỗi cỡ hữu hạn. @prop:lsk-large-finite-models cho ta điều gì? Trước đó bạn đã biết một mô hình như vậy chưa?
 2. Cho $\sigma$ là $\forall x \, (x + x = 0 \to x = 0)$. Nó có đúng trong mỗi trường đặc số $0$ không? Với những số nguyên tố $p$ nào thì nó đúng trong $\mathbb{F}_p$? So sánh với @prop:lsk-char-p.
-3. Trong mô hình $\mathfrak{M}$ của @prop:lsk-nonstandard-n, $c + c$ có nằm trên mọi chữ số hình thức không? Có phần tử $d$ nào với $d + d = c$ hoặc $d + d = S(c)$ không? Dùng một câu đúng trong $\mathfrak{N}$.
+3. Trong mô hình $\mathfrak{M}$ của @prop:lsk-nonstandard-n, $c + c$ có nằm trên mọi số hạng số không? Có phần tử $d$ nào với $d + d = c$ hoặc $d + d = S(c)$ không? Dùng một câu đúng trong $\mathfrak{N}$.
 :::

@@ -84,7 +84,7 @@ Cho $\mathfrak{B}$ là một $\mathcal{L}$-cấu trúc và $U$ là một siêu l
 Cho $\varphi(x_1, \dots, x_n)$ là một công thức và $b_1, \dots, b_n \in B$, và cho $\hat{b}_k$ là hàm hằng có giá trị $b_k$. Trong mỗi cột $i$, cấu trúc là $\mathfrak{B}$ và các giá trị là $b_1, \dots, b_n$. Vậy $\| \varphi[\hat{b}_1, \dots, \hat{b}_n] \|$ là $I$ nếu $\mathfrak{B} \models \varphi[b_1, \dots, b_n]$, và là $\emptyset$ nếu ngược lại. Theo @thm:lsk-los, $\mathfrak{B}^I / U \models \varphi[d(b_1), \dots, d(b_n)]$ khi và chỉ khi $\mathfrak{B} \models \varphi[b_1, \dots, b_n]$.
 :::
 
-Trong @ex:lsk-ultrapower-n, $d(n)$ là giá trị của $\bar{n}$, nên giá trị của các chữ số hình thức tạo thành một cấu trúc con sơ cấp của $\mathfrak{M}$, đẳng cấu với $\mathfrak{N}$. Cũng như vậy, trường $\mathfrak{R}$ các số thực nhúng sơ cấp vào siêu lũy thừa của @sec:lsk-ultraproducts chứa phần tử vô cùng bé $\varepsilon$.
+Trong @ex:lsk-ultrapower-n, $d(n)$ là giá trị của $\bar{n}$, nên giá trị của các số hạng số tạo thành một cấu trúc con sơ cấp của $\mathfrak{M}$, đẳng cấu với $\mathfrak{N}$. Cũng như vậy, trường $\mathfrak{R}$ các số thực nhúng sơ cấp vào siêu lũy thừa của @sec:lsk-ultraproducts chứa phần tử vô cùng bé $\varepsilon$.
 
 ::: check chk:lsk-elementary
 1. $(\mathbb{N}, <)$ có tương đương sơ cấp với $(\mathbb{Z}, <)$ không? Cho một câu thể hiện câu trả lời.

@@ -54,7 +54,7 @@ Một siêu tích. Các cấu trúc $\mathfrak{A}_0, \mathfrak{A}_1, \mathfrak{A
 :::
 
 ::: example ex:lsk-ultrapower-n (Một siêu lũy thừa của các số tự nhiên)
-Cho $U$ là một siêu lọc không chính trên $\mathbb{N}$, và cho $\mathfrak{M} = \mathfrak{N}^{\mathbb{N}} / U$ là siêu lũy thừa của cấu trúc $\mathfrak{N}$ trong @sec:lsk-uses. Một phần tử của $\mathfrak{M}$ là lớp của một dãy số tự nhiên $(a(0), a(1), a(2), \dots)$. Giá trị của chữ số hình thức $\bar{n}$ trong $\mathfrak{M}$ là lớp của dãy hằng $(n, n, n, \dots)$, theo phần 1 và phần 2 của @def:lsk-ultraproduct. Đặt $d = [(0, 1, 2, 3, \dots)]$. Với mỗi $n$, tập các cột $i$ có $n < i$ có phần bù hữu hạn, nên nó nằm trong $U$, và $\bar{n}^{\mathfrak{M}} <^{\mathfrak{M}} d$. Vậy $d$ nằm trên mọi chữ số hình thức, như phần tử $c$ của @prop:lsk-nonstandard-n. Định lý tiếp theo chỉ ra rằng $\mathfrak{M}$ là một mô hình của $\operatorname{Th}(\mathfrak{N})$.
+Cho $U$ là một siêu lọc không chính trên $\mathbb{N}$, và cho $\mathfrak{M} = \mathfrak{N}^{\mathbb{N}} / U$ là siêu lũy thừa của cấu trúc $\mathfrak{N}$ trong @sec:lsk-uses. Một phần tử của $\mathfrak{M}$ là lớp của một dãy số tự nhiên $(a(0), a(1), a(2), \dots)$. Giá trị của số hạng số $\bar{n}$ trong $\mathfrak{M}$ là lớp của dãy hằng $(n, n, n, \dots)$, theo phần 1 và phần 2 của @def:lsk-ultraproduct. Đặt $d = [(0, 1, 2, 3, \dots)]$. Với mỗi $n$, tập các cột $i$ có $n < i$ có phần bù hữu hạn, nên nó nằm trong $U$, và $\bar{n}^{\mathfrak{M}} <^{\mathfrak{M}} d$. Vậy $d$ nằm trên mọi số hạng số, như phần tử $c$ của @prop:lsk-nonstandard-n. Định lý tiếp theo chỉ ra rằng $\mathfrak{M}$ là một mô hình của $\operatorname{Th}(\mathfrak{N})$.
 :::
 
 ## Định lý Łoś
@@ -87,7 +87,7 @@ Các trường hợp $\varphi \to \psi$, $\varphi \leftrightarrow \psi$ và $\fo
 Bước cho $\exists y \, \varphi$ trong định lý Łoś. Trong mỗi cột $i$ của tập lớn $X = \| \exists y \, \varphi[\vec{a}] \|$, một nhân chứng $b(i)$ được chọn (chấm đặc). Ngoài $X$ phần tử $b(i)$ là tùy ý (chấm rỗng). Phần tử $[b]$ của siêu tích thỏa $\varphi$ cùng với $[\vec{a}]$, vì $\varphi$ đúng trong mọi cột của $X$.
 :::
 
-Với một siêu lũy thừa $\mathfrak{B}^I / U$, một câu hoặc đúng trong mọi cột hoặc không đúng trong cột nào. Vậy siêu lũy thừa thỏa đúng những câu mà $\mathfrak{B}$ thỏa. Trong @ex:lsk-ultrapower-n, siêu lũy thừa $\mathfrak{M}$ là một mô hình của $\operatorname{Th}(\mathfrak{N})$ có một phần tử nằm trên mọi chữ số hình thức: một mô hình không chuẩn được dựng mà không cần phép suy dẫn nào và không dùng tính compact.
+Với một siêu lũy thừa $\mathfrak{B}^I / U$, một câu hoặc đúng trong mọi cột hoặc không đúng trong cột nào. Vậy siêu lũy thừa thỏa đúng những câu mà $\mathfrak{B}$ thỏa. Trong @ex:lsk-ultrapower-n, siêu lũy thừa $\mathfrak{M}$ là một mô hình của $\operatorname{Th}(\mathfrak{N})$ có một phần tử nằm trên mọi số hạng số: một mô hình không chuẩn được dựng mà không cần phép suy dẫn nào và không dùng tính compact.
 
 ## Tính compact từ siêu tích
 
