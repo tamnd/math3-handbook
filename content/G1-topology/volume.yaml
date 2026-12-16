@@ -8,10 +8,10 @@ prerequisites: [N3, F3]
 lean_lib: G1
 chapters:
   - 01-spaces-and-bases
-  - 02-continuous-maps
+  - 02-maps-and-homeomorphisms
   - 03-subspaces-products-quotients
-  - 04-connectedness
-  - 05-compactness
+  - 04-connected-spaces
+  - 05-compact-spaces
   - 06-countability-separation
   - 07-urysohn-tietze
   - 08-filters-nets

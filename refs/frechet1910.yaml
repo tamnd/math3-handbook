@@ -1,0 +1,11 @@
+key: frechet1910
+type: article
+authors: [Maurice Fréchet]
+title: Les dimensions d'un ensemble abstrait
+journal: Mathematische Annalen
+volume: 68
+year: 1910
+pages: 145-168
+doi: 10.1007/BF01474158
+open: false
+note: In French. Calls two sets of an abstract space homeomorphic when a bijection that is continuous in both directions joins them; the first use of the concept beyond Euclidean space.

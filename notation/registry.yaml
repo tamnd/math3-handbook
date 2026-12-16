@@ -348,6 +348,8 @@ symbols:
         scope: D1
       - meaning: two figures are congruent, as in ABC \cong DEF
         scope: S12
+      - meaning: two topological spaces are homeomorphic
+        scope: G1
   - latex: 'p_{.}(.)'
     meaning: the characteristic polynomial \det(\lambda I - A) of a square matrix A
     concept: characteristic-polynomial

@@ -211,3 +211,76 @@
   home: G1/01-spaces-and-bases/05-tsp-subbases
   prerequisites: [subbasis, total-order]
   mathlib: OrderTopology
+# G1 Topology, Chapter 2: Continuous maps and homeomorphisms.
+# top-continuous-map generalizes continuous-map (N3); the schema has no generalizes field, so continuous-map is a prerequisite.
+- id: top-continuous-map
+  term:
+    en: continuous map
+    vi: ánh xạ liên tục
+  forms:
+    en: [continuous maps, continuous]
+    vi: [liên tục]
+  home: G1/02-maps-and-homeomorphisms/01-tmap-continuity
+  prerequisites: [top-open-set, continuous-map]
+  mathlib: Continuous
+# top-homeomorphism generalizes homeomorphism (N3); the schema has no generalizes field, so homeomorphism is a prerequisite.
+- id: top-homeomorphism
+  term:
+    en: homeomorphism
+    vi: phép đồng phôi
+  forms:
+    en: [homeomorphisms, homeomorphic]
+    vi: [đồng phôi]
+  home: G1/02-maps-and-homeomorphisms/03-tmap-homeomorphisms
+  prerequisites: [top-continuous-map, homeomorphism]
+  mathlib: Homeomorph
+- id: top-embedding
+  term:
+    en: embedding
+    vi: phép nhúng
+  forms:
+    en: [embeddings, embedded]
+    vi: [nhúng]
+  home: G1/02-maps-and-homeomorphisms/03-tmap-homeomorphisms
+  prerequisites: [top-homeomorphism]
+  mathlib: Topology.IsEmbedding
+- id: open-map
+  term:
+    en: open map
+    vi: ánh xạ mở
+  forms:
+    en: [open maps]
+    vi: []
+  home: G1/02-maps-and-homeomorphisms/04-tmap-open-closed
+  prerequisites: [top-open-set]
+  mathlib: IsOpenMap
+- id: closed-map
+  term:
+    en: closed map
+    vi: ánh xạ đóng
+  forms:
+    en: [closed maps]
+    vi: []
+  home: G1/02-maps-and-homeomorphisms/04-tmap-open-closed
+  prerequisites: [top-closed-set]
+  mathlib: IsClosedMap
+- id: initial-topology
+  term:
+    en: initial topology
+    vi: tô pô đầu
+  forms:
+    en: [initial topologies]
+    vi: []
+  home: G1/02-maps-and-homeomorphisms/05-tmap-initial-final
+  prerequisites: [subbasis, top-continuous-map]
+  mathlib: TopologicalSpace.induced
+- id: final-topology
+  term:
+    en: final topology
+    vi: tô pô cuối
+  forms:
+    en: [final topologies]
+    vi: []
+  home: G1/02-maps-and-homeomorphisms/05-tmap-initial-final
+  prerequisites: [topology, top-continuous-map]
+  mathlib: TopologicalSpace.coinduced

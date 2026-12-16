@@ -1,0 +1,5 @@
+title: Continuous maps and homeomorphisms
+budget: 24
+concepts: [top-continuous-map, top-homeomorphism, top-embedding, open-map, closed-map, initial-topology, final-topology]
+figures: [g1-tmap-opening, g1-tmap-pasting, g1-tmap-stereographic, g1-tmap-wrap, g1-tmap-letters, g1-tmap-projection, g1-tmap-initial-final, g1-tmap-sequential]
+sources: [frechet1906, frechet1910, hausdorff1914, poincare1895, moore2007, munkres2000, mathlib2026]
