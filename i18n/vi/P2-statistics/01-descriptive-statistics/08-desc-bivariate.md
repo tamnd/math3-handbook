@@ -1,7 +1,7 @@
 ---
 title: Hai biến
 source: content/P2-statistics/01-descriptive-statistics/08-desc-bivariate.md
-source_hash: "3171c681"
+source_hash: "c4dc7803"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ trong đó $s_x$ và $s_y$ là các độ lệch chuẩn mẫu của hai tọa �
 
 Các sự kiện về phương sai mẫu cũng được chuyển sang. Chứng minh của @prop:desc-variance-identity, với tích thay cho bình phương, cho
 $$ \sum_{i=1}^n (x_i - \bar{x})(y_i - \bar{y}) = \sum_{i=1}^n x_i y_i - n \bar{x} \bar{y} , \qquad \mathbb{E}[S_{XY}] = \operatorname{Cov}(X, Y) , $$
-trong đó $S_{XY}$ là phiên bản ngẫu nhiên của $s_{xy}$. Nếu $X$ và $Y$ có phương sai hữu hạn, luật mạnh áp dụng cho $X_i$, $Y_i$, $X_i^2$, $Y_i^2$ và $X_i Y_i$ cho thấy $r$ hội tụ hầu chắc chắn về hệ số tương quan $\rho$ của phân phối đồng thời. Phương pháp Welford mở rộng được cho hiệp phương sai, với phép cập nhật $C_k = C_{k-1} + (x - m^x_{k-1})(y - m^y_k)$.
+trong đó $S_{XY}$ là phiên bản ngẫu nhiên của $s_{xy}$. Nếu $X$ và $Y$ có phương sai hữu hạn, luật mạnh áp dụng cho $X_i$, $Y_i$, $X_i^2$, $Y_i^2$ và $X_i Y_i$ cho thấy $r$ hội tụ hầu chắc chắn về hệ số tương quan $\rho$ của phân phối đồng thời.
 
 ::: example ex:desc-sleep-pairs (Hai cột của dữ liệu giấc ngủ)
 Với mỗi bệnh nhân, bảng của Student cho số giờ ngủ thêm với thuốc thứ nhất,
@@ -38,13 +38,11 @@ có $s_{jj}$, phương sai mẫu của cột $j$, trên đường chéo và các
 
 ## Hệ số tương quan không phải là tất cả
 
-Một hệ số tương quan là một con số, và những đám điểm có hình dạng khác nhau có thể cho cùng một con số. Frank Anscombe dựng bốn tập gồm 11 cặp có cùng các trung bình, cùng các phương sai và cùng hệ số tương quan 0.816 [@anscombe1973]. Một tập là một đám điểm tuyến tính. Một tập là một đường cong trơn không có nhiễu. Một tập là một đường thẳng hoàn hảo trừ một điểm. Trong một tập, mười điểm có cùng $x$ và một điểm duy nhất nằm xa tạo ra hệ số tương quan. Các số tóm tắt không phân biệt được các tập này, còn các biểu đồ phân tán thì phân biệt được.
+Một hệ số tương quan là một con số, và những đám điểm có hình dạng khác nhau có thể cho cùng một con số. Frank Anscombe dựng bốn tập gồm 11 cặp có cùng các trung bình, cùng các phương sai và cùng hệ số tương quan 0.816 [@anscombe1973]. Các số tóm tắt không phân biệt được các tập này, còn các biểu đồ phân tán thì phân biệt được.
 
 ::: pitfall pit:desc-zero-correlation (Hệ số tương quan bằng không, phụ thuộc mạnh)
 Cho $x$ nhận các giá trị $-2, -1, 0, 1, 2$ và cho $y = x^2$. Khi đó $\bar{x} = 0$ và $\sum x_i y_i = \sum x_i^3 = 0$, nên $r = 0$. Nhưng $y$ là một hàm của $x$. Hệ số tương quan đo mức độ các điểm gần một đường thẳng, và một parabol không phải là một đường thẳng. Hãy xem biểu đồ phân tán trước khi bạn tin vào $r$.
 :::
-
-Các nhóm bên trong dữ liệu có thể đảo ngược một hệ số tương quan. S22 đã gặp điều này dưới tên nghịch lý Simpson cho các tỉ lệ. Điều tương tự xảy ra với $r$: trong mỗi nhóm của hai nhóm, $y$ có thể giảm khi $x$ tăng, trong khi dữ liệu gộp, với một nhóm cao hơn ở cả hai tọa độ, cho thấy $y$ tăng theo $x$. Một số tóm tắt của dữ liệu gộp mô tả dữ liệu gộp. Nó không nói điều gì xảy ra bên trong mỗi nhóm.
 
 ::: check chk:desc-bivariate
 1. Tìm $s_{xy}$ và $r$ cho các cặp $(1, 2)$, $(2, 1)$, $(3, 4)$, $(4, 3)$.

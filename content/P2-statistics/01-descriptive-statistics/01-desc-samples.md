@@ -24,8 +24,6 @@ S22 described a study with a population of $N$ people and a simple random sample
 $$ F(x) = \frac{1}{N} \cdot \#\{ j : v_j \le x \} $$
 be the fraction of the population with a value at most $x$. If we draw $n$ people one after the other with replacement, each draw uniform over the population, then the values $X_1, \ldots, X_n$ are independent, and each has the distribution function $F$.
 
-A simple random sample draws without replacement, so its values are not independent. The second draw cannot repeat the first person. When $N$ is large compared with $n$, the difference is small: the probability that $n$ draws with replacement repeat a person is at most $\frac{n(n - 1)}{2N}$. For a sample of 1000 from a population of $10^8$, this is below $0.005$.
-
 The parameters of the population become numbers computed from $F$. The mean of the population is $\int x \, dF(x) = \frac1N \sum_j v_j$, and the median of the population is $F^{-1}(\frac12)$, with the [[quantile-function|quantile function]] of P1. In the model, a summary of the data estimates the same summary of $F$. The question of this book is how good the estimate is.
 
 ## The data sets of the book

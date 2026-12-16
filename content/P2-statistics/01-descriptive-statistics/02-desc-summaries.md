@@ -32,8 +32,6 @@ Each term $\lvert x_i - c \rvert$ is a continuous function of $c$ with the slope
 The sleep data. (a) The sum of squared deviations $\sum_i (x_i - c)^2$, a parabola with its least value at the mean $1.58$. (b) The sum of absolute deviations $\sum_i \lvert x_i - c \rvert$, a broken line with a corner at each data value and its least value at the median $1.3$.
 :::
 
-The two propositions explain the behaviour of the two summaries. A value far out adds a large square to the first sum. To make that square smaller, the minimizer moves toward the value. In the second sum a value far out adds only a slope of $\pm 1$, the same as a value close by. So the median does not care how far out a value is, only on which side it is.
-
 ## The trimmed mean
 
 The mean uses all the values with equal weight, and the median uses only the middle one or two. A trimmed mean removes a fixed share of the values at each end and takes the mean of the rest.
@@ -85,8 +83,6 @@ $$ \sum_{i=1}^n (X_i - \mu)^2 = \sum_{i=1}^n (X_i - \overline{X}_n)^2 + n (\over
 Take expectations. The left side has the mean $n \sigma^2$. By @thm:variance-of-sum the mean $\overline{X}_n$ has the variance $\frac{\sigma^2}{n}$, so the last term has the mean $\sigma^2$. So the middle sum has the mean $(n - 1) \sigma^2$, and dividing by $n - 1$ gives $\mathbb{E}[S_n^2] = \sigma^2$.
 :::
 
-The deviations $X_i - \overline{X}_n$ are measured from the sample mean, which sits closer to the data than $\mu$ does, by @prop:desc-mean-minimizes. So they are a little too small on average, and the divisor $n - 1$ corrects them. In the language of Chapter 3, $S_n^2$ is an unbiased estimator of $\sigma^2$ and $\hat{\sigma}_n^2$ is not. For $n = 10$ the difference is 5 percent in the standard deviation. Student's table of 1908 gives the standard deviation of the sleep differences as 1.17, with the divisor $n$; with $n - 1$ it is 1.23.
-
 ## Computing the variance
 
 The identity $\sum (x_i - \bar{x})^2 = \sum x_i^2 - n\bar{x}^2$ suggests a program that reads the data once and adds the values and their squares. It is the formula of many old calculators:
@@ -121,10 +117,6 @@ w.mean += d / float64(w.n) // the new mean
 w.m2 += d * (x - w.mean)   // old distance times new distance
 ```
 
-The update of the mean is the mean of $k - 1$ values and one more value, with the weights $\frac{k-1}{k}$ and $\frac1k$. For the update of $M_k$, apply @prop:desc-mean-minimizes to the first $k - 1$ values with $c = m_k$, and add the term of $x_k$:
-$$ M_k = M_{k-1} + (k - 1)(m_{k-1} - m_k)^2 + (x_k - m_k)^2 . $$
-Here $m_{k-1} - m_k = -\frac{d}{k}$ and $x_k - m_k = \frac{k-1}{k} d$. The two added terms are $\frac{(k-1) d^2}{k^2} + \frac{(k-1)^2 d^2}{k^2} = \frac{k - 1}{k} d^2 = d \, (x_k - m_k)$, as in step 4.
-
 The method never forms a large square. It works with the distances $d$ to the current mean, which are of the size of the spread. On the four values near $10^9$ it returns 30. The tests of the package also draw $10^5$ values $10^9 + Z$ with $Z$ standard normal. There Welford's method agrees with the true variance to 6 digits, and the one-pass formula is wrong by a factor of more than $10^4$.
 
 ## The median absolute deviation
@@ -145,7 +137,7 @@ The squared deviations from 1.58 add to 13.616, so $s^2 = \frac{13.616}{9} = 1.5
 The resistant measures of spread, 0.59 and $\frac{0.8}{1.349} = 0.59$, agree with each other and are half of $s = 1.23$. The value 4.6 makes up 9.1 of the 13.616 in the sum of squares.
 :::
 
-The factor $1.349$ is $2 \, \Phi^{-1}(\frac34)$, the interquartile range of the standard normal law. When the scaled MAD and the scaled interquartile range are much smaller than $s$, a few values far out carry most of the sum of squares. This is a reason to look at those values before using $s$.
+The factor $1.349$ is $2 \, \Phi^{-1}(\frac34)$, the interquartile range of the standard normal law.
 
 ::: pitfall pit:desc-two-mads (Two summaries called MAD)
 S13 defines the mean absolute deviation, the mean of the distances from the mean. This section defines the median absolute deviation, the median of the distances from the median. Both are called MAD in some books and programs. For the sleep data the first is 0.81 and the second is 0.4. Say which one you use.

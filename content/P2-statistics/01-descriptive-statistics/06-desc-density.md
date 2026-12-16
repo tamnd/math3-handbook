@@ -70,8 +70,6 @@ for _, xi := range xs {
 return sum / (float64(len(xs)) * h)
 ```
 
-The work is $mn$ evaluations of the kernel. For large data the bumps are first binned on a fine grid and then added by the fast Fourier transform. The binning changes the result by a small amount that a finer grid makes smaller.
-
 ::: example ex:desc-kde-sleep (A kernel estimate of the sleep data)
 For the sleep data, $s = 1.23$ and the linear quartiles are 1.05 and 1.7, so $\frac{Q_3 - Q_1}{1.34} = 0.485$. The minimum is 0.485, and $h = 0.9 \cdot 0.485 \cdot 10^{-1/5} = 0.28$. @fig:desc-kde shows the ten bumps, each of the height $\frac{1}{10 \cdot 0.28 \sqrt{2\pi}} = 0.14$, and their sum. The estimate has a tall peak near 1.3, where six values crowd, and a small separate bump at 4.6.
 :::

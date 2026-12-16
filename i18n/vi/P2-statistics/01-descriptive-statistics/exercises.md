@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P2-statistics/01-descriptive-statistics/exercises.md
-source_hash: "e1e71f34"
+source_hash: "024e7db2"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,24 +79,8 @@ Cho $F$ liên tục.
 2. Cho $F$ liên tục và tăng ngặt tại $q = F^{-1}(p)$, sao cho $F(q - \delta) < p < F(q + \delta)$ với mọi $\delta > 0$. Dùng định lý để chứng minh rằng phân vị mẫu bậc $p$ hội tụ hầu chắc chắn về $q$.
 :::
 
-::: exercise exr:desc-kde-consistent {level=3}
-Cho $f$ là một hàm mật độ liên tục và bị chặn, và cho $K$ là hạt nhân chuẩn.
-
-1. Dùng @prop:desc-kde-density và định lý hội tụ bị chặn để chứng minh rằng $\mathbb{E}[\hat{f}_h(x)] \to f(x)$ khi $h \to 0$.
-2. Chứng minh rằng $\operatorname{Var}(\hat{f}_h(x)) \le \frac{\sup f}{nh} \int K^2$.
-3. Suy ra rằng $\hat{f}_{h_n}(x) \to f(x)$ theo xác suất khi $h_n \to 0$ và $n h_n \to \infty$.
-:::
-
 ::: exercise exr:desc-breakdown {level=3}
 Điểm sụp đổ của một số tóm tắt là phần nhỏ nhất của $n$ giá trị mà khi thay đổi có thể dịch chuyển số tóm tắt đi xa tùy ý. Hãy tìm nó, như một hàm của $n$, cho trung bình, trung vị, trung bình cắt tỉa ở mức $\alpha$, độ lệch chuẩn mẫu, khoảng tứ phân vị của S13 và MAD. Những cách đo độ phân tán nào có thể bị làm thành 0 bằng cách thay đổi khoảng một nửa số giá trị?
-:::
-
-::: exercise exr:desc-dkw-hundred {level=3}
-Cho $n = 100$.
-
-1. Tìm nửa độ rộng của dải DKW ở $\alpha = 0.05$.
-2. Bất đẳng thức Chebyshev và @prop:desc-ecdf-moments cho một nửa độ rộng $\varepsilon$ tại một điểm cố định $x$ với $\mathbb{P}(\lvert F_n(x) - F(x) \rvert > \varepsilon) \le 0.05$. Hãy tìm nó, và so sánh.
-3. Tìm nửa độ rộng của dải cho mười hiệu số giờ ngủ. Dải có ích gì không với $n = 10$?
 :::
 
 ::: exercise exr:desc-glivenko-free {level=4 source=glivenko1933}

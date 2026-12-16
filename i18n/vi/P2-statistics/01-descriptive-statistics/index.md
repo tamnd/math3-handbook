@@ -1,7 +1,7 @@
 ---
 title: Dữ liệu và thống kê mô tả
 source: content/P2-statistics/01-descriptive-statistics/index.md
-source_hash: "111eae5e"
+source_hash: "880ebd7f"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,8 +13,6 @@ Mười hiệu số của dữ liệu giấc ngủ dưới dạng các chấm tr
 :::
 
 Môn học S22 ở trường phổ thông trả lời câu hỏi thứ nhất bằng các số tóm tắt: trung bình, trung vị, độ lệch chuẩn và các tứ phân vị. Chương này giữ các số tóm tắt đó và thêm một mô hình. Ta coi dữ liệu là các giá trị của những biến ngẫu nhiên độc lập có chung một hàm phân phối $F$ chưa biết. Khi đó mỗi số tóm tắt là một biến ngẫu nhiên, và ta có thể hỏi nó hành xử thế nào khi mẫu lớn lên. Câu trả lời là tốt. Hàm phân phối thực nghiệm của dữ liệu hội tụ đều về $F$ với xác suất 1, và một dải có độ rộng biết trước chứa $F$ với một xác suất được chọn.
-
-Chương có tám mục. Mục thứ nhất phát biểu mô hình. Hai mục tiếp theo định nghĩa các số tóm tắt về tâm và độ phân tán, các thống kê thứ tự và các phân vị mẫu, và chứng minh mỗi số tóm tắt cực tiểu hóa đại lượng nào. Mục 4 và 5 nghiên cứu hàm phân phối thực nghiệm và chứng minh định lý Glivenko-Cantelli. Mục 6 và 7 biến dữ liệu thành các hình vẽ để ước lượng một mật độ hay kiểm tra một hình dạng: biểu đồ tần số ghép nhóm, ước lượng mật độ hạt nhân và biểu đồ phân vị-phân vị. Mục cuối cùng xét dữ liệu có hai biến. Một gói Go tính mọi số tóm tắt của chương.
 
 ## Mục tiêu
 

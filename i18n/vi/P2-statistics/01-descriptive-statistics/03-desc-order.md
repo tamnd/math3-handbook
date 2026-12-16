@@ -1,7 +1,7 @@
 ---
 title: Thống kê thứ tự và phân vị
 source: content/P2-statistics/01-descriptive-statistics/03-desc-order.md
-source_hash: "9b64cd3b"
+source_hash: "afe2d0c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,8 +48,6 @@ Một phân vị bậc $p$ của $F$ là một điểm mà phân phối có ph�
 Cho $0 < p \le 1$. **Phân vị mẫu** bậc $p$ là $X_{(k)}$ với $k = \lceil np \rceil$: giá trị nhỏ nhất của mẫu mà ít nhất phần $p$ của mẫu nằm tại hoặc dưới nó.
 :::
 
-Với $n = 100$, phân vị mẫu bậc $0.25$ là $X_{(25)}$, và phân vị mẫu bậc $0.5$ là $X_{(50)}$. Câu trả lời thứ hai không phải là trung vị của dữ liệu, vốn là $\frac12 (X_{(50)} + X_{(51)})$. Hai số khác nhau vì với $n$ chẵn, mọi điểm của $[X_{(50)}, X_{(51)}]$ đều chia đôi dữ liệu, và hai quy tắc chọn những điểm khác nhau. Mục 4 cho thấy định nghĩa này là hàm phân vị của hàm phân phối thực nghiệm.
-
 Các chương trình thống kê dùng những quy ước khác, nội suy giữa các thống kê thứ tự. Rob Hyndman và Yanan Fan đếm được chín quy ước đang được dùng [@hyndman1996]. Một quy ước phổ biến đặt $x_{(k)}$ ở bậc $\frac{k - 1}{n - 1}$ và nối các điểm này bằng các đoạn thẳng:
 
 ```go file=examples/P2/describe/describe.go region=linear
@@ -73,8 +71,6 @@ Quy tắc phổ thông của S13, trung vị của mỗi nửa, là một quy ư
 Hai hàm phân vị mẫu của dữ liệu 1, 2, 4, 7, 11. Hàm bậc thang là $p \mapsto x_{(\lceil 5p \rceil)}$, liên tục bên trái, với một bước nhảy tại mỗi bội của $\frac15$. Đường gấp khúc nối các điểm $(\frac{k-1}{4}, x_{(k)})$. Với $p = \frac12$, cả hai cho 4; với $p = 0.3$, hàm bậc thang cho 2 và đường gấp khúc cho 2.4.
 :::
 
-Các quy ước khác nhau nhiều nhất khoảng một khoảng cách giữa hai thống kê thứ tự kề nhau. Khi $n$ lớn và $F$ có mật độ dương gần phân vị, khoảng cách đó có cỡ $\frac1n$. Sai số của bất kỳ quy ước nào khi dùng làm ước lượng của $F^{-1}(p)$ có cỡ $\frac{1}{\sqrt n}$. Vậy việc lựa chọn có ý nghĩa với các mẫu nhỏ, và khi so sánh kết quả của hai chương trình.
-
 ::: pitfall pit:desc-quantile-convention (Hai chương trình, hai bộ tứ phân vị)
 Với dữ liệu giấc ngủ, quy tắc phổ thông cho $Q_1 = 1.0$ và $Q_3 = 1.8$. Quy tắc tuyến tính của gói cho 1.05 và 1.7, và $\lceil np \rceil$ cho 1.0 và 1.8. Trước khi so sánh các tứ phân vị từ hai nguồn, hãy kiểm tra rằng chúng dùng cùng một quy ước.
 :::
@@ -83,7 +79,7 @@ Với dữ liệu giấc ngủ, quy tắc phổ thông cho $Q_1 = 1.0$ và $Q_3 
 
 Bản tóm tắt năm số của S13 liệt kê $x_{(1)}$, $Q_1$, trung vị, $Q_3$ và $x_{(n)}$. John Tukey vẽ nó thành biểu đồ hộp [@tukey1977]. Hộp chạy từ $Q_1$ đến $Q_3$, và một vạch bên trong đánh dấu trung vị. Các rào nằm cách $1.5 (Q_3 - Q_1)$ dưới $Q_1$ và trên $Q_3$. Các râu vươn tới các giá trị cực biên nhất nằm trong các rào, và mỗi giá trị nằm ngoài các rào được vẽ thành một điểm.
 
-Với dữ liệu giấc ngủ, hộp chạy từ 1.0 đến 1.8, và các rào ở $1.0 - 1.2 = -0.2$ và $1.8 + 1.2 = 3.0$. Giá trị 4.6 nằm ngoài, nên biểu đồ hộp của @fig:desc-opening vẽ nó thành một điểm. Với dữ liệu chuẩn, các rào nằm ở $\pm 2.70$ độ lệch chuẩn tính từ trung bình, và một giá trị nằm ngoài chúng có xác suất $0.007$. Vậy một điểm nằm ngoài các rào nói “hãy xem lại giá trị này”. Nó không chứng minh rằng giá trị đó là một lỗi.
+Với dữ liệu giấc ngủ, hộp chạy từ 1.0 đến 1.8, và các rào ở $1.0 - 1.2 = -0.2$ và $1.8 + 1.2 = 3.0$. Giá trị 4.6 nằm ngoài, nên biểu đồ hộp của @fig:desc-opening vẽ nó thành một điểm.
 
 ::: check chk:desc-order
 1. Cho $X_1, X_2, X_3$ độc lập cùng phân phối và có phân phối đều trên $(0, 1)$. Tìm $\mathbb{P}(X_{(3)} \le \frac12)$ và $\mathbb{P}(X_{(2)} \le \frac12)$.

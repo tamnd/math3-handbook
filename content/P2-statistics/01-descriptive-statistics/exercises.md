@@ -75,24 +75,8 @@ Let $F$ be continuous.
 2. Let $F$ be continuous and strictly increasing at $q = F^{-1}(p)$, so that $F(q - \delta) < p < F(q + \delta)$ for every $\delta > 0$. Use the theorem to show that the sample quantile of order $p$ converges to $q$ almost surely.
 :::
 
-::: exercise exr:desc-kde-consistent {level=3}
-Let $f$ be a bounded continuous density, and let $K$ be the normal kernel.
-
-1. Use @prop:desc-kde-density and dominated convergence to show that $\mathbb{E}[\hat{f}_h(x)] \to f(x)$ as $h \to 0$.
-2. Show that $\operatorname{Var}(\hat{f}_h(x)) \le \frac{\sup f}{nh} \int K^2$.
-3. Deduce that $\hat{f}_{h_n}(x) \to f(x)$ in probability when $h_n \to 0$ and $n h_n \to \infty$.
-:::
-
 ::: exercise exr:desc-breakdown {level=3}
 The breakdown point of a summary is the smallest share of the $n$ values that, when changed, can move the summary as far as we like. Find it, as a function of $n$, for the mean, the median, the trimmed mean at the level $\alpha$, the sample standard deviation, the interquartile range of S13 and the MAD. Which measures of spread can be made 0 by changing about half of the values?
-:::
-
-::: exercise exr:desc-dkw-hundred {level=3}
-Let $n = 100$.
-
-1. Find the half width of the DKW band at $\alpha = 0.05$.
-2. Chebyshev's inequality and @prop:desc-ecdf-moments give a half width $\varepsilon$ for one fixed point $x$ with $\mathbb{P}(\lvert F_n(x) - F(x) \rvert > \varepsilon) \le 0.05$. Find it, and compare.
-3. Find the half width of the band for the ten sleep differences. Is the band of any use for $n = 10$?
 :::
 
 ::: exercise exr:desc-glivenko-free {level=4 source=glivenko1933}

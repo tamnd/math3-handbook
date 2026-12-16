@@ -1,7 +1,7 @@
 ---
 title: Biểu đồ tần số ghép nhóm và ước lượng mật độ hạt nhân
 source: content/P2-statistics/01-descriptive-statistics/06-desc-density.md
-source_hash: "5f8a23c7"
+source_hash: "0937c890"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,8 +73,6 @@ for _, xi := range xs {
 }
 return sum / (float64(len(xs)) * h)
 ```
-
-Khối lượng công việc là $mn$ lần tính hạt nhân. Với dữ liệu lớn, các bướu trước hết được ghép nhóm trên một lưới mịn rồi được cộng lại bằng biến đổi Fourier nhanh. Việc ghép nhóm làm thay đổi kết quả một lượng nhỏ, và lưới càng mịn thì lượng này càng nhỏ.
 
 ::: example ex:desc-kde-sleep (Một ước lượng hạt nhân của dữ liệu giấc ngủ)
 Với dữ liệu giấc ngủ, $s = 1.23$ và các tứ phân vị tuyến tính là 1.05 và 1.7, nên $\frac{Q_3 - Q_1}{1.34} = 0.485$. Giá trị nhỏ nhất là 0.485, và $h = 0.9 \cdot 0.485 \cdot 10^{-1/5} = 0.28$. @fig:desc-kde cho thấy mười bướu, mỗi bướu có chiều cao $\frac{1}{10 \cdot 0.28 \sqrt{2\pi}} = 0.14$, và tổng của chúng. Ước lượng có một đỉnh cao gần 1.3, nơi sáu giá trị dồn lại, và một bướu nhỏ tách riêng tại 4.6.

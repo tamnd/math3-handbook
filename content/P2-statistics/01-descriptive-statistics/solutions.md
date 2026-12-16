@@ -132,20 +132,8 @@ For a normal sample $\mu_4 = 3\sigma^4$, and the bracket is $\frac{3(n-1) - (n-3
 2. Fix $\delta > 0$ and let $\eta$ be the smaller of $p - F(q - \delta)$ and $F(q + \delta) - p$. Once $D_n < \eta$, $F_n(q - \delta) < p$ and $F_n(q + \delta) > p$. Then the sample quantile lies in $(q - \delta, q + \delta]$.
 :::
 
-::: hint exr:desc-kde-consistent
-1. Write $\mathbb{E}[\hat{f}_h(x)] = \int K(u) f(x - hu) \, du$. The integrand is at most $K(u) \sup f$ and tends to $K(u) f(x)$.
-2. $\hat{f}_h(x)$ is the mean of $n$ i.i.d. terms $\frac1h K(\frac{x - X_i}{h})$. The variance of one term is at most its second moment, $\frac{1}{h} \int K(u)^2 f(x - hu) \, du$.
-3. Use Chebyshev's inequality for $\hat{f}_{h_n}(x) - \mathbb{E}[\hat{f}_{h_n}(x)]$ and part 1 for the rest.
-:::
-
 ::: hint exr:desc-breakdown
 For the measures of the place: the mean $\frac1n$, the median $\frac{\lceil n/2 \rceil}{n}$, the trimmed mean $\frac{g + 1}{n}$. For the spread, count how many values must move to make $s$, $Q_3$ or the median of the distances as large as we like. The standard deviation breaks with one value. The interquartile range breaks at about $\frac14$, and the MAD at about $\frac12$. To make a spread 0, set more than half of the values equal to one number.
-:::
-
-::: hint exr:desc-dkw-hundred
-1. $\sqrt{\ln 40 / 200} \approx 0.136$.
-2. $\operatorname{Var}(F_n(x)) \le \frac{1}{4n}$, and Chebyshev's bound $\frac{1}{4n\varepsilon^2} = 0.05$ gives $\varepsilon \approx 0.224$. The DKW band is narrower and covers every $x$ at once.
-3. $\sqrt{\ln 40 / 20} \approx 0.43$. A band of the total width 0.86 says little about $F$.
 :::
 
 ::: hint exr:desc-glivenko-free

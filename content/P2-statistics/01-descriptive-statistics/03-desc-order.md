@@ -44,8 +44,6 @@ A quantile of $F$ of order $p$ is a point with the share $p$ of the law at or be
 Let $0 < p \le 1$. The **sample quantile** of order $p$ is $X_{(k)}$ with $k = \lceil np \rceil$: the smallest sample value with at least the share $p$ of the sample at or below it.
 :::
 
-For $n = 100$ the sample quantile of order $0.25$ is $X_{(25)}$, and the sample quantile of order $0.5$ is $X_{(50)}$. The second answer is not the median of the data, which is $\frac12 (X_{(50)} + X_{(51)})$. The two differ because with an even $n$ every point of $[X_{(50)}, X_{(51)}]$ splits the data in half, and the two rules pick different points. Section 4 shows that the definition is the quantile function of the empirical distribution function.
-
 Programs for statistics use other conventions, which interpolate between order statistics. Rob Hyndman and Yanan Fan counted nine in use [@hyndman1996]. A common one puts $x_{(k)}$ at the order $\frac{k - 1}{n - 1}$ and joins these points by straight lines:
 
 ```go file=examples/P2/describe/describe.go region=linear
@@ -69,8 +67,6 @@ The school rule of S13, the median of each half, is a third convention for the q
 Two sample quantile functions of the data 1, 2, 4, 7, 11. The step function is $p \mapsto x_{(\lceil 5p \rceil)}$, continuous from the left, with a jump at each multiple of $\frac15$. The broken line joins the points $(\frac{k-1}{4}, x_{(k)})$. For $p = \frac12$ both give 4; for $p = 0.3$ the step function gives 2 and the broken line gives 2.4.
 :::
 
-The conventions differ by at most about one gap between neighbouring order statistics. When $n$ is large and $F$ has a positive density near the quantile, that gap is of the order $\frac1n$. The error of any of them as an estimate of $F^{-1}(p)$ is of the order $\frac{1}{\sqrt n}$. So the choice matters for small samples, and for comparing the output of two programs.
-
 ::: pitfall pit:desc-quantile-convention (Two programs, two quartiles)
 For the sleep data, the school rule gives $Q_1 = 1.0$ and $Q_3 = 1.8$. The linear rule of the package gives 1.05 and 1.7, and $\lceil np \rceil$ gives 1.0 and 1.8. Before you compare quartiles from two sources, check that they use the same convention.
 :::
@@ -79,7 +75,7 @@ For the sleep data, the school rule gives $Q_1 = 1.0$ and $Q_3 = 1.8$. The linea
 
 The five-number summary of S13 lists $x_{(1)}$, $Q_1$, the median, $Q_3$ and $x_{(n)}$. John Tukey drew it as the box plot [@tukey1977]. The box runs from $Q_1$ to $Q_3$, and a line inside it marks the median. The fences lie $1.5 (Q_3 - Q_1)$ below $Q_1$ and above $Q_3$. The whiskers reach the most extreme values inside the fences, and each value outside them is drawn as a point.
 
-For the sleep data the box runs from 1.0 to 1.8, and the fences are at $1.0 - 1.2 = -0.2$ and $1.8 + 1.2 = 3.0$. The value 4.6 lies outside, so the box plot of @fig:desc-opening draws it as a point. For normal data the fences sit at $\pm 2.70$ standard deviations from the mean, and a value outside them has the probability $0.007$. So a point outside the fences says "look at this value again". It does not prove that the value is an error.
+For the sleep data the box runs from 1.0 to 1.8, and the fences are at $1.0 - 1.2 = -0.2$ and $1.8 + 1.2 = 3.0$. The value 4.6 lies outside, so the box plot of @fig:desc-opening draws it as a point.
 
 ::: check chk:desc-order
 1. Let $X_1, X_2, X_3$ be i.i.d. and uniform on $(0, 1)$. Find $\mathbb{P}(X_{(3)} \le \frac12)$ and $\mathbb{P}(X_{(2)} \le \frac12)$.

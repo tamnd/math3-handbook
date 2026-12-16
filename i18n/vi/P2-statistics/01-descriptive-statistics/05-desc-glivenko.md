@@ -1,7 +1,7 @@
 ---
 title: Định lý Glivenko-Cantelli
 source: content/P2-statistics/01-descriptive-statistics/05-desc-glivenko.md
-source_hash: "0710c9a3"
+source_hash: "2f874052"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,8 +42,6 @@ Bước 3: giới hạn. Số $\varepsilon_n$ là số lớn nhất trong không
 
 Chứng minh không dùng tính chất nào của $F$ ngoài những tính chất mà mọi hàm phân phối đều có. Khi $F$ liên tục, các điểm lưới thỏa mãn đúng $F(t_j) = \frac{j}{k}$, và không cần các giới hạn bên trái; một bài tập yêu cầu chứng minh ngắn hơn này. Các bước nhảy của một phân phối rời rạc là lý do của Bước 1.
 
-Định lý này là lý do một mẫu lớn cho thấy hình dạng của phân phối. Mỗi số tóm tắt phụ thuộc liên tục vào $F$ theo khoảng cách $\sup_x \lvert G(x) - F(x) \rvert$ khi đó cũng hội tụ. Ví dụ, nếu $F$ liên tục và tăng ngặt tại $F^{-1}(p)$, thì phân vị mẫu bậc $p$ hội tụ hầu chắc chắn về $F^{-1}(p)$.
-
 ## Nhanh đến mức nào: bất đẳng thức DKW
 
 Chứng minh không cho tốc độ. @prop:desc-ecdf-moments nói rằng tại một điểm, sai số có cỡ $\frac{1}{\sqrt n}$. Một cận cho cận trên đúng ra đời năm 1956 từ Aryeh Dvoretzky, Jack Kiefer và Jacob Wolfowitz, với một hằng số chưa biết [@dvoretzky1956]. Pascal Massart tìm ra hằng số tốt nhất năm 1990 [@massart1990].
@@ -52,8 +50,6 @@ Chứng minh không cho tốc độ. @prop:desc-ecdf-moments nói rằng tại m
 Cho $X_1, \ldots, X_n$ là một mẫu độc lập cùng phân phối từ một hàm phân phối $F$ bất kỳ. Với mọi $\varepsilon > 0$,
 $$ \mathbb{P}\Bigl( \sup_{x \in \mathbb{R}} \lvert F_n(x) - F(x) \rvert > \varepsilon \Bigr) \le 2 e^{-2 n \varepsilon^2} . $$
 :::
-
-Ta không chứng minh định lý này. Chứng minh của nó dài, và hằng số 2 của Massart cần một nghiên cứu tinh tế về bước ngẫu nhiên đứng sau $F_n$. Hãy so sánh nó với bất đẳng thức Hoeffding của P1, @thm:hoeffding. Với một điểm cố định $x$, Hoeffding cho cùng cận $2e^{-2n\varepsilon^2}$ cho $\lvert F_n(x) - F(x) \rvert$. Định lý nói rằng cận trên đúng trên mọi $x$ không tốn thêm gì.
 
 Cận này cho một dải quanh $F_n$ chứa toàn bộ $F$ với một xác suất được chọn. Cho $0 < \alpha < 1$ và giải $2e^{-2n\varepsilon^2} = \alpha$:
 $$ \varepsilon_{n, \alpha} = \sqrt{ \frac{\ln(2 / \alpha)}{2n} } . $$
@@ -77,8 +73,6 @@ for range trials {
     }
 }
 ```
-
-Độ rộng $\varepsilon_{n,\alpha}$ giảm như $\frac{1}{\sqrt n}$. Để thu hẹp dải còn một nửa, ta cần số giá trị gấp bốn lần. Với một dải có nửa độ rộng 0.01 ở $\alpha = 0.05$, ta cần $n \ge \frac{\ln 40}{2 \cdot 0.0001} \approx 18445$ giá trị. Andrey Kolmogorov tìm ra phân phối giới hạn của $\sqrt{n} D_n$ với $F$ liên tục, trong cùng tạp chí và cùng năm với các bài báo của Glivenko và Cantelli [@kolmogorov1933b]. P1 Chương 13 dùng nó để kiểm định các bộ lấy mẫu.
 
 ::: check chk:desc-glivenko
 1. Tìm nửa độ rộng của dải DKW ở $\alpha = 0.1$ với $n = 50$ và với $n = 5000$.

@@ -10,8 +10,6 @@ The ten differences of the sleep data as dots on a line, with the mean 1.58 and 
 
 The school course S22 answered the first question with summaries: the mean, the median, the standard deviation and the quartiles. This chapter keeps these summaries and adds a model. We take the data to be the values of independent random variables with one unknown distribution function $F$. Then each summary is a random variable, and we can ask how it behaves when the sample grows. The answer is good. The empirical distribution function of the data converges to $F$ uniformly, with the probability 1, and a band of known width holds $F$ with a chosen probability.
 
-The chapter has eight sections. The first section states the model. The next two define the summaries of centre and spread, the order statistics and the sample quantiles, and prove what each summary minimizes. Sections 4 and 5 study the empirical distribution function and prove the Glivenko-Cantelli theorem. Sections 6 and 7 turn the data into pictures that estimate a density or test a shape: the histogram, the kernel density estimate and the quantile-quantile plot. The last section treats data with two variables. A Go package computes every summary of the chapter.
-
 ## Goals
 
 After this chapter you can:

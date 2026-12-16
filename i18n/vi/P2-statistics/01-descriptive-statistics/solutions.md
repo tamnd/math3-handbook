@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P2-statistics/01-descriptive-statistics/solutions.md
-source_hash: "b621ba38"
+source_hash: "2fa9f575"
 translator: agent
 reviewed_by: ""
 ---
@@ -136,20 +136,8 @@ Với một mẫu chuẩn, $\mu_4 = 3\sigma^4$, và biểu thức trong ngoặc 
 2. Cố định $\delta > 0$ và đặt $\eta$ là số nhỏ hơn trong hai số $p - F(q - \delta)$ và $F(q + \delta) - p$. Một khi $D_n < \eta$, ta có $F_n(q - \delta) < p$ và $F_n(q + \delta) > p$. Khi đó phân vị mẫu nằm trong $(q - \delta, q + \delta]$.
 :::
 
-::: hint exr:desc-kde-consistent
-1. Viết $\mathbb{E}[\hat{f}_h(x)] = \int K(u) f(x - hu) \, du$. Hàm dưới dấu tích phân không vượt quá $K(u) \sup f$ và tiến tới $K(u) f(x)$.
-2. $\hat{f}_h(x)$ là trung bình của $n$ số hạng độc lập cùng phân phối $\frac1h K(\frac{x - X_i}{h})$. Phương sai của một số hạng không vượt quá mômen bậc hai của nó, $\frac{1}{h} \int K(u)^2 f(x - hu) \, du$.
-3. Dùng bất đẳng thức Chebyshev cho $\hat{f}_{h_n}(x) - \mathbb{E}[\hat{f}_{h_n}(x)]$ và phần 1 cho phần còn lại.
-:::
-
 ::: hint exr:desc-breakdown
 Với các cách đo vị trí: trung bình $\frac1n$, trung vị $\frac{\lceil n/2 \rceil}{n}$, trung bình cắt tỉa $\frac{g + 1}{n}$. Với độ phân tán, hãy đếm cần dịch chuyển bao nhiêu giá trị để làm $s$, $Q_3$ hoặc trung vị của các khoảng cách lớn tùy ý. Độ lệch chuẩn sụp đổ chỉ với một giá trị. Khoảng tứ phân vị sụp đổ ở khoảng $\frac14$, và MAD ở khoảng $\frac12$. Để làm một độ phân tán bằng 0, hãy đặt hơn một nửa số giá trị bằng cùng một số.
-:::
-
-::: hint exr:desc-dkw-hundred
-1. $\sqrt{\ln 40 / 200} \approx 0.136$.
-2. $\operatorname{Var}(F_n(x)) \le \frac{1}{4n}$, và chặn Chebyshev $\frac{1}{4n\varepsilon^2} = 0.05$ cho $\varepsilon \approx 0.224$. Dải DKW hẹp hơn và phủ mọi $x$ cùng một lúc.
-3. $\sqrt{\ln 40 / 20} \approx 0.43$. Một dải có tổng độ rộng 0.86 nói được rất ít về $F$.
 :::
 
 ::: hint exr:desc-glivenko-free

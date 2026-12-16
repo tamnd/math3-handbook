@@ -1,7 +1,7 @@
 ---
 title: Dữ liệu là một mẫu
 source: content/P2-statistics/01-descriptive-statistics/01-desc-samples.md
-source_hash: "5cdafabe"
+source_hash: "e2ed20ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,8 +27,6 @@ Mô hình không nói gì về thứ tự của dữ liệu. Nếu ta hoán vị
 S22 mô tả một nghiên cứu với một tổng thể gồm $N$ người và một mẫu ngẫu nhiên đơn giản gồm $n$ người trong số đó. Mô hình trên chứa bức tranh này. Cho $v_1, \ldots, v_N$ là các giá trị của một biến trong tổng thể, và cho
 $$ F(x) = \frac{1}{N} \cdot \#\{ j : v_j \le x \} $$
 là tỉ lệ của tổng thể có giá trị không quá $x$. Nếu ta rút $n$ người lần lượt từng người một có hoàn lại, mỗi lần rút đều trên tổng thể, thì các giá trị $X_1, \ldots, X_n$ độc lập, và mỗi giá trị có hàm phân phối $F$.
-
-Một mẫu ngẫu nhiên đơn giản rút không hoàn lại, nên các giá trị của nó không độc lập. Lần rút thứ hai không thể lặp lại người thứ nhất. Khi $N$ lớn so với $n$, sự khác biệt là nhỏ: xác suất để $n$ lần rút có hoàn lại lặp lại một người không quá $\frac{n(n - 1)}{2N}$. Với một mẫu cỡ 1000 từ một tổng thể cỡ $10^8$, xác suất này nhỏ hơn $0.005$.
 
 Các tham số của tổng thể trở thành các số tính từ $F$. Trung bình của tổng thể là $\int x \, dF(x) = \frac1N \sum_j v_j$, và trung vị của tổng thể là $F^{-1}(\frac12)$, với [[quantile-function|hàm phân vị]] của P1. Trong mô hình, một số tóm tắt của dữ liệu ước lượng cùng số tóm tắt đó của $F$. Câu hỏi của cuốn sách này là ước lượng đó tốt đến đâu.
 

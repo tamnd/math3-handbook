@@ -1,7 +1,7 @@
 ---
 title: Tâm và độ phân tán
 source: content/P2-statistics/01-descriptive-statistics/02-desc-summaries.md
-source_hash: "3184e2e2"
+source_hash: "22341d71"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,8 +35,6 @@ Mỗi số hạng $\lvert x_i - c \rvert$ là một hàm liên tục của $c$ v
 ::: figure fig:desc-mean-median {fig=p2-desc-mean-median width=1}
 Dữ liệu giấc ngủ. (a) Tổng bình phương các độ lệch $\sum_i (x_i - c)^2$, một parabol có giá trị nhỏ nhất tại trung bình $1.58$. (b) Tổng các độ lệch tuyệt đối $\sum_i \lvert x_i - c \rvert$, một đường gấp khúc có một góc tại mỗi giá trị dữ liệu và có giá trị nhỏ nhất tại trung vị $1.3$.
 :::
-
-Hai mệnh đề giải thích cách hành xử của hai số tóm tắt. Một giá trị nằm xa thêm một bình phương lớn vào tổng thứ nhất. Để làm bình phương đó nhỏ đi, điểm cực tiểu dịch về phía giá trị đó. Trong tổng thứ hai, một giá trị nằm xa chỉ thêm một hệ số góc $\pm 1$, giống như một giá trị nằm gần. Vậy trung vị không quan tâm một giá trị nằm xa đến đâu, mà chỉ quan tâm nó nằm ở phía nào.
 
 ## Trung bình cắt tỉa
 
@@ -89,8 +87,6 @@ $$ \sum_{i=1}^n (X_i - \mu)^2 = \sum_{i=1}^n (X_i - \overline{X}_n)^2 + n (\over
 Lấy kỳ vọng. Vế trái có kỳ vọng $n \sigma^2$. Theo @thm:variance-of-sum, trung bình $\overline{X}_n$ có phương sai $\frac{\sigma^2}{n}$, nên số hạng cuối có kỳ vọng $\sigma^2$. Vậy tổng ở giữa có kỳ vọng $(n - 1) \sigma^2$, và chia cho $n - 1$ ta được $\mathbb{E}[S_n^2] = \sigma^2$.
 :::
 
-Các độ lệch $X_i - \overline{X}_n$ được đo từ trung bình mẫu, mà theo @prop:desc-mean-minimizes nằm gần dữ liệu hơn $\mu$. Vậy trung bình chúng hơi quá nhỏ, và số chia $n - 1$ hiệu chỉnh điều đó. Theo ngôn ngữ của Chương 3, $S_n^2$ là một ước lượng không chệch của $\sigma^2$ còn $\hat{\sigma}_n^2$ thì không. Với $n = 10$, sự khác biệt là 5 phần trăm trong độ lệch chuẩn. Bảng năm 1908 của Student cho độ lệch chuẩn của các hiệu số giờ ngủ là 1.17, với số chia $n$; với $n - 1$, nó là 1.23.
-
 ## Tính phương sai
 
 Đồng nhất thức $\sum (x_i - \bar{x})^2 = \sum x_i^2 - n\bar{x}^2$ gợi ý một chương trình đọc dữ liệu một lần và cộng các giá trị và bình phương của chúng. Đó là công thức của nhiều máy tính bỏ túi cũ:
@@ -125,10 +121,6 @@ w.mean += d / float64(w.n) // the new mean
 w.m2 += d * (x - w.mean)   // old distance times new distance
 ```
 
-Phép cập nhật trung bình là trung bình của $k - 1$ giá trị và một giá trị nữa, với các trọng số $\frac{k-1}{k}$ và $\frac1k$. Với phép cập nhật $M_k$, áp dụng @prop:desc-mean-minimizes cho $k - 1$ giá trị đầu tiên với $c = m_k$, và cộng thêm số hạng của $x_k$:
-$$ M_k = M_{k-1} + (k - 1)(m_{k-1} - m_k)^2 + (x_k - m_k)^2 . $$
-Ở đây $m_{k-1} - m_k = -\frac{d}{k}$ và $x_k - m_k = \frac{k-1}{k} d$. Hai số hạng được cộng thêm là $\frac{(k-1) d^2}{k^2} + \frac{(k-1)^2 d^2}{k^2} = \frac{k - 1}{k} d^2 = d \, (x_k - m_k)$, như ở bước 4.
-
 Phương pháp này không bao giờ tạo ra một bình phương lớn. Nó làm việc với các khoảng cách $d$ đến trung bình hiện tại, có cỡ bằng độ phân tán. Trên bốn giá trị gần $10^9$, nó trả về 30. Các phép thử của gói cũng rút $10^5$ giá trị $10^9 + Z$ với $Z$ có phân phối chuẩn tắc. Ở đó phương pháp Welford khớp với phương sai thật đến 6 chữ số, còn công thức một lượt sai một thừa số lớn hơn $10^4$.
 
 ## Độ lệch tuyệt đối trung vị
@@ -149,7 +141,7 @@ Bình phương các độ lệch so với 1.58 có tổng 13.616, nên $s^2 = \f
 Các cách đo độ phân tán bền vững, 0.59 và $\frac{0.8}{1.349} = 0.59$, khớp với nhau và bằng một nửa $s = 1.23$. Giá trị 4.6 chiếm 9.1 trong 13.616 của tổng bình phương.
 :::
 
-Thừa số $1.349$ là $2 \, \Phi^{-1}(\frac34)$, khoảng tứ phân vị của phân phối chuẩn tắc. Khi MAD đã nhân hệ số và khoảng tứ phân vị đã nhân hệ số nhỏ hơn nhiều so với $s$, một vài giá trị nằm xa chiếm phần lớn tổng bình phương. Đây là lý do để xem xét các giá trị đó trước khi dùng $s$.
+Thừa số $1.349$ là $2 \, \Phi^{-1}(\frac34)$, khoảng tứ phân vị của phân phối chuẩn tắc.
 
 ::: pitfall pit:desc-two-mads (Hai số tóm tắt cùng được gọi là MAD)
 S13 định nghĩa độ lệch tuyệt đối trung bình, trung bình của các khoảng cách đến trung bình. Mục này định nghĩa độ lệch tuyệt đối trung vị, trung vị của các khoảng cách đến trung vị. Cả hai đều được gọi là MAD trong một số sách và chương trình. Với dữ liệu giấc ngủ, số thứ nhất là 0.81 và số thứ hai là 0.4. Hãy nói rõ bạn dùng số nào.

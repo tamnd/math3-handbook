@@ -14,7 +14,7 @@ where $s_x$ and $s_y$ are the sample standard deviations of the two coordinates.
 
 The facts about the sample variance carry over too. The proof of @prop:desc-variance-identity, with products in place of squares, gives
 $$ \sum_{i=1}^n (x_i - \bar{x})(y_i - \bar{y}) = \sum_{i=1}^n x_i y_i - n \bar{x} \bar{y} , \qquad \mathbb{E}[S_{XY}] = \operatorname{Cov}(X, Y) , $$
-where $S_{XY}$ is the random version of $s_{xy}$. If $X$ and $Y$ have finite variances, the strong law applied to $X_i$, $Y_i$, $X_i^2$, $Y_i^2$ and $X_i Y_i$ shows that $r$ converges almost surely to the correlation $\rho$ of the joint law. Welford's method extends to the covariance, with the update $C_k = C_{k-1} + (x - m^x_{k-1})(y - m^y_k)$.
+where $S_{XY}$ is the random version of $s_{xy}$. If $X$ and $Y$ have finite variances, the strong law applied to $X_i$, $Y_i$, $X_i^2$, $Y_i^2$ and $X_i Y_i$ shows that $r$ converges almost surely to the correlation $\rho$ of the joint law.
 
 ::: example ex:desc-sleep-pairs (The two columns of the sleep data)
 Student's table gives, for each patient, the extra sleep with the first drug,
@@ -34,13 +34,11 @@ has $s_{jj}$, the sample variance of column $j$, on its diagonal and the sample 
 
 ## Correlation is not the whole story
 
-A correlation is one number, and clouds of different shapes can give the same number. Frank Anscombe made four sets of 11 pairs with the same means, the same variances and the same correlation 0.816 [@anscombe1973]. One set is a linear cloud. One is a smooth curve with no noise. One is a perfect line except for one point. In one, ten points share the same $x$ and a single point far away makes the correlation. The summaries do not tell these apart, and the scatter plots do.
+A correlation is one number, and clouds of different shapes can give the same number. Frank Anscombe made four sets of 11 pairs with the same means, the same variances and the same correlation 0.816 [@anscombe1973]. The summaries do not tell these apart, and the scatter plots do.
 
 ::: pitfall pit:desc-zero-correlation (Zero correlation, strong dependence)
 Let $x$ take the values $-2, -1, 0, 1, 2$ and let $y = x^2$. Then $\bar{x} = 0$ and $\sum x_i y_i = \sum x_i^3 = 0$, so $r = 0$. But $y$ is a function of $x$. The correlation measures how close the points are to a line, and a parabola is not a line. Look at the scatter plot before you trust $r$.
 :::
-
-Groups inside the data can reverse a correlation. S22 met this as Simpson's paradox for rates. The same happens for $r$: in each of two groups $y$ can fall as $x$ rises, while the pooled data, with one group higher in both coordinates, show $y$ rising with $x$. A summary of pooled data describes the pooled data. It does not say what happens inside each group.
 
 ::: check chk:desc-bivariate
 1. Find $s_{xy}$ and $r$ for the pairs $(1, 2)$, $(2, 1)$, $(3, 4)$, $(4, 3)$.
