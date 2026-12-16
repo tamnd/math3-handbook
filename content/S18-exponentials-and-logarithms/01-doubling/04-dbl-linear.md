@@ -67,7 +67,7 @@ $$ b^n \ge 1 + nr + n \cdot \frac{(n - 1) r^2}{2} \ge 1 + nr + n(c + d). $$
 Now $n(c + d) = nc + nd \ge c + dn$, because $n \ge 1$ and $c \ge 0$. And $1 + nr > 0$. So $b^n > c + dn$.
 :::
 
-The bound in the proof is generous. For plan A and plan B we need $2^n > 200n$, and the proof gives this from $n = 401$ on, while the table shows that it holds from $n = 11$. A proof that a bound exists is still useful: it tells us that the race always ends in the same way, whatever the numbers.
+The bound in the proof is generous. For plan A and plan B we need $2^n > 200n$, and the proof gives this from $n = 401$ on, while the table shows that it holds from $n = 12$. A proof that a bound exists is still useful: it tells us that the race always ends in the same way, whatever the numbers.
 
 ::: check chk:dbl-linear
 1. A row starts at 1000 and adds 50 at each step. A second row starts at 1 and multiplies by 3 at each step. At which step does the second row pass the first?
