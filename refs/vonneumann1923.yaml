@@ -1,0 +1,11 @@
+key: vonneumann1923
+type: article
+authors: [John von Neumann]
+title: Zur Einführung der transfiniten Zahlen
+journal: Acta Scientiarum Mathematicarum (Szeged)
+volume: 1
+year: 1923
+pages: 199-208
+url: https://acta.bibl.u-szeged.hu/13294/
+open: true
+note: In German. The definition of the ordinals as sets in which each element is the set of the elements before it, so that each ordinal is the set of the smaller ordinals. An English translation is in van Heijenoort's source book.

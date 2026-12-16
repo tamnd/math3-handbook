@@ -1,0 +1,11 @@
+key: cantor1897
+type: article
+authors: [Georg Cantor]
+title: Beiträge zur Begründung der transfiniten Mengenlehre (Zweiter Artikel)
+journal: Mathematische Annalen
+volume: 49
+year: 1897
+pages: 207-246
+doi: 10.1007/BF01444205
+open: false
+note: In German. The second part of Cantor's last account of his set theory. It treats well-ordered sets and their ordinal numbers. Theorem N on page 215 says that two well-ordered sets are similar, or one of them is similar to a segment of the other. It also gives the arithmetic of ordinal numbers and the normal form of the ordinals of the second number class.

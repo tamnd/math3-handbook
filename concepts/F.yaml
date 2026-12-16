@@ -2506,3 +2506,73 @@
     en: [interpretations, interpretable]
   home: F2/09-definability-theories/06-dfn-interpretations
   prerequisites: [definable-set, equivalence-relation, quotient-set, structure-isomorphism]
+- id: well-order
+  term:
+    en: well-order
+    vi: thứ tự tốt
+  forms:
+    en: [well-orders, well-ordered set, well-ordered sets]
+  home: F3/03-well-orders-ordinals/01-wo-well-orders
+  prerequisites: [total-order, least-element]
+  mathlib: IsWellOrder
+- id: order-isomorphism
+  term:
+    en: order isomorphism
+    vi: đẳng cấu thứ tự
+  forms:
+    en: [order isomorphisms]
+  home: F3/03-well-orders-ordinals/02-wo-segments
+  prerequisites: [total-order, bijective]
+  mathlib: OrderIso
+- id: initial-segment
+  term:
+    en: initial segment
+    vi: đoạn đầu
+  forms:
+    en: [initial segments]
+  home: F3/03-well-orders-ordinals/02-wo-segments
+  prerequisites: [total-order, subset]
+  mathlib: InitialSeg
+- id: ordinal
+  term:
+    en: ordinal
+    vi: số thứ tự (von Neumann)
+  forms:
+    en: [ordinals]
+  home: F3/03-well-orders-ordinals/04-wo-ordinals
+  prerequisites: [well-order, transitive, set]
+  mathlib: ZFSet.IsOrdinal
+- id: order-type
+  term:
+    en: order type
+    vi: kiểu thứ tự
+  forms:
+    en: [order types]
+  home: F3/03-well-orders-ordinals/05-wo-order-types
+  prerequisites: [ordinal, order-isomorphism]
+  mathlib: Ordinal.type
+- id: successor-ordinal
+  term:
+    en: successor ordinal
+    vi: số thứ tự kế tiếp
+  forms:
+    en: [successor ordinals]
+  home: F3/03-well-orders-ordinals/06-wo-burali-forti
+  prerequisites: [ordinal, union]
+  mathlib: Order.succ
+- id: limit-ordinal
+  term:
+    en: limit ordinal
+    vi: số thứ tự giới hạn
+  forms:
+    en: [limit ordinals]
+  home: F3/03-well-orders-ordinals/06-wo-burali-forti
+  prerequisites: [ordinal, successor-ordinal]
+  mathlib: Order.IsSuccLimit
+- id: burali-forti-paradox
+  term:
+    en: Burali-Forti paradox
+    vi: nghịch lý Burali-Forti
+  home: F3/03-well-orders-ordinals/06-wo-burali-forti
+  prerequisites: [ordinal]
+  mathlib: not_small_ordinal

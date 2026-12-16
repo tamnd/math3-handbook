@@ -1,0 +1,5 @@
+title: Well-orders and ordinals
+budget: 30
+concepts: [well-order, initial-segment, order-isomorphism, ordinal, order-type, successor-ordinal, limit-ordinal, burali-forti-paradox]
+figures: [f3-wo-opening, f3-wo-not-well, f3-wo-segments, f3-wo-comparison, f3-wo-von-neumann, f3-wo-successor-limit, f3-wo-burali-forti, f3-wo-omega-squared-q, f3-wo-lex-plane]
+sources: [cantor1883, cantor1897, buraliforti1897, moore1981, vonneumann1923, vanheijenoort1967, enderton1977, kunen2011, jech2003, hrbacek1999]
