@@ -1,0 +1,9 @@
+key: poncelet1822
+type: book
+authors: [Jean-Victor Poncelet]
+title: Traité des propriétés projectives des figures
+publisher: Bachelier
+address: Paris
+year: 1822
+open: true
+note: In French. The book that made projective geometry a subject. It studies the properties of figures that central projection keeps, uses points at infinity and imaginary points, and develops poles and polars with respect to a conic.

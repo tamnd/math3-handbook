@@ -3465,6 +3465,14 @@ symbols:
     meaning: the real projective plane, the projective space of R^3
     concept: projective-plane
     volume: G2
+  - latex: '\mathrm{PGL}_n(.)'
+    meaning: the projective linear group, GL_n(F) modulo the nonzero multiples of the identity
+    concept: projective-linear-group
+    volume: G2
+  - latex: '(. , . ; . , .)'
+    meaning: the cross ratio (A, B; C, D) of four points on a line, ((c - a)(d - b))/((c - b)(d - a)) in an affine coordinate
+    concept: projective-cross-ratio
+    volume: G2
   # P2 Statistics, Chapter 8
   - latex: 'W^{+}'
     meaning: the signed-rank statistic, the sum of the ranks of the sizes |X_i| over the positive X_i

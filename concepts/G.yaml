@@ -1412,3 +1412,113 @@
     vi: [các mặt ống]
   home: G3/03-regular-surfaces/06-rsf-gallery
   prerequisites: [regular-surface, frenet-frame]
+# G2 Classical Geometry, Chapter 9: Projective maps, the cross ratio and the fundamental theorem.
+- id: projective-transformation
+  term:
+    en: projective transformation
+    vi: phép biến đổi xạ ảnh
+  forms:
+    en: [projective transformations]
+    vi: []
+  home: G2/09-projective-maps/01-pmap-transformations
+  prerequisites: [projective-space, general-linear-group]
+  mathlib: Projectivization.map
+- id: projective-linear-group
+  term:
+    en: projective linear group
+    vi: nhóm tuyến tính xạ ảnh
+  forms:
+    en: [projective linear groups]
+    vi: []
+  home: G2/09-projective-maps/01-pmap-transformations
+  prerequisites: [projective-transformation, quotient-group]
+- id: collineation
+  term:
+    en: collineation
+    vi: phép cộng tuyến
+  forms:
+    en: [collineations]
+    vi: []
+  home: G2/09-projective-maps/01-pmap-transformations
+  prerequisites: [projective-plane]
+- id: projective-frame
+  term:
+    en: projective frame
+    vi: mục tiêu xạ ảnh
+  forms:
+    en: [projective frames, frame, frames]
+    vi: []
+  home: G2/09-projective-maps/02-pmap-frames
+  prerequisites: [projective-space, linear-independence]
+- id: projective-cross-ratio
+  term:
+    en: cross ratio
+    vi: tỉ số kép xạ ảnh
+  forms:
+    en: [cross ratios]
+    vi: []
+  home: G2/09-projective-maps/03-pmap-cross-ratio
+  prerequisites: [projective-space, determinant]
+- id: harmonic-quadruple
+  term:
+    en: harmonic quadruple
+    vi: hàng điểm điều hòa
+  forms:
+    en: [harmonic quadruples]
+    vi: []
+  home: G2/09-projective-maps/03-pmap-cross-ratio
+  prerequisites: [projective-cross-ratio]
+- id: complete-quadrangle
+  term:
+    en: complete quadrangle
+    vi: tứ đỉnh toàn phần
+  forms:
+    en: [complete quadrangles]
+    vi: []
+  home: G2/09-projective-maps/03-pmap-cross-ratio
+  prerequisites: [projective-plane]
+- id: perspectivity
+  term:
+    en: perspectivity
+    vi: phép phối cảnh
+  forms:
+    en: [perspectivities]
+    vi: []
+  home: G2/09-projective-maps/04-pmap-perspectivities
+  prerequisites: [projective-plane]
+- id: projectivity
+  term:
+    en: projectivity
+    vi: phép xạ ảnh
+  forms:
+    en: [projectivities]
+    vi: []
+  home: G2/09-projective-maps/04-pmap-perspectivities
+  prerequisites: [perspectivity]
+- id: projective-conic
+  term:
+    en: projective conic
+    vi: cônic xạ ảnh
+  forms:
+    en: [projective conics]
+    vi: []
+  home: G2/09-projective-maps/05-pmap-conics
+  prerequisites: [projective-space, quadratic-form]
+- id: pole-and-polar
+  term:
+    en: polar
+    vi: đường đối cực
+  forms:
+    en: [polars]
+    vi: []
+  home: G2/09-projective-maps/06-pmap-pascal
+  prerequisites: [projective-conic, bilinear-form]
+- id: pascal-theorem
+  term:
+    en: Pascal's theorem
+    vi: định lý Pascal
+  forms:
+    en: [theorem of Pascal]
+    vi: []
+  home: G2/09-projective-maps/06-pmap-pascal
+  prerequisites: [projective-conic]

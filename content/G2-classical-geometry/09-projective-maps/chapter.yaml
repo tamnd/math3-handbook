@@ -1,0 +1,5 @@
+title: Projective maps, the cross ratio and the fundamental theorem
+budget: 26
+concepts: [projective-transformation, projective-linear-group, collineation, projective-frame, projective-cross-ratio, harmonic-quadruple, complete-quadrangle, perspectivity, projectivity, projective-conic, pole-and-polar, pascal-theorem]
+figures: [g2-pmap-opening, g2-pmap-harmonic, g2-pmap-cross-ratio, g2-pmap-perspectivity, g2-pmap-steiner, g2-pmap-polar, g2-pmap-pascal, g2-pmap-brianchon]
+sources: [pascal1640, poncelet1822, brianchon1806, mobius1827, steiner1832, staudt1847, artin1957, field1987, richtergebert2011, stillwell2005, coxeter1967, mathlib2026]

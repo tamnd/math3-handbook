@@ -1,0 +1,9 @@
+key: artin1957
+type: book
+authors: [Emil Artin]
+title: Geometric Algebra
+publisher: Interscience
+address: New York
+year: 1957
+open: false
+note: Chapter II coordinatizes the affine and projective planes and proves the fundamental theorem of projective geometry, in which a collineation is induced by a semilinear map.

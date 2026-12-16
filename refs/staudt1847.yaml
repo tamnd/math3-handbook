@@ -1,0 +1,9 @@
+key: staudt1847
+type: book
+authors: [Karl Georg Christian von Staudt]
+title: Geometrie der Lage
+publisher: Bauer und Raspe
+address: Nürnberg
+year: 1847
+open: true
+note: In German. Builds projective geometry without lengths or angles. A projectivity is a map that keeps harmonic quadruples, and the book shows that such a map of a real line is fixed by three points.

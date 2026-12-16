@@ -1,0 +1,9 @@
+key: steiner1832
+type: book
+authors: [Jakob Steiner]
+title: Systematische Entwickelung der Abhängigkeit geometrischer Gestalten von einander
+publisher: Fincke
+address: Berlin
+year: 1832
+open: true
+note: In German. Builds the conics from two projectively related pencils of lines, and the ruled quadrics from projectively related ranges of points.
