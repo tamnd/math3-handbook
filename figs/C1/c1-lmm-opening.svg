@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.47pt" height="159.81pt" viewBox="0 0 298.47 159.81">
-<!-- figure c1-lmm-opening from figs/C1/c1-lmm-opening.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-lmm-opening", "source": "figs/C1/c1-lmm-opening.py", "function": "plot", "labels": [], "sha256": "a8ac2983a9847c7f9576da768a9067be51f4cc0503c23bf1a10717b6705b7190", "alt": "A plot of the error against t from 0 to 1, with the error on a scale of powers of ten from 10^-8 to 10^20. Three accent curves for the order 3 method with h = 0.1, 0.05 and 0.025 rise like straight lines, each steeper than the last: at t = 1 the errors are 2.8, 1.6 x 10^6 and 9 x 10^18. The black curve of AB2 with h = 0.025 stays flat between 10^-5 and 10^-3."}</metadata>
+<!-- figure c1-lmm-opening from figs/C1/c1-lmm-opening.py, function plot; fig:lmm-opening -->
+<metadata id="m3-figure">{"name": "c1-lmm-opening", "source": "figs/C1/c1-lmm-opening.py", "function": "plot", "labels": ["fig:lmm-opening"], "sha256": "a8ac2983a9847c7f9576da768a9067be51f4cc0503c23bf1a10717b6705b7190", "alt": "A plot of the error against t from 0 to 1, with the error on a scale of powers of ten from 10^-8 to 10^20. Three accent curves for the order 3 method with h = 0.1, 0.05 and 0.025 rise like straight lines, each steeper than the last: at t = 1 the errors are 2.8, 1.6 x 10^6 and 9 x 10^18. The black curve of AB2 with h = 0.025 stays flat between 10^-5 and 10^-3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.55pt" height="159.26pt" viewBox="0 0 296.55 159.26">
-<!-- figure c1-lmm-adams-interpolant from figs/C1/c1-lmm-adams-interpolant.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-lmm-adams-interpolant", "source": "figs/C1/c1-lmm-adams-interpolant.py", "function": "plot", "labels": [], "sha256": "822b0303174a74cee16ee98040d08f12f0eeb01ef2993ba877f48e54c093ce61", "alt": "A plot over t from 0 to 3.2. A grey curve g rises from 1 to about 1.6 and falls below 0.6 near t = 3. Three dots mark g at t_n = 0, t_{n+1} = 1 and t_{n+2} = 2. An accent parabola p passes through the three dots and goes on past t = 2. The region under p between t_{n+2} and t_{n+3} is shaded; its area is the increment y_{n+3} - y_{n+2} of the Adams-Bashforth method."}</metadata>
+<!-- figure c1-lmm-adams-interpolant from figs/C1/c1-lmm-adams-interpolant.py, function plot; fig:lmm-adams-interpolant -->
+<metadata id="m3-figure">{"name": "c1-lmm-adams-interpolant", "source": "figs/C1/c1-lmm-adams-interpolant.py", "function": "plot", "labels": ["fig:lmm-adams-interpolant"], "sha256": "822b0303174a74cee16ee98040d08f12f0eeb01ef2993ba877f48e54c093ce61", "alt": "A plot over t from 0 to 3.2. A grey curve g rises from 1 to about 1.6 and falls below 0.6 near t = 3. Three dots mark g at t_n = 0, t_{n+1} = 1 and t_{n+2} = 2. An accent parabola p passes through the three dots and goes on past t = 2. The region under p between t_{n+2} and t_{n+3} is shaded; its area is the increment y_{n+3} - y_{n+2} of the Adams-Bashforth method."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

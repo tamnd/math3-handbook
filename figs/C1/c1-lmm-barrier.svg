@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.56pt" height="176.69pt" viewBox="0 0 300.56 176.69">
-<!-- figure c1-lmm-barrier from figs/C1/c1-lmm-barrier.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-lmm-barrier", "source": "figs/C1/c1-lmm-barrier.py", "function": "plot", "labels": [], "sha256": "a6cccd608c9d68b5de2ce94f048084e53433caf2bc1f3d54e3105d922badc1a4", "alt": "A plot of the order p against the number of steps k from 1 to 8. A grey dashed line p = 2k is the highest order without stability. A black staircase is the first Dahlquist barrier: k + 1 for odd k and k + 2 for even k. A lower line p = k is the barrier for explicit methods. Dots: Adams-Bashforth on the line p = k, BDF on the same line up to k = 6, Adams-Moulton at p = k + 1, Milne-Simpson at (2, 4) on the barrier, and an hollow black ring at (2, 3) for the unstable explicit method, above the explicit barrier."}</metadata>
+<!-- figure c1-lmm-barrier from figs/C1/c1-lmm-barrier.py, function plot; fig:lmm-barrier -->
+<metadata id="m3-figure">{"name": "c1-lmm-barrier", "source": "figs/C1/c1-lmm-barrier.py", "function": "plot", "labels": ["fig:lmm-barrier"], "sha256": "a6cccd608c9d68b5de2ce94f048084e53433caf2bc1f3d54e3105d922badc1a4", "alt": "A plot of the order p against the number of steps k from 1 to 8. A grey dashed line p = 2k is the highest order without stability. A black staircase is the first Dahlquist barrier: k + 1 for odd k and k + 2 for even k. A lower line p = k is the barrier for explicit methods. Dots: Adams-Bashforth on the line p = k, BDF on the same line up to k = 6, Adams-Moulton at p = k + 1, Milne-Simpson at (2, 4) on the barrier, and an hollow black ring at (2, 3) for the unstable explicit method, above the explicit barrier."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

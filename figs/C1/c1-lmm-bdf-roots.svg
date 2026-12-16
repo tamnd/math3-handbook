@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.18pt" height="149.97pt" viewBox="0 0 298.18 149.97">
-<!-- figure c1-lmm-bdf-roots from figs/C1/c1-lmm-bdf-roots.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-lmm-bdf-roots", "source": "figs/C1/c1-lmm-bdf-roots.py", "function": "plot", "labels": [], "sha256": "564d85e1f093f2d438446c1e941ffefc6e935cd7589202bedc61f61462a58d0e", "alt": "A plot of the largest modulus of the other roots of rho against k from 1 to 8. The dots rise: 0 for BDF1, 0.33, 0.43, 0.56, 0.71, 0.86 for BDF2 to BDF6, then 1.02 for BDF7 and above that for BDF8. A dashed line at height 1 marks the unit circle; the dots of k = 7 and 8 lie above it and are drawn in the accent colour."}</metadata>
+<!-- figure c1-lmm-bdf-roots from figs/C1/c1-lmm-bdf-roots.py, function plot; fig:lmm-bdf-roots -->
+<metadata id="m3-figure">{"name": "c1-lmm-bdf-roots", "source": "figs/C1/c1-lmm-bdf-roots.py", "function": "plot", "labels": ["fig:lmm-bdf-roots"], "sha256": "564d85e1f093f2d438446c1e941ffefc6e935cd7589202bedc61f61462a58d0e", "alt": "A plot of the largest modulus of the other roots of rho against k from 1 to 8. The dots rise: 0 for BDF1, 0.33, 0.43, 0.56, 0.71, 0.86 for BDF2 to BDF6, then 1.02 for BDF7 and above that for BDF8. A dashed line at height 1 marks the unit circle; the dots of k = 7 and 8 lie above it and are drawn in the accent colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

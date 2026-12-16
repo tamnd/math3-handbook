@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="121.24pt" viewBox="0 0 377.67 121.24">
-<!-- figure c1-lmm-equivalence from figs/C1/c1-lmm-equivalence.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-lmm-equivalence", "source": "figs/C1/c1-lmm-equivalence.py", "function": "plot", "labels": [], "sha256": "bb75ceb6746dae79644bd5d59d44277684abe81eea80e2cafe0eacded68e16e8", "alt": "A diagram with three rounded boxes. On the left, one above the other: consistent, rho(1) = 0 and rho'(1) = sigma(1); and zero-stable, the root condition. On the right: convergent. Two solid arrows go from the left boxes to the right box, labelled with the three steps of the proof of sufficiency: one-step form in k values, a norm with norm of A at most 1, and the discrete Gronwall lemma. Two dashed accent arrows go back from convergent to the left boxes: y' = 0 to the root condition, and y' = 0 and y' = 1 to consistency."}</metadata>
+<!-- figure c1-lmm-equivalence from figs/C1/c1-lmm-equivalence.py, function plot; fig:lmm-equivalence -->
+<metadata id="m3-figure">{"name": "c1-lmm-equivalence", "source": "figs/C1/c1-lmm-equivalence.py", "function": "plot", "labels": ["fig:lmm-equivalence"], "sha256": "bb75ceb6746dae79644bd5d59d44277684abe81eea80e2cafe0eacded68e16e8", "alt": "A diagram with three rounded boxes. On the left, one above the other: consistent, rho(1) = 0 and rho'(1) = sigma(1); and zero-stable, the root condition. On the right: convergent. Two solid arrows go from the left boxes to the right box, labelled with the three steps of the proof of sufficiency: one-step form in k values, a norm with norm of A at most 1, and the discrete Gronwall lemma. Two dashed accent arrows go back from convergent to the left boxes: y' = 0 to the root condition, and y' = 0 and y' = 1 to consistency."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

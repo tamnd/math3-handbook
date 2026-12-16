@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.44pt" height="163.92pt" viewBox="0 0 299.44 163.92">
-<!-- figure c1-lmm-companion-powers from figs/C1/c1-lmm-companion-powers.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-lmm-companion-powers", "source": "figs/C1/c1-lmm-companion-powers.py", "function": "plot", "labels": [], "sha256": "a0b426c9df54d0545123389ecfdc2941f0bc062d82e1349a37bb88502763f251", "alt": "A plot of the norm of A^n against n from 0 to 40, on a scale of powers of ten from 1 to 10^30. Milne-Simpson stays at 1. BDF6 rises within two steps to 17.4 and then stays between 14 and 17.4. The double root grows slowly, as 2n + 1, to 81. The order 3 method rises on a straight line of slope log 5 to about 10^28."}</metadata>
+<!-- figure c1-lmm-companion-powers from figs/C1/c1-lmm-companion-powers.py, function plot; fig:lmm-companion-powers -->
+<metadata id="m3-figure">{"name": "c1-lmm-companion-powers", "source": "figs/C1/c1-lmm-companion-powers.py", "function": "plot", "labels": ["fig:lmm-companion-powers"], "sha256": "a0b426c9df54d0545123389ecfdc2941f0bc062d82e1349a37bb88502763f251", "alt": "A plot of the norm of A^n against n from 0 to 40, on a scale of powers of ten from 1 to 10^30. Milne-Simpson stays at 1. BDF6 rises within two steps to 17.4 and then stays between 14 and 17.4. The double root grows slowly, as 2n + 1, to 81. The order 3 method rises on a straight line of slope log 5 to about 10^28."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

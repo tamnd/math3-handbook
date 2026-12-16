@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.9pt" height="186.76pt" viewBox="0 0 324.9 186.76">
-<!-- figure c1-lmm-roots from figs/C1/c1-lmm-roots.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-lmm-roots", "source": "figs/C1/c1-lmm-roots.py", "function": "plot", "labels": [], "sha256": "b4855b3b417ffa272b0a199a9636e338467c21509c81ff6ca1c7dd4754357555", "alt": "Four panels in two rows, each with the unit circle in the complex plane and the roots of rho as dots. AB2 has roots at 0 and 1; BDF2 at 1/3 and 1; Milne-Simpson at -1 and 1, both on the circle; the explicit order 3 method at 1 and at -5, far outside the circle, drawn in the accent colour."}</metadata>
+<!-- figure c1-lmm-roots from figs/C1/c1-lmm-roots.py, function plot; fig:lmm-roots -->
+<metadata id="m3-figure">{"name": "c1-lmm-roots", "source": "figs/C1/c1-lmm-roots.py", "function": "plot", "labels": ["fig:lmm-roots"], "sha256": "b4855b3b417ffa272b0a199a9636e338467c21509c81ff6ca1c7dd4754357555", "alt": "Four panels in two rows, each with the unit circle in the complex plane and the roots of rho as dots. AB2 has roots at 0 and 1; BDF2 at 1/3 and 1; Milne-Simpson at -1 and 1, both on the circle; the explicit order 3 method at 1 and at -5, far outside the circle, drawn in the accent colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

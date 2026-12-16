@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.79pt" height="178.46pt" viewBox="0 0 365.79 178.46">
-<!-- figure c1-lmm-work from figs/C1/c1-lmm-work.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-lmm-work", "source": "figs/C1/c1-lmm-work.py", "function": "plot", "labels": [], "sha256": "7f95e09de6abe8c0ede28031f2d3067ca23bc315cf90afd3e07568057d28c09d", "alt": "Two panels of the error against the number of evaluations of f, both on scales of powers of ten, the evaluations from 10^3 to 10^5 and the error from 10^-12 to 10. Left, e = 0.2: the PECE pair of order 6 has the steepest line and lies below the Dormand-Prince line, by about a factor 30 at 8000 evaluations; the order 4 pair is near Dormand-Prince and the order 2 pair far above. Right, e = 0.5: all PECE lines move up and to the right, Dormand-Prince is now the lowest line, and the order 6 pair comes close to it only for errors below 10^-6."}</metadata>
+<!-- figure c1-lmm-work from figs/C1/c1-lmm-work.py, function plot; fig:lmm-work -->
+<metadata id="m3-figure">{"name": "c1-lmm-work", "source": "figs/C1/c1-lmm-work.py", "function": "plot", "labels": ["fig:lmm-work"], "sha256": "7f95e09de6abe8c0ede28031f2d3067ca23bc315cf90afd3e07568057d28c09d", "alt": "Two panels of the error against the number of evaluations of f, both on scales of powers of ten, the evaluations from 10^3 to 10^5 and the error from 10^-12 to 10. Left, e = 0.2: the PECE pair of order 6 has the steepest line and lies below the Dormand-Prince line, by about a factor 30 at 8000 evaluations; the order 4 pair is near Dormand-Prince and the order 2 pair far above. Right, e = 0.5: all PECE lines move up and to the right, Dormand-Prince is now the lowest line, and the order 6 pair comes close to it only for errors below 10^-6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

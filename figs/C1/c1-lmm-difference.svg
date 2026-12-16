@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.66pt" height="115.23pt" viewBox="0 0 374.66 115.23">
-<!-- figure c1-lmm-difference from figs/C1/c1-lmm-difference.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-lmm-difference", "source": "figs/C1/c1-lmm-difference.py", "function": "plot", "labels": [], "sha256": "ee07e6d8aa3494963c1c055f91ac096b1ecd8264ab43bf3e5b33131fefbe5459", "alt": "Three panels of dots x_n against n from 0 to 30. Left: roots inside the circle, the dots swing above and below zero and die out. Middle: a double root at 1, the dots lie on a rising line from 1 to 4. Right: a root 1.1 outside the circle, the dots rise slowly at first and then grow like 1.1^n, to 14.5 at n = 30."}</metadata>
+<!-- figure c1-lmm-difference from figs/C1/c1-lmm-difference.py, function plot; fig:lmm-difference -->
+<metadata id="m3-figure">{"name": "c1-lmm-difference", "source": "figs/C1/c1-lmm-difference.py", "function": "plot", "labels": ["fig:lmm-difference"], "sha256": "ee07e6d8aa3494963c1c055f91ac096b1ecd8264ab43bf3e5b33131fefbe5459", "alt": "Three panels of dots x_n against n from 0 to 30. Left: roots inside the circle, the dots swing above and below zero and die out. Middle: a double root at 1, the dots lie on a rising line from 1 to 4. Right: a root 1.1 outside the circle, the dots rise slowly at first and then grow like 1.1^n, to 14.5 at n = 30."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

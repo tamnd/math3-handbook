@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.22pt" height="169.53pt" viewBox="0 0 375.22 169.53">
-<!-- figure c1-lmm-kepler from figs/C1/c1-lmm-kepler.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-lmm-kepler", "source": "figs/C1/c1-lmm-kepler.py", "function": "plot", "labels": [], "sha256": "6533501cba619ba98617458caaaa2c2a12f3cdfc1635b076db1c0d003ea4cd1b", "alt": "Two panels. Left: the exact ellipse with eccentricity 0.5, from x = -1.5 to 0.5, drawn in grey, and the AB4 orbit with 100 steps per period, a black curve that winds around it ten times and drifts away from it, most near the far end of the ellipse. Right: the largest error in each of the 10 periods on a scale of powers of ten. AB4 with 200 steps per period rises from 0.04 to 0.14, and with 400 steps from 0.003 to 0.018. The PECE pair stays between 2 x 10^-3 and 7 x 10^-2 with 200 steps and between 10^-4 and 10^-3 with 400 steps."}</metadata>
+<!-- figure c1-lmm-kepler from figs/C1/c1-lmm-kepler.py, function plot; fig:lmm-kepler -->
+<metadata id="m3-figure">{"name": "c1-lmm-kepler", "source": "figs/C1/c1-lmm-kepler.py", "function": "plot", "labels": ["fig:lmm-kepler"], "sha256": "6533501cba619ba98617458caaaa2c2a12f3cdfc1635b076db1c0d003ea4cd1b", "alt": "Two panels. Left: the exact ellipse with eccentricity 0.5, from x = -1.5 to 0.5, drawn in grey, and the AB4 orbit with 100 steps per period, a black curve that winds around it ten times and drifts away from it, most near the far end of the ellipse. Right: the largest error in each of the 10 periods on a scale of powers of ten. AB4 with 200 steps per period rises from 0.04 to 0.14, and with 400 steps from 0.003 to 0.018. The PECE pair stays between 2 x 10^-3 and 7 x 10^-2 with 200 steps and between 10^-4 and 10^-3 with 400 steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

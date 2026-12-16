@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.18pt" height="168.73pt" viewBox="0 0 299.18 168.73">
-<!-- figure c1-lmm-adams-errors from figs/C1/c1-lmm-adams-errors.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-lmm-adams-errors", "source": "figs/C1/c1-lmm-adams-errors.py", "function": "plot", "labels": [], "sha256": "ed46f2df5697a11f3e742b5e7cd8d69c177621e9c0e1d72eda3c78fcb2cacdb2", "alt": "A plot of the error at t = 1 against the number of steps n from 10 to 320, both on scales of powers of ten. Four pairs of falling lines, solid for Adams-Bashforth and dashed for Adams-Moulton, with slopes -1, -2, -3 and -4. Each dashed line lies below the solid line of the same order: for order 4 the errors at n = 320 are 7 x 10^-11 and 6 x 10^-12, and for order 1 the two lines nearly coincide near 10^-3."}</metadata>
+<!-- figure c1-lmm-adams-errors from figs/C1/c1-lmm-adams-errors.py, function plot; fig:lmm-adams-errors -->
+<metadata id="m3-figure">{"name": "c1-lmm-adams-errors", "source": "figs/C1/c1-lmm-adams-errors.py", "function": "plot", "labels": ["fig:lmm-adams-errors"], "sha256": "ed46f2df5697a11f3e742b5e7cd8d69c177621e9c0e1d72eda3c78fcb2cacdb2", "alt": "A plot of the error at t = 1 against the number of steps n from 10 to 320, both on scales of powers of ten. Four pairs of falling lines, solid for Adams-Bashforth and dashed for Adams-Moulton, with slopes -1, -2, -3 and -4. Each dashed line lies below the solid line of the same order: for order 4 the errors at n = 320 are 7 x 10^-11 and 6 x 10^-12, and for order 1 the two lines nearly coincide near 10^-3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
