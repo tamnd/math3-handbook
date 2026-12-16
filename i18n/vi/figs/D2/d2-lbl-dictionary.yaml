@@ -1,0 +1,9 @@
+# The labels of figs/D2/d2-lbl-dictionary.py in Vietnamese.
+'construction': 'phép dựng'
+'unlabelled, ordinary': 'không gán nhãn, thường'
+'labelled, exponential': 'gán nhãn, mũ'
+'sum': 'tổng'
+'product': 'tích'
+'sequence': 'dãy'
+'set': 'tập hợp'
+'cycle': 'chu trình'
