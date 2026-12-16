@@ -1,0 +1,9 @@
+key: greenbaum1997
+type: book
+authors: [Anne Greenbaum]
+title: Iterative Methods for Solving Linear Systems
+publisher: SIAM
+year: 1997
+doi: 10.1137/1.9781611970937
+open: false
+note: A short book on Krylov methods, with the convergence theory of CG and GMRES and the behaviour of CG in finite precision.

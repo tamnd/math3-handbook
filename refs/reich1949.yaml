@@ -1,0 +1,12 @@
+key: reich1949
+type: article
+authors: [Edgar Reich]
+title: On the convergence of the classical iterative method of solving linear simultaneous equations
+journal: The Annals of Mathematical Statistics
+volume: 20
+number: 3
+year: 1949
+pages: 448-451
+doi: 10.1214/aoms/1177729998
+open: true
+note: Proves that the Gauss-Seidel iteration converges for every symmetric matrix with positive diagonal that is positive definite.

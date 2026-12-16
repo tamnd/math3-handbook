@@ -1,0 +1,10 @@
+key: seidel1874
+type: article
+authors: [Ludwig Seidel]
+title: Über ein Verfahren, die Gleichungen, auf welche die Methode der kleinsten Quadrate führt, sowie lineäre Gleichungen überhaupt, durch successive Annäherung aufzulösen
+journal: Abhandlungen der Mathematisch-Physikalischen Classe der Königlich Bayerischen Akademie der Wissenschaften
+volume: 11
+year: 1874
+pages: 81-108
+open: false
+note: In German. Solves the normal equations of least squares by updating one unknown at a time with the newest values of the others, the method now called Gauss-Seidel.

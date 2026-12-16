@@ -1,0 +1,12 @@
+key: meijerink1977
+type: article
+authors: [J. A. Meijerink, H. A. van der Vorst]
+title: An iterative solution method for linear systems of which the coefficient matrix is a symmetric M-matrix
+journal: Mathematics of Computation
+volume: 31
+number: 137
+year: 1977
+pages: 148-162
+doi: 10.1090/S0025-5718-1977-0438681-4
+open: true
+note: Incomplete Cholesky factorizations as preconditioners for conjugate gradients, with a proof that they exist for M-matrices.

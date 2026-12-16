@@ -1,0 +1,12 @@
+key: frankel1950
+type: article
+authors: [Stanley P. Frankel]
+title: Convergence rates of iterative treatments of partial differential equations
+journal: Mathematical Tables and Other Aids to Computation
+volume: 4
+number: 30
+year: 1950
+pages: 65-75
+doi: 10.2307/2002770
+open: false
+note: Compares the rates of the Jacobi, the Gauss-Seidel and the extrapolated Liebmann (over-relaxed) methods on the Laplace equation, and finds the optimal parameter for the model problem.
