@@ -68,7 +68,7 @@ Part I, Chapters 1 and 2, gives the foundations. It fixes the model of computati
 
 You can read the book in order. The paths below are shorter, and each one leads to a group of later books.
 
-- The core path, for one semester: Chapters 1 and 2, Sections 3.1 to 3.4, 4.1 to 4.4, 4.6 and 5.1 to 5.3, Chapters 6 to 8, and Sections 9.1 to 9.6, 11.1 to 11.5 and 12.1 to 12.4.
+- The core path, for one semester: Chapters 1, 2 and 6 to 8, with parts of the other chapters. From Part II it takes Sections 3.1 to 3.4, 4.1 to 4.4, 4.6 and 5.1 to 5.3. From Parts IV and V it takes Sections 9.1 to 9.6, 11.1 to 11.5 and 12.1 to 12.4.
 - The path to the milestone and to D14 Computational Complexity: Sections 1.1 to 1.3, Sections 6.1 to 6.4, Sections 8.4 and 8.6, and Chapters 11 and 12.
 - The data structures path: Chapter 1, Sections 2.2 and 2.6, Chapters 4 and 5, and Chapter 10.
 - The path to C7 Combinatorial Optimization and D15 Randomized Algorithms: Sections 1.6, 1.7, 2.3, 2.6, 4.6 and 4.7, Chapters 7 and 9, and Section 10.2.
