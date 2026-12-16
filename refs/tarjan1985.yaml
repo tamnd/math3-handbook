@@ -1,0 +1,12 @@
+key: tarjan1985
+type: article
+authors: [Robert Endre Tarjan]
+title: Amortized computational complexity
+venue: SIAM Journal on Algebraic and Discrete Methods
+volume: "6"
+number: "2"
+pages: 306-318
+year: 1985
+doi: 10.1137/0606031
+open: false
+note: Names and surveys amortized analysis, with the banker's view of credits and the physicist's view of a potential, and discusses its use for self-adjusting data structures such as splay trees.

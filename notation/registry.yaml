@@ -1601,6 +1601,8 @@ symbols:
     local:
       - scope: S22
         meaning: the area under the standard normal curve to the left of z
+      - scope: D12
+        meaning: the potential of a data structure D, a number that is at least 0 and is 0 for the start state
   - latex: '\operatorname{Gamma}(.)'
     meaning: the gamma distribution with the shape alpha and the rate lambda
     concept: gamma-distribution

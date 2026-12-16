@@ -1,0 +1,9 @@
+key: dijkstra1976
+type: book
+authors: [Edsger W. Dijkstra]
+title: A Discipline of Programming
+publisher: Prentice-Hall
+year: 1976
+isbn: 0-13-215871-X
+open: false
+note: Develops programs together with their proofs, by invariants and by a bound that each pass of a loop makes smaller. Chapter 14 is the problem of the Dutch national flag.

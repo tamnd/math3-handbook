@@ -1,0 +1,12 @@
+key: cook1973
+type: article
+authors: [Stephen A. Cook, Robert A. Reckhow]
+title: Time bounded random access machines
+venue: Journal of Computer and System Sciences
+volume: "7"
+number: "4"
+pages: 354-375
+year: 1973
+doi: 10.1016/S0022-0000(73)80029-7
+open: false
+note: Defines the random access machine with a cost for each instruction and compares it with Turing machines.

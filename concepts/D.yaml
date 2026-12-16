@@ -2267,3 +2267,72 @@
     vi: [các nửa nhân]
   home: D3/09-directed-graphs/07-dig-kernels
   prerequisites: [digraph-kernel, independent-set]
+# D12 Algorithms
+# Chapter 1 The RAM model, invariants and amortized analysis
+- id: word-ram
+  term:
+    en: word RAM
+    vi: máy RAM theo từ
+  home: D12/01-ram-amortized/01-amz-ram
+  prerequisites: [running-time]
+- id: loop-variant
+  term:
+    en: loop variant
+    vi: biến thiên vòng lặp
+  forms:
+    en: [loop variants, variant, variants]
+    vi: [các biến thiên vòng lặp]
+  home: D12/01-ram-amortized/02-amz-invariants
+  prerequisites: [loop-invariant]
+- id: worst-case-cost
+  term:
+    en: worst-case cost
+    vi: chi phí trong trường hợp xấu nhất
+  forms:
+    en: [cost in the worst case]
+  home: D12/01-ram-amortized/03-amz-analysis
+  prerequisites: [word-ram, running-time]
+- id: average-case-cost
+  term:
+    en: average-case cost
+    vi: chi phí trung bình
+  forms:
+    en: [cost on average, average cost]
+  home: D12/01-ram-amortized/03-amz-analysis
+  prerequisites: [worst-case-cost, expectation-finite]
+- id: amortized-cost
+  term:
+    en: amortized cost
+    vi: chi phí khấu hao
+  forms:
+    en: [amortized costs]
+    vi: [các chi phí khấu hao]
+  home: D12/01-ram-amortized/04-amz-aggregate
+  prerequisites: [worst-case-cost]
+- id: aggregate-analysis
+  term:
+    en: aggregate analysis
+    vi: phân tích gộp
+  home: D12/01-ram-amortized/04-amz-aggregate
+  prerequisites: [amortized-cost]
+- id: dynamic-array
+  term:
+    en: dynamic array
+    vi: mảng động
+  forms:
+    en: [dynamic arrays]
+    vi: [các mảng động]
+  home: D12/01-ram-amortized/04-amz-aggregate
+  prerequisites: [word-ram]
+- id: accounting-method
+  term:
+    en: accounting method
+    vi: phương pháp kế toán
+  home: D12/01-ram-amortized/05-amz-accounting
+  prerequisites: [amortized-cost]
+- id: potential-method
+  term:
+    en: potential method
+    vi: phương pháp thế năng
+  home: D12/01-ram-amortized/06-amz-potential
+  prerequisites: [amortized-cost]
