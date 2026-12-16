@@ -133,3 +133,93 @@ func TestStages(t *testing.T) {
 		}
 	}
 }
+
+// TestPairProperty checks the property (a, b) = (c, d) ⇔ a = c and b = d on all pairs of sets with codes below 64,
+// and that Coords recovers both coordinates.
+func TestPairProperty(t *testing.T) {
+	seen := map[[2]uint64][2]uint64{}
+	for a := uint64(0); a < 64; a++ {
+		for b := uint64(0); b < 64; b++ {
+			ms := KPair(a, b)
+			var key [2]uint64
+			copy(key[:], ms)
+			if old, dup := seen[key]; dup {
+				t.Fatalf("pairs %v and (%d, %d) are equal", old, a, b)
+			}
+			seen[key] = [2]uint64{a, b}
+			x, y, ok := Coords(ms)
+			if !ok || x != a || y != b {
+				t.Fatalf("Coords(KPair(%d, %d)) = %d, %d, %v", a, b, x, y, ok)
+			}
+		}
+	}
+	if len(seen) != 64*64 {
+		t.Fatalf("%d different pairs, want %d", len(seen), 64*64)
+	}
+	if _, _, ok := Coords([]uint64{3}); ok {
+		t.Fatal("{{0, 1}} is not a pair")
+	}
+	if _, _, ok := Coords([]uint64{2, 5}); ok {
+		t.Fatal("{{1}, {0, 2}} is not a pair")
+	}
+}
+
+// TestPairCodes compares the member codes of KPair with the codes of the trees {{a}, {a, b}} for small a and b.
+func TestPairCodes(t *testing.T) {
+	for a := uint64(0); a < 5; a++ {
+		for b := uint64(0); b < 5; b++ {
+			ta, tb := Decode(big.NewInt(int64(a))), Decode(big.NewInt(int64(b)))
+			want := Encode(Tree{Tree{ta}, Tree{ta, tb}})
+			got := new(big.Int)
+			for _, m := range KPair(a, b) {
+				got.SetBit(got, int(m), 1)
+			}
+			if got.Cmp(want) != 0 {
+				t.Fatalf("pair (%d, %d): code %v, want %v", a, b, got, want)
+			}
+		}
+	}
+	got := new(big.Int)
+	for _, m := range KPair(0, 1) {
+		got.SetBit(got, int(m), 1)
+	}
+	if got.Int64() != 10 {
+		t.Fatalf("code of (0, 1) = %v, want 10", got)
+	}
+}
+
+// TestNat checks that code(n + 1) = code(n) + 2^code(n), that the members of n are 0, ..., n-1, and that each
+// natural is a transitive set.
+func TestNat(t *testing.T) {
+	want := []int64{0, 1, 3, 11, 2059}
+	for n, w := range want {
+		if c := Nat(n); c.Int64() != w {
+			t.Fatalf("code of %d = %v, want %d", n, c, w)
+		}
+	}
+	for n := 0; n < 5; n++ {
+		c := Nat(n)
+		next := new(big.Int).Lsh(big.NewInt(1), uint(c.Int64()))
+		next.Add(next, c)
+		if Nat(n+1).Cmp(next) != 0 {
+			t.Fatalf("code of %d + 1 is not code(n) + 2^code(n)", n)
+		}
+		ms := Decode(c)
+		if len(ms) != n {
+			t.Fatalf("%d has %d members", n, len(ms))
+		}
+		for i, m := range ms {
+			if Encode(m).Cmp(Nat(i)) != 0 {
+				t.Fatalf("member %d of %d is not the natural %d", i, n, i)
+			}
+		}
+	}
+	for n := 0; n < 4; n++ {
+		if !Transitive(Nat(n).Uint64()) {
+			t.Fatalf("%d is not transitive", n)
+		}
+	}
+	if Transitive(2) {
+		t.Fatal("{1} = {{∅}} is transitive")
+	}
+}

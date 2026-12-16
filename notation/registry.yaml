@@ -564,6 +564,9 @@ symbols:
     meaning: the sample standard deviation, with the divisor n - 1
     concept: sample-standard-deviation
     volume: S22
+    local:
+      - meaning: the successor function n \mapsto S(n) on \omega
+        scope: F3/02-relations-naturals
 
   # S22 Chapter 4
   - latex: '\mu'
@@ -2719,4 +2722,21 @@ symbols:
   - latex: '\mathrm{HF}'
     meaning: the class of the hereditarily finite sets
     concept: hereditarily-finite-set
+    volume: F3
+  # F3 Set Theory, Chapter 2
+  - latex: '\operatorname{dom} .'
+    meaning: the domain of a relation R, the set of the first coordinates of its pairs
+    concept: domain
+    volume: F3
+  - latex: '\operatorname{ran} .'
+    meaning: the range of a relation R, the set of the second coordinates of its pairs
+    concept: range
+    volume: F3
+  - latex: '. \restriction .'
+    meaning: the restriction of a relation R to a set C, the pairs of R with first coordinate in C
+    concept: relation
+    volume: F3
+  - latex: 'A/E'
+    meaning: the set of the classes of an equivalence relation E on a set A
+    concept: quotient-set
     volume: F3

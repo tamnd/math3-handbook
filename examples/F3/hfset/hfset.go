@@ -152,3 +152,74 @@ func Stage(n int) *big.Int {
 	}
 	return h
 }
+
+// KPair returns the members of the Kuratowski pair (a, b) = {{a}, {a, b}} of F3, Chapter 2: the codes of {a} and
+// {a, b} in increasing order, or the one code of {a} when a = b. Both codes must be below 64. The code of the pair
+// itself is the sum of 2 to the power of each member, which is too large for a machine word when b is large.
+func KPair(a, b uint64) []uint64 {
+	if a >= 64 || b >= 64 {
+		panic("hfset: KPair needs codes below 64")
+	}
+	// region pair
+	s := uint64(1) << a // the code of {a}
+	p := s | 1<<b       // the code of {a, b}
+	if p == s {
+		return []uint64{s} // a = b, and the pair is {{a}}
+	}
+	return []uint64{s, p} // s < p, since p has the bit of s and one more bit
+	// endregion
+}
+
+// Coords returns the two coordinates of a Kuratowski pair, given by the codes of its members. It reports false
+// when the members do not form a pair.
+func Coords(ms []uint64) (a, b uint64, ok bool) {
+	// region coords
+	switch len(ms) {
+	case 1: // {{a}} is the pair (a, a)
+		if Size(ms[0]) != 1 {
+			return 0, 0, false
+		}
+		a = Members(ms[0])[0]
+		return a, a, true
+	case 2: // {{a}, {a, b}} with a ≠ b
+		s, p := ms[0], ms[1]
+		if s > p {
+			s, p = p, s
+		}
+		if Size(s) != 1 || Size(p) != 2 || s&p != s {
+			return 0, 0, false
+		}
+		a = Members(s)[0]      // the first coordinate is in both members
+		b = Members(p &^ s)[0] // the second coordinate is in {a, b} only
+		return a, b, true
+	}
+	return 0, 0, false
+	// endregion
+}
+
+// Nat returns the code of the von Neumann natural n = {0, 1, ..., n-1} of F3, Chapter 2. The successor
+// S(n) = n ∪ {n} adds the member n, so the code of n + 1 is code(n) + 2^code(n). The codes are 0, 1, 3, 11, 2059
+// and 2059 + 2^2059, and n must be at most 5.
+func Nat(n int) *big.Int {
+	if n < 0 || n > 5 {
+		panic("hfset: Nat needs 0 <= n <= 5")
+	}
+	// region nat
+	c := new(big.Int) // the code of 0 = ∅
+	for i := 0; i < n; i++ {
+		pos := int(c.Int64()) // the code of i, a bit position
+		c.SetBit(c, pos, 1)   // i ∪ {i}: add 2^code(i)
+	}
+	return c
+	// endregion
+}
+
+// Transitive reports whether the set with code x is transitive: each member of a member of x is a member of x.
+func Transitive(x uint64) bool {
+	for _, y := range Members(x) {
+		if y&^x != 0 { // a member of y that is not a member of x
+			return false
+		}
+	}
+	return true
+}

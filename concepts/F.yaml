@@ -2381,6 +2381,33 @@
     en: [hereditarily finite sets]
   home: F3/01-paradoxes-axioms/07-zfc-hereditarily-finite
   prerequisites: [finite-set, power-set]
+- id: kuratowski-pair
+  term:
+    en: Kuratowski pair
+    vi: cặp Kuratowski
+  forms:
+    en: [Kuratowski pairs]
+  home: F3/02-relations-naturals/01-zrel-pairs
+  prerequisites: [ordered-pair, axiom-of-pairing]
+  mathlib: ZFSet.pair
+- id: transitive-set
+  term:
+    en: transitive set
+    vi: tập bắc cầu
+  forms:
+    en: [transitive sets]
+  home: F3/02-relations-naturals/04-zrel-von-neumann
+  prerequisites: [set, element]
+  mathlib: ZFSet.IsTransitive
+- id: von-neumann-natural
+  term:
+    en: von Neumann naturals
+    vi: số tự nhiên von Neumann
+  forms:
+    en: [von Neumann natural, von Neumann natural numbers]
+  home: F3/02-relations-naturals/04-zrel-von-neumann
+  prerequisites: [inductive-set, successor, natural-number]
+  mathlib: ZFSet.omega
 
 # F2 Chapter 9 Definable sets, theories and interpretations
 - id: definable-set

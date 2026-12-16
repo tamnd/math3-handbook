@@ -1,0 +1,12 @@
+key: kuratowski1921
+type: article
+authors: [Casimir Kuratowski]
+title: Sur la notion de l'ordre dans la Théorie des Ensembles
+journal: Fundamenta Mathematicae
+volume: 2
+year: 1921
+pages: 161-171
+doi: 10.4064/fm-2-1-161-171
+url: http://matwbn.icm.edu.pl/ksiazki/fm/fm2/fm2122.pdf
+open: true
+note: In French. Describes an order on a set by a family of its subsets, and defines the ordered pair with first element a as the class of the sets {a, b} and {a}.
