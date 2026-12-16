@@ -528,7 +528,7 @@ volumes:
     level: undergraduate
     year: 2
     budget: 400
-    prerequisites: [A3]
+    prerequisites: [A2, A3]
     msc: ["13A", "13C", "13F"]
     status: planned
   - code: A5
