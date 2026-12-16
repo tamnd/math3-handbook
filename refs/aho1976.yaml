@@ -1,0 +1,12 @@
+key: aho1976
+type: article
+authors: [Alfred V. Aho, John E. Hopcroft, Jeffrey D. Ullman]
+title: On finding lowest common ancestors in trees
+journal: SIAM Journal on Computing
+volume: 5
+number: 1
+year: 1976
+pages: 115-132
+doi: 10.1137/0205011
+open: false
+note: Answers queries for lowest common ancestors while trees are merged. When the answers may wait until the whole sequence is known, the queries are answered off line in time of the order of n alpha(n) with set merging.

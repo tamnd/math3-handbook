@@ -1,0 +1,12 @@
+key: tarjan1979
+type: article
+authors: [Robert Endre Tarjan]
+title: A class of algorithms which require nonlinear time to maintain disjoint sets
+journal: Journal of Computer and System Sciences
+volume: 18
+number: 2
+year: 1979
+pages: 110-127
+doi: 10.1016/0022-0000(79)90042-4
+open: false
+note: Proves that every algorithm of a wide class of pointer algorithms for the disjoint-set problem needs time of the order of m alpha(m, n) in the worst case, so the bound for union by rank with path compression is the best possible in this class.

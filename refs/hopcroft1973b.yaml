@@ -1,0 +1,12 @@
+key: hopcroft1973b
+type: article
+authors: [John E. Hopcroft, Jeffrey D. Ullman]
+title: Set merging algorithms
+journal: SIAM Journal on Computing
+volume: 2
+number: 4
+year: 1973
+pages: 294-303
+doi: 10.1137/0202024
+open: false
+note: Analyses the tree structure for merging sets with the merge of the smaller set into the larger and path compression, and proves the bound of order n log* n for a sequence of order n operations.

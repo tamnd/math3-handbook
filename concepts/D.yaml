@@ -3047,6 +3047,50 @@
     vi: [phương pháp địa chỉ mở]
   home: D12/04-data-structures/07-dst-open-addressing
   prerequisites: [hash-table, load-factor]
+# Chapter 5 Union-find and the inverse Ackermann bound
+- id: disjoint-set-structure
+  term:
+    en: disjoint-set structure
+    vi: cấu trúc các tập rời nhau
+  forms:
+    en: [disjoint-set structures, union-find, union-find structure]
+    vi: [cấu trúc hợp và tìm]
+  home: D12/05-union-find/01-ufd-problem
+  prerequisites: [partition, rooted-tree, amortized-cost]
+- id: union-by-rank
+  term:
+    en: union by rank
+    vi: hợp theo hạng
+  home: D12/05-union-find/02-ufd-rank
+  prerequisites: [disjoint-set-structure]
+- id: path-compression
+  term:
+    en: path compression
+    vi: nén đường đi
+  home: D12/05-union-find/03-ufd-log-star
+  prerequisites: [disjoint-set-structure, union-by-rank]
+- id: iterated-logarithm
+  term:
+    en: iterated logarithm
+    vi: lôgarit lặp
+  forms:
+    en: [iterated logarithms, log star]
+  home: D12/05-union-find/03-ufd-log-star
+  prerequisites: [logarithm, function-iterate]
+- id: ackermann-function
+  term:
+    en: Ackermann's function
+    vi: hàm Ackermann
+  forms:
+    en: [Ackermann function]
+  home: D12/05-union-find/04-ufd-ackermann
+  prerequisites: [function-iterate, iterated-logarithm]
+- id: inverse-ackermann-function
+  term:
+    en: inverse Ackermann function
+    vi: hàm Ackermann ngược
+  home: D12/05-union-find/04-ufd-ackermann
+  prerequisites: [ackermann-function]
 - id: plane-dual-graph
   term:
     en: dual graph

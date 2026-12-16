@@ -1,0 +1,12 @@
+key: broadbent1957
+type: article
+authors: [S. R. Broadbent, J. M. Hammersley]
+title: "Percolation processes: I. Crystals and mazes"
+journal: Mathematical Proceedings of the Cambridge Philosophical Society
+volume: 53
+number: 3
+year: 1957
+pages: 629-641
+doi: 10.1017/S0305004100032680
+open: false
+note: Introduces percolation, a fluid that spreads through a random medium such as a maze whose passages are open or closed at random, and shows that it has a critical probability.

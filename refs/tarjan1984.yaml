@@ -1,0 +1,12 @@
+key: tarjan1984
+type: article
+authors: [Robert E. Tarjan, Jan van Leeuwen]
+title: Worst-case analysis of set union algorithms
+journal: Journal of the ACM
+volume: 31
+number: 2
+year: 1984
+pages: 245-281
+doi: 10.1145/62.2160
+open: false
+note: Analyses many rules for linking and for shortening find paths, among them path halving and path splitting, and proves the bound of order m alpha(m, n) for each of them with linking by rank or by size, and bounds for path compression with arbitrary linking.

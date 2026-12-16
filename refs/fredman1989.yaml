@@ -1,0 +1,10 @@
+key: fredman1989
+type: inproceedings
+authors: [Michael L. Fredman, Michael E. Saks]
+title: The cell probe complexity of dynamic data structures
+venue: Proceedings of the Twenty-First Annual ACM Symposium on Theory of Computing
+pages: 345-354
+year: 1989
+doi: 10.1145/73007.73040
+open: false
+note: Proves lower bounds in the cell probe model, which counts only the memory words read and written. Among them is the bound of the order of alpha for each operation of every disjoint-set structure.

@@ -1,0 +1,12 @@
+key: seidel2005
+type: article
+authors: [Raimund Seidel, Micha Sharir]
+title: Top-down analysis of path compression
+journal: SIAM Journal on Computing
+volume: 34
+number: 3
+year: 2005
+pages: 515-525
+doi: 10.1137/S0097539703439088
+open: false
+note: Analyses path compression top down, by cutting the forest by ranks and solving the recurrences that result. The bound with the inverse Ackermann function comes out without Ackermann's function itself.

@@ -1,0 +1,11 @@
+key: ackermann1928
+type: article
+authors: [Wilhelm Ackermann]
+title: Zum Hilbertschen Aufbau der reellen Zahlen
+journal: Mathematische Annalen
+volume: 99
+year: 1928
+pages: 118-133
+doi: 10.1007/BF01459088
+open: false
+note: In German. Defines a function of three natural numbers by nested recursion, whose first cases are addition, multiplication and powers, and proves that it is not primitive recursive.
