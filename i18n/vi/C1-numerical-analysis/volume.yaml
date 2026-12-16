@@ -1,0 +1,27 @@
+code: C1
+title: Giải tích số
+description: >-
+  Phần lớn các phương trình của khoa học không có công thức cho nghiệm, nên ta tính một giá trị xấp xỉ và phải biết nó tốt đến đâu. Tập sách này dạy các phương pháp cổ điển cho phương trình, nội suy, tích phân, hệ tuyến tính và phương trình vi phân thường, và với mỗi phương pháp, sách chứng minh sai số tiến về không nhanh đến đâu và khi nào phương pháp thất bại.
+slug: numerical-analysis
+level: undergraduate
+year: 2
+budget: 400
+prerequisites: [N2, A2]
+lean_lib: C1
+chapters:
+  - 01-floating-point
+  - 02-nonlinear-equations
+  - 03-interpolation
+  - 04-best-approximation
+  - 05-trigonometric-fft
+  - 06-quadrature
+  - 07-direct-methods
+  - 08-iterative-methods
+  - 09-eigenvalues
+  - 10-one-step-methods
+  - 11-multistep-methods
+  - 12-stiffness
+source: content/C1-numerical-analysis/volume.yaml
+source_hash: "36d9d95e"
+translator: agent
+reviewed_by: ""
