@@ -1,0 +1,5 @@
+title: "Boundary value problems and Green's functions"
+budget: 28
+concepts: [boundary-value-problem, separated-boundary-conditions, fredholm-alternative-ode, greens-function, maximum-principle-ode, eigenvalue-problem-ode, shooting-method, finite-difference-method]
+figures: [n4-bvp-opening, n4-bvp-rod, n4-bvp-alternative, n4-bvp-green, n4-bvp-green-3d, n4-bvp-maximum, n4-bvp-eigenfunctions, n4-bvp-pendulum, n4-bvp-fd-error]
+sources: [green1828, sturm1836, liouville1836, bratu1914, ascherbook1995, teschl2012, mathlib2026]

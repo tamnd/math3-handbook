@@ -1,0 +1,11 @@
+key: ascherbook1995
+type: book
+authors: [Uri M. Ascher, Robert M. M. Mattheij, Robert D. Russell]
+title: Numerical Solution of Boundary Value Problems for Ordinary Differential Equations
+publisher: Society for Industrial and Applied Mathematics
+series: Classics in Applied Mathematics 13
+year: 1995
+isbn: 978-0-89871-354-1
+doi: 10.1137/1.9781611971231
+open: false
+note: A reprint of the book of 1988. Chapter 3 gives the theory of boundary value problems with Green's functions and conditioning, Chapter 4 treats shooting and multiple shooting, and Chapter 8 treats the solution of the nonlinear equations that the methods produce.

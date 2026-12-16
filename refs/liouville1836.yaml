@@ -1,0 +1,11 @@
+key: liouville1836
+type: article
+authors: [Joseph Liouville]
+title: "Mémoire sur le développement des fonctions ou parties de fonctions en séries dont les divers termes sont assujettis à satisfaire à une même équation différentielle du second ordre contenant un paramètre variable"
+journal: Journal de Mathématiques Pures et Appliquées
+volume: 1
+pages: 253-265
+year: 1836
+url: http://www.numdam.org/item?id=JMPA_1836_1_1__253_0
+open: true
+note: In French. Presented to the Academy of Sciences on 30 November 1835. Starts from the heat in a bar whose specific heat, conductivity and emissivity vary along it, with a condition of the form du/dx - hu = 0 at one end and du/dx + Hu = 0 at the other, and expands an arbitrary initial temperature in the solutions of the equation in x that meet these two conditions.

@@ -1,0 +1,12 @@
+key: bratu1914
+type: article
+authors: [G. Bratu]
+title: "Sur les équations intégrales non linéaires"
+journal: Bulletin de la Société Mathématique de France
+volume: 42
+pages: 113-142
+year: 1914
+doi: 10.24033/bsmf.943
+url: http://www.numdam.org/item?id=BSMF_1914__42__113_0
+open: true
+note: In French. Studies nonlinear integral equations with a symmetric kernel. Sections 27 to 31 solve y'' + λe^y = 0 with y(0) = y(b) = 0 by a first integral, and show, after Picard, that there are two solutions when λ < (1.8745...)^2/b^2, one at that value, and none above it.

@@ -4850,3 +4850,76 @@
   home: N4/06-series-solutions/06-frob-bessel
   prerequisites: [bessel-equation, gamma-function]
   mathlib: none
+# N4 Ordinary Differential Equations, Chapter 7
+- id: boundary-value-problem
+  term:
+    en: boundary value problem
+    vi: bài toán biên
+  forms:
+    en: [boundary value problems, two-point boundary value problem, two-point problem]
+  home: N4/07-boundary-value/01-bvp-problems
+  prerequisites: [linear-differential-equation, initial-value-problem]
+  mathlib: none
+- id: separated-boundary-conditions
+  term:
+    en: separated boundary conditions
+    vi: điều kiện biên tách
+  forms:
+    en: [separated boundary condition, separated conditions]
+  home: N4/07-boundary-value/01-bvp-problems
+  prerequisites: [boundary-value-problem]
+  mathlib: none
+- id: fredholm-alternative-ode
+  term:
+    en: Fredholm alternative for boundary value problems
+    vi: định lý luân phiên Fredholm cho bài toán biên
+  forms:
+    en: [alternative for boundary value problems]
+  home: N4/07-boundary-value/02-bvp-alternative
+  prerequisites: [boundary-value-problem, wronskian]
+  mathlib: none
+- id: greens-function
+  term:
+    en: Green's function
+    vi: hàm Green
+  forms:
+    en: [Green's functions, Green function]
+  home: N4/07-boundary-value/03-bvp-green
+  prerequisites: [boundary-value-problem, wronskian, integral-equation]
+  mathlib: none
+- id: maximum-principle-ode
+  term:
+    en: strong maximum principle
+    vi: nguyên lý cực đại mạnh
+  forms:
+    en: [maximum principle for second-order equations]
+  home: N4/07-boundary-value/04-bvp-maximum
+  prerequisites: [boundary-value-problem]
+  mathlib: none
+- id: eigenvalue-problem-ode
+  term:
+    en: eigenvalue problem
+    vi: bài toán giá trị riêng
+  forms:
+    en: [eigenvalue problems, eigenfunction, eigenfunctions]
+  home: N4/07-boundary-value/05-bvp-eigen
+  prerequisites: [boundary-value-problem, eigenvalue]
+  mathlib: none
+- id: shooting-method
+  term:
+    en: shooting method
+    vi: phương pháp bắn
+  forms:
+    en: [method of shooting, shooting]
+  home: N4/07-boundary-value/07-bvp-numerics
+  prerequisites: [boundary-value-problem, initial-value-problem]
+  mathlib: none
+- id: finite-difference-method
+  term:
+    en: finite difference method
+    vi: phương pháp sai phân hữu hạn
+  forms:
+    en: [finite difference methods, method of finite differences]
+  home: N4/07-boundary-value/07-bvp-numerics
+  prerequisites: [boundary-value-problem, gaussian-elimination]
+  mathlib: none
