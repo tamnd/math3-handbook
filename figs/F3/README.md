@@ -4,14 +4,22 @@ Written by `mhb figs --index --volume F3`; do not edit. Each picture is drawn fr
 
 | Figure | Program | Label | Used at |
 | --- | --- | --- | --- |
-| <img src="f3-cho-chain.svg" width="220" alt="f3-cho-chain"><br>f3-cho-chain | [f3-cho-chain.py `chain`](f3-cho-chain.py#L34) | fig:cho-chain | [F3-set-theory/07-choice/03-cho-zorn.md:13](../../content/F3-set-theory/07-choice/03-cho-zorn.md#L13) |
-| <img src="f3-cho-choice-function.svg" width="220" alt="f3-cho-choice-function"><br>f3-cho-choice-function | [f3-cho-choice-function.py `choice_function`](f3-cho-choice-function.py#L17) | fig:cho-choice-function | [F3-set-theory/07-choice/01-cho-choice-functions.md:13](../../content/F3-set-theory/07-choice/01-cho-choice-functions.md#L13) |
-| <img src="f3-cho-countable-union.svg" width="220" alt="f3-cho-countable-union"><br>f3-cho-countable-union | [f3-cho-countable-union.py `countable_union`](f3-cho-countable-union.py#L19) | fig:cho-countable-union | [F3-set-theory/07-choice/06-cho-weak-forms.md:35](../../content/F3-set-theory/07-choice/06-cho-weak-forms.md#L35) |
-| <img src="f3-cho-opening.svg" width="220" alt="f3-cho-opening"><br>f3-cho-opening | [f3-cho-opening.py `opening`](f3-cho-opening.py#L35) | fig:cho-opening | [F3-set-theory/07-choice/index.md:7](../../content/F3-set-theory/07-choice/index.md#L7) |
-| <img src="f3-cho-szpilrajn.svg" width="220" alt="f3-cho-szpilrajn"><br>f3-cho-szpilrajn | [f3-cho-szpilrajn.py `szpilrajn`](f3-cho-szpilrajn.py#L30) | fig:cho-szpilrajn | [F3-set-theory/07-choice/05-cho-uses.md:40](../../content/F3-set-theory/07-choice/05-cho-uses.md#L40) |
-| <img src="f3-cho-weak-forms.svg" width="220" alt="f3-cho-weak-forms"><br>f3-cho-weak-forms | [f3-cho-weak-forms.py `weak_forms`](f3-cho-weak-forms.py#L18) | fig:cho-weak-forms | [F3-set-theory/07-choice/06-cho-weak-forms.md:17](../../content/F3-set-theory/07-choice/06-cho-weak-forms.md#L17) |
-| <img src="f3-cho-zermelo.svg" width="220" alt="f3-cho-zermelo"><br>f3-cho-zermelo | [f3-cho-zermelo.py `zermelo`](f3-cho-zermelo.py#L28) | fig:cho-zermelo | [F3-set-theory/07-choice/02-cho-well-ordering.md:25](../../content/F3-set-theory/07-choice/02-cho-well-ordering.md#L25) |
-| <img src="f3-cho-zorn-proof.svg" width="220" alt="f3-cho-zorn-proof"><br>f3-cho-zorn-proof | [f3-cho-zorn-proof.py `zorn_proof`](f3-cho-zorn-proof.py#L26) | fig:cho-zorn-proof | [F3-set-theory/07-choice/03-cho-zorn.md:31](../../content/F3-set-theory/07-choice/03-cho-zorn.md#L31) |
+| <img src="f3-cho-chain.svg" width="220" alt="f3-cho-chain"><br>f3-cho-chain | [f3-cho-chain.py `chain`](f3-cho-chain.py#L34) | fig:cho-chain | [F3-set-theory/07-axiom-of-choice/03-cho-zorn.md:13](../../content/F3-set-theory/07-axiom-of-choice/03-cho-zorn.md#L13) |
+| <img src="f3-cho-choice-function.svg" width="220" alt="f3-cho-choice-function"><br>f3-cho-choice-function | [f3-cho-choice-function.py `choice_function`](f3-cho-choice-function.py#L17) | fig:cho-choice-function | [F3-set-theory/07-axiom-of-choice/01-cho-choice-functions.md:13](../../content/F3-set-theory/07-axiom-of-choice/01-cho-choice-functions.md#L13) |
+| <img src="f3-cho-countable-union.svg" width="220" alt="f3-cho-countable-union"><br>f3-cho-countable-union | [f3-cho-countable-union.py `countable_union`](f3-cho-countable-union.py#L19) | fig:cho-countable-union | [F3-set-theory/07-axiom-of-choice/06-cho-weak-forms.md:35](../../content/F3-set-theory/07-axiom-of-choice/06-cho-weak-forms.md#L35) |
+| <img src="f3-cho-opening.svg" width="220" alt="f3-cho-opening"><br>f3-cho-opening | [f3-cho-opening.py `opening`](f3-cho-opening.py#L35) | fig:cho-opening | [F3-set-theory/07-axiom-of-choice/index.md:7](../../content/F3-set-theory/07-axiom-of-choice/index.md#L7) |
+| <img src="f3-cho-szpilrajn.svg" width="220" alt="f3-cho-szpilrajn"><br>f3-cho-szpilrajn | [f3-cho-szpilrajn.py `szpilrajn`](f3-cho-szpilrajn.py#L30) | fig:cho-szpilrajn | [F3-set-theory/07-axiom-of-choice/05-cho-uses.md:40](../../content/F3-set-theory/07-axiom-of-choice/05-cho-uses.md#L40) |
+| <img src="f3-cho-weak-forms.svg" width="220" alt="f3-cho-weak-forms"><br>f3-cho-weak-forms | [f3-cho-weak-forms.py `weak_forms`](f3-cho-weak-forms.py#L18) | fig:cho-weak-forms | [F3-set-theory/07-axiom-of-choice/06-cho-weak-forms.md:17](../../content/F3-set-theory/07-axiom-of-choice/06-cho-weak-forms.md#L17) |
+| <img src="f3-cho-zermelo.svg" width="220" alt="f3-cho-zermelo"><br>f3-cho-zermelo | [f3-cho-zermelo.py `zermelo`](f3-cho-zermelo.py#L28) | fig:cho-zermelo | [F3-set-theory/07-axiom-of-choice/02-cho-well-ordering.md:25](../../content/F3-set-theory/07-axiom-of-choice/02-cho-well-ordering.md#L25) |
+| <img src="f3-cho-zorn-proof.svg" width="220" alt="f3-cho-zorn-proof"><br>f3-cho-zorn-proof | [f3-cho-zorn-proof.py `zorn_proof`](f3-cho-zorn-proof.py#L26) | fig:cho-zorn-proof | [F3-set-theory/07-axiom-of-choice/03-cho-zorn.md:31](../../content/F3-set-theory/07-axiom-of-choice/03-cho-zorn.md#L31) |
+| <img src="f3-cof-cofinal.svg" width="220" alt="f3-cof-cofinal"><br>f3-cof-cofinal | [f3-cof-cofinal.py `cofinal`](f3-cof-cofinal.py#L26) |  |  |
+| <img src="f3-cof-continuum-options.svg" width="220" alt="f3-cof-continuum-options"><br>f3-cof-continuum-options | [f3-cof-continuum-options.py `continuum_options`](f3-cof-continuum-options.py#L20) |  |  |
+| <img src="f3-cof-easton.svg" width="220" alt="f3-cof-easton"><br>f3-cof-easton | [f3-cof-easton.py `easton`](f3-cof-easton.py#L18) |  |  |
+| <img src="f3-cof-gch-table.svg" width="220" alt="f3-cof-gch-table"><br>f3-cof-gch-table | [f3-cof-gch-table.py `gch_table`](f3-cof-gch-table.py#L37) |  |  |
+| <img src="f3-cof-konig-diagonal.svg" width="220" alt="f3-cof-konig-diagonal"><br>f3-cof-konig-diagonal | [f3-cof-konig-diagonal.py `konig_diagonal`](f3-cof-konig-diagonal.py#L27) |  |  |
+| <img src="f3-cof-konig-pieces.svg" width="220" alt="f3-cof-konig-pieces"><br>f3-cof-konig-pieces | [f3-cof-konig-pieces.py `konig_pieces`](f3-cof-konig-pieces.py#L18) |  |  |
+| <img src="f3-cof-opening.svg" width="220" alt="f3-cof-opening"><br>f3-cof-opening | [f3-cof-opening.py `opening`](f3-cof-opening.py#L18) |  |  |
+| <img src="f3-cof-regular-singular.svg" width="220" alt="f3-cof-regular-singular"><br>f3-cof-regular-singular | [f3-cof-regular-singular.py `regular_singular`](f3-cof-regular-singular.py#L20) |  |  |
 | <img src="f3-crd-beth-ladder.svg" width="220" alt="f3-crd-beth-ladder"><br>f3-crd-beth-ladder | [f3-crd-beth-ladder.py `beth_ladder`](f3-crd-beth-ladder.py#L23) | fig:crd-beth-ladder | [F3-set-theory/06-cardinals/07-crd-beth.md:29](../../content/F3-set-theory/06-cardinals/07-crd-beth.md#L29) |
 | <img src="f3-crd-canonical-square.svg" width="220" alt="f3-crd-canonical-square"><br>f3-crd-canonical-square | [f3-crd-canonical-square.py `canonical_square`](f3-crd-canonical-square.py#L22) | fig:crd-canonical-square | [F3-set-theory/06-cardinals/04-crd-hessenberg.md:85](../../content/F3-set-theory/06-cardinals/04-crd-hessenberg.md#L85) |
 | <img src="f3-crd-cardinal-line.svg" width="220" alt="f3-crd-cardinal-line"><br>f3-crd-cardinal-line | [f3-crd-cardinal-line.py `cardinal_line`](f3-crd-cardinal-line.py#L24) | fig:crd-cardinal-line | [F3-set-theory/06-cardinals/02-crd-hartogs.md:57](../../content/F3-set-theory/06-cardinals/02-crd-hartogs.md#L57) |
@@ -67,4 +75,11 @@ Written by `mhb figs --index --volume F3`; do not edit. Each picture is drawn fr
 
 ## Figures no text uses
 
-None.
+- f3-cof-cofinal
+- f3-cof-continuum-options
+- f3-cof-easton
+- f3-cof-gch-table
+- f3-cof-konig-diagonal
+- f3-cof-konig-pieces
+- f3-cof-opening
+- f3-cof-regular-singular

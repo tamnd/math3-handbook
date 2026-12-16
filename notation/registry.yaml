@@ -2861,6 +2861,19 @@ symbols:
     meaning: the axiom of dependent choice
     concept: dependent-choice
     volume: F3
+  # F3 Set Theory, Chapter 8
+  - latex: '\operatorname{cf} .'
+    meaning: the cofinality of an ordinal
+    concept: cofinality
+    volume: F3
+  - latex: '\mathsf{CH}'
+    meaning: the continuum hypothesis
+    concept: continuum-hypothesis
+    volume: F3
+  - latex: '\mathsf{GCH}'
+    meaning: the generalized continuum hypothesis
+    concept: generalized-continuum-hypothesis
+    volume: F3
   # A4 Rings, Chapter 1
   - latex: '.^{\times}'
     meaning: the group of units of a ring R

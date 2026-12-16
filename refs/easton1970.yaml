@@ -1,0 +1,11 @@
+key: easton1970
+type: article
+authors: [William B. Easton]
+title: Powers of regular cardinals
+journal: Annals of Mathematical Logic
+volume: 1
+year: 1970
+pages: 139-178
+doi: 10.1016/0003-4843(70)90012-4
+open: false
+note: Proves with forcing that, on the regular cardinals, ZFC proves no more about the function that takes κ to 2^κ than that it is nondecreasing and that cf 2^κ > κ.

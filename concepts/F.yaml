@@ -2908,6 +2908,67 @@
     vi: tiên đề chọn phụ thuộc
   home: F3/07-axiom-of-choice/06-cho-weak-forms
   prerequisites: [axiom-of-choice, sequence]
+# F3 Chapter 8: cofinality, regular cardinals and König's theorem.
+- id: cofinal-subset
+  term:
+    en: cofinal subset
+    vi: tập con đồng cuối
+  forms:
+    en: [cofinal subsets, cofinal]
+  home: F3/08-cofinality-konig/01-cof-cofinality
+  prerequisites: [ordinal]
+- id: cofinality
+  term:
+    en: cofinality
+    vi: độ đồng cuối
+  home: F3/08-cofinality-konig/01-cof-cofinality
+  prerequisites: [cofinal-subset, order-type, cardinal-number]
+  mathlib: Ordinal.cof
+- id: regular-cardinal
+  term:
+    en: regular cardinal
+    vi: bản số chính quy
+  forms:
+    en: [regular cardinals, regular]
+  home: F3/08-cofinality-konig/02-cof-regular
+  prerequisites: [cofinality, aleph]
+  mathlib: Cardinal.IsRegular
+- id: singular-cardinal
+  term:
+    en: singular cardinal
+    vi: bản số kỳ dị
+  forms:
+    en: [singular cardinals, singular]
+  home: F3/08-cofinality-konig/02-cof-regular
+  prerequisites: [cofinality, aleph]
+- id: konig-theorem
+  term:
+    en: König's theorem
+    vi: định lý König
+  home: F3/08-cofinality-konig/03-cof-konig
+  prerequisites: [cardinal-addition, cardinal-multiplication, axiom-of-choice]
+  mathlib: Cardinal.sum_lt_prod
+- id: continuum-hypothesis
+  term:
+    en: continuum hypothesis
+    vi: giả thuyết continuum
+  home: F3/08-cofinality-konig/05-cof-continuum
+  prerequisites: [aleph, cardinal-exponentiation]
+- id: generalized-continuum-hypothesis
+  term:
+    en: generalized continuum hypothesis
+    vi: giả thuyết continuum suy rộng
+  home: F3/08-cofinality-konig/05-cof-continuum
+  prerequisites: [continuum-hypothesis]
+- id: strong-limit-cardinal
+  term:
+    en: strong limit cardinal
+    vi: bản số giới hạn mạnh
+  forms:
+    en: [strong limit cardinals, strong limit]
+  home: F3/08-cofinality-konig/06-cof-gch
+  prerequisites: [cardinal-exponentiation, beth-number]
+  mathlib: Cardinal.IsStrongLimit
 # F2 Chapter 11: incompleteness
 - id: godel-numbering
   term:
