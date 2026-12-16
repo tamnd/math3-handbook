@@ -1,0 +1,24 @@
+code: S20
+title: Dãy số và chuỗi
+slug: sequences-and-series
+level: high
+grades: [11]
+budget: 280
+prerequisites: [S18]
+lean_lib: S20
+chapters:
+  - 01-number-patterns
+  - 02-arithmetic-sequences
+  - 03-gauss-sum
+  - 04-geometric-sequences
+  - 05-geometric-sums
+  - 06-sigma-notation
+  - 07-recursion-fibonacci
+  - 08-proof-by-induction
+  - 09-squares-and-cubes
+  - 10-infinite-sums
+  - 11-infinite-geometric-series
+source: content/S20-sequences-and-series/volume.yaml
+source_hash: "51b96909"
+translator: agent
+reviewed_by: ""
