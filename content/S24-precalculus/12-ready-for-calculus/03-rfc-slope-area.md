@@ -35,7 +35,7 @@ $$ s(h) - s(-h) = s(h)\left(1 - 2^{-h}\right) = h \, s(h) \, s(-h) = h \cdot 2^h
 Since $2^h \le 2$ and $s(-h) < \ln 2$, the last factor is less than $2(\ln 2)^2 = 0.96 < 1$. So $s(h) - s(-h) < h$. The number $\ln 2$ lies between $s(-h)$ and $s(h)$, so both are within $h$ of it.
 :::
 
-The number $\ln 2$ is the *slope of the curve* $y = 2^x$ at $(0, 1)$. Chapter 9 makes this name precise for any curve: the slope of a curve at a point is the number that the secant slopes tend to. The line $y = 1 + x \ln 2$ through $(0, 1)$ with this slope is the tangent, the dashed line of @fig:rfc-secants.
+The number $\ln 2$ is the *slope of the curve* $y = 2^x$ at $(0, 1)$. @sec:sec-shrinking makes this name precise for any curve: the [[slope-of-curve|slope of a curve]] at a point is the number that the secant slopes tend to. The line $y = 1 + x \ln 2$ through $(0, 1)$ with this slope is the tangent, the dashed line of @fig:rfc-secants.
 
 For $y = b^x$ the same proof gives the slope $\ln b$ at $(0, 1)$. So $y = e^x$ is the one curve $y = b^x$ that crosses the $y$-axis with slope exactly 1.
 
@@ -94,7 +94,7 @@ So the secant slopes of $A$ at $x$ tend to $f(x)$ as $h$ tends to 0.
 The difference $A(x + h) - A(x)$ is the area of the strip under the curve from $x$ to $x + h$. Since $f$ increases, the strip contains the rectangle of width $h$ and height $f(x)$ and lies inside the rectangle of width $h$ and height $f(x + h)$. Divide the three areas by $h$. As $h$ tends to 0, $x + h$ tends to $x$ and $f(x + h)$ tends to $f(x)$ by continuity, so the squeeze @thm:sql-squeeze gives the limit. For $h < 0$ the same argument works with the roles of $x$ and $x + h$ swapped.
 :::
 
-Chapter 10 tells the same story for other curves: taking the area and then the slope gives back the curve. N1 calls the slope the *derivative* and the area the *integral*, and proves this link, the fundamental theorem of calculus, for every continuous function. With it, an area comes from a function whose slope is the curve, as in @exr:rfc-area-x2.
+Chapter 10 tells the same story for other curves in @thm:are-slope-height: taking the area and then the slope gives back the curve. N1 calls the slope the *derivative* and the area the *integral*, and proves this link, the fundamental theorem of calculus, for every continuous function. With it, an area comes from a function whose slope is the curve, as in @exr:rfc-area-x2.
 
 ::: check chk:rfc-slope-area
 1. Compute the secant slope $\frac{3^h - 1}{h}$ for $h = 0.01$ and compare it with $\ln 3$.

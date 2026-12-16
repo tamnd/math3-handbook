@@ -41,7 +41,7 @@ The perimeter of an ellipse is harder: it has no formula in terms of the twelve 
 
 ## Models
 
-Chapter 11 chose functions to fit data and laws: a line, an exponential, a logistic curve, a sine. The tools of this chapter serve the models. A sketch tells what a model predicts far ahead, bisection finds when it reaches a level, and the linear approximation gives rules like the rule of 70.
+Chapter 11 chose functions to fit data and laws: a line, an exponential, a logistic curve, a sine (@sec:fit-laws). The tools of this chapter serve the models. A sketch tells what a model predicts far ahead, bisection finds when it reaches a level, and the linear approximation gives rules like the rule of 70.
 
 ## Test yourself
 
