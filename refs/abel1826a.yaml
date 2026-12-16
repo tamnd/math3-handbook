@@ -1,0 +1,11 @@
+key: abel1826a
+type: article
+authors: [Niels Henrik Abel]
+title: "Beweis eines Ausdruckes, von welchem die Binomial-Formel ein einzelner Fall ist"
+journal: Journal für die reine und angewandte Mathematik
+volume: 1
+year: 1826
+pages: 159-160
+doi: 10.1515/crll.1826.1.159
+open: false
+note: In German. Proves the identity now called Abel's binomial identity, which reduces to the binomial theorem when one parameter is 0.

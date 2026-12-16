@@ -1,0 +1,10 @@
+key: fuss1791
+type: article
+authors: [Nicolas Fuss]
+title: "Solutio quaestionis, quot modis polygonum n laterum in polygona m laterum, per diagonales resolvi queat"
+journal: Nova Acta Academiae Scientiarum Imperialis Petropolitanae
+volume: 9
+year: 1791
+pages: 243-251
+open: true
+note: In Latin. Counts the ways to cut a polygon by diagonals into polygons with a given number of sides, which gives the numbers now called the Fuss-Catalan numbers.

@@ -1,0 +1,12 @@
+key: corless1996
+type: article
+authors: [Robert M. Corless, Gaston H. Gonnet, David E. G. Hare, David J. Jeffrey, Donald E. Knuth]
+title: "On the Lambert W function"
+journal: Advances in Computational Mathematics
+volume: 5
+number: 1
+year: 1996
+pages: 329-359
+doi: 10.1007/BF02124750
+open: false
+note: Names the function W with w e^w = x, collects its branches, series and history, and its uses from trees to delay equations.

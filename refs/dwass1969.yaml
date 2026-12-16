@@ -1,0 +1,12 @@
+key: dwass1969
+type: article
+authors: [Meyer Dwass]
+title: "The total progeny in a branching process and a related random walk"
+journal: Journal of Applied Probability
+volume: 6
+number: 3
+year: 1969
+pages: 682-686
+doi: 10.2307/3212112
+open: false
+note: Proves that the total progeny of a branching process started by k individuals is n with the probability (k/n) P(S_n = n - k), where S_n is a sum of n offspring numbers.

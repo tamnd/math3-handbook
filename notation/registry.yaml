@@ -2748,6 +2748,15 @@ symbols:
     meaning: the variable of the cycle index for the cycles of length k, as p_k; in Pólya's theorem the power sum y_1^k + ... + y_m^k
     concept: cycle-index
     volume: D2
+  # D2 Combinatorics, Chapter 12
+  - latex: '[w^{-1}]'
+    meaning: the formal residue, the coefficient of w^(-1) in a formal Laurent series, as [w^{-1}] F(w)
+    concept: lagrange-inversion
+    volume: D2
+  - latex: 'W(.)'
+    meaning: the Lambert W function, the solution of W e^W = x with W(0) = 0, as W(x)
+    concept: lambert-w-function
+    volume: D2
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices

@@ -2048,6 +2048,75 @@
     vi: [các định lý chuyển]
   home: D2/11-coefficient-asymptotics/06-acf-singularity
   prerequisites: [singularity-analysis]
+- id: compositional-inverse
+  term:
+    en: compositional inverse
+    vi: nghịch đảo hợp
+  forms:
+    en: [compositional inverses]
+    vi: [các nghịch đảo hợp]
+  home: D2/12-lagrange-inversion/01-lgi-equations
+  prerequisites: [formal-power-series]
+- id: lagrange-inversion
+  term:
+    en: Lagrange inversion formula
+    vi: công thức nghịch đảo Lagrange
+  forms:
+    en: [Lagrange inversion]
+    vi: [nghịch đảo Lagrange]
+  home: D2/12-lagrange-inversion/02-lgi-formula
+  prerequisites: [compositional-inverse, formal-power-series]
+- id: lukasiewicz-word
+  term:
+    en: Łukasiewicz word
+    vi: từ Łukasiewicz
+  forms:
+    en: [Łukasiewicz words]
+    vi: [các từ Łukasiewicz]
+  home: D2/12-lagrange-inversion/03-lgi-plane-trees
+  prerequisites: [plane-tree, cycle-lemma]
+- id: fuss-catalan-number
+  term:
+    en: Fuss-Catalan number
+    vi: số Fuss-Catalan
+  forms:
+    en: [Fuss-Catalan numbers]
+    vi: [các số Fuss-Catalan]
+  home: D2/12-lagrange-inversion/03-lgi-plane-trees
+  prerequisites: [catalan-number, lagrange-inversion]
+- id: rooted-labelled-tree
+  term:
+    en: rooted labelled tree
+    vi: cây có gốc được gán nhãn
+  forms:
+    en: [rooted labelled trees]
+    vi: [các cây có gốc được gán nhãn]
+  home: D2/12-lagrange-inversion/04-lgi-cayley
+  prerequisites: [rooted-tree, exponential-generating-function]
+- id: lagrange-buermann-formula
+  term:
+    en: Lagrange-Bürmann formula
+    vi: công thức Lagrange-Bürmann
+  forms:
+    en: [Bürmann formula]
+    vi: [công thức Bürmann]
+  home: D2/12-lagrange-inversion/05-lgi-burmann
+  prerequisites: [lagrange-inversion]
+- id: lambert-w-function
+  term:
+    en: Lambert W function
+    vi: hàm W Lambert
+  home: D2/12-lagrange-inversion/05-lgi-burmann
+  prerequisites: [lagrange-inversion, rooted-labelled-tree]
+- id: galton-watson-tree
+  term:
+    en: Galton-Watson tree
+    vi: cây Galton-Watson
+  forms:
+    en: [Galton-Watson trees]
+    vi: [các cây Galton-Watson]
+  home: D2/12-lagrange-inversion/06-lgi-random-trees
+  prerequisites: [plane-tree, branching-process, lagrange-inversion]
 - id: maximum-matching
   term:
     en: maximum matching

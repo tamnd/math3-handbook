@@ -1,0 +1,12 @@
+key: otter1949
+type: article
+authors: [Richard Otter]
+title: "The multiplicative process"
+journal: The Annals of Mathematical Statistics
+volume: 20
+number: 2
+year: 1949
+pages: 206-224
+doi: 10.1214/aoms/1177730031
+open: true
+note: Studies branching processes with generating functions and finds the law of the total progeny by Lagrange's series, with its decay n^(-3/2) in the critical case.

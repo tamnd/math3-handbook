@@ -1,0 +1,5 @@
+title: "Lagrange inversion and the enumeration of trees"
+budget: 30
+concepts: [compositional-inverse, lagrange-inversion, lukasiewicz-word, fuss-catalan-number, rooted-labelled-tree, lagrange-buermann-formula, lambert-w-function, galton-watson-tree]
+figures: [d2-lgi-opening, d2-lgi-iteration, d2-lgi-cycle-lemma-proof, d2-lgi-lukasiewicz, d2-lgi-fuss-catalan, d2-lgi-degrees, d2-lgi-forests, d2-lgi-lambert, d2-lgi-galton-watson, d2-lgi-progeny]
+sources: [lagrange1770b, lagrange1799, fuss1791, raney1960, gessel2016, corless1996, dwass1969, otter1949, abel1826a, watson1875, cayley1889, borchardt1860, flajolet2009, stanley1999]
