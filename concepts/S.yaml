@@ -7171,7 +7171,7 @@
 - id: infinite-geometric-series
   term:
     en: infinite geometric series
-    vi: cấp số nhân lùi vô hạn
+    vi: chuỗi cấp số nhân vô hạn
   home: S20/11-infinite-geometric-series/01-igs-formula
   prerequisites: [geometric-sum, sum-of-infinite-series]
   mathlib: tsum_geometric_of_lt_one

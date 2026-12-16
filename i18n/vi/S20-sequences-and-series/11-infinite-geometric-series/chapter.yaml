@@ -1,0 +1,9 @@
+title: "Chuỗi cấp số nhân vô hạn"
+budget: 20
+concepts: [infinite-geometric-series, perpetuity]
+figures: [s20-igs-opening, s20-igs-partial, s20-igs-shift, s20-igs-triangle, s20-igs-parabola, s20-igs-koch, s20-igs-bounce, s20-igs-dose, s20-igs-perpetuity, s20-igs-multiplier, s20-igs-map]
+sources: [heath1897, huggett2024, hmtreasury2014, dmo2015, kahn1931, keynes1936, abramson2021]
+source: content/S20-sequences-and-series/11-infinite-geometric-series/chapter.yaml
+source_hash: "67327ec6"
+translator: agent
+reviewed_by: ""
