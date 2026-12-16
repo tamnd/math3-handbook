@@ -1,0 +1,12 @@
+key: zwick1995
+type: article
+authors: [Uri Zwick]
+title: The smallest networks on which the Ford-Fulkerson maximum flow procedure may fail to terminate
+journal: Theoretical Computer Science
+volume: 148
+number: 1
+year: 1995
+pages: 165-170
+doi: 10.1016/0304-3975(95)00022-O
+open: false
+note: Gives small networks with irrational capacities on which a bad choice of augmenting paths never stops, and the flow value does not converge to the maximum.

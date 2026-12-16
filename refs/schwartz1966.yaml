@@ -1,0 +1,12 @@
+key: schwartz1966
+type: article
+authors: [B. L. Schwartz]
+title: Possible winners in partially completed tournaments
+journal: SIAM Review
+volume: 8
+number: 3
+year: 1966
+pages: 302-308
+doi: 10.1137/1008062
+open: false
+note: Decides by a maximum flow whether a team can still finish first in a league with games left to play.

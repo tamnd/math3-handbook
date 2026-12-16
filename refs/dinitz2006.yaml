@@ -1,0 +1,13 @@
+key: dinitz2006
+type: incollection
+authors: [Yefim Dinitz]
+title: "Dinitz' algorithm: the original version and Even's version"
+booktitle: Theoretical Computer Science, Essays in Memory of Shimon Even
+series: Lecture Notes in Computer Science
+volume: 3895
+publisher: Springer
+year: 2006
+pages: 218-240
+doi: 10.1007/11685654_10
+open: false
+note: The author describes his 1970 maximum flow algorithm with layered networks and blocking flows, and compares it with the version that Shimon Even made known in the West.

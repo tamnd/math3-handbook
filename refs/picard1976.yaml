@@ -1,0 +1,12 @@
+key: picard1976
+type: article
+authors: [Jean-Claude Picard]
+title: Maximal closure of a graph and applications to combinatorial problems
+journal: Management Science
+volume: 22
+number: 11
+year: 1976
+pages: 1268-1272
+doi: 10.1287/mnsc.22.11.1268
+open: false
+note: Finds a closed set of nodes of largest total weight in a directed graph by a minimum cut, and applies it to selection problems.

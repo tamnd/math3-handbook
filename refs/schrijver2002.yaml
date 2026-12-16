@@ -1,0 +1,12 @@
+key: schrijver2002
+type: article
+authors: [Alexander Schrijver]
+title: On the history of the transportation and maximum flow problems
+journal: Mathematical Programming
+volume: 91
+number: 3
+year: 2002
+pages: 437-445
+doi: 10.1007/s101070100259
+open: false
+note: Describes the early work on transportation and on maximum flow, including the 1955 study of T. E. Harris and F. S. Ross on the capacity of the railway network from the Soviet Union to Eastern Europe.

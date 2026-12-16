@@ -1,0 +1,12 @@
+key: elias1956
+type: article
+authors: [P. Elias, A. Feinstein, C. E. Shannon]
+title: A note on the maximum flow through a network
+journal: IRE Transactions on Information Theory
+volume: 2
+number: 4
+year: 1956
+pages: 117-119
+doi: 10.1109/TIT.1956.1056816
+open: false
+note: A short note, written independently of Ford and Fulkerson, that proves the max-flow min-cut theorem for networks of communication channels.

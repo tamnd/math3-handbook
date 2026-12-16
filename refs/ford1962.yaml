@@ -1,0 +1,8 @@
+key: ford1962
+type: book
+authors: [L. R. Ford, D. R. Fulkerson]
+title: Flows in Networks
+publisher: Princeton University Press
+year: 1962
+open: false
+note: The first book on network flows. It treats the max-flow min-cut theorem, the labelling method, its uses for matchings and disjoint paths, and an example with irrational capacities on which the method does not stop.

@@ -1,0 +1,12 @@
+key: goldberg1988
+type: article
+authors: [Andrew V. Goldberg, Robert E. Tarjan]
+title: A new approach to the maximum-flow problem
+journal: Journal of the ACM
+volume: 35
+number: 4
+year: 1988
+pages: 921-940
+doi: 10.1145/48014.61051
+open: false
+note: The push-relabel method. It keeps a preflow, in which a node can receive more than it sends, and moves the excess along arcs to nodes with lower labels.

@@ -1,0 +1,12 @@
+key: edmonds1972
+type: article
+authors: [Jack Edmonds, Richard M. Karp]
+title: Theoretical improvements in algorithmic efficiency for network flow problems
+journal: Journal of the ACM
+volume: 19
+number: 2
+year: 1972
+pages: 248-264
+doi: 10.1145/321694.321699
+open: false
+note: Shows that the augmenting path method with shortest paths needs a number of augmentations bounded by a polynomial in the size of the network, and treats augmentation along paths of largest bottleneck.

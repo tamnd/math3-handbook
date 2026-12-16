@@ -1,0 +1,12 @@
+---
+title: Summary
+---
+
+- A flow network is a directed graph with capacities, a source $s$ and a sink $t$ (@def:flw-network). A flow obeys the capacities and conserves flow at each other vertex, and its value is the net outflow of $s$ (@def:flw-flow).
+- The net flow across each $s$-$t$ cut equals the value (@def:flw-cut, @lem:flw-cut-flow). So each flow is at most each cut, with equality exactly when the forward arcs are full and the backward arcs are empty (@prop:flw-weak-duality).
+- The residual network records the room on each arc and the flow that can be cancelled (@def:flw-residual). Augmenting along a path of it raises the value by the residual capacity (@prop:flw-augment). The Ford-Fulkerson method repeats this until no path is left (@alg:flw-ford-fulkerson), and with integer capacities it stops after at most $|f^*|$ augmentations (@prop:flw-ford-fulkerson-integer).
+- A flow is maximum exactly when its residual network has no augmenting path, and the largest value of a flow equals the least capacity of a cut (@thm:flw-max-flow-min-cut). A search in the final residual network gives a minimum cut (@alg:flw-min-cut). With integer capacities some maximum flow is integral (@thm:flw-integrality).
+- A poor choice of paths can take $2C$ augmentations on four vertices. The Edmonds-Karp algorithm takes shortest paths (@alg:flw-edmonds-karp). Distances in the residual network never decrease (@lem:flw-distances), so it makes at most $nm$ augmentations and takes $O(nm^2)$ steps (@thm:flw-edmonds-karp). Dinitz's algorithm sends a blocking flow in each of at most $n - 1$ phases, in $O(n^2 m)$ steps (@alg:flw-dinitz).
+- A largest matching of a bipartite graph is an integral maximum flow in a network with unit capacities (@thm:flw-bipartite-matching, @alg:flw-bipartite-matching). A minimum cut gives the theorems of Kőnig and Hall (@prop:flw-konig, @prop:flw-hall).
+- The largest number of arc-disjoint paths equals the least number of arcs that cut all paths (@thm:flw-menger-arcs). A circulation with demands exists exactly when each set of vertices can receive its demand (@def:flw-circulation, @prop:flw-circulation). A minimum cut finds the best set of projects (@prop:flw-project-selection) and shows when a team is out.
+- Mathlib has no flows. In Lean, a network on `Fin n` is a capacity function, a flow is a function with the same domain, and `Finset.sum` gives the net flow across a cut. Hall's theorem is `Finset.all_card_le_biUnion_card_iff_exists_injective`.

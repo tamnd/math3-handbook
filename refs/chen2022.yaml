@@ -1,0 +1,11 @@
+key: chen2022
+type: inproceedings
+authors: [Li Chen, Rasmus Kyng, Yang P. Liu, Richard Peng, Maximilian Probst Gutenberg, Sushant Sachdeva]
+title: Maximum flow and minimum-cost flow in almost-linear time
+booktitle: 2022 IEEE 63rd Annual Symposium on Foundations of Computer Science (FOCS)
+publisher: IEEE
+year: 2022
+pages: 612-623
+doi: 10.1109/FOCS54457.2022.00064
+open: false
+note: Gives an algorithm that finds a maximum flow, and a minimum-cost flow, with integer capacities in time m^(1+o(1)).

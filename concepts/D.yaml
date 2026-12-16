@@ -3646,6 +3646,97 @@
     vi: [bài toán người bán hàng]
   home: D12/08-dynamic-programming/06-dyp-trees-subsets
   prerequisites: [hamiltonian-cycle]
+# Chapter 9 Network flows
+- id: flow-network
+  term:
+    en: flow network
+    vi: mạng luồng
+  forms:
+    en: [flow networks, network with capacities]
+    vi: [các mạng luồng]
+  home: D12/09-network-flows/01-flw-networks
+  prerequisites: [directed-graph]
+- id: network-flow
+  term:
+    en: flow
+    vi: luồng
+  forms:
+    en: [flows, network flow, network flows]
+    vi: [luồng trên mạng]
+  home: D12/09-network-flows/01-flw-networks
+  prerequisites: [flow-network]
+- id: flow-value
+  term:
+    en: value of a flow
+    vi: giá trị của luồng
+  forms:
+    en: [value of the flow, flow value]
+    vi: [giá trị luồng]
+  home: D12/09-network-flows/01-flw-networks
+  prerequisites: [network-flow]
+- id: s-t-cut
+  term:
+    en: s-t cut
+    vi: lát cắt s-t
+  forms:
+    en: [s-t cuts, capacity of a cut]
+    vi: [các lát cắt s-t]
+  home: D12/09-network-flows/02-flw-cuts
+  prerequisites: [flow-network]
+- id: residual-network
+  term:
+    en: residual network
+    vi: mạng thặng dư
+  forms:
+    en: [residual networks, residual capacity, augmenting path of a flow]
+    vi: [các mạng thặng dư]
+  home: D12/09-network-flows/03-flw-residual
+  prerequisites: [network-flow]
+- id: ford-fulkerson-method
+  term:
+    en: Ford-Fulkerson method
+    vi: phương pháp Ford-Fulkerson
+  forms:
+    en: [Ford-Fulkerson algorithm]
+    vi: [thuật toán Ford-Fulkerson]
+  home: D12/09-network-flows/03-flw-residual
+  prerequisites: [residual-network]
+- id: max-flow-min-cut-theorem
+  term:
+    en: max-flow min-cut theorem
+    vi: định lý luồng cực đại lát cắt cực tiểu
+  forms:
+    en: [max-flow min-cut]
+    vi: [định lý luồng cực đại, lát cắt cực tiểu]
+  home: D12/09-network-flows/04-flw-mfmc
+  prerequisites: [s-t-cut, flow-value, residual-network]
+- id: integrality-theorem
+  term:
+    en: integrality theorem
+    vi: định lý tính nguyên
+  forms:
+    en: [integrality theorem for flows]
+    vi: [định lý tính nguyên của luồng]
+  home: D12/09-network-flows/04-flw-mfmc
+  prerequisites: [max-flow-min-cut-theorem]
+- id: edmonds-karp-algorithm
+  term:
+    en: Edmonds-Karp algorithm
+    vi: thuật toán Edmonds-Karp
+  forms:
+    en: [Edmonds-Karp]
+    vi: [Edmonds-Karp]
+  home: D12/09-network-flows/05-flw-edmonds-karp
+  prerequisites: [ford-fulkerson-method, breadth-first-search]
+- id: circulation-with-demands
+  term:
+    en: circulation with demands
+    vi: lưu thông có nhu cầu
+  forms:
+    en: [circulations with demands, circulation]
+    vi: [lưu thông]
+  home: D12/09-network-flows/07-flw-applications
+  prerequisites: [network-flow]
 - id: plane-dual-graph
   term:
     en: dual graph
