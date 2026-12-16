@@ -1176,6 +1176,93 @@
   home: G1/07-urysohn-tietze/05-ury-completely-regular
   prerequisites: [t1-space, top-continuous-map, regular-space]
   mathlib: T35Space
+# G1 Topology, Chapter 8: Filters and nets.
+- id: sequential-space
+  term:
+    en: sequential space
+    vi: không gian dãy
+  forms:
+    en: [sequential spaces, sequential, sequentially closed]
+    vi: [đóng theo dãy]
+  home: G1/08-filters-nets/01-fil-sequences
+  prerequisites: [top-closed-set, top-convergent-sequence]
+  mathlib: SequentialSpace
+- id: directed-set
+  term:
+    en: directed set
+    vi: tập định hướng
+  forms:
+    en: [directed sets, directed]
+    vi: [các tập định hướng]
+  home: G1/08-filters-nets/02-fil-nets
+  prerequisites: [partial-order]
+- id: top-net
+  term:
+    en: net
+    vi: lưới
+  forms:
+    en: [nets, limit of a net]
+    vi: [các lưới, giới hạn của lưới]
+  home: G1/08-filters-nets/02-fil-nets
+  prerequisites: [directed-set, top-neighbourhood]
+- id: subnet
+  term:
+    en: subnet
+    vi: lưới con
+  forms:
+    en: [subnets]
+    vi: [các lưới con]
+  home: G1/08-filters-nets/02-fil-nets
+  prerequisites: [top-net]
+- id: net-cluster-point
+  term:
+    en: cluster point
+    vi: điểm tụ
+  forms:
+    en: [cluster points, cluster point of a net]
+    vi: [các điểm tụ, điểm tụ của lưới]
+  home: G1/08-filters-nets/02-fil-nets
+  prerequisites: [top-net]
+  mathlib: MapClusterPt
+- id: filter-base
+  term:
+    en: filter base
+    vi: cơ sở lọc
+  forms:
+    en: [filter bases, base of a filter]
+    vi: [các cơ sở lọc]
+  home: G1/08-filters-nets/03-fil-filters
+  prerequisites: [set-filter]
+  mathlib: Filter.HasBasis
+- id: neighbourhood-filter
+  term:
+    en: neighbourhood filter
+    vi: bộ lọc lân cận
+  forms:
+    en: [neighbourhood filters]
+    vi: [các bộ lọc lân cận]
+  home: G1/08-filters-nets/03-fil-filters
+  prerequisites: [set-filter, top-neighbourhood]
+  mathlib: nhds
+- id: filter-convergence
+  term:
+    en: convergence of a filter
+    vi: sự hội tụ của bộ lọc
+  forms:
+    en: [converges, limit of a filter, limits of filters]
+    vi: [hội tụ, giới hạn của bộ lọc]
+  home: G1/08-filters-nets/03-fil-filters
+  prerequisites: [neighbourhood-filter]
+  mathlib: Filter.Tendsto
+- id: universal-net
+  term:
+    en: universal net
+    vi: lưới phổ dụng
+  forms:
+    en: [universal nets, universal]
+    vi: [các lưới phổ dụng]
+  home: G1/08-filters-nets/05-fil-ultrafilters
+  prerequisites: [top-net, set-ultrafilter]
 # G2 Classical Geometry, Chapter 8: The projective plane.
 - id: point-at-infinity
   term:

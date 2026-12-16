@@ -1,0 +1,13 @@
+key: moore1922
+type: article
+authors: [E. H. Moore, H. L. Smith]
+title: "A General Theory of Limits"
+journal: American Journal of Mathematics
+volume: 44
+number: 2
+year: 1922
+pages: 102-121
+doi: 10.2307/2370388
+url: https://archive.org/details/jstor-2370388
+open: true
+note: The paper defines limits along a directed system of indices, the Moore-Smith sequences now called nets, and shows that the limits of analysis, as the Riemann integral and the sum of a series, are of this form.

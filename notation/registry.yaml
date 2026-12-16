@@ -1691,6 +1691,9 @@ symbols:
     meaning: the normal distribution with the mean mu and the variance sigma^2
     concept: normal-distribution
     volume: P1
+    local:
+      - scope: G1
+        meaning: the neighbourhood filter of a point x
   - latex: '\Phi(.)'
     meaning: the distribution function of the standard normal distribution
     concept: standard-normal-distribution

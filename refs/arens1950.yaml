@@ -1,0 +1,12 @@
+key: arens1950
+type: article
+authors: [Richard Arens]
+title: "Note on Convergence in Topology"
+journal: Mathematics Magazine
+volume: 23
+number: 5
+year: 1950
+pages: 229-234
+doi: 10.2307/3028991
+open: false
+note: A note on the use of sequences in topology. It gives a countable space, now called the Arens space, in which sequences find the closed sets although a point has no countable neighbourhood basis.

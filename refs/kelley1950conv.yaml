@@ -1,0 +1,12 @@
+key: kelley1950conv
+type: article
+authors: [John L. Kelley]
+title: "Convergence in topology"
+journal: Duke Mathematical Journal
+volume: 17
+number: 3
+year: 1950
+pages: 277-283
+doi: 10.1215/S0012-7094-50-01726-1
+open: false
+note: The paper gives the definition of a subnet that this handbook uses, introduces universal nets, and proves that each net has a universal subnet.

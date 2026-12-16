@@ -1,0 +1,11 @@
+key: cartan1937
+type: article
+authors: [Henri Cartan]
+title: "Théorie des filtres"
+journal: Comptes Rendus de l'Académie des Sciences de Paris
+volume: 205
+year: 1937
+pages: 595-598
+url: http://gallica.bnf.fr/ark:/12148/bpt6k3157c/f594.image
+open: true
+note: In French. The first of two short notes; the second, "Filtres et ultrafiltres", is on pages 777-779 of the same volume. The notes define filters and ultrafilters on a set, the convergence of a filter in a topological space, and characterize compact spaces by the convergence of ultrafilters.
