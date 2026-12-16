@@ -7540,7 +7540,7 @@
 - id: arrangement
   term:
     en: arrangement
-    vi: cách sắp xếp
+    vi: hoán vị
   forms:
     en: [arrangements]
   home: S21/02-lining-up/01-pmn-orders
@@ -7613,7 +7613,7 @@
 - id: hockey-stick-rule
   term:
     en: hockey stick identity
-    vi: đẳng thức cây gậy khúc côn cầu
+    vi: đẳng thức gậy khúc côn cầu
   home: S21/04-pascals-triangle/04-pas-patterns
   prerequisites: [pascals-rule]
   mathlib: Nat.sum_Icc_choose
@@ -7621,7 +7621,7 @@
 - id: binomial-theorem-school
   term:
     en: binomial theorem
-    vi: định lí nhị thức
+    vi: định lý nhị thức
   home: S21/05-binomial-expansion/02-bnt-theorem
   prerequisites: [binomial-coefficient-school, pascals-rule]
   mathlib: add_pow
@@ -7665,7 +7665,7 @@
 - id: inclusion-exclusion-school
   term:
     en: inclusion-exclusion principle
-    vi: nguyên lí bao hàm và loại trừ
+    vi: nguyên lý bao hàm và loại trừ
   home: S21/06-complements-inclusion-exclusion/03-inx-three
   prerequisites: [count-union, count-intersection]
   mathlib: Finset.card_union_add_card_inter
@@ -7704,7 +7704,7 @@
 - id: addition-rule-probability
   term:
     en: addition rule
-    vi: quy tắc cộng xác suất
+    vi: công thức cộng xác suất
   home: S21/07-equally-likely/02-eql-rules
   prerequisites: [mutually-exclusive-events, inclusion-exclusion-school]
 # S21 Chapter 8
@@ -7720,7 +7720,7 @@
 - id: multiplication-rule-probability
   term:
     en: multiplication rule
-    vi: quy tắc nhân xác suất
+    vi: công thức nhân xác suất
   home: S21/08-given-information/03-cnd-product
   prerequisites: [conditional-probability-school, tree-diagram]
   mathlib: ProbabilityTheory.cond_mul_eq_inter
@@ -7814,13 +7814,13 @@
 - id: linearity-of-expectation
   term:
     en: linearity of expectation
-    vi: tính tuyến tính của kì vọng
+    vi: tính tuyến tính của kỳ vọng
   home: S21/11-numbers-from-chance/04-rvr-linearity
   prerequisites: [expected-value, random-variable-school]
 - id: indicator-of-event
   term:
     en: indicator variable
-    vi: biến chỉ báo
+    vi: biến chỉ thị
   forms:
     en: [indicator variables]
   home: S21/11-numbers-from-chance/04-rvr-linearity
