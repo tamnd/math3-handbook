@@ -1,0 +1,11 @@
+key: kuratowski1922
+type: article
+authors: [Casimir Kuratowski]
+title: Une méthode d'élimination des nombres transfinis des raisonnements mathématiques
+journal: Fundamenta Mathematicae
+volume: 3
+year: 1922
+pages: 76-108
+doi: 10.4064/fm-3-1-76-108
+open: true
+note: In French. Replaces transfinite induction by a maximum principle for families of sets, a form of Zorn's lemma proved from the well-ordering theorem.

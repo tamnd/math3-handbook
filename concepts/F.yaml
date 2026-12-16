@@ -2845,6 +2845,69 @@
   home: F3/06-cardinals/07-crd-beth
   prerequisites: [cardinal-exponentiation, transfinite-recursion]
   mathlib: Cardinal.beth
+# F3 Chapter 7: choice. A2 homes zorns-lemma, chain-in-order and hamel-basis; F3 homes zorn-lemma and chain-in-poset.
+- id: choice-function
+  term:
+    en: choice function
+    vi: hàm chọn
+  forms:
+    en: [choice functions]
+  home: F3/07-axiom-of-choice/01-cho-choice-functions
+  prerequisites: [function, axiom-of-choice]
+  mathlib: Classical.choice
+- id: well-ordering-theorem
+  term:
+    en: well-ordering theorem
+    vi: định lý sắp thứ tự tốt
+  home: F3/07-axiom-of-choice/02-cho-well-ordering
+  prerequisites: [well-order, axiom-of-choice]
+  mathlib: WellOrderingRel
+- id: chain-in-poset
+  term:
+    en: chain
+    vi: xích
+  forms:
+    en: [chains]
+  home: F3/07-axiom-of-choice/03-cho-zorn
+  prerequisites: [partial-order, total-order]
+  mathlib: IsChain
+- id: zorn-lemma
+  term:
+    en: Zorn's lemma
+    vi: bổ đề Zorn
+  home: F3/07-axiom-of-choice/03-cho-zorn
+  prerequisites: [chain-in-poset, upper-bound, maximal-element]
+  mathlib: zorn_le
+- id: finite-character
+  term:
+    en: finite character
+    vi: đặc trưng hữu hạn
+  home: F3/07-axiom-of-choice/05-cho-uses
+  prerequisites: [finite-set, subset]
+- id: tukey-lemma
+  term:
+    en: Tukey's lemma
+    vi: bổ đề Tukey
+  home: F3/07-axiom-of-choice/05-cho-uses
+  prerequisites: [finite-character, zorn-lemma]
+- id: hausdorff-maximal-principle
+  term:
+    en: Hausdorff maximal principle
+    vi: nguyên lý cực đại Hausdorff
+  home: F3/07-axiom-of-choice/05-cho-uses
+  prerequisites: [chain-in-poset, zorn-lemma]
+- id: countable-choice
+  term:
+    en: countable choice
+    vi: tiên đề chọn đếm được
+  home: F3/07-axiom-of-choice/06-cho-weak-forms
+  prerequisites: [choice-function, countable-set]
+- id: dependent-choice
+  term:
+    en: dependent choice
+    vi: tiên đề chọn phụ thuộc
+  home: F3/07-axiom-of-choice/06-cho-weak-forms
+  prerequisites: [axiom-of-choice, sequence]
 # F2 Chapter 11: incompleteness
 - id: godel-numbering
   term:

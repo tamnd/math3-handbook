@@ -1,0 +1,11 @@
+key: banachtarski1924
+type: article
+authors: [Stefan Banach, Alfred Tarski]
+title: Sur la décomposition des ensembles de points en parties respectivement congruentes
+journal: Fundamenta Mathematicae
+volume: 6
+year: 1924
+pages: 244-277
+doi: 10.4064/fm-6-1-244-277
+open: true
+note: In French. Proves with the axiom of choice that a ball in space can be cut into finitely many pieces that are put together again into two balls of the same size.

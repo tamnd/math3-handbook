@@ -2817,6 +2817,15 @@ symbols:
     meaning: beth alpha, the beth number with index alpha
     concept: beth-number
     volume: F3
+  # F3 Set Theory, Chapter 7
+  - latex: '\mathsf{CC}'
+    meaning: the axiom of countable choice
+    concept: countable-choice
+    volume: F3
+  - latex: '\mathsf{DC}'
+    meaning: the axiom of dependent choice
+    concept: dependent-choice
+    volume: F3
   # A4 Rings, Chapter 1
   - latex: '.^{\times}'
     meaning: the group of units of a ring R

@@ -1,0 +1,9 @@
+key: tukey1940
+type: book
+authors: [John W. Tukey]
+title: Convergence and Uniformity in Topology
+series: Annals of Mathematics Studies 2
+publisher: Princeton University Press
+year: 1940
+open: false
+note: A book on topology that uses the maximum principle of Zorn under the name Zorn's lemma, and states it for families of finite character.

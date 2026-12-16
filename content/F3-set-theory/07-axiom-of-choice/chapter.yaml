@@ -1,0 +1,5 @@
+title: The axiom of choice, Zorn's lemma and the well-ordering theorem
+budget: 30
+concepts: [choice-function, well-ordering-theorem, chain-in-poset, zorn-lemma, finite-character, tukey-lemma, hausdorff-maximal-principle, countable-choice, dependent-choice]
+figures: [f3-cho-opening, f3-cho-choice-function, f3-cho-zermelo, f3-cho-chain, f3-cho-zorn-proof, f3-cho-szpilrajn, f3-cho-weak-forms, f3-cho-countable-union]
+sources: [zermelo1904, zermelo1908b, hartogs1915, hausdorff1914, kuratowski1922, zorn1935, tukey1940, szpilrajn1930, banachtarski1924, godel1938, cohen1963, moore1982, jech2003, kunen2011]
