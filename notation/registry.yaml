@@ -595,6 +595,14 @@ symbols:
     volume: S22
 
   # S22 Chapter 7
+  - latex: '\hat{y}'
+    meaning: the value of y that a line predicts
+    volume: S22
+    concept: least-squares-line
+  - latex: 'e_i'
+    meaning: the residual of the point (x_i, y_i)
+    volume: S22
+    concept: data-residual
 
   # S22 Chapter 8
   - latex: '\hat{p}'

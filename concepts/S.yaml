@@ -5206,6 +5206,62 @@
   prerequisites: [data-correlation-coefficient, mean]
 
 # S22 Chapter 7
+- id: data-residual
+  term:
+    en: residual
+    vi: phần dư
+  forms:
+    en: [residuals]
+  home: S22/07-least-squares-line/01-lsl-residuals
+  prerequisites: [scatter-plot]
+- id: residual-sum-of-squares
+  term:
+    en: residual sum of squares
+    vi: tổng bình phương phần dư
+  forms:
+    en: [residual sums of squares]
+  home: S22/07-least-squares-line/01-lsl-residuals
+  prerequisites: [data-residual]
+- id: least-squares-line
+  term:
+    en: least-squares line
+    vi: đường thẳng bình phương tối thiểu
+  forms:
+    en: [least-squares lines]
+  home: S22/07-least-squares-line/02-lsl-line
+  prerequisites: [residual-sum-of-squares, data-correlation-coefficient, list-mean]
+- id: regression-effect
+  term:
+    en: regression effect
+    vi: hiệu ứng hồi quy
+  forms:
+    en: [regression to the mean]
+  home: S22/07-least-squares-line/03-lsl-regression
+  prerequisites: [least-squares-line, z-score]
+- id: coefficient-of-determination
+  term:
+    en: coefficient of determination
+    vi: hệ số xác định
+  forms:
+    en: [coefficients of determination]
+  home: S22/07-least-squares-line/04-lsl-fit
+  prerequisites: [least-squares-line, data-residual]
+- id: residual-plot
+  term:
+    en: residual plot
+    vi: biểu đồ phần dư
+  forms:
+    en: [residual plots]
+  home: S22/07-least-squares-line/04-lsl-fit
+  prerequisites: [data-residual, scatter-plot]
+- id: extrapolation
+  term:
+    en: extrapolation
+    vi: ngoại suy
+  forms:
+    en: [extrapolations, extrapolate]
+  home: S22/07-least-squares-line/05-lsl-predict
+  prerequisites: [least-squares-line]
 
 # S22 Chapter 8
 - id: sample-proportion
