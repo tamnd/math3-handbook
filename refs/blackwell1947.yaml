@@ -1,0 +1,12 @@
+key: blackwell1947
+type: article
+authors: [David Blackwell]
+title: "Conditional expectation and unbiased sequential estimation"
+journal: The Annals of Mathematical Statistics
+volume: 18
+number: 1
+year: 1947
+pages: 105-110
+doi: 10.1214/aoms/1177730497
+open: true
+note: Improves an unbiased estimator by conditioning on a sufficient statistic.

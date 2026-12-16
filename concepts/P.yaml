@@ -902,3 +902,109 @@
     en: [quantile-quantile plots, Q-Q plot, QQ plot]
   home: P2/01-descriptive-statistics/07-desc-qq
   prerequisites: [sample-quantile, quantile-function]
+
+# P2 Statistics, Chapter 3
+- id: statistical-model
+  term:
+    en: statistical model
+    vi: mô hình thống kê
+  forms:
+    en: [statistical models, parametric model, parametric models]
+  home: P2/03-point-estimation/01-pest-models
+  prerequisites: [distribution, independent-random-variables]
+- id: identifiable-model
+  term:
+    en: identifiable model
+    vi: mô hình khả định
+  forms:
+    en: [identifiable models, identifiable, identifiability]
+  home: P2/03-point-estimation/01-pest-models
+  prerequisites: [statistical-model]
+- id: estimator
+  term:
+    en: estimator
+    vi: ước lượng
+  forms:
+    en: [estimators, point estimator, point estimators]
+  home: P2/03-point-estimation/02-pest-estimators
+  prerequisites: [statistical-model]
+- id: estimator-bias
+  term:
+    en: bias of an estimator
+    vi: độ chệch của ước lượng
+  forms:
+    en: [bias, biased]
+  home: P2/03-point-estimation/02-pest-estimators
+  prerequisites: [estimator, expectation]
+- id: unbiased-estimator
+  term:
+    en: unbiased estimator
+    vi: ước lượng không chệch
+  forms:
+    en: [unbiased estimators, unbiased]
+  home: P2/03-point-estimation/02-pest-estimators
+  prerequisites: [estimator-bias]
+- id: mean-squared-error
+  term:
+    en: mean squared error
+    vi: sai số bình phương trung bình
+  forms:
+    en: [mean squared errors, MSE]
+  home: P2/03-point-estimation/02-pest-estimators
+  prerequisites: [estimator, variance, estimator-bias]
+- id: consistent-estimator
+  term:
+    en: consistent estimator
+    vi: ước lượng vững
+  forms:
+    en: [consistent estimators, strongly consistent, consistency of an estimator]
+  home: P2/03-point-estimation/03-pest-consistency
+  prerequisites: [estimator, convergence-in-probability, almost-sure-convergence]
+- id: method-of-moments
+  term:
+    en: method of moments
+    vi: phương pháp mômen
+  forms:
+    en: [method of moments estimator, moment estimator, moment estimators]
+  home: P2/03-point-estimation/04-pest-moments
+  prerequisites: [estimator, moment, consistent-estimator]
+- id: sufficient-statistic
+  term:
+    en: sufficient statistic
+    vi: thống kê đủ
+  forms:
+    en: [sufficient statistics, sufficient, sufficiency]
+  home: P2/03-point-estimation/05-pest-sufficiency
+  prerequisites: [statistical-model, conditional-expectation]
+- id: exponential-family
+  term:
+    en: exponential family
+    vi: họ mũ
+  forms:
+    en: [exponential families, natural parameter, log-normalizer]
+  home: P2/03-point-estimation/06-pest-exponential-families
+  prerequisites: [statistical-model, density, sufficient-statistic]
+- id: rao-blackwell-theorem
+  term:
+    en: Rao-Blackwell theorem
+    vi: định lý Rao-Blackwell
+  forms:
+    en: [Rao-Blackwellization]
+  home: P2/03-point-estimation/07-pest-rao-blackwell
+  prerequisites: [sufficient-statistic, conditional-expectation, conditional-variance, mean-squared-error]
+- id: complete-statistic
+  term:
+    en: complete statistic
+    vi: thống kê đầy đủ
+  forms:
+    en: [complete statistics, complete sufficient statistic]
+  home: P2/03-point-estimation/07-pest-rao-blackwell
+  prerequisites: [sufficient-statistic]
+- id: umvu-estimator
+  term:
+    en: minimum variance unbiased estimator
+    vi: ước lượng không chệch phương sai nhỏ nhất
+  forms:
+    en: [minimum variance unbiased estimators, UMVU estimator, UMVUE]
+  home: P2/03-point-estimation/07-pest-rao-blackwell
+  prerequisites: [unbiased-estimator, complete-statistic, rao-blackwell-theorem]

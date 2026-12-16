@@ -1,0 +1,12 @@
+key: amendola2016
+type: article
+authors: [Carlos Améndola, Jean-Charles Faugère, Bernd Sturmfels]
+title: "Moment varieties of Gaussian mixtures"
+journal: Journal of Algebraic Statistics
+volume: 7
+number: 1
+year: 2016
+doi: 10.18409/jas.v7i1.42
+url: https://arxiv.org/abs/1510.04654
+open: true
+note: "Revisits Pearson's crab data of 1894: a mixture of two normal laws with five parameters, a polynomial of degree 9, and the choice between solutions by the sixth moment."

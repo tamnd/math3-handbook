@@ -1,0 +1,5 @@
+title: "Point estimation: bias, variance and consistency"
+budget: 32
+concepts: [statistical-model, identifiable-model, estimator, estimator-bias, unbiased-estimator, mean-squared-error, consistent-estimator, method-of-moments, sufficient-statistic, exponential-family, rao-blackwell-theorem, complete-statistic, umvu-estimator]
+figures: [p2-pest-opening, p2-pest-capture, p2-pest-bias-variance, p2-pest-s2-mse, p2-pest-serial-numbers, p2-pest-consistency, p2-pest-moments, p2-pest-sufficiency, p2-pest-expfam, p2-pest-rao-blackwell, p2-pest-mse-crossing, p2-pest-mean-median]
+sources: [lehmann1998, wasserman2004, blitzstein2019, grimmett2020, pearson1894, amendola2016, fisher1922, rao2008, blackwell1947, lehmann1950, ruggles1947, simon2023]

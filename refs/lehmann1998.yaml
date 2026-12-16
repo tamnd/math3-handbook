@@ -1,0 +1,11 @@
+key: lehmann1998
+type: book
+authors: [E. L. Lehmann, George Casella]
+title: Theory of Point Estimation
+edition: 2
+publisher: Springer
+year: 1998
+isbn: 978-0-387-98502-2
+doi: 10.1007/b98854
+open: false
+note: The standard graduate text; sufficiency, completeness and exponential families in Chapter 1, unbiased estimation in Chapter 2.

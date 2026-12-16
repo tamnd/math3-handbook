@@ -1,0 +1,12 @@
+key: lehmann1950
+type: article
+authors: [E. L. Lehmann, Henry Scheffé]
+title: "Completeness, similar regions, and unbiased estimation. Part I"
+journal: "Sankhyā: The Indian Journal of Statistics"
+volume: 10
+number: 4
+year: 1950
+pages: 305-340
+url: https://www.jstor.org/stable/25048038
+open: false
+note: Introduces complete statistics and proves that an unbiased function of a complete sufficient statistic has the least variance.

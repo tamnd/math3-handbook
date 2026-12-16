@@ -1,0 +1,11 @@
+key: fisher1922
+type: article
+authors: [R. A. Fisher]
+title: "On the mathematical foundations of theoretical statistics"
+journal: Philosophical Transactions of the Royal Society of London. A
+volume: 222
+year: 1922
+pages: 309-368
+doi: 10.1098/rsta.1922.0009
+open: true
+note: "Names the criteria of consistency, efficiency and sufficiency. Page 310: A statistic satisfies the criterion of sufficiency when no other statistic which can be calculated from the same sample provides any additional information as to the value of the parameter to be estimated."
