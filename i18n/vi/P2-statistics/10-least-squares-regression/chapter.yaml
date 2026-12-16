@@ -1,0 +1,9 @@
+title: "Hồi quy bình phương tối thiểu"
+budget: 34
+concepts: [linear-regression-model, design-matrix, indicator-regressor, least-squares-estimator, hat-matrix, fitted-value, standardized-residual, hat-value, cooks-distance, multicollinearity, variance-inflation-factor, ridge-regression, cross-validation, adjusted-r-squared]
+figures: [p2-ols-opening, p2-ols-residuals, p2-ols-residual-plot, p2-ols-geometry, p2-ols-sampling, p2-ols-bands, p2-ols-anscombe, p2-ols-hat-value, p2-ols-cooks, p2-ols-collinear, p2-ols-ridge-path, p2-ols-overfit]
+sources: [legendre1805, gauss1809, stigler1981, stigler1986, galton1886, anscombe1973, cook1977, hoaglin1978, hoerl1970, stone1974, householder1958, golub1965b, golubvanloan2013, trefethenbau1997, freedman2007, efron2016, wasserman2004]
+source: content/P2-statistics/10-least-squares-regression/chapter.yaml
+source_hash: "31eac7e6"
+translator: agent
+reviewed_by: ""
