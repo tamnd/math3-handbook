@@ -34,7 +34,7 @@ ALT = ("The vertices 0, 1, 2, 3, 4 lie on a line, with the edges 01, 12, 23, 34 
 
 @figure("d12-npc-path-cycle", size=(FULL * 0.7, 1.7), alt=ALT)
 def path_cycle(c):
-    for e in H:
+    for e in sorted(H, key=lambda e: sorted(map(str, e))):
         u, v = sorted(e, key=str)
         hot = e in CYCLE
         new = "z" in e

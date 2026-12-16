@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="245.97pt" height="118.24pt" viewBox="0 0 245.97 118.24">
 <!-- figure d12-npc-path-cycle from figs/D12/d12-npc-path-cycle.py, function path_cycle; fig:npc-path-cycle -->
-<metadata id="m3-figure">{"name": "d12-npc-path-cycle", "source": "figs/D12/d12-npc-path-cycle.py", "function": "path_cycle", "labels": ["fig:npc-path-cycle"], "sha256": "98fe156c849fc3e5cb8195640c91da4912a6d583f51defb86782029864abe559", "alt": "The vertices 0, 1, 2, 3, 4 lie on a line, with the edges 01, 12, 23, 34 and the arc 13 of G. The Hamiltonian path 0, 1, 2, 3, 4 is in the accent colour. A new vertex z above the line is joined to all five vertices by dashed edges; the edges z0 and z4 are in the accent colour and close the path into the Hamiltonian cycle z, 0, 1, 2, 3, 4, z."}</metadata>
+<metadata id="m3-figure">{"name": "d12-npc-path-cycle", "source": "figs/D12/d12-npc-path-cycle.py", "function": "path_cycle", "labels": ["fig:npc-path-cycle"], "sha256": "931862bf4583b2e4449d63dd2fa3da26ea2a9aaa22486c2c63b8d56ce62036e5", "alt": "The vertices 0, 1, 2, 3, 4 lie on a line, with the edges 01, 12, 23, 34 and the arc 13 of G. The Hamiltonian path 0, 1, 2, 3, 4 is in the accent colour. A new vertex z above the line is joined to all five vertices by dashed edges; the edges z0 and z4 are in the accent colour and close the path into the Hamiltonian cycle z, 0, 1, 2, 3, 4, z."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -24,13 +24,13 @@
 </g>
 </g>
 <clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 106 0 L 245.17 0 L 245.17 101 L 106 101 Z M 106 0 "/>
+<path clip-rule="nonzero" d="M 0.77 0 L 140 0 L 140 101 L 0.77 101 Z M 0.77 0 "/>
 </clipPath>
 <clipPath id="clip-1">
 <path clip-rule="nonzero" d="M 60 77 L 186 77 L 186 117.48 L 60 117.48 Z M 60 77 "/>
 </clipPath>
 <clipPath id="clip-2">
-<path clip-rule="nonzero" d="M 0.77 0 L 140 0 L 140 101 L 0.77 101 Z M 0.77 0 "/>
+<path clip-rule="nonzero" d="M 106 0 L 245.17 0 L 245.17 101 L 106 101 Z M 106 0 "/>
 </clipPath>
 <clipPath id="clip-3">
 <path clip-rule="nonzero" d="M 0.77 68 L 29 68 L 29 101 L 0.77 101 Z M 0.77 68 "/>
@@ -39,21 +39,21 @@
 <path clip-rule="nonzero" d="M 217 68 L 245.17 68 L 245.17 101 L 217 101 Z M 217 68 "/>
 </clipPath>
 </defs>
-<path fill="none" stroke-width="1.196" stroke="#96612c" stroke-miterlimit="10" d="M 189.38 -82.35 L 245.23 -82.35 " transform="matrix(0.994, 0, 0, -0.994, -9.733, 2.23)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 77.73 -82.35 L 133.57 -9.07 " transform="matrix(0.994, 0, 0, -0.994, -9.733, 2.23)"/>
-<path fill="none" stroke-width="1.196" stroke="#96612c" stroke-miterlimit="10" d="M 133.57 -82.35 L 189.38 -82.35 " transform="matrix(0.994, 0, 0, -0.994, -9.733, 2.23)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 189.38 -82.35 L 133.57 -9.07 " transform="matrix(0.994, 0, 0, -0.994, -9.733, 2.23)"/>
-<path fill="none" stroke-width="1.196" stroke="#96612c" stroke-miterlimit="10" d="M 77.73 -82.35 L 133.57 -82.35 " transform="matrix(0.994, 0, 0, -0.994, -9.733, 2.23)"/>
 <path fill="none" stroke-width="1.196" stroke="#96612c" stroke-miterlimit="10" d="M 21.88 -82.35 L 77.73 -82.35 " transform="matrix(0.994, 0, 0, -0.994, -9.733, 2.23)"/>
 <g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="1.196" stroke="#96612c" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 245.23 -82.35 L 133.57 -9.07 " transform="matrix(0.994, 0, 0, -0.994, -9.733, 2.23)"/>
+<path fill="none" stroke-width="1.196" stroke="#96612c" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 21.88 -82.35 L 133.57 -9.07 " transform="matrix(0.994, 0, 0, -0.994, -9.733, 2.23)"/>
 </g>
+<path fill="none" stroke-width="1.196" stroke="#96612c" stroke-miterlimit="10" d="M 77.73 -82.35 L 133.57 -82.35 " transform="matrix(0.994, 0, 0, -0.994, -9.733, 2.23)"/>
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 77.73 -82.35 C 77.73 -82.35 118.08 -113.75 133.57 -113.75 C 149.06 -113.75 189.38 -82.35 189.38 -82.35 " transform="matrix(0.994, 0, 0, -0.994, -9.733, 2.23)"/>
 </g>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 77.73 -82.35 L 133.57 -9.07 " transform="matrix(0.994, 0, 0, -0.994, -9.733, 2.23)"/>
+<path fill="none" stroke-width="1.196" stroke="#96612c" stroke-miterlimit="10" d="M 133.57 -82.35 L 189.38 -82.35 " transform="matrix(0.994, 0, 0, -0.994, -9.733, 2.23)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 133.57 -82.35 L 133.57 -9.07 " transform="matrix(0.994, 0, 0, -0.994, -9.733, 2.23)"/>
+<path fill="none" stroke-width="1.196" stroke="#96612c" stroke-miterlimit="10" d="M 189.38 -82.35 L 245.23 -82.35 " transform="matrix(0.994, 0, 0, -0.994, -9.733, 2.23)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 189.38 -82.35 L 133.57 -9.07 " transform="matrix(0.994, 0, 0, -0.994, -9.733, 2.23)"/>
 <g clip-path="url(#clip-2)">
-<path fill="none" stroke-width="1.196" stroke="#96612c" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 21.88 -82.35 L 133.57 -9.07 " transform="matrix(0.994, 0, 0, -0.994, -9.733, 2.23)"/>
+<path fill="none" stroke-width="1.196" stroke="#96612c" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 245.23 -82.35 L 133.57 -9.07 " transform="matrix(0.994, 0, 0, -0.994, -9.733, 2.23)"/>
 </g>
 <path fill="#ffffff" d="M 21.02 84.05 C 21.02 79.07 16.99 75.04 12.01 75.04 C 7.04 75.04 3 79.07 3 84.05 C 3 89.03 7.04 93.07 12.01 93.07 C 16.99 93.07 21.02 89.03 21.02 84.05 Z M 21.02 84.05 "/>
 <g clip-path="url(#clip-3)">

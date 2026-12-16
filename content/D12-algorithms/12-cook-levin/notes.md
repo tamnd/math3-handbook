@@ -12,7 +12,7 @@ The method of Davis and Putnam [@davis1960] and its backtracking form by Davis, 
 
 ## Where it goes
 
-D14 Computational Complexity treats space, the polynomial hierarchy and circuits, and proves more problems complete for their classes. F2 Mathematical Logic studies propositional formulas and the solvers based on DPLL. D15 Randomized Algorithms analyses random walks such as that of Schöning. C7 Combinatorial Optimization gives approximation algorithms for NP-hard problems, and D25 Probabilistically Checkable Proofs shows that some of them cannot be approximated well.
+D14 Computational Complexity treats space, the polynomial hierarchy and circuits, and proves more problems complete for their classes. F2 Logic studies propositional formulas and the solvers based on DPLL. D15 Randomized Algorithms analyses random walks such as that of Schöning. C7 Combinatorial Optimization gives approximation algorithms for NP-hard problems, and D25 Probabilistically Checkable Proofs shows that some of them cannot be approximated well.
 
 ## Other books
 
