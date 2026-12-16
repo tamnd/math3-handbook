@@ -7981,12 +7981,6 @@
     en: [bounded functions, bounded]
   home: S24/01-twelve-functions/05-twf-features
   prerequisites: [function-range]
-- id: end-behavior
-  term:
-    en: end behavior
-    vi: dáng điệu ở vô cực
-  home: S24/01-twelve-functions/05-twf-features
-  prerequisites: [horizontal-asymptote]
 # S24 Chapter 2
 - id: sum-of-functions
   term:
@@ -8012,14 +8006,6 @@
     en: [quotient of functions]
   home: S24/02-new-from-old/02-nfo-quotients
   prerequisites: [rational-function]
-- id: graph-hole
-  term:
-    en: hole in a graph
-    vi: lỗ trên đồ thị
-  forms:
-    en: [hole, holes]
-  home: S24/02-new-from-old/02-nfo-quotients
-  prerequisites: [quotient-of-functions]
 # S24 Chapter 3
 - id: absolute-value-inequality
   term:
