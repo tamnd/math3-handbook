@@ -48,7 +48,7 @@ The middle term is $-2\bar{x} \cdot \bar{x}$, and the last term is $\bar{x}^2$. 
 Since $\sigma^2 \geq 0$, the proposition also shows that the mean of the squares is at least the square of the mean.
 
 ::: example ex:sdv-shortcut (The waits with the shortcut)
-For the 299 waits, the mean of the squares is about 5421.67, and the mean is 72.314. So $\sigma^2 \approx 5421.67 - 72.314^2 \approx 192.30$, and $\sigma \approx 13.87$ minutes.
+For the 299 waits, the mean of the squares is about 5421.666, and the mean is about 72.3144. So $\sigma^2 \approx 5421.666 - 72.3144^2 \approx 192.30$, and $\sigma \approx 13.87$ minutes.
 :::
 
 ## A table of frequencies

@@ -7,7 +7,7 @@ This check tests the milestone of the book. You can compute and explain a confid
 ## Data and how it was collected
 
 1. A town wants to know what fraction of its adults use the bus. A clerk asks 500 people at bus stops. Name the bias in this sample, and say in which direction it pushes the result. Then describe a better way to choose 500 people.
-2. A study of 10000 adults finds that people who drink much coffee have more heart attacks than people who drink little. Smokers drink more coffee than other people. Explain why the study does not show that coffee causes heart attacks. Describe an experiment that could test the claim, and say why such an experiment is hard to do.
+2. A study of 10 000 adults finds that people who drink much coffee have more heart attacks than people who drink little. Smokers drink more coffee than other people. Explain why the study does not show that coffee causes heart attacks. Describe an experiment that could test the claim, and say why such an experiment is hard to do.
 
 ## One list of numbers
 

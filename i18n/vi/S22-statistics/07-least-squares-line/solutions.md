@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S22-statistics/07-least-squares-line/solutions.md
-source_hash: "65eca9b9"
+source_hash: "5a59b935"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,10 +102,10 @@ Tổng là $\sum (y_i - b x_i)^2 = b^2 \sum x_i^2 - 2b \sum x_i y_i + \sum y_i^2
 Viết $\hat{y}_i = \bar{y} + b(x_i - \bar{x})$. Khi đó $\sum \hat{y}_i e_i = \bar{y} \sum e_i + b \sum (x_i - \bar{x}) e_i$. Cả hai tổng đều bằng 0 theo @thm:lsl-residuals.
 :::
 
-::: hint exr:lsl-galton
-Hệ số góc bằng $r$ nhân với độ lệch chuẩn của những người con chia cho độ lệch chuẩn của trung bình của cha mẹ: $\frac{2}{3} = r \cdot \frac{\sigma}{\sigma / \sqrt{2}} = r\sqrt{2}$. Vậy $r = \frac{2}{3\sqrt{2}} = 0.47$. Về độ phân tán, hãy dùng @prop:lsl-split: các dự đoán có phương sai $r^2 \sigma^2$, và các phần dư thêm vào phương sai $(1 - r^2)\sigma^2$.
-:::
-
 ::: hint exr:lsl-mean-point
 Theo chứng minh của @thm:lsl-line, $Q(b) - Q(b^*) = n\sigma_x^2 (b - b^*)^2$. Trong @fig:lsl-slope, $n\sigma_x^2 = 10$ và $b^* = 4.5$, nên đường thẳng có hệ số góc 2 có tổng bình phương phần dư là $47.5 + 10 \cdot 6.25 = 110$.
+:::
+
+::: hint exr:lsl-galton
+Hệ số góc bằng $r$ nhân với độ lệch chuẩn của những người con chia cho độ lệch chuẩn của trung bình của cha mẹ: $\frac{2}{3} = r \cdot \frac{\sigma}{\sigma / \sqrt{2}} = r\sqrt{2}$. Vậy $r = \frac{2}{3\sqrt{2}} = 0.47$. Về độ phân tán, hãy dùng @prop:lsl-split: các dự đoán có phương sai $r^2 \sigma^2$, và các phần dư thêm vào phương sai $(1 - r^2)\sigma^2$.
 :::

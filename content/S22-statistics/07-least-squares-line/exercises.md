@@ -74,12 +74,12 @@ Some lines must pass through the origin, such as the line between a mass and its
 Prove that the predicted values and the residuals of the least-squares line satisfy $\sum_{i=1}^{n} \hat{y}_i e_i = 0$.
 :::
 
-::: exercise exr:lsl-galton {level=4 source=galton1886}
-Galton found that the deviation of an adult child from the mean height was on average about two thirds of the deviation of the mean of the two parents [@galton1886]. Suppose that the mean of the two parents has the standard deviation $\frac{\sigma}{\sqrt{2}}$, where $\sigma$ is the standard deviation of the children (an assumption for this exercise). Find $r$. Then explain why the regression effect does not make the children less spread than the parents.
-:::
-
 ::: exercise exr:lsl-mean-point {level=3}
 A line passes through the point of the means and has a slope $b$ different from the least-squares slope $b^*$. By how much is its residual sum of squares larger than that of the least-squares line? Use the formula for $Q(b)$ in the proof of @thm:lsl-line, and check it with the line of slope 2 in @fig:lsl-slope.
+:::
+
+::: exercise exr:lsl-galton {level=4 source=galton1886}
+Galton found that the deviation of an adult child from the mean height was on average about two thirds of the deviation of the mean of the two parents [@galton1886]. Suppose that the mean of the two parents has the standard deviation $\frac{\sigma}{\sqrt{2}}$, where $\sigma$ is the standard deviation of the children (an assumption for this exercise). Find $r$. Then explain why the regression effect does not make the children less spread than the parents.
 :::
 
 ## Talk about it

@@ -2,8 +2,8 @@ title: "Tương quan"
 budget: 24
 concepts: [positive-association, negative-association, data-correlation-coefficient, influential-point, ecological-correlation]
 figures: [s22-crr-opening, s22-crr-strength, s22-crr-quadrants, s22-crr-parabola, s22-crr-anscombe, s22-crr-outlier, s22-crr-ecological]
-sources: [freedman2007, diez2019, galton1888, pearson1896, anscombe1973, robinson1950, stigler1986, oconnor2003ga, oconnor2003pe]
+sources: [freedman2007, diez2019, galton1888, pearson1896, anscombe1973, robinson1950, stigler1986, oconnor2003ga, oconnor2003pe, galton1886]
 source: content/S22-statistics/06-correlation/chapter.yaml
-source_hash: "9c9df457"
+source_hash: "6ccedaad"
 translator: agent
 reviewed_by: ""

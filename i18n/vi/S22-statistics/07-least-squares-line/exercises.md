@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S22-statistics/07-least-squares-line/exercises.md
-source_hash: "3964338f"
+source_hash: "124ea43a"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,12 +78,12 @@ Một số đường thẳng phải đi qua gốc tọa độ, chẳng hạn đ�
 Chứng minh rằng các giá trị dự đoán và các phần dư của đường thẳng bình phương tối thiểu thỏa mãn $\sum_{i=1}^{n} \hat{y}_i e_i = 0$.
 :::
 
-::: exercise exr:lsl-galton {level=4 source=galton1886}
-Galton thấy rằng độ lệch của một người con đã trưởng thành so với chiều cao trung bình, tính trung bình, bằng khoảng hai phần ba độ lệch của trung bình của hai cha mẹ [@galton1886]. Giả sử trung bình của hai cha mẹ có độ lệch chuẩn $\frac{\sigma}{\sqrt{2}}$, trong đó $\sigma$ là độ lệch chuẩn của những người con (một giả thiết cho bài tập này). Hãy tìm $r$. Sau đó giải thích vì sao hiệu ứng hồi quy không làm cho những người con ít phân tán hơn cha mẹ.
-:::
-
 ::: exercise exr:lsl-mean-point {level=3}
 Một đường thẳng đi qua điểm trung bình và có hệ số góc $b$ khác với hệ số góc bình phương tối thiểu $b^*$. Tổng bình phương phần dư của nó lớn hơn của đường thẳng bình phương tối thiểu bao nhiêu? Hãy dùng công thức của $Q(b)$ trong chứng minh của @thm:lsl-line, và kiểm tra với đường thẳng có hệ số góc 2 trong @fig:lsl-slope.
+:::
+
+::: exercise exr:lsl-galton {level=4 source=galton1886}
+Galton thấy rằng độ lệch của một người con đã trưởng thành so với chiều cao trung bình, tính trung bình, bằng khoảng hai phần ba độ lệch của trung bình của hai cha mẹ [@galton1886]. Giả sử trung bình của hai cha mẹ có độ lệch chuẩn $\frac{\sigma}{\sqrt{2}}$, trong đó $\sigma$ là độ lệch chuẩn của những người con (một giả thiết cho bài tập này). Hãy tìm $r$. Sau đó giải thích vì sao hiệu ứng hồi quy không làm cho những người con ít phân tán hơn cha mẹ.
 :::
 
 ## Cùng trao đổi

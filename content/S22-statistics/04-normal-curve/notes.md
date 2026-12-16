@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Abraham de Moivre was born in France in 1667. As a Huguenot he had to leave the country, and he lived in London as a private tutor of mathematics [@oconnor2004m]. His book The Doctrine of Chances solved many problems with dice and other games, first appeared in 1718, with new editions in 1738 and 1756 [@oconnor2004m; @demoivre1738]. In a Latin pamphlet dated 13 November 1733 he found the normal curve as an approximation to the binomial distribution, the result behind @fig:nor-opening [@oconnor2004m]. He wanted to improve on the law of large numbers of Jacob Bernoulli. The later editions of his book give the result in English [@demoivre1738].
+Abraham de Moivre was born in France in 1667. As a Huguenot he had to leave the country, and he lived in London as a private tutor of mathematics [@oconnor2004m]. His book The Doctrine of Chances, which solved many problems with dice and other games, first appeared in 1718, with new editions in 1738 and 1756 [@oconnor2004m; @demoivre1738]. In a Latin pamphlet dated 13 November 1733 he found the normal curve as an approximation to the binomial distribution, the result behind @fig:nor-opening [@oconnor2004m]. He wanted to improve on the law of large numbers of Jacob Bernoulli. The later editions of his book give the result in English [@demoivre1738].
 
 In 1809 Carl Friedrich Gauss published a book on the orbits of the planets and comets. In it he assumed that the errors of astronomical measurements follow a normal curve, and he derived the method of least squares from this assumption [@gauss1809; @stigler1986]. For this reason the normal curve is also called the Gaussian curve. We meet least squares in Chapter 7.
 

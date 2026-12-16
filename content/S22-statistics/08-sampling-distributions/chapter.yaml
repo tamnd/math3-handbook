@@ -2,4 +2,4 @@ title: "Samples vary: sampling distributions"
 budget: 24
 concepts: [sample-proportion, sampling-distribution-school, independent-random-variables-school, standard-error-school, central-limit-theorem-school]
 figures: [s22-sdi-opening, s22-sdi-simulate, s22-sdi-sqrt, s22-sdi-dice, s22-sdi-skewed, s22-sdi-poll]
-sources: [freedman2007, diez2019, fischer2011, stigler1986]
+sources: [freedman2007, diez2019, fischer2011, stigler1986, demoivre1756, laplace1812, oconnor1999la, oconnor2004m, student1908]

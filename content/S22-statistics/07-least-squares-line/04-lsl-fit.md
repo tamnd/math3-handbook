@@ -51,7 +51,7 @@ Here $\hat{y}_i = \bar{y} + b(x_i - \bar{x})$. The deviations of $x$ add up to 0
 :::
 
 ::: example ex:lsl-r2 (The share for the drinks)
-For the drinks, $r^2 = 0.9662^2 = 0.934$. The temperature explains about 93% of the variance of the sales. The residual sum of squares is 623.6, against $12 \cdot 27.97^2 = 9390.7$ for the line $y = \bar{y}$. For the two tests of @ex:lsl-tests, $r^2 = 0.37$: the first test explains only about a third of the variance of the second.
+For the drinks, $r^2 = 0.9662^2 = 0.934$. The temperature explains about 93% of the variance of the sales. The residual sum of squares is 623.6, against $12\sigma_y^2 = 9390.7$ for the line $y = \bar{y}$. For the two tests of @ex:lsl-tests, $r^2 = 0.37$: the first test explains only about a third of the variance of the second.
 :::
 
 ::: pitfall pit:lsl-r2 (r squared is smaller than r)

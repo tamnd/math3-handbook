@@ -1,7 +1,7 @@
 ---
 title: "Độ lệch chuẩn của một dãy"
 source: content/S22-statistics/03-standard-deviation/02-sdv-sd.md
-source_hash: "cef2bca6"
+source_hash: "4415737d"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Số hạng giữa là $-2\bar{x} \cdot \bar{x}$, và số hạng cuối là $\b
 Vì $\sigma^2 \geq 0$, mệnh đề cũng cho thấy trung bình của các bình phương ít nhất bằng bình phương của trung bình.
 
 ::: example ex:sdv-shortcut (Các thời gian chờ với công thức rút gọn)
-Với 299 thời gian chờ, trung bình của các bình phương là khoảng 5421.67, và trung bình là 72.314. Vậy $\sigma^2 \approx 5421.67 - 72.314^2 \approx 192.30$, và $\sigma \approx 13.87$ phút.
+Với 299 thời gian chờ, trung bình của các bình phương là khoảng 5421.666, và trung bình là khoảng 72.3144. Vậy $\sigma^2 \approx 5421.666 - 72.3144^2 \approx 192.30$, và $\sigma \approx 13.87$ phút.
 :::
 
 ## Một bảng tần số

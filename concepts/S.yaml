@@ -5120,7 +5120,7 @@
 - id: rule-68-95-99-7
   term:
     en: 68-95-99.7 rule
-    vi: quy tắc 68-95-99.7
+    vi: quy tắc 68-95-99,7
   home: S22/04-normal-curve/04-nor-any
   prerequisites: [normal-curve]
 - id: continuity-correction-school

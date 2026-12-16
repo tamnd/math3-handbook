@@ -1,7 +1,7 @@
 ---
 title: Kiểm tra cột mốc
 source: content/S22-statistics/99-back/01-s22-milestone-check.md
-source_hash: "1f8d5c88"
+source_hash: "43fe63ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Bài kiểm tra này đánh giá cột mốc của cuốn sách. Bạn tính và
 ## Dữ liệu và cách thu thập dữ liệu
 
 1. Một thị trấn muốn biết bao nhiêu phần người lớn của mình đi xe buýt. Một nhân viên hỏi 500 người ở các trạm xe buýt. Hãy gọi tên sai lệch trong mẫu này, và nói nó đẩy kết quả theo hướng nào. Sau đó mô tả một cách tốt hơn để chọn 500 người.
-2. Một nghiên cứu trên 10000 người lớn thấy rằng những người uống nhiều cà phê bị đau tim nhiều hơn những người uống ít. Người hút thuốc uống nhiều cà phê hơn những người khác. Hãy giải thích vì sao nghiên cứu không cho thấy cà phê gây ra đau tim. Mô tả một thí nghiệm có thể kiểm tra khẳng định đó, và nói vì sao một thí nghiệm như vậy khó thực hiện.
+2. Một nghiên cứu trên 10 000 người lớn thấy rằng những người uống nhiều cà phê bị đau tim nhiều hơn những người uống ít. Người hút thuốc uống nhiều cà phê hơn những người khác. Hãy giải thích vì sao nghiên cứu không cho thấy cà phê gây ra đau tim. Mô tả một thí nghiệm có thể kiểm tra khẳng định đó, và nói vì sao một thí nghiệm như vậy khó thực hiện.
 
 ## Một dãy số liệu
 
@@ -20,7 +20,7 @@ Bài kiểm tra này đánh giá cột mốc của cuốn sách. Bạn tính và
 
 ## Đường cong chuẩn
 
-5. Giả sử chiều cao của phụ nữ trưởng thành ở một nước theo đường cong chuẩn với trung bình 163 cm và độ lệch chuẩn 7 cm. Bao nhiêu phần trăm phụ nữ có chiều cao từ 156 cm đến 177 cm? Hãy cho đáp án từ quy tắc 68-95-99.7 và từ bảng $\Phi$.
+5. Giả sử chiều cao của phụ nữ trưởng thành ở một nước theo đường cong chuẩn với trung bình 163 cm và độ lệch chuẩn 7 cm. Bao nhiêu phần trăm phụ nữ có chiều cao từ 156 cm đến 177 cm? Hãy cho đáp án từ quy tắc 68-95-99,7 và từ bảng $\Phi$.
 6. Ana được 82 điểm trong một bài kiểm tra có trung bình 70 và độ lệch chuẩn 8. Binh được 74 điểm trong một bài kiểm tra khác có trung bình 60 và độ lệch chuẩn 10. Kết quả nào tốt hơn khi so với các học sinh khác? Ở bài kiểm tra thứ ba, điểm số theo đường cong chuẩn với trung bình 500 và độ lệch chuẩn 100. Tìm điểm số ở bách phân vị thứ 90.
 
 ## Hai biến

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S22-statistics/04-normal-curve/notes.md
-source_hash: "d05bd497"
+source_hash: "de1406c7"
 translator: agent
 reviewed_by: ""
 ---

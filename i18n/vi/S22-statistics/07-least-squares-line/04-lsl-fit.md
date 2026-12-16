@@ -1,7 +1,7 @@
 ---
 title: "Đường thẳng khớp tốt đến mức nào?"
 source: content/S22-statistics/07-least-squares-line/04-lsl-fit.md
-source_hash: "9651bc1a"
+source_hash: "5c761fa5"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ tức là phương sai của các dự đoán cộng với phương sai của c�
 :::
 
 ::: example ex:lsl-r2 (Phần được giải thích của đồ uống)
-Với đồ uống, $r^2 = 0.9662^2 = 0.934$. Nhiệt độ giải thích khoảng 93% phương sai của doanh số. Tổng bình phương phần dư là 623.6, so với $12 \cdot 27.97^2 = 9390.7$ của đường thẳng $y = \bar{y}$. Với hai bài kiểm tra của @ex:lsl-tests, $r^2 = 0.37$: bài thứ nhất chỉ giải thích được khoảng một phần ba phương sai của bài thứ hai.
+Với đồ uống, $r^2 = 0.9662^2 = 0.934$. Nhiệt độ giải thích khoảng 93% phương sai của doanh số. Tổng bình phương phần dư là 623.6, so với $12\sigma_y^2 = 9390.7$ của đường thẳng $y = \bar{y}$. Với hai bài kiểm tra của @ex:lsl-tests, $r^2 = 0.37$: bài thứ nhất chỉ giải thích được khoảng một phần ba phương sai của bài thứ hai.
 :::
 
 ::: pitfall pit:lsl-r2 (r bình phương nhỏ hơn r)

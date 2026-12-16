@@ -33,7 +33,7 @@ Vẽ một hình phác cho mỗi phần.
 :::
 
 ::: exercise exr:nor-test-scores {level=1}
-Điểm của một bài kiểm tra theo một đường cong chuẩn có trung bình 100 và độ lệch chuẩn 15. Các số này là giả định. Dùng quy tắc 68-95-99.7 để tìm tỉ lệ điểm
+Điểm của một bài kiểm tra theo một đường cong chuẩn có trung bình 100 và độ lệch chuẩn 15. Các số này là giả định. Dùng quy tắc 68-95-99,7 để tìm tỉ lệ điểm
 
 (a) trên 130 (b) từ 85 đến 115 (c) dưới 70 (d) từ 100 đến 145.
 :::
@@ -69,13 +69,13 @@ Một dãy giả định có 10 giá trị 12, 15, 16, 18, 19, 20, 21, 22, 24 v�
 
 (a) Chứng tỏ rằng độ lệch chuẩn của nó, với số chia $n$, là $\sqrt{30} \approx 5.48$.
 
-(b) Bao nhiêu phần trăm các giá trị nằm trong phạm vi một và trong phạm vi hai độ lệch chuẩn quanh trung bình? So sánh với quy tắc 68-95-99.7.
+(b) Bao nhiêu phần trăm các giá trị nằm trong phạm vi một và trong phạm vi hai độ lệch chuẩn quanh trung bình? So sánh với quy tắc 68-95-99,7.
 
 (c) Dãy có gần chuẩn không? Điều gì làm cho việc quyết định ở đây khó khăn?
 :::
 
 ::: exercise exr:nor-rule-reverse {level=2}
-Một phân phối chuẩn có 95% giá trị nằm giữa 40 và 80, theo quy tắc 68-95-99.7. Tìm trung bình và độ lệch chuẩn của nó. Sau đó tìm tỉ lệ trên 70.
+Một phân phối chuẩn có 95% giá trị nằm giữa 40 và 80, theo quy tắc 68-95-99,7. Tìm trung bình và độ lệch chuẩn của nó. Sau đó tìm tỉ lệ trên 70.
 :::
 
 ::: exercise exr:nor-two-machines {level=2}

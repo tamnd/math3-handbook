@@ -98,10 +98,10 @@ The sum is $\sum (y_i - b x_i)^2 = b^2 \sum x_i^2 - 2b \sum x_i y_i + \sum y_i^2
 Write $\hat{y}_i = \bar{y} + b(x_i - \bar{x})$. Then $\sum \hat{y}_i e_i = \bar{y} \sum e_i + b \sum (x_i - \bar{x}) e_i$. Both sums are 0 by @thm:lsl-residuals.
 :::
 
-::: hint exr:lsl-galton
-The slope is $r$ times the standard deviation of the children over the standard deviation of the mean of the parents: $\frac{2}{3} = r \cdot \frac{\sigma}{\sigma / \sqrt{2}} = r\sqrt{2}$. So $r = \frac{2}{3\sqrt{2}} = 0.47$. For the spread, use @prop:lsl-split: the predictions have the variance $r^2 \sigma^2$, and the residuals add the variance $(1 - r^2)\sigma^2$.
-:::
-
 ::: hint exr:lsl-mean-point
 By the proof of @thm:lsl-line, $Q(b) - Q(b^*) = n\sigma_x^2 (b - b^*)^2$. In @fig:lsl-slope, $n\sigma_x^2 = 10$ and $b^* = 4.5$, so the line of slope 2 has the residual sum of squares $47.5 + 10 \cdot 6.25 = 110$.
+:::
+
+::: hint exr:lsl-galton
+The slope is $r$ times the standard deviation of the children over the standard deviation of the mean of the parents: $\frac{2}{3} = r \cdot \frac{\sigma}{\sigma / \sqrt{2}} = r\sqrt{2}$. So $r = \frac{2}{3\sqrt{2}} = 0.47$. For the spread, use @prop:lsl-split: the predictions have the variance $r^2 \sigma^2$, and the residuals add the variance $(1 - r^2)\sigma^2$.
 :::

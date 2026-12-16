@@ -4,7 +4,7 @@ title: "The normal curve"
 
 Toss a fair coin 100 times and count the heads. How likely is a count from 45 to 55? In S21 you met the binomial distribution, so you can write the answer as a sum of 11 terms:
 $$ P(45 \le X \le 55) = \sum_{k=45}^{55} \binom{100}{k} \left(\frac12\right)^{100} . $$
-Each term has a binomial coefficient with 30 digits or more. A computer gives the sum 0.7287. @fig:nor-opening shows the chances of 30 to 70 heads as bars of width 1, so that the area of each bar is its probability.
+Each term has a binomial coefficient with 29 or 30 digits. A computer gives the sum 0.7287. @fig:nor-opening shows the chances of 30 to 70 heads as bars of width 1, so that the area of each bar is its probability.
 
 ::: figure fig:nor-opening {fig=s22-nor-opening width=0.95}
 The chances of $k$ heads in 100 tosses of a fair coin, for $k = 30$ to 70. The darker bars are the counts from 45 to 55, with the total area 0.7287. The smooth curve is the normal curve with the mean 50 and the standard deviation 5.

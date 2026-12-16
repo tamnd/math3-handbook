@@ -14,7 +14,7 @@ reviewed_by: ""
 6. $\Phi(z)$ là diện tích dưới đường cong chuẩn tắc bên trái $z$. Diện tích bên phải $z$ là $1 - \Phi(z)$, diện tích giữa $a$ và $b$ là $\Phi(b) - \Phi(a)$, và $\Phi(-z) = 1 - \Phi(z)$.
 7. Đường cong chuẩn có trung bình $\mu$ và độ lệch chuẩn $\sigma$ là đồ thị của $\frac{1}{\sigma}\varphi\left(\frac{x - \mu}{\sigma}\right)$. Đó là đường cong chuẩn tắc được kéo giãn theo chiều ngang với hệ số $\sigma$, nén theo chiều cao với hệ số $\sigma$, và dịch chuyển $\mu$.
 8. Dưới đường cong này, diện tích bên trái $x$ là $\Phi\left(\frac{x - \mu}{\sigma}\right)$.
-9. Quy tắc 68-95-99.7: khoảng 68%, 95% và 99.7% của một phân phối chuẩn nằm trong phạm vi một, hai và ba độ lệch chuẩn quanh trung bình. Đúng 95% nằm trong phạm vi 1.96 độ lệch chuẩn.
+9. Quy tắc 68-95-99,7: khoảng 68%, 95% và 99.7% của một phân phối chuẩn nằm trong phạm vi một, hai và ba độ lệch chuẩn quanh trung bình. Đúng 95% nằm trong phạm vi 1.96 độ lệch chuẩn.
 10. Một phân phối nhị thức với $np \ge 10$ và $n(1 - p) \ge 10$ gần với một đường cong chuẩn. Với các số đếm, hãy dùng hiệu chỉnh liên tục: $P(a \le X \le b)$ là diện tích từ $a - \frac12$ đến $b + \frac12$.
 11. Một dãy dữ liệu gần chuẩn khi biểu đồ tần số ghép nhóm của nó có một đỉnh và gần đối xứng, và trung bình và trung vị của nó gần nhau. Ngoài ra, khoảng 68% và 95% các giá trị phải nằm trong phạm vi một và hai độ lệch chuẩn quanh trung bình.
 

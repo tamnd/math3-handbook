@@ -54,7 +54,7 @@ Một máy đóng gạo vào túi. Khối lượng của các túi theo một đ
 (c) Tỉ lệ có hơn 1016 g là bao nhiêu? Ở đây $z = \frac{16}{8} = 2$, và $1 - \Phi(2) = 0.0228$, khoảng 2.3%.
 :::
 
-## Quy tắc 68-95-99.7
+## Quy tắc 68-95-99,7
 
 ::: corollary cor:nor-rule (Trong phạm vi một, hai và ba độ lệch chuẩn)
 Với một phân phối chuẩn có trung bình $\mu$ và độ lệch chuẩn $\sigma$, và với $k > 0$, tỉ lệ nằm giữa $\mu - k\sigma$ và $\mu + k\sigma$ là $2\Phi(k) - 1$. Với $k = 1, 2, 3$, tỉ lệ này là $0.6827$, $0.9545$ và $0.9973$.
@@ -64,10 +64,10 @@ Với một phân phối chuẩn có trung bình $\mu$ và độ lệch chuẩn 
 Hai đầu có $z = \frac{(\mu \pm k\sigma) - \mu}{\sigma} = \pm k$. Theo @thm:nor-any, phần 3, và @prop:nor-rules, phần 4, tỉ lệ giữa chúng là $\Phi(k) - \Phi(-k) = 2\Phi(k) - 1$. Ba giá trị thu được từ $\Phi(1)$, $\Phi(2)$ và $\Phi(3)$ với nhiều chữ số hơn, như trong @ex:nor-middle.
 :::
 
-Làm tròn, đây là **quy tắc 68-95-99.7**: khoảng 68% của một phân phối chuẩn nằm trong phạm vi một độ lệch chuẩn quanh trung bình, khoảng 95% trong phạm vi hai, và khoảng 99.7% trong phạm vi ba (@fig:nor-rule). Quy tắc đúng với mọi đường cong chuẩn, bất kể trung bình và độ lệch chuẩn của nó.
+Làm tròn, đây là **quy tắc 68-95-99,7**: khoảng 68% của một phân phối chuẩn nằm trong phạm vi một độ lệch chuẩn quanh trung bình, khoảng 95% trong phạm vi hai, và khoảng 99.7% trong phạm vi ba (@fig:nor-rule). Quy tắc đúng với mọi đường cong chuẩn, bất kể trung bình và độ lệch chuẩn của nó.
 
 ::: figure fig:nor-rule {fig=s22-nor-rule width=0.95}
-Quy tắc 68-95-99.7. Dải đậm nhất, trong phạm vi một độ lệch chuẩn quanh trung bình, chứa 68% diện tích. Trong phạm vi hai độ lệch chuẩn có 95%, và trong phạm vi ba có 99.7%.
+Quy tắc 68-95-99,7. Dải đậm nhất, trong phạm vi một độ lệch chuẩn quanh trung bình, chứa 68% diện tích. Trong phạm vi hai độ lệch chuẩn có 95%, và trong phạm vi ba có 99.7%.
 :::
 
 ::: example ex:nor-rule-rice (Quy tắc cho các túi gạo)
@@ -79,7 +79,7 @@ Quy tắc nói “khoảng 95% trong phạm vi 2 độ lệch chuẩn”. Tỉ l
 :::
 
 ::: check chk:nor-any
-1. Chiều cao trong một nhóm lớn theo một đường cong chuẩn có trung bình 170 cm và độ lệch chuẩn 7 cm. Tỉ lệ cao hơn 184 cm là bao nhiêu? Dùng quy tắc 68-95-99.7.
+1. Chiều cao trong một nhóm lớn theo một đường cong chuẩn có trung bình 170 cm và độ lệch chuẩn 7 cm. Tỉ lệ cao hơn 184 cm là bao nhiêu? Dùng quy tắc 68-95-99,7.
 2. Với cùng nhóm đó, hãy tìm tỉ lệ từ 163 cm đến 180.5 cm bằng bảng.
 3. Đường cong chuẩn với $\sigma = 0.5$ có đỉnh ở độ cao $\frac{2}{\sqrt{2\pi}} \approx 0.80$. Giải thích vì sao đây không phải là một sai sót, dù nó lớn hơn đỉnh của đường cong chuẩn tắc.
 :::
