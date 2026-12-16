@@ -35,7 +35,7 @@ title: Solutions
 
 ::: answer chk:logl-tables
 1. $\log 2.93 \approx 0.4669$ and $\log 0.0293 \approx -2 + 0.4669 = -1.5331$.
-2. $0.3424 + 0.3979 = 0.7403$. This is $\log 5.5$ to four decimals, because $2.2 \cdot 2.5 = 5.5$.
+2. $0.3424 + 0.3979 = 0.7403$. This is $\log 5.5$, because $2.2 \cdot 2.5 = 5.5$. The last decimal differs from $0.7404$ by 1, because each value of the table is rounded.
 3. $3 \cdot 2.5 = 7.5$.
 4. The mark $x$ is at the distance $k \log x$. From 1 to 2 the distance is $0.301\,k$, and from 9 to 10 it is $0.046\,k$. Equal lengths on the scale are equal ratios, not equal differences.
 :::
