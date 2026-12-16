@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.53pt" height="172.42pt" viewBox="0 0 376.53 172.42">
-<!-- figure c1-nle-opening from figs/C1/c1-nle-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "c1-nle-opening", "source": "figs/C1/c1-nle-opening.py", "function": "opening", "labels": [], "sha256": "2f6b415414e22dcbb1465968cea527ce5c0c7a5054b550d0596563f208b87810", "alt": "The graph of y = x^3 - 2x - 5 for x from 1.9 to 3.1, rising from about -2 to about 18. From the point of the graph above x = 3 a tangent goes down to the x-axis at 2.36; from there a dashed line goes up to the graph and the next tangent meets the axis at 2.127, then 2.095, next to the root 2.0946. Below the axis five bars show the bisection intervals [2, 3], [2, 2.5], [2, 2.25], [2, 2.125] and [2.0625, 2.125]."}</metadata>
+<!-- figure c1-nle-opening from figs/C1/c1-nle-opening.py, function opening; fig:nle-opening -->
+<metadata id="m3-figure">{"name": "c1-nle-opening", "source": "figs/C1/c1-nle-opening.py", "function": "opening", "labels": ["fig:nle-opening"], "sha256": "2f6b415414e22dcbb1465968cea527ce5c0c7a5054b550d0596563f208b87810", "alt": "The graph of y = x^3 - 2x - 5 for x from 1.9 to 3.1, rising from about -2 to about 18. From the point of the graph above x = 3 a tangent goes down to the x-axis at 2.36; from there a dashed line goes up to the graph and the next tangent meets the axis at 2.127, then 2.095, next to the root 2.0946. Below the axis five bars show the bisection intervals [2, 3], [2, 2.5], [2, 2.25], [2, 2.125] and [2.0625, 2.125]."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.79pt" height="171.61pt" viewBox="0 0 365.79 171.61">
-<!-- figure c1-nle-orders from figs/C1/c1-nle-orders.py, function orders; no label -->
-<metadata id="m3-figure">{"name": "c1-nle-orders", "source": "figs/C1/c1-nle-orders.py", "function": "orders", "labels": [], "sha256": "a34debc7c783324c5d354e14dc6cd6be6e6dce32ad0c6ff320597cad7a1e3fdb", "alt": "A plot of the error against the number of evaluations of f, from 0 to 36, on a scale of powers of ten from 10^-17 to 1. Bisection falls along a straight line with slope log10 2 per evaluation and reaches about 10^-10 at 36. Regula falsi falls along a steeper straight line and reaches 10^-15 near 35. The Illinois, secant and Newton curves bend down ever faster and reach the root within 8 to 14 evaluations; Brent's points, drawn as dots, do the same in 8."}</metadata>
+<!-- figure c1-nle-orders from figs/C1/c1-nle-orders.py, function orders; fig:nle-orders -->
+<metadata id="m3-figure">{"name": "c1-nle-orders", "source": "figs/C1/c1-nle-orders.py", "function": "orders", "labels": ["fig:nle-orders"], "sha256": "a34debc7c783324c5d354e14dc6cd6be6e6dce32ad0c6ff320597cad7a1e3fdb", "alt": "A plot of the error against the number of evaluations of f, from 0 to 36, on a scale of powers of ten from 10^-17 to 1. Bisection falls along a straight line with slope log10 2 per evaluation and reaches about 10^-10 at 36. Regula falsi falls along a steeper straight line and reaches 10^-15 near 35. The Illinois, secant and Newton curves bend down ever faster and reach the root within 8 to 14 evaluations; Brent's points, drawn as dots, do the same in 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

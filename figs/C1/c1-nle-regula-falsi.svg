@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.25pt" height="165.22pt" viewBox="0 0 376.25 165.22">
-<!-- figure c1-nle-regula-falsi from figs/C1/c1-nle-regula-falsi.py, function regula; no label -->
-<metadata id="m3-figure">{"name": "c1-nle-regula-falsi", "source": "figs/C1/c1-nle-regula-falsi.py", "function": "regula", "labels": [], "sha256": "7b75a46ad2c7e24fd32569538bec994e282a75ecc127ff4c627cdcc7d5398d8f", "alt": "The graph of y = x^3 - 2x - 5 from x = 1.95 to 3.05. Three chords in ink go from the point (3, 16) to the points of the graph above 2, 2.059 and 2.081, and cut the x-axis at 2.059, 2.081 and 2.090, all left of the root 2.0946. A dashed chord from (3, 8), half of 16, to the point above 2.081 cuts the axis at 2.098, right of the root."}</metadata>
+<!-- figure c1-nle-regula-falsi from figs/C1/c1-nle-regula-falsi.py, function regula; fig:nle-regula-falsi -->
+<metadata id="m3-figure">{"name": "c1-nle-regula-falsi", "source": "figs/C1/c1-nle-regula-falsi.py", "function": "regula", "labels": ["fig:nle-regula-falsi"], "sha256": "7b75a46ad2c7e24fd32569538bec994e282a75ecc127ff4c627cdcc7d5398d8f", "alt": "The graph of y = x^3 - 2x - 5 from x = 1.95 to 3.05. Three chords in ink go from the point (3, 16) to the points of the graph above 2, 2.059 and 2.081, and cut the x-axis at 2.059, 2.081 and 2.090, all left of the root 2.0946. A dashed chord from (3, 8), half of 16, to the point above 2.081 cuts the axis at 2.098, right of the root."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

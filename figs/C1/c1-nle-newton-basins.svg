@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="211.64pt" height="211.64pt" viewBox="0 0 211.64 211.64">
-<!-- figure c1-nle-newton-basins from figs/C1/c1-nle-newton-basins.py, function basins; no label -->
-<metadata id="m3-figure">{"name": "c1-nle-newton-basins", "source": "figs/C1/c1-nle-newton-basins.py", "function": "basins", "labels": [], "sha256": "9b1cf74aae1736c08c40ea88c893957ba65781ff264e2c9aaf86429a0ac0dbc7", "alt": "A square picture of the complex plane from -1.6 to 1.6 in both directions, in three colours. Each colour fills the region of starting points from which Newton's method goes to one of the cube roots of 1, marked by dots at 1 and at -1/2 plus or minus 0.866 i. Each root has a large region around it, and the three regions meet along three lines of tiny blobs of all three colours, which repeat at smaller and smaller scales."}</metadata>
+<!-- figure c1-nle-newton-basins from figs/C1/c1-nle-newton-basins.py, function basins; fig:nle-newton-basins -->
+<metadata id="m3-figure">{"name": "c1-nle-newton-basins", "source": "figs/C1/c1-nle-newton-basins.py", "function": "basins", "labels": ["fig:nle-newton-basins"], "sha256": "9b1cf74aae1736c08c40ea88c893957ba65781ff264e2c9aaf86429a0ac0dbc7", "alt": "A square picture of the complex plane from -1.6 to 1.6 in both directions, in three colours. Each colour fills the region of starting points from which Newton's method goes to one of the cube roots of 1, marked by dots at 1 and at -1/2 plus or minus 0.866 i. Each root has a large region around it, and the three regions meet along three lines of tiny blobs of all three colours, which repeat at smaller and smaller scales."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.09pt" height="176.43pt" viewBox="0 0 367.09 176.43">
-<!-- figure c1-nle-cobweb-orders from figs/C1/c1-nle-cobweb-orders.py, function cobweb; no label -->
-<metadata id="m3-figure">{"name": "c1-nle-cobweb-orders", "source": "figs/C1/c1-nle-cobweb-orders.py", "function": "cobweb", "labels": [], "sha256": "12e8faaff0eb81b879e4f1ca9b56a41e9b148c62ce087abdb3a9e714eb7fbbe4", "alt": "Two square plots over [0, 1.05] with the diagonal y = x. Left: the curve y = cos x and a cobweb from x = 1 that spirals in to the crossing at 0.739, with the steps changing sides. Right: the curve of Newton's map, flat where it meets the diagonal at 0.739, and a cobweb from 0 that goes to 1, then 0.750, then onto the fixed point."}</metadata>
+<!-- figure c1-nle-cobweb-orders from figs/C1/c1-nle-cobweb-orders.py, function cobweb; fig:nle-cobweb-orders -->
+<metadata id="m3-figure">{"name": "c1-nle-cobweb-orders", "source": "figs/C1/c1-nle-cobweb-orders.py", "function": "cobweb", "labels": ["fig:nle-cobweb-orders"], "sha256": "12e8faaff0eb81b879e4f1ca9b56a41e9b148c62ce087abdb3a9e714eb7fbbe4", "alt": "Two square plots over [0, 1.05] with the diagonal y = x. Left: the curve y = cos x and a cobweb from x = 1 that spirals in to the crossing at 0.739, with the steps changing sides. Right: the curve of Newton's map, flat where it meets the diagonal at 0.739, and a cobweb from 0 that goes to 1, then 0.750, then onto the fixed point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

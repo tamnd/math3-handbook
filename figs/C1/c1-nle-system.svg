@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.37pt" height="169.23pt" viewBox="0 0 369.37 169.23">
-<!-- figure c1-nle-system from figs/C1/c1-nle-system.py, function system; no label -->
-<metadata id="m3-figure">{"name": "c1-nle-system", "source": "figs/C1/c1-nle-system.py", "function": "system", "labels": [], "sha256": "11feb5f186b277d94847e8fbc9fc58db647fb3b21321d4c8d9c28d2c1e48d14a", "alt": "Two panels. Left: the circle of radius 2 about the origin and the parabola y = x^2 - 1, which cross at two points, about (1.517, 1.303) and (-1.517, 1.303), with a small box around the right one. Right: the box enlarged, from x = 0.9 to 1.8. Arrows go from the start (1, 1) to (1.667, 1.333), then to (1.524, 1.303), then onto the crossing."}</metadata>
+<!-- figure c1-nle-system from figs/C1/c1-nle-system.py, function system; fig:nle-system -->
+<metadata id="m3-figure">{"name": "c1-nle-system", "source": "figs/C1/c1-nle-system.py", "function": "system", "labels": ["fig:nle-system"], "sha256": "11feb5f186b277d94847e8fbc9fc58db647fb3b21321d4c8d9c28d2c1e48d14a", "alt": "Two panels. Left: the circle of radius 2 about the origin and the parabola y = x^2 - 1, which cross at two points, about (1.517, 1.303) and (-1.517, 1.303), with a small box around the right one. Right: the box enlarged, from x = 0.9 to 1.8. Arrows go from the start (1, 1) to (1.667, 1.333), then to (1.524, 1.303), then onto the crossing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

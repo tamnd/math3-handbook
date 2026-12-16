@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.53pt" height="147.72pt" viewBox="0 0 369.53 147.72">
-<!-- figure c1-nle-deflation from figs/C1/c1-nle-deflation.py, function deflation; no label -->
-<metadata id="m3-figure">{"name": "c1-nle-deflation", "source": "figs/C1/c1-nle-deflation.py", "function": "deflation", "labels": [], "sha256": "f767a9a95b15d4a0a3dc5f73095c9ea678b9702d636f5b0d74ed94a58e7ea122", "alt": "A plot of the relative error of the computed root 2^-k against k from 1 to 14, on a scale of powers of ten from 10^-17 to 1. With the small roots found first (solid) every error stays near 10^-15. With the large roots found first (dashed) the error climbs by about three powers of ten per root, from 10^-12 at k = 3 to 10^-3 at k = 6, and sits at the top of the plot from k = 7 on."}</metadata>
+<!-- figure c1-nle-deflation from figs/C1/c1-nle-deflation.py, function deflation; fig:nle-deflation -->
+<metadata id="m3-figure">{"name": "c1-nle-deflation", "source": "figs/C1/c1-nle-deflation.py", "function": "deflation", "labels": ["fig:nle-deflation"], "sha256": "f767a9a95b15d4a0a3dc5f73095c9ea678b9702d636f5b0d74ed94a58e7ea122", "alt": "A plot of the relative error of the computed root 2^-k against k from 1 to 14, on a scale of powers of ten from 10^-17 to 1. With the small roots found first (solid) every error stays near 10^-15. With the large roots found first (dashed) the error climbs by about three powers of ten per root, from 10^-12 at k = 3 to 10^-3 at k = 6, and sits at the top of the plot from k = 7 on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
