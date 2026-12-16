@@ -284,3 +284,94 @@
   home: G1/02-maps-and-homeomorphisms/05-tmap-initial-final
   prerequisites: [topology, top-continuous-map]
   mathlib: TopologicalSpace.coinduced
+# G1 Topology, Chapter 3: Subspaces, products and quotients.
+# subspace-topology generalizes relatively-open (N3); the schema has no generalizes field, so relatively-open is a prerequisite.
+- id: subspace-topology
+  term:
+    en: subspace topology
+    vi: tô pô con
+  forms:
+    en: [topological subspace]
+    vi: [không gian con tô pô]
+  home: G1/03-subspaces-products-quotients/01-spq-subspaces
+  prerequisites: [topology, initial-topology, relatively-open]
+  mathlib: instTopologicalSpaceSubtype
+# product-topology generalizes product-metric (N3); the schema has no generalizes field, so product-metric is a prerequisite.
+- id: product-topology
+  term:
+    en: product topology
+    vi: tô pô tích
+  forms:
+    en: [product of spaces, product space]
+    vi: [không gian tích]
+  home: G1/03-subspaces-products-quotients/02-spq-products
+  prerequisites: [initial-topology, cartesian-product, indexed-family, product-metric]
+  mathlib: Pi.topologicalSpace
+- id: box-topology
+  term:
+    en: box topology
+    vi: tô pô hộp
+  forms:
+    en: []
+    vi: []
+  home: G1/03-subspaces-products-quotients/02-spq-products
+  prerequisites: [product-topology, topology-basis]
+- id: quotient-topology
+  term:
+    en: quotient topology
+    vi: tô pô thương
+  forms:
+    en: [quotient space, quotient spaces]
+    vi: [không gian thương]
+  home: G1/03-subspaces-products-quotients/03-spq-quotients
+  prerequisites: [final-topology, equivalence-relation, quotient-set]
+  mathlib: instTopologicalSpaceQuotient
+- id: top-quotient-map
+  term:
+    en: quotient map
+    vi: ánh xạ thương
+  forms:
+    en: [quotient maps]
+    vi: []
+  home: G1/03-subspaces-products-quotients/03-spq-quotients
+  prerequisites: [quotient-topology, top-continuous-map]
+  mathlib: Topology.IsQuotientMap
+- id: wedge-sum
+  term:
+    en: wedge sum
+    vi: tổng nêm
+  forms:
+    en: [wedge]
+    vi: []
+  home: G1/03-subspaces-products-quotients/04-spq-gluing
+  prerequisites: [quotient-topology]
+- id: adjunction-space
+  term:
+    en: adjunction space
+    vi: không gian dán
+  forms:
+    en: [adjunction spaces]
+    vi: []
+  home: G1/03-subspaces-products-quotients/04-spq-gluing
+  prerequisites: [quotient-topology, subspace-topology]
+# The group concepts of A3 are not in the prerequisite closure of G1, so topological-group does not list group.
+- id: topological-group
+  term:
+    en: topological group
+    vi: nhóm tô pô
+  forms:
+    en: [topological groups]
+    vi: []
+  home: G1/03-subspaces-products-quotients/05-spq-groups
+  prerequisites: [product-topology, top-continuous-map]
+  mathlib: IsTopologicalGroup
+- id: orbit-space
+  term:
+    en: orbit space
+    vi: không gian quỹ đạo
+  forms:
+    en: [orbit spaces]
+    vi: []
+  home: G1/03-subspaces-products-quotients/05-spq-groups
+  prerequisites: [quotient-topology, topological-group]
+  mathlib: MulAction.orbitRel.Quotient

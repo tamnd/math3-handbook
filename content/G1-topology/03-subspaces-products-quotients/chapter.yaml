@@ -1,0 +1,5 @@
+title: Subspaces, products and quotients
+budget: 30
+concepts: [subspace-topology, product-topology, box-topology, quotient-topology, top-quotient-map, wedge-sum, adjunction-space, topological-group, orbit-space]
+figures: [g1-spq-opening, g1-spq-subspace, g1-spq-product-basis, g1-spq-box, g1-spq-gluing-words, g1-spq-torus, g1-spq-mobius, g1-spq-collapse, g1-spq-wedge, g1-spq-two-origins]
+sources: [tychonoff1930, listing1862, mobius1865, munkres2000, mathlib2026]

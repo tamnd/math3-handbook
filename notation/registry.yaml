@@ -879,6 +879,9 @@ symbols:
     meaning: or (inclusive), the disjunction of two statements
     concept: disjunction
     volume: F1
+    local:
+      - meaning: the wedge sum of two spaces, glued at a point
+        scope: G1
   - latex: '. \Rightarrow .'
     meaning: if ... then, the implication between two statements
     concept: implication
@@ -3169,4 +3172,29 @@ symbols:
   - latex: '\mathbb{R}_{\ell}'
     meaning: the Sorgenfrey line, the real line with the half-open intervals [a, b) as a basis
     concept: sorgenfrey-line
+    volume: G1
+  # G1 Topology, Chapter 3
+  - latex: '\prod_i X_i'
+    meaning: the product of the spaces X_i
+    concept: product-topology
+    volume: G1
+  - latex: 'X/{\sim}'
+    meaning: the quotient of a space X by an equivalence relation
+    concept: quotient-topology
+    volume: G1
+  - latex: 'X/A'
+    meaning: the space X with the subset A collapsed to a point
+    concept: quotient-topology
+    volume: G1
+  - latex: 'X \sqcup Y'
+    meaning: the disjoint union of the spaces X and Y
+    concept: adjunction-space
+    volume: G1
+  - latex: 'X/G'
+    meaning: the orbit space of a group G acting on X
+    concept: orbit-space
+    volume: G1
+  - latex: '\mathbb{R}P^n'
+    meaning: the real projective space of dimension n
+    concept: orbit-space
     volume: G1
