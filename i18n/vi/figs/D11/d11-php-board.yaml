@@ -1,0 +1,4 @@
+# The labels of figs/D11/d11-php-board.py in Vietnamese.
+'the path has 6 steps': 'đường đi có 6 bước'
+'from 1 to 64 it climbs 63, so some step': 'từ 1 đến 64 nó tăng 63, nên có một bước'
+'climbs at least 63/6; here 12 to 57': 'tăng ít nhất 63/6; ở đây từ 12 lên 57'

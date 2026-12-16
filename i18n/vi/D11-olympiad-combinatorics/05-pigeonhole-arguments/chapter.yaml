@@ -1,0 +1,9 @@
+title: "Lập luận chuồng bồ câu ở trình độ Olympic"
+budget: 28
+concepts: []
+figures: [d11-php-opening, d11-php-board, d11-php-circle, d11-php-grid, d11-php-square-points, d11-php-blichfeldt, d11-php-schur, d11-php-patterns]
+sources: [engel1998, zeitz2017, imo1972, imo2001, imo1985, imo1978, blichfeldt1914, minkowski1896, egz1961, erdos1935, raney1960, dvoretzky1947, schur1916, heule2018]
+source: content/D11-olympiad-combinatorics/05-pigeonhole-arguments/chapter.yaml
+source_hash: "0dd9e4b5"
+translator: agent
+reviewed_by: ""

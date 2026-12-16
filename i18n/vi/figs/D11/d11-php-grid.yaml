@@ -1,0 +1,7 @@
+# The labels of figs/D11/d11-php-grid.py in Vietnamese.
+'$\text{girl } g$': '$\text{bạn nữ } g$'
+'$\text{boy } b$': '$\text{bạn nam } b$'
+'11 cells: a problem solved by at least 3 boys': '11 ô: một bài được ít nhất 3 bạn nam giải'
+'each row has at least 11 such cells': 'mỗi hàng có ít nhất 11 ô như vậy'
+'this column has 10 white cells,': 'cột này có 10 ô trắng,'
+'but needs 11 for problems solved by 3 girls': 'nhưng cần 11 cho các bài được 3 bạn nữ giải'
