@@ -1,0 +1,24 @@
+code: A4
+title: Vành
+slug: rings
+level: undergraduate
+year: 2
+budget: 400
+prerequisites: [A2, A3]
+lean_lib: A4
+chapters:
+  - 01-rings-ideals
+  - 02-quotient-rings
+  - 03-domains-fractions
+  - 04-factorization-domains
+  - 05-polynomial-rings
+  - 06-irreducibility
+  - 07-chinese-remainder-rings
+  - 08-modules
+  - 09-pid-modules
+  - 10-canonical-forms
+  - 11-noetherian-rings
+source: content/A4-rings/volume.yaml
+source_hash: "2d31c161"
+translator: agent
+reviewed_by: ""
