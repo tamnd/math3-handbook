@@ -1,0 +1,9 @@
+title: "Thừa số và bội"
+budget: 18
+concepts: [multiple-of-number, factor-pair, divisible, common-multiple-of-numbers, common-factor]
+figures: [s4-fmul-opening, s4-fmul-hops, s4-fmul-rows, s4-fmul-sum, s4-fmul-rectangles, s4-fmul-rainbow, s4-fmul-hundred, s4-fmul-tens, s4-fmul-two-lines, s4-fmul-venn, s4-fmul-game, s4-fmul-practice]
+sources: [joyce1996d, vandewalle2019]
+source: content/S4-big-numbers/08-factors-and-multiples/chapter.yaml
+source_hash: "9ee69f11"
+translator: agent
+reviewed_by: ""
