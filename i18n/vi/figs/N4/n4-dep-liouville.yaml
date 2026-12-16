@@ -1,0 +1,3 @@
+# The labels of figs/N4/n4-dep-liouville.py in Vietnamese.
+'(a)~$v'' = -\sin x$, area constant': '(a)~$v'' = -\sin x$, diện tích không đổi'
+'(b)~$v'' = -\sin x - 0.4v$, area $\times e^{-0.4t}$': '(b)~$v'' = -\sin x - 0.4v$, diện tích $\times e^{-0.4t}$'
