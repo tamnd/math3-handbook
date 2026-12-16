@@ -1,7 +1,7 @@
 ---
 title: Công thức phương sai có điều kiện
 source: content/P1-probability/08-conditional-expectation/04-ce-variance.md
-source_hash: "41b93cd5"
+source_hash: "c2e45a11"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ Giờ lấy kỳ vọng của $\mathbb{E}[Y^2 \mid X] = v(X) + g(X)^2$. Quy tắ
 $$ \mathbb{E}[Y^2] = \mathbb{E}[v(X)] + \mathbb{E}[g(X)^2] . $$
 Quy tắc tháp cũng cho $\mathbb{E}[g(X)] = \mathbb{E}[Y]$. Trừ $\mathbb{E}[Y]^2 = \mathbb{E}[g(X)]^2$ ở cả hai vế, và dùng @prop:variance-formula hai lần:
 $$ \operatorname{Var}(Y) = \mathbb{E}[v(X)] + \mathbb{E}[g(X)^2] - \mathbb{E}[g(X)]^2 = \mathbb{E}[v(X)] + \operatorname{Var}(g(X)) . $$
+:::
+
+::: lean thm:total-variance
 :::
 
 Hai số hạng có tên trong thống kê. $\mathbb{E}[\operatorname{Var}(Y \mid X)]$ là phương sai trong nhóm, và $\operatorname{Var}(\mathbb{E}[Y \mid X])$ là phương sai giữa các nhóm. Phương pháp phân tích phương sai so sánh hai phần này.

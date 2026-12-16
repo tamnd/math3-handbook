@@ -1,7 +1,7 @@
 ---
 title: Định nghĩa tổng quát
 source: content/P1-probability/08-conditional-expectation/06-ce-general.md
-source_hash: "73ffb787"
+source_hash: "e889cb8f"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ \mathbb{E}\big[(Z_1 - Z_2) \, \mathbf{1}_{\{X \in B\}}\big] = \mathbb{E}\big[
 Biến $D = (Z_1 - Z_2) \mathbf{1}_{\{X \in B\}}$ không âm và có kỳ vọng 0. Theo bất đẳng thức Markov (@thm:markov-inequality), $\mathbb{P}(D \ge \frac1n) \le n \, \mathbb{E}[D] = 0$ với mọi $n$, và theo tính liên tục của xác suất, $\mathbb{P}(D > 0) = 0$. Nhưng $D > 0$ đúng khi $Z_1 > Z_2$. Vậy $\mathbb{P}(Z_1 > Z_2) = 0$, và tương tự $\mathbb{P}(Z_2 > Z_1) = 0$.
 
 Với câu cuối, $\mathbb{E}[Y \mid X] = g(X)$ là một hàm Borel của $X$, và tính chất 2 là trường hợp $h = \mathbf{1}_B$ của @thm:tower-rule, như ta đã thấy ở trên.
+:::
+
+::: lean thm:conditional-expectation-exists
 :::
 
 Tính duy nhất có cái giá của nó. Một kỳ vọng có điều kiện chỉ được xác định sai khác một biến cố có xác suất 0. Vậy ta có thể thay đổi $g$ trên một tập $B$ với $\mathbb{P}(X \in B) = 0$, và ta được một phiên bản khác của $\mathbb{E}[Y \mid X]$. Đây là lý do ta có thể đặt $g(x) = 0$ ở chỗ $f_X(x) = 0$ trong Mục 3. Các đẳng thức giữa các kỳ vọng có điều kiện, như $\mathbb{E}[Y \mid X] = \mathbb{E}[Y]$ với $X$ và $Y$ độc lập, đúng với xác suất 1, không phải tại mọi kết cục.

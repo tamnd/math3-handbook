@@ -1,7 +1,7 @@
 ---
 title: Lấy điều kiện theo một biến rời rạc
 source: content/P1-probability/08-conditional-expectation/01-ce-discrete.md
-source_hash: "a0f7039f"
+source_hash: "9920125a"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Cho $p_X(x) > 0$. Khi đó $p_{Y \mid X}(y \mid x) \ge 0$ với mọi $y$, và $
 
 ::: proof
 Mỗi số hạng là thương của một xác suất và một số dương, nên nó không âm. Các biến cố $\{X = x, Y = y\}$ với các giá trị $y$ của $Y$ rời nhau, và hợp của chúng là $\{X = x\}$. Theo tính cộng tính đếm được, $\sum_y p_{X,Y}(x, y) = p_X(x)$; đây là công thức của phân phối biên trong @def:marginal. Chia cho $p_X(x)$.
+:::
+
+::: lean prop:ce-conditional-pmf
 :::
 
 Cùng chứng minh đó cho thấy nhiều hơn. Theo @thm:conditional-is-probability, $A \mapsto \mathbb{P}(A \mid X = x)$ là một độ đo xác suất, và $p_{Y \mid X}(\cdot \mid x)$ là hàm khối xác suất của $Y$ theo độ đo đó. Vậy mọi quy tắc của Chương 3 và 4 đều đúng cho phân phối có điều kiện, với $\mathbb{P}(\cdot \mid X = x)$ thay cho $\mathbb{P}$.

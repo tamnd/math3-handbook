@@ -1,7 +1,7 @@
 ---
 title: Dự đoán tốt nhất
 source: content/P1-probability/08-conditional-expectation/05-ce-best-predictor.md
-source_hash: "42c26edf"
+source_hash: "0bc8bdae"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ \mathbb{E}\big[(Y - h(X))^2\big] = \mathbb{E}\big[(Y - g(X))^2\big] + 2 \, \m
 Còn phải chỉ ra rằng số hạng ở giữa bằng 0. Theo bất đẳng thức Cauchy-Schwarz (@thm:cauchy-schwarz-expectation), $\mathbb{E}[|Y - g(X)| \, |k(X)|]$ hữu hạn. Vậy trong trường hợp rời rạc, chuỗi kép dưới đây hội tụ tuyệt đối, và ta có thể cộng nó theo $y$ trước:
 $$ \mathbb{E}\big[(Y - g(X)) \, k(X)\big] = \sum_x k(x) \sum_y (y - g(x)) \, p_{X,Y}(x, y) = \sum_x k(x) \, p_X(x) \big(g(x) - g(x)\big) = 0 , $$
 vì $\sum_y y \, p_{X,Y}(x, y) = g(x) \, p_X(x)$ và $\sum_y p_{X,Y}(x, y) = p_X(x)$. Trường hợp có mật độ cũng vậy với các tích phân lặp. Số hạng thứ hai $\mathbb{E}[k(X)^2]$ bằng 0 chỉ khi $k(X) = 0$ với xác suất 1. Cuối cùng, $\mathbb{E}[(Y - g(X))^2] = \mathbb{E}\big[\mathbb{E}[(Y - g(X))^2 \mid X]\big] = \mathbb{E}[\operatorname{Var}(Y \mid X)]$ theo quy tắc tháp và @def:conditional-variance.
+:::
+
+::: lean thm:best-predictor
 :::
 
 Số hạng ở giữa của chứng minh nói rằng sai số $Y - \mathbb{E}[Y \mid X]$ không tương quan với mọi hàm của $X$ có mômen bậc hai hữu hạn.

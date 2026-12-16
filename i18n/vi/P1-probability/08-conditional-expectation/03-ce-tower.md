@@ -1,7 +1,7 @@
 ---
 title: Kỳ vọng có điều kiện như một biến ngẫu nhiên
 source: content/P1-probability/08-conditional-expectation/03-ce-tower.md
-source_hash: "e1cd73e5"
+source_hash: "2461a8a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Trường hợp có mật độ. Cùng phép tính chạy được với tích p
 $$ \int |h(x)| \, f_X(x) \int |y| \, f_{Y \mid X}(y \mid x) \, dy \, dx \le c \int \!\! \int |y| \, f_{X,Y}(x, y) \, dy \, dx = c \, \mathbb{E}[|Y|] < \infty . $$
 Lấy $h = 1$ ở đây. Tích phân ngoài hữu hạn, nên tích phân trong hữu hạn với mọi $x$ có $f_X(x) > 0$, trừ một tập các $x$ mà trên đó $f_X$ có tích phân bằng 0. Tập này là tập mà tại đó $g$ được đặt bằng 0, và $X$ nằm trong nó với xác suất 0. Giờ các tích phân lặp của Chương 7 có thể lấy theo thứ tự nào cũng được khi tích phân của giá trị tuyệt đối hữu hạn, và
 $$ \mathbb{E}[h(X) g(X)] = \int h(x) \, f_X(x) \int y \, \frac{f_{X,Y}(x, y)}{f_X(x)} \, dy \, dx = \int \!\! \int h(x) \, y \, f_{X,Y}(x, y) \, dy \, dx = \mathbb{E}[h(X) \, Y] . $$
+:::
+
+::: lean thm:tower-rule
 :::
 
 Viết ra cho $X$ rời rạc, quy tắc tháp là công thức kỳ vọng toàn phần,

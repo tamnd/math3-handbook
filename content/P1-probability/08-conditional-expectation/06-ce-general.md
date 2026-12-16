@@ -31,6 +31,9 @@ The variable $D = (Z_1 - Z_2) \mathbf{1}_{\{X \in B\}}$ is nonnegative and has t
 For the last sentence, $\mathbb{E}[Y \mid X] = g(X)$ is a Borel function of $X$, and property 2 is the case $h = \mathbf{1}_B$ of @thm:tower-rule, as we saw above.
 :::
 
+::: lean thm:conditional-expectation-exists
+:::
+
 The uniqueness has a price. A conditional expectation is fixed only up to an event of probability 0. So we may change $g$ on a set $B$ with $\mathbb{P}(X \in B) = 0$, and we get another version of $\mathbb{E}[Y \mid X]$. This is why we could put $g(x) = 0$ where $f_X(x) = 0$ in Section 3. Equations between conditional expectations, such as $\mathbb{E}[Y \mid X] = \mathbb{E}[Y]$ for independent $X$ and $Y$, hold with the probability 1, not at each outcome.
 
 ::: example ex:ce-general-examples (Conditional expectations from the definition)

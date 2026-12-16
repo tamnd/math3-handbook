@@ -34,6 +34,9 @@ Let $0 < f_X(x) < \infty$, where $f_X(x) = \int f_{X,Y}(x, y) \, dy$. Then $f_{Y
 The quotient of a nonnegative number by a positive one is nonnegative, and $\int f_{Y \mid X}(y \mid x) \, dy = \frac{1}{f_X(x)} \int f_{X,Y}(x, y) \, dy = \frac{f_X(x)}{f_X(x)} = 1$.
 :::
 
+::: lean prop:ce-conditional-density
+:::
+
 The formulas of Section 1 hold with integrals in place of sums. The multiplication rule is $f_{X,Y}(x, y) = f_X(x) \, f_{Y \mid X}(y \mid x)$. Integrate it over $x$ to get the law of total probability for densities,
 $$ f_Y(y) = \int_{-\infty}^{\infty} f_{Y \mid X}(y \mid x) \, f_X(x) \, dx , $$
 and divide to get Bayes's rule, $f_{X \mid Y}(x \mid y) = f_{Y \mid X}(y \mid x) \, f_X(x) / f_Y(y)$ for $f_Y(y) > 0$. Once more, a model often gives $f_X$ and $f_{Y \mid X}$ first, and the multiplication rule builds the joint density.

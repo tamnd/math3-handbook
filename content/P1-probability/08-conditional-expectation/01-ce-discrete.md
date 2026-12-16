@@ -29,6 +29,9 @@ Let $p_X(x) > 0$. Then $p_{Y \mid X}(y \mid x) \ge 0$ for each $y$, and $\sum_y 
 Each term is a quotient of a probability and a positive number, so it is nonnegative. The events $\{X = x, Y = y\}$ for the values $y$ of $Y$ are disjoint, and their union is $\{X = x\}$. By countable additivity, $\sum_y p_{X,Y}(x, y) = p_X(x)$; this is the formula for the marginal of @def:marginal. Divide by $p_X(x)$.
 :::
 
+::: lean prop:ce-conditional-pmf
+:::
+
 The same proof shows more. By @thm:conditional-is-probability, $A \mapsto \mathbb{P}(A \mid X = x)$ is a probability measure, and $p_{Y \mid X}(\cdot \mid x)$ is the probability mass function of $Y$ under it. So every rule of Chapters 3 and 4 holds for the conditional distribution, with $\mathbb{P}(\cdot \mid X = x)$ in place of $\mathbb{P}$.
 
 The definition gives three formulas that we use all the time. They are the rules of Chapter 2 for the partition of $\Omega$ into the events $\{X = x\}$. First, the multiplication rule:

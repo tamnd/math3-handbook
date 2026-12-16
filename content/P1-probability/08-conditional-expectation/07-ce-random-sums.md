@@ -34,6 +34,9 @@ For the variance, given $N = n$ the sum has the variance $n\sigma^2$, because th
 $$ \operatorname{Var}(S) = \mathbb{E}[N\sigma^2] + \operatorname{Var}(N\mu) = \mathbb{E}[N] \, \sigma^2 + \mu^2 \operatorname{Var}(N) . $$
 :::
 
+::: lean thm:wald-identity
+:::
+
 The variance has two parts again. The first, $\mathbb{E}[N] \sigma^2$, is the noise of the terms. The second, $\mu^2 \operatorname{Var}(N)$, comes from the uncertain number of terms. For the die and the coins, $\mu = \frac12$, $\sigma^2 = \frac14$, $\mathbb{E}[N] = \frac72$ and $\operatorname{Var}(N) = \frac{35}{12}$, so $\operatorname{Var}(H) = \frac78 + \frac{35}{48} = \frac{77}{48}$, as in Section 4.
 
 ::: example ex:ce-wald-examples (Random sums)

@@ -46,6 +46,9 @@ Take $h = 1$ here. The outer integral is finite, so the inner integral is finite
 $$ \mathbb{E}[h(X) g(X)] = \int h(x) \, f_X(x) \int y \, \frac{f_{X,Y}(x, y)}{f_X(x)} \, dy \, dx = \int \!\! \int h(x) \, y \, f_{X,Y}(x, y) \, dy \, dx = \mathbb{E}[h(X) \, Y] . $$
 :::
 
+::: lean thm:tower-rule
+:::
+
 Written out for a discrete $X$, the tower rule is the law of total expectation,
 $$ \mathbb{E}[Y] = \sum_x \mathbb{E}[Y \mid X = x] \, \mathbb{P}(X = x) , $$
 and for a density it is $\mathbb{E}[Y] = \int \mathbb{E}[Y \mid X = x] \, f_X(x) \, dx$. It is the law of total probability of Chapter 2 for means: for $Y = \mathbf{1}_A$ it says $\mathbb{P}(A) = \sum_x \mathbb{P}(A \mid X = x) \, \mathbb{P}(X = x)$. @fig:ce-tower shows it for the die and the coins. The name comes from a stack of two expectations: the inner one averages over $Y$ inside each group, and the outer one averages the results over the groups.

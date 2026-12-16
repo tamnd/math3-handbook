@@ -1,7 +1,7 @@
 ---
 title: Tổng ngẫu nhiên và đẳng thức Wald
 source: content/P1-probability/08-conditional-expectation/07-ce-random-sums.md
-source_hash: "f0760f4e"
+source_hash: "7d75b498"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Quy tắc tháp cần $\mathbb{E}[|S|] < \infty$. Với biến không âm $T = \
 
 Với phương sai, khi biết $N = n$, tổng có phương sai $n\sigma^2$, vì phương sai của các biến độc lập cộng lại được (@thm:variance-of-sum). Vậy $\mathbb{E}[S^2 \mid N = n] = n\sigma^2 + n^2\mu^2$, và cùng lập luận với các số hạng không âm cho $\mathbb{E}[S^2] = \mathbb{E}[N] \sigma^2 + \mu^2 \mathbb{E}[N^2] < \infty$. Giờ @thm:total-variance với $\mathbb{E}[S \mid N] = N\mu$ và $\operatorname{Var}(S \mid N) = N\sigma^2$ cho
 $$ \operatorname{Var}(S) = \mathbb{E}[N\sigma^2] + \operatorname{Var}(N\mu) = \mathbb{E}[N] \, \sigma^2 + \mu^2 \operatorname{Var}(N) . $$
+:::
+
+::: lean thm:wald-identity
 :::
 
 Phương sai lại có hai phần. Phần thứ nhất, $\mathbb{E}[N] \sigma^2$, là nhiễu của các số hạng. Phần thứ hai, $\mu^2 \operatorname{Var}(N)$, đến từ số số hạng không chắc chắn. Với con xúc xắc và các đồng xu, $\mu = \frac12$, $\sigma^2 = \frac14$, $\mathbb{E}[N] = \frac72$ và $\operatorname{Var}(N) = \frac{35}{12}$, nên $\operatorname{Var}(H) = \frac78 + \frac{35}{48} = \frac{77}{48}$, như ở Mục 4.

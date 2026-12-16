@@ -1,7 +1,7 @@
 ---
 title: Mật độ có điều kiện
 source: content/P1-probability/08-conditional-expectation/02-ce-densities.md
-source_hash: "3be7c37f"
+source_hash: "77d9841b"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Cho $0 < f_X(x) < \infty$, trong đó $f_X(x) = \int f_{X,Y}(x, y) \, dy$. Khi �
 
 ::: proof
 Thương của một số không âm cho một số dương là không âm, và $\int f_{Y \mid X}(y \mid x) \, dy = \frac{1}{f_X(x)} \int f_{X,Y}(x, y) \, dy = \frac{f_X(x)}{f_X(x)} = 1$.
+:::
+
+::: lean prop:ce-conditional-density
 :::
 
 Các công thức của Mục 1 đúng với tích phân thay cho tổng. Quy tắc nhân là $f_{X,Y}(x, y) = f_X(x) \, f_{Y \mid X}(y \mid x)$. Lấy tích phân theo $x$ để được công thức xác suất toàn phần cho mật độ,

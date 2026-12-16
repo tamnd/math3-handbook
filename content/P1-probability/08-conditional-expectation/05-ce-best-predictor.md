@@ -22,6 +22,9 @@ $$ \mathbb{E}\big[(Y - g(X)) \, k(X)\big] = \sum_x k(x) \sum_y (y - g(x)) \, p_{
 because $\sum_y y \, p_{X,Y}(x, y) = g(x) \, p_X(x)$ and $\sum_y p_{X,Y}(x, y) = p_X(x)$. The case with a density is the same with iterated integrals. The second term $\mathbb{E}[k(X)^2]$ is 0 only if $k(X) = 0$ with the probability 1. Finally, $\mathbb{E}[(Y - g(X))^2] = \mathbb{E}\big[\mathbb{E}[(Y - g(X))^2 \mid X]\big] = \mathbb{E}[\operatorname{Var}(Y \mid X)]$ by the tower rule and @def:conditional-variance.
 :::
 
+::: lean thm:best-predictor
+:::
+
 The middle term of the proof says that the error $Y - \mathbb{E}[Y \mid X]$ is uncorrelated with every function of $X$ with a finite second moment.
 
 ## The picture of a projection
