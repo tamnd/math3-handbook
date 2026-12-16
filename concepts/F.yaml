@@ -3120,6 +3120,7 @@
     vi: phân cấp tích lũy
   forms:
     en: [von Neumann hierarchy, stage of the cumulative hierarchy, stages]
+    vi: [phân cấp von Neumann, tầng của phân cấp tích lũy, tầng]
   home: F3/10-cumulative-hierarchy/01-cum-stages
   prerequisites: [power-set, transfinite-recursion, limit-ordinal]
   mathlib: ZFSet.vonNeumann
