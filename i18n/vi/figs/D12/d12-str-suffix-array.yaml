@@ -1,0 +1,5 @@
+# The labels of figs/D12/d12-str-suffix-array.py in Vietnamese.
+'suffix': 'hậu tố'
+'s = banana': 's = banana'
+'sum of lcp = 6': 'tổng lcp = 6'
+'distinct substrings: 21 - 6 = 15': 'số xâu con phân biệt: 21 - 6 = 15'

@@ -1,0 +1,6 @@
+# The labels of figs/D12/d12-str-rolling.py in Vietnamese.
+'window': 'cửa sổ'
+'mod 11': 'mod 11'
+'pattern 828, fingerprint 3': 'mẫu 828, dấu vân tay 3'
+'true match: shifts 3, 7': 'khớp thật: độ dịch 3, 7'
+'false match: shift 1': 'khớp giả: độ dịch 1'
