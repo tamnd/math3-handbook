@@ -1,7 +1,7 @@
 ---
 title: Chỉnh hợp
 source: content/D1-discrete-mathematics/02-permutations-combinations/01-arrangements.md
-source_hash: "950f1dd0"
+source_hash: "163c7817"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Cho $A$ và $B$ là các tập hữu hạn với $\lvert A \rvert = k$ và $\lve
 
 ::: proof
 Liệt kê các phần tử của $A$ là $a_1, \dots, a_k$. Như trong chứng minh của @thm:count-functions, một hàm $f$ là danh sách $(f(a_1), \dots, f(a_k))$, và $f$ là đơn ánh khi và chỉ khi các phần tử của danh sách đôi một khác nhau. Ta chọn các phần tử từ trái sang phải. Sau $i - 1$ phần tử khác nhau, phần tử $f(a_i)$ có thể là bất kỳ phần tử nào của $B$ trừ $i - 1$ phần tử đó, nên nó có $n - (i - 1)$ lựa chọn, bất kể các phần tử trước là gì. Nếu $k \le n$, mọi số này đều ít nhất bằng 1, và quy tắc nhân (@thm:product-rule) cho $n (n - 1) \cdots (n - k + 1) = n^{\underline{k}}$ danh sách. Nếu $k > n$, bước thứ $n + 1$ không có lựa chọn nào, và số đếm là 0, cũng bằng $n^{\underline{k}}$.
+:::
+
+::: lean thm:count-injections
 :::
 
 Trường hợp $k > n$ nói rằng không có đơn ánh nào từ một tập hữu hạn lớn hơn tới một tập nhỏ hơn. Đây là nguyên lý chuồng bồ câu, chủ đề của Chương 4, ở đây xuất hiện dưới dạng một số đếm bằng không.

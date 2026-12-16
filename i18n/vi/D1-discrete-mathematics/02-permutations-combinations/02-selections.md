@@ -1,7 +1,7 @@
 ---
 title: Chọn không kể thứ tự
 source: content/D1-discrete-mathematics/02-permutations-combinations/02-selections.md
-source_hash: "b1a73bc4"
+source_hash: "301a6ea4"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Mỗi chỉnh hợp $w$ có đúng một tập chữ cái, và tập đó có $k
 Cố định một tập con $k$ phần tử $S$. Các chỉnh hợp có tập chữ cái là $S$ chính là các từ độ dài $k$ trên $S$ có các chữ cái đôi một khác nhau, tức là các hoán vị của $S$ viết dưới dạng từ. Theo @thm:count-permutations, có $k!$ từ như thế. Vậy mỗi tổng cột bằng $k!$, và $\lvert R \rvert = k! \cdot \bigl\lvert \binom{A}{k} \bigr\rvert$.
 
 Hai số đếm bằng nhau, nên $\bigl\lvert \binom{A}{k} \bigr\rvert = n^{\underline{k}} / k!$. Cuối cùng, $n^{\underline{k}} \cdot (n - k)! = n!$, vì tích $n (n-1) \cdots (n - k + 1)$ tiếp tục với $(n - k)(n - k - 1) \cdots 1$.
+:::
+
+::: lean thm:count-combinations
 :::
 
 Số trong @eq:sel-combinations chỉ phụ thuộc vào $n$ và $k$, và ta viết nó là $\binom{n}{k}$, đọc là “tổ hợp chập $k$ của $n$”. F1 Chương 7 đã định nghĩa cùng ký hiệu này bằng quy tắc Pascal và các giá trị biên. Chương 3 chỉ ra rằng hai nghĩa đó trùng nhau, nên ngay bây giờ ta có thể yên tâm dùng ký hiệu này. Với $k > n$ không có tập con $k$ phần tử nào, và ta đặt $\binom{n}{k} = 0$, điều này khớp với $n^{\underline{k}} / k!$ vì $n^{\underline{k}} = 0$.

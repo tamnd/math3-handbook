@@ -28,6 +28,9 @@ Let $A$ and $B$ be finite sets with $\lvert A \rvert = k$ and $\lvert B \rvert =
 List the elements of $A$ as $a_1, \dots, a_k$. As in the proof of @thm:count-functions, a function $f$ is the list $(f(a_1), \dots, f(a_k))$, and $f$ is injective exactly when the entries of the list are all different. Choose the entries from left to right. After $i - 1$ different entries, the entry $f(a_i)$ may be any element of $B$ except these $i - 1$, so it has $n - (i - 1)$ options, whatever the earlier entries were. If $k \le n$, all these numbers are at least 1, and the product rule (@thm:product-rule) gives $n (n - 1) \cdots (n - k + 1) = n^{\underline{k}}$ lists. If $k > n$, then step $n + 1$ has no option at all, and the count is 0, which is again $n^{\underline{k}}$.
 :::
 
+::: lean thm:count-injections
+:::
+
 The case $k > n$ says that there is no injection from a larger finite set to a smaller one. This is the pigeonhole principle, the subject of Chapter 4, here as a count of zero.
 
 ::: theorem thm:count-permutations (Counting permutations)

@@ -16,6 +16,9 @@ Let $X$ be a finite set, and let $\sim$ be an [[equivalence-relation|equivalence
 Let $Y$ be the set of classes, and let $R \subseteq X \times Y$ hold the pairs $(x, C)$ with $x \in C$. Each $x$ lies in exactly one class, so $\lvert R \rvert = \lvert X \rvert$. Each class $C$ has $d$ elements, so $\lvert R \rvert = d \lvert Y \rvert$ by @thm:double-counting. Hence $\lvert Y \rvert = \lvert X \rvert / d$.
 :::
 
+::: lean prop:sel-division-rule
+:::
+
 For subsets, $X$ is the set of $k$-arrangements and two arrangements are equivalent when they have the same letters; each class has $k!$ elements. For BOOK, $X$ is the set of 24 marked arrangements, and each class has 2. The hard part in each use is the proof that all classes have the same size.
 
 ## Seatings at a round table

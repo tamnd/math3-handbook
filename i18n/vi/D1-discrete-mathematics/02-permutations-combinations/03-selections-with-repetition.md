@@ -1,7 +1,7 @@
 ---
 title: Chọn có lặp
 source: content/D1-discrete-mathematics/02-permutations-combinations/03-selections-with-repetition.md
-source_hash: "a651dee0"
+source_hash: "12b5d591"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ $$ \binom{n + k - 1}{k} = \binom{n + k - 1}{n - 1} . $$
 
 ::: proof
 Cho $(x_1, \dots, x_n)$ là một nghiệm của @eq:sel-solutions. Gửi nó tới từ độ dài $n + k - 1$ trên $\{\star, \mid\}$ gồm $x_1$ sao, một vạch, $x_2$ sao, một vạch, và cứ thế, kết thúc bằng $x_n$ sao. Từ này có $k$ sao và $n - 1$ vạch. Ngược lại, mỗi từ có $k$ sao và $n - 1$ vạch đến từ đúng một nghiệm. Trong từ đó, $x_1$ là số sao đứng trước vạch thứ nhất, $x_i$ là số sao giữa vạch thứ $i - 1$ và vạch thứ $i$, và $x_n$ là số sao đứng sau vạch cuối cùng. Vậy ánh xạ này là một song ánh. Một từ có $n - 1$ vạch trong $n + k - 1$ vị trí được xác định bởi tập con $(n-1)$ phần tử gồm các vị trí chứa vạch, nên @thm:count-combinations cho $\binom{n + k - 1}{n - 1}$ từ. Hai dạng của đáp số bằng nhau theo quy tắc phần bù $\binom{N}{j} = \binom{N}{N - j}$ của @ex:sel-complement-subsets.
+:::
+
+::: lean thm:stars-and-bars
 :::
 
 Với các chiếc bánh, $n = 4$ và $k = 6$, nên có $\binom{9}{3} = 84$ hộp. Chứng minh trên là một chứng minh song ánh theo nghĩa của Chương 1: tập khó (các hộp bánh) và tập dễ (các từ có 3 vạch) có một song ánh giữa chúng.

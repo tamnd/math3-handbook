@@ -33,6 +33,9 @@ $$ \binom{n + k - 1}{k} = \binom{n + k - 1}{n - 1} . $$
 Let $(x_1, \dots, x_n)$ be a solution of @eq:sel-solutions. Send it to the word of length $n + k - 1$ over $\{\star, \mid\}$ that has $x_1$ stars, a bar, $x_2$ stars, a bar, and so on, ending with $x_n$ stars. The word has $k$ stars and $n - 1$ bars. Conversely, each word with $k$ stars and $n - 1$ bars comes from exactly one solution. In it, $x_1$ is the number of stars before the first bar, $x_i$ the number between bar $i - 1$ and bar $i$, and $x_n$ the number after the last bar. So the map is a bijection. A word with $n - 1$ bars among $n + k - 1$ places is determined by the $(n-1)$-subset of the places that hold bars, so @thm:count-combinations gives $\binom{n + k - 1}{n - 1}$ words. The two forms of the answer are equal by the complement rule $\binom{N}{j} = \binom{N}{N - j}$ of @ex:sel-complement-subsets.
 :::
 
+::: lean thm:stars-and-bars
+:::
+
 For the donuts, $n = 4$ and $k = 6$, so there are $\binom{9}{3} = 84$ boxes. The proof is a bijective proof in the sense of Chapter 1: the hard set (boxes) and the easy set (words with 3 bars) have a bijection between them.
 
 ::: example ex:sel-dice (Three dice)

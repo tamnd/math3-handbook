@@ -1,7 +1,7 @@
 ---
 title: Sắp xếp vòng quanh
 source: content/D1-discrete-mathematics/02-permutations-combinations/05-circular-arrangements.md
-source_hash: "bd82153c"
+source_hash: "138dcab5"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $X$ là một tập hữu hạn, và cho $\sim$ là một [[equivalence-rela
 
 ::: proof
 Gọi $Y$ là tập các lớp, và gọi $R \subseteq X \times Y$ là tập các cặp $(x, C)$ với $x \in C$. Mỗi $x$ nằm trong đúng một lớp, nên $\lvert R \rvert = \lvert X \rvert$. Mỗi lớp $C$ có $d$ phần tử, nên $\lvert R \rvert = d \lvert Y \rvert$ theo @thm:double-counting. Do đó $\lvert Y \rvert = \lvert X \rvert / d$.
+:::
+
+::: lean prop:sel-division-rule
 :::
 
 Với các tập con, $X$ là tập các chỉnh hợp chập $k$, và hai chỉnh hợp tương đương khi chúng có cùng các chữ cái; mỗi lớp có $k!$ phần tử. Với BOOK, $X$ là tập 24 cách sắp xếp có đánh dấu, và mỗi lớp có 2 phần tử. Phần khó trong mỗi lần áp dụng là chứng minh rằng mọi lớp có cùng số phần tử.

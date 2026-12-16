@@ -27,6 +27,9 @@ Fix a $k$-subset $S$. The arrangements with the set of letters $S$ are the words
 The two counts are equal, so $\bigl\lvert \binom{A}{k} \bigr\rvert = n^{\underline{k}} / k!$. Finally $n^{\underline{k}} \cdot (n - k)! = n!$, since the product $n (n-1) \cdots (n - k + 1)$ continues with $(n - k)(n - k - 1) \cdots 1$.
 :::
 
+::: lean thm:count-combinations
+:::
+
 The number in @eq:sel-combinations depends only on $n$ and $k$, and we write it $\binom{n}{k}$, read "$n$ choose $k$". F1 Chapter 7 defined the same symbol by Pascal's rule and the boundary values. Chapter 3 shows that the two meanings agree, so the symbol is safe to use now. For $k > n$ there are no $k$-subsets, and we put $\binom{n}{k} = 0$, which agrees with $n^{\underline{k}} / k!$ since $n^{\underline{k}} = 0$.
 
 The proof is a pattern that comes back many times. When each object of a set $Y$ is made from exactly $m$ objects of a set $X$, and each object of $X$ makes exactly one object of $Y$, then $\lvert Y \rvert = \lvert X \rvert / m$. Here $X$ is the set of arrangements, $Y$ the set of subsets and $m = k!$. Section 5 states this rule in general.

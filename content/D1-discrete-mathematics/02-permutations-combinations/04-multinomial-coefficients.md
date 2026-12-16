@@ -29,6 +29,9 @@ $$ \binom{n}{k_1} \binom{n - k_1}{k_2} \binom{n - k_1 - k_2}{k_3} \cdots \binom{
 Write each factor as $\frac{(n - k_1 - \cdots - k_{i-1})!}{k_i! \, (n - k_1 - \cdots - k_i)!}$. The denominator of factor $i$ cancels the numerator of factor $i + 1$, and the last denominator has $0! = 1$. What remains is $n! / (k_1! \cdots k_m!)$. For the boxes, number the objects $1, \dots, n$ and write the word whose letter $j$ is $a_i$ when object $j$ goes into box $i$. This is a bijection between placements and words.
 :::
 
+::: lean thm:multinomial-count
+:::
+
 The marking argument for BOOK gives a second proof, by double counting. Mark the copies of each letter apart, so that all $n$ letters are different. Each word with $k_i$ copies of $a_i$ comes from $k_1! \cdots k_m!$ marked arrangements, one for each way to order the marks of each letter, by the product rule. The $n!$ marked arrangements fall into classes of this common size, so there are $n! / (k_1! \cdots k_m!)$ words.
 
 ::: example ex:sel-mississippi (MISSISSIPPI)

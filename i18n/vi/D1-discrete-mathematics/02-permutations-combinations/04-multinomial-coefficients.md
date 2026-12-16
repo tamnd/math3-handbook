@@ -1,7 +1,7 @@
 ---
 title: Hệ số đa thức
 source: content/D1-discrete-mathematics/02-permutations-combinations/04-multinomial-coefficients.md
-source_hash: "327e3e81"
+source_hash: "e2b5bf61"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Cho $k_1, \dots, k_m \ge 0$ có tổng bằng $n$. Số từ độ dài $n$ trê
 Ta dùng quy tắc nhân. Một từ được xác định bởi tập $k_1$ vị trí chứa $a_1$, rồi tập $k_2$ vị trí chứa $a_2$ trong $n - k_1$ vị trí còn lại, và cứ thế. Bước $i$ chọn $k_i$ vị trí trong $n - k_1 - \cdots - k_{i-1}$ vị trí còn trống, và số lựa chọn không phụ thuộc vào các bước trước. Vậy số đếm là
 $$ \binom{n}{k_1} \binom{n - k_1}{k_2} \binom{n - k_1 - k_2}{k_3} \cdots \binom{k_m}{k_m} . $$
 Viết mỗi thừa số dưới dạng $\frac{(n - k_1 - \cdots - k_{i-1})!}{k_i! \, (n - k_1 - \cdots - k_i)!}$. Mẫu số của thừa số $i$ triệt tiêu tử số của thừa số $i + 1$, và mẫu số cuối cùng có $0! = 1$. Phần còn lại là $n! / (k_1! \cdots k_m!)$. Với các hộp, đánh số các đối tượng $1, \dots, n$ và viết từ có chữ cái thứ $j$ là $a_i$ khi đối tượng $j$ vào hộp $i$. Đây là một song ánh giữa các cách đặt và các từ.
+:::
+
+::: lean thm:multinomial-count
 :::
 
 Lập luận đánh dấu với BOOK cho một chứng minh thứ hai, bằng cách đếm bằng hai cách. Đánh dấu các bản sao của mỗi chữ cái để phân biệt chúng, sao cho cả $n$ chữ cái đôi một khác nhau. Theo quy tắc nhân, mỗi từ có $k_i$ bản sao của $a_i$ đến từ $k_1! \cdots k_m!$ cách sắp xếp có đánh dấu, mỗi cách ứng với một cách sắp thứ tự các dấu của từng chữ cái. Như vậy $n!$ cách sắp xếp có đánh dấu chia thành các lớp có cùng số phần tử đó, nên có $n! / (k_1! \cdots k_m!)$ từ.
