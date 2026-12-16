@@ -1,0 +1,11 @@
+# The labels of figs/A4/a4-canf-dictionary.py in Vietnamese.
+'$\text{over } \mathbb{Z}$': '$\text{trên } \mathbb{Z}$'
+'$\text{over } F[x]$': '$\text{trên } F[x]$'
+'$\text{structure theorem}$': '$\text{định lý cấu trúc}$'
+'$\text{elementary divisors}$': '$\text{ước sơ cấp}$'
+'$G \cong H \iff \text{same } d_i$': '$G \cong H \iff \text{cùng } d_i$'
+'$\text{uniqueness}$': '$\text{tính duy nhất}$'
+'$A \sim B \iff \text{same } d_i$': '$A \sim B \iff \text{cùng } d_i$'
+'$\text{exponent of } G = d_t$': '$\text{số mũ của } G = d_t$'
+'$\text{annihilator}$': '$\text{linh hóa tử}$'
+'$\text{Chinese remainder}$': '$\text{phần dư Trung Hoa}$'
