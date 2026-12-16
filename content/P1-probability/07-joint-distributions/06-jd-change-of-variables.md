@@ -23,6 +23,9 @@ $$ \mathbb{P}\big((U, V) \in B\big) = \iint_{S(B)} f = \iint_B g , $$
 which is @def:joint-density for $g$.
 :::
 
+::: lean thm:jd-change-of-variables
+:::
+
 Linear maps need only one-variable calculus. Take the shear $U = X + cY$, $V = Y$, with the inverse $S(u, v) = (u - cv, v)$ and $J_S = 1$. Substitute $x = s - cy$ in the inner integral, for fixed $y$:
 $$ \mathbb{P}(U \le u, V \le v) = \int_{-\infty}^{v} \int_{-\infty}^{u - cy} f(x, y) \, dx \, dy = \int_{-\infty}^{v} \int_{-\infty}^{u} f(s - cy, y) \, ds \, dy . $$
 So $(U, V)$ has the joint density $f(u - cv, v)$, as the theorem says. Changes of scale and the exchange of $X$ and $Y$ work in the same way. Each invertible $2 \times 2$ matrix is a product of such elementary maps (A1), and the factors $|J|$ multiply like the determinants.

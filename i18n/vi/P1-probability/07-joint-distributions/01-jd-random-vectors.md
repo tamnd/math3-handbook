@@ -1,7 +1,7 @@
 ---
 title: Vectơ ngẫu nhiên và hàm phân phối đồng thời
 source: content/P1-probability/07-joint-distributions/01-jd-random-vectors.md
-source_hash: "edff3134"
+source_hash: "755a59d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ là một độ đo xác suất trên $(\mathbb{R}^2, \mathcal{B}(\mathbb{R}^2))
 Gọi $\mathcal{G}$ là họ các tập $B \subseteq \mathbb{R}^2$ sao cho $\{(X, Y) \in B\}$ là một biến cố. [[preimage]] của một phần bù là phần bù của tạo ảnh, và tạo ảnh của một hợp đếm được là hợp của các tạo ảnh. Vậy $\mathcal{G}$ là một σ-đại số. Với một hình chữ nhật,
 $$ \{(X, Y) \in (a, b] \times (c, d]\} = \{a < X \le b\} \cap \{c < Y \le d\} , $$
 là giao của hai biến cố, nên $\mathcal{G}$ chứa mọi hình chữ nhật. Vì $\mathcal{B}(\mathbb{R}^2)$ là σ-đại số nhỏ nhất có tính chất này nên $\mathcal{B}(\mathbb{R}^2) \subseteq \mathcal{G}$. Hàm $\mu_{X,Y}$ là một xác suất: $\mu_{X,Y}(\mathbb{R}^2) = \mathbb{P}(\Omega) = 1$, và tạo ảnh của các tập rời nhau thì rời nhau, nên tính cộng tính đếm được chuyển từ $\mathbb{P}$ sang $\mu_{X,Y}$.
+:::
+
+::: lean prop:jd-vector-events
 :::
 
 Một hệ quả: nếu $g : \mathbb{R}^2 \to \mathbb{R}$ liên tục thì $g(X, Y)$ là một biến ngẫu nhiên. Thật vậy, $\{g(X, Y) \le t\} = \{(X, Y) \in g^{-1}((-\infty, t])\}$, và $g^{-1}((-\infty, t])$ là một tập đóng của mặt phẳng. Vậy $X + Y$, $XY$, $X^2 + Y^2$ và $\max(X, Y)$ là các biến ngẫu nhiên, và câu hỏi về phi tiêu có câu trả lời: $\mathbb{P}(X^2 + Y^2 \le r^2) = \mu_{X,Y}(\text{hình tròn bán kính } r)$.

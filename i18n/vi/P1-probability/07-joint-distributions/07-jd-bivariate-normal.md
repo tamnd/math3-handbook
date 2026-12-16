@@ -1,7 +1,7 @@
 ---
 title: Phân phối chuẩn hai chiều
 source: content/P1-probability/07-joint-distributions/07-jd-bivariate-normal.md
-source_hash: "1cb31b9f"
+source_hash: "b6a77628"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ $$ \mathbb{P}(Z_1 \le x, \ Y' \le y) = \int_{-\infty}^{x} \varphi(z) \int_{-\inf
 theo phần 1. Vậy $f_\rho$ là một mật độ đồng thời của $(Z_1, Y')$, và nói riêng phần 1 được chứng minh xong.
 
 2. Theo phần 1 và @prop:jd-marginal-density, $f_X(x) = \varphi(x) \int \frac1s \varphi(\frac{y - \rho x}{s}) \, dy = \varphi(x)$. Mật độ đối xứng theo $x$ và $y$, nên $f_Y = \varphi$ cũng vậy. Theo phần 3 và @thm:jd-joint-cdf-determines, $(X, Y)$ có phân phối của $(Z_1, \rho Z_1 + s Z_2)$, và hiệp phương sai chỉ phụ thuộc vào phân phối đồng thời. Vậy $\operatorname{Cov}(X, Y) = \rho \operatorname{Var}(Z_1) + s \operatorname{Cov}(Z_1, Z_2) = \rho$, theo @prop:jd-covariance-rules. Cả hai phương sai đều bằng 1, nên hệ số tương quan cũng bằng $\rho$.
+:::
+
+::: lean prop:jd-bivariate-normal
 :::
 
 Phần 3 là cách máy tính tạo các cặp chuẩn hai chiều: hai số chuẩn độc lập, rồi một bước tuyến tính. Theo phần 2 và các quy tắc của hiệp phương sai, phân phối tổng quát của @def:bivariate-normal có các phân phối biên $\mathcal{N}(\mu_1, \sigma_1^2)$ và $\mathcal{N}(\mu_2, \sigma_2^2)$, và hệ số tương quan $\rho$.

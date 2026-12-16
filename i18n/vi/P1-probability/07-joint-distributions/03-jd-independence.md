@@ -1,7 +1,7 @@
 ---
 title: Các biến ngẫu nhiên độc lập
 source: content/P1-probability/07-joint-distributions/03-jd-independence.md
-source_hash: "c20b0fdc"
+source_hash: "27bb1f68"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ \mathbb{P}(X_1 \le x_1, \ldots, X_n \le x_n) = F_{X_1}(x_1) \cdots F_{X_n}(x_
 Nếu các biến độc lập, lấy $B_i = (-\infty, x_i]$. Với chiều ngược lại, ta chứng minh cho $n = 2$; trường hợp tổng quát giống hệt, chỉ có nhiều chỉ số hơn. Giả sử $F_{X,Y}(x, y) = F_X(x) F_Y(y)$. Công thức hình chữ nhật của @thm:jd-joint-cdf-properties cho
 $$ \mathbb{P}(a < X \le b, c < Y \le d) = \big(F_X(b) - F_X(a)\big)\big(F_Y(d) - F_Y(c)\big) = \mathbb{P}(a < X \le b) \, \mathbb{P}(c < Y \le d) . $$
 Vậy phân phối đồng thời $\mu_{X,Y}$ và tích của hai phân phối biên trùng nhau trên mọi hình chữ nhật. Cả hai đều là xác suất trên $\mathcal{B}(\mathbb{R}^2)$, và định lý duy nhất của N6 đứng sau @thm:jd-joint-cdf-determines chứng tỏ rằng chúng trùng nhau trên mọi tập Borel của mặt phẳng, nói riêng trên $B_1 \times B_2$.
+:::
+
+::: lean thm:jd-independence-criterion
 :::
 
 Các tọa độ $U$ và $V$ của @ex:jd-min-max-cdf độc lập và có phân phối đều, vì $F_{U,V}(s, t) = st$. Với các phân phối bất kỳ trên đường thẳng, luôn có các biến độc lập với các phân phối này, kể cả một dãy vô hạn: @thm:cp-coin-tossing cho ý tưởng, và N6 cho chứng minh.

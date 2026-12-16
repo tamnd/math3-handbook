@@ -1,7 +1,7 @@
 ---
 title: Tổng của các biến độc lập
 source: content/P1-probability/07-joint-distributions/04-jd-sums.md
-source_hash: "8648b978"
+source_hash: "f9a64e3c"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ \mathbb{P}(X + Y = k) = \sum_{j \in \mathbb{Z}} \mathbb{P}(X = j) \, \mathbb{
 
 ::: proof
 Biến cố $\{X + Y = k\}$ là hợp rời của các biến cố $\{X = j, Y = k - j\}$, $j \in \mathbb{Z}$. Theo tính cộng tính đếm được và tính độc lập, $\mathbb{P}(X + Y = k) = \sum_j \mathbb{P}(X = j) \, \mathbb{P}(Y = k - j)$.
+:::
+
+::: lean prop:jd-convolution-pmf
 :::
 
 Với hai con xúc xắc cân đối, $p * p (k)$ đếm các ô trên đường chéo $x + y = k$, chia cho 36: nó bằng $(k - 1)/36$ với $2 \le k \le 7$ và $(13 - k)/36$ với $7 \le k \le 12$.

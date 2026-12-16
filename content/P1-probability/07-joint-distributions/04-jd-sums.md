@@ -25,6 +25,9 @@ $$ \mathbb{P}(X + Y = k) = \sum_{j \in \mathbb{Z}} \mathbb{P}(X = j) \, \mathbb{
 The event $\{X + Y = k\}$ is the disjoint union of the events $\{X = j, Y = k - j\}$, $j \in \mathbb{Z}$. By countable additivity and independence, $\mathbb{P}(X + Y = k) = \sum_j \mathbb{P}(X = j) \, \mathbb{P}(Y = k - j)$.
 :::
 
+::: lean prop:jd-convolution-pmf
+:::
+
 For two fair dice, $p * p (k)$ counts the cells on the diagonal $x + y = k$, divided by 36: it is $(k - 1)/36$ for $2 \le k \le 7$ and $(13 - k)/36$ for $7 \le k \le 12$.
 
 ## Sums of Poisson variables

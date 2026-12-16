@@ -1,7 +1,7 @@
 ---
 title: Hiệp phương sai và hệ số tương quan
 source: content/P1-probability/07-joint-distributions/05-jd-covariance.md
-source_hash: "f8ed801d"
+source_hash: "fe541b5f"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Bước 2: $X, Y \ge 0$. Cho $\psi_n$ là các hàm làm tròn của @def:expect
 $$ \mathbb{E}[XY] = \lim_n \mathbb{E}[\psi_n(X) \psi_n(Y)] = \lim_n \mathbb{E}[\psi_n(X)] \, \mathbb{E}[\psi_n(Y)] = \mathbb{E}[X] \, \mathbb{E}[Y] . $$
 
 Bước 3: trường hợp tổng quát. Theo Bước 2, $\mathbb{E}[|XY|] = \mathbb{E}[|X|] \, \mathbb{E}[|Y|] < \infty$, nên $XY$ khả tích. Viết $X = X^+ - X^-$ và $Y = Y^+ - Y^-$. Khi đó $XY = X^+ Y^+ - X^+ Y^- - X^- Y^+ + X^- Y^-$, mỗi $X^\pm$ độc lập với mỗi $Y^\pm$ theo @prop:jd-functions-independent, và Bước 2 áp dụng được cho bốn tích. Tính tuyến tính cho $\mathbb{E}[XY] = (\mathbb{E}[X^+] - \mathbb{E}[X^-])(\mathbb{E}[Y^+] - \mathbb{E}[Y^-])$.
+:::
+
+::: lean thm:expectation-product-independent
 :::
 
 Kết hợp với @prop:jd-functions-independent, ta cũng có $\mathbb{E}[g(X) h(Y)] = \mathbb{E}[g(X)] \, \mathbb{E}[h(Y)]$ với $X$ và $Y$ độc lập và $g(X)$, $h(Y)$ khả tích. Không có tính độc lập thì quy tắc này sai: với $X$ bằng $\pm 1$, mỗi giá trị với xác suất $\frac12$, ta có $\mathbb{E}[X \cdot X] = 1$ nhưng $\mathbb{E}[X]^2 = 0$.

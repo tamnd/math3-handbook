@@ -24,6 +24,9 @@ $$ \mathbb{E}[XY] = \lim_n \mathbb{E}[\psi_n(X) \psi_n(Y)] = \lim_n \mathbb{E}[\
 Step 3: the general case. By Step 2, $\mathbb{E}[|XY|] = \mathbb{E}[|X|] \, \mathbb{E}[|Y|] < \infty$, so $XY$ is integrable. Write $X = X^+ - X^-$ and $Y = Y^+ - Y^-$. Then $XY = X^+ Y^+ - X^+ Y^- - X^- Y^+ + X^- Y^-$, each $X^\pm$ is independent of each $Y^\pm$ by @prop:jd-functions-independent, and Step 2 applies to the four products. Linearity gives $\mathbb{E}[XY] = (\mathbb{E}[X^+] - \mathbb{E}[X^-])(\mathbb{E}[Y^+] - \mathbb{E}[Y^-])$.
 :::
 
+::: lean thm:expectation-product-independent
+:::
+
 With @prop:jd-functions-independent, also $\mathbb{E}[g(X) h(Y)] = \mathbb{E}[g(X)] \, \mathbb{E}[h(Y)]$ for independent $X$ and $Y$ and integrable $g(X)$, $h(Y)$. Without independence the rule fails: for $X$ equal to $\pm 1$ with the probability $\frac12$ each, $\mathbb{E}[X \cdot X] = 1$ but $\mathbb{E}[X]^2 = 0$.
 
 ## Covariance

@@ -37,6 +37,9 @@ $$ p_X(x) = \sum_{y \in S_2} p_{X,Y}(x, y) , \qquad p_Y(y) = \sum_{x \in S_1} p_
 The event $\{X = x\}$ is the disjoint union of the countably many events $\{X = x, Y = y\}$, $y \in S_2$, since $Y$ takes one value in $S_2$. Countable additivity gives the first formula. The second one is the same with the roles exchanged.
 :::
 
+::: lean prop:jd-marginal-pmf
+:::
+
 In the coin example, $p_X = (\frac14, \frac12, \frac14)$ on $\{0, 1, 2\}$ and $p_Y = (\frac18, \frac38, \frac38, \frac18)$ on $\{0, 1, 2, 3\}$. These are the laws $\operatorname{Bin}(2, \frac12)$ and $\operatorname{Bin}(3, \frac12)$ of Chapter 5, as they must be.
 
 ## Joint densities

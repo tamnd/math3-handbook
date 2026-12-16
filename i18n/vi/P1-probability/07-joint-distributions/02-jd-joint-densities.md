@@ -1,7 +1,7 @@
 ---
 title: Hàm khối xác suất đồng thời, mật độ đồng thời và phân phối biên
 source: content/P1-probability/07-joint-distributions/02-jd-joint-densities.md
-source_hash: "99c7eeb3"
+source_hash: "191be46c"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ $$ p_X(x) = \sum_{y \in S_2} p_{X,Y}(x, y) , \qquad p_Y(y) = \sum_{x \in S_1} p_
 
 ::: proof
 Biến cố $\{X = x\}$ là hợp rời của đếm được các biến cố $\{X = x, Y = y\}$, $y \in S_2$, vì $Y$ nhận đúng một giá trị trong $S_2$. Tính cộng tính đếm được cho công thức thứ nhất. Công thức thứ hai chứng minh tương tự khi đổi vai trò của hai biến.
+:::
+
+::: lean prop:jd-marginal-pmf
 :::
 
 Trong ví dụ đồng xu, $p_X = (\frac14, \frac12, \frac14)$ trên $\{0, 1, 2\}$ và $p_Y = (\frac18, \frac38, \frac38, \frac18)$ trên $\{0, 1, 2, 3\}$. Đây là các phân phối $\operatorname{Bin}(2, \frac12)$ và $\operatorname{Bin}(3, \frac12)$ của Chương 5, đúng như phải thế.

@@ -27,6 +27,9 @@ $$ \mathbb{P}(a < X \le b, c < Y \le d) = \big(F_X(b) - F_X(a)\big)\big(F_Y(d) -
 So the joint distribution $\mu_{X,Y}$ and the product of the two marginals agree on all rectangles. Both are probabilities on $\mathcal{B}(\mathbb{R}^2)$, and the uniqueness theorem of N6 behind @thm:jd-joint-cdf-determines shows that they agree on all Borel sets of the plane, in particular on $B_1 \times B_2$.
 :::
 
+::: lean thm:jd-independence-criterion
+:::
+
 The coordinates $U$ and $V$ of @ex:jd-min-max-cdf are independent and uniform, since $F_{U,V}(s, t) = st$. For any laws on the line there are independent variables with these laws, even an infinite sequence: @thm:cp-coin-tossing gives the idea, and N6 gives the proof.
 
 ## Pmfs and densities that factor

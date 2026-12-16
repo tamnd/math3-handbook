@@ -1,7 +1,7 @@
 ---
 title: Hàm của hai biến và nghịch lý Bertrand
 source: content/P1-probability/07-joint-distributions/06-jd-change-of-variables.md
-source_hash: "c8fd9484"
+source_hash: "272063b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ g(u, v) = f\big(S(u, v)\big) \, |J_S(u, v)| \quad \text{với } (u, v) \in E 
 N2, Chương 11 chứng minh công thức đổi biến $\iint_{S(B)} f(x, y) \, dx \, dy = \iint_B f(S(u, v)) \, |J_S(u, v)| \, du \, dv$ cho các miền $B \subseteq E$. Với $B$ là một hình chữ nhật, $\{(U, V) \in B\} = \{(X, Y) \in S(B)\}$, nên
 $$ \mathbb{P}\big((U, V) \in B\big) = \iint_{S(B)} f = \iint_B g , $$
 đây chính là @def:joint-density cho $g$.
+:::
+
+::: lean thm:jd-change-of-variables
 :::
 
 Các ánh xạ tuyến tính chỉ cần giải tích một biến. Lấy phép trượt $U = X + cY$, $V = Y$, với ánh xạ ngược $S(u, v) = (u - cv, v)$ và $J_S = 1$. Thế $x = s - cy$ vào tích phân bên trong, với $y$ cố định:

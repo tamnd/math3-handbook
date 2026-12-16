@@ -35,6 +35,9 @@ by part 1. So $f_\rho$ is a joint density of $(Z_1, Y')$, and in particular part
 2. By part 1 and @prop:jd-marginal-density, $f_X(x) = \varphi(x) \int \frac1s \varphi(\frac{y - \rho x}{s}) \, dy = \varphi(x)$. The density is symmetric in $x$ and $y$, so $f_Y = \varphi$ too. By part 3 and @thm:jd-joint-cdf-determines, $(X, Y)$ has the law of $(Z_1, \rho Z_1 + s Z_2)$, and covariances depend only on the joint law. So $\operatorname{Cov}(X, Y) = \rho \operatorname{Var}(Z_1) + s \operatorname{Cov}(Z_1, Z_2) = \rho$, by @prop:jd-covariance-rules. Both variances are 1, so the correlation is $\rho$ too.
 :::
 
+::: lean prop:jd-bivariate-normal
+:::
+
 Part 3 is how a computer makes bivariate normal pairs: two independent normal numbers, then one linear step. By part 2 and the rules of the covariance, the general law of @def:bivariate-normal has the marginals $\mathcal{N}(\mu_1, \sigma_1^2)$ and $\mathcal{N}(\mu_2, \sigma_2^2)$, and the correlation $\rho$.
 
 ## Uncorrelated means independent

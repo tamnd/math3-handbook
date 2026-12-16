@@ -28,6 +28,9 @@ $$ \{(X, Y) \in (a, b] \times (c, d]\} = \{a < X \le b\} \cap \{c < Y \le d\} , 
 an intersection of two events, so $\mathcal{G}$ contains all rectangles. Since $\mathcal{B}(\mathbb{R}^2)$ is the smallest σ-algebra with this property, $\mathcal{B}(\mathbb{R}^2) \subseteq \mathcal{G}$. The function $\mu_{X,Y}$ is a probability: $\mu_{X,Y}(\mathbb{R}^2) = \mathbb{P}(\Omega) = 1$, and the preimages of disjoint sets are disjoint, so countable additivity passes from $\mathbb{P}$ to $\mu_{X,Y}$.
 :::
 
+::: lean prop:jd-vector-events
+:::
+
 A consequence: if $g : \mathbb{R}^2 \to \mathbb{R}$ is continuous, then $g(X, Y)$ is a random variable. Indeed $\{g(X, Y) \le t\} = \{(X, Y) \in g^{-1}((-\infty, t])\}$, and $g^{-1}((-\infty, t])$ is a closed set of the plane. So $X + Y$, $XY$, $X^2 + Y^2$ and $\max(X, Y)$ are random variables, and the dart question has an answer: $\mathbb{P}(X^2 + Y^2 \le r^2) = \mu_{X,Y}(\text{disc of radius } r)$.
 
 ## The joint distribution function
