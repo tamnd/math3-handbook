@@ -1,0 +1,27 @@
+code: S12
+title: Hình học và các phép biến hình
+description: >-
+  Bạn sẽ trượt, lật, quay và kéo giãn các hình, tìm hiểu tại sao các góc của một tam giác có tổng bằng 180°, chứng minh định lý Pythagore bằng một hình vẽ, và đo những khoảng cách mà bạn không thể đi bộ qua.
+slug: geometry-and-transformations
+level: middle
+grades: [7, 8]
+budget: 300
+prerequisites: [S11]
+lean_lib: S12
+chapters:
+  - 01-angles-and-parallels
+  - 02-triangle-angle-sum
+  - 03-ruler-and-compass
+  - 04-slides-flips-turns
+  - 05-congruent-shapes
+  - 06-similar-shapes
+  - 07-squares-and-roots
+  - 08-root-two
+  - 09-pythagoras
+  - 10-distance-in-the-plane
+  - 11-prisms-and-cylinders
+  - 12-cones-and-spheres
+source: content/S12-geometry-and-transformations/volume.yaml
+source_hash: "fc9a9ea7"
+translator: agent
+reviewed_by: ""
