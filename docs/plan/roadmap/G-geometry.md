@@ -7,7 +7,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | Code | Title | Level | Year | Prerequisites | Pages |
 | --- | --- | --- | --- | --- | --- |
 | G1 | Topology | undergraduate | 2 | N3 | 400 |
-| G2 | Classical Geometry | undergraduate | 2 | A3, G24 | 350 |
+| G2 | Classical Geometry | undergraduate | 2 | A2, A3, G24 | 350 |
 | G3 | Curves and Surfaces | undergraduate | 2 | N2, A2 | 400 |
 | G4 | Manifolds | undergraduate | 3 | G1, A2 | 500 |
 | G5 | Algebraic Topology | undergraduate | 3 | G1, A4 | 500 |
@@ -117,7 +117,7 @@ title: Classical Geometry
 slug: classical-geometry
 level: undergraduate
 year: 2
-prereqs: [A3, G24]
+prereqs: [A2, A3, G24]
 pages: 350
 msc: [51M, 51N]
 status: planned
@@ -1199,7 +1199,7 @@ Class 22 is shared with shelf A, which covers representation theory of Lie group
 
 **Changed volumes.**
 
-- G2 Classical Geometry: the classical theorems on triangles and circles (old chapter 3) move to G24, and convex polytopes and Euler's formula (old chapter 10) move to G26. New chapters on the finite subgroups of SO(3), frieze and wallpaper groups, and the hyperboloid model. G24 is a new prerequisite, for inversion and the cross ratio.
+- G2 Classical Geometry: the classical theorems on triangles and circles (old chapter 3) move to G24, and convex polytopes and Euler's formula (old chapter 10) move to G26. New chapters on the finite subgroups of SO(3), frieze and wallpaper groups, and the hyperboloid model. G24 is a new prerequisite, for inversion and the cross ratio. A2 is a new prerequisite too ([29_g2.md](../29_g2.md)), for the signature of a form, Sylvester's law of inertia and the Lorentz form of the hyperboloid model.
 - G3 Curves and Surfaces: old chapters 1 and 2 merge into one chapter that recalls the curvature and Frenet frame of N2 (chapter 3), where they have their home now.
 - G8 Riemannian Geometry: the Gauss-Bonnet-Chern theorem moves to G11, after Chern-Weil theory; the first look at the Ricci flow moves to G20; Bochner's method comes from old G20; the second variation gets its own chapter, with the Bonnet-Myers theorem as the milestone.
 - G11 Characteristic Classes: chapter 6 adds the Gauss-Bonnet-Chern theorem.

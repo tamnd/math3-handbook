@@ -88,7 +88,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [N4](N-analysis.md#n4-ordinary-differential-equations) | Ordinary Differential Equations | 2 | N2, N3, A2 | 400 |
 | [N5](N-analysis.md#n5-complex-analysis) | Complex Analysis | 2 | N2, N3 | 450 |
 | [G1](G-geometry.md#g1-topology) | Topology | 2 | N3, F3 | 400 |
-| [G2](G-geometry.md#g2-classical-geometry) | Classical Geometry | 2 | A3, G24 | 350 |
+| [G2](G-geometry.md#g2-classical-geometry) | Classical Geometry | 2 | A2, A3, G24 | 350 |
 | [G3](G-geometry.md#g3-curves-and-surfaces) | Curves and Surfaces | 2 | N2, A2 | 400 |
 | [T1](T-number-theory.md#t1-elementary-number-theory) | Elementary Number Theory | 2 | F1 | 350 |
 | [D2](D-discrete.md#d2-combinatorics) | Combinatorics | 2 | D1, A1 | 400 |
