@@ -13,5 +13,4 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\{ 0, 1 \}^J$ | the Cantor cube, the product of copies of the discrete space $\{ 0, 1 \}$ indexed by $J$ | @sec:tych-uses |
 | $\beta X$ | the Stone-Čech compactification of a completely regular space $X$ | @sec:tych-stone-cech |

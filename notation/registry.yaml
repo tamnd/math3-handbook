@@ -3484,10 +3484,6 @@ symbols:
     concept: function-support
     volume: G1
   # G1 Topology, Chapter 9
-  - latex: '\{0,1\}^J'
-    meaning: the Cantor cube, the product of copies of the discrete space {0, 1} indexed by J
-    concept: cantor-cube
-    volume: G1
   - latex: '\beta X'
     meaning: the Stone-Cech compactification of a completely regular space X
     concept: stone-cech-compactification

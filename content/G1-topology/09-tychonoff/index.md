@@ -8,7 +8,7 @@ Chapter 5 proved that a product of two compact spaces is compact, and so a produ
 A basic open set of $[0, 1]^J$, with each coordinate drawn as a vertical interval. The set restricts the coordinates $j_1$, $j_2$ and $j_3$ to the coloured intervals and leaves all other coordinates free. A point of the cube is a function on $J$, drawn as a path through one value on each interval; the solid path is in the set, and the dashed one is not.
 :::
 
-The proof is short with the tools of Chapter 8. An ultrafilter on the product sends an ultrafilter to each factor, each of these converges, and the limits form a point to which the first ultrafilter converges. The axiom of choice enters twice, and Kelley showed that it cannot be avoided: Tychonoff's theorem implies the axiom of choice. The last sections use the theorem. They prove that the Cantor cubes $\{ 0, 1 \}^J$ are compact, that a graph whose finite parts can be coloured with $k$ colours can be coloured with $k$ colours, and that each completely regular space has a largest compactification.
+The proof is short with the tools of Chapter 8. An ultrafilter on the product sends an ultrafilter to each factor, each of these converges, and the limits form a point to which the first ultrafilter converges. The axiom of choice enters twice, and Kelley showed that no proof can avoid it: Tychonoff's theorem implies the axiom of choice. The last sections use the theorem. They prove that the Cantor cubes $\{ 0, 1 \}^J$ are compact, and that a graph has a $k$-colouring when each of its finite parts has one. Then they build the largest compactification of a completely regular space.
 
 ## Goals
 

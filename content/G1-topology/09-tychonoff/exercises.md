@@ -59,7 +59,7 @@ Prove @thm:cho-szpilrajn again with compactness: each partial order $\le$ on a s
 :::
 
 ::: exercise exr:tych-not-sequential {level=3}
-Let $X = \{ 0, 1 \}^{\mathcal{P}(\mathbb{N})}$, and let $f_n \in X$ be given by $f_n(A) = 1$ when $n \in A$ and $f_n(A) = 0$ otherwise. Show that no subsequence of $(f_n)$ converges. So $X$ is compact but not sequentially compact.
+Let $X = \{ 0, 1 \}^{\mathcal{P}(\mathbb{N})}$, and let $f_n \in X$ be the function with $f_n(A) = 1$ when $n \in A$ and $f_n(A) = 0$ otherwise. Show that no subsequence of $(f_n)$ converges. So $X$ is compact but not sequentially compact.
 :::
 
 ::: exercise exr:tych-bounded-sequences {level=3}

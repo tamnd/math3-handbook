@@ -5,7 +5,7 @@ title: The Stone-Čech compactification
 The one-point compactification of @def:tcpt-one-point adds as few points as possible to a locally compact Hausdorff space. This section adds as many as possible. By @thm:ury-cube-embedding, a completely regular space $X$ sits in a cube $[0, 1]^J$. The cube is compact by @thm:tych-tychonoff, so the closure of $X$ in it is a compact Hausdorff space that contains $X$ as a dense subspace. This closure has a universal property.
 
 ::: definition def:tych-stone-cech (Stone-Čech compactification)
-Let $X$ be a completely regular space. A **Stone-Čech compactification** of $X$ is a compact Hausdorff space $\beta X$ with an embedding $\iota \colon X \to \beta X$ whose image is dense, such that for each continuous map $f \colon X \to K$ to a compact Hausdorff space $K$ there is a unique continuous $\bar{f} \colon \beta X \to K$ with $\bar{f} \circ \iota = f$.
+Let $X$ be a completely regular space. A **Stone-Čech compactification** of $X$ is a compact Hausdorff space $\beta X$ with an embedding $\iota \colon X \to \beta X$ whose image is dense, and with the following extension property. For each continuous map $f \colon X \to K$ to a compact Hausdorff space $K$ there is a unique continuous $\bar{f} \colon \beta X \to K$ with $\bar{f} \circ \iota = f$.
 :::
 
 ::: theorem thm:tych-stone-cech (Existence and uniqueness)
@@ -48,7 +48,13 @@ So $(\beta \mathbb{N}, \iota)$ is the Stone-Čech compactification of $\mathbb{N
 Each map from the discrete space $\mathbb{N}$ is continuous, so parts 2 and 3 give the property of @def:tych-stone-cech. Uniqueness of $\bar{f}$ follows from the remark in the proof of @thm:tych-stone-cech.
 :::
 
-@fig:tych-beta-n shows the basic open set $\hat{A}$ for the even numbers. The principal ultrafilters are few: there are only countably many. Each other point of $\beta \mathbb{N}$ is a free ultrafilter, and its existence needs the ultrafilter lemma, @thm:club-ultrafilter-exists. There are many of them: $\beta \mathbb{N}$ has $2^{\mathfrak{c}}$ points, where $\mathfrak{c}$ is the cardinality of $\mathbb{R}$. The upper bound is easy, since an ultrafilter is a subset of $\mathcal{P}(\mathbb{N})$. Engelking proves the lower bound [@engelking1989].
+@fig:tych-beta-n shows the basic open set $\hat{A}$ for the even numbers. The principal ultrafilters are few: there are only countably many. Each other point of $\beta \mathbb{N}$ is a free ultrafilter, and its existence needs the ultrafilter lemma, @thm:club-ultrafilter-exists. There are many of them.
+
+::: proposition prop:tych-beta-n-size (The size of $\beta \mathbb{N}$)
+The space $\beta \mathbb{N}$ has $2^{\mathfrak{c}}$ points, where $\mathfrak{c}$ is the cardinality of $\mathbb{R}$.
+:::
+
+The upper bound is easy, since an ultrafilter is a subset of $\mathcal{P}(\mathbb{N})$, and $\mathcal{P}(\mathcal{P}(\mathbb{N}))$ has $2^{\mathfrak{c}}$ elements. We do not prove the lower bound; Engelking gives a proof [@engelking1989].
 
 ::: figure fig:tych-beta-n {fig=g1-tych-beta-n width=0.9}
 The space $\beta \mathbb{N}$. The points $\iota(0), \iota(1), \dots$ lie on a line and are isolated; the free ultrafilters form the closed set at the right. The set $\hat{A}$ for the even numbers $A$ is shaded. It holds the points $\iota(n)$ with $n$ even and the free ultrafilters that contain $A$. Its complement, the set for the odd numbers, is also open.

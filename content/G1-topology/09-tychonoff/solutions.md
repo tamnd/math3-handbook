@@ -13,7 +13,7 @@ title: Solutions
 ::: answer chk:tych-proof
 1. In the converse: the basic open set $B$ is the intersection of the $n$ sets $p_{i_k}^{-1}(U_{i_k})$, and a filter is closed under finite intersections. An intersection of infinitely many members need not be in the filter.
 2. In an indiscrete space each filter converges to each point. So each point of $X_i$ is a limit of $p_i(\mathcal{U})$, and the proof can choose any point $x$ of the product.
-3. A filter on a Hausdorff space has at most one limit, by part 3 of @thm:fil-closure-filters. So each $x_i$ is fixed, and so is $x$.
+3. A filter on a Hausdorff space has at most one limit, by part 3 of @thm:fil-closure-filters. So each $x_i$ is unique, and so is $x$.
 :::
 
 ::: answer chk:tych-choice
@@ -84,7 +84,13 @@ example {ι : Type*} {X : ι → Type*} [∀ i, TopologicalSpace (X i)] [∀ i, 
 #print axioms tychonoff_univ
 ```
 
-AXIOMS_PLACEHOLDER
+The last line prints:
+
+```text
+'tychonoff_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+The proof uses `Classical.choice`. By @thm:tych-kelley, no proof of the general statement can avoid the axiom of choice.
 :::
 
 ::: solution exr:tych-alexander-proof

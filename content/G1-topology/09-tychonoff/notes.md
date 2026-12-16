@@ -10,7 +10,7 @@ The proof of Section 2, with ultrafilters, goes back to the notes of Henri Carta
 
 ## Where it goes
 
-Chapter 10 uses the compact Hilbert cube $[0, 1]^{\mathbb{N}}$ to prove the Urysohn metrization theorem. Chapter 11 returns to compactness in metric spaces, where it is completeness together with total boundedness. In N7, the Banach-Alaoglu theorem places the unit ball of a dual space in a product of intervals and gets its weak-$*$ compactness from @thm:tych-tychonoff. The space $\beta \mathbb{N}$ carries limits along ultrafilters, which give a limit to each bounded sequence and a short proof of Hindman's theorem in combinatorics. The Cantor cubes $\{ 0, 1 \}^J$ are the Stone spaces of free Boolean algebras, so F2's Stone duality meets this chapter there.
+Chapter 10 uses the compact Hilbert cube $[0, 1]^{\mathbb{N}}$ to prove the Urysohn metrization theorem. Chapter 12 shows that the topology of pointwise convergence on a space of functions is a product topology, so Tychonoff's theorem applies there. In N7, the Banach-Alaoglu theorem places the unit ball of a dual space in a product of intervals and gets its weak-$*$ compactness from @thm:tych-tychonoff. The space $\beta \mathbb{N}$ carries limits along ultrafilters, which give a limit to each bounded sequence and a short proof of Hindman's theorem in combinatorics. The Cantor cubes $\{ 0, 1 \}^J$ are the Stone spaces of free Boolean algebras, so F2's Stone duality meets this chapter there.
 
 ## Other books
 
