@@ -1,0 +1,12 @@
+key: stone1974
+type: article
+authors: [M. Stone]
+title: Cross-validatory choice and assessment of statistical predictions
+journal: Journal of the Royal Statistical Society, Series B
+volume: 36
+number: 2
+year: 1974
+pages: 111-133
+doi: 10.1111/j.2517-6161.1974.tb00994.x
+open: false
+note: Uses cross-validation, in which each observation is predicted from the others, both to choose a statistical predictor and to assess it.

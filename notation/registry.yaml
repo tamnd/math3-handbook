@@ -461,6 +461,8 @@ symbols:
         scope: N3
       - scope: P2/02-sampling-laws
         meaning: the Helmert matrix
+      - scope: P2/10-least-squares-regression
+        meaning: the hat matrix X(X^T X)^{-1}X^T
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -3239,3 +3241,58 @@ symbols:
     meaning: the one-point compactification of a space X
     concept: one-point-compactification
     volume: G1
+  # P2 Statistics, Chapter 10
+  - latex: 'S_{xx}'
+    meaning: the sum of the squared deviations of the x values from their mean
+    volume: P2
+  - latex: '\hat{\boldsymbol{\beta}}'
+    meaning: the least squares estimator of the coefficient vector of a linear regression model
+    concept: least-squares-estimator
+    volume: P2
+  - latex: '\operatorname{RSS}'
+    meaning: the residual sum of squares, the sum of the squared residuals
+    concept: fitted-value
+    volume: P2
+  - latex: 's^2'
+    meaning: the residual variance RSS/(n - p), an unbiased estimator of the error variance
+    concept: least-squares-estimator
+    volume: P2
+  - latex: 'h_{ii}'
+    meaning: the hat value of observation i, the diagonal entry (i, i) of the hat matrix
+    concept: hat-value
+    volume: P2
+  - latex: 'r_i'
+    meaning: the standardized residual of observation i
+    concept: standardized-residual
+    volume: P2
+  - latex: '\hat{\boldsymbol{\beta}}_{(i)}'
+    meaning: the least squares estimate from the data without observation i
+    concept: cooks-distance
+    volume: P2
+  - latex: 'D_i'
+    meaning: the Cook's distance of observation i
+    concept: cooks-distance
+    volume: P2
+  - latex: '\operatorname{TSS}'
+    meaning: the total sum of squares, the sum of the squared deviations of the responses from their mean
+    volume: P2
+  - latex: 'R^2'
+    meaning: the coefficient of determination 1 - RSS/TSS
+    concept: coefficient-of-determination
+    volume: P2
+  - latex: '\operatorname{VIF}_{.}'
+    meaning: the variance inflation factor of regressor j
+    concept: variance-inflation-factor
+    volume: P2
+  - latex: '\hat{\boldsymbol{\beta}}_\lambda'
+    meaning: the ridge regression estimator with the penalty lambda
+    concept: ridge-regression
+    volume: P2
+  - latex: '\bar R^2'
+    meaning: the adjusted R squared, 1 - (RSS/(n - p))/(TSS/(n - 1))
+    concept: adjusted-r-squared
+    volume: P2
+  - latex: '\operatorname{CV}'
+    meaning: the leave-one-out cross-validation error of a model
+    concept: cross-validation
+    volume: P2

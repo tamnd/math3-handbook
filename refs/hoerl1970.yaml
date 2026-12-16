@@ -1,0 +1,12 @@
+key: hoerl1970
+type: article
+authors: [Arthur E. Hoerl, Robert W. Kennard]
+title: "Ridge regression: biased estimation for nonorthogonal problems"
+journal: Technometrics
+volume: 12
+number: 1
+year: 1970
+pages: 55-67
+doi: 10.1080/00401706.1970.10488634
+open: false
+note: Adds small positive quantities to the diagonal of X'X when the regressors are far from orthogonal, which gives biased estimates with a smaller mean square error than least squares, and introduces the ridge trace.

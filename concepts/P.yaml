@@ -1288,3 +1288,116 @@
     en: [simultaneous confidence level, simultaneous level]
   home: P2/05-interval-estimation/08-cint-simultaneous
   prerequisites: [coverage-probability]
+# P2 Statistics, Chapter 10
+- id: linear-regression-model
+  term:
+    en: linear regression model
+    vi: mô hình hồi quy tuyến tính
+  forms:
+    en: [linear regression models, linear model, linear models, normal linear regression model]
+  home: P2/10-least-squares-regression/02-ols-model
+  prerequisites: [random-vector, expectation, covariance-matrix, rank-of-matrix]
+- id: design-matrix
+  term:
+    en: design matrix
+    vi: ma trận thiết kế
+  forms:
+    en: [design matrices]
+  home: P2/10-least-squares-regression/02-ols-model
+  prerequisites: [linear-regression-model]
+- id: indicator-regressor
+  term:
+    en: indicator regressor
+    vi: biến hồi quy chỉ thị
+  forms:
+    en: [indicator regressors, indicator column, indicator columns, dummy variable, dummy variables]
+  home: P2/10-least-squares-regression/02-ols-model
+  prerequisites: [design-matrix]
+- id: least-squares-estimator
+  term:
+    en: least squares estimator
+    vi: ước lượng bình phương tối thiểu
+  forms:
+    en: [least squares estimators, least squares estimate, least squares estimates, OLS estimator]
+  home: P2/10-least-squares-regression/03-ols-estimator
+  prerequisites: [linear-regression-model, estimator, least-squares-solution, normal-equations]
+- id: hat-matrix
+  term:
+    en: hat matrix
+    vi: ma trận mũ
+  forms:
+    en: [hat matrices]
+  home: P2/10-least-squares-regression/03-ols-estimator
+  prerequisites: [design-matrix, projection-matrix, orthogonal-projection]
+- id: fitted-value
+  term:
+    en: fitted value
+    vi: giá trị khớp
+  forms:
+    en: [fitted values]
+  home: P2/10-least-squares-regression/03-ols-estimator
+  prerequisites: [least-squares-estimator, hat-matrix, residual]
+- id: standardized-residual
+  term:
+    en: standardized residual
+    vi: phần dư chuẩn hóa
+  forms:
+    en: [standardized residuals]
+  home: P2/10-least-squares-regression/06-ols-diagnostics
+  prerequisites: [fitted-value, hat-value, residual]
+- id: hat-value
+  term:
+    en: hat value
+    vi: giá trị mũ
+  forms:
+    en: [hat values]
+  home: P2/10-least-squares-regression/06-ols-diagnostics
+  prerequisites: [hat-matrix]
+- id: cooks-distance
+  term:
+    en: Cook's distance
+    vi: khoảng cách Cook
+  forms:
+    en: [Cook's distances]
+  home: P2/10-least-squares-regression/06-ols-diagnostics
+  prerequisites: [least-squares-estimator, hat-value, standardized-residual]
+- id: multicollinearity
+  term:
+    en: multicollinearity
+    vi: đa cộng tuyến
+  forms:
+    en: [collinearity, collinear regressors]
+  home: P2/10-least-squares-regression/07-ols-ridge
+  prerequisites: [design-matrix, condition-number, singular-value]
+- id: variance-inflation-factor
+  term:
+    en: variance inflation factor
+    vi: hệ số phóng đại phương sai
+  forms:
+    en: [variance inflation factors, VIF]
+  home: P2/10-least-squares-regression/07-ols-ridge
+  prerequisites: [multicollinearity, least-squares-estimator, coefficient-of-determination]
+- id: ridge-regression
+  term:
+    en: ridge regression
+    vi: hồi quy ridge
+  forms:
+    en: [ridge estimator, ridge estimators, ridge estimate]
+  home: P2/10-least-squares-regression/07-ols-ridge
+  prerequisites: [least-squares-estimator, multicollinearity, mean-squared-error, estimator-bias, singular-value]
+- id: cross-validation
+  term:
+    en: cross-validation
+    vi: kiểm định chéo
+  forms:
+    en: [leave-one-out cross-validation, cross-validation error]
+  home: P2/10-least-squares-regression/08-ols-model-choice
+  prerequisites: [least-squares-estimator, hat-value]
+- id: adjusted-r-squared
+  term:
+    en: adjusted R squared
+    vi: R bình phương hiệu chỉnh
+  forms:
+    en: [adjusted R-squared, adjusted coefficient of determination]
+  home: P2/10-least-squares-regression/08-ols-model-choice
+  prerequisites: [coefficient-of-determination, linear-regression-model]

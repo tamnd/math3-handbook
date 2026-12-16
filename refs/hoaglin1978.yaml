@@ -1,0 +1,12 @@
+key: hoaglin1978
+type: article
+authors: [David C. Hoaglin, Roy E. Welsch]
+title: The hat matrix in regression and ANOVA
+journal: The American Statistician
+volume: 32
+number: 1
+year: 1978
+pages: 17-22
+doi: 10.1080/00031305.1978.10479237
+open: false
+note: Studies the matrix that maps the observed responses to the fitted values and uses its diagonal elements to find the points that have a large effect on a regression fit.

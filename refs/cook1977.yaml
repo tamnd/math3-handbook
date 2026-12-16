@@ -1,0 +1,12 @@
+key: cook1977
+type: article
+authors: [R. Dennis Cook]
+title: Detection of influential observation in linear regression
+journal: Technometrics
+volume: 19
+number: 1
+year: 1977
+pages: 15-18
+doi: 10.1080/00401706.1977.10489493
+open: false
+note: Proposes a measure, based on confidence ellipsoids, of the contribution of each data point to the least squares estimate; it combines the studentized residual with the variances of the residual and the predicted value. Now called Cook's distance.

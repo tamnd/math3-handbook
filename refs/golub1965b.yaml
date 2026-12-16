@@ -1,0 +1,12 @@
+key: golub1965b
+type: article
+authors: [G. Golub]
+title: Numerical methods for solving linear least squares problems
+journal: Numerische Mathematik
+volume: 7
+number: 3
+year: 1965
+pages: 206-216
+doi: 10.1007/BF01436075
+open: false
+note: Solves the linear least squares problem with an orthogonal triangularization of the matrix by Householder transformations, without the matrix of the normal equations.
