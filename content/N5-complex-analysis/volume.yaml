@@ -8,7 +8,7 @@ prerequisites: [N2, N3]
 lean_lib: N5
 chapters:
   - 01-holomorphic
-  - 02-power-series
+  - 02-complex-power-series
   - 03-cauchy-theorem
   - 04-integral-formula
   - 05-laurent

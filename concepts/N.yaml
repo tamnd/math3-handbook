@@ -3427,7 +3427,7 @@
   forms:
     en: [discs of convergence]
     vi: [các đĩa hội tụ]
-  home: N5/02-power-series/02-cps-disc
+  home: N5/02-complex-power-series/02-cps-disc
   prerequisites: [power-series, radius-of-convergence, complex-modulus]
   mathlib: FormalMultilinearSeries.radius
 - id: complex-exponential
@@ -3437,7 +3437,7 @@
   forms:
     en: [complex exponential]
     vi: [mũ phức]
-  home: N5/02-power-series/04-cps-exponential
+  home: N5/02-complex-power-series/04-cps-exponential
   prerequisites: [exponential-function, disc-of-convergence]
   mathlib: Complex.exp
 - id: complex-sine-cosine
@@ -3447,7 +3447,7 @@
   forms:
     en: [complex sine, complex cosine]
     vi: [sin phức, cosin phức]
-  home: N5/02-power-series/05-cps-trigonometric
+  home: N5/02-complex-power-series/05-cps-trigonometric
   prerequisites: [sine, cosine, complex-exponential]
   mathlib: Complex.sin
 - id: branch-of-logarithm
@@ -3457,7 +3457,7 @@
   forms:
     en: [branches of the logarithm, branch of log, branch]
     vi: [các nhánh của lôgarit, nhánh]
-  home: N5/02-power-series/06-cps-logarithm
+  home: N5/02-complex-power-series/06-cps-logarithm
   prerequisites: [complex-exponential, complex-region, natural-logarithm]
 - id: principal-logarithm
   term:
@@ -3466,7 +3466,7 @@
   forms:
     en: [principal branch of the logarithm]
     vi: [nhánh chính của lôgarit]
-  home: N5/02-power-series/06-cps-logarithm
+  home: N5/02-complex-power-series/06-cps-logarithm
   prerequisites: [branch-of-logarithm, principal-value-argument]
   mathlib: Complex.log
 - id: complex-power
@@ -3476,7 +3476,7 @@
   forms:
     en: [complex powers, principal power]
     vi: [các lũy thừa phức, lũy thừa chính]
-  home: N5/02-power-series/07-cps-powers
+  home: N5/02-complex-power-series/07-cps-powers
   prerequisites: [branch-of-logarithm]
   mathlib: Complex.cpow
 - id: principal-root
@@ -3486,7 +3486,7 @@
   forms:
     en: [principal root]
     vi: [căn chính]
-  home: N5/02-power-series/07-cps-powers
+  home: N5/02-complex-power-series/07-cps-powers
   prerequisites: [complex-power, principal-logarithm]
 - id: complex-analytic
   term:
@@ -3495,7 +3495,7 @@
   forms:
     en: [complex analytic, analytic]
     vi: [giải tích phức, giải tích]
-  home: N5/02-power-series/08-cps-analytic
+  home: N5/02-complex-power-series/08-cps-analytic
   prerequisites: [analytic-function, disc-of-convergence, complex-region]
   mathlib: AnalyticAt
 # N5 Complex Analysis, Chapter 3

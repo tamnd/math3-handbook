@@ -1,0 +1,5 @@
+title: Power series and the complex exponential
+budget: 28
+concepts: [disc-of-convergence, complex-exponential, complex-sine-cosine, branch-of-logarithm, principal-logarithm, complex-power, principal-root, complex-analytic]
+figures: [n5-cps-opening, n5-cps-disc, n5-cps-boundary, n5-cps-exp-grid, n5-cps-exp-strip, n5-cps-sin-rectangle, n5-cps-log-branch, n5-cps-sqrt, n5-cps-recentering]
+sources: [euler1748, cauchy1821, abel1826, hadamard1892, landau1929, steinshakarchi2003, ahlfors1979]
