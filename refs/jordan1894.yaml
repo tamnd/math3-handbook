@@ -1,0 +1,11 @@
+key: jordan1894
+type: book
+authors: [Camille Jordan]
+title: "Cours d'analyse de l'École polytechnique, Tome II: Calcul intégral"
+edition: 2nd
+publisher: Gauthier-Villars et fils
+address: Paris
+year: 1894
+url: https://books.google.com/books?id=G2ZKAAAAMAAJ
+open: true
+note: In French. The part on complex integrals bounds the integral over a large half circle, the bound now named Jordan's lemma.
