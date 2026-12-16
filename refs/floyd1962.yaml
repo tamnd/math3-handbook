@@ -1,0 +1,12 @@
+key: floyd1962
+type: article
+authors: [Robert W. Floyd]
+title: "Algorithm 97: Shortest path"
+journal: Communications of the ACM
+volume: 5
+number: 6
+year: 1962
+pages: 345
+doi: 10.1145/367766.368168
+open: false
+note: A procedure of a few lines that computes the shortest paths between all pairs of vertices from the table of arc lengths, by three nested loops with the inner vertex in the outer loop.

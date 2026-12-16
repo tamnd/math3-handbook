@@ -1,0 +1,12 @@
+key: johnson1977
+type: article
+authors: [Donald B. Johnson]
+title: Efficient algorithms for shortest paths in sparse networks
+journal: Journal of the ACM
+volume: 24
+number: 1
+year: 1977
+pages: 1-13
+doi: 10.1145/321992.321993
+open: false
+note: Reweights the arcs by potentials from one shortest-path computation so that all weights become nonnegative, and then finds all shortest paths of a sparse network by repeated runs of Dijkstra's algorithm.

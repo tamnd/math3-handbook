@@ -1,0 +1,12 @@
+key: sharir1981
+type: article
+authors: [M. Sharir]
+title: A strong-connectivity algorithm and its applications in data flow analysis
+journal: Computers & Mathematics with Applications
+volume: 7
+number: 1
+year: 1981
+pages: 67-72
+doi: 10.1016/0898-1221(81)90008-0
+open: false
+note: Finds the strong components of a directed graph by two depth-first searches, the second one on the reverse graph in decreasing order of finish times, and applies them to data flow analysis.

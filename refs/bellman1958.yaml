@@ -1,0 +1,12 @@
+key: bellman1958
+type: article
+authors: [Richard Bellman]
+title: On a routing problem
+journal: Quarterly of Applied Mathematics
+volume: 16
+number: 1
+year: 1958
+pages: 87-90
+doi: 10.1090/qam/102435
+open: false
+note: Finds the shortest routes between the cities of a network by the functional equation f_i = min_j (t_ij + f_j) and its solution by successive approximation.

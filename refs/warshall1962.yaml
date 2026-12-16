@@ -1,0 +1,12 @@
+key: warshall1962
+type: article
+authors: [Stephen Warshall]
+title: A theorem on Boolean matrices
+journal: Journal of the ACM
+volume: 9
+number: 1
+year: 1962
+pages: 11-12
+doi: 10.1145/321105.321107
+open: false
+note: Computes the transitive closure of a Boolean matrix, the reachability relation of a directed graph, in n^3 steps.

@@ -1,0 +1,12 @@
+key: aspvall1979
+type: article
+authors: [Bengt Aspvall, Michael F. Plass, Robert Endre Tarjan]
+title: A linear-time algorithm for testing the truth of certain quantified boolean formulas
+journal: Information Processing Letters
+volume: 8
+number: 3
+year: 1979
+pages: 121-123
+doi: 10.1016/0020-0190(79)90002-4
+open: false
+note: Decides a formula in conjunctive normal form with two literals in each clause in linear time, by the strong components of its implication graph, and extends the method to quantified formulas.

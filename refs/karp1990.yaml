@@ -1,0 +1,12 @@
+key: karp1990
+type: article
+authors: [Richard M. Karp]
+title: The transitive closure of a random digraph
+journal: Random Structures & Algorithms
+volume: 1
+number: 1
+year: 1990
+pages: 73-93
+doi: 10.1002/rsa.3240010106
+open: false
+note: Studies the random directed graph with n vertices and arc probability c/n, and shows that for c > 1 it has one strong component of about θ² n vertices, where θ = 1 - e^{-cθ}, and that all other components are small.

@@ -3172,6 +3172,100 @@
     vi: hàm Ackermann ngược
   home: D12/05-union-find/04-dsu-ackermann
   prerequisites: [ackermann-function]
+# Chapter 6 Graph algorithms: strong components, topological order and shortest paths
+- id: dfs-arc-classes
+  term:
+    en: classification of arcs
+    vi: phân loại cung
+  forms:
+    en: [tree arc, back arc, forward arc, cross arc]
+    vi: [cung cây, cung ngược, cung xuôi, cung chéo]
+  home: D12/06-graph-algorithms/02-gra-dfs
+  prerequisites: [depth-first-search, directed-graph]
+- id: topological-sort
+  term:
+    en: topological sort
+    vi: thuật toán sắp xếp tô pô
+  forms:
+    en: [topological sorting algorithm]
+  home: D12/06-graph-algorithms/03-gra-topological
+  prerequisites: [topological-order, depth-first-search]
+- id: kosaraju-sharir-algorithm
+  term:
+    en: Kosaraju-Sharir algorithm
+    vi: thuật toán Kosaraju-Sharir
+  forms:
+    en: [algorithm of Kosaraju and Sharir]
+  home: D12/06-graph-algorithms/04-gra-strong
+  prerequisites: [strong-component, depth-first-search]
+- id: shortest-path-weight
+  term:
+    en: shortest-path weight
+    vi: trọng số đường đi ngắn nhất
+  forms:
+    en: [shortest-path weights, shortest path, shortest paths]
+    vi: [đường đi ngắn nhất]
+  home: D12/06-graph-algorithms/05-gra-bellman-ford
+  prerequisites: [directed-graph, walk]
+- id: negative-cycle
+  term:
+    en: negative cycle
+    vi: chu trình âm
+  forms:
+    en: [negative cycles, cycle of negative weight]
+    vi: [các chu trình âm]
+  home: D12/06-graph-algorithms/05-gra-bellman-ford
+  prerequisites: [shortest-path-weight, graph-cycle]
+- id: edge-relaxation
+  term:
+    en: relaxation
+    vi: phép nới lỏng
+  forms:
+    en: [relax, relaxes, relaxed]
+    vi: [nới lỏng]
+  home: D12/06-graph-algorithms/05-gra-bellman-ford
+  prerequisites: [shortest-path-weight]
+- id: bellman-ford-algorithm
+  term:
+    en: Bellman-Ford algorithm
+    vi: thuật toán Bellman-Ford
+  forms:
+    en: [algorithm of Bellman and Ford]
+  home: D12/06-graph-algorithms/05-gra-bellman-ford
+  prerequisites: [edge-relaxation, negative-cycle]
+- id: floyd-warshall-algorithm
+  term:
+    en: Floyd-Warshall algorithm
+    vi: thuật toán Floyd-Warshall
+  home: D12/06-graph-algorithms/06-gra-all-pairs
+  prerequisites: [shortest-path-weight, negative-cycle]
+- id: graph-transitive-closure
+  term:
+    en: transitive closure of a graph
+    vi: bao đóng bắc cầu của đồ thị
+  forms:
+    en: [transitive closure]
+    vi: [bao đóng bắc cầu]
+  home: D12/06-graph-algorithms/06-gra-all-pairs
+  prerequisites: [directed-graph, walk]
+- id: johnson-reweighting
+  term:
+    en: Johnson's reweighting
+    vi: phép đổi trọng số của Johnson
+  forms:
+    en: [Johnson's algorithm, reweighting]
+    vi: [thuật toán Johnson]
+  home: D12/06-graph-algorithms/06-gra-all-pairs
+  prerequisites: [bellman-ford-algorithm]
+- id: difference-constraints
+  term:
+    en: system of difference constraints
+    vi: hệ ràng buộc hiệu
+  forms:
+    en: [systems of difference constraints, difference constraints, difference constraint]
+    vi: [ràng buộc hiệu]
+  home: D12/06-graph-algorithms/07-gra-difference-constraints
+  prerequisites: [bellman-ford-algorithm, negative-cycle]
 - id: plane-dual-graph
   term:
     en: dual graph
