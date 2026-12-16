@@ -128,9 +128,9 @@ Với $B$: hạt nhân là $0$, ảnh là $2\mathbb{Z} \oplus 4\mathbb{Z}$, và 
 :::
 
 ::: solution exr:modh-rank-proof
-1. Cho $\varphi: R^m \to R^n$ là toàn ánh, và $\mathfrak{m}$ là một iđêan cực đại, với $k = R/\mathfrak{m}$. Như trong chứng minh của @thm:modh-rank, $\varphi$ cảm sinh một ánh xạ $k$-tuyến tính $k^m \cong R^m/\mathfrak{m}R^m \to R^n/\mathfrak{m}R^n \cong k^n$. Nó là toàn ánh, vì $\varphi$ là toàn ánh. Một ánh xạ tuyến tính lên $k^n$ có hạng $n$, và hạng của nó không quá $m$. Vậy $m \geq n$.
+1. Cho $\varphi: R^m \to R^n$ là toàn ánh, và $\mathfrak{m}$ là một iđêan tối đại, với $k = R/\mathfrak{m}$. Như trong chứng minh của @thm:modh-rank, $\varphi$ cảm sinh một ánh xạ $k$-tuyến tính $k^m \cong R^m/\mathfrak{m}R^m \to R^n/\mathfrak{m}R^n \cong k^n$. Nó là toàn ánh, vì $\varphi$ là toàn ánh. Một ánh xạ tuyến tính lên $k^n$ có hạng $n$, và hạng của nó không quá $m$. Vậy $m \geq n$.
 2. Nếu một môđun tự do hạng $n$ được sinh ra bởi $m$ phần tử, thì @prop:modh-quotient-of-free cho một ánh xạ toàn ánh $R^m \to R^n$. Vậy $m \geq n$.
-3. Chứng minh cần một iđêan cực đại, và vành không không có iđêan cực đại nào: iđêan duy nhất của nó là toàn bộ vành. Trên vành không mọi môđun đều bằng $0$, nên $R^m \cong R^n$ với mọi $m$ và $n$.
+3. Chứng minh cần một iđêan tối đại, và vành không không có iđêan tối đại nào: iđêan duy nhất của nó là toàn bộ vành. Trên vành không mọi môđun đều bằng $0$, nên $R^m \cong R^n$ với mọi $m$ và $n$.
 :::
 
 ::: solution exr:modh-splitting-lemma

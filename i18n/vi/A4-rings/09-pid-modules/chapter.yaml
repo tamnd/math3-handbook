@@ -1,0 +1,9 @@
+title: Môđun trên miền iđêan chính và dạng chuẩn Smith
+budget: 38
+concepts: [smith-normal-form, stacked-bases, module-invariant-factors, module-elementary-divisors, structure-theorem-pid]
+figures: [a4-snf-opening, a4-snf-two-forms, a4-snf-bezout-step, a4-snf-steps, a4-snf-minors, a4-snf-stacked, a4-snf-lattice-quotient, a4-snf-two-forms-table, a4-snf-young, a4-snf-torsion-free, a4-snf-sublattice-count]
+sources: [smith1861, frobenius1879, kaplansky1949, dummitfoote2004]
+source: content/A4-rings/09-pid-modules/chapter.yaml
+source_hash: "48116dca"
+translator: agent
+reviewed_by: ""
