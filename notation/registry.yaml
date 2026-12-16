@@ -1799,6 +1799,8 @@ symbols:
     local:
       - scope: D3/09-directed-graphs
         meaning: the largest length of a directed path of D, in arcs
+      - scope: C1/03-interpolation
+        meaning: the node polynomial (x - x_0)(x - x_1)...(x - x_n) of the interpolation points
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -3069,3 +3071,12 @@ symbols:
   - latex: 'I_{.}(.)'
     meaning: the regularized incomplete beta function I_x(a, b)
     volume: P2
+  # C1 Numerical Analysis, Chapter 3
+  - latex: 'f[.]'
+    meaning: the divided difference f[x_0, ..., x_k] of f at the nodes x_0, ..., x_k
+    concept: divided-difference
+    volume: C1
+  - latex: '\Lambda_{.}'
+    meaning: the Lebesgue constant Lambda_n of n + 1 interpolation points, the largest value of the Lebesgue function
+    concept: lebesgue-constant
+    volume: C1

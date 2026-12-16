@@ -1,0 +1,12 @@
+key: holladay1957
+type: article
+authors: [John C. Holladay]
+title: A smoothest curve approximation
+journal: Mathematical Tables and Other Aids to Computation
+volume: 11
+number: 60
+pages: 233-243
+year: 1957
+doi: 10.2307/2001941
+open: false
+note: Proves that the natural cubic spline has the least integral of the squared second derivative among the smooth interpolants.

@@ -1,0 +1,5 @@
+title: Polynomial interpolation and the Runge phenomenon
+budget: 30
+concepts: [vandermonde-matrix, node-polynomial, barycentric-formula, divided-difference, newton-form, lebesgue-constant, runge-phenomenon, chebyshev-points, hermite-interpolation, cubic-spline, natural-spline]
+figures: [c1-itp-opening, c1-itp-lagrange-basis, c1-itp-vandermonde, c1-itp-divided-table, c1-itp-node-polynomial, c1-itp-chebyshev-points, c1-itp-lebesgue, c1-itp-lebesgue-growth, c1-itp-convergence, c1-itp-hermite, c1-itp-spline]
+sources: [trefethen2019, suli2003, deboor2001, berrut2004, higham2004, holladay1957, schoenberg1946, runge1901, waring1779]

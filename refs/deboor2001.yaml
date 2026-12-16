@@ -1,0 +1,10 @@
+key: deboor2001
+type: book
+authors: [Carl de Boor]
+title: A Practical Guide to Splines
+edition: Revised
+publisher: Springer
+year: 2001
+isbn: 978-0-387-95366-3
+open: false
+note: The standard book on splines in computation, with the error bounds of cubic spline interpolation.

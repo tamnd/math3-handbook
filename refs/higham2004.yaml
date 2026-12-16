@@ -1,0 +1,12 @@
+key: higham2004
+type: article
+authors: [Nicholas J. Higham]
+title: The numerical stability of barycentric Lagrange interpolation
+journal: IMA Journal of Numerical Analysis
+volume: 24
+number: 4
+pages: 547-556
+year: 2004
+doi: 10.1093/imanum/24.4.547
+open: false
+note: Proves that the first barycentric form is backward stable and the second form forward stable for points with a small Lebesgue constant.

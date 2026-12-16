@@ -1,0 +1,12 @@
+key: berrut2004
+type: article
+authors: [Jean-Paul Berrut, Lloyd N. Trefethen]
+title: Barycentric Lagrange interpolation
+journal: SIAM Review
+volume: 46
+number: 3
+pages: 501-517
+year: 2004
+doi: 10.1137/S0036144502417715
+open: false
+note: The survey that made the barycentric formula the standard way to evaluate an interpolating polynomial, with the weights for Chebyshev points.

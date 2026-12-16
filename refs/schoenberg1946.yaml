@@ -1,0 +1,11 @@
+key: schoenberg1946
+type: article
+authors: [Isaac J. Schoenberg]
+title: Contributions to the problem of approximation of equidistant data by analytic functions
+journal: Quarterly of Applied Mathematics
+volume: 4
+pages: 45-99
+year: 1946
+doi: 10.1090/qam/15914
+open: false
+note: Part A of the paper that named the spline functions and began their theory.

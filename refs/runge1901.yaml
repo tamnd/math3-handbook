@@ -1,0 +1,10 @@
+key: runge1901
+type: article
+authors: [Carl Runge]
+title: "Über empirische Funktionen und die Interpolation zwischen äquidistanten Ordinaten"
+journal: Zeitschrift für Mathematik und Physik
+volume: 46
+pages: 224-243
+year: 1901
+open: false
+note: In German. Shows that the polynomials through equally spaced values of 1/(1 + x^2) on [-5, 5] diverge near the ends. No DOI; checked in zbMATH (JFM 32.0272.02) and in the references of the Wikipedia article on the Runge phenomenon.
