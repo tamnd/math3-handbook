@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.57pt" height="115.06pt" viewBox="0 0 376.57 115.06">
 <!-- figure g3-gpc-convex from figs/G3/g3-gpc-convex.py, function convex; fig:gpc-convex -->
-<metadata id="m3-figure">{"name": "g3-gpc-convex", "source": "figs/G3/g3-gpc-convex.py", "function": "convex", "labels": ["fig:gpc-convex"], "sha256": "f4c1abf4a8d4f471d87bd3a3e593379b79ef023dc79ddb78bcfd3d3c29cb9351", "alt": "Three panels. Left: an egg-shaped closed curve with one tangent line; the curve lies on one side of it. Middle: a closed curve with a dent at the top; the tangent line at the bottom of the dent cuts through the curve, and two short parallel lines touch the curve at its highest and its lowest point. Right: two graphs of curvature against s over L; the solid one stays positive, the dashed one dips below zero once."}</metadata>
+<metadata id="m3-figure">{"name": "g3-gpc-convex", "source": "figs/G3/g3-gpc-convex.py", "function": "convex", "labels": ["fig:gpc-convex"], "sha256": "c169f8ca5f1d2aa663bc27c60626af857b8cf534a7fccc78d5fb304362ec32f3", "alt": "Three panels. Left: an egg-shaped closed curve with one tangent line; the curve lies on one side of it. Middle: a closed curve with a dent at the top; the tangent line at the bottom of the dent cuts through the curve, and two short parallel lines touch the curve at its highest and its lowest point. Right: two graphs of curvature against s over L; the solid one stays positive, the dashed one dips below zero once."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

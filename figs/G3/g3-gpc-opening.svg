@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="177.94pt" viewBox="0 0 378.07 177.94">
 <!-- figure g3-gpc-opening from figs/G3/g3-gpc-opening.py, function opening; fig:gpc-opening -->
-<metadata id="m3-figure">{"name": "g3-gpc-opening", "source": "figs/G3/g3-gpc-opening.py", "function": "opening", "labels": ["fig:gpc-opening"], "sha256": "c9005bd11d12e80a6fb07ddecced49b82b0ad72d454651cba7a2bbe5b39451f6", "alt": "Three panels. Each shows a closed curve with eight short tangent arrows, and below it the same arrows drawn from one point with growing lengths, joined by a light spiral. For the ellipse the spiral turns once. For the figure eight it turns back and forth and ends where it started. For the limacon, a curve with an inner loop, it turns twice."}</metadata>
+<metadata id="m3-figure">{"name": "g3-gpc-opening", "source": "figs/G3/g3-gpc-opening.py", "function": "opening", "labels": ["fig:gpc-opening"], "sha256": "302f10a6bc8bbc7fe6ad8dace14f2fb64bd46c18678bdd5a0bad70ff149a805d", "alt": "Three panels. Each shows a closed curve with eight short tangent arrows, and below it the same arrows drawn from one point with growing lengths, joined by a light spiral. For the ellipse the spiral turns once. For the figure eight it turns back and forth and ends where it started. For the limacon, a curve with an inner loop, it turns twice."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

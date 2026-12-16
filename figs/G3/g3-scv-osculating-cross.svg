@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="225.04pt" height="183.39pt" viewBox="0 0 225.04 183.39">
 <!-- figure g3-scv-osculating-cross from figs/G3/g3-scv-osculating-cross.py, function cross; fig:scv-osculating-cross -->
-<metadata id="m3-figure">{"name": "g3-scv-osculating-cross", "source": "figs/G3/g3-scv-osculating-cross.py", "function": "cross", "labels": ["fig:scv-osculating-cross"], "sha256": "5224b08e30a3f560f0052e121c4166db5f8ce22455c860e0b24a3f9da8f1825f", "alt": "A piece of a helix passes through a tilted square of a plane, the osculating plane at one point. Before the point the curve runs below the plane, drawn dashed; after the point it runs above it. Three arrows T, N and B start at the point: T and N lie in the plane, B stands out of it."}</metadata>
+<metadata id="m3-figure">{"name": "g3-scv-osculating-cross", "source": "figs/G3/g3-scv-osculating-cross.py", "function": "cross", "labels": ["fig:scv-osculating-cross"], "sha256": "a1c51bc4127b13c5e8245fadca71bd8f7b27ab0af66cb4cf89e36da2828f3f45", "alt": "A piece of a helix passes through a tilted square of a plane, the osculating plane at one point. Before the point the curve runs below the plane, drawn dashed; after the point it runs above it. Three arrows T, N and B start at the point: T and N lie in the plane, B stands out of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

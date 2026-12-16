@@ -6,6 +6,11 @@ Gram-Schmidt process. These are the methods of examples/G3/frenet (alg:scv-frame
 
 Plane curves: the signed curvature, the rotation index from the turning angles of sampled tangents, and the length
 and the area of a closed polygon, as in examples/G3/planecurve (alg:gpc-rotation-index and alg:gpc-isoperimetric).
+
+Surfaces: a grid of points from a parametrization, and a Scene that draws shaded quadrilaterals of a surface, curves
+on it, arrows and dots in one depth order (the painter's method: from back to front by the depth of each piece, with
+the shade of a face from the angle between its normal and a light). The order is right for the smooth surfaces of
+the book on fine grids; a piece of a curve gets a small bias toward the eye, so that it shows on its own face.
 """
 
 import numpy as np
@@ -100,3 +105,88 @@ def poly_area(pts):
     """The signed area of the closed polygon through pts, positive when it runs counterclockwise."""
     x, y = np.asarray(pts, float).T
     return float((x * np.roll(y, -1) - np.roll(x, -1) * y).sum() / 2)
+
+
+def grid(x, u0, u1, v0, v1, nu, nv):
+    """The points x(u, v) on an (nu + 1) x (nv + 1) grid of [u0, u1] x [v0, v1], as an array of shape (nu+1, nv+1, 3)."""
+    us, vs = np.linspace(u0, u1, nu + 1), np.linspace(v0, v1, nv + 1)
+    return np.array([[np.asarray(x(u, v), float) for v in vs] for u in us])
+
+
+def partials(x, u, v, h=1e-5):
+    """The partial derivatives x_u and x_v by central differences."""
+    xu = (np.asarray(x(u + h, v), float) - np.asarray(x(u - h, v), float)) / (2 * h)
+    xv = (np.asarray(x(u, v + h), float) - np.asarray(x(u, v - h), float)) / (2 * h)
+    return xu, xv
+
+
+def unit_normal(x, u, v, h=1e-5):
+    xu, xv = partials(x, u, v, h)
+    n = np.cross(xu, xv)
+    return n / np.linalg.norm(n)
+
+
+class Scene:
+    """Pieces in space on one panel, drawn from back to front when draw() is called."""
+
+    def __init__(self, ax, light=(-0.45, -0.25, 0.85)):
+        self.ax = ax
+        ax.P(np.zeros(3))
+        self.cam = ax.camera
+        c = self.cam
+        L = light[0] * c.right + light[1] * c.eye + light[2] * c.up + 0.6 * c.eye
+        self.light = L / np.linalg.norm(L)
+        self.items = []
+
+    def depth(self, p):
+        return float(self.cam.depth(np.asarray(p, float)))
+
+    def surface(self, P, color="accent", edge="muted", width=0.1, k=(0.35, 0.9), skip=None, opacity=None):
+        """The quadrilaterals of the grid P (shape (m, n, 3)). skip(i, j) True leaves out a face. opacity below 1
+        lets the faces behind show through."""
+        from mhb.figlib.tikz import tint
+        m, n = P.shape[0] - 1, P.shape[1] - 1
+        for i in range(m):
+            for j in range(n):
+                if skip is not None and skip(i, j):
+                    continue
+                q = np.array([P[i, j], P[i + 1, j], P[i + 1, j + 1], P[i, j + 1]])
+                nn = np.cross(q[2] - q[0], q[3] - q[1])
+                ln = np.linalg.norm(nn)
+                s = abs(nn @ self.light) / ln if ln > 0 else 0.5
+                fill = tint(color, k[1] - (k[1] - k[0]) * s)
+                self.items.append((self.depth(q.mean(axis=0)), "face", (q, fill, edge, width, opacity)))
+
+    def curve(self, pts, bias=0.03, **style):
+        """A curve on or near the surface, split into pieces that take their place in the depth order."""
+        pts = np.asarray(pts, float)
+        for a, b in zip(pts[:-1], pts[1:]):
+            self.items.append((self.depth((a + b) / 2) + bias, "path", ([a, b], style)))
+
+    def arrow(self, p, q, bias=0.05, **style):
+        p, q = np.asarray(p, float), np.asarray(q, float)
+        self.items.append((max(self.depth(p), self.depth(q)) + bias, "arrow", (p, q, style)))
+
+    def dot(self, p, r=0.03, color="ink", bias=0.06):
+        """A filled dot of radius r (in the units of space) facing the eye."""
+        p = np.asarray(p, float)
+        ts = np.linspace(0, 2 * np.pi, 17)[:-1]
+        ring = [p + r * (np.cos(t) * self.cam.right + np.sin(t) * self.cam.up) for t in ts]
+        self.items.append((self.depth(p) + bias, "dot", (ring, color)))
+
+    def draw(self):
+        from mhb.figlib.tikz import tc
+        for _, kind, data in sorted(self.items, key=lambda it: it[0]):
+            if kind == "face":
+                q, fill, edge, width, opacity = data
+                self.ax.path(q, color=edge, width=width, closed=True, fill=fill, opacity=opacity)
+            elif kind == "path":
+                pts, style = data
+                self.ax.path(pts, **style)
+            elif kind == "arrow":
+                p, q, style = data
+                self.ax.arrow(p, q, **style)
+            else:
+                ring, color = data
+                self.ax.path(ring, color=None, closed=True, fill=tc(color))
+        self.items = []

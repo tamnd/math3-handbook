@@ -1,0 +1,5 @@
+title: "Regular surfaces"
+budget: 30
+concepts: [regular-surface, surface-parametrization, coordinate-chart-surface, stereographic-chart, smooth-function-on-surface, smooth-map-of-surfaces, surface-diffeomorphism, tangent-plane-surface, differential-of-map, unit-normal-field, orientable-surface, ruled-surface, doubly-ruled-surface, tube-surface]
+figures: [g3-rsf-opening, g3-rsf-sphere-charts, g3-rsf-stereographic, g3-rsf-level-sets, g3-rsf-cone, g3-rsf-change, g3-rsf-tangent-plane, g3-rsf-orientation, g3-rsf-ruled, g3-rsf-mesh]
+sources: [gauss1827, samelson1969, docarmo2016, pressley2010, mathlib2026]

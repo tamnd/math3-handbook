@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.51pt" height="177.3pt" viewBox="0 0 372.51 177.3">
 <!-- figure g3-gpc-secant from figs/G3/g3-gpc-secant.py, function secant; fig:gpc-secant -->
-<metadata id="m3-figure">{"name": "g3-gpc-secant", "source": "figs/G3/g3-gpc-secant.py", "function": "secant", "labels": ["fig:gpc-secant"], "sha256": "7ed1adf7f69294e5ce4c5a9e37c820aa8b98d50bb7ba171dfa2269485320805c", "alt": "Two panels. Left: a rounded closed curve with a dot at its lowest point and six arrows from that dot to other points of the curve, all pointing upward. Right: a right triangle with corners labelled (0, 0), (0, L) and (L, L). Small arrows along its left side turn from right through up to left, and small arrows along its top side turn from left through down to right. The slanted side is labelled psi = T."}</metadata>
+<metadata id="m3-figure">{"name": "g3-gpc-secant", "source": "figs/G3/g3-gpc-secant.py", "function": "secant", "labels": ["fig:gpc-secant"], "sha256": "a3b6e92d7c0567036b888f5e8df50dfd79b8c433056d23c4219ec61c184d4b79", "alt": "Two panels. Left: a rounded closed curve with a dot at its lowest point and six arrows from that dot to other points of the curve, all pointing upward. Right: a right triangle with corners labelled (0, 0), (0, L) and (L, L). Small arrows along its left side turn from right through up to left, and small arrows along its top side turn from left through down to right. The slanted side is labelled psi = T."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

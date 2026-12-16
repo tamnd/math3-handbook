@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.61pt" height="86.22pt" viewBox="0 0 376.61 86.22">
 <!-- figure g3-gpc-four-vertex from figs/G3/g3-gpc-four-vertex.py, function four_vertex; fig:gpc-four-vertex -->
-<metadata id="m3-figure">{"name": "g3-gpc-four-vertex", "source": "figs/G3/g3-gpc-four-vertex.py", "function": "four_vertex", "labels": ["fig:gpc-four-vertex"], "sha256": "88e3f2ce88b330d1cf1f3ca061708614c3dc25192648f1dc9643aadf03f014e7", "alt": "Four panels in a row. An ellipse with dots at the ends of its two axes; the graph of its curvature, a wave between 1/4 and 2 with two high and two low points marked. A limacon with a small inner loop and dots at the points where its axis of symmetry meets it; the graph of its curvature, low near the ends and with one tall peak at 6 in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "g3-gpc-four-vertex", "source": "figs/G3/g3-gpc-four-vertex.py", "function": "four_vertex", "labels": ["fig:gpc-four-vertex"], "sha256": "1aec40ddb716ab63eea040a77b3300163c5844f1739ef277b513d2fd81f7aa26", "alt": "Four panels in a row. An ellipse with dots at the ends of its two axes; the graph of its curvature, a wave between 1/4 and 2 with two high and two low points marked. A limacon with a small inner loop and dots at the points where its axis of symmetry meets it; the graph of its curvature, low near the ends and with one tall peak at 6 in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

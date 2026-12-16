@@ -1245,3 +1245,129 @@
     vi: []
   home: G2/08-projective-plane/05-rpp-desargues-pappus
   prerequisites: [projective-plane, field]
+- id: regular-surface
+  term:
+    en: regular surface
+    vi: mặt chính quy
+  forms:
+    en: [regular surfaces]
+    vi: [các mặt chính quy]
+  home: G3/03-regular-surfaces/01-rsf-definition
+  prerequisites: [open-set, regular-surface-patch, jacobian-matrix]
+- id: surface-parametrization
+  term:
+    en: surface parametrization
+    vi: tham số hóa mặt
+  forms:
+    en: [surface parametrizations, parametrization of a surface]
+    vi: [các tham số hóa mặt]
+  home: G3/03-regular-surfaces/01-rsf-definition
+  prerequisites: [regular-surface]
+- id: coordinate-chart-surface
+  term:
+    en: coordinate chart
+    vi: bản đồ tọa độ
+  forms:
+    en: [coordinate charts]
+    vi: [các bản đồ tọa độ]
+  home: G3/03-regular-surfaces/01-rsf-definition
+  prerequisites: [surface-parametrization]
+- id: stereographic-chart
+  term:
+    en: stereographic chart
+    vi: bản đồ chiếu nổi
+  forms:
+    en: [stereographic charts]
+    vi: [các bản đồ chiếu nổi]
+  home: G3/03-regular-surfaces/01-rsf-definition
+  prerequisites: [surface-parametrization]
+- id: smooth-function-on-surface
+  term:
+    en: smooth function on the surface
+    vi: hàm trơn trên mặt
+  forms:
+    en: [smooth function on a surface, smooth functions on a surface]
+    vi: [các hàm trơn trên mặt]
+  home: G3/03-regular-surfaces/03-rsf-change-of-parameters
+  prerequisites: [coordinate-chart-surface, smooth-function]
+- id: smooth-map-of-surfaces
+  term:
+    en: smooth map of surfaces
+    vi: ánh xạ trơn giữa các mặt
+  forms:
+    en: [smooth maps of surfaces]
+    vi: [các ánh xạ trơn giữa các mặt]
+  home: G3/03-regular-surfaces/03-rsf-change-of-parameters
+  prerequisites: [coordinate-chart-surface, smooth-function-on-surface]
+- id: surface-diffeomorphism
+  term:
+    en: surface diffeomorphism
+    vi: vi phôi giữa các mặt
+  forms:
+    en: [surface diffeomorphisms]
+    vi: [các vi phôi giữa các mặt]
+  home: G3/03-regular-surfaces/03-rsf-change-of-parameters
+  prerequisites: [smooth-map-of-surfaces, diffeomorphism]
+- id: tangent-plane-surface
+  term:
+    en: tangent plane
+    vi: mặt phẳng tiếp xúc
+  forms:
+    en: [tangent planes]
+    vi: [các mặt phẳng tiếp xúc]
+  home: G3/03-regular-surfaces/04-rsf-tangent-plane
+  prerequisites: [regular-surface, tangent-space-level-set]
+- id: differential-of-map
+  term:
+    en: differential of the map
+    vi: vi phân của ánh xạ
+  forms:
+    en: [differential of a smooth map, differentials of maps]
+    vi: [các vi phân của ánh xạ]
+  home: G3/03-regular-surfaces/04-rsf-tangent-plane
+  prerequisites: [smooth-map-of-surfaces, tangent-plane-surface]
+- id: unit-normal-field
+  term:
+    en: unit normal field
+    vi: trường pháp tuyến đơn vị
+  forms:
+    en: [unit normal fields]
+    vi: [các trường pháp tuyến đơn vị]
+  home: G3/03-regular-surfaces/05-rsf-orientation
+  prerequisites: [tangent-plane-surface, surface-orientation]
+- id: orientable-surface
+  term:
+    en: orientable
+    vi: định hướng được
+  forms:
+    en: [orientable surface, orientable surfaces, orientability]
+    vi: [mặt định hướng được]
+  home: G3/03-regular-surfaces/05-rsf-orientation
+  prerequisites: [unit-normal-field]
+- id: ruled-surface
+  term:
+    en: ruled surface
+    vi: mặt kẻ
+  forms:
+    en: [ruled surfaces]
+    vi: [các mặt kẻ]
+  home: G3/03-regular-surfaces/06-rsf-gallery
+  prerequisites: [regular-surface]
+- id: doubly-ruled-surface
+  term:
+    en: doubly ruled surface
+    vi: mặt kẻ kép
+  forms:
+    en: [doubly ruled surfaces]
+    vi: [các mặt kẻ kép]
+  home: G3/03-regular-surfaces/06-rsf-gallery
+  prerequisites: [ruled-surface]
+- id: tube-surface
+  term:
+    en: tube
+    vi: mặt ống
+  forms:
+    en: [tubes, tube about a curve]
+    vi: [các mặt ống]
+  home: G3/03-regular-surfaces/06-rsf-gallery
+  prerequisites: [regular-surface, frenet-frame]

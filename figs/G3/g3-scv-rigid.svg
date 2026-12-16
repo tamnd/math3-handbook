@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.31pt" height="115.89pt" viewBox="0 0 327.31 115.89">
 <!-- figure g3-scv-rigid from figs/G3/g3-scv-rigid.py, function rigid; fig:scv-rigid -->
-<metadata id="m3-figure">{"name": "g3-scv-rigid", "source": "figs/G3/g3-scv-rigid.py", "function": "rigid", "labels": ["fig:scv-rigid"], "sha256": "1c4806ed51b2dbd8ffccc9498d3711b895e682999f8406339cce292e4e12639d", "alt": "Three springs side by side. The middle one is a helix that climbs counterclockwise. The right one is the same spring tilted and moved. The left one is its mirror image, which climbs clockwise, like a left-handed screw. A dashed vertical line between the left and middle springs marks the mirror."}</metadata>
+<metadata id="m3-figure">{"name": "g3-scv-rigid", "source": "figs/G3/g3-scv-rigid.py", "function": "rigid", "labels": ["fig:scv-rigid"], "sha256": "8d14869b8b22c0383920f8a69644b096455e8e6753afa230d5db1c7e80803f46", "alt": "Three springs side by side. The middle one is a helix that climbs counterclockwise. The right one is the same spring tilted and moved. The left one is its mirror image, which climbs clockwise, like a left-handed screw. A dashed vertical line between the left and middle springs marks the mirror."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

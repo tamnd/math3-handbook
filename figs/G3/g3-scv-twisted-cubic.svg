@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206.12pt" height="226.14pt" viewBox="0 0 206.12 226.14">
 <!-- figure g3-scv-twisted-cubic from figs/G3/g3-scv-twisted-cubic.py, function cubic; fig:scv-twisted-cubic -->
-<metadata id="m3-figure">{"name": "g3-scv-twisted-cubic", "source": "figs/G3/g3-scv-twisted-cubic.py", "function": "cubic", "labels": ["fig:scv-twisted-cubic"], "sha256": "8ade83dfc9c6cdea1d6269c83202766b07e57560c06473e8aa1510023945726a", "alt": "A twisted curve in a box of coordinate planes. On the floor its shadow is a parabola, on the back wall its shadow is an S-shaped cubic, and on the side wall its shadow is a curve with a sharp cusp. Dotted lines join some points of the curve to their shadows."}</metadata>
+<metadata id="m3-figure">{"name": "g3-scv-twisted-cubic", "source": "figs/G3/g3-scv-twisted-cubic.py", "function": "cubic", "labels": ["fig:scv-twisted-cubic"], "sha256": "fbe237f7740fc8e04cab4d05048be4cb15c5c9b781e1dd68f41c448f1422e23b", "alt": "A twisted curve in a box of coordinate planes. On the floor its shadow is a parabola, on the back wall its shadow is an S-shaped cubic, and on the side wall its shadow is a curve with a sharp cusp. Dotted lines join some points of the curve to their shadows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

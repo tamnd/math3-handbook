@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="107.41pt" viewBox="0 0 378.1 107.41">
 <!-- figure g3-gpc-rotation from figs/G3/g3-gpc-rotation.py, function rotation; fig:gpc-rotation -->
-<metadata id="m3-figure">{"name": "g3-gpc-rotation", "source": "figs/G3/g3-gpc-rotation.py", "function": "rotation", "labels": ["fig:gpc-rotation"], "sha256": "1f47281560695474d193ed4efdb3f0b12494e63f41bd8643b7c050e8fb16642f", "alt": "Four closed curves in a row, each with small arrows along it and an index below: a figure eight with index 0, a rounded triangle with three dents with index 1, a limacon with an inner loop with index 2, and a triangle with curved inward sides and rounded sharp corners that runs clockwise with index minus 1."}</metadata>
+<metadata id="m3-figure">{"name": "g3-gpc-rotation", "source": "figs/G3/g3-gpc-rotation.py", "function": "rotation", "labels": ["fig:gpc-rotation"], "sha256": "4301281389ee8730a643a50dacbe32b826f22195923e5afa5bfffd7e8a1219fe", "alt": "Four closed curves in a row, each with small arrows along it and an index below: a figure eight with index 0, a rounded triangle with three dents with index 1, a limacon with an inner loop with index 2, and a triangle with curved inward sides and rounded sharp corners that runs clockwise with index minus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

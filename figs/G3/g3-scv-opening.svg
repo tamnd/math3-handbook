@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.99pt" height="183.83pt" viewBox="0 0 343.99 183.83">
 <!-- figure g3-scv-opening from figs/G3/g3-scv-opening.py, function opening; fig:scv-opening -->
-<metadata id="m3-figure">{"name": "g3-scv-opening", "source": "figs/G3/g3-scv-opening.py", "function": "opening", "labels": ["fig:scv-opening"], "sha256": "50410e3b3cda2f727546a52e0856f4c32009d406490c351ebd1dc3f050eedd98", "alt": "Two panels. On the left, a closed space curve shaped like a figure eight bent over a ball, seen from the side, with three arrows T, N and B at right angles at each of four points. On the right, two graphs over the interval from 0 to 4 pi: the curvature, which stays between 0.5 and 1.12 with two humps, and the torsion, which swings between 0.375 and minus 0.375."}</metadata>
+<metadata id="m3-figure">{"name": "g3-scv-opening", "source": "figs/G3/g3-scv-opening.py", "function": "opening", "labels": ["fig:scv-opening"], "sha256": "06a25dd1e9cb43f265bd470ce5f04fb5682416f1532f13afb922a864a73c7b43", "alt": "Two panels. On the left, a closed space curve shaped like a figure eight bent over a ball, seen from the side, with three arrows T, N and B at right angles at each of four points. On the right, two graphs over the interval from 0 to 4 pi: the curvature, which stays between 0.5 and 1.12 with two humps, and the torsion, which swings between 0.375 and minus 0.375."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
