@@ -14,8 +14,8 @@ The page budgets are those of the roadmap ([roadmap/](roadmap/README.md)). A vol
 | N1 | Calculus | 1 | none | 550 | 17 | 470 | 80 | 148 |
 | N2 | Multivariable Calculus | 1 | N1, A1 | 500 | 16 | 425 | 75 | 136 |
 | D1 | Discrete Mathematics | 1 | F1 | 450 | 16 | 385 | 65 | 123 |
-| P1 | Probability | 1 | N1, D1 | 450 | 13 | 385 | 65 | 120 |
-| Total | | | | 2,300 | 74 | 1,965 | 335 | 621 |
+| P1 | Probability | 1 | N1, D1 | 450 | 13 | 389 | 61 | 120 |
+| Total | | | | 2,300 | 74 | 1,969 | 331 | 621 |
 
 A chapter has 20 to 34 pages, inside the range of [writing.md](../writing.md). The apparatus share is 14 to 15 percent of each volume; the solutions of the ★ and ★★ exercises take most of it.
 
@@ -1153,7 +1153,7 @@ The reader has finished school algebra and trigonometry. F1 teaches the reader t
 - Algorithms: `examples/P1/montecarlo/`: Monte Carlo integration with error bars (`alg:monte-carlo`).
 - Lean: module `Math3/P1/Ch10LawsOfLargeNumbers.lean`. Mathlib names: `MeasureTheory.TendstoInMeasure`, `MeasureTheory.tendstoInMeasure_of_tendsto_ae`, `MeasureTheory.TendstoInDistribution`, `ProbabilityTheory.measure_ge_le_exp_mul_mgf` (Chernoff), `ProbabilityTheory.measure_ge_le_exp_cgf`, `ProbabilityTheory.HasSubgaussianMGF`, `ProbabilityTheory.HasSubgaussianMGF.measure_sum_ge_le_of_iIndepFun` (Hoeffding through sub-Gaussian bounds), `ProbabilityTheory.strong_law_ae`, `ProbabilityTheory.strong_law_ae_real`, `ProbabilityTheory.strong_law_Lp`, `ProbabilityTheory.IdentDistrib`, `ProbabilityTheory.IdentDistrib.integral_eq`, `ProbabilityTheory.meas_ge_le_variance_div_sq`. The weak law is not a named theorem in Mathlib in this search; it is proved in `Math3.P1` from Chebyshev and `ProbabilityTheory.IndepFun.variance_sum` (in reach), and also follows from `ProbabilityTheory.strong_law_ae` with `MeasureTheory.tendstoInMeasure_of_tendsto_ae`. `thm:strong-law-fourth-moment` is proved in `Math3.P1` (target), and `thm:strong-law` maps to `ProbabilityTheory.strong_law_ae`.
 
-**P1.C11 The central limit theorem.** 30 pages.
+**P1.C11 The central limit theorem.** 34 pages: 30 for the text, and 4 for the eight `::: lean` boxes and `exr:clt-lean`, which the Lean ties added (the PDF build went from 34 to 38 pages with 33 more words).
 
 - Sections:
   - 11.1 What the theorem says, with pictures of sums of dice, coins and exponentials.

@@ -1,5 +1,5 @@
 title: The central limit theorem
-budget: 30
+budget: 34
 concepts: [standardized-sum, gumbel-distribution, galton-board, continuity-correction, standard-error, confidence-interval]
 figures: [p1-clt-dice, p1-clt-exponential, p1-clt-cdf, p1-de-moivre, p1-galton-board, p1-mgf-taylor, p1-continuity-correction, p1-confidence-interval, p1-berry-esseen]
 sources: [feller1968, grimmett2020, billingsley1995, blitzstein2019, grinstead1997, demoivre1738, stirling1730, laplace1812, lyapunov1901, polya1920, lindeberg1922, curtiss1942, berry1941, esseen1942, shevtsova2011, galton1889]
