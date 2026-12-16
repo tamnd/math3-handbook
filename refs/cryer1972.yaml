@@ -1,0 +1,11 @@
+key: cryer1972
+type: article
+authors: [Colin W. Cryer]
+title: On the instability of high order backward-difference multistep methods
+journal: BIT Numerical Mathematics
+volume: 12
+pages: 17-25
+year: 1972
+doi: 10.1007/BF01932670
+open: false
+note: Proves that the backward differentiation formulas with k steps are not zero-stable for k at least 7.

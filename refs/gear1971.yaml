@@ -1,0 +1,8 @@
+key: gear1971
+type: book
+authors: [C. William Gear]
+title: Numerical Initial Value Problems in Ordinary Differential Equations
+publisher: Prentice-Hall
+year: 1971
+open: false
+note: Describes multistep codes that change both the step and the order, among them the program DIFSUB with the Adams methods for nonstiff and the backward differentiation formulas for stiff problems.

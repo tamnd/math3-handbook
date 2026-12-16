@@ -1,0 +1,12 @@
+key: curtiss1952
+type: article
+authors: [C. F. Curtiss, J. O. Hirschfelder]
+title: Integration of stiff equations
+journal: Proceedings of the National Academy of Sciences
+volume: 38
+number: 3
+pages: 235-243
+year: 1952
+doi: 10.1073/pnas.38.3.235
+open: true
+note: Names stiff equations, from problems of chemical kinetics, and proposes the backward differentiation formulas for them.

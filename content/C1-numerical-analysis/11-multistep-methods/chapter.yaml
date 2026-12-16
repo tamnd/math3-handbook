@@ -1,0 +1,5 @@
+title: "Linear multistep methods and Dahlquist's equivalence theorem"
+budget: 30
+concepts: [adams-bashforth-method, adams-moulton-method, predictor-corrector-method, linear-multistep-method, characteristic-polynomials-lmm, error-constant, backward-differentiation-formula, linear-difference-equation, root-condition, zero-stability, dahlquist-equivalence-theorem, dahlquist-first-barrier]
+figures: [c1-lmm-opening, c1-lmm-adams-interpolant, c1-lmm-adams-errors, c1-lmm-roots, c1-lmm-difference, c1-lmm-companion-powers, c1-lmm-equivalence, c1-lmm-barrier, c1-lmm-bdf-roots, c1-lmm-kepler, c1-lmm-work]
+sources: [bashforth1883, moulton1926, dahlquist1956, curtiss1952, cryer1972, henrici1962, gear1971, hairer1993, butcher2016, iserles2009, suli2003]

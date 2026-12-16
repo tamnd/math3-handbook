@@ -1,0 +1,8 @@
+key: bashforth1883
+type: book
+authors: [Francis Bashforth, John Couch Adams]
+title: "An Attempt to Test the Theories of Capillary Action by Comparing the Theoretical and Measured Forms of Drops of Fluid"
+publisher: Cambridge University Press
+year: 1883
+open: true
+note: A study of the shape of drops. In it Adams explains the explicit multistep formulas, now called the Adams-Bashforth methods, which he used to integrate the equation of the drop profile.

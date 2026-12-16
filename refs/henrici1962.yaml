@@ -1,0 +1,8 @@
+key: henrici1962
+type: book
+authors: [Peter Henrici]
+title: Discrete Variable Methods in Ordinary Differential Equations
+publisher: Wiley
+year: 1962
+open: false
+note: The first book to give the theory of Dahlquist in full, with the error analysis of multistep methods, the root condition and the propagation of rounding errors.

@@ -1,0 +1,8 @@
+key: moulton1926
+type: book
+authors: [Forest Ray Moulton]
+title: New Methods in Exterior Ballistics
+publisher: University of Chicago Press
+year: 1926
+open: false
+note: Computes the paths of shells with the implicit Adams formulas, used as correctors after a step of the explicit formulas, the start of predictor-corrector methods.

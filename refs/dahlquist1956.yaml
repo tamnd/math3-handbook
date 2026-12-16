@@ -1,0 +1,11 @@
+key: dahlquist1956
+type: article
+authors: [Germund Dahlquist]
+title: Convergence and stability in the numerical integration of ordinary differential equations
+journal: Mathematica Scandinavica
+volume: 4
+pages: 33-53
+year: 1956
+doi: 10.7146/math.scand.a-10454
+open: true
+note: Defines the stability of a linear multistep method by the roots of its first characteristic polynomial, proves that consistency and stability together are equivalent to convergence, and proves that a stable k-step method has order at most k + 2.
