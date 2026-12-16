@@ -27,7 +27,8 @@ RADAU3 = ([[(88 - 7 * S6) / 360, (296 - 169 * S6) / 1800, (-2 + 3 * S6) / 225],
 
 def dopri_tableau():
     from _osm import DP_A, DP_B5, DP_C
-    return (DP_A, DP_B5, DP_C)
+    A = [list(row) + [0.0] * (7 - len(row)) for row in DP_A]
+    return (A, DP_B5, DP_C)
 
 
 def stab(tab, z):
@@ -144,7 +145,19 @@ def fill_regions(c, xs, ys, G, color="accent", k=0.75):
                 if d % 2 == 0:
                     c.region(lp, color=color, k=k)
                 else:
-                    c.path(lp, color=None, closed=True, fill="white", layer=0)
+                    c.path(lp, color=None, closed=True, fill="white", layer=1)
+
+
+def fill_outside(c, xs, ys, G, color="accent", k=0.85):
+    """Shade the set G < 0 when it is the outside of bounded curves: tint the whole window, then fill the parts
+    where G > 0 (which must stay away from the border) with white."""
+    x0, x1, y0, y1 = xs[0], xs[-1], ys[0], ys[-1]
+    c.region([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], color=color, k=k)
+    H = -G.copy()
+    H[0, :] = H[-1, :] = H[:, 0] = H[:, -1] = 1.0
+    for lp in contours(xs, ys, H):
+        if len(lp) > 3:
+            c.path(lp, color=None, closed=True, fill="white", layer=1)
 
 
 def draw_boundary(c, xs, ys, G, color="ink", width=0.8, dash="solid"):
