@@ -14,11 +14,7 @@ Let $a$, $b$, $c$ be numbers that are not 0. Then $a, b, c$ are three terms in a
 If $a, b, c$ are terms in a row with ratio $r$, then $b = ar$ and $c = ar^2$, so $b^2 = a^2 r^2 = a \cdot ar^2 = ac$. Conversely, let $b^2 = ac$, and put $r = \frac{b}{a}$. Then $ar = b$, and $br = \frac{b^2}{a} = \frac{ac}{a} = c$. So $a, b, c$ are three terms in a row with ratio $r$. For positive numbers, $b^2 = ac$ and $b > 0$ give $b = \sqrt{ac}$.
 :::
 
-The number $\sqrt{ac}$ is the [[geometric-mean|geometric mean]] of $a$ and $c$ from S17. So in a geometric sequence with positive terms, each term is the geometric mean of its neighbours, which explains the name. @fig:gsq-rect-square shows it as the side of a square with the same area as an $a$ by $c$ rectangle.
-
-::: figure fig:gsq-rect-square {fig=s20-gsq-rect-square width=0.6}
-A rectangle with sides 4 and 9 and a square with side 6. Both have area 36, so 6 is the geometric mean of 4 and 9, and $4, 6, 9$ is a geometric sequence with ratio $\frac32$.
-:::
+The number $\sqrt{ac}$ is the [[geometric-mean|geometric mean]] of $a$ and $c$ from S17. So in a geometric sequence with positive terms, each term is the geometric mean of its neighbours, which explains the name. It is the side of a square with the same area as an $a$ by $c$ rectangle: a 4 by 9 rectangle and a 6 by 6 square both have area 36.
 
 Book VIII of Euclid's Elements proves that between two square numbers there is one mean proportional number [@joyce1996viii11]. In our words: for whole numbers $c$ and $d$, the numbers $c^2$, $cd$, $d^2$ form a geometric sequence with ratio $\frac{d}{c}$.
 

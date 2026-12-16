@@ -48,12 +48,6 @@ The second part says that the terms get as close to 0 as we wish and stay that c
 The sequence $16, -8, 4, -2, 1, -\frac12, \frac14, \dots$ with $r = -\frac12$ on a number line. Each arc goes to the other side of 0, and the terms close in on 0 from both sides.
 :::
 
-::: example ex:gsq-bound (The bound of the proof and the true answer)
-Let $a_n = 10 \cdot (-0.8)^{n-1}$. From which $n$ on is $|a_n| < 0.001$?
-
-The proof uses $\frac{1}{0.8} = 1.25 = 1 + 0.25$, so $h = 0.25$. It asks for $N - 1 > \frac{10}{0.25 \cdot 0.001} = 40\,000$, so $N = 40\,002$ is enough. Logarithms give the true answer: $0.8^{n-1} < 0.0001$ when $n - 1 > \frac{\log 0.0001}{\log 0.8} \approx 41.3$, that is, from $n = 43$ on. The bound of the proof is far too large, but it needs no logarithms, and it works for every ratio and level.
-:::
-
 ## The bouncing ball again
 
 Does the ball of the opening ever stop? In the model the heights $2 \cdot 0.75^k$ are never 0, so it bounces forever, though by @thm:gsq-size the bounces soon get smaller than a grain of sand. A real ball stops because the model fails for tiny bounces. Does the ball then travel an endless distance? No: Chapter 11 shows that the distance is 14 m.

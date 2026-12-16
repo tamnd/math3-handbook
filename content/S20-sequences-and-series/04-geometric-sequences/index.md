@@ -11,7 +11,7 @@ The ball of the opening question. It falls from 2 m and then rises to 1.5 m, 1.1
 The heights are $2, 1.5, 1.125, 0.84375, \dots$ metres. Their differences are not equal, so they do not form an arithmetic sequence. But each height is the one before times the same number $\frac34$. After 10 bounces the ball rises to $2 \cdot \left(\frac34\right)^{10} \approx 0.113$ m. In this chapter we study sequences in which each term is the term before times the same factor. They describe bounces, paper sizes, musical notes and savings.
 
 ::: note {for=teachers}
-S18 met growth by a fixed factor, with positive values. This chapter makes the idea a sequence, with any first term and any ratio except 0. The key tools are $a_n = a_1 r^{n-1}$, logarithms for the first term past a level, and the inequality of Bernoulli for the size of $r^n$. The fact that $r^n$ gets close to 0 for $|r| < 1$ returns in Chapters 10 and 11. Sums of geometric sequences wait for Chapter 5.
+S18 met growth by a fixed factor, with positive values. This chapter makes the idea a sequence, with any first term and any ratio except 0. The main tools are $a_n = a_1 r^{n-1}$, logarithms for the first term past a level, and the inequality of Bernoulli for the size of $r^n$. The fact that $r^n$ gets close to 0 for $|r| < 1$ returns in Chapters 10 and 11. Sums of geometric sequences wait for Chapter 5.
 :::
 
 ## Goals
@@ -27,4 +27,4 @@ After this chapter you can:
 
 ## What you need
 
-From Chapter 1 you need sequences, their terms $a_1, a_2, a_3, \dots$, the formula for the $n$-th term, and increasing and decreasing sequences. From Chapter 2 you need the [[arithmetic-sequence|arithmetic sequence]] and its [[common-difference|common difference]]. From S18 you need the [[growth-factor|growth factor]], [[exponential-growth|exponential growth]] and [[exponential-decay|decay]], the inequality of Bernoulli (@prop:dbl-bernoulli) and the [[logarithm]]. From S17 you need the [[geometric-mean|geometric mean]], and from S15 the fact that the mean of two positive numbers is at least their geometric mean (@prop:mm-mean).
+From Chapter 1 you need [[number-sequence|sequences]], their [[sequence-term|terms]] $a_1, a_2, a_3, \dots$, the [[nth-term|formula for the n-th term]], and [[increasing-sequence|increasing]] and [[decreasing-sequence|decreasing]] sequences. From Chapter 2 you need the [[arithmetic-sequence|arithmetic sequence]] and its [[common-difference|common difference]]. From S18 you need the [[growth-factor|growth factor]], [[exponential-growth|exponential growth]] and [[exponential-decay|decay]], the inequality of Bernoulli (@prop:dbl-bernoulli) and the [[logarithm]]. From S17 you need the [[geometric-mean|geometric mean]], and from S15 the fact that the mean of two positive numbers is at least their geometric mean (@prop:mm-mean).

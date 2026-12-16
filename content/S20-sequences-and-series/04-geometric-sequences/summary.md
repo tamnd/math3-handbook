@@ -10,4 +10,4 @@ title: Summary
 6. If $|r| > 1$ the sizes of the terms pass every level. If $|r| < 1$ they get as close to 0 as we wish. The inequality of Bernoulli proves both.
 7. Three numbers $a, b, c$ that are not 0 are terms in a row exactly when $b^2 = ac$. A positive term is the geometric mean of its neighbours, and at most their mean.
 8. To put $k$ numbers between $a > 0$ and $b > 0$ with equal factors, take $r = \left(\frac{b}{a}\right)^{1/(k+1)}$.
-9. A paper sizes, the notes of an equal-step scale and compound interest form geometric sequences.
+9. The A paper sizes, the notes of an equal-step scale and compound interest form geometric sequences.

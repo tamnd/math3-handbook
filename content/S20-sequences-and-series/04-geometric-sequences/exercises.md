@@ -10,10 +10,6 @@ Which of these sequences are geometric? Give the common ratio where it exists. (
 Write the first five terms and the 10th term of the geometric sequence with (a) $a_1 = 3$ and $r = 2$; (b) $a_1 = 1000$ and $r = -0.1$.
 :::
 
-::: exercise exr:gsq-formula {level=1}
-Find a formula for the $n$-th term of $\frac23, 2, 6, 18, \dots$, and compute $a_9$.
-:::
-
 ::: exercise exr:gsq-from-two {level=1}
 A geometric sequence has $a_2 = 6$ and $a_5 = 162$. Find $r$, $a_1$ and $a_7$.
 :::
@@ -32,10 +28,6 @@ How many sheets of A5 paper can you cut from one sheet of A1? What is the ratio 
 
 ::: exercise exr:gsq-even-gap {level=2}
 A geometric sequence has $a_2 = 5$ and $a_6 = 80$. Find all such sequences, and write the first five terms of each.
-:::
-
-::: exercise exr:gsq-level {level=2}
-Which is the first term of $5, 6, 7.2, \dots$ that is more than 1000? Check your answer with the term before it.
 :::
 
 ::: exercise exr:gsq-medicine {level=2}

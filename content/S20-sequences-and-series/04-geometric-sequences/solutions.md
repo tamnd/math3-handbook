@@ -49,10 +49,6 @@ title: Solutions
 (a) $3, 6, 12, 24, 48$ and $a_{10} = 3 \cdot 2^9 = 1536$. (b) $1000, -100, 10, -1, 0.1$ and $a_{10} = 1000 \cdot (-0.1)^9 = -0.000001$.
 :::
 
-::: solution exr:gsq-formula
-$r = 3$, so $a_n = \frac23 \cdot 3^{n-1} = 2 \cdot 3^{n-2}$, and $a_9 = 2 \cdot 3^7 = 4374$.
-:::
-
 ::: solution exr:gsq-from-two
 $r^3 = \frac{162}{6} = 27$, so $r = 3$, $a_1 = \frac63 = 2$ and $a_7 = 2 \cdot 3^6 = 1458$.
 :::
@@ -71,10 +67,6 @@ From A1 to A5 there are 4 halvings, so one A1 sheet gives $2^4 = 16$ sheets of A
 
 ::: solution exr:gsq-even-gap
 $r^4 = \frac{80}{5} = 16$, so $r = 2$ or $r = -2$, and $a_1 = \frac{5}{r}$. The sequences are $2.5, 5, 10, 20, 40, \dots$ and $-2.5, 5, -10, 20, -40, \dots$.
-:::
-
-::: solution exr:gsq-level
-$5 \cdot 1.2^{n-1} > 1000$ means $1.2^{n-1} > 200$, so $n - 1 > \frac{\log 200}{\log 1.2} \approx 29.06$ and $n = 31$. Check: $a_{30} \approx 989.07$ and $a_{31} \approx 1186.88$.
 :::
 
 ::: solution exr:gsq-medicine
