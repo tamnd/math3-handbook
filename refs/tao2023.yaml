@@ -1,0 +1,10 @@
+key: tao2023
+type: web
+authors: [Terence Tao]
+title: "Formalizing the proof of PFR in Lean4 using Blueprint: a short tour"
+publisher: What's new (blog)
+year: 2023
+url: https://terrytao.wordpress.com/2023/11/18/formalizing-the-proof-of-pfr-in-lean4-using-blueprint-a-short-tour/
+accessed: 2026-12-16
+open: true
+note: A tour of the PFR project a few days after its start, with its blueprint, its dependency graph and the way a contributor takes a node.

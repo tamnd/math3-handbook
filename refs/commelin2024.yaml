@@ -1,0 +1,12 @@
+key: commelin2024
+type: article
+authors: [Johan Commelin, Adam Topaz]
+title: Abstraction boundaries and spec driven development in pure mathematics
+journal: Bulletin of the American Mathematical Society
+volume: 61
+number: 2
+pages: 241-255
+year: 2024
+doi: 10.1090/bull/1831
+open: true
+note: The two leaders of the Liquid Tensor Experiment describe how they cut the proof into parts with exact formal statements, and how a part can be proved before the objects it speaks about are built.

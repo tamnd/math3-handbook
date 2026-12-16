@@ -1,0 +1,15 @@
+# A blueprint of the fundamental theorem of arithmetic, from F1, Chapters 7 to 9.
+# Each line is a node, then the nodes that its statement and its proof use.
+def:divides:
+prop:divides-rules: def:divides
+thm:well-ordering:
+thm:division-algorithm: thm:well-ordering
+def:gcd: def:divides
+thm:bezout: def:gcd prop:divides-rules thm:well-ordering thm:division-algorithm
+def:coprime: def:gcd
+lem:div-coprime-divides: thm:bezout def:coprime
+def:prime: def:divides
+thm:euclid-lemma: lem:div-coprime-divides def:prime
+cor:pc-euclid-many: thm:euclid-lemma
+prop:ind-prime-product: def:prime thm:well-ordering
+thm:fundamental-theorem-arithmetic: cor:pc-euclid-many prop:ind-prime-product

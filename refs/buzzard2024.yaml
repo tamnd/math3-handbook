@@ -1,0 +1,10 @@
+key: buzzard2024
+type: web
+authors: [Kevin Buzzard]
+title: The Fermat's Last Theorem project
+publisher: Lean community blog
+year: 2024
+url: https://leanprover-community.github.io/blog/posts/FLT-announcement/
+accessed: 2026-12-16
+open: true
+note: The announcement of 30 April 2024. The first goal is to reduce the theorem to results known by the end of the 1980s, along a route due mostly to Richard Taylor; the EPSRC funds the first five years.

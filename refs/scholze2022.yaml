@@ -1,0 +1,12 @@
+key: scholze2022
+type: article
+authors: [Peter Scholze]
+title: Liquid tensor experiment
+journal: Experimental Mathematics
+volume: 31
+number: 2
+pages: 349-354
+year: 2022
+doi: 10.1080/10586458.2021.1926016
+open: false
+note: The challenge to formalize the main theorem on liquid real vector spaces of Clausen and Scholze, first posted on the Xena blog on 5 December 2020, in a slightly edited form.

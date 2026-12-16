@@ -1,0 +1,10 @@
+key: commelin2022
+type: web
+authors: [Johan Commelin]
+title: Completion of the Liquid Tensor Experiment
+publisher: Lean community blog
+year: 2022
+url: https://leanprover-community.github.io/blog/posts/lte-final/
+accessed: 2026-12-16
+open: true
+note: The announcement of 15 July 2022 that the main theorem on liquid vector spaces of Clausen and Scholze was checked in Lean on 14 July 2022, a year and a half after the challenge.

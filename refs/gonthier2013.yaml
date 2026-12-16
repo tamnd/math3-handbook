@@ -1,0 +1,15 @@
+key: gonthier2013
+type: inproceedings
+authors: [Georges Gonthier, Andrea Asperti, Jeremy Avigad, Yves Bertot, Cyril Cohen, François Garillot, Stéphane Le Roux, Assia Mahboubi, Russell O'Connor, Sidi Ould Biha, Ioana Pasca, Laurence Rideau, Alexey Solovyev, Enrico Tassi, Laurent Théry]
+last_names: [Gonthier, Asperti, Avigad, Bertot, Cohen, Garillot, Le Roux, Mahboubi, O'Connor, Ould Biha, Pasca, Rideau, Solovyev, Tassi, Théry]
+title: A machine-checked proof of the odd order theorem
+booktitle: Interactive Theorem Proving (ITP 2013)
+publisher: Springer
+series: Lecture Notes in Computer Science
+volume: 7998
+pages: 163-179
+year: 2013
+doi: 10.1007/978-3-642-39634-2_14
+url: https://inria.hal.science/hal-00816699
+open: true
+note: The report on the six years of work, from 2006 to September 2012, that checked the theorem of Feit and Thompson in Coq with the SSReflect language, together with the libraries on finite groups, linear algebra and Galois theory that the proof needed.

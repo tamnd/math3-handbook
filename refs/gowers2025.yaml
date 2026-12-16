@@ -1,0 +1,13 @@
+key: gowers2025
+type: article
+authors: [W. T. Gowers, Ben Green, Freddie Manners, Terence Tao]
+title: On a conjecture of Marton
+journal: Annals of Mathematics
+volume: 201
+number: 2
+pages: 515-549
+year: 2025
+doi: 10.4007/annals.2025.201.2.5
+url: https://arxiv.org/abs/2311.05762
+open: true
+note: Proves the polynomial Freiman-Ruzsa conjecture in characteristic 2. The preprint appeared on 9 November 2023, and its second version thanks the Lean project that checked the proof in three weeks.

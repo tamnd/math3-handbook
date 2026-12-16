@@ -1,0 +1,97 @@
+# The dependency graph of the blueprint of the PFR project (github.com/teorth/pfr, Apache 2.0),
+# at commit 7b00fc6beba1 of 5 December 2023: the labels of its 94 nodes, each with the labels
+# that its statement and its proof use (the \uses commands of the blueprint).
+sym-group-def:
+sym-group: sym-group-def
+zero-large: alternative-mutual independent-exist relabeled-entropy-cond ruz-copy ruz-indep sym-group-def vanish-entropy
+sym-zero: sym-group-def uniform-def zero-large
+lem:100pc-self: sym-group sym-zero
+lem:100pc: lem:100pc-self ruzsa-nonneg ruzsa-triangle
+neg-ent: relabeled-entropy
+shear-ent: chain-rule relabeled-entropy-cond
+sumset-lower-gen: alternative-mutual cond-reduce neg-ent shear-ent
+sumset-lower-gen-cond: conditional-mutual-def sumset-lower-gen
+sumset-lower: sumset-lower-gen vanish-entropy
+copy-ent: entropy-def
+independent-exist: independent-def
+ruz-dist-def: entropy-def independent-exist
+ruz-copy: copy-ent ruz-dist-def
+ruz-indep: copy-ent relabeled-entropy ruz-dist-def
+ruzsa-symm: neg-ent ruz-dist-def
+ruzsa-diff: neg-ent ruz-dist-def sumset-lower
+ruzsa-growth: neg-ent ruz-dist-def sumset-lower
+ruzsa-nonneg: ruzsa-diff
+ruzsa-triangle-improved:
+ruzsa-triangle: independent-exist ruz-copy ruz-indep ruzsa-triangle-improved
+cond-dist-def: ruz-dist-def
+cond-dist-alt: cond-dist-def conditional-entropy-def copy-ent ruz-copy ruz-indep
+kv: add-entropy relabeled-entropy submodularity
+cond-indep-exist: conditional-independent-def
+entropic-bsg: add-entropy cond-indep-exist cond-trial-ent relabeled-entropy ruz-indep submodularity
+cond-dist-fact: cond-dist-alt cond-dist-def cond-reduce independent-exist information-def
+first-useful: cond-dist-fact independent-exist kv relabeled-entropy ruz-copy ruz-indep
+second-useful: first-useful
+entropy-def:
+relabeled-entropy: entropy-def
+jensen-bound: entropy-def jensen
+uniform-def:
+unif-exist: uniform-def
+uniform-entropy: converse-jensen entropy-def
+uniform-entropy-II: entropy-def uniform-def
+bound-conc: entropy-def
+entropy-comm: relabeled-entropy
+condition-event-def:
+conditional-entropy-def: condition-event-def entropy-def
+relabeled-entropy-cond: conditional-entropy-def relabeled-entropy
+chain-rule: conditional-entropy-def
+conditional-chain-rule: chain-rule
+information-def: entropy-def
+alternative-mutual: chain-rule entropy-comm information-def
+mutual-nonneg: alternative-mutual jensen
+subadditive: alternative-mutual mutual-nonneg
+cond-reduce: alternative-mutual mutual-nonneg
+submodularity: cond-reduce
+alt-submodularity: chain-rule submodularity
+independent-def:
+vanish-entropy: converse-jensen independent-def information-def
+add-entropy: vanish-entropy
+conditional-mutual-def: condition-event-def information-def
+conditional-mutual-alt: conditional-mutual-def
+conditional-nonneg: conditional-mutual-def submodularity
+conditional-independent-def:
+conditional-vanish: conditional-independent-def vanish-entropy
+cond-trial-ent: conditional-mutual-alt conditional-vanish
+fibring-ident: chain-rule cond-dist-alt conditional-mutual-alt independent-exist relabeled-entropy ruz-copy submodularity
+cor-fibre: fibring-ident relabeled-entropy-cond
+hb-thm:
+goursat: hb-thm
+hom-pfr: goursat pfr
+concave:
+jensen: concave
+converse-jensen: concave
+eta-def:
+tau-def: eta-def ruz-dist-def
+tau-copy: copy-ent tau-def
+tau-min-def: tau-def
+tau-min: tau-copy tau-min-def
+distance-lower: tau-def tau-min
+cond-distance-lower: cond-dist-def distance-lower
+first-fibre: cor-fibre
+first-dist-sum: distance-lower
+first-cond: cond-distance-lower
+first-upper: first-useful
+first-estimate: first-cond first-dist-sum first-fibre first-upper
+foursum-bound: first-cond first-fibre first-upper ruz-indep
+dist-sums: distance-lower first-useful
+second-estimate: cor-fibre dist-sums distance-lower first-useful foursum-bound ruz-indep
+symm-lemma: chain-rule conditional-mutual-alt copy-ent
+uvw-s: second-estimate symm-lemma
+total-dist: foursum-bound second-useful
+key-ident:
+construct-good-prelim:
+construct-good: construct-good-prelim
+de-prop: construct-good eta-def first-estimate key-ident total-dist uvw-s
+entropy-pfr: de-prop lem:100pc ruzsa-triangle tau-min
+ruz-cov:
+pfr: bound-conc entropy-pfr jensen-bound ruz-cov ruz-dist-def ruzsa-diff unif-exist uniform-entropy-II
+pfr-cor: pfr

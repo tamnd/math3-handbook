@@ -1,0 +1,10 @@
+key: pfr2023
+type: software
+authors: [Terence Tao, Yaël Dillies]
+title: "PFR: the polynomial Freiman-Ruzsa conjecture in Lean 4"
+publisher: GitHub
+year: 2023
+url: https://github.com/teorth/pfr
+accessed: 2026-12-16
+open: true
+note: The repository of the PFR project, under the Apache 2.0 license, with the Lean files and the blueprint. Its history from 12 November 2023 gives the data of Section 10.4.

@@ -1,0 +1,10 @@
+key: buzzard2026
+type: web
+authors: [Kevin Buzzard, Richard Taylor]
+title: Towards a Lean proof of Fermat's Last Theorem
+publisher: Imperial College London
+year: 2026
+url: https://imperialcollegelondon.github.io/FLT/blueprint/
+accessed: 2026-12-16
+open: true
+note: The blueprint of the FLT project. Chapter 2 reduces the theorem to two statements on the Galois representation of the Frey curve; later chapters plan the modularity lifting theorems.

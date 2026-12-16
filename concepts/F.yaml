@@ -2197,6 +2197,22 @@
     en: [formal statements]
   home: F4/09-formalizing-linear-maps/01-fla-plan
   prerequisites: [formalization, statement, propositions-as-types]
+- id: blueprint
+  term:
+    en: blueprint
+    vi: bản thiết kế hình thức hoá
+  forms:
+    en: [blueprints]
+  home: F4/10-large-projects/02-blue-blueprint
+  prerequisites: [dependency-graph, formalization]
+- id: dependency-graph
+  term:
+    en: dependency graph
+    vi: đồ thị phụ thuộc
+  forms:
+    en: [dependency graphs]
+  home: F4/10-large-projects/02-blue-blueprint
+  prerequisites: [directed-acyclic-graph, formalization]
 - id: compactness-theorem
   term:
     en: compactness theorem for first-order logic

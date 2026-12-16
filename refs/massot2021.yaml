@@ -1,0 +1,10 @@
+key: massot2021
+type: software
+authors: [Patrick Massot]
+title: "leanblueprint: a plasTeX plugin to build formalization blueprints"
+publisher: GitHub
+year: 2021
+url: https://github.com/PatrickMassot/leanblueprint
+accessed: 2026-12-16
+open: true
+note: The tool that turns a LaTeX blueprint with the commands \lean, \leanok and \uses into a web page and a PDF with a dependency graph coloured by the state of each node.

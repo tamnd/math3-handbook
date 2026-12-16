@@ -1,0 +1,10 @@
+key: leanliquid2022
+type: software
+authors: [Johan Commelin, Adam Topaz]
+title: "lean-liquid: the Liquid Tensor Experiment"
+publisher: GitHub
+year: 2022
+url: https://github.com/leanprover-community/lean-liquid
+accessed: 2026-12-16
+open: true
+note: The Lean 3 repository of the Liquid Tensor Experiment, with many contributors. Its history from 30 November 2020 gives the data of Section 10.3.
