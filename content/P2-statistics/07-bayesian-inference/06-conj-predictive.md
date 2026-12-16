@@ -58,7 +58,7 @@ The predictive law also tests the model. If the data look unlike typical data fr
 | observed | 109 | 65 | 22 | 3 | 1 | 0 |
 | predicted | 108.4 | 66.2 | 20.4 | 4.2 | 0.7 | 0.1 |
 
-The agreement is close, and the Poisson model passes this check. A test of the gap, with a p-value, is a topic of Chapter 6. Note that the same data were used to fit and to check, so the check is mild: it finds gross misfit, and not small departures.
+The agreement is close, and the Poisson model passes this check. A [[goodness-of-fit-test|goodness-of-fit test]] of the gap is the subject of @sec:hyt-chi-squared. Note that the same data were used to fit and to check, so the check is mild: it finds gross misfit, and not small departures.
 
 ::: check chk:conj-predictive
 1. What is the predictive probability that all of Minh's next 10 seeds germinate? Compare it with $0.7^{10}$.

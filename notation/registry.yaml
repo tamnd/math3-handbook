@@ -3380,6 +3380,7 @@ symbols:
   - latex: '\Theta_0'
     meaning: the set of parameter values of a null hypothesis, a subset of the parameter space Theta
     concept: null-hypothesis
+    volume: P2
   # P2 Statistics, Chapter 7
   - latex: 'm(x)'
     meaning: the marginal density of the data, the prior mean of the likelihood
