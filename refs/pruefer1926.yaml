@@ -1,0 +1,11 @@
+key: pruefer1926
+type: article
+authors: [Heinz Prüfer]
+title: Neue Herleitung der Sturm-Liouvilleschen Reihenentwicklung stetiger Funktionen
+journal: Mathematische Annalen
+volume: 95
+year: 1926
+pages: 499-518
+doi: 10.1007/BF01206624
+open: false
+note: In German. Writes a solution of a second-order equation in polar form, y = r sin(theta) and p y' = r cos(theta), so that the angle theta solves a first-order equation of its own. With this angle it derives the eigenvalues of a regular Sturm-Liouville problem, the number of zeros of the eigenfunctions and the expansion of continuous functions in them.

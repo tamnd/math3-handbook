@@ -1,0 +1,9 @@
+key: hilbert1904
+type: article
+authors: [David Hilbert]
+title: "Grundzüge einer allgemeinen Theorie der linearen Integralgleichungen (Erste Mitteilung)"
+journal: Nachrichten von der Königlichen Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-physikalische Klasse
+year: 1904
+pages: 49-91
+open: true
+note: In German. The first of six communications, 1904 to 1910, reprinted as a book by Teubner in 1912. It treats integral equations with a continuous symmetric kernel as limits of linear systems, proves that such a kernel has real eigenvalues, and expands functions in its eigenfunctions. Later communications apply this to the Green's functions of boundary value problems.

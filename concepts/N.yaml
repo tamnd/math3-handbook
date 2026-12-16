@@ -4923,3 +4923,67 @@
   home: N4/07-boundary-value/07-bvp-numerics
   prerequisites: [boundary-value-problem, gaussian-elimination]
   mathlib: none
+# N4 Ordinary Differential Equations, Chapter 8
+- id: sturm-liouville-problem
+  term:
+    en: Sturm-Liouville problem
+    vi: bài toán Sturm-Liouville
+  forms:
+    en: [Sturm-Liouville problems, Sturm-Liouville equation, Sturm-Liouville equations]
+  home: N4/08-sturm-liouville/01-strm-problems
+  prerequisites: [eigenvalue-problem-ode, separated-boundary-conditions]
+  mathlib: none
+- id: regular-sturm-liouville-problem
+  term:
+    en: regular Sturm-Liouville problem
+    vi: bài toán Sturm-Liouville chính quy
+  forms:
+    en: [regular Sturm-Liouville problems]
+  home: N4/08-sturm-liouville/01-strm-problems
+  prerequisites: [sturm-liouville-problem]
+  mathlib: none
+- id: weighted-inner-product
+  term:
+    en: weighted inner product
+    vi: tích trong có trọng
+  forms:
+    en: [weighted inner products, inner product with the weight]
+  home: N4/08-sturm-liouville/02-strm-self-adjoint
+  prerequisites: [inner-product, riemann-integral]
+  mathlib: none
+- id: lagrange-identity
+  term:
+    en: Lagrange's identity
+    vi: đồng nhất thức Lagrange
+  forms:
+    en: [Lagrange identity]
+  home: N4/08-sturm-liouville/02-strm-self-adjoint
+  prerequisites: [sturm-liouville-problem, wronskian]
+  mathlib: none
+- id: oscillatory-equation
+  term:
+    en: oscillatory equation
+    vi: phương trình dao động
+  forms:
+    en: [oscillatory equations, nonoscillatory equation, oscillatory]
+  home: N4/08-sturm-liouville/03-strm-sturm
+  prerequisites: [linear-differential-equation, wronskian]
+  mathlib: none
+- id: pruefer-transformation
+  term:
+    en: Prüfer transformation
+    vi: phép biến đổi Prüfer
+  forms:
+    en: [Prüfer angle, Prüfer angles, Prüfer substitution]
+  home: N4/08-sturm-liouville/04-strm-pruefer
+  prerequisites: [sturm-liouville-problem, polar-coordinates]
+  mathlib: none
+- id: eigenfunction-expansion
+  term:
+    en: eigenfunction expansion
+    vi: khai triển theo hàm riêng
+  forms:
+    en: [eigenfunction expansions, expansion in eigenfunctions]
+  home: N4/08-sturm-liouville/06-strm-expansion
+  prerequisites: [sturm-liouville-problem, orthonormal, compact-operator]
+  mathlib: none
