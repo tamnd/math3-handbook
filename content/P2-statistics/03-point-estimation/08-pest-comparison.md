@@ -58,9 +58,9 @@ The relative efficiency $4 f(0)^2 \sigma^2$ of the median to the mean for Studen
 
 ## Efficient or resistant
 
-The mean is the best unbiased estimator of a normal centre (@ex:pest-umvu-cases). The median uses only the order of the observations. It loses about a third of the information at the normal law, but it is resistant. One wild value can move the mean as far as it likes, but it moves the median at most to a neighbouring observation. When the tails are heavy, or a few values may be wrong, the median wins. The trimmed mean of Chapter 1, lies between the two.
+The mean is the best unbiased estimator of a normal centre (@ex:pest-umvu-cases). The median uses only the order of the observations. It loses about a third of the information at the normal law, but it is resistant. One wild value can move the mean as far as it likes, but it moves the median at most to a neighbouring observation. When the tails are heavy, or a few values may be wrong, the median wins. The [[trimmed-mean|trimmed mean]] of Chapter 1 (@def:desc-trimmed-mean) lies between the two.
 
-The choice depends on what we believe about the data, which is again the question of the model (@pit:pest-model-assumption). The field of robust statistics looks for estimators that keep a high efficiency over a whole range of models and do not fail badly in any of them. P7 and the later chapters of P2 return to this idea.
+The choice depends on what we believe about the data, which is again the question of the model (@pit:pest-model-assumption). When the model is in doubt, we want estimators that keep a high efficiency over a whole range of models and do not fail badly in any of them. P7 and the later chapters of P2 return to this idea.
 
 ::: pitfall pit:pest-efficiency-asymptotic (Relative efficiency is a large sample measure)
 The efficiency $\frac2\pi$ is a limit as $n \to \infty$. For small samples the exact ratio of the variances differs. For normal samples of size 3, the median has the variance $0.449\,\sigma^2$ and the mean $0.333\,\sigma^2$, so the ratio is $0.74$, not $0.64$. For size 11 the ratio is $0.66$. For small samples, simulate with `MonteCarlo` and the estimator `Median` of the Go package.

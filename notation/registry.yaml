@@ -2976,6 +2976,7 @@ symbols:
   - latex: '\hat{f}_h'
     meaning: the kernel density estimate with the bandwidth h
     concept: kernel-density-estimate
+    volume: P2
   # P2 Statistics, Chapter 3
   - latex: '\hat{\theta}'
     meaning: an estimator of the parameter theta, a statistic computed from the data; with an index, as \hat\theta_n, from a sample of size n

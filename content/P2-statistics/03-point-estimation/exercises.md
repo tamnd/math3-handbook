@@ -98,7 +98,7 @@ Let $L$ be a convex function on $\mathbb{R}$, and define the risk $R_\delta(\the
 :::
 
 ::: exercise exr:pest-order-sufficient {level=3}
-Let $X_1, \dots, X_n$ be independent with a common mass function $f(x; \theta)$ on a countable set, and let $X_{(1)} \le \dots \le X_{(n)}$ be the sorted sample.
+Let $X_1, \dots, X_n$ be independent with a common mass function $f(x; \theta)$ on a countable set, and let $X_{(1)} \le \dots \le X_{(n)}$ be the sorted sample, the [[sample-order-statistic|order statistics]] of @def:desc-order-statistics.
 
 1. Show with @thm:pest-factorization that the sorted sample is sufficient for $\theta$, whatever the model.
 2. Compute the conditional law of $(X_1, \dots, X_n)$ given the sorted sample directly, when the $n$ values are distinct. What changes when some values repeat?

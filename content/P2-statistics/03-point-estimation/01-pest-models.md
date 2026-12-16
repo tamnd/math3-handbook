@@ -33,7 +33,7 @@ These models come back many times in the chapter.
 6. The capture model. The data are the count $K$, with the hypergeometric law above. $M$ and $n$ are known, and the parameter is $N \ge \max(M, n)$.
 :::
 
-In the first four models the data are a random sample: independent random variables $X_1, \dots, X_n$ with a common law. In the language of probability, they are independent and identically distributed (@def:independent-random-variables). Most of the chapter works with such samples. When the common law of one observation has a density or a mass function $f(x; \theta)$, the sample $X = (X_1, \dots, X_n)$ has the joint density or mass function
+In the first four models the data are an [[iid-sample|i.i.d. sample]] (@def:desc-iid-sample): independent random variables $X_1, \dots, X_n$ with a common law. In the language of probability, they are independent and identically distributed (@def:independent-random-variables). Most of the chapter works with such samples. When the common law of one observation has a density or a mass function $f(x; \theta)$, the sample $X = (X_1, \dots, X_n)$ has the joint density or mass function
 $$ f(x_1, \dots, x_n; \theta) = \prod_{i=1}^n f(x_i; \theta) , $$
 because the observations are independent. In the serial number and capture models the observations are not independent, because each fish or machine can appear only once.
 

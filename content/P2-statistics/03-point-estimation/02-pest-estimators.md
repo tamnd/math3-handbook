@@ -25,7 +25,7 @@ Let $X_1, \dots, X_n$ be a sample from any law with the mean $\mu$ and the varia
 
 For the variance, put $W = \sum_{i=1}^n (X_i - \bar X_n)^2 = \sum_{i=1}^n X_i^2 - n \bar X_n^2$. With $E X_i^2 = \sigma^2 + \mu^2$ and $E \bar X_n^2 = \frac{\sigma^2}{n} + \mu^2$ (@prop:variance-formula),
 $$ E W = n(\sigma^2 + \mu^2) - n \Big( \frac{\sigma^2}{n} + \mu^2 \Big) = (n - 1) \sigma^2 . $$
-So the sample variance $S_n^2 = \frac{W}{n-1}$ of Chapter 1 is unbiased for $\sigma^2$. The variance with the divisor $n$, $\hat\sigma_n^2 = \frac{W}{n}$, has the mean $\frac{n-1}{n} \sigma^2$ and the bias $-\frac{\sigma^2}{n}$. It is too small on average. The reason is that the deviations are taken from $\bar X_n$, which lies closer to the data than $\mu$ does.
+So the [[sample-variance|sample variance]] $S_n^2 = \frac{W}{n-1}$ of Chapter 1 (@def:desc-sample-variance) is unbiased for $\sigma^2$. The variance with the divisor $n$, $\hat\sigma_n^2 = \frac{W}{n}$, has the mean $\frac{n-1}{n} \sigma^2$ and the bias $-\frac{\sigma^2}{n}$. It is too small on average. The reason is that the deviations are taken from $\bar X_n$, which lies closer to the data than $\mu$ does.
 :::
 
 ::: example ex:pest-uniform-max-bias
