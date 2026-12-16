@@ -1,0 +1,9 @@
+title: "Các đẳng thức phân hoạch: định lý số ngũ giác Euler và tích ba Jacobi"
+budget: 30
+concepts: [q-pochhammer-symbol, durfee-square, pentagonal-number, pentagonal-number-theorem, franklin-involution, jacobi-triple-product, rogers-ramanujan-identities]
+figures: [d2-ptid-opening, d2-ptid-durfee, d2-ptid-glaisher, d2-ptid-sylvester, d2-ptid-pentagonal-numbers, d2-ptid-franklin, d2-ptid-franklin-exceptions, d2-ptid-recurrence, d2-ptid-triple-product, d2-ptid-rogers-ramanujan]
+sources: [euler1748, glaisher1883, sylvester1882, franklin1881, hardyramanujan1918, wright1965, sudler1966, rogers1893, macmahon1916, schur1917, garsiamilne1981, pak2006, andrews1976, stanley2012]
+source: content/D2-combinatorics/05-partition-identities/chapter.yaml
+source_hash: "8f97e674"
+translator: agent
+reviewed_by: ""
