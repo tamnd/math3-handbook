@@ -119,3 +119,15 @@ func TestPredictiveAndBayesFactor(t *testing.T) {
 	near(t, "B01 seeds", BayesFactorUniform(14, 20), 0.7763, 1e-4)
 	near(t, "B01 Lindley", BayesFactorUniform(5100, 10000), 10.80, 1e-2)
 }
+
+func TestBus(t *testing.T) {
+	gaps := []float64{6, 9, 12, 4, 10, 8, 7, 11, 9, 9}
+	post := Gamma{2, 20}.UpdateExponential(gaps)
+	if post != (Gamma{12, 105}) {
+		t.Fatalf("posterior %v", post)
+	}
+	near(t, "mean", post.Mean(), 0.1143, 1e-4)
+	lo, hi := EqualTailed(post.Quantile, 0.95)
+	near(t, "lo", lo, 0.0591, 1e-4)
+	near(t, "hi", hi, 0.1874, 1e-4)
+}

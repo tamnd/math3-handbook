@@ -63,6 +63,10 @@ The posterior is $\operatorname{Beta}(36, 14)$, with the mean $\frac{36}{50} = 0
 Here $s = 20$ and $n = 5$, so the posterior is $\operatorname{Gamma}(24, 6)$, with the mean 4 emails an hour and the standard deviation $\frac{\sqrt{24}}{6} = 0.82$.
 :::
 
+::: solution exr:conj-bus-more
+By part 2 of @prop:conj-gamma-poisson, the new posterior is $\operatorname{Gamma}(12 + 5, 105 + 30) = \operatorname{Gamma}(17, 135)$. Its mean is $\frac{17}{135} = 0.126$ buses per minute, and its standard deviation is $\frac{\sqrt{17}}{135} = 0.031$. From the prior with all 15 gaps, the sum is $85 + 30 = 115$, and the posterior is $\operatorname{Gamma}(2 + 15, 20 + 115) = \operatorname{Gamma}(17, 135)$, the same law.
+:::
+
 ::: solution exr:conj-normal-posterior
 1. The prior precision is 1 and the data precision is $\frac{4}{4} = 1$. So $\tau_n^2 = 0.5$ and $\mu_n = \frac{20 + 22.5}{2} = 21.25$ mg. The 95% interval is $21.25 \pm 1.96 \sqrt{0.5} = [19.86, 22.64]$ mg.
 2. The posterior variance $\frac{1}{1 + n/4}$ does not depend on the readings. It is at most $0.04$ when $1 + \frac n4 \ge 25$, so for $n \ge 96$.
@@ -77,6 +81,12 @@ Here $s = 20$ and $n = 5$, so the posterior is $\operatorname{Gamma}(24, 6)$, wi
 By @prop:conj-beta-binomial-predictive with $m = 10$ and $j = 0$, the probability is $\frac{\mathrm{B}(1, 41)}{\mathrm{B}(1, 31)} = \frac{1/41}{1/31} = \frac{31}{41} = 0.756$. The plug-in answer is 1, which ignores the uncertainty about $p$.
 :::
 
+::: solution exr:conj-odds
+1. $E\big(\frac{p}{1-p}\big) = \frac{1}{\mathrm{B}(a, b)} \int_0^1 p^{a}(1-p)^{b-2} \, dp = \frac{\mathrm{B}(a + 1, b - 1)}{\mathrm{B}(a, b)} = \frac{a}{b-1}$, by $\mathrm{B}(a, b) = \frac{\Gamma(a)\Gamma(b)}{\Gamma(a+b)}$ and $\Gamma(z + 1) = z\Gamma(z)$. The integral is finite since $b - 1 > 0$.
+2. $\frac{16}{7} = 2.29$, against $\frac{0.667}{0.333} = 2.00$. The posterior mean of a convex function is larger than the function of the posterior mean.
+3. The logarithm is increasing, so the interval is $[\log 0.890, \log 5.11] = [-0.117, 1.630]$.
+:::
+
 ::: solution exr:conj-median
 Let $a < c$ and $g(\theta) = |\theta - c| - |\theta - a|$. Then $g = c - a$ for $\theta \le a$, $g \ge -(c - a)$ for $a < \theta < c$, and $g = -(c - a)$ for $\theta \ge c$. So $g(\theta) \ge (c - a)\big(\mathbb{1}\{\theta \le a\} - \mathbb{1}\{\theta > a\}\big)$, and
 $$ \rho(c \mid x) - \rho(a \mid x) \ge (c - a)\big(2P(\theta \le a \mid x) - 1\big) . $$
@@ -85,6 +95,12 @@ If $a$ is a posterior median, $P(\theta \le a \mid x) \ge \frac12$, and the righ
 
 ::: solution exr:conj-jeffreys-poisson
 $\pi_J(\lambda) \propto \lambda^{-1/2}$, an improper prior. The posterior is proportional to $\lambda^{s - 1/2}e^{-n\lambda}$, the law $\operatorname{Gamma}(s + \frac12, n)$. Its shape is positive for every $s \ge 0$, so it is proper even for $s = 0$.
+:::
+
+::: solution exr:conj-bus-predictive
+1. The predictive survival function is $P(Y > t \mid x) = \big(\frac{b}{b+t}\big)^a$, from the integral of @sec:conj-predictive. Its derivative with the sign changed is $\frac{a b^a}{(b+t)^{a+1}}$.
+2. $E(Y \mid x) = \int_0^\infty P(Y > t \mid x) \, dt = \int_0^\infty \big(\frac{b}{b+t}\big)^a dt = \frac{b}{a - 1}$ for $a > 1$. Another way: $E(Y \mid x) = E\big(E(Y \mid \lambda) \mid x\big) = E(\lambda^{-1} \mid x) = \frac{b}{a-1}$.
+3. $\frac{105}{11} = 9.55$ minutes, against $\frac{105}{12} = 8.75$ and $8.5$. Since $\frac1\lambda$ is convex, $E(\lambda^{-1}) > \frac{1}{E\lambda}$ by Jensen's inequality, and the predictive mean is the largest of the three.
 :::
 
 ::: solution exr:conj-expfam

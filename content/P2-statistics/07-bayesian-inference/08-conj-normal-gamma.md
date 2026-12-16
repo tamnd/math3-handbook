@@ -27,6 +27,40 @@ has the law $t(2a_n)$. Here $2a_n$ may be any positive real number, and @def:sdi
 
 The update has the same pattern as before. The precision weight $\kappa$ counts observations, the posterior mean $\mu_n$ is a weighted mean of $\mu_0$ and $\bar x$, and $b_n$ collects the squared deviations within the sample and the gap between $\bar x$ and $\mu_0$. The $t$ law has heavier tails than the normal law, because $\sigma$ is uncertain.
 
+The package `examples/P2/bayes` does the update in a few lines. `Update` follows part 1 of the theorem, and `CredibleMu` uses part 2 with the $t$ quantile of the package `examples/P2/dist`.
+
+```go file=examples/P2/bayes/bayes.go region=normal-gamma
+// Update returns the posterior after the data xs (thm:conj-normal-gamma).
+func (d NormalGamma) Update(xs []float64) NormalGamma {
+    n := float64(len(xs))
+    xbar := mean(xs)
+    q := 0.0
+    for _, x := range xs {
+        q += (x - xbar) * (x - xbar)
+    }
+    k := d.Kappa + n
+    return NormalGamma{
+        Mu:    (d.Kappa*d.Mu + n*xbar) / k,
+        Kappa: k,
+        A:     d.A + n/2,
+        B:     d.B + q/2 + d.Kappa*n*(xbar-d.Mu)*(xbar-d.Mu)/(2*k),
+    }
+}
+
+// MarginalMu returns the location, the scale and the degrees of freedom of
+// the t law of mu: (mu - loc)/scale ~ t(df).
+func (d NormalGamma) MarginalMu() (loc, scale, df float64) {
+    return d.Mu, math.Sqrt(d.B / (d.A * d.Kappa)), 2 * d.A
+}
+
+// CredibleMu returns the equal-tailed credible interval for mu.
+func (d NormalGamma) CredibleMu(level float64) (lo, hi float64) {
+    loc, scale, df := d.MarginalMu()
+    t := dist.UpperT((1-level)/2, df)
+    return loc - t*scale, loc + t*scale
+}
+```
+
 ## The flat prior and the $t$ interval
 
 Take the improper prior $\pi(\mu, \sigma^2) \propto \frac{1}{\sigma^2}$, flat in $\mu$ and in $\log \sigma$. In $\tau$ it is $\pi(\mu, \tau) \propto \frac1\tau$, since $d\sigma^2 = \tau^{-2} d\tau$ in absolute value.

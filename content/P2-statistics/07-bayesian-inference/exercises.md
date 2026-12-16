@@ -14,6 +14,10 @@ A prior $\operatorname{Beta}(6, 4)$ meets 30 successes in 40 trials. Write the p
 Tom counts the emails that arrive in five hours: 3, 5, 2, 4 and 6. He models the counts as Poisson with the rate $\lambda$ per hour and takes the prior $\operatorname{Gamma}(4, 1)$. Find the posterior, its mean and its standard deviation.
 :::
 
+::: exercise exr:conj-bus-more {level=1}
+Lan of @ex:conj-bus times 5 more gaps, with the sum 30 minutes. Update her posterior $\operatorname{Gamma}(12, 105)$, and give the new posterior mean and standard deviation of $\lambda$. Check that the result is the same as one update from the prior $\operatorname{Gamma}(2, 20)$ with all 15 gaps.
+:::
+
 ::: exercise exr:conj-normal-posterior {level=2}
 Sara weighs a sample on a scale with the normal error of the standard deviation 2 mg. Her prior for the true weight is $\operatorname{N}(20, 1)$ mg. Four readings have the mean 22.5 mg.
 
@@ -30,12 +34,28 @@ Sara weighs a sample on a scale with the normal error of the standard deviation 
 In @pit:conj-succession-zero, 30 patients had no side effect, and the posterior is $\operatorname{Beta}(1, 31)$. Find the predictive probability that the next 10 patients also have none. Compare it with the plug-in answer from $\hat p = 0$.
 :::
 
+::: exercise exr:conj-odds {level=2}
+The posterior of $p$ is $\operatorname{Beta}(a, b)$ with $b > 1$.
+
+1. Show that $E\big(\frac{p}{1-p} \bigm| x\big) = \frac{a}{b - 1}$.
+2. For Minh's $\operatorname{Beta}(16, 8)$, compare this posterior mean of the odds with the odds $\frac{E(p \mid x)}{1 - E(p \mid x)}$ of the posterior mean.
+3. Give the 95% equal-tailed interval for the log odds $\log\frac{p}{1-p}$ from the interval of @ex:conj-odds.
+:::
+
 ::: exercise exr:conj-median {level=2}
 Prove @prop:conj-posterior-median. (For $a < c$, compare $|\theta - c| - |\theta - a|$ with $c - a$ on the three parts $\theta \le a$, $a < \theta < c$ and $\theta \ge c$.)
 :::
 
 ::: exercise exr:conj-jeffreys-poisson {level=2}
 For the Poisson model, $I(\lambda) = \frac1\lambda$. Find the Jeffreys prior and the posterior after the counts $x_1, \dots, x_n$ with the sum $s$. Show that the posterior is proper for every $s$, unlike the posterior of @pit:conj-improper-posterior.
+:::
+
+::: exercise exr:conj-bus-predictive {level=2}
+Let the waiting times be $\operatorname{Exp}(\lambda)$ and let the posterior of $\lambda$ be $\operatorname{Gamma}(a, b)$, as in @ex:conj-bus.
+
+1. Show that the predictive density of the next waiting time is $\frac{a b^a}{(b + t)^{a+1}}$ for $t > 0$.
+2. Show that its mean is $\frac{b}{a - 1}$ for $a > 1$.
+3. For Lan's posterior $\operatorname{Gamma}(12, 105)$, compare this mean with $\frac{1}{E(\lambda \mid x)}$ and with the sample mean gap $8.5$ minutes.
 :::
 
 ::: exercise exr:conj-expfam {level=3}

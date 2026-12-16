@@ -30,6 +30,12 @@ For Poisson data the shape counts events and the rate counts units of exposure. 
 Bortkiewicz counted the deaths by horse kicks in 200 corps-years of the Prussian army: 109 corps-years had no death, 65 had one, 22 had two, 3 had three and 1 had four [@bortkiewicz1898]. That is $s = 122$ deaths in $n = 200$ corps-years. Take the prior $\operatorname{Gamma}(2, 2)$, with the mean 1 death a year and the weight of 2 corps-years. The posterior is $\operatorname{Gamma}(124, 202)$, with the mean $0.614$ and the standard deviation $\frac{\sqrt{124}}{202} = 0.055$. The maximum likelihood estimate is $0.61$, and the prior has moved it by less than 0.01 (@fig:conj-gamma-poisson).
 :::
 
+::: example ex:conj-bus (Waiting for the bus)
+Lan times the gaps between 10 buses at her stop. The gaps add up to $s = 85$ minutes. She models them as independent $\operatorname{Exp}(\lambda)$, where $\lambda$ is the rate of buses per minute. Her prior is $\operatorname{Gamma}(2, 20)$, with the mean $0.1$, one bus in 10 minutes, and the weight of 2 gaps in 20 minutes. Part 2 of @prop:conj-gamma-poisson gives the posterior $\operatorname{Gamma}(12, 105)$. Its mean is $\frac{12}{105} = 0.114$ buses per minute, and its standard deviation is $\frac{\sqrt{12}}{105} = 0.033$. The maximum likelihood estimate is $\frac{10}{85} = 0.118$. The 95% equal-tailed interval for $\lambda$ is $[0.059, 0.187]$, so the mean gap $\frac1\lambda$ lies in $[5.3, 16.9]$ minutes with the probability 0.95.
+:::
+
+Here the roles of the two parameters change places. For exponential data, the shape counts the observations and the rate adds up the waiting times. In both cases the prior acts as earlier data: $a$ events in $b$ units of time.
+
 ::: figure fig:conj-gamma-poisson {fig=p2-conj-gamma-poisson width=0.8}
 The rate $\lambda$ of deaths by horse kicks per corps-year. The prior $\operatorname{Gamma}(2, 2)$ (dashed, scaled up by 10 to be visible) is spread over $[0, 3]$. The posterior $\operatorname{Gamma}(124, 202)$ (solid) is a narrow peak at 0.614, beside the maximum likelihood estimate 0.61 (vertical line).
 :::

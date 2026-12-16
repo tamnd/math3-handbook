@@ -39,6 +39,16 @@ In @thm:conj-normal-normal, let the new value be $Y = \mu + \varepsilon$, with $
 $$ Y \mid x \sim \operatorname{N}(\mu_n, \, \sigma^2 + \tau_n^2) . $$
 The two variances add: $\sigma^2$ for the noise of the new value, and $\tau_n^2$ for the uncertainty about $\mu$. For Ana's next bag of rice (@ex:conj-rice), the predictive standard deviation is $\sqrt{16 + 1.485} = 4.18$ g, and $1003.51 \pm 8.20$ g contains the next bag with the probability 0.95. This is a Bayesian [[prediction-interval|prediction interval]]. As $n \to \infty$, $\tau_n^2 \to 0$, and the interval tends to $\mu \pm 1.96\sigma$.
 
+## Exponential prediction
+
+For Lan's buses (@ex:conj-bus), let $Y$ be the next gap. Given $\lambda$, $P(Y > t \mid \lambda) = e^{-\lambda t}$. Average this over the posterior $\operatorname{Gamma}(a, b)$:
+$$ P(Y > t \mid x) = \int_0^\infty e^{-\lambda t} \frac{b^a}{\Gamma(a)} \lambda^{a-1} e^{-b\lambda} \, d\lambda = \Big(\frac{b}{b + t}\Big)^a . $$
+With $a = 12$ and $b = 105$, the chance of a wait longer than 15 minutes is $\big(\frac{105}{120}\big)^{12} = 0.201$. The plug-in law $\operatorname{Exp}(0.118)$ gives $e^{-15 \cdot 10/85} = 0.171$. The predictive tail is heavier, as for the seeds: the uncertainty about $\lambda$ makes long waits more likely (@fig:conj-bus). The tail falls like a power of $t$ and not like an exponential, so the plug-in law understates long waits most.
+
+::: figure fig:conj-bus {fig=p2-conj-bus width=0.8}
+The chance $P(Y > t)$ of a wait longer than $t$ minutes for Lan's next bus, on a logarithmic scale. The predictive law $\big(\frac{105}{105 + t}\big)^{12}$ (solid) bends away from the plug-in law $e^{-10t/85}$ (dashed), a straight line. At $t = 15$ the two chances are $0.201$ and $0.171$; at $t = 60$ they are $0.0044$ and $0.0009$.
+:::
+
 ## Checking a model by its predictions
 
 The predictive law also tests the model. If the data look unlike typical data from the predictive law, the model or the prior is suspect. For the horse kicks, the same computation as in @prop:conj-beta-binomial-predictive, with the gamma integral, gives the predictive law of the deaths in one corps-year: $P(Y = j \mid x) = \frac{\Gamma(a + j)}{\Gamma(a) \, j!} \big(\frac{b}{b+1}\big)^a \big(\frac{1}{b+1}\big)^j$ with $a = 124$ and $b = 202$, a negative binomial law. Under the posterior $\operatorname{Gamma}(124, 202)$, 200 corps-years would give on average these numbers of corps-years with $j$ deaths:

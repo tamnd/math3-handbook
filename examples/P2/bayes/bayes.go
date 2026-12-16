@@ -159,6 +159,8 @@ func (d Normal) Quantile(u float64) float64 {
 // tau ~ Gamma(A, B) and mu given tau ~ N(Mu, 1/(Kappa tau)).
 type NormalGamma struct{ Mu, Kappa, A, B float64 }
 
+// region normal-gamma
+
 // Update returns the posterior after the data xs (thm:conj-normal-gamma).
 func (d NormalGamma) Update(xs []float64) NormalGamma {
 	n := float64(len(xs))
@@ -188,6 +190,8 @@ func (d NormalGamma) CredibleMu(level float64) (lo, hi float64) {
 	t := dist.UpperT((1-level)/2, df)
 	return loc - t*scale, loc + t*scale
 }
+
+// endregion
 
 // FlatPosterior returns the posterior of (mu, tau) under the improper
 // prior 1/tau (cor:conj-flat-t), for at least two values.

@@ -68,6 +68,18 @@ For Kenji's posterior $\operatorname{Beta}(3, 11)$, the 95% equal-tailed interva
 Two 95% intervals for the posterior $\operatorname{Beta}(3, 11)$. The equal-tailed interval $[0.050, 0.454]$ leaves 2.5% in each tail. The HPD interval $[0.032, 0.421]$ is shorter, and its two ends have the same density (the horizontal line).
 :::
 
+## Intervals for a function of the parameter
+
+Often the question is about a function of $\theta$, such as the odds $\frac{p}{1-p}$ or the mean gap $\frac1\lambda$ of @ex:conj-bus. The posterior of $g(\theta)$ follows from the posterior of $\theta$, and no new data or new prior is needed. For an increasing $g$, the $u$-quantile of $g(\theta)$ is $g$ of the $u$-quantile of $\theta$. So the equal-tailed interval for $g(\theta)$ is the image of the equal-tailed interval for $\theta$. For a decreasing $g$ the two ends change places.
+
+The HPD interval does not have this property. The density of $g(\theta)$ has the factor $|\frac{d}{dy} g^{-1}(y)|$, which changes the heights at the two ends. So the image of the HPD interval for $\theta$ is in general not the HPD interval for $g(\theta)$.
+
+::: example ex:conj-odds (The odds of germination)
+For Minh's posterior $\operatorname{Beta}(16, 8)$, the 95% equal-tailed interval for $p$ is $[0.471, 0.836]$. The map $p \mapsto \frac{p}{1-p}$ is increasing, so the equal-tailed interval for the odds is $[\frac{0.471}{0.529}, \frac{0.836}{0.164}] = [0.890, 5.11]$. The HPD interval for $p$ is $[0.481, 0.845]$, and its image is $[0.927, 5.44]$. The HPD interval of the odds themselves, computed from their quantiles by @alg:conj-hpd, is $[0.671, 4.46]$. The odds have a long right tail, and the shortest interval moves to the left.
+:::
+
+A confidence interval from the maximum likelihood estimate needs a new standard error for each $g$, by the delta method. The Bayesian answer needs only the quantiles of the posterior.
+
 ## Credible and confidence intervals
 
 A confidence interval and a credible interval answer different questions. The confidence level of Chapter 5 is a probability over repeated samples with $\theta$ fixed (@def:cint-coverage). A credible level is a probability over $\theta$ with the data fixed. For 14 germinations in 20, the uniform prior gives the 95% credible interval $[0.478, 0.854]$, and the Clopper-Pearson interval (@def:cint-clopper-pearson) is $[0.457, 0.881]$. They are close but not equal.

@@ -1,5 +1,5 @@
 title: "Bayesian inference with conjugate priors"
 budget: 32
 concepts: [prior-distribution, posterior-distribution, conjugate-prior, posterior-mean, credible-interval, highest-posterior-density-interval, loss-function, bayes-estimator, bayes-risk, posterior-predictive-distribution, beta-binomial-distribution, improper-prior, jeffreys-prior, bayes-factor]
-figures: [p2-conj-opening, p2-conj-grid, p2-conj-sequential, p2-conj-weights, p2-conj-gamma-poisson, p2-conj-normal-normal, p2-conj-credible, p2-conj-loss, p2-conj-predictive, p2-conj-priors, p2-conj-jeffreys, p2-conj-bvm]
+figures: [p2-conj-opening, p2-conj-grid, p2-conj-sequential, p2-conj-weights, p2-conj-gamma-poisson, p2-conj-normal-normal, p2-conj-credible, p2-conj-loss, p2-conj-predictive, p2-conj-bus, p2-conj-priors, p2-conj-jeffreys, p2-conj-bvm]
 sources: [bayes1763, laplace1774, stigler1986, bortkiewicz1898, jeffreys1946, lindley1957, gelman2013, wasserman2004, efron2016]
