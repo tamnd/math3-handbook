@@ -1,0 +1,12 @@
+key: hennie1965
+type: article
+authors: [F. C. Hennie]
+title: One-tape, off-line Turing machine computations
+venue: Information and Control
+volume: "8"
+number: "6"
+pages: 553-578
+year: 1965
+doi: 10.1016/S0019-9958(65)90399-2
+open: true
+note: Bounds the time of one-tape Turing machines from below by crossing sequences, and shows that a one-tape machine for the palindromes needs a number of steps of the order of the square of the length.

@@ -1,0 +1,11 @@
+key: levin1973
+type: article
+authors: [Leonid A. Levin]
+title: Universal sequential search problems
+venue: Problems of Information Transmission
+volume: "9"
+number: "3"
+pages: 265-266
+year: 1973
+open: false
+note: The English translation of a short Russian paper that defines universal search problems, the analogue of NP-complete problems, and shows that several natural problems are universal. Found independently of Cook.

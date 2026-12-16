@@ -1,0 +1,12 @@
+key: ladner1975
+type: article
+authors: [Richard E. Ladner]
+title: On the structure of polynomial time reducibility
+venue: Journal of the ACM
+volume: "22"
+number: "1"
+pages: 155-171
+year: 1975
+doi: 10.1145/321864.321877
+open: false
+note: Proves that if P differs from NP, then NP contains problems that are neither in P nor NP-complete.

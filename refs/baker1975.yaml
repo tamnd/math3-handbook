@@ -1,0 +1,12 @@
+key: baker1975
+type: article
+authors: [Theodore Baker, John Gill, Robert Solovay]
+title: Relativizations of the P =? NP question
+venue: SIAM Journal on Computing
+volume: "4"
+number: "4"
+pages: 431-442
+year: 1975
+doi: 10.1137/0204037
+open: false
+note: Constructs an oracle relative to which P equals NP and another relative to which they differ, so that arguments which hold relative to every oracle cannot settle the question.

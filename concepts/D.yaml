@@ -3837,6 +3837,115 @@
     vi: [các cây hậu tố]
   home: D12/10-strings/07-str-lcp
   prerequisites: [suffix-array, lcp-array]
+# Chapter 11 Polynomial time, NP and reductions
+- id: decision-problem
+  term:
+    en: decision problem
+    vi: bài toán quyết định
+  forms:
+    en: [decision problems]
+    vi: [các bài toán quyết định]
+  home: D12/11-np-reductions/01-npc-problems
+  prerequisites: [running-time]
+- id: instance-encoding
+  term:
+    en: encoding
+    vi: mã hóa
+  forms:
+    en: [encodings]
+    vi: [các cách mã hóa]
+  home: D12/11-np-reductions/01-npc-problems
+  prerequisites: [decision-problem]
+- id: turing-machine
+  term:
+    en: Turing machine
+    vi: máy Turing
+  forms:
+    en: [Turing machines]
+    vi: [các máy Turing]
+  home: D12/11-np-reductions/02-npc-turing
+  prerequisites: [decision-problem]
+- id: polynomial-time
+  term:
+    en: polynomial time
+    vi: thời gian đa thức
+  forms:
+    en: [polynomial-time]
+    vi: [trong thời gian đa thức]
+  home: D12/11-np-reductions/02-npc-turing
+  prerequisites: [turing-machine, big-o-notation]
+- id: complexity-class-p
+  term:
+    en: class P
+    vi: lớp P
+  forms:
+    en: [complexity class P]
+    vi: [lớp độ phức tạp P]
+  home: D12/11-np-reductions/02-npc-turing
+  prerequisites: [polynomial-time, decision-problem]
+- id: np-verifier
+  term:
+    en: verifier
+    vi: bộ kiểm chứng
+  forms:
+    en: [verifiers]
+    vi: [các bộ kiểm chứng]
+  home: D12/11-np-reductions/03-npc-np
+  prerequisites: [polynomial-time]
+- id: complexity-class-np
+  term:
+    en: class NP
+    vi: lớp NP
+  forms:
+    en: [complexity class NP]
+    vi: [lớp độ phức tạp NP]
+  home: D12/11-np-reductions/03-npc-np
+  prerequisites: [np-verifier, complexity-class-p]
+- id: polynomial-time-reduction
+  term:
+    en: polynomial-time reduction
+    vi: phép quy dẫn thời gian đa thức
+  forms:
+    en: [polynomial-time reductions]
+    vi: [các phép quy dẫn thời gian đa thức]
+  home: D12/11-np-reductions/04-npc-reductions
+  prerequisites: [polynomial-time, decision-problem]
+- id: np-hard
+  term:
+    en: NP-hard
+    vi: NP-khó
+  forms:
+    en: [NP-hardness]
+    vi: [tính NP-khó]
+  home: D12/11-np-reductions/05-npc-complete
+  prerequisites: [polynomial-time-reduction, complexity-class-np]
+- id: np-complete
+  term:
+    en: NP-complete
+    vi: NP-đầy đủ
+  forms:
+    en: [NP-completeness]
+    vi: [tính NP-đầy đủ]
+  home: D12/11-np-reductions/05-npc-complete
+  prerequisites: [np-hard]
+- id: complexity-class-conp
+  term:
+    en: class coNP
+    vi: lớp coNP
+  forms:
+    en: [complexity class coNP]
+    vi: [lớp độ phức tạp coNP]
+  home: D12/11-np-reductions/06-npc-conp
+  prerequisites: [complexity-class-np]
+- id: p-versus-np
+  term:
+    en: P versus NP problem
+    vi: bài toán P và NP
+  forms:
+    en: [P versus NP question]
+    vi: [câu hỏi P và NP]
+  home: D12/11-np-reductions/06-npc-conp
+  prerequisites: [complexity-class-p, complexity-class-np]
 - id: plane-dual-graph
   term:
     en: dual graph

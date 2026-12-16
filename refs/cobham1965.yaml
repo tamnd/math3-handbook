@@ -1,0 +1,11 @@
+key: cobham1965
+type: inproceedings
+authors: [Alan Cobham]
+title: The intrinsic computational difficulty of functions
+booktitle: "Logic, Methodology and Philosophy of Science: Proceedings of the 1964 International Congress"
+editors: [Yehoshua Bar-Hillel]
+publisher: North-Holland
+year: 1965
+pages: 24-30
+open: false
+note: Proposes the class of functions computable in time polynomial in the length of the input as a natural class, independent of the model of computation.

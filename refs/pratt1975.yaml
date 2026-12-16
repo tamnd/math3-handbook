@@ -1,0 +1,12 @@
+key: pratt1975
+type: article
+authors: [Vaughan R. Pratt]
+title: Every prime has a succinct certificate
+venue: SIAM Journal on Computing
+volume: "4"
+number: "3"
+pages: 214-220
+year: 1975
+doi: 10.1137/0204018
+open: false
+note: Gives a certificate of primality from a primitive root and the factorization of p - 1, checked recursively, of length polynomial in the number of digits. So the primes are in NP.
