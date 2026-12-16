@@ -1,0 +1,5 @@
+# The labels of figs/D12/d12-dst-opening.py in Vietnamese.
+'$\text{sorted keys, search tree}$': '$\text{khóa đã sắp xếp, cây tìm kiếm}$'
+'$\text{random keys, search tree: } 19$': '$\text{khóa ngẫu nhiên, cây tìm kiếm: } 19$'
+'$\text{sorted keys, AVL tree: } 9$': '$\text{khóa đã sắp xếp, cây AVL: } 9$'
+'$\text{height}$': '$\text{chiều cao}$'

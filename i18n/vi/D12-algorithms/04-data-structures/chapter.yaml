@@ -1,0 +1,9 @@
+title: "Cấu trúc dữ liệu: đống, cây tìm kiếm cân bằng và băm"
+budget: 34
+concepts: [abstract-data-type, dictionary-structure, priority-queue, binomial-heap, binary-search-tree, tree-rotation, avl-tree, red-black-tree, b-tree, hash-table, hash-function, load-factor, universal-hashing, open-addressing]
+figures: [d12-dst-opening, d12-dst-binomial-heap, d12-dst-bst-delete, d12-dst-rotation, d12-dst-avl-fibonacci, d12-dst-red-black, d12-dst-chaining, d12-dst-probes]
+sources: [adelson1962, bayer1972, carter1979, sleator1985, guibas1978, vuillemin1978, peterson1957, seidel1996, fredman1987, williams1964, knuth1998, cormen2022]
+source: content/D12-algorithms/04-data-structures/chapter.yaml
+source_hash: "00861cc4"
+translator: agent
+reviewed_by: ""

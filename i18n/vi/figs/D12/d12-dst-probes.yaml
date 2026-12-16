@@ -1,0 +1,5 @@
+# The labels of figs/D12/d12-dst-probes.py in Vietnamese.
+'$\text{chaining}$': '$\text{nối chuỗi}$'
+'$\text{uniform hashing}$': '$\text{băm đều}$'
+'$\text{linear probing}$': '$\text{dò tuyến tính}$'
+'$\text{probes}$': '$\text{số lần dò}$'
