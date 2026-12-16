@@ -2,7 +2,7 @@
 title: What stiffness is
 ---
 
-Chapter 10 ended with a warning. On the equation @eq:osm-stiff-example, $y' = -50 (y - \cos t)$, explicit Euler with a step just above $2/50$ produced oscillations that grew without bound, while implicit Euler with a far larger step followed the solution (@fig:osm-implicit). This section explains the warning and shows that it is the normal case for a large class of problems.
+Chapter 10 ended with a warning. On the equation @eq:osm-stiff-example, $y' = -50 (y - \cos t)$, explicit Euler with a step a little above $2/50$ produced oscillations that grew without bound, while implicit Euler with a far larger step followed the solution (@fig:osm-implicit). This section explains the warning and shows that it is the normal case for a large class of problems.
 
 ## A pull towards a slow solution
 
@@ -21,6 +21,11 @@ $$ \begin{aligned} y_1' &= -0.04 \, y_1 + 10^{4} y_2 y_3 , \\ y_2' &= 0.04 \, y_
 The three right sides add up to 0, so $y_1 + y_2 + y_3 = 1$ for all $t$. The program writes the right side as it stands.
 
 ```go file=examples/C1/stiff/stiff.go region=robertson
+return []float64{
+    -0.04*y[0] + 1e4*y[1]*y[2],
+    0.04*y[0] - 1e4*y[1]*y[2] - 3e7*y[1]*y[1],
+    3e7 * y[1] * y[1],
+}
 ```
 
 The rate constants range over nine orders of magnitude. The species $B$ is made slowly and destroyed fast, so $y_2$ rises to a small value, $3.65 \cdot 10^{-5}$, which it reaches by $t = 10^{-2}$ and keeps up to $t = 0.1$. After that the slow reaction drives $A$ into $C$, and $y_1$ decays over a time of order $10^{5}$. @fig:stf-robertson (a) shows the three curves on a logarithmic time axis. At $t = 40$ the eigenvalues of the Jacobian are $-3393$, $-0.0214$ and $0$; the zero comes from the conserved sum. The solution changes on the time scale $1/0.0214 \approx 47$, but the eigenvalue $-3393$ limits an explicit method to steps of about $3.3/3393 \approx 10^{-3}$, as @sec:stf-regions shows. Panel (b) shows the effect: on $[0, 40]$ the Dormand-Prince pair at the tolerance $10^{-6}$ needs 36134 steps, all near this limit, and the Radau IIA method of @sec:stf-implicit-rk needs 23.
@@ -41,7 +46,7 @@ There is no single exact definition of stiffness. The name comes from C. F. Curt
 2. A linear system $y' = J y + g(t)$ with eigenvalues $\lambda_i$ of negative real part is stiff when the stiffness ratio $\max_i \lvert \operatorname{Re} \lambda_i \rvert / \min_i \lvert \operatorname{Re} \lambda_i \rvert$ is large.
 3. A problem is stiff when $(t_1 - t_0) \max_i \lvert \operatorname{Re} \lambda_i \rvert$ is large, with the eigenvalues of the Jacobian along the solution.
 
-The first definition is the useful one, but it describes a symptom. The second fails for a scalar equation such as @eq:stf-opening, which has one eigenvalue $-\lambda$ and the ratio 1, and which is still stiff on $[0, 10]$ for $\lambda = 10^{4}$. The third is closer, but the eigenvalues of $J(t)$ do not decide stability alone when $J$ changes with $t$ or is far from normal. Stiffness also depends on the interval and on the accuracy that we ask for. On $[0, 10^{-3}]$, the problem @eq:stf-opening with $\lambda = 10^{4}$ is not stiff, since its solution changes fast there if $y(0) \ne 1$, and small steps are needed for accuracy. In practice we call a problem stiff when an implicit method solves it with much less work.
+The first definition is the useful one, but it describes a symptom. The second fails for a scalar equation such as @eq:stf-opening, which has one eigenvalue $-\lambda$ and the ratio 1, and which is still stiff on $[0, 10]$ for $\lambda = 10^{4}$. The third is closer, but the eigenvalues of $J(t)$ do not decide stability by themselves when $J$ changes with $t$ or is far from normal. Stiffness also depends on the interval and on the accuracy that we ask for. On $[0, 10^{-3}]$, the problem @eq:stf-opening with $\lambda = 10^{4}$ is not stiff, since its solution changes fast there if $y(0) \ne 1$, and small steps are needed for accuracy. In practice we call a problem stiff when an implicit method solves it with much less work.
 
 ::: check chk:stf-stiffness
 1. For which steps $h$ is explicit Euler stable on $y' = -1000 \, (y - \sin t)$? And implicit Euler?

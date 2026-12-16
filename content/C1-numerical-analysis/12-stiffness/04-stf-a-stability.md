@@ -2,7 +2,7 @@
 title: A-stability and L-stability
 ---
 
-A stiff problem has eigenvalues $\lambda$ with large negative real parts, and we want to choose $h$ by accuracy alone. Then $h \lambda$ can be anywhere in the left half plane, and the method should be stable there. Dahlquist named this property in 1963 [@dahlquist1963].
+A stiff problem has eigenvalues $\lambda$ with large negative real parts, and we want to choose $h$ by accuracy only. Then $h \lambda$ can be anywhere in the left half plane, and the method should be stable there. Dahlquist named this property in 1963 [@dahlquist1963].
 
 ::: definition def:stf-a-stable (A-stable method)
 A method is **A-stable** if its region of absolute stability contains the closed left half plane:
@@ -44,14 +44,14 @@ A Runge-Kutta method with the stability function $R$ is A-stable if and only if 
 :::
 
 ::: proof
-If the method is A-stable, then $\lvert R \rvert \le 1$ on $\mathbb{C}^{-}$, so $R$ has no pole there, and the imaginary axis lies in $\mathbb{C}^{-}$. Conversely, let the two conditions hold. Then $R$ is holomorphic on an open set that contains $\mathbb{C}^{-}$. Since $R$ is rational, the limit $R(\infty) = \lim_{\lvert z \rvert \to \infty} R(z)$ exists in $\mathbb{C} \cup \{ \infty \}$, and $\lvert R(\infty) \rvert = \lim_{y \to \infty} \lvert R(i y) \rvert \le 1$. Let $\varepsilon > 0$, and choose $r$ so large that $\lvert R(z) \rvert \le 1 + \varepsilon$ for $\lvert z \rvert \ge r$. On the closed half disc $\{ \lvert z \rvert \le r , \ \operatorname{Re} z \le 0 \}$ the maximum modulus principle bounds $\lvert R \rvert$ by its maximum on the boundary, which is at most $1 + \varepsilon$: on the segment of the imaginary axis it is at most 1, and on the arc at most $1 + \varepsilon$. Since $\varepsilon$ and $r$ are arbitrary, $\lvert R(z) \rvert \le 1$ on $\mathbb{C}^{-}$.
+If the method is A-stable, then $\lvert R \rvert \le 1$ on $\mathbb{C}^{-}$, so $R$ has no pole there, and the imaginary axis lies in $\mathbb{C}^{-}$. Conversely, let the two conditions hold. Then $R$ is holomorphic on an open set that contains $\mathbb{C}^{-}$. Since $R$ is rational, the limit $R(\infty) = \lim_{\lvert z \rvert \to \infty} R(z)$ exists in $\mathbb{C} \cup \{ \infty \}$, and $\lvert R(\infty) \rvert = \lim_{y \to \infty} \lvert R(i y) \rvert \le 1$. Let $\varepsilon > 0$, and choose $r$ so large that $\lvert R(z) \rvert \le 1 + \varepsilon$ for $\lvert z \rvert \ge r$. On the closed half disc $\{ \lvert z \rvert \le r , \ \operatorname{Re} z \le 0 \}$ the maximum modulus principle bounds $\lvert R \rvert$ by its maximum on the boundary. This maximum is at most $1 + \varepsilon$: on the segment of the imaginary axis it is at most 1, and on the arc at most $1 + \varepsilon$. Since $\varepsilon$ and $r$ are arbitrary, $\lvert R(z) \rvert \le 1$ on $\mathbb{C}^{-}$.
 :::
 
 For the Gauss method with two stages of @sec:stf-implicit-rk, $R(z) = (1 + z/2 + z^{2}/12)/(1 - z/2 + z^{2}/12)$. The denominator has the roots $3 \pm i \sqrt{3}$, in the right half plane. On the imaginary axis the numerator at $i y$ is the complex conjugate of the denominator at $i y$, so $\lvert R(i y) \rvert = 1$. By @prop:stf-maximum-principle the method is A-stable, of order 4.
 
 ## L-stability
 
-A-stability alone does not make the fast components disappear. The trapezoidal method has $R(z) \to -1$ as $z \to -\infty$. On a component with $h \lambda = -1000$ it multiplies the error by $R(-1000) = -0.996$ at each step: the error changes sign at each step and decays slowly, while the exact component is gone after one step. Implicit Euler has $R(-1000) = 1/1001$.
+A-stability does not by itself make the fast components disappear. The trapezoidal method has $R(z) \to -1$ as $z \to -\infty$. On a component with $h \lambda = -1000$ it multiplies the error by $R(-1000) = -0.996$ at each step: the error changes sign at each step and decays slowly, while the exact component is gone after one step. Implicit Euler has $R(-1000) = 1/1001$.
 
 ::: definition def:stf-l-stable (L-stable method)
 A Runge-Kutta method is **L-stable** if it is A-stable and $\lim_{z \to \infty} R(z) = 0$.

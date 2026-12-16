@@ -1,5 +1,5 @@
 title: "Stiffness, stability regions and the second Dahlquist barrier"
-budget: 28
+budget: 30
 concepts: [stiff-problem, dahlquist-test-equation, stability-function, region-of-absolute-stability, boundary-locus, a-stability, l-stability, a-alpha-stability, dahlquist-second-barrier, order-star, collocation-method, gauss-runge-kutta-method, radau-iia-method]
 figures: [c1-stf-opening, c1-stf-robertson, c1-stf-rk-regions, c1-stf-eigenvalues, c1-stf-boundary-locus, c1-stf-adams-regions, c1-stf-bdf-regions, c1-stf-implicit-regions, c1-stf-l-stability, c1-stf-barrier-proof, c1-stf-order-star]
 sources: [hairer1996, dahlquist1963, wanner1978, butcher1964a, widlund1967, robertson1966, curtiss1952, gear1971, hairer1993, iserles2009, suli2003, butcher2016]

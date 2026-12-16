@@ -2,7 +2,7 @@
 title: The second Dahlquist barrier
 ---
 
-The trapezoidal method is an A-stable linear multistep method of order 2, and BDF2 is another. @fig:stf-bdf-regions suggests that BDF methods of higher order lose A-stability, and @fig:stf-adams-regions shows the same for the Adams methods. Dahlquist proved in 1963 that this is no accident [@dahlquist1963].
+The trapezoidal method is an A-stable linear multistep method of order 2, and BDF2 is another. @fig:stf-bdf-regions suggests that BDF methods of higher order lose A-stability, and @fig:stf-adams-regions shows the same for the Adams methods. Dahlquist proved in 1963 that this is no accident [@dahlquist1963]. The result is the **second Dahlquist barrier**.
 
 ::: theorem thm:stf-second-barrier (Second Dahlquist barrier)
 Let a consistent linear multistep method be A-stable, and let $\rho$ and $\sigma$ have no common root. Then its order is at most 2. If its order is 2, its error constant $C = C_3/\sigma(1)$ satisfies
@@ -28,17 +28,17 @@ Both $q$ and $1/\log \zeta$ have a simple pole at 1 with the residue 1, so their
 *Step 3: the half plane.* Put $\zeta = (w + 1)/(w - 1)$, so $w = (\zeta + 1)/(\zeta - 1)$. Then $\lvert \zeta \rvert > 1$ if and only if $\lvert w + 1 \rvert > \lvert w - 1 \rvert$, that is $\operatorname{Re} w > 0$. The circle $\lvert \zeta \rvert = 1$ goes to the imaginary axis, $\zeta = 1$ to $w = \infty$, and $\zeta = \infty$ to $w = 1$. Let $Q(w) = q((w + 1)/(w - 1))$. By Step 1, $Q$ is holomorphic on $\operatorname{Re} w > 0$ with $\operatorname{Re} Q \ge 0$, and it extends continuously to the imaginary axis except at the points $w_j = i \eta_j$ that come from the roots $\zeta_j \ne 1$ of $\rho$ on the circle. Near $w = \infty$ we have $\zeta - 1 = 2/(w - 1)$ and
 $$ \log \zeta = \log \frac{1 + 1/w}{1 - 1/w} = 2 \Big( \frac{1}{w} + \frac{1}{3 w^{3}} + \dots \Big) , \qquad \frac{1}{\log \zeta} = \frac{w}{2} - \frac{1}{6 w} + O(w^{-3}) , $$
 so @eq:stf-q-expansion becomes
-$$ Q(w) = \frac{w}{2} - \frac{1}{6 w} - C \Big( \frac{2}{w - 1} \Big)^{p - 1} + O(w^{-p}) . $$ {#eq:stf-Q-expansion}
+$$ Q(w) = \frac{w}{2} - \frac{1}{6 w} - C \Big( \frac{2}{w - 1} \Big)^{p - 1} + O(w^{-p}) . $$ {#eq:stf-qw-expansion}
 
 *Step 4: the poles on the axis.* Each $\zeta_j$ is a simple root of $\rho$ and $\sigma(\zeta_j) \ne 0$, so $Q(w) = c_j/(w - w_j) + g_j(w)$ with $c_j \ne 0$ and $g_j$ holomorphic near $w_j$. For $w = w_j + \varepsilon e^{i \phi}$ with $\lvert \phi \rvert < \pi/2$ and small $\varepsilon$, $\operatorname{Re} Q(w) \ge 0$ gives $\operatorname{Re} (c_j e^{-i \phi}) \ge -O(\varepsilon)$. As $\varepsilon \to 0$, $\operatorname{Re} (c_j e^{-i \phi}) \ge 0$ for all $\lvert \phi \rvert < \pi/2$, which forces $c_j > 0$.
 
 *Step 5: a function with nonnegative real part.* Let
 $$ k(w) = Q(w) - \frac{w}{2} - \sum_j \frac{c_j}{w - w_j} . $$
-It is holomorphic on $\operatorname{Re} w > 0$ and continuous on $\operatorname{Re} w \ge 0$, since the poles are removed. On the imaginary axis $w/2$ and each $c_j/(w - w_j)$ are imaginary, so $\operatorname{Re} k(i y) = \operatorname{Re} Q(i y) \ge 0$. Assume now $p \ge 2$. Then $k(w) \to 0$ as $\lvert w \rvert \to \infty$ by @eq:stf-Q-expansion. The real part of $k$ is a [[harmonic-function|harmonic function]]. On the half disc $\lvert w \rvert < r$, $\operatorname{Re} w > 0$ it is at least its minimum on the boundary, which tends to a number $\ge 0$ as $r \to \infty$. So $\operatorname{Re} k \ge 0$ on the whole half plane.
+It is holomorphic on $\operatorname{Re} w > 0$ and continuous on $\operatorname{Re} w \ge 0$, since the poles are removed. On the imaginary axis $w/2$ and each $c_j/(w - w_j)$ are imaginary, so $\operatorname{Re} k(i y) = \operatorname{Re} Q(i y) \ge 0$. Assume now $p \ge 2$. Then $k(w) \to 0$ as $\lvert w \rvert \to \infty$ by @eq:stf-qw-expansion. The real part of $k$ is a [[harmonic-function|harmonic function]]. On the half disc $\lvert w \rvert < r$, $\operatorname{Re} w > 0$ it is at least its minimum on the boundary, which tends to a number $\ge 0$ as $r \to \infty$. So $\operatorname{Re} k \ge 0$ on the whole half plane.
 
 *Step 6: the comparison.* For real $x \to \infty$, $Q(x)$ is real, and with $S = \sum_j c_j \ge 0$,
 $$ \operatorname{Re} \frac{c_j}{x - i \eta_j} = \frac{c_j x}{x^{2} + \eta_j^{2}} = \frac{c_j}{x} + O(x^{-3}) . $$
-So @eq:stf-Q-expansion gives
+So @eq:stf-qw-expansion gives
 $$ x \, \operatorname{Re} k(x) \to \begin{cases} -\frac{1}{6} - S & \text{if } p \ge 3 , \\ -\frac{1}{6} - 2 C - S & \text{if } p = 2 . \end{cases} $$
 For $p \ge 3$ the limit is negative, against Step 5. So $p \le 2$. For $p = 2$ the limit must be $\ge 0$, so $C \le -\frac{1}{12} - \frac{1}{2} S \le -\frac{1}{12}$.
 
@@ -69,7 +69,7 @@ together with $A_{-} = \{ \lvert R(z) \rvert < \lvert e^{z} \rvert \}$. It compa
 Order stars, with $A_{+} = \{ \lvert R(z) \rvert > \lvert e^{z} \rvert \}$ shaded. (a) The trapezoidal method: 6 arms meet at 0, $A_{+}$ never crosses the imaginary axis, and its bounded part on the right contains the pole $z = 2$. (b) RK4: 10 arms, and $A_{+}$ crosses the imaginary axis for $\lvert \operatorname{Im} z \rvert > 2 \sqrt{2}$, so RK4 is not A-stable.
 :::
 
-When the method is A-stable, the arms of $A_{+}$ that start into the right half plane cannot cross the imaginary axis. Wanner, Hairer and Nørsett showed that these arms lie in bounded components, each with a pole, and by counting arms against poles they proved that an A-stable rational $R$ with a denominator of degree $j$ has order $p \le 2 j$, and they decided which Padé approximations of $e^{z}$ are A-stable [@wanner1978]. For a multistep method the roots of $\rho - z \sigma$ form an algebraic function of $z$ with $k$ branches, and the order star lives on its Riemann surface. The same counting then gives the second barrier again [@wanner1978; @hairer1996, Section V.4].
+When the method is A-stable, the arms of $A_{+}$ that start into the right half plane cannot cross the imaginary axis. Wanner, Hairer and Nørsett showed that these arms lie in bounded components, each with a pole. By counting arms against poles they proved that an A-stable rational $R$ with a denominator of degree $j$ has order $p \le 2 j$. They also decided which Padé approximations of $e^{z}$ are A-stable [@wanner1978]. For a multistep method the roots of $\rho - z \sigma$ form an algebraic function of $z$ with $k$ branches, and the order star lives on its Riemann surface. The same counting then gives the second barrier again [@wanner1978; @hairer1996, Section V.4].
 
 ::: check chk:stf-second-barrier
 1. Compute the error constant of BDF2 from $\rho(\zeta) = \zeta^{2} - \frac{4}{3} \zeta + \frac{1}{3}$ and $\sigma(\zeta) = \frac{2}{3} \zeta^{2}$, and compare it with @eq:stf-barrier-constant.

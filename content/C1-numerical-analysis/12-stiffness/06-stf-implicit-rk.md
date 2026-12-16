@@ -17,7 +17,7 @@ $$ u(t_0 + c_i h) = y_0 + h \sum_{j = 1}^{s} a_{ij} k_j , \qquad y_1 = y_0 + h \
 Then the conditions @eq:stf-collocation are the stage equations of @eq:osm-runge-kutta with this tableau. The $b_j$ are the weights of the interpolatory quadrature rule with the nodes $c_j$ on $[0, 1]$. With $s = 1$ and $c_1 = 1$ we get implicit Euler. With $c_1 = \frac{1}{2}$ we get the implicit midpoint rule $y_1 = y_0 + h f(t_0 + \frac{1}{2} h, \frac{1}{2} (y_0 + y_1))$. With $s = 2$ and the nodes 0 and 1 we get the trapezoidal method.
 
 On the test equation the stability function of a collocation method has a closed form. Let
-$$ M(\tau) = \prod_{i = 1}^{s} (\tau - c_i) , \qquad D(z) = \sum_{j = 0}^{s} M^{(j)}(0) \, z^{s - j} , \qquad N(z) = \sum_{j = 0}^{s} M^{(j)}(1) \, z^{s - j} . $$ {#eq:stf-MND}
+$$ M(\tau) = \prod_{i = 1}^{s} (\tau - c_i) , \qquad D(z) = \sum_{j = 0}^{s} M^{(j)}(0) \, z^{s - j} , \qquad N(z) = \sum_{j = 0}^{s} M^{(j)}(1) \, z^{s - j} . $$ {#eq:stf-mnd}
 
 ::: theorem thm:stf-collocation-order (Stability function and order of a collocation method)
 The collocation method with the nodes $c_1, \dots, c_s$ has the stability function $R = N/D$, and
@@ -59,7 +59,7 @@ The proof is an energy argument: on the test equation with $\operatorname{Re} \l
 
 The **Radau IIA method** with $s$ stages is the collocation method whose nodes are the zeros of
 $$ M(\tau) = \frac{s!}{(2 s - 1)!} \, \frac{d^{s - 1}}{d\tau^{s - 1}} \Big( \tau^{s - 1} (\tau - 1)^{s} \Big) . $$ {#eq:stf-radau-nodes}
-Integrating by parts $s - 1$ times shows that $M$ is orthogonal to the polynomials of degree at most $s - 2$: the boundary terms vanish, since $\tau^{s - 1} (\tau - 1)^{s}$ has a zero of order $s - 1$ at 0 and of order $s$ at 1. By Rolle's theorem the zeros are real, lie in $(0, 1]$, and the last one is $c_s = 1$. So the method has the order $2 s - 1$ by @thm:stf-collocation-order. With one stage it is implicit Euler. With two stages, $c = (\frac{1}{3}, 1)$, and
+Integrating by parts $s - 1$ times shows that $M$ is orthogonal to the polynomials of degree at most $s - 2$. The boundary terms vanish, since $\tau^{s - 1} (\tau - 1)^{s}$ has a zero of order $s - 1$ at 0 and of order $s$ at 1. By Rolle's theorem the zeros are real, lie in $(0, 1]$, and the last one is $c_s = 1$. So the method has the order $2 s - 1$ by @thm:stf-collocation-order. With one stage it is implicit Euler. With two stages, $c = (\frac{1}{3}, 1)$, and
 $$ \begin{array}{c|cc} \frac{1}{3} & \frac{5}{12} & -\frac{1}{12} \\ 1 & \frac{3}{4} & \frac{1}{4} \\ \hline & \frac{3}{4} & \frac{1}{4} \end{array} \qquad\qquad R(z) = \frac{1 + \frac{1}{3} z}{1 - \frac{2}{3} z + \frac{1}{6} z^{2}} . $$ {#eq:stf-radau2}
 The method with three stages has order 5. It is the method of the Go programs and of the code Radau5 of Hairer and Wanner [@hairer1996, Section IV.8].
 
@@ -76,7 +76,7 @@ with $D$ and $N$ the denominator and numerator of @eq:stf-radau2. So $\lvert R(i
 The Radau IIA methods are A-stable for every $s$, by a longer argument with the same test [@hairer1996, Section IV.5]. @fig:stf-implicit-regions shows the regions of four implicit methods. For the trapezoidal method and the Gauss method the region is exactly the closed left half plane. For implicit Euler and Radau IIA it is larger: the unstable set is a bounded part of the right half plane, where the exact solution grows.
 
 ::: figure fig:stf-implicit-regions {fig=c1-stf-implicit-regions width=0.95}
-The regions of four implicit methods (shaded) in the window $[-3, 7] \times [-5, 5]$: implicit Euler, whose unstable set is the disc $\lvert z - 1 \rvert < 1$; the trapezoidal method and the Gauss method with two stages, with the region $\operatorname{Re} z \le 0$; Radau IIA with two stages, whose unstable set reaches 6 on the real axis and $3.85$ up, around the poles $2 \pm i \sqrt{2}$.
+The regions of four implicit methods (shaded) in the window $[-3, 7] \times [-5, 5]$. Implicit Euler has the unstable set $\lvert z - 1 \rvert < 1$. The trapezoidal method and the Gauss method with two stages both have the region $\operatorname{Re} z \le 0$. The unstable set of Radau IIA with two stages reaches 6 on the real axis and $3.85$ up, around the poles $2 \pm i \sqrt{2}$.
 :::
 
 ## The cost of a step
@@ -86,12 +86,63 @@ $$ Z_i = h \sum_{j = 1}^{s} a_{ij} f(t_0 + c_j h, y_0 + Z_j) \qquad (i = 1, \dot
 Fixed point iteration fails on stiff problems for the reason of @sec:osm-implicit: it converges only when $h$ times the Lipschitz constant is small, and that is the step limit we want to avoid. Newton's method for @eq:stf-stage-system needs the Jacobian of the whole system, a matrix of size $s n$ built from the $s$ Jacobians $\partial f/\partial y$ at the stages. Simplified Newton replaces all of them by one matrix $J \approx \partial f/\partial y (t_0, y_0)$. The matrix of the iteration is then $I - h A \otimes J$, with the blocks $\delta_{ij} I - h a_{ij} J$. It does not change during the step, so one LU factorization of cost about $\frac{2}{3} (s n)^{3}$ serves all iterations, and $J$ can even be kept over several steps. The program builds this matrix and iterates until the corrections are at the level of rounding.
 
 ```go file=examples/C1/stiff/stiff.go region=radau-iia
+J := jac(t, y)
+M := make([][]float64, s*n) // I - h (A kron J)
+for i := 0; i < s; i++ {
+    for p := 0; p < n; p++ {
+        M[i*n+p] = make([]float64, s*n)
+        for j := 0; j < s; j++ {
+            for q := 0; q < n; q++ {
+                M[i*n+p][j*n+q] = -h * m.A[i][j] * J[p][q]
+            }
+        }
+        M[i*n+p][i*n+p]++
+    }
+}
+Z := make([]float64, s*n) // the stage increments Z_i = Y_i - y, from 0
+evals := 0
+for it := 0; it < 10; it++ {
+    F := make([][]float64, s)
+    for j := 0; j < s; j++ {
+        Y := make([]float64, n)
+        for p := range Y {
+            Y[p] = y[p] + Z[j*n+p]
+        }
+        F[j] = f(t+m.C[j]*h, Y)
+    }
+    evals += s
+    G := make([]float64, s*n) // minus the residual of Z = h (A kron I) F
+    for i := 0; i < s; i++ {
+        for p := 0; p < n; p++ {
+            g := Z[i*n+p]
+            for j := 0; j < s; j++ {
+                g -= h * m.A[i][j] * F[j][p]
+            }
+            G[i*n+p] = -g
+        }
+    }
+    d := solve(M, G)
+    small := true
+    for i := range Z {
+        Z[i] += d[i]
+        if math.Abs(d[i]) > 1e-12*(1+ode.Norm(y)) {
+            small = false
+        }
+    }
+    if small {
+        z := make([]float64, n)
+        for p := range z {
+            z[p] = y[p] + Z[(s-1)*n+p] // the method is stiffly accurate: y_1 = Y_s
+        }
+        return z, evals, true
+    }
+}
 ```
 
-Production codes go further. The matrix $A$ of Radau IIA with three stages has one real eigenvalue and a pair of complex ones. A change of basis splits $I - h A \otimes J$ into one real and one complex system of size $n$, which costs about five times less than the full system of size $3 n$ [@hairer1996, Section IV.8]. Our function `Radau` controls the step by step doubling: it compares one step with two half steps, and their difference over $2^{5} - 1$ estimates the error. This is simple and robust, but it costs three steps for each accepted one. On Robertson's problem with the relative tolerance $10^{-6}$ it takes the 23 steps of @fig:stf-robertson.
+Production codes go further. The matrix $A$ of Radau IIA with three stages has one real eigenvalue and a pair of complex ones. A change of basis splits $I - h A \otimes J$ into one real and one complex system of size $n$, which costs about five times less than the full system of size $3 n$ [@hairer1996, Section IV.8]. Our function `Radau` controls the step by step doubling: it compares one step with two half steps, and their difference over $2^{5} - 1$ estimates the error. This is simple and safe, but it costs three steps for each accepted one. On Robertson's problem with the relative tolerance $10^{-6}$ it takes the 23 steps of @fig:stf-robertson.
 
 ::: check chk:stf-implicit-rk
 1. Find the tableau of the collocation method with $s = 1$ and the node $c_1 = \theta$.
-2. Check with @eq:stf-MND that $c = (\frac{1}{3}, 1)$ gives the $R$ of @eq:stf-radau2.
+2. Check with @eq:stf-mnd that $c = (\frac{1}{3}, 1)$ gives the $R$ of @eq:stf-radau2.
 3. How many unknowns does one step of Radau IIA with three stages have for Robertson's problem, and what is the size of the Newton matrix?
 :::

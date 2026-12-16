@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="159.51pt" viewBox="0 0 301.87 159.51">
-<!-- figure c1-stf-adams-regions from figs/C1/c1-stf-adams-regions.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-stf-adams-regions", "source": "figs/C1/c1-stf-adams-regions.py", "function": "plot", "labels": [], "sha256": "cd1ae072f1e383472531feb27bec96adbd84f65cee07abfbcf6f54ebebfd9872", "alt": "Two panels in the complex plane. Panel (a) shows four closed curves for AB1 to AB4. AB1 is the circle of radius 1 about -1. AB2 reaches -1 and 0.8 up. AB3 reaches -0.55 and has two small lobes that cross the imaginary axis near plus or minus 0.7i. AB4 reaches -0.3 and 0.42 up. The regions shrink as the order goes up. Panel (b), on a scale about three times larger, shows AM3 reaching -6 and 3.2 up, AM4 reaching -3 and 1.9 up, and AM5 reaching -1.84 and 1.5 up."}</metadata>
+<!-- figure c1-stf-adams-regions from figs/C1/c1-stf-adams-regions.py, function plot; fig:stf-adams-regions -->
+<metadata id="m3-figure">{"name": "c1-stf-adams-regions", "source": "figs/C1/c1-stf-adams-regions.py", "function": "plot", "labels": ["fig:stf-adams-regions"], "sha256": "d6216dd1a79f11e8a99d26150da64355d4a103f66f58139f247594c9c0f53040", "alt": "Two panels in the complex plane. Panel (a) shows four closed curves for AB1 to AB4. AB1 is the circle of radius 1 about -1. AB2 reaches -1 and 0.8 up. AB3 reaches -0.55 and has two small lobes that cross the imaginary axis near plus or minus 0.7i. AB4 reaches -0.3 and 0.42 up. The regions shrink as the order goes up. Panel (b), on a scale about three times larger, shows AM3 reaching -6 and 3.2 up, AM4 reaching -3 and 1.9 up, and AM5 reaching -1.84 and 1.5 up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

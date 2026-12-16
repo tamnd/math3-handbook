@@ -33,6 +33,23 @@ $$ R(z) = 1 + z + \frac{z^{2}}{2} + \frac{z^{3}}{6} + \frac{z^{4}}{24} . $$ {#eq
 The program computes $R(z)$ for any tableau. It solves the complex linear system $(I - z A) k = \mathbb{1}$ by Gaussian elimination and forms $1 + z \, b^{T} k$.
 
 ```go file=examples/C1/stiff/stiff.go region=stability-function
+s := len(m.B)
+M := make([][]complex128, s) // I - zA
+one := make([]complex128, s)
+for i := range M {
+    M[i] = make([]complex128, s)
+    for j := range M[i] {
+        M[i][j] = -z * complex(m.A[i][j], 0)
+    }
+    M[i][i]++
+    one[i] = 1
+}
+k := csolve(M, one) // the stages: (I - zA) k = 1
+r := complex(1, 0)
+for i := range k {
+    r += z * complex(m.B[i], 0) * k[i]
+}
+return r
 ```
 
 ## The region of absolute stability
@@ -46,6 +63,16 @@ For a linear multistep method @eq:lmm-method, $\mathcal{S}$ is the set of $z$ wi
 For $z \in \mathcal{S}$ the values $y_n = R(z)^{n}$ stay bounded. When $\lvert R(z) \rvert > 1$ they grow like $\lvert R(z) \rvert^{n}$, while the exact solution may decay. @sec:stf-multistep-regions explains the multistep case. The figures of this chapter compute $\mathcal{S}$ on a grid: the program evaluates a test at each grid point, and the boundary of the region is drawn as a contour of $\lvert R \rvert = 1$.
 
 ```go file=examples/C1/stiff/stiff.go region=region-grid
+g := make([][]bool, ny)
+for j := range g {
+    g[j] = make([]bool, nx)
+    y := y0 + float64(j)*(y1-y0)/float64(ny-1)
+    for i := range g[j] {
+        x := x0 + float64(i)*(x1-x0)/float64(nx-1)
+        g[j][i] = stable(complex(x, y))
+    }
+}
+return g
 ```
 
 @fig:stf-rk-regions shows the regions of five explicit methods. The region of explicit Euler is the disc $\lvert 1 + z \rvert \le 1$, of centre $-1$ and radius 1. All five regions are bounded, as they must be for polynomials, and they grow slowly with the number of stages: on the negative real axis they reach $-2$, $-2$, $-2.51$, $-2.79$ and $-3.31$. RK3 and RK4 contain a segment of the imaginary axis, up to $\sqrt{3}$ and $2 \sqrt{2}$, which matters for oscillations without damping. Explicit Euler and Heun's method contain no point of the imaginary axis except 0, since $\lvert 1 + i y \rvert^{2} = 1 + y^{2}$ and $\lvert 1 + i y - y^{2}/2 \rvert^{2} = 1 + y^{4}/4$.
@@ -65,7 +92,7 @@ In particular, if $h \lambda_i \in \mathcal{S}$ for all $i$, then $\lVert y_n \r
 :::
 
 ::: proof
-Let $w = V^{-1} y$. The method commutes with the linear change of variables: if $k_1, \dots, k_s$ are the stages for $y' = J y$ from $y_n$, then $V^{-1} k_i$ are the stages for $w' = \Lambda w$ from $V^{-1} y_n$, since each stage equation of @eq:osm-runge-kutta is linear in the stages and the values. The system $w' = \Lambda w$ is $m$ test equations, one for each component. So $w_{n, i} = R(h \lambda_i)^{n} w_{0, i}$, and $\lVert w_n \rVert_2 \le \max_i \lvert R(h \lambda_i) \rvert^{n} \lVert w_0 \rVert_2$. Then $\lVert y_n \rVert_2 = \lVert V w_n \rVert_2 \le \lVert V \rVert_2 \lVert w_n \rVert_2$ and $\lVert w_0 \rVert_2 \le \lVert V^{-1} \rVert_2 \lVert y_0 \rVert_2$.
+Let $w = V^{-1} y$. The method commutes with the linear change of variables: if $k_1, \dots, k_s$ are the stages for $y' = J y$ from $y_n$, then $V^{-1} k_i$ are the stages for $w' = \Lambda w$ from $V^{-1} y_n$. This holds since each stage equation of @eq:osm-runge-kutta is linear in the stages and the values. The system $w' = \Lambda w$ is $m$ test equations, one for each component. So $w_{n, i} = R(h \lambda_i)^{n} w_{0, i}$, and $\lVert w_n \rVert_2 \le \max_i \lvert R(h \lambda_i) \rvert^{n} \lVert w_0 \rVert_2$. Then $\lVert y_n \rVert_2 = \lVert V w_n \rVert_2 \le \lVert V \rVert_2 \lVert w_n \rVert_2$ and $\lVert w_0 \rVert_2 \le \lVert V^{-1} \rVert_2 \lVert y_0 \rVert_2$.
 :::
 
 For a normal matrix $V$ is unitary and $\kappa(V) = 1$. For a matrix far from normal the factor $\kappa(V)$ can be large, and the eigenvalues give the behaviour for large $n$ but not the transient growth. A typical source of large stiff systems is the method of lines. Replace $u_t = u_{xx}$ on $[0, 1]$, with $u = 0$ at both ends, by the values $u_i(t) \approx u(i \Delta x, t)$ on a grid with $\Delta x = 1/(N + 1)$ and the second difference in $x$:

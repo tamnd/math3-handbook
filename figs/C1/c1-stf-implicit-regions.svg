@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="383.34pt" height="98.61pt" viewBox="0 0 383.34 98.61">
-<!-- figure c1-stf-implicit-regions from figs/C1/c1-stf-implicit-regions.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-stf-implicit-regions", "source": "figs/C1/c1-stf-implicit-regions.py", "function": "plot", "labels": [], "sha256": "8c3f87370c1d071e17c7e773053b7a0993dc932c55869158c98377c9e501a50e", "alt": "Four panels of the complex plane, each from -3 to 7 across. Implicit Euler: everything is shaded except the disc of radius 1 about 1. The trapezoidal rule and the two-stage Gauss method: the left half plane is shaded and the right half plane is white, with the boundary on the imaginary axis. The two-stage Radau IIA method: everything is shaded except a white oval in the right half plane that touches 0, reaches 6 on the real axis and 3.85 up, with the two poles 2 plus or minus i root 2 marked inside it."}</metadata>
+<!-- figure c1-stf-implicit-regions from figs/C1/c1-stf-implicit-regions.py, function plot; fig:stf-implicit-regions -->
+<metadata id="m3-figure">{"name": "c1-stf-implicit-regions", "source": "figs/C1/c1-stf-implicit-regions.py", "function": "plot", "labels": ["fig:stf-implicit-regions"], "sha256": "72363ceda90a67d2e58f577e12880f78a92be77a900663407102ab430a5803f7", "alt": "Four panels of the complex plane, each from -3 to 7 across. Implicit Euler: everything is shaded except the disc of radius 1 about 1. The trapezoidal rule and the two-stage Gauss method: the left half plane is shaded and the right half plane is white, with the boundary on the imaginary axis. The two-stage Radau IIA method: everything is shaded except a white oval in the right half plane that touches 0, reaches 6 on the real axis and 3.85 up, with the two poles 2 plus or minus i root 2 marked inside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.22pt" height="157.59pt" viewBox="0 0 301.22 157.59">
-<!-- figure c1-stf-opening from figs/C1/c1-stf-opening.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-stf-opening", "source": "figs/C1/c1-stf-opening.py", "function": "plot", "labels": [], "sha256": "d04b12013850efbf2df7c01ac1097e1931ec17a2da36c0957eb8270353e3a042", "alt": "A plot of the number of steps against lambda from 1 to 10^4, both on scales of powers of ten. The Dormand-Prince line rises from 36 steps at lambda = 1 to 30217 at lambda = 10^4, close to a straight line of slope 1 after lambda = 100. The Radau IIA line stays between 8 and 22 steps."}</metadata>
+<!-- figure c1-stf-opening from figs/C1/c1-stf-opening.py, function plot; fig:stf-opening -->
+<metadata id="m3-figure">{"name": "c1-stf-opening", "source": "figs/C1/c1-stf-opening.py", "function": "plot", "labels": ["fig:stf-opening"], "sha256": "8790d1f56d65202715e603a3744dabaee82345c2e04a5032f370de080de5756b", "alt": "A plot of the number of steps against lambda from 1 to 10^4, both on scales of powers of ten. The Dormand-Prince line rises from 36 steps at lambda = 1 to 30217 at lambda = 10^4, close to a straight line of slope 1 after lambda = 100. The Radau IIA line stays between 8 and 22 steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

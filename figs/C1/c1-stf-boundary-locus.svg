@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="273.9pt" height="157.54pt" viewBox="0 0 273.9 157.54">
-<!-- figure c1-stf-boundary-locus from figs/C1/c1-stf-boundary-locus.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-stf-boundary-locus", "source": "figs/C1/c1-stf-boundary-locus.py", "function": "plot", "labels": [], "sha256": "08383292ab3cf3b7977267f79302bc3c3de90e47c37c83e9d27265da2bfa2eaf", "alt": "Two panels. Panel (a) is the unit circle in the zeta plane with six points marked at the angles 0, pi/3, 2pi/3, pi, 4pi/3 and 5pi/3. Panel (b) is the z plane from -1.4 to 0.4 across. The image of the circle is a closed curve shaped like a bean through 0 and -1, about 1.5 high, and the shaded region of absolute stability is its inside. The six marked points appear on the curve with the same labels: 0 goes to 0 and pi goes to -1."}</metadata>
+<!-- figure c1-stf-boundary-locus from figs/C1/c1-stf-boundary-locus.py, function plot; fig:stf-boundary-locus -->
+<metadata id="m3-figure">{"name": "c1-stf-boundary-locus", "source": "figs/C1/c1-stf-boundary-locus.py", "function": "plot", "labels": ["fig:stf-boundary-locus"], "sha256": "16f04bbc8ae37a403a4274880a30d14ce5eb45fe7728df975adba1d5b5de6dc1", "alt": "Two panels. Panel (a) is the unit circle in the zeta plane with six points marked at the angles 0, pi/3, 2pi/3, pi, 4pi/3 and 5pi/3. Panel (b) is the z plane from -1.4 to 0.4 across. The image of the circle is a closed curve shaped like a bean through 0 and -1, about 1.5 high, and the shaded region of absolute stability is its inside. The six marked points appear on the curve with the same labels: 0 goes to 0 and pi goes to -1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

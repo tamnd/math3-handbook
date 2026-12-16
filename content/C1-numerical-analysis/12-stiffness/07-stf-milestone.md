@@ -25,6 +25,35 @@ Stiff solvers in practice use three ways around the second barrier.
 The program of BDF2 with variable steps shows the work of a multistep code. With the step ratio $w = h_n/h_{n - 1}$ the method interpolates $y_{n - 1}$, $y_n$ and $y_{n + 1}$ by a quadratic, and asks that its derivative at $t_{n + 1}$ equals $f(t_{n + 1}, y_{n + 1})$. Each step solves $z = g + c f(t_{n + 1}, z)$ for $z = y_{n + 1}$ by Newton's method, with the start value from linear extrapolation.
 
 ```go file=examples/C1/stiff/stiff.go region=bdf-variable
+// solve z = g + c f(t, z) by Newton's method from the given z
+for it := 0; it < 10; it++ {
+    fz := f(t, z)
+    res.Evals++
+    r := make([]float64, n)
+    for i := range r {
+        r[i] = -(z[i] - g[i] - c*fz[i])
+    }
+    J := jac(t, z)
+    M := make([][]float64, n) // I - c J
+    for i := range M {
+        M[i] = make([]float64, n)
+        for j := range M[i] {
+            M[i][j] = -c * J[i][j]
+        }
+        M[i][i]++
+    }
+    d := solve(M, r)
+    small := true
+    for i := range z {
+        z[i] += d[i]
+        if math.Abs(d[i]) > 1e-12*(1+ode.Norm(z)) {
+            small = false
+        }
+    }
+    if small {
+        return z, true
+    }
+}
 ```
 
 The three solvers of the volume compare as follows on Robertson's problem @eq:stf-robertson on $[0, 40]$ with the relative tolerance $10^{-6}$. The table gives the accepted steps, the evaluations of $f$, the rejected steps, and the largest relative error of a component at $t = 40$ against a reference solution.
@@ -35,11 +64,11 @@ The three solvers of the volume compare as follows on Robertson's problem @eq:st
 | BDF2 | 393 | 987 | 3 | $5.6 \cdot 10^{-5}$ |
 | Dormand-Prince | 36140 | 296305 | 13244 | $2.1 \cdot 10^{-2}$ |
 
-The explicit pair does three hundred times the work of the implicit solvers and gives the worst answer: its error test is relative to $1 + \lvert y_i \rvert$, which does not resolve the small $y_2$, and more than a quarter of its steps are rejected at the stability limit. The two implicit solvers use about the same number of evaluations of $f$. Radau IIA spends them in Newton iterations on few long steps, and BDF2 in many cheap steps of lower order. The counts leave out the Jacobians and the LU factorizations, which dominate for large $n$, and there the cheaper systems of BDF codes pay off.
+The explicit pair does three hundred times the work of the implicit solvers and gives the worst answer. Its error test is relative to $1 + \lvert y_i \rvert$, which does not resolve the small $y_2$, and more than a quarter of its steps are rejected at the stability limit. The two implicit solvers use about the same number of evaluations of $f$. Radau IIA spends them in Newton iterations on few long steps, and BDF2 in many cheap steps of lower order. The counts leave out the Jacobians and the LU factorizations, which dominate for large $n$, and there the cheaper systems of BDF codes pay off.
 
 ## What the volume has built
 
-The last chapter used most of the tools of the volume: rounding and conditioning from Chapter 1, Newton's method for the stage equations from Chapter 2, interpolation and quadrature from Chapters 3 and 6 for the collocation methods, Gaussian elimination from Chapter 7 for the Newton matrices, eigenvalues from Chapter 9 for the stiffness of a system, and the theory of Chapters 10 and 11 for the methods. The pattern of the volume repeats here: a method is derived from an approximation, its error is proved, its stability is analysed, and a program checks both.
+The last chapter used most of the tools of the volume. It took rounding and conditioning from Chapter 1, and Newton's method for the stage equations from Chapter 2. The collocation methods rest on interpolation and quadrature from Chapters 3 and 6, the Newton matrices on Gaussian elimination from Chapter 7, and the stiffness of a system on the eigenvalues of Chapter 9. The methods themselves come from Chapters 10 and 11. The pattern of the volume repeats here: a method is derived from an approximation, its error is proved, its stability is analysed, and a program checks both.
 
 ::: check chk:stf-milestone
 1. Which of these methods are ruled out by the second barrier: an A-stable 3-step method of order 3, an A($80°$)-stable 3-step method of order 3, an A-stable implicit Runge-Kutta method of order 6?

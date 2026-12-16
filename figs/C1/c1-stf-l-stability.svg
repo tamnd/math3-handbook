@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.16pt" height="165.7pt" viewBox="0 0 301.16 165.7">
-<!-- figure c1-stf-l-stability from figs/C1/c1-stf-l-stability.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-stf-l-stability", "source": "figs/C1/c1-stf-l-stability.py", "function": "plot", "labels": [], "sha256": "b8e51b31f3018d381c5adc2f388b273715bce6fc26bcbc51ace40a3a8ebccb3f", "alt": "A plot of the size of R(-x) against x from 0.1 to 10^4, both on scales of powers of ten, with the grey dashed curve e^{-x} that drops out of the plot before x = 20. The trapezoid curve dips to zero at x = 2 and then climbs back to 1. The Gauss curve dips to about 0.07 near x = 3.5 and climbs back to 1. The implicit Euler curve falls like a straight line of slope -1 to 10^-4. The Radau IIA curve falls below it at first, rises above it near x = 10, and then runs parallel to it, ending at 3 x 10^-4."}</metadata>
+<!-- figure c1-stf-l-stability from figs/C1/c1-stf-l-stability.py, function plot; fig:stf-l-stability -->
+<metadata id="m3-figure">{"name": "c1-stf-l-stability", "source": "figs/C1/c1-stf-l-stability.py", "function": "plot", "labels": ["fig:stf-l-stability"], "sha256": "aa5022b3309b68cbf8ddcf341596b8aa5ac3d903137fac984a52c95b7baaa671", "alt": "A plot of the size of R(-x) against x from 0.1 to 10^4, both on scales of powers of ten, with the grey dashed curve e^{-x} that drops out of the plot before x = 20. The trapezoid curve dips to zero at x = 2 and then climbs back to 1. The Gauss curve dips to about 0.07 near x = 3.5 and climbs back to 1. The implicit Euler curve falls like a straight line of slope -1 to 10^-4. The Radau IIA curve falls below it at first, rises above it near x = 10, and then runs parallel to it, ending at 3 x 10^-4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

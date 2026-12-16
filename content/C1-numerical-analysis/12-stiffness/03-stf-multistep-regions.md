@@ -27,6 +27,18 @@ The integrand is continuous in $z$ and $\zeta$ on $G$ times the circle, so $N$ i
 So the region is found in two steps: draw $\Gamma$, then test one point in each piece. The program computes the points of the locus.
 
 ```go file=examples/C1/stiff/stiff.go region=boundary-locus
+zs := make([]complex128, n+1)
+for m := range zs {
+    zeta := cmplx.Exp(complex(0, 2*math.Pi*float64(m)/float64(n)))
+    rho, sigma, pw := complex(0, 0), complex(0, 0), complex(1, 0)
+    for j := range alpha {
+        rho += complex(alpha[j], 0) * pw
+        sigma += complex(beta[j], 0) * pw
+        pw *= zeta
+    }
+    zs[m] = rho / sigma
+}
+return zs
 ```
 
 @fig:stf-boundary-locus shows the steps for the Adams-Bashforth method of order 2, with $\rho(\zeta) = \zeta^{2} - \zeta$ and $\sigma(\zeta) = \frac{1}{2} (3 \zeta - 1)$. The point $\zeta = 1$ goes to $z = 0$ and $\zeta = -1$ goes to $z = 2/(-2) = -1$. The locus is a closed curve through these two points. At $z = -\frac{1}{2}$, inside the curve, $\pi_z(\zeta) = \zeta^{2} - \frac{1}{4} \zeta - \frac{1}{4}$ has the roots $0.640$ and $-0.390$, both in the disc. So $\mathcal{S}$ is the inside of the curve, and on the real axis it is $[-1, 0]$.
