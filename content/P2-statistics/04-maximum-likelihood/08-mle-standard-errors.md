@@ -12,7 +12,7 @@ The **observed information** of a sample is $J_n(\theta) = -\ell_n''(\theta)$, t
 
 The expected information $I_n(\theta) = E_\theta J_n(\theta)$ is the mean of the observed one, by @thm:mle-information-identity. Both lead to a [[standard-error|standard error]] of the MLE:
 $$ \operatorname{se}_I = \frac{1}{\sqrt{I_n(\hat\theta)}} , \qquad \operatorname{se}_J = \frac{1}{\sqrt{J_n(\hat\theta)}} . $$
-If $I$ is continuous and $\hat\theta_n$ is consistent, then $\frac{I(\hat\theta_n)}{I(\theta_0)} \to 1$ in probability. So $\frac{\hat\theta_n - \theta_0}{\operatorname{se}_I}$ tends to $\mathcal N(0, 1)$ by Slutsky's theorem, and under the conditions of @thm:mle-asymptotic-normal the same holds for $\operatorname{se}_J$. Then
+If $I$ is continuous and $\hat\theta_n$ is consistent, then $\frac{I(\hat\theta_n)}{I(\theta_0)} \to 1$ in probability. So $\frac{\hat\theta_n - \theta_0}{\operatorname{se}_I}$ tends to $\mathcal N(0, 1)$ by @thm:sdist-slutsky, and under the conditions of @thm:mle-asymptotic-normal the same holds for $\operatorname{se}_J$. Then
 $$ P_{\theta_0}\big( |\hat\theta_n - \theta_0| \le 1.96 \, \operatorname{se} \big) \to 0.95 , $$
 and $\hat\theta_n \pm 1.96 \, \operatorname{se}$ is an approximate 95% interval for $\theta_0$. Chapter 5 studies such intervals in general.
 

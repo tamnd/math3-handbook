@@ -31,7 +31,7 @@ We find the limit of each part.
 2. The first term of the denominator is the mean of the i.i.d. terms $-\frac{\partial^2}{\partial\theta^2} \log f(X_i; \theta_0)$. By the weak law and @thm:mle-information-identity, it tends to $I(\theta_0)$ in probability.
 3. On $B_n$, $|\frac1n S_n''(\theta_n^*)| \le \frac1n \sum_i K(X_i)$, which tends to $E K(X)$ in probability. It is multiplied by $\hat\theta_n - \theta_0 \to 0$, so the second term of the denominator tends to 0 in probability.
 
-So the denominator tends to $I(\theta_0) > 0$ in probability. By Slutsky's theorem (Chapter 2), the ratio tends to $\frac{1}{I(\theta_0)} \mathcal N(0, I(\theta_0)) = \mathcal N(0, \frac{1}{I(\theta_0)})$. Outside $B_n$ the formula may fail, but $P(B_n^c) \to 0$, and a change on events of probability tending to 0 does not change a limit in distribution.
+So the denominator tends to $I(\theta_0) > 0$ in probability. By [[slutsky-theorem|Slutsky's theorem]] (@thm:sdist-slutsky), the ratio tends to $\frac{1}{I(\theta_0)} \mathcal N(0, I(\theta_0)) = \mathcal N(0, \frac{1}{I(\theta_0)})$. Outside $B_n$ the formula may fail, but $P(B_n^c) \to 0$, and a change on events of probability tending to 0 does not change a limit in distribution.
 :::
 
 The proof shows the mechanism. The score at the true value is a sum of independent terms, so it is approximately normal with the variance $nI$. The slope of the score is approximately the constant $-nI$, so the root $\hat\theta_n$ of the score is approximately $\theta_0 + \frac{S_n(\theta_0)}{nI(\theta_0)}$. The error is a normal variable divided by $nI$, with the variance $\frac{nI}{(nI)^2} = \frac{1}{nI}$.
@@ -52,7 +52,7 @@ In @fig:mle-asymptotic the centre fits well, but the tails do not. The exact pro
 
 ## Functions of the parameter
 
-By invariance, the MLE of $g(\theta)$ is $g(\hat\theta_n)$. If $g$ has a continuous derivative with $g'(\theta_0) \neq 0$, the delta method of Chapter 2 gives
+By invariance, the MLE of $g(\theta)$ is $g(\hat\theta_n)$. If $g$ has a continuous derivative with $g'(\theta_0) \neq 0$, the [[delta-method|delta method]] (@prop:sdist-delta-method) gives
 $$ \sqrt n \, \big( g(\hat\theta_n) - g(\theta_0) \big) \to \mathcal N\Big( 0, \frac{g'(\theta_0)^2}{I(\theta_0)} \Big) . $$
 The asymptotic variance is $n$ times the Cramér-Rao bound for $g(\theta)$. For the exponential model and the mean $g(\lambda) = \frac1\lambda$, the formula gives $\frac{\lambda^{-4}}{\lambda^{-2}} = \frac{1}{\lambda^2}$, the exact variance of $\sqrt n \, \bar X_n$.
 
