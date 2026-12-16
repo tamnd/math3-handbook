@@ -1,0 +1,26 @@
+code: S18
+title: Hàm số mũ và hàm số lôgarit
+description: >-
+  Một đại lượng được nhân lên nhiều lần sẽ lớn nhanh hơn bạn nghĩ. Bạn sẽ cho lũy thừa một nghĩa với mọi số mũ thực, gặp số e khi tiền lãi được cộng vào ngày càng thường xuyên, và dùng lôgarit để hỏi ngược lại: lũy thừa nào của 2 bằng 10?
+slug: exponentials-and-logarithms
+level: high
+grades: [10, 11]
+budget: 280
+prerequisites: [S17]
+lean_lib: S18
+chapters:
+  - 01-doubling
+  - 02-fractional-exponents
+  - 03-real-exponents
+  - 04-exponential-functions
+  - 05-compound-interest
+  - 06-number-e
+  - 07-logarithms
+  - 08-laws-of-logarithms
+  - 09-exponential-equations
+  - 10-half-lives
+  - 11-log-scales
+source: content/S18-exponentials-and-logarithms/volume.yaml
+source_hash: "00712696"
+translator: agent
+reviewed_by: ""
