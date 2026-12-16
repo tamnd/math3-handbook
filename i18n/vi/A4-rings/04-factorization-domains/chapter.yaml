@@ -1,0 +1,9 @@
+title: Miền Euclid, miền iđêan chính và miền phân tích duy nhất
+budget: 34
+concepts: [associate-elements, ring-gcd, irreducible-element, prime-element, euclidean-domain, principal-ideal-domain, unique-factorization-domain]
+figures: [a4-ufd-opening, a4-ufd-associates, a4-ufd-sqrt-minus-five, a4-ufd-division-gaussian, a4-ufd-euclid-gaussian, a4-ufd-hierarchy, a4-ufd-chain, a4-ufd-gaussian-primes, a4-ufd-split-inert, a4-ufd-two-squares, a4-ufd-sqrt-minus-three]
+sources: [kummer1847, dedekind1996, motzkin1949, campoli1988, euler1770, lemmermeyer2000, kleiner1998, dummitfoote2004, irelandrosen1990]
+source: content/A4-rings/04-factorization-domains/chapter.yaml
+source_hash: "c3aa667f"
+translator: agent
+reviewed_by: ""
