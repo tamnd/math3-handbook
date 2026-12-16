@@ -1,0 +1,9 @@
+title: Nhóm tự do và phép trình bày nhóm
+budget: 30
+concepts: [reduced-word, free-group, normal-closure, group-presentation, relator, coset-enumeration]
+figures: [a3-pres-opening, a3-pres-reduction, a3-pres-dihedral-relations, a3-pres-z2-cells, a3-pres-cayley-quotient, a3-pres-coset-table, a3-pres-schreier-graph, a3-pres-rank-formula, a3-pres-braids]
+sources: [dyck1882, schreier1927, toddcoxeter1936, dehn1911, boone1959, artin1925, dummitfoote2004, rotman1995]
+source: content/A3-groups/11-free-groups/chapter.yaml
+source_hash: "5bfdd071"
+translator: agent
+reviewed_by: ""

@@ -5,7 +5,7 @@ title: The word problem
 A presentation describes a group with finitely many symbols. Can you then compute in the group? The first question is whether a given word equals $e$. Dehn posed this question in 1911, with two related ones, for the groups that arise in topology [@dehn1911].
 
 ::: definition def:pres-word-problem
-Let $G = \langle S \mid R \rangle$ with $S$ and $R$ finite. The *word problem* for the presentation asks for an algorithm that takes a word $w$ in $S$ and decides whether $w = e$ in $G$, that is, whether $w \in N(R)$.
+Let $G = \langle S \mid R \rangle$ with $S$ and $R$ finite. The *word problem* for the presentation asks for an algorithm that takes a word $w$ in $S$ and decides whether $w = e$ in $G$, that is, whether $w \in \langle\langle R \rangle\rangle$.
 :::
 
 Two words $u$ and $v$ are equal in $G$ exactly when $u v^{-1} = e$. So an algorithm for the word problem also decides equality.

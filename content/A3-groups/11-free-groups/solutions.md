@@ -24,7 +24,7 @@ title: Solutions
 
 ::: answer chk:pres-todd-coxeter
 1. From row 1, $b$ leads to row 2, $a$ to row 3, $b$ to row 3 and $a$ to row 2. So $H b a b a = H b$, which is row 2, and $H b a$ is row 3.
-2. In the table, $1 \cdot b a b^{-1} = 6$. In each row $i$, the row $i \cdot b$ has $i$ in its column $b^{-1}$, as condition 2 of @def:pres-coset-table requires.
+2. In the table, $1 \cdot b a b^{-1} = 6$. In each row $i$, the row $i \cdot b$ has $i$ in its column $b^{-1}$, as condition 1 of @def:pres-coset-table requires.
 3. When the method stops, the table has one row for each coset of $H$. Over $H = \{e\}$ the cosets are the elements, and an infinite group has infinitely many of them.
 :::
 
