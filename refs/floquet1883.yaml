@@ -1,0 +1,12 @@
+key: floquet1883
+type: article
+authors: [Gaston Floquet]
+title: "Sur les équations différentielles linéaires à coefficients périodiques"
+journal: Annales scientifiques de l'École normale supérieure
+volume: 12
+pages: 47-88
+year: 1883
+doi: 10.24033/asens.220
+url: http://www.numdam.org/item?id=ASENS_1883_2_12__47_0
+open: true
+note: In French. Studies a homogeneous linear equation of order m whose coefficients have a period ω. Forms the fundamental equation relative to the period, of degree m, and shows that the equation has solutions with f(x+ω) = s f(x), where the multiplier s is a root of the fundamental equation. These are the periodic functions of the second kind; with repeated roots, polynomials in x with such coefficients appear. The method follows Fuchs.

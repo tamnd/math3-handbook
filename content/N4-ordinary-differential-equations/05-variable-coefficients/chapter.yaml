@@ -1,0 +1,5 @@
+title: "Linear equations with variable coefficients and the Wronskian"
+budget: 28
+concepts: [fundamental-system, fundamental-matrix, principal-matrix-solution, wronskian, reduction-of-order, euler-cauchy-equation, monodromy-matrix, floquet-multiplier, floquet-exponent, hill-equation, mathieu-equation]
+figures: [n4-lvar-opening, n4-lvar-basis, n4-lvar-wronskian, n4-lvar-variation, n4-lvar-euler-cauchy, n4-lvar-monodromy, n4-lvar-floquet, n4-lvar-mathieu-chart, n4-lvar-pumped]
+sources: [muir1906, abel1827, liouville1838, floquet1883, hill1886, mathieu1868, teschl2012, hirsch2013, mathlib2026]

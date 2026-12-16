@@ -1,0 +1,12 @@
+---
+title: Summary
+---
+
+- A linear system $\mathbf{x}' = A(t)\mathbf{x} + \mathbf{b}(t)$ with continuous coefficients on an interval $J$ has exactly one solution on all of $J$ for each initial value, with the bound @eq:lvar-bound (@thm:lvar-global). There is no blow-up inside $J$.
+- The solutions of the homogeneous system form a space of dimension $n$, and the value at one time is an isomorphism onto $\mathbb{R}^n$ (@thm:lvar-dimension). A basis is a fundamental system, and the principal matrix solution $\Phi(t, s) = X(t) X(s)^{-1}$ carries the state at time $s$ to the state at time $t$ (@def:lvar-fundamental-matrix, @prop:lvar-principal). In general $\Phi(t, s) \ne \exp \int_s^t A$ (@ex:lvar-noncommuting).
+- The Wronskian $W = \det X$ satisfies Abel's formula $W(t) = W(s) \exp \int_s^t \operatorname{tr} A$ (@thm:lvar-abel). For $y'' + py' + qy = 0$ it reads $W = C e^{-\int p}$. A Wronskian of solutions is never zero or always zero (@prop:lvar-wronskian-zero).
+- Variation of constants gives the solution of the forced system as $\mathbf{x}_p(t) = \int_{t_0}^t \Phi(t, s) \mathbf{b}(s) \, ds$ (@thm:lvar-variation). For an equation of second order this is the integral with the kernel $G(t, s)$ of @eq:lvar-green.
+- One solution without zeros gives a second one by reduction of order (@prop:lvar-reduction). The Euler-Cauchy equation $t^2 y'' + a t y' + b y = 0$ has the solutions $t^r$ for the roots of $r(r - 1) + ar + b = 0$, with $\ln t$ for a double root and $\cos(\beta \ln t)$, $\sin(\beta \ln t)$ for complex roots (@prop:lvar-euler-cauchy).
+- For a matrix of period $T$ the monodromy matrix $M = \Phi(T, 0)$ advances each solution by one period (@def:lvar-monodromy). Every invertible matrix has a complex logarithm (@lem:lvar-log), and Floquet's theorem writes $\Phi(t) = P(t) e^{tB}$ with $P$ of period $T$ (@thm:lvar-floquet).
+- The eigenvalues of $M$ are the Floquet multipliers, with the product $\exp \int_0^T \operatorname{tr} A$ (@def:lvar-floquet-multiplier). They decide stability as the eigenvalues of $e^{TA}$ do for a constant matrix (@prop:lvar-multiplier-stability), but the eigenvalues of the frozen matrices $A(t)$ do not (@ex:lvar-frozen).
+- For Hill's equation $y'' + Q(t) y = 0$ the solutions are bounded when $|\operatorname{tr} M| < 2$ and some grow when $|\operatorname{tr} M| > 2$ (@thm:lvar-hill). The stability chart of the Mathieu equation has unstable tongues at $a = k^2$, which explain parametric resonance and the stable inverted pendulum (@fig:lvar-mathieu-chart).

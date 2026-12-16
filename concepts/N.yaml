@@ -4653,3 +4653,101 @@
   home: N4/04-dependence/08-dep-sensitive
   prerequisites: [ode-flow, invariant-set]
   mathlib: none
+# N4 Ordinary Differential Equations, Chapter 5
+- id: fundamental-system
+  term:
+    en: fundamental system
+    vi: hệ nghiệm cơ bản
+  forms:
+    en: [fundamental systems, fundamental system of solutions]
+  home: N4/05-variable-coefficients/02-lvar-solution-space
+  prerequisites: [linear-differential-equation, basis, dimension]
+  mathlib: none
+- id: fundamental-matrix
+  term:
+    en: fundamental matrix
+    vi: ma trận cơ bản
+  forms:
+    en: [fundamental matrices]
+  home: N4/05-variable-coefficients/02-lvar-solution-space
+  prerequisites: [fundamental-system, determinant]
+  mathlib: none
+- id: principal-matrix-solution
+  term:
+    en: principal matrix solution
+    vi: ma trận nghiệm chính
+  forms:
+    en: [principal matrix solutions, principal matrix]
+  home: N4/05-variable-coefficients/02-lvar-solution-space
+  prerequisites: [fundamental-matrix]
+  mathlib: none
+- id: wronskian
+  term:
+    en: Wronskian
+    vi: định thức Wronski
+  forms:
+    en: [Wronskians, Wronski determinant]
+  home: N4/05-variable-coefficients/03-lvar-wronskian
+  prerequisites: [determinant, fundamental-matrix]
+  mathlib: Matrix.det
+- id: reduction-of-order
+  term:
+    en: reduction of order
+    vi: phương pháp hạ bậc
+  home: N4/05-variable-coefficients/05-lvar-second-order
+  prerequisites: [wronskian, linear-differential-equation]
+  mathlib: none
+- id: euler-cauchy-equation
+  term:
+    en: Euler-Cauchy equation
+    vi: phương trình Euler-Cauchy
+  forms:
+    en: [Euler-Cauchy equations, Cauchy-Euler equation, equidimensional equation]
+  home: N4/05-variable-coefficients/05-lvar-second-order
+  prerequisites: [linear-differential-equation, characteristic-equation-ode]
+  mathlib: none
+- id: monodromy-matrix
+  term:
+    en: monodromy matrix
+    vi: ma trận đơn đạo
+  forms:
+    en: [monodromy matrices]
+  home: N4/05-variable-coefficients/06-lvar-floquet
+  prerequisites: [principal-matrix-solution]
+  mathlib: none
+- id: floquet-multiplier
+  term:
+    en: Floquet multiplier
+    vi: nhân tử Floquet
+  forms:
+    en: [Floquet multipliers, characteristic multiplier]
+  home: N4/05-variable-coefficients/06-lvar-floquet
+  prerequisites: [monodromy-matrix, eigenvalue]
+  mathlib: none
+- id: floquet-exponent
+  term:
+    en: Floquet exponent
+    vi: số mũ Floquet
+  forms:
+    en: [Floquet exponents, characteristic exponent]
+  home: N4/05-variable-coefficients/06-lvar-floquet
+  prerequisites: [floquet-multiplier, matrix-exponential]
+  mathlib: none
+- id: hill-equation
+  term:
+    en: Hill's equation
+    vi: phương trình Hill
+  forms:
+    en: [Hill equation, Hill's equations]
+  home: N4/05-variable-coefficients/07-lvar-hill
+  prerequisites: [monodromy-matrix, trace]
+  mathlib: none
+- id: mathieu-equation
+  term:
+    en: Mathieu equation
+    vi: phương trình Mathieu
+  forms:
+    en: [Mathieu's equation, Mathieu equations]
+  home: N4/05-variable-coefficients/07-lvar-hill
+  prerequisites: [hill-equation]
+  mathlib: none

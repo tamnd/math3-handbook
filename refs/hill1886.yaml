@@ -1,0 +1,11 @@
+key: hill1886
+type: article
+authors: [George William Hill]
+title: "On the part of the motion of the lunar perigee which is a function of the mean motions of the sun and moon"
+journal: Acta Mathematica
+volume: 8
+pages: 1-36
+year: 1886
+doi: 10.1007/BF02417081
+open: false
+note: First published separately at Cambridge, Massachusetts, in 1877, and reprinted in Hill's Collected Mathematical Works, volume 1 (1905), as memoir 29. Reduces the motion of the perigee to the linear equation D²w = Θw with a periodic coefficient Θ given as a cosine series. A trial series of exponentials gives infinitely many linear equations, and eliminating the coefficients gives a determinant of infinite order. Hill shows that the equation for c takes the form cos(πc) = 1 − ∇(0) and states the criterion for real roots, which decides whether w stays bounded.

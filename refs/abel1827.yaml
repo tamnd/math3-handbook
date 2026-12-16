@@ -1,0 +1,11 @@
+key: abel1827
+type: article
+authors: [Niels Henrik Abel]
+title: "Ueber einige bestimmte Integrale"
+journal: Journal für die reine und angewandte Mathematik
+volume: 2
+pages: 22-30
+year: 1827
+doi: 10.1515/crll.1827.2.22
+open: false
+note: In German; a French version is in Abel's Oeuvres complètes. For two solutions y1, y2 of y'' + p y' + q y = 0, eliminates q and integrates to get y1 y2' − y2 y1' = C e^(−∫p dx). Abel uses the identity to find relations between definite integrals that solve such equations.
