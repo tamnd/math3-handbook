@@ -1,0 +1,9 @@
+title: "Đường tròn: dây cung, tiếp tuyến và góc nội tiếp"
+budget: 30
+concepts: [chord, central-angle, secant-line, tangent-to-circle, arc, inscribed-angle, cyclic-quadrilateral, power-of-a-point]
+figures: [s16-cir-opening, s16-cir-chord, s16-cir-three-points, s16-cir-tangent, s16-cir-equal-tangents, s16-cir-inscribed, s16-cir-far-side, s16-cir-same-arc, s16-cir-cyclic, s16-cir-tangent-chord, s16-cir-power, s16-cir-all-isosceles]
+sources: [heath1908, kiselev2006, hadamard2008, jacobs2003, coxeter1967, rusczyk2006, oconnor1999ts, steiner1826b]
+source: content/S16-euclidean-geometry/08-circle-theorems/chapter.yaml
+source_hash: "ee0b4ba1"
+translator: agent
+reviewed_by: ""
