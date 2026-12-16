@@ -1,0 +1,12 @@
+key: ioannidis2005
+type: article
+authors: [John P. A. Ioannidis]
+title: Why Most Published Research Findings Are False
+journal: PLoS Medicine
+volume: 2
+number: 8
+pages: e124
+year: 2005
+doi: 10.1371/journal.pmed.0020124
+open: true
+note: Computes the share of significant findings that are true from the prior odds of a real effect, the power, the level and the bias of the studies.

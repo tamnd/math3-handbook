@@ -1,0 +1,12 @@
+key: wasserstein2016
+type: article
+authors: [Ronald L. Wasserstein, Nicole A. Lazar]
+title: "The ASA Statement on p-Values: Context, Process, and Purpose"
+journal: The American Statistician
+volume: 70
+number: 2
+pages: 129-133
+year: 2016
+doi: 10.1080/00031305.2016.1154108
+open: true
+note: The statement of the American Statistical Association on p-values, with six principles. Among them, a p-value does not measure the probability that the studied hypothesis is true, nor the size or the importance of an effect.

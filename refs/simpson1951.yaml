@@ -1,0 +1,12 @@
+key: simpson1951
+type: article
+authors: [E. H. Simpson]
+title: The Interpretation of Interaction in Contingency Tables
+journal: Journal of the Royal Statistical Society, Series B
+volume: 13
+number: 2
+pages: 238-241
+year: 1951
+doi: 10.1111/j.2517-6161.1951.tb00088.x
+open: false
+note: Discusses tables of three variables in which an association inside each part differs from the association in the combined table, the effect now called Simpson's paradox.
