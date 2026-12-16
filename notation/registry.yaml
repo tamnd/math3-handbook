@@ -201,6 +201,8 @@ symbols:
     local:
       - meaning: the path graph with n vertices, as P_n
         scope: D1
+      - meaning: the parabolic isometry P_s of the hyperboloid model that fixes the lightlike vector (1, 0, 1)
+        scope: G2/10-hyperboloid
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -435,6 +437,12 @@ symbols:
     local:
       - meaning: the Hermitian inner product of two vectors, linear in the second slot
         scope: A2
+      - meaning: the Lorentz form x_1 y_1 + x_2 y_2 - x_3 y_3 of signature (2, 1) on R^3
+        scope: G2/10-hyperboloid
+      - meaning: the Lorentz form x_1 y_1 + x_2 y_2 - x_3 y_3 of signature (2, 1) on R^3
+        scope: G2/11-disc-half-plane
+      - meaning: the Lorentz form x_1 y_1 + x_2 y_2 - x_3 y_3 of signature (2, 1) on R^3
+        scope: G2/12-erlangen
   - latex: '.^{\perp}'
     meaning: the orthogonal complement of a subspace
     concept: orthogonal-complement
@@ -1584,6 +1592,8 @@ symbols:
     local:
       - meaning: the least n such that every colouring of the edges of K_n with r colours has a triangle with three edges of one colour, as R_r(3)
         scope: D11
+      - meaning: the rotation by the angle theta about the axis e_3 in the Lorentz group, as R_theta
+        scope: G2/10-hyperboloid
   - latex: 'o(.)'
     meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
     concept: little-o-at-point
@@ -1806,6 +1816,8 @@ symbols:
         scope: F3/01-paradoxes-axioms
       - meaning: the spherical distance arccos <x, y> of two points of the unit sphere
         scope: G2/07-spherical-geometry
+      - meaning: the hyperbolic distance of two points of the hyperboloid model, with cosh d(x, y) = -<x, y>
+        scope: G2/10-hyperboloid
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -2232,6 +2244,9 @@ symbols:
   - latex: '\mathrm{O}(.)'
     meaning: the orthogonal n by n real matrices, the orthogonal group
     volume: A3
+    local:
+      - meaning: the Lorentz group O(2,1), the 3 by 3 real matrices that keep the Lorentz form
+        scope: G2/10-hyperboloid
   - latex: '\mathbb{T}'
     meaning: the circle group of the complex numbers of modulus 1
     volume: A3
@@ -3278,6 +3293,9 @@ symbols:
     meaning: the Bernoulli number with index k, as B_k
     concept: bernoulli-number
     volume: C1
+    local:
+      - meaning: the boost by t in the plane of e_1 and e_3, a hyperbolic translation, as B_t
+        scope: G2/10-hyperboloid
   - latex: 'B_{.}(.)'
     meaning: the Bernoulli polynomial of degree k, as B_k(x)
     concept: bernoulli-number
@@ -3485,6 +3503,27 @@ symbols:
   - latex: '(. , . ; . , .)'
     meaning: the cross ratio (A, B; C, D) of four points on a line, ((c - a)(d - b))/((c - b)(d - a)) in an affine coordinate
     concept: projective-cross-ratio
+    volume: G2
+  # G2 Classical Geometry, Chapter 10
+  - latex: '\mathbf{H}^2'
+    meaning: the hyperbolic plane, here the upper sheet of the hyperboloid <x, x> = -1 in R^3
+    concept: hyperboloid-model
+    volume: G2
+  - latex: 'L_{.}'
+    meaning: the hyperbolic line with the unit spacelike normal n, the points x of H^2 with <x, n> = 0, as L_n
+    concept: hyperbolic-line
+    volume: G2
+  - latex: 'r_{.}'
+    meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
+    concept: hyperbolic-reflection
+    volume: G2
+  - latex: '\mathrm{O}^+(2,1)'
+    meaning: the subgroup of the Lorentz group that keeps the upper sheet of the hyperboloid, the isometry group of H^2
+    concept: lorentz-group
+    volume: G2
+  - latex: '\Pi(.)'
+    meaning: the angle of parallelism Pi(d) at the distance d, with tan(Pi(d)/2) = e^{-d}
+    concept: angle-of-parallelism
     volume: G2
   # P2 Statistics, Chapter 8
   - latex: 'W^{+}'

@@ -1,0 +1,10 @@
+key: poincare1881
+type: inproceedings
+authors: [Henri Poincaré]
+title: Sur les applications de la géométrie non-euclidienne à la théorie des formes quadratiques
+booktitle: Association Française pour l'Avancement des Sciences, Compte rendu de la 10e session, Alger 1881
+publisher: Paris
+year: 1882
+pages: 132-138
+open: true
+note: In French. Uses the sheet of the hyperboloid of a ternary quadratic form of signature (2, 1) as a model of the hyperbolic plane, and its linear maps as the motions of the plane.

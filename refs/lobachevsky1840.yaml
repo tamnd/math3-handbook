@@ -1,0 +1,8 @@
+key: lobachevsky1840
+type: book
+authors: [Nikolai Iwanowitsch Lobatschewsky]
+title: Geometrische Untersuchungen zur Theorie der Parallellinien
+publisher: F. Fincke, Berlin
+year: 1840
+open: true
+note: In German. A short account of the geometry in which a line has many parallels through a point. It defines the angle of parallelism, finds tan(Pi(x)/2) = a^(-x), and derives the trigonometry of triangles from the geometry of the horosphere.

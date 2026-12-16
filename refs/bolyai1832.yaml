@@ -1,0 +1,9 @@
+key: bolyai1832
+type: chapter
+authors: [János Bolyai]
+title: Appendix scientiam spatii absolute veram exhibens
+booktitle: "Tentamen juventutem studiosam in elementa matheseos purae introducendi, by Farkas Bolyai, volume 1"
+publisher: Maros-Vásárhely
+year: 1832
+open: true
+note: In Latin. The absolute geometry of space, the part that does not depend on the parallel postulate, and the geometry in which the postulate fails. It gives the circumference 2 pi k sinh(r/k) of a circle of radius r, in other notation.

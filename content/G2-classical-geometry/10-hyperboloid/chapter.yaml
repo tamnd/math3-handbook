@@ -1,0 +1,5 @@
+title: The hyperboloid model and the Lorentz group
+budget: 24
+concepts: [lorentz-form, timelike-vector, spacelike-vector, lightlike-vector, light-cone, hyperboloid-model, hyperbolic-line, lorentz-group, hyperbolic-reflection, hyperbolic-isometry, elliptic-isometry, parabolic-isometry, hyperbolic-translation, hyperbolic-triangle, triangle-defect, ideal-point, limiting-parallel, ultraparallel-lines, angle-of-parallelism]
+figures: [g2-hyb-opening, g2-hyb-light-cone, g2-hyb-lines, g2-hyb-reflection, g2-hyb-types, g2-hyb-trigonometry, g2-hyb-parallels]
+sources: [playfair1795, saccheri1733, lobachevsky1840, bolyai1832, klein1871, killing1880, poincare1881, minkowski1909, reynolds1993, cannon1997, ratcliffe2019, stillwell2005, mathlib2026]

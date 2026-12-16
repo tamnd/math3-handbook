@@ -1286,6 +1286,178 @@
     vi: []
   home: G2/08-projective-plane/05-rpp-desargues-pappus
   prerequisites: [projective-plane, field]
+# G2 Classical Geometry, Chapter 10: The hyperboloid model and the Lorentz group.
+- id: lorentz-form
+  term:
+    en: Lorentz form
+    vi: dạng Lorentz
+  forms:
+    en: []
+    vi: []
+  home: G2/10-hyperboloid/01-hyb-lorentz
+  prerequisites: [bilinear-form, signature, nondegenerate-form]
+- id: timelike-vector
+  term:
+    en: timelike vector
+    vi: vectơ kiểu thời gian
+  forms:
+    en: [timelike vectors]
+    vi: []
+  home: G2/10-hyperboloid/01-hyb-lorentz
+  prerequisites: [lorentz-form]
+- id: spacelike-vector
+  term:
+    en: spacelike vector
+    vi: vectơ kiểu không gian
+  forms:
+    en: [spacelike vectors]
+    vi: []
+  home: G2/10-hyperboloid/01-hyb-lorentz
+  prerequisites: [lorentz-form]
+- id: lightlike-vector
+  term:
+    en: lightlike vector
+    vi: vectơ kiểu ánh sáng
+  forms:
+    en: [lightlike vectors]
+    vi: []
+  home: G2/10-hyperboloid/01-hyb-lorentz
+  prerequisites: [lorentz-form]
+- id: light-cone
+  term:
+    en: light cone
+    vi: nón ánh sáng
+  forms:
+    en: []
+    vi: []
+  home: G2/10-hyperboloid/01-hyb-lorentz
+  prerequisites: [lightlike-vector]
+- id: hyperboloid-model
+  term:
+    en: hyperboloid model
+    vi: mô hình hyperboloid
+  forms:
+    en: []
+    vi: []
+  home: G2/10-hyperboloid/02-hyb-model
+  prerequisites: [lorentz-form, timelike-vector, hyperbolic-cosine, metric-space]
+- id: hyperbolic-line
+  term:
+    en: hyperbolic line
+    vi: đường thẳng hyperbolic
+  forms:
+    en: [hyperbolic lines]
+    vi: []
+  home: G2/10-hyperboloid/02-hyb-model
+  prerequisites: [hyperboloid-model, spacelike-vector, cross-product]
+- id: lorentz-group
+  term:
+    en: Lorentz group
+    vi: nhóm Lorentz
+  forms:
+    en: []
+    vi: []
+  home: G2/10-hyperboloid/03-hyb-lorentz-group
+  prerequisites: [lorentz-form, general-linear-group, group-action, stabilizer]
+- id: hyperbolic-isometry
+  term:
+    en: hyperbolic isometry
+    vi: phép đẳng cự hyperbolic
+  forms:
+    en: [hyperbolic isometries]
+    vi: []
+  home: G2/10-hyperboloid/03-hyb-lorentz-group
+  prerequisites: [hyperboloid-model, isometry, lorentz-group]
+- id: hyperbolic-reflection
+  term:
+    en: hyperbolic reflection
+    vi: phép phản xạ hyperbolic
+  forms:
+    en: [hyperbolic reflections]
+    vi: []
+  home: G2/10-hyperboloid/03-hyb-lorentz-group
+  prerequisites: [hyperbolic-line, householder-reflection, spherical-reflection]
+- id: elliptic-isometry
+  term:
+    en: elliptic isometry
+    vi: phép đẳng cự eliptic
+  forms:
+    en: [elliptic isometries]
+    vi: []
+  home: G2/10-hyperboloid/04-hyb-classification
+  prerequisites: [hyperbolic-isometry, timelike-vector]
+- id: parabolic-isometry
+  term:
+    en: parabolic isometry
+    vi: phép đẳng cự parabolic
+  forms:
+    en: [parabolic isometries]
+    vi: []
+  home: G2/10-hyperboloid/04-hyb-classification
+  prerequisites: [hyperbolic-isometry, lightlike-vector]
+- id: hyperbolic-translation
+  term:
+    en: hyperbolic translation
+    vi: phép tịnh tiến hyperbolic
+  forms:
+    en: [hyperbolic translations]
+    vi: []
+  home: G2/10-hyperboloid/04-hyb-classification
+  prerequisites: [hyperbolic-isometry, spacelike-vector]
+- id: hyperbolic-triangle
+  term:
+    en: hyperbolic triangle
+    vi: tam giác hyperbolic
+  forms:
+    en: [hyperbolic triangles]
+    vi: []
+  home: G2/10-hyperboloid/05-hyb-trigonometry
+  prerequisites: [hyperbolic-line, spherical-triangle]
+- id: triangle-defect
+  term:
+    en: defect of a triangle
+    vi: độ hụt của tam giác
+  forms:
+    en: [defect]
+    vi: []
+  home: G2/10-hyperboloid/05-hyb-trigonometry
+  prerequisites: [hyperbolic-triangle, angle-excess]
+- id: ideal-point
+  term:
+    en: ideal point
+    vi: điểm lý tưởng
+  forms:
+    en: [ideal points]
+    vi: []
+  home: G2/10-hyperboloid/06-hyb-parallels
+  prerequisites: [hyperbolic-line, light-cone]
+- id: limiting-parallel
+  term:
+    en: limiting parallel
+    vi: song song giới hạn
+  forms:
+    en: [limiting parallels]
+    vi: []
+  home: G2/10-hyperboloid/06-hyb-parallels
+  prerequisites: [ideal-point]
+- id: ultraparallel-lines
+  term:
+    en: ultraparallel lines
+    vi: các đường thẳng siêu song song
+  forms:
+    en: [ultraparallel]
+    vi: []
+  home: G2/10-hyperboloid/06-hyb-parallels
+  prerequisites: [ideal-point]
+- id: angle-of-parallelism
+  term:
+    en: angle of parallelism
+    vi: góc song song
+  forms:
+    en: []
+    vi: []
+  home: G2/10-hyperboloid/06-hyb-parallels
+  prerequisites: [limiting-parallel, parallel-postulate, hilbert-plane]
 - id: regular-surface
   term:
     en: regular surface

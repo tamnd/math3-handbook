@@ -1,0 +1,10 @@
+key: killing1880
+type: article
+authors: [Wilhelm Killing]
+title: Die Rechnung in den Nicht-Euklidischen Raumformen
+journal: Journal für die reine und angewandte Mathematik
+volume: 89
+year: 1880
+pages: 265-287
+open: true
+note: In German. Computes in non-Euclidean spaces with coordinates on a quadric, among them the points of the hyperboloid with the form x^2 + y^2 - z^2 equal to -1.

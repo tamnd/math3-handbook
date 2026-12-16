@@ -1,0 +1,12 @@
+key: ratcliffe2019
+type: book
+authors: [John G. Ratcliffe]
+title: Foundations of Hyperbolic Manifolds
+edition: 3
+publisher: Springer
+series: Graduate Texts in Mathematics 149
+year: 2019
+isbn: 978-3-030-31596-2
+doi: 10.1007/978-3-030-31597-9
+open: false
+note: Chapter 3 builds hyperbolic space of each dimension on the hyperboloid with the Lorentz form, and Chapter 4 studies the group O+(n, 1) and its elliptic, parabolic and hyperbolic elements.

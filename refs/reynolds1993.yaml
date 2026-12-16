@@ -1,0 +1,12 @@
+key: reynolds1993
+type: article
+authors: [William F. Reynolds]
+title: Hyperbolic Geometry on a Hyperboloid
+journal: The American Mathematical Monthly
+volume: 100
+number: 5
+year: 1993
+pages: 442-455
+doi: 10.2307/2324297
+open: false
+note: Builds the hyperbolic plane on one sheet of a hyperboloid with the Lorentz form, and derives the Klein, Poincaré disc and half-plane models from it by projections.
