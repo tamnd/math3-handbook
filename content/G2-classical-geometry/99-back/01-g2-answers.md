@@ -1,0 +1,23 @@
+---
+title: Answers to the test
+---
+
+## Are you ready?
+
+These are the answers to @sec:g2-are-you-ready at the start of the book. After each answer, the brackets name the section that teaches the skill. If you missed a question, read that section, and then do the question again.
+
+1. $R_\theta = \begin{bmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{bmatrix}$: its columns are the images of $\mathbf{e}_1$ and $\mathbf{e}_2$. The product $R_\alpha R_\beta$ has the entry $\cos\alpha\cos\beta - \sin\alpha\sin\beta = \cos(\alpha + \beta)$ in the upper left corner and $\sin\alpha\cos\beta + \cos\alpha\sin\beta = \sin(\alpha + \beta)$ below it, and the second column follows in the same way. So $R_\alpha R_\beta = R_{\alpha + \beta}$. (A1, Sections 3.1 and 3.2.)
+2. $S\mathbf{u} = 2\mathbf{u}(\mathbf{u}^{\mathsf{T}}\mathbf{u}) - \mathbf{u} = \mathbf{u}$, because $\mathbf{u}^{\mathsf{T}}\mathbf{u} = 1$. For $\mathbf{w} = (-4/5, 3/5)$ we have $\mathbf{u}^{\mathsf{T}}\mathbf{w} = 0$, so $S\mathbf{w} = -\mathbf{w}$. So $S$ is the reflection in the line through $\mathbf{u}$. $S = \frac{1}{25}\begin{bmatrix} -7 & 24 \\ 24 & 7 \end{bmatrix}$, $S^{\mathsf{T}} S = I$ and $\det S = (-49 - 576)/625 = -1$. (A1, Section 10.6.)
+3. $(1, 2, 3) \times (0, 1, 1) = (2 \cdot 1 - 3 \cdot 1, 3 \cdot 0 - 1 \cdot 1, 1 \cdot 1 - 2 \cdot 0) = (-1, -1, 1)$. Its dot products with the two vectors are $-1 - 2 + 3 = 0$ and $-1 + 1 = 0$. (A1, Section 1.6.)
+4. By cofactors along the first row: $1(1 \cdot 0 - 3 \cdot 1) - 2(0 \cdot 0 - 3 \cdot 2) + 1(0 \cdot 1 - 1 \cdot 2) = -3 + 12 - 2 = 7$. (A1, Section 7.5.)
+5. The characteristic polynomial is $(3 - \lambda)^2 - 1$, with the roots 4 and 2. The unit eigenvectors are $(1, 1)/\sqrt{2}$ for 4 and $(1, -1)/\sqrt{2}$ for 2, and they are orthogonal. (A1, Sections 12.1 and 12.2.)
+6. $\lVert Q\mathbf{x} \rVert^2 = (Q\mathbf{x})^{\mathsf{T}} Q\mathbf{x} = \mathbf{x}^{\mathsf{T}} Q^{\mathsf{T}} Q \mathbf{x} = \mathbf{x}^{\mathsf{T}}\mathbf{x} = \lVert \mathbf{x} \rVert^2$. Also $1 = \det I = \det(Q^{\mathsf{T}})\det Q = (\det Q)^2$, so $\det Q = \pm 1$. (A1, Section 10.6.)
+7. The translation is $\begin{bmatrix} 1 & 0 & 2 \\ 0 & 1 & -1 \\ 0 & 0 & 1 \end{bmatrix}$. The rotation about $(1, 0)$ is the translation by $(1, 0)$ after the rotation about the origin after the translation by $(-1, 0)$, so its matrix is $\begin{bmatrix} 1 & 0 & 1 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{bmatrix} \begin{bmatrix} 0 & -1 & 0 \\ 1 & 0 & 0 \\ 0 & 0 & 1 \end{bmatrix} \begin{bmatrix} 1 & 0 & -1 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{bmatrix} = \begin{bmatrix} 0 & -1 & 1 \\ 1 & 0 & -1 \\ 0 & 0 & 1 \end{bmatrix}$. It fixes $(1, 0, 1)$, as it should. (A1, Section 6.7.)
+8. Complete the square: $q = (x + y)^2 + y^2 - z^2$. With the new coordinates $u = x + y$, $v = y$, $w = z$ the form is $u^2 + v^2 - w^2$, so the signature is two plus signs and one minus sign, $(2, 1)$. By Sylvester's law of inertia every other diagonal form of $q$ has the same signs. (A2, Section 10.4.)
+9. $\mathbb{Z}/5\mathbb{Z}$ is a field, because 5 is prime. $\mathbb{Z}/4\mathbb{Z}$ is not: $2 \cdot 2 = 0$, so 2 has no inverse. In $\mathbb{Z}/7\mathbb{Z}$, $3 \cdot 5 = 15 = 1$, so the inverse of 3 is 5. (A2, Section 1.1.)
+10. $s r s = r^{-1} = r^3$: a reflection reverses the sense of a turn. The reflections are the four elements $s$, $rs$, $r^2 s$ and $r^3 s$: two in the diagonals and two in the lines through the midpoints of opposite sides. (A3, Section 1.4.)
+11. Each face can be turned to each other face, so the orbit has 6 elements. Then $|G| = 6 \cdot 4 = 24$. (A3, Sections 4.2 and 4.3.)
+12. Let $g(x) = ax + c$, so $g^{-1}(x) = (x - c)/a$. Then $g(g^{-1}(x) + b) = x + ab$, a translation. So every conjugate of a translation is a translation, and $N$ is normal. For $g(x) = ax$, the conjugate of $x \mapsto x + b$ is $x \mapsto x + ab$. The group $G$ is the semidirect product of $N$ and the group of the maps $x \mapsto ax$. (A3, Sections 3.3 and 7.3.)
+13. Yes. The four turns form a subgroup of index 2 in a group of order 8. A subgroup of index 2 is normal, because its left cosets and its right cosets are both the subgroup and its complement. (A3, Section 3.3.)
+14. In the triangles $ABC$ and $ACB$, the sides $AB$ and $AC$ match $AC$ and $AB$, which have the same lengths, and the angle at $A$ is the same angle. By SAS the triangles are congruent, with $B$ matched to $C$. So the angle at $B$ equals the angle at $C$. (S16, Section 2.3.)
+15. The largest angle is opposite the side 7. $\cos C = (3^2 + 5^2 - 7^2)/(2 \cdot 3 \cdot 5) = -15/30 = -1/2$, so $C = 120^\circ$. The angle sum is $180^\circ$, so the other two angles add up to $60^\circ$. (S19, Section 4.3; S16, Section 3.4.)
