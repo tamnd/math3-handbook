@@ -38,6 +38,9 @@ $$ F_n(x) - F(x) \ge F_n(x_j) - F(x_{j+1}) = F_n(x_j) - F(x_j) - \frac1k . $$
 Let $m_n = \max_{0 \le j \le k} |F_n(x_j) - F(x_j)|$. The two lines give $|F_n(x) - F(x)| \le m_n + \frac1k$ for each $x$. The maximum $m_n$ is over a finite set of points, and each term tends to 0, so $m_n \to 0$. Thus $\sup_x |F_n(x) - F(x)| \le \frac2k$ for all large $n$. Since $k$ is arbitrary, the supremum tends to 0.
 :::
 
+::: lean prop:clt-polya
+:::
+
 For the central limit theorem, this means that $|\mathbb{P}(Z_n \le x) - \Phi(x)|$ becomes small for all $x$ at once. So $\mathbb{P}(a < Z_n \le b) \to \Phi(b) - \Phi(a)$ even when $a$ and $b$ change with $n$. The normal approximation @eq:clt-approx uses this. @sec:clt-berry-esseen gives a rate for the supremum.
 
 @fig:clt-cdf shows the supremum for sums of coin tosses. The staircase is far from $\Phi$ at its jumps. The largest jump is at 0, where $\mathbb{P}(S_n = 0) \approx \sqrt{\frac{2}{\pi n}}$ for an even $n$. Thus the distance is at least about $\frac{0.4}{\sqrt n}$, and it cannot decrease faster than $\frac{1}{\sqrt n}$.

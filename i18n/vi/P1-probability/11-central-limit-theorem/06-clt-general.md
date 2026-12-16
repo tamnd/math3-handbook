@@ -1,7 +1,7 @@
 ---
 title: Định lý trong trường hợp tổng quát
 source: content/P1-probability/11-central-limit-theorem/06-clt-general.md
-source_hash: "5b54aad4"
+source_hash: "ef491c14"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Chứng minh bằng hàm sinh mômen bao gồm xúc xắc, đồng xu, các bi�
 Cho $X_1, X_2, \ldots$ là các biến ngẫu nhiên i.i.d. với kỳ vọng $\mu$ và phương sai $\sigma^2$, trong đó $0 < \sigma^2 < \infty$. Đặt $S_n = X_1 + \cdots + X_n$. Khi đó
 $$ \frac{S_n - n\mu}{\sigma\sqrt n} \xrightarrow{d} Z , $$
 trong đó $Z$ chuẩn tắc. Sự hội tụ của các hàm phân phối là đều trên $\mathbb{R}$.
+:::
+
+::: lean thm:clt
 :::
 
 Chứng minh là chứng minh của @thm:clt-mgf với hàm đặc trưng

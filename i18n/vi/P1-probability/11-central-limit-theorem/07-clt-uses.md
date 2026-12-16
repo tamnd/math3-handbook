@@ -1,7 +1,7 @@
 ---
 title: Dùng xấp xỉ chuẩn
 source: content/P1-probability/11-central-limit-theorem/07-clt-uses.md
-source_hash: "effc0a17"
+source_hash: "e1ccb2e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Khi đó $\sup_{a \le b} \big| \mathbb{P}(a \le S_n \le b) - N_n(a, b) \big| \to
 Cho $F_n$ là hàm phân phối của $Z_n = \frac{S_n - np}{\sqrt{npq}}$, và đặt $h = \frac{1}{\sqrt{npq}}$. Với $x_k = (k - np)h$,
 $$ \mathbb{P}(a \le S_n \le b) = F_n(x_b) - F_n(x_{a-1}) . $$
 Theo @thm:de-moivre-laplace và định lý Pólya (@prop:clt-polya), $\varepsilon_n = \sup_x |F_n(x) - \Phi(x)| \to 0$. Hai đối số của $\Phi$ trong $N_n(a, b)$ là $x_b + \frac h2$ và $x_{a-1} + \frac h2$. Đạo hàm của $\Phi$ là $\varphi \le \frac{1}{\sqrt{2\pi}} < \frac12$, nên một phép dịch $\frac h2$ làm $\Phi$ thay đổi ít hơn $\frac h4$. Do đó hiệu trong phát biểu không vượt quá $2\varepsilon_n + \frac h2$, với mọi $a \le b$, và đại lượng này tiến về 0.
+:::
+
+::: lean prop:normal-approximation-binomial
 :::
 
 Mệnh đề chứng minh rằng phép hiệu chỉnh không gây hại. Giá trị của nó nằm ở độ lớn của sai số. Khi $p = \frac12$, sai số khi có hiệu chỉnh có bậc $\frac1n$, trong khi sai số khi không có nó có bậc $\frac{1}{\sqrt n}$. Với các $p$ khác, phép hiệu chỉnh loại bỏ sai số bậc $\frac{1}{\sqrt n}$ đến từ các hộp, và để lại sai số đến từ độ lệch. Cùng phép hiệu chỉnh đó áp dụng cho mọi biến nhận giá trị nguyên, chẳng hạn một số đếm Poisson hay tổng các con xúc xắc.

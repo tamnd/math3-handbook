@@ -25,6 +25,9 @@ Since $\frac{t}{\sqrt n} \to 0$, we have $c_n \to \frac{t^2}{2}$. By @lem:clt-ex
 Step 4: the conclusion. By @prop:mgf-normal, $e^{t^2/2}$ is the mgf of the standard normal law. The continuity theorem (@thm:mgf-continuity) gives $Z_n \xrightarrow{d} Z$. The limit $\Phi$ is continuous, so the convergence holds at every $x$, and Pólya's theorem (@prop:clt-polya) makes it uniform.
 :::
 
+::: lean thm:clt-mgf
+:::
+
 The proof used only $M_Y'(0) = 0$ and $M_Y''(0) = 1$, and so it used only the mean and the variance. This is why the limit is the same for all laws. The existence of the mgf is a technical condition, which @sec:clt-general removes.
 
 ## Watching the limit

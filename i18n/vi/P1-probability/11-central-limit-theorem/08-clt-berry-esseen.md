@@ -1,7 +1,7 @@
 ---
 title: Sự hội tụ nhanh đến mức nào
 source: content/P1-probability/11-central-limit-theorem/08-clt-berry-esseen.md
-source_hash: "7de96404"
+source_hash: "8b49a44b"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Các ví dụ của chương này gợi ý rằng $D_n$ giảm như $\frac{1}{\s
 ::: proposition prop:berry-esseen (Cận Berry-Esseen)
 Cho $X_1, X_2, \ldots$ là i.i.d. với kỳ vọng $\mu$, phương sai $\sigma^2 > 0$ và mômen trung tâm tuyệt đối bậc ba hữu hạn $\rho = \mathbb{E}\big[|X_1 - \mu|^3\big]$. Đặt $Z_n = \frac{S_n - n\mu}{\sigma\sqrt n}$. Khi đó với mọi $n \ge 1$,
 $$ \sup_{x \in \mathbb{R}} \big| \mathbb{P}(Z_n \le x) - \Phi(x) \big| \le \frac{C \rho}{\sigma^3 \sqrt n} \qquad \text{với } C = 0.4748 . $$ {#eq:clt-berry-esseen}
+:::
+
+::: lean prop:berry-esseen
 :::
 
 Chứng minh so sánh các hàm đặc trưng của $Z_n$ và $Z$, và một bất đẳng thức của Esseen biến khoảng cách giữa chúng thành một cận cho các hàm phân phối. Nó nằm trong Tập P3. Giá trị của hằng số có một lịch sử dài. Esseen chứng minh cận với $C = 7.59$, và nhiều tác giả đã làm hằng số nhỏ hơn. Giá trị $0.4748$ là của Irina Shevtsova năm 2011 [@shevtsova2011]. Esseen cũng chứng minh rằng không hằng số nào dưới $0.4097$ đúng với mọi phân phối. Tỉ số $\frac{\rho}{\sigma^3}$ không phụ thuộc vào đơn vị đo, và nó ít nhất bằng 1, theo bất đẳng thức Jensen (@thm:jensen) áp dụng cho $|X_1 - \mu|^2$ và hàm lồi $y \mapsto y^{3/2}$.

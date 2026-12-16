@@ -12,6 +12,9 @@ $$ \frac{S_n - n\mu}{\sigma\sqrt n} \xrightarrow{d} Z , $$
 where $Z$ is standard normal. The convergence of the distribution functions is uniform on $\mathbb{R}$.
 :::
 
+::: lean thm:clt
+:::
+
 The proof is the proof of @thm:clt-mgf with the characteristic function
 $$ \psi_Y(t) = \mathbb{E}\big[e^{itY}\big] = \mathbb{E}[\cos tY] + i \, \mathbb{E}[\sin tY] $$
 in place of the mgf. The four steps change as follows.

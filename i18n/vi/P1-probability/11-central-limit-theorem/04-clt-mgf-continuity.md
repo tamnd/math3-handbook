@@ -1,7 +1,7 @@
 ---
 title: Hàm sinh mômen và giới hạn
 source: content/P1-probability/11-central-limit-theorem/04-clt-mgf-continuity.md
-source_hash: "63251180"
+source_hash: "f6a96b80"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Chứng minh của de Moivre và Laplace dùng các xác suất nhị thức ch�
 Cho $Z, Z_1, Z_2, \ldots$ là các biến ngẫu nhiên, và cho $t_0 > 0$. Giả sử $M_Z(t)$ và mỗi $M_{Z_n}(t)$ hữu hạn với $|t| < t_0$, và
 $$ M_{Z_n}(t) \to M_Z(t) \quad \text{với mọi } t \in (-t_0, t_0) . $$
 Khi đó $Z_n \xrightarrow{d} Z$.
+:::
+
+::: lean thm:mgf-continuity
 :::
 
 Chứng minh cần một định lý compact cho các hàm phân phối, định lý chọn Helly, và nó thuộc về Tập P3. Curtiss đưa ra nó năm 1942 [@curtiss1942], và sách của Billingsley có một chứng minh đầy đủ [@billingsley1995]. Ta mô tả hai ý tưởng của nó.

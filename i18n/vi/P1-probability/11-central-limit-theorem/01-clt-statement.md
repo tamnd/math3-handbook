@@ -1,7 +1,7 @@
 ---
 title: Định lý nói gì
 source: content/P1-probability/11-central-limit-theorem/01-clt-statement.md
-source_hash: "d91770c1"
+source_hash: "b3f20088"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Phân phối của $S_n$ dịch sang phải như $n\mu$ và giãn rộng như $\
 ::: definition def:standardized-sum (Tổng chuẩn hóa)
 Cho $X_1, X_2, \ldots$ là i.i.d. với kỳ vọng $\mu$ và phương sai $\sigma^2 \in (0, \infty)$, và đặt $S_n = X_1 + \cdots + X_n$. **Tổng chuẩn hóa** là
 $$ Z_n = \frac{S_n - n\mu}{\sigma \sqrt n} = \frac{\sqrt n \, (\overline{X}_n - \mu)}{\sigma} . $$ {#eq:clt-standardized}
+:::
+
+::: lean def:standardized-sum
 :::
 
 Hai dạng bằng nhau vì $S_n - n\mu = n(\overline{X}_n - \mu)$. Các quy tắc cho kỳ vọng và phương sai của $aX + b$ (@prop:variance-formula) cho

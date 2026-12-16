@@ -16,6 +16,9 @@ $$ \max_{k \,:\, |x_k| \le A} \Big| \frac{\sqrt{npq} \; \mathbb{P}(S_n = k)}{\va
 2. Integral form. For all $a < b$, $\mathbb{P}(a \le Z_n \le b) \to \Phi(b) - \Phi(a)$. For each real $x$, $\mathbb{P}(Z_n \le x) \to \Phi(x)$.
 :::
 
+::: lean thm:de-moivre-laplace
+:::
+
 The local form says that $\mathbb{P}(S_n = k) \approx \frac{1}{\sqrt{npq}} \varphi(x_k)$: the bar at $k$ has nearly the height of the normal density with the mean $np$ and the variance $npq$. The ratio of the two tends to 1, uniformly for $k$ within $A$ standard deviations of the mean.
 
 ::: proof

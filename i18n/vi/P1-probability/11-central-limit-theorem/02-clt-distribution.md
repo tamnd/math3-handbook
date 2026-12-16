@@ -1,7 +1,7 @@
 ---
 title: Hội tụ theo phân phối
 source: content/P1-probability/11-central-limit-theorem/02-clt-distribution.md
-source_hash: "179d4320"
+source_hash: "5997d351"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Mỗi số thực $x$ nằm trong một khoảng $[x_j, x_{j+1}]$. Cả $F_n$ v�
 $$ F_n(x) - F(x) \le F_n(x_{j+1}) - F(x_j) = F_n(x_{j+1}) - F(x_{j+1}) + \frac1k , $$
 $$ F_n(x) - F(x) \ge F_n(x_j) - F(x_{j+1}) = F_n(x_j) - F(x_j) - \frac1k . $$
 Đặt $m_n = \max_{0 \le j \le k} |F_n(x_j) - F(x_j)|$. Hai dòng trên cho $|F_n(x) - F(x)| \le m_n + \frac1k$ với mọi $x$. Giá trị lớn nhất $m_n$ lấy trên một tập hữu hạn điểm, và mỗi số hạng tiến về 0, nên $m_n \to 0$. Do đó $\sup_x |F_n(x) - F(x)| \le \frac2k$ với mọi $n$ đủ lớn. Vì $k$ tùy ý, cận trên đúng tiến về 0.
+:::
+
+::: lean prop:clt-polya
 :::
 
 Với định lý giới hạn trung tâm, điều này có nghĩa là $|\mathbb{P}(Z_n \le x) - \Phi(x)|$ trở nên nhỏ cùng lúc với mọi $x$. Vậy $\mathbb{P}(a < Z_n \le b) \to \Phi(b) - \Phi(a)$ ngay cả khi $a$ và $b$ thay đổi theo $n$. Xấp xỉ chuẩn @eq:clt-approx dùng điều này. @sec:clt-berry-esseen cho một tốc độ cho cận trên đúng.

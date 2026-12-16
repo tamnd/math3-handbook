@@ -1,7 +1,7 @@
 ---
 title: Một chứng minh bằng hàm sinh mômen
 source: content/P1-probability/11-central-limit-theorem/05-clt-mgf-proof.md
-source_hash: "0390b249"
+source_hash: "98348b7a"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ M_Y\Big(\frac{t}{\sqrt n}\Big) = 1 + \frac{c_n}{n} , \qquad c_n = \frac{t^2}{
 Vì $\frac{t}{\sqrt n} \to 0$, ta có $c_n \to \frac{t^2}{2}$. Theo @lem:clt-exp-limit, $M_{Z_n}(t) \to e^{t^2/2}$.
 
 Bước 4: kết luận. Theo @prop:mgf-normal, $e^{t^2/2}$ là hàm sinh mômen của phân phối chuẩn tắc. Định lý liên tục (@thm:mgf-continuity) cho $Z_n \xrightarrow{d} Z$. Giới hạn $\Phi$ liên tục, nên sự hội tụ đúng tại mọi $x$, và định lý Pólya (@prop:clt-polya) làm cho nó đều.
+:::
+
+::: lean thm:clt-mgf
 :::
 
 Chứng minh chỉ dùng $M_Y'(0) = 0$ và $M_Y''(0) = 1$, nên nó chỉ dùng kỳ vọng và phương sai. Đây là lý do giới hạn như nhau với mọi phân phối. Sự tồn tại của hàm sinh mômen là một điều kiện kỹ thuật, và @sec:clt-general loại bỏ nó.

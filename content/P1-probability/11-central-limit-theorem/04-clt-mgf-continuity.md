@@ -12,6 +12,9 @@ $$ M_{Z_n}(t) \to M_Z(t) \quad \text{for each } t \in (-t_0, t_0) . $$
 Then $Z_n \xrightarrow{d} Z$.
 :::
 
+::: lean thm:mgf-continuity
+:::
+
 The proof needs a compactness theorem for distribution functions, Helly's selection theorem, and it belongs to Volume P3. Curtiss gave it in 1942 [@curtiss1942], and Billingsley's book has a complete proof [@billingsley1995]. We describe its two ideas.
 
 1. No mass escapes. Fix $0 < s < t_0$. By Markov's inequality applied to $e^{sZ_n}$ and to $e^{-sZ_n}$,

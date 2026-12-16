@@ -1,7 +1,7 @@
 ---
 title: Định lý de Moivre và Laplace
 source: content/P1-probability/11-central-limit-theorem/03-clt-de-moivre.md
-source_hash: "3b91a757"
+source_hash: "4c66e5d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $S_n$ có phân phối nhị thức với các tham số $n$ và $p \in (0, 
 1. Dạng địa phương. Với mọi $A > 0$,
 $$ \max_{k \,:\, |x_k| \le A} \Big| \frac{\sqrt{npq} \; \mathbb{P}(S_n = k)}{\varphi(x_k)} - 1 \Big| \to 0 \quad \text{khi } n \to \infty . $$ {#eq:clt-local}
 2. Dạng tích phân. Với mọi $a < b$, $\mathbb{P}(a \le Z_n \le b) \to \Phi(b) - \Phi(a)$. Với mọi số thực $x$, $\mathbb{P}(Z_n \le x) \to \Phi(x)$.
+:::
+
+::: lean thm:de-moivre-laplace
 :::
 
 Dạng địa phương nói rằng $\mathbb{P}(S_n = k) \approx \frac{1}{\sqrt{npq}} \varphi(x_k)$: cột tại $k$ có chiều cao gần bằng mật độ chuẩn với kỳ vọng $np$ và phương sai $npq$. Tỉ số của hai đại lượng tiến về 1, đều theo $k$ trong phạm vi $A$ độ lệch chuẩn quanh kỳ vọng.

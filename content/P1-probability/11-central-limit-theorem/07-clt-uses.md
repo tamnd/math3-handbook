@@ -20,6 +20,9 @@ $$ \mathbb{P}(a \le S_n \le b) = F_n(x_b) - F_n(x_{a-1}) . $$
 By @thm:de-moivre-laplace and Pólya's theorem (@prop:clt-polya), $\varepsilon_n = \sup_x |F_n(x) - \Phi(x)| \to 0$. The two arguments of $\Phi$ in $N_n(a, b)$ are $x_b + \frac h2$ and $x_{a-1} + \frac h2$. The derivative of $\Phi$ is $\varphi \le \frac{1}{\sqrt{2\pi}} < \frac12$, so a shift by $\frac h2$ changes $\Phi$ by less than $\frac h4$. Thus the difference in the statement is at most $2\varepsilon_n + \frac h2$, for all $a \le b$, and this tends to 0.
 :::
 
+::: lean prop:normal-approximation-binomial
+:::
+
 The proposition proves that the correction does no harm. Its value lies in the size of the error. When $p = \frac12$, the error with the correction is of the order $\frac1n$, while the error without it is of the order $\frac{1}{\sqrt n}$. For other $p$ the correction removes the error of the order $\frac{1}{\sqrt n}$ that comes from the boxes, and it leaves the one that comes from the skew. The same correction applies to each variable with integer values, such as a Poisson count or a sum of dice.
 
 ::: figure fig:clt-continuity-correction {fig=p1-continuity-correction width=1}

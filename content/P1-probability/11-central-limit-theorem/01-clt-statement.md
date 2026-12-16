@@ -13,6 +13,9 @@ Let $X_1, X_2, \ldots$ be i.i.d. with the mean $\mu$ and the variance $\sigma^2 
 $$ Z_n = \frac{S_n - n\mu}{\sigma \sqrt n} = \frac{\sqrt n \, (\overline{X}_n - \mu)}{\sigma} . $$ {#eq:clt-standardized}
 :::
 
+::: lean def:standardized-sum
+:::
+
 The two forms are equal because $S_n - n\mu = n(\overline{X}_n - \mu)$. The rules for the mean and the variance of $aX + b$ (@prop:variance-formula) give
 $$ \mathbb{E}[Z_n] = \frac{\mathbb{E}[S_n] - n\mu}{\sigma\sqrt n} = 0 , \qquad \operatorname{Var}(Z_n) = \frac{\operatorname{Var}(S_n)}{\sigma^2 n} = 1 . $$
 So each $Z_n$ has the mean 0 and the variance 1, the same as the standard normal law. The central limit theorem says that the whole law of $Z_n$ comes close to the standard normal law:
