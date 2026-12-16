@@ -1,0 +1,12 @@
+key: richardson1953
+type: article
+authors: [M. Richardson]
+title: Solutions of irreflexive relations
+journal: Annals of Mathematics
+volume: 58
+number: 3
+year: 1953
+pages: 573-590
+doi: 10.2307/1969755
+open: false
+note: Proves that a finite directed graph with no directed cycle of odd length has a kernel, in the language of solutions of games in the sense of von Neumann and Morgenstern.

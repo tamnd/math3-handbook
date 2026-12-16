@@ -1,0 +1,12 @@
+key: moon1966
+type: article
+authors: [J. W. Moon]
+title: On subtournaments of a tournament
+journal: Canadian Mathematical Bulletin
+volume: 9
+number: 3
+year: 1966
+pages: 297-301
+doi: 10.4153/CMB-1966-038-7
+open: true
+note: Proves that each vertex of a strongly connected tournament on n vertices lies on a directed cycle of each length from 3 to n.

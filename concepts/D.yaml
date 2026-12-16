@@ -2140,3 +2140,130 @@
     vi: [các giá trị Grundy]
   home: D11/12-games/05-cgt-sprague-grundy
   prerequisites: [mex, impartial-game, nim-sum]
+# D3 Chapter 9 Directed graphs and tournaments
+- id: directed-acyclic-graph
+  term:
+    en: directed acyclic graph
+    vi: đồ thị có hướng không chu trình
+  forms:
+    en: [directed acyclic graphs, acyclic directed graph, DAG]
+    vi: [các đồ thị có hướng không chu trình, DAG]
+  home: D3/09-directed-graphs/01-dig-basics
+  prerequisites: [directed-graph, graph-cycle]
+- id: topological-order
+  term:
+    en: topological order
+    vi: thứ tự tô pô
+  forms:
+    en: [topological orders, topological sort, topological sorting]
+    vi: [các thứ tự tô pô, sắp xếp tô pô]
+  home: D3/09-directed-graphs/01-dig-basics
+  prerequisites: [directed-acyclic-graph]
+- id: strongly-connected-digraph
+  term:
+    en: strongly connected
+    vi: liên thông mạnh
+  forms:
+    en: [strongly connected directed graph, strongly connected directed graphs, strong directed graph]
+    vi: [đồ thị có hướng liên thông mạnh]
+  home: D3/09-directed-graphs/02-dig-strong
+  prerequisites: [directed-graph, walk]
+- id: strong-component
+  term:
+    en: strong component
+    vi: thành phần liên thông mạnh
+  forms:
+    en: [strong components, strongly connected component, strongly connected components]
+    vi: [các thành phần liên thông mạnh]
+  home: D3/09-directed-graphs/02-dig-strong
+  prerequisites: [strongly-connected-digraph]
+- id: condensation-of-digraph
+  term:
+    en: condensation
+    vi: đồ thị co
+  forms:
+    en: [condensations, condensation of a directed graph]
+    vi: [đồ thị co của đồ thị có hướng]
+  home: D3/09-directed-graphs/02-dig-strong
+  prerequisites: [strong-component, directed-acyclic-graph]
+- id: strong-orientation
+  term:
+    en: strong orientation
+    vi: định hướng mạnh
+  forms:
+    en: [strong orientations]
+    vi: [các định hướng mạnh]
+  home: D3/09-directed-graphs/02-dig-strong
+  prerequisites: [graph-orientation, strongly-connected-digraph, k-edge-connected-graph]
+- id: tournament
+  term:
+    en: tournament
+    vi: giải đấu
+  forms:
+    en: [tournaments]
+    vi: [các giải đấu]
+  home: D3/09-directed-graphs/03-dig-tournaments
+  prerequisites: [graph-orientation, complete-graph]
+- id: transitive-tournament
+  term:
+    en: transitive tournament
+    vi: giải đấu bắc cầu
+  forms:
+    en: [transitive tournaments]
+    vi: [các giải đấu bắc cầu]
+  home: D3/09-directed-graphs/03-dig-tournaments
+  prerequisites: [tournament]
+- id: king-of-tournament
+  term:
+    en: king
+    vi: vua
+  forms:
+    en: [kings, king of a tournament]
+    vi: [các vua, vua của giải đấu]
+  home: D3/09-directed-graphs/04-dig-kings-scores
+  prerequisites: [tournament]
+- id: score-sequence
+  term:
+    en: score sequence
+    vi: dãy điểm
+  forms:
+    en: [score sequences]
+    vi: [các dãy điểm]
+  home: D3/09-directed-graphs/04-dig-kings-scores
+  prerequisites: [tournament, out-degree]
+- id: eulerian-digraph
+  term:
+    en: Eulerian directed graph
+    vi: đồ thị có hướng Euler
+  forms:
+    en: [Eulerian directed graphs, Eulerian digraph]
+    vi: [các đồ thị có hướng Euler]
+  home: D3/09-directed-graphs/06-dig-de-bruijn
+  prerequisites: [directed-graph, eulerian-circuit, in-degree, out-degree]
+- id: de-bruijn-graph
+  term:
+    en: de Bruijn graph
+    vi: đồ thị de Bruijn
+  forms:
+    en: [de Bruijn graphs]
+    vi: [các đồ thị de Bruijn]
+  home: D3/09-directed-graphs/06-dig-de-bruijn
+  prerequisites: [directed-graph, word]
+- id: de-bruijn-sequence
+  term:
+    en: de Bruijn sequence
+    vi: dãy de Bruijn
+  forms:
+    en: [de Bruijn sequences]
+    vi: [các dãy de Bruijn]
+  home: D3/09-directed-graphs/06-dig-de-bruijn
+  prerequisites: [word, de-bruijn-graph, eulerian-digraph]
+- id: semi-kernel
+  term:
+    en: semi-kernel
+    vi: nửa nhân
+  forms:
+    en: [semi-kernels]
+    vi: [các nửa nhân]
+  home: D3/09-directed-graphs/07-dig-kernels
+  prerequisites: [digraph-kernel, independent-set]

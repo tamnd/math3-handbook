@@ -1,0 +1,11 @@
+key: gallai1968
+type: incollection
+authors: [T. Gallai]
+title: On directed paths and circuits
+booktitle: Theory of Graphs (Proceedings of the Colloquium held at Tihany, Hungary, 1966)
+editors: [P. Erdős, G. Katona]
+publisher: Academic Press
+year: 1968
+pages: 115-118
+open: false
+note: Proves that every orientation of a graph with chromatic number k has a directed path with k vertices.

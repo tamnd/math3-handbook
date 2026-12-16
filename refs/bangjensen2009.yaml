@@ -1,0 +1,12 @@
+key: bangjensen2009
+type: book
+authors: [Jørgen Bang-Jensen, Gregory Z. Gutin]
+title: "Digraphs: Theory, Algorithms and Applications"
+edition: 2
+series: Springer Monographs in Mathematics
+publisher: Springer
+year: 2009
+isbn: 978-1-84800-997-4
+doi: 10.1007/978-1-84800-998-1
+open: false
+note: A long reference on directed graphs, with chapters on acyclic graphs, strong connectivity, tournaments and their generalizations, Hamiltonian cycles and kernels.

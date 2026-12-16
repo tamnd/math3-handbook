@@ -1,0 +1,5 @@
+title: Directed graphs and tournaments
+budget: 30
+concepts: [directed-acyclic-graph, topological-order, strongly-connected-digraph, strong-component, condensation-of-digraph, strong-orientation, tournament, transitive-tournament, king-of-tournament, score-sequence, eulerian-digraph, de-bruijn-graph, de-bruijn-sequence, semi-kernel]
+figures: [d3-dig-opening, d3-dig-topological, d3-dig-condensation, d3-dig-robbins, d3-dig-redei, d3-dig-camion, d3-dig-king, d3-dig-landau, d3-dig-gallai-roy, d3-dig-de-bruijn]
+sources: [kahn1962, tarjan1972, robbins1939, redei1934, camion1959, moon1966, landau1953, gallai1968, roy1967, stanley1973, debruijn1946, richardson1953, chvatal1974, bangjensen2009, west2001, cormen2022]

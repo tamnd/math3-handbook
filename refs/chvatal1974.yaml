@@ -1,0 +1,13 @@
+key: chvatal1974
+type: incollection
+authors: [V. Chvátal, L. Lovász]
+title: Every directed graph has a semi-kernel
+booktitle: Hypergraph Seminar
+series: Lecture Notes in Mathematics
+volume: 411
+publisher: Springer
+year: 1974
+pages: 175
+doi: 10.1007/BFb0066192
+open: false
+note: A one-page paper. Proves by induction on the number of vertices that every directed graph has an independent set from which each other vertex can be reached by a directed path of length at most 2.

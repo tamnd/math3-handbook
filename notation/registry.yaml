@@ -1685,6 +1685,8 @@ symbols:
     local:
       - meaning: the open ball of radius r around a point x of a metric space; B(X) is the space of the bounded real functions on a set X, with the uniform distance
         scope: N3
+      - meaning: the de Bruijn graph B(k, n), whose vertices are the words of length n - 1 over k letters
+        scope: D3/09-directed-graphs
   - latex: '\overline{B}(\mathbf{a}, r)'
     meaning: the closed ball of radius r around a point a of R^n
     concept: closed-ball
@@ -1713,6 +1715,9 @@ symbols:
     meaning: the length of the polygon inscribed in a curve with corners at the points of a partition P
     concept: arc-length
     volume: N2
+    local:
+      - scope: D3/09-directed-graphs
+        meaning: the largest length of a directed path of D, in arcs
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame

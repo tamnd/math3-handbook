@@ -1,0 +1,12 @@
+key: roy1967
+type: article
+authors: [B. Roy]
+title: "Nombre chromatique et plus longs chemins d'un graphe"
+journal: Revue Française d'Informatique et de Recherche Opérationnelle
+volume: 1
+number: 5
+year: 1967
+pages: 129-132
+doi: 10.1051/m2an/1967010501291
+open: true
+note: Proves independently of Gallai that the chromatic number of a graph is one more than the least, over its orientations, of the length of a longest directed path.
