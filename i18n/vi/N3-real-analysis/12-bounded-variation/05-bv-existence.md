@@ -1,7 +1,7 @@
 ---
 title: Sự tồn tại và các tính chất
 source: content/N3-real-analysis/12-bounded-variation/05-bv-existence.md
-source_hash: "1d6759b9"
+source_hash: "a3447ad3"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ $$ \int_a^b f \, d\alpha + \int_a^b \alpha \, df = f(b) \alpha(b) - f(a) \alpha(
 ::: proof
 Cho $P = \{x_0, \dots, x_m\}$ với các điểm đánh dấu $t_i$, và đặt $t_0 = a$ và $t_{m+1} = b$. Ta gom các số hạng của $S(\alpha, f, P, t) = \sum_{i = 1}^{m} \alpha(t_i) \big( f(x_i) - f(x_{i-1}) \big)$ theo các giá trị $f(x_i)$, một phép lấy tổng từng phần:
 $$ f(b) \alpha(b) - f(a) \alpha(a) - S(\alpha, f, P, t) = \sum_{i = 0}^{m} f(x_i) \big( \alpha(t_{i+1}) - \alpha(t_i) \big) . $$
-Để kiểm tra điều này, lưu ý rằng $f(x_0) = f(a)$ và $f(x_m) = f(b)$, rồi so sánh các hệ số của mỗi $f(x_i)$ ở hai vế. Các điểm $a = t_0 \le t_1 \le \dots \le t_{m+1} = b$ tạo thành một phân hoạch $Q$ của $[a, b]$, sau khi ta bỏ các điểm lặp lại, vốn cho các số hạng bằng không. Điểm $x_i$ nằm trong $[t_i, t_{i+1}]$, nên nó là một điểm đánh dấu, và vế phải là $S(f, \alpha, Q, x)$. Vì $t_{i+1} - t_i \le x_{i+1} - x_{i-1}$, đường kính của $Q$ nhiều nhất bằng hai lần đường kính của $P$. Khi đường kính của $P$ dần tới $0$, đường kính của $Q$ cũng vậy, và vế phải dần tới $\int f \, d\alpha$. Vậy các tổng $S(\alpha, f, P, t)$ dần tới $f(b) \alpha(b) - f(a) \alpha(a) - \int f \, d\alpha$.
+Để kiểm tra điều này, lưu ý rằng $f(x_0) = f(a)$ và $f(x_m) = f(b)$, rồi so sánh các hệ số của mỗi $f(x_i)$ ở hai vế. Các điểm $a = t_0 \le t_1 \le \dots \le t_{m+1} = b$ tạo thành một phân hoạch $Q$ của $[a, b]$, sau khi ta bỏ các điểm lặp lại, vốn cho các số hạng bằng không. Điểm $x_i$ nằm trong $[t_i, t_{i+1}]$, nên nó là một điểm đánh dấu, và vế phải là $S(f, \alpha, Q, x)$. Vì $t_{i+1} - t_i \le x_{i+1} - x_{i-1}$ với $1 \le i \le m - 1$, còn $t_1 - t_0 \le x_1 - x_0$ và $t_{m+1} - t_m \le x_m - x_{m-1}$, đường kính của $Q$ nhiều nhất bằng hai lần đường kính của $P$. Khi đường kính của $P$ dần tới $0$, đường kính của $Q$ cũng vậy, và vế phải dần tới $\int f \, d\alpha$. Vậy các tổng $S(\alpha, f, P, t)$ dần tới $f(b) \alpha(b) - f(a) \alpha(a) - \int f \, d\alpha$.
 :::
 
 Với $f$ và $\alpha$ tăng và $f(a) = \alpha(a) = 0$, công thức là một phát biểu về diện tích (@fig:bv-parts). Đường cong $t \mapsto (\alpha(t), f(t))$ cắt hình chữ nhật $[0, \alpha(b)] \times [0, f(b)]$ thành hai phần. Phần nằm dưới đường cong có diện tích $\int f \, d\alpha$, và phần nằm bên trái nó có diện tích $\int \alpha \, df$.
