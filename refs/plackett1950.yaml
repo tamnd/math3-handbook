@@ -1,0 +1,12 @@
+key: plackett1950
+type: article
+authors: [R. L. Plackett]
+title: "Some theorems in least squares"
+journal: Biometrika
+volume: 37
+number: 1-2
+year: 1950
+pages: 149-157
+doi: 10.1093/biomet/37.1-2.149
+open: false
+note: Proves the main theorems of least squares in matrix form, and gives the formulas to update the estimate when observations are added.

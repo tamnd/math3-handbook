@@ -1,0 +1,12 @@
+key: cochran1934
+type: article
+authors: [W. G. Cochran]
+title: "The distribution of quadratic forms in a normal system, with applications to the analysis of covariance"
+journal: Mathematical Proceedings of the Cambridge Philosophical Society
+volume: 30
+number: 2
+year: 1934
+pages: 178-191
+doi: 10.1017/S0305004100016595
+open: false
+note: Shows that quadratic forms in independent standard normal variables whose ranks add to the number of variables are independent and chi-squared, and applies this to the analysis of covariance.

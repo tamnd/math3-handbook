@@ -1,0 +1,12 @@
+key: white1980
+type: article
+authors: [Halbert White]
+title: "A heteroskedasticity-consistent covariance matrix estimator and a direct test for heteroskedasticity"
+journal: Econometrica
+volume: 48
+number: 4
+year: 1980
+pages: 817-838
+doi: 10.2307/1912934
+open: false
+note: Proves that the sandwich estimator of the covariance of least squares is consistent under unequal error variances, and gives a test for unequal variances.

@@ -1,0 +1,12 @@
+key: working1929
+type: article
+authors: [Holbrook Working, Harold Hotelling]
+title: "Applications of the theory of error to the interpretation of trends"
+journal: Journal of the American Statistical Association
+volume: 24
+number: 165A
+year: 1929
+pages: 73-85
+doi: 10.1080/01621459.1929.10506274
+open: false
+note: Gives a confidence band for the whole of a fitted regression line, the band now named after the two authors.

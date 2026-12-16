@@ -1,0 +1,12 @@
+key: plackett1949
+type: article
+authors: [R. L. Plackett]
+title: "A historical note on the method of least squares"
+journal: Biometrika
+volume: 36
+number: 3-4
+year: 1949
+pages: 458-460
+doi: 10.1093/biomet/36.3-4.458
+open: false
+note: Compares the work of Gauss and Markov on least squares, and argues that Markov added nothing essential to the theorem of Gauss on minimum variance.

@@ -1,0 +1,11 @@
+key: seber2003
+type: book
+authors: [George A. F. Seber, Alan J. Lee]
+title: Linear Regression Analysis
+edition: 2
+publisher: Wiley
+address: Hoboken
+year: 2003
+doi: 10.1002/9780471722199
+open: false
+note: A full treatment of the linear model, with quadratic forms, the F test of a linear hypothesis, simultaneous intervals and generalized least squares.

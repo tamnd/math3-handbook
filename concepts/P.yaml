@@ -1998,3 +1998,115 @@
     en: [randomized block designs, block design, blocking]
   home: P2/11-analysis-of-variance/06-anova-blocks
   prerequisites: [two-way-anova, f-test]
+- id: normal-linear-model
+  term:
+    en: normal linear model
+    vi: mô hình tuyến tính chuẩn
+  forms:
+    en: [normal linear models, Gaussian linear model, Gaussian linear models]
+  home: P2/12-normal-linear-model/01-nlm-model
+  prerequisites: [linear-regression-model, multivariate-normal-distribution]
+- id: linear-unbiased-estimator
+  term:
+    en: linear unbiased estimator
+    vi: ước lượng tuyến tính không chệch
+  forms:
+    en: [linear unbiased estimators]
+  home: P2/12-normal-linear-model/02-nlm-linear-unbiased
+  prerequisites: [linear-regression-model, unbiased-estimator]
+- id: best-linear-unbiased-estimator
+  term:
+    en: best linear unbiased estimator
+    vi: ước lượng tuyến tính không chệch tốt nhất
+  forms:
+    en: [best linear unbiased estimators, BLUE]
+  home: P2/12-normal-linear-model/02-nlm-linear-unbiased
+  prerequisites: [linear-unbiased-estimator]
+- id: estimable-function
+  term:
+    en: estimable function
+    vi: hàm ước lượng được
+  forms:
+    en: [estimable functions, estimable]
+  home: P2/12-normal-linear-model/02-nlm-linear-unbiased
+  prerequisites: [linear-unbiased-estimator, row-space]
+- id: gauss-markov-theorem
+  term:
+    en: Gauss-Markov theorem
+    vi: định lý Gauss-Markov
+  forms:
+    en: [theorem of Gauss and Markov]
+  home: P2/12-normal-linear-model/03-nlm-gauss-markov
+  prerequisites: [best-linear-unbiased-estimator, least-squares-estimator]
+- id: generalized-least-squares
+  term:
+    en: generalized least squares
+    vi: bình phương tối thiểu tổng quát
+  forms:
+    en: [GLS, generalized least squares estimator, Aitken estimator]
+  home: P2/12-normal-linear-model/04-nlm-gls
+  prerequisites: [least-squares-estimator, covariance-matrix, positive-definite]
+- id: weighted-least-squares
+  term:
+    en: weighted least squares
+    vi: bình phương tối thiểu có trọng số
+  forms:
+    en: [WLS, weighted least squares estimator]
+  home: P2/12-normal-linear-model/04-nlm-gls
+  prerequisites: [generalized-least-squares]
+- id: noncentral-chi-squared-distribution
+  term:
+    en: noncentral chi-squared distribution
+    vi: phân phối khi bình phương không trung tâm
+  forms:
+    en: [noncentral chi-squared distributions, noncentral chi-squared law, noncentrality parameter]
+  home: P2/12-normal-linear-model/05-nlm-quadratic-forms
+  prerequisites: [chi-squared-distribution, multivariate-normal-distribution]
+- id: noncentral-f-distribution
+  term:
+    en: noncentral F distribution
+    vi: phân phối F không trung tâm
+  forms:
+    en: [noncentral F distributions, noncentral F law]
+  home: P2/12-normal-linear-model/05-nlm-quadratic-forms
+  prerequisites: [noncentral-chi-squared-distribution, f-distribution]
+- id: cochran-theorem
+  term:
+    en: "Cochran's theorem"
+    vi: định lý Cochran
+  forms:
+    en: [Cochran theorem]
+  home: P2/12-normal-linear-model/06-nlm-cochran
+  prerequisites: [quadratic-form, projection-matrix, chi-squared-distribution]
+- id: general-linear-hypothesis
+  term:
+    en: general linear hypothesis
+    vi: giả thuyết tuyến tính tổng quát
+  forms:
+    en: [general linear hypotheses, linear hypothesis, linear hypotheses]
+  home: P2/12-normal-linear-model/07-nlm-f-test
+  prerequisites: [normal-linear-model, f-distribution, likelihood-ratio-test]
+- id: confidence-ellipsoid
+  term:
+    en: confidence ellipsoid
+    vi: ellipsoid tin cậy
+  forms:
+    en: [confidence ellipsoids, confidence ellipse, confidence ellipses]
+  home: P2/12-normal-linear-model/08-nlm-ellipsoids
+  prerequisites: [confidence-interval, normal-linear-model, f-distribution]
+- id: working-hotelling-band
+  term:
+    en: Working-Hotelling band
+    vi: dải Working-Hotelling
+  forms:
+    en: [Working-Hotelling bands, confidence band for the regression line]
+  home: P2/12-normal-linear-model/08-nlm-ellipsoids
+  prerequisites: [confidence-ellipsoid]
+- id: sandwich-estimator
+  term:
+    en: sandwich estimator
+    vi: ước lượng sandwich
+  forms:
+    en: [sandwich estimators, sandwich standard errors, heteroscedasticity-consistent standard errors]
+  home: P2/12-normal-linear-model/09-nlm-robustness
+  prerequisites: [least-squares-estimator, covariance-matrix, hat-value]

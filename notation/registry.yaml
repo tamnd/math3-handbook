@@ -3557,3 +3557,28 @@ symbols:
     meaning: the interaction of the cell (i, j) of a two-way layout
     concept: interaction-effect
     volume: P2
+  # P2 Statistics, Chapter 12
+  - latex: '\hat{\sigma}^2'
+    meaning: the maximum likelihood estimator RSS/n of the error variance in the normal linear model
+    concept: normal-linear-model
+    volume: P2
+  - latex: '\hat{\boldsymbol{\beta}}_{\mathrm{GLS}}'
+    meaning: the generalized least squares estimator (X^T V^{-1} X)^{-1} X^T V^{-1} Y
+    concept: generalized-least-squares
+    volume: P2
+  - latex: 's_V^2'
+    meaning: the unbiased estimator of sigma^2 from the generalized least squares residuals
+    concept: generalized-least-squares
+    volume: P2
+  - latex: '\operatorname{RSS}_0'
+    meaning: the residual sum of squares of the model reduced by a linear hypothesis
+    concept: general-linear-hypothesis
+    volume: P2
+  - latex: 'P_0'
+    meaning: the hat matrix of the reduced model of a linear hypothesis
+    concept: general-linear-hypothesis
+    volume: P2
+  - latex: '\hat V'
+    meaning: the sandwich estimator of the covariance of the least squares estimator
+    concept: sandwich-estimator
+    volume: P2

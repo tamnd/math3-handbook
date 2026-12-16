@@ -1,0 +1,11 @@
+key: rao1973
+type: book
+authors: [C. Radhakrishna Rao]
+title: Linear Statistical Inference and Its Applications
+edition: 2
+publisher: Wiley
+address: New York
+year: 1973
+doi: 10.1002/9780470316436
+open: false
+note: A classic graduate text; Chapter 4 treats least squares, estimable functions, the Gauss-Markov theorem and tests of linear hypotheses.

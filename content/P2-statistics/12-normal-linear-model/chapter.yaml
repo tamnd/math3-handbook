@@ -1,0 +1,5 @@
+title: "The normal linear model: Gauss-Markov and Cochran"
+budget: 36
+concepts: [normal-linear-model, linear-unbiased-estimator, best-linear-unbiased-estimator, estimable-function, gauss-markov-theorem, generalized-least-squares, weighted-least-squares, noncentral-chi-squared-distribution, noncentral-f-distribution, cochran-theorem, general-linear-hypothesis, confidence-ellipsoid, working-hotelling-band, sandwich-estimator]
+figures: [p2-nlm-opening, p2-nlm-gauss-markov, p2-nlm-gls, p2-nlm-quadratic-form, p2-nlm-cochran, p2-nlm-noncentral, p2-nlm-f-power, p2-nlm-ellipsoid, p2-nlm-working-hotelling, p2-nlm-sandwich]
+sources: [gauss1809, gauss1995, neyman1934, plackett1949, plackett1950, miller2026g, aitken1936, fisher1925, cochran1934, working1929, scheffe1953, white1980, seber2003, rao1973, lehmann1998]
