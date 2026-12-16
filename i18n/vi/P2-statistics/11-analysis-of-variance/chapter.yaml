@@ -1,0 +1,9 @@
+title: "Phân tích phương sai"
+budget: 32
+concepts: [one-way-anova, treatment-effect, between-group-sum-of-squares, within-group-sum-of-squares, mean-square, anova-table, f-test, contrast, tukey-method, scheffe-method, two-way-anova, interaction-effect, balanced-design, randomized-block-design]
+figures: [p2-anova-opening, p2-anova-decomposition, p2-anova-geometry, p2-anova-f-null, p2-anova-power, p2-anova-contrasts, p2-anova-scheffe, p2-anova-interaction, p2-anova-two-way-table, p2-anova-blocks, p2-anova-residuals, p2-anova-ranks]
+sources: [fisher1918, fisher1925, fisher1935, snedecor1934, miller2026v, miller2026f, tukey1949, scheffe1953, krishnan1997]
+source: content/P2-statistics/11-analysis-of-variance/chapter.yaml
+source_hash: "f244642a"
+translator: agent
+reviewed_by: ""
