@@ -139,7 +139,7 @@ The first two parts are the orthogonality of @prop:cross-orthogonal, which Mathl
 open Matrix
 
 example (T N : Fin 3 → ℝ) (hT : T ⬝ᵥ T = 1) (hN : N ⬝ᵥ N = 1) (hTN : T ⬝ᵥ N = 0) :
-    (T ×₃ N) ⬝ᵥ T = 0 ∧ (T ×₃ N) ⬝ᵥ N = 0 ∧ (T ×₃ N) ⬝ᵥ (T ×₃ N) = 1 := by
+    (T ⨯₃ N) ⬝ᵥ T = 0 ∧ (T ⨯₃ N) ⬝ᵥ N = 0 ∧ (T ⨯₃ N) ⬝ᵥ (T ⨯₃ N) = 1 := by
   refine ⟨?_, ?_, ?_⟩
   · rw [dotProduct_comm]
     exact dot_self_cross T N

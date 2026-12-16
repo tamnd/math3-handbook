@@ -70,13 +70,13 @@ The curve $(\cosh t, \sinh t, t)$ has the arc length $s = \sqrt{2}\sinh t$ from 
 :::
 
 ::: exercise exr:scv-lean {level=2 lean=true}
-In Mathlib, `u ⬝ᵥ v` is the dot product of vectors `Fin 3 → ℝ`, and `u ×₃ v` is their cross product. Complete the proof that the binormal $\mathbf{T} \times \mathbf{N}$ of an orthonormal pair is a unit vector orthogonal to both.
+In Mathlib, `u ⬝ᵥ v` is the dot product of vectors `Fin 3 → ℝ`, and `u ⨯₃ v` is their cross product. Complete the proof that the binormal $\mathbf{T} \times \mathbf{N}$ of an orthonormal pair is a unit vector orthogonal to both.
 
 ```lean
 open Matrix
 
 example (T N : Fin 3 → ℝ) (hT : T ⬝ᵥ T = 1) (hN : N ⬝ᵥ N = 1) (hTN : T ⬝ᵥ N = 0) :
-    (T ×₃ N) ⬝ᵥ T = 0 ∧ (T ×₃ N) ⬝ᵥ N = 0 ∧ (T ×₃ N) ⬝ᵥ (T ×₃ N) = 1 := by
+    (T ⨯₃ N) ⬝ᵥ T = 0 ∧ (T ⨯₃ N) ⬝ᵥ N = 0 ∧ (T ⨯₃ N) ⬝ᵥ (T ⨯₃ N) = 1 := by
   sorry
 ```
 
