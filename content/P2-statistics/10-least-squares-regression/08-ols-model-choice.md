@@ -10,7 +10,7 @@ Adding a column to $X$ enlarges the column space, and the projection onto a larg
 
 @fig:ols-overfit shows 15 simulated points from the curve $\sin(\pi x)$ with noise of the standard deviation $0.3$, fitted by polynomials of the degrees 0 to 9. The training error falls from $0.48$ at degree 0 to $0.011$ at degree 9. The polynomial of degree 9 bends to follow single points, and between them it swings far from the curve. Fitting the noise in this way is called overfitting.
 
-::: figure fig:ols-overfit {fig=p2-ols-overfit width=1}
+::: figure fig:ols-overfit {fig=p2-ols-overfit width=0.8}
 Fifteen simulated points with $y = \sin(\pi x) + 0.3z$. (a) The least squares polynomials of degrees 1, 3 and 9. (b) The training error $\frac{\operatorname{RSS}}{n}$ and the leave-one-out error CV against the degree. The training error falls; CV is smallest at degree 3.
 :::
 
@@ -61,17 +61,17 @@ for i, e := range m.Resid {
 return sum / float64(m.N)
 ```
 
-The test of the package compares this with `BruteLOOCV`, which refits the model $n$ times, on five random designs. The two agree to rounding error, and the shortcut costs one fit instead of $n$.
+A test of the package checks it against `BruteLOOCV`, which refits the model $n$ times.
 
 ::: example ex:ols-spring-cv (Cross-validation for the spring)
 For the spring, the residuals are $-0.2, -0.1, 1.0, -0.9, 0.2$ and the hat values are $0.6, 0.3, 0.2, 0.3, 0.6$. The prediction errors without each point are $-0.5, -0.143, 1.25, -1.286, 0.5$, and $\operatorname{CV} = 0.747$. The training error is $\frac{1.9}{5} = 0.38$, about half as large. The end points have small residuals but large prediction errors, because the line follows them.
 :::
 
-In @fig:ols-overfit, CV falls to its smallest value $0.045$ at degree 3 and rises to $0.87$ at degree 9. It does not rise steadily: at degree 8 it is $0.107$, a reminder that CV is itself a noisy estimate. A common practice picks the smallest model whose CV is close to the minimum. Cross-validation also chooses the $\lambda$ of ridge regression, with the hat matrix $X(X^{\mathsf T}X + \lambda I)^{-1}X^{\mathsf T}$ in place of $H$.
+In @fig:ols-overfit, CV falls to its smallest value $0.045$ at degree 3 and rises to $0.87$ at degree 9. It does not rise steadily: at degree 8 it is $0.107$, a reminder that CV is itself a noisy estimate. Cross-validation also chooses the $\lambda$ of ridge regression, with the hat matrix $X(X^{\mathsf T}X + \lambda I)^{-1}X^{\mathsf T}$ in place of $H$.
 
 ## Resampling
 
-When the errors are not normal, or the statistic is not linear, the laws of @sec:ols-inference may not hold. Resampling estimates the law of $\hat{\boldsymbol{\beta}}$ from the data. In the bootstrap of pairs, draw $n$ rows of $(X, \mathbf{y})$ at random with replacement, refit, and repeat many times; the spread of the refitted coefficients estimates their standard errors. In the bootstrap of residuals, keep $X$ fixed and form new responses $\hat{\mathbf{y}} + \mathbf{e}^*$, where $\mathbf{e}^*$ draws $n$ residuals with replacement. The first method is valid when the variances are unequal. The second uses the model more fully, and needs equal variances. Chapter 9 treats the bootstrap in general.
+When the errors are not normal, resampling estimates the law of $\hat{\boldsymbol{\beta}}$ from the data. In the bootstrap of pairs, draw $n$ rows of $(X, \mathbf{y})$ at random with replacement, refit, and repeat many times; the spread of the refitted coefficients estimates their standard errors. In the bootstrap of residuals, keep $X$ fixed and form new responses $\hat{\mathbf{y}} + \mathbf{e}^*$, where $\mathbf{e}^*$ draws $n$ residuals with replacement. The first method allows unequal variances; the second needs equal variances. Chapter 9 treats the bootstrap in general.
 
 ::: pitfall pit:ols-select-then-test (Intervals after choosing a model are too short)
 Suppose we choose the columns of a model by looking at the data. If we then compute the intervals of @sec:ols-inference as if the model had been fixed in advance, the intervals are too short. The search has already favoured columns whose coefficients look large by chance. Report how the model was chosen, or test it on data that the choice did not use.

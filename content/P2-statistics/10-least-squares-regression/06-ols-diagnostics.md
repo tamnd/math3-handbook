@@ -12,18 +12,18 @@ Anscombe constructed four data sets of eleven points each [@anscombe1973]. In al
 Anscombe's four data sets with their common least squares line $y = 3.00 + 0.500x$. (a) A cloud around a line. (b) A smooth curve. (c) A line with one point far from it, ringed. (d) Ten points at one value of $x$ and one point far to the right, ringed.
 :::
 
-Set 1 suits the model. Set 2 needs a squared term, as @ex:ols-anscombe-two showed. In set 3, ten points lie exactly on a line of smaller slope, and one point pulls the fit up. In set 4, the slope is decided by one point: without it, the ten values of $x$ are equal, and no slope can be estimated. The summary numbers cannot tell these cases apart. A plot of the data, and a plot of the residuals against the fitted values or against each regressor, should come before any interval.
+Set 1 suits the model. Set 2 needs a squared term, as @ex:ols-anscombe-two showed. In set 3, ten points lie exactly on a line of smaller slope, and one point pulls the fit up. In set 4, the slope is decided by one point: without it, the ten values of $x$ are equal, and no slope can be estimated. Plot the data, and the residuals against the fitted values, before any interval.
 
 ## Hat values
 
-The fitted value $\hat Y_i = \sum_j h_{ij}Y_j$ is a weighted sum of all the responses. The weight of $Y_i$ in its own fitted value measures how much the point $i$ pulls the fit towards itself.
+The fitted value $\hat Y_i = \sum_j h_{ij}Y_j$ is a weighted sum of the responses. The weight of $Y_i$ in it measures how much the point $i$ pulls the fit towards itself.
 
 ::: definition def:ols-hat-value (Hat value)
 The **hat value** of observation $i$ is the diagonal entry $h_{ii}$ of the hat matrix $H$.
 :::
 
 <!-- mhb:allow W002 the standard name of h_ii in regression -->
-Many books and programs call $h_{ii}$ the leverage of the point. Since $h_{ii} = \frac{\partial \hat Y_i}{\partial Y_i}$, a change of 1 in $Y_i$ moves the fitted value by $h_{ii}$. The hat value depends on $X$ alone and not on the responses.
+Many books and programs call $h_{ii}$ the leverage of the point. Since $h_{ii} = \frac{\partial \hat Y_i}{\partial Y_i}$, a change of 1 in $Y_i$ moves the fitted value by $h_{ii}$. The hat value depends only on $X$, not on the responses.
 
 ::: proposition prop:ols-hat-value-bounds (Bounds for the hat values)
 Let $X$ be an $n \times p$ matrix of rank $p$ with an intercept column. Then
@@ -31,14 +31,14 @@ $$ \frac1n \le h_{ii} \le 1 \quad \text{for each } i , \qquad \sum_{i=1}^n h_{ii
 :::
 
 ::: proof
-The sum is $\operatorname{tr} H = p$, by @prop:ols-hat-properties. Since $H$ is symmetric and idempotent, $h_{ii} = (H^2)_{ii} = \sum_j h_{ij}^2 \ge h_{ii}^2$, so $0 \le h_{ii} \le 1$. The same argument shows that every symmetric idempotent matrix has a nonnegative diagonal. Let $H_1 = \frac1n\mathbf{1}\mathbf{1}^{\mathsf T}$, the projection matrix onto the line of $\mathbf{1}$. Since $\mathbf{1} \in C(X)$, we have $H\mathbf{1} = \mathbf{1}$, so $HH_1 = H_1$, and by symmetry $H_1H = H_1$. Then $(H - H_1)^2 = H - H_1 - H_1 + H_1 = H - H_1$, and $H - H_1$ is symmetric. Its diagonal is nonnegative, so $h_{ii} \ge (H_1)_{ii} = \frac1n$.
+The sum is $\operatorname{tr} H = p$, by @prop:ols-hat-properties. Since $H$ is symmetric and idempotent, $h_{ii} = (H^2)_{ii} = \sum_j h_{ij}^2 \ge h_{ii}^2$, so $0 \le h_{ii} \le 1$. The same argument applied to the symmetric idempotent matrix $H - \frac1n\mathbf{1}\mathbf{1}^{\mathsf T}$ gives $h_{ii} \ge \frac1n$ (@exr:ols-line-hat-values).
 :::
 
 The mean of the hat values is $\frac pn$. A common rule of thumb flags a point with $h_{ii} > \frac{2p}{n}$. For a line, $h_{ii} = \frac1n + \frac{(x_i - \bar x)^2}{S_{xx}}$ by @prop:ols-simple-formulas, so a large hat value means an $x_i$ far from the others. In Anscombe's set 4, ten hat values are $0.1$ and the point at $x = 19$ has $h_{ii} = 1$: the line passes through it, whatever its $y$ value.
 
 A large hat value is a warning, not a fault. @fig:ols-hat-value adds one point with $h = 0.68$ to Anscombe's first set, at two heights. On the line, the point confirms the fit and makes the slope more precise. Off the line, the point turns the fit towards itself.
 
-::: figure fig:ols-hat-value {fig=p2-ols-hat-value width=1}
+::: figure fig:ols-hat-value {fig=p2-ols-hat-value width=0.8}
 Anscombe's first data set with a twelfth point at $x = 24$, which has the hat value $0.68$. The dashed line is the fit without it, the solid line the fit with it. (a) The point lies on the dashed line, and the two fits agree. (b) The point lies below it, and the fit turns to $y = 6.26 + 0.109x$.
 :::
 
@@ -72,7 +72,7 @@ Multiply by $\mathbf{x}_i^{\mathsf T}$ to get $\hat Y_i - \hat y_{(i)} = h_{ii}(
 
 Put the first formula into the definition. Since $\mathbf{x}_i^{\mathsf T}(X^{\mathsf T}X)^{-1}X^{\mathsf T}X(X^{\mathsf T}X)^{-1}\mathbf{x}_i = h_{ii}$,
 $$ D_i = \frac{e_i^2 h_{ii}}{p s^2 (1 - h_{ii})^2} = \frac{r_i^2}{p} \cdot \frac{h_{ii}}{1 - h_{ii}} . $$ {#eq:ols-cook-formula}
-A point has a large Cook's distance when it has a large standardized residual, a large hat value, or a moderate amount of both. A common rule of thumb calls $D_i > 1$ large.
+A point has a large distance when its standardized residual or its hat value is large. A common rule of thumb calls $D_i > 1$ large.
 
 ::: example ex:ols-spring-diagnostics (Diagnostics for the spring)
 For the spring, $s = 0.796$ and the hat values are $0.6, 0.3, 0.2, 0.3, 0.6$. The standardized residuals are $-0.40, -0.15, 1.41, -1.35, 0.40$, and @eq:ols-cook-formula gives the Cook's distances $0.12, 0.005, 0.25, 0.39, 0.12$. The third point has the largest residual, but the fourth has the larger distance, because its hat value is larger. No point stands out.
@@ -80,7 +80,7 @@ For the spring, $s = 0.796$ and the hat values are $0.6, 0.3, 0.2, 0.3, 0.6$. Th
 
 @fig:ols-cooks compares Anscombe's sets 1 and 3. In set 1, the largest distance is $0.49$. In set 3, the point $(13, 12.74)$ has $D = 1.39$, and all the others are below $0.31$. In set 4, the point at $x = 19$ has $h_{ii} = 1$, and its distance is not defined: the line without it does not exist.
 
-::: figure fig:ols-cooks {fig=p2-ols-cooks width=1}
+::: figure fig:ols-cooks {fig=p2-ols-cooks width=0.8}
 Cook's distances of Anscombe's sets 1 and 3, against the number of the point in the data. (a) No point stands out. (b) Point 3, at $(13, 12.74)$, has $D = 1.39$.
 :::
 

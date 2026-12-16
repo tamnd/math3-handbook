@@ -97,11 +97,10 @@ Take two groups of sizes $n_1$ and $n_2$, the intercept column and the indicator
 :::
 
 ::: exercise exr:ols-ridge-svd {level=3}
-Let $X = UDV^{\mathsf T}$ be a thin SVD, with the singular values $d_1 \ge \dots \ge d_p > 0$, and let $\boldsymbol{\theta} = V^{\mathsf T}\boldsymbol{\beta}$.
+Let $X = UDV^{\mathsf T}$ be a thin SVD with $d_1 \ge \dots \ge d_p > 0$.
 
-1. Show that $V^{\mathsf T}\hat{\boldsymbol{\beta}}_\lambda$ has the entries $\frac{d_j^2}{d_j^2 + \lambda}\hat\theta_j$, where $\hat{\boldsymbol{\theta}} = V^{\mathsf T}\hat{\boldsymbol{\beta}}$.
-2. Show that the total variance of $\hat{\boldsymbol{\beta}}_\lambda$ is $\sigma^2\sum_j \frac{d_j^2}{(d_j^2 + \lambda)^2}$, and that it decreases in $\lambda$.
-3. Show that the squared bias is $\sum_j \frac{\lambda^2\theta_j^2}{(d_j^2 + \lambda)^2}$, and that the derivative of the mean squared error at $\lambda = 0$ is negative.
+1. Show that $\hat{\boldsymbol{\beta}}_\lambda$ is the least squares estimate for the design $\begin{bmatrix} X \\ \sqrt\lambda I \end{bmatrix}$ and the response $(\mathbf{Y}, \mathbf{0})$.
+2. The ridge fitted values are $S_\lambda\mathbf{Y}$ with $S_\lambda = X(X^{\mathsf T}X + \lambda I)^{-1}X^{\mathsf T}$. Show that $\operatorname{tr} S_\lambda = \sum_j \frac{d_j^2}{d_j^2 + \lambda}$, and find its limits as $\lambda \to 0$ and $\lambda \to \infty$.
 :::
 
 ::: exercise exr:ols-add-column {level=3}
@@ -138,6 +137,6 @@ R. Dennis Cook built his measure on confidence ellipsoids for $\boldsymbol{\beta
 
 ## Talk about it
 
-- A study finds that children who sleep longer get better marks. Which other columns would you put in the regression before you believe that sleep helps, and what can a regression on observed data never show?
+- Children who sleep longer get better marks. Which columns would you add before you believe that sleep helps?
 - Ridge regression gives up unbiasedness for a smaller mean squared error. When would you accept a biased estimator, and when not?
 - A colleague chooses the degree of a polynomial by cross-validation and then reports the confidence intervals of the chosen fit. Explain @pit:ols-select-then-test to them, and propose a better plan.

@@ -2,7 +2,7 @@
 title: Computing
 ---
 
-The formula $\hat{\boldsymbol{\beta}} = (X^{\mathsf T}X)^{-1}X^{\mathsf T}\mathbf{y}$ suggests a program: form $X^{\mathsf T}X$, solve the normal equations, done. For many data sets this works. For some it returns numbers with no correct digit, with no warning. This section shows why, and computes the fit with Householder QR instead, as statistical programs do.
+The formula $\hat{\boldsymbol{\beta}} = (X^{\mathsf T}X)^{-1}X^{\mathsf T}\mathbf{y}$ suggests a program: form $X^{\mathsf T}X$ and solve the normal equations. For some data sets this returns numbers with no correct digit, with no warning. This section shows why, and computes the fit with Householder QR instead, as statistical programs do.
 
 ## Two routes to the same estimate
 
@@ -58,13 +58,13 @@ for j := k; j < p; j++ { // apply H = I - 2 v v^T / (v^T v)
 }
 ```
 
-The variable `scale` is the largest column length of $X$, and the test of step 2 catches a rank-deficient design, such as the dummy trap of @pit:ols-dummy-trap, with the error `ErrRank`. Step 3 costs about $2(n - k)(p - k)$ multiplications and as many additions, so the whole factorization costs about $2np^2 - \frac23p^3$ operations. Forming $X^{\mathsf T}X$ costs about $np^2$, so QR is at most twice as slow, a small price.
+The variable `scale` is the largest column length of $X$, and the test of step 2 catches a rank-deficient design, such as the dummy trap of @pit:ols-dummy-trap, with the error `ErrRank`. The factorization costs about $2np^2 - \frac23p^3$ operations, at most twice the cost of forming $X^{\mathsf T}X$.
 
 ## The diagnostics from the factorization
 
 The factorization gives the other quantities of the chapter without forming $X^{\mathsf T}X$. From $X = Q_1R$ and $Q_1^{\mathsf T}Q_1 = I$,
 $$ H = Q_1R(R^{\mathsf T}R)^{-1}R^{\mathsf T}Q_1^{\mathsf T} = Q_1Q_1^{\mathsf T} , \qquad (X^{\mathsf T}X)^{-1} = R^{-1}R^{-\mathsf T} . $$
-So the hat value $h_{ii}$ is the squared length of row $i$ of $Q_1$, and the standard errors need only the inverse of the triangular matrix $R$. `Fit` computes the coefficients, the residuals, the hat values, $s^2$, the standard errors and the $t$ statistics in this way. The methods of a fitted model give the standardized residuals, Cook's distances, CV, $R^2$ and $\bar R^2$. `CoefInterval` gives the interval for a coefficient, with the $t$ points of `examples/P2/dist`, and `Predict` gives the two standard errors of @sec:ols-inference at a new row. For Anscombe's first set, `Predict` at $x_0 = 10$ returns $\hat y_0 = 8.001$ and the standard errors $0.391$ and $1.297$ of @ex:ols-anscombe-bands. `Ridge` solves the ridge problem as the least squares problem of the stacked matrix $\begin{bmatrix} X \\ \sqrt\lambda I \end{bmatrix}$ with the response $(\mathbf{y}, \mathbf{0})$, again by QR. It penalizes every column, so give it centred and scaled columns without an intercept.
+So the hat value $h_{ii}$ is the squared length of row $i$ of $Q_1$, and the standard errors need only the inverse of the triangular matrix $R$. `Fit` computes the coefficients, the residuals, the hat values, $s^2$, the standard errors and the $t$ statistics in this way. Methods of the fitted model give the other diagnostics, the intervals for a coefficient, and the standard errors at a new row. `Ridge` solves the ridge problem as the least squares problem of the stacked matrix $\begin{bmatrix} X \\ \sqrt\lambda I \end{bmatrix}$ with the response $(\mathbf{y}, \mathbf{0})$, again by QR. It penalizes every column, so give it centred and scaled columns without an intercept.
 
 ::: pitfall pit:ols-raw-powers (Raw powers make a bad design)
 Powers $x, x^2, x^3, \dots$ of a variable far from 0 are nearly parallel, as @ex:ols-ill-conditioned shows. Centre and scale the variable first, or use orthogonal polynomials. The model and the fitted values do not change, but the condition number can drop by many orders of magnitude.

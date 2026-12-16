@@ -24,7 +24,7 @@ title: Solutions
 
 ::: answer chk:ols-moments
 1. $\hat\beta_0 = \bar Y$, with the variance $\frac{\sigma^2}{n}$, and $s^2$ is the sample variance.
-2. Five loads at 0 kg and five at 10 kg. This makes $S_{xx} = 250$ as large as possible, and $\operatorname{Var}\hat\beta_1 = \frac{\sigma^2}{S_{xx}}$. It gives no check that the response is linear in between.
+2. Five loads at 0 kg and five at 10 kg, which make $S_{xx} = 250$ largest. This design cannot check that the response is linear in between.
 3. The fitted value at $x$ has the variance $\sigma^2\big(\frac1n + \frac{(x - \bar x)^2}{S_{xx}}\big)$, smallest at $\bar x = 5.5$.
 :::
 
@@ -125,7 +125,7 @@ Model 2 has the dummy trap of @pit:ols-dummy-trap, and no unique estimate.
 ::: solution exr:ols-inference-rotation
 1. $\mathbf{W} \sim \mathcal{N}_n(Q^{\mathsf T}X\boldsymbol{\beta}, \sigma^2Q^{\mathsf T}Q) = \mathcal{N}_n(Q^{\mathsf T}X\boldsymbol{\beta}, \sigma^2I)$ by @thm:sdist-mvn-affine. Since $Q_1^{\mathsf T}X = R$ and $Q_2^{\mathsf T}X = 0$, the means are $R\boldsymbol{\beta}$ and then $n - p$ zeros.
 2. $X^{\mathsf T}X = R^{\mathsf T}R$ and $X^{\mathsf T}\mathbf{Y} = R^{\mathsf T}Q_1^{\mathsf T}\mathbf{Y}$. Also $H = Q_1Q_1^{\mathsf T}$, so $I - H = Q_2Q_2^{\mathsf T}$, and $\lVert(I - H)\mathbf{Y}\rVert = \lVert Q_2^{\mathsf T}\mathbf{Y}\rVert$.
-3. $\hat{\boldsymbol{\beta}}$ is a function of the first $p$ entries of $\mathbf{W}$, and $\operatorname{RSS}$ of the last $n - p$. These are independent, $\hat{\boldsymbol{\beta}}$ is normal with the covariance $\sigma^2R^{-1}R^{-\mathsf T} = \sigma^2(X^{\mathsf T}X)^{-1}$, and $\frac{\operatorname{RSS}}{\sigma^2}$ is a sum of $n - p$ squares of independent standard normal variables.
+3. $\hat{\boldsymbol{\beta}}$ depends on the first $p$ entries of $\mathbf{W}$ and $\operatorname{RSS}$ on the last $n - p$, which are independent. $\frac{\operatorname{RSS}}{\sigma^2}$ is a sum of $n - p$ squared standard normal variables.
 :::
 
 ::: solution exr:ols-indicator-t
@@ -135,9 +135,8 @@ Model 2 has the dummy trap of @pit:ols-dummy-trap, and no unique estimate.
 :::
 
 ::: solution exr:ols-ridge-svd
-1. $X^{\mathsf T}X + \lambda I = V(D^2 + \lambda I)V^{\mathsf T}$, so $\hat{\boldsymbol{\beta}}_\lambda = V(D^2 + \lambda I)^{-1}DU^{\mathsf T}\mathbf{Y}$. Also $\hat{\boldsymbol{\theta}} = D^{-1}U^{\mathsf T}\mathbf{Y}$.
-2. The $\hat\theta_j$ are uncorrelated with the variances $\frac{\sigma^2}{d_j^2}$. Multiply by $\big(\frac{d_j^2}{d_j^2 + \lambda}\big)^2$ and add; $V$ keeps the total variance.
-3. The mean of component $j$ is $\frac{d_j^2\theta_j}{d_j^2 + \lambda}$, so the bias is $-\frac{\lambda\theta_j}{d_j^2 + \lambda}$. At $\lambda = 0$ the variance has the derivative $-2\sigma^2\sum_j d_j^{-4} < 0$, and the squared bias has the derivative 0.
+1. The stacked design has the Gram matrix $X^{\mathsf T}X + \lambda I$ and the product $X^{\mathsf T}\mathbf{Y}$ with the response.
+2. $S_\lambda = UD(D^2 + \lambda I)^{-1}DU^{\mathsf T}$, and $\operatorname{tr}(UMU^{\mathsf T}) = \operatorname{tr} M$. The limits are $p$ and 0: the trace counts the effective number of parameters.
 :::
 
 ::: solution exr:ols-add-column

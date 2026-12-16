@@ -24,7 +24,7 @@ Let $\mathbf{Z} = \frac{\boldsymbol{\varepsilon}}{\sigma}$, a standard normal ve
 4. By part 1, $U = \frac{\hat\beta_j - \beta_j}{\sigma\sqrt{c_{jj}}} \sim \mathcal{N}(0, 1)$. Let $V = \frac{(n - p)s^2}{\sigma^2}$. Then $T_j = \frac{U}{\sqrt{V/(n - p)}}$, with $U$ and $V$ independent by part 3, and $V \sim \chi^2(n - p)$ by part 2. This is the $t$ law of @def:sdist-t.
 :::
 
-Part 4 is the regression form of the studentized mean of a normal sample (@cor:sdist-t-normal-sample). The unknown $\sigma$ cancels, and the price is the heavier tails of $t(n - p)$ compared with the normal law. The degrees of freedom $n - p$ come from the dimension of the space of the residuals.
+Part 4 is the regression form of the studentized mean of a normal sample (@cor:sdist-t-normal-sample). The unknown $\sigma$ cancels, at the price of the heavier tails of $t(n - p)$.
 
 ## Intervals and tests for a coefficient
 
@@ -32,10 +32,10 @@ Let $t_{k, \alpha/2}$ be the point with $P(T > t_{k, \alpha/2}) = \frac\alpha2$ 
 $$ \hat\beta_j \pm t_{n-p, \alpha/2} \, \operatorname{se}_j , \qquad \operatorname{se}_j = s\sqrt{c_{jj}} , $$ {#eq:ols-coef-interval}
 which covers $\beta_j$ with the probability $1 - \alpha$.
 
-To ask whether the regressor $j$ has any effect, given the others, we test the hypothesis $\beta_j = 0$. Under this hypothesis, $t_j = \frac{\hat\beta_j}{\operatorname{se}_j}$ is an observed value of $t(n - p)$. A value of $|t_j|$ above $t_{n-p, \alpha/2}$ is evidence against the hypothesis at the level $\alpha$. The probability $2P(T > |t_j|)$, for $T \sim t(n - p)$, measures the same evidence on a continuous scale, and regression programs print it next to $t_j$. The hypothesis is rejected at the level $\alpha$ exactly when 0 lies outside the interval @eq:ols-coef-interval. Chapters 5 and 6 treat intervals and tests in general.
+To test whether the regressor $j$ has any effect, given the others, compare $t_j = \frac{\hat\beta_j}{\operatorname{se}_j}$ with $t_{n-p, \alpha/2}$. The hypothesis $\beta_j = 0$ is rejected at the level $\alpha$ exactly when 0 lies outside @eq:ols-coef-interval. Regression programs print $t_j$ and the probability $2P(T > |t_j|)$, for $T \sim t(n - p)$, next to each coefficient. Chapters 5 and 6 treat intervals and tests in general.
 
 ::: example ex:ols-spring-interval (Is the spring linear through the origin?)
-For the spring, $n - p = 3$ and $t_{3, 0.025} = 3.182$. With the standard errors of @ex:ols-spring-se, the 95% interval for the slope is $0.9 \pm 3.182 \cdot 0.252 = [0.10, 1.70]$, and for the intercept it is $1.3 \pm 3.182 \cdot 0.835 = [-1.36, 3.96]$. The interval for the intercept contains 0, so these five readings agree with Hooke's law. They are too few to measure the slope well: the interval for it is wide. The statistic for the slope is $t = \frac{0.9}{0.252} = 3.58$.
+For the spring, $n - p = 3$ and $t_{3, 0.025} = 3.182$. With the standard errors of @ex:ols-spring-se, the 95% interval for the slope is $0.9 \pm 3.182 \cdot 0.252 = [0.10, 1.70]$, and for the intercept it is $1.3 \pm 3.182 \cdot 0.835 = [-1.36, 3.96]$. The interval for the intercept contains 0, so the five readings agree with Hooke's law. The interval for the slope is wide: five readings are few.
 :::
 
 ## The mean response and a new response
@@ -70,7 +70,7 @@ The first data set of Anscombe has $n = 11$, $\bar x = 9$, $S_{xx} = 110$, the l
 
 @fig:ols-bands draws the two intervals for every $x_0$. The inner band is about the line, and the outer band is about the points.
 
-::: figure fig:ols-bands {fig=p2-ols-bands width=1}
+::: figure fig:ols-bands {fig=p2-ols-bands width=0.8}
 Anscombe's first data set with the least squares line, the 95% band for the mean response (inner) and the 95% band for a new response (outer). Both bands are narrowest at $\bar x = 9$. All eleven points lie inside the outer band.
 :::
 

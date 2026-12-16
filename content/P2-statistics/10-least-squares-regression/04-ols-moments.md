@@ -64,7 +64,7 @@ $$ \operatorname{se}(\hat\beta_1) = \sqrt{\frac{0.6333}{10}} = 0.252 , \qquad \o
 The correlation of the two estimates is $\frac{-0.3}{\sqrt{1.1 \cdot 0.1}} = -0.905$. The hat values are $h_{ii} = 0.2 + \frac{(x_i - 3)^2}{10} = 0.6, 0.3, 0.2, 0.3, 0.6$.
 :::
 
-::: figure fig:ols-sampling {fig=p2-ols-sampling width=1}
+::: figure fig:ols-sampling {fig=p2-ols-sampling width=0.8}
 Thirty data sets from the model $Y = 1 + 0.5x + \varepsilon$ with $x = 1, \dots, 10$ and $\sigma = 1$. (a) The thirty fitted lines and the true line. They cross near the point of means and spread at the ends. (b) The thirty pairs $(\hat\beta_0, \hat\beta_1)$ and the ellipse that holds such a pair with the probability $0.95$. The correlation of the two estimates is $-0.886$.
 :::
 

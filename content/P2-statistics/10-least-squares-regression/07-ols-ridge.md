@@ -10,7 +10,7 @@ The design matrix has **multicollinearity** when its columns are close to linear
 
 @fig:ols-collinear shows the effect. In both panels, the model is $Y = 1 + x_1 + x_2 + \varepsilon$ with $n = 20$ and $\sigma = 1$, and each point is the pair $(\hat\beta_1, \hat\beta_2)$ of one simulated data set. When the two columns have the correlation $0.97$, the cloud is a long thin ellipse along the line $\hat\beta_1 + \hat\beta_2 = 2$. The sum of the two coefficients is well determined, but each one on its own is not. The variance of $\hat\beta_1$ is about eleven times larger than for the columns with the correlation $0.32$.
 
-::: figure fig:ols-collinear {fig=p2-ols-collinear width=1}
+::: figure fig:ols-collinear {fig=p2-ols-collinear width=0.8}
 The estimates $(\hat\beta_1, \hat\beta_2)$ from 200 simulated data sets, with the 95% ellipse of their normal law, for two designs. (a) The columns have the correlation $0.32$. (b) The columns have the correlation $0.97$, and the ellipse stretches along the line $\hat\beta_1 + \hat\beta_2 = 2$.
 :::
 
@@ -31,7 +31,7 @@ If the column $j$ were orthogonal to the others after centring, $R_j^2$ would be
 $$ \operatorname{VIF}_j = \frac{1}{1 - R_j^2} $$
 is the **variance inflation factor** of the regressor $j$. A value of 10 means that collinearity multiplies the variance by 10, and the standard error by about $3.2$. In @fig:ols-collinear, $R_1^2 = 0.97^2$ in panel (b), so the factor is about 20.
 
-What can we do? If the goal is prediction inside the range of the data, nothing: the fitted values and their intervals are fine. If we need the separate coefficients, more data of a different kind help, for example rows in which $x_1$ and $x_2$ do not move together. A third option is to accept a small bias.
+For prediction inside the range of the data, collinearity does no harm. For the separate coefficients, rows in which $x_1$ and $x_2$ do not move together help. Another option is to accept a small bias.
 
 ## Ridge regression
 
@@ -41,7 +41,7 @@ $$ \hat{\boldsymbol{\beta}}_\lambda = (X^{\mathsf T}X + \lambda I_p)^{-1}X^{\mat
 It is the unique minimum of $\lVert\mathbf{Y} - X\mathbf{b}\rVert^2 + \lambda\lVert\mathbf{b}\rVert^2$.
 :::
 
-The matrix $X^{\mathsf T}X + \lambda I$ is positive definite, so it is invertible even when $X$ has a smaller rank. The penalty $\lambda\lVert\mathbf{b}\rVert^2$ pulls the coefficients towards 0. The penalty depends on the units of the columns, so in practice we centre $\mathbf{Y}$ and the columns, scale each column to the same length, and leave the intercept out of the penalty. Arthur Hoerl and Robert Kennard proposed the estimator in 1970, as the result of adding small positive numbers to the diagonal of $X^{\mathsf T}X$ [@hoerl1970].
+The matrix $X^{\mathsf T}X + \lambda I$ is positive definite, so it is invertible even when $X$ has a smaller rank. The penalty $\lambda\lVert\mathbf{b}\rVert^2$ pulls the coefficients towards 0. The penalty depends on the units of the columns, so in practice we centre $\mathbf{Y}$ and the columns, scale each column to the same length, and leave the intercept out of the penalty. Arthur Hoerl and Robert Kennard proposed it in 1970 [@hoerl1970].
 
 The singular value decomposition shows what the penalty does. Let $X = UDV^{\mathsf T}$ with $U$ of size $n \times p$ with orthonormal columns $\mathbf{u}_j$, $V$ orthogonal with the columns $\mathbf{v}_j$, and $D = \operatorname{diag}(d_1, \dots, d_p)$ with $d_1 \ge \dots \ge d_p > 0$ (@thm:svd).
 
@@ -72,7 +72,7 @@ The matrix $V$ is orthogonal, so $\lVert\hat{\boldsymbol{\beta}}_\lambda - \bold
 
 The theorem says that some ridge estimator beats least squares for every $\boldsymbol{\beta}$ and $\sigma^2$, but the best $\lambda$ depends on them. @fig:ols-ridge-path shows a case with three regressors, two of them with the correlation $0.97$. Least squares has the total mean squared error $1.11$, and the best ridge estimator, near $\lambda = 5$, has $0.10$. In practice, we choose $\lambda$ from the data, for example by cross-validation (@sec:ols-model-choice). Ridge regression does not contradict the theorem of Gauss and Markov in Chapter 12, which compares only unbiased estimators.
 
-::: figure fig:ols-ridge-path {fig=p2-ols-ridge-path width=1}
+::: figure fig:ols-ridge-path {fig=p2-ols-ridge-path width=0.8}
 Ridge regression for a simulated design with three scaled regressors, two of them strongly correlated, $\boldsymbol{\beta} = (1, 1, 1)$ and $\sigma = 1$. (a) The ridge estimates of one data set against $\log_{10}\lambda$. At the left they are the least squares estimates; as $\lambda$ grows, all three shrink to 0. (b) The exact total mean squared error, with its two parts.
 :::
 

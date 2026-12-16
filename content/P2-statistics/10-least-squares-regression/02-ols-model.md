@@ -34,7 +34,7 @@ and its errors are all smaller than $0.003$ in size. The data lie on a parabola,
 
 @fig:ols-residual-plot shows how to find such a curve. Plot the errors of the fit against $x$, a residual plot. If the model is right, the errors scatter around 0 with no pattern. An arch in the plot says that the mean is not a line, and a squared term removes the arch.
 
-::: figure fig:ols-residual-plot {fig=p2-ols-residual-plot width=1}
+::: figure fig:ols-residual-plot {fig=p2-ols-residual-plot width=0.8}
 Anscombe's second data set. (a) The data with the least squares line and the least squares parabola. (b) The errors of the line form an arch. (c) The errors of the parabola are all near 0.
 :::
 

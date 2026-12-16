@@ -26,7 +26,7 @@ Here $\bar x = 3$, $\bar y = 4$, $S_{xx} = 4 + 1 + 0 + 1 + 4 = 10$ and $S_{xy} =
 
 @fig:ols-residuals draws each squared error as the area of a square. The line $y = 1 + x$ passes through three of the five points, but its squares have the total area 2, which is more than $1.9$. A line that hits many points exactly can still be worse in the sense of least squares.
 
-::: figure fig:ols-residuals {fig=p2-ols-residuals width=1}
+::: figure fig:ols-residuals {fig=p2-ols-residuals width=0.8}
 The five points of the spring with two lines. Each vertical segment is the error of the line at a point, and the square on it has the area of the squared error. (a) The least squares line, with the total area $1.9$. (b) The line $y = 1 + x$, with the total area 2.
 :::
 
@@ -40,10 +40,6 @@ The SD line $v = u$, with the slope $\frac{s_y}{s_x}$, follows the long axis of 
 
 ::: pitfall pit:ols-regression-fallacy (The regression effect is not a cause)
 Tom gives a test to 200 students and tutors the 20 with the lowest scores. On the second test their mean score rises. This does not prove that the tutoring helped. A score is partly skill and partly luck, and the lowest scores of the first test include many students with bad luck, who will do better on the second test with no help. A fair study needs a group of low scorers without tutoring, chosen at random.
-:::
-
-::: pitfall pit:ols-reverse-line (The line of x on y is a different line)
-The least squares line of $y$ on $x$ minimizes vertical errors. The line of $x$ on $y$ minimizes horizontal errors, and it has the slope $r \frac{s_x}{s_y}$ when we write it as $x$ in terms of $y$. Solve it for $y$ and the slope is $\frac{1}{r} \frac{s_y}{s_x}$, steeper than the SD line. The two lines agree only when $|r| = 1$. Use the line that predicts the variable that you want to predict.
 :::
 
 ## The model
