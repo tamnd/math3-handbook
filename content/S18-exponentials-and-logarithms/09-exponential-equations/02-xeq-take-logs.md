@@ -37,7 +37,7 @@ Solve $3 \cdot 2^x = 50$, the opening question.
 
 Divide by 3: $2^x = \frac{50}{3}$. The theorem gives
 $$ x = \log_2 \frac{50}{3} = \frac{\log \frac{50}{3}}{\log 2} \approx \frac{1.2218}{0.30103} \approx 4.059. $$
-The culture reaches 50 cells after about 4.06 hours. This agrees with @fig:xeq-opening: $3 \cdot 2^4 = 48$ is a little less than 50.
+The culture reaches 50 thousand cells after about 4.06 hours. This agrees with @fig:xeq-opening: $3 \cdot 2^4 = 48$ is a little less than 50.
 :::
 
 We write the exact answer first and the decimal second. The exact answer $\log_2 \frac{50}{3}$ is the solution. The decimal $4.059$ is an approximation, which is good for a check and for the question in the real world.

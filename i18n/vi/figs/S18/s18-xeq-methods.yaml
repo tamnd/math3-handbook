@@ -1,0 +1,5 @@
+# The labels of figs/S18/s18-xeq-methods.py in Vietnamese.
+'write one base, compare exponents': 'viết về một cơ số, so sánh số mũ'
+'divide by $a$, take $\log_b$': 'chia cho $a$, lấy $\log_b$'
+'put $u = 2^x$, keep $u > 0$': 'đặt $u = 2^x$, giữ $u > 0$'
+'domain first, check the roots': 'tìm tập xác định, thử lại nghiệm'
