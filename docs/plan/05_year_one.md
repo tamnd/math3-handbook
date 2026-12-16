@@ -13,9 +13,9 @@ The page budgets are those of the roadmap ([roadmap/](roadmap/README.md)). A vol
 | F1 | Proofs | 1 | none | 350 | 12 | 300 | 50 | 94 |
 | N1 | Calculus | 1 | none | 550 | 17 | 470 | 80 | 148 |
 | N2 | Multivariable Calculus | 1 | N1, A1 | 500 | 16 | 425 | 75 | 136 |
-| D1 | Discrete Mathematics | 1 | F1 | 450 | 16 | 385 | 65 | 123 |
+| D1 | Discrete Mathematics | 1 | F1 | 450 | 16 | 387 | 63 | 123 |
 | P1 | Probability | 1 | N1, D1 | 450 | 13 | 389 | 61 | 120 |
-| Total | | | | 2,300 | 74 | 1,969 | 331 | 621 |
+| Total | | | | 2,300 | 74 | 1,971 | 329 | 621 |
 
 A chapter has 20 to 34 pages, inside the range of [writing.md](../writing.md). The apparatus share is 14 to 15 percent of each volume; the solutions of the ★ and ★★ exercises take most of it.
 
@@ -793,7 +793,7 @@ The reader has finished school algebra and trigonometry. F1 teaches the reader t
 - Exercises: ★ evaluate sums of binomial coefficients. ★★ Vandermonde by counting and by the binomial theorem; Σ C(n, k)² = C(2n, n). ★★★ the ballot theorem by reflection; 4^n/(2n + 1) ≤ C(2n, n) ≤ 4^n. ★★★★ Lucas's theorem in full (Lucas, 1878). (Compute) Pascal's triangle modulo 2 and modulo 3 as an image. (Lean) Vandermonde from `Nat.add_choose_eq`; the bound from `Nat.four_pow_le_two_mul_self_mul_centralBinom`.
 - Lean: module `Math3/D1/Ch03Binomial.lean`. `thm:choose-counts-subsets` is `Finset.card_powersetCard`. Mathlib names: `Nat.choose`, `Nat.choose_symm`, `Nat.add_choose_eq`, `Nat.sum_range_choose`, `Nat.sum_range_choose_halfway`, `Nat.centralBinom`, `Nat.four_pow_le_two_mul_self_mul_centralBinom`, `Choose.lucas_theorem`, `Finset.card_powersetCard`. The reflection principle and the ballot theorem are proved in `Math3.D1` with paths as lists of steps (the Archive of Mathlib has a ballot problem, which the book does not import).
 
-**D1.C4 The pigeonhole principle.** 19 pages.
+**D1.C4 The pigeonhole principle.** 21 pages: 19 for the text, and 2 for the six `::: lean` boxes, which the Lean ties added (the PDF build went from 22 to 24 pages with 24 more words).
 
 - Sections:
   - 4.1 The principle: no injection from n + 1 elements into n (recall of F1, chapter 10).
