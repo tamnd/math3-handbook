@@ -3042,3 +3042,70 @@
   home: A4/03-domains-fractions/07-idom-localization
   prerequisites: [multiplicative-set, field-of-fractions, subring]
   mathlib: Localization
+# A4 Rings, Chapter 4: Euclidean domains, principal ideal domains and unique factorization domains.
+- id: associate-elements
+  term:
+    en: associates
+    vi: phần tử liên kết
+  forms:
+    en: [associate, associate elements, associated]
+    vi: [liên kết]
+  home: A4/04-factorization-domains/01-ufd-divisibility
+  prerequisites: [ring-unit, integral-domain]
+  mathlib: Associated
+- id: ring-gcd
+  term:
+    en: greatest common divisor in a domain
+    vi: ước chung lớn nhất trong một miền
+  forms:
+    en: [gcd in a domain, greatest common divisor, gcd]
+    vi: [ước chung lớn nhất]
+  home: A4/04-factorization-domains/01-ufd-divisibility
+  prerequisites: [divides, integral-domain, greatest-common-divisor]
+  mathlib: GCDMonoid.gcd
+- id: irreducible-element
+  term:
+    en: irreducible element
+    vi: phần tử bất khả quy
+  forms:
+    en: [irreducible elements]
+  home: A4/04-factorization-domains/02-ufd-irreducible
+  prerequisites: [ring-unit, integral-domain]
+  mathlib: Irreducible
+- id: prime-element
+  term:
+    en: prime element
+    vi: phần tử nguyên tố
+  forms:
+    en: [prime elements]
+  home: A4/04-factorization-domains/02-ufd-irreducible
+  prerequisites: [divides, ring-unit, integral-domain]
+  mathlib: Prime
+- id: euclidean-domain
+  term:
+    en: Euclidean domain
+    vi: miền Euclid
+  forms:
+    en: [Euclidean domains, Euclidean function]
+    vi: [hàm Euclid]
+  home: A4/04-factorization-domains/03-ufd-euclidean
+  prerequisites: [integral-domain, euclidean-algorithm]
+  mathlib: EuclideanDomain
+- id: principal-ideal-domain
+  term:
+    en: principal ideal domain
+    vi: miền iđêan chính
+  forms:
+    en: [principal ideal domains, PID, PIDs]
+  home: A4/04-factorization-domains/04-ufd-pid
+  prerequisites: [principal-ideal, integral-domain]
+  mathlib: IsPrincipalIdealRing
+- id: unique-factorization-domain
+  term:
+    en: unique factorization domain
+    vi: miền phân tích duy nhất
+  forms:
+    en: [unique factorization domains, UFD, UFDs]
+  home: A4/04-factorization-domains/05-ufd-ufd
+  prerequisites: [irreducible-element, associate-elements, prime-factorization]
+  mathlib: UniqueFactorizationMonoid

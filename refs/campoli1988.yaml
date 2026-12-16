@@ -1,0 +1,12 @@
+key: campoli1988
+type: article
+authors: [Oscar A. Campoli]
+title: A principal ideal domain that is not a Euclidean domain
+journal: The American Mathematical Monthly
+volume: 95
+number: 9
+year: 1988
+pages: 868-871
+doi: 10.2307/2322908
+open: false
+note: A short proof, at the level of a first course, that the ring Z[(1 + sqrt(-19))/2] is a principal ideal domain with no Euclidean function.

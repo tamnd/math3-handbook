@@ -997,6 +997,8 @@ symbols:
     local:
       - meaning: two figures are similar, as in ABC \sim DEF
         scope: S12
+      - meaning: a and b are associates, a = ub for a unit u
+        scope: A4/04-factorization-domains
   - latex: 'a \equiv b \pmod{n}'
     meaning: a is congruent to b modulo n, that is, n divides a - b
     concept: equivalence-relation

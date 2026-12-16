@@ -1,0 +1,12 @@
+key: motzkin1949
+type: article
+authors: [Theodore S. Motzkin]
+title: The Euclidean algorithm
+journal: Bulletin of the American Mathematical Society
+volume: 55
+number: 12
+year: 1949
+pages: 1142-1146
+doi: 10.1090/S0002-9904-1949-09344-8
+open: true
+note: Describes the Euclidean domains by a chain of sets of elements built from the units, and uses it to show that the ring Z[(1 + sqrt(-19))/2], in which every ideal is principal, has no Euclidean function.

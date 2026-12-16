@@ -1,0 +1,11 @@
+key: kummer1847
+type: article
+authors: [Ernst Eduard Kummer]
+title: Über die Zerlegung der aus Wurzeln der Einheit gebildeten complexen Zahlen in ihre Primfactoren
+journal: Journal für die reine und angewandte Mathematik
+volume: 35
+year: 1847
+pages: 327-367
+doi: 10.1515/crll.1847.35.327
+open: false
+note: In German. Factors the integers built from a primitive root of unity of prime order into prime factors. Where actual prime factors are missing, Kummer brings in ideal prime factors, defined by the divisibility tests they would satisfy, and proves that factorization into them is unique.
