@@ -1,0 +1,26 @@
+code: S22
+title: Thống kê
+description: >-
+  Các cuộc thăm dò ý kiến, các thử nghiệm y khoa, thể thao và khoa học đều đưa ra những khẳng định từ dữ liệu. Bạn sẽ học khi nào dữ liệu ủng hộ một khẳng định và khi nào không, và bạn có thể chắc chắn đến mức nào.
+slug: statistics
+level: high
+grades: [11, 12]
+budget: 300
+prerequisites: [S21]
+lean_lib: S22
+chapters:
+  - 01-studies-experiments
+  - 02-distributions
+  - 03-standard-deviation
+  - 04-normal-curve
+  - 05-z-scores
+  - 06-correlation
+  - 07-least-squares-line
+  - 08-sampling-distributions
+  - 09-confidence-intervals
+  - 10-significance-tests
+  - 11-mistakes
+source: content/S22-statistics/volume.yaml
+source_hash: "068a0173"
+translator: agent
+reviewed_by: ""

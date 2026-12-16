@@ -5141,7 +5141,7 @@
 - id: percentile-rank
   term:
     en: percentile rank
-    vi: thứ hạng phần trăm
+    vi: hạng bách phân vị
   forms:
     en: [percentile ranks]
   home: S22/05-z-scores/04-zsc-percentiles
@@ -5149,7 +5149,7 @@
 - id: percentile
   term:
     en: percentile
-    vi: phân vị phần trăm
+    vi: bách phân vị
   forms:
     en: [percentiles]
   home: S22/05-z-scores/04-zsc-percentiles
@@ -5157,7 +5157,7 @@
 - id: normal-percentile
   term:
     en: percentile of a normal curve
-    vi: phân vị phần trăm của đường cong chuẩn
+    vi: bách phân vị của đường cong chuẩn
   forms:
     en: [percentiles of a normal curve]
   home: S22/05-z-scores/04-zsc-percentiles
@@ -5165,7 +5165,7 @@
 - id: normal-percentile-plot
   term:
     en: normal percentile plot
-    vi: biểu đồ phân vị chuẩn
+    vi: biểu đồ bách phân vị chuẩn
   forms:
     en: [normal percentile plots, normal quantile plot]
   home: S22/05-z-scores/05-zsc-checking
@@ -5307,7 +5307,7 @@
 - id: central-limit-theorem-school
   term:
     en: central limit theorem
-    vi: định lí giới hạn trung tâm
+    vi: định lý giới hạn trung tâm
   home: S22/08-sampling-distributions/05-sdi-clt
   prerequisites: [standard-error-school, sampling-distribution-school]
 
