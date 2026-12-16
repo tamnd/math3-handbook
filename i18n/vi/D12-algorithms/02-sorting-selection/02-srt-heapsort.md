@@ -15,7 +15,7 @@ Sắp xếp chọn tìm khóa lớn nhất, đặt nó ở cuối, và lặp l�
 ::: definition def:srt-heap (Đống nhị phân)
 Một **đống nhị phân** là một mảng các khóa $a_0, \dots, a_{n-1}$, xem như cây ở trên, trong đó mọi khóa đều lớn hơn hoặc bằng các khóa của các con của nó:
 $$
-a_{\lfloor (i-1)/2 \rfloor} \ge a_i \quad \text{for } 1 \le i < n .
+a_{\lfloor (i-1)/2 \rfloor} \ge a_i \quad \text{với } 1 \le i < n .
 $$
 [Chiều cao của một nút]{.idx} là số cạnh trên đường đi dài nhất từ nút đó xuống một lá, và chiều cao của đống là chiều cao của gốc.
 :::

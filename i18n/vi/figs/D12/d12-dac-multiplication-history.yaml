@@ -1,0 +1,6 @@
+# The labels of figs/D12/d12-dac-multiplication-history.py in Vietnamese.
+'$\text{year}$': '$\text{năm}$'
+'$\text{school } n^2$': '$\text{ở trường } n^2$'
+'$\text{Karatsuba } n^{\log_2 3}$': '$\text{Karatsuba } n^{\log_2 3}$'
+'$\text{Toom } n^{\log_3 5}$': '$\text{Toom } n^{\log_3 5}$'
+'$\text{exponent of } n$': '$\text{số mũ của } n$'

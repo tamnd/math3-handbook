@@ -1,0 +1,9 @@
+title: "Chia để trị"
+budget: 34
+concepts: [recursion-tree, closest-pair-problem, akra-bazzi-theorem, karatsuba-algorithm, point-value-representation, fast-fourier-transform]
+figures: [d12-dac-opening, d12-dac-closest-pair, d12-dac-akra-bazzi, d12-dac-karatsuba, d12-dac-multiplication-history, d12-dac-point-value, d12-dac-roots-of-unity, d12-dac-butterfly]
+sources: [akra1998, karatsuba1962, knuth1997, cooley1965, heideman1984, strassen1969, schonhage1971, harvey2021, bentley1980, cormen2022, crandall2005]
+source: content/D12-algorithms/03-divide-conquer/chapter.yaml
+source_hash: "b926e0ec"
+translator: agent
+reviewed_by: ""
