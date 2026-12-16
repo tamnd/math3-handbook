@@ -1780,3 +1780,108 @@
     en: [Bayes factors]
   home: P2/07-bayesian-inference/09-conj-large-samples
   prerequisites: [posterior-distribution, prior-distribution]
+# P2 Statistics, Chapter 8
+- id: exchangeable
+  term:
+    en: exchangeable
+    vi: hoán đổi được
+  forms:
+    en: [exchangeable random variables, exchangeability]
+  home: P2/08-rank-permutation-tests/01-perm-symmetry
+  prerequisites: [iid-sample, permutation]
+- id: rank-statistic
+  term:
+    en: rank statistic
+    vi: thống kê hạng
+  forms:
+    en: [rank statistics, rank test, rank tests]
+  home: P2/08-rank-permutation-tests/01-perm-symmetry
+  prerequisites: [statistic, sample-order-statistic]
+- id: permutation-distribution
+  term:
+    en: permutation distribution
+    vi: phân phối hoán vị
+  forms:
+    en: [permutation law, permutation distributions]
+  home: P2/08-rank-permutation-tests/01-perm-symmetry
+  prerequisites: [exchangeable, statistic]
+- id: sign-test
+  term:
+    en: sign test
+    vi: kiểm định dấu
+  forms:
+    en: [sign tests]
+  home: P2/08-rank-permutation-tests/02-perm-sign
+  prerequisites: [binomial-distribution, median]
+- id: wilcoxon-signed-rank-test
+  term:
+    en: Wilcoxon signed-rank test
+    vi: kiểm định hạng có dấu Wilcoxon
+  forms:
+    en: [signed-rank test, signed-rank tests, signed-rank statistic]
+  home: P2/08-rank-permutation-tests/03-perm-signed-rank
+  prerequisites: [rank-statistic, sign-test, probability-generating-function]
+- id: hodges-lehmann-estimator
+  term:
+    en: Hodges-Lehmann estimator
+    vi: ước lượng Hodges-Lehmann
+  forms:
+    en: [Hodges-Lehmann estimate, Hodges-Lehmann estimates]
+  home: P2/08-rank-permutation-tests/03-perm-signed-rank
+  prerequisites: [wilcoxon-signed-rank-test, median, estimator]
+- id: rank-sum-test
+  term:
+    en: rank-sum test
+    vi: kiểm định tổng hạng
+  forms:
+    en: [Wilcoxon rank-sum test, Mann-Whitney test, Mann-Whitney U test, rank-sum tests]
+  home: P2/08-rank-permutation-tests/04-perm-rank-sum
+  prerequisites: [rank-statistic, hypergeometric-distribution]
+- id: permutation-test
+  term:
+    en: permutation test
+    vi: kiểm định hoán vị
+  forms:
+    en: [permutation tests, randomization test, randomization tests]
+  home: P2/08-rank-permutation-tests/05-perm-permutation
+  prerequisites: [permutation-distribution, monte-carlo-estimator]
+- id: kruskal-wallis-test
+  term:
+    en: Kruskal-Wallis test
+    vi: kiểm định Kruskal-Wallis
+  forms:
+    en: [Kruskal-Wallis statistic]
+  home: P2/08-rank-permutation-tests/06-perm-kruskal
+  prerequisites: [rank-sum-test, chi-squared-distribution]
+- id: spearman-rank-correlation
+  term:
+    en: Spearman rank correlation
+    vi: hệ số tương quan hạng Spearman
+  forms:
+    en: [Spearman's rho, Spearman correlation, rank correlation]
+  home: P2/08-rank-permutation-tests/06-perm-kruskal
+  prerequisites: [rank-statistic, correlation]
+- id: kendall-tau
+  term:
+    en: Kendall's tau
+    vi: hệ số tau Kendall
+  forms:
+    en: [Kendall tau, Kendall rank correlation]
+  home: P2/08-rank-permutation-tests/06-perm-kruskal
+  prerequisites: [rank-statistic, correlation]
+- id: kolmogorov-smirnov-test
+  term:
+    en: Kolmogorov-Smirnov test
+    vi: kiểm định Kolmogorov-Smirnov
+  forms:
+    en: [Kolmogorov-Smirnov statistic, KS test]
+  home: P2/08-rank-permutation-tests/07-perm-ks
+  prerequisites: [empirical-distribution-function, distribution-function, glivenko-cantelli-theorem]
+- id: asymptotic-relative-efficiency
+  term:
+    en: asymptotic relative efficiency
+    vi: hiệu quả tương đối tiệm cận
+  forms:
+    en: [Pitman efficiency, relative efficiency]
+  home: P2/08-rank-permutation-tests/08-perm-efficiency
+  prerequisites: [sign-test, wilcoxon-signed-rank-test, variance]

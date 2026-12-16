@@ -43,7 +43,7 @@ With $B = 999$ and $\alpha = 0.05$, the level is exactly $\frac{50}{1000} = 0.05
 
 ## Bootstrap and permutation tests
 
-Chapter 8 tests the same data by permutations: pool the 27 values, split them at random into groups of 12 and 15, and recompute $T$. For the bus data, 9999 random splits give the p-value 0.050. The permutation test assumes, under $H_0$, that the two samples come from the same law, and its level is exact. The bootstrap test assumes only equal means, and its level is approximate. Minh's values are more spread out than Lan's, so for a question about the means the bootstrap test is the one to use.
+Chapter 8 tests the same data by permutations: pool the 27 values, split them at random into groups of 12 and 15, and recompute $T$. For the bus data, 9999 random splits give the p-value 0.050. The [[permutation-test]] (@def:perm-permutation-test) assumes, under $H_0$, that the two samples come from the same law, and its level is exact. The bootstrap test assumes only equal means, and its level is approximate. Minh's values are more spread out than Lan's, so for a question about the means the bootstrap test is the one to use.
 
 ::: check chk:boot-tests
 1. With $B = 99$, what are the possible values of $\hat p$, and what is the exact level of the test that rejects when $\hat p \le 0.05$?

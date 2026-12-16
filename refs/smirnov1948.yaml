@@ -1,0 +1,12 @@
+key: smirnov1948
+type: article
+authors: [Nikolai V. Smirnov]
+title: Table for estimating the goodness of fit of empirical distributions
+journal: The Annals of Mathematical Statistics
+volume: 19
+number: 2
+year: 1948
+pages: 279-281
+doi: 10.1214/aoms/1177730256
+open: true
+note: A table of the limit law of the Kolmogorov-Smirnov statistic.

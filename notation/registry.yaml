@@ -3426,3 +3426,16 @@ symbols:
     meaning: the real projective plane, the projective space of R^3
     concept: projective-plane
     volume: G2
+  # P2 Statistics, Chapter 8
+  - latex: 'W^{+}'
+    meaning: the signed-rank statistic, the sum of the ranks of the sizes |X_i| over the positive X_i
+    concept: wilcoxon-signed-rank-test
+    volume: P2
+  - latex: '\rho_{s}'
+    meaning: Spearman's rank correlation, the correlation of the ranks of the two coordinates
+    concept: spearman-rank-correlation
+    volume: P2
+  - latex: 'D_{m,n}'
+    meaning: the two-sample Kolmogorov-Smirnov statistic, the largest distance between two empirical distribution functions
+    concept: kolmogorov-smirnov-test
+    volume: P2

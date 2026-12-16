@@ -1,0 +1,9 @@
+key: lehmann2006
+type: book
+authors: [Erich L. Lehmann]
+title: "Nonparametrics: Statistical Methods Based on Ranks"
+publisher: Springer
+edition: Revised
+year: 2006
+open: false
+note: First published by Holden-Day in 1975. The sign, signed-rank, rank-sum and Kruskal-Wallis tests, their estimators and their efficiency, with many worked examples.

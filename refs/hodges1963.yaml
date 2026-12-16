@@ -1,0 +1,12 @@
+key: hodges1963
+type: article
+authors: [Joseph L. Hodges, Erich L. Lehmann]
+title: Estimates of location based on rank tests
+journal: The Annals of Mathematical Statistics
+volume: 34
+number: 2
+year: 1963
+pages: 598-611
+doi: 10.1214/aoms/1177704172
+open: true
+note: Derives estimators of location from rank tests, among them the median of the Walsh averages, and shows that they inherit the efficiency of the tests.

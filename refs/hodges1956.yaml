@@ -1,0 +1,12 @@
+key: hodges1956
+type: article
+authors: [Joseph L. Hodges, Erich L. Lehmann]
+title: The efficiency of some nonparametric competitors of the t-test
+journal: The Annals of Mathematical Statistics
+volume: 27
+number: 2
+year: 1956
+pages: 324-335
+doi: 10.1214/aoms/1177728261
+open: true
+note: Proves that the Pitman efficiency of the Wilcoxon test with respect to the t test is never below 0.864, and the same bound for the Kruskal-Wallis test with respect to the F test.

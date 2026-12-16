@@ -1,0 +1,12 @@
+key: mann1947
+type: article
+authors: [Henry B. Mann, Donald R. Whitney]
+title: On a test of whether one of two random variables is stochastically larger than the other
+journal: The Annals of Mathematical Statistics
+volume: 18
+number: 1
+year: 1947
+pages: 50-60
+doi: 10.1214/aoms/1177730491
+open: true
+note: The U statistic for samples of unequal sizes, a recursion for its null law with tables up to 8, and its asymptotic normality.

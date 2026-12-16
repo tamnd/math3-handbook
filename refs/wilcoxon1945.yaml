@@ -1,0 +1,12 @@
+key: wilcoxon1945
+type: article
+authors: [Frank Wilcoxon]
+title: Individual comparisons by ranking methods
+journal: Biometrics Bulletin
+volume: 1
+number: 6
+year: 1945
+pages: 80-83
+doi: 10.2307/3001968
+open: false
+note: Introduces the rank-sum test for two samples of equal size and the signed-rank test for paired data, with exact null probabilities found by counting and midranks for ties.
