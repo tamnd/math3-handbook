@@ -1,0 +1,9 @@
+title: Định lý thặng dư và tích phân thực
+budget: 30
+concepts: [residue, residue-theorem, cauchy-principal-value, jordan-lemma, indented-contour, keyhole-contour]
+figures: [n5-res-opening, n5-res-trigonometric, n5-res-half-circle, n5-res-jordan, n5-res-indented, n5-res-rectangle, n5-res-keyhole, n5-res-squares, n5-res-basel, n5-res-sector]
+sources: [cauchy1826, euler1740b, jordan1894, mitrinovic1984, ahlfors1979, steinshakarchi2003, needham2023, mathlib2026]
+source: content/N5-complex-analysis/06-residues/chapter.yaml
+source_hash: "72da3192"
+translator: agent
+reviewed_by: ""
