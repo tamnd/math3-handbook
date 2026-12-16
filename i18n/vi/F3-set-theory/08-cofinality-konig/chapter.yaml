@@ -1,0 +1,9 @@
+title: Độ đồng cuối, bản số chính quy và định lý König
+budget: 28
+concepts: [cofinal-subset, cofinality, regular-cardinal, singular-cardinal, konig-theorem, continuum-hypothesis, generalized-continuum-hypothesis, strong-limit-cardinal]
+figures: [f3-cof-opening, f3-cof-cofinal, f3-cof-regular-singular, f3-cof-konig-diagonal, f3-cof-konig-pieces, f3-cof-continuum-options, f3-cof-easton, f3-cof-gch-table]
+sources: [konig1905, hausdorff1908, easton1970, cantor1878, godel1938, cohen1963, jech2003, kunen2011]
+source: content/F3-set-theory/08-cofinality-konig/chapter.yaml
+source_hash: "02443123"
+translator: agent
+reviewed_by: ""
