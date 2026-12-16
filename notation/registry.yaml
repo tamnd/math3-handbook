@@ -233,6 +233,8 @@ symbols:
     concept: column-space
     volume: A1
     local:
+      - meaning: the component of a point x of a topological space
+        scope: G1/04-connected-spaces
       - meaning: the companion matrix of a monic polynomial p
         scope: A2/07-rational-form
       - meaning: the set of rational points of the curve C
@@ -3101,6 +3103,9 @@ symbols:
   - latex: 'Q(.)'
     meaning: the regularized upper incomplete gamma function Q(a, x) = 1 - P(a, x)
     volume: P2
+    local:
+      - meaning: the quasi-component of a point x of a topological space
+        scope: G1/04-connected-spaces
   - latex: 't_{.}'
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
@@ -3197,4 +3202,9 @@ symbols:
   - latex: '\mathbb{R}P^n'
     meaning: the real projective space of dimension n
     concept: orbit-space
+    volume: G1
+  # G1 Topology, Chapter 4
+  - latex: 'x \simeq y'
+    meaning: a path joins x to y
+    concept: path-component
     volume: G1

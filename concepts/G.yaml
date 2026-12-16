@@ -375,3 +375,77 @@
   home: G1/03-subspaces-products-quotients/05-spq-groups
   prerequisites: [quotient-topology, topological-group]
   mathlib: MulAction.orbitRel.Quotient
+# G1 Topology, Chapter 4: Connectedness and path-connectedness.
+# top-connected-space generalizes connected-set (N3); the schema has no generalizes field, so connected-set is a prerequisite.
+- id: top-connected-space
+  term:
+    en: connected space
+    vi: không gian liên thông
+  forms:
+    en: [connected, connected spaces, connected set, connected sets]
+    vi: [liên thông, tập liên thông]
+  home: G1/04-connected-spaces/01-tcon-connected
+  prerequisites: [topology, subspace-topology, connected-set]
+  mathlib: ConnectedSpace
+# top-component generalizes metric-connected-component (N3).
+- id: top-component
+  term:
+    en: component
+    vi: thành phần liên thông
+  forms:
+    en: [components, connected component, connected components]
+    vi: [thành phần]
+  home: G1/04-connected-spaces/03-tcon-components
+  prerequisites: [top-connected-space, metric-connected-component]
+  mathlib: connectedComponent
+- id: quasi-component
+  term:
+    en: quasi-component
+    vi: tựa thành phần
+  forms:
+    en: [quasi-components]
+    vi: [tựa thành phần liên thông]
+  home: G1/04-connected-spaces/03-tcon-components
+  prerequisites: [top-component, top-closed-set]
+  mathlib: none
+# path-connected-space generalizes metric-path-connected (N3).
+- id: path-connected-space
+  term:
+    en: path-connected space
+    vi: không gian liên thông đường
+  forms:
+    en: [path-connected, path-connected spaces]
+    vi: [liên thông đường]
+  home: G1/04-connected-spaces/04-tcon-paths
+  prerequisites: [top-continuous-map, metric-path-connected]
+  mathlib: PathConnectedSpace
+- id: path-component
+  term:
+    en: path component
+    vi: thành phần liên thông đường
+  forms:
+    en: [path components]
+    vi: [thành phần đường]
+  home: G1/04-connected-spaces/04-tcon-paths
+  prerequisites: [path-connected-space, equivalence-relation]
+  mathlib: pathComponent
+- id: locally-connected
+  term:
+    en: locally connected
+    vi: liên thông địa phương
+  forms:
+    en: [locally connected space, locally connected spaces]
+    vi: [không gian liên thông địa phương]
+  home: G1/04-connected-spaces/05-tcon-local
+  prerequisites: [top-connected-space, top-neighbourhood]
+  mathlib: LocallyConnectedSpace
+- id: locally-path-connected
+  term:
+    en: locally path-connected
+    vi: liên thông đường địa phương
+  forms:
+    en: [locally path-connected space, locally path-connected spaces]
+    vi: [không gian liên thông đường địa phương]
+  home: G1/04-connected-spaces/05-tcon-local
+  prerequisites: [path-connected-space, top-neighbourhood]
+  mathlib: LocallyPathConnectedSpace

@@ -1,0 +1,11 @@
+key: engelking1989
+type: book
+authors: [Ryszard Engelking]
+title: General Topology
+edition: 2
+publisher: Heldermann Verlag
+year: 1989
+isbn: 978-3-88538-006-1
+series: Sigma Series in Pure Mathematics 6
+open: false
+note: The revised and completed edition of a reference work on general topology, translated from the Polish by the author. Theorem 6.1.23 is the Šura-Bura lemma, that components and quasi-components agree in a compact Hausdorff space.
