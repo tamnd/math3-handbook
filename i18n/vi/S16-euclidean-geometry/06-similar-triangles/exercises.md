@@ -25,7 +25,7 @@ Trong tam giác $ABC$, $D$ nằm trên $AB$ và $E$ nằm trên $AC$. Trong mỗ
 :::
 
 ::: exercise exr:smr-matching {level=1}
-$\triangle PQR \sim \triangle XYZ$ với tỉ số của $XYZ$ so với $PQR$ là 2.5.
+$\triangle PQR \sim \triangle XYZ$ với tỉ số của $XYZ$ so với $PQR$ là 2,5.
 
 (a) Viết ba cặp góc bằng nhau.
 
@@ -43,7 +43,7 @@ Hãy cho biết hai tam giác có đồng dạng không. Nếu có, hãy nêu tr
 :::
 
 ::: exercise exr:smr-shadow {level=1}
-Một cột cờ có bóng dài 9.6 m. Cùng lúc đó, một bạn gái cao 1.5 m có bóng dài 1.8 m. Cột cờ cao bao nhiêu?
+Một cột cờ có bóng dài 9,6 m. Cùng lúc đó, một bạn gái cao 1,5 m có bóng dài 1,8 m. Cột cờ cao bao nhiêu?
 :::
 
 ::: exercise exr:smr-area-numbers {level=1}
@@ -87,11 +87,11 @@ Chứng minh các sự kiện sau từ @def:smr-similar.
 :::
 
 ::: exercise exr:smr-find-error {level=2}
-Một học sinh viết: “Trong hai tam giác $ABC$ và $DEF$, $AB = 4$, $BC = 6$, $DE = 6$, $EF = 9$ và $\angle A = \angle D$. Hai cạnh có tỉ số 1.5, và có một góc bằng nhau, nên hai tam giác đồng dạng theo trường hợp c.g.c.” Hãy tìm lỗi sai. Sau đó thay đổi một trong các dữ kiện đã cho để kết luận trở thành đúng.
+Một học sinh viết: “Trong hai tam giác $ABC$ và $DEF$, $AB = 4$, $BC = 6$, $DE = 6$, $EF = 9$ và $\angle A = \angle D$. Hai cạnh có tỉ số 1,5, và có một góc bằng nhau, nên hai tam giác đồng dạng theo trường hợp c.g.c.” Hãy tìm lỗi sai. Sau đó thay đổi một trong các dữ kiện đã cho để kết luận trở thành đúng.
 :::
 
 ::: exercise exr:smr-mirror {level=2}
-Để tìm chiều cao của một cái cây, Lan đặt nằm một chiếc gương nhỏ trên mặt đất, cách gốc cây 12 m. Bạn ấy lùi ra xa gương, theo hướng ngược với cái cây, cho đến khi nhìn thấy ngọn cây trong gương, tại chỗ cách gương 1.6 m. Mắt của Lan cách mặt đất 1.5 m. Gương phản xạ ánh sáng sao cho hai tia sáng tạo với gương các góc bằng nhau. Hãy vẽ hình, chỉ ra các tam giác đồng dạng, và tìm chiều cao của cây.
+Để tìm chiều cao của một cái cây, Lan đặt nằm một chiếc gương nhỏ trên mặt đất, cách gốc cây 12 m. Bạn ấy lùi ra xa gương, theo hướng ngược với cái cây, cho đến khi nhìn thấy ngọn cây trong gương, tại chỗ cách gương 1,6 m. Mắt của Lan cách mặt đất 1,5 m. Gương phản xạ ánh sáng sao cho hai tia sáng tạo với gương các góc bằng nhau. Hãy vẽ hình, chỉ ra các tam giác đồng dạng, và tìm chiều cao của cây.
 :::
 
 ::: exercise exr:smr-half-area {level=2}

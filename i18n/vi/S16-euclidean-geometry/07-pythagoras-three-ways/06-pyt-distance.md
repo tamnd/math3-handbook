@@ -54,13 +54,13 @@ Gọi $PR$ là đường chéo của mặt đáy, một hình chữ nhật có h
 Chứng minh dùng một sự kiện của hình học không gian: một cạnh vuông góc với mặt đáy thì vuông góc với mọi đường thẳng nằm trong mặt đáy đi qua chân của nó. Các tiên đề của chúng ta chỉ mô tả một mặt phẳng, nên ở đây ta lấy sự kiện này về hình hộp từ S7, Chương 10. Trong S23, vectơ trong không gian cho cùng công thức, dưới dạng $\sqrt{x^2 + y^2 + z^2}$ cho độ dài của vectơ $(x, y, z)$.
 
 ::: example ex:pyt-box-rod (Một cây gậy trong hình hộp)
-Một cây gậy dài 1.3 m có nằm được trong một chiếc hộp kích thước 1.2 m, 0.4 m và 0.3 m không? Đường chéo của hộp thỏa mãn $d^2 = 1.44 + 0.16 + 0.09 = 1.69$, nên $d = 1.3$ m. Cây gậy vừa khít theo đường chéo của hộp, nhưng không nằm được theo cạnh nào hay theo đường chéo của mặt nào: đường chéo mặt dài nhất là $\sqrt{1.44 + 0.16} \approx 1.26$ m.
+Một cây gậy dài 1,3 m có nằm được trong một chiếc hộp kích thước 1,2 m, 0,4 m và 0,3 m không? Đường chéo của hộp thỏa mãn $d^2 = 1.44 + 0.16 + 0.09 = 1.69$, nên $d = 1.3$ m. Cây gậy vừa khít theo đường chéo của hộp, nhưng không nằm được theo cạnh nào hay theo đường chéo của mặt nào: đường chéo mặt dài nhất là $\sqrt{1.44 + 0.16} \approx 1.26$ m.
 :::
 
 ## Một vài độ dài trong thực tế
 
 ::: example ex:pyt-door (Đưa mặt bàn qua cửa)
-Một mặt bàn tròn có đường kính 2.6 m. Nếu nghiêng nó, ta có đưa được nó qua một cánh cửa rộng 1 m và cao 2.4 m không? Đường chéo của cửa có độ dài $\sqrt{1^2 + 2.4^2} = \sqrt{6.76} = 2.6$ m. Vậy một mặt bàn mỏng vừa khít theo đường chéo, không thừa chút nào. Các số này là bộ ba $(5, 12, 13)$ chia cho 5.
+Một mặt bàn tròn có đường kính 2,6 m. Nếu nghiêng nó, ta có đưa được nó qua một cánh cửa rộng 1 m và cao 2,4 m không? Đường chéo của cửa có độ dài $\sqrt{1^2 + 2.4^2} = \sqrt{6.76} = 2.6$ m. Vậy một mặt bàn mỏng vừa khít theo đường chéo, không thừa chút nào. Các số này là bộ ba $(5, 12, 13)$ chia cho 5.
 :::
 
 ::: example ex:pyt-horizon (Bạn nhìn được bao xa)

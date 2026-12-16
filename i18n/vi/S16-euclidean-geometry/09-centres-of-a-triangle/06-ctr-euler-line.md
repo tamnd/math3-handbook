@@ -37,7 +37,7 @@ Lập luận tương tự với các đường trung tuyến kẻ từ $B$ và t
 :::
 
 ::: example ex:ctr-euler-right (Đường thẳng Euler của một tam giác vuông)
-Cho tam giác $ABC$ vuông tại $C$. Khi đó $H = C$ (@sec:ctr-orthocentre), và $O$ là trung điểm $M$ của $AB$ (@prop:ctr-right-triangle). Đường thẳng Euler là đường trung tuyến $CM$, và $G$ là điểm của $CM$ với $CG = 2\,GM$. Với tam giác có các đỉnh $C = (0, 0)$, $B = (6, 0)$ và $A = (0, 9)$, ta được $H = (0, 0)$, $O = (3, 4.5)$ và $G = (2, 3)$. Từ $H$ đến $G$, các tọa độ tăng thêm 2 và 3, và từ $G$ đến $O$ tăng thêm 1 và 1.5, bằng một nửa và theo cùng hướng. Vậy $G$ nằm trên đoạn thẳng $HO$ và $GH = 2\,OG$.
+Cho tam giác $ABC$ vuông tại $C$. Khi đó $H = C$ (@sec:ctr-orthocentre), và $O$ là trung điểm $M$ của $AB$ (@prop:ctr-right-triangle). Đường thẳng Euler là đường trung tuyến $CM$, và $G$ là điểm của $CM$ với $CG = 2\,GM$. Với tam giác có các đỉnh $C = (0, 0)$, $B = (6, 0)$ và $A = (0, 9)$, ta được $H = (0, 0)$, $O = (3, 4.5)$ và $G = (2, 3)$. Từ $H$ đến $G$, các tọa độ tăng thêm 2 và 3, và từ $G$ đến $O$ tăng thêm 1 và 1,5, bằng một nửa và theo cùng hướng. Vậy $G$ nằm trên đoạn thẳng $HO$ và $GH = 2\,OG$.
 :::
 
 Tâm đường tròn nội tiếp thường không nằm trên đường thẳng Euler. Nếu $AB = AC$ thì nó nằm trên đường thẳng này (@exr:ctr-incentre-euler). Nếu ba cạnh khác nhau thì nó không nằm trên đó; ta không chứng minh điều này.

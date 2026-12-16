@@ -33,7 +33,7 @@ Vẽ một góc vuông có đỉnh $F$ (Tiên đề 4), và trên hai cạnh c�
 Chứng minh dùng chính định lý, trong tam giác $DEF$. Đây không phải là lập luận vòng quanh: ta dùng định lý, đã được chứng minh, để chứng minh một mệnh đề khác, là mệnh đề đảo của nó.
 
 ::: example ex:pyt-rope (Sợi dây và những người thợ xây)
-Sợi dây ở @fig:pyt-opening có các cạnh 3, 4 và 5, và $9 + 16 = 25$, nên theo @thm:pyt-converse góc đối diện với cạnh 5 là góc vuông. Một người thợ kiểm tra góc phòng đánh dấu 3 m trên một bức tường và 4 m trên bức tường kia. Nếu hai dấu cách nhau 5 m thì góc phòng là góc vuông. Nếu chúng cách nhau 5.1 m thì góc lớn hơn góc vuông, như định lý tiếp theo cho thấy. Với một công trình lớn, người thợ dùng một bội số: 6 m, 8 m và 10 m, hay 9 m, 12 m và 15 m.
+Sợi dây ở @fig:pyt-opening có các cạnh 3, 4 và 5, và $9 + 16 = 25$, nên theo @thm:pyt-converse góc đối diện với cạnh 5 là góc vuông. Một người thợ kiểm tra góc phòng đánh dấu 3 m trên một bức tường và 4 m trên bức tường kia. Nếu hai dấu cách nhau 5 m thì góc phòng là góc vuông. Nếu chúng cách nhau 5,1 m thì góc lớn hơn góc vuông, như định lý tiếp theo cho thấy. Với một công trình lớn, người thợ dùng một bội số: 6 m, 8 m và 10 m, hay 9 m, 12 m và 15 m.
 :::
 
 ## Nhọn hay tù
@@ -77,7 +77,7 @@ Một tam giác có các cạnh 7, 8 và 11. Chỉ cạnh lớn nhất mới có
 :::
 
 ::: check chk:pyt-converse
-1. Bộ ba nào sau đây là ba cạnh của một tam giác vuông: 8, 15, 17; 6, 9, 11; 1.5, 2, 2.5; 1, 1, $\sqrt2$?
+1. Bộ ba nào sau đây là ba cạnh của một tam giác vuông: (8; 15; 17), (6; 9; 11), (1,5; 2; 2,5), (1; 1; $\sqrt2$)?
 2. Phân loại các tam giác có các cạnh 4, 5, 6 và 4, 5, 7 thành tam giác nhọn hay tam giác tù.
 3. Trong chứng minh của @thm:pyt-converse, đẳng thức đã cho $a^2 + b^2 = c^2$ được dùng ở đâu?
 :::

@@ -23,7 +23,7 @@ Trong hình của chứng minh Euclid (@fig:pyt-euclid), cho $BC = 8$ cm và $CA
 ::: exercise exr:pyt-classify {level=1}
 Mỗi tam giác sau là tam giác nhọn, vuông hay tù? Hãy nêu lý do.
 
-(a) 9, 12, 15. (b) 6, 7, 10. (c) 10, 24, 26. (d) 5, 6, 7. (e) 2, $\sqrt5$, 3. (f) 0.7, 2.4, 2.5.
+(a) 9, 12, 15. (b) 6, 7, 10. (c) 10, 24, 26. (d) 5, 6, 7. (e) 2, $\sqrt5$, 3. (f) 0,7; 2,4; 2,5.
 :::
 
 ::: exercise exr:pyt-special-numbers {level=1}
@@ -51,11 +51,11 @@ Kích thước của một màn hình là độ dài đường chéo của nó. 
 :::
 
 ::: exercise exr:pyt-ladder {level=2}
-Một chiếc thang dài 5 m dựa vào một bức tường thẳng đứng, chân thang cách tường 1.4 m trên mặt đất bằng phẳng.
+Một chiếc thang dài 5 m dựa vào một bức tường thẳng đứng, chân thang cách tường 1,4 m trên mặt đất bằng phẳng.
 
 (a) Thang chạm tường ở độ cao bao nhiêu?
 
-(b) Chân thang trượt ra xa tường thêm 0.6 m. Đầu thang trượt xuống bao nhiêu? Có phải cũng là 0.6 m không?
+(b) Chân thang trượt ra xa tường thêm 0,6 m. Đầu thang trượt xuống bao nhiêu? Có phải cũng là 0,6 m không?
 :::
 
 ::: exercise exr:pyt-rhombus {level=2}

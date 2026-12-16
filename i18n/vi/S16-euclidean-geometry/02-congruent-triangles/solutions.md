@@ -151,7 +151,7 @@ So sánh $\triangle ACB$ với $\triangle DCE$, với $A \to D$, $C \to C$, $B \
 
 (b) Chỉ có một tam giác, với $AC \approx 13.5$ cm. Đường tròn bán kính 9 cm cắt đường thẳng chứa cạnh đó hai lần, nhưng điểm thứ hai nằm trên tia đối, ở phía bên kia của $A$. Ở đó góc tại $A$ bằng $140^\circ$, không phải $40^\circ$.
 
-(c) Không có tam giác nào. Khoảng cách từ $B$ đến đường thẳng chứa cạnh đó khoảng 5.1 cm, lớn hơn 4 cm, nên đường tròn bán kính 4 cm không chạm tới cạnh đó.
+(c) Không có tam giác nào. Khoảng cách từ $B$ đến đường thẳng chứa cạnh đó khoảng 5,1 cm, lớn hơn 4 cm, nên đường tròn bán kính 4 cm không chạm tới cạnh đó.
 :::
 
 ::: solution exr:cgr-bisect-construction

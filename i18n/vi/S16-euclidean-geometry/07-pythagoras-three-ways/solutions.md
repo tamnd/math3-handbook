@@ -85,13 +85,13 @@ $(5, 1)$ cho $(24, 10, 26)$, $(5, 3)$ cho $(16, 30, 34)$, $(6, 5)$ cho $(11, 60,
 :::
 
 ::: solution exr:pyt-screen
-Gọi các cạnh là $16k$ và $9k$. Khi đó $(256 + 81) k^2 = 140^2$, nên $k = 140 / \sqrt{337} \approx 7.626$ cm. Chiều rộng khoảng 122.0 cm và chiều cao khoảng 68.6 cm. Màn hình thứ hai đồng dạng với màn hình thứ nhất, với diện tích gấp đôi, nên tỉ số đồng dạng là $\sqrt2$ (@thm:smr-area-ratio). Kích thước của nó là $140\sqrt2 \approx 198$ cm.
+Gọi các cạnh là $16k$ và $9k$. Khi đó $(256 + 81) k^2 = 140^2$, nên $k = 140 / \sqrt{337} \approx 7.626$ cm. Chiều rộng khoảng 122,0 cm và chiều cao khoảng 68,6 cm. Màn hình thứ hai đồng dạng với màn hình thứ nhất, với diện tích gấp đôi, nên tỉ số đồng dạng là $\sqrt2$ (@thm:smr-area-ratio). Kích thước của nó là $140\sqrt2 \approx 198$ cm.
 :::
 
 ::: solution exr:pyt-ladder
 (a) $\sqrt{5^2 - 1.4^2} = \sqrt{25 - 1.96} = \sqrt{23.04} = 4.8$ m.
 
-(b) Bây giờ chân thang cách tường 2 m, và đầu thang ở độ cao $\sqrt{25 - 4} = \sqrt{21} \approx 4.58$ m. Đầu thang trượt xuống khoảng 0.22 m, ít hơn nhiều so với 0.6 m. Độ thay đổi của hai cạnh góc vuông không bằng nhau, vì đại lượng không đổi là tổng bình phương của chúng, chứ không phải tổng của chúng.
+(b) Bây giờ chân thang cách tường 2 m, và đầu thang ở độ cao $\sqrt{25 - 4} = \sqrt{21} \approx 4.58$ m. Đầu thang trượt xuống khoảng 0,22 m, ít hơn nhiều so với 0,6 m. Độ thay đổi của hai cạnh góc vuông không bằng nhau, vì đại lượng không đổi là tổng bình phương của chúng, chứ không phải tổng của chúng.
 :::
 
 ::: solution exr:pyt-rhombus
@@ -200,7 +200,7 @@ Có ba cách trải hai mặt thành một hình chữ nhật, tùy theo cạnh 
 :::
 
 ::: solution exr:pyt-spider
-Đường đi đi từ một mặt sang một mặt kề với nó. Trải hai mặt thành một hình chữ nhật; đường đi ngắn nhất là đường chéo của hình chữ nhật đó. Ba hình chữ nhật có thể có là $6 \times (4 + 3)$, $4 \times (6 + 3)$ và $3 \times (6 + 4)$, với các đường chéo $\sqrt{36 + 49} = \sqrt{85} \approx 9.22$ m, $\sqrt{16 + 81} = \sqrt{97} \approx 9.85$ m và $\sqrt{9 + 100} = \sqrt{109} \approx 10.44$ m. Đường đi ngắn nhất dài khoảng 9.22 m: băng qua sàn nhà rồi leo lên bức tường dài. Đường chéo của căn phòng là $\sqrt{36 + 16 + 9} = \sqrt{61} \approx 7.81$ m.
+Đường đi đi từ một mặt sang một mặt kề với nó. Trải hai mặt thành một hình chữ nhật; đường đi ngắn nhất là đường chéo của hình chữ nhật đó. Ba hình chữ nhật có thể có là $6 \times (4 + 3)$, $4 \times (6 + 3)$ và $3 \times (6 + 4)$, với các đường chéo $\sqrt{36 + 49} = \sqrt{85} \approx 9.22$ m, $\sqrt{16 + 81} = \sqrt{97} \approx 9.85$ m và $\sqrt{9 + 100} = \sqrt{109} \approx 10.44$ m. Đường đi ngắn nhất dài khoảng 9,22 m: băng qua sàn nhà rồi leo lên bức tường dài. Đường chéo của căn phòng là $\sqrt{36 + 16 + 9} = \sqrt{61} \approx 7.81$ m.
 :::
 
 ::: hint exr:pyt-all-triples

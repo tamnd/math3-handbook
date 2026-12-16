@@ -14,11 +14,11 @@ Quay lại với Thales và @fig:smr-opening. Ta giả định ba điều về t
 $$ \frac{H}{L} = \frac{h}{\ell} , \qquad H = \frac{h}{\ell} \cdot L . $$
 
 ::: example ex:smr-tree
-Một cây thước mét có bóng dài 1.25 m. Cùng lúc đó, một cái cây có bóng dài 14 m. Chiều cao của cây là $H = \tfrac{1}{1.25} \cdot 14 = 11.2$ m.
+Một cây thước mét có bóng dài 1,25 m. Cùng lúc đó, một cái cây có bóng dài 14 m. Chiều cao của cây là $H = \tfrac{1}{1.25} \cdot 14 = 11.2$ m.
 :::
 
 ::: example ex:smr-pyramid
-Đại Kim tự tháp có đáy là một hình vuông cạnh khoảng 230 m. Giả sử một cây gậy dài 1 m có bóng dài 1.5 m. Cùng lúc đó, bóng của kim tự tháp vươn ra 104 m tính từ trung điểm một cạnh của đáy, theo hướng ngược với mặt trời. Bóng $L$ trong công thức bắt đầu từ chân đường cao, tức là tâm của đáy, nên $L = 115 + 104 = 219$ m. Khi đó $H = \tfrac{1}{1.5} \cdot 219 = 146$ m, gần với chiều cao mà các nhà sử học đưa ra cho kim tự tháp lúc mới xây.
+Đại Kim tự tháp có đáy là một hình vuông cạnh khoảng 230 m. Giả sử một cây gậy dài 1 m có bóng dài 1,5 m. Cùng lúc đó, bóng của kim tự tháp vươn ra 104 m tính từ trung điểm một cạnh của đáy, theo hướng ngược với mặt trời. Bóng $L$ trong công thức bắt đầu từ chân đường cao, tức là tâm của đáy, nên $L = 115 + 104 = 219$ m. Khi đó $H = \tfrac{1}{1.5} \cdot 219 = 146$ m, gần với chiều cao mà các nhà sử học đưa ra cho kim tự tháp lúc mới xây.
 :::
 
 Kim tự tháp cho thấy vì sao sự tương ứng quan trọng: phần bóng mà ta nhìn thấy bắt đầu từ mép đáy, nhưng cạnh của tam giác lại bắt đầu từ chân đường cao.
@@ -70,7 +70,7 @@ Trong tam giác có $AB = 6$, $AC = 9$ và $BC = 10$, đường phân giác kẻ
 :::
 
 ::: check chk:smr-uses
-1. Một cây cột cao 2 m có bóng dài 3.2 m. Cùng lúc đó, một tòa nhà có bóng dài 40 m. Tòa nhà cao bao nhiêu?
+1. Một cây cột cao 2 m có bóng dài 3,2 m. Cùng lúc đó, một tòa nhà có bóng dài 40 m. Tòa nhà cao bao nhiêu?
 2. Ở @fig:smr-river, $AB = 30$ m, $BC = 10$ m và $CD = 8$ m. Con sông rộng bao nhiêu?
 3. Trong tam giác có $AB = 5$, $AC = 7$ và $BC = 9$, đường phân giác kẻ từ $A$ cắt $BC$ tại $D$. Tìm $BD$.
 4. Phương pháp đo bằng bóng nắng giả định ba điều nào về thế giới thực?

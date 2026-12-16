@@ -15,7 +15,7 @@ Ba hay nhiều đường thẳng là **đồng quy** nếu có một điểm n�
 Ba đường thẳng vẽ ngẫu nhiên hầu như không bao giờ đồng quy. Ba giao điểm tạo thành một tam giác nhỏ. Vì vậy, khẳng định rằng ba đường thẳng của một tam giác đồng quy là một khẳng định mạnh, và nó cần được chứng minh.
 
 ::: pitfall pit:ctr-drawing (Một hình vẽ có vẻ cho thấy một điểm chung)
-Một nét bút chì rộng khoảng 0.3 mm. Ba đường thẳng có thể lệch khỏi một điểm 0.1 mm, và trên giấy chúng vẫn có vẻ đi qua một điểm. Hãy vẽ một tam giác với $AB = 7$ cm, $BC = 8$ cm và $CA = 9$ cm. Đánh dấu trung điểm $D$ của $BC$, trung điểm $E$ của $CA$, và điểm $F$ trên $AB$ với $AF = 3.6$ cm. Các đoạn thẳng $AD$, $BE$ và $CF$ có vẻ đi qua một điểm. Thực ra không phải vậy: chúng tạo thành một tam giác nhỏ với các cạnh ngắn hơn 1 mm. Với $AF = 3.5$ cm thì chúng đi qua một điểm, theo @thm:ctr-centroid. Một hình vẽ gợi ý một định lý. Chỉ có chứng minh mới quyết định được.
+Một nét bút chì rộng khoảng 0,3 mm. Ba đường thẳng có thể lệch khỏi một điểm 0,1 mm, và trên giấy chúng vẫn có vẻ đi qua một điểm. Hãy vẽ một tam giác với $AB = 7$ cm, $BC = 8$ cm và $CA = 9$ cm. Đánh dấu trung điểm $D$ của $BC$, trung điểm $E$ của $CA$, và điểm $F$ trên $AB$ với $AF = 3.6$ cm. Các đoạn thẳng $AD$, $BE$ và $CF$ có vẻ đi qua một điểm. Thực ra không phải vậy: chúng tạo thành một tam giác nhỏ với các cạnh ngắn hơn 1 mm. Với $AF = 3.5$ cm thì chúng đi qua một điểm, theo @thm:ctr-centroid. Một hình vẽ gợi ý một định lý. Chỉ có chứng minh mới quyết định được.
 :::
 
 ## Phương pháp

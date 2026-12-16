@@ -47,7 +47,7 @@ Ngũ giác có các đỉnh $(1, 0)$, $(5, 1)$, $(6, 4)$, $(3, 6)$ và $(0, 3)$,
 :::
 
 ::: figure fig:ara-coordinates {fig=s16-ara-coordinates width=0.42}
-Ngũ giác trong hình vuông có cạnh 6. Sáu mảnh tô đậm nằm ngoài ngũ giác có diện tích 13.5, nên ngũ giác có diện tích $36 - 13.5 = 22.5$.
+Ngũ giác trong hình vuông có cạnh 6. Sáu mảnh tô đậm nằm ngoài ngũ giác có diện tích 13,5, nên ngũ giác có diện tích $36 - 13.5 = 22.5$.
 :::
 
 ::: remark rem:ara-safe (Tiên đề 7 có an toàn không?)

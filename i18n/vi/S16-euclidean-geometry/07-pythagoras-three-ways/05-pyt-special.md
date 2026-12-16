@@ -31,7 +31,7 @@ Hai tam giác này được vẽ trong @fig:pyt-special.
 Vậy các cạnh của tam giác thứ nhất tỉ lệ với $1 : 1 : \sqrt2$, và các cạnh của tam giác thứ hai tỉ lệ với $1 : \sqrt3 : 2$. Theo @thm:smr-aa, mọi tam giác có các góc này đều đồng dạng với hai tam giác trên, nên các tỉ số này đúng với tất cả chúng.
 
 ::: example ex:pyt-equilateral (Đường cao và diện tích của tam giác đều)
-Tam giác đều cạnh $t$ có đường cao $\tfrac{\sqrt3}{2} t$. Đường cao chia nó thành hai tam giác có các góc $30^\circ$, $60^\circ$, $90^\circ$ và cạnh huyền $t$ (@prop:iso-apex-line), nên ta dùng @prop:pyt-special (b) với $2s = t$. Diện tích của nó là $\tfrac12 \cdot t \cdot \tfrac{\sqrt3}{2} t = \tfrac{\sqrt3}{4} t^2$. Với $t = 10$ cm, đường cao khoảng 8.66 cm và diện tích khoảng 43.3 cm².
+Tam giác đều cạnh $t$ có đường cao $\tfrac{\sqrt3}{2} t$. Đường cao chia nó thành hai tam giác có các góc $30^\circ$, $60^\circ$, $90^\circ$ và cạnh huyền $t$ (@prop:iso-apex-line), nên ta dùng @prop:pyt-special (b) với $2s = t$. Diện tích của nó là $\tfrac12 \cdot t \cdot \tfrac{\sqrt3}{2} t = \tfrac{\sqrt3}{4} t^2$. Với $t = 10$ cm, đường cao khoảng 8,66 cm và diện tích khoảng 43,3 cm².
 :::
 
 ::: pitfall pit:pyt-half-angle (Nửa góc không phải là nửa cạnh)

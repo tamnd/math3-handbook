@@ -64,7 +64,7 @@ Vì sao $X$ là điểm cần tìm? Trong tam giác $A P_5 B$, đường thẳng
 Làm các bước tương tự với $m + n$ bước bằng nhau, ta chia được một đoạn thẳng theo tỉ số $m : n$ bất kỳ của hai số tự nhiên. Vẽ tất cả các đường song song, và đoạn thẳng $AB$ được chia thành $m + n$ phần bằng nhau.
 
 ::: example ex:smr-divide-numbers
-Một tấm ván dài 1.2 m cần được cắt theo tỉ số $3 : 5$. Các mảnh dài $\tfrac{3}{8} \cdot 1.2 = 0.45$ m và $\tfrac{5}{8} \cdot 1.2 = 0.75$ m. Với phép dựng ở trên, bạn đánh dấu 8 bước bằng nhau và vẽ đường song song qua bước thứ ba, và bạn không cần tính toán gì. Điều này có ích khi độ dài không phải là một số tròn trên thước của bạn.
+Một tấm ván dài 1,2 m cần được cắt theo tỉ số $3 : 5$. Các mảnh dài $\tfrac{3}{8} \cdot 1.2 = 0.45$ m và $\tfrac{5}{8} \cdot 1.2 = 0.75$ m. Với phép dựng ở trên, bạn đánh dấu 8 bước bằng nhau và vẽ đường song song qua bước thứ ba, và bạn không cần tính toán gì. Điều này có ích khi độ dài không phải là một số tròn trên thước của bạn.
 :::
 
 ::: check chk:smr-converse

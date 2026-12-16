@@ -77,7 +77,7 @@ Theo @thm:smr-intercept, $AE / EC = AD / DB = 3/5$, nên $EC = 4.5 \cdot \tfrac{
 ::: solution exr:smr-which-test
 (a) Các góc thứ ba là $\angle C = 180^\circ - 35^\circ - 85^\circ = 60^\circ$ và $\angle F = 180^\circ - 60^\circ - 35^\circ = 85^\circ$. Vậy cả hai tam giác đều có các góc $35^\circ$, $60^\circ$ và $85^\circ$, và theo trường hợp g.g, $\triangle ABC \sim \triangle EDF$, với $A \to E$, $B \to F$, $C \to D$.
 
-(b) Theo thứ tự tăng dần, các cạnh là 3, 5, 7 và 4.5, 7.5, 10.5, với các tỉ số đều bằng $1.5$. Vậy hai tam giác đồng dạng theo trường hợp c.c.c. Sự tương ứng đưa $AB = 3$ thành $EF = 4.5$, $BC = 5$ thành $FD = 7.5$ và $CA = 7$ thành $DE = 10.5$. Đỉnh $B$ là đỉnh chung của $AB$ và $BC$, nên nó ứng với đỉnh chung $F$ của $EF$ và $FD$. Tương tự, $A \to E$ và $C \to D$: $\triangle ABC \sim \triangle EFD$.
+(b) Theo thứ tự tăng dần, các cạnh là 3; 5; 7 và 4,5; 7,5; 10,5, với các tỉ số đều bằng $1.5$. Vậy hai tam giác đồng dạng theo trường hợp c.c.c. Sự tương ứng đưa $AB = 3$ thành $EF = 4.5$, $BC = 5$ thành $FD = 7.5$ và $CA = 7$ thành $DE = 10.5$. Đỉnh $B$ là đỉnh chung của $AB$ và $BC$, nên nó ứng với đỉnh chung $F$ của $EF$ và $FD$. Tương tự, $A \to E$ và $C \to D$: $\triangle ABC \sim \triangle EFD$.
 
 (c) Các góc bằng nhau nằm ở $A$ và $E$. Các cạnh kề $A$ là 4 và 6, các cạnh kề $E$ là $ED = 8$ và $EF = 12$, theo tỉ số 2. Theo trường hợp c.g.c, $\triangle ABC \sim \triangle EDF$, với $A \to E$, $B \to D$, $C \to F$.
 :::
@@ -133,7 +133,7 @@ Gọi $T$ là gốc và $P$ là ngọn cây, $M$ là cái gương, $L$ là đi�
 ::: solution exr:smr-half-area
 (a) Tam giác $ADE$ đồng dạng với $ABC$ theo tỉ số $k = AD / AB$, và diện tích của nó bằng $k^2$ lần diện tích của $ABC$. Từ $k^2 = \tfrac{1}{4}$ ta được $k = \tfrac{1}{2}$, nên $AD = 6$ cm: $D$ là trung điểm của $AB$.
 
-(b) Bây giờ $k^2 = \tfrac{1}{2}$, nên $k = 1 / \sqrt{2}$ và $AD = 12 / \sqrt{2} = 6\sqrt{2} \approx 8.49$ cm, tức là khoảng 84.9 mm.
+(b) Bây giờ $k^2 = \tfrac{1}{2}$, nên $k = 1 / \sqrt{2}$ và $AD = 12 / \sqrt{2} = 6\sqrt{2} \approx 8.49$ cm, tức là khoảng 84,9 mm.
 :::
 
 ::: solution exr:smr-midsegment

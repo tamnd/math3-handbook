@@ -16,7 +16,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ctr-circumcentre
-1. Cạnh huyền là $\sqrt{25 + 144} = 13$ cm, và theo @prop:ctr-right-triangle bán kính đường tròn ngoại tiếp là 6.5 cm.
+1. Cạnh huyền là $\sqrt{25 + 144} = 13$ cm, và theo @prop:ctr-right-triangle bán kính đường tròn ngoại tiếp là 6,5 cm.
 2. @prop:cir-three-points, cho bước chứng minh rằng đường trung trực $m$ của $AB$ và đường trung trực $n$ của $BC$ cắt nhau.
 3. Ta chứng minh rằng giao điểm $O$ của $m$ và $n$ nằm trên đường trung trực thứ ba. Khi đó đường trung trực thứ ba đi qua $O$, nên nó gặp $m$ và $n$ tại đó.
 4. $PA = PC$, vì cả hai đều là bán kính. Theo @thm:iso-perp-bisector, $P$ nằm trên đường trung trực của $AC$.

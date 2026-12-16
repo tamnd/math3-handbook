@@ -59,13 +59,13 @@ Diện tích là $\tfrac12 \cdot 14 \cdot 12 = 84$ cm². Theo @cor:ara-heights, 
 :::
 
 ::: solution exr:ara-grid
-Hình chữ nhật có các góc $(1, 1)$ và $(7, 6)$ có diện tích 30. Nằm ngoài tứ giác là các tam giác có các cạnh góc vuông 6 và 1 ở phía dưới, 4 và 1 ở bên phải, 4 và 1 ở phía trên, 1 và 4 ở bên trái, và hình vuông đơn vị tại $(1, 5)$. Chúng có diện tích $3 + 2 + 2 + 2 + 1 = 10$, nên tứ giác có diện tích 20. Kiểm tra: đường chéo từ $(1, 1)$ đến $(6, 6)$ cho hai tam giác có diện tích 12.5 và 7.5, chẳng hạn tính bằng @exr:ara-shoelace.
+Hình chữ nhật có các góc $(1, 1)$ và $(7, 6)$ có diện tích 30. Nằm ngoài tứ giác là các tam giác có các cạnh góc vuông 6 và 1 ở phía dưới, 4 và 1 ở bên phải, 4 và 1 ở phía trên, 1 và 4 ở bên trái, và hình vuông đơn vị tại $(1, 5)$. Chúng có diện tích $3 + 2 + 2 + 2 + 1 = 10$, nên tứ giác có diện tích 20. Kiểm tra: đường chéo từ $(1, 1)$ đến $(6, 6)$ cho hai tam giác có diện tích 12,5 và 7,5, chẳng hạn tính bằng @exr:ara-shoelace.
 :::
 
 ::: solution exr:ara-perimeter
 (a) Chẳng hạn $1 \times 11$, $3 \times 9$ và $5 \times 7$, với các diện tích 11, 27 và 35 cm². Các cạnh là $x$ và $12 - x$, và $x (12 - x) = 36 - (x - 6)^2$, nên hình vuông có cạnh 6 cm có diện tích lớn nhất, bằng 36 cm².
 
-(b) Chẳng hạn $0.24 \times 100$: diện tích là 24 cm², và chu vi là 200.48 cm.
+(b) Chẳng hạn $0.24 \times 100$: diện tích là 24 cm², và chu vi là 200,48 cm.
 :::
 
 ::: solution exr:ara-parallelogram-point
