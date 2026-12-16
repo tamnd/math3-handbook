@@ -1,0 +1,9 @@
+title: "Quanh đường tròn: góc có số đo bất kỳ"
+budget: 24
+concepts: [standard-position, coterminal-angles, unit-circle, sine-any-angle, cosine-any-angle, tangent-any-angle, reference-angle, angle-of-inclination]
+figures: [s19-uci-opening, s19-uci-standard, s19-uci-unit-circle, s19-uci-signs, s19-uci-reference, s19-uci-symmetry, s19-uci-point, s19-uci-incline]
+sources: [gelfand2001, kodaira1996, axler2012, lang1971, maor1998]
+source: content/S19-trigonometry/05-any-angle/chapter.yaml
+source_hash: "dad3e5a4"
+translator: agent
+reviewed_by: ""
