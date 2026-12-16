@@ -1,0 +1,9 @@
+title: "Ba cách chứng minh định lý Pythagore"
+budget: 30
+concepts: []
+figures: [s16-pyt-opening, s16-pyt-similar, s16-pyt-euclid, s16-pyt-garfield, s16-pyt-converse, s16-pyt-acute-obtuse, s16-pyt-special, s16-pyt-distance, s16-pyt-box]
+sources: [heath1908, kiselev2006, jacobs2003, hadamard2008, oconnor2000py, loomis1940, robson2002, oconnor1999pt, oconnor2003nc, oconnor2003tc, joyce1996i47, wiles1995, oconnor1999hc, oconnor1999ah]
+source: content/S16-euclidean-geometry/07-pythagoras-three-ways/chapter.yaml
+source_hash: "cbe23406"
+translator: agent
+reviewed_by: ""
