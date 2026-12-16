@@ -1,0 +1,13 @@
+# The labels of figs/F4/f4-fla-proof-outline.py in Vietnamese.
+'\texttt{finrank\ K\ V\ =\ finrank\ K\ (ker\ T)\ +\ finrank\ K\ (range\ T)}': '\texttt{finrank\ K\ V\ =\ finrank\ K\ (ker\ T)\ +\ finrank\ K\ (range\ T)}'
+'\texttt{omega}': '\texttt{omega}'
+'\texttt{hdim}': '\texttt{hdim}'
+'\texttt{Submodule.finrank\_add\_eq\_of\_isCompl}': '\texttt{Submodule.finrank\_add\_eq\_of\_isCompl}'
+'\texttt{hCdim}': '\texttt{hCdim}'
+'\texttt{LinearMap.finrank\_range\_of\_inj}': '\texttt{LinearMap.finrank\_range\_of\_inj}'
+'\texttt{C,\ hC\ :\ IsCompl\ (ker\ T)\ C}': '\texttt{C,\ hC\ :\ IsCompl\ (ker\ T)\ C}'
+'\texttt{Submodule.exists\_isCompl}': '\texttt{Submodule.exists\_isCompl}'
+'\texttt{hspan}': '\texttt{hspan}'
+'\texttt{LinearMap.map\_le\_range,\ mem\_sup}': '\texttt{LinearMap.map\_le\_range,\ mem\_sup}'
+'\texttt{hinj}': '\texttt{hinj}'
+'\texttt{LinearMap.ker\_eq\_bot''}': '\texttt{LinearMap.ker\_eq\_bot''}'

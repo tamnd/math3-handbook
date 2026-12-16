@@ -1,0 +1,12 @@
+# The labels of figs/F4/f4-fla-two-definitions.py in Vietnamese.
+'\texttt{LinMap\ K\ V\ W}': '\texttt{LinMap\ K\ V\ W}'
+'\texttt{toFun\ :\ V\ $\to$\ W}': '\texttt{toFun\ :\ V\ $\to$\ W}'
+'AddHom': 'AddHom'
+'\texttt{map\_add\ :\ $\forall$\ u\ v,\ ...}': '\texttt{map\_add\ :\ $\forall$\ u\ v,\ ...}'
+'\texttt{map\_add''\ :\ $\forall$\ x\ y,\ ...}': '\texttt{map\_add''\ :\ $\forall$\ x\ y,\ ...}'
+'\texttt{map\_smul\ :\ $\forall$\ c\ v,\ ...}': '\texttt{map\_smul\ :\ $\forall$\ c\ v,\ ...}'
+'\texttt{map\_smul''\ :\ $\forall$\ m\ x,\ ...}': '\texttt{map\_smul''\ :\ $\forall$\ m\ x,\ ...}'
+'MulActionHom': 'MulActionHom'
+'\texttt{toLinearMap}': '\texttt{toLinearMap}'
+'\texttt{ofLinearMap}': '\texttt{ofLinearMap}'
+'\texttt{equivLinearMap\ :\ LinMap\ K\ V\ W\ $\simeq$\ (V\ $\to_{\ell}$[K]\ W)}': '\texttt{equivLinearMap\ :\ LinMap\ K\ V\ W\ $\simeq$\ (V\ $\to_{\ell}$[K]\ W)}'

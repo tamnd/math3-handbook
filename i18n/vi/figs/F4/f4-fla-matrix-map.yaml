@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-fla-matrix-map.py in Vietnamese.
+'\texttt{Pi.single\ j\ 1}': '\texttt{Pi.single\ j\ 1}'
+'\texttt{matrixOf\ T}': '\texttt{matrixOf\ T}'
+'column $j$ is $T\mathbf{e}_j$': 'cột $j$ là $T\mathbf{e}_j$'
