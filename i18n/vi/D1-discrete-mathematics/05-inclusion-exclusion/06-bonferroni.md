@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức Bonferroni
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/06-bonferroni.md
-source_hash: "1d25dad0"
+source_hash: "133b1a80"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ \sum_{j=0}^{t} (-1)^j \binom{m}{j} = (-1)^t \binom{m - 1}{t} . $$
 Quy nạp theo $t$. Với $t = 0$, cả hai vế đều bằng 1. Giả sử đẳng thức đúng với $t$. Quy tắc Pascal cho $\binom{m}{t+1} = \binom{m-1}{t+1} + \binom{m-1}{t}$, nên
 $$ \sum_{j=0}^{t+1} (-1)^j \binom{m}{j} = (-1)^t \binom{m-1}{t} + (-1)^{t+1} \binom{m-1}{t+1} + (-1)^{t+1} \binom{m-1}{t} = (-1)^{t+1} \binom{m-1}{t+1} . $$
 Với $t \ge m$, vế phải bằng 0, đúng như tổng đầy đủ $(1-1)^m$ phải bằng.
+:::
+
+::: lean lem:ie-partial-binomial
 :::
 
 ::: theorem thm:bonferroni (Bất đẳng thức Bonferroni)

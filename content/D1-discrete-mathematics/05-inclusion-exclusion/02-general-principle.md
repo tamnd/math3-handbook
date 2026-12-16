@@ -16,6 +16,9 @@ $$ \Bigl\lvert U \setminus \bigcup_{i=1}^{n} A_i \Bigr\rvert = \sum_{J \subseteq
 Equivalently, $\lvert A_1 \cup \dots \cup A_n \rvert = \sum_{\varnothing \ne J \subseteq [n]} (-1)^{\lvert J \rvert - 1} \lvert A_J \rvert$.
 :::
 
+::: lean thm:inclusion-exclusion
+:::
+
 The two forms say the same thing: the term $J = \varnothing$ of @eq:ie-general is $\lvert U \rvert$, and the rest is minus the size of the union. This theorem is the **principle of inclusion and exclusion**. For $n = 2$ and $n = 3$ it gives @eq:ie-two-none and @eq:ie-three. The sum has $2^n$ terms, one for each subset of $[n]$.
 
 ## The proof: count each element

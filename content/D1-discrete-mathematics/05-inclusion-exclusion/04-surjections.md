@@ -23,6 +23,9 @@ $$ \operatorname{Sur}(n, k) = \sum_{j=0}^{k} (-1)^j \binom{k}{j} (k - j)^n . $$ 
 Let $U$ be the set of all functions from $[n]$ to $[k]$; there are $k^n$ of them by @thm:count-functions. For $i \in [k]$ let $A_i$ be the set of functions that miss the value $i$. A function is onto exactly when it lies in none of the $A_i$. For $J \subseteq [k]$, the functions in $A_J$ miss each value in $J$, so they are the functions from $[n]$ to $[k] \setminus J$, and $\lvert A_J \rvert = (k - \lvert J \rvert)^n$. This depends only on $\lvert J \rvert$, and @cor:ie-symmetric gives @eq:ie-surjections.
 :::
 
+::: lean thm:surjection-count
+:::
+
 For four balls in three boxes with no box empty, @eq:ie-surjections gives $3^4 - 3 \cdot 2^4 + 3 \cdot 1^4 - 0 = 81 - 48 + 3 = 36$. The first values of $\operatorname{Sur}(n, k)$ for $1 \le k \le n \le 5$ are below.
 
 | | $k = 1$ | $k = 2$ | $k = 3$ | $k = 4$ | $k = 5$ |

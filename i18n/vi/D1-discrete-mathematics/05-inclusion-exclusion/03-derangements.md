@@ -1,7 +1,7 @@
 ---
 title: Hoán vị không điểm cố định
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/03-derangements.md
-source_hash: "84dee9aa"
+source_hash: "2debd181"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $$ D_n = n! \sum_{k=0}^{n} \frac{(-1)^k}{k!} = n! \left( 1 - \frac{1}{1!} + \fra
 ::: proof
 Gọi $U$ là tập các hoán vị của $[n]$, và với $i \in [n]$, gọi $A_i$ là tập các hoán vị có $\sigma(i) = i$. Các hoán vị không điểm cố định là các hoán vị không thuộc tập $A_i$ nào. Với $J \subseteq [n]$, một hoán vị thuộc $A_J$ khi nó giữ cố định mọi phần tử của $J$. Một hoán vị như thế chính là một hoán vị của $n - \lvert J \rvert$ phần tử còn lại, vì nó phải biến $[n] \setminus J$ lên chính nó. Vậy theo @thm:count-permutations, $\lvert A_J \rvert = (n - \lvert J \rvert)!$, chỉ phụ thuộc vào $\lvert J \rvert$. Theo @cor:ie-symmetric,
 $$ D_n = \sum_{k=0}^{n} (-1)^k \binom{n}{k} (n - k)! = \sum_{k=0}^{n} (-1)^k \frac{n!}{k!} . $$
+:::
+
+::: lean thm:derangement-count
 :::
 
 Với $n = 4$, công thức cho $24 - 24 + 12 - 4 + 1 = 9$, khớp với @fig:ie-hats. Các giá trị đầu tiên được cho dưới đây.

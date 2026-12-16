@@ -23,6 +23,9 @@ $$ \sum_{j=0}^{t+1} (-1)^j \binom{m}{j} = (-1)^t \binom{m-1}{t} + (-1)^{t+1} \bi
 For $t \ge m$ the right side is 0, as the full sum $(1-1)^m$ must be.
 :::
 
+::: lean lem:ie-partial-binomial
+:::
+
 ::: theorem thm:bonferroni (Bonferroni inequalities)
 Let $A_1, \dots, A_n$ be subsets of a finite set $U$, and let $0 \le t \le n$. Then
 $$ N_0 \le \sum_{j=0}^{t} (-1)^j S_j \quad \text{if $t$ is even,} \qquad N_0 \ge \sum_{j=0}^{t} (-1)^j S_j \quad \text{if $t$ is odd.} $$

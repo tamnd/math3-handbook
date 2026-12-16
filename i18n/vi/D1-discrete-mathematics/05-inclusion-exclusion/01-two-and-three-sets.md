@@ -1,7 +1,7 @@
 ---
 title: Hai tập và ba tập
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/01-two-and-three-sets.md
-source_hash: "ea2e43b4"
+source_hash: "dd2a7917"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ \lvert A \cup B \rvert = \lvert A \rvert + \lvert B \rvert - \lvert A \cap B 
 
 ::: proof
 Hợp $A \cup B$ là hợp rời nhau của $A$ và $B \setminus A$, nên theo @thm:sum-rule, $\lvert A \cup B \rvert = \lvert A \rvert + \lvert B \setminus A \rvert$. Tập $B$ là hợp rời nhau của $B \setminus A$ và $A \cap B$, nên $\lvert B \rvert = \lvert B \setminus A \rvert + \lvert A \cap B \rvert$. Rút $\lvert B \setminus A \rvert$ từ đẳng thức thứ hai rồi thay vào đẳng thức thứ nhất.
+:::
+
+::: lean prop:ie-two-sets
 :::
 
 Câu hỏi thường hỏi về các phần tử nằm ngoài cả hai tập. Cho $U$ là một tập hữu hạn chứa $A$ và $B$; ta gọi nó là tập vũ trụ. Các phần tử của $U$ không thuộc $A$ và cũng không thuộc $B$ tạo thành phần bù của $A \cup B$ trong $U$, nên số các phần tử đó là

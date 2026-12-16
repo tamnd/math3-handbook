@@ -31,6 +31,9 @@ $$ \varphi(n) = \sum_{J \subseteq [r]} (-1)^{\lvert J \rvert} \frac{n}{d_J} = n 
 The last step expands the product: each term of the expansion picks, from each factor $1 - 1/p_i$, either the 1 or the $-1/p_i$, and the set $J$ records the factors where it picks $-1/p_i$.
 :::
 
+::: lean thm:totient-formula
+:::
+
 For $n = 30 = 2 \cdot 3 \cdot 5$ the formula gives $\varphi(30) = 30 \cdot \frac12 \cdot \frac23 \cdot \frac45 = 8$. @fig:ie-totient-sieve shows the same count as a sieve: cross out the multiples of each prime factor, and count what is left.
 
 ::: figure fig:ie-totient-sieve {fig=d1-totient-sieve width=0.85}

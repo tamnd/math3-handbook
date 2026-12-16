@@ -1,7 +1,7 @@
 ---
 title: Nguyên lý tổng quát
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/02-general-principle.md
-source_hash: "2b70b571"
+source_hash: "a1b7dbcf"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ là tập các phần tử có mọi tính chất trong $J$. Như vậy $A_{\{2,
 Cho $A_1, \dots, A_n$ là các tập con của một tập hữu hạn $U$. Số phần tử của $U$ không thuộc tập $A_i$ nào là
 $$ \Bigl\lvert U \setminus \bigcup_{i=1}^{n} A_i \Bigr\rvert = \sum_{J \subseteq [n]} (-1)^{\lvert J \rvert} \, \lvert A_J \rvert . $$ {#eq:ie-general}
 Một cách tương đương, $\lvert A_1 \cup \dots \cup A_n \rvert = \sum_{\varnothing \ne J \subseteq [n]} (-1)^{\lvert J \rvert - 1} \lvert A_J \rvert$.
+:::
+
+::: lean thm:inclusion-exclusion
 :::
 
 Hai dạng này nói cùng một điều: số hạng $J = \varnothing$ của @eq:ie-general là $\lvert U \rvert$, và phần còn lại bằng số đối của số phần tử của hợp. Định lý này là **nguyên lý bao hàm và loại trừ**. Với $n = 2$ và $n = 3$, nó cho @eq:ie-two-none và @eq:ie-three. Tổng có $2^n$ số hạng, mỗi số hạng ứng với một tập con của $[n]$.

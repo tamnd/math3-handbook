@@ -30,6 +30,9 @@ Let $U$ be the set of permutations of $[n]$, and for $i \in [n]$ let $A_i$ be th
 $$ D_n = \sum_{k=0}^{n} (-1)^k \binom{n}{k} (n - k)! = \sum_{k=0}^{n} (-1)^k \frac{n!}{k!} . $$
 :::
 
+::: lean thm:derangement-count
+:::
+
 For $n = 4$ the formula gives $24 - 24 + 12 - 4 + 1 = 9$, in agreement with @fig:ie-hats. The first values are below.
 
 | $n$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |

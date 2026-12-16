@@ -15,6 +15,9 @@ $$ \lvert A \cup B \rvert = \lvert A \rvert + \lvert B \rvert - \lvert A \cap B 
 The union $A \cup B$ is the disjoint union of $A$ and $B \setminus A$, so $\lvert A \cup B \rvert = \lvert A \rvert + \lvert B \setminus A \rvert$ by @thm:sum-rule. The set $B$ is the disjoint union of $B \setminus A$ and $A \cap B$, so $\lvert B \rvert = \lvert B \setminus A \rvert + \lvert A \cap B \rvert$. Take $\lvert B \setminus A \rvert$ from the second equation and put it into the first.
 :::
 
+::: lean prop:ie-two-sets
+:::
+
 Often the question asks for the elements outside both sets. Let $U$ be a finite set that contains $A$ and $B$; we call it the universe. The elements of $U$ in neither $A$ nor $B$ form the complement of $A \cup B$ in $U$, so their number is
 $$ \lvert U \rvert - \lvert A \rvert - \lvert B \rvert + \lvert A \cap B \rvert . $$ {#eq:ie-two-none}
 In the class of @fig:ie-venn-two this is $30 - 18 - 15 + 8 = 5$.

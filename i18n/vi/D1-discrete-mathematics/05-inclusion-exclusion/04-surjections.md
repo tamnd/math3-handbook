@@ -1,7 +1,7 @@
 ---
 title: Toàn ánh
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/04-surjections.md
-source_hash: "8a2a55df"
+source_hash: "a19d3b06"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ \operatorname{Sur}(n, k) = \sum_{j=0}^{k} (-1)^j \binom{k}{j} (k - j)^n . $$ 
 
 ::: proof
 Gọi $U$ là tập mọi hàm từ $[n]$ tới $[k]$; theo @thm:count-functions, có $k^n$ hàm như vậy. Với $i \in [k]$, gọi $A_i$ là tập các hàm không nhận giá trị $i$. Một hàm là toàn ánh khi và chỉ khi nó không thuộc tập $A_i$ nào. Với $J \subseteq [k]$, các hàm trong $A_J$ không nhận giá trị nào thuộc $J$, nên chúng chính là các hàm từ $[n]$ tới $[k] \setminus J$, và $\lvert A_J \rvert = (k - \lvert J \rvert)^n$. Số này chỉ phụ thuộc vào $\lvert J \rvert$, và @cor:ie-symmetric cho @eq:ie-surjections.
+:::
+
+::: lean thm:surjection-count
 :::
 
 Với bốn quả bóng trong ba hộp và không hộp nào rỗng, @eq:ie-surjections cho $3^4 - 3 \cdot 2^4 + 3 \cdot 1^4 - 0 = 81 - 48 + 3 = 36$. Bảng dưới đây cho các giá trị đầu tiên của $\operatorname{Sur}(n, k)$ với $1 \le k \le n \le 5$.

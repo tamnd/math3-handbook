@@ -1,7 +1,7 @@
 ---
 title: Hàm phi Euler
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/05-euler-totient.md
-source_hash: "a32f1cbc"
+source_hash: "ead75906"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ \varphi(n) = n \prod_{i=1}^{r} \left( 1 - \frac{1}{p_i} \right) . $$ {#eq:ie-
 Tiếp theo, với $J \subseteq [r]$, đặt $d_J = \prod_{i \in J} p_i$, với $d_\varnothing = 1$. Một số nguyên chia hết cho mọi $p_i$ với $i \in J$ thì chia hết cho $d_J$, theo @cor:div-coprime-product áp dụng nhiều lần, vì các số nguyên tố phân biệt thì nguyên tố cùng nhau. Vậy $A_J$ là tập các bội của $d_J$ trong $[n]$. Vì $d_J$ chia hết $n$ nên có đúng $n / d_J$ bội như thế. Theo @thm:inclusion-exclusion,
 $$ \varphi(n) = \sum_{J \subseteq [r]} (-1)^{\lvert J \rvert} \frac{n}{d_J} = n \sum_{J \subseteq [r]} \prod_{i \in J} \left( -\frac{1}{p_i} \right) = n \prod_{i=1}^{r} \left( 1 - \frac{1}{p_i} \right) . $$
 Bước cuối cùng là khai triển tích: mỗi số hạng của khai triển chọn, từ mỗi thừa số $1 - 1/p_i$, hoặc số 1 hoặc $-1/p_i$, và tập $J$ ghi lại các thừa số mà tại đó ta chọn $-1/p_i$.
+:::
+
+::: lean thm:totient-formula
 :::
 
 Với $n = 30 = 2 \cdot 3 \cdot 5$, công thức cho $\varphi(30) = 30 \cdot \frac12 \cdot \frac23 \cdot \frac45 = 8$. @fig:ie-totient-sieve trình bày cùng phép đếm đó dưới dạng một cái sàng: gạch bỏ các bội của từng ước nguyên tố, rồi đếm những số còn lại.
