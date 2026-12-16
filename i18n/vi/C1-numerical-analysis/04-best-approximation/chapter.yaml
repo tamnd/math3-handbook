@@ -1,0 +1,9 @@
+title: Xấp xỉ tốt nhất và đa thức Chebyshev
+budget: 30
+concepts: [best-approximation-subspace, hilbert-matrix, orthogonal-polynomial, three-term-recurrence, legendre-polynomial, minimax-approximation, equioscillation-theorem, remez-algorithm, chebyshev-series, bernstein-ellipse]
+figures: [c1-bap-opening, c1-bap-norms, c1-bap-hilbert, c1-bap-legendre, c1-bap-chebyshev-t, c1-bap-monic, c1-bap-equioscillation, c1-bap-remez, c1-bap-bernstein-ellipses, c1-bap-coefficients, c1-bap-near-best]
+sources: [trefethen2019, suli2003, chebyshev1854, remez1934, hilbert1894, haar1918, clenshaw1955]
+source: content/C1-numerical-analysis/04-best-approximation/chapter.yaml
+source_hash: "30530ecd"
+translator: agent
+reviewed_by: ""

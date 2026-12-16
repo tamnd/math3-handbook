@@ -253,11 +253,13 @@
 - id: best-approximation-subspace
   term:
     en: best approximation from a subspace
+    vi: xấp xỉ tốt nhất từ một không gian con
   home: C1/04-best-approximation/01-bap-normed
   prerequisites: [norm, uniform-norm]
 - id: hilbert-matrix
   term:
     en: Hilbert matrix
+    vi: ma trận Hilbert
   forms:
     en: [Hilbert matrices]
   home: C1/04-best-approximation/02-bap-least-squares
@@ -265,6 +267,7 @@
 - id: orthogonal-polynomial
   term:
     en: orthogonal polynomials
+    vi: đa thức trực giao
   forms:
     en: [orthogonal polynomial]
   home: C1/04-best-approximation/02-bap-least-squares
@@ -272,11 +275,13 @@
 - id: three-term-recurrence
   term:
     en: three-term recurrence
+    vi: hệ thức truy hồi ba số hạng
   home: C1/04-best-approximation/02-bap-least-squares
   prerequisites: [orthogonal-polynomial]
 - id: legendre-polynomial
   term:
     en: Legendre polynomials
+    vi: đa thức Legendre
   forms:
     en: [Legendre polynomial]
   home: C1/04-best-approximation/02-bap-least-squares
@@ -284,20 +289,25 @@
 - id: minimax-approximation
   term:
     en: minimax approximation
+    vi: xấp xỉ minimax
   forms:
     en: [minimax polynomial]
+    vi: [đa thức minimax]
   home: C1/04-best-approximation/04-bap-minimax
   prerequisites: [best-approximation-subspace, uniform-norm]
 - id: equioscillation-theorem
   term:
     en: equioscillation theorem
+    vi: định lý dao động đều
   forms:
     en: [alternation theorem]
+    vi: [định lý xen kẽ]
   home: C1/04-best-approximation/04-bap-minimax
   prerequisites: [minimax-approximation]
 - id: remez-algorithm
   term:
     en: Remez algorithm
+    vi: thuật toán Remez
   forms:
     en: [Remez exchange algorithm]
   home: C1/04-best-approximation/04-bap-minimax
@@ -305,13 +315,16 @@
 - id: chebyshev-series
   term:
     en: Chebyshev series
+    vi: chuỗi Chebyshev
   forms:
     en: [Chebyshev coefficients]
+    vi: [hệ số Chebyshev]
   home: C1/04-best-approximation/05-bap-series
   prerequisites: [fourier-coefficient]
 - id: bernstein-ellipse
   term:
     en: Bernstein ellipse
+    vi: elip Bernstein
   forms:
     en: [Bernstein ellipses]
   home: C1/04-best-approximation/05-bap-series
