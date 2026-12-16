@@ -1,0 +1,11 @@
+key: hausdorff1924
+type: article
+authors: [Felix Hausdorff]
+title: "Die Mengen G_δ in vollständigen Räumen"
+journal: Fundamenta Mathematicae
+volume: 6
+year: 1924
+pages: 146-148
+doi: 10.4064/fm-6-1-146-148
+open: true
+note: "In German. The sets G-delta in complete spaces. Hausdorff proves, with no separability assumption, that a G-delta subset of a complete metric space carries an equivalent complete metric."

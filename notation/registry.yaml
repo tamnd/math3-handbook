@@ -2109,6 +2109,8 @@ symbols:
     local:
       - scope: A4/05-polynomial-rings
         meaning: the polynomials in x with coefficients in a commutative ring R
+      - scope: G1/11-complete-baire
+        meaning: the set of the points y with (x, y) in the entourage U, as U[x]
   # A2 Advanced Linear Algebra, Chapter 8
   - latex: 'T^{*}'
     meaning: the adjoint of a linear map T between inner product spaces
@@ -3500,6 +3502,11 @@ symbols:
   - latex: '\beta X'
     meaning: the Stone-Cech compactification of a completely regular space X
     concept: stone-cech-compactification
+    volume: G1
+  # G1 Topology, Chapter 11
+  - latex: '\mathcal{N}'
+    meaning: the Baire space of sequences, the product of countably many copies of the discrete space N
+    concept: baire-sequence-space
     volume: G1
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1

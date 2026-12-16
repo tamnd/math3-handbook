@@ -1,0 +1,5 @@
+title: Complete metric spaces and the Baire category theorem
+budget: 24
+concepts: [completely-metrizable, polish-space, baire-sequence-space, uniform-space, entourage, cauchy-filter]
+figures: [g1-cplt-opening, g1-cplt-graph-metric, g1-cplt-open-subset, g1-cplt-continued-fraction, g1-cplt-polish-image, g1-cplt-baire-lch, g1-cplt-entourage, g1-cplt-classes]
+sources: [baire1899, alexandroff1924cr, hausdorff1924, weil1937, maligranda2024, kechris1995, munkres2000, engelking1989, mathlib2026]

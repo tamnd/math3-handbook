@@ -1323,6 +1323,66 @@
     vi: [họ σ-hữu hạn địa phương]
   home: G1/10-metrization/05-metz-nagata-smirnov
   prerequisites: [locally-finite-family, topology-basis]
+# G1 Topology, Chapter 11: Complete metric spaces and the Baire category theorem.
+- id: completely-metrizable
+  term:
+    en: completely metrizable space
+    vi: không gian khả mêtric đầy đủ
+  forms:
+    en: [completely metrizable, completely metrizable spaces]
+    vi: [khả mêtric đầy đủ]
+  home: G1/11-complete-baire/01-cplt-recall
+  prerequisites: [complete-metric-space, metrizable-space]
+  mathlib: TopologicalSpace.IsCompletelyMetrizableSpace
+- id: polish-space
+  term:
+    en: Polish space
+    vi: không gian Ba Lan
+  forms:
+    en: [Polish spaces, Polish]
+    vi: [các không gian Ba Lan]
+  home: G1/11-complete-baire/03-cplt-polish
+  prerequisites: [completely-metrizable, separable-space]
+  mathlib: PolishSpace
+- id: baire-sequence-space
+  term:
+    en: Baire space of sequences
+    vi: không gian Baire của các dãy
+  forms:
+    en: [Baire sequence space]
+    vi: [không gian dãy Baire]
+  home: G1/11-complete-baire/03-cplt-polish
+  prerequisites: [product-topology, discrete-topology, polish-space]
+- id: uniform-space
+  term:
+    en: uniform space
+    vi: không gian đều
+  forms:
+    en: [uniform spaces, uniform structure, uniform structures]
+    vi: [các không gian đều, cấu trúc đều]
+  home: G1/11-complete-baire/05-cplt-uniform
+  prerequisites: [set-filter, cartesian-product, topological-space]
+  mathlib: UniformSpace
+- id: entourage
+  term:
+    en: entourage
+    vi: lân cận đều
+  forms:
+    en: [entourages]
+    vi: [các lân cận đều]
+  home: G1/11-complete-baire/05-cplt-uniform
+  prerequisites: [uniform-space]
+  mathlib: uniformity
+- id: cauchy-filter
+  term:
+    en: Cauchy filter
+    vi: lọc Cauchy
+  forms:
+    en: [Cauchy filters]
+    vi: [các lọc Cauchy]
+  home: G1/11-complete-baire/05-cplt-uniform
+  prerequisites: [uniform-space, entourage, set-filter, cauchy-sequence-metric]
+  mathlib: Cauchy
 # G2 Classical Geometry, Chapter 8: The projective plane.
 - id: point-at-infinity
   term:
