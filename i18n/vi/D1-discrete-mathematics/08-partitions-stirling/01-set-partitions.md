@@ -1,7 +1,7 @@
 ---
 title: Phân hoạch tập hợp và số Stirling loại hai
 source: content/D1-discrete-mathematics/08-partitions-stirling/01-set-partitions.md
-source_hash: "d6016a41"
+source_hash: "41c3081d"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Sắp xếp các phân hoạch của $[n]$ thành $k$ khối theo khối chứa 
 Trong lớp thứ nhất, khối của $n$ là $\{n\}$. Bỏ khối này đi. Phần còn lại là một phân hoạch của $[n - 1]$ thành $k - 1$ khối. Ngược lại, thêm khối $\{n\}$ vào một phân hoạch của $[n - 1]$ thành $k - 1$ khối, bạn được một phân hoạch thuộc lớp thứ nhất. Hai ánh xạ này ngược nhau, nên lớp thứ nhất có $S(n - 1, k - 1)$ phần tử.
 
 Trong lớp thứ hai, khối của $n$ còn có các phần tử khác. Bỏ $n$ khỏi khối của nó. Khối đó vẫn khác rỗng, nên kết quả là một phân hoạch $\pi$ của $[n - 1]$ thành $k$ khối. Mỗi $\pi$ xuất hiện theo đúng $k$ cách, vì $n$ có thể đã nằm trong bất kỳ khối nào trong $k$ khối của $\pi$, và $k$ cách đó cho các phân hoạch khác nhau. Vậy lớp thứ hai có $k \, S(n - 1, k)$ phần tử. Quy tắc cộng (@thm:sum-rule) cộng hai lớp lại.
+:::
+
+::: lean thm:stirling-second-recurrence
 :::
 
 Với $n = 4$ và $k = 2$, chứng minh diễn ra như sau. Khối $\{4\}$ cùng với một phân hoạch của $[3]$ thành một khối cho $123|4$. Đặt 4 vào một trong hai khối của mỗi phân hoạch trong ba phân hoạch $1|23$, $12|3$ và $13|2$ của $[3]$, bạn được thêm sáu phân hoạch. Vậy $S(4, 2) = 2 \cdot 3 + 1 = 7$.

@@ -1,7 +1,7 @@
 ---
 title: Hoán vị theo chu trình
 source: content/D1-discrete-mathematics/08-partitions-stirling/03-permutation-cycles.md
-source_hash: "54391ed4"
+source_hash: "b11a22e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Cho $\sigma$ là một hoán vị của một tập hữu hạn $A$.
 2. Chu trình qua $a$ chỉ phụ thuộc vào $\sigma$ và $a$. Chu trình qua một phần tử $b$ khác của cùng lớp là $(b \; \sigma(b) \; \cdots)$, một phép xoay vòng của chu trình qua $a$. Vậy tập các chu trình, mỗi chu trình sai khác một phép xoay vòng, được xác định bởi $\sigma$.
 
 3. Cho trước các khối cùng với các thứ tự vòng của chúng, đặt $\sigma(a)$ là phần tử đứng sau $a$ trong khối của nó, với phần tử đầu tiên đứng sau phần tử cuối cùng. Ánh xạ gửi $a$ tới phần tử đứng trước nó là một ánh xạ ngược, nên $\sigma$ là một hoán vị, và các chu trình của nó là các khối đã cho theo các thứ tự đã cho. Mọi hoán vị có các chu trình này đều gửi mỗi $a$ tới phần tử đứng sau nó, theo phần 1, nên nó chính là $\sigma$ này.
+:::
+
+::: lean thm:cycle-decomposition-unique
 :::
 
 Một hoán vị được xác định bởi các chu trình của nó, nên ta cũng có thể viết một hoán vị bằng các chu trình của nó. Từ $3\,1\,2$ và các chu trình $(1\,3\,2)$ chỉ cùng một hoán vị của $[3]$. Các chu trình làm cho một số sự kiện dễ đọc ra. Nghịch đảo của $\sigma$ chạy ngược mỗi chu trình, nên $\sigma^{-1} = (1\,3\,4)(2\,7)(5\,8)(6)$ với $\sigma$ của @fig:ptn-cycles. Lũy thừa $\sigma^m$ là ánh xạ đồng nhất khi và chỉ khi $m$ là bội của mọi độ dài chu trình; với $\sigma$ của ta, $m$ nhỏ nhất như vậy là 6.

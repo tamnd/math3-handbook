@@ -1,7 +1,7 @@
 ---
 title: Hoàn thành mười hai cách đếm
 source: content/D1-discrete-mathematics/08-partitions-stirling/05-counting-table.md
-source_hash: "76eea324"
+source_hash: "81bc33ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Cho $k, n \ge 0$. Đặt $k$ quả bóng vào $n$ hộp giống nhau.
 3. Với bóng giống nhau, chỉ số quả bóng trong mỗi hộp là quan trọng. Với hộp giống nhau, chỉ danh sách các số này là quan trọng, không phải hộp nào chứa số nào. Sắp theo thứ tự giảm dần, các số quả bóng tạo thành một phân hoạch của $k$ thành $n$ phần, và mỗi phân hoạch như vậy là một cách đặt.
 
 4. Như ở phần 2, cộng phần 3 theo số $j \le n$ hộp được dùng. Kết quả đếm các phân hoạch của $k$ thành nhiều nhất $n$ phần. Theo @thm:conjugate-partition, số các phân hoạch này bằng số phân hoạch của $k$ thành các phần không vượt quá $n$.
+:::
+
+::: lean prop:ptn-identical-boxes
 :::
 
 Nếu $n \ge k$, giới hạn về số khối hoặc số phần không còn là điều kiện. Khi đó ô thứ hai là số Bell $B_k$ và ô thứ tư là $p(k)$.

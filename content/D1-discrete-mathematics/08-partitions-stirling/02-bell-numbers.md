@@ -30,6 +30,9 @@ $$ B_{n+1} = \sum_{k=0}^{n} \binom{n}{k} B_k . $$ {#eq:ptn-bell-rule}
 Sort the partitions of $[n + 1]$ by the block $T$ that contains $n + 1$. Let $T \setminus \{n + 1\}$ have $n - k$ elements. There are $\binom{n}{n-k} = \binom{n}{k}$ choices of these elements in $[n]$. The other blocks form a partition of the remaining $k$ elements of $[n]$, and there are $B_k$ of them. So the product rule gives $\binom{n}{k} B_k$ partitions for each $k$, and the sum rule adds them.
 :::
 
+::: lean prop:ptn-bell-recurrence
+:::
+
 For example, $B_5 = \binom{4}{0} \cdot 1 + \binom{4}{1} \cdot 1 + \binom{4}{2} \cdot 2 + \binom{4}{3} \cdot 5 + \binom{4}{4} \cdot 15 = 1 + 4 + 12 + 20 + 15 = 52$. Chapter 7 found the same rule from the exponential generating function of the Bell numbers (@exr:gf-bell-egf).
 
 ## The Bell triangle

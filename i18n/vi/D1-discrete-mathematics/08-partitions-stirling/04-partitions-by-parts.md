@@ -1,7 +1,7 @@
 ---
 title: Phân hoạch số nguyên theo số phần
 source: content/D1-discrete-mathematics/08-partitions-stirling/04-partitions-by-parts.md
-source_hash: "e423dcde"
+source_hash: "539eb65a"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Sắp xếp các phân hoạch của $n$ thành $k$ phần theo phần nhỏ nh�
 Nếu $\lambda_k = 1$, bỏ phần này đi. Kết quả là một phân hoạch của $n - 1$ thành $k - 1$ phần. Thêm một phần 1 sẽ hoàn tác việc này, nên có $p_{k-1}(n - 1)$ phân hoạch loại này.
 
 Nếu $\lambda_k \ge 2$, trừ 1 khỏi mỗi phần trong $k$ phần. Các phần vẫn dương và vẫn theo thứ tự, nên kết quả là một phân hoạch của $n - k$ thành $k$ phần. Cộng 1 vào mỗi phần sẽ hoàn tác việc này, nên có $p_k(n - k)$ phân hoạch loại này. Nếu $n < k$ thì không có phân hoạch nào, phù hợp với $p_k(n - k) = 0$.
+:::
+
+::: lean prop:ptn-parts-recurrence
 :::
 
 Hệ thức truy hồi có cùng dạng với các hệ thức cho $S(n, k)$ và $c(n, k)$, với một bước nhảy $k$ ở số hạng thứ hai. Các hàng $n \le 10$ là:

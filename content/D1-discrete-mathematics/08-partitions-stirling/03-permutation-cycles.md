@@ -34,6 +34,9 @@ Let $\sigma$ be a permutation of a finite set $A$.
 3. Given the blocks with their cyclic orders, let $\sigma(a)$ be the element that follows $a$ in its block, with the first element after the last. The map that sends $a$ to the element before it is an inverse, so $\sigma$ is a permutation, and its cycles are the given blocks in the given orders. Any permutation with these cycles maps each $a$ to the element after it, by part 1, so it is this $\sigma$.
 :::
 
+::: lean thm:cycle-decomposition-unique
+:::
+
 A permutation is fixed by its cycles, so we may also write a permutation by its cycles. The word $3\,1\,2$ and the cycles $(1\,3\,2)$ name the same permutation of $[3]$. Cycles make some facts easy to read. The inverse of $\sigma$ runs each cycle backwards, so $\sigma^{-1} = (1\,3\,4)(2\,7)(5\,8)(6)$ for the $\sigma$ of @fig:ptn-cycles. The power $\sigma^m$ is the identity exactly when $m$ is a multiple of each cycle length; for our $\sigma$ the least such $m$ is 6.
 
 The lengths of the cycles of $\sigma$ add up to $n$. Listed in decreasing order, they form an integer partition of $n$ (@def:integer-partition), the cycle type of $\sigma$. The $\sigma$ of @fig:ptn-cycles has the cycle type $3 + 2 + 2 + 1$.

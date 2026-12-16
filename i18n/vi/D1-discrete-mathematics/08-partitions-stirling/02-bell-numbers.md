@@ -1,7 +1,7 @@
 ---
 title: Các số Bell
 source: content/D1-discrete-mathematics/08-partitions-stirling/02-bell-numbers.md
-source_hash: "f147f925"
+source_hash: "d95b80f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $$ B_{n+1} = \sum_{k=0}^{n} \binom{n}{k} B_k . $$ {#eq:ptn-bell-rule}
 
 ::: proof
 Sắp xếp các phân hoạch của $[n + 1]$ theo khối $T$ chứa $n + 1$. Giả sử $T \setminus \{n + 1\}$ có $n - k$ phần tử. Có $\binom{n}{n-k} = \binom{n}{k}$ cách chọn các phần tử này trong $[n]$. Các khối còn lại tạo thành một phân hoạch của $k$ phần tử còn lại của $[n]$, và có $B_k$ phân hoạch như vậy. Vậy quy tắc nhân cho $\binom{n}{k} B_k$ phân hoạch với mỗi $k$, và quy tắc cộng cộng chúng lại.
+:::
+
+::: lean prop:ptn-bell-recurrence
 :::
 
 Chẳng hạn, $B_5 = \binom{4}{0} \cdot 1 + \binom{4}{1} \cdot 1 + \binom{4}{2} \cdot 2 + \binom{4}{3} \cdot 5 + \binom{4}{4} \cdot 15 = 1 + 4 + 12 + 20 + 15 = 52$. Chương 7 đã tìm ra cùng quy tắc này từ hàm sinh mũ của các số Bell (@exr:gf-bell-egf).

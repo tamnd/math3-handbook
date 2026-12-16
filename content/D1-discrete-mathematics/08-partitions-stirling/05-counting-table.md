@@ -31,6 +31,9 @@ Let $k, n \ge 0$. Put $k$ balls into $n$ identical boxes.
 4. As in part 2, add part 3 over the number $j \le n$ of boxes in use. The result counts the partitions of $k$ into at most $n$ parts. By @thm:conjugate-partition, these are as many as the partitions of $k$ into parts at most $n$.
 :::
 
+::: lean prop:ptn-identical-boxes
+:::
+
 If $n \ge k$, the bound on the number of blocks or parts is no condition. Then the second cell is the Bell number $B_k$ and the fourth cell is $p(k)$.
 
 ::: example ex:ptn-books (Books in boxes)

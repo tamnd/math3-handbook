@@ -21,6 +21,9 @@ If $\lambda_k = 1$, remove this part. The result is a partition of $n - 1$ into 
 If $\lambda_k \ge 2$, subtract 1 from each of the $k$ parts. The parts stay positive and in order, so the result is a partition of $n - k$ into $k$ parts. Adding 1 to each part undoes this, so there are $p_k(n - k)$ partitions of this kind. If $n < k$, there are none, which agrees with $p_k(n - k) = 0$.
 :::
 
+::: lean prop:ptn-parts-recurrence
+:::
+
 The recurrence has the same shape as those for $S(n, k)$ and $c(n, k)$, with a jump of $k$ in the second term. The rows $n \le 10$ are:
 
 | $n$ | $p_1$ | $p_2$ | $p_3$ | $p_4$ | $p_5$ | $p_6$ | $p_7$ | $p_8$ | $p_9$ | $p_{10}$ | $p(n)$ |

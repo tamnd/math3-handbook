@@ -41,6 +41,9 @@ In the first class, the block of $n$ is $\{n\}$. Remove this block. What remains
 In the second class, the block of $n$ has other elements too. Remove $n$ from its block. The block stays nonempty, so the result is a partition $\pi$ of $[n - 1]$ into $k$ blocks. Each $\pi$ arises in exactly $k$ ways, since $n$ may have been in any of the $k$ blocks of $\pi$, and the $k$ ways give different partitions. So the second class has $k \, S(n - 1, k)$ elements. The sum rule (@thm:sum-rule) adds the two classes.
 :::
 
+::: lean thm:stirling-second-recurrence
+:::
+
 For $n = 4$ and $k = 2$ the proof reads as follows. The block $\{4\}$ with a partition of $[3]$ into one block gives $123|4$. Put 4 into one of the two blocks of each of the three partitions $1|23$, $12|3$ and $13|2$ of $[3]$, and you get six more. So $S(4, 2) = 2 \cdot 3 + 1 = 7$.
 
 The recurrence and the values $S(0, 0) = 1$ and $S(n, 0) = 0$ for $n \ge 1$ fix all the numbers. Write them in a triangle, with the row $n$ holding $S(n, 0), \dots, S(n, n)$. Then each entry is $k$ times the entry above it plus the entry above it to the left, as in Pascal's triangle with a weight. @fig:ptn-stirling-triangle shows rows 0 to 7.
