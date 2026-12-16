@@ -1,0 +1,13 @@
+key: ax1969
+type: article
+authors: [James Ax]
+last_names: [Ax]
+title: Injective endomorphisms of varieties and schemes
+venue: Pacific Journal of Mathematics
+volume: 31
+issue: 1
+pages: 1-7
+year: 1969
+doi: 10.2140/pjm.1969.31.1
+open: false
+note: Proves that an injective polynomial map of an algebraic variety into itself is surjective, with a reduction to finite fields.

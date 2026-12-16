@@ -1,0 +1,12 @@
+key: vaught1954
+type: article
+authors: [Robert L. Vaught]
+last_names: [Vaught]
+title: Applications of the Löwenheim-Skolem-Tarski theorem to problems of completeness and decidability
+venue: Indagationes Mathematicae (Proceedings)
+volume: 57
+pages: 467-472
+year: 1954
+doi: 10.1016/S1385-7258(54)50058-2
+open: false
+note: Proves that a theory with no finite models that is categorical in some infinite size is complete, and uses the test to show that several theories are complete and decidable.

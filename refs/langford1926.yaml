@@ -1,0 +1,13 @@
+key: langford1926
+type: article
+authors: [Cooper Harold Langford]
+last_names: [Langford]
+title: Some theorems on deducibility
+venue: Annals of Mathematics
+volume: 28
+issue: 1/4
+pages: 16-40
+year: 1926
+doi: 10.2307/1968352
+open: false
+note: Shows by elimination of quantifiers that the axioms of dense linear order, with each choice of endpoints, decide every sentence about the order.

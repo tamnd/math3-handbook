@@ -2381,3 +2381,101 @@
     en: [hereditarily finite sets]
   home: F3/01-paradoxes-axioms/07-zfc-hereditarily-finite
   prerequisites: [finite-set, power-set]
+
+# F2 Chapter 9 Definable sets, theories and interpretations
+- id: definable-set
+  term:
+    en: definable set
+    vi: tập định nghĩa được
+  forms:
+    en: [definable, definable sets, definable without parameters, definable with parameters]
+  home: F2/09-definability-theories/01-dfn-definable
+  prerequisites: [first-order-formula, first-order-structure, satisfaction-relation]
+- id: deductively-closed-theory
+  term:
+    en: deductively closed theory
+    vi: lý thuyết đóng suy diễn
+  forms:
+    en: [deductively closed, deductively closed theories]
+  home: F2/09-definability-theories/02-dfn-theories
+  prerequisites: [first-order-sentence, semantic-consequence]
+- id: axiomatizable-class
+  term:
+    en: axiomatizable class
+    vi: lớp tiên đề hóa được
+  forms:
+    en: [axiomatizable, axiomatizable classes, finitely axiomatizable]
+  home: F2/09-definability-theories/02-dfn-theories
+  prerequisites: [model-of-theory, first-order-sentence]
+- id: theory-of-structure
+  term:
+    en: theory of a structure
+    vi: lý thuyết của một cấu trúc
+  forms:
+    en: [theory of the structure, theories of structures]
+  home: F2/09-definability-theories/02-dfn-theories
+  prerequisites: [first-order-structure, first-order-sentence, satisfaction-relation]
+- id: complete-theory
+  term:
+    en: complete theory
+    vi: lý thuyết đầy đủ
+  forms:
+    en: [complete, complete theories]
+  home: F2/09-definability-theories/02-dfn-theories
+  prerequisites: [deductively-closed-theory, model-of-theory, elementary-equivalence]
+- id: dense-linear-order
+  term:
+    en: dense linear order
+    vi: thứ tự tuyến tính trù mật
+  forms:
+    en: [dense linear orders, dense linear order without endpoints]
+  home: F2/09-definability-theories/03-dfn-categoricity
+  prerequisites: [total-order]
+- id: back-and-forth
+  term:
+    en: back and forth
+    vi: phương pháp tiến lùi
+  forms:
+    en: [back-and-forth, back-and-forth method, back-and-forth argument]
+  home: F2/09-definability-theories/03-dfn-categoricity
+  prerequisites: [dense-linear-order, countable-set, structure-isomorphism]
+- id: categorical-theory
+  term:
+    en: categorical theory
+    vi: lý thuyết phạm trù
+  forms:
+    en: [categorical, countably categorical, categorical theories]
+  home: F2/09-definability-theories/03-dfn-categoricity
+  prerequisites: [structure-isomorphism, model-of-theory, complete-theory]
+- id: quantifier-rank
+  term:
+    en: quantifier rank
+    vi: hạng lượng từ
+  forms:
+    en: [quantifier ranks]
+  home: F2/09-definability-theories/04-dfn-ef-games
+  prerequisites: [first-order-formula]
+- id: ehrenfeucht-fraisse-game
+  term:
+    en: Ehrenfeucht-Fraïssé game
+    vi: trò chơi Ehrenfeucht-Fraïssé
+  forms:
+    en: [Ehrenfeucht-Fraïssé games]
+  home: F2/09-definability-theories/04-dfn-ef-games
+  prerequisites: [quantifier-rank, elementary-equivalence, structure-isomorphism]
+- id: quantifier-elimination
+  term:
+    en: quantifier elimination
+    vi: khử lượng từ
+  forms:
+    en: [elimination of quantifiers, eliminates quantifiers]
+  home: F2/09-definability-theories/05-dfn-quantifier-elimination
+  prerequisites: [first-order-formula, disjunctive-normal-form, semantic-consequence]
+- id: first-order-interpretation
+  term:
+    en: interpretation
+    vi: phép diễn giải
+  forms:
+    en: [interpretations, interpretable]
+  home: F2/09-definability-theories/06-dfn-interpretations
+  prerequisites: [definable-set, equivalence-relation, quotient-set, structure-isomorphism]
