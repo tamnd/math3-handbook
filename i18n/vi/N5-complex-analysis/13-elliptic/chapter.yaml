@@ -1,0 +1,9 @@
+title: Hàm eliptic
+budget: 26
+concepts: [period-lattice, elliptic-function, fundamental-parallelogram, complex-torus, order-of-elliptic-function, weierstrass-p-function, eisenstein-series, elliptic-curve, elliptic-integral, arithmetic-geometric-mean, modular-group, j-invariant]
+figures: [n5-ell-opening, n5-ell-torus, n5-ell-parallelogram-contour, n5-ell-wp-real, n5-ell-wp-levels, n5-ell-cubic, n5-ell-addition, n5-ell-pendulum, n5-ell-agm, n5-ell-fundamental-domain]
+sources: [abel1827b, jacobi1829, borchardt1880, eisenstein1847, schwarz1893, cox1984, mckeanmoll1997, serre1973, ahlfors1979, steinshakarchi2003, mathlib2026]
+source: content/N5-complex-analysis/13-elliptic/chapter.yaml
+source_hash: "214ebdbf"
+translator: agent
+reviewed_by: ""
