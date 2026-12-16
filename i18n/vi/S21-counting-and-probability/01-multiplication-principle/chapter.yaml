@@ -1,0 +1,9 @@
+title: "Lập danh sách, rồi nhân: quy tắc nhân"
+budget: 22
+concepts: [multiplication-principle, addition-principle, letter-string, school-subset]
+figures: [s21-mpr-opening, s21-mpr-grid, s21-mpr-roads, s21-mpr-subsets]
+sources: [oconnor1998l, bernoulli1713, patrick2007, engel1998, zeitz2017]
+source: content/S21-counting-and-probability/01-multiplication-principle/chapter.yaml
+source_hash: "b9ff63ac"
+translator: agent
+reviewed_by: ""
