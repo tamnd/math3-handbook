@@ -66,10 +66,6 @@ title: Solutions
 3. $c = t_{10,0.025} = 2.228$.
 :::
 
-::: solution exr:sdist-f-from-t
-By @prop:sdist-t-squared-f, $F_{1,15,0.05} = 2.131^2 \approx 4.54$ and $F_{1,15,0.01} = 2.947^2 \approx 8.68$. For $F \sim F(15, 1)$, $\frac1F \sim F(1, 15)$, so $c = \frac{1}{4.54} \approx 0.220$.
-:::
-
 ::: solution exr:sdist-chi-squared-mgf
 1. $\mathbb{E}[e^{tZ^2}] = \int \frac{1}{\sqrt{2\pi}} e^{-(1 - 2t)z^2/2} \, dz = (1 - 2t)^{-1/2}$, by the substitution $u = \sqrt{1 - 2t}\,z$.
 2. The squares are independent, so the mgf of the sum is $(1 - 2t)^{-k/2}$, as in @prop:sdist-chi-squared-mgf.
@@ -85,11 +81,6 @@ By @prop:sdist-t-squared-f, $F_{1,15,0.05} = 2.131^2 \approx 4.54$ and $F_{1,15,
 1. $V = Z'^2 \sim \chi^2(1)$ is independent of $Z$, and $\sqrt{V/1} = |Z'|$. So $T$ is $t(1)$ by @def:sdist-t.
 2. The angle $\Theta$ of the point $(Z', Z)$ is uniform on $(-\pi, \pi]$. Since $\tan$ has the period $\pi$, $\tan\Theta$ has the law of $\tan\Theta'$ with $\Theta'$ uniform on $(-\frac\pi2, \frac\pi2)$, which is the Cauchy law.
 3. $\frac{Z}{Z'} = \frac{\varepsilon Z}{|Z'|}$ with $\varepsilon$ the sign of $Z'$. The sign $\varepsilon$ is independent of $|Z'|$ and of $Z$, so $\varepsilon Z$ is standard normal and independent of $|Z'|$. So $\frac{Z}{Z'}$ has the law of $\frac{Z}{|Z'|}$.
-:::
-
-::: solution exr:sdist-t-squared-density
-For $y > 0$, $\mathbb{P}(T^2 \le y) = 2\int_0^{\sqrt y} f_k$, by symmetry. Its derivative is $2f_k(\sqrt y)\frac{1}{2\sqrt y}$. With $\mathrm{B}(\frac12, \frac k2) = \frac{\sqrt\pi \, \Gamma(k/2)}{\Gamma((k+1)/2)}$, @eq:sdist-f-density for $m = 1$, $n = k$ is
-$$ f_{1,k}(y) = \frac{\Gamma(\frac{k+1}{2})}{\sqrt{k\pi}\,\Gamma(\frac k2)} y^{-1/2}\Big(1 + \frac yk\Big)^{-(k+1)/2} = \frac{f_k(\sqrt y)}{\sqrt y} . $$
 :::
 
 ::: solution exr:sdist-helmert-three

@@ -16,11 +16,7 @@ Let $\mathbf{Z}$ be a standard normal vector in $\mathbb{R}^n$ and let $Q$ be an
 By @thm:sdist-mvn-affine, $Q\mathbf{X}$ is normal with the mean $Q\boldsymbol{\mu}$ and the covariance matrix $Q(\sigma^2 I)Q^{\mathsf T} = \sigma^2 QQ^{\mathsf T} = \sigma^2 I$, since $Q$ is orthogonal (@def:orthogonal-matrix). The first statement is the case $\boldsymbol{\mu} = \mathbf{0}$, $\sigma = 1$.
 :::
 
-@fig:sdist-rotation shows the proposition on a cloud of points. The proposition needs a covariance matrix of the form $\sigma^2 I$. For another $\Sigma$, the covariance matrix $Q\Sigma Q^{\mathsf T}$ of $Q\mathbf{X}$ is in general not $\Sigma$, and a rotation turns the axes of the ellipses of @fig:sdist-mvn-contours.
-
-::: figure fig:sdist-rotation {fig=p2-sdist-rotation width=1}
-Left: 1500 draws of a standard normal vector $\mathbf{Z}$ in the plane, with three points marked. Right: the same draws after the rotation $Q$ by $50^\circ$, with the three marked points moved along circular arcs. The two clouds have the same law. For each cloud, the sample variances of the two coordinates and their sample correlation are within 0.04 of 1, 1 and 0.
-:::
+The proposition needs a covariance matrix of the form $\sigma^2 I$. For another $\Sigma$, the covariance matrix $Q\Sigma Q^{\mathsf T}$ of $Q\mathbf{X}$ is in general not $\Sigma$, and a rotation turns the axes of the ellipses of @fig:sdist-mvn-contours.
 
 Let $\mathbf{u}_1, \ldots, \mathbf{u}_n$ be an orthonormal basis of $\mathbb{R}^n$ (@def:orthonormal). The coordinates of $\mathbf{Z}$ in this basis are the numbers $\mathbf{u}_i^{\mathsf T}\mathbf{Z}$, and they are the components of $Q\mathbf{Z}$, where $Q$ is the matrix with the rows $\mathbf{u}_i^{\mathsf T}$. This $Q$ is orthogonal, so the proposition gives:
 
@@ -48,7 +44,7 @@ For normal data, uncorrelated pieces of the data carry independent information. 
 
 ## The Helmert matrix
 
-An orthonormal basis that starts with the direction of $\mathbf{1}$ makes the split concrete. Friedrich Robert Helmert, a geodesist, used the following one in 1876 to find the law of the sample variance of normal errors [@helmert1876; @miller2026h].
+An orthonormal basis that starts with the direction of $\mathbf{1}$ makes the split concrete. Friedrich Robert Helmert, a geodesist, used the following one in 1876 to find the law of the sample variance of normal errors [@helmert1876].
 
 ::: definition def:sdist-helmert-matrix (Helmert matrix)
 The **Helmert matrix** of order $n \ge 2$ is the $n \times n$ matrix $H$ with the first row $\frac{1}{\sqrt n}(1, 1, \ldots, 1)$ and, for $k = 1, \ldots, n - 1$, the row $k + 1$

@@ -1,7 +1,7 @@
 ---
 title: Phân phối t của Student
 source: content/P2-statistics/02-sampling-laws/06-sdist-t.md
-source_hash: "7c174cdb"
+source_hash: "a32bb217"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,11 +16,7 @@ $$ T = \frac{Z}{\sqrt{V / k}} $$
 là **phân phối t** với $k$ bậc tự do, còn gọi là phân phối $t$ của Student. Ta viết $T \sim t(k)$.
 :::
 
-Mẫu số $\sqrt{V/k}$ có trung bình bình phương $\mathbb{E}[\frac{V}{k}] = 1$, và nó gần 1 khi $k$ lớn. Khi $k$ nhỏ, nó thường nhỏ, và khi đó $T$ lớn. @fig:sdist-t-construction cho thấy cách xây dựng này dưới dạng một hình trong mặt phẳng.
-
-::: figure fig:sdist-t-construction {fig=p2-sdist-t-construction width=1}
-2000 lần rút cặp $(W, Z)$ với $W = \sqrt{V/4}$ cho $V \sim \chi^2(4)$, và $Z$ chuẩn tắc, độc lập với $W$. Giá trị của $T = \frac{Z}{W}$ là hệ số góc của đường thẳng từ gốc tọa độ đến điểm. Các đường thẳng có hệ số góc $\pm 2.776 = \pm t_{4,0.025}$ được vẽ ra; 95 phần trăm số điểm nằm giữa chúng. Các điểm ở bên trái, có $W$ nhỏ, là những điểm rời khỏi dải, dù $Z$ của chúng không lớn. 4.4 phần trăm trong 2000 điểm nằm ngoài dải.
-:::
+Mẫu số $\sqrt{V/k}$ có trung bình bình phương $\mathbb{E}[\frac{V}{k}] = 1$, và nó gần 1 khi $k$ lớn. Khi $k$ nhỏ, nó thường nhỏ, và khi đó $T$ lớn.
 
 ::: proposition prop:sdist-t-density (Mật độ của phân phối $t$)
 Phân phối $t(k)$ có mật độ
@@ -74,16 +70,6 @@ Phần mở đầu của sách đã kể câu chuyện về dữ liệu mà Goss
 $$ t = \frac{\sqrt{10} \cdot 1.58}{1.23} = 4.06 $$
 là một giá trị của $t(9)$. Xác suất để $|T| \ge 4.06$ với $T \sim t(9)$ là 0.0028, nên khó giải thích hiệu số này bằng sự ngẫu nhiên. Phân phối chuẩn sẽ cho $\mathbb{P}(|Z| \ge 4.06) \approx 0.00005$, nhỏ hơn năm mươi lần: với mười con số, phân phối chuẩn phóng đại bằng chứng.
 :::
-
-::: pitfall pit:sdist-t-not-z (Đừng dùng 1.96 cho mẫu nhỏ)
-Với $n = 5$ và quy tắc “trung bình cách $\mu$ không quá $1.96 \frac{S}{\sqrt n}$”, xác suất sai thật sự là $\mathbb{P}(|T| > 1.96) = 0.122$ với $T \sim t(4)$, chứ không phải 0.05. Với $n = 10$, xác suất đó là 0.082. Hệ số nhân đúng là $t_{n-1,0.025}$: 2.776 với $n = 5$ và 2.262 với $n = 10$. Sự khác biệt có ý nghĩa khi có ít hơn khoảng 30 quan sát, nơi $t_{29,0.025} = 2.045$.
-:::
-
-## Người nấu bia và nhà thống kê
-
-William Sealy Gosset làm việc cho Guinness từ năm 1899 cho đến khi mất năm 1937, và công bố dưới bút danh “Student” [@hanley2008]. Bài báo năm 1908 của ông dùng $z = \frac{\overline{x} - \mu}{s}$, với số chia $n$ trong $s$, nên $t = z\sqrt{n - 1}$. Ông khớp $s^2$ bằng đường cong loại III của Pearson, tức phân phối khi bình phương, và dẫn ra mật độ của $z$ mà không có chứng minh đầy đủ. Ông kiểm tra kết quả bằng một mô phỏng: ông viết chiều cao và chiều dài ngón tay của 3000 phạm nhân lên các tấm thẻ, xáo trộn chúng, và tạo 750 mẫu cỡ 4 [@student1908].
-
-Năm 1912, Fisher gửi cho Gosset một chứng minh đầy đủ, với hình học của chương này: mật độ chuẩn không đổi trên các mặt cầu, và tỉ số không đổi trên các mặt nón quanh đường thẳng của $\mathbf{1}$. Ông công bố chứng minh này năm 1915 [@fisher1915], và @exr:sdist-fisher-geometry đi theo nó. Chữ $t$, cho dạng có $\sqrt{n - 1}$, xuất hiện vào đầu thập niên 1920, và cuốn sách năm 1925 của Fisher đã phổ biến các bảng của nó [@miller2026s; @fisher1925].
 
 ::: check chk:sdist-t
 1. Cho $T \sim t(10)$. Dùng $t_{10,0.025} = 2.228$ để tìm $\mathbb{P}(-2.228 \le T \le 2.228)$ và $\mathbb{P}(T < -2.228)$.

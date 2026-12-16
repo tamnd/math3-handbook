@@ -18,10 +18,6 @@ Let $T \sim t(10)$. The table gives $t_{10,0.05} = 1.812$, $t_{10,0.025} = 2.228
 3. the number $c$ with $\mathbb{P}(|T| > c) = 0.05$.
 :::
 
-::: exercise exr:sdist-f-from-t {level=1}
-Use $t_{15,0.025} = 2.131$ and $t_{15,0.005} = 2.947$ to find $F_{1,15,0.05}$ and $F_{1,15,0.01}$. Then find the lower point $c$ with $\mathbb{P}(F < c) = 0.05$ for $F \sim F(15, 1)$.
-:::
-
 ::: exercise exr:sdist-chi-squared-mgf {level=2}
 Let $Z$ be standard normal.
 
@@ -43,10 +39,6 @@ Let $Z$ and $Z'$ be independent and standard normal.
 1. Show that $T = \frac{Z}{|Z'|}$ has the law $t(1)$.
 2. Write $(Z', Z) = (R\cos\Theta, R\sin\Theta)$ in polar coordinates. Use the result of P1 that $\Theta$ is uniform and independent of $R$ to show that $\frac{Z}{Z'} = \tan\Theta$ has the Cauchy law (@prop:cl-cauchy-tangent).
 3. Explain why $\frac{Z}{|Z'|}$ and $\frac{Z}{Z'}$ have the same law.
-:::
-
-::: exercise exr:sdist-t-squared-density {level=2}
-Let $T \sim t(k)$ with the density $f_k$ of @eq:sdist-t-density. Show that $T^2$ has the density $\frac{f_k(\sqrt y)}{\sqrt y}$ for $y > 0$, and that this is $f_{1,k}(y)$ of @eq:sdist-f-density. This checks part 1 of @prop:sdist-t-squared-f through densities.
 :::
 
 ::: exercise exr:sdist-helmert-three {level=2}
@@ -120,4 +112,3 @@ Use the package `examples/P2/dist` in Go.
 
 - Explain to a friend why the mean and the spread of a normal sample are independent, with the picture of @fig:sdist-helmert and no formulas. Why does the picture break for exponential data?
 - A colleague says: "the $F$ test for two variances and the $t$ test for two means need the same assumptions, so they are equally safe." Use @pit:sdist-variance-not-robust and @fig:sdist-slutsky to answer.
-- Explain the words "degrees of freedom" to someone who knows only the formula for $S^2$. Use the fact that the deviations add to 0.

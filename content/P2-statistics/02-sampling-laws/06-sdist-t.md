@@ -12,11 +12,7 @@ $$ T = \frac{Z}{\sqrt{V / k}} $$
 is the **t distribution** with $k$ degrees of freedom, also called Student's $t$ law. We write $T \sim t(k)$.
 :::
 
-The denominator $\sqrt{V/k}$ has the mean square $\mathbb{E}[\frac{V}{k}] = 1$, and it is close to 1 for a large $k$. For a small $k$ it is often small, and then $T$ is large. @fig:sdist-t-construction shows the construction as a picture in the plane.
-
-::: figure fig:sdist-t-construction {fig=p2-sdist-t-construction width=1}
-2000 draws of the pair $(W, Z)$ with $W = \sqrt{V/4}$ for $V \sim \chi^2(4)$, and $Z$ standard normal and independent of $W$. The value of $T = \frac{Z}{W}$ is the slope of the line from the origin to the point. The lines of the slopes $\pm 2.776 = \pm t_{4,0.025}$ are drawn; 95 percent of the points lie between them. The points to the left, with a small $W$, are the ones that leave the band, although their $Z$ is not large. 4.4 percent of the 2000 points lie outside the band.
-:::
+The denominator $\sqrt{V/k}$ has the mean square $\mathbb{E}[\frac{V}{k}] = 1$, and it is close to 1 for a large $k$. For a small $k$ it is often small, and then $T$ is large.
 
 ::: proposition prop:sdist-t-density (The density of the $t$ law)
 The law $t(k)$ has the density
@@ -70,16 +66,6 @@ The front matter told the story of the data that Gosset used in 1908. Ten patien
 $$ t = \frac{\sqrt{10} \cdot 1.58}{1.23} = 4.06 $$
 is a value of $t(9)$. The probability that $|T| \ge 4.06$ for $T \sim t(9)$ is 0.0028, so the difference is hard to explain by chance. The normal law would give $\mathbb{P}(|Z| \ge 4.06) \approx 0.00005$, fifty times smaller: with ten numbers, the normal law exaggerates the evidence.
 :::
-
-::: pitfall pit:sdist-t-not-z (Do not use 1.96 for small samples)
-With $n = 5$ and the rule "the mean is within $1.96 \frac{S}{\sqrt n}$ of $\mu$", the true probability of an error is $\mathbb{P}(|T| > 1.96) = 0.122$ for $T \sim t(4)$, not 0.05. With $n = 10$ it is 0.082. The right multiplier is $t_{n-1,0.025}$: 2.776 for $n = 5$ and 2.262 for $n = 10$. The difference matters below about 30 observations, where $t_{29,0.025} = 2.045$.
-:::
-
-## The brewer and the statistician
-
-William Sealy Gosset worked for Guinness from 1899 until his death in 1937 and published under the pen name "Student" [@hanley2008]. His paper of 1908 used $z = \frac{\overline{x} - \mu}{s}$, with the divisor $n$ in $s$, so that $t = z\sqrt{n - 1}$. He fitted $s^2$ with Pearson's type III curve, the chi-squared law, and derived the density of $z$ without a full proof. He checked the result by a simulation: he wrote the heights and finger lengths of 3000 criminals on cards, shuffled them, and formed 750 samples of 4 [@student1908].
-
-Fisher sent Gosset a complete proof in 1912, with the geometry of this chapter: the normal density is constant on spheres, and the ratio is constant on cones around the line of $\mathbf{1}$. He published it in 1915 [@fisher1915], and @exr:sdist-fisher-geometry follows it. The letter $t$, for the form with $\sqrt{n - 1}$, came in the early 1920s, and Fisher's book of 1925 spread its tables [@miller2026s; @fisher1925].
 
 ::: check chk:sdist-t
 1. Let $T \sim t(10)$. Use $t_{10,0.025} = 2.228$ to find $\mathbb{P}(-2.228 \le T \le 2.228)$ and $\mathbb{P}(T < -2.228)$.

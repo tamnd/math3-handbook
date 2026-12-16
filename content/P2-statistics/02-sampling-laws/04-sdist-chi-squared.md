@@ -41,7 +41,7 @@ The densities of $\chi^2(k)$ for $k = 1, 2, 3, 5, 10$. The density of $\chi^2(1)
 ::: example ex:sdist-darts (How far from the centre?)
 Kenji throws darts at a target. The point where a dart lands is $(X, Y)$ with $X$ and $Y$ independent and $\mathcal{N}(0, \sigma^2)$, where $\sigma = 3$ cm. The squared distance from the centre is $R^2 = X^2 + Y^2$, and $\frac{R^2}{\sigma^2} = (\frac{X}{\sigma})^2 + (\frac{Y}{\sigma})^2 \sim \chi^2(2)$. This is the exponential law with the mean 2, so
 $$ \mathbb{P}(R > r) = \mathbb{P}\Big(\chi^2(2) > \frac{r^2}{\sigma^2}\Big) = e^{-r^2 / (2\sigma^2)} . $$
-A dart lands farther than $2\sigma = 6$ cm from the centre with the probability $e^{-2} \approx 0.135$. The circle that holds 95 percent of the darts has the radius $r$ with $e^{-r^2/18} = 0.05$, so $r = 3\sqrt{2 \ln 20} \approx 7.34$ cm. One coordinate stays within $1.96\sigma = 5.88$ cm with the probability 0.95; the circle must be larger.
+A dart lands farther than $2\sigma = 6$ cm from the centre with the probability $e^{-2} \approx 0.135$. The circle that holds 95 percent of the darts has the radius $r$ with $e^{-r^2/18} = 0.05$, so $r = 3\sqrt{2 \ln 20} \approx 7.34$ cm.
 :::
 
 ## Projections of normal vectors
@@ -63,8 +63,6 @@ The vector $P\mathbf{Z}$ is a function of $(W_1, \ldots, W_r)$ and $(I - P)\math
 
 For part 3, the rank of $P$ is the dimension $r$ of its image $L$ (@def:rank). In the basis $\mathbf{u}_1, \ldots, \mathbf{u}_n$, $P$ is diagonal with $r$ entries 1 and $n - r$ entries 0, and similar matrices have the same trace (@prop:similar-trace). So $\operatorname{tr} P = r$.
 :::
-
-Part 3 gives a fast way to count the degrees of freedom: compute a trace. It also gives the mean at once, since $\mathbb{E}[\mathbf{Z}^{\mathsf T}P\mathbf{Z}] = \sum_{i,j} P_{ij} \, \mathbb{E}[Z_iZ_j] = \sum_i P_{ii} = \operatorname{tr} P$. The degrees of freedom are the dimension of the subspace, not the number of squares that we write.
 
 ## Computing the distribution function
 
@@ -92,7 +90,7 @@ Input: $a > 0$ and $x \ge 0$. Output: $P(a, x)$ and $Q(a, x)$, each with a small
 7. | Return $Q = hw$ and $P = 1 - Q$.
 :::
 
-In step 6 a denominator $a_nD + b$ or a value of $C$ that is 0 is replaced by $10^{-300}$; this keeps the method going when a convergent is undefined. The tolerance is $\varepsilon = 10^{-15}$. The series in Go; the fraction is coded the same way, as steps 5 to 7:
+The tolerance is $\varepsilon = 10^{-15}$. The series in Go; the fraction is coded the same way, as steps 5 to 7:
 
 ```go file=examples/P2/dist/incgamma.go region=incgamma-series
 term := 1 / a // the term n = 0, divided by a for Gamma(a + 1) = a Gamma(a)
@@ -107,7 +105,7 @@ for n := 1; n < maxIter; n++ {
 return sum * gammaFront(a, x)
 ```
 
-Then `ChiSquaredCDF(x, k)` returns $P(\frac k2, \frac x2)$ and `ChiSquaredSF(x, k)` returns $Q(\frac k2, \frac x2)$. The tests of the package check the closed forms $P(1, x) = 1 - e^{-x}$, $P(\frac12, x) = \operatorname{erf}(\sqrt x)$ and, for an even $k$, the Poisson sum $Q(\frac k2, \frac x2) = \sum_{j < k/2} e^{-x/2} \frac{(x/2)^j}{j!}$, each to a relative error of at most $10^{-12}$. @sec:sdist-f inverts these functions to get the upper points.
+Then `ChiSquaredCDF(x, k)` returns $P(\frac k2, \frac x2)$ and `ChiSquaredSF(x, k)` returns $Q(\frac k2, \frac x2)$. @sec:sdist-f inverts these functions to get the upper points.
 
 ::: check chk:sdist-chi-squared
 1. Let $Z_1, Z_2, Z_3$ be independent and standard normal. Give the law, the mean and the variance of $Z_1^2 + Z_2^2 + Z_3^2$.

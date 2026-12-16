@@ -12,8 +12,6 @@ The left panel is a theorem. For a normal sample, $\overline{X}$ and $S^2$ are i
 
 This independence is the base of the small-sample methods of statistics. In 1908 W. S. Gosset, a brewer at Guinness in Dublin, needed the law of $\frac{\overline{X} - \mu}{S}$ for samples of four or ten numbers. If $\overline{X}$ and $S$ are independent, this law does not depend on the unknown $\sigma$: it is Student's $t$ law. The same pattern gives every exact test and interval of the normal model in this book.
 
-@sec:sdist-statistics to @sec:sdist-orthogonal build the tools: statistics and their laws, the multivariate normal law, and rotations of a standard normal vector. @sec:sdist-chi-squared and @sec:sdist-normal-sample prove the chi-squared law of a projection and the independence of $\overline{X}$ and $S^2$. @sec:sdist-t and @sec:sdist-f derive the $t$ and $F$ laws and compute their points in Go, and @sec:sdist-large-samples treats large samples of any law.
-
 ## Goals
 
 After this chapter you can:

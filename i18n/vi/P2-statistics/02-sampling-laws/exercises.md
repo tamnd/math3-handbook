@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P2-statistics/02-sampling-laws/exercises.md
-source_hash: "807fa079"
+source_hash: "17c04287"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,10 +20,6 @@ Cho $T \sim t(10)$. Bảng cho $t_{10,0.05} = 1.812$, $t_{10,0.025} = 2.228$ và
 1. $\mathbb{P}(T > 2.228)$ và $\mathbb{P}(|T| \le 1.812)$;
 2. $\mathbb{P}(T < -2.764)$ và $\mathbb{P}(-1.812 < T < 2.764)$;
 3. số $c$ với $\mathbb{P}(|T| > c) = 0.05$.
-:::
-
-::: exercise exr:sdist-f-from-t {level=1}
-Dùng $t_{15,0.025} = 2.131$ và $t_{15,0.005} = 2.947$ để tìm $F_{1,15,0.05}$ và $F_{1,15,0.01}$. Sau đó tìm điểm dưới $c$ với $\mathbb{P}(F < c) = 0.05$ cho $F \sim F(15, 1)$.
 :::
 
 ::: exercise exr:sdist-chi-squared-mgf {level=2}
@@ -47,10 +43,6 @@ Cho $Z$ và $Z'$ độc lập và có phân phối chuẩn tắc.
 1. Chứng minh rằng $T = \frac{Z}{|Z'|}$ có phân phối $t(1)$.
 2. Viết $(Z', Z) = (R\cos\Theta, R\sin\Theta)$ trong tọa độ cực. Dùng kết quả của P1 rằng $\Theta$ có phân phối đều và độc lập với $R$ để chứng minh rằng $\frac{Z}{Z'} = \tan\Theta$ có phân phối Cauchy (@prop:cl-cauchy-tangent).
 3. Giải thích vì sao $\frac{Z}{|Z'|}$ và $\frac{Z}{Z'}$ có cùng phân phối.
-:::
-
-::: exercise exr:sdist-t-squared-density {level=2}
-Cho $T \sim t(k)$ với mật độ $f_k$ của @eq:sdist-t-density. Chứng minh rằng $T^2$ có mật độ $\frac{f_k(\sqrt y)}{\sqrt y}$ với $y > 0$, và rằng đây là $f_{1,k}(y)$ của @eq:sdist-f-density. Điều này kiểm tra phần 1 của @prop:sdist-t-squared-f qua các mật độ.
 :::
 
 ::: exercise exr:sdist-helmert-three {level=2}
@@ -124,4 +116,3 @@ Dùng gói `examples/P2/dist` trong Go.
 
 - Hãy giải thích cho một người bạn vì sao trung bình và độ phân tán của một mẫu chuẩn là độc lập, bằng hình vẽ của @fig:sdist-helmert và không dùng công thức. Vì sao hình vẽ không còn đúng với dữ liệu mũ?
 - Một đồng nghiệp nói: “kiểm định $F$ cho hai phương sai và kiểm định $t$ cho hai trung bình cần cùng các giả thiết, nên chúng an toàn như nhau.” Hãy dùng @pit:sdist-variance-not-robust và @fig:sdist-slutsky để trả lời.
-- Hãy giải thích cụm từ “bậc tự do” cho một người chỉ biết công thức của $S^2$. Hãy dùng sự kiện rằng tổng các độ lệch bằng 0.

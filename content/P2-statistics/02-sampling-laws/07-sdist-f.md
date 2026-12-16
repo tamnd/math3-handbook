@@ -89,7 +89,7 @@ Input: $a > 0$, $b > 0$ and $0 \le x \le 1$. Output: $I_x(a, b)$.
 5. Return $\frac{wh}{a}$.
 :::
 
-As in @alg:sdist-incomplete-gamma, a value 0 of $C$ or of $1 + dD$ is replaced by $10^{-300}$. The Go code in `examples/P2/dist/incbeta.go` follows the algorithm line by line, and the tests check it against $I_x(1, b) = 1 - (1 - x)^b$, $I_x(\frac12, \frac12) = \frac2\pi\arcsin\sqrt x$ and the Cauchy law $t(1)$.
+The Go code in `examples/P2/dist/incbeta.go` follows the algorithm line by line.
 
 ## Computing the points
 
@@ -105,7 +105,7 @@ Input: an increasing continuous function $g$ on $[\ell, \infty)$ with $g(\ell) \
 5. | If $|x' - x| \le 4 \cdot 10^{-16}|x'|$ or $h - \ell \le 4 \cdot 10^{-16} h$, return $x'$. Otherwise set $x = x'$.
 :::
 
-For the upper point $t_{k,\alpha}$ the program solves $g(x) = \alpha - \mathbb{P}(T > x) = 0$ on $[0, \infty)$, with $g' = f_k$. For $\chi^2$ and $F$ it solves on the smaller tail: for $\alpha = 10^{-10}$, the equation $\mathbb{P}(V \le x) = 1 - 10^{-10}$ keeps only about six digits of the tail, because $1 - 10^{-10}$ is stored with an error near $10^{-16}$. The equation $\mathbb{P}(V > x) = 10^{-10}$ keeps all sixteen. The package `examples/P2/dist` exports `UpperT`, `UpperChiSquared`, `UpperF` and `UpperZ`, the quantile functions `TQuantile`, `ChiSquaredQuantile` and `FQuantile`, and the distribution functions. It gives $t_{10,0.025} = 2.2281388520$, $\chi^2_{1,0.05} = 3.8414588207$ and $F_{3,20,0.05} = 3.0983912121$. The tests compare the points with closed forms, $t_{1,\alpha} = \cot(\pi\alpha)$, $\chi^2_{2,\alpha} = -2\ln\alpha$ and $F_{2,2,\alpha} = \frac{1 - \alpha}{\alpha}$, for $\alpha$ down to $10^{-10}$, with a relative error below $10^{-10}$.
+For the upper point $t_{k,\alpha}$ the program solves $g(x) = \alpha - \mathbb{P}(T > x) = 0$ on $[0, \infty)$, with $g' = f_k$. For $\chi^2$ and $F$ it solves on the smaller tail: for $\alpha = 10^{-10}$, the equation $\mathbb{P}(V \le x) = 1 - 10^{-10}$ keeps only about six digits of the tail, because $1 - 10^{-10}$ is stored with an error near $10^{-16}$. The equation $\mathbb{P}(V > x) = 10^{-10}$ keeps all sixteen. The package `examples/P2/dist` gives $t_{10,0.025} = 2.2281388520$, $\chi^2_{1,0.05} = 3.8414588207$ and $F_{3,20,0.05} = 3.0983912121$.
 
 ::: check chk:sdist-f
 1. Use $t_{20,0.025} = 2.086$ to find $F_{1,20,0.05}$.

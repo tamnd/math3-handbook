@@ -1,7 +1,7 @@
 ---
 title: Phân phối F của Snedecor
 source: content/P2-statistics/02-sampling-laws/07-sdist-f.md
-source_hash: "c8b04d58"
+source_hash: "8368cc75"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,7 +93,7 @@ với $d_{2m+1} = -\frac{(a + m)(a + b + m)x}{(a + 2m)(a + 2m + 1)}$ và $d_{2m}
 5. Trả về $\frac{wh}{a}$.
 :::
 
-Như trong @alg:sdist-incomplete-gamma, một giá trị 0 của $C$ hay của $1 + dD$ được thay bằng $10^{-300}$. Mã Go trong `examples/P2/dist/incbeta.go` theo sát thuật toán từng dòng một, và các phép thử kiểm tra nó với $I_x(1, b) = 1 - (1 - x)^b$, $I_x(\frac12, \frac12) = \frac2\pi\arcsin\sqrt x$ và phân phối Cauchy $t(1)$.
+Mã Go trong `examples/P2/dist/incbeta.go` theo sát thuật toán từng dòng một.
 
 ## Tính các điểm
 
@@ -109,7 +109,7 @@ Một điểm trên là nghiệm của một phương trình như $\mathbb{P}(T 
 5. | Nếu $|x' - x| \le 4 \cdot 10^{-16}|x'|$ hoặc $h - \ell \le 4 \cdot 10^{-16} h$, trả về $x'$. Ngược lại đặt $x = x'$.
 :::
 
-Với điểm trên $t_{k,\alpha}$, chương trình giải $g(x) = \alpha - \mathbb{P}(T > x) = 0$ trên $[0, \infty)$, với $g' = f_k$. Với $\chi^2$ và $F$, nó giải trên đuôi nhỏ hơn: với $\alpha = 10^{-10}$, phương trình $\mathbb{P}(V \le x) = 1 - 10^{-10}$ chỉ giữ được khoảng sáu chữ số của đuôi, vì $1 - 10^{-10}$ được lưu với sai số cỡ $10^{-16}$. Phương trình $\mathbb{P}(V > x) = 10^{-10}$ giữ được cả mười sáu chữ số. Gói `examples/P2/dist` xuất ra `UpperT`, `UpperChiSquared`, `UpperF` và `UpperZ`, các hàm phân vị `TQuantile`, `ChiSquaredQuantile` và `FQuantile`, và các hàm phân phối. Gói này cho $t_{10,0.025} = 2.2281388520$, $\chi^2_{1,0.05} = 3.8414588207$ và $F_{3,20,0.05} = 3.0983912121$. Các phép thử so sánh các điểm với các dạng đóng $t_{1,\alpha} = \cot(\pi\alpha)$, $\chi^2_{2,\alpha} = -2\ln\alpha$ và $F_{2,2,\alpha} = \frac{1 - \alpha}{\alpha}$, với $\alpha$ nhỏ đến $10^{-10}$, với sai số tương đối dưới $10^{-10}$.
+Với điểm trên $t_{k,\alpha}$, chương trình giải $g(x) = \alpha - \mathbb{P}(T > x) = 0$ trên $[0, \infty)$, với $g' = f_k$. Với $\chi^2$ và $F$, nó giải trên đuôi nhỏ hơn: với $\alpha = 10^{-10}$, phương trình $\mathbb{P}(V \le x) = 1 - 10^{-10}$ chỉ giữ được khoảng sáu chữ số của đuôi, vì $1 - 10^{-10}$ được lưu với sai số cỡ $10^{-16}$. Phương trình $\mathbb{P}(V > x) = 10^{-10}$ giữ được cả mười sáu chữ số. Gói `examples/P2/dist` cho $t_{10,0.025} = 2.2281388520$, $\chi^2_{1,0.05} = 3.8414588207$ và $F_{3,20,0.05} = 3.0983912121$.
 
 ::: check chk:sdist-f
 1. Dùng $t_{20,0.025} = 2.086$ để tìm $F_{1,20,0.05}$.

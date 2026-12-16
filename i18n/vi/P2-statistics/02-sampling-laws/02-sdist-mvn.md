@@ -1,7 +1,7 @@
 ---
 title: Phân phối chuẩn nhiều chiều
 source: content/P2-statistics/02-sampling-laws/02-sdist-mvn.md
-source_hash: "01f2a2de"
+source_hash: "138606f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Theo @eq:sdist-cov-rule, $\boldsymbol{\mu}$ là kỳ vọng của $\mathbf{X}$ v
 $$ M_{\mathbf{X}}(\mathbf{t}) = e^{\mathbf{t}^{\mathsf T}\boldsymbol{\mu}} \prod_{j=1}^k e^{s_j^2 / 2} = \exp\Big(\mathbf{t}^{\mathsf T}\boldsymbol{\mu} + \frac12 \mathbf{t}^{\mathsf T}\Sigma\mathbf{t}\Big) , $$ {#eq:sdist-mvn-mgf}
 vì $\sum_j s_j^2 = \mathbf{s}^{\mathsf T}\mathbf{s} = \mathbf{t}^{\mathsf T}AA^{\mathsf T}\mathbf{t}$. Hàm sinh mômen chỉ phụ thuộc vào $\boldsymbol{\mu}$ và $\Sigma$. Định lý duy nhất (@thm:mgf-uniqueness) đúng cho các vectơ ngẫu nhiên: hai vectơ có hàm sinh mômen hữu hạn và bằng nhau gần $\mathbf{0}$ thì có cùng phân phối. Ta dùng định lý này mà không chứng minh; chứng minh đi qua các hàm đặc trưng trong $\mathbb{R}^p$ [@billingsley1995]. Vậy phân phối $\mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$ được định nghĩa tốt.
 
-Về câu hỏi thứ hai, mọi $\Sigma$ nửa xác định dương đều xuất hiện. Định lý phổ (@thm:spectral-real) viết $\Sigma = Q\Lambda Q^{\mathsf T}$ với $Q$ trực giao và $\Lambda$ chéo có các phần tử $\lambda_i \ge 0$. Ma trận $A = Q\Lambda^{1/2}$, với các phần tử $\sqrt{\lambda_i}$ trên đường chéo của $\Lambda^{1/2}$, thỏa $AA^{\mathsf T} = \Sigma$. Khi $\Sigma$ xác định dương, thừa số Cholesky (@thm:cholesky) là một lựa chọn khác, và đó là lựa chọn mà các chương trình dùng để mô phỏng các vectơ chuẩn.
+Về câu hỏi thứ hai, mọi $\Sigma$ nửa xác định dương đều xuất hiện. Định lý phổ (@thm:spectral-real) viết $\Sigma = Q\Lambda Q^{\mathsf T}$ với $Q$ trực giao và $\Lambda$ chéo có các phần tử $\lambda_i \ge 0$. Ma trận $A = Q\Lambda^{1/2}$, với các phần tử $\sqrt{\lambda_i}$ trên đường chéo của $\Lambda^{1/2}$, thỏa $AA^{\mathsf T} = \Sigma$.
 
 ## Ánh xạ affine
 
@@ -44,11 +44,7 @@ Nói riêng, mỗi thành phần $X_i$ có phân phối $\mathcal{N}(\mu_i, \Sig
 Viết $\mathbf{X} = \boldsymbol{\mu} + A\mathbf{Z}$ với $AA^{\mathsf T} = \Sigma$. Khi đó $B\mathbf{X} + \mathbf{c} = (B\boldsymbol{\mu} + \mathbf{c}) + (BA)\mathbf{Z}$, có dạng của @def:sdist-mvn với ma trận $BA$. Ma trận hiệp phương sai của nó là $BA(BA)^{\mathsf T} = BAA^{\mathsf T}B^{\mathsf T} = B\Sigma B^{\mathsf T}$. Với các trường hợp riêng, lấy $B$ là hàng $\mathbf{e}_i^{\mathsf T}$ hoặc hàng $\mathbf{a}^{\mathsf T}$, với $\mathbf{c} = \mathbf{0}$.
 :::
 
-Định lý nói rằng họ phân phối này đóng với các ánh xạ affine, và các tham số biến đổi theo các quy tắc của @eq:sdist-cov-rule. Với $p = 1$, đó là quy tắc nói rằng $a X + b$ có phân phối chuẩn (@thm:normal-affine). @fig:sdist-affine cho thấy ánh xạ tác động lên một đám mây điểm.
-
-::: figure fig:sdist-affine {fig=p2-sdist-affine width=1}
-Bên trái: 1500 lần rút một vectơ chuẩn tắc $\mathbf{Z}$ trong mặt phẳng, cùng đường tròn $\lVert \mathbf{z} \rVert = 2$. Bên phải: ảnh $\boldsymbol{\mu} + A\mathbf{Z}$ của cùng các điểm đó, với $\boldsymbol{\mu} = (1, 2)^{\mathsf T}$ và các hàng $(1.5, 0)$ và $(0.9, 0.6)$ của $A$, cùng ảnh của đường tròn. Ma trận hiệp phương sai là $\Sigma = AA^{\mathsf T}$ với các hàng $(2.25, 1.35)$ và $(1.35, 1.17)$. Ma trận hiệp phương sai mẫu của 1500 điểm ảnh lệch khỏi $\Sigma$ không quá 0.05 ở mỗi phần tử.
-:::
+Định lý nói rằng họ phân phối này đóng với các ánh xạ affine, và các tham số biến đổi theo các quy tắc của @eq:sdist-cov-rule. Với $p = 1$, đó là quy tắc nói rằng $a X + b$ có phân phối chuẩn (@thm:normal-affine).
 
 ::: example ex:sdist-two-tests (Bài kiểm tra nào được điểm cao hơn?)
 Điểm của một học sinh ở hai bài kiểm tra là $(X_1, X_2) \sim \mathcal{N}_2(\boldsymbol{\mu}, \Sigma)$ với $\boldsymbol{\mu} = (60, 65)^{\mathsf T}$, các độ lệch chuẩn 10 và 12, và hệ số tương quan 0.6. Vậy $\Sigma$ có các hàng $(100, 72)$ và $(72, 144)$. Xác suất để Minh, một học sinh được chọn ngẫu nhiên, đạt điểm cao hơn ở bài thứ hai là bao nhiêu? Hiệu số là $X_2 - X_1 = \mathbf{a}^{\mathsf T}\mathbf{X}$ với $\mathbf{a} = (-1, 1)^{\mathsf T}$. Theo @thm:sdist-mvn-affine, nó có phân phối chuẩn với kỳ vọng $65 - 60 = 5$ và phương sai
@@ -91,11 +87,7 @@ $$ M_{\mathbf{X}}(\mathbf{t}) = \exp\Big(\mathbf{t}_1^{\mathsf T}\boldsymbol{\mu
 Theo @thm:sdist-mvn-affine, $\mathbf{X}_1 \sim \mathcal{N}_{p_1}(\boldsymbol{\mu}_1, \Sigma_{11})$ và $\mathbf{X}_2 \sim \mathcal{N}_{p_2}(\boldsymbol{\mu}_2, \Sigma_{22})$. Cho $\mathbf{Y}_1$ và $\mathbf{Y}_2$ là hai vectơ độc lập có hai phân phối này. Hàm sinh mômen của cặp $(\mathbf{Y}_1, \mathbf{Y}_2)$ là tích các hàm sinh mômen của chúng, chính là vế phải ở trên. Theo tính duy nhất, hai khối của $\mathbf{X}$ độc lập.
 :::
 
-Với các khối cỡ 1: các thành phần của một vectơ chuẩn có $\Sigma$ chéo là độc lập. P1 đã chứng minh điều này cho hai thành phần từ mật độ (@thm:jd-bivariate-normal-independence). Định lý cần phân phối đồng thời là chuẩn, như lỗi hay gặp tiếp theo cho thấy.
-
-::: pitfall pit:sdist-normal-margins (Các thành phần chuẩn chưa tạo thành một vectơ chuẩn)
-Cho $Z$ có phân phối chuẩn tắc và cho $\varepsilon = \pm 1$ với các xác suất $\frac12$, độc lập với $Z$. Đặt $W = \varepsilon Z$. Khi đó $W$ có phân phối chuẩn tắc, và $\operatorname{Cov}(Z, W) = \mathbb{E}[\varepsilon] \, \mathbb{E}[Z^2] = 0$. Nhưng $|W| = |Z|$, nên chúng không độc lập. Vectơ $(Z, W)$ không có phân phối chuẩn: $Z + W$ bằng 0 với xác suất $\frac12$, trái với @thm:sdist-mvn-affine. P1 đã nêu cùng ý này ở @pit:jd-normal-marginals.
-:::
+Định lý cần phân phối đồng thời là chuẩn: hai biến chuẩn có hiệp phương sai 0 chưa chắc độc lập.
 
 ::: check chk:sdist-mvn
 1. Cho $\mathbf{X} \sim \mathcal{N}_3(\mathbf{0}, I_3)$. Hãy cho biết phân phối của $X_1 + X_2 + X_3$ và phân phối của cặp $(X_1 + X_2, X_1 - X_2)$. Hai thành phần của cặp này có độc lập không?

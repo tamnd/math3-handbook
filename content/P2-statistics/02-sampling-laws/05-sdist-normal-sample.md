@@ -38,7 +38,7 @@ Kenji's machine fills bottles with volumes that are $\mathcal{N}(\mu, \sigma^2)$
 
 ## Only the normal law has this property
 
-The right panel of @fig:sdist-opening shows that part 3 fails for the exponential law: there $\operatorname{Cov}(\overline{X}, S^2) = \frac{\mu_3}{n}$, with the third central moment $\mu_3$ (@exr:sdist-var-s2). The independence characterizes the normal law. Eugene Lukacs proved in 1942 that if $X_1, \ldots, X_n$ are i.i.d. with a finite variance, $n \ge 2$, and $\overline{X}$ and $S^2$ are independent, then the law of $X_1$ is normal [@lukacs1942]. Lukacs notes that R. C. Geary had proved this in 1936 when all moments are finite. We state the result without proof.
+The right panel of @fig:sdist-opening shows that part 3 fails for the exponential law: there $\operatorname{Cov}(\overline{X}, S^2) = \frac{\mu_3}{n}$, with the third central moment $\mu_3$ (@exr:sdist-var-s2). The independence characterizes the normal law. Eugene Lukacs proved in 1942 that if $X_1, \ldots, X_n$ are i.i.d. with a finite variance, $n \ge 2$, and $\overline{X}$ and $S^2$ are independent, then the law of $X_1$ is normal [@lukacs1942]. We state the result without proof.
 
 ::: pitfall pit:sdist-variance-not-robust (The chi-squared law of $S^2$ needs normal data)
 For a law with a finite fourth moment and the excess kurtosis $\kappa = \frac{\mathbb{E}[(X - \mu)^4]}{\sigma^4} - 3$, a longer computation of the kind in @prop:sdist-unbiased-s2 gives

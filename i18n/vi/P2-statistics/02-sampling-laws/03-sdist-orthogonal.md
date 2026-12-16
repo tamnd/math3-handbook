@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ trực giao của vectơ chuẩn
 source: content/P2-statistics/02-sampling-laws/03-sdist-orthogonal.md
-source_hash: "846a5a17"
+source_hash: "cdbd6ac6"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,11 +20,7 @@ Cho $\mathbf{Z}$ là một vectơ chuẩn tắc trong $\mathbb{R}^n$ và cho $Q$
 Theo @thm:sdist-mvn-affine, $Q\mathbf{X}$ có phân phối chuẩn với kỳ vọng $Q\boldsymbol{\mu}$ và ma trận hiệp phương sai $Q(\sigma^2 I)Q^{\mathsf T} = \sigma^2 QQ^{\mathsf T} = \sigma^2 I$, vì $Q$ trực giao (@def:orthogonal-matrix). Khẳng định thứ nhất là trường hợp $\boldsymbol{\mu} = \mathbf{0}$, $\sigma = 1$.
 :::
 
-@fig:sdist-rotation minh họa mệnh đề trên một đám mây điểm. Mệnh đề cần một ma trận hiệp phương sai có dạng $\sigma^2 I$. Với một $\Sigma$ khác, ma trận hiệp phương sai $Q\Sigma Q^{\mathsf T}$ của $Q\mathbf{X}$ nói chung không bằng $\Sigma$, và một phép quay làm xoay các trục của các ellipse ở @fig:sdist-mvn-contours.
-
-::: figure fig:sdist-rotation {fig=p2-sdist-rotation width=1}
-Bên trái: 1500 lần rút một vectơ chuẩn tắc $\mathbf{Z}$ trong mặt phẳng, với ba điểm được đánh dấu. Bên phải: cũng các lần rút đó sau phép quay $Q$ một góc $50^\circ$, với ba điểm đánh dấu di chuyển dọc theo các cung tròn. Hai đám mây có cùng phân phối. Với mỗi đám mây, các phương sai mẫu của hai tọa độ và hệ số tương quan mẫu của chúng lệch khỏi 1, 1 và 0 không quá 0.04.
-:::
+Mệnh đề cần một ma trận hiệp phương sai có dạng $\sigma^2 I$. Với một $\Sigma$ khác, ma trận hiệp phương sai $Q\Sigma Q^{\mathsf T}$ của $Q\mathbf{X}$ nói chung không bằng $\Sigma$, và một phép quay làm xoay các trục của các ellipse ở @fig:sdist-mvn-contours.
 
 Cho $\mathbf{u}_1, \ldots, \mathbf{u}_n$ là một cơ sở trực chuẩn của $\mathbb{R}^n$ (@def:orthonormal). Các tọa độ của $\mathbf{Z}$ trong cơ sở này là các số $\mathbf{u}_i^{\mathsf T}\mathbf{Z}$, và chúng là các thành phần của $Q\mathbf{Z}$, trong đó $Q$ là ma trận có các hàng $\mathbf{u}_i^{\mathsf T}$. Ma trận $Q$ này trực giao, nên mệnh đề cho:
 
@@ -52,7 +48,7 @@ Với dữ liệu chuẩn, các phần không tương quan của dữ liệu man
 
 ## Ma trận Helmert
 
-Một cơ sở trực chuẩn bắt đầu bằng hướng của $\mathbf{1}$ làm cho cách tách trở nên cụ thể. Friedrich Robert Helmert, một nhà trắc địa, đã dùng cơ sở sau đây vào năm 1876 để tìm phân phối của phương sai mẫu của các sai số chuẩn [@helmert1876; @miller2026h].
+Một cơ sở trực chuẩn bắt đầu bằng hướng của $\mathbf{1}$ làm cho cách tách trở nên cụ thể. Friedrich Robert Helmert, một nhà trắc địa, đã dùng cơ sở sau đây vào năm 1876 để tìm phân phối của phương sai mẫu của các sai số chuẩn [@helmert1876].
 
 ::: definition def:sdist-helmert-matrix (Ma trận Helmert)
 **Ma trận Helmert** cấp $n \ge 2$ là ma trận $H$ cỡ $n \times n$ có hàng thứ nhất là $\frac{1}{\sqrt n}(1, 1, \ldots, 1)$ và, với $k = 1, \ldots, n - 1$, hàng thứ $k + 1$ là

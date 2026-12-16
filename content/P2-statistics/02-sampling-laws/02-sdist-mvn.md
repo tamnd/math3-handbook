@@ -26,7 +26,7 @@ By @eq:sdist-cov-rule, $\boldsymbol{\mu}$ is the mean of $\mathbf{X}$ and $\Sigm
 $$ M_{\mathbf{X}}(\mathbf{t}) = e^{\mathbf{t}^{\mathsf T}\boldsymbol{\mu}} \prod_{j=1}^k e^{s_j^2 / 2} = \exp\Big(\mathbf{t}^{\mathsf T}\boldsymbol{\mu} + \frac12 \mathbf{t}^{\mathsf T}\Sigma\mathbf{t}\Big) , $$ {#eq:sdist-mvn-mgf}
 because $\sum_j s_j^2 = \mathbf{s}^{\mathsf T}\mathbf{s} = \mathbf{t}^{\mathsf T}AA^{\mathsf T}\mathbf{t}$. The mgf depends on $\boldsymbol{\mu}$ and $\Sigma$ only. The uniqueness theorem (@thm:mgf-uniqueness) holds for random vectors: two vectors whose mgfs are finite and equal near $\mathbf{0}$ have the same law. We use it without proof; the proof goes through characteristic functions in $\mathbb{R}^p$ [@billingsley1995]. So the law $\mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$ is well defined.
 
-For the second question, every positive semidefinite $\Sigma$ occurs. The spectral theorem (@thm:spectral-real) writes $\Sigma = Q\Lambda Q^{\mathsf T}$ with $Q$ orthogonal and $\Lambda$ diagonal with entries $\lambda_i \ge 0$. The matrix $A = Q\Lambda^{1/2}$, with the entries $\sqrt{\lambda_i}$ on the diagonal of $\Lambda^{1/2}$, has $AA^{\mathsf T} = \Sigma$. When $\Sigma$ is positive definite, the Cholesky factor (@thm:cholesky) is another choice, and it is the one that programs use to simulate normal vectors.
+For the second question, every positive semidefinite $\Sigma$ occurs. The spectral theorem (@thm:spectral-real) writes $\Sigma = Q\Lambda Q^{\mathsf T}$ with $Q$ orthogonal and $\Lambda$ diagonal with entries $\lambda_i \ge 0$. The matrix $A = Q\Lambda^{1/2}$, with the entries $\sqrt{\lambda_i}$ on the diagonal of $\Lambda^{1/2}$, has $AA^{\mathsf T} = \Sigma$.
 
 ## Affine maps
 
@@ -40,11 +40,7 @@ In particular, each component $X_i$ is $\mathcal{N}(\mu_i, \Sigma_{ii})$, and ea
 Write $\mathbf{X} = \boldsymbol{\mu} + A\mathbf{Z}$ with $AA^{\mathsf T} = \Sigma$. Then $B\mathbf{X} + \mathbf{c} = (B\boldsymbol{\mu} + \mathbf{c}) + (BA)\mathbf{Z}$, which has the form of @def:sdist-mvn with the matrix $BA$. Its covariance matrix is $BA(BA)^{\mathsf T} = BAA^{\mathsf T}B^{\mathsf T} = B\Sigma B^{\mathsf T}$. For the special cases, take for $B$ the row $\mathbf{e}_i^{\mathsf T}$ or the row $\mathbf{a}^{\mathsf T}$, with $\mathbf{c} = \mathbf{0}$.
 :::
 
-The theorem says that the family is closed under affine maps, and that the parameters move by the rules of @eq:sdist-cov-rule. For $p = 1$ it is the rule that $a X + b$ is normal (@thm:normal-affine). @fig:sdist-affine shows the map at work on a cloud of points.
-
-::: figure fig:sdist-affine {fig=p2-sdist-affine width=1}
-Left: 1500 draws of a standard normal vector $\mathbf{Z}$ in the plane, with the circle $\lVert \mathbf{z} \rVert = 2$. Right: the image $\boldsymbol{\mu} + A\mathbf{Z}$ of the same points, with $\boldsymbol{\mu} = (1, 2)^{\mathsf T}$ and the rows $(1.5, 0)$ and $(0.9, 0.6)$ of $A$, and the image of the circle. The covariance matrix is $\Sigma = AA^{\mathsf T}$ with the rows $(2.25, 1.35)$ and $(1.35, 1.17)$. The sample covariance matrix of the 1500 image points is within 0.05 of $\Sigma$ in each entry.
-:::
+The theorem says that the family is closed under affine maps, and that the parameters move by the rules of @eq:sdist-cov-rule. For $p = 1$ it is the rule that $a X + b$ is normal (@thm:normal-affine).
 
 ::: example ex:sdist-two-tests (Which test is higher?)
 The scores of a student on two tests are $(X_1, X_2) \sim \mathcal{N}_2(\boldsymbol{\mu}, \Sigma)$ with $\boldsymbol{\mu} = (60, 65)^{\mathsf T}$, the standard deviations 10 and 12, and the correlation 0.6. So $\Sigma$ has the rows $(100, 72)$ and $(72, 144)$. What is the probability that Minh, a student taken at random, scores higher on the second test? The difference is $X_2 - X_1 = \mathbf{a}^{\mathsf T}\mathbf{X}$ with $\mathbf{a} = (-1, 1)^{\mathsf T}$. By @thm:sdist-mvn-affine it is normal with the mean $65 - 60 = 5$ and the variance
@@ -87,11 +83,7 @@ $$ M_{\mathbf{X}}(\mathbf{t}) = \exp\Big(\mathbf{t}_1^{\mathsf T}\boldsymbol{\mu
 By @thm:sdist-mvn-affine, $\mathbf{X}_1 \sim \mathcal{N}_{p_1}(\boldsymbol{\mu}_1, \Sigma_{11})$ and $\mathbf{X}_2 \sim \mathcal{N}_{p_2}(\boldsymbol{\mu}_2, \Sigma_{22})$. Let $\mathbf{Y}_1$ and $\mathbf{Y}_2$ be independent vectors with these two laws. The mgf of the pair $(\mathbf{Y}_1, \mathbf{Y}_2)$ is the product of their mgfs, which is the right side above. By uniqueness, the two blocks of $\mathbf{X}$ are independent.
 :::
 
-With blocks of size 1: the components of a normal vector with a diagonal $\Sigma$ are independent. P1 proved this for two components from the density (@thm:jd-bivariate-normal-independence). The theorem needs the joint law to be normal, as the next pitfall shows.
-
-::: pitfall pit:sdist-normal-margins (Normal components are not a normal vector)
-Let $Z$ be standard normal and let $\varepsilon = \pm 1$ with the probabilities $\frac12$, independent of $Z$. Put $W = \varepsilon Z$. Then $W$ is standard normal, and $\operatorname{Cov}(Z, W) = \mathbb{E}[\varepsilon] \, \mathbb{E}[Z^2] = 0$. But $|W| = |Z|$, so they are not independent. The vector $(Z, W)$ is not normal: $Z + W$ is 0 with the probability $\frac12$, against @thm:sdist-mvn-affine. P1 made the same point in @pit:jd-normal-marginals.
-:::
+The theorem needs the joint law to be normal: two normal variables with the covariance 0 need not be independent.
 
 ::: check chk:sdist-mvn
 1. Let $\mathbf{X} \sim \mathcal{N}_3(\mathbf{0}, I_3)$. Give the law of $X_1 + X_2 + X_3$ and the law of the pair $(X_1 + X_2, X_1 - X_2)$. Are the two components of the pair independent?

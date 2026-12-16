@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P2-statistics/02-sampling-laws/solutions.md
-source_hash: "5d13dadb"
+source_hash: "c21f60f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,10 +70,6 @@ reviewed_by: ""
 3. $c = t_{10,0.025} = 2.228$.
 :::
 
-::: solution exr:sdist-f-from-t
-Theo @prop:sdist-t-squared-f, $F_{1,15,0.05} = 2.131^2 \approx 4.54$ và $F_{1,15,0.01} = 2.947^2 \approx 8.68$. Với $F \sim F(15, 1)$, ta có $\frac1F \sim F(1, 15)$, nên $c = \frac{1}{4.54} \approx 0.220$.
-:::
-
 ::: solution exr:sdist-chi-squared-mgf
 1. $\mathbb{E}[e^{tZ^2}] = \int \frac{1}{\sqrt{2\pi}} e^{-(1 - 2t)z^2/2} \, dz = (1 - 2t)^{-1/2}$, bằng phép thế $u = \sqrt{1 - 2t}\,z$.
 2. Các bình phương độc lập, nên hàm sinh mômen của tổng là $(1 - 2t)^{-k/2}$, như trong @prop:sdist-chi-squared-mgf.
@@ -89,11 +85,6 @@ Theo @prop:sdist-t-squared-f, $F_{1,15,0.05} = 2.131^2 \approx 4.54$ và $F_{1,1
 1. $V = Z'^2 \sim \chi^2(1)$ độc lập với $Z$, và $\sqrt{V/1} = |Z'|$. Vậy $T$ có phân phối $t(1)$ theo @def:sdist-t.
 2. Góc $\Theta$ của điểm $(Z', Z)$ có phân phối đều trên $(-\pi, \pi]$. Vì $\tan$ có chu kỳ $\pi$, $\tan\Theta$ có cùng phân phối với $\tan\Theta'$ với $\Theta'$ đều trên $(-\frac\pi2, \frac\pi2)$, và đó là phân phối Cauchy.
 3. $\frac{Z}{Z'} = \frac{\varepsilon Z}{|Z'|}$ với $\varepsilon$ là dấu của $Z'$. Dấu $\varepsilon$ độc lập với $|Z'|$ và với $Z$, nên $\varepsilon Z$ có phân phối chuẩn tắc và độc lập với $|Z'|$. Vậy $\frac{Z}{Z'}$ có cùng phân phối với $\frac{Z}{|Z'|}$.
-:::
-
-::: solution exr:sdist-t-squared-density
-Với $y > 0$, $\mathbb{P}(T^2 \le y) = 2\int_0^{\sqrt y} f_k$, do tính đối xứng. Đạo hàm của nó là $2f_k(\sqrt y)\frac{1}{2\sqrt y}$. Với $\mathrm{B}(\frac12, \frac k2) = \frac{\sqrt\pi \, \Gamma(k/2)}{\Gamma((k+1)/2)}$, @eq:sdist-f-density với $m = 1$, $n = k$ là
-$$ f_{1,k}(y) = \frac{\Gamma(\frac{k+1}{2})}{\sqrt{k\pi}\,\Gamma(\frac k2)} y^{-1/2}\Big(1 + \frac yk\Big)^{-(k+1)/2} = \frac{f_k(\sqrt y)}{\sqrt y} . $$
 :::
 
 ::: solution exr:sdist-helmert-three

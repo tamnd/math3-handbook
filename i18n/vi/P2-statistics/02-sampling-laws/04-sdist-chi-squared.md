@@ -1,7 +1,7 @@
 ---
 title: Phân phối khi bình phương
 source: content/P2-statistics/02-sampling-laws/04-sdist-chi-squared.md
-source_hash: "102d48a9"
+source_hash: "a2b9507b"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Các mật độ của $\chi^2(k)$ với $k = 1, 2, 3, 5, 10$. Mật độ của
 ::: example ex:sdist-darts (Cách tâm bao xa?)
 Kenji ném phi tiêu vào một tấm bia. Điểm phi tiêu cắm vào là $(X, Y)$ với $X$ và $Y$ độc lập và có phân phối $\mathcal{N}(0, \sigma^2)$, trong đó $\sigma = 3$ cm. Bình phương khoảng cách đến tâm là $R^2 = X^2 + Y^2$, và $\frac{R^2}{\sigma^2} = (\frac{X}{\sigma})^2 + (\frac{Y}{\sigma})^2 \sim \chi^2(2)$. Đây là phân phối mũ có kỳ vọng 2, nên
 $$ \mathbb{P}(R > r) = \mathbb{P}\Big(\chi^2(2) > \frac{r^2}{\sigma^2}\Big) = e^{-r^2 / (2\sigma^2)} . $$
-Một phi tiêu cắm xa tâm hơn $2\sigma = 6$ cm với xác suất $e^{-2} \approx 0.135$. Đường tròn chứa 95 phần trăm số phi tiêu có bán kính $r$ thỏa $e^{-r^2/18} = 0.05$, nên $r = 3\sqrt{2 \ln 20} \approx 7.34$ cm. Một tọa độ nằm trong phạm vi $1.96\sigma = 5.88$ cm với xác suất 0.95; đường tròn phải lớn hơn thế.
+Một phi tiêu cắm xa tâm hơn $2\sigma = 6$ cm với xác suất $e^{-2} \approx 0.135$. Đường tròn chứa 95 phần trăm số phi tiêu có bán kính $r$ thỏa $e^{-r^2/18} = 0.05$, nên $r = 3\sqrt{2 \ln 20} \approx 7.34$ cm.
 :::
 
 ## Hình chiếu của vectơ chuẩn
@@ -67,8 +67,6 @@ Vectơ $P\mathbf{Z}$ là một hàm của $(W_1, \ldots, W_r)$ và $(I - P)\math
 
 Với phần 3, hạng của $P$ là số chiều $r$ của ảnh $L$ của nó (@def:rank). Trong cơ sở $\mathbf{u}_1, \ldots, \mathbf{u}_n$, $P$ là ma trận chéo với $r$ phần tử 1 và $n - r$ phần tử 0, và các ma trận đồng dạng có cùng vết (@prop:similar-trace). Vậy $\operatorname{tr} P = r$.
 :::
-
-Phần 3 cho một cách nhanh để đếm số bậc tự do: tính một vết. Nó cũng cho ngay kỳ vọng, vì $\mathbb{E}[\mathbf{Z}^{\mathsf T}P\mathbf{Z}] = \sum_{i,j} P_{ij} \, \mathbb{E}[Z_iZ_j] = \sum_i P_{ii} = \operatorname{tr} P$. Số bậc tự do là số chiều của không gian con, không phải số bình phương mà ta viết ra.
 
 ## Tính hàm phân phối
 
@@ -96,7 +94,7 @@ Nó hội tụ nhanh khi $x > a + 1$. Ta tính nó từ trên xuống bằng ph�
 7. | Trả về $Q = hw$ và $P = 1 - Q$.
 :::
 
-Ở bước 6, một mẫu số $a_nD + b$ hay một giá trị của $C$ bằng 0 được thay bằng $10^{-300}$; điều này giúp phương pháp chạy tiếp khi một giản phân không xác định. Dung sai là $\varepsilon = 10^{-15}$. Chuỗi viết bằng Go như sau; liên phân số được viết theo cùng cách, như các bước 5 đến 7:
+Dung sai là $\varepsilon = 10^{-15}$. Chuỗi viết bằng Go như sau; liên phân số được viết theo cùng cách, như các bước 5 đến 7:
 
 ```go file=examples/P2/dist/incgamma.go region=incgamma-series
 term := 1 / a // the term n = 0, divided by a for Gamma(a + 1) = a Gamma(a)
@@ -111,7 +109,7 @@ for n := 1; n < maxIter; n++ {
 return sum * gammaFront(a, x)
 ```
 
-Khi đó `ChiSquaredCDF(x, k)` trả về $P(\frac k2, \frac x2)$ và `ChiSquaredSF(x, k)` trả về $Q(\frac k2, \frac x2)$. Các phép thử của gói kiểm tra các dạng đóng $P(1, x) = 1 - e^{-x}$, $P(\frac12, x) = \operatorname{erf}(\sqrt x)$ và, với $k$ chẵn, tổng Poisson $Q(\frac k2, \frac x2) = \sum_{j < k/2} e^{-x/2} \frac{(x/2)^j}{j!}$, mỗi dạng với sai số tương đối không quá $10^{-12}$. @sec:sdist-f đảo ngược các hàm này để có các điểm trên.
+Khi đó `ChiSquaredCDF(x, k)` trả về $P(\frac k2, \frac x2)$ và `ChiSquaredSF(x, k)` trả về $Q(\frac k2, \frac x2)$. @sec:sdist-f đảo ngược các hàm này để có các điểm trên.
 
 ::: check chk:sdist-chi-squared
 1. Cho $Z_1, Z_2, Z_3$ độc lập và có phân phối chuẩn tắc. Hãy cho biết phân phối, kỳ vọng và phương sai của $Z_1^2 + Z_2^2 + Z_3^2$.

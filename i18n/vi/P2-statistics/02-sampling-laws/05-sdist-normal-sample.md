@@ -1,7 +1,7 @@
 ---
 title: Mẫu chuẩn
 source: content/P2-statistics/02-sampling-laws/05-sdist-normal-sample.md
-source_hash: "36e44dd3"
+source_hash: "4a51de84"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Máy của Kenji rót vào các chai những thể tích có phân phối $\math
 
 ## Chỉ phân phối chuẩn có tính chất này
 
-Khung bên phải của @fig:sdist-opening cho thấy phần 3 sai với phân phối mũ: ở đó $\operatorname{Cov}(\overline{X}, S^2) = \frac{\mu_3}{n}$, với mômen trung tâm bậc ba $\mu_3$ (@exr:sdist-var-s2). Tính độc lập đặc trưng cho phân phối chuẩn. Năm 1942, Eugene Lukacs chứng minh rằng nếu $X_1, \ldots, X_n$ là i.i.d. có phương sai hữu hạn, $n \ge 2$, và $\overline{X}$ và $S^2$ độc lập, thì phân phối của $X_1$ là chuẩn [@lukacs1942]. Lukacs ghi chú rằng R. C. Geary đã chứng minh điều này năm 1936 khi mọi mômen đều hữu hạn. Ta phát biểu kết quả mà không chứng minh.
+Khung bên phải của @fig:sdist-opening cho thấy phần 3 sai với phân phối mũ: ở đó $\operatorname{Cov}(\overline{X}, S^2) = \frac{\mu_3}{n}$, với mômen trung tâm bậc ba $\mu_3$ (@exr:sdist-var-s2). Tính độc lập đặc trưng cho phân phối chuẩn. Năm 1942, Eugene Lukacs chứng minh rằng nếu $X_1, \ldots, X_n$ là i.i.d. có phương sai hữu hạn, $n \ge 2$, và $\overline{X}$ và $S^2$ độc lập, thì phân phối của $X_1$ là chuẩn [@lukacs1942]. Ta phát biểu kết quả mà không chứng minh.
 
 ::: pitfall pit:sdist-variance-not-robust (Phân phối khi bình phương của $S^2$ cần dữ liệu chuẩn)
 Với một phân phối có mômen bậc bốn hữu hạn và độ nhọn vượt chuẩn $\kappa = \frac{\mathbb{E}[(X - \mu)^4]}{\sigma^4} - 3$, một phép tính dài hơn theo kiểu của @prop:sdist-unbiased-s2 cho

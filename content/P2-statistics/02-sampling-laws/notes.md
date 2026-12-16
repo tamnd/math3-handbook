@@ -4,9 +4,9 @@ title: Notes
 
 ## History
 
-The chi-squared law of the sample variance is older than its name. In 1876 the geodesist Friedrich Robert Helmert found the law of the sum of squared deviations of normal errors with the orthogonal change of variables of @def:sdist-helmert-matrix [@helmert1876; @miller2026h]. Karl Pearson met the same law in 1900 in his test of fit, where he wrote the statistic as $\chi^2$, and the law took its name from his symbol [@pearson1900].
+The chi-squared law of the sample variance is older than its name. In 1876 the geodesist Friedrich Robert Helmert found the law of the sum of squared deviations of normal errors with the orthogonal change of variables of @def:sdist-helmert-matrix [@helmert1876]. Karl Pearson met the same law in 1900 in his test of fit, where he wrote the statistic as $\chi^2$, and the law took its name from his symbol [@pearson1900].
 
-Gosset's paper of 1908 and Fisher's geometric proof of 1915 are told at the end of @sec:sdist-t [@student1908; @fisher1915; @hanley2008]. Fisher worked with $z = \frac12 \ln F$ for the ratio of two variances. George Snedecor tabulated the ratio itself in 1934 and named it $F$ in honour of Fisher, who did not like the letter [@snedecor1934; @miller2026f]. The converse of @thm:sdist-normal-sample is due to Eugene Lukacs in 1942 [@lukacs1942].
+William Sealy Gosset worked for Guinness and published under the pen name "Student" [@hanley2008]. His paper of 1908 derived the law of the studentized mean without a full proof, and checked it by a simulation with 750 samples of 4 drawn from cards [@student1908]. Fisher sent him a complete proof in 1912, with the geometry of this chapter, and published it in 1915 [@fisher1915]; @exr:sdist-fisher-geometry follows it. The letter $t$ came in the early 1920s, and Fisher's book of 1925 spread its tables [@miller2026s; @fisher1925]. Fisher worked with $z = \frac12 \ln F$ for the ratio of two variances. George Snedecor tabulated the ratio itself in 1934 and named it $F$ in honour of Fisher, who did not like the letter [@snedecor1934; @miller2026f]. The converse of @thm:sdist-normal-sample is due to Eugene Lukacs in 1942 [@lukacs1942].
 
 Evgeny Slutsky proved his theorem in 1925, in a long paper on the limits of random sequences [@slutsky1925]. Jay Ver Hoef traced the delta method to a note of Robert Dorfman in 1938 [@verhoef2012].
 

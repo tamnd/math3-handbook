@@ -30,7 +30,7 @@ for all large $n$, so $(Y_n - c)X_n \xrightarrow{\mathbb{P}} 0$. For $c > 0$, $c
 Part 3. Since $y \mapsto \frac1y$ is continuous at $c \ne 0$, $\frac{1}{Y_n} \xrightarrow{\mathbb{P}} \frac1c$ (@exr:sdist-slutsky-quotient). Apply part 2 to $\frac{1}{Y_n}$ and $X_n$.
 :::
 
-The theorem needs a constant limit for $Y_n$. With a random limit it fails, as the pitfall at the end of this section shows. Evgeny Slutsky published the result in 1925, in a paper on the limits of random sequences [@slutsky1925].
+The theorem needs a constant limit for $Y_n$. With a random limit it fails: for $Z$ standard normal, $X_n = Z$ and $Y_n = -Z$ both tend in law to $Z$, but $X_n + Y_n = 0$ does not tend in law to $2Z$. Evgeny Slutsky published the result in 1925, in a paper on the limits of random sequences [@slutsky1925].
 
 ## The studentized mean of any law
 
@@ -71,11 +71,7 @@ $$ \sqrt n\big(g(Y_n) - g(\theta)\big) = \big(g'(\theta) + r(Y_n)\big) \cdot \sq
 and part 2 of @thm:sdist-slutsky, with the factor $g'(\theta) + r(Y_n) \xrightarrow{\mathbb{P}} g'(\theta)$, gives the limit $g'(\theta)W$ with $W \sim \mathcal{N}(0, \tau^2)$. By @thm:normal-affine, $g'(\theta)W \sim \mathcal{N}(0, g'(\theta)^2\tau^2)$.
 :::
 
-@fig:sdist-delta shows the idea. Near $\theta$, the graph of $g$ is close to its tangent, and a narrow law around $\theta$ only sees this part of the graph. The tangent is a linear map, which takes a normal law to a normal law with the standard deviation multiplied by $|g'(\theta)|$.
-
-::: figure fig:sdist-delta {fig=p2-sdist-delta width=1}
-The graph of $g(y) = \ln y$ near $\theta = 2$ with its tangent. Below the horizontal axis, the density of $Y \sim \mathcal{N}(2, 0.2^2)$. Left of the vertical axis, the density of $g(Y)$, solid, and the normal density with the mean $\ln 2$ and the standard deviation $|g'(2)| \cdot 0.2 = 0.1$ that the delta method gives, dashed. The two curves differ by at most 0.17 in height, on a peak of 4.0.
-:::
+Near $\theta$, the graph of $g$ is close to its tangent, and a narrow law around $\theta$ only sees this part of the graph. The tangent is a linear map, which takes a normal law to a normal law with the standard deviation multiplied by $|g'(\theta)|$.
 
 ::: example ex:sdist-rate (Estimating a rate)
 Sara records the times between the buses at a stop. She models them as i.i.d. exponential with the rate $\lambda$, so $\mu = \frac1\lambda$ and $\sigma^2 = \frac{1}{\lambda^2}$. Her estimate of the rate is $\frac{1}{\overline{X}}$. By the central limit theorem $\sqrt n(\overline{X} - \mu) \xrightarrow{d} \mathcal{N}(0, \sigma^2)$, and with $g(y) = \frac1y$, $g'(\mu) = -\frac{1}{\mu^2} = -\lambda^2$. The delta method gives
@@ -92,13 +88,9 @@ Let $X_1, X_2, \ldots$ be i.i.d. with the distribution function $F$, let $0 < p 
 $$ \sqrt n(\hat\xi_p - \xi_p) \xrightarrow{d} \mathcal{N}\Big(0, \frac{p(1 - p)}{f(\xi_p)^2}\Big) . $$
 :::
 
-We state the proposition without proof [@vandervaart1998, Corollary 21.5]. The idea: $\hat\xi_p \le \xi_p + \frac{x}{\sqrt n}$ when at least $\lceil np \rceil$ of the $X_i$ are at most $\xi_p + \frac{x}{\sqrt n}$, a binomial count with the probability about $p + f(\xi_p)\frac{x}{\sqrt n}$, and the central limit theorem applies to the count.
+We state the proposition without proof [@vandervaart1998, Corollary 21.5].
 
 For the median of a normal sample, $f(\mu) = \frac{1}{\sigma\sqrt{2\pi}}$ and the variance of the limit is $\frac{\pi}{2}\sigma^2$, against $\sigma^2$ for the mean: the median needs about 1.57 times as many observations for the same precision. For data with heavy tails the order can reverse (@exr:sdist-median).
-
-::: pitfall pit:sdist-slutsky-constant (Slutsky's theorem needs a constant limit)
-Let $Z$ be standard normal, $X_n = Z$ and $Y_n = -Z$ for all $n$. Then $X_n \xrightarrow{d} Z$ and $Y_n \xrightarrow{d} Z$, since $-Z$ has the law of $Z$. But $X_n + Y_n = 0$, while $Z + Z = 2Z$ has the law $\mathcal{N}(0, 4)$. Slutsky's theorem escapes this because a limit that is a constant fixes the joint law.
-:::
 
 ::: check chk:sdist-large-samples
 1. Let $X_n \xrightarrow{d} \mathcal{N}(0, 1)$ and $Y_n \xrightarrow{\mathbb{P}} 3$. Find the limit laws of $X_n + Y_n$ and of $Y_nX_n$.

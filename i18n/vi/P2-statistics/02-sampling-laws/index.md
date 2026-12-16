@@ -1,7 +1,7 @@
 ---
 title: "Phân phối mẫu: khi bình phương, t và F"
 source: content/P2-statistics/02-sampling-laws/index.md
-source_hash: "abba4cff"
+source_hash: "b05e13d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,8 +15,6 @@ Mỗi điểm là một mẫu cỡ 5: trung bình $\overline{X}$ của mẫu tr�
 Khung bên trái là một định lý. Với một mẫu chuẩn, $\overline{X}$ và $S^2$ là các biến ngẫu nhiên độc lập, và phân phối của mỗi biến được biết chính xác: $\overline{X}$ có phân phối chuẩn, còn $S^2$ là một bội của một biến khi bình phương. Khung bên phải cho thấy định lý cần đến phân phối chuẩn. Với phân phối mũ, một mẫu có một giá trị lớn sẽ đồng thời có trung bình lớn và độ phân tán lớn.
 
 Tính độc lập này là nền tảng của các phương pháp thống kê cho mẫu nhỏ. Năm 1908, W. S. Gosset, một người nấu bia ở hãng Guinness tại Dublin, cần phân phối của $\frac{\overline{X} - \mu}{S}$ cho các mẫu gồm bốn hay mười số. Nếu $\overline{X}$ và $S$ độc lập thì phân phối này không phụ thuộc vào $\sigma$ chưa biết: đó là phân phối $t$ của Student. Cùng một khuôn mẫu ấy cho mọi kiểm định chính xác và mọi khoảng chính xác của mô hình chuẩn trong cuốn sách này.
-
-Từ @sec:sdist-statistics đến @sec:sdist-orthogonal, ta xây dựng các công cụ: thống kê và phân phối của chúng, phân phối chuẩn nhiều chiều, và các phép quay của một vectơ chuẩn tắc. @sec:sdist-chi-squared và @sec:sdist-normal-sample chứng minh rằng một hình chiếu có phân phối khi bình phương, và rằng $\overline{X}$ và $S^2$ độc lập. @sec:sdist-t và @sec:sdist-f dẫn ra các phân phối $t$ và $F$ và tính các điểm của chúng bằng Go, còn @sec:sdist-large-samples xét các mẫu lớn của một phân phối bất kỳ.
 
 ## Mục tiêu
 
