@@ -1376,10 +1376,10 @@
 - id: cauchy-filter
   term:
     en: Cauchy filter
-    vi: lọc Cauchy
+    vi: bộ lọc Cauchy
   forms:
     en: [Cauchy filters]
-    vi: [các lọc Cauchy]
+    vi: [các bộ lọc Cauchy]
   home: G1/11-complete-baire/05-cplt-uniform
   prerequisites: [uniform-space, entourage, set-filter, cauchy-sequence-metric]
   mathlib: Cauchy
