@@ -1,0 +1,12 @@
+key: fox1945
+type: article
+authors: [Ralph H. Fox]
+title: On topologies for function spaces
+journal: Bulletin of the American Mathematical Society
+volume: 51
+number: 6
+year: 1945
+pages: 429-432
+doi: 10.1090/S0002-9904-1945-08370-0
+open: true
+note: Introduces the compact-open topology on spaces of continuous maps, and studies it with a view to homotopy, where a homotopy becomes a path in a space of maps.

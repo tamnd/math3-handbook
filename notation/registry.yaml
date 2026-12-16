@@ -237,6 +237,8 @@ symbols:
     local:
       - meaning: the component of a point x of a topological space
         scope: G1/04-connected-spaces
+      - meaning: the space of the continuous maps from X to Y, with the compact-open topology, as C(X, Y)
+        scope: G1/12-function-spaces
       - meaning: the companion matrix of a monic polynomial p
         scope: A2/07-rational-form
       - meaning: the set of rational points of the curve C
@@ -1506,6 +1508,8 @@ symbols:
     local:
       - scope: A4/11-noetherian-rings
         meaning: the zero set of a set S of polynomials, an affine variety, as V(S)
+      - scope: G1/12-function-spaces
+        meaning: the set of the continuous maps f with f(K) in U, a subbasic set of the compact-open topology, as V(K, U)
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -3323,6 +3327,9 @@ symbols:
     meaning: the Bernoulli polynomial of degree k, as B_k(x)
     concept: bernoulli-number
     volume: C1
+    local:
+      - scope: G1/12-function-spaces
+        meaning: the set of the maps g with sup over K of d(f, g) less than ε, a basic set of the topology of compact convergence, as B_K(f, ε)
   # G1 Topology, Chapter 1
   - latex: '\mathcal{T}'
     meaning: a topology on a set X, the family of its open sets
@@ -3512,6 +3519,15 @@ symbols:
   - latex: '\mathcal{N}'
     meaning: the Baire space of sequences, the product of countably many copies of the discrete space N
     concept: baire-sequence-space
+    volume: G1
+  # G1 Topology, Chapter 12
+  - latex: '\operatorname{ev}'
+    meaning: the evaluation map, ev(f, x) = f(x)
+    concept: evaluation-map
+    volume: G1
+  - latex: '\hat{f}'
+    meaning: the map of the exponential law that sends x to the map y to f(x, y)
+    concept: evaluation-map
     volume: G1
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1

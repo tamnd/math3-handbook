@@ -1383,6 +1383,56 @@
   home: G1/11-complete-baire/05-cplt-uniform
   prerequisites: [uniform-space, entourage, set-filter, cauchy-sequence-metric]
   mathlib: Cauchy
+# G1 Topology, Chapter 12: Function spaces and the compact-open topology.
+- id: pointwise-convergence-topology
+  term:
+    en: topology of pointwise convergence
+    vi: tô pô hội tụ điểm
+  forms:
+    en: [pointwise topology]
+    vi: [tô pô hội tụ từng điểm]
+  home: G1/12-function-spaces/01-fsp-pointwise
+  prerequisites: [product-topology, pointwise-convergence]
+- id: compact-convergence-topology
+  term:
+    en: topology of compact convergence
+    vi: tô pô hội tụ compact
+  forms:
+    en: [compact convergence]
+    vi: [hội tụ đều trên các tập compact]
+  home: G1/12-function-spaces/02-fsp-uniform
+  prerequisites: [top-compact-space, uniform-convergence-metric, topology-basis]
+  mathlib: ContinuousMap.compactConvergenceUniformSpace
+- id: compact-open-topology
+  term:
+    en: compact-open topology
+    vi: tô pô compact-mở
+  forms:
+    en: [compact-open topologies]
+    vi: [các tô pô compact-mở]
+  home: G1/12-function-spaces/03-fsp-compact-open
+  prerequisites: [subbasis, top-compact-space, top-continuous-map]
+  mathlib: ContinuousMap.compactOpen
+- id: evaluation-map
+  term:
+    en: evaluation map
+    vi: ánh xạ định giá
+  forms:
+    en: [evaluation maps, evaluation]
+    vi: [phép định giá]
+  home: G1/12-function-spaces/04-fsp-evaluation
+  prerequisites: [compact-open-topology, product-topology]
+  mathlib: ContinuousEval
+- id: homotopy
+  term:
+    en: homotopy
+    vi: đồng luân
+  forms:
+    en: [homotopies, homotopic]
+    vi: [các đồng luân, đồng luân với nhau]
+  home: G1/12-function-spaces/04-fsp-evaluation
+  prerequisites: [top-continuous-map, product-topology, path-component]
+  mathlib: ContinuousMap.Homotopy
 # G2 Classical Geometry, Chapter 8: The projective plane.
 - id: point-at-infinity
   term:
