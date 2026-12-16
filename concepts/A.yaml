@@ -3371,3 +3371,77 @@
     vi: các bất biến đồng dạng
   home: A4/10-canonical-forms/04-canf-similarity
   prerequisites: [invariant-factors, similar-matrices]
+# A4 Rings, Chapter 11: Noetherian rings and Hilbert's basis theorem.
+# radical is a form in A2 and S, so the chapter writes the radical of an ideal in italics and homes no concept for it.
+- id: ascending-chain-condition
+  term:
+    en: ascending chain condition
+    vi: điều kiện dây chuyền tăng
+  forms:
+    en: [chain condition, ascending chain]
+    vi: [điều kiện dây chuyền]
+  home: A4/11-noetherian-rings/01-noeth-acc
+  prerequisites: [submodule, ideal]
+- id: noetherian-module
+  term:
+    en: Noetherian module
+    vi: môđun Noether
+  forms:
+    en: [Noetherian modules]
+  home: A4/11-noetherian-rings/01-noeth-acc
+  prerequisites: [ascending-chain-condition, module]
+  mathlib: IsNoetherian
+- id: noetherian-ring
+  term:
+    en: Noetherian ring
+    vi: vành Noether
+  forms:
+    en: [Noetherian rings, Noetherian domain]
+    vi: [miền Noether]
+  home: A4/11-noetherian-rings/01-noeth-acc
+  prerequisites: [ascending-chain-condition, generated-ideal]
+  mathlib: IsNoetherianRing
+- id: hilbert-basis-theorem
+  term:
+    en: "Hilbert's basis theorem"
+    vi: định lý cơ sở Hilbert
+  forms:
+    en: [basis theorem]
+  home: A4/11-noetherian-rings/03-noeth-hilbert
+  prerequisites: [noetherian-ring, polynomial-ring, multivariate-polynomial-ring]
+  mathlib: Polynomial.isNoetherianRing
+- id: monomial-ideal
+  term:
+    en: monomial ideal
+    vi: iđêan đơn thức
+  forms:
+    en: [monomial ideals]
+  home: A4/11-noetherian-rings/04-noeth-dickson
+  prerequisites: [multivariate-polynomial-ring, generated-ideal]
+- id: affine-variety
+  term:
+    en: affine variety
+    vi: đa tạp affine
+  forms:
+    en: [affine varieties]
+  home: A4/11-noetherian-rings/05-noeth-varieties
+  prerequisites: [multivariate-polynomial-ring, ideal]
+- id: primary-ideal
+  term:
+    en: primary ideal
+    vi: iđêan nguyên sơ
+  forms:
+    en: [primary ideals, primary decomposition]
+    vi: [phân tích nguyên sơ]
+  home: A4/11-noetherian-rings/07-noeth-primary
+  prerequisites: [prime-ideal, quotient-ring]
+  mathlib: Ideal.IsPrimary
+- id: artinian-ring
+  term:
+    en: Artinian ring
+    vi: vành Artin
+  forms:
+    en: [Artinian rings]
+  home: A4/11-noetherian-rings/08-noeth-artinian
+  prerequisites: [ascending-chain-condition, ideal]
+  mathlib: IsArtinianRing

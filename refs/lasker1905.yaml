@@ -1,0 +1,12 @@
+key: lasker1905
+type: article
+authors: [Emanuel Lasker]
+title: Zur Theorie der Moduln und Ideale
+journal: Mathematische Annalen
+volume: 60
+number: 1
+year: 1905
+pages: 20-116
+doi: 10.1007/BF01447495
+open: false
+note: In German. Proves that every ideal of a polynomial ring over a field, and of a polynomial ring over the integers, is an intersection of finitely many primary ideals.

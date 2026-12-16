@@ -1468,6 +1468,9 @@ symbols:
     meaning: the vertex set of a graph G
     concept: graph-vertex
     volume: D1
+    local:
+      - scope: A4/11-noetherian-rings
+        meaning: the zero set of a set S of polynomials, an affine variety, as V(S)
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -3023,6 +3026,11 @@ symbols:
     meaning: the number of monic irreducible polynomials of degree n over F_p, as N_p(n)
     concept: irreducible-count
     volume: A4
+  # A4 Rings, Chapter 11
+  - latex: 'L_{.}(.)'
+    meaning: the ideal of the leading coefficients of the polynomials of degree d in an ideal I of R[x], with 0, as L_d(I)
+    concept: hilbert-basis-theorem
+    volume: A4
   # A4 Rings, Chapter 8
   - latex: '\operatorname{Hom}_{.}(., .)'
     meaning: the module of the homomorphisms of R-modules from M to N, as Hom_R(M, N)
@@ -3166,6 +3174,9 @@ symbols:
     meaning: the Fisher information of one observation, the variance of its score
     concept: fisher-information
     volume: P2
+    local:
+      - scope: A4/11-noetherian-rings
+        meaning: the ideal of the polynomials that vanish at every point of a set X, as I(X)
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
