@@ -1,0 +1,9 @@
+title: "Cách tấn công một bài toán"
+budget: 26
+concepts: []
+figures: [d11-atk-opening, d11-atk-handshake, d11-atk-josephus, d11-atk-circle-six, d11-atk-table, d11-atk-balance-tree, d11-atk-backwards, d11-atk-polya-loop, d11-atk-strengthen, d11-atk-chord-add, d11-atk-split]
+sources: [polya2014, engel1998, zeitz2017, graham1994, guy1988, conway1996, imo2011, bachet1612]
+source: content/D11-olympiad-combinatorics/01-attack/chapter.yaml
+source_hash: "1c8c32bd"
+translator: agent
+reviewed_by: ""
