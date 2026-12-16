@@ -1,0 +1,9 @@
+title: "Công thức Bayes và xét nghiệm y khoa"
+budget: 22
+concepts: [base-rate, false-positive, test-sensitivity, test-specificity, bayes-rule-school, odds-school, likelihood-ratio-school]
+figures: [s21-bay-opening, s21-bay-tree, s21-bay-rate, s21-bay-doors, s21-bay-update]
+sources: [bayes1763, oconnor2004ba, laplace1986, oconnor1999la, casscells1978, manrai2014, selvin1975, grinstead1997, blitzstein2019]
+source: content/S21-counting-and-probability/10-bayes-rule/chapter.yaml
+source_hash: "8005224a"
+translator: agent
+reviewed_by: ""
