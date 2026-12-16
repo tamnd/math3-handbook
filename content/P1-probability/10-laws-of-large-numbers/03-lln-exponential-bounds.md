@@ -21,6 +21,9 @@ $$ \mathbb{P}(X \ge a) = \mathbb{P}(e^{tX} \ge e^{ta}) \le \frac{\mathbb{E}[e^{t
 The left side does not depend on $t$, so it is at most the infimum over $t$. For the sum, the moment generating function of $S_n$ is $M(t)^n$ (@thm:mgf-sum-independent). So $\mathbb{P}(S_n \ge na) \le e^{-tna} M(t)^n = (e^{-ta} M(t))^n$ for each $t \ge 0$, and we take the infimum inside the power.
 :::
 
+::: lean thm:chernoff-bound
+:::
+
 The bound for $S_n$ has the form $e^{-n I(a)}$, where $I(a) = -\ln \inf_{t \ge 0} e^{-ta} M(t)$. When $a > \mathbb{E}[X]$ and $M$ is finite near 0, one can show that $I(a) > 0$, so the bound decreases exponentially in $n$.
 
 ::: example ex:lln-chernoff-coin (Chernoff's bound for coin tossing)

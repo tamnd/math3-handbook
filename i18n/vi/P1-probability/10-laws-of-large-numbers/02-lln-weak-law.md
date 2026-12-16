@@ -1,7 +1,7 @@
 ---
 title: Luật yếu số lớn
 source: content/P1-probability/10-laws-of-large-numbers/02-lln-weak-law.md
-source_hash: "43747354"
+source_hash: "9c538ea3"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Nói riêng, $\overline{X}_n \xrightarrow{\mathbb{P}} \mu$.
 
 ::: proof
 Áp dụng bất đẳng thức Chebyshev (@thm:chebyshev-inequality) cho $\overline{X}_n$, biến có kỳ vọng $\mu$ và phương sai $\frac{\sigma^2}{n}$. Cận này tiến tới 0 khi $n \to \infty$.
+:::
+
+::: lean thm:weak-law
 :::
 
 Chứng minh chỉ dùng hai sự kiện: mỗi $X_i$ có kỳ vọng $\mu$, và $\operatorname{Var}(S_n) \le n\sigma^2$. Vậy cùng chứng minh đó vẫn đúng khi các $X_i$ chỉ đôi một không tương quan, với cùng kỳ vọng và các phương sai không quá $\sigma^2$ (@exr:lln-uncorrelated). Năm 1929, Aleksandr Khinchin chứng tỏ rằng với các biến i.i.d., luật yếu chỉ cần kỳ vọng hữu hạn, không cần phương sai [@khinchin1929]. Chứng minh cắt mỗi $X_i$ tại một mức tăng theo $n$, và nó nằm trong @exr:lln-truncation.

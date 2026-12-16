@@ -1,7 +1,7 @@
 ---
 title: Ba kiểu hội tụ
 source: content/P1-probability/10-laws-of-large-numbers/01-lln-modes.md
-source_hash: "29511b26"
+source_hash: "e4b4b668"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ Nếu $X_n \to X$ hầu chắc chắn thì $X_n \xrightarrow{\mathbb{P}} X$.
 
 ::: proof
 Cố định $\varepsilon > 0$ và cho $A_N = \bigcup_{n \ge N} \{|X_n - X| > \varepsilon\}$, biến cố có một sai số nào đó sau thời điểm $N$ lớn hơn $\varepsilon$. Các biến cố $A_N$ giảm dần. Nếu $\omega$ nằm trong mọi $A_N$ thì $|X_n(\omega) - X(\omega)| > \varepsilon$ với vô hạn $n$, và $X_n(\omega) \not\to X(\omega)$. Vậy $\bigcap_N A_N \subseteq \{X_n \not\to X\}$, một biến cố có xác suất 0. Theo tính liên tục từ trên của xác suất (@thm:continuity-of-probability), $\mathbb{P}(A_N) \to \mathbb{P}(\bigcap_N A_N) = 0$. Vì $\{|X_N - X| > \varepsilon\} \subseteq A_N$, ta cũng có $\mathbb{P}(|X_N - X| > \varepsilon) \to 0$.
+:::
+
+::: lean prop:as-implies-probability
 :::
 
 ::: proposition prop:lln-probability-implies-distribution (Theo xác suất kéo theo theo phân phối)

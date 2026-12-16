@@ -1,7 +1,7 @@
 ---
 title: Cận Chernoff và bất đẳng thức Hoeffding
 source: content/P1-probability/10-laws-of-large-numbers/03-lln-exponential-bounds.md
-source_hash: "017e1df5"
+source_hash: "094525ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ \mathbb{P}(S_n \ge na) \le \Big( \inf_{t \ge 0} e^{-ta} M(t) \Big)^n . $$
 Với $t = 0$, cận bằng $1$. Với $t > 0$, áp dụng bất đẳng thức Markov (@thm:markov-inequality) cho biến $e^{tX} > 0$ và số $e^{ta}$:
 $$ \mathbb{P}(X \ge a) = \mathbb{P}(e^{tX} \ge e^{ta}) \le \frac{\mathbb{E}[e^{tX}]}{e^{ta}} = e^{-ta} M(t) . $$
 Vế trái không phụ thuộc vào $t$, nên nó không vượt quá cận dưới đúng theo $t$. Với tổng, hàm sinh mômen của $S_n$ là $M(t)^n$ (@thm:mgf-sum-independent). Vậy $\mathbb{P}(S_n \ge na) \le e^{-tna} M(t)^n = (e^{-ta} M(t))^n$ với mọi $t \ge 0$, và ta lấy cận dưới đúng bên trong lũy thừa.
+:::
+
+::: lean thm:chernoff-bound
 :::
 
 Cận cho $S_n$ có dạng $e^{-n I(a)}$, trong đó $I(a) = -\ln \inf_{t \ge 0} e^{-ta} M(t)$. Khi $a > \mathbb{E}[X]$ và $M$ hữu hạn gần 0, có thể chứng minh rằng $I(a) > 0$, nên cận giảm theo hàm mũ của $n$.

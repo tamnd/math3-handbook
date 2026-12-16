@@ -54,6 +54,9 @@ If $X_n \to X$ almost surely, then $X_n \xrightarrow{\mathbb{P}} X$.
 Fix $\varepsilon > 0$ and let $A_N = \bigcup_{n \ge N} \{|X_n - X| > \varepsilon\}$, the event that some error after time $N$ is larger than $\varepsilon$. The events $A_N$ decrease. If $\omega$ is in each $A_N$, then $|X_n(\omega) - X(\omega)| > \varepsilon$ for infinitely many $n$, and $X_n(\omega) \not\to X(\omega)$. So $\bigcap_N A_N \subseteq \{X_n \not\to X\}$, an event with the probability 0. By the continuity of probability from above (@thm:continuity-of-probability), $\mathbb{P}(A_N) \to \mathbb{P}(\bigcap_N A_N) = 0$. Since $\{|X_N - X| > \varepsilon\} \subseteq A_N$, also $\mathbb{P}(|X_N - X| > \varepsilon) \to 0$.
 :::
 
+::: lean prop:as-implies-probability
+:::
+
 ::: proposition prop:lln-probability-implies-distribution (In probability implies in distribution)
 If $X_n \xrightarrow{\mathbb{P}} X$, then $X_n \xrightarrow{d} X$.
 :::

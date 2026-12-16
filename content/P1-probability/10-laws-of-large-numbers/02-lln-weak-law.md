@@ -24,6 +24,9 @@ In particular $\overline{X}_n \xrightarrow{\mathbb{P}} \mu$.
 Apply Chebyshev's inequality (@thm:chebyshev-inequality) to $\overline{X}_n$, which has the mean $\mu$ and the variance $\frac{\sigma^2}{n}$. The bound tends to 0 as $n \to \infty$.
 :::
 
+::: lean thm:weak-law
+:::
+
 The proof used only two facts: each $X_i$ has the mean $\mu$, and $\operatorname{Var}(S_n) \le n\sigma^2$. So the same proof works when the $X_i$ are only pairwise uncorrelated, with the same mean and variances at most $\sigma^2$ (@exr:lln-uncorrelated). Aleksandr Khinchin showed in 1929 that for i.i.d. variables the weak law needs only a finite mean, with no variance [@khinchin1929]. The proof cuts each $X_i$ at a level that grows with $n$, and it is in @exr:lln-truncation.
 
 For Bernoulli trials the theorem is Bernoulli's theorem of 1713. Let $X_i$ be 1 when trial $i$ is a success and 0 otherwise, with $\mathbb{P}(X_i = 1) = p$. Then $\overline{X}_n$ is the fraction of successes, $\mu = p$ and $\sigma^2 = p(1 - p) \le \frac14$. So

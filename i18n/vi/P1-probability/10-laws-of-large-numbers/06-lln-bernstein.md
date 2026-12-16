@@ -1,7 +1,7 @@
 ---
 title: Đa thức từ những lần tung đồng xu
 source: content/P1-probability/10-laws-of-large-numbers/06-lln-bernstein.md
-source_hash: "420fabe8"
+source_hash: "01d35c42"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ |B_n f(x) - f(x)| = \Big| \mathbb{E}\Big[ f\Big(\frac{S_n}{n}\Big) - f(x) \Bi
 Tách kỳ vọng cuối cùng trên $A$ và trên phần bù của nó. Ngoài $A$, hàm dưới dấu tích phân không vượt quá $\varepsilon$. Trên $A$, nó không vượt quá $2M$. Vậy
 $$ |B_n f(x) - f(x)| \le \varepsilon + 2M \, \mathbb{P}(A) \le \varepsilon + \frac{2M}{4n\delta^2} = \varepsilon + \frac{M}{2n\delta^2} . $$
 Với một $\varepsilon$ cho trước, vế phải nhỏ hơn $2\varepsilon$ với mọi $n > \frac{M}{2\varepsilon\delta^2}$, cho mọi $x$ cùng lúc.
+:::
+
+::: lean prop:bernstein-polynomials
 :::
 
 Chứng minh này chính là chứng minh của N1, từng dòng một. Tổng thứ ba của @lem:fs-bernstein-moments là phương sai của $\frac{S_n}{n}$, và bước tách các chỉ số $k$ chính là bất đẳng thức Chebyshev. Xác suất cho ta lý do vì sao các tổng ấy hoạt động: $B_n f(x)$ là một trung bình của $f$ gần $x$, với các trọng số của một phân phối nhị thức. @fig:lln-bernstein cho thấy các đa thức và các trọng số.

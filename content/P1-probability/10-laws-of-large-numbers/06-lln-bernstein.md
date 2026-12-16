@@ -26,6 +26,9 @@ $$ |B_n f(x) - f(x)| \le \varepsilon + 2M \, \mathbb{P}(A) \le \varepsilon + \fr
 For a given $\varepsilon$, the right side is below $2\varepsilon$ for all $n > \frac{M}{2\varepsilon\delta^2}$, for all $x$ at once.
 :::
 
+::: lean prop:bernstein-polynomials
+:::
+
 The proof is the N1 proof, line for line. The third sum of @lem:fs-bernstein-moments is the variance of $\frac{S_n}{n}$, and the step that splits the indices $k$ is Chebyshev's inequality. Probability gives the reason why the sums work: $B_n f(x)$ is an average of $f$ near $x$, with the weights of a binomial law. @fig:lln-bernstein shows the polynomials and the weights.
 
 ::: figure fig:lln-bernstein {fig=p1-bernstein width=1}

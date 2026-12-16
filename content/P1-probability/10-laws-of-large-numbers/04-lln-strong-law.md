@@ -10,6 +10,9 @@ The weak law says that for each fixed large $n$, the mean $\overline{X}_n$ is cl
 Let $X_1, X_2, \ldots$ be i.i.d. random variables with $\mathbb{E}[|X_1|] < \infty$ and the mean $\mu$. Then $\overline{X}_n \to \mu$ almost surely.
 :::
 
+::: lean thm:strong-law
+:::
+
 Kolmogorov proved this theorem in 1930. The general proof needs the tools of N6, and it is given there. Here we prove it under a stronger condition, a bounded fourth moment. The proof is short, and it covers bounded variables, such as indicators of events, and also normal, exponential and Poisson variables.
 
 ::: theorem thm:strong-law-fourth-moment (The strong law with a fourth moment)

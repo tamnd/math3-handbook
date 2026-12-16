@@ -1,7 +1,7 @@
 ---
 title: Luật mạnh số lớn
 source: content/P1-probability/10-laws-of-large-numbers/04-lln-strong-law.md
-source_hash: "d7fce458"
+source_hash: "ba31a7e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Luật yếu nói rằng với mỗi $n$ lớn cố định, trung bình $\overl
 
 ::: theorem thm:strong-law (Luật mạnh số lớn)
 Cho $X_1, X_2, \ldots$ là các biến ngẫu nhiên i.i.d. với $\mathbb{E}[|X_1|] < \infty$ và kỳ vọng $\mu$. Khi đó $\overline{X}_n \to \mu$ hầu chắc chắn.
+:::
+
+::: lean thm:strong-law
 :::
 
 Kolmogorov chứng minh định lý này năm 1930. Chứng minh tổng quát cần các công cụ của N6, và nó được trình bày ở đó. Ở đây ta chứng minh nó dưới một điều kiện mạnh hơn, mômen bậc bốn bị chặn. Chứng minh ngắn, và nó bao gồm các biến bị chặn, chẳng hạn hàm chỉ thị của các biến cố, và cả các biến chuẩn, mũ và Poisson.
