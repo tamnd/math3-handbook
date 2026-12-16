@@ -3314,3 +3314,45 @@
     en: [presentation matrices]
   home: A4/08-modules/08-modh-presentations
   prerequisites: [free-module, quotient-module, matrix]
+# A4 Rings, Chapter 9: Modules over a principal ideal domain and the Smith normal form.
+- id: smith-normal-form
+  term:
+    en: Smith normal form over a PID
+    vi: dạng chuẩn Smith trên miền iđêan chính
+  forms:
+    en: [Smith normal forms over a PID]
+  home: A4/09-pid-modules/03-snf-smith
+  prerequisites: [principal-ideal-domain, module-presentation, smith-form, integer-smith-form]
+  mathlib: Submodule.smithNormalForm
+- id: stacked-bases
+  term:
+    en: stacked bases
+    vi: các cơ sở xếp chồng
+  forms:
+    en: [stacked basis]
+  home: A4/09-pid-modules/04-snf-stacked
+  prerequisites: [smith-normal-form, free-module, submodule]
+  mathlib: Module.Basis.SmithNormalForm
+- id: structure-theorem-pid
+  term:
+    en: structure theorem for finitely generated modules
+    vi: định lý cấu trúc của môđun hữu hạn sinh
+  home: A4/09-pid-modules/05-snf-invariant
+  prerequisites: [smith-normal-form, module-presentation, torsion-element]
+  mathlib: Module.equiv_free_prod_directSum
+- id: module-invariant-factors
+  term:
+    en: invariant factors of a module
+    vi: các nhân tử bất biến của môđun
+  forms:
+    en: [invariant factor of a module]
+  home: A4/09-pid-modules/05-snf-invariant
+  prerequisites: [structure-theorem-pid, abelian-invariant-factors, invariant-factors]
+- id: module-elementary-divisors
+  term:
+    en: elementary divisors of a module
+    vi: các ước sơ cấp của môđun
+  forms:
+    en: [elementary divisor of a module]
+  home: A4/09-pid-modules/06-snf-elementary
+  prerequisites: [module-invariant-factors, ring-chinese-remainder, abelian-elementary-divisors, elementary-divisors]

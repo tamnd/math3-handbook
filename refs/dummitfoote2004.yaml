@@ -7,4 +7,4 @@ publisher: Wiley
 year: 2004
 isbn: 978-0-471-43334-7
 open: false
-note: A long standard text on groups, rings, modules and fields. Chapter 2 treats subgroups, cyclic groups, generated subgroups and the lattice of subgroups; Section 3.2 treats cosets and Lagrange's theorem; Proposition 18 of Section 9.5 proves that a finite subgroup of the multiplicative group of a field is cyclic. Chapter 10 treats modules, and Section 10.5 exact sequences and projective, injective and flat modules.
+note: A long standard text on groups, rings, modules and fields. Chapter 2 treats subgroups, cyclic groups, generated subgroups and the lattice of subgroups; Section 3.2 treats cosets and Lagrange's theorem; Proposition 18 of Section 9.5 proves that a finite subgroup of the multiplicative group of a field is cyclic. Chapter 10 treats modules, and Section 10.5 exact sequences and projective, injective and flat modules. Chapter 12 proves the structure theorem for finitely generated modules over a principal ideal domain, and derives the rational canonical form and the Jordan form from it.

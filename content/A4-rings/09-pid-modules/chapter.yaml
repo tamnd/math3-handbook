@@ -1,0 +1,5 @@
+title: Modules over a principal ideal domain and the Smith normal form
+budget: 38
+concepts: [smith-normal-form, stacked-bases, module-invariant-factors, module-elementary-divisors, structure-theorem-pid]
+figures: [a4-snf-opening, a4-snf-two-forms, a4-snf-bezout-step, a4-snf-steps, a4-snf-minors, a4-snf-stacked, a4-snf-lattice-quotient, a4-snf-two-forms-table, a4-snf-young, a4-snf-torsion-free, a4-snf-sublattice-count]
+sources: [smith1861, frobenius1879, kaplansky1949, dummitfoote2004]

@@ -1,0 +1,11 @@
+key: kaplansky1949
+type: article
+authors: [Irving Kaplansky]
+title: Elementary divisors and modules
+journal: Transactions of the American Mathematical Society
+volume: 66
+year: 1949
+pages: 464-491
+doi: 10.1090/S0002-9947-1949-0031470-3
+open: true
+note: Defines the elementary divisor rings, the commutative rings over which every matrix is equivalent to a diagonal matrix whose entries divide one another in turn, and studies the modules over them.
