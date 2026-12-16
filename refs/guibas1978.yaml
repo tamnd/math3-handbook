@@ -1,0 +1,11 @@
+key: guibas1978
+type: inproceedings
+authors: [Leo J. Guibas, Robert Sedgewick]
+title: A dichromatic framework for balanced trees
+booktitle: 19th Annual Symposium on Foundations of Computer Science (SFCS 1978)
+publisher: IEEE
+year: 1978
+pages: 8-21
+doi: 10.1109/SFCS.1978.3
+open: false
+note: Describes balanced search trees by red and black links, which gives red-black trees and a common view of AVL trees and 2-3-4 trees.

@@ -1,0 +1,12 @@
+key: bayer1972
+type: article
+authors: [Rudolf Bayer, Edward M. McCreight]
+title: Organization and maintenance of large ordered indexes
+venue: Acta Informatica
+volume: "1"
+number: "3"
+pages: 173-189
+year: 1972
+doi: 10.1007/BF00288683
+open: false
+note: Introduces the B-tree, a balanced search tree with many keys in each node, for indexes on disk.

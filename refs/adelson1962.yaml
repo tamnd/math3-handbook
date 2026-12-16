@@ -1,0 +1,10 @@
+key: adelson1962
+type: article
+authors: [Georgii M. Adelson-Velsky, Evgenii M. Landis]
+title: An algorithm for the organization of information
+venue: Soviet Mathematics Doklady
+volume: "3"
+pages: 1259-1263
+year: 1962
+open: false
+note: Introduces the AVL tree, a binary search tree in which the heights of the two subtrees of each node differ by at most one, and proves the logarithmic height bound.

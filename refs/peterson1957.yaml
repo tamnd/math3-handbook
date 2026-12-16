@@ -1,0 +1,12 @@
+key: peterson1957
+type: article
+authors: [W. Wesley Peterson]
+title: Addressing for random-access storage
+venue: IBM Journal of Research and Development
+volume: "1"
+number: "2"
+pages: 130-146
+year: 1957
+doi: 10.1147/rd.12.0130
+open: false
+note: Studies open addressing with linear probing, and measures the mean number of probes as the table fills.

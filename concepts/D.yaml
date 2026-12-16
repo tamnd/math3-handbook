@@ -2824,3 +2824,130 @@
     vi: [các đồ thị tình bạn]
   home: D3/11-strongly-regular/06-srg-friendship
   prerequisites: [adjacent-vertices]
+# Chapter 4 Data structures: heaps, balanced search trees and hashing
+- id: abstract-data-type
+  term:
+    en: abstract data type
+    vi: kiểu dữ liệu trừu tượng
+  forms:
+    en: [abstract data types, ADT]
+    vi: [các kiểu dữ liệu trừu tượng]
+  home: D12/04-data-structures/01-dst-adt
+  prerequisites: [set, function]
+- id: dictionary-structure
+  term:
+    en: dictionary
+    vi: từ điển
+  forms:
+    en: [dictionaries]
+    vi: [cấu trúc từ điển]
+  home: D12/04-data-structures/01-dst-adt
+  prerequisites: [abstract-data-type]
+- id: priority-queue
+  term:
+    en: priority queue
+    vi: hàng đợi ưu tiên
+  forms:
+    en: [priority queues]
+    vi: [các hàng đợi ưu tiên]
+  home: D12/04-data-structures/01-dst-adt
+  prerequisites: [abstract-data-type, total-order]
+- id: binomial-heap
+  term:
+    en: binomial heap
+    vi: đống nhị thức
+  forms:
+    en: [binomial heaps, binomial queue]
+    vi: [các đống nhị thức]
+  home: D12/04-data-structures/02-dst-priority-queues
+  prerequisites: [priority-queue, binary-heap]
+- id: binary-search-tree
+  term:
+    en: binary search tree
+    vi: cây tìm kiếm nhị phân
+  forms:
+    en: [binary search trees, search tree, search trees]
+    vi: [các cây tìm kiếm nhị phân, cây tìm kiếm]
+  home: D12/04-data-structures/03-dst-bst
+  prerequisites: [rooted-tree, total-order, dictionary-structure]
+- id: tree-rotation
+  term:
+    en: tree rotation
+    vi: phép quay cây
+  forms:
+    en: [tree rotations, rotation of a search tree]
+    vi: [các phép quay cây]
+  home: D12/04-data-structures/04-dst-avl
+  prerequisites: [binary-search-tree]
+- id: avl-tree
+  term:
+    en: AVL tree
+    vi: cây AVL
+  forms:
+    en: [AVL trees]
+    vi: [các cây AVL]
+  home: D12/04-data-structures/04-dst-avl
+  prerequisites: [binary-search-tree, tree-rotation, fibonacci-number]
+- id: red-black-tree
+  term:
+    en: red-black tree
+    vi: cây đỏ đen
+  forms:
+    en: [red-black trees]
+    vi: [các cây đỏ đen]
+  home: D12/04-data-structures/05-dst-red-black
+  prerequisites: [binary-search-tree, tree-rotation]
+- id: b-tree
+  term:
+    en: B-tree
+    vi: cây B
+  forms:
+    en: [B-trees]
+    vi: [các cây B]
+  home: D12/04-data-structures/05-dst-red-black
+  prerequisites: [binary-search-tree, red-black-tree]
+- id: hash-function
+  term:
+    en: hash function
+    vi: hàm băm
+  forms:
+    en: [hash functions]
+    vi: [các hàm băm]
+  home: D12/04-data-structures/06-dst-chaining
+  prerequisites: [function]
+- id: hash-table
+  term:
+    en: hash table
+    vi: bảng băm
+  forms:
+    en: [hash tables, hashing]
+    vi: [các bảng băm]
+  home: D12/04-data-structures/06-dst-chaining
+  prerequisites: [hash-function, dictionary-structure, array]
+- id: load-factor
+  term:
+    en: load factor
+    vi: hệ số tải
+  forms:
+    en: [load factors]
+    vi: [các hệ số tải]
+  home: D12/04-data-structures/06-dst-chaining
+  prerequisites: [hash-table]
+- id: universal-hashing
+  term:
+    en: universal hashing
+    vi: băm phổ quát
+  forms:
+    en: [universal family, universal families, universal hash function]
+    vi: [họ băm phổ quát]
+  home: D12/04-data-structures/06-dst-chaining
+  prerequisites: [hash-function, probability-space, prime-number]
+- id: open-addressing
+  term:
+    en: open addressing
+    vi: địa chỉ mở
+  forms:
+    en: [open-addressing table]
+    vi: [phương pháp địa chỉ mở]
+  home: D12/04-data-structures/07-dst-open-addressing
+  prerequisites: [hash-table, load-factor]

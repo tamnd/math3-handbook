@@ -1,0 +1,12 @@
+key: vuillemin1978
+type: article
+authors: [Jean Vuillemin]
+title: A data structure for manipulating priority queues
+venue: Communications of the ACM
+volume: "21"
+number: "4"
+pages: 309-315
+year: 1978
+doi: 10.1145/359460.359478
+open: false
+note: Introduces binomial queues, which do insertion, deletion of the minimum and union in O(log n) steps.

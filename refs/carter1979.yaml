@@ -1,0 +1,12 @@
+key: carter1979
+type: article
+authors: [J. Lawrence Carter, Mark N. Wegman]
+title: Universal classes of hash functions
+venue: Journal of Computer and System Sciences
+volume: "18"
+number: "2"
+pages: 143-154
+year: 1979
+doi: 10.1016/0022-0000(79)90044-8
+open: false
+note: Defines universal classes of hash functions, gives classes built from linear maps modulo a prime and from matrices over GF(2), and bounds the expected cost of hashing for every input.
