@@ -1,0 +1,9 @@
+title: "Trò chơi, đánh cắp chiến lược và định lý Sprague-Grundy"
+budget: 28
+concepts: [combinatorial-game, normal-play, impartial-game, p-position, n-position, pairing-strategy, strategy-stealing, nim, nim-sum, game-sum, mex, grundy-value]
+figures: [d11-cgt-opening, d11-cgt-subtraction, d11-cgt-mirror, d11-cgt-chomp, d11-cgt-hex, d11-cgt-nim, d11-cgt-mex, d11-cgt-sum, d11-cgt-kayles, d11-cgt-wythoff]
+sources: [putnam2006, putnam2020, putnam2002, bouton1901, sprague1935, grundy1939, gale1974, gale1979, wythoff1907, guy1956, berlekamp2001, engel1998, zermelo1913, schwalbe2001, hayward2019, lagarias1999]
+source: content/D11-olympiad-combinatorics/12-games/chapter.yaml
+source_hash: "f29b4f4e"
+translator: agent
+reviewed_by: ""
