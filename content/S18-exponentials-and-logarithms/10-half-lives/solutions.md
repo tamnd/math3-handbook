@@ -99,7 +99,7 @@ From 800 to 50 is the factor $\frac{1}{16}$, four halvings in 12 units, so $H = 
 :::
 
 ::: hint exr:hlf-seventy-two
-With $L = \frac{100 \ln 2}{p}$, show that $L < \frac{72}{p} < L + \ln 2$ when $\frac{72 - 69.32}{p} < 0.693$. For the second question, compare $\frac{69.3}{p} + 0.35$ with $L$ and with $L + \ln 2$. It lies between them for every $p > 0.05$.
+With $L = \frac{100 \ln 2}{p}$, show that $L < \frac{72}{p} < L + \ln 2$ when $\frac{72 - 69.31}{p} < 0.693$. For the second question, compare $\frac{69.3}{p} + 0.35$ with $L$ and with $L + \ln 2$. It lies between them for every $p > 0.05$.
 :::
 
 ::: hint exr:hlf-uranium
