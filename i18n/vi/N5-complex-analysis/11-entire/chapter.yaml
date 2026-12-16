@@ -1,0 +1,9 @@
+title: Hàm nguyên và tích Weierstrass
+budget: 28
+concepts: [infinite-product, weierstrass-elementary-factor, weierstrass-factorization-theorem, mittag-leffler-theorem, jensen-formula, order-of-entire-function, exponent-of-convergence, hadamard-factorization-theorem, blaschke-product]
+figures: [n5-ent-opening, n5-ent-elementary, n5-ent-cotangent, n5-ent-mittag-leffler, n5-ent-jensen, n5-ent-counting, n5-ent-order, n5-ent-hadamard, n5-ent-blaschke]
+sources: [euler1748, weierstrass1876, mittagleffler1884, hadamard1893, jensen1899, blaschke1915, titchmarsh1939, ahlfors1979, steinshakarchi2003]
+source: content/N5-complex-analysis/11-entire/chapter.yaml
+source_hash: "88a014fb"
+translator: agent
+reviewed_by: ""
