@@ -1,0 +1,16 @@
+space,metric,T0,T1,T2,R,N,C1,C2,Sep,Lin,Cpt
+\mathbb{R},1,1,1,1,1,1,1,1,1,1,0
+\mathbb{Q},1,1,1,1,1,1,1,1,1,1,0
+Hilbert cube,1,1,1,1,1,1,1,1,1,1,1
+uncountable discrete,1,1,1,1,1,1,1,0,0,0,0
+indiscrete on 2 points,0,0,0,0,0,0,1,1,1,1,1
+Sierpiński space,0,1,0,0,0,0,1,1,1,1,1
+cofinite \mathbb{R},0,1,1,0,0,0,0,0,1,1,1
+cocountable \mathbb{R},0,1,1,0,0,0,0,0,0,1,0
+line with two origins,0,1,1,0,0,0,1,1,1,1,0
+Sorgenfrey line,0,1,1,1,1,1,1,0,1,1,0
+Sorgenfrey plane,0,1,1,1,1,0,1,0,1,0,0
+Moore plane,0,1,1,1,1,0,1,0,1,0,0
+"[0,\omega_1)",0,1,1,1,1,1,1,0,0,0,0
+"[0,\omega_1]",0,1,1,1,1,1,0,0,0,1,1
+ordered square,0,1,1,1,1,1,1,0,0,1,1

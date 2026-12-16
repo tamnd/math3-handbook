@@ -1,0 +1,5 @@
+title: Countability and separation axioms
+budget: 26
+concepts: [first-countable, second-countable, lindelof-space, t0-space, t1-space, regular-space, normal-space, niemytzki-plane]
+figures: [g1-sax-opening, g1-sax-ladder, g1-sax-finite, g1-sax-regular, g1-sax-sorgenfrey-plane, g1-sax-moore-plane, g1-sax-jones, g1-sax-table]
+sources: [lindelof1903, hausdorff1914, jones1937, sorgenfrey1947, steen1978, munkres2000, engelking1989, mathlib2026]

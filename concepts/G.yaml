@@ -815,3 +815,82 @@
     vi: [định lý 4 đỉnh]
   home: G3/02-global-plane-curves/06-gpc-four-vertex
   prerequisites: [curve-vertex, simple-closed-curve]
+- id: first-countable
+  term:
+    en: first countable space
+    vi: không gian thỏa tiên đề đếm được thứ nhất
+  forms:
+    en: [first countable, first countable spaces]
+    vi: [đếm được thứ nhất]
+  home: G1/06-countability-separation/01-sax-countability
+  prerequisites: [top-neighbourhood, countable-set]
+  mathlib: FirstCountableTopology
+- id: second-countable
+  term:
+    en: second countable space
+    vi: không gian thỏa tiên đề đếm được thứ hai
+  forms:
+    en: [second countable, second countable spaces]
+    vi: [đếm được thứ hai]
+  home: G1/06-countability-separation/01-sax-countability
+  prerequisites: [topology-basis, countable-set]
+  mathlib: SecondCountableTopology
+- id: lindelof-space
+  term:
+    en: Lindelöf space
+    vi: không gian Lindelöf
+  forms:
+    en: [Lindelöf spaces, Lindelöf]
+    vi: [Lindelöf]
+  home: G1/06-countability-separation/01-sax-countability
+  prerequisites: [top-open-set, countable-set]
+  mathlib: LindelofSpace
+- id: t0-space
+  term:
+    en: $T_0$ space
+    vi: không gian $T_0$
+  forms:
+    en: [$T_0$ spaces, $T_0$, Kolmogorov space]
+    vi: [$T_0$]
+  home: G1/06-countability-separation/02-sax-t-axioms
+  prerequisites: [topology, top-open-set]
+  mathlib: T0Space
+- id: t1-space
+  term:
+    en: $T_1$ space
+    vi: không gian $T_1$
+  forms:
+    en: [$T_1$ spaces, $T_1$]
+    vi: [$T_1$]
+  home: G1/06-countability-separation/02-sax-t-axioms
+  prerequisites: [topology, top-open-set, top-closed-set]
+  mathlib: T1Space
+- id: regular-space
+  term:
+    en: regular space
+    vi: không gian chính quy
+  forms:
+    en: [regular, regular spaces]
+    vi: [chính quy]
+  home: G1/06-countability-separation/02-sax-t-axioms
+  prerequisites: [t1-space, top-closed-set, hausdorff-space]
+  mathlib: T3Space
+- id: normal-space
+  term:
+    en: normal space
+    vi: không gian chuẩn tắc
+  forms:
+    en: [normal, normal spaces]
+    vi: [chuẩn tắc]
+  home: G1/06-countability-separation/02-sax-t-axioms
+  prerequisites: [t1-space, top-closed-set, regular-space]
+  mathlib: T4Space
+- id: niemytzki-plane
+  term:
+    en: Moore plane
+    vi: mặt phẳng Moore
+  forms:
+    en: [Niemytzki plane, Niemytzki tangent disc topology]
+    vi: [mặt phẳng Niemytzki]
+  home: G1/06-countability-separation/04-sax-products
+  prerequisites: [topology-basis, regular-space, normal-space]

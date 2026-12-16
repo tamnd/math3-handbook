@@ -3406,3 +3406,7 @@ symbols:
     meaning: the Bayes factor of the model M_0 against the model M_1
     concept: bayes-factor
     volume: P2
+  # G1 Topology, Chapter 6
+  - latex: '\mathbb{R}_{\ell}^2'
+    meaning: the Sorgenfrey plane, the product of two copies of the Sorgenfrey line
+    volume: G1

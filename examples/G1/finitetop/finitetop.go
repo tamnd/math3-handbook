@@ -171,3 +171,103 @@ func FirstFourteen(n int) (Space, uint32, bool) {
 	})
 	return found, set, ok
 }
+
+// Hull returns the smallest open set that contains a: the union of the
+// sets U[x] for x in a.
+func (s Space) Hull(a uint32) uint32 {
+	var h uint32
+	for x := 0; x < s.N; x++ {
+		if a>>x&1 == 1 {
+			h |= s.U[x]
+		}
+	}
+	return h
+}
+
+// T0 reports whether two different points always have different smallest
+// open sets, so that some open set holds one of them and not the other.
+func (s Space) T0() bool {
+	for x := 0; x < s.N; x++ {
+		for y := x + 1; y < s.N; y++ {
+			if s.U[x] == s.U[y] {
+				return false
+			}
+		}
+	}
+	return true
+}
+
+// T1 reports whether each point is closed, that is, U[x] = {x} for all x.
+func (s Space) T1() bool {
+	for x := 0; x < s.N; x++ {
+		if s.U[x] != 1<<x {
+			return false
+		}
+	}
+	return true
+}
+
+// SeparatesPointsAndClosed reports whether each point x and each closed set
+// C without x lie in disjoint open sets. In a finite space this holds
+// exactly when U[x] misses the hull of C.
+func (s Space) SeparatesPointsAndClosed() bool {
+	// region classify
+	for c := uint32(0); c <= s.Full(); c++ {
+		if !s.IsOpen(s.Complement(c)) {
+			continue
+		}
+		h := s.Hull(c)
+		for x := 0; x < s.N; x++ {
+			if c>>x&1 == 0 && s.U[x]&h != 0 {
+				return false
+			}
+		}
+	}
+	// endregion
+	return true
+}
+
+// SeparatesClosed reports whether each two disjoint closed sets lie in
+// disjoint open sets, that is, have disjoint hulls.
+func (s Space) SeparatesClosed() bool {
+	for c := uint32(0); c <= s.Full(); c++ {
+		if !s.IsOpen(s.Complement(c)) {
+			continue
+		}
+		for d := c + 1; d <= s.Full(); d++ {
+			if c&d == 0 && s.IsOpen(s.Complement(d)) && s.Hull(c)&s.Hull(d) != 0 {
+				return false
+			}
+		}
+	}
+	return true
+}
+
+// Classes counts the topologies on n points: all of them, the T0 ones, the
+// T1 ones, those that separate points from closed sets, and those that
+// separate closed sets.
+type Classes struct {
+	All, T0, T1, PointClosed, Closed int
+}
+
+// Classify returns the counts of Classes for the topologies on n points.
+func Classify(n int) Classes {
+	var c Classes
+	Each(n, func(s Space) bool {
+		c.All++
+		if s.T0() {
+			c.T0++
+		}
+		if s.T1() {
+			c.T1++
+		}
+		if s.SeparatesPointsAndClosed() {
+			c.PointClosed++
+		}
+		if s.SeparatesClosed() {
+			c.Closed++
+		}
+		return true
+	})
+	return c
+}

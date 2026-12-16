@@ -1,0 +1,12 @@
+key: jones1937
+type: article
+authors: [F. Burton Jones]
+title: Concerning normal and completely normal spaces
+journal: Bulletin of the American Mathematical Society
+volume: 43
+year: 1937
+pages: 671-677
+doi: 10.1090/S0002-9904-1937-06622-5
+url: https://www.ams.org/journals/bull/1937-43-10/S0002-9904-1937-06622-5/
+open: true
+note: Proves that a separable normal space has no closed discrete subset as large as the continuum when 2 to the power aleph-one exceeds 2 to the power aleph-null, and from this that a separable normal Moore space is then metrizable. The counting argument is now called Jones's lemma.

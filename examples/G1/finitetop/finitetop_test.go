@@ -97,3 +97,50 @@ func TestCountTable(t *testing.T) {
 		fmt.Printf("%d,%d\n", n, Count(n))
 	}
 }
+
+func TestClassify(t *testing.T) {
+	// T0 topologies are the partial orders (OEIS A001035); the topologies
+	// that separate points from closed sets are the partitions (Bell
+	// numbers); only the discrete topology is T1.
+	t0 := []int{1, 1, 3, 19, 219, 4231}
+	bell := []int{1, 1, 2, 5, 15, 52}
+	for n := 0; n <= 5; n++ {
+		c := Classify(n)
+		if c.T0 != t0[n] || c.PointClosed != bell[n] || c.T1 != 1 {
+			t.Errorf("n = %d: %+v", n, c)
+		}
+		if c.Closed < c.PointClosed {
+			t.Errorf("n = %d: fewer normal than regular", n)
+		}
+	}
+}
+
+func TestT1IsDiscrete(t *testing.T) {
+	Each(5, func(s Space) bool {
+		if s.T1() {
+			for a := uint32(0); a <= s.Full(); a++ {
+				if !s.IsOpen(a) {
+					t.Fatalf("U = %v: a T1 space with a set that is not open", s.U)
+				}
+			}
+		}
+		if s.T0() && s.SeparatesPointsAndClosed() && !s.T1() {
+			t.Fatalf("U = %v: T0 and regular without T1", s.U)
+		}
+		return true
+	})
+}
+
+// TestClassifyTable prints the counts of Section 6.2 as CSV. It runs only
+// when FINITETOP_CSV is set:
+// FINITETOP_CSV=1 go test -run TestClassifyTable -v ./G1/finitetop
+func TestClassifyTable(t *testing.T) {
+	if os.Getenv("FINITETOP_CSV") == "" {
+		t.Skip("set FINITETOP_CSV=1 to print the table")
+	}
+	fmt.Println("n,topologies,t0,t1,regular,normal")
+	for n := 1; n <= 5; n++ {
+		c := Classify(n)
+		fmt.Printf("%d,%d,%d,%d,%d,%d\n", n, c.All, c.T0, c.T1, c.PointClosed, c.Closed)
+	}
+}
