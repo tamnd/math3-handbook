@@ -5236,6 +5236,90 @@
   prerequisites: [t-distribution-school]
 
 # S22 Chapter 10
+- id: null-hypothesis-school
+  term:
+    en: null hypothesis
+    vi: giả thuyết không
+  forms:
+    en: [null hypotheses]
+  home: S22/10-significance-tests/01-tst-hypotheses
+  prerequisites: [population-parameter]
+- id: alternative-hypothesis-school
+  term:
+    en: alternative hypothesis
+    vi: giả thuyết đối
+  forms:
+    en: [alternative hypotheses]
+  home: S22/10-significance-tests/01-tst-hypotheses
+  prerequisites: [null-hypothesis-school]
+- id: test-statistic-school
+  term:
+    en: test statistic
+    vi: thống kê kiểm định
+  forms:
+    en: [test statistics]
+  home: S22/10-significance-tests/01-tst-hypotheses
+  prerequisites: [sample-statistic, null-hypothesis-school]
+- id: p-value-school
+  term:
+    en: p-value
+    vi: giá trị p
+  forms:
+    en: [p-values]
+  home: S22/10-significance-tests/02-tst-pvalue
+  prerequisites: [test-statistic-school]
+- id: significance-level-school
+  term:
+    en: significance level
+    vi: mức ý nghĩa
+  forms:
+    en: [significance levels]
+  home: S22/10-significance-tests/02-tst-pvalue
+  prerequisites: [p-value-school]
+- id: statistically-significant
+  term:
+    en: statistically significant
+    vi: có ý nghĩa thống kê
+  home: S22/10-significance-tests/02-tst-pvalue
+  prerequisites: [p-value-school, significance-level-school]
+- id: one-sided-test
+  term:
+    en: one-sided test
+    vi: kiểm định một phía
+  forms:
+    en: [one-sided tests]
+  home: S22/10-significance-tests/03-tst-proportion
+  prerequisites: [alternative-hypothesis-school, p-value-school]
+- id: two-sided-test
+  term:
+    en: two-sided test
+    vi: kiểm định hai phía
+  forms:
+    en: [two-sided tests]
+  home: S22/10-significance-tests/03-tst-proportion
+  prerequisites: [alternative-hypothesis-school, p-value-school]
+- id: type-i-error
+  term:
+    en: Type I error
+    vi: sai lầm loại I
+  forms:
+    en: [Type I errors]
+  home: S22/10-significance-tests/05-tst-errors
+  prerequisites: [null-hypothesis-school, significance-level-school]
+- id: type-ii-error
+  term:
+    en: Type II error
+    vi: sai lầm loại II
+  forms:
+    en: [Type II errors]
+  home: S22/10-significance-tests/05-tst-errors
+  prerequisites: [null-hypothesis-school]
+- id: power-of-a-test
+  term:
+    en: power of a test
+    vi: lực của kiểm định
+  home: S22/10-significance-tests/05-tst-errors
+  prerequisites: [type-ii-error]
 
 # S22 Chapter 11
 

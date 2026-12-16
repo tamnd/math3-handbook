@@ -1,0 +1,5 @@
+title: "Is it chance? Tests of significance"
+budget: 24
+concepts: [null-hypothesis-school, alternative-hypothesis-school, test-statistic-school, p-value-school, significance-level-school, statistically-significant, one-sided-test, two-sided-test, type-i-error, type-ii-error, power-of-a-test]
+figures: [s22-tst-opening, s22-tst-coins, s22-tst-tails, s22-tst-duality, s22-tst-power, s22-tst-power-n, s22-tst-many]
+sources: [freedman2007, diez2019, fisher1925, fisher1935, arbuthnot1710, neyman1933]

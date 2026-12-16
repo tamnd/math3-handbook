@@ -1,0 +1,10 @@
+key: fisher1925
+type: book
+authors: [Ronald A. Fisher]
+title: Statistical Methods for Research Workers
+publisher: Oliver and Boyd
+address: Edinburgh
+year: 1925
+url: https://psychclassics.yorku.ca/Fisher/Methods/
+open: true
+note: Chapter III, Section 12, on the normal distribution, takes P = .05, or 1 in 20, with the deviation 1.96 as a convenient limit for judging whether a deviation is significant.

@@ -603,6 +603,18 @@ symbols:
     volume: S22
 
   # S22 Chapter 10
+  - latex: 'H_0'
+    meaning: the null hypothesis of a test
+    concept: null-hypothesis-school
+    volume: S22
+  - latex: 'H_a'
+    meaning: the alternative hypothesis of a test
+    concept: alternative-hypothesis-school
+    volume: S22
+  - latex: '\alpha'
+    meaning: the significance level of a test
+    concept: significance-level-school
+    volume: S22
 
   # S22 Chapter 11
 
