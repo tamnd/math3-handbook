@@ -1,0 +1,23 @@
+code: S13
+title: Dữ liệu và xác suất
+slug: data-and-chance
+level: middle
+grades: [6, 7, 8]
+budget: 240
+prerequisites: [S9]
+lean_lib: S13
+chapters:
+  - 01-asking-questions
+  - 02-dot-plots-histograms
+  - 03-mean-median-mode
+  - 04-range-quartiles
+  - 05-box-plots
+  - 06-samples
+  - 07-how-likely
+  - 08-experiments
+  - 09-trees-tables
+  - 10-fair-games
+source: content/S13-data-and-chance/volume.yaml
+source_hash: "cab893f5"
+translator: agent
+reviewed_by: ""
