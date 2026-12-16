@@ -5138,6 +5138,46 @@
   prerequisites: [normal-percentile, scatter-plot]
 
 # S22 Chapter 6
+- id: positive-association
+  term:
+    en: positive association
+    vi: liên hệ thuận
+  forms:
+    en: [positive associations, positively associated]
+  home: S22/06-correlation/01-crr-association
+  prerequisites: [scatter-plot]
+- id: negative-association
+  term:
+    en: negative association
+    vi: liên hệ nghịch
+  forms:
+    en: [negative associations, negatively associated]
+  home: S22/06-correlation/01-crr-association
+  prerequisites: [scatter-plot]
+- id: data-correlation-coefficient
+  term:
+    en: correlation coefficient
+    vi: hệ số tương quan
+  forms:
+    en: [correlation coefficients, correlation of a list of pairs]
+  home: S22/06-correlation/02-crr-coefficient
+  prerequisites: [z-score, positive-association, negative-association]
+- id: influential-point
+  term:
+    en: influential point
+    vi: điểm có ảnh hưởng
+  forms:
+    en: [influential points]
+  home: S22/06-correlation/04-crr-limits
+  prerequisites: [data-correlation-coefficient, outlier]
+- id: ecological-correlation
+  term:
+    en: ecological correlation
+    vi: tương quan sinh thái
+  forms:
+    en: [ecological correlations]
+  home: S22/06-correlation/04-crr-limits
+  prerequisites: [data-correlation-coefficient, mean]
 
 # S22 Chapter 7
 

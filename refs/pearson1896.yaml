@@ -1,0 +1,11 @@
+key: pearson1896
+type: article
+authors: [Karl Pearson]
+title: "Mathematical contributions to the theory of evolution. III. Regression, heredity, and panmixia"
+journal: Philosophical Transactions of the Royal Society of London. A
+volume: 187
+year: 1896
+pages: 253-318
+doi: 10.1098/rsta.1896.0007
+open: true
+note: Pearson works out the best value of the correlation between two measurements that follow a normal law. The result is the mean of the products of the deviations, divided by the product of the two standard deviations, the coefficient that is now called r.

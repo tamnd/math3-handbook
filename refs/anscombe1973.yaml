@@ -1,0 +1,12 @@
+key: anscombe1973
+type: article
+authors: [F. J. Anscombe]
+title: Graphs in statistical analysis
+journal: The American Statistician
+volume: 27
+number: 1
+year: 1973
+pages: 17-21
+doi: 10.1080/00031305.1973.10478966
+open: false
+note: Four invented data sets of 11 points with the same means, standard deviations, correlation 0.816 and least-squares line y = 3 + 0.5x, whose scatter plots look completely different. Anscombe uses them to show that a computation must come with a graph.
