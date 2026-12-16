@@ -83,7 +83,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [F3](F-foundations.md#f3-set-theory) | Set Theory | 2 | F1 | 350 |
 | [F4](F-foundations.md#f4-formal-mathematics) | Formal Mathematics | 2 | F1, A1 | 350 |
 | [A3](A-algebra.md#a3-groups) | Groups | 2 | F1, A1 | 400 |
-| [A4](A-algebra.md#a4-rings) | Rings | 2 | A3 | 400 |
+| [A4](A-algebra.md#a4-rings) | Rings | 2 | A2, A3 | 400 |
 | [N3](N-analysis.md#n3-real-analysis) | Real Analysis | 2 | N1 | 450 |
 | [N4](N-analysis.md#n4-ordinary-differential-equations) | Ordinary Differential Equations | 2 | N2, N3, A2 | 400 |
 | [N5](N-analysis.md#n5-complex-analysis) | Complex Analysis | 2 | N2, N3 | 450 |

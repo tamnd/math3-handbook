@@ -23,7 +23,7 @@ A reading path is an ordered list of volumes for one kind of reader. The reader 
 | 7 | Self-learner aiming at the analysis of PDE | N18, N19, N22, N11, N13, N12, N17 | F1, A1, N1, A2, N2, N3, N4, N5, G1, N6, N7, G4, N8, N9, N11, N12, N13, N17, N19, N22, N18 | 21 | 9,300 |
 | 8 | Number theorist aiming at the Langlands program | X3 | F1, A1, N1, A2, N2, A3, A4, N3, N5, G1, T1, F6, A5, A6, N6, N7, G4, G5, T4, A7, A9, N8, G6, G7, T2, A10, A11, N12, G12, G13, G14, G19, T3, T5, A21, T6, T7, T11, T12, X3 | 40 | 17,750 |
 | 9 | Probabilist | P9, P10, P12, P13, P14 | F1, A1, N1, A2, N2, D1, P1, N3, N5, G1, D3, N6, N7, P3, P4, P6, P8, P9, P10, P12, P13, P14 | 22 | 9,550 |
-| 10 | Logician | F16, F19, F20, F13, F8, F9 | F1, A1, N1, N2, D1, P1, F2, F3, F4, A3, A4, N3, G1, D3, F5, F7, A5, N6, P3, D4, F8, F9, F13, D7, F16, F19, F20 | 27 | 11,400 |
+| 10 | Logician | F16, F19, F20, F13, F8, F9 | F1, A1, N1, A2, N2, D1, P1, F2, F3, F4, A3, A4, N3, G1, D3, F5, F7, A5, N6, P3, D4, F8, F9, F13, D7, F16, F19, F20 | 28 | 11,850 |
 | 11 | Topologist | G34, X10, G18, G32 | F1, A1, N1, A2, N2, A3, A4, N3, N4, N5, G1, G3, F6, A6, N6, N7, G4, G5, N8, N9, A10, N11, G8, G9, G10, G11, G17, G18, G21, G32, G34, X1, X10 | 33 | 14,450 |
 | 12 | Combinatorialist | D10, D17, D18, D21, D22 | F1, A1, N1, A2, N2, D1, P1, F2, A3, A4, N3, N4, N5, G1, D2, D3, D12, F5, A5, N6, N7, N10, G5, P3, D4, N8, D5, P4, N16, D7, D14, D16, P5, D8, D10, D17, D18, D21, D22 | 39 | 16,450 |
 | 13 | Olympiad student, after high school | G24, D11, T1, D2 | G24, F1, A1, D1, D11, T1, D2 | 7 | 2,750 |

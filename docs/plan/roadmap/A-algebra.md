@@ -9,7 +9,7 @@ Shelf A holds linear algebra, groups, rings, fields, modules, Lie algebras, repr
 | A1 | Linear Algebra | undergraduate | 1 | S24 | 500 |
 | A2 | Advanced Linear Algebra | undergraduate | 1 | A1, N1 | 450 |
 | A3 | Groups | undergraduate | 2 | F1, A1 | 400 |
-| A4 | Rings | undergraduate | 2 | A3 | 400 |
+| A4 | Rings | undergraduate | 2 | A2, A3 | 400 |
 | A5 | Galois Theory | undergraduate | 3 | A4 | 400 |
 | A6 | Modules | undergraduate | 3 | A2, A4 | 400 |
 | A7 | Commutative Algebra | undergraduate | 4 | A5, A6 | 450 |
@@ -124,7 +124,7 @@ title: Rings
 slug: rings
 level: undergraduate
 year: 2
-prereqs: [A3]
+prereqs: [A2, A3]
 pages: 400
 msc: [13A, 13C, 13F]
 status: planned
