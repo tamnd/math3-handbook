@@ -1,0 +1,5 @@
+title: "Can an infinite sum be finite?"
+budget: 20
+concepts: [infinite-series, series-partial-sum, sum-of-infinite-series, divergent-infinite-series]
+figures: [s20-inf-opening, s20-inf-achilles, s20-inf-band, s20-inf-oresme, s20-inf-harmonic-log, s20-inf-zigzag, s20-inf-squares, s20-inf-basel, s20-inf-timeline]
+sources: [huggett2024, mazet2003, euler1740, oconnor1998e, oconnor2003o, knopp1990, abbott2015, havil2003]
