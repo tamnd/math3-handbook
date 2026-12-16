@@ -1,0 +1,12 @@
+key: efron1979
+type: article
+authors: [Bradley Efron]
+title: "Bootstrap methods: another look at the jackknife"
+journal: The Annals of Statistics
+volume: 7
+number: 1
+year: 1979
+pages: 1-26
+doi: 10.1214/aos/1176344552
+open: true
+note: Introduces the bootstrap, computes the bootstrap law of the median exactly, and explains the jackknife as a linear approximation to it.

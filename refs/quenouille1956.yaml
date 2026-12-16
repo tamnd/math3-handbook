@@ -1,0 +1,12 @@
+key: quenouille1956
+type: article
+authors: [M. H. Quenouille]
+title: Notes on bias in estimation
+journal: Biometrika
+volume: 43
+number: 3/4
+year: 1956
+pages: 353-360
+doi: 10.2307/2332914
+open: false
+note: Removes the bias of order 1/n by leaving out observations, the first form of the jackknife, and extends it to higher orders.

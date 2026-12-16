@@ -1,0 +1,12 @@
+key: bickel1981
+type: article
+authors: [Peter J. Bickel, David A. Freedman]
+title: Some asymptotic theory for the bootstrap
+journal: The Annals of Statistics
+volume: 9
+number: 6
+year: 1981
+pages: 1196-1217
+doi: 10.1214/aos/1176345637
+open: true
+note: Proves that the bootstrap is asymptotically valid for t-statistics, empirical and quantile processes and von Mises functionals, and gives counterexamples.

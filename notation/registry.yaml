@@ -3295,4 +3295,20 @@ symbols:
   - latex: '\operatorname{CV}'
     meaning: the leave-one-out cross-validation error of a model
     concept: cross-validation
+  # P2 Statistics, Chapter 9
+  - latex: 'P^{*}'
+    meaning: the probability under resampling from the data, given the data; E^{*} and \operatorname{Var}^{*} are its mean and variance
+    concept: bootstrap-distribution
+    volume: P2
+  - latex: '\hat{\theta}^{*}'
+    meaning: the statistic computed from a bootstrap sample; \hat{\theta}^{*}_b is the replicate from resample b
+    concept: bootstrap-distribution
+    volume: P2
+  - latex: '\hat{\theta}_{(.)}'
+    meaning: the estimate computed without the value x_i; \hat{\theta}_{(\cdot)} is the mean of the n leave-one-out estimates
+    concept: jackknife
+    volume: P2
+  - latex: '\operatorname{se}_{\mathrm{boot}}'
+    meaning: the ideal bootstrap standard error, the standard deviation of the bootstrap distribution
+    concept: bootstrap-standard-error
     volume: P2

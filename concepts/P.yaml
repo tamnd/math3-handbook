@@ -1401,3 +1401,84 @@
     en: [adjusted R-squared, adjusted coefficient of determination]
   home: P2/10-least-squares-regression/08-ols-model-choice
   prerequisites: [coefficient-of-determination, linear-regression-model]
+# P2 Statistics, Chapter 9
+- id: statistical-functional
+  term:
+    en: statistical functional
+    vi: phiếm hàm thống kê
+  forms:
+    en: [statistical functionals, functional of the law]
+  home: P2/09-bootstrap/01-boot-plug-in
+  prerequisites: [distribution-function, empirical-distribution-function]
+- id: plug-in-principle
+  term:
+    en: plug-in principle
+    vi: nguyên lý thế vào
+  forms:
+    en: [plug-in estimate, plug-in estimates, plug-in estimator]
+  home: P2/09-bootstrap/01-boot-plug-in
+  prerequisites: [statistical-functional, empirical-distribution-function, estimator]
+- id: bootstrap
+  term:
+    en: bootstrap
+    vi: bootstrap
+  forms:
+    en: [the bootstrap, nonparametric bootstrap, bootstrap method]
+  home: P2/09-bootstrap/02-boot-idea
+  prerequisites: [plug-in-principle, sampling-distribution, monte-carlo-estimator]
+- id: bootstrap-sample
+  term:
+    en: bootstrap sample
+    vi: mẫu bootstrap
+  forms:
+    en: [bootstrap samples, resample, resamples]
+  home: P2/09-bootstrap/02-boot-idea
+  prerequisites: [empirical-distribution-function]
+- id: bootstrap-distribution
+  term:
+    en: bootstrap distribution
+    vi: phân phối bootstrap
+  forms:
+    en: [bootstrap law, bootstrap distributions]
+  home: P2/09-bootstrap/02-boot-idea
+  prerequisites: [bootstrap-sample, statistic, sampling-distribution]
+- id: bootstrap-standard-error
+  term:
+    en: bootstrap standard error
+    vi: sai số chuẩn bootstrap
+  forms:
+    en: [bootstrap standard errors]
+  home: P2/09-bootstrap/03-boot-standard-error
+  prerequisites: [bootstrap-distribution, standard-error]
+- id: bootstrap-percentile-interval
+  term:
+    en: bootstrap percentile interval
+    vi: khoảng phân vị bootstrap
+  forms:
+    en: [percentile interval, percentile intervals]
+  home: P2/09-bootstrap/04-boot-intervals
+  prerequisites: [bootstrap-distribution, sample-quantile, confidence-interval]
+- id: bootstrap-t-interval
+  term:
+    en: bootstrap-t interval
+    vi: khoảng bootstrap-t
+  forms:
+    en: [bootstrap-t intervals, studentized bootstrap interval]
+  home: P2/09-bootstrap/04-boot-intervals
+  prerequisites: [bootstrap-distribution, studentized-mean, confidence-interval]
+- id: parametric-bootstrap
+  term:
+    en: parametric bootstrap
+    vi: bootstrap tham số
+  forms:
+    en: [the parametric bootstrap]
+  home: P2/09-bootstrap/06-boot-parametric
+  prerequisites: [bootstrap, maximum-likelihood-estimator]
+- id: jackknife
+  term:
+    en: jackknife
+    vi: phương pháp jackknife
+  forms:
+    en: [the jackknife, jackknife estimate, leave-one-out estimate]
+  home: P2/09-bootstrap/07-boot-jackknife
+  prerequisites: [estimator, estimator-bias]

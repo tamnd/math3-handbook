@@ -1,0 +1,5 @@
+title: "The bootstrap"
+budget: 30
+concepts: [statistical-functional, plug-in-principle, bootstrap, bootstrap-sample, bootstrap-distribution, bootstrap-standard-error, bootstrap-percentile-interval, bootstrap-t-interval, parametric-bootstrap, jackknife]
+figures: [p2-boot-opening, p2-boot-two-worlds, p2-boot-exact-n3, p2-boot-median, p2-boot-correlation, p2-boot-b, p2-boot-intervals, p2-boot-coverage, p2-boot-consistency, p2-boot-max, p2-boot-jackknife, p2-boot-parametric]
+sources: [efron1979, efron2016, bickel1981, quenouille1956, wasserman2004, student1908]
