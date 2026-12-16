@@ -6,7 +6,7 @@ Many problems that do not mention flows become flow problems after a small const
 
 ## Disjoint paths and Menger's theorem
 
-How many paths from $s$ to $t$ in a directed graph share no arc? And how many arcs must fail before no path is left? K. Menger proved in 1927 that the two numbers are equal, in the form for vertices [@menger1927]. D3, Chapter 1 proves the theorem with augmenting paths. Here it follows from flows with unit capacities.
+How many paths from $s$ to $t$ in a directed graph share no arc? And how many arcs must fail before no path is left? K. Menger proved in 1927 that the two numbers are equal, in the form for vertices [@menger1927]. D3, Chapter 1 proves the theorem by induction on the number of edges. Here it follows from flows with unit capacities.
 
 ::: theorem thm:flw-menger-arcs (Menger's theorem for arcs)
 Let $s$ and $t$ be two different vertices of a directed graph $G$. The largest number of paths from $s$ to $t$ that pairwise share no arc equals the least number of arcs whose removal leaves no path from $s$ to $t$.
