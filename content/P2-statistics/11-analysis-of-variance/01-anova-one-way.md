@@ -30,6 +30,12 @@ They satisfy the side condition, since $\sum_i n_i\overline{Y}_{i\cdot} = N\over
 Lan's harvests in kg are A: 20, 22, 19, 23, 21; B: 24, 26, 23, 25, 27; C: 22, 20, 24, 21, 23; D: 27, 24, 29, 26, 24. The group means are 21, 25, 22 and 26, and the grand mean is 23.5. The estimated effects are $\hat\alpha = (-2.5, 1.5, -1.5, 2.5)$, which add to 0.
 :::
 
+::: example ex:anova-unequal-groups (Groups of unequal size)
+A teacher tries three methods on classes of 4, 8 and 12 pupils, with the mean scores 60, 66 and 72. The grand mean is $\frac{4 \cdot 60 + 8 \cdot 66 + 12 \cdot 72}{24} = 68$, not the plain mean 66 of the three group means. The effects are $\hat\alpha = (-8, -2, 4)$, and $4 \cdot (-8) + 8 \cdot (-2) + 12 \cdot 4 = 0$. The estimate of $\mu_1$ is the least precise, with the variance $\frac{\sigma^2}{4}$, three times that of $\hat\mu_3$.
+:::
+
+Other books use the side condition $\sum_i \alpha_i = 0$, which makes $\mu$ the plain mean of the $\mu_i$. For the teacher it gives $\mu = 66$ and the effects $(-6, 0, 6)$. The two conditions give the same group means $\mu_i$, and the test of $H_0$ below depends only on these. For equal groups the two conditions agree.
+
 ## Why not many t tests
 
 Lan could compare the groups in pairs with the two-sample $t$ test of @prop:hyt-two-sample. With $k = 4$ there are $\binom42 = 6$ pairs. Each test has the level 0.05, but the chance that at least one of the six rejects is larger. This chance is the [[family-wise-error-rate|family-wise error rate]] of @def:hyt-fwer.

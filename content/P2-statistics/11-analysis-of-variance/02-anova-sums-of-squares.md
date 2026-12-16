@@ -23,6 +23,12 @@ $$ \operatorname{SST} = \sum_{i,j}(\overline{y}_{i\cdot} - \overline{y}_{\cdot\c
 The first sum is $\operatorname{SSB}$, since its term does not depend on $j$. The second is $\operatorname{SSW}$. In the last term the inner sum is $n_i\overline{y}_{i\cdot} - n_i\overline{y}_{i\cdot} = 0$ for each $i$.
 :::
 
+@fig:anova-decomposition shows the split for each of Lan's twenty plots. The squares of the lower parts add to $\operatorname{SSB} = 85$, and the squares of the upper parts add to $\operatorname{SSW} = 48$.
+
+::: figure fig:anova-decomposition {fig=p2-anova-decomposition width=1}
+The deviation $y_{ij} - \overline{y}_{\cdot\cdot}$ of each of Lan's twenty plots, drawn as a bar from the grand mean. The bar splits into the part $\overline{y}_{i\cdot} - \overline{y}_{\cdot\cdot}$ between the groups (from 0 to the dot) and the part $y_{ij} - \overline{y}_{i\cdot}$ within the group (from the dot to the end of the bar). The first part is the same for the five plots of a group.
+:::
+
 The identity has a geometric meaning. Put the $N$ responses into a vector $\mathbf{y}$ of $\mathbb{R}^N$. Let $\mathbf{m}$ be the vector that repeats each group mean $\overline{y}_{i\cdot}$ at the places of group $i$, and $\overline{y}_{\cdot\cdot}\mathbf{1}$ the vector of the grand mean. Then $\mathbf{y} - \overline{y}_{\cdot\cdot}\mathbf{1} = (\mathbf{m} - \overline{y}_{\cdot\cdot}\mathbf{1}) + (\mathbf{y} - \mathbf{m})$, the two parts are orthogonal, and the theorem is the theorem of Pythagoras (@fig:anova-geometry).
 
 ::: figure fig:anova-geometry {fig=p2-anova-geometry width=0.7}
@@ -72,6 +78,10 @@ $F = 9.44$ is far above $F_{3,16,0.05} = 3.239$, and the p-value is 0.0008. The 
 :::
 
 The table is the output of a short algorithm. Two passes over the data are safer than the formula $\operatorname{SST} = \sum y_{ij}^2 - N\overline{y}_{\cdot\cdot}^2$, which loses digits when the mean is large compared with the spread.
+
+::: example ex:anova-cancellation (Lost digits)
+Add $10^8$ to each of Lan's twenty values, as if a counter recorded them from a large start. The deviations do not change, so $\operatorname{SST} = 133$. In double precision, with the values added in order, the formula $\sum y_{ij}^2 - N\overline{y}_{\cdot\cdot}^2$ gives 128. The sum of the squares is near $2 \cdot 10^{17}$, where the gap between two doubles is 32. With $10^9$ in place of $10^8$ it gives 0. The two passes give 133 in both cases, since they square the deviations, which are small.
+:::
 
 ::: algorithm alg:anova-one-way (One-way analysis of variance)
 Input: groups $y_{i1}, \ldots, y_{in_i}$ for $i = 1, \ldots, k$, and a level $\alpha$.

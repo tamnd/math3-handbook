@@ -23,6 +23,18 @@ The theorem needs no normality. It says that $\operatorname{MSB}$ estimates $\si
 Kenji plans four groups of 10 seedlings. He expects the effects $(-1.5, -0.5, 0.5, 1.5)$ cm and $\sigma = 2.8$ cm. Then $\mathbb{E}[\operatorname{MSB}] = 7.84 + \frac{10 \cdot 5}{3} = 24.5$, against $\mathbb{E}[\operatorname{MSW}] = 7.84$. The ratio of the means is 3.1, near the 5 percent point $F_{3,36,0.05} = 2.866$, so the test will often miss the effects.
 :::
 
+## Fixed and random effects
+
+In the model so far the effects $\alpha_i$ are fixed numbers: Lan chose her four fertilizers, and the question is about these four. Sometimes the groups are a random sample from a large population of groups, such as four seed lots out of the many lots that a supplier sells. Then the question is about the population of lots, not about the four in the data.
+
+The random effects model takes $Y_{ij} = \mu + A_i + \varepsilon_{ij}$, with $A_1, \dots, A_k$ independent $\mathcal{N}(0, \sigma_A^2)$ and independent of the errors. For groups of equal size $n$, the group mean $\overline{Y}_{i\cdot} = \mu + A_i + \overline{\varepsilon}_{i\cdot}$ has the variance $\sigma_A^2 + \frac{\sigma^2}{n}$, and the $k$ group means are independent. The sample variance of the group means has this expectation, and $\operatorname{MSB}$ is $n$ times that sample variance. Thus
+$$ \mathbb{E}[\operatorname{MSB}] = \sigma^2 + n\sigma_A^2 , \qquad \mathbb{E}[\operatorname{MSW}] = \sigma^2 . $$
+The null hypothesis is now $\sigma_A^2 = 0$, and under it the ratio $F$ has the same $F_{k-1,N-k}$ law as before. The test does not change; its meaning does. The difference $\operatorname{MSB} - \operatorname{MSW}$, divided by $n$, is an unbiased estimator of $\sigma_A^2$. It can be negative, which is evidence that $\sigma_A^2$ is small.
+
+::: example ex:anova-seed-lots (Variance between lots)
+Suppose Lan's four groups came from four seed lots drawn at random, with $\operatorname{MSB} = 28.33$ and $\operatorname{MSW} = 3$ as in @ex:anova-lan-table. The estimate of the variance between lots is $\frac{28.33 - 3}{5} = 5.07$. The share of the variance of one plot due to the lot is $\frac{5.07}{5.07 + 3} = 0.63$. Fisher called this share the intraclass correlation, since it is the correlation of two plots of the same lot.
+:::
+
 ## Power
 
 Under the alternative, $\frac{\operatorname{SSB}}{\sigma^2}$ is no longer chi-squared. It has a noncentral chi-squared law, and $F$ has a noncentral $F$ law, with the noncentrality $\lambda = \frac{1}{\sigma^2}\sum_i n_i\alpha_i^2$. Chapter 12 develops these laws. The [[power-function|power]] of the test depends on the effects only through $\lambda$. For equal groups of size $n$ it is convenient to write $\lambda = nkf^2$, with the effect size

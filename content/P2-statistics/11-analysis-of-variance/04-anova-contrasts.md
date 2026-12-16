@@ -96,6 +96,10 @@ The six differences of Lan's means with 95 percent intervals: unadjusted $t$, Bo
 
 For the pairs of means Tukey's method is the best of the three. Bonferroni wins for a few contrasts fixed in advance. Scheffé pays for its generality, but it is the only one of the three that allows contrasts chosen after a look at the data.
 
+::: example ex:anova-lan-holm (Holm's procedure on the six pairs)
+If Lan wants tests and not intervals, the [[holm-procedure|Holm procedure]] of @alg:hyt-holm rejects more than Bonferroni and keeps the family-wise level. The six $t$ statistics on 16 degrees of freedom have the two-sided p-values 0.0003 for $D - A$, 0.0022 for $B - A$ and $D - C$, 0.015 for $B - C$, and 0.37 for $C - A$ and $D - B$. Holm compares them in order with $\frac{0.05}{6}$, $\frac{0.05}{5}$, $\frac{0.05}{4}$, $\frac{0.05}{3}$ and $\frac{0.05}{2}$. The first four are below their bounds, and $0.37 > 0.025$ stops the procedure. So Holm also finds $B - C$, which the intervals of @ex:anova-lan-pairs miss. The price is that Holm gives no interval for each difference.
+:::
+
 ::: pitfall pit:anova-data-snooping (Contrasts chosen after a look at the data)
 Lan sees that $B$ and $D$ are high and tests $\frac12(\mu_B + \mu_D) - \frac12(\mu_A + \mu_C)$ with a plain $t$ interval. The contrast was chosen because it is large, so its interval has less than the stated coverage. For a contrast found in the data, use Scheffé's interval.
 :::

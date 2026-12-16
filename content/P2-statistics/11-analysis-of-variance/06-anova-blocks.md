@@ -33,6 +33,19 @@ for j := range bl {
 
 The block effects leave the error. A one-way analysis of the same data puts $\operatorname{SS}_{\text{bl}} + \operatorname{SSE}$ in the within-group sum of squares. If the blocks differ, $\operatorname{MSE}$ is much smaller than that, and the test has more power. The cost is $b - 1$ degrees of freedom of the error.
 
+::: example ex:anova-lan-strips (Lan's field in strips)
+Next season Lan uses the block design, with the five strips as blocks. To compare the two analyses, suppose she gets the same twenty harvests. By strip, fertilizer A gives 21, 20, 23, 19, 22, B gives 26, 23, 27, 24, 25, C gives 24, 21, 23, 20, 22 and D gives 29, 27, 26, 24, 24. The strip means are 25, 22.75, 24.75, 21.75 and 23.25.
+
+| source | SS | df | MS | F | p |
+|---|---|---|---|---|---|
+| fertilizers | 85 | 3 | 28.33 | 18.89 | 0.0001 |
+| strips | 30 | 4 | 7.5 | 5.00 | 0.013 |
+| error | 18 | 12 | 1.5 | | |
+| total | 133 | 19 | | | |
+
+The fertilizer sum of squares is the same 85 as in @ex:anova-lan-table, since it depends only on the group means. The within sum of squares 48 of the one-way analysis splits into 30 for the strips and 18 for the error. The error mean square falls from 3 to 1.5, and $F$ doubles, from 9.44 to 18.89. The 5 percent point rises from $F_{3,16,0.05} = 3.24$ to $F_{3,12,0.05} = 3.49$, a small price.
+:::
+
 ## Pairs are blocks of two
 
 ::: proposition prop:anova-paired-as-block (The paired t test is a block analysis)
@@ -66,6 +79,19 @@ Student's sleep data. Left: the extra hours of sleep under the two drugs as two 
 ## Fisher's three principles
 
 Fisher designed the field trials at Rothamsted around three principles [@fisher1935; @krishnan1997]. Replication puts each treatment on several units, so that $\sigma^2$ can be estimated. Randomization assigns the treatments to units by chance, so that no hidden cause follows a treatment and the model of independent errors is a fair description. Local control, or blocking, groups similar units, so that their differences leave the error. A randomized block design uses all three.
+
+## Two sources of variation
+
+A field may change in two directions, from north to south and from east to west. A Latin square controls both. With $k$ treatments, the field is cut into $k$ rows and $k$ columns, and each treatment appears once in each row and once in each column. For Lan's four fertilizers one square is
+
+| | col 1 | col 2 | col 3 | col 4 |
+|---|---|---|---|---|
+| row 1 | A | B | C | D |
+| row 2 | B | C | D | A |
+| row 3 | C | D | A | B |
+| row 4 | D | A | B | C |
+
+and randomization picks one square at random from all the Latin squares of order 4, then assigns the letters to the fertilizers at random. The model adds a row effect and a column effect to the treatment effect, with no interactions. The table has the rows treatments, rows, columns and error, with $k - 1$, $k - 1$, $k - 1$ and $(k - 1)(k - 2)$ degrees of freedom. For $k = 4$ the 15 degrees of freedom of the total split as $3 + 3 + 3 + 6$. Each of the three sums of squares is computed from its own means, as in @alg:anova-two-way, because the design is balanced for each pair of factors.
 
 ::: check chk:anova-blocks
 1. A design has $k = 3$ treatments in $b = 6$ blocks. Give the degrees of freedom of treatments, blocks and error.

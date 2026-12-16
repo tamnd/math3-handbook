@@ -10,6 +10,10 @@ Stack the $N$ responses in $\mathbf{Y}$. For each group $i$ let $\mathbf{x}_i$ b
 
 Software often uses the intercept and $k - 1$ indicators, with one group as the baseline. The column space is the same, so the fit is the same, but each coefficient is then a difference from the baseline group.
 
+::: example ex:anova-lan-coding (Lan's data with a baseline)
+Take A as the baseline: the columns are $\mathbf{1}$ and the indicators of B, C and D. The least squares coefficients are $21$, $4$, $1$ and $5$: the mean of A and the differences of B, C and D from it. Each has the standard error $\sqrt{3 \cdot \frac25} = 1.10$, and the $t$ statistics are 3.65, 0.91 and 4.56 on 16 degrees of freedom. These are three of the six pairs of @ex:anova-lan-pairs, without a correction.
+:::
+
 ## Nested models
 
 ::: proposition prop:anova-nested-models (The F test of nested models)

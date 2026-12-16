@@ -12,7 +12,17 @@ The residuals of the one-way model are $e_{ij} = Y_{ij} - \overline{Y}_{i\cdot}$
 Residuals against fitted values for two simulated designs with four groups of 15 (seed 5). Left: one variance, four similar bands. Right: the standard deviation grows with the mean, and the bands open like a funnel.
 :::
 
-A funnel, as on the right of @fig:anova-residuals, often goes with positive data whose spread grows with the level. A logarithm or a square root of the data can make the spreads equal.
+A plot can be backed by a test. Levene's test is the one-way analysis of variance of the absolute residuals $|e_{ij}|$. If one group has a larger spread, its absolute residuals have a larger mean, and $F$ is large. The test needs no new theory, and the $F$ law of its statistic is only approximate, since the $|e_{ij}|$ are not normal.
+
+::: example ex:anova-levene (Levene's test on the two panels)
+In the left panel of @fig:anova-residuals the mean absolute residuals of the four groups are 0.80, 0.58, 0.74 and 0.86, and $F = 0.76$ on 3 and 56 degrees of freedom, with $p = 0.52$. In the right panel they are 0.40, 0.58, 1.11 and 1.71, and $F = 8.08$, with $p = 0.0001$. The test agrees with the eye. For Lan's data the means are 1.2, 1.2, 1.2 and 1.6, and $F = 0.24$ with $p = 0.87$: no sign of unequal spreads.
+:::
+
+A funnel, as on the right of @fig:anova-residuals, often goes with positive data whose spread grows with the level. A logarithm or a square root of the data can make the spreads equal. Near the mean $\mu_i$ of a group, $\log y \approx \log\mu_i + \frac{y - \mu_i}{\mu_i}$, so $\log Y$ has the standard deviation about $\frac{\sigma_i}{\mu_i}$, as in the delta method of @prop:sdist-delta-method. If $\sigma_i$ is proportional to $\mu_i$, the logarithm makes the spreads nearly equal.
+
+::: example ex:anova-log (A logarithm removes the funnel)
+In the right panel of @fig:anova-residuals the group standard deviations are 0.49, 0.74, 1.32 and 2.25, with the largest 4.6 times the smallest. After the logarithm they are 0.243, 0.221, 0.258 and 0.293, within a factor 1.3. The analysis of variance of $\log Y$ compares the ratios of the group means, not their differences.
+:::
 
 ## Which failures matter
 

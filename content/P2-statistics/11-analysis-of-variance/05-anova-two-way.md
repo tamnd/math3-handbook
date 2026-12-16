@@ -87,9 +87,17 @@ A $3 \times 4$ table of cell means split into the grand mean, the row effects, t
 
 If the interaction is present, a main effect is an average over the levels of the other factor and can hide opposite effects. Then compare the cell means, or the levels of one factor at each level of the other.
 
+::: example ex:anova-minh-simple (The plans variety by variety)
+For Minh, compare the two plans within each variety. A difference of two cell means has the standard error $\sqrt{2\operatorname{MSE}/n} = \sqrt{2 \cdot 2/2} = 1.41$ on 6 degrees of freedom, and $t_{6,0.025} = 2.447$. The differences, plan 2 minus plan 1, are 4, 3 and 8 tonnes, with $t = 2.83$, $2.12$ and $5.66$. Plan 2 is much better for variety 3, and for variety 2 the data do not show a difference at 5 percent. The main effect of 5 tonnes is the mean of 4, 3 and 8 and hides their spread. Three such tests at once need a correction of @sec:anova-contrasts.
+:::
+
 ::: pitfall pit:anova-unbalanced (Unbalanced designs)
 The proof needs equal cell sizes. With unequal sizes the parts $r$ and $c$ are not orthogonal, and $\operatorname{SSA}$ depends on whether $B$ is fitted first. Software then prints sequential or adjusted sums of squares that do not add to $\operatorname{SST}$. Use the comparison of nested models of @sec:anova-regression.
 :::
+
+## More factors
+
+The same plan works for three or more factors in a balanced design. Take factors $A$, $B$ and $C$ at $a$, $b$ and $c$ levels, with $n$ units a cell. The total sum of squares splits into seven parts and the error: three main effects, three interactions of two factors, and one interaction of all three. The degrees of freedom of each part are the product of the $(\text{levels} - 1)$ of its factors, such as $(a - 1)(b - 1)(c - 1)$ for $ABC$. Each part is the squared length of a projection onto its own subspace, as in @thm:anova-two-way-decomposition, and each $F$ divides its mean square by $\operatorname{MSE}$. For example, three factors at two levels with $n = 2$ give 16 units: seven parts of one degree of freedom each and 8 for the error. Interactions of three or more factors are often hard to explain, and a large one suggests a look at the cell means.
 
 ::: check chk:anova-two-way
 1. A $3 \times 4$ design has $n = 2$ units per cell. Give the degrees of freedom of the four sums of squares.
