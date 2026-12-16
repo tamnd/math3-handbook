@@ -4984,6 +4984,7 @@
     vi: thí nghiệm mù đôi
   forms:
     en: [double-blind]
+    vi: [mù đôi]
   home: S22/01-studies-experiments/05-sty-experiments
   prerequisites: [randomized-controlled-experiment]
 - id: percentage-point
