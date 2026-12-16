@@ -1,0 +1,9 @@
+title: "Độ lệch chuẩn"
+budget: 24
+concepts: [root-mean-square, list-standard-deviation, list-variance, sample-standard-deviation]
+figures: [s22-sdv-opening, s22-sdv-squares, s22-sdv-units, s22-sdv-parabola, s22-sdv-chebyshev, s22-sdv-bound, s22-sdv-samples]
+sources: [freedman2007, diez2019, azzalini1990, chambers1983, miller2026s, fisher1918, bienayme1853, chebyshev1867]
+source: content/S22-statistics/03-standard-deviation/chapter.yaml
+source_hash: "2cf62656"
+translator: agent
+reviewed_by: ""
