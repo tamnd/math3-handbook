@@ -1,0 +1,21 @@
+code: D12
+title: Algorithms
+slug: algorithms
+level: undergraduate
+year: 2
+budget: 450
+prerequisites: [P1]
+lean_lib: D12
+chapters:
+  - 01-ram-amortized
+  - 02-sorting-selection
+  - 03-divide-conquer
+  - 04-data-structures
+  - 05-union-find
+  - 06-graph-algorithms
+  - 07-greedy
+  - 08-dynamic-programming
+  - 09-network-flows
+  - 10-strings
+  - 11-np-reductions
+  - 12-cook-levin
