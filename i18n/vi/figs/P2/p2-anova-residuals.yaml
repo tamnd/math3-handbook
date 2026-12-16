@@ -1,0 +1,4 @@
+# The labels of figs/P2/p2-anova-residuals.py in Vietnamese.
+'$\text{fitted}$': '$\text{giá trị khớp}$'
+'(a)~equal variances': '(a)~phương sai bằng nhau'
+'(b)~variance grows with the mean': '(b)~phương sai tăng theo trung bình'

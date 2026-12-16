@@ -12,7 +12,7 @@ reviewed_by: ""
 Một không gian tôpô $X$ là **compact địa phương** khi mỗi điểm $x$ của $X$ có một tập mở $U$ và một tập compact $K$ với $x \in U \subseteq K$.
 :::
 
-Mỗi không gian compact là compact địa phương, với $K = X$. Các không gian $\mathbb{R}^n$, mỗi không gian rời rạc, và mỗi tập con mở hay đóng của $\mathbb{R}^n$ cũng vậy. Không gian $\mathbb{Q}$ không compact địa phương. Giả sử $0 \in U \subseteq K$ với $U$ mở và $K$ compact. Khi đó $U$ chứa một tập $(-\varepsilon, \varepsilon) \cap \mathbb{Q}$. Lấy một số vô tỷ $\delta < \varepsilon$. Tập $[-\delta, \delta] \cap \mathbb{Q}$ đóng trong $\mathbb{Q}$ và nằm trong $K$, nên nó sẽ compact theo @thm:tcpt-closed-subset. Nhưng nó không compact: một dãy các điểm của nó tiến tới $\delta$ trong $\mathbb{R}$ không có dãy con nào hội tụ trong nó, trái với @thm:cpt-sequential-equivalence.
+Mỗi không gian compact là compact địa phương, với $K = X$. Các không gian $\mathbb{R}^n$, mỗi không gian rời rạc, và mỗi tập con mở hay đóng của $\mathbb{R}^n$ cũng vậy. Không gian $\mathbb{Q}$ không compact địa phương. Giả sử $0 \in U \subseteq K$ với $U$ mở và $K$ compact. Khi đó $U$ chứa một tập $(-\varepsilon, \varepsilon) \cap \mathbb{Q}$. Lấy một số vô tỉ $\delta < \varepsilon$. Tập $[-\delta, \delta] \cap \mathbb{Q}$ đóng trong $\mathbb{Q}$ và nằm trong $K$, nên nó sẽ compact theo @thm:tcpt-closed-subset. Nhưng nó không compact: một dãy các điểm của nó tiến tới $\delta$ trong $\mathbb{R}$ không có dãy con nào hội tụ trong nó, trái với @thm:cpt-sequential-equivalence.
 
 Một không gian Hausdorff compact địa phương mà không compact chỉ thiếu một chút. Ta thêm một điểm, gọi là $\infty$, và cho các lân cận của $\infty$ là phần bù của các tập compact.
 

@@ -1,0 +1,8 @@
+key: kahan1958
+type: thesis
+authors: [William Kahan]
+title: Gauss-Seidel methods of solving large systems of linear equations
+school: University of Toronto
+year: 1958
+open: false
+note: PhD thesis. Among other results it shows that the SOR matrix has spectral radius at least the absolute value of omega - 1.

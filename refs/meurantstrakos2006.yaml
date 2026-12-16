@@ -1,0 +1,11 @@
+key: meurantstrakos2006
+type: article
+authors: [Gérard Meurant, Zdeněk Strakoš]
+title: The Lanczos and conjugate gradient algorithms in finite precision arithmetic
+journal: Acta Numerica
+volume: 15
+year: 2006
+pages: 471-542
+doi: 10.1017/S096249290626001X
+open: false
+note: A survey of what rounding does to the Lanczos and the conjugate gradient methods, the loss of orthogonality and the delay of convergence.

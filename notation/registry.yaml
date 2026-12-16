@@ -778,6 +778,8 @@ symbols:
         scope: A2/11-tensor-products
       - meaning: the least inductive set, the set of the natural numbers of ZF and the least infinite ordinal
         scope: F3
+      - meaning: the relaxation parameter of successive over-relaxation
+        scope: C1/08-iterative-methods
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -1169,6 +1171,8 @@ symbols:
       - scope: A3
         meaning: the identity element of a group
       - scope: S24/05-focus-directrix
+        meaning: the eccentricity of a conic, the ratio PF / d(P, l) of the distances to the focus and to the directrix
+      - scope: S24/07-polar-curves
         meaning: the eccentricity of a conic, the ratio PF / d(P, l) of the distances to the focus and to the directrix
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
@@ -1757,6 +1761,8 @@ symbols:
     local:
       - scope: A2/13-matrix-analysis
         meaning: the spectral radius of a square matrix, the largest size of its eigenvalues
+      - scope: C1/08-iterative-methods
+        meaning: the spectral radius of an iteration matrix, the largest size of its eigenvalues
   # P1 Probability, Chapter 10
   - latex: '\xrightarrow{\mathbb{P}}'
     meaning: the sequence converges in probability
@@ -1815,6 +1821,8 @@ symbols:
         scope: D11
       - meaning: the distance from a point P to a line, measured along the perpendicular
         scope: S24/05-focus-directrix
+      - meaning: the distance from a point P to a line, measured along the perpendicular
+        scope: S24/07-polar-curves
       - meaning: the set with Ackermann code n, as d(n)
         scope: F3/01-paradoxes-axioms
       - meaning: the spherical distance arccos <x, y> of two points of the unit sphere
@@ -1830,6 +1838,9 @@ symbols:
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
     volume: N1
+    local:
+      - scope: C1/08-iterative-methods
+        meaning: the mesh width 1/(m + 1) of the model problem on the unit square
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method

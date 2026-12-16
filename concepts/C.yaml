@@ -333,32 +333,40 @@
 - id: trigonometric-interpolant
   term:
     en: trigonometric interpolant
+    vi: đa thức nội suy lượng giác
   forms:
     en: [trigonometric interpolation]
+    vi: [nội suy lượng giác]
   home: C1/05-trigonometric-fft/01-tgi-interpolation
   prerequisites: [discrete-fourier-transform]
 - id: aliasing
   term:
     en: aliasing
+    vi: chồng phổ
   home: C1/05-trigonometric-fft/02-tgi-aliasing
   prerequisites: [trigonometric-interpolant]
 - id: butterfly-operation
   term:
     en: butterfly
+    vi: phép toán cánh bướm
   forms:
     en: [butterflies, butterfly operation]
+    vi: [sơ đồ cánh bướm]
   home: C1/05-trigonometric-fft/03-tgi-fft
   prerequisites: [discrete-fourier-transform]
 - id: bit-reversal-permutation
   term:
     en: bit-reversal permutation
+    vi: hoán vị đảo bit
   forms:
     en: [bit reversal]
+    vi: [đảo bit]
   home: C1/05-trigonometric-fft/03-tgi-fft
   prerequisites: [butterfly-operation]
 - id: circular-convolution
   term:
     en: circular convolution
+    vi: tích chập vòng
   forms:
     en: [cyclic convolution]
   home: C1/05-trigonometric-fft/04-tgi-convolution
@@ -366,16 +374,19 @@
 - id: convolution-theorem
   term:
     en: convolution theorem
+    vi: định lý tích chập
   home: C1/05-trigonometric-fft/04-tgi-convolution
   prerequisites: [circular-convolution]
 - id: zero-padding
   term:
     en: zero padding
+    vi: đệm số không
   home: C1/05-trigonometric-fft/04-tgi-convolution
   prerequisites: [circular-convolution]
 - id: spectral-differentiation
   term:
     en: spectral differentiation
+    vi: đạo hàm phổ
   forms:
     en: [spectral derivative]
   home: C1/05-trigonometric-fft/05-tgi-spectral
@@ -383,8 +394,10 @@
 - id: discrete-cosine-transform
   term:
     en: discrete cosine transform
+    vi: biến đổi côsin rời rạc
   forms:
     en: [DCT]
+    vi: [biến đổi côsin]
   home: C1/05-trigonometric-fft/06-tgi-chebyshev
   prerequisites: [discrete-fourier-transform, chebyshev-series]
 # Chapter 6 Numerical differentiation and quadrature

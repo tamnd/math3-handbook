@@ -1,0 +1,9 @@
+title: Vành Noether và định lý cơ sở Hilbert
+budget: 34
+concepts: [ascending-chain-condition, noetherian-module, noetherian-ring, hilbert-basis-theorem, monomial-ideal, affine-variety, primary-ideal, artinian-ring]
+figures: [a4-noeth-opening, a4-noeth-chain, a4-noeth-leading, a4-noeth-dickson, a4-noeth-staircase-3d, a4-noeth-varieties, a4-noeth-descending, a4-noeth-primary-z, a4-noeth-primary-xy, a4-noeth-artinian]
+sources: [hilbert1890, noether1921, lasker1905, dummitfoote2004]
+source: content/A4-rings/11-noetherian-rings/chapter.yaml
+source_hash: "a1d5f978"
+translator: agent
+reviewed_by: ""

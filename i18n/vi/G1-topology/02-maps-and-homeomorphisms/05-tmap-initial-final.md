@@ -38,7 +38,7 @@ Nếu $h$ liên tục, mỗi $h \circ g_i$ liên tục theo @prop:tmap-compositi
 (a) $X$ có tôpô đầu của các ánh xạ $f_i$, và $g$ liên tục khi mỗi ánh xạ hợp $f_i \circ g$ vẽ nét đứt là liên tục. (b) $Y$ có tôpô cuối của các ánh xạ $g_i$, và $h$ liên tục khi mỗi ánh xạ hợp $h \circ g_i$ vẽ nét đứt là liên tục.
 :::
 
-Chương 3 dựng các không gian mới theo cách này. Với $A \subseteq X$, tôpô đầu của phép bao hàm $A \to X$ có các tập mở $U \cap A$, đó là tôpô con của @sec:tmap-building. Tích của các không gian $X_i$ nhận tôpô đầu của các phép chiếu lên các thừa số. Thương của $X$ theo một quan hệ tương đương nhận tôpô cuối của ánh xạ biến mỗi điểm thành lớp của nó.
+Chương 3 dựng các không gian mới theo cách này. Với $A \subseteq X$, tôpô đầu của phép bao hàm $A \to X$ có các tập mở $U \cap A$, đó là tôpô con của @sec:tmap-building. Tích của các không gian $X_i$ nhận tôpô đầu của các phép chiếu lên các nhân tử. Thương của $X$ theo một quan hệ tương đương nhận tôpô cuối của ánh xạ biến mỗi điểm thành lớp của nó.
 
 ::: check chk:tmap-initial-final
 1. Cho $f \colon X \to \mathbb{R}$ là một ánh xạ trên một tập $X$. Mô tả các tập mở của tôpô đầu của $f$.

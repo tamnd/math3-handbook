@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Phần lớn các tính chất của chương này chuyển sang không gian con và sang tích, với chú ý về số thừa số. Tính chuẩn tắc là ngoại lệ: nó không đúng ngay cả với tích của hai bản sao của đường thẳng Sorgenfrey.
+Phần lớn các tính chất của chương này chuyển sang không gian con và sang tích, với chú ý về số nhân tử. Tính chuẩn tắc là ngoại lệ: nó không đúng ngay cả với tích của hai bản sao của đường thẳng Sorgenfrey.
 
 ::: proposition prop:sax-products (Không gian con và tích)
 1. Các tính chất $T_0$, $T_1$, Hausdorff, chính quy, đếm được thứ nhất và đếm được thứ hai chuyển sang mỗi không gian con. Tính chuẩn tắc và tính chất Lindelöf chuyển sang mỗi không gian con đóng.
@@ -58,14 +58,14 @@ Mặt phẳng Moore khả li, thỏa tiên đề đếm được thứ nhất v�
 :::
 
 ::: proof
-Mỗi tập cơ sở chứa một hình tròn mở trong $y > 0$, nên các điểm có tọa độ hữu tỷ và $y > 0$ tạo thành một tập đếm được trù mật. Các tập cơ sở bán kính $1/n$ cho các cơ sở lân cận đếm được. Tính chính quy là @exr:sax-moore-regular. Trục $L = \mathbb{R} \times \{ 0 \}$ là đóng, vì nửa mặt phẳng $y > 0$ là mở, và nó rời rạc, vì một lân cận cơ sở của $(x, 0)$ chỉ giao $L$ tại $(x, 0)$. Vậy $|L| = \mathfrak{c}$, và @thm:sax-jones cho thấy $\Gamma$ không chuẩn tắc. Khi đó theo @thm:sax-lindelof-normal, $\Gamma$ không phải là không gian Lindelöf.
+Mỗi tập cơ sở chứa một hình tròn mở trong $y > 0$, nên các điểm có tọa độ hữu tỉ và $y > 0$ tạo thành một tập đếm được trù mật. Các tập cơ sở bán kính $1/n$ cho các cơ sở lân cận đếm được. Tính chính quy là @exr:sax-moore-regular. Trục $L = \mathbb{R} \times \{ 0 \}$ là đóng, vì nửa mặt phẳng $y > 0$ là mở, và nó rời rạc, vì một lân cận cơ sở của $(x, 0)$ chỉ giao $L$ tại $(x, 0)$. Vậy $|L| = \mathfrak{c}$, và @thm:sax-jones cho thấy $\Gamma$ không chuẩn tắc. Khi đó theo @thm:sax-lindelof-normal, $\Gamma$ không phải là không gian Lindelöf.
 :::
 
 ::: figure fig:sax-jones {fig=g1-sax-jones width=0.9}
-Bổ đề Jones trong mặt phẳng Moore. Các điểm của trục được chia thành một tập $A$ và phần bù của nó. Tập mở $U_A$ là hợp của các hình tròn tiếp xúc tại các điểm của $A$, và $V_A$ là hợp của các hình tròn tiếp xúc tại các điểm còn lại. Một điểm hữu tỷ $q$ trong $U_A$ ghi lại cách chia.
+Bổ đề Jones trong mặt phẳng Moore. Các điểm của trục được chia thành một tập $A$ và phần bù của nó. Tập mở $U_A$ là hợp của các hình tròn tiếp xúc tại các điểm của $A$, và $V_A$ là hợp của các hình tròn tiếp xúc tại các điểm còn lại. Một điểm hữu tỉ $q$ trong $U_A$ ghi lại cách chia.
 :::
 
-Định lý phạm trù Baire (@thm:baire-category) cho nhiều hơn: các điểm hữu tỷ của trục và các điểm còn lại của trục là hai tập đóng, và không có hai tập mở rời nhau nào chứa chúng [@steen1978]. Jones chứng minh bổ đề của ông trong một nghiên cứu về các không gian giống như không gian này, với các họ đếm được các phủ mở co về các điểm [@jones1937].
+Định lý phạm trù Baire (@thm:baire-category) cho nhiều hơn: các điểm hữu tỉ của trục và các điểm còn lại của trục là hai tập đóng, và không có hai tập mở rời nhau nào chứa chúng [@steen1978]. Jones chứng minh bổ đề của ông trong một nghiên cứu về các không gian giống như không gian này, với các họ đếm được các phủ mở co về các điểm [@jones1937].
 
 ::: check chk:sax-products
 1. Chứng minh rằng không gian con $\mathbb{Z} \times \{ 0 \}$ của mặt phẳng Moore là đóng và rời rạc. Bổ đề Jones có loại trừ các tập mở rời nhau chứa $\{ (n, 0) : n \text{ chẵn} \}$ và $\{ (n, 0) : n \text{ lẻ} \}$ không?

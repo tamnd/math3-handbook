@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:tcpt-products
 1. Đường tròn $S^1$ đóng và bị chặn trong $\mathbb{R}^2$, nên nó compact, và $[0, 1]$ cũng vậy. Áp dụng @thm:tcpt-finite-product.
 2. Tập $[0, 1] \times \mathbb{R}$ không compact, vì nó không bị chặn. Tập thứ hai đóng, và nằm trong hình vuông $[-1, 1]^2$, nên nó compact.
-3. Cho $C \subseteq X \times Y$ đóng, và cho $y \notin \pi(C)$, với $\pi$ là phép chiếu lên $Y$. Khi đó tập mở $(X \times Y) \setminus C$ chứa $X \times \{ y \}$. Bổ đề ống, với vai trò của hai thừa số đổi cho nhau, cho một tập mở $W \ni y$ với $X \times W$ rời $C$. Vậy $W$ không giao $\pi(C)$, và $\pi(C)$ đóng.
+3. Cho $C \subseteq X \times Y$ đóng, và cho $y \notin \pi(C)$, với $\pi$ là phép chiếu lên $Y$. Khi đó tập mở $(X \times Y) \setminus C$ chứa $X \times \{ y \}$. Bổ đề ống, với vai trò của hai nhân tử đổi cho nhau, cho một tập mở $W \ni y$ với $X \times W$ rời $C$. Vậy $W$ không giao $\pi(C)$, và $\pi(C)$ đóng.
 :::
 
 ::: answer chk:tcpt-variants
@@ -57,7 +57,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:tcpt-no-subcover
-Với $\mathbb{R}$, các khoảng $(-n, n)$. Với hình tròn mở, các hình tròn bán kính $1 - 1/n$ tâm $0$. Với $\mathbb{Q} \cap [0, 1]$, các tập gồm các điểm $q$ với $|q - 1/\sqrt{2}| > 1/n$: hợp của chúng là toàn bộ tập, vì $1/\sqrt{2}$ là số vô tỷ, và mỗi hợp hữu hạn bỏ sót các số hữu tỷ gần $1/\sqrt{2}$. Với $[0, \omega_1)$, các tập $[0, \alpha)$ với $\alpha < \omega_1$.
+Với $\mathbb{R}$, các khoảng $(-n, n)$. Với hình tròn mở, các hình tròn bán kính $1 - 1/n$ tâm $0$. Với $\mathbb{Q} \cap [0, 1]$, các tập gồm các điểm $q$ với $|q - 1/\sqrt{2}| > 1/n$: hợp của chúng là toàn bộ tập, vì $1/\sqrt{2}$ là số vô tỉ, và mỗi hợp hữu hạn bỏ sót các số hữu tỉ gần $1/\sqrt{2}$. Với $[0, \omega_1)$, các tập $[0, \alpha)$ với $\alpha < \omega_1$.
 :::
 
 ::: solution exr:tcpt-interval-circle
@@ -82,7 +82,7 @@ Giả sử $f(X)$ không có phần tử lớn nhất. Khi đó mỗi $x \in X$ 
 :::
 
 ::: solution exr:tcpt-product-factors
-Phép chiếu $X \times Y \to X$ liên tục và toàn ánh, nên $X$ compact theo @thm:tcpt-image. Tính chất ánh xạ đóng là @chk:tcpt-products, phần 3, với hai thừa số đổi cho nhau. Hyperbol $\{ (x, y) : x y = 1 \}$ là đóng, và hình chiếu của nó lên thừa số thứ nhất là $\mathbb{R} \setminus \{ 0 \}$, tập này không đóng.
+Phép chiếu $X \times Y \to X$ liên tục và toàn ánh, nên $X$ compact theo @thm:tcpt-image. Tính chất ánh xạ đóng là @chk:tcpt-products, phần 3, với hai nhân tử đổi cho nhau. Hyperbol $\{ (x, y) : x y = 1 \}$ là đóng, và hình chiếu của nó lên nhân tử thứ nhất là $\mathbb{R} \setminus \{ 0 \}$, tập này không đóng.
 :::
 
 ::: solution exr:tcpt-lean

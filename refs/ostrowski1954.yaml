@@ -1,0 +1,10 @@
+key: ostrowski1954
+type: article
+authors: [Alexander M. Ostrowski]
+title: On the linear iteration procedures for symmetric matrices
+journal: Rendiconti di Matematica e delle sue Applicazioni
+volume: 13
+year: 1954
+pages: 140-163
+open: false
+note: Extends the theorem of Reich to successive over-relaxation with 0 < omega < 2. Reprinted in Ostrowski's Collected Mathematical Papers, Birkhäuser, 1983 (doi 10.1007/978-3-0348-9355-8_16).

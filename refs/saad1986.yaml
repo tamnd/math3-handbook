@@ -1,0 +1,12 @@
+key: saad1986
+type: article
+authors: [Youcef Saad, Martin H. Schultz]
+title: "GMRES: a generalized minimal residual algorithm for solving nonsymmetric linear systems"
+journal: SIAM Journal on Scientific and Statistical Computing
+volume: 7
+number: 3
+year: 1986
+pages: 856-869
+doi: 10.1137/0907058
+open: false
+note: The GMRES method, which minimizes the residual over a Krylov subspace built by the Arnoldi process.

@@ -1,0 +1,9 @@
+title: Bổ đề Urysohn và định lý mở rộng Tietze
+budget: 24
+concepts: [completely-regular-space, partition-of-unity, function-support, topological-manifold]
+figures: [g1-ury-opening, g1-ury-dyadic, g1-ury-surface, g1-ury-tietze-steps, g1-ury-tietze-1d, g1-ury-partition, g1-ury-circle-chart, g1-ury-hierarchy]
+sources: [urysohn1925, tietze1915, tychonoff1930, hewitt1946, munkres2000, engelking1989, steen1978, mathlib2026]
+source: content/G1-topology/07-urysohn-tietze/chapter.yaml
+source_hash: "af77f7f0"
+translator: agent
+reviewed_by: ""

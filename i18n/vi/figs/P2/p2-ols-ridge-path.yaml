@@ -1,0 +1,7 @@
+# The labels of figs/P2/p2-ols-ridge-path.py in Vietnamese.
+'(a)~the ridge path of one sample': '(a)~đường ridge của một mẫu'
+'$\text{MSE}$': '$\text{MSE}$'
+'$\text{variance}$': '$\text{phương sai}$'
+'$\text{bias}^2$': '$\text{độ chệch}^2$'
+'$\text{total}$': '$\text{tổng}$'
+'(b)~exact mean squared error': '(b)~sai số bình phương trung bình chính xác'

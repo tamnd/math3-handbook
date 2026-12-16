@@ -1,0 +1,9 @@
+title: Bộ lọc và lưới
+budget: 28
+concepts: [sequential-space, directed-set, top-net, subnet, net-cluster-point, filter-base, neighbourhood-filter, filter-convergence, universal-net]
+figures: [g1-fil-opening, g1-fil-omega-one, g1-fil-directed, g1-fil-subnet, g1-fil-neighbourhood-filter, g1-fil-tails, g1-fil-correspondence, g1-fil-ultrafilter, g1-fil-compact]
+sources: [moore1922, cartan1937, kelley1950conv, arens1950, munkres2000, engelking1989, mathlib2026]
+source: content/G1-topology/08-filters-nets/chapter.yaml
+source_hash: "200c6bc6"
+translator: agent
+reviewed_by: ""

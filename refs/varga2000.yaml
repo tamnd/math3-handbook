@@ -1,0 +1,10 @@
+key: varga2000
+type: book
+authors: [Richard S. Varga]
+title: Matrix Iterative Analysis
+edition: 2
+publisher: Springer
+year: 2000
+doi: 10.1007/978-3-642-05156-2
+open: false
+note: The classical theory of splittings, of Jacobi, Gauss-Seidel and SOR, and of nonnegative matrices. The first edition appeared in 1962.

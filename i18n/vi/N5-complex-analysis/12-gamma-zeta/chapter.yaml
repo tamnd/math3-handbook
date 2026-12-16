@@ -1,0 +1,9 @@
+title: Thác triển giải tích, hàm gamma và hàm zeta
+budget: 30
+concepts: [function-element, analytic-continuation, continuation-along-path, monodromy-theorem, natural-boundary, beta-function, riemann-zeta-function, euler-product, theta-function, riemann-hypothesis]
+figures: [n5-gz-opening, n5-gz-chain, n5-gz-log-paths, n5-gz-natural-boundary, n5-gz-gamma-real, n5-gz-gamma-modulus, n5-gz-reflection, n5-gz-zeta-real, n5-gz-theta, n5-gz-euler-product]
+sources: [euler1748, gauss1813b, riemann1859, hadamard1892, hadamard1896, vallee1896, artin1931, edwards1974, lanczos1964, borwein2000, ahlfors1979, steinshakarchi2003, needham2023, mathlib2026]
+source: content/N5-complex-analysis/12-gamma-zeta/chapter.yaml
+source_hash: "2514afa0"
+translator: agent
+reviewed_by: ""

@@ -1,0 +1,3 @@
+# The labels of figs/A4/a4-noeth-chain.py in Vietnamese.
+'$\text{in } \mathbb{Z} \text{, the chain stops}$': '$\text{trong } \mathbb{Z} \text{, dây chuyền dừng}$'
+'$\text{in } \mathbb{Z}[x_1, x_2, \dots] \text{, it never stops}$': '$\text{trong } \mathbb{Z}[x_1, x_2, \dots] \text{, nó không bao giờ dừng}$'
