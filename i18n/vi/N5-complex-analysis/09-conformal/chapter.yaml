@@ -1,0 +1,9 @@
+title: Ánh xạ bảo giác và phép biến đổi Möbius
+budget: 30
+concepts: [conformal-map, conformally-equivalent, mobius-transformation, cross-ratio, symmetric-points, cayley-transform, disc-automorphism, schwarz-lemma, schwarz-pick-lemma, hyperbolic-distance-disc, joukowski-map, schwarz-christoffel-formula]
+figures: [n5-conf-opening, n5-conf-angles, n5-conf-mobius-grid, n5-conf-symmetric, n5-conf-cayley, n5-conf-disc-automorphism, n5-conf-schwarz, n5-conf-types, n5-conf-exp-strip, n5-conf-joukowski, n5-conf-schwarz-christoffel]
+sources: [mobius1855, riemann1851, christoffel1867, schwarz1869, caratheodory1912, pick1916, driscolltrefethen2002, ahlfors1979, steinshakarchi2003, needham2023, mathlib2026]
+source: content/N5-complex-analysis/09-conformal/chapter.yaml
+source_hash: "650f2dec"
+translator: agent
+reviewed_by: ""
