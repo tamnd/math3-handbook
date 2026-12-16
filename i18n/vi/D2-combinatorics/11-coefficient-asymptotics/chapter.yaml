@@ -1,0 +1,9 @@
+title: "Tiệm cận của các hệ số: cực điểm, điểm yên ngựa và cái nhìn đầu tiên về giải tích kỳ dị"
+budget: 32
+concepts: [exponential-growth-rate, dominant-singularity, saddle-point-bound, saddle-point-method, singularity-analysis, transfer-theorem]
+figures: [d2-acf-opening, d2-acf-ratio, d2-acf-poles, d2-acf-surjections, d2-acf-saddle-bound, d2-acf-saddle-surface, d2-acf-gaussian, d2-acf-scale, d2-acf-catalan, d2-acf-partitions]
+sources: [hadamard1892, cauchy1821, stirling1730, flajoletodlyzko1990, hayman1956, moserwyman1955, erdos1942, hardyramanujan1918, otter1948, polya1937, flajolet2009, wilf2006, debruijn1958]
+source: content/D2-combinatorics/11-coefficient-asymptotics/chapter.yaml
+source_hash: "0f13c994"
+translator: agent
+reviewed_by: ""
