@@ -145,7 +145,7 @@ For the second method, put $y = uv$ into the equation: $a (u \, dv + v \, du) = 
 ::: solution exr:foe-riccati-history
 1. With $y = v/t$, $y' = v'/t - v/t^2$, and the equation $y' = y^2 - 2/t^2$ becomes $t v' = v^2 + v - 2 = (v + 2)(v - 1)$. In the variable $s = \ln t$ this is $dv/ds = (v + 2)(v - 1)$, which is separable. The constant solutions $v = 1$ and $v = -2$ give $y = 1/t$ and $y = -2/t$. For the others, $\frac13 \ln |(v - 1)/(v + 2)| = s + c$, so
 $$ \frac{v - 1}{v + 2} = C t^3 , \qquad y = \frac{1 + 2Ct^3}{t (1 - Ct^3)} . $$
-2. For $m = 0$ the equation $y' = a y^2 + b$ is separable. If $ab > 0$, then $y = \sqrt{b/a} \, \tan\big( \sqrt{ab} \, (t - t_0) \big)$. If $ab < 0$, then $y = -\sqrt{-b/a} \, \tanh\big( \sqrt{-ab} \, (t - t_0) \big)$, and there are the constant solutions $\pm\sqrt{-b/a}$ and the solutions with $\coth$ in place of $\tanh$.
+2. For $m = 0$ the equation $y' = a y^2 + b$ is separable. If $ab > 0$, then $y = \sqrt{b/a} \, \tan\big( a \sqrt{b/a} \, (t - t_0) \big)$. If $ab < 0$, then $y = -\sqrt{-b/a} \, \tanh\big( a \sqrt{-b/a} \, (t - t_0) \big)$, and there are the constant solutions $\pm\sqrt{-b/a}$ and the solutions with $\coth$ in place of $\tanh$.
 3. Here $q_0 = b t^m$, $q_1 = 0$ and $q_2 = a$, so @eq:foe-riccati-second is $u'' + ab \, t^m u = 0$. For $m = 1$, $a = 1$ and $b = -1$ it is Airy's equation $u'' = tu$ of @ex:foe-airy, which belongs to the running example $y' = y^2 - t$.
 :::
 

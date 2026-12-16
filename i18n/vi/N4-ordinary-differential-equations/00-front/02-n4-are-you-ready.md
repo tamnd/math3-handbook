@@ -27,7 +27,7 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 8. Cho $f(x, y) = (x - xy, \, -y + xy)$. Tính ma trận Jacobi $Df$ tại $(0, 0)$ và tại $(1, 1)$.
 9. Tìm các điểm tới hạn của $V(x, y) = x^3 - 3x + y^2$ và phân loại mỗi điểm là cực tiểu địa phương, cực đại địa phương hay điểm yên ngựa.
-10. Trường $F(x, y) = (2xy, \, x^2 + 3y^2)$ có bảo toàn trên $\mathbb{R}^2$ không? Nếu có, hãy tìm một thế vị.
+10. Trường $F(x, y) = (2xy, \, x^2 + 3y^2)$ có bảo toàn trên $\mathbb{R}^2$ không? Nếu có, hãy tìm một hàm thế.
 11. Số vòng quấn quanh gốc tọa độ của đường cong đóng $\gamma(t) = (\cos 2t, \sin 2t)$, $0 \le t \le 2\pi$, là bao nhiêu?
 
 ## Giải tích

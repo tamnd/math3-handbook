@@ -1,0 +1,5 @@
+# The labels of figs/N4/n4-foe-rk-errors.py in Vietnamese.
+'$\text{error}$': '$\text{sai số}$'
+'$\text{Euler}$': '$\text{Euler}$'
+'$\text{Heun}$': '$\text{Heun}$'
+'$\text{RK4}$': '$\text{RK4}$'

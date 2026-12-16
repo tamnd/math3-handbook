@@ -36,7 +36,7 @@ In the first case $\alpha$ is a [lower fence]{.idx}, and in the second case it i
 ::: proof
 We prove the first statement. The second follows from the first for $-y$ and $-\alpha$, which solve $y' = -f(t, -y)$ and satisfy the reversed inequality. Let $d = y - \alpha$, a differentiable function with $d(t_0) \ge 0$. At each point $s$ with $d(s) = 0$ we have $y(s) = \alpha(s)$, so
 $$ d'(s) = f(s, \alpha(s)) - \alpha'(s) > 0 . $$
-If $d(t_0) = 0$, this gives $d > 0$ on an interval $(t_0, t_0 + \delta)$. If $d(t_0) > 0$, the same is true by continuity. Suppose that $d$ has a zero in $(t_0, t_1)$, and let $s$ be the least zero after $t_0 + \delta/2$. It exists, since the zero set of $d$ is closed. Then $d > 0$ on $(t_0, s)$ and $d(s) = 0$, so $d'(s) = \lim_{h \to 0^+} (d(s) - d(s - h))/(-h) \le 0$. This contradicts $d'(s) > 0$.
+If $d(t_0) = 0$, this gives $d > 0$ on an interval $(t_0, t_0 + \delta)$. If $d(t_0) > 0$, the same is true by continuity. Suppose that $d$ has a zero in $(t_0, t_1)$, and let $s$ be the least zero after $t_0 + \delta/2$. It exists, since the zero set of $d$ is closed. Then $d > 0$ on $(t_0, s)$ and $d(s) = 0$, so $d'(s) = \lim_{h \to 0^+} (d(s) - d(s - h))/h \le 0$. This contradicts $d'(s) > 0$.
 :::
 
 The proof needs no Lipschitz condition, because the inequalities are strict. A region between a lower fence below and an upper fence above is a [funnel]{.idx}: a solution that enters it stays in it. A region between an upper fence below and a lower fence above is an [antifunnel]{.idx}: solutions leave it through both fences. The names are those of the book of Hubbard and West [@hubbard1991].

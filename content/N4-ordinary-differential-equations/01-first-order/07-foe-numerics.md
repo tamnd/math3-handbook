@@ -60,7 +60,7 @@ These are the Taylor polynomials of $e^h$ of degree $1$, $2$ and $4$. With $h = 
 | 10 | $1.2454 \cdot 10^{-1}$ | $4.2010 \cdot 10^{-3}$ | $2.0843 \cdot 10^{-6}$ |
 | 20 | $6.4984 \cdot 10^{-2}$ | $1.0908 \cdot 10^{-3}$ | $1.3580 \cdot 10^{-7}$ |
 | 40 | $3.3218 \cdot 10^{-2}$ | $2.7788 \cdot 10^{-4}$ | $8.6662 \cdot 10^{-9}$ |
-| 80 | $1.6797 \cdot 10^{-2}$ | $7.0127 \cdot 10^{-5}$ | $5.4730 \cdot 10^{-10}$ |
+| 80 | $1.6797 \cdot 10^{-2}$ | $7.0127 \cdot 10^{-5}$ | $5.4731 \cdot 10^{-10}$ |
 | 160 | $8.4463 \cdot 10^{-3}$ | $1.7614 \cdot 10^{-5}$ | $3.4385 \cdot 10^{-11}$ |
 
 Each time $n$ doubles, the error of Euler's method is divided by about $2$, that of Heun's method by about $4$, and that of the Runge-Kutta method by about $16$. So the three methods have the orders $1$, $2$ and $4$ on this problem. With $40$ steps, the method of order $4$ is more accurate than Euler's method with ten million steps, at four evaluations of $f$ a step. @fig:foe-rk-errors draws the table on logarithmic axes, where an error $C h^p$ is a line of slope $p$.
