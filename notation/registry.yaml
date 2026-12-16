@@ -2601,6 +2601,11 @@ symbols:
     meaning: the q-multinomial coefficient
     concept: q-multinomial
     volume: D2
+  # D2 Combinatorics, Chapter 5
+  - latex: '(.;.)_{.}'
+    meaning: the q-Pochhammer symbol (a;q)_n, the product of the n factors 1 - a q^i for 0 <= i < n
+    concept: q-pochhammer-symbol
+    volume: D2
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices

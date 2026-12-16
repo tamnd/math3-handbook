@@ -1,0 +1,12 @@
+key: pak2006
+type: article
+authors: [Igor Pak]
+title: Partition bijections, a survey
+journal: The Ramanujan Journal
+volume: 12
+number: 1
+year: 2006
+pages: 5-75
+doi: 10.1007/s11139-006-9576-1
+open: false
+note: Surveys the bijective proofs of partition identities, among them the maps of Glaisher, Sylvester and Franklin, the proofs of the Jacobi triple product, and the bijections for the Rogers-Ramanujan identities.

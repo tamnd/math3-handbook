@@ -1,0 +1,11 @@
+key: sylvester1882
+type: article
+authors: [James Joseph Sylvester, Fabian Franklin]
+title: A constructive theory of partitions, arranged in three acts, an interact and an exodion
+journal: American Journal of Mathematics
+volume: 5
+year: 1882
+pages: 251-330
+doi: 10.2307/2369545
+open: false
+note: Builds the theory of partitions on Ferrers diagrams. It contains Sylvester's bijection between the partitions into odd parts and into distinct parts, the Durfee square and Franklin's proof of the pentagonal number theorem.

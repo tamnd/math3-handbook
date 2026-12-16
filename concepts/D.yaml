@@ -1504,6 +1504,71 @@
     vi: [các hệ số q-đa thức]
   home: D2/04-q-analogues/06-qan-chains
   prerequisites: [gaussian-binomial, multinomial-coefficient]
+# D2 Combinatorics, Chapter 5: Partition identities: Euler's pentagonal number theorem and the Jacobi triple product
+- id: q-pochhammer-symbol
+  term:
+    en: q-Pochhammer symbol
+    vi: ký hiệu q-Pochhammer
+  forms:
+    en: [q-Pochhammer symbols, q-shifted factorial, q-shifted factorials]
+    vi: [các ký hiệu q-Pochhammer, giai thừa q-dịch chuyển]
+  home: D2/05-partition-identities/01-ptid-generating-functions
+  prerequisites: [formal-power-series, q-factorial]
+- id: durfee-square
+  term:
+    en: Durfee square
+    vi: hình vuông Durfee
+  forms:
+    en: [Durfee squares]
+    vi: [các hình vuông Durfee]
+  home: D2/05-partition-identities/01-ptid-generating-functions
+  prerequisites: [integer-partition, conjugate-partition]
+- id: pentagonal-number
+  term:
+    en: pentagonal number
+    vi: số ngũ giác
+  forms:
+    en: [pentagonal numbers, generalized pentagonal number, generalized pentagonal numbers]
+    vi: [các số ngũ giác, số ngũ giác mở rộng]
+  home: D2/05-partition-identities/03-ptid-pentagonal
+  prerequisites: [integer]
+- id: pentagonal-number-theorem
+  term:
+    en: pentagonal number theorem
+    vi: định lý số ngũ giác
+  forms:
+    en: [Euler's pentagonal number theorem, pentagonal theorem]
+    vi: [định lý số ngũ giác Euler]
+  home: D2/05-partition-identities/03-ptid-pentagonal
+  prerequisites: [pentagonal-number, q-pochhammer-symbol, integer-partition]
+  mathlib: PowerSeries.WithPiTopology.tprod_one_sub_X_pow
+- id: franklin-involution
+  term:
+    en: Franklin's involution
+    vi: phép đối hợp Franklin
+  forms:
+    en: [Franklin involution]
+    vi: [đối hợp Franklin]
+  home: D2/05-partition-identities/03-ptid-pentagonal
+  prerequisites: [sign-reversing-involution, integer-partition]
+- id: jacobi-triple-product
+  term:
+    en: Jacobi triple product
+    vi: tích ba Jacobi
+  forms:
+    en: [Jacobi triple product identity, triple product identity, triple product]
+    vi: [đẳng thức tích ba Jacobi]
+  home: D2/05-partition-identities/05-ptid-triple-product
+  prerequisites: [q-pochhammer-symbol, durfee-square, formal-power-series]
+- id: rogers-ramanujan-identities
+  term:
+    en: Rogers-Ramanujan identities
+    vi: các đẳng thức Rogers-Ramanujan
+  forms:
+    en: [Rogers-Ramanujan identity]
+    vi: [đẳng thức Rogers-Ramanujan]
+  home: D2/05-partition-identities/06-ptid-rogers-ramanujan
+  prerequisites: [q-pochhammer-symbol, integer-partition]
 - id: maximum-matching
   term:
     en: maximum matching

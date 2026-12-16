@@ -1,0 +1,12 @@
+key: wright1965
+type: article
+authors: [Edward M. Wright]
+title: An enumerative proof of an identity of Jacobi
+journal: Journal of the London Mathematical Society
+volume: s1-40
+number: 1
+year: 1965
+pages: 55-57
+doi: 10.1112/jlms/s1-40.1.55
+open: false
+note: Proves the Jacobi triple product by counting, with a bijection between pairs of partitions into distinct parts and single partitions.
