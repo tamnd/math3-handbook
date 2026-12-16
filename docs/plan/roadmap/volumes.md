@@ -87,7 +87,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [N3](N-analysis.md#n3-real-analysis) | Real Analysis | 2 | N1 | 450 |
 | [N4](N-analysis.md#n4-ordinary-differential-equations) | Ordinary Differential Equations | 2 | N2, N3, A2 | 400 |
 | [N5](N-analysis.md#n5-complex-analysis) | Complex Analysis | 2 | N2, N3 | 450 |
-| [G1](G-geometry.md#g1-topology) | Topology | 2 | N3 | 400 |
+| [G1](G-geometry.md#g1-topology) | Topology | 2 | N3, F3 | 400 |
 | [G2](G-geometry.md#g2-classical-geometry) | Classical Geometry | 2 | A3, G24 | 350 |
 | [G3](G-geometry.md#g3-curves-and-surfaces) | Curves and Surfaces | 2 | N2, A2 | 400 |
 | [T1](T-number-theory.md#t1-elementary-number-theory) | Elementary Number Theory | 2 | F1 | 350 |
@@ -131,8 +131,8 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | Code | Title | Prerequisites | Pages |
 | --- | --- | --- | --- |
 | [F8](F-foundations.md#f8-model-theory) | Model Theory | F2, F3, A5 | 450 |
-| [F9](F-foundations.md#f9-forcing) | Forcing | F2, F3, G1 | 400 |
-| [F10](F-foundations.md#f10-topos-theory) | Topos Theory | F2, F3, F6 | 400 |
+| [F9](F-foundations.md#f9-forcing) | Forcing | F2, G1 | 400 |
+| [F10](F-foundations.md#f10-topos-theory) | Topos Theory | F2, F6 | 400 |
 | [F11](F-foundations.md#f11-homotopy-type-theory) | Homotopy Type Theory | F7, G5 | 450 |
 | [F12](F-foundations.md#f12-history-of-mathematics) | History of Mathematics | A5, N5, G2 | 450 |
 | [F13](F-foundations.md#f13-proof-theory) | Proof Theory | F3, F5, F7 | 450 |
@@ -221,7 +221,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 
 | Code | Title | Prerequisites | Pages |
 | --- | --- | --- | --- |
-| [F15](F-foundations.md#f15-history-of-modern-mathematics) | History of Modern Mathematics | F12, F3, F5, F6 | 400 |
+| [F15](F-foundations.md#f15-history-of-modern-mathematics) | History of Modern Mathematics | F12, F5, F6 | 400 |
 | [F16](F-foundations.md#f16-large-cardinals-and-inner-models) | Large Cardinals and Inner Models | F9 | 450 |
 | [F17](F-foundations.md#f17-descriptive-set-theory-and-borel-combinatorics) | Descriptive Set Theory and Borel Combinatorics | F9, D3, N16 | 400 |
 | [F18](F-foundations.md#f18-o-minimality-and-diophantine-geometry) | O-Minimality and Diophantine Geometry | F8, G7, T7 | 400 |

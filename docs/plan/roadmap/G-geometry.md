@@ -93,7 +93,7 @@ title: Topology
 slug: topology
 level: undergraduate
 year: 2
-prereqs: [N3]
+prereqs: [N3, F3]
 pages: 400
 msc: [54A, 54B, 54C, 54D, 54E]
 status: planned

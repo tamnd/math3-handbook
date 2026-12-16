@@ -238,7 +238,7 @@ code: F9
 title: Forcing
 slug: forcing
 level: graduate
-prereqs: [F2, F3, G1]
+prereqs: [F2, G1]
 pages: 400
 msc: [03E]
 status: planned
@@ -263,7 +263,7 @@ code: F10
 title: Topos Theory
 slug: topos-theory
 level: graduate
-prereqs: [F2, F3, F6]
+prereqs: [F2, F6]
 pages: 400
 msc: [18B, 18F, 03G]
 status: planned
@@ -390,7 +390,7 @@ code: F15
 title: History of Modern Mathematics
 slug: history-of-modern-mathematics
 level: research
-prereqs: [F12, F3, F5, F6]
+prereqs: [F12, F5, F6]
 pages: 400
 msc: [01A]
 status: planned

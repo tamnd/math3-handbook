@@ -344,7 +344,7 @@ volumes:
     shelf: F
     level: graduate
     budget: 400
-    prerequisites: [F2, F3, G1]
+    prerequisites: [F2, G1]
     msc: ["03E"]
     status: planned
   - code: F10
@@ -353,7 +353,7 @@ volumes:
     shelf: F
     level: graduate
     budget: 400
-    prerequisites: [F2, F3, F6]
+    prerequisites: [F2, F6]
     msc: ["18B", "18F", "03G"]
     status: planned
   - code: F11
@@ -398,7 +398,7 @@ volumes:
     shelf: F
     level: research
     budget: 400
-    prerequisites: [F12, F3, F5, F6]
+    prerequisites: [F12, F5, F6]
     msc: ["01A"]
     status: planned
   - code: F16
@@ -1282,7 +1282,7 @@ volumes:
     level: undergraduate
     year: 2
     budget: 400
-    prerequisites: [N3]
+    prerequisites: [N3, F3]
     msc: ["54A", "54B", "54C", "54D", "54E"]
     status: planned
   - code: G2

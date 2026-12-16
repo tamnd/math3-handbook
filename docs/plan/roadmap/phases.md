@@ -48,7 +48,7 @@ Two tracks run in parallel. The first holds algebra, logic and discrete mathemat
 | 10 | G3 Curves and Surfaces | 2 | 32 | Needed by Riemannian geometry; the figure library gets its first heavy 3D use here |
 | 11 | F2 Logic | 1 | 29 | Opens computability, type theory, model theory and forcing |
 | 12 | D12 Algorithms | 2 | 15 | Opens complexity, randomized algorithms and combinatorial optimization |
-| 13 | F3 Set Theory | 1 | 13 | Needed by model theory, forcing, topos theory and proof theory |
+| 13 | F3 Set Theory | 1 | 224 | Needed by topology (filters, Zorn and the ordinal spaces of G1), so by all of geometry and analysis above G1, and by model theory, forcing, topos theory and proof theory |
 | 14 | C1 Numerical Analysis | 2 | 14 | Opens the numerical line of shelf C |
 | 15 | D2 Combinatorics | 1 | 11 | Needed by coding theory and algebraic combinatorics |
 | 16 | P2 Statistics | 2 | 12 | Needed by data analysis and mathematical statistics |

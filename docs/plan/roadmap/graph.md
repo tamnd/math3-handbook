@@ -58,12 +58,12 @@ The topics below appear in more than one volume. Their homes are fixed now so th
 
 ## 4. Edges between shelves (generated)
 
-The graph has 587 direct edges: 361 inside a shelf and 226 across shelves. A row is the shelf of the prerequisite, a column the shelf of the dependent volume.
+The graph has 585 direct edges: 358 inside a shelf and 227 across shelves. A row is the shelf of the prerequisite, a column the shelf of the dependent volume.
 
 | From \ to | S | F | A | N | G | T | D | P | C | X |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | S | 28 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
-| F | 0 | 33 | 3 | 1 | 2 | 1 | 2 | 0 | 0 | 2 |
+| F | 0 | 30 | 3 | 1 | 3 | 1 | 2 | 0 | 0 | 2 |
 | A | 0 | 7 | 36 | 3 | 12 | 4 | 5 | 1 | 3 | 6 |
 | N | 0 | 3 | 3 | 73 | 11 | 5 | 2 | 9 | 20 | 3 |
 | G | 0 | 7 | 11 | 13 | 58 | 6 | 2 | 0 | 8 | 12 |
@@ -86,16 +86,16 @@ The volumes with the most dependents (volumes that have them in their prerequisi
 | elementary | S1 (301), S2 (300), S3 (299), S4 (298), S5 (297), S6 (296), S7 (295), S8 (294) |
 | middle | S9 (292), S10 (291), S11 (290), S12 (289), S13 (289), S14 (288) |
 | high | S15 (287), S17 (285), S18 (283), S20 (282), S16 (281), S19 (280), S21 (280), S23 (279) |
-| undergraduate | F1 (275), A1 (261), N1 (256), N3 (238), G1 (221), A2 (204), N2 (195), N6 (149) |
+| undergraduate | F1 (275), A1 (261), N1 (256), N3 (238), F3 (224), G1 (221), A2 (204), N2 (195) |
 | graduate | A10 (55), N11 (42), G8 (31), G13 (28), G14 (26), N13 (22), G11 (20), N12 (20) |
 | research | T12 (6), X1 (6), G23 (4), A12 (3), C16 (3), N21 (3), F25 (2), G21 (2) |
 
 The largest prerequisite closures, in pages (the honest size of the road to a volume):
 
-- X12 Quantum Topology: 74 volumes, 28,440 pages before it.
-- X14 Arithmetic Quantum Chaos: 71 volumes, 27,040 pages before it.
-- X4 Geometric Langlands: 68 volumes, 26,090 pages before it.
-- X7 Topological Field Theory: 63 volumes, 23,540 pages before it.
-- X3 The Langlands Program: 62 volumes, 23,390 pages before it.
+- X12 Quantum Topology: 75 volumes, 28,790 pages before it.
+- X14 Arithmetic Quantum Chaos: 72 volumes, 27,390 pages before it.
+- X4 Geometric Langlands: 69 volumes, 26,440 pages before it.
+- X7 Topological Field Theory: 64 volumes, 23,890 pages before it.
+- X3 The Langlands Program: 63 volumes, 23,740 pages before it.
 
 The longest chain sets the pace of the writing. A university volume is not released before its university prerequisites, so the 13 university volumes of the chain (F1 to X12) need 13 releases in sequence. The pilot is the one exception: A2 is released before F1 and N1, and its references to them stay open promises (C009) until phase 2. The edges from S24 to A1, F1 and G24 carry no Lean import and do not order the writing ([lean.md](../../lean.md)): the school track and the university track run in parallel (phases.md). The dependents column sets the order inside a phase: F1, A1 and N1 first, as more than 250 volumes stand on each. The closure sizes are the honest promise to a reader who starts from zero: about 27,000 pages lie before the deepest research volumes.
