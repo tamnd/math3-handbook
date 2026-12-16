@@ -1,0 +1,9 @@
+title: "Phân phối nhị thức"
+budget: 22
+concepts: [bernoulli-trial-school, binomial-distribution-school]
+figures: [s21-bdi-opening, s21-bdi-sequences, s21-bdi-shapes, s21-bdi-grow, s21-bdi-tail]
+sources: [bernoulli1713, miller2026b, demoivre1738, arbuthnot1710, oconnor2005ar, mosteller1965, grinstead1997, blitzstein2019, feller1968]
+source: content/S21-counting-and-probability/12-binomial-distribution/chapter.yaml
+source_hash: "e7c31dbc"
+translator: agent
+reviewed_by: ""
