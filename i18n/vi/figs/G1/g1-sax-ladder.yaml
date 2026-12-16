@@ -1,0 +1,11 @@
+# The labels of figs/G1/g1-sax-ladder.py in Vietnamese.
+'normal': 'chuẩn tắc'
+'regular': 'chính quy'
+'Hausdorff': 'Hausdorff'
+'compact': 'compact'
+'second countable': 'đếm được thứ hai'
+'first countable': 'đếm được thứ nhất'
+'separable': 'khả li'
+'Lindelöf': 'Lindelöf'
+'with regular': 'cùng chính quy'
+'with Hausdorff': 'cùng Hausdorff'
