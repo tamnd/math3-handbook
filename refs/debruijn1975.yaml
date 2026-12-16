@@ -1,0 +1,12 @@
+key: debruijn1975
+type: report
+authors: [N. G. de Bruijn]
+last_names: [de Bruijn]
+title: Acknowledgement of priority to C. Flye Sainte-Marie on the counting of circular arrangements of 2^n zeros and ones that show each n-letter word exactly once
+publisher: Technological University Eindhoven
+series: T.H.-Report 75-WSK-06
+year: 1975
+url: https://pure.tue.nl/ws/files/1875614/252901.pdf
+accessed: 2026-12-16
+open: true
+note: Reports that R. P. Stanley found the problem of the 1946 paper in L'Intermédiaire des Mathématiciens of 1894, where A. de Rivière posed it and C. Flye Sainte-Marie solved it with the same count 2^(2^(n-1)-n) and much the same method. Reprints the three papers.

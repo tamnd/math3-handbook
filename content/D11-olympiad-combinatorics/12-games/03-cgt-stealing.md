@@ -20,7 +20,7 @@ At each moment the first player owns the cells of the pretend second player and 
 Now let the second player use $\sigma$ against this strategy. Both strategies win against every play, and two players cannot both win the same play. This contradiction shows that $\sigma$ does not exist. By the form of Zermelo's theorem for games with draws, after @thm:cgt-zermelo, the first player can then force at least a draw.
 :::
 
-For tic-tac-toe on 9 cells, a search of all positions shows that both players can force a draw. The proof above says nothing about which of the two results holds for a larger board.
+For tic-tac-toe on 9 cells, both players can force a draw. The program examples/D11/tictactoe proves it by a search of all 5478 positions that a play can reach. The proof above says nothing about which of the two results holds for a larger board.
 
 ## Chomp
 

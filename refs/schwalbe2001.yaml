@@ -1,0 +1,13 @@
+key: schwalbe2001
+type: article
+authors: [Ulrich Schwalbe, Paul Walker]
+last_names: [Schwalbe, Walker]
+title: Zermelo and the early history of game theory
+journal: Games and Economic Behavior
+volume: "34"
+number: "1"
+year: 2001
+pages: 123-137
+doi: 10.1006/game.2000.0794
+open: false
+note: Compares the modern statements of Zermelo's theorem with his paper of 1913. Zermelo asked what a winning position is and how many moves a win takes; the paper does not use backward induction, and the statement that chess is determined covers only a small part of it. Also surveys the work of König and Kalmár, and translates Zermelo's paper.

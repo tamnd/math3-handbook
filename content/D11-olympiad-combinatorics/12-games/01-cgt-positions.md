@@ -44,7 +44,7 @@ The proof is an algorithm. Label the terminal positions P. Then label a position
 
 A winning strategy also comes out of the proof. From an N-position, move to a P-position. The other player then moves to an N-position, since every option of a P-position is an N-position, and you move again to a P-position. The play ends at a terminal position, which is a P-position, and the player who reaches it with the last move wins.
 
-E. Zermelo proved in 1913 a theorem of this kind for chess, a partisan game that can end in a draw. The same induction works there. Take a finite game with two players, full information and no chance, where a play can end with a win for either player or a draw. Then exactly one of three things holds: the first player can force a win, the second player can force a win, or each player can force at least a draw. We use this form for tic-tac-toe and for Hex in Section 3.
+E. Zermelo wrote about chess in 1913, a partisan game that can end in a draw [@zermelo1913]. Books often state his result as a theorem of this kind, though his paper asked other questions [@schwalbe2001]. The same induction proves it. Take a finite game with two players, full information and no chance, where a play can end with a win for either player or a draw. Then exactly one of three things holds: the first player can force a win, the second player can force a win, or each player can force at least a draw. We use this form for tic-tac-toe and for Hex in Section 3.
 
 ## Subtraction games
 

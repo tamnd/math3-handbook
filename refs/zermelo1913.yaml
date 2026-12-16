@@ -1,0 +1,11 @@
+key: zermelo1913
+type: inproceedings
+authors: [Ernst Zermelo]
+last_names: [Zermelo]
+title: "Über eine Anwendung der Mengenlehre auf die Theorie des Schachspiels"
+booktitle: Proceedings of the Fifth International Congress of Mathematicians (Cambridge, 1912), Volume II, edited by E. W. Hobson and A. E. H. Love
+publisher: Cambridge University Press
+year: 1913
+pages: 501-504
+open: false
+note: The talk on chess at the congress of 1912. It asks what it means for a player to be in a winning position, and shows that a win from such a position takes no more moves than there are positions. An English translation is in the appendix of Schwalbe and Walker (2001).

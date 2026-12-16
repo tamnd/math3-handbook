@@ -1,0 +1,13 @@
+key: lagarias1999
+type: incollection
+authors: [Jeffrey Lagarias, Daniel Sleator]
+last_names: [Lagarias, Sleator]
+title: Who wins misère Hex?
+booktitle: "The Mathemagician and Pied Puzzler: A Collection in Tribute to Martin Gardner, edited by E. Berlekamp and T. Rodgers"
+publisher: A K Peters
+year: 1999
+pages: 237-240
+url: https://www.cs.cmu.edu/~sleator/papers/Misere-Hex.pdf
+accessed: 2026-12-16
+open: true
+note: States that Piet Hein invented Hex in 1942 and that John Nash found it again at Princeton in 1948, and that Gardner credits Nash with the proof that the first player has a winning strategy. Gives that proof by strategy stealing, then proves that the first player loses misère Hex on an even board and wins on an odd board.
