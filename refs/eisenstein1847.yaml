@@ -1,0 +1,11 @@
+key: eisenstein1847
+type: article
+authors: [Gotthold Eisenstein]
+title: Beiträge zur Theorie der elliptischen Functionen
+journal: Journal für die reine und angewandte Mathematik
+volume: 35
+year: 1847
+pages: 137-274
+doi: 10.1515/crll.1847.35.137
+open: true
+note: In German. The long part on infinite double products and double series builds the elliptic functions from sums over a lattice, taken in a fixed order, and compares them with the series of the trigonometric functions. The second half of the paper has the DOI 10.1515/crll.1847.35.185.
