@@ -1997,3 +1997,93 @@
     vi: []
   home: G3/04-first-fundamental-form/06-ffm-maps
   prerequisites: [conformal-map-of-surfaces, metric-coefficients]
+- id: tractrix
+  term:
+    en: tractrix
+    vi: đường tractrix
+  forms:
+    en: [tractrices]
+    vi: []
+  home: G3/12-constant-curvature/01-ccs-revolution
+  prerequisites: [arc-length]
+- id: pseudosphere
+  term:
+    en: pseudosphere
+    vi: mặt giả cầu
+  forms:
+    en: [pseudospheres]
+    vi: []
+  home: G3/12-constant-curvature/01-ccs-revolution
+  prerequisites: [tractrix, surface-of-revolution]
+- id: minding-theorem
+  term:
+    en: Minding's theorem
+    vi: định lý Minding
+  forms:
+    en: [theorem of Minding]
+    vi: []
+  home: G3/12-constant-curvature/02-ccs-minding
+  prerequisites: [local-isometry]
+- id: hyperbolic-plane
+  term:
+    en: hyperbolic plane
+    vi: mặt phẳng hyperbolic
+  forms:
+    en: [hyperbolic planes]
+    vi: []
+  home: G3/12-constant-curvature/03-ccs-hyperbolic-plane
+  prerequisites: [first-fundamental-form, metric-coefficients]
+- id: liebmann-theorem
+  term:
+    en: Liebmann's theorem
+    vi: định lý Liebmann
+  forms:
+    en: [theorem of Liebmann]
+    vi: []
+  home: G3/12-constant-curvature/04-ccs-liebmann
+  prerequisites: [regular-surface]
+- id: complete-surface
+  term:
+    en: complete surface
+    vi: mặt đầy đủ
+  forms:
+    en: [complete surfaces]
+    vi: []
+  home: G3/12-constant-curvature/05-ccs-hilbert
+  prerequisites: [regular-surface]
+- id: chebyshev-net
+  term:
+    en: Chebyshev net
+    vi: lưới Chebyshev
+  forms:
+    en: [Chebyshev nets]
+    vi: []
+  home: G3/12-constant-curvature/05-ccs-hilbert
+  prerequisites: [metric-coefficients]
+- id: sine-gordon-equation
+  term:
+    en: sine-Gordon equation
+    vi: phương trình sine-Gordon
+  forms:
+    en: []
+    vi: []
+  home: G3/12-constant-curvature/05-ccs-hilbert
+  prerequisites: [chebyshev-net]
+- id: hilbert-theorem-surfaces
+  term:
+    en: Hilbert's theorem
+    vi: định lý Hilbert
+  forms:
+    en: [Hilbert's theorem on surfaces, theorem of Hilbert]
+    vi: []
+  home: G3/12-constant-curvature/05-ccs-hilbert
+  prerequisites: [complete-surface, chebyshev-net, hyperbolic-plane]
+- id: isometric-embedding
+  term:
+    en: isometric embedding of a surface
+    vi: phép nhúng đẳng cự của mặt
+  forms:
+    en: [isometric embeddings of surfaces]
+    vi: []
+  home: G3/12-constant-curvature/06-ccs-beyond
+  prerequisites: [isometry-of-surfaces]

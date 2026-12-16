@@ -1,0 +1,12 @@
+key: borrelli2012
+type: article
+authors: [Vincent Borrelli, Saïd Jabrane, Francis Lazarus, Boris Thibert]
+title: Flat tori in three-dimensional space and convex integration
+journal: Proceedings of the National Academy of Sciences
+volume: 109
+number: 19
+year: 2012
+pages: 7218-7223
+doi: 10.1073/pnas.1118478109
+open: true
+note: Builds an explicit C¹ isometric embedding of the flat square torus in space by the convex integration of Nash and Kuiper, with corrugations at several scales, and draws it.

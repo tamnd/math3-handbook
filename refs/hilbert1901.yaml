@@ -1,0 +1,11 @@
+key: hilbert1901
+type: article
+authors: [David Hilbert]
+title: "Ueber Flächen von constanter Gaussscher Krümmung"
+journal: Transactions of the American Mathematical Society
+volume: 2
+year: 1901
+pages: 87-99
+doi: 10.1090/S0002-9947-1901-1500557-5
+open: true
+note: In German. Proves that no regular analytic surface of constant negative curvature without singular points lies in space, with the net of asymptotic curves, and gives a proof that a closed surface of constant positive curvature is a sphere.

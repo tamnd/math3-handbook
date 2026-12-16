@@ -1,0 +1,11 @@
+key: bobenko2025
+type: article
+authors: [Alexander I. Bobenko, Tim Hoffmann, Andrew O. Sageman-Furnas]
+title: "Compact Bonnet pairs: isometric tori with the same curvatures"
+journal: Publications Mathématiques de l'IHÉS
+volume: 142
+year: 2025
+pages: 241-293
+doi: 10.1007/s10240-025-00159-z
+open: true
+note: Builds two tori in space that are isometric and have the same mean curvature at corresponding points but are not congruent, so the first fundamental form and the mean curvature do not fix a compact surface.

@@ -1,0 +1,12 @@
+key: nash1954
+type: article
+authors: [John Nash]
+title: C¹ isometric imbeddings
+journal: Annals of Mathematics
+volume: 60
+number: 3
+year: 1954
+pages: 383-396
+doi: 10.2307/1969840
+open: false
+note: Proves that a short embedding of a Riemannian manifold can be changed by small steps into a C¹ isometric embedding, when the space has at least two more dimensions.

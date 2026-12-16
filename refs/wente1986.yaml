@@ -1,0 +1,12 @@
+key: wente1986
+type: article
+authors: [Henry C. Wente]
+title: Counterexample to a conjecture of H. Hopf
+journal: Pacific Journal of Mathematics
+volume: 121
+number: 1
+year: 1986
+pages: 193-243
+doi: 10.2140/pjm.1986.121.193
+open: true
+note: Constructs an immersed torus in space with constant mean curvature, so a compact immersed surface with constant mean curvature need not be a sphere.
