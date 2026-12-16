@@ -27,4 +27,4 @@ After this chapter you can:
 
 ## What you need
 
-From Chapter 1 you need sequences, their terms $a_1, a_2, a_3, \dots$, the formula for the $n$-th term, and the sequence of differences. From S8 you need the [[step-rule|step rule]] and the [[general-rule|general rule]] of a pattern, and the [[mean]] of two numbers. From S14 you need the [[linear-function|linear function]] $f(x) = mx + b$ and the [[slope-of-line|slope]] of a line. From S9 you need [[simple-interest|simple interest]]. From S15 you need to solve linear and quadratic equations.
+From Chapter 1 you need [[number-sequence|sequences]], their [[sequence-term|terms]] $a_1, a_2, a_3, \dots$, the formula for the [[nth-term]], and the [[difference-sequence|sequence of differences]]. From S8 you need the [[step-rule|step rule]] and the [[general-rule|general rule]] of a pattern, and the [[mean]] of two numbers. From S14 you need the [[linear-function|linear function]] $f(x) = mx + b$ and the [[slope-of-line|slope]] of a line. From S9 you need [[simple-interest|simple interest]]. From S15 you need to solve linear and quadratic equations.

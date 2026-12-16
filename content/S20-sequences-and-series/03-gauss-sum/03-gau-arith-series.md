@@ -2,12 +2,12 @@
 title: "The sum of an arithmetic sequence"
 ---
 
-The class of Büttner had to add an arithmetic series, and the numbers need not have been 1 to 100. In this section we add the terms of any arithmetic sequence. The trick of the two rows works again.
+The class of Büttner had to add an arithmetic series, and the numbers need not have been 1 to 100. In this section we add the [[sequence-term|terms]] of any [[arithmetic-sequence|arithmetic sequence]]. The trick of the two rows works again.
 
 ## The sums of a sequence
 
 ::: definition def:gau-first-terms (The sum of the first $n$ terms)
-Let $a_1, a_2, a_3, \dots$ be a sequence. The **sum of the first n terms** is
+Let $a_1, a_2, a_3, \dots$ be a [[number-sequence|sequence]]. The **sum of the first n terms** is
 $$ S_n = a_1 + a_2 + \dots + a_n. $$
 So $S_1 = a_1$, $S_2 = a_1 + a_2$, $S_3 = a_1 + a_2 + a_3$, and so on. The sums make a new sequence $S_1, S_2, S_3, \dots$. You get each term back from two sums: $S_n$ has the term $a_n$ and $S_{n - 1}$ does not, so $a_n = S_n - S_{n - 1}$ for $n \ge 2$.
 :::

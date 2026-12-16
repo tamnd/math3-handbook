@@ -13,7 +13,7 @@ Chapters 3 and 5 and the book S18 found formulas for a few sums. With the sign $
 | $\displaystyle\sum_{k=1}^{n} (2k - 1)$ | $n^2$ | @prop:gau-odd |
 | $\displaystyle\sum_{k=0}^{n-1} r^k$, $r \ne 1$ | $\dfrac{r^n - 1}{r - 1}$ | @prop:cmpd-sum |
 
-The last line is the sum of powers of S18, and Chapter 5 uses it for savings and loans. For $r = 2$ it gives $\sum_{k=0}^{n-1} 2^k = 2^n - 1$, the doubling sum of @prop:dbl-sum. Note where the index starts. The sum $\sum_{k=0}^{n-1} r^k$ has the $n$ terms $1, r, \dots, r^{n-1}$. The sum $\sum_{k=1}^{n} r^k$ has the $n$ terms $r, r^2, \dots, r^n$, and it is $r$ times the first sum.
+The last line is the sum of powers of S18. Chapter 5 calls such a sum a [[geometric-sum|geometric series]] (@thm:gsm-sum) and uses it for savings and loans. For $r = 2$ it gives $\sum_{k=0}^{n-1} 2^k = 2^n - 1$, the doubling sum of @prop:dbl-sum. Note where the index starts. The sum $\sum_{k=0}^{n-1} r^k$ has the $n$ terms $1, r, \dots, r^{n-1}$. The sum $\sum_{k=1}^{n} r^k$ has the $n$ terms $r, r^2, \dots, r^n$, and it is $r$ times the first sum.
 
 ## Linear terms
 

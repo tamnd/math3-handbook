@@ -8,7 +8,7 @@ An old sum of a geometric sequence is Problem 79 of the Rhind papyrus. The Egypt
 One reading of Problem 79. There are 7 houses, each house has 7 cats, each cat eats 7 mice, each mouse would eat 7 ears of spelt, and each ear gives 7 measures (hekat) of grain. The picture follows one house, one cat and one mouse. Each level has 7 times as many as the level before.
 :::
 
-Each number in the list is 7 times the number before it, so the list is a geometric sequence with the first term 7 and the ratio 7. Chace explains the words with this reading, but the scribe adds houses, cats and grain together. He cares about the numbers. In this section we find a short formula for such a sum.
+Each number in the list is 7 times the number before it, so the list is a [[geometric-sequence|geometric sequence]] with the first term 7 and the [[common-ratio|common ratio]] 7. Chace explains the words with this reading, but the scribe adds houses, cats and grain together. He cares about the numbers. In this section we find a short formula for such a sum.
 
 ## The formula
 

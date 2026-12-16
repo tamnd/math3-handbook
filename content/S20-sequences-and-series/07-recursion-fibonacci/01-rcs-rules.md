@@ -14,7 +14,7 @@ The rule $a_1 = 5$, $a_{n+1} = a_n + 3$ is recursive. It gives the terms 5, 8, 1
 
 ::: example ex:rcs-known (Old sequences in a new form)
 1. An [[arithmetic-sequence]] with the first term $a$ and the common difference $d$ has the recursive rule $a_1 = a$, $a_{n+1} = a_n + d$. Its explicit formula is $a_n = a + (n - 1)d$, by @prop:ari-nth.
-2. A sequence with the same factor $r$ in each step has the rule $a_1 = a$, $a_{n+1} = r a_n$, and the explicit formula $a_n = a r^{n-1}$.
+2. A [[geometric-sequence]] with the first term $a$ and the [[common-ratio|common ratio]] $r$ has the rule $a_1 = a$, $a_{n+1} = r a_n$, and the explicit formula $a_n = a r^{n-1}$.
 3. The factorials have the rule $1! = 1$, $(n + 1)! = (n + 1) \cdot n!$. The rule uses the index $n$ as well as the term before. The explicit formula is the product $n! = 1 \cdot 2 \cdot 3 \cdots n$.
 :::
 

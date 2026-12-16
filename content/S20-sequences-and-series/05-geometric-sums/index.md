@@ -26,4 +26,4 @@ After this chapter you can:
 
 ## What you need
 
-From Chapter 3 you need the [[sum-of-first-terms|sum of the first n terms]] $S_n$ of a [[number-sequence|sequence]], and the [[arithmetic-series|arithmetic series]]. From Chapter 4 you need geometric sequences, with their first term $a$ and their ratio $r$, and the formula $a_n = ar^{n-1}$ for the terms. From S18 you need [[compound-interest]] with a [[compounding-period]] and a [[growth-factor]] (S18 Chapter 5), and the [[logarithm]] to solve an [[exponential-equation]] (S18 Chapters 7 and 9).
+From Chapter 3 you need the [[sum-of-first-terms|sum of the first n terms]] $S_n$ of a [[number-sequence|sequence]], and the [[arithmetic-series|arithmetic series]]. From Chapter 4 you need [[geometric-sequence|geometric sequences]], with their first term $a$ and their [[common-ratio|common ratio]] $r$, and the formula $a_n = ar^{n-1}$ for the terms. From S18 you need [[compound-interest]] with a [[compounding-period]] and a [[growth-factor]] (S18 Chapter 5), and the [[logarithm]] to solve an [[exponential-equation]] (S18 Chapters 7 and 9).

@@ -26,4 +26,4 @@ After this chapter you can:
 
 ## What you need
 
-From S8, Chapter 2, you need the [[triangle-number|triangle numbers]] and the [[square-number|square numbers]]. From S15 you need to solve a [[quadratic-equation]], with the [[quadratic-formula]] where it does not factor. From Chapter 2 you need arithmetic sequences, their step $d$ and the formula $a_n = a_1 + (n - 1)d$ for their terms.
+From S8, Chapter 2, you need the [[triangle-number|triangle numbers]] and the [[square-number|square numbers]]. From S15 you need to solve a [[quadratic-equation]], with the [[quadratic-formula]] where it does not factor. From Chapter 2 you need [[arithmetic-sequence|arithmetic sequences]], their [[common-difference|common difference]] $d$ and the formula $a_n = a_1 + (n - 1)d$ for their terms.
