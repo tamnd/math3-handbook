@@ -1943,6 +1943,60 @@
     vi: [các từ Lyndon]
   home: D2/09-mobius-inversion/06-mob-hall
   prerequisites: [primitive-necklace]
+- id: permutation-group
+  term:
+    en: permutation group
+    vi: nhóm hoán vị
+  forms:
+    en: [permutation groups]
+    vi: [các nhóm hoán vị]
+  home: D2/10-polya/01-pol-groups
+  prerequisites: [permutation]
+- id: necklace
+  term:
+    en: necklace
+    vi: vòng cổ
+  forms:
+    en: [necklaces]
+    vi: [các vòng cổ]
+  home: D2/10-polya/02-pol-burnside
+  prerequisites: [permutation-group, word]
+- id: bracelet
+  term:
+    en: bracelet
+    vi: vòng tay
+  forms:
+    en: [bracelets]
+    vi: [các vòng tay]
+  home: D2/10-polya/02-pol-burnside
+  prerequisites: [necklace]
+- id: cycle-index
+  term:
+    en: cycle index
+    vi: chỉ số chu trình
+  forms:
+    en: [cycle indices]
+    vi: [các chỉ số chu trình]
+  home: D2/10-polya/03-pol-cycle-index
+  prerequisites: [permutation-group, cycle-decomposition]
+- id: pattern-inventory
+  term:
+    en: pattern inventory
+    vi: bảng kê mẫu
+  forms:
+    en: [pattern inventories, inventory]
+    vi: [bảng kê]
+  home: D2/10-polya/04-pol-polya
+  prerequisites: [cycle-index]
+- id: polya-enumeration-theorem
+  term:
+    en: Pólya enumeration theorem
+    vi: định lý đếm Pólya
+  forms:
+    en: [Pólya's theorem]
+    vi: [định lý Pólya]
+  home: D2/10-polya/04-pol-polya
+  prerequisites: [cycle-index, pattern-inventory]
 - id: maximum-matching
   term:
     en: maximum matching

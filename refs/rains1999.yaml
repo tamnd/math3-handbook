@@ -1,0 +1,11 @@
+key: rains1999
+type: article
+authors: [Eric M. Rains, N. J. A. Sloane]
+title: On Cayley's Enumeration of Alkanes (or 4-Valent Trees)
+journal: Journal of Integer Sequences
+volume: 2
+year: 1999
+pages: "99.1.1"
+url: https://cs.uwaterloo.ca/journals/JIS/cayley.html
+open: true
+note: Corrects and extends Cayley's counts of the alkanes of 1875, with the centred and bicentred trees counted separately. The correct totals for 12 and 13 carbon atoms are 355 and 802.

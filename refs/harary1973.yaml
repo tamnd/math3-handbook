@@ -1,0 +1,8 @@
+key: harary1973
+type: book
+authors: [Frank Harary, Edgar M. Palmer]
+title: Graphical Enumeration
+publisher: Academic Press
+year: 1973
+open: false
+note: The standard reference for counting graphs, digraphs and trees up to isomorphism with the cycle index, with Redfield's and Pólya's methods, the asymptotics of the counts and many tables.

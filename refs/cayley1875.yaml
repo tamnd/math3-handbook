@@ -1,0 +1,12 @@
+key: cayley1875
+type: article
+authors: [Arthur Cayley]
+title: Ueber die analytischen Figuren, welche in der Mathematik Bäume genannt werden und ihre Anwendung auf die Theorie chemischer Verbindungen
+journal: Berichte der deutschen chemischen Gesellschaft
+volume: 8
+number: 2
+year: 1875
+pages: 1056-1059
+doi: 10.1002/cber.18750080252
+open: false
+note: In German. Counts the alkanes with up to 13 carbon atoms as the trees whose vertices have at most 4 neighbours, by their centres. The totals for 12 and 13 carbon atoms are wrong.

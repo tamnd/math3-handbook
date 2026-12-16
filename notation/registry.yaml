@@ -2330,6 +2330,8 @@ symbols:
         meaning: the center of a group G, the elements that commute with every element
       - scope: A4/01-rings-ideals
         meaning: the center of a ring R, the elements that commute with every element
+      - scope: D2/10-polya
+        meaning: the cycle index of a permutation group G, the mean of p_1^{m_1(g)} ... p_n^{m_n(g)} over g in G
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -2695,6 +2697,15 @@ symbols:
   - latex: '\hat{0}'
     meaning: the least element of a poset; \hat{1} is the greatest element
     concept: graded-poset
+    volume: D2
+  # D2 Combinatorics, Chapter 10
+  - latex: '\operatorname{fix}(.)'
+    meaning: the number of points of a finite set that a permutation or a group element g fixes, as fix(g)
+    concept: permutation-group
+    volume: D2
+  - latex: 'p_{.}'
+    meaning: the variable of the cycle index for the cycles of length k, as p_k; in Pólya's theorem the power sum y_1^k + ... + y_m^k
+    concept: cycle-index
     volume: D2
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
