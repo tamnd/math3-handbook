@@ -1,0 +1,10 @@
+# The labels of figs/G1/g1-metz-theorems.py in Vietnamese.
+'metrizable': 'khả mêtric'
+'regular, countable basis': 'chính quy, cơ sở đếm được'
+'Urysohn': 'Urysohn'
+'regular, $\sigma$-locally finite basis': 'chính quy, cơ sở $\sigma$-hữu hạn địa phương'
+'Nagata-Smirnov': 'Nagata-Smirnov'
+'regular, $\sigma$-discrete basis': 'chính quy, cơ sở $\sigma$-rời rạc'
+'Bing': 'Bing'
+'paracompact Hausdorff, locally metrizable': 'Hausdorff paracompact, khả mêtric địa phương'
+'Smirnov': 'Smirnov'
