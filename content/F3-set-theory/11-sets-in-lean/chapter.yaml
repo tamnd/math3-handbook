@@ -1,0 +1,5 @@
+title: "Sets in Lean: types, Set, Cardinal, Ordinal and ZFSet"
+budget: 22
+concepts: [universe-level, pre-set]
+figures: [f3-stl-opening, f3-stl-set-as-predicate, f3-stl-cardinal-quotient, f3-stl-pset-tree, f3-stl-universes, f3-stl-milestone-proof]
+sources: [mathlib2020, demoura2021, han2020]

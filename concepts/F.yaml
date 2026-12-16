@@ -3163,3 +3163,20 @@
     en: [Lévy reflection principle]
   home: F3/10-cumulative-hierarchy/06-cum-reflection
   prerequisites: [cumulative-hierarchy, zfc]
+- id: universe-level
+  term:
+    en: universe level
+    vi: cấp vũ trụ
+  forms:
+    en: [universe levels]
+  home: F3/11-sets-in-lean/02-stl-cardinal
+  prerequisites: [proper-class]
+- id: pre-set
+  term:
+    en: pre-set
+    vi: tiền tập hợp
+  forms:
+    en: [pre-sets]
+  home: F3/11-sets-in-lean/05-stl-zfset
+  prerequisites: [zfc, axiom-of-extensionality]
+  mathlib: PSet
