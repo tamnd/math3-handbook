@@ -1,0 +1,9 @@
+title: '$\sin^2 x + \cos^2 x = 1$ và các hằng đẳng thức khác'
+budget: 24
+concepts: [pythagorean-identity, trigonometric-identity]
+figures: [s19-idn-opening, s19-idn-quadrants, s19-idn-sample, s19-idn-fourth, s19-idn-ellipse]
+sources: [gelfand2001, axler2012, lang1971, maor1998]
+source: content/S19-trigonometry/08-identities/chapter.yaml
+source_hash: "479fa8d2"
+translator: agent
+reviewed_by: ""
