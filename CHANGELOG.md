@@ -80,3 +80,4 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - D1 Chapter 5 has its `::: lean` boxes, for the 16 ties that math3-lean v0.2.10 adds.
 - P1 Chapter 11 has a budget of 34 pages, not 30, in `chapter.yaml`, its vi copy and the plan: its eight Lean boxes and `exr:clt-lean` take 4 pages, and the PDF build counts 38 pages (B001 was a fault at 27 percent over).
 - D1 Chapter 4 has a budget of 21 pages, not 19, in `chapter.yaml`, its vi copy and the plan: its six Lean boxes take 2 pages, and the PDF build counts 24 pages (B001 was a fault at 26 percent over).
+- `EDITION` pins math3-lean v0.2.11 (commit `b2ad90c0239e8562698efdb108cf8bb4981e6867`), which adds D1 Chapters 6 to 8 and P1 Chapter 12, and `lean/book.json` is the `book.json` of that release. Its statements are shorter, in lines of at most 80 columns, so the `::: lean` boxes are easier to read.
