@@ -65,7 +65,7 @@ and the same holds with the signs reversed where $e < 0$. So $|e - \lambda q| < 
 :::
 
 For $f(x) = e^x$ on $[-1, 1]$ and $n = 1$, the error of a line $c + sx$ is convex. So it can equioscillate only at $-1$, at an inner point $x_1$ and at $1$. At $x_1$ the error has a minimum, so $e^{x_1} = s$. The equations $e(-1) = E$, $e(x_1) = -E$ and $e(1) = E$ give
-$$ s = \sinh 1 = 1.17520 , \qquad x_1 = \ln s = 0.16143 , \qquad E = \tfrac12 \big( e^{-1} + s x_1 \big) = 0.27880 , $$
+$$ s = \sinh 1 = 1.17520 , \qquad x_1 = \ln s = 0.16144 , \qquad E = \tfrac12 \big( e^{-1} + s x_1 \big) = 0.27880 , $$
 and $c = e^{-1} + s - E = 1.26428$. @exr:sw-unique shows that the best approximation is unique.
 
 ## Chebyshev polynomials
