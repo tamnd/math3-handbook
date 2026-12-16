@@ -1,0 +1,9 @@
+title: "Luồng trên mạng và định lý luồng cực đại lát cắt cực tiểu"
+budget: 34
+concepts: [flow-network, network-flow, flow-value, s-t-cut, residual-network, ford-fulkerson-method, max-flow-min-cut-theorem, integrality-theorem, edmonds-karp-algorithm, circulation-with-demands]
+figures: [d12-flw-opening, d12-flw-cut, d12-flw-residual, d12-flw-augment, d12-flw-slow, d12-flw-distances, d12-flw-matching, d12-flw-project-selection]
+sources: [ford1956, elias1956, edmonds1972, schrijver2002, dinitz2006, chen2022, goldberg1988, zwick1995, ford1962, schwartz1966, picard1976, menger1927, konig1931, hall1935, hopcroft1973, kleinberg2006, cormen2022, schrijver2005]
+source: content/D12-algorithms/09-network-flows/chapter.yaml
+source_hash: "c4a40623"
+translator: agent
+reviewed_by: ""
