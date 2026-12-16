@@ -1,0 +1,11 @@
+key: hairer1996
+type: book
+authors: [Ernst Hairer, Gerhard Wanner]
+title: "Solving Ordinary Differential Equations II: Stiff and Differential-Algebraic Problems"
+edition: 2
+publisher: Springer
+series: Springer Series in Computational Mathematics 14
+year: 1996
+doi: 10.1007/978-3-642-05221-7
+open: false
+note: The standard reference on stiff problems. Chapter IV treats stability functions, A-stability and implicit Runge-Kutta methods, among them the Radau IIA methods and the code Radau5. Chapter V treats multistep methods for stiff problems, with the second Dahlquist barrier and the BDF codes.

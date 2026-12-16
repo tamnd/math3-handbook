@@ -1,0 +1,12 @@
+key: butcher1964a
+type: article
+authors: [John C. Butcher]
+title: Implicit Runge-Kutta processes
+journal: Mathematics of Computation
+volume: 18
+number: 85
+pages: 50-64
+year: 1964
+doi: 10.1090/S0025-5718-1964-0159424-9
+open: true
+note: Introduces implicit Runge-Kutta methods, among them the methods with the Gauss points as nodes, which have the order 2s with s stages.

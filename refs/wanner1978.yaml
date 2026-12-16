@@ -1,0 +1,12 @@
+key: wanner1978
+type: article
+authors: [Gerhard Wanner, Ernst Hairer, Syvert P. Nørsett]
+title: Order stars and stability theorems
+journal: BIT Numerical Mathematics
+volume: 18
+number: 4
+pages: 475-489
+year: 1978
+doi: 10.1007/BF01932026
+open: false
+note: Introduces order stars, the sets where a stability function is larger or smaller in size than the exponential, and uses them to prove stability barriers, among them a new proof of the second Dahlquist barrier.

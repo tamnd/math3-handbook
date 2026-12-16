@@ -1,0 +1,12 @@
+key: dahlquist1963
+type: article
+authors: [Germund Dahlquist]
+title: A special stability problem for linear multistep methods
+journal: BIT Numerical Mathematics
+volume: 3
+number: 1
+pages: 27-43
+year: 1963
+doi: 10.1007/BF01963532
+open: false
+note: Defines A-stability and proves that an A-stable linear multistep method has order at most 2, and that the trapezoidal rule has the smallest error constant among the A-stable methods of order 2.

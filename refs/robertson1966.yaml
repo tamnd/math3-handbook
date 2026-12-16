@@ -1,0 +1,11 @@
+key: robertson1966
+type: incollection
+authors: [H. H. Robertson]
+title: The solution of a set of reaction rate equations
+booktitle: "Numerical Analysis: An Introduction"
+editors: [J. Walsh]
+publisher: Academic Press
+pages: 178-182
+year: 1966
+open: false
+note: Gives the system of three reaction rate equations with the rate constants 0.04, 10^4 and 3 · 10^7 that became a standard test problem for stiff solvers.
