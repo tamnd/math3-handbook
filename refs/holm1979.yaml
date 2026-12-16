@@ -1,0 +1,13 @@
+key: holm1979
+type: article
+authors: [Sture Holm]
+title: "A simple sequentially rejective multiple test procedure"
+journal: Scandinavian Journal of Statistics
+volume: 6
+number: 2
+year: 1979
+pages: 65-70
+doi: 10.2307/4615733
+url: https://www.jstor.org/stable/4615733
+open: false
+note: Rejects the hypotheses one at a time, from the smallest p-value, until no further rejection is possible. The procedure keeps the chance of any error of the first kind at most the level for every combination of true hypotheses, and rests on the Boole inequality.

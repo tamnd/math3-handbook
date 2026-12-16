@@ -654,6 +654,9 @@ symbols:
     meaning: the null hypothesis of a test
     concept: null-hypothesis-school
     volume: S22
+    local:
+      - meaning: the null hypothesis of a test, the statement that the parameter lies in the set Theta_0
+        scope: P2/06-hypothesis-tests
   - latex: 'H_a'
     meaning: the alternative hypothesis of a test
     concept: alternative-hypothesis-school
@@ -1274,6 +1277,9 @@ symbols:
     meaning: the smallest size of a vertex cover of G
     concept: vertex-cover
     volume: D1
+    local:
+      - meaning: the power function of a test, the chance that the test rejects at the parameter value theta, as beta(theta)
+        scope: P2/06-hypothesis-tests
   - latex: '\operatorname{odd}(.)'
     meaning: the number of components of H with an odd number of vertices
     concept: perfect-matching
@@ -1499,6 +1505,9 @@ symbols:
     meaning: the golden ratio (1 + \sqrt{5})/2
     concept: golden-ratio
     volume: D1
+    local:
+      - meaning: a test function, the chance phi(x) that a randomized test rejects at the data x
+        scope: P2/06-hypothesis-tests
   - latex: '\psi'
     meaning: the conjugate (1 - \sqrt{5})/2 of the golden ratio, the other root of x^2 - x - 1
     concept: golden-ratio
@@ -1512,6 +1521,9 @@ symbols:
     meaning: the number of integer partitions of n, as p(n)
     concept: integer-partition
     volume: D1
+    local:
+      - meaning: the p-value of a test as a function of the observed statistic, as p(t)
+        scope: P2/06-hypothesis-tests
   # D1 Discrete Mathematics, Chapter 8
   - latex: 'B_n'
     meaning: the Bell number, the number of partitions of an n-set
@@ -3178,6 +3190,9 @@ symbols:
     meaning: the Lebesgue constant Lambda_n of n + 1 interpolation points, the largest value of the Lebesgue function
     concept: lebesgue-constant
     volume: C1
+    local:
+      - meaning: the likelihood ratio statistic Lambda_n of a sample of size n
+        scope: P2/06-hypothesis-tests
   # P2 Statistics, Chapter 4
   - latex: 'L_n(.)'
     meaning: the likelihood of a sample of size n, the joint density or mass function of the data as a function of the parameter
@@ -3353,3 +3368,12 @@ symbols:
   - latex: 'd_T(P, Q)'
     meaning: the taxicab distance |p_1 - q_1| + |p_2 - q_2| of two points of the plane
     volume: G2
+  # P2 Statistics, Chapter 6
+  - latex: 'H_1'
+    meaning: the alternative hypothesis of a test, the statement that the parameter lies in the set Theta_1
+    concept: alternative-hypothesis
+    volume: P2
+  - latex: '\Theta_0'
+    meaning: the set of parameter values of a null hypothesis, a subset of the parameter space Theta
+    concept: null-hypothesis
+    volume: P2

@@ -1,0 +1,12 @@
+key: karlin1956
+type: article
+authors: [Samuel Karlin, Herman Rubin]
+title: "The theory of decision procedures for distributions with monotone likelihood ratio"
+journal: The Annals of Mathematical Statistics
+volume: 27
+number: 2
+year: 1956
+pages: 272-299
+doi: 10.1214/aoms/1177728259
+open: true
+note: Studies decision procedures for families of laws whose likelihood ratio is monotone in a single sufficient statistic, with the normal, binomial and Poisson laws among the examples.

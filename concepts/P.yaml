@@ -1482,3 +1482,185 @@
     en: [the jackknife, jackknife estimate, leave-one-out estimate]
   home: P2/09-bootstrap/07-boot-jackknife
   prerequisites: [estimator, estimator-bias]
+# P2 Statistics, Chapter 6
+- id: statistical-hypothesis
+  term:
+    en: statistical hypothesis
+    vi: giả thuyết thống kê
+  forms:
+    en: [statistical hypotheses, simple hypothesis, composite hypothesis]
+  home: P2/06-hypothesis-tests/01-hyt-logic
+  prerequisites: [statistical-model]
+- id: null-hypothesis
+  term:
+    en: null hypothesis
+    vi: giả thuyết không
+  forms:
+    en: [null hypotheses, "null"]
+  home: P2/06-hypothesis-tests/01-hyt-logic
+  prerequisites: [statistical-hypothesis]
+  first_met: S22/10-significance-tests/01-tst-hypotheses
+- id: alternative-hypothesis
+  term:
+    en: alternative hypothesis
+    vi: giả thuyết đối
+  forms:
+    en: [alternative hypotheses]
+  home: P2/06-hypothesis-tests/01-hyt-logic
+  prerequisites: [statistical-hypothesis]
+  first_met: S22/10-significance-tests/01-tst-hypotheses
+- id: test-statistic
+  term:
+    en: test statistic
+    vi: thống kê kiểm định
+  forms:
+    en: [test statistics]
+  home: P2/06-hypothesis-tests/01-hyt-logic
+  prerequisites: [statistic, null-hypothesis]
+  first_met: S22/10-significance-tests/01-tst-hypotheses
+- id: rejection-region
+  term:
+    en: rejection region
+    vi: miền bác bỏ
+  forms:
+    en: [rejection regions, critical region, critical regions]
+  home: P2/06-hypothesis-tests/01-hyt-logic
+  prerequisites: [test-statistic]
+- id: size-of-test
+  term:
+    en: size
+    vi: kích thước của kiểm định
+  forms:
+    en: [size of a test, sizes of tests]
+  home: P2/06-hypothesis-tests/01-hyt-logic
+  prerequisites: [rejection-region, null-hypothesis]
+- id: significance-level
+  term:
+    en: significance level
+    vi: mức ý nghĩa
+  forms:
+    en: [significance levels, level of a test]
+  home: P2/06-hypothesis-tests/01-hyt-logic
+  prerequisites: [size-of-test]
+  first_met: S22/10-significance-tests/02-tst-pvalue
+- id: power-function
+  term:
+    en: power function
+    vi: hàm lực
+  forms:
+    en: [power functions]
+  home: P2/06-hypothesis-tests/01-hyt-logic
+  prerequisites: [rejection-region, power-of-a-test]
+- id: p-value
+  term:
+    en: p-value
+    vi: giá trị p
+  forms:
+    en: [p-values]
+  home: P2/06-hypothesis-tests/02-hyt-p-values
+  prerequisites: [test-statistic, significance-level]
+  first_met: S22/10-significance-tests/02-tst-pvalue
+- id: randomized-test
+  term:
+    en: randomized test
+    vi: kiểm định ngẫu nhiên hóa
+  forms:
+    en: [randomized tests, test function]
+  home: P2/06-hypothesis-tests/03-hyt-neyman-pearson
+  prerequisites: [power-function]
+- id: neyman-pearson-lemma
+  term:
+    en: Neyman-Pearson lemma
+    vi: bổ đề Neyman-Pearson
+  forms:
+    en: [fundamental lemma]
+  home: P2/06-hypothesis-tests/03-hyt-neyman-pearson
+  prerequisites: [randomized-test, likelihood-function]
+- id: uniformly-most-powerful-test
+  term:
+    en: uniformly most powerful test
+    vi: kiểm định mạnh nhất đều
+  forms:
+    en: [UMP test, UMP tests, uniformly most powerful tests]
+  home: P2/06-hypothesis-tests/04-hyt-ump
+  prerequisites: [neyman-pearson-lemma, power-function]
+- id: monotone-likelihood-ratio
+  term:
+    en: monotone likelihood ratio
+    vi: tỉ số hợp lý đơn điệu
+  forms:
+    en: [monotone likelihood ratios]
+  home: P2/06-hypothesis-tests/04-hyt-ump
+  prerequisites: [likelihood-function, exponential-family]
+- id: t-test
+  term:
+    en: t test
+    vi: kiểm định t
+  forms:
+    en: [t tests, one-sample t test, paired t test, Student t test]
+  home: P2/06-hypothesis-tests/05-hyt-t-tests
+  prerequisites: [t-distribution, test-statistic]
+- id: two-sample-t-test
+  term:
+    en: two-sample t test
+    vi: kiểm định t hai mẫu
+  forms:
+    en: [two-sample t tests, pooled t test]
+  home: P2/06-hypothesis-tests/05-hyt-t-tests
+  prerequisites: [t-test, pooled-variance]
+- id: welch-test
+  term:
+    en: "Welch's test"
+    vi: kiểm định Welch
+  forms:
+    en: [Welch test, Welch t test]
+  home: P2/06-hypothesis-tests/05-hyt-t-tests
+  prerequisites: [two-sample-t-test, welch-interval]
+- id: likelihood-ratio-test
+  term:
+    en: likelihood ratio test
+    vi: kiểm định tỉ số hợp lý
+  forms:
+    en: [likelihood ratio tests, likelihood ratio statistic]
+  home: P2/06-hypothesis-tests/06-hyt-likelihood-ratio
+  prerequisites: [likelihood-function, maximum-likelihood-estimator]
+- id: wilks-theorem
+  term:
+    en: "Wilks's theorem"
+    vi: định lý Wilks
+  forms:
+    en: [Wilks theorem]
+  home: P2/06-hypothesis-tests/06-hyt-likelihood-ratio
+  prerequisites: [likelihood-ratio-test, chi-squared-distribution]
+- id: goodness-of-fit-test
+  term:
+    en: goodness-of-fit test
+    vi: kiểm định độ phù hợp
+  forms:
+    en: [goodness-of-fit tests, Pearson's test, chi-squared test of fit]
+  home: P2/06-hypothesis-tests/07-hyt-chi-squared
+  prerequisites: [chi-squared-statistic, likelihood-ratio-test]
+- id: chi-squared-independence-test
+  term:
+    en: chi-squared test of independence
+    vi: kiểm định khi bình phương về tính độc lập
+  forms:
+    en: [test of independence, tests of independence]
+  home: P2/06-hypothesis-tests/07-hyt-chi-squared
+  prerequisites: [goodness-of-fit-test]
+- id: family-wise-error-rate
+  term:
+    en: family-wise error rate
+    vi: tỉ lệ sai lầm theo họ
+  forms:
+    en: [family-wise error, familywise error rate]
+  home: P2/06-hypothesis-tests/08-hyt-duality
+  prerequisites: [significance-level]
+- id: holm-procedure
+  term:
+    en: Holm procedure
+    vi: thủ tục Holm
+  forms:
+    en: [Holm's procedure]
+  home: P2/06-hypothesis-tests/08-hyt-duality
+  prerequisites: [family-wise-error-rate, p-value]
