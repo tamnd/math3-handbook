@@ -1,0 +1,5 @@
+title: "The first fundamental form: lengths, angles and area"
+budget: 26
+concepts: [first-fundamental-form, metric-coefficients, loxodrome, isometry-of-surfaces, local-isometry, conformal-map-of-surfaces, mercator-projection, equiareal-map, tissot-indicatrix, isothermal-coordinates]
+figures: [g3-ffm-opening, g3-ffm-angles, g3-ffm-loxodrome, g3-ffm-area, g3-ffm-cylinder-unroll, g3-ffm-helicoid-catenoid, g3-ffm-archimedes, g3-ffm-tissot, g3-ffm-stereographic-circles]
+sources: [heath1897, lambert1772, gauss1825, gauss1827, docarmo2016, pressley2010, mathlib2026]

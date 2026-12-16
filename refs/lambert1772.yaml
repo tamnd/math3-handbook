@@ -1,0 +1,12 @@
+key: lambert1772
+type: book
+authors: [Johann Heinrich Lambert]
+title: Anmerkungen und Zusätze zur Entwerfung der Land- und Himmelscharten
+editors: [Albert Wangerin]
+publisher: Wilhelm Engelmann
+address: Leipzig
+series: Ostwalds Klassiker der exakten Wissenschaften 54
+year: 1894
+url: https://archive.org/details/anmerkungenundz00lambgoog
+open: true
+note: In German. First printed in 1772 in the third part of Lambert's Beyträge zum Gebrauche der Mathematik und deren Anwendung (Berlin); the link is the edition of 1894 with notes by Wangerin. Lambert asks for maps on which all angles keep their size and finds the conformal conic projection, with Mercator's and the stereographic projection as its limits. In section 101 he projects the sphere onto a cylinder so that all countries keep their true ratio of size, and in section 103 he finds the equal-area projection with the meridians as straight lines through the pole.

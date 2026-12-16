@@ -1,0 +1,11 @@
+key: gauss1825
+type: article
+authors: [Carl Friedrich Gauss]
+title: "Allgemeine Auflösung der Aufgabe die Theile einer gegebnen Fläche auf einer andern gegebnen Fläche so abzubilden, dass die Abbildung dem Abgebildeten in den kleinsten Theilen ähnlich wird"
+journal: Astronomische Abhandlungen, herausgegeben von H. C. Schumacher
+volume: 3
+year: 1825
+pages: 1-30
+url: https://archive.org/details/philosophicalmax04lond
+open: true
+note: In German. Gauss's answer to the prize question of the Royal Society of Sciences at Copenhagen, dated December 1822; reprinted in the Werke, volume 4, pages 189 to 216. The link is the English translation, General Solution of the Problem to represent the Parts of a given Surface on another given Surface, so that the smallest Parts of the Representation shall be similar to the corresponding Parts of the Surface represented, in the Philosophical Magazine, New Series, volume 4 (1828), pages 104 to 113 and 206 to 215. Article 3 asks that the three quantities of the first fundamental form of one surface be proportional to those of the other, and notes that the representation is an equality when the ratio is 1. Article 5 factors the squared line element with the imaginary unit and finds the general solution as an arbitrary analytic function. The later articles treat the plane, the sphere with Mercator's and the stereographic projection, and the spheroid.

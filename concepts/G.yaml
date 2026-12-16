@@ -1887,3 +1887,93 @@
     vi: []
   home: G2/02-plane-isometries/06-ipl-similarities
   prerequisites: [similarity-transformation, dilation]
+- id: first-fundamental-form
+  term:
+    en: first fundamental form
+    vi: dạng cơ bản thứ nhất
+  forms:
+    en: [first fundamental forms]
+    vi: []
+  home: G3/04-first-fundamental-form/01-ffm-definition
+  prerequisites: [tangent-plane-surface, inner-product, quadratic-form]
+- id: metric-coefficients
+  term:
+    en: coefficients of the first fundamental form
+    vi: các hệ số của dạng cơ bản thứ nhất
+  forms:
+    en: [metric coefficients]
+    vi: []
+  home: G3/04-first-fundamental-form/01-ffm-definition
+  prerequisites: [first-fundamental-form, surface-parametrization]
+- id: loxodrome
+  term:
+    en: loxodrome
+    vi: đường tà hành
+  forms:
+    en: [loxodromes, rhumb line, rhumb lines]
+    vi: []
+  home: G3/04-first-fundamental-form/02-ffm-lengths-angles
+  prerequisites: [metric-coefficients]
+- id: isometry-of-surfaces
+  term:
+    en: isometry of surfaces
+    vi: phép đẳng cự giữa các mặt
+  forms:
+    en: [isometries of surfaces, isometry, isometries]
+    vi: []
+  home: G3/04-first-fundamental-form/04-ffm-isometries
+  prerequisites: [first-fundamental-form, surface-diffeomorphism, differential-of-map]
+- id: local-isometry
+  term:
+    en: local isometry
+    vi: phép đẳng cự địa phương
+  forms:
+    en: [local isometries, locally isometric]
+    vi: []
+  home: G3/04-first-fundamental-form/04-ffm-isometries
+  prerequisites: [isometry-of-surfaces]
+- id: conformal-map-of-surfaces
+  term:
+    en: conformal map of surfaces
+    vi: ánh xạ bảo giác giữa các mặt
+  forms:
+    en: [conformal maps of surfaces, conformal]
+    vi: []
+  home: G3/04-first-fundamental-form/05-ffm-conformal
+  prerequisites: [first-fundamental-form, local-diffeomorphism]
+- id: mercator-projection
+  term:
+    en: Mercator projection
+    vi: phép chiếu Mercator
+  forms:
+    en: [Mercator's projection]
+    vi: []
+  home: G3/04-first-fundamental-form/05-ffm-conformal
+  prerequisites: [conformal-map-of-surfaces, loxodrome]
+- id: equiareal-map
+  term:
+    en: equiareal map
+    vi: ánh xạ bảo toàn diện tích
+  forms:
+    en: [equiareal maps, equiareal]
+    vi: []
+  home: G3/04-first-fundamental-form/05-ffm-conformal
+  prerequisites: [first-fundamental-form, surface-area]
+- id: tissot-indicatrix
+  term:
+    en: Tissot indicatrix
+    vi: chỉ đồ Tissot
+  forms:
+    en: [Tissot's indicatrix, Tissot indicatrices, Tissot's ellipses]
+    vi: []
+  home: G3/04-first-fundamental-form/06-ffm-maps
+  prerequisites: [singular-value, first-fundamental-form]
+- id: isothermal-coordinates
+  term:
+    en: isothermal coordinates
+    vi: tọa độ đẳng nhiệt
+  forms:
+    en: [isothermal chart, isothermal charts]
+    vi: []
+  home: G3/04-first-fundamental-form/06-ffm-maps
+  prerequisites: [conformal-map-of-surfaces, metric-coefficients]
