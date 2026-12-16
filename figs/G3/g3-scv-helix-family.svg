@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="165.88pt" height="143.91pt" viewBox="0 0 165.88 143.91">
 <!-- figure g3-scv-helix-family from figs/G3/g3-scv-helix-family.py, function family; fig:scv-helix-family -->
-<metadata id="m3-figure">{"name": "g3-scv-helix-family", "source": "figs/G3/g3-scv-helix-family.py", "function": "family", "labels": ["fig:scv-helix-family"], "sha256": "0f5458fdcaa970b9ffddc943467df7cb869885e0bb85e4c089931fff926e4de7", "alt": "Five curves in a row, all with curvature 1. The first is a flat unit circle. The next four are helices that get narrower and steeper as the torsion grows from 0.3 to 2."}</metadata>
+<metadata id="m3-figure">{"name": "g3-scv-helix-family", "source": "figs/G3/g3-scv-helix-family.py", "function": "family", "labels": ["fig:scv-helix-family"], "sha256": "9363bd7b2c4130194d6b0621345312cb1fc727f88f391c4c878de6e4802f99af", "alt": "Five curves in a row, all with curvature 1. The first is a flat unit circle. The next four are helices that get narrower and steeper as the torsion grows from 0.3 to 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

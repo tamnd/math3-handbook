@@ -1,0 +1,11 @@
+key: fenchel1929
+type: article
+authors: [Werner Fenchel]
+title: "Über Krümmung und Windung geschlossener Raumkurven"
+journal: Mathematische Annalen
+volume: 101
+year: 1929
+pages: 238-252
+doi: 10.1007/BF01454836
+open: false
+note: In German. Proves that a closed space curve has total curvature at least 2π, with equality only for plane convex curves.

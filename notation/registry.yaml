@@ -2545,6 +2545,9 @@ symbols:
     meaning: Chebyshev's function, the sum of log p over the primes p at most x
     concept: chebyshev-function
     volume: T1
+    local:
+      - scope: G3
+        meaning: an angle function of the unit tangent of a plane curve
   - latex: '\psi(.)'
     meaning: Chebyshev's function, the sum of Lambda(n) over n at most x
     concept: chebyshev-function
@@ -3120,6 +3123,9 @@ symbols:
     meaning: the relative condition number kappa_f(x) of a function f at x
     concept: relative-condition-number
     volume: C1
+    local:
+      - scope: G3
+        meaning: the signed curvature of a plane curve at the parameter s
   # P2 Statistics, Chapter 2
   - latex: '\mathcal{N}_{.}(.)'
     meaning: the normal distribution N_p(mu, Sigma) on R^p with the mean vector mu and the covariance matrix Sigma

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.96pt" height="208.96pt" viewBox="0 0 208.96 208.96">
 <!-- figure g3-scv-spherical from figs/G3/g3-scv-spherical.py, function spherical; fig:scv-spherical -->
-<metadata id="m3-figure">{"name": "g3-scv-spherical", "source": "figs/G3/g3-scv-spherical.py", "function": "spherical", "labels": ["fig:scv-spherical"], "sha256": "902f619a735cd3b743335b4b099e11873eb2e150fa7c2ea1a8af37cf1fd10caa", "alt": "A ball drawn by its outline and its equator. A figure-eight curve runs over its surface. From one point of the curve an arrow goes along the principal normal into the ball, and a second arrow goes from its tip along the binormal and ends at the centre of the ball."}</metadata>
+<metadata id="m3-figure">{"name": "g3-scv-spherical", "source": "figs/G3/g3-scv-spherical.py", "function": "spherical", "labels": ["fig:scv-spherical"], "sha256": "5e14eb0c0ff9798e535024c1c2081b289ca8b4179bd65e5142e76541e80e09dc", "alt": "A ball drawn by its outline and its equator. A figure-eight curve runs over its surface. From one point of the curve an arrow goes along the principal normal into the ball, and a second arrow goes from its tip along the binormal and ends at the centre of the ball."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

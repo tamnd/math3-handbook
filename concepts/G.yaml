@@ -725,3 +725,93 @@
     vi: []
   home: G2/01-hilbert-axioms/07-hax-finite-models
   prerequisites: [incidence-geometry, playfair-axiom, field, prime-field]
+- id: signed-curvature
+  term:
+    en: signed curvature
+    vi: độ cong có dấu
+  forms:
+    en: [signed curvatures]
+    vi: [các độ cong có dấu]
+  home: G3/02-global-plane-curves/01-gpc-signed
+  prerequisites: [unit-speed, curvature]
+- id: angle-function
+  term:
+    en: angle function
+    vi: hàm góc
+  forms:
+    en: [angle functions]
+    vi: [các hàm góc]
+  home: G3/02-global-plane-curves/01-gpc-signed
+  prerequisites: [regular-curve, uniform-continuity]
+- id: rotation-index
+  term:
+    en: rotation index
+    vi: chỉ số quay
+  forms:
+    en: [rotation indices]
+    vi: [các chỉ số quay]
+  home: G3/02-global-plane-curves/02-gpc-rotation-index
+  prerequisites: [angle-function, closed-curve]
+- id: theorem-of-turning-tangents
+  term:
+    en: theorem of turning tangents
+    vi: định lý quay tiếp tuyến
+  forms:
+    en: [Umlaufsatz]
+    vi: [Umlaufsatz]
+  home: G3/02-global-plane-curves/03-gpc-turning-tangents
+  prerequisites: [rotation-index, simple-closed-curve]
+- id: convex-curve
+  term:
+    en: convex curve
+    vi: đường cong lồi
+  forms:
+    en: [convex curves]
+    vi: [các đường cong lồi]
+  home: G3/02-global-plane-curves/04-gpc-convex
+  prerequisites: [simple-closed-curve, convex-set]
+- id: total-curvature-of-curve
+  term:
+    en: total curvature
+    vi: độ cong toàn phần
+  forms:
+    en: [total curvatures]
+    vi: [các độ cong toàn phần]
+  home: G3/02-global-plane-curves/04-gpc-convex
+  prerequisites: [curvature, closed-curve]
+- id: tangent-indicatrix
+  term:
+    en: tangent indicatrix
+    vi: chỉ đồ tiếp tuyến
+  forms:
+    en: [tangent indicatrices]
+    vi: [các chỉ đồ tiếp tuyến]
+  home: G3/02-global-plane-curves/04-gpc-convex
+  prerequisites: [unit-speed, arc-length]
+- id: isoperimetric-inequality
+  term:
+    en: isoperimetric inequality
+    vi: bất đẳng thức đẳng chu
+  forms:
+    en: [isoperimetric inequalities]
+    vi: [các bất đẳng thức đẳng chu]
+  home: G3/02-global-plane-curves/05-gpc-isoperimetric
+  prerequisites: [simple-closed-curve, arc-length, greens-theorem]
+- id: curve-vertex
+  term:
+    en: vertex
+    vi: đỉnh của đường cong
+  forms:
+    en: [vertices]
+    vi: [các đỉnh của đường cong]
+  home: G3/02-global-plane-curves/06-gpc-four-vertex
+  prerequisites: [signed-curvature]
+- id: four-vertex-theorem
+  term:
+    en: four vertex theorem
+    vi: định lý bốn đỉnh
+  forms:
+    en: [four-vertex theorem]
+    vi: [định lý 4 đỉnh]
+  home: G3/02-global-plane-curves/06-gpc-four-vertex
+  prerequisites: [curve-vertex, simple-closed-curve]

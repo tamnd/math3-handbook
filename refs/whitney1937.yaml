@@ -1,0 +1,11 @@
+key: whitney1937
+type: article
+authors: [Hassler Whitney]
+title: On regular closed curves in the plane
+journal: Compositio Mathematica
+volume: 4
+year: 1937
+pages: 276-284
+url: https://www.numdam.org/item/CM_1937__4__276_0/
+open: true
+note: Proves that two regular closed plane curves are regularly homotopic if and only if they have the same rotation number, and computes the rotation number from the crossings of a normal curve.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.88pt" height="176.68pt" viewBox="0 0 357.88 176.68">
 <!-- figure g3-scv-rebuild from figs/G3/g3-scv-rebuild.py, function rebuild_fig; fig:scv-rebuild -->
-<metadata id="m3-figure">{"name": "g3-scv-rebuild", "source": "figs/G3/g3-scv-rebuild.py", "function": "rebuild_fig", "labels": ["fig:scv-rebuild"], "sha256": "57c06b6d8082c21903363c3b51988474417df7a98852049d68deaec38eb93743", "alt": "Two panels. On the left, a long space curve that coils in loops, with dots at equal arc lengths; each stretch between two dots is a moved copy of the one before. On the right, three rising graphs of the drift of the frame against arc length on a logarithmic scale, for three step sizes: the larger the step, the faster the drift grows, up to about 1 for the largest step."}</metadata>
+<metadata id="m3-figure">{"name": "g3-scv-rebuild", "source": "figs/G3/g3-scv-rebuild.py", "function": "rebuild_fig", "labels": ["fig:scv-rebuild"], "sha256": "b1b69bc73e76a7b1830cee99182b281a0f80945f4e8bf8e70dee9f788e70c500", "alt": "Two panels. On the left, a long space curve that coils in loops, with dots at equal arc lengths; each stretch between two dots is a moved copy of the one before. On the right, three rising graphs of the drift of the frame against arc length on a logarithmic scale, for three step sizes: the larger the step, the faster the drift grows, up to about 1 for the largest step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

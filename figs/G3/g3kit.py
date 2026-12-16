@@ -3,6 +3,9 @@
 Curves: the Frenet frame, the curvature and the torsion from the first three derivatives, central differences for
 the derivatives, and the classical Runge-Kutta method for the Frenet system with a repair of the frame by the
 Gram-Schmidt process. These are the methods of examples/G3/frenet (alg:scv-frame and alg:scv-rebuild).
+
+Plane curves: the signed curvature, the rotation index from the turning angles of sampled tangents, and the length
+and the area of a closed polygon, as in examples/G3/planecurve (alg:gpc-rotation-index and alg:gpc-isoperimetric).
 """
 
 import numpy as np
@@ -63,3 +66,37 @@ def rebuild(kappa, tau, L, n, x0=None, fix=True):
             x = repair(x)
         out.append(x)
     return np.array(out)
+
+
+def plane_kappa(g, t, h=1e-4):
+    """The signed curvature det(g', g'')/|g'|^3 of the plane curve g at t, by central differences."""
+    p1, p0, m1 = (np.asarray(g(t + k * h), float) for k in (1, 0, -1))
+    d1 = (p1 - m1) / (2 * h)
+    d2 = (p1 - 2 * p0 + m1) / h ** 2
+    return float(d1[0] * d2[1] - d1[1] * d2[0]) / float(np.hypot(*d1)) ** 3
+
+
+def turning(vs):
+    """The turning angles in (-pi, pi] from each vector of the closed list vs to the next one."""
+    vs = np.asarray(vs, float)
+    a, b = vs, np.roll(vs, -1, axis=0)
+    return np.arctan2(a[:, 0] * b[:, 1] - a[:, 1] * b[:, 0], (a * b).sum(axis=1))
+
+
+def rotation_index(g, a, b, n=4000, h=1e-5):
+    """The rotation index of the closed curve g on [a, b], from n sampled tangent vectors."""
+    ts = np.linspace(a, b, n, endpoint=False)
+    vs = [(np.asarray(g(t + h), float) - np.asarray(g(t - h), float)) for t in ts]
+    return turning(vs).sum() / (2 * np.pi)
+
+
+def poly_length(pts):
+    """The length of the closed polygon through pts."""
+    pts = np.asarray(pts, float)
+    return float(np.linalg.norm(np.roll(pts, -1, axis=0) - pts, axis=1).sum())
+
+
+def poly_area(pts):
+    """The signed area of the closed polygon through pts, positive when it runs counterclockwise."""
+    x, y = np.asarray(pts, float).T
+    return float((x * np.roll(y, -1) - np.roll(x, -1) * y).sum() / 2)

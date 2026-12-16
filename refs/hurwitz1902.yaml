@@ -1,0 +1,12 @@
+key: hurwitz1902
+type: article
+authors: [Adolf Hurwitz]
+title: "Sur quelques applications géométriques des séries de Fourier"
+journal: Annales scientifiques de l'École Normale Supérieure, 3e série
+volume: 19
+year: 1902
+pages: 357-408
+doi: 10.24033/asens.514
+url: https://www.numdam.org/item/ASENS_1902_3_19__357_0/
+open: true
+note: In French. Proves the isoperimetric inequality with Fourier series, first for convex curves and then for all rectifiable closed curves.

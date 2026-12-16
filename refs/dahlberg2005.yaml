@@ -1,0 +1,12 @@
+key: dahlberg2005
+type: article
+authors: [Björn Dahlberg]
+title: The converse of the four vertex theorem
+journal: Proceedings of the American Mathematical Society
+volume: 133
+number: 7
+year: 2005
+pages: 2131-2135
+doi: 10.1090/S0002-9939-05-07788-9
+open: false
+note: Proves that every continuous function on the circle with at least two local maxima and two local minima is the curvature of a simple closed curve.
