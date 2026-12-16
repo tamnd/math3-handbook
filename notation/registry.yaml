@@ -2992,6 +2992,23 @@ symbols:
     meaning: the number of monic irreducible polynomials of degree n over F_p, as N_p(n)
     concept: irreducible-count
     volume: A4
+  # A4 Rings, Chapter 8
+  - latex: '\operatorname{Hom}_{.}(., .)'
+    meaning: the module of the homomorphisms of R-modules from M to N, as Hom_R(M, N)
+    concept: module-homomorphism
+    volume: A4
+  - latex: '\operatorname{Ann}(.)'
+    meaning: the annihilator of an element or a module, the scalars r with r m = 0
+    concept: torsion-element
+    volume: A4
+  - latex: '._{\mathrm{tors}}'
+    meaning: the torsion submodule of a module M over a domain, the set of its torsion elements
+    concept: torsion-element
+    volume: A4
+  - latex: '\operatorname{coker} .'
+    meaning: the cokernel of a module homomorphism, the quotient of its target by its image
+    concept: module-homomorphism
+    volume: A4
   # F3 Set Theory, Chapter 4
   - latex: '\operatorname{pred}_{.}(.)'
     meaning: the set of the predecessors of x under a relation R

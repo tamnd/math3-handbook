@@ -3212,3 +3212,105 @@
   home: A4/07-chinese-remainder-rings/02-rcrt-theorem
   prerequisites: [coprime-ideals, product-ring, quotient-ring, chinese-remainder-theorem]
   mathlib: Ideal.quotientInfRingEquivPiQuotient
+# A4 Rings, Chapter 8: Modules and their homomorphisms.
+- id: module
+  term:
+    en: module
+    vi: môđun
+  forms:
+    en: [modules]
+  home: A4/08-modules/01-modh-modules
+  prerequisites: [commutative-ring, abelian-group]
+  mathlib: Module
+- id: module-homomorphism
+  term:
+    en: module homomorphism
+    vi: đồng cấu môđun
+  forms:
+    en: [module homomorphisms]
+  home: A4/08-modules/01-modh-modules
+  prerequisites: [module]
+  mathlib: LinearMap
+- id: submodule
+  term:
+    en: submodule
+    vi: môđun con
+  forms:
+    en: [submodules]
+  home: A4/08-modules/02-modh-submodules
+  prerequisites: [module]
+  mathlib: Submodule
+- id: cyclic-module
+  term:
+    en: cyclic module
+    vi: môđun cyclic
+  forms:
+    en: [cyclic modules]
+  home: A4/08-modules/02-modh-submodules
+  prerequisites: [submodule]
+- id: quotient-module
+  term:
+    en: quotient module
+    vi: môđun thương
+  forms:
+    en: [quotient modules]
+  home: A4/08-modules/02-modh-submodules
+  prerequisites: [submodule, quotient-group]
+- id: module-direct-sum
+  term:
+    en: direct sum of modules
+    vi: tổng trực tiếp của các môđun
+  forms:
+    en: [direct sums of modules]
+  home: A4/08-modules/04-modh-direct-sums
+  prerequisites: [module]
+  mathlib: DirectSum
+- id: free-module
+  term:
+    en: free module
+    vi: môđun tự do
+  forms:
+    en: [free modules]
+  home: A4/08-modules/05-modh-free
+  prerequisites: [module, basis]
+  mathlib: Module.Free
+- id: module-rank
+  term:
+    en: rank of a free module
+    vi: hạng của môđun tự do
+  home: A4/08-modules/05-modh-free
+  prerequisites: [free-module, maximal-ideal]
+  mathlib: Module.rank
+- id: split-exact-sequence
+  term:
+    en: split exact sequence
+    vi: dãy khớp chẻ ra
+  forms:
+    en: [split exact sequences]
+  home: A4/08-modules/06-modh-exact
+  prerequisites: [short-exact-sequence, module-homomorphism]
+- id: torsion-element
+  term:
+    en: torsion element of a module
+    vi: phần tử xoắn của môđun
+  forms:
+    en: [torsion elements of a module]
+  home: A4/08-modules/07-modh-torsion
+  prerequisites: [module, integral-domain]
+- id: torsion-module
+  term:
+    en: torsion module
+    vi: môđun xoắn
+  forms:
+    en: [torsion modules]
+  home: A4/08-modules/07-modh-torsion
+  prerequisites: [torsion-element]
+  mathlib: Module.IsTorsion
+- id: module-presentation
+  term:
+    en: presentation matrix
+    vi: ma trận biểu diễn
+  forms:
+    en: [presentation matrices]
+  home: A4/08-modules/08-modh-presentations
+  prerequisites: [free-module, quotient-module, matrix]

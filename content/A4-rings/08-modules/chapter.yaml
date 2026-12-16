@@ -1,0 +1,5 @@
+title: Modules and their homomorphisms
+budget: 32
+concepts: [module, module-homomorphism, submodule, cyclic-module, quotient-module, module-direct-sum, free-module, module-rank, split-exact-sequence, torsion-element, torsion-module, module-presentation]
+figures: [a4-modh-opening, a4-modh-operator, a4-modh-z-module, a4-modh-quotient, a4-modh-hom-zm-zn, a4-modh-direct-sum, a4-modh-q-not-free, a4-modh-exact, a4-modh-split, a4-modh-presentation]
+sources: [dedekind1996, noether1927, dummitfoote2004]
