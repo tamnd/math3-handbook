@@ -3444,6 +3444,11 @@ symbols:
   - latex: '\mathbb{R}_{\ell}^2'
     meaning: the Sorgenfrey plane, the product of two copies of the Sorgenfrey line
     volume: G1
+  # G1 Topology, Chapter 7
+  - latex: '\operatorname{supp} f'
+    meaning: the support of a function f, the closure of the set where f is not 0
+    concept: function-support
+    volume: G1
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space

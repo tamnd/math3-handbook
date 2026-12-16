@@ -1135,6 +1135,47 @@
     vi: [mặt phẳng Niemytzki]
   home: G1/06-countability-separation/04-sax-products
   prerequisites: [topology-basis, regular-space, normal-space]
+# G1 Topology, Chapter 7: The Urysohn lemma and the Tietze extension theorem.
+- id: function-support
+  term:
+    en: support
+    vi: giá
+  forms:
+    en: [support of a function, supports]
+    vi: [giá của hàm]
+  home: G1/07-urysohn-tietze/04-ury-partitions
+  prerequisites: [top-closure, top-continuous-map]
+  mathlib: tsupport
+- id: partition-of-unity
+  term:
+    en: partition of unity
+    vi: phân hoạch đơn vị
+  forms:
+    en: [partitions of unity]
+    vi: [phân hoạch của đơn vị]
+  home: G1/07-urysohn-tietze/04-ury-partitions
+  prerequisites: [function-support, open-cover, normal-space]
+  mathlib: PartitionOfUnity
+- id: topological-manifold
+  term:
+    en: topological manifold
+    vi: đa tạp tô pô
+  forms:
+    en: [topological manifolds, manifold, manifolds, chart, charts]
+    vi: [đa tạp, bản đồ]
+  home: G1/07-urysohn-tietze/04-ury-partitions
+  prerequisites: [hausdorff-space, second-countable, top-homeomorphism]
+  mathlib: ChartedSpace
+- id: completely-regular-space
+  term:
+    en: completely regular space
+    vi: không gian chính quy hoàn toàn
+  forms:
+    en: [completely regular, completely regular spaces, Tychonoff space, Tychonoff spaces]
+    vi: [chính quy hoàn toàn, không gian Tychonoff]
+  home: G1/07-urysohn-tietze/05-ury-completely-regular
+  prerequisites: [t1-space, top-continuous-map, regular-space]
+  mathlib: T35Space
 # G2 Classical Geometry, Chapter 8: The projective plane.
 - id: point-at-infinity
   term:

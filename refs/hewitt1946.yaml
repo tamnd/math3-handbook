@@ -1,0 +1,12 @@
+key: hewitt1946
+type: article
+authors: [Edwin Hewitt]
+title: On two problems of Urysohn
+journal: Annals of Mathematics
+volume: 47
+number: 3
+year: 1946
+pages: 503-509
+doi: 10.2307/1969089
+open: false
+note: Answers two questions of Urysohn's paper of 1925. Hewitt builds regular spaces on which each continuous real function is constant, so regular spaces need not be completely regular, and a countable connected space in which two points have disjoint closed neighbourhoods.
