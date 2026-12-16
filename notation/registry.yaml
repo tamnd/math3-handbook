@@ -3410,3 +3410,19 @@ symbols:
   - latex: '\mathbb{R}_{\ell}^2'
     meaning: the Sorgenfrey plane, the product of two copies of the Sorgenfrey line
     volume: G1
+  - latex: '\mathbf{P}(.)'
+    meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
+    concept: projective-space
+    volume: G2
+  - latex: '\mathbf{P}^2(.)'
+    meaning: the projective plane over a field F, the projective space of F^3
+    concept: projective-plane
+    volume: G2
+  - latex: '[. : . : .]'
+    meaning: the point of the projective plane spanned by the nonzero vector (x, y, z), in homogeneous coordinates
+    concept: projective-space
+    volume: G2
+  - latex: '\mathbb{RP}^2'
+    meaning: the real projective plane, the projective space of R^3
+    concept: projective-plane
+    volume: G2

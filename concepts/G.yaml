@@ -894,3 +894,113 @@
     vi: [mặt phẳng Niemytzki]
   home: G1/06-countability-separation/04-sax-products
   prerequisites: [topology-basis, regular-space, normal-space]
+# G2 Classical Geometry, Chapter 8: The projective plane.
+- id: point-at-infinity
+  term:
+    en: point at infinity
+    vi: điểm ở vô cực
+  forms:
+    en: [points at infinity]
+    vi: [các điểm ở vô cực]
+  home: G2/08-projective-plane/01-rpp-perspective
+  prerequisites: [incidence-geometry, finite-affine-plane]
+- id: line-at-infinity
+  term:
+    en: line at infinity
+    vi: đường thẳng ở vô cực
+  forms:
+    en: []
+    vi: []
+  home: G2/08-projective-plane/01-rpp-perspective
+  prerequisites: [point-at-infinity]
+- id: projective-space
+  term:
+    en: projective space
+    vi: không gian xạ ảnh
+  forms:
+    en: [projective spaces]
+    vi: []
+  home: G2/08-projective-plane/02-rpp-homogeneous
+  prerequisites: [vector-space, subspace, dimension]
+  mathlib: Projectivization
+- id: affine-chart
+  term:
+    en: affine chart
+    vi: bản đồ afin
+  forms:
+    en: [affine charts]
+    vi: []
+  home: G2/08-projective-plane/02-rpp-homogeneous
+  prerequisites: [projective-space, homogeneous-coordinates, line-at-infinity]
+- id: projective-plane
+  term:
+    en: projective plane
+    vi: mặt phẳng xạ ảnh
+  forms:
+    en: [projective planes]
+    vi: [các mặt phẳng xạ ảnh]
+  home: G2/08-projective-plane/03-rpp-axioms
+  prerequisites: [incidence-geometry, projective-space]
+- id: finite-projective-plane
+  term:
+    en: finite projective plane
+    vi: mặt phẳng xạ ảnh hữu hạn
+  forms:
+    en: [finite projective planes]
+    vi: []
+  home: G2/08-projective-plane/03-rpp-axioms
+  prerequisites: [projective-plane]
+- id: order-of-projective-plane
+  term:
+    en: order of a projective plane
+    vi: cấp của mặt phẳng xạ ảnh
+  forms:
+    en: []
+    vi: []
+  home: G2/08-projective-plane/03-rpp-axioms
+  prerequisites: [finite-projective-plane]
+- id: fano-plane
+  term:
+    en: Fano plane
+    vi: mặt phẳng Fano
+  forms:
+    en: []
+    vi: []
+  home: G2/08-projective-plane/03-rpp-axioms
+  prerequisites: [finite-projective-plane, prime-field]
+- id: projective-duality
+  term:
+    en: projective duality
+    vi: đối ngẫu xạ ảnh
+  forms:
+    en: [principle of duality]
+    vi: [nguyên lý đối ngẫu]
+  home: G2/08-projective-plane/04-rpp-duality
+  prerequisites: [projective-plane]
+- id: desargues-theorem
+  term:
+    en: Desargues's theorem
+    vi: định lý Desargues
+  forms:
+    en: [theorem of Desargues]
+    vi: []
+  home: G2/08-projective-plane/05-rpp-desargues-pappus
+  prerequisites: [projective-plane, determinant]
+- id: desarguesian-plane
+  term:
+    en: Desarguesian plane
+    vi: mặt phẳng Desargues
+  forms:
+    en: [Desarguesian planes]
+    vi: []
+  home: G2/08-projective-plane/05-rpp-desargues-pappus
+  prerequisites: [desargues-theorem]
+- id: pappus-theorem
+  term:
+    en: Pappus's theorem
+    vi: định lý Pappus
+  forms:
+    en: [theorem of Pappus]
+    vi: []
+  home: G2/08-projective-plane/05-rpp-desargues-pappus
+  prerequisites: [projective-plane, field]

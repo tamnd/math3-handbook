@@ -1,0 +1,11 @@
+key: stillwell2005
+type: book
+authors: [John Stillwell]
+title: The Four Pillars of Geometry
+publisher: Springer
+series: Undergraduate Texts in Mathematics
+year: 2005
+isbn: 978-0-387-25530-9
+doi: 10.1007/0-387-29052-4
+open: false
+note: Geometry from four points of view, namely constructions, linear algebra, projective geometry and transformation groups. Chapters 5 and 6 build the projective plane, prove the theorems of Pappus and Desargues, and give the arithmetic of the plane from these theorems.

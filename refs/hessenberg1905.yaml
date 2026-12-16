@@ -1,0 +1,12 @@
+key: hessenberg1905
+type: article
+authors: [Gerhard Hessenberg]
+title: Beweis des Desarguesschen Satzes aus dem Pascalschen
+journal: Mathematische Annalen
+volume: 61
+number: 2
+year: 1905
+pages: 161-172
+doi: 10.1007/BF01457558
+open: false
+note: In German. Proves that a projective plane in which the theorem of Pappus holds also satisfies the theorem of Desargues. The paper calls the theorem of Pappus the theorem of Pascal, after the case of a conic that splits into two lines.

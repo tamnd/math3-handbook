@@ -1,0 +1,12 @@
+key: lam1991
+type: article
+authors: [Clement W. H. Lam]
+title: The Search for a Finite Projective Plane of Order 10
+journal: The American Mathematical Monthly
+volume: 98
+number: 4
+year: 1991
+pages: 305-318
+doi: 10.1080/00029890.1991.12000759
+open: false
+note: The story of the computer search that showed that no projective plane of order 10 exists. The search reduces the question to codes and ran for several years on a supercomputer.
