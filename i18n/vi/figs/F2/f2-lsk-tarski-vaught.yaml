@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-lsk-tarski-vaught.py in Vietnamese.
+'witnesses of': 'các nhân chứng của'
+'$\text{one witness in } A\text{: the test passes}$': '$\text{một nhân chứng trong } A\text{: tiêu chuẩn đạt}$'
+'$\text{no witness in } \mathbb{N}\text{: the test fails}$': '$\text{không nhân chứng nào trong } \mathbb{N}\text{: tiêu chuẩn không đạt}$'

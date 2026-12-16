@@ -1,0 +1,9 @@
+title: "Tính compact và các định lý Löwenheim-Skolem"
+budget: 32
+concepts: [compactness-theorem, nonstandard-model, ultraproduct, los-theorem, elementary-equivalence, elementary-substructure, tarski-vaught-test, elementary-embedding, skolem-function, lowenheim-skolem-theorem]
+figures: [f2-lsk-opening, f2-lsk-finite-models, f2-lsk-ultraproduct, f2-lsk-los-step, f2-lsk-elementary-chain, f2-lsk-tarski-vaught, f2-lsk-skolem-hull, f2-lsk-sizes, f2-lsk-limits]
+sources: [godel1930, lowenheim1915, skolem1934, los1955, lindstrom1969, ebbinghaus2021, enderton2001, vandalen2013]
+source: content/F2-logic/08-compactness-lowenheim-skolem/chapter.yaml
+source_hash: "8a74c7e7"
+translator: agent
+reviewed_by: ""

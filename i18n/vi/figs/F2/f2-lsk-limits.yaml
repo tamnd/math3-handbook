@@ -1,0 +1,11 @@
+# The labels of figs/F2/f2-lsk-limits.py in Vietnamese.
+'property': 'tính chất'
+'new sentences': 'các câu mới'
+'model of a finite part': 'mô hình của một phần hữu hạn'
+'$\text{finite}$': '$\text{hữu hạn}$'
+'$\text{a set with } m \text{ elements}$': '$\text{một tập có } m \text{ phần tử}$'
+'$\text{well-order}$': '$\text{thứ tự tốt}$'
+'$\text{connected graph}$': '$\text{đồ thị liên thông}$'
+'$\delta_n\text{: no walk of length } n \text{ from } c \text{ to } d$': '$\delta_n\text{: không có lối đi độ dài } n \text{ từ } c \text{ tới } d$'
+'$\text{a path of } m + 2 \text{ vertices}$': '$\text{một đường đi có } m + 2 \text{ đỉnh}$'
+'$\text{standard } \mathbb{N}$': '$\mathbb{N} \text{ chuẩn}$'
