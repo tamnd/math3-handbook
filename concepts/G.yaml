@@ -1263,6 +1263,26 @@
     vi: [các lưới phổ dụng]
   home: G1/08-filters-nets/05-fil-ultrafilters
   prerequisites: [top-net, set-ultrafilter]
+# G1 Topology, Chapter 9: Tychonoff's theorem.
+- id: cantor-cube
+  term:
+    en: Cantor cube
+    vi: khối lập phương Cantor
+  forms:
+    en: [Cantor cubes]
+    vi: [các khối lập phương Cantor]
+  home: G1/09-tychonoff/04-tych-uses
+  prerequisites: [product-topology, discrete-topology]
+- id: stone-cech-compactification
+  term:
+    en: Stone-Čech compactification
+    vi: compact hóa Stone-Čech
+  forms:
+    en: [Stone-Čech compactifications, Stone-Cech compactification]
+    vi: [các compact hóa Stone-Čech]
+  home: G1/09-tychonoff/05-tych-stone-cech
+  prerequisites: [completely-regular-space, top-compact-space, hausdorff-space]
+  mathlib: StoneCech
 # G2 Classical Geometry, Chapter 8: The projective plane.
 - id: point-at-infinity
   term:

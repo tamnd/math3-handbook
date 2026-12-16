@@ -1,0 +1,5 @@
+title: Tychonoff's theorem
+budget: 24
+concepts: [cantor-cube, stone-cech-compactification]
+figures: [g1-tych-opening, g1-tych-tube, g1-tych-projections, g1-tych-proof-map, g1-tych-kelley, g1-tych-cantor-cube, g1-tych-colouring, g1-tych-beta-n]
+sources: [tychonoff1930, tychonoff1935, cech1937, stone1937, cartan1937, alexander1939, kelley1950, kelley1950conv, debruijn1951, munkres2000, engelking1989, mathlib2026]
