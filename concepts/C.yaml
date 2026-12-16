@@ -489,54 +489,71 @@
 - id: forward-substitution
   term:
     en: forward substitution
+    vi: thế xuôi
+  forms:
+    vi: [phép thế xuôi]
   home: C1/07-direct-methods/01-dls-lu
   prerequisites: [lu-factorization]
 - id: pivot-growth-factor
   term:
     en: pivot growth factor
+    vi: hệ số tăng trưởng trụ
   forms:
     en: [growth factor of elimination]
+    vi: [hệ số tăng trưởng]
   home: C1/07-direct-methods/02-dls-pivoting
   prerequisites: [partial-pivoting]
 - id: complete-pivoting
   term:
     en: complete pivoting
+    vi: chọn trụ toàn phần
   home: C1/07-direct-methods/02-dls-pivoting
   prerequisites: [partial-pivoting]
 - id: iterative-refinement
   term:
     en: iterative refinement
+    vi: tinh chỉnh lặp
+  forms:
+    vi: [phép tinh chỉnh lặp]
   home: C1/07-direct-methods/04-dls-refinement
   prerequisites: [lu-factorization, backward-error]
 - id: band-matrix
   term:
     en: band matrix
+    vi: ma trận băng
   forms:
     en: [band matrices, banded matrix, bandwidth]
+    vi: [độ rộng băng]
   home: C1/07-direct-methods/05-dls-band
   prerequisites: [lu-factorization]
 - id: tridiagonal-matrix
   term:
     en: tridiagonal matrix
+    vi: ma trận ba đường chéo
   forms:
     en: [tridiagonal matrices, tridiagonal]
+    vi: [ba đường chéo]
   home: C1/07-direct-methods/05-dls-band
   prerequisites: [band-matrix]
 - id: thomas-algorithm
   term:
     en: Thomas algorithm
+    vi: thuật toán Thomas
   home: C1/07-direct-methods/05-dls-band
   prerequisites: [tridiagonal-matrix]
 - id: strictly-diagonally-dominant
   term:
     en: strictly diagonally dominant
+    vi: chéo trội ngặt
   forms:
     en: [diagonally dominant]
+    vi: [chéo trội]
   home: C1/07-direct-methods/05-dls-band
   prerequisites: [gaussian-elimination]
 - id: sparse-matrix
   term:
     en: sparse matrix
+    vi: ma trận thưa
   forms:
     en: [sparse matrices, sparse]
   home: C1/07-direct-methods/06-dls-sparse
@@ -544,6 +561,9 @@
 - id: fill-in
   term:
     en: fill-in
+    vi: phần tử lấp đầy
+  forms:
+    vi: [lấp đầy, phần lấp đầy]
   home: C1/07-direct-methods/06-dls-sparse
   prerequisites: [sparse-matrix, lu-factorization]
 # Chapter 8 Iterative methods for linear systems
