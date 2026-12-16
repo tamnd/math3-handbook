@@ -1,7 +1,7 @@
 ---
 title: Định lý Erdős-Szekeres
 source: content/D1-discrete-mathematics/04-pigeonhole/05-erdos-szekeres.md
-source_hash: "5138d212"
+source_hash: "071088a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Dãy $a_1, \dots, a_N$ là *tăng* nếu $a_1 < a_2 < \dots < a_N$ và là *gi�
 
 ::: theorem thm:erdos-szekeres (Định lý Erdős-Szekeres)
 Cho $r, s \ge 1$ là các số nguyên. Mọi dãy gồm $rs + 1$ số thực đôi một khác nhau đều có một dãy con tăng độ dài $r + 1$ hoặc một dãy con giảm độ dài $s + 1$.
+:::
+
+::: lean thm:erdos-szekeres
 :::
 
 Đây là **định lý Erdős-Szekeres**. Chứng minh ngắn dưới đây là của Seidenberg [@seidenberg1959]. Nó gán cho mỗi số hạng một nhãn, và các nhãn đóng vai trò bồ câu.

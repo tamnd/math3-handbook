@@ -1,7 +1,7 @@
 ---
 title: Dạng tổng quát
 source: content/D1-discrete-mathematics/04-pigeonhole/02-general-form.md
-source_hash: "df115723"
+source_hash: "5a0837e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $f \colon A \to B$ là một hàm giữa các tập hữu hạn, với $\lve
 
 ::: proof
 Như trong chứng minh của @thm:pigeonhole, các thớ $A_b$ thỏa mãn $m = \sum_{b \in B} \lvert A_b \rvert$. Giả sử mỗi thớ có $\lvert A_b \rvert \le \lceil m/n \rceil - 1$. Vì $\lceil m/n \rceil - 1 < m/n$, mỗi $\lvert A_b \rvert < m/n$, nên tổng của $n$ thớ nhỏ hơn $n \cdot m/n = m$. Điều này mâu thuẫn với $m = \sum_b \lvert A_b \rvert$. Vậy có một thớ với $\lvert A_b \rvert \ge \lceil m/n \rceil$.
+:::
+
+::: lean thm:pigeonhole-general
 :::
 
 Phát biểu vừa chứng minh là **nguyên lý chuồng bồ câu tổng quát**. Với $m = n + 1$, nó cho $\lceil (n+1)/n \rceil = 2$, tức là @thm:pigeonhole. Chặn này là tốt nhất: viết $m = qn + r$ với $0 \le r < n$, rồi xếp $q + 1$ vật vào $r$ hộp và $q$ vật vào mỗi hộp trong $n - r$ hộp còn lại. Khi đó không hộp nào chứa nhiều hơn $\lceil m/n \rceil$ vật, vì $\lceil m/n \rceil$ bằng $q + 1$ khi $r > 0$ và bằng $q$ khi $r = 0$.

@@ -18,6 +18,9 @@ Let $f \colon A \to B$ be a function between finite sets, with $\lvert A \rvert 
 As in the proof of @thm:pigeonhole, the fibers $A_b$ satisfy $m = \sum_{b \in B} \lvert A_b \rvert$. Suppose that each fiber had $\lvert A_b \rvert \le \lceil m/n \rceil - 1$. Since $\lceil m/n \rceil - 1 < m/n$, each $\lvert A_b \rvert < m/n$, and the sum of the $n$ fibers would be less than $n \cdot m/n = m$. This contradicts $m = \sum_b \lvert A_b \rvert$. So some fiber has $\lvert A_b \rvert \ge \lceil m/n \rceil$.
 :::
 
+::: lean thm:pigeonhole-general
+:::
+
 The statement this proves is the **general pigeonhole principle**. For $m = n + 1$ it gives $\lceil (n+1)/n \rceil = 2$, which is @thm:pigeonhole. The bound is sharp: write $m = qn + r$ with $0 \le r < n$, and put $q + 1$ objects into $r$ of the boxes and $q$ objects into the other $n - r$. Then no box holds more than $\lceil m/n \rceil$ objects, since $\lceil m/n \rceil$ is $q + 1$ when $r > 0$ and $q$ when $r = 0$.
 
 The proof used one idea, the average. The $n$ numbers $\lvert A_b \rvert$ have the average $m/n$, and some number is at least the average. This holds for real numbers too.

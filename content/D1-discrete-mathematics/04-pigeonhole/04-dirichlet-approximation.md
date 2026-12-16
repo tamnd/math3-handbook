@@ -13,6 +13,9 @@ Let $\alpha$ be a real number and $n \ge 1$ an integer. Then there are integers 
 $$ \lvert q\alpha - p \rvert \le \frac{1}{n + 1} . $$ {#eq:pig-dirichlet}
 :::
 
+::: lean thm:dirichlet-approximation
+:::
+
 This is **Dirichlet's approximation theorem**. The proof puts $n + 2$ numbers into $n + 1$ boxes.
 
 ::: proof

@@ -1,7 +1,7 @@
 ---
 title: Nguyên lý chuồng bồ câu vô hạn
 source: content/D1-discrete-mathematics/04-pigeonhole/06-infinite-pigeonhole.md
-source_hash: "643a7fc3"
+source_hash: "297ef882"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: theorem thm:pigeonhole-infinite (Nguyên lý chuồng bồ câu vô hạn)
 Cho $A$ là một [[infinite-set|tập vô hạn]], $B$ là một tập [[finite-set|hữu hạn]], và $f : A \to B$ là một hàm. Khi đó có một thớ $f^{-1}(b)$ với $b \in B$ là tập vô hạn.
+:::
+
+::: lean thm:pigeonhole-infinite
 :::
 
 Đây là **nguyên lý chuồng bồ câu vô hạn**. Nói cách khác: hợp của hữu hạn tập hữu hạn là một tập hữu hạn.

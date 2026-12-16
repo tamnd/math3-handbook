@@ -1,7 +1,7 @@
 ---
 title: Định lý xấp xỉ Dirichlet
 source: content/D1-discrete-mathematics/04-pigeonhole/04-dirichlet-approximation.md
-source_hash: "ebca2b34"
+source_hash: "ac93cac0"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ cho phần thập phân của $k\alpha$. Nó nằm trong $[0, 1)$, và $k\alpha 
 ::: theorem thm:dirichlet-approximation (Định lý xấp xỉ Dirichlet)
 Cho $\alpha$ là một số thực và $n \ge 1$ là một số nguyên. Khi đó có các số nguyên $p$ và $q$ với $1 \le q \le n$ và
 $$ \lvert q\alpha - p \rvert \le \frac{1}{n + 1} . $$ {#eq:pig-dirichlet}
+:::
+
+::: lean thm:dirichlet-approximation
 :::
 
 Đây là **định lý xấp xỉ Dirichlet**. Chứng minh xếp $n + 2$ số vào $n + 1$ hộp.

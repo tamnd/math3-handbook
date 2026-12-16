@@ -14,6 +14,9 @@ $$ \lvert A \rvert = \sum_{b \in B} \lvert A_b \rvert . $$
 If each box held at most one object, the sum would be at most $\lvert B \rvert$, which is less than $\lvert A \rvert$. So some $A_b$ has two elements $a \ne a'$, and $f(a) = f(a') = b$.
 :::
 
+::: lean thm:pigeonhole
+:::
+
 The sets $A_b$ are the fibers of $f$, and the identity $\lvert A \rvert = \sum_b \lvert A_b \rvert$ is the source of all forms of the principle in this chapter. In the contrapositive form, the theorem says that an [[injective]] function $f \colon A \to B$ between finite sets forces $\lvert A \rvert \le \lvert B \rvert$. Mathlib states the theorem as `Fintype.exists_ne_map_eq_of_card_lt`.
 
 The principle tells us that some box holds two objects. It does not tell us which box, and it gives no way to find it except to look. This is its strength and its limit: it proves existence by counting only, so it applies when we know nothing about the function except the sizes of the two sets.

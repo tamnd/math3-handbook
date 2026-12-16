@@ -8,6 +8,9 @@ Put infinitely many objects into finitely many boxes. Then some box gets infinit
 Let $A$ be an [[infinite-set|infinite set]], $B$ a [[finite-set|finite]] set, and $f : A \to B$ a function. Then some fiber $f^{-1}(b)$ with $b \in B$ is infinite.
 :::
 
+::: lean thm:pigeonhole-infinite
+:::
+
 This is the **infinite pigeonhole principle**. In other words: a finite union of finite sets is finite.
 
 ::: proof

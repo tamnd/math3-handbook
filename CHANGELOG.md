@@ -76,3 +76,4 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - `EDITION` pins math3-lean v0.2.10 (commit `48f86a9d6aa2021c430cb91ba0efd6cfae2535c2`), which adds D1 Chapters 2 to 5 and the fix of the D1 product rule, and `lean/book.json` is the `book.json` of that release.
 - D1 Chapter 2 has its `::: lean` boxes, for the 16 ties that math3-lean v0.2.10 adds.
 - D1 Chapter 3 has its `::: lean` boxes, for the 19 ties that math3-lean v0.2.10 adds.
+- D1 Chapter 4 has its `::: lean` boxes, for the 15 ties that math3-lean v0.2.10 adds.

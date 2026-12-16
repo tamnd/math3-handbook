@@ -1,7 +1,7 @@
 ---
 title: Các ứng dụng kinh điển
 source: content/D1-discrete-mathematics/04-pigeonhole/03-classic-uses.md
-source_hash: "5f7e037e"
+source_hash: "069c2b58"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $a_1, \dots, a_n$ là các số nguyên. Khi đó có các chỉ số $0 \le
 
 ::: proof
 Đặt $s_0 = 0$ và $s_k = a_1 + \dots + a_k$ với $1 \le k \le n$. Đây là $n + 1$ số nguyên, và có $n$ số dư khi chia cho $n$. Theo @ex:pig-remainders, có hai số trong đó, $s_i$ và $s_j$ với $i < j$, có hiệu chia hết cho $n$. Hiệu đó là $s_j - s_i = a_{i+1} + \dots + a_j$.
+:::
+
+::: lean prop:pig-block-sum
 :::
 
 Với dãy $3, 5, 1, 4, 2$ và $n = 5$, các tổng riêng là $0, 3, 8, 9, 13, 15$, với các số dư $0, 3, 3, 4, 3, 0$. Cặp $s_1, s_2$ cho khối $a_2 = 5$, và cặp $s_0, s_5$ cho toàn bộ tổng 15. Chứng minh không chọn hộp cho chính các số $a_k$, vì chúng có thể đều có số dư 1. Nó chọn hộp cho các tổng riêng, và đó chính là ý tưởng.

@@ -1,7 +1,7 @@
 ---
 title: Nguyên lý
 source: content/D1-discrete-mathematics/04-pigeonhole/01-the-principle.md
-source_hash: "757e524a"
+source_hash: "49352106"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $A$ và $B$ là các tập hữu hạn với $\lvert A \rvert > \lvert B \rv
 Với mỗi $b \in B$, đặt $A_b = \{a \in A \mid f(a) = b\}$ là tập các vật trong hộp $b$. Mỗi $a \in A$ thuộc đúng một tập $A_b$, cụ thể là $A_{f(a)}$, nên các tập $A_b$ đôi một rời nhau và hợp của chúng là $A$. Theo quy tắc cộng @thm:sum-rule,
 $$ \lvert A \rvert = \sum_{b \in B} \lvert A_b \rvert . $$
 Nếu mỗi hộp chứa nhiều nhất một vật, thì tổng không vượt quá $\lvert B \rvert$, một số nhỏ hơn $\lvert A \rvert$. Vậy có một tập $A_b$ chứa hai phần tử $a \ne a'$, và $f(a) = f(a') = b$.
+:::
+
+::: lean thm:pigeonhole
 :::
 
 Các tập $A_b$ là các thớ của $f$, và đẳng thức $\lvert A \rvert = \sum_b \lvert A_b \rvert$ là nguồn gốc của mọi dạng của nguyên lý trong chương này. Ở dạng phản đảo, định lý nói rằng nếu có một hàm [[injective]] $f \colon A \to B$ giữa các tập hữu hạn thì $\lvert A \rvert \le \lvert B \rvert$. Mathlib phát biểu định lý này là `Fintype.exists_ne_map_eq_of_card_lt`.

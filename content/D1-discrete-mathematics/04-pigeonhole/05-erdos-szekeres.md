@@ -10,6 +10,9 @@ A sequence $a_1, \dots, a_N$ is *increasing* if $a_1 < a_2 < \dots < a_N$ and *d
 Let $r, s \ge 1$ be integers. Every sequence of $rs + 1$ distinct real numbers has an increasing subsequence of length $r + 1$ or a decreasing subsequence of length $s + 1$.
 :::
 
+::: lean thm:erdos-szekeres
+:::
+
 This is the **Erdős-Szekeres theorem**. The short proof below is due to Seidenberg [@seidenberg1959]. It gives each term a label, and the labels are the pigeons.
 
 ::: proof

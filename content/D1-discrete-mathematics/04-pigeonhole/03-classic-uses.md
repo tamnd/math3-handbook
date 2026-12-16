@@ -14,6 +14,9 @@ Let $a_1, \dots, a_n$ be integers. Then there are indices $0 \le i < j \le n$ su
 Let $s_0 = 0$ and $s_k = a_1 + \dots + a_k$ for $1 \le k \le n$. These are $n + 1$ integers, and there are $n$ remainders on division by $n$. By @ex:pig-remainders two of them, $s_i$ and $s_j$ with $i < j$, have a difference divisible by $n$. The difference is $s_j - s_i = a_{i+1} + \dots + a_j$.
 :::
 
+::: lean prop:pig-block-sum
+:::
+
 For $3, 5, 1, 4, 2$ and $n = 5$ the partial sums are $0, 3, 8, 9, 13, 15$, with remainders $0, 3, 3, 4, 3, 0$. The pair $s_1, s_2$ gives the block $a_2 = 5$, and the pair $s_0, s_5$ gives the whole sum 15. The proof does not choose the boxes for the numbers $a_k$ themselves, which could all have the remainder 1. It chooses them for the partial sums, and this is the idea.
 
 ::: example ex:pig-equal-sums (Two subsets with equal sums)
