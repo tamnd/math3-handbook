@@ -1,0 +1,9 @@
+title: "Tọa độ cũng chứng minh được"
+budget: 30
+concepts: [section-formula, coordinate-proof, equation-of-a-circle]
+figures: [s16-cop-opening, s16-cop-axes, s16-cop-section, s16-cop-slopes, s16-cop-placing, s16-cop-varignon, s16-cop-centres, s16-cop-circle]
+sources: [oconnor1997d, oconnor2002f, hilbert1902, euler1767, rusczyk2006, hadamard2008, kiselev2006, oconnor1999ap, heath1921, fermat1679, tarski1951]
+source: content/S16-euclidean-geometry/12-coordinate-proofs/chapter.yaml
+source_hash: "66eaf6ed"
+translator: agent
+reviewed_by: ""
