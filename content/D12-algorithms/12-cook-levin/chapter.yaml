@@ -1,0 +1,5 @@
+title: 'The Cook-Levin theorem and Karp''s reductions'
+budget: 30
+concepts: [cnf-sat, computation-tableau, tableau-window, cook-levin-theorem, three-sat, gadget, k-colouring-problem, partition-problem]
+figures: [d12-ckl-opening, d12-ckl-tableau, d12-ckl-windows, d12-ckl-independent-set, d12-ckl-colouring, d12-ckl-hamiltonian, d12-ckl-subset-sum, d12-ckl-pseudo-polynomial]
+sources: [cook1971, levin1973, karp1972, davis1960, davis1962, tovey1984, aspvall1979, stockmeyer1973, garey1976, garey1979, kirkpatrick1994, schoning1999, woeginger2003, kleinberg2006, cormen2022]

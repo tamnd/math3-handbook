@@ -1,0 +1,12 @@
+key: garey1976
+type: article
+authors: [Michael R. Garey, David S. Johnson, Larry J. Stockmeyer]
+title: Some simplified NP-complete graph problems
+venue: Theoretical Computer Science
+volume: "1"
+issue: "3"
+pages: 237-267
+year: 1976
+doi: 10.1016/0304-3975(76)90059-1
+open: false
+note: Proves that several graph problems, among them maximum cut, vertex cover and 3-colouring, stay NP-complete for restricted classes of graphs, such as planar graphs or graphs of bounded degree.

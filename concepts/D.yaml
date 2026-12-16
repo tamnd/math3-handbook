@@ -4066,6 +4066,64 @@
     vi: [câu hỏi P và NP]
   home: D12/11-np-reductions/06-npc-conp
   prerequisites: [complexity-class-p, complexity-class-np]
+# Chapter 12 The Cook-Levin theorem and Karp's reductions
+- id: cnf-sat
+  term:
+    en: CNF-SAT
+    vi: bài toán CNF-SAT
+  home: D12/12-cook-levin/01-ckl-sat
+  prerequisites: [decision-problem, complexity-class-np]
+- id: computation-tableau
+  term:
+    en: tableau
+    vi: bảng cấu hình
+  forms:
+    en: [tableaux]
+    vi: [các bảng cấu hình]
+  home: D12/12-cook-levin/02-ckl-cook-levin
+  prerequisites: [turing-machine]
+- id: tableau-window
+  term:
+    en: window
+    vi: cửa sổ
+  forms:
+    en: [windows]
+    vi: [các cửa sổ]
+  home: D12/12-cook-levin/02-ckl-cook-levin
+  prerequisites: [computation-tableau]
+- id: cook-levin-theorem
+  term:
+    en: Cook-Levin theorem
+    vi: định lý Cook-Levin
+  home: D12/12-cook-levin/02-ckl-cook-levin
+  prerequisites: [cnf-sat, computation-tableau, np-complete]
+- id: three-sat
+  term:
+    en: 3-SAT
+    vi: bài toán 3-SAT
+  home: D12/12-cook-levin/03-ckl-three-sat
+  prerequisites: [cnf-sat]
+- id: gadget
+  term:
+    en: gadget
+    vi: khối ghép
+  forms:
+    en: [gadgets]
+    vi: [các khối ghép]
+  home: D12/12-cook-levin/04-ckl-independent-set
+  prerequisites: [polynomial-time-reduction]
+- id: k-colouring-problem
+  term:
+    en: colouring problem
+    vi: bài toán tô màu
+  home: D12/12-cook-levin/05-ckl-colouring
+  prerequisites: [coloring, decision-problem]
+- id: partition-problem
+  term:
+    en: partition problem
+    vi: bài toán phân hoạch
+  home: D12/12-cook-levin/07-ckl-subset-sum
+  prerequisites: [subset-sum-problem]
 - id: plane-dual-graph
   term:
     en: dual graph

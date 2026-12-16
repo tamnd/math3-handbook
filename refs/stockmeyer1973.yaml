@@ -1,0 +1,12 @@
+key: stockmeyer1973
+type: article
+authors: [Larry J. Stockmeyer]
+title: Planar 3-colorability is polynomial complete
+venue: ACM SIGACT News
+volume: "5"
+issue: "3"
+pages: 19-25
+year: 1973
+doi: 10.1145/1008293.1008294
+open: false
+note: Proves that 3-colouring stays NP-complete for planar graphs, with a gadget that replaces each crossing of two edges.

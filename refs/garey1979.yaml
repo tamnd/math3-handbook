@@ -1,0 +1,8 @@
+key: garey1979
+type: book
+authors: [Michael R. Garey, David S. Johnson]
+title: "Computers and Intractability: A Guide to the Theory of NP-Completeness"
+publisher: W. H. Freeman
+year: 1979
+open: false
+note: The standard catalogue of NP-complete problems, with the methods of proof and a list of several hundred problems by area.

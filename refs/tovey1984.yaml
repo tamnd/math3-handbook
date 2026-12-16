@@ -1,0 +1,12 @@
+key: tovey1984
+type: article
+authors: [Craig A. Tovey]
+title: A simplified NP-complete satisfiability problem
+venue: Discrete Applied Mathematics
+volume: "8"
+issue: "1"
+pages: 85-89
+year: 1984
+doi: 10.1016/0166-218X(84)90081-7
+open: false
+note: Shows that satisfiability stays NP-complete when each clause has three literals and each variable occurs at most four times, and that every formula with r literals in each clause and each variable in at most r clauses is satisfiable.

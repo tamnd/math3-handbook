@@ -1,0 +1,12 @@
+key: kirkpatrick1994
+type: article
+authors: [Scott Kirkpatrick, Bart Selman]
+title: Critical behavior in the satisfiability of random Boolean expressions
+venue: Science
+volume: "264"
+issue: "5163"
+pages: 1297-1301
+year: 1994
+doi: 10.1126/science.264.5163.1297
+open: false
+note: Measures the probability that a random formula with k literals in each clause is satisfiable, and finds a sharp drop near a fixed ratio of clauses to variables, about 4.2 for k = 3.

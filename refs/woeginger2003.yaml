@@ -1,0 +1,13 @@
+key: woeginger2003
+type: incollection
+authors: [Gerhard J. Woeginger]
+title: "Exact algorithms for NP-hard problems: a survey"
+venue: "Combinatorial Optimization: Eureka, You Shrink!"
+series: Lecture Notes in Computer Science
+volume: "2570"
+publisher: Springer
+pages: 185-207
+year: 2003
+doi: 10.1007/3-540-36478-1_17
+open: false
+note: Surveys the methods for exact algorithms that are faster than exhaustive search, such as dynamic programming over subsets, pruning of the search tree and preprocessing, for satisfiability, colouring, independent set and other problems.
