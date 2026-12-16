@@ -1,0 +1,11 @@
+key: slutsky1925
+type: article
+authors: [E. Slutsky]
+title: Über stochastische Asymptoten und Grenzwerte
+journal: Metron
+volume: 5
+number: 3
+year: 1925
+pages: 3-89
+open: false
+note: Slutsky's paper on limits of random sequences, with the theorem on sums, products and quotients of a sequence converging in law and a sequence converging in probability to a constant.

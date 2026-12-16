@@ -1,0 +1,5 @@
+title: "Sampling distributions: chi-square, t and F"
+budget: 32
+concepts: [statistic, sampling-distribution, multivariate-normal-distribution, covariance-matrix, helmert-matrix, t-distribution, f-distribution, studentized-mean, slutsky-theorem, delta-method]
+figures: [p2-sdist-opening, p2-sdist-mean-histograms, p2-sdist-mvn-contours, p2-sdist-affine, p2-sdist-rotation, p2-sdist-helmert, p2-sdist-chi-squared, p2-sdist-t-construction, p2-sdist-t-densities, p2-sdist-f-densities, p2-sdist-slutsky, p2-sdist-delta]
+sources: [blitzstein2019, grimmett2020, billingsley1995, vandervaart1998, olver2026, press2007, student1908, fisher1915, fisher1925, hanley2008, helmert1876, pearson1900, lukacs1942, snedecor1934, slutsky1925, verhoef2012, miller2026s, miller2026h, miller2026f]

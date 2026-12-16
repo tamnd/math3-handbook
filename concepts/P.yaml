@@ -1008,3 +1008,87 @@
     en: [minimum variance unbiased estimators, UMVU estimator, UMVUE]
   home: P2/03-point-estimation/07-pest-rao-blackwell
   prerequisites: [unbiased-estimator, complete-statistic, rao-blackwell-theorem]
+# P2 Statistics, Chapter 2
+- id: statistic
+  term:
+    en: statistic
+    vi: thống kê
+  forms:
+    en: [statistics]
+  home: P2/02-sampling-laws/01-sdist-statistics
+  prerequisites: [random-variable, independent-random-variables]
+  first_met: S22/01-studies-experiments/01-sty-population
+- id: sampling-distribution
+  term:
+    en: sampling distribution
+    vi: phân phối mẫu
+  forms:
+    en: [sampling distributions]
+  home: P2/02-sampling-laws/01-sdist-statistics
+  prerequisites: [statistic, distribution]
+  first_met: S22/08-sampling-distributions/02-sdi-simulation
+- id: covariance-matrix
+  term:
+    en: covariance matrix
+    vi: ma trận hiệp phương sai
+  forms:
+    en: [covariance matrices]
+  home: P2/02-sampling-laws/02-sdist-mvn
+  prerequisites: [random-vector, covariance, positive-semidefinite]
+- id: multivariate-normal-distribution
+  term:
+    en: multivariate normal distribution
+    vi: phân phối chuẩn nhiều chiều
+  forms:
+    en: [multivariate normal distributions, multivariate normal law, normal vector, normal vectors]
+  home: P2/02-sampling-laws/02-sdist-mvn
+  prerequisites: [standard-normal-distribution, random-vector, covariance-matrix]
+  mathlib: ProbabilityTheory.multivariateGaussian
+- id: helmert-matrix
+  term:
+    en: Helmert matrix
+    vi: ma trận Helmert
+  forms:
+    en: [Helmert matrices]
+  home: P2/02-sampling-laws/03-sdist-orthogonal
+  prerequisites: [orthogonal-matrix, sample-mean]
+- id: t-distribution
+  term:
+    en: t distribution
+    vi: phân phối t
+  forms:
+    en: [t law, Student's t distribution]
+  home: P2/02-sampling-laws/06-sdist-t
+  prerequisites: [standard-normal-distribution, chi-squared-distribution, independent-random-variables]
+  first_met: S22/09-confidence-intervals/05-cfi-mean
+- id: studentized-mean
+  term:
+    en: studentized mean
+    vi: trung bình chuẩn hóa Student
+  forms:
+    en: [studentized means]
+  home: P2/02-sampling-laws/06-sdist-t
+  prerequisites: [sample-mean, standard-error, t-distribution]
+- id: f-distribution
+  term:
+    en: F distribution
+    vi: phân phối F
+  forms:
+    en: [F law, Snedecor's F distribution]
+  home: P2/02-sampling-laws/07-sdist-f
+  prerequisites: [chi-squared-distribution, independent-random-variables, beta-distribution]
+- id: slutsky-theorem
+  term:
+    en: Slutsky's theorem
+    vi: định lý Slutsky
+  forms:
+    en: [Slutsky theorem]
+  home: P2/02-sampling-laws/08-sdist-large-samples
+  prerequisites: [convergence-in-distribution, convergence-in-probability]
+  mathlib: MeasureTheory.TendstoInDistribution.prodMk_of_tendstoInMeasure_const
+- id: delta-method
+  term:
+    en: delta method
+    vi: phương pháp delta
+  home: P2/02-sampling-laws/08-sdist-large-samples
+  prerequisites: [convergence-in-distribution, derivative, slutsky-theorem]

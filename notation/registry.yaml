@@ -453,6 +453,8 @@ symbols:
     local:
       - meaning: the Hilbert cube, the sequences x with 0 ≤ x_n ≤ 1/n, with the metric of ℓ^2
         scope: N3
+      - scope: P2/02-sampling-laws
+        meaning: the Helmert matrix
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -468,6 +470,9 @@ symbols:
     meaning: the matrix of the singular values in the SVD
     concept: svd
     volume: A1
+    local:
+      - scope: P2
+        meaning: the covariance matrix of a random vector
   - latex: '\lVert . \rVert_F'
     meaning: the Frobenius norm of a matrix, the square root of the sum of the squares of its entries
     concept: frobenius-norm
@@ -1714,6 +1719,8 @@ symbols:
         meaning: the Paley graph P(p) of a prime p with p = 1 (mod 4)
       - meaning: the probability of the event A; with a bar, as P(A \mid B), the conditional probability of A given B
         scope: S21
+      - scope: P2/02-sampling-laws
+        meaning: the regularized incomplete gamma function P(a, x)
   - latex: 'P^n(.)'
     meaning: the n-step transition probability P^n(i, j), the probability to be at j after n steps from i
     concept: transition-matrix
@@ -2713,6 +2720,8 @@ symbols:
     local:
       - scope: D12
         meaning: the tower function, t(0) = 1 and t(j) = 2^t(j-1)
+      - scope: P2
+        meaning: the t distribution t(k) with k degrees of freedom
   # D3 Graph Theory, Chapter 5
   - latex: '\operatorname{col}(.)'
     meaning: the coloring number of the graph G, one more than the largest least degree of a subgraph
@@ -3022,3 +3031,34 @@ symbols:
     meaning: the relative condition number kappa_f(x) of a function f at x
     concept: relative-condition-number
     volume: C1
+  # P2 Statistics, Chapter 2
+  - latex: '\mathcal{N}_{.}(.)'
+    meaning: the normal distribution N_p(mu, Sigma) on R^p with the mean vector mu and the covariance matrix Sigma
+    concept: multivariate-normal-distribution
+    volume: P2
+  - latex: 'z_\alpha'
+    meaning: the upper alpha point of the standard normal distribution, with 1 - Phi(z_alpha) = alpha
+    concept: standard-normal-distribution
+    volume: P2
+  - latex: '\chi^2_{.}'
+    meaning: the upper alpha point chi^2_{k,alpha} of the chi-squared distribution with k degrees of freedom
+    concept: chi-squared-distribution
+    volume: P2
+  - latex: 'Q(.)'
+    meaning: the regularized upper incomplete gamma function Q(a, x) = 1 - P(a, x)
+    volume: P2
+  - latex: 't_{.}'
+    meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
+    concept: t-distribution
+    volume: P2
+  - latex: 'F(.)'
+    meaning: the F distribution F(m, n) with m and n degrees of freedom
+    concept: f-distribution
+    volume: P2
+  - latex: 'F_{.}'
+    meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
+    concept: f-distribution
+    volume: P2
+  - latex: 'I_{.}(.)'
+    meaning: the regularized incomplete beta function I_x(a, b)
+    volume: P2

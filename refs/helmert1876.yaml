@@ -1,0 +1,12 @@
+key: helmert1876
+type: article
+authors: [F. R. Helmert]
+title: Die Genauigkeit der Formel von Peters zur Berechnung des wahrscheinlichen Beobachtungsfehlers directer Beobachtungen gleicher Genauigkeit
+journal: Astronomische Nachrichten
+volume: 88
+number: 8-9
+year: 1876
+pages: 113-131
+doi: 10.1002/asna.18760880802
+open: false
+note: Helmert finds the law of the sum of squared deviations of normal errors, the chi-squared law with n - 1 degrees of freedom, with the orthogonal change of variables that now carries his name.

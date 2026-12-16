@@ -1,0 +1,12 @@
+key: hanley2008
+type: article
+authors: [James A. Hanley, Marilyse Julien, Erica E. M. Moodie]
+title: "Student's z, t, and s: what if Gosset had R?"
+journal: The American Statistician
+volume: 62
+number: 1
+year: 2008
+pages: 64-69
+doi: 10.1198/000313008X269602
+open: false
+note: Retells Gosset's paper of 1908, his work at Guinness under the pen name Student, the moments of s squared fitted by a Pearson type III curve, and his 750 samples of 4 from data on 3000 criminals, and repeats the simulation in R.

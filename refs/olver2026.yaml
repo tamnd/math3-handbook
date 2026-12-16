@@ -1,0 +1,10 @@
+key: olver2026
+type: web
+authors: [F. W. J. Olver, A. B. Olde Daalhuis, D. W. Lozier, B. I. Schneider, R. F. Boisvert, C. W. Clark, B. R. Miller, B. V. Saunders, H. S. Cohl, M. A. McClain]
+title: NIST Digital Library of Mathematical Functions
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://dlmf.nist.gov
+accessed: 2026-12-16
+open: true
+note: Chapter 8 gives the incomplete gamma functions, with the continued fraction of 8.9, and the incomplete beta function, with the continued fraction of 8.17(v). The year is the year of access.

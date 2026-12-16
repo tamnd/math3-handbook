@@ -1,0 +1,12 @@
+key: lukacs1942
+type: article
+authors: [Eugene Lukacs]
+title: A characterization of the normal distribution
+journal: The Annals of Mathematical Statistics
+volume: 13
+number: 1
+year: 1942
+pages: 91-93
+doi: 10.1214/aoms/1177731647
+open: true
+note: Proves that the sample mean and the sample variance of i.i.d. variables with a finite variance are independent only when the law is normal, and credits Geary with the result under stronger conditions.

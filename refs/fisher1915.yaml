@@ -1,0 +1,12 @@
+key: fisher1915
+type: article
+authors: [R. A. Fisher]
+title: Frequency distribution of the values of the correlation coefficient in samples from an indefinitely large population
+journal: Biometrika
+volume: 10
+number: 4
+year: 1915
+pages: 507-521
+doi: 10.2307/2331838
+open: false
+note: Represents a sample as a point of n-dimensional space and uses this geometry to find the law of the correlation coefficient. It also gives the geometric proof of Student's law of the mean.

@@ -8,7 +8,7 @@ prerequisites: [P1, N2, A2]
 lean_lib: P2
 chapters:
   - 01-descriptive-statistics
-  - 02-sampling-distributions
+  - 02-sampling-laws
   - 03-point-estimation
   - 04-maximum-likelihood
   - 05-confidence-intervals
