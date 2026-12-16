@@ -22,6 +22,6 @@ chapters:
   - 11-multistep-methods
   - 12-stiffness
 source: content/C1-numerical-analysis/volume.yaml
-source_hash: "36d9d95e"
+source_hash: "d3ce3c4f"
 translator: agent
 reviewed_by: ""

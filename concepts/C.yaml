@@ -634,54 +634,69 @@
 - id: eigenvalue-condition-number
   term:
     en: condition number of an eigenvalue
+    vi: số điều kiện của giá trị riêng
   forms:
     en: [eigenvalue condition number, condition number of the eigenvalue]
+    vi: [số điều kiện của một giá trị riêng]
   home: C1/09-eigenvalue-computation/01-evc-conditioning
   prerequisites: [eigenvalue, condition-number]
 - id: power-method
   term:
     en: power method
+    vi: phương pháp lũy thừa
   forms:
     en: [power iteration]
+    vi: [phép lặp lũy thừa]
   home: C1/09-eigenvalue-computation/02-evc-power
   prerequisites: [eigenvalue]
 - id: inverse-iteration
   term:
     en: inverse iteration
+    vi: phép lặp nghịch đảo
   home: C1/09-eigenvalue-computation/03-evc-inverse
   prerequisites: [power-method]
 - id: rayleigh-quotient-iteration
   term:
     en: Rayleigh quotient iteration
+    vi: phép lặp thương Rayleigh
   home: C1/09-eigenvalue-computation/03-evc-inverse
   prerequisites: [inverse-iteration, rayleigh-quotient]
 - id: simultaneous-iteration
   term:
     en: simultaneous iteration
+    vi: phép lặp đồng thời
   forms:
     en: [subspace iteration]
+    vi: [phép lặp không gian con]
   home: C1/09-eigenvalue-computation/04-evc-qr
   prerequisites: [power-method, qr-factorization]
 - id: matrix-deflation
   term:
     en: deflation
+    vi: phép hạ bậc
+  forms:
+    vi: [hạ bậc]
   home: C1/09-eigenvalue-computation/04-evc-qr
   prerequisites: [eigenvalue]
 - id: wilkinson-shift
   term:
     en: Wilkinson shift
+    vi: phép dịch Wilkinson
   home: C1/09-eigenvalue-computation/04-evc-qr
   prerequisites: [hessenberg-matrix]
 - id: sturm-sequence
   term:
     en: Sturm sequence
+    vi: dãy Sturm
   forms:
     en: [Sturm sequences]
+    vi: [các dãy Sturm]
   home: C1/09-eigenvalue-computation/05-evc-sturm
   prerequisites: [tridiagonal-matrix]
 - id: jacobi-eigenvalue-method
   term:
     en: Jacobi eigenvalue method
+    vi: phương pháp Jacobi tìm giá trị riêng
   home: C1/09-eigenvalue-computation/05-evc-sturm
   prerequisites: [eigenvalue]
 # Chapter 10 One-step methods for ODEs: Euler and Runge-Kutta
