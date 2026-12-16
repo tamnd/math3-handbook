@@ -1,0 +1,8 @@
+# The labels of figs/S21/s21-cnd-total.py in Vietnamese.
+'machine 1': 'máy 1'
+'faulty: 0.010': 'bị lỗi: 0.010'
+'good': 'tốt'
+'machine 2': 'máy 2'
+'faulty: 0.009': 'bị lỗi: 0.009'
+'machine 3': 'máy 3'
+'faulty in all: 0.010 + 0.009 + 0.010 = 0.029': 'tổng số bị lỗi: 0.010 + 0.009 + 0.010 = 0.029'
