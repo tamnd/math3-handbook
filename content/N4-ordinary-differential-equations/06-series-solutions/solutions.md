@@ -115,7 +115,7 @@ with the series of @ex:frob-legendre-zero. This is $-Q_1$. It tends to $-\infty$
 
 ::: solution exr:frob-j0-compute
 1. To $16$ digits, $J_0(1) = 0.7651976865579666$, $J_0(5) = -0.1775967713143383$, $J_0(10) = -0.2459357644513483$ and $J_0(20) = 0.1670246643405832$. `BesselJ` agrees with these to $10^{-16}$ at all four points. The series in floating point agrees to $2 \cdot 10^{-16}$ at $x = 1$ and $x = 5$, but its error is $2.6 \cdot 10^{-14}$ at $x = 10$ and $2.6 \cdot 10^{-10}$ at $x = 20$, a loss of about seven digits. The largest term at $x = 20$ is $7.6 \cdot 10^6$, and its rounding error is about $10^{-9}$.
-2. Bisection on $[2, 3]$, $[5, 6]$ and $[8, 9]$ gives $j_{0,1} = 2.404825558$, $j_{0,2} = 5.520078110$ and $j_{0,3} = 8.653727913$, which agree with the table. The approximation $(k - \frac14)\pi$ gives $2.356$, $5.498$ and $8.639$, with the errors $0.049$, $0.022$ and $0.015$.
+2. Bisection on $[2, 3]$, $[5, 6]$ and $[8, 9]$ gives $j_{0,1} = 2.404825558$, $j_{0,2} = 5.520078110$ and $j_{0,3} = 8.653727913$, which agree with the table. The approximation $(k - \frac14)\pi$ gives $2.356$, $5.498$ and $8.639$, with the errors $0.049$, $0.022$ and $0.014$.
 :::
 
 ::: solution exr:frob-lean
