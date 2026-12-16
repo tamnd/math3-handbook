@@ -3483,6 +3483,115 @@
     vi: [cơ sở matroid]
   home: D12/07-greedy/05-grd-matroids
   prerequisites: [matroid]
+# Chapter 8 Dynamic programming
+- id: dynamic-programming
+  term:
+    en: dynamic programming
+    vi: quy hoạch động
+  forms:
+    en: [dynamic program, dynamic programs]
+    vi: [thuật toán quy hoạch động]
+  home: D12/08-dynamic-programming/01-dyp-subproblems
+  prerequisites: [running-time]
+- id: memoization
+  term:
+    en: memoization
+    vi: ghi nhớ kết quả
+  forms:
+    en: [memoize, memoized]
+    vi: [kỹ thuật ghi nhớ]
+  home: D12/08-dynamic-programming/01-dyp-subproblems
+  prerequisites: [dynamic-programming]
+- id: subproblem-graph
+  term:
+    en: subproblem graph
+    vi: đồ thị bài toán con
+  forms:
+    en: [subproblem graphs, graph of subproblems]
+    vi: [các đồ thị bài toán con]
+  home: D12/08-dynamic-programming/01-dyp-subproblems
+  prerequisites: [dynamic-programming, directed-acyclic-graph]
+- id: optimal-substructure
+  term:
+    en: optimal substructure
+    vi: cấu trúc con tối ưu
+  forms:
+    en: [principle of optimality]
+    vi: [nguyên lý tối ưu]
+  home: D12/08-dynamic-programming/01-dyp-subproblems
+  prerequisites: [dynamic-programming]
+- id: longest-common-subsequence
+  term:
+    en: longest common subsequence
+    vi: dãy con chung dài nhất
+  forms:
+    en: [longest common subsequences, LCS]
+    vi: [các dãy con chung dài nhất]
+  home: D12/08-dynamic-programming/03-dyp-sequences
+  prerequisites: [dynamic-programming, word]
+- id: sequence-alignment
+  term:
+    en: sequence alignment
+    vi: gióng hàng chuỗi
+  forms:
+    en: [sequence alignments, alignment, alignments]
+    vi: [các gióng hàng chuỗi]
+  home: D12/08-dynamic-programming/03-dyp-sequences
+  prerequisites: [word]
+- id: knapsack-problem
+  term:
+    en: knapsack problem
+    vi: bài toán cái túi
+  forms:
+    en: [0-1 knapsack, knapsack]
+    vi: [bài toán xếp ba lô]
+  home: D12/08-dynamic-programming/04-dyp-knapsack
+  prerequisites: [dynamic-programming]
+- id: subset-sum-problem
+  term:
+    en: subset sum problem
+    vi: bài toán tổng tập con
+  forms:
+    en: [subset sum]
+    vi: [tổng tập con]
+  home: D12/08-dynamic-programming/04-dyp-knapsack
+  prerequisites: [knapsack-problem]
+- id: pseudo-polynomial-time
+  term:
+    en: pseudo-polynomial time
+    vi: thời gian giả đa thức
+  forms:
+    en: [pseudo-polynomial, pseudo-polynomial algorithm]
+    vi: [giả đa thức]
+  home: D12/08-dynamic-programming/04-dyp-knapsack
+  prerequisites: [running-time, knapsack-problem]
+- id: matrix-chain-order
+  term:
+    en: matrix chain order
+    vi: thứ tự nhân dãy ma trận
+  forms:
+    en: [matrix chain multiplication, matrix chain]
+    vi: [bài toán nhân dãy ma trận]
+  home: D12/08-dynamic-programming/05-dyp-chains
+  prerequisites: [matrix-product, catalan-number, dynamic-programming]
+- id: optimal-binary-search-tree
+  term:
+    en: optimal binary search tree
+    vi: cây tìm kiếm nhị phân tối ưu
+  forms:
+    en: [optimal binary search trees, optimum binary search tree]
+    vi: [các cây tìm kiếm nhị phân tối ưu]
+  home: D12/08-dynamic-programming/05-dyp-chains
+  prerequisites: [binary-search-tree, dynamic-programming]
+- id: travelling-salesman-problem
+  term:
+    en: travelling salesman problem
+    vi: bài toán người du lịch
+  forms:
+    en: [traveling salesman problem, TSP, travelling salesman]
+    vi: [bài toán người bán hàng]
+  home: D12/08-dynamic-programming/06-dyp-trees-subsets
+  prerequisites: [hamiltonian-cycle]
 - id: plane-dual-graph
   term:
     en: dual graph

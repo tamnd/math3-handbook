@@ -1,0 +1,8 @@
+key: bellman1957
+type: book
+authors: [Richard Bellman]
+title: Dynamic Programming
+publisher: Princeton University Press
+year: 1957
+open: false
+note: The first book on the subject. Chapter III states the principle of optimality, that the remaining decisions of an optimal policy form an optimal policy for the state that the first decision reaches, and derives the functional equations from it.

@@ -1,0 +1,12 @@
+key: needleman1970
+type: article
+authors: [Saul B. Needleman, Christian D. Wunsch]
+title: A general method applicable to the search for similarities in the amino acid sequence of two proteins
+journal: Journal of Molecular Biology
+volume: 48
+number: 3
+year: 1970
+pages: 443-453
+doi: 10.1016/0022-2836(70)90057-4
+open: false
+note: Aligns two protein sequences by a table over their prefixes, the method now named after the authors.

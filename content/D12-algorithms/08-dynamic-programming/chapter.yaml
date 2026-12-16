@@ -1,0 +1,5 @@
+title: 'Dynamic programming'
+budget: 34
+concepts: [dynamic-programming, memoization, subproblem-graph, optimal-substructure, longest-common-subsequence, sequence-alignment, knapsack-problem, subset-sum-problem, pseudo-polynomial-time, matrix-chain-order, optimal-binary-search-tree, travelling-salesman-problem]
+figures: [d12-dyp-opening, d12-dyp-weighted-intervals, d12-dyp-lcs-table, d12-dyp-alignment, d12-dyp-knapsack, d12-dyp-matrix-chain, d12-dyp-tree-independent, d12-dyp-held-karp]
+sources: [bellman1954, bellman1957, bellman1958, bellman1962, held1962, levenshtein1966, needleman1970, wagner1974, hirschberg1975, knuth1971, kleinberg2006, cormen2022]

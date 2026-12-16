@@ -1,0 +1,12 @@
+key: knuth1971
+type: article
+authors: [Donald E. Knuth]
+title: Optimum binary search trees
+journal: Acta Informatica
+volume: 1
+number: 1
+year: 1971
+pages: 14-25
+doi: 10.1007/BF00264289
+open: false
+note: Finds a binary search tree of least expected cost by a table over the intervals of keys, and cuts the time from order n^3 to order n^2 because the best roots are monotone.

@@ -1,0 +1,12 @@
+key: bellman1954
+type: article
+authors: [Richard Bellman]
+title: The theory of dynamic programming
+journal: Bulletin of the American Mathematical Society
+volume: 60
+number: 6
+year: 1954
+pages: 503-515
+doi: 10.1090/S0002-9904-1954-09848-8
+open: true
+note: A survey of multistage decision processes and the functional equations that dynamic programming solves.
