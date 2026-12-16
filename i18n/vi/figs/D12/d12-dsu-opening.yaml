@@ -1,0 +1,6 @@
+# The labels of figs/D12/d12-dsu-opening.py in Vietnamese.
+'$\text{unions } (10^6)$': '$\text{lần hợp } (10^6)$'
+'compression only': 'chỉ nén'
+'union by rank only': 'chỉ hợp theo hạng'
+'both rules': 'cả hai quy tắc'
+'mean nodes on a find path': 'số nút trung bình trên một đường đi tìm'
