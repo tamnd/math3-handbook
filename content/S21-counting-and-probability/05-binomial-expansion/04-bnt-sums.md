@@ -46,7 +46,7 @@ First, sort by the size $k$ of the committee. There are $\binom{n}{k}$ committee
 Second, choose the chair first, in $n$ ways. Then each of the other $n - 1$ members is in the committee or not, so there are $2^{n-1}$ ways to choose the rest of the committee. This gives $n \cdot 2^{n-1}$ ways. Both counts count the same choices, so they are equal.
 :::
 
-For $n = 4$: $1 \cdot 4 + 2 \cdot 6 + 3 \cdot 4 + 4 \cdot 1 = 32 = 4 \cdot 2^3$. Chapter 12 uses this sum to find the mean of the binomial distribution.
+For $n = 4$: $1 \cdot 4 + 2 \cdot 6 + 3 \cdot 4 + 4 \cdot 1 = 32 = 4 \cdot 2^3$. @thm:bdi-mean uses this sum to find the mean of the binomial distribution.
 
 ## The powers of 11
 

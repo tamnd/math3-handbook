@@ -60,7 +60,7 @@ A shift by $b$ moves all values by the same amount, so it does not change the sp
 
 ## Sums of independent random variables
 
-For the mean of a sum, @thm:rvr-linearity needs no condition. For the variance of a sum, we need a condition. In Chapter 9, two events $A$ and $B$ are [[independent-events-school>|independent]] when $P(A \cap B) = P(A)P(B)$. We call two random variables $X$ and $Y$ independent when the events $X = x$ and $Y = y$ are independent for each value $x$ of $X$ and each value $y$ of $Y$. The numbers on two dice are independent in this sense.
+For the mean of a sum, @thm:rvr-linearity needs no condition. For the variance of a sum, we need a condition. In Chapter 9, two events $A$ and $B$ are [[independent-events-school|independent]] when $P(A \cap B) = P(A)P(B)$. We call two random variables $X$ and $Y$ independent when the events $X = x$ and $Y = y$ are independent for each value $x$ of $X$ and each value $y$ of $Y$. The numbers on two dice are independent in this sense.
 
 ::: theorem thm:rvr-independent (Products and sums of independent random variables)
 If $X$ and $Y$ are independent random variables, then $E(XY) = E(X)E(Y)$ and

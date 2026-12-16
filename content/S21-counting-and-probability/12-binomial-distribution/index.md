@@ -26,4 +26,4 @@ After this chapter you can:
 
 ## What you need
 
-From Chapter 3 you need the [[binomial-coefficient-school|binomial coefficients]] $\binom{n}{k}$ of @def:cmb-combination, and from Chapter 5 the [[binomial-theorem-school|binomial theorem]] @thm:bnt-binomial and @prop:bnt-rise. From Chapter 9 you need [[independent-trials>|independent trials]]. From Chapter 11 you need the [[random-variable-school|random variables]], the [[indicator-of-event|indicator variables]], the [[linearity-of-expectation|linearity of expectation]] @thm:rvr-linearity and the [[variance-school|variance]].
+From Chapter 3 you need the [[binomial-coefficient-school|binomial coefficients]] $\binom{n}{k}$ of @def:cmb-combination, and from Chapter 5 the [[binomial-theorem-school|binomial theorem]] @thm:bnt-binomial and @prop:bnt-rise. From Chapter 9 you need [[independent-trials|independent trials]]. From Chapter 11 you need the [[random-variable-school|random variables]], the [[indicator-of-event|indicator variables]], the [[linearity-of-expectation|linearity of expectation]] @thm:rvr-linearity and the [[variance-school|variance]].

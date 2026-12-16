@@ -21,7 +21,7 @@ For $n = 0$ both sides are 1. Let $n \ge 1$. By @prop:bnt-strings, the coefficie
 
 ## A second proof, by induction
 
-The first proof counts. The second proof uses only Pascal's rule from Chapter 4 and the induction of S20. It explains why the coefficients of each power come from the coefficients of the power before, as in the rows of Pascal's triangle.
+The first proof counts. The second proof uses only Pascal's rule (@thm:pas-rule) and the induction of S20. It explains why the coefficients of each power come from the coefficients of the power before, as in the rows of Pascal's triangle.
 
 ::: proof
 We prove the statement by induction on $n$. For $n = 0$ both sides are 1.

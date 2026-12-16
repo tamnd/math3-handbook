@@ -7532,7 +7532,7 @@
     vi: đẳng thức cây gậy khúc côn cầu
   home: S21/04-pascals-triangle/04-pas-patterns
   prerequisites: [pascals-rule]
-  mathlib: Nat.sum_range_choose
+  mathlib: Nat.sum_Icc_choose
 # S21 Chapter 5
 - id: binomial-theorem-school
   term:

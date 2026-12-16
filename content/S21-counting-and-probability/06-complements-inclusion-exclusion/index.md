@@ -26,4 +26,4 @@ After this chapter you can:
 
 ## What you need
 
-From Chapter 1 you need the [[multiplication-principle]] and the [[addition-principle]], and the [[school-subset|subsets]] of a set. From Chapter 2 you need the [[n-factorial>|factorial]] $n!$, and from Chapter 3 the [[binomial-coefficient-school>|binomial coefficients]] $\binom{n}{k}$. One proof in @sec:inx-three uses the [[binomial-theorem-school|binomial theorem]] of Chapter 5. From S13, Chapter 7, you need the [[complementary-event|complement]] of an event, "not A", with the probability $1 - P(A)$. This chapter uses the same idea for counts.
+From Chapter 1 you need the [[multiplication-principle]] and the [[addition-principle]], and the [[school-subset|subsets]] of a set. From Chapter 2 you need the [[n-factorial|factorial]] $n!$, and from Chapter 3 the [[binomial-coefficient-school|binomial coefficients]] $\binom{n}{k}$. One proof in @sec:inx-three uses the [[binomial-theorem-school|binomial theorem]] of Chapter 5. From S13, Chapter 7, you need the [[complementary-event|complement]] of an event, "not A", with the probability $1 - P(A)$. This chapter uses the same idea for counts.

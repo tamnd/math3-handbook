@@ -26,4 +26,4 @@ After this chapter you can:
 
 ## What you need
 
-From S13, Chapter 10, you need the [[expected-value]] of a game. From Chapter 7 you need the [[sample-space-school|sample space]], the [[event-school|events]] and the probability models of @sec:eql-model. From Chapter 6 you need the [[derangement-school|derangements]] for one example, and from Chapter 9 the [[independent-events-school>|independent events]] for one rule in @sec:rvr-spread.
+From S13, Chapter 10, you need the [[expected-value]] of a game. From Chapter 7 you need the [[sample-space-school|sample space]], the [[event-school|events]] and the probability models of @sec:eql-model. From Chapter 6 you need the [[derangement-school|derangements]] for one example, and from Chapter 9 the [[independent-events-school|independent events]] for one rule in @sec:rvr-spread.

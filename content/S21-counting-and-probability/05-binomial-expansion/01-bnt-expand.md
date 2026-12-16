@@ -38,7 +38,7 @@ $$ aabb, \quad abab, \quad abba, \quad baab, \quad baba, \quad bbaa. $$
 There are 6, so the coefficient of $a^2 b^2$ in $(a + b)^4$ is 6, as we found when we multiplied.
 :::
 
-So the question "what is the coefficient of $a^{n-k} b^k$?" is a counting question. Chapter 3 answered it: a string with $k$ letters b is fixed by the $k$ places of the letters b among the $n$ places, and there are $\binom{n}{k}$ ways to choose them. The next section states this as a theorem.
+So the question "what is the coefficient of $a^{n-k} b^k$?" is a counting question. @thm:cmb-formula answered it: a string with $k$ letters b is fixed by the $k$ places of the letters b among the $n$ places, and there are $\binom{n}{k}$ ways to choose them. The next section states this as a theorem.
 
 ::: pitfall pit:bnt-freshman (The power of a sum is not the sum of the powers)
 Many students write $(a + b)^2 = a^2 + b^2$, or $(a + b)^3 = a^3 + b^3$. Test with numbers: $(1 + 1)^3 = 8$, but $1^3 + 1^3 = 2$. The strings show what is lost. The terms $a^n$ and $b^n$ come from the two strings $aa \dots a$ and $bb \dots b$. The other $2^n - 2$ strings give the mixed terms, and they are most of the products.

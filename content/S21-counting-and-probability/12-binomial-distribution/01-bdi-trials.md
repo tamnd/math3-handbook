@@ -18,7 +18,7 @@ We repeat a Bernoulli trial $n$ times, and we ask three things of the repetition
 2. each trial has the same probability $p$ of success;
 3. the trials are independent: the result of one trial does not change the probabilities of the results of the others.
 
-In Chapter 9, [[independent-trials>|independent trials]] are trials in which the probability of each sequence of results is the product of the probabilities of the single results. Trials with the three properties are called Bernoulli trials, after Jacob Bernoulli, whose book of 1713 studied them [@bernoulli1713]. A result of $n$ trials is a sequence such as $SFFS$, with an $S$ for each success and an $F$ for each failure. There are $2^n$ such sequences, by the multiplication principle.
+In Chapter 9, [[independent-trials|independent trials]] are trials in which the probability of each sequence of results is the product of the probabilities of the single results. Trials with the three properties are called Bernoulli trials, after Jacob Bernoulli, whose book of 1713 studied them [@bernoulli1713]. A result of $n$ trials is a sequence such as $SFFS$, with an $S$ for each success and an $F$ for each failure. There are $2^n$ such sequences, by the multiplication principle.
 
 ::: example ex:bdi-which (Bernoulli trials or not)
 (a) Ten coins are tossed, and heads is the success. These are 10 Bernoulli trials with $p = \frac{1}{2}$.
