@@ -56,7 +56,7 @@ Mỗi tập công thức phi mâu thuẫn đều nằm trong một tập phi mâ
 
 ::: proof
 Cho $\Gamma$ phi mâu thuẫn, và cho $\varphi_0, \varphi_1, \dots$ là danh sách của @lem:psc-formulas-countable. Định nghĩa các tập $\Gamma_n$ bằng đệ quy:
-$$ \Gamma_0 = \Gamma, \qquad \Gamma_{n + 1} = \begin{cases} \Gamma_n \cup \{\varphi_n\} & \text{if } \Gamma_n \cup \{\varphi_n\} \text{ is consistent}, \\ \Gamma_n & \text{otherwise}. \end{cases} $$
+$$ \Gamma_0 = \Gamma, \qquad \Gamma_{n + 1} = \begin{cases} \Gamma_n \cup \{\varphi_n\} & \text{nếu } \Gamma_n \cup \{\varphi_n\} \text{ phi mâu thuẫn}, \\ \Gamma_n & \text{trong trường hợp còn lại}. \end{cases} $$
 Cho $\Gamma^*$ là hợp của mọi $\Gamma_n$. Mỗi $\Gamma_n$ là phi mâu thuẫn, theo quy nạp trên $n$: $\Gamma_0$ phi mâu thuẫn, và $\Gamma_{n + 1}$ là $\Gamma_n$ hoặc một tập phi mâu thuẫn theo định nghĩa.
 
 $\Gamma^*$ phi mâu thuẫn. Nếu không, một tập con hữu hạn $\Delta$ của $\Gamma^*$ suy dẫn được $\bot$, theo phần 4 của @prop:psc-consistent-iff. Mỗi công thức của $\Delta$ nằm trong một $\Gamma_n$ nào đó, và các tập $\Gamma_n$ lớn dần theo $n$. Vậy $\Delta \subseteq \Gamma_N$ với $n$ lớn nhất như thế, gọi nó là $N$. Khi đó $\Gamma_N \vdash \bot$ theo phép làm yếu, điều này sai.

@@ -56,7 +56,7 @@ $$
 ::: theorem thm:fol-substitution (Bổ đề thế)
 Cho $t$ thế được cho $x$ trong $\varphi$. Với mỗi cấu trúc $\mathfrak{A}$ và mỗi phép gán $s$,
 $$
-\mathfrak{A} \models \varphi[t/x][s] \quad \text{if and only if} \quad \mathfrak{A} \models \varphi[s(x \mid t^{\mathfrak{A}}[s])] .
+\mathfrak{A} \models \varphi[t/x][s] \quad \text{khi và chỉ khi} \quad \mathfrak{A} \models \varphi[s(x \mid t^{\mathfrak{A}}[s])] .
 $$
 :::
 

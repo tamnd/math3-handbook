@@ -15,7 +15,7 @@ Lấy lập luận cổ “Mọi người đều phải chết. Socrates là ng�
 Với các vị từ $H(x)$ cho “$x$ là người” và $M(x)$ cho “$x$ phải chết” và một tên $s$ cho Socrates, lập luận là
 
 $$
-\forall x \, (H(x) \to M(x)), \quad H(s) \quad \text{so} \quad M(s).
+\forall x \, (H(x) \to M(x)), \quad H(s) \quad \text{nên} \quad M(s).
 $$
 
 Kết luận suy ra được vì mệnh đề thứ nhất đúng với mỗi đối tượng, nói riêng với $s$. Để thấy điều này, logic phải nhìn vào bên trong một mệnh đề. Nó phải có tên cho các đối tượng như $s$, các biến như $x$ chạy trên các đối tượng, các ký hiệu cho tính chất như $H$ và $M$, và hai lượng từ $\forall$ và $\exists$.

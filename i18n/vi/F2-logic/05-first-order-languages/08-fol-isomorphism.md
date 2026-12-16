@@ -61,7 +61,7 @@ Hai cấu trúc cho ngôn ngữ $\{E\}$ và một đẳng cấu $h$ giữa chún
 ::: theorem thm:fol-isomorphism-invariance (Đẳng cấu giữ sự thỏa mãn)
 Cho $h$ là một đẳng cấu từ $\mathfrak{A}$ tới $\mathfrak{B}$. Với mỗi công thức $\varphi$ và mỗi phép gán $s$ cho $\mathfrak{A}$,
 $$
-\mathfrak{A} \models \varphi[s] \quad \text{if and only if} \quad \mathfrak{B} \models \varphi[h \circ s] .
+\mathfrak{A} \models \varphi[s] \quad \text{khi và chỉ khi} \quad \mathfrak{B} \models \varphi[h \circ s] .
 $$
 Nói riêng, các cấu trúc đẳng cấu thỏa mãn cùng các câu.
 :::

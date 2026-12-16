@@ -83,7 +83,7 @@ Các kiểm thử của gói chạy `Countermodel` trên các hằng đúng củ
 ## Một bảng ba giá trị
 
 Chương 3 khẳng định rằng mỗi phép suy dẫn của luật Peirce đều dùng RAA (@prop:pnd-peirce), và rằng $p \vee \neg p$ không có phép suy dẫn trực giác nào. Tính đúng đắn với các giá trị $0$ và $1$ không thể chỉ ra điều này, vì các công thức này là hằng đúng. Ta thay đổi các giá trị. Lấy ba giá trị $0 < \tfrac{1}{2} < 1$, và định nghĩa các hàm trên chúng:
-$$ a \wedge b = \min(a, b), \qquad a \vee b = \max(a, b), \qquad a \to b = \begin{cases} 1 & \text{if } a \leq b, \\ b & \text{if } a > b, \end{cases} \qquad \bot = 0. $$
+$$ a \wedge b = \min(a, b), \qquad a \vee b = \max(a, b), \qquad a \to b = \begin{cases} 1 & \text{nếu } a \leq b, \\ b & \text{nếu } a > b, \end{cases} \qquad \bot = 0. $$
 Trên $0$ và $1$ đây là các bảng chân trị của Chương 1. Với $\neg a = a \to 0$ ta được $\neg 0 = 1$ và $\neg \tfrac{1}{2} = \neg 1 = 0$. Một phép gán ba giá trị $w$ cho mỗi biến một trong ba giá trị, và nó mở rộng lên mọi công thức nhờ các hàm này, như trong @thm:plf-valuation-extension. Ta viết $\overline{w}(\varphi)$ cho giá trị của $\varphi$.
 
 ::: proposition prop:psc-peirce-not-intuitionistic (Ba giá trị và logic trực giác)

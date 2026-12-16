@@ -32,7 +32,7 @@ N3 đòi một điều kiện Lipschitz theo $\mathbf{x}$ trên toàn bộ dải
 
 ::: definition def:exu-locally-lipschitz (Lipschitz địa phương)
 Ánh xạ $\mathbf{f} \colon U \to \mathbb{R}^n$ là **Lipschitz địa phương** theo $\mathbf{x}$ nếu mỗi điểm của $U$ có một lân cận $V \subseteq U$ và một số $L \ge 0$ với
-$$ \lVert \mathbf{f}(t, \mathbf{x}) - \mathbf{f}(t, \mathbf{y}) \rVert \le L \, \lVert \mathbf{x} - \mathbf{y} \rVert \qquad \text{for all } (t, \mathbf{x}), (t, \mathbf{y}) \in V . $$
+$$ \lVert \mathbf{f}(t, \mathbf{x}) - \mathbf{f}(t, \mathbf{y}) \rVert \le L \, \lVert \mathbf{x} - \mathbf{y} \rVert \qquad \text{với mọi } (t, \mathbf{x}), (t, \mathbf{y}) \in V . $$
 :::
 
 Hằng số $L$ có thể thay đổi từ điểm này sang điểm khác. Hàm $f(t, x) = x^2$ trên $\mathbb{R}^2$ là Lipschitz địa phương, vì $|x^2 - y^2| = |x + y| \, |x - y| \le 2R |x - y|$ với $|x|, |y| \le R$. Nó không thỏa một điều kiện Lipschitz trên bất kỳ dải $[a, b] \times \mathbb{R}$ nào. Hàm $f(t, x) = |x|^{2/3}$ không Lipschitz địa phương: gần một điểm $(t, 0)$, thương $|x|^{2/3}/|x| = |x|^{-1/3}$ không bị chặn. @sec:exu-peano chỉ ra điều gì sai với hàm này.

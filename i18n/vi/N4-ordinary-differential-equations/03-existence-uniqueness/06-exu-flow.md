@@ -33,7 +33,7 @@ Cho $\mathbf{f} \colon W \to \mathbb{R}^n$ Lipschitz địa phương, với dòn
 
 1. $\varphi_0(\boldsymbol{\xi}) = \boldsymbol{\xi}$ với mọi $\boldsymbol{\xi} \in W$.
 2. Cho $\boldsymbol{\xi} \in W$ và $s \in J(\boldsymbol{\xi})$. Khi đó $J(\varphi_s(\boldsymbol{\xi})) = J(\boldsymbol{\xi}) - s$, và
-$$ \varphi_t(\varphi_s(\boldsymbol{\xi})) = \varphi_{t + s}(\boldsymbol{\xi}) \qquad \text{for all } t \in J(\boldsymbol{\xi}) - s . $$ {#eq:exu-group}
+$$ \varphi_t(\varphi_s(\boldsymbol{\xi})) = \varphi_{t + s}(\boldsymbol{\xi}) \qquad \text{với mọi } t \in J(\boldsymbol{\xi}) - s . $$ {#eq:exu-group}
 3. Nếu $J(\boldsymbol{\xi}) = \mathbb{R}$ với mọi $\boldsymbol{\xi} \in W$ thì mỗi $\varphi_t$ là một song ánh từ $W$ lên chính nó, với nghịch đảo $\varphi_{-t}$.
 :::
 

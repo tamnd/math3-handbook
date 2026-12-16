@@ -9,9 +9,9 @@ reviewed_by: ""
 ::: exercise exr:tych-basic-open {level=1}
 Trong $[0, 1]^{\mathbb{N}}$ với tôpô tích, tập nào trong các tập sau là mở?
 
-1. $\{ x : x_0 < \tfrac12 \text{ and } x_3 > \tfrac13 \}$.
-2. $\{ x : x_n < \tfrac12 \text{ for all } n \}$.
-3. $\{ x : x_n > 0 \text{ for some } n \}$.
+1. $\{ x : x_0 < \tfrac12 \text{ và } x_3 > \tfrac13 \}$.
+2. $\{ x : x_n < \tfrac12 \text{ với mọi } n \}$.
+3. $\{ x : x_n > 0 \text{ với một } n \}$.
 :::
 
 ::: exercise exr:tych-no-subcover {level=1}
@@ -31,7 +31,7 @@ Hoàn thành chứng minh của @thm:tych-cantor-cube. Chứng tỏ rằng $h$ l
 :::
 
 ::: exercise exr:tych-decreasing {level=2}
-Chứng tỏ rằng tập các dãy giảm, $\{ x \in [0, 1]^{\mathbb{N}} : x_n \ge x_{n + 1} \text{ for all } n \}$, là compact.
+Chứng tỏ rằng tập các dãy giảm, $\{ x \in [0, 1]^{\mathbb{N}} : x_n \ge x_{n + 1} \text{ với mọi } n \}$, là compact.
 :::
 
 ::: exercise exr:tych-pointwise {level=2}

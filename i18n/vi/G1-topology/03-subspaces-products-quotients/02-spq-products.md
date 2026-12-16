@@ -71,5 +71,5 @@ Các tọa độ của $d$ là liên tục, nên tôpô hộp không có tính c
 ::: check chk:spq-products
 1. Mô tả các tập mở cơ sở của tích $S \times S$, trong đó $S$ là không gian Sierpiński với các tập mở $\varnothing$, $\{ 1 \}$ và $\{ 0, 1 \}$.
 2. Chứng tỏ rằng phép cộng $\mathbb{R} \times \mathbb{R} \to \mathbb{R}$ liên tục đối với tôpô tích.
-3. Tập $\{ (x_n) \in \mathbb{R}^\omega : |x_n| < 1 \text{ for all } n \}$ có mở trong tôpô tích không? Trong tôpô hộp thì sao?
+3. Tập $\{ (x_n) \in \mathbb{R}^\omega : |x_n| < 1 \text{ với mọi } n \}$ có mở trong tôpô tích không? Trong tôpô hộp thì sao?
 :::

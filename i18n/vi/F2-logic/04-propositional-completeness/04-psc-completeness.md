@@ -11,7 +11,7 @@ Bây giờ ta đọc ra một phép gán từ một tập phi mâu thuẫn tối
 ## Bổ đề chân trị
 
 Cho $\Gamma^*$ là một tập phi mâu thuẫn tối đại. Định nghĩa phép gán $v$ trên mọi biến bởi
-$$ v(p) = \begin{cases} 1 & \text{if } p \in \Gamma^*, \\ 0 & \text{if } p \notin \Gamma^*. \end{cases} $$
+$$ v(p) = \begin{cases} 1 & \text{nếu } p \in \Gamma^*, \\ 0 & \text{nếu } p \notin \Gamma^*. \end{cases} $$
 Định nghĩa chỉ nhìn vào các biến. Bổ đề tiếp theo nói rằng các công thức theo sau.
 
 ::: lemma lem:psc-truth-lemma (Bổ đề chân trị)

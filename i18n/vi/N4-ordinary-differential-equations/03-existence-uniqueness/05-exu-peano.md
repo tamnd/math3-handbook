@@ -40,7 +40,7 @@ Phương pháp Euler cho $y' = 3y^{2/3}$ từ $y(0) = 0$ cho $y_k = 0$ với m�
 Cho $\omega \colon [0, \infty) \to [0, \infty)$ liên tục và tăng, với $\omega(0) = 0$, $\omega(r) > 0$ khi $r > 0$, và
 $$ \int_0^{1} \frac{dr}{\omega(r)} = \infty . $$ {#eq:exu-osgood-integral}
 Ánh xạ $\mathbf{f} \colon U \to \mathbb{R}^n$ thỏa **điều kiện Osgood** với môđun $\omega$ nếu
-$$ \lVert \mathbf{f}(t, \mathbf{x}) - \mathbf{f}(t, \mathbf{y}) \rVert \le \omega(\lVert \mathbf{x} - \mathbf{y} \rVert) \qquad \text{for all } (t, \mathbf{x}), (t, \mathbf{y}) \in U . $$
+$$ \lVert \mathbf{f}(t, \mathbf{x}) - \mathbf{f}(t, \mathbf{y}) \rVert \le \omega(\lVert \mathbf{x} - \mathbf{y} \rVert) \qquad \text{với mọi } (t, \mathbf{x}), (t, \mathbf{y}) \in U . $$
 :::
 
 Điều kiện Lipschitz là trường hợp $\omega(r) = Lr$, khi đó tích phân là $\int_0^1 dr/(Lr) = \infty$. Môđun $\omega(r) = r \log(1/r)$ với $0 < r \le e^{-1}$, kéo dài bởi hằng $e^{-1}$ khi $r > e^{-1}$, cũng thỏa @eq:exu-osgood-integral, vì $\int_\varepsilon^{1/e} dr/(r \log(1/r)) = \log \log(1/\varepsilon)$. Môđun $\omega(r) = 3r^{2/3}$ của ví dụ thì không: $\int_0^1 dr/(3r^{2/3}) = 1$. @fig:exu-osgood so sánh ba tích phân này.

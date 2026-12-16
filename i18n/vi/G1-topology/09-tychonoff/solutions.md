@@ -112,7 +112,7 @@ Một điểm $R$ của $X = \{ 0, 1 \}^{P \times P}$ là một quan hệ trên 
 :::
 
 ::: solution exr:tych-not-sequential
-Cho $n_0 < n_1 < \dots$, và đặt $A = \{ n_k : k \text{ even} \}$. Khi đó $f_{n_k}(A) = 1$ với $k$ chẵn và bằng $0$ với $k$ lẻ. Phép chiếu tới tọa độ $A$ liên tục, nên nếu $(f_{n_k})$ hội tụ thì $(f_{n_k}(A))$ cũng hội tụ trong không gian rời rạc $\{ 0, 1 \}$. Điều này không xảy ra, vì dãy nhận cả hai giá trị hết lần này đến lần khác. Không gian $X$ compact theo @thm:tych-cantor-cube.
+Cho $n_0 < n_1 < \dots$, và đặt $A = \{ n_k : k \text{ chẵn} \}$. Khi đó $f_{n_k}(A) = 1$ với $k$ chẵn và bằng $0$ với $k$ lẻ. Phép chiếu tới tọa độ $A$ liên tục, nên nếu $(f_{n_k})$ hội tụ thì $(f_{n_k}(A))$ cũng hội tụ trong không gian rời rạc $\{ 0, 1 \}$. Điều này không xảy ra, vì dãy nhận cả hai giá trị hết lần này đến lần khác. Không gian $X$ compact theo @thm:tych-cantor-cube.
 :::
 
 ::: solution exr:tych-bounded-sequences

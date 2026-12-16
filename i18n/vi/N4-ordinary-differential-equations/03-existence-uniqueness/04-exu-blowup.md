@@ -62,7 +62,7 @@ Bây giờ giả sử một nghiệm cắt $\beta$ đi lên tại một thời �
 
 ::: proposition prop:exu-linear-growth (Các trường tăng trưởng tuyến tính)
 Cho $\mathbf{f}$ liên tục và Lipschitz địa phương theo $\mathbf{x}$ trên $U = (\alpha, \beta) \times \mathbb{R}^n$, và giả sử có các hàm liên tục $a, b \ge 0$ trên $(\alpha, \beta)$ với
-$$ \lVert \mathbf{f}(t, \mathbf{x}) \rVert \le a(t) + b(t) \lVert \mathbf{x} \rVert \qquad \text{for all } (t, \mathbf{x}) \in U . $$ {#eq:exu-linear-growth}
+$$ \lVert \mathbf{f}(t, \mathbf{x}) \rVert \le a(t) + b(t) \lVert \mathbf{x} \rVert \qquad \text{với mọi } (t, \mathbf{x}) \in U . $$ {#eq:exu-linear-growth}
 Khi đó mọi nghiệm cực đại tồn tại trên toàn bộ $(\alpha, \beta)$.
 :::
 
