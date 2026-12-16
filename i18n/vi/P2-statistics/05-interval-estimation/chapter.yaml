@@ -1,0 +1,9 @@
+title: "Khoảng tin cậy"
+budget: 32
+concepts: [coverage-probability, statistical-pivot, t-interval, pooled-variance, welch-interval, wald-interval, wilson-score-interval, clopper-pearson-interval, variance-stabilizing-transformation, likelihood-interval, prediction-interval, simultaneous-coverage]
+figures: [p2-cint-opening, p2-cint-pivot, p2-cint-chi-squared, p2-cint-two-sample, p2-cint-paired, p2-cint-wilson, p2-cint-clopper, p2-cint-coverage, p2-cint-stabilize, p2-cint-likelihood, p2-cint-prediction, p2-cint-region]
+sources: [neyman1934, neyman1937, fisher1930, miller2026c, wilson1927, clopper1934, agresti1998, brown2001, satterthwaite1946, welch1947, student1908, bortkiewicz1898, dvoretzky1956, bonferroni1936, wasserman2004, vandervaart1998, efron2016]
+source: content/P2-statistics/05-interval-estimation/chapter.yaml
+source_hash: "6cd7c154"
+translator: agent
+reviewed_by: ""
