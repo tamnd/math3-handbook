@@ -1206,6 +1206,8 @@ symbols:
         meaning: the arc length of a curve, the supremum of the lengths of its inscribed polygons
       - scope: D3
         meaning: the line graph of the graph G, with the edges of G as vertices
+      - scope: P2/07-bayesian-inference
+        meaning: the loss L(theta, a) of the estimate a when the parameter is theta
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -2553,6 +2555,8 @@ symbols:
     local:
       - scope: D3/08-turan
         meaning: the Turán density of a graph H, the limit of ex(n, H) / binom(n, 2)
+      - scope: P2/07-bayesian-inference
+        meaning: the prior density of the parameter theta; pi(theta | x) is the posterior density given the data x
   - latex: '\theta(.)'
     meaning: Chebyshev's function, the sum of log p over the primes p at most x
     concept: chebyshev-function
@@ -3376,4 +3380,28 @@ symbols:
   - latex: '\Theta_0'
     meaning: the set of parameter values of a null hypothesis, a subset of the parameter space Theta
     concept: null-hypothesis
+  # P2 Statistics, Chapter 7
+  - latex: 'm(x)'
+    meaning: the marginal density of the data, the prior mean of the likelihood
+    concept: posterior-distribution
+    volume: P2
+  - latex: 'r(\pi, \delta)'
+    meaning: the Bayes risk of the estimator delta under the prior pi
+    concept: bayes-risk
+    volume: P2
+  - latex: '\operatorname{BetaBin}(.)'
+    meaning: the beta-binomial law with m trials and the parameters a and b
+    concept: beta-binomial-distribution
+    volume: P2
+  - latex: '\operatorname{NG}(.)'
+    meaning: the normal-gamma law of a normal mean and precision
+    concept: conjugate-prior
+    volume: P2
+  - latex: '\pi_J'
+    meaning: the Jeffreys prior, proportional to the square root of the Fisher information
+    concept: jeffreys-prior
+    volume: P2
+  - latex: 'B_{01}'
+    meaning: the Bayes factor of the model M_0 against the model M_1
+    concept: bayes-factor
     volume: P2

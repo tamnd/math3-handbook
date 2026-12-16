@@ -1,0 +1,11 @@
+key: gelman2013
+type: book
+authors: [Andrew Gelman, John B. Carlin, Hal S. Stern, David B. Dunson, Aki Vehtari, Donald B. Rubin]
+title: Bayesian Data Analysis
+edition: 3
+publisher: Chapman and Hall/CRC
+address: Boca Raton
+year: 2013
+doi: 10.1201/b16018
+open: false
+note: Conjugate models, hierarchical models, posterior predictive checks and Markov chain Monte Carlo, with many worked data sets.

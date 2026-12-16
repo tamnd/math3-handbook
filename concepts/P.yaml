@@ -1664,3 +1664,119 @@
     en: [Holm's procedure]
   home: P2/06-hypothesis-tests/08-hyt-duality
   prerequisites: [family-wise-error-rate, p-value]
+# P2 Statistics, Chapter 7
+- id: prior-distribution
+  term:
+    en: prior distribution
+    vi: phân phối tiên nghiệm
+  forms:
+    en: [prior distributions, prior, priors, prior density]
+  home: P2/07-bayesian-inference/01-conj-posterior
+  prerequisites: [distribution, density, conditional-density]
+- id: posterior-distribution
+  term:
+    en: posterior distribution
+    vi: phân phối hậu nghiệm
+  forms:
+    en: [posterior distributions, posterior, posteriors, posterior density]
+  home: P2/07-bayesian-inference/01-conj-posterior
+  prerequisites: [prior-distribution, conditional-density, likelihood-function]
+  mathlib: ProbabilityTheory.posterior
+- id: conjugate-prior
+  term:
+    en: conjugate prior
+    vi: tiên nghiệm liên hợp
+  forms:
+    en: [conjugate priors, conjugate family, conjugate families]
+  home: P2/07-bayesian-inference/03-conj-families
+  prerequisites: [posterior-distribution, exponential-family]
+- id: posterior-mean
+  term:
+    en: posterior mean
+    vi: kỳ vọng hậu nghiệm
+  forms:
+    en: [posterior means]
+  home: P2/07-bayesian-inference/04-conj-summaries
+  prerequisites: [posterior-distribution, conditional-expectation]
+- id: credible-interval
+  term:
+    en: credible interval
+    vi: khoảng tin cậy Bayes
+  forms:
+    en: [credible intervals, credible set, credible sets]
+  home: P2/07-bayesian-inference/04-conj-summaries
+  prerequisites: [posterior-distribution, quantile-function]
+- id: highest-posterior-density-interval
+  term:
+    en: highest posterior density interval
+    vi: khoảng mật độ hậu nghiệm cao nhất
+  forms:
+    en: [highest posterior density intervals, HPD interval, HPD intervals, HPD set]
+  home: P2/07-bayesian-inference/04-conj-summaries
+  prerequisites: [credible-interval]
+- id: loss-function
+  term:
+    en: loss function
+    vi: hàm tổn thất
+  forms:
+    en: [loss functions, loss, squared loss, absolute loss]
+  home: P2/07-bayesian-inference/05-conj-decision
+  prerequisites: [estimator]
+- id: bayes-estimator
+  term:
+    en: Bayes estimator
+    vi: ước lượng Bayes
+  forms:
+    en: [Bayes estimators, Bayes estimate]
+  home: P2/07-bayesian-inference/05-conj-decision
+  prerequisites: [bayes-risk, posterior-distribution]
+  mathlib: ProbabilityTheory.IsBayesEstimator
+- id: bayes-risk
+  term:
+    en: Bayes risk
+    vi: rủi ro Bayes
+  forms:
+    en: [Bayes risks]
+  home: P2/07-bayesian-inference/05-conj-decision
+  prerequisites: [loss-function, prior-distribution, mean-squared-error]
+  mathlib: ProbabilityTheory.bayesRisk
+- id: posterior-predictive-distribution
+  term:
+    en: posterior predictive distribution
+    vi: phân phối dự báo hậu nghiệm
+  forms:
+    en: [posterior predictive distributions, predictive law, predictive distribution]
+  home: P2/07-bayesian-inference/06-conj-predictive
+  prerequisites: [posterior-distribution]
+- id: beta-binomial-distribution
+  term:
+    en: beta-binomial distribution
+    vi: phân phối beta-nhị thức
+  forms:
+    en: [beta-binomial law, beta-binomial distributions]
+  home: P2/07-bayesian-inference/06-conj-predictive
+  prerequisites: [beta-distribution, binomial-distribution]
+- id: improper-prior
+  term:
+    en: improper prior
+    vi: tiên nghiệm phi chính quy
+  forms:
+    en: [improper priors]
+  home: P2/07-bayesian-inference/07-conj-priors
+  prerequisites: [prior-distribution]
+- id: jeffreys-prior
+  term:
+    en: Jeffreys prior
+    vi: tiên nghiệm Jeffreys
+  forms:
+    en: [Jeffreys priors, Jeffreys's prior]
+  home: P2/07-bayesian-inference/07-conj-priors
+  prerequisites: [prior-distribution, fisher-information]
+- id: bayes-factor
+  term:
+    en: Bayes factor
+    vi: hệ số Bayes
+  forms:
+    en: [Bayes factors]
+  home: P2/07-bayesian-inference/09-conj-large-samples
+  prerequisites: [posterior-distribution, prior-distribution]

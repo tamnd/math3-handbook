@@ -1,0 +1,12 @@
+key: lindley1957
+type: article
+authors: [Dennis V. Lindley]
+title: A statistical paradox
+venue: Biometrika
+volume: "44"
+number: "1-2"
+pages: 187-192
+year: 1957
+doi: 10.1093/biomet/44.1-2.187
+open: false
+note: Shows that a result significant at a fixed level can give a high posterior probability to the null hypothesis when the sample is large, the effect now called Lindley's paradox.
