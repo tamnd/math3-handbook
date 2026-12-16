@@ -1,0 +1,9 @@
+title: Dữ liệu và thống kê mô tả
+budget: 30
+concepts: [iid-sample, sample-variance, trimmed-mean, median-absolute-deviation, sample-order-statistic, sample-quantile, empirical-distribution-function, glivenko-cantelli-theorem, kernel-density-estimate, bandwidth, quantile-quantile-plot]
+figures: [p2-desc-opening, p2-desc-mean-median, p2-desc-trimmed, p2-desc-order-stats, p2-desc-quantile-conventions, p2-desc-ecdf-steps, p2-desc-ecdf-converge, p2-desc-glivenko-grid, p2-desc-dkw-band, p2-desc-histogram-bins, p2-desc-kde, p2-desc-qq]
+sources: [student1908, bortkiewicz1898, tukey1977, welford1962, hyndman1996, kolmogorov1933b, glivenko1933, cantelli1933, dvoretzky1956, massart1990, rosenblatt1956, parzen1962, silverman1986, anscombe1973, huber1981, freedman2007, blitzstein2019, efron2016]
+source: content/P2-statistics/01-descriptive-statistics/chapter.yaml
+source_hash: "0476fe03"
+translator: agent
+reviewed_by: ""
