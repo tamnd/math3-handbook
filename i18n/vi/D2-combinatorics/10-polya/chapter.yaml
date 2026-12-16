@@ -1,0 +1,9 @@
+title: "Đếm sai khác đối xứng: bổ đề Burnside và định lý Pólya"
+budget: 26
+concepts: [permutation-group, necklace, bracelet, cycle-index, pattern-inventory, polya-enumeration-theorem]
+figures: [d2-pol-opening, d2-pol-necklace-orbits, d2-pol-fixed-points, d2-pol-bracelets, d2-pol-cube-rotations, d2-pol-inventory, d2-pol-graphs-4, d2-pol-graph-counts, d2-pol-alkanes]
+sources: [burnside1897, frobenius1887, redfield1927, polya1937, cayley1857, cayley1875, otter1948, rains1999, harary1973, stanley1999, flajolet2009]
+source: content/D2-combinatorics/10-polya/chapter.yaml
+source_hash: "ef84b0c7"
+translator: agent
+reviewed_by: ""
