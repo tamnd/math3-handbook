@@ -1,7 +1,7 @@
 ---
 title: "Ước lượng điểm: độ chệch, phương sai và tính vững"
 source: content/P2-statistics/03-point-estimation/index.md
-source_hash: "e7064985"
+source_hash: "371443dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,9 +12,9 @@ Ana tung một đồng xu bị cong 10 lần và được 3 lần ngửa. Phỏn
 Sai số bình phương trung bình của ba ước lượng của $p$ từ $X$ lần ngửa trong $n = 10$ lần tung, theo $p$ thật. Trục đứng biểu diễn 100 lần sai số. Các đường cong cắt nhau: mỗi ước lượng là ước lượng tốt nhất với một số giá trị của $p$.
 :::
 
-Chương này làm chính xác câu hỏi “một ước lượng tốt đến mức nào?”. Chương bắt đầu với các mô hình thống kê: một họ các phân phối, mỗi phân phối ứng với một giá trị của một tham số. Một ước lượng là một hàm của dữ liệu mà ta dùng để đoán tham số. Độ chệch của nó là sai số trung bình của nó, và sai số bình phương trung bình của nó là bình phương độ chệch cộng với phương sai của nó. Hai số hạng này thường kéo về hai hướng ngược nhau. Một ước lượng vững hội tụ về giá trị thật khi mẫu lớn lên, và phương pháp mômen cho những ước lượng như vậy trong nhiều mô hình.
+Chương này làm chính xác câu hỏi “một ước lượng tốt đến mức nào?”. Chương bắt đầu với các mô hình thống kê: một họ các phân phối, mỗi phân phối ứng với một giá trị của một tham số. Một ước lượng là một hàm của dữ liệu mà ta dùng để đoán tham số. Sai số bình phương trung bình của nó là bình phương độ chệch cộng với phương sai. Một ước lượng vững hội tụ về giá trị thật khi mẫu lớn lên, và phương pháp mômen cho những ước lượng như vậy trong nhiều mô hình.
 
-Nửa sau của chương hỏi phần nào của dữ liệu là quan trọng. Một thống kê đủ giữ toàn bộ thông tin về tham số, và định lý phân tích nhân tử tìm ra một thống kê như vậy. Định lý của Rao và Blackwell cải thiện một ước lượng bằng cách lấy điều kiện của nó theo một thống kê đủ, và định lý của Lehmann và Scheffé cho biết khi nào kết quả là ước lượng không chệch tốt nhất. Mục cuối cùng so sánh các ước lượng có đường cong sai số cắt nhau, như trung bình và trung vị.
+Nửa sau của chương hỏi phần nào của dữ liệu là quan trọng. Một thống kê đủ giữ toàn bộ thông tin về tham số, và định lý phân tích nhân tử tìm ra một thống kê như vậy. Định lý của Rao và Blackwell cải thiện một ước lượng bằng cách lấy điều kiện của nó theo một thống kê đủ, và định lý của Lehmann và Scheffé cho biết khi nào kết quả là ước lượng không chệch tốt nhất.
 
 ## Mục tiêu
 

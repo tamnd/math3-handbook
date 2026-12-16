@@ -1,14 +1,14 @@
 ---
 title: Phương pháp mômen
 source: content/P2-statistics/03-point-estimation/04-pest-moments.md
-source_hash: "35827679"
+source_hash: "9efdb9cd"
 translator: agent
 reviewed_by: ""
 ---
 
 Các ước lượng cho tới giờ đến từ những phỏng đoán tốt. Bây giờ ta muốn một công thức dùng được trong mọi mô hình có ít tham số. Công thức tổng quát lâu đời nhất là khớp các mômen. Một mô hình có $k$ tham số dự đoán $k$ mômen đầu tiên của dữ liệu như các hàm của các tham số. Mẫu cho $k$ mômen mẫu đầu tiên. Cho hai danh sách bằng nhau, và giải ra các tham số.
 
-Karl Pearson đưa ra phương pháp này năm 1894 [@pearson1894]. Ông có các số đo của những con cua từ vịnh Naples, và ông nghĩ rằng chúng đến từ hai quần thể. Vì vậy ông khớp một hỗn hợp của hai phân phối chuẩn, như trong @ex:pest-mixture-labels nhưng với hai phương sai chưa biết. Mô hình đó có năm tham số. Pearson khớp năm mômen đầu tiên và đưa các phương trình về một phương trình đa thức bậc 9. Hai nghiệm của nó có ý nghĩa, và ông chọn giữa chúng bằng mômen thứ sáu [@amendola2016]. Ngày nay cùng ý tưởng đó cho các giá trị ước lượng nhanh trong nhiều mô hình, và các giá trị khởi đầu cho những phương pháp tốt hơn.
+Karl Pearson đưa ra phương pháp này năm 1894 [@pearson1894]. Ông khớp một hỗn hợp của hai phân phối chuẩn với các số đo của loài cua, như trong @ex:pest-mixture-labels nhưng với hai phương sai chưa biết, bằng cách khớp năm mômen [@amendola2016]. Ngày nay cùng ý tưởng đó cho các giá trị ước lượng nhanh trong nhiều mô hình, và các giá trị khởi đầu cho những phương pháp tốt hơn.
 
 ## Phương pháp
 
@@ -57,13 +57,13 @@ Cố định một kết cục trong $A$. Điểm $\mu(\theta)$ nằm trong tậ
 
 Với mô hình gamma, ánh xạ mômen theo kỳ vọng và phương sai là $(\alpha, \beta) \mapsto (\frac\alpha\beta, \frac{\alpha}{\beta^2})$, từ $(0, \infty)^2$ lên $(0, \infty)^2$, với ánh xạ ngược liên tục $(m, v) \mapsto (\frac{m^2}{v}, \frac mv)$. Theo các mômen gốc, ảnh là tập mở $U = \{(m_1, m_2) : m_1 > 0, \ m_2 > m_1^2\}$. Vậy $\hat\alpha$ và $\hat\beta$ vững mạnh. Một mẫu từ một phân phối liên tục rơi ra ngoài $U$ chỉ khi mọi $X_i$ bằng nhau, điều này có xác suất 0.
 
-Định lý không nói gì về độ lớn của sai số. Trong mô hình đều, cả $2\bar X_n$ và $\frac{n+1}{n} M_n$ đều vững, nhưng cái thứ nhất có sai số cỡ $\frac{1}{\sqrt n}$ và cái thứ hai cỡ $\frac1n$. Phương pháp chỉ dùng dữ liệu qua các mômen mẫu, và nó lãng phí thông tin trong giá trị lớn nhất (@sec:pest-sufficiency).
+Định lý không nói gì về độ lớn của sai số. Trong mô hình đều, cả $2\bar X_n$ và $\frac{n+1}{n} M_n$ đều vững, nhưng cái thứ nhất có sai số cỡ $\frac{1}{\sqrt n}$ và cái thứ hai cỡ $\frac1n$.
 
 ::: pitfall pit:pest-moments-outside (Một giá trị ước lượng theo mômen có thể mâu thuẫn với dữ liệu)
-Trong mô hình đều trên $(0, \theta)$, Ana quan sát được 0.2, 0.3 và 2.0. Phương pháp mômen cho $\hat\theta = 2\bar X_3 = 2 \cdot \frac{2.5}{3} \approx 1.67$. Nhưng một quan sát là 2.0, nên chắc chắn $\theta \ge 2$. Giá trị ước lượng là không thể dưới mô hình. Phương pháp khớp các trung bình và bỏ qua giá của phân phối. Tương tự, các giá trị ước lượng theo mômen của một phương sai có thể ra âm trong những mô hình mà một phương sai là hiệu của các mômen. Luôn kiểm tra rằng một giá trị ước lượng là một giá trị có thể của tham số, và phù hợp với dữ liệu.
+Trong mô hình đều trên $(0, \theta)$, Ana quan sát được 0.2, 0.3 và 2.0. Phương pháp mômen cho $\hat\theta = 2\bar X_3 = 2 \cdot \frac{2.5}{3} \approx 1.67$. Nhưng một quan sát là 2.0, nên chắc chắn $\theta \ge 2$. Giá trị ước lượng là không thể dưới mô hình. Phương pháp khớp các trung bình và bỏ qua giá của phân phối. Luôn kiểm tra rằng một giá trị ước lượng là một giá trị có thể của tham số, và phù hợp với dữ liệu.
 :::
 
-Phương pháp cũng cần ánh xạ mômen là đơn ánh. Với hỗn hợp của Tom với $\Theta = (0, 1) \times \mathbb{R}^2$, ánh xạ không là đơn ánh, vì các nhãn có thể đổi chỗ cho nhau. Hỗn hợp của Pearson gặp một vấn đề tương tự: phương trình của ông có nhiều hơn một nghiệm chấp nhận được, và ông cần thêm một mômen để chọn.
+Phương pháp cũng cần ánh xạ mômen là đơn ánh. Với hỗn hợp của Tom với $\Theta = (0, 1) \times \mathbb{R}^2$, ánh xạ không là đơn ánh, vì các nhãn có thể đổi chỗ cho nhau.
 
 ::: check chk:pest-moments
 1. Tìm ước lượng theo phương pháp mômen của $p$ trong mô hình hình học $P_p(X = k) = (1 - p)^{k-1} p$, $k = 1, 2, \dots$, trong đó $E_p X = \frac1p$.

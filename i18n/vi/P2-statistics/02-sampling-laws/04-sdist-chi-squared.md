@@ -1,12 +1,12 @@
 ---
 title: Phân phối khi bình phương
 source: content/P2-statistics/02-sampling-laws/04-sdist-chi-squared.md
-source_hash: "5750125c"
+source_hash: "102d48a9"
 translator: agent
 reviewed_by: ""
 ---
 
-P1 đã định nghĩa phân phối khi bình phương $\chi^2(k)$ là phân phối gamma $\operatorname{Gamma}(\frac{k}{2}, \frac12)$ (@def:cl-chi-squared). Mục này chứng minh rằng đó là phân phối của tổng $k$ bình phương của các biến chuẩn tắc, và hơn thế: bình phương độ dài hình chiếu của một vectơ chuẩn tắc lên một không gian con $r$ chiều có phân phối $\chi^2(r)$.
+P1 đã định nghĩa phân phối khi bình phương $\chi^2(k)$ là phân phối gamma $\operatorname{Gamma}(\frac{k}{2}, \frac12)$ (@def:cl-chi-squared). Mục này chứng minh rằng đó là phân phối của tổng $k$ bình phương của các biến chuẩn tắc. Nó còn chứng minh hơn thế: bình phương độ dài hình chiếu của một vectơ chuẩn tắc lên một không gian con $r$ chiều có phân phối $\chi^2(r)$.
 
 ## Tổng các bình phương
 

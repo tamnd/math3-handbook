@@ -26,7 +26,7 @@ So $k = 2$, $T(x) = (x, x^2)$ and $\eta = \big( \frac{\mu}{\sigma^2}, -\frac{1}{
 5. Gamma. $\frac{\beta^\alpha}{\Gamma(\alpha)} x^{\alpha - 1} e^{-\beta x} = \frac1x \exp\big( \alpha \log x - \beta x + \alpha \log\beta - \log \Gamma(\alpha) \big)$ for $x > 0$, with $T(x) = (\log x, x)$ and $\eta = (\alpha, -\beta)$.
 :::
 
-The binomial model with a known number of trials is a one-parameter family in the same way as the Bernoulli model. The beta law is a two-parameter family with $T(x) = (\log x, \log(1 - x))$ (@exr:pest-beta-family).
+The beta law is a two-parameter family with $T(x) = (\log x, \log(1 - x))$ (@exr:pest-beta-family).
 
 ## Sufficient statistics and moments
 
@@ -42,7 +42,7 @@ and the vector of sums $\big( \sum_i T_1(X_i), \dots, \sum_i T_k(X_i) \big)$ is 
 The product of the exponentials is the exponential of the sum, which gives the formula. It has the form $g(t(x); \theta) \, h_n(x)$ of @thm:pest-factorization, with $t(x)$ the vector of sums, $h_n(x) = \prod_i h(x_i)$ and $g(t; \theta) = \exp\big( \sum_j \eta_j(\theta) t_j - n B(\theta) \big)$.
 :::
 
-So for any $n$ the data reduce to $k$ numbers: $\sum_i X_i$ for the Bernoulli, Poisson and exponential models, $(\sum_i X_i, \sum_i X_i^2)$ for the normal model, and $(\sum_i \log X_i, \sum_i X_i)$ for the gamma model. Under some conditions on the support, a converse holds: a model with continuous densities whose sufficient statistic has a fixed dimension for every $n$ is an exponential family. This is the theorem of Darmois, Koopman and Pitman [@lehmann1998].
+So for any $n$ the data reduce to $k$ numbers: $\sum_i X_i$ for the Bernoulli, Poisson and exponential models, $(\sum_i X_i, \sum_i X_i^2)$ for the normal model, and $(\sum_i \log X_i, \sum_i X_i)$ for the gamma model.
 
 The log-normalizer carries the moments of $T$. @fig:pest-expfam shows it for the Poisson model.
 
@@ -62,14 +62,14 @@ because the last integral is the total mass of the law with the parameter $\eta 
 The log-normalizer $A(\eta) = e^\eta$ of the Poisson model in natural form. At $\eta = \log 2$, the parameter of $\operatorname{Poisson}(2)$, the tangent line has the slope $A'(\log 2) = 2$, the mean of the law. The curvature $A''(\log 2) = 2$ is the variance.
 :::
 
-For the Poisson model, $A(\eta) = e^\eta$, so $A'(\eta) = A''(\eta) = e^\eta = \lambda$: the mean and the variance are both $\lambda$, as in @thm:poisson-mean-variance. For the Bernoulli model, $A'(\eta) = \frac{e^\eta}{1 + e^\eta} = p$ and $A''(\eta) = \frac{e^\eta}{(1 + e^\eta)^2} = p(1 - p)$. For the exponential model, $A'(\eta) = -\frac1\eta = \frac1\lambda$ and $A''(\eta) = \frac{1}{\eta^2} = \frac{1}{\lambda^2}$. Each time the derivatives of one function give the mean and the variance, with no sums or integrals.
+For the Poisson model, $A(\eta) = e^\eta$, so $A'(\eta) = A''(\eta) = e^\eta = \lambda$: the mean and the variance are both $\lambda$, as in @thm:poisson-mean-variance. The derivatives of one function give the mean and the variance, with no sums or integrals.
 
 The proposition also links the family to the method of moments. In a one-parameter family the moment equation for $T$ is
 $$ A'(\hat\eta) = \frac1n \sum_{i=1}^n T(X_i) . $$
 Since $A'' > 0$ when $T$ is not constant, $A'$ is increasing, and this equation has at most one solution. Chapter 4 shows that this solution is also the maximum likelihood estimator, so in exponential families the two methods agree.
 
 ::: pitfall pit:pest-expfam-support (A support that moves is not an exponential family)
-The uniform law on $(0, \theta)$ has the density $\frac1\theta 1\{0 < x < \theta\}$. The indicator depends on $\theta$ and $x$ together, and it cannot be written as $h(x) \exp(\eta(\theta) T(x) - B(\theta))$. In such a form the set where the density is positive is the set where $h > 0$, which does not change with $\theta$. So the uniform model is not an exponential family, even though it has the one-dimensional sufficient statistic $M_n$. The same holds for the shifted exponential law on $(\theta, \infty)$.
+The uniform law on $(0, \theta)$ has the density $\frac1\theta 1\{0 < x < \theta\}$. The indicator depends on $\theta$ and $x$ together, and it cannot be written as $h(x) \exp(\eta(\theta) T(x) - B(\theta))$. In such a form the set where the density is positive is the set where $h > 0$, which does not change with $\theta$. So the uniform model is not an exponential family, even though it has the one-dimensional sufficient statistic $M_n$.
 :::
 
 ::: check chk:pest-exponential-families

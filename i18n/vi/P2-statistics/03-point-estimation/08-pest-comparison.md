@@ -1,7 +1,7 @@
 ---
 title: So sánh các ước lượng
 source: content/P2-statistics/03-point-estimation/08-pest-comparison.md
-source_hash: "a0207af6"
+source_hash: "aded3b27"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Sai số bình phương trung bình của $\bar X$, $0.8 \bar X$ và $0.5 \bar X
 
 ## Không có ước lượng nào tốt nhất ở mọi nơi
 
-Liệu có ước lượng $T^*$ nào có sai số bình phương trung bình nhỏ nhất tại mọi $\theta$ cùng một lúc không? So sánh nó với ước lượng hằng $T = \theta_0$, có sai số 0 tại $\theta_0$. Khi đó $\operatorname{MSE}_{T^*}(\theta_0) = 0$, nên $T^* = \theta_0$ với xác suất 1 dưới $P_{\theta_0}$. Trong mô hình chuẩn, mọi $P_\theta$ gán xác suất 0 cho cùng những tập hợp, vì mọi hàm mật độ đều dương ở mọi nơi. Vậy $T^* = \theta_0$ với xác suất 1 dưới mọi $P_\theta$. Cùng lập luận đó với một giá trị khác $\theta_1 \ne \theta_0$ cho $T^* = \theta_1$, mâu thuẫn. Vậy trong mô hình này không có ước lượng nào tốt nhất tại mọi $\theta$.
+Liệu có ước lượng $T^*$ nào có sai số bình phương trung bình nhỏ nhất tại mọi $\theta$ cùng một lúc không? Nó phải tốt hơn hằng số $\theta_0$, vốn có sai số 0 tại $\theta_0$, nên $T^* = \theta_0$ với xác suất 1 dưới $P_{\theta_0}$. Trong mô hình chuẩn mọi $P_\theta$ có cùng các tập có xác suất 0, nên $T^* = \theta_0$ dưới mọi $P_\theta$, và cũng $T^* = \theta_1$ với mọi $\theta_1$ khác. Vậy trong mô hình này không có ước lượng nào tốt nhất tại mọi $\theta$.
 
 Có ba lối thoát, và mỗi lối dẫn tới một phần của thống kê.
 
@@ -54,7 +54,7 @@ Do đó $P(\sqrt n \operatorname{Med}_n \le x) \to 1 - \Phi(-2f(0)x) = \Phi(2 f(
 Tỉ số của các phương sai $\frac{\sigma^2}{n}$ và $\frac{1}{4 f(0)^2 n}$ là $4 f(0)^2 \sigma^2$. Với $\mathcal{N}(0, \sigma^2)$, $f(0) = \frac{1}{\sqrt{2\pi}\sigma}$ và hiệu quả là $\frac{4\sigma^2}{2\pi\sigma^2} = \frac2\pi$. Với phân phối Laplace, $f(0) = \frac{1}{2b}$ và $\sigma^2 = 2b^2$, nên hiệu quả là $4 \cdot \frac{1}{4b^2} \cdot 2b^2 = 2$.
 :::
 
-Với phân phối chuẩn, trung vị cần khoảng $\frac{\pi}{2} \approx 1.57$ lần số quan sát so với trung bình. Với phân phối Laplace, có đuôi nặng hơn, nó chỉ cần một nửa. @fig:pest-mean-median biểu diễn hiệu quả với các phân phối $t$ Student với $\nu$ bậc tự do, mà Chương 2 định nghĩa. Với $\nu = 3$ trung vị tốt hơn, với hiệu quả khoảng 1.62. Hai ước lượng tốt như nhau ở giữa $\nu = 4$ và $\nu = 5$. Với phân phối Cauchy, phân phối $t$ với $\nu = 1$, trung bình hoàn toàn không có phương sai: $\bar X_n$ có cùng phân phối Cauchy như một quan sát, và nó không vững, trong khi trung vị thì vững.
+Với phân phối chuẩn, trung vị cần khoảng $\frac{\pi}{2} \approx 1.57$ lần số quan sát so với trung bình. Với phân phối Laplace, có đuôi nặng hơn, nó chỉ cần một nửa. @fig:pest-mean-median biểu diễn hiệu quả với các phân phối $t$ Student với $\nu$ bậc tự do, mà Chương 2 định nghĩa. Với $\nu = 3$ trung vị tốt hơn, với hiệu quả khoảng 1.62. Với phân phối Cauchy, phân phối $t$ với $\nu = 1$, trung bình hoàn toàn không có phương sai: $\bar X_n$ có cùng phân phối Cauchy như một quan sát, và nó không vững, trong khi trung vị thì vững.
 
 ::: figure fig:pest-mean-median {fig=p2-pest-mean-median width=0.75}
 Hiệu quả tương đối $4 f(0)^2 \sigma^2$ của trung vị so với trung bình với các phân phối $t$ Student với $\nu = 3, \dots, 30$ bậc tự do. Phía trên đường ở mức 1 trung vị tốt hơn. Các chấm giảm từ khoảng 1.62 tại $\nu = 3$ về phía giá trị chuẩn $\frac2\pi \approx 0.64$ (nét đứt).
@@ -62,9 +62,9 @@ Hiệu quả tương đối $4 f(0)^2 \sigma^2$ của trung vị so với trung 
 
 ## Hiệu quả hay bền vững
 
-Trung bình là ước lượng không chệch tốt nhất của tâm một phân phối chuẩn (@ex:pest-umvu-cases). Trung vị chỉ dùng thứ tự của các quan sát. Nó mất khoảng một phần ba thông tin với phân phối chuẩn, nhưng nó bền vững. Một giá trị bất thường có thể đẩy trung bình đi xa tùy ý, nhưng nó chỉ đẩy trung vị tới nhiều nhất một quan sát kế bên. Khi đuôi nặng, hoặc một vài giá trị có thể sai, trung vị thắng. [[trimmed-mean|Trung bình cắt tỉa]] của Chương 1 (@def:desc-trimmed-mean) nằm giữa hai ước lượng này.
+Trung bình là ước lượng không chệch tốt nhất của tâm một phân phối chuẩn (@ex:pest-umvu-cases). Nó mất khoảng một phần ba thông tin với phân phối chuẩn, nhưng nó bền vững. Một giá trị bất thường có thể đẩy trung bình đi xa tùy ý, nhưng nó chỉ đẩy trung vị tới nhiều nhất một quan sát kế bên. Khi đuôi nặng, hoặc một vài giá trị có thể sai, trung vị thắng. [[trimmed-mean|Trung bình cắt tỉa]] của Chương 1 (@def:desc-trimmed-mean) nằm giữa hai ước lượng này.
 
-Lựa chọn phụ thuộc vào điều ta tin về dữ liệu, và đó lại là câu hỏi về mô hình (@pit:pest-model-assumption). Khi mô hình còn đáng ngờ, ta muốn những ước lượng giữ hiệu quả cao trên cả một dải mô hình và không thất bại nặng trong mô hình nào. P7 và các chương sau của P2 quay lại ý tưởng này.
+Lựa chọn phụ thuộc vào điều ta tin về dữ liệu, và đó lại là câu hỏi về mô hình (@pit:pest-model-assumption). P7 nghiên cứu những ước lượng giữ hiệu quả trên cả một dải mô hình.
 
 ::: pitfall pit:pest-efficiency-asymptotic (Hiệu quả tương đối là một số đo cho mẫu lớn)
 Hiệu quả $\frac2\pi$ là một giới hạn khi $n \to \infty$. Với các mẫu nhỏ, tỉ số chính xác của các phương sai khác đi. Với các mẫu chuẩn cỡ 3, trung vị có phương sai $0.449\,\sigma^2$ và trung bình có $0.333\,\sigma^2$, nên tỉ số là $0.74$, không phải $0.64$. Với cỡ 11 tỉ số là $0.66$. Với các mẫu nhỏ, hãy mô phỏng bằng `MonteCarlo` và ước lượng `Median` của gói Go.

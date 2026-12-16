@@ -101,18 +101,6 @@ title: Solutions
 2. With $\mu_4 = 3\sigma^4$, the bracket is $\big( 3 - \frac{n-3}{n-1} \big)\sigma^4 = \frac{2n}{n-1}\sigma^4$, and the variance is $\frac{2\sigma^4}{n-1}$, as in @prop:pest-s2-mse.
 :::
 
-::: solution exr:pest-identifiable
-1. $(\mu_1, \mu_2)$ and $(\mu_1 + 1, \mu_2 - 1)$ give the same law of the data.
-2. Only functions of $\mu_1 + \mu_2$. If $g$ takes different values at two points with the same sum, the argument of @sec:pest-consistency shows that no estimator of $g$ is consistent. Functions $g = k(\mu_1 + \mu_2)$ with $k$ continuous are estimated by $k(\bar X_n)$.
-3. The joint law determines the means $\mu_1 + \mu_2$ and $1 + \mu_2$, and these determine $\mu_2$ and then $\mu_1$. As both sample sizes grow, $\bar Y - 1 \to \mu_2$ and $\bar X - \bar Y + 1 \to \mu_1$.
-:::
-
-::: solution exr:pest-capture-bias
-1. $P_N(K = 0) = \binom{N - M}{n} / \binom Nn > 0$ when $N - M \ge n$. On this event $\hat N = \frac{nM}{0}$ is infinite, so its mean is infinite or undefined.
-2. $E_N \frac{1}{K+1} = \frac{1}{(M+1)\binom Nn} \sum_k \binom{M+1}{k+1}\binom{N-M}{n-k}$. With $j = k + 1$, the sum over $j \ge 1$ of $\binom{M+1}{j}\binom{N-M}{n+1-j}$ is $\binom{N+1}{n+1} - \binom{N-M}{n+1}$, by Vandermonde's identity. Multiply by $(M + 1)(n + 1)$ and use $(n + 1)\binom{N+1}{n+1} = (N + 1)\binom Nn$.
-3. If $M + n \ge N$, then $N - M < n + 1$ and $\binom{N - M}{n + 1} = 0$. For Minh, $\tilde N = \frac{51 \cdot 41}{9} - 1 \approx 231.3$. Here $M + n = 90$ is far below the likely $N$, so $\tilde N$ is not exactly unbiased. But the last term of part 2 is tiny: for $N = 250$ the bias is about $-0.009$.
-:::
-
 ::: solution exr:pest-compute
 The estimator $2\bar X_n$ is the function `func(x []float64) float64 { return 2 * estimate.Mean(x) }`, and the multiples of $M_n$ use `estimate.Max` in the same way. Each estimator is passed to `MonteCarlo` with `Uniform(1)`, $n = 10$ and $\theta = 1$.
 

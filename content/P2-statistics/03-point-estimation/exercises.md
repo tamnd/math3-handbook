@@ -64,23 +64,6 @@ $$ \operatorname{Var} S_n^2 = \frac1n \Big( \mu_4 - \frac{n - 3}{n - 1} \sigma^4
 2. Check the formula for normal data, where $\mu_4 = 3\sigma^4$, against @prop:pest-s2-mse.
 :::
 
-::: exercise exr:pest-identifiable {level=2}
-Ana weighs an object of the unknown mass $\mu_1$ on a scale with the unknown offset $\mu_2$. Each reading is $X_i \sim \mathcal{N}(\mu_1 + \mu_2, 1)$, independent.
-
-1. Show that the model with $\theta = (\mu_1, \mu_2) \in \mathbb{R}^2$ is not identifiable.
-2. Which functions $g(\mu_1, \mu_2)$ can have a consistent estimator?
-3. Ana also weighs a reference object of the known mass 1 kg, with readings $Y_j \sim \mathcal{N}(1 + \mu_2, 1)$. Show that the joint model for the $X_i$ and $Y_j$ is identifiable, and give consistent estimators of $\mu_1$ and $\mu_2$.
-:::
-
-::: exercise exr:pest-capture-bias {level=2}
-In the capture model, let $K$ be hypergeometric with the parameters $N$, $M$ and $n$.
-
-1. Show that $P_N(K = 0) > 0$ when $N - M \ge n$. Explain why $\hat N = \frac{nM}{K}$ has no finite mean.
-2. Use $\frac{1}{k+1} \binom Mk = \frac{1}{M+1} \binom{M+1}{k+1}$ and the identity of Vandermonde to show that
-$$ E_N \Big[ \frac{(M + 1)(n + 1)}{K + 1} \Big] = N + 1 - \frac{(n + 1) \binom{N - M}{n + 1}}{\binom Nn} . $$
-3. Deduce that $\tilde N = \frac{(M + 1)(n + 1)}{K + 1} - 1$ is unbiased for $N$ when $M + n \ge N$. Compute $\tilde N$ for Minh's data.
-:::
-
 ::: exercise exr:pest-compute {level=2 compute=true}
 Use the package `examples/P2/estimate` with the sampler `Uniform(1)`, $n = 10$ and $R = 100000$ repetitions to estimate the bias, the variance and the mean squared error of four estimators of $\theta = 1$: $2\bar X_n$, $M_n$, $\frac{n+1}{n} M_n$ and $\frac{n+2}{n+1} M_n$. Write the last one and $2\bar X_n$ as small functions of the type `Estimator`.
 
@@ -140,4 +123,3 @@ In the Second World War, analysts at the American Embassy in London estimated th
 
 - You can use an estimator with the bias 0 and a large variance, or one with a small bias and a small variance. Which would you choose to estimate the size of a fish stock for a fishing quota? Does the answer depend on who pays for an error in each direction?
 - Sufficiency says that the order of coin tosses carries no information about $p$. Discuss in a group a case where the order of the results does matter, and what that says about the model.
-- The serial number method beat the intelligence reports in the war. Discuss why a simple statistical model can beat expert judgement, and when it might not.

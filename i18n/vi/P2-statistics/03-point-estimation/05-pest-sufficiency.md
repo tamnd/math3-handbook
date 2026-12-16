@@ -1,7 +1,7 @@
 ---
 title: Tính đủ
 source: content/P2-statistics/03-point-estimation/05-pest-sufficiency.md
-source_hash: "e5b81d4c"
+source_hash: "e97d27d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,8 +21,6 @@ Cho $\{P_\theta : \theta \in \Theta\}$ là một mô hình cho dữ liệu $X$. 
 $$ P_\theta(X = x \mid T = s) \quad \text{không phụ thuộc vào } \theta , $$
 với mọi $x$ và mọi $s$ với $P_\theta(T = s) > 0$. Tổng quát, nó nghĩa là với mỗi biến cố $B$ có một hàm $q_B$ với $P_\theta(X \in B \mid T) = q_B(T)$ với mọi $\theta$ (@def:conditional-expectation).
 :::
-
-Fisher đặt tên này trong cùng bài báo năm 1922. Tiêu chuẩn đủ của ông đòi hỏi rằng “no other statistic which can be calculated from the same sample provides any additional information as to the value of the parameter to be estimated” [@fisher1922, p. 310], tức là không thống kê nào khác tính được từ cùng mẫu đó cung cấp thêm thông tin gì về giá trị của tham số cần ước lượng.
 
 Đây là một cách để thấy định nghĩa cho ta điều gì. Giả sử Minh chỉ giữ giá trị $T = s$ và vứt dữ liệu đi. Vì phân phối có điều kiện của $X$ khi biết $T = s$ không phụ thuộc vào $\theta$, cậu có thể rút một tập dữ liệu mới $X'$ từ nó bằng máy tính, mà không cần biết $\theta$. Khi đó $X'$ có cùng phân phối đồng thời với $X$, với mọi $\theta$:
 $$ P_\theta(X' = x) = \sum_s P_\theta(T = s) \, P(X = x \mid T = s) = P_\theta(X = x) . $$
@@ -56,7 +54,7 @@ $$ f(x; \theta) = P_\theta(X = x, \ T = t(x)) = P_\theta(T = t(x)) \, q(x) = g(t
 Nếu $P_\theta(T = t(x)) = 0$ thì $f(x; \theta) = 0$ và $g(t(x); \theta) = 0$, nên cả hai vế bằng 0.
 :::
 
-Với các hàm mật độ, chứng minh cần các phân phối có điều kiện khi biết những biến cố có xác suất 0, và ta không trình bày nó. Lehmann và Casella xét trường hợp tổng quát [@lehmann1998, Section 1.6], và P7 chứng minh nó. Phép phân tích nhân tử cho phép ta đọc ra các thống kê đủ từ công thức của hàm mật độ đồng thời.
+Với các hàm mật độ, chứng minh cần các phân phối có điều kiện khi biết những biến cố có xác suất 0, và ta không trình bày nó. Phép phân tích nhân tử cho phép ta đọc ra các thống kê đủ từ công thức của hàm mật độ đồng thời.
 
 ::: example ex:pest-factorization-cases
 Viết hàm khối xác suất hoặc hàm mật độ đồng thời của một mẫu dưới dạng một tích, và gom các nhân tử chứa $\theta$.
@@ -70,12 +68,6 @@ Biểu thức này chỉ phụ thuộc vào dữ liệu qua $(\sum_i x_i, \sum_i
 :::
 
 Trường hợp thứ ba giải thích kết quả của @prop:pest-uniform-max. Ước lượng $2\bar X_n$ dùng tổng, vốn không đủ trong mô hình đều, và nó trả giá bằng một sai số lớn hơn. Ước lượng từ giá trị lớn nhất dùng thống kê đủ.
-
-Các mô hình khác nhau cho cùng một dữ liệu có thể có những thống kê đủ khác nhau. Trung bình mẫu đủ cho kỳ vọng của phân phối chuẩn với phương sai đã biết, nhưng không đủ cho tâm của một phân phối Cauchy (@def:cauchy-law). Với tâm Cauchy, không cách làm gọn dữ liệu nào gọn hơn mẫu đã sắp xếp là đủ [@lehmann1998]. Mẫu đã sắp xếp đủ trong mọi mô hình như vậy (@exr:pest-order-sufficient).
-
-::: pitfall pit:pest-sufficiency-model (Tính đủ chỉ đúng bên trong mô hình)
-“Cặp $(\bar X_n, S_n^2)$ là đủ” là một phát biểu về mô hình chuẩn. Nếu dữ liệu có một giá trị ngoại lai, một độ lệch hoặc một đỉnh thứ hai, cặp này che giấu nó, và một phép kiểm tra mô hình cần toàn bộ dữ liệu. Chỉ làm gọn dữ liệu về một thống kê đủ sau khi bạn tin vào mô hình, và giữ dữ liệu thô cho những phép kiểm tra của @pit:pest-model-assumption.
-:::
 
 ::: check chk:pest-sufficiency
 1. Cho $X_1, X_2$ có phân phối Bernoulli với tham số $p$. Chứng minh rằng riêng $X_1$ không đủ: tìm $P_p(X = (1, 0) \mid X_1 = 1)$.

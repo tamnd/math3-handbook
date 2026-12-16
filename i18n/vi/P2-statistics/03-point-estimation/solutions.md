@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P2-statistics/03-point-estimation/solutions.md
-source_hash: "1578f3cf"
+source_hash: "ac3f0eb8"
 translator: agent
 reviewed_by: ""
 ---
@@ -103,18 +103,6 @@ reviewed_by: ""
 ::: solution exr:pest-s2-consistent
 1. $S_n^2$ không chệch, và phương sai của nó dần tới 0, nên sai số của nó dần tới 0 và @prop:pest-mse-consistent áp dụng được.
 2. Với $\mu_4 = 3\sigma^4$, biểu thức trong ngoặc là $\big( 3 - \frac{n-3}{n-1} \big)\sigma^4 = \frac{2n}{n-1}\sigma^4$, và phương sai là $\frac{2\sigma^4}{n-1}$, như trong @prop:pest-s2-mse.
-:::
-
-::: solution exr:pest-identifiable
-1. $(\mu_1, \mu_2)$ và $(\mu_1 + 1, \mu_2 - 1)$ cho cùng phân phối của dữ liệu.
-2. Chỉ những hàm của $\mu_1 + \mu_2$. Nếu $g$ nhận những giá trị khác nhau tại hai điểm có cùng tổng thì lập luận của @sec:pest-consistency cho thấy không ước lượng nào của $g$ vững. Các hàm $g = k(\mu_1 + \mu_2)$ với $k$ liên tục được ước lượng bởi $k(\bar X_n)$.
-3. Phân phối đồng thời xác định các trung bình $\mu_1 + \mu_2$ và $1 + \mu_2$, và chúng xác định $\mu_2$ rồi $\mu_1$. Khi cả hai cỡ mẫu tăng, $\bar Y - 1 \to \mu_2$ và $\bar X - \bar Y + 1 \to \mu_1$.
-:::
-
-::: solution exr:pest-capture-bias
-1. $P_N(K = 0) = \binom{N - M}{n} / \binom Nn > 0$ khi $N - M \ge n$. Trên biến cố này $\hat N = \frac{nM}{0}$ là vô hạn, nên trung bình của nó vô hạn hoặc không xác định.
-2. $E_N \frac{1}{K+1} = \frac{1}{(M+1)\binom Nn} \sum_k \binom{M+1}{k+1}\binom{N-M}{n-k}$. Với $j = k + 1$, tổng theo $j \ge 1$ của $\binom{M+1}{j}\binom{N-M}{n+1-j}$ là $\binom{N+1}{n+1} - \binom{N-M}{n+1}$, theo đẳng thức Vandermonde. Nhân với $(M + 1)(n + 1)$ và dùng $(n + 1)\binom{N+1}{n+1} = (N + 1)\binom Nn$.
-3. Nếu $M + n \ge N$ thì $N - M < n + 1$ và $\binom{N - M}{n + 1} = 0$. Với Minh, $\tilde N = \frac{51 \cdot 41}{9} - 1 \approx 231.3$. Ở đây $M + n = 90$ thấp hơn nhiều so với giá trị $N$ có khả năng, nên $\tilde N$ không đúng là không chệch. Nhưng số hạng cuối của phần 2 rất nhỏ: với $N = 250$ độ chệch khoảng $-0.009$.
 :::
 
 ::: solution exr:pest-compute

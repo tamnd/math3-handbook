@@ -8,9 +8,9 @@ Ana tosses a bent coin 10 times and gets 3 heads. What is her best guess of the 
 The mean squared errors of three estimators of $p$ from $X$ heads in $n = 10$ tosses, against the true $p$. The vertical axis shows 100 times the error. The curves cross: each estimator is the best one for some values of $p$.
 :::
 
-This chapter makes the question "how good is an estimator?" precise. It starts with statistical models: a family of laws, one for each value of a parameter. An estimator is a function of the data that we use to guess the parameter. Its bias is its mean error, and its mean squared error is the bias squared plus its variance. The two terms often pull in opposite directions. A consistent estimator converges to the true value as the sample grows, and the method of moments gives such estimators in many models.
+This chapter makes the question "how good is an estimator?" precise. It starts with statistical models: a family of laws, one for each value of a parameter. An estimator is a function of the data that we use to guess the parameter. Its mean squared error is its bias squared plus its variance. A consistent estimator converges to the true value as the sample grows, and the method of moments gives such estimators in many models.
 
-The second half of the chapter asks which parts of the data matter. A sufficient statistic keeps all the information about the parameter, and the factorization theorem finds one. The theorem of Rao and Blackwell improves an estimator by conditioning it on a sufficient statistic, and the theorem of Lehmann and Scheffé shows when the result is the best unbiased estimator. The last section compares estimators whose error curves cross, such as the mean and the median.
+The second half of the chapter asks which parts of the data matter. A sufficient statistic keeps all the information about the parameter, and the factorization theorem finds one. The theorem of Rao and Blackwell improves an estimator by conditioning it on a sufficient statistic, and the theorem of Lehmann and Scheffé shows when the result is the best unbiased estimator.
 
 ## Goals
 

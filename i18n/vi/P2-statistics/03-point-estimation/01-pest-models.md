@@ -1,7 +1,7 @@
 ---
 title: Mô hình thống kê
 source: content/P2-statistics/03-point-estimation/01-pest-models.md
-source_hash: "0e80cd04"
+source_hash: "842d59d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,11 +37,11 @@ Các mô hình sau quay lại nhiều lần trong chương.
 6. Mô hình bắt thả. Dữ liệu là số đếm $K$, với phân phối siêu bội ở trên. $M$ và $n$ đã biết, và tham số là $N \ge \max(M, n)$.
 :::
 
-Trong bốn mô hình đầu tiên, dữ liệu là một [[iid-sample|mẫu độc lập cùng phân phối]] (@def:desc-iid-sample): các biến ngẫu nhiên độc lập $X_1, \dots, X_n$ có chung một phân phối. Trong ngôn ngữ xác suất, chúng độc lập và có cùng phân phối (@def:independent-random-variables). Phần lớn chương làm việc với những mẫu như vậy. Khi phân phối chung của một quan sát có một hàm mật độ hoặc một hàm khối xác suất $f(x; \theta)$, mẫu $X = (X_1, \dots, X_n)$ có hàm mật độ hoặc hàm khối xác suất đồng thời
+Trong bốn mô hình đầu tiên, dữ liệu là một [[iid-sample|mẫu độc lập cùng phân phối]] (@def:desc-iid-sample): các biến ngẫu nhiên độc lập $X_1, \dots, X_n$ có chung một phân phối. Phần lớn chương làm việc với những mẫu như vậy. Khi phân phối chung của một quan sát có một hàm mật độ hoặc một hàm khối xác suất $f(x; \theta)$, mẫu $X = (X_1, \dots, X_n)$ có hàm mật độ hoặc hàm khối xác suất đồng thời
 $$ f(x_1, \dots, x_n; \theta) = \prod_{i=1}^n f(x_i; \theta) , $$
 vì các quan sát độc lập. Trong mô hình số sê-ri và mô hình bắt thả, các quan sát không độc lập, vì mỗi con cá hay mỗi cái máy chỉ có thể xuất hiện một lần.
 
-Thường thì ta muốn một số phụ thuộc vào $\theta$, chứ không phải chính $\theta$. Trong mô hình chuẩn, ta có thể muốn độ lệch chuẩn $\sigma$, hoặc xác suất $P_\theta(X_1 > 0) = \Phi(\mu/\sigma)$. Tổng quát, ta muốn $g(\theta)$ với một hàm $g$ đã biết. Hàm $g$ không nhất thiết là đơn ánh, và nó có thể bỏ quên một phần của $\theta$. Chẳng hạn $g(\mu, \sigma^2) = \mu$ bỏ quên $\sigma^2$.
+Thường thì ta muốn một số phụ thuộc vào $\theta$, chứ không phải chính $\theta$. Trong mô hình chuẩn, ta có thể muốn độ lệch chuẩn $\sigma$, hoặc xác suất $P_\theta(X_1 > 0) = \Phi(\mu/\sigma)$. Tổng quát, ta muốn $g(\theta)$ với một hàm $g$ đã biết.
 
 ## Mô hình khả định
 
@@ -65,15 +65,14 @@ Nếu $P_\theta = P_{\theta'}$, mỗi thống kê có cùng một phân phối d
 
 Ta quay lại với những con cá. Với $N$ nào thì số đếm quan sát được $k$ có xác suất lớn nhất? So sánh các xác suất tại $N$ và $N - 1$. Các hệ số nhị thức cho
 $$ \frac{P_N(K = k)}{P_{N-1}(K = k)} = \frac{\binom{N-M}{n-k}}{\binom{N-1-M}{n-k}} \cdot \frac{\binom{N-1}{n}}{\binom{N}{n}} = \frac{(N - M)(N - n)}{N (N - M - n + k)} . $$
-Tỉ số này không nhỏ hơn 1 khi và chỉ khi $(N - M)(N - n) \ge N(N - M - n + k)$. Khai triển hai vế. Các số hạng $N^2$, $-NM$ và $-Nn$ triệt tiêu, và điều kiện trở thành $Mn \ge Nk$, tức là $N \le \frac{nM}{k}$. Vậy xác suất tăng khi $N \le \frac{nM}{k}$ và giảm sau đó. Giá trị lớn nhất của nó đạt tại phần nguyên của $\frac{nM}{k}$. Khi $\frac{nM}{k}$ là một số nguyên, tỉ số bằng đúng 1 tại đó, và hai giá trị $N = \frac{nM}{k} - 1$ và $N = \frac{nM}{k}$ bằng nhau. Với các số của Minh, $\frac{nM}{k} = 250$, và @fig:pest-capture (b) cho thấy hai giá trị bằng nhau tại 249 và 250.
+Sau khi các số hạng $N^2$, $-NM$ và $-Nn$ triệt tiêu, tỉ số này không nhỏ hơn 1 khi và chỉ khi $N \le \frac{nM}{k}$. Vậy xác suất lớn nhất tại phần nguyên của $\frac{nM}{k}$. Với các số của Minh, $\frac{nM}{k} = 250$, và @fig:pest-capture (b) cho thấy hai giá trị bằng nhau tại 249 và 250.
+
 
 Vậy hai ý tưởng khác nhau, “khớp kỳ vọng” và “làm cho dữ liệu có xác suất lớn nhất”, cho cùng một câu trả lời ở đây. Chương 4 nghiên cứu ý tưởng thứ hai một cách tổng quát. Chương này hỏi một câu hỏi khác: một khi ta có một quy tắc như $\hat N = \frac{nM}{K}$, nó tốt đến mức nào?
 
 ::: pitfall pit:pest-model-assumption (Mô hình có thể sai)
 Mọi kết quả về một ước lượng đều đúng dưới mô hình. Trong bài toán con cá, cá được gắn thẻ có thể học cách tránh lưới, cá có thể chết hoặc được sinh ra giữa hai lần bắt, hoặc lần bắt thứ hai có thể chỉ đến từ một vịnh. Khi đó $K$ không có phân phối siêu bội, và $\frac{nM}{K}$ có thể ở xa $N$ ngay cả với những lần bắt lớn. Không công thức nào trong chương này phát hiện được những lỗi này. Hãy kiểm tra mô hình bằng hiểu biết về bài toán và, khi có thể, bằng dữ liệu.
 :::
-
-Một mô hình cũng có thể quá lớn: nếu mỗi quan sát trong $n$ quan sát có kỳ vọng riêng của nó, dữ liệu khớp hoàn hảo và không nói gì cả.
 
 ::: check chk:pest-models
 1. Viết một mô hình thống kê cho số lần ngửa trong 20 lần tung một đồng xu. $\mathcal{X}$, $\theta$ và $\Theta$ là gì?

@@ -1,7 +1,7 @@
 ---
 title: Tính vững
 source: content/P2-statistics/03-point-estimation/03-pest-consistency.md
-source_hash: "de57d35e"
+source_hash: "f4f60779"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $$ \lim_{n \to \infty} P_\theta \big( |T_n - g(\theta)| > \varepsilon \big) = 0 
 Nó **vững mạnh** khi $T_n \to g(\theta)$ hầu chắc chắn dưới $P_\theta$, với mọi $\theta$ (@def:almost-sure-convergence).
 :::
 
-Tính vững mạnh kéo theo tính vững (@prop:as-implies-probability). Trong cuốn sách này, “vững” không kèm từ bổ nghĩa nghĩa là loại thứ nhất. Điều kiện phải đúng với mọi $\theta$, như với tính không chệch, vì ta không biết $\theta$ nào là thật. Tính vững là một đòi hỏi yếu: nó không nói gì về độ lớn của sai số với một $n$ cho trước. Ước lượng $T_n = 7$ với $n \le 10^6$ và $T_n = \bar X_n$ với $n$ lớn hơn là vững cho kỳ vọng, và vô dụng.
+Tính vững mạnh kéo theo tính vững (@prop:as-implies-probability). Trong cuốn sách này, “vững” không kèm từ bổ nghĩa nghĩa là loại thứ nhất. Điều kiện phải đúng với mọi $\theta$, như với tính không chệch, vì ta không biết $\theta$ nào là thật. Tính vững là một đòi hỏi yếu: nó không nói gì về độ lớn của sai số với một $n$ cho trước.
 
 ## Tính vững từ sai số bình phương trung bình
 
@@ -63,7 +63,7 @@ Với hội tụ hầu chắc chắn, cố định một kết cục $\omega$ v�
 :::
 
 ::: example ex:pest-variance-consistent
-Cho $X_1, X_2, \dots$ là một mẫu từ một phân phối bất kỳ có phương sai hữu hạn $\sigma^2$. Khi đó $\hat\sigma_n^2 = \frac1n \sum_i X_i^2 - \bar X_n^2 = \hat m_2 - \hat m_1^2$. Ở đây $\hat m_2 \to \sigma^2 + \mu^2$ và $\hat m_1 \to \mu$ hầu chắc chắn, và $h(u, v) = u - v^2$ liên tục, nên $\hat\sigma_n^2 \to \sigma^2$ hầu chắc chắn. Khi đó $S_n^2 = \frac{n}{n-1} \hat\sigma_n^2 \to \sigma^2$ cũng vậy, và $S_n = \sqrt{S_n^2} \to \sigma$ vì hàm căn bậc hai liên tục. Chứng minh này chỉ cần $E X_1^2 < \infty$. Chứng minh qua sai số bình phương trung bình cần phương sai của $\hat\sigma_n^2$, và do đó cần mômen bậc bốn. Với phân phối mũ có tốc độ 1, mômen trung tâm bậc bốn là 9, và $\operatorname{Var} \hat\sigma_n^2$ vào khoảng $\frac{9 - 1}{n} = \frac{8}{n}$, độ rộng của cái phễu trong @fig:pest-consistency.
+Cho $X_1, X_2, \dots$ là một mẫu từ một phân phối bất kỳ có phương sai hữu hạn $\sigma^2$. Khi đó $\hat\sigma_n^2 = \frac1n \sum_i X_i^2 - \bar X_n^2 = \hat m_2 - \hat m_1^2$. Ở đây $\hat m_2 \to \sigma^2 + \mu^2$ và $\hat m_1 \to \mu$ hầu chắc chắn, và $h(u, v) = u - v^2$ liên tục, nên $\hat\sigma_n^2 \to \sigma^2$ hầu chắc chắn. Khi đó $S_n^2 = \frac{n}{n-1} \hat\sigma_n^2 \to \sigma^2$ cũng vậy, và $S_n = \sqrt{S_n^2} \to \sigma$ vì hàm căn bậc hai liên tục. Chứng minh này chỉ cần $E X_1^2 < \infty$. Với phân phối mũ có tốc độ 1, mômen trung tâm bậc bốn là 9, và $\operatorname{Var} \hat\sigma_n^2$ vào khoảng $\frac{9 - 1}{n} = \frac{8}{n}$, độ rộng của cái phễu trong @fig:pest-consistency.
 :::
 
 ## Tính vững cần tính khả định
@@ -71,7 +71,7 @@ Cho $X_1, X_2, \dots$ là một mẫu từ một phân phối bất kỳ có ph�
 Giả sử $\theta \ne \theta'$ có cùng một phân phối, $P_\theta = P_{\theta'}$, và $g(\theta) \ne g(\theta')$. Khi đó không ước lượng nào của $g$ là vững. Thật vậy, đặt $\varepsilon = \frac13 |g(\theta) - g(\theta')|$. Hai biến cố $A_n = \{|T_n - g(\theta)| \le \varepsilon\}$ và $B_n = \{|T_n - g(\theta')| \le \varepsilon\}$ rời nhau, và mỗi biến cố có cùng một xác suất dưới $P_\theta$ cũng như dưới $P_{\theta'}$. Tính vững sẽ cho $P_\theta(A_n) \to 1$ và $P_{\theta'}(B_n) = P_\theta(B_n) \to 1$, nên $P_\theta(A_n \cup B_n) \to 2$, điều này không thể. Trong mô hình cá của hỗn hợp của Tom (@ex:pest-mixture-labels), không ước lượng nào có thể ước lượng vững $\lambda$ trên toàn bộ $(0, 1) \times \mathbb{R}^2$.
 
 ::: pitfall pit:pest-fisher-consistency (Hai nghĩa của tính vững)
-R. A. Fisher đưa ra từ này năm 1922 với một nghĩa khác. Theo lời ông, “A statistic satisfies the criterion of consistency, if, when it is calculated from the whole population, it is equal to the required parameter” [@fisher1922, p. 309], tức là một thống kê thỏa mãn tiêu chuẩn vững nếu, khi được tính từ toàn bộ tổng thể, nó bằng đúng tham số cần tìm. Đây là một điều kiện về quy tắc áp dụng cho chính phân phối, ngày nay gọi là tính vững theo nghĩa Fisher. P2 dùng định nghĩa của mục này. Với các hàm của mômen mẫu, hai nghĩa trùng nhau, theo @lem:pest-continuous-map. Nói chung chúng là những điều kiện khác nhau, nên hãy kiểm tra xem một tài liệu muốn nói nghĩa nào.
+R. A. Fisher đưa ra từ này năm 1922 với một nghĩa khác. Ông đòi hỏi rằng thống kê, khi được tính từ toàn bộ tổng thể, bằng đúng tham số [@fisher1922, p. 309]. Đây là một điều kiện về quy tắc áp dụng cho chính phân phối, ngày nay gọi là tính vững theo nghĩa Fisher. P2 dùng định nghĩa của mục này. Với các hàm của mômen mẫu, hai nghĩa trùng nhau, theo @lem:pest-continuous-map. Nói chung chúng là những điều kiện khác nhau, nên hãy kiểm tra xem một tài liệu muốn nói nghĩa nào.
 :::
 
 ::: check chk:pest-consistency

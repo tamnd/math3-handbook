@@ -1,7 +1,7 @@
 ---
 title: Họ mũ
 source: content/P2-statistics/03-point-estimation/06-pest-exponential-families.md
-source_hash: "d40b2132"
+source_hash: "74272ef9"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Vậy $k = 2$, $T(x) = (x, x^2)$ và $\eta = \big( \frac{\mu}{\sigma^2}, -\frac{
 5. Gamma. $\frac{\beta^\alpha}{\Gamma(\alpha)} x^{\alpha - 1} e^{-\beta x} = \frac1x \exp\big( \alpha \log x - \beta x + \alpha \log\beta - \log \Gamma(\alpha) \big)$ với $x > 0$, với $T(x) = (\log x, x)$ và $\eta = (\alpha, -\beta)$.
 :::
 
-Mô hình nhị thức với số phép thử đã biết là một họ một tham số theo cùng cách như mô hình Bernoulli. Phân phối beta là một họ hai tham số với $T(x) = (\log x, \log(1 - x))$ (@exr:pest-beta-family).
+Phân phối beta là một họ hai tham số với $T(x) = (\log x, \log(1 - x))$ (@exr:pest-beta-family).
 
 ## Thống kê đủ và mômen
 
@@ -46,7 +46,7 @@ và vectơ các tổng $\big( \sum_i T_1(X_i), \dots, \sum_i T_k(X_i) \big)$ đ�
 Tích của các hàm mũ là hàm mũ của tổng, điều này cho công thức. Nó có dạng $g(t(x); \theta) \, h_n(x)$ của @thm:pest-factorization, với $t(x)$ là vectơ các tổng, $h_n(x) = \prod_i h(x_i)$ và $g(t; \theta) = \exp\big( \sum_j \eta_j(\theta) t_j - n B(\theta) \big)$.
 :::
 
-Vậy với mọi $n$, dữ liệu được làm gọn về $k$ số: $\sum_i X_i$ cho các mô hình Bernoulli, Poisson và mũ, $(\sum_i X_i, \sum_i X_i^2)$ cho mô hình chuẩn, và $(\sum_i \log X_i, \sum_i X_i)$ cho mô hình gamma. Dưới một số điều kiện về giá, có một chiều đảo: một mô hình với các hàm mật độ liên tục mà thống kê đủ của nó có số chiều cố định với mọi $n$ là một họ mũ. Đây là định lý của Darmois, Koopman và Pitman [@lehmann1998].
+Vậy với mọi $n$, dữ liệu được làm gọn về $k$ số: $\sum_i X_i$ cho các mô hình Bernoulli, Poisson và mũ, $(\sum_i X_i, \sum_i X_i^2)$ cho mô hình chuẩn, và $(\sum_i \log X_i, \sum_i X_i)$ cho mô hình gamma.
 
 Lôgarit hằng số chuẩn hóa mang các mômen của $T$. @fig:pest-expfam biểu diễn nó cho mô hình Poisson.
 
@@ -66,14 +66,14 @@ vì tích phân cuối cùng là tổng khối lượng của phân phối với
 Lôgarit hằng số chuẩn hóa $A(\eta) = e^\eta$ của mô hình Poisson ở dạng tự nhiên. Tại $\eta = \log 2$, tham số của $\operatorname{Poisson}(2)$, tiếp tuyến có hệ số góc $A'(\log 2) = 2$, kỳ vọng của phân phối. Độ cong $A''(\log 2) = 2$ là phương sai.
 :::
 
-Với mô hình Poisson, $A(\eta) = e^\eta$, nên $A'(\eta) = A''(\eta) = e^\eta = \lambda$: kỳ vọng và phương sai đều bằng $\lambda$, như trong @thm:poisson-mean-variance. Với mô hình Bernoulli, $A'(\eta) = \frac{e^\eta}{1 + e^\eta} = p$ và $A''(\eta) = \frac{e^\eta}{(1 + e^\eta)^2} = p(1 - p)$. Với mô hình mũ, $A'(\eta) = -\frac1\eta = \frac1\lambda$ và $A''(\eta) = \frac{1}{\eta^2} = \frac{1}{\lambda^2}$. Mỗi lần, các đạo hàm của một hàm cho kỳ vọng và phương sai, không cần tổng hay tích phân nào.
+Với mô hình Poisson, $A(\eta) = e^\eta$, nên $A'(\eta) = A''(\eta) = e^\eta = \lambda$: kỳ vọng và phương sai đều bằng $\lambda$, như trong @thm:poisson-mean-variance. Các đạo hàm của một hàm cho kỳ vọng và phương sai, không cần tổng hay tích phân nào.
 
 Mệnh đề cũng liên kết họ với phương pháp mômen. Trong một họ một tham số, phương trình mômen cho $T$ là
 $$ A'(\hat\eta) = \frac1n \sum_{i=1}^n T(X_i) . $$
 Vì $A'' > 0$ khi $T$ không là hằng số, $A'$ tăng, và phương trình này có nhiều nhất một nghiệm. Chương 4 chỉ ra rằng nghiệm này cũng là ước lượng hợp lý cực đại, nên trong các họ mũ hai phương pháp cho cùng kết quả.
 
 ::: pitfall pit:pest-expfam-support (Một giá dịch chuyển thì không phải là họ mũ)
-Phân phối đều trên $(0, \theta)$ có hàm mật độ $\frac1\theta 1\{0 < x < \theta\}$. Hàm chỉ thị phụ thuộc đồng thời vào $\theta$ và $x$, và không thể viết được dưới dạng $h(x) \exp(\eta(\theta) T(x) - B(\theta))$. Trong một dạng như vậy, tập mà trên đó hàm mật độ dương là tập mà trên đó $h > 0$, vốn không thay đổi theo $\theta$. Vậy mô hình đều không phải là một họ mũ, dù nó có thống kê đủ một chiều $M_n$. Điều tương tự đúng với phân phối mũ dịch chuyển trên $(\theta, \infty)$.
+Phân phối đều trên $(0, \theta)$ có hàm mật độ $\frac1\theta 1\{0 < x < \theta\}$. Hàm chỉ thị phụ thuộc đồng thời vào $\theta$ và $x$, và không thể viết được dưới dạng $h(x) \exp(\eta(\theta) T(x) - B(\theta))$. Trong một dạng như vậy, tập mà trên đó hàm mật độ dương là tập mà trên đó $h > 0$, vốn không thay đổi theo $\theta$. Vậy mô hình đều không phải là một họ mũ, dù nó có thống kê đủ một chiều $M_n$.
 :::
 
 ::: check chk:pest-exponential-families

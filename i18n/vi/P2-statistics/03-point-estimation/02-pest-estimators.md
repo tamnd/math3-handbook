@@ -1,7 +1,7 @@
 ---
 title: Ước lượng
 source: content/P2-statistics/03-point-estimation/02-pest-estimators.md
-source_hash: "eed3bcc1"
+source_hash: "2bebf8a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,15 +14,13 @@ Một nhà máy đánh số các máy của mình $1, 2, \dots, N$ theo thứ t�
 Cho $\{P_\theta : \theta \in \Theta\}$ là một mô hình cho dữ liệu $X$, và cho $g(\theta)$ là số mà ta muốn biết. Một **ước lượng** của $g(\theta)$ là một thống kê $T = t(X)$ được dùng để đoán $g(\theta)$. Ở đây $t$ là một hàm đã biết trên không gian mẫu, và nó không phụ thuộc vào $\theta$. Giá trị $t(x)$ tại dữ liệu quan sát được là giá trị ước lượng.
 :::
 
-Định nghĩa đòi hỏi rất ít. Hằng số $T = 7$ là một ước lượng, và quan sát đầu tiên cũng vậy. Định nghĩa chỉ loại trừ những quy tắc dùng $\theta$ chưa biết. Chất lượng của một ước lượng không nằm trong định nghĩa. Nó đến từ phân phối của $T$ dưới mỗi $P_\theta$, mà Chương 2 gọi là phân phối mẫu của $T$. Một ước lượng của $\theta$ thường được viết là $\hat\theta$, và $\hat\theta_n$ khi ta muốn chỉ ra cỡ $n$ của mẫu.
+Định nghĩa đòi hỏi rất ít: hằng số $T = 7$ là một ước lượng. Chất lượng của một ước lượng không nằm trong định nghĩa. Nó đến từ phân phối của $T$ dưới mỗi $P_\theta$, mà Chương 2 gọi là [[sampling-distribution|phân phối mẫu]] của $T$ (@def:sdist-sampling-distribution). Một ước lượng của $\theta$ thường được viết là $\hat\theta$, và $\hat\theta_n$ khi ta muốn chỉ ra cỡ $n$ của mẫu.
 
 ::: definition def:pest-bias (Độ chệch và ước lượng không chệch)
 Cho $T$ là một ước lượng của $g(\theta)$ với $E_\theta |T| < \infty$ với mỗi $\theta$. **Độ chệch của ước lượng** $T$ là hàm
 $$ b_T(\theta) = E_\theta T - g(\theta) , \qquad \theta \in \Theta . $$
 Ước lượng là một **ước lượng không chệch** khi $b_T(\theta) = 0$ với mọi $\theta \in \Theta$.
 :::
-
-Chữ “với mọi $\theta$” là quan trọng. Hằng số $T = 7$ có độ chệch $7 - \theta$, bằng 0 khi $\theta = 7$. Nó không phải là không chệch, vì điều kiện phải đúng tại giá trị thật chưa biết, dù giá trị đó là gì.
 
 ::: example ex:pest-mean-variance-bias
 Cho $X_1, \dots, X_n$ là một mẫu từ một phân phối bất kỳ với kỳ vọng $\mu$ và phương sai $\sigma^2$. [[sample-mean|Trung bình mẫu]] $\bar X_n$ có $E \bar X_n = \mu$ theo @thm:linearity-expectation, nên nó là một ước lượng không chệch của $\mu$. Phương sai của nó là $\frac{\sigma^2}{n}$ theo @thm:variance-of-sum.
@@ -72,7 +70,7 @@ Bốn hàm mật độ mẫu của một ước lượng của $\theta = 0$, m�
 
 ## Độ chệch đối đầu phương sai: ước lượng phương sai của phân phối chuẩn
 
-Với một mẫu chuẩn, phân phối của $W = \sum_i (X_i - \bar X_n)^2$ đã biết. Chương 2 chứng minh rằng $W / \sigma^2$ có phân phối khi bình phương với $n - 1$ bậc tự do. Đây là phân phối gamma với hình dạng $\frac{n-1}{2}$ và tốc độ $\frac12$, nên $E W = (n - 1)\sigma^2$ và $\operatorname{Var} W = 2(n - 1)\sigma^4$ theo @thm:gamma-mean-variance.
+Với một mẫu chuẩn, phân phối của $W = \sum_i (X_i - \bar X_n)^2$ đã biết. Chương 2 chứng minh rằng $W / \sigma^2$ có [[chi-squared-distribution|phân phối khi bình phương]] với $n - 1$ bậc tự do (@thm:sdist-normal-sample). Đây là phân phối gamma với hình dạng $\frac{n-1}{2}$ và tốc độ $\frac12$, nên $E W = (n - 1)\sigma^2$ và $\operatorname{Var} W = 2(n - 1)\sigma^4$ theo @thm:gamma-mean-variance.
 
 ::: proposition prop:pest-s2-mse (Các ước lượng của phương sai của phân phối chuẩn)
 Cho $X_1, \dots, X_n$ là một mẫu chuẩn với $n \ge 2$, và với $d > 0$ đặt $V_d = W / d$. Khi đó
@@ -86,14 +84,10 @@ $$ 2(n - 1)u^2 + \big( (n - 1)u - 1 \big)^2 = (n^2 - 1) u^2 - 2(n - 1) u + 1 , $
 một tam thức bậc hai theo $u$ với giá trị nhỏ nhất tại $u = \frac{n-1}{n^2 - 1} = \frac{1}{n+1}$. Giá trị của nó tại đó là $1 - \frac{n-1}{n+1} = \frac{2}{n+1}$. Cuối cùng $\frac{2n-1}{n^2} < \frac{2}{n-1}$, vì $(2n - 1)(n - 1) = 2n^2 - 3n + 1 < 2n^2$.
 :::
 
-Với $n = 5$ và $\sigma^2 = 4$, phương sai mẫu có sai số bình phương trung bình $\frac{2 \cdot 16}{4} = 8$, và $\hat\sigma_5^2$ có $\frac{9 \cdot 16}{25} = 5.76$. Ước lượng bị chệch tốt hơn khoảng 28 phần trăm. Nó chịu nhận một chút độ chệch, và đổi lại phương sai của nó giảm theo hệ số $\big(\frac{n-1}{n}\big)^2$. @fig:pest-s2-mse biểu diễn ba sai số với $n$ từ 2 đến 20. Các chênh lệch lớn với các mẫu nhỏ và biến mất khi $n$ tăng.
+Với $n = 5$ và $\sigma^2 = 4$, phương sai mẫu có sai số bình phương trung bình $\frac{2 \cdot 16}{4} = 8$, và $\hat\sigma_5^2$ có $\frac{9 \cdot 16}{25} = 5.76$. Ước lượng bị chệch tốt hơn khoảng 28 phần trăm. Nó chịu nhận một chút độ chệch, và đổi lại phương sai của nó giảm theo hệ số $\big(\frac{n-1}{n}\big)^2$. @fig:pest-s2-mse biểu diễn ba sai số với $n$ từ 2 đến 20.
 
 ::: figure fig:pest-s2-mse {fig=p2-pest-s2-mse width=0.75}
 Sai số bình phương trung bình của $W/(n-1)$, $W/n$ và $W/(n+1)$ như các ước lượng của $\sigma^2 = 1$ với các mẫu chuẩn cỡ $n = 2, \dots, 20$. Số chia $n + 1$ là tốt nhất trong ba với mỗi $n$, và số chia không chệch $n - 1$ là tệ nhất.
-:::
-
-::: pitfall pit:pest-unbiased-not-best (Không chệch không có nghĩa là tốt nhất)
-Tính không chệch là một tính chất trong số nhiều tính chất, và nó có thể tốn nhiều hơn những gì nó mang lại, như với $S_n^2$ ở trên. Trong một số mô hình, ước lượng không chệch duy nhất là vô lý. Cho $X$ là một quan sát Poisson, và giả sử ta muốn $g(\lambda) = e^{-2\lambda}$. Nếu $E_\lambda t(X) = e^{-2\lambda}$ với mọi $\lambda > 0$ thì $\sum_k t(k) \frac{\lambda^k}{k!} = e^{-\lambda}$, và chuỗi của $e^{-\lambda}$ buộc $t(k) = (-1)^k$. Ước lượng này chỉ nhận các giá trị 1 và $-1$, và nó đoán một xác suất nằm giữa 0 và 1 bằng số $-1$ mỗi khi $X$ lẻ.
 :::
 
 ## Bài toán số sê-ri
@@ -116,7 +110,7 @@ $$ E_N M = \frac{n}{\binom Nn} \sum_{m=n}^N \binom mn = \frac{n \binom{N+1}{n+1}
 Vậy $(1 + \frac1n) M - 1 = \frac{n+1}{n} M - 1$ có kỳ vọng $N$. Theo cùng cách đó, $m(m+1)\binom{m-1}{n-1} = n(n+1)\binom{m+1}{n+1}$ cho $E_N M(M+1) = \frac{n(N+1)(N+2)}{n+2}$, và phương sai suy ra sau một ít tính toán đại số (@exr:pest-uniform-multiple). Với trung bình, mỗi số có phân phối đều trên $1, \dots, N$, với kỳ vọng $\frac{N+1}{2}$ và phương sai $\frac{N^2 - 1}{12}$. Các lần rút không độc lập, nhưng mỗi cặp có cùng một hiệp phương sai $c$. Nếu ta rút cả $N$ số, tổng của chúng sẽ là hằng số $\frac{N(N+1)}{2}$, nên $0 = N \frac{N^2 - 1}{12} + N(N - 1)c$ và $c = -\frac{N+1}{12}$. Với $n$ lần rút, @thm:variance-of-sum khi đó cho $\operatorname{Var}(n \bar X) = n \frac{N^2 - 1}{12} + n(n - 1)c = \frac{n(N + 1)(N - n)}{12}$, như trong phân phối siêu bội (@prop:dl-hypergeometric-mean-variance). Vậy $\operatorname{Var}(2\bar X) = \frac{4}{n^2} \cdot \frac{n(N + 1)(N - n)}{12} = \frac{(N - n)(N + 1)}{3n}$.
 :::
 
-Cả hai ước lượng đều không chệch, nhưng với $n \ge 2$, ước lượng từ giá trị lớn nhất có phương sai nhỏ hơn, vì $n(n + 2) > 3n$. Với $N = 100$ và $n = 5$, các phương sai là $274.1$ và $639.7$: các sai số chuẩn khoảng 17 và 25 cái máy. @fig:pest-serial-numbers biểu diễn hai phân phối mẫu chính xác. Ước lượng từ giá trị lớn nhất không bao giờ lớn hơn $\frac65 \cdot 100 - 1 = 119$, và phần lớn khối lượng xác suất của nó nằm gần 100. Giá trị ước lượng của Sara từ giá trị lớn nhất, 103.4, là giá trị tốt hơn.
+Cả hai ước lượng đều không chệch, nhưng với $n \ge 2$, ước lượng từ giá trị lớn nhất có phương sai nhỏ hơn, vì $n(n + 2) > 3n$. Với $N = 100$ và $n = 5$, các phương sai là $274.1$ và $639.7$: các sai số chuẩn khoảng 17 và 25 cái máy. @fig:pest-serial-numbers biểu diễn hai phân phối mẫu chính xác. Giá trị ước lượng của Sara từ giá trị lớn nhất, 103.4, là giá trị tốt hơn.
 
 ::: figure fig:pest-serial-numbers {fig=p2-pest-serial-numbers width=1}
 Các phân phối mẫu chính xác của hai ước lượng không chệch của $N = 100$ từ $n = 5$ số sê-ri, dưới dạng biểu đồ tần số ghép nhóm với độ rộng khoảng chia 10. Ước lượng $\frac65 M - 1$ (màu) có một cạnh sắc tại 119 và sai số chuẩn 16.6. Ước lượng $2\bar X - 1$ (xám) rộng hơn, với sai số chuẩn 25.3.
@@ -150,7 +144,7 @@ return Result{Mean: m, Bias: m - theta, BiasSE: math.Sqrt(v / r), Var: v,
     MSE: mse, MSESE: math.Sqrt(vsq / r)}
 ```
 
-Các sai số chuẩn đến từ định lý giới hạn trung tâm (@thm:clt) áp dụng cho $R$ giá trị ước lượng độc lập. Với $R = 200000$ mẫu chuẩn cỡ 5 với $\sigma^2 = 4$, chương trình cho sai số bình phương trung bình $7.88 \pm 0.04$ với $S_5^2$ và $5.70 \pm 0.02$ với $\hat\sigma_5^2$, trong đó $\pm$ đánh dấu một sai số chuẩn. Các giá trị chính xác là 8 và 5.76. Cả hai kết quả đều thấp khoảng 3 sai số chuẩn, và chúng dịch chuyển cùng nhau vì cả hai lần chạy dùng cùng các mẫu. Với các ước lượng số sê-ri `SerialMax` và `SerialMean` với $N = 100$ và $n = 5$, mô phỏng cho các phương sai 274.7 và 643.4, gần các giá trị chính xác 274.1 và 639.7. Các bài kiểm thử của gói cũng kiểm tra chính xác cả hai ước lượng, bằng một trung bình trên tất cả $\binom{12}{3} = 220$ mẫu gồm 3 số trong 12 số.
+Các sai số chuẩn đến từ định lý giới hạn trung tâm (@thm:clt) áp dụng cho $R$ giá trị ước lượng độc lập. Với $R = 200000$ mẫu chuẩn cỡ 5 với $\sigma^2 = 4$, chương trình cho sai số bình phương trung bình $7.88 \pm 0.04$ với $S_5^2$ và $5.70 \pm 0.02$ với $\hat\sigma_5^2$, trong đó $\pm$ đánh dấu một sai số chuẩn. Các giá trị chính xác là 8 và 5.76.
 
 ::: check chk:pest-estimators
 1. Cho $X_1, X_2$ là một mẫu với kỳ vọng $\mu$. $\frac{X_1 + 3X_2}{4}$ có không chệch cho $\mu$ không? Nó hay $\bar X_2$ có phương sai nhỏ hơn?

@@ -1,7 +1,7 @@
 ---
 title: Rao-Blackwell và Lehmann-Scheffé
 source: content/P2-statistics/03-point-estimation/07-pest-rao-blackwell.md
-source_hash: "3ceabdd9"
+source_hash: "0f37936e"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $$ \operatorname{Var}_\theta \delta = E_\theta \operatorname{Var}_\theta(\delta 
 Vì $\delta$ và $\delta^*$ có cùng độ chệch, @thm:pest-bias-variance biến đẳng thức này của các phương sai thành đẳng thức của các sai số bình phương trung bình trong 2. Số hạng $\operatorname{Var}_\theta(\delta \mid T) = E_\theta\big( (\delta - \delta^*)^2 \mid T \big)$ không âm (@def:conditional-variance), nên bất đẳng thức đúng. Dấu bằng nghĩa là $E_\theta(\delta - \delta^*)^2 = 0$, nên $\delta = \delta^*$ với xác suất 1.
 :::
 
-Đây là **định lý Rao-Blackwell**. Kết quả xuất hiện trong một bài báo của C. R. Rao năm 1945 và trong một bài báo của David Blackwell năm 1947 [@rao2008; @blackwell1947]. Lehmann và Scheffé đặt cho nó cái tên chung năm 1950 [@rao2008].
+Đây là **định lý Rao-Blackwell**, theo tên C. R. Rao (1945) và David Blackwell (1947).
 
 ::: example ex:pest-poisson-rao-blackwell
 Trong mô hình Poisson, $T = X_1 + \dots + X_n$ đủ (@ex:pest-poisson-sufficient). Khi biết $T = t$, các số đếm được rải trên $n$ phút như $t$ quả bóng được thả ngẫu nhiên vào $n$ cái hộp. Vậy $X_1$ khi biết $T = t$ có phân phối $\operatorname{Bin}(t, \frac1n)$ (@def:binomial), và
@@ -42,12 +42,6 @@ Với $n = 10$ và $\lambda = 1$, ước lượng thô có phương sai $e^{-1}(
 
 ::: figure fig:pest-rao-blackwell {fig=p2-pest-rao-blackwell width=1}
 Các phân phối mẫu của hai ước lượng không chệch của $e^{-\lambda}$ với các số đếm Poisson với $n = 10$ và $\lambda = 1$. Ước lượng thô $1\{X_1 = 0\}$ (xám) chỉ nhận các giá trị 0 và 1. Phiên bản Rao-Blackwell của nó $(1 - \frac{1}{10})^T$ (màu) nhận các giá trị $0.9^t$, gần mục tiêu $e^{-1} \approx 0.37$ (nét đứt).
-:::
-
-Ước lượng tự nhiên $e^{-\bar X_n} = e^{-T/n}$ bị chệch lên trên, vì $E_\lambda e^{-\bar X_n} = e^{n\lambda(e^{-1/n} - 1)} > e^{-\lambda}$. Nó chỉ khác $(1 - \frac1n)^T$ ở nhân tử $-\frac1n$ so với $\log(1 - \frac1n)$ trong số mũ.
-
-::: pitfall pit:pest-rb-needs-sufficiency (Chỉ lấy điều kiện theo một thống kê đủ)
-Nếu $T$ không đủ thì $E_\theta(\delta \mid T)$ phụ thuộc vào $\theta$, và nó không phải là một ước lượng. Trong mô hình Poisson, lấy điều kiện của $\delta = 1\{X_1 = 0\}$ theo $U = X_2$, vốn không đủ. Khi đó $X_1$ và $U$ độc lập, và $E_\lambda(\delta \mid U) = e^{-\lambda}$: chính mục tiêu chưa biết. Bất đẳng thức phương sai vẫn đúng, nhưng đại lượng này không thể tính được.
 :::
 
 ## Thống kê đầy đủ và ước lượng không chệch tốt nhất
@@ -79,15 +73,13 @@ Cho $T$ là một thống kê đủ đầy đủ, và cho $\psi(T)$ là một ư
 Cho $\delta$ là một ước lượng không chệch bất kỳ của $g(\theta)$ với phương sai hữu hạn, và cho $\delta^* = E(\delta \mid T)$, một hàm của $T$. Theo @thm:pest-rao-blackwell, $\delta^*$ không chệch và $\operatorname{Var}_\theta \delta^* \le \operatorname{Var}_\theta \delta$. Cả $\delta^*$ và $\psi(T)$ đều là những hàm không chệch của $T$, nên $E_\theta\big( \delta^* - \psi(T) \big) = 0$ với mọi $\theta$. Tính đầy đủ cho $\delta^* = \psi(T)$ với xác suất 1. Do đó $\operatorname{Var}_\theta \psi(T) = \operatorname{Var}_\theta \delta^* \le \operatorname{Var}_\theta \delta$ với mọi $\theta$. Nếu dấu bằng xảy ra với mọi $\theta$ thì phần 3 của @thm:pest-rao-blackwell cho $\delta = \delta^* = \psi(T)$ với xác suất 1.
 :::
 
-Định lý đến từ bài báo của Lehmann và Scheffé năm 1950 [@lehmann1950]. Nó cho một công thức: tìm một thống kê đủ đầy đủ $T$, rồi giải $E_\theta \psi(T) = g(\theta)$, hoặc lấy điều kiện của một ước lượng không chệch bất kỳ theo $T$.
+Định lý [@lehmann1950] cho một công thức: tìm một thống kê đủ đầy đủ $T$, rồi giải $E_\theta \psi(T) = g(\theta)$, hoặc lấy điều kiện của một ước lượng không chệch bất kỳ theo $T$.
 
 ::: example ex:pest-umvu-cases
 1. Poisson. $(1 - \frac1n)^T$ là ước lượng không chệch phương sai nhỏ nhất của $e^{-\lambda}$, và $\bar X_n = \frac Tn$ là ước lượng như vậy cho $\lambda$.
 2. Đều. $\frac{n+1}{n} M_n$ là một hàm không chệch của thống kê đủ đầy đủ $M_n$, nên nó là ước lượng không chệch phương sai nhỏ nhất của $\theta$. Đặc biệt nó thắng $2\bar X_n$, như @prop:pest-uniform-max đã tìm ra bằng tính toán trực tiếp.
 3. Chuẩn. $(\sum_i X_i, \sum_i X_i^2)$ đầy đủ và đủ, và $\bar X_n$ và $S_n^2$ là những hàm không chệch của nó. Vậy $\bar X_n$ là ước lượng không chệch phương sai nhỏ nhất của $\mu$, và $S_n^2$ là ước lượng như vậy cho $\sigma^2$.
 :::
-
-Trường hợp thứ ba cùng với @prop:pest-s2-mse cho thấy giới hạn của lý thuyết. $S_n^2$ là ước lượng không chệch tốt nhất của $\sigma^2$, và $\hat\sigma_n^2$ bị chệch vẫn có sai số bình phương trung bình nhỏ hơn. Định lý chỉ xếp hạng các ước lượng không chệch.
 
 ::: check chk:pest-rao-blackwell
 1. Với một mẫu Bernoulli, bắt đầu từ $\delta = X_1$ và lấy điều kiện theo $T = \sum_i X_i$. $E(X_1 \mid T)$ là gì?

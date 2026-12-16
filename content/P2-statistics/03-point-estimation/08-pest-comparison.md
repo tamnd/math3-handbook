@@ -12,7 +12,7 @@ The mean squared errors of $\bar X$, $0.8 \bar X$ and $0.5 \bar X$ as estimators
 
 ## No estimator is best everywhere
 
-Could some estimator $T^*$ have the smallest mean squared error at every $\theta$ at once? Compare it with the constant estimator $T = \theta_0$, whose error is 0 at $\theta_0$. Then $\operatorname{MSE}_{T^*}(\theta_0) = 0$, so $T^* = \theta_0$ with probability 1 under $P_{\theta_0}$. In the normal model, every $P_\theta$ gives the probability 0 to the same sets, because all the densities are positive everywhere. So $T^* = \theta_0$ with probability 1 under every $P_\theta$. The same argument with another value $\theta_1 \ne \theta_0$ gives $T^* = \theta_1$, which is a contradiction. So in this model no estimator is best at every $\theta$.
+Could some estimator $T^*$ have the smallest mean squared error at every $\theta$ at once? It must beat the constant $\theta_0$, whose error is 0 at $\theta_0$, so $T^* = \theta_0$ with probability 1 under $P_{\theta_0}$. In the normal model all the $P_\theta$ have the same null sets, so $T^* = \theta_0$ under every $P_\theta$, and also $T^* = \theta_1$ for any other $\theta_1$. So in this model no estimator is best at every $\theta$.
 
 There are three ways out, and each one leads to a part of statistics.
 
@@ -50,7 +50,7 @@ Hence $P(\sqrt n \operatorname{Med}_n \le x) \to 1 - \Phi(-2f(0)x) = \Phi(2 f(0)
 The ratio of the variances $\frac{\sigma^2}{n}$ and $\frac{1}{4 f(0)^2 n}$ is $4 f(0)^2 \sigma^2$. For $\mathcal{N}(0, \sigma^2)$, $f(0) = \frac{1}{\sqrt{2\pi}\sigma}$ and the efficiency is $\frac{4\sigma^2}{2\pi\sigma^2} = \frac2\pi$. For the Laplace law, $f(0) = \frac{1}{2b}$ and $\sigma^2 = 2b^2$, so the efficiency is $4 \cdot \frac{1}{4b^2} \cdot 2b^2 = 2$.
 :::
 
-At the normal law, the median needs about $\frac{\pi}{2} \approx 1.57$ times as many observations as the mean. At the Laplace law, with heavier tails, it needs only half as many. @fig:pest-mean-median shows the efficiency for Student's $t$ laws with $\nu$ degrees of freedom, which Chapter 2 defines. For $\nu = 3$ the median is better, with the efficiency about 1.62. The two estimators are equally good between $\nu = 4$ and $\nu = 5$. For the Cauchy law, the $t$ law with $\nu = 1$, the mean has no variance at all: $\bar X_n$ has the same Cauchy law as one observation, and it is not consistent, while the median is.
+At the normal law, the median needs about $\frac{\pi}{2} \approx 1.57$ times as many observations as the mean. At the Laplace law, with heavier tails, it needs only half as many. @fig:pest-mean-median shows the efficiency for Student's $t$ laws with $\nu$ degrees of freedom, which Chapter 2 defines. For $\nu = 3$ the median is better, with the efficiency about 1.62. For the Cauchy law, the $t$ law with $\nu = 1$, the mean has no variance at all: $\bar X_n$ has the same Cauchy law as one observation, and it is not consistent, while the median is.
 
 ::: figure fig:pest-mean-median {fig=p2-pest-mean-median width=0.75}
 The relative efficiency $4 f(0)^2 \sigma^2$ of the median to the mean for Student's $t$ laws with $\nu = 3, \dots, 30$ degrees of freedom. Above the line at 1 the median is better. The dots fall from about 1.62 at $\nu = 3$ toward the normal value $\frac2\pi \approx 0.64$ (dashed).
@@ -58,9 +58,9 @@ The relative efficiency $4 f(0)^2 \sigma^2$ of the median to the mean for Studen
 
 ## Efficient or resistant
 
-The mean is the best unbiased estimator of a normal centre (@ex:pest-umvu-cases). The median uses only the order of the observations. It loses about a third of the information at the normal law, but it is resistant. One wild value can move the mean as far as it likes, but it moves the median at most to a neighbouring observation. When the tails are heavy, or a few values may be wrong, the median wins. The [[trimmed-mean|trimmed mean]] of Chapter 1 (@def:desc-trimmed-mean) lies between the two.
+The mean is the best unbiased estimator of a normal centre (@ex:pest-umvu-cases). It loses about a third of the information at the normal law, but it is resistant. One wild value can move the mean as far as it likes, but it moves the median at most to a neighbouring observation. When the tails are heavy, or a few values may be wrong, the median wins. The [[trimmed-mean|trimmed mean]] of Chapter 1 (@def:desc-trimmed-mean) lies between the two.
 
-The choice depends on what we believe about the data, which is again the question of the model (@pit:pest-model-assumption). When the model is in doubt, we want estimators that keep a high efficiency over a whole range of models and do not fail badly in any of them. P7 and the later chapters of P2 return to this idea.
+The choice depends on what we believe about the data, which is again the question of the model (@pit:pest-model-assumption). P7 studies estimators that stay efficient over a whole range of models.
 
 ::: pitfall pit:pest-efficiency-asymptotic (Relative efficiency is a large sample measure)
 The efficiency $\frac2\pi$ is a limit as $n \to \infty$. For small samples the exact ratio of the variances differs. For normal samples of size 3, the median has the variance $0.449\,\sigma^2$ and the mean $0.333\,\sigma^2$, so the ratio is $0.74$, not $0.64$. For size 11 the ratio is $0.66$. For small samples, simulate with `MonteCarlo` and the estimator `Median` of the Go package.

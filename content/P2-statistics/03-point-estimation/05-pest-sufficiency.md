@@ -18,8 +18,6 @@ $$ P_\theta(X = x \mid T = s) \quad \text{does not depend on } \theta , $$
 for all $x$ and all $s$ with $P_\theta(T = s) > 0$. In general it means that for each event $B$ there is one function $q_B$ with $P_\theta(X \in B \mid T) = q_B(T)$ for every $\theta$ (@def:conditional-expectation).
 :::
 
-Fisher gave the name in the same paper of 1922. His criterion of sufficiency asks that "no other statistic which can be calculated from the same sample provides any additional information as to the value of the parameter to be estimated" [@fisher1922, p. 310].
-
 Here is one way to see what the definition gives. Suppose Minh keeps only the value $T = s$ and throws the data away. Because the conditional law of $X$ given $T = s$ does not depend on $\theta$, he can draw a new data set $X'$ from it with a computer, without knowing $\theta$. Then $X'$ has the same joint law as $X$, for every $\theta$:
 $$ P_\theta(X' = x) = \sum_s P_\theta(T = s) \, P(X = x \mid T = s) = P_\theta(X = x) . $$
 Any estimator computed from $X$ has the same law when it is computed from $X'$. So nothing of value for inference about $\theta$ was lost. @sec:pest-rao-blackwell turns this into a method to improve estimators.
@@ -52,7 +50,7 @@ $$ f(x; \theta) = P_\theta(X = x, \ T = t(x)) = P_\theta(T = t(x)) \, q(x) = g(t
 If $P_\theta(T = t(x)) = 0$, then $f(x; \theta) = 0$ and $g(t(x); \theta) = 0$, so both sides are 0.
 :::
 
-For densities the proof needs conditional laws given events of probability 0, and we do not give it. Lehmann and Casella treat the general case [@lehmann1998, Section 1.6], and P7 proves it. The factorization lets us read sufficient statistics from the formula for the joint density.
+For densities the proof needs conditional laws given events of probability 0, and we do not give it. The factorization lets us read sufficient statistics from the formula for the joint density.
 
 ::: example ex:pest-factorization-cases
 Write the joint mass or density function of a sample as a product, and collect the factors that contain $\theta$.
@@ -66,12 +64,6 @@ This depends on the data only through $(\sum_i x_i, \sum_i x_i^2)$, which is suf
 :::
 
 The third case explains the result of @prop:pest-uniform-max. The estimator $2\bar X_n$ uses the sum, which is not sufficient in the uniform model, and it pays with a larger error. The estimator from the maximum uses the sufficient statistic.
-
-Different models for the same data can have different sufficient statistics. The sample mean is sufficient for a normal mean with a known variance, but not for the centre of a Cauchy law (@def:cauchy-law). For the Cauchy centre, no reduction of the data below the sorted sample is sufficient [@lehmann1998]. The sorted sample is sufficient in every such model (@exr:pest-order-sufficient).
-
-::: pitfall pit:pest-sufficiency-model (Sufficiency holds only inside the model)
-"The pair $(\bar X_n, S_n^2)$ is sufficient" is a statement about the normal model. If the data have an outlier, a skew or a second peak, the pair hides it, and a test of the model needs the full data. Reduce the data to a sufficient statistic only after you trust the model, and keep the raw data for the checks of @pit:pest-model-assumption.
-:::
 
 ::: check chk:pest-sufficiency
 1. Let $X_1, X_2$ be Bernoulli with the parameter $p$. Show that $X_1$ by itself is not sufficient: find $P_p(X = (1, 0) \mid X_1 = 1)$.

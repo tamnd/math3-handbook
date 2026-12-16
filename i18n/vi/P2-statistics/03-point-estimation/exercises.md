@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P2-statistics/03-point-estimation/exercises.md
-source_hash: "de04a2b8"
+source_hash: "57220d21"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,23 +68,6 @@ $$ \operatorname{Var} S_n^2 = \frac1n \Big( \mu_4 - \frac{n - 3}{n - 1} \sigma^4
 2. Kiểm tra công thức với dữ liệu chuẩn, khi $\mu_4 = 3\sigma^4$, đối chiếu với @prop:pest-s2-mse.
 :::
 
-::: exercise exr:pest-identifiable {level=2}
-Ana cân một vật có khối lượng chưa biết $\mu_1$ trên một cái cân có độ lệch chưa biết $\mu_2$. Mỗi lần đọc là $X_i \sim \mathcal{N}(\mu_1 + \mu_2, 1)$, độc lập.
-
-1. Chứng minh rằng mô hình với $\theta = (\mu_1, \mu_2) \in \mathbb{R}^2$ không khả định.
-2. Những hàm $g(\mu_1, \mu_2)$ nào có thể có một ước lượng vững?
-3. Ana cũng cân một vật chuẩn có khối lượng đã biết 1 kg, với các lần đọc $Y_j \sim \mathcal{N}(1 + \mu_2, 1)$. Chứng minh rằng mô hình đồng thời cho các $X_i$ và $Y_j$ khả định, và đưa ra các ước lượng vững của $\mu_1$ và $\mu_2$.
-:::
-
-::: exercise exr:pest-capture-bias {level=2}
-Trong mô hình bắt thả, cho $K$ có phân phối siêu bội với các tham số $N$, $M$ và $n$.
-
-1. Chứng minh rằng $P_N(K = 0) > 0$ khi $N - M \ge n$. Giải thích vì sao $\hat N = \frac{nM}{K}$ không có trung bình hữu hạn.
-2. Dùng $\frac{1}{k+1} \binom Mk = \frac{1}{M+1} \binom{M+1}{k+1}$ và đẳng thức Vandermonde để chứng minh rằng
-$$ E_N \Big[ \frac{(M + 1)(n + 1)}{K + 1} \Big] = N + 1 - \frac{(n + 1) \binom{N - M}{n + 1}}{\binom Nn} . $$
-3. Suy ra rằng $\tilde N = \frac{(M + 1)(n + 1)}{K + 1} - 1$ không chệch cho $N$ khi $M + n \ge N$. Tính $\tilde N$ với dữ liệu của Minh.
-:::
-
 ::: exercise exr:pest-compute {level=2 compute=true}
 Dùng gói `examples/P2/estimate` với bộ lấy mẫu `Uniform(1)`, $n = 10$ và $R = 100000$ lần lặp để ước lượng độ chệch, phương sai và sai số bình phương trung bình của bốn ước lượng của $\theta = 1$: $2\bar X_n$, $M_n$, $\frac{n+1}{n} M_n$ và $\frac{n+2}{n+1} M_n$. Viết ước lượng cuối cùng và $2\bar X_n$ thành những hàm nhỏ có kiểu `Estimator`.
 
@@ -144,4 +127,3 @@ Trong Chiến tranh thế giới thứ hai, các nhà phân tích ở Đại s�
 
 - Bạn có thể dùng một ước lượng có độ chệch 0 và phương sai lớn, hoặc một ước lượng có độ chệch nhỏ và phương sai nhỏ. Bạn sẽ chọn ước lượng nào để ước lượng kích thước một đàn cá nhằm đặt hạn ngạch đánh bắt? Câu trả lời có phụ thuộc vào ai phải trả giá cho một sai số theo mỗi chiều không?
 - Tính đủ nói rằng thứ tự các lần tung đồng xu không mang thông tin nào về $p$. Thảo luận trong nhóm một trường hợp mà thứ tự các kết quả có ý nghĩa, và điều đó nói gì về mô hình.
-- Phương pháp số sê-ri đã thắng các báo cáo tình báo trong chiến tranh. Thảo luận vì sao một mô hình thống kê đơn giản có thể thắng phán đoán của chuyên gia, và khi nào thì có thể không.

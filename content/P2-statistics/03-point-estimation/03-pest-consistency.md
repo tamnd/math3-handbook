@@ -18,7 +18,7 @@ $$ \lim_{n \to \infty} P_\theta \big( |T_n - g(\theta)| > \varepsilon \big) = 0 
 It is **strongly consistent** when $T_n \to g(\theta)$ almost surely under $P_\theta$, for every $\theta$ (@def:almost-sure-convergence).
 :::
 
-Strong consistency implies consistency (@prop:as-implies-probability). In this book "consistent" without a qualifier means the first kind. The condition must hold for every $\theta$, as for unbiasedness, because we do not know which $\theta$ is true. Consistency is a weak demand: it says nothing about the size of the error for a given $n$. The estimator $T_n = 7$ for $n \le 10^6$ and $T_n = \bar X_n$ for larger $n$ is consistent for the mean, and useless.
+Strong consistency implies consistency (@prop:as-implies-probability). In this book "consistent" without a qualifier means the first kind. The condition must hold for every $\theta$, as for unbiasedness, because we do not know which $\theta$ is true. Consistency is a weak demand: it says nothing about the size of the error for a given $n$.
 
 ## Consistency from the mean squared error
 
@@ -59,7 +59,7 @@ For almost sure convergence, fix an outcome $\omega$ with $U_n(\omega) \to a$ an
 :::
 
 ::: example ex:pest-variance-consistent
-Let $X_1, X_2, \dots$ be a sample from any law with a finite variance $\sigma^2$. Then $\hat\sigma_n^2 = \frac1n \sum_i X_i^2 - \bar X_n^2 = \hat m_2 - \hat m_1^2$. Here $\hat m_2 \to \sigma^2 + \mu^2$ and $\hat m_1 \to \mu$ almost surely, and $h(u, v) = u - v^2$ is continuous, so $\hat\sigma_n^2 \to \sigma^2$ almost surely. Then $S_n^2 = \frac{n}{n-1} \hat\sigma_n^2 \to \sigma^2$ too, and $S_n = \sqrt{S_n^2} \to \sigma$ because the square root is continuous. This proof needs only $E X_1^2 < \infty$. The proof by the mean squared error needs the variance of $\hat\sigma_n^2$, and hence the fourth moment. For the exponential law with the rate 1, the fourth central moment is 9, and $\operatorname{Var} \hat\sigma_n^2$ is about $\frac{9 - 1}{n} = \frac{8}{n}$, the width of the funnel in @fig:pest-consistency.
+Let $X_1, X_2, \dots$ be a sample from any law with a finite variance $\sigma^2$. Then $\hat\sigma_n^2 = \frac1n \sum_i X_i^2 - \bar X_n^2 = \hat m_2 - \hat m_1^2$. Here $\hat m_2 \to \sigma^2 + \mu^2$ and $\hat m_1 \to \mu$ almost surely, and $h(u, v) = u - v^2$ is continuous, so $\hat\sigma_n^2 \to \sigma^2$ almost surely. Then $S_n^2 = \frac{n}{n-1} \hat\sigma_n^2 \to \sigma^2$ too, and $S_n = \sqrt{S_n^2} \to \sigma$ because the square root is continuous. This proof needs only $E X_1^2 < \infty$. For the exponential law with the rate 1, the fourth central moment is 9, and $\operatorname{Var} \hat\sigma_n^2$ is about $\frac{9 - 1}{n} = \frac{8}{n}$, the width of the funnel in @fig:pest-consistency.
 :::
 
 ## Consistency needs identifiability
@@ -67,7 +67,7 @@ Let $X_1, X_2, \dots$ be a sample from any law with a finite variance $\sigma^2$
 Suppose that $\theta \ne \theta'$ have the same law, $P_\theta = P_{\theta'}$, and that $g(\theta) \ne g(\theta')$. Then no estimator of $g$ is consistent. Indeed, put $\varepsilon = \frac13 |g(\theta) - g(\theta')|$. The two events $A_n = \{|T_n - g(\theta)| \le \varepsilon\}$ and $B_n = \{|T_n - g(\theta')| \le \varepsilon\}$ are disjoint, and each has the same probability under $P_\theta$ as under $P_{\theta'}$. Consistency would give $P_\theta(A_n) \to 1$ and $P_{\theta'}(B_n) = P_\theta(B_n) \to 1$, so $P_\theta(A_n \cup B_n) \to 2$, which is impossible. In the fish model of Tom's mixture (@ex:pest-mixture-labels), no estimator can consistently estimate $\lambda$ on the whole of $(0, 1) \times \mathbb{R}^2$.
 
 ::: pitfall pit:pest-fisher-consistency (Two meanings of consistency)
-R. A. Fisher introduced the word in 1922 with a different meaning. In his words, "A statistic satisfies the criterion of consistency, if, when it is calculated from the whole population, it is equal to the required parameter" [@fisher1922, p. 309]. This is a condition on the rule applied to the law itself, now called Fisher consistency. P2 uses the definition of this section. For functions of sample moments the two agree, by @lem:pest-continuous-map. In general they are different conditions, so check which one a text means.
+R. A. Fisher introduced the word in 1922 with a different meaning. He asked that the statistic, computed from the whole population, equal the parameter [@fisher1922, p. 309]. This is a condition on the rule applied to the law itself, now called Fisher consistency. P2 uses the definition of this section. For functions of sample moments the two agree, by @lem:pest-continuous-map. In general they are different conditions, so check which one a text means.
 :::
 
 ::: check chk:pest-consistency

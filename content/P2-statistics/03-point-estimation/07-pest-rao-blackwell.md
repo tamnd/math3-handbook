@@ -26,7 +26,7 @@ $$ \operatorname{Var}_\theta \delta = E_\theta \operatorname{Var}_\theta(\delta 
 Since $\delta$ and $\delta^*$ have the same bias, @thm:pest-bias-variance turns this identity of variances into the identity of mean squared errors in 2. The term $\operatorname{Var}_\theta(\delta \mid T) = E_\theta\big( (\delta - \delta^*)^2 \mid T \big)$ is not negative (@def:conditional-variance), so the inequality holds. Equality means $E_\theta(\delta - \delta^*)^2 = 0$, so $\delta = \delta^*$ with probability 1.
 :::
 
-This is the **Rao-Blackwell theorem**. The result appeared in a paper of C. R. Rao in 1945 and in a paper of David Blackwell in 1947 [@rao2008; @blackwell1947]. Lehmann and Scheffé gave it the joint name in 1950 [@rao2008].
+This is the **Rao-Blackwell theorem**, after C. R. Rao (1945) and David Blackwell (1947).
 
 ::: example ex:pest-poisson-rao-blackwell
 In the Poisson model, $T = X_1 + \dots + X_n$ is sufficient (@ex:pest-poisson-sufficient). Given $T = t$, the counts are spread over the $n$ minutes like $t$ balls dropped at random into $n$ boxes. So $X_1$ given $T = t$ has the law $\operatorname{Bin}(t, \frac1n)$ (@def:binomial), and
@@ -38,12 +38,6 @@ With $n = 10$ and $\lambda = 1$, the crude estimator has the variance $e^{-1}(1 
 
 ::: figure fig:pest-rao-blackwell {fig=p2-pest-rao-blackwell width=1}
 The sampling laws of two unbiased estimators of $e^{-\lambda}$ for Poisson counts with $n = 10$ and $\lambda = 1$. The crude estimator $1\{X_1 = 0\}$ (grey) takes only the values 0 and 1. Its Rao-Blackwell version $(1 - \frac{1}{10})^T$ (colour) takes the values $0.9^t$, close to the target $e^{-1} \approx 0.37$ (dashed).
-:::
-
-The natural estimator $e^{-\bar X_n} = e^{-T/n}$ is biased upward, since $E_\lambda e^{-\bar X_n} = e^{n\lambda(e^{-1/n} - 1)} > e^{-\lambda}$. It differs from $(1 - \frac1n)^T$ only in the factor $-\frac1n$ against $\log(1 - \frac1n)$ in the exponent.
-
-::: pitfall pit:pest-rb-needs-sufficiency (Condition only on a sufficient statistic)
-If $T$ is not sufficient, then $E_\theta(\delta \mid T)$ depends on $\theta$, and it is not an estimator. In the Poisson model, condition $\delta = 1\{X_1 = 0\}$ on $U = X_2$, which is not sufficient. Then $X_1$ and $U$ are independent, and $E_\lambda(\delta \mid U) = e^{-\lambda}$: the unknown target itself. The variance inequality holds, but this cannot be computed.
 :::
 
 ## Complete statistics and the best unbiased estimator
@@ -75,15 +69,13 @@ Let $T$ be a complete sufficient statistic, and let $\psi(T)$ be an unbiased est
 Let $\delta$ be any unbiased estimator of $g(\theta)$ with a finite variance, and let $\delta^* = E(\delta \mid T)$, a function of $T$. By @thm:pest-rao-blackwell, $\delta^*$ is unbiased and $\operatorname{Var}_\theta \delta^* \le \operatorname{Var}_\theta \delta$. Both $\delta^*$ and $\psi(T)$ are unbiased functions of $T$, so $E_\theta\big( \delta^* - \psi(T) \big) = 0$ for all $\theta$. Completeness gives $\delta^* = \psi(T)$ with probability 1. Hence $\operatorname{Var}_\theta \psi(T) = \operatorname{Var}_\theta \delta^* \le \operatorname{Var}_\theta \delta$ for every $\theta$. If equality holds for every $\theta$, then part 3 of @thm:pest-rao-blackwell gives $\delta = \delta^* = \psi(T)$ with probability 1.
 :::
 
-The theorem comes from the paper of Lehmann and Scheffé of 1950 [@lehmann1950]. It gives a recipe: find a complete sufficient statistic $T$, then solve $E_\theta \psi(T) = g(\theta)$, or condition any unbiased estimator on $T$.
+The theorem [@lehmann1950] gives a recipe: find a complete sufficient statistic $T$, then solve $E_\theta \psi(T) = g(\theta)$, or condition any unbiased estimator on $T$.
 
 ::: example ex:pest-umvu-cases
 1. Poisson. $(1 - \frac1n)^T$ is the minimum variance unbiased estimator of $e^{-\lambda}$, and $\bar X_n = \frac Tn$ is the one for $\lambda$.
 2. Uniform. $\frac{n+1}{n} M_n$ is an unbiased function of the complete sufficient statistic $M_n$, so it is the minimum variance unbiased estimator of $\theta$. In particular it beats $2\bar X_n$, as @prop:pest-uniform-max found by direct computation.
 3. Normal. $(\sum_i X_i, \sum_i X_i^2)$ is complete and sufficient, and $\bar X_n$ and $S_n^2$ are unbiased functions of it. So $\bar X_n$ is the minimum variance unbiased estimator of $\mu$, and $S_n^2$ is the one for $\sigma^2$.
 :::
-
-The third case and @prop:pest-s2-mse together show the limit of the theory. $S_n^2$ is the best unbiased estimator of $\sigma^2$, and the biased $\hat\sigma_n^2$ still has a smaller mean squared error. The theorem ranks only the unbiased estimators.
 
 ::: check chk:pest-rao-blackwell
 1. For a Bernoulli sample, start from $\delta = X_1$ and condition on $T = \sum_i X_i$. What is $E(X_1 \mid T)$?
