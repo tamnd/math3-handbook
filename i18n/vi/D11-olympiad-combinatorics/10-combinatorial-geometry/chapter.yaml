@@ -1,0 +1,9 @@
+title: Hình học tổ hợp
+budget: 24
+concepts: []
+figures: [d11-cgeo-opening, d11-cgeo-hull, d11-cgeo-regions, d11-cgeo-colombian, d11-cgeo-halving, d11-cgeo-red-blue, d11-cgeo-diagonal, d11-cgeo-gallery, d11-cgeo-2006, d11-cgeo-pick]
+sources: [imo2011, imo2013, imo2006, andrew1979, erdos1935, chvatal1975, fisk1978, pick1899, kalbfleisch1970, reeve1957, engel1998, zeitz2017]
+source: content/D11-olympiad-combinatorics/10-combinatorial-geometry/chapter.yaml
+source_hash: "e1f6653b"
+translator: agent
+reviewed_by: ""
