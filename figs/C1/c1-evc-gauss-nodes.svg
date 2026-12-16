@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.07pt" height="152.54pt" viewBox="0 0 301.07 152.54">
-<!-- figure c1-evc-gauss-nodes from figs/C1/c1-evc-gauss-nodes.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-evc-gauss-nodes", "source": "figs/C1/c1-evc-gauss-nodes.py", "function": "plot", "labels": [], "sha256": "9fae843ab0849b537ee7171a8057683b65d3fcf2573fb9e2894e02804cc33f73", "alt": "Eleven rows of points, one for each n from 2 at the bottom to 12 at the top, over the interval from -1 to 1. Each row shows the n Gauss-Legendre nodes; the points are larger where the weight is larger, so the middle points are the largest. As n grows the nodes crowd toward the two ends of the interval and each row interlaces with the one below."}</metadata>
+<!-- figure c1-evc-gauss-nodes from figs/C1/c1-evc-gauss-nodes.py, function plot; fig:evc-gauss-nodes -->
+<metadata id="m3-figure">{"name": "c1-evc-gauss-nodes", "source": "figs/C1/c1-evc-gauss-nodes.py", "function": "plot", "labels": ["fig:evc-gauss-nodes"], "sha256": "9fae843ab0849b537ee7171a8057683b65d3fcf2573fb9e2894e02804cc33f73", "alt": "Eleven rows of points, one for each n from 2 at the bottom to 12 at the top, over the interval from -1 to 1. Each row shows the n Gauss-Legendre nodes; the points are larger where the weight is larger, so the middle points are the largest. As n grows the nodes crowd toward the two ends of the interval and each row interlaces with the one below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="139.87pt" height="139.84pt" viewBox="0 0 139.87 139.84">
-<!-- figure c1-evc-jordan from figs/C1/c1-evc-jordan.py, function jordan; no label -->
-<metadata id="m3-figure">{"name": "c1-evc-jordan", "source": "figs/C1/c1-evc-jordan.py", "function": "jordan", "labels": [], "sha256": "faa023cf6a3c7ba55523c7cf761409076d7e5be261f9ad29adfaefba2e1582dd", "alt": "The complex plane near 0, from -0.15 to 0.15 in each direction. A circle of radius 0.1 is drawn around 0. Six accent points sit on the circle at equal angles: the eigenvalues of the Jordan block with 10^-6 in the corner. Small grey points, from random perturbations of size 10^-6, lie inside the circle, most of them between radius 0.03 and 0.1."}</metadata>
+<!-- figure c1-evc-jordan from figs/C1/c1-evc-jordan.py, function jordan; fig:evc-jordan -->
+<metadata id="m3-figure">{"name": "c1-evc-jordan", "source": "figs/C1/c1-evc-jordan.py", "function": "jordan", "labels": ["fig:evc-jordan"], "sha256": "faa023cf6a3c7ba55523c7cf761409076d7e5be261f9ad29adfaefba2e1582dd", "alt": "The complex plane near 0, from -0.15 to 0.15 in each direction. A circle of radius 0.1 is drawn around 0. Six accent points sit on the circle at equal angles: the eigenvalues of the Jordan block with 10^-6 in the corner. Small grey points, from random perturbations of size 10^-6, lie inside the circle, most of them between radius 0.03 and 0.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

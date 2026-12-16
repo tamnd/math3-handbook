@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.5pt" height="143.57pt" viewBox="0 0 290.5 143.57">
-<!-- figure c1-evc-jacobi from figs/C1/c1-evc-jacobi.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-evc-jacobi", "source": "figs/C1/c1-evc-jacobi.py", "function": "plot", "labels": [], "sha256": "f0190c8e53799249332c6b30e2b98030594a09ee18a0bacbd32f3b71f624fb06", "alt": "A plot of the off-diagonal norm off(A) against the rotation count, 0 to 140, on a scale of powers of ten from 10^-16 to 10. Dotted vertical lines mark the ends of the five sweeps of 28 rotations. In the first two sweeps off(A) falls slowly, from about 5 to 0.3. Then each sweep squares it, roughly: about 10^-2 after three sweeps, 10^-6 after four, and about 10^-13 after five."}</metadata>
+<!-- figure c1-evc-jacobi from figs/C1/c1-evc-jacobi.py, function plot; fig:evc-jacobi -->
+<metadata id="m3-figure">{"name": "c1-evc-jacobi", "source": "figs/C1/c1-evc-jacobi.py", "function": "plot", "labels": ["fig:evc-jacobi"], "sha256": "f0190c8e53799249332c6b30e2b98030594a09ee18a0bacbd32f3b71f624fb06", "alt": "A plot of the off-diagonal norm off(A) against the rotation count, 0 to 140, on a scale of powers of ten from 10^-16 to 10. Dotted vertical lines mark the ends of the five sweeps of 28 rotations. In the first two sweeps off(A) falls slowly, from about 5 to 0.3. Then each sweep squares it, roughly: about 10^-2 after three sweeps, 10^-6 after four, and about 10^-13 after five."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

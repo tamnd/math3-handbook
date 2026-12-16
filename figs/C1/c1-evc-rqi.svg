@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.29pt" height="143.28pt" viewBox="0 0 299.29 143.28">
-<!-- figure c1-evc-rqi from figs/C1/c1-evc-rqi.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-evc-rqi", "source": "figs/C1/c1-evc-rqi.py", "function": "plot", "labels": [], "sha256": "2c696625c6092b68f2a5d6249baaeb81e2f57c68c8138e0c7b6139d596916db1", "alt": "A plot of the error of the Rayleigh quotient against the step k, 0 to 14, on a scale of powers of ten from 10^-16 to 1. The black curve, inverse iteration with the fixed shift 2.6, falls along a straight line, gaining a factor of about 4 per step, and reaches about 4 x 10^-9 at step 14. The accent curve, the Rayleigh quotient iteration, falls slowly for two steps and then plunges: about 10^-2 at step 3, 10^-7 at step 4, and below 10^-16 at step 5."}</metadata>
+<!-- figure c1-evc-rqi from figs/C1/c1-evc-rqi.py, function plot; fig:evc-rqi -->
+<metadata id="m3-figure">{"name": "c1-evc-rqi", "source": "figs/C1/c1-evc-rqi.py", "function": "plot", "labels": ["fig:evc-rqi"], "sha256": "2c696625c6092b68f2a5d6249baaeb81e2f57c68c8138e0c7b6139d596916db1", "alt": "A plot of the error of the Rayleigh quotient against the step k, 0 to 14, on a scale of powers of ten from 10^-16 to 1. The black curve, inverse iteration with the fixed shift 2.6, falls along a straight line, gaining a factor of about 4 per step, and reaches about 4 x 10^-9 at step 14. The accent curve, the Rayleigh quotient iteration, falls slowly for two steps and then plunges: about 10^-2 at step 3, 10^-7 at step 4, and below 10^-16 at step 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

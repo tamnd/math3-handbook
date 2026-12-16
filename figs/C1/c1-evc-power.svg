@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.29pt" height="150.77pt" viewBox="0 0 299.29 150.77">
-<!-- figure c1-evc-power from figs/C1/c1-evc-power.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-evc-power", "source": "figs/C1/c1-evc-power.py", "function": "plot", "labels": [], "sha256": "ddb4b92bfddc31bfcd57d24a49b3480cf5fb6634ec168c83bd7feed6bccfb5d4", "alt": "A plot against the step k, 0 to 60, on a scale of powers of ten. The black curve is the angle between the power iterate and the top eigenvector; after a slow start it falls along a straight line of slope 0.8 per step to about 3 x 10^-5 at step 60. The accent curve is the error of the Rayleigh quotient; it falls twice as fast on the log scale, along slope 0.64 per step, to about 10^-9. Dashed lines show the two rates."}</metadata>
+<!-- figure c1-evc-power from figs/C1/c1-evc-power.py, function plot; fig:evc-power -->
+<metadata id="m3-figure">{"name": "c1-evc-power", "source": "figs/C1/c1-evc-power.py", "function": "plot", "labels": ["fig:evc-power"], "sha256": "ddb4b92bfddc31bfcd57d24a49b3480cf5fb6634ec168c83bd7feed6bccfb5d4", "alt": "A plot against the step k, 0 to 60, on a scale of powers of ten. The black curve is the angle between the power iterate and the top eigenvector; after a slow start it falls along a straight line of slope 0.8 per step to about 3 x 10^-5 at step 60. The accent curve is the error of the Rayleigh quotient; it falls twice as fast on the log scale, along slope 0.64 per step, to about 10^-9. Dashed lines show the two rates."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.26pt" height="160.2pt" viewBox="0 0 300.26 160.2">
-<!-- figure c1-evc-sturm from figs/C1/c1-evc-sturm.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-evc-sturm", "source": "figs/C1/c1-evc-sturm.py", "function": "plot", "labels": [], "sha256": "a881992df2c5436fc89a94d8d92df07e99e619090b284c01c3718fd96eb1dd76", "alt": "A staircase plot of the Sturm count nu(x) from 0 to 6 against x from -3 to 6. The count is 0 left of the smallest eigenvalue -1.55 and rises by one at each eigenvalue -1.55, -0.80, 1.22, 2.25, 3.55 and 4.33, which are marked on the x axis. Below the axis, five nested bars show the first bisection intervals for the third eigenvalue, starting with the Gershgorin interval [-3, 5] and halving toward 1.22."}</metadata>
+<!-- figure c1-evc-sturm from figs/C1/c1-evc-sturm.py, function plot; fig:evc-sturm -->
+<metadata id="m3-figure">{"name": "c1-evc-sturm", "source": "figs/C1/c1-evc-sturm.py", "function": "plot", "labels": ["fig:evc-sturm"], "sha256": "a881992df2c5436fc89a94d8d92df07e99e619090b284c01c3718fd96eb1dd76", "alt": "A staircase plot of the Sturm count nu(x) from 0 to 6 against x from -3 to 6. The count is 0 left of the smallest eigenvalue -1.55 and rises by one at each eigenvalue -1.55, -0.80, 1.22, 2.25, 3.55 and 4.33, which are marked on the x axis. Below the axis, five nested bars show the first bisection intervals for the third eigenvalue, starting with the Gershgorin interval [-3, 5] and halving toward 1.22."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

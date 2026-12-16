@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.92pt" height="125.03pt" viewBox="0 0 298.92 125.03">
-<!-- figure c1-evc-inverse from figs/C1/c1-evc-inverse.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-evc-inverse", "source": "figs/C1/c1-evc-inverse.py", "function": "plot", "labels": [], "sha256": "5923dc179eb8d40bacb90c2e08677cbf8bd4daa5815f8f36d7bbff745b57dc25", "alt": "A plot of the convergence rate of inverse iteration, from 0 to 1, against the shift sigma from 0 to 5. The curve touches 0 at the eigenvalues 1, 2 and 4, which are marked on the axis, and rises to 1 at the midpoints 1.5 and 3, where two eigenvalues are equally near. Beyond 4 it rises again toward 1. Four points on the curve, at sigma = 0.3, 1.8, 2.6 and 4.5, are rates measured from runs of inverse iteration."}</metadata>
+<!-- figure c1-evc-inverse from figs/C1/c1-evc-inverse.py, function plot; fig:evc-inverse -->
+<metadata id="m3-figure">{"name": "c1-evc-inverse", "source": "figs/C1/c1-evc-inverse.py", "function": "plot", "labels": ["fig:evc-inverse"], "sha256": "5923dc179eb8d40bacb90c2e08677cbf8bd4daa5815f8f36d7bbff745b57dc25", "alt": "A plot of the convergence rate of inverse iteration, from 0 to 1, against the shift sigma from 0 to 5. The curve touches 0 at the eigenvalues 1, 2 and 4, which are marked on the axis, and rises to 1 at the midpoints 1.5 and 3, where two eigenvalues are equally near. Beyond 4 it rises again toward 1. Four points on the curve, at sigma = 0.3, 1.8, 2.6 and 4.5, are rates measured from runs of inverse iteration."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

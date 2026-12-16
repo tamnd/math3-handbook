@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="248.5pt" height="168.69pt" viewBox="0 0 248.5 168.69">
-<!-- figure c1-evc-opening from figs/C1/c1-evc-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "c1-evc-opening", "source": "figs/C1/c1-evc-opening.py", "function": "opening", "labels": [], "sha256": "a33126d10f2a32332e51aabcce9b596e842990599fa97473d646dc9485232afe", "alt": "Two panels of the complex plane, one above the other, from 0.5 to 6.5 on the real axis. In panel (a), for the normal matrix, the 1,200 computed eigenvalues sit on the six points 1 to 6 and cannot be told apart. In panel (b), for the non-normal matrix, each eigenvalue has become a cloud of points inside a dashed circle; the circles around 3 and 4 have radius about 0.5, those around 2 and 5 about 0.23 and 0.29, and those around 1 and 6 are small."}</metadata>
+<!-- figure c1-evc-opening from figs/C1/c1-evc-opening.py, function opening; fig:evc-opening -->
+<metadata id="m3-figure">{"name": "c1-evc-opening", "source": "figs/C1/c1-evc-opening.py", "function": "opening", "labels": ["fig:evc-opening"], "sha256": "a33126d10f2a32332e51aabcce9b596e842990599fa97473d646dc9485232afe", "alt": "Two panels of the complex plane, one above the other, from 0.5 to 6.5 on the real axis. In panel (a), for the normal matrix, the 1,200 computed eigenvalues sit on the six points 1 to 6 and cannot be told apart. In panel (b), for the non-normal matrix, each eigenvalue has become a cloud of points inside a dashed circle; the circles around 3 and 4 have radius about 0.5, those around 2 and 5 about 0.23 and 0.29, and those around 1 and 6 are small."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

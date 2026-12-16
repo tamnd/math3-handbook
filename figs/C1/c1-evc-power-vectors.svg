@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="136.9pt" height="136.67pt" viewBox="0 0 136.9 136.67">
-<!-- figure c1-evc-power-vectors from figs/C1/c1-evc-power-vectors.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "c1-evc-power-vectors", "source": "figs/C1/c1-evc-power-vectors.py", "function": "plot", "labels": [], "sha256": "9a46f278f2a0afe2f4589e19b1f71ac24ff2f62896ed49d1f471f9bbd8919472", "alt": "The unit circle with two dashed lines through the origin: the eigenvector line v_1 at 30 degrees and v_2 at 120 degrees. Seven arrows from the origin show the unit iterates x_0 to x_6 of the power method. x_0 points straight up, at 60 degrees from v_1; each later arrow lies closer to v_1, with the tangent of the angle halved each step, and x_6 is close to v_1."}</metadata>
+<!-- figure c1-evc-power-vectors from figs/C1/c1-evc-power-vectors.py, function plot; fig:evc-power-vectors -->
+<metadata id="m3-figure">{"name": "c1-evc-power-vectors", "source": "figs/C1/c1-evc-power-vectors.py", "function": "plot", "labels": ["fig:evc-power-vectors"], "sha256": "9a46f278f2a0afe2f4589e19b1f71ac24ff2f62896ed49d1f471f9bbd8919472", "alt": "The unit circle with two dashed lines through the origin: the eigenvector line v_1 at 30 degrees and v_2 at 120 degrees. Seven arrows from the origin show the unit iterates x_0 to x_6 of the power method. x_0 points straight up, at 60 degrees from v_1; each later arrow lies closer to v_1, with the tangent of the angle halved each step, and x_6 is close to v_1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
