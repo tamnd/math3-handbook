@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="223.89pt" height="163.62pt" viewBox="0 0 223.89 163.62">
 <!-- figure s22-lsl-two-lines from figs/S22/s22-lsl-two-lines.py, function two_lines; fig:lsl-two-lines -->
-<metadata id="m3-figure">{"name": "s22-lsl-two-lines", "source": "figs/S22/s22-lsl-two-lines.py", "function": "two_lines", "labels": ["fig:lsl-two-lines"], "sha256": "0dd76f9b147f6985cdb3b8fd3f253f8052e463ea135b68f7f893613967422443", "alt": "The 40 pupils of the two tests with two lines that cross at the point of the means. The solid line, for predicting the second test, is less steep than 45 degrees. The dashed line, for predicting the first test, is steeper than 45 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "s22-lsl-two-lines", "source": "figs/S22/s22-lsl-two-lines.py", "function": "two_lines", "labels": ["fig:lsl-two-lines"], "sha256": "e6e308aa2f3010e81c104104015d5dd903e616a289879d5ad54542c879a85ff1", "alt": "The 40 pupils of the two tests with two lines that cross at the point of the means. The solid line, for predicting the second test, is less steep than 45 degrees. The dashed line, for predicting the first test, is steeper than 45 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

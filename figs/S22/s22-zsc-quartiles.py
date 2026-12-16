@@ -6,8 +6,8 @@ with the area 0.0070 outside them.
 """
 from mhb.figlib import FULL, figure
 
-from nor_draw import Phi, area_under, phi, scaled
-from zsc_draw import zq
+from s22_nor_draw import Phi, area_under, phi, scaled
+from s22_zsc_draw import zq
 
 SY = 10
 Q3 = zq(0.75)

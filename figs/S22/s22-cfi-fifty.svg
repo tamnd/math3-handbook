@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.08pt" height="237.26pt" viewBox="0 0 379.08 237.26">
 <!-- figure s22-cfi-fifty from figs/S22/s22-cfi-fifty.py, function fifty; fig:cfi-fifty -->
-<metadata id="m3-figure">{"name": "s22-cfi-fifty", "source": "figs/S22/s22-cfi-fifty.py", "function": "fifty", "labels": ["fig:cfi-fifty"], "sha256": "4fc541c27f77470c83311c2a0a081f314f17133c28fa585e41cfe8fdfbd42aa3", "alt": "Fifty horizontal intervals stacked from top to bottom on a scale from 0.15 to 0.65, with a dashed vertical line at p = 0.4. Forty-eight intervals in colour cross the line. Two intervals in black miss it: the second from the top lies to the left of the line, around 0.25, and the sixth lies to the right, around 0.51."}</metadata>
+<metadata id="m3-figure">{"name": "s22-cfi-fifty", "source": "figs/S22/s22-cfi-fifty.py", "function": "fifty", "labels": ["fig:cfi-fifty"], "sha256": "981d3fa5187a3a8f5e5f399c1b106250c988570ba1c807efce7ce7e9ffddea8c", "alt": "Fifty horizontal intervals stacked from top to bottom on a scale from 0.15 to 0.65, with a dashed vertical line at p = 0.4. Forty-eight intervals in colour cross the line. Two intervals in black miss it: the second from the top lies to the left of the line, around 0.25, and the sixth lies to the right, around 0.51."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.13pt" height="171.38pt" viewBox="0 0 300.13 171.38">
 <!-- figure s22-sdv-bound from figs/S22/s22-sdv-bound.py, function bound; fig:sdv-bound -->
-<metadata id="m3-figure">{"name": "s22-sdv-bound", "source": "figs/S22/s22-sdv-bound.py", "function": "bound", "labels": ["fig:sdv-bound"], "sha256": "904daa5612625233a30b3b9968167ebc380ba8dc8b5b559186d68ca22937b619", "alt": "A graph of percent against k from 1 to 3.2. A falling curve shows the Chebyshev bound 100 over k squared, from 100 at k = 1 to about 11 at k = 3. Hollow points for the geyser waits and filled points for the ozone readings all lie well below the curve."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sdv-bound", "source": "figs/S22/s22-sdv-bound.py", "function": "bound", "labels": ["fig:sdv-bound"], "sha256": "89a19880cf716419827423abf3aa0687fbb7b576e04a7aacb167c7a9aafa152d", "alt": "A graph of percent against k from 1 to 3.2. A falling curve shows the Chebyshev bound 100 over k squared, from 100 at k = 1 to about 11 at k = 3. Hollow points for the geyser waits and filled points for the ozone readings all lie well below the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

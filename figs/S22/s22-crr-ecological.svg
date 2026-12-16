@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.08pt" height="133.5pt" viewBox="0 0 376.08 133.5">
 <!-- figure s22-crr-ecological from figs/S22/s22-crr-ecological.py, function ecological; fig:crr-ecological -->
-<metadata id="m3-figure">{"name": "s22-crr-ecological", "source": "figs/S22/s22-crr-ecological.py", "function": "ecological", "labels": ["fig:crr-ecological"], "sha256": "2e7736dd4a9c9faf91ce2a0a66d824e0e761d1afb59dd44db221713aa3f0cecf", "alt": "Two scatter plots of reading hours against vocabulary score. (a) 32 pupils from four schools form a wide rising cloud, r = 0.59. (b) The four school means lie close to a rising line, r = 0.96."}</metadata>
+<metadata id="m3-figure">{"name": "s22-crr-ecological", "source": "figs/S22/s22-crr-ecological.py", "function": "ecological", "labels": ["fig:crr-ecological"], "sha256": "775f1e29595f1f51689375105864459a41768a287f070f032b305767bc83c934", "alt": "Two scatter plots of reading hours against vocabulary score. (a) 32 pupils from four schools form a wide rising cloud, r = 0.59. (b) The four school means lie close to a rising line, r = 0.96."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

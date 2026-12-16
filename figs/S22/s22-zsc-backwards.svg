@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.71pt" height="129.15pt" viewBox="0 0 378.71 129.15">
 <!-- figure s22-zsc-backwards from figs/S22/s22-zsc-backwards.py, function backwards; fig:zsc-backwards -->
-<metadata id="m3-figure">{"name": "s22-zsc-backwards", "source": "figs/S22/s22-zsc-backwards.py", "function": "backwards", "labels": ["fig:zsc-backwards"], "sha256": "06789b2e678cb211aeb32599b820a47461b866ae76373f4848dce7ad49cbee50", "alt": "The standard normal curve. The area to the left of z = 1.28 is shaded and labelled 0.90; the small area to the right is labelled 0.10."}</metadata>
+<metadata id="m3-figure">{"name": "s22-zsc-backwards", "source": "figs/S22/s22-zsc-backwards.py", "function": "backwards", "labels": ["fig:zsc-backwards"], "sha256": "f06d9ec9407a5487e76252c9f6896adf7c395e74f5c71b5eaa921f78b8ba6614", "alt": "The standard normal curve. The area to the left of z = 1.28 is shaded and labelled 0.90; the small area to the right is labelled 0.10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

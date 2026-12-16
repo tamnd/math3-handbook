@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.29pt" height="130.09pt" viewBox="0 0 374.29 130.09">
 <!-- figure s22-nor-density from figs/S22/s22-nor-density.py, function density; fig:nor-density -->
-<metadata id="m3-figure">{"name": "s22-nor-density", "source": "figs/S22/s22-nor-density.py", "function": "density", "labels": ["fig:nor-density"], "sha256": "206d1b824c016c4e99951b7564a0f256556e251bda4192467c85258c61e05935", "alt": "Two density curves. (a) A horizontal segment at height 0.1 from 0 to 10, with the strip from 2 to 5 shaded. (b) A slanted segment from the origin to the point (2, 1), then down to the axis; the triangle to the left of x = 1.41 is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "s22-nor-density", "source": "figs/S22/s22-nor-density.py", "function": "density", "labels": ["fig:nor-density"], "sha256": "d3b792ae0088e7cf3b64390ac4624763a33cfd907931fb099924a266a43ca4dd", "alt": "Two density curves. (a) A horizontal segment at height 0.1 from 0 to 10, with the strip from 2 to 5 shaded. (b) A slanted segment from the origin to the point (2, 1), then down to the axis; the triangle to the left of x = 1.41 is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

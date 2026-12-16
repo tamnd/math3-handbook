@@ -8,7 +8,7 @@ from fractions import Fraction as F
 
 from mhb.figlib import FULL, figure
 
-from sty_draw import bar
+from s22_sty_draw import bar
 
 RATE = {"smoke": F(12, 100), "no": F(4, 100)}
 SHARE = {"coffee": F(60, 100), "other": F(20, 100)}

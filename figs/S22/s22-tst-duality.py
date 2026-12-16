@@ -5,7 +5,7 @@ claimed means: 500 (z = -2.15, two-sided p = 0.031, outside, rejected), 499 (z =
 497.5 (z = 1.69, p = 0.09, inside). A value is rejected at 5% exactly when it is outside the interval.
 """
 from mhb.figlib import FULL, figure
-from infer_draw import Phi
+from s22_infer_draw import Phi
 
 XB, S, N = 498.6, 5.2, 64
 SE = S / N ** 0.5

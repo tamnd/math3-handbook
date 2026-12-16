@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.63pt" height="139.91pt" viewBox="0 0 375.63 139.91">
 <!-- figure s22-dst-unequal from figs/S22/s22-dst-unequal.py, function unequal; fig:dst-unequal -->
-<metadata id="m3-figure">{"name": "s22-dst-unequal", "source": "figs/S22/s22-dst-unequal.py", "function": "unequal", "labels": ["fig:dst-unequal"], "sha256": "fdb918abafcc3876ba9859e9f1e542c4390169e36fd784c362997a2d4ecaec4b", "alt": "Two histograms of 116 ozone readings with the classes 0 to 20, 20 to 40, 40 to 60, 60 to 100 and 100 to 170. Left, the heights are the counts 33, 37, 15, 24 and 7, so the wide classes on the right look large. Right, the heights are densities in percent per ppb, 1.42, 1.59, 0.65, 0.52 and 0.09, and the part from 30 to 50 is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "s22-dst-unequal", "source": "figs/S22/s22-dst-unequal.py", "function": "unequal", "labels": ["fig:dst-unequal"], "sha256": "6d06e4822dba0345bc6f49b5e510a51f783a0641603e6af1a86bf526506bb411", "alt": "Two histograms of 116 ozone readings with the classes 0 to 20, 20 to 40, 40 to 60, 60 to 100 and 100 to 170. Left, the heights are the counts 33, 37, 15, 24 and 7, so the wide classes on the right look large. Right, the heights are densities in percent per ppb, 1.42, 1.59, 0.65, 0.52 and 0.09, and the part from 30 to 50 is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

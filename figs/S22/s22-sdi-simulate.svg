@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.8pt" height="140.43pt" viewBox="0 0 371.8 140.43">
 <!-- figure s22-sdi-simulate from figs/S22/s22-sdi-simulate.py, function simulate; fig:sdi-simulate -->
-<metadata id="m3-figure">{"name": "s22-sdi-simulate", "source": "figs/S22/s22-sdi-simulate.py", "function": "simulate", "labels": ["fig:sdi-simulate"], "sha256": "cbef32fe3295bdb02bd30c52e0de55f47e4234dd3d1fa8ef6e6b0e8628cfac8c", "alt": "Two histograms of 1000 sample proportions each, on the same scale from 0 to 0.8. (a) For samples of size 25 the bars spread from about 0.1 to 0.7, with the highest bar near 0.4 of about 180 samples. (b) For samples of size 100 the bars spread from about 0.25 to 0.55 and rise to about 300 samples near 0.4; the histogram is about half as wide."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sdi-simulate", "source": "figs/S22/s22-sdi-simulate.py", "function": "simulate", "labels": ["fig:sdi-simulate"], "sha256": "705b51ee33b984e74bef6a05a76ee71c6735f5d0cf5ad059d09f5db52c6292cd", "alt": "Two histograms of 1000 sample proportions each, on the same scale from 0 to 0.8. (a) For samples of size 25 the bars spread from about 0.1 to 0.7, with the highest bar near 0.4 of about 180 samples. (b) For samples of size 100 the bars spread from about 0.25 to 0.55 and rise to about 300 samples near 0.4; the histogram is about half as wide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

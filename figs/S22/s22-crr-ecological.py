@@ -5,7 +5,7 @@ r = 0.59. (b) The 4 school means, r = 0.96.
 """
 from mhb.figlib import FULL, figure
 
-from crr_draw import corr
+from s22_crr_draw import corr
 
 PUPILS = [(5, 58), (3, 38), (1, 45), (1, 32), (3, 46), (4, 37), (3, 44), (1, 50),
           (6, 74), (5, 51), (7, 54), (6, 49), (5, 61), (6, 53), (3, 56), (5, 58),

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.15pt" height="149.8pt" viewBox="0 0 374.15 149.8">
 <!-- figure s22-dst-skew from figs/S22/s22-dst-skew.py, function skew; fig:dst-skew -->
-<metadata id="m3-figure">{"name": "s22-dst-skew", "source": "figs/S22/s22-dst-skew.py", "function": "skew", "labels": ["fig:dst-skew"], "sha256": "900e41bf59ec66ac432f81e12b4e839fe613aaffa7c85a4e0a05f69851205b6d", "alt": "A histogram of 116 ozone readings from 0 to 170 ppb. Most bars are between 0 and 50, and a long thin tail runs out to the right up to 170. Dashed lines mark the median at 31.5 and the mean at 42.1, to the right of the median."}</metadata>
+<metadata id="m3-figure">{"name": "s22-dst-skew", "source": "figs/S22/s22-dst-skew.py", "function": "skew", "labels": ["fig:dst-skew"], "sha256": "0a491b27e6aa5d237beb381b5cac7681cc5c9336237badfdf09c0b555d587316", "alt": "A histogram of 116 ozone readings from 0 to 170 ppb. Most bars are between 0 and 50, and a long thin tail runs out to the right up to 170. Dashed lines mark the median at 31.5 and the mean at 42.1, to the right of the median."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

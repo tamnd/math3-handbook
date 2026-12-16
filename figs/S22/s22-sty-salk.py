@@ -6,7 +6,7 @@ the vaccinated second grade 25, the first and third grades 54, the second grade 
 """
 from mhb.figlib import FULL, figure
 
-from sty_draw import SALK_OBSERVED, SALK_RANDOM, bar, rate
+from s22_sty_draw import SALK_OBSERVED, SALK_RANDOM, bar, rate
 
 assert [rate(g) for g in SALK_RANDOM.values()] == [28, 71, 46]
 assert [rate(g) for g in SALK_OBSERVED.values()] == [25, 54, 44]

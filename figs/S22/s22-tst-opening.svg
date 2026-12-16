@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.48pt" height="126.05pt" viewBox="0 0 370.48 126.05">
 <!-- figure s22-tst-opening from figs/S22/s22-tst-opening.py, function opening; fig:tst-opening -->
-<metadata id="m3-figure">{"name": "s22-tst-opening", "source": "figs/S22/s22-tst-opening.py", "function": "opening", "labels": ["fig:tst-opening"], "sha256": "17f2a03e87d7b522387788adf90368081ae9d29fec319c53cc4c7012f04e6a21", "alt": "A bar chart of the number of milk-first cups found by a taster who guesses, from 0 to 4. The chances are 1, 16, 36, 16 and 1 out of 70, so the bars are low at 0 and 4 and highest at 2. The bar at 4, all four right, is in colour and labelled 1/70."}</metadata>
+<metadata id="m3-figure">{"name": "s22-tst-opening", "source": "figs/S22/s22-tst-opening.py", "function": "opening", "labels": ["fig:tst-opening"], "sha256": "59b56d0d7b84c4c56072cbb60bc752cc5823c0de9b7fcb071d19512cb6b7a9a1", "alt": "A bar chart of the number of milk-first cups found by a taster who guesses, from 0 to 4. The chances are 1, 16, 36, 16 and 1 out of 70, so the bars are low at 0 and 4 and highest at 2. The bar at 4, all four right, is in colour and labelled 1/70."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

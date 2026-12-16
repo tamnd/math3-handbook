@@ -5,7 +5,7 @@ from left to right and lie close to a line; r = 0.97.
 """
 from mhb.figlib import FULL, figure
 
-from crr_draw import DRINKS, TEMPS, corr, scatter
+from s22_crr_draw import DRINKS, TEMPS, corr, scatter
 
 SY = 0.1
 assert abs(corr(TEMPS, DRINKS) - 0.966) < 5e-4

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.71pt" height="153.22pt" viewBox="0 0 378.71 153.22">
 <!-- figure s22-nor-rule from figs/S22/s22-nor-rule.py, function rule; fig:nor-rule -->
-<metadata id="m3-figure">{"name": "s22-nor-rule", "source": "figs/S22/s22-nor-rule.py", "function": "rule", "labels": ["fig:nor-rule"], "sha256": "7eb4c50155967c1326df9b686115315a5945a394d8445794049ad0b2655b5eaf", "alt": "A normal curve over an axis marked mu minus 3 sigma up to mu plus 3 sigma. The band within one SD of the mean is shaded darkest, the bands from one to two SDs lighter, and from two to three SDs lightest. Braces under the axis show 68% for one SD, 95% for two SDs and 99.7% for three SDs."}</metadata>
+<metadata id="m3-figure">{"name": "s22-nor-rule", "source": "figs/S22/s22-nor-rule.py", "function": "rule", "labels": ["fig:nor-rule"], "sha256": "d97ddfa6cd943cd98bb2789c986c8db16e5cdd7c05235f6c1ae2361968a1681a", "alt": "A normal curve over an axis marked mu minus 3 sigma up to mu plus 3 sigma. The band within one SD of the mean is shaded darkest, the bands from one to two SDs lighter, and from two to three SDs lightest. Braces under the axis show 68% for one SD, 95% for two SDs and 99.7% for three SDs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.23pt" height="133.5pt" viewBox="0 0 375.23 133.5">
 <!-- figure s22-lsl-constant from figs/S22/s22-lsl-constant.py, function constant; fig:lsl-constant -->
-<metadata id="m3-figure">{"name": "s22-lsl-constant", "source": "figs/S22/s22-lsl-constant.py", "function": "constant", "labels": ["fig:lsl-constant"], "sha256": "15b45d2ad54399dae374e7307bccbe8fa73f2b7b1b20bc93a4fd3483b5b13047", "alt": "(a) Five points at heights 50, 55, 65, 60 and 70 above x = 1 to 5, with a horizontal line at 60 and vertical segments from each point to the line. (b) A parabola that opens upwards with its lowest point at c = 60, where the sum of squares is 250."}</metadata>
+<metadata id="m3-figure">{"name": "s22-lsl-constant", "source": "figs/S22/s22-lsl-constant.py", "function": "constant", "labels": ["fig:lsl-constant"], "sha256": "e27a51dbadd57beeb851c3ad01b30947ad2724093fef4c473c92250c397bb9e5", "alt": "(a) Five points at heights 50, 55, 65, 60 and 70 above x = 1 to 5, with a horizontal line at 60 and vertical segments from each point to the line. (b) A parabola that opens upwards with its lowest point at c = 60, where the sum of squares is 250."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -6,7 +6,7 @@ Here 10 of the 12 points lie there.
 """
 from mhb.figlib import FULL, figure
 
-from crr_draw import DRINKS, TEMPS, mean_sd, scatter
+from s22_crr_draw import DRINKS, TEMPS, mean_sd, scatter
 
 SY = 0.1
 MX, _ = mean_sd(TEMPS)

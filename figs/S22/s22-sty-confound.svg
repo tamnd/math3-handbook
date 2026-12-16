@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.3pt" height="130.59pt" viewBox="0 0 378.3 130.59">
 <!-- figure s22-sty-confound from figs/S22/s22-sty-confound.py, function confound; fig:sty-confound -->
-<metadata id="m3-figure">{"name": "s22-sty-confound", "source": "figs/S22/s22-sty-confound.py", "function": "confound", "labels": ["fig:sty-confound"], "sha256": "03757598acd5fc3016ad0a8a559455086bc3724befc9f13d57bb3e80068938c4", "alt": "Two panels with bars on a scale from 0 to 12 percent. Left, the coffee drinkers: a bar of width 0.6 and height 12 for the smokers and a bar of width 0.4 and height 4 for the others; a dashed line at 8.8 percent. Right, the others: a bar of width 0.2 and height 12 for the smokers and a bar of width 0.8 and height 4; a dashed line at 5.6 percent."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sty-confound", "source": "figs/S22/s22-sty-confound.py", "function": "confound", "labels": ["fig:sty-confound"], "sha256": "b49ebe0e9ec6cc3651bb35cccb2581d8df259812b141d35616fe55db618b1351", "alt": "Two panels with bars on a scale from 0 to 12 percent. Left, the coffee drinkers: a bar of width 0.6 and height 12 for the smokers and a bar of width 0.4 and height 4 for the others; a dashed line at 8.8 percent. Right, the others: a bar of width 0.2 and height 12 for the smokers and a bar of width 0.8 and height 4; a dashed line at 5.6 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

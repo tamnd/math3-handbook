@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.71pt" height="104.43pt" viewBox="0 0 378.71 104.43">
 <!-- figure s22-crr-strength from figs/S22/s22-crr-strength.py, function strength; fig:crr-strength -->
-<metadata id="m3-figure">{"name": "s22-crr-strength", "source": "figs/S22/s22-crr-strength.py", "function": "strength", "labels": ["fig:crr-strength"], "sha256": "89bba7c64a2a2598f2f7741ad130ded586ba2d2efb645168798db0c388179bb4", "alt": "Four scatter plots of 30 points each. (a) r = -0.80: the points fall from left to right in a narrow band. (b) r = 0: a round cloud with no trend. (c) r = 0.50: the points rise in a wide band. (d) r = 0.95: the points rise in a narrow band close to a line."}</metadata>
+<metadata id="m3-figure">{"name": "s22-crr-strength", "source": "figs/S22/s22-crr-strength.py", "function": "strength", "labels": ["fig:crr-strength"], "sha256": "5d5a8099f3f6f1c0cae077ad38956649213771213a076051a4d490b92571ff05", "alt": "Four scatter plots of 30 points each. (a) r = -0.80: the points fall from left to right in a narrow band. (b) r = 0: a round cloud with no trend. (c) r = 0.50: the points rise in a wide band. (d) r = 0.95: the points rise in a narrow band close to a line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

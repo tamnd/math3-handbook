@@ -7,7 +7,7 @@ part of each group; the two parts add up to the bar.
 """
 from mhb.figlib import FULL, figure, tint
 
-from dst_draw import DUR, WAIT
+from s22_dst_draw import DUR, WAIT
 
 E = list(range(40, 115, 5))
 PAIRS = [(DUR[i - 1], WAIT[i]) for i in range(1, len(WAIT))]

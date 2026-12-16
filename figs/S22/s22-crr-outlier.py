@@ -5,7 +5,7 @@ shop sold only 60 drinks; r falls to 0.47.
 """
 from mhb.figlib import FULL, figure
 
-from crr_draw import DRINKS, TEMPS, corr, scatter
+from s22_crr_draw import DRINKS, TEMPS, corr, scatter
 
 SY = 0.1
 R0 = corr(TEMPS, DRINKS)

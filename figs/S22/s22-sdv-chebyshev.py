@@ -8,7 +8,7 @@ from math import sqrt
 
 from mhb.figlib import FULL, figure
 
-from dst_draw import OZONE, bars, density
+from s22_dst_draw import OZONE, bars, density
 
 E = list(range(0, 180, 10))
 H = density(OZONE, E)

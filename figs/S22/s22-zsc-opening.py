@@ -5,7 +5,7 @@ Lan is one SD above the mean in maths and two SDs above it in English.
 """
 from mhb.figlib import FULL, figure
 
-from zsc_draw import dots, mean_sd
+from s22_zsc_draw import dots, mean_sd
 
 MATHS = [41, 50, 50, 51, 53, 54, 54, 55, 56, 58, 60, 61, 61, 62, 66, 67, 70, 70, 75, 86]
 ENGLISH = [66, 66, 67, 68, 68, 69, 71, 71, 71, 72, 72, 73, 73, 73, 74, 74, 74, 78, 80, 80]

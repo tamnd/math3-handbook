@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="221.54pt" height="149.18pt" viewBox="0 0 221.54 149.18">
 <!-- figure s22-lsl-opening from figs/S22/s22-lsl-opening.py, function opening; fig:lsl-opening -->
-<metadata id="m3-figure">{"name": "s22-lsl-opening", "source": "figs/S22/s22-lsl-opening.py", "function": "opening", "labels": ["fig:lsl-opening"], "sha256": "28b55563c900fc7d604d9714e64eb4e3bcc845d790660dfb80a40107f5da9474", "alt": "The 12 points of temperature against cold drinks sold, with a rising straight line through them. A short vertical segment joins each point to the line; some points lie above the line and some below."}</metadata>
+<metadata id="m3-figure">{"name": "s22-lsl-opening", "source": "figs/S22/s22-lsl-opening.py", "function": "opening", "labels": ["fig:lsl-opening"], "sha256": "c63ff2057767ffab8b4e2090211fc5a2864f2a8888d0a94c87fff17b266d0465", "alt": "The 12 points of temperature against cold drinks sold, with a rising straight line through them. A short vertical segment joins each point to the line; some points lie above the line and some below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

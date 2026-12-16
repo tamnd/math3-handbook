@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.83pt" height="143.86pt" viewBox="0 0 378.83 143.86">
 <!-- figure s22-zsc-percents from figs/S22/s22-zsc-percents.py, function percents; fig:zsc-percents -->
-<metadata id="m3-figure">{"name": "s22-zsc-percents", "source": "figs/S22/s22-zsc-percents.py", "function": "percents", "labels": ["fig:zsc-percents"], "sha256": "0191a7ed10fd5fb93dc1cea3bbd347a87ebed7ec63e1705e56c2d3b0b653ac4a", "alt": "A normal curve. The area between 152 and 167 cm is shaded and labelled 0.7745. Under the axis, the heights 146, 152, 158, 164 and 170 cm have the z-scores minus 2, minus 1, 0, 1 and 2, and 167 cm has the z-score 1.5."}</metadata>
+<metadata id="m3-figure">{"name": "s22-zsc-percents", "source": "figs/S22/s22-zsc-percents.py", "function": "percents", "labels": ["fig:zsc-percents"], "sha256": "d6a8b9a4edfb20485f7019228204a1d54bda8a00564109443ec08c5f9c6467fa", "alt": "A normal curve. The area between 152 and 167 cm is shaded and labelled 0.7745. Under the axis, the heights 146, 152, 158, 164 and 170 cm have the z-scores minus 2, minus 1, 0, 1 and 2, and 167 cm has the z-score 1.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

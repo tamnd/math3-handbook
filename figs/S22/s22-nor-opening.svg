@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.31pt" height="150.81pt" viewBox="0 0 373.31 150.81">
 <!-- figure s22-nor-opening from figs/S22/s22-nor-opening.py, function opening; fig:nor-opening -->
-<metadata id="m3-figure">{"name": "s22-nor-opening", "source": "figs/S22/s22-nor-opening.py", "function": "opening", "labels": ["fig:nor-opening"], "sha256": "b8174ba66c6c98010997ced95778993c4bae598bf9a13f835bd39bce1cb1c11e", "alt": "Narrow bars for the numbers of heads from 30 to 70 in 100 tosses of a fair coin. They rise to a peak of about 0.08 at 50 heads and fall off on both sides in the shape of a bell. The bars from 45 to 55 are darker. A smooth bell-shaped curve with its top at 50 runs through the tops of the bars."}</metadata>
+<metadata id="m3-figure">{"name": "s22-nor-opening", "source": "figs/S22/s22-nor-opening.py", "function": "opening", "labels": ["fig:nor-opening"], "sha256": "91d1c28113b5c64713567a6f2f4bdf3d424b9220550750c0c47e56af77a4c23c", "alt": "Narrow bars for the numbers of heads from 30 to 70 in 100 tosses of a fair coin. They rise to a peak of about 0.08 at 50 heads and fall off on both sides in the shape of a bell. The bars from 45 to 55 are darker. A smooth bell-shaped curve with its top at 50 runs through the tops of the bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

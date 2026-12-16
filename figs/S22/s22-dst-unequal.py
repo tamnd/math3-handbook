@@ -7,7 +7,7 @@ per ppb; the shaded part from 30 to 50 has the area 0.5 * 31.9 + 0.5 * 12.9 = 22
 """
 from mhb.figlib import FULL, figure, tint
 
-from dst_draw import OZONE, bars, counts, density
+from s22_dst_draw import OZONE, bars, counts, density
 
 E = [0, 20, 40, 60, 100, 170]
 C = counts(OZONE, E)

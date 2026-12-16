@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.41pt" height="131.28pt" viewBox="0 0 375.41 131.28">
 <!-- figure s22-crr-outlier from figs/S22/s22-crr-outlier.py, function outlier; fig:crr-outlier -->
-<metadata id="m3-figure">{"name": "s22-crr-outlier", "source": "figs/S22/s22-crr-outlier.py", "function": "outlier", "labels": ["fig:crr-outlier"], "sha256": "6f1a6ec5e92f2466b69e08248183b822bde320e15afe44b37d74c0881d9c73f3", "alt": "Two scatter plots of temperature against drinks sold. (a) Twelve points close to a rising line, r = 0.97. (b) The same twelve points and one more at 34 degrees and 60 drinks, far below the others; r = 0.47."}</metadata>
+<metadata id="m3-figure">{"name": "s22-crr-outlier", "source": "figs/S22/s22-crr-outlier.py", "function": "outlier", "labels": ["fig:crr-outlier"], "sha256": "c2c92c4eb2ee104aba7c71f32c560441d92fc7849df82a6205bf4603129f5cda", "alt": "Two scatter plots of temperature against drinks sold. (a) Twelve points close to a rising line, r = 0.97. (b) The same twelve points and one more at 34 degrees and 60 drinks, far below the others; r = 0.47."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

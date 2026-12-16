@@ -7,7 +7,7 @@ p-hat +- 1.96 sqrt(p-hat (1 - p-hat) / n). Forty-eight intervals cover p = 0.4; 
 import math
 
 from mhb.figlib import FULL, figure
-from infer_draw import binom, successes
+from s22_infer_draw import binom, successes
 
 P, N, REPS = 0.4, 100, 50
 PHAT = [k / N for k in successes(5, N, P, REPS)]

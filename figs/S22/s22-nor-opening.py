@@ -5,7 +5,7 @@ and standard deviation 5 over them. The bars from 45 to 55 are darker; their tot
 """
 from mhb.figlib import FULL, figure
 
-from nor_draw import binom, density_bars, normal, scaled, yaxis
+from s22_nor_draw import binom, density_bars, normal, scaled, yaxis
 
 SY = 50
 

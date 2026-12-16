@@ -6,7 +6,7 @@ list with the same mean and SD would have: mean - 0.674 SD, mean, mean + 0.674 S
 """
 from mhb.figlib import FULL, figure
 
-from zsc_draw import HEIGHTS, WAITS, mean_sd, quartiles, zq
+from s22_zsc_draw import HEIGHTS, WAITS, mean_sd, quartiles, zq
 
 Q3 = zq(0.75)
 MH, SH = mean_sd(HEIGHTS)

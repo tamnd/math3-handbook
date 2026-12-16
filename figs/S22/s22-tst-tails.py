@@ -4,7 +4,7 @@ The standard normal curve with the observed z = 2.2. One-sided p-value: the area
 Two-sided p-value: the areas beyond -2.2 and 2.2, about 0.028.
 """
 from mhb.figlib import FULL, figure
-from infer_draw import Phi, curve_area, npdf
+from s22_infer_draw import Phi, curve_area, npdf
 
 Z = 2.2
 ONE = 1 - Phi(Z)

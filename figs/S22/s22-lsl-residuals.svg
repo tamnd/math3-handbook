@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.99pt" height="111.63pt" viewBox="0 0 377.99 111.63">
 <!-- figure s22-lsl-residuals from figs/S22/s22-lsl-residuals.py, function residuals; fig:lsl-residuals -->
-<metadata id="m3-figure">{"name": "s22-lsl-residuals", "source": "figs/S22/s22-lsl-residuals.py", "function": "residuals", "labels": ["fig:lsl-residuals"], "sha256": "e85aaa6dd50fa25a9251214954bb4ee1a28265f463f509d5e28ebb349963ec38", "alt": "Two residual plots with x across from 4 to 14 and the residual up from -2 to 2. (a) Set I: the points scatter above and below the zero line with no pattern. (b) Set II: the points form an arch, below zero at both ends and above zero in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "s22-lsl-residuals", "source": "figs/S22/s22-lsl-residuals.py", "function": "residuals", "labels": ["fig:lsl-residuals"], "sha256": "e6b11a498379e8928fb2db7ce26f0be61b2b3bd663743262348ea44f4ba13423", "alt": "Two residual plots with x across from 4 to 14 and the residual up from -2 to 2. (a) Set I: the points scatter above and below the zero line with no pattern. (b) Set II: the points form an arch, below zero at both ends and above zero in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

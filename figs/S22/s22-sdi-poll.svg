@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.04pt" height="136.41pt" viewBox="0 0 371.04 136.41">
 <!-- figure s22-sdi-poll from figs/S22/s22-sdi-poll.py, function poll; fig:sdi-poll -->
-<metadata id="m3-figure">{"name": "s22-sdi-poll", "source": "figs/S22/s22-sdi-poll.py", "function": "poll", "labels": ["fig:sdi-poll"], "sha256": "c5cde2cf82dd4a03e8aa6aeb153ebd18308fccbe54025d3770b3f62e669b43f0", "alt": "Thin bars of the binomial chances of the sample proportion for a poll of 1000 voters with p = 0.5, from 0.45 to 0.55, in the shape of a bell. A normal curve centred at 0.5 runs along the tops of the bars. The bars at 0.52 and above are shaded darker."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sdi-poll", "source": "figs/S22/s22-sdi-poll.py", "function": "poll", "labels": ["fig:sdi-poll"], "sha256": "cec81cad60ea3e5def9f24a4978f33d8ecc5a86865b24963f2cd5393a6cba31b", "alt": "Thin bars of the binomial chances of the sample proportion for a poll of 1000 voters with p = 0.5, from 0.45 to 0.55, in the shape of a bell. A normal curve centred at 0.5 runs along the tops of the bars. The bars at 0.52 and above are shaded darker."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

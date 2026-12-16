@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.71pt" height="136.35pt" viewBox="0 0 376.71 136.35">
 <!-- figure s22-cfi-t from figs/S22/s22-cfi-t.py, function tcurves; fig:cfi-t -->
-<metadata id="m3-figure">{"name": "s22-cfi-t", "source": "figs/S22/s22-cfi-t.py", "function": "tcurves", "labels": ["fig:cfi-t"], "sha256": "fe8d1210ed0d13bcd511c4a9237b49a4f14bf9e113522d353066936abeaf0ac4", "alt": "Three bell-shaped curves centred at 0 on a scale from -5 to 5. The standard normal curve is the highest at the centre and has the thinnest tails. The dashed t curve with 9 degrees of freedom lies close to it. The solid coloured t curve with 2 degrees of freedom is lower at the centre and has much thicker tails."}</metadata>
+<metadata id="m3-figure">{"name": "s22-cfi-t", "source": "figs/S22/s22-cfi-t.py", "function": "tcurves", "labels": ["fig:cfi-t"], "sha256": "1b03eaadac99a0721def82b60274914c7e8af9136a8bdcd56c46c8f9f3008b57", "alt": "Three bell-shaped curves centred at 0 on a scale from -5 to 5. The standard normal curve is the highest at the centre and has the thinnest tails. The dashed t curve with 9 degrees of freedom lies close to it. The solid coloured t curve with 2 degrees of freedom is lower at the centre and has much thicker tails."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

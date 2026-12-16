@@ -7,8 +7,8 @@ more and of the 6 pupils with 50 or less in the first test.
 """
 from mhb.figlib import FULL, figure
 
-from crr_draw import lsq
-from lsl_draw import TEST1, TEST2, corr, group_means, mean_sd
+from s22_crr_draw import lsq
+from s22_lsl_draw import TEST1, TEST2, corr, group_means, mean_sd
 
 MX, SX = mean_sd(TEST1)
 MY, SYD = mean_sd(TEST2)

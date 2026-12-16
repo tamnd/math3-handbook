@@ -7,7 +7,7 @@ the women applied mostly to C to F, where at most 35% were admitted.
 """
 from mhb.figlib import FULL, figure, tint
 
-from mis_draw import MEN, UCB, WOMEN
+from s22_mis_draw import MEN, UCB, WOMEN
 
 SM = {d: 100 * v[1] / MEN for d, v in UCB.items()}
 SW = {d: 100 * v[3] / WOMEN for d, v in UCB.items()}

@@ -5,7 +5,7 @@ residuals. (b) The sum of the squared residuals of the line y = c is 250 + 5(c -
 """
 from mhb.figlib import FULL, figure
 
-from lsl_draw import HOURS, SCORES, rss
+from s22_lsl_draw import HOURS, SCORES, rss
 
 assert rss(HOURS, SCORES, 60, 0) == 250
 for cc in (50, 55, 62.5, 70):

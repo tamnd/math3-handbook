@@ -4,7 +4,7 @@ The five points (x, x^2) for x = -2, ..., 2 lie on a parabola, but r = 0: the co
 """
 from mhb.figlib import FULL, figure
 
-from crr_draw import corr
+from s22_crr_draw import corr
 
 XS = [-2, -1, 0, 1, 2]
 YS = [x * x for x in XS]

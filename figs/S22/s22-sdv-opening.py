@@ -8,7 +8,7 @@ from math import sqrt
 
 from mhb.figlib import FULL, figure
 
-from dst_draw import WAIT, bars, density
+from s22_dst_draw import WAIT, bars, density
 
 E = list(range(40, 115, 5))
 H = density(WAIT, E)

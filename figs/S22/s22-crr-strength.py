@@ -8,7 +8,7 @@ import random
 
 from mhb.figlib import FULL, figure
 
-from crr_draw import corr, scatter
+from s22_crr_draw import corr, scatter
 
 SETS = []
 for target, seed in ((-0.8, 199), (0.0, 294), (0.5, 609), (0.95, 508)):

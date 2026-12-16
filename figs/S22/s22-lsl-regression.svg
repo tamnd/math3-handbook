@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="223.89pt" height="163.62pt" viewBox="0 0 223.89 163.62">
 <!-- figure s22-lsl-regression from figs/S22/s22-lsl-regression.py, function regression; fig:lsl-regression -->
-<metadata id="m3-figure">{"name": "s22-lsl-regression", "source": "figs/S22/s22-lsl-regression.py", "function": "regression", "labels": ["fig:lsl-regression"], "sha256": "bb0f23a4f538ae8f1da9603c2ac0e0ec2df53aa3860b67a4a1f5dad5ca628fd9", "alt": "A scatter plot of 40 pupils, first test across and second test up, both from about 40 to 80. A dashed line rises at 45 degrees through the middle of the cloud and a solid line rises less steeply. Two open dots, one at the right and one at the left, lie on the solid line, closer to the middle than the dashed line."}</metadata>
+<metadata id="m3-figure">{"name": "s22-lsl-regression", "source": "figs/S22/s22-lsl-regression.py", "function": "regression", "labels": ["fig:lsl-regression"], "sha256": "aa6b7e7ab7e4b89a0ce48a46a58897ee1d21ac4c6728e34d995cd834da3ecdb1", "alt": "A scatter plot of 40 pupils, first test across and second test up, both from about 40 to 80. A dashed line rises at 45 degrees through the middle of the cloud and a solid line rises less steeply. Two open dots, one at the right and one at the left, lie on the solid line, closer to the middle than the dashed line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

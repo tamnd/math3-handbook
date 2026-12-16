@@ -8,7 +8,7 @@ import math
 
 from mhb.figlib import FULL, figure
 
-from nor_draw import Phi, density_bars, normal, scaled
+from s22_nor_draw import Phi, density_bars, normal, scaled
 
 SY = 45
 

@@ -8,7 +8,7 @@ import math
 from fractions import Fraction
 
 from mhb.figlib import FULL, figure
-from infer_draw import bars, convolve
+from s22_infer_draw import bars, convolve
 
 DIE = {v: Fraction(1, 6) for v in range(1, 7)}
 SIGMA = math.sqrt(35 / 12)

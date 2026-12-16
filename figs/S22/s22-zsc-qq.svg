@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.45pt" height="147.93pt" viewBox="0 0 375.45 147.93">
 <!-- figure s22-zsc-qq from figs/S22/s22-zsc-qq.py, function qq; fig:zsc-qq -->
-<metadata id="m3-figure">{"name": "s22-zsc-qq", "source": "figs/S22/s22-zsc-qq.py", "function": "qq", "labels": ["fig:zsc-qq"], "sha256": "b9ea4ed4c1df276fdaf5273ceab908eae207f6a750861c7a1972abdedfbc47f9", "alt": "Two scatter plots with the normal percentile z from minus 2 to 2 across and the data value up. (a) Heights from 155 to 190 cm: the 20 points lie close to a straight line. (b) Waiting times from 0 to 35 minutes: the points are flat on the left and rise steeply on the right, curving away from the straight line."}</metadata>
+<metadata id="m3-figure">{"name": "s22-zsc-qq", "source": "figs/S22/s22-zsc-qq.py", "function": "qq", "labels": ["fig:zsc-qq"], "sha256": "6a412f11e7f51380e4d8024dd295af8e1f76a9026629e40f37c240252be5fbaa", "alt": "Two scatter plots with the normal percentile z from minus 2 to 2 across and the data value up. (a) Heights from 155 to 190 cm: the 20 points lie close to a straight line. (b) Waiting times from 0 to 35 minutes: the points are flat on the left and rise steeply on the right, curving away from the straight line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

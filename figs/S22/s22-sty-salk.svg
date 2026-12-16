@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="137pt" viewBox="0 0 377.47 137">
 <!-- figure s22-sty-salk from figs/S22/s22-sty-salk.py, function salk; fig:sty-salk -->
-<metadata id="m3-figure">{"name": "s22-sty-salk", "source": "figs/S22/s22-sty-salk.py", "function": "salk", "labels": ["fig:sty-salk"], "sha256": "8865039f07619e2be0714e2122473a046316bfa26a0d5d0470bf3f6598fc11cb", "alt": "Two bar charts of polio cases per 100,000 children. Left, the randomized areas: vaccine 28, placebo 71, no consent 46. Right, the areas with observed controls: vaccine 25, grades 1 and 3 54, no consent 44."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sty-salk", "source": "figs/S22/s22-sty-salk.py", "function": "salk", "labels": ["fig:sty-salk"], "sha256": "2b1c75963c3fc11c31cf8a61389bb0d0cb512154ab426d9d25e97f10817b466f", "alt": "Two bar charts of polio cases per 100,000 children. Left, the randomized areas: vaccine 28, placebo 71, no consent 46. Right, the areas with observed controls: vaccine 25, grades 1 and 3 54, no consent 44."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

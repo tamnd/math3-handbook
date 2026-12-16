@@ -5,8 +5,8 @@ percentile of the standard normal curve.
 """
 from mhb.figlib import FULL, figure
 
-from nor_draw import Phi, area_under, phi, scaled
-from zsc_draw import zq
+from s22_nor_draw import Phi, area_under, phi, scaled
+from s22_zsc_draw import zq
 
 SY = 10
 Z90 = zq(0.90)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.17pt" height="126.03pt" viewBox="0 0 374.17 126.03">
 <!-- figure s22-sdi-dice from figs/S22/s22-sdi-dice.py, function dice; fig:sdi-dice -->
-<metadata id="m3-figure">{"name": "s22-sdi-dice", "source": "figs/S22/s22-sdi-dice.py", "function": "dice", "labels": ["fig:sdi-dice"], "sha256": "02d6d8b9703c8b89448c98347de722f97cd4185dbc45572e1dee8cdead59365e", "alt": "Three bar charts of the mean of n rolls of a die on the same scale from 1 to 6. (a) For one roll, six bars of equal height. (b) For two rolls, a triangle of bars with the peak at 3.5. (c) For five rolls, a narrow bell shape centred at 3.5."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sdi-dice", "source": "figs/S22/s22-sdi-dice.py", "function": "dice", "labels": ["fig:sdi-dice"], "sha256": "380f70b0520a764658bc08409f9cb12f492d84bf0a25905b48995e3db2c46608", "alt": "Three bar charts of the mean of n rolls of a die on the same scale from 1 to 6. (a) For one roll, six bars of equal height. (b) For two rolls, a triangle of bars with the peak at 3.5. (c) For five rolls, a narrow bell shape centred at 3.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

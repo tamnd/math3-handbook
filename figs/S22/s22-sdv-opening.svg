@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="156.69pt" viewBox="0 0 376.97 156.69">
 <!-- figure s22-sdv-opening from figs/S22/s22-sdv-opening.py, function opening; fig:sdv-opening -->
-<metadata id="m3-figure">{"name": "s22-sdv-opening", "source": "figs/S22/s22-sdv-opening.py", "function": "opening", "labels": ["fig:sdv-opening"], "sha256": "46bd37efaf6d0d4a0e9eb81d2b1378e1a1749849b825c8f7796ef91d810488cf", "alt": "A histogram of 299 waiting times of a geyser, from 40 to 110 minutes, with two peaks. A dashed line marks the mean, 72.3 minutes, and two more dashed lines mark 58.4 and 86.2 minutes, one standard deviation below and above the mean. A double arrow between them is labelled one SD on each side."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sdv-opening", "source": "figs/S22/s22-sdv-opening.py", "function": "opening", "labels": ["fig:sdv-opening"], "sha256": "47802ada3db491e50146591c080f74f1b39c0997d5c06c0f190c340f9ba47125", "alt": "A histogram of 299 waiting times of a geyser, from 40 to 110 minutes, with two peaks. A dashed line marks the mean, 72.3 minutes, and two more dashed lines mark 58.4 and 86.2 minutes, one standard deviation below and above the mean. A double arrow between them is labelled one SD on each side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

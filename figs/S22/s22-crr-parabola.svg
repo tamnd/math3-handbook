@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="167.73pt" height="129.09pt" viewBox="0 0 167.73 129.09">
 <!-- figure s22-crr-parabola from figs/S22/s22-crr-parabola.py, function parabola; fig:crr-parabola -->
-<metadata id="m3-figure">{"name": "s22-crr-parabola", "source": "figs/S22/s22-crr-parabola.py", "function": "parabola", "labels": ["fig:crr-parabola"], "sha256": "d77dce1378a1f1fd8dc6d4ced034ec40101ce6450940ddac7e0f1f34da2fcace", "alt": "Five points on the parabola y = x squared, at x = -2, -1, 0, 1, 2, with the parabola drawn through them. The correlation is 0."}</metadata>
+<metadata id="m3-figure">{"name": "s22-crr-parabola", "source": "figs/S22/s22-crr-parabola.py", "function": "parabola", "labels": ["fig:crr-parabola"], "sha256": "ec4aaa71ff3661cca81e3f24a1c3b54eb57686a5dcff2f7bb90afef50afe5a12", "alt": "Five points on the parabola y = x squared, at x = -2, -1, 0, 1, 2, with the parabola drawn through them. The correlation is 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

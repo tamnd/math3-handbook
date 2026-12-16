@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.28pt" height="162.58pt" viewBox="0 0 371.28 162.58">
 <!-- figure s22-cfi-turn from figs/S22/s22-cfi-turn.py, function turn; fig:cfi-turn -->
-<metadata id="m3-figure">{"name": "s22-cfi-turn", "source": "figs/S22/s22-cfi-turn.py", "function": "turn", "labels": ["fig:cfi-turn"], "sha256": "747615669ab3676e694de8d5276c106afda1a4eb2a57d2402a37eef5b0297c75", "alt": "A normal curve centred at p = 0.4 on a scale from 0.2 to 0.65, with the middle 95% of its area shaded from 0.304 to 0.496. Above it three horizontal intervals of the same length: around 0.35 and around 0.45 they reach across the dashed line at p, and around 0.53 the interval runs from 0.43 to 0.63 and stays to the right of p."}</metadata>
+<metadata id="m3-figure">{"name": "s22-cfi-turn", "source": "figs/S22/s22-cfi-turn.py", "function": "turn", "labels": ["fig:cfi-turn"], "sha256": "e7507cd91ba63c2d9cebf1265c908c683c2545adeb33316a405e9ee1869be6d7", "alt": "A normal curve centred at p = 0.4 on a scale from 0.2 to 0.65, with the middle 95% of its area shaded from 0.304 to 0.496. Above it three horizontal intervals of the same length: around 0.35 and around 0.45 they reach across the dashed line at p, and around 0.53 the interval runs from 0.43 to 0.63 and stays to the right of p."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

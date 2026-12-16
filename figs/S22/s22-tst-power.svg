@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.41pt" height="136.41pt" viewBox="0 0 374.41 136.41">
 <!-- figure s22-tst-power from figs/S22/s22-tst-power.py, function power; fig:tst-power -->
-<metadata id="m3-figure">{"name": "s22-tst-power", "source": "figs/S22/s22-tst-power.py", "function": "power", "labels": ["fig:tst-power"], "sha256": "878776aa304c74980ea9e5dcb61330a10acf48de1aaa1a3ec867f7833ecd9d31", "alt": "Two normal curves for the sample proportion on a scale from 0.35 to 0.75: the left one centred at 0.5 for p = 0.5, and the right one centred at 0.6 for p = 0.6. A vertical line at 0.582 is the cut. Under the right curve, the area to the right of the cut is shaded in colour and labelled power 0.64. Under the left curve, the small area to the right of the cut is shaded grey and labelled 0.05."}</metadata>
+<metadata id="m3-figure">{"name": "s22-tst-power", "source": "figs/S22/s22-tst-power.py", "function": "power", "labels": ["fig:tst-power"], "sha256": "6b53e626eb70b123ed58321c4e35a8e2d0808c181de38064e0f410fc1af386c0", "alt": "Two normal curves for the sample proportion on a scale from 0.35 to 0.75: the left one centred at 0.5 for p = 0.5, and the right one centred at 0.6 for p = 0.6. A vertical line at 0.582 is the cut. Under the right curve, the area to the right of the cut is shaded in colour and labelled power 0.64. Under the left curve, the small area to the right of the cut is shaded grey and labelled 0.05."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

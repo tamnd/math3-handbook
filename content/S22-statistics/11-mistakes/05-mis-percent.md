@@ -7,7 +7,7 @@ Percents are easy to compute and easy to misread. Most mistakes with percents co
 ## Points and percents
 
 ::: definition def:mis-points (Percentage point)
-Let a rate change from $p_1\%$ to $p_2\%$. The difference $p_2 - p_1$ is the change in **percentage points**. The percent change of the rate is $\frac{p_2 - p_1}{p_1} \cdot 100\%$.
+Let a rate change from $p_1\%$ to $p_2\%$. The difference $p_2 - p_1$ is the change in [[percentage-point|percentage points]], as in @sec:sty-bias. The percent change of the rate is $\frac{p_2 - p_1}{p_1} \cdot 100\%$.
 :::
 
 ::: example ex:mis-points (A rate of interest)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.85pt" height="111.63pt" viewBox="0 0 375.85 111.63">
 <!-- figure s22-crr-anscombe from figs/S22/s22-crr-anscombe.py, function anscombe; fig:crr-anscombe -->
-<metadata id="m3-figure">{"name": "s22-crr-anscombe", "source": "figs/S22/s22-crr-anscombe.py", "function": "anscombe", "labels": ["fig:crr-anscombe"], "sha256": "5f3955003891267624455a09ea099810477e4d70692526d0b2e92a767760b02c", "alt": "Four scatter plots of 11 points with the same line y = 3 + 0.5x. (a) Points scattered about the line. (b) Points on a smooth curve that rises and then falls. (c) Ten points on a straight line and one point far above it. (d) Ten points stacked at x = 8 and one point at x = 19."}</metadata>
+<metadata id="m3-figure">{"name": "s22-crr-anscombe", "source": "figs/S22/s22-crr-anscombe.py", "function": "anscombe", "labels": ["fig:crr-anscombe"], "sha256": "25fcc8a573d7589ce9f51e45a0d59d68e7e1953532d4c388c8690509e825c3e3", "alt": "Four scatter plots of 11 points with the same line y = 3 + 0.5x. (a) Points scattered about the line. (b) Points on a smooth curve that rises and then falls. (c) Ten points on a straight line and one point far above it. (d) Ten points stacked at x = 8 and one point at x = 19."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

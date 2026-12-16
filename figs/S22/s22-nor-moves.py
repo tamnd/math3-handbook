@@ -5,7 +5,7 @@ normal curve with mean 0 and SD 2 (twice as wide and half as high, top 0.1995).
 """
 from mhb.figlib import FULL, figure
 
-from nor_draw import normal, phi, scaled, yaxis
+from s22_nor_draw import normal, phi, scaled, yaxis
 
 SY = 10
 

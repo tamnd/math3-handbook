@@ -4986,6 +4986,14 @@
     en: [double-blind]
   home: S22/01-studies-experiments/05-sty-experiments
   prerequisites: [randomized-controlled-experiment]
+- id: percentage-point
+  term:
+    en: percentage point
+    vi: điểm phần trăm
+  forms:
+    en: [percentage points]
+  home: S22/01-studies-experiments/03-sty-bias
+  prerequisites: [percent-change]
 
 # S22 Chapter 2
 - id: data-distribution
@@ -5478,14 +5486,6 @@
     vi: hiệu chỉnh Bonferroni
   home: S22/11-mistakes/04-mis-pvalue
   prerequisites: [significance-level-school, type-i-error]
-- id: percentage-point
-  term:
-    en: percentage point
-    vi: điểm phần trăm
-  forms:
-    en: [percentage points]
-  home: S22/11-mistakes/05-mis-percent
-  prerequisites: [percent-change]
 
 # S23 Vectors and Complex Numbers
 # Vector, zero vector, scalar multiple, linear combination, length, unit vector, dot product, angle, orthogonal, line, plane and normal vector have their home in A1, Chapter 1 (D5); S23 is where the reader first meets them.

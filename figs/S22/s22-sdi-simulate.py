@@ -7,7 +7,7 @@ import math
 from collections import Counter
 
 from mhb.figlib import FULL, figure
-from infer_draw import bars, mean_sd, successes
+from s22_infer_draw import bars, mean_sd, successes
 
 P, REPS = 0.4, 1000
 SAMPLES = {25: [k / 25 for k in successes(25, 25, P, REPS)], 100: [k / 100 for k in successes(100, 100, P, REPS)]}

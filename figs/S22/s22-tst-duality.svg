@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.3pt" height="107.61pt" viewBox="0 0 373.3 107.61">
 <!-- figure s22-tst-duality from figs/S22/s22-tst-duality.py, function duality; fig:tst-duality -->
-<metadata id="m3-figure">{"name": "s22-tst-duality", "source": "figs/S22/s22-tst-duality.py", "function": "duality", "labels": ["fig:tst-duality"], "sha256": "b6de7b08a4d42f0c61b49be575166aaa991f93be42ae5225f8e6cc22e4acfc1b", "alt": "A scale from 496.5 to 501 grams. A horizontal bar shows the 95% interval from 497.33 to 499.87 with a dot at 498.6. Three claimed means are marked below it: 497.5 with p = 0.09 and 499 with p = 0.54, both inside the bar, and 500 with p = 0.03, outside the bar on the right."}</metadata>
+<metadata id="m3-figure">{"name": "s22-tst-duality", "source": "figs/S22/s22-tst-duality.py", "function": "duality", "labels": ["fig:tst-duality"], "sha256": "690bebecd28c9b60a233504b75b802ac24d212325162c3373051f0e736b44540", "alt": "A scale from 496.5 to 501 grams. A horizontal bar shows the 95% interval from 497.33 to 499.87 with a dot at 498.6. Three claimed means are marked below it: 497.5 with p = 0.09 and 499 with p = 0.54, both inside the bar, and 500 with p = 0.03, outside the bar on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

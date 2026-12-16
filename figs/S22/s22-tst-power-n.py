@@ -7,7 +7,7 @@ n = 200 and 0.99 at n = 400.
 import math
 
 from mhb.figlib import FULL, figure
-from infer_draw import Phi
+from s22_infer_draw import Phi
 
 
 def pw(n):

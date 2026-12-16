@@ -4,7 +4,7 @@ k independent tests at the level 0.05, with every null hypothesis true. The chan
 gives a significant result is 1 - 0.95^k: 0.05 for k = 1, 0.23 for k = 5 and 0.64 for k = 20.
 """
 from mhb.figlib import FULL, figure
-from infer_draw import bars
+from s22_infer_draw import bars
 
 K = list(range(1, 31))
 CH = {k: 1 - 0.95 ** k for k in K}

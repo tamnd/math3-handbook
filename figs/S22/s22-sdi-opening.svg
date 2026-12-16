@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.28pt" height="113.17pt" viewBox="0 0 371.28 113.17">
 <!-- figure s22-sdi-opening from figs/S22/s22-sdi-opening.py, function opening; fig:sdi-opening -->
-<metadata id="m3-figure">{"name": "s22-sdi-opening", "source": "figs/S22/s22-sdi-opening.py", "function": "opening", "labels": ["fig:sdi-opening"], "sha256": "339a6fdf5d0f20cca48f4e9e5f53e58323768589090188a2665a783721fec128", "alt": "A dot plot of 30 sample proportions on a scale from 0.1 to 0.7. The dots pile up between 0.28 and 0.44, with the highest columns of six dots at 0.36, 0.40 and 0.44. The smallest value is 0.20 and the largest is 0.56. A dashed vertical line marks the population proportion 0.4."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sdi-opening", "source": "figs/S22/s22-sdi-opening.py", "function": "opening", "labels": ["fig:sdi-opening"], "sha256": "b3a37b41dd97329106e098a0490b1bd8ad5a24f5f2b7af839163563eb7956dc5", "alt": "A dot plot of 30 sample proportions on a scale from 0.1 to 0.7. The dots pile up between 0.28 and 0.44, with the highest columns of six dots at 0.36, 0.40 and 0.44. The smallest value is 0.20 and the largest is 0.56. A dashed vertical line marks the population proportion 0.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

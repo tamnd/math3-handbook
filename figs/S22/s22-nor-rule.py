@@ -5,7 +5,7 @@ for k = 1, 2, 3, shaded in three tints.
 """
 from mhb.figlib import FULL, figure
 
-from nor_draw import Phi, area_under, phi, scaled
+from s22_nor_draw import Phi, area_under, phi, scaled
 
 SY = 10
 

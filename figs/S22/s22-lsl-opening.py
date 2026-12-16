@@ -5,7 +5,7 @@ point to the line; its signed length is the residual.
 """
 from mhb.figlib import FULL, figure
 
-from crr_draw import DRINKS, TEMPS, lsq, scatter
+from s22_crr_draw import DRINKS, TEMPS, lsq, scatter
 
 SY = 0.1
 B, A = lsq(TEMPS, DRINKS)

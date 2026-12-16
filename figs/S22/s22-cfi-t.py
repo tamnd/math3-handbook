@@ -8,7 +8,7 @@ for the normal curve. The table of the text (d = 4, 9, 19, 29) is checked here t
 import math
 
 from mhb.figlib import FULL, figure
-from infer_draw import npdf
+from s22_infer_draw import npdf
 
 
 def tpdf(x, d):

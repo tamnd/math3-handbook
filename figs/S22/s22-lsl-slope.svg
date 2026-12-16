@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.71pt" height="133.53pt" viewBox="0 0 375.71 133.53">
 <!-- figure s22-lsl-slope from figs/S22/s22-lsl-slope.py, function slope; fig:lsl-slope -->
-<metadata id="m3-figure">{"name": "s22-lsl-slope", "source": "figs/S22/s22-lsl-slope.py", "function": "slope", "labels": ["fig:lsl-slope"], "sha256": "3c6eb675c90321911aaedce3dcd29968988c1022c6ecd8aa64214b67f34767fd", "alt": "(a) Five points with three lines through the point (3, 60): a flat one of slope 2, a middle one of slope 4.5 that follows the points, and a steep one of slope 7. (b) A parabola of the sum of squares against the slope, lowest at b = 4.5 with the value 47.5."}</metadata>
+<metadata id="m3-figure">{"name": "s22-lsl-slope", "source": "figs/S22/s22-lsl-slope.py", "function": "slope", "labels": ["fig:lsl-slope"], "sha256": "b6c01986a011c60eb201583cee13ffda3c74cf96f5d15f739036dc23f2a490ce", "alt": "(a) Five points with three lines through the point (3, 60): a flat one of slope 2, a middle one of slope 4.5 that follows the points, and a steep one of slope 7. (b) A parabola of the sum of squares against the slope, lowest at b = 4.5 with the value 47.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

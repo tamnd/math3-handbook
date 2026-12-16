@@ -8,7 +8,7 @@ import math
 from fractions import Fraction as F
 
 from mhb.figlib import FULL, figure
-from infer_draw import bars, convolve, npdf
+from s22_infer_draw import bars, convolve, npdf
 
 POP = {0: F(30, 100), 1: F(25, 100), 2: F(15, 100), 3: F(10, 100), 4: F(8, 100), 5: F(7, 100), 6: F(5, 100)}
 MU = sum(v * p for v, p in POP.items())

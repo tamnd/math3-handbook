@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.64pt" height="136.37pt" viewBox="0 0 377.64 136.37">
 <!-- figure s22-nor-moves from figs/S22/s22-nor-moves.py, function moves; fig:nor-moves -->
-<metadata id="m3-figure">{"name": "s22-nor-moves", "source": "figs/S22/s22-nor-moves.py", "function": "moves", "labels": ["fig:nor-moves"], "sha256": "392447db84811fc76063b7b392e2b38371877f6cb3c70a8a547b4151f8516011", "alt": "Three bell-shaped curves. A dashed curve with its top at 0 and the height 0.4. A solid curve of the same shape with its top at 3. A lower and wider solid curve with its top at 0 and the height 0.2."}</metadata>
+<metadata id="m3-figure">{"name": "s22-nor-moves", "source": "figs/S22/s22-nor-moves.py", "function": "moves", "labels": ["fig:nor-moves"], "sha256": "f6d069a65febd7c3bf16e3bf186b1440f0b42a4044a48033afe408005f9f78f3", "alt": "Three bell-shaped curves. A dashed curve with its top at 0 and the height 0.4. A solid curve of the same shape with its top at 3. A lower and wider solid curve with its top at 0 and the height 0.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

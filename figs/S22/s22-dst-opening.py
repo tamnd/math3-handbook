@@ -6,7 +6,7 @@ histogram has two peaks, at 50 to 55 and at 75 to 80 minutes.
 """
 from mhb.figlib import FULL, figure
 
-from dst_draw import WAIT, bars, counts, density
+from s22_dst_draw import WAIT, bars, counts, density
 
 E = list(range(40, 115, 5))
 C = counts(WAIT, E)

@@ -8,7 +8,7 @@ intervals cover p; the third lies outside the band, and its interval misses p.
 import math
 
 from mhb.figlib import FULL, figure
-from infer_draw import Phi, curve_area, npdf
+from s22_infer_draw import Phi, curve_area, npdf
 
 P, N = 0.4, 100
 SE = math.sqrt(P * (1 - P) / N)

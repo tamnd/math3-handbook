@@ -5,7 +5,7 @@ right with a long right tail, (c) with two peaks. Each set of heights adds up to
 """
 from mhb.figlib import FULL, figure
 
-from dst_draw import bars
+from s22_dst_draw import bars
 
 SHAPES = {
     "symmetric": [1, 3, 8, 14, 24, 24, 14, 8, 3, 1],

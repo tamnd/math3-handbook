@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.57pt" height="125.76pt" viewBox="0 0 370.57 125.76">
 <!-- figure s22-tst-power-n from figs/S22/s22-tst-power-n.py, function power_n; fig:tst-power-n -->
-<metadata id="m3-figure">{"name": "s22-tst-power-n", "source": "figs/S22/s22-tst-power-n.py", "function": "power_n", "labels": ["fig:tst-power-n"], "sha256": "2c2d5d3de44f01f0b98e1d06fafdd8af920460d588c9b009f79012524bf81ace", "alt": "A rising curve of the power against the number of tosses n from 10 to 400. It starts near 0.15, passes 0.64 at n = 100 and 0.89 at n = 200, and is 0.99 at n = 400. The three points are marked."}</metadata>
+<metadata id="m3-figure">{"name": "s22-tst-power-n", "source": "figs/S22/s22-tst-power-n.py", "function": "power_n", "labels": ["fig:tst-power-n"], "sha256": "9a5e339c4da4084e677cf410fba298f7aa443d365b867ec0d8155e0eeaeadc06", "alt": "A rising curve of the power against the number of tosses n from 10 to 400. It starts near 0.15, passes 0.64 at n = 100 and 0.89 at n = 200, and is 0.99 at n = 400. The three points are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

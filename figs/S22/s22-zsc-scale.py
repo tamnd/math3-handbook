@@ -5,7 +5,7 @@ the scale of z-scores, where 60 is 0 and each step of 10 points is one unit.
 """
 from mhb.figlib import FULL, figure
 
-from zsc_draw import dots, mean_sd
+from s22_zsc_draw import dots, mean_sd
 
 S = [45, 55, 55, 55, 60, 60, 70, 80]
 assert mean_sd(S) == (60, 10)

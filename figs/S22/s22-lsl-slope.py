@@ -5,7 +5,7 @@
 """
 from mhb.figlib import FULL, figure
 
-from lsl_draw import HOURS, SCORES, rss
+from s22_lsl_draw import HOURS, SCORES, rss
 
 for bb in (0, 2, 4.5, 7, 9):
     assert abs(rss(HOURS, SCORES, 60 - 3 * bb, bb) - (10 * (bb - 4.5) ** 2 + 47.5)) < 1e-9

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.22pt" height="175.89pt" viewBox="0 0 374.22 175.89">
 <!-- figure s22-zsc-quartiles from figs/S22/s22-zsc-quartiles.py, function quartiles; fig:zsc-quartiles -->
-<metadata id="m3-figure">{"name": "s22-zsc-quartiles", "source": "figs/S22/s22-zsc-quartiles.py", "function": "quartiles", "labels": ["fig:zsc-quartiles"], "sha256": "9976d54c9433e376d5e52c4bcd8b8885f0f3499c66e73b532cb24c24eed9920d", "alt": "A normal curve cut by vertical lines at mu minus 0.674 sigma, mu and mu plus 0.674 sigma into four regions, each with the area 0.25. Below the axis is a box plot: the box runs between the two quartiles with a line at mu, and dashed marks show the fences at mu minus and plus 2.698 sigma."}</metadata>
+<metadata id="m3-figure">{"name": "s22-zsc-quartiles", "source": "figs/S22/s22-zsc-quartiles.py", "function": "quartiles", "labels": ["fig:zsc-quartiles"], "sha256": "59ddf132faf71c57e424d00df5ad16b94d777e4a6b4f2c3b36f3568ee62dd2bf", "alt": "A normal curve cut by vertical lines at mu minus 0.674 sigma, mu and mu plus 0.674 sigma into four regions, each with the area 0.25. Below the axis is a box plot: the box runs between the two quartiles with a line at mu, and dashed marks show the fences at mu minus and plus 2.698 sigma."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

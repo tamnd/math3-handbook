@@ -6,7 +6,7 @@ student finds the proportion of walkers in the sample. The 30 proportions, simul
 from collections import Counter
 
 from mhb.figlib import FULL, figure
-from infer_draw import successes
+from s22_infer_draw import successes
 
 N, P, REPS = 25, 0.4, 30
 COUNTS = successes(8, N, P, REPS)

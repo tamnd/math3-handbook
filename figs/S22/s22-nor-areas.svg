@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.16pt" height="111.63pt" viewBox="0 0 377.16 111.63">
 <!-- figure s22-nor-areas from figs/S22/s22-nor-areas.py, function areas; fig:nor-areas -->
-<metadata id="m3-figure">{"name": "s22-nor-areas", "source": "figs/S22/s22-nor-areas.py", "function": "areas", "labels": ["fig:nor-areas"], "sha256": "6e7a9bb33ae917cdfb79bb355fe31044ed236f515fbacbd0f713ff794af06c5d", "alt": "Two copies of the standard normal curve. (a) The whole area to the left of z = 1 is shaded and marked 0.8413. (b) Only the two tails are shaded: the area to the left of -1 and the area to the right of 1, each marked 0.1587."}</metadata>
+<metadata id="m3-figure">{"name": "s22-nor-areas", "source": "figs/S22/s22-nor-areas.py", "function": "areas", "labels": ["fig:nor-areas"], "sha256": "70f4c37599e3b312515432f3cc21d426b4f7da94856156d734b8d65e4ea9f02c", "alt": "Two copies of the standard normal curve. (a) The whole area to the left of z = 1 is shaded and marked 0.8413. (b) Only the two tails are shaded: the area to the left of -1 and the area to the right of 1, each marked 0.1587."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

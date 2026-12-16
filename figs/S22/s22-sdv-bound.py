@@ -8,7 +8,7 @@ from math import sqrt
 
 from mhb.figlib import WIDE, figure
 
-from dst_draw import OZONE, WAIT
+from s22_dst_draw import OZONE, WAIT
 
 K = [1, 1.5, 2, 2.5, 3]
 

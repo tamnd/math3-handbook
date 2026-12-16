@@ -6,7 +6,7 @@ line. Waiting times: the points bend upward on the right, the sign of a long rig
 """
 from mhb.figlib import FULL, figure
 
-from zsc_draw import HEIGHTS, WAITS, mean_sd, zq
+from s22_zsc_draw import HEIGHTS, WAITS, mean_sd, zq
 
 N = 20
 ZS = [zq((i - 0.5) / N) for i in range(1, N + 1)]

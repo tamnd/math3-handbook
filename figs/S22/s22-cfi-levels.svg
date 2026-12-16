@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.11pt" height="118.83pt" viewBox="0 0 378.11 118.83">
 <!-- figure s22-cfi-levels from figs/S22/s22-cfi-levels.py, function levels; fig:cfi-levels -->
-<metadata id="m3-figure">{"name": "s22-cfi-levels", "source": "figs/S22/s22-cfi-levels.py", "function": "levels", "labels": ["fig:cfi-levels"], "sha256": "8b1a2cdcaba41d4b6421bb72d7f49599450e05459eca2ffeadc5ed2ccea9ae32", "alt": "Three copies of the standard normal curve from -3.5 to 3.5. In each, the middle region is shaded: (a) 90% between -1.645 and 1.645, (b) 95% between -1.96 and 1.96, (c) 99% between -2.576 and 2.576. The shaded region grows wider from left to right."}</metadata>
+<metadata id="m3-figure">{"name": "s22-cfi-levels", "source": "figs/S22/s22-cfi-levels.py", "function": "levels", "labels": ["fig:cfi-levels"], "sha256": "9b6286736ea6d361fb418407f4c4ae2a2b95f8244a8a5b111dc2393b08dde6c5", "alt": "Three copies of the standard normal curve from -3.5 to 3.5. In each, the middle region is shaded: (a) 90% between -1.645 and 1.645, (b) 95% between -1.96 and 1.96, (c) 99% between -2.576 and 2.576. The shaded region grows wider from left to right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

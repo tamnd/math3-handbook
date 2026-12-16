@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.17pt" height="133.5pt" viewBox="0 0 374.17 133.5">
 <!-- figure s22-sdi-skewed from figs/S22/s22-sdi-skewed.py, function skewed; fig:sdi-skewed -->
-<metadata id="m3-figure">{"name": "s22-sdi-skewed", "source": "figs/S22/s22-sdi-skewed.py", "function": "skewed", "labels": ["fig:sdi-skewed"], "sha256": "72fe58dfe65a2c64904ac2deae75b05ca987ba47042c34695eadc62a699377ff", "alt": "Three bar charts on the same scale from 0 to 6 hours. (a) The population: the tallest bar at 0 and lower bars to the right, a shape skewed to the right. (b) The mean of 4 students: the bars are less skewed and centred near 1.82. (c) The mean of 16 students: a narrow, almost symmetric bell centred at 1.82, with a normal curve drawn over the bars that follows them closely."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sdi-skewed", "source": "figs/S22/s22-sdi-skewed.py", "function": "skewed", "labels": ["fig:sdi-skewed"], "sha256": "64cda1fd64ffbc073586a9b772e9faee89e4d92a518fd295730d3d7d13b5a00b", "alt": "Three bar charts on the same scale from 0 to 6 hours. (a) The population: the tallest bar at 0 and lower bars to the right, a shape skewed to the right. (b) The mean of 4 students: the bars are less skewed and centred near 1.82. (c) The mean of 16 students: a narrow, almost symmetric bell centred at 1.82, with a normal curve drawn over the bars that follows them closely."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

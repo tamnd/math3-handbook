@@ -7,7 +7,7 @@ For p = 0.6 (SD sqrt(0.24/100) = 0.049) it has the chance 0.64, the power.
 import math
 
 from mhb.figlib import FULL, figure
-from infer_draw import Phi, curve_area, npdf
+from s22_infer_draw import Phi, curve_area, npdf
 
 N = 100
 CUT = 0.5 + 1.645 * math.sqrt(0.25 / N)

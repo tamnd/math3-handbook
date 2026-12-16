@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="221.54pt" height="149.18pt" viewBox="0 0 221.54 149.18">
 <!-- figure s22-crr-opening from figs/S22/s22-crr-opening.py, function opening; fig:crr-opening -->
-<metadata id="m3-figure">{"name": "s22-crr-opening", "source": "figs/S22/s22-crr-opening.py", "function": "opening", "labels": ["fig:crr-opening"], "sha256": "027173fd118beb07d86146b30ed661b6ba9383967932d1dd58dd39831988fee6", "alt": "A scatter plot of 12 points, temperature from 22 to 35 degrees across and cold drinks sold from 95 to 190 up. The points rise from left to right and lie close to a straight line."}</metadata>
+<metadata id="m3-figure">{"name": "s22-crr-opening", "source": "figs/S22/s22-crr-opening.py", "function": "opening", "labels": ["fig:crr-opening"], "sha256": "9d3a4be9e34a5c729fa9bcbf51556f6d4059d0f6b6b397b6885811e6198d161c", "alt": "A scatter plot of 12 points, temperature from 22 to 35 degrees across and cold drinks sold from 95 to 190 up. The points rise from left to right and lie close to a straight line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

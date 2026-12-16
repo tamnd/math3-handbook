@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.71pt" height="133.53pt" viewBox="0 0 378.71 133.53">
 <!-- figure s22-zsc-opening from figs/S22/s22-zsc-opening.py, function opening; fig:zsc-opening -->
-<metadata id="m3-figure">{"name": "s22-zsc-opening", "source": "figs/S22/s22-zsc-opening.py", "function": "opening", "labels": ["fig:zsc-opening"], "sha256": "050f11b9886d95004f07db086b4d4269e040cfdba118dbd516cb361c1e262c15", "alt": "Two dot plots of 20 test scores. (a) Maths, from 41 to 86, mean 60 and standard deviation 10; Lan's score 70 is marked. (b) English, from 66 to 80, mean 72 and standard deviation 4; Lan's score 80 is marked, near the right end."}</metadata>
+<metadata id="m3-figure">{"name": "s22-zsc-opening", "source": "figs/S22/s22-zsc-opening.py", "function": "opening", "labels": ["fig:zsc-opening"], "sha256": "1b87101f1939e2f4076b17822bce37955738d95c3685fb9b69c3fb2f69dadc45", "alt": "Two dot plots of 20 test scores. (a) Maths, from 41 to 86, mean 60 and standard deviation 10; Lan's score 70 is marked. (b) English, from 66 to 80, mean 72 and standard deviation 4; Lan's score 80 is marked, near the right end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

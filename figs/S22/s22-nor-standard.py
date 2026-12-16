@@ -5,7 +5,7 @@ at z = 2 and to 0.0044 at z = 3, and is the same at -z as at z.
 """
 from mhb.figlib import FULL, figure
 
-from nor_draw import phi, scaled, yaxis
+from s22_nor_draw import phi, scaled, yaxis
 
 SY = 10
 

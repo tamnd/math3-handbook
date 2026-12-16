@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.92pt" height="154.24pt" viewBox="0 0 224.92 154.24">
 <!-- figure s22-lsl-extrapolate from figs/S22/s22-lsl-extrapolate.py, function extrapolate; fig:lsl-extrapolate -->
-<metadata id="m3-figure">{"name": "s22-lsl-extrapolate", "source": "figs/S22/s22-lsl-extrapolate.py", "function": "extrapolate", "labels": ["fig:lsl-extrapolate"], "sha256": "818a1808cc53f8ce676610dfa59687d871d0cbe3d3d17d0f73ceefcd95b333b7", "alt": "The drinks data with the least-squares line. The line is solid from 22 to 35 degrees, where the data are, and dashed from 0 to 22 and from 35 to 45 degrees. At 0 degrees the dashed line is below zero, at about -67 drinks."}</metadata>
+<metadata id="m3-figure">{"name": "s22-lsl-extrapolate", "source": "figs/S22/s22-lsl-extrapolate.py", "function": "extrapolate", "labels": ["fig:lsl-extrapolate"], "sha256": "789403639f05936714b2ca1a54d2850aeda05e8cf37e35f0e26933f29a9e3ea6", "alt": "The drinks data with the least-squares line. The line is solid from 22 to 35 degrees, where the data are, and dashed from 0 to 22 and from 35 to 45 degrees. At 0 degrees the dashed line is below zero, at about -67 drinks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

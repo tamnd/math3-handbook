@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.64pt" height="159.03pt" viewBox="0 0 371.64 159.03">
 <!-- figure s22-mis-shares from figs/S22/s22-mis-shares.py, function shares; fig:mis-shares -->
-<metadata id="m3-figure">{"name": "s22-mis-shares", "source": "figs/S22/s22-mis-shares.py", "function": "shares", "labels": ["fig:mis-shares"], "sha256": "237909e55fc818e67b8ae7939351a4f731ff367df152dc9a11c2575c274e58a9", "alt": "Paired bars for six departments showing the percent of all male and of all female applicants who applied to each. Men: A 31, B 21, C 12, D 15, E 7, F 14 percent. Women: A 6, B 1, C 32, D 20, E 21, F 19 percent. Below the departments, their admission rates: 64, 63, 35, 34, 25 and 6 percent."}</metadata>
+<metadata id="m3-figure">{"name": "s22-mis-shares", "source": "figs/S22/s22-mis-shares.py", "function": "shares", "labels": ["fig:mis-shares"], "sha256": "41c07294b320c4d8332334653eb06912af080247a6cc4811362b58d74d2e91b2", "alt": "Paired bars for six departments showing the percent of all male and of all female applicants who applied to each. Men: A 31, B 21, C 12, D 15, E 7, F 14 percent. Women: A 6, B 1, C 32, D 20, E 21, F 19 percent. Below the departments, their admission rates: 64, 63, 35, 34, 25 and 6 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

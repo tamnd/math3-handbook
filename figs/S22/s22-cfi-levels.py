@@ -4,7 +4,7 @@ The standard normal curve with the middle area 0.90, 0.95 and 0.99 shaded. The b
 from Phi(z) = 0.5 (1 + erf(z / sqrt 2)): 1.645, 1.960 and 2.576. A higher level needs a larger z*.
 """
 from mhb.figlib import FULL, figure
-from infer_draw import curve_area, npdf, zstar
+from s22_infer_draw import curve_area, npdf, zstar
 
 LEVELS = [0.90, 0.95, 0.99]
 ZS = [zstar(c) for c in LEVELS]

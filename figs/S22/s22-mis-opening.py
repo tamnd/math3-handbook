@@ -6,7 +6,7 @@ and 30.4% for women. In four departments (A, B, D, F) women had the higher rate.
 """
 from mhb.figlib import FULL, figure
 
-from mis_draw import MEN, MEN_IN, UCB, WOMEN, WOMEN_IN
+from s22_mis_draw import MEN, MEN_IN, UCB, WOMEN, WOMEN_IN
 
 RM = {d: 100 * v[0] / v[1] for d, v in UCB.items()}
 RW = {d: 100 * v[2] / v[3] for d, v in UCB.items()}

@@ -6,8 +6,8 @@ predicting the second test from the first (slope 0.61) and the line for predicti
 """
 from mhb.figlib import FULL, figure
 
-from crr_draw import lsq
-from lsl_draw import TEST1, TEST2, mean_sd
+from s22_crr_draw import lsq
+from s22_lsl_draw import TEST1, TEST2, mean_sd
 
 MX, _ = mean_sd(TEST1)
 MY, _ = mean_sd(TEST2)

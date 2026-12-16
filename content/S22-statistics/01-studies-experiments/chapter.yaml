@@ -1,5 +1,5 @@
 title: "Who was asked? Studies and experiments"
 budget: 24
-concepts: [population-parameter, sample-statistic, simple-random-sample, sampling-frame, stratified-sample, selection-bias, nonresponse-bias, observational-study, confounding-variable, randomized-controlled-experiment, placebo, double-blind-experiment]
+concepts: [population-parameter, sample-statistic, simple-random-sample, sampling-frame, stratified-sample, selection-bias, nonresponse-bias, observational-study, confounding-variable, randomized-controlled-experiment, placebo, double-blind-experiment, percentage-point]
 figures: [s22-sty-opening, s22-sty-samples, s22-sty-frame, s22-sty-nonresponse, s22-sty-confound, s22-sty-design, s22-sty-salk]
 sources: [freedman2007, diez2019, squire1988, lusinchi2012, meier1972, neyman1934, oconnor2003fi]

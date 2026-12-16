@@ -5,7 +5,7 @@ y = 3 + 0.5x, drawn in each panel; the plots differ completely.
 """
 from mhb.figlib import FULL, figure
 
-from crr_draw import ANSCOMBE, corr, lsq, mean_sd
+from s22_crr_draw import ANSCOMBE, corr, lsq, mean_sd
 
 for xs, ys in ANSCOMBE:
     assert abs(mean_sd(xs)[0] - 9) < 1e-9 and abs(mean_sd(ys)[0] - 7.5) < 5e-3

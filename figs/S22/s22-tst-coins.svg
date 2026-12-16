@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.02pt" height="133.33pt" viewBox="0 0 371.02 133.33">
 <!-- figure s22-tst-coins from figs/S22/s22-tst-coins.py, function coins; fig:tst-coins -->
-<metadata id="m3-figure">{"name": "s22-tst-coins", "source": "figs/S22/s22-tst-coins.py", "function": "coins", "labels": ["fig:tst-coins"], "sha256": "27df5b3e4fc4c986714a20ecc5a753dff7958efd7ed85894920f4472996533ff", "alt": "A bar chart of the number of heads in 1000 simulated runs of 100 tosses of a fair coin, on a scale from 30 to 70. The bars form a bell centred at 50, with a top near 0.08. The bars at 61 and above are in colour; they are short, and together they count 18 runs of 1000. A dashed line marks 61."}</metadata>
+<metadata id="m3-figure">{"name": "s22-tst-coins", "source": "figs/S22/s22-tst-coins.py", "function": "coins", "labels": ["fig:tst-coins"], "sha256": "4beea426331cabcad4bd98b75965f943ac5c2745f038feb4440513e9b19bebf2", "alt": "A bar chart of the number of heads in 1000 simulated runs of 100 tosses of a fair coin, on a scale from 30 to 70. The bars form a bell centred at 50, with a top near 0.08. The bars at 61 and above are in colour; they are short, and together they count 18 runs of 1000. A dashed line marks 61."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

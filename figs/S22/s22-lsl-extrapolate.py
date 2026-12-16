@@ -5,7 +5,7 @@ degrees and dashed outside them. At 0 degrees it gives -67 drinks.
 """
 from mhb.figlib import FULL, figure
 
-from crr_draw import DRINKS, TEMPS, lsq, scatter
+from s22_crr_draw import DRINKS, TEMPS, lsq, scatter
 
 B, A = lsq(TEMPS, DRINKS)
 assert abs(A + 67.16) < 0.01 and abs(A + 45 * B - 258.9) < 0.05

@@ -5,7 +5,7 @@ scatter about 0 with no pattern; the residuals of set II follow an arch.
 """
 from mhb.figlib import FULL, figure
 
-from crr_draw import ANSCOMBE, lsq
+from s22_crr_draw import ANSCOMBE, lsq
 
 SETS = []
 for xs, ys in ANSCOMBE[:2]:

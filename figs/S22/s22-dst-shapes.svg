@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.44pt" height="104.88pt" viewBox="0 0 377.44 104.88">
 <!-- figure s22-dst-shapes from figs/S22/s22-dst-shapes.py, function shapes; fig:dst-shapes -->
-<metadata id="m3-figure">{"name": "s22-dst-shapes", "source": "figs/S22/s22-dst-shapes.py", "function": "shapes", "labels": ["fig:dst-shapes"], "sha256": "24bfddf7a68d7681989479be713e190e351de537c571a1971b1672d7da46e3ca", "alt": "Three small histograms. The first is symmetric, with one peak in the middle. The second rises fast to a peak on the left and falls slowly to the right, with a long right tail. The third has two peaks with a dip between them."}</metadata>
+<metadata id="m3-figure">{"name": "s22-dst-shapes", "source": "figs/S22/s22-dst-shapes.py", "function": "shapes", "labels": ["fig:dst-shapes"], "sha256": "e5e052b9de37843279742db13a343f7ddc2cdd6abc1fe657d6cc8bc26ceff662", "alt": "Three small histograms. The first is symmetric, with one peak in the middle. The second rises fast to a peak on the left and falls slowly to the right, with a long right tail. The third has two peaks with a dip between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

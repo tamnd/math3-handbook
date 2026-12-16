@@ -7,7 +7,7 @@ A count of 61 or more came up 18 times in 1000; the exact chance is 0.0176. A co
 from fractions import Fraction
 
 from mhb.figlib import FULL, figure
-from infer_draw import bars, binom, successes
+from s22_infer_draw import bars, binom, successes
 
 N, REPS = 100, 1000
 S = successes(7, N, 0.5, REPS)

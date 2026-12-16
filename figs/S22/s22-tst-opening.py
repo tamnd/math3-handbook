@@ -8,7 +8,7 @@ from fractions import Fraction
 from math import comb
 
 from mhb.figlib import FULL, figure
-from infer_draw import bars
+from s22_infer_draw import bars
 
 WAYS = [comb(4, k) * comb(4, 4 - k) for k in range(5)]
 assert WAYS == [1, 16, 36, 16, 1] and sum(WAYS) == comb(8, 4) == 70

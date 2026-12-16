@@ -2,7 +2,7 @@
 
 The invented scores of 40 pupils in two tests, and the residual sum of squares of a line.
 """
-from crr_draw import corr, mean_sd
+from s22_crr_draw import corr, mean_sd
 
 # Invented: the scores of 40 pupils in a first and a second test.
 TEST1 = [74, 52, 72, 51, 57, 55, 69, 65, 54, 54, 71, 51, 60, 58, 42, 44, 53, 71, 43, 78,

@@ -50,6 +50,8 @@ $$ p_N = \frac{0.61 - 0.24 \cdot 0.41}{0.76} \approx 0.67 . $$
 So a difference of 26 percentage points between those who answered and those who did not would explain the whole error. This shows what is possible, not what happened.
 :::
 
+The difference of two percents is measured in **percentage points**. Above, $67\% - 41\% = 26$ percentage points. Measured as a percent change, the rise from 41% to 67% is about 63%. @sec:mis-percent shows how the two numbers are confused.
+
 ::: figure fig:sty-nonresponse {fig=s22-sty-nonresponse width=0.85}
 The possible values of the proportion $p$ in a group when the response rate is $r$ and 41% of those who respond say yes. At $r = 0.24$ the band runs from about 0.10 to 0.86. It closes only at $r = 1$.
 :::

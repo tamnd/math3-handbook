@@ -9,7 +9,7 @@ import math
 from fractions import Fraction
 
 from mhb.figlib import FULL, figure
-from infer_draw import Phi, bars, binom, npdf
+from s22_infer_draw import Phi, bars, binom, npdf
 
 N, P = 1000, Fraction(1, 2)
 SE = math.sqrt(0.25 / N)

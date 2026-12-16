@@ -5,7 +5,7 @@ z = -1 and z = 1.5, is Phi(1.5) - Phi(-1) = 0.7745. The axis shows both scales.
 """
 from mhb.figlib import FULL, figure
 
-from nor_draw import Phi, area_under, phi, scaled
+from s22_nor_draw import Phi, area_under, phi, scaled
 
 SY = 10
 assert abs(Phi(1.5) - Phi(-1) - 0.7745) < 5e-5

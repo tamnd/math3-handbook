@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.66pt" height="162.8pt" viewBox="0 0 370.66 162.8">
 <!-- figure s22-mis-opening from figs/S22/s22-mis-opening.py, function opening; fig:mis-opening -->
-<metadata id="m3-figure">{"name": "s22-mis-opening", "source": "figs/S22/s22-mis-opening.py", "function": "opening", "labels": ["fig:mis-opening"], "sha256": "9f3c0a924f76c88dda54c7e4be7ac7503db2507f760fad6e9005bf8909a5822e", "alt": "Admission rates for six departments A to F. In A, men 62 percent and women 82 percent; in B, 63 and 68; in C, 37 and 34; in D, 33 and 35; in E, 28 and 24; in F, 6 and 7. Dashed lines mark the rates over all six departments: 44.5 percent for men and 30.4 percent for women."}</metadata>
+<metadata id="m3-figure">{"name": "s22-mis-opening", "source": "figs/S22/s22-mis-opening.py", "function": "opening", "labels": ["fig:mis-opening"], "sha256": "456a1f9f95a2bc3242145eafc70e8aaf1748d090cea2304c11ab70b069acff99", "alt": "Admission rates for six departments A to F. In A, men 62 percent and women 82 percent; in B, 63 and 68; in C, 37 and 34; in D, 33 and 35; in E, 28 and 24; in F, 6 and 7. Dashed lines mark the rates over all six departments: 44.5 percent for men and 30.4 percent for women."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

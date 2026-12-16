@@ -7,7 +7,7 @@ import math
 
 from mhb.figlib import FULL, figure
 
-from nor_draw import area_under, yaxis
+from s22_nor_draw import area_under, yaxis
 
 SY = 20
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.05pt" height="119.1pt" viewBox="0 0 378.05 119.1">
 <!-- figure s22-tst-tails from figs/S22/s22-tst-tails.py, function tails; fig:tst-tails -->
-<metadata id="m3-figure">{"name": "s22-tst-tails", "source": "figs/S22/s22-tst-tails.py", "function": "tails", "labels": ["fig:tst-tails"], "sha256": "76e1939672b47f3db8e519c38331350a8edd45c0e2f1d4616708bb64c00eda68", "alt": "Two copies of the standard normal curve from -3.5 to 3.5. Left, one-sided: the area to the right of z = 2.2 is shaded and labelled 0.014. Right, two-sided: the areas to the left of -2.2 and to the right of 2.2 are shaded, each labelled 0.014, with the total 0.028."}</metadata>
+<metadata id="m3-figure">{"name": "s22-tst-tails", "source": "figs/S22/s22-tst-tails.py", "function": "tails", "labels": ["fig:tst-tails"], "sha256": "27c333c85e92099c64e13cd81e9a007b0835b1703cea3d698f2c5e52c234a46b", "alt": "Two copies of the standard normal curve from -3.5 to 3.5. Left, one-sided: the area to the right of z = 2.2 is shaded and labelled 0.014. Right, two-sided: the areas to the left of -2.2 and to the right of 2.2 are shaded, each labelled 0.014, with the total 0.028."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.53pt" height="102.29pt" viewBox="0 0 371.53 102.29">
 <!-- figure s22-zsc-scale from figs/S22/s22-zsc-scale.py, function scale; fig:zsc-scale -->
-<metadata id="m3-figure">{"name": "s22-zsc-scale", "source": "figs/S22/s22-zsc-scale.py", "function": "scale", "labels": ["fig:zsc-scale"], "sha256": "b572ef77f0b7979816414369c0be5d3bc5ef1212ca513b317932efa977490802", "alt": "A dot plot of eight scores above a scale of points from 40 to 80. Below it a second scale shows the z-scores from minus 2 to 2, so that 40 is under minus 2, 50 under minus 1, 60 under 0, 70 under 1 and 80 under 2."}</metadata>
+<metadata id="m3-figure">{"name": "s22-zsc-scale", "source": "figs/S22/s22-zsc-scale.py", "function": "scale", "labels": ["fig:zsc-scale"], "sha256": "13dd4a92ed0ce04bd5efbd1b539be6af9639f11606f5e84f2ed7a539d8154e87", "alt": "A dot plot of eight scores above a scale of points from 40 to 80. Below it a second scale shows the z-scores from minus 2 to 2, so that 40 is under minus 2, 50 under minus 1, 60 under 0, 70 under 1 and 80 under 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

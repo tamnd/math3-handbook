@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.16pt" height="136.35pt" viewBox="0 0 377.16 136.35">
 <!-- figure s22-nor-standard from figs/S22/s22-nor-standard.py, function standard; fig:nor-standard -->
-<metadata id="m3-figure">{"name": "s22-nor-standard", "source": "figs/S22/s22-nor-standard.py", "function": "standard", "labels": ["fig:nor-standard"], "sha256": "4ccdd4e044d24970030a5d349c83695e01fe1f4f4b2805c31f70f59ad49b171e", "alt": "A bell-shaped curve over the z-axis from -4 to 4. Its top is at z = 0 with the height 0.399. It falls on both sides in the same way, and beyond z = 3 and z = -3 it is almost on the axis. Dots mark the heights at z = -2, -1, 1 and 2."}</metadata>
+<metadata id="m3-figure">{"name": "s22-nor-standard", "source": "figs/S22/s22-nor-standard.py", "function": "standard", "labels": ["fig:nor-standard"], "sha256": "bde62a6a24757ce836976bbd39a77de1b91e085e1f41bbaa6948509ec5990b76", "alt": "A bell-shaped curve over the z-axis from -4 to 4. Its top is at z = 0 with the height 0.399. It falls on both sides in the same way, and beyond z = 3 and z = -3 it is almost on the axis. Dots mark the heights at z = -2, -1, 1 and 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

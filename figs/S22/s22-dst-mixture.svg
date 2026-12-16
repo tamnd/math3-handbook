@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="149.43pt" viewBox="0 0 376.97 149.43">
 <!-- figure s22-dst-mixture from figs/S22/s22-dst-mixture.py, function mixture; fig:dst-mixture -->
-<metadata id="m3-figure">{"name": "s22-dst-mixture", "source": "figs/S22/s22-dst-mixture.py", "function": "mixture", "labels": ["fig:dst-mixture"], "sha256": "1de4b05e54bab9e26795a4ae6480fd9df9cb6f965204f38c45722bb20478f361", "alt": "A histogram of 298 waiting times of a geyser, each bar split in two shades. The lighter part, the waits after a short eruption, makes up the peak near 50 to 55 minutes. The darker part, the waits after a long eruption, makes up the peak near 75 to 80 minutes. The two parts overlap only from 65 to 80 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "s22-dst-mixture", "source": "figs/S22/s22-dst-mixture.py", "function": "mixture", "labels": ["fig:dst-mixture"], "sha256": "99ae89ceca3330b23ac6e849cdad8ced48249afebe4dbe52215a0b9776f60e1b", "alt": "A histogram of 298 waiting times of a geyser, each bar split in two shades. The lighter part, the waits after a short eruption, makes up the peak near 50 to 55 minutes. The darker part, the waits after a long eruption, makes up the peak near 75 to 80 minutes. The two parts overlap only from 65 to 80 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

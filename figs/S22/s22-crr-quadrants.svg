@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="219.42pt" height="147.11pt" viewBox="0 0 219.42 147.11">
 <!-- figure s22-crr-quadrants from figs/S22/s22-crr-quadrants.py, function quadrants; fig:crr-quadrants -->
-<metadata id="m3-figure">{"name": "s22-crr-quadrants", "source": "figs/S22/s22-crr-quadrants.py", "function": "quadrants", "labels": ["fig:crr-quadrants"], "sha256": "d417051bba6063a101d3cb0122429ad82bfface2e6bdb2208159ae8c0b51b308", "alt": "The 12 points of the drinks data with a dashed vertical line at the mean temperature and a dashed horizontal line at the mean number of drinks. The four parts are marked plus in the upper right and lower left and minus in the other two. Ten points lie in the plus parts."}</metadata>
+<metadata id="m3-figure">{"name": "s22-crr-quadrants", "source": "figs/S22/s22-crr-quadrants.py", "function": "quadrants", "labels": ["fig:crr-quadrants"], "sha256": "4734ab8a017c0efe903c8b3ca7ce871fbc1fc693b7ff57d6ce32be8b74259f07", "alt": "The 12 points of the drinks data with a dashed vertical line at the mean temperature and a dashed horizontal line at the mean number of drinks. The four parts are marked plus in the upper right and lower left and minus in the other two. Ten points lie in the plus parts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

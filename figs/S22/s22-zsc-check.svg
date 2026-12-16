@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.98pt" height="111.93pt" viewBox="0 0 374.98 111.93">
 <!-- figure s22-zsc-check from figs/S22/s22-zsc-check.py, function check; fig:zsc-check -->
-<metadata id="m3-figure">{"name": "s22-zsc-check", "source": "figs/S22/s22-zsc-check.py", "function": "check", "labels": ["fig:zsc-check"], "sha256": "39e1a3b09b9362da8aa554e893ecd9852f6f82ecf76af3077538db563c315208", "alt": "Two panels, each with two boxes from the lower quartile to the upper quartile with a line at the middle. (a) Heights: the data box from 165.5 to 175 with the median 170 almost matches the normal box from 165.5 to 175.5 with the mean 170.5. (b) Waiting times: the data box from 4.5 to 13 with the median 6.5 is shifted left and lopsided against the normal box from 4.5 to 15.5 with the middle at 10."}</metadata>
+<metadata id="m3-figure">{"name": "s22-zsc-check", "source": "figs/S22/s22-zsc-check.py", "function": "check", "labels": ["fig:zsc-check"], "sha256": "9f66d77f5d2bcebdc8a2c63afdf8b3d3510caeb522542547309e3974a9a07d7a", "alt": "Two panels, each with two boxes from the lower quartile to the upper quartile with a line at the middle. (a) Heights: the data box from 165.5 to 175 with the median 170 almost matches the normal box from 165.5 to 175.5 with the mean 170.5. (b) Waiting times: the data box from 4.5 to 13 with the median 6.5 is shifted left and lopsided against the normal box from 4.5 to 15.5 with the middle at 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
