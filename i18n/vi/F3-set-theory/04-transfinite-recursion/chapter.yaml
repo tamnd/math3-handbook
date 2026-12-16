@@ -1,0 +1,9 @@
+title: Quy nạp và đệ quy siêu hạn
+budget: 26
+concepts: [transfinite-induction, well-founded-relation, transfinite-recursion, normal-function, mostowski-collapse]
+figures: [f3-tfr-opening, f3-tfr-well-founded, f3-tfr-approximations, f3-tfr-three-cases, f3-tfr-normal, f3-tfr-fixed-point-chain, f3-tfr-mostowski, f3-tfr-non-extensional]
+sources: [cantor1872, cantor1883, hausdorff1914, hartogs1915, vonneumann1928, mostowski1949, kanamori2012, enderton1977, kunen2011, jech2003]
+source: content/F3-set-theory/04-transfinite-recursion/chapter.yaml
+source_hash: "af769f2b"
+translator: agent
+reviewed_by: ""
