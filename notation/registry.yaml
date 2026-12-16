@@ -432,6 +432,8 @@ symbols:
         scope: D1
       - meaning: the number of regions of a disc cut by the chords between n points in general position on its circle, as R(n)
         scope: D11/01-attack
+      - meaning: the stability function of a method, the factor with y_1 = R(z) y_0 on the test equation y' = lambda y, z = h lambda
+        scope: C1/12-stiffness
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -3340,6 +3342,11 @@ symbols:
     local:
       - scope: G1/12-function-spaces
         meaning: the set of the maps g with sup over K of d(f, g) less than ε, a basic set of the topology of compact convergence, as B_K(f, ε)
+  # C1 Numerical Analysis, Chapter 12
+  - latex: '\mathcal{S}'
+    meaning: the region of absolute stability of a method, the set of z in C for which its solutions of y' = lambda y with h lambda = z stay bounded
+    concept: region-of-absolute-stability
+    volume: C1
   # G1 Topology, Chapter 1
   - latex: '\mathcal{T}'
     meaning: a topology on a set X, the family of its open sets

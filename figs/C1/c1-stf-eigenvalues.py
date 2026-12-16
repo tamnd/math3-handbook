@@ -2,7 +2,7 @@
 the system u' = L u for the values at the N = 20 inner points of a grid with dx = 1/21 (the method of lines). The
 eigenvalues of L lie in [-1754, -9.85]. (a) The values h lam_k for h = 1.5e-3 (drawn just above the real axis) and
 h = 2e-3 (drawn just below it) against the region of RK4: with the smaller step all of them lie inside, with the
-larger the five largest in size lie outside. (b) The largest |u_i| over the inner points when RK4 runs from u_i = 1
+larger the six largest in size lie outside. (b) The largest |u_i| over the inner points when RK4 runs from u_i = 1
 to t = 0.1. The program checks the extreme eigenvalue against -4 / dx^2 sin^2(20 pi / 42), the counts of values
 outside, and that the run with h = 1.5e-3 ends between 0.4 and 0.55 while the run with h = 2e-3 ends above 10^17."""
 
