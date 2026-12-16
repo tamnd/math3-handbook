@@ -1,0 +1,9 @@
+title: "Góc tại giao điểm và trên hai đường thẳng song song"
+budget: 22
+concepts: [supplementary-angles, complementary-angles, vertically-opposite-angles, transversal, corresponding-angles, alternate-angles, co-interior-angles]
+figures: [s12-apl-opening, s12-apl-pairs, s12-apl-crossing, s12-apl-perp, s12-apl-eight, s12-apl-shapes, s12-apl-not-parallel, s12-apl-slide, s12-apl-proofs, s12-apl-half-turn, s12-apl-one-parallel, s12-apl-perps, s12-apl-zigzag, s12-apl-ex-angles, s12-apl-ex-shapes]
+sources: [jacobs2003, kiselev2006, kodaira1992c, kodaira1992b, rusczyk2011, joyce1996c, heath1921v1, oconnor1999c]
+source: content/S12-geometry-and-transformations/01-angles-and-parallels/chapter.yaml
+source_hash: "49588b86"
+translator: agent
+reviewed_by: ""
