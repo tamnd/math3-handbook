@@ -8013,13 +8013,13 @@
     vi: bất phương trình chứa giá trị tuyệt đối
   forms:
     en: [absolute value inequalities]
-  home: S24/03-inequalities/02-ieq-absolute
+  home: S24/03-inequalities-and-means/02-ieq-absolute
   prerequisites: [absolute-value-function, interval-of-numbers]
 - id: triangle-inequality-absolute
   term:
     en: triangle inequality for absolute values
     vi: bất đẳng thức tam giác cho giá trị tuyệt đối
-  home: S24/03-inequalities/03-ieq-triangle
+  home: S24/03-inequalities-and-means/03-ieq-triangle
   prerequisites: [absolute-value-as-distance]
   mathlib: abs_add
 - id: am-gm-inequality
@@ -8028,7 +8028,7 @@
     vi: bất đẳng thức giữa trung bình cộng và trung bình nhân
   forms:
     en: [AM-GM inequality]
-  home: S24/03-inequalities/04-ieq-am-gm
+  home: S24/03-inequalities-and-means/04-ieq-am-gm
   prerequisites: [geometric-mean]
   mathlib: Real.geom_mean_le_arith_mean2_weighted
 # S24 Chapter 4

@@ -1,0 +1,5 @@
+title: "Inequalities: absolute values and the mean inequality"
+budget: 24
+concepts: [absolute-value-inequality, triangle-inequality-absolute, am-gm-inequality]
+figures: [s24-ieq-opening, s24-ieq-estimate, s24-ieq-reciprocal, s24-ieq-abs-band, s24-ieq-sum-distances, s24-ieq-triangle-steps, s24-ieq-window, s24-ieq-semicircle, s24-ieq-four-rectangles, s24-ieq-fixed-area, s24-ieq-box, s24-ieq-can]
+sources: [heath1908, cauchy1821, cajori1928, steele2004, engel1998, axler2012, simmons1981, rusczyk2009, wu2020c]

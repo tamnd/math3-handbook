@@ -9,7 +9,7 @@ lean_lib: S24
 chapters:
   - 01-twelve-functions
   - 02-new-from-old
-  - 03-inequalities
+  - 03-inequalities-and-means
   - 04-conic-sections
   - 05-focus-directrix
   - 06-parametric-curves
