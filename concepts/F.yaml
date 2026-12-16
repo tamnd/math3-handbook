@@ -3026,3 +3026,90 @@
     en: [incompleteness theorems]
   home: F2/11-incompleteness/06-inc-statements
   prerequisites: [provability-predicate, diagonal-lemma, consistent-theory, complete-theory]
+- id: set-filter
+  term:
+    en: filter
+    vi: bộ lọc
+  forms:
+    en: [filters, filter on a set]
+  home: F3/09-filters-clubs/01-club-filters
+  prerequisites: [power-set, subset, intersection]
+  mathlib: Filter
+- id: principal-filter
+  term:
+    en: principal filter
+    vi: bộ lọc chính
+  forms:
+    en: [principal filters]
+  home: F3/09-filters-clubs/01-club-filters
+  prerequisites: [set-filter]
+  mathlib: Filter.principal
+- id: frechet-filter
+  term:
+    en: Fréchet filter
+    vi: bộ lọc Fréchet
+  forms:
+    en: [cofinite filter]
+  home: F3/09-filters-clubs/01-club-filters
+  prerequisites: [set-filter, finite-set, infinite-set]
+  mathlib: Filter.cofinite
+- id: set-ideal
+  term:
+    en: ideal
+    vi: iđêan
+  forms:
+    en: [ideals, ideal on a set]
+  home: F3/09-filters-clubs/01-club-filters
+  prerequisites: [set-filter, complement]
+- id: set-ultrafilter
+  term:
+    en: ultrafilter
+    vi: siêu lọc
+  forms:
+    en: [ultrafilters, ultrafilter on a set]
+  home: F3/09-filters-clubs/02-club-ultrafilters
+  prerequisites: [set-filter, complement]
+  mathlib: Ultrafilter
+- id: club-set
+  term:
+    en: club
+    vi: tập club
+  forms:
+    en: [clubs, closed unbounded set]
+  home: F3/09-filters-clubs/04-club-clubs
+  prerequisites: [limit-ordinal, cardinal-number]
+  mathlib: IsClub
+- id: diagonal-intersection
+  term:
+    en: diagonal intersection
+    vi: giao chéo
+  forms:
+    en: [diagonal intersections]
+  home: F3/09-filters-clubs/05-club-stationary
+  prerequisites: [club-set, intersection]
+- id: stationary-set
+  term:
+    en: stationary
+    vi: tập dừng
+  forms:
+    en: [stationary set, stationary sets]
+  home: F3/09-filters-clubs/05-club-stationary
+  prerequisites: [club-set]
+  mathlib: IsStationary
+- id: regressive-function
+  term:
+    en: regressive
+    vi: hàm lùi
+  forms:
+    en: [regressive function, regressive functions]
+  home: F3/09-filters-clubs/06-club-fodor
+  prerequisites: [function, ordinal]
+- id: fodor-lemma
+  term:
+    en: Fodor's lemma
+    vi: bổ đề Fodor
+  forms:
+    en: [pressing-down lemma]
+  home: F3/09-filters-clubs/06-club-fodor
+  prerequisites: [regressive-function, stationary-set]
+  mathlib: exists_isStationary_preimage_singleton

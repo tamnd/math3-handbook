@@ -1,0 +1,5 @@
+title: Filters, ultrafilters, clubs and Fodor's lemma
+budget: 28
+concepts: [set-filter, principal-filter, frechet-filter, set-ideal, set-ultrafilter, club-set, diagonal-intersection, stationary-set, regressive-function, fodor-lemma]
+figures: [f3-club-opening, f3-club-filter-lattice, f3-club-ultrafilter-choice, f3-club-ultralimit, f3-club-ramsey, f3-club-club, f3-club-diagonal, f3-club-ulam-matrix]
+sources: [tarski1930, ramsey1930, ulam1930, fodor1956, jech2003, kunen2011]

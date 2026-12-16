@@ -12,14 +12,22 @@ Written by `mhb figs --index --volume F3`; do not edit. Each picture is drawn fr
 | <img src="f3-cho-weak-forms.svg" width="220" alt="f3-cho-weak-forms"><br>f3-cho-weak-forms | [f3-cho-weak-forms.py `weak_forms`](f3-cho-weak-forms.py#L18) | fig:cho-weak-forms | [F3-set-theory/07-axiom-of-choice/06-cho-weak-forms.md:17](../../content/F3-set-theory/07-axiom-of-choice/06-cho-weak-forms.md#L17) |
 | <img src="f3-cho-zermelo.svg" width="220" alt="f3-cho-zermelo"><br>f3-cho-zermelo | [f3-cho-zermelo.py `zermelo`](f3-cho-zermelo.py#L28) | fig:cho-zermelo | [F3-set-theory/07-axiom-of-choice/02-cho-well-ordering.md:25](../../content/F3-set-theory/07-axiom-of-choice/02-cho-well-ordering.md#L25) |
 | <img src="f3-cho-zorn-proof.svg" width="220" alt="f3-cho-zorn-proof"><br>f3-cho-zorn-proof | [f3-cho-zorn-proof.py `zorn_proof`](f3-cho-zorn-proof.py#L26) | fig:cho-zorn-proof | [F3-set-theory/07-axiom-of-choice/03-cho-zorn.md:31](../../content/F3-set-theory/07-axiom-of-choice/03-cho-zorn.md#L31) |
-| <img src="f3-cof-cofinal.svg" width="220" alt="f3-cof-cofinal"><br>f3-cof-cofinal | [f3-cof-cofinal.py `cofinal`](f3-cof-cofinal.py#L26) |  |  |
-| <img src="f3-cof-continuum-options.svg" width="220" alt="f3-cof-continuum-options"><br>f3-cof-continuum-options | [f3-cof-continuum-options.py `continuum_options`](f3-cof-continuum-options.py#L20) |  |  |
-| <img src="f3-cof-easton.svg" width="220" alt="f3-cof-easton"><br>f3-cof-easton | [f3-cof-easton.py `easton`](f3-cof-easton.py#L18) |  |  |
-| <img src="f3-cof-gch-table.svg" width="220" alt="f3-cof-gch-table"><br>f3-cof-gch-table | [f3-cof-gch-table.py `gch_table`](f3-cof-gch-table.py#L37) |  |  |
-| <img src="f3-cof-konig-diagonal.svg" width="220" alt="f3-cof-konig-diagonal"><br>f3-cof-konig-diagonal | [f3-cof-konig-diagonal.py `konig_diagonal`](f3-cof-konig-diagonal.py#L27) |  |  |
-| <img src="f3-cof-konig-pieces.svg" width="220" alt="f3-cof-konig-pieces"><br>f3-cof-konig-pieces | [f3-cof-konig-pieces.py `konig_pieces`](f3-cof-konig-pieces.py#L18) |  |  |
-| <img src="f3-cof-opening.svg" width="220" alt="f3-cof-opening"><br>f3-cof-opening | [f3-cof-opening.py `opening`](f3-cof-opening.py#L18) |  |  |
-| <img src="f3-cof-regular-singular.svg" width="220" alt="f3-cof-regular-singular"><br>f3-cof-regular-singular | [f3-cof-regular-singular.py `regular_singular`](f3-cof-regular-singular.py#L20) |  |  |
+| <img src="f3-club-club.svg" width="220" alt="f3-club-club"><br>f3-club-club | [f3-club-club.py `club`](f3-club-club.py#L27) | fig:club-club | [F3-set-theory/09-filters-clubs/04-club-clubs.md:13](../../content/F3-set-theory/09-filters-clubs/04-club-clubs.md#L13) |
+| <img src="f3-club-diagonal.svg" width="220" alt="f3-club-diagonal"><br>f3-club-diagonal | [f3-club-diagonal.py `diagonal`](f3-club-diagonal.py#L25) | fig:club-diagonal | [F3-set-theory/09-filters-clubs/05-club-stationary.md:16](../../content/F3-set-theory/09-filters-clubs/05-club-stationary.md#L16) |
+| <img src="f3-club-filter-lattice.svg" width="220" alt="f3-club-filter-lattice"><br>f3-club-filter-lattice | [f3-club-filter-lattice.py `filter_lattice`](f3-club-filter-lattice.py#L31) | fig:club-filter-lattice | [F3-set-theory/09-filters-clubs/01-club-filters.md:26](../../content/F3-set-theory/09-filters-clubs/01-club-filters.md#L26) |
+| <img src="f3-club-opening.svg" width="220" alt="f3-club-opening"><br>f3-club-opening | [f3-club-opening.py `opening`](f3-club-opening.py#L21) | fig:club-opening | [F3-set-theory/09-filters-clubs/index.md:7](../../content/F3-set-theory/09-filters-clubs/index.md#L7) |
+| <img src="f3-club-ramsey.svg" width="220" alt="f3-club-ramsey"><br>f3-club-ramsey | [f3-club-ramsey.py `ramsey`](f3-club-ramsey.py#L31) | fig:club-ramsey | [F3-set-theory/09-filters-clubs/03-club-ultrafilter-uses.md:45](../../content/F3-set-theory/09-filters-clubs/03-club-ultrafilter-uses.md#L45) |
+| <img src="f3-club-ulam-matrix.svg" width="220" alt="f3-club-ulam-matrix"><br>f3-club-ulam-matrix | [f3-club-ulam-matrix.py `ulam_matrix`](f3-club-ulam-matrix.py#L19) | fig:club-ulam-matrix | [F3-set-theory/09-filters-clubs/07-club-ulam.md:34](../../content/F3-set-theory/09-filters-clubs/07-club-ulam.md#L34) |
+| <img src="f3-club-ultrafilter-choice.svg" width="220" alt="f3-club-ultrafilter-choice"><br>f3-club-ultrafilter-choice | [f3-club-ultrafilter-choice.py `ultrafilter_choice`](f3-club-ultrafilter-choice.py#L21) | fig:club-ultrafilter-choice | [F3-set-theory/09-filters-clubs/02-club-ultrafilters.md:13](../../content/F3-set-theory/09-filters-clubs/02-club-ultrafilters.md#L13) |
+| <img src="f3-club-ultralimit.svg" width="220" alt="f3-club-ultralimit"><br>f3-club-ultralimit | [f3-club-ultralimit.py `ultralimit`](f3-club-ultralimit.py#L20) | fig:club-ultralimit | [F3-set-theory/09-filters-clubs/03-club-ultrafilter-uses.md:21](../../content/F3-set-theory/09-filters-clubs/03-club-ultrafilter-uses.md#L21) |
+| <img src="f3-cof-cofinal.svg" width="220" alt="f3-cof-cofinal"><br>f3-cof-cofinal | [f3-cof-cofinal.py `cofinal`](f3-cof-cofinal.py#L26) | fig:cof-cofinal | [F3-set-theory/08-cofinality-konig/01-cof-cofinality.md:29](../../content/F3-set-theory/08-cofinality-konig/01-cof-cofinality.md#L29) |
+| <img src="f3-cof-continuum-options.svg" width="220" alt="f3-cof-continuum-options"><br>f3-cof-continuum-options | [f3-cof-continuum-options.py `continuum_options`](f3-cof-continuum-options.py#L20) | fig:cof-continuum-options | [F3-set-theory/08-cofinality-konig/05-cof-continuum.md:33](../../content/F3-set-theory/08-cofinality-konig/05-cof-continuum.md#L33) |
+| <img src="f3-cof-easton.svg" width="220" alt="f3-cof-easton"><br>f3-cof-easton | [f3-cof-easton.py `easton`](f3-cof-easton.py#L18) | fig:cof-easton | [F3-set-theory/08-cofinality-konig/05-cof-continuum.md:37](../../content/F3-set-theory/08-cofinality-konig/05-cof-continuum.md#L37) |
+| <img src="f3-cof-gch-table.svg" width="220" alt="f3-cof-gch-table"><br>f3-cof-gch-table | [f3-cof-gch-table.py `gch_table`](f3-cof-gch-table.py#L37) | fig:cof-gch-table | [F3-set-theory/08-cofinality-konig/06-cof-gch.md:29](../../content/F3-set-theory/08-cofinality-konig/06-cof-gch.md#L29) |
+| <img src="f3-cof-konig-diagonal.svg" width="220" alt="f3-cof-konig-diagonal"><br>f3-cof-konig-diagonal | [f3-cof-konig-diagonal.py `konig_diagonal`](f3-cof-konig-diagonal.py#L27) | fig:cof-konig-diagonal | [F3-set-theory/08-cofinality-konig/03-cof-konig.md:22](../../content/F3-set-theory/08-cofinality-konig/03-cof-konig.md#L22) |
+| <img src="f3-cof-konig-pieces.svg" width="220" alt="f3-cof-konig-pieces"><br>f3-cof-konig-pieces | [f3-cof-konig-pieces.py `konig_pieces`](f3-cof-konig-pieces.py#L18) | fig:cof-konig-pieces | [F3-set-theory/08-cofinality-konig/04-cof-konig-corollaries.md:7](../../content/F3-set-theory/08-cofinality-konig/04-cof-konig-corollaries.md#L7) |
+| <img src="f3-cof-opening.svg" width="220" alt="f3-cof-opening"><br>f3-cof-opening | [f3-cof-opening.py `opening`](f3-cof-opening.py#L18) | fig:cof-opening | [F3-set-theory/08-cofinality-konig/index.md:7](../../content/F3-set-theory/08-cofinality-konig/index.md#L7) |
+| <img src="f3-cof-regular-singular.svg" width="220" alt="f3-cof-regular-singular"><br>f3-cof-regular-singular | [f3-cof-regular-singular.py `regular_singular`](f3-cof-regular-singular.py#L20) | fig:cof-regular-singular | [F3-set-theory/08-cofinality-konig/02-cof-regular.md:49](../../content/F3-set-theory/08-cofinality-konig/02-cof-regular.md#L49) |
 | <img src="f3-crd-beth-ladder.svg" width="220" alt="f3-crd-beth-ladder"><br>f3-crd-beth-ladder | [f3-crd-beth-ladder.py `beth_ladder`](f3-crd-beth-ladder.py#L23) | fig:crd-beth-ladder | [F3-set-theory/06-cardinals/07-crd-beth.md:29](../../content/F3-set-theory/06-cardinals/07-crd-beth.md#L29) |
 | <img src="f3-crd-canonical-square.svg" width="220" alt="f3-crd-canonical-square"><br>f3-crd-canonical-square | [f3-crd-canonical-square.py `canonical_square`](f3-crd-canonical-square.py#L22) | fig:crd-canonical-square | [F3-set-theory/06-cardinals/04-crd-hessenberg.md:85](../../content/F3-set-theory/06-cardinals/04-crd-hessenberg.md#L85) |
 | <img src="f3-crd-cardinal-line.svg" width="220" alt="f3-crd-cardinal-line"><br>f3-crd-cardinal-line | [f3-crd-cardinal-line.py `cardinal_line`](f3-crd-cardinal-line.py#L24) | fig:crd-cardinal-line | [F3-set-theory/06-cardinals/02-crd-hartogs.md:57](../../content/F3-set-theory/06-cardinals/02-crd-hartogs.md#L57) |
@@ -75,11 +83,4 @@ Written by `mhb figs --index --volume F3`; do not edit. Each picture is drawn fr
 
 ## Figures no text uses
 
-- f3-cof-cofinal
-- f3-cof-continuum-options
-- f3-cof-easton
-- f3-cof-gch-table
-- f3-cof-konig-diagonal
-- f3-cof-konig-pieces
-- f3-cof-opening
-- f3-cof-regular-singular
+None.

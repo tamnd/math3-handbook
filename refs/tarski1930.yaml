@@ -1,0 +1,11 @@
+key: tarski1930
+type: article
+authors: [Alfred Tarski]
+title: Une contribution à la théorie de la mesure
+journal: Fundamenta Mathematicae
+volume: 15
+year: 1930
+pages: 42-50
+doi: 10.4064/fm-15-1-42-50
+open: true
+note: In French. The first proof that each filter on a set extends to an ultrafilter, stated for measures with the values 0 and 1.
