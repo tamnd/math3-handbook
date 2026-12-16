@@ -1,0 +1,9 @@
+title: Không gian hàm và tôpô compact-mở
+budget: 26
+concepts: [pointwise-convergence-topology, compact-convergence-topology, compact-open-topology, evaluation-map, homotopy]
+figures: [g1-fsp-opening, g1-fsp-pointwise, g1-fsp-power, g1-fsp-uniform, g1-fsp-compact, g1-fsp-curry, g1-fsp-homotopy, g1-fsp-volume-map]
+sources: [fox1945, arens1946, ascoli1884, arzela1895, baire1899, munkres2000, engelking1989, mathlib2026]
+source: content/G1-topology/12-function-spaces/chapter.yaml
+source_hash: "d129f5f6"
+translator: agent
+reviewed_by: ""

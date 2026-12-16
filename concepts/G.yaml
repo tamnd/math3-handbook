@@ -1387,16 +1387,16 @@
 - id: pointwise-convergence-topology
   term:
     en: topology of pointwise convergence
-    vi: tô pô hội tụ điểm
+    vi: tôpô hội tụ điểm
   forms:
     en: [pointwise topology]
-    vi: [tô pô hội tụ từng điểm]
+    vi: [tôpô hội tụ từng điểm]
   home: G1/12-function-spaces/01-fsp-pointwise
   prerequisites: [product-topology, pointwise-convergence]
 - id: compact-convergence-topology
   term:
     en: topology of compact convergence
-    vi: tô pô hội tụ compact
+    vi: tôpô hội tụ compact
   forms:
     en: [compact convergence]
     vi: [hội tụ đều trên các tập compact]
@@ -1406,10 +1406,10 @@
 - id: compact-open-topology
   term:
     en: compact-open topology
-    vi: tô pô compact-mở
+    vi: tôpô compact-mở
   forms:
     en: [compact-open topologies]
-    vi: [các tô pô compact-mở]
+    vi: [các tôpô compact-mở]
   home: G1/12-function-spaces/03-fsp-compact-open
   prerequisites: [subbasis, top-compact-space, top-continuous-map]
   mathlib: ContinuousMap.compactOpen
