@@ -1,0 +1,21 @@
+code: G3
+title: Curves and Surfaces
+slug: curves-and-surfaces
+level: undergraduate
+year: 2
+budget: 400
+prerequisites: [N2, A2]
+lean_lib: G3
+chapters:
+  - 01-space-curves
+  - 02-global-plane-curves
+  - 03-regular-surfaces
+  - 04-first-fundamental-form
+  - 05-gauss-map
+  - 06-gauss-curvature
+  - 07-theorema-egregium
+  - 08-geodesics
+  - 09-local-gauss-bonnet
+  - 10-global-gauss-bonnet
+  - 11-minimal-surfaces
+  - 12-constant-curvature
