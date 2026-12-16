@@ -1,0 +1,11 @@
+key: caratheodory1907
+type: article
+authors: [Constantin Carathéodory]
+title: Über den Variabilitätsbereich der Koeffizienten von Potenzreihen, die gegebene Werte nicht annehmen
+journal: Mathematische Annalen
+volume: 64
+year: 1907
+pages: 95-115
+doi: 10.1007/BF01449883
+open: false
+note: A paper on power series. To describe the set of possible coefficients, Carathéodory proves that each point of the convex hull of a set in n-dimensional space is a convex combination of at most n + 1 points of the set.

@@ -3372,6 +3372,19 @@ symbols:
   - latex: 'd_T(P, Q)'
     meaning: the taxicab distance |p_1 - q_1| + |p_2 - q_2| of two points of the plane
     volume: G2
+  # G2 Classical Geometry, Chapter 5: Affine geometry
+  - latex: '\mathrm{AGL}_n(.)'
+    meaning: the affine group of F^n, the maps x \mapsto Mx + t with M invertible
+    concept: affine-group
+    volume: G2
+  - latex: '\operatorname{aff} .'
+    meaning: the affine span of a set of points, the smallest affine subspace that contains it
+    concept: affine-span
+    volume: G2
+  - latex: '\operatorname{conv} .'
+    meaning: the convex hull of a set of points, the set of its convex combinations
+    concept: convex-hull
+    volume: G2
   # P2 Statistics, Chapter 6
   - latex: 'H_1'
     meaning: the alternative hypothesis of a test, the statement that the parameter lies in the set Theta_1

@@ -1,0 +1,11 @@
+key: berger1987
+type: book
+authors: [Marcel Berger]
+title: Geometry I
+publisher: Springer
+series: Universitext
+address: Berlin
+year: 1987
+doi: 10.1007/978-3-540-93815-6
+open: false
+note: A translation of the French Géométrie of 1977. Chapters 2 and 3 treat affine spaces and barycentric coordinates, and Chapter 2 proves the fundamental theorem of affine geometry over each field, where a bijection that maps lines to lines is semiaffine. Chapter 11 treats convex sets with the theorems of Carathéodory, Radon and Helly.

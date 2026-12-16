@@ -1,0 +1,8 @@
+key: ceva1678
+type: book
+authors: [Giovanni Ceva]
+title: De lineis rectis se invicem secantibus constructio statica
+address: Milan
+year: 1678
+open: false
+note: Ceva proves his theorem on three lines through the corners of a triangle with weights at the corners and their centres of gravity. The book also gives a new proof of the theorem of Menelaus.

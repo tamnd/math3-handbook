@@ -1,0 +1,9 @@
+key: mobius1827
+type: book
+authors: [August Ferdinand Möbius]
+title: "Der barycentrische Calcul: ein neues Hülfsmittel zur analytischen Behandlung der Geometrie"
+publisher: Johann Ambrosius Barth
+address: Leipzig
+year: 1827
+open: false
+note: Möbius places weights at the corners of a triangle and describes each point of the plane as the centre of mass of these weights. This is the origin of barycentric coordinates. The book also treats the maps that keep the ratios of parallel segments, which are the affine maps.

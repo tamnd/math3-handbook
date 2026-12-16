@@ -725,6 +725,133 @@
     vi: []
   home: G2/01-hilbert-axioms/07-hax-finite-models
   prerequisites: [incidence-geometry, playfair-axiom, field, prime-field]
+# G2 Classical Geometry, Chapter 5: Affine geometry.
+- id: affine-space
+  term:
+    en: affine space
+    vi: không gian afin
+  forms:
+    en: [affine spaces]
+    vi: []
+  home: G2/05-affine-geometry/01-afg-spaces
+  prerequisites: [vector-space, field]
+  mathlib: AddTorsor
+- id: affine-combination
+  term:
+    en: affine combination
+    vi: tổ hợp afin
+  forms:
+    en: [affine combinations]
+    vi: []
+  home: G2/05-affine-geometry/01-afg-spaces
+  prerequisites: [affine-space]
+  mathlib: Finset.affineCombination
+- id: barycentric-coordinates
+  term:
+    en: barycentric coordinates
+    vi: tọa độ trọng tâm
+  forms:
+    en: [barycentric coordinate]
+    vi: []
+  home: G2/05-affine-geometry/01-afg-spaces
+  prerequisites: [affine-combination, basis]
+  mathlib: AffineBasis.coord
+- id: affine-subspace
+  term:
+    en: affine subspace
+    vi: không gian con afin
+  forms:
+    en: [affine subspaces]
+    vi: []
+  home: G2/05-affine-geometry/02-afg-subspaces
+  prerequisites: [affine-space, subspace]
+  mathlib: AffineSubspace
+- id: parallel-affine-subspaces
+  term:
+    en: parallel affine subspaces
+    vi: các không gian con afin song song
+  forms:
+    en: [parallel affine subspace]
+    vi: []
+  home: G2/05-affine-geometry/02-afg-subspaces
+  prerequisites: [affine-subspace]
+- id: affine-span
+  term:
+    en: affine span
+    vi: bao afin
+  forms:
+    en: [affine spans, affine hull]
+    vi: []
+  home: G2/05-affine-geometry/02-afg-subspaces
+  prerequisites: [affine-subspace, affine-combination, span]
+  mathlib: affineSpan
+- id: affine-independence
+  term:
+    en: affine independence
+    vi: độc lập afin
+  forms:
+    en: [affinely independent, affinely dependent]
+    vi: []
+  home: G2/05-affine-geometry/02-afg-subspaces
+  prerequisites: [affine-space, linear-independence]
+  mathlib: AffineIndependent
+- id: affine-basis
+  term:
+    en: affine basis
+    vi: cơ sở afin
+  forms:
+    en: [affine bases]
+    vi: []
+  home: G2/05-affine-geometry/02-afg-subspaces
+  prerequisites: [affine-independence, affine-span]
+  mathlib: AffineBasis
+- id: affine-map
+  term:
+    en: affine map
+    vi: ánh xạ afin
+  forms:
+    en: [affine maps, affine transformation, affine transformations]
+    vi: []
+  home: G2/05-affine-geometry/03-afg-maps
+  prerequisites: [affine-space, linear-map, affine-combination]
+  mathlib: AffineMap
+- id: affine-group
+  term:
+    en: affine group
+    vi: nhóm afin
+  forms:
+    en: [affine groups]
+    vi: []
+  home: G2/05-affine-geometry/03-afg-maps
+  prerequisites: [affine-map, general-linear-group, semidirect-product]
+- id: affine-ratio
+  term:
+    en: ratio of parallel segments
+    vi: tỉ số của hai đoạn thẳng song song
+  forms:
+    en: [ratios of parallel segments]
+    vi: []
+  home: G2/05-affine-geometry/03-afg-maps
+  prerequisites: [affine-map]
+- id: affine-fundamental-theorem
+  term:
+    en: fundamental theorem of affine geometry
+    vi: định lý cơ bản của hình học afin
+  forms:
+    en: []
+    vi: []
+  home: G2/05-affine-geometry/04-afg-fundamental
+  prerequisites: [affine-map, affine-subspace, automorphism]
+- id: convex-hull
+  term:
+    en: convex hull
+    vi: bao lồi
+  forms:
+    en: [convex hulls]
+    vi: []
+  home: G2/05-affine-geometry/06-afg-convexity
+  prerequisites: [affine-combination]
+  mathlib: convexHull
 - id: signed-curvature
   term:
     en: signed curvature

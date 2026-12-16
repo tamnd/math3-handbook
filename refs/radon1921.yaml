@@ -1,0 +1,11 @@
+key: radon1921
+type: article
+authors: [Johann Radon]
+title: Mengen konvexer Körper, die einen gemeinsamen Punkt enthalten
+journal: Mathematische Annalen
+volume: 83
+year: 1921
+pages: 113-115
+doi: 10.1007/BF01464231
+open: false
+note: Radon proves that n + 2 points of n-dimensional space split into two parts whose convex hulls meet, and uses this to give a short proof of the theorem of Helly.
