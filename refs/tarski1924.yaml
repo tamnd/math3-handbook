@@ -1,0 +1,11 @@
+key: tarski1924
+type: article
+authors: [Alfred Tarski]
+title: Sur quelques théorèmes qui équivalent à l'axiome du choix
+journal: Fundamenta Mathematicae
+volume: 5
+year: 1924
+pages: 147-154
+doi: 10.4064/fm-5-1-147-154
+open: true
+note: In French. Proves that if each infinite set A is equinumerous to A x A, then the axiom of choice holds.

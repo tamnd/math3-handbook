@@ -2779,6 +2779,72 @@
   home: F3/05-ordinal-arithmetic/06-oar-computing
   prerequisites: [ordinal-exponentiation, cantor-normal-form]
   mathlib: Ordinal.epsilon
+# F3 Chapter 6: cardinals
+- id: initial-ordinal
+  term:
+    en: initial ordinal
+    vi: số thứ tự đầu
+  forms:
+    en: [initial ordinals]
+  home: F3/06-cardinals/01-crd-cardinals
+  prerequisites: [ordinal, equinumerous]
+  mathlib: Cardinal.ord
+- id: cardinal-number
+  term:
+    en: cardinal number
+    vi: bản số
+  forms:
+    en: [cardinal numbers]
+  home: F3/06-cardinals/01-crd-cardinals
+  prerequisites: [initial-ordinal, well-order, cardinality]
+  mathlib: Cardinal
+- id: hartogs-number
+  term:
+    en: Hartogs number
+    vi: số Hartogs
+  forms:
+    en: [Hartogs numbers]
+  home: F3/06-cardinals/02-crd-hartogs
+  prerequisites: [ordinal, axiom-schema-of-replacement, order-type]
+- id: aleph
+  term:
+    en: aleph
+    vi: aleph
+  forms:
+    en: [alephs]
+  home: F3/06-cardinals/02-crd-hartogs
+  prerequisites: [cardinal-number, hartogs-number, transfinite-recursion]
+  mathlib: Cardinal.aleph
+- id: cardinal-addition
+  term:
+    en: cardinal addition
+    vi: phép cộng bản số
+  home: F3/06-cardinals/03-crd-arithmetic
+  prerequisites: [cardinal-number, cartesian-product]
+  mathlib: Cardinal.mk_sum
+- id: cardinal-multiplication
+  term:
+    en: cardinal multiplication
+    vi: phép nhân bản số
+  home: F3/06-cardinals/03-crd-arithmetic
+  prerequisites: [cardinal-number, cartesian-product]
+  mathlib: Cardinal.mk_prod
+- id: cardinal-exponentiation
+  term:
+    en: cardinal exponentiation
+    vi: phép lũy thừa bản số
+  home: F3/06-cardinals/05-crd-exponentiation
+  prerequisites: [cardinal-multiplication, power-set, axiom-of-choice]
+  mathlib: Cardinal.power_def
+- id: beth-number
+  term:
+    en: beth number
+    vi: số beth
+  forms:
+    en: [beth numbers]
+  home: F3/06-cardinals/07-crd-beth
+  prerequisites: [cardinal-exponentiation, transfinite-recursion]
+  mathlib: Cardinal.beth
 # F2 Chapter 11: incompleteness
 - id: godel-numbering
   term:

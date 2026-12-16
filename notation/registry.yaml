@@ -716,6 +716,8 @@ symbols:
         scope: S10
       - meaning: the number of elements of a finite set, as |A|; for a real number it is the absolute value
         scope: S21
+      - meaning: the cardinal of a set A, the least ordinal equinumerous to A
+        scope: F3
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
     concept: principal-argument
@@ -1913,6 +1915,9 @@ symbols:
     meaning: the volume of the unit ball in R^n, as \omega_n
     concept: unit-ball-volume
     volume: N2
+    local:
+      - meaning: the initial ordinal with index alpha, the alpha-th infinite cardinal as an ordinal
+        scope: F3
   # N2 Multivariable Calculus, Chapter 12
   - latex: 'ds'
     meaning: the arc length element of a curve, the speed times dt
@@ -2773,6 +2778,27 @@ symbols:
   - latex: 'A/E'
     meaning: the set of the classes of an equivalence relation E on a set A
     concept: quotient-set
+    volume: F3
+  # F3 Set Theory, Chapter 6
+  - latex: '\aleph_{.}'
+    meaning: aleph alpha, the infinite cardinal with index alpha
+    concept: aleph
+    volume: F3
+  - latex: 'h(.)'
+    meaning: the Hartogs number of A, the least ordinal that does not inject into A
+    concept: hartogs-number
+    volume: F3
+  - latex: '.^{+}'
+    meaning: the successor cardinal of kappa, the least cardinal larger than kappa
+    concept: aleph
+    volume: F3
+  - latex: '\mathfrak{c}'
+    meaning: the cardinal of the continuum, 2 to the aleph zero
+    concept: cardinal-exponentiation
+    volume: F3
+  - latex: '\beth_{.}'
+    meaning: beth alpha, the beth number with index alpha
+    concept: beth-number
     volume: F3
   # A4 Rings, Chapter 1
   - latex: '.^{\times}'
