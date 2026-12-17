@@ -28,7 +28,7 @@ Gốc tọa độ có phải là một điểm cân bằng hyperbolic không? N�
 :::
 
 ::: exercise exr:lzn-lotka-volterra {level=1}
-Hệ kẻ săn mồi và con mồi Lotka-Volterra với các hằng số dương $a$, $b$, $c$, $d$ là $x' = x(a - b y)$, $y' = y(-c + d x)$.
+Hệ vật săn mồi và con mồi Lotka-Volterra với các hằng số dương $a$, $b$, $c$, $d$ là $x' = x(a - b y)$, $y' = y(-c + d x)$.
 
 1. Tìm hai điểm cân bằng trong góc phần tư đóng và các tuyến tính hóa của chúng.
 2. Chứng tỏ rằng điểm cân bằng nằm bên trong góc phần tư không hyperbolic.

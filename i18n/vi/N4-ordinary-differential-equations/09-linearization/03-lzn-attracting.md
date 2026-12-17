@@ -71,5 +71,5 @@ Nếu một trị riêng có phần thực dương và một trị riêng khác 
 ::: check chk:lzn-attracting
 1. @thm:lzn-attracting có áp dụng được cho gốc tọa độ của $x' = -x + y^2$, $y' = -2y + x^2$ không? Với những tốc độ nào?
 2. Với $A = \begin{pmatrix} -1 & 4 \\ 0 & -1 \end{pmatrix}$, hãy tìm giá trị lớn nhất của $|e^{tA} (0, 1)|$ với $t \ge 0$.
-3. Vì sao @thm:lzn-attracting không nói gì về điểm cân bằng $(1, 1)$ của hệ kẻ săn mồi và con mồi của @ex:lzn-predator-prey?
+3. Vì sao @thm:lzn-attracting không nói gì về điểm cân bằng $(1, 1)$ của hệ vật săn mồi và con mồi của @ex:lzn-predator-prey?
 :::

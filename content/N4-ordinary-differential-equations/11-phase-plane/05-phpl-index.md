@@ -2,7 +2,7 @@
 title: The index of a closed curve
 ---
 
-Walk once around a closed curve and watch the arrow of the field. When you come back to the start the arrow points the same way as before, so it has turned by a whole number of full turns. Poincaré called this number the index of the curve. It does not change when the curve moves, as long as it does not pass an equilibrium. So it detects equilibria inside a curve, and @sec:phpl-equilibrium-index shows that it detects the equilibria inside a closed orbit.
+Walk once around a closed curve and watch the arrow of the field. When you come back to the start the arrow points the same way as before, so it has turned by an integer number of full turns. Poincaré called this number the index of the curve. It does not change when the curve moves, as long as it does not pass an equilibrium. So it detects equilibria inside a curve, and @sec:phpl-equilibrium-index shows that it detects the equilibria inside a closed orbit.
 
 In this section and the next we identify $\mathbb{R}^2$ with $\mathbb{C}$ when it helps, and we write $S^1$ for the unit circle. A closed curve is a continuous map $\gamma \colon [0, 1] \to \mathbb{R}^2$ with $\gamma(0) = \gamma(1)$.
 

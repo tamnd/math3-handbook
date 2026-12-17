@@ -11,13 +11,13 @@ reviewed_by: ""
 ::: definition def:foe-isocline (Đường đẳng tà)
 Cho $f$ là một hàm trên một tập mở $U$ của mặt phẳng, và cho $c$ là một số thực. **Đường đẳng tà** có hệ số góc $c$ của phương trình $y' = f(t, y)$ là tập
 $$ \{ (t, y) \in U : f(t, y) = c \} . $$
-Đường đẳng tà có hệ số góc $0$ là [đường đẳng tà không]{.idx}.
+Đường đẳng tà có hệ số góc $0$ là [đường đẳng khuynh không]{.idx}.
 :::
 
-Trên một đường đẳng tà, mọi đoạn thẳng của trường đều song song, nên ta vẽ đường đẳng tà và vài đoạn song song trên nó. Một nghiệm cắt đường đẳng tà có hệ số góc $c$ với hệ số góc $c$. Tại một điểm của đường đẳng tà không, một nghiệm có tiếp tuyến nằm ngang. Ở mỗi phía của đường đẳng tà không, dấu của $f$ không đổi khi $f$ liên tục và phía đó liên thông, nên các nghiệm đi lên ở một phía và đi xuống ở phía kia.
+Trên một đường đẳng tà, mọi đoạn thẳng của trường đều song song, nên ta vẽ đường đẳng tà và vài đoạn song song trên nó. Một nghiệm cắt đường đẳng tà có hệ số góc $c$ với hệ số góc $c$. Tại một điểm của đường đẳng khuynh không, một nghiệm có tiếp tuyến nằm ngang. Ở mỗi phía của đường đẳng khuynh không, dấu của $f$ không đổi khi $f$ liên tục và phía đó liên thông, nên các nghiệm đi lên ở một phía và đi xuống ở phía kia.
 
 ::: example ex:foe-circles (Các đường đẳng tà là đường tròn)
-Với $y' = t^2 + y^2$, đường đẳng tà có hệ số góc $c > 0$ là đường tròn bán kính $\sqrt{c}$ quanh gốc tọa độ, và đường đẳng tà không chỉ là gốc tọa độ. @fig:foe-isoclines cho thấy bốn đường tròn cùng các đoạn thẳng của chúng. Các hệ số góc dương trừ tại gốc tọa độ, nên mỗi nghiệm tăng. Gần gốc tọa độ một nghiệm thoải, và ở xa nó dốc. Nghiệm đi qua gốc tọa độ là hàm lẻ, vì trường không đổi dưới $(t, y) \mapsto (-t, -y)$. Nó rời khỏi hình ở cả hai đầu. Chương 3 chỉ ra rằng nó chỉ tồn tại trên một khoảng bị chặn.
+Với $y' = t^2 + y^2$, đường đẳng tà có hệ số góc $c > 0$ là đường tròn bán kính $\sqrt{c}$ quanh gốc tọa độ, và đường đẳng khuynh không chỉ là gốc tọa độ. @fig:foe-isoclines cho thấy bốn đường tròn cùng các đoạn thẳng của chúng. Các hệ số góc dương trừ tại gốc tọa độ, nên mỗi nghiệm tăng. Gần gốc tọa độ một nghiệm thoải, và ở xa nó dốc. Nghiệm đi qua gốc tọa độ là hàm lẻ, vì trường không đổi dưới $(t, y) \mapsto (-t, -y)$. Nó rời khỏi hình ở cả hai đầu. Chương 3 chỉ ra rằng nó chỉ tồn tại trên một khoảng bị chặn.
 :::
 
 ::: figure fig:foe-isoclines {fig=n4-foe-isoclines width=0.5}
@@ -49,7 +49,7 @@ Chứng minh không cần điều kiện Lipschitz, vì các bất đẳng thứ
 
 Ta áp dụng các hàng rào cho phương trình của @fig:foe-opening,
 $$ y' = y^2 - t . $$ {#eq:foe-running}
-Đường đẳng tà có hệ số góc $c$ của nó là parabol $t = y^2 - c$. Đường đẳng tà không $t = y^2$ có hai nửa, $y = \sqrt{t}$ và $y = -\sqrt{t}$. Giữa chúng $f < 0$ và các nghiệm đi xuống. Bên ngoài chúng $f > 0$ và các nghiệm đi lên.
+Đường đẳng tà có hệ số góc $c$ của nó là parabol $t = y^2 - c$. Đường đẳng khuynh không $t = y^2$ có hai nửa, $y = \sqrt{t}$ và $y = -\sqrt{t}$. Giữa chúng $f < 0$ và các nghiệm đi xuống. Bên ngoài chúng $f > 0$ và các nghiệm đi lên.
 
 ::: example ex:foe-funnel (Một phễu dọc theo nửa dưới)
 Cho $\alpha(t) = -\sqrt{t}$ và $\beta(t) = -\sqrt{t - 1}$ với $t > \tfrac54$. Khi đó $\alpha < \beta$, và
@@ -76,5 +76,5 @@ Một nghiệm số của @eq:foe-running bắt đầu tại $y(0) = 0.7290$ đi
 ::: check chk:foe-isoclines
 1. Mô tả các đường đẳng tà của $y' = y - t$ và tìm nghiệm là một đường thẳng.
 2. Chứng tỏ rằng $y = t^2$ là một hàng rào trên của $y' = y - t^2$ trên $(0, \infty)$, và tìm một nghiệm có dạng $y = at^2 + bt + c$.
-3. Ở phía nào của đường đẳng tà không của $y' = y^2 - t$ thì các nghiệm giảm?
+3. Ở phía nào của đường đẳng khuynh không của $y' = y^2 - t$ thì các nghiệm giảm?
 :::

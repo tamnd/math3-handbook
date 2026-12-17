@@ -24,10 +24,10 @@ Góc chỉ được xác định theo modulo $2\pi$, nên $(0, 0)$ và $(2\pi, 0
 
 Cho $x$ và $y$ là kích thước của hai quần thể, đo bằng các đơn vị thích hợp. Mỗi quần thể tăng tỉ lệ với kích thước của nó khi không có quần thể kia, và tốc độ phụ thuộc vào cả hai kích thước. Có hai mô hình chuẩn thuộc loại này.
 
-::: example ex:lzn-predator-prey (Kẻ săn mồi và con mồi)
+::: example ex:lzn-predator-prey (Vật săn mồi và con mồi)
 Trong hệ Lotka-Volterra
 $$ x' = x (1 - y) , \qquad y' = y (x - 1) , $$
-con mồi $x$ tăng lên khi không có kẻ săn mồi, và kẻ săn mồi $y$ chết dần khi không có con mồi. Các cuộc chạm trán, được đếm bằng tích $x y$, làm giảm con mồi và nuôi kẻ săn mồi. Các điểm cân bằng là nghiệm của $x (1 - y) = 0$ và $y (x - 1) = 0$. Hoặc $x = 0$, và khi đó $y = 0$, hoặc $y = 1$, và khi đó $x = 1$. Vậy có hai điểm cân bằng: $(0, 0)$, ở đó cả hai đều vắng mặt, và $(1, 1)$, ở đó chúng cùng tồn tại. Chương 11 nghiên cứu hệ này trên toàn bộ góc phần tư.
+con mồi $x$ tăng lên khi không có vật săn mồi, và vật săn mồi $y$ chết dần khi không có con mồi. Các cuộc chạm trán, được đếm bằng tích $x y$, làm giảm con mồi và nuôi vật săn mồi. Các điểm cân bằng là nghiệm của $x (1 - y) = 0$ và $y (x - 1) = 0$. Hoặc $x = 0$, và khi đó $y = 0$, hoặc $y = 1$, và khi đó $x = 1$. Vậy có hai điểm cân bằng: $(0, 0)$, ở đó cả hai đều vắng mặt, và $(1, 1)$, ở đó chúng cùng tồn tại. Chương 11 nghiên cứu hệ này trên toàn bộ góc phần tư.
 :::
 
 ::: example ex:lzn-competition (Hai loài cạnh tranh)
