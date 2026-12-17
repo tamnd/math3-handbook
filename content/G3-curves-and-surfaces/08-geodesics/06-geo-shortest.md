@@ -46,6 +46,7 @@ By the inequality of Cauchy and Schwarz, $L(\boldsymbol{\alpha})^2 \le 2(b - a)\
 ::: theorem thm:geo-first-variation (First variation of length)
 Let $\boldsymbol{\alpha}$ have the constant speed $c > 0$ on each piece, and let $\mathbf{H}$ be a variation with fixed ends and the variation field $\mathbf{W}$. Then $L$ is differentiable at $0$, and
 $$ L'(0) = -\frac{1}{c} \Big( \int_a^b \Big\langle \frac{D\boldsymbol{\alpha}'}{dt}, \mathbf{W} \Big\rangle\,dt + \sum_{i=1}^{k-1} \big\langle \mathbf{W}(t_i), \Delta\boldsymbol{\alpha}'(t_i) \big\rangle \Big) . $$ {#eq:geo-first-variation}
+This formula is the **first variation of length**.
 :::
 
 ::: proof
