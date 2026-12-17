@@ -1,0 +1,15 @@
+---
+title: Tóm tắt
+source: content/N10-dynamical-systems/06-circle-homeomorphisms/summary.md
+source_hash: ""
+translator: agent
+reviewed_by: ""
+---
+
+- Một đồng phôi đường tròn giữ nguyên hướng có một phép nâng $F$ tăng và thỏa mãn $F(x + 1) = F(x) + 1$, duy nhất sai khác một số nguyên (@def:rotn-circle-homeomorphism, @lem:rotn-lift, @fig:rotn-lift). Họ Arnold $F_{\omega, K}(x) = x + \omega + \frac{K}{2\pi} \sin 2\pi x$ gồm các phép đồng phôi khi $0 \le K \le 1$ và các vi phôi khi $K < 1$ (@def:rotn-arnold-family, @eq:rotn-arnold). Góc Prüfer của một phương trình tuần hoàn của N4 cho một đồng phôi đường tròn đếm các không điểm của các nghiệm.
+- Số quay $\rho(F) = \lim (F^n(x) - x)/n$ tồn tại, không phụ thuộc vào $x$, và $|F^n(x) - x - n\rho(F)| < 1$ với mọi $n$ (@lem:rotn-displacement, @thm:rotn-rotation-number, @eq:rotn-error, @def:rotn-rotation-number, @fig:rotn-subadditive). Vậy $(F^n(x) - x)/n$ tính nó với sai số nhỏ hơn $1/n$ (@alg:rotn-number). Nó không đổi qua phép liên hợp, và nó đơn điệu và liên tục theo ánh xạ (@prop:rotn-conjugacy, @prop:rotn-continuity).
+- Số quay bằng $p/q$ tối giản đúng khi có một điểm tuần hoàn, và khi đó mọi điểm tuần hoàn đều có chu kỳ nguyên tố $q$ và thỏa mãn $F^q(x) = x + p$ (@thm:rotn-rational). Mọi quỹ đạo được sắp thứ tự trên đường tròn như một quỹ đạo của phép quay theo $\rho$ (@prop:rotn-order, @eq:rotn-order, @fig:rotn-order). Với $\rho$ hữu tỉ, mọi quỹ đạo đều dần tới một quỹ đạo tuần hoàn (@prop:rotn-rational-limit, @fig:rotn-periodic).
+- Với $\rho$ vô tỉ có một phép nửa liên hợp đơn điệu $h$ với $h \circ f = R_\rho \circ h$, là một phép liên hợp khi một quỹ đạo nào đó trù mật (@thm:rotn-poincare). Nếu không, $f$ có một khoảng lang thang, và mọi quỹ đạo đều tích tụ trên cùng một tập Cantor (@def:rotn-wandering-interval, @exr:rotn-poincare-limit). Ví dụ của Denjoy thổi phồng một quỹ đạo của một phép quay thành một dãy các cung (@prop:rotn-denjoy-example, @fig:rotn-denjoy, @fig:rotn-semiconjugacy).
+- Định lý Denjoy: nếu $\log f'$ có biến phân bị chặn, nói riêng nếu $f$ thuộc lớp $C^2$, và $\rho$ vô tỉ, thì $f$ không có khoảng lang thang và liên hợp với $R_\rho$ (@thm:rotn-denjoy). Chứng minh chặn độ méo của $f^q$ trên các cung còn rời nhau cho tới một thời điểm trở về gần nhất $q$ (@lem:rotn-disjoint-arcs, @eq:rotn-distortion, @eq:rotn-denjoy-product).
+- Trong họ Arnold, $\omega \mapsto \rho(F_{\omega, K})$ là một cầu thang quỷ khi $0 < K \le 1$: nó nhận mỗi giá trị vô tỉ tại một $\omega$ và mỗi giá trị hữu tỉ $p/q$ trên một khoảng đóng, cho bởi @eq:rotn-locked (@thm:rotn-staircase). Các bậc này tạo thành các lưỡi Arnold trong mặt phẳng $(\omega, K)$, tính bằng phương pháp chia đôi (@def:rotn-tongue, @alg:rotn-tongue, @fig:rotn-tongues). Tại $K = 1$ các bậc lấp đầy một tập có độ dài đầy đủ.
+- Một dòng tuyến tính trên mặt xuyến có một phép quay làm ánh xạ trở về (@fig:rotn-torus-flow). Các thời điểm trở về gần nhất của một phép quay vô tỉ là các mẫu số $q_k$ của các phân số hội tụ của $\rho$ (@prop:rotn-closest-returns). Các điểm $j\rho \bmod 1$, $0 \le j < N$, cắt đường tròn thành các cung có nhiều nhất ba độ dài (@prop:rotn-three-distance, @fig:rotn-three-distance).

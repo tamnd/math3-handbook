@@ -1,0 +1,9 @@
+title: "Phép đồng phôi đường tròn và số quay"
+budget: 28
+concepts: [circle-homeomorphism, arnold-family, rotation-number, wandering-interval, mode-locking, devils-staircase, arnold-tongue]
+figures: [n10-rotn-opening, n10-rotn-lift, n10-rotn-subadditive, n10-rotn-periodic, n10-rotn-order, n10-rotn-denjoy, n10-rotn-semiconjugacy, n10-rotn-tongues, n10-rotn-torus-flow, n10-rotn-three-distance]
+sources: [poincare1885, denjoy1932, arnold1961, herman1979, swiatek1988, swierczkowski1958, demelo1993, devaney2003, strogatz2018, mathlib2026]
+source: content/N10-dynamical-systems/06-circle-homeomorphisms/chapter.yaml
+source_hash: ""
+translator: agent
+reviewed_by: ""
