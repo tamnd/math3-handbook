@@ -1,0 +1,9 @@
+title: "Phân tán đến đâu? Khoảng biến thiên và tứ phân vị"
+budget: 24
+concepts: [data-range, quartile, interquartile-range, mean-absolute-deviation]
+figures: [s13-spr-opening, s13-spr-quartiles, s13-spr-iqr, s13-spr-outlier, s13-spr-mad]
+sources: [freedman2007, rusczyk2011, kodaira1992, miller2026q]
+source: content/S13-data-and-chance/04-range-quartiles/chapter.yaml
+source_hash: "23a6d567"
+translator: agent
+reviewed_by: ""
