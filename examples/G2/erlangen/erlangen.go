@@ -121,7 +121,8 @@ func Decompose(e float64, a Mat, tol float64) []Vec {
 	w := a.Apply(hyper.Origin) // the image of the base point e3
 	if math.Hypot(w[0], w[1]) > tol || w[2] < 0 {
 		m := Vec{w[0], w[1], e * (w[2] - 1)} // J(w - e3)
-		if w[2] > 0 { // the same value, without cancellation
+		// For w3 > 0 the same value, without cancellation:
+		if w[2] > 0 {
 			m[2] = -(w[0]*w[0] + w[1]*w[1]) / (1 + w[2])
 		}
 		ms = append(ms, m)

@@ -71,6 +71,16 @@ func randElement(r *rand.Rand, b Form, k int) [][]float64 {
 	return a
 }
 
+func maxEntry(a [][]float64) float64 {
+	m := 0.0
+	for _, row := range a {
+		for _, x := range row {
+			m = math.Max(m, math.Abs(x))
+		}
+	}
+	return m
+}
+
 var forms = []Form{{1, 1, 1}, {1, 1, -1}, {1, 1, 1, 1}, {1, 1, 1, -1}, {1, 1, 1, 1, -1}}
 
 func TestFormReflection(t *testing.T) {
@@ -139,8 +149,13 @@ func TestCartanDieudonne(t *testing.T) {
 	r := rand.New(rand.NewSource(3))
 	for _, b := range forms {
 		n := len(b)
-		for trial := range 500 {
+		tested := 0
+		for trial := range 1000 {
 			a := randElement(r, b, 1+trial%(2*n))
+			if maxEntry(a) > 30 {
+				continue // keep the rounding errors small
+			}
+			tested++
 			vs := b.Decompose(a, 1e-9)
 			if len(vs) > n {
 				t.Fatalf("%v: %d reflections", b, len(vs))
@@ -149,9 +164,12 @@ func TestCartanDieudonne(t *testing.T) {
 			for _, v := range vs {
 				p = mul(p, b.Reflection(v))
 			}
-			if !near(p, a, 1e-8) {
+			if !near(p, a, 1e-9) {
 				t.Fatalf("%v: the product of the reflections is not A", b)
 			}
+		}
+		if tested < 300 {
+			t.Fatalf("%v: only %d elements tested", b, tested)
 		}
 		minus := identity(n) // -I needs n reflections
 		for i := range minus {
