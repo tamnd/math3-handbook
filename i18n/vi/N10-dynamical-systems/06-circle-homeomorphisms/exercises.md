@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N10-dynamical-systems/06-circle-homeomorphisms/exercises.md
-source_hash: ""
+source_hash: "04ab97bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Cho $p > 0$ và $Q$ liên tục có chu kỳ $T > 0$, và cho $F$ là ánh xạ 
 Cho $\rho = \sqrt2 - 1 = [0; 2, 2, 2, \ldots]$, với các mẫu số của phân số hội tụ $1, 2, 5, 12, \ldots$.
 
 1. Tính $\| \rho \|$, $\| 2\rho \|$ và $\| 5\rho \|$ tới bốn chữ số.
-2. Với $2 \le N \le 7$, liệt kê độ dài của các cung bị cắt ra bởi $j\rho \bmod 1$, $0 \le j < N$. Kiểm tra @prop:rotn-three-distance, và kiểm tra rằng độ dài ngắn nhất là $\| q\rho \|$ với $q_k$ lớn nhất nhỏ hơn $N$.
+2. Với $2 \le N \le 7$, liệt kê độ dài của các cung bị cắt ra bởi $j\rho \bmod 1$, $0 \le j < N$. Kiểm tra @prop:rotn-three-distance, và kiểm tra rằng độ dài ngắn nhất là $\| q\rho \|$ với $q_k < N$ lớn nhất.
 3. Chứng minh rằng $0.2426 = \| \rho \| - \| 2\rho \|$ và $\| 5\rho \| = \| \rho \| - 2 \| 2\rho \|$. Giải thích đồng nhất thức thứ hai bằng hệ thức truy hồi $q_2 = 2q_1 + q_0$ và dấu của $q_k \rho - p_k$ trong @prop:rotn-closest-returns.
 :::
 
@@ -142,5 +142,5 @@ Bài báo của Arnold về các mẫu số nhỏ và các ánh xạ của đư�
 
 1. Tìm hình vẽ các miền trong mặt phẳng tham số nơi số quay hữu tỉ. Arnold nói gì về hình dạng của chúng gần $\varepsilon = 0$?
 2. Tìm điều kiện về số quay mà dưới đó ông chứng minh rằng một ánh xạ giải tích gần một phép quay thì liên hợp giải tích với phép quay đó. Liên hệ điều kiện này với các liên phân số của @sec:rotn-link-t1.
-3. Arnold cũng chứng minh rằng với $\varepsilon$ nhỏ, hầu hết các $\omega$ cho một số quay vô tỉ. "Hầu hết" theo nghĩa nào?
+3. Arnold cũng chứng minh rằng với $\varepsilon$ nhỏ, hầu hết các $\omega$ cho một số quay vô tỉ. “Hầu hết” theo nghĩa nào?
 :::

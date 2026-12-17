@@ -1,7 +1,7 @@
 ---
 title: Số quay
 source: content/N10-dynamical-systems/06-circle-homeomorphisms/02-rotn-rotation-number.md
-source_hash: ""
+source_hash: "049d3813"
 translator: agent
 reviewed_by: ""
 ---

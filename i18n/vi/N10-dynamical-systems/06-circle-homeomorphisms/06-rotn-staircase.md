@@ -1,7 +1,7 @@
 ---
 title: Các họ ánh xạ và cầu thang quỷ
 source: content/N10-dynamical-systems/06-circle-homeomorphisms/06-rotn-staircase.md
-source_hash: ""
+source_hash: "7a7d080e"
 translator: agent
 reviewed_by: ""
 ---
