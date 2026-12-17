@@ -1,7 +1,7 @@
 ---
 title: "Các điểm cân bằng hút"
 source: content/N4-ordinary-differential-equations/09-linearization/03-lzn-attracting.md
-source_hash: ""
+source_hash: "f0277ccd"
 translator: agent
 reviewed_by: ""
 ---

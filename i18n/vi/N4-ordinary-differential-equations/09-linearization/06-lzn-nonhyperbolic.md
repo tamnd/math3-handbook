@@ -1,7 +1,7 @@
 ---
 title: "Khi tuyến tính hóa thất bại"
 source: content/N4-ordinary-differential-equations/09-linearization/06-lzn-nonhyperbolic.md
-source_hash: ""
+source_hash: "5f8bf405"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/N4-ordinary-differential-equations/09-linearization/notes.md
-source_hash: ""
+source_hash: "2a0b326c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Tiểu luận của Henri Poincaré về các đường cong xác định bởi một phương trình vi phân [@poincare1881a] nghiên cứu phương trình $\frac{dx}{X} = \frac{dy}{Y}$ trong mặt phẳng thông qua các điểm kỳ dị của nó, tức là các không điểm của $X$ và $Y$. Ông phân loại chúng theo các số hạng tuyến tính thành các loại mà ông gọi là cols, nœuds, foyers và centres, tức là điểm yên ngựa, điểm nút, điểm tiêu và tâm của chúng ta. Ông nhận xét rằng tại một tâm các số hạng tuyến tính không quyết định được, đó là vấn đề của @prop:lzn-center-fails. Luận án năm 1892 của A. M. Lyapunov, điểm xuất phát của Chương 10, đã chứng minh rằng dấu của phần thực của các trị riêng quyết định tính ổn định khi không có trị riêng nào có phần thực bằng $0$. Định lý đa tạp ổn định bắt nguồn từ J. Hadamard (1901) và O. Perron (1928), những người đã chứng minh nó bằng hai phương pháp của chương này. Hadamard di chuyển các đồ thị theo dòng, như trong @fig:lzn-graph-transform. Perron dùng một phương trình tích phân cho các nghiệm bị chặn, như trong chứng minh của @prop:lzn-planar-saddle.
 
-Định lý @thm:lzn-hartman-grobman được tìm ra độc lập bởi D. M. Grobman [@grobman1959] trong một ghi chú ngắn trên tạp chí Doklady và bởi Philip Hartman [@hartman1960]. Hartman chứng minh nó trước cho các ánh xạ gần một điểm bất động rồi sau đó cho các dòng, và @exr:lzn-hartman-paper đi theo bài báo của ông. Eberhard Hopf chứng minh định lý về sự ra đời của các quỹ đạo tuần hoàn năm 1942, cho các hệ với số chiều bất kỳ, sau các trường hợp phẳng của Poincaré và của A. A. Andronov. Bài báo của ông được dịch, kèm các ghi chú về những phát triển về sau, trong cuốn sách của Marsden và McCracken [@marsden1976].
+@thm:lzn-hartman-grobman được tìm ra độc lập bởi D. M. Grobman [@grobman1959] trong một ghi chú ngắn trên tạp chí Doklady và bởi Philip Hartman [@hartman1960]. Hartman chứng minh nó trước cho các ánh xạ gần một điểm bất động rồi sau đó cho các dòng, và @exr:lzn-hartman-paper đi theo bài báo của ông. Eberhard Hopf chứng minh định lý về sự ra đời của các quỹ đạo tuần hoàn năm 1942, cho các hệ với số chiều bất kỳ, sau các trường hợp phẳng của Poincaré và của A. A. Andronov. Bài báo của ông được dịch, kèm các ghi chú về những phát triển về sau, trong cuốn sách của Marsden và McCracken [@marsden1976].
 
 W. O. Kermack và A. G. McKendrick [@kermack1927] viết ra mô hình SIR năm 1927. Bài báo của họ cho phép các tốc độ phụ thuộc vào thời gian kể từ khi bị nhiễm. Trong trường hợp các tốc độ không đổi, nó chứng minh định lý ngưỡng. Một dịch bệnh chỉ lan rộng khi mật độ những người dễ nhiễm vượt quá $\gamma / \beta$. Khi đó nó để lại dưới ngưỡng khoảng chừng ấy người như số người đã ở trên ngưỡng. Họ so sánh mô hình với số ca tử vong trong trận dịch hạch ở Bombay năm 1905-06 (@exr:lzn-kermack-paper).
 

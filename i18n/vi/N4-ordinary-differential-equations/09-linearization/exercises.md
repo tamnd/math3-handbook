@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N4-ordinary-differential-equations/09-linearization/exercises.md
-source_hash: ""
+source_hash: "8c4926f3"
 translator: agent
 reviewed_by: ""
 ---

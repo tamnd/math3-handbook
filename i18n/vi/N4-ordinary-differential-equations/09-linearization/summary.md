@@ -1,12 +1,12 @@
 ---
 title: "Tóm tắt"
 source: content/N4-ordinary-differential-equations/09-linearization/summary.md
-source_hash: ""
+source_hash: "5895109e"
 translator: agent
 reviewed_by: ""
 ---
 
-- Một điểm cân bằng của $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ là một không điểm của $\mathbf{f}$ (@eq:lzn-system). Con lắc, hệ kẻ săn mồi - con mồi, hai loài cạnh tranh và mô hình SIR (@eq:lzn-sir) có các điểm cân bằng cô lập hoặc, với mô hình SIR, cả một đoạn thẳng các điểm cân bằng. Mô hình SIR có ngưỡng $\rho = \gamma/\beta$: số người đang nhiễm tăng đúng khi $S > \rho$ (@ex:lzn-sir).
+- Một điểm cân bằng của $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ là một không điểm của $\mathbf{f}$ (@eq:lzn-system). Con lắc, hệ kẻ săn mồi và con mồi, hai loài cạnh tranh và mô hình SIR (@eq:lzn-sir) có các điểm cân bằng cô lập hoặc, với mô hình SIR, cả một đoạn thẳng các điểm cân bằng. Mô hình SIR có ngưỡng $\rho = \gamma/\beta$: số người đang nhiễm tăng đúng khi $S > \rho$ (@ex:lzn-sir).
 - Tuyến tính hóa tại $\mathbf{p}$ là $\mathbf{y}' = A\mathbf{y}$ với ma trận Jacobi $A = D\mathbf{f}(\mathbf{p})$ (@def:lzn-linearization). Đạo hàm của ánh xạ thời gian $t$ tại $\mathbf{p}$ là $e^{tA}$ (@prop:lzn-flow-derivative), nhưng tự điều này không nói gì về $t \to \infty$.
 - Với mỗi $\varepsilon > 0$ có một tích trong mà trong đó $(A\mathbf{y}, \mathbf{y})_* \le (\alpha + \varepsilon)|\mathbf{y}|_*^2$, trong đó $\alpha$ là phần thực lớn nhất của một trị riêng (@lem:lzn-adapted). Chuẩn Euclid có thể tăng dọc theo các nghiệm dần tới $\mathbf{0}$ (@fig:lzn-adapted-norm).
 - Nếu mọi trị riêng của $A$ có phần thực âm, thì $\mathbf{p}$ hút các nghiệm ở gần với mọi tốc độ $\mu < -\alpha$ (@thm:lzn-attracting). Nếu mọi trị riêng có phần thực dương, các nghiệm ở gần rời đi (@prop:lzn-repelling).

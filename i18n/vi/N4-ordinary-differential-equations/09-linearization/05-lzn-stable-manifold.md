@@ -1,7 +1,7 @@
 ---
 title: "Đa tạp ổn định và đa tạp không ổn định"
 source: content/N4-ordinary-differential-equations/09-linearization/05-lzn-stable-manifold.md
-source_hash: ""
+source_hash: "3aab25e7"
 translator: agent
 reviewed_by: ""
 ---

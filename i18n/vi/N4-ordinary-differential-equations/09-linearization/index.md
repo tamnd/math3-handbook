@@ -1,7 +1,7 @@
 ---
 title: "Điểm cân bằng và tuyến tính hóa"
 source: content/N4-ordinary-differential-equations/09-linearization/index.md
-source_hash: ""
+source_hash: "7f5cced9"
 translator: agent
 reviewed_by: ""
 ---

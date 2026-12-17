@@ -1,7 +1,7 @@
 ---
 title: "Định lý Hartman-Grobman"
 source: content/N4-ordinary-differential-equations/09-linearization/04-lzn-hartman-grobman.md
-source_hash: ""
+source_hash: "abf1e948"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Trên $E^s$ mọi trị riêng của $A$ có phần thực âm, nên $e^{tA}\mat
 
 ## Liên hợp tô pô
 
-Khái niệm đúng của "trông giống" so sánh hai dòng gần hai điểm cân bằng, sai khác một phép đổi tọa độ liên tục.
+Khái niệm đúng của “trông giống” so sánh hai dòng gần hai điểm cân bằng, sai khác một phép đổi tọa độ liên tục.
 
 ::: definition def:lzn-conjugate (Liên hợp tô pô)
 Cho $\varphi_t$ là dòng của $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ và $\psi_t$ là dòng của $\mathbf{y}' = \mathbf{g}(\mathbf{y})$, với các điểm cân bằng $\mathbf{p}$ và $\mathbf{q}$. Một **liên hợp tô pô** gần $\mathbf{p}$ và $\mathbf{q}$ là một phép đồng phôi $\mathbf{h} \colon U \to V$ giữa các lân cận mở $U$ của $\mathbf{p}$ và $V$ của $\mathbf{q}$, với $\mathbf{h}(\mathbf{p}) = \mathbf{q}$, sao cho

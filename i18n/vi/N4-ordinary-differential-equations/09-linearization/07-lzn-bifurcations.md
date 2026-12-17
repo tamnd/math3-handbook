@@ -1,7 +1,7 @@
 ---
 title: "Rẽ nhánh của các điểm cân bằng"
 source: content/N4-ordinary-differential-equations/09-linearization/07-lzn-bifurcations.md
-source_hash: ""
+source_hash: "ce141a23"
 translator: agent
 reviewed_by: ""
 ---

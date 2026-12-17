@@ -1,7 +1,7 @@
 ---
 title: "Tuyến tính hóa"
 source: content/N4-ordinary-differential-equations/09-linearization/02-lzn-linearization.md
-source_hash: ""
+source_hash: "3c4aa47b"
 translator: agent
 reviewed_by: ""
 ---

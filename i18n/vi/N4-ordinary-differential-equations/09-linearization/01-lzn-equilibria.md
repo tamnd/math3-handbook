@@ -1,7 +1,7 @@
 ---
 title: "Điểm cân bằng của các hệ"
 source: content/N4-ordinary-differential-equations/09-linearization/01-lzn-equilibria.md
-source_hash: ""
+source_hash: "e1da7791"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N4-ordinary-differential-equations/09-linearization/solutions.md
-source_hash: ""
+source_hash: "79ab2537"
 translator: agent
 reviewed_by: ""
 ---
