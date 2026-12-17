@@ -3861,3 +3861,64 @@
   home: A5/04-separability-normality/06-sepn-primitive
   prerequisites: [primitive-element, separable-extension]
   mathlib: Field.exists_primitive_element
+- id: commutative-diagram
+  term:
+    en: commutative diagram
+    vi: biểu đồ giao hoán
+  forms:
+    en: [commutative diagrams]
+  home: A6/02-exact-sequences/01-exsq-diagrams
+  prerequisites: [module-homomorphism, exact-sequence]
+- id: five-lemma
+  term:
+    en: five lemma
+    vi: bổ đề năm
+  home: A6/02-exact-sequences/02-exsq-five
+  prerequisites: [commutative-diagram, exact-sequence]
+  mathlib: CategoryTheory.Abelian.isIso_of_epi_of_isIso_of_isIso_of_mono
+- id: snake-lemma
+  term:
+    en: snake lemma
+    vi: bổ đề con rắn
+  home: A6/02-exact-sequences/03-exsq-snake
+  prerequisites: [commutative-diagram, short-exact-sequence, quotient-module]
+  mathlib: CategoryTheory.ShortComplex.SnakeInput
+- id: connecting-homomorphism
+  term:
+    en: connecting homomorphism
+    vi: đồng cấu nối
+  forms:
+    en: [connecting homomorphisms]
+  home: A6/02-exact-sequences/03-exsq-snake
+  prerequisites: [snake-lemma]
+  mathlib: CategoryTheory.ShortComplex.SnakeInput.δ
+- id: module-extension
+  term:
+    en: extension of modules
+    vi: mở rộng môđun
+  forms:
+    en: [extensions of modules]
+  home: A6/02-exact-sequences/05-exsq-extensions
+  prerequisites: [short-exact-sequence, left-module]
+- id: index-of-map
+  term:
+    en: index of a map
+    vi: chỉ số của ánh xạ
+  home: A6/02-exact-sequences/06-exsq-index
+  prerequisites: [kernel, module-homomorphism]
+- id: chain-complex
+  term:
+    en: chain complex
+    vi: phức xích
+  forms:
+    en: [chain complexes]
+  home: A6/02-exact-sequences/07-exsq-homology
+  prerequisites: [module-homomorphism, exact-sequence]
+  mathlib: ChainComplex
+- id: homology-of-complex
+  term:
+    en: homology of a complex
+    vi: đồng điều của phức
+  home: A6/02-exact-sequences/07-exsq-homology
+  prerequisites: [chain-complex, quotient-module]
+  mathlib: HomologicalComplex.homology

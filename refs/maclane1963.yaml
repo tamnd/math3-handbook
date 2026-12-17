@@ -1,0 +1,10 @@
+key: maclane1963
+type: book
+authors: [Saunders Mac Lane]
+title: Homology
+publisher: Springer
+series: Die Grundlehren der mathematischen Wissenschaften 114
+year: 1963
+doi: 10.1007/978-3-642-62029-4
+open: false
+note: A classic text on homological algebra over rings. It treats exact sequences, diagram lemmas, extensions of modules and the groups Ext and Tor.

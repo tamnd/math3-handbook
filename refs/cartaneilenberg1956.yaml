@@ -1,0 +1,10 @@
+key: cartaneilenberg1956
+type: book
+authors: [Henri Cartan, Samuel Eilenberg]
+title: Homological Algebra
+publisher: Princeton University Press
+series: Princeton Mathematical Series 19
+year: 1956
+doi: 10.1515/9781400883844
+open: false
+note: The book that founded homological algebra as a subject. It defines derived functors of modules over any ring and proves the long exact sequences.

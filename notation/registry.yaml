@@ -2005,6 +2005,9 @@ symbols:
     meaning: the Hessian matrix of a function f at a point a
     concept: hessian-matrix
     volume: N2
+    local:
+      - scope: A6
+        meaning: the k-th homology of a chain complex C
   - latex: '\partial^{.}'
     meaning: the partial derivative of the multi-index alpha
     concept: multi-index
@@ -4108,3 +4111,8 @@ symbols:
     meaning: the slice category of a category C over an object X, as C/X
     concept: slice-category
     volume: F6
+  # A6 Modules, Chapter 2
+  - latex: 'i(.)'
+    meaning: the index of a map f, the order of its cokernel over the order of its kernel
+    concept: index-of-map
+    volume: A6
