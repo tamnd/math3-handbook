@@ -1,0 +1,12 @@
+key: sternberg1957
+type: article
+authors: [Shlomo Sternberg]
+title: Local contractions and a theorem of Poincaré
+journal: American Journal of Mathematics
+volume: 79
+number: 4
+year: 1957
+pages: 809-824
+doi: 10.2307/2372437
+open: false
+note: Proves that a smooth contraction near a fixed point whose eigenvalues satisfy no resonance relation is conjugate to its linear part by a smooth change of coordinates, the smooth form of a theorem of Poincaré.

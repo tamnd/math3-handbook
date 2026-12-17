@@ -1,0 +1,9 @@
+key: palis1982
+type: book
+authors: [Jacob Palis, Welington de Melo]
+title: "Geometric Theory of Dynamical Systems: An Introduction"
+publisher: Springer
+year: 1982
+doi: 10.1007/978-1-4612-5703-5
+open: false
+note: Chapter 2 proves the Hartman-Grobman theorem and the stable manifold theorem for a hyperbolic fixed point, and Chapter 4 treats Morse-Smale vector fields and their structural stability.

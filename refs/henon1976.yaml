@@ -1,0 +1,12 @@
+key: henon1976
+type: article
+authors: [Michel Hénon]
+title: A two-dimensional mapping with a strange attractor
+journal: Communications in Mathematical Physics
+volume: 50
+number: 1
+year: 1976
+pages: 69-77
+doi: 10.1007/BF01608556
+open: false
+note: Introduces the map (x, y) ↦ (1 + y - a x^2, b x) as a model of the Poincaré map of the Lorenz system, and studies its attractor for a = 1.4 and b = 0.3 by computation.

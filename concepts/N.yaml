@@ -5764,3 +5764,66 @@
   home: N6/03-lebesgue-measure/06-omeas-stieltjes
   prerequisites: [premeasure, increasing-function, lebesgue-measure]
   mathlib: StieltjesFunction.measure
+- id: hyperbolic-linear-map
+  term:
+    en: hyperbolic linear map
+    vi: ánh xạ tuyến tính hyperbolic
+  forms:
+    en: [hyperbolic linear maps]
+  home: N10/02-hartman-grobman/01-hgr-linear-maps
+  prerequisites: [eigenvalue, linear-map]
+  mathlib: none
+- id: stable-subspace
+  term:
+    en: stable subspace
+    vi: không gian con ổn định
+  forms:
+    en: [stable subspaces]
+  home: N10/02-hartman-grobman/01-hgr-linear-maps
+  prerequisites: [hyperbolic-linear-map, generalized-eigenspace]
+  mathlib: none
+- id: unstable-subspace
+  term:
+    en: unstable subspace
+    vi: không gian con không ổn định
+  forms:
+    en: [unstable subspaces]
+  home: N10/02-hartman-grobman/01-hgr-linear-maps
+  prerequisites: [hyperbolic-linear-map, generalized-eigenspace]
+  mathlib: none
+- id: hyperbolic-fixed-point
+  term:
+    en: hyperbolic fixed point
+    vi: điểm bất động hyperbolic
+  forms:
+    en: [hyperbolic fixed points]
+  home: N10/02-hartman-grobman/02-hgr-hyperbolic
+  prerequisites: [hyperbolic-linear-map, attracting-fixed-point]
+  mathlib: none
+- id: resonant-eigenvalues
+  term:
+    en: resonant eigenvalues
+    vi: giá trị riêng cộng hưởng
+  forms:
+    en: []
+  home: N10/02-hartman-grobman/05-hgr-not-smooth
+  prerequisites: [eigenvalue]
+  mathlib: none
+- id: hyperbolic-periodic-orbit
+  term:
+    en: hyperbolic periodic orbit
+    vi: quỹ đạo tuần hoàn hyperbolic
+  forms:
+    en: [hyperbolic periodic orbits]
+  home: N10/02-hartman-grobman/06-hgr-periodic-orbits
+  prerequisites: [floquet-multiplier, poincare-map, hyperbolic-fixed-point]
+  mathlib: none
+- id: koenigs-linearization
+  term:
+    en: Koenigs linearization
+    vi: tuyến tính hóa Koenigs
+  forms:
+    en: [Koenigs linearizations]
+  home: N10/02-hartman-grobman/07-hgr-koenigs
+  prerequisites: [attracting-fixed-point, conjugacy-of-maps]
+  mathlib: none

@@ -1,0 +1,5 @@
+title: Linearization and the Hartman-Grobman theorem
+budget: 28
+concepts: [hyperbolic-linear-map, stable-subspace, unstable-subspace, hyperbolic-fixed-point, resonant-eigenvalues, hyperbolic-periodic-orbit, koenigs-linearization]
+figures: [n10-hgr-opening, n10-hgr-linear-types, n10-hgr-adapted-norm, n10-hgr-cutoff, n10-hgr-conjugacy-grid, n10-hgr-time-one, n10-hgr-resonance, n10-hgr-cycle, n10-hgr-koenigs]
+sources: [koenigs1884, grobman1959, hartman1960, pugh1969, sternberg1957, henon1976, palis1982, teschl2012, devaney2003, mathlib2026]
