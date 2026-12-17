@@ -177,16 +177,20 @@ def slab(g):
     return np.array(V, float), np.array(T)
 
 
-def draw_mesh(scene, V, T, color="accent", edge=None, width=0.05, k=(0.3, 0.9), opacity=None, colors=None):
+def draw_mesh(scene, V, T, color="accent", edge=None, width=0.05, k=(0.3, 0.9), opacity=None, colors=None,
+              cull=False):
     """The triangles of the mesh on the scene, shaded by the light of the scene. With edge None each triangle gets an
     edge in its own fill colour, so that no gaps show between the triangles. colors, a list with one colour for each
-    triangle, overrides color."""
+    triangle, overrides color. With cull True, the mesh must be oriented outward and closed, and the triangles that
+    face away from the eye are left out: they are hidden in any case."""
     from mhb.figlib.tikz import tint
     for n, t in enumerate(T):
         if colors is not None:
             color = colors[n]
         q = V[t]
         n = np.cross(q[1] - q[0], q[2] - q[0])
+        if cull and n @ scene.cam.eye < 0:
+            continue
         ln = np.linalg.norm(n)
         s = abs(n @ scene.light) / ln if ln > 0 else 0.5
         fill = tint(color, k[1] - (k[1] - k[0]) * s)
