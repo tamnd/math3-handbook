@@ -499,3 +499,27 @@ The F6 front matter chose these words. The registry has no category theory conce
 | derived functor, derived category | hàm tử dẫn xuất, phạm trù dẫn xuất |
 | classifying topos, internal logic | topos phân loại, logic nội tại |
 | cardinal (number) | bản số |
+
+### 5.7 Modules (A6)
+
+The A6 front matter chose these words. They are not registry concepts. When the A6 chapters make some of them registry concepts, the registry term rules.
+
+| English | Vietnamese |
+|---|---|
+| chase (a diagram) | săn biểu đồ, as in F6 |
+| right exact, left exact | khớp phải, khớp trái |
+| free resolution, projective resolution | giải thức tự do, giải thức xạ ảnh |
+| Smith normal form, Hermite normal form | dạng chuẩn Smith, dạng chuẩn Hermite |
+| invariant factor, elementary divisor | nhân tử bất biến, ước sơ cấp |
+| socle | đế |
+| localization | phép địa phương hóa |
+| critical group | nhóm tới hạn |
+| Prüfer group | nhóm Prüfer |
+| tensor-Hom adjunction | phép liên hợp tensor-Hom |
+| Brauer group, quaternion algebra | nhóm Brauer, đại số quaternion |
+| cyclic algebra, crossed product | đại số cyclic, tích chéo |
+| double centralizer theorem | định lý tâm hóa tử kép |
+| Jacobson density theorem | định lý trù mật của Jacobson |
+| Frobenius reciprocity, induced representation | luật thuận nghịch Frobenius, biểu diễn cảm sinh |
+| polynomial identity | đồng nhất thức đa thức |
+| universal enveloping algebra, highest weight | đại số bao phổ dụng, trọng số cao nhất |

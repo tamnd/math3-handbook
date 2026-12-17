@@ -1,0 +1,27 @@
+code: A6
+title: "Môđun"
+slug: modules
+level: undergraduate
+year: 3
+budget: 400
+prerequisites: [A2, A4]
+lean_lib: A6
+chapters:
+  - 01-modules-over-rings
+  - 02-exact-sequences
+  - 03-projective-modules
+  - 04-pid-modules-at-work
+  - 05-tensor-products
+  - 06-hom-adjunction
+  - 07-injective-flat
+  - 08-tensor-algebras
+  - 09-length-krull-schmidt
+  - 10-semisimple-modules
+  - 11-artin-wedderburn
+  - 12-jacobson-radical
+  - 13-central-simple-algebras
+  - 14-morita-equivalence
+source: content/A6-modules/volume.yaml
+source_hash: "030e073b"
+translator: agent
+reviewed_by: ""
