@@ -2897,3 +2897,104 @@
     vi: []
   home: G2/11-disc-half-plane/06-pdh-tilings
   prerequisites: [regular-polygon, triangle-defect, hyperbolic-area]
+
+# G3 Curves and Surfaces, Chapter 10: Triangulations, the Euler characteristic and the global Gauss-Bonnet theorem.
+- id: regular-region
+  term:
+    en: regular region
+    vi: miền chính quy
+  forms:
+    en: [regular regions]
+    vi: [các miền chính quy]
+  home: G3/10-global-gauss-bonnet/01-ggb-triangulations
+  prerequisites: [regular-surface, compact-set, simple-closed-curve]
+- id: triangulation-of-surface
+  term:
+    en: triangulation
+    vi: phép tam giác phân
+  forms:
+    en: [triangulations, triangulation of a surface]
+    vi: [tam giác phân]
+  home: G3/10-global-gauss-bonnet/01-ggb-triangulations
+  prerequisites: [regular-region]
+- id: euler-characteristic
+  term:
+    en: Euler characteristic
+    vi: đặc trưng Euler
+  forms:
+    en: [Euler characteristics, Euler number]
+    vi: []
+  home: G3/10-global-gauss-bonnet/02-ggb-euler-characteristic
+  prerequisites: [triangulation-of-surface]
+- id: global-gauss-bonnet-theorem
+  term:
+    en: global Gauss-Bonnet theorem
+    vi: định lý Gauss-Bonnet toàn cục
+  forms:
+    en: [Gauss-Bonnet theorem]
+    vi: [định lý Gauss-Bonnet]
+  home: G3/10-global-gauss-bonnet/03-ggb-theorem
+  prerequisites: [euler-characteristic, total-gauss-curvature, orientable-surface]
+- id: handle-of-surface
+  term:
+    en: handle
+    vi: quai
+  forms:
+    en: [handles]
+    vi: [các quai]
+  home: G3/10-global-gauss-bonnet/05-ggb-genus
+  prerequisites: [regular-region, surface-diffeomorphism]
+- id: genus-of-surface
+  term:
+    en: genus
+    vi: giống
+  forms:
+    en: [genus of a surface]
+    vi: [giống của mặt]
+  home: G3/10-global-gauss-bonnet/05-ggb-genus
+  prerequisites: [handle-of-surface, euler-characteristic]
+- id: classification-of-surfaces
+  term:
+    en: classification of compact surfaces
+    vi: định lý phân loại mặt compact
+  forms:
+    en: [classification of surfaces]
+    vi: []
+  home: G3/10-global-gauss-bonnet/05-ggb-genus
+  prerequisites: [genus-of-surface, surface-diffeomorphism]
+- id: index-of-vector-field
+  term:
+    en: index
+    vi: chỉ số
+  forms:
+    en: [index of a zero, index of a vector field, indices]
+    vi: [chỉ số của trường vectơ]
+  home: G3/10-global-gauss-bonnet/06-ggb-poincare-hopf
+  prerequisites: [vector-field, winding-number, tangent-plane-surface]
+- id: poincare-hopf-theorem
+  term:
+    en: Poincaré-Hopf theorem
+    vi: định lý Poincaré-Hopf
+  forms:
+    en: [theorem of Poincaré and Hopf]
+    vi: []
+  home: G3/10-global-gauss-bonnet/06-ggb-poincare-hopf
+  prerequisites: [index-of-vector-field, euler-characteristic]
+- id: hairy-ball-theorem
+  term:
+    en: hairy ball theorem
+    vi: định lý quả cầu lông
+  forms:
+    en: []
+    vi: []
+  home: G3/10-global-gauss-bonnet/06-ggb-poincare-hopf
+  prerequisites: [poincare-hopf-theorem]
+- id: descartes-angle-defect-theorem
+  term:
+    en: Descartes's theorem
+    vi: định lý Descartes về khuyết góc
+  forms:
+    en: [Descartes's theorem on angle defects]
+    vi: []
+  home: G3/10-global-gauss-bonnet/07-ggb-discrete
+  prerequisites: [angle-defect, euler-characteristic]

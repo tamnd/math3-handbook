@@ -7,7 +7,7 @@ The local Gauss-Bonnet theorem holds for a simple region: a region with one boun
 ## Regular regions
 
 ::: definition def:ggb-regular-region (Regular region)
-A **regular region** of $S$ is a compact set $R \subseteq S$ whose boundary in $S$ is the union of finitely many disjoint simple closed curves, each a curvilinear polygon (@def:lgb-curvilinear-polygon). The boundary may be empty.
+A **regular region** of $S$ is a [[compact-set|compact set]] $R \subseteq S$ whose boundary in $S$ is the union of finitely many disjoint simple closed curves, each a curvilinear polygon (@def:lgb-curvilinear-polygon). The boundary may be empty.
 :::
 
 A compact surface is a regular region with an empty boundary. A simple region is a regular region with one boundary curve. A closed band between two latitudes of a sphere is a regular region with two boundary curves, and so is a torus with two small discs removed. A closed half plane is not a regular region, since it is not compact. Neither is the closed upper hemisphere with its north pole removed: it is not compact, and its boundary has a point that is not on a curve.
