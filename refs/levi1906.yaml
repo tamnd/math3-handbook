@@ -1,0 +1,10 @@
+key: levi1906
+type: article
+authors: [Beppo Levi]
+title: Sopra l'integrazione delle serie
+venue: Rendiconti del Reale Istituto Lombardo di Scienze e Lettere
+volume: "39"
+pages: 775-780
+year: 1906
+open: false
+note: In Italian. Proves that the integral of a series of nonnegative functions is the series of the integrals, the monotone convergence theorem for the Lebesgue integral.

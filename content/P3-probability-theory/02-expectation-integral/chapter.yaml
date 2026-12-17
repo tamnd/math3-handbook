@@ -1,0 +1,5 @@
+title: Expectation as an integral and the convergence theorems
+budget: 26
+concepts: [convergence-in-mean, lyapunov-inequality, de-la-vallee-poussin-criterion, scheffe-lemma, change-of-probability]
+figures: [p3-pexp-opening, p3-pexp-two-ways, p3-pexp-tail-formula, p3-pexp-lyapunov, p3-pexp-ui, p3-pexp-vallee-poussin, p3-pexp-modes, p3-pexp-typewriter, p3-pexp-tilt]
+sources: [lebesgue1904, levi1906, vallee1915, lyapunov1901, scheffe1947, kolmogorov1933, durrett2019, williams1991, billingsley1995, mathlib2026]

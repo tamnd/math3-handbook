@@ -1,0 +1,10 @@
+key: scheffe1947
+type: article
+authors: [Henry Scheffé]
+title: A useful convergence theorem for probability distributions
+venue: The Annals of Mathematical Statistics
+volume: "18"
+pages: 434-438
+year: 1947
+open: true
+note: Proves that if probability densities converge almost everywhere to a probability density, then the integrals of the densities over each set converge, uniformly over the sets.

@@ -2140,3 +2140,39 @@
     en: [singular continuous laws, singular continuous distribution]
   home: P3/01-measure-foundations/05-pspace-line
   prerequisites: [distribution, distribution-function, density]
+- id: convergence-in-mean
+  term:
+    en: convergence in mean
+    vi: hội tụ theo trung bình
+  forms:
+    en: [converges in mean, convergence in L^p, convergence in mean of order p]
+  home: P3/02-expectation-integral/06-pexp-modes
+  prerequisites: [expectation, convergence-in-probability]
+- id: lyapunov-inequality
+  term:
+    en: Lyapunov's inequality
+    vi: bất đẳng thức Lyapunov
+  home: P3/02-expectation-integral/02-pexp-inequalities
+  prerequisites: [moment, expectation]
+- id: de-la-vallee-poussin-criterion
+  term:
+    en: de la Vallée-Poussin criterion
+    vi: tiêu chuẩn de la Vallée-Poussin
+  forms:
+    en: [criterion of de la Vallée-Poussin]
+  home: P3/02-expectation-integral/04-pexp-ui
+  prerequisites: [expectation, convex-function]
+- id: scheffe-lemma
+  term:
+    en: Scheffé's lemma
+    vi: bổ đề Scheffé
+  home: P3/02-expectation-integral/05-pexp-vitali
+  prerequisites: [density, total-variation-distance, almost-sure-convergence]
+- id: change-of-probability
+  term:
+    en: change of probability
+    vi: phép đổi xác suất
+  forms:
+    en: [changes of probability]
+  home: P3/02-expectation-integral/07-pexp-change-measure
+  prerequisites: [probability-space, expectation, density]

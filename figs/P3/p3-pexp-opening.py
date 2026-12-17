@@ -39,7 +39,7 @@ def opening(a, b):
         a.region([(0, 0), (w, 0), (w, n), (0, n)], color="accent", k=k)
         a.label((w, n), f"X_{n}", pos="right", size="footnotesize")
     a.caption = r"$X_n$ on $(0, 1)$, area $1$"
-    b.axes(0, NMAX, 0, 1.6, xlabel="n", ylabel="", xticks=[100, 200, 300, 400], yticks=[0.5, 1, 1.5],
+    b.axes(0, 440, 0, 1.6, xlabel="n", ylabel="", xticks=[100, 200, 300, 400], yticks=[0.5, 1, 1.5],
            origin=(0, 0), over=0.06)
     b.helper((0, 1), (NMAX, 1))
     b.curve([(n + 1, m) for n, m in enumerate(mean)], color="accent", width=0.6)

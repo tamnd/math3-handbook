@@ -29,7 +29,7 @@ def factor(c):
         c.polygon([(0, y - 0.5), (2.2, y - 0.5), (2.2, y + 0.5), (0, y + 0.5)], fill=fill, color="ink", width=0.4)
         c.text((1.1, y), f"$X = {v}$", size="footnotesize")
         c.point((5, y))
-        c.label((5, y), str(v), pos="left", size="footnotesize", gap=4)
+        c.label((5, y), str(v), pos="above left", size="footnotesize", gap=2)
         c.arrow((2.3, y), (4.85, y), width=0.5)
         c.arrow((5.15, y), (7.85, V_POS[G[v]]), width=0.5)
     c.text((1.1, 3.3), r"$\Omega$")
