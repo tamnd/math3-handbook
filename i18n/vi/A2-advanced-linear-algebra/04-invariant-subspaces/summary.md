@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/summary.md
-source_hash: "d7315923"
+source_hash: "30b179b1"
 translator: agent
 reviewed_by: ""
 ---

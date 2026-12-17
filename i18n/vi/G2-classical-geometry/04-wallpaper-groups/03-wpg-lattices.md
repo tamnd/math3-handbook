@@ -1,7 +1,7 @@
 ---
 title: Lưới phẳng và giới hạn tinh thể học
 source: content/G2-classical-geometry/04-wallpaper-groups/03-wpg-lattices.md
-source_hash: "cce5e9fd"
+source_hash: "27775962"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,11 +48,11 @@ Cho $\mathbf{u}, \mathbf{v}$ là một cơ sở rút gọn của một lưới p
 
 | Kiểu | Cơ sở rút gọn | $H(\Lambda)$ |
 | --- | --- | --- |
-| xiên | $\lVert \mathbf{u} \rVert < \lVert \mathbf{v} \rVert$ và $0 < 2|\mathbf{u} \cdot \mathbf{v}| < \lVert \mathbf{u} \rVert^2$ | $C_2$ |
+| xiên | $\lVert \mathbf{u} \rVert < \lVert \mathbf{v} \rVert$ và $0 < 2\lvert \mathbf{u} \cdot \mathbf{v} \rvert < \lVert \mathbf{u} \rVert^2$ | $C_2$ |
 | chữ nhật | $\lVert \mathbf{u} \rVert < \lVert \mathbf{v} \rVert$ và $\mathbf{u} \cdot \mathbf{v} = 0$ | $D_2$ |
-| chữ nhật tâm | $\lVert \mathbf{u} \rVert < \lVert \mathbf{v} \rVert$ và $2|\mathbf{u} \cdot \mathbf{v}| = \lVert \mathbf{u} \rVert^2$, hoặc $\lVert \mathbf{u} \rVert = \lVert \mathbf{v} \rVert$ và $0 < 2|\mathbf{u} \cdot \mathbf{v}| < \lVert \mathbf{u} \rVert^2$ | $D_2$ |
+| chữ nhật tâm | $\lVert \mathbf{u} \rVert < \lVert \mathbf{v} \rVert$ và $2\lvert \mathbf{u} \cdot \mathbf{v} \rvert = \lVert \mathbf{u} \rVert^2$, hoặc $\lVert \mathbf{u} \rVert = \lVert \mathbf{v} \rVert$ và $0 < 2\lvert \mathbf{u} \cdot \mathbf{v} \rvert < \lVert \mathbf{u} \rVert^2$ | $D_2$ |
 | vuông | $\lVert \mathbf{u} \rVert = \lVert \mathbf{v} \rVert$ và $\mathbf{u} \cdot \mathbf{v} = 0$ | $D_4$ |
-| lục giác | $\lVert \mathbf{u} \rVert = \lVert \mathbf{v} \rVert$ và $2|\mathbf{u} \cdot \mathbf{v}| = \lVert \mathbf{u} \rVert^2$ | $D_6$ |
+| lục giác | $\lVert \mathbf{u} \rVert = \lVert \mathbf{v} \rVert$ và $2\lvert \mathbf{u} \cdot \mathbf{v} \rvert = \lVert \mathbf{u} \rVert^2$ | $D_6$ |
 
 Trong trường hợp chữ nhật, $\Lambda$ có một cơ sở gồm các vectơ nằm trên các gương của $H(\Lambda)$. Trong trường hợp chữ nhật tâm, các vectơ của $\Lambda$ nằm trên các gương chỉ sinh ra một nhóm con chỉ số $2$.
 :::
