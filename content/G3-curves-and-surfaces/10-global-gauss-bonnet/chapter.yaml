@@ -2,4 +2,4 @@ title: "Triangulations, the Euler characteristic and the global Gauss-Bonnet the
 budget: 32
 concepts: [regular-region, triangulation-of-surface, euler-characteristic, global-gauss-bonnet-theorem, handle-of-surface, genus-of-surface, classification-of-surfaces, index-of-vector-field, poincare-hopf-theorem, hairy-ball-theorem, descartes-angle-defect-theorem]
 figures: [g3-ggb-opening, g3-ggb-triangulation, g3-ggb-seven-vertex, g3-ggb-refinement, g3-ggb-proof, g3-ggb-genus, g3-ggb-indices, g3-ggb-sphere-field, g3-ggb-torus-field, g3-ggb-descartes, g3-ggb-mesh-check]
-sources: [euler1758, legendre1794, bonnet1848, mobius1865, poincare1885, rado1925, hopf1927, federico1982, richeson2008, docarmo2016, pressley2010, mathlib2026]
+sources: [euler1758, legendre1794, bonnet1848, mobius1863, poincare1885, rado1925, hopf1927, federico1982, richeson2008, docarmo2016, pressley2010, mathlib2026, samelson1969]

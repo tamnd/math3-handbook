@@ -47,7 +47,7 @@ The counts of the voxel surfaces in @sec:ggb-discrete show the same law for mesh
 
 ## The classification
 
-Is every compact surface a sphere with handles? Yes. The theorem was found in the nineteenth century, by Möbius [@mobius1865] among others, and its first complete proofs use the triangulations of Radó. We state it, and the proof is in Volume G5.
+Is every compact surface a sphere with handles? Yes. The theorem was found in the nineteenth century, by Möbius [@mobius1863] among others, and its first complete proofs use the triangulations of Radó. We state it, and the proof is in Volume G5.
 
 ::: theorem thm:ggb-classification (Classification of compact surfaces)
 Every compact connected surface in $\mathbb{R}^3$ has a genus $g \ge 0$. Two compact connected surfaces in $\mathbb{R}^3$ are diffeomorphic if and only if they have the same genus, and so if and only if they have the same Euler characteristic.
@@ -82,7 +82,7 @@ By @eq:ggb-half-curvature both sides of this inequality are $2\pi$, which is imp
 :::
 
 ::: example ex:ggb-genus-worked (A worked example: curvature of a surface of genus 2)
-Let $S$ be a surface of genus $2$, as the third surface of @fig:ggb-genus. Then $\chi(S) = 2 - 4 = -2$, and @thm:ggb-gauss-bonnet gives $\iint_S K\,dA = -4\pi$, whatever the shape of $S$. The surface has points with $K > 0$ (@thm:gcv-compact-elliptic). Let $A \ge 0$ be the integral of $K$ over the part where $K > 0$. Then the integral of $K$ over the part where $K < 0$ is $-4\pi - A$, so it is at most $-4\pi$. @exr:ggb-genus-two-total shows that $A \ge 4\pi$, and then the part where $K < 0$ has a total of at most $-8\pi$.
+Let $S$ be a surface of genus $2$, as the third surface of @fig:ggb-genus. Then $\chi(S) = 2 - 4 = -2$, and @thm:ggb-gauss-bonnet gives $\iint_S K\,dA = -4\pi$, whatever the shape of $S$. The surface has points with $K > 0$ (@thm:gcv-compact-elliptic). Let $A \ge 0$ be the integral of $K$ over the part where $K > 0$. Then the integral of $K$ over the part where $K < 0$ is $-4\pi - A$, so it is at most $-4\pi$. In fact $A \ge 4\pi$, as @exr:ggb-genus-two-total explains, and then the part where $K < 0$ has a total of at most $-8\pi$.
 :::
 
 ::: pitfall pit:ggb-genus-holes

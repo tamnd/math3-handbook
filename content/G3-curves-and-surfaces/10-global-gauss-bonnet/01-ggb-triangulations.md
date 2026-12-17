@@ -46,7 +46,7 @@ The same projection works for each convex polyhedron with triangular faces, and 
 
 The torus. Let $\mathbf{x}(u, v) = \big( (a + r\cos v)\cos u, \ (a + r\cos v)\sin u, \ r\sin v \big)$ be the torus of revolution with $0 < r < a$. The map $\mathbf{x}$ has the period $2\pi$ in $u$ and in $v$. Cut the square $[0, 2\pi]^2$ into $m \times n$ small rectangles, with $m, n \ge 3$, and each rectangle into two triangles by a diagonal. The images form a triangulation of the torus, shown in @fig:ggb-triangulation. Each grid point of the square gives one vertex, but the points on the right side are the points on the left side, and those on the top are those on the bottom. So
 $$ V = mn , \qquad E = 3mn , \qquad F = 2mn , $$
-since each rectangle contributes its lower edge, its left edge and its diagonal, and two triangles. The condition $m, n \ge 3$ is needed for condition 2: with $m = 2$, two triangles would meet in two edges.
+since each rectangle contributes its lower edge, its left edge and its diagonal, and two triangles. The condition $m, n \ge 3$ is needed for condition 2: with $m = 2$, the two lower edges of the rectangles in a row join the same two vertices, and @exr:ggb-torus-grid shows that condition 2 does not allow this.
 
 ::: figure fig:ggb-triangulation {fig=g3-ggb-triangulation width=0.9}
 Left: the square $[0, 2\pi]^2$ cut into $6 \times 4$ rectangles and $48$ triangles, with the left and the right side marked as the same, and the bottom and the top. Right: the image of the triangles on the torus of revolution. The marked triangle and its three neighbours are the same in both panels.
