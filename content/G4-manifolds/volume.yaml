@@ -1,0 +1,21 @@
+code: G4
+title: Manifolds
+slug: manifolds
+level: undergraduate
+year: 3
+budget: 500
+prerequisites: [G1, A2, N2]
+lean_lib: G4
+chapters:
+  - 01-smooth-manifolds
+  - 02-tangent-spaces
+  - 03-submersions-immersions
+  - 04-partitions-whitney
+  - 05-vector-fields-flows
+  - 06-vector-bundles
+  - 07-tensors-lie-derivative
+  - 08-differential-forms
+  - 09-integration-stokes
+  - 10-de-rham
+  - 11-frobenius
+  - 12-lie-groups
