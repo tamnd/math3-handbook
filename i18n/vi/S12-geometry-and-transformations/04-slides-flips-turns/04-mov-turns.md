@@ -1,7 +1,7 @@
 ---
 title: Phép quay
 source: content/S12-geometry-and-transformations/04-slides-flips-turns/04-mov-turns.md
-source_hash: "642b1a16"
+source_hash: "5fc58dc9"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Trong @fig:mov-turn-def, phép quay một góc $70^\circ$ biến $P$ thành $P'$
 Phép quay tâm $O$ góc $70^\circ$. Các đoạn thẳng $OP$ và $OP'$ có cùng độ dài, và góc từ $OP$ đến $OP'$, ngược chiều kim đồng hồ, bằng $70^\circ$.
 :::
 
-Ba phép quay có tên riêng. Phép quay một phần tư vòng là phép quay một góc vuông, $90^\circ$. Phép quay nửa vòng là phép quay một góc $180^\circ$. Phép quay một góc $360^\circ$ là [[full-turn|một vòng]], và nó đưa mọi điểm trở về chỗ ban đầu. Một phép quay $90^\circ$ theo chiều kim đồng hồ đưa mỗi điểm tới cùng chỗ mà một phép quay $270^\circ$ ngược chiều kim đồng hồ đưa nó tới. Vì vậy ta không cần chiều thứ hai.
+Ba phép quay có tên riêng. Phép quay một phần tư vòng là phép quay một góc vuông, $90^\circ$. **Phép quay nửa vòng** là phép quay một góc $180^\circ$. Phép quay một góc $360^\circ$ là [[full-turn|một vòng]], và nó đưa mọi điểm trở về chỗ ban đầu. Một phép quay $90^\circ$ theo chiều kim đồng hồ đưa mỗi điểm tới cùng chỗ mà một phép quay $270^\circ$ ngược chiều kim đồng hồ đưa nó tới. Vì vậy ta không cần chiều thứ hai.
 
 ## Phép quay nửa vòng quanh gốc tọa độ
 

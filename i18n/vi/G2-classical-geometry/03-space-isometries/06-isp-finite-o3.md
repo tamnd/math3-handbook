@@ -1,7 +1,7 @@
 ---
 title: Các nhóm hữu hạn gồm các phép đẳng cự
 source: content/G2-classical-geometry/03-space-isometries/06-isp-finite-o3.md
-source_hash: "9ea1660d"
+source_hash: "bb1c38bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Nếu $-I$ không thuộc $G$, đặt $\pi(g) = (\det g)\, g$. Ánh xạ này l�
 Với chiều ngược lại, $H \cup (-H)$ đóng với phép nhân, vì $-I$ giao hoán với mọi ma trận. Trong trường hợp 3, ánh xạ $k \mapsto k$ trên $H$ và $k \mapsto -k$ trên $K \setminus H$ là đồng cấu $k \mapsto \chi(k)\, k$, trong đó $\chi$ là đồng cấu $K \to K/H \cong \{\pm 1\}$. Ảnh của nó là $H \cup (-(K \setminus H))$, do đó là một nhóm.
 :::
 
-Ta viết $M(K, H)$ cho nhóm trong trường hợp 3, gọi là [nhóm hỗn hợp]{.idx} của $H$ trong $K$. Các cặp $(K, H)$ với $H$ có chỉ số $2$ đến từ @thm:isp-finite-so3. Các nhóm $C_{2n}$, $D_n$ và $D_{2n}$ có các nhóm con chỉ số $2$ là $C_n$, $C_n$ và $D_n$. Nhóm bát diện $\mathcal{O} \cong S_4$ có $\mathcal{T} \cong A_4$. Các nhóm $\mathcal{T}$ và $\mathcal{I}$ không có nhóm con chỉ số $2$. Một nhóm con chỉ số $2$ trong $A_4$ sẽ có cấp $6$, và $A_4$ không có nhóm con như vậy. Nhóm $A_5$ là nhóm đơn. Vậy các nhóm con hữu hạn của $O(3)$ thuộc các loại sau, sai khác phép liên hợp.
+Ta viết $M(K, H)$ cho nhóm trong trường hợp 3, gọi là **nhóm hỗn hợp** của $H$ trong $K$. Các cặp $(K, H)$ với $H$ có chỉ số $2$ đến từ @thm:isp-finite-so3. Các nhóm $C_{2n}$, $D_n$ và $D_{2n}$ có các nhóm con chỉ số $2$ là $C_n$, $C_n$ và $D_n$. Nhóm bát diện $\mathcal{O} \cong S_4$ có $\mathcal{T} \cong A_4$. Các nhóm $\mathcal{T}$ và $\mathcal{I}$ không có nhóm con chỉ số $2$. Một nhóm con chỉ số $2$ trong $A_4$ sẽ có cấp $6$, và $A_4$ không có nhóm con như vậy. Nhóm $A_5$ là nhóm đơn. Vậy các nhóm con hữu hạn của $O(3)$ thuộc các loại sau, sai khác phép liên hợp.
 
 | Kiểu | Các loại |
 |---|---|

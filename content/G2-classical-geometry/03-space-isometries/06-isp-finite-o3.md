@@ -34,7 +34,7 @@ If $-I$ is not in $G$, let $\pi(g) = (\det g)\, g$. This map is a homomorphism $
 For the converse, $H \cup (-H)$ is closed under products, since $-I$ commutes with each matrix. In case 3, the map $k \mapsto k$ on $H$ and $k \mapsto -k$ on $K \setminus H$ is the homomorphism $k \mapsto \chi(k)\, k$, where $\chi$ is the homomorphism $K \to K/H \cong \{\pm 1\}$. Its image is $H \cup (-(K \setminus H))$, which is therefore a group.
 :::
 
-We write $M(K, H)$ for the group of case 3, the [mixed group]{.idx} of $H$ in $K$. The pairs $(K, H)$ with $H$ of index $2$ come from @thm:isp-finite-so3. The groups $C_{2n}$, $D_n$ and $D_{2n}$ have the subgroups $C_n$, $C_n$ and $D_n$ of index $2$. The octahedral group $\mathcal{O} \cong S_4$ has $\mathcal{T} \cong A_4$. The groups $\mathcal{T}$ and $\mathcal{I}$ have no subgroup of index $2$. A subgroup of index $2$ in $A_4$ would have order $6$, and $A_4$ has none. The group $A_5$ is simple. So the finite subgroups of $O(3)$ fall into these types, up to conjugacy.
+We write $M(K, H)$ for the group of case 3, the **mixed group** of $H$ in $K$. The pairs $(K, H)$ with $H$ of index $2$ come from @thm:isp-finite-so3. The groups $C_{2n}$, $D_n$ and $D_{2n}$ have the subgroups $C_n$, $C_n$ and $D_n$ of index $2$. The octahedral group $\mathcal{O} \cong S_4$ has $\mathcal{T} \cong A_4$. The groups $\mathcal{T}$ and $\mathcal{I}$ have no subgroup of index $2$. A subgroup of index $2$ in $A_4$ would have order $6$, and $A_4$ has none. The group $A_5$ is simple. So the finite subgroups of $O(3)$ fall into these types, up to conjugacy.
 
 | Kind | Types |
 |---|---|

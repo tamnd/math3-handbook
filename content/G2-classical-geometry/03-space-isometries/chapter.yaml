@@ -1,5 +1,5 @@
 title: Isometries of space
 budget: 28
-concepts: [screw-motion, rotary-reflection, point-reflection, axis-of-rotation, regular-polyhedron, platonic-solid, schlafli-symbol, dual-polyhedron, tetrahedral-group, octahedral-group, icosahedral-group, pole-of-rotation]
+concepts: [screw-motion, rotary-reflection, point-reflection, axis-of-rotation, regular-polyhedron, platonic-solid, schlafli-symbol, dual-polyhedron, tetrahedral-group, octahedral-group, icosahedral-group, pole-of-rotation, mixed-group]
 figures: [g2-isp-opening, g2-isp-screw, g2-isp-euler, g2-isp-schlafli, g2-isp-duals, g2-isp-tetrahedron-axes, g2-isp-cube-diagonals, g2-isp-icosahedron-cubes, g2-isp-poles]
 sources: [heath1908, euler1776, rodrigues1840, chasles1830, schlafli1901, klein1884, coxeter1973, armstrong1988, weyl1952, mathlib2026]

@@ -19,7 +19,7 @@ In @fig:mov-turn-def the turn through $70^\circ$ takes $P$ to $P'$. The point $P
 The turn about $O$ through $70^\circ$. The segments $OP$ and $OP'$ have the same length, and the angle from $OP$ to $OP'$, counterclockwise, is $70^\circ$.
 :::
 
-Three turns have names. A quarter turn is a turn through a right angle, $90^\circ$. A half turn is a turn through $180^\circ$. A turn through $360^\circ$ is a [[full-turn|full turn]], and it brings every point back to where it started. A clockwise turn through $90^\circ$ lands each point where a counterclockwise turn through $270^\circ$ lands it. So we do not need a second direction.
+Three turns have names. A quarter turn is a turn through a right angle, $90^\circ$. A **half turn** is a turn through $180^\circ$. A turn through $360^\circ$ is a [[full-turn|full turn]], and it brings every point back to where it started. A clockwise turn through $90^\circ$ lands each point where a counterclockwise turn through $270^\circ$ lands it. So we do not need a second direction.
 
 ## The half turn about the origin
 

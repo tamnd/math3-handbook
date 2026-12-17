@@ -1,7 +1,7 @@
 ---
 title: Mặt bậc hai trong không gian
 source: content/G2-classical-geometry/06-conics-quadrics/05-cnq-quadrics.md
-source_hash: "da564428"
+source_hash: "11d14047"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Nếu $A$ có hạng $3$, ta được $\pm x^2 \pm y^2 \pm z^2 + k$. Sau khi đ�
 Các ký số trong bảng có thể đọc ra như trong chứng minh của @thm:cnq-affine-classification. Mười bảy cặp đều khác nhau, nên không có ánh xạ afin nào đưa một hàng về một hàng khác. Như trong mặt phẳng, một mặt bậc hai với một cặp ký số cho trước được đưa về hàng có cặp đó.
 :::
 
-Một mặt bậc hai được một ánh xạ afin đưa về hàng 1 là một **mặt ellipsoid**, về hàng 3 là một **mặt hyperboloid một tầng** và về hàng 4 là một **mặt hyperboloid hai tầng**. Một mặt được đưa về hàng 7 là một **mặt paraboloid eliptic**, và một mặt được đưa về hàng 8 là một **mặt paraboloid hyperbolic**. Đây là năm hàng có điểm thực và $\det \hat A \ne 0$, và @fig:cnq-quadrics cho thấy chúng. Các hàng khác là các mặt nón, các mặt trụ trên các cônic của @thm:cnq-affine-classification, và các cặp mặt phẳng.
+Một mặt bậc hai được một ánh xạ afin đưa về hàng 1 là một **mặt ellipsoid**, về hàng 3 là một **mặt hyperboloid một tầng** và về hàng 4 là một **mặt hyperboloid hai tầng**. Một mặt được đưa về hàng 7 là một **mặt paraboloid eliptic**, và một mặt được đưa về hàng 8 là một **mặt paraboloid hyperbolic**. Đây là năm hàng có điểm thực và $\det \hat A \ne 0$, và @fig:cnq-quadrics cho thấy chúng. Các hàng khác là các mặt nón, các mặt trụ trên các cônic của @thm:cnq-affine-classification, và các cặp mặt phẳng. Các hàng 9, 11 và 14 là **mặt trụ eliptic**, **mặt trụ hyperbolic** và **mặt trụ parabolic**.
 
 ::: figure fig:cnq-quadrics {fig=g2-cnq-quadrics width=1.0}
 Năm mặt bậc hai không suy biến có điểm thực, với một lưới các đường cong trên mỗi mặt. Hàng trên: một mặt ellipsoid, một mặt hyperboloid một tầng và một mặt hyperboloid hai tầng. Hàng dưới: một mặt paraboloid eliptic và một mặt paraboloid hyperbolic.

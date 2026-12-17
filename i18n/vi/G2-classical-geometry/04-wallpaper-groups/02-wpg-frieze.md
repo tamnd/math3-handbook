@@ -1,7 +1,7 @@
 ---
 title: Bảy nhóm diềm
 source: content/G2-classical-geometry/04-wallpaper-groups/02-wpg-frieze.md
-source_hash: "b82b7e6d"
+source_hash: "83c485bf"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,15 +43,15 @@ Mỗi nhóm diềm liên hợp qua một phép đồng dạng với đúng một
 ::: proof
 Sau phép liên hợp thứ nhất, $\Lambda = \mathbb{Z}(1, 0)$, và theo @prop:wpg-exact-sequence, $G$ được sinh bởi $\tau$ và, với mỗi ma trận của $G_0$, một phần tử có ma trận đó. Một phép liên hợp tiếp theo bởi một phép tịnh tiến $\tau_{\mathbf{c}}$ giữ nguyên $\tau$ và, theo @prop:ipl-conjugation, dời mỗi tâm, mỗi gương và mỗi trục trượt đi $\mathbf{c}$. Ta xét lần lượt năm nhóm điểm.
 
-$G_0 = \{I\}$: khi đó $G = \langle \tau \rangle$, nhóm nhảy lò cò.
+$G_0 = \{I\}$: khi đó $G = \langle \tau \rangle$, nhóm **nhảy lò cò**.
 
-$G_0 = \{I, -I\}$: $G$ có một phép quay nửa vòng. Dời tâm của nó về $O$. Khi đó $G$ được sinh bởi $\tau$ và $x \mapsto -x$, nhóm nhảy lò cò xoay.
+$G_0 = \{I, -I\}$: $G$ có một phép quay nửa vòng. Dời tâm của nó về $O$. Khi đó $G$ được sinh bởi $\tau$ và $x \mapsto -x$, nhóm **nhảy lò cò xoay**.
 
-$G_0 = \{I, S_{\pi/2}\}$: $G$ có một phép phản xạ qua một đường thẳng đứng. Dời đường thẳng này về trục $y$. Ta được nhóm đi ngang.
+$G_0 = \{I, S_{\pi/2}\}$: $G$ có một phép phản xạ qua một đường thẳng đứng. Dời đường thẳng này về trục $y$. Ta được nhóm **đi ngang**.
 
-$G_0 = \{I, S_0\}$: $G$ có một phép phản xạ hoặc một phép đối xứng trượt với trục nằm ngang, và nó có một phần tử $S_0 x + b$ với $b_1 = 0$ hoặc $b_1 = 1/2$. Dời trục về trục $x$, để $b_2 = 0$. Với $b_1 = 0$ đó là nhóm nhảy chụm, và với $b_1 = 1/2$ là nhóm bước.
+$G_0 = \{I, S_0\}$: $G$ có một phép phản xạ hoặc một phép đối xứng trượt với trục nằm ngang, và nó có một phần tử $S_0 x + b$ với $b_1 = 0$ hoặc $b_1 = 1/2$. Dời trục về trục $x$, để $b_2 = 0$. Với $b_1 = 0$ đó là nhóm **nhảy chụm**, và với $b_1 = 1/2$ là nhóm **bước**.
 
-$G_0 = V$: theo danh sách ở trên, $G$ có một phép phản xạ qua một đường thẳng đứng. Dời nó về trục $y$. Một phép tịnh tiến thẳng đứng giữ nguyên trục $y$, nên ta cũng có thể dời trục nằm ngang của các phần tử có ma trận $S_0$ về trục $x$. Như trước, $G$ chứa $x \mapsto S_0 x$ (nhóm nhảy chụm xoay) hoặc $x \mapsto S_0 x + (1/2, 0)$ (nhóm đi ngang xoay).
+$G_0 = V$: theo danh sách ở trên, $G$ có một phép phản xạ qua một đường thẳng đứng. Dời nó về trục $y$. Một phép tịnh tiến thẳng đứng giữ nguyên trục $y$, nên ta cũng có thể dời trục nằm ngang của các phần tử có ma trận $S_0$ về trục $x$. Như trước, $G$ chứa $x \mapsto S_0 x$ (nhóm **nhảy chụm xoay**) hoặc $x \mapsto S_0 x + (1/2, 0)$ (nhóm **đi ngang xoay**).
 
 Bảy nhóm này không liên hợp với nhau. Một phép đồng dạng $x \mapsto kQx + \mathbf{c}$ liên hợp các phần tuyến tính bởi $Q$, và nó biến phép phản xạ thành phép phản xạ và phép đối xứng trượt thành phép đối xứng trượt. Nó biến hướng của $\Lambda$ thành hướng của $\Lambda$ mới, nên nó giữ nguyên góc giữa một gương hoặc một trục trượt và các phép tịnh tiến. Nhóm điểm, cùng với hướng của các ma trận phản xạ của nó so với $\Lambda$, phân biệt mọi nhóm, trừ nhóm bước với nhóm nhảy chụm và nhóm đi ngang xoay với nhóm nhảy chụm xoay. Trong mỗi cặp này, nhóm thứ hai có một phép phản xạ qua một đường thẳng nằm ngang, còn nhóm thứ nhất không có.
 :::

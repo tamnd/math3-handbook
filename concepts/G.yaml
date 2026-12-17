@@ -944,6 +944,33 @@
     vi: []
   home: G2/06-conics-quadrics/05-cnq-quadrics
   prerequisites: [line, quadric]
+- id: elliptic-cylinder
+  term:
+    en: elliptic cylinder
+    vi: mặt trụ eliptic
+  forms:
+    en: [elliptic cylinders]
+    vi: []
+  home: G2/06-conics-quadrics/05-cnq-quadrics
+  prerequisites: [quadric]
+- id: hyperbolic-cylinder
+  term:
+    en: hyperbolic cylinder
+    vi: mặt trụ hyperbolic
+  forms:
+    en: [hyperbolic cylinders]
+    vi: []
+  home: G2/06-conics-quadrics/05-cnq-quadrics
+  prerequisites: [quadric]
+- id: parabolic-cylinder
+  term:
+    en: parabolic cylinder
+    vi: mặt trụ parabolic
+  forms:
+    en: [parabolic cylinders]
+    vi: []
+  home: G2/06-conics-quadrics/05-cnq-quadrics
+  prerequisites: [quadric]
 - id: pencil-of-conics
   term:
     en: pencil of conics
@@ -2267,6 +2294,15 @@
     vi: []
   home: G2/03-space-isometries/05-isp-finite-subgroups
   prerequisites: [axis-of-rotation, orbit, stabilizer]
+- id: mixed-group
+  term:
+    en: mixed group
+    vi: nhóm hỗn hợp
+  forms:
+    en: [mixed groups]
+    vi: []
+  home: G2/03-space-isometries/06-isp-finite-o3
+  prerequisites: [orthogonal-group, point-reflection]
 # G2 Classical Geometry, Chapter 4: Frieze groups and the seventeen wallpaper groups.
 - id: discrete-isometry-group
   term:
@@ -2304,6 +2340,69 @@
     vi: []
   home: G2/04-wallpaper-groups/02-wpg-frieze
   prerequisites: [discrete-isometry-group, translation-subgroup, point-group]
+- id: frieze-hop
+  term:
+    en: hop
+    vi: nhảy lò cò
+  forms:
+    en: []
+    vi: []
+  home: G2/04-wallpaper-groups/02-wpg-frieze
+  prerequisites: [frieze-group]
+- id: frieze-step
+  term:
+    en: step
+    vi: bước
+  forms:
+    en: []
+    vi: []
+  home: G2/04-wallpaper-groups/02-wpg-frieze
+  prerequisites: [frieze-group]
+- id: frieze-sidle
+  term:
+    en: sidle
+    vi: đi ngang
+  forms:
+    en: []
+    vi: []
+  home: G2/04-wallpaper-groups/02-wpg-frieze
+  prerequisites: [frieze-group]
+- id: frieze-spinning-hop
+  term:
+    en: spinning hop
+    vi: nhảy lò cò xoay
+  forms:
+    en: []
+    vi: []
+  home: G2/04-wallpaper-groups/02-wpg-frieze
+  prerequisites: [frieze-group]
+- id: frieze-spinning-sidle
+  term:
+    en: spinning sidle
+    vi: đi ngang xoay
+  forms:
+    en: []
+    vi: []
+  home: G2/04-wallpaper-groups/02-wpg-frieze
+  prerequisites: [frieze-group]
+- id: frieze-jump
+  term:
+    en: jump
+    vi: nhảy chụm
+  forms:
+    en: []
+    vi: []
+  home: G2/04-wallpaper-groups/02-wpg-frieze
+  prerequisites: [frieze-group]
+- id: frieze-spinning-jump
+  term:
+    en: spinning jump
+    vi: nhảy chụm xoay
+  forms:
+    en: []
+    vi: []
+  home: G2/04-wallpaper-groups/02-wpg-frieze
+  prerequisites: [frieze-group]
 - id: plane-lattice
   term:
     en: plane lattice
