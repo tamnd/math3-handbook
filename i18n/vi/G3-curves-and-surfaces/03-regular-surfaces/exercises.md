@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:rsf-ellipsoid {level=1}
-Cho $a, b, c > 0$ và cho $E$ là elipxoit $x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$.
+Cho $a, b, c > 0$ và cho $E$ là ellipsoid $x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$.
 
 1. Cho $\mathbf{x}(u, v) = (a\cos v\cos u, \ b\cos v\sin u, \ c\sin v)$ trên tập $U$ của @eq:rsf-spherical. Chứng tỏ rằng $\mathbf{x}_u \times \mathbf{x}_v = \cos v\,(bc\cos v\cos u, \ ac\cos v\sin u, \ ab\sin v)$, và nó khác $\mathbf{0}$ trên $U$.
 2. Cho $L(x, y, z) = (ax, by, cz)$. Chứng tỏ rằng $L \circ \mathbf{y}$ là một bản đồ của $E$ với mọi bản đồ $\mathbf{y}$ của $S^2$. Tìm hai bản đồ phủ $E$.

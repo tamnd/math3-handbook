@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:ffm-ellipsoid {level=1}
-Cho $a, b, c > 0$ và cho $\mathbf{x}(u, v) = (a\cos v\cos u, \ b\cos v\sin u, \ c\sin v)$ là bản đồ của elipxoit trong @exr:rsf-ellipsoid. Tìm $E$, $F$ và $G$. Với những $a$, $b$, $c$ nào thì $F = 0$ trên toàn bộ bản đồ?
+Cho $a, b, c > 0$ và cho $\mathbf{x}(u, v) = (a\cos v\cos u, \ b\cos v\sin u, \ c\sin v)$ là bản đồ của ellipsoid trong @exr:rsf-ellipsoid. Tìm $E$, $F$ và $G$. Với những $a$, $b$, $c$ nào thì $F = 0$ trên toàn bộ bản đồ?
 :::
 
 ::: exercise exr:ffm-loxodrome-length {level=1}

@@ -91,7 +91,7 @@ Cho $S_1$ và $S_2$ là các mặt được định hướng cắt nhau theo m�
 :::
 
 ::: exercise exr:gmap-ellipsoid-umbilics {level=3}
-Cho $S$ là elipxoit $F(x, y, z) = x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$ với $a > b > c > 0$ và pháp tuyến hướng ra ngoài $\mathbf{N} = \nabla F/\lVert \nabla F \rVert$.
+Cho $S$ là ellipsoid $F(x, y, z) = x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$ với $a > b > c > 0$ và pháp tuyến hướng ra ngoài $\mathbf{N} = \nabla F/\lVert \nabla F \rVert$.
 
 1. Cho $\boldsymbol{\alpha}$ là một đường cong trên $S$ với $\boldsymbol{\alpha}(0) = \mathbf{p}$ và $\boldsymbol{\alpha}'(0) = \mathbf{w}$. Lấy đạo hàm hai lần của $F(\boldsymbol{\alpha}(t)) = 1$, và chứng minh rằng $II_{\mathbf{p}}(\mathbf{w}) = -2Q(\mathbf{w})/\lVert \nabla F(\mathbf{p}) \rVert$ với $Q(\mathbf{w}) = w_1^2/a^2 + w_2^2/b^2 + w_3^2/c^2$.
 2. Chứng minh rằng $\mathbf{p}$ là một điểm rốn khi và chỉ khi $Q = \mu\,\lVert \mathbf{w} \rVert^2$ trên $T_{\mathbf{p}}S$ với một số $\mu$ nào đó. Dùng thương Rayleigh để chứng minh rằng khi đó $\mu = 1/b^2$.
@@ -124,7 +124,7 @@ Trong cuốn Développements de géométrie năm 1813 [@dupin1813], Dupin đưa 
 :::
 
 ::: exercise exr:gmap-ellipsoid-compute {level=2 compute=true}
-Dùng `Ellipsoid` và `Principal` của gói `examples/G3/surface` cho elipxoit với các bán trục $a = 3$, $b = 2$, $c = 1$. Lấy $400 \times 200$ trung điểm của một lưới trên $(0, 2\pi) \times (-\pi/2, \pi/2)$ và bước $h = 10^{-4}$.
+Dùng `Ellipsoid` và `Principal` của gói `examples/G3/surface` cho ellipsoid với các bán trục $a = 3$, $b = 2$, $c = 1$. Lấy $400 \times 200$ trung điểm của một lưới trên $(0, 2\pi) \times (-\pi/2, \pi/2)$ và bước $h = 10^{-4}$.
 
 1. So sánh $k_1 k_2$ với $K = 1/\big(a^2b^2c^2\,(x^2/a^4 + y^2/b^4 + z^2/c^4)^2\big)$ tại mọi điểm lưới. Chương 6 chứng minh công thức này.
 2. Tìm điểm lưới mà tại đó $k_1 - k_2$ nhỏ nhất, và so sánh nó với các điểm rốn của @exr:gmap-ellipsoid-umbilics.

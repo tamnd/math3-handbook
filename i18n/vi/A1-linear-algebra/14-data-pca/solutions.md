@@ -147,7 +147,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pca-history
-1. Elipxoit đó là elipxoit hiệp phương sai $\mathbf{x}^{\mathsf T}S^{-1}\mathbf{x} = 1$ của @sec:covariance, hoặc một bội của nó, với tâm tại trung bình; các trục của nó nằm dọc theo $\mathbf{w}_1$, $\mathbf{w}_2$, $\mathbf{w}_3$. Theo @thm:best-subspace với $k = 2$, mặt phẳng tốt nhất đi qua trung bình được sinh bởi $\mathbf{w}_1$ và $\mathbf{w}_2$, nên nó vuông góc với trục ngắn nhất $\mathbf{w}_3$.
+1. Ellipsoid đó là ellipsoid hiệp phương sai $\mathbf{x}^{\mathsf T}S^{-1}\mathbf{x} = 1$ của @sec:covariance, hoặc một bội của nó, với tâm tại trung bình; các trục của nó nằm dọc theo $\mathbf{w}_1$, $\mathbf{w}_2$, $\mathbf{w}_3$. Theo @thm:best-subspace với $k = 2$, mặt phẳng tốt nhất đi qua trung bình được sinh bởi $\mathbf{w}_1$ và $\mathbf{w}_2$, nên nó vuông góc với trục ngắn nhất $\mathbf{w}_3$.
 2. Theo @eq:pca-distance, với một vectơ đơn vị $\mathbf{w}$, tổng bình phương khoảng cách đến đường thẳng của $\mathbf{w}$ là $\lVert X_c \rVert_F^2 - \lVert X_c\mathbf{w} \rVert^2$. Số hạng thứ nhất không phụ thuộc vào $\mathbf{w}$, nên tổng khoảng cách nhỏ nhất và phương sai lớn nhất $\lVert X_c\mathbf{w} \rVert^2/(N - 1)$ đạt được tại cùng một $\mathbf{w}$.
 3. Các hệ số tương quan là các hiệp phương sai của dữ liệu đã chuẩn hóa. Hai câu trả lời khác nhau khi các đặc trưng có đơn vị khác nhau hoặc có phương sai với độ lớn khác nhau, như các kết quả trên dữ liệu hoa diên vĩ gốc và đã chuẩn hóa cho thấy.
 :::

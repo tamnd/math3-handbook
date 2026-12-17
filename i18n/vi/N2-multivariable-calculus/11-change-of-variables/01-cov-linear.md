@@ -75,7 +75,7 @@ Nếu $A$ không khả nghịch, thì $A(D)$ nằm trong một không gian con $
 ## Ví dụ
 
 ::: example ex:cov-ellipse (Diện tích của một elip)
-Cho $a, b > 0$. Elip $E = \{ (x, y) : x^2/a^2 + y^2/b^2 \le 1 \}$ là ảnh của hình tròn đơn vị $D$ qua ma trận $A = \begin{bmatrix} a & 0 \\ 0 & b \end{bmatrix}$: điểm $(u, v)$ biến thành $(au, bv)$, và $u^2 + v^2 \le 1$ khi và chỉ khi $(au)^2/a^2 + (bv)^2/b^2 \le 1$. Hình tròn đơn vị có diện tích $\pi$, nên theo @eq:cov-linear-volume elip có diện tích $ab\pi$. Cùng lập luận đó với một ma trận chéo cỡ $3 \times 3$ cho thể tích $\frac43 \pi abc$ của elipxoit có các bán trục $a$, $b$ và $c$, một khi ta biết thể tích $\frac43 \pi$ của quả cầu đơn vị, được tính trong @sec:cov-spherical.
+Cho $a, b > 0$. Elip $E = \{ (x, y) : x^2/a^2 + y^2/b^2 \le 1 \}$ là ảnh của hình tròn đơn vị $D$ qua ma trận $A = \begin{bmatrix} a & 0 \\ 0 & b \end{bmatrix}$: điểm $(u, v)$ biến thành $(au, bv)$, và $u^2 + v^2 \le 1$ khi và chỉ khi $(au)^2/a^2 + (bv)^2/b^2 \le 1$. Hình tròn đơn vị có diện tích $\pi$, nên theo @eq:cov-linear-volume elip có diện tích $ab\pi$. Cùng lập luận đó với một ma trận chéo cỡ $3 \times 3$ cho thể tích $\frac43 \pi abc$ của ellipsoid có các bán trục $a$, $b$ và $c$, một khi ta biết thể tích $\frac43 \pi$ của quả cầu đơn vị, được tính trong @sec:cov-spherical.
 :::
 
 Trong thực hành, ta thường biết các biến mới như những hàm của các biến cũ, $\mathbf{u} = B\mathbf{x}$. Khi đó $\mathbf{x} = A\mathbf{u}$ với $A = B^{-1}$, và $|\det A| = 1/|\det B|$.

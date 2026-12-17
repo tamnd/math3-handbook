@@ -41,7 +41,7 @@ $$ (A\mathbf{v}_i) \cdot (A\mathbf{v}_j) = \mathbf{v}_i^{\mathsf T}A^{\mathsf T}
 Với các vectơ riêng trực chuẩn, vế phải bằng $0$ khi $i \neq j$ và bằng $\lambda_i = \sigma_i^2$ khi $i = j$. Vậy các ảnh $A\mathbf{v}_i$ vuông góc với nhau và có độ dài $\sigma_i$. Khi $\sigma_i > 0$, ta viết $A\mathbf{v}_i = \sigma_i\mathbf{u}_i$ với $\mathbf{u}_i$ là một vectơ đơn vị. Trong ví dụ, $\mathbf{u}_1 = (1, 3)/\sqrt{10}$ và $\mathbf{u}_2 = (-3, 1)/\sqrt{10}$.
 
 ::: proposition prop:ellipse (Ảnh của mặt cầu đơn vị)
-Cho $A$ là ma trận khả nghịch cỡ $n \times n$ với các giá trị kỳ dị $\sigma_1 \ge \dots \ge \sigma_n$. Khi đó có các cơ sở trực chuẩn $\mathbf{v}_1, \dots, \mathbf{v}_n$ và $\mathbf{u}_1, \dots, \mathbf{u}_n$ của $\mathbb{R}^n$ sao cho $A\mathbf{v}_i = \sigma_i\mathbf{u}_i$. Ảnh của mặt cầu đơn vị qua $A$ là elipxoit
+Cho $A$ là ma trận khả nghịch cỡ $n \times n$ với các giá trị kỳ dị $\sigma_1 \ge \dots \ge \sigma_n$. Khi đó có các cơ sở trực chuẩn $\mathbf{v}_1, \dots, \mathbf{v}_n$ và $\mathbf{u}_1, \dots, \mathbf{u}_n$ của $\mathbb{R}^n$ sao cho $A\mathbf{v}_i = \sigma_i\mathbf{u}_i$. Ảnh của mặt cầu đơn vị qua $A$ là ellipsoid
 $$ \frac{z_1^2}{\sigma_1^2} + \frac{z_2^2}{\sigma_2^2} + \dots + \frac{z_n^2}{\sigma_n^2} = 1 , $$
 trong đó $z_1, \dots, z_n$ là các tọa độ trong cơ sở $\mathbf{u}_1, \dots, \mathbf{u}_n$. Các bán trục của nó là $\sigma_1\mathbf{u}_1, \dots, \sigma_n\mathbf{u}_n$.
 :::
@@ -51,16 +51,16 @@ Theo định lý phổ @thm:spectral-real, ma trận đối xứng $A^{\mathsf T
 
 Theo @prop:orth-parseval, một vectơ đơn vị có dạng $\mathbf{x} = y_1\mathbf{v}_1 + \dots + y_n\mathbf{v}_n$ với $y_1^2 + \dots + y_n^2 = 1$. Ảnh của nó là
 $$ A\mathbf{x} = y_1\sigma_1\mathbf{u}_1 + \dots + y_n\sigma_n\mathbf{u}_n , $$
-có các tọa độ $z_i = \sigma_iy_i$ trong cơ sở gồm các $\mathbf{u}_i$. Khi đó $\sum z_i^2/\sigma_i^2 = \sum y_i^2 = 1$. Ngược lại, một điểm có tọa độ $z_i$ trên elipxoit là ảnh của vectơ đơn vị có $y_i = z_i/\sigma_i$.
+có các tọa độ $z_i = \sigma_iy_i$ trong cơ sở gồm các $\mathbf{u}_i$. Khi đó $\sum z_i^2/\sigma_i^2 = \sum y_i^2 = 1$. Ngược lại, một điểm có tọa độ $z_i$ trên ellipsoid là ảnh của vectơ đơn vị có $y_i = z_i/\sigma_i$.
 :::
 
 ::: lean prop:ellipse
 :::
 
-Mệnh đề đúng trong mọi số chiều. @fig:svd-sphere-3d vẽ nó trong $\mathbb{R}^3$: ba vectơ đơn vị vuông góc với nhau trên mặt cầu biến thành ba trục của một elipxoit. Với một ma trận không khả nghịch, một số $\sigma_i$ bằng 0, và elipxoit bị dẹt theo các phương đó: mặt cầu biến thành một hình elip đặc, một đoạn thẳng hoặc một điểm.
+Mệnh đề đúng trong mọi số chiều. @fig:svd-sphere-3d vẽ nó trong $\mathbb{R}^3$: ba vectơ đơn vị vuông góc với nhau trên mặt cầu biến thành ba trục của một ellipsoid. Với một ma trận không khả nghịch, một số $\sigma_i$ bằng 0, và ellipsoid bị dẹt theo các phương đó: mặt cầu biến thành một hình elip đặc, một đoạn thẳng hoặc một điểm.
 
 ::: figure fig:svd-sphere-3d {fig=a1-svd-sphere-3d width=0.95}
-Một ma trận $A$ cỡ $3 \times 3$ với các giá trị kỳ dị $2.2$, $1.3$ và $0.5$. (a) Mặt cầu đơn vị cùng các vectơ kỳ dị phải $\mathbf{v}_1, \mathbf{v}_2, \mathbf{v}_3$. (b) Ảnh của nó, một elipxoit với các bán trục $\sigma_1\mathbf{u}_1, \sigma_2\mathbf{u}_2, \sigma_3\mathbf{u}_3$. Các đường ở mặt sau được vẽ nhạt hơn.
+Một ma trận $A$ cỡ $3 \times 3$ với các giá trị kỳ dị $2.2$, $1.3$ và $0.5$. (a) Mặt cầu đơn vị cùng các vectơ kỳ dị phải $\mathbf{v}_1, \mathbf{v}_2, \mathbf{v}_3$. (b) Ảnh của nó, một ellipsoid với các bán trục $\sigma_1\mathbf{u}_1, \sigma_2\mathbf{u}_2, \sigma_3\mathbf{u}_3$. Các đường ở mặt sau được vẽ nhạt hơn.
 :::
 
 ::: pitfall pit:svd-not-eigenvalues

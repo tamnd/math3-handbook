@@ -46,7 +46,7 @@ Cho $R$ là hình vuông với các đỉnh $(\pi, 0)$, $(2\pi, \pi)$, $(\pi, 2\
 Cho $a, b, c > 0$.
 
 1. Dùng ánh xạ $(r, \theta) \mapsto (ar\cos\theta, \, br\sin\theta)$ để tính diện tích của elip $x^2/a^2 + y^2/b^2 \le 1$, và so sánh với @ex:cov-ellipse.
-2. Tìm một ánh xạ từ quả cầu đơn vị lên elipxoit $x^2/a^2 + y^2/b^2 + z^2/c^2 \le 1$ và tính thể tích của elipxoit.
+2. Tìm một ánh xạ từ quả cầu đơn vị lên ellipsoid $x^2/a^2 + y^2/b^2 + z^2/c^2 \le 1$ và tính thể tích của ellipsoid.
 3. Cho $A$ là một ma trận đối xứng xác định dương cỡ $2 \times 2$. Chứng minh rằng elip $\mathbf{x} \cdot A\mathbf{x} \le 1$ có diện tích $\pi / \sqrt{\det A}$.
 :::
 

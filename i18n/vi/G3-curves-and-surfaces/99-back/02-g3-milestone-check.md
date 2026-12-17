@@ -34,7 +34,7 @@ Bài kiểm tra này kiểm tra cột mốc của cuốn sách: định lý Gaus
 
 ## Cột mốc
 
-13. Tìm $\iint_S K\,dA$ cho elipxoit $x^2 + y^2/4 + z^2/9 = 1$ mà không tính $K$. Sau đó cho $S$ là một mặt compact trong $\mathbb{R}^3$ vi phôi với một mặt xuyến. Chứng tỏ rằng $S$ có một điểm tại đó $K > 0$ và một điểm tại đó $K < 0$.
+13. Tìm $\iint_S K\,dA$ cho ellipsoid $x^2 + y^2/4 + z^2/9 = 1$ mà không tính $K$. Sau đó cho $S$ là một mặt compact trong $\mathbb{R}^3$ vi phôi với một mặt xuyến. Chứng tỏ rằng $S$ có một điểm tại đó $K > 0$ và một điểm tại đó $K < 0$.
 14. Một mặt compact liên thông đã định hướng $S$ có một phép tam giác phân trong đó đúng sáu tam giác gặp nhau tại mỗi đỉnh. Tìm $\chi(S)$, giống của $S$ và $\iint_S K\,dA$. Nếu đúng năm tam giác gặp nhau tại mỗi đỉnh thì sao? Nêu tên một phép tam giác phân của mỗi loại.
 15. Cho $S$ là một mặt compact liên thông đã định hướng có giống $2$. Tìm $\iint_S K\,dA$. $S$ có một trường vectơ tiếp xúc không có không điểm nào không? Một trường vectơ trên $S$ có các không điểm cô lập, và mỗi không điểm có chỉ số $-1$. Nó có bao nhiêu không điểm? Một lưới tam giác đóng có hình dạng của $S$. Tổng các khuyết góc của nó bằng bao nhiêu?
 

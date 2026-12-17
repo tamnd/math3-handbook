@@ -74,7 +74,7 @@ Vậy $S$ nửa xác định dương. Giá trị này bằng 0 khi và chỉ khi
 
 Định lý này chính là @exr:sym-ata của Chương 12, áp dụng cho ma trận $X_c/\sqrt{N - 1}$. Chứng minh còn cho ta nhiều hơn: số $\lVert X_c\mathbf{w} \rVert^2/(N - 1)$ có ý nghĩa riêng của nó, và @sec:principal-components sẽ dùng ý nghĩa đó.
 
-Một ma trận $S$ xác định dương có một hình ảnh hình học. Theo @cor:principal-axes, tập các $\mathbf{x}$ thỏa mãn $\mathbf{x}^{\mathsf T}S^{-1}\mathbf{x} = 1$ là một elip (khi số chiều lớn hơn, là một elipxoit). Các trục của nó nằm dọc theo các vectơ riêng của $S$, và nửa độ dài của các trục là căn bậc hai của các trị riêng của $S$. Ta gọi nó là [elip hiệp phương sai]{.idx}. @fig:covariance-ellipse vẽ elip này cho năm điểm. @sec:principal-components cho thấy vì sao các trục của nó mô tả độ phân tán của đám điểm.
+Một ma trận $S$ xác định dương có một hình ảnh hình học. Theo @cor:principal-axes, tập các $\mathbf{x}$ thỏa mãn $\mathbf{x}^{\mathsf T}S^{-1}\mathbf{x} = 1$ là một elip (khi số chiều lớn hơn, là một ellipsoid). Các trục của nó nằm dọc theo các vectơ riêng của $S$, và nửa độ dài của các trục là căn bậc hai của các trị riêng của $S$. Ta gọi nó là [elip hiệp phương sai]{.idx}. @fig:covariance-ellipse vẽ elip này cho năm điểm. @sec:principal-components cho thấy vì sao các trục của nó mô tả độ phân tán của đám điểm.
 
 ::: figure fig:covariance-ellipse {fig=a1-covariance-ellipse width=0.6}
 Năm điểm đã quy tâm và elip $\mathbf{x}^{\mathsf T}S^{-1}\mathbf{x} = 1$ với $S = \begin{bmatrix} 5 & 4 \\ 4 & 5 \end{bmatrix}$. Trục dài của elip nằm dọc theo $(1, 1)$ và có nửa độ dài $\sqrt9 = 3$; trục ngắn nằm dọc theo $(-1, 1)$ và có nửa độ dài $\sqrt1 = 1$.

@@ -60,16 +60,16 @@ Hạt nhân gồm các vectơ trực giao với mọi hàng của $D\mathbf{F}(\
 
 ## Ví dụ
 
-::: example ex:inv-ellipsoid (Một elipxoit)
-Cho $F(x, y, z) = x^2 + 2y^2 + 3z^2$. Gradient $(2x, 4y, 6z)$ của nó chỉ bằng không tại gốc tọa độ, nơi $F = 0$. Vậy mọi giá trị $c \ne 0$ đều là giá trị chính quy, và với $c > 0$ tập mức là một elipxoit. Lấy $c = 6$ và $\mathbf{a} = (1, 1, 1)$. Khi đó $\nabla F(\mathbf{a}) = (2, 4, 6)$, và
+::: example ex:inv-ellipsoid (Một ellipsoid)
+Cho $F(x, y, z) = x^2 + 2y^2 + 3z^2$. Gradient $(2x, 4y, 6z)$ của nó chỉ bằng không tại gốc tọa độ, nơi $F = 0$. Vậy mọi giá trị $c \ne 0$ đều là giá trị chính quy, và với $c > 0$ tập mức là một ellipsoid. Lấy $c = 6$ và $\mathbf{a} = (1, 1, 1)$. Khi đó $\nabla F(\mathbf{a}) = (2, 4, 6)$, và
 $$ T_{\mathbf{a}}S = \{ \mathbf{v} : 2v_1 + 4v_2 + 6v_3 = 0 \} = \{ \mathbf{v} : v_1 + 2v_2 + 3v_3 = 0 \} . $$
-Mặt phẳng tiếp xúc $\mathbf{a} + T_{\mathbf{a}}S$ là $x + 2y + 3z = 6$, như trong @fig:inv-level-surface. Vì $F_z(\mathbf{a}) = 6 \ne 0$, gần $\mathbf{a}$ elipxoit là đồ thị $z = \varphi(x, y)$, ở đây $\varphi(x, y) = \sqrt{(6 - x^2 - 2y^2)/3}$, và
+Mặt phẳng tiếp xúc $\mathbf{a} + T_{\mathbf{a}}S$ là $x + 2y + 3z = 6$, như trong @fig:inv-level-surface. Vì $F_z(\mathbf{a}) = 6 \ne 0$, gần $\mathbf{a}$ ellipsoid là đồ thị $z = \varphi(x, y)$, ở đây $\varphi(x, y) = \sqrt{(6 - x^2 - 2y^2)/3}$, và
 $$ \frac{\partial \varphi}{\partial x}(1, 1) = -\frac{F_x}{F_z} = -\frac13, \qquad \frac{\partial \varphi}{\partial y}(1, 1) = -\frac{F_y}{F_z} = -\frac23 . $$
 Mặt phẳng tiếp xúc của đồ thị, $z = 1 - \tfrac13(x - 1) - \tfrac23(y - 1)$, là cùng mặt phẳng đó.
 :::
 
 ::: figure fig:inv-level-surface {fig=n2-level-surface width=0.6}
-Elipxoit $x^2 + 2y^2 + 3z^2 = 6$, một tập mức của một giá trị chính quy. Tại $\mathbf{a} = (1, 1, 1)$, gradient $(2, 4, 6)$ pháp tuyến với mặt, và mặt phẳng tiếp xúc $x + 2y + 3z = 6$ tiếp xúc với nó.
+Ellipsoid $x^2 + 2y^2 + 3z^2 = 6$, một tập mức của một giá trị chính quy. Tại $\mathbf{a} = (1, 1, 1)$, gradient $(2, 4, 6)$ pháp tuyến với mặt, và mặt phẳng tiếp xúc $x + 2y + 3z = 6$ tiếp xúc với nó.
 :::
 
 ::: example ex:inv-lemniscate (Một hình số tám)

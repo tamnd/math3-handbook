@@ -8,11 +8,11 @@ reviewed_by: ""
 
 Mục này dùng phương pháp cho bốn bài toán cổ điển. Trong mỗi bài, phần khó thường là bước 1, chứng minh rằng giá trị cực trị tồn tại, chứ không phải các phương trình.
 
-## Hình hộp lớn nhất nằm trong một elipxoit
+## Hình hộp lớn nhất nằm trong một ellipsoid
 
-Tìm hình hộp lớn nhất có các mặt song song với các mặt phẳng tọa độ nằm trong elipxoit
+Tìm hình hộp lớn nhất có các mặt song song với các mặt phẳng tọa độ nằm trong ellipsoid
 $$ \frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} = 1 , \qquad a, b, c > 0 . $$
-Do tính đối xứng, hình hộp có tâm tại gốc tọa độ và đỉnh $(x, y, z)$ với $x, y, z > 0$ nằm trên elipxoit, và thể tích của nó là $V = 8xyz$. Trên phần $E_+$ của elipxoit với $x, y, z \ge 0$, là một tập compact, $V$ có giá trị lớn nhất. Trên mép của $E_+$, nơi một tọa độ bằng 0, thể tích bằng 0, nên giá trị lớn nhất đạt tại một điểm với $x, y, z > 0$. Một điểm như vậy là cực đại địa phương của $V$ trên toàn elipxoit, và định lý áp dụng được tại đó, vì $\nabla g = (2x/a^2, 2y/b^2, 2z/c^2) \ne \mathbf{0}$.
+Do tính đối xứng, hình hộp có tâm tại gốc tọa độ và đỉnh $(x, y, z)$ với $x, y, z > 0$ nằm trên ellipsoid, và thể tích của nó là $V = 8xyz$. Trên phần $E_+$ của ellipsoid với $x, y, z \ge 0$, là một tập compact, $V$ có giá trị lớn nhất. Trên mép của $E_+$, nơi một tọa độ bằng 0, thể tích bằng 0, nên giá trị lớn nhất đạt tại một điểm với $x, y, z > 0$. Một điểm như vậy là cực đại địa phương của $V$ trên toàn ellipsoid, và định lý áp dụng được tại đó, vì $\nabla g = (2x/a^2, 2y/b^2, 2z/c^2) \ne \mathbf{0}$.
 
 Các phương trình là
 $$ 8yz = \frac{2\lambda x}{a^2} , \qquad 8xz = \frac{2\lambda y}{b^2} , \qquad 8xy = \frac{2\lambda z}{c^2} . $$
@@ -20,10 +20,10 @@ Nhân chúng lần lượt với $x$, $y$ và $z$: mỗi vế trái trở thành
 $$ \frac{x^2}{a^2} = \frac{y^2}{b^2} = \frac{z^2}{c^2} . $$
 Ba số bằng nhau này có tổng bằng 1, nên mỗi số bằng $\tfrac13$. Đỉnh là $(a, b, c)/\sqrt3$, và thể tích lớn nhất là
 $$ V = \frac{8abc}{3\sqrt3} . $$
-Elipxoit có thể tích $\tfrac43 \pi abc$ (Chương 11 chứng minh điều này), nên hình hộp lớn nhất chiếm phần $2/(\sqrt3 \, \pi) \approx 0.368$ của nó, bất kể $a$, $b$ và $c$ là bao nhiêu. @fig:lag-box minh họa trường hợp $a = 2$, $b = \tfrac32$, $c = 1$, với $V = 8/\sqrt3 \approx 4.619$.
+Ellipsoid có thể tích $\tfrac43 \pi abc$ (Chương 11 chứng minh điều này), nên hình hộp lớn nhất chiếm phần $2/(\sqrt3 \, \pi) \approx 0.368$ của nó, bất kể $a$, $b$ và $c$ là bao nhiêu. @fig:lag-box minh họa trường hợp $a = 2$, $b = \tfrac32$, $c = 1$, với $V = 8/\sqrt3 \approx 4.619$.
 
 ::: figure fig:lag-box {fig=n2-box-in-ellipsoid width=0.55}
-Hình hộp lớn nhất nằm trong elipxoit với các bán trục $2$, $\tfrac32$ và $1$. Đỉnh $(2, \tfrac32, 1)/\sqrt3$ của nó nằm trên elipxoit, và thể tích của nó là $8/\sqrt3 \approx 4.619$.
+Hình hộp lớn nhất nằm trong ellipsoid với các bán trục $2$, $\tfrac32$ và $1$. Đỉnh $(2, \tfrac32, 1)/\sqrt3$ của nó nằm trên ellipsoid, và thể tích của nó là $8/\sqrt3 \approx 4.619$.
 :::
 
 ## Khoảng cách từ một điểm đến một đường cong

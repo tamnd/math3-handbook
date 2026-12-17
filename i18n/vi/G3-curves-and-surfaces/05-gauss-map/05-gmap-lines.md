@@ -22,10 +22,10 @@ $$ (\mathbf{N} \circ \boldsymbol{\alpha})'(t) = \lambda(t)\, \boldsymbol{\alpha}
 với một hàm $\lambda$ nào đó. Khi đó $-\lambda(t)$ là độ cong chính theo phương $\boldsymbol{\alpha}'(t)$.
 :::
 
-Chứng minh là @exr:gmap-rodrigues-proof. Dọc theo một đường cong chính, các đường pháp tuyến của mặt tại các điểm gần nhau cắt nhau đến cấp một (@exr:gmap-rodrigues-proof). Gần một điểm không phải là điểm rốn, hai phương chính là các trường trơn gồm các đường thẳng trực giao. Vậy mặt mang hai họ đường cong chính cắt nhau theo góc vuông, như trên elipxoit của @fig:gmap-lines-curvature. Tại một điểm rốn, các họ gặp nhau theo một dạng kỳ dị.
+Chứng minh là @exr:gmap-rodrigues-proof. Dọc theo một đường cong chính, các đường pháp tuyến của mặt tại các điểm gần nhau cắt nhau đến cấp một (@exr:gmap-rodrigues-proof). Gần một điểm không phải là điểm rốn, hai phương chính là các trường trơn gồm các đường thẳng trực giao. Vậy mặt mang hai họ đường cong chính cắt nhau theo góc vuông, như trên ellipsoid của @fig:gmap-lines-curvature. Tại một điểm rốn, các họ gặp nhau theo một dạng kỳ dị.
 
 ::: figure fig:gmap-lines-curvature {fig=g3-gmap-lines-curvature width=0.62}
-Các đường cong chính của elipxoit với các bán trục $1.5$, $1.1$ và $0.7$. Chúng là các đường cong mà trên đó một tọa độ elipxoit không đổi. Hai họ cắt nhau theo góc vuông, và chúng vòng quanh bốn điểm rốn, được đánh dấu bằng chấm, trong mặt phẳng chứa trục dài nhất và trục ngắn nhất.
+Các đường cong chính của ellipsoid với các bán trục $1.5$, $1.1$ và $0.7$. Chúng là các đường cong mà trên đó một tọa độ ellipsoid không đổi. Hai họ cắt nhau theo góc vuông, và chúng vòng quanh bốn điểm rốn, được đánh dấu bằng chấm, trong mặt phẳng chứa trục dài nhất và trục ngắn nhất.
 :::
 
 ## Phương tiệm cận và đường tiệm cận

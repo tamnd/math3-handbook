@@ -76,7 +76,7 @@ reviewed_by: ""
 1. Gốc tọa độ không nằm trong hình cầu, nên $\mathbf{E}$ thuộc lớp $C^1$ gần hình cầu và có độ phân kỳ bằng 0 ở đó. Thông lượng bằng 0 theo @thm:gauss-general.
 2. Hình lập phương chứa gốc tọa độ. Theo @prop:sg-gauss-law với một điện tích $q = 1$, thông lượng bằng $4\pi$. Do tính đối xứng, sáu mặt nhận các phần bằng nhau, nên mỗi mặt nhận $2\pi/3$.
 3. Trên mặt $z = 1$ pháp tuyến là $\mathbf{e}_3$ và $\mathbf{E} \cdot \mathbf{n} = (x^2 + y^2 + 1)^{-3/2}$. Vậy $\int_{-1}^{1} \int_{-1}^{1} (x^2 + y^2 + 1)^{-3/2} \, dx \, dy = 2\pi/3$, theo phần 2.
-4. Elipxoit chứa gốc tọa độ, nên thông lượng bằng $4\pi$, như trong phần 2.
+4. Ellipsoid chứa gốc tọa độ, nên thông lượng bằng $4\pi$, như trong phần 2.
 :::
 
 ::: solution exr:sg-hemisphere

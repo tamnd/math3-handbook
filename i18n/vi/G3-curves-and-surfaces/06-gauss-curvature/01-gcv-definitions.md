@@ -81,7 +81,7 @@ func Curvatures(x Patch, u, v, h float64) (K, H float64) {
 }
 ```
 
-Khác với @alg:gmap-principal, thuật toán này không cần căn bậc hai, nên nó không gặp khó khăn tại các điểm rốn. Các bài kiểm thử của gói kiểm tra mặt cầu đơn vị, mặt trụ bán kính $2$ và mặt xuyến tại năm giá trị của $v$. Chúng cũng kiểm tra mặt dây xích và mặt đinh ốc của @ex:ffm-catenoid, một đồ thị, và elipxoit với các bán trục $3$, $2$, $1$. Tất cả đều khớp với các giá trị chính xác tới $10^{-5}$ hoặc tốt hơn.
+Khác với @alg:gmap-principal, thuật toán này không cần căn bậc hai, nên nó không gặp khó khăn tại các điểm rốn. Các bài kiểm thử của gói kiểm tra mặt cầu đơn vị, mặt trụ bán kính $2$ và mặt xuyến tại năm giá trị của $v$. Chúng cũng kiểm tra mặt dây xích và mặt đinh ốc của @ex:ffm-catenoid, một đồ thị, và ellipsoid với các bán trục $3$, $2$, $1$. Tất cả đều khớp với các giá trị chính xác tới $10^{-5}$ hoặc tốt hơn.
 
 ::: check chk:gcv-definitions
 1. Tại một điểm, các độ cong chính là $3$ và $-1$. Tìm $K$ và $H$, và tìm lại chúng với pháp tuyến ngược lại.

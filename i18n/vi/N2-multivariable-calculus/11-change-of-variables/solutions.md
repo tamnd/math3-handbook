@@ -79,7 +79,7 @@ $$ \iint_R (x - y)^2 \sin^2(x + y) \, dA = \frac12 \int_{-\pi}^{\pi} u^2 \, du \
 
 ::: solution exr:cov-ellipsoid
 1. Ánh xạ $\boldsymbol{\Phi}(r, \theta) = (ar\cos\theta, \, br\sin\theta)$ có định thức Jacobi $abr$. Nó biến hình chữ nhật $[0, 1] \times [0, 2\pi]$ lên elip và thỏa mãn các điều kiện của @cor:cov-boundary, nên diện tích là $\int_0^{2\pi} \int_0^1 abr \, dr \, d\theta = \pi ab$, như trong @ex:cov-ellipse.
-2. Ma trận chéo với các phần tử $a, b, c$ biến quả cầu đơn vị lên elipxoit, vì $(au, bv, cw)$ thỏa mãn bất phương trình của elipxoit khi và chỉ khi $u^2 + v^2 + w^2 \le 1$. Theo @thm:linear-change-volume, thể tích là $abc \cdot \frac43 \pi = \frac43 \pi abc$.
+2. Ma trận chéo với các phần tử $a, b, c$ biến quả cầu đơn vị lên ellipsoid, vì $(au, bv, cw)$ thỏa mãn bất phương trình của ellipsoid khi và chỉ khi $u^2 + v^2 + w^2 \le 1$. Theo @thm:linear-change-volume, thể tích là $abc \cdot \frac43 \pi = \frac43 \pi abc$.
 3. Viết $A = Q \Lambda Q^{\mathsf T}$ với $Q$ trực giao và $\Lambda$ chéo với các trị riêng $\lambda_1, \lambda_2 > 0$, và đặt $B = Q \Lambda^{-1/2}$. Với $\mathbf{x} = B\mathbf{u}$ ta được $\mathbf{x} \cdot A\mathbf{x} = \mathbf{u} \cdot \Lambda^{-1/2} \Lambda \Lambda^{-1/2} \mathbf{u} = \lVert \mathbf{u} \rVert^2$. Vậy $B$ biến hình tròn đơn vị lên elip, và diện tích là $|\det B| \, \pi = \pi / \sqrt{\lambda_1 \lambda_2} = \pi / \sqrt{\det A}$.
 :::
 

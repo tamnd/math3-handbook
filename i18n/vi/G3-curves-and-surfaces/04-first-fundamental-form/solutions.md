@@ -43,7 +43,7 @@ reviewed_by: ""
 ::: solution exr:ffm-ellipsoid
 Ta có $\mathbf{x}_u = (-a\cos v\sin u, \ b\cos v\cos u, \ 0)$ và $\mathbf{x}_v = (-a\sin v\cos u, \ -b\sin v\sin u, \ c\cos v)$. Vậy
 $$ E = \cos^2 v\,(a^2\sin^2 u + b^2\cos^2 u) , \qquad F = (a^2 - b^2)\sin u\cos u\sin v\cos v , \qquad G = \sin^2 v\,(a^2\cos^2 u + b^2\sin^2 u) + c^2\cos^2 v . $$
-Thừa số $\sin u\cos u\sin v\cos v$ khác $0$ trên một phần mở của bản đồ, nên $F = 0$ khắp nơi đúng khi $a = b$, tức là khi elipxoit là một mặt tròn xoay quanh trục $z$.
+Thừa số $\sin u\cos u\sin v\cos v$ khác $0$ trên một phần mở của bản đồ, nên $F = 0$ khắp nơi đúng khi $a = b$, tức là khi ellipsoid là một mặt tròn xoay quanh trục $z$.
 :::
 
 ::: solution exr:ffm-loxodrome-length

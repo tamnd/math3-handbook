@@ -79,7 +79,7 @@ for i := 0; i < m; i++ {
 return sum * du * dv
 ```
 
-Bài kiểm thử của nó áp dụng hàm cho mặt cầu đơn vị, cho mặt xuyến với $R = 2$ và $a = 1$, có diện tích $8\pi^2$, và cho elipxoit $x^2/4 + y^2/4 + z^2 = 1$, có diện tích ở dạng đóng chứa một lôgarit. Nó in ra số ô $m = n$ trên mỗi cạnh và các sai số:
+Bài kiểm thử của nó áp dụng hàm cho mặt cầu đơn vị, cho mặt xuyến với $R = 2$ và $a = 1$, có diện tích $8\pi^2$, và cho ellipsoid $x^2/4 + y^2/4 + z^2 = 1$, có diện tích ở dạng đóng chứa một lôgarit. Nó in ra số ô $m = n$ trên mỗi cạnh và các sai số:
 
 ```text
      m       sphere        torus    ellipsoid
@@ -89,7 +89,7 @@ Bài kiểm thử của nó áp dụng hàm cho mặt cầu đơn vị, cho mặ
     80     8.07e-04    -4.67e-09     3.23e-03
 ```
 
-Với mặt cầu và elipxoit, sai số giảm khoảng 4 lần khi $m$ tăng gấp đôi, như với công thức trung điểm cho một biến. Với mặt xuyến, sai số rất nhỏ với mọi $m$. Hàm dưới dấu tích phân $a(R + a\cos v)$ của nó tuần hoàn theo cả hai tham số, và công thức trung điểm lấy tích phân $\cos v$ trên cả một chu kỳ mà không có sai số. Phần còn lại là sai số của sai phân trung tâm.
+Với mặt cầu và ellipsoid, sai số giảm khoảng 4 lần khi $m$ tăng gấp đôi, như với công thức trung điểm cho một biến. Với mặt xuyến, sai số rất nhỏ với mọi $m$. Hàm dưới dấu tích phân $a(R + a\cos v)$ của nó tuần hoàn theo cả hai tham số, và công thức trung điểm lấy tích phân $\cos v$ trên cả một chu kỳ mà không có sai số. Phần còn lại là sai số của sai phân trung tâm.
 
 ## Đèn lồng Schwarz
 

@@ -132,11 +132,11 @@ Galton nhận thấy rằng “the height-deviate of the offspring is, on the av
 :::
 
 ::: exercise exr:ols-cook {level=4 source=cook1977}
-R. Dennis Cook xây dựng thước đo của ông dựa trên các elipxoit tin cậy cho $\boldsymbol{\beta}$ [@cook1977]. Giả sử mô hình tuyến tính có sai số phân phối chuẩn.
+R. Dennis Cook xây dựng thước đo của ông dựa trên các ellipsoid tin cậy cho $\boldsymbol{\beta}$ [@cook1977]. Giả sử mô hình tuyến tính có sai số phân phối chuẩn.
 
 1. Chứng tỏ rằng $\{\mathbf{b} : (\mathbf{b} - \hat{\boldsymbol{\beta}})^{\mathsf T}X^{\mathsf T}X(\mathbf{b} - \hat{\boldsymbol{\beta}}) \le p s^2 F_{p, n-p, \alpha}\}$ là một tập tin cậy mức $1 - \alpha$, trong đó $P(F > F_{p, n-p, \alpha}) = \alpha$ với $F \sim F(p, n - p)$. Dùng @thm:ols-normal-inference.
-2. Chứng tỏ rằng $\hat{\boldsymbol{\beta}}_{(i)}$ nằm trên biên của elipxoit mức $1 - \alpha$ đúng khi $D_i = F_{p, n-p, \alpha}$.
-3. Với chiếc lò xo, $F_{2, 3, 0.5} = 0.881$. Những điểm nào đẩy $\hat{\boldsymbol{\beta}}$ ra ngoài elipxoit 50%?
+2. Chứng tỏ rằng $\hat{\boldsymbol{\beta}}_{(i)}$ nằm trên biên của ellipsoid mức $1 - \alpha$ đúng khi $D_i = F_{p, n-p, \alpha}$.
+3. Với chiếc lò xo, $F_{2, 3, 0.5} = 0.881$. Những điểm nào đẩy $\hat{\boldsymbol{\beta}}$ ra ngoài ellipsoid 50%?
 :::
 
 ## Cùng trao đổi

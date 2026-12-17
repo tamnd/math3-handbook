@@ -24,7 +24,7 @@ Vậy ta có thể viết $\chi(R)$, đặc trưng Euler của miền chính quy
 $$ \iint_S K\,dA = 2\pi\chi(S) . $$
 Cùng số $\chi(S)$ đó được xác định, và không thay đổi, dưới các phép đồng phôi chỉ liên tục. Chứng minh của điều này cần đến đồng điều của Cuốn G5, và ta không trình bày nó ở đây.
 
-Các giá trị đầu tiên như sau. Một miền đơn có $\chi = 1$, theo nhận xét sau @thm:ggb-gauss-bonnet-region. Một dải giữa hai vĩ tuyến có $\chi = 0$ (@ex:ggb-region-worked). Mặt cầu có $\chi(S^2) = 2$, theo tứ diện. Một mặt vi phôi với mặt cầu, chẳng hạn mọi elipxoit, có $\chi = 2$ theo khẳng định thứ hai của định lý. Mặt xuyến tròn xoay có $\chi = 0$, theo lưới.
+Các giá trị đầu tiên như sau. Một miền đơn có $\chi = 1$, theo nhận xét sau @thm:ggb-gauss-bonnet-region. Một dải giữa hai vĩ tuyến có $\chi = 0$ (@ex:ggb-region-worked). Mặt cầu có $\chi(S^2) = 2$, theo tứ diện. Một mặt vi phôi với mặt cầu, chẳng hạn mọi ellipsoid, có $\chi = 2$ theo khẳng định thứ hai của định lý. Mặt xuyến tròn xoay có $\chi = 0$, theo lưới.
 
 ## Các mặt kiểu mặt cầu và kiểu mặt xuyến
 

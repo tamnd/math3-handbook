@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:gcv-ellipsoid-vertices {level=1}
-Cho $S$ là elipxoit $x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$ với pháp tuyến hướng ra ngoài.
+Cho $S$ là ellipsoid $x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$ với pháp tuyến hướng ra ngoài.
 
 1. Gần $(0, 0, c)$, $S$ là đồ thị của $h(x, y) = c\sqrt{1 - x^2/a^2 - y^2/b^2}$. Tìm ma trận Hesse của $h$ tại gốc tọa độ.
 2. Dùng @prop:gcv-graph để tìm $K$ và $H$ tại $(0, 0, c)$, rồi tại năm đỉnh còn lại.
@@ -40,7 +40,7 @@ Cho $S$ là tập mức $F(x, y, z) = c$ của một hàm trơn với $\nabla F 
 2. Suy ra rằng
 $$ K = \frac{\nabla F^{\mathsf T}\,(\operatorname{adj} D^2F)\,\nabla F}{\lVert \nabla F \rVert^4} , $$
 và giải thích vì sao cả hai vế không đổi qua một phép quay các trục. Gauss tìm ra công thức này trong Mục 9 của [@gauss1827].
-3. Áp dụng nó cho elipxoit $F = x^2/a^2 + y^2/b^2 + z^2/c^2$, và chứng minh công thức $K = 1/\big(a^2b^2c^2\,(x^2/a^4 + y^2/b^4 + z^2/c^4)^2\big)$ của @exr:gmap-ellipsoid-compute.
+3. Áp dụng nó cho ellipsoid $F = x^2/a^2 + y^2/b^2 + z^2/c^2$, và chứng minh công thức $K = 1/\big(a^2b^2c^2\,(x^2/a^4 + y^2/b^4 + z^2/c^4)^2\big)$ của @exr:gmap-ellipsoid-compute.
 :::
 
 ::: exercise exr:gcv-torus-regions {level=2}

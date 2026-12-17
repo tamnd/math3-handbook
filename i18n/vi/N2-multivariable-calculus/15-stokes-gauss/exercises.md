@@ -47,7 +47,7 @@ Cho $\mathbf{E} = \mathbf{x}/\lVert \mathbf{x} \rVert^3$ là trường nghịch 
 1. Tính thông lượng của $\mathbf{E}$ ra khỏi mặt cầu bán kính 1 tâm tại điểm $(3, 0, 0)$.
 2. Tính thông lượng của $\mathbf{E}$ ra khỏi hình lập phương $[-1, 1]^3$, và qua một mặt của hình lập phương.
 3. Viết thông lượng qua mặt $z = 1$ dưới dạng một tích phân kép trên $[-1, 1]^2$. Giá trị của tích phân này là bao nhiêu?
-4. Tính thông lượng của $\mathbf{E}$ ra khỏi elipxoit $x^2/4 + y^2 + z^2 = 1$.
+4. Tính thông lượng của $\mathbf{E}$ ra khỏi ellipsoid $x^2/4 + y^2 + z^2 = 1$.
 :::
 
 ::: exercise exr:sg-hemisphere {level=2}
@@ -69,7 +69,7 @@ Cho $f$ và $g$ là các hàm và $\mathbf{F}$ là một trường vectơ, tất
 ::: exercise exr:sg-volume-flux {level=2}
 Dùng công thức @eq:sg-volume-flux.
 
-1. Cho $E$ là khối elipxoit $x^2/a^2 + y^2/b^2 + z^2/c^2 \le 1$, với mảnh $\mathbf{r}(\varphi, \theta) = (a \sin\varphi \cos\theta, \ b \sin\varphi \sin\theta, \ c \cos\varphi)$ trên $[0, \pi] \times [0, 2\pi]$. Chứng minh rằng $\mathbf{r} \cdot (\mathbf{r}_\varphi \times \mathbf{r}_\theta) = abc \sin\varphi$, và suy ra rằng $\operatorname{vol}(E) = \frac{4}{3} \pi abc$.
+1. Cho $E$ là khối ellipsoid $x^2/a^2 + y^2/b^2 + z^2/c^2 \le 1$, với mảnh $\mathbf{r}(\varphi, \theta) = (a \sin\varphi \cos\theta, \ b \sin\varphi \sin\theta, \ c \cos\varphi)$ trên $[0, \pi] \times [0, 2\pi]$. Chứng minh rằng $\mathbf{r} \cdot (\mathbf{r}_\varphi \times \mathbf{r}_\theta) = abc \sin\varphi$, và suy ra rằng $\operatorname{vol}(E) = \frac{4}{3} \pi abc$.
 2. Tính thể tích của khối nón $\sqrt{x^2 + y^2} \le z \le h$ theo cùng cách, với @thm:gauss-general. Vì sao $\mathbf{x} \cdot \mathbf{n} = 0$ trên mặt bên cong?
 :::
 
@@ -120,7 +120,7 @@ Mathlib chứng minh định lý divergence trên một hộp trong $\mathbb{R}^
 :::
 
 ::: exercise exr:sg-gauss-charge {level=4 source=gauss1813}
-Năm 1813, Gauss tính lực hút của một elipxoit đặc bằng các tích phân trên mặt biên của nó, và ông đã chứng minh các trường hợp riêng của định lý divergence cho mục đích này [@gauss1813]. Bài tập này chứng minh định luật Gauss cho một điện tích phân bố liên tục, và cùng với nó là định lý của Newton rằng một hình cầu hút các điểm bên ngoài như thể khối lượng của nó tập trung tại tâm.
+Năm 1813, Gauss tính lực hút của một ellipsoid đặc bằng các tích phân trên mặt biên của nó, và ông đã chứng minh các trường hợp riêng của định lý divergence cho mục đích này [@gauss1813]. Bài tập này chứng minh định luật Gauss cho một điện tích phân bố liên tục, và cùng với nó là định lý của Newton rằng một hình cầu hút các điểm bên ngoài như thể khối lượng của nó tập trung tại tâm.
 
 Cho $\rho$ liên tục trên $\mathbb{R}^3$ và bằng 0 bên ngoài một hình cầu $B$, và cho
 $$ \mathbf{E}(\mathbf{x}) = \iiint_B \rho(\mathbf{y}) \, \frac{\mathbf{x} - \mathbf{y}}{\lVert \mathbf{x} - \mathbf{y} \rVert^3} \, dV(\mathbf{y}) \quad \text{với } \mathbf{x} \notin B . $$

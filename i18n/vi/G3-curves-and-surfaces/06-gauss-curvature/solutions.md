@@ -47,7 +47,7 @@ reviewed_by: ""
 
 ::: solution exr:gcv-ellipsoid-vertices
 1. Viết $h = c\sqrt{1 - s}$ với $s = x^2/a^2 + y^2/b^2$. Tại gốc tọa độ $h_x = h_y = 0$, $h_{xx} = -c/a^2$, $h_{yy} = -c/b^2$ và $h_{xy} = 0$.
-2. Pháp tuyến hướng lên là pháp tuyến hướng ra ngoài tại $(0, 0, c)$. Theo @prop:gcv-graph, $K = c^2/(a^2b^2)$ và $H = -\frac{c}{2}\big(\frac{1}{a^2} + \frac{1}{b^2}\big)$. Phép đối xứng $z \mapsto -z$ biến elipxoit thành chính nó và biến pháp tuyến hướng ra ngoài thành pháp tuyến hướng ra ngoài, nên $(0, 0, -c)$ có cùng các giá trị. Cùng lập luận đó với các trục được hoán đổi, $(\pm a, 0, 0)$ có $K = a^2/(b^2c^2)$ và $H = -\frac{a}{2}\big(\frac{1}{b^2} + \frac{1}{c^2}\big)$, và $(0, \pm b, 0)$ có $K = b^2/(a^2c^2)$ và $H = -\frac{b}{2}\big(\frac{1}{a^2} + \frac{1}{c^2}\big)$.
+2. Pháp tuyến hướng lên là pháp tuyến hướng ra ngoài tại $(0, 0, c)$. Theo @prop:gcv-graph, $K = c^2/(a^2b^2)$ và $H = -\frac{c}{2}\big(\frac{1}{a^2} + \frac{1}{b^2}\big)$. Phép đối xứng $z \mapsto -z$ biến ellipsoid thành chính nó và biến pháp tuyến hướng ra ngoài thành pháp tuyến hướng ra ngoài, nên $(0, 0, -c)$ có cùng các giá trị. Cùng lập luận đó với các trục được hoán đổi, $(\pm a, 0, 0)$ có $K = a^2/(b^2c^2)$ và $H = -\frac{a}{2}\big(\frac{1}{b^2} + \frac{1}{c^2}\big)$, và $(0, \pm b, 0)$ có $K = b^2/(a^2c^2)$ và $H = -\frac{b}{2}\big(\frac{1}{a^2} + \frac{1}{c^2}\big)$.
 :::
 
 ::: solution exr:gcv-hyperbolic-paraboloid

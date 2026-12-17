@@ -59,8 +59,8 @@ $$ \iint_S K\,dA = 2\pi\chi(\mathcal{T}) . $$ {#eq:ggb-gauss-bonnet}
 
 Khẳng định @eq:ggb-gauss-bonnet là **định lý Gauss-Bonnet toàn cục**. Vế trái của nó là độ cong toàn phần của @def:gcv-total-curvature, một số tính từ hình dạng của $S$. Vế phải của nó là $2\pi$ nhân một số nguyên mà ta tìm được bằng cách đếm. Nếu ta uốn cong $S$, độ cong dịch chuyển từ chỗ này sang chỗ khác, nhưng tổng của nó vẫn giữ nguyên.
 
-::: example ex:ggb-ellipsoid (Elipxoit)
-Cho $S$ là elipxoit $x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$. Phép chiếu xuyên tâm $\mathbf{p} \mapsto \mathbf{p}/\lVert \mathbf{p} \rVert$ ánh xạ $S$ lên mặt cầu đơn vị, và ánh xạ ngược của nó biến bốn tam giác của tứ diện trên $S^2$ thành bốn tam giác trên $S$ tạo thành một phép tam giác phân với $\chi = 2$. Vậy $\iint_S K\,dA = 4\pi$ với mọi $a, b, c > 0$. Một elipxoit dài và mảnh có $K$ lớn gần hai đầu và $K$ nhỏ dọc phần giữa, và hai phần luôn cộng lại bằng $4\pi$.
+::: example ex:ggb-ellipsoid (Ellipsoid)
+Cho $S$ là ellipsoid $x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$. Phép chiếu xuyên tâm $\mathbf{p} \mapsto \mathbf{p}/\lVert \mathbf{p} \rVert$ ánh xạ $S$ lên mặt cầu đơn vị, và ánh xạ ngược của nó biến bốn tam giác của tứ diện trên $S^2$ thành bốn tam giác trên $S$ tạo thành một phép tam giác phân với $\chi = 2$. Vậy $\iint_S K\,dA = 4\pi$ với mọi $a, b, c > 0$. Một ellipsoid dài và mảnh có $K$ lớn gần hai đầu và $K$ nhỏ dọc phần giữa, và hai phần luôn cộng lại bằng $4\pi$.
 :::
 
 ::: example ex:ggb-torus-check (Mặt xuyến)

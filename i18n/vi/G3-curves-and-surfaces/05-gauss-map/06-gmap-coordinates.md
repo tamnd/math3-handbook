@@ -121,7 +121,7 @@ func Principal(x Patch, u, v, h float64) (k1, k2 float64, d1, d2 Vec) {
 }
 ```
 
-Số hạng $\max(m^2 - d, 0)$ phòng trường hợp một số âm nhỏ sinh ra do làm tròn gần một điểm rốn, nơi $m^2 - d = ((k_1 - k_2)/2)^2$ gần $0$. Các sai phân cấp hai có sai số cỡ $h^2$ từ công thức và cỡ $10^{-16}/h^2$ từ làm tròn, nên $h = 10^{-4}$ cân bằng chúng ở khoảng $10^{-8}$. Các kiểm thử của gói kiểm tra mặt cầu đơn vị ($k_1 = k_2 = -1$) và mặt trụ bán kính $2$ ($0$ và $-1/2$, với đường sinh là phương thứ nhất). Chúng cũng kiểm tra mặt xuyến của @eq:gmap-torus tại năm giá trị của $v$, mặt yên ngựa $z = xy$ ($\pm 1$) và một điểm rốn của elipxoit với các bán trục $3$, $2$, $1$. Tất cả đều khớp đến $10^{-5}$ hoặc tốt hơn.
+Số hạng $\max(m^2 - d, 0)$ phòng trường hợp một số âm nhỏ sinh ra do làm tròn gần một điểm rốn, nơi $m^2 - d = ((k_1 - k_2)/2)^2$ gần $0$. Các sai phân cấp hai có sai số cỡ $h^2$ từ công thức và cỡ $10^{-16}/h^2$ từ làm tròn, nên $h = 10^{-4}$ cân bằng chúng ở khoảng $10^{-8}$. Các kiểm thử của gói kiểm tra mặt cầu đơn vị ($k_1 = k_2 = -1$) và mặt trụ bán kính $2$ ($0$ và $-1/2$, với đường sinh là phương thứ nhất). Chúng cũng kiểm tra mặt xuyến của @eq:gmap-torus tại năm giá trị của $v$, mặt yên ngựa $z = xy$ ($\pm 1$) và một điểm rốn của ellipsoid với các bán trục $3$, $2$, $1$. Tất cả đều khớp đến $10^{-5}$ hoặc tốt hơn.
 
 ::: check chk:gmap-coordinates
 1. Dùng @eq:gmap-principal-equation để tìm các độ cong chính của mặt trụ $\mathbf{x}(u, v) = (r\cos u, r\sin u, v)$ từ $E$, $F$, $G$ và $e$, $f$, $g$.

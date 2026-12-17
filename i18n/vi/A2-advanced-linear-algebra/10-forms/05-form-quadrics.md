@@ -15,13 +15,13 @@ Một mặt bậc hai trong $\mathbb{R}^n$ là tập nghiệm của $x^{\mathsf 
 | $(2, 0)$ | elip | một điểm | rỗng |
 | $(1, 1)$ | hypebol | hai đường thẳng cắt nhau | hypebol |
 | $(1, 0)$ | hai đường thẳng song song | một đường thẳng | rỗng |
-| $(3, 0)$ | elipxoit | một điểm | rỗng |
-| $(2, 1)$ | hypeboloid một tầng | mặt nón | hypeboloid hai tầng |
+| $(3, 0)$ | ellipsoid | một điểm | rỗng |
+| $(2, 1)$ | hyperboloid một tầng | mặt nón | hyperboloid hai tầng |
 
 Ký số $(0, 2)$ cho cùng các hình dạng như $(2, 0)$ khi thay $k$ bằng $-k$, và điều tương tự đúng với $(1, 2)$ và $(2, 1)$. Khi $Ax_0 = -b$ không có nghiệm, $A$ suy biến và mặt bậc hai là một parabol hoặc một paraboloid (@exr:form-parabola). @fig:form-quadrics vẽ ba mặt có ký số $(2, 1)$.
 
 ::: figure fig:form-quadrics {fig=a2-form-quadrics width=0.95}
-Các mặt bậc hai $x^2 + y^2 - z^2 = k$ có ký số $(2, 1)$. Bên trái: $k = 1$, hypeboloid một tầng. Ở giữa: $k = 0$, mặt nón của các vectơ đẳng hướng. Bên phải: $k = -1$, hypeboloid hai tầng. Mỗi mặt được vẽ bằng các đường tròn nằm ngang của nó (tô màu) và các đường cong của nó trong mặt phẳng $y = 0$ (màu đen).
+Các mặt bậc hai $x^2 + y^2 - z^2 = k$ có ký số $(2, 1)$. Bên trái: $k = 1$, hyperboloid một tầng. Ở giữa: $k = 0$, mặt nón của các vectơ đẳng hướng. Bên phải: $k = -1$, hyperboloid hai tầng. Mỗi mặt được vẽ bằng các đường tròn nằm ngang của nó (tô màu) và các đường cong của nó trong mặt phẳng $y = 0$ (màu đen).
 :::
 
 Mặt nón ở giữa ngăn cách hai mặt còn lại. Bên trong nó $Q < 0$, và bên ngoài nó $Q > 0$. Trong vật lý, với dạng $x^2 + y^2 - t^2$, đây là nón ánh sáng, và các vectơ bên trong nó là các vectơ kiểu thời gian.

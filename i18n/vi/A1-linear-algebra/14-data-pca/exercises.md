@@ -139,7 +139,7 @@ Turk và Pentland áp dụng PCA cho ảnh chụp khuôn mặt. Mỗi bức ản
 ::: exercise exr:pca-history {level=4 source=pearson1901}
 Đọc bài báo của Pearson [@pearson1901] và các mục đầu của bài báo của Hotelling [@hotelling1933].
 
-1. Pearson tìm đường thẳng tốt nhất và mặt phẳng tốt nhất trong $\mathbb{R}^3$ từ các trục của một elipxoit. Ma trận nào của chương này cho elipxoit đó? Dùng @thm:best-subspace để chứng minh rằng mặt phẳng tốt nhất vuông góc với $\mathbf{w}_3$.
+1. Pearson tìm đường thẳng tốt nhất và mặt phẳng tốt nhất trong $\mathbb{R}^3$ từ các trục của một ellipsoid. Ma trận nào của chương này cho ellipsoid đó? Dùng @thm:best-subspace để chứng minh rằng mặt phẳng tốt nhất vuông góc với $\mathbf{w}_3$.
 2. Hotelling tìm tổ hợp của các biến có phương sai lớn nhất. Dùng @eq:pca-distance để giải thích vì sao hai bài toán có cùng một câu trả lời.
 3. Hotelling làm việc với các hệ số tương quan, còn Pearson làm việc với chính các tọa độ. Dùng @sec:iris để giải thích khi nào sự khác biệt này quan trọng.
 :::

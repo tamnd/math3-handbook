@@ -17,7 +17,7 @@ Sau đó cắt mỗi mặt của hình lập phương thành hai tam giác bằn
 :::
 
 ::: exercise exr:ggb-ellipsoid {level=1}
-Cho $S$ là elipxoit $x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$.
+Cho $S$ là ellipsoid $x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$.
 
 1. Tìm $\iint_S K\,dA$.
 2. Cho $\boldsymbol{\gamma}$ là một đường cong theo đó $S$ cắt một trong các mặt phẳng tọa độ, chẳng hạn $z = 0$. Chứng tỏ rằng pháp tuyến của $S$ dọc theo $\boldsymbol{\gamma}$ nằm trong mặt phẳng này, và suy ra rằng $\boldsymbol{\gamma}$ là một đường trắc địa.
@@ -81,7 +81,7 @@ Cho $\mathcal{T}$ là một phép tam giác phân của một miền chính quy 
 @prop:ggb-closed-geodesics-meet giả thiết $K > 0$. Bài tập này cho thấy giả thiết đó là cần thiết, và mệnh đề nói lên một điều có nội dung.
 
 1. Cho $S$ là một mặt tròn xoay có đường cong sinh chứa một đoạn thẳng đứng ở giữa, và lồi ở những chỗ khác, sao cho $K \ge 0$ ở mọi nơi. Chứng tỏ rằng hai vĩ tuyến trên phần ứng với đoạn thẳng là các đường trắc địa đóng không cắt nhau.
-2. Trên elipxoit có ba trục khác nhau, ba đường cong của @exr:ggb-ellipsoid là các đường trắc địa đóng. Chứng tỏ rằng hai đường bất kỳ trong số chúng cắt nhau, như mệnh đề khẳng định.
+2. Trên ellipsoid có ba trục khác nhau, ba đường cong của @exr:ggb-ellipsoid là các đường trắc địa đóng. Chứng tỏ rằng hai đường bất kỳ trong số chúng cắt nhau, như mệnh đề khẳng định.
 3. Tìm hai đường trắc địa đóng trên mặt xuyến tròn xoay không cắt nhau, và giải thích bước nào của chứng minh không còn đúng ở đó.
 :::
 

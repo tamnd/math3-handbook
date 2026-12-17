@@ -32,14 +32,14 @@ $$ V \cap S = \{ (u, v, \varphi(u, v)) : (u, v) \in U \} . $$
 Vậy $V \cap S$ là một đồ thị, và theo @thm:rsf-graph, ánh xạ $(u, v, \varphi(u, v))$ thỏa mãn ba điều kiện trên nó. Vì $V \cap S$ mở trong $S$, đây là một bản đồ của $S$ tại $\mathbf{p}$.
 :::
 
-::: example ex:rsf-quadrics (Elipxoit và hyperboloid)
-Với $a, b, c > 0$, elipxoit
+::: example ex:rsf-quadrics (Ellipsoid và hyperboloid)
+Với $a, b, c > 0$, ellipsoid
 $$ \frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} = 1 $$
-là $F^{-1}(1)$ với $F$ là đa thức ở vế trái. Gradient $2(x/a^2, y/b^2, z/c^2)$ của nó chỉ bằng $\mathbf{0}$ tại gốc tọa độ, nơi $F = 0$. Vậy $1$ là một giá trị chính quy, và elipxoit là một mặt chính quy. Hyperboloid một tầng $x^2 + y^2 - z^2 = 1$ và hyperboloid hai tầng $-x^2 - y^2 + z^2 = 1$ là các mặt chính quy vì cùng lý do, với gradient $2(x, y, -z)$ hoặc số đối của nó. @fig:rsf-level-sets cho thấy ba mặt này.
+là $F^{-1}(1)$ với $F$ là đa thức ở vế trái. Gradient $2(x/a^2, y/b^2, z/c^2)$ của nó chỉ bằng $\mathbf{0}$ tại gốc tọa độ, nơi $F = 0$. Vậy $1$ là một giá trị chính quy, và ellipsoid là một mặt chính quy. Hyperboloid một tầng $x^2 + y^2 - z^2 = 1$ và hyperboloid hai tầng $-x^2 - y^2 + z^2 = 1$ là các mặt chính quy vì cùng lý do, với gradient $2(x, y, -z)$ hoặc số đối của nó. @fig:rsf-level-sets cho thấy ba mặt này.
 :::
 
 ::: figure fig:rsf-level-sets {fig=g3-rsf-level-sets width=1.0}
-Ba tập mức của các giá trị chính quy: elipxoit $x^2/4 + y^2 + z^2/0.64 = 1$, hyperboloid một tầng $x^2 + y^2 - z^2 = 1$ và hyperboloid hai tầng $-x^2 - y^2 + z^2 = 1$.
+Ba tập mức của các giá trị chính quy: ellipsoid $x^2/4 + y^2 + z^2/0.64 = 1$, hyperboloid một tầng $x^2 + y^2 - z^2 = 1$ và hyperboloid hai tầng $-x^2 - y^2 + z^2 = 1$.
 :::
 
 ::: example ex:rsf-torus-level (Mặt xuyến)

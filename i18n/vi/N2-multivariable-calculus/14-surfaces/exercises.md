@@ -69,7 +69,7 @@ $$ \int \sqrt{1 + u^2} \, du = \tfrac{1}{2} \Big( u \sqrt{1 + u^2} + \ln \big( u
 ::: exercise exr:surf-area-compute {level=2 compute=true}
 Dùng hàm `Area` của các ví dụ, hoặc tự viết một chương trình cho công thức trung điểm.
 
-1. Tính diện tích của elipxoit $x^2/4 + y^2/4 + z^2 = 1$ với mảnh $(2 \sin\varphi \cos\theta, \ 2 \sin\varphi \sin\theta, \ \cos\varphi)$ cho $m = n = 10, 20, 40, 80$. So sánh với giá trị đúng $34.6875\ldots$, và ước lượng xem sai số phụ thuộc vào $m$ như thế nào.
+1. Tính diện tích của ellipsoid $x^2/4 + y^2/4 + z^2 = 1$ với mảnh $(2 \sin\varphi \cos\theta, \ 2 \sin\varphi \sin\theta, \ \cos\varphi)$ cho $m = n = 10, 20, 40, 80$. So sánh với giá trị đúng $34.6875\ldots$, và ước lượng xem sai số phụ thuộc vào $m$ như thế nào.
 2. Tính diện tích của đồ thị của $\sin x \sin y$ trên hình vuông $[0, \pi]^2$, chính xác đến ba chữ số thập phân. So sánh nó với diện tích $\pi^2$ của hình vuông.
 :::
 

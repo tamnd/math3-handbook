@@ -20,7 +20,7 @@ Các giá trị kỳ dị trả lời nhiều câu hỏi về một ma trận. S
 
 Học xong chương này, bạn có thể:
 
-- giải thích vì sao mọi ma trận đều biến đường tròn (hoặc mặt cầu) đơn vị thành một elip (hoặc elipxoit), và tìm các trục của nó;
+- giải thích vì sao mọi ma trận đều biến đường tròn (hoặc mặt cầu) đơn vị thành một elip (hoặc ellipsoid), và tìm các trục của nó;
 - tính phân tích giá trị kỳ dị của các ma trận nhỏ bằng tay, ở dạng đầy đủ và dạng rút gọn;
 - đọc ra hạng, các cơ sở của bốn không gian con cơ bản và các mảnh hạng một từ phân tích;
 - tính chuẩn phổ, chuẩn Frobenius và số điều kiện từ các giá trị kỳ dị, và dùng chúng để chặn sai số của một nghiệm;

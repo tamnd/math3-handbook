@@ -74,7 +74,7 @@ với các trị riêng $2.918$, $0.914$, $0.147$ và $0.021$. Tổng của chú
 
 ## Những gì PCA không thấy được
 
-PCA mô tả một đám điểm bằng trung bình và ma trận hiệp phương sai của nó, tức là bằng một elipxoit. Những đám điểm mà elipxoit mô tả kém sẽ cho kết quả gây hiểu lầm. @fig:pca-fails cho thấy ba loại.
+PCA mô tả một đám điểm bằng trung bình và ma trận hiệp phương sai của nó, tức là bằng một ellipsoid. Những đám điểm mà ellipsoid mô tả kém sẽ cho kết quả gây hiểu lầm. @fig:pca-fails cho thấy ba loại.
 
 ::: figure fig:pca-fails {fig=a1-pca-fails width=0.98}
 Ba đám điểm mà PCA gây hiểu lầm; các mũi tên là $2\sqrt{\lambda_1}\,\mathbf{w}_1$ và $2\sqrt{\lambda_2}\,\mathbf{w}_2$, vẽ từ trung bình. (a) Mười hai điểm trên một đường tròn: $S = \tfrac{6}{11}I$, và mọi hướng có cùng phương sai. (b) Mười chín điểm trên ba phần tư đường tròn: đường thẳng tốt nhất bỏ lỡ đường cong, trong khi chỉ một số (vị trí dọc theo đường cong) đã mô tả được nó. (c) Năm điểm cùng một điểm ở xa tại $(10, 0)$: hướng thứ nhất quay từ $45°$ sang $-31.5°$.

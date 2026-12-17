@@ -49,6 +49,6 @@ Trong chứng minh của @thm:gcv-compact-elliptic, $k_1 \le -1/r$ và $k_2 \le 
 Các mặt với $H = 0$ tại mọi điểm là các mặt cực tiểu của Chương 11. Một màng xà phòng căng trên một khung dây là một mô hình của mặt như vậy. Hệ quả nói rằng một màng xà phòng cần khung dây của nó: nó không thể khép lại thành một mặt compact không có biên.
 
 ::: check chk:gcv-compact
-1. Cho $a > b > c > 0$. Tìm điểm xa gốc tọa độ nhất của elipxoit $x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$ và cận cho $K$ tại đó từ @thm:gcv-compact-elliptic. So sánh với công thức $K = a^2/(b^2c^2)$ tại điểm này.
+1. Cho $a > b > c > 0$. Tìm điểm xa gốc tọa độ nhất của ellipsoid $x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$ và cận cho $K$ tại đó từ @thm:gcv-compact-elliptic. So sánh với công thức $K = a^2/(b^2c^2)$ tại điểm này.
 2. Tìm các điểm xa nhất của mặt xuyến của @eq:gmap-torus, và kiểm tra cận của @thm:gcv-compact-elliptic bằng @eq:gcv-torus.
 :::
