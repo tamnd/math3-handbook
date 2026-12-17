@@ -14,10 +14,8 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $(X, G)$ | a Klein geometry | @sec:erl-program |
-| $\mathrm{Sim}(2)$ | the group of the similarities of the plane | @sec:erl-program |
 | $G / H$ | the set of the left cosets of $H$ in $G$ | @sec:erl-homogeneous |
-| $D$, $C$ | the Klein model and its boundary conic | @sec:erl-cayley-klein |
 | $\kappa$ | the central projection from $\mathbf{H}^2$ to the Klein model | @sec:erl-cayley-klein |
 | $d_K$ | the Cayley-Klein distance | @sec:erl-cayley-klein |
-| $\mathrm{O}(B)$ | the group of the linear maps that keep the form $B$ | @sec:erl-three-reflections |
-| $r_v$ | the reflection of a form in an anisotropic vector $v$ | @sec:erl-three-reflections |
+| $\mathrm{O}(B)$ | the group of the linear maps that keep a nondegenerate symmetric bilinear form $B$ | @sec:erl-three-reflections |
+| $r_v$ | the reflection of a symmetric bilinear form $B$ in an anisotropic vector $v$ | @sec:erl-three-reflections |

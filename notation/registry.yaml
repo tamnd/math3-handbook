@@ -2303,6 +2303,8 @@ symbols:
     local:
       - meaning: the Lorentz group O(2,1), the 3 by 3 real matrices that keep the Lorentz form
         scope: G2/10-hyperboloid
+      - meaning: the group O(B) of the linear maps that keep a nondegenerate symmetric bilinear form B
+        scope: G2/12-erlangen
   - latex: '\mathbb{T}'
     meaning: the circle group of the complex numbers of modulus 1
     volume: A3
@@ -3620,6 +3622,9 @@ symbols:
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
     volume: G2
+    local:
+      - meaning: the reflection x to x - 2 B(x, v)/B(v, v) v of a symmetric bilinear form B in an anisotropic vector v, as r_v
+        scope: G2/12-erlangen
   - latex: '\mathrm{O}^+(2,1)'
     meaning: the subgroup of the Lorentz group that keeps the upper sheet of the hyperboloid, the isometry group of H^2
     concept: lorentz-group
@@ -3640,6 +3645,19 @@ symbols:
   - latex: '\mathbb{U}'
     meaning: the upper half-plane Im z > 0 with the hyperbolic distance
     concept: half-plane-model
+    volume: G2
+  # G2 Classical Geometry, Chapter 12
+  - latex: 'G / H'
+    meaning: the set of the left cosets gH of a subgroup H of G, on which G acts by left multiplication
+    concept: homogeneous-space
+    volume: G2
+  - latex: '\kappa'
+    meaning: the central projection x to (x1/x3, x2/x3) from the hyperboloid H^2 onto the Klein model
+    concept: klein-model
+    volume: G2
+  - latex: 'd_K'
+    meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
+    concept: cayley-klein-distance
     volume: G2
   # P2 Statistics, Chapter 8
   - latex: 'W^{+}'

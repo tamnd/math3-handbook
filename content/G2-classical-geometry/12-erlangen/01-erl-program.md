@@ -43,7 +43,7 @@ Here $\mathrm{Sim}(2)$ is the group of the similarities of the plane. An invaria
 Three triangles with the side lengths $1$, $1$ and $1.2$. Left: on the unit sphere the angle sum is $3.67 > \pi$. Middle: in the plane it is $\pi$. Right: in $\mathbf{H}^2$, drawn in the Klein model of @sec:erl-cayley-klein, it is $2.65 < \pi$.
 :::
 
-Klein stated the program in 1872, for his entry to the faculty at Erlangen [@klein1872]. In the words of this chapter, his problem reads: given a set and a group acting on it, study the properties of the figures that the group keeps. He also proposed to compare two geometries by comparing their groups. The next two sections follow this plan: @sec:erl-hierarchy compares groups that contain each other, and @sec:erl-homogeneous rebuilds the set $X$ from the group.
+Klein stated the program in 1872, for his entry to the faculty at Erlangen [@klein1872], and it is known as the **Erlangen program**. In the words of this chapter, his problem reads: given a set and a group acting on it, study the properties of the figures that the group keeps. He also proposed to compare two geometries by comparing their groups. The next two sections follow this plan: @sec:erl-hierarchy compares groups that contain each other, and @sec:erl-homogeneous rebuilds the set $X$ from the group.
 
 ::: check chk:erl-program
 1. Is the length of a segment an invariant of the similarity geometry? Is the midpoint of a segment kept by affine maps?

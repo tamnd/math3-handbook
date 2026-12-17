@@ -7,8 +7,9 @@ This volume has proved the three reflections theorem three times: for the plane 
 Let $V$ be a real vector space of dimension $n$ with a nondegenerate symmetric bilinear form $B$ (@def:form-nondegenerate). The group $\mathrm{O}(B)$ is the set of the linear maps $A$ of $V$ with $B(A x, A y) = B(x, y)$ for all $x$ and $y$. A vector $v$ is **anisotropic** when $B(v, v) \ne 0$.
 
 ::: definition def:erl-form-reflection (Reflection of a form)
-Let $v$ be anisotropic. The **reflection of $B$ in $v$** is the linear map
+Let $v$ be anisotropic. The reflection of $B$ in $v$ is the linear map
 $$r_v(x) = x - 2 \frac{B(x, v)}{B(v, v)} v.$$
+A **reflection of a form** is a map of this kind.
 :::
 
 The map $r_v$ sends $v$ to $-v$ and fixes each vector of $v^{\perp} = \{x : B(x, v) = 0\}$. Since $B(v, v) \ne 0$, each $x$ is $\lambda v + x'$ with $\lambda = B(x, v) / B(v, v)$ and $x'$ in $v^{\perp}$. So $r_v r_v$ is the identity, and $\det r_v = -1$. Expand $B(r_v x, r_v y)$: the two middle terms give $-4 B(x, v) B(y, v) / B(v, v)$, and the last term gives $+4 B(x, v) B(y, v) / B(v, v)$. So $r_v$ lies in $\mathrm{O}(B)$. For the dot product $r_v$ is the Householder reflection (@def:householder-reflection), and on $S^2$ it is the reflection in the great circle with the pole $v / |v|$ (@def:sph-reflection). For the Lorentz form and a spacelike $v$ it is the hyperbolic reflection of @def:hyb-reflection.
