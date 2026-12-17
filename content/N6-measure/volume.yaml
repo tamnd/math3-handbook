@@ -1,0 +1,22 @@
+code: N6
+title: Measure
+slug: measure
+level: undergraduate
+year: 3
+budget: 450
+prerequisites: [N2, G1]
+lean_lib: N6
+chapters:
+  - 01-riemann-not-enough
+  - 02-sigma-algebras
+  - 03-lebesgue-measure
+  - 04-measurable-functions
+  - 05-lebesgue-integral
+  - 06-convergence-theorems
+  - 07-fubini-tonelli
+  - 08-lp-spaces
+  - 09-radon-nikodym
+  - 10-differentiation
+  - 11-change-of-variables
+  - 12-riesz-representation
+  - 13-hausdorff
