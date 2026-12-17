@@ -5764,13 +5764,3 @@
   home: N6/03-lebesgue-measure/06-omeas-stieltjes
   prerequisites: [premeasure, increasing-function, lebesgue-measure]
   mathlib: StieltjesFunction.measure
-- id: measure-distribution-function
-  term:
-    en: distribution function of a measure
-    vi: hàm phân phối của độ đo
-  forms:
-    en: [distribution function of the measure, distribution functions of measures]
-    vi: [các hàm phân phối của độ đo]
-  home: N6/03-lebesgue-measure/06-omeas-stieltjes
-  prerequisites: [lebesgue-stieltjes-measure, distribution-function]
-  mathlib: none

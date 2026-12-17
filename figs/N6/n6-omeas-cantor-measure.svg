@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.29pt" height="133.23pt" viewBox="0 0 370.29 133.23">
-<!-- figure n6-omeas-cantor-measure from figs/N6/n6-omeas-cantor-measure.py, function cantor_measure; no label -->
-<metadata id="m3-figure">{"name": "n6-omeas-cantor-measure", "source": "figs/N6/n6-omeas-cantor-measure.py", "function": "cantor_measure", "labels": [], "sha256": "9c704a05664bd3d7049c9f4bdb172c4dcd8e1f13078ba726627f7dfa027b0d5d", "alt": "Two panels. Left: the Cantor function, an increasing staircase from 0 to 1 that is flat on the removed middle thirds. Right: sixteen thin bars of the same height, about 5, standing on the sixteen intervals of the fourth stage of the Cantor set."}</metadata>
+<!-- figure n6-omeas-cantor-measure from figs/N6/n6-omeas-cantor-measure.py, function cantor_measure; fig:omeas-cantor-measure -->
+<metadata id="m3-figure">{"name": "n6-omeas-cantor-measure", "source": "figs/N6/n6-omeas-cantor-measure.py", "function": "cantor_measure", "labels": ["fig:omeas-cantor-measure"], "sha256": "9c704a05664bd3d7049c9f4bdb172c4dcd8e1f13078ba726627f7dfa027b0d5d", "alt": "Two panels. Left: the Cantor function, an increasing staircase from 0 to 1 that is flat on the removed middle thirds. Right: sixteen thin bars of the same height, about 5, standing on the sixteen intervals of the fourth stage of the Cantor set."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -21,7 +21,7 @@ We write $\mathcal{M}_{\mu^*}$ for the family of $\mu^*$-measurable sets.
 Two remarks make the test easier to use. First, $E = (E \cap A) \cup (E \setminus A)$, so subadditivity always gives $\mu^*(E) \le \mu^*(E \cap A) + \mu^*(E \setminus A)$. Only the inequality $\ge$ needs proof. Second, if $\mu^*(E) = \infty$ this inequality holds at once. So $A$ is measurable if and only if
 $$ \mu^*(E \cap A) + \mu^*(E \setminus A) \le \mu^*(E) \quad \text{for every } E \text{ with } \mu^*(E) < \infty. $$ {#eq:omeas-caratheodory-half}
 
-The test asks a lot: one bad test set is enough to fail it. Here are the outer measures of @ex:omeas-outer-examples again.
+The test is strict: one bad test set is enough to fail it. Here are the outer measures of @ex:omeas-outer-examples again.
 
 ::: example ex:omeas-caratheodory-examples
 1. For the counting outer measure every set passes the test: the number of points of $E$ is the number in $E \cap A$ plus the number in $E \setminus A$.
@@ -84,7 +84,7 @@ $$ m^*(A) + m^*([a, b] \setminus A) = b - a. $$ {#eq:omeas-lebesgue-original}
 This is the test of Carathéodory for the single test set $E = [a, b]$. For bounded sets the two definitions agree (@exr:omeas-lebesgue-original), but the test with every $E$ has a large advantage: it needs no interval $[a, b]$ and no inner measure, so it makes sense for any outer measure on any set. Carathéodory found it in 1914 when he built measures of curves and surfaces in $\mathbb{R}^n$, where there is no natural inner measure.
 
 ::: remark rem:omeas-vitali-fails
-A Vitali set $V$ is not Lebesgue measurable: if it were, the disjoint translates $V + q$ of @sec:omeas-outer would be measurable too (@sec:omeas-lebesgue shows that translates of measurable sets are measurable), and @thm:omeas-caratheodory would make $m^*$ countably additive on them, which we saw is impossible. So the test really throws sets away. By @eq:omeas-lebesgue-original some interval $[a, b]$ is a test set that a Vitali set cuts badly.
+A Vitali set $V$ is not Lebesgue measurable: if it were, the disjoint translates $V + q$ of @sec:omeas-outer would be measurable too (@sec:omeas-lebesgue shows that translates of measurable sets are measurable), and @thm:omeas-caratheodory would make $m^*$ countably additive on them, which we saw is impossible. So the test throws sets away. By @eq:omeas-lebesgue-original some interval $[a, b]$ is a test set that a Vitali set cuts badly.
 :::
 
 ::: check chk:omeas-caratheodory

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.95pt" height="133.23pt" viewBox="0 0 377.95 133.23">
-<!-- figure n6-omeas-stieltjes from figs/N6/n6-omeas-stieltjes.py, function stieltjes; no label -->
-<metadata id="m3-figure">{"name": "n6-omeas-stieltjes", "source": "figs/N6/n6-omeas-stieltjes.py", "function": "stieltjes", "labels": [], "sha256": "46b506a3671f36e99ed8468273b44f100e08b0cc667af10effd22e1fcca96b5d", "alt": "Two panels. Left: an increasing graph from 0 to 1 over the interval from 0 to 3, with an upward jump of 0.3 at 1 and of 0.2 at 2; filled dots mark the values at the jumps and hollow dots the limits from the left. Right: a hump-shaped density curve over the interval from 0 to 3, with two vertical stems of heights 0.3 and 0.2 at 1 and 2."}</metadata>
+<!-- figure n6-omeas-stieltjes from figs/N6/n6-omeas-stieltjes.py, function stieltjes; fig:omeas-stieltjes -->
+<metadata id="m3-figure">{"name": "n6-omeas-stieltjes", "source": "figs/N6/n6-omeas-stieltjes.py", "function": "stieltjes", "labels": ["fig:omeas-stieltjes"], "sha256": "46b506a3671f36e99ed8468273b44f100e08b0cc667af10effd22e1fcca96b5d", "alt": "Two panels. Left: an increasing graph from 0 to 1 over the interval from 0 to 3, with an upward jump of 0.3 at 1 and of 0.2 at 2; filled dots mark the values at the jumps and hollow dots the limits from the left. Right: a hump-shaped density curve over the interval from 0 to 3, with two vertical stems of heights 0.3 and 0.2 at 1 and 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

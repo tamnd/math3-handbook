@@ -2,7 +2,7 @@
 title: Lebesgue-Stieltjes measures
 ---
 
-Length is not the only way to weigh intervals. An increasing function $F$ can give the interval $(a, b]$ the weight $F(b) - F(a)$. Where $F$ is steep, short intervals weigh a lot; where $F$ is flat, they weigh nothing; and where $F$ jumps, a single point carries weight. N3 used such weights for the integral of Riemann and Stieltjes. This section turns them into measures, and every measure on the line that is finite on bounded sets arises in this way.
+Length is not the only way to weigh intervals. An increasing function $F$ can give the interval $(a, b]$ the weight $F(b) - F(a)$. Where $F$ is steep, short intervals weigh much; where $F$ is flat, they weigh nothing; and where $F$ jumps, a single point carries weight. N3 used such weights for the integral of Riemann and Stieltjes. This section turns them into measures, and every measure on the line that is finite on bounded sets arises in this way.
 
 @fig:omeas-stieltjes shows a function $F$ with a smooth part and two jumps, and the measure it gives. On $[0, 3]$ the smooth part spreads mass with the density $F'$, and the jumps put the masses $0.3$ and $0.2$ at the points $1$ and $2$.
 
@@ -25,18 +25,12 @@ Let $F : \mathbb{R} \to \mathbb{R}$ be increasing and right continuous. A **Lebe
 $$ \mu_F((a, b]) = F(b) - F(a) \quad \text{for all } a < b. $$ {#eq:omeas-stieltjes}
 :::
 
-::: definition def:omeas-distribution-function (Distribution function of a measure)
-Let $\mu$ be a measure on the Borel sets of $\mathbb{R}$ that is finite on bounded sets. The **distribution function of the measure** $\mu$ is
-$$ F_\mu(x) = \begin{cases} \mu((0, x]) & x \ge 0, \\ -\mu((x, 0]) & x < 0. \end{cases} $$ {#eq:omeas-distribution-function}
-:::
-
-For a probability measure P1 uses $\mu((-\infty, x])$ instead (@def:distribution-function), which differs from $F_\mu$ by the constant $\mu((-\infty, 0])$. Both choices give the same differences $F(b) - F(a)$, and those are what the measure sees.
-
 ## Existence and uniqueness
 
 ::: theorem thm:omeas-stieltjes (Lebesgue-Stieltjes measures)
 1. For every increasing right continuous $F : \mathbb{R} \to \mathbb{R}$ there is exactly one Borel measure $\mu_F$ with @eq:omeas-stieltjes. Two such functions $F$ and $G$ give the same measure if and only if $F - G$ is constant.
-2. Every Borel measure $\mu$ on $\mathbb{R}$ that is finite on bounded sets is $\mu_F$ for $F = F_\mu$.
+2. Every Borel measure $\mu$ on $\mathbb{R}$ that is finite on bounded sets is $\mu_F$ for its distribution function
+$$ F_\mu(x) = \mu((0, x]) \text{ for } x \ge 0, \qquad F_\mu(x) = -\mu((x, 0]) \text{ for } x < 0. $$ {#eq:omeas-distribution-function}
 :::
 
 The proof follows the road of @sec:omeas-extension: define $\mu_0$ on the algebra $\mathcal{A}$ of finite disjoint unions of intervals $(a, b]$, show that it is a premeasure, and extend it. Only the countable additivity of $\mu_0$ needs work, and it uses the chain of intervals from @thm:omeas-interval with $F$ in place of length.
@@ -54,10 +48,8 @@ Let $\varepsilon \to 0$. If $a = -\infty$ or $b = \infty$, apply the bounded cas
 
 *Extension.* By @thm:omeas-extension, $\mu_0$ extends to a measure on $\sigma(\mathcal{A})$, the Borel sets, and the extension is unique. Any Borel measure with @eq:omeas-stieltjes agrees with $\mu_0$ on $\mathcal{A}$, so it is this extension. Adding a constant to $F$ does not change $\mu_0$. If $\mu_F = \mu_G$, then $F(x) - F(0) = G(x) - G(0)$ for all $x$, from the intervals $(0, x]$ or $(x, 0]$.
 
-*Part 2.* $F_\mu$ is increasing, and it is right continuous by continuity from above, as at the start of this section. For $0 \le a < b$ we have $F_\mu(b) - F_\mu(a) = \mu((0, b]) - \mu((0, a]) = \mu((a, b])$, and the cases $a < 0 \le b$ and $a < b < 0$ are the same computation. By the uniqueness in part 1, $\mu = \mu_{F_\mu}$.
+*Part 2.* $F_\mu$ is increasing, and it is right continuous by continuity from above, as at the start of this section. For $0 \le a < b$ we have $F_\mu(b) - F_\mu(a) = \mu((0, b]) - \mu((0, a]) = \mu((a, b])$, and the cases $a < 0 \le b$ and $a < b < 0$ are the same computation. By the uniqueness in part 1, $\mu = \mu_{F_\mu}$. For a probability, P1 uses $\mu((-\infty, x])$ instead (@def:distribution-function), which differs from $F_\mu$ by a constant.
 :::
-
-The measure $\mu_F$ is defined on the Borel sets. As in @sec:omeas-extension it extends to the $\sigma$-algebra $\mathcal{M}_{\mu_F^*}$ of the outer measure, which depends on $F$.
 
 ## Examples
 
@@ -103,7 +95,7 @@ Let $F(x) = \frac{x}{2}$ on $[0, 1)$, $F = \frac34$ on $[1, 2)$, $F(x) = \frac34
 8. return $s$
 :::
 
-Steps 2 to 8 are these lines of the Go package. $F$ is given by its knots: points with the left limit and the value of $F$, joined by straight lines. All the numbers are exact fractions.
+Steps 2 to 8 are these lines of the Go package, with $F$ given by its knots and exact fractions.
 
 ```go file=examples/N6/outer/outer.go region=stieltjes
 var parts []Interval
@@ -128,7 +120,7 @@ for i := 0; i < len(parts); {
 }
 ```
 
-The merged intervals are disjoint and lie in sorted order, so the answer is a sum over disjoint sets, as countable additivity requires. The tests of the package check @ex:omeas-stieltjes-merge, the union $(\frac12, 1] \cup (1, \frac52]$ of measure $\frac58$, and the measure of $(\frac12, 3]$ for $F = \lfloor x \rfloor$, which counts the integers $1, 2, 3$.
+The merged intervals are disjoint, so the answer is a sum over disjoint sets. The tests of the package check @ex:omeas-stieltjes-merge and $\mu_F((\frac12, 3]) = 3$ for $F = \lfloor x \rfloor$.
 
 ::: check chk:omeas-stieltjes
 1. For the $F$ of @fig:omeas-stieltjes, find $\mu_F(\{1\})$, $\mu_F([1, 2))$ and $\mu_F((2, \infty))$.

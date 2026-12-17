@@ -85,11 +85,7 @@ The fat Cantor set $S$ has measure $\frac12$. The stage $S_k$ is a union of $2^k
 
 The general statement is @exr:omeas-finite-union. In Chapter 5 the same idea shows that step functions are dense among integrable functions.
 
-## A set that is not regular from inside
-
-Inner regularity uses compact sets, which are closed. One may ask whether closed sets can be replaced by sets with interior, the way Jordan content uses squares inside the set. They cannot. The fat Cantor set $S$ has $m(S) = \frac12$, but $S$ contains no interval, so every open set inside $S$ is empty, and
-$$ \sup \{ m(V) : V \subseteq S, \ V \text{ open} \} = 0 < \tfrac12. $$
-The inner approximation by compact sets works because compact sets can be as thin as $S$ itself.
+Inner regularity needs compact sets, not open ones: the fat Cantor set $S$ has $m(S) = \frac12$, but it contains no interval, so the only open set inside it is empty.
 
 ::: check chk:omeas-regularity
 1. Give an open set $U \supseteq [0, 1]$ with $m(U \setminus [0, 1]) < 0.01$, and a compact $K \subseteq (0, 1)$ with $m((0, 1) \setminus K) < 0.01$.

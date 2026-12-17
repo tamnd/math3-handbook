@@ -1,5 +1,5 @@
 title: "Outer measure and the construction of Lebesgue measure"
 budget: 34
-concepts: [outer-measure, lebesgue-outer-measure, caratheodory-measurable, lebesgue-measurable-set, lebesgue-measure, premeasure, lebesgue-stieltjes-measure, measure-distribution-function, outer-regular-measure, inner-regular-measure]
+concepts: [outer-measure, lebesgue-outer-measure, caratheodory-measurable, lebesgue-measurable-set, lebesgue-measure, premeasure, lebesgue-stieltjes-measure, outer-regular-measure, inner-regular-measure]
 figures: [n6-omeas-opening, n6-omeas-rationals, n6-omeas-split, n6-omeas-cantor, n6-omeas-regularity, n6-omeas-stieltjes, n6-omeas-cantor-measure, n6-omeas-dyadic-disc, n6-omeas-dilation, n6-omeas-quantile]
 sources: [jordan1892, smith1875, cantor1883, borel1898, lebesgue1902, vitali1905, stieltjes1894, radon1913, caratheodory1914, caratheodory1918, folland1999, steinshakarchi2005, tao2011, mathlib2026]

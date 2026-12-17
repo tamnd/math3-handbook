@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="146.1pt" height="154.44pt" viewBox="0 0 146.1 154.44">
-<!-- figure n6-omeas-regularity from figs/N6/n6-omeas-regularity.py, function regularity; no label -->
-<metadata id="m3-figure">{"name": "n6-omeas-regularity", "source": "figs/N6/n6-omeas-regularity.py", "function": "regularity", "labels": [], "sha256": "3a085f71c954e01dd21f8860ee8ab857c76b24dd9099a8494df68a7bb44cd3bb", "alt": "A rounded three-lobed region E, drawn light. Inside it a smaller copy K of the same shape is dark, and around it a larger copy U is outlined by a dashed curve. K lies inside E and E inside U."}</metadata>
+<!-- figure n6-omeas-regularity from figs/N6/n6-omeas-regularity.py, function regularity; fig:omeas-regularity -->
+<metadata id="m3-figure">{"name": "n6-omeas-regularity", "source": "figs/N6/n6-omeas-regularity.py", "function": "regularity", "labels": ["fig:omeas-regularity"], "sha256": "3a085f71c954e01dd21f8860ee8ab857c76b24dd9099a8494df68a7bb44cd3bb", "alt": "A rounded three-lobed region E, drawn light. Inside it a smaller copy K of the same shape is dark, and around it a larger copy U is outlined by a dashed curve. K lies inside E and E inside U."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

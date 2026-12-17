@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="126.35pt" viewBox="0 0 373.06 126.35">
-<!-- figure n6-omeas-split from figs/N6/n6-omeas-split.py, function split; no label -->
-<metadata id="m3-figure">{"name": "n6-omeas-split", "source": "figs/N6/n6-omeas-split.py", "function": "split", "labels": [], "sha256": "7b844dee7a39c11c1ca2ded3027491fdf929f9971983440a6e350a7adb561145", "alt": "Two panels. Left: an ellipse E and a circle A that overlaps its right end; the part of E inside A is dark and the rest of E is light. Right: a number line with the interval E from 0.3 to 1.6 and the half line A from 1 to the right; the piece of E in A, of length 0.6, is dark and the piece outside, of length 0.7, is light."}</metadata>
+<!-- figure n6-omeas-split from figs/N6/n6-omeas-split.py, function split; fig:omeas-split -->
+<metadata id="m3-figure">{"name": "n6-omeas-split", "source": "figs/N6/n6-omeas-split.py", "function": "split", "labels": ["fig:omeas-split"], "sha256": "7b844dee7a39c11c1ca2ded3027491fdf929f9971983440a6e350a7adb561145", "alt": "Two panels. Left: an ellipse E and a circle A that overlaps its right end; the part of E inside A is dark and the rest of E is light. Right: a number line with the interval E from 0.3 to 1.6 and the half line A from 1 to the right; the piece of E in A, of length 0.6, is dark and the piece outside, of length 0.7, is light."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

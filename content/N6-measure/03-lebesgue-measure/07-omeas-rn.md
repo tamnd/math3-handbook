@@ -63,9 +63,7 @@ The squares inside $E$ lie in $E$, and they overlap only along edges, which have
 | $k$ | inner area | outer area | gap |
 |---|---|---|---|
 | 1 | 1 | 4 | 3 |
-| 3 | 2.5625 | 3.5 | 0.9375 |
 | 5 | 3.007812 | 3.253906 | 0.246094 |
-| 7 | 3.107910 | 3.170166 | 0.062256 |
 | 10 | 3.137589 | 3.145397 | 0.007809 |
 
 The gap halves when $k$ grows by one. The squares in the gap are the squares that meet the circle, about $8 \cdot 2^k$ of them, each of area $4^{-k}$.
@@ -123,7 +121,7 @@ Since $D_k \supseteq \prod_i (a_i + 2^{-k}, b_i - 2^{-k}]$ and $D_k' \subseteq \
 Let $\mathcal{A}_n$ be the finite disjoint unions of boxes $\prod_i (a_i, b_i]$ with $-\infty \le a_i < b_i \le \infty$. As on the line, this is an algebra that generates the Borel sets, and $m$ on $\mathcal{A}_n$ is a $\sigma$-finite premeasure. An unbounded box is the increasing union of bounded ones, so by continuity from below $\mu = c \, m$ on $\mathcal{A}_n$. Both $\mu$ and $c \, m$ are measures on the Borel sets that extend the $\sigma$-finite premeasure $c \, m$ on $\mathcal{A}_n$, so they are equal by @thm:omeas-extension.
 :::
 
-The condition $c < \infty$ matters. The measure that gives every nonempty Borel set the measure $\infty$ is translation invariant, and so is counting measure; neither is a multiple of $m$. The same kind of uniqueness holds for the Haar measure of a locally compact group, a subject beyond this volume.
+The condition $c < \infty$ matters. The measure that gives every nonempty Borel set the measure $\infty$ is translation invariant, and so is counting measure; neither is a multiple of $m$.
 
 ::: check chk:omeas-rn
 1. Find $m_2$ of the triangle with corners $(0, 0)$, $(1, 0)$, $(0, 1)$ by @prop:omeas-jordan, and say why the diagonal side has measure $0$.

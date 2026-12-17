@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.94pt" height="131.55pt" viewBox="0 0 377.94 131.55">
-<!-- figure n6-omeas-dyadic-disc from figs/N6/n6-omeas-dyadic-disc.py, function dyadic_disc; no label -->
-<metadata id="m3-figure">{"name": "n6-omeas-dyadic-disc", "source": "figs/N6/n6-omeas-dyadic-disc.py", "function": "dyadic_disc", "labels": [], "sha256": "cd1cc1391d2dea982323e446e18a07d1c1f4b48bba8ad0f95da32da85515f247", "alt": "Three panels, each with the unit circle over a grid of squares of side 1/2, 1/4 and 1/8. The squares inside the disc are dark and the squares that only meet it are light. Under the panels the dark area and the total area are 1 and 4, 2 and 3.75, and 2.56 and 3.5."}</metadata>
+<!-- figure n6-omeas-dyadic-disc from figs/N6/n6-omeas-dyadic-disc.py, function dyadic_disc; fig:omeas-dyadic-disc -->
+<metadata id="m3-figure">{"name": "n6-omeas-dyadic-disc", "source": "figs/N6/n6-omeas-dyadic-disc.py", "function": "dyadic_disc", "labels": ["fig:omeas-dyadic-disc"], "sha256": "cd1cc1391d2dea982323e446e18a07d1c1f4b48bba8ad0f95da32da85515f247", "alt": "Three panels, each with the unit circle over a grid of squares of side 1/2, 1/4 and 1/8. The squares inside the disc are dark and the squares that only meet it are light. Under the panels the dark area and the total area are 1 and 4, 2 and 3.75, and 2.56 and 3.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

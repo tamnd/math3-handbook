@@ -14,15 +14,12 @@ Chapter 1 showed that no length can be defined on all subsets of $\mathbb{R}$, a
 
 After this chapter you can:
 
-- compute the outer measure of simple sets from covers by intervals, and prove that a countable set has outer measure $0$;
-- prove that the outer measure of an interval is its length;
-- state the test of Carathéodory and prove that the sets that pass it form a $\sigma$-algebra on which the outer measure is a complete measure;
-- prove that every Borel set of $\mathbb{R}$ is Lebesgue measurable, and compute the measure of the Cantor set and of a fat Cantor set;
-- squeeze a measurable set between a compact set and an open set, and between an $F_\sigma$ set and a $G_\delta$ set;
-- extend a premeasure on an algebra to a measure, and say when the extension is unique;
-- build the Lebesgue-Stieltjes measure of an increasing right continuous function, and compute it on unions of intervals;
-- count dyadic squares to bound the measure of a planar set, and compare Lebesgue measure with Jordan content;
-- prove that Lebesgue measure is the only translation invariant measure on $\mathbb{R}^n$ that gives the unit cube the measure $1$.
+- compute outer measures from covers, and prove that an interval has outer measure equal to its length;
+- prove that the sets that pass the test of Carathéodory form a $\sigma$-algebra, and that it contains the Borel sets;
+- squeeze a measurable set between a compact set and an open set;
+- extend a premeasure to a measure, and build the Lebesgue-Stieltjes measure of an increasing right continuous function;
+- count dyadic squares to bound a planar measure, and compare Lebesgue measure with Jordan content;
+- prove that Lebesgue measure is the only translation invariant measure on $\mathbb{R}^n$ with $m([0, 1]^n) = 1$.
 
 ## Prerequisites
 

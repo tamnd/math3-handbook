@@ -9,23 +9,8 @@ Let $q_1, q_2, \dots$ list the rationals in $[0, 1]$.
 2. Show that the irrationals in $[0, 1]$ have outer measure $1$.
 :::
 
-::: exercise exr:omeas-no-seven {level=1}
-Let $A$ be the set of $x \in [0, 1]$ that have a decimal expansion with no digit $7$. Show that $m^*(A) = 0$. How many intervals of length $10^{-3}$ cover $A$, and what is their total length?
-:::
-
 ::: exercise exr:omeas-floor {level=1}
 Let $F(x) = \lfloor x \rfloor$. Find $\mu_F((0, \frac52])$, $\mu_F([0, 1))$ and $\mu_F(\{3\})$. Show that $\mu_F(B)$ is the number of integers in $B$ for every Borel set $B$.
-:::
-
-::: exercise exr:omeas-restrict-outer {level=2}
-Let $\mu^*$ be an outer measure on $X$, let $Y \subseteq X$, and let $\nu^*(E) = \mu^*(E \cap Y)$ for $E \subseteq X$.
-
-1. Show that $\nu^*$ is an outer measure and that every $\mu^*$-measurable set is $\nu^*$-measurable.
-2. Let $\mu^* = m^*$ and $Y = [0, 1]$. Find a set that is $\nu^*$-measurable but not Lebesgue measurable.
-:::
-
-::: exercise exr:omeas-g-delta {level=2}
-Find a $G_\delta$ set $G$ with $\mathbb{Q} \subseteq G$ and $m(G) = 0$, and an $F_\sigma$ set $H$ with $H \subseteq [0, 1] \setminus \mathbb{Q}$ and $m(H) = 1$. Is $G$ countable?
 :::
 
 ::: exercise exr:omeas-simple-outer {level=2}

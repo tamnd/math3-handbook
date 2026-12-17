@@ -57,23 +57,8 @@ title: Solutions
 2. $[0, 1]$ is the union of its rationals and its irrationals $I$. So $1 \le 0 + m^*(I)$, and $m^*(I) \le m^*([0, 1]) = 1$.
 :::
 
-::: solution exr:omeas-no-seven
-If $x = 0.d_1 d_2 \dots$ with no digit $7$, then $x$ lies in the interval $[0.d_1 \dots d_k, 0.d_1 \dots d_k + 10^{-k}]$. There are $9^k$ such intervals, of total length $0.9^k$. So $m^*(A) \le 0.9^k$ for each $k$, and $m^*(A) = 0$. For $k = 3$ there are $729$ intervals of total length $0.729$.
-:::
-
 ::: solution exr:omeas-floor
 $\mu_F((0, \frac52]) = F(\frac52) - F(0) = 2$. The intervals $(n - \frac1k, n]$ decrease to $\{n\}$, so $\mu_F(\{n\}) = n - (n - 1) = 1$. The intervals $(n, n + 1 - \frac1k]$ increase to $(n, n + 1)$ and have measure $0$, so $\mu_F((n, n+1)) = 0$. Hence $\mu_F([0, 1)) = 1$ and $\mu_F(\{3\}) = 1$. The complement of $\mathbb{Z}$ is a countable union of sets of measure $0$, so $\mu_F(B) = \mu_F(B \cap \mathbb{Z}) = \sum_{n \in B \cap \mathbb{Z}} 1$.
-:::
-
-::: solution exr:omeas-restrict-outer
-1. $\nu^*(\emptyset) = 0$, and $\nu^*$ is monotone. Since $(\bigcup_j E_j) \cap Y = \bigcup_j (E_j \cap Y)$, countable subadditivity carries over. If $A$ is $\mu^*$-measurable, test it with $E \cap Y$: $\nu^*(E \cap A) + \nu^*(E \setminus A) = \mu^*((E \cap Y) \cap A) + \mu^*((E \cap Y) \setminus A) = \mu^*(E \cap Y) = \nu^*(E)$.
-2. Let $V$ be a Vitali set in $[0, 1)$. Then $V + 2$ is not Lebesgue measurable, by @rem:omeas-vitali-fails and translation, but $\nu^*(V + 2) = 0$, so it is $\nu^*$-measurable by @prop:omeas-null-measurable.
-:::
-
-::: solution exr:omeas-g-delta
-List $\mathbb{Q}$ as $q_1, q_2, \dots$, let $U_n = \bigcup_j (q_j - 2^{-j-n}, q_j + 2^{-j-n})$ and $G = \bigcap_n U_n$. Then $G$ is a $G_\delta$ set that contains $\mathbb{Q}$, and $m(G) \le m(U_n) \le 2^{1-n}$ for every $n$, so $m(G) = 0$. Let $H = \bigcup_n ([0, 1] \setminus U_n)$, an $F_\sigma$ set inside $[0, 1] \setminus \mathbb{Q}$ with $m(H) \ge 1 - 2^{1-n}$ for each $n$, so $m(H) = 1$.
-
-$G$ is not countable. Each $U_n$ is open and dense. If $G = \{g_1, g_2, \dots\}$, then the open dense sets $U_n$ and $\mathbb{R} \setminus \{g_k\}$ would have an empty intersection, against the Baire category theorem of N3.
 :::
 
 ::: solution exr:omeas-simple-outer

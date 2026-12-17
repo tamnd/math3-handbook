@@ -69,18 +69,14 @@ Such a $\nu$ gives each set of $\mathcal{A}$ the measure $\mu_0$ of @ex:omeas-le
 
 ## When uniqueness fails
 
-Part 3 needs $\sigma$-finiteness, and the next example shows why.
-
 ::: example ex:omeas-not-unique
-Let $X = \mathbb{Q}$, and let $\mathcal{A}$ be the finite disjoint unions of sets $(a, b] \cap \mathbb{Q}$ with $-\infty \le a < b \le \infty$. Let $\mu_0(\varnothing) = 0$ and $\mu_0(A) = \infty$ for nonempty $A \in \mathcal{A}$. This is a premeasure: if a nonempty set of $\mathcal{A}$ is a disjoint union of sets of $\mathcal{A}$, one of them is nonempty, and both sides of @eq:omeas-premeasure are $\infty$. It is not $\sigma$-finite.
-
-Every one point set is in $\sigma(\mathcal{A})$, since $\{q\} = \bigcap_n (q - \frac1n, q] \cap \mathbb{Q}$, so $\sigma(\mathcal{A})$ is the family of all subsets of $\mathbb{Q}$, which are countable. The counting measure on $\mathbb{Q}$ extends $\mu_0$, since each nonempty set of $\mathcal{A}$ is infinite. So does twice the counting measure, and so does the measure that gives every nonempty set the measure $\infty$, which is the $\mu$ of @thm:omeas-extension. Three different measures extend the same premeasure.
+Let $X = \mathbb{Q}$, let $\mathcal{A}$ be the finite disjoint unions of sets $(a, b] \cap \mathbb{Q}$, and let $\mu_0(A) = \infty$ for every nonempty $A \in \mathcal{A}$. This is a premeasure that is not $\sigma$-finite. Since $\{q\} = \bigcap_n (q - \frac1n, q] \cap \mathbb{Q}$, $\sigma(\mathcal{A})$ contains all subsets of $\mathbb{Q}$. Counting measure and twice counting measure both extend $\mu_0$, since each nonempty set of $\mathcal{A}$ is infinite. So part 3 needs $\sigma$-finiteness.
 :::
 
 The measure $\mu$ of the theorem is defined on all of $\mathcal{M}_{\mu^*}$, which can be larger than $\sigma(\mathcal{A})$. For length, $\sigma(\mathcal{A})$ is the Borel $\sigma$-algebra and $\mathcal{M}_{m^*}$ is $\mathcal{L}$. By @cor:omeas-borel-modulo-null, the extra sets differ from Borel sets by subsets of Borel null sets. The same holds for every $\sigma$-finite premeasure (@exr:omeas-completion).
 
 ::: check chk:omeas-extension
 1. Is the family of finite unions of open intervals of $\mathbb{R}$ an algebra?
-2. In part 1 of the proof, why can we not simply write $\mu_0(A) \le \sum_k \mu_0(A_k)$ without the sets $B_k$?
+2. In part 1 of the proof, why can we not write $\mu_0(A) \le \sum_k \mu_0(A_k)$ without the sets $B_k$?
 3. On $X = \{1, 2, 3\}$ let $\mathcal{A} = \{\varnothing, \{1\}, \{2, 3\}, X\}$ and $\mu_0(\{1\}) = 1$, $\mu_0(\{2, 3\}) = 2$. Describe all measures on the subsets of $X$ that extend $\mu_0$, and the measure $\mu$ of @thm:omeas-extension.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
-<!-- figure n6-omeas-opening from figs/N6/n6-omeas-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "n6-omeas-opening", "source": "figs/N6/n6-omeas-opening.py", "function": "opening", "labels": [], "sha256": "f25cae1c548ca4170c1fc6e581f4b50f43081667cb8f7bae43697b10961bfb74", "alt": "A number line from 0 to 1 with a set drawn on it: a thick piece from 0.2 to 0.5 and dots that crowd toward 0.9. Above it three rows of bars cover the set: one long bar of total length 0.8, two bars of total length 0.7, and a bar over the thick piece with seven short bars over the dots, of total length 0.41."}</metadata>
+<!-- figure n6-omeas-opening from figs/N6/n6-omeas-opening.py, function opening; fig:omeas-opening -->
+<metadata id="m3-figure">{"name": "n6-omeas-opening", "source": "figs/N6/n6-omeas-opening.py", "function": "opening", "labels": ["fig:omeas-opening"], "sha256": "f25cae1c548ca4170c1fc6e581f4b50f43081667cb8f7bae43697b10961bfb74", "alt": "A number line from 0 to 1 with a set drawn on it: a thick piece from 0.2 to 0.5 and dots that crowd toward 0.9. Above it three rows of bars cover the set: one long bar of total length 0.8, two bars of total length 0.7, and a bar over the thick piece with seven short bars over the dots, of total length 0.41."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

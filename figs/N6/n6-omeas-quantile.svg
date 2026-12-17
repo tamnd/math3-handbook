@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.54pt" height="150.75pt" viewBox="0 0 282.54 150.75">
-<!-- figure n6-omeas-quantile from figs/N6/n6-omeas-quantile.py, function quantile; no label -->
-<metadata id="m3-figure">{"name": "n6-omeas-quantile", "source": "figs/N6/n6-omeas-quantile.py", "function": "quantile", "labels": [], "sha256": "f42e1ff58c235a3f3fdc611b6e50d7ffe65f837c623412f954a96efd5e64eac7", "alt": "The graph of an increasing distribution function from 0 to 1 over the interval from 0 to 3: a ramp to 1/2, a jump to 3/4 at x = 1, a flat part up to 2 and a second ramp to 1 at 3. Six horizontal arrows start at heights on the vertical axis, meet the graph, and turn down to the x-axis at 0.2, 0.6, 1, 1, 2.4 and 2.8."}</metadata>
+<!-- figure n6-omeas-quantile from figs/N6/n6-omeas-quantile.py, function quantile; fig:omeas-quantile -->
+<metadata id="m3-figure">{"name": "n6-omeas-quantile", "source": "figs/N6/n6-omeas-quantile.py", "function": "quantile", "labels": ["fig:omeas-quantile"], "sha256": "f42e1ff58c235a3f3fdc611b6e50d7ffe65f837c623412f954a96efd5e64eac7", "alt": "The graph of an increasing distribution function from 0 to 1 over the interval from 0 to 3: a ramp to 1/2, a jump to 3/4 at x = 1, a flat part up to 2 and a second ramp to 1 at 3. Six horizontal arrows start at heights on the vertical axis, meet the graph, and turn down to the x-axis at 0.2, 0.6, 1, 1, 2.4 and 2.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

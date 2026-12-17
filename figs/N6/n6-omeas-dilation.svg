@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.09pt" height="125.98pt" viewBox="0 0 269.09 125.98">
-<!-- figure n6-omeas-dilation from figs/N6/n6-omeas-dilation.py, function dilation; no label -->
-<metadata id="m3-figure">{"name": "n6-omeas-dilation", "source": "figs/N6/n6-omeas-dilation.py", "function": "dilation", "labels": [], "sha256": "07013e5a7dcfde254a13fc345516da2b01c52c8af989bc9dcd3f3aa53a21c917", "alt": "Two panels on one grid. Left: an L-shaped set E made of three unit squares. Right: the set 2E, an L twice as wide and twice as high, made of twelve unit squares; one of its squares of side 2 is outlined to show that it is four unit squares."}</metadata>
+<!-- figure n6-omeas-dilation from figs/N6/n6-omeas-dilation.py, function dilation; fig:omeas-dilation -->
+<metadata id="m3-figure">{"name": "n6-omeas-dilation", "source": "figs/N6/n6-omeas-dilation.py", "function": "dilation", "labels": ["fig:omeas-dilation"], "sha256": "07013e5a7dcfde254a13fc345516da2b01c52c8af989bc9dcd3f3aa53a21c917", "alt": "Two panels on one grid. Left: an L-shaped set E made of three unit squares. Right: the set 2E, an L twice as wide and twice as high, made of twelve unit squares; one of its squares of side 2 is outlined to show that it is four unit squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

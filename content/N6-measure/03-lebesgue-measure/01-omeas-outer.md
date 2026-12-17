@@ -84,7 +84,7 @@ The picked intervals are some of the $I_k$, so $\sum_k \ell(I_k) \ge b - a$. Thi
 If $I$ is any bounded interval with ends $a < b$, then $[a + \varepsilon, b - \varepsilon] \subseteq I \subseteq [a, b]$ for small $\varepsilon > 0$, and by monotonicity $b - a - 2\varepsilon \le m^*(I) \le b - a$. An unbounded interval contains intervals $[c, c + n]$ for every $n$, so its outer measure is at least $n$ for every $n$.
 :::
 
-N3 proved the bound $\sum_k \ell(I_k) \ge b - a$ as @thm:leb-interval-not-null, by the same chain of intervals. Here it is the step that ties outer measure to length. For example, the interval $[0, 1]$ has outer measure $1$, its rationals have outer measure $0$ (@prop:omeas-countable-null), and by @eq:omeas-subadditive its irrationals have outer measure at least $1 - 0 = 1$. So the irrationals of $[0, 1]$ cannot be covered by intervals of total length less than $1$, although they contain no interval.
+N3 proved the same bound as @thm:leb-interval-not-null. For example, the interval $[0, 1]$ has outer measure $1$, its rationals have outer measure $0$ (@prop:omeas-countable-null), and by @eq:omeas-subadditive its irrationals have outer measure at least $1 - 0 = 1$. So the irrationals of $[0, 1]$ cannot be covered by intervals of total length less than $1$, although they contain no interval.
 
 ## Outer measure is not additive
 
