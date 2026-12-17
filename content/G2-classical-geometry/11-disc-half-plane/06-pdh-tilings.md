@@ -27,7 +27,7 @@ Horocycles with the centre $1$ (circles that touch the unit circle at $1$) and e
 ## Ideal triangles
 
 ::: definition def:pdh-ideal-triangle (Ideal triangle)
-An **ideal triangle** has three ideal points as its vertices and the three lines that join them as its sides.
+An **ideal triangle** has three ideal points as its vertices and the three lines that join them as its sides. @fig:pdh-ideal shows one in $\mathbb{U}$.
 :::
 
 ::: proposition prop:pdh-ideal-area (Ideal triangles)
