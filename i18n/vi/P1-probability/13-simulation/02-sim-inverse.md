@@ -1,7 +1,7 @@
 ---
 title: Phép biến đổi ngược
 source: content/P1-probability/13-simulation/02-sim-inverse.md
-source_hash: "d8296428"
+source_hash: "64b50b22"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Cho $F$ là một hàm phân phối.
 
 ::: proof
 Phần 1 là @thm:quantile-transform: theo quy tắc đổi chỗ, $\mathbb{P}(X \le x) = \mathbb{P}(U \le F(x)) = F(x)$. Phần 2 được để lại cho @exr:sim-integral-transform.
+:::
+
+::: lean thm:inverse-transform
 :::
 
 Phần 2 được gọi là phép biến đổi tích phân xác suất. Nó cần tính liên tục của $F$: với một đồng xu có $X \in \{0, 1\}$, $F(X)$ chỉ nhận các giá trị $\frac12$ và 1. @sec:sim-testing dùng phần 2 để biến mọi phép kiểm định một bộ lấy mẫu liên tục thành một phép kiểm định các số đều.

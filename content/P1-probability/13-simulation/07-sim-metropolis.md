@@ -44,6 +44,9 @@ by the symmetry of $Q$ and of the minimum. For $i = j$ the two sides are equal. 
 If $Q(i, j) > 0$, then $P(i, j) > 0$, because $\pi(j) > 0$. So each path of positive probability under $Q$ has positive probability under $P$, and $P$ is irreducible when $Q$ is. The ergodic theorem (@thm:markov-ergodic) gives the convergence of the averages. A state $i$ with $P(i, i) > 0$ has the period 1, so the irreducible chain is aperiodic (@prop:markov-period-class), and @thm:markov-convergence gives the convergence of the law.
 :::
 
+::: lean thm:metropolis-stationary
+:::
+
 The theorem also holds with a proposal that is not symmetric if step 3 accepts with the probability $\min\big(1, \pi(j) Q(j, i) / (\pi(i) Q(i, j))\big)$. This is the Metropolis-Hastings algorithm of Keith Hastings (1970) [@hastings1970], and @exr:sim-hastings proves it.
 
 ## A chain on the real line

@@ -1,7 +1,7 @@
 ---
 title: Mẫu chuẩn
 source: content/P1-probability/13-simulation/05-sim-normal.md
-source_hash: "1a32ef8a"
+source_hash: "76290f20"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Phân phối chuẩn là phân phối được dùng nhiều nhất trong mô ph
 Cho $U_1$ và $U_2$ độc lập và có phân phối đều trên $(0, 1)$. Đặt
 $$ R = \sqrt{-2 \ln U_1} , \qquad \Theta = 2\pi U_2 , \qquad Z_1 = R \cos\Theta , \qquad Z_2 = R \sin\Theta . $$
 Khi đó $Z_1$ và $Z_2$ độc lập, và mỗi biến có phân phối chuẩn tắc.
+:::
+
+::: lean thm:box-muller
 :::
 
 Chứng minh được để lại cho @exr:sim-box-muller-full. Bài tập đó tính mật độ của $(Z_1, Z_2)$ bằng phép đổi biến của @thm:jd-change-of-variables, như trong @ex:jd-polar-normal.

@@ -27,6 +27,9 @@ $$ \mathbb{P}\Big( |\hat\theta_n - \theta| \le z \frac{\sigma}{\sqrt n} \Big) \t
 The variables $Y_k = h(X_k)$ are independent with the law of $h(X)$ (@prop:jd-functions-independent), with the mean $\theta$ and the variance $\sigma^2$. Part 1 is linearity of expectation and @thm:variance-of-sum for independent variables: $\operatorname{Var}(\hat\theta_n) = \frac{1}{n^2} \cdot n \sigma^2$. Part 2 is the strong law of large numbers (@thm:strong-law) for the $Y_k$. For part 3, the standardized sum $Z_n = \sqrt n (\hat\theta_n - \theta) / \sigma$ converges in distribution to $\mathcal N(0, 1)$ by @thm:clt. Since $\Phi$ is continuous, $\mathbb{P}(-z \le Z_n \le z) \to \Phi(z) - \Phi(-z) = 2\Phi(z) - 1$.
 :::
 
+::: lean thm:monte-carlo-error
+:::
+
 In practice $\sigma$ is unknown, and the program uses $s_n$ in its place. The interval $\hat\theta_n \pm 1.96 \, s_n / \sqrt n$ then has the asymptotic level $0.95$, as @def:confidence-interval and the remark after it say. This is the error bar of a Monte Carlo estimate: report the estimate with its standard error, and the reader can form the interval.
 
 Three facts follow from the theorem, and they rule the practice of simulation.

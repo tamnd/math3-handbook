@@ -1,7 +1,7 @@
 ---
 title: Xích Markov và thuật toán Metropolis
 source: content/P1-probability/13-simulation/07-sim-metropolis.md
-source_hash: "5e3fd108"
+source_hash: "c6c57829"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $$ \pi(i) P(i, j) = Q(i, j) \min\big( \pi(i), \pi(j) \big) = Q(j, i) \min\big( \
 nhờ tính đối xứng của $Q$ và của hàm min. Với $i = j$, hai vế bằng nhau. Vậy $\pi$ là phân phối dừng theo @prop:detailed-balance-stationary.
 
 Nếu $Q(i, j) > 0$, thì $P(i, j) > 0$, vì $\pi(j) > 0$. Vậy mỗi đường đi có xác suất dương theo $Q$ cũng có xác suất dương theo $P$, và $P$ tối giản khi $Q$ tối giản. Định lý ergodic (@thm:markov-ergodic) cho sự hội tụ của các trung bình. Một trạng thái $i$ với $P(i, i) > 0$ có chu kỳ 1, nên xích tối giản là không tuần hoàn (@prop:markov-period-class), và @thm:markov-convergence cho sự hội tụ của phân phối.
+:::
+
+::: lean thm:metropolis-stationary
 :::
 
 Định lý vẫn đúng với một đề xuất không đối xứng nếu bước 3 chấp nhận với xác suất $\min\big(1, \pi(j) Q(j, i) / (\pi(i) Q(i, j))\big)$. Đây là thuật toán Metropolis-Hastings của Keith Hastings (1970) [@hastings1970], và @exr:sim-hastings chứng minh điều đó.

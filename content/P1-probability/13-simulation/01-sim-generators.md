@@ -22,6 +22,9 @@ Let a generator have $|\Sigma| = N$ states. Then for each seed there are integer
 The $N + 1$ states $s_0, s_1, \dots, s_N$ lie in a set of $N$ elements, so two of them are equal by the pigeonhole principle: $s_\mu = s_{\mu + \lambda}$ for some $\mu \ge 0$ and $\lambda \ge 1$ with $\mu + \lambda \le N$. The step is a map, so $s_{\mu + 1} = f(s_\mu) = f(s_{\mu + \lambda}) = s_{\mu + \lambda + 1}$, and by induction $s_{k + \lambda} = s_k$ for all $k \ge \mu$. The outputs $u_k = g(s_k)$ repeat in the same way.
 :::
 
+::: lean prop:sim-period
+:::
+
 The smallest such $\lambda$ is the [period]{.idx} of the generator from the seed. A simulation that uses more numbers than the period uses the same numbers twice, and its error bars are then false. A good generator has a period far beyond any use: the generators of Go below have periods of $2^{128}$ or more.
 
 ## Linear congruential generators

@@ -12,6 +12,9 @@ $$ R = \sqrt{-2 \ln U_1} , \qquad \Theta = 2\pi U_2 , \qquad Z_1 = R \cos\Theta 
 Then $Z_1$ and $Z_2$ are independent, and each is standard normal.
 :::
 
+::: lean thm:box-muller
+:::
+
 We leave the proof to @exr:sim-box-muller-full. It computes the density of $(Z_1, Z_2)$ with the change of variables of @thm:jd-change-of-variables, as in @ex:jd-polar-normal.
 
 ::: algorithm alg:box-muller (The Box-Muller transform)
