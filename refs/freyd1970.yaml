@@ -1,0 +1,11 @@
+key: freyd1970
+type: chapter
+authors: [Peter Freyd]
+title: Homotopy is not concrete
+booktitle: "The Steenrod Algebra and its Applications: A Conference to Celebrate N. E. Steenrod's Sixtieth Birthday, Lecture Notes in Mathematics 168"
+publisher: Springer
+year: 1970
+pages: 25-34
+doi: 10.1007/BFb0058516
+open: false
+note: Proves that the homotopy category of pointed spaces has no faithful functor to the category of sets.

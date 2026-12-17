@@ -1,0 +1,12 @@
+key: maclane1998
+type: book
+authors: [Saunders Mac Lane]
+title: Categories for the Working Mathematician
+edition: 2
+publisher: Springer
+series: Graduate Texts in Mathematics 5
+year: 1998
+isbn: 978-0-387-98403-2
+doi: 10.1007/978-1-4757-4721-8
+open: false
+note: The classic text on category theory, by one of its two founders. The second edition adds chapters on symmetric monoidal categories, abelian categories and higher categories.

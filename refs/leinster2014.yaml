@@ -1,0 +1,12 @@
+key: leinster2014
+type: book
+authors: [Tom Leinster]
+title: Basic Category Theory
+publisher: Cambridge University Press
+series: Cambridge Studies in Advanced Mathematics 143
+year: 2014
+isbn: 978-1-107-04424-1
+doi: 10.1017/CBO9781107360068
+url: https://arxiv.org/abs/1612.09375
+open: true
+note: A short first course on categories, adjunctions, representables and limits. The author put the text on arXiv under a free licence in 2016.

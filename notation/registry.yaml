@@ -364,6 +364,8 @@ symbols:
         scope: G1
       - meaning: two segments, angles or triangles are congruent
         scope: G2
+      - meaning: two objects of a category are isomorphic
+        scope: F6
   - latex: 'p_{.}(.)'
     meaning: the characteristic polynomial \det(\lambda I - A) of a square matrix A
     concept: characteristic-polynomial
@@ -962,6 +964,9 @@ symbols:
     meaning: the composite of two functions, first the right one and then the left one
     concept: composition
     volume: F1
+    local:
+      - meaning: the composite of two morphisms of a category, first the right one and then the left one
+        scope: F6
   - latex: '\operatorname{id}_{.}'
     meaning: the identity function of a set
     concept: identity-function
@@ -2146,6 +2151,9 @@ symbols:
     meaning: the space of linear maps from one space to another
     concept: hom-space
     volume: A2
+    local:
+      - meaning: the hom-set of two objects of a category, the set of the morphisms from X to Y
+        scope: F6
   - latex: '\operatorname{End}(.)'
     meaning: the space of linear maps from a space to itself
     concept: hom-space
@@ -4011,3 +4019,92 @@ symbols:
     meaning: the image measure of a measure under a measurable map T
     concept: image-measure
     volume: N6
+  # F6 Category Theory, Chapter 1
+  - latex: '\operatorname{ob} .'
+    meaning: the class of the objects of a category C
+    concept: category
+    volume: F6
+  - latex: '\mathcal{C}(., .)'
+    meaning: the hom-set of a category C, the set of its morphisms from X to Y, as C(X, Y)
+    concept: hom-set
+    volume: F6
+  - latex: '1_{.}'
+    meaning: the identity morphism of an object X, as 1_X
+    concept: identity-morphism
+    volume: F6
+  - latex: '\mathsf{Set}'
+    meaning: the category of sets and functions
+    concept: category
+    volume: F6
+  - latex: '\mathsf{Grp}'
+    meaning: the category of groups and group homomorphisms
+    concept: category
+    volume: F6
+  - latex: '\mathsf{Ab}'
+    meaning: the category of abelian groups and group homomorphisms
+    concept: category
+    volume: F6
+  - latex: '\mathsf{Ring}'
+    meaning: the category of rings and ring homomorphisms
+    concept: category
+    volume: F6
+  - latex: '\mathsf{CRing}'
+    meaning: the category of commutative rings and ring homomorphisms
+    concept: category
+    volume: F6
+  - latex: '\mathsf{Vect}_{.}'
+    meaning: the category of vector spaces over a field K and linear maps, as Vect_K
+    concept: category
+    volume: F6
+  - latex: '\mathsf{Mod}_{.}'
+    meaning: the category of modules over a ring R and module homomorphisms, as Mod_R
+    concept: category
+    volume: F6
+  - latex: '\mathsf{Top}'
+    meaning: the category of topological spaces and continuous maps
+    concept: category
+    volume: F6
+  - latex: '\mathsf{Haus}'
+    meaning: the category of Hausdorff spaces and continuous maps
+    concept: full-subcategory
+    volume: F6
+  - latex: '\mathsf{Pos}'
+    meaning: the category of partially ordered sets and monotone maps
+    concept: category
+    volume: F6
+  - latex: '\mathsf{Mon}'
+    meaning: the category of monoids and monoid homomorphisms
+    concept: monoid
+    volume: F6
+  - latex: '\mathsf{FinSet}'
+    meaning: the category of finite sets and functions
+    concept: full-subcategory
+    volume: F6
+  - latex: '\mathsf{B}.'
+    meaning: the category with one object of a monoid M, as B M
+    concept: monoid
+    volume: F6
+  - latex: '\mathrm{Mat}_{.}'
+    meaning: the category of matrices over a field K, as Mat_K
+    concept: matrix-category
+    volume: F6
+  - latex: '\mathsf{1}'
+    meaning: the category with one object and one morphism
+    concept: discrete-category
+    volume: F6
+  - latex: '\mathsf{2}'
+    meaning: the category with two objects 0 and 1 and one morphism from 0 to 1 besides the identities
+    concept: preorder
+    volume: F6
+  - latex: '\mathsf{3}'
+    meaning: the category of the order 0 < 1 < 2, with six morphisms
+    concept: preorder
+    volume: F6
+  - latex: '.^{\mathrm{op}}'
+    meaning: the opposite category of a category C, as C^op
+    concept: opposite-category
+    volume: F6
+  - latex: '\mathcal{C}/.'
+    meaning: the slice category of a category C over an object X, as C/X
+    concept: slice-category
+    volume: F6

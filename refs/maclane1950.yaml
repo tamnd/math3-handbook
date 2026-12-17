@@ -1,0 +1,11 @@
+key: maclane1950
+type: article
+authors: [Saunders Mac Lane]
+title: Duality for groups
+journal: Bulletin of the American Mathematical Society
+volume: 56
+year: 1950
+pages: 485-516
+doi: 10.1090/S0002-9904-1950-09427-0
+open: true
+note: States facts about groups by their homomorphisms alone, so that each statement has a dual with the arrows reversed; the first use of the duality principle of categories.

@@ -76,11 +76,11 @@ $F \dashv G$ says that $F$ is left adjoint to $G$, and $\eta$ and $\varepsilon$ 
 
 ## The five parts
 
-Part I, Chapters 1 to 4, gives the language. It starts with the categories made from groups, rings, spaces and orders, with monomorphisms, epimorphisms and duality. It goes on to functors, natural transformations, equivalences of categories and the Yoneda lemma. Part II, Chapters 5 to 7, is the core of the theory: limits and colimits, adjunctions, and the theorem that right adjoints preserve limits. It ends with Freyd's adjoint functor theorems, the main theorem of the book. Part III, Chapters 8 to 10, gives three kinds of structure on a category. They are monads and their algebras, with Beck's theorem; additive and abelian categories, with the five lemma and the snake lemma; and monoidal and cartesian closed categories. Part IV, Chapters 11 and 12, gives Kan extensions and the density theorem, and the presheaves and sheaves on a topological space. Part V, Chapter 13, reads the definitions of the book in Mathlib.
+Part I, Chapters 1 to 4, gives the language. It starts with the categories made from groups, rings, spaces and orders, with monomorphisms, epimorphisms and duality. It goes on to functors, natural transformations, equivalences of categories and the Yoneda lemma. Part II, Chapters 5 to 7, is the core of the theory: limits and colimits, adjunctions, and the theorem that right adjoints preserve limits. It ends with Freyd's general adjoint functor theorem in Chapter 7, the main theorem of the book. Part III, Chapters 8 to 10, gives three kinds of structure on a category. They are monads and their algebras, with Beck's theorem; additive and abelian categories, with the five lemma and the snake lemma; and monoidal and cartesian closed categories. Part IV, Chapters 11 and 12, gives Kan extensions and the density theorem, and the presheaves and sheaves on a topological space. Part V, Chapter 13, reads the definitions of the book in Mathlib.
 
 ## Reading paths
 
-You can read the book in order. The paths below are shorter, and each one leads to a group of later books. @fig:f6-chapter-graph shows why they work: each path contains every chapter that one of its chapters uses.
+You can read the book in order. The paths below are shorter, and each one leads to a group of later books. @fig:f6-chapter-graph shows which parts each part uses. Each path below contains the chapters of the earlier parts that its later chapters use.
 
 - The core, for every reader: Chapters 1, 2, 4, 5 and 6.
 - The path to homological algebra (A10): the core, then Chapters 3 and 9.

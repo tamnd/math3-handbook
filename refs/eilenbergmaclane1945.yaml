@@ -1,0 +1,11 @@
+key: eilenbergmaclane1945
+type: article
+authors: [Samuel Eilenberg, Saunders Mac Lane]
+title: General theory of natural equivalences
+journal: Transactions of the American Mathematical Society
+volume: 58
+year: 1945
+pages: 231-294
+doi: 10.1090/S0002-9947-1945-0013131-6
+open: true
+note: The paper that defined categories, functors and natural transformations, to make precise the sense in which the map from a vector space to its double dual is natural.

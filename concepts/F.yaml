@@ -3250,3 +3250,202 @@
   home: F5/01-register-machines/06-rgm-decidable
   prerequisites: [computable-function, indicator-function]
   mathlib: ComputablePred
+# F6 Category Theory, Chapter 1: Categories from groups, rings, spaces and orders.
+- id: category
+  term:
+    en: category
+    vi: phạm trù
+  forms:
+    en: [categories]
+  home: F6/01-categories/02-cat-definition
+  prerequisites: [composition, identity-function, class-of-sets]
+  mathlib: CategoryTheory.Category
+- id: morphism
+  term:
+    en: morphism
+    vi: cấu xạ
+  forms:
+    en: [morphisms, arrow of a category, arrows of a category]
+  home: F6/01-categories/02-cat-definition
+  prerequisites: [category]
+- id: identity-morphism
+  term:
+    en: identity morphism
+    vi: cấu xạ đồng nhất
+  forms:
+    en: [identity morphisms, identity of an object]
+  home: F6/01-categories/02-cat-definition
+  prerequisites: [category, morphism]
+  mathlib: CategoryTheory.CategoryStruct.id
+- id: hom-set
+  term:
+    en: hom-set
+    vi: tập hom
+  forms:
+    en: [hom-sets]
+  home: F6/01-categories/02-cat-definition
+  prerequisites: [category, morphism]
+- id: commutative-diagram
+  term:
+    en: commutative diagram
+    vi: biểu đồ giao hoán
+  forms:
+    en: [commutative diagrams]
+  home: F6/01-categories/02-cat-definition
+  prerequisites: [category, morphism]
+- id: monoid
+  term:
+    en: monoid
+    vi: vị nhóm
+  forms:
+    en: [monoids]
+  home: F6/01-categories/03-cat-small
+  prerequisites: [binary-operation]
+  mathlib: Monoid
+- id: preorder
+  term:
+    en: preorder
+    vi: tiền thứ tự
+  forms:
+    en: [preorders, preordered set]
+  home: F6/01-categories/03-cat-small
+  prerequisites: [partial-order]
+  mathlib: Preorder
+- id: matrix-category
+  term:
+    en: category of matrices
+    vi: phạm trù ma trận
+  home: F6/01-categories/03-cat-small
+  prerequisites: [category, matrix]
+- id: discrete-category
+  term:
+    en: discrete category
+    vi: phạm trù rời rạc
+  forms:
+    en: [discrete categories]
+  home: F6/01-categories/03-cat-small
+  prerequisites: [category]
+  mathlib: CategoryTheory.Discrete
+- id: category-isomorphism
+  term:
+    en: isomorphism in a category
+    vi: đẳng cấu trong một phạm trù
+  forms:
+    en: [isomorphisms in a category, isomorphic objects]
+  home: F6/01-categories/04-cat-isomorphisms
+  prerequisites: [category, identity-morphism]
+  mathlib: CategoryTheory.Iso
+- id: groupoid
+  term:
+    en: groupoid
+    vi: grupoit
+  forms:
+    en: [groupoids]
+  home: F6/01-categories/04-cat-isomorphisms
+  prerequisites: [category-isomorphism, group]
+  mathlib: CategoryTheory.Groupoid
+- id: monomorphism
+  term:
+    en: monomorphism
+    vi: đơn cấu
+  forms:
+    en: [monomorphisms, mono, monic]
+  home: F6/01-categories/05-cat-mono-epi
+  prerequisites: [category, injective]
+  mathlib: CategoryTheory.Mono
+- id: epimorphism
+  term:
+    en: epimorphism
+    vi: toàn cấu
+  forms:
+    en: [epimorphisms, epi, epic]
+  home: F6/01-categories/05-cat-mono-epi
+  prerequisites: [category, surjective]
+  mathlib: CategoryTheory.Epi
+- id: split-monomorphism
+  term:
+    en: split monomorphism
+    vi: đơn cấu chẻ
+  forms:
+    en: [split monomorphisms, split mono, section of a morphism]
+  home: F6/01-categories/05-cat-mono-epi
+  prerequisites: [monomorphism]
+  mathlib: CategoryTheory.SplitMono
+- id: split-epimorphism
+  term:
+    en: split epimorphism
+    vi: toàn cấu chẻ
+  forms:
+    en: [split epimorphisms, split epi, retraction of a morphism]
+  home: F6/01-categories/05-cat-mono-epi
+  prerequisites: [epimorphism]
+  mathlib: CategoryTheory.SplitEpi
+- id: opposite-category
+  term:
+    en: opposite category
+    vi: phạm trù đối
+  forms:
+    en: [opposite categories, dual category]
+  home: F6/01-categories/06-cat-constructions
+  prerequisites: [category]
+  mathlib: CategoryTheory.Category.opposite
+- id: duality-principle
+  term:
+    en: duality principle
+    vi: nguyên lý đối ngẫu
+  forms:
+    en: [principle of duality, dual statement]
+  home: F6/01-categories/06-cat-constructions
+  prerequisites: [opposite-category]
+- id: product-category
+  term:
+    en: product category
+    vi: phạm trù tích
+  forms:
+    en: [product categories, product of categories]
+  home: F6/01-categories/06-cat-constructions
+  prerequisites: [category, cartesian-product]
+  mathlib: CategoryTheory.prod
+- id: slice-category
+  term:
+    en: slice category
+    vi: phạm trù lát cắt
+  forms:
+    en: [slice categories, category over an object]
+  home: F6/01-categories/06-cat-constructions
+  prerequisites: [category, commutative-diagram]
+  mathlib: CategoryTheory.Over
+- id: subcategory
+  term:
+    en: subcategory
+    vi: phạm trù con
+  forms:
+    en: [subcategories]
+  home: F6/01-categories/06-cat-constructions
+  prerequisites: [category]
+- id: full-subcategory
+  term:
+    en: full subcategory
+    vi: phạm trù con đầy
+  forms:
+    en: [full subcategories]
+  home: F6/01-categories/06-cat-constructions
+  prerequisites: [subcategory]
+  mathlib: CategoryTheory.ObjectProperty.FullSubcategory
+- id: small-category
+  term:
+    en: small category
+    vi: phạm trù nhỏ
+  forms:
+    en: [small categories, large category, large categories]
+  home: F6/01-categories/07-cat-size
+  prerequisites: [category, class-of-sets]
+  mathlib: CategoryTheory.SmallCategory
+- id: locally-small-category
+  term:
+    en: locally small category
+    vi: phạm trù nhỏ địa phương
+  forms:
+    en: [locally small categories, locally small]
+  home: F6/01-categories/07-cat-size
+  prerequisites: [category, hom-set]
