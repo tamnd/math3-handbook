@@ -80,10 +80,6 @@ Here $w = (1, 1)$, $z = 1$ and $J w = (-1, 1)$, so $u_\pm = ((1, 1) \pm (-1, 1))
 Let $|PF_1| - |PF_2| = 2a$, let $\ell$ be the bisector of the angle $F_1 P F_2$, and let $F_2'$ be the mirror image of $F_2$ in $\ell$. It lies on the segment $P F_1$, with $|F_1 F_2'| = 2a$. For $X \in \ell$ with $X \ne P$, the triangle inequality gives $|XF_1| - |XF_2| = |XF_1| - |XF_2'| < 2a$. In standard coordinates, with $F_2 = (c, 0)$, the points of the half plane $x > 0$ with $|XF_1| - |XF_2| > 2a$ are those with $g = x^2/a^2 - y^2/b^2 - 1 > 0$, by @thm:cnq-two-foci. So $g \le 0$ on $\ell$ near $P$, and $t = 0$ is a double root of $g(P + t v)$ for $v$ along $\ell$. So $\ell$ is the tangent at $P$.
 :::
 
-::: solution exr:cnq-three-models
-By @thm:cnq-affine-classification an affine map moves the conic to the ellipse $x^2 + y^2 - 1$, the hyperbola $x^2 - y^2 - 1$ or the parabola $x^2 - y$, since the other six forms are degenerate or have no real point. The ellipse is the circle. The linear map $u = x - y$, $v = x + y$ turns $x^2 - y^2 - 1$ into $uv - 1$. The parabola is $y = x^2$.
-:::
-
 ::: hint exr:cnq-two-spheres
 The second sphere touches the other side of $\Pi$ at $F_2$ and touches $K$ along a circle $C_2$. For $P$ on the ellipse, $|PF_1| = |PQ_1|$ and $|PF_2| = |PQ_2|$, where $Q_1$, $Q_2$ are the points where the line $VP$ meets $C_1$ and $C_2$, since two tangent segments from a point to a sphere are equal. $P$ lies between $Q_1$ and $Q_2$.
 :::

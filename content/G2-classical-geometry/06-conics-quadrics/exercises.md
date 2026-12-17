@@ -34,10 +34,6 @@ Find the two lines of the hyperboloid $x^2 + y^2 - z^2 = 1$ through the point $(
 Let $P$ be a point of a hyperbola with the foci $F_1$ and $F_2$. Prove that the tangent at $P$ bisects the angle $F_1 P F_2$. Follow the proof of part 1 of @prop:cnq-reflective.
 :::
 
-::: exercise exr:cnq-three-models {level=2}
-Prove that each nondegenerate conic with a real point can be moved by an affine map, after a factor, to the circle $x^2 + y^2 = 1$, the hyperbola $xy = 1$ or the parabola $y = x^2$.
-:::
-
 ::: exercise exr:cnq-two-spheres {level=3}
 Let $\Pi$ cut one half of the cone $K$ in an ellipse, as in @thm:cnq-dandelin. Show that there are two Dandelin spheres, one on each side of $\Pi$, touching $\Pi$ at $F_1$ and $F_2$. Prove that $|PF_1| + |PF_2|$ is the same for each point $P$ of the ellipse, the length of a segment of a line of the cone between the two circles of contact.
 :::
