@@ -57,7 +57,7 @@ If $\mu_0$ is $\sigma$-finite, we may take the $X_k$ pairwise disjoint (replace 
 $$ \nu(E) = \sum_k \nu(E \cap X_k) = \sum_k \mu(E \cap X_k) = \mu(E). $$
 :::
 
-The theorem is often named after Carathéodory and Hahn. Part 3 has a direct proof here. Chapter 2 gives a second route to uniqueness through the $\pi$-$\lambda$ theorem, since $\mathcal{A}$ is closed under intersections.
+The theorem is often named after Carathéodory and Hahn. Part 3 has a direct proof here. Chapter 2 gives a second route to uniqueness through the $\pi$-$\lambda$ theorem (@thm:salg-uniqueness), since $\mathcal{A}$ is closed under intersections. For the line this is @cor:salg-line.
 
 ::: corollary cor:omeas-length-unique
 Lebesgue measure is the only measure $\nu$ on the Borel sets of $\mathbb{R}$ with $\nu((a, b]) = b - a$ for all $a < b$.

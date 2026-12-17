@@ -5702,7 +5702,7 @@
     en: [Carathéodory measurable, Carathéodory measurable sets, test of Carathéodory, Carathéodory criterion]
     vi: [đo được Carathéodory, tiêu chuẩn Carathéodory]
   home: N6/03-lebesgue-measure/02-omeas-caratheodory
-  prerequisites: [outer-measure, sigma-algebra]
+  prerequisites: [outer-measure, sigma-algebra-of-sets]
   mathlib: MeasureTheory.OuterMeasure.IsCaratheodory
 - id: lebesgue-measurable-set
   term:
@@ -5722,7 +5722,7 @@
     en: [Lebesgue measure on the line, Lebesgue measure on R^n]
     vi: [độ đo Lebesgue trên đường thẳng]
   home: N6/03-lebesgue-measure/03-omeas-lebesgue
-  prerequisites: [lebesgue-measurable-set, measure]
+  prerequisites: [lebesgue-measurable-set, measure-on-sigma-algebra]
   mathlib: MeasureTheory.MeasureSpace.volume
 - id: outer-regular-measure
   term:
@@ -5732,7 +5732,7 @@
     en: [outer regular, outer regularity]
     vi: [chính quy ngoài, tính chính quy ngoài]
   home: N6/03-lebesgue-measure/04-omeas-regularity
-  prerequisites: [measure, open-set]
+  prerequisites: [measure-on-sigma-algebra, borel-set, open-set]
   mathlib: MeasureTheory.Measure.OuterRegular
 - id: inner-regular-measure
   term:
@@ -5742,7 +5742,7 @@
     en: [inner regular, inner regularity]
     vi: [chính quy trong, tính chính quy trong]
   home: N6/03-lebesgue-measure/04-omeas-regularity
-  prerequisites: [measure, compact-set]
+  prerequisites: [measure-on-sigma-algebra, borel-set, compact-set]
   mathlib: MeasureTheory.Measure.InnerRegular
 - id: premeasure
   term:
@@ -5752,7 +5752,7 @@
     en: [premeasures, pre-measure]
     vi: [các tiền độ đo]
   home: N6/03-lebesgue-measure/05-omeas-extension
-  prerequisites: [measure, outer-measure]
+  prerequisites: [algebra-of-sets, measure-on-sigma-algebra, outer-measure]
   mathlib: MeasureTheory.AddContent
 - id: lebesgue-stieltjes-measure
   term:
