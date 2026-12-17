@@ -19,7 +19,7 @@ title: Solutions
 ::: answer chk:stf-multistep-regions
 1. $\rho(\zeta) = \zeta - 1$ and $\sigma(\zeta) = \frac{1}{2} (\zeta + 1)$, so $\rho - z \sigma = (1 - \frac{1}{2} z) \zeta - (1 + \frac{1}{2} z)$. Its root is $\zeta = (1 + \frac{1}{2} z)/(1 - \frac{1}{2} z)$, the $R(z)$ of the method.
 2. With $\zeta = i$: $\rho(i) = -1 - i$ and $\sigma(i) = \frac{1}{2} (3 i - 1)$, so $z = 2 (-1 - i)/(-1 + 3 i) = -0.4 + 0.8 i$.
-3. For $z = 3$ the roots of $\rho - z \sigma$ solve $\zeta^{2} + \frac{4}{3} \zeta - \frac{1}{3} = 0$, and they are $0.215$ and $-1.548$. For $z = 5$ they solve $7 \zeta^{2} + 4 \zeta - 1 = 0$, and they are $0.188$ and $-0.759$. The unstable set of BDF2 reaches 4 on the real axis, so 3 lies in it and 5 does not.
+3. For $z = 3$ the roots of $\rho - z \sigma$ solve $\zeta^{2} + \frac{4}{3} \zeta - \frac{1}{3} = 0$, and they are $0.215$ and $-1.549$. For $z = 5$ they solve $7 \zeta^{2} + 4 \zeta - 1 = 0$, and they are $0.188$ and $-0.760$. The unstable set of BDF2 reaches 4 on the real axis, so 3 lies in it and 5 does not.
 :::
 
 ::: answer chk:stf-a-stability
