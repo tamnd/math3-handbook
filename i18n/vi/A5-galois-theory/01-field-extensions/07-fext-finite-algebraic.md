@@ -1,7 +1,7 @@
 ---
 title: Đại số trên đại số
 source: content/A5-galois-theory/01-field-extensions/07-fext-finite-algebraic.md
-source_hash: ""
+source_hash: "eecc6afb"
 translator: agent
 reviewed_by: ""
 ---

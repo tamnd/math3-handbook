@@ -1,7 +1,7 @@
 ---
 title: Tháp và trường hợp thành
 source: content/A5-galois-theory/01-field-extensions/06-fext-tower.md
-source_hash: ""
+source_hash: "49d5788b"
 translator: agent
 reviewed_by: ""
 ---

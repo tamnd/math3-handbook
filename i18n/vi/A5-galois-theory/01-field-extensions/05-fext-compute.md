@@ -1,7 +1,7 @@
 ---
 title: Tính toán trong K(α)
 source: content/A5-galois-theory/01-field-extensions/05-fext-compute.md
-source_hash: ""
+source_hash: "e176bd08"
 translator: agent
 reviewed_by: ""
 ---

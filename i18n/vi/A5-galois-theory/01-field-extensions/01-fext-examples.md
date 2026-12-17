@@ -1,7 +1,7 @@
 ---
 title: Bốn trường để tính toán
 source: content/A5-galois-theory/01-field-extensions/01-fext-examples.md
-source_hash: ""
+source_hash: "d55ecfcc"
 translator: agent
 reviewed_by: ""
 ---

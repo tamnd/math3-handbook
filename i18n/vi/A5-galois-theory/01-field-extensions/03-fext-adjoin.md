@@ -1,7 +1,7 @@
 ---
 title: Ghép thêm phần tử
 source: content/A5-galois-theory/01-field-extensions/03-fext-adjoin.md
-source_hash: ""
+source_hash: "44a8cd96"
 translator: agent
 reviewed_by: ""
 ---

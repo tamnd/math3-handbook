@@ -1,7 +1,7 @@
 ---
 title: Mở rộng và bậc
 source: content/A5-galois-theory/01-field-extensions/02-fext-extensions.md
-source_hash: ""
+source_hash: "cf2e1678"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Mở rộng trường và bậc
 source: content/A5-galois-theory/01-field-extensions/index.md
-source_hash: ""
+source_hash: "dd1d15a7"
 translator: agent
 reviewed_by: ""
 ---

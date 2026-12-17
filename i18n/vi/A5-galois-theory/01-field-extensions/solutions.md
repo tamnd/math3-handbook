@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A5-galois-theory/01-field-extensions/solutions.md
-source_hash: ""
+source_hash: "b71e6941"
 translator: agent
 reviewed_by: ""
 ---
@@ -134,7 +134,7 @@ Mục tiêu trở thành `2 * 3 = 6`, và `rw` đóng nó bằng cách tính gi�
 :::
 
 ::: solution exr:fext-simple-structure-direct
-1. Mỗi $f(\alpha)$ bằng $r(\alpha)$, trong đó $r$ là số dư của $f$ khi chia cho $m$, có bậc nhỏ hơn $n$. Vậy các $\alpha^i$ với $i < n$ sinh ra $K[\alpha]$. Một quan hệ phụ thuộc $\sum_{i<n} c_i\alpha^i = 0$ là một đa thức bậc nhỏ hơn $n$ có nghiệm $\alpha$, nên nó bằng không theo tính tối tiểu của $m$.
+1. Mỗi $f(\alpha)$ bằng $r(\alpha)$, trong đó $r$ là số dư của $f$ khi chia cho $m$, có bậc nhỏ hơn $n$. Vậy các $\alpha^i$ với $i < n$ là một hệ sinh. Một quan hệ phụ thuộc $\sum_{i<n} c_i\alpha^i = 0$ là một đa thức bậc nhỏ hơn $n$ có nghiệm $\alpha$, nên nó bằng không theo tính tối tiểu của $m$.
 2. Cho $f(\alpha) \neq 0$. Khi đó $m \nmid f$, và vì $m$ bất khả quy, $\gcd(m, f) = 1$. Vậy $sm + tf = 1$ với các $s, t \in K[x]$ nào đó, và $t(\alpha)f(\alpha) = 1$.
 3. Theo 2, $K[\alpha]$ là một trường chứa $K$ và $\alpha$, nên $K(\alpha) \subseteq K[\alpha]$. Bao hàm ngược lại đúng vì một trường chứa $K$ và $\alpha$ thì chứa mọi $f(\alpha)$. Theo 1, $[K(\alpha) : K] = n$.
 :::

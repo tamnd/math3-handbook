@@ -1,7 +1,7 @@
 ---
 title: Phần tử đại số và phần tử siêu việt
 source: content/A5-galois-theory/01-field-extensions/04-fext-algebraic.md
-source_hash: ""
+source_hash: "078a2c6a"
 translator: agent
 reviewed_by: ""
 ---

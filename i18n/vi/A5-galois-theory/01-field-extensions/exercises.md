@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A5-galois-theory/01-field-extensions/exercises.md
-source_hash: ""
+source_hash: "420bcfa4"
 translator: agent
 reviewed_by: ""
 ---
@@ -111,7 +111,7 @@ Cho $K \subseteq E \subseteq L$ là các mở rộng hữu hạn, với $r = [L 
 Cho $K$ là một trường với $1 + 1 \neq 0$, và cho $L/K$ là một mở rộng bậc 2.
 
 1. Chứng minh rằng $L = K(\alpha)$ với một $\alpha$ nào đó thỏa $\alpha^2 = d \in K$, trong đó $d$ không là một bình phương trong $K$. (Gợi ý: hãy đưa $m_\beta$ về dạng bình phương đủ với một $\beta \notin K$ nào đó.)
-2. Chứng minh rằng với các phần tử $d$ và $d'$ không là bình phương, $K(\sqrt d) = K(\sqrt{d'})$ khi và chỉ khi $d/d'$ là một bình phương trong $K$.
+2. Chứng minh rằng $K(\sqrt d) = K(\sqrt{d'})$, với các phần tử $d$ và $d'$ không là bình phương, khi và chỉ khi $d/d'$ là một bình phương trong $K$.
 3. Trên $\mathbb{F}_2$, chứng minh rằng $\mathbb{F}_4 = \mathbb{F}_2(\alpha)$ với $\alpha^2 + \alpha + 1 = 0$ không có dạng $\mathbb{F}_2(\sqrt d)$.
 :::
 
