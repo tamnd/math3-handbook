@@ -57,42 +57,42 @@ For a point $x$ let $D_j = C_j$ if $x \in C_j$ and $D_j = C_j^c$ if not. The ato
 The package `sigma` stores a subset of a set of at most $64$ points as the bits of a 64-bit word. Steps 2 and 3 are the function `Atoms`:
 
 ```go file=examples/N6/sigma/sigma.go region=atoms
-	byKey := map[string]Set{}
-	var keys []string
-	for p := 0; p < n; p++ {
-		key := make([]byte, len(family)) // the answers for the point p
-		for j, a := range family {
-			if a>>uint(p)&1 == 1 {
-				key[j] = '1'
-			} else {
-				key[j] = '0'
-			}
-		}
-		k := string(key)
-		if _, seen := byKey[k]; !seen {
-			keys = append(keys, k)
-		}
-		byKey[k] |= 1 << uint(p)
-	}
-	atoms := make([]Set, 0, len(keys))
-	for _, k := range keys {
-		atoms = append(atoms, byKey[k])
-	}
+byKey := map[string]Set{}
+var keys []string
+for p := 0; p < n; p++ {
+    key := make([]byte, len(family)) // the answers for the point p
+    for j, a := range family {
+        if a>>uint(p)&1 == 1 {
+            key[j] = '1'
+        } else {
+            key[j] = '0'
+        }
+    }
+    k := string(key)
+    if _, seen := byKey[k]; !seen {
+        keys = append(keys, k)
+    }
+    byKey[k] |= 1 << uint(p)
+}
+atoms := make([]Set, 0, len(keys))
+for _, k := range keys {
+    atoms = append(atoms, byKey[k])
+}
 ```
 
 Steps 4 and 5 run over the $2^k$ choices of atoms as the bits of a number:
 
 ```go file=examples/N6/sigma/sigma.go region=generate
-	out := make([]Set, 0, 1<<uint(k))
-	for choice := 0; choice < 1<<uint(k); choice++ {
-		var s Set
-		for i := 0; i < k; i++ {
-			if choice>>uint(i)&1 == 1 {
-				s |= atoms[i]
-			}
-		}
-		out = append(out, s)
-	}
+out := make([]Set, 0, 1<<uint(k))
+for choice := 0; choice < 1<<uint(k); choice++ {
+    var s Set
+    for i := 0; i < k; i++ {
+        if choice>>uint(i)&1 == 1 {
+            s |= atoms[i]
+        }
+    }
+    out = append(out, s)
+}
 ```
 
 The cost is $N n$ steps for the atoms and $2^k N$ for the output, where $N$ is the number of points. The output has $2^k$ sets, so no method can be much faster. The test checks the example above, the $8$ sets of @fig:salg-opening and $200$ random families on $10$ points. For each it checks that the output contains the family, has $2^k$ members, and is closed under complements and unions.

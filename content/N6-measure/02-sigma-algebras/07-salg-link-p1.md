@@ -22,7 +22,7 @@ Let $X_1, \dots, X_n$ be [[independent-random-variables|independent random varia
 
 Now we show that
 $$ \mathbb{P}(V \in B, \ W \in C) = \mathbb{P}(V \in B) \, \mathbb{P}(W \in C) $$
-for all Borel sets $B \subseteq \mathbb{R}^k$ and $C \subseteq \mathbb{R}^{n-k}$. For products $B = B_1 \times \dots \times B_k$ and $C = B_{k+1} \times \dots \times B_n$ of Borel sets of $\mathbb{R}$, this is the product formula of independence, used three times: once for all $n$ sets, and once each with $B_i = \mathbb{R}$ for the indices of $W$ and of $V$. The products of Borel sets form a π-system in $\mathbb{R}^k$, since $(B_1 \times \dots \times B_k) \cap (B_1' \times \dots \times B_k') = (B_1 \cap B_1') \times \dots \times (B_k \cap B_k')$. It contains $\mathbb{R}^k$ and the boxes, so it generates $\mathcal{B}(\mathbb{R}^k)$.
+for all Borel sets $B \subseteq \mathbb{R}^k$ and $C \subseteq \mathbb{R}^{n-k}$. For products $B = B_1 \times \dots \times B_k$ and $C = B_{k+1} \times \dots \times B_n$ of Borel sets of $\mathbb{R}$, this is the product formula of independence. We use it three times: for all $n$ sets, and with $B_i = \mathbb{R}$ for the indices of $W$, and then of $V$. The products of Borel sets form a π-system in $\mathbb{R}^k$, since $(B_1 \times \dots \times B_k) \cap (B_1' \times \dots \times B_k') = (B_1 \cap B_1') \times \dots \times (B_k \cap B_k')$. It contains $\mathbb{R}^k$ and the boxes, so it generates $\mathcal{B}(\mathbb{R}^k)$.
 
 Step 1. Fix a product $C$. The two functions $B \mapsto \mathbb{P}(V \in B, W \in C)$ and $B \mapsto \mathbb{P}(V \in B) \, \mathbb{P}(W \in C)$ are finite measures on $\mathcal{B}(\mathbb{R}^k)$. They agree on the products, and on $\mathbb{R}^k$. By @thm:salg-uniqueness they agree on all Borel sets $B$.
 

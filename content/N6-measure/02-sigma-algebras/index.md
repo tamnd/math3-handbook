@@ -2,10 +2,10 @@
 title: "Sigma-algebras and measures"
 ---
 
-Take eight points cut into three cells, as in @fig:salg-opening, and suppose that we can see only the cell of a point. Then we can decide whether a point lies in $\{1, 2, 3, 4, 5\}$, the union of two cells, and not whether it lies in $\{1, 2\}$. The sets that we can decide are the eight unions of cells, and they are closed under complements and unions. A measure needs such a family of sets, with countable unions in place of unions. Chapter 1 showed that the family cannot be all subsets of $\mathbb{R}$ if length is to be countably additive and invariant under translation.
+Take eight points cut into three cells, as in @fig:salg-opening, and suppose that we can see only the cell of a point. The sets that we can then decide are the eight unions of cells, and they are closed under complements and unions. A measure needs such a family of sets, with countable unions in place of unions. Chapter 1 showed that the family cannot be all subsets of $\mathbb{R}$ if length is to be countably additive and invariant under translation.
 
 ::: figure fig:salg-opening {fig=n6-salg-opening width=0.95}
-Left: the set $X = \{1, \dots, 8\}$ cut into the cells $A = \{1, 2, 3\}$, $B = \{4, 5\}$ and $C = \{6, 7, 8\}$. Right: the $8$ unions of cells, with a line from each union up to each union with one more cell. The family is closed under complements, since the complement of a union of cells is the union of the other cells, and under unions.
+Left: the set $X = \{1, \dots, 8\}$ cut into the cells $A = \{1, 2, 3\}$, $B = \{4, 5\}$ and $C = \{6, 7, 8\}$. Right: the $8$ unions of cells, with a line from each union up to each union with one more cell.
 :::
 
 This chapter builds the language of the rest of the volume. A σ-algebra is a family of sets closed under complements and countable unions (@sec:salg-algebras). The smallest σ-algebra that contains the open sets gives the Borel sets (@sec:salg-generated). A measure is a countably additive size on a σ-algebra, and countable additivity gives the continuity that limits need (@sec:salg-measures). Sets of measure zero lead to complete measures and the completion (@sec:salg-complete). The π-λ theorem of @sec:salg-pi-lambda then proves that a measure is fixed by its values on a small family of sets, such as the intervals $(a, b]$ (@sec:salg-uniqueness).

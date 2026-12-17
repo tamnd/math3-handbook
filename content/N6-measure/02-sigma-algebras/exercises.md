@@ -112,7 +112,7 @@ Let $\mu$ be a measure on $\mathcal{B}(\mathbb{R})$ with $\mu((0, 1]) = 1$ that 
 :::
 
 ::: exercise exr:salg-borel-1898 {level=4 source=borel1898}
-In his lectures of 1898 Borel says which sets of $[0, 1]$ he will measure. They are the intervals and the sets that one reaches from them by two operations: the union of countably many disjoint sets, with the sum of their measures, and the difference $E \setminus F$ of two sets with $F \subseteq E$, with the difference of their measures. Read the passage. Show with @thm:salg-pi-lambda that the smallest family of subsets of $[0, 1]$ that contains the intervals and is closed under these two operations is $\mathcal{B}([0, 1])$. What did Borel still have to show to know that his measure is well defined?
+In his lectures of 1898 Borel says which sets of $[0, 1]$ he will measure. They are the intervals and the sets that one reaches from them by two operations. The first is the union of countably many disjoint sets, with the sum of their measures. The second is the difference $E \setminus F$ of two sets with $F \subseteq E$, with the difference of their measures. Read the passage. Show with @thm:salg-pi-lambda that the smallest family of subsets of $[0, 1]$ that contains the intervals and is closed under these two operations is $\mathcal{B}([0, 1])$. What did Borel still have to show to know that his measure is well defined?
 :::
 
 ::: exercise exr:salg-dynkin-1961 {level=4 source=dynkin1961}

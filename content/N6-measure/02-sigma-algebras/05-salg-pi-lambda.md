@@ -75,25 +75,25 @@ On a finite set, countable disjoint unions are finite unions, and a finite union
 :::
 
 ```go file=examples/N6/sigma/sigma.go region=classify
-	pi, compl, disj, union := true, true, true, true
-	for a := range in {
-		if !in[full&^a] {
-			compl = false
-		}
-		for b := range in {
-			if !in[a&b] {
-				pi = false
-			}
-			if !in[a|b] {
-				union = false
-				if a&b == 0 {
-					disj = false
-				}
-			}
-		}
-	}
-	dynkin := in[full] && compl && disj
-	algebra := in[full] && compl && union
+pi, compl, disj, union := true, true, true, true
+for a := range in {
+    if !in[full&^a] {
+        compl = false
+    }
+    for b := range in {
+        if !in[a&b] {
+            pi = false
+        }
+        if !in[a|b] {
+            union = false
+            if a&b == 0 {
+                disj = false
+            }
+        }
+    }
+}
+dynkin := in[full] && compl && disj
+algebra := in[full] && compl && union
 ```
 
 The test of the package checks that $\mathcal{D}_0$ is a Dynkin system and not a π-system, and that $\sigma(\{1, 2\}, \{2, 3\})$ has $16$ members. With $m$ members the test costs $m^2$ lookups.
