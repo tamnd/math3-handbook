@@ -175,6 +175,23 @@ func Children(parent []int) [][]int {
 	return ch
 }
 
+// Height returns the number of levels of a forest given by parent, with parent[j] > j: the largest number of
+// vertices on a path from a vertex up to its root.
+func Height(parent []int) int {
+	lev := make([]int, len(parent))
+	h := 0
+	for j := len(parent) - 1; j >= 0; j-- {
+		lev[j] = 1
+		if parent[j] >= 0 {
+			lev[j] = lev[parent[j]] + 1
+		}
+		if lev[j] > h {
+			h = lev[j]
+		}
+	}
+	return h
+}
+
 // ColCounts returns the number of nonzeros of each column of the Cholesky factor L, the diagonal included. The
 // rows below the diagonal of column j are those of column j of A joined with those of the columns of the children
 // of j in the elimination tree, without j itself; the structure of a child is dropped once its parent has it.

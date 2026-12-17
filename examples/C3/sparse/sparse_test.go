@@ -173,6 +173,106 @@ func TestOctagon(t *testing.T) {
 			t.Fatalf("octagon: the tree is not a path")
 		}
 	}
+	if A.Bandwidth() != 7 || A.Envelope() != 16 {
+		t.Errorf("natural: bandwidth %d envelope %d", A.Bandwidth(), A.Envelope())
+	}
+	// exercise spm-rcm-hand: the order 6, 7, 5, 8, 4, 1, 3, 2
+	o := RCM(A.Graph())
+	want := []int{5, 6, 4, 7, 3, 0, 2, 1}
+	for i := range want {
+		if o[i] != want[i] {
+			t.Fatalf("RCM order %v", o)
+		}
+	}
+	B := A.Permute(o)
+	if B.Bandwidth() != 3 || B.Envelope() != 14 || Sum(B.ColCounts()) != 22 {
+		t.Errorf("RCM: bandwidth %d envelope %d nnz(L) %d", B.Bandwidth(), B.Envelope(), Sum(B.ColCounts()))
+	}
+}
+
+func TestExerciseNumbers(t *testing.T) {
+	// spm-five-point-count: the lower triangle and the 1% threshold
+	for _, k := range []int{3, 30} {
+		A := Grid(k)
+		if (A.NNZ()+k*k)/2 != 3*k*k-2*k {
+			t.Errorf("k = %d: lower triangle", k)
+		}
+	}
+	frac := func(k int) float64 { return float64(5*k*k-4*k) / float64(k*k*k*k) }
+	if frac(21) < 0.01 || frac(22) >= 0.01 || 5*21*21-4*21 != 2121 || 5*22*22-4*22 != 2332 {
+		t.Errorf("threshold: %v %v", frac(21), frac(22))
+	}
+	// chk:spm-storage and chk:spm-opening
+	if 8*(7e6+7e6+1e6+1) != 120000008 || 8*(2*4996000+1e6+1) != 87936008 {
+		t.Errorf("bytes")
+	}
+	// spm-half-bandwidth: the order by diagonals
+	for _, k := range []int{3, 10, 30} {
+		order := make([]int, 0, k*k)
+		for s := 0; s <= 2*k-2; s++ {
+			for i := 0; i < k; i++ {
+				if j := s - i; j >= 0 && j < k {
+					order = append(order, i*k+j)
+				}
+			}
+		}
+		B := Grid(k).Permute(order)
+		if B.Bandwidth() != k {
+			t.Errorf("k = %d: diagonal order bandwidth %d", k, B.Bandwidth())
+		}
+		if k == 10 && Sum(B.ColCounts()) != 805 {
+			t.Errorf("diagonal order nnz(L) %d", Sum(B.ColCounts()))
+		}
+	}
+	// spm-arrow-orders: L in the order 2, 3, 4, 1
+	D := [][]float64{{4, 1, 1, 1}, {1, 4, 0, 0}, {1, 0, 4, 0}, {1, 0, 0, 4}}
+	L, err := FromDense(D).Permute([]int{1, 2, 3, 0}).Cholesky()
+	if err != nil {
+		t.Fatal(err)
+	}
+	Ld := L.Dense()
+	if Ld[0][0] != 2 || Ld[3][0] != 0.5 || math.Abs(Ld[3][3]-math.Sqrt(13)/2) > 1e-15 {
+		t.Errorf("arrow L = %v", Ld)
+	}
+	if Sum(FromDense(D).ColCounts()) != 10 || Sum(FromDense(D).Permute([]int{1, 2, 3, 0}).ColCounts()) != 7 {
+		t.Errorf("arrow counts")
+	}
+	// spm-compute-orders: the exponents from k = 50 to 100
+	n50 := []float64{125049, 87025, 38269, 48619}
+	n100 := []float64{1000099, 681550, 221032, 258661}
+	w50 := []float64{6333447, 3377375, 1272379, 1688887}
+	w100 := []float64{100666897, 52009750, 15328720, 15561079}
+	an := []float64{3.00, 2.97, 2.53, 2.41}
+	aw := []float64{3.99, 3.94, 3.59, 3.20}
+	for i := range an {
+		if math.Round(100*math.Log2(n100[i]/n50[i])) != math.Round(100*an[i]) || math.Round(100*math.Log2(w100[i]/w50[i])) != math.Round(100*aw[i]) {
+			t.Errorf("exponent %d", i)
+		}
+	}
+	if math.Round(100*(2+math.Log2(math.Log(100)/math.Log(50)))) != 224 {
+		t.Errorf("k^2 log k exponent")
+	}
+	// spm-etree-tridiagonal: cyclic reduction has p levels for n = 2^p - 1
+	for p := 3; p <= 5; p++ {
+		n := 1<<p - 1
+		D := make([][]float64, n)
+		for i := range D {
+			D[i] = make([]float64, n)
+			D[i][i] = 2
+			if i > 0 {
+				D[i][i-1], D[i-1][i] = -1, -1
+			}
+		}
+		order := []int{}
+		for step := 1; step <= n; step *= 2 {
+			for v := step; v <= n; v += 2 * step {
+				order = append(order, v-1)
+			}
+		}
+		if h := Height(FromDense(D).Permute(order).Etree()); h != p {
+			t.Errorf("n = %d: height %d", n, h)
+		}
+	}
 }
 
 func TestThreeByThree(t *testing.T) {
@@ -237,11 +337,52 @@ func TestFourOrders30(t *testing.T) {
 	g := A.Graph()
 	bw := [4]int{30, 30, 850, 742}
 	env := [4]int{26129, 18415, 230501, 44537}
+	ht := [4]int{900, 900, 109, 82}
 	for t2, o := range [][]int{Natural(900), RCM(g), MinDegree(g), NestedDissection(30)} {
 		B := A.Permute(o)
 		if B.Bandwidth() != bw[t2] || B.Envelope() != env[t2] {
 			t.Errorf("order %d: bandwidth %d envelope %d", t2, B.Bandwidth(), B.Envelope())
 		}
+		if h := Height(B.Etree()); h != ht[t2] {
+			t.Errorf("order %d: height %d", t2, h)
+		}
+	}
+}
+
+func TestFourOrders10And50(t *testing.T) {
+	// the table of exercise spm-compute-orders
+	want := map[int][2][4]int{
+		10: {{1009, 805, 656, 778}, {10687, 7075, 5152, 7146}},
+		50: {{125049, 87025, 38269, 48619}, {6333447, 3377375, 1272379, 1688887}},
+	}
+	for k, w := range want {
+		nnz, work := Fill(k)
+		if nnz != w[0] || work != w[1] {
+			t.Errorf("k = %d: nnz %v work %v", k, nnz, work)
+		}
+	}
+}
+
+func TestOddEvenPath(t *testing.T) {
+	// exercise spm-etree-tridiagonal: the path 1, ..., 7 in the order 1, 3, 5, 7, 2, 4, 6
+	D := make([][]float64, 7)
+	for i := range D {
+		D[i] = make([]float64, 7)
+		D[i][i] = 2
+		if i > 0 {
+			D[i][i-1], D[i-1][i] = -1, -1
+		}
+	}
+	B := FromDense(D).Permute([]int{0, 2, 4, 6, 1, 3, 5})
+	parent := B.Etree()
+	want := []int{4, 4, 5, 6, 5, 6, -1}
+	for i := range want {
+		if parent[i] != want[i] {
+			t.Fatalf("parent = %v", parent)
+		}
+	}
+	if Sum(B.ColCounts()) != 15 || Height(parent) != 4 {
+		t.Errorf("nnz %d height %d", Sum(B.ColCounts()), Height(parent))
 	}
 }
 
@@ -270,6 +411,15 @@ func TestNestedDissectionBounds(t *testing.T) {
 		m := float64(k + 1)
 		if float64(nnz) >= 7.75*m*m*float64(p) || float64(w) >= 74.5*m*m*m {
 			t.Errorf("k = %d: above the bounds", k)
+		}
+		if k == 255 {
+			// the constants quoted in the text: 4.4 (k+1)^2 log2(k+1), 17.4 (k+1)^3, ratios 7.2 and more than 14
+			r1, r2 := float64(nnz)/(m*m*8), float64(w)/(m*m*m)
+			nat := k*k*k + k - 1
+			if math.Round(r1*10) != 44 || math.Round(r2*10) != 174 || math.Round(float64(nat)/float64(nnz)*10) != 72 ||
+				float64(k*k-1)*float64(k*k-1) <= 14*float64(w) {
+				t.Errorf("k = 255: ratios %.2f %.2f", r1, r2)
+			}
 		}
 	}
 }
