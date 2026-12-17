@@ -1,0 +1,9 @@
+title: "Dựng tam giác bằng thước và compa"
+budget: 24
+concepts: [ruler-compass-construction, triangle-inequality, midpoint, perpendicular-bisector, angle-bisector]
+figures: [s12-ruc-opening, s12-ruc-tools, s12-ruc-copy-segment, s12-ruc-sss-steps, s12-ruc-two-triangles, s12-ruc-equilateral, s12-ruc-no-triangle, s12-ruc-copy-angle, s12-ruc-sas-asa, s12-ruc-ssa, s12-ruc-perp-bisector, s12-ruc-angle-bisector, s12-ruc-perpendiculars, s12-ruc-special-angles, s12-ruc-parallel]
+sources: [joyce1996c, oconnor1999c, heath1921v1, gauss1801, oconnor1996b, jacobs2003, kiselev2006]
+source: content/S12-geometry-and-transformations/03-ruler-and-compass/chapter.yaml
+source_hash: "91a5e34f"
+translator: agent
+reviewed_by: ""
