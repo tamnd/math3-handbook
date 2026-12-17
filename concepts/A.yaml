@@ -3445,3 +3445,114 @@
   home: A4/11-noetherian-rings/08-noeth-artinian
   prerequisites: [ascending-chain-condition, ideal]
   mathlib: IsArtinianRing
+# A5 Galois Theory, Chapter 1: Field extensions and degree.
+- id: subfield
+  term:
+    en: subfield
+    vi: trường con
+  forms:
+    en: [subfields]
+  home: A5/01-field-extensions/02-fext-extensions
+  prerequisites: [field]
+  mathlib: Subfield
+- id: field-extension
+  term:
+    en: field extension
+    vi: mở rộng trường
+  forms:
+    en: [field extensions, extension of fields]
+    vi: [mở rộng]
+  home: A5/01-field-extensions/02-fext-extensions
+  prerequisites: [subfield]
+  mathlib: Algebra
+- id: finite-extension
+  term:
+    en: finite extension
+    vi: mở rộng hữu hạn
+  forms:
+    en: [finite extensions]
+  home: A5/01-field-extensions/02-fext-extensions
+  prerequisites: [field-extension, extension-degree]
+  mathlib: FiniteDimensional
+- id: intermediate-field
+  term:
+    en: intermediate field
+    vi: trường trung gian
+  forms:
+    en: [intermediate fields]
+  home: A5/01-field-extensions/02-fext-extensions
+  prerequisites: [field-extension, subfield]
+  mathlib: IntermediateField
+- id: intermediate-field-lattice
+  term:
+    en: lattice of intermediate fields
+    vi: dàn các trường trung gian
+  home: A5/01-field-extensions/02-fext-extensions
+  prerequisites: [intermediate-field]
+- id: simple-extension
+  term:
+    en: simple extension
+    vi: mở rộng đơn
+  forms:
+    en: [simple extensions]
+  home: A5/01-field-extensions/03-fext-adjoin
+  prerequisites: [field-extension]
+  mathlib: IntermediateField.adjoin
+- id: algebraic-element
+  term:
+    en: algebraic element
+    vi: phần tử đại số
+  forms:
+    en: [algebraic, algebraic elements]
+    vi: [đại số]
+  home: A5/01-field-extensions/04-fext-algebraic
+  prerequisites: [field-extension, polynomial-ring]
+  mathlib: IsAlgebraic
+- id: transcendental-element
+  term:
+    en: transcendental element
+    vi: phần tử siêu việt
+  forms:
+    en: [transcendental, transcendental elements]
+    vi: [siêu việt]
+  home: A5/01-field-extensions/04-fext-algebraic
+  prerequisites: [algebraic-element]
+  mathlib: Transcendental
+- id: element-minimal-polynomial
+  term:
+    en: minimal polynomial of an element
+    vi: đa thức tối tiểu của một phần tử
+  home: A5/01-field-extensions/04-fext-algebraic
+  prerequisites: [algebraic-element, irreducible-polynomial, minimal-polynomial]
+  mathlib: minpoly
+- id: algebraic-degree
+  term:
+    en: degree of an algebraic element
+    vi: bậc của một phần tử đại số
+  home: A5/01-field-extensions/04-fext-algebraic
+  prerequisites: [element-minimal-polynomial, extension-degree]
+  mathlib: IntermediateField.adjoin.finrank
+- id: field-norm
+  term:
+    en: field norm
+    vi: chuẩn của mở rộng
+  forms:
+    en: [norm from L to K]
+  home: A5/01-field-extensions/05-fext-compute
+  prerequisites: [finite-extension, determinant, linear-map]
+  mathlib: Algebra.norm
+- id: field-trace
+  term:
+    en: field trace
+    vi: vết của mở rộng
+  home: A5/01-field-extensions/05-fext-compute
+  prerequisites: [finite-extension, trace, linear-map]
+  mathlib: Algebra.trace
+- id: compositum
+  term:
+    en: compositum
+    vi: trường hợp thành
+  forms:
+    en: [composite field]
+  home: A5/01-field-extensions/06-fext-tower
+  prerequisites: [subfield, intermediate-field]

@@ -3151,6 +3151,9 @@ symbols:
     meaning: the number of monic irreducible polynomials of degree n over F_p, as N_p(n)
     concept: irreducible-count
     volume: A4
+    local:
+      - scope: A5
+        meaning: the field norm of β, the determinant of multiplication by β
   # A4 Rings, Chapter 11
   - latex: 'L_{.}(.)'
     meaning: the ideal of the leading coefficients of the polynomials of degree d in an ideal I of R[x], with 0, as L_d(I)
@@ -3355,6 +3358,9 @@ symbols:
     meaning: the Peano kernel of a quadrature error functional, as K(t)
     concept: peano-kernel
     volume: C1
+    local:
+      - scope: A5
+        meaning: the smallest subfield of L that contains K and S, or K and α
   - latex: 'B_{.}'
     meaning: the Bernoulli number with index k, as B_k
     concept: bernoulli-number
@@ -3785,3 +3791,20 @@ symbols:
     meaning: the sandwich estimator of the covariance of the least squares estimator
     concept: sandwich-estimator
     volume: P2
+  # A5 Galois Theory, Chapter 1
+  - latex: 'L/K'
+    meaning: 'a field extension: a field L with a subfield K'
+    concept: field-extension
+    volume: A5
+  - latex: 'm_{.}'
+    meaning: the minimal polynomial of an element α over K, as m_α or m_{α, K}
+    concept: element-minimal-polynomial
+    volume: A5
+  - latex: '\operatorname{Tr}_{.}(.)'
+    meaning: the field trace of β, the trace of multiplication by β
+    concept: field-trace
+    volume: A5
+  - latex: 'EF'
+    meaning: the compositum of two subfields E and F of a field
+    concept: compositum
+    volume: A5
