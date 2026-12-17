@@ -435,5 +435,28 @@ The P3 front matter chose these words. The chapters of P3 may make some of them 
 | optional stopping (theorem) | (định lý) dừng tùy chọn |
 | Markov kernel | nhân Markov |
 | Q-matrix | ma trận Q |
-| π-system, Dynkin system | hệ π, hệ Dynkin |
+| π-system, λ-system, Dynkin system | π-hệ (registry), λ-hệ, hệ Dynkin (registry) |
 | a.s. (in $\xrightarrow{\text{a.s.}}$) | h.c.c., as in P1 |
+
+P3 Chapter 1 chose these words. They are not registry concepts.
+
+| English | Vietnamese |
+|---|---|
+| null event | biến cố không đáng kể |
+| null set | tập có độ đo không |
+| equal in law | bằng nhau theo phân phối |
+| canonical model | mô hình chính tắc |
+| good-sets principle | nguyên lý tập tốt |
+| generator (of a σ-algebra) | họ sinh |
+| product model, binary-digit model | mô hình tích, mô hình chữ số nhị phân |
+| dyadic rational, dyadic interval | số hữu tỉ nhị phân, khoảng nhị phân |
+| seed, generator (random numbers) | hạt giống, bộ sinh |
+| quantile transform | phép biến đổi phân vị |
+| standard Borel space | không gian Borel chuẩn |
+| cell (of a partition) | ô |
+| decide (an event) | quyết định |
+| live on (a set) | tập trung trên |
+| ternary expansion | khai triển tam phân |
+| Lebesgue decomposition | phân tích Lebesgue |
+| strongly measurable | đo được mạnh |
+| finite-dimensional distributions | phân phối hữu hạn chiều |
