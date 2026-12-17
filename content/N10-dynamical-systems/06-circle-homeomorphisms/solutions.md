@@ -140,7 +140,7 @@ theorem tau_conj_translate (h : CircleDeg1Liftˣ) (α : ℝ) :
 :::
 
 ::: solution exr:rotn-semiconjugate-rho
-1. For $0 \le x < 1$, $H(0) \le H(x) \le H(1) = H(0) + 1$, so $H(x) - x - H(0)$ lies in $[-x, 1 - x] \subseteq (-1, 1)$. The function $H(x) - x$ has the period $1$, so the bound holds for all $x$.
+1. For $0 \le x < 1$, $H(0) \le H(x) \le H(1) = H(0) + 1$, so $H(x) - x - H(0)$ lies in $[-x, 1 - x]$, and it is $0$ at $x = 0$, so it lies in $(-1, 1)$. The function $H(x) - x$ has the period $1$, so the bound holds for all $x$.
 2. By induction $H \circ F^n = G^n \circ H$. Put $y = H(0)$. Then $G^n(y) - y = H(F^n(0)) - H(0)$, which differs from $F^n(0)$ by less than $1$ by part 1. Divide by $n$: $\rho(G) = \rho(F)$.
 3. Yes. Part 2 uses only that $H(x) - x$ is bounded, and a continuous $H$ with $H(x + 1) = H(x) + 1$ has $H(x) - x$ continuous and periodic, so bounded.
 :::

@@ -9,7 +9,7 @@ When the rotation number $\rho$ is irrational, there are no periodic points, and
 @fig:rotn-order compares an orbit of a member of the Arnold family with the orbit of $0$ under the rotation with the same rotation number. The points are spaced differently, but they come in the same order around the circle.
 
 ::: figure fig:rotn-order {fig=n10-rotn-order panels=2 width=1.0}
-The first $12$ points $x_0, \ldots, x_{11}$ of the orbit of $0$ under $f_{\omega, K}$ with $K = 0.9$ and $\omega = 0.6084$, found by bisection so that the rotation number is $\rho = (\sqrt5 - 1)/2 = 0.6180$ to four places (a). Panel (b) shows the first $12$ points $j\rho \bmod 1$ of the orbit of $0$ under $R_\rho$ (b). Each point carries its index $j$. Read around the circle from $0$, the indices come in the same order in both panels.
+(a) The first $12$ points $x_0, \ldots, x_{11}$ of the orbit of $0$ under $f_{\omega, K}$ with $K = 0.9$ and $\omega = 0.6084$, found by bisection so that the rotation number is $\rho = (\sqrt5 - 1)/2 = 0.6180$ to four places. (b) The first $12$ points $j\rho \bmod 1$ of the orbit of $0$ under $R_\rho$. Each point carries its index $j$. Read around the circle from $0$, the indices come in the same order in both panels.
 :::
 
 ## Poincaré's classification
