@@ -1,0 +1,9 @@
+title: "Định lý sin và định lý côsin"
+budget: 24
+concepts: [law-of-sines, law-of-cosines, ambiguous-case]
+figures: [s19-law-opening, s19-law-obtuse, s19-law-area, s19-law-circum, s19-law-cosines, s19-law-ssa]
+sources: [gelfand2001, kodaira1996, maor1998]
+source: content/S19-trigonometry/04-sine-cosine-laws/chapter.yaml
+source_hash: "fdf57c8b"
+translator: agent
+reviewed_by: ""

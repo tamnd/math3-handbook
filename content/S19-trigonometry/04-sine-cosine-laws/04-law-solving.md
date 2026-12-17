@@ -39,7 +39,7 @@ Let the angle $A$ and the sides $a$ and $b$ be given, and let $h = b \sin A$.
 :::
 
 ::: proof
-Let the second side of the angle be the ray from $A$ along the positive $x$-axis, with $A$ at the origin. Then $C = (b \cos A, b \sin A) = (p, h)$ with $p = b \cos A$, as in the proof of @thm:law-cosines. A point $B = (x, 0)$ has $CB = a$ when $(x - p)^2 + h^2 = a^2$. The triangle exists when $x > 0$, since $B$ must lie on the ray and differ from $A$.
+Let the first side of the angle be the ray from $A$ along the positive $x$-axis, with $A$ at the origin. Then $C = (b \cos A, b \sin A) = (p, h)$ with $p = b \cos A$, as in the proof of @thm:law-cosines. A point $B = (x, 0)$ has $CB = a$ when $(x - p)^2 + h^2 = a^2$. The triangle exists when $x > 0$, since $B$ must lie on the ray and differ from $A$.
 
 If $a < h$, the equation has no solution. If $a = h$, it has the one solution $x = p$, and the angle at $B$ is a right angle. If $a > h$, it has the two solutions $x = p \pm k$ with $k = \sqrt{a^2 - h^2}$. The larger is positive when $p + k > 0$, and the smaller is positive when $p - k > 0$.
 
