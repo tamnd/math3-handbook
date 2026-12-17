@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:lyap-gradient-hamiltonian
 1. The first is the gradient system of $V = x_1^2 + 2 x_2^2$. The second is not, since $\partial f_1 / \partial x_2 = 1$ and $\partial f_2 / \partial x_1 = -1$. It is the Hamiltonian system of $H = \frac12 (x_1^2 + x_2^2)$.
-2. $H = \frac12 x_2^2 + \frac12 x_1^2 - \frac13 x_1^3$ gives $\partial H / \partial x_2 = x_2$ and $-\partial H / \partial x_1 = -x_1 + x_1^2$. The equilibria are $\mathbf{0}$ and $(1, 0)$. At $\mathbf{0}$ the Hessian is $I$, a strict minimum, so $\mathbf{0}$ is stable. At $(1, 0)$ the Hessian is $\operatorname{diag}(-1, 1)$, and the linearization $x_1' = x_2$, $x_2' = x_1 - 1$ has the eigenvalues $\pm 1$, so $(1, 0)$ is unstable.
+2. $H = \frac12 x_2^2 + \frac12 x_1^2 - \frac13 x_1^3$ gives $\partial H / \partial x_2 = x_2$ and $-\partial H / \partial x_1 = -x_1 + x_1^2$. The equilibria are $\mathbf{0}$ and $(1, 0)$. At $\mathbf{0}$ the Hessian is $I$, a strict minimum, so $\mathbf{0}$ is stable. At $(1, 0)$ the Hessian is $\operatorname{diag}(-1, 1)$, and with $u = x_1 - 1$ the linearization is $u' = x_2$, $x_2' = u$, with the eigenvalues $\pm 1$, so $(1, 0)$ is unstable.
 3. No. The linearization is minus the Hessian, a symmetric matrix, and its eigenvalues are real.
 :::
 

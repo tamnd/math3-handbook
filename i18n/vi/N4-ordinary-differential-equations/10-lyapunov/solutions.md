@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N4-ordinary-differential-equations/10-lyapunov/solutions.md
-source_hash: "71ac4ab5"
+source_hash: "8af61910"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:lyap-gradient-hamiltonian
 1. Hệ thứ nhất là hệ gradient của $V = x_1^2 + 2 x_2^2$. Hệ thứ hai thì không, vì $\partial f_1 / \partial x_2 = 1$ và $\partial f_2 / \partial x_1 = -1$. Nó là hệ Hamilton của $H = \frac12 (x_1^2 + x_2^2)$.
-2. $H = \frac12 x_2^2 + \frac12 x_1^2 - \frac13 x_1^3$ cho $\partial H / \partial x_2 = x_2$ và $-\partial H / \partial x_1 = -x_1 + x_1^2$. Các điểm cân bằng là $\mathbf{0}$ và $(1, 0)$. Tại $\mathbf{0}$ ma trận Hesse là $I$, một cực tiểu chặt, nên $\mathbf{0}$ ổn định. Tại $(1, 0)$ ma trận Hesse là $\operatorname{diag}(-1, 1)$, và tuyến tính hóa $x_1' = x_2$, $x_2' = x_1 - 1$ có các trị riêng $\pm 1$, nên $(1, 0)$ không ổn định.
+2. $H = \frac12 x_2^2 + \frac12 x_1^2 - \frac13 x_1^3$ cho $\partial H / \partial x_2 = x_2$ và $-\partial H / \partial x_1 = -x_1 + x_1^2$. Các điểm cân bằng là $\mathbf{0}$ và $(1, 0)$. Tại $\mathbf{0}$ ma trận Hesse là $I$, một cực tiểu chặt, nên $\mathbf{0}$ ổn định. Tại $(1, 0)$ ma trận Hesse là $\operatorname{diag}(-1, 1)$, và với $u = x_1 - 1$, tuyến tính hóa là $u' = x_2$, $x_2' = u$, có các trị riêng $\pm 1$, nên $(1, 0)$ không ổn định.
 3. Không. Tuyến tính hóa là đối của ma trận Hesse, một ma trận đối xứng, và các trị riêng của nó là thực.
 :::
 

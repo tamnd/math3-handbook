@@ -117,7 +117,7 @@ for i := 0; i < n; i++ {
 }
 ```
 
-The tests check `Solve` against @ex:lyap-equation-2x2 and against the pendulum of @ex:lyap-pendulum-quadratic. They also use the $3 \times 3$ matrix with $-1$ on the diagonal and $2$ above it, where $P$ has the entries $\frac12, \frac12, \frac12; \frac12, \frac32, 2; \frac12, 2, \frac92$ and the residual is below $10^{-12}$. For the saddle $\operatorname{diag}(2, -1)$ they check that $P$ is not positive definite, and for the center with the eigenvalues $\pm i$ that the method reports a singular system. The method takes of the order of $n^6$ operations, which is fine for small $n$. For large $n$ there are methods of order $n^3$ that first bring $A$ to triangular form.
+The tests check `Solve` against @ex:lyap-equation-2x2 and against the pendulum of @ex:lyap-pendulum-quadratic. They also use the matrix $\begin{pmatrix} -1 & 2 & 0 \\ 0 & -1 & 2 \\ 0 & 0 & -1 \end{pmatrix}$, where the solution is $P = \begin{pmatrix} \frac12 & \frac12 & \frac12 \\ \frac12 & \frac32 & 2 \\ \frac12 & 2 & \frac92 \end{pmatrix}$ and the residual is below $10^{-12}$. For the saddle $\operatorname{diag}(2, -1)$ they check that $P$ is not positive definite, and for the center with the eigenvalues $\pm i$ that the method reports a singular system. The method takes of the order of $n^6$ operations, which is fine for small $n$. For large $n$ there are methods of order $n^3$ that first bring $A$ to triangular form.
 
 ::: check chk:lyap-linear
 1. Solve $A^{\mathsf T} P + PA = -I$ for $A = \operatorname{diag}(-1, -3)$.

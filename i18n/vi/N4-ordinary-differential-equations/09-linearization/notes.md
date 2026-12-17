@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/N4-ordinary-differential-equations/09-linearization/notes.md
-source_hash: "2a0b326c"
+source_hash: "356c93a6"
 translator: agent
 reviewed_by: ""
 ---

@@ -5030,6 +5030,7 @@
     vi: tập ổn định
   forms:
     en: [stable sets, unstable set, unstable sets]
+    vi: [tập không ổn định]
   home: N4/09-linearization/05-lzn-stable-manifold
   prerequisites: [ode-flow, equilibrium-point]
   mathlib: none
@@ -5039,6 +5040,7 @@
     vi: đa tạp ổn định
   forms:
     en: [stable manifolds, local stable manifold]
+    vi: [đa tạp ổn định địa phương]
   home: N4/09-linearization/05-lzn-stable-manifold
   prerequisites: [stable-set, hyperbolic-equilibrium]
   mathlib: none
