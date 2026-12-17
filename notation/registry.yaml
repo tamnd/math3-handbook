@@ -3785,3 +3785,8 @@ symbols:
     meaning: the sandwich estimator of the covariance of the least squares estimator
     concept: sandwich-estimator
     volume: P2
+  # P3 Probability Theory, Chapter 1
+  - latex: '. \stackrel{d}{=} .'
+    meaning: the two random elements have the same law, as X \stackrel{d}{=} Y
+    concept: distribution
+    volume: P3

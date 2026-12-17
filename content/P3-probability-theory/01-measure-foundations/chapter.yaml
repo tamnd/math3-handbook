@@ -1,0 +1,5 @@
+title: Probability spaces, random variables and laws on measure-theoretic ground
+budget: 26
+concepts: [random-element, generated-sigma-algebra-of-variable, doob-dynkin-lemma, singular-continuous-law]
+figures: [p3-pspace-opening, p3-pspace-cylinders, p3-pspace-partition, p3-pspace-doob-dynkin, p3-pspace-three-laws, p3-pspace-cantor, p3-pspace-quantile, p3-pspace-road]
+sources: [kolmogorov1933, borel1909, doob1953, durrett2019, williams1991, billingsley1995, cantor1884, lebesgue1904, vitali1905, mathlib2026]

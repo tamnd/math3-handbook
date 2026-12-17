@@ -1,0 +1,11 @@
+key: durrett2019
+type: book
+authors: [Rick Durrett]
+title: "Probability: Theory and Examples"
+edition: 5
+publisher: Cambridge University Press
+series: Cambridge Series in Statistical and Probabilistic Mathematics
+year: 2019
+isbn: 978-1-108-47368-2
+open: false
+note: A graduate text on measure-theoretic probability with many examples, from the laws of large numbers through martingales and Markov chains to Brownian motion. Its order of topics is close to that of P3.
