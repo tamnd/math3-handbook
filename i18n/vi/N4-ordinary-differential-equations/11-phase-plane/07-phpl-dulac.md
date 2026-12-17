@@ -32,7 +32,7 @@ Hệ $x' = -2x - 2xy$, $y' = -x^2 - 2y$ trên $\mathbb{R}^2$ có $\partial f / \
 
 Cho $\Gamma$ là một quỹ đạo đóng và cho $R$ là $\Gamma$ cùng với phần trong của nó. Tại mỗi điểm của $\Gamma$, trường $\mathbf{f}$ là vận tốc của một nghiệm, nên nó tiếp xúc với $\Gamma$ và thành phần của nó theo pháp tuyến ngoài $\mathbf{n}$ bằng $0$. Theo định lý Green ở dạng thông lượng (@prop:green-flux-form)
 $$ \iint_R \operatorname{div} \mathbf{f} \, dA = \int_\Gamma \mathbf{f} \cdot \mathbf{n} \, ds = 0 . $$ {#eq:phpl-flux-zero}
-Vậy $\operatorname{div} \mathbf{f} = \partial f / \partial x + \partial g / \partial y$ không thể dương trên toàn bộ $R$, cũng không thể âm trên toàn bộ $R$. Bendixson phát biểu phép thử này năm 1901. Dulac nhận thấy rằng các quỹ đạo không thay đổi khi trường được nhân với một hàm dương, còn độ phân kỳ thì thay đổi. Sự tự do đó làm phép thử mạnh hơn nhiều.
+Vậy $\operatorname{div} \mathbf{f} = \partial f / \partial x + \partial g / \partial y$ không thể dương trên toàn bộ $R$, cũng không thể âm trên toàn bộ miền đó. Bendixson phát biểu phép thử này năm 1901. Dulac nhận thấy rằng các quỹ đạo không thay đổi khi trường được nhân với một hàm dương, còn độ phân kỳ thì thay đổi. Sự tự do đó làm phép thử mạnh hơn nhiều.
 
 ::: definition def:phpl-dulac (Hàm Dulac)
 Cho $D \subseteq W$ mở. Một hàm $B \colon D \to \mathbb{R}$ thuộc lớp $C^1$ là một **hàm Dulac** của $\mathbf{f}$ trên $D$ nếu
@@ -62,7 +62,7 @@ Với hệ Duffing có cản @eq:phpl-duffing, $\operatorname{div} \mathbf{f} = 
 Cho $a, b, c, d, e > 0$, và cho con mồi cạnh tranh với chính nó:
 $$ x' = x (a - e x - b y) , \qquad y' = y (-c + d x) . $$ {#eq:phpl-lv-logistic}
 Ở đây $\operatorname{div} \mathbf{f} = a - 2 e x - b y - c + d x$ nhận cả hai dấu trong $Q$, và $B = 1$ không giúp được gì. Lấy $B(x, y) = 1 / (x y)$ trên góc phần tư mở $Q$. Khi đó $B \mathbf{f} = \big( (a - e x - b y) / y , \, (-c + d x) / x \big)$ và
-$$ \operatorname{div} (B \mathbf{f}) = -\frac{e}{y} + 0 < 0 \quad \text{on } Q . $$
+$$ \operatorname{div} (B \mathbf{f}) = -\frac{e}{y} + 0 < 0 \quad \text{trên } Q . $$
 Góc phần tư là tập lồi, nên theo @thm:phpl-dulac không có quỹ đạo đóng nào nằm trong $Q$. Đây là khẳng định của @pit:phpl-lv-fragile.
 :::
 
