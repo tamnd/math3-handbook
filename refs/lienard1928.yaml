@@ -1,0 +1,10 @@
+key: lienard1928
+type: article
+authors: [Alfred Liénard]
+title: "Étude des oscillations entretenues"
+journal: Revue générale de l'électricité
+volume: 23
+year: 1928
+pages: 901-912, 946-954
+open: false
+note: In French. Studies the self-sustained oscillations of the equation x'' + f(x)x' + x = 0 in the plane of x and y = x' + F(x), and proves under conditions on F that there is exactly one closed orbit, which attracts the other orbits.
