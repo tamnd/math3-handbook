@@ -388,7 +388,7 @@ G4 Chapter 1 chose these words. They are not registry concepts.
 | solid torus | xuyến đặc |
 | manifold with corners | đa tạp có góc |
 | skew-symmetric (matrix), skew part | (ma trận) phản xứng, phần phản xứng |
-| groupoid | phỏng nhóm |
+| groupoid | grupoit (registry, F6) |
 | belt trick | “mẹo thắt lưng” |
 | n-fold extended manifold (Riemann) | đa tạp mở rộng n lần |
 | instance (Lean) | thể hiện |
@@ -519,6 +519,29 @@ The F6 front matter chose these words. The registry has no category theory conce
 | derived functor, derived category | hàm tử dẫn xuất, phạm trù dẫn xuất |
 | classifying topos, internal logic | topos phân loại, logic nội tại |
 | cardinal (number) | bản số |
+
+F6 Chapter 1 (Categories) chose these words. The registry gives grupoit (groupoid), vị nhóm (monoid), tiền thứ tự, phạm trù con đầy, đơn cấu chẻ, toàn cấu chẻ, tập hom and phạm trù lát cắt.
+
+| English | Vietnamese |
+|---|---|
+| identity morphism | cấu xạ đồng nhất |
+| composite, to compose (morphisms) | hợp thành, phép hợp thành |
+| composable | hợp thành được |
+| thin category | phạm trù mỏng |
+| parallel pair | cặp song song |
+| test object | vật thử |
+| split (verb, adjective) | chẻ ra |
+| core (of a category) | lõi |
+| fundamental groupoid | grupoit cơ bản |
+| concrete category | phạm trù cụ thể |
+| underlying set, underlying map | tập nền, ánh xạ nền |
+| forgetful functor | hàm tử quên |
+| pointed space, pointed map | không gian có điểm gốc, ánh xạ giữ điểm gốc |
+| indiscrete space | không gian thô |
+| semigroup | nửa nhóm |
+| free product with amalgamation | tích tự do hợp nhất |
+| Grothendieck universe | vũ trụ Grothendieck |
+| evaluation (at a point) | phép thế giá trị |
 
 ### 5.7 Modules (A6)
 

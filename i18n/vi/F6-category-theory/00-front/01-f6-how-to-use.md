@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/F6-category-theory/00-front/01-f6-how-to-use.md
-source_hash: "2e0cba5a"
+source_hash: "0bf6996c"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,11 +80,11 @@ $F \dashv G$ nói rằng $F$ là liên hợp trái của $G$, và $\eta$ và $\v
 
 ## Năm phần
 
-Phần I, các Chương 1 đến 4, đưa ra ngôn ngữ. Nó bắt đầu với các phạm trù dựng từ nhóm, vành, không gian và thứ tự, cùng với đơn cấu, toàn cấu và tính đối ngẫu. Nó tiếp tục với hàm tử, phép biến đổi tự nhiên, tương đương phạm trù và bổ đề Yoneda. Phần II, các Chương 5 đến 7, là phần cốt lõi của lý thuyết: giới hạn và đối giới hạn, phép liên hợp, và định lý rằng liên hợp phải bảo toàn giới hạn. Phần này kết thúc với các định lý hàm tử liên hợp của Freyd, định lý chính của cuốn sách. Phần III, các Chương 8 đến 10, đưa ra ba loại cấu trúc trên một phạm trù. Đó là đơn tử và các đại số trên đơn tử, với định lý Beck; phạm trù cộng tính và phạm trù abel, với bổ đề năm và bổ đề con rắn; và phạm trù monoid và phạm trù đóng Descartes. Phần IV, các Chương 11 và 12, đưa ra mở rộng Kan và định lý trù mật, cùng tiền bó và bó trên một không gian tôpô. Phần V, Chương 13, đọc các định nghĩa của cuốn sách trong Mathlib.
+Phần I, các Chương 1 đến 4, đưa ra ngôn ngữ. Nó bắt đầu với các phạm trù dựng từ nhóm, vành, không gian và thứ tự, cùng với đơn cấu, toàn cấu và tính đối ngẫu. Nó tiếp tục với hàm tử, phép biến đổi tự nhiên, tương đương phạm trù và bổ đề Yoneda. Phần II, các Chương 5 đến 7, là phần cốt lõi của lý thuyết: giới hạn và đối giới hạn, phép liên hợp, và định lý rằng liên hợp phải bảo toàn giới hạn. Phần này kết thúc với định lý hàm tử liên hợp tổng quát của Freyd ở Chương 7, định lý chính của cuốn sách. Phần III, các Chương 8 đến 10, đưa ra ba loại cấu trúc trên một phạm trù. Đó là đơn tử và các đại số trên đơn tử, với định lý Beck; phạm trù cộng tính và phạm trù abel, với bổ đề năm và bổ đề con rắn; và phạm trù monoid và phạm trù đóng Descartes. Phần IV, các Chương 11 và 12, đưa ra mở rộng Kan và định lý trù mật, cùng tiền bó và bó trên một không gian tôpô. Phần V, Chương 13, đọc các định nghĩa của cuốn sách trong Mathlib.
 
 ## Các lộ trình đọc
 
-Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn, và mỗi lộ trình dẫn đến một nhóm sách về sau. @fig:f6-chapter-graph cho thấy vì sao chúng dùng được: mỗi lộ trình chứa mọi chương mà một chương của nó dùng đến.
+Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn, và mỗi lộ trình dẫn đến một nhóm sách về sau. @fig:f6-chapter-graph cho thấy mỗi phần dùng những phần nào. Mỗi lộ trình dưới đây chứa các chương của các phần trước mà các chương sau của nó dùng đến.
 
 - Phần cốt lõi, cho mọi người đọc: các Chương 1, 2, 4, 5 và 6.
 - Lộ trình hướng tới đại số đồng điều (A10): phần cốt lõi, rồi các Chương 3 và 9.

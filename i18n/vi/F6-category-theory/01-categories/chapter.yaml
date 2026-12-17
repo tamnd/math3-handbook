@@ -1,0 +1,9 @@
+title: "Phạm trù từ nhóm, vành, không gian và thứ tự"
+budget: 34
+concepts: [category, morphism, identity-morphism, hom-set, commutative-diagram, monoid, preorder, matrix-category, discrete-category, category-isomorphism, groupoid, monomorphism, epimorphism, split-monomorphism, split-epimorphism, opposite-category, duality-principle, product-category, slice-category, subcategory, full-subcategory, small-category, locally-small-category]
+figures: [f6-cat-opening, f6-cat-axioms, f6-cat-finite, f6-cat-monoid, f6-cat-divisors, f6-cat-mono-epi, f6-cat-z-to-q, f6-cat-slice, f6-cat-opposite]
+sources: [eilenbergmaclane1945, maclane1950, maclane1998, riehl2016, leinster2014, linderholm1970, freyd1970, mathlib2026]
+source: content/F6-category-theory/01-categories/chapter.yaml
+source_hash: "16d60d26"
+translator: agent
+reviewed_by: ""
