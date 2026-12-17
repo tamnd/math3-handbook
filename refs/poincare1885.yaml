@@ -1,0 +1,11 @@
+key: poincare1885
+type: article
+authors: [Henri Poincaré]
+title: Sur les courbes définies par les équations différentielles (troisième partie)
+journal: Journal de Mathématiques Pures et Appliquées, 4e série
+volume: 1
+year: 1885
+pages: 167-244
+url: http://www.numdam.org/item/JMPA_1885_4_1__167_0/
+open: true
+note: In French. The third part of the memoir on the curves defined by differential equations. It studies the flow lines of a vector field on a closed surface of genus p, and proves that the numbers of nodes, foci and saddles satisfy N + F - C = 2 - 2p.
