@@ -1,8 +1,8 @@
 """N6, Chapter 1, fig:riem-vitali-circle. Three classes of the relation x ~ y when x - y is rational.
 
 The circle is [0, 1) with its ends glued, the point x drawn at the angle 90 - 360 x degrees. Each class is
-x + Q taken mod 1. The figure shows, for the three starting points 0, sqrt(2) - 1 and pi - 3, the twelve points
-x + r with r = 0, 1/2, 1/3, 2/3, 1/4, 3/4, 1/5, 2/5, 3/5, 4/5, 1/6, 5/6. Each class is dense in the circle, and no
+x + Q taken mod 1. The figure shows, for the three starting points 0, sqrt(2) - 1 and pi - 3, the eight points
+x + k/8 with k = 0, 1, ..., 7. Each class is dense in the circle, and no
 two classes meet. The arrow is the turn by 1/4, which takes each class to itself. The ring around one point of
 each class is the choice that a Vitali set makes.
 

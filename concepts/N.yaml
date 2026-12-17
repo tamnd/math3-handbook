@@ -5482,6 +5482,56 @@
   home: N10/01-orbits/06-orb-circle
   prerequisites: [circle-map-lift]
   mathlib: none
+# N6 Measure, Chapter 1
+- id: lebesgue-sum
+  term:
+    en: Lebesgue sum
+    vi: tổng Lebesgue
+  forms:
+    en: [Lebesgue sums]
+    vi: [các tổng Lebesgue]
+  home: N6/01-riemann-not-enough/03-riem-slicing
+  prerequisites: [riemann-sum, indicator-function]
+  mathlib: none
+- id: translation-invariant-measure
+  term:
+    en: translation invariant
+    vi: bất biến tịnh tiến
+  forms:
+    en: [translation invariance]
+    vi: [tính bất biến tịnh tiến]
+  home: N6/01-riemann-not-enough/04-riem-length
+  prerequisites: [interval, power-set]
+  mathlib: MeasureTheory.Measure.IsAddLeftInvariant
+- id: countable-additivity
+  term:
+    en: countably additive
+    vi: cộng tính đếm được
+  forms:
+    en: [countable additivity]
+    vi: [tính cộng tính đếm được]
+  home: N6/01-riemann-not-enough/04-riem-length
+  prerequisites: [countable-set, power-set]
+  mathlib: MeasureTheory.measure_iUnion
+- id: vitali-set-of-reals
+  term:
+    en: Vitali set
+    vi: tập Vitali
+  forms:
+    en: [Vitali sets]
+    vi: [các tập Vitali]
+  home: N6/01-riemann-not-enough/05-riem-vitali
+  prerequisites: [axiom-of-choice, equivalence-class, rational-number]
+  mathlib: none
+- id: paradoxical-decomposition
+  term:
+    en: paradoxical decomposition
+    vi: phân tích nghịch lý
+  forms:
+    en: [paradoxical decompositions]
+    vi: [các phân tích nghịch lý]
+  home: N6/01-riemann-not-enough/06-riem-paradoxes
+  prerequisites: [partition]
 # N6 Measure, Chapter 2
 - id: algebra-of-sets
   term:
