@@ -2,7 +2,7 @@
 title: Lebesgue measure on the line
 ---
 
-We apply the theorem of Carathéodory to the outer measure of intervals. The result is a measure that gives every interval its length. It remains to show that the measurable sets are many: they include every set we can describe by intervals and countable operations, the Borel sets of Chapter 2.
+We apply the theorem of Carathéodory to the outer measure of intervals and show that the measurable sets include the Borel sets of Chapter 2.
 
 ::: definition def:omeas-lebesgue-measure (Lebesgue measure)
 A set $E \subseteq \mathbb{R}$ is **Lebesgue measurable** if it is Carathéodory measurable for the Lebesgue outer measure $m^*$. We write $\mathcal{L}$ for the family of Lebesgue measurable sets. The restriction $m$ of $m^*$ to $\mathcal{L}$ is **Lebesgue measure**.
@@ -12,7 +12,7 @@ By @thm:omeas-caratheodory, $\mathcal{L}$ is a $\sigma$-algebra and $m$ is a com
 
 ## Half lines pass the test
 
-The right panel of @fig:omeas-split showed one test set cut by a half line. The proof for every test set cuts each interval of a cover in the same way.
+The proof cuts each interval of a cover as in the right panel of @fig:omeas-split.
 
 ::: lemma lem:omeas-half-line
 For every $a \in \mathbb{R}$ the half line $(a, \infty)$ is Lebesgue measurable.
@@ -34,7 +34,7 @@ Every Borel subset of $\mathbb{R}$ is Lebesgue measurable, and $m(I) = \ell(I)$ 
 $\mathcal{L}$ is a $\sigma$-algebra that contains every half line $(a, \infty)$ by @lem:omeas-half-line. So it contains the complements $(-\infty, a]$, the intervals $(a, b] = (a, \infty) \cap (-\infty, b]$, and the open intervals $(a, b) = \bigcup_{n} (a, b - \frac1n]$. Every open set $U \subseteq \mathbb{R}$ is a countable union of open intervals: each $x \in U$ lies in some interval with rational ends inside $U$, and there are only countably many such intervals. So $\mathcal{L}$ contains every open set, and therefore the $\sigma$-algebra they generate, which is the Borel $\sigma$-algebra. The measure of an interval is $m(I) = m^*(I) = \ell(I)$ by @thm:omeas-interval.
 :::
 
-So Lebesgue measure is a measure on the Borel sets that gives every interval its length. This is half of the answer to the problem of Chapter 1: a length on many sets, though not on all. The other half, that it is the only such measure, comes in @sec:omeas-extension.
+This is half of the answer to the problem of Chapter 1: a length on many sets, though not on all. That it is the only such measure comes in @sec:omeas-extension.
 
 ::: example ex:omeas-first-measures
 1. $m(\mathbb{Q} \cap [0, 1]) = 0$, so the irrationals of $[0, 1]$ have measure $m([0, 1]) - 0 = 1$.
@@ -42,7 +42,7 @@ So Lebesgue measure is a measure on the Borel sets that gives every interval its
 3. Let $r_1, r_2, \dots$ list the rationals of $[0, 1]$ as in @fig:omeas-rationals, and let $U$ be the union of the open intervals of length $\varepsilon 2^{-n}$ around $r_n$. Then $U$ is open and dense in $[0, 1]$, but $m(U) \le \varepsilon$. Its complement $[0, 1] \setminus U$ is closed, contains no rational, so no interval, and has measure at least $1 - \varepsilon$.
 :::
 
-Part 3 shows that measure and topology do not agree. A dense open set can be small, and a set with no interior can be large.
+So a dense open set can be small, and a set with no interior can be large.
 
 ## Translations and dilations
 
@@ -71,14 +71,12 @@ The Cantor set $C$ is a compact set with as many points as $\mathbb{R}$, and $m(
 :::
 
 ::: proof
-$C$ is compact and has as many points as $\mathbb{R}$ by @thm:cpt-cantor-set. It is closed, so Borel, so measurable. For every $n$, $C \subseteq C_n$ and $m(C_n) = 2^n 3^{-n} = (2/3)^n$, so $m(C) \le (2/3)^n$ for every $n$ and $m(C) = 0$. The removed open intervals have total length
-$$ \sum_{n=1}^{\infty} \frac{2^{n-1}}{3^n} = \frac13 \cdot \frac{1}{1 - 2/3} = 1, $$
-which gives the same result from the complement: $m(C) = 1 - 1 = 0$. Subsets of $C$ have outer measure $0$, so they are measurable by @prop:omeas-null-measurable.
+$C$ is compact and has as many points as $\mathbb{R}$ by @thm:cpt-cantor-set. It is closed, so Borel, so measurable. For every $n$, $C \subseteq C_n$ and $m(C_n) = 2^n 3^{-n} = (2/3)^n$, so $m(C) \le (2/3)^n$ for every $n$ and $m(C) = 0$. Subsets of $C$ have outer measure $0$, so they are measurable by @prop:omeas-null-measurable.
 :::
 
-So a set of measure $0$ need not be countable. The Cantor set also shows how large $\mathcal{L}$ is. Every one of the subsets of $C$ is Lebesgue measurable, so $\mathcal{L}$ has as many members as the family of all subsets of $\mathbb{R}$. A counting argument, which we do not give, shows that there are only as many Borel sets as real numbers, so most subsets of $C$ are Lebesgue measurable and not Borel. @exr:omeas-non-borel builds one such set explicitly.
+So a set of measure $0$ need not be countable. All subsets of $C$ are in $\mathcal{L}$, so $\mathcal{L}$ has as many members as the family of all subsets of $\mathbb{R}$, while there are only as many Borel sets as real numbers. So most subsets of $C$ are not Borel; @exr:omeas-non-borel builds one.
 
-The fat Cantor set $S$ of N3 (@prop:leb-fat-cantor) is built in the same way, but at stage $k$ it removes from each of the $2^{k-1}$ intervals an open middle interval of length $4^{-k}$ only. The removed lengths add up to $\sum_k 2^{k-1} 4^{-k} = \frac12$, so the same complement argument gives $m(S) = 1 - \frac12 = \frac12$. The set $S$ is closed and contains no interval, but it has positive measure. Henry Smith found such sets in 1875, and they are the reason Jordan content fails, as @sec:omeas-rn shows.
+The fat Cantor set $S$ of N3 (@prop:leb-fat-cantor) removes at stage $k$ from each of $2^{k-1}$ intervals a middle interval of length $4^{-k}$ only. The removed lengths add up to $\sum_k 2^{k-1} 4^{-k} = \frac12$, so $m(S) = \frac12$. The set $S$ is closed and contains no interval, but it has positive measure.
 
 ::: remark rem:omeas-l-not-all
 Not every set is Lebesgue measurable: a Vitali set is not (@rem:omeas-vitali-fails). So there are strict inclusions

@@ -2,9 +2,9 @@
 title: Extending a premeasure
 ---
 
-Lebesgue measure came from one recipe: know the size of simple sets, cover other sets by simple sets, and apply the test of Carathéodory. The recipe works whenever the sizes of the simple sets are countably additive. This section proves that, and shows when the measure it gives is the only one.
+Lebesgue measure came from one recipe: know the size of simple sets, cover other sets by simple sets, and apply the test of Carathéodory. This section shows that the recipe works whenever the sizes of the simple sets are countably additive, and when the measure it gives is the only one.
 
-The simple sets of the line are finite unions of intervals. We use half open intervals $(a, b]$, because they fit together without overlap: $(0, 1] \cup (1, 2] = (0, 2]$, and the complement of $(0, 1]$ is $(-\infty, 0] \cup (1, \infty)$, again a union of such intervals if we allow $a = -\infty$ and read $(a, \infty]$ as $(a, \infty)$. Let $\mathcal{A}$ be the family of finite disjoint unions of intervals $(a, b]$ with $-\infty \le a < b \le \infty$, together with $\varnothing$. The intersection of two such intervals is again one or empty, and the complement of one is a union of at most two. So $\mathcal{A}$ is closed under finite intersections and complements: it is an algebra in the sense of Chapter 2. It is not a $\sigma$-algebra, since the union of the intervals $(\frac{1}{2n+1}, \frac{1}{2n}]$ is not a finite union of intervals.
+On the line the simple sets are finite unions of half open intervals, which fit together without overlap: $(0, 1] \cup (1, 2] = (0, 2]$. Let $\mathcal{A}$ be the family of finite disjoint unions of intervals $(a, b]$ with $-\infty \le a < b \le \infty$, where $(a, \infty]$ means $(a, \infty)$, together with $\varnothing$. The intersection of two such intervals is one or empty, and the complement of one is a union of at most two. So $\mathcal{A}$ is an algebra in the sense of Chapter 2. It is not a $\sigma$-algebra, since the union of the intervals $(\frac{1}{2n+1}, \frac{1}{2n}]$ is not in $\mathcal{A}$.
 
 ## Premeasures
 
@@ -14,21 +14,21 @@ $$ \mu_0\Big(\bigcup_{j=1}^{\infty} A_j\Big) = \sum_{j=1}^{\infty} \mu_0(A_j) $$
 whenever $A_1, A_2, \dots \in \mathcal{A}$ are pairwise disjoint and their union is in $\mathcal{A}$. It is $\sigma$-finite if $X = \bigcup_k X_k$ for sets $X_k \in \mathcal{A}$ with $\mu_0(X_k) < \infty$.
 :::
 
-A premeasure is finitely additive (take $A_j = \varnothing$ for large $j$), and so it is monotone on $\mathcal{A}$: if $A \subseteq B$ then $\mu_0(B) = \mu_0(A) + \mu_0(B \setminus A) \ge \mu_0(A)$. The condition @eq:omeas-premeasure is asked only when the union happens to lie in $\mathcal{A}$. It is still a strong condition, as the next example shows.
+A premeasure is finitely additive (take $A_j = \varnothing$ for large $j$), so it is monotone on $\mathcal{A}$.
 
 ::: example ex:omeas-not-premeasure
 On $X = \mathbb{N}$ let $\mathcal{A}$ be the finite sets and the sets with finite complement. This is an algebra. Let $\mu_0(A) = 0$ for finite $A$ and $\mu_0(A) = 1$ for $A$ with finite complement. Two disjoint sets cannot both have finite complements, so $\mu_0$ is finitely additive. But $\mathbb{N} = \bigcup_n \{n\}$ gives $1 = \mu_0(\mathbb{N}) \ne \sum_n \mu_0(\{n\}) = 0$. So $\mu_0$ is not a premeasure, and no measure on the subsets of $\mathbb{N}$ extends it.
 :::
 
 ::: example ex:omeas-length-premeasure
-For $A \in \mathcal{A}$ a disjoint union of intervals $(a_i, b_i]$, let $\mu_0(A) = \sum_i (b_i - a_i)$. Since Lebesgue measure is a measure and gives each interval its length, $\mu_0(A) = m(A)$. So $\mu_0$ is countably additive wherever @eq:omeas-premeasure makes sense: it is a premeasure, and it is $\sigma$-finite, with $X_k = (-k, k]$. Without Lebesgue measure at hand, the countable additivity of length on $\mathcal{A}$ needs the compactness argument of @thm:omeas-interval. @sec:omeas-stieltjes gives that argument for every increasing right continuous function in place of $x \mapsto x$.
+For $A \in \mathcal{A}$ a disjoint union of intervals $(a_i, b_i]$, let $\mu_0(A) = \sum_i (b_i - a_i)$. Then $\mu_0(A) = m(A)$, so $\mu_0$ is a premeasure, $\sigma$-finite with $X_k = (-k, k]$. Without Lebesgue measure at hand, this needs the compactness argument of @thm:omeas-interval, which @sec:omeas-stieltjes gives for every increasing right continuous function.
 :::
 
 ## The extension theorem
 
 Given a premeasure $\mu_0$ on $\mathcal{A}$, cover sets by sets of $\mathcal{A}$, as in @eq:omeas-outer-from-cover:
 $$ \mu^*(E) = \inf \Big\{ \sum_k \mu_0(A_k) : A_k \in \mathcal{A}, \ E \subseteq \bigcup_k A_k \Big\}. $$ {#eq:omeas-induced-outer}
-By @prop:omeas-outer-from-cover this is an outer measure, the outer measure induced by $\mu_0$. For length on half open intervals it is the Lebesgue outer measure $m^*$. An interval $(a, b]$ lies in the open interval $(a, b + \varepsilon)$. An open interval $(a, b)$ is the union of the disjoint intervals $(a + \frac{b - a}{k + 1}, a + \frac{b - a}{k}]$ for $k \ge 1$ with the same total length. So covers of one kind give covers of the other kind of almost the same total.
+By @prop:omeas-outer-from-cover this is an outer measure, the outer measure induced by $\mu_0$. For length it is $m^*$: the interval $(a, b]$ lies in $(a, b + \varepsilon)$, and $(a, b)$ is a disjoint union of intervals $(a + \frac{b - a}{k + 1}, a + \frac{b - a}{k}]$ of the same total length.
 
 ::: theorem thm:omeas-extension (Extension of a premeasure)
 Let $\mu_0$ be a premeasure on an algebra $\mathcal{A}$ of subsets of $X$, and let $\mu^*$ be the outer measure induced by $\mu_0$.
@@ -43,7 +43,7 @@ Let $\mu_0$ be a premeasure on an algebra $\mathcal{A}$ of subsets of $X$, and l
 $$ \mu_0(A) = \sum_k \mu_0(B_k) \le \sum_k \mu_0(A_k). $$
 Taking the infimum over covers gives $\mu_0(A) \le \mu^*(A)$.
 
-*Part 2.* This is the proof of @lem:omeas-half-line again. Let $A \in \mathcal{A}$, let $E$ be a test set with $\mu^*(E) < \infty$, fix $\varepsilon > 0$, and take a cover $A_k \in \mathcal{A}$ of $E$ with $\sum_k \mu_0(A_k) \le \mu^*(E) + \varepsilon$. The sets $A_k \cap A$ are in $\mathcal{A}$ and cover $E \cap A$, the sets $A_k \setminus A$ are in $\mathcal{A}$ and cover $E \setminus A$, and $\mu_0(A_k) = \mu_0(A_k \cap A) + \mu_0(A_k \setminus A)$. So
+*Part 2.* As in @lem:omeas-half-line, let $A \in \mathcal{A}$, let $\mu^*(E) < \infty$, and take a cover $A_k \in \mathcal{A}$ of $E$ with $\sum_k \mu_0(A_k) \le \mu^*(E) + \varepsilon$. The sets $A_k \cap A$ cover $E \cap A$, the sets $A_k \setminus A$ cover $E \setminus A$, and $\mu_0(A_k) = \mu_0(A_k \cap A) + \mu_0(A_k \setminus A)$. So
 $$ \mu^*(E \cap A) + \mu^*(E \setminus A) \le \sum_k \mu_0(A_k \cap A) + \sum_k \mu_0(A_k \setminus A) \le \mu^*(E) + \varepsilon. $$
 So $\mathcal{A} \subseteq \mathcal{M}_{\mu^*}$. By @thm:omeas-caratheodory, $\mathcal{M}_{\mu^*}$ is a $\sigma$-algebra, so it contains $\sigma(\mathcal{A})$, and $\mu^*$ is a measure on it. With part 1, $\mu$ extends $\mu_0$.
 
@@ -57,7 +57,7 @@ If $\mu_0$ is $\sigma$-finite, we may take the $X_k$ pairwise disjoint (replace 
 $$ \nu(E) = \sum_k \nu(E \cap X_k) = \sum_k \mu(E \cap X_k) = \mu(E). $$
 :::
 
-The theorem is often named after Carathéodory and Hahn. Part 3 has a direct proof here. Chapter 2 gives a second route to uniqueness through the $\pi$-$\lambda$ theorem (@thm:salg-uniqueness), since $\mathcal{A}$ is closed under intersections. For the line this is @cor:salg-line.
+The theorem is often named after Carathéodory and Hahn. The $\pi$-$\lambda$ theorem gives a second route to uniqueness (@thm:salg-uniqueness, @cor:salg-line).
 
 ::: corollary cor:omeas-length-unique
 Lebesgue measure is the only measure $\nu$ on the Borel sets of $\mathbb{R}$ with $\nu((a, b]) = b - a$ for all $a < b$.
@@ -73,7 +73,7 @@ Such a $\nu$ gives each set of $\mathcal{A}$ the measure $\mu_0$ of @ex:omeas-le
 Let $X = \mathbb{Q}$, let $\mathcal{A}$ be the finite disjoint unions of sets $(a, b] \cap \mathbb{Q}$, and let $\mu_0(A) = \infty$ for every nonempty $A \in \mathcal{A}$. This is a premeasure that is not $\sigma$-finite. Since $\{q\} = \bigcap_n (q - \frac1n, q] \cap \mathbb{Q}$, $\sigma(\mathcal{A})$ contains all subsets of $\mathbb{Q}$. Counting measure and twice counting measure both extend $\mu_0$, since each nonempty set of $\mathcal{A}$ is infinite. So part 3 needs $\sigma$-finiteness.
 :::
 
-The measure $\mu$ of the theorem is defined on all of $\mathcal{M}_{\mu^*}$, which can be larger than $\sigma(\mathcal{A})$. For length, $\sigma(\mathcal{A})$ is the Borel $\sigma$-algebra and $\mathcal{M}_{m^*}$ is $\mathcal{L}$. By @cor:omeas-borel-modulo-null, the extra sets differ from Borel sets by subsets of Borel null sets. The same holds for every $\sigma$-finite premeasure (@exr:omeas-completion).
+The measure $\mu$ is defined on all of $\mathcal{M}_{\mu^*}$, which can be larger than $\sigma(\mathcal{A})$: for length it is $\mathcal{L}$. For a $\sigma$-finite premeasure the extra sets differ from sets of $\sigma(\mathcal{A})$ by null sets, as in @cor:omeas-borel-modulo-null (@exr:omeas-completion).
 
 ::: check chk:omeas-extension
 1. Is the family of finite unions of open intervals of $\mathbb{R}$ an algebra?

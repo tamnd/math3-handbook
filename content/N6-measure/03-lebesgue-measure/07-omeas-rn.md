@@ -2,7 +2,7 @@
 title: Lebesgue measure on $\mathbb{R}^n$
 ---
 
-Everything so far works in $\mathbb{R}^n$ with boxes in place of intervals. A box is a product $B = I_1 \times \dots \times I_n$ of bounded intervals, and its volume is $|B| = \ell(I_1) \cdots \ell(I_n)$. For $n = 2$ the boxes are rectangles and the volume is area. This section sets up Lebesgue measure on $\mathbb{R}^n$, compares it with the Jordan content of N2 by counting squares. Then it proves that $m_n$ is the only translation invariant measure with the unit cube of measure $1$.
+Everything so far works in $\mathbb{R}^n$ with boxes in place of intervals. A box is a product $B = I_1 \times \dots \times I_n$ of bounded intervals, with volume $|B| = \ell(I_1) \cdots \ell(I_n)$.
 
 ## Outer measure and boxes
 
@@ -10,7 +10,7 @@ The Lebesgue outer measure of $E \subseteq \mathbb{R}^n$ is
 $$ m^*(E) = \inf \Big\{ \sum_k |B_k| : B_k \text{ open boxes}, \ E \subseteq \bigcup_k B_k \Big\}, $$ {#eq:omeas-outer-rn}
 and a set is Lebesgue measurable if it passes the test of Carathéodory for this $m^*$. The proof of @prop:omeas-outer-properties works word for word, so $m^*$ is an outer measure, and @thm:omeas-caratheodory gives the $\sigma$-algebra $\mathcal{L}(\mathbb{R}^n)$ and the measure $m$ on it. When the dimension matters we write $m_n$.
 
-The step that needs new work is the analogue of @thm:omeas-interval. In the plane, cover the rectangle $Q = [0, 2] \times [0, 1]$ by the two open rectangles $(-0.1, 1.2) \times (-0.1, 1.1)$ and $(0.9, 2.1) \times (-0.2, 1.2)$. Draw the lines through all the sides of all three rectangles. They cut the plane into a grid of small rectangles, the cells. Each cell inside $Q$ lies inside one of the two open rectangles, because the sides of the open rectangles are grid lines, so a cell cannot be half in and half out. The area of $Q$ is the sum of the areas of its cells, and each cell is counted at least once in the areas of the covering rectangles. So the two areas add up to at least $2$.
+The new work is the analogue of @thm:omeas-interval. In the plane, cover $Q = [0, 2] \times [0, 1]$ by the open rectangles $(-0.1, 1.2) \times (-0.1, 1.1)$ and $(0.9, 2.1) \times (-0.2, 1.2)$. The lines through all the sides cut the plane into cells. A cell cannot be half in and half out of a covering rectangle, so each cell of $Q$ lies in one of them. The area of $Q$ is the sum of the areas of its cells, and each cell is counted at least once in the areas of the covering rectangles. So these add up to at least $2$.
 
 ::: proposition prop:omeas-box
 For every box $B \subseteq \mathbb{R}^n$, open, closed or neither, $m^*(B) = |B|$.
@@ -22,11 +22,11 @@ $$ |Q| = \sum_{\text{cells } P \subseteq Q} |P| \le \sum_{j=1}^{N} \ \sum_{\text
 So $m^*(Q) = |Q|$. Any box $B$ lies between two closed boxes of volumes close to $|B|$, which gives $m^*(B) = |B|$.
 :::
 
-The proof of @lem:omeas-half-line works for the half spaces $\{x : x_i > a\}$: a hyperplane $x_i = a$ cuts each box into two boxes whose volumes add up. So these half spaces are measurable. Their intersections give all boxes, every open set of $\mathbb{R}^n$ is a countable union of open boxes with rational corners, and so every Borel set is measurable and $m(B) = |B|$ for every box. The proof of @thm:omeas-regularity also goes through: Lebesgue measure on $\mathbb{R}^n$ is outer and inner regular, and every measurable set differs from a Borel set by a subset of a Borel null set.
+The proof of @lem:omeas-half-line works for the half spaces $\{x : x_i > a\}$, since a hyperplane $x_i = a$ cuts each box into two boxes whose volumes add up. Every open set is a countable union of open boxes with rational corners, so every Borel set is measurable, and $m(B) = |B|$ for every box. The proof of @thm:omeas-regularity also goes through.
 
 ## Counting squares
 
-Inner and outer measure suggest a way to compute. Cut the plane into squares of side $2^{-k}$. The squares inside $E$ give a lower bound for $m(E)$, and the squares that meet $E$ give an upper bound. @fig:omeas-dyadic-disc does this for the unit disc.
+Cut the plane into squares of side $2^{-k}$. The squares inside $E$ give a lower bound for $m(E)$, and the squares that meet $E$ give an upper bound. @fig:omeas-dyadic-disc does this for the unit disc.
 
 ::: figure fig:omeas-dyadic-disc {fig=n6-omeas-dyadic-disc width=0.95}
 The unit disc over grids of squares of side $\frac12$, $\frac14$ and $\frac18$. Dark squares lie in the disc; light squares meet it without lying in it. The dark area and the total area bound $\pi$ from below and from above.
@@ -41,7 +41,7 @@ The unit disc over grids of squares of side $\frac12$, $\frac14$ and $\frac18$. 
 6. return $a h^2$ and $A h^2$
 :::
 
-Steps 3 to 5 are these lines. The set answers the two questions of steps 4 and 5 through the methods `Contains` and `Meets`. For a disc both are exact tests on the corner farthest from the centre and the point nearest to it.
+Steps 3 to 5 are these lines. The set answers steps 4 and 5 through the methods `Contains` and `Meets`.
 
 ```go file=examples/N6/outer/outer.go region=dyadic
 for i := 0; i < nx; i++ {
@@ -58,7 +58,7 @@ for i := 0; i < nx; i++ {
 }
 ```
 
-The squares inside $E$ lie in $E$, and they overlap only along edges, which have measure $0$, so $a h^2 \le m(E)$. The squares that meet $E$ cover $E$, so $m(E) \le A h^2$. For the unit disc the program gives these bounds.
+The squares overlap only along edges, of measure $0$, so $a h^2 \le m(E) \le A h^2$. For the unit disc the program gives these bounds.
 
 | $k$ | inner area | outer area | gap |
 |---|---|---|---|
@@ -66,11 +66,11 @@ The squares inside $E$ lie in $E$, and they overlap only along edges, which have
 | 5 | 3.007812 | 3.253906 | 0.246094 |
 | 10 | 3.137589 | 3.145397 | 0.007809 |
 
-The gap halves when $k$ grows by one. The squares in the gap are the squares that meet the circle, about $8 \cdot 2^k$ of them, each of area $4^{-k}$.
+The gap halves when $k$ grows by one: about $8 \cdot 2^k$ squares of area $4^{-k}$ meet the circle.
 
 ## Jordan content
 
-N2 measured a bounded set $D$ by the Riemann integral of $1$ over $D$, the volume $v(D)$, and it needed $D$ to be Jordan measurable: its boundary has content zero (@def:jordan-measurable). The lower and upper Riemann sums of the function $1_D$ over a grid are exactly the inner and outer areas of @alg:omeas-dyadic. So Jordan content is the common limit of the two counts, when they have one.
+N2 gave a Jordan measurable set $D$, one whose boundary has content zero (@def:jordan-measurable), the volume $v(D) = \int 1_D$. The lower and upper Riemann sums of $1_D$ over a grid are the inner and outer areas of @alg:omeas-dyadic.
 
 ::: proposition prop:omeas-jordan
 Every Jordan measurable set $D \subseteq \mathbb{R}^n$ is Lebesgue measurable, and $m(D) = v(D)$.
@@ -82,7 +82,7 @@ The boundary $\partial D$ has content zero, so it can be covered by finitely man
 For the grid of side $2^{-k}$ the inner area $a_k$ and the outer area $A_k$ satisfy $a_k \le m(D) \le A_k$, as above. They are the lower and the upper sum of $1_D$ for that grid. Since $1_D$ is Riemann integrable (N2, @thm:mult-integrable-content-zero), both sums tend to $\int 1_D = v(D)$ as $k \to \infty$. So $m(D) = v(D)$.
 :::
 
-The converse fails. Let $S$ be the fat Cantor set and $E = S \times [0, 1]$ in the plane. The sets $S_k \times [0, 1]$ are finite unions of rectangles of total area $\frac12 + 2^{-k-1}$, and they decrease to $E$, so $m(E) = \frac12$ by continuity from above. But $S$ contains no interval, so no square lies in $E$ and every inner count is $0$. The outer counts tend to $m(E) = \frac12$, since $E$ is compact (@exr:omeas-dyadic-counts), but slowly: the program gives the outer areas $0.8750$, $0.7188$, $0.6172$ and $0.5605$ for $k = 4, 6, 8, 10$. The two counts never meet, so $E$ is not Jordan measurable, although it has a Lebesgue measure.
+The converse fails. Let $S$ be the fat Cantor set and $E = S \times [0, 1]$. The sets $S_k \times [0, 1]$ have area $\frac12 + 2^{-k-1}$ and decrease to $E$, so $m(E) = \frac12$. But no square lies in $E$, so every inner count is $0$, while the outer counts tend to $\frac12$ (@exr:omeas-dyadic-counts). So $E$ is not Jordan measurable, although it has a Lebesgue measure.
 
 ## Translations and dilations
 
@@ -105,7 +105,7 @@ Chapter 11 proves the general rule $m(T(E)) = |\det T| \, m(E)$ for a linear map
 
 ## Only one invariant measure
 
-Translation invariance and the size of one cube fix Lebesgue measure completely. The proof counts cubes again. The dyadic cubes of level $k$ are the boxes $\prod_i (j_i 2^{-k}, (j_i + 1) 2^{-k}]$ with integers $j_i$. They are translates of each other, and $2^{nk}$ of them make up the unit cube $(0, 1]^n$.
+The proof counts cubes again. The dyadic cubes of level $k$ are the boxes $\prod_i (j_i 2^{-k}, (j_i + 1) 2^{-k}]$ with integers $j_i$. They are translates of each other, and $2^{nk}$ of them make up $(0, 1]^n$.
 
 ::: theorem thm:omeas-translation-unique (Uniqueness of Lebesgue measure)
 Let $\mu$ be a measure on the Borel sets of $\mathbb{R}^n$ with $\mu(E + x) = \mu(E)$ for every Borel set $E$ and every $x \in \mathbb{R}^n$, and with $c = \mu((0, 1]^n) < \infty$. Then $\mu = c \, m$ on the Borel sets. In particular, Lebesgue measure is the only translation invariant Borel measure that gives $(0, 1]^n$ the measure $1$.

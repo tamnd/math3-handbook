@@ -2,13 +2,13 @@
 title: The test of Carathéodory
 ---
 
-Outer measure is defined on every set but is not additive. We keep it only on the sets that cut every other set cleanly. @fig:omeas-split shows the test. A test set $E$ is cut by a set $A$ into the piece inside $A$ and the piece outside $A$. The set $A$ passes the test for $E$ if the two pieces have outer measures that add up to the outer measure of $E$. It passes the test if it does so for every test set $E$.
+We keep outer measure only on the sets that cut every other set cleanly. @fig:omeas-split shows the test. A set $A$ cuts a test set $E$ into the piece inside $A$ and the piece outside $A$. It passes the test if for every $E$ the outer measures of the two pieces add up to that of $E$.
 
 ::: figure fig:omeas-split {fig=n6-omeas-split width=0.95}
 The test of Carathéodory. Left: an ellipse $E$ of area $1.44\pi$ is cut by a disc $A$ (dashed) into the dark piece $E \cap A$ and the light piece $E \setminus A$, and the two areas add up to the area of $E$. Right: on the line, $E = [0.3, 1.6]$ is cut by the half line $A = [1, \infty)$ into pieces of lengths $0.7$ and $0.6$, which add up to $1.3$.
 :::
 
-The right panel of @fig:omeas-split is a computation we can already do. By @thm:omeas-interval, $m^*([0.3, 1.6]) = 1.3$, $m^*([0.3, 1)) = 0.7$ and $m^*([1, 1.6]) = 0.6$, and $1.3 = 0.7 + 0.6$. So $A = [1, \infty)$ passes the test for this $E$. To pass it for every $E$ is much more, and @sec:omeas-lebesgue proves that half lines do.
+The right panel is a computation we can already do with @thm:omeas-interval: $1.3 = 0.7 + 0.6$. To pass the test for every $E$ is much more, and @sec:omeas-lebesgue proves that half lines do.
 
 ## Measurable sets
 
@@ -21,7 +21,7 @@ We write $\mathcal{M}_{\mu^*}$ for the family of $\mu^*$-measurable sets.
 Two remarks make the test easier to use. First, $E = (E \cap A) \cup (E \setminus A)$, so subadditivity always gives $\mu^*(E) \le \mu^*(E \cap A) + \mu^*(E \setminus A)$. Only the inequality $\ge$ needs proof. Second, if $\mu^*(E) = \infty$ this inequality holds at once. So $A$ is measurable if and only if
 $$ \mu^*(E \cap A) + \mu^*(E \setminus A) \le \mu^*(E) \quad \text{for every } E \text{ with } \mu^*(E) < \infty. $$ {#eq:omeas-caratheodory-half}
 
-The test is strict: one bad test set is enough to fail it. Here are the outer measures of @ex:omeas-outer-examples again.
+One bad test set is enough to fail the test. Here are the outer measures of @ex:omeas-outer-examples again.
 
 ::: example ex:omeas-caratheodory-examples
 1. For the counting outer measure every set passes the test: the number of points of $E$ is the number in $E \cap A$ plus the number in $E \setminus A$.
@@ -75,16 +75,16 @@ $$ \mu^*(B) = \sum_{j=1}^{\infty} \mu^*(A_j). $$
 So $\mu$ is countably additive on $\mathcal{M}_{\mu^*}$, and $\mu(\varnothing) = 0$. It is a measure. Completeness is @prop:omeas-null-measurable.
 :::
 
-The proof never asks what the sets look like. It uses only the three properties of an outer measure and the test. This is why the same theorem gives Lebesgue measure in @sec:omeas-lebesgue, the extension of premeasures in @sec:omeas-extension, and Hausdorff measures in Chapter 13.
+The proof uses only the three properties of an outer measure. So the same theorem gives Lebesgue measure (@sec:omeas-lebesgue), the extension of premeasures (@sec:omeas-extension) and the Hausdorff measures of Chapter 13.
 
 ## What the test means
 
-The test of @def:omeas-caratheodory is not the first idea one has. Lebesgue's own definition was closer to the picture. For a set $A \subseteq [a, b]$ he compared the outer measure of $A$ with the inner measure $(b - a) - m^*([a, b] \setminus A)$, and called $A$ measurable if the two are equal, that is, if
+Lebesgue's own definition was closer to the picture. He called a set $A \subseteq [a, b]$ measurable if its outer measure equals its inner measure $(b - a) - m^*([a, b] \setminus A)$, that is, if
 $$ m^*(A) + m^*([a, b] \setminus A) = b - a. $$ {#eq:omeas-lebesgue-original}
-This is the test of Carathéodory for the single test set $E = [a, b]$. For bounded sets the two definitions agree (@exr:omeas-lebesgue-original). But the test with every $E$ has a large advantage. It needs no interval $[a, b]$ and no inner measure, so it makes sense for any outer measure on any set. Carathéodory found it in 1914 when he built measures of curves and surfaces in $\mathbb{R}^n$, where there is no natural inner measure.
+This is the test of Carathéodory for the single test set $E = [a, b]$, and for bounded sets the two definitions agree (@exr:omeas-lebesgue-original). The test with every $E$ needs no interval and no inner measure, so it makes sense for any outer measure on any set.
 
 ::: remark rem:omeas-vitali-fails
-A Vitali set $V$ is not Lebesgue measurable: if it were, the disjoint translates $V + q$ of @sec:omeas-outer would be measurable too, by @sec:omeas-lebesgue. Then @thm:omeas-caratheodory would make $m^*$ countably additive on them, which we saw is impossible. So the test throws sets away. By @eq:omeas-lebesgue-original some interval $[a, b]$ is a test set that a Vitali set cuts badly.
+A Vitali set $V$ is not Lebesgue measurable. If it were, its translates $V + q$ of @sec:omeas-outer would be measurable too by @sec:omeas-lebesgue, and @thm:omeas-caratheodory would make $m^*$ countably additive on them, which is impossible.
 :::
 
 ::: check chk:omeas-caratheodory

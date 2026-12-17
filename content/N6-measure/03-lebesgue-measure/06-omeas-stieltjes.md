@@ -2,9 +2,7 @@
 title: Lebesgue-Stieltjes measures
 ---
 
-Length is not the only way to weigh intervals. An increasing function $F$ can give the interval $(a, b]$ the weight $F(b) - F(a)$. Where $F$ is steep, short intervals weigh much; where $F$ is flat, they weigh nothing; and where $F$ jumps, a single point carries weight. N3 used such weights for the integral of Riemann and Stieltjes. This section turns them into measures, and every measure on the line that is finite on bounded sets arises in this way.
-
-@fig:omeas-stieltjes shows a function $F$ with a smooth part and two jumps, and the measure it gives. On $[0, 3]$ the smooth part spreads mass with the density $F'$, and the jumps put the masses $0.3$ and $0.2$ at the points $1$ and $2$.
+An increasing function $F$ can give the interval $(a, b]$ the weight $F(b) - F(a)$, as in the integral of Riemann and Stieltjes of N3. Where $F$ is flat, intervals weigh nothing, and where $F$ jumps, a single point carries weight. This section turns such weights into measures. @fig:omeas-stieltjes shows a function $F$ with a smooth part and two jumps, and the measure it gives.
 
 ::: figure fig:omeas-stieltjes {fig=n6-omeas-stieltjes width=0.95}
 Left: $F(x) = \frac14\big(1 - \cos\frac{\pi x}{3}\big) + 0.3\,[x \ge 1] + 0.2\,[x \ge 2]$ on $[0, 3]$, with $F = 0$ before $0$ and $F = 1$ after $3$. At each jump the filled dot is $F(x)$ and the hollow dot is the limit from the left. Right: the measure $\mu_F$, as the density $F'(x) = \frac{\pi}{12} \sin\frac{\pi x}{3}$ on $(0, 3)$ together with point masses $0.3$ at $1$ and $0.2$ at $2$.
@@ -12,13 +10,13 @@ Left: $F(x) = \frac14\big(1 - \cos\frac{\pi x}{3}\big) + 0.3\,[x \ge 1] + 0.2\,[
 
 For this $F$, the interval $(0.5, 2]$ gets
 $$ \mu_F((0.5, 2]) = F(2) - F(0.5) = 0.875 - 0.0335 = 0.8415. $$
-The density contributes $\int_{0.5}^{2} F' = S(2) - S(0.5) = 0.375 - 0.0335 = 0.3415$, where $S(x) = \frac14(1 - \cos\frac{\pi x}{3})$ is the smooth part, and the two point masses contribute $0.5$. The interval $(0.5, 2)$, open at $2$, misses the mass at $2$ and gets $0.6415$.
+The point masses give $0.5$ of this. The interval $(0.5, 2)$ misses the mass at $2$ and gets $0.6415$.
 
 ## Right continuity
 
 Which functions can give a measure? Suppose $\mu$ is a measure on the Borel sets, finite on bounded sets, and $\mu((a, b]) = F(b) - F(a)$ for all $a < b$. Then $F$ is increasing. The intervals $(a, b + \frac1n]$ decrease to $(a, b]$, so by continuity from above $F(b + \frac1n) \to F(b)$: $F$ is right continuous. The intervals $(b - \frac1n, b]$ decrease to $\{b\}$, so
 $$ \mu(\{b\}) = F(b) - F(b-), $$ {#eq:omeas-atom}
-the size of the jump of $F$ at $b$. These two conditions are all we need.
+the size of the jump of $F$ at $b$. These conditions are all we need.
 
 ::: definition def:omeas-stieltjes (Lebesgue-Stieltjes measure)
 Let $F : \mathbb{R} \to \mathbb{R}$ be increasing and right continuous. A **Lebesgue-Stieltjes measure** of $F$ is a measure $\mu_F$ on the Borel sets of $\mathbb{R}$ with
@@ -33,10 +31,10 @@ $$ \mu_F((a, b]) = F(b) - F(a) \quad \text{for all } a < b. $$ {#eq:omeas-stielt
 $$ F_\mu(x) = \mu((0, x]) \text{ for } x \ge 0, \qquad F_\mu(x) = -\mu((x, 0]) \text{ for } x < 0. $$ {#eq:omeas-distribution-function}
 :::
 
-The proof follows the road of @sec:omeas-extension: define $\mu_0$ on the algebra $\mathcal{A}$ of finite disjoint unions of intervals $(a, b]$, show that it is a premeasure, and extend it. Only the countable additivity of $\mu_0$ needs work, and it uses the chain of intervals from @thm:omeas-interval with $F$ in place of length.
+The proof defines $\mu_0$ on the algebra $\mathcal{A}$ of @sec:omeas-extension and extends it. Only the countable additivity of $\mu_0$ needs work, and it is the chain of intervals of @thm:omeas-interval with $F$ in place of length.
 
 ::: proof
-*The premeasure.* Extend $F$ by $F(\infty) = \lim_{x \to \infty} F(x)$ and $F(-\infty) = \lim_{x \to -\infty} F(x)$, which exist in $[-\infty, \infty]$ since $F$ is increasing. For a disjoint union $A = \bigcup_{i=1}^{p} (a_i, b_i]$ let $\mu_0(A) = \sum_i (F(b_i) - F(a_i))$. If $(a, b]$ is cut at points $a < c_1 < \dots < c_r < b$ into $r + 1$ pieces, the sum over the pieces telescopes to $F(b) - F(a)$. Two ways to write $A$ as a disjoint union have a common refinement, so $\mu_0(A)$ does not depend on the way, and $\mu_0$ is finitely additive on $\mathcal{A}$.
+*The premeasure.* Extend $F$ by $F(\infty) = \lim_{x \to \infty} F(x)$ and $F(-\infty) = \lim_{x \to -\infty} F(x)$, which exist in $[-\infty, \infty]$ since $F$ is increasing. For a disjoint union $A = \bigcup_{i=1}^{p} (a_i, b_i]$ let $\mu_0(A) = \sum_i (F(b_i) - F(a_i))$. Sums over a cut of $(a, b]$ telescope to $F(b) - F(a)$, and two ways to write $A$ have a common refinement, so $\mu_0$ is well defined and finitely additive.
 
 *Countable additivity.* Let $(a, b] = \bigcup_j (a_j, b_j]$, a disjoint union, first with $a, b$ finite. For each $n$, the first $n$ pieces are disjoint and lie in $(a, b]$, so finite additivity gives $\sum_{j \le n} (F(b_j) - F(a_j)) \le F(b) - F(a)$, and in the limit $\sum_j \mu_0((a_j, b_j]) \le \mu_0((a, b])$.
 
@@ -48,7 +46,7 @@ Let $\varepsilon \to 0$. If $a = -\infty$ or $b = \infty$, apply the bounded cas
 
 *Extension.* By @thm:omeas-extension, $\mu_0$ extends to a measure on $\sigma(\mathcal{A})$, the Borel sets, and the extension is unique. Any Borel measure with @eq:omeas-stieltjes agrees with $\mu_0$ on $\mathcal{A}$, so it is this extension. Adding a constant to $F$ does not change $\mu_0$. If $\mu_F = \mu_G$, then $F(x) - F(0) = G(x) - G(0)$ for all $x$, from the intervals $(0, x]$ or $(x, 0]$.
 
-*Part 2.* $F_\mu$ is increasing, and it is right continuous by continuity from above, as at the start of this section. For $0 \le a < b$ we have $F_\mu(b) - F_\mu(a) = \mu((0, b]) - \mu((0, a]) = \mu((a, b])$, and the cases $a < 0 \le b$ and $a < b < 0$ are the same computation. By the uniqueness in part 1, $\mu = \mu_{F_\mu}$. For a probability, P1 uses $\mu((-\infty, x])$ instead (@def:distribution-function), which differs from $F_\mu$ by a constant.
+*Part 2.* $F_\mu$ is increasing and right continuous, as at the start of this section, and $F_\mu(b) - F_\mu(a) = \mu((a, b])$ in each of the cases $0 \le a$, $a < 0 \le b$ and $b < 0$. By the uniqueness in part 1, $\mu = \mu_{F_\mu}$.
 :::
 
 ## Examples
@@ -74,11 +72,11 @@ The measure $\mu_c$ has no atoms, gives the Cantor set $C$ the measure $1$, and 
 The function $c$ is continuous, so by @eq:omeas-atom no point has positive mass. The complement of $C$ is a countable union of open intervals on which $c$ is constant: the removed middle thirds, and the half lines $(-\infty, 0)$ and $(1, \infty)$. For an open interval $(a, b)$ on which $c$ is constant, $\mu_c((a, b)) = c(b-) - c(a) = 0$. So $\mu_c(\mathbb{R} \setminus C) = 0$, and $\mu_c(C) = c(1) - c(0) = 1$. And $m(C) = 0$ by @prop:omeas-cantor.
 :::
 
-So $\mu_c$ is neither a sum of point masses nor given by a density. No function $f$ can have $\int_B f \, dm = \mu_c(B)$ for every Borel set $B$, since $B = C$ would give $0 = 1$ once Chapter 5 shows that integrals over null sets vanish. Chapters 9 and 10 show that every Lebesgue-Stieltjes measure splits into three parts like these: point masses, a part with a density, and a part like $\mu_c$.
+So $\mu_c$ is neither a sum of point masses nor given by a density, since an integral over the null set $C$ is $0$ (Chapter 5). Chapters 9 and 10 split every Lebesgue-Stieltjes measure into three such parts: point masses, a part with a density, and a part like $\mu_c$.
 
 ## Computing $\mu_F$ on a union of intervals
 
-For a finite union of intervals $(a_i, b_i]$ we can compute $\mu_F$ exactly. If the intervals overlap, the sum $\sum_i (F(b_i) - F(a_i))$ counts the overlaps twice, so we first merge them into disjoint intervals.
+If intervals $(a_i, b_i]$ overlap, the sum $\sum_i (F(b_i) - F(a_i))$ counts the overlaps twice, so we first merge them.
 
 ::: example ex:omeas-stieltjes-merge
 Let $F(x) = \frac{x}{2}$ on $[0, 1)$, $F = \frac34$ on $[1, 2)$, $F(x) = \frac34 + \frac{x - 2}{4}$ on $[2, 3)$, with $F = 0$ before $0$ and $F = 1$ from $3$ on. It jumps by $\frac14$ at $1$. Take the union $(\frac12, \frac32] \cup (0, 1]$. The plain sum is $(F(\frac32) - F(\frac12)) + (F(1) - F(0)) = \frac12 + \frac34 = \frac54$, which counts $(\frac12, 1]$, with its atom at $1$, twice. The union is $(0, \frac32]$, of measure $F(\frac32) - F(0) = \frac34$.
@@ -95,32 +93,7 @@ Let $F(x) = \frac{x}{2}$ on $[0, 1)$, $F = \frac34$ on $[1, 2)$, $F(x) = \frac34
 8. return $s$
 :::
 
-Steps 2 to 8 are these lines of the Go package, with $F$ given by its knots and exact fractions.
-
-```go file=examples/N6/outer/outer.go region=stieltjes
-var parts []Interval
-for _, iv := range ivs {
-    if iv.A.Cmp(iv.B) < 0 {
-        parts = append(parts, iv)
-    }
-}
-sort.Slice(parts, func(i, j int) bool { return parts[i].A.Cmp(parts[j].A) < 0 })
-total := new(big.Rat)
-for i := 0; i < len(parts); {
-    a, b := parts[i].A, parts[i].B
-    j := i + 1
-    for j < len(parts) && parts[j].A.Cmp(b) <= 0 {
-        if parts[j].B.Cmp(b) > 0 {
-            b = parts[j].B
-        }
-        j++
-    }
-    total.Add(total, new(big.Rat).Sub(f.At(b), f.At(a)))
-    i = j
-}
-```
-
-The merged intervals are disjoint, so the answer is a sum over disjoint sets. The tests of the package check @ex:omeas-stieltjes-merge and $\mu_F((\frac12, 3]) = 3$ for $F = \lfloor x \rfloor$.
+The Go package `outer` runs these steps with exact fractions. Its tests check @ex:omeas-stieltjes-merge and $\mu_F((\frac12, 3]) = 3$ for $F = \lfloor x \rfloor$.
 
 ::: check chk:omeas-stieltjes
 1. For the $F$ of @fig:omeas-stieltjes, find $\mu_F(\{1\})$, $\mu_F([1, 2))$ and $\mu_F((2, \infty))$.

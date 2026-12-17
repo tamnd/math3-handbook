@@ -2,7 +2,7 @@
 title: Regularity
 ---
 
-A Lebesgue measurable set can be wild, but up to a small error it is a tame set. @fig:omeas-regularity shows the picture. The set $E$ lies between a compact set $K$ inside it and an open set $U$ around it, and the ring $U \setminus K$ between them has small measure. This section proves that every measurable set can be squeezed like this, with a ring as thin as we like.
+A Lebesgue measurable set can be wild, but up to a small error it is tame. In @fig:omeas-regularity the set $E$ lies between a compact set $K$ and an open set $U$, and the ring $U \setminus K$ has small measure. This section proves that every measurable set can be squeezed like this.
 
 ::: figure fig:omeas-regularity {fig=n6-omeas-regularity width=0.5}
 A set $E$ (light, solid edge) between a compact set $K$ (dark) and an open set $U$ (dashed edge). Here $E$ is the region inside $r = 1 + 0.25\cos 3t + 0.1\sin 5t$, and $K$ and $U$ are the regions inside $r - 0.12$ and $r + 0.12$. The ring $U \setminus K$ has area $0.24 \cdot 2\pi \approx 1.51$, and moving the two curves closer to $E$ makes it as small as we like.
@@ -20,10 +20,10 @@ The measure is outer regular or inner regular if it is so on every set of its $\
 
 ## Outer regularity
 
-Outer regularity of Lebesgue measure is almost the definition of $m^*$. An open set is a countable union of open intervals, and a cover of $E$ by open intervals has an open union $U \supseteq E$.
+Outer regularity is almost the definition of $m^*$, since a cover of $E$ by open intervals has an open union $U \supseteq E$.
 
 ::: example ex:omeas-regular-rationals
-Let $E = \mathbb{Q} \cap [0, 1]$, of measure $0$. The open set $U$ of @ex:omeas-first-measures, the union of intervals of length $\varepsilon 2^{-n}$ around the rationals, contains $E$ and has $m(U) \le \varepsilon$. So $\inf \{ m(U) \} = 0 = m(E)$, and $m$ is outer regular on $E$. The compact sets inside $E$ are finite sets of rationals, of measure $0$, so $m$ is inner regular on $E$ too.
+Let $E = \mathbb{Q} \cap [0, 1]$. The open set $U \supseteq E$ of @ex:omeas-first-measures has $m(U) \le \varepsilon$, so $m$ is outer regular on $E$. The compact sets inside $E$ have measure $0$, so $m$ is inner regular on $E$ too.
 :::
 
 ::: lemma lem:omeas-outer-regular
@@ -37,7 +37,7 @@ If $U \supseteq E$ is open, $m^*(E) \le m(U)$ by monotonicity. For the other ine
 
 ## The main theorem
 
-@lem:omeas-outer-regular says that the outer measure of $E$ is approached by open sets from outside. For measurable sets more is true: the open set is close to $E$ in measure, not only in size.
+For measurable sets more is true: the open set is close to $E$ in measure, not only in size.
 
 ::: theorem thm:omeas-regularity (Regularity of Lebesgue measure)
 For a set $E \subseteq \mathbb{R}$ these statements are equivalent.
@@ -52,7 +52,7 @@ If $E$ is measurable, then $m(E) = \sup \{ m(K) : K \subseteq E \text{ compact} 
 :::
 
 ::: proof
-*1 implies 2.* First let $m(E) < \infty$. By @lem:omeas-outer-regular there is an open $U \supseteq E$ with $m(U) < m(E) + \varepsilon$. Both sets are measurable and $m(E)$ is finite, so $m(U \setminus E) = m(U) - m(E) < \varepsilon$. If $m(E) = \infty$, cut $E$ into the pieces $E_j = E \cap [j, j + 1)$ for $j \in \mathbb{Z}$, each of finite measure. Number the integers $j$ as $j_1, j_2, \dots$ and choose open sets $U_j \supseteq E_j$ with $m(U_j \setminus E_j) < \varepsilon 2^{-k}$ when $j = j_k$. Then $U = \bigcup_j U_j$ is open, contains $E$, and $U \setminus E \subseteq \bigcup_j (U_j \setminus E_j)$, so $m(U \setminus E) < \sum_k \varepsilon 2^{-k} = \varepsilon$.
+*1 implies 2.* First let $m(E) < \infty$. By @lem:omeas-outer-regular there is an open $U \supseteq E$ with $m(U) < m(E) + \varepsilon$. Both sets are measurable and $m(E)$ is finite, so $m(U \setminus E) = m(U) - m(E) < \varepsilon$. If $m(E) = \infty$, cut $E$ into the pieces $E_k$ in the intervals $[j, j + 1)$, $j \in \mathbb{Z}$, numbered $k = 1, 2, \dots$. Choose open $U_k \supseteq E_k$ with $m(U_k \setminus E_k) < \varepsilon 2^{-k}$. Then $U = \bigcup_k U_k$ is open and $m(U \setminus E) < \sum_k \varepsilon 2^{-k} = \varepsilon$.
 
 *2 implies 3.* Choose open $U_k \supseteq E$ with $m^*(U_k \setminus E) < \frac1k$ and let $G = \bigcap_k U_k$, a $G_\delta$ set. Then $G \setminus E \subseteq U_k \setminus E$ for each $k$, so $m^*(G \setminus E) < \frac1k$ for every $k$, and it is $0$.
 
@@ -77,7 +77,7 @@ If $E$ is measurable, take $B = H$ from statement 5 and $N = E \setminus H$. By 
 
 ## Nearly a finite union of intervals
 
-Regularity also gives a way to compute. An open set of finite measure is a countable disjoint union of open intervals, and the tail of the sum of their lengths is small. So a set of finite measure is close to a finite union of intervals. J. E. Littlewood stated this as the first of his three principles of real analysis: every measurable set is nearly a finite union of intervals.
+An open set of finite measure is a countable disjoint union of open intervals, and the tail of the sum of their lengths is small. So a set of finite measure is nearly a finite union of intervals, the first of the three principles of J. E. Littlewood.
 
 ::: example ex:omeas-fat-cantor-intervals
 The fat Cantor set $S$ has measure $\frac12$. The stage $S_k$ is a union of $2^k$ closed intervals of total length $\frac12 + 2^{-k-1}$, and $S \subseteq S_k$. So $m(S_k \triangle S) = m(S_k \setminus S) = 2^{-k-1}$, and $S$ is within $2^{-k-1}$ of a union of $2^k$ intervals. To get the error below $0.001$ we need $k = 9$, that is $512$ intervals.
