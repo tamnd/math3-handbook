@@ -29,5 +29,5 @@ reviewed_by: ""
 | $\pi$ | số pi, hai lần không điểm dương nhỏ nhất của cos, xấp xỉ 3.14159 | @sec:elem-pi |
 | $\tan x$ | hàm tang, sin x / cos x | @sec:elem-tan-arctan |
 | $\arctan x$ | hàm arctang, hàm ngược của tan trên (-pi/2, pi/2) | @sec:elem-tan-arctan |
-| $\sinh x$ | hàm sin hypebolic, (e^x - e^-x)/2 | @sec:elem-hyperbolic |
-| $\cosh x$ | hàm côsin hypebolic, (e^x + e^-x)/2 | @sec:elem-hyperbolic |
+| $\sinh x$ | hàm sin hyperbolic, (e^x - e^-x)/2 | @sec:elem-hyperbolic |
+| $\cosh x$ | hàm côsin hyperbolic, (e^x + e^-x)/2 | @sec:elem-hyperbolic |

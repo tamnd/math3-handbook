@@ -1,5 +1,5 @@
 ---
-title: Các hàm hypebolic
+title: Các hàm hyperbolic
 source: content/N1-calculus/16-elementary-functions/08-elem-hyperbolic.md
 source_hash: "b09ece76"
 translator: agent
@@ -8,13 +8,13 @@ reviewed_by: ""
 
 Chuỗi của sin và côsin là phần lẻ và phần chẵn của chuỗi của exp, với dấu đổi xen kẽ. Nếu ta giữ nguyên dấu, ta được thêm hai hàm.
 
-::: definition def:sinh (Sin hypebolic)
-**Hàm sin hypebolic** là hàm $\sinh : \mathbb{R} \to \mathbb{R}$ với
+::: definition def:sinh (Sin hyperbolic)
+**Hàm sin hyperbolic** là hàm $\sinh : \mathbb{R} \to \mathbb{R}$ với
 $$ \sinh x = \frac{e^x - e^{-x}}{2} = \sum_{k=0}^\infty \frac{x^{2k+1}}{(2k+1)!} = x + \frac{x^3}{6} + \frac{x^5}{120} + \cdots . $$ {#eq:elem-sinh}
 :::
 
-::: definition def:cosh (Côsin hypebolic)
-**Hàm côsin hypebolic** là hàm $\cosh : \mathbb{R} \to \mathbb{R}$ với
+::: definition def:cosh (Côsin hyperbolic)
+**Hàm côsin hyperbolic** là hàm $\cosh : \mathbb{R} \to \mathbb{R}$ với
 $$ \cosh x = \frac{e^x + e^{-x}}{2} = \sum_{k=0}^\infty \frac{x^{2k}}{(2k)!} = 1 + \frac{x^2}{2} + \frac{x^4}{24} + \cdots . $$ {#eq:elem-cosh}
 :::
 
@@ -41,10 +41,10 @@ và công thức thứ hai được tính tương tự. Với phần 4, $\cosh x
 Hãy so sánh phần 2 với @prop:sin-sq-add-cos-sq. Điểm $(\cos t, \sin t)$ nằm trên đường tròn $x^2 + y^2 = 1$; điểm $(\cosh t, \sinh t)$ nằm trên hypebol $x^2 - y^2 = 1$, trên nhánh phải của nó vì $\cosh t \ge 1$. Đây là nguồn gốc của tên gọi; @fig:elem-sinh-cosh cho thấy cả hai hình. Khi $t$ chạy trên $\mathbb{R}$, điểm này chạy qua toàn bộ nhánh phải đúng một lần, theo phần 4 của mệnh đề.
 
 ::: figure fig:elem-sinh-cosh {fig=n1-sinh-cosh width=1}
-(a) Hàm côsin hypebolic (hình chữ U) và hàm sin hypebolic trên $[-2.2, 2.2]$. Khi $x$ lớn, cả hai đều nằm gần $e^x/2$ (chấm chấm), vì chúng khác nó một lượng $\pm e^{-x}/2$. (b) Điểm $(\cosh t, \sinh t)$ chạy dọc nhánh phải của hypebol $x^2 - y^2 = 1$; điểm ứng với $t = 1$ là $(1.5431, 1.1752)$. Các tiệm cận $y = \pm x$ được vẽ nét đứt.
+(a) Hàm côsin hyperbolic (hình chữ U) và hàm sin hyperbolic trên $[-2.2, 2.2]$. Khi $x$ lớn, cả hai đều nằm gần $e^x/2$ (chấm chấm), vì chúng khác nó một lượng $\pm e^{-x}/2$. (b) Điểm $(\cosh t, \sinh t)$ chạy dọc nhánh phải của hypebol $x^2 - y^2 = 1$; điểm ứng với $t = 1$ là $(1.5431, 1.1752)$. Các tiệm cận $y = \pm x$ được vẽ nét đứt.
 :::
 
-Một vài giá trị: $\cosh 1 = 1.5430806$, $\sinh 1 = 1.1752012$, $\cosh 2 = 3.7621957$. Một sợi xích treo có dạng đồ thị của $\cosh$, sau một phép co giãn; các hàm hypebolic cũng trở lại ở Chương 17, như các nghiệm của $y'' = y$, bên cạnh các nghiệm $\sin$ và $\cos$ của $y'' = -y$.
+Một vài giá trị: $\cosh 1 = 1.5430806$, $\sinh 1 = 1.1752012$, $\cosh 2 = 3.7621957$. Một sợi xích treo có dạng đồ thị của $\cosh$, sau một phép co giãn; các hàm hyperbolic cũng trở lại ở Chương 17, như các nghiệm của $y'' = y$, bên cạnh các nghiệm $\sin$ và $\cos$ của $y'' = -y$.
 
 Hàm ngược của $\sinh$ có dạng tường minh. Để giải $\sinh x = y$, đặt $u = e^x > 0$. Khi đó $u - 1/u = 2y$, nên $u^2 - 2yu - 1 = 0$, và nghiệm dương là $u = y + \sqrt{y^2 + 1}$. Vậy
 $$ \operatorname{arsinh} y = \ln\big(y + \sqrt{y^2 + 1}\big) , $$ {#eq:elem-arsinh}

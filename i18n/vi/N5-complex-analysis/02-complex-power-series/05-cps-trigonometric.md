@@ -11,7 +11,7 @@ Các chuỗi của sin và côsin trong N1 có bán kính vô hạn, nên chúng
 ::: definition def:cps-sin-cos (Sin và côsin phức)
 **Sin phức** và **côsin phức** là các hàm trên $\mathbb{C}$ với
 $$ \sin z = \sum_{k=0}^{\infty} \frac{(-1)^k z^{2k+1}}{(2k + 1)!} , \qquad \cos z = \sum_{k=0}^{\infty} \frac{(-1)^k z^{2k}}{(2k)!} . $$ {#eq:cps-sin-cos}
-Sin và côsin hypebolic phức là $\sinh z = (e^z - e^{-z})/2$ và $\cosh z = (e^z + e^{-z})/2$.
+Sin và côsin hyperbolic phức là $\sinh z = (e^z - e^{-z})/2$ và $\cosh z = (e^z + e^{-z})/2$.
 :::
 
 Các chuỗi trong @eq:cps-sin-cos là các phần bậc lẻ và bậc chẵn của chuỗi của $e^{iz}$, như trong chứng minh của @prop:cps-euler-formula, nhưng giờ với $z$ phức. Vậy
@@ -50,7 +50,7 @@ Các không điểm của $\sin z$ trong $\mathbb{C}$ là các số $k\pi$, và 
 Theo @eq:cps-sin-modulus, $\sin(x + iy) = 0$ nghĩa là $\sin^2 x + \sinh^2 y = 0$. Cả hai số hạng đều $\ge 0$, nên $\sinh y = 0$ và $\sin x = 0$. Đẳng thức đầu cho $y = 0$, và đẳng thức sau cho $x = k\pi$ theo @prop:elem-periodic. Hàm côsin có $\cos z = \sin(\pi/2 - z)$ theo @eq:cps-addition, nên các không điểm của nó là các số $\pi/2 - k\pi$.
 :::
 
-## Hàm tang và các hàm hypebolic
+## Hàm tang và các hàm hyperbolic
 
 Hàm tang $\tan z = \sin z / \cos z$ chỉnh hình ở ngoài các không điểm $\pi/2 + k\pi$ của hàm côsin, với chu kỳ $\pi$. Gần mỗi không điểm của hàm côsin, $|\tan z| \to \infty$; Chương 5 gọi các điểm như vậy là cực điểm. Khi $\operatorname{Im} z \to \infty$, $\tan z \to i$, vì
 $$ \tan z = -i \, \frac{e^{2iz} - 1}{e^{2iz} + 1} $$

@@ -56,14 +56,14 @@ Trong trường hợp đẳng thức, $g$ là một phép quay theo bổ đề S
 
 **Bổ đề Schwarz-Pick** nói rằng đại lượng $\rho(z, w) = \big| \frac{z - w}{1 - \bar w z} \big|$ không tăng qua các ánh xạ chỉnh hình từ đĩa vào chính nó, và các tự đẳng cấu giữ nguyên nó. Dạng thứ hai đo độ dài: một đường cong ngắn tại $z$ có độ dài Euclid $\ell$ có "kích thước" $\frac{2 \ell}{1 - |z|^2}$, và các ánh xạ chỉnh hình không làm nó tăng. Thừa số $2$ là một quy ước làm cho độ cong của hình học này bằng $-1$.
 
-## Khoảng cách hypebolic
+## Khoảng cách hyperbolic
 
-::: definition def:conf-hyperbolic-distance (Khoảng cách hypebolic)
-**Khoảng cách hypebolic** trên $\mathbb{D}$ là
+::: definition def:conf-hyperbolic-distance (Khoảng cách hyperbolic)
+**Khoảng cách hyperbolic** trên $\mathbb{D}$ là
 $$ d(z, w) = \log \frac{1 + \rho(z, w)}{1 - \rho(z, w)} = 2 \operatorname{artanh} \rho(z, w) , \qquad \rho(z, w) = \left| \frac{z - w}{1 - \bar w z} \right| . $$ {#eq:conf-hyperbolic-distance}
 :::
 
-Với $0 \le r < 1$ ta được $d(0, r) = \log \frac{1 + r}{1 - r}$, số này dần tới $\infty$ khi $r \to 1$. Vậy đường tròn đơn vị cách xa vô hạn mọi điểm của đĩa. Cùng số đó là tích phân $\int_0^r \frac{2 \, dt}{1 - t^2}$, độ dài hypebolic của đoạn $[0, r]$. Có thể chứng minh rằng $d(z, w)$ là độ dài hypebolic $\int_\gamma \frac{2 |dz|}{1 - |z|^2}$ nhỏ nhất của một đường cong từ $z$ tới $w$, và rằng $d$ là một [[metric|mêtric]] trên $\mathbb{D}$. Ta dùng các sự kiện này mà không chứng minh.
+Với $0 \le r < 1$ ta được $d(0, r) = \log \frac{1 + r}{1 - r}$, số này dần tới $\infty$ khi $r \to 1$. Vậy đường tròn đơn vị cách xa vô hạn mọi điểm của đĩa. Cùng số đó là tích phân $\int_0^r \frac{2 \, dt}{1 - t^2}$, độ dài hyperbolic của đoạn $[0, r]$. Có thể chứng minh rằng $d(z, w)$ là độ dài hyperbolic $\int_\gamma \frac{2 |dz|}{1 - |z|^2}$ nhỏ nhất của một đường cong từ $z$ tới $w$, và rằng $d$ là một [[metric|mêtric]] trên $\mathbb{D}$. Ta dùng các sự kiện này mà không chứng minh.
 
 ::: corollary cor:conf-hyperbolic-contraction (Ánh xạ chỉnh hình không làm tăng khoảng cách)
 Cho $f \colon \mathbb{D} \to \mathbb{D}$ chỉnh hình. Khi đó $d(f(z), f(w)) \le d(z, w)$ với mọi $z, w \in \mathbb{D}$. Các tự đẳng cấu của $\mathbb{D}$ giữ nguyên $d$, nên chúng là các phép đẳng cự của $(\mathbb{D}, d)$.
@@ -73,7 +73,7 @@ Cho $f \colon \mathbb{D} \to \mathbb{D}$ chỉnh hình. Khi đó $d(f(z), f(w)) 
 Hàm $t \mapsto 2 \operatorname{artanh} t$ tăng trên $[0, 1)$, nên khẳng định thứ nhất là @thm:conf-schwarz-pick. Một tự đẳng cấu $f$ và ánh xạ ngược của nó đều không làm tăng $d$, nên $f$ giữ nguyên $d$.
 :::
 
-Với khoảng cách này, đĩa trở thành một mô hình của mặt phẳng hypebolic trong hình học phi Euclid. Các đường trắc địa là các đường kính và các cung của những đường tròn cắt đường tròn đơn vị theo góc vuông, chẳng hạn ảnh của các bán kính trong @fig:conf-disc-automorphism. G2 nghiên cứu hình học này, còn ở đây ta chỉ dùng khoảng cách.
+Với khoảng cách này, đĩa trở thành một mô hình của mặt phẳng hyperbolic trong hình học phi Euclid. Các đường trắc địa là các đường kính và các cung của những đường tròn cắt đường tròn đơn vị theo góc vuông, chẳng hạn ảnh của các bán kính trong @fig:conf-disc-automorphism. G2 nghiên cứu hình học này, còn ở đây ta chỉ dùng khoảng cách.
 
 ::: check chk:conf-schwarz
 1. Cho $f \colon \mathbb{D} \to \mathbb{D}$ chỉnh hình với $f(0) = 0$ và $f(\frac12) = \frac12$. Tìm $f$.

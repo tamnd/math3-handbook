@@ -781,18 +781,18 @@
 - id: hyperbolic-sine
   term:
     en: hyperbolic sine
-    vi: hàm sin hypebolic
+    vi: hàm sin hyperbolic
   forms:
-    vi: [sin hypebolic]
+    vi: [sin hyperbolic]
   home: N1/16-elementary-functions/08-elem-hyperbolic
   prerequisites: [exponential-function]
   mathlib: Real.sinh
 - id: hyperbolic-cosine
   term:
     en: hyperbolic cosine
-    vi: hàm côsin hypebolic
+    vi: hàm côsin hyperbolic
   forms:
-    vi: [côsin hypebolic]
+    vi: [côsin hyperbolic]
   home: N1/16-elementary-functions/08-elem-hyperbolic
   prerequisites: [exponential-function]
   mathlib: Real.cosh
@@ -4002,10 +4002,10 @@
 - id: hyperbolic-distance-disc
   term:
     en: hyperbolic distance on the disc
-    vi: khoảng cách hypebolic trên đĩa
+    vi: khoảng cách hyperbolic trên đĩa
   forms:
     en: [hyperbolic distance, hyperbolic metric]
-    vi: [khoảng cách hypebolic]
+    vi: [khoảng cách hyperbolic]
   home: N5/09-conformal/05-conf-schwarz
   prerequisites: [schwarz-pick-lemma, metric-space]
 - id: joukowski-map

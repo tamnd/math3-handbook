@@ -14,7 +14,7 @@ Elwin Bruno Christoffel [@christoffel1867] và Hermann Amandus Schwarz [@schwarz
 
 ## Đi tiếp từ đây
 
-Chapter 10 chứng minh rằng mọi miền đơn liên khác $\mathbb{C}$ đều tương đương bảo giác với đĩa. Bổ đề Schwarz làm cho ánh xạ là duy nhất khi $f(a) = 0$ và $f'(a) > 0$, và chứng minh sự tồn tại của ánh xạ dùng tính chất cực trị của @thm:conf-schwarz-lemma. Chapter 8 chứng minh nguyên lý phản xạ mà phác thảo chứng minh của @thm:conf-schwarz-christoffel dùng đến, và giải bài toán Dirichlet trên đĩa, bài toán mà @cor:conf-dirichlet-transfer chuyển sang các miền khác. Chapter 13 nghịch đảo tích phân của @eq:conf-rectangle và thu được các hàm eliptic của Jacobi. G2 nghiên cứu mặt phẳng hypebolic, với đĩa của @def:conf-hyperbolic-distance là một trong các mô hình của nó.
+Chapter 10 chứng minh rằng mọi miền đơn liên khác $\mathbb{C}$ đều tương đương bảo giác với đĩa. Bổ đề Schwarz làm cho ánh xạ là duy nhất khi $f(a) = 0$ và $f'(a) > 0$, và chứng minh sự tồn tại của ánh xạ dùng tính chất cực trị của @thm:conf-schwarz-lemma. Chapter 8 chứng minh nguyên lý phản xạ mà phác thảo chứng minh của @thm:conf-schwarz-christoffel dùng đến, và giải bài toán Dirichlet trên đĩa, bài toán mà @cor:conf-dirichlet-transfer chuyển sang các miền khác. Chapter 13 nghịch đảo tích phân của @eq:conf-rectangle và thu được các hàm eliptic của Jacobi. G2 nghiên cứu mặt phẳng hyperbolic, với đĩa của @def:conf-hyperbolic-distance là một trong các mô hình của nó.
 
 ## Sách khác
 

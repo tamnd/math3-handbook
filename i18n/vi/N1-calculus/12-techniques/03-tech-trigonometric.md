@@ -50,7 +50,7 @@ $$ \int_0^1 \sqrt{1 - x^2} \, dx = \int_0^{\pi/2} \sqrt{1 - \sin^2 \theta} \, \c
 Với @cor:ftc-linear-substitution, hình tròn bán kính $r$ có diện tích $4 \int_0^r \sqrt{r^2 - x^2} \, dx = 4 r^2 \int_0^1 \sqrt{1 - u^2} \, du = \pi r^2$. Vậy số $\pi$ của Chương 16, được định nghĩa bằng chuỗi côsin, chính là số $\pi$ của hình học phổ thông.
 :::
 
-Các căn bậc hai khác cần các phép đổi biến khác. Với $1 + x^2$, lấy $x = \tan \theta$, vì $1 + \tan^2 \theta = 1/\cos^2 \theta$ theo @eq:elem-tan-derivative. Với $x^2 - 1$, lấy $x = \cosh t$ với các hàm hypebolic của Chương 16, vì $\cosh^2 t - 1 = \sinh^2 t$ (@prop:elem-hyperbolic).
+Các căn bậc hai khác cần các phép đổi biến khác. Với $1 + x^2$, lấy $x = \tan \theta$, vì $1 + \tan^2 \theta = 1/\cos^2 \theta$ theo @eq:elem-tan-derivative. Với $x^2 - 1$, lấy $x = \cosh t$ với các hàm hyperbolic của Chương 16, vì $\cosh^2 t - 1 = \sinh^2 t$ (@prop:elem-hyperbolic).
 
 ::: example ex:tech-tan-substitution (Phép đổi biến x = tan θ)
 Lấy $g(\theta) = \tan \theta$ trên $[0, \pi/4]$, với $g(0) = 0$, $g(\pi/4) = 1$ và $g'(\theta) = 1/\cos^2 \theta$. Với $f(x) = 1/(1 + x^2)^2$ ta được $f(\tan \theta) \, g'(\theta) = \cos^4 \theta / \cos^2 \theta = \cos^2 \theta$. Vậy

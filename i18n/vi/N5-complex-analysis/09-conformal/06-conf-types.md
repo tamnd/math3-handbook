@@ -31,7 +31,7 @@ Cho $T$ là một ánh xạ Möbius khác ánh xạ đồng nhất, với một 
 
 1. Parabolic: $\tau^2 = 4$. Khi đó $T$ có một điểm bất động, và nó liên hợp với một phép tịnh tiến.
 2. Eliptic: $\tau^2$ thực và $0 \le \tau^2 < 4$. Khi đó hệ số nhân là $k = e^{i\alpha}$ với $0 < \alpha < 2\pi$, và $T$ liên hợp với một phép quay.
-3. Hypebolic: $\tau^2$ thực và $\tau^2 > 4$. Khi đó hệ số nhân $k$ là số thực dương, và $T$ liên hợp với một phép co giãn.
+3. Hyperbolic: $\tau^2$ thực và $\tau^2 > 4$. Khi đó hệ số nhân $k$ là số thực dương, và $T$ liên hợp với một phép co giãn.
 4. Loxodromic: $\tau^2$ không thuộc $[0, \infty)$. Khi đó $|k| \ne 1$ và $k$ không phải là một số dương, và $T$ liên hợp với một phép quay kết hợp với một phép co giãn.
 :::
 
@@ -39,16 +39,16 @@ Cho $T$ là một ánh xạ Möbius khác ánh xạ đồng nhất, với một 
 Phần 1 là phép đếm số điểm bất động ở trên. Trong các trường hợp còn lại, theo @eq:conf-trace-multiplier, $t = k + \frac{1}{k} = \tau^2 - 2$, và $k, \frac1k$ là các nghiệm của $k^2 - t k + 1 = 0$. Nếu $t = 2\cos\alpha$ với $0 < \alpha < 2\pi$, các nghiệm là $e^{\pm i\alpha}$. Điều này bao gồm các $t$ thực trong $[-2, 2)$, tức là $\tau^2 \in [0, 4)$. Nếu $t > 2$ là số thực, các nghiệm là số dương, và chúng khác $1$. Ngược lại, nếu $|k| = 1$, thì $t = 2 \operatorname{Re} k$ nằm trong $[-2, 2]$, và nếu $k > 0$, thì $t \ge 2$. Vậy trong trường hợp còn lại, $t$ không thực hoặc $t < -2$, hệ số nhân có $|k| \ne 1$ và không phải là số dương.
 :::
 
-Một số sách gọi mọi ánh xạ có $|k| \ne 1$ là loxodromic, khi đó các ánh xạ hypebolic là các ánh xạ loxodromic thuộc một loại đặc biệt. Với một ma trận thực, $\tau^2$ là số thực dương, nên các tự đẳng cấu của $\mathbb{H}$ không bao giờ là loxodromic.
+Một số sách gọi mọi ánh xạ có $|k| \ne 1$ là loxodromic, khi đó các ánh xạ hyperbolic là các ánh xạ loxodromic thuộc một loại đặc biệt. Với một ma trận thực, $\tau^2$ là số thực dương, nên các tự đẳng cấu của $\mathbb{H}$ không bao giờ là loxodromic.
 
 ## Phép lặp
 
 Dạng chuẩn tắc tính được các phép lặp $T^n = T \circ \dots \circ T$. Theo @eq:conf-normal-two, $S \circ T^n \circ S^{-1}$ là $w \mapsto k^n w$. Nếu $|k| < 1$, thì $k^n w \to 0$ với mọi $w \ne \infty$, nên $T^n(z) \to p$ với mọi $z \ne q$. Điểm $p$ hút và $q$ đẩy. Nếu $|k| = 1$, các điểm di chuyển trên các đường tròn mà trên đó $|S(z)|$ không đổi, đó là các đường tròn Apollonius của $p$ và $q$. Theo @eq:conf-normal-one, một ánh xạ parabolic có $T^n(z) \to p$ với mọi $z$, nhưng chậm hơn, cỡ $\frac{1}{n\beta}$.
 
-@fig:conf-types cho thấy các quỹ đạo của một ánh xạ eliptic và của một ánh xạ hypebolic với các điểm bất động $\pm 1$. Trong trường hợp eliptic, mỗi quỹ đạo nằm trên một đường tròn bao quanh một điểm bất động. Trong trường hợp hypebolic, mỗi quỹ đạo chạy dọc một cung của một đường tròn đi qua cả hai điểm bất động, từ $-1$ tới $1$.
+@fig:conf-types cho thấy các quỹ đạo của một ánh xạ eliptic và của một ánh xạ hyperbolic với các điểm bất động $\pm 1$. Trong trường hợp eliptic, mỗi quỹ đạo nằm trên một đường tròn bao quanh một điểm bất động. Trong trường hợp hyperbolic, mỗi quỹ đạo chạy dọc một cung của một đường tròn đi qua cả hai điểm bất động, từ $-1$ tới $1$.
 
 ::: figure fig:conf-types {fig=n5-conf-types width=0.66 panels=2}
-(a) Ánh xạ eliptic với các điểm bất động $1$ và $-1$ và hệ số nhân $e^{i\pi/6}$. Các quỹ đạo của $0.4$, $1.8$ và $-1.8$ có chu kỳ $12$ và nằm trên các đường tròn $|z - 1| = \lambda |z + 1|$ với $\lambda = \frac37, \frac27, \frac72$. (b) Ánh xạ hypebolic với cùng các điểm bất động và hệ số nhân $k = \frac23$ tại $1$. Các quỹ đạo của $-0.95 \pm 0.4i$ và $-0.9 \pm 1.2i$ di chuyển dọc các đường tròn qua $\pm 1$ về phía $1$.
+(a) Ánh xạ eliptic với các điểm bất động $1$ và $-1$ và hệ số nhân $e^{i\pi/6}$. Các quỹ đạo của $0.4$, $1.8$ và $-1.8$ có chu kỳ $12$ và nằm trên các đường tròn $|z - 1| = \lambda |z + 1|$ với $\lambda = \frac37, \frac27, \frac72$. (b) Ánh xạ hyperbolic với cùng các điểm bất động và hệ số nhân $k = \frac23$ tại $1$. Các quỹ đạo của $-0.95 \pm 0.4i$ và $-0.9 \pm 1.2i$ di chuyển dọc các đường tròn qua $\pm 1$ về phía $1$.
 :::
 
 ::: check chk:conf-types

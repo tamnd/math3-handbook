@@ -203,6 +203,7 @@ The coordinator decided the open items in #826. These pull requests apply the de
 - 2.14 average speed: #856 (S11). S11 keeps "tốc độ" for plain speed.
 - 2.17 closed curve: #867 (S23).
 - Still open: 2.4, 2.6, 2.8, 2.15 and 2.16 (registry forms and concepts, and "hệ số góc"), and the S14 terms, which the S14 translator applies as it translates.
+- hyperbolic: the registry terms hyperbolic-sine, hyperbolic-cosine and hyperbolic-distance-disc, and their uses in N1, N5 and G3 (with the label of n5-conf-types), change from "hypebolic" to "hyperbolic", the form of every other registry term (G2, G3, N5). The hyperbola keeps "hypebol" (section 1).
 
 ## 5. Words outside the registry
 
@@ -266,3 +267,46 @@ N4 chose these words. N10 and the other volumes on dynamical systems use them to
 | fractional part | phần lẻ |
 
 Two synonyms of concepts are registry forms: "quỹ đạo đóng" (closed orbit) for `periodic-orbit`, and "ánh xạ quay về" (return map) for `poincare-map`. "Equilibrium" is always "điểm cân bằng" (`equilibrium-point`), and a closed curve is always "đóng", never "kín".
+
+### 5.2 Curves and surfaces (G3)
+
+G3 chose these words. Later volumes on differential geometry use them too.
+
+| English | Vietnamese |
+|---|---|
+| chart normal | pháp tuyến bản đồ |
+| plate carrée (projection) | plate carrée (not translated) |
+| spindle, bulge (surfaces of revolution of constant curvature) | mặt hình con suốt, mặt phình |
+| spindle, barrel (shapes) | hình con suốt, hình thùng |
+| cap (of a sphere) | chỏm cầu |
+| zone (of a sphere) | đới |
+| Weingarten equations | phương trình Weingarten |
+| Weingarten map | ánh xạ Weingarten |
+| normal section | thiết diện pháp tuyến |
+| normal plane (of a surface, through the normal and a tangent direction) | mặt phẳng pháp tuyến |
+| monkey saddle | mặt yên ngựa khỉ |
+| conjugate diameters | đường kính liên hợp |
+| ellipsoidal coordinate | tọa độ ellipsoid |
+| immersed (surface) | dìm |
+| focal set | tập tiêu |
+| cotangent formula | công thức cotang |
+| integral curvature | độ cong tích phân |
+| mixed volume | thể tích hỗn hợp |
+| polar solid angle | góc khối cực |
+| edge curvature, corner curvature (Steiner) | độ cong cạnh, độ cong đỉnh |
+| neck, bulge (of a surface) | chỗ thắt, chỗ phình |
+| Voronoi cell | ô Voronoi |
+| zero (of a vector field) | không điểm |
+| mesh, triangle mesh | lưới, lưới tam giác |
+| digon, geodesic digon | đa giác hai đỉnh, đa giác trắc địa hai đỉnh |
+| truncated cube | khối lập phương cụt |
+| applicable surfaces | các mặt áp được lên nhau |
+| azimuthal equidistant map | bản đồ phương vị cách đều |
+| cusp (of a curve) | điểm lùi |
+| ends (of a minimal surface) | đầu |
+| kink solution | nghiệm kink |
+| short map | ánh xạ co ngắn |
+| corrugation | nếp gợn |
+| Article N (of Gauss's Disquisitiones) | Mục N |
+
+Two of these differ from a registry term on purpose. The normal plane of a surface is "mặt phẳng pháp tuyến", while the registry concept normal-plane-of-curve (the plane normal to a curve) is "mặt phẳng pháp". A triangle mesh is "lưới tam giác", while the registry concept mesh (of a partition, N1) is "đường kính". The quadrics follow #1778: ellipsoid, paraboloid, hyperboloid, catenoid and helicoid keep their international spelling.

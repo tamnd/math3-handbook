@@ -82,7 +82,7 @@ Viết $T(0) = \frac{b}{d}$, $T(\infty) = \frac{a}{c}$ và $T(1) = \frac{a + b}{
 1. Vết $2$ và định thức $1$: parabolic, với điểm bất động $0$ và $\frac{1}{T(z)} = \frac1z + 2$.
 2. Định thức $4$, nên bình phương vết đã chuẩn hóa là $\frac{16}{4} = 4$: parabolic, với điểm bất động $1$.
 3. Định thức $-2$ và vết $2i$, nên $\tau^2 = \frac{-4}{-2} = 2$: eliptic. Các điểm bất động là $\pm 1$, và $T'(1) = \frac{-2}{(1 + i)^2} = i$.
-4. Các điểm bất động là $\infty$ và $-3$, và $T'(-3) = 2$: hypebolic.
+4. Các điểm bất động là $\infty$ và $-3$, và $T'(-3) = 2$: hyperbolic.
 :::
 
 ::: solution exr:conf-concyclic
