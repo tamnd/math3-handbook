@@ -28,7 +28,7 @@ Một chuyến đi dài 240 km. Hãy lập một bảng thời gian với các t
 :::
 
 ::: exercise exr:ivp-rectangles {level=1}
-Hãy vẽ trên giấy kẻ ô tất cả các hình chữ nhật có mỗi cạnh là một số nguyên ô vuông và có diện tích 18 ô vuông. Hãy lập một bảng các chiều rộng và chiều cao. Vì sao chúng tỉ lệ nghịch?
+Hãy vẽ trên giấy kẻ ô tất cả các hình chữ nhật có độ dài mỗi cạnh là một số tự nhiên (tính theo ô vuông) và có diện tích 18 ô vuông. Hãy lập một bảng các chiều rộng và chiều cao. Vì sao chúng tỉ lệ nghịch?
 :::
 
 ::: exercise exr:ivp-pumps {level=1}
@@ -108,7 +108,7 @@ Vòi A chảy đầy một bồn tắm trong 12 phút. Vòi B chảy đầy cùn
 :::
 
 ::: exercise exr:ivp-product-48 {level=3}
-Hãy tìm tất cả các cặp số nguyên $(x, y)$ với $x \times y = 48$. Cặp nào có tổng nhỏ nhất? Kết quả của bạn nói gì về các hình chữ nhật có diện tích 48 ô vuông?
+Hãy tìm tất cả các cặp số tự nhiên $(x, y)$ với $x \times y = 48$. Cặp nào có tổng nhỏ nhất? Kết quả của bạn nói gì về các hình chữ nhật có diện tích 48 ô vuông?
 :::
 
 ## Cùng trao đổi

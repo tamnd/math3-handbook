@@ -90,7 +90,7 @@ Hãy tìm tổng số tiền sau 2 năm trên 5000 với 6 % một năm, theo l�
 :::
 
 ::: exercise exr:sint-rule-72 {level=3}
-1000 được gửi tiết kiệm với 8 % một năm theo lãi kép. Hãy dùng máy tính để tìm tổng số tiền sau mỗi năm, làm tròn đến số nguyên gần nhất, cho đến khi nó vượt quá 2000. Nó gấp đôi trong năm nào? Quy tắc 72 trong phần ghi chú nói gì?
+1000 được gửi tiết kiệm với 8 % một năm theo lãi kép. Hãy dùng máy tính để tìm tổng số tiền sau mỗi năm, làm tròn đến số tự nhiên gần nhất, cho đến khi nó vượt quá 2000. Nó gấp đôi trong năm nào? Quy tắc 72 trong phần ghi chú nói gì?
 :::
 
 ::: exercise exr:sint-three-years {level=3}

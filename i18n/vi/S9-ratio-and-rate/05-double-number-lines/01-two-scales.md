@@ -34,7 +34,7 @@ Ba bước vẽ một trục số kép cho 6 m vải có giá 9. (1) Vẽ hai tr
 2. Đánh dấu cặp mà bạn biết. Ở đây 6 m đi với giá tiền 9, nên đặt 6 trên trục trên và 9 trên trục dưới, tại cùng một chỗ.
 3. Chia đoạn từ 0 đến cặp đã biết thành các bước bằng nhau. Mỗi vạch bạn vẽ nằm trên cả hai trục. Trong @fig:dnl-build có 3 bước bằng nhau, nên mỗi bước là $6 \div 3 = 2$ m trên trục trên và $9 \div 3 = 3$ trên trục dưới.
 
-Sau bước 3 bạn đọc được các cặp mới: 2 m có giá 3 và 4 m có giá 6. Bạn chọn 3 bước vì 6 và 9 đều là bội của 3. Với 2 bước bằng nhau, giá tiền dưới 3 m là một nửa của 9, mà số này không phải là số nguyên. Vậy 3 bước hợp với câu chuyện này hơn.
+Sau bước 3 bạn đọc được các cặp mới: 2 m có giá 3 và 4 m có giá 6. Bạn chọn 3 bước vì 6 và 9 đều là bội của 3. Với 2 bước bằng nhau, giá tiền dưới 3 m là một nửa của 9, mà số này không phải là số tự nhiên. Vậy 3 bước hợp với câu chuyện này hơn.
 
 ::: example ex:dnl-juice (Nước cam)
 Mười quả cam cho 750 mL nước ép. Hãy vẽ một trục số kép, và tìm lượng nước ép từ 2, 4 và 6 quả cam.

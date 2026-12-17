@@ -36,7 +36,7 @@ Kim tìm chiều rộng của một hình chữ nhật có chu vi 30 cm và chi�
 
 ## Hai mươi xăng-ti-mét hàng rào
 
-Ben có một sợi dây dài 20 cm. Bạn ấy đặt nó trên giấy kẻ ô vuông thành một hình chữ nhật, dọc theo các đường kẻ, với các cạnh là số xăng-ti-mét nguyên. Bạn ấy có thể làm được những hình chữ nhật nào? Theo @prop:perim-half, chiều dài và chiều rộng cộng lại được $20 \div 2 = 10$ cm. Vậy các cạnh là hai số nguyên có tổng bằng 10. @fig:perim-same-twenty cho thấy tất cả các hình đó.
+Ben có một sợi dây dài 20 cm. Bạn ấy đặt nó trên giấy kẻ ô vuông thành một hình chữ nhật, dọc theo các đường kẻ, với các cạnh là số xăng-ti-mét nguyên. Bạn ấy có thể làm được những hình chữ nhật nào? Theo @prop:perim-half, chiều dài và chiều rộng cộng lại được $20 \div 2 = 10$ cm. Vậy các cạnh là hai số tự nhiên có tổng bằng 10. @fig:perim-same-twenty cho thấy tất cả các hình đó.
 
 ::: figure fig:perim-same-twenty {fig=s7-perim-same-twenty width=0.62}
 Năm hình chữ nhật có cạnh nguyên và chu vi 20 cm, trên giấy kẻ ô vuông: 9 nhân 1, 8 nhân 2, 7 nhân 3, 6 nhân 4 và 5 nhân 5. Số trong mỗi hình chữ nhật là số ô vuông của nó.

@@ -34,7 +34,7 @@ Mai có 250 và Mai chi 40 để mua một cuốn sách. Mai chi bao nhiêu ph�
 $\tfrac{40}{250} \times 100 = 16$. Mai chi 16 % số tiền của mình. Bạn cũng có thể đưa tổng thể về 100: chia cả 40 và 250 cho 2.5 để được 16 và 100.
 :::
 
-::: example ex:pct-what-2 (Một phần trăm không phải là số nguyên)
+::: example ex:pct-what-2 (Một phần trăm không phải là số tự nhiên)
 Một người chạy hoàn thành 7 km của một cuộc đua 9 km. Cô ấy đã chạy được bao nhiêu phần trăm cuộc đua?
 
 $\tfrac{7}{9} \times 100 = \tfrac{700}{9} = 77\tfrac{7}{9}$. Làm tròn đến một chữ số thập phân, cô ấy đã chạy được 77.8 % cuộc đua.

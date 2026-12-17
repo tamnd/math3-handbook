@@ -26,7 +26,7 @@ Cuốn sách này dùng những gì bạn đã học trong các cuốn sách tr�
 12. Tính $3.14 \times 10$, $3.14 \times 100$ và $3.14 \times 2$.
 13. Tính $2.5 \times 4$, $1.5 \times 6$ và $0.5 \times 0.5$.
 14. Tính $31.4 \div 10$ và $12.6 \div 4$.
-15. Làm tròn 3.1416 đến hai chữ số thập phân, và làm tròn 28.26 đến số nguyên gần nhất.
+15. Làm tròn 3.1416 đến hai chữ số thập phân, và làm tròn 28.26 đến số tự nhiên gần nhất.
 
 ::: figure fig:s7-ready-shapes {fig=s7-ready-shapes width=1}
 Các hình cho bài kiểm tra. (a) Sáu hình phẳng, mang các chữ cái từ A đến F. A là một hình chữ nhật dài. B là một hình tam giác đứng trên một đỉnh. C là một hình tròn. D là một hình vuông bị xoay. E là một hình tam giác có một góc vuông. F là một hình chữ nhật dựng đứng. (b) Bốn hình khối, mang các chữ cái từ P đến S: một khối trụ, một khối lập phương, một khối nón và một khối cầu.

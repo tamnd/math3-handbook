@@ -108,7 +108,7 @@ Viết cả hai độ dài theo mét: 175 cm là 1.75 m. Mai trả $1.75 \times 
 
 ::: solution exr:dnl-choose
 1. Mô hình thanh, vì câu chuyện chia một tổng. Có $3 + 4 = 7$ ô, và một ô là $84 \div 7 = 12$ cm. Các đoạn dây dài $3 \times 12 = 36$ cm và $4 \times 12 = 48$ cm.
-2. Trục số kép, vì 30 s không phải là một số nguyên bước 80 s. Chia cho 8 để được 10 s trên 50 m. Khi đó 30 s là 3 bước 10 s, nên cô ấy chạy được $3 \times 50 = 150$ m.
+2. Trục số kép, vì 30 s không bằng một số tự nhiên lần 80 s. Chia cho 8 để được 10 s trên 50 m. Khi đó 30 s là 3 bước 10 s, nên cô ấy chạy được $3 \times 50 = 150$ m.
 3. Bảng tỉ số, vì các số lớn. Nhân cả hai hàng với $24{,}000 \div 4000 = 6$: trang trại có $6 \times 3 = 18$ công nhân.
 :::
 

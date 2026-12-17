@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một vòi nước chảy vào bể với tỉ suất đều: 12 L nước trong 8 phút. Trong 5 phút vòi chảy ra bao nhiêu nước? Số 5 không phải là ước của 8, nên không có số nguyên bản sao nào của cặp (8 phút, 12 L) cho 5 phút. Một trục số kép cho bạn đi tới 5 phút bằng các bước nhỏ mà bạn tin được.
+Một vòi nước chảy vào bể với tỉ suất đều: 12 L nước trong 8 phút. Trong 5 phút vòi chảy ra bao nhiêu nước? Số 5 không phải là ước của 8, nên lấy cặp (8 phút, 12 L) một số tự nhiên lần không bao giờ cho 5 phút. Một trục số kép cho bạn đi tới 5 phút bằng các bước nhỏ mà bạn tin được.
 
 ## Bốn bước đi
 
@@ -50,7 +50,7 @@ Giá trị 250 km nằm chính giữa hai vạch 200 km và 300 km. Trục dư�
 ::: example ex:dnl-pencils (Bút chì trong hộp)
 Một hộp 4 bút chì có giá 10. 6 bút chì có giá bao nhiêu? 14 bút chì có giá bao nhiêu?
 
-Nếu bạn rút về một, giá của 1 bút chì là $10 \div 4$, mà số này không phải là số nguyên. Vậy hãy rút về hai thay vì về một: chia đôi cặp đã biết để được 2 bút chì giá 5. Sáu bút chì là 4 bút chì và 2 bút chì, nên chúng có giá $10 + 5 = 15$. Mười bốn bút chì là 7 bước 2 bút chì, nên chúng có giá $7 \times 5 = 35$. Kiểm tra bằng một đường khác: 14 bút chì là $3 \times 4 + 2$ bút chì, nên chúng có giá $3 \times 10 + 5 = 35$.
+Nếu bạn rút về một, giá của 1 bút chì là $10 \div 4$, mà số này không phải là số tự nhiên. Vậy hãy rút về hai thay vì về một: chia đôi cặp đã biết để được 2 bút chì giá 5. Sáu bút chì là 4 bút chì và 2 bút chì, nên chúng có giá $10 + 5 = 15$. Mười bốn bút chì là 7 bước 2 bút chì, nên chúng có giá $7 \times 5 = 35$. Kiểm tra bằng một đường khác: 14 bút chì là $3 \times 4 + 2$ bút chì, nên chúng có giá $3 \times 10 + 5 = 35$.
 :::
 
 ::: example ex:dnl-flour (Bột làm bánh mì)

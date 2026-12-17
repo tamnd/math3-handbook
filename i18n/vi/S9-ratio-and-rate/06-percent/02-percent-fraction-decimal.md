@@ -47,7 +47,7 @@ Ba phân số trên một hình vuông 100 ô. (a) Một nửa hình vuông là 
 | 75 % | $\tfrac{3}{4}$ | 0.75 |
 | 100 % | 1 | 1 |
 
-Một số phân số không cho một số nguyên phần trăm. Một phần ba là $\tfrac{1}{3} \times 100 = 33\tfrac{1}{3}$ %, và hai phần ba là $66\tfrac{2}{3}$ %. Bạn có thể làm tròn chúng thành 33.3 % và 66.7 % khi một chữ số thập phân là đủ.
+Một số phân số không cho số phần trăm là số tự nhiên. Một phần ba là $\tfrac{1}{3} \times 100 = 33\tfrac{1}{3}$ %, và hai phần ba là $66\tfrac{2}{3}$ %. Bạn có thể làm tròn chúng thành 33.3 % và 66.7 % khi một chữ số thập phân là đủ.
 
 ::: example ex:pct-convert (Ba dạng)
 Hãy viết $\tfrac{7}{20}$ dưới dạng phần trăm và dưới dạng số thập phân. Hãy viết 64 % dưới dạng phân số tối giản.
