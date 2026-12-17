@@ -1,0 +1,9 @@
+title: "Hàm đo được"
+budget: 28
+concepts: [measurable-map, borel-measurable-function, extended-real-line, simple-function, standard-form-simple, almost-uniform-convergence, image-measure]
+figures: [n6-mfn-opening, n6-mfn-preimage, n6-mfn-staircase, n6-mfn-envelopes, n6-mfn-egorov, n6-mfn-sliding-bump, n6-mfn-lusin, n6-mfn-image, n6-mfn-distribution]
+sources: [lebesgue1902, lebesgue1904, egoroff1911, lusin1912, kolmogorov1933, folland1999, steinshakarchi2005, tao2011, billingsley1995, mathlib2026]
+source: content/N6-measure/04-measurable-functions/chapter.yaml
+source_hash: "bdeb4c27"
+translator: agent
+reviewed_by: ""
