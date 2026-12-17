@@ -51,8 +51,7 @@ def in_event(level, j):
     return first >= 0 and (first + 1) % 2 == 0
 
 
-@figure("p3-pspace-opening", size=(FULL, 2.0), panels=3, share=False, aspect="auto", ratios=(1.1, 1, 1.1),
-        alt=ALT)
+@figure("p3-pspace-opening", size=(FULL, 2.0), panels=3, share=False, aspect="auto", ratios=(1.1, 1, 1.1), alt=ALT)
 def opening(a, b, c):
     for level in range(DEPTH):
         for j in range(2 ** level):
