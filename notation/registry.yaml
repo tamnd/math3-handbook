@@ -4135,3 +4135,8 @@ symbols:
     meaning: the rank of a smooth map F at a point p, the rank of its differential dF_p
     concept: rank-of-smooth-map
     volume: G4
+  # C3 Numerical Linear Algebra, Chapter 9
+  - latex: '\omega_{\mathrm{opt}}'
+    meaning: the relaxation parameter of SOR with the least spectral radius
+    concept: consistently-ordered
+    volume: C3
