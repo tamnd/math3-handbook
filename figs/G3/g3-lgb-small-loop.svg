@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.99pt" height="156.93pt" viewBox="0 0 298.99 156.93">
 <!-- figure g3-lgb-small-loop from figs/G3/g3-lgb-small-loop.py, function small_loop; fig:lgb-small-loop -->
-<metadata id="m3-figure">{"name": "g3-lgb-small-loop", "source": "figs/G3/g3-lgb-small-loop.py", "function": "small_loop", "labels": ["fig:lgb-small-loop"], "sha256": "5df1cd6f15ceae7c96a6df41acee34ff861f878fb6d761e2eb23ea74ff08c3b1", "alt": "A graph against the radius rho from 0 to 1 with three curves and three dashed horizontal lines. Each curve starts on its dashed line at rho = 0 and moves slowly away from it as rho grows. The lines are at about 0.29, -0.13 and -1."}</metadata>
+<metadata id="m3-figure">{"name": "g3-lgb-small-loop", "source": "figs/G3/g3-lgb-small-loop.py", "function": "small_loop", "labels": ["fig:lgb-small-loop"], "sha256": "1e0ed8f3ae8d2af411dca1918ace042a19071be1aa1dbf3fe77a36142551d244", "alt": "A graph against the radius rho from 0 to 1 with three curves and three dashed horizontal lines. Each curve starts on its dashed line at rho = 0 and moves slowly away from it as rho grows. The lines are at about 0.29, -0.13 and -1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

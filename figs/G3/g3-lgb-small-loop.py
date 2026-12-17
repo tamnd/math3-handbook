@@ -4,8 +4,8 @@ The holonomy angle divided by the area (prop:lgb-small-loop) for the circles (u,
 the (u, v) plane of the torus x(u, v) = ((2 + cos v) cos u, (2 + cos v) sin u, sin v), with v0 = 0.6, 1.8 and pi and
 rho from 0.02 to 1. The dashed lines are K(v0) = cos(v0) / (2 + cos(v0)): 0.2921, -0.1282 and -1.
 
-The method: as in alg:lgb-holonomy, the program solves the transport equation psi' = -(a u' + b v') of
-eq:lgb-transport-ode around the circle by the classical Runge-Kutta method with 400 steps. For this chart E =
+The method: the program solves the equation psi' = -(a u' + b v') for the angle of a parallel field, from
+eq:lgb-frame-derivative, around the circle by the classical Runge-Kutta method with 400 steps. For this chart E =
 (2 + cos v)^2, F = 0, G = 1, so a = sin v and b = 0 by eq:lgb-ab. The holonomy angle is psi(2 pi) - psi(0), since the
 frame does not turn around a loop that bounds a disc in the chart. The area is the integral of 2 + cos v over the
 disc, by the midpoint rule in polar coordinates. The program checks the holonomy against the integral of
