@@ -85,7 +85,7 @@ Với mọi đường tròn, chu vi chia cho đường kính là cùng một s�
 ::: proof
 Lấy hai đường tròn. Một phép trượt giữ nguyên độ dài, nên ta có thể trượt một đường tròn cho đến khi cả hai có cùng tâm $O$. Cho đường tròn nhỏ có đường kính $d$ và chu vi $C$, và đường tròn lớn có đường kính $D$ và chu vi $C'$. Đặt $k = D \div d$.
 
-Bước 1. Phép vị tự từ $O$ với hệ số phóng $k$ đưa mỗi điểm cách $O$ một khoảng $\tfrac{1}{2} d$ tới một điểm cách $O$ một khoảng $\tfrac{1}{2} D$. Vậy nó đưa đường tròn nhỏ chồng khít lên đường tròn lớn.
+Bước 1. Phép vị tự từ $O$ với hệ số phóng $k$ đưa mỗi điểm cách $O$ một khoảng $\tfrac{1}{2} d$ tới một điểm cách tâm một khoảng $\tfrac{1}{2} D$. Vậy nó đưa đường tròn nhỏ chồng khít lên đường tròn lớn.
 
 Bước 2. Vẽ một [[regular-polygon|đa giác đều]] có $n$ cạnh bên trong đường tròn nhỏ, với các đỉnh nằm trên đường tròn. Gọi $p$ là chu vi của nó. Phép vị tự đưa các đỉnh của nó lên đường tròn lớn, và mỗi cạnh tới một cạnh dài gấp $k$ lần, theo @prop:simf-basic. Vậy nó cho một đa giác đều có $n$ cạnh bên trong đường tròn lớn, với chu vi $kp$. Hai đa giác cho cùng một tỉ số:
 $$
