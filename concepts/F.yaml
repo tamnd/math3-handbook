@@ -3449,3 +3449,55 @@
     en: [locally small categories, locally small]
   home: F6/01-categories/07-cat-size
   prerequisites: [category, hom-set]
+# F5 Chapter 2: Turing machines
+- id: turing-machine-model
+  term:
+    en: Turing machine
+    vi: máy Turing
+  forms:
+    en: [Turing machines]
+    vi: [các máy Turing]
+  home: F5/02-turing-machines/02-turm-machine
+  prerequisites: [algorithm, partial-function]
+  mathlib: Turing.TM0.Machine
+- id: turing-machine-configuration
+  term:
+    en: configuration of a Turing machine
+    vi: cấu hình của máy Turing
+  forms:
+    en: [configurations of a Turing machine]
+  home: F5/02-turing-machines/02-turm-machine
+  prerequisites: [turing-machine-model]
+  mathlib: Turing.TM0.Cfg
+- id: turing-computable
+  term:
+    en: Turing computable
+    vi: tính được bằng máy Turing
+  forms:
+    en: [Turing computable function, Turing computable functions]
+  home: F5/02-turing-machines/02-turm-machine
+  prerequisites: [turing-machine-model, turing-machine-configuration, partial-function]
+- id: space-time-diagram
+  term:
+    en: space-time diagram
+    vi: biểu đồ không-thời gian
+  forms:
+    en: [space-time diagrams]
+  home: F5/02-turing-machines/03-turm-examples
+  prerequisites: [turing-machine-configuration]
+- id: multitape-turing-machine
+  term:
+    en: multi-tape Turing machine
+    vi: máy Turing nhiều băng
+  forms:
+    en: [multi-tape Turing machines]
+  home: F5/02-turing-machines/04-turm-variants
+  prerequisites: [turing-machine-model]
+- id: busy-beaver-function
+  term:
+    en: busy beaver function
+    vi: hàm hải ly bận rộn
+  forms:
+    en: [busy beaver functions]
+  home: F5/02-turing-machines/07-turm-busy-beaver
+  prerequisites: [turing-machine-model]

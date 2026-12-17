@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.81pt" height="95.7pt" viewBox="0 0 374.81 95.7">
-<!-- figure f5-turm-regm-on-tape from figs/F5/f5-turm-regm-on-tape.py, function regm_on_tape; no label -->
-<metadata id="m3-figure">{"name": "f5-turm-regm-on-tape", "source": "figs/F5/f5-turm-regm-on-tape.py", "function": "regm_on_tape", "labels": [], "sha256": "76cd8cf8ce8e8dc77b3f7410f5ba6439d47eed4769d3445d4bec752f86832001", "alt": "Two tapes. The first holds $ 1 1 1 # 1 1 # # 1 #, with braces under the blocks labelled R0 = 3, R1 = 2, R2 = 0 and R3 = 1. The second, after inc(2), holds $ 1 1 1 # 1 1 # 1 # 1 #: a 1 is put in at the start of the block of R2, and the cells to its right have moved one place."}</metadata>
+<!-- figure f5-turm-regm-on-tape from figs/F5/f5-turm-regm-on-tape.py, function regm_on_tape; fig:turm-regm-on-tape -->
+<metadata id="m3-figure">{"name": "f5-turm-regm-on-tape", "source": "figs/F5/f5-turm-regm-on-tape.py", "function": "regm_on_tape", "labels": ["fig:turm-regm-on-tape"], "sha256": "76cd8cf8ce8e8dc77b3f7410f5ba6439d47eed4769d3445d4bec752f86832001", "alt": "Two tapes. The first holds $ 1 1 1 # 1 1 # # 1 #, with braces under the blocks labelled R0 = 3, R1 = 2, R2 = 0 and R3 = 1. The second, after inc(2), holds $ 1 1 1 # 1 1 # 1 # 1 #: a 1 is put in at the start of the block of R2, and the cells to its right have moved one place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

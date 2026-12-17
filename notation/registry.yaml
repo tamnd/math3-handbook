@@ -1269,6 +1269,8 @@ symbols:
     concept: riemann-sum
     volume: N1
     local:
+      - scope: F5/02-turing-machines
+        meaning: the most steps that a machine with n states takes before halting
       - scope: D1
         meaning: the Stirling number of the second kind, the number of partitions of an n-set into k blocks, as S(n, k)
       - meaning: the successor x \cup \{x\} of a set x, as S(x)
@@ -4116,3 +4118,12 @@ symbols:
     meaning: the index of a map f, the order of its cokernel over the order of its kernel
     concept: index-of-map
     volume: A6
+  # F5 Computability, Chapter 2
+  - latex: '\sqcup'
+    meaning: the blank symbol of a tape
+    concept: turing-machine-model
+    volume: F5
+  - latex: '\Sigma(.)'
+    meaning: the most ones that a machine with n states leaves on halting
+    concept: busy-beaver-function
+    volume: F5

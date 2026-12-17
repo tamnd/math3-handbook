@@ -192,3 +192,45 @@ func TestPrint(t *testing.T) {
 	t.Logf("FromRegm(Add): %d states, %d rows, %d steps on 3, 2", len(m.States()), len(m.Delta), steps)
 	fmt.Print()
 }
+
+// TestStatedCounts checks the numbers of steps that the text states, on all
+// words of length at most 10 (exr:turm-compute).
+func TestStatedCounts(t *testing.T) {
+	for _, w := range words("01", 10) {
+		n := len(w)
+		if n >= 1 {
+			want := 2*n + 2
+			if w == strings.Repeat("1", n) {
+				want = 2*n + 3
+			}
+			if _, s, _ := Succ().Compute(w, 1000); s != want {
+				t.Fatalf("Succ(%q): %d steps, want %d", w, s, want)
+			}
+		}
+		if r := Copy().Run(w, 100000); r.Steps != 2*(n+1)*(n+1) {
+			t.Fatalf("Copy(%q): %d steps", w, r.Steps)
+		}
+		_, s, _ := Pal().Compute(w, 100000)
+		bound := (n+1)*(n+2)/2 + 1
+		if s > bound || (isPal(w) && s != bound) {
+			t.Fatalf("Pal(%q): %d steps, bound %d", w, s, bound)
+		}
+	}
+	for x := 0; x <= 10; x++ {
+		for y := 0; y <= 10; y++ {
+			if _, s, _ := Add().Compute(Unary(x, y), 1000); s != 2*x+2*y+4 {
+				t.Fatalf("Add(%d, %d): %d steps", x, y, s)
+			}
+		}
+		w := strings.Repeat("a", x) + strings.Repeat("b", x)
+		if _, s, _ := AnBn().Compute(w, 10000); s != 2*x*x+3*x+2 {
+			t.Fatalf("AnBn(%q): %d steps", w, s)
+		}
+	}
+	m := FromRegm(regm.Mult, 2)
+	for _, xy := range [][2]int{{2, 3}, {3, 4}} {
+		_, s, _ := m.Compute(Unary(xy[0], xy[1]), 10000000)
+		r := regm.Run(regm.Mult, 100000, xy[0], xy[1])
+		t.Logf("Mult %v: tm %d states, %d steps; regm %d steps", xy, len(m.States()), s, r.Steps)
+	}
+}

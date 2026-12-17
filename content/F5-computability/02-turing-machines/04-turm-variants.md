@@ -9,7 +9,7 @@ The definition of @sec:turm-machine made choices: one tape, infinite in both dir
 The machine of D12 (@def:npc-turing-machine) has a tape with the cells $0, 1, 2, \dots$, and a move left at cell $0$ keeps the head at cell $0$. Call a machine of @def:turm-machine with such a tape a *one-way machine*. Its runs are defined as in @def:turm-configuration, with $i - 1$ replaced by $\max(i - 1, 0)$ for a move left.
 
 ::: theorem thm:turm-one-way (One-way and two-way tapes)
-1. For every one-way machine $M$ there is a machine $M'$ with a two-way tape such that, on every input, $M'$ halts exactly when $M$ halts, with the same tape on the cells $0, 1, 2, \dots$ and blanks on the cells $-1, -2, \dots$. If $M$ halts after $t$ steps, then $M'$ halts after at most $2t + 2$ steps.
+1. For every one-way machine $M$ there is a machine $M'$ with a two-way tape such that, on every input, $M'$ halts exactly when $M$ halts. It then has the same tape on the cells $0, 1, 2, \dots$, and blanks on the cells $-1, -2, \dots$. If $M$ halts after $t$ steps, then $M'$ halts after at most $2t + 2$ steps.
 2. For every machine $M$ with a two-way tape there is a one-way machine $M'$ such that, on every input, $M'$ halts exactly when $M$ halts, and after the same number of steps. The tape of $M'$ holds the tape of $M$ folded at cell $0$.
 :::
 
@@ -24,14 +24,14 @@ The machine of D12 (@def:npc-turing-machine) has a tape with the cells $0, 1, 2,
 A machine may use any finite alphabet, and a large alphabet saves steps and states. But two symbols suffice. Fix $\ell \ge 1$ with $2^\ell \ge |\Gamma|$ and a code $c \colon \Gamma \to \{ \sqcup, 1 \}^\ell$ that is one-to-one and has $c(\sqcup) = \sqcup^\ell$. The code of a tape replaces each cell by the block of $\ell$ cells that holds the code of its symbol.
 
 ::: proposition prop:turm-two-symbols (Two symbols suffice)
-For every Turing machine $M$ with the tape alphabet $\Gamma$ there is a machine $M_2$ with the tape alphabet $\{ \sqcup, 1 \}$ such that, on the code of every word $w$, $M_2$ halts exactly when $M$ halts on $w$, with the code of the last tape of $M$. If $M$ halts after $t$ steps, $M_2$ halts after at most $(3\ell + 2)t + \ell$ steps.
+For every Turing machine $M$ with the tape alphabet $\Gamma$ there is a machine $M_2$ with the tape alphabet $\{ \sqcup, 1 \}$ with the following property. On the code of every word $w$, $M_2$ halts exactly when $M$ halts on $w$, and then with the code of the last tape of $M$. If $M$ halts after $t$ steps, $M_2$ halts after at most $(3\ell + 2)t + \ell$ steps.
 :::
 
 ::: proof
 $M_2$ keeps its head on the first cell of the block of the cell of $M$ under the head. To carry out a step, it reads the block in $\ell$ steps to the right, writing back what it reads and keeping the bits in its state. It now knows the symbol $a$ under the head of $M$. If $\delta(q, a)$ is undefined, it halts. If $\delta(q, a) = (b, D, p)$, it steps back left and writes $c(b)$ from right to left, in $\ell + 1$ steps, and ends on the last cell of the block before. It then moves to the first cell of the block before, in $\ell - 1$ steps, or of the block after, in $\ell + 1$ steps, and it enters the state that stands for $p$. A step of $M$ costs at most $3\ell + 2$ steps, and the halt costs $\ell$. The states of $M_2$ are triples: a state of $M$, the bits read so far, and the phase of the step. There are finitely many of them.
 :::
 
-Unary inputs and outputs use only $1$ and $\sqcup$, so for the functions on $\mathbb{N}$ of @def:turm-computable the code needs care only at the start and the end. A machine with two symbols can rewrite the input $1^{x_1} \sqcup \cdots$ into codes, and the codes back into unary at the end, in a number of steps that @exr:turm-two-symbols-proof bounds.
+Unary inputs and outputs use only $1$ and $\sqcup$, so for the functions on $\mathbb{N}$ of @def:turm-computable the code is needed only inside the run. Rewriting the input into codes with two symbols takes some care, since a blank cannot mark anything. @exr:turm-two-symbols-proof takes a shorter route, through register machines, to the same end: every Turing computable function is computed by a machine with the tape alphabet $\{ \sqcup, 1 \}$.
 
 ## Several tapes
 

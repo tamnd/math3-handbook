@@ -57,6 +57,8 @@ func (b BB) run(limit int, tape []uint8) (steps, ones int, halted bool) {
 	return steps, ones, false
 }
 
+// endregion beaver
+
 // Search runs every machine with n states on the blank tape for at most
 // limit steps (alg:turm-busy-beaver). It returns the most ones and the most
 // steps among the machines that halt within the limit, a machine for each,
@@ -109,5 +111,3 @@ func Search(n, limit int) (sigma, s int, champSigma, champS BB, total, halting i
 	}
 	return
 }
-
-// endregion beaver

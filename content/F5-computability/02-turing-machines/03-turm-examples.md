@@ -20,16 +20,16 @@ Write $w = u\,0\,1^s$ with $0 \le s < n$, or $w = 1^n$. In the state $\mathit{ri
 
 On $1011$, eleven, the run takes $2 \cdot 4 + 2 = 10$ steps and leaves $1100$, twelve, as @fig:turm-opening shows. Its configurations are
 $$ \mathit{right}\,1011,\ 1\,\mathit{right}\,011,\ 10\,\mathit{right}\,11,\ \dots,\ 1011\,\mathit{right}\,\sqcup,\ 101\,\mathit{carry}\,1,\ \dots,\ \mathit{back}\,\sqcup 1100,\ h\,1100 . $$
-The test `TestPrint` of the package prints the whole trace and the diagram. Succ takes a number of steps linear in the length of the input, that is, linear in $\log x$. A machine that adds $1$ in unary needs only one walk to the end, but the word for $x$ in unary has length $x$, exponentially longer than its numeral.
+The test `TestPrint` of the package prints the whole trace and the diagram. The steps of Succ grow linearly with the length of the input, that is, linear in $\log x$. A machine that adds $1$ in unary needs only one walk to the end, but the word for $x$ in unary has length $x$, exponentially longer than its numeral.
 
 ## Space-time diagrams
 
-A configuration is a row of cells with a head over one of them, so a run is a list of rows. Drawing them one under the other, with time going down the page, gives a **space-time diagram**: row $t$ is the tape after $t$ steps, the cell under the head is marked, and the state is written beside the row. @fig:turm-opening is the space-time diagram of Succ on $1011$. The path of the head through the diagram shows the plan of the machine at a glance: right to the end, left with the carry, left to the start.
+A configuration is a row of cells with a head over one of them, so a run is a list of rows. Drawing them one under the other, with time going down the page, gives a **space-time diagram**. Row $t$ is the tape after $t$ steps, with the cell under the head marked and the state beside the row. @fig:turm-opening is the space-time diagram of Succ on $1011$. The path of the head through the diagram shows the plan of the machine at a glance: right to the end, left with the carry, left to the start.
 
-A diagram also shows the cost of a run. Its height is the number of steps, and its width is the number of cells that the run visits. @fig:turm-copy is the diagram of the machine Copy, which turns a word $w$ over $\{ 0, 1 \}$ into $w \sqcup w$. In each round it marks the next symbol of $w$ by $X$ for $0$ or $Y$ for $1$, carries the symbol in its state to the end of the copy, writes it there, and walks back to the mark, which it restores. Each round crosses the gap between the word and its copy twice, so the head zigzags across the diagram, and each round on a word of length $n$ costs $2n + 3$ steps. With $n$ rounds and a walk back at the end, the run takes $2(n + 1)^2$ steps (@exr:turm-copy-count).
+A diagram also shows the cost of a run. Its height is the number of steps, and its width is the number of cells that the run visits. @fig:turm-copy is the diagram of the machine Copy, which turns a word $w$ over $\{ 0, 1 \}$ into $w \sqcup w$. In each round it marks the next symbol of $w$ by $X$ for $0$ or $Y$ for $1$, and carries the symbol in its state to the end of the copy. It writes the symbol there and walks back to the mark, which it restores. Each round crosses the gap between the word and its copy twice, so the head zigzags across the diagram, and each round on a word of length $n$ costs $2n + 3$ steps. With $n$ rounds and a walk back at the end, the run takes $2(n + 1)^2$ steps (@exr:turm-copy-count).
 
 ::: figure fig:turm-copy {fig=f5-turm-copy width=1.0}
-The space-time diagram of Copy on $011$, in two columns: steps $0$ to $16$ and $17$ to $32$. Each round marks a symbol of $w$ with $X$ or $Y$ (rows $0$, $9$ and $18$), carries it right past the gap, writes it at the end of the copy, walks back and restores the mark. The run halts after $32 = 2 (3 + 1)^2$ steps with $011 \sqcup 011$, the head on the first symbol.
+The space-time diagram of Copy on $011$, in two columns: steps $0$ to $16$ and $17$ to $32$. Each round marks a symbol of $w$ with $X$ or $Y$ (rows $0$, $9$ and $18$) and carries it right past the gap. It writes the symbol at the end of the copy, walks back and restores the mark. The run halts after $32 = 2 (3 + 1)^2$ steps with $011 \sqcup 011$, the head on the first symbol.
 :::
 
 ## The palindromes
@@ -52,7 +52,7 @@ Let $m \ge 2$ and $w = a\,u\,c$. The machine erases $a$, walks over the $m - 1$ 
 The values $T(0) = 2$, $T(1) = 4$ and $T(m) = 2m + 1 + T(m - 2)$ for palindromes give $T(n) = \frac{(n + 1)(n + 2)}{2} + 1$ by induction, since $\frac{(n + 1)(n + 2)}{2} - \frac{(n - 1) n}{2} = 2n + 1$. The other words take fewer steps.
 :::
 
-So Pal decides the palindromes in a number of steps of the order of $n^2/2$: on $0^{40}$ it takes $862$ steps. The square comes from the walks: each round crosses what is left of the word twice. One cannot do much better with one tape. Hennie proved that every machine with one tape that decides the palindromes takes a number of steps of the order of $n^2$ on some words of length $n$ [@hennie1965]. With a second tape the square goes away, as @sec:turm-variants shows.
+So Pal decides the palindromes in about $n^2/2$ steps: on $0^{40}$ it takes $862$ steps. The square comes from the walks: each round crosses what is left of the word twice. One cannot do much better with one tape. Hennie proved that every machine with one tape that decides the palindromes takes of the order of $n^2$ steps on some words of length $n$ [@hennie1965]. With a second tape the square goes away, as @sec:turm-variants shows.
 
 ::: check chk:turm-examples
 1. How many steps does Succ take on $0111$ and on $111$? What does it leave on the tape?
