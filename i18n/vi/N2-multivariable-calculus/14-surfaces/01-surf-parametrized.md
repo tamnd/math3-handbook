@@ -1,7 +1,7 @@
 ---
 title: Mặt tham số hóa
 source: content/N2-multivariable-calculus/14-surfaces/01-surf-parametrized.md
-source_hash: "fd66336b"
+source_hash: "c7c0e814"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Ta cũng gọi một mặt tham số hóa là một [mảnh]{.idx}, vì ảnh c�
 
 Ta đòi hỏi một tập mở $U$ quanh $D$ vì cùng lý do như trong Chương 13. Khi đó các đạo hàm riêng $\mathbf{r}_u = \partial \mathbf{r} / \partial u$ và $\mathbf{r}_v = \partial \mathbf{r} / \partial v$ cũng tồn tại trên biên của $D$, và chúng liên tục trên $D$. Mỗi tọa độ của $\mathbf{r}_u$ là đạo hàm riêng của tọa độ tương ứng của $\mathbf{r}$, nên $\mathbf{r}_u = (x_u, y_u, z_u)$.
 
-Nếu ta cố định $v = v_0$, ánh xạ $u \mapsto \mathbf{r}(u, v_0)$ là một đường cong trên mặt, và vận tốc của nó là $\mathbf{r}_u(u, v_0)$. Nếu ta cố định $u = u_0$, ta được một đường cong thứ hai, với vận tốc $\mathbf{r}_v(u_0, v)$. Đây là các [đường tọa độ]{.idx} của phép tham số hóa. Một lưới các đường thẳng trên $D$ trở thành một lưới các đường tọa độ trên $S$, như @fig:surf-patch cho thấy với một phần của mặt cầu.
+Nếu ta cố định $v = v_0$, ánh xạ $u \mapsto \mathbf{r}(u, v_0)$ là một đường cong trên mặt, và vận tốc của nó là $\mathbf{r}_u(u, v_0)$. Nếu ta cố định $u = u_0$, ta được một đường cong thứ hai, với vận tốc $\mathbf{r}_v(u_0, v)$. Đây là các **đường tọa độ** của phép tham số hóa. Một lưới các đường thẳng trên $D$ trở thành một lưới các đường tọa độ trên $S$, như @fig:surf-patch cho thấy với một phần của mặt cầu.
 
 ::: figure fig:surf-patch {fig=n2-surface-patch width=0.95}
 Một mặt tham số hóa. Ở bên trái là miền tham số $D = [\pi/6, \pi/2] \times [0, \pi/2]$ trong mặt phẳng $(\varphi, \theta)$ với một lưới các đường thẳng. Ở bên phải là ảnh của nó qua $\mathbf{r}(\varphi, \theta) = (\sin\varphi \cos\theta, \sin\varphi \sin\theta, \cos\varphi)$, một mảnh của mặt cầu đơn vị. Mỗi đường thẳng đứng của lưới trở thành một vĩ tuyến và mỗi đường nằm ngang trở thành một kinh tuyến. Điểm $\mathbf{r}(\varphi_0, \theta_0)$ là ảnh của điểm được đánh dấu $(\varphi_0, \theta_0)$.
@@ -72,7 +72,7 @@ Mặt xuyến @eq:surf-torus với $R = 2$ và $a = 0.7$. Đường tròn nằm 
 
 Mặt cầu, mặt trụ, mặt nón và mặt xuyến đều đến từ một đường cong trong mặt phẳng $xz$ mà ta quay quanh trục $z$. Cho $t \mapsto (g(t), h(t))$ với $c \le t \le d$ là một đường cong thuộc lớp $C^1$ với $g(t) \ge 0$. Quay điểm $(g(t), 0, h(t))$ một góc $\theta$ quanh trục $z$ cho **mặt tròn xoay**
 $$ \mathbf{r}(t, \theta) = \big( g(t) \cos\theta, \ g(t) \sin\theta, \ h(t) \big) , \quad (t, \theta) \in [c, d] \times [0, 2\pi] . $$ {#eq:surf-revolution}
-Đường cong $(g, h)$ là [đường cong sinh]{.idx} của mặt, và $g(t)$ là khoảng cách từ điểm đến trục. Các đường tọa độ với $t$ cố định là các đường tròn bán kính $g(t)$ ở độ cao $h(t)$, và các đường tọa độ với $\theta$ cố định là các bản sao của đường cong sinh, như @fig:surf-revolution cho thấy.
+Đường cong $(g, h)$ là **đường cong sinh** của mặt, và $g(t)$ là khoảng cách từ điểm đến trục. Các đường tọa độ với $t$ cố định là các đường tròn bán kính $g(t)$ ở độ cao $h(t)$, và các đường tọa độ với $\theta$ cố định là các bản sao của đường cong sinh, như @fig:surf-revolution cho thấy.
 
 ::: figure fig:surf-revolution {fig=n2-surface-of-revolution width=0.85}
 Một mặt tròn xoay. Ở bên trái là đường cong sinh $(g(t), h(t))$ trong mặt phẳng $xz$, với $g(t) = 1 + 0.4 \sin(2t)$ và $h(t) = t$ với $0 \le t \le 3$. Ở bên phải là mặt mà nó quét ra khi quay quanh trục $z$. Đường tròn có màu có bán kính $g(t)$ ở độ cao $h(t)$ với $t = 2$.

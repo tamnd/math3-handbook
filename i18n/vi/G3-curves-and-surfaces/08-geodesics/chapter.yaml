@@ -1,9 +1,9 @@
 title: "Đường trắc địa"
 budget: 32
-concepts: [covariant-derivative, parallel-vector-field, parallel-transport, geodesic-curvature, surface-geodesic, geodesic-equations, clairaut-relation, exponential-map, normal-neighbourhood, geodesic-polar-coordinates, gauss-lemma-surfaces, geodesic-circle, energy-of-curve, first-variation, intrinsic-distance]
+concepts: [covariant-derivative, parallel-vector-field, parallel-transport, geodesic-curvature, surface-geodesic, geodesic-equations, clairaut-relation, exponential-map, normal-neighbourhood, geodesic-polar-coordinates, gauss-lemma-surfaces, geodesic-circle, energy-of-curve, first-variation, intrinsic-distance, jacobi-equation, flat-surface]
 figures: [g3-geo-opening, g3-geo-transport-latitude, g3-geo-clairaut, g3-geo-gauss-lemma, g3-geo-circumference, g3-geo-shooting]
 sources: [gauss1827, clairaut1733, bertrand1848, diguet1848, puiseux1848, liouville1850, nabonnand1995, minding1839, docarmo2016, pressley2010, mathlib2026]
 source: content/G3-curves-and-surfaces/08-geodesics/chapter.yaml
-source_hash: "037f7afb"
+source_hash: "f16e264b"
 translator: agent
 reviewed_by: ""

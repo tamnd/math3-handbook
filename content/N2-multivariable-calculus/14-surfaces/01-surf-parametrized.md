@@ -14,7 +14,7 @@ We also call a parametrized surface a [patch]{.idx}, since its image is often on
 
 We ask for an open set $U$ around $D$ for the same reason as in Chapter 13. Then the partial derivatives $\mathbf{r}_u = \partial \mathbf{r} / \partial u$ and $\mathbf{r}_v = \partial \mathbf{r} / \partial v$ exist also on the boundary of $D$, and they are continuous on $D$. Each coordinate of $\mathbf{r}_u$ is the partial derivative of the coordinate of $\mathbf{r}$, so $\mathbf{r}_u = (x_u, y_u, z_u)$.
 
-If we fix $v = v_0$, the map $u \mapsto \mathbf{r}(u, v_0)$ is a curve on the surface, and its velocity is $\mathbf{r}_u(u, v_0)$. If we fix $u = u_0$, we get a second curve, with the velocity $\mathbf{r}_v(u_0, v)$. These are the [coordinate curves]{.idx} of the parametrization. A grid of lines on $D$ becomes a grid of coordinate curves on $S$, as @fig:surf-patch shows for a part of a sphere.
+If we fix $v = v_0$, the map $u \mapsto \mathbf{r}(u, v_0)$ is a curve on the surface, and its velocity is $\mathbf{r}_u(u, v_0)$. If we fix $u = u_0$, we get a second curve, with the velocity $\mathbf{r}_v(u_0, v)$. These are the **coordinate curves** of the parametrization. A grid of lines on $D$ becomes a grid of coordinate curves on $S$, as @fig:surf-patch shows for a part of a sphere.
 
 ::: figure fig:surf-patch {fig=n2-surface-patch width=0.95}
 A parametrized surface. On the left, the parameter domain $D = [\pi/6, \pi/2] \times [0, \pi/2]$ in the $(\varphi, \theta)$-plane with a grid of lines. On the right, its image under $\mathbf{r}(\varphi, \theta) = (\sin\varphi \cos\theta, \sin\varphi \sin\theta, \cos\varphi)$, a piece of the unit sphere. Each vertical line of the grid becomes a circle of latitude and each horizontal line becomes a meridian. The point $\mathbf{r}(\varphi_0, \theta_0)$ is the image of the marked point $(\varphi_0, \theta_0)$.
@@ -68,7 +68,7 @@ The torus @eq:surf-torus with $R = 2$ and $a = 0.7$. The horizontal circle in co
 
 The sphere, the cylinder, the cone and the torus all come from a curve in the $xz$-plane that we turn around the $z$-axis. Let $t \mapsto (g(t), h(t))$ for $c \le t \le d$ be a curve of class $C^1$ with $g(t) \ge 0$. Turning the point $(g(t), 0, h(t))$ by the angle $\theta$ around the $z$-axis gives the **surface of revolution**
 $$ \mathbf{r}(t, \theta) = \big( g(t) \cos\theta, \ g(t) \sin\theta, \ h(t) \big) , \quad (t, \theta) \in [c, d] \times [0, 2\pi] . $$ {#eq:surf-revolution}
-The curve $(g, h)$ is the [profile curve]{.idx} of the surface, and $g(t)$ is the distance of the point from the axis. The coordinate curves with $t$ fixed are the circles of radius $g(t)$ at the height $h(t)$, and the coordinate curves with $\theta$ fixed are copies of the profile curve, as @fig:surf-revolution shows.
+The curve $(g, h)$ is the **profile curve** of the surface, and $g(t)$ is the distance of the point from the axis. The coordinate curves with $t$ fixed are the circles of radius $g(t)$ at the height $h(t)$, and the coordinate curves with $\theta$ fixed are copies of the profile curve, as @fig:surf-revolution shows.
 
 ::: figure fig:surf-revolution {fig=n2-surface-of-revolution width=0.85}
 A surface of revolution. On the left, the profile curve $(g(t), h(t))$ in the $xz$-plane, with $g(t) = 1 + 0.4 \sin(2t)$ and $h(t) = t$ for $0 \le t \le 3$. On the right, the surface that it sweeps out when it turns around the $z$-axis. The circle in colour has the radius $g(t)$ at the height $h(t)$ for $t = 2$.

@@ -1,7 +1,7 @@
 ---
 title: Độ cong trong tọa độ cực
 source: content/G3-curves-and-surfaces/08-geodesics/07-geo-polar-curvature.md
-source_hash: "09541217"
+source_hash: "2a0af51a"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ vì $G_\rho = 2g\,g_\rho$. Đây là @eq:geo-jacobi.
 Với các giới hạn, cho $\mathbf{u}(\theta) = \cos\theta\,\mathbf{e}_1 + \sin\theta\,\mathbf{e}_2$ và $\mathbf{u}^\perp(\theta) = -\sin\theta\,\mathbf{e}_1 + \cos\theta\,\mathbf{e}_2$. Theo quy tắc dây chuyền, $\mathbf{x}_\theta = \rho\,d(\exp_{\mathbf{p}})_{\rho\mathbf{u}}(\mathbf{u}^\perp)$. Cho $h(\rho, \theta) = \lVert d(\exp_{\mathbf{p}})_{\rho\mathbf{u}}(\mathbf{u}^\perp) \rVert$ với $\lvert \rho \rvert < \varepsilon$. Vectơ bên trong chuẩn là một hàm trơn của $(\rho, \theta)$, và nó khác không, vì $\exp_{\mathbf{p}}$ là một vi phôi trên $B_\varepsilon(\mathbf{0})$. Vậy $h$ trơn, và $h(0, \theta) = \lVert \mathbf{u}^\perp \rVert = 1$ theo @thm:geo-exp-diffeo. Với $\rho > 0$ ta có $g = \lVert \mathbf{x}_\theta \rVert = \rho h$. Khi đó $g \to 0$ và $g_\rho = h + \rho h_\rho \to 1$.
 :::
 
-Phương trình @eq:geo-jacobi là [phương trình Jacobi]{.idx} dọc theo một đường trắc địa xuyên tâm. Khi $K$ là hằng số nó có hệ số hằng, và nghiệm của nó với hai giới hạn trên là $\sin(\sqrt{K}\rho)/\sqrt{K}$, $\rho$ hoặc $\sinh(\sqrt{-K}\rho)/\sqrt{-K}$, với $K > 0$, $K = 0$ hoặc $K < 0$. Trên mặt cầu đơn vị đây là $\sqrt{G} = \sin\rho$, như ta đã thấy ở cuối @sec:geo-exponential.
+Phương trình @eq:geo-jacobi là **phương trình Jacobi** dọc theo một đường trắc địa xuyên tâm. Khi $K$ là hằng số nó có hệ số hằng, và nghiệm của nó với hai giới hạn trên là $\sin(\sqrt{K}\rho)/\sqrt{K}$, $\rho$ hoặc $\sinh(\sqrt{-K}\rho)/\sqrt{-K}$, với $K > 0$, $K = 0$ hoặc $K < 0$. Trên mặt cầu đơn vị đây là $\sqrt{G} = \sin\rho$, như ta đã thấy ở cuối @sec:geo-exponential.
 
 ## Độ dài của một đường tròn trắc địa
 
@@ -49,7 +49,7 @@ Tỉ số $C(r)/(2\pi r)$ giữa độ dài của một đường tròn trắc �
 
 ## Mặt dẹt
 
-Chương 7 đã chứng minh rằng một mặt đẳng cự địa phương với mặt phẳng có $K = 0$. Bây giờ ta chứng minh chiều ngược lại.
+Một mặt có $K = 0$ tại mọi điểm là một **mặt dẹt**. Chương 7 đã chứng minh rằng một mặt đẳng cự địa phương với mặt phẳng là mặt dẹt. Bây giờ ta chứng minh chiều ngược lại.
 
 ::: corollary cor:geo-flat (Mặt dẹt về mặt địa phương là mặt phẳng)
 Nếu $K = 0$ tại mọi điểm của một mặt $S$, thì mỗi điểm $\mathbf{p}$ có một lân cận $V$ đẳng cự với một đĩa mở của mặt phẳng.

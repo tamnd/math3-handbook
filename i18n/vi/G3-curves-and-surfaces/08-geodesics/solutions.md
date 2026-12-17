@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G3-curves-and-surfaces/08-geodesics/solutions.md
-source_hash: "aff77f2c"
+source_hash: "c210a8f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -127,7 +127,7 @@ reviewed_by: ""
 ::: solution exr:geo-clairaut1733
 1. Mặt phẳng mật tiếp được căng bởi $\mathbf{T}$ và $\mathbf{n}$. Nếu nó chứa $\mathbf{N}$, vốn trực giao với $\mathbf{T}$, thì $\mathbf{n} = \pm\mathbf{N}$. Vậy $\kappa\mathbf{n}$ vuông góc với mặt, và @eq:geo-split cho $\kappa_g = 0$. Với tốc độ đơn vị, đường cong là một đường trắc địa theo @prop:geo-constant-speed.
 2. Phương kinh tuyến $\mathbf{x}_v$ trực giao với $\mathbf{x}_u$. Vậy với $0 \le \theta \le \pi/2$, góc với kinh tuyến là $\psi = \pi/2 - \theta$, và $r\cos\theta = r\sin\psi$.
-3. Ở đây $r = a\cos v$. Tại điểm đầu $\theta = 0$, nên $c = a\cos v_0$. Theo phần 1 của @exr:geo-clairaut-region, $a\cos v \ge a\cos v_0$, tức là $\lvert v \rvert \le v_0$. Vĩ tuyến $v_0$ không phải là đường trắc địa vì $\varphi'(v_0) \ne 0$, nên vĩ độ giảm ngay. Khi $\lvert v \rvert < v_0$, hệ thức tốc độ $Gv'^2 = 1 - c^2/r^2$ giữ $v'$ cách xa không, và phỏng cầu là compact, nên đường trắc địa tới được xích đạo. Ở đó $r = a$ và $\cos\theta = a\cos v_0/a = \cos v_0$, nên nó cắt xích đạo dưới góc $v_0$.
+3. Ở đây $r = \varphi(v) = a\cos v$ và $G = a^2\sin^2 v + b^2\cos^2 v$, nên $b^2 \le G \le a^2$. Tại điểm đầu $\theta = 0$, nên $c = a\cos v_0$. Theo phần 1 của @exr:geo-clairaut-region, $a\cos v \ge a\cos v_0$, tức là $\lvert v \rvert \le v_0$. Các ký hiệu không phụ thuộc vào $u$, và $\lvert u' \rvert = c/r^2 \le 1/(a\cos v_0)$ và $v'^2 \le 1/b^2$, nên trạng thái $(v, u', v')$ nằm trong một tập compact. Theo phần 3 của @thm:geo-existence, với hữu hạn lân cận $V$ của định lý đó phủ miền $\lvert v \rvert \le v_0$, đường trắc địa kéo dài thêm được một thời gian cố định từ mỗi điểm của nó, nên nó được xác định với mọi $t$. Theo @eq:geo-turning, $v''(0) = c^2\varphi'(v_0)/(\varphi^3 G) < 0$, vì $\varphi'(v_0) = -a\sin v_0 < 0$. Vậy có $t_1 > 0$ với $v' < 0$ trên $(0, t_1]$ và $v_1 = v(t_1) < v_0$. Hệ thức tốc độ $Gv'^2 = 1 - c^2/r^2 = 1 - \cos^2 v_0/\cos^2 v$ cho thấy $v' \ne 0$ khi $\lvert v \rvert < v_0$, nên sau $t_1$ ta có $v' < 0$ chừng nào $v > -v_0$. Trên khoảng $\lvert v \rvert \le v_1$, nằm hẳn bên trong $\lvert v \rvert < v_0$, nó cho $v'^2 \ge m^2/a^2$ với $m^2 = 1 - \cos^2 v_0/\cos^2 v_1 > 0$. Vậy $v$ giảm từ $v_1$ xuống $0$ trong thời gian không quá $a v_1/m$ sau $t_1$, và đường trắc địa tới được xích đạo. Ở đó $r = a$ và $\cos\theta = a\cos v_0/a = \cos v_0$, nên nó cắt xích đạo dưới góc $v_0$.
 :::
 
 ::: solution exr:geo-gauss1827

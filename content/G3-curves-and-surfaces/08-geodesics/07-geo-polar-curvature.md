@@ -20,7 +20,7 @@ since $G_\rho = 2g\,g_\rho$. This is @eq:geo-jacobi.
 For the limits, let $\mathbf{u}(\theta) = \cos\theta\,\mathbf{e}_1 + \sin\theta\,\mathbf{e}_2$ and $\mathbf{u}^\perp(\theta) = -\sin\theta\,\mathbf{e}_1 + \cos\theta\,\mathbf{e}_2$. By the chain rule, $\mathbf{x}_\theta = \rho\,d(\exp_{\mathbf{p}})_{\rho\mathbf{u}}(\mathbf{u}^\perp)$. Let $h(\rho, \theta) = \lVert d(\exp_{\mathbf{p}})_{\rho\mathbf{u}}(\mathbf{u}^\perp) \rVert$ for $\lvert \rho \rvert < \varepsilon$. The vector inside the norm is a smooth function of $(\rho, \theta)$, and it is not zero, because $\exp_{\mathbf{p}}$ is a diffeomorphism on $B_\varepsilon(\mathbf{0})$. So $h$ is smooth, and $h(0, \theta) = \lVert \mathbf{u}^\perp \rVert = 1$ by @thm:geo-exp-diffeo. For $\rho > 0$ we have $g = \lVert \mathbf{x}_\theta \rVert = \rho h$. Then $g \to 0$ and $g_\rho = h + \rho h_\rho \to 1$.
 :::
 
-The equation @eq:geo-jacobi is the [Jacobi equation]{.idx} along a radial geodesic. When $K$ is constant it has constant coefficients, and its solution with the two limits is $\sin(\sqrt{K}\rho)/\sqrt{K}$, $\rho$ or $\sinh(\sqrt{-K}\rho)/\sqrt{-K}$, for $K > 0$, $K = 0$ or $K < 0$. On the unit sphere this is $\sqrt{G} = \sin\rho$, as we found at the end of @sec:geo-exponential.
+The equation @eq:geo-jacobi is the **Jacobi equation** along a radial geodesic. When $K$ is constant it has constant coefficients, and its solution with the two limits is $\sin(\sqrt{K}\rho)/\sqrt{K}$, $\rho$ or $\sinh(\sqrt{-K}\rho)/\sqrt{-K}$, for $K > 0$, $K = 0$ or $K < 0$. On the unit sphere this is $\sqrt{G} = \sin\rho$, as we found at the end of @sec:geo-exponential.
 
 ## The length of a geodesic circle
 
@@ -45,7 +45,7 @@ The ratio $C(r)/(2\pi r)$ of the length of a geodesic circle of radius $r$ to th
 
 ## Flat surfaces
 
-Chapter 7 proved that a surface that is locally isometric to the plane has $K = 0$. Now we prove the converse.
+A surface with $K = 0$ at all points is a **flat surface**. Chapter 7 proved that a surface that is locally isometric to the plane is flat. Now we prove the converse.
 
 ::: corollary cor:geo-flat (Flat surfaces are locally planes)
 If $K = 0$ at all points of a surface $S$, then each point $\mathbf{p}$ has a neighbourhood $V$ that is isometric to an open disc of the plane.

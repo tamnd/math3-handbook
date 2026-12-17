@@ -2971,6 +2971,24 @@
     vi: []
   home: G3/08-geodesics/06-geo-shortest
   prerequisites: [arc-length, first-fundamental-form]
+- id: jacobi-equation
+  term:
+    en: Jacobi equation
+    vi: phương trình Jacobi
+  forms:
+    en: [equation of Jacobi]
+    vi: []
+  home: G3/08-geodesics/07-geo-polar-curvature
+  prerequisites: [geodesic-polar-coordinates, gauss-curvature]
+- id: flat-surface
+  term:
+    en: flat surface
+    vi: mặt dẹt
+  forms:
+    en: [flat surfaces]
+    vi: [các mặt dẹt]
+  home: G3/08-geodesics/07-geo-polar-curvature
+  prerequisites: [gauss-curvature]
 - id: curvilinear-polygon
   term:
     en: curvilinear polygon

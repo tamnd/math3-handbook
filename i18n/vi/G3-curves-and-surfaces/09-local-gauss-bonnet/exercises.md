@@ -29,7 +29,7 @@ Trên mặt cầu bán kính $r$, cho $C_\rho$ là đường tròn gồm các đ
 
 ::: exercise exr:lgb-spherical-area {level=2}
 1. Các điểm $(1, 1, 1)/\sqrt3$, $(1, -1, -1)/\sqrt3$, $(-1, 1, -1)/\sqrt3$ và $(-1, -1, 1)/\sqrt3$ là các đỉnh của một tứ diện đều. Các đường tròn lớn qua từng cặp điểm cắt mặt cầu đơn vị thành bốn tam giác trắc địa bằng nhau. Dùng @thm:lgb-girard để tìm các góc của các tam giác này.
-2. Kiểm tra kết quả của ý 1 bằng cách tìm góc tại một đỉnh từ các tiếp tuyến của hai cạnh, như trong chứng minh của @thm:lgb-girard.
+2. Kiểm tra kết quả của phần 1 bằng cách tìm góc tại một đỉnh từ các tiếp tuyến của hai cạnh, như trong chứng minh của @thm:lgb-girard.
 3. Các đường tròn lớn qua các cặp đỉnh kề nhau của một hình lập phương cắt mặt cầu đơn vị thành sáu tứ giác trắc địa bằng nhau. Dùng @thm:lgb-angle-sum để tìm các góc của chúng, và kiểm tra kết quả tại một đỉnh của hình lập phương.
 :::
 

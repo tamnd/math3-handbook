@@ -1753,6 +1753,16 @@
     vi: [các mặt tham số hóa]
   home: N2/14-surfaces/01-surf-parametrized
   prerequisites: [class-c1-rn, parametrized-curve]
+- id: coordinate-curve
+  term:
+    en: coordinate curve
+    vi: đường tọa độ
+  forms:
+    en: [coordinate curves, coordinate line, coordinate lines]
+    vi: [các đường tọa độ]
+  # With a named coordinate, as the u-line, the Vietnamese text writes "đường $u$" ($u\text{-đường}$ in math).
+  home: N2/14-surfaces/01-surf-parametrized
+  prerequisites: [parametrized-surface]
 - id: torus
   term:
     en: torus
@@ -1771,6 +1781,15 @@
     vi: [các mặt tròn xoay]
   home: N2/14-surfaces/01-surf-parametrized
   prerequisites: [parametrized-surface, parametrized-curve]
+- id: profile-curve
+  term:
+    en: profile curve
+    vi: đường cong sinh
+  forms:
+    en: [profile curves]
+    vi: [các đường cong sinh]
+  home: N2/14-surfaces/01-surf-parametrized
+  prerequisites: [surface-of-revolution]
 - id: patch-normal
   term:
     en: normal vector of a patch

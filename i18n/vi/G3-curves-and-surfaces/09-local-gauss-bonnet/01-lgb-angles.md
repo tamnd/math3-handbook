@@ -91,6 +91,6 @@ Chương 8 tìm ra cùng góc quay của một trường song song quanh một v
 
 ::: check chk:lgb-angles
 1. Cho $\mathbf{x}(r, \theta) = (r\cos\theta, \ r\sin\theta, \ 0)$ là mặt phẳng trong tọa độ cực, với $r > 0$. Tìm $\mathbf{e}_1$, $\mathbf{e}_2$, $a$ và $b$.
-2. Dùng @eq:lgb-kappa-g với bản đồ của ý 1 để tìm $\kappa_g$ của đường tròn $r = r_0$ chạy ngược chiều kim đồng hồ.
+2. Dùng @eq:lgb-kappa-g với bản đồ của phần 1 để tìm $\kappa_g$ của đường tròn $r = r_0$ chạy ngược chiều kim đồng hồ.
 3. Chứng minh từ @eq:lgb-algebraic rằng $[D(-\mathbf{w})/dt] = [D\mathbf{w}/dt]$.
 :::

@@ -1,5 +1,5 @@
 title: Surfaces and surface integrals
 budget: 28
-concepts: [parametrized-surface, torus, surface-of-revolution, regular-surface-patch, patch-normal, surface-area, schwarz-lantern, surface-integral, surface-orientation, mobius-band, flux-integral]
+concepts: [parametrized-surface, coordinate-curve, torus, surface-of-revolution, profile-curve, regular-surface-patch, patch-normal, surface-area, schwarz-lantern, surface-integral, surface-orientation, mobius-band, flux-integral]
 figures: [n2-surface-patch, n2-sphere-parametrization, n2-torus, n2-surface-of-revolution, n2-tangent-vectors, n2-surface-area-element, n2-schwarz-lantern, n2-flux-through-surface, n2-mobius]
 sources: [spivak1965, hubbard2015, heath1897, serret1868, schwarz1890, kennedy1980, listing1862, mobius1865, mathlib2026]
