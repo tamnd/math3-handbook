@@ -4,6 +4,7 @@ import (
 	"math"
 	"testing"
 
+	"github.com/tamnd/math3-handbook/examples/G3/holonomy"
 	"github.com/tamnd/math3-handbook/examples/G3/surface"
 )
 
@@ -96,4 +97,28 @@ func TestShootTorus(t *testing.T) {
 	if !(miss <= 1e-12) || !(math.Hypot(end[0]-q[0], end[1]-q[1]) <= 1e-12) {
 		t.Errorf("miss %g", miss)
 	}
+}
+
+func TestTransportAgainstHolonomy(t *testing.T) {
+	// Transport in the chart, with the Christoffel symbols, against the package holonomy of Chapter 9, which
+	// transports in space by taking away the normal part. Both carry x_u/|x_u| once around the circle of radius
+	// 0.5 about (0.4, 0.7) in the chart of the torus and measure the angle of the result.
+	a, r := 2.0, 0.8
+	u0, v0, rad := 0.4, 0.7, 0.5
+	c := func(s float64) [2]float64 {
+		return [2]float64{u0 + rad*math.Cos(2*math.Pi*s), v0 + rad*math.Sin(2*math.Pi*s)}
+	}
+	dc := func(s float64) [2]float64 {
+		return [2]float64{-2 * math.Pi * rad * math.Sin(2*math.Pi*s), 2 * math.Pi * rad * math.Cos(2*math.Pi*s)}
+	}
+	start := c(0)
+	phi := a + r*math.Cos(start[1])
+	w := Transport(TorusSymbols(a, r), c, dc, [2]float64{1 / phi, 0}, 1, 2000)
+	// The chart is orthogonal, so (phi a, r b) are the components in the orthonormal frame x_u/|x_u|, x_v/|x_v|.
+	mine := math.Atan2(r*w[1], phi*w[0])
+	theirs := holonomy.Holonomy(surface.Torus(a, r), holonomy.Circle(u0, v0, rad), 2000, 1e-5)
+	if math.Abs(mine-theirs) > 1e-6 {
+		t.Errorf("intrinsic %.9f, extrinsic %.9f", mine, theirs)
+	}
+	t.Logf("holonomy angle: intrinsic %.9f, extrinsic %.9f, difference %.2e", mine, theirs, math.Abs(mine-theirs))
 }
