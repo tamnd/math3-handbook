@@ -1,7 +1,7 @@
 ---
 title: "Định lý Liebmann"
 source: content/G3-curves-and-surfaces/12-constant-curvature/04-ccs-liebmann.md
-source_hash: ""
+source_hash: "5a0e4605"
 translator: agent
 reviewed_by: ""
 ---

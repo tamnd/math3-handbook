@@ -1,7 +1,7 @@
 ---
 title: "Định lý Hilbert"
 source: content/G3-curves-and-surfaces/12-constant-curvature/05-ccs-hilbert.md
-source_hash: ""
+source_hash: "e8f4d858"
 translator: agent
 reviewed_by: ""
 ---

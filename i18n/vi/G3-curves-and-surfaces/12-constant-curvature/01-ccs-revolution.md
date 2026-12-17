@@ -1,7 +1,7 @@
 ---
 title: "Mặt tròn xoay có độ cong hằng"
 source: content/G3-curves-and-surfaces/12-constant-curvature/01-ccs-revolution.md
-source_hash: ""
+source_hash: "53689c6e"
 translator: agent
 reviewed_by: ""
 ---

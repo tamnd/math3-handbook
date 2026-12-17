@@ -1,7 +1,7 @@
 ---
 title: "Mặt phẳng hyperbolic"
 source: content/G3-curves-and-surfaces/12-constant-curvature/03-ccs-hyperbolic-plane.md
-source_hash: ""
+source_hash: "5ca4e22c"
 translator: agent
 reviewed_by: ""
 ---

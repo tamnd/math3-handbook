@@ -1,7 +1,7 @@
 ---
 title: "Vượt qua định lý Hilbert"
 source: content/G3-curves-and-surfaces/12-constant-curvature/06-ccs-beyond.md
-source_hash: ""
+source_hash: "72fba38d"
 translator: agent
 reviewed_by: ""
 ---

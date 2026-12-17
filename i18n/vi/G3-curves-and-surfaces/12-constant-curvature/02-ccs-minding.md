@@ -1,7 +1,7 @@
 ---
 title: "Định lý Minding"
 source: content/G3-curves-and-surfaces/12-constant-curvature/02-ccs-minding.md
-source_hash: ""
+source_hash: "6f395403"
 translator: agent
 reviewed_by: ""
 ---

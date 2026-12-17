@@ -1,7 +1,7 @@
 ---
 title: "Mặt có độ cong hằng và định lý Hilbert"
 source: content/G3-curves-and-surfaces/12-constant-curvature/index.md
-source_hash: ""
+source_hash: "3c44c235"
 translator: agent
 reviewed_by: ""
 ---

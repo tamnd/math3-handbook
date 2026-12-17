@@ -4,6 +4,6 @@ concepts: [pseudosphere, tractrix, minding-theorem, hyperbolic-plane, liebmann-t
 figures: [g3-ccs-opening, g3-ccs-revolution, g3-ccs-tractrix, g3-ccs-half-plane, g3-ccs-pseudosphere-map, g3-ccs-hilbert-lemma, g3-ccs-chebyshev, g3-ccs-sine-gordon, g3-ccs-net-area, g3-ccs-beyond]
 sources: [minding1839, beltrami1868, liebmann1899, hilbert1901, chebyshev1878, alexandrov1962, wente1986, efimov1964, nash1954, kuiper1955, borrelli2012, bobenko2025, docarmo2016, pressley2010, mathlib2026]
 source: content/G3-curves-and-surfaces/12-constant-curvature/chapter.yaml
-source_hash: ""
+source_hash: "ef1521e7"
 translator: agent
 reviewed_by: ""
