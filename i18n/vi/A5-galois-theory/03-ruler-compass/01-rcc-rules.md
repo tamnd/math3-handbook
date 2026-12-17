@@ -22,7 +22,7 @@ Mặt phẳng cần một trục thứ hai, và ta vẽ được nó. Đường 
 Một số phức $x + iy$ với $x, y \in \mathbb{R}$ là dựng được đúng khi các số thực $x$ và $y$ là dựng được. Một số thực dương là dựng được đúng khi nó là một độ dài dựng được theo nghĩa của S16 (@def:cns-constructible).
 :::
 
-Câu thứ hai đúng vì compa chuyển một độ dài từ bất kỳ chỗ nào tới đoạn thẳng xuất phát từ 0 dọc theo trục thực, và ngược lại. Từ đây trở đi, "dựng được" có nghĩa theo @def:rcc-constructible-number, cho cả số thực lẫn số phức.
+Câu thứ hai đúng vì compa chuyển một độ dài từ bất kỳ chỗ nào tới đoạn thẳng xuất phát từ 0 dọc theo trục thực, và ngược lại. Từ đây trở đi, “dựng được” có nghĩa theo @def:rcc-constructible-number, cho cả số thực lẫn số phức.
 
 ## Một bước tạo ra được gì
 
