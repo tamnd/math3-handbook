@@ -2,7 +2,7 @@
 title: Klein's Erlangen program and the three reflections theorem
 ---
 
-This volume has studied several planes: the Euclidean plane of Chapter 2, the affine plane of Chapter 5, the projective plane of Chapters 8 and 9, the sphere of Chapter 7 and the hyperbolic plane of Chapter 10. Each came with its own group of motions. @fig:erl-opening moves one triangle by three of these groups. The Euclidean group keeps its sides, the affine group keeps only the ratios on each side, and the projective group keeps only the lines.
+This volume has studied the Euclidean plane (Chapter 2), the affine plane (Chapter 5), the projective plane (Chapters 8 and 9), the sphere (Chapter 7) and the hyperbolic plane (Chapter 10). Each came with its own group of motions. @fig:erl-opening moves one triangle by three of these groups. The Euclidean group keeps its sides, the affine group keeps only the ratios on each side, and the projective group keeps only the lines.
 
 ::: figure fig:erl-opening {fig=g2-erl-opening width=0.9}
 One triangle $T$ and its images under three groups. Left: Euclidean motions keep the lengths and the angles. Middle: affine maps keep parallel lines and the midpoints of the sides. Right: projective maps keep lines, but a midpoint can move off the middle.
