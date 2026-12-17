@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Evgraf Fedorov gave the first complete list of the seventeen plane groups in 1891 [@fedorov1891], in the same years in which he and Arthur Schoenflies found the 230 groups of crystals in space. The plane list was found again in 1924 by George Pólya and Paul Niggli. Pólya's paper drew one pattern for each group [@polya1924], and its plates were later studied by the artist M. C. Escher. The reduction of a basis of a plane lattice goes back to the reduction of binary quadratic forms by Lagrange and Gauss [@gauss1801]. Doris Schattschneider explained the international names and gave a chart for recognizing the groups [@schattschneider1978]. John Conway introduced the orbifold signature, and the book [@conway2008] uses it to count the groups of the plane, the sphere and the hyperbolic plane with one rule.
+Evgraf Fedorov gave the first complete list of the seventeen plane groups in 1891 [@fedorov1891], in the same years in which he and Arthur Schoenflies found the 230 groups of crystals in space. The plane list was found again in 1924 by George Pólya and Paul Niggli. Pólya's paper drew one pattern for each group [@polya1924], and its plates were later studied by the artist M. C. Escher [@schattschneider1987]. The reduction of a basis of a plane lattice goes back to the reduction of binary quadratic forms by Lagrange and Gauss [@gauss1801]. Doris Schattschneider explained the international names and gave a chart for recognizing the groups [@schattschneider1978]. John Conway introduced the orbifold signature, and the book [@conway2008] uses it to count the groups of the plane, the sphere and the hyperbolic plane with one rule.
 
 ## Where it goes
 
