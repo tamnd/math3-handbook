@@ -1,0 +1,25 @@
+code: G2
+title: Hình học cổ điển
+slug: classical-geometry
+level: undergraduate
+year: 2
+budget: 350
+prerequisites: [A2, A3, G24]
+lean_lib: G2
+chapters:
+  - 01-hilbert-axioms
+  - 02-plane-isometries
+  - 03-space-isometries
+  - 04-wallpaper-groups
+  - 05-affine-geometry
+  - 06-conics-quadrics
+  - 07-spherical-geometry
+  - 08-projective-plane
+  - 09-projective-maps
+  - 10-hyperboloid
+  - 11-disc-half-plane
+  - 12-erlangen
+source: content/G2-classical-geometry/volume.yaml
+source_hash: "eb995516"
+translator: agent
+reviewed_by: ""
