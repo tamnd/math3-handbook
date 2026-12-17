@@ -84,7 +84,7 @@ For $z = 1/2$ and $w = i/2$, $|z - w|^2 = 1/2$ and $1 - |z|^2 = 1 - |w|^2 = 3/4$
 :::
 
 ::: check chk:pdh-disc
-1. Find the distance in $\mathbb{D}$ from $0$ to $1/2$ and from $0$ to $0.9$.
+1. Find the distance in $\mathbb{D}$ from $0$ to $0.9$ and from $0$ to $0.99$.
 2. Find the triple of the line of $\mathbb{D}$ with the normal $n = (\sqrt{2}, 0, 1)$, and its centre and radius.
 3. Give the isometry of $\mathbb{D}$ that keeps the orientation, maps $1/2$ to $0$ and fixes the point $1$ of the unit circle.
 :::

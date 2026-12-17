@@ -1554,6 +1554,8 @@ symbols:
     local:
       - meaning: a contrast of the group means, a combination sum c_i mu_i with sum c_i = 0
         scope: P2/11-analysis-of-variance
+      - meaning: the Cayley map z to i(1 + z)/(1 - z) from the disc to the upper half-plane
+        scope: G2/11-disc-half-plane
   # D1 Discrete Mathematics, Chapter 7
   - latex: '[x^n]'
     meaning: the coefficient of x^n in a formal power series, as [x^n] A(x)
@@ -1674,6 +1676,8 @@ symbols:
         meaning: the standard deviation of a list, with the divisor n
       - scope: S22/04-normal-curve
         meaning: the standard deviation of a normal curve
+      - scope: G2/11-disc-half-plane
+        meaning: the projection x to (x_1 + i x_2)/(1 + x_3) of the hyperboloid to the Poincaré disc
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -3590,6 +3594,19 @@ symbols:
   - latex: '\Pi(.)'
     meaning: the angle of parallelism Pi(d) at the distance d, with tan(Pi(d)/2) = e^{-d}
     concept: angle-of-parallelism
+    volume: G2
+  # G2 Classical Geometry, Chapter 11
+  - latex: '\iota_{.}'
+    meaning: the inversion in a generalized circle C, as \iota_C, or in the circle with the centre a and the radius r, as \iota_{a,r}
+    concept: inversion
+    volume: G2
+  - latex: '\mathbb{D}'
+    meaning: the Poincaré disc, the open unit disc |z| < 1 with the hyperbolic distance
+    concept: poincare-disc
+    volume: G2
+  - latex: '\mathbb{U}'
+    meaning: the upper half-plane Im z > 0 with the hyperbolic distance
+    concept: half-plane-model
     volume: G2
   # P2 Statistics, Chapter 8
   - latex: 'W^{+}'
