@@ -1,0 +1,12 @@
+key: amestoy1996
+type: article
+authors: [Patrick R. Amestoy, Timothy A. Davis, Iain S. Duff]
+title: An approximate minimum degree ordering algorithm
+journal: SIAM Journal on Matrix Analysis and Applications
+volume: 17
+number: 4
+year: 1996
+pages: 886-905
+doi: 10.1137/S0895479894278952
+open: false
+note: Approximate minimum degree (AMD), which works on the quotient graph and replaces each degree by an upper bound that is cheap to update.

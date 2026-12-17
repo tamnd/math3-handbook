@@ -1,0 +1,12 @@
+key: george1973
+type: article
+authors: [Alan George]
+title: Nested dissection of a regular finite element mesh
+journal: SIAM Journal on Numerical Analysis
+volume: 10
+number: 2
+year: 1973
+pages: 345-363
+doi: 10.1137/0710032
+open: false
+note: Orders the unknowns of a k by k mesh by separators taken recursively, numbered last, and shows that the factor then has of the order of k^2 log k nonzeros and costs of the order of k^3 operations.

@@ -1,0 +1,9 @@
+key: georgeliu1981
+type: book
+authors: [Alan George, Joseph W. H. Liu]
+title: Computer Solution of Large Sparse Positive Definite Systems
+publisher: Prentice-Hall
+year: 1981
+isbn: 0-13-165274-5
+open: false
+note: The first book on sparse Cholesky factorization: storage schemes, band and envelope methods with the reverse Cuthill-McKee order, minimum degree, and nested dissection for grids.

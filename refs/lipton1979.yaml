@@ -1,0 +1,12 @@
+key: lipton1979
+type: article
+authors: [Richard J. Lipton, Robert Endre Tarjan]
+title: A separator theorem for planar graphs
+journal: SIAM Journal on Applied Mathematics
+volume: 36
+number: 2
+year: 1979
+pages: 177-189
+doi: 10.1137/0136016
+open: false
+note: Every planar graph with n vertices has a set of at most 2 sqrt(2) sqrt(n) vertices whose removal leaves two parts of at most 2n/3 vertices each, with no edge between them, and such a set is found in linear time.

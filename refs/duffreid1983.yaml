@@ -1,0 +1,12 @@
+key: duffreid1983
+type: article
+authors: [I. S. Duff, J. K. Reid]
+title: The multifrontal solution of indefinite sparse symmetric linear equations
+journal: ACM Transactions on Mathematical Software
+volume: 9
+number: 3
+year: 1983
+pages: 302-325
+doi: 10.1145/356044.356047
+open: false
+note: The multifrontal method, which does sparse elimination as a sequence of dense frontal matrices along the elimination tree, with threshold pivoting for symmetric matrices that are not positive definite.

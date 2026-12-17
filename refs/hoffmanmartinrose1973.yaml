@@ -1,0 +1,12 @@
+key: hoffmanmartinrose1973
+type: article
+authors: [Alan J. Hoffman, Michael S. Martin, Donald J. Rose]
+title: Complexity bounds for regular finite difference and finite element grids
+journal: SIAM Journal on Numerical Analysis
+volume: 10
+number: 2
+year: 1973
+pages: 364-369
+doi: 10.1137/0710033
+open: false
+note: Proves that every order of elimination on the k by k grid needs at least a constant times k^3 operations, so that nested dissection is of the best order.

@@ -1,0 +1,11 @@
+key: cuthill1969
+type: inproceedings
+authors: [E. Cuthill, J. McKee]
+title: Reducing the bandwidth of sparse symmetric matrices
+booktitle: Proceedings of the 24th National Conference of the ACM
+publisher: Association for Computing Machinery
+year: 1969
+pages: 157-172
+doi: 10.1145/800195.805928
+open: false
+note: Numbers the vertices of the graph of a symmetric matrix level by level from a starting vertex of low degree, to make the bandwidth small; the reverse of this order is the reverse Cuthill-McKee order.

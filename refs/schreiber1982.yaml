@@ -1,0 +1,12 @@
+key: schreiber1982
+type: article
+authors: [Robert Schreiber]
+title: A new implementation of sparse Gaussian elimination
+journal: ACM Transactions on Mathematical Software
+volume: 8
+number: 3
+year: 1982
+pages: 256-276
+doi: 10.1145/356004.356006
+open: false
+note: Defines the elimination tree of a sparse symmetric matrix and uses it to organize the storage and the work of sparse Cholesky factorization.
