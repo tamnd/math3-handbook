@@ -1,0 +1,12 @@
+key: vanderpol1926
+type: article
+authors: [Balthasar van der Pol]
+title: "On \"relaxation-oscillations\""
+journal: "The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science"
+volume: 2
+number: 11
+year: 1926
+pages: 978-992
+doi: 10.1080/14786442608564127
+open: false
+note: Studies the equation of a triode oscillator, v'' - ε(1 - v²)v' + v = 0, and follows its periodic solution from nearly sinusoidal oscillations for small ε to relaxation oscillations for large ε, with slow phases and sudden jumps, and with a period proportional to ε.

@@ -5214,3 +5214,86 @@
   home: N4/11-phase-plane/07-phpl-dulac
   prerequisites: [divergence, greens-theorem, ode-orbit]
   mathlib: none
+
+# N4 Ordinary Differential Equations, Chapter 12
+- id: periodic-orbit
+  term:
+    en: periodic orbit
+    vi: quỹ đạo tuần hoàn
+  forms:
+    en: [periodic orbits, closed orbit, closed orbits]
+  home: N4/12-poincare-bendixson/01-pbt-cycles
+  prerequisites: [ode-orbit, ode-flow]
+  mathlib: Function.IsPeriodicPt
+- id: limit-cycle
+  term:
+    en: limit cycle
+    vi: chu trình giới hạn
+  forms:
+    en: [limit cycles]
+  home: N4/12-poincare-bendixson/01-pbt-cycles
+  prerequisites: [periodic-orbit]
+  mathlib: none
+- id: van-der-pol-equation
+  term:
+    en: van der Pol equation
+    vi: phương trình van der Pol
+  forms:
+    en: [van der Pol oscillator, van der Pol system]
+  home: N4/12-poincare-bendixson/01-pbt-cycles
+  prerequisites: [limit-cycle]
+  mathlib: none
+- id: omega-limit-set
+  term:
+    en: omega-limit set
+    vi: tập giới hạn omega
+  forms:
+    en: [omega-limit sets, ω-limit set, ω-limit sets]
+  home: N4/12-poincare-bendixson/02-pbt-limit-sets
+  prerequisites: [ode-flow, invariant-set]
+  mathlib: omegaLimit
+- id: alpha-limit-set
+  term:
+    en: alpha-limit set
+    vi: tập giới hạn alpha
+  forms:
+    en: [alpha-limit sets, α-limit set, α-limit sets]
+  home: N4/12-poincare-bendixson/02-pbt-limit-sets
+  prerequisites: [omega-limit-set]
+  mathlib: none
+- id: transversal-segment
+  term:
+    en: transversal
+    vi: đoạn cắt ngang
+  forms:
+    en: [transversals, transversal segment, transversal segments]
+  home: N4/12-poincare-bendixson/03-pbt-transversals
+  prerequisites: [ode-orbit, jordan-curve-theorem]
+  mathlib: none
+- id: trapping-region
+  term:
+    en: trapping region
+    vi: miền bẫy
+  forms:
+    en: [trapping regions]
+  home: N4/12-poincare-bendixson/05-pbt-trapping
+  prerequisites: [invariant-set, periodic-orbit]
+  mathlib: none
+- id: lienard-equation
+  term:
+    en: Liénard equation
+    vi: phương trình Liénard
+  forms:
+    en: [Liénard equations, Liénard system]
+  home: N4/12-poincare-bendixson/05-pbt-trapping
+  prerequisites: [van-der-pol-equation, limit-cycle]
+  mathlib: none
+- id: poincare-map
+  term:
+    en: Poincaré map
+    vi: ánh xạ Poincaré
+  forms:
+    en: [Poincaré maps, return map, first return map]
+  home: N4/12-poincare-bendixson/06-pbt-poincare-map
+  prerequisites: [transversal-segment, periodic-orbit, floquet-multiplier]
+  mathlib: none
