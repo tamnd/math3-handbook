@@ -22,7 +22,7 @@ A periodic orbit $\Gamma$ is a **limit cycle** if some neighbourhood of $\Gamma$
 
 ## A limit cycle in polar form
 
-The simplest limit cycles come from systems that are easy to write in polar coordinates $x = r \cos \theta$, $y = r \sin \theta$. Recall from Chapter 2 that along a solution with $r > 0$,
+The simplest limit cycles come from systems that are easy to write in polar coordinates $x = r \cos \theta$, $y = r \sin \theta$. Differentiating $r^2 = x^2 + y^2$ and $\tan \theta = y / x$ along a solution with $r > 0$ gives
 $$ r r' = x x' + y y' , \qquad r^2 \theta' = x y' - y x' . $$ {#eq:pbt-polar-rules}
 
 ::: example ex:pbt-polar (A circle that attracts)
@@ -51,11 +51,11 @@ which Chapter 11 met as @eq:phpl-van-der-pol. Its only equilibrium is $\mathbf{0
 
 The energy $E = \frac12 (x^2 + y^2)$ of the undamped oscillator explains the rest. Along solutions
 $$ \frac{d E}{dt} = x y + y \big( -x + \mu (1 - x^2) y \big) = \mu (1 - x^2) y^2 . $$
-In the strip $|x| < 1$ the friction feeds energy in, and outside it the friction takes energy out. A small orbit stays in the strip most of the time and grows; a large orbit spends most of its time outside the strip and shrinks. Between them we expect a closed orbit on which the gain and the loss balance over one turn. @fig:pbt-opening shows it for $\mu = 1$. Section 12.5 proves that it exists for every $\mu > 0$ (@prop:pbt-van-der-pol), and Section 12.6 states that it is unique and attracts all other orbits except $\mathbf{0}$.
+In the strip $|x| < 1$ the friction feeds energy in, and outside it the friction takes energy out. A small orbit stays in the strip most of the time and grows; a large orbit spends most of its time outside the strip and shrinks. Between them we expect a closed orbit on which the gain and the loss balance over one turn. @fig:pbt-opening shows it for $\mu = 1$. @sec:pbt-trapping proves that it exists for every $\mu > 0$ (@prop:pbt-van-der-pol), and @sec:pbt-poincare-map states that it is unique and attracts all other orbits except $\mathbf{0}$.
 
 For small $\mu$ the cycle is close to the circle of radius $2$, and its period is close to $2\pi$. A simple balance shows why. On the circle $x = R \cos t$, $y = -R \sin t$ the energy gained in one turn is
 $$ \int_0^{2\pi} \mu (1 - R^2 \cos^2 t) R^2 \sin^2 t \, dt = \mu \pi R^2 \Big( 1 - \frac{R^2}{4} \Big) , $$
-which vanishes for $R = 2$. The numbers bear this out: the cycle reaches $|x| = 2.0001$ for $\mu = 0.1$ and $|x| = 2.009$ for $\mu = 1$. For large $\mu$ the cycle changes shape, as Section 12.6 shows.
+which vanishes for $R = 2$. The numbers bear this out: the cycle reaches $|x| = 2.0001$ for $\mu = 0.1$ and $|x| = 2.009$ for $\mu = 1$. For large $\mu$ the cycle changes shape, as @sec:pbt-poincare-map shows.
 
 ::: check chk:pbt-cycles
 1. Find the periodic orbits of $r' = r (r^2 - 1)(4 - r^2)$, $\theta' = 1$, and say which attract.
