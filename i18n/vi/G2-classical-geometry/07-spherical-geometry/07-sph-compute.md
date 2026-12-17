@@ -1,7 +1,7 @@
 ---
 title: Giải tam giác cầu bằng máy tính
 source: content/G2-classical-geometry/07-spherical-geometry/07-sph-compute.md
-source_hash: ""
+source_hash: "2b5d5589"
 translator: agent
 reviewed_by: ""
 ---

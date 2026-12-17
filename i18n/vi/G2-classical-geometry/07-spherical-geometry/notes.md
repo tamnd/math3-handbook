@@ -1,14 +1,14 @@
 ---
 title: Ghi chú
 source: content/G2-classical-geometry/07-spherical-geometry/notes.md
-source_hash: ""
+source_hash: "6c432207"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Khoảng năm 225 trước Công nguyên, Archimedes chứng minh rằng diện tích của một mặt cầu bằng bốn lần diện tích của một đường tròn lớn [@heath1897]. Năm 1629, Albert Girard phát biểu rằng diện tích của một tam giác cầu bằng số dư góc của nó, dưới dạng tỉ lệ thức của @exr:sph-girard-invention [@girard1629].
+Khoảng năm 225 trước Công nguyên, Archimedes chứng minh rằng diện tích của một mặt cầu bằng bốn lần diện tích của một đường tròn lớn [@heath1897]. Năm 1629, Albert Girard phát biểu rằng diện tích của một tam giác cầu bằng số dư cầu của nó, dưới dạng tỉ lệ thức của @exr:sph-girard-invention [@girard1629].
 
 Năm 1758, Leonhard Euler phát biểu công thức $V - E + F = 2$ cho các khối đa diện [@euler1758]. Năm 1782, ông suy ra lượng giác cầu từ một vài nguyên lý đầu tiên [@euler1782]. Bài báo của ông cố định các chữ $a$, $b$, $c$ cho các cạnh và $A$, $B$, $C$ cho các góc đối diện. Năm 1794, Adrien-Marie Legendre đưa ra chứng minh công thức Euler bằng định lý Girard mà ta trình bày trong @thm:sph-legendre-euler [@legendre1794]. Năm 1871, Felix Klein nhận ra rằng mặt cầu với các điểm xuyên tâm đối được đồng nhất là một hình học trong đó hai đường thẳng luôn gặp nhau, và ông gọi nó là eliptic [@klein1871].
 

@@ -4,6 +4,6 @@ concepts: [great-circle, spherical-distance, antipodal-point, spherical-isometry
 figures: [g2-sph-opening, g2-sph-great-circles, g2-sph-reflections, g2-sph-polar, g2-sph-lune, g2-sph-girard, g2-sph-stereographic, g2-sph-elliptic, g2-sph-navigation]
 sources: [heath1897, girard1629, euler1758, euler1782, legendre1794, klein1871, vanbrummelen2013, needham2023, mathlib2026]
 source: content/G2-classical-geometry/07-spherical-geometry/chapter.yaml
-source_hash: ""
+source_hash: "634227f7"
 translator: agent
 reviewed_by: ""

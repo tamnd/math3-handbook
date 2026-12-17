@@ -1,7 +1,7 @@
 ---
 title: Các phép đẳng cự của mặt cầu
 source: content/G2-classical-geometry/07-spherical-geometry/02-sph-isometries.md
-source_hash: ""
+source_hash: "1ae407c5"
 translator: agent
 reviewed_by: ""
 ---

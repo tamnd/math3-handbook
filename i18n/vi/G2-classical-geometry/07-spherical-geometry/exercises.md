@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G2-classical-geometry/07-spherical-geometry/exercises.md
-source_hash: ""
+source_hash: "aa1b9e6d"
 translator: agent
 reviewed_by: ""
 ---

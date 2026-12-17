@@ -1,7 +1,7 @@
 ---
 title: Hình học cầu
 source: content/G2-classical-geometry/07-spherical-geometry/index.md
-source_hash: ""
+source_hash: "9f17d429"
 translator: agent
 reviewed_by: ""
 ---

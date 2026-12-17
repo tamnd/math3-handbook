@@ -1,7 +1,7 @@
 ---
 title: Diện tích
 source: content/G2-classical-geometry/07-spherical-geometry/04-sph-area.md
-source_hash: ""
+source_hash: "abc0645f"
 translator: agent
 reviewed_by: ""
 ---

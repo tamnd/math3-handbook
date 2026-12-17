@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G2-classical-geometry/07-spherical-geometry/solutions.md
-source_hash: ""
+source_hash: "bb9c9e2a"
 translator: agent
 reviewed_by: ""
 ---

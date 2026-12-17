@@ -1,7 +1,7 @@
 ---
 title: Phép chiếu nổi
 source: content/G2-classical-geometry/07-spherical-geometry/05-sph-stereographic.md
-source_hash: ""
+source_hash: "331ef4ed"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Mặt phẳng eliptic
 source: content/G2-classical-geometry/07-spherical-geometry/06-sph-elliptic.md
-source_hash: ""
+source_hash: "367600e9"
 translator: agent
 reviewed_by: ""
 ---

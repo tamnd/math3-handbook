@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/G2-classical-geometry/07-spherical-geometry/summary.md
-source_hash: ""
+source_hash: "c407b7c1"
 translator: agent
 reviewed_by: ""
 ---

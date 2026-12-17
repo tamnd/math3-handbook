@@ -1,7 +1,7 @@
 ---
 title: Lượng giác cầu
 source: content/G2-classical-geometry/07-spherical-geometry/03-sph-trigonometry.md
-source_hash: ""
+source_hash: "b6b7a0a3"
 translator: agent
 reviewed_by: ""
 ---

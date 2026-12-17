@@ -1,7 +1,7 @@
 ---
 title: Đường tròn lớn và khoảng cách
 source: content/G2-classical-geometry/07-spherical-geometry/01-sph-great-circles.md
-source_hash: ""
+source_hash: "40a336ec"
 translator: agent
 reviewed_by: ""
 ---
