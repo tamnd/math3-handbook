@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong một chiều, tại một điểm bất động hút không có cộng hưởng, và phép liên hợp với phần tuyến tính có một công thức. Koenigs tìm ra nó năm 1884 [@koenigs1884]: đi theo quỹ đạo của $x$ về phía điểm bất động và đổi tỉ lệ nó bằng các lũy thừa của nhân tử.
+Trong một chiều, một điểm bất động hút không có cộng hưởng nào, và phép liên hợp với phần tuyến tính có một công thức. Koenigs tìm ra nó năm 1884 [@koenigs1884]: đi theo quỹ đạo của $x$ về phía điểm bất động và đổi tỉ lệ nó bằng các lũy thừa của nhân tử.
 
 ::: theorem thm:hgr-koenigs (Tuyến tính hóa Koenigs)
 Cho $f$ là một ánh xạ $C^2$ gần $0$ trong $\mathbb{R}$ với $f(0) = 0$ và $f'(0) = \lambda$, trong đó $0 < |\lambda| < 1$. Khi đó trên một khoảng $[-r, r]$ nào đó, giới hạn
