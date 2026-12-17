@@ -1,0 +1,5 @@
+title: Finite fields
+budget: 28
+concepts: [finite-field, frobenius-automorphism, multiplicative-generator, discrete-logarithm-field, linear-feedback-shift-register]
+figures: [a5-ffld-opening, a5-ffld-f9, a5-ffld-cyclic, a5-ffld-lattices, a5-ffld-frobenius, a5-ffld-irreducible-count, a5-ffld-xq-factor, a5-ffld-lfsr, a5-ffld-lfsr-period, a5-ffld-aes]
+sources: [galois1830, moore1893, lidl1997, golomb1967, daemen2002, rabin1980fields, dummitfoote2004, mathlib2026]

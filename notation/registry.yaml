@@ -2144,6 +2144,9 @@ symbols:
     meaning: the field of the integers modulo a prime p
     concept: field
     volume: A2
+    local:
+      - scope: A5
+        meaning: the finite field with q elements, for a prime power q
   - latex: '\operatorname{char} .'
     meaning: the characteristic of a field
     concept: characteristic
@@ -3190,7 +3193,7 @@ symbols:
     concept: irreducible-count
     volume: A4
     local:
-      - scope: A5
+      - scope: A5/01-field-extensions
         meaning: the field norm of β, the determinant of multiplication by β
   # A4 Rings, Chapter 11
   - latex: 'L_{.}(.)'

@@ -1,0 +1,8 @@
+key: golomb1967
+type: book
+authors: [Solomon W. Golomb]
+title: Shift Register Sequences
+publisher: Holden-Day
+year: 1967
+open: false
+note: The classic account of linear feedback shift registers. It relates the period of a register to the order of x modulo its feedback polynomial, and studies the sequences of maximal period 2^n - 1 and their pseudorandom properties.

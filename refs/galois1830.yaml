@@ -1,0 +1,10 @@
+key: galois1830
+type: article
+authors: [Évariste Galois]
+title: Sur la théorie des nombres
+journal: Bulletin des sciences mathématiques, astronomiques, physiques et chimiques
+volume: 13
+year: 1830
+pages: 428-435
+open: false
+note: In French, printed in the Bulletin of Férussac in June 1830. Galois adjoins an "imaginary" root i of a congruence F(x) = 0 modulo p with F irreducible, computes with the p^n expressions a_0 + a_1 i + ... + a_(n-1) i^(n-1), and shows that they satisfy x^(p^n) = x. These are the finite fields.

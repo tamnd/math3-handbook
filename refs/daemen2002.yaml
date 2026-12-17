@@ -1,0 +1,9 @@
+key: daemen2002
+type: book
+authors: [Joan Daemen, Vincent Rijmen]
+title: "The Design of Rijndael: AES, the Advanced Encryption Standard"
+publisher: Springer
+year: 2002
+doi: 10.1007/978-3-662-04722-4
+open: false
+note: The designers' account of the cipher that became AES. Bytes are elements of F_256 = F_2[x]/(x^8 + x^4 + x^3 + x + 1), and the substitution box takes the inverse in this field and then an affine map over F_2.

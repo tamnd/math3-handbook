@@ -1,0 +1,12 @@
+key: moore1893
+type: article
+authors: [E. H. Moore]
+title: A doubly-infinite system of simple groups
+journal: Bulletin of the New York Mathematical Society
+volume: 3
+number: 3
+year: 1893
+pages: 73-78
+doi: 10.1090/S0002-9904-1893-00178-X
+open: true
+note: Read at the Chicago congress of 1893. In passing Moore proves that every finite field is a Galois field, of order p^n, and that there is one field of each such order up to isomorphism. He introduces the notation GF[p^n].

@@ -3914,3 +3914,47 @@
   home: A6/02-exact-sequences/07-exsq-homology
   prerequisites: [chain-complex, quotient-module]
   mathlib: HomologicalComplex.homology
+# A5 Galois Theory, Chapter 5: Finite fields.
+- id: finite-field
+  term:
+    en: finite field
+    vi: trường hữu hạn
+  forms:
+    en: [finite fields, Galois field, Galois fields]
+    vi: [trường Galois]
+  home: A5/05-finite-fields/01-ffld-order
+  prerequisites: [field, characteristic, extension-degree]
+  mathlib: GaloisField
+- id: multiplicative-generator
+  term:
+    en: generator of the multiplicative group
+    vi: phần tử sinh của nhóm nhân
+  forms:
+    en: [generators of the multiplicative group]
+  home: A5/05-finite-fields/03-ffld-cyclic
+  prerequisites: [finite-field, cyclic-group, order-of-element]
+- id: discrete-logarithm-field
+  term:
+    en: discrete logarithm in a finite field
+    vi: lôgarit rời rạc trong trường hữu hạn
+  forms:
+    en: [discrete logarithms in a finite field]
+  home: A5/05-finite-fields/03-ffld-cyclic
+  prerequisites: [multiplicative-generator]
+- id: frobenius-automorphism
+  term:
+    en: Frobenius automorphism
+    vi: tự đẳng cấu Frobenius
+  forms:
+    en: [Frobenius automorphisms]
+  home: A5/05-finite-fields/05-ffld-frobenius
+  prerequisites: [frobenius-map, finite-field]
+  mathlib: FiniteField.frobeniusAlgEquivOfAlgebraic
+- id: linear-feedback-shift-register
+  term:
+    en: linear feedback shift register
+    vi: thanh ghi dịch phản hồi tuyến tính
+  forms:
+    en: [linear feedback shift registers]
+  home: A5/05-finite-fields/07-ffld-lfsr
+  prerequisites: [finite-field, quotient-ring, order-of-element]
