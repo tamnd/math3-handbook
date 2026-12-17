@@ -1,0 +1,12 @@
+key: noether1929
+type: article
+authors: [Emmy Noether]
+title: Hyperkomplexe Größen und Darstellungstheorie
+journal: Mathematische Zeitschrift
+volume: 30
+number: 1
+year: 1929
+pages: 641-692
+doi: 10.1007/BF01187794
+open: false
+note: Treats a representation of an algebra as a module over it, so that the theory of representations becomes the theory of modules over rings that need not be commutative.

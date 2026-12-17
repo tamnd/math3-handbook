@@ -1,0 +1,12 @@
+key: gabriel1972
+type: article
+authors: [Peter Gabriel]
+title: Unzerlegbare Darstellungen I
+journal: Manuscripta Mathematica
+volume: 6
+number: 1
+year: 1972
+pages: 71-103
+doi: 10.1007/BF01298413
+open: false
+note: Introduces representations of quivers and proves that a connected quiver has finitely many indecomposable representations exactly when its graph is a Dynkin diagram of type A, D or E.

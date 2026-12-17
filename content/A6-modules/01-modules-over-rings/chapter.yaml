@@ -1,0 +1,5 @@
+title: Modules over a ring
+budget: 28
+concepts: [left-module, right-module, opposite-ring, bimodule, group-algebra, weyl-algebra, endomorphism-ring, quiver, quiver-representation, path-algebra, invariant-basis-number]
+figures: [a6-lmod-opening, a6-lmod-commuting-pair, a6-lmod-group-action, a6-lmod-rows-columns, a6-lmod-opposite, a6-lmod-endomorphism, a6-lmod-idempotent-summand, a6-lmod-quiver, a6-lmod-no-ibn]
+sources: [noether1929, hamilton1844, gabriel1972, lam1999, andersonfuller1992, mathlib2026]

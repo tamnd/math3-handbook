@@ -3945,3 +3945,35 @@ symbols:
     meaning: is undefined, said of the value of a partial function
     concept: partial-function
     volume: F5
+  - latex: '{}_RM'
+    meaning: a left R-module M
+    concept: left-module
+    volume: A6
+  - latex: 'V_A'
+    meaning: the k[x]-module of the matrix A
+    concept: left-module
+    volume: A6
+  - latex: 'A_1(k)'
+    meaning: the Weyl algebra over k
+    concept: weyl-algebra
+    volume: A6
+  - latex: 'M_R'
+    meaning: a right R-module M
+    concept: right-module
+    volume: A6
+  - latex: 'R^{\mathrm{op}}'
+    meaning: the opposite ring of R, with the product r * s = sr
+    concept: opposite-ring
+    volume: A6
+  - latex: '{}_RM_S'
+    meaning: an (R, S)-bimodule M
+    concept: bimodule
+    volume: A6
+  - latex: '\operatorname{End}_R(M)'
+    meaning: the ring of endomorphisms of M
+    concept: endomorphism-ring
+    volume: A6
+  - latex: 'kQ'
+    meaning: the path algebra of a quiver Q over k
+    concept: path-algebra
+    volume: A6

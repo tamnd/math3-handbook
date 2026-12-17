@@ -3665,3 +3665,94 @@
   home: A5/03-ruler-compass/06-rcc-polygons
   prerequisites: [prime]
   mathlib: Nat.fermatNumber
+- id: left-module
+  term:
+    en: left module
+    vi: môđun trái
+  forms:
+    en: [left modules, left R-module, left R-modules]
+    vi: [môđun trái trên R]
+  home: A6/01-modules-over-rings/02-lmod-left
+  prerequisites: [ring, module]
+  mathlib: Module
+- id: group-algebra
+  term:
+    en: group algebra
+    vi: đại số nhóm
+  forms:
+    en: [group algebras, group ring, group rings]
+  home: A6/01-modules-over-rings/02-lmod-left
+  prerequisites: [group, vector-space, ring]
+  mathlib: MonoidAlgebra
+- id: weyl-algebra
+  term:
+    en: Weyl algebra
+    vi: đại số Weyl
+  home: A6/01-modules-over-rings/02-lmod-left
+  prerequisites: [ring, polynomial-ring, derivative]
+- id: right-module
+  term:
+    en: right module
+    vi: môđun phải
+  forms:
+    en: [right modules, right R-module, right R-modules]
+  home: A6/01-modules-over-rings/03-lmod-right
+  prerequisites: [left-module]
+- id: opposite-ring
+  term:
+    en: opposite ring
+    vi: vành đối
+  forms:
+    en: [opposite rings]
+  home: A6/01-modules-over-rings/03-lmod-right
+  prerequisites: [ring]
+  mathlib: MulOpposite
+- id: bimodule
+  term:
+    en: bimodule
+    vi: song môđun
+  forms:
+    en: [bimodules]
+  home: A6/01-modules-over-rings/03-lmod-right
+  prerequisites: [left-module, right-module]
+- id: endomorphism-ring
+  term:
+    en: endomorphism ring
+    vi: vành tự đồng cấu
+  forms:
+    en: [endomorphism rings, ring of endomorphisms]
+  home: A6/01-modules-over-rings/05-lmod-endomorphisms
+  prerequisites: [module-homomorphism, ring]
+  mathlib: Module.End
+- id: quiver
+  term:
+    en: quiver
+    vi: quiver
+  forms:
+    en: [quivers]
+  home: A6/01-modules-over-rings/06-lmod-quivers
+  prerequisites: [directed-graph]
+  mathlib: Quiver
+- id: quiver-representation
+  term:
+    en: representation of a quiver
+    vi: biểu diễn của quiver
+  forms:
+    en: [representations of a quiver, quiver representation, quiver representations]
+  home: A6/01-modules-over-rings/06-lmod-quivers
+  prerequisites: [quiver, vector-space, linear-map]
+- id: path-algebra
+  term:
+    en: path algebra
+    vi: đại số đường đi
+  forms:
+    en: [path algebras]
+  home: A6/01-modules-over-rings/06-lmod-quivers
+  prerequisites: [quiver, ring]
+- id: invariant-basis-number
+  term:
+    en: invariant basis number
+    vi: số cơ sở bất biến
+  home: A6/01-modules-over-rings/07-lmod-free
+  prerequisites: [free-module, basis]
+  mathlib: InvariantBasisNumber
