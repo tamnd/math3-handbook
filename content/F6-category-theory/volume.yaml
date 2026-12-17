@@ -1,0 +1,22 @@
+code: F6
+title: Category Theory
+slug: category-theory
+level: undergraduate
+year: 3
+budget: 450
+prerequisites: [A4, G1]
+lean_lib: F6
+chapters:
+  - 01-categories
+  - 02-functors
+  - 03-equivalences
+  - 04-yoneda
+  - 05-limits
+  - 06-adjunctions
+  - 07-adjoint-functor-theorems
+  - 08-monads
+  - 09-abelian-categories
+  - 10-monoidal-closed
+  - 11-kan-extensions
+  - 12-sheaves
+  - 13-mathlib
