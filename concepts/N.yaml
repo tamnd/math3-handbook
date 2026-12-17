@@ -4987,3 +4987,77 @@
   home: N4/08-sturm-liouville/06-strm-expansion
   prerequisites: [sturm-liouville-problem, orthonormal, compact-operator]
   mathlib: none
+
+# N4 Ordinary Differential Equations, Chapter 11
+- id: separatrix
+  term:
+    en: separatrix
+    vi: đường phân lưu
+  forms:
+    en: [separatrices]
+  home: N4/11-phase-plane/01-phpl-portraits
+  prerequisites: [phase-portrait, saddle-equilibrium, ode-orbit]
+  mathlib: none
+- id: nullcline
+  term:
+    en: nullcline
+    vi: đường đẳng khuynh không
+  forms:
+    en: [nullclines]
+  home: N4/11-phase-plane/02-phpl-nullclines
+  prerequisites: [phase-portrait, equilibrium-point]
+  mathlib: none
+- id: conservative-system
+  term:
+    en: conservative system
+    vi: hệ bảo toàn
+  forms:
+    en: [conservative systems]
+  home: N4/11-phase-plane/03-phpl-conservative
+  prerequisites: [first-integral, phase-portrait]
+  mathlib: none
+- id: potential-energy-ode
+  term:
+    en: potential energy
+    vi: thế năng
+  forms:
+    en: [potential energies]
+  home: N4/11-phase-plane/03-phpl-conservative
+  prerequisites: [conservative-system]
+  mathlib: none
+- id: lotka-volterra-system
+  term:
+    en: Lotka-Volterra system
+    vi: hệ Lotka-Volterra
+  forms:
+    en: [Lotka-Volterra systems, Lotka-Volterra equations]
+  home: N4/11-phase-plane/04-phpl-lotka-volterra
+  prerequisites: [first-integral, nullcline]
+  mathlib: none
+- id: index-of-curve-ode
+  term:
+    en: index of a curve
+    vi: chỉ số của đường cong đối với trường
+  forms:
+    en: [indices of curves]
+  home: N4/11-phase-plane/05-phpl-index
+  prerequisites: [winding-number, phase-portrait]
+  mathlib: none
+- id: index-of-equilibrium
+  term:
+    en: index of an equilibrium
+    vi: chỉ số của điểm cân bằng
+  forms:
+    en: [indices of equilibria]
+  home: N4/11-phase-plane/06-phpl-equilibrium-index
+  prerequisites: [index-of-curve-ode, equilibrium-point]
+  mathlib: none
+- id: dulac-function
+  term:
+    en: Dulac function
+    vi: hàm Dulac
+  forms:
+    en: [Dulac functions]
+  home: N4/11-phase-plane/07-phpl-dulac
+  prerequisites: [divergence, greens-theorem, ode-orbit]
+  mathlib: none

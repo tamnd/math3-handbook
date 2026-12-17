@@ -1,0 +1,5 @@
+title: "The phase plane"
+budget: 30
+concepts: [separatrix, nullcline, conservative-system, potential-energy-ode, lotka-volterra-system, index-of-curve-ode, index-of-equilibrium, dulac-function]
+figures: [n4-phpl-opening, n4-phpl-duffing, n4-phpl-nullclines, n4-phpl-potential, n4-phpl-period, n4-phpl-lotka-volterra, n4-phpl-populations, n4-phpl-index-curve, n4-phpl-index-types, n4-phpl-index-sum, n4-phpl-dulac]
+sources: [poincare1881a, bendixson1901, dulac1937, lotka1925, volterra1926, hopf1935, strogatz2018, hirsch2013, teschl2012, mathlib2026]
