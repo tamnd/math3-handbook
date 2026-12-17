@@ -60,7 +60,7 @@ return c[0] + x*b1 - b2
 
 *Tích phân.* Từ $T_k(\cos \theta) = \cos k\theta$, ta tìm được $\int_{-1}^{1} T_k \, dx = 2/(1 - k^2)$ với $k$ chẵn và $0$ với $k$ lẻ. Vậy $\int_{-1}^{1} p_n \, dx = \sum_{k \text{ chẵn}} 2 c_k/(1 - k^2)$. Với $e^{x}$ và $n = 14$, điều này cho $2.350402387287603$, với sai số $4.4 \cdot 10^{-16}$. Đây là cầu phương Clenshaw-Curtis, chủ đề của một mục trong Chương 6.
 
-*Nghiệm.* Các không điểm thực của $f$ trong $[-1, 1]$ được xấp xỉ bởi các không điểm của $p_n$. Chúng là các giá trị riêng nằm trong $[-1, 1]$ của một ma trận $n \times n$ dựng từ các $c_k$, gọi là ma trận đồng hành Chebyshev (colleague matrix); Chương 9 tính giá trị riêng.
+*Nghiệm.* Các không điểm thực của $f$ trong $[-1, 1]$ được xấp xỉ bởi các không điểm của $p_n$. Chúng là các trị riêng nằm trong $[-1, 1]$ của một ma trận $n \times n$ dựng từ các $c_k$, gọi là ma trận đồng hành Chebyshev (colleague matrix); Chương 9 tính trị riêng.
 
 *Remez so với nội suy.* Thuật toán Remez tốn $O(n^3)$ phép toán ở mỗi bước cho hệ đầy, và nhiều hơn nữa cho việc tìm các điểm cực trị; đa thức nội suy tốn $O(n \log n)$ phép toán với FFT của Chương 5. Xấp xỉ tốt nhất đáng với chi phí của nó khi một đa thức được tính một lần và được dùng để tính giá trị hàng tỉ lần. Một ví dụ là thư viện toán học của một máy tính, nơi một cận đều cho sai số là một phần của đặc tả. Để tính toán với các hàm, đa thức nội suy là công cụ tốt hơn.
 

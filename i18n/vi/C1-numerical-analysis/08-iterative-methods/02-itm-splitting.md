@@ -34,7 +34,7 @@ $$ \lVert e_k \rVert \le C (\rho(G) + \varepsilon)^{k} \lVert e_0 \rVert \qquad 
 ::: proof
 Giả sử $\rho(G) < 1$, và cho $\varepsilon > 0$ với $\rho(G) + \varepsilon < 1$. Theo công thức Gelfand (@thm:man-gelfand), $\lVert G^{k} \rVert^{1/k} \to \rho(G)$, nên $\lVert G^{k} \rVert \le (\rho(G) + \varepsilon)^{k}$ với mọi $k$ lớn hơn một $k_0$ nào đó. Cho $C$ là số lớn nhất trong số 1 và các số $\lVert G^{k} \rVert / (\rho(G) + \varepsilon)^{k}$ với $k \le k_0$. Khi đó @eq:itm-error cho chặn trên, và $e_k \to 0$.
 
-Ngược lại, giả sử $\rho(G) \ge 1$. Cho $\lambda$ là một giá trị riêng với $\lvert \lambda \rvert \ge 1$ và $v = a + \mathrm{i} c$ là một vectơ riêng, với $a, c$ thực. Khi đó $G^{k} v = \lambda^{k} v$ không tiến đến 0. Vì $G^{k} v = G^{k} a + \mathrm{i}\, G^{k} c$ và $G$ thực, $G^{k} a$ hoặc $G^{k} c$ không tiến đến 0. Lấy $x_0 = x^{*} - a$ hoặc $x_0 = x^{*} - c$ để có một điểm xuất phát thực mà với nó $e_k$ không tiến đến 0.
+Ngược lại, giả sử $\rho(G) \ge 1$. Cho $\lambda$ là một trị riêng với $\lvert \lambda \rvert \ge 1$ và $v = a + \mathrm{i} c$ là một vectơ riêng, với $a, c$ thực. Khi đó $G^{k} v = \lambda^{k} v$ không tiến đến 0. Vì $G^{k} v = G^{k} a + \mathrm{i}\, G^{k} c$ và $G$ thực, $G^{k} a$ hoặc $G^{k} c$ không tiến đến 0. Lấy $x_0 = x^{*} - a$ hoặc $x_0 = x^{*} - c$ để có một điểm xuất phát thực mà với nó $e_k$ không tiến đến 0.
 :::
 
 Số $\rho(G)$ là [tốc độ tiệm cận]{.idx} của phép lặp: về lâu dài, mỗi bước nhân sai số với khoảng $\rho(G)$. Mỗi bước thu được khoảng $-\log_{10} \rho(G)$ chữ số thập phân, và $d$ chữ số cần khoảng
@@ -42,7 +42,7 @@ $$ k \approx \frac{d \ln 10}{-\ln \rho(G)} $$ {#eq:itm-steps}
 bước. Nếu $\rho(G) = 1 - \delta$ với $\delta$ nhỏ thì $-\ln \rho(G) \approx \delta$, và số bước khoảng $2.3 d / \delta$. Khoảng cách $\delta = 1 - \rho(G)$ là đại lượng mà ta đo trong các mục tiếp theo.
 
 ::: example ex:itm-richardson (Bước Richardson tốt nhất)
-Cho $A$ đối xứng xác định dương với các giá trị riêng $\lambda_1 \le \dots \le \lambda_n$. Các giá trị riêng của $G = I - \tau A$ là $1 - \tau\lambda_i$, nên
+Cho $A$ đối xứng xác định dương với các trị riêng $\lambda_1 \le \dots \le \lambda_n$. Các trị riêng của $G = I - \tau A$ là $1 - \tau\lambda_i$, nên
 $$ \rho(G) = \max(\lvert 1 - \tau\lambda_1 \rvert, \lvert 1 - \tau\lambda_n \rvert) . $$
 Khi $\tau$ tăng từ 0, số hạng thứ nhất giảm và số hạng thứ hai tăng. Phép lặp hội tụ với $0 < \tau < 2/\lambda_n$, và $\rho$ nhỏ nhất khi $1 - \tau\lambda_1 = \tau\lambda_n - 1$, tức là $\tau = 2/(\lambda_1 + \lambda_n)$. Khi đó
 $$ \rho(G) = \frac{\lambda_n - \lambda_1}{\lambda_n + \lambda_1} = \frac{\kappa - 1}{\kappa + 1} , \qquad \kappa = \frac{\lambda_n}{\lambda_1} . $$

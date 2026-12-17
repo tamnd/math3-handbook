@@ -33,7 +33,7 @@ $$ \widehat{a \circledast b}_k = \hat{a}_k \, \hat{b}_k, \qquad k = 0, \dots, N 
 $$ \widehat{a \circledast b}_k = \sum_{j} \sum_{m} a_m b_{(j - m) \bmod N} \, \omega^{-jk} = \sum_{m} a_m \omega^{-mk} \sum_{l} b_l \, \omega^{-lk} = \hat{a}_k \hat{b}_k . $$
 :::
 
-Kết quả này là **định lý tích chập**. Cùng với @prop:tgi-inverse, nó cho một thuật toán: biến đổi $a$ và $b$, nhân các biến đổi theo từng phần tử, rồi biến đổi ngược lại. Với $N = 2^{p}$, đó là ba FFT và $N$ tích, khoảng $\frac{3}{2} N \log_2 N + N$ phép nhân phức so với $N^{2}$ cho tổng. Theo ngôn ngữ ma trận, cơ sở Fourier chéo hóa mọi ma trận tuần hoàn, và $\hat{a}$ liệt kê các giá trị riêng của nó.
+Kết quả này là **định lý tích chập**. Cùng với @prop:tgi-inverse, nó cho một thuật toán: biến đổi $a$ và $b$, nhân các biến đổi theo từng phần tử, rồi biến đổi ngược lại. Với $N = 2^{p}$, đó là ba FFT và $N$ tích, khoảng $\frac{3}{2} N \log_2 N + N$ phép nhân phức so với $N^{2}$ cho tổng. Theo ngôn ngữ ma trận, cơ sở Fourier chéo hóa mọi ma trận tuần hoàn, và $\hat{a}$ liệt kê các trị riêng của nó.
 
 ## Tích chập tuyến tính bằng phép đệm số không
 

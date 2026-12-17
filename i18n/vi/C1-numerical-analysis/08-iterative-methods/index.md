@@ -20,7 +20,7 @@ Các chương trình nằm trong `examples/C1/iterative/`, và các chương tr�
 
 Học xong chương này, bạn có thể:
 
-- lập toán tử Laplace rời rạc trong một và hai chiều, tìm các giá trị riêng và vectơ riêng của nó, và ước lượng số điều kiện của nó;
+- lập toán tử Laplace rời rạc trong một và hai chiều, tìm các trị riêng và vectơ riêng của nó, và ước lượng số điều kiện của nó;
 - viết một phương pháp lặp dưới dạng một phép tách, và xác định sự hội tụ và tốc độ của nó từ bán kính phổ của ma trận lặp;
 - chạy các phương pháp Jacobi, Gauss-Seidel và SOR, chứng minh khi nào chúng hội tụ, và chọn tham số giảm dư cho bài toán mẫu;
 - giải thích phương pháp đường dốc nhất và phương pháp gradient liên hợp như các phương pháp cực tiểu hóa một hàm bậc hai, và chặn sai số của chúng bằng số điều kiện;

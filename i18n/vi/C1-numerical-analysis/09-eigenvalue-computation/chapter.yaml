@@ -1,4 +1,4 @@
-title: Một cái nhìn đầu tiên về tính toán giá trị riêng
+title: Một cái nhìn đầu tiên về tính toán trị riêng
 budget: 26
 concepts: [eigenvalue-condition-number, power-method, inverse-iteration, rayleigh-quotient-iteration, simultaneous-iteration, matrix-deflation, wilkinson-shift, sturm-sequence, jacobi-eigenvalue-method]
 figures: [c1-evc-opening, c1-evc-jordan, c1-evc-power, c1-evc-power-vectors, c1-evc-inverse, c1-evc-rqi, c1-evc-qr, c1-evc-sturm, c1-evc-jacobi, c1-evc-gauss-nodes]

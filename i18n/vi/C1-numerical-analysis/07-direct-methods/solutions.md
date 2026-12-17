@@ -181,7 +181,7 @@ $A^{\mathsf T} A = \epsilon^{2} I + \begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}
 :::
 
 ::: solution exr:dls-lauchli
-1. Ma trận toàn số một có các giá trị riêng 2 và 0, nên $A^{\mathsf T} A$ có $2 + \epsilon^{2}$ và $\epsilon^{2}$. Các giá trị kỳ dị của $A$ là căn bậc hai của chúng, và $\kappa_2(A) = \sqrt{2 + \epsilon^{2}}/\epsilon$.
+1. Ma trận toàn số một có các trị riêng 2 và 0, nên $A^{\mathsf T} A$ có $2 + \epsilon^{2}$ và $\epsilon^{2}$. Các giá trị kỳ dị của $A$ là căn bậc hai của chúng, và $\kappa_2(A) = \sqrt{2 + \epsilon^{2}}/\epsilon$.
 2. $A (1, 1)^{\mathsf T} = (2, \epsilon, \epsilon)^{\mathsf T} = b$.
 3. Với $\epsilon \le 2^{-27}$, $\epsilon^{2} \le 2^{-54} = u/2$, và $1 + \epsilon^{2}$ nằm không quá nửa đường từ 1 đến số dấu phẩy động kế tiếp, nên nó được làm tròn thành 1. $A^{\mathsf T} A$ được tính là ma trận toàn số một, ma trận này suy biến. Với $\epsilon = 10^{-6}$, $\kappa_2(A) \approx 1.4 \cdot 10^{6}$ và $\kappa_2(A)^{2} u \approx 2 \cdot 10^{12} \cdot 1.1 \cdot 10^{-16} \approx 2 \cdot 10^{-4}$. Nói cách khác, giá trị được lưu của $1 + \epsilon^{2}$ chỉ giữ khoảng 4 chữ số của $\epsilon^{2}$, và nghiệm phụ thuộc đúng vào các chữ số này.
 :::

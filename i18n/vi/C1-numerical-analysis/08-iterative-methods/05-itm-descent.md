@@ -26,7 +26,7 @@ $$ f(x^{*} + e) = \tfrac{1}{2} x^{*\mathsf T} A x^{*} + e^{\mathsf T} A x^{*} + 
 Gradient của $\frac{1}{2} x^{\mathsf T} A x$ là $Ax$ với $A$ đối xứng, và gradient của $b^{\mathsf T} x$ là $b$.
 :::
 
-Các tập mức của $f$ là các ellipsoid quanh $x^{*}$, với các trục dọc theo các vectơ riêng của $A$. Trục ứng với giá trị riêng $\lambda$ có độ dài tỉ lệ với $\lambda^{-1/2}$. Vậy tỉ số giữa trục dài nhất và trục ngắn nhất là $\sqrt{\kappa}$, trong đó $\kappa = \lambda_n/\lambda_1$ là số điều kiện.
+Các tập mức của $f$ là các ellipsoid quanh $x^{*}$, với các trục dọc theo các vectơ riêng của $A$. Trục ứng với trị riêng $\lambda$ có độ dài tỉ lệ với $\lambda^{-1/2}$. Vậy tỉ số giữa trục dài nhất và trục ngắn nhất là $\sqrt{\kappa}$, trong đó $\kappa = \lambda_n/\lambda_1$ là số điều kiện.
 
 Giả sử ta ở tại $x$ với phần dư $r$ và đi theo một hướng $p$. Hàm $\alpha \mapsto f(x + \alpha p)$ là một parabol, $f(x) - \alpha p^{\mathsf T} r + \frac{1}{2} \alpha^{2} p^{\mathsf T} A p$. Điểm cực tiểu của nó, [phép tìm kiếm theo đường chính xác]{.idx}, nằm tại
 $$ \alpha = \frac{p^{\mathsf T} r}{p^{\mathsf T} A p} , $$ {#eq:itm-line-search}
@@ -73,7 +73,7 @@ Vì $\lVert e_k \rVert_A^{2} = e_k^{\mathsf T} A e_k = r^{\mathsf T} A^{-1} r$, 
 $$ \lVert e_{k + 1} \rVert_A^{2} = \lVert e_k \rVert_A^{2} \left( 1 - \frac{(r^{\mathsf T} r)^{2}}{(r^{\mathsf T} A r)(r^{\mathsf T} A^{-1} r)} \right) . $$
 Phân số không đổi khi $r$ được nhân với một số, nên cho $\lVert r \rVert_2 = 1$. Ta cần [bất đẳng thức Kantorovich]{.idx} [@kantorovich1948]
 $$ (r^{\mathsf T} A r)(r^{\mathsf T} A^{-1} r) \le \frac{(\lambda_1 + \lambda_n)^{2}}{4 \lambda_1 \lambda_n} \qquad \text{với } \lVert r \rVert_2 = 1 . $$
-Với mọi giá trị riêng $\lambda$ của $A$, $(\lambda - \lambda_1)(\lambda - \lambda_n) \le 0$, và chia cho $\lambda$ được $\lambda + \lambda_1 \lambda_n / \lambda \le \lambda_1 + \lambda_n$. Viết $r = \sum_i c_i q_i$ theo các vectơ riêng trực chuẩn, với $\sum_i c_i^{2} = 1$. Khi đó
+Với mọi trị riêng $\lambda$ của $A$, $(\lambda - \lambda_1)(\lambda - \lambda_n) \le 0$, và chia cho $\lambda$ được $\lambda + \lambda_1 \lambda_n / \lambda \le \lambda_1 + \lambda_n$. Viết $r = \sum_i c_i q_i$ theo các vectơ riêng trực chuẩn, với $\sum_i c_i^{2} = 1$. Khi đó
 $$ r^{\mathsf T} A r + \lambda_1 \lambda_n \, r^{\mathsf T} A^{-1} r = \sum_i c_i^{2} \Bigl( \lambda_i + \frac{\lambda_1 \lambda_n}{\lambda_i} \Bigr) \le \lambda_1 + \lambda_n . $$
 Theo bất đẳng thức giữa trung bình cộng và trung bình nhân, vế trái ít nhất bằng $2 \bigl( \lambda_1 \lambda_n (r^{\mathsf T} A r)(r^{\mathsf T} A^{-1} r) \bigr)^{1/2}$. Bình phương rồi chia để được bất đẳng thức Kantorovich. Khi đó
 $$ 1 - \frac{4 \lambda_1 \lambda_n}{(\lambda_1 + \lambda_n)^{2}} = \frac{(\lambda_n - \lambda_1)^{2}}{(\lambda_n + \lambda_1)^{2}} = \Bigl( \frac{\kappa - 1}{\kappa + 1} \Bigr)^{2} . $$
@@ -84,7 +84,7 @@ Tốc độ này bằng tốc độ của phép lặp Richardson với bước c
 Vì sao chậm như vậy? Phép tìm kiếm theo đường chính xác làm cho phần dư mới trực giao với phần dư cũ, nên đường đi rẽ một góc vuông ở mỗi bước. Trong một thung lũng dài và hẹp, nó băng qua thung lũng hết lần này đến lần khác và tiến rất ít dọc theo thung lũng. @fig:itm-zigzag cho thấy điều này với $\kappa = 8$, từ một điểm xuất phát mà tại đó chặn của @thm:itm-descent-rate xảy ra dấu bằng ở mọi bước.
 
 ::: figure fig:itm-zigzag {fig=c1-itm-zigzag width=0.8}
-Các tập mức của $f$ với một ma trận $2 \times 2$ có các giá trị riêng 1 và 8, được quay $30^\circ$. Phương pháp đường dốc nhất (màu đen) bắt đầu ở góc dưới bên trái và rẽ một góc vuông ở mỗi bước; chuẩn A của sai số giảm đúng $7/9$ lần mỗi bước. Phương pháp gradient liên hợp (màu nhấn) bắt đầu tại cùng điểm đó và đến tâm $x^{*}$ sau hai bước.
+Các tập mức của $f$ với một ma trận $2 \times 2$ có các trị riêng 1 và 8, được quay $30^\circ$. Phương pháp đường dốc nhất (màu đen) bắt đầu ở góc dưới bên trái và rẽ một góc vuông ở mỗi bước; chuẩn A của sai số giảm đúng $7/9$ lần mỗi bước. Phương pháp gradient liên hợp (màu nhấn) bắt đầu tại cùng điểm đó và đến tâm $x^{*}$ sau hai bước.
 :::
 
 ::: pitfall pit:itm-descent-residual

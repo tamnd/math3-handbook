@@ -17,7 +17,7 @@ Cho $A = \begin{pmatrix} 4 & -1 & 0 \\ -1 & 4 & -1 \\ 0 & -1 & 4 \end{pmatrix}$ 
 ::: exercise exr:itm-laplacian-n3 {level=1}
 Cho $m = 3$, nên $h = \frac{1}{4}$.
 
-1. Viết $A_1$ và tính các giá trị riêng của nó từ @prop:itm-laplacian-eigen, với ba chữ số.
+1. Viết $A_1$ và tính các trị riêng của nó từ @prop:itm-laplacian-eigen, với ba chữ số.
 2. Kiểm tra trực tiếp rằng $(\sin\frac{\pi}{4}, \sin\frac{\pi}{2}, \sin\frac{3\pi}{4})^{\mathsf T}$ là một vectơ riêng.
 3. Tính $\kappa_2(A_1)$ và so sánh nó với $\cot^{2}(\pi/8)$ và với ước lượng $4/(\pi^{2} h^{2})$.
 :::
@@ -33,8 +33,8 @@ Cho $A = \begin{pmatrix} 3 & 1 \\ 1 & 2 \end{pmatrix}$ và $b = (1, 1)^{\mathsf 
 ::: exercise exr:itm-jacobi-spd-diverges {level=2}
 Cho $A$ là ma trận $3 \times 3$ có 1 trên đường chéo và số $a$ ở mọi phần tử còn lại.
 
-1. Tìm các giá trị riêng của $A$, và chứng minh rằng $A$ xác định dương đúng khi $-\frac{1}{2} < a < 1$.
-2. Tìm các giá trị riêng của $G_J$. Chứng minh rằng phép lặp Jacobi phân kỳ với một điểm xuất phát nào đó khi $\frac{1}{2} \le a < 1$, mặc dù $A$ xác định dương.
+1. Tìm các trị riêng của $A$, và chứng minh rằng $A$ xác định dương đúng khi $-\frac{1}{2} < a < 1$.
+2. Tìm các trị riêng của $G_J$. Chứng minh rằng phép lặp Jacobi phân kỳ với một điểm xuất phát nào đó khi $\frac{1}{2} \le a < 1$, mặc dù $A$ xác định dương.
 3. @prop:itm-gauss-seidel-spd nói gì về các ma trận này?
 :::
 
@@ -42,15 +42,15 @@ Cho $A$ là ma trận $3 \times 3$ có 1 trên đường chéo và số $a$ ở 
 Cho $A = \operatorname{tridiag}(-1, 2, -1)$ cấp 3.
 
 1. Tính tường minh $G_{GS} = (D - L)^{-1} U$.
-2. Tìm các giá trị riêng của nó, và so sánh chúng với bình phương các giá trị riêng $\cos(k\pi/4)$ của $G_J$.
-3. Vì sao giá trị riêng không của $G_J$ không cho giá trị riêng nào của $G_{GS}$ trong hệ thức của @prop:itm-model-rates, và hai giá trị riêng không của $G_{GS}$ đến từ đâu?
+2. Tìm các trị riêng của nó, và so sánh chúng với bình phương các trị riêng $\cos(k\pi/4)$ của $G_J$.
+3. Vì sao trị riêng không của $G_J$ không cho trị riêng nào của $G_{GS}$ trong hệ thức của @prop:itm-model-rates, và hai trị riêng không của $G_{GS}$ đến từ đâu?
 :::
 
 ::: exercise exr:itm-sor-two {level=2}
 Cho $A = \begin{pmatrix} 2 & -1 \\ -1 & 2 \end{pmatrix}$ và $\omega = 2$.
 
 1. Chứng minh rằng $G_2 = \begin{pmatrix} -1 & 1 \\ -1 & 0 \end{pmatrix}$.
-2. Tìm các giá trị riêng của nó và chứng minh rằng $G_2^{3} = I$.
+2. Tìm các trị riêng của nó và chứng minh rằng $G_2^{3} = I$.
 3. Mô tả SOR với $\omega = 2$ làm gì trên hệ này từ một điểm xuất phát $x_0 \ne x^{*}$, và liên hệ điều đó với @prop:itm-kahan-bound.
 :::
 
@@ -87,13 +87,13 @@ Cho $A$ chéo trội ngặt theo hàng, và $\gamma = \lVert G_J \rVert_\infty <
 ::: exercise exr:itm-sor-2x2 {level=3}
 Cho $A = \begin{pmatrix} 1 & -a \\ -a & 1 \end{pmatrix}$ với $0 < a < 1$.
 
-1. Chứng minh trực tiếp rằng các giá trị riêng $\lambda$ của $G_\omega$ thỏa mãn $(\lambda + \omega - 1)^{2} = \lambda \omega^{2} a^{2}$.
+1. Chứng minh trực tiếp rằng các trị riêng $\lambda$ của $G_\omega$ thỏa mãn $(\lambda + \omega - 1)^{2} = \lambda \omega^{2} a^{2}$.
 2. Tìm $\omega_{\mathrm{opt}}$ và $\rho(G_{\omega_{\mathrm{opt}}})$ như các hàm của $a$.
 3. Với $a = 0.99$, so sánh $\rho$ của Jacobi, Gauss-Seidel và SOR tối ưu, và số bước mỗi phương pháp cần cho tám chữ số.
 :::
 
 ::: exercise exr:itm-cg-cluster {level=3}
-Cho $A$ đối xứng xác định dương với mọi giá trị riêng nằm trong $[a, b]$, trừ $r$ giá trị riêng $\mu_1, \dots, \mu_r > b$.
+Cho $A$ đối xứng xác định dương với mọi trị riêng nằm trong $[a, b]$, trừ $r$ trị riêng $\mu_1, \dots, \mu_r > b$.
 
 1. Chứng minh rằng với $k \ge r$, sai số của phương pháp gradient liên hợp thỏa mãn
 $$ \lVert e_k \rVert_A \le 2 \left( \frac{\sqrt{b/a} - 1}{\sqrt{b/a} + 1} \right)^{k - r} \lVert e_0 \rVert_A . $$
@@ -106,7 +106,7 @@ Tích Kronecker của $B$ (cỡ $p \times p$) và $C$ (cỡ $q \times q$) là ma
 
 1. Chứng minh rằng theo thứ tự từng hàng, $A_2 = I \otimes A_1 + A_1 \otimes I$, trong đó $I$ là ma trận đơn vị cấp $m$.
 2. Chứng minh rằng $(B \otimes C)(v \otimes w) = (Bv) \otimes (Cw)$, và dùng nó để suy ra phần 2 của @prop:itm-laplacian-eigen.
-3. Viết toán tử Laplace rời rạc ba chiều theo cùng cách đó, và tìm các giá trị riêng và số điều kiện của nó.
+3. Viết toán tử Laplace rời rạc ba chiều theo cùng cách đó, và tìm các trị riêng và số điều kiện của nó.
 :::
 
 ::: exercise exr:itm-young {level=4 source=young1954}

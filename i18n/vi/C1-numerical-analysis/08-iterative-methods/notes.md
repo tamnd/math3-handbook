@@ -16,7 +16,7 @@ L. V. Kantorovich [@kantorovich1948] chứng minh bất đẳng thức của ôn
 
 ## Đi tiếp từ đây
 
-Bài toán mẫu trở lại trong tập về phương trình đạo hàm riêng, với các phương pháp đa lưới, giải nó với khối lượng $O(n)$, và với phép phân rã miền, chia lưới cho nhiều bộ xử lý. Tập C3, Đại số tuyến tính số, trình bày đầy đủ các phương pháp Krylov: GMRES và sự hội tụ của nó với các ma trận không chuẩn tắc, họ phương pháp gradient song liên hợp, MINRES, quá trình Lanczos, và phép phân tích các bộ tiền điều kiện. Chương 9 dùng cùng các không gian Krylov để tìm giá trị riêng, và Chương 12 giải các hệ tuyến tính của các phương pháp ẩn, với chúng các phương pháp Krylov có tiền điều kiện là lựa chọn tiêu chuẩn khi các hệ lớn.
+Bài toán mẫu trở lại trong tập về phương trình đạo hàm riêng, với các phương pháp đa lưới, giải nó với khối lượng $O(n)$, và với phép phân rã miền, chia lưới cho nhiều bộ xử lý. Tập C3, Đại số tuyến tính số, trình bày đầy đủ các phương pháp Krylov: GMRES và sự hội tụ của nó với các ma trận không chuẩn tắc, họ phương pháp gradient song liên hợp, MINRES, quá trình Lanczos, và phép phân tích các bộ tiền điều kiện. Chương 9 dùng cùng các không gian Krylov để tìm trị riêng, và Chương 12 giải các hệ tuyến tính của các phương pháp ẩn, với chúng các phương pháp Krylov có tiền điều kiện là lựa chọn tiêu chuẩn khi các hệ lớn.
 
 ## Sách khác
 

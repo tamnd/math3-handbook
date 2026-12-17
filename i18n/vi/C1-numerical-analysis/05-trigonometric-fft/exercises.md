@@ -102,7 +102,7 @@ Cho $D$ là ma trận đạo hàm phổ của @prop:tgi-spectral-derivative vớ
 
 1. $D$ là ma trận thực;
 2. $D$ phản đối xứng, $D^{\mathsf T} = -D$;
-3. các giá trị riêng của $D$ là $ik$ với $\lvert k \rvert < N/2$ và $0$, và $D$ có hạng $N - 2$.
+3. các trị riêng của $D$ là $ik$ với $\lvert k \rvert < N/2$ và $0$, và $D$ có hạng $N - 2$.
 :::
 
 ::: exercise exr:tgi-gauss {level=4 source=heideman1984}

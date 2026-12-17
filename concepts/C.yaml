@@ -634,10 +634,10 @@
 - id: eigenvalue-condition-number
   term:
     en: condition number of an eigenvalue
-    vi: số điều kiện của giá trị riêng
+    vi: số điều kiện của trị riêng
   forms:
     en: [eigenvalue condition number, condition number of the eigenvalue]
-    vi: [số điều kiện của một giá trị riêng]
+    vi: [số điều kiện của một trị riêng]
   home: C1/09-eigenvalue-computation/01-evc-conditioning
   prerequisites: [eigenvalue, condition-number]
 - id: power-method
@@ -696,7 +696,7 @@
 - id: jacobi-eigenvalue-method
   term:
     en: Jacobi eigenvalue method
-    vi: phương pháp Jacobi tìm giá trị riêng
+    vi: phương pháp Jacobi tìm trị riêng
   home: C1/09-eigenvalue-computation/05-evc-sturm
   prerequisites: [eigenvalue]
 # Chapter 10 One-step methods for ODEs: Euler and Runge-Kutta

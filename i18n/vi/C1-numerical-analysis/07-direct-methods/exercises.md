@@ -85,7 +85,7 @@ Cho $A$ là ma trận mũi tên cấp $n$ với các phần tử khác không tr
 
 ::: exercise exr:dls-lauchli {level=3}
 Cho $A$ là ma trận Läuchli của @sec:dls-least-squares với $\epsilon > 0$.
-1. Tìm các giá trị riêng của $A^{\mathsf T} A$, và chứng minh rằng $\kappa_2(A) = \sqrt{2 + \epsilon^{2}}/\epsilon$.
+1. Tìm các trị riêng của $A^{\mathsf T} A$, và chứng minh rằng $\kappa_2(A) = \sqrt{2 + \epsilon^{2}}/\epsilon$.
 2. Chứng minh rằng $Ax = b$ với $b = (2, \epsilon, \epsilon)^{\mathsf T}$ có nghiệm chính xác $x = (1, 1)^{\mathsf T}$ với phần dư bằng không.
 3. Chứng minh rằng $A^{\mathsf T} A$ được tính là suy biến với $\epsilon \le 2^{-27}$, và với $\epsilon = 10^{-6}$ thì có thể chờ đợi hệ phương trình chuẩn chỉ cho khoảng 4 chữ số đúng.
 :::

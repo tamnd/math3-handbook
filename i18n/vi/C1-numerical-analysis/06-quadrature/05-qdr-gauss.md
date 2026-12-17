@@ -107,16 +107,16 @@ return x, w
 Phép thử Go kiểm tra các nút với $n = 5$ so với các bảng đến $10^{-15}$. Với các hàm trọng tổng quát, hệ thức truy hồi ba số hạng cho một phương pháp gọn hơn.
 
 ::: proposition prop:qdr-golub-welsch (Golub-Welsch)
-Cho các đa thức trực giao monic thỏa mãn @eq:bap-three-term với các số $\alpha_k$ và $\beta_k > 0$, và cho $J_n$ là ma trận ba đường chéo đối xứng với đường chéo $\alpha_0, \dots, \alpha_{n - 1}$ và các phần tử ngoài đường chéo $\sqrt{\beta_1}, \dots, \sqrt{\beta_{n - 1}}$. Khi đó các nút của công thức Gauss với $n$ nút là các giá trị riêng của $J_n$. Nếu $v^{(j)}$ là một vectơ riêng đơn vị ứng với $x_j$ thì trọng số là $w_j = \bigl( \int \omega \bigr) (v^{(j)}_1)^{2}$.
+Cho các đa thức trực giao monic thỏa mãn @eq:bap-three-term với các số $\alpha_k$ và $\beta_k > 0$, và cho $J_n$ là ma trận ba đường chéo đối xứng với đường chéo $\alpha_0, \dots, \alpha_{n - 1}$ và các phần tử ngoài đường chéo $\sqrt{\beta_1}, \dots, \sqrt{\beta_{n - 1}}$. Khi đó các nút của công thức Gauss với $n$ nút là các trị riêng của $J_n$. Nếu $v^{(j)}$ là một vectơ riêng đơn vị ứng với $x_j$ thì trọng số là $w_j = \bigl( \int \omega \bigr) (v^{(j)}_1)^{2}$.
 :::
 
 ::: proof
 Ta chứng minh khẳng định về các nút; @exr:qdr-golub-welsch-weights chứng minh khẳng định về các trọng số. Cho $\pi_k = p_k/\lVert p_k \rVert$ là các đa thức trực chuẩn. Từ @eq:bap-three-term và $\lVert p_k \rVert^{2} = \beta_k \lVert p_{k - 1} \rVert^{2}$,
 $$ x \pi_k(x) = \sqrt{\beta_{k + 1}} \, \pi_{k + 1}(x) + \alpha_k \pi_k(x) + \sqrt{\beta_k} \, \pi_{k - 1}(x) , $$
-với $\pi_{-1} = 0$. Với $k = 0, \dots, n - 1$, các phương trình này nói rằng $x \pi(x) = J_n \pi(x) + \sqrt{\beta_n} \, \pi_n(x) e_n$, trong đó $\pi(x) = (\pi_0(x), \dots, \pi_{n - 1}(x))^{T}$. Tại một không điểm $x_j$ của $\pi_n$, số hạng cuối mất đi, và $J_n \pi(x_j) = x_j \pi(x_j)$. Vectơ $\pi(x_j)$ khác không, vì phần tử đầu tiên của nó là hằng số $\pi_0 \ne 0$. Vậy mỗi nút trong $n$ nút phân biệt là một giá trị riêng của ma trận $n \times n$ $J_n$, và đó là tất cả các giá trị riêng của nó.
+với $\pi_{-1} = 0$. Với $k = 0, \dots, n - 1$, các phương trình này nói rằng $x \pi(x) = J_n \pi(x) + \sqrt{\beta_n} \, \pi_n(x) e_n$, trong đó $\pi(x) = (\pi_0(x), \dots, \pi_{n - 1}(x))^{T}$. Tại một không điểm $x_j$ của $\pi_n$, số hạng cuối mất đi, và $J_n \pi(x_j) = x_j \pi(x_j)$. Vectơ $\pi(x_j)$ khác không, vì phần tử đầu tiên của nó là hằng số $\pi_0 \ne 0$. Vậy mỗi nút trong $n$ nút phân biệt là một trị riêng của ma trận $n \times n$ $J_n$, và đó là tất cả các trị riêng của nó.
 :::
 
-Với Legendre, $\alpha_k = 0$ và $\beta_k = k^{2}/(4k^{2} - 1)$, nên với $n = 2$, ma trận có các phần tử $0$ và $1/\sqrt{3}$, và các giá trị riêng của nó là $\pm 1/\sqrt{3}$. Bài toán giá trị riêng ba đường chéo đối xứng tốn $O(n^{2})$ phép toán với các phương pháp của Chương 9, và nó dùng được cho mọi hàm trọng có hệ thức truy hồi đã biết.
+Với Legendre, $\alpha_k = 0$ và $\beta_k = k^{2}/(4k^{2} - 1)$, nên với $n = 2$, ma trận có các phần tử $0$ và $1/\sqrt{3}$, và các trị riêng của nó là $\pm 1/\sqrt{3}$. Bài toán trị riêng ba đường chéo đối xứng tốn $O(n^{2})$ phép toán với các phương pháp của Chương 9, và nó dùng được cho mọi hàm trọng có hệ thức truy hồi đã biết.
 
 Một phản ví dụ cho định lý hội tụ: $f(x) = x^{-1/2} \cos x$ trên $[0, 1]$ không liên tục tại 0, và Gauss-Legendre chỉ hội tụ như $1/n$ (@fig:qdr-singular). Phép đổi biến $x = t^{2}$ cho $\int_0^1 2 \cos t^{2} \, dt$, và khi đó 8 nút cho 14 chữ số.
 
@@ -131,5 +131,5 @@ Các công thức Gauss với $n$ và $2n$ nút không có điểm chung nào, c
 ::: check chk:qdr-gauss
 1. Chuyển công thức Gauss-Legendre từ $[-1, 1]$ sang $[a, b]$: các nút và các trọng số là gì?
 2. Vì sao các nút của một công thức Gauss phải nằm bên trong $(a, b)$, và vì sao điều này quan trọng với $f(x) = x^{-1/2} \cos x$?
-3. Tìm các giá trị riêng của ma trận Jacobi cho Legendre với $n = 3$, dùng $\beta_1 = \frac{1}{3}$ và $\beta_2 = \frac{4}{15}$.
+3. Tìm các trị riêng của ma trận Jacobi cho Legendre với $n = 3$, dùng $\beta_1 = \frac{1}{3}$ và $\beta_2 = \frac{4}{15}$.
 :::

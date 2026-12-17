@@ -17,11 +17,11 @@ reviewed_by: ""
 ::: answer chk:evc-power
 1. Tỉ số là $3.9/4 = 0.975$, nên một chữ số cần $\ln 10 / (-\ln 0.975) \approx 91$ bước.
 2. $\tan \theta_{10} \le 2^{-10} \approx 10^{-3}$, nên góc nhỏ hơn $10^{-3}$ radian.
-3. Các giá trị riêng của nó là $\pm i$, có cùng độ lớn, nên không có giá trị riêng trội. Mỗi bước quay vectơ một góc $90°$, và hướng không bao giờ ổn định.
+3. Các trị riêng của nó là $\pm i$, có cùng độ lớn, nên không có trị riêng trội. Mỗi bước quay vectơ một góc $90°$, và hướng không bao giờ ổn định.
 :::
 
 ::: answer chk:evc-inverse
-1. Vectơ riêng của 2, giá trị riêng gần nhất. Giá trị gần thứ nhì là 1, nên tốc độ là $0.2/1.2 = \frac{1}{6}$.
+1. Vectơ riêng của 2, trị riêng gần nhất. Giá trị gần thứ nhì là 1, nên tốc độ là $0.2/1.2 = \frac{1}{6}$.
 2. Sai số lớn của phép giải nằm theo vectơ riêng cần tìm, nên nó thay đổi độ dài của vectơ chứ không thay đổi hướng. Tính ổn định ngược làm cho bước tính được là một bước chính xác với một ma trận gần đó.
 3. $M \tan^{2} \theta_0 = 10^{-3} < 1$, nên $\tan \theta_1 \le 10 \cdot 10^{-6} = 10^{-5}$ và $\tan \theta_2 \le 10 \cdot 10^{-15} = 10^{-14}$.
 :::
@@ -29,11 +29,11 @@ reviewed_by: ""
 ::: answer chk:evc-qr
 1. Từ $A_{k - 1} = Q_k R_k$ ta có $R_k = Q_k^{\mathsf T} A_{k - 1}$, nên $A_k = R_k Q_k = Q_k^{\mathsf T} A_{k - 1} Q_k$.
 2. Các tỉ số $4/8$, $2/4$ và $1/2$ đều bằng $\frac{1}{2}$, nên mỗi phần tử dưới đường chéo giảm một nửa sau mỗi bước.
-3. Ở đây $\delta = 0$, nên $s = 2 - 1 = 1$. Khối có các giá trị riêng 1 và 3, cả hai cách $d = 2$ một khoảng bằng 1, và quy ước $\operatorname{sign}(0) = 1$ chọn 1.
+3. Ở đây $\delta = 0$, nên $s = 2 - 1 = 1$. Khối có các trị riêng 1 và 3, cả hai cách $d = 2$ một khoảng bằng 1, và quy ước $\operatorname{sign}(0) = 1$ chọn 1.
 :::
 
 ::: answer chk:evc-sturm
-1. $d_1 = 1$, $d_2 = -2 - 1 = -3$ và $d_3 = 1 + \frac{1}{3} = \frac{4}{3}$. Có một phần tử trụ âm, nên có một giá trị riêng âm.
+1. $d_1 = 1$, $d_2 = -2 - 1 = -3$ và $d_3 = 1 + \frac{1}{3} = \frac{4}{3}$. Có một phần tử trụ âm, nên có một trị riêng âm.
 2. Ta cần $8 \cdot 2^{-m} \le 10^{-10}$, tức là $2^{m} \ge 8 \cdot 10^{10}$, nên cần $m = 37$ bước.
 3. $6 - 2 \cdot 2 = 2$.
 :::
@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:evc-uses
 1. $C = \begin{pmatrix} 0 & -2 \\ 1 & 3 \end{pmatrix}$, và $(1, 2) C = (2, 4) = 2 \, (1, 2)$, ứng với nghiệm 2.
 2. Một $E$ tổng quát phá hủy dạng đồng hành. Đa thức đặc trưng của $C + E$ có các hệ số thay đổi một lượng bằng $\lVert E \rVert$ nhân với các thừa số có thể lớn, nên một $E$ nhỏ không lập tức là một thay đổi tương đối nhỏ trong mỗi hệ số.
-3. Các giá trị riêng là $\pm 1/\sqrt{3}$, với các vectơ riêng đơn vị $(1, \pm 1)^{\mathsf T}/\sqrt{2}$. Cả hai trọng số bằng $2 \cdot \frac{1}{2} = 1$.
+3. Các trị riêng là $\pm 1/\sqrt{3}$, với các vectơ riêng đơn vị $(1, \pm 1)^{\mathsf T}/\sqrt{2}$. Cả hai trọng số bằng $2 \cdot \frac{1}{2} = 1$.
 :::
 
 ## Bài tập
@@ -60,8 +60,8 @@ reviewed_by: ""
 
 ::: solution exr:evc-sturm-3x3
 1. Tại $x = 0$: $d = (2, \frac{3}{2}, \frac{4}{3})$ và $\nu = 0$. Tại $1.5$: $(\frac{1}{2}, -\frac{3}{2}, \frac{7}{6})$ và $\nu = 1$. Tại $2.5$: $(-\frac{1}{2}, \frac{3}{2}, -\frac{7}{6})$ và $\nu = 2$. Tại $4$: $(-2, -\frac{3}{2}, -\frac{4}{3})$ và $\nu = 3$.
-2. Mỗi khoảng $(0, 1.5)$, $(1.5, 2.5)$ và $(2.5, 4)$ chứa một giá trị riêng: $0.586$, $2$ và $3.414$.
-3. Tại $x = 1$, $d_1 = 1$ và $d_2 = 1 - 1 = 0$. Điểm 1 là một giá trị riêng của khối đầu $T_2$, nên $q_2(1) = 0$ và @thm:evc-sturm-count không áp dụng được.
+2. Mỗi khoảng $(0, 1.5)$, $(1.5, 2.5)$ và $(2.5, 4)$ chứa một trị riêng: $0.586$, $2$ và $3.414$.
+3. Tại $x = 1$, $d_1 = 1$ và $d_2 = 1 - 1 = 0$. Điểm 1 là một trị riêng của khối đầu $T_2$, nên $q_2(1) = 0$ và @thm:evc-sturm-count không áp dụng được.
 :::
 
 ::: solution exr:evc-companion-cubic
@@ -72,8 +72,8 @@ reviewed_by: ""
 
 ::: solution exr:evc-condition-triangular
 1. $x = (1, 0)^{\mathsf T}$ và $y = (\delta, -1)^{\mathsf T}$, nên $y^{\mathsf T} x = \delta$ và $\kappa = \sqrt{1 + \delta^{2}}/\delta \approx 1000$.
-2. Các giá trị riêng là $1 + \frac{\delta}{2} \pm \sqrt{\delta^{2}/4 + \varepsilon}$. Với $E = \varepsilon e_2 e_1^{\mathsf T}$, @eq:evc-first-order cho thay đổi $y^{\mathsf T} E x / y^{\mathsf T} x = -\varepsilon/\delta$.
-3. Với $\varepsilon = 10^{-8}$, thay đổi chính xác là $-9.90 \cdot 10^{-6}$ so với $-10^{-5}$. Với $\varepsilon = 10^{-5}$, nó là $-2.70 \cdot 10^{-3}$ so với $-10^{-2}$. Khai triển của căn bậc hai chỉ đúng với $\varepsilon$ nhỏ so với $\delta^{2}/4 = 2.5 \cdot 10^{-7}$; vượt quá mức đó, hai giá trị riêng tương tác với nhau, và lý thuyết bậc một không nói được gì.
+2. Các trị riêng là $1 + \frac{\delta}{2} \pm \sqrt{\delta^{2}/4 + \varepsilon}$. Với $E = \varepsilon e_2 e_1^{\mathsf T}$, @eq:evc-first-order cho thay đổi $y^{\mathsf T} E x / y^{\mathsf T} x = -\varepsilon/\delta$.
+3. Với $\varepsilon = 10^{-8}$, thay đổi chính xác là $-9.90 \cdot 10^{-6}$ so với $-10^{-5}$. Với $\varepsilon = 10^{-5}$, nó là $-2.70 \cdot 10^{-3}$ so với $-10^{-2}$. Khai triển của căn bậc hai chỉ đúng với $\varepsilon$ nhỏ so với $\delta^{2}/4 = 2.5 \cdot 10^{-7}$; vượt quá mức đó, hai trị riêng tương tác với nhau, và lý thuyết bậc một không nói được gì.
 :::
 
 ::: solution exr:evc-inverse-exact
@@ -85,7 +85,7 @@ reviewed_by: ""
 ::: solution exr:evc-power-opposite
 1. $x_k$ là một bội của $(1, (-1)^{k}, 2^{-k})^{\mathsf T}$. Các vectơ lặp chẵn tiến đến $(1, 1, 0)^{\mathsf T}/\sqrt{2}$ và các vectơ lặp lẻ tiến đến $(1, -1, 0)^{\mathsf T}/\sqrt{2}$. Không vectơ nào là vectơ riêng, vì $A$ biến vectơ này thành vectơ kia.
 2. $R(x_k) = (1 - 1 + \frac{1}{2} 4^{-k}) / (2 + 4^{-k}) \to 0$.
-3. $A + I = \operatorname{diag}(2, 0, \frac{3}{2})$. Phương pháp lũy thừa tìm $e_1$ và giá trị riêng 2, tức là giá trị riêng 1 của $A$, với tốc độ $\frac{3}{4}$.
+3. $A + I = \operatorname{diag}(2, 0, \frac{3}{2})$. Phương pháp lũy thừa tìm $e_1$ và trị riêng 2, tức là trị riêng 1 của $A$, với tốc độ $\frac{3}{4}$.
 :::
 
 ::: solution exr:evc-jacobi-rotation
@@ -96,14 +96,14 @@ reviewed_by: ""
 
 ::: solution exr:evc-qr-by-hand
 1. $R = Q^{\mathsf T} A = \frac{1}{\sqrt{5}} \begin{pmatrix} 5 & 4 \\ 0 & 3 \end{pmatrix}$ và $A_1 = RQ = \begin{pmatrix} 2.8 & 0.6 \\ 0.6 & 1.2 \end{pmatrix}$.
-2. Phép dịch Rayleigh là $h_{22} = 2$, và $A - 2I$ là ma trận của @ex:evc-qr-stall, nên bước này trả lại $A$. Phép dịch Wilkinson là $1$, một giá trị riêng, và một bước cho $\operatorname{diag}(3, 1)$ sai khác sai số làm tròn.
+2. Phép dịch Rayleigh là $h_{22} = 2$, và $A - 2I$ là ma trận của @ex:evc-qr-stall, nên bước này trả lại $A$. Phép dịch Wilkinson là $1$, một trị riêng, và một bước cho $\operatorname{diag}(3, 1)$ sai khác sai số làm tròn.
 3. Bước này cho phần tử $0.105$. Tang của góc của cột cuối giảm từ 1 xuống $0.1/1.9 \approx 0.053$, như @prop:evc-inverse-rate nói, và phần tử bằng $2 \sin\theta \cos\theta$ (@exr:evc-qr-two), đi từ 1 xuống $0.105$.
 :::
 
 ::: solution exr:evc-jordan-3
-1. $x^{3} - \varepsilon$, nên các giá trị riêng là $\varepsilon^{1/3}$ nhân với ba căn bậc ba của 1.
+1. $x^{3} - \varepsilon$, nên các trị riêng là $\varepsilon^{1/3}$ nhân với ba căn bậc ba của 1.
 2. Chúng có độ lớn $10^{-3}$, và cận là $(3 \cdot 10^{-9})^{1/3} \approx 1.44 \cdot 10^{-3}$.
-3. Bây giờ đa thức đặc trưng là $x(x^{2} - \varepsilon)$, nên các giá trị riêng là $0$ và $\pm \sqrt{\varepsilon} \approx \pm 3.2 \cdot 10^{-5}$. Phần tử ở góc là vị trí tệ nhất cho một thay đổi.
+3. Bây giờ đa thức đặc trưng là $x(x^{2} - \varepsilon)$, nên các trị riêng là $0$ và $\pm \sqrt{\varepsilon} \approx \pm 3.2 \cdot 10^{-5}$. Phần tử ở góc là vị trí tệ nhất cho một thay đổi.
 :::
 
 ::: hint exr:evc-rqi-quadratic
@@ -121,13 +121,13 @@ reviewed_by: ""
 ::: solution exr:evc-sturm-interlacing
 1. Nếu $q_i(x) = q_{i - 1}(x) = 0$, thì @eq:evc-sturm cho $b_{i - 1}^{2} q_{i - 2}(x) = 0$, nên $q_{i - 2}(x) = 0$. Đi xuống dần ta đến $q_0(x) = 0$, nhưng $q_0 = 1$.
 2. @cor:man-interlacing cho $\mu_j \le \mu'_j \le \mu_{j + 1}$. Một dấu bằng sẽ là một không điểm chung của $q_{i - 1}$ và $q_i$, điều mà phần 1 loại trừ.
-3. Một giá trị riêng kép $\mu_j = \mu_{j + 1}$ của $T_i$ sẽ buộc $\mu'_j = \mu_j$, trái với phần 2. Vậy các giá trị riêng của mọi $T_i$, và của $T$, là đơn.
+3. Một trị riêng kép $\mu_j = \mu_{j + 1}$ của $T_i$ sẽ buộc $\mu'_j = \mu_j$, trái với phần 2. Vậy các trị riêng của mọi $T_i$, và của $T$, là đơn.
 :::
 
 ::: solution exr:evc-gershgorin-sturm
 1. $[1, 3]$, $[-3, 1]$, $[1, 5]$, $[-2, 2]$, $[-1, 3]$ và $[3, 5]$, với hợp là $[-3, 5]$.
-2. Tại 0, các phần tử trụ là $2, -1.5, 3.67, -0.27, 4.67, 3.79$, nên $\nu(0) = 2$. Tại $2.1$, chúng là $-0.1, 6.9, 0.755, -3.42, -0.81, 3.14$, nên $\nu(2.1) = 3$. Vậy $[0, 2.1]$ chứa một giá trị riêng, đó là $1.2245$.
-3. Mỗi giá trị riêng cần $\lceil \log_2 (8 \cdot 10^{12}) \rceil = 43$ bước, nên nhiều nhất là 258 lần đếm. Giữ một danh sách các khoảng cùng với số đếm tại hai đầu của chúng. Một khoảng có $\nu(h) - \nu(\ell) = m \ge 2$ được chia tại trung điểm, và một lần đếm đó phục vụ cả $m$ giá trị riêng bên trong, cho đến khi chúng nằm trong các khoảng riêng biệt.
+2. Tại 0, các phần tử trụ là $2, -1.5, 3.67, -0.27, 4.67, 3.79$, nên $\nu(0) = 2$. Tại $2.1$, chúng là $-0.1, 6.9, 0.755, -3.42, -0.81, 3.14$, nên $\nu(2.1) = 3$. Vậy $[0, 2.1]$ chứa một trị riêng, đó là $1.2245$.
+3. Mỗi trị riêng cần $\lceil \log_2 (8 \cdot 10^{12}) \rceil = 43$ bước, nên nhiều nhất là 258 lần đếm. Giữ một danh sách các khoảng cùng với số đếm tại hai đầu của chúng. Một khoảng có $\nu(h) - \nu(\ell) = m \ge 2$ được chia tại trung điểm, và một lần đếm đó phục vụ cả $m$ trị riêng bên trong, cho đến khi chúng nằm trong các khoảng riêng biệt.
 :::
 
 ::: hint exr:evc-francis
@@ -135,7 +135,7 @@ Tích $(H - sI)(H - \bar s I) = H^{2} - 2 \operatorname{Re}(s) H + \lvert s \rve
 :::
 
 ::: hint exr:evc-mises
-Bài báo xử lý các hệ tuyến tính và các giá trị riêng cùng nhau. Hãy chú ý cách vectơ được chuẩn hóa ở mỗi bước và tính chất nào của ma trận được giả thiết.
+Bài báo xử lý các hệ tuyến tính và các trị riêng cùng nhau. Hãy chú ý cách vectơ được chuẩn hóa ở mỗi bước và tính chất nào của ma trận được giả thiết.
 :::
 
 ::: solution exr:evc-roots-compute

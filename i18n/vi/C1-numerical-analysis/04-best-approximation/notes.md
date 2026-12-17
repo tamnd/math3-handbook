@@ -14,7 +14,7 @@ A.-M. Legendre đưa ra các đa thức của ông vào năm 1785, trong một n
 
 ## Đi tiếp từ đây
 
-Chương 5 tính các hệ số Chebyshev của @eq:bap-coeff-sum bằng biến đổi Fourier nhanh. Chương 6 dùng các không điểm của đa thức Legendre làm các nút của cầu phương Gauss, và dùng chuỗi Chebyshev làm cơ sở cho cầu phương Clenshaw-Curtis. Chương 8 dùng tính chất cực tiểu của @thm:bap-chebyshev-minimal để chặn tốc độ của phương pháp gradient liên hợp. Chương 9 tìm các nghiệm của một chuỗi Chebyshev dưới dạng các giá trị riêng của ma trận đồng hành Chebyshev (colleague matrix).
+Chương 5 tính các hệ số Chebyshev của @eq:bap-coeff-sum bằng biến đổi Fourier nhanh. Chương 6 dùng các không điểm của đa thức Legendre làm các nút của cầu phương Gauss, và dùng chuỗi Chebyshev làm cơ sở cho cầu phương Clenshaw-Curtis. Chương 8 dùng tính chất cực tiểu của @thm:bap-chebyshev-minimal để chặn tốc độ của phương pháp gradient liên hợp. Chương 9 tìm các nghiệm của một chuỗi Chebyshev dưới dạng các trị riêng của ma trận đồng hành Chebyshev (colleague matrix).
 
 ## Sách khác
 

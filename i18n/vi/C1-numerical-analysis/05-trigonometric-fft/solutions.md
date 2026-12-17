@@ -188,5 +188,5 @@ Theo @eq:tgi-coefficients và @prop:tgi-inverse, $D = \frac{1}{N} W^{*} \operato
 
 1. Các $d_k$ là thuần ảo với $d_{N - k} = -d_k$ khi $0 < k < N$, và $d_0 = d_n = 0$. Vậy $\overline{d_k} = d_{N - k}$, và $\overline{D_{jl}} = \frac{1}{N} \sum_k d_{N - k} \omega^{-(j - l)k} = D_{jl}$ sau phép thế $k \to N - k$.
 2. $D$ thực, nên $D^{\mathsf T} = D^{*} = \frac{1}{N} W^{*} \operatorname{diag}(\overline{d}) W = -D$, vì $\overline{d} = -d$.
-3. $\frac{1}{\sqrt{N}} W$ là unita, nên các cột của $W^{*}$ là các vectơ riêng của $D$ với các giá trị riêng $d_k$: $ik$ với $\lvert k \rvert < n$ và $0$ với $k = n$. Giá trị riêng 0 ứng với $k = 0$ và $k = n$, và $D$ chéo hóa được, nên hạng của nó là $N - 2$.
+3. $\frac{1}{\sqrt{N}} W$ là unita, nên các cột của $W^{*}$ là các vectơ riêng của $D$ với các trị riêng $d_k$: $ik$ với $\lvert k \rvert < n$ và $0$ với $k = n$. Trị riêng 0 ứng với $k = 0$ và $k = n$, và $D$ chéo hóa được, nên hạng của nó là $N - 2$.
 :::

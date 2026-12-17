@@ -14,7 +14,7 @@ J. W. Cooley và J. W. Tukey công bố thuật toán cho $N$ hợp số tổng 
 
 ## Đi tiếp từ đây
 
-Chương 6 quay lại công thức hình thang tuần hoàn qua công thức Euler-Maclaurin, dẫn ra các công thức sai phân hữu hạn mọi bậc, và xây dựng cầu phương Clenshaw-Curtis trên các hệ số Chebyshev của @sec:tgi-chebyshev. Chương 8 gặp toán tử Laplace rời rạc, có ma trận trên một lưới tuần hoàn là ma trận tuần hoàn và được FFT chéo hóa, như @thm:tgi-convolution cho thấy. Chương 12 dùng các giá trị riêng $ik$ của đạo hàm phổ để chỉ ra vì sao các phép rời rạc hóa như vậy của phương trình đạo hàm riêng là cứng.
+Chương 6 quay lại công thức hình thang tuần hoàn qua công thức Euler-Maclaurin, dẫn ra các công thức sai phân hữu hạn mọi bậc, và xây dựng cầu phương Clenshaw-Curtis trên các hệ số Chebyshev của @sec:tgi-chebyshev. Chương 8 gặp toán tử Laplace rời rạc, có ma trận trên một lưới tuần hoàn là ma trận tuần hoàn và được FFT chéo hóa, như @thm:tgi-convolution cho thấy. Chương 12 dùng các trị riêng $ik$ của đạo hàm phổ để chỉ ra vì sao các phép rời rạc hóa như vậy của phương trình đạo hàm riêng là cứng.
 
 ## Sách khác
 

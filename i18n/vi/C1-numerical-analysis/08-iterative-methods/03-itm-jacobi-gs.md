@@ -63,7 +63,7 @@ theo tính chéo trội ngặt. Khi đó $\lVert e_k \rVert_\infty = \lVert G_J^
 :::
 
 ::: pitfall pit:itm-weak-dominance
-Bài toán mẫu không chéo trội ngặt. Tại một điểm có bốn điểm lân cận bên trong, $\lvert a_{ii} \rvert = 4/h^{2}$ bằng tổng của các phần tử còn lại, và định lý chỉ cho $\lVert G_J \rVert_\infty = 1$. Phép lặp Jacobi có hội tụ trên bài toán mẫu, nhưng ta cần các giá trị riêng để thấy điều đó. Nói chung, tính xác định dương cũng không giúp được: phép lặp Jacobi có thể phân kỳ với một ma trận đối xứng xác định dương (@exr:itm-jacobi-spd-diverges).
+Bài toán mẫu không chéo trội ngặt. Tại một điểm có bốn điểm lân cận bên trong, $\lvert a_{ii} \rvert = 4/h^{2}$ bằng tổng của các phần tử còn lại, và định lý chỉ cho $\lVert G_J \rVert_\infty = 1$. Phép lặp Jacobi có hội tụ trên bài toán mẫu, nhưng ta cần các trị riêng để thấy điều đó. Nói chung, tính xác định dương cũng không giúp được: phép lặp Jacobi có thể phân kỳ với một ma trận đối xứng xác định dương (@exr:itm-jacobi-spd-diverges).
 :::
 
 ## Phép lặp Gauss-Seidel
@@ -87,7 +87,7 @@ Nếu $A$ là ma trận thực đối xứng xác định dương thì $\rho(G_{
 :::
 
 ::: proof
-Vì $A$ đối xứng, $U = L^{\mathsf T}$. Các phần tử đường chéo $a_{ii} = e_i^{\mathsf T} A e_i$ dương. Cho $\lambda$ là một giá trị riêng của $G_{GS} = (D - L)^{-1} L^{\mathsf T}$ với một vectơ riêng phức $v \ne 0$. Khi đó $L^{\mathsf T} v = \lambda (D - L) v$. Nhân bên trái với $v^{*}$ và đặt
+Vì $A$ đối xứng, $U = L^{\mathsf T}$. Các phần tử đường chéo $a_{ii} = e_i^{\mathsf T} A e_i$ dương. Cho $\lambda$ là một trị riêng của $G_{GS} = (D - L)^{-1} L^{\mathsf T}$ với một vectơ riêng phức $v \ne 0$. Khi đó $L^{\mathsf T} v = \lambda (D - L) v$. Nhân bên trái với $v^{*}$ và đặt
 $$ \delta = v^{*} D v > 0 , \qquad \alpha = v^{*} L v = a + \mathrm{i} c . $$
 Vì $L$ thực, $v^{*} L^{\mathsf T} v = \overline{v^{*} L v} = \bar{\alpha}$, và do đó $\bar{\alpha} = \lambda (\delta - \alpha)$. Ngoài ra
 $$ v^{*} A v = v^{*} (D - L - L^{\mathsf T}) v = \delta - \alpha - \bar{\alpha} = \delta - 2a > 0 , $$
@@ -103,21 +103,21 @@ Với bài toán mẫu, ta có thể tìm chính xác cả hai bán kính phổ,
 ::: proposition prop:itm-model-rates (Jacobi và Gauss-Seidel trên bài toán mẫu)
 Với bài toán mẫu với $h = 1/(m + 1)$, theo thứ tự từng hàng,
 $$ \rho(G_J) = \cos \pi h , \qquad \rho(G_{GS}) = \cos^{2} \pi h . $$
-Chính xác hơn, mọi giá trị riêng khác không của $G_{GS}$ là bình phương của một giá trị riêng của $G_J$.
+Chính xác hơn, mọi trị riêng khác không của $G_{GS}$ là bình phương của một trị riêng của $G_J$.
 :::
 
 ::: proof
-Jacobi: $G_J = I - \frac{h^{2}}{4} A_2$ có các vectơ riêng $v_{kl}$ của @prop:itm-laplacian-eigen và các giá trị riêng
+Jacobi: $G_J = I - \frac{h^{2}}{4} A_2$ có các vectơ riêng $v_{kl}$ của @prop:itm-laplacian-eigen và các trị riêng
 $$ 1 - \sin^{2} \frac{k\pi h}{2} - \sin^{2} \frac{l\pi h}{2} = \frac{\cos k\pi h + \cos l\pi h}{2} , $$
 theo $2 \sin^{2} t = 1 - \cos 2t$. Giá trị tuyệt đối lớn nhất đạt tại $k = l = 1$ và tại $k = l = m$, nơi nó bằng $\cos \pi h$, vì $\cos m\pi h = -\cos \pi h$.
 
 Gauss-Seidel: đặt $B_L = D^{-1} L$ và $B_U = D^{-1} U$, sao cho $G_J = B_L + B_U$. Với một số $t \ne 0$, cho $S_t$ là ma trận chéo có phần tử $t^{s}$ tại một điểm có mức $s$. Phần tử $(p, q)$ của $S_t^{-1} B_L S_t$ là $t^{-s_p} (B_L)_{pq} t^{s_q}$. Nó khác không chỉ khi $s_q = s_p - 1$, và khi đó nó bằng $t^{-1} (B_L)_{pq}$. Tương tự, $S_t^{-1} B_U S_t = t B_U$, nên
 $$ S_t^{-1} (B_L + B_U) S_t = t^{-1} B_L + t B_U . $$
-Do đó $t^{-1} B_L + t B_U$ có cùng các giá trị riêng với $G_J$ với mọi $t \ne 0$.
+Do đó $t^{-1} B_L + t B_U$ có cùng các trị riêng với $G_J$ với mọi $t \ne 0$.
 
-Bây giờ cho $\lambda \ne 0$ và chọn $t$ với $t^{2} = \lambda$. Vì $\lambda I - G_{GS} = (D - L)^{-1} \bigl( \lambda (D - L) - U \bigr)$, số $\lambda$ là một giá trị riêng của $G_{GS}$ đúng khi $\lambda I - \lambda B_L - B_U$ suy biến. Công thức ở trên với $t^{-1}$ thay cho $t$ cho thấy
+Bây giờ cho $\lambda \ne 0$ và chọn $t$ với $t^{2} = \lambda$. Vì $\lambda I - G_{GS} = (D - L)^{-1} \bigl( \lambda (D - L) - U \bigr)$, số $\lambda$ là một trị riêng của $G_{GS}$ đúng khi $\lambda I - \lambda B_L - B_U$ suy biến. Công thức ở trên với $t^{-1}$ thay cho $t$ cho thấy
 $$ \lambda B_L + B_U = t \, (t B_L + t^{-1} B_U) = t \, S_{1/t}^{-1} G_J S_{1/t} , $$
-nên $\lambda I - \lambda B_L - B_U$ đồng dạng với $t (t I - G_J)$. Do đó $\lambda \ne 0$ là một giá trị riêng của $G_{GS}$ đúng khi $t$ là một giá trị riêng của $G_J$. Với $t = -1$, công thức cho thấy $-G_J$ đồng dạng với $G_J$, nên các giá trị riêng của $G_J$ đi thành từng cặp $\pm \mu$, và việc chọn căn bậc hai nào không quan trọng. Vậy các giá trị riêng khác không của $G_{GS}$ là các số $\mu^{2}$, và số lớn nhất là $\cos^{2} \pi h$.
+nên $\lambda I - \lambda B_L - B_U$ đồng dạng với $t (t I - G_J)$. Do đó $\lambda \ne 0$ là một trị riêng của $G_{GS}$ đúng khi $t$ là một trị riêng của $G_J$. Với $t = -1$, công thức cho thấy $-G_J$ đồng dạng với $G_J$, nên các trị riêng của $G_J$ đi thành từng cặp $\pm \mu$, và việc chọn căn bậc hai nào không quan trọng. Vậy các trị riêng khác không của $G_{GS}$ là các số $\mu^{2}$, và số lớn nhất là $\cos^{2} \pi h$.
 :::
 
 Các ma trận có tính chất mức được gọi là [được sắp thứ tự nhất quán]{.idx}. Thứ tự đỏ-đen, đánh số tất cả các điểm có $i + j$ chẵn trước, cũng được sắp thứ tự nhất quán, và kết quả cũng đúng với nó.

@@ -16,7 +16,7 @@ Phép khử thưa bắt đầu trong quy hoạch tuyến tính và trong các m�
 
 ## Đi tiếp từ đây
 
-Chương 8 giải các hệ thưa mà phần lấp đầy của @sec:dls-sparse quá lớn, bằng các phương pháp chỉ nhân với $A$. Chương 9 tính giá trị riêng bằng phân tích QR, và Chương 12 giải một hệ tuyến tính với ma trận Jacobi ở mỗi bước của một phương pháp ẩn, thường là một hệ băng. Tập C3, Đại số tuyến tính số, trình bày đầy đủ: các thuật toán theo khối, ước lượng số điều kiện, phép phân tích sai số của QR và của SVD, và các bộ giải trực tiếp cho ma trận thưa với phép chia lồng nhau.
+Chương 8 giải các hệ thưa mà phần lấp đầy của @sec:dls-sparse quá lớn, bằng các phương pháp chỉ nhân với $A$. Chương 9 tính trị riêng bằng phân tích QR, và Chương 12 giải một hệ tuyến tính với ma trận Jacobi ở mỗi bước của một phương pháp ẩn, thường là một hệ băng. Tập C3, Đại số tuyến tính số, trình bày đầy đủ: các thuật toán theo khối, ước lượng số điều kiện, phép phân tích sai số của QR và của SVD, và các bộ giải trực tiếp cho ma trận thưa với phép chia lồng nhau.
 
 ## Sách khác
 

@@ -11,12 +11,12 @@ Phương pháp gradient liên hợp cần khoảng $\sqrt{\kappa}$ bước, và 
 ## Phương pháp gradient liên hợp có tiền điều kiện
 
 ::: definition def:itm-preconditioner (Bộ tiền điều kiện)
-Cho $A$ đối xứng xác định dương. Một **bộ tiền điều kiện** cho $A$ là một ma trận đối xứng xác định dương $M$ sao cho các hệ $Mz = r$ giải được với chi phí thấp và các giá trị riêng của $M^{-1} A$ tụ thành cụm, hoặc có tỉ số nhỏ $\kappa(M^{-1} A) = \lambda_{\max}(M^{-1} A) / \lambda_{\min}(M^{-1} A)$.
+Cho $A$ đối xứng xác định dương. Một **bộ tiền điều kiện** cho $A$ là một ma trận đối xứng xác định dương $M$ sao cho các hệ $Mz = r$ giải được với chi phí thấp và các trị riêng của $M^{-1} A$ tụ thành cụm, hoặc có tỉ số nhỏ $\kappa(M^{-1} A) = \lambda_{\max}(M^{-1} A) / \lambda_{\min}(M^{-1} A)$.
 :::
 
 Ví dụ: với một ma trận có các phần tử đường chéo trải qua nhiều bậc độ lớn, đường chéo $M = D$ là một bộ tiền điều kiện tốt. Đó là [bộ tiền điều kiện Jacobi]{.idx}. Phản ví dụ: tam giác dưới $M = D - L$ của Gauss-Seidel nghịch đảo được với chi phí thấp và gần với $A$, nhưng nó không đối xứng, nên nó không phải là một bộ tiền điều kiện theo nghĩa của định nghĩa. Phiên bản đối xứng, một vòng quét xuôi tiếp theo bởi một vòng quét ngược (SSOR), cho một $M$ đối xứng xác định dương với $0 < \omega < 2$.
 
-Ma trận $M^{-1} A$ không đối xứng, nên ta không thể áp dụng trực tiếp phương pháp gradient liên hợp cho nó. Phân tích $M = C C^{\mathsf T}$, chẳng hạn bằng phân tích Cholesky, và dùng ma trận đối xứng $\hat{A} = C^{-1} A C^{-\mathsf T}$ thay vào đó. Nó đồng dạng với $M^{-1} A = C^{-\mathsf T} \bigl( C^{-1} A C^{-\mathsf T} \bigr) C^{\mathsf T}$, nên nó có cùng các giá trị riêng. Hệ $\hat{A} y = C^{-1} b$ có nghiệm $y = C^{\mathsf T} x^{*}$. Điều hữu ích là không bao giờ cần đến $C$.
+Ma trận $M^{-1} A$ không đối xứng, nên ta không thể áp dụng trực tiếp phương pháp gradient liên hợp cho nó. Phân tích $M = C C^{\mathsf T}$, chẳng hạn bằng phân tích Cholesky, và dùng ma trận đối xứng $\hat{A} = C^{-1} A C^{-\mathsf T}$ thay vào đó. Nó đồng dạng với $M^{-1} A = C^{-\mathsf T} \bigl( C^{-1} A C^{-\mathsf T} \bigr) C^{\mathsf T}$, nên nó có cùng các trị riêng. Hệ $\hat{A} y = C^{-1} b$ có nghiệm $y = C^{\mathsf T} x^{*}$. Điều hữu ích là không bao giờ cần đến $C$.
 
 ::: proposition prop:itm-pcg (Phương pháp gradient liên hợp có tiền điều kiện)
 Cho $A$ và $M$ đối xứng xác định dương. Bắt đầu từ $x_0 = 0$, $r_0 = b$, $z_0 = M^{-1} r_0$, $p_0 = z_0$, và tính với $k = 0, 1, \dots$
@@ -52,7 +52,7 @@ for k := 1; k <= maxSteps && res[k-1] > tol; k++ {
 }
 ```
 
-Chi phí một bước là chi phí một bước gradient liên hợp cộng với một lần giải với $M$. Mọi điều khác trong chương vẫn áp dụng được: @cor:itm-cg-distinct và lập luận về cụm bây giờ nói về các giá trị riêng của $M^{-1} A$.
+Chi phí một bước là chi phí một bước gradient liên hợp cộng với một lần giải với $M$. Mọi điều khác trong chương vẫn áp dụng được: @cor:itm-cg-distinct và lập luận về cụm bây giờ nói về các trị riêng của $M^{-1} A$.
 
 ::: pitfall pit:itm-jacobi-constant
 Bộ tiền điều kiện Jacobi không có tác dụng gì với bài toán mẫu. Đường chéo của nó là $(4/h^{2}) I$, một bội của ma trận đơn vị, và phương pháp gradient liên hợp cho cùng các bước lặp với $A$ và với $cA$. Mã Go xác nhận rằng cả hai cần 28 bước với $m = 16$. Phép co giãn đường chéo chỉ giúp được khi đường chéo thay đổi, chẳng hạn khi các hệ số của phương trình vi phân nhảy giữa các vật liệu.
@@ -90,7 +90,7 @@ Cho $A$ khả nghịch. Phương pháp phần dư cực tiểu tổng quát, **G
 
 GMRES dựng một cơ sở trực chuẩn của $\mathcal{K}_k(A, b)$ bằng quá trình Arnoldi của Tập A2 (@prop:nla-arnoldi), rồi giải một bài toán bình phương tối thiểu nhỏ [@saad1986]. Giống phương pháp gradient liên hợp, nó kết thúc sau nhiều nhất $n$ bước trong số học chính xác, và phần dư của nó là $\min \lVert p(A) b \rVert_2$ trên $p \in \mathcal{P}_k$. Khác với phương pháp gradient liên hợp, nó không có hệ thức truy hồi ngắn: bước $k$ cần cả $k$ vectơ cơ sở, nên khối lượng tính toán và bộ nhớ tăng theo $k$. Trong thực tế, người ta khởi động lại nó sau một số bước cố định, và phương pháp khởi động lại có thể bị chững lại.
 
-Ví dụ: với một ma trận chuẩn tắc $A$, phần dư GMRES thỏa mãn $\lVert r_k \rVert_2 \le \min_{p \in \mathcal{P}_k} \max_i \lvert p(\lambda_i) \rvert \, \lVert b \rVert_2$. Phản ví dụ: với một ma trận xa ma trận chuẩn tắc, chặn này nói chung không đúng, và các giá trị riêng không quyết định tốc độ của GMRES [@greenbaum1997].
+Ví dụ: với một ma trận chuẩn tắc $A$, phần dư GMRES thỏa mãn $\lVert r_k \rVert_2 \le \min_{p \in \mathcal{P}_k} \max_i \lvert p(\lambda_i) \rvert \, \lVert b \rVert_2$. Phản ví dụ: với một ma trận xa ma trận chuẩn tắc, chặn này nói chung không đúng, và các trị riêng không quyết định tốc độ của GMRES [@greenbaum1997].
 
 ::: check chk:itm-preconditioning
 1. Vì sao $M = A$ làm cho phương pháp gradient liên hợp có tiền điều kiện kết thúc sau một bước, và vì sao nó vô dụng?
