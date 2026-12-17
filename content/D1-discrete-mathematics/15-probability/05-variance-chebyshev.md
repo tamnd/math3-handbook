@@ -58,6 +58,9 @@ $$ \mathbb{P}\bigl(\lvert X - \mu \rvert \ge t\bigr) \le \frac{\operatorname{Var
 The events $\{\lvert X - \mu \rvert \ge t\}$ and $\{(X - \mu)^2 \ge t^2\}$ are the same. Apply @prop:dp-markov to the random variable $(X - \mu)^2 \ge 0$ with $a = t^2$; its mean is $\operatorname{Var}(X)$.
 :::
 
+::: lean thm:chebyshev-finite
+:::
+
 Chebyshev's inequality says that a random variable rarely lies many standard deviations away from its mean: with $t = k \sqrt{\operatorname{Var}(X)}$ the bound is $1/k^2$. The bound is often far from the truth, but it holds for every random variable, and it needs only the variance.
 
 ## How good is a simulation?

@@ -1,7 +1,7 @@
 ---
 title: So sánh tốc độ tăng
 source: content/D1-discrete-mathematics/16-asymptotics/03-comparing-growth.md
-source_hash: "656b3b7e"
+source_hash: "d48e03f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ mỗi hàm tăng nhanh hơn hàm đứng trước nó.
 
 ::: proof
 Chứng minh được để lại cho @exr:asy-growth-proof.
+:::
+
+::: lean prop:growth-hierarchy
 :::
 
 Phương pháp của @exr:asy-growth-proof cũng cho thấy $(\log_2 n)^k / n^{\varepsilon} \to 0$ với mỗi số thực $\varepsilon > 0$: trong phần 3, dùng $c = 2^{\varepsilon}$ ở phần 1. Điều này dùng các lũy thừa thực, mà N1 định nghĩa. Vậy một lôgarit tăng chậm hơn mọi lũy thừa dương, dù nhỏ đến đâu. Các đường cong của @fig:growth-curves cho thấy danh sách này với $n$ nhỏ. Với $n$ nhỏ, thứ tự có thể khác, như $2^3 < 3^2$ cho thấy, và mệnh đề chỉ nói về $n$ lớn.

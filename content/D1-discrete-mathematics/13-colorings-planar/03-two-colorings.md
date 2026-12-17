@@ -42,6 +42,9 @@ For a graph $G$ the following are equivalent:
 We showed above that 1 and 2 are equivalent. That 2 and 3 are equivalent is @thm:bipartite-odd-cycle. For the direction from 1 to 3 there is also a direct proof: if $G$ has an odd cycle $C$, a 2-coloring of $G$ would restrict to a 2-coloring of $C$, which @prop:odd-cycle-chromatic rules out.
 :::
 
+::: lean thm:col-two-colorable
+:::
+
 The proof of @thm:bipartite-odd-cycle in Chapter 10 also gives an algorithm. In each connected component, pick a vertex $s$ and run breadth first search from it. Color a vertex 1 if its distance from $s$ is even and 2 if it is odd. If some edge joins two vertices of one color, the two paths back to $s$ and that edge contain an odd cycle, and the graph is not 2-colorable. The function `TwoColor` of `examples/D1/coloring` does this. Its work is a constant times $n + m$, the same as greedy.
 
 ::: example ex:col-bipartite-examples (Graphs with two colors)

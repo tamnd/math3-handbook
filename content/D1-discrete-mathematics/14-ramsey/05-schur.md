@@ -24,6 +24,9 @@ Let $r \ge 1$ and $N = R_r(3) - 1$. Then for each coloring of $\{1, \dots, N\}$ 
 Let $c$ be a coloring of $\{1, \dots, N\}$ with $r$ colors. Take the complete graph on the $N + 1$ vertices $1, \dots, N + 1$. Give the edge $\{i, j\}$ the color $c(|i - j|)$. This is a coloring of the edges of $K_{N+1}$ with $r$ colors, since $|i - j|$ lies between 1 and $N$. As $N + 1 = R_r(3)$, there is a monochromatic triangle $\{i, j, k\}$, say with $i < j < k$. Put $x = j - i$, $y = k - j$ and $z = k - i$. Then $x + y = z$, and $x$, $y$, $z$ are the colors of the edges $\{i, j\}$, $\{j, k\}$ and $\{i, k\}$ under $c$. These three edges have the same color, so $c(x) = c(y) = c(z)$.
 :::
 
+::: lean thm:schur
+:::
+
 The proof turns a coloring of numbers into a coloring of edges by differences. A monochromatic triangle gives three differences, and the differences of three numbers always satisfy $x + y = z$.
 
 In the language of sum-free sets: $\{1, \dots, N\}$ cannot be split into $r$ sum-free sets when $N \ge R_r(3) - 1$. With $r = 2$ this gives $N = R(3, 3) - 1 = 5$, the exact answer. With $r = 3$ it gives $N = 16$ from @prop:ram-r333.

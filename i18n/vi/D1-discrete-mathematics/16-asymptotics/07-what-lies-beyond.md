@@ -1,7 +1,7 @@
 ---
 title: Những gì nằm phía trước
 source: content/D1-discrete-mathematics/16-asymptotics/07-what-lies-beyond.md
-source_hash: "2f92324c"
+source_hash: "cb6a89f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Mỗi thuật toán sắp xếp $n$ số phân biệt bằng so sánh thực hi�
 Cố định thuật toán và $n$, và xét cây quyết định của nó. Lấy $n!$ đầu vào là các thứ tự sắp xếp của $1, 2, \dots, n$. Hai thứ tự khác nhau cần các đầu ra khác nhau, vì hoán vị sắp xếp một trong hai không sắp xếp được cái kia. Vậy chúng kết thúc ở các lá khác nhau, và cây có ít nhất $n!$ lá.
 
 Một cây nhị phân có chiều cao $h$ có nhiều nhất $2^h$ lá. Điều này đúng với $h = 0$, khi cây chỉ là một lá. Một cây có chiều cao $h \ge 1$ có một gốc với nhiều nhất hai cây con có chiều cao nhiều nhất $h - 1$, và theo quy nạp mỗi cây con có nhiều nhất $2^{h-1}$ lá. Vậy $2^h \ge n!$, cho ta $h \ge \log_2 n!$, và $h \ge \lceil \log_2 n! \rceil$ vì $h$ là số nguyên. Theo @eq:asy-log-factorial, $\log_2 n! \ge \frac{n}{2} \log_2 \frac{n}{2}$, là $\Omega(n \log n)$.
+:::
+
+::: lean thm:comparison-lower-bound
 :::
 
 Vậy sắp xếp trộn là tối ưu, sai khác một hằng số nhân. Với $n$ nhỏ, cận này gần như chính xác. Với $n = 4$, nó cho $\lceil \log_2 24 \rceil = 5$, và sắp xếp trộn thực hiện nhiều nhất 5 phép so sánh. Với $n = 5$, nó cho $\lceil \log_2 120 \rceil = 7$, và sắp xếp trộn có thể thực hiện 8; một phương pháp khéo hơn của L. R. Ford và S. M. Johnson sắp xếp năm phần tử với 7 phép so sánh.

@@ -1,7 +1,7 @@
 ---
 title: Cây khung
 source: content/D1-discrete-mathematics/11-trees/03-spanning-trees.md
-source_hash: "cafa336b"
+source_hash: "c05b669d"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Một đồ thị có một cây khung khi và chỉ khi nó liên thông.
 Một cây khung liên thông và chứa mọi đỉnh, nên một hành trình giữa hai đỉnh trong cây là một hành trình trong $G$. Vậy một đồ thị có cây khung thì liên thông.
 
 Cho $G$ liên thông. Chừng nào đồ thị còn có một chu trình, ta bỏ một cạnh của một chu trình. Cạnh bị bỏ không phải là cầu (@prop:conn-bridge-cycle), nên đồ thị vẫn liên thông. Quá trình này dừng, vì chỉ có $m$ cạnh, và nó kết thúc với một đồ thị liên thông trên mọi đỉnh và không có chu trình.
+:::
+
+::: lean thm:spanning-tree-exists
 :::
 
 Một chứng minh thứ hai dựng cây trực tiếp. Chạy tìm kiếm theo chiều rộng từ một đỉnh $s$ (@alg:bfs). Mỗi đỉnh $v \ne s$ nhận một đỉnh cha, và $n - 1$ cạnh từ các đỉnh tới đỉnh cha của chúng tạo thành một đồ thị con $T$. Đi theo các đỉnh cha từ $v$ sẽ dẫn về $s$, vì mỗi bước làm khoảng cách giảm 1. Vậy $T$ liên thông, có $n$ đỉnh và $n - 1$ cạnh, và nó là một cây theo @thm:tree-characterizations. Tìm kiếm theo chiều sâu cũng cho một cây khung theo cùng cách. @fig:spanning-tree cho thấy hai cây này có thể khác nhau.

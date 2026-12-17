@@ -46,6 +46,9 @@ Let $T$ be the tree of a depth-first search of a connected graph $G$. For each e
 Say the search marks $u$ before $v$. When $\mathrm{visit}(u)$ starts, $v$ is not seen. The call $\mathrm{visit}(u)$ looks at its neighbour $v$ before it ends. At that time either $v$ is already seen, and then it was marked during $\mathrm{visit}(u)$, or it is not, and then $\mathrm{visit}(u)$ calls $\mathrm{visit}(v)$. In both cases $v$ is marked during $\mathrm{visit}(u)$, so $v$ is a descendant of $u$.
 :::
 
+::: lean prop:conn-dfs-ancestor
+:::
+
 Breadth-first search has the opposite property: its non-tree edges join vertices in the same layer or in two neighbouring layers, and never a vertex to an ancestor two or more layers up.
 
 ## Bridges

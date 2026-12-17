@@ -10,6 +10,9 @@ A graph often contains a smaller graph that matters for a question: a triangle o
 A graph $H$ is a **subgraph** of a graph $G$ when $V(H) \subseteq V(G)$ and $E(H) \subseteq E(G)$. We write $H \subseteq G$. When $V(H) = V(G)$, the subgraph is [spanning]{.idx}.
 :::
 
+::: lean def:subgraph
+:::
+
 A subgraph keeps some vertices and some edges, and each edge that it keeps must keep its two ends, since $H$ is a graph. A spanning subgraph keeps all vertices and drops some edges. Chapter 11 looks for spanning subgraphs that are trees, and Chapter 12 for spanning subgraphs in which each vertex has degree 1.
 
 ::: definition def:induced-subgraph (Induced subgraph)

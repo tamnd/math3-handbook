@@ -1,7 +1,7 @@
 ---
 title: Đồ thị trong máy tính
 source: content/D1-discrete-mathematics/09-graphs/07-adjacency.md
-source_hash: "30e3ca75"
+source_hash: "ebc0bf43"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Ta đánh số các đỉnh là $0, 1, \dots, n - 1$, như một chương trình
 
 ::: definition def:adjacency-list (Danh sách kề)
 **Danh sách kề** của một đỉnh $v$ là một danh sách các đỉnh kề của $v$ theo một thứ tự nào đó. Một đồ thị được lưu bằng các danh sách kề khi mỗi đỉnh có một danh sách như thế.
+:::
+
+::: lean def:adjacency-list
 :::
 
 Mỗi cạnh $uv$ xuất hiện hai lần, một lần trong danh sách của $u$ và một lần trong danh sách của $v$. Theo @thm:handshake, các danh sách gộp lại có $\sum_v \deg v = 2m$ phần tử. Cách thứ hai là một bảng có $n$ hàng và $n$ cột, với số 1 ở hàng $u$, cột $v$ khi $uv$ là một cạnh và số 0 khi không phải. Ta gọi nó là [bảng kề]{.idx}. Bảng này đối xứng, vì $uv$ và $vu$ là cùng một cạnh, và đường chéo của nó toàn số 0, vì không có khuyên. Tổng của hàng $v$ là $\deg v$. @fig:adjacency vẽ cả hai cách cho đồ thị của @ex:graph-small.

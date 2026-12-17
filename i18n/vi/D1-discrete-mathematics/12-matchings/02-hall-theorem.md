@@ -1,7 +1,7 @@
 ---
 title: Định lý Hall
 source: content/D1-discrete-mathematics/12-matchings/02-hall-theorem.md
-source_hash: "62de4c2b"
+source_hash: "98891080"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Trường hợp 1: $\lvert N(S) \rvert \ge \lvert S \rvert + 1$ với mọi tậ
 Trường hợp 2: có một tập $S_0$ với $\emptyset \ne S_0 \subsetneq X$ có $\lvert N(S_0) \rvert = \lvert S_0 \rvert$. Cho $G_1$ là đồ thị trên $S_0 \cup N(S_0)$ với các cạnh của $G$ nối hai tập này. Các đỉnh kề của một tập $S \subseteq S_0$ đều nằm trong $N(S_0)$, nên $G_1$ thỏa mãn điều kiện Hall, và theo giả thiết quy nạp nó có một cặp ghép $M_1$ phủ $S_0$. Cho $G_2$ là đồ thị trên $(X \setminus S_0) \cup (Y \setminus N(S_0))$ với các cạnh của $G$ nối hai tập này. Với $T \subseteq X \setminus S_0$, lân cận của $T$ trong $G_2$ là $N(T) \setminus N(S_0)$, và
 $$ \lvert N(T) \setminus N(S_0) \rvert = \lvert N(T \cup S_0) \rvert - \lvert N(S_0) \rvert \ge \lvert T \rvert + \lvert S_0 \rvert - \lvert S_0 \rvert = \lvert T \rvert . $$
 Vậy $G_2$ thỏa mãn điều kiện Hall, và theo giả thiết quy nạp nó có một cặp ghép $M_2$ phủ $X \setminus S_0$. Hai đồ thị $G_1$ và $G_2$ không có đỉnh chung, nên $M_1 \cup M_2$ là một cặp ghép. Nó phủ $X$.
+:::
+
+::: lean thm:hall
 :::
 
 Định lý này thường được kể như một câu chuyện về hôn nhân. Mỗi người trong một nhóm phụ nữ quen một số người đàn ông, và mọi người phụ nữ đều có thể kết hôn với người đàn ông mình quen đúng khi mỗi $k$ người phụ nữ cộng lại quen ít nhất $k$ người đàn ông. Hall phát biểu định lý cho các họ tập hợp. Các tập $A_1, \dots, A_n$ có [hệ đại diện phân biệt]{.idx} khi có các phần tử $a_i \in A_i$ với $a_i \ne a_j$ khi $i \ne j$. Điều này xảy ra khi và chỉ khi mỗi $k$ tập trong số đó có ít nhất $k$ phần tử trong hợp của chúng. Đây là @thm:hall cho đồ thị nối $i$ với các phần tử của $A_i$.

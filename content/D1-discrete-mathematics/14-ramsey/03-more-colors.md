@@ -23,6 +23,9 @@ We use induction on $r$. The cases $r = 1$ and $r = 2$ hold by the remark above 
 Take a coloring of the edges of $K_n$ with $r$ colors. Merge the colors $r - 1$ and $r$ into one new color, called $r - 1$. The result is a coloring with $r - 1$ colors. By the choice of $n$, it has a $K_{k_i}$ in the color $i$ for some $i \le r - 2$, or a $K_m$ in the merged color. In the first case we are done, since the colors $1, \dots, r - 2$ did not change. In the second case, the edges of this $K_m$ have the old colors $r - 1$ and $r$ only. Since $m = R(k_{r-1}, k_r)$, it contains a $K_{k_{r-1}}$ in the color $r - 1$ or a $K_{k_r}$ in the color $r$.
 :::
 
+::: lean thm:ram-multicolor
+:::
+
 The merge proves existence but gives poor bounds. For triangles, the split at a vertex does better.
 
 ## Three colors and triangles

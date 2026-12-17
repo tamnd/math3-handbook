@@ -1,7 +1,7 @@
 ---
 title: Chu trình Hamilton
 source: content/D1-discrete-mathematics/10-connectivity/06-hamiltonian-cycles.md
-source_hash: "36383033"
+source_hash: "fb8acf59"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ $$ C = (v_1, v_2, \dots, v_i, v_k, v_{k-1}, \dots, v_{i+1}, v_1) $$
 là một chu trình đi qua cả $k$ đỉnh của $P$, như @fig:dirac-rotation cho thấy.
 
 Giả sử $k < n$. Vì $G$ liên thông, có một đỉnh $w$ nằm ngoài $C$ kề với một đỉnh $v_j$ của $C$. Bắt đầu tại $w$, đi tới $v_j$, rồi đi vòng theo $C$ theo một chiều tới đỉnh kề với $v_j$ trên $C$. Đường đi này có $k + 1$ đỉnh, mâu thuẫn với cách chọn $P$. Vì vậy $k = n$, và $C$ là một chu trình Hamilton.
+:::
+
+::: lean thm:dirac
 :::
 
 ::: figure fig:dirac-rotation {fig=d1-dirac-rotation width=0.75}

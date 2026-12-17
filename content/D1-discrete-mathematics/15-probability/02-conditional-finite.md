@@ -34,6 +34,9 @@ $$ \mathbb{P}(A) = \sum_{i=1}^{k} \mathbb{P}(A \mid B_i) \, \mathbb{P}(B_i) . $$
 The sets $A \cap B_1, \dots, A \cap B_k$ are pairwise disjoint, and their union is $A \cap \Omega = A$. By part 2 of @prop:dp-rules and induction on $k$, $\mathbb{P}(A) = \sum_i \mathbb{P}(A \cap B_i)$. By the multiplication rule each term is $\mathbb{P}(A \mid B_i) \, \mathbb{P}(B_i)$.
 :::
 
+::: lean thm:total-probability-finite
+:::
+
 In @fig:conditional-tree the partition is by the color of the first ball. The second ball is red with the probability $\mathbb{P}(\text{red}_2) = \frac{2}{4} \cdot \frac{3}{5} + \frac{3}{4} \cdot \frac{2}{5} = \frac{3}{5}$, the same as for the first ball. By symmetry this is no accident: each order of the five balls is equally likely, and the second place is as good as the first.
 
 ## Bayes's rule

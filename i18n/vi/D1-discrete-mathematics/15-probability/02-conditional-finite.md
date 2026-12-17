@@ -1,7 +1,7 @@
 ---
 title: Xác suất có điều kiện và công thức Bayes
 source: content/D1-discrete-mathematics/15-probability/02-conditional-finite.md
-source_hash: "98057f5d"
+source_hash: "de426959"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $$ \mathbb{P}(A) = \sum_{i=1}^{k} \mathbb{P}(A \mid B_i) \, \mathbb{P}(B_i) . $$
 
 ::: proof
 Các tập $A \cap B_1, \dots, A \cap B_k$ đôi một rời nhau, và hợp của chúng là $A \cap \Omega = A$. Theo phần 2 của @prop:dp-rules và quy nạp theo $k$, $\mathbb{P}(A) = \sum_i \mathbb{P}(A \cap B_i)$. Theo quy tắc nhân, mỗi số hạng bằng $\mathbb{P}(A \mid B_i) \, \mathbb{P}(B_i)$.
+:::
+
+::: lean thm:total-probability-finite
 :::
 
 Trong @fig:conditional-tree, phân hoạch là theo màu của bi thứ nhất. Bi thứ hai là đỏ với xác suất $\mathbb{P}(\text{đỏ}_2) = \frac{2}{4} \cdot \frac{3}{5} + \frac{3}{4} \cdot \frac{2}{5} = \frac{3}{5}$, giống như với bi thứ nhất. Do tính đối xứng, đây không phải là ngẫu nhiên: mọi thứ tự của năm viên bi đều đồng khả năng, và vị trí thứ hai cũng như vị trí thứ nhất.

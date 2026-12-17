@@ -15,6 +15,9 @@ $$ \sum_{v \in V} \deg(v) = 2 \lvert E \rvert . $$ {#eq:graph-handshake}
 Count the pairs $(v, e)$ with $v \in V$, $e \in E$ and $v \in e$, as in @fig:handshake. For a fixed vertex $v$ there are $\deg(v)$ such edges, so the number of pairs is the sum of the degrees. For a fixed edge $e$ there are 2 such vertices, its two ends, so the number of pairs is $2 \lvert E \rvert$. The two counts agree by [[double-counting|double counting]]. This is the proof of @prop:handshake-count with other words.
 :::
 
+::: lean thm:handshake
+:::
+
 ::: figure fig:handshake {fig=d1-handshake width=0.6}
 Each edge has two ends, marked by the short thick pieces. A vertex of degree $d$ carries $d$ ends, and the number next to each vertex is its degree. The degrees add up to $2 + 3 + 2 + 2 + 4 + 1 = 14$, twice the number 7 of edges. The two vertices of odd degree are hollow.
 :::

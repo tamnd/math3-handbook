@@ -1,7 +1,7 @@
 ---
 title: Không gian xác suất hữu hạn
 source: content/D1-discrete-mathematics/15-probability/01-finite-spaces.md
-source_hash: "43001018"
+source_hash: "b0966f63"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,6 +67,9 @@ Cho $A$ và $B$ là các biến cố trong một không gian xác suất hữu h
 Phần 1: tổng rỗng bằng 0, tổng trên $\Omega$ bằng 1 theo @def:finite-probability-space, và một tổng các trọng số không âm trên $A \subseteq \Omega$ nằm giữa 0 và tổng trên $\Omega$. Phần 2: khi $A \cap B = \emptyset$, mỗi kết cục của $A \cup B$ nằm trong đúng một trong hai tập $A$ và $B$, nên tổng trên $A \cup B$ tách thành tổng trên $A$ và tổng trên $B$. Phần 3 là phần 2 cho $A$ và $A^c$, có hợp bằng $\Omega$. Phần 4: $B$ là hợp rời của $A$ và $B \setminus A$, và $\mathbb{P}(B \setminus A) \ge 0$.
 
 Phần 5: $A \cup B$ là hợp rời của $A$ và $B \setminus A$, và $B$ là hợp rời của $A \cap B$ và $B \setminus A$. Theo phần 2, $\mathbb{P}(A \cup B) = \mathbb{P}(A) + \mathbb{P}(B \setminus A)$ và $\mathbb{P}(B) = \mathbb{P}(A \cap B) + \mathbb{P}(B \setminus A)$. Lấy phương trình thứ nhất trừ phương trình thứ hai. Phần 6 suy ra từ phần 5 bằng quy nạp theo $k$, vì $\mathbb{P}(A \cap B) \ge 0$.
+:::
+
+::: lean prop:dp-rules
 :::
 
 Phần 5 là dạng xác suất của @prop:ie-two-sets, và công thức bao hàm và loại trừ đầy đủ của @thm:inclusion-exclusion đúng cho xác suất với cùng chứng minh. Cận hợp trông có vẻ yếu, nhưng Mục 7 cho thấy nó có thể chứng minh rằng một đối tượng tồn tại.

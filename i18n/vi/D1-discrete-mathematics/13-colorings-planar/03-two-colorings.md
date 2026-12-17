@@ -1,7 +1,7 @@
 ---
 title: Hai màu và chu trình lẻ
 source: content/D1-discrete-mathematics/13-colorings-planar/03-two-colorings.md
-source_hash: "a4970dd1"
+source_hash: "bef4c0be"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Với một đồ thị $G$ các điều sau là tương đương:
 
 ::: proof
 Ta đã chứng minh ở trên rằng 1 và 2 tương đương. Việc 2 và 3 tương đương là @thm:bipartite-odd-cycle. Với chiều từ 1 sang 3 cũng có một chứng minh trực tiếp: nếu $G$ có một chu trình lẻ $C$, một cách tô 2 màu của $G$ khi thu hẹp sẽ cho một cách tô 2 màu của $C$, điều mà @prop:odd-cycle-chromatic loại trừ.
+:::
+
+::: lean thm:col-two-colorable
 :::
 
 Chứng minh của @thm:bipartite-odd-cycle trong Chương 10 cũng cho một thuật toán. Trong mỗi thành phần liên thông, chọn một đỉnh $s$ và chạy tìm kiếm theo chiều rộng từ nó. Tô một đỉnh màu 1 nếu khoảng cách từ nó tới $s$ chẵn và màu 2 nếu khoảng cách lẻ. Nếu có một cạnh nối hai đỉnh cùng màu, hai đường đi trở về $s$ và cạnh đó chứa một chu trình lẻ, và đồ thị không tô được bằng 2 màu. Hàm `TwoColor` của `examples/D1/coloring` làm việc này. Khối lượng công việc của nó là một hằng số nhân với $n + m$, giống như thuật toán tham lam.

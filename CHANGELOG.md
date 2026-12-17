@@ -87,3 +87,11 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - D1 Chapter 8 has its `::: lean` boxes, for the 18 ties that math3-lean v0.2.11 adds.
 - P1 Chapter 12 has a budget of 38 pages, not 34, in `chapter.yaml`, its vi copy and the plan: its eight Lean boxes take 4 pages, and the PDF build counts 44 pages (B001 was a fault at 29 percent over).
 - `EDITION` pins math3-lean v0.2.13 (commit `d0791946ffedbba778779e64d9c786f1095d4363`), which adds D1 Chapters 9 to 16, P1 Chapter 13 and A2 Chapters 1 to 4, and `lean/book.json` is the `book.json` of that release. v0.2.12 is not pinned, because `mhb check` found 8 L002 faults in it.
+- D1 Chapter 9 has its `::: lean` boxes, for the 25 ties that math3-lean v0.2.13 adds.
+- D1 Chapter 10 has its `::: lean` boxes, for the 24 ties that math3-lean v0.2.13 adds.
+- D1 Chapter 11 has its `::: lean` boxes, for the 22 ties that math3-lean v0.2.13 adds.
+- D1 Chapter 12 has its `::: lean` boxes, for the 14 ties that math3-lean v0.2.13 adds.
+- D1 Chapter 13 has its `::: lean` boxes, for the 17 ties that math3-lean v0.2.13 adds.
+- D1 Chapter 14 has its `::: lean` boxes, for the 17 ties that math3-lean v0.2.13 adds.
+- D1 Chapter 15 has its `::: lean` boxes, for the 31 ties that math3-lean v0.2.13 adds.
+- D1 Chapter 16 has its `::: lean` boxes, for the 26 ties that math3-lean v0.2.13 adds.

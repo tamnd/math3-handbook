@@ -1,7 +1,7 @@
 ---
 title: Số Ramsey
 source: content/D1-discrete-mathematics/14-ramsey/02-ramsey-numbers.md
-source_hash: "571ebae6"
+source_hash: "bef22c70"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Với mọi số nguyên $s, t \ge 1$ có một $n$ sao cho $K_n$ có tính ch�
 
 ::: proof
 Ta dùng quy nạp theo $s + t$. Nếu $s = 1$, thì $n = 1$ thỏa mãn: một đỉnh là một $K_1$ đỏ. Nếu $t = 1$, thì $n = 1$ thỏa mãn theo cùng cách. Bây giờ cho $s, t \ge 2$, và giả sử khẳng định đúng với mọi cặp có tổng nhỏ hơn. Khi đó có một $K_a$ có tính chất $(s - 1, t)$ và có một $K_b$ có tính chất $(s, t - 1)$. Theo @lem:ram-split, $K_{a + b}$ có tính chất $(s, t)$.
+:::
+
+::: lean thm:ramsey-finite
 :::
 
 ## Số Ramsey

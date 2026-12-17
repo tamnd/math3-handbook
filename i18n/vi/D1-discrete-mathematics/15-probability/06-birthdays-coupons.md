@@ -1,7 +1,7 @@
 ---
 title: Phép thử, ngày sinh và phiếu thưởng
 source: content/D1-discrete-mathematics/15-probability/06-birthdays-coupons.md
-source_hash: "dd539069"
+source_hash: "e2467210"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Trung bình của $X$ là $nq$ và phương sai của nó là $nq(1 - q)$.
 
 ::: proof
 Một kết cục là một từ độ dài $n$ trên $\{0, 1\}$, và một từ có $k$ chữ số một có trọng số $q^k (1 - q)^{n - k}$. Theo @thm:count-subsets, có $\binom{n}{k}$ từ như vậy. Trung bình và phương sai lấy từ @ex:dp-variance-trials.
+:::
+
+::: lean prop:dp-binomial
 :::
 
 Các xác suất có tổng bằng $(q + (1 - q))^n = 1$ theo định lý nhị thức. Phân phối này là phân phối nhị thức $\operatorname{Bin}(n, q)$, và @fig:binomial-bars vẽ nó với $n = 10$.

@@ -10,6 +10,9 @@ This section gives the definition of a graph that the rest of the volume uses, a
 A **simple graph** $G = (V, E)$ is a finite set $V$ and a set $E$ of 2-element subsets of $V$. The elements of $V$ are the **vertices** of $G$, and the elements of $E$ are the **edges** of $G$. We write $V(G)$ and $E(G)$ for the two sets when several graphs are in play.
 :::
 
+::: lean def:simple-graph
+:::
+
 An edge $\{u, v\}$ is a set of two different vertices, so a simple graph has no loops. It is an element of the set $E$, so no edge appears twice. From now on, **graph** means simple graph, and multigraphs come back only where a section says so. We usually write $n = \lvert V \rvert$ and $m = \lvert E \rvert$, and we write the edge $\{u, v\}$ as $uv$ for short. Then $uv$ and $vu$ are the same edge.
 
 ::: definition def:graph-adjacent (Adjacent, neighbour)

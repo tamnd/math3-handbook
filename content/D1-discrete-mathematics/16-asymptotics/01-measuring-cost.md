@@ -85,6 +85,9 @@ The algorithm returns $\mathit{mid}$ only when $a_{\mathit{mid}} = x$, so a retu
 Now we count rounds. Let $L = \mathit{hi} - \mathit{lo}$ be the length of the interval before a round, and let $h = \lfloor L/2 \rfloor$, so that $\mathit{mid} = \mathit{lo} + h$. The left part has the length $h$, and the right part has the length $L - h - 1 \le h$. So after the round the length is at most $\lfloor L/2 \rfloor$. After $k$ rounds the length is at most $\lfloor n / 2^k \rfloor$, since $\lfloor \lfloor m/2 \rfloor / 2 \rfloor = \lfloor m/4 \rfloor$ and so on. Let $k = \lfloor \log_2 n \rfloor + 1$. Then $2^k > n$, so after $k$ rounds the length is 0, and the loop stops if it has not returned before.
 :::
 
+::: lean prop:asy-binary-search
+:::
+
 For a sorted list of a million names, binary search needs at most $\lfloor \log_2 10^6 \rfloor + 1 = 20$ comparisons, and linear search may need a million. In @exr:asy-binary-cost you show that some searches need all $\lfloor \log_2 n \rfloor + 1$ rounds.
 
 ::: pitfall pit:asy-mid-overflow (Computing the middle)

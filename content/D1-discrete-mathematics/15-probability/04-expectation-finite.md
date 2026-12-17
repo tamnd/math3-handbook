@@ -56,6 +56,9 @@ In particular $\mathbb{E}[X_1 + \dots + X_n] = \mathbb{E}[X_1] + \dots + \mathbb
 By @def:expectation-finite, $\mathbb{E}[aX + bY] = \sum_\omega p(\omega) \bigl(a X(\omega) + b Y(\omega)\bigr)$. Split the sum into two sums and take $a$ and $b$ out. The second claim follows by induction on $n$.
 :::
 
+::: lean thm:linearity-expectation-finite
+:::
+
 The proof is two lines, but the theorem is strong because $X$ and $Y$ may depend on each other in any way. Together with indicators it computes expectations without the distribution: if $X$ counts the events $A_1, \dots, A_n$ that happen, then
 $$ \mathbb{E}[X] = \mathbb{P}(A_1) + \dots + \mathbb{P}(A_n) . $$ {#eq:dp-count-mean}
 

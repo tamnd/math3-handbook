@@ -18,6 +18,9 @@ We showed "only if" above. For "if", suppose $G$ has no odd cycle. It is enough 
 Suppose an edge $uv$ has both ends on one side, so $d(s, u)$ and $d(s, v)$ have the same parity. Take a shortest path from $s$ to $u$, the edge $uv$, and a shortest path from $v$ back to $s$. This is a closed walk of length $d(s, u) + 1 + d(s, v)$, which is odd. By @prop:conn-odd-closed-walk it contains an odd cycle, a contradiction. So each edge joins the two sides, and $G$ is bipartite.
 :::
 
+::: lean thm:bipartite-odd-cycle
+:::
+
 The proof is an algorithm. Run breadth-first search from a vertex of each component, and give each vertex the parity of its distance as its colour. Then check each edge. If no edge joins two vertices of one colour, the colouring shows that $G$ is bipartite. If an edge $uv$ does, then $d(s, u) = d(s, v)$, since the distances of the ends of an edge differ by at most 1. Go up the search tree from $u$ and from $v$ until the two ways meet at a vertex $w$. The two tree paths and the edge $uv$ form a cycle of length $2(d(s, u) - d(s, w)) + 1$, which is odd. @fig:odd-cycle-bipartite shows both cases.
 
 ::: figure fig:odd-cycle-bipartite {fig=d1-odd-cycle-bipartite width=0.75}

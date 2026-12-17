@@ -1,7 +1,7 @@
 ---
 title: Tô màu cạnh
 source: content/D1-discrete-mathematics/13-colorings-planar/08-edge-colorings.md
-source_hash: "18251b0a"
+source_hash: "8d3ce4f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Một phương pháp tham lam tô mỗi cạnh bằng màu nhỏ nhất chưa đ
 
 ::: theorem thm:col-vizing (Định lý Vizing)
 Mỗi đồ thị $G$ có $\Delta(G) \le \chi'(G) \le \Delta(G) + 1$.
+:::
+
+::: lean thm:col-vizing
 :::
 
 Ta không chứng minh định lý này; xem [@west2001, Section 7.1]. Cả hai giá trị đều xảy ra. Một chu trình chẵn có $\chi' = 2 = \Delta$. Một chu trình lẻ $C_n$ có $\chi' = 3 = \Delta + 1$, vì mỗi lớp màu là một cặp ghép có nhiều nhất $(n - 1)/2$ trong số $n$ cạnh, nên hai lớp không thể chứa hết các cạnh.

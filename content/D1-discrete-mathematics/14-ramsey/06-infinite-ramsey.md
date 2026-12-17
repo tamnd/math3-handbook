@@ -42,6 +42,9 @@ Schur's theorem finds $x$, $y$, $x + y$ in one color. Another pattern is the ari
 For each $r \ge 1$ and $k \ge 1$ there is a number $W(r, k)$ such that each coloring of $\{1, \dots, W(r, k)\}$ with $r$ colors has a monochromatic $k$-term arithmetic progression.
 :::
 
+::: lean thm:van-der-waerden
+:::
+
 We do not prove the theorem here. Its proof uses an induction on $k$ in which the number of colors grows fast, and the bounds that come out of it are huge [@graham1990]. The smallest case is easy to state.
 
 ::: example ex:ram-vdw (Two colors and three terms)

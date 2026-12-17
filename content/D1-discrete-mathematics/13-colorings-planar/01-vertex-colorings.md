@@ -52,6 +52,9 @@ $$ \chi(G) \ge \omega(G) \qquad \text{and} \qquad \chi(G) \ge \frac{n}{\alpha(G)
 Let $c$ be a coloring with $k = \chi(G)$ colors. The vertices of a clique $S$ have pairwise different colors, so $c$ is injective on $S$ and $\lvert S \rvert \le k$. This holds for a largest clique, so $\omega(G) \le k$. For the second bound, the $k$ color classes are independent sets, so each has at most $\alpha(G)$ vertices. They partition the vertex set, so $n \le k \, \alpha(G)$.
 :::
 
+::: lean prop:col-lower-bounds
+:::
+
 ::: example ex:col-wheel (The exams of the school)
 The graph of the exams is the wheel $W_5$: a hub, mathematics, joined to the five vertices of a cycle $C_5$. A triangle is a clique, and $W_5$ has no clique of size 4. So $\omega(W_5) = 3$, and the first bound gives $\chi(W_5) \ge 3$.
 

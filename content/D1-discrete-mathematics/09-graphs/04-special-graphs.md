@@ -46,6 +46,9 @@ In particular, if $G$ is $k$-regular with $k \ge 1$, then $\lvert X \rvert = \lv
 Each edge has exactly one end in $X$. So the pairs $(x, e)$ with $x \in X$ and $x \in e$ are in bijection with the edges, and their number is $\lvert E \rvert$; counted by vertices it is the sum of the degrees in $X$. The same holds for $Y$. If $G$ is $k$-regular, the two sums are $k \lvert X \rvert$ and $k \lvert Y \rvert$, and since $k \ge 1$ we can divide by $k$.
 :::
 
+::: lean prop:graph-bipartite-sides
+:::
+
 ## Hypercubes and the Petersen graph
 
 ::: definition def:graph-hypercube (Hypercube)

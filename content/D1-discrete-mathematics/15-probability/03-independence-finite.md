@@ -24,6 +24,9 @@ If $A$ and $B$ are independent, then so are $A$ and $B^c$, $A^c$ and $B$, and $A
 $A$ is the disjoint union of $A \cap B$ and $A \cap B^c$, so $\mathbb{P}(A \cap B^c) = \mathbb{P}(A) - \mathbb{P}(A) \, \mathbb{P}(B) = \mathbb{P}(A) \, \mathbb{P}(B^c)$ by @prop:dp-rules. This is the first claim. The second claim is the first with $A$ and $B$ swapped. Apply the first claim to $A^c$ and $B$ for the third.
 :::
 
+::: lean prop:dp-independent-complement
+:::
+
 ::: example ex:dp-pairwise (Pairwise but not independent)
 Toss two fair coins. Let $A$ be "the first coin shows heads", $B$ "the second coin shows heads" and $C$ "the two coins agree". Each event has the probability $1/2$, and each intersection of two of them is the single outcome $HH$, with the probability $1/4$. So the three events are pairwise independent. But $A \cap B \cap C = \{HH\}$ has the probability $1/4$ and not $1/8$. Any two of the events decide the third, so the three events together are not independent.
 :::

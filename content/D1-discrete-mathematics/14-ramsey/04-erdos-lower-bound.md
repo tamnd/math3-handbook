@@ -28,6 +28,9 @@ For $k = 3$ the right side is $2^{2.5}/6 < 5.7/6 < 1$. When $k$ grows by 1, the 
 So fewer than $2^{\binom{n}{2}}$ colorings are bad, and some coloring of $K_n$ is good. Then $R(k, k) > n$. Since $R(k, k)$ is an integer and $n = \lfloor 2^{k/2} \rfloor$, this gives $R(k, k) \ge n + 1 > 2^{k/2}$.
 :::
 
+::: lean thm:erdos-lower-bound
+:::
+
 Together with @eq:ram-four-k,
 $$ \sqrt{2}^{\,k} < R(k, k) < 4^{k} \quad \text{for } k \ge 3 . $$ {#eq:ram-diagonal}
 Both bounds are exponential in $k$, but with different bases. For $k = 10$ they give $32 < R(10, 10) < 4^9 = 262\,144$. Closing this gap is one of the main open problems of combinatorics. In 2023 M. Campos, S. Griffiths, R. Morris and J. Sahasrabudhe lowered the base 4 of the upper bound to $4 - \varepsilon$ for a small fixed $\varepsilon > 0$ [@campos2026]. Nobody has raised the base $\sqrt{2}$ of the lower bound since 1947.

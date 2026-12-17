@@ -18,6 +18,9 @@ A greedy method colors each edge with the least color not used at its two ends. 
 Every graph $G$ has $\Delta(G) \le \chi'(G) \le \Delta(G) + 1$.
 :::
 
+::: lean thm:col-vizing
+:::
+
 We do not prove the theorem; see [@west2001, Section 7.1]. Both values occur. An even cycle has $\chi' = 2 = \Delta$. An odd cycle $C_n$ has $\chi' = 3 = \Delta + 1$, since each color class is a matching with at most $(n - 1)/2$ of the $n$ edges, so two classes cannot hold them all.
 
 ## A round robin

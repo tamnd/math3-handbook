@@ -28,6 +28,9 @@ Each coloring of the edges of $K_6$ in red and blue has a monochromatic triangle
 Fix a vertex $v$. It has 5 edges, and each of them is red or blue. By the general pigeonhole principle (@thm:pigeonhole-general), at least $\lceil 5/2 \rceil = 3$ of them have the same color. Say that the edges from $v$ to $a$, $b$ and $c$ are red; the other case is the same with the colors swapped. Look at the three edges $ab$, $bc$ and $ac$. If one of them is red, say $ab$, then $v$, $a$ and $b$ form a red triangle. If none of them is red, then $a$, $b$ and $c$ form a blue triangle.
 :::
 
+::: lean thm:r33
+:::
+
 @fig:k6-coloring shows the proof on one coloring. The argument does not find the triangle by a search. It looks at one vertex, and the pigeonhole principle points to three of its neighbours.
 
 In the language of graphs, @thm:r33 says: every graph on 6 vertices has a triangle, or its complement has a triangle. For example, the cycle $C_6$ has no triangle, and its complement contains the triangles $\{1, 3, 5\}$ and $\{2, 4, 6\}$.

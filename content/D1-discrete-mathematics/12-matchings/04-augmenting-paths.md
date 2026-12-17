@@ -46,6 +46,9 @@ Conversely, suppose that $M$ is not maximum, and let $M'$ be a matching with $\l
 The set $M \mathbin{\triangle} M'$ has more edges of $M'$ than of $M$, so some component of $H$ also has more edges of $M'$. This component is a path $P$ that starts and ends with an edge of $M'$. Let $v$ be an end of $P$. If $v$ were covered by an edge $e$ of $M$, then $e$ would not be in $M'$, since the edge of $M'$ at $v$ is on $P$ and is not in $M$. So $e$ would be an edge of $H$ at $v$, and $v$ would have degree 2 in $H$. This is false for an end of a path. So both ends of $P$ are free for $M$, and $P$ is an augmenting path for $M$.
 :::
 
+::: lean thm:berge
+:::
+
 The theorem gives a method: start with any matching, find an augmenting path, switch, and repeat. Each switch adds one edge, so at most $n/2$ switches occur in a graph with $n$ vertices. The hard part is the search for an augmenting path.
 
 ## The algorithm for bipartite graphs

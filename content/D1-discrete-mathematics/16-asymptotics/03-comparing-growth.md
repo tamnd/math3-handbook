@@ -37,6 +37,9 @@ each function grows faster than the one before it.
 We leave the proof to @exr:asy-growth-proof.
 :::
 
+::: lean prop:growth-hierarchy
+:::
+
 The method of @exr:asy-growth-proof also shows that $(\log_2 n)^k / n^{\varepsilon} \to 0$ for each real $\varepsilon > 0$: in part 3, use $c = 2^{\varepsilon}$ in part 1. This uses real powers, which N1 defines. So a logarithm grows slower than every positive power, however small. The curves of @fig:growth-curves show the list for small $n$. For small $n$ the order can be different, as $2^3 < 3^2$ shows, and the proposition only speaks about large $n$.
 
 ## Logarithms

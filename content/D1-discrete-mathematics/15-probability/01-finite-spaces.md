@@ -65,6 +65,9 @@ Part 1: the empty sum is 0, the sum over $\Omega$ is 1 by @def:finite-probabilit
 Part 5: $A \cup B$ is the disjoint union of $A$ and $B \setminus A$, and $B$ is the disjoint union of $A \cap B$ and $B \setminus A$. By part 2, $\mathbb{P}(A \cup B) = \mathbb{P}(A) + \mathbb{P}(B \setminus A)$ and $\mathbb{P}(B) = \mathbb{P}(A \cap B) + \mathbb{P}(B \setminus A)$. Subtract the second equation from the first. Part 6 follows from part 5 by induction on $k$, since $\mathbb{P}(A \cap B) \ge 0$.
 :::
 
+::: lean prop:dp-rules
+:::
+
 Part 5 is the probability form of @prop:ie-two-sets, and the full inclusion and exclusion formula of @thm:inclusion-exclusion holds for probabilities with the same proof. The union bound looks weak, but Section 7 shows that it can prove that an object exists.
 
 ::: example ex:dp-complement (The complement)

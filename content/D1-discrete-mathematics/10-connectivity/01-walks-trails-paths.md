@@ -40,6 +40,9 @@ If a graph has a walk from $u$ to $v$, then it has a path from $u$ to $v$, whose
 Among all walks from $u$ to $v$ that use only vertices and edges of the given walk, take one of the smallest length, $W = (v_0, \dots, v_k)$. Suppose two of its vertices are equal, $v_i = v_j$ with $i < j$. Then $(v_0, \dots, v_i, v_{j+1}, \dots, v_k)$ is a walk from $u$ to $v$ of length $k - (j - i) < k$, since $v_i = v_j$ is adjacent to $v_{j+1}$. It uses only the vertices and edges of $W$. This contradicts the choice of $W$, so the vertices of $W$ are all different, and $W$ is a path.
 :::
 
+::: lean prop:walk-contains-path
+:::
+
 The proof cuts out the part of the walk between two visits of the same vertex. Repeat the cut until no vertex appears twice. For the walk $(1, 2, 5, 2, 3)$ of @fig:walk-trail-path, the vertex 2 appears at the places 1 and 3, and the cut gives the path $(1, 2, 3)$.
 
 The same idea finds cycles in closed walks. A closed walk can have no cycle at all, as $(u, v, u)$ shows. A closed walk of odd length is different.

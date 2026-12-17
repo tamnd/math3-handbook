@@ -1,7 +1,7 @@
 ---
 title: Phương sai và bất đẳng thức Chebyshev
 source: content/D1-discrete-mathematics/15-probability/05-variance-chebyshev.md
-source_hash: "0bfe9c87"
+source_hash: "cb3dc070"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ $$ \mathbb{P}\bigl(\lvert X - \mu \rvert \ge t\bigr) \le \frac{\operatorname{Var
 
 ::: proof
 Các biến cố $\{\lvert X - \mu \rvert \ge t\}$ và $\{(X - \mu)^2 \ge t^2\}$ là một. Áp dụng @prop:dp-markov cho biến ngẫu nhiên $(X - \mu)^2 \ge 0$ với $a = t^2$; trung bình của nó là $\operatorname{Var}(X)$.
+:::
+
+::: lean thm:chebyshev-finite
 :::
 
 Bất đẳng thức Chebyshev nói rằng một biến ngẫu nhiên hiếm khi nằm cách trung bình của nó nhiều độ lệch chuẩn: với $t = k \sqrt{\operatorname{Var}(X)}$, cận là $1/k^2$. Cận này thường còn xa giá trị thật, nhưng nó đúng với mọi biến ngẫu nhiên, và nó chỉ cần phương sai.

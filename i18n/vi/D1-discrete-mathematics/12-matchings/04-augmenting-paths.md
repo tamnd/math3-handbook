@@ -1,7 +1,7 @@
 ---
 title: Đường tăng
 source: content/D1-discrete-mathematics/12-matchings/04-augmenting-paths.md
-source_hash: "556b7977"
+source_hash: "f423ddb3"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Nếu $G$ có một đường tăng đối với $M$ thì @prop:match-switch cho
 Ngược lại, giả sử $M$ không phải là lớn nhất, và cho $M'$ là một cặp ghép với $\lvert M' \rvert > \lvert M \rvert$. Cho $H$ là đồ thị trên các đỉnh của $G$ với tập cạnh $M \mathbin{\triangle} M'$. Một đỉnh là đầu mút của nhiều nhất một cạnh của $M$ và nhiều nhất một cạnh của $M'$, nên mỗi đỉnh có bậc nhiều nhất là 2 trong $H$. Một đồ thị liên thông có mọi bậc nhiều nhất là 2 là một đường đi hoặc một chu trình: một hành trình từ một đỉnh có bậc nhỏ nhất có thể đi tiếp cho tới khi nó quay về hoặc dừng lại. Dọc theo mỗi thành phần liên thông của $H$, các cạnh lần lượt thuộc $M$ và thuộc $M'$, vì hai cạnh của cùng một cặp ghép không có đầu mút chung. Vậy mỗi chu trình của $H$ có độ dài chẵn và có số cạnh của $M$ bằng số cạnh của $M'$.
 
 Tập $M \mathbin{\triangle} M'$ có nhiều cạnh của $M'$ hơn cạnh của $M$, nên có một thành phần liên thông của $H$ cũng có nhiều cạnh của $M'$ hơn. Thành phần này là một đường đi $P$ bắt đầu và kết thúc bằng một cạnh của $M'$. Cho $v$ là một đầu mút của $P$. Nếu $v$ được phủ bởi một cạnh $e$ của $M$ thì $e$ không nằm trong $M'$, vì cạnh của $M'$ tại $v$ nằm trên $P$ và không nằm trong $M$. Khi đó $e$ sẽ là một cạnh của $H$ tại $v$, và $v$ sẽ có bậc 2 trong $H$. Điều này sai với một đầu mút của một đường đi. Vậy cả hai đầu mút của $P$ đều tự do đối với $M$, và $P$ là một đường tăng đối với $M$.
+:::
+
+::: lean thm:berge
 :::
 
 Định lý cho một phương pháp: bắt đầu với một cặp ghép bất kỳ, tìm một đường tăng, đổi, và lặp lại. Mỗi phép đổi thêm một cạnh, nên có nhiều nhất $n/2$ phép đổi trong một đồ thị có $n$ đỉnh. Phần khó là việc tìm một đường tăng.

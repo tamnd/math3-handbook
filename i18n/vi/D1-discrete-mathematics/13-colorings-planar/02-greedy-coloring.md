@@ -1,7 +1,7 @@
 ---
 title: Thuật toán tham lam và cận Δ + 1
 source: content/D1-discrete-mathematics/13-colorings-planar/02-greedy-coloring.md
-source_hash: "12323b88"
+source_hash: "f991b6e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ Với mọi thứ tự của các đỉnh, @alg:greedy-coloring trả về một
 
 ::: proof
 Khi thuật toán tô $v_i$, nó cho $v_i$ một màu mà không đỉnh kề nào đứng trước có. Lấy một cạnh $v_i v_j$ với $i < j$. Khi $v_j$ được tô, $v_i$ là một đỉnh kề đứng trước, nên $c(v_j) \ne c(v_i)$. Vậy $c$ là một cách tô màu. Tập $U$ ở bước 2 có nhiều nhất $\deg(v_i) \le \Delta(G)$ phần tử, nên một trong các số $1, \dots, \Delta(G) + 1$ không nằm trong $U$, và màu trống nhỏ nhất không vượt quá $\Delta(G) + 1$.
+:::
+
+::: lean thm:greedy-bound
 :::
 
 Cận này đạt được. Đồ thị đầy đủ $K_n$ có $\Delta = n - 1$ và $\chi = n$. Một chu trình lẻ có $\Delta = 2$ và, như Mục 3 cho thấy, $\chi = 3$. Với nhiều đồ thị nó rất xa giá trị thật: một hình sao có $n - 1$ lá có $\Delta = n - 1$ và $\chi = 2$.

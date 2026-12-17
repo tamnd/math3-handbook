@@ -1,7 +1,7 @@
 ---
 title: Bổ đề bắt tay
 source: content/D1-discrete-mathematics/09-graphs/03-handshake-lemma.md
-source_hash: "6532ac0d"
+source_hash: "60302cd2"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ \sum_{v \in V} \deg(v) = 2 \lvert E \rvert . $$ {#eq:graph-handshake}
 
 ::: proof
 Đếm các cặp $(v, e)$ với $v \in V$, $e \in E$ và $v \in e$, như trong @fig:handshake. Với một đỉnh $v$ cố định, có $\deg(v)$ cạnh như thế, nên số cặp bằng tổng các bậc. Với một cạnh $e$ cố định, có 2 đỉnh như thế, là hai đầu mút của nó, nên số cặp bằng $2 \lvert E \rvert$. Hai cách đếm cho cùng kết quả, theo [[double-counting|đếm bằng hai cách]]. Đây chính là chứng minh của @prop:handshake-count với những từ ngữ khác.
+:::
+
+::: lean thm:handshake
 :::
 
 ::: figure fig:handshake {fig=d1-handshake width=0.6}

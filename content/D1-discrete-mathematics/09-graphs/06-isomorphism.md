@@ -30,6 +30,9 @@ For all graphs $G$, $H$, $K$: $G \cong G$; if $G \cong H$ then $H \cong G$; and 
 The identity map of $V(G)$ is an isomorphism from $G$ to $G$. If $f$ is an isomorphism from $G$ to $H$, then its inverse $f^{-1}$ is a bijection, and for $x = f(u)$ and $y = f(v)$ the condition reads $f^{-1}(x) f^{-1}(y) \in E(G) \iff xy \in E(H)$. So $f^{-1}$ is an isomorphism from $H$ to $G$. If $f\colon G \to H$ and $g\colon H \to K$ are isomorphisms, then $g \circ f$ is a bijection and $uv \in E(G) \iff f(u)f(v) \in E(H) \iff g(f(u)) g(f(v)) \in E(K)$.
 :::
 
+::: lean prop:graph-isomorphism-equivalence
+:::
+
 So the graphs fall into [isomorphism classes]{.idx}. When we say "the" Petersen graph or "the" cycle $C_5$, we mean a class: any graph in it will do. The classes are the [unlabelled graphs]{.idx}, and the graphs on a fixed set $V$ are the [labelled graphs]{.idx}.
 
 ::: example ex:graph-c5-self-complementary ($C_5$ is isomorphic to its complement)

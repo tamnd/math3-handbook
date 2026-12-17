@@ -30,6 +30,9 @@ Let $c$ be a coloring of $G$, and let $K$ be a Kempe chain in the colors $i$ and
 Let $xy$ be an edge. If neither end is in $K$, nothing changes at $xy$. If both ends are in $K$, both colors are exchanged, and they stay different. Suppose $x \in K$ and $y \notin K$. If $c(y)$ were $i$ or $j$, then $y$ would be a vertex of $G_{ij}$ joined to $x$, and so it would lie in the component $K$ of $x$. Hence $c(y)$ is neither $i$ nor $j$, and the new color of $x$, which is $i$ or $j$, differs from $c(y)$.
 :::
 
+::: lean lem:col-kempe-swap
+:::
+
 ## Five colors
 
 ::: theorem thm:five-color (The five color theorem)

@@ -1,7 +1,7 @@
 ---
 title: Bài toán bữa tiệc
 source: content/D1-discrete-mathematics/14-ramsey/01-party-problem.md
-source_hash: "09ad4ce9"
+source_hash: "f99db723"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Mọi cách tô màu các cạnh của $K_6$ bằng đỏ và xanh đều có m�
 
 ::: proof
 Cố định một đỉnh $v$. Nó có 5 cạnh, và mỗi cạnh là đỏ hoặc xanh. Theo nguyên lý chuồng bồ câu tổng quát (@thm:pigeonhole-general), có ít nhất $\lceil 5/2 \rceil = 3$ cạnh trong số đó cùng màu. Giả sử các cạnh từ $v$ tới $a$, $b$ và $c$ là đỏ; trường hợp kia giống hệt khi đổi chỗ hai màu. Xét ba cạnh $ab$, $bc$ và $ac$. Nếu một trong số chúng là đỏ, chẳng hạn $ab$, thì $v$, $a$ và $b$ tạo thành một tam giác đỏ. Nếu không cạnh nào là đỏ, thì $a$, $b$ và $c$ tạo thành một tam giác xanh.
+:::
+
+::: lean thm:r33
 :::
 
 @fig:k6-coloring minh họa chứng minh trên một cách tô màu. Lập luận không tìm tam giác bằng cách dò tìm. Nó xét một đỉnh, và nguyên lý chuồng bồ câu chỉ ra ba đỉnh kề của đỉnh đó.

@@ -1,7 +1,7 @@
 ---
 title: Tìm kiếm theo chiều sâu và cầu
 source: content/D1-discrete-mathematics/10-connectivity/04-depth-first-search.md
-source_hash: "5906db1c"
+source_hash: "33bcdcfc"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Cho $T$ là cây của một phép tìm kiếm theo chiều sâu trên một đ�
 
 ::: proof
 Giả sử phép tìm kiếm đánh dấu $u$ trước $v$. Khi $\mathrm{visit}(u)$ bắt đầu, $v$ chưa được thấy. Lời gọi $\mathrm{visit}(u)$ xét đỉnh kề $v$ của nó trước khi kết thúc. Tại thời điểm đó, hoặc $v$ đã được thấy, và khi đó nó đã được đánh dấu trong lúc chạy $\mathrm{visit}(u)$, hoặc nó chưa được thấy, và khi đó $\mathrm{visit}(u)$ gọi $\mathrm{visit}(v)$. Trong cả hai trường hợp $v$ được đánh dấu trong lúc chạy $\mathrm{visit}(u)$, nên $v$ là một hậu duệ của $u$.
+:::
+
+::: lean prop:conn-dfs-ancestor
 :::
 
 Tìm kiếm theo chiều rộng có tính chất ngược lại: các cạnh không thuộc cây của nó nối các đỉnh trong cùng một lớp hoặc trong hai lớp liền nhau, và không bao giờ nối một đỉnh với một tổ tiên cao hơn từ hai lớp trở lên.

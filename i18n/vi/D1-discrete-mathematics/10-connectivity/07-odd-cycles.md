@@ -1,7 +1,7 @@
 ---
 title: Đồ thị hai phía và chu trình lẻ
 source: content/D1-discrete-mathematics/10-connectivity/07-odd-cycles.md
-source_hash: "7578a16f"
+source_hash: "e1170422"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Một đồ thị là hai phía khi và chỉ khi nó không có chu trình nào
 Ta đã chứng minh chiều “chỉ khi” ở trên. Với chiều “khi”, giả sử $G$ không có chu trình lẻ. Chỉ cần chia từng thành phần, vì các phía của các thành phần gộp lại cho các phía của $G$. Vì vậy cho $G$ liên thông, và cố định một đỉnh $s$. Đặt các đỉnh $v$ có $d(s, v)$ chẵn vào một phía và các đỉnh có $d(s, v)$ lẻ vào phía kia.
 
 Giả sử một cạnh $uv$ có cả hai đầu mút ở cùng một phía, tức là $d(s, u)$ và $d(s, v)$ cùng tính chẵn lẻ. Lấy một đường đi ngắn nhất từ $s$ tới $u$, cạnh $uv$, và một đường đi ngắn nhất từ $v$ quay về $s$. Đây là một hành trình khép kín có độ dài $d(s, u) + 1 + d(s, v)$, là một số lẻ. Theo @prop:conn-odd-closed-walk, nó chứa một chu trình lẻ, mâu thuẫn. Vì vậy mỗi cạnh nối hai phía với nhau, và $G$ là hai phía.
+:::
+
+::: lean thm:bipartite-odd-cycle
 :::
 
 Chứng minh chính là một thuật toán. Chạy tìm kiếm theo chiều rộng từ một đỉnh của mỗi thành phần, và gán cho mỗi đỉnh màu là tính chẵn lẻ của khoảng cách của nó. Sau đó kiểm tra từng cạnh. Nếu không có cạnh nào nối hai đỉnh cùng màu, cách tô màu cho thấy $G$ là hai phía. Nếu có một cạnh $uv$ như vậy, thì $d(s, u) = d(s, v)$, vì khoảng cách của hai đầu mút của một cạnh chênh nhau nhiều nhất 1. Đi ngược lên cây tìm kiếm từ $u$ và từ $v$ cho tới khi hai lối đi gặp nhau tại một đỉnh $w$. Hai đường đi trên cây và cạnh $uv$ tạo thành một chu trình có độ dài $2(d(s, u) - d(s, w)) + 1$, là một số lẻ. @fig:odd-cycle-bipartite cho thấy cả hai trường hợp.

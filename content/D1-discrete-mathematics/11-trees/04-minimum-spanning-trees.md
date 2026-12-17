@@ -24,6 +24,9 @@ Let $G$ be a connected weighted graph, and let $F$ be a set of edges that lies i
 Let $T$ be a minimum spanning tree that contains $F$. If $e \in T$ we are done. If not, let $e = uv$ with $u \in S$. By @prop:tree-exchange, $e$ and the path from $u$ to $v$ in $T$ form a cycle. The path starts in $S$ and ends outside $S$, so it has an edge $f$ in the cut of $S$. Then $T' = T + e - f$ is a spanning tree, and $w(T') = w(T) + w(e) - w(f) \le w(T)$, since $e$ has the smallest weight in the cut. So $T'$ is also a minimum spanning tree. It contains $e$, and it contains $F$, since $f$ is in the cut and no edge of $F$ is.
 :::
 
+::: lean thm:cut-property
+:::
+
 With $F = \emptyset$ the theorem says that a lightest edge of any cut lies in some minimum spanning tree. @fig:cut-property shows a cut whose lightest edge is heavier than many edges of the graph. The argument of the proof shows more: if $e$ is the only lightest edge of the cut, then $w(T') < w(T)$ for each $T$ without $e$, so every minimum spanning tree contains $e$.
 
 ::: figure fig:cut-property {fig=d1-cut-property width=0.5}

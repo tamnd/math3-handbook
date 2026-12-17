@@ -1,7 +1,7 @@
 ---
 title: Đồ thị đơn
 source: content/D1-discrete-mathematics/09-graphs/02-simple-graphs.md
-source_hash: "d476b0d0"
+source_hash: "91f16f04"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mục này đưa ra định nghĩa đồ thị mà phần còn lại của tập
 
 ::: definition def:simple-graph (Đồ thị đơn)
 Một **đồ thị đơn** $G = (V, E)$ gồm một tập hữu hạn $V$ và một tập $E$ các tập con 2 phần tử của $V$. Các phần tử của $V$ là các **đỉnh** của $G$, và các phần tử của $E$ là các **cạnh** của $G$. Khi đang xét nhiều đồ thị cùng lúc, ta viết $V(G)$ và $E(G)$ cho hai tập này.
+:::
+
+::: lean def:simple-graph
 :::
 
 Một cạnh $\{u, v\}$ là một tập gồm hai đỉnh khác nhau, nên đồ thị đơn không có khuyên. Mỗi cạnh là một phần tử của tập $E$, nên không cạnh nào xuất hiện hai lần. Từ nay trở đi, **đồ thị** nghĩa là đồ thị đơn, và đa đồ thị chỉ quay lại ở những chỗ có nói rõ. Ta thường viết $n = \lvert V \rvert$ và $m = \lvert E \rvert$, và viết gọn cạnh $\{u, v\}$ thành $uv$. Khi đó $uv$ và $vu$ là cùng một cạnh.

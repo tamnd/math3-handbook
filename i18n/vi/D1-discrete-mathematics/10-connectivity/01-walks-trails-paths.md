@@ -1,7 +1,7 @@
 ---
 title: Hành trình, đường đi không lặp cạnh, đường đi và chu trình
 source: content/D1-discrete-mathematics/10-connectivity/01-walks-trails-paths.md
-source_hash: "2559ba8d"
+source_hash: "a32eb3c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Nếu một đồ thị có một hành trình từ $u$ tới $v$, thì nó có 
 
 ::: proof
 Trong tất cả các hành trình từ $u$ tới $v$ chỉ dùng các đỉnh và các cạnh của hành trình đã cho, lấy một hành trình có độ dài nhỏ nhất, $W = (v_0, \dots, v_k)$. Giả sử hai đỉnh của nó bằng nhau, $v_i = v_j$ với $i < j$. Khi đó $(v_0, \dots, v_i, v_{j+1}, \dots, v_k)$ là một hành trình từ $u$ tới $v$ có độ dài $k - (j - i) < k$, vì $v_i = v_j$ kề với $v_{j+1}$. Nó chỉ dùng các đỉnh và các cạnh của $W$. Điều này mâu thuẫn với cách chọn $W$, nên các đỉnh của $W$ đôi một khác nhau, và $W$ là một đường đi.
+:::
+
+::: lean prop:walk-contains-path
 :::
 
 Chứng minh cắt bỏ phần của hành trình nằm giữa hai lần đi qua cùng một đỉnh. Lặp lại phép cắt cho tới khi không đỉnh nào xuất hiện hai lần. Với hành trình $(1, 2, 5, 2, 3)$ của @fig:walk-trail-path, đỉnh 2 xuất hiện ở vị trí 1 và vị trí 3, và phép cắt cho đường đi $(1, 2, 3)$.

@@ -10,6 +10,9 @@ In @sec:matchings-covers we saw that $\nu(G) \le \beta(G)$ for every graph, and 
 In a bipartite graph $G$ the largest size of a matching equals the smallest size of a vertex cover: $\nu(G) = \beta(G)$.
 :::
 
+::: lean thm:konig
+:::
+
 @fig:konig-cover shows both objects for the graph of @fig:matching. The proof below derives the theorem from @thm:hall. Let $X$ and $Y$ be the sides of $G$, and let
 $$ d = \max_{S \subseteq X} \bigl( \lvert S \rvert - \lvert N(S) \rvert \bigr) , $$
 the largest [deficiency]{.idx} of a set. The empty set gives $0$, so $d \ge 0$, and Hall's condition says exactly that $d = 0$.

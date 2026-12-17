@@ -28,6 +28,9 @@ Fix the algorithm and $n$, and look at its decision tree. Take the $n!$ inputs t
 A binary tree of height $h$ has at most $2^h$ leaves. This holds for $h = 0$, where the tree is a single leaf. A tree of height $h \ge 1$ has a root with at most two subtrees of height at most $h - 1$, and by induction each of them has at most $2^{h-1}$ leaves. So $2^h \ge n!$, which gives $h \ge \log_2 n!$, and $h \ge \lceil \log_2 n! \rceil$ since $h$ is an integer. By @eq:asy-log-factorial, $\log_2 n! \ge \frac{n}{2} \log_2 \frac{n}{2}$, which is $\Omega(n \log n)$.
 :::
 
+::: lean thm:comparison-lower-bound
+:::
+
 So merge sort is optimal up to a constant factor. For small $n$ the bound is close to exact. For $n = 4$ it gives $\lceil \log_2 24 \rceil = 5$, and merge sort makes at most 5 comparisons. For $n = 5$ it gives $\lceil \log_2 120 \rceil = 7$, and merge sort can make 8; a cleverer method of L. R. Ford and S. M. Johnson sorts five elements with 7 comparisons.
 
 The bound also holds on average, over a uniformly random ordering of the input: the average depth of the leaves of a binary tree with $N$ leaves is at least $\log_2 N$ (@exr:asy-sorting-average). So quicksort, with its $2 n \ln n \approx 1.39 \, n \log_2 n$ comparisons on average, is within a factor of about 1.4 of the best possible average.

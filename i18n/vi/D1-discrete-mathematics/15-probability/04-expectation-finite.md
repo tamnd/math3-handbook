@@ -1,7 +1,7 @@
 ---
 title: Biến ngẫu nhiên và kỳ vọng
 source: content/D1-discrete-mathematics/15-probability/04-expectation-finite.md
-source_hash: "6d572059"
+source_hash: "7554bf8c"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ $$ \mathbb{E}[aX + bY] = a \, \mathbb{E}[X] + b \, \mathbb{E}[Y] . $$
 
 ::: proof
 Theo @def:expectation-finite, $\mathbb{E}[aX + bY] = \sum_\omega p(\omega) \bigl(a X(\omega) + b Y(\omega)\bigr)$. Tách tổng thành hai tổng và đưa $a$ và $b$ ra ngoài. Khẳng định thứ hai suy ra bằng quy nạp theo $n$.
+:::
+
+::: lean thm:linearity-expectation-finite
 :::
 
 Chứng minh chỉ có hai dòng, nhưng định lý mạnh vì $X$ và $Y$ có thể phụ thuộc vào nhau theo bất kỳ cách nào. Cùng với các biến chỉ thị, nó tính được kỳ vọng mà không cần phân phối: nếu $X$ đếm các biến cố trong số $A_1, \dots, A_n$ xảy ra, thì

@@ -1,7 +1,7 @@
 ---
 title: Cây có gốc và cây nhị phân
 source: content/D1-discrete-mathematics/11-trees/05-rooted-trees.md
-source_hash: "d944d9fa"
+source_hash: "ef49aa82"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Vậy $b_n = \frac{1}{n+1} \binom{2n}{n}$, là số Catalan $C_n$.
 
 ::: proof
 Cây nhị phân duy nhất không có đỉnh nào là cây rỗng. Một cây nhị phân có $n \ge 1$ đỉnh gồm gốc, một cây con trái có một số $k$ đỉnh, $0 \le k \le n - 1$, và một cây con phải có $n - 1 - k$ đỉnh. Hai cây con có thể được chọn độc lập với nhau, nên quy tắc nhân và quy tắc cộng cho @eq:tree-binary-recurrence. Các số Catalan thỏa mãn cùng hệ thức truy hồi với cùng giá trị ban đầu, theo @thm:catalan-formula, nên $b_n = C_n$ theo quy nạp.
+:::
+
+::: lean prop:tree-binary-count
 :::
 
 Các giá trị đầu tiên là $1, 1, 2, 5, 14, 42$. Một song ánh trực tiếp giải thích công thức này. Cho cây rỗng ứng với từ rỗng, và cây có cây con trái $L$ và cây con phải $R$ ứng với từ $U \, w(L) \, D \, w(R)$. Một cây có $n$ đỉnh cho một từ gồm $n$ chữ $U$ và $n$ chữ $D$, và không tiền tố nào của từ đó có nhiều chữ $D$ hơn chữ $U$. Đây là các đường đi của @cor:bin-paths-below, và có $\frac{1}{n+1}\binom{2n}{n}$ đường đi như vậy. @exr:tree-dyck yêu cầu bạn làm rõ các chi tiết.

@@ -44,6 +44,9 @@ If $r = 1$, then $a^k = b^{dk} = n^d$, and each of the $k$ terms of the sum is 1
 If $r > 1$, the sum is $(r^k - 1)/(r - 1) \le r^k/(r - 1)$, and $n^d r^k = b^{dk} r^k = a^k$. So $T(n) \le (c_0 + c/(r - 1)) \, a^k$. For a lower bound, keep the last term $j = k - 1$ of the sum: $T(n) \ge c \, n^d r^{k-1} = (c/r) \, a^k$. So $T(n) = \Theta(a^k)$.
 :::
 
+::: lean thm:master-theorem
+:::
+
 The proof shows more than the theorem says. In the first case the work at the root, $c n^d$, already gives the growth. In the third case the $a^k$ leaves of the tree give it, and $a^k = n^{\log_b a}$ since $\log_b n = k$. In the middle case all $k + 1$ levels do the same work, and the logarithm counts the levels.
 
 ::: example ex:asy-master-examples (Four recurrences)

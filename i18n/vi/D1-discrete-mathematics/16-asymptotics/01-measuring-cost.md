@@ -1,7 +1,7 @@
 ---
 title: Cách đo chi phí
 source: content/D1-discrete-mathematics/16-asymptotics/01-measuring-cost.md
-source_hash: "ed4f579c"
+source_hash: "1d11d47c"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,6 +87,9 @@ Bất biến là: nếu $x$ có trong danh sách, thì $x = a_i$ với một $i$
 Thuật toán chỉ trả về $\mathit{mid}$ khi $a_{\mathit{mid}} = x$, nên một vị trí được trả về là đúng. Nếu vòng lặp dừng, thì $\mathit{lo} \ge \mathit{hi}$, không vị trí $i$ nào thỏa $\mathit{lo} \le i < \mathit{hi}$, và bất biến nói rằng $x$ không có trong danh sách.
 
 Bây giờ ta đếm số vòng. Gọi $L = \mathit{hi} - \mathit{lo}$ là độ dài của khoảng trước một vòng, và đặt $h = \lfloor L/2 \rfloor$, để $\mathit{mid} = \mathit{lo} + h$. Phần bên trái có độ dài $h$, và phần bên phải có độ dài $L - h - 1 \le h$. Vậy sau vòng đó, độ dài không quá $\lfloor L/2 \rfloor$. Sau $k$ vòng, độ dài không quá $\lfloor n / 2^k \rfloor$, vì $\lfloor \lfloor m/2 \rfloor / 2 \rfloor = \lfloor m/4 \rfloor$, và cứ thế. Đặt $k = \lfloor \log_2 n \rfloor + 1$. Khi đó $2^k > n$, nên sau $k$ vòng độ dài bằng 0, và vòng lặp dừng nếu nó chưa trả về trước đó.
+:::
+
+::: lean prop:asy-binary-search
 :::
 
 Với một danh sách đã sắp xếp gồm một triệu cái tên, tìm kiếm nhị phân cần nhiều nhất $\lfloor \log_2 10^6 \rfloor + 1 = 20$ phép so sánh, còn tìm kiếm tuyến tính có thể cần một triệu. Trong @exr:asy-binary-cost, bạn chỉ ra rằng một số lần tìm kiếm cần đủ cả $\lfloor \log_2 n \rfloor + 1$ vòng.

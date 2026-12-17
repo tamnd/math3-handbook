@@ -14,6 +14,9 @@ A pair $(p, r)$ of a proposer and a receiver that are not partners is a [blockin
 A perfect matching of the proposers with the receivers is a **stable matching** if it has no blocking pair.
 :::
 
+::: lean def:stable-matching
+:::
+
 We use three proposers $A$, $B$, $C$ and three receivers $1$, $2$, $3$ with these lists, best first:
 $$ A\colon 1, 2, 3 \qquad B\colon 1, 3, 2 \qquad C\colon 2, 3, 1 \qquad\qquad 1\colon B, A, C \qquad 2\colon A, C, B \qquad 3\colon C, B, A . $$
 @fig:stable-blocking shows the matching $\{A1, B3, C2\}$. Here $A$ and $C$ have their first choices, so they are in no blocking pair. But $B$ prefers $1$ to its partner $3$, and $1$ prefers $B$ to its partner $A$. So $(B, 1)$ is a blocking pair, and the matching is not stable.

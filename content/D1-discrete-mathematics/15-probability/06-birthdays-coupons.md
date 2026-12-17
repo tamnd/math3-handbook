@@ -18,6 +18,9 @@ The mean of $X$ is $nq$ and its variance is $nq(1 - q)$.
 An outcome is a word of length $n$ over $\{0, 1\}$, and a word with $k$ ones has the weight $q^k (1 - q)^{n - k}$. By @thm:count-subsets there are $\binom{n}{k}$ such words. The mean and the variance are from @ex:dp-variance-trials.
 :::
 
+::: lean prop:dp-binomial
+:::
+
 The probabilities add up to $(q + (1 - q))^n = 1$ by the binomial theorem. This distribution is the binomial distribution $\operatorname{Bin}(n, q)$, and @fig:binomial-bars draws it for $n = 10$.
 
 ::: figure fig:binomial-bars {fig=d1-binomial-bars width=1.0}

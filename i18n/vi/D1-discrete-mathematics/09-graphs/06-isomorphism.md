@@ -1,7 +1,7 @@
 ---
 title: Đẳng cấu
 source: content/D1-discrete-mathematics/09-graphs/06-isomorphism.md
-source_hash: "7a6308a2"
+source_hash: "dfc5e1ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Với mọi đồ thị $G$, $H$, $K$: $G \cong G$; nếu $G \cong H$ thì $H \c
 
 ::: proof
 Ánh xạ đồng nhất của $V(G)$ là một đẳng cấu từ $G$ đến $G$. Nếu $f$ là một đẳng cấu từ $G$ đến $H$, thì ánh xạ ngược $f^{-1}$ của nó là một song ánh, và với $x = f(u)$ và $y = f(v)$, điều kiện trở thành $f^{-1}(x) f^{-1}(y) \in E(G) \iff xy \in E(H)$. Vậy $f^{-1}$ là một đẳng cấu từ $H$ đến $G$. Nếu $f\colon G \to H$ và $g\colon H \to K$ là các đẳng cấu, thì $g \circ f$ là một song ánh và $uv \in E(G) \iff f(u)f(v) \in E(H) \iff g(f(u)) g(f(v)) \in E(K)$.
+:::
+
+::: lean prop:graph-isomorphism-equivalence
 :::
 
 Vậy các đồ thị được chia thành các [lớp đẳng cấu]{.idx}. Khi ta nói “đồ thị Petersen” hay “chu trình $C_5$” như thể chỉ có một, ta muốn nói đến một lớp: đồ thị nào trong lớp đó cũng được. Các lớp này là các [đồ thị không nhãn]{.idx}, còn các đồ thị trên một tập $V$ cố định là các [đồ thị có nhãn]{.idx}.

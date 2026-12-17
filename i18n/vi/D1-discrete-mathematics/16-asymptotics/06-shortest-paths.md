@@ -1,7 +1,7 @@
 ---
 title: Đường đi ngắn nhất
 source: content/D1-discrete-mathematics/16-asymptotics/06-shortest-paths.md
-source_hash: "bff167cf"
+source_hash: "e3e9e5ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ Lúc bắt đầu, $F$ rỗng, $D(s) = 0$ là độ dài của hành trình khô
 Trước hết, $D(u) = d_w(s, u)$. Trong vòng đầu tiên, $u = s$ và $D(s) = 0$. Trong một vòng sau đó, lấy một hành trình $W$ bất kỳ từ $s$ đến $u$. Nó bắt đầu trong $F$, vì $s$ được hoàn tất đầu tiên, và nó kết thúc ngoài $F$. Gọi $y$ là đỉnh đầu tiên của nó nằm ngoài $F$. Phần của $W$ từ $s$ đến $y$ là một $F$-hành trình, nên theo (I3), độ dài của nó ít nhất bằng $D(y)$, và $D(y) \ge D(u)$ theo cách chọn $u$ ở dòng 3. Phần còn lại của $W$ có độ dài ít nhất bằng 0, vì các trọng số không âm. Vậy $W$ có độ dài ít nhất bằng $D(u)$, và theo (I1), $D(u)$ là độ dài của một hành trình. Vậy $D(u) = d_w(s, u)$, và (I2) đúng với $F \cup \{u\}$.
 
 @exr:asy-dijkstra-invariant chứng minh rằng (I3) cũng đúng sau vòng đó, và rằng các hành trình ngược theo $P$ là các đường đi ngắn nhất khi vòng lặp dừng.
+:::
+
+::: lean thm:dijkstra-correct
 :::
 
 ::: pitfall pit:asy-negative-weights (Trọng số âm)

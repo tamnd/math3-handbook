@@ -1,7 +1,7 @@
 ---
 title: Một cận dưới bằng phép đếm
 source: content/D1-discrete-mathematics/14-ramsey/04-erdos-lower-bound.md
-source_hash: "adfee114"
+source_hash: "4e0bc333"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$ \binom{n}{k} \, 2^{1 - \binom{k}{2}} \le \frac{2^{k^2/2}}{k!} \cdot 2^{1 - k^
 Với $k = 3$, vế phải là $2^{2.5}/6 < 5.7/6 < 1$. Khi $k$ tăng thêm 1, tử số tăng theo thừa số $\sqrt{2}$ và mẫu số theo thừa số $k + 1 \ge 4$. Vậy vế phải nhỏ hơn 1 với mọi $k \ge 3$.
 
 Vậy có ít hơn $2^{\binom{n}{2}}$ cách tô màu xấu, và có một cách tô màu nào đó của $K_n$ là tốt. Khi đó $R(k, k) > n$. Vì $R(k, k)$ là một số nguyên và $n = \lfloor 2^{k/2} \rfloor$, điều này cho $R(k, k) \ge n + 1 > 2^{k/2}$.
+:::
+
+::: lean thm:erdos-lower-bound
 :::
 
 Kết hợp với @eq:ram-four-k,

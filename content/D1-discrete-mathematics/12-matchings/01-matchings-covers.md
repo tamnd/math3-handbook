@@ -44,6 +44,9 @@ Let $M$ be a matching and $C$ a vertex cover of a graph $G$. Then $\lvert M \rve
 Each edge of $M$ has an end in $C$. Choose such an end for each edge of $M$. Two edges of $M$ have no common end, so the chosen vertices are different. So $C$ has at least $\lvert M \rvert$ elements.
 :::
 
+::: lean prop:match-weak-duality
+:::
+
 The proposition gives a certificate. If a matching $M$ and a vertex cover $C$ have the same size, then no matching is larger than $M$ and no cover is smaller than $C$. In @fig:matching the matching of size 4 and the cover of size 4 prove each other optimal, so $\nu(G) = \beta(G) = 4$, and no matching covers all of $X$.
 
 For other graphs the two numbers can differ. In the cycle $C_5$ a matching has at most 2 edges, since 3 edges would need 6 ends. A vertex cover needs 3 vertices, since 2 vertices touch at most 4 of the 5 edges. So $\nu(C_5) = 2 < 3 = \beta(C_5)$. In the complete graph $K_n$, $\nu(K_n) = \lfloor n/2 \rfloor$, but $\beta(K_n) = n - 1$: if two vertices are outside a set $C$, the edge between them is not covered. @sec:konig-theorem proves that the gap never occurs in a bipartite graph.

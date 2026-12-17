@@ -1,7 +1,7 @@
 ---
 title: Ramsey vô hạn và cấp số cộng
 source: content/D1-discrete-mathematics/14-ramsey/06-infinite-ramsey.md
-source_hash: "efcf3b5b"
+source_hash: "f818ddf3"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Chứng minh này giống chứng minh của @prop:pig-infinite-monotone, với 
 
 ::: theorem thm:van-der-waerden (Định lý van der Waerden)
 Với mỗi $r \ge 1$ và $k \ge 1$ có một số $W(r, k)$ sao cho mọi cách tô màu $\{1, \dots, W(r, k)\}$ bằng $r$ màu đều có một cấp số cộng $k$ số hạng đơn sắc.
+:::
+
+::: lean thm:van-der-waerden
 :::
 
 Ta không chứng minh định lý ở đây. Chứng minh của nó dùng một phép quy nạp theo $k$ trong đó số màu tăng rất nhanh, và các cận thu được từ đó là khổng lồ [@graham1990]. Trường hợp nhỏ nhất thì dễ phát biểu.

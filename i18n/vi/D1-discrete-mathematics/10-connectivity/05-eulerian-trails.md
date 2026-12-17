@@ -1,7 +1,7 @@
 ---
 title: Đường đi Euler và chu trình Euler
 source: content/D1-discrete-mathematics/10-connectivity/05-eulerian-trails.md
-source_hash: "12432744"
+source_hash: "b9f12300"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Lập luận về tính chẵn lẻ cho chiều “chỉ khi” trong cả hai p
 Nếu $C$ dùng tất cả các cạnh, nó là một chu trình Euler. Nếu không, gọi $H$ là $G$ bỏ đi các cạnh của $C$. Mỗi đỉnh mất một số chẵn cạnh, nên mọi bậc trong $H$ đều chẵn. Mỗi thành phần của $H$ có cạnh thì có ít hơn $m$ cạnh, nên theo giả thiết quy nạp nó có một chu trình Euler. Mỗi thành phần $K$ như vậy có một đỉnh chung với $C$. Để thấy điều này, lấy một đường đi trong $G$ từ $v$ tới một đỉnh của $K$, và gọi $w$ là đỉnh cuối cùng của nó nằm trên $C$. Sau $w$, đường đi chỉ dùng các cạnh của $H$, nên $w$ nằm trong $K$. Tại một đỉnh chung $u$, chèn chu trình của thành phần đó vào $C$: đi theo $C$ tới $u$, rồi đi hết vòng chu trình quay về $u$, rồi đi theo phần còn lại của $C$. Làm điều này với mỗi thành phần, và kết quả là một chu trình Euler của $G$.
 
 Với chiều “khi” trong phần 2, gọi $x$ và $y$ là hai đỉnh có bậc lẻ. Thêm một cạnh mới $xy$, là cạnh thứ hai nếu $xy$ đã là một cạnh. Đa đồ thị mới liên thông và mọi bậc của nó đều chẵn, nên theo phần 1 nó có một chu trình Euler. Cho chu trình bắt đầu bằng cạnh mới, đi từ $y$ tới $x$, và bỏ bước đầu tiên này. Phần còn lại là một đường đi Euler của $G$ từ $x$ tới $y$.
+:::
+
+::: lean thm:euler-trail
 :::
 
 Phần 2 là lý do mục này làm việc với đa đồ thị: cạnh được thêm vào có thể là cạnh thứ hai giữa $x$ và $y$. Ở Königsberg cả bốn đỉnh đều có bậc lẻ, nên Königsberg không có chu trình Euler mà cũng không có đường đi Euler.

@@ -1,7 +1,7 @@
 ---
 title: Cây và rừng
 source: content/D1-discrete-mathematics/11-trees/01-trees-forests.md
-source_hash: "64d8a9d6"
+source_hash: "fc50ae32"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ Cho $G$ là một đồ thị có $n \ge 1$ đỉnh và $m$ cạnh. Các mệnh 
 5 suy ra 2. Theo 5, đồ thị liên thông, nên có một đường đi từ $u$ tới $v$. Giả sử $P$ và $Q$ là hai đường đi khác nhau từ $u$ tới $v$. Ta đi theo cả hai từ $u$. Tại mỗi đỉnh của $Q$ chỉ có một cạnh của $Q$ đi tiếp, nên nếu mọi cạnh của $P$ đều là cạnh của $Q$ thì $P$ sẽ đi theo $Q$ từng bước một, và $P = Q$. Vậy $P$ có một cạnh $xy$ không nằm trên $Q$, với $x$ đứng trước $y$ trên $P$. Trong $G - xy$ có một hành trình từ $x$ tới $y$: đi theo $P$ ngược từ $x$ về $u$, theo $Q$ tới $v$, và theo $P$ ngược từ $v$ về $y$. Vậy $xy$ không phải là cầu, trái với 5.
 
 1 và 6 là tương đương. Cho 1 đúng, và cho $u$, $v$ là hai đỉnh không kề nhau. Một đường đi từ $u$ tới $v$ cùng với cạnh mới $vu$ tạo thành một chu trình của $G + uv$. Ngược lại, cho 6 đúng, và giả sử $u$ và $v$ nằm trong hai thành phần liên thông khác nhau. Một chu trình của $G + uv$ phải dùng cạnh mới, vì $G$ không có chu trình, và phần còn lại của chu trình là một đường đi từ $u$ tới $v$ trong $G$. Điều này mâu thuẫn với cách chọn $u$ và $v$. Vậy $G$ liên thông, và 1 đúng.
+:::
+
+::: lean thm:tree-characterizations
 :::
 
 Mệnh đề 5 nói rằng một cây là một đồ thị liên thông tối tiểu: không bỏ được cạnh nào. Mệnh đề 6 nói rằng một cây là một đồ thị không có chu trình tối đại: không thêm được cạnh nào. Mệnh đề 3 là mệnh đề nên dùng khi bạn đếm, và mệnh đề 2 là mệnh đề nên dùng khi bạn đi trong một cây.

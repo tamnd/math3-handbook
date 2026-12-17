@@ -18,6 +18,9 @@ Every tree with $n \ge 2$ vertices has at least two leaves.
 Let $(v_0, v_1, \dots, v_k)$ be a longest path in the tree $T$. Since $T$ is connected and has an edge, $k \ge 1$. Suppose $v_k$ has a neighbour $w \ne v_{k-1}$. If $w$ is on the path, say $w = v_i$ with $i < k - 1$, then $(v_i, v_{i+1}, \dots, v_k, v_i)$ is a cycle, which a tree does not have. If $w$ is not on the path, then $(v_0, \dots, v_k, w)$ is a longer path. Both are impossible, so $\deg v_k = 1$. In the same way $\deg v_0 = 1$, and $v_0 \ne v_k$.
 :::
 
+::: lean prop:tree-two-leaves
+:::
+
 A second proof counts. By @thm:handshake and $m = n - 1$, the degrees add up to $2n - 2$. Each degree is at least 1, since $T$ is connected and $n \ge 2$. If at most one degree were 1, the sum would be at least $1 + 2(n - 1) = 2n - 1$. The same count gives more: with $\ell$ leaves,
 $$ \sum_{v} (\deg v - 2) = 2(n - 1) - 2n = -2 , $$ {#eq:tree-leaf-sum}
 and each leaf gives $-1$ to the sum. So the number of leaves is

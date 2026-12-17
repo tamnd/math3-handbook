@@ -1,7 +1,7 @@
 ---
 title: Chia để trị
 source: content/D1-discrete-mathematics/16-asymptotics/05-master-theorem.md
-source_hash: "2485f21a"
+source_hash: "e9036d51"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ Nếu $r < 1$, tổng nằm giữa số hạng đầu tiên 1 của nó và $1/(
 Nếu $r = 1$, thì $a^k = b^{dk} = n^d$, và mỗi số hạng trong $k$ số hạng của tổng bằng 1. Vậy $T(n) = n^d (c_0 + c k)$ với $k = \log_b n$. Với $n \ge b$, ta có $k \ge 1$, nên $c \, n^d \log_b n \le T(n) \le (c_0 + c) \, n^d \log_b n$, và $T(n) = \Theta(n^d \log n)$.
 
 Nếu $r > 1$, tổng là $(r^k - 1)/(r - 1) \le r^k/(r - 1)$, và $n^d r^k = b^{dk} r^k = a^k$. Vậy $T(n) \le (c_0 + c/(r - 1)) \, a^k$. Với một cận dưới, giữ lại số hạng cuối $j = k - 1$ của tổng: $T(n) \ge c \, n^d r^{k-1} = (c/r) \, a^k$. Vậy $T(n) = \Theta(a^k)$.
+:::
+
+::: lean thm:master-theorem
 :::
 
 Chứng minh cho thấy nhiều hơn những gì định lý nói. Trong trường hợp thứ nhất, khối lượng công việc ở gốc, $c n^d$, đã cho tốc độ tăng. Trong trường hợp thứ ba, $a^k$ lá của cây cho tốc độ tăng, và $a^k = n^{\log_b a}$ vì $\log_b n = k$. Trong trường hợp ở giữa, mọi tầng trong $k + 1$ tầng có cùng khối lượng công việc, và lôgarit đếm số tầng.

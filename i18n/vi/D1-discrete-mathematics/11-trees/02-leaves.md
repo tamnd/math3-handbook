@@ -1,7 +1,7 @@
 ---
 title: Lá và quy nạp trên cây
 source: content/D1-discrete-mathematics/11-trees/02-leaves.md
-source_hash: "57835975"
+source_hash: "209ce395"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Mỗi cây có $n \ge 2$ đỉnh có ít nhất hai lá.
 
 ::: proof
 Cho $(v_0, v_1, \dots, v_k)$ là một đường đi dài nhất trong cây $T$. Vì $T$ liên thông và có một cạnh nên $k \ge 1$. Giả sử $v_k$ có một đỉnh kề $w \ne v_{k-1}$. Nếu $w$ nằm trên đường đi, chẳng hạn $w = v_i$ với $i < k - 1$, thì $(v_i, v_{i+1}, \dots, v_k, v_i)$ là một chu trình, mà một cây thì không có chu trình. Nếu $w$ không nằm trên đường đi thì $(v_0, \dots, v_k, w)$ là một đường đi dài hơn. Cả hai trường hợp đều không thể xảy ra, nên $\deg v_k = 1$. Tương tự, $\deg v_0 = 1$, và $v_0 \ne v_k$.
+:::
+
+::: lean prop:tree-two-leaves
 :::
 
 Một chứng minh thứ hai dùng phép đếm. Theo @thm:handshake và $m = n - 1$, tổng các bậc bằng $2n - 2$. Mỗi bậc ít nhất là 1, vì $T$ liên thông và $n \ge 2$. Nếu nhiều nhất một bậc bằng 1 thì tổng sẽ ít nhất là $1 + 2(n - 1) = 2n - 1$. Cùng phép đếm đó cho ta nhiều hơn: với $\ell$ lá,

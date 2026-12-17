@@ -1,7 +1,7 @@
 ---
 title: Đồ thị con và đồ thị bù
 source: content/D1-discrete-mathematics/09-graphs/05-subgraphs-complements.md
-source_hash: "29bfb338"
+source_hash: "45a3842c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một đồ thị thường chứa một đồ thị nhỏ hơn có ý nghĩa v�
 
 ::: definition def:subgraph (Đồ thị con)
 Một đồ thị $H$ là một **đồ thị con** của đồ thị $G$ khi $V(H) \subseteq V(G)$ và $E(H) \subseteq E(G)$. Ta viết $H \subseteq G$. Khi $V(H) = V(G)$, đồ thị con đó là [bao trùm]{.idx}.
+:::
+
+::: lean def:subgraph
 :::
 
 Một đồ thị con giữ lại một số đỉnh và một số cạnh, và mỗi cạnh được giữ lại phải giữ cả hai đầu mút của nó, vì $H$ là một đồ thị. Một đồ thị con bao trùm giữ mọi đỉnh và bỏ đi một số cạnh. Chương 11 tìm các đồ thị con bao trùm là cây, và Chương 12 tìm các đồ thị con bao trùm trong đó mỗi đỉnh có bậc 1.

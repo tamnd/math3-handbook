@@ -72,6 +72,9 @@ Let $f_1(n) = O(g_1(n))$ and $f_2(n) = O(g_2(n))$, and let $a$ be a real number.
 We leave the proof to @exr:asy-big-o-rules.
 :::
 
+::: lean thm:big-o-rules
+:::
+
 Rule 2 says that in a sum the largest term wins. Rule 3 says that $O$ goes through products. Rule 4 says that bounds can be chained. Rule 5 lets you bound a loop term by term, but note that the constant $C$ must be the same for all $k$.
 
 ::: corollary cor:asy-polynomial (Polynomials)

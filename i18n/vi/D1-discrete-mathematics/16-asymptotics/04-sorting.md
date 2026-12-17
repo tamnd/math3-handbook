@@ -1,7 +1,7 @@
 ---
 title: Sắp xếp
 source: content/D1-discrete-mathematics/16-asymptotics/04-sorting.md
-source_hash: "bc927d5e"
+source_hash: "31019041"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,6 +81,9 @@ Với mỗi danh sách $a$ có độ dài $n$, sắp xếp trộn trả về m�
 
 ::: proof
 Bằng quy nạp mạnh theo $n$ (@thm:strong-induction). Với $n \le 1$, danh sách đã được sắp xếp, và thuật toán trả về nó. Cho $n \ge 2$, và giả sử khẳng định đúng với mọi danh sách ngắn hơn. Hai nửa có độ dài $\lfloor n/2 \rfloor$ và $\lceil n/2 \rceil$, cả hai đều nhỏ hơn $n$ và ít nhất bằng 1. Theo giả thiết quy nạp, $x$ và $y$ đã được sắp xếp, và gộp lại chúng có các phần tử của $a$. Theo @lem:asy-merge, kết quả trộn của chúng đã được sắp xếp và có các phần tử này.
+:::
+
+::: lean thm:merge-sort-correct
 :::
 
 @fig:merge-sort-tree cho thấy các lời gọi của sắp xếp trộn trên 8 phần tử dưới dạng một cây. Mỗi tầng của cây thực hiện các phép trộn có tổng độ dài $n$, nên nó thực hiện ít hơn $n$ phép so sánh, và có $\log_2 n$ tầng có phép trộn. Điều này cho cận dưới đây. Với các lũy thừa của 2, Chương 6 đã giải hệ thức truy hồi $M(n) = 2 M(n/2) + n$ với $M(1) = 0$, và tìm được $M(n) = n \log_2 n$ (@ex:rec-merge). Ở đây ta chứng minh một cận cho mọi $n$.

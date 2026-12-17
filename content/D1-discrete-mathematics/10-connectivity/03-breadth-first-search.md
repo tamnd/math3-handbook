@@ -68,6 +68,9 @@ Third, $\mathrm{dist}(v) \le d(s, v)$. Suppose not, and among the reachable vert
 A vertex that is not reachable is never found, since the search moves only along edges. So $\mathrm{dist}(v) = d(s, v)$ for the reachable vertices, and the walk along parents has length $d(s, v)$, so it is a shortest walk and therefore a path.
 :::
 
+::: lean thm:bfs-distance
+:::
+
 The theorem has a picture: in @fig:bfs-layers no edge joins two columns that are not next to each other. An edge $uv$ gives $d(s, v) \le d(s, u) + 1$ by @eq:conn-triangle, and also the other way round, so the two distances differ by at most 1.
 
 ## What the search gives

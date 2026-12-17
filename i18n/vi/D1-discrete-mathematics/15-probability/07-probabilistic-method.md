@@ -1,7 +1,7 @@
 ---
 title: Phương pháp xác suất
 source: content/D1-discrete-mathematics/15-probability/07-probabilistic-method.md
-source_hash: "5211dc21"
+source_hash: "220c07cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Cho $X$ là một biến ngẫu nhiên trên một không gian hữu hạn.
 
 ::: proof
 Phần 1: nếu $X(\omega) < \mathbb{E}[X]$ với mọi kết cục, thì $\mathbb{E}[X] = \sum_\omega p(\omega) X(\omega) < \sum_\omega p(\omega) \, \mathbb{E}[X] = \mathbb{E}[X]$, điều này không thể xảy ra. Nửa còn lại cũng vậy, với các bất đẳng thức đảo chiều. Phần 2: theo @prop:dp-markov với $a = 1$, $\mathbb{P}(X \ge 1) \le \mathbb{E}[X] < 1$, và $X \ge 1$ ở mọi chỗ $X \ne 0$.
+:::
+
+::: lean prop:dp-first-moment
 :::
 
 Phần 1 nói rằng một biến ngẫu nhiên không thể luôn nằm dưới trung bình của nó. Phần 2 nói rằng nếu số biến cố xấu kỳ vọng nhỏ hơn 1, thì với một xác suất dương, không biến cố nào trong số đó xảy ra.

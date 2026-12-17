@@ -14,6 +14,9 @@ For $S = \emptyset$ the condition says that each component of $G$ has an even nu
 A graph $G$ has a perfect matching if and only if @eq:match-tutte-condition holds.
 :::
 
+::: lean thm:tutte
+:::
+
 We proved above that the condition is necessary. The proof that it is sufficient is longer, and we leave it to the books in the notes of this chapter. For a bipartite graph, @thm:hall gives a shorter route (@exr:match-tutte-hall).
 
 @fig:tutte-odd shows a use of the theorem. The graph has 16 vertices, and each vertex has degree 3. Let $S = \{s\}$ be the centre. Then $G - S$ has three components with 5 vertices each, so $\operatorname{odd}(G - S) = 3 > 1 = \lvert S \rvert$. So the graph has no perfect matching. Each of the three edges at $s$ is a [bridge]{.idx}: its removal disconnects the graph (@def:bridge).

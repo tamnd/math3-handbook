@@ -18,6 +18,9 @@ A spanning tree is connected and contains all vertices, so a walk between two ve
 Let $G$ be connected. While the graph has a cycle, remove one edge of a cycle. The removed edge is not a bridge (@prop:conn-bridge-cycle), so the graph stays connected. The process stops, since there are only $m$ edges, and it ends with a connected graph on all vertices with no cycle.
 :::
 
+::: lean thm:spanning-tree-exists
+:::
+
 A second proof builds the tree directly. Run breadth-first search from a vertex $s$ (@alg:bfs). Each vertex $v \ne s$ gets a parent, and the $n - 1$ edges from the vertices to their parents form a subgraph $T$. Following parents from $v$ leads back to $s$, since each step lowers the distance by 1. So $T$ is connected, with $n$ vertices and $n - 1$ edges, and it is a tree by @thm:tree-characterizations. Depth-first search gives a spanning tree in the same way. @fig:spanning-tree shows that the two trees can differ.
 
 ::: figure fig:spanning-tree {fig=d1-spanning-tree width=0.75}

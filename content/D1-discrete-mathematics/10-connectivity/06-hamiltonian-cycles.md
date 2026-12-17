@@ -48,6 +48,9 @@ is a cycle through all $k$ vertices of $P$, as @fig:dirac-rotation shows.
 Suppose $k < n$. Since $G$ is connected, some vertex $w$ outside $C$ is adjacent to a vertex $v_j$ of $C$. Start at $w$, go to $v_j$, and then go around $C$ to the neighbour of $v_j$ on $C$ in one direction. This path has $k + 1$ vertices, which contradicts the choice of $P$. So $k = n$, and $C$ is a Hamiltonian cycle.
 :::
 
+::: lean thm:dirac
+:::
+
 ::: figure fig:dirac-rotation {fig=d1-dirac-rotation width=0.75}
 The step in the proof of Dirac's theorem. The longest path $v_1, \dots, v_k$ lies on the line. The edges $v_1 v_{i+1}$ and $v_i v_k$ replace the dashed edge $v_i v_{i+1}$, and the result is a cycle through all vertices of the path.
 :::

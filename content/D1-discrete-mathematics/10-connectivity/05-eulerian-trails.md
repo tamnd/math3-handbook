@@ -27,6 +27,9 @@ If $C$ uses all edges, it is an Eulerian circuit. If not, let $H$ be $G$ without
 For "if" in part 2, let $x$ and $y$ be the two vertices of odd degree. Add a new edge $xy$, a second one if $xy$ is already an edge. The new multigraph is connected and all its degrees are even, so it has an Eulerian circuit by part 1. Start it with the new edge, going from $y$ to $x$, and drop this first step. What remains is an Eulerian trail of $G$ from $x$ to $y$.
 :::
 
+::: lean thm:euler-trail
+:::
+
 Part 2 is why the section works with multigraphs: the added edge can be a second edge between $x$ and $y$. In Königsberg all four vertices have an odd degree, so Königsberg has neither an Eulerian circuit nor an Eulerian trail.
 
 ::: example ex:conn-nikolaus (The house in one line)

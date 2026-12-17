@@ -20,6 +20,9 @@ In every graph $G = (V, E)$, the relation "$v$ is reachable from $u$" is an [[eq
 It is reflexive: the walk $(u)$ of length 0 goes from $u$ to $u$. It is symmetric: if $(v_0, \dots, v_k)$ is a walk from $u$ to $v$, then $(v_k, \dots, v_0)$ is a walk from $v$ to $u$, since each edge $v_{i-1} v_i$ is also the edge $v_i v_{i-1}$. It is transitive: a walk $(u, \dots, v)$ and a walk $(v, \dots, w)$ together give the walk $(u, \dots, v, \dots, w)$, with $v$ written once.
 :::
 
+::: lean prop:conn-reachability
+:::
+
 The proof of transitivity is the reason to work with walks. Two paths put together need not be a path, since they may share vertices, but two walks put together are always a walk.
 
 ## Components

@@ -28,6 +28,9 @@ So $b_n = \frac{1}{n+1} \binom{2n}{n}$, the Catalan number $C_n$.
 The only binary tree with no vertex is the empty tree. A binary tree with $n \ge 1$ vertices consists of the root, a left subtree with some number $k$ of vertices, $0 \le k \le n - 1$, and a right subtree with $n - 1 - k$ vertices. The two subtrees can be chosen independently, so the product rule and the sum rule give @eq:tree-binary-recurrence. The Catalan numbers satisfy the same recurrence with the same start, by @thm:catalan-formula, so $b_n = C_n$ by induction.
 :::
 
+::: lean prop:tree-binary-count
+:::
+
 The first values are $1, 1, 2, 5, 14, 42$. A direct bijection explains the formula. Map the empty tree to the empty word, and a tree with the left subtree $L$ and the right subtree $R$ to the word $U \, w(L) \, D \, w(R)$. A tree with $n$ vertices gives a word of $n$ letters $U$ and $n$ letters $D$, and no prefix of it has more $D$ than $U$. These are the paths of @cor:bin-paths-below, of which there are $\frac{1}{n+1}\binom{2n}{n}$. @exr:tree-dyck asks for the details.
 
 ## Height and size

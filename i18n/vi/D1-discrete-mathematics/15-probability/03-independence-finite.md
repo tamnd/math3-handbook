@@ -1,7 +1,7 @@
 ---
 title: Tính độc lập
 source: content/D1-discrete-mathematics/15-probability/03-independence-finite.md
-source_hash: "fd90f1c2"
+source_hash: "6d93077c"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Nếu $A$ và $B$ độc lập, thì $A$ và $B^c$, $A^c$ và $B$, $A^c$ và $B^
 
 ::: proof
 $A$ là hợp rời của $A \cap B$ và $A \cap B^c$, nên theo @prop:dp-rules, $\mathbb{P}(A \cap B^c) = \mathbb{P}(A) - \mathbb{P}(A) \, \mathbb{P}(B) = \mathbb{P}(A) \, \mathbb{P}(B^c)$. Đây là khẳng định thứ nhất. Khẳng định thứ hai là khẳng định thứ nhất khi đổi chỗ $A$ và $B$. Áp dụng khẳng định thứ nhất cho $A^c$ và $B$ để được khẳng định thứ ba.
+:::
+
+::: lean prop:dp-independent-complement
 :::
 
 ::: example ex:dp-pairwise (Độc lập từng đôi nhưng không độc lập)

@@ -1,7 +1,7 @@
 ---
 title: Định lý Tutte
 source: content/D1-discrete-mathematics/12-matchings/06-tutte-theorem.md
-source_hash: "ec5d3113"
+source_hash: "258fe845"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Với $S = \emptyset$, điều kiện nói rằng mỗi thành phần liên thô
 
 ::: theorem thm:tutte (Định lý Tutte)
 Một đồ thị $G$ có một cặp ghép hoàn hảo khi và chỉ khi @eq:match-tutte-condition đúng.
+:::
+
+::: lean thm:tutte
 :::
 
 Ở trên ta đã chứng minh rằng điều kiện là cần. Chứng minh rằng nó là đủ dài hơn, và ta để nó cho các sách trong phần ghi chú của chương này. Với một đồ thị hai phía, @thm:hall cho một con đường ngắn hơn (@exr:match-tutte-hall).

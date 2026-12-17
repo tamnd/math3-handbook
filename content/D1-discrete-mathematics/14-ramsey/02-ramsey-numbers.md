@@ -32,6 +32,9 @@ For all integers $s, t \ge 1$ there is an $n$ such that $K_n$ has the property $
 We use induction on $s + t$. If $s = 1$, then $n = 1$ works: one vertex is a red $K_1$. If $t = 1$, then $n = 1$ works in the same way. Now let $s, t \ge 2$, and suppose the claim holds for all pairs with a smaller sum. Then some $K_a$ has the property $(s - 1, t)$ and some $K_b$ has the property $(s, t - 1)$. By @lem:ram-split, $K_{a + b}$ has the property $(s, t)$.
 :::
 
+::: lean thm:ramsey-finite
+:::
+
 ## The Ramsey number
 
 ::: definition def:ramsey-number (Ramsey number)

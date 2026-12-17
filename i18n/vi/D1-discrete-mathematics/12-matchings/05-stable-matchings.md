@@ -1,7 +1,7 @@
 ---
 title: Cặp ghép ổn định
 source: content/D1-discrete-mathematics/12-matchings/05-stable-matchings.md
-source_hash: "7e8458c8"
+source_hash: "d7ce0d97"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một cặp $(p, r)$ gồm một người đề nghị và một người nhận
 
 ::: definition def:stable-matching (Cặp ghép ổn định)
 Một cặp ghép hoàn hảo giữa những người đề nghị và những người nhận là một **cặp ghép ổn định** nếu nó không có cặp chặn nào.
+:::
+
+::: lean def:stable-matching
 :::
 
 Ta dùng ba người đề nghị $A$, $B$, $C$ và ba người nhận $1$, $2$, $3$ với các danh sách sau, người tốt nhất đứng đầu:

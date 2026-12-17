@@ -1,7 +1,7 @@
 ---
 title: Cặp ghép và phủ đỉnh
 source: content/D1-discrete-mathematics/12-matchings/01-matchings-covers.md
-source_hash: "b6251456"
+source_hash: "1cedafdc"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ Cho $M$ là một cặp ghép và $C$ là một phủ đỉnh của một đồ 
 
 ::: proof
 Mỗi cạnh của $M$ có một đầu mút trong $C$. Với mỗi cạnh của $M$, chọn một đầu mút như vậy. Hai cạnh của $M$ không có đầu mút chung, nên các đỉnh được chọn khác nhau. Vậy $C$ có ít nhất $\lvert M \rvert$ phần tử.
+:::
+
+::: lean prop:match-weak-duality
 :::
 
 Mệnh đề này cho một chứng chỉ. Nếu một cặp ghép $M$ và một phủ đỉnh $C$ có cùng cỡ thì không cặp ghép nào lớn hơn $M$ và không phủ đỉnh nào nhỏ hơn $C$. Trong @fig:matching, cặp ghép cỡ 4 và phủ đỉnh cỡ 4 chứng minh lẫn nhau là tối ưu, nên $\nu(G) = \beta(G) = 4$, và không cặp ghép nào phủ toàn bộ $X$.

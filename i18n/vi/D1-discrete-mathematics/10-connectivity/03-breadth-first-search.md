@@ -1,7 +1,7 @@
 ---
 title: Khoảng cách và tìm kiếm theo chiều rộng
 source: content/D1-discrete-mathematics/10-connectivity/03-breadth-first-search.md
-source_hash: "2f4d67a9"
+source_hash: "9726e7dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,6 +70,9 @@ Thứ hai, các giá trị trong hàng đợi không bao giờ giảm, và tại
 Thứ ba, $\mathrm{dist}(v) \le d(s, v)$. Giả sử không phải vậy, và trong các đỉnh đi tới được mà bất đẳng thức này sai, chọn $v$ có $d(s, v) = k$ nhỏ nhất. Khi đó $v \ne s$, nên $k \ge 1$. Gọi $u$ là đỉnh đứng trước $v$ trên một đường đi ngắn nhất từ $s$ tới $v$. Khi đó $d(s, u) = k - 1$, nên $\mathrm{dist}(u) = k - 1$ theo cách chọn $v$, và $u$ rời hàng đợi tại một thời điểm nào đó. Tại thời điểm đó, hoặc $v$ đã được tìm thấy, hoặc $u$ tìm thấy nó. Nếu $u$ tìm thấy nó, $\mathrm{dist}(v) = k$. Nếu $v$ đã được tìm thấy trước đó, nó được tìm thấy bởi một đỉnh $w$ rời hàng đợi trước $u$, nên $\mathrm{dist}(v) = \mathrm{dist}(w) + 1 \le \mathrm{dist}(u) + 1 = k$. Trong cả hai trường hợp $\mathrm{dist}(v) \le k$, mâu thuẫn. Đặc biệt, mọi đỉnh đi tới được đều được tìm thấy.
 
 Một đỉnh không đi tới được thì không bao giờ được tìm thấy, vì phép tìm kiếm chỉ di chuyển theo các cạnh. Vì vậy $\mathrm{dist}(v) = d(s, v)$ với các đỉnh đi tới được, và hành trình theo các đỉnh cha có độ dài $d(s, v)$, nên nó là một hành trình ngắn nhất và do đó là một đường đi.
+:::
+
+::: lean thm:bfs-distance
 :::
 
 Định lý có một hình ảnh trực quan: trong @fig:bfs-layers không có cạnh nào nối hai cột không đứng cạnh nhau. Một cạnh $uv$ cho $d(s, v) \le d(s, u) + 1$ theo @eq:conn-triangle, và cả chiều ngược lại, nên hai khoảng cách chênh nhau nhiều nhất 1.

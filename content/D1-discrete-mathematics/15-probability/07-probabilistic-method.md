@@ -17,6 +17,9 @@ Let $X$ be a random variable on a finite space.
 Part 1: if $X(\omega) < \mathbb{E}[X]$ for every outcome, then $\mathbb{E}[X] = \sum_\omega p(\omega) X(\omega) < \sum_\omega p(\omega) \, \mathbb{E}[X] = \mathbb{E}[X]$, which is impossible. The other half is the same with the inequalities reversed. Part 2: by @prop:dp-markov with $a = 1$, $\mathbb{P}(X \ge 1) \le \mathbb{E}[X] < 1$, and $X \ge 1$ wherever $X \ne 0$.
 :::
 
+::: lean prop:dp-first-moment
+:::
+
 Part 1 says that a random variable cannot always lie below its average. Part 2 says that if the expected number of bad events is less than 1, then with a positive probability none of them happens.
 
 ## A large cut

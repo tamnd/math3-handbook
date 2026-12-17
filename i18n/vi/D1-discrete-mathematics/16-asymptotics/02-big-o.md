@@ -1,7 +1,7 @@
 ---
 title: Ký hiệu O, Ω và Θ
 source: content/D1-discrete-mathematics/16-asymptotics/02-big-o.md
-source_hash: "a3dc0cbb"
+source_hash: "1013fbb7"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,6 +74,9 @@ Cho $f_1(n) = O(g_1(n))$ và $f_2(n) = O(g_2(n))$, và cho $a$ là một số th
 
 ::: proof
 Chứng minh được để lại cho @exr:asy-big-o-rules.
+:::
+
+::: lean thm:big-o-rules
 :::
 
 Quy tắc 2 nói rằng trong một tổng, số hạng lớn nhất thắng. Quy tắc 3 nói rằng $O$ đi qua các tích. Quy tắc 4 nói rằng các cận có thể nối tiếp nhau. Quy tắc 5 cho phép bạn chặn một vòng lặp từng số hạng một, nhưng hãy lưu ý rằng hằng số $C$ phải như nhau với mọi $k$.

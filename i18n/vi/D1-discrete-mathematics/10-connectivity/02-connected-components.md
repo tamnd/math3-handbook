@@ -1,7 +1,7 @@
 ---
 title: Đồ thị liên thông và thành phần liên thông
 source: content/D1-discrete-mathematics/10-connectivity/02-connected-components.md
-source_hash: "207c6a44"
+source_hash: "d3edc71a"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Trong mọi đồ thị $G = (V, E)$, quan hệ “$v$ đi tới được từ $
 
 ::: proof
 Quan hệ có tính phản xạ: hành trình $(u)$ độ dài 0 đi từ $u$ tới $u$. Quan hệ có tính đối xứng: nếu $(v_0, \dots, v_k)$ là một hành trình từ $u$ tới $v$, thì $(v_k, \dots, v_0)$ là một hành trình từ $v$ tới $u$, vì mỗi cạnh $v_{i-1} v_i$ cũng là cạnh $v_i v_{i-1}$. Quan hệ có tính bắc cầu: một hành trình $(u, \dots, v)$ và một hành trình $(v, \dots, w)$ ghép lại cho hành trình $(u, \dots, v, \dots, w)$, trong đó $v$ chỉ viết một lần.
+:::
+
+::: lean prop:conn-reachability
 :::
 
 Chứng minh tính bắc cầu là lý do để làm việc với hành trình. Hai đường đi ghép lại không nhất thiết là một đường đi, vì chúng có thể có đỉnh chung, nhưng hai hành trình ghép lại luôn là một hành trình.

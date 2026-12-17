@@ -1,7 +1,7 @@
 ---
 title: Nhiều màu hơn
 source: content/D1-discrete-mathematics/14-ramsey/03-more-colors.md
-source_hash: "177b9dba"
+source_hash: "011b5037"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ R(k_1, \dots, k_r) \le R\bigl(k_1, \dots, k_{r-2}, R(k_{r-1}, k_r)\bigr) . $$
 Ta dùng quy nạp theo $r$. Các trường hợp $r = 1$ và $r = 2$ đúng theo nhận xét ở trên và theo @thm:ramsey-finite. Cho $r \ge 3$, và đặt $m = R(k_{r-1}, k_r)$. Theo giả thiết quy nạp, $n = R(k_1, \dots, k_{r-2}, m)$ tồn tại, với $r - 1$ màu.
 
 Lấy một cách tô màu các cạnh của $K_n$ bằng $r$ màu. Gộp các màu $r - 1$ và $r$ thành một màu mới, gọi là $r - 1$. Kết quả là một cách tô màu bằng $r - 1$ màu. Theo cách chọn $n$, nó có một $K_{k_i}$ màu $i$ với một $i \le r - 2$ nào đó, hoặc một $K_m$ theo màu gộp. Trong trường hợp đầu, ta đã xong, vì các màu $1, \dots, r - 2$ không thay đổi. Trong trường hợp thứ hai, các cạnh của $K_m$ này chỉ có các màu cũ $r - 1$ và $r$. Vì $m = R(k_{r-1}, k_r)$, nó chứa một $K_{k_{r-1}}$ màu $r - 1$ hoặc một $K_{k_r}$ màu $r$.
+:::
+
+::: lean thm:ram-multicolor
 :::
 
 Phép gộp chứng minh sự tồn tại nhưng cho các cận kém. Với tam giác, phép tách tại một đỉnh làm tốt hơn.

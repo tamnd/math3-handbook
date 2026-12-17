@@ -1,7 +1,7 @@
 ---
 title: Công thức Cayley
 source: content/D1-discrete-mathematics/11-trees/06-cayley-formula.md
-source_hash: "05f4f8d0"
+source_hash: "e6f3ec26"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Có bao nhiêu cây có tập đỉnh $\{1, 2, \dots, n\}$? Hai cây được t�
 
 ::: definition def:pruefer-code (Mã Prüfer)
 Cho $T$ là một cây có tập đỉnh là một tập gồm $n \ge 2$ số. **Mã Prüfer** của $T$ là danh sách $(c_1, \dots, c_{n-2})$ được tạo như sau. Với $i = 1, \dots, n - 2$: cho $\ell$ là lá nhỏ nhất của cây còn lại, ghi đỉnh kề của nó thành $c_i$, rồi bỏ $\ell$.
+:::
+
+::: lean def:pruefer-code
 :::
 
 Theo @prop:tree-two-leaves và @prop:tree-remove-leaf, ở mỗi bước đều có một lá và phần còn lại lại là một cây. Sau $n - 2$ bước còn lại hai đỉnh và một cạnh. Với $n = 2$, mã là rỗng. @fig:pruefer cho thấy các bước với một cây có 8 đỉnh, có mã $(6, 4, 6, 8, 4, 8)$.

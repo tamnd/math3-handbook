@@ -1,7 +1,7 @@
 ---
 title: Cây khung nhỏ nhất
 source: content/D1-discrete-mathematics/11-trees/04-minimum-spanning-trees.md
-source_hash: "9e0987b9"
+source_hash: "1cbff97e"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Cho $G$ là một đồ thị có trọng số liên thông, và cho $F$ là m�
 
 ::: proof
 Cho $T$ là một cây khung nhỏ nhất chứa $F$. Nếu $e \in T$ thì ta đã xong. Nếu không, cho $e = uv$ với $u \in S$. Theo @prop:tree-exchange, $e$ và đường đi từ $u$ tới $v$ trong $T$ tạo thành một chu trình. Đường đi này bắt đầu trong $S$ và kết thúc ngoài $S$, nên nó có một cạnh $f$ trong lát cắt của $S$. Khi đó $T' = T + e - f$ là một cây khung, và $w(T') = w(T) + w(e) - w(f) \le w(T)$, vì $e$ có trọng số nhỏ nhất trong lát cắt. Vậy $T'$ cũng là một cây khung nhỏ nhất. Nó chứa $e$, và nó chứa $F$, vì $f$ nằm trong lát cắt còn không cạnh nào của $F$ nằm trong đó.
+:::
+
+::: lean thm:cut-property
 :::
 
 Với $F = \emptyset$, định lý nói rằng một cạnh nhẹ nhất của một lát cắt bất kỳ nằm trong một cây khung nhỏ nhất nào đó. @fig:cut-property cho thấy một lát cắt có cạnh nhẹ nhất nặng hơn nhiều cạnh của đồ thị. Lập luận của chứng minh cho ta nhiều hơn: nếu $e$ là cạnh nhẹ nhất duy nhất của lát cắt thì $w(T') < w(T)$ với mỗi $T$ không chứa $e$, nên mọi cây khung nhỏ nhất đều chứa $e$.

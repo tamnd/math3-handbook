@@ -12,6 +12,9 @@ We number the vertices $0, 1, \dots, n - 1$, as a program does. The first way to
 The **adjacency list** of a vertex $v$ is a list of the neighbours of $v$ in some order. A graph is stored by its adjacency lists when there is one such list for each vertex.
 :::
 
+::: lean def:adjacency-list
+:::
+
 Each edge $uv$ appears twice, once in the list of $u$ and once in the list of $v$. By @thm:handshake, the lists hold $\sum_v \deg v = 2m$ entries together. The second way is a table with $n$ rows and $n$ columns, with a 1 in row $u$ and column $v$ when $uv$ is an edge and a 0 when it is not. We call it the [adjacency table]{.idx}. The table is symmetric, since $uv$ and $vu$ are the same edge, and its diagonal is 0, since there are no loops. The sum of row $v$ is $\deg v$. @fig:adjacency shows both ways for the graph of @ex:graph-small.
 
 ::: figure fig:adjacency {fig=d1-adjacency width=1.0}

@@ -1,7 +1,7 @@
 ---
 title: Tô màu đỉnh và sắc số
 source: content/D1-discrete-mathematics/13-colorings-planar/01-vertex-colorings.md
-source_hash: "dda9153a"
+source_hash: "a95e23ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ $$ \chi(G) \ge \omega(G) \qquad \text{và} \qquad \chi(G) \ge \frac{n}{\alpha(G)
 
 ::: proof
 Cho $c$ là một cách tô màu bằng $k = \chi(G)$ màu. Các đỉnh của một clique $S$ có màu đôi một khác nhau, nên $c$ là đơn ánh trên $S$ và $\lvert S \rvert \le k$. Điều này đúng với một clique lớn nhất, nên $\omega(G) \le k$. Với cận thứ hai, $k$ lớp màu là các tập độc lập, nên mỗi lớp có nhiều nhất $\alpha(G)$ đỉnh. Chúng phân hoạch tập đỉnh, nên $n \le k \, \alpha(G)$.
+:::
+
+::: lean prop:col-lower-bounds
 :::
 
 ::: example ex:col-wheel (Các kỳ thi của trường)

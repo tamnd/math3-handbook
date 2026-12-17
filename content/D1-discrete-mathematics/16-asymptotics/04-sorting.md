@@ -79,6 +79,9 @@ For each list $a$ of length $n$, merge sort returns a sorted list with the same 
 By strong induction on $n$ (@thm:strong-induction). For $n \le 1$ the list is sorted, and the algorithm returns it. Let $n \ge 2$, and suppose the statement holds for all shorter lists. The two halves have the lengths $\lfloor n/2 \rfloor$ and $\lceil n/2 \rceil$, both less than $n$ and at least 1. By the induction hypothesis, $x$ and $y$ are sorted, and together they have the elements of $a$. By @lem:asy-merge, their merge is sorted and has these elements.
 :::
 
+::: lean thm:merge-sort-correct
+:::
+
 @fig:merge-sort-tree shows the calls of merge sort on 8 elements as a tree. Each level of the tree does merges of total length $n$, so it makes fewer than $n$ comparisons, and there are $\log_2 n$ levels with merges. This gives the bound below. For powers of 2, Chapter 6 solved the recurrence $M(n) = 2 M(n/2) + n$ with $M(1) = 0$, and found $M(n) = n \log_2 n$ (@ex:rec-merge). Here we prove a bound for all $n$.
 
 ::: figure fig:merge-sort-tree {fig=d1-merge-sort-tree width=1.0}

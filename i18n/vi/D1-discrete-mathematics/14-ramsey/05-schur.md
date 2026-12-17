@@ -1,7 +1,7 @@
 ---
 title: Định lý Schur
 source: content/D1-discrete-mathematics/14-ramsey/05-schur.md
-source_hash: "3ce91d59"
+source_hash: "d3a967ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Cho $r \ge 1$ và $N = R_r(3) - 1$. Khi đó với mọi cách tô màu $\{1, \d
 
 ::: proof
 Gọi $c$ là một cách tô màu $\{1, \dots, N\}$ bằng $r$ màu. Lấy đồ thị đầy đủ trên $N + 1$ đỉnh $1, \dots, N + 1$. Cho cạnh $\{i, j\}$ màu $c(|i - j|)$. Đây là một cách tô màu các cạnh của $K_{N+1}$ bằng $r$ màu, vì $|i - j|$ nằm giữa 1 và $N$. Vì $N + 1 = R_r(3)$, có một tam giác đơn sắc $\{i, j, k\}$, chẳng hạn với $i < j < k$. Đặt $x = j - i$, $y = k - j$ và $z = k - i$. Khi đó $x + y = z$, và $x$, $y$, $z$ cho các màu của các cạnh $\{i, j\}$, $\{j, k\}$ và $\{i, k\}$ qua $c$. Ba cạnh này cùng màu, nên $c(x) = c(y) = c(z)$.
+:::
+
+::: lean thm:schur
 :::
 
 Chứng minh biến một cách tô màu các số thành một cách tô màu các cạnh bằng các hiệu. Một tam giác đơn sắc cho ba hiệu, và các hiệu của ba số luôn thỏa mãn $x + y = z$.

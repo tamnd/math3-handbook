@@ -14,6 +14,9 @@ The 16 trees on the vertex set $\{1, 2, 3, 4\}$. The first four are the stars, o
 Let $T$ be a tree whose vertex set is a set of $n \ge 2$ numbers. The **Prüfer code** of $T$ is the list $(c_1, \dots, c_{n-2})$ made as follows. For $i = 1, \dots, n - 2$: let $\ell$ be the smallest leaf of the tree that is left, write its neighbour as $c_i$, and remove $\ell$.
 :::
 
+::: lean def:pruefer-code
+:::
+
 By @prop:tree-two-leaves and @prop:tree-remove-leaf, a leaf exists at each step and the rest is again a tree. After $n - 2$ steps two vertices and one edge are left. For $n = 2$ the code is empty. @fig:pruefer shows the steps for a tree with 8 vertices, with the code $(6, 4, 6, 8, 4, 8)$.
 
 ::: figure fig:pruefer {fig=d1-pruefer width=0.95}

@@ -59,6 +59,9 @@ Let $G$ be a graph with $n \ge 1$ vertices and $m$ edges. The following statemen
 1 and 6 are equivalent. Let 1 hold, and let $u$, $v$ be vertices that are not adjacent. A path from $u$ to $v$ and the new edge $vu$ form a cycle of $G + uv$. Conversely, let 6 hold, and suppose $u$ and $v$ lie in different components. A cycle of $G + uv$ must use the new edge, since $G$ has no cycle, and the rest of the cycle is a path from $u$ to $v$ in $G$. This contradicts the choice of $u$ and $v$. So $G$ is connected, and 1 holds.
 :::
 
+::: lean thm:tree-characterizations
+:::
+
 Statement 5 says that a tree is a connected graph that is minimal: no edge can go. Statement 6 says that a tree is a graph with no cycle that is maximal: no edge can come in. Statement 3 is the one to use when you count, and statement 2 is the one to use when you walk in a tree.
 
 ::: example ex:tree-check (Testing for a tree)

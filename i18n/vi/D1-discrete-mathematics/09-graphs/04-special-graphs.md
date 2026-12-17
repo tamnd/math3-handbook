@@ -1,7 +1,7 @@
 ---
 title: Các đồ thị đặc biệt
 source: content/D1-discrete-mathematics/09-graphs/04-special-graphs.md
-source_hash: "6ff3bfac"
+source_hash: "dda8a68e"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Nói riêng, nếu $G$ là đồ thị $k$-chính quy với $k \ge 1$, thì $\lv
 
 ::: proof
 Mỗi cạnh có đúng một đầu mút thuộc $X$. Vì vậy các cặp $(x, e)$ với $x \in X$ và $x \in e$ tương ứng một đối một với các cạnh, và số cặp đó là $\lvert E \rvert$; đếm theo đỉnh thì số cặp bằng tổng các bậc trong $X$. Điều tương tự đúng với $Y$. Nếu $G$ là $k$-chính quy, hai tổng lần lượt là $k \lvert X \rvert$ và $k \lvert Y \rvert$, và vì $k \ge 1$ nên ta có thể chia cho $k$.
+:::
+
+::: lean prop:graph-bipartite-sides
 :::
 
 ## Đồ thị siêu lập phương và đồ thị Petersen

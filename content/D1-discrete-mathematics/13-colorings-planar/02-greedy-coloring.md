@@ -50,6 +50,9 @@ For every order of the vertices, @alg:greedy-coloring returns a coloring of $G$ 
 When the algorithm colors $v_i$, it gives $v_i$ a color that no earlier neighbour has. Take an edge $v_i v_j$ with $i < j$. When $v_j$ is colored, $v_i$ is an earlier neighbour, so $c(v_j) \ne c(v_i)$. So $c$ is a coloring. The set $U$ in step 2 has at most $\deg(v_i) \le \Delta(G)$ elements, so one of the numbers $1, \dots, \Delta(G) + 1$ is not in $U$, and the least free color is at most $\Delta(G) + 1$.
 :::
 
+::: lean thm:greedy-bound
+:::
+
 The bound is attained. The complete graph $K_n$ has $\Delta = n - 1$ and $\chi = n$. An odd cycle has $\Delta = 2$ and, as Section 3 shows, $\chi = 3$. For many graphs it is far from the truth: a star with $n - 1$ leaves has $\Delta = n - 1$ and $\chi = 2$.
 
 ## The order matters

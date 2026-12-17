@@ -56,6 +56,9 @@ First, $D(u) = d_w(s, u)$. In the first round $u = s$ and $D(s) = 0$. In a later
 @exr:asy-dijkstra-invariant shows that (I3) also holds after the round, and that the walks back along $P$ are shortest paths when the loop stops.
 :::
 
+::: lean thm:dijkstra-correct
+:::
+
 ::: pitfall pit:asy-negative-weights (Negative weights)
 The proof uses $w(e) \ge 0$ where it says that the rest of $W$ is not negative. Without this, the algorithm can fail. Take the vertices $s$, $a$, $b$ and the weights $w(sa) = 2$, $w(sb) = 3$ and $w(ab) = -2$. The algorithm finishes $s$, then $a$ with $D(a) = 2$, then $b$ with $D(b) = 0$. But the path $s, b, a$ has the length $3 - 2 = 1 < 2$. (In this graph, the walk $a, b, a, b, \dots$ even has an arbitrarily negative length, so $d_w$ is not defined.)
 :::

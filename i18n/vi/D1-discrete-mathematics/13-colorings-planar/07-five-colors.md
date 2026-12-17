@@ -1,7 +1,7 @@
 ---
 title: Định lý năm màu
 source: content/D1-discrete-mathematics/13-colorings-planar/07-five-colors.md
-source_hash: "bcd2e757"
+source_hash: "785767b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Cho $c$ là một cách tô màu $G$, và cho $K$ là một xích Kempe theo cá
 
 ::: proof
 Cho $xy$ là một cạnh. Nếu không đầu mút nào nằm trong $K$, không có gì thay đổi tại $xy$. Nếu cả hai đầu mút nằm trong $K$, cả hai màu đều được đổi chỗ, và chúng vẫn khác nhau. Giả sử $x \in K$ và $y \notin K$. Nếu $c(y)$ là $i$ hoặc $j$, thì $y$ sẽ là một đỉnh của $G_{ij}$ nối với $x$, và do đó nó nằm trong thành phần liên thông $K$ của $x$. Vậy $c(y)$ không phải là $i$ cũng không phải là $j$, và màu mới của $x$, là $i$ hoặc $j$, khác $c(y)$.
+:::
+
+::: lean lem:col-kempe-swap
 :::
 
 ## Năm màu

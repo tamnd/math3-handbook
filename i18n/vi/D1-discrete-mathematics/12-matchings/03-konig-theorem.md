@@ -1,7 +1,7 @@
 ---
 title: Định lý Kőnig
 source: content/D1-discrete-mathematics/12-matchings/03-konig-theorem.md
-source_hash: "0ef2c498"
+source_hash: "ee03331e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong @sec:matchings-covers ta đã thấy rằng $\nu(G) \le \beta(G)$ với m�
 
 ::: theorem thm:konig (Định lý Kőnig)
 Trong một đồ thị hai phía $G$, cỡ lớn nhất của một cặp ghép bằng cỡ nhỏ nhất của một phủ đỉnh: $\nu(G) = \beta(G)$.
+:::
+
+::: lean thm:konig
 :::
 
 @fig:konig-cover cho thấy cả hai đối tượng với đồ thị của @fig:matching. Chứng minh dưới đây suy ra định lý từ @thm:hall. Cho $X$ và $Y$ là hai phía của $G$, và cho

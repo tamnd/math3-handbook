@@ -28,6 +28,9 @@ $$ \lvert N(T) \setminus N(S_0) \rvert = \lvert N(T \cup S_0) \rvert - \lvert N(
 So $G_2$ satisfies Hall's condition, and by induction it has a matching $M_2$ that covers $X \setminus S_0$. The graphs $G_1$ and $G_2$ have no common vertex, so $M_1 \cup M_2$ is a matching. It covers $X$.
 :::
 
+::: lean thm:hall
+:::
+
 The theorem is often told as a story of marriages. Each of a group of women knows some men, and all women can marry men they know exactly when each $k$ of the women know together at least $k$ men. Hall stated it for families of sets. Sets $A_1, \dots, A_n$ have [distinct representatives]{.idx} when there are elements $a_i \in A_i$ with $a_i \ne a_j$ for $i \ne j$. This happens if and only if each $k$ of the sets have at least $k$ elements in their union. This is @thm:hall for the graph that joins $i$ to the elements of $A_i$.
 
 ::: pitfall pit:match-hall-all-sets (All sets must be checked)
