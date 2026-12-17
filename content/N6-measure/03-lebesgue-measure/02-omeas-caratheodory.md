@@ -81,10 +81,10 @@ The proof never asks what the sets look like. It uses only the three properties 
 
 The test of @def:omeas-caratheodory is not the first idea one has. Lebesgue's own definition was closer to the picture. For a set $A \subseteq [a, b]$ he compared the outer measure of $A$ with the inner measure $(b - a) - m^*([a, b] \setminus A)$, and called $A$ measurable if the two are equal, that is, if
 $$ m^*(A) + m^*([a, b] \setminus A) = b - a. $$ {#eq:omeas-lebesgue-original}
-This is the test of Carathéodory for the single test set $E = [a, b]$. For bounded sets the two definitions agree (@exr:omeas-lebesgue-original), but the test with every $E$ has a large advantage: it needs no interval $[a, b]$ and no inner measure, so it makes sense for any outer measure on any set. Carathéodory found it in 1914 when he built measures of curves and surfaces in $\mathbb{R}^n$, where there is no natural inner measure.
+This is the test of Carathéodory for the single test set $E = [a, b]$. For bounded sets the two definitions agree (@exr:omeas-lebesgue-original). But the test with every $E$ has a large advantage. It needs no interval $[a, b]$ and no inner measure, so it makes sense for any outer measure on any set. Carathéodory found it in 1914 when he built measures of curves and surfaces in $\mathbb{R}^n$, where there is no natural inner measure.
 
 ::: remark rem:omeas-vitali-fails
-A Vitali set $V$ is not Lebesgue measurable: if it were, the disjoint translates $V + q$ of @sec:omeas-outer would be measurable too (@sec:omeas-lebesgue shows that translates of measurable sets are measurable), and @thm:omeas-caratheodory would make $m^*$ countably additive on them, which we saw is impossible. So the test throws sets away. By @eq:omeas-lebesgue-original some interval $[a, b]$ is a test set that a Vitali set cuts badly.
+A Vitali set $V$ is not Lebesgue measurable: if it were, the disjoint translates $V + q$ of @sec:omeas-outer would be measurable too, by @sec:omeas-lebesgue. Then @thm:omeas-caratheodory would make $m^*$ countably additive on them, which we saw is impossible. So the test throws sets away. By @eq:omeas-lebesgue-original some interval $[a, b]$ is a test set that a Vitali set cuts badly.
 :::
 
 ::: check chk:omeas-caratheodory

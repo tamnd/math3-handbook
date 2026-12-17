@@ -28,7 +28,7 @@ For $A \in \mathcal{A}$ a disjoint union of intervals $(a_i, b_i]$, let $\mu_0(A
 
 Given a premeasure $\mu_0$ on $\mathcal{A}$, cover sets by sets of $\mathcal{A}$, as in @eq:omeas-outer-from-cover:
 $$ \mu^*(E) = \inf \Big\{ \sum_k \mu_0(A_k) : A_k \in \mathcal{A}, \ E \subseteq \bigcup_k A_k \Big\}. $$ {#eq:omeas-induced-outer}
-By @prop:omeas-outer-from-cover this is an outer measure, the outer measure induced by $\mu_0$. For length on half open intervals it is the Lebesgue outer measure $m^*$: an interval $(a, b]$ lies in the open interval $(a, b + \varepsilon)$, and an open interval $(a, b)$ is the union of the disjoint intervals $(a + \frac{b - a}{k + 1}, a + \frac{b - a}{k}]$ for $k \ge 1$ with the same total length, so covers of one kind give covers of the other kind of almost the same total.
+By @prop:omeas-outer-from-cover this is an outer measure, the outer measure induced by $\mu_0$. For length on half open intervals it is the Lebesgue outer measure $m^*$. An interval $(a, b]$ lies in the open interval $(a, b + \varepsilon)$. An open interval $(a, b)$ is the union of the disjoint intervals $(a + \frac{b - a}{k + 1}, a + \frac{b - a}{k}]$ for $k \ge 1$ with the same total length. So covers of one kind give covers of the other kind of almost the same total.
 
 ::: theorem thm:omeas-extension (Extension of a premeasure)
 Let $\mu_0$ be a premeasure on an algebra $\mathcal{A}$ of subsets of $X$, and let $\mu^*$ be the outer measure induced by $\mu_0$.
