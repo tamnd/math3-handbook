@@ -1,0 +1,9 @@
+title: "Lý thuyết toàn cục của đường cong phẳng"
+budget: 30
+concepts: [signed-curvature, angle-function, rotation-index, theorem-of-turning-tangents, convex-curve, total-curvature-of-curve, tangent-indicatrix, isoperimetric-inequality, curve-vertex, four-vertex-theorem]
+figures: [g3-gpc-opening, g3-gpc-angle, g3-gpc-rotation, g3-gpc-secant, g3-gpc-piecewise, g3-gpc-convex, g3-gpc-indicatrix, g3-gpc-schmidt, g3-gpc-polygons, g3-gpc-four-vertex]
+sources: [hopf1935, whitney1937, hurwitz1902, fenchel1929, fary1949, milnor1950, mukhopadhyaya1909, osserman1985, dahlberg2005, deturck2006, docarmo2016, pressley2010]
+source: content/G3-curves-and-surfaces/02-global-plane-curves/chapter.yaml
+source_hash: "58581a31"
+translator: agent
+reviewed_by: ""
