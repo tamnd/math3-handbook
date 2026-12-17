@@ -33,7 +33,7 @@ ALT = ("Four panels of the complex plane, each from -3 to 7 across. Implicit Eul
        "disc of radius 1 about 1. The trapezoidal rule and the two-stage Gauss method: the left half plane is shaded "
        "and the right half plane is white, with the boundary on the imaginary axis. The two-stage Radau IIA method: "
        "everything is shaded except a white oval in the right half plane that touches 0, reaches 6 on the real "
-       "axis and 3.85 up, with the two poles 2 plus or minus i root 2 marked inside it.")
+       "axis and 3.9 up, with the two poles 2 plus or minus i root 2 marked inside it.")
 
 
 @figure("c1-stf-implicit-regions", size=(FULL, 1.75), panels=4, cols=4, aspect="equal", alt=ALT)

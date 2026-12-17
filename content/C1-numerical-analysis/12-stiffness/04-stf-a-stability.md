@@ -57,7 +57,7 @@ A-stability does not by itself make the fast components disappear. The trapezoid
 A Runge-Kutta method is **L-stable** if it is A-stable and $\lim_{z \to \infty} R(z) = 0$.
 :::
 
-Implicit Euler is L-stable. The trapezoidal method and all Gauss methods are not. @fig:stf-l-stability compares $\lvert R(-x) \rvert$ with $e^{-x}$ for four methods. For $x \le 1$ all four agree with the exponential, and they differ for large $x$, where only the L-stable methods damp. The damping of an L-stable method can be weak at moderate $x$: Radau IIA of order 5 has $R(z) \approx -3/z$, larger than the value $1/(1 + x)$ of implicit Euler for $x \ge 10$, but it tends to 0.
+Implicit Euler is L-stable. The trapezoidal method and all Gauss methods are not. @fig:stf-l-stability compares $\lvert R(-x) \rvert$ with $e^{-x}$ for four methods. For $x \le 1$ all four agree with the exponential, and they differ for large $x$, where only the L-stable methods damp. The damping of an L-stable method can be weak at moderate $x$: Radau IIA of order 5 has $R(z) \approx -3/z$, larger than the value $1/(1 + x)$ of implicit Euler for $x > 15$, but it tends to 0.
 
 ::: figure fig:stf-l-stability {fig=c1-stf-l-stability width=0.8}
 $\lvert R(-x) \rvert$ for $0.1 \le x \le 10^{4}$ on logarithmic scales, with $e^{-x}$ (grey). Implicit Euler gives $1/(1 + x)$, and Radau IIA of order 5 decays like $3/x$. The trapezoidal method vanishes at $x = 2$ and then tends to 1. The Gauss method of order 4 has its smallest value $0.072$ at $x = 3.46$ and then tends to 1.

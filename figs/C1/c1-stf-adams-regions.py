@@ -2,7 +2,7 @@
 the set where every root of rho(zeta) - z sigma(zeta) has size at most 1, with the curves where the largest root has
 size 1. (a) AB1 to AB4. (b) AM3 to AM5 (AM1 and AM2 contain the whole left half plane and are not drawn). The program
 checks where each region meets the negative real axis: -2, -1, -6/11 and -3/10 for AB1 to AB4, and -6, -3 and -1.837
-for AM3 to AM5, and that the AB3 region pokes into the right half plane (to about Re z = 0.08)."""
+for AM3 to AM5, and that the AB3 region pokes into the right half plane (to about Re z = 0.1)."""
 
 import numpy as np
 

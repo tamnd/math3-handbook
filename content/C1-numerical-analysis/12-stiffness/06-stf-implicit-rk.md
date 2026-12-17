@@ -76,7 +76,7 @@ with $D$ and $N$ the denominator and numerator of @eq:stf-radau2. So $\lvert R(i
 The Radau IIA methods are A-stable for every $s$, by a longer argument with the same test [@hairer1996, Section IV.5]. @fig:stf-implicit-regions shows the regions of four implicit methods. For the trapezoidal method and the Gauss method the region is exactly the closed left half plane. For implicit Euler and Radau IIA it is larger: the unstable set is a bounded part of the right half plane, where the exact solution grows.
 
 ::: figure fig:stf-implicit-regions {fig=c1-stf-implicit-regions width=0.95}
-The regions of four implicit methods (shaded) in the window $[-3, 7] \times [-5, 5]$. Implicit Euler has the unstable set $\lvert z - 1 \rvert < 1$. The trapezoidal method and the Gauss method with two stages both have the region $\operatorname{Re} z \le 0$. The unstable set of Radau IIA with two stages reaches 6 on the real axis and $3.85$ up, around the poles $2 \pm i \sqrt{2}$.
+The regions of four implicit methods (shaded) in the window $[-3, 7] \times [-5, 5]$. Implicit Euler has the unstable set $\lvert z - 1 \rvert < 1$. The trapezoidal method and the Gauss method with two stages both have the region $\operatorname{Re} z \le 0$. The unstable set of Radau IIA with two stages reaches 6 on the real axis and $3.9$ up, around the poles $2 \pm i \sqrt{2}$.
 :::
 
 ## The cost of a step
