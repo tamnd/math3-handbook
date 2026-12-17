@@ -1,0 +1,9 @@
+# The labels of figs/C1/c1-lmm-work.py in Vietnamese.
+'$\text{evaluations}$': '$\text{số lần tính}$'
+'$\text{error}$': '$\text{sai số}$'
+'$\text{PECE2}$': '$\text{PECE2}$'
+'$\text{PECE4}$': '$\text{PECE4}$'
+'$\text{PECE6}$': '$\text{PECE6}$'
+'$\text{DoPri}$': '$\text{DoPri}$'
+'(a)~eccentricity 0.2': '(a)~tâm sai 0.2'
+'(b)~eccentricity 0.5': '(b)~tâm sai 0.5'

@@ -1,0 +1,9 @@
+# The labels of figs/C1/c1-lmm-kepler.py in Vietnamese.
+'(a)~AB4, 100 steps per period': '(a)~AB4, 100 bước mỗi chu kỳ'
+'$\text{period}$': '$\text{chu kỳ}$'
+'$\text{error}$': '$\text{sai số}$'
+'$\text{AB4, 200}$': '$\text{AB4, 200}$'
+'$\text{PECE4, 200}$': '$\text{PECE4, 200}$'
+'$\text{AB4, 400}$': '$\text{AB4, 400}$'
+'$\text{PECE4, 400}$': '$\text{PECE4, 400}$'
+'(b)~largest error in each period': '(b)~sai số lớn nhất trong mỗi chu kỳ'

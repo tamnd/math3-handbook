@@ -1,0 +1,7 @@
+# The labels of figs/C1/c1-lmm-equivalence.py in Vietnamese.
+'consistent': 'nhất quán'
+'zero-stable': 'ổn định không'
+'$\text{root condition}$': '$\text{điều kiện nghiệm}$'
+'convergent': 'hội tụ'
+'one-step form,': 'dạng một bước,'
+'$\lVert A \rVert \le 1,\ \text{Gronwall}$': '$\lVert A \rVert \le 1,\ \text{Gronwall}$'
