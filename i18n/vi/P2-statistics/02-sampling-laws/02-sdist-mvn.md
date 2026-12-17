@@ -1,7 +1,7 @@
 ---
 title: Phân phối chuẩn nhiều chiều
 source: content/P2-statistics/02-sampling-laws/02-sdist-mvn.md
-source_hash: "138606f0"
+source_hash: 14f3c9b8
 translator: agent
 reviewed_by: ""
 ---
@@ -26,11 +26,11 @@ Một vectơ chuẩn tắc trong $\mathbb{R}^k$ là một vectơ $\mathbf{Z} = (
 Một vectơ ngẫu nhiên $\mathbf{X}$ trong $\mathbb{R}^p$ có **phân phối chuẩn nhiều chiều** nếu $\mathbf{X} = \boldsymbol{\mu} + A\mathbf{Z}$ với một vectơ $\boldsymbol{\mu}$ trong $\mathbb{R}^p$, một ma trận $A$ cỡ $p \times k$ và một vectơ chuẩn tắc $\mathbf{Z}$ trong $\mathbb{R}^k$. Với $\Sigma = AA^{\mathsf T}$, ta viết $\mathbf{X} \sim \mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$.
 :::
 
-Theo @eq:sdist-cov-rule, $\boldsymbol{\mu}$ là kỳ vọng của $\mathbf{X}$ và $\Sigma = A I_k A^{\mathsf T}$ là ma trận hiệp phương sai của nó. Nhiều ma trận $A$ cho cùng một $\Sigma$; hàm sinh mômen cho thấy phân phối chỉ phụ thuộc vào $\Sigma$. Với một vectơ ngẫu nhiên, hàm này là $M_{\mathbf{X}}(\mathbf{t}) = \mathbb{E}[e^{\mathbf{t}^{\mathsf T}\mathbf{X}}]$ với $\mathbf{t}$ trong $\mathbb{R}^p$. Đặt $\mathbf{s} = A^{\mathsf T}\mathbf{t}$, để $\mathbf{t}^{\mathsf T} A \mathbf{Z} = \mathbf{s}^{\mathsf T}\mathbf{Z} = \sum_j s_j Z_j$. Các $Z_j$ độc lập, và $\mathbb{E}[e^{sZ_j}] = e^{s^2/2}$ (@prop:mgf-normal), nên
+Theo @eq:sdist-cov-rule, $\boldsymbol{\mu}$ là kỳ vọng của $\mathbf{X}$ và $\Sigma = A I_k A^{\mathsf T}$ là ma trận hiệp phương sai của nó. Nhiều ma trận $A$ cho cùng một $\Sigma$; hàm sinh mômen cho thấy phân phối chỉ phụ thuộc vào $\boldsymbol{\mu}$ và $\Sigma$. Với một vectơ ngẫu nhiên, hàm này là $M_{\mathbf{X}}(\mathbf{t}) = \mathbb{E}[e^{\mathbf{t}^{\mathsf T}\mathbf{X}}]$ với $\mathbf{t}$ trong $\mathbb{R}^p$. Đặt $\mathbf{s} = A^{\mathsf T}\mathbf{t}$, để $\mathbf{t}^{\mathsf T} A \mathbf{Z} = \mathbf{s}^{\mathsf T}\mathbf{Z} = \sum_j s_j Z_j$. Các $Z_j$ độc lập, và $\mathbb{E}[e^{sZ_j}] = e^{s^2/2}$ (@prop:mgf-normal), nên
 $$ M_{\mathbf{X}}(\mathbf{t}) = e^{\mathbf{t}^{\mathsf T}\boldsymbol{\mu}} \prod_{j=1}^k e^{s_j^2 / 2} = \exp\Big(\mathbf{t}^{\mathsf T}\boldsymbol{\mu} + \frac12 \mathbf{t}^{\mathsf T}\Sigma\mathbf{t}\Big) , $$ {#eq:sdist-mvn-mgf}
 vì $\sum_j s_j^2 = \mathbf{s}^{\mathsf T}\mathbf{s} = \mathbf{t}^{\mathsf T}AA^{\mathsf T}\mathbf{t}$. Hàm sinh mômen chỉ phụ thuộc vào $\boldsymbol{\mu}$ và $\Sigma$. Định lý duy nhất (@thm:mgf-uniqueness) đúng cho các vectơ ngẫu nhiên: hai vectơ có hàm sinh mômen hữu hạn và bằng nhau gần $\mathbf{0}$ thì có cùng phân phối. Ta dùng định lý này mà không chứng minh; chứng minh đi qua các hàm đặc trưng trong $\mathbb{R}^p$ [@billingsley1995]. Vậy phân phối $\mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$ được định nghĩa tốt.
 
-Về câu hỏi thứ hai, mọi $\Sigma$ nửa xác định dương đều xuất hiện. Định lý phổ (@thm:spectral-real) viết $\Sigma = Q\Lambda Q^{\mathsf T}$ với $Q$ trực giao và $\Lambda$ chéo có các phần tử $\lambda_i \ge 0$. Ma trận $A = Q\Lambda^{1/2}$, với các phần tử $\sqrt{\lambda_i}$ trên đường chéo của $\Lambda^{1/2}$, thỏa $AA^{\mathsf T} = \Sigma$.
+Mọi ma trận nửa xác định dương $\Sigma$ đều là ma trận hiệp phương sai của một vectơ chuẩn. Định lý phổ (@thm:spectral-real) viết $\Sigma = Q\Lambda Q^{\mathsf T}$ với $Q$ trực giao và $\Lambda$ chéo có các phần tử $\lambda_i \ge 0$. Ma trận $A = Q\Lambda^{1/2}$, với các phần tử $\sqrt{\lambda_i}$ trên đường chéo của $\Lambda^{1/2}$, thỏa $AA^{\mathsf T} = \Sigma$.
 
 ## Ánh xạ affine
 

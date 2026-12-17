@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P2-statistics/07-bayesian-inference/summary.md
-source_hash: "d2a2f439"
+source_hash: 4b13da71
 translator: agent
 reviewed_by: ""
 ---
@@ -24,8 +24,8 @@ reviewed_by: ""
 | $\pi(\theta)$ | mật độ tiên nghiệm của tham số; $\pi(\theta \mid x)$ là mật độ hậu nghiệm | @sec:conj-posterior |
 | $m(x)$ | mật độ biên của dữ liệu, kỳ vọng tiên nghiệm của hàm hợp lý | @sec:conj-posterior |
 | $\operatorname{NG}(\mu_0, \kappa_0, a_0, b_0)$ | phân phối chuẩn-gamma của kỳ vọng và độ chính xác của phân phối chuẩn | @sec:conj-normal-gamma |
-| $L(\theta, a)$ | tổn thất của giá trị ước lượng a khi tham số là theta | @sec:conj-decision |
-| $r(\pi, \delta)$ | rủi ro Bayes của ước lượng delta dưới tiên nghiệm pi | @sec:conj-decision |
-| $\operatorname{BetaBin}(m, a, b)$ | phân phối beta-nhị thức với m phép thử và các tham số a và b | @sec:conj-predictive |
+| $L(\theta, a)$ | tổn thất của giá trị ước lượng $a$ khi tham số là $\theta$ | @sec:conj-decision |
+| $r(\pi, \delta)$ | rủi ro Bayes của ước lượng $\delta$ dưới tiên nghiệm $\pi$ | @sec:conj-decision |
+| $\operatorname{BetaBin}(m, a, b)$ | phân phối beta-nhị thức với $m$ phép thử và các tham số $a$ và $b$ | @sec:conj-predictive |
 | $\pi_J$ | tiên nghiệm Jeffreys, tỉ lệ với căn bậc hai của thông tin Fisher | @sec:conj-priors |
-| $B_{01}$ | hệ số Bayes của mô hình M_0 so với mô hình M_1 | @sec:conj-large-samples |
+| $B_{01}$ | hệ số Bayes của mô hình $M_0$ so với mô hình $M_1$ | @sec:conj-large-samples |

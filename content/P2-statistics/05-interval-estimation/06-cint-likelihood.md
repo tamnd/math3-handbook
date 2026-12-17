@@ -43,7 +43,7 @@ Let $\psi = g(\theta)$ for a strictly monotone $g$. The likelihood of $\psi$ at 
 With 2 cars in ten minutes, $\hat\lambda = 0.2$ and the Wald interval is $0.2 \pm 0.277$, which contains negative rates. Cutting it at 0 hides the problem but does not fix the coverage. The likelihood interval for the same data is $[0.033, 0.618]$, inside $(0, \infty)$ by construction, since $\ell(\lambda) \to -\infty$ as $\lambda \to 0$.
 :::
 
-With several parameters, replace $\ell_n$ by the profile log-likelihood of the parameter of interest. For Sara's ten weights in Chapter 4, the profile interval for $\sigma$ is $[0.85, 2.08]$. The exact interval of @prop:cint-variance-interval for the same data is $[0.904, 2.399]$. The profile interval is too short and shifted to the left: the profile treats $\mu$ as known and so ignores one degree of freedom. With ten values the difference is visible; with a hundred it is small.
+With several parameters, replace $\ell_n$ by the profile log-likelihood of the parameter of interest. For Sara's ten weights in Chapter 4, the profile interval for $\sigma$ is $[0.85, 2.08]$. The exact interval of @prop:cint-variance-interval for the same data is $[0.904, 2.399]$. The profile interval is too short and shifted to the left: the profile puts the estimate $\bar x$ in place of $\mu$ as if it were the true mean, and so ignores one degree of freedom. With ten values the difference is visible; with a hundred it is small.
 
 ::: check chk:cint-likelihood
 1. For 7 successes in 20 trials, write the inequality that defines the 95 percent likelihood interval for $p$.

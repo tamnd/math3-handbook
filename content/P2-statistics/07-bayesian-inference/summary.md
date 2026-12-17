@@ -20,8 +20,8 @@ title: Summary
 | $\pi(\theta)$ | the prior density of the parameter; $\pi(\theta \mid x)$ is the posterior density | @sec:conj-posterior |
 | $m(x)$ | the marginal density of the data, the prior mean of the likelihood | @sec:conj-posterior |
 | $\operatorname{NG}(\mu_0, \kappa_0, a_0, b_0)$ | the normal-gamma law of a normal mean and precision | @sec:conj-normal-gamma |
-| $L(\theta, a)$ | the loss of the estimate a when the parameter is theta | @sec:conj-decision |
-| $r(\pi, \delta)$ | the Bayes risk of the estimator delta under the prior pi | @sec:conj-decision |
-| $\operatorname{BetaBin}(m, a, b)$ | the beta-binomial law with m trials and the parameters a and b | @sec:conj-predictive |
+| $L(\theta, a)$ | the loss of the estimate $a$ when the parameter is $\theta$ | @sec:conj-decision |
+| $r(\pi, \delta)$ | the Bayes risk of the estimator $\delta$ under the prior $\pi$ | @sec:conj-decision |
+| $\operatorname{BetaBin}(m, a, b)$ | the beta-binomial law with $m$ trials and the parameters $a$ and $b$ | @sec:conj-predictive |
 | $\pi_J$ | the Jeffreys prior, proportional to the square root of the Fisher information | @sec:conj-priors |
-| $B_{01}$ | the Bayes factor of the model M_0 against the model M_1 | @sec:conj-large-samples |
+| $B_{01}$ | the Bayes factor of the model $M_0$ against the model $M_1$ | @sec:conj-large-samples |

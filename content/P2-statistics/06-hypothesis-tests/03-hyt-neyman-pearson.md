@@ -47,7 +47,7 @@ an increasing function of $\bar x$. So $L(x) > k$ exactly when $\bar x > c$ for 
 ::: example ex:hyt-np-scale (Two normal laws in the plane)
 Let $X = (X_1, X_2)$ have independent $\mathcal N(0, \sigma^2)$ coordinates, and test $\sigma = 1$ against $\sigma = 2$. With $r^2 = x_1^2 + x_2^2$,
 $$ L(x) = \frac{\frac{1}{8\pi} e^{-r^2/8}}{\frac{1}{2\pi} e^{-r^2/2}} = \frac14 e^{3 r^2 / 8} , $$
-which increases in $r^2$. The level sets of $L$ are circles about the origin, and the best test rejects outside a disc. Under $H_0$, $r^2$ has the law $\chi^2_2$, with $P(r^2 > c) = e^{-c/2}$. The size 0.05 gives $c = \chi^2_{2, 0.05} = 5.991$, a disc of radius 2.448. Under $H_1$, $\frac{r^2}{4}$ has the law $\chi^2_2$, so the power is $e^{-5.991/8} = 0.473$. @fig:hyt-np-region draws the region.
+which increases in $r^2$. The level sets of $L$ are circles about the origin, and the best test rejects outside a disc. Under $H_0$, $r^2$ has the law $\chi^2(2)$, with $P(r^2 > c) = e^{-c/2}$. The size 0.05 gives $c = \chi^2_{2, 0.05} = 5.991$, a disc of radius 2.448. Under $H_1$, $\frac{r^2}{4}$ has the law $\chi^2(2)$, so the power is $e^{-5.991/8} = 0.473$. @fig:hyt-np-region draws the region.
 :::
 
 ::: figure fig:hyt-np-region {fig=p2-hyt-np-region width=0.6}

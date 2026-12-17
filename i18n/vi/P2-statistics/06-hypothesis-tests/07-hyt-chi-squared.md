@@ -1,7 +1,7 @@
 ---
 title: Kiểm định khi bình phương
 source: content/P2-statistics/06-hypothesis-tests/07-hyt-chi-squared.md
-source_hash: "abe70156"
+source_hash: e6876619
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ G = -2 \log \Lambda_n = 2 \sum_{i=1}^k O_i \log \frac{O_i}{E_i} , $$
 với $0 \log 0 = 0$.
 
 ::: proposition prop:hyt-pearson-lr (Thống kê của Pearson xấp xỉ tỉ số hợp lý)
-Cho mọi $p_i^0 > 0$. Dưới $H_0$, $G - X^2 \to 0$ theo xác suất, và cả $G$ lẫn $X^2$ đều hội tụ theo phân phối tới $\chi^2_{k-1}$.
+Cho mọi $p_i^0 > 0$. Dưới $H_0$, $G - X^2 \to 0$ theo xác suất, và cả $G$ lẫn $X^2$ đều hội tụ theo phân phối tới $\chi^2(k-1)$.
 :::
 
 ::: proof
@@ -25,7 +25,7 @@ Viết $O_i = E_i + \Delta_i$. Khi đó $\sum_i \Delta_i = 0$, và $\frac{\Delta
 $$ G = 2 \sum_i E_i (1 + u_i) \log(1 + u_i) = 2 \sum_i \Delta_i + \sum_i \frac{\Delta_i^2}{E_i} + 2 \sum_i E_i \rho(u_i) = X^2 + 2 \sum_i E_i \rho(u_i) . $$
 Giá trị tuyệt đối của số hạng cuối không vượt quá $2 \sum_i \frac{|\Delta_i|^3}{E_i^2}$, có bậc $\frac{n^{3/2}}{n^2}$ và dần tới 0 theo xác suất. Biến cố đó có xác suất dần tới 1, nên $G - X^2 \to 0$ theo xác suất.
 
-Mô hình là đơn hình mở gồm các vectơ $p$ có các thành phần dương và tổng bằng 1, có số chiều $k - 1$, và $H_0$ cố định cả $k - 1$ tọa độ tự do. Phần 2 của @thm:hyt-wilks cho $G \to \chi^2_{k-1}$ theo phân phối, và định lý Slutsky cho cùng giới hạn đó với $X^2 = G - (G - X^2)$.
+Mô hình là đơn hình mở gồm các vectơ $p$ có các thành phần dương và tổng bằng 1, có số chiều $k - 1$, và $H_0$ cố định cả $k - 1$ tọa độ tự do. Phần 2 của @thm:hyt-wilks cho $G \to \chi^2(k-1)$ theo phân phối, và định lý Slutsky cho cùng giới hạn đó với $X^2 = G - (G - X^2)$.
 :::
 
 Kiểm định bác bỏ khi $X^2 > \chi^2_{k-1, \alpha}$ là **kiểm định độ phù hợp** của Pearson. Karl Pearson công bố nó năm 1900, cùng với thống kê và xác suất của một giá trị lớn như vậy, mà ông gọi là “value of P” [@pearson1900; @miller2026p].
@@ -35,11 +35,11 @@ Kiểm định bác bỏ khi $X^2 > \chi^2_{k-1, \alpha}$ là **kiểm định �
 Hầu hết các mô hình là các họ, không phải các phân phối đơn lẻ. Một con xúc xắc có thể cân đối; các số đếm các vụ ngựa đá có thể có phân phối Poisson với một trung bình chưa biết. Khi đó $H_0$ nói rằng $p = p(\theta)$ với một $\theta$ nào đó trong một tập mở của $\mathbb R^d$, với $d < k - 1$.
 
 ::: proposition prop:hyt-pearson-df (Số bậc tự do khi có tham số được ước lượng)
-Cho $\hat\theta$ là giá trị ước lượng hợp lý cực đại của $\theta$ từ các số đếm $O_1, \ldots, O_k$, và đặt $E_i = n p_i(\hat\theta)$. Dưới $H_0$ và các điều kiện chính quy, $X^2 = \sum_i \frac{(O_i - E_i)^2}{E_i}$ hội tụ theo phân phối tới $\chi^2_{k-1-d}$.
+Cho $\hat\theta$ là giá trị ước lượng hợp lý cực đại của $\theta$ từ các số đếm $O_1, \ldots, O_k$, và đặt $E_i = n p_i(\hat\theta)$. Dưới $H_0$ và các điều kiện chính quy, $X^2 = \sum_i \frac{(O_i - E_i)^2}{E_i}$ hội tụ theo phân phối tới $\chi^2(k-1-d)$.
 :::
 
 ::: proof
-Thống kê tỉ số hợp lý cho $H_0$ là $G = 2 \sum_i O_i \log \frac{O_i}{E_i}$, với các $E_i$ của phát biểu. Tập các $p(\theta)$ có số chiều $d$ bên trong đơn hình có số chiều $k - 1$, nên phần 2 của @thm:hyt-wilks cho $G \to \chi^2_{k-1-d}$. Lập luận Taylor của @prop:hyt-pearson-lr áp dụng được với các $E_i$ này, vì $\hat\theta$ vững và $O_i - E_i$ lại có bậc $\sqrt n$. Vậy $G - X^2 \to 0$ theo xác suất.
+Thống kê tỉ số hợp lý cho $H_0$ là $G = 2 \sum_i O_i \log \frac{O_i}{E_i}$, với các $E_i$ của phát biểu. Tập các $p(\theta)$ có số chiều $d$ bên trong đơn hình có số chiều $k - 1$, nên phần 2 của @thm:hyt-wilks cho $G \to \chi^2(k-1-d)$. Lập luận Taylor của @prop:hyt-pearson-lr áp dụng được với các $E_i$ này, vì $\hat\theta$ vững và $O_i - E_i$ lại có bậc $\sqrt n$. Vậy $G - X^2 \to 0$ theo xác suất.
 :::
 
 Mỗi tham số được ước lượng làm mất một bậc tự do: phép khớp kéo các $E_i$ về phía các $O_i$, và $X^2$ co lại. Fisher đưa khái niệm bậc tự do vào thống kê năm 1922, trong một bài báo về kiểm định khi bình phương cho các bảng tiếp liên [@fisher1922b; @miller2026d].
@@ -52,7 +52,7 @@ Mỗi tham số được ước lượng làm mất một bậc tự do: phép k
 | quan sát | 109 | 65 | 22 | 4 |
 | kỳ vọng | 108.67 | 66.29 | 20.22 | 4.82 |
 
-Vậy $X^2 = 0.324$, với $4 - 1 - 1 = 2$ bậc tự do, và giá trị p là $P(\chi^2_2 > 0.324) = 0.851$. Thống kê tỉ số hợp lý là $G = 0.328$. Phân phối Poisson khớp tốt với dữ liệu. Nói chặt chẽ, $\hat\lambda$ phải được tính từ bốn số đếm đã gộp; trung bình của dữ liệu gốc khác nó rất ít.
+Vậy $X^2 = 0.324$, với $4 - 1 - 1 = 2$ bậc tự do, và giá trị p là $P(\chi^2(2) > 0.324) = 0.851$. Thống kê tỉ số hợp lý là $G = 0.328$. Phân phối Poisson khớp tốt với dữ liệu. Nói chặt chẽ, $\hat\lambda$ phải được tính từ bốn số đếm đã gộp; trung bình của dữ liệu gốc khác nó rất ít.
 :::
 
 Hàm `PearsonFit` của `examples/P2/hypothesis` nhận các số đếm, các xác suất của các ô và số $d$ các tham số được ước lượng, và trả về $X^2$, $k - 1 - d$ và giá trị p.
@@ -64,7 +64,7 @@ Một mẫu gồm $n$ đơn vị được phân loại theo hai yếu tố, vớ
 ::: proposition prop:hyt-independence-test (Kiểm định tính độc lập)
 Dưới giả thiết độc lập, với mọi $a_i, b_j > 0$, thống kê
 $$ X^2 = \sum_{i=1}^r \sum_{j=1}^c \frac{(O_{ij} - E_{ij})^2}{E_{ij}} , \qquad E_{ij} = \frac{R_i C_j}{n} , $$
-hội tụ theo phân phối tới $\chi^2_{(r-1)(c-1)}$.
+hội tụ theo phân phối tới $\chi^2((r-1)(c-1))$.
 :::
 
 ::: proof
@@ -82,7 +82,7 @@ Minh hỏi 100 sinh viên sống trong ký túc xá và 100 sinh viên sống �
 | ở nhà | 28 | 36 | 36 | 100 |
 | tổng | 72 | 71 | 57 | 200 |
 
-Các số đếm kỳ vọng là 36, 35.5 và 28.5 trong mỗi hàng. Sáu số hạng của $X^2$ là 1.778, 0.007 và 1.974 trong mỗi hàng, nên $X^2 = 7.517$, với $(2 - 1)(3 - 1) = 2$ bậc tự do. Giá trị p là $P(\chi^2_2 > 7.517) = 0.0233$, và dữ liệu bác bỏ tính độc lập ở mức 5 phần trăm. Các số hạng cho thấy bảng lệch khỏi tính độc lập ở đâu: sinh viên ở ký túc xá dùng thư viện nhiều hơn và quán cà phê ít hơn (@fig:hyt-table).
+Các số đếm kỳ vọng là 36, 35.5 và 28.5 trong mỗi hàng. Sáu số hạng của $X^2$ là 1.778, 0.007 và 1.974 trong mỗi hàng, nên $X^2 = 7.517$, với $(2 - 1)(3 - 1) = 2$ bậc tự do. Giá trị p là $P(\chi^2(2) > 7.517) = 0.0233$, và dữ liệu bác bỏ tính độc lập ở mức 5 phần trăm. Các số hạng cho thấy bảng lệch khỏi tính độc lập ở đâu: sinh viên ở ký túc xá dùng thư viện nhiều hơn và quán cà phê ít hơn (@fig:hyt-table).
 :::
 
 ::: figure fig:hyt-table {fig=p2-hyt-table width=1}

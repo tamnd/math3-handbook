@@ -23,7 +23,7 @@ title: Solutions
 :::
 
 ::: answer chk:hyt-ump
-1. For $\lambda < \lambda'$ the ratio is $(\frac{\lambda'}{\lambda})^n e^{(\lambda' - \lambda) T}$, increasing in $T$. The UMP test rejects when $\sum_i x_i < \frac12 \chi^2_{2n, 1 - \alpha}$, since $2\sum_i X_i \sim \chi^2_{2n}$ under $\lambda = 1$.
+1. For $\lambda < \lambda'$ the ratio is $(\frac{\lambda'}{\lambda})^n e^{(\lambda' - \lambda) T}$, increasing in $T$. The UMP test rejects when $\sum_i x_i < \frac12 \chi^2_{2n, 1 - \alpha}$, since $2\sum_i X_i \sim \chi^2(2n)$ under $\lambda = 1$.
 2. No. The ratio $\frac{1 + x^2}{1 + (x - 1)^2}$ is $\frac12$ at $x = 0$, 2 at $x = 1$, and tends to 1 as $x \to \infty$.
 3. $P_{0.8}(T \ge 15) = 0.0173$, which rejects at 5 percent.
 :::
@@ -69,8 +69,8 @@ $p = P_{1/2}(X \le 8) = \sum_{k=0}^{8} \binom{20}{k} 2^{-20} = 0.252$. The two-s
 :::
 
 ::: solution exr:hyt-exponential-np
-1. With $s = \sum_i x_i$, $L = \frac{2^5 e^{-2s}}{e^{-s}} = 32 e^{-s}$, which decreases in $s$. The best test rejects when $s < c$. Under $\lambda = 1$, $2S \sim \chi^2_{10}$, so $P(2S < 3.940) = 0.05$ and $c = 1.970$.
-2. Under $\lambda = 2$, $4S \sim \chi^2_{10}$, so the power is $P(\chi^2_{10} < 7.880) = 0.359$.
+1. With $s = \sum_i x_i$, $L = \frac{2^5 e^{-2s}}{e^{-s}} = 32 e^{-s}$, which decreases in $s$. The best test rejects when $s < c$. Under $\lambda = 1$, $2S \sim \chi^2(10)$, so $P(2S < 3.940) = 0.05$ and $c = 1.970$.
+2. Under $\lambda = 2$, $4S \sim \chi^2(10)$, so the power is $P(\chi^2(10) < 7.880) = 0.359$.
 3. The test does not depend on the alternative $\lambda = 2$, and the family has a monotone likelihood ratio in $-S$. @thm:hyt-karlin-rubin applies.
 :::
 
@@ -108,7 +108,7 @@ Each $E_i = 10$, so $X^2 = \frac{25 + 4 + 1 + 4 + 0 + 100}{10} = 13.4 > 11.070$.
 
 ::: solution exr:hyt-prove-p-uniform
 1. Let $F$ be the distribution function of $T$ under $H_0$. Then $p = P_0(T \ge t) = 1 - F(t)$, since $P_0(T = t) = 0$. By @thm:quantile-transform, $F(T)$ is uniform on $[0, 1]$, so $1 - F(T)$ is uniform too.
-2. For $U$ uniform, $P(-2 \log U > x) = P(U < e^{-x/2}) = e^{-x/2}$, the law $\chi^2_2$. A sum of $k$ independent $\chi^2_2$ variables has the law $\chi^2_{2k}$ (@prop:sdist-chi-squared-additive).
+2. For $U$ uniform, $P(-2 \log U > x) = P(U < e^{-x/2}) = e^{-x/2}$, the law $\chi^2(2)$. A sum of $k$ independent $\chi^2(2)$ variables has the law $\chi^2(2k)$ (@prop:sdist-chi-squared-additive).
 3. $-2(\log 0.08 + \log 0.11 + \log 0.06) = 15.09 > 12.592$, so the combined test rejects, with $p = 0.020$, although no study rejects by itself.
 :::
 

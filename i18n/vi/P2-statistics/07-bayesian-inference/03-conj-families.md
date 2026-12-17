@@ -1,7 +1,7 @@
 ---
 title: "Các họ liên hợp"
 source: content/P2-statistics/07-bayesian-inference/03-conj-families.md
-source_hash: "803423b4"
+source_hash: 5e65d490
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Cho $\lambda \sim \operatorname{Gamma}(a, b)$ với hình dạng $a$ và tốc �
 Với dữ liệu Poisson, hình dạng đếm các biến cố và tốc độ đếm các đơn vị phơi nhiễm. Kỳ vọng hậu nghiệm là $\frac{a+s}{b+n} = w_n \bar x + (1 - w_n)\frac ab$ với $w_n = \frac{n}{b+n}$, lại là một trung bình có trọng số của kỳ vọng tiên nghiệm và giá trị ước lượng hợp lý cực đại.
 
 ::: example ex:conj-horse-kicks (Những cú ngựa đá)
-Bortkiewicz đếm số ca tử vong do ngựa đá trong 200 quân đoàn-năm của quân đội Phổ: 109 quân đoàn-năm không có ca tử vong nào, 65 có một ca, 22 có hai ca, 3 có ba ca và 1 có bốn ca [@bortkiewicz1898]. Tức là $s = 122$ ca tử vong trong $n = 200$ quân đoàn-năm. Lấy tiên nghiệm $\operatorname{Gamma}(2, 2)$, với kỳ vọng 1 ca tử vong mỗi năm và trọng lượng 2 quân đoàn-năm. Hậu nghiệm là $\operatorname{Gamma}(124, 202)$, với kỳ vọng $0.614$ và độ lệch chuẩn $\frac{\sqrt{124}}{202} = 0.055$. Giá trị ước lượng hợp lý cực đại là $0.61$, và tiên nghiệm đã dịch nó đi ít hơn 0.01 (@fig:conj-gamma-poisson).
+Bortkiewicz đếm số ca tử vong do ngựa đá trong 200 quân đoàn-năm của quân đội Phổ: 109 quân đoàn-năm không có ca tử vong nào, 65 có một ca, 22 có hai ca, 3 có ba ca và 1 có bốn ca [@bortkiewicz1898]. Tức là $s = 122$ ca tử vong trong $n = 200$ quân đoàn-năm. Lấy tiên nghiệm $\operatorname{Gamma}(2, 2)$, với kỳ vọng 1 ca tử vong mỗi quân đoàn-năm và trọng lượng 2 quân đoàn-năm. Hậu nghiệm là $\operatorname{Gamma}(124, 202)$, với kỳ vọng $0.614$ và độ lệch chuẩn $\frac{\sqrt{124}}{202} = 0.055$. Giá trị ước lượng hợp lý cực đại là $0.61$, và tiên nghiệm đã dịch nó đi ít hơn 0.01 (@fig:conj-gamma-poisson).
 :::
 
 ::: example ex:conj-bus (Chờ xe buýt)

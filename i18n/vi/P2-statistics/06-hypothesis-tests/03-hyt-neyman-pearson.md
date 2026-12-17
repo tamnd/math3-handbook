@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Neyman-Pearson
 source: content/P2-statistics/06-hypothesis-tests/03-hyt-neyman-pearson.md
-source_hash: "4b12517e"
+source_hash: ba519693
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ một hàm tăng của $\bar x$. Vậy $L(x) > k$ khi và chỉ khi $\bar x > c$
 ::: example ex:hyt-np-scale (Hai phân phối chuẩn trong mặt phẳng)
 Cho $X = (X_1, X_2)$ có các tọa độ độc lập với phân phối $\mathcal N(0, \sigma^2)$, và kiểm định $\sigma = 1$ đối với $\sigma = 2$. Với $r^2 = x_1^2 + x_2^2$,
 $$ L(x) = \frac{\frac{1}{8\pi} e^{-r^2/8}}{\frac{1}{2\pi} e^{-r^2/2}} = \frac14 e^{3 r^2 / 8} , $$
-tăng theo $r^2$. Các tập mức của $L$ là các đường tròn tâm gốc tọa độ, và kiểm định tốt nhất bác bỏ bên ngoài một hình tròn. Dưới $H_0$, $r^2$ có phân phối $\chi^2_2$, với $P(r^2 > c) = e^{-c/2}$. Kích thước 0.05 cho $c = \chi^2_{2, 0.05} = 5.991$, một hình tròn bán kính 2.448. Dưới $H_1$, $\frac{r^2}{4}$ có phân phối $\chi^2_2$, nên lực là $e^{-5.991/8} = 0.473$. @fig:hyt-np-region vẽ miền này.
+tăng theo $r^2$. Các tập mức của $L$ là các đường tròn tâm gốc tọa độ, và kiểm định tốt nhất bác bỏ bên ngoài một hình tròn. Dưới $H_0$, $r^2$ có phân phối $\chi^2(2)$, với $P(r^2 > c) = e^{-c/2}$. Kích thước 0.05 cho $c = \chi^2_{2, 0.05} = 5.991$, một hình tròn bán kính 2.448. Dưới $H_1$, $\frac{r^2}{4}$ có phân phối $\chi^2(2)$, nên lực là $e^{-5.991/8} = 0.473$. @fig:hyt-np-region vẽ miền này.
 :::
 
 ::: figure fig:hyt-np-region {fig=p2-hyt-np-region width=0.6}

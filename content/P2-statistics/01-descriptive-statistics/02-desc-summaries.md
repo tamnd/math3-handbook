@@ -121,7 +121,7 @@ The method never forms a large square. It works with the distances $d$ to the cu
 
 ## The median absolute deviation
 
-The sample standard deviation uses squares, so one wild value can make it as large as we like. The interquartile range $Q_3 - Q_1$ of S13 resists such values (see interquartile range). A second resistant measure uses the median twice.
+The sample standard deviation uses squares, so one wild value can make it as large as we like. The [[interquartile-range|interquartile range]] $Q_3 - Q_1$ of S13 resists such values. A second resistant measure uses the median twice.
 
 ::: definition def:desc-mad (Median absolute deviation)
 Let $m$ be the median of the data $x_1, \ldots, x_n$. The **median absolute deviation** is the median of the distances $\lvert x_1 - m \rvert, \ldots, \lvert x_n - m \rvert$. We write it $\operatorname{MAD}$.

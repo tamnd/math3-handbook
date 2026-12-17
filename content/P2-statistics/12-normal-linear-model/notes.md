@@ -12,7 +12,7 @@ Fisher split sums of squares in the analysis of variance in his book of 1925 [@f
 
 ## Where it goes
 
-Chapter 11 applies the $F$ test of this chapter to designed experiments, with one or more factors, and compares group means with contrasts. In P7 Mathematical Statistics, the large-sample theory of @prop:nlm-large-sample is proved, and the sandwich estimator returns for generalized linear models and for estimating equations. P15 High-Dimensional Statistics treats regression when $p$ is close to $n$ or larger, where the theorems of this chapter fail.
+Chapter 11 used the $F$ test, whose general form this chapter proves, for designed experiments with one or more factors, and compared group means with contrasts. In P7 Mathematical Statistics, the large-sample theory of @prop:nlm-large-sample is proved, and the sandwich estimator returns for generalized linear models and for estimating equations. P15 High-Dimensional Statistics treats regression when $p$ is close to $n$ or larger, where the theorems of this chapter fail.
 
 ## Further reading
 

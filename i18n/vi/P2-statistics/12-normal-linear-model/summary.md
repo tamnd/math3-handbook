@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/P2-statistics/12-normal-linear-model/summary.md
-source_hash: "4b22b732"
+source_hash: 565ee7f1
 translator: agent
 reviewed_by: ""
 ---
@@ -21,9 +21,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\hat{\sigma}^2$ | ước lượng hợp lý cực đại RSS/n của phương sai sai số | @sec:nlm-model |
+| $\hat{\sigma}^2$ | ước lượng hợp lý cực đại $\operatorname{RSS}/n$ của phương sai sai số | @sec:nlm-model |
 | $\hat{\boldsymbol{\beta}}_{\mathrm{GLS}}$ | ước lượng bình phương tối thiểu tổng quát | @sec:nlm-gls |
-| $s_V^2$ | ước lượng không chệch của sigma^2 từ các phần dư của bình phương tối thiểu tổng quát | @sec:nlm-gls |
+| $s_V^2$ | ước lượng không chệch của $\sigma^2$ từ các phần dư của bình phương tối thiểu tổng quát | @sec:nlm-gls |
 | $\operatorname{RSS}_0$ | tổng bình phương phần dư của mô hình rút gọn | @sec:nlm-f-test |
 | $P_0$ | ma trận mũ của mô hình rút gọn | @sec:nlm-f-test |
 | $\hat V$ | ước lượng sandwich của ma trận hiệp phương sai của ước lượng bình phương tối thiểu | @sec:nlm-robustness |

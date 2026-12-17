@@ -27,7 +27,7 @@ Let $\lambda \sim \operatorname{Gamma}(a, b)$ with the shape $a$ and the rate $b
 For Poisson data the shape counts events and the rate counts units of exposure. The posterior mean is $\frac{a+s}{b+n} = w_n \bar x + (1 - w_n)\frac ab$ with $w_n = \frac{n}{b+n}$, again a weighted mean of the prior mean and the maximum likelihood estimate.
 
 ::: example ex:conj-horse-kicks (The horse kicks)
-Bortkiewicz counted the deaths by horse kicks in 200 corps-years of the Prussian army: 109 corps-years had no death, 65 had one, 22 had two, 3 had three and 1 had four [@bortkiewicz1898]. That is $s = 122$ deaths in $n = 200$ corps-years. Take the prior $\operatorname{Gamma}(2, 2)$, with the mean 1 death a year and the weight of 2 corps-years. The posterior is $\operatorname{Gamma}(124, 202)$, with the mean $0.614$ and the standard deviation $\frac{\sqrt{124}}{202} = 0.055$. The maximum likelihood estimate is $0.61$, and the prior has moved it by less than 0.01 (@fig:conj-gamma-poisson).
+Bortkiewicz counted the deaths by horse kicks in 200 corps-years of the Prussian army: 109 corps-years had no death, 65 had one, 22 had two, 3 had three and 1 had four [@bortkiewicz1898]. That is $s = 122$ deaths in $n = 200$ corps-years. Take the prior $\operatorname{Gamma}(2, 2)$, with the mean 1 death per corps-year and the weight of 2 corps-years. The posterior is $\operatorname{Gamma}(124, 202)$, with the mean $0.614$ and the standard deviation $\frac{\sqrt{124}}{202} = 0.055$. The maximum likelihood estimate is $0.61$, and the prior has moved it by less than 0.01 (@fig:conj-gamma-poisson).
 :::
 
 ::: example ex:conj-bus (Waiting for the bus)

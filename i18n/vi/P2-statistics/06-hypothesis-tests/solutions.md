@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P2-statistics/06-hypothesis-tests/solutions.md
-source_hash: "9a7a6385"
+source_hash: c8f2fda3
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:hyt-ump
-1. Với $\lambda < \lambda'$, tỉ số là $(\frac{\lambda'}{\lambda})^n e^{(\lambda' - \lambda) T}$, tăng theo $T$. Kiểm định UMP bác bỏ khi $\sum_i x_i < \frac12 \chi^2_{2n, 1 - \alpha}$, vì $2\sum_i X_i \sim \chi^2_{2n}$ dưới $\lambda = 1$.
+1. Với $\lambda < \lambda'$, tỉ số là $(\frac{\lambda'}{\lambda})^n e^{(\lambda' - \lambda) T}$, tăng theo $T$. Kiểm định UMP bác bỏ khi $\sum_i x_i < \frac12 \chi^2_{2n, 1 - \alpha}$, vì $2\sum_i X_i \sim \chi^2(2n)$ dưới $\lambda = 1$.
 2. Không. Tỉ số $\frac{1 + x^2}{1 + (x - 1)^2}$ bằng $\frac12$ tại $x = 0$, bằng 2 tại $x = 1$, và tiến về 1 khi $x \to \infty$.
 3. $P_{0.8}(T \ge 15) = 0.0173$, nên bác bỏ ở mức 5 phần trăm.
 :::
@@ -73,8 +73,8 @@ $p = P_{1/2}(X \le 8) = \sum_{k=0}^{8} \binom{20}{k} 2^{-20} = 0.252$. Giá tr�
 :::
 
 ::: solution exr:hyt-exponential-np
-1. Với $s = \sum_i x_i$, $L = \frac{2^5 e^{-2s}}{e^{-s}} = 32 e^{-s}$, giảm theo $s$. Kiểm định tốt nhất bác bỏ khi $s < c$. Dưới $\lambda = 1$, $2S \sim \chi^2_{10}$, nên $P(2S < 3.940) = 0.05$ và $c = 1.970$.
-2. Dưới $\lambda = 2$, $4S \sim \chi^2_{10}$, nên lực là $P(\chi^2_{10} < 7.880) = 0.359$.
+1. Với $s = \sum_i x_i$, $L = \frac{2^5 e^{-2s}}{e^{-s}} = 32 e^{-s}$, giảm theo $s$. Kiểm định tốt nhất bác bỏ khi $s < c$. Dưới $\lambda = 1$, $2S \sim \chi^2(10)$, nên $P(2S < 3.940) = 0.05$ và $c = 1.970$.
+2. Dưới $\lambda = 2$, $4S \sim \chi^2(10)$, nên lực là $P(\chi^2(10) < 7.880) = 0.359$.
 3. Kiểm định không phụ thuộc vào giả thuyết đối $\lambda = 2$, và họ phân phối có tỉ số hợp lý đơn điệu theo $-S$. Ta áp dụng được @thm:hyt-karlin-rubin.
 :::
 
@@ -112,7 +112,7 @@ Mỗi $E_i = 10$, nên $X^2 = \frac{25 + 4 + 1 + 4 + 0 + 100}{10} = 13.4 > 11.07
 
 ::: solution exr:hyt-prove-p-uniform
 1. Cho $F$ là hàm phân phối của $T$ dưới $H_0$. Khi đó $p = P_0(T \ge t) = 1 - F(t)$, vì $P_0(T = t) = 0$. Theo @thm:quantile-transform, $F(T)$ có phân phối đều trên $[0, 1]$, nên $1 - F(T)$ cũng có phân phối đều.
-2. Với $U$ có phân phối đều, $P(-2 \log U > x) = P(U < e^{-x/2}) = e^{-x/2}$, là phân phối $\chi^2_2$. Tổng của $k$ biến $\chi^2_2$ độc lập có phân phối $\chi^2_{2k}$ (@prop:sdist-chi-squared-additive).
+2. Với $U$ có phân phối đều, $P(-2 \log U > x) = P(U < e^{-x/2}) = e^{-x/2}$, là phân phối $\chi^2(2)$. Tổng của $k$ biến $\chi^2(2)$ độc lập có phân phối $\chi^2(2k)$ (@prop:sdist-chi-squared-additive).
 3. $-2(\log 0.08 + \log 0.11 + \log 0.06) = 15.09 > 12.592$, nên kiểm định gộp bác bỏ, với $p = 0.020$, dù không nghiên cứu nào tự nó bác bỏ.
 :::
 

@@ -8,7 +8,7 @@ title: Summary
 - $\chi^2(k)$ is the law of $\lVert \mathbf{Z} \rVert^2$ in $\mathbb{R}^k$, with the mean $k$ and the variance $2k$, and $\mathbf{Z}^{\mathsf T}P\mathbf{Z} \sim \chi^2(r)$ for a projection $P$ of rank $r$ (@prop:sdist-chi-squared-mgf, @thm:sdist-projection-chi-squared). Its distribution function is $P(\frac k2, \frac x2)$ (@alg:sdist-incomplete-gamma).
 - For a normal sample, $\overline{X}_n$ and $S_n^2$ are independent, $\overline{X}_n \sim \mathcal{N}(\mu, \frac{\sigma^2}{n})$ and $\frac{(n - 1)S_n^2}{\sigma^2} \sim \chi^2(n - 1)$ (@thm:sdist-normal-sample).
 - $\frac{Z}{\sqrt{V/k}} \sim t(k)$, and the studentized mean of a normal sample has the law $t(n - 1)$ (@def:sdist-t, @cor:sdist-t-normal-sample). $\frac{U/m}{V/n} \sim F(m, n)$, and $T^2 \sim F(1, k)$ (@def:sdist-f, @prop:sdist-t-squared-f). Their distribution functions are values of $I_x(a, b)$ (@alg:sdist-incomplete-beta), and their points come from @alg:sdist-quantile.
-- Slutsky's theorem makes the studentized mean of any sample with a finite variance approximately normal (@thm:sdist-slutsky, @cor:sdist-studentized-mean). The delta method gives $\sqrt n(g(Y_n) - g(\theta)) \xrightarrow{d} \mathcal{N}(0, g'(\theta)^2\sigma^2)$ (@prop:sdist-delta-method).
+- Slutsky's theorem makes the studentized mean of any sample with a finite variance approximately normal (@thm:sdist-slutsky, @cor:sdist-studentized-mean). If $\sqrt n(Y_n - \theta) \xrightarrow{d} \mathcal{N}(0, \tau^2)$, the delta method gives $\sqrt n(g(Y_n) - g(\theta)) \xrightarrow{d} \mathcal{N}(0, g'(\theta)^2\tau^2)$ (@prop:sdist-delta-method).
 
 ## Symbols
 

@@ -3,7 +3,7 @@ title: Exercises
 ---
 
 ::: exercise exr:hyt-t-data {level=1}
-The ten batteries of brand B in @ex:cint-batteries have the mean 17.58 hours and $s^2 = 1.753$. Carry out the two-sided t test of $\mu = 18$ at the level 0.05, with $t_{9, 0.025} = 2.262$, and give the p-value as a range from the table of $t_9$. Does the test show that the mean is 18?
+The ten batteries of brand B in @ex:cint-batteries have the mean 17.58 hours and $s^2 = 1.753$. Carry out the two-sided t test of $\mu = 18$ at the level 0.05, with $t_{9, 0.025} = 2.262$, and give the p-value as a range from the table of $t(9)$. Does the test show that the mean is 18?
 :::
 
 ::: exercise exr:hyt-binomial-p {level=1}
@@ -21,7 +21,7 @@ A coin is tossed five times, and $X$ is the number of heads. Test $H_0 : p = \fr
 ::: exercise exr:hyt-exponential-np {level=2}
 Let $X_1, \ldots, X_5$ be independent exponential waiting times with the rate $\lambda$.
 
-1. Use @thm:hyt-neyman-pearson to find the best test of size 0.05 of $\lambda = 1$ against $\lambda = 2$. Use the fact that $2 \lambda \sum_i X_i$ has the law $\chi^2_{10}$, and $\chi^2_{10, 0.95} = 3.940$.
+1. Use @thm:hyt-neyman-pearson to find the best test of size 0.05 of $\lambda = 1$ against $\lambda = 2$. Use the fact that $2 \lambda \sum_i X_i$ has the law $\chi^2(10)$, and $\chi^2_{10, 0.95} = 3.940$.
 2. Compute its power.
 3. Explain why the same test is the UMP test of $\lambda \le 1$ against $\lambda > 1$.
 :::
@@ -69,7 +69,7 @@ Use the package `examples/P2/hypothesis`.
 
 ::: exercise exr:hyt-prove-p-uniform {level=3}
 1. Let $T$ have a continuous distribution function, and let $p = P_0(T \ge t)$ be the p-value of a simple null. Prove the second part of @thm:hyt-p-uniform again, from @thm:quantile-transform.
-2. Let $p_1, \ldots, p_k$ be independent p-values of true simple nulls with continuous statistics. Prove that $-2 \sum_i \log p_i$ has the law $\chi^2_{2k}$.
+2. Let $p_1, \ldots, p_k$ be independent p-values of true simple nulls with continuous statistics. Prove that $-2 \sum_i \log p_i$ has the law $\chi^2(2k)$.
 3. Use part 2 to combine the p-values 0.08, 0.11 and 0.06 of three independent studies into one test at the level 0.05, with $\chi^2_{6, 0.05} = 12.592$.
 :::
 

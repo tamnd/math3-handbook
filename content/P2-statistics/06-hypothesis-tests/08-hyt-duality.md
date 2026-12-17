@@ -21,7 +21,7 @@ since the test of $\theta$ rejects a true $\theta$ with probability at most $\al
 
 The proof is two lines, but the theorem links every test of this chapter to an interval and back. @fig:hyt-duality shows it for the variance of a normal sample. In the plane of $(\sigma^2, s^2)$, the test of $\sigma^2 = \sigma_0^2$ with 9 degrees of freedom accepts when
 $$ 0.300\, \sigma_0^2 \le s^2 \le 2.114\, \sigma_0^2 , $$
-since $\frac{9 s^2}{\sigma_0^2}$ has the law $\chi^2_9$ under $H_0$, with $\chi^2_{9, 0.975} = 2.700$ and $\chi^2_{9, 0.025} = 19.023$. These regions form a belt. A vertical cut through the belt at $\sigma_0^2$ is the acceptance region of one test. A horizontal cut at the observed $s^2$ is the confidence set. For the sleep differences, $s^2 = 1.513$, and the cut is $[0.716, 5.042]$, the interval of @prop:cint-variance-interval.
+since $\frac{9 s^2}{\sigma_0^2}$ has the law $\chi^2(9)$ under $H_0$, with $\chi^2_{9, 0.975} = 2.700$ and $\chi^2_{9, 0.025} = 19.023$. These regions form a belt. A vertical cut through the belt at $\sigma_0^2$ is the acceptance region of one test. A horizontal cut at the observed $s^2$ is the confidence set. For the sleep differences, $s^2 = 1.513$, and the cut is $[0.716, 5.042]$, the interval of @prop:cint-variance-interval.
 
 ::: figure fig:hyt-duality {fig=p2-hyt-duality width=1}
 The acceptance belt of the tests of $\sigma^2 = \sigma_0^2$ at the level 0.05 with 9 degrees of freedom, between the lines $s^2 = 0.300\,\sigma_0^2$ and $s^2 = 2.114\,\sigma_0^2$. The vertical segment at $\sigma_0^2 = 2$ is the acceptance region $[0.600, 4.227]$ of one test. The horizontal segment at $s^2 = 1.513$ is the 95 percent confidence interval $[0.716, 5.042]$.

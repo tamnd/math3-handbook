@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P2-statistics/09-bootstrap/solutions.md
-source_hash: "a886f49d"
+source_hash: 6f4d3220
 translator: agent
 reviewed_by: ""
 ---
@@ -116,7 +116,7 @@ Với mỗi mẫu, gọi `Percentile(rng, x, bootstrap.Mean, 999, 0.05)` và `Bo
 :::
 
 ::: hint exr:boot-max-general
-1. Chứng minh của @thm:boot-max-fails chỉ dùng việc giá trị lớn nhất xuất hiện một lần trong dữ liệu. 2. Giá trị lớn thứ hai của một mẫu lấy lại bằng $X_{(n)}$ khi $X_{(n)}$ được rút ít nhất hai lần. Phần bù là “không lần nào” hoặc “đúng một lần”, với các xác suất $(1 - \frac1n)^n$ và $(1 - \frac1n)^{n-1}$. Giới hạn là $1 - 2e^{-1} \approx 0.264$.
+Với phần 1, chứng minh của @thm:boot-max-fails chỉ dùng việc giá trị lớn nhất xuất hiện một lần trong dữ liệu. Với phần 2, giá trị lớn thứ hai của một mẫu lấy lại bằng $X_{(n)}$ khi $X_{(n)}$ được rút ít nhất hai lần. Phần bù là “không lần nào” hoặc “đúng một lần”, với các xác suất $(1 - \frac1n)^n$ và $(1 - \frac1n)^{n-1}$. Giới hạn là $1 - 2e^{-1} \approx 0.264$.
 :::
 
 ::: hint exr:boot-jackknife-square

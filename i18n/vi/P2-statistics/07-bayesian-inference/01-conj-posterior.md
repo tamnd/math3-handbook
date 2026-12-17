@@ -1,7 +1,7 @@
 ---
 title: "Công thức Bayes cho một tham số"
 source: content/P2-statistics/07-bayesian-inference/01-conj-posterior.md
-source_hash: "fa44a031"
+source_hash: 80561220
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Bốn giá trị còn lại có xác suất hậu nghiệm dưới $10^{-4}$, v�
 Hậu nghiệm trên lưới $p = 0, 0.1, \dots, 1$ sau khi 14 trong 20 hạt nảy mầm, từ một tiên nghiệm phẳng trên lưới (các cột nhạt, chiều cao $\frac{1}{11}$). Hậu nghiệm (các cột đậm) có mốt tại 0.7. Đường cong là mật độ hậu nghiệm $\operatorname{Beta}(15, 7)$ ứng với một tiên nghiệm phẳng trên cả $[0, 1]$, nhân với bước lưới 0.1.
 :::
 
-Một lưới dùng được cho một hoặc hai tham số. Với một lưới mịn, nó xấp xỉ được mọi hậu nghiệm, và nó không cần công thức nào. Chi phí của nó tăng theo lũy thừa của số chiều, nên với nhiều tham số các tập sau dùng các phương pháp Monte Carlo. Chương này tìm các tiên nghiệm làm cho tích phân $m(x)$ tính được tường minh.
+Một lưới dùng được cho một hoặc hai tham số. Với một lưới mịn, nó xấp xỉ được mọi hậu nghiệm, và nó không cần công thức nào. Chi phí của nó tăng theo hàm mũ của số chiều, nên với nhiều tham số các tập sau dùng các phương pháp Monte Carlo. Chương này tìm các tiên nghiệm làm cho tích phân $m(x)$ tính được tường minh.
 
 Bài toán đầu tiên thuộc loại này nằm trong một tiểu luận của Thomas Bayes, mà Richard Price gửi đến Hội Hoàng gia sau khi Bayes mất [@bayes1763]. Một quả bóng được ném ngẫu nhiên lên một mặt bàn phẳng, và vị trí của nó dọc theo một cạnh có phân phối đều. Sau đó một quả bóng thứ hai được ném $n$ lần, và ta đếm số lần nó dừng ở bên trái quả thứ nhất. Bayes tìm xác suất để vị trí của quả bóng thứ nhất nằm giữa hai giới hạn cho trước. Cách bố trí vật lý biến tiên nghiệm đều của ông thành một sự kiện của thí nghiệm, chứ không phải một giả định. Laplace tìm ra cùng loại kết quả năm 1774, mà không biết đến công trình của Bayes, và ông lấy tiên nghiệm đều làm một nguyên lý [@laplace1774; @stigler1986, Chapter 3].
 

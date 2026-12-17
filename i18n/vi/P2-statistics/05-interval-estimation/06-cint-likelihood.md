@@ -1,7 +1,7 @@
 ---
 title: Khoảng hợp lý
 source: content/P2-statistics/05-interval-estimation/06-cint-likelihood.md
-source_hash: "375a6829"
+source_hash: e19daf19
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Cho $\psi = g(\theta)$ với một hàm $g$ đơn điệu ngặt. Hàm hợp lý
 Với 2 xe trong mười phút, $\hat\lambda = 0.2$ và khoảng Wald là $0.2 \pm 0.277$, chứa các tốc độ âm. Cắt nó tại 0 che giấu vấn đề nhưng không sửa được độ phủ. Khoảng hợp lý với cùng dữ liệu là $[0.033, 0.618]$, nằm trong $(0, \infty)$ theo cách dựng, vì $\ell(\lambda) \to -\infty$ khi $\lambda \to 0$.
 :::
 
-Với nhiều tham số, ta thay $\ell_n$ bằng hàm log hợp lý profile của tham số cần quan tâm. Với mười giá trị cân nặng của Sara ở Chương 4, khoảng profile cho $\sigma$ là $[0.85, 2.08]$. Khoảng chính xác của @prop:cint-variance-interval với cùng dữ liệu là $[0.904, 2.399]$. Khoảng profile quá ngắn và bị dịch sang trái: hàm hợp lý profile xem $\mu$ như đã biết và vì vậy bỏ qua một bậc tự do. Với mười giá trị, sự khác biệt thấy rõ; với một trăm giá trị, nó nhỏ.
+Với nhiều tham số, ta thay $\ell_n$ bằng hàm log hợp lý profile của tham số cần quan tâm. Với mười giá trị cân nặng của Sara ở Chương 4, khoảng profile cho $\sigma$ là $[0.85, 2.08]$. Khoảng chính xác của @prop:cint-variance-interval với cùng dữ liệu là $[0.904, 2.399]$. Khoảng profile quá ngắn và bị dịch sang trái: hàm hợp lý profile đặt giá trị ước lượng $\bar x$ vào chỗ của $\mu$ như thể đó là kỳ vọng thật, và vì vậy bỏ qua một bậc tự do. Với mười giá trị, sự khác biệt thấy rõ; với một trăm giá trị, nó nhỏ.
 
 ::: check chk:cint-likelihood
 1. Với 7 lần thành công trong 20 phép thử, hãy viết bất đẳng thức xác định khoảng hợp lý 95 phần trăm cho $p$.

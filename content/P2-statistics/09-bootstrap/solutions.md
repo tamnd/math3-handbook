@@ -112,7 +112,7 @@ For each sample call `Percentile(rng, x, bootstrap.Mean, 999, 0.05)` and `Bootst
 :::
 
 ::: hint exr:boot-max-general
-1. The proof of @thm:boot-max-fails uses only that the largest value appears once in the data. 2. The second largest value of a resample is $X_{(n)}$ when $X_{(n)}$ is drawn at least twice. The complement is "never" or "exactly once", with the probabilities $(1 - \frac1n)^n$ and $(1 - \frac1n)^{n-1}$. The limit is $1 - 2e^{-1} \approx 0.264$.
+For 1, the proof of @thm:boot-max-fails uses only that the largest value appears once in the data. For 2, the second largest value of a resample is $X_{(n)}$ when $X_{(n)}$ is drawn at least twice. The complement is "never" or "exactly once", with the probabilities $(1 - \frac1n)^n$ and $(1 - \frac1n)^{n-1}$. The limit is $1 - 2e^{-1} \approx 0.264$.
 :::
 
 ::: hint exr:boot-jackknife-square

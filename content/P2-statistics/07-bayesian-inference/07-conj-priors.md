@@ -52,7 +52,7 @@ The right side is the density of $\phi = g(\theta)$ when $\theta$ has the densit
 The Jeffreys prior $\operatorname{Beta}(\frac12, \frac12)$ (solid) beside the uniform prior (dashed). The Jeffreys prior puts more weight near 0 and 1, where a few trials tell us most about $p$, since the Fisher information $\frac{1}{p(1-p)}$ is largest there.
 :::
 
-The equal-tailed interval from the Jeffreys posterior is a good frequentist interval for a binomial proportion. For 14 of 20 it is $[0.483, 0.864]$, between the uniform-prior interval and the Clopper-Pearson interval of @sec:conj-summaries. For several parameters, Jeffreys used $\sqrt{\det I(\theta)}$. This rule has its own problems, and later volumes discuss reference priors.
+The equal-tailed interval from the Jeffreys posterior is a good frequentist interval for a binomial proportion. For 14 of 20 it is $[0.483, 0.864]$, close to the uniform-prior interval $[0.478, 0.854]$ and shorter than the Clopper-Pearson interval $[0.457, 0.881]$ of @sec:conj-summaries. For several parameters, Jeffreys used $\sqrt{\det I(\theta)}$. This rule has its own problems, and later volumes discuss reference priors.
 
 ## Sensitivity to the prior
 

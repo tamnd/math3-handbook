@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/P2-statistics/11-analysis-of-variance/summary.md
-source_hash: "f9d0cd0c"
+source_hash: 57ec7ff2
 translator: agent
 reviewed_by: ""
 ---
@@ -20,13 +20,13 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\overline{Y}_{i\cdot}$ | trung bình của các đáp ứng trong nhóm i | @sec:anova-one-way |
-| $\alpha_i$ | hiệu ứng xử lý của nhóm i | @sec:anova-one-way |
+| $\overline{Y}_{i\cdot}$ | trung bình của các đáp ứng trong nhóm $i$ | @sec:anova-one-way |
+| $\alpha_i$ | hiệu ứng xử lý của nhóm $i$ | @sec:anova-one-way |
 | $\operatorname{SST}$ | tổng bình phương toàn phần quanh trung bình chung | @sec:anova-sums-of-squares |
 | $\operatorname{SSB}$ | tổng bình phương giữa các nhóm | @sec:anova-sums-of-squares |
 | $\operatorname{SSW}$ | tổng bình phương trong nhóm | @sec:anova-sums-of-squares |
-| $\operatorname{MSB}$ | bình phương trung bình giữa các nhóm, SSB/(k - 1) | @sec:anova-sums-of-squares |
-| $\operatorname{MSW}$ | bình phương trung bình trong nhóm, SSW/(N - k) | @sec:anova-sums-of-squares |
-| $\psi$ | một tương phản của các trung bình nhóm, một tổ hợp tổng c_i mu_i với tổng c_i = 0 | @sec:anova-contrasts |
-| $q_{k,\nu,\alpha}$ | điểm alpha trên của phân phối khoảng biến thiên Student hóa | @sec:anova-contrasts |
-| $\gamma_{ij}$ | tương tác của ô (i, j) trong một bố trí hai nhân tố | @sec:anova-two-way |
+| $\operatorname{MSB}$ | bình phương trung bình giữa các nhóm, $\operatorname{SSB}/(k - 1)$ | @sec:anova-sums-of-squares |
+| $\operatorname{MSW}$ | bình phương trung bình trong nhóm, $\operatorname{SSW}/(N - k)$ | @sec:anova-sums-of-squares |
+| $\psi$ | một tương phản của các trung bình nhóm, một tổ hợp $\sum_i c_i\mu_i$ với $\sum_i c_i = 0$ | @sec:anova-contrasts |
+| $q_{k,\nu,\alpha}$ | điểm $\alpha$ trên của phân phối khoảng biến thiên Student hóa | @sec:anova-contrasts |
+| $\gamma_{ij}$ | tương tác của ô $(i, j)$ trong một bố trí hai nhân tố | @sec:anova-two-way |

@@ -1,7 +1,7 @@
 ---
 title: "Chọn tiên nghiệm"
 source: content/P2-statistics/07-bayesian-inference/07-conj-priors.md
-source_hash: "40821d11"
+source_hash: 74f52577
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Vế phải là mật độ của $\phi = g(\theta)$ khi $\theta$ có mật đ�
 Tiên nghiệm Jeffreys $\operatorname{Beta}(\frac12, \frac12)$ (nét liền) bên cạnh tiên nghiệm đều (nét đứt). Tiên nghiệm Jeffreys đặt nhiều trọng lượng hơn ở gần 0 và 1, nơi một vài phép thử cho ta biết nhiều nhất về $p$, vì thông tin Fisher $\frac{1}{p(1-p)}$ lớn nhất ở đó.
 :::
 
-Khoảng đuôi bằng nhau từ hậu nghiệm Jeffreys là một khoảng tốt theo quan điểm tần suất cho một tỉ lệ nhị thức. Với 14 trong 20, nó là $[0.483, 0.864]$, nằm giữa khoảng từ tiên nghiệm đều và khoảng Clopper-Pearson của @sec:conj-summaries. Với nhiều tham số, Jeffreys dùng $\sqrt{\det I(\theta)}$. Quy tắc này có những vấn đề riêng của nó, và các tập sau bàn về các tiên nghiệm tham chiếu.
+Khoảng đuôi bằng nhau từ hậu nghiệm Jeffreys là một khoảng tốt theo quan điểm tần suất cho một tỉ lệ nhị thức. Với 14 trong 20, nó là $[0.483, 0.864]$, gần khoảng $[0.478, 0.854]$ từ tiên nghiệm đều và ngắn hơn khoảng Clopper-Pearson $[0.457, 0.881]$ của @sec:conj-summaries. Với nhiều tham số, Jeffreys dùng $\sqrt{\det I(\theta)}$. Quy tắc này có những vấn đề riêng của nó, và các tập sau bàn về các tiên nghiệm tham chiếu.
 
 ## Độ nhạy với tiên nghiệm
 

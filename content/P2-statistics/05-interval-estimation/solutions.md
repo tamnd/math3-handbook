@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:cint-pivots
 1. $t_{15, 0.025} = 2.131$ and $\frac{s}{\sqrt n} = 0.6$, so the interval is $20.3 \pm 1.279 = [19.02, 21.58]$.
-2. $\frac{\bar X_n - \mu}{S_n} = \frac{1}{\sqrt n} \cdot \frac{\bar X_n - \mu}{S_n / \sqrt n}$ has the law of $\frac{T}{\sqrt n}$ with $T \sim t_{n-1}$, which does not depend on $\mu$ or $\sigma$. The law of $\bar X_n - \mu$ is $\mathcal N(0, \frac{\sigma^2}{n})$, which depends on $\sigma$.
+2. $\frac{\bar X_n - \mu}{S_n} = \frac{1}{\sqrt n} \cdot \frac{\bar X_n - \mu}{S_n / \sqrt n}$ has the law of $\frac{T}{\sqrt n}$ with $T \sim t(n-1)$, which does not depend on $\mu$ or $\sigma$. The law of $\bar X_n - \mu$ is $\mathcal N(0, \frac{\sigma^2}{n})$, which depends on $\sigma$.
 3. $s^2 = 1.513$, so the bound is $\frac{9 \cdot 1.513}{4.168} = 3.267$.
 :::
 
@@ -49,7 +49,7 @@ title: Solutions
 ::: answer chk:cint-simultaneous
 1. $0.95^{12} \approx 0.540$.
 2. Each interval needs the level $1 - \frac{0.05}{12} = 0.9958$. A two-sided normal interval then uses $z_{0.05/24} = 2.865$.
-3. $\varepsilon = \sqrt{\frac{\log(2/0.1)}{800}} = 0.0612$, so $2\varepsilon = 0.122$.
+3. $\varepsilon = \sqrt{\frac{\ln(2/0.1)}{800}} = 0.0612$, so $2\varepsilon = 0.122$.
 :::
 
 ## Exercises
@@ -115,7 +115,7 @@ If $X = 0$, then $\hat p = 0$ and the Wald interval is $\{0\}$, which misses eve
 :::
 
 ::: solution exr:cint-predict-exponential
-1. $2\lambda X_{n+1} \sim \chi^2_2$ and $2\lambda n\bar X_n \sim \chi^2_{2n}$, and they are independent. So $\frac{X_{n+1}}{\bar X_n} = \frac{2\lambda X_{n+1}/2}{2\lambda n\bar X_n/(2n)}$ has the law $F(2, 2n)$, which does not depend on $\lambda$.
+1. $2\lambda X_{n+1} \sim \chi^2(2)$ and $2\lambda n\bar X_n \sim \chi^2(2n)$, and they are independent. So $\frac{X_{n+1}}{\bar X_n} = \frac{2\lambda X_{n+1}/2}{2\lambda n\bar X_n/(2n)}$ has the law $F(2, 2n)$, which does not depend on $\lambda$.
 2. By @thm:cint-pivot-interval, $[\bar X_n F_{2, 2n, 1-\alpha/2}, \bar X_n F_{2, 2n, \alpha/2}]$ contains $X_{n+1}$ with the probability $1 - \alpha$.
 3. $[1.3 \cdot 0.0254, 1.3 \cdot 5.456] = [0.033, 7.09]$ minutes. The interval is far from symmetric about $\bar x$, as the exponential law is.
 :::

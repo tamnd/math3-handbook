@@ -1,7 +1,7 @@
 ---
 title: Kiểm định cho dữ liệu chuẩn
 source: content/P2-statistics/06-hypothesis-tests/05-hyt-t-tests.md
-source_hash: "1965e06c"
+source_hash: 17fd6506
 translator: agent
 reviewed_by: ""
 ---
@@ -17,17 +17,17 @@ Kiểm định bác bỏ $H_0 : \mu = \mu_0$ khi $|T| > t_{n-1, \alpha/2}$ có k
 :::
 
 ::: proof
-Khi $\mu = \mu_0$, $T$ có phân phối $t_{n-1}$ với mọi $\sigma$ (@cor:sdist-t-normal-sample), nên $P(|T| > t_{n-1, \alpha/2}) = \alpha$. Với kiểm định một phía và $\mu < \mu_0$, viết $T = T_0 + \frac{\sqrt n (\mu - \mu_0)}{S_n}$, trong đó $T_0 = \frac{\sqrt n (\bar X_n - \mu)}{S_n}$ có phân phối $t_{n-1}$. Số hạng thứ hai âm, nên $P_\mu(T > t_{n-1,\alpha}) \le P(T_0 > t_{n-1,\alpha}) = \alpha$, với dấu bằng tại $\mu = \mu_0$.
+Khi $\mu = \mu_0$, $T$ có phân phối $t(n-1)$ với mọi $\sigma$ (@cor:sdist-t-normal-sample), nên $P(|T| > t_{n-1, \alpha/2}) = \alpha$. Với kiểm định một phía và $\mu < \mu_0$, viết $T = T_0 + \frac{\sqrt n (\mu - \mu_0)}{S_n}$, trong đó $T_0 = \frac{\sqrt n (\bar X_n - \mu)}{S_n}$ có phân phối $t(n-1)$. Số hạng thứ hai âm, nên $P_\mu(T > t_{n-1,\alpha}) \le P(T_0 > t_{n-1,\alpha}) = \alpha$, với dấu bằng tại $\mu = \mu_0$.
 :::
 
-Đây là **kiểm định t**. Giá trị p của nó cho kiểm định hai phía là $2 P(t_{n-1} \ge |t|)$, với giá trị quan sát $t$. Hàm `OneSampleT` của `examples/P2/hypothesis` trả về $t$, số bậc tự do và giá trị p này.
+Đây là **kiểm định t**. Giá trị p của nó cho kiểm định hai phía là $2 P(t(n-1) \ge |t|)$, với giá trị quan sát $t$. Hàm `OneSampleT` của `examples/P2/hypothesis` trả về $t$, số bậc tự do và giá trị p này.
 
 ::: example ex:hyt-sleep-t (Dữ liệu giấc ngủ)
 Mười hiệu số của dữ liệu giấc ngủ (@ex:desc-sleep-pairs) là
 $$ 1.2, \; 2.4, \; 1.3, \; 1.3, \; 0.0, \; 1.0, \; 1.8, \; 0.8, \; 4.6, \; 1.4 , $$
 với $\bar d = 1.58$ và $s = 1.230$. Một thiết kế ghép cặp cho một mẫu các hiệu số, và kiểm định t của $\mu = 0$ áp dụng cho mẫu đó (@prop:cint-paired):
 $$ t = \frac{\sqrt{10} \cdot 1.58}{1.230} = 4.062 , $$
-với 9 bậc tự do. Giá trị p hai phía là $2 P(t_9 \ge 4.062) = 0.0028$, và giá trị p một phía là 0.0014. Cả hai mức 0.05 và 0.01 đều bác bỏ: thuốc thứ hai làm tăng giấc ngủ.
+với 9 bậc tự do. Giá trị p hai phía là $2 P(t(9) \ge 4.062) = 0.0028$, và giá trị p một phía là 0.0014. Cả hai mức 0.05 và 0.01 đều bác bỏ: thuốc thứ hai làm tăng giấc ngủ.
 :::
 
 Hàm `PairedT` nhận hai cột, lập các hiệu số và gọi `OneSampleT`. Nó trả về $t = 4.0621$ và $p = 0.0028$ trên dữ liệu giấc ngủ.
@@ -37,11 +37,11 @@ Hàm `PairedT` nhận hai cột, lập các hiệu số và gọi `OneSampleT`. 
 ::: proposition prop:hyt-two-sample (Kiểm định t hai mẫu)
 Cho $X_1, \ldots, X_m$ và $Y_1, \ldots, Y_n$ là các mẫu độc lập từ $\mathcal N(\mu_1, \sigma^2)$ và $\mathcal N(\mu_2, \sigma^2)$, với $m, n \ge 2$, và cho $S_p^2$ là [[pooled-variance|phương sai gộp]]. Dưới $H_0 : \mu_1 = \mu_2$, thống kê
 $$ T = \frac{\bar X - \bar Y}{S_p \sqrt{\frac1m + \frac1n}} $$
-có phân phối $t_{m+n-2}$. Kiểm định bác bỏ khi $|T| > t_{m+n-2, \alpha/2}$ có kích thước $\alpha$.
+có phân phối $t(m+n-2)$. Kiểm định bác bỏ khi $|T| > t_{m+n-2, \alpha/2}$ có kích thước $\alpha$.
 :::
 
 ::: proof
-Chứng minh của @thm:cint-two-sample-t cho thấy $\frac{\bar X - \bar Y - (\mu_1 - \mu_2)}{S_p \sqrt{1/m + 1/n}}$ có phân phối $t_{m+n-2}$ với mọi $\mu_1$, $\mu_2$ và $\sigma$. Dưới $H_0$, số hạng $\mu_1 - \mu_2$ bằng 0.
+Chứng minh của @thm:cint-two-sample-t cho thấy $\frac{\bar X - \bar Y - (\mu_1 - \mu_2)}{S_p \sqrt{1/m + 1/n}}$ có phân phối $t(m+n-2)$ với mọi $\mu_1$, $\mu_2$ và $\sigma$. Dưới $H_0$, số hạng $\mu_1 - \mu_2$ bằng 0.
 :::
 
 Đây là **kiểm định t hai mẫu**. Với các cục pin của Ana (@ex:cint-batteries), các trung bình là 19.825 và 17.580 giờ, và $s_p^2 = \frac{7 \cdot 3.945 + 9 \cdot 1.753}{16} = 2.712$. Vậy
@@ -62,7 +62,7 @@ với phân phối xấp xỉ $t_\nu$ của @prop:cint-welch dưới $H_0$. Vớ
 
 Khi $\mu \ne \mu_0$, thống kê $T$ không còn có phân phối $t$. Viết $d = \frac{\mu - \mu_0}{\sigma}$, $\delta = \sqrt n\, d$ và $k = n - 1$. Khi đó
 $$ T = \frac{\sqrt n (\bar X_n - \mu_0) / \sigma}{S_n / \sigma} = \frac{Z + \delta}{\sqrt{V / k}} , $$
-với $Z \sim \mathcal N(0, 1)$ và $V = \frac{k S_n^2}{\sigma^2} \sim \chi^2_k$ độc lập. Phân phối của $T$ là phân phối $t$ không trung tâm với $k$ bậc tự do và tham số không trung tâm $\delta$. Lực của kiểm định hai phía phụ thuộc vào $\mu$, $\sigma$ và $n$ chỉ qua $d$ và $n$. Với $V = v$ cho trước, nó là $P(|Z + \delta| > c \sqrt{v / k})$ với $c = t_{k, \alpha/2}$, và lực là trung bình của đại lượng này theo phân phối của $V$. Hàm `TPower` của `examples/P2/hypothesis` tính tích phân này bằng quy tắc Simpson.
+với $Z \sim \mathcal N(0, 1)$ và $V = \frac{k S_n^2}{\sigma^2} \sim \chi^2(k)$ độc lập. Phân phối của $T$ là phân phối $t$ không trung tâm với $k$ bậc tự do và tham số không trung tâm $\delta$. Lực của kiểm định hai phía phụ thuộc vào $\mu$, $\sigma$ và $n$ chỉ qua $d$ và $n$. Với $V = v$ cho trước, nó là $P(|Z + \delta| > c \sqrt{v / k})$ với $c = t_{k, \alpha/2}$, và lực là trung bình của đại lượng này theo phân phối của $V$. Hàm `TPower` của `examples/P2/hypothesis` tính tích phân này bằng quy tắc Simpson.
 
 Hàm `TPowerSim` kiểm tra nó bằng mô phỏng, và với 20,000 lần chạy cùng một hạt giống cố định, hai kết quả khớp nhau trong phạm vi 0.01. Bảng và @fig:hyt-t-power cho lực tại $\alpha = 0.05$.
 

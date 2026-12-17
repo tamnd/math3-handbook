@@ -16,18 +16,18 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $S_{xx}$ | the sum of the squared deviations of the x values from their mean | @sec:ols-line |
+| $S_{xx}$ | the sum of the squared deviations of the $x$ values from their mean | @sec:ols-line |
 | $\hat{\boldsymbol{\beta}}$ | the least squares estimator of the coefficient vector of a linear regression model | @sec:ols-estimator |
-| $H$ | the hat matrix X(X^T X)^{-1}X^T | @sec:ols-estimator |
+| $H$ | the hat matrix $X(X^{\mathsf T} X)^{-1}X^{\mathsf T}$ | @sec:ols-estimator |
 | $\operatorname{RSS}$ | the residual sum of squares, the sum of the squared residuals | @sec:ols-estimator |
-| $s^2$ | the residual variance RSS/(n - p), an unbiased estimator of the error variance | @sec:ols-moments |
-| $h_{ii}$ | the hat value of observation i, the diagonal entry (i, i) of the hat matrix | @sec:ols-diagnostics |
-| $r_i$ | the standardized residual of observation i | @sec:ols-diagnostics |
-| $\hat{\boldsymbol{\beta}}_{(i)}$ | the least squares estimate from the data without observation i | @sec:ols-diagnostics |
-| $D_i$ | the Cook's distance of observation i | @sec:ols-diagnostics |
+| $s^2$ | the residual variance $\operatorname{RSS}/(n - p)$, an unbiased estimator of the error variance | @sec:ols-moments |
+| $h_{ii}$ | the hat value of observation $i$, the diagonal entry $(i, i)$ of the hat matrix | @sec:ols-diagnostics |
+| $r_i$ | the standardized residual of observation $i$ | @sec:ols-diagnostics |
+| $\hat{\boldsymbol{\beta}}_{(i)}$ | the least squares estimate from the data without observation $i$ | @sec:ols-diagnostics |
+| $D_i$ | the Cook's distance of observation $i$ | @sec:ols-diagnostics |
 | $\operatorname{TSS}$ | the total sum of squares, the sum of the squared deviations of the responses from their mean | @sec:ols-diagnostics |
-| $R^2$ | the coefficient of determination 1 - RSS/TSS | @sec:ols-diagnostics |
-| $\operatorname{VIF}_j$ | the variance inflation factor of regressor j | @sec:ols-ridge |
-| $\hat{\boldsymbol{\beta}}_\lambda$ | the ridge regression estimator with the penalty lambda | @sec:ols-ridge |
-| $\bar R^2$ | the adjusted R squared, 1 - (RSS/(n - p))/(TSS/(n - 1)) | @sec:ols-model-choice |
+| $R^2$ | the coefficient of determination $1 - \operatorname{RSS}/\operatorname{TSS}$ | @sec:ols-diagnostics |
+| $\operatorname{VIF}_j$ | the variance inflation factor of regressor $j$ | @sec:ols-ridge |
+| $\hat{\boldsymbol{\beta}}_\lambda$ | the ridge regression estimator with the penalty $\lambda$ | @sec:ols-ridge |
+| $\bar R^2$ | the adjusted R squared, $1 - \frac{\operatorname{RSS}/(n - p)}{\operatorname{TSS}/(n - 1)}$ | @sec:ols-model-choice |
 | $\operatorname{CV}$ | the leave-one-out cross-validation error of a model | @sec:ols-model-choice |

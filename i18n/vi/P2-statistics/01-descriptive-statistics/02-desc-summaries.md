@@ -1,7 +1,7 @@
 ---
 title: Tâm và độ phân tán
 source: content/P2-statistics/01-descriptive-statistics/02-desc-summaries.md
-source_hash: "22341d71"
+source_hash: c030a497
 translator: agent
 reviewed_by: ""
 ---
@@ -125,7 +125,7 @@ Phương pháp này không bao giờ tạo ra một bình phương lớn. Nó l�
 
 ## Độ lệch tuyệt đối trung vị
 
-Độ lệch chuẩn mẫu dùng các bình phương, nên một giá trị bất thường có thể làm nó lớn tùy ý. Khoảng tứ phân vị $Q_3 - Q_1$ của S13 bền vững trước các giá trị như vậy (xem khoảng tứ phân vị). Một cách đo bền vững thứ hai dùng trung vị hai lần.
+Độ lệch chuẩn mẫu dùng các bình phương, nên một giá trị bất thường có thể làm nó lớn tùy ý. [[interquartile-range|Khoảng tứ phân vị]] $Q_3 - Q_1$ của S13 bền vững trước các giá trị như vậy. Một cách đo bền vững thứ hai dùng trung vị hai lần.
 
 ::: definition def:desc-mad (Độ lệch tuyệt đối trung vị)
 Cho $m$ là trung vị của dữ liệu $x_1, \ldots, x_n$. **Độ lệch tuyệt đối trung vị** là trung vị của các khoảng cách $\lvert x_1 - m \rvert, \ldots, \lvert x_n - m \rvert$. Ta viết nó là $\operatorname{MAD}$.

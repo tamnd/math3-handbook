@@ -1,13 +1,13 @@
 ---
 title: Bài tập
 source: content/P2-statistics/06-hypothesis-tests/exercises.md
-source_hash: "44f4ee56"
+source_hash: 42daf372
 translator: agent
 reviewed_by: ""
 ---
 
 ::: exercise exr:hyt-t-data {level=1}
-Mười viên pin nhãn hiệu B trong @ex:cint-batteries có trung bình 17.58 giờ và $s^2 = 1.753$. Hãy thực hiện kiểm định t hai phía của $\mu = 18$ ở mức 0.05, với $t_{9, 0.025} = 2.262$, và cho giá trị p dưới dạng một khoảng từ bảng của $t_9$. Kiểm định có cho thấy trung bình bằng 18 không?
+Mười viên pin nhãn hiệu B trong @ex:cint-batteries có trung bình 17.58 giờ và $s^2 = 1.753$. Hãy thực hiện kiểm định t hai phía của $\mu = 18$ ở mức 0.05, với $t_{9, 0.025} = 2.262$, và cho giá trị p dưới dạng một khoảng từ bảng của $t(9)$. Kiểm định có cho thấy trung bình bằng 18 không?
 :::
 
 ::: exercise exr:hyt-binomial-p {level=1}
@@ -25,7 +25,7 @@ Một đồng xu được tung năm lần, và $X$ là số lần ra mặt ngử
 ::: exercise exr:hyt-exponential-np {level=2}
 Cho $X_1, \ldots, X_5$ là các thời gian chờ mũ độc lập với tốc độ $\lambda$.
 
-1. Dùng @thm:hyt-neyman-pearson để tìm kiểm định tốt nhất có kích thước 0.05 của $\lambda = 1$ với $\lambda = 2$. Dùng sự kiện $2 \lambda \sum_i X_i$ có phân phối $\chi^2_{10}$, và $\chi^2_{10, 0.95} = 3.940$.
+1. Dùng @thm:hyt-neyman-pearson để tìm kiểm định tốt nhất có kích thước 0.05 của $\lambda = 1$ với $\lambda = 2$. Dùng sự kiện $2 \lambda \sum_i X_i$ có phân phối $\chi^2(10)$, và $\chi^2_{10, 0.95} = 3.940$.
 2. Tính lực của nó.
 3. Giải thích vì sao cùng kiểm định đó là kiểm định UMP của $\lambda \le 1$ với $\lambda > 1$.
 :::
@@ -73,7 +73,7 @@ Dùng gói `examples/P2/hypothesis`.
 
 ::: exercise exr:hyt-prove-p-uniform {level=3}
 1. Cho $T$ có hàm phân phối liên tục, và cho $p = P_0(T \ge t)$ là giá trị p của một giả thuyết không đơn. Chứng minh lại phần thứ hai của @thm:hyt-p-uniform, từ @thm:quantile-transform.
-2. Cho $p_1, \ldots, p_k$ là các giá trị p độc lập của các giả thuyết không đơn đúng với các thống kê liên tục. Chứng minh rằng $-2 \sum_i \log p_i$ có phân phối $\chi^2_{2k}$.
+2. Cho $p_1, \ldots, p_k$ là các giá trị p độc lập của các giả thuyết không đơn đúng với các thống kê liên tục. Chứng minh rằng $-2 \sum_i \log p_i$ có phân phối $\chi^2(2k)$.
 3. Dùng phần 2 để gộp các giá trị p 0.08, 0.11 và 0.06 của ba nghiên cứu độc lập thành một kiểm định ở mức 0.05, với $\chi^2_{6, 0.05} = 12.592$.
 :::
 

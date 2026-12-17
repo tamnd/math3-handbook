@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/P2-statistics/12-normal-linear-model/notes.md
-source_hash: "51c92417"
+source_hash: e5ff7b42
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Fisher tách các tổng bình phương trong phân tích phương sai trong cu�
 
 ## Đi tiếp từ đây
 
-Chương 11 áp dụng kiểm định $F$ của chương này cho các thí nghiệm được thiết kế, với một hay nhiều nhân tố, và so sánh các trung bình nhóm bằng các tương phản. Trong P7 Thống kê toán học, lý thuyết mẫu lớn của @prop:nlm-large-sample được chứng minh, và ước lượng sandwich quay lại cho các mô hình tuyến tính tổng quát hóa và cho các phương trình ước lượng. P15 Thống kê nhiều chiều xét hồi quy khi $p$ gần $n$ hoặc lớn hơn, nơi các định lý của chương này không còn đúng.
+Chương 11 đã dùng kiểm định $F$, mà chương này chứng minh ở dạng tổng quát, cho các thí nghiệm được thiết kế với một hay nhiều nhân tố, và đã so sánh các trung bình nhóm bằng các tương phản. Trong P7 Thống kê toán học, lý thuyết mẫu lớn của @prop:nlm-large-sample được chứng minh, và ước lượng sandwich quay lại cho các mô hình tuyến tính tổng quát hóa và cho các phương trình ước lượng. P15 Thống kê nhiều chiều xét hồi quy khi $p$ gần $n$ hoặc lớn hơn, nơi các định lý của chương này không còn đúng.
 
 ## Đọc thêm
 

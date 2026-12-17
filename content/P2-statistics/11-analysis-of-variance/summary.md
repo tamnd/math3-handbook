@@ -16,13 +16,13 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\overline{Y}_{i\cdot}$ | the mean of the responses in group i | @sec:anova-one-way |
-| $\alpha_i$ | the treatment effect of group i | @sec:anova-one-way |
+| $\overline{Y}_{i\cdot}$ | the mean of the responses in group $i$ | @sec:anova-one-way |
+| $\alpha_i$ | the treatment effect of group $i$ | @sec:anova-one-way |
 | $\operatorname{SST}$ | the total sum of squares about the grand mean | @sec:anova-sums-of-squares |
 | $\operatorname{SSB}$ | the sum of squares between the groups | @sec:anova-sums-of-squares |
 | $\operatorname{SSW}$ | the sum of squares within the groups | @sec:anova-sums-of-squares |
-| $\operatorname{MSB}$ | the mean square between the groups, SSB/(k - 1) | @sec:anova-sums-of-squares |
-| $\operatorname{MSW}$ | the mean square within the groups, SSW/(N - k) | @sec:anova-sums-of-squares |
-| $\psi$ | a contrast of the group means, a combination sum c_i mu_i with sum c_i = 0 | @sec:anova-contrasts |
-| $q_{k,\nu,\alpha}$ | the upper alpha point of the studentized range law | @sec:anova-contrasts |
-| $\gamma_{ij}$ | the interaction of the cell (i, j) of a two-way layout | @sec:anova-two-way |
+| $\operatorname{MSB}$ | the mean square between the groups, $\operatorname{SSB}/(k - 1)$ | @sec:anova-sums-of-squares |
+| $\operatorname{MSW}$ | the mean square within the groups, $\operatorname{SSW}/(N - k)$ | @sec:anova-sums-of-squares |
+| $\psi$ | a contrast of the group means, a combination $\sum_i c_i\mu_i$ with $\sum_i c_i = 0$ | @sec:anova-contrasts |
+| $q_{k,\nu,\alpha}$ | the upper $\alpha$ point of the studentized range law | @sec:anova-contrasts |
+| $\gamma_{ij}$ | the interaction of the cell $(i, j)$ of a two-way layout | @sec:anova-two-way |

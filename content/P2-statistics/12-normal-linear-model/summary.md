@@ -17,9 +17,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\hat{\sigma}^2$ | the maximum likelihood estimator RSS/n of the error variance | @sec:nlm-model |
+| $\hat{\sigma}^2$ | the maximum likelihood estimator $\operatorname{RSS}/n$ of the error variance | @sec:nlm-model |
 | $\hat{\boldsymbol{\beta}}_{\mathrm{GLS}}$ | the generalized least squares estimator | @sec:nlm-gls |
-| $s_V^2$ | the unbiased estimator of sigma^2 from the generalized least squares residuals | @sec:nlm-gls |
+| $s_V^2$ | the unbiased estimator of $\sigma^2$ from the generalized least squares residuals | @sec:nlm-gls |
 | $\operatorname{RSS}_0$ | the residual sum of squares of the reduced model | @sec:nlm-f-test |
 | $P_0$ | the hat matrix of the reduced model | @sec:nlm-f-test |
 | $\hat V$ | the sandwich estimator of the covariance of the least squares estimator | @sec:nlm-robustness |

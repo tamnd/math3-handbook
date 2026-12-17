@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P2-statistics/10-least-squares-regression/summary.md
-source_hash: "09c7fe52"
+source_hash: 1e3911d7
 translator: agent
 reviewed_by: ""
 ---
@@ -20,18 +20,18 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $S_{xx}$ | tổng bình phương độ lệch của các giá trị x so với trung bình của chúng | @sec:ols-line |
+| $S_{xx}$ | tổng bình phương độ lệch của các giá trị $x$ so với trung bình của chúng | @sec:ols-line |
 | $\hat{\boldsymbol{\beta}}$ | ước lượng bình phương tối thiểu của vectơ hệ số của một mô hình hồi quy tuyến tính | @sec:ols-estimator |
-| $H$ | ma trận mũ X(X^T X)^{-1}X^T | @sec:ols-estimator |
+| $H$ | ma trận mũ $X(X^{\mathsf T} X)^{-1}X^{\mathsf T}$ | @sec:ols-estimator |
 | $\operatorname{RSS}$ | tổng bình phương phần dư, tổng các bình phương của các phần dư | @sec:ols-estimator |
-| $s^2$ | phương sai phần dư RSS/(n - p), một ước lượng không chệch của phương sai sai số | @sec:ols-moments |
-| $h_{ii}$ | giá trị mũ của quan sát i, phần tử đường chéo (i, i) của ma trận mũ | @sec:ols-diagnostics |
-| $r_i$ | phần dư chuẩn hóa của quan sát i | @sec:ols-diagnostics |
-| $\hat{\boldsymbol{\beta}}_{(i)}$ | ước lượng bình phương tối thiểu từ dữ liệu không có quan sát i | @sec:ols-diagnostics |
-| $D_i$ | khoảng cách Cook của quan sát i | @sec:ols-diagnostics |
+| $s^2$ | phương sai phần dư $\operatorname{RSS}/(n - p)$, một ước lượng không chệch của phương sai sai số | @sec:ols-moments |
+| $h_{ii}$ | giá trị mũ của quan sát $i$, phần tử đường chéo $(i, i)$ của ma trận mũ | @sec:ols-diagnostics |
+| $r_i$ | phần dư chuẩn hóa của quan sát $i$ | @sec:ols-diagnostics |
+| $\hat{\boldsymbol{\beta}}_{(i)}$ | ước lượng bình phương tối thiểu từ dữ liệu không có quan sát $i$ | @sec:ols-diagnostics |
+| $D_i$ | khoảng cách Cook của quan sát $i$ | @sec:ols-diagnostics |
 | $\operatorname{TSS}$ | tổng bình phương toàn phần, tổng bình phương độ lệch của các đáp ứng so với trung bình của chúng | @sec:ols-diagnostics |
-| $R^2$ | hệ số xác định 1 - RSS/TSS | @sec:ols-diagnostics |
-| $\operatorname{VIF}_j$ | hệ số phóng đại phương sai của biến hồi quy j | @sec:ols-ridge |
-| $\hat{\boldsymbol{\beta}}_\lambda$ | ước lượng hồi quy ridge với tham số phạt lambda | @sec:ols-ridge |
-| $\bar R^2$ | R bình phương hiệu chỉnh, 1 - (RSS/(n - p))/(TSS/(n - 1)) | @sec:ols-model-choice |
+| $R^2$ | hệ số xác định $1 - \operatorname{RSS}/\operatorname{TSS}$ | @sec:ols-diagnostics |
+| $\operatorname{VIF}_j$ | hệ số phóng đại phương sai của biến hồi quy $j$ | @sec:ols-ridge |
+| $\hat{\boldsymbol{\beta}}_\lambda$ | ước lượng hồi quy ridge với tham số phạt $\lambda$ | @sec:ols-ridge |
+| $\bar R^2$ | R bình phương hiệu chỉnh, $1 - \frac{\operatorname{RSS}/(n - p)}{\operatorname{TSS}/(n - 1)}$ | @sec:ols-model-choice |
 | $\operatorname{CV}$ | sai số kiểm định chéo bỏ một của một mô hình | @sec:ols-model-choice |

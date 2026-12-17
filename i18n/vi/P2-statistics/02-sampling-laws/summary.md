@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P2-statistics/02-sampling-laws/summary.md
-source_hash: "c046b239"
+source_hash: d01ea9f2
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 - $\chi^2(k)$ là phân phối của $\lVert \mathbf{Z} \rVert^2$ trong $\mathbb{R}^k$, có kỳ vọng $k$ và phương sai $2k$, và $\mathbf{Z}^{\mathsf T}P\mathbf{Z} \sim \chi^2(r)$ với một phép chiếu $P$ hạng $r$ (@prop:sdist-chi-squared-mgf, @thm:sdist-projection-chi-squared). Hàm phân phối của nó là $P(\frac k2, \frac x2)$ (@alg:sdist-incomplete-gamma).
 - Với một mẫu chuẩn, $\overline{X}_n$ và $S_n^2$ độc lập, $\overline{X}_n \sim \mathcal{N}(\mu, \frac{\sigma^2}{n})$ và $\frac{(n - 1)S_n^2}{\sigma^2} \sim \chi^2(n - 1)$ (@thm:sdist-normal-sample).
 - $\frac{Z}{\sqrt{V/k}} \sim t(k)$, và trung bình chuẩn hóa Student của một mẫu chuẩn có phân phối $t(n - 1)$ (@def:sdist-t, @cor:sdist-t-normal-sample). $\frac{U/m}{V/n} \sim F(m, n)$, và $T^2 \sim F(1, k)$ (@def:sdist-f, @prop:sdist-t-squared-f). Hàm phân phối của chúng là các giá trị của $I_x(a, b)$ (@alg:sdist-incomplete-beta), và các điểm của chúng được tính bằng @alg:sdist-quantile.
-- Định lý Slutsky làm cho trung bình chuẩn hóa Student của mọi mẫu có phương sai hữu hạn xấp xỉ chuẩn (@thm:sdist-slutsky, @cor:sdist-studentized-mean). Phương pháp delta cho $\sqrt n(g(Y_n) - g(\theta)) \xrightarrow{d} \mathcal{N}(0, g'(\theta)^2\sigma^2)$ (@prop:sdist-delta-method).
+- Định lý Slutsky làm cho trung bình chuẩn hóa Student của mọi mẫu có phương sai hữu hạn xấp xỉ chuẩn (@thm:sdist-slutsky, @cor:sdist-studentized-mean). Nếu $\sqrt n(Y_n - \theta) \xrightarrow{d} \mathcal{N}(0, \tau^2)$ thì phương pháp delta cho $\sqrt n(g(Y_n) - g(\theta)) \xrightarrow{d} \mathcal{N}(0, g'(\theta)^2\tau^2)$ (@prop:sdist-delta-method).
 
 ## Ký hiệu
 

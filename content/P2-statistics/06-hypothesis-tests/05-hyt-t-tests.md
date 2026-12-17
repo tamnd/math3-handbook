@@ -13,17 +13,17 @@ The test that rejects $H_0 : \mu = \mu_0$ when $|T| > t_{n-1, \alpha/2}$ has the
 :::
 
 ::: proof
-Under $\mu = \mu_0$, $T$ has the law $t_{n-1}$ for every $\sigma$ (@cor:sdist-t-normal-sample), so $P(|T| > t_{n-1, \alpha/2}) = \alpha$. For the one-sided test and $\mu < \mu_0$, write $T = T_0 + \frac{\sqrt n (\mu - \mu_0)}{S_n}$, where $T_0 = \frac{\sqrt n (\bar X_n - \mu)}{S_n}$ has the law $t_{n-1}$. The second term is negative, so $P_\mu(T > t_{n-1,\alpha}) \le P(T_0 > t_{n-1,\alpha}) = \alpha$, with equality at $\mu = \mu_0$.
+Under $\mu = \mu_0$, $T$ has the law $t(n-1)$ for every $\sigma$ (@cor:sdist-t-normal-sample), so $P(|T| > t_{n-1, \alpha/2}) = \alpha$. For the one-sided test and $\mu < \mu_0$, write $T = T_0 + \frac{\sqrt n (\mu - \mu_0)}{S_n}$, where $T_0 = \frac{\sqrt n (\bar X_n - \mu)}{S_n}$ has the law $t(n-1)$. The second term is negative, so $P_\mu(T > t_{n-1,\alpha}) \le P(T_0 > t_{n-1,\alpha}) = \alpha$, with equality at $\mu = \mu_0$.
 :::
 
-This is the **t test**. Its p-value for the two-sided test is $2 P(t_{n-1} \ge |t|)$, for the observed value $t$. The function `OneSampleT` of `examples/P2/hypothesis` returns $t$, the degrees of freedom and this p-value.
+This is the **t test**. Its p-value for the two-sided test is $2 P(t(n-1) \ge |t|)$, for the observed value $t$. The function `OneSampleT` of `examples/P2/hypothesis` returns $t$, the degrees of freedom and this p-value.
 
 ::: example ex:hyt-sleep-t (The sleep data)
 The ten differences of the sleep data (@ex:desc-sleep-pairs) are
 $$ 1.2, \; 2.4, \; 1.3, \; 1.3, \; 0.0, \; 1.0, \; 1.8, \; 0.8, \; 4.6, \; 1.4 , $$
 with $\bar d = 1.58$ and $s = 1.230$. A paired design gives one sample of differences, and the t test of $\mu = 0$ applies to it (@prop:cint-paired):
 $$ t = \frac{\sqrt{10} \cdot 1.58}{1.230} = 4.062 , $$
-with 9 degrees of freedom. The two-sided p-value is $2 P(t_9 \ge 4.062) = 0.0028$, and the one-sided p-value is 0.0014. Both levels 0.05 and 0.01 reject: the second drug adds sleep.
+with 9 degrees of freedom. The two-sided p-value is $2 P(t(9) \ge 4.062) = 0.0028$, and the one-sided p-value is 0.0014. Both levels 0.05 and 0.01 reject: the second drug adds sleep.
 :::
 
 The function `PairedT` takes the two columns, forms the differences and calls `OneSampleT`. It returns $t = 4.0621$ and $p = 0.0028$ on the sleep data.
@@ -33,11 +33,11 @@ The function `PairedT` takes the two columns, forms the differences and calls `O
 ::: proposition prop:hyt-two-sample (The two-sample t test)
 Let $X_1, \ldots, X_m$ and $Y_1, \ldots, Y_n$ be independent samples from $\mathcal N(\mu_1, \sigma^2)$ and $\mathcal N(\mu_2, \sigma^2)$, with $m, n \ge 2$, and let $S_p^2$ be the [[pooled-variance|pooled variance]]. Under $H_0 : \mu_1 = \mu_2$, the statistic
 $$ T = \frac{\bar X - \bar Y}{S_p \sqrt{\frac1m + \frac1n}} $$
-has the law $t_{m+n-2}$. The test that rejects when $|T| > t_{m+n-2, \alpha/2}$ has the size $\alpha$.
+has the law $t(m+n-2)$. The test that rejects when $|T| > t_{m+n-2, \alpha/2}$ has the size $\alpha$.
 :::
 
 ::: proof
-The proof of @thm:cint-two-sample-t shows that $\frac{\bar X - \bar Y - (\mu_1 - \mu_2)}{S_p \sqrt{1/m + 1/n}}$ has the law $t_{m+n-2}$ for all $\mu_1$, $\mu_2$ and $\sigma$. Under $H_0$ the term $\mu_1 - \mu_2$ is 0.
+The proof of @thm:cint-two-sample-t shows that $\frac{\bar X - \bar Y - (\mu_1 - \mu_2)}{S_p \sqrt{1/m + 1/n}}$ has the law $t(m+n-2)$ for all $\mu_1$, $\mu_2$ and $\sigma$. Under $H_0$ the term $\mu_1 - \mu_2$ is 0.
 :::
 
 This is the **two-sample t test**. For Ana's batteries (@ex:cint-batteries), the means are 19.825 and 17.580 hours, and $s_p^2 = \frac{7 \cdot 3.945 + 9 \cdot 1.753}{16} = 2.712$. So
@@ -58,7 +58,7 @@ That does not prove the variances equal (@pit:hyt-accept), and the F test is sen
 
 Under $\mu \ne \mu_0$, the statistic $T$ no longer has the $t$ law. Write $d = \frac{\mu - \mu_0}{\sigma}$, $\delta = \sqrt n\, d$ and $k = n - 1$. Then
 $$ T = \frac{\sqrt n (\bar X_n - \mu_0) / \sigma}{S_n / \sigma} = \frac{Z + \delta}{\sqrt{V / k}} , $$
-with $Z \sim \mathcal N(0, 1)$ and $V = \frac{k S_n^2}{\sigma^2} \sim \chi^2_k$ independent. The law of $T$ is the noncentral $t$ law with $k$ degrees of freedom and the noncentrality $\delta$. The power of the two-sided test depends on $\mu$, $\sigma$ and $n$ only through $d$ and $n$. Given $V = v$, it is $P(|Z + \delta| > c \sqrt{v / k})$ with $c = t_{k, \alpha/2}$, and the power is the mean of this over the law of $V$. The function `TPower` of `examples/P2/hypothesis` computes the integral by Simpson's rule.
+with $Z \sim \mathcal N(0, 1)$ and $V = \frac{k S_n^2}{\sigma^2} \sim \chi^2(k)$ independent. The law of $T$ is the noncentral $t$ law with $k$ degrees of freedom and the noncentrality $\delta$. The power of the two-sided test depends on $\mu$, $\sigma$ and $n$ only through $d$ and $n$. Given $V = v$, it is $P(|Z + \delta| > c \sqrt{v / k})$ with $c = t_{k, \alpha/2}$, and the power is the mean of this over the law of $V$. The function `TPower` of `examples/P2/hypothesis` computes the integral by Simpson's rule.
 
 The function `TPowerSim` checks it by simulation, and with 20,000 runs and a fixed seed the two agree within 0.01. The table and @fig:hyt-t-power give the power at $\alpha = 0.05$.
 

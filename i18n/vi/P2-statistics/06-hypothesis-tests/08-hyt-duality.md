@@ -1,7 +1,7 @@
 ---
 title: Kiểm định, khoảng tin cậy và nhiều kiểm định
 source: content/P2-statistics/06-hypothesis-tests/08-hyt-duality.md
-source_hash: "cdcadf46"
+source_hash: 33f42b79
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ vì kiểm định của $\theta$ bác bỏ một $\theta$ đúng với xác su�
 
 Chứng minh chỉ có hai dòng, nhưng định lý nối mọi kiểm định của chương này với một khoảng và ngược lại. @fig:hyt-duality cho thấy điều này với phương sai của một mẫu chuẩn. Trong mặt phẳng $(\sigma^2, s^2)$, kiểm định của $\sigma^2 = \sigma_0^2$ với 9 bậc tự do chấp nhận khi
 $$ 0.300\, \sigma_0^2 \le s^2 \le 2.114\, \sigma_0^2 , $$
-vì $\frac{9 s^2}{\sigma_0^2}$ có phân phối $\chi^2_9$ dưới $H_0$, với $\chi^2_{9, 0.975} = 2.700$ và $\chi^2_{9, 0.025} = 19.023$. Các miền này tạo thành một dải. Một lát cắt thẳng đứng qua dải tại $\sigma_0^2$ là miền chấp nhận của một kiểm định. Một lát cắt nằm ngang tại $s^2$ quan sát được là tập tin cậy. Với các hiệu số giấc ngủ, $s^2 = 1.513$, và lát cắt là $[0.716, 5.042]$, khoảng của @prop:cint-variance-interval.
+vì $\frac{9 s^2}{\sigma_0^2}$ có phân phối $\chi^2(9)$ dưới $H_0$, với $\chi^2_{9, 0.975} = 2.700$ và $\chi^2_{9, 0.025} = 19.023$. Các miền này tạo thành một dải. Một lát cắt thẳng đứng qua dải tại $\sigma_0^2$ là miền chấp nhận của một kiểm định. Một lát cắt nằm ngang tại $s^2$ quan sát được là tập tin cậy. Với các hiệu số giấc ngủ, $s^2 = 1.513$, và lát cắt là $[0.716, 5.042]$, khoảng của @prop:cint-variance-interval.
 
 ::: figure fig:hyt-duality {fig=p2-hyt-duality width=1}
 Dải chấp nhận của các kiểm định của $\sigma^2 = \sigma_0^2$ ở mức 0.05 với 9 bậc tự do, nằm giữa các đường $s^2 = 0.300\,\sigma_0^2$ và $s^2 = 2.114\,\sigma_0^2$. Đoạn thẳng đứng tại $\sigma_0^2 = 2$ là miền chấp nhận $[0.600, 4.227]$ của một kiểm định. Đoạn nằm ngang tại $s^2 = 1.513$ là khoảng tin cậy 95 phần trăm $[0.716, 5.042]$.

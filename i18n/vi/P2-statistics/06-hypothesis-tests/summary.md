@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P2-statistics/06-hypothesis-tests/summary.md
-source_hash: "90a0ce92"
+source_hash: ea52795e
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 - Với một giả thuyết không đơn và một giả thuyết đối đơn, kiểm định bác bỏ khi $\frac{f_1}{f_0}$ lớn là tốt nhất (@def:hyt-randomized, @thm:hyt-neyman-pearson).
 - Trong một họ có tỉ số hợp lý đơn điệu, kiểm định một phía bác bỏ khi thống kê lớn là một kiểm định UMP (@def:hyt-ump, @def:hyt-mlr, @thm:hyt-karlin-rubin). Với một giả thuyết đối hai phía, không tồn tại kiểm định UMP (@prop:hyt-no-two-sided-ump).
 - Các kiểm định t, kiểm định Welch và kiểm định F phục vụ cho dữ liệu chuẩn (@prop:hyt-t-test, @prop:hyt-two-sample). Hãy chọn phía của kiểm định trước khi xem dữ liệu (@pit:hyt-one-sided-after).
-- Kiểm định tỉ số hợp lý so sánh mức khớp tốt nhất dưới $H_0$ với mức khớp tốt nhất trên toàn bộ (@def:hyt-lrt, @prop:hyt-t-test-lrt). Theo định lý Wilks, $-2 \log \Lambda_n$ tiến về $\chi^2_r$, trong đó $r$ là số tham số mà $H_0$ cố định (@thm:hyt-wilks), nhưng không đúng trên biên của $\Theta$ (@pit:hyt-wilks-boundary).
+- Kiểm định tỉ số hợp lý so sánh mức khớp tốt nhất dưới $H_0$ với mức khớp tốt nhất trên toàn bộ (@def:hyt-lrt, @prop:hyt-t-test-lrt). Theo định lý Wilks, $-2 \log \Lambda_n$ tiến về $\chi^2(r)$, trong đó $r$ là số tham số mà $H_0$ cố định (@thm:hyt-wilks), nhưng không đúng trên biên của $\Theta$ (@pit:hyt-wilks-boundary).
 - Thống kê Pearson xấp xỉ tỉ số hợp lý cho các số đếm (@prop:hyt-pearson-lr). Mỗi tham số được ước lượng làm mất một bậc tự do, và một bảng $r$ nhân $c$ có $(r - 1)(c - 1)$ bậc tự do (@prop:hyt-pearson-df, @prop:hyt-independence-test). Hãy gộp các ô có số đếm kỳ vọng nhỏ (@pit:hyt-small-counts).
 - Các giá trị mà một họ kiểm định chấp nhận tạo thành một tập tin cậy, và một tập tin cậy cho một kiểm định (@thm:hyt-duality).
 - Hiệu chỉnh Bonferroni và thủ tục Holm kiểm soát tỉ lệ sai lầm theo họ với mọi kiểu phụ thuộc, và thủ tục Holm bác bỏ ít nhất là nhiều như vậy (@def:hyt-fwer, @alg:hyt-holm, @prop:hyt-holm). Một hiệu ứng có ý nghĩa có thể quá nhỏ để đáng kể (@pit:hyt-significant-not-important).

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P2-statistics/05-interval-estimation/solutions.md
-source_hash: "d8c96468"
+source_hash: e9706a12
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:cint-pivots
 1. $t_{15, 0.025} = 2.131$ và $\frac{s}{\sqrt n} = 0.6$, nên khoảng là $20.3 \pm 1.279 = [19.02, 21.58]$.
-2. $\frac{\bar X_n - \mu}{S_n} = \frac{1}{\sqrt n} \cdot \frac{\bar X_n - \mu}{S_n / \sqrt n}$ có phân phối của $\frac{T}{\sqrt n}$ với $T \sim t_{n-1}$, và phân phối này không phụ thuộc vào $\mu$ hay $\sigma$. Phân phối của $\bar X_n - \mu$ là $\mathcal N(0, \frac{\sigma^2}{n})$, phụ thuộc vào $\sigma$.
+2. $\frac{\bar X_n - \mu}{S_n} = \frac{1}{\sqrt n} \cdot \frac{\bar X_n - \mu}{S_n / \sqrt n}$ có phân phối của $\frac{T}{\sqrt n}$ với $T \sim t(n-1)$, và phân phối này không phụ thuộc vào $\mu$ hay $\sigma$. Phân phối của $\bar X_n - \mu$ là $\mathcal N(0, \frac{\sigma^2}{n})$, phụ thuộc vào $\sigma$.
 3. $s^2 = 1.513$, nên cận là $\frac{9 \cdot 1.513}{4.168} = 3.267$.
 :::
 
@@ -53,7 +53,7 @@ reviewed_by: ""
 ::: answer chk:cint-simultaneous
 1. $0.95^{12} \approx 0.540$.
 2. Mỗi khoảng cần mức $1 - \frac{0.05}{12} = 0.9958$. Khi đó một khoảng chuẩn hai phía dùng $z_{0.05/24} = 2.865$.
-3. $\varepsilon = \sqrt{\frac{\log(2/0.1)}{800}} = 0.0612$, nên $2\varepsilon = 0.122$.
+3. $\varepsilon = \sqrt{\frac{\ln(2/0.1)}{800}} = 0.0612$, nên $2\varepsilon = 0.122$.
 :::
 
 ## Bài tập
@@ -119,7 +119,7 @@ Nếu $X = 0$, thì $\hat p = 0$ và khoảng Wald là $\{0\}$, bỏ lỡ mọi 
 :::
 
 ::: solution exr:cint-predict-exponential
-1. $2\lambda X_{n+1} \sim \chi^2_2$ và $2\lambda n\bar X_n \sim \chi^2_{2n}$, và chúng độc lập. Vậy $\frac{X_{n+1}}{\bar X_n} = \frac{2\lambda X_{n+1}/2}{2\lambda n\bar X_n/(2n)}$ có phân phối $F(2, 2n)$, không phụ thuộc vào $\lambda$.
+1. $2\lambda X_{n+1} \sim \chi^2(2)$ và $2\lambda n\bar X_n \sim \chi^2(2n)$, và chúng độc lập. Vậy $\frac{X_{n+1}}{\bar X_n} = \frac{2\lambda X_{n+1}/2}{2\lambda n\bar X_n/(2n)}$ có phân phối $F(2, 2n)$, không phụ thuộc vào $\lambda$.
 2. Theo @thm:cint-pivot-interval, $[\bar X_n F_{2, 2n, 1-\alpha/2}, \bar X_n F_{2, 2n, \alpha/2}]$ chứa $X_{n+1}$ với xác suất $1 - \alpha$.
 3. $[1.3 \cdot 0.0254, 1.3 \cdot 5.456] = [0.033, 7.09]$ phút. Khoảng này rất không đối xứng quanh $\bar x$, giống như phân phối mũ.
 :::
