@@ -1,7 +1,7 @@
 ---
 title: Chuẩn và tính điều kiện
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/index.md
-source_hash: ""
+source_hash: "61908e68"
 translator: agent
 reviewed_by: ""
 ---

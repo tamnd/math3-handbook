@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/exercises.md
-source_hash: ""
+source_hash: "4447c827"
 translator: agent
 reviewed_by: ""
 ---

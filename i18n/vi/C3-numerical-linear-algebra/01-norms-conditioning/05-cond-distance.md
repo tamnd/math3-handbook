@@ -1,7 +1,7 @@
 ---
 title: Khoảng cách tới tập ma trận suy biến
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/05-cond-distance.md
-source_hash: ""
+source_hash: "b61d3f93"
 translator: agent
 reviewed_by: ""
 ---

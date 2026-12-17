@@ -1,7 +1,7 @@
 ---
 title: Các ma trận có điều kiện xấu qua hình ảnh
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/07-cond-pictures.md
-source_hash: ""
+source_hash: "aab5343e"
 translator: agent
 reviewed_by: ""
 ---
