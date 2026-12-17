@@ -1,7 +1,7 @@
 ---
 title: Macro và lưu đồ
 source: content/F5-computability/01-register-machines/04-rgm-macros.md
-source_hash: ""
+source_hash: "6617f38b"
 translator: agent
 reviewed_by: ""
 ---

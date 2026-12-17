@@ -1,7 +1,7 @@
 ---
 title: Hàm bộ phận và hàm tính được
 source: content/F5-computability/01-register-machines/03-rgm-computable.md
-source_hash: ""
+source_hash: "3324010f"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ $$ \begin{array}{llcll} 1 & \mathrm{dec}(1, 9) & \quad & 6 & \mathrm{dec}(3, 1) 
 Một danh sách lệnh có các bước nhảy thì khó đọc, và một lưu đồ vẽ cùng chương trình đó thành các hộp và mũi tên. @fig:rgm-flowchart là lưu đồ của Mult.
 
 ::: figure fig:rgm-flowchart {fig=f5-rgm-flowchart width=0.95}
-Lưu đồ của Mult. Một hộp kiểm tra hỏi một thanh ghi có chứa $0$ hay không; mũi tên “không” của nó trừ $1$ khỏi thanh ghi. Vòng lặp trong bên trái chuyển $R_2$ sang $R_0$ và $R_3$, vòng lặp trong bên phải chuyển $R_3$ trở lại $R_2$, và vòng lặp ngoài chạy một lần cho mỗi đơn vị của $R_1$. Các số nhỏ là các lệnh mà mỗi hộp đại diện.
+Lưu đồ của Mult. Một hộp kiểm tra hỏi một thanh ghi có chứa $0$ hay không; mũi tên “sai” của nó trừ $1$ khỏi thanh ghi. Vòng lặp trong bên trái chuyển $R_2$ sang $R_0$ và $R_3$, vòng lặp trong bên phải chuyển $R_3$ trở lại $R_2$, và vòng lặp ngoài chạy một lần cho mỗi đơn vị của $R_1$. Các số nhỏ là các lệnh mà mỗi hộp đại diện.
 :::
 
 ::: proposition prop:rgm-mult (Phép nhân)
@@ -71,7 +71,7 @@ Cho $y \ge 1$. Ta khẳng định rằng mỗi lần lần chạy ở lệnh 1, 
 $$ R_0 = q, \quad R_1 = x - (qy + s), \quad R_2 = y - s, \quad R_3 = s, \quad R_4 = 0. $$
 Lúc bắt đầu điều này đúng với $q = s = 0$. Giả sử nó đúng tại lệnh 1. Nếu $R_2 > 0$, tức là $s < y$, thì lệnh 1 trừ khỏi $R_2$. Nếu lúc này $R_1 > 0$ thì các lệnh 2 đến 4 trừ khỏi $R_1$, cộng vào $R_3$ và quay lại 1, và khẳng định đúng với $s + 1$ thay cho $s$. Nếu $R_1 = 0$ thì lệnh 2 nhảy tới halt. Nếu $R_2 = 0$, tức là $s = y$, thì lệnh 1 nhảy tới 5, lệnh này cộng $1$ vào $R_0$, và các lệnh 6 đến 8 chuyển $R_3$ trở lại $R_2$, rồi quay lại 1. Khẳng định đúng với $q + 1$ và $0$ thay cho $q$ và $s$.
 
-Mỗi lần qua lệnh 2 làm giảm $R_1$, và $R_1$ không thể xuống dưới $0$, nên lần chạy dừng. Nó dừng tại lệnh 2 với $R_1 = 0$, tức là $x = qy + s$, với $R_2 = y - s - 1$ sau phép trừ ở lệnh 1, nên $s < y$. Vậy $q$ là thương và $s$ là số dư, và chúng nằm trong $R_0$ và $R_3$.
+Mỗi lần qua lệnh 2 làm giảm $R_1$, thanh ghi không thể xuống dưới $0$, nên lần chạy dừng. Nó dừng tại lệnh 2 với $R_1 = 0$, tức là $x = qy + s$, với $R_2 = y - s - 1$ sau phép trừ ở lệnh 1, nên $s < y$. Vậy $q$ là thương và $s$ là số dư, và chúng nằm trong $R_0$ và $R_3$.
 
 Cho $y = 0$. Lúc bắt đầu $R_2 = R_3 = 0$, nên lệnh 1 nhảy tới 5, $R_0$ tăng thêm $1$, và lệnh 6 nhảy trở lại 1, với $R_2 = R_3 = 0$ một lần nữa. Lần chạy đi vòng qua ba lệnh này mãi mãi.
 :::

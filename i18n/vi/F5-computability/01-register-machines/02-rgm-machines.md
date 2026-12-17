@@ -1,7 +1,7 @@
 ---
 title: Máy thanh ghi
 source: content/F5-computability/01-register-machines/02-rgm-machines.md
-source_hash: ""
+source_hash: "e1ac3925"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,24 @@ Lần chạy là một thuật toán trên các cấu hình, và gói Go `exampl
 
 Cận $N$ có mặt vì một lần chạy không nhất thiết dừng; với $N$ ta có thể quan sát phần đầu của mọi lần chạy. Hàm `Step` của gói thực hiện một lệnh ngay tại chỗ. Một thanh ghi nằm sau cuối lát cắt các thanh ghi chứa $0$, và lát cắt lớn lên khi chương trình nêu tên thanh ghi đó lần đầu.
 
-CODEBLOCK
+```go file=examples/F5/regm/regm.go region=step
+in := p[c.L-1]
+for in.R >= len(c.R) {
+    c.R = append(c.R, 0)
+}
+switch in.Op {
+case Inc:
+    c.R[in.R]++
+    c.L++
+case Dec:
+    if c.R[in.R] > 0 {
+        c.R[in.R]--
+        c.L++
+    } else {
+        c.L = in.K
+    }
+}
+```
 
 ## Một chương trình cộng
 

@@ -1,0 +1,9 @@
+# The labels of figs/F5/f5-rgm-macro.py in Vietnamese.
+'stands for': 'thay cho'
+'$2\quad \mathrm{dec}(3, 1)\quad \text{go to } 1$': '$2\quad \mathrm{dec}(3, 1)\quad \text{đi tới } 1$'
+'$6\quad \mathrm{dec}(3, 3)\quad \text{go to } 3$': '$6\quad \mathrm{dec}(3, 3)\quad \text{đi tới } 3$'
+'$9\quad \mathrm{dec}(3, 7)\quad \text{go to } 7$': '$9\quad \mathrm{dec}(3, 7)\quad \text{đi tới } 7$'
+'10 (the next line)': '10 (dòng tiếp theo)'
+'empty $R_2$': 'làm rỗng $R_2$'
+'move $R_1$ into $R_2$ and $R_4$': 'chuyển $R_1$ vào $R_2$ và $R_4$'
+'move $R_4$ back into $R_1$': 'chuyển $R_4$ trở lại vào $R_1$'

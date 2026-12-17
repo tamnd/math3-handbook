@@ -3235,7 +3235,7 @@
 - id: computable-function
   term:
     en: computable function
-    vi: hàm khả tính
+    vi: hàm tính được
   forms:
     en: [computable functions, computable partial function]
   home: F5/01-register-machines/03-rgm-computable
