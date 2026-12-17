@@ -14,7 +14,7 @@ Năm 1758, Leonhard Euler phát biểu công thức $V - E + F = 2$ cho các kh�
 
 ## Đi tiếp từ đây
 
-Chương 3 nghiên cứu nhóm $\mathrm{SO}(3)$ của các phép quay. Chương 8 chỉ ra rằng mặt phẳng eliptic là mặt phẳng xạ ảnh thực. Chương 10 và 11 dựng mặt phẳng hyperbolic, nơi các định lý côsin có $\cosh$ thay cho $\cos$ và diện tích của một tam giác là khuyết góc của nó. Chương 12 nối mặt cầu, mặt phẳng và mặt phẳng hyperbolic thành các hình học có độ cong hằng. Trong G3, mặt cầu là mặt có độ cong $1$, và một định lý về tích phân của độ cong mở rộng @thm:sph-girard cho mỗi mặt.
+Chương 3 nghiên cứu nhóm $\mathrm{SO}(3)$ của các phép quay. Chương 8 chỉ ra rằng mặt phẳng eliptic là mặt phẳng xạ ảnh thực. Chương 10 và 11 dựng mặt phẳng hyperbolic, nơi các định lý côsin có $\cosh$ thay cho $\cos$ và diện tích của một tam giác là độ hụt của nó. Chương 12 nối mặt cầu, mặt phẳng và mặt phẳng hyperbolic thành các hình học có độ cong hằng. Trong G3, mặt cầu là mặt có độ cong $1$, và một định lý về tích phân của độ cong mở rộng @thm:sph-girard cho mỗi mặt.
 
 ## Sách khác
 
