@@ -18,12 +18,12 @@ Some books say "stable in the sense of Lyapunov". The definition asks for each $
 The point $\mathbf{p}$ is an **asymptotically stable equilibrium** if it is stable and there is an $\eta > 0$ such that $\varphi_t(\boldsymbol{\xi}) \to \mathbf{p}$ as $t \to \infty$ for every $\boldsymbol{\xi} \in B_\eta$.
 :::
 
-The second condition alone says that $\mathbf{p}$ attracts the points near it. For a linear system $\mathbf{x}' = A\mathbf{x}$, A1 called the system stable when every solution tends to $\mathbf{0}$ (@def:stable). In the language of this chapter this says that $\mathbf{0}$ is an asymptotically stable equilibrium. By @cor:jor-stability it happens exactly when every eigenvalue of $A$ has a negative real part.
+The second condition by itself says that $\mathbf{p}$ attracts the points near it. For a linear system $\mathbf{x}' = A\mathbf{x}$, A1 called the system stable when every solution tends to $\mathbf{0}$ (@def:stable). In the language of this chapter this says that $\mathbf{0}$ is an asymptotically stable equilibrium. By @cor:jor-stability it happens exactly when every eigenvalue of $A$ has a negative real part.
 
 @fig:lyap-definitions shows the three cases. In each panel the dashed circle has the radius $\varepsilon$, and the shaded disk has the radius $\delta$.
 
 ::: figure fig:lyap-definitions {fig=n4-lyap-definitions width=1.0}
-(a) The center $x_1' = x_2$, $x_2' = -4 x_1$: the orbits are the ellipses $4 x_1^2 + x_2^2 = c$, and a solution that starts in the disk of radius $\delta = \varepsilon/2$ stays in the disk of radius $\varepsilon$. (b) The stable focus $x_1' = -\frac14 x_1 + x_2$, $x_2' = -x_1 - \frac14 x_2$: the solution stays near $\mathbf{0}$ and tends to it. (c) The system of @ex:lyap-attract: every orbit except the origin tends to the equilibrium $(1, 0)$, but the orbit that starts just above it runs once around the circle.
+(a) The center $x_1' = x_2$, $x_2' = -4 x_1$: the orbits are the ellipses $4 x_1^2 + x_2^2 = c$, and a solution that starts in the disk of radius $\delta = \varepsilon/2$ stays in the disk of radius $\varepsilon$. (b) The stable focus $x_1' = -\frac14 x_1 + x_2$, $x_2' = -x_1 - \frac14 x_2$: the solution stays near $\mathbf{0}$ and tends to it. (c) The system of @ex:lyap-attract: every orbit except the origin tends to the equilibrium $(1, 0)$, but the orbit that starts slightly above it runs once around the circle.
 :::
 
 ## Linear examples

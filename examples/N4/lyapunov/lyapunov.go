@@ -49,6 +49,7 @@ func Solve(A, Q [][]float64) ([][]float64, error) {
 			M[i*n+j] = row
 		}
 	}
+	// endregion
 	scale := 0.0
 	for _, r := range M {
 		for _, v := range r[:m] {
@@ -88,7 +89,6 @@ func Solve(A, Q [][]float64) ([][]float64, error) {
 			P[i][j] = (x[i*n+j] + x[j*n+i]) / 2
 		}
 	}
-	// endregion
 	return P, nil
 }
 
