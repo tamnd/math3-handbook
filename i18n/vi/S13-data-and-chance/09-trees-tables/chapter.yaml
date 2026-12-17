@@ -1,0 +1,9 @@
+title: "Sơ đồ cây và bảng: hai giai đoạn"
+budget: 24
+concepts: [two-stage-experiment, table-of-outcomes, tree-diagram, with-replacement, without-replacement]
+figures: [s13-tre-opening, s13-tre-coin-die, s13-tre-bag, s13-tre-penalties, s13-tre-three-coins, s13-tre-check]
+sources: [galilei1898, oconnor1996p, grinstead1997, rusczyk2011, kodaira1992c]
+source: content/S13-data-and-chance/09-trees-tables/chapter.yaml
+source_hash: "7984b806"
+translator: agent
+reviewed_by: ""
