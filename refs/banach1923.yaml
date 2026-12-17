@@ -1,0 +1,11 @@
+key: banach1923
+type: article
+authors: [Stefan Banach]
+title: Sur le problème de la mesure
+journal: Fundamenta Mathematicae
+volume: 4
+year: 1923
+pages: 7-33
+doi: 10.4064/fm-4-1-7-33
+open: true
+note: In French. Builds a finitely additive measure on all bounded subsets of the line and of the plane that is invariant under isometries and gives an interval its length, with the axiom of choice.
