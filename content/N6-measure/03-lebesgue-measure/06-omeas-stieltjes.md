@@ -74,7 +74,7 @@ The measure $\mu_c$ has no atoms, gives the Cantor set $C$ the measure $1$, and 
 The function $c$ is continuous, so by @eq:omeas-atom no point has positive mass. The complement of $C$ is a countable union of open intervals on which $c$ is constant: the removed middle thirds, and the half lines $(-\infty, 0)$ and $(1, \infty)$. For an open interval $(a, b)$ on which $c$ is constant, $\mu_c((a, b)) = c(b-) - c(a) = 0$. So $\mu_c(\mathbb{R} \setminus C) = 0$, and $\mu_c(C) = c(1) - c(0) = 1$. And $m(C) = 0$ by @prop:omeas-cantor.
 :::
 
-So $\mu_c$ is neither a sum of point masses nor given by a density: no function $f$ can have $\int_B f \, dm = \mu_c(B)$ for every Borel set $B$, since $B = C$ would give $0 = 1$ once Chapter 5 shows that integrals over null sets vanish. Chapters 9 and 10 show that every Lebesgue-Stieltjes measure splits into three parts like these: point masses, a part with a density, and a part like $\mu_c$.
+So $\mu_c$ is neither a sum of point masses nor given by a density. No function $f$ can have $\int_B f \, dm = \mu_c(B)$ for every Borel set $B$, since $B = C$ would give $0 = 1$ once Chapter 5 shows that integrals over null sets vanish. Chapters 9 and 10 show that every Lebesgue-Stieltjes measure splits into three parts like these: point masses, a part with a density, and a part like $\mu_c$.
 
 ## Computing $\mu_F$ on a union of intervals
 

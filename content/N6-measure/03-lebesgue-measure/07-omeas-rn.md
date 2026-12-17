@@ -2,7 +2,7 @@
 title: Lebesgue measure on $\mathbb{R}^n$
 ---
 
-Everything so far works in $\mathbb{R}^n$ with boxes in place of intervals. A box is a product $B = I_1 \times \dots \times I_n$ of bounded intervals, and its volume is $|B| = \ell(I_1) \cdots \ell(I_n)$. For $n = 2$ the boxes are rectangles and the volume is area. This section sets up Lebesgue measure on $\mathbb{R}^n$, compares it with the Jordan content of N2 by counting squares, and proves that it is the only translation invariant measure with the unit cube of measure $1$.
+Everything so far works in $\mathbb{R}^n$ with boxes in place of intervals. A box is a product $B = I_1 \times \dots \times I_n$ of bounded intervals, and its volume is $|B| = \ell(I_1) \cdots \ell(I_n)$. For $n = 2$ the boxes are rectangles and the volume is area. This section sets up Lebesgue measure on $\mathbb{R}^n$, compares it with the Jordan content of N2 by counting squares. Then it proves that $m_n$ is the only translation invariant measure with the unit cube of measure $1$.
 
 ## Outer measure and boxes
 
@@ -41,7 +41,7 @@ The unit disc over grids of squares of side $\frac12$, $\frac14$ and $\frac18$. 
 6. return $a h^2$ and $A h^2$
 :::
 
-Steps 3 to 5 are these lines. The set answers the two questions of steps 4 and 5 through the methods `Contains` and `Meets`; for a disc both are exact tests on the corner farthest from the centre and the point nearest to it.
+Steps 3 to 5 are these lines. The set answers the two questions of steps 4 and 5 through the methods `Contains` and `Meets`. For a disc both are exact tests on the corner farthest from the centre and the point nearest to it.
 
 ```go file=examples/N6/outer/outer.go region=dyadic
 for i := 0; i < nx; i++ {

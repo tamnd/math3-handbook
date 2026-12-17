@@ -88,7 +88,7 @@ N3 proved the same bound as @thm:leb-interval-not-null. For example, the interva
 
 ## Outer measure is not additive
 
-Outer measure is defined on every set, but it is not a measure. Chapter 1 built a Vitali set $V \subseteq [0, 1)$ with one point from each class of $\mathbb{R}$ modulo $\mathbb{Q}$, and showed that its translates $V + q$ for the rationals $q \in [-1, 1]$ are pairwise disjoint and lie between $[0, 1)$ and $[-1, 2)$. If $m^*$ were countably additive on these sets, then by @eq:omeas-translate all of them would have the same outer measure $m^*(V)$, and
+Outer measure is defined on every set, but it is not a measure. Chapter 1 built a Vitali set $V \subseteq [0, 1)$ with one point from each class of $\mathbb{R}$ modulo $\mathbb{Q}$. It showed that the translates $V + q$ for the rationals $q \in [-1, 1]$ are pairwise disjoint and lie between $[0, 1)$ and $[-1, 2)$. If $m^*$ were countably additive on these sets, then by @eq:omeas-translate all of them would have the same outer measure $m^*(V)$, and
 $$ 1 \le \sum_{q} m^*(V + q) = \sum_q m^*(V) \le 3, $$
 which is impossible: a sum of countably many copies of one number is $0$ or $\infty$. So there are disjoint sets $A_1, A_2, \dots$ with $m^*(\bigcup A_j) < \sum m^*(A_j)$. The next section finds a large family of sets on which $m^*$ is additive.
 
