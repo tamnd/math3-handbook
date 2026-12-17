@@ -6,9 +6,9 @@ title: What a length should do
 
 ## A worked case
 
-Take the open intervals $I_n = \left(\frac{1}{n+1}, \frac{1}{n}\right)$ for $n = 1, 2, 3, \dots$, so $I_1 = (\frac12, 1)$, $I_2 = (\frac13, \frac12)$, $I_3 = (\frac14, \frac13)$, and let $U$ be their union. The intervals are disjoint, and $U$ is $(0, 1)$ with the points $\frac12, \frac13, \frac14, \dots$ taken out. Any sensible length gives $U$ the length $1$, since a sequence of points should not count. The lengths of the pieces add up to the same number:
+Take the open intervals $I_n = \left(\frac{1}{n+1}, \frac{1}{n}\right)$ for $n = 1, 2, 3, \dots$, so $I_1 = (\frac12, 1)$, $I_2 = (\frac13, \frac12)$, $I_3 = (\frac14, \frac13)$, and let $U$ be their union. $U$ is $(0, 1)$ with the points $\frac12, \frac13, \dots$ taken out, so it should have length $1$. The lengths of the disjoint pieces add up to the same number:
 $$ \sum_{n=1}^{N} \left( \frac{1}{n} - \frac{1}{n+1} \right) = 1 - \frac{1}{N+1} \longrightarrow 1 . $$
-The partial sums are the lengths of the finite unions $I_1 \cup \dots \cup I_N = U \cap (\frac{1}{N+1}, 1)$, and they increase to the length of $U$. A finite rule (the length of a union of two disjoint sets is the sum of their lengths) cannot give this. It needs a rule for infinitely many pieces at once.
+The partial sums are the lengths of the finite unions $I_1 \cup \dots \cup I_N$. To get the length of $U$ we need a rule for infinitely many pieces at once.
 
 ## Three rules
 
@@ -46,15 +46,11 @@ For 1, $B$ is the disjoint union of $A$ and $B \setminus A$, so $m(B) = m(A) + m
 $$ m\left(\bigcup_n A_n\right) = \sum_{n=1}^\infty m(B_n) = \lim_{N \to \infty} \sum_{n=1}^{N} m(B_n) = \lim_{N \to \infty} m(A_N) . $$
 :::
 
-Part 2 gives $m(\mathbb{Q} \cap [0, 1]) = 0$, the value the Riemann integral could not give to the Dirichlet function, and the same value as @prop:riem-rationals-null. Part 3 is the worked case in general. With it the slices of a limit behave: if $f_n$ increases to $f$, then the sets $\{f_n > t\}$ increase to $\{f > t\}$ by @eq:riem-union-of-slices, so
+Part 2 gives $m(\mathbb{Q} \cap [0, 1]) = 0$, as in @prop:riem-rationals-null. Part 3 is the worked case in general. With it the slices of a limit behave: if $f_n$ increases to $f$, then the sets $\{f_n > t\}$ increase to $\{f > t\}$ by @eq:riem-union-of-slices, so
 $$ m(\{ f > t \}) = \lim_{n \to \infty} m(\{ f_n > t \}) \qquad \text{for every } t . $$
 Each slab of @eq:riem-layer-cake for $f_n$ then tends to the slab for $f$. This is the mechanism of the monotone convergence theorem, which Chapter 6 proves.
 
-Rule L2 does not enter the proposition. It is there because length on the line does not care where an interval sits, and the next section shows that it is the rule that clashes with the other two.
-
-## Finite additivity is not enough
-
-Finite additivity, which is easier to arrange, does not decide the lengths that matter. With L1 it gives $m(F) = 0$ for every finite set $F$, and for $\mathbb{Q} \cap [0, 1]$ only the bounds $0 \le m(\mathbb{Q} \cap [0, 1]) \le 1$; the proof of part 2 needs the whole sequence of points at once. The same happens with the slices of a limit. Monotonicity, which finite additivity gives, yields $m(\{f > t\}) \ge m(\{f_n > t\})$ for every $n$, so $m(\{f > t\}) \ge \lim_n m(\{f_n > t\})$, but the equality in part 3 used L3.
+Finite additivity alone would give $\mathbb{Q} \cap [0, 1]$ only the bounds $0$ and $1$, and the slices of a limit only $m(\{f > t\}) \ge \lim_n m(\{f_n > t\})$.
 
 ::: check chk:riem-length
 1. Use the three rules to find $m([0, 1] \setminus \mathbb{Q})$ and $m(\mathbb{Q})$.

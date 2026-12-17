@@ -6,7 +6,7 @@ The Vitali set breaks countable additivity. In three dimensions finite additivit
 
 ## Words in two letters
 
-Take the letters $a$, $b$ and their inverses $a^{-1}$, $b^{-1}$. A reduced word is a finite string of these letters in which no letter stands next to its inverse, such as $a b^{-1} a a$; the empty word is $e$. Two words are multiplied by writing them one after the other and cancelling the pairs such as $b b^{-1}$ that meet, as in $(a b) \cdot (b^{-1} a) = a a$. The reduced words with this product form the free group $F$ on $a$ and $b$, with identity $e$; the inverse of a word is the word read backwards with each letter inverted. @fig:riem-free-group draws the words as a tree, with each word joined to the words one letter longer.
+A reduced word in the letters $a$, $b$, $a^{-1}$, $b^{-1}$ is a finite string in which no letter stands next to its inverse, such as $a b^{-1} a a$; the empty word is $e$. Words are multiplied by writing them one after the other and cancelling, as in $(a b) \cdot (b^{-1} a) = a a$. This gives the free group $F$ on $a$ and $b$. @fig:riem-free-group draws the words as a tree, with each word joined to the words one letter longer.
 
 ::: figure fig:riem-free-group {fig=n6-riem-free-group width=0.95}
 The reduced words of length at most $4$ as a tree: from $w$ the edge to $wa$ goes right, to $w a^{-1}$ left, to $wb$ up and to $w b^{-1}$ down. Left: the words that start with $a$, $a^{-1}$, $b$ and $b^{-1}$ form the four pieces $W(a)$, $W(a^{-1})$, $W(b)$, $W(b^{-1})$ around the empty word $e$. Right: multiplying $W(a^{-1})$ on the left by $a$ gives $a W(a^{-1})$, every word that does not start with $a$; with $W(a)$ it is the whole tree.
@@ -42,19 +42,19 @@ So $m(E) \ge 2 m(E)$, which leaves only $0$ and $\infty$.
 
 ## The theorem of Banach and Tarski
 
-Hausdorff found in 1914 two rotations of space that behave like $a$ and $b$: no nonempty reduced word in them is the identity rotation [@hausdorff1914]. As for the Vitali set, the [[axiom-of-choice|axiom of choice]] picks one point from each orbit of the rotations on the sphere, and each orbit is cut as the tree is cut. Banach and Tarski passed from the sphere to the ball in 1924 [@banachtarski1924].
+Hausdorff found in 1914 two rotations of space that behave like $a$ and $b$: no nonempty reduced word in them is the identity rotation [@hausdorff1914]. The [[axiom-of-choice|axiom of choice]] picks one point from each orbit of the rotations on the sphere, each orbit is cut as the tree is cut, and Banach and Tarski passed to the ball [@banachtarski1924].
 
 ::: theorem thm:riem-banach-tarski (Banach-Tarski)
 The closed unit ball of $\mathbb{R}^3$ has a paradoxical decomposition under the group of rigid motions, the rotations and translations of $\mathbb{R}^3$ and their composites. Five pieces suffice.
 :::
 
-We do not prove it; [@tomkowiczwagon2016] gives a full proof. With @prop:riem-paradox-no-measure it gives a form of @thm:riem-vitali in space with less assumed.
+[@tomkowiczwagon2016] gives a full proof. With @prop:riem-paradox-no-measure it gives:
 
 ::: corollary cor:riem-no-volume-on-all-sets (No volume on all subsets of space)
 No finitely additive function on all subsets of $\mathbb{R}^3$ that is invariant under rigid motions gives the unit ball a size in $(0, \infty)$.
 :::
 
-On the line and in the plane the situation is different. Banach showed in 1923 that there is a finitely additive function on all subsets of $\mathbb{R}$, and one on all subsets of $\mathbb{R}^2$, that is invariant under rigid motions and extends length and area [@banach1923]. The difference lies in the groups: the translations of the line commute and $ab \ne ba$, so they contain no copy of $F$, while the rotations of space do, by Hausdorff's theorem.
+On the line and in the plane such functions exist [@banach1923]. The difference lies in the groups: the translations of the line commute and $ab \ne ba$, so they contain no copy of $F$, while the rotations of space do, by Hausdorff's theorem.
 
 So in $\mathbb{R}^3$ not even finite additivity survives on all subsets, and from Chapter 2 on we work with measurable sets only.
 

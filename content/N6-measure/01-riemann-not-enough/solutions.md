@@ -68,7 +68,7 @@ For $t = -1$: $[-1, 2]$, length $3$. For $t = 0$: $[-1, 0) \cup (0, 2]$, length 
 :::
 
 ::: solution exr:riem-monotone-limits
-The map $x \mapsto \operatorname{dist}(x, S)$ satisfies $|\operatorname{dist}(x, S) - \operatorname{dist}(y, S)| \le |x - y|$, so $\psi_k$ is continuous. On $S$ it is $1$. For $x \notin S$, $\operatorname{dist}(x, S) > 0$ since $S$ is closed, and $\psi_k(x) = 0$ once $k \ge 1/\operatorname{dist}(x, S)$; and $\psi_{k+1} \le \psi_k$. So $\psi_k$ decreases to $\mathbf 1_S$. Every point of $S$ is a limit of points outside $S$, since $S$ contains no interval, so $\mathbf 1_S$ is discontinuous on $S$, which does not have measure zero (@prop:leb-fat-cantor). By @thm:leb-criterion, $\mathbf 1_S$ is not Riemann integrable.
+The map $x \mapsto \operatorname{dist}(x, S)$ is $1$-Lipschitz, so $\psi_k$ is continuous, and it is $1$ on $S$. For $x \notin S$, $\operatorname{dist}(x, S) > 0$ since $S$ is closed, and $\psi_k(x) = 0$ once $k \ge 1/\operatorname{dist}(x, S)$; and $\psi_{k+1} \le \psi_k$. So $\psi_k$ decreases to $\mathbf 1_S$. Every point of $S$ is a limit of points outside $S$, since $S$ contains no interval, so $\mathbf 1_S$ is discontinuous on $S$, which does not have measure zero (@prop:leb-fat-cantor). By @thm:leb-criterion, $\mathbf 1_S$ is not Riemann integrable.
 :::
 
 ::: solution exr:riem-countable-null
@@ -94,11 +94,11 @@ The program gives these values.
 | $100$ | $0.328537$ | $0.338537$ | $0.32835$ | $0.333325$ |
 | $1000$ | $0.332840$ | $0.333840$ | $0.332834$ | $0.33333325$ |
 
-By @eq:riem-layer-cake with $y_j - y_{j-1} = \frac1m$ and $|\{x^2 \ge j/m\}| = 1 - \sqrt{j/m}$, the lower sum is $\frac1m \sum_{j=1}^{m-1} (1 - \sqrt{j/m})$; the term $j = m$ is $0$. Its error $\frac13 - L_m$ is $0.0438$, $0.0048$, $0.00049$, close to $\frac{1}{2m}$, and so is the error $\frac{3m - 1}{6m^2}$ of the left Riemann sum. The midpoint sum, with error $\frac{1}{12 m^2}$, is much better. Lebesgue sums gain nothing for a smooth function; they gain for functions such as $D$.
+By @eq:riem-layer-cake with $y_j - y_{j-1} = \frac1m$ and $|\{x^2 \ge j/m\}| = 1 - \sqrt{j/m}$, the lower sum is $\frac1m \sum_{j=1}^{m-1} (1 - \sqrt{j/m})$; the term $j = m$ is $0$. Its error $\frac13 - L_m$ is $0.0438$, $0.0048$, $0.00049$, close to $\frac{1}{2m}$, and so is the error $\frac{3m - 1}{6m^2}$ of the left Riemann sum. The midpoint sum, with error $\frac{1}{12 m^2}$, is much better. Lebesgue sums gain nothing for a smooth function.
 :::
 
 ::: solution exr:riem-lean
-Lebesgue measure is invariant under translation, which Mathlib states for every measure with `IsAddRightInvariant`. The indicator of the rationals is $0$ outside a null set, so its integral is $0$. The code was checked with Lean 4.36.0 and Mathlib.
+The indicator of the rationals is $0$ outside a null set, so its integral is $0$. The code was checked with Lean 4.36.0 and Mathlib.
 
 ```lean
 import Mathlib
@@ -127,7 +127,7 @@ Let $c = m([0, 1))$. L3 with all sets empty gives $m(\emptyset) \in \{0, \infty\
 
 ::: solution exr:riem-not-complete-direct
 1. For $l > k$, $S_l \subseteq S_k$, so $d_1(\varphi_k, \varphi_l) = |S_k| - |S_l| < 2^{-k-1}$.
-2. Let $J$ be an interval removed at stage $j$. For $k \ge j$, $\varphi_k = 0$ on $J$, so $\int_J |g| \le d_1(\varphi_k, g) \to 0$, and $\int_J |g| = 0$. Let $g$ be continuous at $x$ and $\varepsilon > 0$, with $|g - g(x)| < \varepsilon$ on $(x - \delta, x + \delta)$. If $x \notin S$, $x$ lies in a removed interval; if $x \in S$, the interval $(x - \delta, x + \delta)$ contains a removed interval, since $S$ contains no interval. Either way some removed $J$ meets $(x - \delta, x + \delta)$ in an interval $J'$ of positive length, and $(|g(x)| - \varepsilon) |J'| \le \int_{J'} |g| = 0$. So $|g(x)| \le \varepsilon$ for every $\varepsilon$, and $g(x) = 0$.
+2. On an interval $J$ removed at stage $j$, $\varphi_k = 0$ for $k \ge j$, so $\int_J |g| \le d_1(\varphi_k, g) \to 0$. Let $g$ be continuous at $x$, with $|g - g(x)| < \varepsilon$ on $(x - \delta, x + \delta)$. Since $S$ contains no interval, some removed $J$ meets $(x - \delta, x + \delta)$ in an interval $J'$ of positive length, and $(|g(x)| - \varepsilon) |J'| \le \int_{J'} |g| = 0$. So $g(x) = 0$.
 3. By @thm:leb-criterion $g$ is continuous almost everywhere, so $|g| = 0$ almost everywhere, and $\int |g| = 0$ by @prop:leb-ae-zero-integral. Then $d_1(\varphi_k, g) \ge \int \varphi_k - \int |g| = |S_k| \ge \frac12$, against $d_1(\varphi_k, g) \to 0$.
 :::
 

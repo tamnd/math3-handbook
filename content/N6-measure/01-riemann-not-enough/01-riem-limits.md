@@ -30,9 +30,7 @@ Any reasonable integral should give $\int_0^1 D = 0$. The Riemann integral canno
 
 ## Cauchy sequences with no limit
 
-The distance of N3 between integrable functions on $[0, 1]$ is
-$$ d_1(f, g) = \int_0^1 |f - g| $$
-(@eq:leb-d1). In N3 the stages $S_k$ of the fat Cantor set gave a Cauchy sequence $\varphi_k = \mathbf 1_{S_k}$ for $d_1$ with no Riemann integrable limit (@prop:leb-l1-not-complete). The stage $S_k$ comes from $S_{k-1}$ by removing an open interval of length $4^{-k}$ from the middle of each of its $2^{k-1}$ pieces, and $|S_k| = \frac12 + 2^{-k-1}$ (@eq:leb-fat-length). @fig:riem-volterra shows the first stages.
+The distance of N3 between integrable functions on $[0, 1]$ is $d_1(f, g) = \int_0^1 |f - g|$ (@eq:leb-d1). In N3 the stages $S_k$ of the fat Cantor set gave a Cauchy sequence $\varphi_k = \mathbf 1_{S_k}$ for $d_1$ with no Riemann integrable limit (@prop:leb-l1-not-complete). The stage $S_k$ comes from $S_{k-1}$ by removing an open interval of length $4^{-k}$ from the middle of each of its $2^{k-1}$ pieces, and $|S_k| = \frac12 + 2^{-k-1}$ (@eq:leb-fat-length). @fig:riem-volterra shows the first stages.
 
 The trouble does not come from the jumps of $\varphi_k$: the same happens for continuous functions.
 
@@ -41,7 +39,7 @@ There are continuous functions $g_k \colon [0, 1] \to [0, 1]$ that form a Cauchy
 :::
 
 ::: proof
-Let $\delta_k = 8^{-k}$. Let $g_k$ be $1$ on $S_k$ and $0$ at the points of $[0, 1]$ at distance at least $\delta_k$ from $S_k$. For each piece $[c, d]$ of $S_k$, let $g_k$ be linear on the ramps $[c - \delta_k, c]$ and $[d, d + \delta_k]$, as far as they lie in $[0, 1]$. The gaps between the pieces have length at least $4^{-k} \ge 2\delta_k$, so the ramps do not overlap and $g_k$ is continuous. It differs from $\varphi_k$ only on at most $2^{k+1}$ ramps of length $\delta_k$, by at most $1$. So
+Let $g_k$ be $1$ on $S_k$, $0$ at distance at least $\delta_k = 8^{-k}$ from $S_k$, and linear on the ramps between. The gaps of $S_k$ have length at least $4^{-k} \ge 2\delta_k$, so $g_k$ is continuous, and it differs from $\varphi_k$ by at most $1$ on at most $2^{k+1}$ ramps of length $\delta_k$. So
 $$ d_1(g_k, \varphi_k) \le 2^{k+1} \, 8^{-k} = 2 \cdot 4^{-k} \le 2^{-k} \qquad (k \ge 1) , $$
 and $g_0 = \varphi_0 = 1$. For $l > k$, the triangle inequality and the bound $d_1(\varphi_k, \varphi_l) < 2^{-k-1}$ from the proof of @prop:leb-l1-not-complete give
 $$ d_1(g_k, g_l) \le d_1(g_k, \varphi_k) + d_1(\varphi_k, \varphi_l) + d_1(\varphi_l, g_l) \le 2^{-k} + 2^{-k-1} + 2^{-l} < 2^{1-k} . $$
@@ -57,7 +55,7 @@ So the [[complete-metric-space|completion]] of $C[0, 1]$ for $d_1$ is larger tha
 If $F$ is differentiable on $[a, b]$ and $F'$ is Riemann integrable, then $\int_a^b F' = F(b) - F(a)$. The integrability of $F'$ is a real hypothesis, even when $F'$ is bounded.
 
 ::: remark rem:riem-volterra (Volterra's function)
-Volterra built a function $V$ on $[0, 1]$ that is differentiable at every point, with a bounded derivative, such that $V'$ is not Riemann integrable [@volterra1881]. The construction uses the fat Cantor set $S$ (@rem:leb-volterra, @exr:leb-volterra). On each open interval $(a, b)$ removed from $[0, 1]$ to make $S$, the function $V$ looks near $a$ like $(x - a)^2 \sin \frac{1}{x - a}$, near $b$ like the mirror image, and it is $0$ on $S$. Near each end $a$ the derivative $2(x - a) \sin \frac{1}{x - a} - \cos \frac{1}{x - a}$ swings between values close to $-1$ and $1$ (@fig:riem-volterra). Every point of $S$ is a limit of such ends, so $V'$, which is $0$ on $S$, is discontinuous on $S$, a set of length $\frac12$, and $V'$ is not Riemann integrable by @thm:leb-criterion.
+Volterra built a differentiable function $V$ on $[0, 1]$ with a bounded derivative that is not Riemann integrable [@volterra1881] (@rem:leb-volterra, @exr:leb-volterra). It is $0$ on the fat Cantor set $S$, and on each interval $(a, b)$ removed to make $S$ it looks near $a$ like $(x - a)^2 \sin \frac{1}{x - a}$ and near $b$ like the mirror image. Near each end $a$ the derivative $2(x - a) \sin \frac{1}{x - a} - \cos \frac{1}{x - a}$ swings between values close to $-1$ and $1$ (@fig:riem-volterra). Every point of $S$ is a limit of such ends, so $V'$, which is $0$ on $S$, is discontinuous on $S$, a set of length $\frac12$, and $V'$ is not Riemann integrable by @thm:leb-criterion.
 :::
 
 ::: figure fig:riem-volterra {fig=n6-riem-volterra width=0.95}

@@ -17,11 +17,10 @@ Let $f(x) = x^2$ on $[-1, 2]$. Find the set $\{f > t\}$ and its length for $t = 
 Let $g_{m,n}(x) = (\cos(m! \, \pi x))^{2n}$.
 
 1. For fixed $m$, find $\lim_{n \to \infty} g_{m,n}(x)$.
-2. Show that $\lim_{m \to \infty} \lim_{n \to \infty} g_{m,n}(x) = D(x)$ for every $x \in [0, 1]$, where $D$ is the Dirichlet function. So $D$ is a limit of limits of continuous functions.
-:::
+2. Show that $\lim_{m \to \infty} \lim_{n \to \infty} g_{m,n}(x) = D(x)$ for every $x \in [0, 1]$, where $D$ is the Dirichlet function. :::
 
 ::: exercise exr:riem-monotone-limits {level=2}
-Let $S$ be the fat Cantor set of N3 (@prop:leb-fat-cantor), and $\psi_k(x) = \max(0, 1 - k \operatorname{dist}(x, S))$ on $[0, 1]$. Show that $\psi_k$ is continuous, that $\psi_k$ decreases to $\mathbf{1}_S$, and that $\mathbf{1}_S$ is not Riemann integrable. So the Riemann integrable functions are not closed under decreasing limits, even of continuous functions.
+Let $S$ be the fat Cantor set of N3 (@prop:leb-fat-cantor), and $\psi_k(x) = \max(0, 1 - k \operatorname{dist}(x, S))$ on $[0, 1]$. Show that $\psi_k$ is continuous, that $\psi_k$ decreases to $\mathbf{1}_S$, and that $\mathbf{1}_S$ is not Riemann integrable.
 :::
 
 ::: exercise exr:riem-countable-null {level=2}
@@ -64,11 +63,11 @@ Let $S_k$ be the stages of the fat Cantor set $S$ and $\varphi_k = \mathbf{1}_{S
 
 1. Show that $(\varphi_k)$ is a Cauchy sequence for $d_1$.
 2. Let $g$ be Riemann integrable with $d_1(\varphi_k, g) \to 0$. Show that $g(x) = 0$ at each point $x$ where $g$ is continuous. (At $x \in S$ use an interval removed from $S$ near $x$.)
-3. Conclude with @thm:leb-criterion and @prop:leb-ae-zero-integral that no such $g$ exists. This is @prop:leb-l1-not-complete, from which the text derived @thm:riem-not-complete.
+3. Conclude with @thm:leb-criterion and @prop:leb-ae-zero-integral that no such $g$ exists.
 :::
 
 ::: exercise exr:riem-vitali-inner {level=3}
-Let $\mathcal{A}$ be a collection of subsets of $\mathbb{R}$ that contains the intervals and is closed under translations, differences and countable disjoint unions, and let $m$ on $\mathcal{A}$ satisfy L1 to L3. Let $V$ be a Vitali set. Show that $m(A) = 0$ for every $A \in \mathcal{A}$ with $A \subseteq V$, and that $V \notin \mathcal{A}$. In the language of Chapter 3, the first fact says that $V$ has inner measure $0$.
+Let $\mathcal{A}$ be a collection of subsets of $\mathbb{R}$ that contains the intervals and is closed under translations, differences and countable disjoint unions, and let $m$ on $\mathcal{A}$ satisfy L1 to L3. Let $V$ be a Vitali set. Show that $m(A) = 0$ for every $A \in \mathcal{A}$ with $A \subseteq V$, and that $V \notin \mathcal{A}$.
 :::
 
 ::: exercise exr:riem-lebesgue-sums-converge {level=3}

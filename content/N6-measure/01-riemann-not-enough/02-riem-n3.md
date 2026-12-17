@@ -8,7 +8,7 @@ N3 already met the examples of @sec:riem-limits and repaired the integral on an 
 
 Start with a computation. Put an open interval around each spike of @fig:riem-rational-spikes, centred at $r_n$ and of length $\varepsilon 2^{-n-1}$. For $\varepsilon = \frac1{10}$ the first five intervals have the lengths
 $$ 0.025, \quad 0.0125, \quad 0.00625, \quad 0.003125, \quad 0.0015625 , $$
-with sum $0.0484375$, and however many intervals we take, the sum stays at most $\varepsilon \sum_{n \ge 1} 2^{-n-1} = \frac{\varepsilon}{2} = 0.05$. These intervals cover every rational of $[0, 1]$. Since $\varepsilon$ was arbitrary, the rationals of $[0, 1]$ have [[measure-zero|measure zero]] in the sense of N3: for each $\varepsilon > 0$ they lie in a union of open intervals $I_1, I_2, \dots$ with $\sum_k |I_k| < \varepsilon$ (@def:leb-measure-zero).
+and however many we take, the sum stays at most $\frac{\varepsilon}{2} = 0.05$. Since $\varepsilon$ was arbitrary, the rationals of $[0, 1]$ have [[measure-zero|measure zero]] in the sense of N3: for each $\varepsilon > 0$ they lie in a union of open intervals $I_1, I_2, \dots$ with $\sum_k |I_k| < \varepsilon$ (@def:leb-measure-zero).
 
 The same cover works for every list.
 
@@ -45,28 +45,28 @@ return rs
 
 The test of the package checks that $Q = 8$ gives $23$ rationals with no repeats. It also checks that the cover of the proof, computed by `Cover`, has total length below $\varepsilon / 2$ and puts each $r_n$ inside its interval.
 
-The opposite holds for intervals: an interval $[a, b]$ with $a < b$ does not have measure zero, since every cover of $[a, b]$ by open intervals has total length at least $b - a$ (@thm:leb-interval-not-null). Together with the proposition this gives a new proof that $[0, 1]$ is not countable (@ex:card-reals-uncountable). It also shows that measure zero is a statement about size and not about counting: the [[cantor-set|Cantor set]] is uncountable and has measure zero (@ex:leb-cantor-null).
+An interval $[a, b]$ with $a < b$ does not have measure zero (@thm:leb-interval-not-null), and the uncountable [[cantor-set|Cantor set]] does (@ex:leb-cantor-null): measure zero is about size, not counting.
 
 ## Lebesgue's criterion
 
-The first result of N3 that explains the examples is Lebesgue's criterion: a bounded function on $[a, b]$ is Riemann integrable exactly when its points of discontinuity form a set of measure zero (@thm:leb-criterion). The Dirichlet function $D$ is discontinuous at every point of $[0, 1]$, and $[0, 1]$ does not have measure zero. The limit $\mathbf 1_S$ of the fat Cantor stages is discontinuous at every point of $S$, which has length $\frac12$. Volterra's derivative $V'$ is discontinuous at every point of $S$ too. [[thomae-function|Thomae's function]], on the other side, is discontinuous exactly at the rationals, a set of measure zero by @prop:riem-rationals-null, and it is integrable.
+The first result of N3 that explains the examples is Lebesgue's criterion: a bounded function on $[a, b]$ is Riemann integrable exactly when its points of discontinuity form a set of measure zero (@thm:leb-criterion). The Dirichlet function is discontinuous on $[0, 1]$, and $\mathbf 1_S$ and Volterra's $V'$ on the fat Cantor set $S$. [[thomae-function|Thomae's function]], on the other side, is discontinuous exactly at the rationals, a set of measure zero by @prop:riem-rationals-null, and it is integrable.
 
 The criterion also suggests a cure. If the value of a function on a set of measure zero should not matter, then $D$, which is $0$ except on the null set $\mathbb{Q} \cap [0, 1]$, should have integral $0$.
 
 ## The integral of Riesz
 
-N3 then built an integral in which this happens. A step function $\varphi$ has the integral $\sum_i c_i (x_i - x_{i-1})$ (@def:leb-step-function). An upper function is a limit almost everywhere of an increasing sequence of step functions with bounded integrals, A function is [[lebesgue-integrable|Lebesgue integrable]] if it is the difference of two upper functions, with the difference of their integrals as its integral (@def:leb-integrable, @def:leb-integral). For a Riemann integrable function the new integral agrees with the old one (@thm:leb-riemann-agree).
+N3 then built an integral in which this happens. A step function $\varphi$ has the integral $\sum_i c_i (x_i - x_{i-1})$ (@def:leb-step-function). An upper function is a limit almost everywhere of an increasing sequence of step functions with bounded integrals. A function is [[lebesgue-integrable|Lebesgue integrable]] if it is the difference of two upper functions, with the difference of their integrals as its integral (@def:leb-integrable, @def:leb-integral). For a Riemann integrable function the new integral agrees with the old one (@thm:leb-riemann-agree).
 
-With this integral all three examples of @sec:riem-limits are repaired. The Dirichlet function is $0$ [[almost-everywhere|almost everywhere]], so it is integrable with integral $0$. The indicator $\mathbf 1_S$ is $1 - u$ for the upper function $u = \lim (1 - \varphi_k)$, so it is integrable with integral $1 - \frac12 = \frac12$. N3 also stated three theorems that this volume proves: monotone convergence (@thm:leb-monotone-convergence), dominated convergence (@thm:leb-dominated-convergence) and the completeness of $L^1$ (@thm:leb-l1-complete). Chapter 6 proves the first two and Chapter 8 the third.
+With this integral all three examples of @sec:riem-limits are repaired. The Dirichlet function is $0$ [[almost-everywhere|almost everywhere]], so it is integrable with integral $0$. The indicator $\mathbf 1_S$ is $1 - u$ for the upper function $u = \lim (1 - \varphi_k)$, so it is integrable with integral $1 - \frac12 = \frac12$. N3 stated monotone and dominated convergence (@thm:leb-monotone-convergence, @thm:leb-dominated-convergence) and the completeness of $L^1$ (@thm:leb-l1-complete); Chapters 6 and 8 prove them.
 
 ## What is left
 
 The integral of Riesz was built from step functions on one interval, and that limits it in four ways.
 
-1. Sizes of sets. N3 decides whether a set has measure zero, but gives no theory of which sets have a length and how lengths behave under unions and limits.
-2. Other spaces. It says nothing on the sphere, where we want area, or on the space of infinite sequences of coin tosses, where we want probability.
-3. Other measures. A mass spread along a wire, the counting of points and the Stieltjes measure $dF$ of an increasing function should each come with an integral.
-4. A general theory. The limit theorems, Fubini's theorem and differentiation should hold for every measure, with one proof each.
+1. Sizes of sets. N3 decides only whether a set has measure zero.
+2. Other spaces, such as the sphere or the space of coin tosses.
+3. Other measures, such as counting measure or the measure $dF$ of an increasing function.
+4. A general theory: the limit theorems, Fubini's theorem and differentiation for every measure.
 
 The rest of this chapter asks what the most natural notion of size on $\mathbb{R}$ would be, and finds that it cannot be defined on all sets.
 

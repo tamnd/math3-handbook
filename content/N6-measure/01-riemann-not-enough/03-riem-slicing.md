@@ -16,14 +16,14 @@ The two sums contain the same products, grouped by place for Riemann and by valu
 
 For other functions we group by ranges of values. Cut the range by levels $y_0 < y_1 < \dots < y_m$ with $y_0 \le f < y_m$, and let
 $$ E_k = \{ x : y_{k-1} \le f(x) < y_k \} , \qquad k = 1, \dots, m . $$ {#eq:riem-level-sets}
-The sets $E_1, \dots, E_m$ are disjoint and cover the domain. On $E_k$ the function lies between $y_{k-1}$ and $y_k$. In this chapter a point counts as an interval of length $0$, and the length $|E|$ of a finite union $E$ of intervals is the sum of the lengths of disjoint intervals with union $E$.
+The sets $E_k$ are disjoint and cover the domain. In this chapter a point counts as an interval of length $0$, and the length $|E|$ of a finite union $E$ of intervals is the sum of the lengths of disjoint intervals with union $E$.
 
 ::: definition def:riem-lebesgue-sum (Lebesgue sum)
 Let $f$ be a function on $[a, b]$, and let $y_0 < y_1 < \dots < y_m$ be levels with $y_0 \le f < y_m$ such that every set $E_k$ of @eq:riem-level-sets is a finite union of intervals. The lower and the upper **Lebesgue sum** of $f$ for these levels are
 $$ \sum_{k=1}^{m} y_{k-1} \, |E_k| \qquad \text{and} \qquad \sum_{k=1}^{m} y_k \, |E_k| . $$
 :::
 
-The two sums differ by $\sum_k (y_k - y_{k-1}) |E_k| \le \max_k (y_k - y_{k-1}) \cdot (b - a)$, however much $f$ oscillates. This is the gain over Riemann, whose gap depends on the oscillation of $f$ on each piece. The price is that the sets $E_k$ must have a length.
+The two sums differ by at most $\max_k (y_k - y_{k-1}) \cdot (b - a)$, however much $f$ oscillates. The price is that the sets $E_k$ must have a length.
 
 ::: proposition prop:riem-slicing-step (Slicing a step function)
 Let $\varphi$ be a step function on $[a, b]$, and let $y_0 < \dots < y_m$ be levels with $y_0 \le \varphi < y_m$. Then every $E_k$ is a finite union of intervals, and
@@ -32,9 +32,7 @@ If every value of $\varphi$ is one of the levels, the lower Lebesgue sum equals 
 :::
 
 ::: proof
-Let $a = x_0 < \dots < x_n = b$ be a partition with $\varphi = c_i$ on $(x_{i-1}, x_i)$. The set $E_k$ is the union of the open pieces $(x_{i-1}, x_i)$ with $y_{k-1} \le c_i < y_k$ and of some of the points $x_i$, so it is a finite union of intervals. Let $I_k$ be the set of the $i$ with $y_{k-1} \le c_i < y_k$; then $|E_k| = \sum_{i \in I_k} (x_i - x_{i-1})$. Each $i$ lies in exactly one $I_k$. Hence
-$$ \sum_{k} y_{k-1} |E_k| = \sum_{k} \sum_{i \in I_k} y_{k-1} (x_i - x_{i-1}) \le \sum_{k} \sum_{i \in I_k} c_i (x_i - x_{i-1}) = \sum_{i=1}^{n} c_i (x_i - x_{i-1}) = \int_a^b \varphi , $$
-and in the same way with $y_k > c_i$ for the upper bound. If each $c_i$ is a level, then $c_i = y_{k-1}$ for $i \in I_k$, and the inequality on the left is an equality.
+Let $\varphi = c_i$ on the pieces $(x_{i-1}, x_i)$ of a partition, and let $I_k$ be the set of the $i$ with $y_{k-1} \le c_i < y_k$. Then $E_k$ is the union of the pieces with $i \in I_k$ and of some points $x_i$, so $|E_k| = \sum_{i \in I_k} (x_i - x_{i-1})$. Each $i$ lies in one $I_k$, and $y_{k-1} \le c_i < y_k$ for $i \in I_k$; summing over $i$ gives the two bounds, with equality on the left when every $c_i$ is a level.
 :::
 
 ## Bars and slabs
@@ -90,7 +88,7 @@ Let $f \colon \mathbb{R} \to \mathbb{R}$ be continuous and $t \in \mathbb{R}$. T
 :::
 
 ::: proof
-Let $f(x) > t$. By continuity there is a $\delta > 0$ with $|f(y) - f(x)| < f(x) - t$ for $|y - x| < \delta$, and then $f(y) > t$. So $\{f > t\}$ contains an interval around each of its points, and it is open. Every open subset of $\mathbb{R}$ is the union of the disjoint open intervals that are its connected components (@exr:mtop-open-sets-of-r). Each of them contains a rational, and different components contain different rationals, so there are countably many.
+If $f(x) > t$, then $f > t$ near $x$ by continuity, so $\{f > t\}$ is open. Every open subset of $\mathbb{R}$ is the union of the disjoint open intervals that are its connected components (@exr:mtop-open-sets-of-r). Each of them contains a rational, and different components contain different rationals, so there are countably many.
 :::
 
 So for a continuous $f$ the set $\{f > t\}$ has an evident length, the sum of the lengths of its intervals (see also @exr:riem-lebesgue-sums-converge).

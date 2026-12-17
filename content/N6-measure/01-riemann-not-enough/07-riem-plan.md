@@ -6,7 +6,7 @@ This section lays out the repair, chapter by chapter, and the theorem the volume
 
 ## Measure some sets, not all
 
-@sec:riem-vitali left one way open: keep length, translation invariance and countable additivity, and give up measuring every set. The sets that are measured must still allow every operation that limits use. By @eq:riem-union-of-slices the slices of an increasing limit are countable unions; slices of a decreasing limit are countable intersections; and $\{f \le t\}$ is the complement of $\{f > t\}$. So the measured sets form a collection that contains the intervals and is closed under complements and countable unions, and so under countable intersections. Chapter 2 calls such a collection a $\sigma$-algebra, the $\sigma$ for "countable sums", and calls a countably additive function on it a measure. The smallest $\sigma$-algebra that contains the intervals is the collection of Borel sets. It contains every set this chapter has met except the Vitali set and the pieces of @sec:riem-paradoxes: $\mathbb{Q}$, the open sets $\{f > t\}$ of @prop:riem-level-sets-open, the fat Cantor set, the set $U$ of @sec:riem-length.
+@sec:riem-vitali left one way open: keep length, translation invariance and countable additivity, and give up measuring every set. The sets that are measured must still allow every operation that limits use. Slices of limits are countable unions (@eq:riem-union-of-slices), and $\{f \le t\}$ is the complement of $\{f > t\}$. So the measured sets should contain the intervals and be closed under complements and countable unions. Chapter 2 calls such a collection a $\sigma$-algebra, the $\sigma$ for "countable sums", and calls a countably additive function on it a measure. The smallest $\sigma$-algebra that contains the intervals is the collection of Borel sets. It contains every set this chapter has met except the Vitali set and the pieces of @sec:riem-paradoxes: $\mathbb{Q}$, the open sets $\{f > t\}$ of @prop:riem-level-sets-open, the fat Cantor set, the set $U$ of @sec:riem-length.
 
 ## The road
 
@@ -27,8 +27,6 @@ The chapters take the steps in this order.
 | Riesz representation | measures as functionals | 12 |
 | Hausdorff measure | sizes of fractal sets | 13 |
 
-Chapter 3 defines the outer measure of any set by covers with intervals, as in @prop:riem-rationals-null, and finds the sets on which it is countably additive. The Vitali set is not among them.
-
 ## The milestone
 
 The volume ends its main line in Chapter 10 with a theorem about averages. @fig:riem-milestone shows the simplest case. Let $f = \mathbf{1}_{[0, 1]}$ and, for $h > 0$, let
@@ -47,7 +45,7 @@ $$ \lim_{h \to 0} \frac{1}{2h} \int_{x - h}^{x + h} f = f(x) \qquad \text{for al
 Chapter 10 proves this with the maximal function of Hardy and Littlewood. It gives the fundamental theorem of calculus for the Lebesgue integral: if $F(x) = \int_a^x f$, then $F' = f$ almost everywhere. And for a function $F$ with a bounded derivative, such as Volterra's function of @rem:riem-volterra, it gives $\int_a^b F' = F(b) - F(a)$, with the integral of Lebesgue in place of the one of Riemann that does not exist.
 :::
 
-For a continuous $f$ the theorem holds at every point and is the fundamental theorem of N1. For the Dirichlet function the averages are $0$ for every $x$ and $h$, and they tend to $D(x)$ at every irrational $x$.
+For the Dirichlet function the averages are $0$, and they tend to $D(x)$ at every irrational $x$.
 
 ::: check chk:riem-plan
 1. Compute $A_h f(1)$ for $f = \mathbf{1}_{[0, 1]}$ and $0 < h \le 1$.
