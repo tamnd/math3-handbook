@@ -47,33 +47,13 @@ At a point where $\varphi(v_1) = \lvert c \rvert \ne 0$ and $\varphi'(v_1) \ne 0
 $$ v'' = \frac{\varphi\varphi'}{G}\,u'^2 = \frac{c^2\,\varphi'}{\varphi^3\,G} \ne 0 . $$ {#eq:geo-turning}
 So $v$ has a strict minimum or maximum there, and the geodesic touches the parallel $r = \lvert c \rvert$ and turns back. The sign of $v''$ is the sign of $\varphi'$, so the geodesic turns back toward the wider part of the surface.
 
-A surface that is a closed subset of $\mathbb{R}^3$, such as the paraboloid or the torus below, has the property that its geodesics are defined for all $t$. Indeed, let a geodesic with unit speed be defined on $(a, b)$ with $b < \infty$. It has unit speed, so $\boldsymbol{\gamma}(t)$ converges as $t \to b$ to a point $\mathbf{q}$ of the closed set $S$. By parts 3 and 4 of @thm:geo-existence there is $\tau > 0$ such that each geodesic of unit speed that starts near $\mathbf{q}$ is defined on $(-\tau, \tau)$. Start such a geodesic at the time $b - \tau/2$ with the data of $\boldsymbol{\gamma}$, and by uniqueness it extends $\boldsymbol{\gamma}$ beyond $b$.
-
-::: example ex:geo-paraboloid (The paraboloid)
-Take the paraboloid $z = x^2 + y^2$ with the chart $\mathbf{x}(u, r) = (r\cos u, r\sin u, r^2)$, $r > 0$. Here $\varphi(r) = r$ and $G = 1 + 4r^2$. A geodesic with the constant $c > 0$ that comes in from the circle $r = R$ moves inward with $u$ increasing. By @eq:geo-clairaut-speeds its speed toward the axis is $\sqrt{(r^2 - c^2)/((1 + 4r^2)r^2)}$. This speed is bounded below on each interval $c + \eta \le r \le R$, and near $r = c$ it behaves like a constant times $\sqrt{r - c}$, so the geodesic reaches the circle $r = c$ in finite time. There it turns back by @eq:geo-turning, since $\varphi' = 1 > 0$, and goes out again. On the way in, $u$ grows by
-$$ \Delta u(R) = \int_c^R \frac{c\,\sqrt{1 + 4r^2}}{r\,\sqrt{r^2 - c^2}}\,dr > \int_c^R \frac{2c}{r}\,dr = 2c\log\frac{R}{c} . $$ {#eq:geo-paraboloid-turn}
-The integral converges at $r = c$, and $\Delta u(R) \to \infty$ as $R \to \infty$.
-
-The reflection in the plane through the axis and the turning point is an isometry of the paraboloid. Let the turning point be $\boldsymbol{\gamma}(0)$, with the longitude $u_0$. The reflected curve run backward, $t \mapsto \sigma(\boldsymbol{\gamma}(-t))$, is a geodesic by @prop:geo-isometry, and it has the same point and the same velocity as $\boldsymbol{\gamma}$ at $t = 0$. By uniqueness it is $\boldsymbol{\gamma}$, so $r(-t) = r(t)$ and $u(-t) = 2u_0 - u(t)$. When $u(t) - u_0 = k\pi$ for an integer $k$, the two points $\boldsymbol{\gamma}(t)$ and $\boldsymbol{\gamma}(-t)$ agree. So a geodesic that comes in from a circle $r = R$ with $2c\log(R/c) > k\pi$ crosses itself at least $k$ times, and a geodesic that comes in from far enough out crosses itself as often as we like.
-:::
-
-@fig:geo-paraboloid shows two geodesics that come in from the circle $r = 1.6$. With $c = 0.25$ the angle of @eq:geo-paraboloid-turn is $1.964$, and with $c = 0.6$ it is $2.312$. Both are less than $\pi$, so neither geodesic crosses itself in the figure. A geodesic that comes in from much farther out crosses itself many times.
-
-::: figure fig:geo-paraboloid {fig=g3-geo-paraboloid width=1.0}
-Two geodesics of the paraboloid $z = x^2 + y^2$ that come in from the circle $r = 1.6$ with the Clairaut constants $c = 0.25$ and $c = 0.6$. They turn on the circles $r = c$ and go out again. Left: in space. Right: seen from above, with the circles $r = c$ dashed. The computer checked that the least value of $r$ is $c$, and that the angle turned on the way in is the integral of @eq:geo-paraboloid-turn, to $10^{-6}$.
-:::
-
 ## The torus
 
 On the torus with $\varphi(v) = A + R\cos v$ and $\psi(v) = R\sin v$, where $A > R > 0$, the radius $r$ runs from $A - R$ on the inner equator to $A + R$ on the outer equator. Clairaut's relation sorts the geodesics by their constant $c$. Let $c \ge 0$, by a reflection if needed.
 
 If $c = 0$, the geodesic is a meridian circle. If $c < A - R$, then $r > c$ everywhere, and by @eq:geo-clairaut-speeds $v'^2 \ge ((A - R)^2 - c^2)/(R^2(A + R)^2) > 0$. So $v$ is monotone with a speed bounded below, and the geodesic winds round the tube again and again, through the hole and round the outside. If $A - R < c < A + R$, the geodesic stays in the outer part where $r \ge c$, between the two parallels with $\varphi(v) = c$. At these parallels $\varphi' = -R\sin v \ne 0$, so by @eq:geo-turning it turns back at each of them. It swings between them and never reaches the inner equator. If $c = A + R$, the geodesic is the outer equator. If $c = A - R$, the geodesic is the inner equator or never reaches it: a geodesic that touched the inner equator would be tangent to it there, and by uniqueness would be the equator.
 
-::: figure fig:geo-torus-types {fig=g3-geo-torus-types width=1.0}
-Two geodesics of the torus with $A = 2$ and $R = 0.8$, both from the outer equator. Left: $c = 0.8 < A - R$, and the geodesic winds round the tube through the hole again and again. Right: $A - R < c = 2.2 < A + R$, and the geodesic stays on the outer part, where it swings between the two parallels $r = c$. The computer checked that $r\cos\theta$ stays equal to $c$, to $10^{-9}$.
-:::
-
-The opening figure @fig:geo-opening shows geodesics of the same torus from one point in twelve directions. Those that start near the direction of the parallel have $c$ near $r$ and stay outside, and those that start near the direction of the meridian have small $c$ and wind through the hole.
+The opening figure @fig:geo-opening shows both kinds on the torus with $A = 2$ and $R = 0.8$, from one point in twelve directions. Those that start near the direction of the parallel have $c$ near $r$ and swing on the outer part. Those that start near the direction of the meridian have small $c$ and wind through the hole.
 
 ::: check chk:geo-clairaut
 1. A geodesic of the unit sphere has the Clairaut constant $c = 1/2$. What is the highest latitude that it reaches? Which great circle is it?

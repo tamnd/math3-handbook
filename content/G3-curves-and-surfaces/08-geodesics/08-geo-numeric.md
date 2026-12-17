@@ -10,14 +10,6 @@ With the state $\mathbf{y} = (u, v, u', v') \in \mathbb{R}^4$, the system @eq:ge
 $$ \mathbf{f}(u, v, u', v') = \Big( u', \ v', \ -\sum_{i, j} \Gamma^1_{ij}\,(x^i)'(x^j)', \ -\sum_{i, j} \Gamma^2_{ij}\,(x^i)'(x^j)' \Big) . $$ {#eq:geo-first-order}
 The sums run over $i, j = 1, 2$, so the mixed symbol appears twice, as $2\Gamma^k_{12}$ in @eq:geo-equations. The program needs the Christoffel symbols as a function of $(u, v)$. For a surface of revolution they come from @eq:geo-revolution-symbols. For a general chart they come from the metric by the differences of @alg:egr-christoffel in Chapter 7.
 
-::: algorithm alg:geo-equations (The right side of the geodesic equations)
-Input: a function that returns the eight symbols $\Gamma^k_{ij}(u, v)$, and a state $(u, v, u', v')$.
-
-1. Compute the symbols at $(u, v)$, and let $d = (u', v')$.
-2. For $k = 1, 2$, set $a_k = -\sum_{i, j} \Gamma^k_{ij}\,d_i d_j$.
-3. Return $(u', v', a_1, a_2)$.
-:::
-
 ```go file=examples/G3/geodesic/geodesic.go region=equations
 // Rate is the right side of the geodesic equations written as a system of order one: the second derivative of
 // the k-th coordinate is -Gamma^k_ij d^i d^j, summed over i and j, where d = (u', v') is the velocity.
@@ -36,7 +28,7 @@ func Rate(g Symbols, y State) State {
 }
 ```
 
-We solve $\mathbf{y}' = \mathbf{f}(\mathbf{y})$ with the classical Runge-Kutta method, as in @sec:scv-numeric. It makes an error of order $h^4$ with the step $h$.
+We solve $\mathbf{y}' = \mathbf{f}(\mathbf{y})$ with the classical Runge-Kutta method, as in @sec:scv-numeric. It makes an error of order $h^4$ with the step $h$. In the program, `Integrate` does the steps of @alg:geo-integrate for any $\mathbf{f}$, and `Geodesic` applies it to `Rate`.
 
 ::: algorithm alg:geo-integrate (A geodesic by the Runge-Kutta method)
 Input: the symbols, an initial state $\mathbf{y}_0 = (u_0, v_0, u_0', v_0')$, a time $T$ and a number $n$ of steps.
@@ -46,41 +38,7 @@ Input: the symbols, an initial state $\mathbf{y}_0 = (u_0, v_0, u_0', v_0')$, a 
 3. Return $\mathbf{y}_0, \dots, \mathbf{y}_n$.
 :::
 
-```go file=examples/G3/geodesic/geodesic.go region=integrate
-// Integrate solves y' = f(y) from y0 over [0, T] by n steps of the classical Runge-Kutta method of order four,
-// and returns the n + 1 states.
-func Integrate(f func(State) State, y0 State, T float64, n int) []State {
-    h := T / float64(n)
-    ys := make([]State, n+1)
-    ys[0] = y0
-    for s := 0; s < n; s++ {
-        y := ys[s]
-        k1 := f(y)
-        k2 := f(axpy(y, h/2, k1))
-        k3 := f(axpy(y, h/2, k2))
-        k4 := f(axpy(y, h, k3))
-        for i := range y {
-            y[i] += h / 6 * (k1[i] + 2*k2[i] + 2*k3[i] + k4[i])
-        }
-        ys[s+1] = y
-    }
-    return ys
-}
-
-func axpy(y State, c float64, k State) State {
-    for i := range y {
-        y[i] += c * k[i]
-    }
-    return y
-}
-
-// Geodesic returns the states of the geodesic with y0 = (u, v, u', v') at the times kT/n, k = 0, ..., n.
-func Geodesic(g Symbols, y0 State, T float64, n int) []State {
-    return Integrate(func(y State) State { return Rate(g, y) }, y0, T, n)
-}
-```
-
-The tests check the program against answers that we know. On the unit sphere, the geodesic from $(u, v) = (0, 0)$ with the unit velocity $(\cos 0.7, \sin 0.7)$ is a great circle by @prop:geo-sphere. Over $0 \le t \le 2.5$ with $2500$ steps the largest error in space is $2.9 \times 10^{-14}$. On the torus with $A = 2$ and $R = 0.8$, three geodesics run for the time $40$ with $40000$ steps. Their Clairaut constants $r\cos\theta$ are $1.683506$, $1.843813$ and $2.361451$, and they stay constant to about $10^{-14}$, as @thm:geo-clairaut says. The same geodesic with the exact symbols and with the symbols from differences of the metric ends at points $9.3 \times 10^{-7}$ apart after the time $5$. The differences cost accuracy but not much.
+The tests check the program against answers that we know. On the unit sphere, the geodesic from $(u, v) = (0, 0)$ with the unit velocity $(\cos 0.7, \sin 0.7)$ is a great circle by @prop:geo-sphere. Over $0 \le t \le 2.5$ with $2500$ steps the largest error in space is $2.9 \times 10^{-14}$. On the torus with $A = 2$ and $R = 0.8$, the Clairaut constants of three geodesics stay constant to about $10^{-14}$ over the time $40$, as @thm:geo-clairaut says. With the symbols from differences of the metric, a geodesic ends $9.3 \times 10^{-7}$ away from the one with the exact symbols after the time $5$.
 
 ## Shooting
 
@@ -128,7 +86,7 @@ func Shoot(g Symbols, p, q, w [2]float64, n int, dw, tol float64, maxIter int) (
 }
 ```
 
-The test shoots on the torus with $A = 2$ and $R = 0.8$ from $\mathbf{p} = \mathbf{x}(0, 0.3)$ to $\mathbf{q} = \mathbf{x}(1.5, 2.0)$, with $400$ steps and $\delta = 10^{-6}$. The guess $\mathbf{w} = (1.5, 1.7)$ is poor, and the first Newton step overshoots to $(0.0147, 14.32)$. Then Newton's method recovers. After seven steps it stops at $\mathbf{w} = (0.687829470, 3.442596155)$, and the geodesic misses $\mathbf{q}$ by $6.7 \times 10^{-15}$ in the chart. Its length is the speed $\sqrt{E u_0'^2 + G v_0'^2} = 3.346648$. @fig:geo-shooting shows the trials and the miss. In the last steps the number of correct digits about doubles at each step, as Newton's method promises near a simple root.
+The test shoots on the torus with $A = 2$ and $R = 0.8$ from $\mathbf{p} = \mathbf{x}(0, 0.3)$ to $\mathbf{q} = \mathbf{x}(1.5, 2.0)$, with $400$ steps and $\delta = 10^{-6}$. The guess $\mathbf{w} = (1.5, 1.7)$ is poor, and the first Newton step overshoots to $(0.0147, 14.32)$, but after seven steps it stops at $\mathbf{w} = (0.687829470, 3.442596155)$, and the geodesic misses $\mathbf{q}$ by $6.7 \times 10^{-15}$ in the chart. Its length is the speed $\sqrt{E u_0'^2 + G v_0'^2} = 3.346648$. @fig:geo-shooting shows the trials and the miss. In the last steps the number of correct digits about doubles at each step, as Newton's method promises near a simple root.
 
 ::: figure fig:geo-shooting {fig=g3-geo-shooting width=1.0}
 Shooting on the torus with $A = 2$ and $R = 0.8$ from $\mathbf{p} = \mathbf{x}(0, 0.3)$ to $\mathbf{q} = \mathbf{x}(1.5, 2.0)$. Left: the geodesics on $[0, 1]$ with the initial velocities that Newton's method tries, from the guess $\mathbf{w} = \mathbf{q} - \mathbf{p}$ in the chart. The last one hits $\mathbf{q}$. Right: the miss in the chart on a scale of powers of $10$, against the step of Newton's method. The computer checked that the method ends at the value of the Go program to $10^{-8}$, with a miss below $10^{-12}$.
@@ -138,7 +96,7 @@ Shooting finds a geodesic, not the shortest one. Points of the torus are joined 
 
 ## Parallel transport
 
-The system @eq:geo-transport-system for a parallel field along a given curve $(u(t), v(t))$ is linear in $(a, b)$, and the same Runge-Kutta method solves it. We put the time into the state, so that the program for $\mathbf{y}' = \mathbf{f}(\mathbf{y})$ applies without change.
+The system @eq:geo-transport-system for a parallel field along a given curve $(u(t), v(t))$ is linear in $(a, b)$, and the same Runge-Kutta method solves it. We put the time into the state, so that `Integrate` applies without change. The function `Transport` of the program does this.
 
 ::: algorithm alg:geo-transport (Parallel transport along a curve)
 Input: the symbols, a curve $c(t) = (u(t), v(t))$ with its derivative, the components $(a_0, b_0)$ of a tangent vector in the basis $\mathbf{x}_u$, $\mathbf{x}_v$ at $c(0)$, a time $T$ and a number $n$ of steps.
@@ -148,34 +106,9 @@ Input: the symbols, a curve $c(t) = (u(t), v(t))$ with its derivative, the compo
 3. Return the last two components of $\mathbf{y}_n$.
 :::
 
-```go file=examples/G3/geodesic/geodesic.go region=transport
-// Transport carries the tangent vector with the components w = (a, b) in the basis x_u, x_v along the curve
-// c(t) = (u(t), v(t)), t in [0, T], whose derivative is dc. It solves the linear system
-// a' = -Gamma^1_ij x^i' w^j, b' = -Gamma^2_ij x^i' w^j by n Runge-Kutta steps and returns (a, b) at t = T.
-func Transport(g Symbols, c, dc func(t float64) [2]float64, w [2]float64, T float64, n int) [2]float64 {
-    // The state holds (t, 0, a, b), so that the system has no explicit time.
-    f := func(y State) State {
-        p, d := c(y[0]), dc(y[0])
-        gam := g(p[0], p[1])
-        wv := [2]float64{y[2], y[3]}
-        var r [2]float64
-        for k := 0; k < 2; k++ {
-            for i := 0; i < 2; i++ {
-                for j := 0; j < 2; j++ {
-                    r[k] -= gam[k][i][j] * d[i] * wv[j]
-                }
-            }
-        }
-        return State{1, 0, r[0], r[1]}
-    }
-    ys := Integrate(f, State{0, 0, w[0], w[1]}, T, n)
-    return [2]float64{ys[n][2], ys[n][3]}
-}
-```
+The test carries the unit vector $\mathbf{x}_u/\lVert \mathbf{x}_u \rVert$ around circles of latitude of the unit sphere, with $4000$ steps, and compares the result with @eq:geo-latitude-rotation. For $v_0 = 0.3$, $\pi/6$ and $1.2$ the error is at most $2.2 \times 10^{-13}$. For $v_0 = \pi/6$ the vector comes back as its negative.
 
-The test carries the unit vector $\mathbf{x}_u/\lVert \mathbf{x}_u \rVert$ around circles of latitude of the unit sphere, with $4000$ steps, and compares the result with @eq:geo-latitude-rotation. For $v_0 = 0.3$ the vector comes back as $(-0.282128, -0.959377)$ in the frame of @ex:geo-transport-latitude, with an error of $1.8 \times 10^{-15}$. For $v_0 = \pi/6$ the angle $-2\pi\sin v_0$ is $-\pi$, and the vector comes back as its negative. For $v_0 = 1.2$ the error is $2.2 \times 10^{-13}$.
-
-Chapter 9 transports vectors in another way, in space. Its program follows the field $\mathbf{w}' = -\langle \mathbf{w}, \mathbf{N}' \rangle\,\mathbf{N}$, which is the condition $D\mathbf{w}/dt = \mathbf{0}$ for a field that stays tangent, and it needs no Christoffel symbols. A test compares the two programs. Both carry $\mathbf{x}_u/\lVert \mathbf{x}_u \rVert$ once around the circle of radius $0.5$ about $(0.4, 0.7)$ in the chart of the torus. They turn it by the same angle $0.582128125$, to $3.8 \times 10^{-12}$. The local Gauss-Bonnet theorem of Chapter 9 explains this angle: it is the integral of $K$ over the region inside the curve.
+The program of Chapter 9 transports vectors in space, by $\mathbf{w}' = -\langle \mathbf{w}, \mathbf{N}' \rangle\,\mathbf{N}$, without Christoffel symbols. A test compares the two programs. Both carry $\mathbf{x}_u/\lVert \mathbf{x}_u \rVert$ once around the circle of radius $0.5$ about $(0.4, 0.7)$ in the chart of the torus. They turn it by the same angle $0.582128125$, to $3.8 \times 10^{-12}$. The local Gauss-Bonnet theorem of Chapter 9 explains this angle: it is the integral of $K$ over the region inside the curve.
 
 ::: check chk:geo-numeric
 1. How many evaluations of the symbols does one step of @alg:geo-integrate need? How many does one iteration of @alg:geo-shooting need, with $n$ steps per geodesic?

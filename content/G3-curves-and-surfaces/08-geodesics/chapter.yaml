@@ -1,5 +1,5 @@
 title: "Geodesics"
 budget: 32
 concepts: [covariant-derivative, parallel-vector-field, parallel-transport, geodesic-curvature, surface-geodesic, geodesic-equations, clairaut-relation, exponential-map, normal-neighbourhood, geodesic-polar-coordinates, gauss-lemma-surfaces, geodesic-circle, energy-of-curve, first-variation]
-figures: [g3-geo-opening, g3-geo-transport-latitude, g3-geo-curvature-split, g3-geo-cylinder, g3-geo-clairaut, g3-geo-paraboloid, g3-geo-torus-types, g3-geo-exponential, g3-geo-gauss-lemma, g3-geo-circumference, g3-geo-shooting]
+figures: [g3-geo-opening, g3-geo-transport-latitude, g3-geo-cylinder, g3-geo-clairaut, g3-geo-exponential, g3-geo-gauss-lemma, g3-geo-circumference, g3-geo-shooting]
 sources: [gauss1827, clairaut1733, bertrand1848, diguet1848, puiseux1848, liouville1850, minding1839, docarmo2016, pressley2010, mathlib2026]

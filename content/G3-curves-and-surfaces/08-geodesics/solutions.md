@@ -90,12 +90,6 @@ title: Solutions
 3. Two times of the geodesic give the same point of the cone when they have the same $v$ and their values of $u$ differ by $2\pi k$ with $k \ne 0$. Equal $v$ means $\psi = \psi_0 \pm \delta$, so the values of $u$ differ by $2\delta/\sin\alpha$. So the geodesic meets itself when $\delta = \pi k\sin\alpha < \pi/2$ for an integer $k \ge 1$, that is, when $k < 1/(2\sin\alpha)$. Such a $k$ exists if and only if $\sin\alpha < 1/2$. The geodesic meets itself once for each such $k$, so as often as there are integers $k$ with $1 \le k < 1/(2\sin\alpha)$.
 :::
 
-::: solution exr:geo-parallels
-1. $E = \varphi^2$, $G = 1$ and $E_v = 2\varphi\varphi'$. By @eq:geo-kg-lines, $\kappa_g = -2\varphi\varphi'/(2\varphi^2) = -\varphi'(v_0)/\varphi(v_0)$. The curve has constant speed, so it is a geodesic exactly when $\varphi'(v_0) = 0$, by @prop:geo-constant-speed.
-2. Here $u' = 1$ and $v' = 0$, and the symbols are $\Gamma^1_{12} = \varphi'/\varphi$ and $\Gamma^2_{11} = -\varphi\varphi'$. So @eq:geo-transport-system is $a' = -(\varphi'/\varphi)\,b$ and $b' = \varphi\varphi'\,a$. With $A = \varphi a$ and $B = b$ we get $A' = -\varphi' B$ and $B' = \varphi' A$. For $\varphi = \cos v$ this is the system of @ex:geo-transport-latitude.
-3. The solution is the rotation of $(A(0), B(0))$ by the angle $\varphi'(v_0)\,t$. At $t = 2\pi$ the basis has returned to its start, so the vector has turned by $2\pi\varphi'(v_0)$. The parallel has the length $2\pi\varphi(v_0)$, so $-\int \kappa_g\,ds = 2\pi\varphi(v_0) \cdot \varphi'(v_0)/\varphi(v_0) = 2\pi\varphi'(v_0)$.
-:::
-
 ::: solution exr:geo-energy-length
 1. By the inequality of Cauchy and Schwarz for the functions $\lVert \boldsymbol{\alpha}' \rVert$ and $1$, $L^2 = \big( \int_a^b \lVert \boldsymbol{\alpha}' \rVert \cdot 1\,dt \big)^2 \le (b - a)\int_a^b \lVert \boldsymbol{\alpha}' \rVert^2\,dt = 2(b - a)\,\mathcal{E}$. Equality holds if and only if $\lVert \boldsymbol{\alpha}' \rVert$ is a constant times $1$, except at the finitely many corners.
 2. Let $\tilde{\boldsymbol{\alpha}}$ be the reparametrization of $\boldsymbol{\alpha}$ on $[a, b]$ with constant speed. It has the same length, so $\mathcal{E}(\tilde{\boldsymbol{\alpha}}) = L^2/(2(b - a)) \le \mathcal{E}(\boldsymbol{\alpha})$. Since $\boldsymbol{\alpha}$ has the least energy, equality holds, and by part 1 $\boldsymbol{\alpha}$ has constant speed. For each curve $\boldsymbol{\beta}$ from $\mathbf{p}$ to $\mathbf{q}$ with regular pieces, $L(\boldsymbol{\alpha})^2 = 2(b - a)\,\mathcal{E}(\boldsymbol{\alpha}) \le 2(b - a)\,\mathcal{E}(\tilde{\boldsymbol{\beta}}) = L(\boldsymbol{\beta})^2$.
@@ -106,12 +100,6 @@ title: Solutions
 1. The symbols are $\Gamma^2_{11} = 1/v$, $\Gamma^1_{12} = -1/v$ and $\Gamma^2_{22} = -1/v$, and the other three are zero. So the equations are $u'' - 2u'v'/v = 0$ and $v'' + (u'^2 - v'^2)/v = 0$. For $(u_0, e^t)$, $u' = 0$ and $v'' = e^t = v'^2/v$. Its speed is $\sqrt{v'^2/v^2} = 1$.
 2. $(u'/v^2)' = (u''v - 2u'v')/v^3 = (u'' - 2u'v'/v)/v^2 = 0$.
 3. Let $s = 1/\cosh t$. Then $u' = Rs^2$, $v = Rs$ and $v' = -Rs\tanh t$. Since $s^2 + \tanh^2 t = 1$, the speed is $\sqrt{u'^2 + v'^2}/v = Rs\sqrt{s^2 + \tanh^2 t}/(Rs) = 1$. Also $u'/v^2 = 1/R$ is constant, and $u'' = -2Rs^2\tanh t = 2u'v'/v$. For the second equation, $v'' = Rs(\tanh^2 t - s^2)$, $u'^2/v = Rs^3$ and $v'^2/v = Rs\tanh^2 t$, and the sum is zero. The track satisfies $(u - a)^2 + v^2 = R^2(\tanh^2 t + s^2) = R^2$. Through each point $(u_0, v_0)$ and each direction there passes one of these curves. A vertical direction gives the half line, and any other direction gives the half circle with its centre on the $u$-axis on the normal to the direction. By uniqueness in @thm:geo-existence each geodesic runs on one of them.
-:::
-
-::: solution exr:geo-coordinate-lines
-1. The curve $\boldsymbol{\alpha}(t) = \mathbf{x}(t, v_0)$ has $\boldsymbol{\alpha}' = \mathbf{x}_u$ and $D\boldsymbol{\alpha}'/dt = \Gamma^1_{11}\mathbf{x}_u + \Gamma^2_{11}\mathbf{x}_v$, by @eq:geo-covariant-chart. Then $\kappa_g$ is a positive multiple of $\langle D\boldsymbol{\alpha}'/dt, \mathbf{N} \times \mathbf{x}_u \rangle = \Gamma^2_{11}\langle \mathbf{x}_v, \mathbf{N} \times \mathbf{x}_u \rangle$. The last product is $\pm\sqrt{EG - F^2} \ne 0$. So $\kappa_g = 0$ exactly where $\Gamma^2_{11} = 0$.
-2. The symbols $\Gamma^k_{11}$ solve $E\Gamma^1_{11} + F\Gamma^2_{11} = E_u/2$ and $F\Gamma^1_{11} + G\Gamma^2_{11} = F_u - E_v/2$. With $E = 1$ these are $\Gamma^1_{11} = -F\Gamma^2_{11}$ and $(G - F^2)\Gamma^2_{11} = F_u$. The $u$-lines have unit speed, so by @prop:geo-constant-speed they are geodesics exactly when $\kappa_g = 0$, that is, when $F_u = 0$ everywhere.
-3. For $F = 0$, $\Gamma^2_{11} = -E_v/(2G)$, and @eq:geo-kg-lines gives $\kappa_g = -E_v/(2E\sqrt{G})$. Both vanish exactly where $E_v = 0$. So all $u$-lines have $\kappa_g = 0$ exactly when $E$ depends on $u$ only.
 :::
 
 ::: solution exr:geo-area-proof

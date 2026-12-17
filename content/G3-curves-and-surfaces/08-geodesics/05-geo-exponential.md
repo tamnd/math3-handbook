@@ -60,7 +60,7 @@ $$ F_\rho = \langle \mathbf{x}_{\rho\rho}, \mathbf{x}_\theta \rangle + \langle \
 So $F$ does not depend on $\rho$. Now let $\rho \to 0$ with $\theta$ fixed. By the chain rule, $\mathbf{x}_\theta = d(\exp_{\mathbf{p}})_{\mathbf{w}}\big(\rho(-\sin\theta\,\mathbf{e}_1 + \cos\theta\,\mathbf{e}_2)\big)$ with $\mathbf{w} = \rho\cos\theta\,\mathbf{e}_1 + \rho\sin\theta\,\mathbf{e}_2$. The differential is continuous in $\mathbf{w}$, so it is bounded near $\mathbf{0}$, and $\mathbf{x}_\theta \to \mathbf{0}$. Since $\lVert \mathbf{x}_\rho \rVert = 1$, we get $F = \langle \mathbf{x}_\rho, \mathbf{x}_\theta \rangle \to 0$. A function of $\theta$ alone with the limit $0$ is $0$.
 :::
 
-On an abstract surface the same proof works with the covariant derivatives in place of $\mathbf{x}_{\rho\rho}$ and $\mathbf{x}_{\theta\rho}$. The first term is $0$ by @eq:geo-geodesic, and the second uses the rule @eq:geo-covariant-rules and the symmetry $\Gamma^k_{ij} = \Gamma^k_{ji}$, which makes the covariant derivative of $\mathbf{x}_\theta$ along a $\rho$-line equal to that of $\mathbf{x}_\rho$ along a $\theta$-line.
+On an abstract surface the same proof works with covariant derivatives, by @eq:geo-covariant-rules and the symmetry $\Gamma^k_{ij} = \Gamma^k_{ji}$.
 
 ::: figure fig:geo-gauss-lemma {fig=g3-geo-gauss-lemma width=0.75}
 Geodesic polar coordinates on the saddle $z = 0.4(x^2 - y^2)$ about the origin: sixteen radial geodesics of length $1.5$, and the geodesic circles of radius $0.5$, $1.0$ and $1.5$. They cross at right angles, as @thm:geo-gauss-lemma says, although the circles rise and fall in space. The computer found the geodesics by @alg:geo-integrate and checked the right angles to $10^{-6}$.
