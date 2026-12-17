@@ -140,7 +140,7 @@ The map sends $(x, y)$ to $(\frac x2, 2y - \frac74 x^2)$, and $w \circ f = 2y - 
 import Mathlib
 
 /-- The map f(x, y) = (x/2, 2y - 7x²/4) of the parabola example. -/
-def stmF (p : ℝ × ℝ) : ℝ × ℝ := (p.1 / 2, 2 * p.2 - 7 / 4 * p.1 ^ 2)
+noncomputable def stmF (p : ℝ × ℝ) : ℝ × ℝ := (p.1 / 2, 2 * p.2 - 7 / 4 * p.1 ^ 2)
 
 /-- The function w(x, y) = y - x² doubles along the map. -/
 theorem stmF_doubles (p : ℝ × ℝ) :
