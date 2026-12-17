@@ -1,0 +1,9 @@
+title: "Ki-lô-gam, lít và ki-lô-mét"
+budget: 17
+concepts: [millimetre, kilometre, mass, gram, kilogram, litre, millilitre]
+figures: [s4-kgl-opening, s4-kgl-mm-ruler, s4-kgl-km-line, s4-kgl-dials, s4-kgl-balance, s4-kgl-jug, s4-kgl-glasses, s4-kgl-ladder, s4-kgl-mixed, s4-kgl-add-bar, s4-kgl-map, s4-kgl-pour, s4-kgl-game, s4-kgl-practice]
+sources: [bipm2019, wu2011, vandewalle2019]
+source: content/S4-big-numbers/10-kilograms-litres-kilometres/chapter.yaml
+source_hash: "ad1c8629"
+translator: agent
+reviewed_by: ""
