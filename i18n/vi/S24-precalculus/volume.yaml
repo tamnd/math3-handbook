@@ -1,0 +1,25 @@
+code: S24
+title: Tiền giải tích
+slug: precalculus
+level: high
+grades: [12]
+budget: 340
+prerequisites: [S21, S23]
+lean_lib: S24
+chapters:
+  - 01-twelve-functions
+  - 02-new-from-old
+  - 03-inequalities-and-means
+  - 04-conic-sections
+  - 05-focus-directrix
+  - 06-parametric-curves
+  - 07-polar-curves
+  - 08-sequence-limits
+  - 09-secant-slopes
+  - 10-area-rectangles
+  - 11-fitting-models
+  - 12-ready-for-calculus
+source: content/S24-precalculus/volume.yaml
+source_hash: "41500015"
+translator: agent
+reviewed_by: ""
