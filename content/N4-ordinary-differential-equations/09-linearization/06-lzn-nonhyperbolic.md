@@ -2,7 +2,7 @@
 title: When linearization fails
 ---
 
-The theorems of the last three sections need a hyperbolic equilibrium. This section shows that the hypothesis cannot be dropped. When the linearization has eigenvalues on the imaginary axis, the terms of higher order decide what happens, and one matrix $A$ is compatible with very different behaviours.
+The theorems of the last three sections need a hyperbolic equilibrium. This section shows that the hypothesis cannot be dropped. When the linearization has eigenvalues on the imaginary axis, the terms of higher order decide what happens, and one matrix $A$ is compatible with different behaviours.
 
 ## A center that is not a center
 
@@ -11,7 +11,7 @@ For each $\varepsilon \in \mathbb{R}$ the system
 $$ x' = -y + \varepsilon x (x^2 + y^2) , \qquad y' = x + \varepsilon y (x^2 + y^2) $$ {#eq:lzn-center-family}
 has at $\mathbf{0}$ the linearization $\mathbf{y}' = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} \mathbf{y}$, a center. In polar coordinates it reads $r' = \varepsilon r^3$, $\theta' = 1$, and the solution from the radius $r_0 > 0$ has
 $$ r(t) = \frac{r_0}{\sqrt{1 - 2 \varepsilon r_0^2 t}} . $$ {#eq:lzn-center-radius}
-So for $\varepsilon < 0$ every solution tends to $\mathbf{0}$ as $t \to \infty$, for $\varepsilon > 0$ every solution other than $\mathbf{0}$ tends to $\mathbf{0}$ as $t \to -\infty$ and is unbounded as $t$ increases, and for $\varepsilon = 0$ every orbit is a circle.
+So for $\varepsilon < 0$ every solution tends to $\mathbf{0}$ as $t \to \infty$. For $\varepsilon > 0$ every solution other than $\mathbf{0}$ tends to $\mathbf{0}$ as $t \to -\infty$ and is unbounded as $t$ increases, and for $\varepsilon = 0$ every orbit is a circle.
 :::
 
 ::: proof

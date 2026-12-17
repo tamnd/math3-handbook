@@ -1,0 +1,12 @@
+key: hartman1960
+type: article
+authors: [Philip Hartman]
+title: A lemma in the theory of structural stability of differential equations
+journal: Proceedings of the American Mathematical Society
+volume: 11
+number: 4
+year: 1960
+pages: 610-620
+doi: 10.1090/S0002-9939-1960-0121542-7
+open: true
+note: Proves that near a hyperbolic fixed point a map, and near a hyperbolic equilibrium a flow, is topologically conjugate to its linear part. The case of maps comes first, and the flows follow from it.

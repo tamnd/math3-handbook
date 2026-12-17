@@ -1,0 +1,12 @@
+key: kermack1927
+type: article
+authors: [W. O. Kermack, A. G. McKendrick]
+title: A contribution to the mathematical theory of epidemics
+journal: Proceedings of the Royal Society of London. Series A
+volume: 115
+number: 772
+year: 1927
+pages: 700-721
+doi: 10.1098/rspa.1927.0118
+open: true
+note: Introduces the model of susceptible, infected and removed people, with rates that may depend on the time since infection. For constant rates it proves the threshold theorem and the final size of an epidemic, and it compares the model with the deaths in the plague of Bombay in 1905-06.

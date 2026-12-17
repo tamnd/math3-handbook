@@ -4987,6 +4987,78 @@
   home: N4/08-sturm-liouville/06-strm-expansion
   prerequisites: [sturm-liouville-problem, orthonormal, compact-operator]
   mathlib: none
+# N4 Ordinary Differential Equations, Chapter 9
+- id: sir-model
+  term:
+    en: SIR model
+    vi: mô hình SIR
+  forms:
+    en: [SIR models]
+  home: N4/09-linearization/01-lzn-equilibria
+  prerequisites: [equilibrium-point, first-integral]
+  mathlib: none
+- id: linearization
+  term:
+    en: linearization
+    vi: tuyến tính hóa
+  forms:
+    en: [linearizations, linearized system]
+  home: N4/09-linearization/02-lzn-linearization
+  prerequisites: [equilibrium-point, jacobian-matrix, linear-system-constant-coefficients]
+  mathlib: none
+- id: hyperbolic-equilibrium
+  term:
+    en: hyperbolic equilibrium
+    vi: điểm cân bằng hyperbolic
+  forms:
+    en: [hyperbolic equilibria]
+  home: N4/09-linearization/04-lzn-hartman-grobman
+  prerequisites: [linearization, eigenvalue]
+  mathlib: none
+- id: topological-conjugacy-flow
+  term:
+    en: topological conjugacy
+    vi: liên hợp tô pô
+  forms:
+    en: [topological conjugacies, topologically conjugate]
+  home: N4/09-linearization/04-lzn-hartman-grobman
+  prerequisites: [ode-flow, homeomorphism]
+  mathlib: none
+- id: stable-set
+  term:
+    en: stable set
+    vi: tập ổn định
+  forms:
+    en: [stable sets, unstable set, unstable sets]
+  home: N4/09-linearization/05-lzn-stable-manifold
+  prerequisites: [ode-flow, equilibrium-point]
+  mathlib: none
+- id: stable-manifold
+  term:
+    en: stable manifold
+    vi: đa tạp ổn định
+  forms:
+    en: [stable manifolds, local stable manifold]
+  home: N4/09-linearization/05-lzn-stable-manifold
+  prerequisites: [stable-set, hyperbolic-equilibrium]
+  mathlib: none
+- id: unstable-manifold
+  term:
+    en: unstable manifold
+    vi: đa tạp không ổn định
+  forms:
+    en: [unstable manifolds]
+  home: N4/09-linearization/05-lzn-stable-manifold
+  prerequisites: [stable-manifold]
+  mathlib: none
+- id: hopf-bifurcation
+  term:
+    en: Hopf bifurcation
+    vi: rẽ nhánh Hopf
+  forms:
+    en: [Hopf bifurcations]
+  home: N4/09-linearization/07-lzn-bifurcations
+  prerequisites: [bifurcation, linearization]
 # N4 Chapter 10 Stability and Lyapunov functions
 - id: lyapunov-stable
   term:

@@ -7,7 +7,7 @@ The Hartman-Grobman theorem says that the points whose solutions tend to a hyper
 ## Stable sets
 
 ::: definition def:lzn-stable-set (Stable and unstable sets)
-Let $\mathbf{p}$ be an equilibrium of @eq:lzn-system. The **stable set** of $\mathbf{p}$ is the set $W^s(\mathbf{p})$ of the points $\boldsymbol{\xi} \in W$ whose solution exists for all $t \ge 0$ and satisfies $\varphi_t(\boldsymbol{\xi}) \to \mathbf{p}$ as $t \to \infty$. The **unstable set** $W^u(\mathbf{p})$ is defined in the same way with $t \le 0$ and $t \to -\infty$. For a neighbourhood $U$ of $\mathbf{p}$, the **local stable set** $W^s_U(\mathbf{p})$ is the set of the points $\boldsymbol{\xi} \in U$ with $\varphi_t(\boldsymbol{\xi}) \in U$ for all $t \ge 0$.
+Let $\mathbf{p}$ be an equilibrium of @eq:lzn-system. The **stable set** of $\mathbf{p}$ is the set $W^s(\mathbf{p})$ of the points $\boldsymbol{\xi} \in W$ whose solution exists for all $t \ge 0$ and satisfies $\varphi_t(\boldsymbol{\xi}) \to \mathbf{p}$ as $t \to \infty$. The **unstable set** $W^u(\mathbf{p})$ is defined in the same way with $t \le 0$ and $t \to -\infty$. For a neighbourhood $U$ of $\mathbf{p}$, the *local stable set* $W^s_U(\mathbf{p})$ is the set of the points $\boldsymbol{\xi} \in U$ with $\varphi_t(\boldsymbol{\xi}) \in U$ for all $t \ge 0$.
 :::
 
 Both sets are invariant: with $\boldsymbol{\xi}$ they contain its whole orbit. For the linear system $\mathbf{y}' = A\mathbf{y}$ with a hyperbolic $A$, the stable set of $\mathbf{0}$ is $E^s$ and the unstable set is $E^u$. For a sink, $W^s(\mathbf{p})$ is the basin of attraction, an open set by @thm:lzn-attracting. For a saddle it is thin. For @eq:lzn-quadratic-saddle it is the parabola $y = -x^2/3$, and the unstable set is the $y$-axis.
@@ -67,7 +67,7 @@ $$ |\psi(\xi)| \le \int_0^\infty e^{-\mu s} \eta(2|\xi|) \, 2|\xi| \, ds = \frac
 which is $o(|\xi|)$. This is 3.
 :::
 
-To get the local statement of @thm:lzn-stable-manifold for a planar saddle, write the system near $\mathbf{p}$ in the coordinates of the eigenvectors, so that it has the form @eq:lzn-planar-saddle with $g$ and $h$ of class $C^1$ and with zero derivative at $\mathbf{0}$. Then the Lipschitz constant of $g$ and $h$ on a small square $|\mathbf{z}| \le r$ is small. Replace $g$ by $g \circ \boldsymbol{\pi}$, where $\boldsymbol{\pi}$ is the radial projection onto the square, $\boldsymbol{\pi}(\mathbf{z}) = \mathbf{z}$ for $|\mathbf{z}| \le r$ and $\boldsymbol{\pi}(\mathbf{z}) = r\mathbf{z}/|\mathbf{z}|$ otherwise, and $h$ likewise. The projection has the Lipschitz constant $2$, so for small $r$ the new system satisfies the hypotheses of the proposition, and it agrees with the old one on the square. A solution that stays in the open square for $t \ge 0$ is a bounded solution of the new system, so it starts on the graph of $\psi$. Conversely, by 2 a solution that starts on the graph with $|\xi| < r/2$ stays in the square and tends to $\mathbf{0}$.
+To get the local statement of @thm:lzn-stable-manifold for a planar saddle, write the system near $\mathbf{p}$ in the coordinates of the eigenvectors, so that it has the form @eq:lzn-planar-saddle with $g$ and $h$ of class $C^1$. Their derivatives vanish at $\mathbf{0}$, so the Lipschitz constant of $g$ and $h$ on a small square $|\mathbf{z}| \le r$ is small. Replace $g$ by $g \circ \boldsymbol{\pi}$ and $h$ by $h \circ \boldsymbol{\pi}$. Here $\boldsymbol{\pi}$ is the radial projection onto the square: $\boldsymbol{\pi}(\mathbf{z}) = \mathbf{z}$ for $|\mathbf{z}| \le r$ and $\boldsymbol{\pi}(\mathbf{z}) = r\mathbf{z}/|\mathbf{z}|$ otherwise. The projection has the Lipschitz constant $2$, so for small $r$ the new system satisfies the hypotheses of the proposition, and it agrees with the old one on the square. A solution that stays in the open square for $t \ge 0$ is a bounded solution of the new system, so it starts on the graph of $\psi$. Conversely, by 2 a solution that starts on the graph with $|\xi| < r/2$ stays in the square and tends to $\mathbf{0}$.
 
 ## Stable manifolds as limits
 
@@ -126,7 +126,7 @@ Now $H' = -\frac14 y^2 \le 0$. The two branches of the unstable manifold spiral 
 The damped Duffing equation @eq:lzn-duffing in the box $[-2, 2] \times [-1.5, 1.5]$, computed with @alg:lzn-unstable-manifold. The stable manifold (solid accent) and the unstable manifold (dashed accent) of the saddle $\mathbf{0}$ touch the eigenvector lines (muted dashed) there. The unstable branches spiral into the sinks $(\pm 1, 0)$. The black orbits from the edges of the box end at one sink or the other, on either side of the stable manifold.
 :::
 
-In the competition example, the stable manifold of the saddle $(1, 1)$ is the curve in @fig:lzn-competition that separates the orbits ending at $(3, 0)$ from those ending at $(0, 2)$, and its unstable manifold consists of two orbits, one to each node.
+In the competition example, the stable manifold of the saddle $(1, 1)$ is the curve in @fig:lzn-competition that separates the orbits ending at $(3, 0)$ from those ending at $(0, 2)$. Its unstable manifold consists of two orbits, one to each node.
 
 ::: check chk:lzn-stable-manifold
 1. What are the stable and unstable sets of the origin for $x' = -x$, $y' = -2y$?

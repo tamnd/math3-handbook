@@ -29,7 +29,7 @@ the prey $x$ grows without predators, and the predators $y$ die out without prey
 ::: example ex:lzn-competition (Two competing species)
 Two species that compete for one resource follow
 $$ x' = x (3 - x - 2y) , \qquad y' = y (2 - x - y) . $$ {#eq:lzn-competition}
-Alone, $x$ grows logistically to $3$ and $y$ to $2$. Each species lowers the growth rate of the other. The equilibria solve $x = 0$ or $x + 2y = 3$, together with $y = 0$ or $x + y = 2$. This gives four points: $(0, 0)$, $(3, 0)$, $(0, 2)$, and the solution $(1, 1)$ of $x + 2y = 3$, $x + y = 2$.
+Without the other species, $x$ grows logistically to $3$ and $y$ to $2$. Each species lowers the growth rate of the other. The equilibria solve $x = 0$ or $x + 2y = 3$, together with $y = 0$ or $x + y = 2$. This gives four points: $(0, 0)$, $(3, 0)$, $(0, 2)$, and the solution $(1, 1)$ of $x + 2y = 3$, $x + y = 2$.
 :::
 
 @fig:lzn-competition shows the orbits in the closed quadrant, which is invariant, since the axes are. Almost every orbit ends at $(3, 0)$ or at $(0, 2)$, so one species dies out. Which one depends on the start. A curve through $(1, 1)$ separates the two outcomes, and orbits on it tend to $(1, 1)$. @sec:lzn-stable-manifold shows that this curve is the stable manifold of the saddle $(1, 1)$.
@@ -49,7 +49,7 @@ The equilibria of the planar system are the points with $I = 0$: if there are no
 $$ \frac{dI}{dS} = \frac{\beta S I - \gamma I}{-\beta S I} = -1 + \frac{\rho}{S} , $$
 so $I + S - \rho \ln S$ is a first integral for $S > 0$. With $\beta = 0.3$ and $\gamma = 0.1$, so $\rho = \frac13$, and the start $S = 0.99$, $I = 0.01$, the infected fraction has its peak where $S = \rho$, with the value
 $$ I_{\max} = 1 - \rho \ln 0.99 - \rho + \rho \ln \rho = 0.3038 . $$
-The epidemic ends on the line of equilibria at the value $S_\infty$ with $S_\infty - \rho \ln S_\infty = 1 - \rho \ln 0.99$, that is $S_\infty = 0.0588$. So about $94\%$ of the population is infected at some time.
+The epidemic ends on the line of equilibria at the value $S_\infty$ with $S_\infty - \rho \ln S_\infty = 1 - \rho \ln 0.99$, that is $S_\infty = 0.0588$. So about $94\%$ of the population is infected at some time. @fig:lzn-sir shows this solution and some others.
 :::
 
 ::: figure fig:lzn-sir {fig=n4-lzn-sir width=1.0}

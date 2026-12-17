@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="235.67pt" height="118.87pt" viewBox="0 0 235.67 118.87">
-<!-- figure n4-lzn-graph-transform from figs/N4/n4-lzn-graph-transform.py, function graph_transform; no label -->
-<metadata id="m3-figure">{"name": "n4-lzn-graph-transform", "source": "figs/N4/n4-lzn-graph-transform.py", "function": "graph_transform", "labels": [], "sha256": "817e30aff5f9f6c68845dd1b9326ea876a56d1fa8c6fc3eac05773a2b5b9e2f8", "alt": "A horizontal axis from -2 to 2. Five muted curves open downward from the origin, the first the axis itself, each lower than the one before, marked Gamma 0 to Gamma 4 at the right. An accent parabola lies just below the last of them."}</metadata>
+<!-- figure n4-lzn-graph-transform from figs/N4/n4-lzn-graph-transform.py, function graph_transform; fig:lzn-graph-transform -->
+<metadata id="m3-figure">{"name": "n4-lzn-graph-transform", "source": "figs/N4/n4-lzn-graph-transform.py", "function": "graph_transform", "labels": ["fig:lzn-graph-transform"], "sha256": "fe4a52a8f40280e0d48b7b0f4e9f7708a5cf5ed7b6587a306d49ae9f221ff796", "alt": "A horizontal axis from -2 to 2. The black axis is the first of five curves through the origin; the other four are muted and open downward, each lower than the one before. The first three are marked Gamma 0 to Gamma 2. An accent parabola marked W s lies just below the last of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

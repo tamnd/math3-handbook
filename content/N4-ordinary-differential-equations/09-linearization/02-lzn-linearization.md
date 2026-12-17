@@ -54,7 +54,7 @@ So, to first order, the flow near $\mathbf{p}$ is the flow of the linearization.
 The damped pendulum @eq:lzn-pendulum with $c = \frac12$ near the saddle $(\pi, 0)$, in the coordinates $(x_1 - \pi, x_2)$, in windows of half-width $3$, $0.6$ and $0.1$. The accent curves are the orbits that tend to the saddle (solid) and that leave it (dashed). The muted dashed lines are the eigenvector lines of the linearization. In the smallest window the two pictures cannot be told apart.
 :::
 
-The proposition is a statement for one $t$ at a time. The error $o(|\mathbf{y}|)$ depends on $t$, and for a saddle it grows with $t$, since $e^{tA}$ itself grows. So the proposition alone does not say where a solution goes as $t \to \infty$. For that we need estimates that hold for all $t \ge 0$ at once. The next section gives them when all eigenvalues of $A$ have negative real part.
+The proposition is a statement for one $t$ at a time. The error $o(|\mathbf{y}|)$ depends on $t$, and for a saddle it grows with $t$, since $e^{tA}$ itself grows. So the proposition does not by itself say where a solution goes as $t \to \infty$. For that we need estimates that hold for all $t \ge 0$ at once. The next section gives them when all eigenvalues of $A$ have negative real part.
 
 ::: check chk:lzn-linearization
 1. Find the linearization of $x' = \sin x + y$, $y' = x y - y$ at the origin.
