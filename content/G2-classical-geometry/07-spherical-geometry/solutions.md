@@ -103,7 +103,7 @@ Both reflections fix $u$ and map the plane $P$ orthogonal to $u$ to itself. In $
 :::
 
 ::: hint exr:sph-solve-sas
-Find $a$ by @thm:sph-law-cosines, and then $B$ and $C$ by the same law solved for $\cos B$ and $\cos C$. The second triangle has $a = 50.58^\circ$, $B = 59.18^\circ$, $C = 102.42^\circ$ and the area $0.5516$. Arcsin would give $C = 77.58^\circ$, since $C$ and $\pi - C$ have the same sine.
+Find $a$ by @thm:sph-law-cosines. Then solve the same law for $\cos B$ and $\cos C$, and find $B$ and $C$ by arccos. The triangle has $a = 50.58^\circ$, $B = 59.18^\circ$, $C = 102.42^\circ$ and the area $0.5516$. The law of sines gives only $\sin C$, and arcsin gives $C = 77.58^\circ$, since $C$ and $\pi - C$ have the same sine. The true angle $C$ is obtuse.
 :::
 
 ::: hint exr:sph-girard-invention

@@ -27,7 +27,7 @@ For a prime $p$ this gives the plane over $\mathbb{F}_p$ of order $p$. The integ
 ## Counting
 
 ::: proposition prop:hax-finite-affine-counts (Counts in a finite affine plane)
-In a finite affine plane there is a number $n \ge 2$, the [order of an affine plane]{.idx sub="order"}, such that:
+In a finite affine plane there is a number $n \ge 2$, the [order]{.idx key="finite affine plane!order"} of the plane, such that:
 
 1. each line has $n$ points;
 2. each point lies on $n + 1$ lines;

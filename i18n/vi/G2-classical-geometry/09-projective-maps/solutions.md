@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G2-classical-geometry/09-projective-maps/solutions.md
-source_hash: "ceecb972"
+source_hash: "116bdb40"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ Ba điểm là lớp của các vectơ riêng $u$, $v$, $w$, và $u$, $v$ độc
 :::
 
 ::: solution exr:pmap-pappus
-Với $A = [0 : a_2 : a_3]$ mà $a_3 \ne 0$, lấy $A_\varepsilon = [\varepsilon a_2^2/a_3 : a_2 : a_3]$, và với $B = [b_1 : b_2 : 0]$ mà $b_1 \ne 0$, lấy $B_\varepsilon = [b_1 : b_2 : \varepsilon b_2^2/b_1]$. Làm tương tự với các điểm khác. Chúng nằm trên $xz = \varepsilon y^2$, mà ma trận có định thức $\varepsilon/4 \ne 0$, và với $\varepsilon$ nhỏ chúng phân biệt. Theo @thm:pmap-pascal, $\det(X_\varepsilon, Y_\varepsilon, Z_\varepsilon) = 0$, trong đó $X_\varepsilon = (A_\varepsilon \times B_\varepsilon) \times (D_\varepsilon \times E_\varepsilon)$, và tương tự. Các vectơ này là đa thức theo $\varepsilon$. Tại $\varepsilon = 0$, chúng là các vectơ của $X = AB \cap DE$, $Y$, $Z$, và các vectơ này khác không vì các cạnh đối nhau là các đường thẳng phân biệt. Vậy $\det(X, Y, Z) = 0$. Đây là @thm:rpp-pappus với $a = (A, C, E)$ và $b = (D, F, B)$.
+Với $A = [0 : a_2 : a_3]$ mà $a_3 \ne 0$, lấy $A_\varepsilon = [\varepsilon a_2^2/a_3 : a_2 : a_3]$, và với $B = [b_1 : b_2 : 0]$ mà $b_1 \ne 0$, lấy $B_\varepsilon = [b_1 : b_2 : \varepsilon b_2^2/b_1]$. Làm tương tự với các điểm khác. Chúng nằm trên $xz = \varepsilon y^2$, mà ma trận có định thức $\varepsilon/4 \ne 0$, và với $\varepsilon$ nhỏ chúng phân biệt. Theo @thm:pmap-pascal, $\det(X_\varepsilon, Y_\varepsilon, Z_\varepsilon) = 0$, trong đó $X_\varepsilon = (A_\varepsilon \times B_\varepsilon) \times (D_\varepsilon \times E_\varepsilon)$, và tương tự. Các vectơ này là đa thức theo $\varepsilon$. Tại $\varepsilon = 0$, chúng là các vectơ của $X = AB \cap DE$, $Y$, $Z$, và các vectơ này khác không vì các cạnh đối nhau là các đường thẳng phân biệt. Vậy $\det(X, Y, Z) = 0$. Đây là @thm:rpp-pappus với $A_1, A_2, A_3 = A, C, E$ và $B_1, B_2, B_3 = D, F, B$, vì khi đó $X = C_{13}$, $Y = C_{23}$ và $Z = C_{12}$.
 :::
 
 ::: solution exr:pmap-conjugation

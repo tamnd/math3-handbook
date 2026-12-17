@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G2-classical-geometry/07-spherical-geometry/solutions.md
-source_hash: "bb9c9e2a"
+source_hash: "8e39c608"
 translator: agent
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ Cả hai phép đối xứng đều giữ cố định $u$ và biến mặt ph�
 :::
 
 ::: hint exr:sph-solve-sas
-Tìm $a$ bằng @thm:sph-law-cosines, rồi tìm $B$ và $C$ bằng cùng định lý đó giải theo $\cos B$ và $\cos C$. Tam giác thứ hai có $a = 50.58^\circ$, $B = 59.18^\circ$, $C = 102.42^\circ$ và diện tích $0.5516$. Arcsin sẽ cho $C = 77.58^\circ$, vì $C$ và $\pi - C$ có cùng giá trị sin.
+Tìm $a$ bằng @thm:sph-law-cosines. Sau đó giải cùng định lý đó theo $\cos B$ và $\cos C$, rồi tìm $B$ và $C$ bằng arccos. Tam giác có $a = 50.58^\circ$, $B = 59.18^\circ$, $C = 102.42^\circ$ và diện tích $0.5516$. Định lý sin chỉ cho $\sin C$, và arcsin cho $C = 77.58^\circ$, vì $C$ và $\pi - C$ có cùng giá trị sin. Góc $C$ thật là góc tù.
 :::
 
 ::: hint exr:sph-girard-invention

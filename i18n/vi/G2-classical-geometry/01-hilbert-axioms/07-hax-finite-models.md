@@ -1,7 +1,7 @@
 ---
 title: Mặt phẳng afin hữu hạn
 source: content/G2-classical-geometry/01-hilbert-axioms/07-hax-finite-models.md
-source_hash: "2addfb02"
+source_hash: "a9c0a16b"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Với một số nguyên tố $p$, điều này cho mặt phẳng trên $\mathbb
 ## Đếm
 
 ::: proposition prop:hax-finite-affine-counts (Các số đếm trong một mặt phẳng afin hữu hạn)
-Trong một mặt phẳng afin hữu hạn, có một số $n \ge 2$, gọi là [cấp của một mặt phẳng afin]{.idx sub="cấp"}, sao cho:
+Trong một mặt phẳng afin hữu hạn, có một số $n \ge 2$, gọi là [cấp]{.idx key="mặt phẳng afin hữu hạn!cấp"} của mặt phẳng, sao cho:
 
 1. mỗi đường thẳng có $n$ điểm;
 2. mỗi điểm nằm trên $n + 1$ đường thẳng;
