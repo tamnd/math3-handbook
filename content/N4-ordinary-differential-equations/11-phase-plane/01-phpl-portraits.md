@@ -51,15 +51,15 @@ The Go package `phase` of this volume has the method as `Portrait`. Step 3 is th
 pts := [][2]float64{p}
 y := []float64{p[0], p[1]}
 for k := 0; k < n; k++ {
-	v := f(0, y)
-	if math.Hypot(v[0], v[1]) < eps {
-		break // near an equilibrium
-	}
-	y = rk.RK4(f, 0, y, h)
-	if !b.Contains(y) {
-		break // left the frame
-	}
-	pts = append(pts, [2]float64{y[0], y[1]})
+    v := f(0, y)
+    if math.Hypot(v[0], v[1]) < eps {
+        break // near an equilibrium
+    }
+    y = rk.RK4(f, 0, y, h)
+    if !b.Contains(y) {
+        break // left the frame
+    }
+    pts = append(pts, [2]float64{y[0], y[1]})
 }
 return pts
 ```

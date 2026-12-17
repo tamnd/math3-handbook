@@ -45,7 +45,7 @@ $$ \oint_\gamma \omega - \sum_{j=1}^k \oint_{\partial D_j} \omega = \iint_D 0 \,
 with all curves run counterclockwise. Divide by $2\pi$ and use @eq:phpl-index-integral.
 :::
 
-The result needs $\mathbf{f}$ of class $C^2$ only because of Green's theorem. It holds for continuous fields with isolated zeros, with a proof from @thm:phpl-index-homotopy alone, but that proof needs more topology of the plane than we have.
+The result needs $\mathbf{f}$ of class $C^2$ only because of Green's theorem. It holds for continuous fields with isolated zeros, with a proof that uses only @thm:phpl-index-homotopy, but that proof needs more topology of the plane than we have.
 
 ::: example ex:phpl-index-sum (Three equilibria inside a circle)
 The damped Duffing system @eq:phpl-duffing has the saddle $(0, 0)$ with the index $-1$ and the foci $(\pm 1, 0)$ with the index $+1$. By @thm:phpl-index-sum the circle of radius $2$ about the origin has the index $1 + 1 - 1 = 1$, and the function `Index` returns $1$ for it with $256$ points. On the other hand $\mathbf{f}$ behaves like $(y, -x^3)$ for large $(x, y)$, and on a large circle this field turns once, in agreement. @fig:phpl-index-sum shows the field on the circle and on three small circles.
