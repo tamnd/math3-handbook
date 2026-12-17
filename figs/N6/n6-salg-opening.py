@@ -26,7 +26,7 @@ assert all(s | t in FAMILY for s in FAMILY for t in FAMILY)
 POS = {"": (0, 0), "A": (-1.2, 1), "B": (0, 1), "C": (1.2, 1), "AB": (-1.2, 2), "AC": (0, 2), "BC": (1.2, 2),
        "ABC": (0, 3)}
 NAME = {"": r"\emptyset", "A": "A", "B": "B", "C": "C", "AB": r"A \cup B", "AC": r"A \cup C",
-        "BC": r"B \cup C", "ABC": r"\Omega"}
+        "BC": r"B \cup C", "ABC": r"X"}
 EDGES = [(s, t) for s in POS for t in POS if len(t) == len(s) + 1 and set(s) <= set(t)]
 assert len(EDGES) == 12
 DOTS = {1: (0.0, 0.6), 2: (0.5, 1.0), 3: (0.3, 0.1), 4: (1.3, 0.8), 5: (1.6, 0.2), 6: (2.4, 1.0), 7: (2.9, 0.5),
@@ -47,7 +47,7 @@ def opening(a, b):
         a.label(((x0 + x1) / 2, y1), name, pos="above", color="accent")
     for k, p in DOTS.items():
         a.point(p, str(k), pos="right", size="footnotesize")
-    a.caption = r"$\Omega$ in three cells"
+    a.caption = r"$X$ in three cells"
     for s, t in EDGES:
         b.segment(POS[s], POS[t], color="muted", width=0.5)
     for key, p in POS.items():

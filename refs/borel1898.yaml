@@ -1,0 +1,10 @@
+key: borel1898
+type: book
+authors: [Émile Borel]
+title: Leçons sur la théorie des fonctions
+publisher: Gauthier-Villars
+address: Paris
+year: 1898
+url: https://archive.org/details/leconstheoriefon00borerich
+open: true
+note: In French. Borel gives a measure to the sets obtained from intervals by countable unions of disjoint sets and by differences of a set and a subset, asks that it be countably additive, and proves that a countable set has measure zero.

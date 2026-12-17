@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="222.95pt" height="129.07pt" viewBox="0 0 222.95 129.07">
-<!-- figure n6-salg-weights from figs/N6/n6-salg-weights.py, function weights; no label -->
-<metadata id="m3-figure">{"name": "n6-salg-weights", "source": "figs/N6/n6-salg-weights.py", "function": "weights", "labels": [], "sha256": "6302920729cec40456d4e8e2febfbf82d0eec68f846b79abc5a993b0fe4acb4c", "alt": "Five points a to e on a line, each with a vertical stem: heights 0.10, 0.30, 0.15, 0.25 and 0.20. The stems over b and d are coloured, and a note says that the measure of {b, d} is 0.55."}</metadata>
+<!-- figure n6-salg-weights from figs/N6/n6-salg-weights.py, function weights; fig:salg-weights -->
+<metadata id="m3-figure">{"name": "n6-salg-weights", "source": "figs/N6/n6-salg-weights.py", "function": "weights", "labels": ["fig:salg-weights"], "sha256": "6302920729cec40456d4e8e2febfbf82d0eec68f846b79abc5a993b0fe4acb4c", "alt": "Five points a to e on a line, each with a vertical stem: heights 0.10, 0.30, 0.15, 0.25 and 0.20. The stems over b and d are coloured, and a note says that the measure of {b, d} is 0.55."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

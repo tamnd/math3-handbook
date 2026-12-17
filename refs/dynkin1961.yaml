@@ -1,0 +1,9 @@
+key: dynkin1961
+type: book
+authors: [Eugene B. Dynkin]
+title: Theory of Markov Processes
+publisher: Pergamon Press
+address: Oxford
+year: 1961
+open: false
+note: Translated from the Russian book of 1959. Dynkin uses the classes now called π-systems and Dynkin systems, and the theorem that joins them, to prove that measures agree.

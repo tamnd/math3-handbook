@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.97pt" height="109.35pt" viewBox="0 0 356.97 109.35">
-<!-- figure n6-salg-pi-lambda from figs/N6/n6-salg-pi-lambda.py, function pi_lambda; no label -->
-<metadata id="m3-figure">{"name": "n6-salg-pi-lambda", "source": "figs/N6/n6-salg-pi-lambda.py", "function": "pi_lambda", "labels": [], "sha256": "9efbba57822b35d8f6b2d6c561ce3aba804f4dd58e242391f4c4c95f2a529986", "alt": "Three nested rounded boxes. The smallest is the pi-system P, inside the box d(P) = sigma(P), inside a large box D, any Dynkin system that contains P. Two notes on the right describe the two steps that show that d(P) is closed under intersections."}</metadata>
+<!-- figure n6-salg-pi-lambda from figs/N6/n6-salg-pi-lambda.py, function pi_lambda; fig:salg-pi-lambda -->
+<metadata id="m3-figure">{"name": "n6-salg-pi-lambda", "source": "figs/N6/n6-salg-pi-lambda.py", "function": "pi_lambda", "labels": ["fig:salg-pi-lambda"], "sha256": "9efbba57822b35d8f6b2d6c561ce3aba804f4dd58e242391f4c4c95f2a529986", "alt": "Three nested rounded boxes. The smallest is the pi-system P, inside the box d(P) = sigma(P), inside a large box D, any Dynkin system that contains P. Two notes on the right describe the two steps that show that d(P) is closed under intersections."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

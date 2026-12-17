@@ -1,6 +1,6 @@
 """N6, Chapter 2, fig:salg-completion. What the completion of a measure adds.
 
-A measure space drawn as a rectangle Omega. The set A is measurable. The set Z is measurable with mu(Z) = 0, drawn as
+A measure space drawn as a rectangle X. The set A is measurable. The set Z is measurable with mu(Z) = 0, drawn as
 a thin curve. A subset N of Z need not be measurable. The completion adds every set A u N with A measurable and N
 inside a null set, and gives it the measure mu(A).
 
@@ -29,7 +29,7 @@ ALT = ("A rectangle with a shaded blob A inside. A thin wavy curve Z runs across
 @figure("n6-salg-completion", size=(FULL * 0.7, 2.1), aspect="equal", alt=ALT)
 def completion(c):
     c.polygon([(0, 0), (4.6, 0), (4.6, 2.8), (0, 2.8)], color="ink", width=0.6)
-    c.label((0.05, 2.75), r"\Omega", pos="below right", size="small")
+    c.label((0.05, 2.75), r"X", pos="below right", size="small")
     c.region(A, color="accent", k=0.8, edge="accent", width=0.6)
     c.label((1.75, 0.8), "A", pos="center", size="small", color="accent")
     c.path(Z, color="ink", width=0.7)

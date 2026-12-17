@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.21pt" height="147.91pt" viewBox="0 0 343.21 147.91">
-<!-- figure n6-salg-uniqueness from figs/N6/n6-salg-uniqueness.py, function uniqueness; no label -->
-<metadata id="m3-figure">{"name": "n6-salg-uniqueness", "source": "figs/N6/n6-salg-uniqueness.py", "function": "uniqueness", "labels": [], "sha256": "370e90c97b57b32150f4e31d82d2659ae5ee9bedbc5f3d618c6e2914b7ec0eaf", "alt": "Left: three arrows pointing to the left, ending at x1, x2 and x3, the half-lines. Right: the graph of an increasing function from 0 to 1 with a jump at 0.5; a bracket at the right shows the rise of the graph from a to b, the measure of the interval (a, b]."}</metadata>
+<!-- figure n6-salg-uniqueness from figs/N6/n6-salg-uniqueness.py, function uniqueness; fig:salg-uniqueness -->
+<metadata id="m3-figure">{"name": "n6-salg-uniqueness", "source": "figs/N6/n6-salg-uniqueness.py", "function": "uniqueness", "labels": ["fig:salg-uniqueness"], "sha256": "370e90c97b57b32150f4e31d82d2659ae5ee9bedbc5f3d618c6e2914b7ec0eaf", "alt": "Left: three arrows pointing to the left, ending at x1, x2 and x3, the half-lines. Right: the graph of an increasing function from 0 to 1 with a jump at 0.5; a bracket at the right shows the rise of the graph from a to b, the measure of the interval (a, b]."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

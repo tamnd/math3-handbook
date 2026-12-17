@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.14pt" height="175.94pt" viewBox="0 0 334.14 175.94">
-<!-- figure n6-salg-generated from figs/N6/n6-salg-generated.py, function generated; no label -->
-<metadata id="m3-figure">{"name": "n6-salg-generated", "source": "figs/N6/n6-salg-generated.py", "function": "generated", "labels": [], "sha256": "1796bbdf3d2b585f83289c409345d44b6b89c3071500aa8fcc89df9678f87d49", "alt": "A large rounded box labelled Borel sets. Inside it two overlapping boxes, G-delta sets on the left and F-sigma sets on the right. In the overlap a small box holds the open sets, such as (0, 1), and the closed sets, such as [0, 1]. The irrationals sit in the G-delta box only, the rationals in the F-sigma box only, and the outer box names countable unions of G-delta sets and countable intersections of F-sigma sets."}</metadata>
+<!-- figure n6-salg-generated from figs/N6/n6-salg-generated.py, function generated; fig:salg-generated -->
+<metadata id="m3-figure">{"name": "n6-salg-generated", "source": "figs/N6/n6-salg-generated.py", "function": "generated", "labels": ["fig:salg-generated"], "sha256": "1796bbdf3d2b585f83289c409345d44b6b89c3071500aa8fcc89df9678f87d49", "alt": "A large rounded box labelled Borel sets. Inside it two overlapping boxes, G-delta sets on the left and F-sigma sets on the right. In the overlap a small box holds the open sets, such as (0, 1), and the closed sets, such as [0, 1]. The irrationals sit in the G-delta box only, the rationals in the F-sigma box only, and the outer box names countable unions of G-delta sets and countable intersections of F-sigma sets."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
