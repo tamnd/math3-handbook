@@ -14,7 +14,7 @@ Câu hỏi của @ex:tgt-height và @prop:tgt-cube-root, liệu một tập có 
 
 ## Đi tiếp từ đây
 
-Chương 3 phân loại các ánh xạ trơn theo hạng của vi phân: phép dìm, phép ngập và phép nhúng. Nó chứng minh định lý hạng hằng từ định lý hàm ngược của @sec:tgt-inverse, và tìm các đa tạp con dưới dạng tập mức. Chương 4 chứng minh định lý Sard: tập các giá trị tới hạn của một ánh xạ trơn có độ đo không. Chương 5 lấy một vectơ tiếp xúc tại mỗi điểm, tức là một lát cắt của phân thớ tiếp xúc, và lấy tích phân nó để được một luồng. Chương 6 định nghĩa phân thớ vectơ tổng quát, với $TM$ và $T^*M$ là các ví dụ đầu tiên. Các Chương 7 và 8 dựng tenxơ và dạng vi phân từ không gian đối tiếp xúc, và đối vectơ $df$ trở thành dạng vi phân đầu tiên. Chương 10 cho thấy $d\theta$ trên đường tròn không phải là $df$ với bất kỳ hàm trơn $f$ nào.
+Chương 3 phân loại các ánh xạ trơn theo hạng của vi phân: phép dìm, phép ngập và phép nhúng. Nó chứng minh định lý hạng hằng từ định lý hàm ngược của @sec:tgt-inverse, và tìm các đa tạp con dưới dạng tập mức. Chương 4 chứng minh định lý Sard: tập các giá trị tới hạn của một ánh xạ trơn có độ đo không. Chương 5 lấy một vectơ tiếp xúc tại mỗi điểm, tức là một lát cắt của phân thớ tiếp xúc, và lấy tích phân nó để được một dòng. Chương 6 định nghĩa phân thớ vectơ tổng quát, với $TM$ và $T^*M$ là các ví dụ đầu tiên. Các Chương 7 và 8 dựng tenxơ và dạng vi phân từ không gian đối tiếp xúc, và đối vectơ $df$ trở thành dạng vi phân đầu tiên. Chương 10 cho thấy $d\theta$ trên đường tròn không phải là $df$ với bất kỳ hàm trơn $f$ nào.
 
 ## Sách khác
 

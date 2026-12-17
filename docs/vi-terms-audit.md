@@ -409,7 +409,6 @@ G4 Chapter 2 chose these words. They are not registry concepts.
 | plumbing (to plumb) | dán ống |
 | germ (of functions) | mầm hàm |
 | rulings (of a cylinder) | đường sinh |
-| flow (of a vector field) | luồng |
 | central difference | sai phân trung tâm |
 | Leibniz rule, product rule | quy tắc Leibniz, quy tắc tích |
 | Hadamard's lemma | bổ đề Hadamard |
