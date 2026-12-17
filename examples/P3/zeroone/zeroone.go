@@ -103,15 +103,24 @@ func LongestRunLaw(n int) []float64 {
 		c := NoRunProb(n, m+1) // P(L_n <= m)
 		p[m] = c - prev
 		prev = c
+		if c == 1 {
+			break // the rest of the law is 0
+		}
 	}
 	return p
 }
 
 // MeanLongestRun is the exact mean of L_n, the sum of P(L_n >= m) over m >= 1.
+// The terms fall fast once m passes log2 n, so the sum stops when they are
+// below 1e-17.
 func MeanLongestRun(n int) float64 {
 	s := 0.0
 	for m := 1; m <= n; m++ {
-		s += 1 - NoRunProb(n, m)
+		t := 1 - NoRunProb(n, m)
+		s += t
+		if t < 1e-17 && m > 1 {
+			break
+		}
 	}
 	return s
 }

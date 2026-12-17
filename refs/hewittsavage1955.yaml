@@ -1,0 +1,12 @@
+key: hewittsavage1955
+type: article
+authors: [Edwin Hewitt, Leonard J. Savage]
+title: Symmetric measures on Cartesian products
+journal: Transactions of the American Mathematical Society
+volume: 80
+number: 2
+pages: 470-501
+year: 1955
+doi: 10.1090/S0002-9947-1955-0076206-8
+open: true
+note: Studies the probabilities on a countable product that do not change under finite permutations of the coordinates. Proves de Finetti's theorem in general and the 0-1 law for symmetric events of an independent identically distributed sequence.
