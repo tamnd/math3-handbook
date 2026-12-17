@@ -1,7 +1,7 @@
 ---
 title: Chuẩn ma trận
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/03-cond-matrix-norms.md
-source_hash: ""
+source_hash: "dcca349f"
 translator: agent
 reviewed_by: ""
 ---

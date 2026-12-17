@@ -1,7 +1,7 @@
 ---
 title: Tính điều kiện theo thành phần
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/06-cond-componentwise.md
-source_hash: ""
+source_hash: "ee27f391"
 translator: agent
 reviewed_by: ""
 ---

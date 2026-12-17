@@ -4,6 +4,6 @@ concepts: [p-norm, dual-norm, absolute-norm, monotone-norm, consistent-matrix-no
 figures: [c3-cond-opening, c3-cond-unit-balls, c3-cond-ellipse, c3-cond-schatten, c3-cond-perturbation, c3-cond-distance, c3-cond-scaling, c3-cond-hilbert, c3-cond-vandermonde]
 sources: [higham2002, golubvanloan2013, hornjohnson2013, vonneumanngoldstine1947, turing1948, bauerstoerwitzgall1961, bauer1963, kahan1966, skeel1979, fan1951, gautschi1974, beckermann2000]
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/chapter.yaml
-source_hash: ""
+source_hash: "32202485"
 translator: agent
 reviewed_by: ""

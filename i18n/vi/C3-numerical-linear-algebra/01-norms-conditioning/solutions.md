@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/solutions.md
-source_hash: ""
+source_hash: "1f8b510e"
 translator: agent
 reviewed_by: ""
 ---

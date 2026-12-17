@@ -1,7 +1,7 @@
 ---
 title: Chuẩn vectơ
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/02-cond-vector-norms.md
-source_hash: ""
+source_hash: "b162cb41"
 translator: agent
 reviewed_by: ""
 ---

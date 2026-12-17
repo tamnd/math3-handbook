@@ -1033,85 +1033,109 @@
 - id: p-norm
   term:
     en: p-norm
+    vi: chuẩn p
   forms:
     en: [$p$-norm, p-norms, $p$-norms]
+    vi: [chuẩn $p$, các chuẩn $p$]
   home: C3/01-norms-conditioning/02-cond-vector-norms
   prerequisites: [norm, max-norm, one-norm]
 - id: dual-norm
   term:
     en: dual norm
+    vi: chuẩn đối ngẫu
   forms:
     en: [dual norms, dual vector, dual vectors]
+    vi: [các chuẩn đối ngẫu, vectơ đối ngẫu, các vectơ đối ngẫu]
   home: C3/01-norms-conditioning/02-cond-vector-norms
   prerequisites: [norm]
 - id: absolute-norm
   term:
     en: absolute norm
+    vi: chuẩn tuyệt đối
   forms:
     en: [absolute norms, absolute]
+    vi: [các chuẩn tuyệt đối, tuyệt đối]
   home: C3/01-norms-conditioning/02-cond-vector-norms
   prerequisites: [norm, absolute-value]
 - id: monotone-norm
   term:
     en: monotone norm
+    vi: chuẩn đơn điệu
   forms:
     en: [monotone norms, monotone]
+    vi: [các chuẩn đơn điệu, đơn điệu]
   home: C3/01-norms-conditioning/02-cond-vector-norms
   prerequisites: [norm]
 - id: consistent-matrix-norm
   term:
     en: consistent
+    vi: tương thích
   forms:
     en: [consistent norm, consistent norms, consistent matrix norm]
+    vi: [chuẩn tương thích, các chuẩn tương thích, chuẩn ma trận tương thích]
   home: C3/01-norms-conditioning/03-cond-matrix-norms
   prerequisites: [norm, operator-norm]
 - id: unitarily-invariant-norm
   term:
     en: unitarily invariant
+    vi: bất biến unita
   forms:
     en: [unitarily invariant norm, unitarily invariant norms]
+    vi: [chuẩn bất biến unita, các chuẩn bất biến unita]
   home: C3/01-norms-conditioning/03-cond-matrix-norms
   prerequisites: [norm, unitary-operator]
 - id: schatten-norm
   term:
     en: Schatten p-norm
+    vi: chuẩn Schatten p
   forms:
     en: [Schatten $p$-norm, Schatten norm, Schatten norms]
+    vi: [chuẩn Schatten $p$, chuẩn Schatten, các chuẩn Schatten]
   home: C3/01-norms-conditioning/03-cond-matrix-norms
   prerequisites: [singular-value, p-norm]
 - id: ky-fan-norm
   term:
     en: Ky Fan k-norm
+    vi: chuẩn Ky Fan k
   forms:
     en: [Ky Fan $k$-norm, Ky Fan norm, Ky Fan norms]
+    vi: [chuẩn Ky Fan $k$, chuẩn Ky Fan, các chuẩn Ky Fan]
   home: C3/01-norms-conditioning/03-cond-matrix-norms
   prerequisites: [singular-value]
 - id: distance-to-singularity
   term:
     en: distance to singularity
+    vi: khoảng cách tới tập ma trận suy biến
   forms:
     en: [distance to the singular matrices]
+    vi: [khoảng cách tới các ma trận suy biến]
   home: C3/01-norms-conditioning/05-cond-distance
   prerequisites: [condition-number, operator-norm]
 - id: componentwise-condition-number
   term:
     en: componentwise condition number
+    vi: số điều kiện theo thành phần
   forms:
     en: [componentwise condition numbers]
+    vi: [các số điều kiện theo thành phần]
   home: C3/01-norms-conditioning/06-cond-componentwise
   prerequisites: [relative-condition-number, condition-number]
 - id: skeel-condition-number
   term:
     en: Skeel's condition number
+    vi: số điều kiện Skeel
   forms:
     en: [Skeel condition number]
+    vi: [số Skeel]
   home: C3/01-norms-conditioning/06-cond-componentwise
   prerequisites: [componentwise-condition-number]
 - id: equilibration
   term:
     en: equilibration
+    vi: cân bằng hóa
   forms:
     en: [row equilibration, equilibrated]
+    vi: [cân bằng hóa hàng, đã cân bằng hóa]
   home: C3/01-norms-conditioning/06-cond-componentwise
   prerequisites: [skeel-condition-number]
 

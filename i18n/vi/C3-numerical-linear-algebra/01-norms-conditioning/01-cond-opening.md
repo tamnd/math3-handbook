@@ -1,7 +1,7 @@
 ---
 title: Vì sao cần tính điều kiện
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/01-cond-opening.md
-source_hash: ""
+source_hash: "013da71c"
 translator: agent
 reviewed_by: ""
 ---

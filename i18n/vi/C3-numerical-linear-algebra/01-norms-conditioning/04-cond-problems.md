@@ -1,7 +1,7 @@
 ---
 title: Tính điều kiện của một bài toán
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/04-cond-problems.md
-source_hash: ""
+source_hash: "9a7352a8"
 translator: agent
 reviewed_by: ""
 ---
