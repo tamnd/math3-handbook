@@ -1,6 +1,6 @@
 """G2, Chapter 6, fig:cnq-focus-directrix. The conic |PF| = e d(P, l) for e = 1/2, 1 and 2.
 
-The directrix l is the line x = 0 and the focus is F = (1, 0). Then (x - 1)^2 + y^2 = e^2 x^2, the conic with
+The directrix d is the line x = 0 and the focus is F = (1, 0). Then (x - 1)^2 + y^2 = e^2 x^2, the conic with
 coefficients (1 - e^2, 0, 1, -1, 0, 1). For each e the program marks a point P of the conic and its foot D on l, and
 checks |PF| = e |PD|.
 """
@@ -27,7 +27,7 @@ def point(e, x):
     return P
 
 
-ALT = ("Three panels, each with a vertical line l, a focus F to its right and a curve. A point P on the curve is "
+ALT = ("Three panels, each with a vertical line d, a focus F to its right and a curve. A point P on the curve is "
        "joined to F and to its foot D on l. Left, ratio 1/2: a closed oval around F. Middle, ratio 1: an open "
        "curve around F. Right, ratio 2: a curve with two branches, one around F and one on the other side of l.")
 
@@ -37,7 +37,7 @@ def focus_directrix(*cvs):
     for cv, (e, name, x) in zip(cvs, CASES):
         cv.view(*BOX)
         cv.segment((0, BOX[2]), (0, BOX[3]), color="muted", width=style.VECTOR)
-        cv.label((0, BOX[2] + 0.2), r"\ell", pos="left")
+        cv.label((0, BOX[2] + 0.2), r"d", pos="left")
         for piece in trace(conic(e), BOX):
             cv.curve(piece)
         P = point(e, x)

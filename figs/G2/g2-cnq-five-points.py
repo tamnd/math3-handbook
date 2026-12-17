@@ -2,7 +2,8 @@
 
 The points (0, 0), (3, 1), (1, 3), (-1, 2) and (2, -1), no three on a line, give the 5 by 6 matrix with rows
 (x^2, 2xy, y^2, 2x, 2y, 1). Its null space is spanned by (22, 10, 22, -35, -35, 0), so the conic is
-22x^2 + 20xy + 22y^2 - 70x - 70y = 0, an ellipse since 22 * 22 - 10 * 10 > 0. The program checks this.
+22x^2 + 20xy + 22y^2 - 70x - 70y = 0, or 11x^2 + 10xy + 11y^2 - 35x - 35y = 0 as in the text, an ellipse since
+22 * 22 - 10 * 10 > 0. The program checks this.
 """
 
 from fractions import Fraction

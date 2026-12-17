@@ -104,7 +104,7 @@ For part 2, let $\ell$ be the bisector of the angle $FPD$. Since $|PF| = |PD|$, 
 So a ray of light from one focus of an elliptic mirror goes to the other focus, and rays parallel to the axis of a parabolic mirror meet at the focus. @fig:cnq-reflective shows both. This is why a dish antenna has the shape of a paraboloid, the surface swept out by a parabola that turns about its axis. The hyperbola has a reflective property too (@exr:cnq-hyperbola-reflect).
 
 ::: figure fig:cnq-reflective {fig=g2-cnq-reflective}
-The reflective property. (a) Rays from the focus $F_1$ of an ellipse meet the curve and go on to the focus $F_2$. (b) Rays parallel to the axis of a parabola meet the curve and go on to the focus $F$. At one point $P$ the tangent is drawn.
+The reflective property. (a) At a point $P$ of an ellipse, the tangent makes equal angles with $PF_1$ and $PF_2$. (b) At a point $P$ of a parabola, the tangent makes equal angles with $PF$ and with the ray into $P$ parallel to the axis.
 :::
 
 ::: check chk:cnq-conics
