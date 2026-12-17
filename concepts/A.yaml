@@ -3639,3 +3639,29 @@
   home: A5/02-splitting-fields/07-splf-symmetric
   prerequisites: [symmetric-polynomial, determinant]
   mathlib: Polynomial.resultant
+# A5 Galois Theory, Chapter 3: Constructions with ruler and compass.
+- id: constructible-number
+  term:
+    en: constructible number
+    vi: số dựng được
+  forms:
+    en: [constructible numbers]
+  home: A5/03-ruler-compass/01-rcc-rules
+  prerequisites: [constructible-length]
+- id: quadratic-tower
+  term:
+    en: tower of quadratic extensions
+    vi: tháp mở rộng bậc hai
+  forms:
+    en: [towers of quadratic extensions]
+  home: A5/03-ruler-compass/02-rcc-field
+  prerequisites: [extension-degree, constructible-number]
+- id: fermat-prime
+  term:
+    en: Fermat prime
+    vi: số nguyên tố Fermat
+  forms:
+    en: [Fermat primes]
+  home: A5/03-ruler-compass/06-rcc-polygons
+  prerequisites: [prime]
+  mathlib: Nat.fermatNumber

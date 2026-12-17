@@ -1,0 +1,5 @@
+title: Constructions with ruler and compass
+budget: 28
+concepts: [constructible-number, quadratic-tower, fermat-prime]
+figures: [a5-rcc-opening, a5-rcc-moves, a5-rcc-square-root, a5-rcc-tower, a5-rcc-cube, a5-rcc-trisect, a5-rcc-neusis, a5-rcc-pentagon, a5-rcc-polygons, a5-rcc-heptagon]
+sources: [heath1921v1, wantzel1837, gauss1801, lindemann1882, dummitfoote2004, mathlib2026]
