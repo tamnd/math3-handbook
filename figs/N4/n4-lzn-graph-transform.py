@@ -38,9 +38,9 @@ def graph(c):
     return [(float(x), float(-c * x * x / 3)) for x in XS]
 
 
-ALT = ("A horizontal axis from -2 to 2. Five muted curves open downward from the origin, the first the axis itself, "
-       "each lower than the one before, marked Gamma 0 to Gamma 4 at the right. An accent parabola lies just below "
-       "the last of them.")
+ALT = ("A horizontal axis from -2 to 2. The black axis is the first of five curves through the origin; the other "
+       "four are muted and open downward, each lower than the one before. The first three are marked Gamma 0 to Gamma 2. "
+       "An accent parabola marked W s lies just below the last of them.")
 H_IN = 1.7
 
 
