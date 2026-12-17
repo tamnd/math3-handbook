@@ -543,3 +543,20 @@ The A6 front matter chose these words. They are not registry concepts. When the 
 | Frobenius reciprocity, induced representation | luật thuận nghịch Frobenius, biểu diễn cảm sinh |
 | polynomial identity | đồng nhất thức đa thức |
 | universal enveloping algebra, highest weight | đại số bao phổ dụng, trọng số cao nhất |
+
+A6 Chapter 1 chose these words. They are not registry concepts.
+
+| English | Vietnamese |
+|---|---|
+| commutant, double commutant | tâm hóa tử, tâm hóa tử kép |
+| lattice (of submodules) | dàn |
+| indecomposable | không phân tích được |
+| dimension vector (of a quiver representation) | vectơ số chiều |
+| Kronecker quiver, loop quiver | quiver Kronecker, quiver khuyên |
+| Dynkin diagram | sơ đồ Dynkin |
+| matrix unit | ma trận đơn vị cơ sở, as in A2 |
+| anti-diagonal | đường chéo phụ |
+| exchange lemma | bổ đề trao đổi |
+| triangular ring | vành tam giác |
+| rank normal form | dạng chuẩn hạng |
+| simultaneous conjugation | phép liên hợp đồng thời |
