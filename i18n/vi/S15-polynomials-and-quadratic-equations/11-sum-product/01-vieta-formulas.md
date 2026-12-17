@@ -1,7 +1,7 @@
 ---
 title: "Hệ thức Vi-ét"
 source: content/S15-polynomials-and-quadratic-equations/11-sum-product/01-vieta-formulas.md
-source_hash: "4eec0100"
+source_hash: "be40bd1e"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Khi hệ số cao nhất khác 1"
 source: content/S15-polynomials-and-quadratic-equations/05-factoring/03-fac-leading.md
-source_hash: "4b5ff1d1"
+source_hash: "ada3c21e"
 translator: agent
 reviewed_by: ""
 ---

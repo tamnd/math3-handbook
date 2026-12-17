@@ -1,7 +1,7 @@
 ---
 title: "Công thức nghiệm và biệt thức"
 source: content/S15-polynomials-and-quadratic-equations/08-quadratic-formula/index.md
-source_hash: "483fb8aa"
+source_hash: "cb3c8d20"
 translator: agent
 reviewed_by: ""
 ---

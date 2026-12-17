@@ -49,7 +49,7 @@ The order of $m$ and $n$ does not matter. With $6x^2 - 2x + 9x - 3$ we get $2x(3
 
 ## Why the method works
 
-Two questions remain. Does grouping always succeed after the split? And if a factorization with whole numbers exists, does the search for $m$ and $n$ always find a pair? Both answers are yes.
+Two questions remain. Does grouping always succeed after the split? And if a factorization with integers exists, does the search for $m$ and $n$ always find a pair? Both answers are yes.
 
 ::: proposition prop:fac-split
 Let $a \ne 0$, and let $m + n = b$ and $mn = ac$. Then
@@ -68,21 +68,21 @@ $$ a\left(ax^2 + bx + c\right) = (ax + m)(ax + n). $$
 So $ax^2 + bx + c = \frac{1}{a}(ax + m)(ax + n)$. In @ex:fac-split, $6\left(6x^2 + 7x - 3\right) = (6x + 9)(6x - 2) = 3(2x + 3) \cdot 2(3x - 1)$, and the factor $3 \cdot 2 = 6$ cancels. Grouping does the same cancelling step by step.
 
 ::: proposition prop:fac-split-converse
-Let $ax^2 + bx + c = (px + q)(rx + s)$ with whole numbers $p$, $q$, $r$ and $s$. Then the whole numbers $m = ps$ and $n = qr$ have $m + n = b$ and $mn = ac$.
+Let $ax^2 + bx + c = (px + q)(rx + s)$ with integers $p$, $q$, $r$ and $s$. Then the integers $m = ps$ and $n = qr$ have $m + n = b$ and $mn = ac$.
 :::
 
 ::: proof
 The expansion is $(px + q)(rx + s) = prx^2 + (ps + qr)x + qs$. So $ax^2 + bx + c = prx^2 + (ps + qr)x + qs$ for every $x$. The value at $x = 0$ gives $c = qs$. The values at $x = 1$ and $x = -1$ give $a + b = pr + (ps + qr)$ and $a - b = pr - (ps + qr)$. Add these two equalities and divide by 2: $a = pr$. Then $b = ps + qr$. Then $m + n = ps + qr = b$, and $mn = ps \cdot qr = (pr)(qs) = ac$.
 :::
 
-So if $ax^2 + bx + c$ factors with whole numbers, a pair $m$, $n$ exists among the finitely many pairs with the product $ac$. If no pair in the list has the sum $b$, the trinomial does not factor with whole numbers.
+So if $ax^2 + bx + c$ factors with integers, a pair $m$, $n$ exists among the finitely many pairs with the product $ac$. If no pair in the list has the sum $b$, the trinomial does not factor with integers.
 
 ::: example ex:fac-split-two
 (a) $2x^2 - 5x - 12$. Here $ac = -24$, and the pair $-8$, $3$ has the sum $-5$. So $2x^2 - 8x + 3x - 12 = 2x(x - 4) + 3(x - 4) = (x - 4)(2x + 3)$.
 
 (b) $4x^2 - 4x - 15$. Here $ac = -60$, and the pair $-10$, $6$ has the sum $-4$. So $4x^2 - 10x + 6x - 15 = 2x(2x - 5) + 3(2x - 5) = (2x - 5)(2x + 3)$.
 
-(c) $3x^2 + 4x + 2$. Here $ac = 6$, and the positive pairs $(1, 6)$, $(2, 3)$ have the sums 7 and 5. No pair has the sum 4, so by @prop:fac-split-converse the trinomial does not factor with whole numbers.
+(c) $3x^2 + 4x + 2$. Here $ac = 6$, and the positive pairs $(1, 6)$, $(2, 3)$ have the sums 7 and 5. No pair has the sum 4, so by @prop:fac-split-converse the trinomial does not factor with integers.
 :::
 
 ::: pitfall pit:fac-split-ac
@@ -97,5 +97,5 @@ For small coefficients you may also guess the brackets $(px + q)(rx + s)$ direct
 1. Factor $2x^2 + 11x + 5$ and $3x^2 - 10x + 8$ by splitting the middle term.
 2. Factor $6x^2 + x - 2$.
 3. Factor $-2x^2 + 8x + 10$.
-4. Show that $2x^2 + 3x + 4$ does not factor with whole numbers.
+4. Show that $2x^2 + 3x + 4$ does not factor with integers.
 :::

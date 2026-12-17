@@ -27,7 +27,7 @@ To test a trinomial, ask three questions. Is the first term a square $A^2$? Is t
 :::
 
 ::: example ex:fac-not-perfect
-$4x^2 + 10x + 25$ is not a perfect square trinomial. Its first and last terms are the squares of $2x$ and $5$, but $2 \cdot 2x \cdot 5 = 20x$, and the middle term is $10x$. A test with the split of Section 3 shows more: $ac = 100$, the pairs with the product 100 and both numbers positive have the sums 101, 52, 29, 25 and 20, and none is 10. So $4x^2 + 10x + 25$ does not factor with whole numbers at all.
+$4x^2 + 10x + 25$ is not a perfect square trinomial. Its first and last terms are the squares of $2x$ and $5$, but $2 \cdot 2x \cdot 5 = 20x$, and the middle term is $10x$. A test with the split of Section 3 shows more: $ac = 100$, the pairs with the product 100 and both numbers positive have the sums 101, 52, 29, 25 and 20, and none is 10. So $4x^2 + 10x + 25$ does not factor with integers at all.
 :::
 
 ::: pitfall pit:fac-square-sign
@@ -50,7 +50,7 @@ A polynomial with two terms that is a square minus a square factors with $A^2 - 
 (e) $3x^2 - 12 = 3\left(x^2 - 4\right) = 3(x + 2)(x - 2)$. First take out the common factor 3.
 :::
 
-A sum of two squares, such as $x^2 + 4$, does not factor with whole numbers. If $x^2 + 4 = (x + p)(x + q)$, then $p + q = 0$ and $pq = 4$ by @prop:fac-monic. So $q = -p$ and $-p^2 = 4$, and no number has a negative square.
+A sum of two squares, such as $x^2 + 4$, does not factor with integers. If $x^2 + 4 = (x + p)(x + q)$, then $p + q = 0$ and $pq = 4$ by @prop:fac-monic. So $q = -p$ and $-p^2 = 4$, and no number has a negative square.
 
 ## Sums and differences of two cubes
 

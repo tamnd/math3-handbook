@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/S16-euclidean-geometry/11-constructions/notes.md
-source_hash: "d1fbe698"
+source_hash: "090780ae"
 translator: agent
 reviewed_by: ""
 ---

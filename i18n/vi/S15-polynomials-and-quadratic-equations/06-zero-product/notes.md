@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/S15-polynomials-and-quadratic-equations/06-zero-product/notes.md
-source_hash: "73bb76fa"
+source_hash: "c01f3bea"
 translator: agent
 reviewed_by: ""
 ---

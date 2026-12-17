@@ -57,7 +57,7 @@ Show that $x^2 + 4x + 7 > 0$ for every number $x$.
 $x^2 + 4x + 7 = (x + 2)^2 + 3 \ge 3 > 0$.
 :::
 
-The same argument shows that $x^2 + 4x + 7 = 0$ has no solution. In the same way, $x^2 + x + 1 = \left(x + \frac{1}{2}\right)^2 + \frac{3}{4} > 0$ for every $x$. Chapter 5 proved that this polynomial does not factor with whole numbers. The completed square shows more. The polynomial is never 0, so it has no factor $x - r$ for any number $r$: such a factor would make its value 0 at $x = r$.
+The same argument shows that $x^2 + 4x + 7 = 0$ has no solution. In the same way, $x^2 + x + 1 = \left(x + \frac{1}{2}\right)^2 + \frac{3}{4} > 0$ for every $x$. Chapter 5 proved that this polynomial does not factor with integers. The completed square shows more. The polynomial is never 0, so it has no factor $x - r$ for any number $r$: such a factor would make its value 0 at $x = r$.
 
 ## Symmetry
 

@@ -16,7 +16,7 @@ Vẽ một tam giác $ABC$ và một đường thẳng song song với $BC$, c�
 
 Giả sử $AD : DB = 2 : 3$. Chia $AB$ thành 5 phần bằng nhau, sao cho $D$ là điểm cuối của phần thứ hai, và qua mỗi điểm chia, vẽ đường thẳng song song với $BC$. Theo định lý về các đoạn chắn bằng nhau (@thm:pgm-equal-intercepts), các đường song song này cũng chia $AC$ thành 5 phần bằng nhau. Đường song song đi qua $D$ chính là đường thẳng $DE$, vì qua $D$ chỉ có một đường thẳng song song với $BC$ (@def:pll-axiom-parallel). Vậy $E$ là điểm cuối của phần thứ hai trên $AC$, và $AE : EC = 2 : 3$.
 
-Lập luận này vẫn đúng khi $AD : DB = m : n$ với các số tự nhiên $m$ và $n$ bất kỳ: chia $AB$ thành $m + n$ phần bằng nhau. Nhưng tỉ số $AD : DB$ không nhất thiết là một phân số. Nếu $AD$ là đường chéo của một hình vuông và $DB$ là cạnh của nó thì $AD : DB = \sqrt{2} : 1$, mà $\sqrt{2}$ không phải là một phân số. Khi đó không có đoạn nào nằm vừa một số nguyên lần trong cả $AD$ lẫn $DB$, và lập luận không có gì để chia. Ta cần một chứng minh đúng với mọi tỉ số. Euclid đã tìm ra một chứng minh như vậy bằng diện tích.
+Lập luận này vẫn đúng khi $AD : DB = m : n$ với các số tự nhiên $m$ và $n$ bất kỳ: chia $AB$ thành $m + n$ phần bằng nhau. Nhưng tỉ số $AD : DB$ không nhất thiết là một phân số. Nếu $AD$ là đường chéo của một hình vuông và $DB$ là cạnh của nó thì $AD : DB = \sqrt{2} : 1$, mà $\sqrt{2}$ không phải là một phân số. Khi đó không có đoạn nào nằm vừa một số tự nhiên lần trong cả $AD$ lẫn $DB$, và lập luận không có gì để chia. Ta cần một chứng minh đúng với mọi tỉ số. Euclid đã tìm ra một chứng minh như vậy bằng diện tích.
 
 ## Diện tích tam giác
 

@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/S15-polynomials-and-quadratic-equations/05-factoring/notes.md
-source_hash: "0f78a66f"
+source_hash: "851a88b3"
 translator: agent
 reviewed_by: ""
 ---

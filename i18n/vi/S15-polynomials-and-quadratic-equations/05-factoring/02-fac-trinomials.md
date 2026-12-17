@@ -1,7 +1,7 @@
 ---
 title: "Tam thức $x^2 + bx + c$"
 source: content/S15-polynomials-and-quadratic-equations/05-factoring/02-fac-trinomials.md
-source_hash: "7b463ada"
+source_hash: "2940d195"
 translator: agent
 reviewed_by: ""
 ---

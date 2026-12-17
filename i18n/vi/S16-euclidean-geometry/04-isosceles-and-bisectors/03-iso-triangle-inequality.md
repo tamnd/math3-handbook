@@ -73,6 +73,6 @@ Hai ngôi làng $A$ và $B$ nằm ở hai phía khác nhau của một con đư�
 
 ::: check chk:iso-triangle-inequality
 1. Có tam giác nào với các cạnh 6, 7 và 12 không? Với 6, 7 và 13 thì sao?
-2. Hai cạnh của một tam giác là 7 và 3. Cạnh thứ ba có thể là những số nguyên nào?
+2. Hai cạnh của một tam giác là 7 và 3. Cạnh thứ ba có thể là những số tự nhiên nào?
 3. Ba điểm $A$, $B$, $C$ có $AB = 4$, $BC = 6$ và $AC = 10$. Bạn có thể nói gì về chúng?
 :::

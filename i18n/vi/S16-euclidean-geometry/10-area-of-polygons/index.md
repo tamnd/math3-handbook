@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ba hình vuông đơn vị, ghép với nhau theo các cạnh, tạo thành một hình chữ L có diện tích 3. Một hình vuông có cạnh $\sqrt3$ cũng phải có diện tích 3 (@fig:ara-opening). Câu này ẩn chứa hai câu hỏi. Thứ nhất, nói rằng một hình vuông có cạnh $\sqrt3$ có diện tích 3 nghĩa là gì? Không có hình vuông đơn vị nào, và cũng không có phần nào của nó có cạnh là một phân số của đơn vị, đặt vừa một số nguyên lần dọc theo cạnh của hình vuông đó, nên ta không thể đếm các hình vuông. Thứ hai, ta có thể cắt hình chữ L thành nhiều mảnh rồi xếp lại các mảnh thành hình vuông không? Hai diện tích bằng nhau gợi ý rằng ta có thể, nhưng một gợi ý không phải là một chứng minh.
+Ba hình vuông đơn vị, ghép với nhau theo các cạnh, tạo thành một hình chữ L có diện tích 3. Một hình vuông có cạnh $\sqrt3$ cũng phải có diện tích 3 (@fig:ara-opening). Câu này ẩn chứa hai câu hỏi. Thứ nhất, nói rằng một hình vuông có cạnh $\sqrt3$ có diện tích 3 nghĩa là gì? Không có hình vuông đơn vị nào, và cũng không có phần nào của nó có cạnh là một phân số của đơn vị, đặt vừa một số tự nhiên lần dọc theo cạnh của hình vuông đó, nên ta không thể đếm các hình vuông. Thứ hai, ta có thể cắt hình chữ L thành nhiều mảnh rồi xếp lại các mảnh thành hình vuông không? Hai diện tích bằng nhau gợi ý rằng ta có thể, nhưng một gợi ý không phải là một chứng minh.
 
 ::: figure fig:ara-opening {fig=s16-ara-opening width=0.6}
 (a) Ba hình vuông đơn vị tạo thành một hình chữ L có diện tích 3. (b) Một hình vuông có cạnh $\sqrt3 \approx 1.73$. Có thể cắt hình chữ L thành các mảnh ghép lại được thành hình vuông không?

@@ -1,7 +1,7 @@
 ---
 title: "Dạng hoàn thành bình phương cho ta biết gì"
 source: content/S15-polynomials-and-quadratic-equations/07-completing-square/05-cs-least-value.md
-source_hash: "7feb49bf"
+source_hash: "0e0be361"
 translator: agent
 reviewed_by: ""
 ---

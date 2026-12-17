@@ -58,7 +58,7 @@ $$ x = \frac{\sqrt{3}}{3}. $$
 Indeed $3x^2 - 2\sqrt{3}\,x + 1 = \left(\sqrt{3}\,x - 1\right)^2$.
 :::
 
-The last example shows that "even" means "twice something simple". The coefficient $-2\sqrt{3}$ is not a whole number, but it is twice $-\sqrt{3}$, and the reduced formula saves work.
+The last example shows that "even" means "twice something simple". The coefficient $-2\sqrt{3}$ is not an integer, but it is twice $-\sqrt{3}$, and the reduced formula saves work.
 
 ::: pitfall pit:qf-reduced-denominator
 The reduced formula has $a$ in the denominator, not $2a$. The value $\frac{-b' \pm \sqrt{D'}}{2a}$ mixes the two formulas and gives half the true roots. For $x^2 - 6x + 4 = 0$ it would give $\frac{3 \pm \sqrt{5}}{2}$, and these numbers are not roots.

@@ -31,7 +31,7 @@ Take half of the sum, square it, subtract the product, and take the root. The tw
 ::: example ex:vieta-two-numbers
 (a) Sum 10, product 21. The equation $t^2 - 10t + 21 = 0$ has the roots $5 \pm \sqrt{25 - 21} = 5 \pm 2$. The numbers are 7 and 3.
 
-(b) Sum 10, product 20. The roots are $5 \pm \sqrt{25 - 20} = 5 \pm \sqrt5$. The numbers are $5 + \sqrt5$ and $5 - \sqrt5$. They are not whole numbers, so no tries could find them.
+(b) Sum 10, product 20. The roots are $5 \pm \sqrt{25 - 20} = 5 \pm \sqrt5$. The numbers are $5 + \sqrt5$ and $5 - \sqrt5$. They are not integers, so no tries could find them.
 
 (c) Sum 10, product 26. Here $S^2 = 100 < 104 = 4P$, so no two real numbers have this sum and this product.
 :::
@@ -52,7 +52,7 @@ The plane of the sums $S$ and the products $P$. The pairs on or below the parabo
 
 ## Mental solving
 
-For an equation $x^2 + px + q = 0$, @prop:vieta-converse says: the roots are the two numbers with the sum $-p$ and the product $q$. When the roots are small whole numbers, you can often find them without writing.
+For an equation $x^2 + px + q = 0$, @prop:vieta-converse says: the roots are the two numbers with the sum $-p$ and the product $q$. When the roots are small integers, you can often find them without writing.
 
 ::: example ex:vieta-mental
 (a) $x^2 - 9x + 20 = 0$. We want two numbers with the sum 9 and the product 20. These are 4 and 5.

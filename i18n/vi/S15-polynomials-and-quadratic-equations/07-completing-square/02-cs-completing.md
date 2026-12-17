@@ -1,7 +1,7 @@
 ---
 title: "Hoàn thành bình phương"
 source: content/S15-polynomials-and-quadratic-equations/07-completing-square/02-cs-completing.md
-source_hash: "43c1e9fa"
+source_hash: "16660157"
 translator: agent
 reviewed_by: ""
 ---

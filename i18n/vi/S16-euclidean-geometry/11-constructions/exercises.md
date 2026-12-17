@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/S16-euclidean-geometry/11-constructions/exercises.md
-source_hash: "faf8e7a0"
+source_hash: "95ef57a2"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Giải mọi phương trình bậc hai"
 source: content/S15-polynomials-and-quadratic-equations/07-completing-square/04-cs-solving.md
-source_hash: "5ef719fe"
+source_hash: "68ea475a"
 translator: agent
 reviewed_by: ""
 ---

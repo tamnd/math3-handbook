@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:cns-lengths
 1. Divide the unit into three equal parts with @prop:cns-divide and take two of them. Or use @prop:cns-fourth with $a = 3$, $b = 2$ and $c = 1$.
 2. $HC = \sqrt{9 \cdot 1} = 3$.
-3. Yes: $2 = 1 + 1$, then $\sqrt2$, then $1 + \sqrt2$, then its square root, by @thm:cns-field. No: if $\sqrt\pi$ were obtained in this way, so would $\pi = \sqrt\pi \cdot \sqrt\pi$, and then $\pi$ would be a root of a polynomial with whole-number coefficients, against @thm:cns-lindemann.
+3. Yes: $2 = 1 + 1$, then $\sqrt2$, then $1 + \sqrt2$, then its square root, by @thm:cns-field. No: if $\sqrt\pi$ were obtained in this way, so would $\pi = \sqrt\pi \cdot \sqrt\pi$, and then $\pi$ would be a root of a polynomial with integer coefficients, against @thm:cns-lindemann.
 :::
 
 ::: answer chk:cns-impossible
@@ -125,7 +125,7 @@ The triangle $O T_1 P$ has a right angle at $T_1$, so $PT_1 = \sqrt{100 - 36} = 
 ::: solution exr:cns-no-fraction
 (a) Multiplying by $n^3$ gives $m^3 - 3mn^2 - n^3 = 0$. So $m^3 = n^2(3m + n)$, and $n$ divides $m^3$. Also $n^3 = m(m^2 - 3n^2)$, and $m$ divides $n^3$. A prime that divides $n$ divides $m^3$, so it divides $m$; this is not possible in lowest terms. So $n = 1$, and in the same way $m$ has no prime factor, so $m = \pm 1$. But $1 - 3 - 1 = -3$ and $-1 + 3 - 1 = 1$, so neither $1$ nor $-1$ is a root.
 
-(b) From $m^3 = 2n^3$, $n$ divides $m^3$, so $n = 1$ as in (a). Then $m^3 = 2$, and no whole number has the cube 2.
+(b) From $m^3 = 2n^3$, $n$ divides $m^3$, so $n = 1$ as in (a). Then $m^3 = 2$, and no integer has the cube 2.
 :::
 
 ::: hint exr:cns-common-tangents

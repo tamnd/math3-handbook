@@ -1,7 +1,7 @@
 ---
 title: "Tìm hai số biết tổng và tích"
 source: content/S15-polynomials-and-quadratic-equations/11-sum-product/02-vieta-two-numbers.md
-source_hash: "030b627c"
+source_hash: "651484e3"
 translator: agent
 reviewed_by: ""
 ---

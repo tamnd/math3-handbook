@@ -22,7 +22,7 @@ title: Solutions
 1. $2x^2 + 10x + x + 5 = (x + 5)(2x + 1)$, and $3x^2 - 6x - 4x + 8 = 3x(x - 2) - 4(x - 2) = (x - 2)(3x - 4)$.
 2. $ac = -12$, and the pair $4$, $-3$ has the sum 1: $6x^2 + 4x - 3x - 2 = 2x(3x + 2) - (3x + 2) = (3x + 2)(2x - 1)$.
 3. $-2\left(x^2 - 4x - 5\right) = -2(x - 5)(x + 1)$.
-4. $ac = 8$. The pairs with the product 8 are $(1, 8)$, $(2, 4)$, $(-1, -8)$ and $(-2, -4)$, with the sums $9$, $6$, $-9$ and $-6$. None is 3, so by @prop:fac-split-converse there is no factorization with whole numbers.
+4. $ac = 8$. The pairs with the product 8 are $(1, 8)$, $(2, 4)$, $(-1, -8)$ and $(-2, -4)$, with the sums $9$, $6$, $-9$ and $-6$. None is 3, so by @prop:fac-split-converse there is no factorization with integers.
 :::
 
 ::: answer chk:fac-special
@@ -70,7 +70,7 @@ title: Solutions
 :::
 
 ::: solution exr:fac-error
-(a) The product $(-2)(-3) = 6$ is not $-6$. Correct: $(x - 6)(x + 1)$. (b) $(4x)^2 = 16x^2$, not $4x^2$. Correct: $(2x - 3)(2x + 3)$. (c) $(x + 3)^2 = x^2 + 6x + 9$. The sum $x^2 + 9$ does not factor with whole numbers (as for $x^2 + 4$ in Section 4). (d) The expansion gives $6x^2 - x - 1$. Correct: $(3x - 1)(2x + 1)$. (e) $2(x - 2)^2 = 2x^2 - 8x + 8$. Correct: $2(x - 2)(x + 2)$.
+(a) The product $(-2)(-3) = 6$ is not $-6$. Correct: $(x - 6)(x + 1)$. (b) $(4x)^2 = 16x^2$, not $4x^2$. Correct: $(2x - 3)(2x + 3)$. (c) $(x + 3)^2 = x^2 + 6x + 9$. The sum $x^2 + 9$ does not factor with integers (as for $x^2 + 4$ in Section 4). (d) The expansion gives $6x^2 - x - 1$. Correct: $(3x - 1)(2x + 1)$. (e) $2(x - 2)^2 = 2x^2 - 8x + 8$. Correct: $2(x - 2)(x + 2)$.
 :::
 
 ::: solution exr:fac-which-b
@@ -122,5 +122,5 @@ $x^2 + 4x + 3 = (x + 1)(x + 3)$ and $x^2 + 4x + 4 = (x + 2)^2$ form rectangles. 
 :::
 
 ::: hint exr:fac-fermat
-(a) $90^2 - 8051 = 49 = 7^2$, so $8051 = 83 \cdot 97$. For 5959 try $a = 78, 79, 80$: $80^2 - 5959 = 441 = 21^2$, so $5959 = 59 \cdot 101$. (b) $a = \frac{m + n}{2}$ and $b = \frac{m - n}{2}$; both are whole numbers since $m$ and $n$ are odd. (c) Then $b$ is small and $a$ is close to the square root of $N$, so the first tries succeed.
+(a) $90^2 - 8051 = 49 = 7^2$, so $8051 = 83 \cdot 97$. For 5959 try $a = 78, 79, 80$: $80^2 - 5959 = 441 = 21^2$, so $5959 = 59 \cdot 101$. (b) $a = \frac{m + n}{2}$ and $b = \frac{m - n}{2}$; both are integers since $m$ and $n$ are odd. (c) Then $b$ is small and $a$ is close to the square root of $N$, so the first tries succeed.
 :::

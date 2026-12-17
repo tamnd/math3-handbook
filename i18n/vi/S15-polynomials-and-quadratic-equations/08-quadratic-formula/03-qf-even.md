@@ -1,7 +1,7 @@
 ---
 title: "Hệ số ở giữa chẵn"
 source: content/S15-polynomials-and-quadratic-equations/08-quadratic-formula/03-qf-even.md
-source_hash: "58390100"
+source_hash: "248d5c72"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/S15-polynomials-and-quadratic-equations/05-factoring/exercises.md
-source_hash: "199441b4"
+source_hash: "4e304018"
 translator: agent
 reviewed_by: ""
 ---

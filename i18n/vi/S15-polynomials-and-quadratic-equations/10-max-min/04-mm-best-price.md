@@ -1,7 +1,7 @@
 ---
 title: "Giá bán tốt nhất"
 source: content/S15-polynomials-and-quadratic-equations/10-max-min/04-mm-best-price.md
-source_hash: "caadeddb"
+source_hash: "e70a059e"
 translator: agent
 reviewed_by: ""
 ---

@@ -12,7 +12,7 @@ reviewed_by: ""
 1. Theo @thm:smr-intercept, $AE / AC = AD / AB = 2/8$, nên $AE = 12 \cdot \tfrac{1}{4} = 3$ và $EC = 12 - 3 = 9$.
 2. Theo @cor:smr-intercept-third, $DE / BC = AD / AB = \tfrac{1}{4}$, nên $DE = 2.5$.
 3. Bước chỉ ra rằng $\operatorname{area}(BDE) = \operatorname{area}(CDE)$. Hai điểm $B$ và $C$ nằm trên một đường thẳng song song với $DE$, nên hai tam giác có chung đáy $DE$ thì có cùng chiều cao.
-4. Nếu $AD : DB = \sqrt{2} : 1$ thì không có đoạn nào nằm vừa một số nguyên lần trong cả $AD$ và $DB$, vì khi đó $AD / DB$ sẽ là một phân số. Vậy không có đoạn bằng nhau nào để chia $AB$.
+4. Nếu $AD : DB = \sqrt{2} : 1$ thì không có đoạn nào nằm vừa một số tự nhiên lần trong cả $AD$ và $DB$, vì khi đó $AD / DB$ sẽ là một phân số. Vậy không có đoạn bằng nhau nào để chia $AB$.
 :::
 
 ::: answer chk:smr-converse

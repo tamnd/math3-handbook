@@ -1,7 +1,7 @@
 ---
 title: "Một kế hoạch phân tích thành nhân tử"
 source: content/S15-polynomials-and-quadratic-equations/05-factoring/05-fac-strategy.md
-source_hash: "a1dcb807"
+source_hash: "91ac4bf6"
 translator: agent
 reviewed_by: ""
 ---

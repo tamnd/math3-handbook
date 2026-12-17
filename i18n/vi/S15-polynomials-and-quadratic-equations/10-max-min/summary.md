@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/S15-polynomials-and-quadratic-equations/10-max-min/summary.md
-source_hash: "c013eb93"
+source_hash: "9b67c633"
 translator: agent
 reviewed_by: ""
 ---

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:pyt-missing-side {level=1}
-Trong mỗi tam giác vuông, $c$ là cạnh huyền. Tìm cạnh còn thiếu, dưới dạng chính xác, và làm tròn đến hai chữ số thập phân khi nó không phải là số nguyên.
+Trong mỗi tam giác vuông, $c$ là cạnh huyền. Tìm cạnh còn thiếu, dưới dạng chính xác, và làm tròn đến hai chữ số thập phân khi nó không phải là số tự nhiên.
 
 (a) $a = 9$, $b = 12$. (b) $c = 17$, $a = 8$. (c) $a = 1$, $b = 2$. (d) $c = 10$, $b = 6$. (e) $a = b = 5$.
 :::
@@ -89,7 +89,7 @@ Cho tam giác $ABC$ vuông tại $C$, và $M$ là trung điểm của $AB$. Đ�
 :::
 
 ::: exercise exr:pyt-acute-range {level=2}
-Một tam giác có các cạnh 5, 12 và $x$, với $x$ là một số nguyên.
+Một tam giác có các cạnh 5, 12 và $x$, với $x$ là một số tự nhiên.
 
 (a) Với những giá trị nào của $x$ thì tam giác tồn tại?
 
@@ -141,5 +141,5 @@ Một căn phòng dài 6 m, rộng 4 m và cao 3 m. Một con nhện đậu ở 
 :::
 
 ::: exercise exr:pyt-all-triples {level=4}
-Cho $(x, y, z)$ là một bộ ba nguyên thủy với $y$ chẵn. Chứng minh rằng có các số nguyên $m > n \ge 1$, không có ước chung và không cùng lẻ, với $x = m^2 - n^2$, $y = 2mn$ và $z = m^2 + n^2$.
+Cho $(x, y, z)$ là một bộ ba nguyên thủy với $y$ chẵn. Chứng minh rằng có các số tự nhiên $m > n \ge 1$, không có ước chung và không cùng lẻ, với $x = m^2 - n^2$, $y = 2mn$ và $z = m^2 + n^2$.
 :::

@@ -29,7 +29,7 @@ Bộ ba nào sau đây là độ dài ba cạnh của một tam giác? Với cá
 :::
 
 ::: exercise exr:iso-isosceles-third {level=1}
-Hai cạnh của một tam giác là 6 cm và 15 cm. Cạnh thứ ba có thể nhận bao nhiêu giá trị là số nguyên xentimét? Nếu tam giác là tam giác cân thì chu vi của nó bằng bao nhiêu?
+Hai cạnh của một tam giác là 6 cm và 15 cm. Cạnh thứ ba có thể nhận bao nhiêu giá trị là số tự nhiên xentimét? Nếu tam giác là tam giác cân thì chu vi của nó bằng bao nhiêu?
 :::
 
 ::: exercise exr:iso-locus-words {level=1}

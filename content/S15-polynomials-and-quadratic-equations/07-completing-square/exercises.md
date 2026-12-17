@@ -115,7 +115,7 @@ Let $p$ and $q$ be numbers.
 ::: exercise exr:cs-quartic {level=3}
 (a) Show that $x^4 + x^2 + 1 = \left(x^2 + 1\right)^2 - x^2$.
 
-(b) Factor $x^4 + x^2 + 1$ into two quadratic factors with whole number coefficients.
+(b) Factor $x^4 + x^2 + 1$ into two quadratic factors with integer coefficients.
 
 (c) In the same way, factor $x^4 - 3x^2 + 9$. (Complete the square with $\left(x^2 + 3\right)^2$.)
 

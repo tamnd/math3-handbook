@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/S15-polynomials-and-quadratic-equations/07-completing-square/exercises.md
-source_hash: "44703ae5"
+source_hash: "0ae2a30f"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Ba bài toán mà thước thẳng và compa không giải được"
 source: content/S16-euclidean-geometry/11-constructions/05-cns-impossible.md
-source_hash: "204ae5ee"
+source_hash: "2f717754"
 translator: agent
 reviewed_by: ""
 ---

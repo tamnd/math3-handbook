@@ -42,7 +42,7 @@ A search for a factorization can take long. If no pair of factors appears after 
 
 ## When are the roots fractions?
 
-The roots in (c) are whole numbers, and the roots in (d) and (e) have square roots in them. What decides this? For equations with integer coefficients, the answer is the discriminant again.
+The roots in (c) are integers, and the roots in (d) and (e) have square roots in them. What decides this? For equations with integer coefficients, the answer is the discriminant again.
 
 A number is *rational* if it is a fraction $\frac{p}{q}$ of two integers with $q \ne 0$. A *perfect square* is the square of an integer: $0, 1, 4, 9, 16, \dots$. First we need a fact about square roots. It is @exr:surd-whole-or-surd of Chapter 2, and we give a short proof here.
 
@@ -80,7 +80,7 @@ Conversely, let $r = \frac{-b + \sqrt{D}}{2a}$ be rational. Then $\sqrt{D} = 2ar
 
 ## The test for factoring
 
-Chapter 5 searched for two whole numbers $m$ and $n$ with $m + n = b$ and $mn = ac$. When they exist, the trinomial splits and factors. The discriminant tells in advance whether the search can succeed.
+Chapter 5 searched for two integers $m$ and $n$ with $m + n = b$ and $mn = ac$. When they exist, the trinomial splits and factors. The discriminant tells in advance whether the search can succeed.
 
 ::: proposition prop:qf-split-test (The discriminant and the split)
 Let $a$, $b$ and $c$ be integers with $a \ne 0$. There are integers $m$ and $n$ with $m + n = b$ and $mn = ac$ exactly when $D = b^2 - 4ac$ is a perfect square.
@@ -96,7 +96,7 @@ $$ m = \frac{b + d}{2} \quad\text{and}\quad n = \frac{b - d}{2} $$
 are integers. Their sum is $b$, and their product is $\frac{b^2 - d^2}{4} = \frac{4ac}{4} = ac$.
 :::
 
-By @prop:fac-split-converse, every factorization $(px + q)(rx + s)$ with whole numbers gives such a pair. So if $D$ is not a perfect square, the trinomial does not factor with whole numbers. For $2x^2 + 3x - 1$, $D = 17$, and the search of Chapter 5 had to fail. When $D$ is a perfect square, the proof even gives the pair: $m$ and $n$ are $\frac{b \pm \sqrt{D}}{2}$.
+By @prop:fac-split-converse, every factorization $(px + q)(rx + s)$ with integers gives such a pair. So if $D$ is not a perfect square, the trinomial does not factor with integers. For $2x^2 + 3x - 1$, $D = 17$, and the search of Chapter 5 had to fail. When $D$ is a perfect square, the proof even gives the pair: $m$ and $n$ are $\frac{b \pm \sqrt{D}}{2}$.
 
 ::: example ex:qf-split-test
 Factor $12x^2 + 7x - 12$.

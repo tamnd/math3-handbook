@@ -90,7 +90,7 @@ The middle terms cancel, and $r^n + s^n = p_n$ is left.
 
 For $x^2 - 5x + 3 = 0$, with $S = 5$ and $P = 3$:
 $$ p_3 = 5 \cdot 19 - 3 \cdot 5 = 80, \qquad p_4 = 5 \cdot 80 - 3 \cdot 19 = 343. $$
-The value of $p_3$ agrees with @ex:vieta-symmetric. Every $p_n$ is a whole number, although the roots are not. @exr:vieta-power-sums uses this for the equation $x^2 - x - 1 = 0$.
+The value of $p_3$ agrees with @ex:vieta-symmetric. Every $p_n$ is an integer, although the roots are not. @exr:vieta-power-sums uses this for the equation $x^2 - x - 1 = 0$.
 
 The examples suggest a general fact. Every symmetric polynomial in $r$ and $s$ can be written as a polynomial in $S$ and $P$. We do not prove this here. It is a theorem of higher algebra, and it is true for any count of letters.
 

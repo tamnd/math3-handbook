@@ -24,7 +24,7 @@ First let $p + q = b$ and $pq = c$. The expansion above gives $(x + p)(x + q) = 
 Now let $x^2 + bx + c = (x + p)(x + q)$ for every $x$. By the expansion, $x^2 + bx + c = x^2 + (p + q)x + pq$ for every $x$. Put $x = 0$: this gives $c = pq$. Then subtract $x^2 + c$ from both sides, which leaves $bx = (p + q)x$ for every $x$. Put $x = 1$: this gives $b = p + q$.
 :::
 
-So to factor $x^2 + bx + c$ we look for two numbers with the product $c$ and the sum $b$. With whole numbers, there are only a few pairs with a given product, so we can list them all.
+So to factor $x^2 + bx + c$ we look for two numbers with the product $c$ and the sum $b$. With integers, there are only a few pairs with a given product, so we can list them all.
 
 ::: example ex:fac-list
 Factor $x^2 + 7x + 12$.
@@ -81,11 +81,11 @@ The last step uses the difference of two squares twice. The same idea factors $(
 
 ## When no pair exists
 
-Not every trinomial factors with whole numbers. For $x^2 + 3x + 5$ the pairs with the product 5 are $(1, 5)$ and $(-1, -5)$, with the sums 6 and $-6$. Neither sum is 3, so there are no whole numbers $p$ and $q$. The list is finite, so this is a proof. In Section 5 we prove the same for $x^2 + x + 1$, and Chapter 8 gives a test for every trinomial.
+Not every trinomial factors with integers. For $x^2 + 3x + 5$ the pairs with the product 5 are $(1, 5)$ and $(-1, -5)$, with the sums 6 and $-6$. Neither sum is 3, so there are no integers $p$ and $q$. The list is finite, so this is a proof. In Section 5 we prove the same for $x^2 + x + 1$, and Chapter 8 gives a test for every trinomial.
 
 ::: check chk:fac-trinomials
 1. Factor $x^2 + 8x + 15$, $x^2 - 10x + 21$ and $x^2 + 4x - 21$.
 2. Factor $y^2 - y - 30$ and $x^2 - 7xy + 12y^2$.
 3. Factor $x^4 - 10x^2 + 9$ completely.
-4. For which whole numbers $b$ does $x^2 + bx + 6$ factor with whole numbers?
+4. For which integers $b$ does $x^2 + bx + 6$ factor with integers?
 :::

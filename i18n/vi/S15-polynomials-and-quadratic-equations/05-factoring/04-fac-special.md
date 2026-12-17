@@ -1,7 +1,7 @@
 ---
 title: "Nhận ra các hằng đẳng thức đáng nhớ"
 source: content/S15-polynomials-and-quadratic-equations/05-factoring/04-fac-special.md
-source_hash: "fa21bd07"
+source_hash: "b840c9af"
 translator: agent
 reviewed_by: ""
 ---

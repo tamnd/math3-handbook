@@ -14,16 +14,16 @@ S12, Chapter 7, told the story of the altar of Delos, which belongs to the first
 
 ## The answers
 
-By @thm:cns-field and @rem:cns-only-these, the constructible lengths are exactly the positive numbers built from 1 by the four operations and square roots. Each number of this kind is a root of a polynomial equation with whole-number coefficients. For instance $x = \sqrt{2 + \sqrt3}$ gives $x^2 - 2 = \sqrt3$, so $(x^2 - 2)^2 = 3$, and $x^4 - 4x^2 + 1 = 0$. The degree is 4, a power of 2, because there are two square roots. Pierre Wantzel proved in 1837 that this is the general rule, and that it rules out the first two problems [@wantzel1837]. Ferdinand Lindemann proved in 1882 that $\pi$ is not a root of any such polynomial [@lindemann1882].
+By @thm:cns-field and @rem:cns-only-these, the constructible lengths are exactly the positive numbers built from 1 by the four operations and square roots. Each number of this kind is a root of a polynomial equation with integer coefficients. For instance $x = \sqrt{2 + \sqrt3}$ gives $x^2 - 2 = \sqrt3$, so $(x^2 - 2)^2 = 3$, and $x^4 - 4x^2 + 1 = 0$. The degree is 4, a power of 2, because there are two square roots. Pierre Wantzel proved in 1837 that this is the general rule, and that it rules out the first two problems [@wantzel1837]. Ferdinand Lindemann proved in 1882 that $\pi$ is not a root of any such polynomial [@lindemann1882].
 
 ::: theorem thm:cns-impossible (The cube and the trisection)
-(a) (Wantzel, 1837) A cubic equation $x^3 + px^2 + qx + s = 0$ with whole-number coefficients that has no root among the fractions has no constructible root. In particular $\sqrt[3]{2}$, a root of $x^3 - 2 = 0$, is not a constructible length, and the cube cannot be doubled.
+(a) (Wantzel, 1837) A cubic equation $x^3 + px^2 + qx + s = 0$ with integer coefficients that has no root among the fractions has no constructible root. In particular $\sqrt[3]{2}$, a root of $x^3 - 2 = 0$, is not a constructible length, and the cube cannot be doubled.
 
 (b) (Wantzel, 1837) The angle of $60^\circ$ cannot be trisected: an angle of $20^\circ$ cannot be constructed from a unit segment.
 :::
 
 ::: theorem thm:cns-lindemann (The circle cannot be squared) {lean="none: Lindemann's theorem is quoted for its consequence, and its proof needs analysis far beyond this volume"}
-(Lindemann, 1882) The number $\pi$ is not a root of any polynomial with whole-number coefficients other than the zero polynomial. So $\sqrt\pi$ is not a constructible length, and the circle cannot be squared.
+(Lindemann, 1882) The number $\pi$ is not a root of any polynomial with integer coefficients other than the zero polynomial. So $\sqrt\pi$ is not a constructible length, and the circle cannot be squared.
 :::
 
 We do not prove these theorems in this book. The proof of @thm:cns-impossible uses the algebra of fields and their degrees, and it is in A5, Chapter 3. The proof of @thm:cns-lindemann uses calculus and is much harder. We can still see why (b) follows from (a). If an angle of $20^\circ$ could be constructed, then so could the right triangle with this angle and the hypotenuse 2, by dropping a perpendicular. Trigonometry in a later volume shows that its leg next to the angle, $x = 2\cos 20^\circ$, is a root of

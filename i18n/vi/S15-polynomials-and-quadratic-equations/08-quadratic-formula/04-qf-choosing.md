@@ -1,7 +1,7 @@
 ---
 title: "Chọn một phương pháp"
 source: content/S15-polynomials-and-quadratic-equations/08-quadratic-formula/04-qf-choosing.md
-source_hash: "e3475f73"
+source_hash: "e4375b8f"
 translator: agent
 reviewed_by: ""
 ---

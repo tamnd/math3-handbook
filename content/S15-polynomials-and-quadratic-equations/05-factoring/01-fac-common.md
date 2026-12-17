@@ -17,7 +17,7 @@ To *factor* a polynomial is to write it as a product of two or more polynomials.
 In $6x^2 + 9x$ each term is a multiple of $3x$. A monomial that divides each term of a polynomial is a *common factor* of the terms.
 
 ::: definition def:fac-gcf (Greatest common factor)
-Let the terms of a polynomial have whole number coefficients. Their *greatest common factor* is the monomial whose coefficient is the greatest common divisor of the coefficients, and whose power of each letter is the smallest exponent of that letter in the terms.
+Let the terms of a polynomial have integer coefficients. Their *greatest common factor* is the monomial whose coefficient is the greatest common divisor of the coefficients, and whose power of each letter is the smallest exponent of that letter in the terms.
 :::
 
 For $6x^2 + 9x$ the greatest common divisor of 6 and 9 is 3, and the smallest power of $x$ is $x^1$. So the greatest common factor is $3x$. To take it out, divide each term by it, and write the quotients in a bracket.
@@ -87,21 +87,21 @@ has two groups, $a(x + y)$ and $b(x + y)$. @fig:fac-grouping shows the two group
 In (c) the first grouping fails, and a new order of the terms helps. If no order of the terms gives a common bracket, grouping does not help.
 
 ::: example ex:fac-grouping-fail
-The polynomial $x^3 + x^2 + x + 2$ does not factor by grouping. The grouping $x^2(x + 1) + (x + 2)$ gives two brackets that differ. The grouping $\left(x^3 + x\right) + \left(x^2 + 2\right) = x\left(x^2 + 1\right) + \left(x^2 + 2\right)$ fails too, and so does $\left(x^3 + 2\right) + \left(x^2 + x\right)$. In fact it has no factor $x - r$ with a whole number $r$. Such a factor would give $x^3 + x^2 + x + 2 = (x - r)\left(x^2 + sx + t\right)$ with whole numbers $s$ and $t$. The constant terms give $-rt = 2$, so $r$ divides 2. The value at $x = r$ would be 0. But the values at $1$, $-1$, $2$ and $-2$ are $5$, $1$, $16$ and $-4$.
+The polynomial $x^3 + x^2 + x + 2$ does not factor by grouping. The grouping $x^2(x + 1) + (x + 2)$ gives two brackets that differ. The grouping $\left(x^3 + x\right) + \left(x^2 + 2\right) = x\left(x^2 + 1\right) + \left(x^2 + 2\right)$ fails too, and so does $\left(x^3 + 2\right) + \left(x^2 + x\right)$. In fact it has no factor $x - r$ with an integer $r$. Such a factor would give $x^3 + x^2 + x + 2 = (x - r)\left(x^2 + sx + t\right)$ with integers $s$ and $t$. The constant terms give $-rt = 2$, so $r$ divides 2. The value at $x = r$ would be 0. But the values at $1$, $-1$, $2$ and $-2$ are $5$, $1$, $16$ and $-4$.
 :::
 
 ## A proof with factoring
 
-Factoring also proves facts about whole numbers.
+Factoring also proves facts about integers.
 
 ::: proposition prop:fac-three-consecutive
-For every whole number $n$, the number $n^3 - n$ is divisible by 6.
+For every integer $n$, the number $n^3 - n$ is divisible by 6.
 :::
 
 ::: proof
 Take out the common factor $n$, then use the difference of two squares:
 $$ n^3 - n = n\left(n^2 - 1\right) = (n - 1)n(n + 1). $$
-So $n^3 - n$ is the product of three consecutive whole numbers. Of two consecutive numbers one is even, so the product is even. Of three consecutive numbers one is a multiple of 3, so the product is a multiple of 3. A number that is a multiple of 2 and of 3 is a multiple of 6.
+So $n^3 - n$ is the product of three consecutive integers. Of two consecutive numbers one is even, so the product is even. Of three consecutive numbers one is a multiple of 3, so the product is a multiple of 3. A number that is a multiple of 2 and of 3 is a multiple of 6.
 :::
 
 For example, $5^3 - 5 = 120 = 4 \cdot 5 \cdot 6$ and $120 = 6 \cdot 20$.

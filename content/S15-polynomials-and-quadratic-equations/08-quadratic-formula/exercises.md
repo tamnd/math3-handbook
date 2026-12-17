@@ -57,7 +57,7 @@ Complete the square in $x^2 + 2b'x + c = 0$, and show that the roots are $x = -b
 :::
 
 ::: exercise exr:qf-rational-test {level=2}
-Use the discriminant to decide which trinomials factor with whole numbers. Factor those that do, with the split pair $\frac{b \pm \sqrt{D}}{2}$.
+Use the discriminant to decide which trinomials factor with integers. Factor those that do, with the split pair $\frac{b \pm \sqrt{D}}{2}$.
 
 (a) $6x^2 + x - 15$ (b) $3x^2 - 5x + 1$ (c) $8x^2 - 2x - 3$ (d) $5x^2 + 11x + 2$
 :::
@@ -107,9 +107,9 @@ Find all numbers $k$ such that the equations $x^2 + kx + 1 = 0$ and $x^2 + x + k
 :::
 
 ::: exercise exr:qf-factor-count {level=3}
-(a) Find all whole numbers $c$ from 1 to 20 such that $x^2 + 7x + c$ factors with whole numbers.
+(a) Find all integers $c$ from 1 to 20 such that $x^2 + 7x + c$ factors with integers.
 
-(b) Find all whole numbers $b > 0$ such that $x^2 + bx + 12$ factors with whole numbers.
+(b) Find all integers $b > 0$ such that $x^2 + bx + 12$ factors with integers.
 :::
 
 ::: exercise exr:qf-reciprocal {level=3}

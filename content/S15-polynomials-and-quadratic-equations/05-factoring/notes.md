@@ -14,7 +14,7 @@ Today the difficulty of factoring is useful. In 1978 Rivest, Shamir and Adleman 
 
 ## Where it goes
 
-Chapter 6 uses the factored form to solve equations: $(x + 2)(x + 3) = 0$ exactly when $x = -2$ or $x = -3$. For trinomials that do not factor with whole numbers, Chapter 7 completes the square, and Chapter 8 gives the formula for the roots and the test for factoring with the discriminant $b^2 - 4ac$.
+Chapter 6 uses the factored form to solve equations: $(x + 2)(x + 3) = 0$ exactly when $x = -2$ or $x = -3$. For trinomials that do not factor with integers, Chapter 7 completes the square, and Chapter 8 gives the formula for the roots and the test for factoring with the discriminant $b^2 - 4ac$.
 
 The rule of the sum and the product returns in Chapter 11 as Vieta's formulas: the roots $r$ and $s$ of $x^2 + bx + c = 0$ have the sum $-b$ and the product $c$. In S17 polynomials of higher degree are divided by $x - r$, and the factor theorem says when $x - r$ is a factor.
 

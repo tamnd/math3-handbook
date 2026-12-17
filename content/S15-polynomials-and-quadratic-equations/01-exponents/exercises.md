@@ -15,7 +15,7 @@ Write as one power.
 :::
 
 ::: exercise exr:exp-zero-neg {level=1}
-Compute, and give each answer as a whole number or a fraction.
+Compute, and give each answer as an integer or a fraction.
 
 (a) $4^0$ (b) $4^{-2}$ (c) $(-5)^{-2}$ (d) $\left(\frac{1}{3}\right)^{-3}$ (e) $10^{-4}$ (f) $2^{-1} + 2^{-2}$ (g) $\left(\frac{3}{4}\right)^{-1}$
 :::

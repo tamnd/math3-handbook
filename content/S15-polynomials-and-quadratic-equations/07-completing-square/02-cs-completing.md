@@ -58,7 +58,7 @@ The proof is two lines, and it works for negative $b$ and for fractions. To chec
 Check (b): $(x - 5)^2 - 22 = x^2 - 10x + 25 - 22 = x^2 - 10x + 3$.
 :::
 
-When $b$ is odd, the strips have the width $\frac{b}{2}$, which is not a whole number. The picture does not change (@fig:cs-odd). The corner is a square of side $\frac{5}{2}$ and area $\frac{25}{4} = 6\frac{1}{4}$, and six unit squares and a quarter of one fill it.
+When $b$ is odd, the strips have the width $\frac{b}{2}$, which is not an integer. The picture does not change (@fig:cs-odd). The corner is a square of side $\frac{5}{2}$ and area $\frac{25}{4} = 6\frac{1}{4}$, and six unit squares and a quarter of one fill it.
 
 ::: figure fig:cs-odd {fig=s15-cs-odd width=0.55}
 Completing the square in $x^2 + 5x$. Two strips of $\frac{5}{2}$ by $x$ go on two sides of the square of side $x$. The corner has the side $\frac{5}{2}$ and the area $\frac{25}{4}$, so $x^2 + 5x + \frac{25}{4} = \left(x + \frac{5}{2}\right)^2$.

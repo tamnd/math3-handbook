@@ -44,22 +44,22 @@ The profit is $-k(p - c)\left(p - \frac{N}{k}\right)$, a quadratic function with
 
 For $c = 0$ the profit is the revenue, and the best price is $\frac{N}{2k}$. A cost $c$ adds $\frac{c}{2}$ to it. So the seller passes half of the cost on to the buyer, not all of it.
 
-## Whole numbers of steps
+## An integer number of steps
 
 ::: example ex:mm-cinema
 A cinema charges 50 coins for a ticket and has 300 visitors a day. A survey says that each rise of the price by 5 coins loses 20 visitors. The price changes only in steps of 5 coins. Which price gives the greatest revenue?
 
 After $n$ steps, the price is $50 + 5n$ and the number of visitors is $300 - 20n$. The revenue is
 $$ R(n) = (50 + 5n)(300 - 20n) = 100(10 + n)(15 - n). $$
-The roots are $-10$ and $15$, so the vertex is at $n = 2.5$. But $n$ must be a whole number. The values at $n = 2$ and $n = 3$ are equally far from the axis, so they are equal: $100 \cdot 12 \cdot 13 = 100 \cdot 13 \cdot 12 = 15\,600$ coins. The prices 60 coins and 65 coins both give the greatest revenue (@fig:mm-cinema).
+The roots are $-10$ and $15$, so the vertex is at $n = 2.5$. But $n$ must be an integer. The values at $n = 2$ and $n = 3$ are equally far from the axis, so they are equal: $100 \cdot 12 \cdot 13 = 100 \cdot 13 \cdot 12 = 15\,600$ coins. The prices 60 coins and 65 coins both give the greatest revenue (@fig:mm-cinema).
 :::
 
 ::: figure fig:mm-cinema {fig=s15-mm-cinema width=0.8}
-The revenue of the cinema after $n$ steps of 5 coins. Only whole $n$ are allowed (the dots). The vertex of the parabola is at $n = 2.5$, between two allowed steps with equal revenue.
+The revenue of the cinema after $n$ steps of 5 coins. Only integers $n$ are allowed (the dots). The vertex of the parabola is at $n = 2.5$, between two allowed steps with equal revenue.
 :::
 
 ::: pitfall pit:mm-round
-When the variable must be a whole number, do not round the vertex blindly. Compare the whole numbers on the two sides of the vertex. The one closer to the axis wins, and when both are equally close, both win.
+When the variable must be an integer, do not round the vertex blindly. Compare the integers on the two sides of the vertex. The one closer to the axis wins, and when both are equally close, both win.
 :::
 
 ::: check chk:mm-best-price

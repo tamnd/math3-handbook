@@ -7,7 +7,7 @@ Many problems about numbers, areas and motion give quadratic equations. The meth
 ## Numbers
 
 ::: example ex:zp-consecutive
-The product of two consecutive whole numbers is 156. Find them.
+The product of two consecutive integers is 156. Find them.
 
 Let the numbers be $n$ and $n + 1$. Then $n(n + 1) = 156$, so $n^2 + n - 156 = 0$. We need two numbers with the product $-156$ and the sum 1. Since $156 = 12 \cdot 13$, they are 13 and $-12$:
 $$ (n + 13)(n - 12) = 0. $$

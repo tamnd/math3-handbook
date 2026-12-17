@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/S15-polynomials-and-quadratic-equations/05-factoring/summary.md
-source_hash: "d1bbb6b1"
+source_hash: "1baf00c6"
 translator: agent
 reviewed_by: ""
 ---

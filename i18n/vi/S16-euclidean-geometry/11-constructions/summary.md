@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/S16-euclidean-geometry/11-constructions/summary.md
-source_hash: "822a40a2"
+source_hash: "f2962dea"
 translator: agent
 reviewed_by: ""
 ---

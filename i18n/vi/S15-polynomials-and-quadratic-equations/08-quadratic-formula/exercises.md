@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/S15-polynomials-and-quadratic-equations/08-quadratic-formula/exercises.md
-source_hash: "51d42ad7"
+source_hash: "b6485b04"
 translator: agent
 reviewed_by: ""
 ---

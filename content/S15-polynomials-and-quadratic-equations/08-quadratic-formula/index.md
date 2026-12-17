@@ -4,7 +4,7 @@ title: "The quadratic formula and the discriminant"
 
 Solve the equation
 $$ 2x^2 + 3x - 1 = 0. $$
-Chapter 5 tells us that it does not factor with whole numbers: the pairs with the product $ac = -2$ are $1, -2$ and $-1, 2$, with the sums $-1$ and $1$, and neither sum is 3. Chapter 7 still solves it. Divide by 2, complete the square, and take square roots:
+Chapter 5 tells us that it does not factor with integers: the pairs with the product $ac = -2$ are $1, -2$ and $-1, 2$, with the sums $-1$ and $1$, and neither sum is 3. Chapter 7 still solves it. Divide by 2, complete the square, and take square roots:
 $$ \left(x + \frac{3}{4}\right)^2 = \frac{17}{16}, \quad\text{so}\quad x = \frac{-3 \pm \sqrt{17}}{4}. $$
 The graph of $y = 2x^2 + 3x - 1$ crosses the $x$-axis at these two numbers, near 0.28 and $-1.78$ (@fig:qf-opening).
 

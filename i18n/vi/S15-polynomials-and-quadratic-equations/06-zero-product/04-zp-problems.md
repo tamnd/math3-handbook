@@ -1,7 +1,7 @@
 ---
 title: "Các bài toán dẫn tới phương trình bậc hai"
 source: content/S15-polynomials-and-quadratic-equations/06-zero-product/04-zp-problems.md
-source_hash: "5d1d0267"
+source_hash: "52dd072a"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Biểu thức của các nghiệm"
 source: content/S15-polynomials-and-quadratic-equations/11-sum-product/03-vieta-symmetric.md
-source_hash: "b0857ba2"
+source_hash: "c89fbf18"
 translator: agent
 reviewed_by: ""
 ---

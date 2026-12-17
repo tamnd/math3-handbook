@@ -127,7 +127,7 @@ Prove Axiom 8 from the other axioms and the theorems of Chapters 1 to 8. Let the
 ::: exercise exr:cns-degree {level=4}
 (a) Show that $\sqrt2 + \sqrt3$ is a root of $x^4 - 10x^2 + 1 = 0$.
 
-(b) Find a polynomial equation with whole-number coefficients that has $\sqrt{1 + \sqrt[4]{2}}$ as a root. What is its degree?
+(b) Find a polynomial equation with integer coefficients that has $\sqrt{1 + \sqrt[4]{2}}$ as a root. What is its degree?
 
-(c) Wantzel's theorem says that each constructible length is a root of an equation with whole-number coefficients whose smallest possible degree is a power of 2. Explain why this agrees with your answers, and why it shows again that $\sqrt[3]{2}$ is not constructible, if you accept that $x^3 - 2 = 0$ is the equation of smallest degree for $\sqrt[3]{2}$.
+(c) Wantzel's theorem says that each constructible length is a root of an equation with integer coefficients whose smallest possible degree is a power of 2. Explain why this agrees with your answers, and why it shows again that $\sqrt[3]{2}$ is not constructible, if you accept that $x^3 - 2 = 0$ is the equation of smallest degree for $\sqrt[3]{2}$.
 :::

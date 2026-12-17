@@ -68,7 +68,7 @@ $$ ax^2 + bx + c = ax^2 - a(r + s)x + ars = a\big(x^2 - (r + s)x + rs\big) = a(x
 The last step is the expansion $(x - r)(x - s) = x^2 - rx - sx + rs$.
 :::
 
-The theorem turns every quadratic polynomial with $D \ge 0$ into a product of linear factors, also when the roots are not whole numbers.
+The theorem turns every quadratic polynomial with $D \ge 0$ into a product of linear factors, also when the roots are not integers.
 
 ::: example ex:vieta-factor
 (a) Factor $6x^2 - x - 15$. Here $D = 1 + 360 = 361 = 19^2$, and the roots are $\frac{1 \pm 19}{12}$, that is, $\frac53$ and $-\frac32$. By @thm:vieta-factor,

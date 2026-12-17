@@ -1,7 +1,7 @@
 ---
 title: "Nhân tử chung và nhóm hạng tử"
 source: content/S15-polynomials-and-quadratic-equations/05-factoring/01-fac-common.md
-source_hash: "e3034d02"
+source_hash: "a4a770ae"
 translator: agent
 reviewed_by: ""
 ---

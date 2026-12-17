@@ -2,7 +2,7 @@
 title: Solving any quadratic equation
 ---
 
-Chapter 6 solved [[quadratic-equation|quadratic equations]] by factoring. That method needs a factorization, and many polynomials have none with whole numbers, such as $x^2 + 6x + 4$. Completing the square needs no factorization. It solves every quadratic equation.
+Chapter 6 solved [[quadratic-equation|quadratic equations]] by factoring. That method needs a factorization, and many polynomials have none with integers, such as $x^2 + 6x + 4$. Completing the square needs no factorization. It solves every quadratic equation.
 
 ## The method
 
@@ -53,7 +53,7 @@ Solve $4x^2 - 12x + 9 = 0$.
 Step 1: $x^2 - 3x + \frac{9}{4} = 0$. Here the left side is already a square: $\left(x - \frac{3}{2}\right)^2 = 0$. So there is one solution, $x = \frac{3}{2}$. We could also see $4x^2 - 12x + 9 = (2x - 3)^2$, a [[perfect-square-trinomial|perfect square trinomial]] of Chapter 5.
 :::
 
-These five examples show all the possible outcomes. There can be two roots that are whole numbers, two roots with surds, one root, or no root. Fractions in Step 1 are not a problem, only more work.
+These five examples show all the possible outcomes. There can be two roots that are integers, two roots with surds, one root, or no root. Fractions in Step 1 are not a problem, only more work.
 
 ## Why the steps keep the solutions
 

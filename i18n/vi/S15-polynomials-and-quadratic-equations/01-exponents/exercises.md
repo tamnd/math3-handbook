@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/S15-polynomials-and-quadratic-equations/01-exponents/exercises.md
-source_hash: "455222f7"
+source_hash: "30e0cd6f"
 translator: agent
 reviewed_by: ""
 ---

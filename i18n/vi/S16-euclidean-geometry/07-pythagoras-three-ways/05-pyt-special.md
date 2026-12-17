@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Có hai tam giác vuông xuất hiện rất thường xuyên: nửa hình vuông và nửa tam giác đều. Các cạnh của chúng suy ra từ định lý Pythagore, và các góc của chúng suy ra từ các chương trước. Sau đó, mục này hỏi những tam giác vuông nào có các cạnh là số nguyên.
+Có hai tam giác vuông xuất hiện rất thường xuyên: nửa hình vuông và nửa tam giác đều. Các cạnh của chúng suy ra từ định lý Pythagore, và các góc của chúng suy ra từ các chương trước. Sau đó, mục này hỏi những tam giác vuông nào có các cạnh là số tự nhiên.
 
 ## Nửa hình vuông và nửa tam giác đều
 
@@ -40,10 +40,10 @@ Trong @prop:pyt-special (b), cạnh góc vuông đối diện với góc $30^\ci
 
 ## Bộ ba Pythagore
 
-Tam giác có các cạnh 3, 4 và 5 có các cạnh là số nguyên. Tam giác có các cạnh 5, 12 và 13 cũng vậy. Ba số nguyên dương $x$, $y$, $z$ với $x^2 + y^2 = z^2$ được gọi là một bộ ba Pythagore. Theo @thm:pyt-converse, mỗi bộ ba cho một tam giác vuông, và sợi dây ở đầu chương dùng được với mọi bộ ba. Nếu $(x, y, z)$ là một bộ ba thì $(kx, ky, kz)$ cũng là một bộ ba với mỗi số nguyên $k \ge 1$, vì $(kx)^2 + (ky)^2 = k^2 (x^2 + y^2) = (kz)^2$. Vậy các bộ ba $(6, 8, 10)$ và $(9, 12, 15)$ không phải là bộ ba mới. Một bộ ba mà ba số của nó không có ước chung nào lớn hơn 1 được gọi là bộ ba nguyên thủy. Euclid đưa ra một quy tắc tạo các bộ ba, trong Quyển X của bộ *Cơ sở* [@heath1908].
+Tam giác có các cạnh 3, 4 và 5 có các cạnh là số tự nhiên. Tam giác có các cạnh 5, 12 và 13 cũng vậy. Ba số tự nhiên dương $x$, $y$, $z$ với $x^2 + y^2 = z^2$ được gọi là một bộ ba Pythagore. Theo @thm:pyt-converse, mỗi bộ ba cho một tam giác vuông, và sợi dây ở đầu chương dùng được với mọi bộ ba. Nếu $(x, y, z)$ là một bộ ba thì $(kx, ky, kz)$ cũng là một bộ ba với mỗi số tự nhiên $k \ge 1$, vì $(kx)^2 + (ky)^2 = k^2 (x^2 + y^2) = (kz)^2$. Vậy các bộ ba $(6, 8, 10)$ và $(9, 12, 15)$ không phải là bộ ba mới. Một bộ ba mà ba số của nó không có ước chung nào lớn hơn 1 được gọi là bộ ba nguyên thủy. Euclid đưa ra một quy tắc tạo các bộ ba, trong Quyển X của bộ *Cơ sở* [@heath1908].
 
 ::: proposition prop:pyt-euclid-formula (Công thức của Euclid)
-Với các số nguyên $m > n \ge 1$, các số
+Với các số tự nhiên $m > n \ge 1$, các số
 $$ x = m^2 - n^2, \qquad y = 2mn, \qquad z = m^2 + n^2 $$
 tạo thành một bộ ba Pythagore.
 :::
@@ -66,7 +66,7 @@ $$ x^2 + y^2 = m^4 - 2m^2n^2 + n^4 + 4m^2n^2 = m^4 + 2m^2n^2 + n^4 = (m^2 + n^2)
 Dòng cuối là $2 \cdot (4, 3, 5)$, không nguyên thủy: khi $m$ và $n$ đều lẻ, cả ba số đều chẵn. Mệnh đề đảo của mệnh đề này cũng đúng. Mỗi bộ ba nguyên thủy với $y$ chẵn đều đến từ công thức của Euclid, với $m$ và $n$ không có ước chung và không cùng lẻ. @exr:pyt-all-triples phác thảo chứng minh, vốn thuộc về số học nhiều hơn là hình học.
 
 ::: example ex:pyt-triple-leg (Một bộ ba có một cạnh góc vuông cho trước)
-Có tam giác vuông nào có các cạnh là số nguyên và một cạnh góc vuông bằng 20 không? Công thức của Euclid với $2mn = 20$, tức là $mn = 10$, cho $(m, n) = (5, 2)$ hay $(10, 1)$, và các bộ ba $(21, 20, 29)$ và $(99, 20, 101)$. Với $m^2 - n^2 = 20$, ta được $(m, n) = (6, 4)$ và bộ ba $(20, 48, 52)$, tức là $4 \cdot (5, 12, 13)$. Công thức không cho mọi bộ ba: $5 \cdot (3, 4, 5) = (15, 20, 25)$ cũng có cạnh góc vuông 20. Nó gấp 5 lần bộ ba $(3, 4, 5)$, bộ ba mà công thức có cho.
+Có tam giác vuông nào có các cạnh là số tự nhiên và một cạnh góc vuông bằng 20 không? Công thức của Euclid với $2mn = 20$, tức là $mn = 10$, cho $(m, n) = (5, 2)$ hay $(10, 1)$, và các bộ ba $(21, 20, 29)$ và $(99, 20, 101)$. Với $m^2 - n^2 = 20$, ta được $(m, n) = (6, 4)$ và bộ ba $(20, 48, 52)$, tức là $4 \cdot (5, 12, 13)$. Công thức không cho mọi bộ ba: $5 \cdot (3, 4, 5) = (15, 20, 25)$ cũng có cạnh góc vuông 20. Nó gấp 5 lần bộ ba $(3, 4, 5)$, bộ ba mà công thức có cho.
 :::
 
 ::: check chk:pyt-special

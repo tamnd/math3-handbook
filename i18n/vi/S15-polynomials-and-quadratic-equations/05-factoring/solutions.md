@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/S15-polynomials-and-quadratic-equations/05-factoring/solutions.md
-source_hash: "aae81f75"
+source_hash: "f3509611"
 translator: agent
 reviewed_by: ""
 ---

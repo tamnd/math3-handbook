@@ -31,4 +31,4 @@ title: Summary
 | Square root | $\sqrt a$ from the height of a right triangle | @prop:cns-root |
 | Constructible lengths | closed under $+$, $-$, $\times$, $\div$ and $\sqrt{\ }$ | @thm:cns-field |
 | Impossibility | the cube and the trisection | @thm:cns-impossible |
-| Squaring the circle | $\pi$ is not a root of a whole-number polynomial | @thm:cns-lindemann |
+| Squaring the circle | $\pi$ is not a root of an integer polynomial | @thm:cns-lindemann |

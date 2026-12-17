@@ -51,15 +51,15 @@ Each line has an error. Find it with a check, and correct the answer.
 :::
 
 ::: exercise exr:fac-which-b {level=2}
-(a) Find all whole numbers $b$ for which $x^2 + bx - 12$ factors as $(x + p)(x + q)$ with whole numbers $p$ and $q$.
+(a) Find all integers $b$ for which $x^2 + bx - 12$ factors as $(x + p)(x + q)$ with integers $p$ and $q$.
 
-(b) Find all whole numbers $c > 0$ for which $x^2 + 8x + c$ factors in the same way.
+(b) Find all integers $c > 0$ for which $x^2 + 8x + c$ factors in the same way.
 :::
 
 ::: exercise exr:fac-rectangle {level=2}
 (a) A rectangle has the area $x^2 + 7x + 10$ cm² and one side of $x + 2$ cm. Find the other side and the perimeter.
 
-(b) A rectangle has the area $6x^2 + 11x + 3$ cm², and its sides are polynomials of degree 1 with whole number coefficients. Find the sides and the perimeter. What is the area when $x = 2$?
+(b) A rectangle has the area $6x^2 + 11x + 3$ cm², and its sides are polynomials of degree 1 with integer coefficients. Find the sides and the perimeter. What is the area when $x = 2$?
 :::
 
 ::: exercise exr:fac-fractions {level=2}
@@ -87,27 +87,27 @@ Factor.
 :::
 
 ::: exercise exr:fac-count {level=3}
-For how many whole numbers $b$ does $x^2 + bx + 36$ factor as $(x + p)(x + q)$ with whole numbers $p$ and $q$? List them, and explain why your list is complete.
+For how many integers $b$ does $x^2 + bx + 36$ factor as $(x + p)(x + q)$ with integers $p$ and $q$? List them, and explain why your list is complete.
 :::
 
 ::: exercise exr:fac-odd-square {level=3}
-Prove that for every odd whole number $n$, the number $n^2 - 1$ is divisible by 8. Hint: write $n = 2k + 1$ and factor.
+Prove that for every odd integer $n$, the number $n^2 - 1$ is divisible by 8. Hint: write $n = 2k + 1$ and factor.
 :::
 
 ::: exercise exr:fac-fifth {level=3}
-Prove that $n^5 - n$ is divisible by 30 for every whole number $n$. Hint: factor completely, and look at the remainders of $n$ when you divide by 5.
+Prove that $n^5 - n$ is divisible by 30 for every integer $n$. Hint: factor completely, and look at the remainders of $n$ when you divide by 5.
 :::
 
 ::: exercise exr:fac-hidden-square {level=3}
 (a) Show that $x^4 + x^2 + 1 = \left(x^2 + 1\right)^2 - x^2$, and factor $x^4 + x^2 + 1$ into two quadratic factors.
 
-(b) Prove that $n^4 + n^2 + 1$ is not a prime for every whole number $n \ge 2$.
+(b) Prove that $n^4 + n^2 + 1$ is not a prime for every integer $n \ge 2$.
 
 (c) Factor $x^4 + 4x^3 + 4x^2 - 9$ completely. Hint: the first three terms are a square.
 :::
 
 ::: exercise exr:fac-tiles {level=3}
-Which of $x^2 + 4x + 3$, $x^2 + 4x + 4$ and $x^2 + 4x + 5$ can be laid out with tiles as one rectangle with the sides $x + p$ and $x + q$, for whole numbers $p$ and $q$? Draw the rectangles that exist, and prove that the others do not exist.
+Which of $x^2 + 4x + 3$, $x^2 + 4x + 4$ and $x^2 + 4x + 5$ can be laid out with tiles as one rectangle with the sides $x + p$ and $x + q$, for integers $p$ and $q$? Draw the rectangles that exist, and prove that the others do not exist.
 :::
 
 ::: exercise exr:fac-fermat {level=4 source=oconnor2018p}
@@ -115,7 +115,7 @@ Pierre de Fermat devised a method to factor large numbers. A method of this kind
 
 (a) Factor $8051$ and $5959$ with this method.
 
-(b) Let $N = mn$ with odd whole numbers $m \ge n \ge 1$. Find whole numbers $a$ and $b$ with $N = a^2 - b^2$, $a + b = m$ and $a - b = n$. So the method finds every factorization of an odd number.
+(b) Let $N = mn$ with odd integers $m \ge n \ge 1$. Find integers $a$ and $b$ with $N = a^2 - b^2$, $a + b = m$ and $a - b = n$. So the method finds every factorization of an odd number.
 
 (c) Why does the method find a factorization fast when the two factors are close to each other?
 :::
@@ -124,5 +124,5 @@ Pierre de Fermat devised a method to factor large numbers. A method of this kind
 
 1. Your friend thinks that factoring is guessing, so nobody can be sure that a trinomial does not factor. Explain to your friend why a search over the pairs with the product $c$ (or $ac$) is a proof.
 2. Why do we take out the common factor first? Find an example in which a student who forgets this step still gets a correct product, but not a complete one.
-3. The polynomial $x^2 - 2$ does not factor with whole numbers, but it factors with surds. What does "factor" mean then? Discuss with $x^2 + 1$ too.
+3. The polynomial $x^2 - 2$ does not factor with integers, but it factors with surds. What does "factor" mean then? Discuss with $x^2 + 1$ too.
 4. Project: Cut tiles from paper: a few squares of side $x = 5$ cm, strips of 5 cm by 1 cm, and unit squares of 1 cm. Find all trinomials $x^2 + bx + c$ with $b \le 7$ whose tiles form a rectangle, and make a table of $b$, $c$ and the sides. What pattern do you see?

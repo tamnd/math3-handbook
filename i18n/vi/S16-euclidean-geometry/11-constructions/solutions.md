@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/S16-euclidean-geometry/11-constructions/solutions.md
-source_hash: "3cf22055"
+source_hash: "6833f4a3"
 translator: agent
 reviewed_by: ""
 ---
