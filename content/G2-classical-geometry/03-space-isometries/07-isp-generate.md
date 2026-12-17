@@ -95,7 +95,7 @@ The test file of the package runs the algorithm on three sets of generators: the
 | trace | $3$ | $\varphi$ | $1 - \varphi$ | $0$ | $-1$ |
 | angle | $0$ | $2\pi/5$ | $4\pi/5$ | $2\pi/3$ | $\pi$ |
 
-The trace determines the angle by @prop:isp-trace-angle, and in $I$ the trace also determines the class. For each element $g$ with $c \ne -1$, the test also checks that the formula above rebuilds $g$ from the output of @alg:isp-axis-angle.
+The trace determines the angle by @prop:isp-trace-angle, and in $\mathcal{I}$ the trace also determines the class. For each element $g$ with $c \ne -1$, the test also checks that the formula above rebuilds $g$ from the output of @alg:isp-axis-angle.
 
 ::: check chk:isp-generate
 1. Run @alg:isp-axis-angle by hand on $\operatorname{diag}(-1, -1, 1)$.

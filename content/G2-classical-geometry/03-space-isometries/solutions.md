@@ -23,9 +23,9 @@ title: Solutions
 :::
 
 ::: answer chk:isp-solid-groups
-1. $24$. By @prop:isp-dual-group the octahedron has the rotation group of the cube, the octahedral group $O \cong S_4$.
+1. $24$. By @prop:isp-dual-group the octahedron has the rotation group of the cube, the octahedral group $\mathcal{O} \cong S_4$.
 2. Its order is $3$. The stabilizer of a vertex has $12 / 4 = 3$ elements by @thm:act-orbit-stabilizer.
-3. A half-turn of $I$ is a rotation of order $2$, and the list in the proof of @thm:isp-icosahedral has only the half-turns about the axes through the midpoints of opposite edges. The $30$ edges give $15$ such axes.
+3. A half-turn of $\mathcal{I}$ is a rotation of order $2$, and the list in the proof of @thm:isp-icosahedral has only the half-turns about the axes through the midpoints of opposite edges. The $30$ edges give $15$ such axes.
 :::
 
 ::: answer chk:isp-finite-subgroups
@@ -37,7 +37,7 @@ title: Solutions
 ::: answer chk:isp-finite-o3
 1. $C_1 \times \{\pm I\}$.
 2. The rotation group of the box is $D_2$, so its full group is $D_2 \times \{\pm I\}$, of order $8$.
-3. The centre of $I \times \{\pm I\}$ contains $-I$, and the centre of $S_5$ is trivial.
+3. The centre of $\mathcal{I} \times \{\pm I\}$ contains $-I$, and the centre of $S_5$ is trivial.
 :::
 
 ::: answer chk:isp-generate
@@ -79,7 +79,7 @@ Put the centre of the box at $0$ and its long edges parallel to the $z$-axis. A 
 :::
 
 ::: solution exr:isp-octahedral-classes
-By @lem:isp-conjugate a conjugate of $R_{\mathbf{u}, \theta}$ is $R_{g\mathbf{u}, \theta}$. The group $O$ moves each face centre, each vertex and each edge midpoint to each other one of its kind, and it maps $\mathbf{u}$ to $-\mathbf{u}$ in each case. So the classes are: $\{I\}$; the $3$ half-turns about the face axes; the $6$ rotations by $\pm\pi/2$ about the face axes; the $8$ rotations by $\pm 2\pi/3$ about the diagonals; the $6$ half-turns about the edge axes. A face half-turn and an edge half-turn are not conjugate, since $O$ does not map a face axis to an edge axis. Under $O \cong S_4$ these classes are the identity, the $3$ products of two transpositions, the $6$ four-cycles, the $8$ three-cycles and the $6$ transpositions. For example, the edge half-turn about $(1, -1, 0)$ swaps the diagonals through $v_2$ and $v_3$ and fixes the other two.
+By @lem:isp-conjugate a conjugate of $R_{\mathbf{u}, \theta}$ is $R_{g\mathbf{u}, \theta}$. The group $\mathcal{O}$ moves each face centre, each vertex and each edge midpoint to each other one of its kind, and it maps $\mathbf{u}$ to $-\mathbf{u}$ in each case. So the classes are: $\{I\}$; the $3$ half-turns about the face axes; the $6$ rotations by $\pm\pi/2$ about the face axes; the $8$ rotations by $\pm 2\pi/3$ about the diagonals; the $6$ half-turns about the edge axes. A face half-turn and an edge half-turn are not conjugate, since $\mathcal{O}$ does not map a face axis to an edge axis. Under $\mathcal{O} \cong S_4$ these classes are the identity, the $3$ products of two transpositions, the $6$ four-cycles, the $8$ three-cycles and the $6$ transpositions. For example, the edge half-turn about $(1, -1, 0)$ swaps the diagonals through $v_2$ and $v_3$ and fixes the other two.
 :::
 
 ::: solution exr:isp-rodrigues-111
@@ -89,7 +89,7 @@ The rows are $(0, 0, 1)$, $(1, 0, 0)$, $(0, 1, 0)$, so $R = C$. The rotation by 
 :::
 
 ::: solution exr:isp-cube-48
-A symmetry of the cube fixes the centre $0$, so the group $G$ is a subgroup of $O(3)$ with $H = G \cap SO(3) = O$. The point reflection $-I$ maps $(\pm 1, \pm 1, \pm 1)$ to itself. By @thm:isp-finite-o3, $G = O \cup (-O) \cong O \times \{\pm I\}$, with $48$ elements. The opposite elements are $-g$ for $g$ in $O$. If $g$ is a half-turn, $-g$ is the reflection in the plane perpendicular to its axis. This gives $3 + 6 = 9$ reflections, in the planes $x = 0$, $y = 0$, $z = 0$ and $x = \pm y$, $y = \pm z$, $x = \pm z$. The other $15$ opposite elements are rotary reflections: $-I$, the $6$ elements $-g$ for the quarter-turns $g$, and the $8$ elements $-g$ for the rotations of order $3$.
+A symmetry of the cube fixes the centre $0$, so the group $G$ is a subgroup of $O(3)$ with $H = G \cap SO(3) = \mathcal{O}$. The point reflection $-I$ maps $(\pm 1, \pm 1, \pm 1)$ to itself. By @thm:isp-finite-o3, $G = \mathcal{O} \cup (-\mathcal{O}) \cong \mathcal{O} \times \{\pm I\}$, with $48$ elements. The opposite elements are $-g$ for $g$ in $\mathcal{O}$. If $g$ is a half-turn, $-g$ is the reflection in the plane perpendicular to its axis. This gives $3 + 6 = 9$ reflections, in the planes $x = 0$, $y = 0$, $z = 0$ and $x = \pm y$, $y = \pm z$, $x = \pm z$. The other $15$ opposite elements are rotary reflections: $-I$, the $6$ elements $-g$ for the quarter-turns $g$, and the $8$ elements $-g$ for the rotations of order $3$.
 :::
 
 ::: hint exr:isp-euler-eigen
@@ -105,11 +105,11 @@ Let $r$ be a rotation of order $5$ about $p$. The points other than $\pm p$ have
 :::
 
 ::: hint exr:isp-trace-class
-The trace fixes the angle $\theta$ in $[0, \pi]$ by @prop:isp-trace-angle. For two rotations $R_{\mathbf{u}, \theta}$ and $R_{\mathbf{u}', \theta}$, choose $g$ in $SO(3)$ with $g\mathbf{u} = \mathbf{u}'$ and use @lem:isp-conjugate. In $O$, a face half-turn and an edge half-turn both have the trace $-1$ but are not conjugate. In $I$ the trace decides the class, by the table of @sec:isp-generate.
+The trace fixes the angle $\theta$ in $[0, \pi]$ by @prop:isp-trace-angle. For two rotations $R_{\mathbf{u}, \theta}$ and $R_{\mathbf{u}', \theta}$, choose $g$ in $SO(3)$ with $g\mathbf{u} = \mathbf{u}'$ and use @lem:isp-conjugate. In $\mathcal{O}$, a face half-turn and an edge half-turn both have the trace $-1$ but are not conjugate. In $\mathcal{I}$ the trace decides the class, by the table of @sec:isp-generate.
 :::
 
 ::: hint exr:isp-full-groups
-`Generate` only needs a finite group, so it works for matrices in $O(3)$. Add `Ints` of $-I$ to the generators of @sec:isp-generate. An opposite element with the trace $1$ has the eigenvalues $-1$, $1$, $1$, so it is a reflection, and a nonzero column of $I - A$ is normal to its mirror. The $15$ mirrors of $I \times \{\pm I\}$ are perpendicular to the $15$ axes of the half-turns.
+`Generate` only needs a finite group, so it works for matrices in $O(3)$. Add `Ints` of $-I$ to the generators of @sec:isp-generate. An opposite element with the trace $1$ has the eigenvalues $-1$, $1$, $1$, so it is a reflection, and a nonzero column of $I - A$ is normal to its mirror. The $15$ mirrors of $\mathcal{I} \times \{\pm I\}$ are perpendicular to the $15$ axes of the half-turns.
 :::
 
 ::: hint exr:isp-euler-sphere

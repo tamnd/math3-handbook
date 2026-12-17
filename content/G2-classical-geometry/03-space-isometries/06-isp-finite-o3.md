@@ -34,24 +34,24 @@ If $-I$ is not in $G$, let $\pi(g) = (\det g)\, g$. This map is a homomorphism $
 For the converse, $H \cup (-H)$ is closed under products, since $-I$ commutes with each matrix. In case 3, the map $k \mapsto k$ on $H$ and $k \mapsto -k$ on $K \setminus H$ is the homomorphism $k \mapsto \chi(k)\, k$, where $\chi$ is the homomorphism $K \to K/H \cong \{\pm 1\}$. Its image is $H \cup (-(K \setminus H))$, which is therefore a group.
 :::
 
-We write $M(K, H)$ for the group of case 3, the [mixed group]{.idx} of $H$ in $K$. The pairs $(K, H)$ with $H$ of index $2$ come from @thm:isp-finite-so3. The groups $C_{2n}$, $D_n$ and $D_{2n}$ have the subgroups $C_n$, $C_n$ and $D_n$ of index $2$. The octahedral group $O \cong S_4$ has $T \cong A_4$. The groups $T$ and $I$ have no subgroup of index $2$. A subgroup of index $2$ in $A_4$ would have order $6$, and $A_4$ has none. The group $A_5$ is simple. So the finite subgroups of $O(3)$ fall into these types, up to conjugacy.
+We write $M(K, H)$ for the group of case 3, the [mixed group]{.idx} of $H$ in $K$. The pairs $(K, H)$ with $H$ of index $2$ come from @thm:isp-finite-so3. The groups $C_{2n}$, $D_n$ and $D_{2n}$ have the subgroups $C_n$, $C_n$ and $D_n$ of index $2$. The octahedral group $\mathcal{O} \cong S_4$ has $\mathcal{T} \cong A_4$. The groups $\mathcal{T}$ and $\mathcal{I}$ have no subgroup of index $2$. A subgroup of index $2$ in $A_4$ would have order $6$, and $A_4$ has none. The group $A_5$ is simple. So the finite subgroups of $O(3)$ fall into these types, up to conjugacy.
 
 | Kind | Types |
 |---|---|
-| rotations | $C_n$, $D_n$, $T$, $O$, $I$ |
-| with $-I$ | $C_n \times \{\pm I\}$, $D_n \times \{\pm I\}$, $T \times \{\pm I\}$, $O \times \{\pm I\}$, $I \times \{\pm I\}$ |
-| mixed | $M(C_{2n}, C_n)$, $M(D_n, C_n)$, $M(D_{2n}, D_n)$, $M(O, T)$ |
+| rotations | $C_n$, $D_n$, $\mathcal{T}$, $\mathcal{O}$, $\mathcal{I}$ |
+| with $-I$ | $C_n \times \{\pm I\}$, $D_n \times \{\pm I\}$, $\mathcal{T} \times \{\pm I\}$, $\mathcal{O} \times \{\pm I\}$, $\mathcal{I} \times \{\pm I\}$ |
+| mixed | $M(C_{2n}, C_n)$, $M(D_n, C_n)$, $M(D_{2n}, D_n)$, $M(\mathcal{O}, \mathcal{T})$ |
 
 That gives $7$ families with a parameter $n$ and $7$ more groups, with some types equal for small $n$. Chemists and crystallographers call these groups point groups. In a crystal only $n = 1, 2, 3, 4, 6$ can occur, as Chapter 4 shows for the plane, and Hermann Weyl explains how these groups arise in crystals [@weyl1952].
 
 ::: example ex:isp-full-tetrahedral
-Let $T_d$ be the full symmetry group of the tetrahedron with the vertices $v_1, \ldots, v_4$ of @thm:isp-tetrahedral. The tetrahedron is not mapped to itself by $-I$, since $-v_1 = (-1, -1, -1)$ is not a vertex. The reflection $\sigma$ in the plane $x = y$ fixes $v_1$ and $v_4$ and swaps $v_2$ and $v_3$, so $T_d \ne T$ and $T_d$ is of the mixed kind. In coordinates $\sigma(x, y, z) = (y, x, z)$, so $-\sigma(x, y, z) = (-y, -x, -z)$. This is the half-turn about the line through $(1, -1, 0)$, an element of $O \setminus T$. Hence $K = O$, and $T_d = M(O, T)$, with $24$ elements.
+Let $\mathcal{T}_d$ be the full symmetry group of the tetrahedron with the vertices $v_1, \ldots, v_4$ of @thm:isp-tetrahedral. The tetrahedron is not mapped to itself by $-I$, since $-v_1 = (-1, -1, -1)$ is not a vertex. The reflection $\sigma$ in the plane $x = y$ fixes $v_1$ and $v_4$ and swaps $v_2$ and $v_3$, so $\mathcal{T}_d \ne \mathcal{T}$ and $\mathcal{T}_d$ is of the mixed kind. In coordinates $\sigma(x, y, z) = (y, x, z)$, so $-\sigma(x, y, z) = (-y, -x, -z)$. This is the half-turn about the line through $(1, -1, 0)$, an element of $\mathcal{O} \setminus \mathcal{T}$. Hence $K = \mathcal{O}$, and $\mathcal{T}_d = M(\mathcal{O}, \mathcal{T})$, with $24$ elements.
 
-The group $T_d$ acts on the four vertices, faithfully as before. The reflections in the six planes through an edge and the midpoint of the opposite edge give the six transpositions, and these generate $S_4$. So $T_d \cong S_4$. The abstract group $S_4$ appears twice among the point groups, as $O$ and as $T_d$, and the two act on space in different ways. In $O$ no element of order $2$ fixes a plane, and in $T_d$ six do.
+The group $\mathcal{T}_d$ acts on the four vertices, faithfully as before. The reflections in the six planes through an edge and the midpoint of the opposite edge give the six transpositions, and these generate $S_4$. So $\mathcal{T}_d \cong S_4$. The abstract group $S_4$ appears twice among the point groups, as $\mathcal{O}$ and as $\mathcal{T}_d$, and the two act on space in different ways. In $\mathcal{O}$ no element of order $2$ fixes a plane, and in $\mathcal{T}_d$ six do.
 :::
 
 ::: check chk:isp-finite-o3
 1. Which type is the group $\{I, -I\}$?
 2. The group of a box with three different edges contains $-I$. What are its type and its order?
-3. Why is $I \times \{\pm I\}$ not isomorphic to $S_5$? (Hint: find its centre.)
+3. Why is $\mathcal{I} \times \{\pm I\}$ not isomorphic to $S_5$? (Hint: find its centre.)
 :::

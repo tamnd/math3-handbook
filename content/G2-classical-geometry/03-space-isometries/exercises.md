@@ -35,7 +35,7 @@ A box has a square base of side $1$ and the height $2$. Find its rotation group 
 :::
 
 ::: exercise exr:isp-octahedral-classes {level=2}
-Find the conjugacy classes of the octahedral group $O$. Use @lem:isp-conjugate, and match each class with a cycle type of $S_4$ under the isomorphism of @thm:isp-octahedral.
+Find the conjugacy classes of the octahedral group $\mathcal{O}$. Use @lem:isp-conjugate, and match each class with a cycle type of $S_4$ under the isomorphism of @thm:isp-octahedral.
 :::
 
 ::: exercise exr:isp-rodrigues-111 {level=2}
@@ -43,7 +43,7 @@ Use @thm:isp-rodrigues to find the matrix of the rotation by $2\pi/3$ about $\ma
 :::
 
 ::: exercise exr:isp-cube-48 {level=2}
-Show that the full symmetry group of the cube $(\pm 1, \pm 1, \pm 1)$ is $O \times \{\pm I\}$ and has $48$ elements. How many of them are reflections in planes, and how many are rotary reflections?
+Show that the full symmetry group of the cube $(\pm 1, \pm 1, \pm 1)$ is $\mathcal{O} \times \{\pm I\}$ and has $48$ elements. How many of them are reflections in planes, and how many are rotary reflections?
 :::
 
 ::: exercise exr:isp-euler-eigen {level=3}
@@ -59,11 +59,11 @@ Complete the case $(2, 3, 5)$ of @thm:isp-finite-so3. Let $\Omega$ be the orbit 
 :::
 
 ::: exercise exr:isp-trace-class {level=3}
-Show that two elements of $SO(3)$ are conjugate in $SO(3)$ if and only if they have the same trace. Is the same true in the group $O$? In $I$?
+Show that two elements of $SO(3)$ are conjugate in $SO(3)$ if and only if they have the same trace. Is the same true in the group $\mathcal{O}$? In $\mathcal{I}$?
 :::
 
 ::: exercise exr:isp-full-groups {level=3 compute=true}
-Use `Generate` of `examples/G2/rot3` with $-I$ among the generators to list the $120$ elements of $I \times \{\pm I\}$. Sort them by the determinant and the trace. Find the $15$ reflections and the planes of their mirrors, and check that the other opposite elements are rotary reflections. Do the same for the $48$ elements of the full group of the cube.
+Use `Generate` of `examples/G2/rot3` with $-I$ among the generators to list the $120$ elements of $\mathcal{I} \times \{\pm I\}$. Sort them by the determinant and the trace. Find the $15$ reflections and the planes of their mirrors, and check that the other opposite elements are rotary reflections. Do the same for the $48$ elements of the full group of the cube.
 :::
 
 ::: exercise exr:isp-euler-sphere {level=4 source=euler1776}

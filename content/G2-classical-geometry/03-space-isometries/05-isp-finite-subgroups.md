@@ -2,7 +2,7 @@
 title: Finite groups of rotations
 ---
 
-The groups $T$, $O$ and $I$ are finite groups of rotations of space. There are two more kinds that are easy to find. The rotations by the multiples of $2\pi/n$ about one axis form a cyclic group $C_n$ of order $n$. Add the $n$ half-turns about the lines in the plane perpendicular to the axis that make the angles $k\pi/n$ with a fixed line. The result is the rotation group $D_n$ of a regular $n$-gon in that plane, a dihedral group of order $2n$. In this section we prove that there are no other finite groups of rotations. Felix Klein found the list and used it to study the equation of degree five [@klein1884].
+The groups $\mathcal{T}$, $\mathcal{O}$ and $\mathcal{I}$ are finite groups of rotations of space. There are two more kinds that are easy to find. The rotations by the multiples of $2\pi/n$ about one axis form a cyclic group $C_n$ of order $n$. Add the $n$ half-turns about the lines in the plane perpendicular to the axis that make the angles $k\pi/n$ with a fixed line. The result is the rotation group $D_n$ of a regular $n$-gon in that plane, a dihedral group of order $2n$. In this section we prove that there are no other finite groups of rotations. Felix Klein found the list and used it to study the equation of degree five [@klein1884].
 
 The proof counts the points that the rotations fix on the unit sphere $S^2$.
 
@@ -36,11 +36,11 @@ If $n_1 \ge 3$, the left side is at most $1$. So $n_1 = 2$ and $1/n_2 + 1/n_3 > 
 | $(n_1, n_2, n_3)$ | $N$ | orbit sizes | group |
 |---|---|---|---|
 | $(2, 2, n)$ | $2n$ | $n$, $n$, $2$ | $D_n$ |
-| $(2, 3, 3)$ | $12$ | $6$, $4$, $4$ | $T$ |
-| $(2, 3, 4)$ | $24$ | $12$, $8$, $6$ | $O$ |
-| $(2, 3, 5)$ | $60$ | $30$, $20$, $12$ | $I$ |
+| $(2, 3, 3)$ | $12$ | $6$, $4$, $4$ | $\mathcal{T}$ |
+| $(2, 3, 4)$ | $24$ | $12$, $8$, $6$ | $\mathcal{O}$ |
+| $(2, 3, 5)$ | $60$ | $30$, $20$, $12$ | $\mathcal{I}$ |
 
-For $I$ the three orbits are the $30$ points over the midpoints of the edges of the icosahedron, the $20$ points over the centres of the faces, and the $12$ vertices. @fig:isp-poles shows them.
+For $\mathcal{I}$ the three orbits are the $30$ points over the midpoints of the edges of the icosahedron, the $20$ points over the centres of the faces, and the $12$ vertices. @fig:isp-poles shows them.
 
 ::: figure fig:isp-poles {fig=g2-isp-poles width=0.6}
 The $62$ poles of the icosahedral group on the unit sphere, with the icosahedron drawn on the sphere. The $12$ large dots are the poles of the rotations of order $5$, the $20$ middle dots those of order $3$, and the $30$ small dots those of order $2$.
@@ -66,10 +66,10 @@ $(2, 3, 4)$. Let $\Omega$ be the orbit of $6$ poles, $p$ in $\Omega$ and $r$ a r
 $(2, 3, 5)$. Let $\Omega$ be the orbit of $12$ poles. The same method shows that $\Omega$ is the set of vertices of a regular icosahedron, and that $G$ is its rotation group. @exr:isp-pole-icosahedron asks for the details.
 :::
 
-Two regular tetrahedra with centre $0$ and vertices on the unit sphere differ by a matrix $g$ in $O(3)$. If $\det g = -1$, replace $g$ by $g\sigma$, where $\sigma$ is a reflection that maps the first tetrahedron to itself. The same holds for the octahedron and the icosahedron. So each finite subgroup of $SO(3)$ is conjugate in $SO(3)$ to $C_n$, $D_n$, $T$, $O$ or $I$. The groups $D_2$, $T$, $O$ and $I$ are the rotation groups of a rectangular box with three different edges, the tetrahedron, the cube and the icosahedron.
+Two regular tetrahedra with centre $0$ and vertices on the unit sphere differ by a matrix $g$ in $O(3)$. If $\det g = -1$, replace $g$ by $g\sigma$, where $\sigma$ is a reflection that maps the first tetrahedron to itself. The same holds for the octahedron and the icosahedron. So each finite subgroup of $SO(3)$ is conjugate in $SO(3)$ to $C_n$, $D_n$, $\mathcal{T}$, $\mathcal{O}$ or $\mathcal{I}$. The groups $D_2$, $\mathcal{T}$, $\mathcal{O}$ and $\mathcal{I}$ are the rotation groups of a rectangular box with three different edges, the tetrahedron, the cube and the icosahedron.
 
 ::: check chk:isp-finite-subgroups
-1. Check the pole equation for $T$, with $N = 12$ and $(n_1, n_2, n_3) = (2, 3, 3)$.
+1. Check the pole equation for $\mathcal{T}$, with $N = 12$ and $(n_1, n_2, n_3) = (2, 3, 3)$.
 2. How many poles does the octahedral group have?
 3. What is the group $D_1$?
 :::

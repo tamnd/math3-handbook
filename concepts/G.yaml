@@ -2063,7 +2063,7 @@
     en: screw motion
     vi: phép chuyển động xoắn
   forms:
-    en: [screw motions, screw displacement, twist]
+    en: [screw motions, screw displacement]
     vi: []
   home: G2/03-space-isometries/01-isp-space
   prerequisites: [orthogonal-group]
@@ -2090,7 +2090,7 @@
     en: axis of rotation
     vi: trục quay
   forms:
-    en: [axes of rotation, rotation axis, axis]
+    en: [axes of rotation, rotation axis]
     vi: []
   home: G2/03-space-isometries/02-isp-rotations
   prerequisites: [special-orthogonal-group, eigenvalue]
@@ -2105,10 +2105,10 @@
   prerequisites: [regular-polygon]
 - id: platonic-solid
   term:
-    en: platonic solid
+    en: Platonic solid
     vi: khối Platon
   forms:
-    en: [platonic solids, Platonic solid, Platonic solids]
+    en: [Platonic solids]
     vi: []
   home: G2/03-space-isometries/03-isp-platonic
   prerequisites: [regular-polyhedron]

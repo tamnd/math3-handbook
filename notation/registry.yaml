@@ -327,6 +327,8 @@ symbols:
         scope: D1/07-generating-functions
       - meaning: the q-th constant of a linear multistep method, the coefficient of h^q y^(q)(t) in its local error, as C_q
         scope: C1/11-multistep-methods
+      - scope: G2/03-space-isometries
+        meaning: the cyclic group C_n of the rotations of space by the multiples of 2 pi/n about one axis
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -1490,6 +1492,8 @@ symbols:
         meaning: the dihedral group of order 2n, the symmetries of a regular n-gon
       - scope: P2
         meaning: the largest distance sup_x |F_n(x) - F(x)| between the empirical and the true distribution function
+      - scope: G2/03-space-isometries
+        meaning: the dihedral group of order 2n, the rotation group of a regular n-gon in space
   - latex: '\operatorname{Sur}(., .)'
     meaning: the number of surjections from an n-set onto a k-set, as \operatorname{Sur}(n, k)
     concept: surjection-count
@@ -1617,6 +1621,8 @@ symbols:
         scope: D11
       - meaning: the rotation by the angle theta about the axis e_3 in the Lorentz group, as R_theta
         scope: G2/10-hyperboloid
+      - scope: G2/03-space-isometries
+        meaning: the rotation of space by the angle theta about the unit vector u, as R_{\mathbf{u}, \theta}
   - latex: 'o(.)'
     meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
     concept: little-o-at-point
@@ -2888,6 +2894,9 @@ symbols:
     meaning: the Mycielski graph of the graph G
     concept: mycielskian
     volume: D3
+    local:
+      - scope: G2/03-space-isometries
+        meaning: the mixed group M(K, H) of a group K of rotations and a subgroup H of index 2, the set H \cup (-(K \setminus H))
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -3356,6 +3365,9 @@ symbols:
     meaning: a topology on a set X, the family of its open sets
     concept: topology
     volume: G1
+    local:
+      - scope: G2/03-space-isometries
+        meaning: the tetrahedral group, the rotation group of a regular tetrahedron with centre 0
   - latex: '\mathbb{R}_{\ell}'
     meaning: the Sorgenfrey line, the real line with the half-open intervals [a, b) as a basis
     concept: sorgenfrey-line
@@ -3650,6 +3662,22 @@ symbols:
   - latex: '\delta_{.}'
     meaning: the dilation with centre C and factor k, as \delta_{C, k}
     concept: dilation
+    volume: G2
+  # G2 Classical Geometry, Chapter 3: Isometries of space
+  - latex: '\{., .\}'
+    meaning: the Schläfli symbol {p, q} of a regular polyhedron with p-gons as faces and q faces at each vertex
+    concept: schlafli-symbol
+    volume: G2
+  - latex: '\operatorname{Rot}(.)'
+    meaning: the rotation group of a polyhedron P, the direct isometries that map P onto itself
+    volume: G2
+  - latex: '\mathcal{O}'
+    meaning: the octahedral group, the rotation group of a cube or a regular octahedron with centre 0
+    concept: octahedral-group
+    volume: G2
+  - latex: '\mathcal{I}'
+    meaning: the icosahedral group, the rotation group of a regular icosahedron or dodecahedron with centre 0
+    concept: icosahedral-group
     volume: G2
   # P2 Statistics, Chapter 11
   - latex: '\overline{Y}_{i\cdot}'

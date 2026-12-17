@@ -7,7 +7,7 @@ A cube has six square faces, three at each corner, and each face, edge and corne
 A convex polyhedron is a bounded intersection of finitely many closed half-spaces with an interior point. Its boundary is made of convex polygons, the faces. Two faces meet in an edge or a vertex or not at all, and each edge lies on exactly two faces. Two faces with a common edge make an angle, the dihedral angle at that edge.
 
 ::: definition def:isp-regular-polyhedron (Regular polyhedron)
-A **regular polyhedron** is a convex polyhedron with these properties: all its faces are congruent regular polygons, the same number of faces meet at each vertex, and all its dihedral angles are equal. A regular polyhedron is also called a **platonic solid**.
+A **regular polyhedron** is a convex polyhedron with these properties: all its faces are congruent regular polygons, the same number of faces meet at each vertex, and all its dihedral angles are equal. A regular polyhedron is also called a **Platonic solid**.
 :::
 
 ::: definition def:isp-schlafli (Schläfli symbol)
