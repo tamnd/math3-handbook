@@ -83,7 +83,7 @@ $$ \frac{1}{x} - 2 = \frac{1 - 2x}{x} < 0. $$
 Tử số bằng 0 tại $x = \frac{1}{2}$, và mẫu số bằng 0 tại $x = 0$. Một [[sign-chart|bảng xét dấu]] với hai số này cho các dấu. Với $x < 0$ tử số dương và mẫu số âm, nên phân thức âm. Với $0 < x < \frac{1}{2}$ cả hai đều dương. Với $x > \frac{1}{2}$ tử số âm và mẫu số dương. Đáp số là $x < 0$ hoặc $x > \frac{1}{2}$.
 :::
 
-@fig:ieq-reciprocal biểu diễn đáp số trên đồ thị: hyperbol $y = \frac{1}{x}$ nằm dưới đường thẳng $y = 2$ trên toàn bộ nhánh trái, và trên nhánh phải sau điểm $\left(\frac{1}{2}, 2\right)$.
+@fig:ieq-reciprocal biểu diễn đáp số trên đồ thị: đường hypebol $y = \frac{1}{x}$ nằm dưới đường thẳng $y = 2$ trên toàn bộ nhánh trái, và trên nhánh phải sau điểm $\left(\frac{1}{2}, 2\right)$.
 
 ::: figure fig:ieq-reciprocal {fig=s24-ieq-reciprocal width=0.85}
 Đồ thị của $y = \frac{1}{x}$ và đường thẳng $y = 2$. Đồ thị nằm dưới đường thẳng khi $x < 0$ và khi $x > \frac{1}{2}$, là các phần tô đậm của trục $x$. Nhân $\frac{1}{x} < 2$ với $x$ làm mất phần bên trái.
