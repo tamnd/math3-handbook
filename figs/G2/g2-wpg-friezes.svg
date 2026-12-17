@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.25pt" height="239.85pt" viewBox="0 0 359.25 239.85">
-<!-- figure g2-wpg-friezes from figs/G2/g2-wpg-friezes.py, function friezes; no label -->
-<metadata id="m3-figure">{"name": "g2-wpg-friezes", "source": "figs/G2/g2-wpg-friezes.py", "function": "friezes", "labels": [], "sha256": "2b014ae51fc46fce609d0178ae02e431e7cee6ed52784921cd3eccae85f252da", "alt": "Seven horizontal strips of flags, one under the other, each labelled on the left with a name and on the right with two symbols. From top to bottom: hop, step, sidle, spinning hop, spinning sidle, jump and spinning jump. Grey flags are mirror images of the coloured ones."}</metadata>
+<!-- figure g2-wpg-friezes from figs/G2/g2-wpg-friezes.py, function friezes; fig:wpg-friezes -->
+<metadata id="m3-figure">{"name": "g2-wpg-friezes", "source": "figs/G2/g2-wpg-friezes.py", "function": "friezes", "labels": ["fig:wpg-friezes"], "sha256": "2b014ae51fc46fce609d0178ae02e431e7cee6ed52784921cd3eccae85f252da", "alt": "Seven horizontal strips of flags, one under the other, each labelled on the left with a name and on the right with two symbols. From top to bottom: hop, step, sidle, spinning hop, spinning sidle, jump and spinning jump. Grey flags are mirror images of the coloured ones."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

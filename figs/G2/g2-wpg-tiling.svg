@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.57pt" height="145.41pt" viewBox="0 0 350.57 145.41">
-<!-- figure g2-wpg-tiling from figs/G2/g2-wpg-tiling.py, function tiling; no label -->
-<metadata id="m3-figure">{"name": "g2-wpg-tiling", "source": "figs/G2/g2-wpg-tiling.py", "function": "tiling", "labels": [], "sha256": "27bfef86043a7d0bdb51068af4f50299f2f3c307654fa2651dd80e686151fd89", "alt": "Two panels. (a) A rhombus with corners O, C1, C2 and C1' drawn dashed, and over it a tile with curved sides: the side from O to C1 is an S-shaped curve f, and the side from O to C1' is the same curve turned by 120 degrees about O; the side from C2 to C1' is a bump g, and the side from C2 to C1 is the bump turned by 120 degrees about C2. (b) Copies of the tile in three colours, one colour for each of the three turns of the point group, fill the plane. Three copies meet at each point of the kind of O, C1 or C2."}</metadata>
+<!-- figure g2-wpg-tiling from figs/G2/g2-wpg-tiling.py, function tiling; fig:wpg-tiling -->
+<metadata id="m3-figure">{"name": "g2-wpg-tiling", "source": "figs/G2/g2-wpg-tiling.py", "function": "tiling", "labels": ["fig:wpg-tiling"], "sha256": "27bfef86043a7d0bdb51068af4f50299f2f3c307654fa2651dd80e686151fd89", "alt": "Two panels. (a) A rhombus with corners O, C1, C2 and C1' drawn dashed, and over it a tile with curved sides: the side from O to C1 is an S-shaped curve f, and the side from O to C1' is the same curve turned by 120 degrees about O; the side from C2 to C1' is a bump g, and the side from C2 to C1 is the bump turned by 120 degrees about C2. (b) Copies of the tile in three colours, one colour for each of the three turns of the point group, fill the plane. Three copies meet at each point of the kind of O, C1 or C2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

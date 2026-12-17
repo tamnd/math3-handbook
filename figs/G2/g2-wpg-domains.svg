@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="89.4pt" viewBox="0 0 378.1 89.4">
-<!-- figure g2-wpg-domains from figs/G2/g2-wpg-domains.py, function domains; no label -->
-<metadata id="m3-figure">{"name": "g2-wpg-domains", "source": "figs/G2/g2-wpg-domains.py", "function": "domains", "labels": [], "sha256": "baaf57db7cdbc8ee0536fb2665cfe08a8117e89cf7ee551f05881b6ac0e637fe", "alt": "Four wallpaper patterns of flags, p1, p2, p4m and p6m, each with one coloured polygon outlined: a parallelogram cell for p1, half a cell for p2, a right isosceles triangle with one eighth of a square cell for p4m, and a triangle with angles 30, 60 and 90 degrees for p6m."}</metadata>
+<!-- figure g2-wpg-domains from figs/G2/g2-wpg-domains.py, function domains; fig:wpg-domains -->
+<metadata id="m3-figure">{"name": "g2-wpg-domains", "source": "figs/G2/g2-wpg-domains.py", "function": "domains", "labels": ["fig:wpg-domains"], "sha256": "baaf57db7cdbc8ee0536fb2665cfe08a8117e89cf7ee551f05881b6ac0e637fe", "alt": "Four wallpaper patterns of flags, p1, p2, p4m and p6m, each with one coloured polygon outlined: a parallelogram cell for p1, half a cell for p2, a right isosceles triangle with one eighth of a square cell for p4m, and a triangle with angles 30, 60 and 90 degrees for p6m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
