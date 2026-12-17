@@ -39,7 +39,7 @@ Each meridian of a [[surface-of-revolution|surface of revolution]], with a param
 ::: proposition prop:geo-equations (The geodesic equations)
 Let $\mathbf{x}$ be a chart and $\boldsymbol{\gamma}(t) = \mathbf{x}(u(t), v(t))$. Then $\boldsymbol{\gamma}$ is a geodesic if and only if
 $$ \begin{aligned} u'' + \Gamma^1_{11}\,u'^2 + 2\Gamma^1_{12}\,u'v' + \Gamma^1_{22}\,v'^2 &= 0 , \\ v'' + \Gamma^2_{11}\,u'^2 + 2\Gamma^2_{12}\,u'v' + \Gamma^2_{22}\,v'^2 &= 0 , \end{aligned} $$ {#eq:geo-equations}
-with the symbols at $(u(t), v(t))$. In index notation, $(x^k)'' + \sum_{i, j} \Gamma^k_{ij}\,(x^i)'(x^j)' = 0$ for $k = 1, 2$.
+with the symbols at $(u(t), v(t))$. These are the **geodesic equations**. In index notation, $(x^k)'' + \sum_{i, j} \Gamma^k_{ij}\,(x^i)'(x^j)' = 0$ for $k = 1, 2$.
 :::
 
 ::: proof

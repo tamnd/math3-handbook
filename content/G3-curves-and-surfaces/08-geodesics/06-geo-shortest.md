@@ -4,7 +4,7 @@ title: Geodesics and shortest curves
 
 A straight segment is the shortest curve between its end points. On a surface the geodesics take this role, but only locally: the long arc of a great circle is a geodesic and not the shortest curve. In this section we prove the two halves of the statement. A radial geodesic in a normal neighbourhood is shorter than every other curve with the same ends, and a shortest curve, run with constant speed, is a geodesic.
 
-We allow curves with corners. A curve $\boldsymbol{\alpha} \colon [a, b] \to S$ is **piecewise smooth** if it is continuous and there are points $a = t_0 < t_1 < \dots < t_k = b$ such that $\boldsymbol{\alpha}$ is smooth on each $[t_{i-1}, t_i]$. Its length is the sum of the lengths of the pieces, as in @def:ffm-length.
+We allow curves with corners. A curve $\boldsymbol{\alpha} \colon [a, b] \to S$ is piecewise smooth if it is continuous and there are points $a = t_0 < t_1 < \dots < t_k = b$ such that $\boldsymbol{\alpha}$ is smooth on each $[t_{i-1}, t_i]$. Its length is the sum of the lengths of the pieces, as in @def:ffm-length.
 
 ## Distance on a surface
 
@@ -34,7 +34,7 @@ So a geodesic is the shortest curve between any two of its points that are close
 
 ## The first variation
 
-To prove the converse we deform a curve and compute how its length changes. Let $\boldsymbol{\alpha} \colon [a, b] \to S$ be piecewise smooth, smooth on each $[t_{i-1}, t_i]$, with $\boldsymbol{\alpha}(a) = \mathbf{p}$ and $\boldsymbol{\alpha}(b) = \mathbf{q}$. A **variation** of $\boldsymbol{\alpha}$ with fixed ends is a continuous map $\mathbf{H} \colon [a, b] \times (-\delta, \delta) \to S$ that is smooth on each $[t_{i-1}, t_i] \times (-\delta, \delta)$, with $\mathbf{H}(t, 0) = \boldsymbol{\alpha}(t)$, $\mathbf{H}(a, s) = \mathbf{p}$ and $\mathbf{H}(b, s) = \mathbf{q}$. Its **variation field** is $\mathbf{W}(t) = \mathbf{H}_s(t, 0)$, a piecewise smooth tangent field along $\boldsymbol{\alpha}$ with $\mathbf{W}(a) = \mathbf{W}(b) = \mathbf{0}$. Let $L(s)$ be the length of the curve $t \mapsto \mathbf{H}(t, s)$. At a corner $t_i$ we write $\Delta\boldsymbol{\alpha}'(t_i) = \boldsymbol{\alpha}'(t_i^+) - \boldsymbol{\alpha}'(t_i^-)$ for the jump of the velocity.
+To prove the converse we deform a curve and compute how its length changes. Let $\boldsymbol{\alpha} \colon [a, b] \to S$ be piecewise smooth, smooth on each $[t_{i-1}, t_i]$, with $\boldsymbol{\alpha}(a) = \mathbf{p}$ and $\boldsymbol{\alpha}(b) = \mathbf{q}$. A variation of $\boldsymbol{\alpha}$ with fixed ends is a continuous map $\mathbf{H} \colon [a, b] \times (-\delta, \delta) \to S$ that is smooth on each $[t_{i-1}, t_i] \times (-\delta, \delta)$, with $\mathbf{H}(t, 0) = \boldsymbol{\alpha}(t)$, $\mathbf{H}(a, s) = \mathbf{p}$ and $\mathbf{H}(b, s) = \mathbf{q}$. Its variation field is $\mathbf{W}(t) = \mathbf{H}_s(t, 0)$, a piecewise smooth tangent field along $\boldsymbol{\alpha}$ with $\mathbf{W}(a) = \mathbf{W}(b) = \mathbf{0}$. Let $L(s)$ be the length of the curve $t \mapsto \mathbf{H}(t, s)$. At a corner $t_i$ we write $\Delta\boldsymbol{\alpha}'(t_i) = \boldsymbol{\alpha}'(t_i^+) - \boldsymbol{\alpha}'(t_i^-)$ for the jump of the velocity.
 
 ::: definition def:geo-energy (Energy of a curve)
 The **energy** of a piecewise smooth curve $\boldsymbol{\alpha} \colon [a, b] \to S$ is

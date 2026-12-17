@@ -99,7 +99,7 @@ In a memoir read to the Paris Academy in December 1733 [@clairaut1733], Clairaut
 :::
 
 ::: exercise exr:geo-gauss1827 {level=4 source=gauss1827}
-In Article 15 of his Disquisitiones [@gauss1827], Gauss proves: if infinitely many shortest lines of equal length are drawn on a curved surface from the same point, the line that joins their ends is normal to each of them. He adds a proof without computation. Let $AB$ and $AB'$ be shortest lines of the same length with a very small angle at $A$, and let the angle at $B$ between $BB'$ and $BA$ be $\pi/2 - \omega$ with $\omega > 0$. Take $C$ on $BA$ with $BC = BB'/\sin\omega$, and treat the small triangle $BB'C$ as plane.
+In Article 15 of his Disquisitiones [@gauss1827], Gauss proves this. Draw infinitely many shortest lines of equal length on a curved surface from the same point; then the line that joins their ends is normal to each of them. He adds a proof without computation. Let $AB$ and $AB'$ be shortest lines of the same length with a small angle at $A$, and let the angle at $B$ between $BB'$ and $BA$ be $\pi/2 - \omega$ with $\omega > 0$. Take $C$ on $BA$ with $BC = BB'/\sin\omega$, and treat the small triangle $BB'C$ as plane.
 
 1. Show that Gauss's theorem is part of @thm:geo-gauss-lemma.
 2. Show that $CB' = BC\cos\omega$ in a plane triangle $BB'C$ with these data. Deduce that the path from $A$ to $C$ and on to $B'$ has the length $AB' - BC(1 - \cos\omega)$, which is a contradiction. Which step is not exact, and why is the argument still convincing for small triangles?
@@ -107,7 +107,7 @@ In Article 15 of his Disquisitiones [@gauss1827], Gauss proves: if infinitely ma
 :::
 
 ::: exercise exr:geo-bertrand1848 {level=4 source=bertrand1848}
-In 1848 Bertrand gave a short proof that $K$ is intrinsic [@bertrand1848]. He fixes one end of a very short thread at a point $O$ of the surface and lets it turn, kept tight on the surface. The other end traces a curve whose length does not change when the surface is bent, and he computes this length. Diguet [@diguet1848] and Puiseux [@puiseux1848] gave other proofs in the same volume. Let $k_1$, $k_2$ be the principal curvatures at $O$, let $\omega$ be the angle with the first principal direction, and let $s$ be the length of the thread. Neglect terms of order $s^4$.
+In 1848 Bertrand gave a short proof that $K$ is intrinsic [@bertrand1848]. He fixes one end of a short thread at a point $O$ of the surface and lets it turn, kept tight on the surface. The other end traces a curve whose length does not change when the surface is bent, and he computes this length. Diguet [@diguet1848] and Puiseux [@puiseux1848] gave other proofs in the same volume. Let $k_1$, $k_2$ be the principal curvatures at $O$, let $\omega$ be the angle with the first principal direction, and let $s$ be the length of the thread. Neglect terms of order $s^4$.
 
 1. The radial geodesic in the direction $\omega$ has the curvature $\lvert k_n(\omega) \rvert$ at $O$, with $k_n(\omega) = k_1\cos^2\omega + k_2\sin^2\omega$ by Euler's formula @thm:gmap-euler. Explain why. Show that the projection of the curve onto the tangent plane at $O$ has the polar radius $\rho(\omega) = s - k_n(\omega)^2 s^3/6$.
 2. The curve lies at the height $h(\omega) = k_n(\omega)s^2/2$ above the tangent plane. Show that its length is $\int_0^{2\pi} \big( \rho + h_\omega^2/(2s) \big)\,d\omega = 2\pi s - \frac{\pi}{3}k_1k_2\,s^3$.

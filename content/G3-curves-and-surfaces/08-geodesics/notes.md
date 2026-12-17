@@ -18,4 +18,4 @@ Chapter 9 integrates the geodesic curvature along a closed curve and $K$ over th
 
 ## Other books
 
-[@docarmo2016, Sections 4-4, 4-6 and 4-7] treats parallel transport, the geodesic curvature, geodesics, Clairaut's relation, the exponential map, Minding's theorem and the minimizing properties of geodesics. Its Section 5-3 proves the theorem of Hopf and Rinow. [@pressley2010, Chapter 9] has the geodesic equations, the geodesics of surfaces of revolution, geodesics as shortest paths and geodesic coordinates, with many examples. Mathlib has the derivative of an inner product, which @exr:geo-lean uses, and the theorem of Picard and Lindelöf as `IsPicardLindelof` [@mathlib2026]. It does not define the geodesics of a surface.
+[@docarmo2016, Sections 4-4, 4-6 and 4-7] treats the material of this chapter, with Minding's theorem. Its Section 5-3 proves the theorem of Hopf and Rinow. [@pressley2010, Chapter 9] has the same topics with many examples. Mathlib has the derivative of an inner product, which @exr:geo-lean uses, and the theorem of Picard and Lindelöf as `IsPicardLindelof` [@mathlib2026]. It does not define the geodesics of a surface.

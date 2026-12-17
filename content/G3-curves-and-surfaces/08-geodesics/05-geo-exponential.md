@@ -17,10 +17,6 @@ The map is defined on a ball about $\mathbf{0}$. Let $V$, $\delta$ and $\varepsi
 $$ \exp_{\mathbf{p}}(\mathbf{w}) = \cos\lVert \mathbf{w} \rVert\,\mathbf{p} + \sin\lVert \mathbf{w} \rVert\,\frac{\mathbf{w}}{\lVert \mathbf{w} \rVert} . $$ {#eq:geo-exp-sphere}
 This is defined on all of $T_{\mathbf{p}}S^2$. It maps the open ball of radius $\pi$ one to one onto the sphere without the point $-\mathbf{p}$, and it maps the whole circle $\lVert \mathbf{w} \rVert = \pi$ to $-\mathbf{p}$.
 
-::: figure fig:geo-exponential {fig=g3-geo-exponential width=1.0}
-The exponential map of the unit sphere at the north pole $\mathbf{p}$. Right: the tangent plane $T_{\mathbf{p}}S^2$ with rays from $\mathbf{0}$ and the circles of radius $0.6$, $1.2$, $1.8$ and $2.4$. The dashed circle has radius $\pi$. Left: their images under $\exp_{\mathbf{p}}$, the meridians and the circles of latitude of length $2\pi\sin r$. The whole dashed circle goes to the south pole. The computer checked @eq:geo-exp-sphere against the geodesics of @alg:geo-integrate to $10^{-9}$, and the lengths $2\pi\sin r$ to $10^{-4}$.
-:::
-
 ::: theorem thm:geo-exp-diffeo (The exponential map is a local diffeomorphism)
 The differential of $\exp_{\mathbf{p}}$ at $\mathbf{0}$ is the identity of $T_{\mathbf{p}}S$. There is $\varepsilon > 0$ such that $\exp_{\mathbf{p}}$ maps the ball $B_\varepsilon(\mathbf{0})$ of $T_{\mathbf{p}}S$ diffeomorphically onto an open set of $S$.
 :::
@@ -47,7 +43,7 @@ On each set $0 < \rho < \varepsilon$, $\theta_0 < \theta < \theta_0 + 2\pi$, the
 
 The chart property holds because $\mathbf{x}$ is the composition of the polar coordinates of the plane, a diffeomorphism of this set onto the ball $B_\varepsilon(\mathbf{0})$ without a radius, with the diffeomorphism $\exp_{\mathbf{p}}$. The $\rho$-lines are the radial geodesics with unit speed, and the $\theta$-lines are the geodesic circles. The point $\mathbf{p}$ itself is not in the image, since the polar coordinates of the plane fail at $\mathbf{0}$.
 
-The next theorem is Gauss's. It says that the radial geodesics cross the geodesic circles at right angles. @fig:geo-gauss-lemma shows this on a saddle, where the circles are not round in space.
+The next theorem is the **lemma of Gauss**. It says that the radial geodesics cross the geodesic circles at right angles. @fig:geo-gauss-lemma shows this on a saddle, where the circles are not round in space.
 
 ::: theorem thm:geo-gauss-lemma (The lemma of Gauss)
 In geodesic polar coordinates $E = 1$ and $F = 0$, so the first fundamental form is
@@ -57,7 +53,7 @@ $$ ds^2 = d\rho^2 + G(\rho, \theta)\,d\theta^2 . $$ {#eq:geo-polar-metric}
 ::: proof
 For fixed $\theta$, the curve $\rho \mapsto \mathbf{x}(\rho, \theta)$ is the geodesic with the unit initial velocity $\cos\theta\,\mathbf{e}_1 + \sin\theta\,\mathbf{e}_2$. So $E = \langle \mathbf{x}_\rho, \mathbf{x}_\rho \rangle = 1$, and $\mathbf{x}_{\rho\rho}$ is normal to $S$. Then
 $$ F_\rho = \langle \mathbf{x}_{\rho\rho}, \mathbf{x}_\theta \rangle + \langle \mathbf{x}_\rho, \mathbf{x}_{\theta\rho} \rangle = 0 + \tfrac12\,\frac{\partial}{\partial\theta}\langle \mathbf{x}_\rho, \mathbf{x}_\rho \rangle = \tfrac12\,E_\theta = 0 . $$
-So $F$ does not depend on $\rho$. Now let $\rho \to 0$ with $\theta$ fixed. By the chain rule, $\mathbf{x}_\theta = d(\exp_{\mathbf{p}})_{\mathbf{w}}\big(\rho(-\sin\theta\,\mathbf{e}_1 + \cos\theta\,\mathbf{e}_2)\big)$ with $\mathbf{w} = \rho\cos\theta\,\mathbf{e}_1 + \rho\sin\theta\,\mathbf{e}_2$. The differential is continuous in $\mathbf{w}$, so it is bounded near $\mathbf{0}$, and $\mathbf{x}_\theta \to \mathbf{0}$. Since $\lVert \mathbf{x}_\rho \rVert = 1$, we get $F = \langle \mathbf{x}_\rho, \mathbf{x}_\theta \rangle \to 0$. A function of $\theta$ alone with the limit $0$ is $0$.
+So $F$ does not depend on $\rho$. Now let $\rho \to 0$ with $\theta$ fixed. By the chain rule, $\mathbf{x}_\theta = d(\exp_{\mathbf{p}})_{\mathbf{w}}\big(\rho(-\sin\theta\,\mathbf{e}_1 + \cos\theta\,\mathbf{e}_2)\big)$ with $\mathbf{w} = \rho\cos\theta\,\mathbf{e}_1 + \rho\sin\theta\,\mathbf{e}_2$. The differential is continuous in $\mathbf{w}$, so it is bounded near $\mathbf{0}$, and $\mathbf{x}_\theta \to \mathbf{0}$. Since $\lVert \mathbf{x}_\rho \rVert = 1$, we get $F = \langle \mathbf{x}_\rho, \mathbf{x}_\theta \rangle \to 0$. A function of $\theta$ only with the limit $0$ is $0$.
 :::
 
 On an abstract surface the same proof works with covariant derivatives, by @eq:geo-covariant-rules and the symmetry $\Gamma^k_{ij} = \Gamma^k_{ji}$.
