@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.7pt" height="161.65pt" viewBox="0 0 362.7 161.65">
 <!-- figure g3-rsf-mesh from figs/G3/g3-rsf-mesh.py, function meshfig; fig:rsf-mesh -->
-<metadata id="m3-figure">{"name": "g3-rsf-mesh", "source": "figs/G3/g3-rsf-mesh.py", "function": "meshfig", "labels": ["fig:rsf-mesh"], "sha256": "207513ea7bc0b9f8a680e4945886f5870436ed73cb87db7002e84c5c08a6a32c", "alt": "Two panels. Left: a sphere covered by a grid of 16 by 8 cells in longitude and latitude, each cell cut into two triangles. Right: four points on logarithmic axes, the error of the mesh area falling from about 4 times 10 to the -2 at n = 25 to about 6 times 10 to the -4 at n = 200, along a dashed line of slope -2."}</metadata>
+<metadata id="m3-figure">{"name": "g3-rsf-mesh", "source": "figs/G3/g3-rsf-mesh.py", "function": "meshfig", "labels": ["fig:rsf-mesh"], "sha256": "ca6e26b8057425797ea71d92e7c87fe28fc49cc0b12cc94e100db957bebf7293", "alt": "Two panels. Left: a sphere covered by a grid of 16 by 8 cells in longitude and latitude, each cell cut into two triangles. Right: four points on logarithmic axes, the error of the mesh area falling from about 4 times 10 to the -2 at n = 25 to about 6 times 10 to the -4 at n = 200, along a dashed line of slope -2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -461,19 +461,19 @@
 <use xlink:href="#glyph-2-3" x="190.779" y="68.419"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-3" x="208.594" y="89.7"/>
-<use xlink:href="#glyph-0-4" x="212.084" y="89.7"/>
-<use xlink:href="#glyph-0-5" x="214.446" y="89.7"/>
-<use xlink:href="#glyph-0-6" x="218.955" y="89.7"/>
+<use xlink:href="#glyph-0-3" x="245.366" y="115.157"/>
+<use xlink:href="#glyph-0-4" x="248.855" y="115.157"/>
+<use xlink:href="#glyph-0-5" x="251.217" y="115.157"/>
+<use xlink:href="#glyph-0-6" x="255.726" y="115.157"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-7" x="223.661" y="89.7"/>
+<use xlink:href="#glyph-0-7" x="260.432" y="115.157"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-3" x="231.886" y="89.7"/>
+<use xlink:href="#glyph-1-3" x="268.657" y="115.157"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-5" x="239.669" y="89.7"/>
+<use xlink:href="#glyph-1-5" x="276.441" y="115.157"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="264.018" y="154.176"/>

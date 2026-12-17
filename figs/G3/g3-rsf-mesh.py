@@ -66,4 +66,4 @@ def meshfig(a, b):
     b.path([T(x, y) for x, y in zip(X, Y)], color="accent", width=0.8)
     for x, y in zip(X, Y):
         b.point(T(x, y), r=1.6, color="accent")
-    b.label(T(X[1], Y[0] - 0.3 - 2 * (X[1] - X[0])), r"\text{slope } -2", pos="below left", color="muted")
+    b.label(T(X[2], Y[0] - 0.3 - 2 * (X[2] - X[0])), r"\text{slope } -2", pos="below left", color="muted")
