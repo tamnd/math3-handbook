@@ -1,7 +1,7 @@
 ---
 title: "Tính không ổn định và việc tìm hàm Lyapunov"
 source: content/N4-ordinary-differential-equations/10-lyapunov/07-lyap-instability.md
-source_hash: ""
+source_hash: "9e76f750"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Con lắc ngược $u' = v$, $v' = \sin u$ với $V = uv$. Miền $G$ (tô bóng
 
 Không có phương pháp tổng quát nào tìm được một hàm Lyapunov. Trong thực hành, ta thử các ứng viên từ ba nguồn. Nguồn thứ nhất là năng lượng hoặc một tích phân đầu của một hệ gần đó. Nguồn thứ hai là một dạng toàn phương từ phương trình Lyapunov của tuyến tính hóa (@cor:lyap-linearization). Nguồn thứ ba là một tổng các số hạng với các hệ số tự do, được chọn sao cho $\dot V$ có dấu xác định, như trong @ex:lyap-find-quadratic. Mỗi ứng viên cho một miền nằm trong miền hút, và các miền này có thể khác nhau nhiều.
 
-Với con lắc có ma sát $x_1' = x_2$, $x_2' = -\sin x_1 - \frac12 x_2$, ta có ba câu trả lời.
+Với con lắc tắt dần $x_1' = x_2$, $x_2' = -\sin x_1 - \frac12 x_2$, ta có ba câu trả lời.
 
 1. Dạng toàn phương của @ex:lyap-pendulum-quadratic cho một ellipse $V \le c_1$ nằm trong miền hút. Hàm `LargestLevel` tìm được $c_1 \approx 9.28$, và ellipse có diện tích $\pi c_1 / \sqrt{\det P} \approx 14.14$.
 2. Năng lượng cùng với nguyên lý LaSalle (@ex:lyap-damped-pendulum) cho miền $|x_1| < \pi$, $|x_2| < 2 \cos(x_1/2)$, nơi $E < 2$. Diện tích của nó là $\int_{-\pi}^{\pi} 4 \cos(x_1/2) \, dx_1 = 16$.

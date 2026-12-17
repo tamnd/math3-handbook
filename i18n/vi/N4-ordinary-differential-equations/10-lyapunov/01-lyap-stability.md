@@ -1,7 +1,7 @@
 ---
 title: "Điểm cân bằng ổn định và không ổn định"
 source: content/N4-ordinary-differential-equations/10-lyapunov/01-lyap-stability.md
-source_hash: ""
+source_hash: "6fb3f28d"
 translator: agent
 reviewed_by: ""
 ---

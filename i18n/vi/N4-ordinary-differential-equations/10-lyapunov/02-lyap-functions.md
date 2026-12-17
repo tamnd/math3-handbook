@@ -1,7 +1,7 @@
 ---
 title: "Hàm Lyapunov"
 source: content/N4-ordinary-differential-equations/10-lyapunov/02-lyap-functions.md
-source_hash: ""
+source_hash: "f5c1c17c"
 translator: agent
 reviewed_by: ""
 ---

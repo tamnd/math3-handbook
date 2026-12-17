@@ -1,12 +1,12 @@
 ---
 title: "Nguyên lý bất biến LaSalle"
 source: content/N4-ordinary-differential-equations/10-lyapunov/05-lyap-lasalle.md
-source_hash: ""
+source_hash: "07563e40"
 translator: agent
 reviewed_by: ""
 ---
 
-Với con lắc có ma sát $x_1' = x_2$, $x_2' = -\sin x_1 - b x_2$, năng lượng có $\dot E = -b x_2^2$, triệt tiêu trên toàn bộ trục $x_1$. Vậy $E$ không phải là một hàm Lyapunov chặt, và @thm:lyap-asymptotic không áp dụng được. Dù vậy, @fig:lyap-opening cho thấy điều xảy ra: năng lượng giảm với những bậc phẳng, vào những thời điểm nghiệm cắt trục $x_1$. Một nghiệm không thể ở lại trên trục, vì trường cắt ngang trục trừ tại các điểm cân bằng. Vậy năng lượng tiếp tục giảm, và nghiệm dần tới $\mathbf{0}$. Nguyên lý bất biến LaSalle biến lập luận này thành một định lý: một nghiệm dần tới phần của tập $\dot V = 0$ mà một quỹ đạo trọn vẹn có thể ở lại trong đó.
+Với con lắc tắt dần $x_1' = x_2$, $x_2' = -\sin x_1 - b x_2$, năng lượng có $\dot E = -b x_2^2$, triệt tiêu trên toàn bộ trục $x_1$. Vậy $E$ không phải là một hàm Lyapunov chặt, và @thm:lyap-asymptotic không áp dụng được. Dù vậy, @fig:lyap-opening cho thấy điều xảy ra: năng lượng giảm với những bậc phẳng, vào những thời điểm nghiệm cắt trục $x_1$. Một nghiệm không thể ở lại trên trục, vì trường cắt ngang trục trừ tại các điểm cân bằng. Vậy năng lượng tiếp tục giảm, và nghiệm dần tới $\mathbf{0}$. Nguyên lý bất biến LaSalle biến lập luận này thành một định lý: một nghiệm dần tới phần của tập $\dot V = 0$ mà một quỹ đạo trọn vẹn có thể ở lại trong đó.
 
 ## Điểm giới hạn của một nghiệm
 
@@ -54,7 +54,7 @@ Cho $\mathbf{p}$ là một điểm cân bằng, và cho $V \colon U \to \mathbb{
 
 ## Các ví dụ
 
-::: example ex:lyap-damped-pendulum (Con lắc có ma sát)
+::: example ex:lyap-damped-pendulum (Con lắc tắt dần)
 Cho $b > 0$, và xét $x_1' = x_2$, $x_2' = -\sin x_1 - b x_2$ trên $U = \{ \mathbf{x} : |x_1| < \pi \}$. Năng lượng $E = \frac12 x_2^2 + 1 - \cos x_1$ là một hàm Lyapunov tại $\mathbf{0}$ trên $U$, với $\dot E = -b x_2^2$. Vậy $Z$ là đoạn $x_2 = 0$, $|x_1| < \pi$. Trên một quỹ đạo nằm trong $Z$ ta có $x_2 = 0$ với mọi $t$, do đó $x_2' = -\sin x_1 = 0$ và $x_1 = 0$. Vậy quỹ đạo duy nhất trong $Z$ là điểm cân bằng, và @cor:lyap-lasalle-asymptotic chứng tỏ $\mathbf{0}$ ổn định tiệm cận.
 
 Định lý còn cho một miền nằm trong miền hút. Với $c < 2$, tập $\Omega = \{ \mathbf{x} \in U : E(\mathbf{x}) \le c \}$ là compact, vì $E \ge 2$ tại những nơi có $|x_1| = \pi$. Nó bất biến dương, vì $E$ không tăng dọc theo các nghiệm và một nghiệm trong $\Omega$ không thể tới các đường thẳng $|x_1| = \pi$. Tập con bất biến duy nhất của nó trong $\{ x_2 = 0 \}$ là $\{ \mathbf{0} \}$. Vậy mọi nghiệm xuất phát trong $U$ với $E < 2$ đều dần tới $\mathbf{0}$. Đây là miền nằm bên trong hai đường phân lưu của con lắc không ma sát.
@@ -73,11 +73,11 @@ Hệ @eq:lyap-lasalle-system với $V = (x_1^2 + x_2^2 - 1)^2$ và $\dot V = -4 
 :::
 
 ::: pitfall pit:lyap-lasalle-set (Tập $E$ không phải là giới hạn)
-@thm:lyap-lasalle nói rằng các nghiệm dần tới $M$, không phải tới $E$, và không phải tới một điểm duy nhất. Với con lắc có ma sát, $E$ là cả một đoạn của trục $x_1$, nhưng $M$ là một điểm. Trong @ex:lyap-lasalle-circle tập $M$ là một đường tròn, và nghiệm chạy vòng quanh nó mãi mãi mà không có giới hạn. Ngoài ra, định lý cần tập compact bất biến dương $\Omega$. Thiếu nó, một nghiệm có thể thoát ra vô cùng trong khi $V$ giảm.
+@thm:lyap-lasalle nói rằng các nghiệm dần tới $M$, không phải tới $E$, và không phải tới một điểm duy nhất. Với con lắc tắt dần, $E$ là cả một đoạn của trục $x_1$, nhưng $M$ là một điểm. Trong @ex:lyap-lasalle-circle tập $M$ là một đường tròn, và nghiệm chạy vòng quanh nó mãi mãi mà không có giới hạn. Ngoài ra, định lý cần tập compact bất biến dương $\Omega$. Thiếu nó, một nghiệm có thể thoát ra vô cùng trong khi $V$ giảm.
 :::
 
 ::: check chk:lyap-lasalle
 1. Với $x_1' = x_2$, $x_2' = -x_1$ và $V = x_1^2 + x_2^2$, tìm $E$ và $M$ trong đĩa $V \le 1$. @thm:lyap-lasalle nói gì?
 2. Tìm $\omega(\boldsymbol{\xi})$ cho nghiệm của $x_1' = -x_1$, $x_2' = -2 x_2$ đi qua một điểm $\boldsymbol{\xi}$ bất kỳ.
-3. Với lò xo có ma sát $x_1' = x_2$, $x_2' = -x_1 - x_2$ và $V = x_1^2 + x_2^2$, tìm $Z$ và kiểm tra điều kiện của @cor:lyap-lasalle-asymptotic.
+3. Với lò xo tắt dần $x_1' = x_2$, $x_2' = -x_1 - x_2$ và $V = x_1^2 + x_2^2$, tìm $Z$ và kiểm tra điều kiện của @cor:lyap-lasalle-asymptotic.
 :::

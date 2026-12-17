@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N4-ordinary-differential-equations/10-lyapunov/exercises.md
-source_hash: ""
+source_hash: "f653d16d"
 translator: agent
 reviewed_by: ""
 ---
@@ -141,7 +141,7 @@ Cho $\mathbf{f}$ thuộc lớp $C^1$ trên $\mathbb{R}^n$ với $\mathbf{f}(\mat
 ::: exercise exr:lyap-lyapunov-paper {level=4 source=lyapunov1992}
 Luận án của Lyapunov [@lyapunov1992] có hai phương pháp. Phương pháp thứ hai dùng các hàm $V$ của các độ lệch $x_1, \dots, x_n$ so với một chuyển động.
 
-1. Tìm định nghĩa của ông về một chuyển động ổn định, và so sánh nó với @def:lyap-stable. Cái gì đóng vai trò của $\mathbf{p}$, và "chuyển động bị nhiễu" của ông là gì?
+1. Tìm định nghĩa của ông về một chuyển động ổn định, và so sánh nó với @def:lyap-stable. Cái gì đóng vai trò của $\mathbf{p}$, và “chuyển động bị nhiễu” của ông là gì?
 2. Tìm định lý của ông về tính ổn định với một hàm $V$ có đạo hàm mang dấu ngược lại hoặc triệt tiêu, và định lý của ông về tính ổn định tiệm cận. So sánh các giả thiết của chúng với @thm:lyap-stability và @thm:lyap-asymptotic.
 3. Tìm định lý đầu tiên của ông về tính không ổn định, và so sánh nó với trường hợp đơn giản nhất của @thm:lyap-chetaev.
 4. Tìm kết quả của ông về các hệ tuyến tính với hệ số hằng và một dạng toàn phương $V$. So sánh nó với @thm:lyap-equation.

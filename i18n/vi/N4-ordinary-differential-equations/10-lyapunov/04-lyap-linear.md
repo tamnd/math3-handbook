@@ -1,7 +1,7 @@
 ---
 title: "Hệ tuyến tính và phương trình Lyapunov"
 source: content/N4-ordinary-differential-equations/10-lyapunov/04-lyap-linear.md
-source_hash: ""
+source_hash: "3407cc81"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,14 +77,14 @@ trong đó $2 \mathbf{y}^{\mathsf T} P A \mathbf{y} = \mathbf{y}^{\mathsf T} (A^
 
 Hệ quả cho nhiều hơn định lý của Chương 9: nó cho tốc độ suy giảm (@exr:lyap-exponential), và cùng với @prop:lyap-sublevel nó cho một miền nằm trong miền hút.
 
-::: example ex:lyap-pendulum-quadratic (Con lắc có ma sát)
+::: example ex:lyap-pendulum-quadratic (Con lắc tắt dần)
 Với $x_1' = x_2$, $x_2' = -\sin x_1 - \frac12 x_2$, tuyến tính hóa tại $\mathbf{0}$ là $A = \begin{pmatrix} 0 & 1 \\ -1 & -\frac12 \end{pmatrix}$, với các trị riêng $(-1 \pm i\sqrt{15})/4$. Phương pháp của @ex:lyap-equation-2x2 cho
 $$ P = \begin{pmatrix} 9/4 & 1/2 \\ 1/2 & 2 \end{pmatrix} . $$
 Đạo hàm của $V = \mathbf{x}^{\mathsf T} P \mathbf{x}$ dọc theo trường phi tuyến là $2 \mathbf{x}^{\mathsf T} P \mathbf{f}(\mathbf{x})$. Một chương trình cho thấy nó âm trên các ellipse $V = c$ với $0 < c < c_1 \approx 9.28$, và nó triệt tiêu tại một điểm của ellipse $V = c_1$. Theo @prop:lyap-sublevel, với $U = \{ V < c_1 \}$, mỗi ellipse đóng $V \le c$ với $c < c_1$ nằm trong miền hút của $\mathbf{0}$. Hình bên phải của @fig:lyap-quadratic minh họa điều này. Chương trình lấy mẫu $2000$ mức và $720$ góc, nên đây là một phép tính chứ không phải một chứng minh. @exr:lyap-pendulum-level yêu cầu một chứng minh với một $c$ nhỏ hơn.
 :::
 
 ::: figure fig:lyap-quadratic {fig=n4-lyap-quadratic width=1.0}
-Các hàm Lyapunov bậc hai từ @eq:lyap-equation với $Q = I$. Trái: $A = \begin{pmatrix} 0 & 1 \\ -2 & -3 \end{pmatrix}$ và các ellipse $\mathbf{x}^{\mathsf T} P \mathbf{x} = c$ với $c = 0.25$, $0.5$, $1$ và $1.5$, được các quỹ đạo của $\mathbf{x}' = A\mathbf{x}$ cắt theo hướng vào trong. Phải: con lắc có ma sát của @ex:lyap-pendulum-quadratic. $\dot V$ của nó âm trên các ellipse với $c < c_1 \approx 9.28$ và triệt tiêu tại điểm được đánh dấu trên ellipse $c = c_1$ (màu nhấn).
+Các hàm Lyapunov bậc hai từ @eq:lyap-equation với $Q = I$. Trái: $A = \begin{pmatrix} 0 & 1 \\ -2 & -3 \end{pmatrix}$ và các ellipse $\mathbf{x}^{\mathsf T} P \mathbf{x} = c$ với $c = 0.25$, $0.5$, $1$ và $1.5$, được các quỹ đạo của $\mathbf{x}' = A\mathbf{x}$ cắt theo hướng vào trong. Phải: con lắc tắt dần của @ex:lyap-pendulum-quadratic. $\dot V$ của nó âm trên các ellipse với $c < c_1 \approx 9.28$ và triệt tiêu tại điểm được đánh dấu trên ellipse $c = c_1$ (màu nhấn).
 :::
 
 ## Giải phương trình bằng chương trình

@@ -1,7 +1,7 @@
 ---
 title: "Hệ gradient và hệ Hamilton"
 source: content/N4-ordinary-differential-equations/10-lyapunov/06-lyap-gradient-hamiltonian.md
-source_hash: ""
+source_hash: "6b585581"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,7 +93,7 @@ Tại $\mathbf{0}$ tuyến tính hóa là $x_1' = x_2$, $x_2' = x_1$, với các
 Hệ Hamilton của $H = \frac12 x_2^2 + \frac14 x_1^4 - \frac12 x_1^2$. Các quỹ đạo là các đường mức $H = -0.2$ và $-0.1$ bên trong hai giếng và $H = 0.15$ và $0.6$ bao quanh cả hai giếng. Chúng chạy theo chiều kim đồng hồ. Hình số tám $H = 0$ (màu nhấn) gồm điểm yên ngựa tại $\mathbf{0}$ và hai quỹ đạo dần tới nó khi $t \to \infty$ và khi $t \to -\infty$.
 :::
 
-Ma sát biến một hệ Hamilton thành một hệ có $H$ giảm. Với con lắc có ma sát của @ex:lyap-damped-pendulum, $\dot H = -b x_2^2$, và điểm cân bằng ổn định trở thành ổn định tiệm cận.
+Ma sát biến một hệ Hamilton thành một hệ có $H$ giảm. Với con lắc tắt dần của @ex:lyap-damped-pendulum, $\dot H = -b x_2^2$, và điểm cân bằng ổn định trở thành ổn định tiệm cận.
 
 ::: pitfall pit:lyap-euler-energy (Một phương pháp số có thể làm thay đổi tính ổn định)
 Một quỹ đạo tính bằng máy của một hệ Hamilton không nhất thiết giữ $H$ không đổi. Với $x_1' = x_2$, $x_2' = -x_1$, một bước của phương pháp Euler với bước $h$ biến $(x_1, x_2)$ thành $(x_1 + h x_2, x_2 - h x_1)$. Một phép tính ngắn cho $(x_1 + h x_2)^2 + (x_2 - h x_1)^2 = (1 + h^2)(x_1^2 + x_2^2)$. Vậy các điểm tính được xoắn ốc ra ngoài, và tâm ổn định trông như không ổn định. Phương pháp Runge-Kutta cổ điển (@alg:foe-rk4) làm $H$ thay đổi ít hơn nhiều, nhưng cũng không giữ nó chính xác. Hãy kiểm tra giá trị của $H$ dọc theo một quỹ đạo tính được trước khi tin vào hình vẽ của nó.

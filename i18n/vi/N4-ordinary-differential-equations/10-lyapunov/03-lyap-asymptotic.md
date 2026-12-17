@@ -1,7 +1,7 @@
 ---
 title: "Ổn định tiệm cận và miền hút"
 source: content/N4-ordinary-differential-equations/10-lyapunov/03-lyap-asymptotic.md
-source_hash: ""
+source_hash: "b4ad4971"
 translator: agent
 reviewed_by: ""
 ---

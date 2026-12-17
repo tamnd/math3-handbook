@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N4-ordinary-differential-equations/10-lyapunov/solutions.md
-source_hash: ""
+source_hash: "71ac4ab5"
 translator: agent
 reviewed_by: ""
 ---
@@ -168,7 +168,7 @@ theorem lyap_antitone (x y : ℝ → ℝ)
 :::
 
 ::: solution exr:lyap-krasovskii
-1. $\mathbf{f}(\mathbf{x}) = \int_0^1 D\mathbf{f}(s\mathbf{x}) \mathbf{x} \, ds$ vì $\mathbf{f}(\mathbf{0}) = \mathbf{0}$. Với mỗi ma trận $B$, $\mathbf{x}^{\mathsf T} B \mathbf{x} = \frac12 \mathbf{x}^{\mathsf T} (B + B^{\mathsf T}) \mathbf{x}$, và giả thiết cho $\mathbf{x}^{\mathsf T} D\mathbf{f}(s\mathbf{x}) \mathbf{x} \le -\frac12 \lVert \mathbf{x} \rVert^2$. Theo bất đẳng thức Cauchy–Schwarz, $\lVert \mathbf{x} \rVert \lVert \mathbf{f}(\mathbf{x}) \rVert \ge \frac12 \lVert \mathbf{x} \rVert^2$.
+1. $\mathbf{f}(\mathbf{x}) = \int_0^1 D\mathbf{f}(s\mathbf{x}) \mathbf{x} \, ds$ vì $\mathbf{f}(\mathbf{0}) = \mathbf{0}$. Với mỗi ma trận $B$, $\mathbf{x}^{\mathsf T} B \mathbf{x} = \frac12 \mathbf{x}^{\mathsf T} (B + B^{\mathsf T}) \mathbf{x}$, và giả thiết cho $\mathbf{x}^{\mathsf T} D\mathbf{f}(s\mathbf{x}) \mathbf{x} \le -\frac12 \lVert \mathbf{x} \rVert^2$. Theo bất đẳng thức Cauchy-Schwarz, $\lVert \mathbf{x} \rVert \lVert \mathbf{f}(\mathbf{x}) \rVert \ge \frac12 \lVert \mathbf{x} \rVert^2$.
 2. $\nabla V = 2 D\mathbf{f}^{\mathsf T} \mathbf{f}$, nên $\dot V = 2 \mathbf{f}^{\mathsf T} D\mathbf{f} \, \mathbf{f} = \mathbf{f}^{\mathsf T} (D\mathbf{f} + D\mathbf{f}^{\mathsf T}) \mathbf{f} \le -\lVert \mathbf{f} \rVert^2$.
 3. Theo phần 1, $V(\mathbf{x}) \ge \frac14 \lVert \mathbf{x} \rVert^2$, nên $V$ dương trừ tại $\mathbf{0}$, và $\{ V \le c \}$ đóng và nằm trong hình cầu bán kính $2\sqrt c$. Theo phần 2, $\dot V < 0$ trừ tại $\mathbf{0}$. Vậy mọi $\Omega_c$ đều nằm trong miền hút, và hợp của chúng là $\mathbb{R}^n$.
 4. $D\mathbf{f} + D\mathbf{f}^{\mathsf T} + I = \begin{pmatrix} -3 - 6 x_1^2 & 2 \\ 2 & -3 - 6 x_2^2 \end{pmatrix}$ có vết âm và định thức $(3 + 6x_1^2)(3 + 6x_2^2) - 4 \ge 5$, nên nó xác định âm.
