@@ -2444,6 +2444,69 @@
     vi: []
   home: G3/06-gauss-curvature/07-gcv-discrete
   prerequisites: [mean-curvature, angle-defect]
+- id: curvilinear-polygon
+  term:
+    en: curvilinear polygon
+    vi: đa giác cong
+  forms:
+    en: [curvilinear polygons]
+    vi: []
+  home: G3/09-local-gauss-bonnet/02-lgb-simple-regions
+  prerequisites: [regular-surface, orientable-surface]
+- id: exterior-angle-of-polygon
+  term:
+    en: exterior angle of a curvilinear polygon
+    vi: góc ngoài của đa giác cong
+  forms:
+    en: [exterior angle, exterior angles]
+    vi: [góc ngoài]
+  home: G3/09-local-gauss-bonnet/02-lgb-simple-regions
+  prerequisites: [curvilinear-polygon]
+- id: simple-region
+  term:
+    en: simple region
+    vi: miền đơn
+  forms:
+    en: [simple regions]
+    vi: []
+  home: G3/09-local-gauss-bonnet/02-lgb-simple-regions
+  prerequisites: [curvilinear-polygon, jordan-curve-theorem]
+- id: local-gauss-bonnet-theorem
+  term:
+    en: local Gauss-Bonnet theorem
+    vi: định lý Gauss-Bonnet địa phương
+  forms:
+    en: [Gauss-Bonnet theorem for a simple region]
+    vi: []
+  home: G3/09-local-gauss-bonnet/03-lgb-theorem
+  prerequisites: [simple-region, exterior-angle-of-polygon, gauss-curvature, greens-theorem, theorem-of-turning-tangents]
+- id: geodesic-triangle
+  term:
+    en: geodesic triangle
+    vi: tam giác trắc địa
+  forms:
+    en: [geodesic triangles, geodesic polygon]
+    vi: [đa giác trắc địa]
+  home: G3/09-local-gauss-bonnet/04-lgb-triangles
+  prerequisites: [curvilinear-polygon]
+- id: holonomy-angle
+  term:
+    en: holonomy angle
+    vi: góc holonomy
+  forms:
+    en: [holonomy]
+    vi: [holonomy]
+  home: G3/09-local-gauss-bonnet/05-lgb-holonomy
+  prerequisites: [curvilinear-polygon, gauss-curvature]
+- id: foucault-pendulum
+  term:
+    en: Foucault pendulum
+    vi: con lắc Foucault
+  forms:
+    en: [Foucault's pendulum]
+    vi: []
+  home: G3/09-local-gauss-bonnet/05-lgb-holonomy
+  prerequisites: [holonomy-angle]
 - id: normal-variation
   term:
     en: normal variation
