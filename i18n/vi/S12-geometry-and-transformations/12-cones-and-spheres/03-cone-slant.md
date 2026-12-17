@@ -1,7 +1,7 @@
 ---
 title: Mặt ngoài của hình nón
 source: content/S12-geometry-and-transformations/12-cones-and-spheres/03-cone-slant.md
-source_hash: ""
+source_hash: "978f64da"
 translator: agent
 reviewed_by: ""
 ---

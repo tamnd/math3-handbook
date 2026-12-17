@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S12-geometry-and-transformations/12-cones-and-spheres/notes.md
-source_hash: ""
+source_hash: "5aa29953"
 translator: agent
 reviewed_by: ""
 ---

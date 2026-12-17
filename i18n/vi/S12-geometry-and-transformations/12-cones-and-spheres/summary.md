@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S12-geometry-and-transformations/12-cones-and-spheres/summary.md
-source_hash: ""
+source_hash: "c1b64d41"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Diện tích mặt cầu
 source: content/S12-geometry-and-transformations/12-cones-and-spheres/05-cone-sphere-area.md
-source_hash: ""
+source_hash: "3cf4203d"
 translator: agent
 reviewed_by: ""
 ---

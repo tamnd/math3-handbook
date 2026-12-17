@@ -1,7 +1,7 @@
 ---
 title: Hình chóp
 source: content/S12-geometry-and-transformations/12-cones-and-spheres/01-cone-pyramids.md
-source_hash: ""
+source_hash: "413dd214"
 translator: agent
 reviewed_by: ""
 ---

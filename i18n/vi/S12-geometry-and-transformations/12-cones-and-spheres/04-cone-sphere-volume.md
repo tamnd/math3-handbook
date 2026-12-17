@@ -1,7 +1,7 @@
 ---
 title: Thể tích của hình cầu
 source: content/S12-geometry-and-transformations/12-cones-and-spheres/04-cone-sphere-volume.md
-source_hash: ""
+source_hash: "b484c56a"
 translator: agent
 reviewed_by: ""
 ---

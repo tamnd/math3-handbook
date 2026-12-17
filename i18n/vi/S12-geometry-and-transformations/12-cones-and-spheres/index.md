@@ -1,7 +1,7 @@
 ---
 title: Hình nón và hình cầu
 source: content/S12-geometry-and-transformations/12-cones-and-spheres/index.md
-source_hash: ""
+source_hash: "b994ada9"
 translator: agent
 reviewed_by: ""
 ---

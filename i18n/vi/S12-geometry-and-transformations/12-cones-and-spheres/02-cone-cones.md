@@ -1,7 +1,7 @@
 ---
 title: Hình nón
 source: content/S12-geometry-and-transformations/12-cones-and-spheres/02-cone-cones.md
-source_hash: ""
+source_hash: "f0800ab7"
 translator: agent
 reviewed_by: ""
 ---
