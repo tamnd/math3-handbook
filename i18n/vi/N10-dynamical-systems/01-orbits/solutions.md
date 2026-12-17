@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N10-dynamical-systems/01-orbits/solutions.md
-source_hash: "264affbb"
+source_hash: "a5dfacf9"
 translator: agent
 reviewed_by: ""
 ---
@@ -118,15 +118,15 @@ Ta có $f^n(x) = x^{2^n}$. Các điểm $0$ và $1$ là điểm bất động, v
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | $2^n$ | $128$ | $256$ | $512$ | $1024$ | $2048$ | $4096$ | $8192$ | $16384$ |
 | $N = 10^5$ | $128$ | $254$ | $502$ | $982$ | $1928$ | $3760$ | $7218$ | $13560$ |
-| $N = 10^6$ | $128$ | $256$ | $508$ | $1006$ | $2004$ | $3982$ | $7874$ | $15468$ |
+| $N = 10^6$ | $128$ | $254$ | $508$ | $1006$ | $2004$ | $3982$ | $7874$ | $15468$ |
 
 Với $n \le 6$ cả hai lưới đều cho $2^n$.
 
-3. Theo @prop:orb-tent-logistic, các khúc của $L^n$ là ảnh qua $h$ của các khúc $[j/2^n, (j + 1)/2^n]$ của $T^n$. Gần giữa khoảng $h' \approx \pi/2$, và các khúc có độ rộng khoảng $1.6 \cdot 2^{-n}$. Gần hai đầu mút $h(x) \approx (\pi x/2)^2$ và $1 - h(1 - x) \approx (\pi x/2)^2$, nên các khúc hẹp hơn nhiều, và hai giao điểm nằm ở hai phía của một điểm gãy đến rất gần nhau. Hai giao điểm cuối cùng, ảnh của $1 - 1/(2^n - 1)$ và $1 - 1/(2^n + 1)$, cách nhau khoảng $\pi^2 \, 8^{-n}$. Với $n = 8$ chúng là $0.9999621$ và $0.9999626$, nằm giữa cùng hai điểm của lưới với $N = 10^5$, nên hai lần đổi dấu của chúng triệt tiêu nhau. Một lưới có thể bỏ sót hai điểm nằm gần nhau hơn bước lưới, và khoảng cách nhỏ nhất giữa hai điểm co lại như $8^{-n}$.
+3. Theo @prop:orb-tent-logistic, các khúc của $L^n$ là ảnh qua $h$ của các khúc $[j/2^n, (j + 1)/2^n]$ của $T^n$. Gần giữa khoảng $h' \approx \pi/2$, và các khúc có độ rộng khoảng $1.6 \cdot 2^{-n}$. Gần hai đầu mút $h(x) \approx (\pi x/2)^2$ và $1 - h(1 - x) \approx (\pi x/2)^2$, nên các khúc hẹp hơn nhiều, và hai giao điểm nằm ở hai phía của một điểm gãy đến rất gần nhau. Hai giao điểm cuối cùng, ảnh của $1 - 1/(2^n - 1)$ và $1 - 1/(2^n + 1)$, cách nhau khoảng $\pi^2 \, 8^{-n}$. Với $n = 8$ chúng là $0.9999621$ và $0.9999626$, nằm giữa cùng hai điểm kề nhau của cả hai lưới, nên hai lần đổi dấu của chúng triệt tiêu nhau. Một lưới có thể bỏ sót hai điểm nằm gần nhau hơn bước lưới, và khoảng cách nhỏ nhất giữa hai điểm co lại như $8^{-n}$.
 :::
 
 ::: solution exr:orb-lean
-Ánh xạ biến $0$ thành $-1$ và $-1$ thành $0$, và `norm_num` tính $f^{[2]}(0)$ khi mục tiêu đã được mở ra thành `f^[2] 0 = 0`. Điểm $0$ không là điểm bất động, vì $f(0) = -1$. `Function.minimalPeriod_eq_prime` của Mathlib nói rằng một điểm không là điểm bất động và có chu kỳ là một số nguyên tố $p$ thì có chu kỳ nhỏ nhất $p$. Tệp đã được kiểm tra với Mathlib.
+Ánh xạ biến $0$ thành $-1$ và $-1$ thành $0$, và `norm_num` tính $f^{[2]}(0)$ khi mục tiêu đã được mở ra thành `f^[2] 0 = 0`. Điểm $0$ không là điểm bất động, vì $f(0) = -1$. `Function.minimalPeriod_eq_prime` của Mathlib nói rằng nếu $p$ là một số nguyên tố và $x$ là một điểm tuần hoàn có chu kỳ $p$ mà không là điểm bất động, thì chu kỳ nhỏ nhất của $x$ là $p$. Tệp đã được kiểm tra với Mathlib.
 
 ```lean
 import Mathlib
@@ -164,7 +164,7 @@ theorem zero_minimalPeriod :
 ::: solution exr:orb-subgroup-rotation
 1. Cho $a > 0$. Nếu $a \notin G$, có $g_1 > g_2$ trong $G \cap (a, 2a)$, và $g_1 - g_2 \in G \cap (0, a)$, điều này không thể xảy ra. Vậy $a \in G$. Với $g \in G$, phần tử $g - \lfloor g/a \rfloor a$ của $G$ nằm trong $[0, a)$, nên nó bằng $0$, và $G = a\mathbb{Z}$. Nếu $a = 0$, thì với mỗi $\varepsilon > 0$ có một $g \in G$ với $0 < g < \varepsilon$, và các bội của $g$ gặp mọi khoảng có độ dài $\varepsilon$.
 2. Nếu $\mathbb{Z} + \alpha\mathbb{Z} = a\mathbb{Z}$, thì $1 = ka$ và $\alpha = ja$ với các số nguyên $j$ và $k$, và $\alpha = j/k$ là số hữu tỉ.
-3. Theo phần 1, với mỗi $\varepsilon > 0$ có các số nguyên $n \ne 0$ và $m$ với $|n\alpha + m| < \varepsilon$. Thay $n$ bằng $-n$ nếu cần, $k = |n| \ge 1$ và $R_\alpha^k$ di chuyển mọi điểm một khoảng nhỏ hơn $\varepsilon$, và khác $0$. Phần cuối của chứng minh của @thm:orb-irrational-rotation chỉ ra rằng quỹ đạo thuận của $0$ gặp mọi cung có độ dài $\varepsilon$. Quỹ đạo thuận của $x$ là quỹ đạo thuận của $0$ dịch đi $x$, nên nó cũng trù mật.
+3. Theo phần 1 và phần 2, với mỗi $\varepsilon > 0$ có các số nguyên $n \ne 0$ và $m$ với $|n\alpha + m| < \varepsilon$. Thay $n$ bằng $-n$ nếu cần, $k = |n| \ge 1$ và $R_\alpha^k$ di chuyển mọi điểm một khoảng nhỏ hơn $\varepsilon$, và khác $0$. Phần cuối của chứng minh của @thm:orb-irrational-rotation chỉ ra rằng quỹ đạo thuận của $0$ gặp mọi cung có độ dài $\varepsilon$. Quỹ đạo thuận của $x$ là quỹ đạo thuận của $0$ dịch đi $x$, nên nó cũng trù mật.
 :::
 
 ::: solution exr:orb-chebyshev

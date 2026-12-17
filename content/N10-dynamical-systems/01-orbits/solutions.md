@@ -114,15 +114,15 @@ We have $f^n(x) = x^{2^n}$. The points $0$ and $1$ are fixed, and $-1$ is eventu
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | $2^n$ | $128$ | $256$ | $512$ | $1024$ | $2048$ | $4096$ | $8192$ | $16384$ |
 | $N = 10^5$ | $128$ | $254$ | $502$ | $982$ | $1928$ | $3760$ | $7218$ | $13560$ |
-| $N = 10^6$ | $128$ | $256$ | $508$ | $1006$ | $2004$ | $3982$ | $7874$ | $15468$ |
+| $N = 10^6$ | $128$ | $254$ | $508$ | $1006$ | $2004$ | $3982$ | $7874$ | $15468$ |
 
 For $n \le 6$ both grids give $2^n$.
 
-3. By @prop:orb-tent-logistic the laps of $L^n$ are the images under $h$ of the laps $[j/2^n, (j + 1)/2^n]$ of $T^n$. Near the middle $h' \approx \pi/2$, and the laps have the width of about $1.6 \cdot 2^{-n}$. Near the ends $h(x) \approx (\pi x/2)^2$ and $1 - h(1 - x) \approx (\pi x/2)^2$, so the laps are much narrower, and two crossings that lie on either side of a corner come close together. The last two crossings, the images of $1 - 1/(2^n - 1)$ and $1 - 1/(2^n + 1)$, are about $\pi^2 \, 8^{-n}$ apart. For $n = 8$ they are $0.9999621$ and $0.9999626$, which lie between the same two points of the grid with $N = 10^5$, so their sign changes cancel. A grid can miss two points that lie closer together than its spacing, and the smallest distance between two of the points shrinks like $8^{-n}$.
+3. By @prop:orb-tent-logistic the laps of $L^n$ are the images under $h$ of the laps $[j/2^n, (j + 1)/2^n]$ of $T^n$. Near the middle $h' \approx \pi/2$, and the laps have the width of about $1.6 \cdot 2^{-n}$. Near the ends $h(x) \approx (\pi x/2)^2$ and $1 - h(1 - x) \approx (\pi x/2)^2$, so the laps are much narrower, and two crossings that lie on either side of a corner come close together. The last two crossings, the images of $1 - 1/(2^n - 1)$ and $1 - 1/(2^n + 1)$, are about $\pi^2 \, 8^{-n}$ apart. For $n = 8$ they are $0.9999621$ and $0.9999626$, which lie between the same two neighbouring points of both grids, so their sign changes cancel. A grid can miss two points that lie closer together than its spacing, and the smallest distance between two of the points shrinks like $8^{-n}$.
 :::
 
 ::: solution exr:orb-lean
-The map sends $0$ to $-1$ and $-1$ to $0$, and `norm_num` evaluates $f^{[2]}(0)$ once the goal is unfolded to `f^[2] 0 = 0`. The point $0$ is not fixed, since $f(0) = -1$. Mathlib's `Function.minimalPeriod_eq_prime` says that a point of a prime period $p$ that is not fixed has the least period $p$. The file was checked against Mathlib.
+The map sends $0$ to $-1$ and $-1$ to $0$, and `norm_num` evaluates $f^{[2]}(0)$ once the goal is unfolded to `f^[2] 0 = 0`. The point $0$ is not fixed, since $f(0) = -1$. Mathlib's `Function.minimalPeriod_eq_prime` says that if $p$ is a prime number and $x$ is a periodic point of period $p$ that is not fixed, then the least period of $x$ is $p$. The file was checked against Mathlib.
 
 ```lean
 import Mathlib
@@ -160,7 +160,7 @@ theorem zero_minimalPeriod :
 ::: solution exr:orb-subgroup-rotation
 1. Let $a > 0$. If $a \notin G$, there are $g_1 > g_2$ in $G \cap (a, 2a)$, and $g_1 - g_2 \in G \cap (0, a)$, which is impossible. So $a \in G$. For $g \in G$, the element $g - \lfloor g/a \rfloor a$ of $G$ lies in $[0, a)$, so it is $0$, and $G = a\mathbb{Z}$. If $a = 0$, then for each $\varepsilon > 0$ there is a $g \in G$ with $0 < g < \varepsilon$, and the multiples of $g$ meet every interval of length $\varepsilon$.
 2. If $\mathbb{Z} + \alpha\mathbb{Z} = a\mathbb{Z}$, then $1 = ka$ and $\alpha = ja$ for integers $j$ and $k$, and $\alpha = j/k$ is rational.
-3. By part 1, for each $\varepsilon > 0$ there are integers $n \ne 0$ and $m$ with $|n\alpha + m| < \varepsilon$. Replacing $n$ by $-n$ if needed, $k = |n| \ge 1$ and $R_\alpha^k$ moves every point by less than $\varepsilon$, and not by $0$. The end of the proof of @thm:orb-irrational-rotation shows that the forward orbit of $0$ meets every arc of length $\varepsilon$. The forward orbit of $x$ is that of $0$ moved by $x$, so it is dense too.
+3. By parts 1 and 2, for each $\varepsilon > 0$ there are integers $n \ne 0$ and $m$ with $|n\alpha + m| < \varepsilon$. Replacing $n$ by $-n$ if needed, $k = |n| \ge 1$ and $R_\alpha^k$ moves every point by less than $\varepsilon$, and not by $0$. The end of the proof of @thm:orb-irrational-rotation shows that the forward orbit of $0$ meets every arc of length $\varepsilon$. The forward orbit of $x$ is that of $0$ moved by $x$, so it is dense too.
 :::
 
 ::: solution exr:orb-chebyshev
