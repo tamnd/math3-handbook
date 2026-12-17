@@ -120,7 +120,7 @@ Setting it equal to $-I$ gives $a = \frac12$, $b = \frac16$ and $c = \frac13$.
 :::
 
 ::: solution exr:lyap-lean
-By the chain rule, $V' = 2 x x' + 2 y y' = -2x^2 - 2y^2$. In Lean, `HasDerivAt.pow` and `HasDerivAt.add` give the derivative, and `ring` matches the form. The function $V$ has a derivative that is not positive, so it is antitone by `antitone_of_hasDerivAt_nonpos`, and `nlinarith` checks the sign. The file was checked against Mathlib.
+By the chain rule, $V' = 2 x x' + 2 y y' = -2x^2 - 2y^2$. In Lean, `HasDerivAt.pow` and `HasDerivAt.add` give the derivative, and `ring` matches the form. The function $V$ has a derivative that is not positive, so it is antitone by `antitone_of_hasDerivAt_nonpos`, and after `show` states the sign condition, `nlinarith` checks it. The file was checked against Mathlib.
 
 ```lean
 theorem lyap_deriv (x y : ℝ → ℝ) (t : ℝ)
@@ -136,6 +136,7 @@ theorem lyap_antitone (x y : ℝ → ℝ)
     Antitone (fun t => x t ^ 2 + y t ^ 2) := by
   apply antitone_of_hasDerivAt_nonpos (fun t => lyap_deriv x y t (hx t) (hy t))
   intro t
+  show -2 * (x t ^ 2 + y t ^ 2) ≤ 0
   nlinarith [sq_nonneg (x t), sq_nonneg (y t)]
 ```
 :::
