@@ -1,0 +1,9 @@
+title: Giải phương trình lượng giác
+budget: 24
+concepts: [trigonometric-equation, trig-general-solution]
+figures: [s19-teq-tide, s19-teq-circle, s19-teq-interval, s19-teq-harmonic]
+sources: [gelfand2001, axler2012]
+source: content/S19-trigonometry/12-trig-equations/chapter.yaml
+source_hash: "00321c2e"
+translator: agent
+reviewed_by: ""
