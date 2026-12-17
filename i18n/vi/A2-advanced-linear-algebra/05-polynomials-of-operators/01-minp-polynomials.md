@@ -59,7 +59,7 @@ return q.trim(), r
 
 Gói `examples/A2/poly` lưu một đa thức dưới dạng danh sách các hệ số hữu tỉ của nó, nên các phép tính là chính xác. Chẳng hạn, nó chia $x^4 + 1$ cho $x^2 + x + 1$ và được
 $$ x^4 + 1 = (x^2 - x)(x^2 + x + 1) + (x + 1). $$
-Với $b = x - c$, số dư là một hằng số, và thay $x = c$ cho thấy nó bằng $a(c)$. Vậy $x - c$ chia hết $a$ đúng khi $a(c) = 0$: đây là định lý nhân tử, nay trên một trường bất kỳ. Một đa thức khác không bậc $m$ có nhiều nhất $m$ nghiệm trong $F$, vì mỗi nghiệm tách ra một nhân tử bậc $1$.
+Với $b = x - c$, số dư là một hằng số, và thay $x = c$ cho thấy nó bằng $a(c)$. Vậy $x - c$ chia hết $a$ đúng khi $a(c) = 0$: đây là định lý về nghiệm và nhân tử, nay trên một trường bất kỳ. Một đa thức khác không bậc $m$ có nhiều nhất $m$ nghiệm trong $F$, vì mỗi nghiệm tách ra một nhân tử bậc $1$.
 
 ## Ước chung lớn nhất
 

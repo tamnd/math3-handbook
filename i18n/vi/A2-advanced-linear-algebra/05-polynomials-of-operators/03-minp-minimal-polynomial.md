@@ -30,7 +30,7 @@ Cho $T$ là một toán tử trên một không gian hữu hạn chiều $V \neq
 :::
 
 ::: proof
-Phần 1 là phép đếm số chiều ở trên cùng với @lem:minp-killing. Với phần 2, cho $Tv = \lambda v$ với $v \neq 0$. Theo @prop:minp-eigen-poly, $0 = m_T(T) v = m_T(\lambda) v$, nên $m_T(\lambda) = 0$. Ngược lại, cho $m_T(\lambda) = 0$. Theo định lý nhân tử, $m_T = (x - \lambda) q$ với $\deg q < \deg m_T$. Khi đó $q(T) \neq 0$, theo cách chọn $m_T$, nên $w = q(T) v \neq 0$ với một $v$ nào đó. Và $(T - \lambda I) w = m_T(T) v = 0$, nên $w$ là một vectơ riêng với trị riêng $\lambda$.
+Phần 1 là phép đếm số chiều ở trên cùng với @lem:minp-killing. Với phần 2, cho $Tv = \lambda v$ với $v \neq 0$. Theo @prop:minp-eigen-poly, $0 = m_T(T) v = m_T(\lambda) v$, nên $m_T(\lambda) = 0$. Ngược lại, cho $m_T(\lambda) = 0$. Theo định lý về nghiệm và nhân tử, $m_T = (x - \lambda) q$ với $\deg q < \deg m_T$. Khi đó $q(T) \neq 0$, theo cách chọn $m_T$, nên $w = q(T) v \neq 0$ với một $v$ nào đó. Và $(T - \lambda I) w = m_T(T) v = 0$, nên $w$ là một vectơ riêng với trị riêng $\lambda$.
 :::
 
 Định lý cho các trị riêng mà không cần định thức. Đa thức đặc trưng cũng có các trị riêng là nghiệm, và Mục 5.4 chỉ ra rằng $m_T$ chia hết nó. Hai đa thức có thể khác nhau ở số mũ của các nhân tử.

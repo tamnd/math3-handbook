@@ -41,7 +41,7 @@ Cho $|G| = pq$. Số $n_q$ các $q$-nhóm con Sylow chia hết $p$ và bằng $1
 
 Theo @prop:hom-aut-cyclic, $\operatorname{Aut}(\mathbb{Z}/q) = \{\mu_a : a \in U(q)\} \cong U(q)$. Vậy $\varphi_1 = \mu_a$ với $a^p = 1$ trong $U(q)$. Nếu $a = 1$, thì $G \cong \mathbb{Z}/q \times \mathbb{Z}/p \cong \mathbb{Z}/pq$ theo @thm:sdp-crt.
 
-Cho $a \neq 1$. Các phần tử $x$ của $U(q)$ với $x^p = 1$ là nghiệm của đa thức $x^p - 1$ trên trường $\mathbb{Z}/q$. Một đa thức bậc $p$ trên một trường có nhiều nhất $p$ nghiệm, theo định lý nhân tử, như trên $\mathbb{R}$. Vì $p$ chia hết $|U(q)| = q - 1$, định lý Cauchy (@thm:act-cauchy) cho một phần tử $b$ cấp $p$ trong $U(q)$. Các lũy thừa thứ $p$ của nó là nghiệm, nên các nghiệm chính là các phần tử của $\langle b \rangle$. Do đó $a = b^k$ với $0 < k < p$, và $\gcd(k, p) = 1$. Theo thảo luận sau @prop:sdp-isomorphic-twists, $a$ và $b$ cho các tích đẳng cấu. Vậy $G$ đẳng cấu với tích ứng với $b$.
+Cho $a \neq 1$. Các phần tử $x$ của $U(q)$ với $x^p = 1$ là nghiệm của đa thức $x^p - 1$ trên trường $\mathbb{Z}/q$. Một đa thức bậc $p$ trên một trường có nhiều nhất $p$ nghiệm, theo định lý về nghiệm và nhân tử, như trên $\mathbb{R}$. Vì $p$ chia hết $|U(q)| = q - 1$, định lý Cauchy (@thm:act-cauchy) cho một phần tử $b$ cấp $p$ trong $U(q)$. Các lũy thừa thứ $p$ của nó là nghiệm, nên các nghiệm chính là các phần tử của $\langle b \rangle$. Do đó $a = b^k$ với $0 < k < p$, và $\gcd(k, p) = 1$. Theo thảo luận sau @prop:sdp-isomorphic-twists, $a$ và $b$ cho các tích đẳng cấu. Vậy $G$ đẳng cấu với tích ứng với $b$.
 
 Tích này không abel: $(0, 1)(1, 0) = (b, 1)$, trong khi $(1, 0)(0, 1) = (1, 1)$, và $b \neq 1$. Vậy hai nhóm không đẳng cấu, và cả hai đều tồn tại.
 :::
