@@ -1,0 +1,9 @@
+title: "Ánh xạ trơn và không gian tiếp xúc"
+budget: 36
+concepts: [smooth-map-of-manifolds, manifold-diffeomorphism, derivation-at-point, tangent-space-manifold, tangent-vector-manifold, differential-of-manifold-map, coordinate-tangent-vectors, velocity-of-curve-manifold, tangent-bundle, cotangent-space, cotangent-bundle, covector]
+figures: [g4-tgt-opening, g4-tgt-smooth-in-charts, g4-tgt-velocities, g4-tgt-derivation, g4-tgt-differential, g4-tgt-coordinate-change, g4-tgt-tangent-bundle, g4-tgt-double-cover, g4-tgt-covector]
+sources: [whitney1936, chevalley1946, milnor1956, kervaire1960, lee2013, tu2011, mathlib2026]
+source: content/G4-manifolds/02-tangent-spaces/chapter.yaml
+source_hash: "8aeb0f8e"
+translator: agent
+reviewed_by: ""

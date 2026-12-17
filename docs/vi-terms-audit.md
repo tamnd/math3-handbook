@@ -393,6 +393,29 @@ G4 Chapter 1 chose these words. They are not registry concepts.
 | n-fold extended manifold (Riemann) | đa tạp mở rộng n lần |
 | instance (Lean) | thể hiện |
 
+G4 Chapter 2 chose these words. They are not registry concepts.
+
+| English | Vietnamese |
+|---|---|
+| local representative (of a map) | biểu diễn địa phương |
+| natural chart (of the tangent bundle) | bản đồ tự nhiên |
+| fibre | thớ |
+| zero section | lát cắt không |
+| pushforward | ánh xạ đẩy tới |
+| antipodal map | ánh xạ đối tâm |
+| exotic sphere | mặt cầu lạ |
+| homotopy sphere | mặt cầu đồng luân |
+| homotopy equivalent | tương đương đồng luân |
+| plumbing (to plumb) | dán ống |
+| germ (of functions) | mầm hàm |
+| rulings (of a cylinder) | đường sinh |
+| flow (of a vector field) | luồng |
+| central difference | sai phân trung tâm |
+| Leibniz rule, product rule | quy tắc Leibniz, quy tắc tích |
+| Hadamard's lemma | bổ đề Hadamard |
+| height function | hàm độ cao |
+| model with corners (Mathlib) | mô hình có góc |
+
 ### 5.5 Probability theory (P3)
 
 The P3 front matter chose these words. The chapters of P3 may make some of them registry concepts, and then the registry term rules.
