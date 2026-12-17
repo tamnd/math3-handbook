@@ -69,7 +69,7 @@ is a homeomorphism of the plane, in fact smooth with a smooth inverse, and with 
 $$ u' = -x = -u , \qquad v' = y + x^2 - \frac{2x^2}{3} = v . $$
 So $\mathbf{h}$ carries the flow of @eq:lzn-quadratic-saddle to the flow of the linearization, on the whole plane. It straightens the parabola into the $u$-axis. @fig:lzn-conjugacy shows the linear portrait and its image under $\mathbf{h}^{-1}$.
 
-::: figure fig:lzn-conjugacy {fig=n4-lzn-conjugacy width=1.0}
+::: figure fig:lzn-conjugacy {fig=n4-lzn-conjugacy width=0.8}
 Left: the linear saddle $u' = -u$, $v' = v$ with a grid and some orbits. Right: the images of the same grid and orbits under $\mathbf{h}^{-1}(u, v) = (u, v - u^2/3)$, which are the orbits of @eq:lzn-quadratic-saddle. The $u$-axis becomes the parabola $y = -x^2/3$ (accent), the set of points whose solutions tend to the saddle.
 :::
 
