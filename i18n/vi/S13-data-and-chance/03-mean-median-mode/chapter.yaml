@@ -1,0 +1,9 @@
+title: "Trung tâm của dữ liệu: số trung bình cộng, số trung vị và mốt"
+budget: 24
+concepts: [data-median, data-mode, measure-of-centre, outlier]
+figures: [s13-mid-opening, s13-mid-table, s13-mid-median, s13-mid-shift, s13-mid-outlier, s13-mid-shapes]
+sources: [freedman2007, rusczyk2011, kodaira1992, miller2026m]
+source: content/S13-data-and-chance/03-mean-median-mode/chapter.yaml
+source_hash: "8418ca8e"
+translator: agent
+reviewed_by: ""
