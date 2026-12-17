@@ -66,7 +66,7 @@ In the second definition the two maps commute, and so do the rotation and the tr
 
 A [glide reflection]{.idx sub="in space"} of space is the reflection in a plane $\Pi$ followed by a translation by a vector $\mathbf{t} \ne 0$ parallel to $\Pi$. @fig:isp-screw shows a screw motion and its powers. The figure turns by $\theta$ and climbs by $\mathbf{t}$ at each step, so its corners lie on helices around the axis.
 
-::: figure fig:isp-screw {fig=g2-isp-screw width=0.8}
+::: figure fig:isp-screw {fig=g2-isp-screw width=0.5}
 A triangle and its images under the powers $s, s^2, \ldots, s^6$ of a screw motion $s$. Here $s$ turns by $\pi/3$ about the vertical axis $\ell$ and climbs by a fixed step. The grey curve is the helix of one vertex.
 :::
 
