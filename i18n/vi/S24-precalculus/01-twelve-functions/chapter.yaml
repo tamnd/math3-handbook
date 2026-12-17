@@ -1,0 +1,9 @@
+title: "Mười hai hàm số cần nhận ra ngay khi nhìn thấy"
+budget: 24
+concepts: [basic-function, logistic-function, bounded-function]
+figures: [s24-twf-opening, s24-twf-powers, s24-twf-reciprocal, s24-twf-root-mirror, s24-twf-exp-log, s24-twf-logistic, s24-twf-circle-wave, s24-twf-waves, s24-twf-abs-floor, s24-twf-round, s24-twf-bounded, s24-twf-ends]
+sources: [oconnor2005fn, euler1748, oconnor1998e, kleiner1989, miller2026fn, cajori1928, verhulst1838, axler2012, simmons1981, rusczyk2009, wu2020c, graham1994]
+source: content/S24-precalculus/01-twelve-functions/chapter.yaml
+source_hash: "26f21760"
+translator: agent
+reviewed_by: ""
