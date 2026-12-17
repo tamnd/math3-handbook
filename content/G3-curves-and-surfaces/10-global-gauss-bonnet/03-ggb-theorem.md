@@ -5,7 +5,7 @@ title: The global Gauss-Bonnet theorem
 Cut the unit sphere into the four triangles of the tetrahedron. Each triangle $T$ has geodesic sides, and by @thm:lgb-gauss-bonnet its three exterior angles $\theta_1, \theta_2, \theta_3$ satisfy $\iint_T K\,dA + \theta_1 + \theta_2 + \theta_3 = 2\pi$. At each vertex three triangles meet, and each of them has the interior angle $\frac{2\pi}{3}$ there, so each exterior angle is $\frac{\pi}{3}$. So each triangle has $\iint_T K\,dA = 2\pi - \pi = \pi$, and the four triangles together have $4\pi$, the area of the sphere. The angles at the vertices did all the work: around each vertex they add up to $2\pi$. The proof of the global theorem is this count, done for any triangulation. @fig:ggb-proof shows the two facts that make it work.
 
 ::: figure fig:ggb-proof {fig=g3-ggb-proof width=1.0}
-Two triangles of a triangulation of a surface with a common edge. Each triangle carries its positively oriented boundary, with the triangle on its left. Along the common edge the two arrows point in opposite directions, so the integrals of $\kappa_g$ along it cancel. At a vertex inside the region the interior angles of the triangles around it fill the full turn $2\pi$.
+Five triangles of a triangulation around an inner vertex $\mathbf{v}$, drawn flat. The triangles $T_1$ and $T_2$ have the common edge from $\mathbf{v}$ to $\mathbf{p}_1$. Each of them carries its positively oriented boundary, with the triangle on its left. Along the common edge the two arrows point in opposite directions, so the integrals of $\kappa_g$ along it cancel. The arcs at $\mathbf{v}$ mark the interior angles of the five triangles, which fill the full turn $2\pi$.
 :::
 
 ## The theorem for a region

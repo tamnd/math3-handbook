@@ -1327,6 +1327,8 @@ symbols:
     local:
       - meaning: 0 for even d, 1 for d = 1 mod 4 and -1 for d = 3 mod 4
         scope: T1/06-sums-of-squares
+      - meaning: the Euler characteristic V - E + F of a triangulation, of a regular region or of a compact surface
+        scope: G3/10-global-gauss-bonnet
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -3269,6 +3271,9 @@ symbols:
   - latex: 'I_{.}(.)'
     meaning: the regularized incomplete beta function I_x(a, b)
     volume: P2
+    local:
+      - meaning: the index I_p(w) of a vector field w at an isolated zero p
+        scope: G3/10-global-gauss-bonnet
   # C1 Numerical Analysis, Chapter 3
   - latex: 'f[.]'
     meaning: the divided difference f[x_0, ..., x_k] of f at the nodes x_0, ..., x_k

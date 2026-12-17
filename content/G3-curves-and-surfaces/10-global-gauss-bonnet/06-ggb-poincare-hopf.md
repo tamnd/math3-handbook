@@ -13,7 +13,7 @@ Look first at four fields in the plane, drawn in @fig:ggb-indices. Go once aroun
 3. The field $(x, -y)$ is a saddle. On the circle it is $r(\cos t, -\sin t) = r(\cos(-t), \sin(-t))$, and it turns once clockwise.
 4. The field $(x^2 - y^2, \ 2xy)$ is the square $z^2$ of $z = x + iy$. On the circle it is $r^2(\cos 2t, \sin 2t)$, and it turns twice counterclockwise.
 
-The number of turns is the winding number of the closed curve that the field traces, around $\mathbf{0}$ (@def:winding-number). For the curve $(\cos nt, \sin nt)$ with $0 \le t \le 2\pi$, @eq:li-winding gives $\frac{1}{2\pi}\int_0^{2\pi} n\,dt = n$. So the four zeros have the indices $1$, $1$, $-1$ and $2$.
+The number of turns is the [[winding-number|winding number]] of the closed curve that the field traces, around $\mathbf{0}$ (@def:winding-number). For the curve $(\cos nt, \sin nt)$ with $0 \le t \le 2\pi$, @eq:li-winding gives $\frac{1}{2\pi}\int_0^{2\pi} n\,dt = n$. So the four zeros have the indices $1$, $1$, $-1$ and $2$.
 
 ::: figure fig:ggb-indices {fig=g3-ggb-indices width=1.0}
 Four vector fields in the plane with a zero at the origin: $(x, y)$, $(-y, x)$, $(x, -y)$ and $(x^2 - y^2, 2xy)$. On the dashed circle a few arrows of the field are drawn darker. As the point goes once around the circle counterclockwise, the field turns $1$, $1$, $-1$ and $2$ times. These are the indices of the zeros.
@@ -21,7 +21,7 @@ Four vector fields in the plane with a zero at the origin: $(x, y)$, $(-y, x)$, 
 
 ## The index on a surface
 
-A **vector field** on the oriented surface $S$ is a smooth map $\mathbf{w}$ from $S$ to $\mathbb{R}^3$ with $\mathbf{w}(\mathbf{p}) \in T_{\mathbf{p}}S$ for each $\mathbf{p}$. Smooth means that $\mathbf{w} \circ \mathbf{x}$ is smooth for each chart $\mathbf{x}$. A zero $\mathbf{p}$ of $\mathbf{w}$ is isolated if some neighbourhood of $\mathbf{p}$ contains no other zero.
+A [[vector-field|vector field]] on the oriented surface $S$ is a smooth map $\mathbf{w}$ from $S$ to $\mathbb{R}^3$ with $\mathbf{w}(\mathbf{p}) \in T_{\mathbf{p}}S$ for each $\mathbf{p}$. Smooth means that $\mathbf{w} \circ \mathbf{x}$ is smooth for each chart $\mathbf{x}$. A zero $\mathbf{p}$ of $\mathbf{w}$ is isolated if some neighbourhood of $\mathbf{p}$ contains no other zero.
 
 On a surface there is no fixed direction against which to count turns, so we use the frame $\mathbf{e}_1$, $\mathbf{e}_2$ of a positive chart (@eq:lgb-frame). Let $\mathbf{x} \colon U \to S$ be a positive chart. The field gives the smooth map
 $$ \mathbf{c}(u, v) = \big( \mathbf{w} \cdot \mathbf{e}_1, \ \mathbf{w} \cdot \mathbf{e}_2 \big) \quad \text{at } \mathbf{x}(u, v) , $$ {#eq:ggb-components}

@@ -177,14 +177,29 @@ def slab(g):
     return np.array(V, float), np.array(T)
 
 
-def draw_mesh(scene, V, T, color="accent", edge=None, width=0.05, k=(0.3, 0.9), opacity=None):
+def draw_mesh(scene, V, T, color="accent", edge=None, width=0.05, k=(0.3, 0.9), opacity=None, colors=None):
     """The triangles of the mesh on the scene, shaded by the light of the scene. With edge None each triangle gets an
-    edge in its own fill colour, so that no gaps show between the triangles."""
+    edge in its own fill colour, so that no gaps show between the triangles. colors, a list with one colour for each
+    triangle, overrides color."""
     from mhb.figlib.tikz import tint
-    for t in T:
+    for n, t in enumerate(T):
+        if colors is not None:
+            color = colors[n]
         q = V[t]
         n = np.cross(q[1] - q[0], q[2] - q[0])
         ln = np.linalg.norm(n)
         s = abs(n @ scene.light) / ln if ln > 0 else 0.5
         fill = tint(color, k[1] - (k[1] - k[0]) * s)
         scene.items.append((scene.depth(q.mean(axis=0)), "face", (q, fill, edge or fill, width, opacity)))
+
+
+def implicit_k(f, p, h=1e-3):
+    """The Gauss curvature of the surface f = 0 at its point p: grad f^T adj(Hess f) grad f / |grad f|^4, with the
+    derivatives by central differences."""
+    p = np.asarray(p, float)
+    g = gradient(f, p, h)
+    H = np.array([(gradient(f, p + h * e, h) - gradient(f, p - h * e, h)) / (2 * h) for e in np.eye(3)])
+    H = (H + H.T) / 2
+    adj = np.array([[H[(i + 1) % 3, (j + 1) % 3] * H[(i + 2) % 3, (j + 2) % 3]
+                     - H[(i + 1) % 3, (j + 2) % 3] * H[(i + 2) % 3, (j + 1) % 3] for i in range(3)] for j in range(3)])
+    return float(g @ adj @ g) / float(g @ g) ** 2

@@ -10,7 +10,7 @@ Left: a cube and the three squares at one corner, laid flat. The gap is the angl
 
 ## Descartes's theorem
 
-For a convex polyhedron, the **angle defect** at a vertex $\mathbf{v}$ is $2\pi$ minus the sum of the angles at $\mathbf{v}$ of the faces that contain $\mathbf{v}$. The faces are convex polygons, not only triangles. For a triangle mesh this is @def:gcv-angle-defect.
+For a convex polyhedron, the [[angle-defect|angle defect]] at a vertex $\mathbf{v}$ is $2\pi$ minus the sum of the angles at $\mathbf{v}$ of the faces that contain $\mathbf{v}$. The faces are convex polygons, not only triangles. For a triangle mesh this is @def:gcv-angle-defect.
 
 ::: theorem thm:ggb-descartes (Descartes's theorem)
 The angle defects of a convex polyhedron add up to $4\pi$.
