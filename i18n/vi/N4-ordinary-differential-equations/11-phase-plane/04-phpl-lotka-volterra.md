@@ -22,7 +22,7 @@ Dọc theo một nghiệm trong $Q$,
 $$ \frac{d}{dt} H = \Big( d - \frac{c}{x} \Big) x (a - b y) + \Big( b - \frac{a}{y} \Big) y (dx - c) = (dx - c)(a - by) + (by - a)(dx - c) = 0 . $$
 
 ::: theorem thm:phpl-lotka-volterra (Các chu trình của Lotka và Volterra)
-Mọi quỹ đạo của @eq:phpl-lotka-volterra trong $Q$ khác $\mathbf{p}$ là một quỹ đạo kín bao quanh $\mathbf{p}$, đó là đường mức của $H$ đi qua các điểm của nó. Nếu $(x, y)$ là một nghiệm tuần hoàn với chu kỳ $T$, thì
+Mọi quỹ đạo của @eq:phpl-lotka-volterra trong $Q$ khác $\mathbf{p}$ là một quỹ đạo đóng bao quanh $\mathbf{p}$, đó là đường mức của $H$ đi qua các điểm của nó. Nếu $(x, y)$ là một nghiệm tuần hoàn với chu kỳ $T$, thì
 $$ \frac1T \int_0^T x(t) \, dt = \frac{c}{d} , \qquad \frac1T \int_0^T y(t) \, dt = \frac{a}{b} . $$ {#eq:phpl-lv-averages}
 :::
 
@@ -57,7 +57,7 @@ $$ x' = x (a - \varepsilon - b y) , \qquad y' = y (-c - \varepsilon + d x) , $$
 lại có dạng @eq:phpl-lotka-volterra. Theo @thm:phpl-lotka-volterra, các giá trị trung bình bây giờ là $(c + \varepsilon)/d$ với con mồi và $(a - \varepsilon)/b$ với vật săn mồi. Đánh bắt vừa phải làm tăng quần thể con mồi trung bình và làm giảm quần thể vật săn mồi trung bình. Đánh bắt ít hơn có tác động ngược lại, và đó là điều D'Ancona đã thấy trong sản lượng đánh bắt của những năm chiến tranh. Volterra gọi đây là định luật nhiễu loạn các giá trị trung bình. Cùng lập luận đó áp dụng cho một loại thuốc trừ sâu giết cả một loài sâu hại và thiên địch tự nhiên của nó: nó có thể làm tăng số sâu hại trung bình.
 
 ::: pitfall pit:phpl-lv-fragile (Các chu trình dễ vỡ)
-Các quỹ đạo kín của @thm:phpl-lotka-volterra đến từ tích phân đầu chính xác $H$, và một thay đổi nhỏ trong mô hình có thể phá hủy tất cả chúng. Nếu con mồi cũng cạnh tranh với chính nó, như trong $x' = x(a - ex - by)$ với một $e > 0$ nhỏ, thì không có quỹ đạo kín nào cả, và các nghiệm xoáy vào một điểm cân bằng (@sec:phpl-dulac cho thấy điều này). Vậy mô hình giải thích vì sao các quần thể dao động, nhưng không nên coi họ các chu trình của nó, với một biên độ cố định bởi các giá trị ban đầu, là một sự thật của tự nhiên.
+Các quỹ đạo đóng của @thm:phpl-lotka-volterra đến từ tích phân đầu chính xác $H$, và một thay đổi nhỏ trong mô hình có thể phá hủy tất cả chúng. Nếu con mồi cũng cạnh tranh với chính nó, như trong $x' = x(a - ex - by)$ với một $e > 0$ nhỏ, thì không có quỹ đạo đóng nào cả, và các nghiệm xoáy vào một điểm cân bằng (@sec:phpl-dulac cho thấy điều này). Vậy mô hình giải thích vì sao các quần thể dao động, nhưng không nên coi họ các chu trình của nó, với một biên độ cố định bởi các giá trị ban đầu, là một sự thật của tự nhiên.
 :::
 
 ::: check chk:phpl-lotka-volterra

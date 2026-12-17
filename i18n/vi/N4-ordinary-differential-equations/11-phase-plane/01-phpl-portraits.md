@@ -12,9 +12,9 @@ Qua mỗi điểm của $W$ có đúng một quỹ đạo (@def:exu-orbit), và 
 
 ## Ba loại quỹ đạo
 
-Cho $\mathbf{x}$ là một nghiệm cực đại của @eq:phpl-system. Nếu $\mathbf{x}$ là hằng, quỹ đạo của nó là một điểm cân bằng, tức là một điểm $\mathbf{p}$ có $\mathbf{f}(\mathbf{p}) = \mathbf{0}$. Nếu $\mathbf{x}(t_1) = \mathbf{x}(t_2)$ với một cặp $t_1 < t_2$ nào đó và $\mathbf{x}$ không là hằng, thì theo @exr:exu-periodic nghiệm này tuần hoàn và quỹ đạo của nó là một đường cong kín. Trong trường hợp còn lại $\mathbf{x}$ là đơn ánh, và quỹ đạo của nó là một đường cong không bao giờ trở lại một điểm mà nó đã đi qua. Vậy có ba loại quỹ đạo: các điểm, các đường cong kín và các đường cong đơn ánh. Một quỹ đạo kín không thể co lại thành một điểm hay tự cắt, vì trường không triệt tiêu trên nó.
+Cho $\mathbf{x}$ là một nghiệm cực đại của @eq:phpl-system. Nếu $\mathbf{x}$ là hằng, quỹ đạo của nó là một điểm cân bằng, tức là một điểm $\mathbf{p}$ có $\mathbf{f}(\mathbf{p}) = \mathbf{0}$. Nếu $\mathbf{x}(t_1) = \mathbf{x}(t_2)$ với một cặp $t_1 < t_2$ nào đó và $\mathbf{x}$ không là hằng, thì theo @exr:exu-periodic nghiệm này tuần hoàn và quỹ đạo của nó là một đường cong đóng. Trong trường hợp còn lại $\mathbf{x}$ là đơn ánh, và quỹ đạo của nó là một đường cong không bao giờ trở lại một điểm mà nó đã đi qua. Vậy có ba loại quỹ đạo: các điểm, các đường cong đóng và các đường cong đơn ánh. Một quỹ đạo đóng không thể co lại thành một điểm hay tự cắt, vì trường không triệt tiêu trên nó.
 
-Trong mặt phẳng, một quỹ đạo kín là một ràng buộc mạnh. Nó là một đường cong kín đơn, nên theo định lý đường cong Jordan (@thm:jordan-curve) nó cắt mặt phẳng thành một phần trong và một phần ngoài. Một quỹ đạo xuất phát ở phần trong thì ở lại phần trong, vì nó không thể cắt quỹ đạo kín. Đây là lý do khiến các hệ phẳng đơn giản hơn nhiều so với các hệ trong $\mathbb{R}^3$, và nó đứng sau phần lớn các kết quả của chương này và chương sau.
+Trong mặt phẳng, một quỹ đạo đóng là một ràng buộc mạnh. Nó là một đường cong đóng đơn, nên theo định lý đường cong Jordan (@thm:jordan-curve) nó cắt mặt phẳng thành một phần trong và một phần ngoài. Một quỹ đạo xuất phát ở phần trong thì ở lại phần trong, vì nó không thể cắt quỹ đạo đóng. Đây là lý do khiến các hệ phẳng đơn giản hơn nhiều so với các hệ trong $\mathbb{R}^3$, và nó đứng sau phần lớn các kết quả của chương này và chương sau.
 
 ## Vẽ tay một chân dung pha
 
@@ -24,7 +24,7 @@ Một bản phác họa chân dung pha theo năm bước.
 2. Tìm loại của mỗi điểm cân bằng $\mathbf{p}$ từ ma trận Jacobi $D\mathbf{f}(\mathbf{p})$ theo @thm:lsys-classification. Gần một điểm yên ngựa, một điểm nút hay một điểm tiêu, chân dung pha trông giống chân dung pha của hệ tuyến tính $\mathbf{u}' = D\mathbf{f}(\mathbf{p}) \mathbf{u}$, như Chương 9 chứng minh. Một tâm của hệ tuyến tính có thể biến thành một đường xoắn ốc, nên với nó loại tuyến tính không quyết định được gì.
 3. Vẽ các đường đẳng khuynh không, tức là các đường cong $f = 0$, nơi trường thẳng đứng, và $g = 0$, nơi trường nằm ngang. @sec:phpl-nullclines xét chúng.
 4. Trong mỗi miền giữa các đường đẳng khuynh không, tìm dấu của $f$ và $g$, và đánh dấu hướng của trường.
-5. Tìm các quỹ đạo đặc biệt: các đường thẳng bất biến, các quỹ đạo kín từ một tích phân đầu, và các quỹ đạo đi vào hoặc rời khỏi mỗi điểm yên ngựa.
+5. Tìm các quỹ đạo đặc biệt: các đường thẳng bất biến, các quỹ đạo đóng từ một tích phân đầu, và các quỹ đạo đi vào hoặc rời khỏi mỗi điểm yên ngựa.
 
 Các quỹ đạo của bước cuối có một cái tên. Một quỹ đạo dần tới một điểm yên ngựa khi $t \to \infty$ hoặc khi $t \to -\infty$, và không phải chính điểm yên ngựa đó, được gọi là một **đường phân lưu**. Một điểm yên ngựa có bốn đường như vậy, hai đường đi vào dọc theo vectơ riêng của trị riêng âm và hai đường rời đi dọc theo vectơ riêng của trị riêng dương. Chương 9 chứng minh điều này bằng định lý đa tạp ổn định. Các đường phân lưu ngăn cách những quỹ đạo có hành vi khác nhau, như các đường cong màu nhấn của @fig:phpl-opening ngăn cách những lần đung đưa với những vòng quay.
 
