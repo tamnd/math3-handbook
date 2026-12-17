@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.95pt" height="183.63pt" viewBox="0 0 334.95 183.63">
 <!-- figure g4-tgt-tangent-bundle from figs/G4/g4-tgt-tangent-bundle.py, function tangent_bundle; fig:tgt-tangent-bundle -->
-<metadata id="m3-figure">{"name": "g4-tgt-tangent-bundle", "source": "figs/G4/g4-tgt-tangent-bundle.py", "function": "tangent_bundle", "labels": ["fig:tgt-tangent-bundle"], "sha256": "527e13bc8da91c7509ccdb2727bc8cd166d532c5d3c58f704bbf9766de56b3af", "alt": "Two panels. On the left, a circle in the plane with twelve tangent lines, one at each of twelve equally spaced points, and a short arrow along each line; the lines cross each other. On the right, an upright cylinder with twelve vertical lines on it, one above each point, and a wavy closed curve around the cylinder."}</metadata>
+<metadata id="m3-figure">{"name": "g4-tgt-tangent-bundle", "source": "figs/G4/g4-tgt-tangent-bundle.py", "function": "tangent_bundle", "labels": ["fig:tgt-tangent-bundle"], "sha256": "21f5ec874d7a7edf9460ee2de598a1e63d872cdee67cd7b62ff52bcbb857591a", "alt": "Two panels. On the left, a circle in the plane with twelve tangent lines, one at each of twelve equally spaced points, and a short arrow along each line; the lines cross each other. On the right, an upright cylinder with twelve vertical lines on it, one above each point, and a wavy closed curve around the cylinder."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

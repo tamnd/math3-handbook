@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.57pt" height="164.69pt" viewBox="0 0 374.57 164.69">
 <!-- figure g4-tgt-derivation from figs/G4/g4-tgt-derivation.py, function derivation; fig:tgt-derivation -->
-<metadata id="m3-figure">{"name": "g4-tgt-derivation", "source": "figs/G4/g4-tgt-derivation.py", "function": "derivation", "labels": ["fig:tgt-derivation"], "sha256": "faf8daa82b2c93a6db7adea67aeea5c84108a5f32898d25fd09645cc7dc3369e", "alt": "Two panels. On the left, a curved surface over a square in the floor plane. A straight line in the floor passes through a marked point a, the curve of the surface above it is drawn, and a straight tangent line touches the curve above a. On the right, a graph of one variable t with a curve and its tangent line at t equal to 0, whose slope is one half."}</metadata>
+<metadata id="m3-figure">{"name": "g4-tgt-derivation", "source": "figs/G4/g4-tgt-derivation.py", "function": "derivation", "labels": ["fig:tgt-derivation"], "sha256": "94b35e269c7215dbd9c9176fba63873f3eea9582b53cc0d11a631708478c256e", "alt": "Two panels. On the left, a curved surface over a square in the floor plane. A straight line in the floor passes through a marked point a, the curve of the surface above it is drawn, and a straight tangent line touches the curve above a. On the right, a graph of one variable t with a curve and its tangent line at t equal to 0, whose slope is one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

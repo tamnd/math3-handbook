@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.32pt" height="169.01pt" viewBox="0 0 354.32 169.01">
 <!-- figure g4-tgt-differential from figs/G4/g4-tgt-differential.py, function differential; fig:tgt-differential -->
-<metadata id="m3-figure">{"name": "g4-tgt-differential", "source": "figs/G4/g4-tgt-differential.py", "function": "differential", "labels": ["fig:tgt-differential"], "sha256": "a396a0179901669e3399a49a5f4c3130c7e2c4afbae5826ae3cecc23ccfa30dc", "alt": "Two panels. On the left, a shaded sphere with a curve gamma through a point p in its lower front part, a flat square of the tangent plane at p, and an arrow along the curve at p. On the right, the plane of the stereographic chart with a dashed unit circle, the image curve, and the image arrow at the image point."}</metadata>
+<metadata id="m3-figure">{"name": "g4-tgt-differential", "source": "figs/G4/g4-tgt-differential.py", "function": "differential", "labels": ["fig:tgt-differential"], "sha256": "308514070cdf9904e5223f150b1057552e038272bf78919e64671405cb4408d1", "alt": "Two panels. On the left, a shaded sphere with a curve gamma through a point p in its lower front part, a flat square of the tangent plane at p, and an arrow along the curve at p. On the right, the plane of the stereographic chart with a dashed unit circle, the image curve, and the image arrow at the image point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

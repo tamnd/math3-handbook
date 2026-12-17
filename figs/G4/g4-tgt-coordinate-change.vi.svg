@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="202.17pt" height="196.67pt" viewBox="0 0 202.17 196.67">
 <!-- figure g4-tgt-coordinate-change from figs/G4/g4-tgt-coordinate-change.py, function coordinate_change; fig:tgt-coordinate-change -->
-<metadata id="m3-figure">{"name": "g4-tgt-coordinate-change", "source": "figs/G4/g4-tgt-coordinate-change.py", "function": "coordinate_change", "labels": ["fig:tgt-coordinate-change"], "sha256": "2ba4968a386f8bb0e420cc5c6986989fce2ad0464cd342e177faf1331569f87a", "alt": "A shaded sphere with a point p in the upper front. Through p pass a meridian and a parallel, and two other circles that come from the stereographic chart. At p four arrows: d by d theta along the parallel, d by d phi along the meridian, and the two shorter arrows d by d u 1 and d by d u 2 along the other circles."}</metadata>
+<metadata id="m3-figure">{"name": "g4-tgt-coordinate-change", "source": "figs/G4/g4-tgt-coordinate-change.py", "function": "coordinate_change", "labels": ["fig:tgt-coordinate-change"], "sha256": "457731ea2a1df4902aee0df04a16ab434ab0107ebe33ee335b8f46fe71e882a5", "alt": "A shaded sphere with a point p in the upper front. Through p pass a meridian and a parallel, and two other circles that come from the stereographic chart. At p four arrows: d by d theta along the parallel, d by d phi along the meridian, and the two shorter arrows d by d u 1 and d by d u 2 along the other circles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.29pt" height="183.83pt" viewBox="0 0 331.29 183.83">
 <!-- figure g4-tgt-double-cover from figs/G4/g4-tgt-double-cover.py, function double_cover; fig:tgt-double-cover -->
-<metadata id="m3-figure">{"name": "g4-tgt-double-cover", "source": "figs/G4/g4-tgt-double-cover.py", "function": "double_cover", "labels": ["fig:tgt-double-cover"], "sha256": "14e678e8ffb2ca37c07ecbbee6b0d40717128f796c514ff8225e1a30c584a3f9", "alt": "Two panels. On the left, a half transparent sphere with a small disc about a point p on its upper left front and a smaller disc about the opposite point minus p at the back, each with an arrow on its boundary circle. On the right, the plane of the affine chart with two nested closed curves about one point, the outer one from the disc at p and the inner one from the disc at minus p; their arrows turn in opposite senses."}</metadata>
+<metadata id="m3-figure">{"name": "g4-tgt-double-cover", "source": "figs/G4/g4-tgt-double-cover.py", "function": "double_cover", "labels": ["fig:tgt-double-cover"], "sha256": "b714e4334dc8b8531ffcd41371909422267a2e341c391ca7b6ffb030f6e8b3be", "alt": "Two panels. On the left, a half transparent sphere with a small disc about a point p on its upper left front and a smaller disc about the opposite point minus p at the back, each with an arrow on its boundary circle. On the right, the plane of the affine chart with two nested closed curves about one point, the outer one from the disc at p and the inner one from the disc at minus p; their arrows turn in opposite senses."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

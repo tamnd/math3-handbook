@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.36pt" height="111.72pt" viewBox="0 0 377.36 111.72">
 <!-- figure g4-smf-opening from figs/G4/g4-smf-opening.py, function opening; fig:smf-opening -->
-<metadata id="m3-figure">{"name": "g4-smf-opening", "source": "figs/G4/g4-smf-opening.py", "function": "opening", "labels": ["fig:smf-opening"], "sha256": "20d3edd75e5b7c49d98cd6466e3154699346d0e50c3a40094aa320c0f7e6bf7b", "alt": "Four panels in a row. A shaded sphere labelled S squared. A shaded torus labelled T squared. A disc labelled R P 2 whose boundary carries arrows that show opposite points glued, with one pair of opposite points marked p and minus p. A ball drawn as a circle with an equator, labelled S O 3, with an arrow from the centre and a dashed diameter whose two ends are marked as the same rotation."}</metadata>
+<metadata id="m3-figure">{"name": "g4-smf-opening", "source": "figs/G4/g4-smf-opening.py", "function": "opening", "labels": ["fig:smf-opening"], "sha256": "6379faa5b881fd16576d1d9f11821b3d743fbf1594864455dfcf69804ddf5362", "alt": "Four panels in a row. A shaded sphere labelled S squared. A shaded torus labelled T squared. A disc labelled R P 2 whose boundary carries arrows that show opposite points glued, with one pair of opposite points marked p and minus p. A ball drawn as a circle with an equator, labelled S O 3, with an arrow from the centre and a dashed diameter whose two ends are marked as the same rotation."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
