@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/G2-classical-geometry/99-back/04-g2-where-next.md
-source_hash: "a650ae2a"
+source_hash: "d93604df"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bây giờ bạn có thể làm việc trong năm hình học: mặt phẳng và
 
 ## G25 Hình học liên thuộc và các tòa nhà
 
-G25 bắt đầu từ các tiên đề của một mặt phẳng xạ ảnh trong Chương 8 và hỏi những mặt phẳng nào đến từ một trường. Định lý Desargues cho tọa độ từ một vành chia, và định lý Pappus làm cho vành đó giao hoán, như Mục 8.5 chỉ ra cho các mặt phẳng $\mathbf{P}^2(D)$. Các mặt phẳng hữu hạn của Chương 1 và Chương 8 dẫn tới định lý Bruck-Ryser và tới mặt phẳng cấp 10, một mặt phẳng không tồn tại. Các nhóm sinh bởi các phép phản xạ, mà bạn đã gặp trong các phép lát của Chương 4 và Mục 11.6, trở thành các nhóm Coxeter, và các tòa nhà của Tits nối chúng với các nhóm kiểu Lie. G25 cũng cần A7 Đại số giao hoán.
+G25 bắt đầu từ các tiên đề của một mặt phẳng xạ ảnh trong Chương 8 và hỏi những mặt phẳng nào đến từ một trường. Định lý Desargues cho tọa độ từ một vành chia, và định lý Pappus làm cho vành đó giao hoán, như @sec:rpp-desargues-pappus chỉ ra cho các mặt phẳng $\mathbf{P}^2(D)$. Các mặt phẳng hữu hạn của Chương 1 và Chương 8 dẫn tới định lý Bruck-Ryser và tới mặt phẳng cấp 10, một mặt phẳng không tồn tại. Các nhóm sinh bởi các phép phản xạ, mà bạn đã gặp trong các phép lát của Chương 4 và @sec:pdh-tilings, trở thành các nhóm Coxeter, và các tòa nhà của Tits nối chúng với các nhóm kiểu Lie. G25 cũng cần A7 Đại số giao hoán.
 
 ## G3 Đường cong và mặt
 
@@ -22,15 +22,15 @@ G8 nghiên cứu độ dài, góc và độ cong trên một đa tạp có số 
 
 ## N5 Giải tích phức
 
-Các ánh xạ Möbius của Chương 11 là các ánh xạ bảo giác của mặt cầu Riemann, và N5 nghiên cứu chúng bằng các công cụ của hàm chỉnh hình. Định lý ánh xạ Riemann, cột mốc của N5, ánh xạ bảo giác lên đĩa $\mathbb{D}$ mỗi tập mở liên thông $U \ne \mathbb{C}$ trong đó mỗi vòng co được về một điểm. Bổ đề Schwarz-Pick nói rằng mỗi ánh xạ chỉnh hình từ $\mathbb{D}$ vào chính nó không làm tăng khoảng cách hyperbolic của Mục 11.5. Sau N5, G6 Mặt Riemann chỉ ra rằng mỗi mặt Riemann compact có giống ít nhất $2$ là một thương của $\mathbb{D}$ theo một nhóm các phép đẳng cự hyperbolic, như phép lát $\{7, 3\}$ của Chương 11 gợi ý.
+Các ánh xạ Möbius của Chương 11 là các ánh xạ bảo giác của mặt cầu Riemann, và N5 nghiên cứu chúng bằng các công cụ của hàm chỉnh hình. Định lý ánh xạ Riemann, cột mốc của N5, ánh xạ bảo giác lên đĩa $\mathbb{D}$ mỗi tập mở liên thông $U \ne \mathbb{C}$ trong đó mỗi vòng co được về một điểm. Bổ đề Schwarz-Pick nói rằng mỗi ánh xạ chỉnh hình từ $\mathbb{D}$ vào chính nó không làm tăng khoảng cách hyperbolic của @sec:pdh-metric. Sau N5, G6 Mặt Riemann chỉ ra rằng mỗi mặt Riemann compact có giống ít nhất $2$ là một thương của $\mathbb{D}$ theo một nhóm các phép đẳng cự hyperbolic, như phép lát $\{7, 3\}$ của Chương 11 gợi ý.
 
 ## A4 Vành
 
-Cuốn sách này coi các trường hữu hạn là cho sẵn, hoặc dựng chúng bằng tay, như trường có bốn phần tử trong Mục 1.7. A4 dựng mỗi trường hữu hạn dưới dạng một thương $\mathbb{F}_p[x]/(f)$ với $f$ bất khả quy, nên các mặt phẳng $\mathbf{P}^2(\mathbb{F}_q)$ của Chương 8 tồn tại với mỗi lũy thừa của số nguyên tố $q$. Dạng chuẩn Smith của nó mô tả các nhóm con của $\mathbb{Z}^2$, chẳng hạn các lưới con của các lưới hình nền trong Chương 4. A4 cần A2 và A3.
+Cuốn sách này coi các trường hữu hạn là cho sẵn, hoặc dựng chúng bằng tay, như trường có bốn phần tử trong @sec:hax-finite-models. A4 dựng mỗi trường hữu hạn dưới dạng một thương $\mathbb{F}_p[x]/(f)$ với $f$ bất khả quy, nên các mặt phẳng $\mathbf{P}^2(\mathbb{F}_q)$ của Chương 8 tồn tại với mỗi lũy thừa của số nguyên tố $q$. Dạng chuẩn Smith của nó mô tả các nhóm con của $\mathbb{Z}^2$, chẳng hạn các lưới con của các lưới hình nền trong Chương 4. A4 cần A2 và A3.
 
 ## Các cuốn sách khác
 
-G7 Đa tạp đại số nghiên cứu tập không điểm của các đa thức trong không gian xạ ảnh, và các đường cônic của Chương 6 và Chương 9 là các ví dụ đầu tiên của nó. G4 Đa tạp cho ngôn ngữ để nói về các không gian của G8 và về các nhóm $\mathrm{O}(3)$ và $\mathrm{O}^+(2,1)$ như các đa tạp. G5 Tôpô đại số tính nhóm cơ bản của mặt phẳng xạ ảnh thực trong Mục 8.6, một nhóm cấp $2$, và dùng nó để chứng minh rằng $\mathbb{RP}^2$ không đồng phôi với mặt cầu.
+G7 Đa tạp đại số nghiên cứu tập không điểm của các đa thức trong không gian xạ ảnh, và các đường cônic của Chương 6 và Chương 9 là các ví dụ đầu tiên của nó. G4 Đa tạp cho ngôn ngữ để nói về các không gian của G8 và về các nhóm $\mathrm{O}(3)$ và $\mathrm{O}^+(2,1)$ như các đa tạp. G5 Tôpô đại số tính nhóm cơ bản của mặt phẳng xạ ảnh thực trong @sec:rpp-topology, một nhóm cấp $2$, và dùng nó để chứng minh rằng $\mathbb{RP}^2$ không đồng phôi với mặt cầu.
 
 ## Bắt đầu từ đâu
 

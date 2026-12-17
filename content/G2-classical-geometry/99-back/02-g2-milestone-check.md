@@ -26,7 +26,7 @@ This check tests the milestone of the book: each isometry of the Euclidean plane
 
 10. A hyperbolic right triangle has two legs of length $\ln 2$. Find the length of its hypotenuse. Is it longer or shorter than the hypotenuse of a Euclidean right triangle with the same legs?
 11. Find the hyperbolic distance from $0$ to $1/2$ in the disc $\mathbb{D}$. Map both points to the half-plane $\mathbb{U}$ with the Cayley map, and find the distance there again. What is the area of a hyperbolic triangle with the angles $\pi/2$, $\pi/4$ and $\pi/6$?
-12. Put the Euclidean group, the affine group and the projective group of the plane in a chain of subgroups. For each step down the chain, name a property of figures that the bigger group no longer keeps, and name one property that all three groups keep.
+12. Put the Euclidean group, the similarity group, the affine group and the projective group of the plane in a chain of subgroups. For each step up the chain, name a property of figures that the bigger group no longer keeps, and name one property that all four groups keep.
 
 ## The milestone
 

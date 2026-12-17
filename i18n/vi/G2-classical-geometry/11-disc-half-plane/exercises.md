@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G2-classical-geometry/11-disc-half-plane/exercises.md
-source_hash: "1e5bd4f3"
+source_hash: "29416673"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Beltrami vẽ mặt phẳng hyperbolic trong một đĩa mà các đường th�
 :::
 
 ::: exercise exr:pdh-circle-limit {level=4 source=coxeter1979}
-Trong bản khắc gỗ Circle Limit III của Escher, các cung trắng không phải là đường thẳng. Coxeter đã chứng tỏ rằng chúng là các đường cách đều. Chúng cắt biên theo một góc $\omega$ gần $80^\circ$, và giá trị chính xác thỏa $\cos \omega = (2^{1/4} - 2^{-1/4})/2$. Chứng minh rằng một đường cách đều ở khoảng cách $h$ từ một đường thẳng cắt biên theo góc $\varphi$ với $\cosh h = 1 / \sin \varphi$. Sau đó tìm $\omega$ theo độ và khoảng cách $h$ từ các cung trắng đến các đường thẳng của chúng.
+Trong bản khắc gỗ Circle Limit III của Escher, các cung trắng không phải là đường thẳng. Coxeter đã chứng tỏ rằng chúng là các đường cách đều. Chúng cắt biên theo một góc $\omega$ gần $80^\circ$, và giá trị chính xác thỏa $\cos \omega = (2^{1/4} - 2^{-1/4})/2$ [@coxeter1979]. Chứng minh rằng một đường cách đều ở khoảng cách $h$ từ một đường thẳng cắt biên theo góc $\varphi$ với $\cosh h = 1 / \sin \varphi$. Sau đó tìm $\omega$ theo độ và khoảng cách $h$ từ các cung trắng đến các đường thẳng của chúng.
 :::
 
 ## Cùng trao đổi
