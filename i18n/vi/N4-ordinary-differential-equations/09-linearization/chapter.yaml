@@ -1,0 +1,9 @@
+title: "Điểm cân bằng và tuyến tính hóa"
+budget: 28
+concepts: [sir-model, linearization, hyperbolic-equilibrium, topological-conjugacy-flow, stable-set, stable-manifold, unstable-manifold, hopf-bifurcation]
+figures: [n4-lzn-opening, n4-lzn-competition, n4-lzn-sir, n4-lzn-zoom, n4-lzn-adapted-norm, n4-lzn-conjugacy, n4-lzn-stable-manifold, n4-lzn-graph-transform, n4-lzn-center-spiral, n4-lzn-hopf]
+sources: [poincare1881a, kermack1927, hartman1960, grobman1959, marsden1976, teschl2012, mathlib2026]
+source: content/N4-ordinary-differential-equations/09-linearization/chapter.yaml
+source_hash: ""
+translator: agent
+reviewed_by: ""
