@@ -63,7 +63,7 @@ def involute(a, b):
         a.segment(circ(s), inv(s), color="muted", width=0.6)
         a.point(circ(s), r=1.1)
     a.point(circ(0), r=1.4)
-    a.label(inv(5.8), r"\text{involute}", pos="below right", math=True, size="footnotesize")
+    a.label(inv(6.1), r"\text{involute}", pos="below left", math=True, size="footnotesize")
     xs = np.linspace(-1.9, 1.9, 200)
     b.path([(x, x * x / 2) for x in xs], color="ink", width=1.1)
     b.path([ev(t) for t in np.linspace(-1.15, 1.15, 200)], color="accent", width=1.2)
