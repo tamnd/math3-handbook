@@ -20,7 +20,7 @@ Let $(X, \mathcal{A})$ and $(Y, \mathcal{B})$ be measurable spaces. A map $f : X
 
 So measurability depends on the two σ-algebras. If the σ-algebra on $X$ is the power set, every map is measurable. If it is $\{\emptyset, X\}$, only the constant real functions are measurable. The [[indicator-function|indicator]] $\mathbf{1}_E$ of a set $E \subseteq X$ is measurable exactly when $E \in \mathcal{A}$: its preimages are $\emptyset$, $E$, $E^c$ and $X$.
 
-The key fact is that preimages respect the operations of a σ-algebra:
+The fact we use most is that preimages respect the operations of a σ-algebra:
 $$ f^{-1}(Y \setminus B) = X \setminus f^{-1}(B), \qquad f^{-1}\Big(\bigcup_n B_n\Big) = \bigcup_n f^{-1}(B_n) . $$
 Hence for any map $f : X \to Y$ the family $\{B \subseteq Y : f^{-1}(B) \in \mathcal{A}\}$ is a σ-algebra on $Y$. This gives the test that we use most.
 

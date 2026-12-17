@@ -12,7 +12,7 @@ Image measures came with probability. When Kolmogorov based probability on measu
 
 ## Where it goes
 
-Chapter 5 defines the integral of a simple function by its standard form, and the integral of a measurable $f \ge 0$ as the supremum of the integrals of the simple functions below it. Its key lemma says that the staircases $\varphi_n$ of @thm:mfn-simple-approx reach this supremum, and Chapter 6 turns the lemma into the monotone convergence theorem. Chapter 7 proves the layer-cake formula, which computes $\int |f| \, d\mu$ from the distribution function $\lambda_f$. Chapter 8 shows that continuous functions with compact support are dense in $L^p$, a form of Lusin's theorem, and Chapter 12 proves Lusin's theorem for Radon measures.
+Chapter 5 defines the integral of a simple function by its standard form, and the integral of a measurable $f \ge 0$ as the supremum of the integrals of the simple functions below it. Its main lemma says that the staircases $\varphi_n$ of @thm:mfn-simple-approx reach this supremum, and Chapter 6 turns the lemma into the monotone convergence theorem. Chapter 7 proves the layer-cake formula, which computes $\int |f| \, d\mu$ from the distribution function $\lambda_f$. Chapter 8 shows that continuous functions with compact support are dense in $L^p$, a form of Lusin's theorem, and Chapter 12 proves Lusin's theorem for Radon measures.
 
 ## Other books
 

@@ -47,7 +47,7 @@ Here are four examples on $\mathbb{R}$, with Lebesgue measure $m$.
 
 Let $f$ be a measurable function on $(X, \mathcal{A}, \mu)$. The distribution function of $f$ is
 $$ \lambda_f(t) = \mu\{ x : |f(x)| > t \}, \qquad t \ge 0 . $$
-It is the image measure of $\mu$ under $|f|$, evaluated on the half-lines: $\lambda_f(t) = |f|_*\mu((t, \infty])$. The function $\lambda_f$ forgets where $f$ is large and keeps only how much of the space has $|f|$ above each level. Chapter 7 proves the layer-cake formula, which computes the integral of $|f|$ from $\lambda_f$ alone.
+It is the image measure of $\mu$ under $|f|$, evaluated on the half-lines: $\lambda_f(t) = |f|_*\mu((t, \infty])$. The function $\lambda_f$ forgets where $f$ is large and keeps only how much of the space has $|f|$ above each level. Chapter 7 proves the layer-cake formula, which computes the integral of $|f|$ from $\lambda_f$ only.
 
 For an example, let $\mu = m$ on $[0, 1]$, and let $f(x) = 2x$ on $[0, \frac12]$, $f(x) = 1$ on $[\frac12, \frac34]$ and $f(x) = 4x - 2$ on $[\frac34, 1]$. For $0 \le t < 1$, $f(x) > t$ exactly when $x > \frac{t}{2}$, so $\lambda_f(t) = 1 - \frac{t}{2}$. For $1 \le t < 2$, $f(x) > t$ exactly when $x > \frac{t + 2}{4}$, so $\lambda_f(t) = \frac{2 - t}{4}$. And $\lambda_f(t) = 0$ for $t \ge 2$. At $t = 1$ the value falls from $\frac12$ to $\frac14$. The size of the jump is $\frac14 = m\{f = 1\}$, the length of the flat piece of $f$. @fig:mfn-distribution shows $f$ and $\lambda_f$.
 

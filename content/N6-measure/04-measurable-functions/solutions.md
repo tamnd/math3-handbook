@@ -19,7 +19,7 @@ title: Solutions
 ::: answer chk:mfn-simple
 1. $\varphi = 3 \cdot \mathbf{1}_{[0, 1)} + 2 \cdot \mathbf{1}_{[1, 2]} - \mathbf{1}_{(2, 4]} + 0 \cdot \mathbf{1}_{(-\infty, 0) \cup (4, \infty)}$.
 2. $\varphi_1$ is $0$ on $[0, \frac12)$, $\frac12$ on $[\frac12, 1)$ and $1$ on $[1, 3]$. $\varphi_2$ is $\frac{k}{4}$ on $[\frac{k}{4}, \frac{k + 1}{4})$ for $k = 0, \dots, 7$ and $2$ on $[2, 3]$.
-3. Chapter 5 defines the integral of $f$ as the limit of the integrals of the $\varphi_n$. Since $\varphi_n$ increases and stays below $f$, this limit cannot overshoot. Pointwise convergence alone is not enough: $n \mathbf{1}_{(0, 1/n)} \to 0$ at each point, but each of these functions has the area $1$.
+3. Chapter 5 defines the integral of $f$ as the limit of the integrals of the $\varphi_n$. Since $\varphi_n$ increases and stays below $f$, this limit cannot overshoot. Pointwise convergence by itself is not enough: $n \mathbf{1}_{(0, 1/n)} \to 0$ at each point, but each of these functions has the area $1$.
 :::
 
 ::: answer chk:mfn-ae
