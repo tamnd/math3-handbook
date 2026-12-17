@@ -1,7 +1,7 @@
 ---
 title: Phép lật
 source: content/S12-geometry-and-transformations/04-slides-flips-turns/03-mov-flips.md
-source_hash: ""
+source_hash: "e6a57a3e"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Một phép lật lật úp bản can lại, mặt xuống dưới, theo một đường thẳng. Đó là phép gấp của S7, Chương 4, được biến thành một phép biến đổi của cả trang giấy: một điểm ở một bên nếp gấp rơi vào một điểm ở bên kia. Trong S7, bạn đã tìm ra ba sự kiện. Một điểm $A$ và ảnh $A'$ của nó cách đường gấp cùng một khoảng, và đoạn thẳng $AA'$ cắt đường gấp theo một góc vuông. Các điểm của đường gấp không di chuyển. Ta lấy ba sự kiện này làm định nghĩa.
 
 ::: definition def:mov-flip (Phép lật, hay phép đối xứng trục)
-Cho $m$ là một đường thẳng. **Phép lật** qua $m$ là phép biến đổi để mỗi điểm của $m$ ở nguyên chỗ, và biến mỗi điểm $P$ không nằm trên $m$ thành điểm $P'$ có hai tính chất sau:
+Cho $m$ là một đường thẳng. Phép lật qua $m$ là phép biến đổi để mỗi điểm của $m$ ở nguyên chỗ, và biến mỗi điểm $P$ không nằm trên $m$ thành điểm $P'$ có hai tính chất sau:
 
 1. đoạn thẳng $PP'$ vuông góc với $m$;
 2. đường thẳng $m$ cắt $PP'$ tại trung điểm của nó.

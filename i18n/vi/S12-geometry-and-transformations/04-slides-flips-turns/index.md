@@ -1,7 +1,7 @@
 ---
 title: Trượt, lật và quay
 source: content/S12-geometry-and-transformations/04-slides-flips-turns/index.md
-source_hash: ""
+source_hash: "61e6ccec"
 translator: agent
 reviewed_by: ""
 ---

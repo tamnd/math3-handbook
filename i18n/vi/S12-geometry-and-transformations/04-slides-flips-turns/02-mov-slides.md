@@ -1,7 +1,7 @@
 ---
 title: Phép trượt
 source: content/S12-geometry-and-transformations/04-slides-flips-turns/02-mov-slides.md
-source_hash: ""
+source_hash: "7e780cd5"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Một phép trượt theo mũi tên $(3, 1)$. Các mũi tên từ $A$, $B$, $C$ 
 Trên mặt phẳng tọa độ, ta mô tả mũi tên bằng hai số: nó đi sang phải bao xa và đi lên trên bao xa.
 
 ::: definition def:mov-slide (Phép trượt, hay phép tịnh tiến)
-Cho $a$ và $b$ là các số. **Phép trượt** theo $(a, b)$ là phép biến đổi
+Cho $a$ và $b$ là các số. Phép trượt theo $(a, b)$ là phép biến đổi
 $$
 (x, y) \mapsto (x + a, \; y + b).
 $$

@@ -1,7 +1,7 @@
 ---
 title: Các phép biến đổi của mặt phẳng
 source: content/S12-geometry-and-transformations/04-slides-flips-turns/01-mov-moves.md
-source_hash: ""
+source_hash: "f1134b45"
 translator: agent
 reviewed_by: ""
 ---
