@@ -15,16 +15,16 @@ On an abstract surface with the metric $E$, $F$, $G$ on an open set $U$ (@def:eg
 By @def:geo-covariant-derivative, a curve on $S \subseteq \mathbb{R}^3$ is a geodesic exactly when its acceleration $\boldsymbol{\gamma}''$ is normal to $S$ at all $t$. The constant curves are geodesics with the velocity $\mathbf{0}$. On a plane, $D\boldsymbol{\gamma}'/dt = \boldsymbol{\gamma}''$, so the geodesics are the curves $\mathbf{p} + t\mathbf{w}$, straight lines with constant speed. The equator $(\cos t, \sin t, 0)$ of the unit sphere is a geodesic, since its acceleration $-\boldsymbol{\gamma}$ is normal.
 
 ::: proposition prop:geo-constant-speed (Geodesics have constant speed)
-A geodesic has constant speed. A regular curve on an oriented surface is a geodesic if and only if it has constant speed and $k_g = 0$ at all points.
+A geodesic has constant speed. A regular curve on an oriented surface is a geodesic if and only if it has constant speed and $\kappa_g = 0$ at all points.
 :::
 
 ::: proof
-By @eq:geo-covariant-rules, $\langle \boldsymbol{\gamma}', \boldsymbol{\gamma}' \rangle' = 2\langle D\boldsymbol{\gamma}'/dt, \boldsymbol{\gamma}' \rangle = 0$ for a geodesic. For the second statement, let $\boldsymbol{\gamma}$ have the constant speed $c > 0$, and let $\boldsymbol{\alpha}(s) = \boldsymbol{\gamma}(s/c)$ be its reparametrization by arc length. Then $D\boldsymbol{\gamma}'/dt = c^2\,D\boldsymbol{\alpha}'/ds$ at corresponding points, and by @eq:geo-split this is $c^2 k_g\,\mathbf{N} \times \mathbf{T}$. It is zero exactly when $k_g = 0$.
+By @eq:geo-covariant-rules, $\langle \boldsymbol{\gamma}', \boldsymbol{\gamma}' \rangle' = 2\langle D\boldsymbol{\gamma}'/dt, \boldsymbol{\gamma}' \rangle = 0$ for a geodesic. For the second statement, let $\boldsymbol{\gamma}$ have the constant speed $c > 0$, and let $\boldsymbol{\alpha}(s) = \boldsymbol{\gamma}(s/c)$ be its reparametrization by arc length. Then $D\boldsymbol{\gamma}'/dt = c^2\,D\boldsymbol{\alpha}'/ds$ at corresponding points, and by @eq:geo-split this is $c^2 \kappa_g\,\mathbf{N} \times \mathbf{T}$. It is zero exactly when $\kappa_g = 0$.
 :::
 
-The condition on the speed is needed. The curve $(\cos t^3, \sin t^3, 0)$ runs along the equator, which has $k_g = 0$, but its speed $3t^2$ is not constant, so it is not a geodesic. A geodesic is a curve with $k_g = 0$ together with a parameter proportional to arc length.
+The condition on the speed is needed. The curve $(\cos t^3, \sin t^3, 0)$ runs along the equator, which has $\kappa_g = 0$, but its speed $3t^2$ is not constant, so it is not a geodesic. A geodesic is a curve with $\kappa_g = 0$ together with a parameter proportional to arc length.
 
-A curve with $\kappa \ne 0$ at a point has $k_g = 0$ there exactly when $\kappa\,\mathbf{n}$ is normal to $S$, by @eq:geo-split. This gives a test that often needs no computation.
+A curve with $\kappa \ne 0$ at a point has $\kappa_g = 0$ there exactly when $\kappa\,\mathbf{n}$ is normal to $S$, by @eq:geo-split. This gives a test that often needs no computation.
 
 ::: proposition prop:geo-principal-normal (The principal normal test)
 A curve $\boldsymbol{\gamma}$ on $S$ with constant speed is a geodesic if and only if, at each $t$ where its curvature is not zero, its principal normal is $\pm\mathbf{N}$.
