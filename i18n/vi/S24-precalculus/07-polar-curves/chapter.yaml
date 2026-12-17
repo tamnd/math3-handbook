@@ -1,0 +1,9 @@
+title: "Tọa độ cực và đường cong trong tọa độ cực"
+budget: 24
+concepts: [polar-coordinates-school, polar-curve, cardioid, archimedean-spiral, rose-curve]
+figures: [s24-plr-opening, s24-plr-grid, s24-plr-names, s24-plr-limacon, s24-plr-circles-lines, s24-plr-spiral, s24-plr-cardioid, s24-plr-roses, s24-plr-sectors, s24-plr-conic-derive, s24-plr-conics, s24-plr-kepler]
+sources: [heath1897, oconnor1998jb, oconnor2014gr, oconnor1999ke, oconnor2000n, stillwell2010, simmons1981, axler2012, rusczyk2009, wu2020c]
+source: content/S24-precalculus/07-polar-curves/chapter.yaml
+source_hash: "4e3fb839"
+translator: agent
+reviewed_by: ""
