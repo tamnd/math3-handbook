@@ -13,7 +13,7 @@ Một phương pháp là **A-ổn định** nếu miền ổn định tuyệt đ
 $$ \mathbb{C}^{-} = \{ z \in \mathbb{C} : \operatorname{Re} z \le 0 \} \subseteq \mathcal{S} . $$
 :::
 
-Theo @prop:stf-linear-system, một phương pháp Runge-Kutta A-ổn định áp dụng cho $y' = J y$, với $J$ chéo hóa được có các trị riêng thỏa $\operatorname{Re} \lambda_i \le 0$, cho $\lVert y_n \rVert_2 \le \kappa(V) \lVert y_0 \rVert_2$ với mọi $h > 0$. Tính ổn định không đặt ra giới hạn nào cho cỡ bước.
+Theo @prop:stf-linear-system, một phương pháp Runge-Kutta A-ổn định áp dụng cho $y' = J y$, với $J$ chéo hóa được có các trị riêng thỏa $\operatorname{Re} \lambda_i \le 0$, cho $\lVert y_n \rVert_2 \le \kappa(V) \lVert y_0 \rVert_2$ với mọi $h > 0$. Cỡ bước không bị tính ổn định giới hạn.
 
 ## Phương pháp Euler ẩn và phương pháp hình thang
 
@@ -30,7 +30,7 @@ không quá 1 đúng khi $z$ gần $-2$ ít nhất bằng gần $2$, tức là k
 Các phương pháp hiện không làm được điều này. Lý do đơn giản: hàm ổn định của chúng là đa thức, và một đa thức khác hằng thì không bị chặn.
 
 ::: theorem thm:stf-explicit-not-a-stable (Các phương pháp hiện không A-ổn định)
-Miền ổn định tuyệt đối của một phương pháp Runge-Kutta hiện nhất quán, hoặc của một phương pháp đa bước tuyến tính hiện nhất quán và ổn định không, là bị chặn. Đặc biệt, không phương pháp nào như vậy là A-ổn định.
+Miền ổn định tuyệt đối của một phương pháp Runge-Kutta hiện nhất quán, hoặc của một phương pháp đa bước tuyến tính hiện nhất quán và có tính ổn định không, là bị chặn. Đặc biệt, không phương pháp nào như vậy là A-ổn định.
 :::
 
 ::: proof
@@ -77,8 +77,8 @@ Cho $0 < \alpha \le \pi/2$. Một phương pháp là **A(α)-ổn định** nế
 
 Tính A-ổn định là tính A($\pi/2$)-ổn định. Trong @fig:stf-bdf-regions, các tia nét đứt đánh dấu hình quạt lớn nhất như vậy với BDF1 đến BDF6. Góc này là giá trị nhỏ nhất của $\lvert \arg(-z) \rvert$ trên các điểm $z$ của quỹ tích biên nằm trong nửa mặt phẳng trái. BDF1 và BDF2 là A-ổn định, và BDF3 đến BDF6 có $\alpha = 86.03°$, $73.35°$, $51.84°$ và $17.84°$. Một $\alpha$ nhỏ là một giới hạn thật: một trị riêng có $\arg(-\lambda)$ gần $90°$, như với một dao động tắt dần yếu, có thể không ổn định với BDF6 ở một bước vừa phải.
 
-::: pitfall pit:stf-a-stable-not-enough (A-ổn định không có nghĩa là tốt)
-Một phương pháp A-ổn định không tăng trên các bài toán tuyến tính cứng, nhưng nó vẫn có thể cho những câu trả lời kém. Với phương pháp hình thang và một bước lớn, các thành phần nhanh đổi dấu ở mỗi bước và suy giảm chậm, như trong @fig:stf-l-stability. Một bộ giải cho bài toán cứng cần sự tắt dần mạnh ở vô cùng, tức là một phương pháp L-ổn định, hoặc một cách khởi đầu trơn hơn.
+::: pitfall pit:stf-a-stable-not-enough (Tính A-ổn định là chưa đủ)
+Trên các bài toán tuyến tính cứng, một phương pháp A-ổn định cho nghiệm không tăng, nhưng nó vẫn có thể cho những câu trả lời kém. Với phương pháp hình thang và một bước lớn, các thành phần nhanh đổi dấu ở mỗi bước và suy giảm chậm, như trong @fig:stf-l-stability. Một bộ giải cho bài toán cứng cần sự tắt dần mạnh ở vô cùng, tức là một phương pháp L-ổn định, hoặc một cách khởi đầu trơn hơn.
 :::
 
 ::: check chk:stf-a-stability

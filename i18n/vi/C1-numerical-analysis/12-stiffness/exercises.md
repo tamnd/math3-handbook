@@ -62,7 +62,7 @@ Chứng tỏ rằng hàm ổn định của một phương pháp collocation $s$
 :::
 
 ::: exercise exr:stf-barrier-two {level=3}
-Chứng minh @thm:stf-second-barrier với $k = 2$ bằng tay. Chứng tỏ rằng các phương pháp 2 bước ẩn có bậc ít nhất 3 là $\rho(\zeta) = (\zeta - 1)(\zeta - a)$, $\sigma(\zeta) = \frac{1}{12} ((5 + a) \zeta^{2} + 8 (1 - a) \zeta - (1 + 5 a))$, và không phương pháp ổn định không nào trong số đó là A-ổn định.
+Chứng minh @thm:stf-second-barrier với $k = 2$ bằng tay. Chứng tỏ rằng các phương pháp 2 bước ẩn có bậc ít nhất 3 là $\rho(\zeta) = (\zeta - 1)(\zeta - a)$, $\sigma(\zeta) = \frac{1}{12} ((5 + a) \zeta^{2} + 8 (1 - a) \zeta - (1 + 5 a))$, và không phương pháp nào có tính ổn định không trong số đó là A-ổn định.
 :::
 
 ::: exercise exr:stf-bdf3-angle {level=3}

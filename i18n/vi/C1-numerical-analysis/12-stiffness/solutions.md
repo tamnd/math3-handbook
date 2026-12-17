@@ -121,7 +121,7 @@ $N$ và $D$ trong @eq:stf-mnd có bậc không quá $s$, và @thm:stf-collocatio
 :::
 
 ::: hint exr:stf-barrier-two
-Họ phương pháp này suy ra từ $C_0 = \dots = C_3 = 0$ với $\alpha_2 = 1$. Nó ổn định không khi $-1 \le a < 1$. Đặt $\zeta = (w + 1)/(w - 1)$ như ở Bước 3 và $b = (1 + a)/(1 - a) \ge 0$. Một phép tính ngắn cho
+Họ phương pháp này suy ra từ $C_0 = \dots = C_3 = 0$ với $\alpha_2 = 1$. Nó có tính ổn định không khi $-1 \le a < 1$. Đặt $\zeta = (w + 1)/(w - 1)$ như ở Bước 3 và $b = (1 + a)/(1 - a) \ge 0$. Một phép tính ngắn cho
 $$ Q(w) = \frac{\sigma}{\rho} = \frac{w}{2} - \frac{1}{6 (w + b)} . $$
 Với $w > 0$ thực và nhỏ, $Q(w) < 0$. Điều đó mâu thuẫn với Bước 1.
 :::
