@@ -1,0 +1,9 @@
+title: "Những đường cong vẽ theo thời gian: phương trình tham số"
+budget: 24
+concepts: [parametric-curve, parameter-elimination, cycloid, lissajous-curve]
+figures: [s24-pmc-opening, s24-pmc-plot, s24-pmc-circle-ellipse, s24-pmc-lost, s24-pmc-cycloid-derive, s24-pmc-trochoids, s24-pmc-lissajous, s24-pmc-phases, s24-pmc-secant, s24-pmc-projectile, s24-pmc-wheel-velocity]
+sources: [galilei1914, huygens1673, stillwell2010, simmons1981, axler2012, rusczyk2009, wu2020c, gelfand1990b]
+source: content/S24-precalculus/06-parametric-curves/chapter.yaml
+source_hash: "a89e5e2f"
+translator: agent
+reviewed_by: ""
