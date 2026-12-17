@@ -2,7 +2,7 @@
 title: Recognizing a pattern
 ---
 
-Given a pattern on a wall, which of the seventeen groups is its group? The proof of @thm:wpg-seventeen gives a set of questions that we can answer by looking: the largest order of a rotation, whether there are mirrors, and where the glide axes and the rotation centres lie. We arrange them as a chart, and then we meet a second name for each group, which also tells how the pattern can be cut into pieces.
+Given a pattern on a wall, which of the seventeen groups is its group? The proof of @thm:wpg-seventeen gives a set of questions that we can answer by looking: the largest order of a rotation, whether there are mirrors, and where the glide axes and the rotation centres lie. We arrange them as a chart in @fig:wpg-flowchart, and then we meet a second name for each group, which also tells how the pattern can be cut into pieces.
 
 ::: figure fig:wpg-flowchart {fig=g2-wpg-flowchart width=1}
 A chart that names the group of a wallpaper pattern. Start with the largest order $n$ of a rotation, and answer at most three questions. Each leaf gives the international name and the orbifold signature.
@@ -17,7 +17,7 @@ Take the tiles of @ex:wpg-chessboard. The chessboard has quarter turns about the
 Next we cut a pattern into its smallest pieces.
 
 ::: definition def:wpg-fundamental-domain (Fundamental domain)
-A **fundamental domain** of a wallpaper group $G$ is a closed set $D$, bounded by finitely many arcs, such that the sets $g(D)$ with $g \in G$ cover the plane, and the interiors of $g(D)$ and $g'(D)$ are disjoint for $g \ne g'$.
+A **fundamental domain** of a wallpaper group $G$ is a closed set $D$, bounded by finitely many arcs, such that the sets $g(D)$ with $g \in G$ cover the plane. Also the interiors of $g(D)$ and $g'(D)$ are disjoint for $g \ne g'$.
 :::
 
 A cell is a fundamental domain of a group whose only elements are translations, the group p1. For the chessboard a fundamental domain is the triangle with the corners $(1/2, 1/2)$, $(3/2, 1/2)$ and $(1, 1)$, the centres of two neighbouring squares and a corner that they share. Its sides lie on three mirrors. @fig:wpg-domains shows four more examples.
@@ -46,9 +46,9 @@ A fundamental domain with its edges glued by the group is a surface with some sp
 The **orbifold signature** of a wallpaper group is a word with these parts, in this order. For each class of rotation centres that are not on a mirror, the order of the rotation. Then, for each class of mirror lines that bound one piece, a star $*$ followed by the orders of the rotations at the points where mirrors meet on it. Then a cross $\times$ for each class of glide reflections that turn the domain over without crossing a mirror, or $\mathrm{o}$ if there are no rotations, no mirrors and no glide reflections. Two points or two lines are in one class if an element of the group maps one onto the other.
 :::
 
-The signatures are o (p1), 2222 (p2), ${*}{*}$ (pm), $\times\times$ (pg), ${*}\times$ (cm), ${*}2222$ (pmm), $22{*}$ (pmg), $22\times$ (pgg), $2{*}22$ (cmm), 442 (p4), ${*}442$ (p4m), $4{*}2$ (p4g), 333 (p3), ${*}333$ (p3m1), $3{*}3$ (p31m), 632 (p6) and ${*}632$ (p6m). For p4g, the quarter turns are not on a mirror, which gives the 4, and the half turns lie at the corners of the mirrors, which gives ${*}2$.
+The signatures are o (p1), 2222 (p2), ${*}{*}$ (pm), $\times\times$ (pg), ${*}\times$ (cm), ${*}2222$ (pmm), $22{*}$ (pmg), $22\times$ (pgg), $2{*}22$ (cmm), 442 (p4), ${*}442$ (p4m), $4{*}2$ (p4g), 333 (p3), ${*}333$ (p3m1), $3{*}3$ (p31m), 632 (p6) and ${*}632$ (p6m). For p4g, the quarter turns are not on a mirror, which gives the 4. The half turns lie at the corners of the mirrors, which gives ${*}2$.
 
-::: theorem thm:wpg-magic (The magic theorem)
+::: theorem thm:wpg-cost (The cost of a signature)
 Give each part of a signature a cost: $2$ for $\mathrm{o}$, $1$ for $*$ and for $\times$, $(n - 1)/n$ for a digit $n$ before the first star, and $(n - 1)/(2n)$ for a digit $n$ after it. Then the signature of each wallpaper group has the total cost $2$. Conversely, each word of this kind with the cost $2$ is the signature of a wallpaper group.
 :::
 
@@ -61,5 +61,5 @@ A cell of the lattice is a fundamental domain only for p1. For any other group, 
 ::: check chk:wpg-recognize
 1. A pattern has rotations of order $3$ and no mirrors, but it has glide axes. Is this possible?
 2. What is the area of a fundamental domain of p6m with the lattice $\Lambda_6$?
-3. Check the magic theorem for $2{*}22$.
+3. Check @thm:wpg-cost for $2{*}22$.
 :::

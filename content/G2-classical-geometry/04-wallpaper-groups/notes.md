@@ -12,4 +12,4 @@ Chapter 5 studies all affine maps, which we used to compare wallpaper groups. Ch
 
 ## Other books
 
-[@armstrong1988] proves the crystallographic restriction and classifies the wallpaper groups with group theory, close to @sec:wpg-seventeen. [@conway2008] develops the orbifold signatures and proves the magic theorem with many pictures. [@schattschneider1978] is a short guide to the recognition of patterns. In Mathlib [@mathlib2026] a discrete lattice in a real vector space is `IsZLattice`, and a fundamental domain of a group action is `MeasureTheory.IsFundamentalDomain`.
+[@armstrong1988] proves the crystallographic restriction and classifies the wallpaper groups with group theory, close to @sec:wpg-seventeen. [@conway2008] develops the orbifold signatures and proves @thm:wpg-cost with many pictures. [@schattschneider1978] is a short guide to the recognition of patterns. In Mathlib [@mathlib2026] a discrete lattice in a real vector space is `IsZLattice`, and a fundamental domain of a group action is `MeasureTheory.IsFundamentalDomain`.

@@ -68,15 +68,15 @@ Fedorov gave the first complete list of the seventeen plane groups [@fedorov1891
 :::
 
 ::: exercise exr:wpg-polya-motif {level=4 source=polya1924}
-Pólya drew a pattern for each of the seventeen groups [@polya1924]. Show that each wallpaper group $G$ is the full symmetry group of some pattern: take a point $P$ whose stabilizer is trivial, and put at each point $g(P)$ the image of a small motif without symmetry.
+Pólya drew a pattern for each of the seventeen groups [@polya1924]. Show that each wallpaper group $G$ is the full symmetry group of some pattern. Take a point $P$ whose stabilizer is trivial, and put at each point $g(P)$ the image of a small motif without symmetry.
 :::
 
 ::: exercise exr:wpg-full-symbols {level=4 source=schattschneider1978}
 Read the rules for the full international symbols in [@schattschneider1978]. Write the full symbol of each of the seventeen groups, and explain each letter from the mirrors and the glide axes of the patterns of @fig:wpg-seventeen-a and @fig:wpg-seventeen-b.
 :::
 
-::: exercise exr:wpg-magic-list {level=4 source=conway2008}
-Find all words of the form in @def:wpg-orbifold-signature whose cost in @thm:wpg-magic is $2$, and show that there are exactly seventeen [@conway2008].
+::: exercise exr:wpg-cost-list {level=4 source=conway2008}
+Find all words of the form in @def:wpg-orbifold-signature whose cost in @thm:wpg-cost is $2$, and show that there are exactly seventeen [@conway2008].
 :::
 
 ## Talk about it

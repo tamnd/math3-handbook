@@ -2212,6 +2212,15 @@
     vi: []
   home: G2/04-wallpaper-groups/03-wpg-lattices
   prerequisites: [free-abelian-group]
+- id: reduced-lattice-basis
+  term:
+    en: reduced basis
+    vi: cơ sở rút gọn
+  forms:
+    en: [reduced bases]
+    vi: []
+  home: G2/04-wallpaper-groups/03-wpg-lattices
+  prerequisites: [plane-lattice]
 - id: crystallographic-restriction
   term:
     en: crystallographic restriction
