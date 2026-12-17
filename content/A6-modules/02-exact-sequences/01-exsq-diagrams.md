@@ -29,7 +29,7 @@ For a linear map $A: V \to V$ of a vector space of finite dimension, @eq:exsq-fo
 A diagram of modules has modules at its corners and homomorphisms on its arrows. Following arrows one after the other gives a path, and each path gives a composite map.
 
 ::: definition def:exsq-commutative-diagram (Commutative diagram)
-A diagram of modules and homomorphisms is a **commutative diagram** when any two paths with the same start and the same end give the same composite.
+A diagram of modules and homomorphisms is a *commutative diagram* when any two paths with the same start and the same end give the same composite.
 :::
 
 For a square with $f: A \to B$, $g: C \to D$ on the top and the bottom and $a: A \to C$, $b: B \to D$ on the sides, the condition is $bf = ga$. A map of short exact sequences is a commutative diagram
@@ -39,6 +39,10 @@ with exact rows. It says $bf = f'a$ and $cg = g'b$.
 ::: example ex:exsq-multiplication (Multiplication by an element of the center)
 Let $z$ be in the center of $R$ (A4, @def:rng-center). For a left module $M$, multiplication by $z$ is a homomorphism $\mu_z: M \to M$, since $z(rm) = r(zm)$. For any homomorphism $f: M \to N$, $f(zm) = zf(m)$, so $f\mu_z = \mu_z f$. So multiplication by $z$ on each term of a short exact sequence gives a map of short exact sequences. For $R = \mathbb{Z}$ and the sequence $0 \to \mathbb{Z} \xrightarrow{m} \mathbb{Z} \to \mathbb{Z}/m \to 0$, multiplication by $n$ gives the diagram of @sec:exsq-snake. Over $M_2(k)$, multiplication by a matrix that is not a scalar is not a homomorphism of the columns, since it does not commute with all of $M_2(k)$.
 :::
+
+## Diagrams in a category {#sec:exsq-diagrams-link link=F6}
+
+F6 defines a [[commutative-diagram|commutative diagram]] in any category (@def:cat-commutative-diagram), with objects at the corners and morphisms on the arrows. The left $R$-modules and their homomorphisms form a category, and @def:exsq-commutative-diagram is the case of this category. The rest of the chapter needs only the definition above.
 
 ::: check chk:exsq-diagrams
 1. Is $0 \to \mathbb{Z}/2 \xrightarrow{f} \mathbb{Z}/4 \xrightarrow{g} \mathbb{Z}/4$ exact, with $f(x) = 2x$ and $g(x) = 2x$?

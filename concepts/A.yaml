@@ -3861,27 +3861,19 @@
   home: A5/04-separability-normality/06-sepn-primitive
   prerequisites: [primitive-element, separable-extension]
   mathlib: Field.exists_primitive_element
-- id: commutative-diagram
-  term:
-    en: commutative diagram
-    vi: biểu đồ giao hoán
-  forms:
-    en: [commutative diagrams]
-  home: A6/02-exact-sequences/01-exsq-diagrams
-  prerequisites: [module-homomorphism, exact-sequence]
 - id: five-lemma
   term:
     en: five lemma
     vi: bổ đề năm
   home: A6/02-exact-sequences/02-exsq-five
-  prerequisites: [commutative-diagram, exact-sequence]
+  prerequisites: [exact-sequence, module-homomorphism]
   mathlib: CategoryTheory.Abelian.isIso_of_epi_of_isIso_of_isIso_of_mono
 - id: snake-lemma
   term:
     en: snake lemma
     vi: bổ đề con rắn
   home: A6/02-exact-sequences/03-exsq-snake
-  prerequisites: [commutative-diagram, short-exact-sequence, quotient-module]
+  prerequisites: [short-exact-sequence, quotient-module]
   mathlib: CategoryTheory.ShortComplex.SnakeInput
 - id: connecting-homomorphism
   term:
