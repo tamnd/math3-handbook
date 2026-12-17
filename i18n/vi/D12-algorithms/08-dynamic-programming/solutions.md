@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D12-algorithms/08-dynamic-programming/solutions.md
-source_hash: "c785662c"
+source_hash: "d249572f"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:dyp-sequences
 1. $\ell = (1, 2, 1, 3, 2, 3)$. Bảng $T$ là $[2]$, $[2, 7]$, $[1, 7]$, $[1, 7, 8]$, $[1, 2, 8]$, $[1, 2, 8]$. Vậy $L = 3$, chẳng hạn $2, 7, 8$.
-2. $\operatorname{lcs}(\text{ABCB}, \text{BACB}) = 3$, với hàng cuối $0, 1, 2, 2, 3$. ACB là một dãy con chung dài nhất, và BCB cũng vậy.
+2. $\operatorname{lcs}(\text{ABCB}, \text{BACB}) = 3$, với cột cuối $0, 1, 2, 2, 3$. ACB là một dãy con chung dài nhất, và BCB cũng vậy.
 3. $d(\text{cat}, \text{act}) = 2$. Phép gióng hàng c, a, t trên a, c, t có chi phí 2. Một thay đổi là không đủ, vì hai từ có cùng độ dài và khác nhau ở hai chỗ.
 :::
 

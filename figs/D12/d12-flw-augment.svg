@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.93pt" height="140.43pt" viewBox="0 0 347.93 140.43">
 <!-- figure d12-flw-augment from figs/D12/d12-flw-augment.py, function augment; fig:flw-augment -->
-<metadata id="m3-figure">{"name": "d12-flw-augment", "source": "figs/D12/d12-flw-augment.py", "function": "augment", "labels": ["fig:flw-augment"], "sha256": "4d50ae704ebe49b7dea5559918644fd777c889f750cb04c4d5462cee9ff51ae5", "alt": "Two panels with the nodes s, a above b, and t. Left: the residual network of the previous figure, with the path s to b, b to a, a to t in the accent; each of its arcs has residual capacity at least 1. Right: the flow after the augmentation by 1, with the labels sa 2/2, sb 1/1, ab 1/2, at 1/1, bt 2/2 and the value 3. The flow on ab fell from 2 to 1."}</metadata>
+<metadata id="m3-figure">{"name": "d12-flw-augment", "source": "figs/D12/d12-flw-augment.py", "function": "augment", "labels": ["fig:flw-augment"], "sha256": "635c114503c0c5d7b17d42dbd8170da3137aace1dd586e3a320af07d6dd6c467", "alt": "Two panels with the nodes s, a above b, and t. Left: the residual network of the previous figure, with the path s to b, b to a, a to t in the accent; each of its arcs has residual capacity at least 1. Right: the flow after the augmentation by 1, with the labels sa 2/2, sb 1/1, ab 1/2, at 1/1, bt 2/2 and the value 3. The flow on ab fell from 2 to 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -29,7 +29,7 @@
 <path d="M 0.83 -0.75 C 0.58 -0.75 0.41 -0.59 0.41 -0.36 C 0.41 -0.12 0.61 -0.05 0.75 -0.02 C 0.91 0 1.05 0.05 1.05 0.23 C 1.05 0.39 0.75 0.77 0.34 0.86 C 0.34 0.94 0.36 1 0.41 1.06 C 0.89 0.97 1.34 0.59 1.34 0.03 C 1.34 -0.44 1.14 -0.75 0.83 -0.75 Z M 0.83 -0.75 "/>
 </g>
 <g id="glyph-1-5">
-<path d="M 3.36 -5.22 C 2.05 -5.22 0.55 -4.19 0.2 -2.44 C 0.17 -2.27 0.16 -2.09 0.16 -1.92 C 0.16 -0.8 0.95 0.08 2.3 0.08 C 3.19 0.08 3.86 -0.2 4.47 -0.66 C 4.39 -0.73 4.38 -0.8 4.39 -0.88 L 4.58 -1.8 C 4.62 -2.08 4.75 -2.12 4.98 -2.16 C 5.02 -2.16 5.05 -2.17 5.06 -2.22 L 5.09 -2.42 L 5.08 -2.44 C 4.84 -2.42 4.69 -2.42 4.38 -2.42 C 4.08 -2.42 3.77 -2.42 3.41 -2.44 L 3.39 -2.42 L 3.36 -2.22 C 3.34 -2.17 3.38 -2.16 3.41 -2.16 L 3.59 -2.14 C 3.84 -2.12 3.97 -2.06 3.97 -1.91 C 3.97 -1.88 3.95 -1.84 3.95 -1.8 L 3.72 -0.59 C 3.41 -0.33 2.94 -0.2 2.53 -0.2 C 1.36 -0.2 0.86 -1.19 0.86 -2.12 C 0.86 -2.28 0.88 -2.44 0.89 -2.59 C 1.17 -3.98 2.17 -4.92 3.2 -4.92 C 4.3 -4.92 4.58 -4.28 4.64 -3.59 L 4.88 -3.64 C 4.88 -3.98 4.89 -4.3 4.95 -4.86 C 4.5 -4.86 4.28 -5.22 3.36 -5.22 Z M 3.36 -5.22 "/>
+<path d="M 5.52 -4.42 C 5.56 -4.66 5.72 -4.86 6.02 -4.89 L 6.23 -4.91 C 6.25 -4.91 6.3 -4.92 6.3 -4.97 L 6.31 -5.12 L 6.3 -5.14 C 5.94 -5.12 5.66 -5.12 5.48 -5.12 C 5.28 -5.12 4.95 -5.12 4.61 -5.14 L 4.59 -5.12 L 4.56 -4.97 C 4.56 -4.94 4.62 -4.91 4.66 -4.91 L 4.84 -4.89 C 5.11 -4.88 5.19 -4.72 5.19 -4.55 C 5.19 -4.5 5.19 -4.45 5.17 -4.42 L 4.59 -1.41 C 4.56 -1.27 4.55 -1.17 4.5 -1.17 C 4.42 -1.17 4.36 -1.31 4.19 -1.61 L 2.27 -5.14 L 1.22 -5.14 L 1.19 -5.12 L 1.17 -4.97 C 1.17 -4.92 1.23 -4.91 1.28 -4.91 C 1.53 -4.88 1.7 -4.58 1.7 -4.36 L 0.98 -0.7 C 0.94 -0.48 0.8 -0.25 0.48 -0.23 L 0.28 -0.22 C 0.22 -0.2 0.19 -0.19 0.17 -0.14 L 0.16 0 L 0.17 0.02 C 0.53 0.02 0.86 0 1.05 0 C 1.23 0 1.52 0.02 1.88 0.02 L 1.89 0 L 1.91 -0.16 C 1.91 -0.2 1.89 -0.22 1.86 -0.22 L 1.66 -0.23 C 1.42 -0.25 1.31 -0.39 1.31 -0.58 C 1.31 -0.62 1.33 -0.66 1.33 -0.7 L 1.88 -3.48 C 1.92 -3.75 1.97 -3.88 2.03 -3.88 C 2.08 -3.88 2.14 -3.78 2.23 -3.61 L 4.22 -0.11 C 4.27 0.02 4.36 0.08 4.48 0.08 C 4.59 0.08 4.66 -0.02 4.69 -0.17 Z M 5.52 -4.42 "/>
 </g>
 <g id="glyph-1-6">
 <path d="M 0.98 1.47 L 0.98 -5.8 L 0.64 -5.8 L 0.64 1.47 Z M 0.98 1.47 "/>
@@ -146,46 +146,46 @@
 <use xlink:href="#glyph-1-3" x="136.564" y="51.878"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="40.56" y="115.43"/>
-<use xlink:href="#glyph-2-1" x="43.068" y="115.43"/>
-<use xlink:href="#glyph-2-2" x="47.339" y="115.43"/>
+<use xlink:href="#glyph-2-0" x="40.266" y="115.43"/>
+<use xlink:href="#glyph-2-1" x="42.774" y="115.43"/>
+<use xlink:href="#glyph-2-2" x="47.045" y="115.43"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="52.871" y="115.43"/>
-<use xlink:href="#glyph-2-4" x="56.991" y="115.43"/>
-<use xlink:href="#glyph-2-0" x="60.619" y="115.43"/>
-<use xlink:href="#glyph-2-1" x="63.127" y="115.43"/>
+<use xlink:href="#glyph-2-3" x="52.578" y="115.43"/>
+<use xlink:href="#glyph-2-4" x="56.697" y="115.43"/>
+<use xlink:href="#glyph-2-0" x="60.325" y="115.43"/>
+<use xlink:href="#glyph-2-1" x="62.833" y="115.43"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="69.382" y="115.43"/>
+<use xlink:href="#glyph-1-0" x="69.088" y="115.43"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="72.224" y="115.43"/>
+<use xlink:href="#glyph-1-4" x="71.93" y="115.43"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="75.288" y="115.43"/>
+<use xlink:href="#glyph-1-2" x="74.994" y="115.43"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="78.733" y="115.43"/>
+<use xlink:href="#glyph-1-4" x="78.439" y="115.43"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="81.805" y="115.43"/>
+<use xlink:href="#glyph-1-1" x="81.511" y="115.43"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="85.409" y="115.43"/>
+<use xlink:href="#glyph-1-4" x="85.115" y="115.43"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="88.481" y="115.43"/>
+<use xlink:href="#glyph-1-3" x="88.187" y="115.43"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="92.871" y="115.43"/>
-<use xlink:href="#glyph-2-6" x="95.022" y="115.43"/>
+<use xlink:href="#glyph-2-5" x="92.577" y="115.43"/>
+<use xlink:href="#glyph-2-6" x="94.728" y="115.43"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="101.309" y="115.43"/>
+<use xlink:href="#glyph-1-5" x="101.015" y="115.43"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="106.071" y="117.098"/>
+<use xlink:href="#glyph-3-0" x="106.365" y="117.098"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-0" x="70.669" y="132.751"/>

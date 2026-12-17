@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="389.19pt" height="143.57pt" viewBox="0 0 389.19 143.57">
 <!-- figure d12-flw-distances from figs/D12/d12-flw-distances.py, function distances; fig:flw-distances -->
-<metadata id="m3-figure">{"name": "d12-flw-distances", "source": "figs/D12/d12-flw-distances.py", "function": "distances", "labels": ["fig:flw-distances"], "sha256": "4824fd8e120217b4652203ce37da9475a7fd1f8b01d253536dc795940a48ca55", "alt": "A plot of the distance from s in the residual network against the number of augmentations, from 0 to 5. The distance of t, in the accent, is 1, 2, 2, 3, 6 and then infinity. The grey lines of the other six nodes also never go down; each ends on the top line, marked infinity, or stays level."}</metadata>
+<metadata id="m3-figure">{"name": "d12-flw-distances", "source": "figs/D12/d12-flw-distances.py", "function": "distances", "labels": ["fig:flw-distances"], "sha256": "042a90b2974d1b8f659469774c7317feb94ca459beab27d3c7533ac6740c0062", "alt": "A plot of the distance from s in the residual network against the number of augmentations, from 0 to 5. The distance of t, in the accent, is 1, 2, 2, 3, 6 and then infinity. The grey lines of the other six nodes also never go down; each ends on the top line, marked infinity, or stays level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

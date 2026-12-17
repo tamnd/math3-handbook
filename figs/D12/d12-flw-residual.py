@@ -84,4 +84,4 @@ def residual_fig(a, b):
         back = (y, x) in CAP
         draw_arc(b, POS[x], POS[y], str(r), "accent" if back else "ink", style.CTRL, "dashed" if back else "solid")
     nodes(b)
-    b.label((1.5, -1.55), r"\text{the residual network } G_f", pos="center", size="footnotesize")
+    b.label((1.5, -1.55), r"\text{the residual network } N_f", pos="center", size="footnotesize")

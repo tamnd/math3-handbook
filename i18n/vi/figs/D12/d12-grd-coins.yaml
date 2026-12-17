@@ -1,5 +1,5 @@
 # The labels of figs/D12/d12-grd-coins.py in Vietnamese.
 'fewest': 'ít nhất'
 'greedy': 'tham lam'
-'$amount$': '$\text{số tiền}$'
-'$coins$': '$\text{số đồng xu}$'
+'$\text{amount}$': '$\text{số tiền}$'
+'$\text{coins}$': '$\text{số đồng xu}$'

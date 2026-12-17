@@ -42,7 +42,7 @@ ALT = ("A plot of the number of coins against the amount from 1 to 30, for the c
 
 @figure("d12-grd-coins", size=(FULL, 2.0), alt=ALT, aspect="auto")
 def coins(c):
-    c.axes(0, 31, 0, 9, xlabel="amount", ylabel="coins", xticks=[5, 10, 15, 20, 25, 30], yticks=[2, 4, 6, 8],
+    c.axes(0, 31, 0, 9, xlabel=r"\text{amount}", ylabel=r"\text{coins}", xticks=[5, 10, 15, 20, 25, 30], yticks=[2, 4, 6, 8],
            grid=True)
     for a, g, o in zip(A, G, O):
         c.point((a, g), color="accent", hollow=True, r=2.6)

@@ -70,7 +70,7 @@ def augment(a, b):
         on = (x, y) in ARCS
         draw_arc(a, POS[x], POS[y], str(r), "accent" if on else "muted", style.CURVE if on else style.CTRL)
     nodes(a)
-    a.label((1.5, -1.55), r"\text{the path } s, b, a, t \text{ in } G_f", pos="center", size="footnotesize")
+    a.label((1.5, -1.55), r"\text{the path } s, b, a, t \text{ in } N_f", pos="center", size="footnotesize")
     for (x, y), k in CAP.items():
         changed = NEW[(x, y)] != FLOW[(x, y)]
         draw_arc(b, POS[x], POS[y], f"{NEW[(x, y)]}/{k}", "accent" if changed else "ink",

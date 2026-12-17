@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D12-algorithms/01-ram-amortized/solutions.md
-source_hash: "4f6855e1"
+source_hash: "32e9f32c"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:amz-increments-by-hand
-1. Số lần lật là 1, 2, 1, 3, 1, 2, 1, 4, và cứ thế, với 6 ở phép tăng cuối từ 31 lên 32. Bit $j$ lật 32/2^j lần, nên tổng là $32 + 16 + 8 + 4 + 2 + 1 = 63 = 2 \cdot 32 - s(32)$.
+1. Số lần lật là 1, 2, 1, 3, 1, 2, 1, 4, và cứ thế, với 6 ở phép tăng cuối từ 31 lên 32. Bit $j$ lật $32/2^j$ lần, nên tổng là $32 + 16 + 8 + 4 + 2 + 1 = 63 = 2 \cdot 32 - s(32)$.
 2. Từ 11 đến 16, số lần lật là 3, 1, 2, 1 và 5, tất cả là 12. Ở đây $\Phi(D_0) = s(11) = 3$ và $\Phi(D_5) = s(16) = 1$, nên $2m + \Phi(D_0) - \Phi(D_m) = 10 + 3 - 1 = 12$. Hai số khớp nhau, như @thm:amz-potential-method nói với chi phí khấu hao 2.
 :::
 

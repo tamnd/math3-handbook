@@ -152,4 +152,6 @@ We ran `TestThreshold` with `go test -run Threshold -v -threshold` on a Linux se
 | 7.0 | 0.072 (0.19 ms) | 0.003 (0.6 ms) | 0.000 (3.9 ms) |
 
 The fraction drops from near 1 to near 0 between $r = 3.5$ and $r = 6$. The curves cross near $r = 4$, and the drop becomes steeper as $n$ grows. For $n = 40$ it lies between $r = 4$ and $r = 5$, in line with the threshold near $4.27$. The times of the small runs are noisy, but for $n = 40$ the slowest ratio is $4.5$, near the drop.
+
+The test first runs the sweep for $n = 20$ that @sec:ckl-karp quotes, and then the table, so the column for $n = 20$ is a second sample of 400 formulas at each ratio. Its fractions differ from those of the section by up to 0.067, at $r = 5$. Two samples of 400 formulas often differ this much.
 :::

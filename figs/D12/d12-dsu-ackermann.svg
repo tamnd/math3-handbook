@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.78pt" height="164.47pt" viewBox="0 0 374.78 164.47">
 <!-- figure d12-dsu-ackermann from figs/D12/d12-dsu-ackermann.py, function ackermann; fig:dsu-ackermann -->
-<metadata id="m3-figure">{"name": "d12-dsu-ackermann", "source": "figs/D12/d12-dsu-ackermann.py", "function": "ackermann", "labels": ["fig:dsu-ackermann"], "sha256": "7fc2821736f8fb2b52fb1fc07445ce1dd112a6875afdb6746b21536c4121baae", "alt": "A plot of the smooth log star of A_k(j) against j from 0 to 6, with one broken line for each k from 0 to 3. The lines for A_0, A_1 and A_2 stay below about 4. The line for A_3 starts at 0, jumps to about 3.8 at j = 1 (the value 2047), and then climbs about one unit for each step of j, to about 10 at j = 6. An arrow at the top points up to A_4(1), whose value on this scale is about 2050."}</metadata>
+<metadata id="m3-figure">{"name": "d12-dsu-ackermann", "source": "figs/D12/d12-dsu-ackermann.py", "function": "ackermann", "labels": ["fig:dsu-ackermann"], "sha256": "9e986d1e574041e66a9ecc624dfec26717eba1f7829c29da93de6fb854155e9e", "alt": "A plot of the smooth log star of A_k(j) against j from 0 to 6, with one broken line for each k from 0 to 3. The lines for A_0, A_1 and A_2 stay below about 4. The line for A_3 starts at 0, jumps to about 3.8 at j = 1 (the value 2047), and then climbs about one unit for each step of j, to about 10 at j = 6. An arrow at the top points up to A_4(1), whose value on this scale is about 2052."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

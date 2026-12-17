@@ -66,7 +66,7 @@ ALT = ("A plot of the distance from s in the residual network against the number
 
 @figure("d12-flw-distances", size=(FULL, 2.1), alt=ALT, aspect="auto")
 def distances(c):
-    c.axes(-0.3, 5.6, 0, 8.8, xlabel="augmentations", ylabel="distance", xticks=[0, 1, 2, 3, 4, 5],
+    c.axes(-0.3, 5.6, 0, 8.8, xlabel=r"\text{augmentations}", ylabel=r"\text{distance}", xticks=[0, 1, 2, 3, 4, 5],
            yticks=[1, 2, 3, 4, 5, 6], grid=True)
     c.segment((-0.3, INF), (5.6, INF), color="muted", width=style.CTRL, dash="dotted")
     c.label((-0.3, INF), r"\infty", pos="left", size="footnotesize")

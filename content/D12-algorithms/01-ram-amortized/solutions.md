@@ -61,7 +61,7 @@ title: Solutions
 :::
 
 ::: solution exr:amz-increments-by-hand
-1. The flips are 1, 2, 1, 3, 1, 2, 1, 4, and so on, with 6 at the last increment from 31 to 32. Bit $j$ flips 32/2^j times, so the total is $32 + 16 + 8 + 4 + 2 + 1 = 63 = 2 \cdot 32 - s(32)$.
+1. The flips are 1, 2, 1, 3, 1, 2, 1, 4, and so on, with 6 at the last increment from 31 to 32. Bit $j$ flips $32/2^j$ times, so the total is $32 + 16 + 8 + 4 + 2 + 1 = 63 = 2 \cdot 32 - s(32)$.
 2. From 11 to 16 the flips are 3, 1, 2, 1 and 5, in all 12. Here $\Phi(D_0) = s(11) = 3$ and $\Phi(D_5) = s(16) = 1$, so $2m + \Phi(D_0) - \Phi(D_m) = 10 + 3 - 1 = 12$. The two agree, as @thm:amz-potential-method says for the amortized cost 2.
 :::
 

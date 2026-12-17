@@ -5,7 +5,7 @@ forms A_1(j) = 2j + 1 and A_2(j) = 2^(j+1)(j+1) - 1 and the values A_3(0) = 1 an
 kept as towers (h, v), the number 2^2^...^v with h twos and v <= 64. A number above 2^64 has h >= 2, and then A_2
 adds one level to the tower up to a relative error below 2^-50 in the top. The scale is the smooth form of log*:
 s(x) = x - 1 for 0 < x <= 1 and s(x) = 1 + s(log2 x) for x > 1, so s(t(j)) = j. The program checks that, and that
-s(A_4(1)) lies near 2050.
+s(A_4(1)) lies near 2052.
 """
 
 import math
@@ -77,7 +77,7 @@ assert max(CURVES[3]) < YMAX
 ALT = ("A plot of the smooth log star of A_k(j) against j from 0 to 6, with one broken line for each k from 0 to 3. "
        "The lines for A_0, A_1 and A_2 stay below about 4. The line for A_3 starts at 0, jumps to about 3.8 at j = 1 "
        "(the value 2047), and then climbs about one unit for each step of j, to about 10 at j = 6. An arrow at the "
-       "top points up to A_4(1), whose value on this scale is about 2050.")
+       "top points up to A_4(1), whose value on this scale is about 2052.")
 
 
 @figure("d12-dsu-ackermann", size=(FULL, 2.4), alt=ALT, aspect="auto")

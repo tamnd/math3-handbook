@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D12-algorithms/12-cook-levin/solutions.md
-source_hash: "fb23c9da"
+source_hash: "b7e4bcc0"
 translator: agent
 reviewed_by: ""
 ---
@@ -156,4 +156,6 @@ Chúng tôi chạy `TestThreshold` bằng `go test -run Threshold -v -threshold`
 | 7.0 | 0.072 (0.19 ms) | 0.003 (0.6 ms) | 0.000 (3.9 ms) |
 
 Tỉ lệ giảm từ gần 1 xuống gần 0 giữa $r = 3.5$ và $r = 6$. Các đường cong cắt nhau gần $r = 4$, và sự sụt giảm dốc hơn khi $n$ tăng. Với $n = 40$ nó nằm giữa $r = 4$ và $r = 5$, phù hợp với ngưỡng gần $4.27$. Thời gian của các lần chạy nhỏ có nhiễu, nhưng với $n = 40$ tỉ số chậm nhất là $4.5$, gần chỗ sụt giảm.
+
+Hàm kiểm thử `TestThreshold` chạy trước lượt quét với $n = 20$ mà @sec:ckl-karp trích dẫn, rồi mới chạy bảng, nên cột $n = 20$ là một mẫu thứ hai gồm 400 công thức ở mỗi tỉ số. Các tỉ lệ của nó khác các tỉ lệ của mục đó tối đa 0.067, tại $r = 5$. Hai mẫu gồm 400 công thức thường khác nhau cỡ này.
 :::

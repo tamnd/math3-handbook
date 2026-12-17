@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:dyp-sequences
 1. $\ell = (1, 2, 1, 3, 2, 3)$. The table $T$ is $[2]$, $[2, 7]$, $[1, 7]$, $[1, 7, 8]$, $[1, 2, 8]$, $[1, 2, 8]$. So $L = 3$, for example $2, 7, 8$.
-2. $\operatorname{lcs}(\text{ABCB}, \text{BACB}) = 3$, with the last row $0, 1, 2, 2, 3$. ACB is a longest common subsequence, and so is BCB.
+2. $\operatorname{lcs}(\text{ABCB}, \text{BACB}) = 3$, with the last column $0, 1, 2, 2, 3$. ACB is a longest common subsequence, and so is BCB.
 3. $d(\text{cat}, \text{act}) = 2$. The alignment of c, a, t over a, c, t costs 2. One change is not enough, since the words have the same length and differ in two places.
 :::
 

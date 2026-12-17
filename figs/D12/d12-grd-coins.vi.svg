@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.93pt" height="135.46pt" viewBox="0 0 381.93 135.46">
 <!-- figure d12-grd-coins from figs/D12/d12-grd-coins.py, function coins; fig:grd-coins -->
-<metadata id="m3-figure">{"name": "d12-grd-coins", "source": "figs/D12/d12-grd-coins.py", "function": "coins", "labels": ["fig:grd-coins"], "sha256": "d5f590677737232e2dc5ae54327f2ac20de97671198a6123f468ac9db7b8639c", "alt": "A plot of the number of coins against the amount from 1 to 30, for the coins 1, 3 and 4. Grey dots show the fewest coins and accent circles show the greedy count. They agree except at the amounts 6, 10, 14, 18, 22, 26, 30, where greedy uses one coin more."}</metadata>
+<metadata id="m3-figure">{"name": "d12-grd-coins", "source": "figs/D12/d12-grd-coins.py", "function": "coins", "labels": ["fig:grd-coins"], "sha256": "01806801779ae6dc3669ec41dd8daef92d55af00c242f6760e10b92b1518b737", "alt": "A plot of the number of coins against the amount from 1 to 30, for the coins 1, 3 and 4. Grey dots show the fewest coins and accent circles show the greedy count. They agree except at the amounts 6, 10, 14, 18, 22, 26, 30, where greedy uses one coin more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

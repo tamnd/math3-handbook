@@ -1,7 +1,7 @@
 ---
 title: "Hàm Ackermann"
 source: content/D12-algorithms/05-union-find/04-dsu-ackermann.md
-source_hash: "85821602"
+source_hash: "8e3533ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Với tính chất 4, $A_3(1) = A_2(A_2(1)) = A_2(7) = 2^8 \cdot 8 - 1 = 2047$. 
 Cận cho $A_4(1)$ là yếu. $A_3(2047)$ áp dụng $A_2$ vào 2047 đúng 2048 lần, và mỗi lần áp dụng gần như lấy 2 mũ số đó. Vậy $A_4(1)$ là một tháp gồm khoảng 2048 số hai. @fig:dsu-ackermann đo các giá trị trên thang của lôgarit lặp, thang đếm chiều cao của một tháp. Các giá trị của $A_0$, $A_1$ và $A_2$ ở gần đáy. $A_3(j)$ leo khoảng một bậc cho mỗi bậc của $j$, và $A_4(1)$ ở cao xa phía trên hình.
 
 ::: figure fig:dsu-ackermann {fig=d12-dsu-ackermann width=0.9}
-Các giá trị $A_k(j)$ với $k \le 3$ và $j \le 6$, trên thang của một dạng trơn của $\log^{*}$. Dạng đó là $x - 1$ với $0 < x \le 1$ và là $1$ cộng giá trị của nó tại $\log_2 x$ với $x > 1$, nên nó bằng $j$ tại tháp $t(j)$. Mũi tên đánh dấu $A_4(1)$, gần 2050 trên thang này.
+Các giá trị $A_k(j)$ với $k \le 3$ và $j \le 6$, trên thang của một dạng trơn của $\log^{*}$. Dạng đó là $x - 1$ với $0 < x \le 1$ và là $1$ cộng giá trị của nó tại $\log_2 x$ với $x > 1$, nên nó bằng $j$ tại tháp $t(j)$. Mũi tên đánh dấu $A_4(1)$, gần 2052 trên thang này.
 :::
 
 ## Hàm ngược

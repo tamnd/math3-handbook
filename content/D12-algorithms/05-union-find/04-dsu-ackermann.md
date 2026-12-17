@@ -34,7 +34,7 @@ For property 4, $A_3(1) = A_2(A_2(1)) = A_2(7) = 2^8 \cdot 8 - 1 = 2047$. Then $
 The bound for $A_4(1)$ is weak. $A_3(2047)$ applies $A_2$ to 2047 exactly 2048 times, and each application roughly takes 2 to the power of the number. So $A_4(1)$ is a tower of about 2048 twos. @fig:dsu-ackermann measures the values on the scale of the iterated logarithm, which counts the height of a tower. The values of $A_0$, $A_1$ and $A_2$ stay near the bottom. $A_3(j)$ climbs about one step for each step of $j$, and $A_4(1)$ is far above the figure.
 
 ::: figure fig:dsu-ackermann {fig=d12-dsu-ackermann width=0.9}
-The values $A_k(j)$ for $k \le 3$ and $j \le 6$, on the scale of a smooth form of $\log^{*}$. That form is $x - 1$ for $0 < x \le 1$ and $1$ plus its value at $\log_2 x$ for $x > 1$, so it is $j$ at the tower $t(j)$. The arrow marks $A_4(1)$, near 2050 on this scale.
+The values $A_k(j)$ for $k \le 3$ and $j \le 6$, on the scale of a smooth form of $\log^{*}$. That form is $x - 1$ for $0 < x \le 1$ and $1$ plus its value at $\log_2 x$ for $x > 1$, so it is $j$ at the tower $t(j)$. The arrow marks $A_4(1)$, near 2052 on this scale.
 :::
 
 ## The inverse function
