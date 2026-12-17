@@ -1,0 +1,9 @@
+title: Hình học afin
+budget: 22
+concepts: [affine-space, affine-combination, barycentric-coordinates, affine-subspace, affine-span, affine-independence, affine-basis, parallel-affine-subspaces, affine-map, affine-group, affine-ratio, affine-fundamental-theorem, convex-hull]
+figures: [g2-afg-opening, g2-afg-combination, g2-afg-parallel, g2-afg-map, g2-afg-ceva, g2-afg-menelaus, g2-afg-radon, g2-afg-helly]
+sources: [mobius1827, ceva1678, heath1921, varignon1731, caratheodory1907, radon1921, helly1923, andrew1979, berger1987, coxeter1967, mathlib2026]
+source: content/G2-classical-geometry/05-affine-geometry/chapter.yaml
+source_hash: "addd6629"
+translator: agent
+reviewed_by: ""
