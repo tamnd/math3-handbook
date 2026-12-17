@@ -1,0 +1,12 @@
+key: brannan2012
+type: book
+authors: [David A. Brannan, Matthew F. Esplen, Jeremy J. Gray]
+title: Geometry
+edition: 2
+publisher: Cambridge University Press
+address: Cambridge
+year: 2012
+isbn: 978-1-107-64783-1
+doi: 10.1017/CBO9781139003001
+open: false
+note: An undergraduate text built on transformation groups. Chapter 1 treats conics by focus and directrix, Dandelin spheres, tangents and the reflective properties, the type of a conic from its equation, and quadric surfaces. Section 2.5 applies affine maps to conics.
