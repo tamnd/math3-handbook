@@ -1,7 +1,7 @@
 ---
 title: Hệ động lực
 source: content/N10-dynamical-systems/01-orbits/01-orb-systems.md
-source_hash: ""
+source_hash: "2c7c990b"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Dòng và ánh xạ: quỹ đạo, điểm bất động và điểm tuần hoàn"
 source: content/N10-dynamical-systems/01-orbits/index.md
-source_hash: ""
+source_hash: "5bee4422"
 translator: agent
 reviewed_by: ""
 ---

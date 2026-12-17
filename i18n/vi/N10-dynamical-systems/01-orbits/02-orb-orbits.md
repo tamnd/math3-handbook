@@ -1,7 +1,7 @@
 ---
 title: Quỹ đạo
 source: content/N10-dynamical-systems/01-orbits/02-orb-orbits.md
-source_hash: ""
+source_hash: "48131393"
 translator: agent
 reviewed_by: ""
 ---

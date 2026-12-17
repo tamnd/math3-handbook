@@ -1,7 +1,7 @@
 ---
 title: Liên hợp
 source: content/N10-dynamical-systems/01-orbits/05-orb-conjugacy.md
-source_hash: ""
+source_hash: "e45f0516"
 translator: agent
 reviewed_by: ""
 ---

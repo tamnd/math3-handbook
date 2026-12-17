@@ -1,7 +1,7 @@
 ---
 title: Điểm bất động và điểm tuần hoàn
 source: content/N10-dynamical-systems/01-orbits/03-orb-periodic.md
-source_hash: ""
+source_hash: "2f489c9d"
 translator: agent
 reviewed_by: ""
 ---

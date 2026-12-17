@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ của đường tròn
 source: content/N10-dynamical-systems/01-orbits/06-orb-circle.md
-source_hash: ""
+source_hash: "9b44f765"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N10-dynamical-systems/01-orbits/solutions.md
-source_hash: ""
+source_hash: "264affbb"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:orb-squaring-orbits
-Ta có $f^n(x) = x^{2^n}$. Các điểm $0$ và $1$ là điểm bất động, và $-1$ là điểm cuối cùng bất động, vì $f(-1) = 1$. Với $0 < |x| < 1$, quỹ đạo giảm tới $0$ từ bước đầu tiên trở đi và không bao giờ đạt tới $0$, nên $x$ không cuối cùng tuần hoàn và $\omega(x) = \{ 0 \}$. Với $|x| > 1$ quỹ đạo tăng tới $\infty$, và $\omega(x)$ là tập rỗng. Các số âm không có tạo ảnh, $0$ có một tạo ảnh $0$, và mỗi $y > 0$ có hai tạo ảnh $\pm \sqrt y$.
+Ta có $f^n(x) = x^{2^n}$. Các điểm $0$ và $1$ là điểm bất động, và $-1$ là điểm cuối cùng bất động, vì $f(-1) = 1$. Với $0 < |x| < 1$, quỹ đạo giảm tới $0$ từ bước đầu tiên trở đi và không bao giờ đạt tới nó, nên $x$ không cuối cùng tuần hoàn và $\omega(x) = \{ 0 \}$. Với $|x| > 1$ quỹ đạo tăng tới $\infty$, và $\omega(x)$ là tập rỗng. Các số âm không có tạo ảnh, $0$ có một tạo ảnh $0$, và mỗi $y > 0$ có hai tạo ảnh $\pm \sqrt y$.
 :::
 
 ::: solution exr:orb-quadratic-minus-one
@@ -126,7 +126,7 @@ Với $n \le 6$ cả hai lưới đều cho $2^n$.
 :::
 
 ::: solution exr:orb-lean
-Ánh xạ biến $0$ thành $-1$ và $-1$ thành $0$, và `norm_num` tính $f^{[2]}(0)$ khi mục tiêu đã được mở ra thành `f^[2] 0 = 0`. Điểm $0$ không là điểm bất động, vì $f(0) = -1$. `Function.minimalPeriod_eq_prime` của Mathlib nói rằng một điểm có chu kỳ $p$, với $p$ là một số nguyên tố, mà không là điểm bất động thì có chu kỳ nhỏ nhất $p$. Tệp đã được kiểm tra với Mathlib.
+Ánh xạ biến $0$ thành $-1$ và $-1$ thành $0$, và `norm_num` tính $f^{[2]}(0)$ khi mục tiêu đã được mở ra thành `f^[2] 0 = 0`. Điểm $0$ không là điểm bất động, vì $f(0) = -1$. `Function.minimalPeriod_eq_prime` của Mathlib nói rằng một điểm không là điểm bất động và có chu kỳ là một số nguyên tố $p$ thì có chu kỳ nhỏ nhất $p$. Tệp đã được kiểm tra với Mathlib.
 
 ```lean
 import Mathlib

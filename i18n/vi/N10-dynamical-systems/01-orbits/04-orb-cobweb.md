@@ -1,7 +1,7 @@
 ---
 title: Phân tích bằng đồ thị
 source: content/N10-dynamical-systems/01-orbits/04-orb-cobweb.md
-source_hash: ""
+source_hash: "0e4791e6"
 translator: agent
 reviewed_by: ""
 ---

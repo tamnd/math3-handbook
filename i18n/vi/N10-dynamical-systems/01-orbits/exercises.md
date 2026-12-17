@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N10-dynamical-systems/01-orbits/exercises.md
-source_hash: ""
+source_hash: "5c819bd7"
 translator: agent
 reviewed_by: ""
 ---

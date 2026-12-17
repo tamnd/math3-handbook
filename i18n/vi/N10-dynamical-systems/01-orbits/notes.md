@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/N10-dynamical-systems/01-orbits/notes.md
-source_hash: ""
+source_hash: "150beba1"
 translator: agent
 reviewed_by: ""
 ---

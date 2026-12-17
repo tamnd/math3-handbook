@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N10-dynamical-systems/01-orbits/summary.md
-source_hash: ""
+source_hash: "d9407508"
 translator: agent
 reviewed_by: ""
 ---
