@@ -1,0 +1,9 @@
+title: Ma trận thưa và các phương pháp trực tiếp
+budget: 26
+concepts: [compressed-sparse-row, compressed-sparse-column, sparsity-pattern, spy-plot, matrix-graph, elimination-tree, symbolic-factorization, envelope-of-matrix, reverse-cuthill-mckee, minimum-degree-ordering, nested-dissection, vertex-separator, supernode, multifrontal-method, threshold-pivoting]
+figures: [c3-spm-opening, c3-spm-csr, c3-spm-graph, c3-spm-elimination, c3-spm-fill-path, c3-spm-etree, c3-spm-rcm, c3-spm-arrow, c3-spm-orderings, c3-spm-nd-grid, c3-spm-fill-growth]
+sources: [georgeliu1981, davis2006, liu1990, rose1976, george1973, hoffmanmartinrose1973, lipton1979, cuthill1969, markowitz1957, tinneywalker1967, yannakakis1981, schreiber1982, duffreid1983, amestoy1996, golubvanloan2013, saad2003]
+source: content/C3-numerical-linear-algebra/08-sparse-direct/chapter.yaml
+source_hash: ""
+translator: agent
+reviewed_by: ""
