@@ -12,7 +12,7 @@ V. K. Melnikov introduced his integral in 1963 to measure the distance between t
 
 ## Where it goes
 
-Chapter 4 uses the stable and unstable manifolds to state structural stability: a Morse-Smale system, whose stable and unstable manifolds cross transversally, keeps its phase portrait under small perturbations. Chapter 5 reduces each local bifurcation to its centre manifold. The transverse homoclinic point of @sec:stm-homoclinic is the start of Chapter 10, where Smale's horseshoe sits near it, and of Chapter 11, which shows that the dynamics there is chaotic. The unstable manifold of the Hénon map of @fig:stm-opening returns in Chapter 13 as the frame of its strange attractor.
+Chapter 4 uses the stable and unstable manifolds to state structural stability: a Morse-Smale system, whose stable and unstable manifolds cross transversally, keeps its phase portrait under small perturbations. Chapter 5 reduces each local bifurcation to its centre manifold. The transverse homoclinic point of @sec:stm-homoclinic is the start of Chapter 9, where Smale's horseshoe sits near it, and of Chapter 10, which shows that the dynamics there is chaotic. The unstable manifold of the Hénon map of @fig:stm-opening returns in Chapters 9 and 10 as the frame of its strange attractor.
 
 ## Other books
 
