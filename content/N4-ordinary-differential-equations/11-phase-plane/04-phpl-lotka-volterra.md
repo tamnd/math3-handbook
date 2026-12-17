@@ -38,7 +38,7 @@ The averages do not depend on the orbit. A large cycle and a small one have the 
 Take $x' = x(2 - y)$, $y' = y(x - 1)$, so $a = 2$ and $b = c = d = 1$, with $\mathbf{p} = (1, 2)$. The Jacobian matrix at $\mathbf{p}$ is $\begin{pmatrix} 0 & -1 \\ 2 & 0 \end{pmatrix}$, with the eigenvalues $\pm i\sqrt2$, so the small cycles have periods close to $2\pi/\sqrt2 = 4.4429$. The orbits through $(x_0, 2)$ have the periods $4.4455$, $4.4955$, $4.6149$, $4.9560$ and $5.3754$ for $x_0 = 1.1$, $1.5$, $2$, $3$ and $4$: larger cycles take longer. The orbit through $(2, 2)$ reaches $y = 3.321$ at the top and $y = 1.087$ at the bottom, and $x$ falls to $0.406$. Over one period the numerical averages of $x$ and $y$ agree with $1$ and $2$ to five digits. @fig:phpl-lotka-volterra shows the portrait, and @fig:phpl-populations shows the populations against time.
 :::
 
-::: figure fig:phpl-lotka-volterra {fig=n4-phpl-lotka-volterra width=0.9}
+::: figure fig:phpl-lotka-volterra {fig=n4-phpl-lotka-volterra width=0.65}
 Orbits of $x' = x(2 - y)$, $y' = y(x - 1)$ through $(x_0, 2)$ for $x_0 = 1.25$, $1.5$, $2$, $3$ and $4$, with arrows for the counterclockwise motion around the equilibrium $(1, 2)$ (dot). The nullclines $x = 1$ and $y = 2$ (dashed) cut the quadrant into the four regions of the proof of @thm:phpl-lotka-volterra. The orbit through $(2, 2)$ is in accent.
 :::
 
