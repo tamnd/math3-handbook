@@ -1,0 +1,5 @@
+title: Stable and unstable manifolds
+budget: 30
+concepts: [graph-transform, invariant-cone, homoclinic-point, heteroclinic-point, transverse-intersection, homoclinic-tangle, melnikov-function, center-manifold]
+figures: [n10-stm-opening, n10-stm-parabola, n10-stm-cones, n10-stm-graph-transform, n10-stm-perron, n10-stm-saddle-cycle, n10-stm-homoclinic, n10-stm-tangle, n10-stm-melnikov, n10-stm-center]
+sources: [hadamard1901, perron1929, poincare1890, melnikov1963, kelley1967, carr1981, hirsch1977, guckenheimer1983, palis1982, mathlib2026]

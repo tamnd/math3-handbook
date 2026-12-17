@@ -1,0 +1,10 @@
+key: guckenheimer1983
+type: book
+authors: [John Guckenheimer, Philip Holmes]
+title: Nonlinear Oscillations, Dynamical Systems, and Bifurcations of Vector Fields
+publisher: Springer
+series: Applied Mathematical Sciences 42
+year: 1983
+doi: 10.1007/978-1-4612-1140-2
+open: false
+note: Chapter 3 treats centre manifolds and bifurcations, and Chapter 4 derives the Melnikov function and applies it to the forced Duffing equation.

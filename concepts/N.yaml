@@ -6005,3 +6005,75 @@
   home: N6/04-measurable-functions/07-mfn-image
   prerequisites: [measurable-map, measure-on-sigma-algebra]
   mathlib: MeasureTheory.Measure.map
+- id: graph-transform
+  term:
+    en: graph transform
+    vi: biến đổi đồ thị
+  forms:
+    en: [graph transforms]
+  home: N10/03-stable-manifolds/02-stm-graph-transform
+  prerequisites: [unstable-manifold, hyperbolic-fixed-point]
+  mathlib: none
+- id: invariant-cone
+  term:
+    en: invariant cone
+    vi: nón bất biến
+  forms:
+    en: [invariant cones]
+  home: N10/03-stable-manifolds/02-stm-graph-transform
+  prerequisites: [hyperbolic-fixed-point]
+  mathlib: none
+- id: homoclinic-point
+  term:
+    en: homoclinic point
+    vi: điểm đồng luân
+  forms:
+    en: [homoclinic points, homoclinic orbit, homoclinic orbits]
+  home: N10/03-stable-manifolds/06-stm-homoclinic
+  prerequisites: [stable-manifold, unstable-manifold]
+  mathlib: none
+- id: heteroclinic-point
+  term:
+    en: heteroclinic point
+    vi: điểm dị luân
+  forms:
+    en: [heteroclinic points, heteroclinic orbit, heteroclinic orbits]
+  home: N10/03-stable-manifolds/06-stm-homoclinic
+  prerequisites: [homoclinic-point]
+  mathlib: none
+- id: transverse-intersection
+  term:
+    en: transverse intersection
+    vi: giao hoành
+  forms:
+    en: [transverse intersections, intersect transversally]
+  home: N10/03-stable-manifolds/06-stm-homoclinic
+  prerequisites: [stable-manifold, unstable-manifold]
+  mathlib: none
+- id: homoclinic-tangle
+  term:
+    en: homoclinic tangle
+    vi: mớ rối đồng luân
+  forms:
+    en: [homoclinic tangles]
+  home: N10/03-stable-manifolds/06-stm-homoclinic
+  prerequisites: [homoclinic-point, transverse-intersection]
+  mathlib: none
+- id: melnikov-function
+  term:
+    en: Melnikov function
+    vi: hàm Melnikov
+  forms:
+    en: [Melnikov functions]
+  home: N10/03-stable-manifolds/06-stm-homoclinic
+  prerequisites: [hamiltonian-system, homoclinic-point]
+  mathlib: none
+- id: center-manifold
+  term:
+    en: centre manifold
+    vi: đa tạp tâm
+  forms:
+    en: [centre manifolds, center manifold, center manifolds]
+  home: N10/03-stable-manifolds/07-stm-center
+  prerequisites: [hyperbolic-equilibrium, stable-manifold]
+  mathlib: none

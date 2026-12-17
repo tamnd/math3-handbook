@@ -1,0 +1,10 @@
+key: hadamard1901
+type: article
+authors: [Jacques Hadamard]
+title: Sur l'itération et les solutions asymptotiques des équations différentielles
+journal: Bulletin de la Société Mathématique de France
+volume: 29
+year: 1901
+pages: 224-228
+open: true
+note: In French. A short note that builds the invariant curves of a saddle of a map of the plane by iterating curves, the graph method that Chapter 3 calls the graph transform.
