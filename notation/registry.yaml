@@ -415,6 +415,9 @@ symbols:
     meaning: the diagonal matrix of the eigenvalues of a matrix
     concept: spectral-decomposition
     volume: A1
+    local:
+      - scope: G2/04-wallpaper-groups
+        meaning: the lattice of the translation vectors of a group
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -3642,6 +3645,11 @@ symbols:
   - latex: 'S^2'
     meaning: the unit sphere of R^3, the vectors of length 1
     concept: sphere
+    volume: G2
+  # G2 Classical Geometry, Chapter 4
+  - latex: 'G_0'
+    meaning: the point group of a group of isometries, the group of its linear parts
+    concept: point-group
     volume: G2
   # G2 Classical Geometry, Chapter 2
   - latex: '\tau_{.}'
