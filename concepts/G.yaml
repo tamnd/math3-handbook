@@ -2836,6 +2836,132 @@
     vi: []
   home: G3/07-theorema-egregium/06-egr-intrinsic
   prerequisites: [first-fundamental-form, christoffel-symbols]
+- id: covariant-derivative
+  term:
+    en: covariant derivative
+    vi: đạo hàm hiệp biến
+  forms:
+    en: [covariant derivatives]
+    vi: []
+  home: G3/08-geodesics/01-geo-covariant
+  prerequisites: [tangent-plane, christoffel-symbols]
+- id: parallel-vector-field
+  term:
+    en: parallel field
+    vi: trường song song
+  forms:
+    en: [parallel fields, parallel vector field, parallel tangent field]
+    vi: [trường vectơ song song]
+  home: G3/08-geodesics/01-geo-covariant
+  prerequisites: [covariant-derivative]
+- id: parallel-transport
+  term:
+    en: parallel transport
+    vi: vận chuyển song song
+  forms:
+    en: [transport]
+    vi: [phép vận chuyển song song]
+  home: G3/08-geodesics/01-geo-covariant
+  prerequisites: [parallel-vector-field]
+- id: geodesic-curvature
+  term:
+    en: geodesic curvature
+    vi: độ cong trắc địa
+  forms:
+    en: []
+    vi: []
+  home: G3/08-geodesics/02-geo-geodesic-curvature
+  prerequisites: [normal-curvature, covariant-derivative]
+- id: surface-geodesic
+  term:
+    en: geodesic
+    vi: đường trắc địa
+  forms:
+    en: [geodesics]
+    vi: [trắc địa]
+  home: G3/08-geodesics/03-geo-geodesics
+  prerequisites: [covariant-derivative, geodesic-curvature]
+- id: geodesic-equations
+  term:
+    en: geodesic equations
+    vi: phương trình đường trắc địa
+  forms:
+    en: [equations of geodesics]
+    vi: []
+  home: G3/08-geodesics/03-geo-geodesics
+  prerequisites: [surface-geodesic, christoffel-symbols]
+- id: clairaut-relation
+  term:
+    en: "Clairaut's relation"
+    vi: hệ thức Clairaut
+  forms:
+    en: [Clairaut constant]
+    vi: [hằng số Clairaut]
+  home: G3/08-geodesics/04-geo-clairaut
+  prerequisites: [surface-geodesic, surface-of-revolution]
+- id: exponential-map
+  term:
+    en: exponential map
+    vi: ánh xạ mũ
+  forms:
+    en: []
+    vi: []
+  home: G3/08-geodesics/05-geo-exponential
+  prerequisites: [surface-geodesic, tangent-plane]
+- id: normal-neighbourhood
+  term:
+    en: normal neighbourhood
+    vi: lân cận chuẩn tắc
+  forms:
+    en: [normal neighbourhoods, radial geodesic, radial geodesics]
+    vi: [đường trắc địa xuyên tâm]
+  home: G3/08-geodesics/05-geo-exponential
+  prerequisites: [exponential-map]
+- id: geodesic-polar-coordinates
+  term:
+    en: geodesic polar coordinates
+    vi: tọa độ cực trắc địa
+  forms:
+    en: []
+    vi: []
+  home: G3/08-geodesics/05-geo-exponential
+  prerequisites: [normal-neighbourhood]
+- id: gauss-lemma-surfaces
+  term:
+    en: lemma of Gauss
+    vi: bổ đề Gauss
+  forms:
+    en: [Gauss lemma]
+    vi: []
+  home: G3/08-geodesics/05-geo-exponential
+  prerequisites: [geodesic-polar-coordinates, first-fundamental-form]
+- id: geodesic-circle
+  term:
+    en: geodesic circle
+    vi: đường tròn trắc địa
+  forms:
+    en: [geodesic circles, geodesic disc]
+    vi: [đĩa trắc địa]
+  home: G3/08-geodesics/05-geo-exponential
+  prerequisites: [exponential-map]
+- id: energy-of-curve
+  term:
+    en: energy of a curve
+    vi: năng lượng của đường cong
+  forms:
+    en: [energy]
+    vi: [năng lượng]
+  home: G3/08-geodesics/06-geo-shortest
+  prerequisites: [arc-length]
+- id: first-variation
+  term:
+    en: first variation of length
+    vi: biến phân bậc nhất của độ dài
+  forms:
+    en: [first variation, variation field]
+    vi: [trường biến phân]
+  home: G3/08-geodesics/06-geo-shortest
+  prerequisites: [surface-geodesic, energy-of-curve]
 - id: curvilinear-polygon
   term:
     en: curvilinear polygon
