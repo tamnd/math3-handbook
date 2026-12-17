@@ -23,10 +23,10 @@ for a whole number $k$. If $a > 1$ or $a < -1$, the equation has no solution.
 ::: proof
 The numbers in @eq:teq-sine are solutions, since $\sin(\pi - \alpha) = \sin\alpha = a$ and the sine has the period $2\pi$.
 
-Now let $x$ be any solution. There is a whole number $k$ such that $y = x - 2k\pi$ lies in the interval $\left[-\frac{\pi}{2}, \frac{3\pi}{2}\right)$, and $\sin y = a$. If $y \le \frac{\pi}{2}$, then $y = \alpha$ by the definition of the arcsine. If $y > \frac{\pi}{2}$, then $\pi - y$ lies in $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ and $\sin(\pi - y) = \sin y = a$. So $\pi - y = \alpha$, and $y = \pi - \alpha$. In both cases $x = y + 2k\pi$ has the form in @eq:teq-sine.
+Now let $x$ be any solution. There is an integer $k$ such that $y = x - 2k\pi$ lies in the interval $\left[-\frac{\pi}{2}, \frac{3\pi}{2}\right)$, and $\sin y = a$. If $y \le \frac{\pi}{2}$, then $y = \alpha$ by the definition of the arcsine. If $y > \frac{\pi}{2}$, then $\pi - y$ lies in $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ and $\sin(\pi - y) = \sin y = a$. So $\pi - y = \alpha$, and $y = \pi - \alpha$. In both cases $x = y + 2k\pi$ has the form in @eq:teq-sine.
 :::
 
-The two lists of solutions are the **general solution** of the equation: one formula, with a whole number $k$, that gives every solution and nothing else.
+The two lists of solutions are the **general solution** of the equation: one formula, with an integer $k$, that gives every solution and nothing else.
 
 ::: example ex:teq-half (The equation $\sin x = \frac12$)
 Here $\alpha = \arcsin\frac12 = \frac{\pi}{6}$. So the general solution is
