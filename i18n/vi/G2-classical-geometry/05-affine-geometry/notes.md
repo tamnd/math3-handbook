@@ -16,7 +16,7 @@ Constantin Carathéodory chứng minh định lý của ông năm 1907 [@carathe
 
 ## Đi tiếp từ đây
 
-Chương 6 phân loại các đường conic và các mặt bậc hai sai khác một ánh xạ afin, bằng chữ ký của một dạng toàn phương. Chương 8 thêm các điểm ở vô cực vào một không gian afin và nhờ đó được một không gian xạ ảnh, trong đó hai đường thẳng của một mặt phẳng luôn gặp nhau. Tập G26 phát triển tiếp các tập lồi, và Tập N2 nghiên cứu các hàm lồi. Đồ họa máy tính trải một giá trị cho tại các đỉnh của một tam giác ra khắp tam giác bằng tọa độ trọng tâm.
+Chương 6 phân loại các đường conic và các mặt bậc hai sai khác một ánh xạ afin, bằng ký số của một dạng toàn phương. Chương 8 thêm các điểm ở vô cực vào một không gian afin và nhờ đó được một không gian xạ ảnh, trong đó hai đường thẳng của một mặt phẳng luôn gặp nhau. Tập G26 phát triển tiếp các tập lồi, và Tập N2 nghiên cứu các hàm lồi. Đồ họa máy tính trải một giá trị cho tại các đỉnh của một tam giác ra khắp tam giác bằng tọa độ trọng tâm.
 
 ## Sách khác
 
