@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.6pt" height="133.45pt" viewBox="0 0 354.6 133.45">
-<!-- figure g2-cnq-opening from figs/G2/g2-cnq-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "g2-cnq-opening", "source": "figs/G2/g2-cnq-opening.py", "function": "opening", "labels": [], "sha256": "c2d005b23a4dc5438d86eb467b8bdec4d6f74993228ee2999078fcc1f3411580", "alt": "Four copies of a double cone about a vertical axis, each cut by a tinted plane. Left: a horizontal plane cuts a circle. Second: a slightly tilted plane cuts a closed oval, an ellipse. Third: a plane parallel to one line of the cone cuts an open curve, a parabola. Right: a steep plane cuts both halves of the cone in a hyperbola with two branches."}</metadata>
+<!-- figure g2-cnq-opening from figs/G2/g2-cnq-opening.py, function opening; fig:cnq-opening -->
+<metadata id="m3-figure">{"name": "g2-cnq-opening", "source": "figs/G2/g2-cnq-opening.py", "function": "opening", "labels": ["fig:cnq-opening"], "sha256": "c2d005b23a4dc5438d86eb467b8bdec4d6f74993228ee2999078fcc1f3411580", "alt": "Four copies of a double cone about a vertical axis, each cut by a tinted plane. Left: a horizontal plane cuts a circle. Second: a slightly tilted plane cuts a closed oval, an ellipse. Third: a plane parallel to one line of the cone cuts an open curve, a parabola. Right: a steep plane cuts both halves of the cone in a hyperbola with two branches."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

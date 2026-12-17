@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="169.3pt" height="169.27pt" viewBox="0 0 169.3 169.27">
-<!-- figure g2-cnq-five-points from figs/G2/g2-cnq-five-points.py, function five_points; no label -->
-<metadata id="m3-figure">{"name": "g2-cnq-five-points", "source": "figs/G2/g2-cnq-five-points.py", "function": "five_points", "labels": [], "sha256": "bf3a4e51eefc78903603d8d91d9c824c83f2da27a1eb70d9a7bab28796782977", "alt": "Five points in the plane, labelled P1 to P5, with no three on a line, and the tilted ellipse that passes through all five."}</metadata>
+<!-- figure g2-cnq-five-points from figs/G2/g2-cnq-five-points.py, function five_points; fig:cnq-five-points -->
+<metadata id="m3-figure">{"name": "g2-cnq-five-points", "source": "figs/G2/g2-cnq-five-points.py", "function": "five_points", "labels": ["fig:cnq-five-points"], "sha256": "e6ae3c713887024578adc834ae51ab69ef338ef7610e44daddb144d600962be1", "alt": "Five points in the plane, labelled P1 to P5, with no three on a line, and the tilted ellipse that passes through all five."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

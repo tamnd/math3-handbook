@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.14pt" height="176.79pt" viewBox="0 0 320.14 176.79">
-<!-- figure g2-cnq-rulings from figs/G2/g2-cnq-rulings.py, function rulings; no label -->
-<metadata id="m3-figure">{"name": "g2-cnq-rulings", "source": "figs/G2/g2-cnq-rulings.py", "function": "rulings", "labels": [], "sha256": "08367fe6fed50421ce127f71502549b75a38808658b3dd4ce69b18f4f343013c", "alt": "Left: a hyperboloid of one sheet, a tube with a narrow waist, covered by two families of straight lines that slope in opposite directions; each line of one family crosses each line of the other. Right: a saddle surface covered by a grid of straight lines in two families."}</metadata>
+<!-- figure g2-cnq-rulings from figs/G2/g2-cnq-rulings.py, function rulings; fig:cnq-rulings -->
+<metadata id="m3-figure">{"name": "g2-cnq-rulings", "source": "figs/G2/g2-cnq-rulings.py", "function": "rulings", "labels": ["fig:cnq-rulings"], "sha256": "08367fe6fed50421ce127f71502549b75a38808658b3dd4ce69b18f4f343013c", "alt": "Left: a hyperboloid of one sheet, a tube with a narrow waist, covered by two families of straight lines that slope in opposite directions; each line of one family crosses each line of the other. Right: a saddle surface covered by a grid of straight lines in two families."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -60,10 +60,10 @@
 <path clip-rule="nonzero" d="M 76 0.13 L 94 0.13 L 94 10 L 76 10 Z M 76 0.13 "/>
 </clipPath>
 <clipPath id="clip-6">
-<path clip-rule="nonzero" d="M 46 0.13 L 65 0.13 L 65 10 L 46 10 Z M 46 0.13 "/>
+<path clip-rule="nonzero" d="M 47 0.13 L 65 0.13 L 65 10 L 47 10 Z M 47 0.13 "/>
 </clipPath>
 <clipPath id="clip-7">
-<path clip-rule="nonzero" d="M 0 0.13 L 125 0.13 L 125 127 L 0 127 Z M 0 0.13 "/>
+<path clip-rule="nonzero" d="M 0 0.13 L 125 0.13 L 125 126 L 0 126 Z M 0 0.13 "/>
 </clipPath>
 <clipPath id="clip-8">
 <path clip-rule="nonzero" d="M 41 0.13 L 59 0.13 L 59 10 L 41 10 Z M 41 0.13 "/>
@@ -111,7 +111,7 @@
 <path clip-rule="nonzero" d="M 91 0.13 L 133 0.13 L 133 164 L 91 164 Z M 91 0.13 "/>
 </clipPath>
 <clipPath id="clip-23">
-<path clip-rule="nonzero" d="M 221 11 L 319.28 11 L 319.28 118 L 221 118 Z M 221 11 "/>
+<path clip-rule="nonzero" d="M 222 11 L 319.28 11 L 319.28 118 L 222 118 Z M 222 11 "/>
 </clipPath>
 <clipPath id="clip-24">
 <path clip-rule="nonzero" d="M 220 25 L 319.28 25 L 319.28 113 L 220 113 Z M 220 25 "/>
@@ -120,7 +120,7 @@
 <path clip-rule="nonzero" d="M 218 39 L 319.28 39 L 319.28 108 L 218 108 Z M 218 39 "/>
 </clipPath>
 <clipPath id="clip-26">
-<path clip-rule="nonzero" d="M 216 54 L 319.28 54 L 319.28 103 L 216 103 Z M 216 54 "/>
+<path clip-rule="nonzero" d="M 216 54 L 319.28 54 L 319.28 102 L 216 102 Z M 216 54 "/>
 </clipPath>
 <clipPath id="clip-27">
 <path clip-rule="nonzero" d="M 214 68 L 319.28 68 L 319.28 97 L 214 97 Z M 214 68 "/>

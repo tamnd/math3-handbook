@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="120.49pt" viewBox="0 0 378.1 120.49">
-<!-- figure g2-cnq-reflective from figs/G2/g2-cnq-reflective.py, function reflective; no label -->
-<metadata id="m3-figure">{"name": "g2-cnq-reflective", "source": "figs/G2/g2-cnq-reflective.py", "function": "reflective", "labels": [], "sha256": "e02a4d3965fc38d7a4f553b60404c49790642d2a48dc331ab072b1d3d099daaa", "alt": "Left: an ellipse with foci F1 and F2 on its long axis, a point P on the upper arc, the tangent line at P and the segments PF1 and PF2, which make equal angles with the tangent. Right: a parabola opening up with focus F, a vertical ray coming down to a point P, the segment PF and the tangent at P, with equal angles marked."}</metadata>
+<!-- figure g2-cnq-reflective from figs/G2/g2-cnq-reflective.py, function reflective; fig:cnq-reflective -->
+<metadata id="m3-figure">{"name": "g2-cnq-reflective", "source": "figs/G2/g2-cnq-reflective.py", "function": "reflective", "labels": ["fig:cnq-reflective"], "sha256": "e02a4d3965fc38d7a4f553b60404c49790642d2a48dc331ab072b1d3d099daaa", "alt": "Left: an ellipse with foci F1 and F2 on its long axis, a point P on the upper arc, the tangent line at P and the segments PF1 and PF2, which make equal angles with the tangent. Right: a parabola opening up with focus F, a vertical ray coming down to a point P, the segment PF and the tangent at P, with equal angles marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

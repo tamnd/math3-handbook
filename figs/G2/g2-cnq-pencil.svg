@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="177.05pt" viewBox="0 0 357.18 177.05">
-<!-- figure g2-cnq-pencil from figs/G2/g2-cnq-pencil.py, function pencil; no label -->
-<metadata id="m3-figure">{"name": "g2-cnq-pencil", "source": "figs/G2/g2-cnq-pencil.py", "function": "pencil", "labels": [], "sha256": "a4f9fa10f019c77ef8e20c349a8180cfe29518e494b0d13bf9f4d93e686ca5b2", "alt": "Two panels with the same four points at the corners of a square. Left: the three pairs of lines through them: two vertical lines, two horizontal lines and the two diagonals. Right: other conics through the four points: a circle and two ellipses, drawn solid, and four hyperbolas, drawn dashed."}</metadata>
+<!-- figure g2-cnq-pencil from figs/G2/g2-cnq-pencil.py, function pencil; fig:cnq-pencil -->
+<metadata id="m3-figure">{"name": "g2-cnq-pencil", "source": "figs/G2/g2-cnq-pencil.py", "function": "pencil", "labels": ["fig:cnq-pencil"], "sha256": "a4f9fa10f019c77ef8e20c349a8180cfe29518e494b0d13bf9f4d93e686ca5b2", "alt": "Two panels with the same four points at the corners of a square. Left: the three pairs of lines through them: two vertical lines, two horizontal lines and the two diagonals. Right: other conics through the four points: a circle and two ellipses, drawn solid, and four hyperbolas, drawn dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
