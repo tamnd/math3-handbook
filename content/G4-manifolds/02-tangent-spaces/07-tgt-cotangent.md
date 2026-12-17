@@ -42,7 +42,7 @@ which vanishes only at $\mathbf{u} = \mathbf{0}$, the south pole. In $\varphi_S$
 
 ## Covectors as stacks of lines
 
-A tangent vector is an arrow. A covector is best drawn as a family of parallel lines. In $\mathbb{R}^2$, the covector $\omega = a \, dx + b \, dy \ne 0$ has the level lines $ax + by = k$ for $k \in \mathbb{Z}$. The number $\omega(\mathbf{v})$ counts how many of these lines the arrow $\mathbf{v}$ crosses, with a sign. A larger covector has denser lines. For $df_p$, the lines are the level curves of the linear part of $f$ at $p$: they are the tangent lines of the level curves of $f$, with spacing given by the rate of change of $f$.
+A tangent vector is an arrow. A covector is best drawn as a family of parallel lines. In $\mathbb{R}^2$, the covector $\omega = a \, dx + b \, dy \ne 0$ has the level lines $ax + by = k$ for $k \in \mathbb{Z}$. The number $\omega(\mathbf{v})$ counts how many of these lines the arrow $\mathbf{v}$ crosses, with a sign. A larger covector has denser lines. For $df_p$, the lines are the level curves of the linear part of $f$ at $p$: they are the tangent lines of the level curves of $f$, with spacing given by the rate of change of $f$. @fig:tgt-covector shows such a stack for $f(x, y) = x^2 + 2y^2$.
 
 ::: figure fig:tgt-covector {fig=g4-tgt-covector width=1.0}
 A covector as a stack of lines. (a) The level curves $f = 0.25k$ of $f(x, y) = x^2 + 2y^2$ near the point $p = (1, 0.5)$. (b) The covector $df_p = 2 \, dx + 2 \, dy$ drawn as its level lines $2x + 2y = 0.25k$ through the region near $p$, with a tangent vector $\mathbf{v} = (0.25, 0.125)$ at $p$ that ends on the third line after the line through $p$, since $df_p(\mathbf{v}) = 0.75$.
