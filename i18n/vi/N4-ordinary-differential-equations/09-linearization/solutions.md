@@ -115,9 +115,9 @@ Tại $x_0 = 0$ nó là $\operatorname{diag}(e^{-t}, e^t) = e^{tA}$. Tại $(1, 
 
 ::: solution exr:lzn-compute
 1. Ma trận Jacobi là $\begin{pmatrix} 0 & 1 \\ 1 & -0.1 \end{pmatrix}$, với các trị riêng $\lambda_{u,s} = (-0.1 \pm \sqrt{4.01})/2$, tức là $\lambda_u = 0.951249$ và $\lambda_s = -1.051249$. Các vectơ riêng $(1, \lambda)$ sau khi chuẩn hóa là $\mathbf{v}_u = (0.72455, 0.68923)$ và $\mathbf{v}_s = (0.68923, -0.72455)$.
-2. Với $\varepsilon = 10^{-6}$ và $h = 0.001$, nhánh đạt giá trị $x$ lớn nhất đầu tiên $x = 1.3688$, ở đó $H = -0.0592$, rồi quay lại tới giá trị $x$ nhỏ nhất $x = 0.4730$, và xoắn ốc vào điểm hút $(1, 0)$. Giá trị của $H$ giảm dọc theo nhánh, vì $H' = -0.1 y^2$.
+2. Với $\varepsilon = 10^{-6}$ và $h = 0.001$, nhánh đạt giá trị lớn nhất đầu tiên $x = 1.3688$, ở đó $H = -0.0592$, rồi quay lại tới giá trị nhỏ nhất $x = 0.4730$, và xoắn ốc vào điểm hút $(1, 0)$. Giá trị của $H$ giảm dọc theo nhánh, vì $H' = -0.1 y^2$.
 3. Nhánh cắt $y = 0$ tại $x = -1.4631$, rồi tại $x = 1.5784$, rồi tại $x = -1.7007$. Theo thời gian ngược nó xoắn ốc ra ngoài quanh cả hai điểm hút.
-4. Với $\delta = 0$ nhánh được tính quay trở lại điểm yên ngựa, và giá trị $x$ lớn nhất của nó khớp với $\sqrt2 = 1.41421$. Các kiểm thử của gói kiểm tra điều này trong phạm vi $10^{-4}$, và $H = 0$ dọc theo nhánh trong phạm vi $10^{-9}$.
+4. Với $\delta = 0$ nhánh được tính quay trở lại điểm yên ngựa, và giá trị lớn nhất của $x$ trên nhánh khớp với $\sqrt2 = 1.41421$. Các kiểm thử của gói kiểm tra điều này trong phạm vi $10^{-4}$, và $H = 0$ dọc theo nhánh trong phạm vi $10^{-9}$.
 :::
 
 ::: solution exr:lzn-lean
