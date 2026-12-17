@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.54pt" height="168.71pt" viewBox="0 0 300.54 168.71">
-<!-- figure c3-bks-dot-error from figs/C3/c3-bks-dot-error.py, function dot_error; no label -->
-<metadata id="m3-figure">{"name": "c3-bks-dot-error", "source": "figs/C3/c3-bks-dot-error.py", "function": "dot_error", "labels": [], "sha256": "a24c527490786d4d620eaa25582c6d51f99129812f9e5e834b6a694d4e8845c1", "alt": "A plot on scales of powers of ten of the relative error of an inner product in single precision against its length n from 10 to 10^6. The dashed line n u rises from about 6 times 10^-7 to 6 times 10^-2. The dotted line square root of n times u rises from about 2 times 10^-7 to 6 times 10^-5. The errors of the sum from left to right (accent dots) stay near the dotted line, a little above it at n = 10^6, and far below the dashed line. The errors of the sum by pairs (grey circles) stay below 10^-7."}</metadata>
+<!-- figure c3-bks-dot-error from figs/C3/c3-bks-dot-error.py, function dot_error; fig:bks-dot-error -->
+<metadata id="m3-figure">{"name": "c3-bks-dot-error", "source": "figs/C3/c3-bks-dot-error.py", "function": "dot_error", "labels": ["fig:bks-dot-error"], "sha256": "a24c527490786d4d620eaa25582c6d51f99129812f9e5e834b6a694d4e8845c1", "alt": "A plot on scales of powers of ten of the relative error of an inner product in single precision against its length n from 10 to 10^6. The dashed line n u rises from about 6 times 10^-7 to 6 times 10^-2. The dotted line square root of n times u rises from about 2 times 10^-7 to 6 times 10^-5. The errors of the sum from left to right (accent dots) stay near the dotted line, a little above it at n = 10^6, and far below the dashed line. The errors of the sum by pairs (grey circles) stay below 10^-7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

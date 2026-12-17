@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:bks-model
 1. $u = 2^{-4} = 0.0625$. The largest number is $(2 - 2^{-3}) \cdot 2^3 = 15$, and the smallest positive normal number is $2^{-2} = 0.25$.
-2. Between $2^{11}$ and $2^{12}$ the gap is 2. So $2049$ is a tie between $2048$ and $2050$, and it rounds to $2048$, whose last bit is 0. $2050$ is a number of the format. $2051$ is a tie between $2050$ and $2052$, and it rounds to $2052$. The ties are $2049$ and $2051$.
+2. Between $2^{11}$ and $2^{12}$ the gap is 2. So $2049$ is a tie between $2048$ and $2050$, and it rounds to $2048$, whose last bit is 0. $2050$ lies in the format. $2051$ is a tie between $2050$ and $2052$, and it rounds to $2052$. The ties are $2049$ and $2051$.
 3. Part 2 of @lem:bks-gamma-rules gives $(1 + \theta_2)(1 + \theta_3) = 1 + \theta_5$, and then $(1 + \theta_5)/(1 + \theta_1) = 1 + \theta_6$. So $\lvert \theta_6 \rvert \le \gamma_6 = 6/(2048 - 6) \approx 2.94 \cdot 10^{-3}$.
 :::
 
@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:bks-stability
 1. $J = \begin{bmatrix} 1 & -1 \end{bmatrix}$ has the operator norm 2 from the $\infty$-norm to $\mathbb{R}$. With $\lVert x \rVert_\infty = 1$ and $f(x) = 10^{-6}$ we get $\kappa = 2 \cdot 10^6$.
 2. $\operatorname{fl}(x_1 + x_2) = x_1 (1 + \delta) + x_2 (1 + \delta) = f(x + \Delta x)$ with $\Delta x = \delta x$, so $\varepsilon = u$ and $\Delta y = 0$. Since $f$ is linear, the constant $C$ is 0, and the theorem gives the relative error $\kappa u$ with $\kappa = 2 \lVert x \rVert_\infty / \lvert x_1 + x_2 \rvert$. The true relative error is $\lvert \delta \rvert \le u$. So the bound is pessimistic when $x_1$ and $x_2$ have opposite signs.
-3. Yes: $\det \hat{A} = -2^{-104} \ne 0$. The distance from $\hat{A}$ to the matrices of rank at most one is $\sigma_2(\hat{A}) = \lvert \det \hat{A} \rvert / \sigma_1(\hat{A}) \approx 2^{-105}$, since $\sigma_1(\hat{A}) \approx 2$. So a rank-one matrix lies very close to $\hat{A}$, but backward stability asks for an exact equality, and no rank-one matrix equals $\hat{A}$.
+3. Yes: $\det \hat{A} = -2^{-104} \ne 0$. The distance from $\hat{A}$ to the matrices of rank at most one is $\sigma_2(\hat{A}) = \lvert \det \hat{A} \rvert / \sigma_1(\hat{A}) \approx 2^{-105}$, since $\sigma_1(\hat{A}) \approx 2$. So a rank-one matrix lies within about $2^{-105}$ of $\hat{A}$, but backward stability asks for an exact equality, and no rank-one matrix equals $\hat{A}$.
 :::
 
 ::: answer chk:bks-backward-error
@@ -151,7 +151,7 @@ The first proof multiplies by $1 - 2u > 0$ with `le_div_iff₀`. The inequality 
 :::
 
 ::: solution exr:bks-kahan-determinant
-1. The FMA computes $\operatorname{fl}(-bc + w)$ with one rounding of the exact value $w - bc$. That value is a number of $F$, so the rounding does not change it.
+1. The FMA computes $\operatorname{fl}(-bc + w)$ with one rounding of the exact value $w - bc$. That value lies in $F$, so the rounding does not change it.
 2. $f = (ad - w)(1 + \varepsilon_1)$. Since $ad - w + e = ad - bc = x$, we have $f + e = x + (ad - w) \varepsilon_1$, and $\hat{x} = (f + e)(1 + \varepsilon_2)$. So $\hat{x} - x = x \varepsilon_2 + (ad - w) \varepsilon_1 (1 + \varepsilon_2)$. Here $ad - w = x - e$ and $\lvert e \rvert \le u \lvert bc \rvert$, so $\lvert \hat{x} - x \rvert \le u \lvert x \rvert + u (1 + u)(\lvert x \rvert + u \lvert bc \rvert)$. This is the bound.
 3. $ad = 1 - 2^{-60}$ rounds to 1, since the gap below 1 is $2^{-53}$. So the naive result is $1 - 1 = 0$, with the relative error 1. Kahan's algorithm gives $w = 1$, $e = 0$ and $f = \operatorname{fl}(ad - 1) = -2^{-60}$, which is exact, so $\hat{x} = -2^{-60} = x$. The test `TestExerciseNumbers` checks both results with `math.FMA`.
 :::
@@ -159,7 +159,7 @@ The first proof multiplies by $1 - 2u > 0$ with `le_div_iff₀`. The inequality 
 ::: solution exr:bks-chebyshev-bound
 1. $\operatorname{E}\bigl[ (\sum_i \delta_i)^2 \bigr] = \sum_i \operatorname{E}[\delta_i^2] + \sum_{i \ne j} \operatorname{E}[\delta_i] \operatorname{E}[\delta_j] = \sum_i \operatorname{E}[\delta_i^2] \le n u^2$, by independence and mean 0.
 2. Chebyshev's inequality gives $\operatorname{P}\bigl( \lvert \sum_i \delta_i \rvert > \lambda \sqrt n \, u \bigr) \le n u^2 / (\lambda^2 n u^2) = 1/\lambda^2$.
-3. For $\lambda = 10$ the failure probability is $10^{-2}$ here and about $2 e^{-50} \approx 3.9 \cdot 10^{-22}$ in @prop:bks-probabilistic. The variance alone allows heavy tails. Hoeffding's inequality uses that each $\delta_i$ is bounded, and that gives tails that fall like $e^{-\lambda^2/2}$.
+3. For $\lambda = 10$ the failure probability is $10^{-2}$ here and about $2 e^{-50} \approx 3.9 \cdot 10^{-22}$ in @prop:bks-probabilistic. A bound on the variance allows heavy tails. Hoeffding's inequality uses that each $\delta_i$ is bounded, and that gives tails that fall like $e^{-\lambda^2/2}$.
 :::
 
 ::: solution exr:bks-chan-variance

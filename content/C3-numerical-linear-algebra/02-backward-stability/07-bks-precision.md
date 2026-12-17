@@ -30,9 +30,9 @@ The program adds $\lvert \hat{s}_i \rvert + \lvert \hat{z}_i \rvert$ in each ste
 ```go file=examples/C3/fpa/fpa.go region=running-dot
 mu := 0.0
 for i := range x {
-	z := float64(x[i] * y[i]) // rounded, so no fused multiply-add
-	s += z
-	mu += math.Abs(s) + math.Abs(z)
+    z := float64(x[i] * y[i]) // rounded, so no fused multiply-add
+    s += z
+    mu += math.Abs(s) + math.Abs(z)
 }
 return s, mu * Double.U()
 ```
@@ -65,22 +65,22 @@ Rounding to nearest can also stop a sum from growing. In half precision the numb
 
 ```go file=examples/C3/fpa/fpa.go region=stochastic
 if x == 0 || math.IsInf(x, 0) || math.IsNaN(x) {
-	return x
+    return x
 }
 q := f.spacing(x)
 lo := math.Floor(x / q)
 p := x/q - lo // the probability of rounding up, in [0, 1)
 r := lo * q
 if rng.Float64() < p {
-	r = (lo + 1) * q
+    r = (lo + 1) * q
 }
 if math.Abs(r) > f.Max() {
-	return math.Copysign(math.Inf(1), x)
+    return math.Copysign(math.Inf(1), x)
 }
 return r
 ```
 
-With [[stochastic-rounding|stochastic rounding]] the sum of ones no longer stagnates. At 2048 the next sum rounds up to 2050 with probability $\frac12$, and on average the sum grows by 1 at each step. The test `TestSumOnes` finds the sums 4152, 4100, 4042, 4068 and 4048 in half precision for the seeds 1 to 5, with the mean 4082. In bfloat16 the sums vary more, from 3680 to 4256, since the gap from 2048 to 4096 is 16 in this format.
+With [[stochastic-rounding|stochastic rounding]] the sum of ones no longer stagnates. At 2048 the next sum rounds up to 2050 with probability $\frac12$, and on average the sum grows by 1 at each step. The test `TestSumOnes` finds the sums 4152, 4100, 4042, 4068 and 4048 in half precision for the seeds 1 to 5, with the mean 4082. In bfloat16 the sums vary more, from 3680 to 4256, since the gap from 2048 to 4096 is 16 in this format. @fig:bks-stochastic shows the sums.
 
 ::: figure fig:bks-stochastic {fig=c3-bks-stochastic width=0.95}
 The sum of $n$ ones for $n$ up to 4096. With rounding to nearest the sum in half precision stops at 2048, and the sum in bfloat16 at 256. With stochastic rounding in half precision the sum stays close to the exact value $n$.
@@ -90,7 +90,7 @@ The errors of stochastic rounding have mean 0 by construction, so a probabilisti
 
 ## Mixed precision
 
-[[mixed-precision|Mixed precision]] uses two or more formats in one algorithm: a low precision for the expensive part and a higher precision where accuracy is needed. A product of two half precision numbers has at most 22 significant bits, so it is exact in single precision. Many processors multiply in half precision and add the products in single precision. Then @prop:bks-dot-order holds with $u$ of single precision for the sums, and the only error of half precision is in the storage of the data. The plan of Chapter 3 is of this kind: it factors $A$ in low precision and computes the residuals of iterative refinement in high precision. The factors are rough, but the refinement recovers the accuracy of the high precision.
+**Mixed precision** uses two or more formats in one algorithm: a low precision for the expensive part and a higher precision where accuracy is needed. A product of two half precision numbers has at most 22 significant bits, so it is exact in single precision. Many processors multiply in half precision and add the products in single precision. Then @prop:bks-dot-order holds with $u$ of single precision for the sums, and the only error of half precision is in the storage of the data. The plan of Chapter 3 is of this kind: it factors $A$ in low precision and computes the residuals of iterative refinement in high precision. The factors are rough, but the refinement recovers the accuracy of the high precision.
 
 ::: check chk:bks-precision
 1. Run the algorithm of @prop:bks-running-dot by hand on $x = (1, 2, 3)$ and $y = (1, 1, 1)$ in exact arithmetic. What is the running bound in units of $u$?

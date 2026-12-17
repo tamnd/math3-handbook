@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.55pt" height="152.58pt" viewBox="0 0 299.55 152.58">
-<!-- figure c3-bks-stochastic from figs/C3/c3-bks-stochastic.py, function stochastic; no label -->
-<metadata id="m3-figure">{"name": "c3-bks-stochastic", "source": "figs/C3/c3-bks-stochastic.py", "function": "stochastic", "labels": [], "sha256": "0bf9fad9888a48fb1aa304e84f75b7dded53dbf87b7bcd26c25ffda47d3fd730", "alt": "A plot of the computed sum against the number n of ones, both from 0 to 4096. The exact sum is the grey diagonal. The sum in half precision with rounding to nearest (black) follows it up to 2048 and then stays flat at 2048. The sum in bfloat16 with rounding to nearest (grey, dashed) is flat at 256 from n = 256 on. The sum with stochastic rounding (accent) wanders close to the diagonal up to 4096."}</metadata>
+<!-- figure c3-bks-stochastic from figs/C3/c3-bks-stochastic.py, function stochastic; fig:bks-stochastic -->
+<metadata id="m3-figure">{"name": "c3-bks-stochastic", "source": "figs/C3/c3-bks-stochastic.py", "function": "stochastic", "labels": ["fig:bks-stochastic"], "sha256": "0bf9fad9888a48fb1aa304e84f75b7dded53dbf87b7bcd26c25ffda47d3fd730", "alt": "A plot of the computed sum against the number n of ones, both from 0 to 4096. The exact sum is the grey diagonal. The sum in half precision with rounding to nearest (black) follows it up to 2048 and then stays flat at 2048. The sum in bfloat16 with rounding to nearest (grey, dashed) is flat at 256 from n = 256 on. The sum with stochastic rounding (accent) wanders close to the diagonal up to 4096."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.2pt" height="159.74pt" viewBox="0 0 292.2 159.74">
-<!-- figure c3-bks-strassen from figs/C3/c3-bks-strassen.py, function strassen_fig; no label -->
-<metadata id="m3-figure">{"name": "c3-bks-strassen", "source": "figs/C3/c3-bks-strassen.py", "function": "strassen_fig", "labels": [], "sha256": "1d3a54ef203686368a5b83eb02cb918d2774229dfeb3ea47ac3c8236eeca9ea5", "alt": "A plot of the error of Strassen's method on matrices of order 256 in single precision, divided by u times the largest entries of A and B, against the number of levels of recursion from 0 to 6, on a scale of powers of ten. The bound of the proposition (dashed) rises from about 6.6 times 10^4 to about 10^8. The observed errors (accent dots) rise from about 200 at depth 0 to about 4000 at depth 6, far below the bound."}</metadata>
+<!-- figure c3-bks-strassen from figs/C3/c3-bks-strassen.py, function strassen_fig; fig:bks-strassen -->
+<metadata id="m3-figure">{"name": "c3-bks-strassen", "source": "figs/C3/c3-bks-strassen.py", "function": "strassen_fig", "labels": ["fig:bks-strassen"], "sha256": "1d3a54ef203686368a5b83eb02cb918d2774229dfeb3ea47ac3c8236eeca9ea5", "alt": "A plot of the error of Strassen's method on matrices of order 256 in single precision, divided by u times the largest entries of A and B, against the number of levels of recursion from 0 to 6, on a scale of powers of ten. The bound of the proposition (dashed) rises from about 6.6 times 10^4 to about 10^8. The observed errors (accent dots) rise from about 200 at depth 0 to about 4000 at depth 6, far below the bound."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

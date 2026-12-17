@@ -1275,3 +1275,62 @@
     vi: [chọn phần tử trụ theo ngưỡng]
   home: C3/08-sparse-direct/07-spm-nested-dissection
   prerequisites: [partial-pivoting, sparse-matrix, lu-factorization]
+
+# Chapter 2 Floating point arithmetic and backward stability
+- id: fused-multiply-add
+  term:
+    en: fused multiply-add
+  forms:
+    en: [FMA, fused multiply-adds]
+  home: C3/02-backward-stability/02-bks-model
+  prerequisites: [standard-model-floating-point]
+- id: half-precision
+  term:
+    en: half precision
+  forms:
+    en: [bfloat16, half-precision]
+  home: C3/02-backward-stability/02-bks-model
+  prerequisites: [floating-point-number, unit-roundoff]
+- id: forward-stability
+  term:
+    en: forward stable
+  forms:
+    en: [forward stability]
+  home: C3/02-backward-stability/04-bks-stability
+  prerequisites: [backward-stability, relative-condition-number]
+- id: mixed-stability
+  term:
+    en: mixed forward-backward stable
+  forms:
+    en: [mixed stability, mixed stable]
+  home: C3/02-backward-stability/04-bks-stability
+  prerequisites: [backward-stability, forward-stability]
+- id: normwise-backward-error
+  term:
+    en: normwise backward error
+  home: C3/02-backward-stability/05-bks-backward-error
+  prerequisites: [backward-error, condition-number]
+- id: componentwise-backward-error
+  term:
+    en: componentwise backward error
+  home: C3/02-backward-stability/05-bks-backward-error
+  prerequisites: [normwise-backward-error, componentwise-condition-number]
+- id: running-error-bound
+  term:
+    en: running error bound
+  forms:
+    en: [running error bounds, running bound]
+  home: C3/02-backward-stability/07-bks-precision
+  prerequisites: [standard-model-floating-point]
+- id: stochastic-rounding
+  term:
+    en: stochastic rounding
+  home: C3/02-backward-stability/07-bks-precision
+  prerequisites: [standard-model-floating-point, unit-roundoff]
+- id: mixed-precision
+  term:
+    en: mixed precision
+  forms:
+    en: [Mixed precision, mixed-precision]
+  home: C3/02-backward-stability/07-bks-precision
+  prerequisites: [half-precision, iterative-refinement]

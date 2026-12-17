@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.54pt" height="159.74pt" viewBox="0 0 300.54 159.74">
-<!-- figure c3-bks-matmul from figs/C3/c3-bks-matmul.py, function matmul; no label -->
-<metadata id="m3-figure">{"name": "c3-bks-matmul", "source": "figs/C3/c3-bks-matmul.py", "function": "matmul", "labels": [], "sha256": "61967c2b27dd98ae3686e7f0853a36347bf15d08967ffa1f62a2277dcb66d894", "alt": "A plot on scales of powers of two and ten of the componentwise error of a matrix product in single precision divided by |A||B|, against n from 8 to 256. The dashed line gamma_n rises from 5 times 10^-7 to 1.5 times 10^-5. The largest error over the entries (accent dots) stays between u and 4u, below the dashed line, and the mean error (grey circles) is about u/3 for every n."}</metadata>
+<!-- figure c3-bks-matmul from figs/C3/c3-bks-matmul.py, function matmul; fig:bks-matmul -->
+<metadata id="m3-figure">{"name": "c3-bks-matmul", "source": "figs/C3/c3-bks-matmul.py", "function": "matmul", "labels": ["fig:bks-matmul"], "sha256": "61967c2b27dd98ae3686e7f0853a36347bf15d08967ffa1f62a2277dcb66d894", "alt": "A plot on scales of powers of two and ten of the componentwise error of a matrix product in single precision divided by |A||B|, against n from 8 to 256. The dashed line gamma_n rises from 5 times 10^-7 to 1.5 times 10^-5. The largest error over the entries (accent dots) stays between u and 4u, below the dashed line, and the mean error (grey circles) is about u/3 for every n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

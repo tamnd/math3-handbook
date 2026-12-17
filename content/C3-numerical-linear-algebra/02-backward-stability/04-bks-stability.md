@@ -2,11 +2,7 @@
 title: Forward, backward and mixed stability
 ---
 
-An algorithm computes $\hat{y}$ in place of $y = f(x)$. C1 measured the result in two ways (@def:flp-forward-backward). The forward error compares $\hat{y}$ with $y$. The backward error is the smallest relative change $\Delta x$ of the data with $f(x + \Delta x) = \hat{y}$. A2 called an algorithm backward stable when this change is at most $c u \lVert x \rVert$ for every $x$, with a constant $c$ that depends on the size of the problem but not on $x$ (@def:nla-backward-stable). @fig:bks-backward-forward draws the two errors.
-
-::: figure fig:bks-backward-forward {fig=c3-bks-backward-forward width=0.9}
-The data $x$ and the results $y = f(x)$. The algorithm takes $x$ to $\hat{y}$. When $\hat{y} = f(x + \Delta x)$ for a small $\Delta x$, the algorithm is backward stable, and the forward error $\lVert \hat{y} - y \rVert$ is at most about the condition number times the backward error.
-:::
+An algorithm computes $\hat{y}$ in place of $y = f(x)$. C1 measured the result in two ways (@def:flp-forward-backward). The forward error compares $\hat{y}$ with $y$. The backward error is the smallest relative change $\Delta x$ of the data with $f(x + \Delta x) = \hat{y}$. A2 called an algorithm backward stable when this change is at most $c u \lVert x \rVert$ for every $x$, with a constant $c$ that depends on the size of the problem but not on $x$ (@def:nla-backward-stable). @fig:bks-backward-forward of the opening of the chapter draws the two errors.
 
 ## Three kinds of stability
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.16pt" height="83.59pt" viewBox="0 0 301.16 83.59">
-<!-- figure c3-bks-floats from figs/C3/c3-bks-floats.py, function floats; no label -->
-<metadata id="m3-figure">{"name": "c3-bks-floats", "source": "figs/C3/c3-bks-floats.py", "function": "floats", "labels": [], "sha256": "a2cc9379a93b696a2df96ef66fb7a277474ae6482c09fa0e76d072b2919524d5", "alt": "A number line from 0 to 7 with a tick at each number of the toy format. Between 0 and 0.5 the three subnormal numbers 0.125, 0.25 and 0.375 are grey. From 0.5 on there are four numbers in each interval from a power of 2 to the next, so the gap is 0.125 in [0.5, 1), 0.25 in [1, 2), 0.5 in [2, 4) and 1 in [4, 8). Braces mark these gaps."}</metadata>
+<!-- figure c3-bks-floats from figs/C3/c3-bks-floats.py, function floats; fig:bks-floats -->
+<metadata id="m3-figure">{"name": "c3-bks-floats", "source": "figs/C3/c3-bks-floats.py", "function": "floats", "labels": ["fig:bks-floats"], "sha256": "a2cc9379a93b696a2df96ef66fb7a277474ae6482c09fa0e76d072b2919524d5", "alt": "A number line from 0 to 7 with a tick at each number of the toy format. Between 0 and 0.5 the three subnormal numbers 0.125, 0.25 and 0.375 are grey. From 0.5 on there are four numbers in each interval from a power of 2 to the next, so the gap is 0.125 in [0.5, 1), 0.25 in [1, 2), 0.5 in [2, 4) and 1 in [4, 8). Braces mark these gaps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

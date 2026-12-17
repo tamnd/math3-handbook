@@ -14,7 +14,7 @@ A binary format with a significand of $p$ bits and the exponents $e_{\min}, \dot
 The nonnegative numbers of the binary format with $p = 3$, $e_{\min} = -1$ and $e_{\max} = 2$. There are four numbers from each power of 2 to the next, so the gap doubles at each power of 2, while the relative gap stays between $2^{-3}$ and $2^{-2}$. The largest number is 7, the smallest normal number is $0.5$, and the subnormal numbers $0.125$, $0.25$ and $0.375$ fill the gap down to 0.
 :::
 
-The IEEE standard [@ieee2019] defines the formats binary64, binary32 and binary16, called double, single and half precision. The format bfloat16 comes from machine learning. It keeps the 8 exponent bits of single precision and only 8 bits of significand. The table below lists the four formats, and @fig:bks-formats compares their ranges. The test `TestFormats` of the package `fpa` computes every number of the table from $p$, $e_{\min}$ and $e_{\max}$.
+The IEEE standard [@ieee2019] defines the formats binary64, binary32 and binary16, called double, single and **half precision**. The format bfloat16 comes from machine learning. It keeps the 8 exponent bits of single precision and only 8 bits of significand. The table below lists the four formats, and @fig:bks-formats compares their ranges. The test `TestFormats` of the package `fpa` computes every number of the table from $p$, $e_{\min}$ and $e_{\max}$.
 
 | format | $p$ | $e_{\min}$ | $e_{\max}$ | $u$ | largest number | smallest normal number |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ The range of the normal numbers of four formats on a scale of powers of ten, wit
 
 Half precision keeps about 3 decimal digits, and bfloat16 about 2. The number $0.1$ is stored as $0.0999755859375$ in half precision and as $0.10009765625$ in bfloat16, against $0.100000001490116$ in single and $0.1000000000000000055511$ in double precision. These [[half-precision|half precision]] formats cost half the memory of single precision, and much hardware for machine learning multiplies them many times faster. @sec:bks-precision returns to them.
 
-None of the computers that the book uses has half precision in its Go compiler. So the package `fpa` rounds a number of double precision to any binary format in software. A number $x$ in the normal range of the format lies between two neighbours with the gap $q = 2^{e - p + 1}$, where $2^e \le \lvert x \rvert < 2^{e + 1}$. In the subnormal range the gap is $q = 2^{e_{\min} - p + 1}$. Rounding to nearest picks the multiple of $q$ nearest to $x$, and in a tie the one whose last bit is 0.
+None of the computers that the book uses has half precision in its Go compiler. So the package `fpa` rounds a double precision number to any binary format in software. A number $x$ in the normal range of the format lies between two neighbours with the gap $q = 2^{e - p + 1}$, where $2^e \le \lvert x \rvert < 2^{e + 1}$. In the subnormal range the gap is $q = 2^{e_{\min} - p + 1}$. Rounding to nearest picks the multiple of $q$ nearest to $x$, and in a tie the one whose last bit is 0.
 
 ::: algorithm alg:bks-half (Rounding to a binary format)
 1. if $x = 0$ or $x$ is infinite, return $x$
@@ -41,12 +41,12 @@ None of the computers that the book uses has half precision in its Go compiler. 
 
 ```go file=examples/C3/fpa/fpa.go region=round
 if x == 0 || math.IsInf(x, 0) || math.IsNaN(x) {
-	return x
+    return x
 }
 q := f.spacing(x)
 r := math.RoundToEven(x/q) * q // x/q and the product are exact: q is a power of 2
 if math.Abs(r) > f.Max() {
-	return math.Copysign(math.Inf(1), x)
+    return math.Copysign(math.Inf(1), x)
 }
 return r
 ```

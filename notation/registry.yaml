@@ -2627,6 +2627,8 @@ symbols:
     local:
       - meaning: the clique number of the graph G, the largest size of a clique
         scope: D3
+      - meaning: the componentwise backward error omega(y) of an approximate solution y of Ax = b
+        scope: C3
   - latex: '\lambda(.)'
     meaning: the Liouville function (-1)^Omega(n)
     concept: liouville-function
@@ -3296,6 +3298,15 @@ symbols:
   - latex: '\operatorname{cond}(.)'
     meaning: Skeel's condition number of a matrix A, and cond(A, x) the componentwise condition number at x
     concept: skeel-condition-number
+    volume: C3
+  # C3 Numerical Linear Algebra, Chapter 2
+  - latex: '\eta(.)'
+    meaning: the normwise backward error eta(y) of an approximate solution y of Ax = b
+    concept: normwise-backward-error
+    volume: C3
+  - latex: '\theta_{.}'
+    meaning: any number theta_n with |theta_n| <= gamma_n that is a product of n rounding factors minus 1
+    concept: standard-model-floating-point
     volume: C3
   # P2 Statistics, Chapter 2
   - latex: '\mathcal{N}_{.}(.)'

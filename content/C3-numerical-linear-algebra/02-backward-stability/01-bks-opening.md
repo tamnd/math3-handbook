@@ -35,9 +35,9 @@ The update works with the deviations $d_k$, which are small when the data are cl
 ```go file=examples/C3/fpa/fpa.go region=welford
 m, s := 0.0, 0.0 // the mean and the sum of squared deviations so far
 for k, xk := range x {
-	d := xk - m
-	m += d / float64(k+1)
-	s += float64(d * (xk - m))
+    d := xk - m
+    m += d / float64(k+1)
+    s += float64(d * (xk - m))
 }
 return m, s / float64(len(x)-1)
 ```
@@ -46,7 +46,7 @@ return m, s / float64(len(x)-1)
 
 How hard is the problem itself? T. Chan, G. Golub and R. LeVeque measured it by the condition number
 $$ \kappa = \frac{\lVert x \rVert_2}{\sqrt{S_n}} = \sqrt{1 + \frac{n m^2}{S_n}} , $$ {#eq:bks-variance-kappa}
-[@chan1983]. Since $\partial S_n / \partial x_i = 2 (x_i - m)$, the Cauchy-Schwarz inequality shows that a relative change $\varepsilon$ of the data changes $S_n$ by at most the relative amount $2 \kappa \varepsilon$ to first order. It is large when the mean is large next to the spread. For the four numbers above, $\kappa \approx 2 \cdot 10^7$. The same authors bounded the relative errors of the three algorithms, up to factors that grow with $n$, by about $\kappa^2 u$ for one pass, $\kappa u$ for Welford's update, and $u + \kappa^2 u^2$ for two passes [@chan1983].
+[@chan1983]. Since $\partial S_n / \partial x_i = 2 (x_i - m)$, the Cauchy-Schwarz inequality shows that a relative change $\varepsilon$ of the data changes $S_n$ by at most the relative amount $2 \kappa \varepsilon$ to first order. It is large when the mean is large next to the spread. For the four numbers above, $\kappa \approx 2 \cdot 10^7$. The same authors bounded the relative errors of the three algorithms, up to factors that grow with $n$, by about $\kappa^2 u$ for one pass, $\kappa u$ for Welford's update, and $u + \kappa^2 u^2$ for two passes [@chan1983]. @fig:bks-variance compares them.
 
 ::: figure fig:bks-variance {fig=c3-bks-variance width=0.95}
 The relative error of the computed variance of 1000 numbers $c + z_i$, where the $z_i$ are fixed random numbers and the shift $c$ grows from 1 to $10^9$. The condition number $\kappa$ grows from about 5 to about $3.5 \cdot 10^9$. One pass follows the dashed line $\kappa^2 u$ and loses every digit from $c = 10^7$ on. Welford's update stays near the dotted line $\kappa u$, and two passes stay near $u$ up to $c = 10^7$.

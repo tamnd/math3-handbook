@@ -81,19 +81,19 @@ return mat.NormInfVec(r) / (A.NormInf()*mat.NormInfVec(y) + mat.NormInfVec(b))
 r := Residual(A, y, b)
 ay := make([]float64, len(y))
 for j, v := range y {
-	ay[j] = math.Abs(v)
+    ay[j] = math.Abs(v)
 }
 den := A.Abs().MulVec(ay)
 w := 0.0
 for i := range r {
-	d := den[i] + math.Abs(b[i])
-	switch {
-	case r[i] == 0:
-	case d == 0:
-		return math.Inf(1)
-	default:
-		w = math.Max(w, math.Abs(r[i])/d)
-	}
+    d := den[i] + math.Abs(b[i])
+    switch {
+    case r[i] == 0:
+    case d == 0:
+        return math.Inf(1)
+    default:
+        w = math.Max(w, math.Abs(r[i])/d)
+    }
 }
 return w
 ```

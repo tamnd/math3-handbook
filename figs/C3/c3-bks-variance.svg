@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.36pt" height="175.91pt" viewBox="0 0 298.36 175.91">
-<!-- figure c3-bks-variance from figs/C3/c3-bks-variance.py, function variance; no label -->
-<metadata id="m3-figure">{"name": "c3-bks-variance", "source": "figs/C3/c3-bks-variance.py", "function": "variance", "labels": [], "sha256": "b5b8e2a7e9dfe1bade80b02ed7a4dd0c69b5e58afdcfe3b80b8362cce05a2b61", "alt": "A plot on scales of powers of ten of the relative error of the computed variance against the shift c from 1 to 10^9. The errors of the one-pass formula (accent dots) rise along the dashed line kappa squared times u from about 10^-13 to above 10^4. The errors of Welford's update (grey circles) rise along the dotted line kappa times u to about 10^-7. The errors of the two-pass formula (black squares) stay near 10^-15 up to c = 10^7 and then grow a little."}</metadata>
+<!-- figure c3-bks-variance from figs/C3/c3-bks-variance.py, function variance; fig:bks-variance -->
+<metadata id="m3-figure">{"name": "c3-bks-variance", "source": "figs/C3/c3-bks-variance.py", "function": "variance", "labels": ["fig:bks-variance"], "sha256": "b5b8e2a7e9dfe1bade80b02ed7a4dd0c69b5e58afdcfe3b80b8362cce05a2b61", "alt": "A plot on scales of powers of ten of the relative error of the computed variance against the shift c from 1 to 10^9. The errors of the one-pass formula (accent dots) rise along the dashed line kappa squared times u from about 10^-13 to above 10^4. The errors of Welford's update (grey circles) rise along the dotted line kappa times u to about 10^-7. The errors of the two-pass formula (black squares) stay near 10^-15 up to c = 10^7 and then grow a little."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -120,7 +120,7 @@ Let $n = kb$ and compute $x^{\mathsf T} y$ in $k$ blocks of length $b$. Each blo
 ::: exercise exr:bks-kahan-determinant {level=3}
 Kahan's algorithm computes $x = ad - bc$ with an FMA: $w = \operatorname{fl}(bc)$, $e = \operatorname{fma}(-b, c, w)$, $f = \operatorname{fma}(a, d, -w)$ and $\hat{x} = \operatorname{fl}(f + e)$.
 
-1. Assume that the error $w - bc$ of a product is a number of $F$, which holds when no underflow occurs. Show that $e = w - bc$ exactly.
+1. Assume that the error $w - bc$ of a product lies in $F$, which holds when no underflow occurs. Show that $e = w - bc$ exactly.
 2. Show that $\lvert \hat{x} - x \rvert \le (2u + u^2) \lvert x \rvert + u^2 (1 + u) \lvert bc \rvert$.
 3. In double precision let $a = 1 + 2^{-30}$, $d = 1 - 2^{-30}$ and $b = c = 1$. Compute the naive result $\operatorname{fl}(\operatorname{fl}(ad) - \operatorname{fl}(bc))$ and the result of Kahan's algorithm.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.71pt" height="89.39pt" viewBox="0 0 294.71 89.39">
-<!-- figure c3-bks-backward-forward from figs/C3/c3-bks-backward-forward.py, function backward_forward; no label -->
-<metadata id="m3-figure">{"name": "c3-bks-backward-forward", "source": "figs/C3/c3-bks-backward-forward.py", "function": "backward_forward", "labels": [], "sha256": "91da0c2eb48569a248057f693595726ff1ccbf40f76cb4056792c46b0d902b21", "alt": "Two ovals, data on the left and results on the right. In the left oval are the points x and x plus Delta x; in the right oval the points y = f(x) and y hat. A solid arrow f goes from x to y, a solid arrow f from x plus Delta x to y hat, and a dashed accent arrow, the algorithm, from x to y hat. A brace marks the backward error between x and x plus Delta x, and another the forward error between y and y hat."}</metadata>
+<!-- figure c3-bks-backward-forward from figs/C3/c3-bks-backward-forward.py, function backward_forward; fig:bks-backward-forward -->
+<metadata id="m3-figure">{"name": "c3-bks-backward-forward", "source": "figs/C3/c3-bks-backward-forward.py", "function": "backward_forward", "labels": ["fig:bks-backward-forward"], "sha256": "91da0c2eb48569a248057f693595726ff1ccbf40f76cb4056792c46b0d902b21", "alt": "Two ovals, data on the left and results on the right. In the left oval are the points x and x plus Delta x; in the right oval the points y = f(x) and y hat. A solid arrow f goes from x to y, a solid arrow f from x plus Delta x to y hat, and a dashed accent arrow, the algorithm, from x to y hat. A brace marks the backward error between x and x plus Delta x, and another the forward error between y and y hat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

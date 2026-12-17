@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.67pt" height="130.92pt" viewBox="0 0 294.67 130.92">
-<!-- figure c3-bks-formats from figs/C3/c3-bks-formats.py, function formats; no label -->
-<metadata id="m3-figure">{"name": "c3-bks-formats", "source": "figs/C3/c3-bks-formats.py", "function": "formats", "labels": [], "sha256": "4fe96edfaf7696d129ae5ffae8684af5b1da33181f0e560e8302b6c95e6252e7", "alt": "Four horizontal bars on a scale of powers of ten from 10^-45 to 10^45. Double runs off both ends (its range is 10^-308 to 10^308) with u = 2^-53. Single and bfloat16 run from about 10^-38 to 3.4 times 10^38, with u = 2^-24 and u = 2^-8. Half runs from 6.1 times 10^-5 to 65504, with u = 2^-11."}</metadata>
+<!-- figure c3-bks-formats from figs/C3/c3-bks-formats.py, function formats; fig:bks-formats -->
+<metadata id="m3-figure">{"name": "c3-bks-formats", "source": "figs/C3/c3-bks-formats.py", "function": "formats", "labels": ["fig:bks-formats"], "sha256": "4fe96edfaf7696d129ae5ffae8684af5b1da33181f0e560e8302b6c95e6252e7", "alt": "Four horizontal bars on a scale of powers of ten from 10^-45 to 10^45. Double runs off both ends (its range is 10^-308 to 10^308) with u = 2^-53. Single and bfloat16 run from about 10^-38 to 3.4 times 10^38, with u = 2^-24 and u = 2^-8. Half runs from 6.1 times 10^-5 to 65504, with u = 2^-11."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

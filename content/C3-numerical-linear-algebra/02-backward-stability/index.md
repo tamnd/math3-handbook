@@ -4,7 +4,11 @@ title: Floating point arithmetic and backward stability
 
 Four numbers near $10^8$ have the variance 30. One formula computes it in double precision as 30, another as $29.33$, and after a shift of the data to $10^9$ the second formula gives a negative variance. Both formulas are correct in exact arithmetic. The difference lies in the rounding errors that each one makes and in the way those errors meet the data. This chapter gives the tools to tell such algorithms apart before they run.
 
-The main tool is backward error analysis. Instead of following each rounding error forward to the result, it asks for which data the computed result is exact. If those data are close to the given data, the algorithm is backward stable, and the forward error is at most the condition number of Chapter 1 times the backward error. The chapter proves error bounds for inner products, matrix products and triangular systems in this way. It finds the backward error of an approximate solution of $Ax = b$ in two measures, normwise and componentwise. Then it turns to the formats of modern hardware: half precision, bfloat16, stochastic rounding and mixed precision.
+The main tool is backward error analysis. Instead of following each rounding error forward to the result, it asks for which data the computed result is exact. If those data are close to the given data, the algorithm is backward stable, and the forward error is at most the condition number of Chapter 1 times the backward error, as @fig:bks-backward-forward shows. The chapter proves error bounds for inner products, matrix products and triangular systems in this way. It finds the backward error of an approximate solution of $Ax = b$ in two measures, normwise and componentwise. Then it turns to the formats of modern hardware: half precision, bfloat16, stochastic rounding and mixed precision.
+
+::: figure fig:bks-backward-forward {fig=c3-bks-backward-forward width=0.9}
+The data $x$ and the results $y = f(x)$. The algorithm takes $x$ to $\hat{y}$. When $\hat{y} = f(x + \Delta x)$ for a small $\Delta x$, the algorithm is backward stable, and the forward error $\lVert \hat{y} - y \rVert$ is at most about the condition number times the backward error.
+:::
 
 The programs are in `examples/C3/fpa/`, and each figure is drawn by a program in `figs/C3/` that checks its numbers.
 
