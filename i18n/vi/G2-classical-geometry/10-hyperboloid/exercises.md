@@ -71,10 +71,10 @@ Chứng minh rằng $\Pi$ là một song ánh giảm từ $(0, \infty)$ lên $(0
 :::
 
 ::: exercise exr:hyb-stereographic {level=4 source=reynolds1993}
-Cho $\sigma(x) = (x_1, x_2) / (1 + x_3)$, phép chiếu $\mathbf{H}^2$ từ $(0, 0, -1)$ xuống mặt phẳng $x_3 = 0$. Chứng minh rằng $\sigma$ biến $\mathbf{H}^2$ lên hình tròn đơn vị mở, và biến mỗi đường thẳng thành một đường kính hoặc một cung của một đường tròn cắt đường tròn đơn vị theo góc vuông.
+Cho $\sigma(x) = (x_1, x_2) / (1 + x_3)$, phép chiếu $\mathbf{H}^2$ từ $(0, 0, -1)$ xuống mặt phẳng $x_3 = 0$. Chứng minh rằng $\sigma$ biến $\mathbf{H}^2$ lên đĩa đơn vị mở, và biến mỗi đường thẳng thành một đường kính hoặc một cung của một đường tròn cắt đường tròn đơn vị theo góc vuông.
 :::
 
 ## Cùng trao đổi
 
 - Trong vật lý, một điểm của $\mathbf{H}^2$ là vận tốc của một người quan sát, và $B_t$ đổi người quan sát. Vì sao việc cộng các vận tốc gần tốc độ ánh sáng trông giống việc cộng các khoảng cách trong $\mathbf{H}^2$?
-- Mỗi ánh xạ từ $\mathbf{H}^2$ vào hình tròn phẳng đều làm méo một thứ gì đó. Những ánh xạ nào trong chương này giữ các đường thẳng, và những ánh xạ nào giữ các góc? So sánh với các bản đồ của Trái Đất.
+- Mỗi ánh xạ từ $\mathbf{H}^2$ vào đĩa phẳng đều làm méo một thứ gì đó. Những ánh xạ nào trong chương này giữ các đường thẳng, và những ánh xạ nào giữ các góc? So sánh với các bản đồ của Trái Đất.
