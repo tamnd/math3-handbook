@@ -1,0 +1,4 @@
+# The labels of figs/N6/n6-salg-pi-lambda.py in Vietnamese.
+'step 1: $B \in \mathcal{P}$ gives $A \cap B \in d(\mathcal{P})$ for $A \in d(\mathcal{P})$': 'bước 1: $B \in \mathcal{P}$ cho $A \cap B \in d(\mathcal{P})$ với $A \in d(\mathcal{P})$'
+'step 2: $A \cap B \in d(\mathcal{P})$ for $A, B \in d(\mathcal{P})$': 'bước 2: $A \cap B \in d(\mathcal{P})$ với $A, B \in d(\mathcal{P})$'
+'so $d(\mathcal{P})$ is a $\sigma$-algebra': 'vậy $d(\mathcal{P})$ là một $\sigma$-đại số'
