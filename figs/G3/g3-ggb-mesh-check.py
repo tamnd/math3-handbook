@@ -56,17 +56,18 @@ def visible(V, T, i, eye):
     return True
 
 
-@figure("g3-ggb-mesh-check", size=(FULL, 2.6), panels=4, cols=2, ratios=(5.0, 7.0), view=(-25, 50), alt=ALT)
+@figure("g3-ggb-mesh-check", size=(FULL, 2.8), panels=4, cols=2, ratios=(5.0, 7.0), view=(-12, 55), alt=ALT)
 def mesh_check(*axes):
     low = min(axes[0].camera.project(V)[:, 1].min() for V, _, _, _ in MESHES)
     for ax, (V, T, d, g), tot in zip(axes, MESHES, TOTAL):
         s = Scene(ax)
-        draw_mesh(s, V, T, color="accent", edge="ink", width=0.3, k=(0.55, 0.85), cull=True)
+        draw_mesh(s, V, T, color="accent", edge="muted", width=0.25, k=(0.75, 0.95), cull=True)
         eye = ax.camera.eye
         for i in range(len(V)):
             if abs(d[i]) > 1e-9 and visible(V, T, i, eye):
-                s.dot(V[i], r=0.09, color="ink" if d[i] > 0 else "muted", bias=0.2)
+                s.dot(V[i], r=0.13, color="ink" if d[i] > 0 else "muted", bias=0.2)
         s.draw()
-        x = ax.camera.project(V)[:, 0].mean()
-        ax.label((x, low - 0.5), rf"V - E + F = {2 - 2 * g},\quad \textstyle\sum \delta = {tot}", pos="center",
+        P = ax.camera.project(V)
+        x = (P[:, 0].min() + P[:, 0].max()) / 2
+        ax.label((x, low - 0.45), rf"V - E + F = {2 - 2 * g},\quad \textstyle\sum \delta = {tot}", pos="center",
                  size="footnotesize")

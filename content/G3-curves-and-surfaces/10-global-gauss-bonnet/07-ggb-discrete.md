@@ -5,7 +5,7 @@ title: Polyhedra and meshes
 A cube has eight corners, and at each corner three squares meet. Their angles add up to $\frac{3\pi}{2}$, which is $\frac{\pi}{2}$ less than the full turn. Chapter 6 called this missing angle the angle defect (@def:gcv-angle-defect). The eight defects of the cube add up to $8 \cdot \frac{\pi}{2} = 4\pi$, the total curvature of a sphere. The twelve corners of a regular icosahedron, where five triangles meet, have the defect $2\pi - \frac{5\pi}{3} = \frac{\pi}{3}$ each, and again $12 \cdot \frac{\pi}{3} = 4\pi$. @fig:ggb-descartes shows both. A polyhedron carries its curvature at its corners, and the total is the same as for a smooth surface.
 
 ::: figure fig:ggb-descartes {fig=g3-ggb-descartes width=1.0}
-Left: a cube and the three squares at one corner, laid flat. The gap is the angle defect $\frac{\pi}{2}$. Right: a regular icosahedron and the five triangles at one corner, laid flat, with the gap $\frac{\pi}{3}$. In both cases the defects add up to $4\pi$.
+(a) A cube with the three squares at one corner. (b) The three squares laid flat: the gap is the angle defect $\frac{\pi}{2}$. (c) A regular icosahedron with the five triangles at one corner. (d) The five triangles laid flat, with the gap $\frac{\pi}{3}$. In both cases the defects add up to $4\pi$.
 :::
 
 ## Descartes's theorem

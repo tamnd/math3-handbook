@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.74pt" height="110.07pt" viewBox="0 0 372.74 110.07">
 <!-- figure g3-ggb-opening from figs/G3/g3-ggb-opening.py, function opening; fig:ggb-opening -->
-<metadata id="m3-figure">{"name": "g3-ggb-opening", "source": "figs/G3/g3-ggb-opening.py", "function": "opening", "labels": ["fig:ggb-opening"], "sha256": "c1f709f068fe5e21a89f60837e3b5972c6b05ae72a60c3f56354e47c4340a560", "alt": "Three shaded surfaces in a row: a sphere, a torus, and a surface with two holes like a pretzel. The sphere is all in one colour. The torus has this colour on its outer half and a second colour around its hole. The two-holed surface has the second colour around both holes and in the waist between them. Under them: chi = 2 with total curvature 4 pi, chi = 0 with 0, and chi = -2 with -4 pi."}</metadata>
+<metadata id="m3-figure">{"name": "g3-ggb-opening", "source": "figs/G3/g3-ggb-opening.py", "function": "opening", "labels": ["fig:ggb-opening"], "sha256": "5b66b8fe7529b5117f205ae757e8ca51e0a1f867ae3516dafeed8271e9f631e7", "alt": "Three shaded surfaces in a row: a sphere, a torus, and a surface with two holes like a pretzel. The sphere is all in one colour. The torus has this colour on its outer half and a second colour around its hole. The two-holed surface has the second colour around both holes and in the waist between them. Under them: chi = 2 with total curvature 4 pi, chi = 0 with 0, and chi = -2 with -4 pi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

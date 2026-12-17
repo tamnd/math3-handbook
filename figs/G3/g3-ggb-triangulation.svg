@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.87pt" height="156.27pt" viewBox="0 0 333.87 156.27">
 <!-- figure g3-ggb-triangulation from figs/G3/g3-ggb-triangulation.py, function triangulation; fig:ggb-triangulation -->
-<metadata id="m3-figure">{"name": "g3-ggb-triangulation", "source": "figs/G3/g3-ggb-triangulation.py", "function": "triangulation", "labels": ["fig:ggb-triangulation"], "sha256": "af9b24b6350a7ba49d77f5203904b97c9ca013eb504535871001f6c5e5d93a63", "alt": "Two panels. Left: a square divided into a 6 by 4 grid of rectangles, each cut by a diagonal into two triangles; arrows on opposite sides show that they are glued. One triangle in the lower right corner is marked in one colour, and its three neighbours in another: one next to it, one at the top right and one at the lower left of the square. Right: a torus covered by the same triangles, curved, with the same four triangles marked."}</metadata>
+<metadata id="m3-figure">{"name": "g3-ggb-triangulation", "source": "figs/G3/g3-ggb-triangulation.py", "function": "triangulation", "labels": ["fig:ggb-triangulation"], "sha256": "b38dc720d491b64e4d44f8154db787575507dc7b1eb468de13f87097083ed724", "alt": "Two panels. Left: a square divided into a 6 by 4 grid of rectangles, each cut by a diagonal into two triangles; arrows on opposite sides show that they are glued. One triangle in the lower right corner is marked in one colour, and its three neighbours in another: one next to it, one at the top right and one at the lower left of the square. Right: a torus covered by the same triangles, curved, with the same four triangles marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
