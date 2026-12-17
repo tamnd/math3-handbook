@@ -5938,6 +5938,104 @@
     en: [Arnold tongues]
   home: N10/06-circle-homeomorphisms/06-rotn-staircase
   prerequisites: [rotation-number, arnold-family]
+- id: shift-map
+  term:
+    en: shift map
+    vi: ánh xạ dịch chuyển
+  forms:
+    en: [shift maps]
+  home: N10/08-symbolic-dynamics/02-symb-shift
+  prerequisites: [sequence-space, discrete-dynamical-system]
+  mathlib: SymbolicDynamics.FullShift.shift
+- id: two-sided-shift
+  term:
+    en: two-sided shift
+    vi: phép dịch hai phía
+  forms:
+    en: [two-sided shifts]
+  home: N10/08-symbolic-dynamics/02-symb-shift
+  prerequisites: [shift-map, homeomorphism]
+  mathlib: none
+- id: cylinder-set
+  term:
+    en: cylinder set
+    vi: tập trụ
+  forms:
+    en: [cylinder sets]
+  home: N10/08-symbolic-dynamics/01-symb-sequences
+  prerequisites: [sequence-space, word, product-topology]
+  mathlib: SymbolicDynamics.FullShift.cylinder
+- id: subshift
+  term:
+    en: subshift
+    vi: dịch con
+  forms:
+    en: [subshifts]
+  home: N10/08-symbolic-dynamics/03-symb-sft
+  prerequisites: [shift-map, cylinder-set]
+  mathlib: SymbolicDynamics.FullShift.Subshift
+- id: subshift-of-finite-type
+  term:
+    en: subshift of finite type
+    vi: dịch con kiểu hữu hạn
+  forms:
+    en: [subshifts of finite type]
+  home: N10/08-symbolic-dynamics/03-symb-sft
+  prerequisites: [subshift, adjacency-matrix, directed-graph]
+  mathlib: none
+- id: golden-mean-shift
+  term:
+    en: golden mean shift
+    vi: phép dịch tỉ lệ vàng
+  forms:
+    en: [golden mean shifts]
+  home: N10/08-symbolic-dynamics/03-symb-sft
+  prerequisites: [subshift-of-finite-type, golden-ratio, fibonacci-number]
+  mathlib: none
+- id: topologically-transitive
+  term:
+    en: topologically transitive
+    vi: bắc cầu tô pô
+  forms:
+    en: [topological transitivity]
+  home: N10/08-symbolic-dynamics/04-symb-perron
+  prerequisites: [discrete-dynamical-system, dense-set]
+  mathlib: AddAction.IsTopologicallyTransitive
+- id: topologically-mixing
+  term:
+    en: topologically mixing
+    vi: trộn tô pô
+  forms:
+    en: [topological mixing]
+  home: N10/08-symbolic-dynamics/04-symb-perron
+  prerequisites: [topologically-transitive]
+  mathlib: none
+- id: itinerary
+  term:
+    en: itinerary
+    vi: hành trình
+  forms:
+    en: [itineraries]
+  home: N10/08-symbolic-dynamics/05-symb-logistic
+  prerequisites: [shift-map, cantor-set, conjugacy-of-maps]
+  mathlib: none
+- id: markov-partition
+  term:
+    en: Markov partition
+    vi: phân hoạch Markov
+  forms:
+    en: [Markov partitions]
+  home: N10/08-symbolic-dynamics/06-symb-markov
+  prerequisites: [subshift-of-finite-type, semiconjugacy, tent-map, doubling-map]
+  mathlib: none
+- id: artin-mazur-zeta
+  term:
+    en: Artin-Mazur zeta function
+    vi: hàm zeta Artin-Mazur
+  forms:
+    en: [Artin-Mazur zeta functions]
+  home: N10/08-symbolic-dynamics/07-symb-zeta
+  prerequisites: [periodic-point, power-series, determinant, subshift-of-finite-type]
   mathlib: none
 # N6 Measure, Chapter 4
 - id: measurable-map
