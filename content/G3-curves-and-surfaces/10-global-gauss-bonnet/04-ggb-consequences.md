@@ -20,7 +20,7 @@ So we may write $\chi(R)$, the Euler characteristic of the regular region $R$, a
 $$ \iint_S K\,dA = 2\pi\chi(S) . $$
 The same number $\chi(S)$ is defined, and does not change, under homeomorphisms that are only continuous. Its proof needs the homology of Volume G5, and we do not give it here.
 
-The first values are these. A simple region has $\chi = 1$, by the remark after @thm:ggb-gauss-bonnet-region. A band between two latitudes has $\chi = 0$ (@ex:ggb-region-worked). The sphere has $\chi(S^2) = 2$, by the tetrahedron. A surface diffeomorphic to the sphere, as each ellipsoid, has $\chi = 2$ by the second claim of the theorem. The torus of revolution has $\chi = 0$, by the grid.
+The first values are these. A simple region has $\chi = 1$, by the remark after @thm:ggb-gauss-bonnet-region. A band between two latitudes has $\chi = 0$ (@ex:ggb-region-worked). The sphere has $\chi(S^2) = 2$, by the tetrahedron. A surface diffeomorphic to the sphere, such as any ellipsoid, has $\chi = 2$ by the second claim of the theorem. The torus of revolution has $\chi = 0$, by the grid.
 
 ## Surfaces of the type of the sphere and of the torus
 

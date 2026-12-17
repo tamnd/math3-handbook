@@ -50,7 +50,7 @@ The counts of the voxel surfaces in @sec:ggb-discrete show the same law for mesh
 Is every compact surface a sphere with handles? Yes, and this statement is the **classification of compact surfaces**. It was found in the nineteenth century, by Möbius [@mobius1863] among others, and its first complete proofs use the triangulations of Radó. We state it, and the proof is in Volume G5.
 
 ::: theorem thm:ggb-classification (Classification of compact surfaces)
-Every compact connected surface in $\mathbb{R}^3$ has a genus $g \ge 0$. Two compact connected surfaces in $\mathbb{R}^3$ are diffeomorphic if and only if they have the same genus, and so if and only if they have the same Euler characteristic.
+Every compact connected surface in $\mathbb{R}^3$ has a genus $g \ge 0$. Two compact connected surfaces in $\mathbb{R}^3$ are diffeomorphic if and only if they have the same genus, or equivalently the same Euler characteristic.
 :::
 
 A compact surface in $\mathbb{R}^3$ is orientable [@samelson1969], so the orientation that this chapter assumes is no restriction for them. The theorem with @prop:ggb-genus-chi says that $\chi(S)$ takes only the values $2, 0, -2, -4, \dots$, and that this one number decides the shape of $S$ up to diffeomorphism.

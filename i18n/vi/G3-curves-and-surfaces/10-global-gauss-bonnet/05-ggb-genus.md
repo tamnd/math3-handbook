@@ -1,7 +1,7 @@
 ---
 title: Giống và sự phân loại các mặt
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/05-ggb-genus.md
-source_hash: "4f9215f4"
+source_hash: "5927bdc6"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Các phép đếm trên các mặt voxel trong @sec:ggb-discrete cho thấy cùn
 Có phải mọi mặt compact là một mặt cầu có gắn quai? Đúng vậy, và khẳng định này là **định lý phân loại mặt compact**. Nó được tìm ra vào thế kỷ mười chín, bởi Möbius [@mobius1863] cùng những người khác, và các chứng minh đầy đủ đầu tiên của nó dùng các phép tam giác phân của Radó. Ta phát biểu nó, và chứng minh nằm trong Cuốn G5.
 
 ::: theorem thm:ggb-classification (Phân loại các mặt compact)
-Mọi mặt compact liên thông trong $\mathbb{R}^3$ có một giống $g \ge 0$. Hai mặt compact liên thông trong $\mathbb{R}^3$ vi phôi với nhau khi và chỉ khi chúng có cùng giống, và do đó khi và chỉ khi chúng có cùng đặc trưng Euler.
+Mọi mặt compact liên thông trong $\mathbb{R}^3$ có một giống $g \ge 0$. Hai mặt compact liên thông trong $\mathbb{R}^3$ vi phôi với nhau khi và chỉ khi chúng có cùng giống, hay tương đương, cùng đặc trưng Euler.
 :::
 
 Một mặt compact trong $\mathbb{R}^3$ là định hướng được [@samelson1969], nên định hướng mà chương này giả thiết không phải là một hạn chế đối với chúng. Định lý cùng với @prop:ggb-genus-chi nói rằng $\chi(S)$ chỉ nhận các giá trị $2, 0, -2, -4, \dots$, và rằng một số này quyết định hình dạng của $S$ sai khác một vi phôi.
