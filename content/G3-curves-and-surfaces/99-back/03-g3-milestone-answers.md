@@ -1,0 +1,35 @@
+---
+title: Answers to the milestone check
+---
+
+These are the answers to @sec:g3-milestone-check. After each answer, the brackets name the sections to read again. Another correct proof is also right. Signs of normal and principal curvatures depend on the choice of the unit normal, so an answer with the opposite sign is also right if it says which normal it uses.
+
+## Curves
+
+1. Here $\boldsymbol{\gamma}'(1) = (1, 2, 3)$, $\boldsymbol{\gamma}''(1) = (0, 2, 6)$ and $\boldsymbol{\gamma}'''(1) = (0, 0, 6)$. Then $\boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' = (6, -6, 2)$, with the length $\sqrt{76} = 2\sqrt{19}$, and $\lVert\boldsymbol{\gamma}'\rVert = \sqrt{14}$. So $\kappa = 2\sqrt{19}/14^{3/2} \approx 0.166$. The determinant of the three derivatives is $(6, -6, 2) \cdot (0, 0, 6) = 12$, so $\tau = 12/76 = 3/19$. (@sec:scv-any-parameter.)
+2. With $x = 3\cos t$ and $y = \sin t$ we get $x'y'' - y'x'' = 3$ and $x'^2 + y'^2 = 9\sin^2 t + \cos^2 t$. So $\kappa_s = 3/(9\sin^2 t + \cos^2 t)^{3/2}$. The largest value is $3$, at $(\pm 3, 0)$, and the smallest is $1/9$, at $(0, \pm 1)$. These four points are the vertices, as the four vertex theorem needs. The integral is $2\pi$, by the theorem of turning tangents, because the ellipse is simple and runs counterclockwise. (@sec:gpc-signed, @sec:gpc-turning-tangents, @sec:gpc-four-vertex.)
+3. No. The isoperimetric inequality $L^2 \ge 4\pi A$ would give $36 \ge 12\pi \approx 37.7$, which is false. (@sec:gpc-isoperimetric.)
+
+## Surfaces and their forms
+
+4. Here $\mathbf{x}_u = (-v\sin u, v\cos u, 1)$ and $\mathbf{x}_v = (\cos u, \sin u, 0)$. So $E = 1 + v^2$, $F = 0$ and $G = 1$. The area is $\int_0^{2\pi}\int_0^1 \sqrt{1 + v^2}\,dv\,du = \pi\bigl(\sqrt2 + \ln(1 + \sqrt2)\bigr) \approx 7.21$. (@sec:ffm-definition, @sec:ffm-area.)
+5. At the origin the gradient of $xy$ is $0$, so $E = G = 1$, $F = 0$, and the second fundamental form is the Hessian: $e = 0$, $f = 1$, $g = 0$ for the upward normal. The shape operator has the matrix $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$. Its eigenvalues are the principal curvatures $1$ and $-1$, in the directions $(1, 1)/\sqrt2$ and $(1, -1)/\sqrt2$. So $K = -1$ and $H = 0$. The normal curvature $\cos^2\theta\,\kappa_1 + \sin^2\theta\,\kappa_2$ is $0$ in the directions $(1, 0)$ and $(0, 1)$, along the two lines that lie in the surface. (@sec:gmap-shape-operator, @sec:gmap-principal, @sec:gcv-graphs.)
+6. With $A = 2$ and $R = 1$ in @eq:gcv-torus, $K = \cos v/(2 + \cos v)$. It is positive on the outer half $\cos v > 0$, negative on the inner half $\cos v < 0$, and $0$ on the top and bottom circles $v = \pm\pi/2$. The function $c \mapsto c/(2 + c)$ increases, so the largest value is $1/3$, on the outer equator, and the smallest is $-1$, on the inner equator. On the outer equator the principal curvatures are $1$, along the meridian circle of radius $1$, and $1/3$, along the parallel of radius $3$. Their product is $K = 1/3$. (@sec:gcv-definitions, @sec:gcv-revolution.)
+
+## Intrinsic geometry
+
+7. Since $E = 1$ and $F = 0$, @thm:egr-orthogonal gives $K = -(\sqrt G)_{uu}/\sqrt G = -\cosh u/\cosh u = -1$. A piece of the plane has $K = 0$, and an isometry keeps $K$ by the Theorema Egregium, so no piece of this surface is isometric to a piece of the plane. By the theorem of Minding, it is locally isometric to the pseudosphere and to $\mathbb{H}$. (@sec:egr-theorem, @sec:ccs-minding.)
+8. On the unit sphere a parallel at the latitude $\phi$ has the radius $r = \cos\phi$. Clairaut's relation says that $r\cos\theta$ is constant along the geodesic, where $\theta$ is the angle with the parallel. At the start $r = 1$ and $\theta = 30^\circ$, so the constant is $\cos 30^\circ$. At the highest point the geodesic is tangent to a parallel, so $\theta = 0$ and $\cos\phi = \cos 30^\circ$. The highest latitude is $30^\circ$. The geodesic is a great circle whose plane makes the angle $30^\circ$ with the plane of the equator, and that circle also reaches the latitude $30^\circ$. (Section 8.4.)
+9. The geodesic circle of radius $\rho$ about the pole is the parallel at the polar angle $\rho$. So $C(\rho) = 2\pi\sin\rho$ and $A(\rho) = 2\pi(1 - \cos\rho)$. Since $\sin\rho = \rho - \rho^3/6 + O(\rho^5)$, we get $2\pi\rho - C(\rho) = \pi\rho^3/3 + O(\rho^5)$. So $3(2\pi\rho - C)/(\pi\rho^3) \to 1 = K$. In the same way $12(\pi\rho^2 - A)/(\pi\rho^4) \to 1$. (Section 8.7.)
+10. The sphere of radius $2$ has $K = 1/4$. The angle excess is $\pi/2 + 2\pi/3 - \pi = \pi/6$. By the local Gauss-Bonnet theorem, the excess equals $\iint K\,dA = A/4$, so the area is $2\pi/3$. (@sec:lgb-triangles.)
+
+## Special surfaces
+
+11. Here $\mathbf{x}_u = (-\cosh v\sin u, \cosh v\cos u, 0)$ and $\mathbf{x}_v = (\sinh v\cos u, \sinh v\sin u, 1)$. So $E = G = \cosh^2 v$ and $F = 0$. The cross product is $\cosh v\,(\cos u, \sin u, -\sinh v)$, so $N = (\cos u, \sin u, -\sinh v)/\cosh v$. Then $e = -1$, $f = 0$ and $g = 1$. So $H = (eG + gE)/(2EG) = 0$ and $K = -1/\cosh^4 v$. The total curvature is $\int_0^{2\pi}\int_{-\infty}^{\infty} -\cosh^{-2} v\,dv\,du = -4\pi$. The third component of $N$ is $-\tanh v$, which takes each value in $(-1, 1)$ once. So the Gauss map covers the sphere minus the two poles once, and its area $4\pi$ is the absolute value of the total curvature. (@sec:msf-examples, @sec:msf-gauss-map.)
+12. On the $v$-axis the arc length is $dv/v$, so the length is $\int_1^2 dv/v = \ln 2$. A geodesic triangle in $\mathbb{H}$ has the area $\pi$ minus its angle sum, because $K = -1$. The area is $\pi - (\pi/2 + \pi/4 + \pi/6) = \pi/12$. (@sec:ccs-hyperbolic-plane, @sec:lgb-triangles.)
+
+## The milestone
+
+13. The ellipsoid is diffeomorphic to the sphere, so $\chi = 2$, and the Gauss-Bonnet theorem gives $\iint K\,dA = 4\pi$. A surface diffeomorphic to the torus has $\chi = 0$, so $\iint_S K\,dA = 0$. At a point of $S$ farthest from the origin, $K > 0$, by @thm:gcv-compact-elliptic. If $K \ge 0$ everywhere, the integral would be positive, since $K$ is continuous and positive near that point. So $K < 0$ somewhere. (@sec:ggb-theorem, @sec:gcv-compact.)
+14. Count the pairs of a vertex and a triangle at it: $3F = 6V$, so $F = 2V$. Each edge lies in two triangles, so $2E = 3F$ and $E = 3V$. So $\chi = V - E + F = 0$. The surface is a torus, of genus $1$, and $\iint_S K\,dA = 0$. The seven-vertex torus of @sec:ggb-triangulations is an example. With five triangles at each vertex, $F = 5V/3$ and $E = 5V/2$, so $\chi = V/6 > 0$. A compact connected oriented surface with $\chi > 0$ is a sphere, so $\chi = 2$, $V = 12$ and $\iint_S K\,dA = 4\pi$. The icosahedron is an example. (@sec:ggb-euler-characteristic, @sec:ggb-genus.)
+15. Genus $2$ gives $\chi = 2 - 2g = -2$, so $\iint_S K\,dA = -4\pi$. By the Poincaré-Hopf theorem the indices of the zeros of a vector field add up to $\chi = -2$. A field with no zeros would give the sum $0$, so every vector field on $S$ has a zero. If each zero has the index $-1$, there are exactly $2$ zeros. By the discrete Gauss-Bonnet theorem, the angle defects of the mesh add up to $2\pi\chi = -4\pi$. (@sec:ggb-genus, @sec:ggb-poincare-hopf, @sec:ggb-discrete.)
