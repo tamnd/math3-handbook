@@ -1,0 +1,9 @@
+title: "Độ cong Gauss và độ cong trung bình"
+budget: 28
+concepts: [gauss-curvature, mean-curvature, total-gauss-curvature, parallel-surface, steiner-formula, angle-defect, discrete-mean-curvature]
+figures: [g3-gcv-opening, g3-gcv-three-shapes, g3-gcv-graph, g3-gcv-revolution-profiles, g3-gcv-torus, g3-gcv-area-ratio, g3-gcv-compact, g3-gcv-parallel, g3-gcv-angle-defect, g3-gcv-convergence]
+sources: [gauss1827, steiner1840, meyer2003, docarmo2016, pressley2010, mathlib2026]
+source: content/G3-curves-and-surfaces/06-gauss-curvature/chapter.yaml
+source_hash: "118615c6"
+translator: agent
+reviewed_by: ""
