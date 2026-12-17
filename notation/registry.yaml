@@ -1209,6 +1209,9 @@ symbols:
     meaning: the derivative of a function, as f'(a) at the point a; f'' is the second derivative
     concept: derivative
     volume: N1
+    local:
+      - scope: A5/04-separability-normality
+        meaning: the formal derivative of a polynomial f over a field
   - latex: ".'_{.}"
     meaning: a one-sided derivative, as f'_{+}(a) from the right and f'_{-}(a) from the left
     concept: derivative
@@ -3855,6 +3858,11 @@ symbols:
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
+    volume: A5
+  # A5 Galois Theory, Chapter 4
+  - latex: '[. : .]_{s}'
+    meaning: the separable degree of a finite extension L/K, the number of its K-embeddings into a large field
+    concept: separable-degree
     volume: A5
   # G4 Manifolds, Chapter 1
   - latex: '\mathbb{H}^{.}'

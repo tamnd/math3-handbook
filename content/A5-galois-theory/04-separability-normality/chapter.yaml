@@ -1,0 +1,5 @@
+title: Separability and normality
+budget: 28
+concepts: [formal-derivative, multiple-root, separable-polynomial, inseparable-polynomial, separable-element, separable-extension, perfect-field, normal-extension, normal-closure-field, separable-degree, primitive-element, primitive-element-theorem]
+figures: [a5-sepn-opening, a5-sepn-gcd, a5-sepn-inseparable, a5-sepn-normal, a5-sepn-not-transitive, a5-sepn-embeddings, a5-sepn-primitive, a5-sepn-primitive-lattice]
+sources: [galois1846, steinitz1910, artin1944, dummitfoote2004, mathlib2026]

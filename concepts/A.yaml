@@ -3756,3 +3756,108 @@
   home: A6/01-modules-over-rings/07-lmod-free
   prerequisites: [free-module, basis]
   mathlib: InvariantBasisNumber
+# A5 Galois Theory, Chapter 4: Separability and normality.
+- id: formal-derivative
+  term:
+    en: formal derivative
+    vi: đạo hàm hình thức
+  forms:
+    en: [formal derivatives]
+  home: A5/04-separability-normality/01-sepn-derivative
+  prerequisites: [field, derivative]
+  mathlib: Polynomial.derivative
+- id: multiple-root
+  term:
+    en: multiple root
+    vi: nghiệm bội
+  forms:
+    en: [multiple roots, repeated root, repeated roots]
+  home: A5/04-separability-normality/01-sepn-derivative
+  prerequisites: [root-multiplicity, field-extension]
+  mathlib: Polynomial.rootMultiplicity
+- id: separable-polynomial
+  term:
+    en: separable polynomial
+    vi: đa thức tách được
+  forms:
+    en: [separable polynomials]
+  home: A5/04-separability-normality/02-sepn-separable
+  prerequisites: [multiple-root, splitting-field, formal-derivative]
+  mathlib: Polynomial.Separable
+- id: inseparable-polynomial
+  term:
+    en: inseparable polynomial
+    vi: đa thức không tách được
+  forms:
+    en: [inseparable polynomials]
+  home: A5/04-separability-normality/02-sepn-separable
+  prerequisites: [separable-polynomial]
+- id: separable-element
+  term:
+    en: separable element
+    vi: phần tử tách được
+  forms:
+    en: [separable elements]
+  home: A5/04-separability-normality/02-sepn-separable
+  prerequisites: [separable-polynomial, element-minimal-polynomial]
+  mathlib: IsSeparable
+- id: separable-extension
+  term:
+    en: separable extension
+    vi: mở rộng tách được
+  forms:
+    en: [separable extensions]
+  home: A5/04-separability-normality/02-sepn-separable
+  prerequisites: [separable-element, algebraic-extension]
+  mathlib: Algebra.IsSeparable
+- id: perfect-field
+  term:
+    en: perfect field
+    vi: trường hoàn chỉnh
+  forms:
+    en: [perfect fields]
+  home: A5/04-separability-normality/03-sepn-perfect
+  prerequisites: [separable-polynomial, irreducible-polynomial, frobenius-map]
+  mathlib: PerfectField
+- id: normal-extension
+  term:
+    en: normal extension
+    vi: mở rộng chuẩn tắc
+  forms:
+    en: [normal extensions]
+  home: A5/04-separability-normality/04-sepn-normal
+  prerequisites: [algebraic-extension, split-polynomial, irreducible-polynomial]
+  mathlib: Normal
+- id: normal-closure-field
+  term:
+    en: normal closure of an extension
+    vi: bao đóng chuẩn tắc của một mở rộng
+  forms:
+    en: [normal closures of extensions]
+  home: A5/04-separability-normality/04-sepn-normal
+  prerequisites: [normal-extension, splitting-field]
+  mathlib: IntermediateField.normalClosure
+- id: separable-degree
+  term:
+    en: separable degree
+    vi: bậc tách được
+  forms:
+    en: [separable degrees]
+  home: A5/04-separability-normality/05-sepn-embeddings
+  prerequisites: [separable-extension, extension-degree]
+  mathlib: Field.finSepDegree
+- id: primitive-element
+  term:
+    en: primitive element
+    vi: phần tử nguyên thủy
+  forms:
+    en: [primitive elements]
+  home: A5/04-separability-normality/06-sepn-primitive
+  prerequisites: [simple-extension]
+- id: primitive-element-theorem
+  term:
+    en: primitive element theorem
+    vi: định lý phần tử nguyên thủy
+  home: A5/04-separability-normality/06-sepn-primitive
+  prerequisites: [primitive-element, separable-extension]
+  mathlib: Field.exists_primitive_element

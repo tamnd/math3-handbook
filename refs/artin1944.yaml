@@ -1,0 +1,10 @@
+key: artin1944
+type: book
+authors: [Emil Artin]
+title: Galois Theory
+publisher: University of Notre Dame
+series: Notre Dame Mathematical Lectures 2
+edition: 2
+year: 1944
+open: false
+note: Edited by Arthur N. Milgram. Galois theory built on linear algebra, with the theorem of Dedekind on characters, the fixed field of a group of automorphisms, and a proof of the primitive element theorem by counting intermediate fields.
