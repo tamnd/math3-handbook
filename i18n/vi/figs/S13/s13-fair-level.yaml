@@ -1,0 +1,6 @@
+# The labels of figs/S13/s13-fair-level.py in Vietnamese.
+'win': 'tiền thắng'
+'$\text{price } 3$': '$\text{giá } 3$'
+'(a) price 3: gains 3, losses 7': '(a) giá 3: lời 3, lỗ 7'
+'$\text{price } 2$': '$\text{giá } 2$'
+'(b) price 2: gains 4, losses 4': '(b) giá 2: lời 4, lỗ 4'

@@ -1,0 +1,9 @@
+title: "Trò chơi công bằng và trò chơi không công bằng"
+budget: 24
+concepts: [fair-game, expected-value, fair-price, streak]
+figures: [s13-fair-opening, s13-fair-spin-sums, s13-fair-mean, s13-fair-level, s13-fair-streaks]
+sources: [huygens1657, oconnor1996p, freedman2007, grinstead1997]
+source: content/S13-data-and-chance/10-fair-games/chapter.yaml
+source_hash: "976d677d"
+translator: agent
+reviewed_by: ""
