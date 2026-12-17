@@ -1,0 +1,5 @@
+title: Isometries of space and the finite rotation groups
+budget: 28
+concepts: [axis-of-rotation, screw-motion, rotary-reflection, point-reflection, regular-polyhedron, platonic-solid, schlafli-symbol, dual-polyhedron, tetrahedral-group, octahedral-group, icosahedral-group, pole-of-rotation]
+figures: [g2-isp-opening, g2-isp-screw, g2-isp-two-reflections, g2-isp-schlafli, g2-isp-duals, g2-isp-tetrahedron-axes, g2-isp-cube-diagonals, g2-isp-poles]
+sources: [euler1776, rodrigues1840, chasles1830, euler1758, schlafli1901, klein1884, coxeter1973, armstrong1988, mathlib2026]
