@@ -2162,7 +2162,7 @@
 - id: screw-motion
   term:
     en: screw motion
-    vi: phép chuyển động xoắn
+    vi: phép xoắn vít
   forms:
     en: [screw motions, screw displacement]
     vi: []
@@ -2252,7 +2252,7 @@
 - id: icosahedral-group
   term:
     en: icosahedral group
-    vi: nhóm nhị thập diện
+    vi: nhóm hai mươi mặt
   forms:
     en: [icosahedral groups]
     vi: []

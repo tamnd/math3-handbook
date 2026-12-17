@@ -68,7 +68,7 @@ Thêm một phép thử vào `examples/G2/isom` để kiểm tra rằng @alg:ipl
 :::
 
 ::: exercise exr:ipl-chasles-motion {level=4 source=chasles1830}
-Chasles phát biểu định lý của ông cho không gian. Cho $f(x) = Ax + b$ là một phép đẳng cự của $\mathbb{R}^3$ với $\det A = 1$. Chứng tỏ rằng $f$ là một phép tịnh tiến hoặc một chuyển động đinh vít: một phép quay quanh một đường thẳng, theo sau là một phép tịnh tiến dọc theo cùng đường thẳng đó.
+Chasles phát biểu định lý của ông cho không gian. Cho $f(x) = Ax + b$ là một phép đẳng cự của $\mathbb{R}^3$ với $\det A = 1$. Chứng tỏ rằng $f$ là một phép tịnh tiến hoặc một phép xoắn vít: một phép quay quanh một đường thẳng, theo sau là một phép tịnh tiến dọc theo cùng đường thẳng đó.
 :::
 
 ::: exercise exr:ipl-bounded-orbit {level=4 source=weyl1952}
