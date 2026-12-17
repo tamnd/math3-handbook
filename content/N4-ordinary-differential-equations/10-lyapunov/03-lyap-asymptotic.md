@@ -62,11 +62,11 @@ With $V = x_1^2 + x_2^2$ we get $\dot V = -2 x_1^2 + 2 x_1^3 x_2 - 2 x_2^2$. In 
 Here the basin is known exactly. The second equation gives $x_2 = \xi_2 e^{-t}$. If $\xi_1 = 0$, then $x_1 = 0$ for all $t$. If $\xi_1 \ne 0$, then $u = 1/x_1$ solves the linear equation $u' = u - \xi_2 e^{-t}$, with the solution $u(t) = C e^t + \frac12 \xi_2 e^{-t}$, where $C = 1/\xi_1 - \frac12 \xi_2$. If $1 - \frac12 \xi_1 \xi_2 > 0$, then $u$ has no zero for $t \ge 0$ and $|u| \to \infty$, so $x_1 \to 0$. If $1 - \frac12 \xi_1 \xi_2 \le 0$, then $x_1$ does not tend to $0$, and it blows up in finite time unless $\xi_1 \xi_2 = 2$ (@exr:lyap-basin-exact). So $\mathcal{A}(\mathbf{0}) = \{ x_1 x_2 < 2 \}$, and the edge of the basin is the hyperbola $x_1 x_2 = 2$, which consists of two orbits.
 :::
 
+@fig:lyap-basin shows that the disk is a small part of the basin. A Lyapunov function gives a region that is certainly attracted, and it is often much smaller than the basin. Another $V$ gives another region, and the union of such regions is again in the basin.
+
 ::: figure fig:lyap-basin {fig=n4-lyap-basin width=0.8}
 The basin $x_1 x_2 < 2$ of the origin for @eq:lyap-basin-system (shaded), bounded by the two branches of the hyperbola $x_1 x_2 = 2$, which are orbits. The disk $V < c^*$ (accent) is the estimate from @prop:lyap-sublevel; $\dot V$ vanishes at the two marked points of its edge. Orbits from inside the basin tend to $\mathbf{0}$, and orbits from outside leave the picture.
 :::
-
-@fig:lyap-basin shows that the disk is a small part of the basin. A Lyapunov function gives a region that is certainly attracted, and it is often much smaller than the basin. Another $V$ gives another region, and the union of such regions is again in the basin.
 
 ## Basins by a program
 

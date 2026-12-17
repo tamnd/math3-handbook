@@ -34,14 +34,14 @@ $$ \dot V = 2 x_1 (-x_2 + x_1^3) + 2 x_2 (x_1 + x_2^3) = 2 (x_1^4 + x_2^4) , $$
 which is positive except at $\mathbf{0}$. So $\mathbf{0}$ is unstable. Compare @ex:lyap-cubic-pair, which has the same linearization, a center, and an asymptotically stable origin. Here $V$ increases along every solution other than $\mathbf{0}$, and @exr:lyap-cubic-blowup shows that the solutions even reach infinity in finite time.
 :::
 
-::: figure fig:lyap-chetaev {fig=n4-lyap-chetaev width=1.0}
-The inverted pendulum $u' = v$, $v' = \sin u$ with $V = uv$. The region $G$ (shaded) consists of the points of the first and third quadrants inside the dashed circle of radius $1.2$, where $V > 0$. There $\dot V = v^2 + u \sin u > 0$. Orbits that start in $G$ near the origin leave the circle, and orbits from the other two quadrants enter $G$ or pass by.
-:::
-
 ::: example ex:lyap-inverted-pendulum (The inverted pendulum)
 Measure the angle $u$ of the pendulum from the upright position, and let $v = u'$. Since $\sin(u + \pi) = -\sin u$, the pendulum equation becomes $u' = v$, $v' = \sin u$. The energy is useless here, since the upright position is a saddle point of the energy and not an extremum. Take $V = uv$ instead. Then
 $$ \dot V = v \cdot v + u \sin u = v^2 + u \sin u , $$
 which is positive for $0 < \lVert (u, v) \rVert < \pi$, since $u \sin u > 0$ for $0 < |u| < \pi$. Let $r = 1.2$ and $G = \{ (u, v) \in B_r : uv > 0 \}$. Every ball about $\mathbf{0}$ meets $G$, $V > 0$ and $\dot V > 0$ on $G$, and the boundary of $G$ in $B_r$ lies on the axes, where $V = 0$. By @thm:lyap-chetaev the upright position is unstable. @fig:lyap-chetaev shows the region. Here $V$ takes negative values near $\mathbf{0}$, in the second and fourth quadrants, so Lyapunov's simplest case does not apply. The region $G$ is what Chetaev added.
+:::
+
+::: figure fig:lyap-chetaev {fig=n4-lyap-chetaev width=1.0}
+The inverted pendulum $u' = v$, $v' = \sin u$ with $V = uv$. The region $G$ (shaded) consists of the points of the first and third quadrants inside the dashed circle of radius $1.2$, where $V > 0$. There $\dot V = v^2 + u \sin u > 0$. Orbits that start in $G$ near the origin leave the circle, and orbits from the other two quadrants enter $G$ or pass by.
 :::
 
 ::: pitfall pit:lyap-chetaev-boundary (The boundary condition)
@@ -50,7 +50,7 @@ Condition 3 of @thm:lyap-chetaev is needed. For the asymptotically stable system
 
 ## Searching for a Lyapunov function
 
-No general method finds a Lyapunov function. In practice we try candidates from three sources: an energy or a first integral of a nearby system, a quadratic form from the Lyapunov equation of the linearization (@cor:lyap-linearization), and a sum of terms with free coefficients chosen so that $\dot V$ has a sign, as in @ex:lyap-find-quadratic. Each candidate gives a region in the basin, and the regions can differ a lot.
+No general method finds a Lyapunov function. In practice we try candidates from three sources. The first is an energy or a first integral of a nearby system. The second is a quadratic form from the Lyapunov equation of the linearization (@cor:lyap-linearization). The third is a sum of terms with free coefficients, chosen so that $\dot V$ has a sign, as in @ex:lyap-find-quadratic. Each candidate gives a region in the basin, and the regions can differ much.
 
 For the damped pendulum $x_1' = x_2$, $x_2' = -\sin x_1 - \frac12 x_2$ we have three answers.
 

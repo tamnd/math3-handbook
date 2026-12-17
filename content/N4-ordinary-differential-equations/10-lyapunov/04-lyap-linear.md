@@ -92,7 +92,7 @@ For $n = 2$ or $n = 3$ this is a system of $4$ or $9$ equations, which [[gaussia
 ::: algorithm alg:lyap-solve (The Lyapunov equation as a linear system)
 1. input: a real $n \times n$ matrix $A$ and a symmetric $n \times n$ matrix $Q$
 2. number the unknown $p_{kj}$ as $kn + j$, for $k, j = 0$ to $n - 1$
-3. for each pair $(i, j)$, write the equation of entry $(i, j)$ as row $in + j$ of an $n^2 \times (n^2 + 1)$ matrix: add $a_{ki}$ in column $kn + j$ and $a_{kj}$ in column $in + k$ for each $k$, and put $-q_{ij}$ in the last column
+3. for each pair $(i, j)$, write the equation of entry $(i, j)$ as row $in + j$ of an $n^2 \times (n^2 + 1)$ matrix. For each $k$ add $a_{ki}$ in column $kn + j$ and $a_{kj}$ in column $in + k$, and put $-q_{ij}$ in the last column
 4. solve by Gaussian elimination with [[partial-pivoting|partial pivoting]]; if a pivot is smaller than $10^{-12}$ times the largest coefficient, report that the equation has no unique solution
 5. return $P$ with the entries $(p_{ij} + p_{ji})/2$
 6. test whether $P$ is positive definite by the [[cholesky-factorization|Cholesky factorization]] (@thm:cholesky): it exists with positive pivots exactly when $P$ is positive definite
@@ -117,7 +117,7 @@ for i := 0; i < n; i++ {
 }
 ```
 
-The tests check `Solve` against @ex:lyap-equation-2x2, against the pendulum of @ex:lyap-pendulum-quadratic, and against the $3 \times 3$ matrix with $-1$ on the diagonal and $2$ above it, where $P$ has the entries $\frac12, \frac12, \frac12; \frac12, \frac32, 2; \frac12, 2, \frac92$ and the residual is below $10^{-12}$. For the saddle $\operatorname{diag}(2, -1)$ they check that $P$ is not positive definite, and for the center with the eigenvalues $\pm i$ that the method reports a singular system. The method takes a number of operations of the order of $n^6$, which is fine for small $n$. For large $n$ there are methods of order $n^3$ that first bring $A$ to triangular form.
+The tests check `Solve` against @ex:lyap-equation-2x2 and against the pendulum of @ex:lyap-pendulum-quadratic. They also use the $3 \times 3$ matrix with $-1$ on the diagonal and $2$ above it, where $P$ has the entries $\frac12, \frac12, \frac12; \frac12, \frac32, 2; \frac12, 2, \frac92$ and the residual is below $10^{-12}$. For the saddle $\operatorname{diag}(2, -1)$ they check that $P$ is not positive definite, and for the center with the eigenvalues $\pm i$ that the method reports a singular system. The method takes of the order of $n^6$ operations, which is fine for small $n$. For large $n$ there are methods of order $n^3$ that first bring $A$ to triangular form.
 
 ::: check chk:lyap-linear
 1. Solve $A^{\mathsf T} P + PA = -I$ for $A = \operatorname{diag}(-1, -3)$.

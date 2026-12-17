@@ -56,16 +56,16 @@ Let $b > 0$, and take $x_1' = x_2$, $x_2' = -\sin x_1 - b x_2$ on $U = \{ \mathb
 The theorem also gives a region in the basin. For $c < 2$ the set $\Omega = \{ \mathbf{x} \in U : E(\mathbf{x}) \le c \}$ is compact, since $E \ge 2$ where $|x_1| = \pi$. It is positively invariant, since $E$ does not increase along solutions and a solution in $\Omega$ cannot reach the lines $|x_1| = \pi$. Its only invariant subset in $\{ x_2 = 0 \}$ is $\{ \mathbf{0} \}$. So every solution that starts in $U$ with $E < 2$ tends to $\mathbf{0}$. This is the region inside the two separatrices of the pendulum without friction.
 :::
 
-::: figure fig:lyap-lasalle {fig=n4-lyap-lasalle width=0.7}
-The system @eq:lyap-lasalle-system with $V = (x_1^2 + x_2^2 - 1)^2$ and $\dot V = -4 x_2^2 (1 - r^2)^2$. The set $\dot V = 0$ is the $x_1$ axis (dashed) together with the unit circle. Its largest invariant subset is the circle (accent) together with the origin. Orbits from inside and outside the circle tend to it, and they cross the $x_1$ axis without stopping there.
-:::
-
 ::: example ex:lyap-lasalle-circle (A solution can tend to a closed orbit)
 Take
 $$ x_1' = x_2 , \qquad x_2' = -x_1 + x_2 (1 - x_1^2 - x_2^2) , $$ {#eq:lyap-lasalle-system}
 and write $r^2 = x_1^2 + x_2^2$. Then $\frac{d}{dt} r^2 = 2 x_2^2 (1 - r^2)$. So the unit circle is an invariant set: on it the field is $(x_2, -x_1)$, and the solution $(\cos t, -\sin t)$ runs around it. For $V = (r^2 - 1)^2$ we get $\dot V = -4 x_2^2 (1 - r^2)^2 \le 0$ on all of $\mathbb{R}^2$. This $V$ is not a Lyapunov function at any equilibrium, and @thm:lyap-lasalle does not need one.
 
 Let $0 < c < 1$, and let $\Omega$ be the closed annulus $V \le c$, where $1 - \sqrt c \le r^2 \le 1 + \sqrt c$. It is compact, and positively invariant since $V$ does not increase along any solution. The set $E$ consists of the points of $\Omega$ on the $x_1$ axis and of the unit circle. At a point $(x_1, 0)$ with $x_1 \ne 0$ the field is $(0, -x_1)$, so the solution leaves the axis at once. Hence $M$ is the unit circle, and every solution that starts in $\Omega$ tends to it. Each point with $0 < r^2 < 2$ lies in such an annulus, and @exr:lyap-circle-outside treats the points with $r^2 \ge 2$. @fig:lyap-lasalle shows the orbits. Chapter 12 calls such a circle a limit cycle.
+:::
+
+::: figure fig:lyap-lasalle {fig=n4-lyap-lasalle width=0.7}
+The system @eq:lyap-lasalle-system with $V = (x_1^2 + x_2^2 - 1)^2$ and $\dot V = -4 x_2^2 (1 - r^2)^2$. The set $\dot V = 0$ is the $x_1$ axis (dashed) together with the unit circle. Its largest invariant subset is the circle (accent) together with the origin. Orbits from inside and outside the circle tend to it, and they cross the $x_1$ axis without stopping there.
 :::
 
 ::: pitfall pit:lyap-lasalle-set (The set $E$ is not the limit)

@@ -16,7 +16,7 @@ Joseph LaSalle published the invariance principle in 1960 [@lasalle1960]. He pro
 
 Chapter 11 draws the phase portraits of systems in the plane and uses the functions of this chapter to find where orbits go. Chapter 12 studies the limit points of @lem:lyap-limit-set in the plane, and it proves the theorem of Poincaré and Bendixson: a bounded orbit without equilibria in its limit set tends to a periodic orbit. The circle of @ex:lyap-lasalle-circle and the edge of the basin in @exr:lyap-compute are such orbits.
 
-N10 treats dynamical systems in general. Its theorem of Hartman and Grobman makes the linearization of Chapter 9 precise, and its stable manifolds describe the edges of basins, such as the $x_2$ axis in @ex:lyap-gradient-two-wells. C24 uses Lyapunov functions and LaSalle's principle to design feedback that makes an equilibrium stable, and its linear quadratic regulator solves a Riccati equation, a relative of the Lyapunov equation. P4 uses functions that decrease on average along a Markov chain, the criteria of Foster and Lyapunov, to prove that the chain returns to a finite set.
+N10 treats dynamical systems in general. Its theorem of Hartman and Grobman makes the linearization of Chapter 9 precise, and its stable manifolds describe the edges of basins, such as the $x_2$ axis in @ex:lyap-gradient-two-wells. C24 uses Lyapunov functions and LaSalle's principle to design feedback that makes an equilibrium stable, and its linear quadratic regulator solves a Riccati equation, a relative of the Lyapunov equation. P4 uses functions that decrease on average along a Markov chain, in the spirit of this chapter, to prove that the chain returns to a finite set.
 
 ## Other books
 

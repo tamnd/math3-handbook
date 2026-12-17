@@ -34,16 +34,16 @@ Let $\mathbf{x}' = -\nabla V(\mathbf{x})$ be a gradient system on $W$.
 
 The linearization at an equilibrium $\mathbf{p}$ is $A = -D^2 V(\mathbf{p})$, minus the [[hessian-matrix|Hessian]] of $V$. It is symmetric (@prop:hessian-symmetric), so its eigenvalues are real. Thus a gradient system has no spirals and no centers near an equilibrium where the Hessian is invertible. When the Hessian is positive definite, $\mathbf{p}$ is a strict local minimum (@thm:second-derivative-test-rn), and all eigenvalues of $A$ are negative.
 
-::: figure fig:lyap-gradient {fig=n4-lyap-gradient width=1.0}
-The gradient system of $V = x_1^4 - 2 x_1^2 + x_2^2$. The level curves of $V$ are drawn for $V = -0.75, -0.4, 0, 0.6, 1.6$, and the curve $V = 0$ is a figure eight through the saddle at $\mathbf{0}$. The orbits (accent) cross the level curves at right angles and run down to the minimum on their side. The $x_2$ axis separates the two basins.
-:::
-
 ::: example ex:lyap-gradient-two-wells (Two wells)
 Take $V = x_1^4 - 2 x_1^2 + x_2^2$ on $\mathbb{R}^2$. The gradient system is
 $$ x_1' = 4 x_1 - 4 x_1^3 , \qquad x_2' = -2 x_2 . $$
 The critical points are $\mathbf{0}$ and $(\pm 1, 0)$. At $(\pm 1, 0)$ the Hessian is $\operatorname{diag}(8, 2)$, so these points are strict minima with $V = -1$, and they are asymptotically stable. At $\mathbf{0}$ the Hessian is $\operatorname{diag}(-4, 2)$, and the linearization $\operatorname{diag}(4, -2)$ is a saddle.
 
 Here the two equations are not coupled, and we can find the basins exactly. The phase line of $x_1' = 4 x_1 (1 - x_1^2)$ (@thm:foe-phase-line) shows that $x_1(t) \to 1$ when $x_1(0) > 0$ and $x_1(t) \to -1$ when $x_1(0) < 0$. Also $x_2(t) = x_2(0) e^{-2t} \to 0$. So the basin of $(1, 0)$ is the half plane $x_1 > 0$, and the basin of $(-1, 0)$ is the half plane $x_1 < 0$. The solutions on the $x_2$ axis tend to the saddle. @fig:lyap-gradient shows the orbits.
+:::
+
+::: figure fig:lyap-gradient {fig=n4-lyap-gradient width=1.0}
+The gradient system of $V = x_1^4 - 2 x_1^2 + x_2^2$. The level curves of $V$ are drawn for $V = -0.75, -0.4, 0, 0.6, 1.6$, and the curve $V = 0$ is a figure eight through the saddle at $\mathbf{0}$. The orbits (accent) cross the level curves at right angles and run down to the minimum on their side. The $x_2$ axis separates the two basins.
 :::
 
 ## Hamiltonian systems
@@ -77,16 +77,16 @@ Suppose $\mathbf{p}$ were asymptotically stable, with every solution from $B_\et
 
 The proposition says more than the linearization. At an equilibrium the linearization is $A = J \, D^2 H(\mathbf{p})$. For $m = 1$ its trace is $0$, so its eigenvalues are $\pm \lambda$ with $\lambda$ real or purely imaginary. When the Hessian is definite they are purely imaginary, and the linearization does not decide (Section 10.1). The divergence of $J \nabla H$ is also $0$, so by @thm:dep-liouville every time-$t$ map has a derivative with the determinant $1$: the flow preserves area.
 
-::: figure fig:lyap-hamiltonian {fig=n4-lyap-hamiltonian width=1.0}
-The Hamiltonian system of $H = \frac12 x_2^2 + \frac14 x_1^4 - \frac12 x_1^2$. The orbits are the level curves $H = -0.2$ and $-0.1$ inside the two wells and $H = 0.15$ and $0.6$ around both. They run clockwise. The figure eight $H = 0$ (accent) consists of the saddle at $\mathbf{0}$ and two orbits that tend to it as $t \to \infty$ and as $t \to -\infty$.
-:::
-
 ::: example ex:lyap-double-well (A particle in a double well)
 Take $H = \frac12 x_2^2 + \frac14 x_1^4 - \frac12 x_1^2$. The Hamiltonian system is
 $$ x_1' = x_2 , \qquad x_2' = x_1 - x_1^3 . $$
 It describes a particle in the potential $\frac14 x_1^4 - \frac12 x_1^2$, which has two wells at $x_1 = \pm 1$. The equilibria are $\mathbf{0}$ and $(\pm 1, 0)$. At $(\pm 1, 0)$ the Hessian of $H$ is $\operatorname{diag}(2, 1)$, so these points are strict minima with $H = -\frac14$. By @prop:lyap-hamiltonian they are stable and not asymptotically stable. Their linearizations have the eigenvalues $\pm i\sqrt2$.
 
 At $\mathbf{0}$ the linearization is $x_1' = x_2$, $x_2' = x_1$, with the eigenvalues $\pm 1$, so $\mathbf{0}$ is unstable. Each orbit lies in a level set of $H$. For $-\frac14 < c < 0$ the level set $H = c$ consists of two closed curves, one in each well, and for $c > 0$ it is one closed curve around both wells. The field does not vanish on these curves, so each of them is a periodic orbit. @fig:lyap-hamiltonian shows them. Compare @fig:lyap-gradient: the gradient system of the same kind of function has its orbits across the level curves, and the Hamiltonian system has them along the curves.
+:::
+
+::: figure fig:lyap-hamiltonian {fig=n4-lyap-hamiltonian width=1.0}
+The Hamiltonian system of $H = \frac12 x_2^2 + \frac14 x_1^4 - \frac12 x_1^2$. The orbits are the level curves $H = -0.2$ and $-0.1$ inside the two wells and $H = 0.15$ and $0.6$ around both. They run clockwise. The figure eight $H = 0$ (accent) consists of the saddle at $\mathbf{0}$ and two orbits that tend to it as $t \to \infty$ and as $t \to -\infty$.
 :::
 
 Friction turns a Hamiltonian system into a system with a decreasing $H$. For the damped pendulum of @ex:lyap-damped-pendulum, $\dot H = -b x_2^2$, and the stable equilibrium becomes asymptotically stable.

@@ -53,7 +53,7 @@ Let $\boldsymbol{\xi} \in B_\delta$, and let $\mathbf{x}(t) = \varphi_t(\boldsym
 So the solution stays in the compact set $\overline{B}_\varepsilon \subseteq W$ for $t \ge 0$. By @thm:exu-blowup, applied to the compact sets $[0, T] \times \overline{B}_\varepsilon$, it exists for all $t \ge 0$. Together with the claim, this is @eq:lyap-stable.
 :::
 
-The proof finds $\delta$ from $V$ alone. So a Lyapunov function gives explicit bounds: a solution that starts where $V < m$ stays in $B_\varepsilon$.
+The proof finds $\delta$ from $V$ only. So a Lyapunov function gives explicit bounds: a solution that starts where $V < m$ stays in $B_\varepsilon$.
 
 ## Examples
 
@@ -74,7 +74,7 @@ So $V$ is a Lyapunov function on $U = \mathbb{R}^2$, and $\mathbf{0}$ is stable.
 For a mechanical system the energy is the first candidate. For other systems a quadratic form with unknown coefficients, as in @ex:lyap-find-quadratic, is the next. Section 10.4 shows that a quadratic form always works near an equilibrium whose linearization has all eigenvalues in the left half plane. There is no general method beyond that, and finding a Lyapunov function is often the hard part of a proof.
 
 ::: pitfall pit:lyap-not-definite (A function that is not positive)
-The condition $\dot V \le 0$ alone proves nothing. For the saddle $x_1' = -x_1$, $x_2' = x_2$, the function $V = x_1^2$ has $\dot V = -2 x_1^2 \le 0$, but the origin is unstable. The function fails condition 1, since $V(0, x_2) = 0$ for every $x_2$. Check both conditions of @def:lyap-function, each on a whole neighbourhood of $\mathbf{p}$, and not only on the axes.
+The condition $\dot V \le 0$ by itself proves nothing. For the saddle $x_1' = -x_1$, $x_2' = x_2$, the function $V = x_1^2$ has $\dot V = -2 x_1^2 \le 0$, but the origin is unstable. The function fails condition 1, since $V(0, x_2) = 0$ for every $x_2$. Check both conditions of @def:lyap-function, each on a whole neighbourhood of $\mathbf{p}$, and not only on the axes.
 :::
 
 ::: check chk:lyap-functions
