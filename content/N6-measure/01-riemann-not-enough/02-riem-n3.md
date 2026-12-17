@@ -43,7 +43,7 @@ for q := 2; q <= qmax; q++ {
 return rs
 ```
 
-The test of the package checks that $Q = 8$ gives $23$ rationals with no repeats, and that the cover of the proof, computed by `Cover`, has total length below $\varepsilon / 2$ and puts each $r_n$ inside its interval.
+The test of the package checks that $Q = 8$ gives $23$ rationals with no repeats. It also checks that the cover of the proof, computed by `Cover`, has total length below $\varepsilon / 2$ and puts each $r_n$ inside its interval.
 
 The opposite holds for intervals: an interval $[a, b]$ with $a < b$ does not have measure zero, since every cover of $[a, b]$ by open intervals has total length at least $b - a$ (@thm:leb-interval-not-null). Together with the proposition this gives a new proof that $[0, 1]$ is not countable (@ex:card-reals-uncountable). It also shows that measure zero is a statement about size and not about counting: the [[cantor-set|Cantor set]] is uncountable and has measure zero (@ex:leb-cantor-null).
 
@@ -55,7 +55,7 @@ The criterion also suggests a cure. If the value of a function on a set of measu
 
 ## The integral of Riesz
 
-N3 then built an integral in which this happens. A step function $\varphi$ has the integral $\sum_i c_i (x_i - x_{i-1})$ (@def:leb-step-function). An upper function is a limit almost everywhere of an increasing sequence of step functions with bounded integrals, and a function is [[lebesgue-integrable|Lebesgue integrable]] if it is the difference of two upper functions, with the difference of their integrals as its integral (@def:leb-integrable, @def:leb-integral). For a Riemann integrable function the new integral agrees with the old one (@thm:leb-riemann-agree).
+N3 then built an integral in which this happens. A step function $\varphi$ has the integral $\sum_i c_i (x_i - x_{i-1})$ (@def:leb-step-function). An upper function is a limit almost everywhere of an increasing sequence of step functions with bounded integrals, A function is [[lebesgue-integrable|Lebesgue integrable]] if it is the difference of two upper functions, with the difference of their integrals as its integral (@def:leb-integrable, @def:leb-integral). For a Riemann integrable function the new integral agrees with the old one (@thm:leb-riemann-agree).
 
 With this integral all three examples of @sec:riem-limits are repaired. The Dirichlet function is $0$ [[almost-everywhere|almost everywhere]], so it is integrable with integral $0$. The indicator $\mathbf 1_S$ is $1 - u$ for the upper function $u = \lim (1 - \varphi_k)$, so it is integrable with integral $1 - \frac12 = \frac12$. N3 also stated three theorems that this volume proves: monotone convergence (@thm:leb-monotone-convergence), dominated convergence (@thm:leb-dominated-convergence) and the completeness of $L^1$ (@thm:leb-l1-complete). Chapter 6 proves the first two and Chapter 8 the third.
 

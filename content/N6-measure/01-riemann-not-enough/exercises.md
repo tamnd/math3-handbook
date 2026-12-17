@@ -56,7 +56,7 @@ In Lean with Mathlib, `volume` is Lebesgue measure on `ℝ`. Prove:
 :::
 
 ::: exercise exr:riem-vitali-weaker {level=3}
-Prove @thm:riem-vitali with L1 replaced by the weaker demand $0 < m([0, 1)) < \infty$. Then show that L2 and L3 alone, with $m([0,1)) = 1$, already force $m(I) = |I|$ for intervals with rational ends.
+Prove @thm:riem-vitali with L1 replaced by the weaker demand $0 < m([0, 1)) < \infty$. Then show that L2 and L3, with $m([0,1)) = 1$, already force $m(I) = |I|$ for intervals with rational ends.
 :::
 
 ::: exercise exr:riem-not-complete-direct {level=3}

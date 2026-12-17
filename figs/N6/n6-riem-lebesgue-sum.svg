@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.22pt" height="156.06pt" viewBox="0 0 358.22 156.06">
-<!-- figure n6-riem-lebesgue-sum from figs/N6/n6-riem-lebesgue-sum.py, function lebesgue_sum; no label -->
-<metadata id="m3-figure">{"name": "n6-riem-lebesgue-sum", "source": "figs/N6/n6-riem-lebesgue-sum.py", "function": "lebesgue_sum", "labels": [], "sha256": "844a9d4238d0f8c7df0a481e103eefc04948e797bb1169f1c2d3de63152b0f07", "alt": "Two panels with the same wavy graph above [0, 1]. Left: grey bars of many widths, each bar as high as the level just below the graph; the bars between the levels 0.6 and 0.7 are dark, and their bases are marked on the axis. Right: the same area as horizontal slabs of height 0.1 stacked under the graph; one slab at the height 0.6 to 0.7 is dark."}</metadata>
+<!-- figure n6-riem-lebesgue-sum from figs/N6/n6-riem-lebesgue-sum.py, function lebesgue_sum; fig:riem-lebesgue-sum -->
+<metadata id="m3-figure">{"name": "n6-riem-lebesgue-sum", "source": "figs/N6/n6-riem-lebesgue-sum.py", "function": "lebesgue_sum", "labels": ["fig:riem-lebesgue-sum"], "sha256": "844a9d4238d0f8c7df0a481e103eefc04948e797bb1169f1c2d3de63152b0f07", "alt": "Two panels with the same wavy graph above [0, 1]. Left: grey bars of many widths, each bar as high as the level just below the graph; the bars between the levels 0.6 and 0.7 are dark, and their bases are marked on the axis. Right: the same area as horizontal slabs of height 0.1 stacked under the graph; one slab at the height 0.6 to 0.7 is dark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

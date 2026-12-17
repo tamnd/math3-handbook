@@ -32,7 +32,7 @@ If every value of $\varphi$ is one of the levels, the lower Lebesgue sum equals 
 :::
 
 ::: proof
-Let $a = x_0 < \dots < x_n = b$ be a partition with $\varphi = c_i$ on $(x_{i-1}, x_i)$. The set $E_k$ is the union of the open pieces $(x_{i-1}, x_i)$ with $y_{k-1} \le c_i < y_k$ and of some of the points $x_i$, so it is a finite union of intervals, and $|E_k| = \sum_{i \in I_k} (x_i - x_{i-1})$, where $I_k$ is the set of the $i$ with $y_{k-1} \le c_i < y_k$. Each $i$ lies in exactly one $I_k$. Hence
+Let $a = x_0 < \dots < x_n = b$ be a partition with $\varphi = c_i$ on $(x_{i-1}, x_i)$. The set $E_k$ is the union of the open pieces $(x_{i-1}, x_i)$ with $y_{k-1} \le c_i < y_k$ and of some of the points $x_i$, so it is a finite union of intervals. Let $I_k$ be the set of the $i$ with $y_{k-1} \le c_i < y_k$; then $|E_k| = \sum_{i \in I_k} (x_i - x_{i-1})$. Each $i$ lies in exactly one $I_k$. Hence
 $$ \sum_{k} y_{k-1} |E_k| = \sum_{k} \sum_{i \in I_k} y_{k-1} (x_i - x_{i-1}) \le \sum_{k} \sum_{i \in I_k} c_i (x_i - x_{i-1}) = \sum_{i=1}^{n} c_i (x_i - x_{i-1}) = \int_a^b \varphi , $$
 and in the same way with $y_k > c_i$ for the upper bound. If each $c_i$ is a level, then $c_i = y_{k-1}$ for $i \in I_k$, and the inequality on the left is an equality.
 :::

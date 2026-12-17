@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Riemann's integral appeared in 1867, in his thesis on trigonometric series [@riemann1867]. Its limits showed up within a few years. Henry Smith built in 1875 a nowhere dense set of positive length [@smith1875], the fat Cantor set of @fig:riem-volterra, and Vito Volterra used such a set in 1881 for a function with a bounded derivative that is not Riemann integrable [@volterra1881]. Thomas Hawkins traces how these examples, the theory of trigonometric series and the study of content led to measure [@hawkins1970].
+Riemann's integral appeared in 1867, in his thesis on trigonometric series [@riemann1867]. Its limits showed up within a few years. Henry Smith built in 1875 a nowhere dense set of positive length [@smith1875], the fat Cantor set of @fig:riem-volterra. Vito Volterra used such a set in 1881 for a function with a bounded derivative that is not Riemann integrable [@volterra1881]. Thomas Hawkins traces how these examples, the theory of trigonometric series and the study of content led to measure [@hawkins1970].
 
 Henri Lebesgue defined his measure and his integral in his thesis of 1902 [@lebesgue1902]. He stated the problem of measure in the form of @exr:riem-lebesgue-problem and solved it for the measurable sets, leaving open whether every set is measurable. His lectures of 1904 explain the integral by slices of the range, as in @fig:riem-opening, and give the solution to Volterra's problem [@lebesgue1904]. Giuseppe Vitali answered the open question in 1905 with the set of @sec:riem-vitali [@vitali1905].
 

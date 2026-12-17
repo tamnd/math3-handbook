@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.73pt" height="149.78pt" viewBox="0 0 337.73 149.78">
-<!-- figure n6-riem-free-group from figs/N6/n6-riem-free-group.py, function free_group; no label -->
-<metadata id="m3-figure">{"name": "n6-riem-free-group", "source": "figs/N6/n6-riem-free-group.py", "function": "free_group", "labels": [], "sha256": "bb905a30c7f08f9b14d52ea737b5ac9abc5a56067bdd0ccdb15c115bb54d92f8", "alt": "Two copies of a tree drawn in a cross shape, branching four ways and halving at each level. Left: the four arms are in four colours, the pieces W(a), W(a inverse), W(b), W(b inverse), around the centre e. Right: the right arm W(a) keeps its colour and everything else, the centre and the other three arms, is in a second colour, the piece a W(a inverse)."}</metadata>
+<!-- figure n6-riem-free-group from figs/N6/n6-riem-free-group.py, function free_group; fig:riem-free-group -->
+<metadata id="m3-figure">{"name": "n6-riem-free-group", "source": "figs/N6/n6-riem-free-group.py", "function": "free_group", "labels": ["fig:riem-free-group"], "sha256": "bb905a30c7f08f9b14d52ea737b5ac9abc5a56067bdd0ccdb15c115bb54d92f8", "alt": "Two copies of a tree drawn in a cross shape, branching four ways and halving at each level. Left: the four arms are in four colours, the pieces W(a), W(a inverse), W(b), W(b inverse), around the centre e. Right: the right arm W(a) keeps its colour and everything else, the centre and the other three arms, is in a second colour, the piece a W(a inverse)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

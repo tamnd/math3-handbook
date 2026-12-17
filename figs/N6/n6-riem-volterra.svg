@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.89pt" height="150.12pt" viewBox="0 0 357.89 150.12">
-<!-- figure n6-riem-volterra from figs/N6/n6-riem-volterra.py, function volterra; no label -->
-<metadata id="m3-figure">{"name": "n6-riem-volterra", "source": "figs/N6/n6-riem-volterra.py", "function": "volterra", "labels": [], "sha256": "7d008ea017c672c10b65e4d90521968d5d1bc5d36363e8bec2a4f7a34a5d6283", "alt": "Two panels. Left: six rows of intervals; the top row is [0, 1], and each row below has a gap cut from the middle of every piece of the row above, the gaps shrinking fast. Right: two graphs over a short interval starting at a; a small wave that flattens to 0 at a, and a curve that swings up and down between -1 and 1 faster and faster as it nears a."}</metadata>
+<!-- figure n6-riem-volterra from figs/N6/n6-riem-volterra.py, function volterra; fig:riem-volterra -->
+<metadata id="m3-figure">{"name": "n6-riem-volterra", "source": "figs/N6/n6-riem-volterra.py", "function": "volterra", "labels": ["fig:riem-volterra"], "sha256": "7d008ea017c672c10b65e4d90521968d5d1bc5d36363e8bec2a4f7a34a5d6283", "alt": "Two panels. Left: six rows of intervals; the top row is [0, 1], and each row below has a gap cut from the middle of every piece of the row above, the gaps shrinking fast. Right: two graphs over a short interval starting at a; a small wave that flattens to 0 at a, and a curve that swings up and down between -1 and 1 faster and faster as it nears a."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

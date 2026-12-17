@@ -50,7 +50,7 @@ $$ d_1(\varphi_k, g) \le d_1(\varphi_k, g_k) + d_1(g_k, g) \le 2^{-k} + d_1(g_k,
 which @prop:leb-l1-not-complete rules out.
 :::
 
-So the [[complete-metric-space|completion]] of $C[0, 1]$ for $d_1$ is larger than the set of Riemann integrable functions. The limit that the sequence wants is the indicator of the fat Cantor set $S = \bigcap_k S_k$, with integral $\lim \int \varphi_k = \frac12$, and to give it that integral we must say that $S$, which contains no interval, has length $\frac12$.
+So the [[complete-metric-space|completion]] of $C[0, 1]$ for $d_1$ is larger than the set of Riemann integrable functions. The limit that the sequence wants is the indicator of the fat Cantor set $S = \bigcap_k S_k$, with integral $\lim \int \varphi_k = \frac12$. To give it that integral we must say that $S$, which contains no interval, has length $\frac12$.
 
 ## A derivative with no integral
 
@@ -61,12 +61,12 @@ Volterra built a function $V$ on $[0, 1]$ that is differentiable at every point,
 :::
 
 ::: figure fig:riem-volterra {fig=n6-riem-volterra width=0.95}
-Left: the stages $S_0, \dots, S_5$ of the fat Cantor set, of lengths $\frac12 + 2^{-k-1}$. Right: near the left end $a$ of a removed interval, Volterra's function is $V(x) = (x - a)^2 \sin \frac{1}{x - a}$, drawn as $8V$ in ink, and its derivative $V'$ (accent) swings between values near $-1$ and $1$ however close to $a$ one looks.
+Left: the stages $S_0, \dots, S_5$ of the fat Cantor set, of lengths $\frac12 + 2^{-k-1}$. Right: near the left end $a$ of a removed interval, Volterra's function is $V(x) = (x - a)^2 \sin \frac{1}{x - a}$, drawn as $8V$ in ink. Its derivative $V'$ (accent) swings between values near $-1$ and $1$ however close to $a$ one looks.
 :::
 
 So $\int_0^1 V' = V(1) - V(0)$ cannot be written down with the Riemann integral. Chapter 10 proves that with the Lebesgue integral a function with a bounded derivative is always the integral of its derivative.
 
-All three examples have one root: a limit, or a derivative, produces a function whose discontinuities fill a set that is not of [[measure-zero|measure zero]], and the Riemann integral, which sees the domain only through intervals, cannot handle such a set.
+All three examples have one root: a limit, or a derivative, produces a function whose discontinuities fill a set that is not of [[measure-zero|measure zero]]. The Riemann integral sees the domain only through intervals, and cannot handle such a set.
 
 ::: check chk:riem-limits
 1. Find $r_9, \dots, r_{13}$ in the list of the rationals of $[0, 1]$.

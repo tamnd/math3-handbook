@@ -132,7 +132,7 @@ Let $c = m([0, 1))$. L3 with all sets empty gives $m(\emptyset) \in \{0, \infty\
 :::
 
 ::: solution exr:riem-vitali-inner
-With the $q_n$ of @thm:riem-vitali, the sets $A + q_n$ are disjoint, since they lie in the disjoint sets $V + q_n$; they are in $\mathcal{A}$, and so is their union $U$, which lies in $[-1, 2)$. Since $[-1, 2) \setminus U \in \mathcal{A}$, additivity gives $\sum_n m(A) = m(U) \le 3$, so $m(A) = 0$. If $V \in \mathcal{A}$, this gives $m(V) = 0$, so the union of the $V + q_n$ has measure $0$; but it contains $[0, 1)$, and $[0, 1)$ and the rest of the union are in $\mathcal{A}$, so its measure is at least $1$.
+With the $q_n$ of @thm:riem-vitali, the sets $A + q_n$ are disjoint, since they lie in the disjoint sets $V + q_n$; they are in $\mathcal{A}$, and so is their union $U$, which lies in $[-1, 2)$. Since $[-1, 2) \setminus U \in \mathcal{A}$, additivity gives $\sum_n m(A) = m(U) \le 3$, so $m(A) = 0$. If $V \in \mathcal{A}$, this gives $m(V) = 0$, so the union of the $V + q_n$ has measure $0$. But it contains $[0, 1)$, and $[0, 1)$ and the rest of the union are in $\mathcal{A}$, so its measure is at least $1$.
 :::
 
 ::: solution exr:riem-lebesgue-sums-converge

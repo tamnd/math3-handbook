@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="314.81pt" height="155.98pt" viewBox="0 0 314.81 155.98">
-<!-- figure n6-riem-vitali-tiles from figs/N6/n6-riem-vitali-tiles.py, function vitali_tiles; no label -->
-<metadata id="m3-figure">{"name": "n6-riem-vitali-tiles", "source": "figs/N6/n6-riem-vitali-tiles.py", "function": "vitali_tiles", "labels": [], "sha256": "c0b892a213af26fdfe6e2558e21ba5e3ac2ff0f67c5283f031137174352eba38", "alt": "Six rows of dots above a number line from -1 to 2. Each row is the same dusty pattern of dots, shifted by -1, -1/2, 0, 1/3, 1/2 and 1. A shaded band marks [0, 1), and a brace under the line marks [-1, 2)."}</metadata>
+<!-- figure n6-riem-vitali-tiles from figs/N6/n6-riem-vitali-tiles.py, function vitali_tiles; fig:riem-vitali-tiles -->
+<metadata id="m3-figure">{"name": "n6-riem-vitali-tiles", "source": "figs/N6/n6-riem-vitali-tiles.py", "function": "vitali_tiles", "labels": ["fig:riem-vitali-tiles"], "sha256": "c0b892a213af26fdfe6e2558e21ba5e3ac2ff0f67c5283f031137174352eba38", "alt": "Six rows of dots above a number line from -1 to 2. Each row is the same dusty pattern of dots, shifted by -1, -1/2, 0, 1/3, 1/2 and 1. A shaded band marks [0, 1), and a brace under the line marks [-1, 2)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

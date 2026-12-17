@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="101.13pt" viewBox="0 0 376.97 101.13">
-<!-- figure n6-riem-rational-spikes from figs/N6/n6-riem-rational-spikes.py, function spikes; no label -->
-<metadata id="m3-figure">{"name": "n6-riem-rational-spikes", "source": "figs/N6/n6-riem-rational-spikes.py", "function": "spikes", "labels": [], "sha256": "fe2059d94f1d6d53887bab8ec95bf8e3bde8c9fd702e20d1ceb0779aebea0435", "alt": "Four small panels over [0, 1]. The first three show functions that are 0 except at 3, 7 and 23 points, where a dot sits at height 1 above a hole in the line y = 0. The last panel shows two dotted horizontal lines at heights 0 and 1, for the Dirichlet function."}</metadata>
+<!-- figure n6-riem-rational-spikes from figs/N6/n6-riem-rational-spikes.py, function spikes; fig:riem-rational-spikes -->
+<metadata id="m3-figure">{"name": "n6-riem-rational-spikes", "source": "figs/N6/n6-riem-rational-spikes.py", "function": "spikes", "labels": ["fig:riem-rational-spikes"], "sha256": "fe2059d94f1d6d53887bab8ec95bf8e3bde8c9fd702e20d1ceb0779aebea0435", "alt": "Four small panels over [0, 1]. The first three show functions that are 0 except at 3, 7 and 23 points, where a dot sits at height 1 above a hole in the line y = 0. The last panel shows two dotted horizontal lines at heights 0 and 1, for the Dirichlet function."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

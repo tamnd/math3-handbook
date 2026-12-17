@@ -54,7 +54,7 @@ Rule L2 does not enter the proposition. It is there because length on the line d
 
 ## Finite additivity is not enough
 
-Finite additivity, which is easier to arrange, does not decide the lengths that matter. With L1 it gives $m(F) = 0$ for every finite set $F$, and for $\mathbb{Q} \cap [0, 1]$ only the bounds $0 \le m(\mathbb{Q} \cap [0, 1]) \le 1$; the proof of part 2 needs the whole sequence of points at once. The same happens with the slices of a limit. Monotonicity, which finite additivity gives, yields $m(\{f > t\}) \ge m(\{f_n > t\})$ for every $n$, so $m(\{f > t\}) \ge \lim_n m(\{f_n > t\})$, but the equality in part 3 used L3. 
+Finite additivity, which is easier to arrange, does not decide the lengths that matter. With L1 it gives $m(F) = 0$ for every finite set $F$, and for $\mathbb{Q} \cap [0, 1]$ only the bounds $0 \le m(\mathbb{Q} \cap [0, 1]) \le 1$; the proof of part 2 needs the whole sequence of points at once. The same happens with the slices of a limit. Monotonicity, which finite additivity gives, yields $m(\{f > t\}) \ge m(\{f_n > t\})$ for every $n$, so $m(\{f > t\}) \ge \lim_n m(\{f_n > t\})$, but the equality in part 3 used L3.
 
 ::: check chk:riem-length
 1. Use the three rules to find $m([0, 1] \setminus \mathbb{Q})$ and $m(\mathbb{Q})$.

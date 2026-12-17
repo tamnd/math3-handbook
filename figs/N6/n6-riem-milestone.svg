@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.85pt" height="141.6pt" viewBox="0 0 351.85 141.6">
-<!-- figure n6-riem-milestone from figs/N6/n6-riem-milestone.py, function milestone; no label -->
-<metadata id="m3-figure">{"name": "n6-riem-milestone", "source": "figs/N6/n6-riem-milestone.py", "function": "milestone", "labels": [], "sha256": "9899412a90b972b09ebc7f86447fd79cffceee6455616cd3fbcfe92256c67863", "alt": "Two panels. Left: the graph of a function that is 1 on [0, 1] and 0 elsewhere, with three short windows drawn below the axis around -1/4, 0 and 1/2. Right: three curves of the window average against the half width h, for h up to 0.9. As h goes to 0 the curves tend to 0, 1/2 and 1, marked by open dots on the vertical axis."}</metadata>
+<!-- figure n6-riem-milestone from figs/N6/n6-riem-milestone.py, function milestone; fig:riem-milestone -->
+<metadata id="m3-figure">{"name": "n6-riem-milestone", "source": "figs/N6/n6-riem-milestone.py", "function": "milestone", "labels": ["fig:riem-milestone"], "sha256": "9899412a90b972b09ebc7f86447fd79cffceee6455616cd3fbcfe92256c67863", "alt": "Two panels. Left: the graph of a function that is 1 on [0, 1] and 0 elsewhere, with three short windows drawn below the axis around -1/4, 0 and 1/2. Right: three curves of the window average against the half width h, for h up to 0.9. As h goes to 0 the curves tend to 0, 1/2 and 1, marked by open dots on the vertical axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

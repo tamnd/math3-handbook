@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="181.47pt" height="182.49pt" viewBox="0 0 181.47 182.49">
-<!-- figure n6-riem-vitali-circle from figs/N6/n6-riem-vitali-circle.py, function vitali_circle; no label -->
-<metadata id="m3-figure">{"name": "n6-riem-vitali-circle", "source": "figs/N6/n6-riem-vitali-circle.py", "function": "vitali_circle", "labels": [], "sha256": "d5dd3856400f27afbc801a4cfb86a79c79d54a856f5dfc9012cf685316659f6e", "alt": "A circle with 24 dots in three colours, eight of each colour, spread around it with no two colours meeting. The starting points 0, square root of 2 minus 1, and pi minus 3 are labelled. A curved arrow outside the circle turns a quarter of the way round. One dot of each colour has a ring around it."}</metadata>
+<!-- figure n6-riem-vitali-circle from figs/N6/n6-riem-vitali-circle.py, function vitali_circle; fig:riem-vitali-circle -->
+<metadata id="m3-figure">{"name": "n6-riem-vitali-circle", "source": "figs/N6/n6-riem-vitali-circle.py", "function": "vitali_circle", "labels": ["fig:riem-vitali-circle"], "sha256": "ec9dbd58346bd8143f659144fa47447956b47012f5036b1d900c77db5f4633e6", "alt": "A circle with 24 dots in three colours, eight of each colour, spread around it with no two colours meeting. The starting points 0, square root of 2 minus 1, and pi minus 3 are labelled. A curved arrow outside the circle turns a quarter of the way round. One dot of each colour has a ring around it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

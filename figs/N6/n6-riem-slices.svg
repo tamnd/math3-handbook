@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.26pt" height="122.73pt" viewBox="0 0 374.26 122.73">
-<!-- figure n6-riem-slices from figs/N6/n6-riem-slices.py, function slices; no label -->
-<metadata id="m3-figure">{"name": "n6-riem-slices", "source": "figs/N6/n6-riem-slices.py", "function": "slices", "labels": [], "sha256": "31a2b99cd250fe9ae9ffab0908d9d37045cec0d6d95bea8d38988a2af877bde9", "alt": "Three panels with the same wavy graph over [0, 2] and a dashed horizontal line at the heights 0.3, 0.5 and 0.7. In each panel the parts of the axis where the graph is above the line are drawn thick, as 3, 4 and 2 intervals with hollow ends."}</metadata>
+<!-- figure n6-riem-slices from figs/N6/n6-riem-slices.py, function slices; fig:riem-slices -->
+<metadata id="m3-figure">{"name": "n6-riem-slices", "source": "figs/N6/n6-riem-slices.py", "function": "slices", "labels": ["fig:riem-slices"], "sha256": "31a2b99cd250fe9ae9ffab0908d9d37045cec0d6d95bea8d38988a2af877bde9", "alt": "Three panels with the same wavy graph over [0, 2] and a dashed horizontal line at the heights 0.3, 0.5 and 0.7. In each panel the parts of the axis where the graph is above the line are drawn thick, as 3, 4 and 2 intervals with hollow ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
