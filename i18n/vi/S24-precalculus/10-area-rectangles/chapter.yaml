@@ -1,0 +1,9 @@
+title: "Dưới một đường cong có bao nhiêu diện tích? Cộng các hình chữ nhật"
+budget: 24
+concepts: [left-sum, right-sum, midpoint-sum, trapezoid-sum, signed-area, area-function]
+figures: [s24-are-opening, s24-are-left-right, s24-are-slivers, s24-are-parabola, s24-are-one-over-x, s24-are-midpoint, s24-are-trapezoid, s24-are-errors, s24-are-velocity, s24-are-area-function]
+sources: [heath1897, fermat1679, wallis1656, riemann1867, courant1996, spivak2008, simmons1981, stillwell2010, grabiner1983, maor1994]
+source: content/S24-precalculus/10-area-rectangles/chapter.yaml
+source_hash: "fbd9270c"
+translator: agent
+reviewed_by: ""
