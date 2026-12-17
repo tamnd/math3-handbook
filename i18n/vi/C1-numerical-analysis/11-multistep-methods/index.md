@@ -29,7 +29,7 @@ Học xong chương này, bạn có thể:
 - tính bậc và hằng số sai số của một phương pháp đa bước tuyến tính từ các hệ số của nó;
 - kiểm tra tính nhất quán và điều kiện nghiệm từ hai đa thức đặc trưng;
 - giải một phương trình sai phân tuyến tính hệ số hằng, kể cả khi có nghiệm bội;
-- chứng minh rằng một phương pháp đa bước tuyến tính hội tụ khi và chỉ khi nó nhất quán và ổn định không, và rằng sai số toàn cục của nó có cỡ $h^{p}$;
+- chứng minh rằng một phương pháp đa bước tuyến tính hội tụ khi và chỉ khi nó nhất quán và có tính ổn định không, và rằng sai số toàn cục của nó có cỡ $h^{p}$;
 - phát biểu rào cản Dahlquist thứ nhất và chứng minh nó khi $k \le 2$;
 - đánh giá khi nào một chương trình đa bước thắng một chương trình Runge-Kutta.
 

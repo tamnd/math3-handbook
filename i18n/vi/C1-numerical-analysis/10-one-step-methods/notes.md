@@ -16,7 +16,7 @@ Phương pháp Taylor trở nên thực dụng nhờ vi phân tự động, kỹ
 
 ## Đi tiếp từ đây
 
-Chương 11 xây dựng các phương pháp nhiều bước, dùng một số giá trị trước đó thay cho các nấc, và chứng minh định lý Dahlquist rằng tính nhất quán cùng tính ổn định cho sự hội tụ. Chương 12 nghiên cứu hàm ổn định $R(z)$ đã xuất hiện trong @sec:osm-long-time, giải thích các bài toán cứng như @eq:osm-stiff-example, và chỉ ra những phương pháp Runge-Kutta ẩn và phương pháp nhiều bước nào phù hợp với chúng. Tập N4, Phương trình vi phân thường, nghiên cứu chính các nghiệm: sự tồn tại, tính ổn định và dáng điệu của chúng gần các điểm cân bằng. Các phương pháp số cho phương trình đạo hàm riêng biến một phương trình đạo hàm riêng thành một hệ lớn các phương trình vi phân thường bằng phương pháp đường, rồi dùng các phương pháp của chương này và hai chương tiếp theo.
+Chương 11 xây dựng các phương pháp đa bước, dùng một số giá trị trước đó thay cho các nấc, và chứng minh định lý Dahlquist rằng tính nhất quán cùng tính ổn định cho sự hội tụ. Chương 12 nghiên cứu hàm ổn định $R(z)$ đã xuất hiện trong @sec:osm-long-time, giải thích các bài toán cứng như @eq:osm-stiff-example, và chỉ ra những phương pháp Runge-Kutta ẩn và phương pháp đa bước nào phù hợp với chúng. Tập N4, Phương trình vi phân thường, nghiên cứu chính các nghiệm: sự tồn tại, tính ổn định và dáng điệu của chúng gần các điểm cân bằng. Các phương pháp số cho phương trình đạo hàm riêng biến một phương trình đạo hàm riêng thành một hệ lớn các phương trình vi phân thường bằng phương pháp đường, rồi dùng các phương pháp của chương này và hai chương tiếp theo.
 
 ## Sách khác
 

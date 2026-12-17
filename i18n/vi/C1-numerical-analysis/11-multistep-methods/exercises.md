@@ -15,7 +15,7 @@ Viết $\rho$ và $\sigma$ cho AM2 và AM3, và kiểm tra rằng cả hai phư�
 :::
 
 ::: exercise exr:lmm-consistency-three {level=1}
-Phương pháp nào sau đây là nhất quán, và phương pháp nào là ổn định không?
+Phương pháp nào sau đây là nhất quán, và phương pháp nào có tính ổn định không?
 
 1. $y_{n + 2} - y_n = 2h f_{n + 2}$.
 2. $y_{n + 3} - y_n = 3h f_{n + 1}$.
@@ -27,7 +27,7 @@ Tìm các nghiệm của $\rho$ cho BDF2. Giải hệ thức truy hồi của BD
 :::
 
 ::: exercise exr:lmm-leapfrog-order {level=2}
-Tính $C_0, \dots, C_3$ cho quy tắc trung điểm hiện $y_{n + 2} - y_n = 2h f_{n + 1}$. Cho biết bậc và hằng số sai số của nó, và xét xem nó có phải là phương pháp ổn định không.
+Tính $C_0, \dots, C_3$ cho quy tắc trung điểm hiện $y_{n + 2} - y_n = 2h f_{n + 1}$. Cho biết bậc và hằng số sai số của nó, và xét xem nó có tính ổn định không.
 :::
 
 ::: exercise exr:lmm-error-constants {level=2}
@@ -39,7 +39,7 @@ Tìm nghiệm tổng quát của $x_{n + 2} - 2 x_{n + 1} + x_n = 0$, và nghi�
 :::
 
 ::: exercise exr:lmm-milne-stable {level=2}
-Chứng minh rằng phương pháp Milne-Simpson là ổn định không. Sau đó tìm hai nghiệm của $\rho(\zeta) - h \lambda \sigma(\zeta)$ đến cấp một theo $h \lambda$.
+Chứng minh rằng phương pháp Milne-Simpson có tính ổn định không. Sau đó tìm hai nghiệm của $\rho(\zeta) - h \lambda \sigma(\zeta)$ đến cấp một theo $h \lambda$.
 :::
 
 ::: exercise exr:lmm-pece2 {level=2}
@@ -54,7 +54,7 @@ Dẫn ra BDF3 từ @eq:lmm-bdf, và kiểm tra bằng @eq:lmm-constants rằng n
 Dùng `New`, `Order`, `ErrorConstant`, `RootCondition`, `AdamsMoulton` và `BDF` trong `examples/C1/multistep/`.
 
 1. Tìm bậc và hằng số sai số của $y_{n + 3} - y_n = \frac{3h}{8} (f_{n + 3} + 3 f_{n + 2} + 3 f_{n + 1} + f_n)$.
-2. Giải các điều kiện bậc cho phương pháp ẩn ba bước bậc 6 và phương pháp hiện bốn bước bậc 7 bằng phân số chính xác, và kiểm tra rằng không phương pháp nào trong hai phương pháp này là ổn định không.
+2. Giải các điều kiện bậc cho phương pháp ẩn ba bước bậc 6 và phương pháp hiện bốn bước bậc 7 bằng phân số chính xác, và kiểm tra rằng không phương pháp nào trong hai phương pháp này có tính ổn định không.
 3. Tìm bậc của AM5 (4 bước) và BDF4, và kiểm tra rằng cả hai thỏa mãn rào cản.
 :::
 
@@ -63,7 +63,7 @@ Chứng minh @thm:lmm-difference-equation mà không dùng dạng Jordan. Chứn
 :::
 
 ::: exercise exr:lmm-explicit-two {level=3}
-Chứng minh rằng trong các phương pháp hiện hai bước có đúng một phương pháp bậc 3, là phương pháp của @prop:lmm-unstable-example, và rằng mọi phương pháp hiện hai bước ổn định không có bậc không quá 2.
+Chứng minh rằng trong các phương pháp hiện hai bước có đúng một phương pháp bậc 3, là phương pháp của @prop:lmm-unstable-example, và rằng mọi phương pháp hiện hai bước có tính ổn định không thì có bậc không quá 2.
 :::
 
 ::: exercise exr:lmm-wrong-equation {level=3}

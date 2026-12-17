@@ -63,8 +63,8 @@ AM2 là phương pháp hình thang: $\rho(\zeta) = \zeta - 1$ và $\sigma(\zeta)
 :::
 
 ::: solution exr:lmm-consistency-three
-1. $\rho(\zeta) = \zeta^{2} - 1$ và $\sigma(\zeta) = 2 \zeta^{2}$: $\rho(1) = 0$ và $\rho'(1) = 2 = \sigma(1)$, nên nó nhất quán. Các nghiệm $\pm 1$ là nghiệm đơn, nên nó ổn định không.
-2. $\rho(\zeta) = \zeta^{3} - 1$ và $\sigma(\zeta) = 3 \zeta$: nhất quán, vì $\rho'(1) = 3 = \sigma(1)$. Các nghiệm là ba căn bậc ba của 1, đều là nghiệm đơn và nằm trên đường tròn, nên nó ổn định không. Bậc của nó là 1, vì $C_2 = \frac{9}{2} - 3 \ne 0$.
+1. $\rho(\zeta) = \zeta^{2} - 1$ và $\sigma(\zeta) = 2 \zeta^{2}$: $\rho(1) = 0$ và $\rho'(1) = 2 = \sigma(1)$, nên nó nhất quán. Các nghiệm $\pm 1$ là nghiệm đơn, nên nó có tính ổn định không.
+2. $\rho(\zeta) = \zeta^{3} - 1$ và $\sigma(\zeta) = 3 \zeta$: nhất quán, vì $\rho'(1) = 3 = \sigma(1)$. Các nghiệm là ba căn bậc ba của 1, đều là nghiệm đơn và nằm trên đường tròn, nên nó có tính ổn định không. Bậc của nó là 1, vì $C_2 = \frac{9}{2} - 3 \ne 0$.
 3. $\rho(\zeta) = (\zeta - 1)^{2}$ và $\sigma(\zeta) = \zeta - 1$: $\rho(1) = 0$ và $\rho'(1) = 0 = \sigma(1)$, nên nó nhất quán. Nghiệm kép 1 vi phạm điều kiện nghiệm, nên nó không có tính ổn định không, và theo @thm:lmm-equivalence, nó không hội tụ.
 :::
 
@@ -73,7 +73,7 @@ $\rho(\zeta) = \zeta^{2} - \frac{4}{3} \zeta + \frac{1}{3} = (\zeta - 1)(\zeta -
 :::
 
 ::: solution exr:lmm-leapfrog-order
-Ở đây $\alpha = (-1, 0, 1)$ và $\beta = (0, 2, 0)$. Khi đó $C_0 = 0$, $C_1 = 2 - 2 = 0$, $C_2 = \frac{4}{2} - 2 = 0$ và $C_3 = \frac{8}{6} - \frac{2}{2} = \frac{1}{3}$. Vậy bậc là 2, và với $\sigma(1) = 2$, hằng số sai số là $\frac{1}{6}$. Các nghiệm $\pm 1$ của $\rho(\zeta) = \zeta^{2} - 1$ là nghiệm đơn, nên phương pháp là ổn định không.
+Ở đây $\alpha = (-1, 0, 1)$ và $\beta = (0, 2, 0)$. Khi đó $C_0 = 0$, $C_1 = 2 - 2 = 0$, $C_2 = \frac{4}{2} - 2 = 0$ và $C_3 = \frac{8}{6} - \frac{2}{2} = \frac{1}{3}$. Vậy bậc là 2, và với $\sigma(1) = 2$, hằng số sai số là $\frac{1}{6}$. Các nghiệm $\pm 1$ của $\rho(\zeta) = \zeta^{2} - 1$ là nghiệm đơn, nên phương pháp có tính ổn định không.
 :::
 
 ::: solution exr:lmm-error-constants
@@ -85,7 +85,7 @@ $\rho(\zeta) = (\zeta - 1)^{2}$ có nghiệm kép 1, nên theo @thm:lmm-differen
 :::
 
 ::: solution exr:lmm-milne-stable
-$\rho(\zeta) = \zeta^{2} - 1$ có các nghiệm đơn $\pm 1$, nên phương pháp là ổn định không. Với $\sigma(\zeta) = \frac{1}{3} (\zeta^{2} + 4 \zeta + 1)$, tìm các nghiệm của $\rho - h \lambda \sigma$ gần $\pm 1$. Đặt $\zeta = 1 + \delta$: đến cấp một, $2 \delta = h \lambda \sigma(1) = 2 h \lambda$, nên $\zeta_1 \approx 1 + h \lambda$. Đặt $\zeta = -1 + \delta$: $-2 \delta = h \lambda \sigma(-1) = -\frac{2}{3} h \lambda$, nên $\zeta_2 \approx -1 + \frac{1}{3} h \lambda$. Nghiệm thứ nhất đi theo $e^{h \lambda}$, và nghiệm thứ hai là nghiệm ký sinh của @sec:lmm-first-barrier.
+$\rho(\zeta) = \zeta^{2} - 1$ có các nghiệm đơn $\pm 1$, nên phương pháp có tính ổn định không. Với $\sigma(\zeta) = \frac{1}{3} (\zeta^{2} + 4 \zeta + 1)$, tìm các nghiệm của $\rho - h \lambda \sigma$ gần $\pm 1$. Đặt $\zeta = 1 + \delta$: đến cấp một, $2 \delta = h \lambda \sigma(1) = 2 h \lambda$, nên $\zeta_1 \approx 1 + h \lambda$. Đặt $\zeta = -1 + \delta$: $-2 \delta = h \lambda \sigma(-1) = -\frac{2}{3} h \lambda$, nên $\zeta_2 \approx -1 + \frac{1}{3} h \lambda$. Nghiệm thứ nhất đi theo $e^{h \lambda}$, và nghiệm thứ hai là nghiệm ký sinh của @sec:lmm-first-barrier.
 :::
 
 ::: solution exr:lmm-pece2
@@ -99,11 +99,11 @@ Với @eq:lmm-constants, $C_0 = C_1 = C_2 = C_3 = 0$, và $C_4 = \frac{1}{24} \c
 :::
 
 ::: solution exr:lmm-barrier-compute
-1. `New("3/8", []string{"-1", "0", "0", "1"}, []string{"3/8", "9/8", "9/8", "3/8"})` cho bậc 4 với $C_5 = -\frac{3}{80}$, và hằng số sai số $-\frac{1}{80}$. Các nghiệm của $\zeta^{3} - 1$ là nghiệm đơn nằm trên đường tròn, nên phương pháp là ổn định không, và nó nằm trên rào cản $k + 1 = 4$.
+1. `New("3/8", []string{"-1", "0", "0", "1"}, []string{"3/8", "9/8", "9/8", "3/8"})` cho bậc 4 với $C_5 = -\frac{3}{80}$, và hằng số sai số $-\frac{1}{80}$. Các nghiệm của $\zeta^{3} - 1$ là nghiệm đơn nằm trên đường tròn, nên phương pháp có tính ổn định không, và nó nằm trên rào cản $k + 1 = 4$.
 2. Các điều kiện $C_0 = \dots = C_p = 0$ với $\alpha_k = 1$ là một hệ tuyến tính, vuông trong cả hai trường hợp. Giải nó bằng `big.Rat`. Phương pháp ẩn ba bước bậc 6 là
 $$ \alpha = (-1, -\tfrac{27}{11}, \tfrac{27}{11}, 1) , \qquad \beta = \tfrac{1}{11} (3, 27, 27, 3) , $$
 với $C_7 = -\frac{3}{1540}$; các nghiệm của $\rho$ là $1$, $-0.319$ và $-3.136$. Phương pháp hiện bốn bước bậc 7 là $\alpha = (-\frac{47}{3}, -64, 36, \frac{128}{3}, 1)$, $\beta = (4, 48, 72, 16, 0)$, với $C_8 = \frac{1}{70}$; các nghiệm của $\rho$ là $1$, $-0.224$, $-1.674$ và $-41.77$. `RootCondition` trả về false cho cả hai, như rào cản đòi hỏi.
-3. `AdamsMoulton(5)` có 4 bước, bậc 5 và hằng số sai số $-\frac{3}{160}$; rào cản với $k = 4$ là 6. `BDF(4)` có bậc 4 và hằng số sai số $-\frac{1}{5}$, và các nghiệm của $\rho$ là $1$, $0.381$ và $0.269 \pm 0.492 i$, có độ lớn $0.561$. Cả hai đều ổn định không và nằm dưới rào cản.
+3. `AdamsMoulton(5)` có 4 bước, bậc 5 và hằng số sai số $-\frac{3}{160}$; rào cản với $k = 4$ là 6. `BDF(4)` có bậc 4 và hằng số sai số $-\frac{1}{5}$, và các nghiệm của $\rho$ là $1$, $0.381$ và $0.269 \pm 0.492 i$, có độ lớn $0.561$. Cả hai đều có tính ổn định không và nằm dưới rào cản.
 :::
 
 ::: hint exr:lmm-repeated-root
@@ -115,7 +115,7 @@ Dùng họ phương pháp của @sec:lmm-first-barrier với $\rho(\zeta) = (\ze
 :::
 
 ::: hint exr:lmm-wrong-equation
-Viết $\sigma(\zeta) = K \tilde{\sigma}(\zeta)$ với $K = \sigma(1)/\rho'(1)$. Phương pháp $(\rho, \tilde{\sigma})$ là nhất quán và ổn định không. Áp dụng cho $y' = K f$, nó cho cùng các giá trị như $(\rho, \sigma)$ áp dụng cho $y' = f$. Sau đó dùng @thm:lmm-equivalence. Với ví dụ, $K = \frac{1}{2}$.
+Viết $\sigma(\zeta) = K \tilde{\sigma}(\zeta)$ với $K = \sigma(1)/\rho'(1)$. Phương pháp $(\rho, \tilde{\sigma})$ là nhất quán và có tính ổn định không. Áp dụng cho $y' = K f$, nó cho cùng các giá trị như $(\rho, \sigma)$ áp dụng cho $y' = f$. Sau đó dùng @thm:lmm-equivalence. Với ví dụ, $K = \frac{1}{2}$.
 :::
 
 ::: hint exr:lmm-leapfrog

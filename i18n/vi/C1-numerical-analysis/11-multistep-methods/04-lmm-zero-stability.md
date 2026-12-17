@@ -42,11 +42,11 @@ Các nghiệm $x_0, \dots, x_{30}$ của ba phương trình sai phân cấp 2: (
 Một đa thức $\rho$ thỏa mãn **điều kiện nghiệm** nếu mọi nghiệm của nó nằm trong đĩa đơn vị đóng $\lvert \zeta \rvert \le 1$, và các nghiệm trên đường tròn $\lvert \zeta \rvert = 1$ là nghiệm đơn.
 :::
 
-::: definition def:lmm-zero-stable (Phương pháp ổn định không)
-Một phương pháp đa bước tuyến tính là **ổn định không** nếu đa thức đặc trưng thứ nhất của nó thỏa mãn điều kiện nghiệm.
+::: definition def:lmm-zero-stable (Phương pháp có tính ổn định không)
+Một phương pháp đa bước tuyến tính có **tính ổn định không** nếu đa thức đặc trưng thứ nhất của nó thỏa mãn điều kiện nghiệm.
 :::
 
-Theo @thm:lmm-difference-equation, tính ổn định không có nghĩa là mọi nghiệm của $\sum_j \alpha_j y_{n + j} = 0$ đều bị chặn. Tên gọi chỉ $h = 0$: khi $h \to 0$, vế phải của @eq:lmm-method biến mất, và phương pháp tiến về hệ thức truy hồi này. Các phương pháp Adams là ổn định không, vì các nghiệm của $\zeta^{k - 1} (\zeta - 1)$ là 0 và 1. BDF2 có các nghiệm 1 và $\frac{1}{3}$, và phương pháp Milne-Simpson có các nghiệm đơn 1 và $-1$, nên cả hai đều ổn định không. Một phương pháp nhất quán luôn có nghiệm 1, và tính ổn định không làm cho nghiệm này là nghiệm đơn, nên $\rho'(1) \ne 0$. Chương trình tìm các nghiệm bằng phương pháp số và kiểm tra điều kiện với một dung sai. Với các phương pháp trong chương này, các nghiệm ở đủ xa đường tròn, hoặc nằm đúng trên nó, nên cách làm này an toàn.
+Theo @thm:lmm-difference-equation, tính ổn định không có nghĩa là mọi nghiệm của $\sum_j \alpha_j y_{n + j} = 0$ đều bị chặn. Tên gọi chỉ $h = 0$: khi $h \to 0$, vế phải của @eq:lmm-method biến mất, và phương pháp tiến về hệ thức truy hồi này. Các phương pháp Adams có tính ổn định không, vì các nghiệm của $\zeta^{k - 1} (\zeta - 1)$ là 0 và 1. BDF2 có các nghiệm 1 và $\frac{1}{3}$, và phương pháp Milne-Simpson có các nghiệm đơn 1 và $-1$, nên cả hai đều có tính ổn định không. Một phương pháp nhất quán luôn có nghiệm 1, và tính ổn định không làm cho nghiệm này là nghiệm đơn, nên $\rho'(1) \ne 0$. Chương trình tìm các nghiệm bằng phương pháp số và kiểm tra điều kiện với một dung sai. Với các phương pháp trong chương này, các nghiệm ở đủ xa đường tròn, hoặc nằm đúng trên nó, nên cách làm này an toàn.
 
 ```go file=examples/C1/multistep/multistep.go region=root-condition
 z := Roots(m)
@@ -68,7 +68,7 @@ return true
 ```
 
 ::: proposition prop:lmm-unstable-example (Một phương pháp bậc 3 không ổn định)
-Phương pháp $y_{n + 2} + 4 y_{n + 1} - 5 y_n = h (4 f_{n + 1} + 2 f_n)$ có bậc 3 và hằng số sai số $\frac{1}{36}$, và nó không phải là một phương pháp ổn định không. Trên $y' = 0$ với $y_0 = 0$ và $y_1 = \varepsilon$, nó cho
+Phương pháp $y_{n + 2} + 4 y_{n + 1} - 5 y_n = h (4 f_{n + 1} + 2 f_n)$ có bậc 3 và hằng số sai số $\frac{1}{36}$, và nó không có tính ổn định không. Trên $y' = 0$ với $y_0 = 0$ và $y_1 = \varepsilon$, nó cho
 $$ y_n = \frac{\varepsilon}{6} \big( 1 - (-5)^{n} \big) . $$
 :::
 
@@ -100,7 +100,7 @@ Từ 3 suy ra 2. Trong chuẩn $\lVert \cdot \rVert_*$, $\lVert A^{n} x \rVert_*
 Từ 2 suy ra 1. Nếu $A v = \zeta v$ với $v \ne 0$ và $\lvert \zeta \rvert > 1$ thì $A^{n} v = \zeta^{n} v$ không bị chặn. Nếu $\lvert \zeta \rvert = 1$ là một nghiệm bội, dạng Jordan có một khối $J_m(\zeta)$ với $m \ge 2$, và phần tử $n \zeta^{n - 1}$ của lũy thừa bậc $n$ của nó không bị chặn. Khi đó $J^{n} = S_0^{-1} A^{n} S_0$ và do đó $A^{n}$ không bị chặn.
 :::
 
-@fig:lmm-companion-powers cho thấy $\lVert A^{n} \rVert_\infty$ với bốn phương pháp. Cận trong trường hợp 2 có thể lớn ngay cả với một phương pháp ổn định không. Với BDF6, các lũy thừa vẫn bị chặn, nhưng chuẩn của chúng đạt 17.4, nên một sai số trong các giá trị khởi đầu có thể bị khuếch đại theo thừa số này.
+@fig:lmm-companion-powers cho thấy $\lVert A^{n} \rVert_\infty$ với bốn phương pháp. Cận trong trường hợp 2 có thể lớn ngay cả với một phương pháp có tính ổn định không. Với BDF6, các lũy thừa vẫn bị chặn, nhưng chuẩn của chúng đạt 17.4, nên một sai số trong các giá trị khởi đầu có thể bị khuếch đại theo thừa số này.
 
 ::: figure fig:lmm-companion-powers {fig=c1-lmm-companion-powers width=0.8}
 Chuẩn $\lVert A^{n} \rVert_\infty$ với $n = 0, \dots, 40$, trên thang lôgarit, cho các ma trận đồng hành của bốn phương pháp. Milne-Simpson có các nghiệm $\pm 1$ và chuẩn 1 với mọi $n$. BDF6 vẫn bị chặn, đến 17.4. Với $\rho(\zeta) = (\zeta - 1)^{2}$, một nghiệm kép trên đường tròn, chuẩn là $2n + 1$. Đường cuối cùng là phương pháp của @prop:lmm-unstable-example với nghiệm $-5$; chuẩn của nó tăng như $5^{n}$, đến khoảng $10^{28}$ tại $n = 40$.
@@ -108,6 +108,6 @@ Chuẩn $\lVert A^{n} \rVert_\infty$ với $n = 0, \dots, 40$, trên thang lôga
 
 ::: check chk:lmm-zero-stability
 1. Giải $x_{n + 2} - x_{n + 1} - x_n = 0$ với $x_0 = 0$, $x_1 = 1$.
-2. Hãy xét xem phương pháp với $\rho(\zeta) = \zeta^{3} - \zeta$ có phải là một phương pháp ổn định không. Còn với $\rho(\zeta) = \zeta^{3} - \zeta^{2} - \zeta + 1$ thì sao?
+2. Hãy xét xem phương pháp với $\rho(\zeta) = \zeta^{3} - \zeta$ có tính ổn định không. Còn với $\rho(\zeta) = \zeta^{3} - \zeta^{2} - \zeta + 1$ thì sao?
 3. Viết ma trận @eq:lmm-companion cho BDF2 và cho biết các trị riêng của nó.
 :::

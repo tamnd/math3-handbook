@@ -14,7 +14,7 @@ J. Wilkinson xây dựng phép phân tích sai số làm tròn trong những nă
 
 ## Đi tiếp từ đây
 
-Mô hình chuẩn mở đầu mọi phép phân tích sai số trong tập này. Chương 2 dùng cận chạy cùng phép tính của lược đồ Horner để dừng phương pháp Newton. Chương 7 chứng minh tính ổn định ngược của phép khử Gauss từ @eq:flp-model, và Chương 11 biến hệ thức truy hồi không ổn định của @sec:flp-stability thành một lý thuyết về tính ổn định cho các phương pháp nhiều bước. C3 tiếp tục phép phân tích cho đại số tuyến tính số.
+Mô hình chuẩn mở đầu mọi phép phân tích sai số trong tập này. Chương 2 dùng cận chạy cùng phép tính của lược đồ Horner để dừng phương pháp Newton. Chương 7 chứng minh tính ổn định ngược của phép khử Gauss từ @eq:flp-model, và Chương 11 biến hệ thức truy hồi không ổn định của @sec:flp-stability thành một lý thuyết về tính ổn định cho các phương pháp đa bước. C3 tiếp tục phép phân tích cho đại số tuyến tính số.
 
 Các phép biến đổi không sai số, như trong @lem:flp-two-sum, cho các lược đồ Horner có bù và các tích vô hướng chính xác như khi dùng độ chính xác gấp đôi [@muller2018]. Độ chính xác hỗn hợp dùng các định dạng 16 bit, như bfloat16 với $u = 2^{-8}$, cho phần lớn công việc, và dùng độ chính xác kép ở những chỗ mà phép phân tích nói là cần.
 
