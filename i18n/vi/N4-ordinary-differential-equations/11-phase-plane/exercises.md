@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N4-ordinary-differential-equations/11-phase-plane/exercises.md
-source_hash: ""
+source_hash: "73744f42"
 translator: agent
 reviewed_by: ""
 ---

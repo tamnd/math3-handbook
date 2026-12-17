@@ -1,7 +1,7 @@
 ---
 title: "Loại trừ các quỹ đạo tuần hoàn"
 source: content/N4-ordinary-differential-equations/11-phase-plane/07-phpl-dulac.md
-source_hash: ""
+source_hash: "c98e69e8"
 translator: agent
 reviewed_by: ""
 ---

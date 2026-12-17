@@ -1,7 +1,7 @@
 ---
 title: "Chỉ số của một đường cong đóng"
 source: content/N4-ordinary-differential-equations/11-phase-plane/05-phpl-index.md
-source_hash: ""
+source_hash: "e2cf02c4"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Vật săn mồi và con mồi"
 source: content/N4-ordinary-differential-equations/11-phase-plane/04-phpl-lotka-volterra.md
-source_hash: ""
+source_hash: "41044a7c"
 translator: agent
 reviewed_by: ""
 ---

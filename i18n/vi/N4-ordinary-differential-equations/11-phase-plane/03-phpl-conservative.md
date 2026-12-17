@@ -1,7 +1,7 @@
 ---
 title: "Hệ bảo toàn"
 source: content/N4-ordinary-differential-equations/11-phase-plane/03-phpl-conservative.md
-source_hash: ""
+source_hash: "90c997e1"
 translator: agent
 reviewed_by: ""
 ---

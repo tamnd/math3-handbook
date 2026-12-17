@@ -1,7 +1,7 @@
 ---
 title: "Đường đẳng khuynh không và các miền"
 source: content/N4-ordinary-differential-equations/11-phase-plane/02-phpl-nullclines.md
-source_hash: ""
+source_hash: "663e298b"
 translator: agent
 reviewed_by: ""
 ---

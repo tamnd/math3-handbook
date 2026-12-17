@@ -1,7 +1,7 @@
 ---
 title: "Chỉ số của một điểm cân bằng"
 source: content/N4-ordinary-differential-equations/11-phase-plane/06-phpl-equilibrium-index.md
-source_hash: ""
+source_hash: "74420b01"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Mặt phẳng pha"
 source: content/N4-ordinary-differential-equations/11-phase-plane/index.md
-source_hash: ""
+source_hash: "99253e6e"
 translator: agent
 reviewed_by: ""
 ---

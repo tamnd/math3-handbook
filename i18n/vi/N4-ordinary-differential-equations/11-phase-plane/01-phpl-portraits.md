@@ -1,7 +1,7 @@
 ---
 title: "Chân dung pha"
 source: content/N4-ordinary-differential-equations/11-phase-plane/01-phpl-portraits.md
-source_hash: ""
+source_hash: "bafbbcdc"
 translator: agent
 reviewed_by: ""
 ---
