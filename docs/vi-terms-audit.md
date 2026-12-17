@@ -583,3 +583,22 @@ A6 Chapter 1 chose these words. They are not registry concepts.
 | triangular ring | vành tam giác |
 | rank normal form | dạng chuẩn hạng |
 | simultaneous conjugation | phép liên hợp đồng thời |
+
+A6 Chapter 2 chose these words. The registry gives phức xích, đồng cấu nối, mở rộng môđun, bổ đề năm, bổ đề con rắn, đồng điều của phức, chỉ số của ánh xạ, dãy khớp ngắn and dãy khớp chẻ ra.
+
+| English | Vietnamese |
+|---|---|
+| term (of a sequence) | số hạng |
+| composite (map) | ánh xạ hợp |
+| connecting map (not bold) | ánh xạ nối |
+| a splitting (the map $s$) | một phép chẻ |
+| splitting lemma | bổ đề chẻ ra |
+| short five lemma, four lemma | bổ đề năm ngắn, bổ đề bốn |
+| lift (verb), a lift (noun) | nâng, phần tử nâng |
+| map of short exact sequences | ánh xạ giữa các dãy khớp ngắn |
+| vertical maps | các ánh xạ dọc |
+| chain map, boundary map | ánh xạ xích, ánh xạ biên |
+| Baer sum, antidiagonal (subgroup $\{(a, -a)\}$) | tổng Baer, phản đường chéo |
+| alternating product | tích đan dấu |
+| Betti number | số Betti |
+| up to equivalence | sai khác tương đương |

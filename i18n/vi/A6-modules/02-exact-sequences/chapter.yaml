@@ -1,0 +1,9 @@
+title: "Dãy khớp và bổ đề con rắn"
+budget: 24
+concepts: [five-lemma, snake-lemma, connecting-homomorphism, module-extension, index-of-map, chain-complex, homology-of-complex]
+figures: [a6-exsq-opening, a6-exsq-sequence, a6-exsq-five-chase, a6-exsq-snake-chase, a6-exsq-snake-example, a6-exsq-split, a6-exsq-extensions, a6-exsq-index, a6-exsq-triangle]
+sources: [baer1934, cartaneilenberg1956, maclane1963, mathlib2026]
+source: content/A6-modules/02-exact-sequences/chapter.yaml
+source_hash: "5dc7a127"
+translator: agent
+reviewed_by: ""
