@@ -40,7 +40,7 @@ The larger the group, the fewer the invariants. The table collects the geometrie
 Here $\mathrm{Sim}(2)$ is the group of the similarities of the plane. An invariant can also tell geometries apart. In each of the three metric planes the angle sum of a triangle is an invariant, since isometries keep angles. In $\mathrm{E}^2$ it is $\pi$ for each triangle, on $S^2$ it is more than $\pi$ (@thm:sph-girard), and in $\mathbf{H}^2$ it is less than $\pi$ (@thm:hyb-angle-sum). @fig:erl-three-geometries shows the three cases.
 
 ::: figure fig:erl-three-geometries {fig=g2-erl-three-geometries width=1.0}
-Three triangles with the side lengths $1$, $1$ and $1.2$. Left: on the unit sphere the angle sum is $3.67 > \pi$. Middle: in the plane it is $\pi$. Right: in $\mathbf{H}^2$, drawn in the Klein model of @sec:erl-cayley-klein, it is $2.65 < \pi$.
+Three triangles with the side lengths $1$, $1$ and $1.2$. Left: on the unit sphere the angle sum is $3.70 > \pi$. Middle: in the plane it is $\pi$. Right: in $\mathbf{H}^2$, drawn in the Klein model of @sec:erl-cayley-klein, it is $2.72 < \pi$.
 :::
 
 Klein stated the program in 1872, for his entry to the faculty at Erlangen [@klein1872], and it is known as the **Erlangen program**. In the words of this chapter, his problem reads: given a set and a group acting on it, study the properties of the figures that the group keeps. He also proposed to compare two geometries by comparing their groups. The next two sections follow this plan: @sec:erl-hierarchy compares groups that contain each other, and @sec:erl-homogeneous rebuilds the set $X$ from the group.

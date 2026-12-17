@@ -67,7 +67,7 @@ Then $A_1 = r_{m_1} f$ is the rotation by $\pi - 1$ about $e_3$, so the other tw
 :::
 
 ::: figure fig:erl-three-reflections {fig=g2-erl-three-reflections width=1.0}
-The isometry $f = T R S$ of @ex:erl-milestone on $S^2$, in $\mathrm{E}^2$ and in $\mathbf{H}^2$ (drawn in the Klein model), with the triangle $T_0$ and its image $f(T_0)$. The first mirror bisects the base point $o$ and $f(o)$. The second and third mirrors pass through $o$ and are the same in the three pictures.
+The isometry $f = T R S$ of @ex:erl-milestone on $S^2$, in $\mathrm{E}^2$ and in $\mathbf{H}^2$ (drawn in the Klein model), with the triangle $T_0$ and its image $f(T_0)$. The first mirror $m_1$ lies halfway between the base point $o$ and $f(o)$. The mirrors $m_2$ and $m_3$ pass through $o$ and have the same equations in the three pictures.
 :::
 
 ::: check chk:erl-three-reflections

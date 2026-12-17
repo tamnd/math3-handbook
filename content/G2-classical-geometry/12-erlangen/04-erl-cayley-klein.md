@@ -23,7 +23,7 @@ $$(A, B; P, Q) = \frac{(p - a)(b - q)}{(b - p)(q - a)},$$
 a number between $0$ and $1$. As $Q$ moves toward $B$, the factor $b - q$ tends to $0$, and the distance grows without bound. The circle $C$ is infinitely far away, though the disc has the diameter $2$ in the chart.
 
 ::: figure fig:erl-klein-model {fig=g2-erl-klein-model width=0.55}
-The Klein model. The chord through $P = (-0.2, 0.1)$ and $Q = (0.5, 0.3)$ ends at $A$ and $B$ on the circle $C$. The cross ratio $(A, B; P, Q)$ is $0.200$, so $d_K(P, Q) = \tfrac12 \log 5.0 = 0.805$.
+The Klein model. The chord through $P = (-0.2, 0.1)$ and $Q = (0.5, 0.3)$ ends at $A$ and $B$ on the circle $C$. The cross ratio $(A, B; P, Q)$ is $0.196$, so $d_K(P, Q) = \tfrac12 \left| \log 0.196 \right| = 0.815$.
 :::
 
 ::: theorem thm:erl-klein-distance (The Klein distance is the hyperbolic distance)
