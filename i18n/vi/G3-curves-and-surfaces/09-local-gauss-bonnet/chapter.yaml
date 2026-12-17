@@ -1,0 +1,9 @@
+title: "Định lý Gauss-Bonnet địa phương"
+budget: 26
+concepts: [simple-region, curvilinear-polygon, exterior-angle-of-polygon, local-gauss-bonnet-theorem, geodesic-triangle, holonomy-angle, foucault-pendulum]
+figures: [g3-lgb-opening, g3-lgb-frame, g3-lgb-polygon, g3-lgb-triangles, g3-lgb-girard, g3-lgb-holonomy, g3-lgb-foucault, g3-lgb-digon, g3-lgb-small-loop]
+sources: [girard1629, gauss1827, bonnet1848, foucault1851, hopf1935, docarmo2016, pressley2010, mathlib2026]
+source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/chapter.yaml
+source_hash: "79390ac8"
+translator: agent
+reviewed_by: ""

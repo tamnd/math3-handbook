@@ -1,0 +1,15 @@
+---
+title: Tóm tắt
+source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/summary.md
+source_hash: "653ef4dc"
+translator: agent
+reviewed_by: ""
+---
+
+- Một bản đồ dương có hệ khung trực chuẩn $\mathbf{e}_1 = \mathbf{x}_u/\sqrt{E}$, $\mathbf{e}_2 = \mathbf{N} \times \mathbf{e}_1$, và các hàm liên thông $a$ và $b$ của nó (@eq:lgb-connection) chỉ phụ thuộc vào $E$, $F$, $G$ (@eq:lgb-ab). Với một trường đơn vị $\mathbf{w}$ dọc theo một đường cong có góc $\psi$ so với $\mathbf{e}_1$, $[D\mathbf{w}/dt] = \psi' + au' + bv'$ (@lem:lgb-frame). Vậy một trường là song song khi $\psi' = -(au' + bv')$ (@eq:lgb-parallel), và độ cong trắc địa là $\kappa_g = d\varphi/ds + a\,du/ds + b\,dv/ds$ (@eq:lgb-kappa-g).
+- Với hai trường đơn vị có góc $\varphi$ từ $\mathbf{v}$ tới $\mathbf{w}$, $[D\mathbf{w}/dt] - [D\mathbf{v}/dt] = \varphi'$ (@thm:lgb-angle-derivative). Trên mặt cầu đơn vị một vĩ tuyến có $\kappa_g = \tan v_0$, và một trường song song quay một góc $-2\pi\sin v_0$ so với hướng đông sau một vòng (@ex:lgb-latitude).
+- Một đa giác cong là một đường cong đóng gồm các cung chính quy, với một góc ngoài $\theta_i \in (-\pi, \pi)$ tại mỗi đỉnh (@def:lgb-curvilinear-polygon, @def:lgb-exterior-angle). Một miền đơn là ảnh $\mathbf{x}(D)$ của một đường cong đóng trong miền xác định của một bản đồ dương cùng phần bên trong của nó (@def:lgb-simple-region). Dọc theo biên định hướng dương của nó, góc của các cạnh so với $\mathbf{e}_1$ quay một lượng $2\pi - \sum\theta_i$ (@thm:lgb-turning-tangents-patch).
+- Định lý Gauss-Bonnet địa phương: $\oint \kappa_g\,ds + \iint_R K\,dA + \sum\theta_i = 2\pi$ với mọi miền đơn $R$ (@thm:lgb-gauss-bonnet). Chứng minh đặt @eq:lgb-kappa-g vào @eq:lgb-turning và dùng định lý Green với $b_u - a_v = -K\sqrt{EG - F^2}$. Trên bán cầu, biên là một đường trắc địa không có đỉnh, và $\iint_R K\,dA = 2\pi$ (@prop:lgb-hemisphere).
+- Các góc của một đa giác trắc địa có $n$ đỉnh cộng lại bằng $(n - 2)\pi + \iint K\,dA$ (@thm:lgb-angle-sum). Trên mặt cầu bán kính $r$ một tam giác có diện tích $r^2(\alpha + \beta + \gamma - \pi)$ (@thm:lgb-girard). Nơi $K < 0$ tổng các góc nhỏ hơn $\pi$, như trên mặt giả cầu (@ex:lgb-pseudosphere-triangle). Định lý Legendre lấy đi một phần ba số dư từ mỗi góc của một tam giác cầu nhỏ (@thm:lgb-legendre).
+- Góc holonomy của một đường cong đóng là góc quay của một trường song song quanh nó (@def:lgb-holonomy), và với biên của một miền đơn nó bằng $\iint_R K\,dA$ theo modulo $2\pi$ (@thm:lgb-holonomy). Quanh vĩ tuyến $v_0$ một trường song song quay một góc $-2\pi\sin v_0$ (@prop:lgb-foucault), nên một con lắc Foucault quay một góc $360^\circ\sin v_0$ trong một ngày thiên văn. @alg:lgb-holonomy tìm góc này bằng cách giải @eq:lgb-parallel dọc theo đường cong.
+- Nơi $K \le 0$, hai cung trắc địa từ $\mathbf{p}$ tới $\mathbf{q}$ không bao giờ bao một miền đơn (@prop:lgb-no-digon), và một đường trắc địa đóng không bao giờ bao một miền đơn (@cor:lgb-no-closed-geodesic). Holonomy của các vòng kín nhỏ quanh $\mathbf{p}$ chia cho diện tích của chúng tiến tới $K(\mathbf{p})$ (@prop:lgb-small-loop).
