@@ -114,4 +114,4 @@ def chapter_graph(c):
             c.rounded_rect(x, y - 0.17, x + 0.34, y + 0.17, 0.05, color=col, width=0.6, fill=tint(col, 0.88))
             words = f"Part {roman}: {name}"
             c.text((x + 0.45, y), words, pos="right", size=SMALL)
-            x += 1.0 + 0.2 * len(words)
+            x += 1.0 + 0.2 * max(len(words), 20)   # room for a longer translation of a short name
