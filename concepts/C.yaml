@@ -825,77 +825,97 @@
 - id: adams-bashforth-method
   term:
     en: Adams-Bashforth method
+    vi: phương pháp Adams-Bashforth
   forms:
     en: [Adams-Bashforth methods]
+    vi: [các phương pháp Adams-Bashforth]
   home: C1/11-multistep-methods/01-lmm-adams
   prerequisites: [interpolating-polynomial, one-step-method]
 - id: adams-moulton-method
   term:
     en: Adams-Moulton method
+    vi: phương pháp Adams-Moulton
   forms:
     en: [Adams-Moulton methods]
+    vi: [các phương pháp Adams-Moulton]
   home: C1/11-multistep-methods/01-lmm-adams
   prerequisites: [adams-bashforth-method]
 - id: predictor-corrector-method
   term:
     en: predictor-corrector method
+    vi: phương pháp dự báo và hiệu chỉnh
   forms:
     en: [predictor-corrector methods]
+    vi: [các phương pháp dự báo và hiệu chỉnh]
   home: C1/11-multistep-methods/01-lmm-adams
   prerequisites: [adams-moulton-method]
 - id: linear-multistep-method
   term:
     en: linear multistep method
+    vi: phương pháp đa bước tuyến tính
   forms:
     en: [linear multistep methods, multistep method]
+    vi: [các phương pháp đa bước tuyến tính, phương pháp đa bước]
   home: C1/11-multistep-methods/02-lmm-general
   prerequisites: [adams-bashforth-method]
 - id: characteristic-polynomials-lmm
   term:
     en: characteristic polynomials of a multistep method
+    vi: các đa thức đặc trưng của một phương pháp đa bước
   forms:
     en: [first characteristic polynomial, second characteristic polynomial]
+    vi: [đa thức đặc trưng thứ nhất, đa thức đặc trưng thứ hai]
   home: C1/11-multistep-methods/02-lmm-general
   prerequisites: [linear-multistep-method]
 - id: error-constant
   term:
     en: error constant
+    vi: hằng số sai số
   home: C1/11-multistep-methods/02-lmm-general
   prerequisites: [characteristic-polynomials-lmm, order-of-a-method]
 - id: backward-differentiation-formula
   term:
     en: backward differentiation formula
+    vi: công thức vi phân lùi
   forms:
     en: [backward differentiation formulas, BDF]
+    vi: [các công thức vi phân lùi, BDF]
   home: C1/11-multistep-methods/02-lmm-general
   prerequisites: [linear-multistep-method]
 - id: linear-difference-equation
   term:
     en: linear difference equation
+    vi: phương trình sai phân tuyến tính
   forms:
     en: [linear difference equations]
+    vi: [các phương trình sai phân tuyến tính]
   home: C1/11-multistep-methods/04-lmm-zero-stability
   prerequisites: [companion-matrix]
 - id: root-condition
   term:
     en: root condition
+    vi: điều kiện nghiệm
   home: C1/11-multistep-methods/04-lmm-zero-stability
   prerequisites: [characteristic-polynomials-lmm]
 - id: zero-stability
   term:
     en: zero-stable
+    vi: ổn định không
   forms:
     en: [zero-stability]
+    vi: [tính ổn định không]
   home: C1/11-multistep-methods/04-lmm-zero-stability
   prerequisites: [root-condition]
 - id: dahlquist-equivalence-theorem
   term:
     en: Dahlquist's equivalence theorem
+    vi: định lý tương đương của Dahlquist
   home: C1/11-multistep-methods/05-lmm-equivalence
   prerequisites: [zero-stability, consistent-method, convergent-method]
 - id: dahlquist-first-barrier
   term:
     en: first Dahlquist barrier
+    vi: rào cản Dahlquist thứ nhất
   home: C1/11-multistep-methods/06-lmm-first-barrier
   prerequisites: [zero-stability, order-of-a-method]
 # Chapter 12 Stiffness, stability regions and the second Dahlquist barrier
