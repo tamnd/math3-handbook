@@ -1189,6 +1189,8 @@ symbols:
         meaning: the eccentricity of a conic, the ratio PF / d(P, l) of the distances to the focus and to the directrix
       - scope: S24/07-polar-curves
         meaning: the eccentricity of a conic, the ratio PF / d(P, l) of the distances to the focus and to the directrix
+      - scope: G2/06-conics-quadrics
+        meaning: the eccentricity of a conic, the ratio PF / dist(P, d) of the distances to the focus and to the directrix
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
@@ -2479,6 +2481,8 @@ symbols:
         meaning: the center of a ring R, the elements that commute with every element
       - scope: D2/10-polya
         meaning: the cycle index of a permutation group G, the mean of p_1^{m_1(g)} ... p_n^{m_n(g)} over g in G
+      - scope: G2/06-conics-quadrics
+        meaning: the set of the real points of a conic or a quadric q, the zeros of the polynomial q
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -3507,6 +3511,15 @@ symbols:
   - latex: '\operatorname{conv} .'
     meaning: the convex hull of a set of points, the set of its convex combinations
     concept: convex-hull
+    volume: G2
+  # G2 Classical Geometry, Chapter 6: Conics and quadrics through quadratic forms
+  - latex: '\hat A'
+    meaning: the symmetric matrix of a conic or a quadric q, with q(x) = \hat x^T \hat A \hat x
+    concept: conic-matrix
+    volume: G2
+  - latex: '\hat x'
+    meaning: the point x with the coordinate 1 added, as (x_1, x_2, 1)
+    concept: conic-matrix
     volume: G2
   # P2 Statistics, Chapter 6
   - latex: 'H_1'

@@ -57,7 +57,7 @@ Conversely, let $\hat A w = 0$ for a real vector $w \ne 0$. If $w_3 \ne 0$, scal
 If $w_3 = 0$, then $w = (v, 0)$ with $v \ne 0$, $A v = 0$ and $b^{\mathsf T} v = 0$. Choose an invertible $M$ with the second column $v$, and use $x = M x'$. Now the second row and column of $\hat A'$ are zero, so $q$ does not depend on $x_2'$. It is a polynomial $\alpha x_1'^2 + 2 \beta x_1' + \gamma$ in one variable, with $\alpha \ne 0$ since $A' \ne 0$. Over $\mathbb{C}$ it is $\alpha (x_1' - r_1)(x_1' - r_2)$. In both cases $q$ is a product of two factors of degree $1$, and the change of coordinates keeps this.
 :::
 
-The proof shows more. In the first case $Z(q)$ is two real lines through $p$, one line through $p$, or the point $p$ alone, as the discriminant $\beta^2 - \alpha\gamma$ is positive, zero or negative. In the second case $Z(q)$ is two parallel lines, one line, or empty. So the real points of a degenerate conic lie on at most two real lines.
+The proof shows more. In the first case $Z(q)$ is two real lines through $p$, one line through $p$, or only the point $p$, as the discriminant $\beta^2 - \alpha\gamma$ is positive, zero or negative. In the second case $Z(q)$ is two parallel lines, one line, or empty. So the real points of a degenerate conic lie on at most two real lines.
 
 ::: check chk:cnq-matrices
 1. Write the matrix $\hat A$ of the conic $2xy - 4x + 6y - 1$.

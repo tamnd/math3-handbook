@@ -164,3 +164,28 @@ func TestMeets(t *testing.T) {
 		t.Errorf("Meets on a line of the conic = %d, want -1", got)
 	}
 }
+
+func TestTextExamples(t *testing.T) {
+	// The conic through five points of the text.
+	q, err := FivePoints([5]Point{Pt(0, 0), Pt(3, 1), Pt(1, 3), Pt(-1, 2), Pt(2, -1)})
+	if err != nil {
+		t.Fatal(err)
+	}
+	if want := scale(New(11, 10, 11, -35, -35, 0), quo(q.XX, R(11, 1))); q.String() != want.String() {
+		t.Errorf("FivePoints gives %v, want %v", q, want)
+	}
+	if k, _ := Classify(q); k != Ellipse {
+		t.Errorf("type %v, want ellipse", k)
+	}
+	if _, _, detM := Invariants(New(11, 10, 11, -35, -35, 0)); detM.Cmp(R(-3675, 1)) != 0 {
+		t.Errorf("det M = %v, want -3675", detM)
+	}
+	// The hyperbola xy = 1 needs the second kind of step in Signature.
+	if k, _ := Classify(New(0, 1, 0, 0, 0, -1)); k != Hyperbola {
+		t.Errorf("type of xy - 1 is %v, want hyperbola", k)
+	}
+	// The line y = 1 meets the parabola y = x^2 twice.
+	if got := Meets(New(1, 0, 0, 0, -1, 0), Pt(0, 1), Pt(1, 0)); got != 2 {
+		t.Errorf("Meets = %d, want 2", got)
+	}
+}

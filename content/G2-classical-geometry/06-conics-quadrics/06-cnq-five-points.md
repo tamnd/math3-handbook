@@ -26,7 +26,7 @@ The line with the direction $v$ is a tangent line exactly when $v \cdot (A P + b
 
 So $A P + b$, half the gradient of $q$ at $P$, is a normal vector of the tangent line. A point of a nondegenerate conic has exactly one tangent line. The crossing point of two lines is a point where each line through it is a tangent line, and only degenerate conics have such points.
 
-The formula $\hat X^{\mathsf T} \hat A \hat x = 0$ makes sense for each point $X$. If $X$ is off the conic, it gives the [[pole-and-polar>|polar]] of $X$, which Chapter 9 studies. Here is one fact about it. If the tangent line at a point $T$ of the conic passes through $X$, then $\hat T^{\mathsf T} \hat A \hat X = 0$, and since $\hat A$ is symmetric, $\hat X^{\mathsf T} \hat A \hat T = 0$. So $T$ lies on the polar of $X$. For example, the polar of $X = (2, 0)$ with respect to the unit circle $x^2 + y^2 - 1$ is $2x - 1 = 0$, and the two tangent lines from $X$ touch the circle at $(1/2, \pm \sqrt3/2)$.
+The formula $\hat X^{\mathsf T} \hat A \hat x = 0$ makes sense for each point $X$. If $X$ is off the conic, it gives the [[pole-and-polar>|polar]] of $X$, which Chapter 9 studies. If the tangent line at $T$ passes through $X$, then $\hat X^{\mathsf T} \hat A \hat T = \hat T^{\mathsf T} \hat A \hat X = 0$, so $T$ lies on the polar of $X$. For example, the polar of $(2, 0)$ with respect to the circle $x^2 + y^2 - 1$ is $2x - 1 = 0$, and the tangent lines from $(2, 0)$ touch the circle at $(1/2, \pm \sqrt3/2)$.
 
 ## Lines in a conic
 
@@ -60,9 +60,7 @@ For part 2, let $q_1$ and $q_2$ be conics through the five points that are not m
 For part 3, recall from @sec:cnq-matrices that the real points of a degenerate conic lie on at most two lines. If the conic through the five points were degenerate, three of the points would lie on one of these lines. Conversely, if three of the points lie on a line, each conic through them contains the line by @lem:cnq-line-in-conic.
 :::
 
-In part 2 the condition is needed: if $P_1, \dots, P_4$ lie on a line $\ell$, each product $\ell m$ with a line $m$ through $P_5$ is a conic through the five points. To compute the conic, solve the five equations. A neat way to write the answer is a determinant: the conic through $P_1, \dots, P_5$ is
-$$ \det \begin{pmatrix} x^2 & xy & y^2 & x & y & 1 \\ x_1^2 & x_1 y_1 & y_1^2 & x_1 & y_1 & 1 \\ \vdots & & & & & \vdots \\ x_5^2 & x_5 y_5 & y_5^2 & x_5 & y_5 & 1 \end{pmatrix} = 0 , $$
-with $P_i = (x_i, y_i)$, since the determinant is zero when $(x, y)$ is one of the $P_i$. If the conic is unique, this determinant is not the zero polynomial (@exr:cnq-five-det).
+In part 2 the condition is needed: if $P_1, \dots, P_4$ lie on a line $\ell$, each product $\ell m$ with a line $m$ through $P_5$ is a conic through the five points. To compute the conic, solve the five equations.
 
 ::: example ex:cnq-five-points (The conic through five points)
 Let $P_1 = (0, 0)$, $P_2 = (3, 1)$, $P_3 = (1, 3)$, $P_4 = (-1, 2)$, $P_5 = (2, -1)$, and write $q = a x^2 + h xy + a' y^2 + d x + e y + c$. The point $P_1$ gives $c = 0$. Swapping $x$ and $y$ swaps $P_2$ with $P_3$ and $P_4$ with $P_5$, so the conic is symmetric, with $a' = a$ and $e = d$. The other points give
@@ -82,7 +80,7 @@ Four points, one fewer than five, leave one ratio free. So the conics through fo
 Let $q_1$ and $q_2$ be conics that are not multiples of each other. The **pencil of conics** spanned by $q_1$ and $q_2$ is the family of the polynomials $s q_1 + t q_2$, with $(s, t) \ne (0, 0)$ and up to a factor.
 :::
 
-Each member of the pencil passes through each common point of $q_1$ and $q_2$. A member can have the quadratic part $0$, as $x^2 + y$ and $x^2$ give the member $y$. This happens for at most one ratio $s : t$.
+Each member of the pencil passes through each common point of $q_1$ and $q_2$.
 
 ::: proposition prop:cnq-pencil (The pencil through four points)
 Let $P_1, \dots, P_4$ be four points, no three on a line, and let $\ell_{ij}$ be the polynomial of the line $P_i P_j$. The conics through the four points are the members of the pencil spanned by $\ell_{12} \ell_{34}$ and $\ell_{13} \ell_{24}$. Each member is a conic, and exactly three members are degenerate: the pairs of lines $\ell_{12} \ell_{34}$, $\ell_{13} \ell_{24}$ and $\ell_{14} \ell_{23}$.
@@ -94,7 +92,7 @@ The polynomials of degree at most $2$ that are zero at the four points form the 
 Let $q$ be a degenerate member. By @sec:cnq-matrices its real points lie on at most two lines. These lines contain the four points, and no three points lie on one line, so each line contains exactly two of them, say $P_1$, $P_2$ on the first and $P_3$, $P_4$ on the second. By @lem:cnq-line-in-conic, $q = \ell_{12} m$, and $m$ is zero at $P_3$ and $P_4$. So $q$ is a multiple of $\ell_{12} \ell_{34}$. The three ways to split the four points into two pairs give the three degenerate members.
 :::
 
-In matrix terms, the member $s q_1 + t q_2$ has the matrix $s \hat A_1 + t \hat A_2$, and $\det(s \hat A_1 + t \hat A_2)$ is a homogeneous polynomial of degree $3$ in $s$ and $t$. Its three roots $s : t$ are the three degenerate members.
+In matrix terms, the degenerate members are the roots $s : t$ of $\det(s \hat A_1 + t \hat A_2) = 0$, a homogeneous equation of degree $3$.
 
 ::: example ex:cnq-pencil (The pencil through the corners of a square)
 Let the four points be $(\pm 1, \pm 1)$. The pairs of lines $x^2 - 1$ and $y^2 - 1$ pass through them, so the pencil is $s (x^2 - 1) + t (y^2 - 1)$, with the matrix $\operatorname{diag}(s, t, -s - t)$ and the determinant $-s t (s + t)$. The roots $t = 0$, $s = 0$ and $s = -t$ give the two vertical lines, the two horizontal lines and the two diagonals $x^2 - y^2$. For $s t > 0$ the member is an ellipse, the circle $x^2 + y^2 = 2$ when $s = t$. For $s t < 0$ and $s \ne -t$ it is a hyperbola. @fig:cnq-pencil shows the pencil.
@@ -103,9 +101,6 @@ Let the four points be $(\pm 1, \pm 1)$. The pairs of lines $x^2 - 1$ and $y^2 -
 ::: figure fig:cnq-pencil {fig=g2-cnq-pencil width=0.9}
 The pencil of conics through the four points $(\pm 1, \pm 1)$. (a) Its three degenerate members: two vertical lines, two horizontal lines and the two diagonals. (b) Some other members: a circle and two ellipses, drawn solid, and four hyperbolas, drawn dashed.
 :::
-
-The pencil gives a second way to find the conic through five points $P_1, \dots, P_5$, no three on a line: it is the member of the pencil through $P_1, \dots, P_4$ that passes through $P_5$, namely
-$$ q = q_2(P_5) \, q_1 - q_1(P_5) \, q_2 , \qquad q_1 = \ell_{12} \ell_{34} , \quad q_2 = \ell_{13} \ell_{24} . $$
 
 ::: check chk:cnq-five-points
 1. Find the tangent line of the ellipse $x^2 + 4y^2 = 8$ at the point $(2, 1)$.

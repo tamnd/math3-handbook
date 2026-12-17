@@ -2,4 +2,4 @@ title: Conics and quadrics through quadratic forms
 budget: 24
 concepts: [conic-matrix, dandelin-sphere, degenerate-conic, quadric, ellipsoid, hyperboloid-of-one-sheet, hyperboloid-of-two-sheets, elliptic-paraboloid, hyperbolic-paraboloid, quadric-ruling, pencil-of-conics]
 figures: [g2-cnq-opening, g2-cnq-focus-directrix, g2-cnq-dandelin, g2-cnq-reflective, g2-cnq-normal-form, g2-cnq-quadrics, g2-cnq-rulings, g2-cnq-five-points, g2-cnq-pencil]
-sources: [dandelin1822, heath1896, sylvester1852, brannan2012, glaeser2016, berger1987, stillwell2005, mathlib2026]
+sources: [dandelin1822, heath1896, sylvester1852, brannan2012, glaeser2016, bergerpansu1984, mathlib2026]

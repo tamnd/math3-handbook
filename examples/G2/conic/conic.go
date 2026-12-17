@@ -233,6 +233,8 @@ func FivePoints(p [5]Point) (Conic, error) {
 	return Conic{c[0], c[1], c[2], c[3], c[4], c[5]}, nil
 }
 
+// endregion fivepoints
+
 // reduce brings m to reduced row echelon form in place and returns the pivot
 // column of each nonzero row.
 func reduce(m [][]*big.Rat) []int {
@@ -264,8 +266,6 @@ func reduce(m [][]*big.Rat) []int {
 	}
 	return pivots
 }
-
-// endregion fivepoints
 
 // region meet
 

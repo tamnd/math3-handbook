@@ -852,6 +852,107 @@
   home: G2/05-affine-geometry/06-afg-convexity
   prerequisites: [affine-combination]
   mathlib: convexHull
+# G2 Classical Geometry, Chapter 6: Conics and quadrics through quadratic forms.
+# conic-section (S24) already carries the forms conic and conics; this chapter does not home a second conic id.
+- id: dandelin-sphere
+  term:
+    en: Dandelin sphere
+    vi: mặt cầu Dandelin
+  forms:
+    en: [Dandelin spheres]
+    vi: [các mặt cầu Dandelin]
+  home: G2/06-conics-quadrics/01-cnq-conics
+  prerequisites: [conic-section, sphere, cone]
+- id: conic-matrix
+  term:
+    en: matrix of a conic
+    vi: ma trận của cônic
+  forms:
+    en: [matrix of the conic, matrices of conics]
+    vi: [ma trận của đường cônic]
+  home: G2/06-conics-quadrics/02-cnq-matrices
+  prerequisites: [conic-section, quadratic-form]
+- id: degenerate-conic
+  term:
+    en: degenerate conic
+    vi: cônic suy biến
+  forms:
+    en: [degenerate conics, nondegenerate conic, nondegenerate conics]
+    vi: [cônic không suy biến]
+  home: G2/06-conics-quadrics/02-cnq-matrices
+  prerequisites: [conic-matrix, determinant]
+- id: quadric
+  term:
+    en: quadric
+    vi: mặt bậc hai
+  forms:
+    en: [quadrics, quadric surface, quadric surfaces]
+    vi: [các mặt bậc hai]
+  home: G2/06-conics-quadrics/05-cnq-quadrics
+  prerequisites: [quadratic-form, conic-matrix]
+- id: ellipsoid
+  term:
+    en: ellipsoid
+    vi: mặt ellipsoid
+  forms:
+    en: [ellipsoids]
+    vi: []
+  home: G2/06-conics-quadrics/05-cnq-quadrics
+  prerequisites: [quadric, signature]
+- id: hyperboloid-of-one-sheet
+  term:
+    en: hyperboloid of one sheet
+    vi: mặt hyperboloid một tầng
+  forms:
+    en: [hyperboloids of one sheet]
+    vi: []
+  home: G2/06-conics-quadrics/05-cnq-quadrics
+  prerequisites: [quadric, signature]
+- id: hyperboloid-of-two-sheets
+  term:
+    en: hyperboloid of two sheets
+    vi: mặt hyperboloid hai tầng
+  forms:
+    en: [hyperboloids of two sheets]
+    vi: []
+  home: G2/06-conics-quadrics/05-cnq-quadrics
+  prerequisites: [quadric, signature]
+- id: elliptic-paraboloid
+  term:
+    en: elliptic paraboloid
+    vi: mặt paraboloid elliptic
+  forms:
+    en: [elliptic paraboloids]
+    vi: []
+  home: G2/06-conics-quadrics/05-cnq-quadrics
+  prerequisites: [quadric, signature]
+- id: hyperbolic-paraboloid
+  term:
+    en: hyperbolic paraboloid
+    vi: mặt paraboloid hyperbolic
+  forms:
+    en: [hyperbolic paraboloids]
+    vi: [mặt yên ngựa]
+  home: G2/06-conics-quadrics/05-cnq-quadrics
+  prerequisites: [quadric, signature]
+- id: quadric-ruling
+  term:
+    en: ruling
+    vi: họ đường sinh thẳng
+  forms:
+    en: [rulings]
+    vi: []
+  home: G2/06-conics-quadrics/05-cnq-quadrics
+  prerequisites: [line, quadric]
+- id: pencil-of-conics
+  term:
+    en: pencil of conics
+    vi: chùm cônic
+  forms:
+    en: [pencils of conics]
+    vi: []
+  home: G2/06-conics-quadrics/06-cnq-five-points
+  prerequisites: [conic-section, degenerate-conic]
 # G2 Classical Geometry, Chapter 7: Spherical geometry.
 # angle-excess is the spherical excess of a triangle; G3 plans angle-defect for a mesh.
 - id: great-circle
