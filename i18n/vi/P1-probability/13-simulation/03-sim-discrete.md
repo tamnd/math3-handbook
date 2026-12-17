@@ -1,7 +1,7 @@
 ---
 title: Các phân phối rời rạc
 source: content/P1-probability/13-simulation/03-sim-discrete.md
-source_hash: "bc089398"
+source_hash: "3e37efd6"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,9 +28,6 @@ Bộ lấy mẫu rút một cột $I$ đều trên $\{0, \dots, n - 1\}$ và m�
 
 ::: proposition prop:alias-correct (Mọi phân phối đều có một bảng bí danh)
 Cho $p$ là một phân phối trên $\{0, \dots, n - 1\}$. Khi đó $p$ có một bảng bí danh, và phép san bằng dưới đây xây dựng một bảng như vậy trong $O(n)$ bước. Nhiều nhất $n - 1$ cột của bảng có $\mathrm{Prob}(i) < 1$.
-:::
-
-::: lean prop:alias-correct
 :::
 
 Chứng minh được để lại cho @exr:sim-alias-split. Ý chính là chỉ ra rằng tổng chiều cao của các cột chưa hoàn thành luôn bằng số cột đó. Thuật toán dưới đây là phép san bằng trong dạng của Michael Vose (1991), người giữ các giá trị thấp và các giá trị cao trong hai danh sách [@walker1977; @vose1991].

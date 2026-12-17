@@ -26,9 +26,6 @@ The sampler draws a column $I$ uniform on $\{0, \dots, n - 1\}$ and a uniform $V
 Let $p$ be a law on $\{0, \dots, n - 1\}$. Then $p$ has an alias table, and the levelling below builds one in $O(n)$ steps. At most $n - 1$ columns of the table have $\mathrm{Prob}(i) < 1$.
 :::
 
-::: lean prop:alias-correct
-:::
-
 We leave the proof to @exr:sim-alias-split. Its plan is to show that the heights of the columns that are not yet finished always add up to their number. The algorithm below is the levelling in the form of Michael Vose (1991), who keeps the low and the high values in two lists [@walker1977; @vose1991].
 
 ::: algorithm alg:alias-method (The alias method)

@@ -19,9 +19,6 @@ Let $F$ be a distribution function.
 Part 1 is @thm:quantile-transform: by the switching rule, $\mathbb{P}(X \le x) = \mathbb{P}(U \le F(x)) = F(x)$. We leave part 2 to @exr:sim-integral-transform.
 :::
 
-::: lean thm:inverse-transform
-:::
-
 Part 2 is called the probability integral transform. It needs the continuity of $F$: for a coin with $X \in \{0, 1\}$, $F(X)$ takes only the values $\frac12$ and 1. @sec:sim-testing uses part 2 to turn every test of a continuous sampler into a test of uniform numbers.
 
 ::: algorithm alg:inverse-transform (Inverse transform sampling)

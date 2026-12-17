@@ -1,7 +1,7 @@
 ---
 title: Số giả ngẫu nhiên
 source: content/P1-probability/13-simulation/01-sim-generators.md
-source_hash: "3b4ab6c1"
+source_hash: "bd23462c"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,9 +24,6 @@ Cho một bộ sinh có $|\Sigma| = N$ trạng thái. Khi đó với mỗi hạt
 
 ::: proof
 $N + 1$ trạng thái $s_0, s_1, \dots, s_N$ nằm trong một tập có $N$ phần tử, nên theo nguyên lý chuồng bồ câu có hai trạng thái bằng nhau: $s_\mu = s_{\mu + \lambda}$ với một $\mu \ge 0$ và một $\lambda \ge 1$ nào đó thỏa $\mu + \lambda \le N$. Bước là một ánh xạ, nên $s_{\mu + 1} = f(s_\mu) = f(s_{\mu + \lambda}) = s_{\mu + \lambda + 1}$, và theo quy nạp $s_{k + \lambda} = s_k$ với mọi $k \ge \mu$. Các đầu ra $u_k = g(s_k)$ lặp lại theo cùng cách đó.
-:::
-
-::: lean prop:sim-period
 :::
 
 Số $\lambda$ nhỏ nhất như vậy là [chu kỳ]{.idx} của bộ sinh từ hạt giống đó. Một mô phỏng dùng nhiều số hơn chu kỳ sẽ dùng cùng các số hai lần, và khi đó các khoảng sai số của nó là sai. Một bộ sinh tốt có chu kỳ vượt xa mọi nhu cầu sử dụng: các bộ sinh của Go dưới đây có chu kỳ $2^{128}$ hoặc lớn hơn.

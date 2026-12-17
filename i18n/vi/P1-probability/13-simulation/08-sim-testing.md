@@ -1,7 +1,7 @@
 ---
 title: Kiểm định một bộ sinh và một bộ lấy mẫu
 source: content/P1-probability/13-simulation/08-sim-testing.md
-source_hash: "583ef660"
+source_hash: "de31a919"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,9 +26,6 @@ Nếu $n$ giá trị độc lập và mỗi giá trị rơi vào ô $i$ với x�
 ::: proof
 Mỗi $O_i$ là số lần thành công trong $n$ phép thử độc lập với xác suất $p_i$, nên $O_i$ có phân phối nhị thức với trung bình $n p_i$ và phương sai $n p_i (1 - p_i)$ (@thm:binomial-mean-variance). Vậy $\mathbb{E}[(O_i - E_i)^2] = n p_i (1 - p_i)$, và
 $$ \mathbb{E}[X^2] = \sum_{i=1}^{k} \frac{n p_i (1 - p_i)}{n p_i} = \sum_{i=1}^{k} (1 - p_i) = k - 1 . $$
-:::
-
-::: lean prop:sim-chi-squared-mean
 :::
 
 Trung bình là $k - 1$ chứ không phải $k$ vì các tần số có tổng bằng $n$: một khi đã biết $k - 1$ tần số, tần số cuối cùng được xác định. Năm 1900, Karl Pearson chứng minh rằng phân phối của $X^2$ tiến đến phân phối khi bình phương với $k - 1$ bậc tự do, $\chi^2(k - 1)$ của @def:cl-chi-squared, khi $n \to \infty$ [@pearson1900]. Ta phát biểu điều này mà không chứng minh. Phép xấp xỉ tốt khi mỗi $E_i$ ít nhất bằng 5. Các điểm 95 phần trăm của các phân phối này, tức là các số $c$ với $\mathbb{P}(\chi^2(k - 1) > c) = 0.05$, là:

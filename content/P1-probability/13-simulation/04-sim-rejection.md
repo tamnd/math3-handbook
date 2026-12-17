@@ -42,9 +42,6 @@ $$ \mathbb{P}(N = k, \ X \le x) = \Big( 1 - \frac1M \Big)^{k-1} \frac{F(x)}{M} =
 Sum over $k \ge 1$: $\mathbb{P}(X \le x) = F(x)$, which is part 2. Then the last display reads $\mathbb{P}(N = k, X \le x) = \mathbb{P}(N = k) \mathbb{P}(X \le x)$, and this is the independence of $N$ and $X$ (@thm:jd-independence-criterion).
 :::
 
-::: lean thm:rejection-correct
-:::
-
 Part 3 has a use. The time that a rejection sampler takes says nothing about the value that it returns, so a slow round does not bias the sample.
 
 ::: algorithm alg:rejection (Rejection sampling)

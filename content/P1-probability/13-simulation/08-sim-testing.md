@@ -24,9 +24,6 @@ Each $O_i$ is the number of successes in $n$ independent trials with the probabi
 $$ \mathbb{E}[X^2] = \sum_{i=1}^{k} \frac{n p_i (1 - p_i)}{n p_i} = \sum_{i=1}^{k} (1 - p_i) = k - 1 . $$
 :::
 
-::: lean prop:sim-chi-squared-mean
-:::
-
 The mean is $k - 1$ and not $k$ because the counts add up to $n$: once $k - 1$ of them are known, the last one is fixed. Karl Pearson proved in 1900 that the law of $X^2$ tends to the chi-squared law with $k - 1$ degrees of freedom, $\chi^2(k - 1)$ of @def:cl-chi-squared, as $n \to \infty$ [@pearson1900]. We state this without proof. The approximation is good when each $E_i$ is at least 5. The 95 percent points of these laws, the numbers $c$ with $\mathbb{P}(\chi^2(k - 1) > c) = 0.05$, are:
 
 | $k - 1$ | 1 | 2 | 3 | 4 | 5 | 9 |

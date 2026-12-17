@@ -1,7 +1,7 @@
 ---
 title: Lấy mẫu loại bỏ
 source: content/P1-probability/13-simulation/04-sim-rejection.md
-source_hash: "9c113298"
+source_hash: "71a627b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,9 +44,6 @@ Các vòng dùng các lần rút độc lập, nên chúng là các phép thử 
 Với phần 2 và 3, biến cố $\{N = k, X \le x\}$ nói rằng các vòng $1$ đến $k - 1$ loại bỏ và vòng $k$ chấp nhận với $Y_k \le x$. Theo tính độc lập và @eq:sim-accept-joint,
 $$ \mathbb{P}(N = k, \ X \le x) = \Big( 1 - \frac1M \Big)^{k-1} \frac{F(x)}{M} = \mathbb{P}(N = k) \, F(x) . $$
 Lấy tổng theo $k \ge 1$: $\mathbb{P}(X \le x) = F(x)$, đó là phần 2. Khi đó đẳng thức cuối cùng trở thành $\mathbb{P}(N = k, X \le x) = \mathbb{P}(N = k) \mathbb{P}(X \le x)$, và đây là tính độc lập của $N$ và $X$ (@thm:jd-independence-criterion).
-:::
-
-::: lean thm:rejection-correct
 :::
 
 Phần 3 có một ứng dụng. Thời gian mà một bộ lấy mẫu loại bỏ tiêu tốn không nói gì về giá trị mà nó trả về, nên một vòng chậm không làm chệch mẫu.

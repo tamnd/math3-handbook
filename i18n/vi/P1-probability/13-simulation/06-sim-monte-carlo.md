@@ -1,7 +1,7 @@
 ---
 title: Ước lượng Monte Carlo và sai số của chúng
 source: content/P1-probability/13-simulation/06-sim-monte-carlo.md
-source_hash: "105e8bde"
+source_hash: "72c002db"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,9 +29,6 @@ $$ \mathbb{P}\Big( |\hat\theta_n - \theta| \le z \frac{\sigma}{\sqrt n} \Big) \t
 
 ::: proof
 Các biến $Y_k = h(X_k)$ độc lập với phân phối của $h(X)$ (@prop:jd-functions-independent), với kỳ vọng $\theta$ và phương sai $\sigma^2$. Phần 1 là tính tuyến tính của kỳ vọng và @thm:variance-of-sum cho các biến độc lập: $\operatorname{Var}(\hat\theta_n) = \frac{1}{n^2} \cdot n \sigma^2$. Phần 2 là luật mạnh số lớn (@thm:strong-law) cho các $Y_k$. Với phần 3, tổng chuẩn hóa $Z_n = \sqrt n (\hat\theta_n - \theta) / \sigma$ hội tụ theo phân phối đến $\mathcal N(0, 1)$ theo @thm:clt. Vì $\Phi$ liên tục, $\mathbb{P}(-z \le Z_n \le z) \to \Phi(z) - \Phi(-z) = 2\Phi(z) - 1$.
-:::
-
-::: lean thm:monte-carlo-error
 :::
 
 Trong thực hành $\sigma$ chưa biết, và chương trình dùng $s_n$ thay cho nó. Khi đó khoảng $\hat\theta_n \pm 1.96 \, s_n / \sqrt n$ có mức tiệm cận $0.95$, như @def:confidence-interval và nhận xét sau nó đã nói. Đây là khoảng sai số của một ước lượng Monte Carlo: hãy báo cáo ước lượng cùng với sai số chuẩn của nó, và người đọc có thể tự lập khoảng.
