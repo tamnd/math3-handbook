@@ -1,7 +1,7 @@
 ---
 title: Phép phối cảnh và phép xạ ảnh
 source: content/G2-classical-geometry/09-projective-maps/04-pmap-perspectivities.md
-source_hash: ""
+source_hash: "0a5bc0e4"
 translator: agent
 reviewed_by: ""
 ---

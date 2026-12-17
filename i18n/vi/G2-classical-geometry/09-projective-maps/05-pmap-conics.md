@@ -1,7 +1,7 @@
 ---
 title: Cônic trong mặt phẳng xạ ảnh
 source: content/G2-classical-geometry/09-projective-maps/05-pmap-conics.md
-source_hash: ""
+source_hash: "af96ed93"
 translator: agent
 reviewed_by: ""
 ---
