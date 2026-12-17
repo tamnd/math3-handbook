@@ -11,14 +11,14 @@ Let $\{f(\cdot\,; \theta) : \theta \in \Theta\}$ be a model given by mass functi
 $$ L(\theta) = L(\theta; x) = f(x; \theta) , \qquad \theta \in \Theta . $$
 For a sample $x = (x_1, \dots, x_n)$ of [[iid-sample|independent observations]] with the common mass or density function $f(\cdot\,; \theta)$, the likelihood is the product
 $$ L_n(\theta) = \prod_{i=1}^n f(x_i; \theta) . $$
-Where $L_n(\theta) > 0$, the **log-likelihood** is $\ell_n(\theta) = \log L_n(\theta) = \sum_{i=1}^n \log f(x_i; \theta)$, and we put $\ell_n(\theta) = -\infty$ where $L_n(\theta) = 0$.
+Where $L_n(\theta) > 0$, the **log-likelihood** is $\ell_n(\theta) = \ln L_n(\theta) = \sum_{i=1}^n \ln f(x_i; \theta)$, and we put $\ell_n(\theta) = -\infty$ where $L_n(\theta) = 0$.
 :::
 
 The product comes from independence: the joint mass or density function of an i.i.d. sample is the product of the marginal ones (@def:desc-iid-sample). The logarithm turns the product into a sum, which is easier to differentiate and easier to study with the laws of large numbers. The logarithm is increasing, so $L_n$ and $\ell_n$ have their maxima at the same points.
 
 ::: example ex:mle-seeds
 In the opening problem, $X$ has the law $\operatorname{Bin}(20, p)$ and $x = 7$. The likelihood is $L(p) = \binom{20}{7} p^7 (1-p)^{13}$ on $[0, 1]$, and the log-likelihood on $(0, 1)$ is
-$$ \ell(p) = \log \binom{20}{7} + 7 \log p + 13 \log(1 - p) . $$
+$$ \ell(p) = \ln \binom{20}{7} + 7 \ln p + 13 \ln(1 - p) . $$
 Suppose Minh had recorded each seed instead of the count, as 20 Bernoulli observations $x_i \in \{0, 1\}$ with $\sum x_i = 7$. Then $L_{20}(p) = \prod_i p^{x_i} (1-p)^{1-x_i} = p^7 (1-p)^{13}$. The two likelihoods differ by the factor $\binom{20}{7}$, which does not depend on $p$.
 :::
 
@@ -30,7 +30,7 @@ For a density, $f(x; \theta)$ is not a probability. A measuring device records a
 
 ::: example ex:mle-exponential-likelihood
 Lan measures the times between five calls to a help desk, in minutes: 1.2, 0.4, 2.3, 0.9 and 1.7. In the exponential model with the rate $\lambda > 0$ (@def:exponential-law), the density is $\lambda e^{-\lambda t}$ for $t \ge 0$. The sum of the times is $6.5$, so
-$$ L_5(\lambda) = \prod_{i=1}^5 \lambda e^{-\lambda t_i} = \lambda^5 e^{-6.5 \lambda} , \qquad \ell_5(\lambda) = 5 \log \lambda - 6.5 \lambda . $$
+$$ L_5(\lambda) = \prod_{i=1}^5 \lambda e^{-\lambda t_i} = \lambda^5 e^{-6.5 \lambda} , \qquad \ell_5(\lambda) = 5 \ln \lambda - 6.5 \lambda . $$
 The likelihood depends on the data only through the number 5 and the sum 6.5.
 :::
 

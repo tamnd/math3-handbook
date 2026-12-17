@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/P2-statistics/11-analysis-of-variance/solutions.md
-source_hash: "58053b90"
+source_hash: "a8b8c340"
 translator: agent
 reviewed_by: ""
 ---
@@ -113,7 +113,7 @@ Trong chứng minh của @prop:anova-orthogonal-contrasts, $\operatorname{SS}_l$
 :::
 
 ::: solution exr:anova-fisher-z
-Ánh xạ $F \mapsto \frac12\log F$ là tăng, nên $\mathbb{P}(z > \frac12\log F_{m,n,\alpha}) = \mathbb{P}(F > F_{m,n,\alpha}) = \alpha$. Với Lan, $z = \frac12\log 9.44 = 1.12$, và điểm là $\frac12\log 3.239 = 0.59$. Phân phối của $z$ gần chuẩn hơn phân phối của $F$, và các điểm của nó thay đổi chậm theo số bậc tự do, nên một bảng ngắn kèm nội suy dùng được cho nhiều trường hợp [@fisher1925].
+Ánh xạ $F \mapsto \frac12\ln F$ là tăng, nên $\mathbb{P}(z > \frac12\ln F_{m,n,\alpha}) = \mathbb{P}(F > F_{m,n,\alpha}) = \alpha$. Với Lan, $z = \frac12\ln 9.44 = 1.12$, và điểm là $\frac12\ln 3.239 = 0.59$. Phân phối của $z$ gần chuẩn hơn phân phối của $F$, và các điểm của nó thay đổi chậm theo số bậc tự do, nên một bảng ngắn kèm nội suy dùng được cho nhiều trường hợp [@fisher1925].
 :::
 
 ::: solution exr:anova-scheffe-tukey

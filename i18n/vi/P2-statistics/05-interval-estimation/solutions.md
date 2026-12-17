@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P2-statistics/05-interval-estimation/solutions.md
-source_hash: e9706a12
+source_hash: "779bf1ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,14 +34,14 @@ reviewed_by: ""
 
 ::: answer chk:cint-wald
 1. $\hat\lambda = \frac{1}{2.4} = 0.4167$, và sai số chuẩn là $\frac{\hat\lambda}{\sqrt{50}} = 0.0589$. Khoảng là $0.4167 \pm 0.1155 = [0.301, 0.532]$.
-2. $g'(\lambda) = \sqrt{I(\lambda)} = \frac1\lambda$ cho $g(\lambda) = \log\lambda$, và $\sqrt n (\log\hat\lambda - \log\lambda) \to \mathcal N(0, 1)$ theo phân phối.
-3. $\log\hat\lambda \pm \frac{1.96}{\sqrt{50}} = -0.876 \pm 0.277$, và ánh xạ mũ cho $[0.316, 0.550]$. Khoảng này không đối xứng quanh $\hat\lambda$.
+2. $g'(\lambda) = \sqrt{I(\lambda)} = \frac1\lambda$ cho $g(\lambda) = \ln\lambda$, và $\sqrt n (\ln\hat\lambda - \ln\lambda) \to \mathcal N(0, 1)$ theo phân phối.
+3. $\ln\hat\lambda \pm \frac{1.96}{\sqrt{50}} = -0.876 \pm 0.277$, và ánh xạ mũ cho $[0.316, 0.550]$. Khoảng này không đối xứng quanh $\hat\lambda$.
 :::
 
 ::: answer chk:cint-likelihood
-1. Với $\ell(p) = 7 \log p + 13 \log(1 - p)$ và $\hat p = 0.35$, khoảng là tập các $p$ với $2\bigl(\ell(0.35) - \ell(p)\bigr) \le 3.841$.
-2. Là hàm của $\mu = \frac1\lambda$, hàm log hợp lý là $-n\log\mu - \frac{s}{\mu}$, và tại $\mu$ nó nhận cùng giá trị mà $\ell$ nhận tại $\lambda = \frac1\mu$. Giá trị cực đại là như nhau, nên hai tập của định nghĩa tương ứng với nhau qua $x \mapsto \frac1x$.
-3. Nếu tổng số đếm $t$ dương, thì $\ell(\lambda) = t \log\lambda - n\lambda \to -\infty$ khi $\lambda \to 0$, nên bất đẳng thức không thỏa mãn ở gần 0.
+1. Với $\ell(p) = 7 \ln p + 13 \ln(1 - p)$ và $\hat p = 0.35$, khoảng là tập các $p$ với $2\bigl(\ell(0.35) - \ell(p)\bigr) \le 3.841$.
+2. Là hàm của $\mu = \frac1\lambda$, hàm log hợp lý là $-n\ln\mu - \frac{s}{\mu}$, và tại $\mu$ nó nhận cùng giá trị mà $\ell$ nhận tại $\lambda = \frac1\mu$. Giá trị cực đại là như nhau, nên hai tập của định nghĩa tương ứng với nhau qua $x \mapsto \frac1x$.
+3. Nếu tổng số đếm $t$ dương, thì $\ell(\lambda) = t \ln\lambda - n\lambda \to -\infty$ khi $\lambda \to 0$, nên bất đẳng thức không thỏa mãn ở gần 0.
 :::
 
 ::: answer chk:cint-prediction
@@ -106,7 +106,7 @@ Khoảng cho tốc độ là $[\frac{\chi^2_{10, 0.975}}{13}, \frac{\chi^2_{10, 
 
 ::: solution exr:cint-one-sided-exact
 1. $F_p(x) = P_p(X \le x)$ giảm theo $p$ khi $x < n$. Vậy $p > p_U^1(x)$ khi và chỉ khi $F_p(x) < \alpha$. Cho $x^*$ là $x$ lớn nhất với $F_p(x) < \alpha$. Khi đó $P_p(p > p_U^1(X)) = P_p(X \le x^*) = F_p(x^*) < \alpha$. Nếu không có $x$ nào như vậy, xác suất bằng 0.
-2. $P_p(X \le 0) = (1 - p)^n = \alpha$ cho $p_U^1(0) = 1 - \alpha^{1/n}$. Vì $\alpha^{1/n} = e^{(\log\alpha)/n} \approx 1 + \frac{\log\alpha}{n}$, ta có $p_U^1(0) \approx \frac{-\log 0.05}{n} = \frac{2.996}{n}$. Với $n = 10$, cận chính xác là 0.259, và với $n = 100$ là 0.0295.
+2. $P_p(X \le 0) = (1 - p)^n = \alpha$ cho $p_U^1(0) = 1 - \alpha^{1/n}$. Vì $\alpha^{1/n} = e^{(\ln\alpha)/n} \approx 1 + \frac{\ln\alpha}{n}$, ta có $p_U^1(0) \approx \frac{-\ln 0.05}{n} = \frac{2.996}{n}$. Với $n = 10$, cận chính xác là 0.259, và với $n = 100$ là 0.0295.
 :::
 
 ::: solution exr:cint-arcsine

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/P2-statistics/12-normal-linear-model/solutions.md
-source_hash: "8a9fd96d"
+source_hash: "3919c941"
 translator: agent
 reviewed_by: ""
 ---
@@ -129,7 +129,7 @@ $M$ đối xứng, và $\mathbf{u}^{\mathsf T}M\mathbf{u} = (C^{\mathsf T}\mathb
 :::
 
 ::: solution exr:nlm-three-tests
-1. Với $x > 0$, $x - 1 \ge \log x \ge 1 - \frac1x$. Áp dụng điều này với $x = \rho$ và nhân với $n$.
+1. Với $x > 0$, $x - 1 \ge \ln x \ge 1 - \frac1x$. Áp dụng điều này với $x = \rho$ và nhân với $n$.
 2. $\rho = 1 + \frac{qF}{n - p}$ tăng theo $F$, và mỗi thống kê tăng theo $\rho$.
 3. Mỗi kiểm định bác bỏ khi $F$ vượt một hằng số, và mức chính xác buộc hằng số đó là $F_{q, n-p, \alpha}$. Với điểm chung $\chi^2_{q, \alpha}$, các bất đẳng thức của phần 1 làm $W$ bác bỏ thường xuyên nhất và $\mathrm{LM}$ ít thường xuyên nhất.
 :::

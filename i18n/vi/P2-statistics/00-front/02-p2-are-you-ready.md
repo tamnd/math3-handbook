@@ -1,7 +1,7 @@
 ---
 title: Bạn đã sẵn sàng chưa?
 source: content/P2-statistics/00-front/02-p2-are-you-ready.md
-source_hash: "8968e476"
+source_hash: "80b5e2bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 5. $X$ có hàm mật độ $f(x) = 4x^2 e^{-2x}$ với $x > 0$. Hãy nêu tên phân phối của nó, và tìm $E X$ và $\operatorname{Var} X$.
 6. Hàm sinh mômen của phân phối Poisson với kỳ vọng $\lambda$ là $\exp(\lambda(e^t - 1))$. Dùng nó để chứng minh rằng tổng của hai biến Poisson độc lập với kỳ vọng $\lambda$ và $\mu$ có phân phối Poisson với kỳ vọng $\lambda + \mu$.
 7. Gieo một con xúc xắc cân đối 600 lần. Dùng định lý giới hạn trung tâm với hiệu chỉnh liên tục để ước tính xác suất được ít nhất 115 lần mặt sáu.
-8. $U$ có phân phối đều trên $(0, 1)$, và $X = -2 \log U$. Tìm $P(X > x)$ với $x > 0$, và nêu tên phân phối của $X$.
+8. $U$ có phân phối đều trên $(0, 1)$, và $X = -2 \ln U$. Tìm $P(X > x)$ với $x > 0$, và nêu tên phân phối của $X$.
 
 ## Đại số tuyến tính
 
@@ -32,4 +32,4 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 13. Tìm các điểm tới hạn của $f(x, y) = x^2 + xy + y^2 - 3x$, và xác định mỗi điểm là cực đại, cực tiểu hay điểm yên ngựa.
 14. Dùng tọa độ cực để chứng minh rằng $\int_{\mathbb{R}^2} e^{-(x^2 + y^2)/2} \, dx \, dy = 2\pi$. Suy ra giá trị của $\int_{-\infty}^{\infty} e^{-x^2/2} \, dx$.
-15. Cho $\ell(p) = 7 \log p + 13 \log(1 - p)$ với $0 < p < 1$. Tìm điểm tại đó $\ell$ lớn nhất, và giá trị của $\ell''$ tại điểm đó.
+15. Cho $\ell(p) = 7 \ln p + 13 \ln(1 - p)$ với $0 < p < 1$. Tìm điểm tại đó $\ell$ lớn nhất, và giá trị của $\ell''$ tại điểm đó.

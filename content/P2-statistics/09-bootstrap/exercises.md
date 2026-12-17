@@ -66,7 +66,7 @@ Let $\hat\theta = \hat\sigma_n^2$, the plug-in variance of @prop:boot-plug-in-va
 Use the package `examples/P2/bootstrap` to estimate the coverage of 95% intervals by simulation. For each of $R = 1000$ samples, call `Percentile` and `BootstrapT` with $B = 999$, and form the basic interval from the percentile interval and the estimate. Draw the samples with `rng.ExpFloat64` or `rng.Float64` from `math/rand/v2`.
 
 1. For the mean of exponential samples with the mean 1 and $n = 10$, estimate the coverage of the percentile, basic and bootstrap-t intervals. Compare with @fig:boot-coverage.
-2. For the median of exponential samples with $n = 11$, the true median is $\log 2$. Estimate the coverage of the percentile and basic intervals, with the statistic `Median`.
+2. For the median of exponential samples with $n = 11$, the true median is $\ln 2$. Estimate the coverage of the percentile and basic intervals, with the statistic `Median`.
 :::
 
 ::: exercise exr:boot-max-general {level=3}

@@ -26,7 +26,7 @@ For Poisson counts with the prior $\pi(\lambda) = \frac1\lambda$ on $(0, \infty)
 
 ## Flat in which parameter?
 
-A flat prior on $p$ is not flat on the log odds $\eta = \log\frac{p}{1-p}$. If $p \sim \operatorname{Unif}(0, 1)$, then $\eta$ has the logistic density $\frac{e^\eta}{(1 + e^\eta)^2}$, which has a peak at 0 (@exr:conj-flat-logit). So "flat" is not a property of our knowledge. It depends on the parameter that we chose to write down. Jeffreys proposed a rule that gives the same answer in every parameter [@jeffreys1946].
+A flat prior on $p$ is not flat on the log odds $\eta = \ln\frac{p}{1-p}$. If $p \sim \operatorname{Unif}(0, 1)$, then $\eta$ has the logistic density $\frac{e^\eta}{(1 + e^\eta)^2}$, which has a peak at 0 (@exr:conj-flat-logit). So "flat" is not a property of our knowledge. It depends on the parameter that we chose to write down. Jeffreys proposed a rule that gives the same answer in every parameter [@jeffreys1946].
 
 ::: definition def:conj-jeffreys (Jeffreys prior)
 For a model with one real parameter and the Fisher information $I(\theta)$ of @def:mle-fisher-information, the **Jeffreys prior** is $\pi_J(\theta) \propto \sqrt{I(\theta)}$.
@@ -45,7 +45,7 @@ The right side is the density of $\phi = g(\theta)$ when $\theta$ has the densit
 ::: example ex:conj-jeffreys-cases (Three Jeffreys priors)
 1. Bernoulli. $I(p) = \frac{1}{p(1-p)}$, so $\pi_J(p) \propto p^{-1/2}(1-p)^{-1/2}$. This is the proper law $\operatorname{Beta}(\frac12, \frac12)$, and after $k$ successes in $n$ trials the posterior is $\operatorname{Beta}(k + \frac12, n - k + \frac12)$ (@fig:conj-jeffreys).
 2. Normal mean with a known $\sigma$. $I(\mu) = \frac{1}{\sigma^2}$ is constant, so $\pi_J$ is the flat prior of @ex:conj-flat-normal.
-3. Normal standard deviation with a known mean. $I(\sigma) = \frac{2}{\sigma^2}$, so $\pi_J(\sigma) \propto \frac{1}{\sigma}$, an improper prior that is flat in $\log \sigma$.
+3. Normal standard deviation with a known mean. $I(\sigma) = \frac{2}{\sigma^2}$, so $\pi_J(\sigma) \propto \frac{1}{\sigma}$, an improper prior that is flat in $\ln \sigma$.
 :::
 
 ::: figure fig:conj-jeffreys {fig=p2-conj-jeffreys width=0.8}

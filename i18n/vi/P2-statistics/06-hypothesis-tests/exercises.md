@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P2-statistics/06-hypothesis-tests/exercises.md
-source_hash: 42daf372
+source_hash: "b7437bb7"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Dùng gói `examples/P2/hypothesis`.
 
 ::: exercise exr:hyt-prove-p-uniform {level=3}
 1. Cho $T$ có hàm phân phối liên tục, và cho $p = P_0(T \ge t)$ là giá trị p của một giả thuyết không đơn. Chứng minh lại phần thứ hai của @thm:hyt-p-uniform, từ @thm:quantile-transform.
-2. Cho $p_1, \ldots, p_k$ là các giá trị p độc lập của các giả thuyết không đơn đúng với các thống kê liên tục. Chứng minh rằng $-2 \sum_i \log p_i$ có phân phối $\chi^2(2k)$.
+2. Cho $p_1, \ldots, p_k$ là các giá trị p độc lập của các giả thuyết không đơn đúng với các thống kê liên tục. Chứng minh rằng $-2 \sum_i \ln p_i$ có phân phối $\chi^2(2k)$.
 3. Dùng phần 2 để gộp các giá trị p 0.08, 0.11 và 0.06 của ba nghiên cứu độc lập thành một kiểm định ở mức 0.05, với $\chi^2_{6, 0.05} = 12.592$.
 :::
 

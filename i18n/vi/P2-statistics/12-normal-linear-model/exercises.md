@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/P2-statistics/12-normal-linear-model/exercises.md
-source_hash: "afef6fe6"
+source_hash: "52e95789"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Gọi $\tilde{\boldsymbol{\beta}} = \hat{\boldsymbol{\beta}} - GC^{\mathsf T}M^{
 :::
 
 ::: exercise exr:nlm-three-tests {level=3}
-Trong bối cảnh của @thm:nlm-f-test, đặt $\rho = \frac{\operatorname{RSS}_0}{\operatorname{RSS}}$. Ba thống kê mẫu lớn là thống kê Wald $W = n(\rho - 1)$, thống kê tỉ số hợp lý $\mathrm{LR} = n\log\rho$ và thống kê điểm $\mathrm{LM} = n(1 - \frac1\rho)$.
+Trong bối cảnh của @thm:nlm-f-test, đặt $\rho = \frac{\operatorname{RSS}_0}{\operatorname{RSS}}$. Ba thống kê mẫu lớn là thống kê Wald $W = n(\rho - 1)$, thống kê tỉ số hợp lý $\mathrm{LR} = n\ln\rho$ và thống kê điểm $\mathrm{LM} = n(1 - \frac1\rho)$.
 
 1. Chứng tỏ rằng $W \ge \mathrm{LR} \ge \mathrm{LM}$.
 2. Chứng tỏ rằng mỗi thống kê là một hàm tăng của $F$.

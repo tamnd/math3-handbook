@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P2-statistics/03-point-estimation/solutions.md
-source_hash: "ac3f0eb8"
+source_hash: "6d38c3ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,9 +39,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:pest-exponential-families
-1. $(1 - p)^{k-1} p = \exp\big( k \log(1 - p) + \log\frac{p}{1-p} \big)$. Vậy $T(k) = k$, $h = 1$ trên $\{1, 2, \dots\}$, $\eta = \log(1 - p) < 0$, và $A(\eta) = \log\frac{1-p}{p} = \eta - \log(1 - e^\eta)$.
+1. $(1 - p)^{k-1} p = \exp\big( k \ln(1 - p) + \ln\frac{p}{1-p} \big)$. Vậy $T(k) = k$, $h = 1$ trên $\{1, 2, \dots\}$, $\eta = \ln(1 - p) < 0$, và $A(\eta) = \ln\frac{1-p}{p} = \eta - \ln(1 - e^\eta)$.
 2. $A'(\eta) = \frac{e^\eta}{1 + e^\eta} = p$ và $A''(\eta) = \frac{e^\eta}{(1 + e^\eta)^2} = p(1 - p)$.
-3. Có. Hàm mật độ là $\frac{1}{\sqrt{2\pi}} \exp\big( \frac x\theta - \frac{x^2}{2\theta^2} - \frac12 - \log\theta \big)$, với $T(x) = (x, x^2)$ và $\eta = (\frac1\theta, -\frac{1}{2\theta^2})$. Tham số tự nhiên chạy trên một đường cong, không phải một tập mở của $\mathbb{R}^2$.
+3. Có. Hàm mật độ là $\frac{1}{\sqrt{2\pi}} \exp\big( \frac x\theta - \frac{x^2}{2\theta^2} - \frac12 - \ln\theta \big)$, với $T(x) = (x, x^2)$ và $\eta = (\frac1\theta, -\frac{1}{2\theta^2})$. Tham số tự nhiên chạy trên một đường cong, không phải một tập mở của $\mathbb{R}^2$.
 :::
 
 ::: answer chk:pest-rao-blackwell
@@ -95,9 +95,9 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pest-beta-family
-1. $f(x) = \frac{1}{x(1 - x)} \exp\big( \alpha \log x + \beta \log(1 - x) - \log B(\alpha, \beta) \big)$ trên $(0, 1)$. Vậy $h(x) = \frac{1}{x(1-x)}$, $T(x) = (\log x, \log(1 - x))$, $\eta = (\alpha, \beta)$ và $B(\theta) = \log B(\alpha, \beta)$.
-2. $\big( \sum_i \log X_i, \sum_i \log(1 - X_i) \big)$, theo @prop:pest-expfam-sufficient.
-3. Với $\beta = 1$, $f(x) = \alpha x^{\alpha - 1} = \frac1x \exp(\alpha \log x + \log\alpha)$, nên $A(\eta) = -\log\eta$. Khi đó $E \log X = A'(\alpha) = -\frac1\alpha$.
+1. $f(x) = \frac{1}{x(1 - x)} \exp\big( \alpha \ln x + \beta \ln(1 - x) - \ln B(\alpha, \beta) \big)$ trên $(0, 1)$. Vậy $h(x) = \frac{1}{x(1-x)}$, $T(x) = (\ln x, \ln(1 - x))$, $\eta = (\alpha, \beta)$ và $B(\theta) = \ln B(\alpha, \beta)$.
+2. $\big( \sum_i \ln X_i, \sum_i \ln(1 - X_i) \big)$, theo @prop:pest-expfam-sufficient.
+3. Với $\beta = 1$, $f(x) = \alpha x^{\alpha - 1} = \frac1x \exp(\alpha \ln x + \ln\alpha)$, nên $A(\eta) = -\ln\eta$. Khi đó $E \ln X = A'(\alpha) = -\frac1\alpha$.
 :::
 
 ::: solution exr:pest-s2-consistent

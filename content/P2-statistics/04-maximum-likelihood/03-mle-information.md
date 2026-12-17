@@ -10,12 +10,12 @@ In this section and the next three, the parameter is one real number in an open 
 
 ::: definition def:mle-score (Score)
 The **score** of a sample is the derivative of the log-likelihood,
-$$ S_n(\theta) = \ell_n'(\theta) = \sum_{i=1}^n \frac{\partial}{\partial\theta} \log f(x_i; \theta) . $$
-We write $S(\theta; x) = \frac{\partial}{\partial\theta} \log f(x; \theta)$ for the score of one observation.
+$$ S_n(\theta) = \ell_n'(\theta) = \sum_{i=1}^n \frac{\partial}{\partial\theta} \ln f(x_i; \theta) . $$
+We write $S(\theta; x) = \frac{\partial}{\partial\theta} \ln f(x; \theta)$ for the score of one observation.
 :::
 
 ::: example ex:mle-poisson-score
-For Poisson counts, $\log f(x; \lambda) = x \log\lambda - \lambda - \log x!$, so $S(\lambda; x) = \frac{x}{\lambda} - 1$ and $S_n(\lambda) = \frac{T}{\lambda} - n$ with $T = \sum_i x_i$. @fig:mle-score draws $S_{20}$ for five simulated samples of size 20 from the law with $\lambda = 3$. Each curve falls, and it crosses 0 at its own mean $\frac{T}{20}$: at 3.35, 2.6, 3.25, 2.8 and 3.3. At the true value $\lambda = 3$ the five scores are scattered around 0.
+For Poisson counts, $\ln f(x; \lambda) = x \ln\lambda - \lambda - \ln x!$, so $S(\lambda; x) = \frac{x}{\lambda} - 1$ and $S_n(\lambda) = \frac{T}{\lambda} - n$ with $T = \sum_i x_i$. @fig:mle-score draws $S_{20}$ for five simulated samples of size 20 from the law with $\lambda = 3$. Each curve falls, and it crosses 0 at its own mean $\frac{T}{20}$: at 3.35, 2.6, 3.25, 2.8 and 3.3. At the true value $\lambda = 3$ the five scores are scattered around 0.
 :::
 
 ::: figure fig:mle-score {fig=p2-mle-score width=1}
@@ -46,17 +46,17 @@ The two forms agree by @prop:mle-score-mean-zero. A large information means that
 
 ::: theorem thm:mle-information-identity (Information identity)
 Under the regularity conditions,
-$$ I(\theta) = -E_\theta \Big[ \frac{\partial^2}{\partial\theta^2} \log f(X; \theta) \Big] . $$
+$$ I(\theta) = -E_\theta \Big[ \frac{\partial^2}{\partial\theta^2} \ln f(X; \theta) \Big] . $$
 :::
 
 ::: proof
 Write $f'$ and $f''$ for the derivatives of $f(x; \theta)$ in $\theta$. Where $f > 0$,
-$$ \frac{\partial^2}{\partial\theta^2} \log f = \frac{\partial}{\partial\theta} \frac{f'}{f} = \frac{f''}{f} - \Big(\frac{f'}{f}\Big)^2 = \frac{f''}{f} - S^2 . $$
-Take the mean under $P_\theta$. The first term has the mean $\int f''(x; \theta) \, dx = \frac{d^2}{d\theta^2} \int f(x; \theta) \, dx = 0$, by the second exchange of derivative and integral. So $E_\theta \frac{\partial^2}{\partial\theta^2} \log f = -E_\theta S^2 = -I(\theta)$.
+$$ \frac{\partial^2}{\partial\theta^2} \ln f = \frac{\partial}{\partial\theta} \frac{f'}{f} = \frac{f''}{f} - \Big(\frac{f'}{f}\Big)^2 = \frac{f''}{f} - S^2 . $$
+Take the mean under $P_\theta$. The first term has the mean $\int f''(x; \theta) \, dx = \frac{d^2}{d\theta^2} \int f(x; \theta) \, dx = 0$, by the second exchange of derivative and integral. So $E_\theta \frac{\partial^2}{\partial\theta^2} \ln f = -E_\theta S^2 = -I(\theta)$.
 :::
 
 ::: example ex:mle-information-examples
-For a Bernoulli trial, $\log f(x; p) = x \log p + (1 - x) \log(1 - p)$, whose second derivative is $-\frac{x}{p^2} - \frac{1-x}{(1-p)^2}$. Its mean is $-\frac1p - \frac{1}{1-p}$, so $I(p) = \frac{1}{p(1-p)}$. For the Poisson law, the second derivative is $-\frac{x}{\lambda^2}$, so $I(\lambda) = \frac{1}{\lambda}$. For $\mathcal N(\mu, \sigma^2)$ with $\sigma$ known, the second derivative in $\mu$ is the constant $-\frac{1}{\sigma^2}$, so $I(\mu) = \frac{1}{\sigma^2}$. In each case the information is the inverse of the variance of one observation, a coincidence of these three models that the next section explains.
+For a Bernoulli trial, $\ln f(x; p) = x \ln p + (1 - x) \ln(1 - p)$, whose second derivative is $-\frac{x}{p^2} - \frac{1-x}{(1-p)^2}$. Its mean is $-\frac1p - \frac{1}{1-p}$, so $I(p) = \frac{1}{p(1-p)}$. For the Poisson law, the second derivative is $-\frac{x}{\lambda^2}$, so $I(\lambda) = \frac{1}{\lambda}$. For $\mathcal N(\mu, \sigma^2)$ with $\sigma$ known, the second derivative in $\mu$ is the constant $-\frac{1}{\sigma^2}$, so $I(\mu) = \frac{1}{\sigma^2}$. In each case the information is the inverse of the variance of one observation, a coincidence of these three models that the next section explains.
 :::
 
 ::: proposition prop:mle-information-additive (Information adds up)
@@ -77,13 +77,13 @@ Two Bernoulli log-likelihoods with $n = 40$, each shifted so that its maximum is
 
 A change of parameter changes the information. If $\theta = h(\psi)$ with $h$ differentiable, the chain rule gives the score $S(h(\psi); x) \, h'(\psi)$ in the parameter $\psi$, so
 $$ I^{(\psi)}(\psi) = I(h(\psi)) \, h'(\psi)^2 . $$
-For the Bernoulli model in the natural parameter $\eta = \log\frac{p}{1-p}$, $p = \frac{e^\eta}{1 + e^\eta}$ has $\frac{dp}{d\eta} = p(1-p)$, and $I^{(\eta)} = \frac{p^2(1-p)^2}{p(1-p)} = p(1-p)$.
+For the Bernoulli model in the natural parameter $\eta = \ln\frac{p}{1-p}$, $p = \frac{e^\eta}{1 + e^\eta}$ has $\frac{dp}{d\eta} = p(1-p)$, and $I^{(\eta)} = \frac{p^2(1-p)^2}{p(1-p)} = p(1-p)$.
 
 ## Several parameters
 
-For a parameter $\theta = (\theta_1, \dots, \theta_k)$ in an open set of $\mathbb R^k$, the score is the gradient $\nabla_\theta \log f(x; \theta)$, a vector with mean 0. The Fisher information is the $k \times k$ matrix
-$$ I(\theta)_{jl} = E_\theta \Big[ \frac{\partial \log f}{\partial\theta_j} \, \frac{\partial \log f}{\partial\theta_l} \Big] = -E_\theta \Big[ \frac{\partial^2 \log f}{\partial\theta_j \, \partial\theta_l} \Big] , $$
-the covariance matrix of the score. The proofs are those of @prop:mle-score-mean-zero and @thm:mle-information-identity, applied to each partial derivative. For $\mathcal N(\mu, \sigma^2)$ in the coordinates $(\mu, \sigma^2)$, the second derivatives of $\log f = -\frac12 \log \sigma^2 - \frac{(x - \mu)^2}{2\sigma^2} + c$ give
+For a parameter $\theta = (\theta_1, \dots, \theta_k)$ in an open set of $\mathbb R^k$, the score is the gradient $\nabla_\theta \ln f(x; \theta)$, a vector with mean 0. The Fisher information is the $k \times k$ matrix
+$$ I(\theta)_{jl} = E_\theta \Big[ \frac{\partial \ln f}{\partial\theta_j} \, \frac{\partial \ln f}{\partial\theta_l} \Big] = -E_\theta \Big[ \frac{\partial^2 \ln f}{\partial\theta_j \, \partial\theta_l} \Big] , $$
+the covariance matrix of the score. The proofs are those of @prop:mle-score-mean-zero and @thm:mle-information-identity, applied to each partial derivative. For $\mathcal N(\mu, \sigma^2)$ in the coordinates $(\mu, \sigma^2)$, the second derivatives of $\ln f = -\frac12 \ln \sigma^2 - \frac{(x - \mu)^2}{2\sigma^2} + c$ give
 $$ I(\mu, \sigma^2) = \begin{pmatrix} 1/\sigma^2 & 0 \\ 0 & 1/(2\sigma^4) \end{pmatrix} . $$
 The zero off the diagonal says that, to first order, the data inform us about $\mu$ and about $\sigma^2$ separately.
 

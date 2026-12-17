@@ -1,7 +1,7 @@
 ---
 title: "Kiểm tra các giả định"
 source: content/P2-statistics/11-analysis-of-variance/07-anova-assumptions.md
-source_hash: "b2c3802b"
+source_hash: "fadf4b4d"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,10 +22,10 @@ Một biểu đồ có thể được hỗ trợ bằng một kiểm định. Ki
 Trong khung bên trái của @fig:anova-residuals, các trung bình phần dư tuyệt đối của bốn nhóm là 0.80, 0.58, 0.74 và 0.86, và $F = 0.76$ với 3 và 56 bậc tự do, với $p = 0.52$. Trong khung bên phải chúng là 0.40, 0.58, 1.11 và 1.71, và $F = 8.08$, với $p = 0.0001$. Kiểm định đồng ý với mắt nhìn. Với dữ liệu của Lan, các trung bình là 1.2, 1.2, 1.2 và 1.6, và $F = 0.24$ với $p = 0.87$: không có dấu hiệu nào của các độ phân tán khác nhau.
 :::
 
-Một cái phễu, như ở bên phải của @fig:anova-residuals, thường đi kèm với dữ liệu dương có độ phân tán tăng theo mức. Lấy lôgarit hoặc căn bậc hai của dữ liệu có thể làm các độ phân tán bằng nhau. Gần trung bình $\mu_i$ của một nhóm, $\log y \approx \log\mu_i + \frac{y - \mu_i}{\mu_i}$, nên $\log Y$ có độ lệch chuẩn khoảng $\frac{\sigma_i}{\mu_i}$, như trong phương pháp delta của @prop:sdist-delta-method. Nếu $\sigma_i$ tỉ lệ với $\mu_i$, lôgarit làm các độ phân tán gần bằng nhau.
+Một cái phễu, như ở bên phải của @fig:anova-residuals, thường đi kèm với dữ liệu dương có độ phân tán tăng theo mức. Lấy lôgarit hoặc căn bậc hai của dữ liệu có thể làm các độ phân tán bằng nhau. Gần trung bình $\mu_i$ của một nhóm, $\ln y \approx \ln\mu_i + \frac{y - \mu_i}{\mu_i}$, nên $\ln Y$ có độ lệch chuẩn khoảng $\frac{\sigma_i}{\mu_i}$, như trong phương pháp delta của @prop:sdist-delta-method. Nếu $\sigma_i$ tỉ lệ với $\mu_i$, lôgarit làm các độ phân tán gần bằng nhau.
 
 ::: example ex:anova-log (Lôgarit loại bỏ cái phễu)
-Trong khung bên phải của @fig:anova-residuals, các độ lệch chuẩn nhóm là 0.49, 0.74, 1.32 và 2.25, với giá trị lớn nhất gấp 4.6 lần giá trị nhỏ nhất. Sau khi lấy lôgarit chúng là 0.243, 0.221, 0.258 và 0.293, chênh nhau không quá 1.3 lần. Phân tích phương sai của $\log Y$ so sánh các tỉ số của các trung bình nhóm, không phải các hiệu của chúng.
+Trong khung bên phải của @fig:anova-residuals, các độ lệch chuẩn nhóm là 0.49, 0.74, 1.32 và 2.25, với giá trị lớn nhất gấp 4.6 lần giá trị nhỏ nhất. Sau khi lấy lôgarit chúng là 0.243, 0.221, 0.258 và 0.293, chênh nhau không quá 1.3 lần. Phân tích phương sai của $\ln Y$ so sánh các tỉ số của các trung bình nhóm, không phải các hiệu của chúng.
 :::
 
 ## Những vi phạm nào là quan trọng

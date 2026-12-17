@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/P2-statistics/11-analysis-of-variance/exercises.md
-source_hash: "e35538fa"
+source_hash: "6bee9963"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Cho $c^{(1)}, \ldots, c^{(k-1)}$ là các tương phản đôi một trực giao
 :::
 
 ::: exercise exr:anova-fisher-z {level=4 source=fisher1925}
-Cuốn sách năm 1925 của Fisher lập bảng cho thống kê $z = \frac12\log F$ thay cho $F$. Chứng tỏ rằng điểm $\alpha$ trên của $z$ là $\frac12\log F_{m,n,\alpha}$. Tính $z$ cho dữ liệu của Lan và điểm của $z$ với $(3, 16)$ và $\alpha = 0.05$. Vì sao Fisher có thể đã chuộng $z$ cho một bảng in?
+Cuốn sách năm 1925 của Fisher lập bảng cho thống kê $z = \frac12\ln F$ thay cho $F$. Chứng tỏ rằng điểm $\alpha$ trên của $z$ là $\frac12\ln F_{m,n,\alpha}$. Tính $z$ cho dữ liệu của Lan và điểm của $z$ với $(3, 16)$ và $\alpha = 0.05$. Vì sao Fisher có thể đã chuộng $z$ cho một bảng in?
 :::
 
 ::: exercise exr:anova-scheffe-tukey {level=4 source=scheffe1953}

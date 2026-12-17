@@ -1,7 +1,7 @@
 ---
 title: Hàm hợp lý
 source: content/P2-statistics/04-maximum-likelihood/01-mle-likelihood.md
-source_hash: "ba178022"
+source_hash: "a7316be4"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,14 +15,14 @@ Cho $\{f(\cdot\,; \theta) : \theta \in \Theta\}$ là một mô hình cho bởi c
 $$ L(\theta) = L(\theta; x) = f(x; \theta) , \qquad \theta \in \Theta . $$
 Với một mẫu $x = (x_1, \dots, x_n)$ gồm các [[iid-sample|quan sát độc lập]] với hàm khối xác suất hoặc hàm mật độ chung $f(\cdot\,; \theta)$, hàm hợp lý là tích
 $$ L_n(\theta) = \prod_{i=1}^n f(x_i; \theta) . $$
-Tại những nơi $L_n(\theta) > 0$, **hàm log hợp lý** là $\ell_n(\theta) = \log L_n(\theta) = \sum_{i=1}^n \log f(x_i; \theta)$, và ta đặt $\ell_n(\theta) = -\infty$ tại những nơi $L_n(\theta) = 0$.
+Tại những nơi $L_n(\theta) > 0$, **hàm log hợp lý** là $\ell_n(\theta) = \ln L_n(\theta) = \sum_{i=1}^n \ln f(x_i; \theta)$, và ta đặt $\ell_n(\theta) = -\infty$ tại những nơi $L_n(\theta) = 0$.
 :::
 
 Tích đến từ tính độc lập: hàm khối xác suất hay hàm mật độ đồng thời của một mẫu i.i.d. là tích của các hàm biên (@def:desc-iid-sample). Lôgarit biến tích thành tổng, dễ lấy đạo hàm hơn và dễ nghiên cứu bằng các luật số lớn hơn. Lôgarit là hàm tăng, nên $L_n$ và $\ell_n$ đạt cực đại tại cùng những điểm.
 
 ::: example ex:mle-seeds
 Trong bài toán mở đầu, $X$ có phân phối $\operatorname{Bin}(20, p)$ và $x = 7$. Hàm hợp lý là $L(p) = \binom{20}{7} p^7 (1-p)^{13}$ trên $[0, 1]$, và hàm log hợp lý trên $(0, 1)$ là
-$$ \ell(p) = \log \binom{20}{7} + 7 \log p + 13 \log(1 - p) . $$
+$$ \ell(p) = \ln \binom{20}{7} + 7 \ln p + 13 \ln(1 - p) . $$
 Giả sử Minh đã ghi lại từng hạt thay vì chỉ số đếm, như 20 quan sát Bernoulli $x_i \in \{0, 1\}$ với $\sum x_i = 7$. Khi đó $L_{20}(p) = \prod_i p^{x_i} (1-p)^{1-x_i} = p^7 (1-p)^{13}$. Hai hàm hợp lý khác nhau một nhân tử $\binom{20}{7}$, không phụ thuộc vào $p$.
 :::
 
@@ -34,7 +34,7 @@ Với một hàm mật độ, $f(x; \theta)$ không phải là một xác suất
 
 ::: example ex:mle-exponential-likelihood
 Lan đo thời gian giữa năm cuộc gọi tới một bàn hỗ trợ, tính bằng phút: 1.2, 0.4, 2.3, 0.9 và 1.7. Trong mô hình mũ với tốc độ $\lambda > 0$ (@def:exponential-law), hàm mật độ là $\lambda e^{-\lambda t}$ với $t \ge 0$. Tổng các thời gian là $6.5$, nên
-$$ L_5(\lambda) = \prod_{i=1}^5 \lambda e^{-\lambda t_i} = \lambda^5 e^{-6.5 \lambda} , \qquad \ell_5(\lambda) = 5 \log \lambda - 6.5 \lambda . $$
+$$ L_5(\lambda) = \prod_{i=1}^5 \lambda e^{-\lambda t_i} = \lambda^5 e^{-6.5 \lambda} , \qquad \ell_5(\lambda) = 5 \ln \lambda - 6.5 \lambda . $$
 Hàm hợp lý chỉ phụ thuộc vào dữ liệu qua số 5 và tổng 6.5.
 :::
 

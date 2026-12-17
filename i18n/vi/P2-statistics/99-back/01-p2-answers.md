@@ -1,7 +1,7 @@
 ---
 title: Đáp án bài kiểm tra
 source: content/P2-statistics/99-back/01-p2-answers.md
-source_hash: "f2e8eb0c"
+source_hash: "b745f027"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 5. Hàm mật độ có dạng $\frac{\lambda^\alpha}{\Gamma(\alpha)} x^{\alpha - 1} e^{-\lambda x}$ với $\alpha = 3$ và $\lambda = 2$, vì $2^3/\Gamma(3) = 8/2 = 4$. Vậy $X$ có phân phối gamma với tham số hình dạng 3 và tham số tỉ lệ 2. Khi đó $E X = \alpha/\lambda = \frac32$ và $\operatorname{Var} X = \alpha/\lambda^2 = \frac34$. (P1, Mục 6.4.)
 6. Với $X$ và $Y$ độc lập, hàm sinh mômen của $X + Y$ là tích $\exp(\lambda(e^t - 1)) \exp(\mu(e^t - 1)) = \exp((\lambda + \mu)(e^t - 1))$. Đây là hàm sinh mômen của phân phối Poisson với kỳ vọng $\lambda + \mu$. Một hàm sinh mômen hữu hạn gần 0 xác định phân phối, nên $X + Y$ có phân phối này. (P1, Mục 9.4 và 9.5.)
 7. Số lần mặt sáu $S$ có kỳ vọng $600 \cdot \frac16 = 100$ và phương sai $600 \cdot \frac16 \cdot \frac56 = \frac{250}{3}$, nên độ lệch chuẩn của nó xấp xỉ 9.13. Với hiệu chỉnh liên tục, $P(S \ge 115) \approx P(Z \ge (114.5 - 100)/9.13) = P(Z \ge 1.59) = 1 - 0.9441 \approx 0.056$. (P1, Mục 11.3 và 11.7.)
-8. $P(X > x) = P(-2 \log U > x) = P(U < e^{-x/2}) = e^{-x/2}$. Vậy $X$ có phân phối mũ với kỳ vọng 2. Đây cũng là phân phối gamma với tham số hình dạng 1 và tham số tỉ lệ $\frac12$, mà Chương 2 gọi là phân phối khi bình phương với 2 bậc tự do. (P1, Mục 3.6 và 6.2.)
+8. $P(X > x) = P(-2 \ln U > x) = P(U < e^{-x/2}) = e^{-x/2}$. Vậy $X$ có phân phối mũ với kỳ vọng 2. Đây cũng là phân phối gamma với tham số hình dạng 1 và tham số tỉ lệ $\frac12$, mà Chương 2 gọi là phân phối khi bình phương với 2 bậc tự do. (P1, Mục 3.6 và 6.2.)
 9. Đa thức đặc trưng là $(2 - x)^2 - 1 = (x - 1)(x - 3)$, nên các trị riêng là 3 và 1. Các vectơ riêng đơn vị là $\frac{1}{\sqrt 2}(1, 1)$ cho 3 và $\frac{1}{\sqrt 2}(1, -1)$ cho 1, và chúng trực giao. Cả hai trị riêng đều dương, nên $A$ xác định dương. (A1, Mục 12.2 và 12.4.)
 10. $P^\top = (u u^\top)^\top = u u^\top = P$, và $P^2 = u (u^\top u) u^\top = P$ vì $u^\top u = 1$. $P$ là ma trận có mọi phần tử bằng $\frac13$. Vết của nó là 1 và hạng của nó là 1, vì các cột của nó bằng nhau. $I - P$ có vết $3 - 1 = 2$ và hạng 2. $Px$ thay mỗi phần tử bằng trung bình 3, nên $Px = (3, 3, 3)$ và $(I - P)x = (-2, -1, 3)$. (A1, Mục 10.4.)
 11. Ở đây $n = 4$, $\sum x_i = 6$, $\sum x_i^2 = 14$, $\sum y_i = 12$ và $\sum x_i y_i = 23$. Các phương trình chuẩn là $4a + 6b = 12$ và $6a + 14b = 23$. Phương trình thứ nhất cho $a = 3 - 1.5b$, rồi phương trình thứ hai cho $5b = 5$. Vậy $b = 1$, $a = 1.5$, và đường thẳng là $y = 1.5 + x$. Các phần dư là $-0.5$, $0.5$, $0.5$ và $-0.5$, và tổng của chúng bằng 0. (A1, Mục 11.2 và 11.3.)

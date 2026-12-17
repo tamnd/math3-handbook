@@ -1,7 +1,7 @@
 ---
 title: "Chọn tiên nghiệm"
 source: content/P2-statistics/07-bayesian-inference/07-conj-priors.md
-source_hash: 74f52577
+source_hash: "b66cbf90"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Với các số đếm Poisson và tiên nghiệm $\pi(\lambda) = \frac1\lambda$
 
 ## Phẳng theo tham số nào?
 
-Một tiên nghiệm phẳng theo $p$ không phẳng theo lôgarit tỉ số odds $\eta = \log\frac{p}{1-p}$. Nếu $p \sim \operatorname{Unif}(0, 1)$, thì $\eta$ có mật độ logistic $\frac{e^\eta}{(1 + e^\eta)^2}$, mật độ này có một đỉnh tại 0 (@exr:conj-flat-logit). Vậy “phẳng” không phải là một tính chất của hiểu biết của ta. Nó phụ thuộc vào tham số mà ta đã chọn để viết ra. Jeffreys đề xuất một quy tắc cho cùng một câu trả lời theo mọi tham số [@jeffreys1946].
+Một tiên nghiệm phẳng theo $p$ không phẳng theo lôgarit tỉ số odds $\eta = \ln\frac{p}{1-p}$. Nếu $p \sim \operatorname{Unif}(0, 1)$, thì $\eta$ có mật độ logistic $\frac{e^\eta}{(1 + e^\eta)^2}$, mật độ này có một đỉnh tại 0 (@exr:conj-flat-logit). Vậy “phẳng” không phải là một tính chất của hiểu biết của ta. Nó phụ thuộc vào tham số mà ta đã chọn để viết ra. Jeffreys đề xuất một quy tắc cho cùng một câu trả lời theo mọi tham số [@jeffreys1946].
 
 ::: definition def:conj-jeffreys (Tiên nghiệm Jeffreys)
 Với một mô hình có một tham số thực và thông tin Fisher $I(\theta)$ của @def:mle-fisher-information, **tiên nghiệm Jeffreys** là $\pi_J(\theta) \propto \sqrt{I(\theta)}$.
@@ -49,7 +49,7 @@ Vế phải là mật độ của $\phi = g(\theta)$ khi $\theta$ có mật đ�
 ::: example ex:conj-jeffreys-cases (Ba tiên nghiệm Jeffreys)
 1. Bernoulli. $I(p) = \frac{1}{p(1-p)}$, nên $\pi_J(p) \propto p^{-1/2}(1-p)^{-1/2}$. Đây là phân phối chính quy $\operatorname{Beta}(\frac12, \frac12)$, và sau $k$ lần thành công trong $n$ phép thử, hậu nghiệm là $\operatorname{Beta}(k + \frac12, n - k + \frac12)$ (@fig:conj-jeffreys).
 2. Kỳ vọng của phân phối chuẩn khi đã biết $\sigma$. $I(\mu) = \frac{1}{\sigma^2}$ là hằng số, nên $\pi_J$ là tiên nghiệm phẳng của @ex:conj-flat-normal.
-3. Độ lệch chuẩn của phân phối chuẩn khi đã biết kỳ vọng. $I(\sigma) = \frac{2}{\sigma^2}$, nên $\pi_J(\sigma) \propto \frac{1}{\sigma}$, một tiên nghiệm phi chính quy phẳng theo $\log \sigma$.
+3. Độ lệch chuẩn của phân phối chuẩn khi đã biết kỳ vọng. $I(\sigma) = \frac{2}{\sigma^2}$, nên $\pi_J(\sigma) \propto \frac{1}{\sigma}$, một tiên nghiệm phi chính quy phẳng theo $\ln \sigma$.
 :::
 
 ::: figure fig:conj-jeffreys {fig=p2-conj-jeffreys width=0.8}

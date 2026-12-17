@@ -1,7 +1,7 @@
 ---
 title: Tính chuẩn tiệm cận
 source: content/P2-statistics/04-maximum-likelihood/06-mle-asymptotic.md
-source_hash: "43a3d993"
+source_hash: "5b1814a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,8 +18,8 @@ Trung bình mẫu của một phân phối có phương sai $\sigma^2$ là chu�
 ## Định lý
 
 ::: theorem thm:mle-asymptotic-normal (Tính chuẩn tiệm cận của MLE)
-Giả sử các điều kiện chính quy của @sec:mle-information, với $0 < I(\theta_0) < \infty$. Giả sử thêm rằng đạo hàm cấp ba $\frac{\partial^3}{\partial\theta^3} \log f(x; \theta)$ tồn tại, và có $\delta > 0$ và một hàm $K$ với $E_{\theta_0} K(X) < \infty$ và
-$$ \Big| \frac{\partial^3}{\partial\theta^3} \log f(x; \theta) \Big| \le K(x) \qquad \text{với mọi } x \text{ và mọi } |\theta - \theta_0| < \delta . $$
+Giả sử các điều kiện chính quy của @sec:mle-information, với $0 < I(\theta_0) < \infty$. Giả sử thêm rằng đạo hàm cấp ba $\frac{\partial^3}{\partial\theta^3} \ln f(x; \theta)$ tồn tại, và có $\delta > 0$ và một hàm $K$ với $E_{\theta_0} K(X) < \infty$ và
+$$ \Big| \frac{\partial^3}{\partial\theta^3} \ln f(x; \theta) \Big| \le K(x) \qquad \text{với mọi } x \text{ và mọi } |\theta - \theta_0| < \delta . $$
 Cho $\hat\theta_n$ là các ước lượng với $\hat\theta_n \to \theta_0$ theo xác suất và $P_{\theta_0}(S_n(\hat\theta_n) = 0) \to 1$. Khi đó
 $$ \sqrt n \, (\hat\theta_n - \theta_0) \to \mathcal N\Big(0, \frac{1}{I(\theta_0)}\Big) \quad \text{theo phân phối dưới } P_{\theta_0} . $$
 :::
@@ -32,7 +32,7 @@ $$ \sqrt n \, (\hat\theta_n - \theta_0) = \frac{ \frac{1}{\sqrt n} S_n(\theta_0)
 Ta tìm giới hạn của từng phần.
 
 1. Tử số là $\frac{1}{\sqrt n} \sum_i S(\theta_0; X_i)$, một tổng đã co giãn của các số hạng i.i.d. có trung bình 0 (@prop:mle-score-mean-zero) và phương sai $I(\theta_0)$. Theo định lý giới hạn trung tâm, nó dần tới $\mathcal N(0, I(\theta_0))$ theo phân phối.
-2. Số hạng thứ nhất của mẫu số là trung bình của các số hạng i.i.d. $-\frac{\partial^2}{\partial\theta^2} \log f(X_i; \theta_0)$. Theo luật yếu và @thm:mle-information-identity, nó dần tới $I(\theta_0)$ theo xác suất.
+2. Số hạng thứ nhất của mẫu số là trung bình của các số hạng i.i.d. $-\frac{\partial^2}{\partial\theta^2} \ln f(X_i; \theta_0)$. Theo luật yếu và @thm:mle-information-identity, nó dần tới $I(\theta_0)$ theo xác suất.
 3. Trên $B_n$, $|\frac1n S_n''(\theta_n^*)| \le \frac1n \sum_i K(X_i)$, dần tới $E K(X)$ theo xác suất. Nó được nhân với $\hat\theta_n - \theta_0 \to 0$, nên số hạng thứ hai của mẫu số dần tới 0 theo xác suất.
 
 Vậy mẫu số dần tới $I(\theta_0) > 0$ theo xác suất. Theo [[slutsky-theorem|định lý Slutsky]] (@thm:sdist-slutsky), tỉ số dần tới $\frac{1}{I(\theta_0)} \mathcal N(0, I(\theta_0)) = \mathcal N(0, \frac{1}{I(\theta_0)})$. Bên ngoài $B_n$ công thức có thể không đúng, nhưng $P(B_n^c) \to 0$, và một thay đổi trên các biến cố có xác suất dần tới 0 không làm thay đổi một giới hạn theo phân phối.
@@ -41,7 +41,7 @@ Vậy mẫu số dần tới $I(\theta_0) > 0$ theo xác suất. Theo [[slutsky-
 Chứng minh cho thấy cơ chế. Hàm điểm tại giá trị thật là tổng của các số hạng độc lập, nên nó xấp xỉ chuẩn với phương sai $nI$. Hệ số góc của hàm điểm xấp xỉ hằng số $-nI$, nên nghiệm $\hat\theta_n$ của hàm điểm xấp xỉ $\theta_0 + \frac{S_n(\theta_0)}{nI(\theta_0)}$. Sai số là một biến chuẩn chia cho $nI$, với phương sai $\frac{nI}{(nI)^2} = \frac{1}{nI}$.
 
 ::: example ex:mle-exponential-asymptotic
-Với tốc độ của phân phối mũ, $\log f = \log\lambda - \lambda x$ và $\frac{\partial^2}{\partial\lambda^2} \log f = -\frac{1}{\lambda^2}$, nên $I(\lambda) = \frac{1}{\lambda^2}$. Đạo hàm cấp ba là $\frac{2}{\lambda^3}$, bị chặn gần mọi $\lambda_0 > 0$. Vậy MLE $\hat\lambda_n = \frac{1}{\bar X_n}$ có $\sqrt n(\hat\lambda_n - \lambda) \to \mathcal N(0, \lambda^2)$. Với $n = 50$ và $\lambda = 1$, độ lệch chuẩn của $\hat\lambda$ khoảng $\frac{1}{\sqrt{50}} \approx 0.141$.
+Với tốc độ của phân phối mũ, $\ln f = \ln\lambda - \lambda x$ và $\frac{\partial^2}{\partial\lambda^2} \ln f = -\frac{1}{\lambda^2}$, nên $I(\lambda) = \frac{1}{\lambda^2}$. Đạo hàm cấp ba là $\frac{2}{\lambda^3}$, bị chặn gần mọi $\lambda_0 > 0$. Vậy MLE $\hat\lambda_n = \frac{1}{\bar X_n}$ có $\sqrt n(\hat\lambda_n - \lambda) \to \mathcal N(0, \lambda^2)$. Với $n = 50$ và $\lambda = 1$, độ lệch chuẩn của $\hat\lambda$ khoảng $\frac{1}{\sqrt{50}} \approx 0.141$.
 :::
 
 Ở đây phân phối chính xác đã biết, cho phép ta kiểm tra phép xấp xỉ. Tổng $G = \sum_i X_i$ có phân phối $\operatorname{Gamma}(n, \lambda)$, và $\hat\lambda = \frac nG$. Với $n = 50$ và $\lambda = 1$, trung bình chính xác của $\hat\lambda$ là $\frac{n}{n-1} \approx 1.020$ và độ lệch chuẩn chính xác là $0.147$. @fig:mle-asymptotic so sánh phân phối chính xác của $Z = \sqrt{50}(\hat\lambda - 1)$ với giới hạn chuẩn.
@@ -51,7 +51,7 @@ Phân phối chính xác của $Z = \sqrt{50}\,(\hat\lambda - 1)$ với MLE củ
 :::
 
 ::: pitfall pit:mle-asymptotic-tails (Giới hạn chuẩn tệ nhất ở các đuôi)
-Trong @fig:mle-asymptotic phần giữa khớp tốt, nhưng các đuôi thì không. Các xác suất chính xác là $P(Z > 2) = 0.050$ và $P(Z < -2) = 0.006$, so với $0.023$ cho mỗi đuôi trong giới hạn. Tổng $0.056$ gần với $0.046$ của giới hạn, nhưng cách chia giữa hai phía thì sai. Phép xấp xỉ tốt hơn trên một thang khác: $\log \hat\lambda$ gần chuẩn hơn $\hat\lambda$, và hàm hợp lý profile của @sec:mle-standard-errors thích nghi với độ xiên.
+Trong @fig:mle-asymptotic phần giữa khớp tốt, nhưng các đuôi thì không. Các xác suất chính xác là $P(Z > 2) = 0.050$ và $P(Z < -2) = 0.006$, so với $0.023$ cho mỗi đuôi trong giới hạn. Tổng $0.056$ gần với $0.046$ của giới hạn, nhưng cách chia giữa hai phía thì sai. Phép xấp xỉ tốt hơn trên một thang khác: $\ln \hat\lambda$ gần chuẩn hơn $\hat\lambda$, và hàm hợp lý profile của @sec:mle-standard-errors thích nghi với độ xiên.
 :::
 
 ## Các hàm của tham số
@@ -69,7 +69,7 @@ $$ \sqrt n \, (\hat\theta_n - \theta_0) \to \mathcal N_k\big( 0, I(\theta_0)^{-1
 một phân phối chuẩn trong $\mathbb R^k$ với ma trận hiệp phương sai $I(\theta_0)^{-1}$. Với một tọa độ $\theta_j$, phương sai tiệm cận là phần tử đường chéo $(I^{-1})_{jj}$. Giá trị này ít nhất bằng $\frac{1}{I_{jj}}$, phương sai mà ta sẽ có nếu các tọa độ khác đã biết. Các tham số phiền nhiễu chưa biết làm mất độ chính xác, trừ khi ma trận thông tin là ma trận đường chéo, như trong mô hình chuẩn của @sec:mle-information.
 
 ::: check chk:mle-asymptotic
-1. Tìm phương sai tiệm cận của MLE của $p$ từ các phép thử Bernoulli, và của MLE của $\log\frac{p}{1-p}$.
+1. Tìm phương sai tiệm cận của MLE của $p$ từ các phép thử Bernoulli, và của MLE của $\ln\frac{p}{1-p}$.
 2. Với mô hình Poisson, tìm phân phối tiệm cận của $\sqrt n(e^{-\bar X_n} - e^{-\lambda})$.
 3. Vì sao mô hình đều trên $(0, \theta)$ không thỏa mãn @thm:mle-asymptotic-normal?
 :::

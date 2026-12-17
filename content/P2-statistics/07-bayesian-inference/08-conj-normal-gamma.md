@@ -63,7 +63,7 @@ func (d NormalGamma) CredibleMu(level float64) (lo, hi float64) {
 
 ## The flat prior and the $t$ interval
 
-Take the improper prior $\pi(\mu, \sigma^2) \propto \frac{1}{\sigma^2}$, flat in $\mu$ and in $\log \sigma$. In $\tau$ it is $\pi(\mu, \tau) \propto \frac1\tau$, since $d\sigma^2 = \tau^{-2} d\tau$ in absolute value.
+Take the improper prior $\pi(\mu, \sigma^2) \propto \frac{1}{\sigma^2}$, flat in $\mu$ and in $\ln \sigma$. In $\tau$ it is $\pi(\mu, \tau) \propto \frac1\tau$, since $d\sigma^2 = \tau^{-2} d\tau$ in absolute value.
 
 ::: corollary cor:conj-flat-t (The credible interval is the $t$ interval)
 With the prior $\pi(\mu, \tau) \propto \frac1\tau$ and $n \ge 2$, given the data,

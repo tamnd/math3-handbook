@@ -37,5 +37,5 @@ def expfam(a):
     a.segment((E0 - 1.0, 2 - 2 * 1.0), (E0 + 0.9, 2 + 2 * 0.9), color="ink", width=style.VECTOR)
     a.segment((E0, 0), (E0, 2), color="muted", width=style.CTRL, dash="dashed")
     a.point((E0, 2))
-    a.label((E0, 0), r"\log 2", pos="below", size="footnotesize", gap=2.6)
-    a.label((E0 + 0.5, 3), r"\text{slope } A'(\log 2) = 2 = E\,X", pos="right", size="scriptsize")
+    a.label((E0, 0), r"\ln 2", pos="below", size="footnotesize", gap=2.6)
+    a.label((E0 + 0.5, 3), r"\text{slope } A'(\ln 2) = 2 = E\,X", pos="right", size="scriptsize")

@@ -18,10 +18,10 @@ A plot can be backed by a test. Levene's test is the one-way analysis of varianc
 In the left panel of @fig:anova-residuals the mean absolute residuals of the four groups are 0.80, 0.58, 0.74 and 0.86, and $F = 0.76$ on 3 and 56 degrees of freedom, with $p = 0.52$. In the right panel they are 0.40, 0.58, 1.11 and 1.71, and $F = 8.08$, with $p = 0.0001$. The test agrees with the eye. For Lan's data the means are 1.2, 1.2, 1.2 and 1.6, and $F = 0.24$ with $p = 0.87$: no sign of unequal spreads.
 :::
 
-A funnel, as on the right of @fig:anova-residuals, often goes with positive data whose spread grows with the level. A logarithm or a square root of the data can make the spreads equal. Near the mean $\mu_i$ of a group, $\log y \approx \log\mu_i + \frac{y - \mu_i}{\mu_i}$, so $\log Y$ has the standard deviation about $\frac{\sigma_i}{\mu_i}$, as in the delta method of @prop:sdist-delta-method. If $\sigma_i$ is proportional to $\mu_i$, the logarithm makes the spreads nearly equal.
+A funnel, as on the right of @fig:anova-residuals, often goes with positive data whose spread grows with the level. A logarithm or a square root of the data can make the spreads equal. Near the mean $\mu_i$ of a group, $\ln y \approx \ln\mu_i + \frac{y - \mu_i}{\mu_i}$, so $\ln Y$ has the standard deviation about $\frac{\sigma_i}{\mu_i}$, as in the delta method of @prop:sdist-delta-method. If $\sigma_i$ is proportional to $\mu_i$, the logarithm makes the spreads nearly equal.
 
 ::: example ex:anova-log (A logarithm removes the funnel)
-In the right panel of @fig:anova-residuals the group standard deviations are 0.49, 0.74, 1.32 and 2.25, with the largest 4.6 times the smallest. After the logarithm they are 0.243, 0.221, 0.258 and 0.293, within a factor 1.3. The analysis of variance of $\log Y$ compares the ratios of the group means, not their differences.
+In the right panel of @fig:anova-residuals the group standard deviations are 0.49, 0.74, 1.32 and 2.25, with the largest 4.6 times the smallest. After the logarithm they are 0.243, 0.221, 0.258 and 0.293, within a factor 1.3. The analysis of variance of $\ln Y$ compares the ratios of the group means, not their differences.
 :::
 
 ## Which failures matter

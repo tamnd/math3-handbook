@@ -1,7 +1,7 @@
 ---
 title: Khoảng hợp lý
 source: content/P2-statistics/05-interval-estimation/06-cint-likelihood.md
-source_hash: e19daf19
+source_hash: "064114c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,8 +30,8 @@ Vậy $\Lambda_n = 2(\ell_n(\hat\theta_n) - \ell_n(\theta_0)) = Y_n \cdot Z_n^2$
 Thống kê $2(\ell_n(\hat\theta_n) - \ell_n(\theta_0))$ là thống kê tỉ số hợp lý của Chương 6. Định lý Wilks ở đó cho phân phối giới hạn của nó với nhiều tham số.
 
 ::: example ex:cint-poisson-likelihood (Những chiếc xe của Kenji)
-Kenji đếm số xe chạy qua cửa sổ nhà mình trong mười khoảng thời gian một phút, tổng cộng 12 xe. Trong mô hình Poisson, $\ell(\lambda) = 12 \log\lambda - 10\lambda$ sai khác một hằng số, và $\hat\lambda = 1.2$. Khoảng hợp lý là tập nghiệm của
-$$ 12 \log\frac{\lambda}{1.2} - 10(\lambda - 1.2) \ge -1.92 , $$
+Kenji đếm số xe chạy qua cửa sổ nhà mình trong mười khoảng thời gian một phút, tổng cộng 12 xe. Trong mô hình Poisson, $\ell(\lambda) = 12 \ln\lambda - 10\lambda$ sai khác một hằng số, và $\hat\lambda = 1.2$. Khoảng hợp lý là tập nghiệm của
+$$ 12 \ln\frac{\lambda}{1.2} - 10(\lambda - 1.2) \ge -1.92 , $$
 và phương pháp chia đôi cho $[0.643, 2.013]$. Khoảng Wald là $1.2 \pm 1.96 \sqrt{0.12} = [0.521, 1.879]$, đối xứng quanh 1.2. Khoảng hợp lý dài hơn về bên phải, giống như hàm log hợp lý (@fig:cint-likelihood). Một khoảng chính xác cho trung bình Poisson, dựng giống như khoảng Clopper-Pearson, là $[0.620, 2.096]$, và khoảng hợp lý gần với nó hơn.
 :::
 

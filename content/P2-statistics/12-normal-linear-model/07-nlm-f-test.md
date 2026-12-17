@@ -91,10 +91,10 @@ So $F$ is a decreasing function of $\Lambda$, and the $F$ test of the level $\al
 :::
 
 ::: proof
-By @prop:nlm-mle, the largest log likelihood of the full model is $-\frac n2(\log(2\pi\frac{\operatorname{RSS}}{n}) + 1)$. The reduced model is a normal linear model with the design of $L_0$, so its largest log likelihood is the same expression with $\operatorname{RSS}_0$. The difference gives $\log\Lambda = -\frac n2\log\frac{\operatorname{RSS}_0}{\operatorname{RSS}}$. Then $\Lambda^{-2/n} = \frac{\operatorname{RSS}_0}{\operatorname{RSS}}$, and $F = \frac{n - p}{q}(\frac{\operatorname{RSS}_0}{\operatorname{RSS}} - 1)$ by @eq:nlm-f.
+By @prop:nlm-mle, the largest log likelihood of the full model is $-\frac n2(\ln(2\pi\frac{\operatorname{RSS}}{n}) + 1)$. The reduced model is a normal linear model with the design of $L_0$, so its largest log likelihood is the same expression with $\operatorname{RSS}_0$. The difference gives $\ln\Lambda = -\frac n2\ln\frac{\operatorname{RSS}_0}{\operatorname{RSS}}$. Then $\Lambda^{-2/n} = \frac{\operatorname{RSS}_0}{\operatorname{RSS}}$, and $F = \frac{n - p}{q}(\frac{\operatorname{RSS}_0}{\operatorname{RSS}} - 1)$ by @eq:nlm-f.
 :::
 
-Chapter 6 used [[wilks-theorem|Wilks's theorem]] to give the likelihood ratio test an approximate chi-squared law. In the normal linear model the law is exact. For large $n$, $-2\log\Lambda = n\log(1 + \frac{qF}{n - p})$ is close to $qF$, and $qF(q, n - p)$ is close to $\chi^2(q)$, so the two answers agree.
+Chapter 6 used [[wilks-theorem|Wilks's theorem]] to give the likelihood ratio test an approximate chi-squared law. In the normal linear model the law is exact. For large $n$, $-2\ln\Lambda = n\ln(1 + \frac{qF}{n - p})$ is close to $qF$, and $qF(q, n - p)$ is close to $\chi^2(q)$, so the two answers agree.
 
 ## Computing
 

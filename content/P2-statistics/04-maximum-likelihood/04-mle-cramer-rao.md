@@ -45,7 +45,7 @@ If this holds, the model is an exponential family with the sufficient statistic 
 
 ::: proof
 Equality in the Cauchy-Schwarz inequality holds exactly when $S_n$ and $T - g(\theta)$ are linearly dependent with probability 1. Neither is 0 with probability 1: $\operatorname{Var} S_n = nI(\theta) > 0$, and $\operatorname{Var} T > 0$ by the bound. So equality holds exactly when $S_n = a(\theta)(T - g(\theta))$ for a number $a(\theta) \neq 0$. If this holds for every $\theta$, take a point $\theta_0$ and integrate in $\theta$:
-$$ \log f_n(x; \theta) - \log f_n(x; \theta_0) = T(x) \int_{\theta_0}^\theta a(u) \, du - \int_{\theta_0}^\theta a(u) g(u) \, du . $$
+$$ \ln f_n(x; \theta) - \ln f_n(x; \theta_0) = T(x) \int_{\theta_0}^\theta a(u) \, du - \int_{\theta_0}^\theta a(u) g(u) \, du . $$
 So $f_n(x; \theta) = f_n(x; \theta_0) \exp(\eta(\theta) T(x) - B(\theta))$, which is the form of @def:pest-exponential-family.
 :::
 
@@ -54,7 +54,7 @@ The corollary explains @ex:mle-information-examples. In the Bernoulli, Poisson a
 Efficiency is rare outside exponential families, and even inside them it holds only for one function $g$ up to an affine change. For the Poisson model and $g(\lambda) = e^{-\lambda}$, the bound is $\frac{\lambda e^{-2\lambda}}{n}$. The score $\frac{n}{\lambda}(\bar X - \lambda)$ is not of the form $a(\lambda)(T - e^{-\lambda})$ for any statistic $T$, so no unbiased estimator of $e^{-\lambda}$ reaches the bound, although a best one exists by Chapter 3.
 
 ::: pitfall pit:mle-cr-regularity (The bound needs the regularity conditions)
-In the uniform model on $(0, \theta)$, the estimator $T = \frac{n+1}{n} \max_i X_i$ is unbiased with the variance $\frac{\theta^2}{n(n+2)}$. This falls like $\frac{1}{n^2}$, faster than any bound of the form $\frac{c(\theta)}{n}$. There is no contradiction: the support $(0, \theta)$ moves with $\theta$, and the exchange of derivative and integral fails. The formal "information" $E S^2 = \frac{1}{\theta^2}$, computed from $\log f = -\log\theta$ on the support, gives a bound $\frac{\theta^2}{n}$ that $T$ beats for every $n$. Check the conditions before you quote the bound.
+In the uniform model on $(0, \theta)$, the estimator $T = \frac{n+1}{n} \max_i X_i$ is unbiased with the variance $\frac{\theta^2}{n(n+2)}$. This falls like $\frac{1}{n^2}$, faster than any bound of the form $\frac{c(\theta)}{n}$. There is no contradiction: the support $(0, \theta)$ moves with $\theta$, and the exchange of derivative and integral fails. The formal "information" $E S^2 = \frac{1}{\theta^2}$, computed from $\ln f = -\ln\theta$ on the support, gives a bound $\frac{\theta^2}{n}$ that $T$ beats for every $n$. Check the conditions before you quote the bound.
 :::
 
 ::: check chk:mle-cramer-rao

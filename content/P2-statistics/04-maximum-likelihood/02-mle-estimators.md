@@ -15,19 +15,19 @@ When such a value exists for every possible sample and is chosen by a fixed rule
 The definition asks for a global maximum. It does not say that the maximum exists or that it is unique. Both can fail, and @pit:mle-may-not-exist shows how. When $\Theta$ is an open set, $\ell_n$ is differentiable and $\hat\theta$ is an interior maximum, the gradient of $\ell_n$ vanishes at $\hat\theta$. This gives the likelihood equations $\nabla \ell_n(\theta) = 0$. A solution of these equations is a [[critical-point|critical point]]. It is the MLE only if it is a global maximum, which we check separately.
 
 ::: example ex:mle-bernoulli
-Let $x_1, \dots, x_n$ be Bernoulli observations with $s = \sum x_i$ successes and $0 < s < n$. Then $\ell_n(p) = s \log p + (n - s)\log(1 - p)$ on $(0, 1)$, and
+Let $x_1, \dots, x_n$ be Bernoulli observations with $s = \sum x_i$ successes and $0 < s < n$. Then $\ell_n(p) = s \ln p + (n - s)\ln(1 - p)$ on $(0, 1)$, and
 $$ \ell_n'(p) = \frac{s}{p} - \frac{n - s}{1 - p} , \qquad \ell_n''(p) = -\frac{s}{p^2} - \frac{n - s}{(1-p)^2} < 0 . $$
 The derivative vanishes at $\hat p = \frac sn$. The second derivative is negative everywhere, so $\ell_n$ is strictly concave and $\hat p$ is its only maximum. When $s = 0$, $L_n(p) = (1-p)^n$ is largest at $p = 0$, and when $s = n$ it is largest at $p = 1$. In all cases $\hat p = \bar x$. For the seeds, $\hat p = \frac{7}{20} = 0.35$.
 :::
 
-The same steps give the MLE in the Poisson and the exponential models. For Poisson counts, $\ell_n(\lambda) = \sum x_i \log \lambda - n\lambda + c$, with $c$ free of $\lambda$, and $\hat\lambda = \bar x$. For the call times of @ex:mle-exponential-likelihood, $\ell_5(\lambda) = 5 \log \lambda - 6.5 \lambda$ has the derivative $\frac{5}{\lambda} - 6.5$, so $\hat\lambda = \frac{5}{6.5} \approx 0.77$ calls a minute. In general the MLE of an exponential rate is $\frac{1}{\bar t}$.
+The same steps give the MLE in the Poisson and the exponential models. For Poisson counts, $\ell_n(\lambda) = \sum x_i \ln \lambda - n\lambda + c$, with $c$ free of $\lambda$, and $\hat\lambda = \bar x$. For the call times of @ex:mle-exponential-likelihood, $\ell_5(\lambda) = 5 \ln \lambda - 6.5 \lambda$ has the derivative $\frac{5}{\lambda} - 6.5$, so $\hat\lambda = \frac{5}{6.5} \approx 0.77$ calls a minute. In general the MLE of an exponential rate is $\frac{1}{\bar t}$.
 
 ## Two parameters
 
 ::: example ex:mle-normal
 Sara weighs ten bags of rice from one shop, in kilograms: 12.1, 9.8, 11.4, 10.6, 13.0, 8.9, 11.9, 10.2, 12.6 and 10.5. Model them as a sample from $\mathcal N(\mu, \sigma^2)$ (@def:normal-law) with both parameters unknown. With $W = \sum_i (x_i - \bar x)^2$ and the identity $\sum_i (x_i - \mu)^2 = W + n(\bar x - \mu)^2$,
-$$ \ell_n(\mu, \sigma) = -n \log \sigma - \frac{W + n(\bar x - \mu)^2}{2\sigma^2} - \frac n2 \log(2\pi) . $$
-For each fixed $\sigma$, the term $n(\bar x - \mu)^2$ is smallest at $\mu = \bar x$, so $\hat\mu = \bar x$. Then $-n\log\sigma - \frac{W}{2\sigma^2}$ has the derivative $-\frac n\sigma + \frac{W}{\sigma^3}$, which is positive for $\sigma^2 < \frac Wn$ and negative after. So
+$$ \ell_n(\mu, \sigma) = -n \ln \sigma - \frac{W + n(\bar x - \mu)^2}{2\sigma^2} - \frac n2 \ln(2\pi) . $$
+For each fixed $\sigma$, the term $n(\bar x - \mu)^2$ is smallest at $\mu = \bar x$, so $\hat\mu = \bar x$. Then $-n\ln\sigma - \frac{W}{2\sigma^2}$ has the derivative $-\frac n\sigma + \frac{W}{\sigma^3}$, which is positive for $\sigma^2 < \frac Wn$ and negative after. So
 $$ \hat\mu = \bar x , \qquad \hat\sigma^2 = \frac Wn = \frac1n \sum_{i=1}^n (x_i - \bar x)^2 . $$
 For Sara's data, $\bar x = 11.1$, $W = 15.54$, $\hat\sigma^2 = 1.554$ and $\hat\sigma \approx 1.247$.
 :::
@@ -83,7 +83,7 @@ Up to a constant, $\ell_n(\eta) = \eta \sum_i T(x_i) - n A(\eta)$. By @prop:pest
 The equation $E_{\hat\eta} T = \bar T$ is the equation of the [[method-of-moments|method of moments]] for the statistic $T$. So in an exponential family, the MLE and the moment estimator based on $T$ agree. For the Poisson law, $T(x) = x$ and the equation is $\lambda = \bar x$. The equation may have no solution, as the next pitfall shows.
 
 ::: pitfall pit:mle-may-not-exist (The maximum may not exist)
-Write the Bernoulli model with the natural parameter $\eta = \log \frac{p}{1-p}$ in $\mathbb R$. If all $n$ trials fail, $L_n = (1 + e^\eta)^{-n}$ increases as $\eta \to -\infty$ and has no maximum in $\mathbb R$. The equation $A'(\eta) = 0$ has no solution, since $A'(\eta) = \frac{e^\eta}{1 + e^\eta} > 0$. With small samples and rare events this happens often. A worse case is a mixture of two normal laws with unknown variances: centre one component at $x_1$, and let its standard deviation tend to 0. The likelihood tends to $\infty$, so no MLE exists. Check that a maximum exists before you trust a program that reports one.
+Write the Bernoulli model with the natural parameter $\eta = \ln \frac{p}{1-p}$ in $\mathbb R$. If all $n$ trials fail, $L_n = (1 + e^\eta)^{-n}$ increases as $\eta \to -\infty$ and has no maximum in $\mathbb R$. The equation $A'(\eta) = 0$ has no solution, since $A'(\eta) = \frac{e^\eta}{1 + e^\eta} > 0$. With small samples and rare events this happens often. A worse case is a mixture of two normal laws with unknown variances: centre one component at $x_1$, and let its standard deviation tend to 0. The likelihood tends to $\infty$, so no MLE exists. Check that a maximum exists before you trust a program that reports one.
 :::
 
 ::: check chk:mle-estimators

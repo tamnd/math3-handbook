@@ -1,7 +1,7 @@
 ---
 title: Sai số chuẩn và hàm hợp lý profile
 source: content/P2-statistics/04-maximum-likelihood/08-mle-standard-errors.md
-source_hash: "a07eef89"
+source_hash: "d513208d"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,14 +50,14 @@ $$ \{ \psi : \ell_p(\psi) \ge \ell_p(\hat\psi) - 1.92 \} , $$
 là một khoảng 95% xấp xỉ. Số $1.92$ là một nửa của $3.84$, phân vị 0.95 của phân phối khi bình phương với một bậc tự do. Chương 6 giải thích vì sao. Khi $\ell_p$ là một parabol, tập này là khoảng $\hat\psi \pm 1.96\,\operatorname{se}$. Khi $\ell_p$ bị xiên, tập này đi theo độ xiên.
 
 ::: example ex:mle-profile-sigma
-Với mười khối lượng của Sara, lấy $\psi = \sigma$ và tham số phiền nhiễu $\mu$. Với mỗi $\sigma$, giá trị $\mu$ tốt nhất là $\bar x$, nên $\ell_p(\sigma) = -10 \log\sigma - \frac{15.54}{2\sigma^2}$, sai khác một hằng số. Nó lớn nhất tại $\hat\sigma = 1.247$. @fig:mle-profile vẽ hàm này. Tập các giá trị trong phạm vi 1.92 so với đỉnh là khoảng từ $0.850$ tới $2.081$. Sai số chuẩn thay thế trực tiếp, từ $I(\sigma) = \frac{2}{\sigma^2}$ cho một quan sát, là $\frac{\hat\sigma}{\sqrt{20}} = 0.279$, và $\hat\sigma \pm 1.96 \cdot 0.279$ là khoảng từ $0.700$ tới $1.793$. Khoảng profile vươn xa hơn lên phía trên, nơi hàm hợp lý giảm chậm, và ít xa hơn xuống phía dưới.
+Với mười khối lượng của Sara, lấy $\psi = \sigma$ và tham số phiền nhiễu $\mu$. Với mỗi $\sigma$, giá trị $\mu$ tốt nhất là $\bar x$, nên $\ell_p(\sigma) = -10 \ln\sigma - \frac{15.54}{2\sigma^2}$, sai khác một hằng số. Nó lớn nhất tại $\hat\sigma = 1.247$. @fig:mle-profile vẽ hàm này. Tập các giá trị trong phạm vi 1.92 so với đỉnh là khoảng từ $0.850$ tới $2.081$. Sai số chuẩn thay thế trực tiếp, từ $I(\sigma) = \frac{2}{\sigma^2}$ cho một quan sát, là $\frac{\hat\sigma}{\sqrt{20}} = 0.279$, và $\hat\sigma \pm 1.96 \cdot 0.279$ là khoảng từ $0.700$ tới $1.793$. Khoảng profile vươn xa hơn lên phía trên, nơi hàm hợp lý giảm chậm, và ít xa hơn xuống phía dưới.
 :::
 
 ::: figure fig:mle-profile {fig=p2-mle-profile width=1}
 Hàm log hợp lý profile của $\sigma$ với mười khối lượng của Sara, được dịch để cực đại bằng 0. Các giá trị của $\sigma$ trong phạm vi 1.92 so với đỉnh tạo thành khoảng từ 0.85 tới 2.08, không đối xứng quanh $\hat\sigma = 1.25$.
 :::
 
-Với các hạt giống, cùng quy tắc đó cho $\ell(p) = 7\log p + 13 \log(1 - p)$ cho khoảng từ $0.168$ tới $0.568$, gần với khoảng $0.14$ tới $0.56$ từ sai số chuẩn, nhưng dịch ra xa 0. Hai phương pháp trùng nhau khi mẫu lớn, và hàm profile tốt hơn khi mẫu nhỏ hoặc tham số gần một biên.
+Với các hạt giống, cùng quy tắc đó cho $\ell(p) = 7\ln p + 13 \ln(1 - p)$ cho khoảng từ $0.168$ tới $0.568$, gần với khoảng $0.14$ tới $0.56$ từ sai số chuẩn, nhưng dịch ra xa 0. Hai phương pháp trùng nhau khi mẫu lớn, và hàm profile tốt hơn khi mẫu nhỏ hoặc tham số gần một biên.
 
 ::: check chk:mle-standard-errors
 1. Bốn số đếm 2, 0, 3, 1 của Kenji có $\hat\lambda = 1.5$. Tìm $\operatorname{se}_I$ và $\operatorname{se}_J$.

@@ -20,7 +20,7 @@ The matrix $X$ of @def:ols-linear-model is the **design matrix**. Its columns ar
 
 For the simple model of @sec:ols-line, $p = 2$, and the design matrix has the rows $(1, x_i)$. The condition $\operatorname{rank} X = p$ then says that the $x_i$ are not all equal. In general it says that no column is a combination of the others. Without it, two different vectors $\boldsymbol{\beta}$ give the same mean $X\boldsymbol{\beta}$, and the data cannot tell them apart.
 
-The word linear refers to the parameters, not to the regressors. The columns of $X$ may be any known functions of the inputs: $x^2$, $\log x$, $\sin x$, or a product of two inputs. The model is linear because the mean is linear in $\boldsymbol{\beta}$.
+The word linear refers to the parameters, not to the regressors. The columns of $X$ may be any known functions of the inputs: $x^2$, $\ln x$, $\sin x$, or a product of two inputs. The model is linear because the mean is linear in $\boldsymbol{\beta}$.
 
 ## Polynomial terms
 

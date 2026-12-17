@@ -10,23 +10,23 @@ In @ex:pest-factorization-cases the Bernoulli, normal and exponential models had
 A model $\{P_\theta : \theta \in \Theta\}$ with mass or density functions $f(x; \theta)$ is a $k$-parameter **exponential family** when
 $$ f(x; \theta) = h(x) \exp\Big( \sum_{j=1}^k \eta_j(\theta) \, T_j(x) - B(\theta) \Big) $$
 for all $x$ and $\theta$, for some functions $h \ge 0$, $T_1, \dots, T_k$ of $x$ and $\eta_1, \dots, \eta_k$, $B$ of $\theta$. When we use $\eta = (\eta_1, \dots, \eta_k)$ itself as the parameter, the family is in its natural form
-$$ f(x; \eta) = h(x) \exp\big( \eta \cdot T(x) - A(\eta) \big) , \qquad A(\eta) = \log \int h(x) \, e^{\eta \cdot T(x)} \, dx , $$
+$$ f(x; \eta) = h(x) \exp\big( \eta \cdot T(x) - A(\eta) \big) , \qquad A(\eta) = \ln \int h(x) \, e^{\eta \cdot T(x)} \, dx , $$
 with a sum in place of the integral for mass functions. Then $\eta$ is the **natural parameter**, and $A$ is the **log-normalizer**. The natural parameter space is the set of $\eta$ with $A(\eta) < \infty$.
 :::
 
 The function $A$ is not a free choice. It is the logarithm of the constant that makes $f$ a mass or density function, so it is fixed by $h$ and $T$. The set where $h(x) > 0$ is the same for all parameters. This is a strong restriction, and we return to it in @pit:pest-expfam-support.
 
 ::: example ex:pest-expfam-cases
-1. Bernoulli. $p^x (1 - p)^{1 - x} = \exp\big( x \log \frac{p}{1 - p} + \log(1 - p) \big)$ for $x \in \{0, 1\}$ and $0 < p < 1$. So $T(x) = x$, $h = 1$, and the natural parameter is the log odds $\eta = \log \frac{p}{1-p}$. Then $1 - p = \frac{1}{1 + e^\eta}$ and $A(\eta) = \log(1 + e^\eta)$.
-2. Poisson. $e^{-\lambda} \frac{\lambda^x}{x!} = \frac{1}{x!} \exp(x \log \lambda - \lambda)$. So $T(x) = x$, $h(x) = \frac{1}{x!}$, $\eta = \log \lambda$ and $A(\eta) = e^\eta$.
-3. Exponential. $\lambda e^{-\lambda x} = \exp(-\lambda x + \log \lambda)$ for $x > 0$. So $T(x) = x$, $\eta = -\lambda$ and $A(\eta) = -\log(-\eta)$ for $\eta < 0$.
+1. Bernoulli. $p^x (1 - p)^{1 - x} = \exp\big( x \ln \frac{p}{1 - p} + \ln(1 - p) \big)$ for $x \in \{0, 1\}$ and $0 < p < 1$. So $T(x) = x$, $h = 1$, and the natural parameter is the log odds $\eta = \ln \frac{p}{1-p}$. Then $1 - p = \frac{1}{1 + e^\eta}$ and $A(\eta) = \ln(1 + e^\eta)$.
+2. Poisson. $e^{-\lambda} \frac{\lambda^x}{x!} = \frac{1}{x!} \exp(x \ln \lambda - \lambda)$. So $T(x) = x$, $h(x) = \frac{1}{x!}$, $\eta = \ln \lambda$ and $A(\eta) = e^\eta$.
+3. Exponential. $\lambda e^{-\lambda x} = \exp(-\lambda x + \ln \lambda)$ for $x > 0$. So $T(x) = x$, $\eta = -\lambda$ and $A(\eta) = -\ln(-\eta)$ for $\eta < 0$.
 4. Normal.
-$$ \frac{1}{\sqrt{2\pi}\sigma} e^{-(x - \mu)^2 / (2\sigma^2)} = \frac{1}{\sqrt{2\pi}} \exp\Big( \frac{\mu}{\sigma^2} x - \frac{1}{2\sigma^2} x^2 - \frac{\mu^2}{2\sigma^2} - \log \sigma \Big) . $$
+$$ \frac{1}{\sqrt{2\pi}\sigma} e^{-(x - \mu)^2 / (2\sigma^2)} = \frac{1}{\sqrt{2\pi}} \exp\Big( \frac{\mu}{\sigma^2} x - \frac{1}{2\sigma^2} x^2 - \frac{\mu^2}{2\sigma^2} - \ln \sigma \Big) . $$
 So $k = 2$, $T(x) = (x, x^2)$ and $\eta = \big( \frac{\mu}{\sigma^2}, -\frac{1}{2\sigma^2} \big)$.
-5. Gamma. $\frac{\beta^\alpha}{\Gamma(\alpha)} x^{\alpha - 1} e^{-\beta x} = \frac1x \exp\big( \alpha \log x - \beta x + \alpha \log\beta - \log \Gamma(\alpha) \big)$ for $x > 0$, with $T(x) = (\log x, x)$ and $\eta = (\alpha, -\beta)$.
+5. Gamma. $\frac{\beta^\alpha}{\Gamma(\alpha)} x^{\alpha - 1} e^{-\beta x} = \frac1x \exp\big( \alpha \ln x - \beta x + \alpha \ln\beta - \ln \Gamma(\alpha) \big)$ for $x > 0$, with $T(x) = (\ln x, x)$ and $\eta = (\alpha, -\beta)$.
 :::
 
-The beta law is a two-parameter family with $T(x) = (\log x, \log(1 - x))$ (@exr:pest-beta-family).
+The beta law is a two-parameter family with $T(x) = (\ln x, \ln(1 - x))$ (@exr:pest-beta-family).
 
 ## Sufficient statistics and moments
 
@@ -42,7 +42,7 @@ and the vector of sums $\big( \sum_i T_1(X_i), \dots, \sum_i T_k(X_i) \big)$ is 
 The product of the exponentials is the exponential of the sum, which gives the formula. It has the form $g(t(x); \theta) \, h_n(x)$ of @thm:pest-factorization, with $t(x)$ the vector of sums, $h_n(x) = \prod_i h(x_i)$ and $g(t; \theta) = \exp\big( \sum_j \eta_j(\theta) t_j - n B(\theta) \big)$.
 :::
 
-So for any $n$ the data reduce to $k$ numbers: $\sum_i X_i$ for the Bernoulli, Poisson and exponential models, $(\sum_i X_i, \sum_i X_i^2)$ for the normal model, and $(\sum_i \log X_i, \sum_i X_i)$ for the gamma model.
+So for any $n$ the data reduce to $k$ numbers: $\sum_i X_i$ for the Bernoulli, Poisson and exponential models, $(\sum_i X_i, \sum_i X_i^2)$ for the normal model, and $(\sum_i \ln X_i, \sum_i X_i)$ for the gamma model.
 
 The log-normalizer carries the moments of $T$. @fig:pest-expfam shows it for the Poisson model.
 
@@ -55,11 +55,11 @@ In particular $A$ is convex on the interior of the natural parameter space.
 ::: proof
 We write the proof for densities; for mass functions replace the integrals by sums. For $s$ so small that $\eta + s$ is in the natural parameter space,
 $$ E_\eta e^{sT} = \int h(x) \, e^{(\eta + s) T(x) - A(\eta)} \, dx = e^{A(\eta + s) - A(\eta)} \int h(x) \, e^{(\eta + s) T(x) - A(\eta + s)} \, dx = e^{A(\eta + s) - A(\eta)} , $$
-because the last integral is the total mass of the law with the parameter $\eta + s$. So the moment generating function $M(s) = e^{A(\eta + s) - A(\eta)}$ of $T$ is finite near $s = 0$ (@def:mgf). Then $M$ has derivatives of all orders at 0, and so does $A(\eta + s) = A(\eta) + \log M(s)$. By @thm:mgf-moments, $E_\eta T = M'(0) = A'(\eta)$ and $E_\eta T^2 = M''(0) = A''(\eta) + A'(\eta)^2$. So $\operatorname{Var}_\eta T = A''(\eta) \ge 0$, and $A$ is convex.
+because the last integral is the total mass of the law with the parameter $\eta + s$. So the moment generating function $M(s) = e^{A(\eta + s) - A(\eta)}$ of $T$ is finite near $s = 0$ (@def:mgf). Then $M$ has derivatives of all orders at 0, and so does $A(\eta + s) = A(\eta) + \ln M(s)$. By @thm:mgf-moments, $E_\eta T = M'(0) = A'(\eta)$ and $E_\eta T^2 = M''(0) = A''(\eta) + A'(\eta)^2$. So $\operatorname{Var}_\eta T = A''(\eta) \ge 0$, and $A$ is convex.
 :::
 
 ::: figure fig:pest-expfam {fig=p2-pest-expfam width=0.75}
-The log-normalizer $A(\eta) = e^\eta$ of the Poisson model in natural form. At $\eta = \log 2$, the parameter of $\operatorname{Poisson}(2)$, the tangent line has the slope $A'(\log 2) = 2$, the mean of the law. The curvature $A''(\log 2) = 2$ is the variance.
+The log-normalizer $A(\eta) = e^\eta$ of the Poisson model in natural form. At $\eta = \ln 2$, the parameter of $\operatorname{Poisson}(2)$, the tangent line has the slope $A'(\ln 2) = 2$, the mean of the law. The curvature $A''(\ln 2) = 2$ is the variance.
 :::
 
 For the Poisson model, $A(\eta) = e^\eta$, so $A'(\eta) = A''(\eta) = e^\eta = \lambda$: the mean and the variance are both $\lambda$, as in @thm:poisson-mean-variance. The derivatives of one function give the mean and the variance, with no sums or integrals.
@@ -74,6 +74,6 @@ The uniform law on $(0, \theta)$ has the density $\frac1\theta 1\{0 < x < \theta
 
 ::: check chk:pest-exponential-families
 1. Write the geometric law $(1 - p)^{k-1} p$, $k = 1, 2, \dots$, as an exponential family. Name $T$, $\eta$ and $A(\eta)$.
-2. Use $A(\eta) = \log(1 + e^\eta)$ to find the variance of a Bernoulli variable as a function of $p$.
+2. Use $A(\eta) = \ln(1 + e^\eta)$ to find the variance of a Bernoulli variable as a function of $p$.
 3. Is the model $\{\mathcal{N}(\theta, \theta^2) : \theta > 0\}$ an exponential family? Give $T$.
 :::

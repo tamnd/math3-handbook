@@ -87,7 +87,7 @@ Let $\tilde{\boldsymbol{\beta}} = \hat{\boldsymbol{\beta}} - GC^{\mathsf T}M^{-1
 :::
 
 ::: exercise exr:nlm-three-tests {level=3}
-In the setting of @thm:nlm-f-test, let $\rho = \frac{\operatorname{RSS}_0}{\operatorname{RSS}}$. Three large-sample statistics are the Wald statistic $W = n(\rho - 1)$, the likelihood ratio statistic $\mathrm{LR} = n\log\rho$ and the score statistic $\mathrm{LM} = n(1 - \frac1\rho)$.
+In the setting of @thm:nlm-f-test, let $\rho = \frac{\operatorname{RSS}_0}{\operatorname{RSS}}$. Three large-sample statistics are the Wald statistic $W = n(\rho - 1)$, the likelihood ratio statistic $\mathrm{LR} = n\ln\rho$ and the score statistic $\mathrm{LM} = n(1 - \frac1\rho)$.
 
 1. Show that $W \ge \mathrm{LR} \ge \mathrm{LM}$.
 2. Show that each of them is an increasing function of $F$.

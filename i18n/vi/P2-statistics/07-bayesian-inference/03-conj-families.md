@@ -1,7 +1,7 @@
 ---
 title: "Các họ liên hợp"
 source: content/P2-statistics/07-bayesian-inference/03-conj-families.md
-source_hash: 5e65d490
+source_hash: "951a8304"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ Khi biết các giá trị độc lập $x_1, \dots, x_n$ từ mô hình, hậu 
 Chứng minh là @exr:conj-expfam. Tiên nghiệm đóng vai trò $n_0$ quan sát trước đó với tổng $\nu$ của thống kê đủ. Dữ liệu đi vào hậu nghiệm chỉ qua $\sum_i T(x_i)$, thống kê đủ của @prop:pest-expfam-sufficient. Với mô hình Bernoulli theo tham số $p$, tiên nghiệm của định lý trở thành một phân phối beta (@exr:conj-expfam).
 
 ::: pitfall pit:conj-parameter-change (Một mật độ phụ thuộc vào tham số)
-Một mật độ tiên nghiệm thay đổi khi ta đổi tham số. Định lý đặt một mật độ lên $\eta = \log \frac{p}{1-p}$, và mật độ tương ứng cho $p$ có thêm thừa số $\big|\frac{d\eta}{dp}\big| = \frac{1}{p(1-p)}$. Một tiên nghiệm phẳng theo một tham số thì không phẳng theo một tham số khác (@exr:conj-flat-logit).
+Một mật độ tiên nghiệm thay đổi khi ta đổi tham số. Định lý đặt một mật độ lên $\eta = \ln \frac{p}{1-p}$, và mật độ tương ứng cho $p$ có thêm thừa số $\big|\frac{d\eta}{dp}\big| = \frac{1}{p(1-p)}$. Một tiên nghiệm phẳng theo một tham số thì không phẳng theo một tham số khác (@exr:conj-flat-logit).
 :::
 
 ::: check chk:conj-families

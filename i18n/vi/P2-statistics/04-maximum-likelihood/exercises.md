@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P2-statistics/04-maximum-likelihood/exercises.md
-source_hash: "3f8c32b3"
+source_hash: "b5cc5b8a"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Cho $x_1, \dots, x_n$ là một mẫu từ $\mathcal N(\mu, v)$, với $v = \sig
 ::: exercise exr:mle-function {level=2}
 Dùng tuổi thọ pin của @exr:mle-three-models với mô hình mũ.
 
-1. Tìm MLE của tuổi thọ trung vị $\frac{\log 2}{\lambda}$.
+1. Tìm MLE của tuổi thọ trung vị $\frac{\ln 2}{\lambda}$.
 2. Tìm MLE của xác suất một cục pin dùng được hơn 5 năm.
 3. Dùng phương pháp delta để tìm phương sai tiệm cận của ước lượng ở phần 2.
 :::
@@ -59,7 +59,7 @@ Cho $X_1, \dots, X_n$ có phân phối Poisson với trung bình $\lambda$, và 
 :::
 
 ::: exercise exr:mle-kl-normal {level=2}
-1. Chứng minh rằng $D\big(\mathcal N(\mu_1, \sigma_1^2) \,\|\, \mathcal N(\mu_2, \sigma_2^2)\big) = \log\frac{\sigma_2}{\sigma_1} + \frac{\sigma_1^2 + (\mu_1 - \mu_2)^2}{2\sigma_2^2} - \frac12$.
+1. Chứng minh rằng $D\big(\mathcal N(\mu_1, \sigma_1^2) \,\|\, \mathcal N(\mu_2, \sigma_2^2)\big) = \ln\frac{\sigma_2}{\sigma_1} + \frac{\sigma_1^2 + (\mu_1 - \mu_2)^2}{2\sigma_2^2} - \frac12$.
 2. Rút gọn khi $\sigma_1 = \sigma_2$.
 3. Tính cả hai độ phân kỳ giữa $\mathcal N(0, 1)$ và $\mathcal N(0, 4)$.
 :::
@@ -87,7 +87,7 @@ Dùng gói `examples/P2/mle`.
 :::
 
 ::: exercise exr:mle-gibbs-discrete {level=3}
-1. Chứng minh @thm:mle-gibbs cho hàm khối xác suất bằng bất đẳng thức $\log u \le u - 1$, với dấu bằng chỉ khi $u = 1$, thay cho bất đẳng thức Jensen.
+1. Chứng minh @thm:mle-gibbs cho hàm khối xác suất bằng bất đẳng thức $\ln u \le u - 1$, với dấu bằng chỉ khi $u = 1$, thay cho bất đẳng thức Jensen.
 2. Với các phân phối Bernoulli, chứng minh rằng $D(\operatorname{Ber}(p) \,\|\, \operatorname{Ber}(q)) \ge 2(p - q)^2$.
 :::
 
@@ -120,7 +120,7 @@ Fisher đưa ra phương pháp hợp lý cực đại năm 1922 [@fisher1922]. T
 
 1. Chứng minh rằng $\int_0^1 \binom{20}{7} p^7 (1-p)^{13} \, dp = \frac{1}{21}$.
 2. Với phân phối tiên nghiệm đều trên $p$, mật độ hậu nghiệm của $p$ là $21 \binom{20}{7} p^7 (1-p)^{13}$. Chứng minh rằng mốt của nó là $\hat p = 0.35$.
-3. Đặt $\phi = \log\frac{p}{1-p}$. Tìm MLE của $\phi$. Rồi tìm mật độ của $\phi$ dưới phân phối hậu nghiệm của phần 2, và chứng minh rằng mốt của nó không nằm tại MLE của $\phi$.
+3. Đặt $\phi = \ln\frac{p}{1-p}$. Tìm MLE của $\phi$. Rồi tìm mật độ của $\phi$ dưới phân phối hậu nghiệm của phần 2, và chứng minh rằng mốt của nó không nằm tại MLE của $\phi$.
 :::
 
 ::: exercise exr:mle-rao-cramer {level=4 source=rao1945}

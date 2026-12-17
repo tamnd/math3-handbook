@@ -15,7 +15,7 @@ If you get 12 or more right, start with Chapter 1. If you miss a question, read 
 5. $X$ has the density $f(x) = 4x^2 e^{-2x}$ for $x > 0$. Name its law, and find $E X$ and $\operatorname{Var} X$.
 6. The moment generating function of the Poisson law with mean $\lambda$ is $\exp(\lambda(e^t - 1))$. Use it to show that the sum of two independent Poisson variables with means $\lambda$ and $\mu$ has the Poisson law with mean $\lambda + \mu$.
 7. A fair die is rolled 600 times. Use the central limit theorem with the continuity correction to estimate the probability of at least 115 sixes.
-8. $U$ has the uniform law on $(0, 1)$, and $X = -2 \log U$. Find $P(X > x)$ for $x > 0$, and name the law of $X$.
+8. $U$ has the uniform law on $(0, 1)$, and $X = -2 \ln U$. Find $P(X > x)$ for $x > 0$, and name the law of $X$.
 
 ## Linear algebra
 
@@ -28,4 +28,4 @@ If you get 12 or more right, start with Chapter 1. If you miss a question, read 
 
 13. Find the critical points of $f(x, y) = x^2 + xy + y^2 - 3x$, and decide whether each one is a maximum, a minimum or a saddle point.
 14. Use polar coordinates to show that $\int_{\mathbb{R}^2} e^{-(x^2 + y^2)/2} \, dx \, dy = 2\pi$. Deduce the value of $\int_{-\infty}^{\infty} e^{-x^2/2} \, dx$.
-15. Let $\ell(p) = 7 \log p + 13 \log(1 - p)$ for $0 < p < 1$. Find the point where $\ell$ is largest, and the value of $\ell''$ at that point.
+15. Let $\ell(p) = 7 \ln p + 13 \ln(1 - p)$ for $0 < p < 1$. Find the point where $\ell$ is largest, and the value of $\ell''$ at that point.

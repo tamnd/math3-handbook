@@ -125,7 +125,7 @@ $M$ is symmetric, and $\mathbf{u}^{\mathsf T}M\mathbf{u} = (C^{\mathsf T}\mathbf
 :::
 
 ::: solution exr:nlm-three-tests
-1. For $x > 0$, $x - 1 \ge \log x \ge 1 - \frac1x$. Apply this with $x = \rho$ and multiply by $n$.
+1. For $x > 0$, $x - 1 \ge \ln x \ge 1 - \frac1x$. Apply this with $x = \rho$ and multiply by $n$.
 2. $\rho = 1 + \frac{qF}{n - p}$ is increasing in $F$, and each statistic is increasing in $\rho$.
 3. Each test rejects when $F$ is above a constant, and the exact level fixes the constant to be $F_{q, n-p, \alpha}$. With the common point $\chi^2_{q, \alpha}$, the inequalities of part 1 make $W$ reject most often and $\mathrm{LM}$ least often.
 :::

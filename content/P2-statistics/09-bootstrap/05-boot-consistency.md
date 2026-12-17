@@ -56,7 +56,7 @@ So the bootstrap distribution function of $n(X_{(n)} - X_{(n)}^*)$ differs from 
 :::
 
 ::: proof
-The resample misses the largest data value exactly when none of the $n$ independent indices $J_j$ points to it. Each index misses it with the probability $1 - \frac1n$, so $P^*(X_{(n)}^* < X_{(n)}) = (1 - \frac1n)^n$. Since $\log(1 - u) \le -u$, we get $(1 - \frac1n)^n \le e^{-1}$, and @lem:clt-exp-limit with $c_n = -1$ gives the limit $e^{-1}$.
+The resample misses the largest data value exactly when none of the $n$ independent indices $J_j$ points to it. Each index misses it with the probability $1 - \frac1n$, so $P^*(X_{(n)}^* < X_{(n)}) = (1 - \frac1n)^n$. Since $\ln(1 - u) \le -u$, we get $(1 - \frac1n)^n \le e^{-1}$, and @lem:clt-exp-limit with $c_n = -1$ gives the limit $e^{-1}$.
 
 For the true law, $n(\theta - X_{(n)}) > t$ exactly when all $X_i < \theta - \frac tn$. This has the probability $(1 - \frac{t}{n\theta})^n$, and @lem:clt-exp-limit with $c_n = -\frac t\theta$ gives the limit. At $t = 0$ the true distribution function is 0, while the bootstrap one is $P^*(X_{(n)}^* = X_{(n)}) \ge 1 - e^{-1}$.
 :::

@@ -109,7 +109,7 @@ In the proof of @prop:anova-orthogonal-contrasts, $\operatorname{SS}_l$ is the s
 :::
 
 ::: solution exr:anova-fisher-z
-The map $F \mapsto \frac12\log F$ is increasing, so $\mathbb{P}(z > \frac12\log F_{m,n,\alpha}) = \mathbb{P}(F > F_{m,n,\alpha}) = \alpha$. For Lan, $z = \frac12\log 9.44 = 1.12$, and the point is $\frac12\log 3.239 = 0.59$. The law of $z$ is closer to normal than that of $F$, and its points change slowly with the degrees of freedom, so a short table with interpolation serves many cases [@fisher1925].
+The map $F \mapsto \frac12\ln F$ is increasing, so $\mathbb{P}(z > \frac12\ln F_{m,n,\alpha}) = \mathbb{P}(F > F_{m,n,\alpha}) = \alpha$. For Lan, $z = \frac12\ln 9.44 = 1.12$, and the point is $\frac12\ln 3.239 = 0.59$. The law of $z$ is closer to normal than that of $F$, and its points change slowly with the degrees of freedom, so a short table with interpolation serves many cases [@fisher1925].
 :::
 
 ::: solution exr:anova-scheffe-tukey

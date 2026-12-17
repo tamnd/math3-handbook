@@ -80,7 +80,7 @@ Given independent $x_1, \dots, x_n$ from the model, the posterior is $\pi(\eta \
 The proof is @exr:conj-expfam. The prior acts like $n_0$ earlier observations with the total $\nu$ of the sufficient statistic. The data enter the posterior only through $\sum_i T(x_i)$, the sufficient statistic of @prop:pest-expfam-sufficient. For a Bernoulli model in the parameter $p$, the prior of the theorem becomes a beta law (@exr:conj-expfam).
 
 ::: pitfall pit:conj-parameter-change (A density depends on the parameter)
-A prior density changes when we change the parameter. The theorem puts a density on $\eta = \log \frac{p}{1-p}$, and the matching density for $p$ has an extra factor $\big|\frac{d\eta}{dp}\big| = \frac{1}{p(1-p)}$. A prior that is flat in one parameter is not flat in another (@exr:conj-flat-logit).
+A prior density changes when we change the parameter. The theorem puts a density on $\eta = \ln \frac{p}{1-p}$, and the matching density for $p$ has an extra factor $\big|\frac{d\eta}{dp}\big| = \frac{1}{p(1-p)}$. A prior that is flat in one parameter is not flat in another (@exr:conj-flat-logit).
 :::
 
 ::: check chk:conj-families

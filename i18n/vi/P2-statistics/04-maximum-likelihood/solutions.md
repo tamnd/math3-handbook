@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P2-statistics/04-maximum-likelihood/solutions.md
-source_hash: "ecf100fb"
+source_hash: "fead2c44"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,12 @@ reviewed_by: ""
 
 ::: answer chk:mle-estimators
 1. $\hat\lambda = \bar x = 1.5$, và theo @prop:mle-invariance MLE của $e^{-\lambda}$ là $e^{-1.5} \approx 0.22$.
-2. $\ell_n(v) = -\frac n2 \log v - \frac{1}{2v} \sum x_i^2$ đạt cực đại tại $\hat v = \frac1n \sum_i x_i^2$.
+2. $\ell_n(v) = -\frac n2 \ln v - \frac{1}{2v} \sum x_i^2$ đạt cực đại tại $\hat v = \frac1n \sum_i x_i^2$.
 3. $L_5(\theta) = \theta^{-5}$ khi $\theta < \min_i x_i = 0.8$ và $2\theta > \max_i x_i = 4.7$, và bằng 0 trong các trường hợp còn lại. Không $\theta$ nào thỏa mãn cả hai, nên $L_5 = 0$ ở mọi nơi: dữ liệu mâu thuẫn với mô hình, và không có MLE.
 :::
 
 ::: answer chk:mle-information
-1. $\log f = \log\lambda - \lambda x$, nên $S(\lambda; x) = \frac1\lambda - x$, và $I(\lambda) = \operatorname{Var} X = \frac{1}{\lambda^2}$.
+1. $\ln f = \ln\lambda - \lambda x$, nên $S(\lambda; x) = \frac1\lambda - x$, và $I(\lambda) = \operatorname{Var} X = \frac{1}{\lambda^2}$.
 2. $E\big(\frac X\lambda - 1\big)^2 = \frac{\operatorname{Var} X}{\lambda^2} = \frac{1}{\lambda}$, như trong ví dụ.
 3. $I_{40}(0.1) = \frac{40}{0.1 \cdot 0.9} \approx 444$, theo @prop:mle-information-additive.
 :::
@@ -33,13 +33,13 @@ reviewed_by: ""
 :::
 
 ::: answer chk:mle-consistency
-1. $D = \frac12 \log 2 + \frac12 \log\frac23 \approx 0.144$. Theo thứ tự ngược lại, $\frac14 \log\frac12 + \frac34 \log\frac32 \approx 0.131$.
+1. $D = \frac12 \ln 2 + \frac12 \ln\frac23 \approx 0.144$. Theo thứ tự ngược lại, $\frac14 \ln\frac12 + \frac34 \ln\frac32 \approx 0.131$.
 2. Nếu $f_{\theta_j} = f_{\theta_0}$ thì $\ell_n(\theta_j) = \ell_n(\theta_0)$ với mọi mẫu, và hàm hợp lý không thể phân biệt hai giá trị.
 3. Có: $\ell_n(\mu) = -\frac12 \sum_i (x_i - \mu)^2 + c$ có $\ell_n'' = -n < 0$.
 :::
 
 ::: answer chk:mle-asymptotic
-1. $\frac{1}{I(p)} = p(1-p)$. Với $g(p) = \log\frac{p}{1-p}$, $g'(p) = \frac{1}{p(1-p)}$, nên phương sai tiệm cận là $\frac{g'(p)^2}{I(p)} = \frac{1}{p(1-p)}$.
+1. $\frac{1}{I(p)} = p(1-p)$. Với $g(p) = \ln\frac{p}{1-p}$, $g'(p) = \frac{1}{p(1-p)}$, nên phương sai tiệm cận là $\frac{g'(p)^2}{I(p)} = \frac{1}{p(1-p)}$.
 2. Với $g(\lambda) = e^{-\lambda}$ và $I = \frac1\lambda$, giới hạn là $\mathcal N(0, \lambda e^{-2\lambda})$.
 3. Giá $(0, \theta)$ phụ thuộc vào $\theta$, nên các điều kiện chính quy không thỏa mãn. MLE hội tụ với tốc độ $\frac1n$, không phải $\frac{1}{\sqrt n}$.
 :::
@@ -53,15 +53,15 @@ reviewed_by: ""
 ::: answer chk:mle-standard-errors
 1. $I_4(\hat\lambda) = \frac{4}{1.5}$ và $J_4(\hat\lambda) = \frac{T}{\hat\lambda^2} = \frac{6}{2.25} = \frac{4}{1.5}$, nên cả hai cho $\operatorname{se} = \sqrt{0.375} \approx 0.61$.
 2. $I^{-1} = \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix}$, nên phương sai tiệm cận là 1. Khi $\theta_2$ đã biết, nó là $\frac{1}{2}$.
-3. Với $\sigma$ lớn, số hạng $-10\log\sigma$ giảm chậm; với $\sigma$ nhỏ, số hạng $-\frac{W}{2\sigma^2}$ giảm nhanh. Đường cong dốc hơn ở bên trái.
+3. Với $\sigma$ lớn, số hạng $-10\ln\sigma$ giảm chậm; với $\sigma$ nhỏ, số hạng $-\frac{W}{2\sigma^2}$ giảm nhanh. Đường cong dốc hơn ở bên trái.
 :::
 
 ## Bài tập
 
 ::: solution exr:mle-three-models
 1. $\hat p = \frac{7}{20} = 0.35$, với $\ell'' < 0$ như trong @ex:mle-bernoulli.
-2. $\ell_8(\lambda) = 16 \log\lambda - 8\lambda + c$, nên $\hat\lambda = 2$, và $\ell_8'' = -\frac{16}{\lambda^2} < 0$.
-3. Tổng là 15, nên $\ell_4(\lambda) = 4\log\lambda - 15\lambda$ và $\hat\lambda = \frac{4}{15} \approx 0.267$ mỗi năm, với $\ell_4'' = -\frac{4}{\lambda^2} < 0$.
+2. $\ell_8(\lambda) = 16 \ln\lambda - 8\lambda + c$, nên $\hat\lambda = 2$, và $\ell_8'' = -\frac{16}{\lambda^2} < 0$.
+3. Tổng là 15, nên $\ell_4(\lambda) = 4\ln\lambda - 15\lambda$ và $\hat\lambda = \frac{4}{15} \approx 0.267$ mỗi năm, với $\ell_4'' = -\frac{4}{\lambda^2} < 0$.
 :::
 
 ::: solution exr:mle-uniform-max
@@ -77,20 +77,20 @@ reviewed_by: ""
 :::
 
 ::: solution exr:mle-normal-hessian
-1. $\ell_n = -\frac n2 \log v - \frac{1}{2v}\sum_i (x_i - \mu)^2 + c$. Các phương trình $\frac1v \sum_i (x_i - \mu) = 0$ và $-\frac{n}{2v} + \frac{1}{2v^2} \sum_i (x_i - \mu)^2 = 0$ cho $\hat\mu = \bar x$ và $\hat v = \frac Wn$.
+1. $\ell_n = -\frac n2 \ln v - \frac{1}{2v}\sum_i (x_i - \mu)^2 + c$. Các phương trình $\frac1v \sum_i (x_i - \mu) = 0$ và $-\frac{n}{2v} + \frac{1}{2v^2} \sum_i (x_i - \mu)^2 = 0$ cho $\hat\mu = \bar x$ và $\hat v = \frac Wn$.
 2. Các đạo hàm cấp hai là $-\frac nv$, $-\frac{1}{v^2}\sum_i(x_i - \mu)$ và $\frac{n}{2v^2} - \frac{1}{v^3}\sum_i (x_i - \mu)^2$. Tại MLE chúng bằng $-\frac{n}{\hat v}$, $0$ và $-\frac{n}{2\hat v^2}$. Một ma trận đường chéo với các phần tử âm thì xác định âm.
 3. Theo $(\mu, \sigma)$, ma trận Hesse tại MLE là ma trận đường chéo với các phần tử $-\frac{n}{\hat\sigma^2}$ và $-\frac{2n}{\hat\sigma^2}$. Cả hai đều âm, như trong @ex:mle-normal.
 :::
 
 ::: solution exr:mle-function
-1. $\hat\lambda = \frac{4}{15}$, nên MLE của trung vị là $3.75 \log 2 \approx 2.60$ năm.
+1. $\hat\lambda = \frac{4}{15}$, nên MLE của trung vị là $3.75 \ln 2 \approx 2.60$ năm.
 2. $P(X > 5) = e^{-5\lambda}$, với MLE $e^{-5 \cdot 4/15} = e^{-4/3} \approx 0.264$.
 3. Với $g(\lambda) = e^{-5\lambda}$, $g'(\lambda) = -5e^{-5\lambda}$ và $I(\lambda) = \frac{1}{\lambda^2}$, phương sai tiệm cận của $\sqrt n(g(\hat\lambda) - g(\lambda))$ là $25\lambda^2 e^{-10\lambda}$. Sai số chuẩn thay thế trực tiếp với $n = 4$ vào khoảng $0.18$.
 :::
 
 ::: solution exr:mle-normal-information
-1. Đạo hàm cấp hai của $\log f$ theo $\mu$ là $-\frac{1}{\sigma^2}$, nên $I = \frac{1}{\sigma^2}$, và $\operatorname{Var}\bar X = \frac{\sigma^2}{n}$ chính là cận.
-2. $\log f = -\frac12 \log v - \frac{x^2}{2v} + c$ có đạo hàm cấp hai $\frac{1}{2v^2} - \frac{x^2}{v^3}$, với trung bình $-\frac{1}{2v^2}$. Vậy $I(v) = \frac{1}{2v^2}$. MLE là $\hat v = \frac1n \sum_i X_i^2$, không chệch với phương sai $\frac{2v^2}{n}$, chính là cận. Nó hiệu quả.
+1. Đạo hàm cấp hai của $\ln f$ theo $\mu$ là $-\frac{1}{\sigma^2}$, nên $I = \frac{1}{\sigma^2}$, và $\operatorname{Var}\bar X = \frac{\sigma^2}{n}$ chính là cận.
+2. $\ln f = -\frac12 \ln v - \frac{x^2}{2v} + c$ có đạo hàm cấp hai $\frac{1}{2v^2} - \frac{x^2}{v^3}$, với trung bình $-\frac{1}{2v^2}$. Vậy $I(v) = \frac{1}{2v^2}$. MLE là $\hat v = \frac1n \sum_i X_i^2$, không chệch với phương sai $\frac{2v^2}{n}$, chính là cận. Nó hiệu quả.
 3. Với $v = \sigma^2$, $\frac{dv}{d\sigma} = 2\sigma$, nên $I(\sigma) = \frac{4\sigma^2}{2\sigma^4} = \frac{2}{\sigma^2}$.
 :::
 
@@ -101,13 +101,13 @@ reviewed_by: ""
 :::
 
 ::: solution exr:mle-kl-normal
-1. $\log\frac{f_1}{f_2} = \log\frac{\sigma_2}{\sigma_1} - \frac{(x - \mu_1)^2}{2\sigma_1^2} + \frac{(x - \mu_2)^2}{2\sigma_2^2}$. Dưới $f_1$, $E(X - \mu_1)^2 = \sigma_1^2$ và $E(X - \mu_2)^2 = \sigma_1^2 + (\mu_1 - \mu_2)^2$. Lấy trung bình.
+1. $\ln\frac{f_1}{f_2} = \ln\frac{\sigma_2}{\sigma_1} - \frac{(x - \mu_1)^2}{2\sigma_1^2} + \frac{(x - \mu_2)^2}{2\sigma_2^2}$. Dưới $f_1$, $E(X - \mu_1)^2 = \sigma_1^2$ và $E(X - \mu_2)^2 = \sigma_1^2 + (\mu_1 - \mu_2)^2$. Lấy trung bình.
 2. $\frac{(\mu_1 - \mu_2)^2}{2\sigma^2}$.
-3. $D(\mathcal N(0, 1) \,\|\, \mathcal N(0, 4)) = \log 2 + \frac18 - \frac12 \approx 0.318$, và theo thứ tự ngược lại $-\log 2 + 2 - \frac12 \approx 0.807$.
+3. $D(\mathcal N(0, 1) \,\|\, \mathcal N(0, 4)) = \ln 2 + \frac18 - \frac12 \approx 0.318$, và theo thứ tự ngược lại $-\ln 2 + 2 - \frac12 \approx 0.807$.
 :::
 
 ::: solution exr:mle-hardy-weinberg
-1. $\ell = (2n_1 + n_2)\log\theta + (n_2 + 2n_3)\log(1 - \theta) + c$, hàm log hợp lý của $2n_1 + n_2$ lần thành công trong $2n$ phép thử. Vậy $\hat\theta = \frac{2n_1 + n_2}{2n}$.
+1. $\ell = (2n_1 + n_2)\ln\theta + (n_2 + 2n_3)\ln(1 - \theta) + c$, hàm log hợp lý của $2n_1 + n_2$ lần thành công trong $2n$ phép thử. Vậy $\hat\theta = \frac{2n_1 + n_2}{2n}$.
 2. Một người cho hàm điểm $\frac{Y}{\theta} - \frac{2 - Y}{1 - \theta}$, trong đó $Y$, số gen A, có phân phối $\operatorname{Bin}(2, \theta)$. Phương sai của nó là $\frac{2}{\theta(1 - \theta)}$.
 3. $\hat\theta = \frac{596 + 489}{2000} = 0.5425$ và $\operatorname{se} = \sqrt{\frac{0.5425 \cdot 0.4575}{2000}} \approx 0.011$.
 :::
@@ -125,7 +125,7 @@ reviewed_by: ""
 :::
 
 ::: hint exr:mle-gibbs-discrete
-1. Áp dụng $\log u \le u - 1$ cho $u = \frac{g(x)}{f(x)}$, nhân với $f(x)$ và cộng trên các $x$ có $f(x) > 0$. 2. Cố định $p$ và đặt $h(q) = D - 2(p - q)^2$. Khi đó $h(p) = 0$ và $h'(q) = (q - p)\big(\frac{1}{q(1-q)} - 4\big)$, cùng dấu với $q - p$ vì $q(1 - q) \le \frac14$.
+1. Áp dụng $\ln u \le u - 1$ cho $u = \frac{g(x)}{f(x)}$, nhân với $f(x)$ và cộng trên các $x$ có $f(x) > 0$. 2. Cố định $p$ và đặt $h(q) = D - 2(p - q)^2$. Khi đó $h(p) = 0$ và $h'(q) = (q - p)\big(\frac{1}{q(1-q)} - 4\big)$, cùng dấu với $q - p$ vì $q(1 - q) \le \frac14$.
 :::
 
 ::: solution exr:mle-exponential-asymptotic
@@ -143,13 +143,13 @@ reviewed_by: ""
 ::: solution exr:mle-laplace-median
 1. $\ell_n(\theta) = -\sum_i |x_i - \theta| + c$. Độ dốc của $\sum_i |x_i - \theta|$ là số các $x_i$ nhỏ hơn $\theta$ trừ số các $x_i$ lớn hơn, nên tổng nhỏ nhất tại một trung vị. Với $n$ lẻ, trung vị là một điểm.
 2. $E\operatorname{sign}(X - \theta) = P(X > \theta) - P(X < \theta) = 0$, và $\operatorname{sign}^2 = 1$ với xác suất 1, nên $I = 1$.
-3. $f(\theta) = \frac12$ cho $\frac{1}{4f(\theta)^2} = 1 = \frac{1}{I}$. Định lý không áp dụng được vì $\log f$ không có đạo hàm tại $x = \theta$.
+3. $f(\theta) = \frac12$ cho $\frac{1}{4f(\theta)^2} = 1 = \frac{1}{I}$. Định lý không áp dụng được vì $\ln f$ không có đạo hàm tại $x = \theta$.
 :::
 
 ::: solution exr:mle-fisher-likelihood
 1. $\int_0^1 p^7(1-p)^{13} \, dp = \frac{7! \, 13!}{21!}$, và $\binom{20}{7}\frac{7! \, 13!}{21!} = \frac{20!}{21!} = \frac{1}{21}$.
 2. Mật độ hậu nghiệm là một hằng số nhân với hàm hợp lý, nên mốt của nó là $\hat p = 0.35$.
-3. MLE của $\phi$ là $\log\frac{0.35}{0.65} \approx -0.619$ theo tính bất biến. Với $p = \frac{e^\phi}{1 + e^\phi}$ và $\frac{dp}{d\phi} = p(1-p)$, mật độ của $\phi$ tỉ lệ với $p^8(1-p)^{14}$. Mốt của nó nằm tại $p = \frac{8}{22}$, tức là $\phi = \log\frac{8}{14} \approx -0.560$. Một mật độ thay đổi theo tham số; một hàm hợp lý thì không.
+3. MLE của $\phi$ là $\ln\frac{0.35}{0.65} \approx -0.619$ theo tính bất biến. Với $p = \frac{e^\phi}{1 + e^\phi}$ và $\frac{dp}{d\phi} = p(1-p)$, mật độ của $\phi$ tỉ lệ với $p^8(1-p)^{14}$. Mốt của nó nằm tại $p = \frac{8}{22}$, tức là $\phi = \ln\frac{8}{14} \approx -0.560$. Một mật độ thay đổi theo tham số; một hàm hợp lý thì không.
 :::
 
 ::: solution exr:mle-rao-cramer

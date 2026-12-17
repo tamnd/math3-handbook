@@ -65,17 +65,17 @@ Up to a constant, $\ell_n(\eta) = \eta \sum_i T(x_i) - nA(\eta)$, so $-\ell_n''(
 ## The shape of a gamma law
 
 ::: example ex:mle-gamma-shape
-Let $x_1, \dots, x_n$ be a sample from the gamma law with the shape $a$ and the rate $b$ (@def:gamma-law), with the density $\frac{b^a}{\Gamma(a)} x^{a-1} e^{-bx}$. Put $m = \bar x$ and $\bar g = \frac1n \sum_i \log x_i$. Then
-$$ \frac1n \ell_n(a, b) = a \log b - \log\Gamma(a) + (a - 1)\bar g - b m . $$
+Let $x_1, \dots, x_n$ be a sample from the gamma law with the shape $a$ and the rate $b$ (@def:gamma-law), with the density $\frac{b^a}{\Gamma(a)} x^{a-1} e^{-bx}$. Put $m = \bar x$ and $\bar g = \frac1n \sum_i \ln x_i$. Then
+$$ \frac1n \ell_n(a, b) = a \ln b - \ln\Gamma(a) + (a - 1)\bar g - b m . $$
 For fixed $a$ this is largest at $b = \frac am$. Put this back, and divide by $n$, to get a function of the shape $a$:
-$$ p(a) = a \log\frac am - \log\Gamma(a) + (a - 1)\bar g - a , \qquad p'(a) = \log a - \psi(a) - c , $$
-with $c = \log m - \bar g$ and the digamma function $\psi = \frac{\Gamma'}{\Gamma}$. Since $p''(a) = \frac1a - \psi'(a) < 0$, the equation $p'(a) = 0$ has at most one root, and no formula gives it. The constant $c$ is positive by Jensen's inequality, unless all $x_i$ are equal.
+$$ p(a) = a \ln\frac am - \ln\Gamma(a) + (a - 1)\bar g - a , \qquad p'(a) = \ln a - \psi(a) - c , $$
+with $c = \ln m - \bar g$ and the digamma function $\psi = \frac{\Gamma'}{\Gamma}$. Since $p''(a) = \frac1a - \psi'(a) < 0$, the equation $p'(a) = 0$ has at most one root, and no formula gives it. The constant $c$ is positive by Jensen's inequality, unless all $x_i$ are equal.
 :::
 
 @fig:mle-newton runs Newton's method on $p'$ for $c = 0.2$. The iterates climb to the root from one side, with the error roughly squared at each step near the end: after 2.507 come 2.6461, 2.65482 and 2.654851. A good start saves steps. The [[method-of-moments|method of moments]] gives $\frac{m^2}{v}$, where $v$ is the variance with the divisor $n$, and this is usually close.
 
 ::: figure fig:mle-newton {fig=p2-mle-newton width=1}
-Newton's method for the gamma shape: $g(a) = \log a - \psi(a) - 0.2$. Each step follows the tangent line to the axis. From $a_0 = 0.5$ the iterates are 0.865, 1.406, 2.042, 2.507, and they climb to the root $\hat a = 2.655$ without passing it, because $g$ is convex and decreasing.
+Newton's method for the gamma shape: $g(a) = \ln a - \psi(a) - 0.2$. Each step follows the tangent line to the axis. From $a_0 = 0.5$ the iterates are 0.865, 1.406, 2.042, 2.507, and they climb to the root $\hat a = 2.655$ without passing it, because $g$ is convex and decreasing.
 :::
 
 The package computes $\psi$ and $\psi'$ by the recurrences $\psi(x) = \psi(x+1) - \frac1x$ and $\psi'(x) = \psi'(x+1) + \frac{1}{x^2}$ up to $x \ge 10$, and then by their asymptotic series. `GammaFit` starts at the moment estimate. On 500 values simulated with the shape 2.5 and the rate 1.5, it needs 4 Newton steps and returns $\hat a = 2.623$ and $\hat b = \frac{\hat a}{m} = 1.605$. Here $p''$ does not depend on the data beyond $a$, as in @prop:mle-fisher-scoring, and the tests check that scoring takes the same path.
@@ -84,7 +84,7 @@ The package computes $\psi$ and $\psi'$ by the recurrences $\psi(x) = \psi(x+1) 
 
 ::: example ex:mle-cauchy
 Ana has six measurements from a [[cauchy-distribution|Cauchy law]] (@def:cauchy-law) with the unknown centre $\theta$ and the scale 1: $-5.1$, $-4.3$, $0.2$, $0.9$, $6.4$ and $7.0$. The log-likelihood, up to a constant, is
-$$ \ell(\theta) = -\sum_{i=1}^6 \log\big(1 + (x_i - \theta)^2\big) . $$
+$$ \ell(\theta) = -\sum_{i=1}^6 \ln\big(1 + (x_i - \theta)^2\big) . $$
 @fig:mle-cauchy shows three local maxima, near $-4.21$, $0.509$ and $6.343$, one near each pair. The middle one is the global maximum, with $\ell = -14.24$. Newton's method started at $\theta_0 = 9$ stops at $6.343$, where $\ell = -17.06$. So does Fisher scoring with $I_6 = 6 \cdot \frac12 = 3$. Started at the sample median $0.55$, both reach $0.509$.
 :::
 

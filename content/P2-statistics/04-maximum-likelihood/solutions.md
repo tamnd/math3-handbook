@@ -12,12 +12,12 @@ title: Solutions
 
 ::: answer chk:mle-estimators
 1. $\hat\lambda = \bar x = 1.5$, and by @prop:mle-invariance the MLE of $e^{-\lambda}$ is $e^{-1.5} \approx 0.22$.
-2. $\ell_n(v) = -\frac n2 \log v - \frac{1}{2v} \sum x_i^2$ has its maximum at $\hat v = \frac1n \sum_i x_i^2$.
+2. $\ell_n(v) = -\frac n2 \ln v - \frac{1}{2v} \sum x_i^2$ has its maximum at $\hat v = \frac1n \sum_i x_i^2$.
 3. $L_5(\theta) = \theta^{-5}$ when $\theta < \min_i x_i = 0.8$ and $2\theta > \max_i x_i = 4.7$, and 0 otherwise. No $\theta$ satisfies both, so $L_5 = 0$ everywhere: the data contradict the model, and no MLE exists.
 :::
 
 ::: answer chk:mle-information
-1. $\log f = \log\lambda - \lambda x$, so $S(\lambda; x) = \frac1\lambda - x$, and $I(\lambda) = \operatorname{Var} X = \frac{1}{\lambda^2}$.
+1. $\ln f = \ln\lambda - \lambda x$, so $S(\lambda; x) = \frac1\lambda - x$, and $I(\lambda) = \operatorname{Var} X = \frac{1}{\lambda^2}$.
 2. $E\big(\frac X\lambda - 1\big)^2 = \frac{\operatorname{Var} X}{\lambda^2} = \frac{1}{\lambda}$, as in the example.
 3. $I_{40}(0.1) = \frac{40}{0.1 \cdot 0.9} \approx 444$, by @prop:mle-information-additive.
 :::
@@ -29,13 +29,13 @@ title: Solutions
 :::
 
 ::: answer chk:mle-consistency
-1. $D = \frac12 \log 2 + \frac12 \log\frac23 \approx 0.144$. In the other order, $\frac14 \log\frac12 + \frac34 \log\frac32 \approx 0.131$.
+1. $D = \frac12 \ln 2 + \frac12 \ln\frac23 \approx 0.144$. In the other order, $\frac14 \ln\frac12 + \frac34 \ln\frac32 \approx 0.131$.
 2. If $f_{\theta_j} = f_{\theta_0}$, then $\ell_n(\theta_j) = \ell_n(\theta_0)$ for every sample, and the likelihood cannot separate the two values.
 3. Yes: $\ell_n(\mu) = -\frac12 \sum_i (x_i - \mu)^2 + c$ has $\ell_n'' = -n < 0$.
 :::
 
 ::: answer chk:mle-asymptotic
-1. $\frac{1}{I(p)} = p(1-p)$. For $g(p) = \log\frac{p}{1-p}$, $g'(p) = \frac{1}{p(1-p)}$, so the asymptotic variance is $\frac{g'(p)^2}{I(p)} = \frac{1}{p(1-p)}$.
+1. $\frac{1}{I(p)} = p(1-p)$. For $g(p) = \ln\frac{p}{1-p}$, $g'(p) = \frac{1}{p(1-p)}$, so the asymptotic variance is $\frac{g'(p)^2}{I(p)} = \frac{1}{p(1-p)}$.
 2. With $g(\lambda) = e^{-\lambda}$ and $I = \frac1\lambda$, the limit is $\mathcal N(0, \lambda e^{-2\lambda})$.
 3. The support $(0, \theta)$ depends on $\theta$, so the regularity conditions fail. The MLE converges at the rate $\frac1n$, not $\frac{1}{\sqrt n}$.
 :::
@@ -49,15 +49,15 @@ title: Solutions
 ::: answer chk:mle-standard-errors
 1. $I_4(\hat\lambda) = \frac{4}{1.5}$ and $J_4(\hat\lambda) = \frac{T}{\hat\lambda^2} = \frac{6}{2.25} = \frac{4}{1.5}$, so both give $\operatorname{se} = \sqrt{0.375} \approx 0.61$.
 2. $I^{-1} = \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix}$, so the asymptotic variance is 1. With $\theta_2$ known it is $\frac{1}{2}$.
-3. For large $\sigma$ the term $-10\log\sigma$ falls slowly; for small $\sigma$ the term $-\frac{W}{2\sigma^2}$ falls fast. The curve is steeper on the left.
+3. For large $\sigma$ the term $-10\ln\sigma$ falls slowly; for small $\sigma$ the term $-\frac{W}{2\sigma^2}$ falls fast. The curve is steeper on the left.
 :::
 
 ## Exercises
 
 ::: solution exr:mle-three-models
 1. $\hat p = \frac{7}{20} = 0.35$, with $\ell'' < 0$ as in @ex:mle-bernoulli.
-2. $\ell_8(\lambda) = 16 \log\lambda - 8\lambda + c$, so $\hat\lambda = 2$, and $\ell_8'' = -\frac{16}{\lambda^2} < 0$.
-3. The sum is 15, so $\ell_4(\lambda) = 4\log\lambda - 15\lambda$ and $\hat\lambda = \frac{4}{15} \approx 0.267$ per year, with $\ell_4'' = -\frac{4}{\lambda^2} < 0$.
+2. $\ell_8(\lambda) = 16 \ln\lambda - 8\lambda + c$, so $\hat\lambda = 2$, and $\ell_8'' = -\frac{16}{\lambda^2} < 0$.
+3. The sum is 15, so $\ell_4(\lambda) = 4\ln\lambda - 15\lambda$ and $\hat\lambda = \frac{4}{15} \approx 0.267$ per year, with $\ell_4'' = -\frac{4}{\lambda^2} < 0$.
 :::
 
 ::: solution exr:mle-uniform-max
@@ -73,20 +73,20 @@ title: Solutions
 :::
 
 ::: solution exr:mle-normal-hessian
-1. $\ell_n = -\frac n2 \log v - \frac{1}{2v}\sum_i (x_i - \mu)^2 + c$. The equations $\frac1v \sum_i (x_i - \mu) = 0$ and $-\frac{n}{2v} + \frac{1}{2v^2} \sum_i (x_i - \mu)^2 = 0$ give $\hat\mu = \bar x$ and $\hat v = \frac Wn$.
+1. $\ell_n = -\frac n2 \ln v - \frac{1}{2v}\sum_i (x_i - \mu)^2 + c$. The equations $\frac1v \sum_i (x_i - \mu) = 0$ and $-\frac{n}{2v} + \frac{1}{2v^2} \sum_i (x_i - \mu)^2 = 0$ give $\hat\mu = \bar x$ and $\hat v = \frac Wn$.
 2. The second derivatives are $-\frac nv$, $-\frac{1}{v^2}\sum_i(x_i - \mu)$ and $\frac{n}{2v^2} - \frac{1}{v^3}\sum_i (x_i - \mu)^2$. At the MLE they are $-\frac{n}{\hat v}$, $0$ and $-\frac{n}{2\hat v^2}$. A diagonal matrix with negative entries is negative definite.
 3. In $(\mu, \sigma)$ the Hessian at the MLE is diagonal with the entries $-\frac{n}{\hat\sigma^2}$ and $-\frac{2n}{\hat\sigma^2}$. Both are negative, as in @ex:mle-normal.
 :::
 
 ::: solution exr:mle-function
-1. $\hat\lambda = \frac{4}{15}$, so the MLE of the median is $3.75 \log 2 \approx 2.60$ years.
+1. $\hat\lambda = \frac{4}{15}$, so the MLE of the median is $3.75 \ln 2 \approx 2.60$ years.
 2. $P(X > 5) = e^{-5\lambda}$, with the MLE $e^{-5 \cdot 4/15} = e^{-4/3} \approx 0.264$.
 3. With $g(\lambda) = e^{-5\lambda}$, $g'(\lambda) = -5e^{-5\lambda}$ and $I(\lambda) = \frac{1}{\lambda^2}$, the asymptotic variance of $\sqrt n(g(\hat\lambda) - g(\lambda))$ is $25\lambda^2 e^{-10\lambda}$. The plug-in standard error for $n = 4$ is about $0.18$.
 :::
 
 ::: solution exr:mle-normal-information
-1. The second derivative of $\log f$ in $\mu$ is $-\frac{1}{\sigma^2}$, so $I = \frac{1}{\sigma^2}$, and $\operatorname{Var}\bar X = \frac{\sigma^2}{n}$ is the bound.
-2. $\log f = -\frac12 \log v - \frac{x^2}{2v} + c$ has the second derivative $\frac{1}{2v^2} - \frac{x^2}{v^3}$, with the mean $-\frac{1}{2v^2}$. So $I(v) = \frac{1}{2v^2}$. The MLE is $\hat v = \frac1n \sum_i X_i^2$, unbiased with the variance $\frac{2v^2}{n}$, which is the bound. It is efficient.
+1. The second derivative of $\ln f$ in $\mu$ is $-\frac{1}{\sigma^2}$, so $I = \frac{1}{\sigma^2}$, and $\operatorname{Var}\bar X = \frac{\sigma^2}{n}$ is the bound.
+2. $\ln f = -\frac12 \ln v - \frac{x^2}{2v} + c$ has the second derivative $\frac{1}{2v^2} - \frac{x^2}{v^3}$, with the mean $-\frac{1}{2v^2}$. So $I(v) = \frac{1}{2v^2}$. The MLE is $\hat v = \frac1n \sum_i X_i^2$, unbiased with the variance $\frac{2v^2}{n}$, which is the bound. It is efficient.
 3. With $v = \sigma^2$, $\frac{dv}{d\sigma} = 2\sigma$, so $I(\sigma) = \frac{4\sigma^2}{2\sigma^4} = \frac{2}{\sigma^2}$.
 :::
 
@@ -97,13 +97,13 @@ title: Solutions
 :::
 
 ::: solution exr:mle-kl-normal
-1. $\log\frac{f_1}{f_2} = \log\frac{\sigma_2}{\sigma_1} - \frac{(x - \mu_1)^2}{2\sigma_1^2} + \frac{(x - \mu_2)^2}{2\sigma_2^2}$. Under $f_1$, $E(X - \mu_1)^2 = \sigma_1^2$ and $E(X - \mu_2)^2 = \sigma_1^2 + (\mu_1 - \mu_2)^2$. Take the mean.
+1. $\ln\frac{f_1}{f_2} = \ln\frac{\sigma_2}{\sigma_1} - \frac{(x - \mu_1)^2}{2\sigma_1^2} + \frac{(x - \mu_2)^2}{2\sigma_2^2}$. Under $f_1$, $E(X - \mu_1)^2 = \sigma_1^2$ and $E(X - \mu_2)^2 = \sigma_1^2 + (\mu_1 - \mu_2)^2$. Take the mean.
 2. $\frac{(\mu_1 - \mu_2)^2}{2\sigma^2}$.
-3. $D(\mathcal N(0, 1) \,\|\, \mathcal N(0, 4)) = \log 2 + \frac18 - \frac12 \approx 0.318$, and in the other order $-\log 2 + 2 - \frac12 \approx 0.807$.
+3. $D(\mathcal N(0, 1) \,\|\, \mathcal N(0, 4)) = \ln 2 + \frac18 - \frac12 \approx 0.318$, and in the other order $-\ln 2 + 2 - \frac12 \approx 0.807$.
 :::
 
 ::: solution exr:mle-hardy-weinberg
-1. $\ell = (2n_1 + n_2)\log\theta + (n_2 + 2n_3)\log(1 - \theta) + c$, the log-likelihood of $2n_1 + n_2$ successes in $2n$ trials. So $\hat\theta = \frac{2n_1 + n_2}{2n}$.
+1. $\ell = (2n_1 + n_2)\ln\theta + (n_2 + 2n_3)\ln(1 - \theta) + c$, the log-likelihood of $2n_1 + n_2$ successes in $2n$ trials. So $\hat\theta = \frac{2n_1 + n_2}{2n}$.
 2. One person gives the score $\frac{Y}{\theta} - \frac{2 - Y}{1 - \theta}$, where $Y$, the number of A genes, has the law $\operatorname{Bin}(2, \theta)$. Its variance is $\frac{2}{\theta(1 - \theta)}$.
 3. $\hat\theta = \frac{596 + 489}{2000} = 0.5425$ and $\operatorname{se} = \sqrt{\frac{0.5425 \cdot 0.4575}{2000}} \approx 0.011$.
 :::
@@ -121,7 +121,7 @@ title: Solutions
 :::
 
 ::: hint exr:mle-gibbs-discrete
-1. Apply $\log u \le u - 1$ to $u = \frac{g(x)}{f(x)}$, multiply by $f(x)$ and add over the $x$ with $f(x) > 0$. 2. Fix $p$ and let $h(q) = D - 2(p - q)^2$. Then $h(p) = 0$ and $h'(q) = (q - p)\big(\frac{1}{q(1-q)} - 4\big)$, which has the sign of $q - p$ because $q(1 - q) \le \frac14$.
+1. Apply $\ln u \le u - 1$ to $u = \frac{g(x)}{f(x)}$, multiply by $f(x)$ and add over the $x$ with $f(x) > 0$. 2. Fix $p$ and let $h(q) = D - 2(p - q)^2$. Then $h(p) = 0$ and $h'(q) = (q - p)\big(\frac{1}{q(1-q)} - 4\big)$, which has the sign of $q - p$ because $q(1 - q) \le \frac14$.
 :::
 
 ::: solution exr:mle-exponential-asymptotic
@@ -139,13 +139,13 @@ title: Solutions
 ::: solution exr:mle-laplace-median
 1. $\ell_n(\theta) = -\sum_i |x_i - \theta| + c$. The slope of $\sum_i |x_i - \theta|$ is the number of $x_i$ below $\theta$ minus the number above, so the sum is smallest at a median. For odd $n$ the median is one point.
 2. $E\operatorname{sign}(X - \theta) = P(X > \theta) - P(X < \theta) = 0$, and $\operatorname{sign}^2 = 1$ with probability 1, so $I = 1$.
-3. $f(\theta) = \frac12$ gives $\frac{1}{4f(\theta)^2} = 1 = \frac{1}{I}$. The theorem fails because $\log f$ has no derivative at $x = \theta$.
+3. $f(\theta) = \frac12$ gives $\frac{1}{4f(\theta)^2} = 1 = \frac{1}{I}$. The theorem fails because $\ln f$ has no derivative at $x = \theta$.
 :::
 
 ::: solution exr:mle-fisher-likelihood
 1. $\int_0^1 p^7(1-p)^{13} \, dp = \frac{7! \, 13!}{21!}$, and $\binom{20}{7}\frac{7! \, 13!}{21!} = \frac{20!}{21!} = \frac{1}{21}$.
 2. The posterior density is a constant times the likelihood, so its mode is $\hat p = 0.35$.
-3. The MLE of $\phi$ is $\log\frac{0.35}{0.65} \approx -0.619$ by invariance. With $p = \frac{e^\phi}{1 + e^\phi}$ and $\frac{dp}{d\phi} = p(1-p)$, the density of $\phi$ is proportional to $p^8(1-p)^{14}$. Its mode is at $p = \frac{8}{22}$, that is $\phi = \log\frac{8}{14} \approx -0.560$. A density changes with the parameter; a likelihood does not.
+3. The MLE of $\phi$ is $\ln\frac{0.35}{0.65} \approx -0.619$ by invariance. With $p = \frac{e^\phi}{1 + e^\phi}$ and $\frac{dp}{d\phi} = p(1-p)$, the density of $\phi$ is proportional to $p^8(1-p)^{14}$. Its mode is at $p = \frac{8}{22}$, that is $\phi = \ln\frac{8}{14} \approx -0.560$. A density changes with the parameter; a likelihood does not.
 :::
 
 ::: solution exr:mle-rao-cramer

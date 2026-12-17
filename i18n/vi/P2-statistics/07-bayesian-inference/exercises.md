@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/P2-statistics/07-bayesian-inference/exercises.md
-source_hash: "db81e094"
+source_hash: "04e75a0f"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Hậu nghiệm của $p$ là $\operatorname{Beta}(a, b)$ với $b > 1$.
 
 1. Chứng minh rằng $E\big(\frac{p}{1-p} \bigm| x\big) = \frac{a}{b - 1}$.
 2. Với $\operatorname{Beta}(16, 8)$ của Minh, hãy so sánh kỳ vọng hậu nghiệm này của tỉ số odds với tỉ số odds $\frac{E(p \mid x)}{1 - E(p \mid x)}$ của kỳ vọng hậu nghiệm.
-3. Hãy đưa ra khoảng đuôi bằng nhau 95% cho lôgarit tỉ số odds $\log\frac{p}{1-p}$ từ khoảng của @ex:conj-odds.
+3. Hãy đưa ra khoảng đuôi bằng nhau 95% cho lôgarit tỉ số odds $\ln\frac{p}{1-p}$ từ khoảng của @ex:conj-odds.
 :::
 
 ::: exercise exr:conj-median {level=2}
@@ -64,7 +64,7 @@ Cho các thời gian chờ có phân phối $\operatorname{Exp}(\lambda)$ và ch
 
 ::: exercise exr:conj-expfam {level=3}
 1. Chứng minh @thm:conj-expfam-conjugate.
-2. Với mô hình Bernoulli với $\eta = \log\frac{p}{1-p}$ và $A(\eta) = \log(1 + e^\eta)$, hãy đổi biến từ $\eta$ sang $p$ trong tiên nghiệm $\pi(\eta \mid \nu, n_0)$, và chứng minh rằng $p \sim \operatorname{Beta}(\nu, n_0 - \nu)$. Với những $(\nu, n_0)$ nào thì tiên nghiệm này chính quy?
+2. Với mô hình Bernoulli với $\eta = \ln\frac{p}{1-p}$ và $A(\eta) = \ln(1 + e^\eta)$, hãy đổi biến từ $\eta$ sang $p$ trong tiên nghiệm $\pi(\eta \mid \nu, n_0)$, và chứng minh rằng $p \sim \operatorname{Beta}(\nu, n_0 - \nu)$. Với những $(\nu, n_0)$ nào thì tiên nghiệm này chính quy?
 :::
 
 ::: exercise exr:conj-normal-gamma-proof {level=3}
@@ -76,7 +76,7 @@ Hãy phát biểu và chứng minh kết quả tương tự @prop:conj-concentra
 :::
 
 ::: exercise exr:conj-flat-logit {level=3}
-1. Cho $p \sim \operatorname{Unif}(0, 1)$. Chứng minh rằng $\eta = \log\frac{p}{1-p}$ có mật độ $\frac{e^\eta}{(1 + e^\eta)^2}$ trên $\mathbb{R}$. Tiên nghiệm này có phẳng không?
+1. Cho $p \sim \operatorname{Unif}(0, 1)$. Chứng minh rằng $\eta = \ln\frac{p}{1-p}$ có mật độ $\frac{e^\eta}{(1 + e^\eta)^2}$ trên $\mathbb{R}$. Tiên nghiệm này có phẳng không?
 2. Cho $p \sim \operatorname{Beta}(\frac12, \frac12)$. Hãy tìm mật độ của $\eta$, và kiểm tra @prop:conj-jeffreys-invariant với $I(\eta) = \frac{e^\eta}{(1 + e^\eta)^2}$.
 :::
 

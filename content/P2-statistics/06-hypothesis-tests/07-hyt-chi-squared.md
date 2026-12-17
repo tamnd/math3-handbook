@@ -4,21 +4,21 @@ title: Chi-squared tests
 
 P1 used the [[chi-squared-statistic|chi-squared statistic]] of a table of counts (@def:sim-chi-squared) to check a simulation, and stated Pearson's limit law without proof. This section derives it from Wilks's theorem, then treats estimated parameters and tables with two factors.
 
-Let $n$ values fall into $k$ cells, independently, with the probabilities $p_1, \ldots, p_k$, and let $O_i$ be the count of cell $i$. The vector of counts has the multinomial law, and its log-likelihood is $\sum_i O_i \log p_i$ up to a constant. The unrestricted maximum likelihood estimate is $\hat p_i = \frac{O_i}{n}$.
+Let $n$ values fall into $k$ cells, independently, with the probabilities $p_1, \ldots, p_k$, and let $O_i$ be the count of cell $i$. The vector of counts has the multinomial law, and its log-likelihood is $\sum_i O_i \ln p_i$ up to a constant. The unrestricted maximum likelihood estimate is $\hat p_i = \frac{O_i}{n}$.
 
 ## A fixed law
 
 To test $H_0 : p = p^0$ for a given vector $p^0$, put $E_i = n p_i^0$. Pearson's statistic is $X^2 = \sum_i \frac{(O_i - E_i)^2}{E_i}$. The likelihood ratio statistic is
-$$ G = -2 \log \Lambda_n = 2 \sum_{i=1}^k O_i \log \frac{O_i}{E_i} , $$
-with $0 \log 0 = 0$.
+$$ G = -2 \ln \Lambda_n = 2 \sum_{i=1}^k O_i \ln \frac{O_i}{E_i} , $$
+with $0 \ln 0 = 0$.
 
 ::: proposition prop:hyt-pearson-lr (Pearson's statistic approximates the likelihood ratio)
 Let all $p_i^0 > 0$. Under $H_0$, $G - X^2 \to 0$ in probability, and both $G$ and $X^2$ converge in law to $\chi^2(k-1)$.
 :::
 
 ::: proof
-Write $O_i = E_i + \Delta_i$. Then $\sum_i \Delta_i = 0$, and $\frac{\Delta_i}{\sqrt n}$ converges in law by the central limit theorem (@thm:clt), so $\frac{\Delta_i}{E_i} \to 0$ in probability. For $|u| \le \frac12$, Taylor's theorem gives $(1 + u) \log(1 + u) = u + \frac{u^2}{2} + \rho(u)$ with $|\rho(u)| \le |u|^3$. With $u_i = \frac{\Delta_i}{E_i}$, on the event that all $|u_i| \le \frac12$,
-$$ G = 2 \sum_i E_i (1 + u_i) \log(1 + u_i) = 2 \sum_i \Delta_i + \sum_i \frac{\Delta_i^2}{E_i} + 2 \sum_i E_i \rho(u_i) = X^2 + 2 \sum_i E_i \rho(u_i) . $$
+Write $O_i = E_i + \Delta_i$. Then $\sum_i \Delta_i = 0$, and $\frac{\Delta_i}{\sqrt n}$ converges in law by the central limit theorem (@thm:clt), so $\frac{\Delta_i}{E_i} \to 0$ in probability. For $|u| \le \frac12$, Taylor's theorem gives $(1 + u) \ln(1 + u) = u + \frac{u^2}{2} + \rho(u)$ with $|\rho(u)| \le |u|^3$. With $u_i = \frac{\Delta_i}{E_i}$, on the event that all $|u_i| \le \frac12$,
+$$ G = 2 \sum_i E_i (1 + u_i) \ln(1 + u_i) = 2 \sum_i \Delta_i + \sum_i \frac{\Delta_i^2}{E_i} + 2 \sum_i E_i \rho(u_i) = X^2 + 2 \sum_i E_i \rho(u_i) . $$
 The absolute value of the last term is at most $2 \sum_i \frac{|\Delta_i|^3}{E_i^2}$, which is of the order $\frac{n^{3/2}}{n^2}$ and tends to 0 in probability. The event has a probability that tends to 1, so $G - X^2 \to 0$ in probability.
 
 The model is the open simplex of the vectors $p$ with positive entries and the sum 1, of dimension $k - 1$, and $H_0$ fixes all $k - 1$ free coordinates. Part 2 of @thm:hyt-wilks gives $G \to \chi^2(k-1)$ in law, and Slutsky's theorem gives the same limit for $X^2 = G - (G - X^2)$.
@@ -35,7 +35,7 @@ Let $\hat\theta$ be the maximum likelihood estimate of $\theta$ from the counts 
 :::
 
 ::: proof
-The likelihood ratio statistic for $H_0$ is $G = 2 \sum_i O_i \log \frac{O_i}{E_i}$, with the $E_i$ of the statement. The set of $p(\theta)$ has the dimension $d$ inside the simplex of dimension $k - 1$, so part 2 of @thm:hyt-wilks gives $G \to \chi^2(k-1-d)$. The Taylor argument of @prop:hyt-pearson-lr applies with these $E_i$, because $\hat\theta$ is consistent and $O_i - E_i$ is again of the order $\sqrt n$. So $G - X^2 \to 0$ in probability.
+The likelihood ratio statistic for $H_0$ is $G = 2 \sum_i O_i \ln \frac{O_i}{E_i}$, with the $E_i$ of the statement. The set of $p(\theta)$ has the dimension $d$ inside the simplex of dimension $k - 1$, so part 2 of @thm:hyt-wilks gives $G \to \chi^2(k-1-d)$. The Taylor argument of @prop:hyt-pearson-lr applies with these $E_i$, because $\hat\theta$ is consistent and $O_i - E_i$ is again of the order $\sqrt n$. So $G - X^2 \to 0$ in probability.
 :::
 
 Each estimated parameter removes one degree of freedom: the fit pulls the $E_i$ towards the $O_i$, and $X^2$ shrinks. Fisher brought the degrees of freedom into statistics in 1922, in a paper on the chi-squared test of contingency tables [@fisher1922b; @miller2026d].
@@ -64,7 +64,7 @@ converges in law to $\chi^2((r-1)(c-1))$.
 :::
 
 ::: proof
-The table has $k = rc$ cells. Under $H_0$, the log-likelihood is $\sum_i R_i \log a_i + \sum_j C_j \log b_j$, which the estimates $\hat a_i = \frac{R_i}{n}$ and $\hat b_j = \frac{C_j}{n}$ maximize, so $E_{ij} = n \hat a_i \hat b_j = \frac{R_i C_j}{n}$. The null has $d = (r - 1) + (c - 1)$ free parameters, and @prop:hyt-pearson-df gives the degrees of freedom $rc - 1 - (r - 1) - (c - 1) = (r - 1)(c - 1)$.
+The table has $k = rc$ cells. Under $H_0$, the log-likelihood is $\sum_i R_i \ln a_i + \sum_j C_j \ln b_j$, which the estimates $\hat a_i = \frac{R_i}{n}$ and $\hat b_j = \frac{C_j}{n}$ maximize, so $E_{ij} = n \hat a_i \hat b_j = \frac{R_i C_j}{n}$. The null has $d = (r - 1) + (c - 1)$ free parameters, and @prop:hyt-pearson-df gives the degrees of freedom $rc - 1 - (r - 1) - (c - 1) = (r - 1)(c - 1)$.
 :::
 
 The test that rejects when $X^2 > \chi^2_{(r-1)(c-1), \alpha}$ is the **chi-squared test of independence**. The function `Independence` computes it from a table of counts.

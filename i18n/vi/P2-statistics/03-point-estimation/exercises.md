@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P2-statistics/03-point-estimation/exercises.md
-source_hash: "57220d21"
+source_hash: "bdc98bc0"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Dùng @thm:pest-factorization để tìm một thống kê đủ trong mỗi mô
 ::: exercise exr:pest-beta-family {level=2}
 1. Viết phân phối beta với hàm mật độ $\frac{x^{\alpha - 1}(1 - x)^{\beta - 1}}{B(\alpha, \beta)}$ trên $(0, 1)$ (@def:beta-law) dưới dạng một họ mũ hai tham số. Chỉ ra $h$, $T$, $\eta$ và $B(\theta)$.
 2. Tìm một thống kê đủ cho một mẫu cỡ $n$.
-3. Với $\beta = 1$ cố định, tìm $A(\eta)$ cho tham số tự nhiên $\eta = \alpha$ và dùng @prop:pest-expfam-moments để tìm $E \log X$.
+3. Với $\beta = 1$ cố định, tìm $A(\eta)$ cho tham số tự nhiên $\eta = \alpha$ và dùng @prop:pest-expfam-moments để tìm $E \ln X$.
 :::
 
 ::: exercise exr:pest-s2-consistent {level=2}

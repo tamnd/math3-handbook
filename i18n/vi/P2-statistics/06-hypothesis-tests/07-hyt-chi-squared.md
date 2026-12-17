@@ -1,28 +1,28 @@
 ---
 title: Kiểm định khi bình phương
 source: content/P2-statistics/06-hypothesis-tests/07-hyt-chi-squared.md
-source_hash: e6876619
+source_hash: "c3bf0bfc"
 translator: agent
 reviewed_by: ""
 ---
 
 P1 dùng [[chi-squared-statistic|thống kê khi bình phương]] của một bảng số đếm (@def:sim-chi-squared) để kiểm tra một mô phỏng, và phát biểu phân phối giới hạn của Pearson mà không chứng minh. Mục này suy ra nó từ định lý Wilks, rồi xử lý các tham số được ước lượng và các bảng với hai yếu tố.
 
-Cho $n$ giá trị rơi vào $k$ ô, một cách độc lập, với các xác suất $p_1, \ldots, p_k$, và cho $O_i$ là số đếm của ô $i$. Vectơ các số đếm có phân phối đa thức, và hàm log hợp lý của nó là $\sum_i O_i \log p_i$, sai khác một hằng số. Giá trị ước lượng hợp lý cực đại không ràng buộc là $\hat p_i = \frac{O_i}{n}$.
+Cho $n$ giá trị rơi vào $k$ ô, một cách độc lập, với các xác suất $p_1, \ldots, p_k$, và cho $O_i$ là số đếm của ô $i$. Vectơ các số đếm có phân phối đa thức, và hàm log hợp lý của nó là $\sum_i O_i \ln p_i$, sai khác một hằng số. Giá trị ước lượng hợp lý cực đại không ràng buộc là $\hat p_i = \frac{O_i}{n}$.
 
 ## Một phân phối cố định
 
 Để kiểm định $H_0 : p = p^0$ với một vectơ $p^0$ cho trước, đặt $E_i = n p_i^0$. Thống kê của Pearson là $X^2 = \sum_i \frac{(O_i - E_i)^2}{E_i}$. Thống kê tỉ số hợp lý là
-$$ G = -2 \log \Lambda_n = 2 \sum_{i=1}^k O_i \log \frac{O_i}{E_i} , $$
-với $0 \log 0 = 0$.
+$$ G = -2 \ln \Lambda_n = 2 \sum_{i=1}^k O_i \ln \frac{O_i}{E_i} , $$
+với $0 \ln 0 = 0$.
 
 ::: proposition prop:hyt-pearson-lr (Thống kê của Pearson xấp xỉ tỉ số hợp lý)
 Cho mọi $p_i^0 > 0$. Dưới $H_0$, $G - X^2 \to 0$ theo xác suất, và cả $G$ lẫn $X^2$ đều hội tụ theo phân phối tới $\chi^2(k-1)$.
 :::
 
 ::: proof
-Viết $O_i = E_i + \Delta_i$. Khi đó $\sum_i \Delta_i = 0$, và $\frac{\Delta_i}{\sqrt n}$ hội tụ theo phân phối theo định lý giới hạn trung tâm (@thm:clt), nên $\frac{\Delta_i}{E_i} \to 0$ theo xác suất. Với $|u| \le \frac12$, định lý Taylor cho $(1 + u) \log(1 + u) = u + \frac{u^2}{2} + \rho(u)$ với $|\rho(u)| \le |u|^3$. Với $u_i = \frac{\Delta_i}{E_i}$, trên biến cố mọi $|u_i| \le \frac12$,
-$$ G = 2 \sum_i E_i (1 + u_i) \log(1 + u_i) = 2 \sum_i \Delta_i + \sum_i \frac{\Delta_i^2}{E_i} + 2 \sum_i E_i \rho(u_i) = X^2 + 2 \sum_i E_i \rho(u_i) . $$
+Viết $O_i = E_i + \Delta_i$. Khi đó $\sum_i \Delta_i = 0$, và $\frac{\Delta_i}{\sqrt n}$ hội tụ theo phân phối theo định lý giới hạn trung tâm (@thm:clt), nên $\frac{\Delta_i}{E_i} \to 0$ theo xác suất. Với $|u| \le \frac12$, định lý Taylor cho $(1 + u) \ln(1 + u) = u + \frac{u^2}{2} + \rho(u)$ với $|\rho(u)| \le |u|^3$. Với $u_i = \frac{\Delta_i}{E_i}$, trên biến cố mọi $|u_i| \le \frac12$,
+$$ G = 2 \sum_i E_i (1 + u_i) \ln(1 + u_i) = 2 \sum_i \Delta_i + \sum_i \frac{\Delta_i^2}{E_i} + 2 \sum_i E_i \rho(u_i) = X^2 + 2 \sum_i E_i \rho(u_i) . $$
 Giá trị tuyệt đối của số hạng cuối không vượt quá $2 \sum_i \frac{|\Delta_i|^3}{E_i^2}$, có bậc $\frac{n^{3/2}}{n^2}$ và dần tới 0 theo xác suất. Biến cố đó có xác suất dần tới 1, nên $G - X^2 \to 0$ theo xác suất.
 
 Mô hình là đơn hình mở gồm các vectơ $p$ có các thành phần dương và tổng bằng 1, có số chiều $k - 1$, và $H_0$ cố định cả $k - 1$ tọa độ tự do. Phần 2 của @thm:hyt-wilks cho $G \to \chi^2(k-1)$ theo phân phối, và định lý Slutsky cho cùng giới hạn đó với $X^2 = G - (G - X^2)$.
@@ -39,7 +39,7 @@ Cho $\hat\theta$ là giá trị ước lượng hợp lý cực đại của $\t
 :::
 
 ::: proof
-Thống kê tỉ số hợp lý cho $H_0$ là $G = 2 \sum_i O_i \log \frac{O_i}{E_i}$, với các $E_i$ của phát biểu. Tập các $p(\theta)$ có số chiều $d$ bên trong đơn hình có số chiều $k - 1$, nên phần 2 của @thm:hyt-wilks cho $G \to \chi^2(k-1-d)$. Lập luận Taylor của @prop:hyt-pearson-lr áp dụng được với các $E_i$ này, vì $\hat\theta$ vững và $O_i - E_i$ lại có bậc $\sqrt n$. Vậy $G - X^2 \to 0$ theo xác suất.
+Thống kê tỉ số hợp lý cho $H_0$ là $G = 2 \sum_i O_i \ln \frac{O_i}{E_i}$, với các $E_i$ của phát biểu. Tập các $p(\theta)$ có số chiều $d$ bên trong đơn hình có số chiều $k - 1$, nên phần 2 của @thm:hyt-wilks cho $G \to \chi^2(k-1-d)$. Lập luận Taylor của @prop:hyt-pearson-lr áp dụng được với các $E_i$ này, vì $\hat\theta$ vững và $O_i - E_i$ lại có bậc $\sqrt n$. Vậy $G - X^2 \to 0$ theo xác suất.
 :::
 
 Mỗi tham số được ước lượng làm mất một bậc tự do: phép khớp kéo các $E_i$ về phía các $O_i$, và $X^2$ co lại. Fisher đưa khái niệm bậc tự do vào thống kê năm 1922, trong một bài báo về kiểm định khi bình phương cho các bảng tiếp liên [@fisher1922b; @miller2026d].
@@ -68,7 +68,7 @@ hội tụ theo phân phối tới $\chi^2((r-1)(c-1))$.
 :::
 
 ::: proof
-Bảng có $k = rc$ ô. Dưới $H_0$, hàm log hợp lý là $\sum_i R_i \log a_i + \sum_j C_j \log b_j$, được cực đại hóa bởi các giá trị ước lượng $\hat a_i = \frac{R_i}{n}$ và $\hat b_j = \frac{C_j}{n}$, nên $E_{ij} = n \hat a_i \hat b_j = \frac{R_i C_j}{n}$. Giả thuyết không có $d = (r - 1) + (c - 1)$ tham số tự do, và @prop:hyt-pearson-df cho số bậc tự do $rc - 1 - (r - 1) - (c - 1) = (r - 1)(c - 1)$.
+Bảng có $k = rc$ ô. Dưới $H_0$, hàm log hợp lý là $\sum_i R_i \ln a_i + \sum_j C_j \ln b_j$, được cực đại hóa bởi các giá trị ước lượng $\hat a_i = \frac{R_i}{n}$ và $\hat b_j = \frac{C_j}{n}$, nên $E_{ij} = n \hat a_i \hat b_j = \frac{R_i C_j}{n}$. Giả thuyết không có $d = (r - 1) + (c - 1)$ tham số tự do, và @prop:hyt-pearson-df cho số bậc tự do $rc - 1 - (r - 1) - (c - 1) = (r - 1)(c - 1)$.
 :::
 
 Kiểm định bác bỏ khi $X^2 > \chi^2_{(r-1)(c-1), \alpha}$ là **kiểm định khi bình phương về tính độc lập**. Hàm `Independence` tính nó từ một bảng số đếm.

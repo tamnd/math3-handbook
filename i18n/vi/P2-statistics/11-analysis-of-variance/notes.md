@@ -1,14 +1,14 @@
 ---
 title: "Ghi chú"
 source: content/P2-statistics/11-analysis-of-variance/notes.md
-source_hash: "239a84ab"
+source_hash: "ecb8d331"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Ronald Fisher đưa ra từ variance (phương sai) năm 1918, trong một bài báo về sự di truyền các tính trạng, bài báo này tách một phương sai thành các phần do những nguyên nhân khác nhau [@fisher1918; @miller2026v]. Bảng phân tích phương sai đầu tiên xuất hiện trong một ghi chú của Fisher trong bài báo năm 1923 của Student về các thí nghiệm giống ngũ cốc [@miller2026v]. Cuốn sách năm 1925 của Fisher làm cho phương pháp được biết đến rộng rãi. Chương VII của sách viết về các tương quan nội lớp, như trong @ex:anova-seed-lots, và về phân tích phương sai. Nó mô tả “việc tách phần phương sai quy được cho một nhóm nguyên nhân khỏi phần phương sai quy được cho các nhóm khác”, và cho một bảng của $z = \frac12\log F$ [@fisher1925].
+Ronald Fisher đưa ra từ variance (phương sai) năm 1918, trong một bài báo về sự di truyền các tính trạng, bài báo này tách một phương sai thành các phần do những nguyên nhân khác nhau [@fisher1918; @miller2026v]. Bảng phân tích phương sai đầu tiên xuất hiện trong một ghi chú của Fisher trong bài báo năm 1923 của Student về các thí nghiệm giống ngũ cốc [@miller2026v]. Cuốn sách năm 1925 của Fisher làm cho phương pháp được biết đến rộng rãi. Chương VII của sách viết về các tương quan nội lớp, như trong @ex:anova-seed-lots, và về phân tích phương sai. Nó mô tả “việc tách phần phương sai quy được cho một nhóm nguyên nhân khỏi phần phương sai quy được cho các nhóm khác”, và cho một bảng của $z = \frac12\ln F$ [@fisher1925].
 
 George Snedecor lập bảng cho chính tỉ số của các bình phương trung bình năm 1934 và đặt tên nó là $F$ theo tên Fisher [@snedecor1934; @miller2026f]. Tên ngắn ANOVA xuất hiện trong một bài báo của John Tukey năm 1949 [@miller2026v]. Trong cùng bài báo đó, Tukey đề xuất so sánh từng trung bình sau kiểm định $F$ bằng các khoảng trống giữa các trung bình đã sắp thứ tự [@tukey1949]. Henry Scheffé đưa ra phương pháp của ông cho mọi tương phản năm 1953 và so sánh nó với phương pháp Tukey [@scheffe1953]. Các nguyên tắc lặp lại, ngẫu nhiên hóa và kiểm soát cục bộ của Fisher đến từ công trình của ông về các thí nghiệm đồng ruộng ở Rothamsted và cuốn sách năm 1935 của ông về thiết kế thí nghiệm [@fisher1935; @krishnan1997].
 

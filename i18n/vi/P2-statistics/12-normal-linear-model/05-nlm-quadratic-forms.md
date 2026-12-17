@@ -1,7 +1,7 @@
 ---
 title: "Dạng toàn phương của các vectơ chuẩn"
 source: content/P2-statistics/12-normal-linear-model/05-nlm-quadratic-forms.md
-source_hash: "781c4da3"
+source_hash: "3edbb7f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Gọi $U \sim \chi^2(r, \lambda)$.
 2. Lấy $\boldsymbol{\mu} = \sqrt\lambda\,\mathbf{e}_1$. Khi đó $U = (\sqrt\lambda + Z_1)^2 + Z_2^2 + \dots + Z_r^2$ với các $Z_j$ chuẩn tắc độc lập. Hoàn thành bình phương trong tích phân cho, với $t < \frac12$,
 $$ E\,e^{t(a + Z)^2} = \int_{-\infty}^{\infty} \frac{1}{\sqrt{2\pi}} e^{t(a + z)^2 - z^2/2}\,dz = (1 - 2t)^{-1/2}\exp\Big(\frac{a^2t}{1 - 2t}\Big) . $$
 Nhân với $(1 - 2t)^{-(r-1)/2}$ cho $r - 1$ số hạng còn lại.
-1. Lôgarit của hàm trong phần 2 là $K(t) = -\frac r2\log(1 - 2t) + \frac{\lambda t}{1 - 2t}$. Khi đó $K'(0) = r + \lambda$ và $K''(0) = 2r + 4\lambda$, và đây là kỳ vọng và phương sai (@thm:mgf-moments).
+1. Lôgarit của hàm trong phần 2 là $K(t) = -\frac r2\ln(1 - 2t) + \frac{\lambda t}{1 - 2t}$. Khi đó $K'(0) = r + \lambda$ và $K''(0) = 2r + 4\lambda$, và đây là kỳ vọng và phương sai (@thm:mgf-moments).
 3. Hỗn hợp có hàm sinh
 $$ \sum_{j=0}^\infty e^{-\lambda/2}\frac{(\lambda/2)^j}{j!}(1 - 2t)^{-r/2 - j} = (1 - 2t)^{-r/2}\exp\Big(-\frac\lambda2 + \frac{\lambda/2}{1 - 2t}\Big) , $$
 và $-\frac\lambda2 + \frac{\lambda/2}{1 - 2t} = \frac{\lambda t}{1 - 2t}$. Hai hàm trùng nhau với $t < \frac12$, nên hai phân phối trùng nhau theo @thm:mgf-uniqueness.

@@ -84,7 +84,7 @@ By @prop:conj-beta-binomial-predictive with $m = 10$ and $j = 0$, the probabilit
 ::: solution exr:conj-odds
 1. $E\big(\frac{p}{1-p}\big) = \frac{1}{\mathrm{B}(a, b)} \int_0^1 p^{a}(1-p)^{b-2} \, dp = \frac{\mathrm{B}(a + 1, b - 1)}{\mathrm{B}(a, b)} = \frac{a}{b-1}$, by $\mathrm{B}(a, b) = \frac{\Gamma(a)\Gamma(b)}{\Gamma(a+b)}$ and $\Gamma(z + 1) = z\Gamma(z)$. The integral is finite since $b - 1 > 0$.
 2. $\frac{16}{7} = 2.29$, against $\frac{0.667}{0.333} = 2.00$. The posterior mean of a convex function is larger than the function of the posterior mean.
-3. The logarithm is increasing, so the interval is $[\log 0.890, \log 5.11] = [-0.117, 1.630]$.
+3. The logarithm is increasing, so the interval is $[\ln 0.890, \ln 5.11] = [-0.117, 1.630]$.
 :::
 
 ::: solution exr:conj-median

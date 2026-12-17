@@ -35,7 +35,7 @@ Let $x_1, \dots, x_n$ be a sample from $\mathcal N(\mu, v)$, with $v = \sigma^2$
 ::: exercise exr:mle-function {level=2}
 Use the battery lifetimes of @exr:mle-three-models with the exponential model.
 
-1. Find the MLE of the median lifetime $\frac{\log 2}{\lambda}$.
+1. Find the MLE of the median lifetime $\frac{\ln 2}{\lambda}$.
 2. Find the MLE of the probability that a battery lasts more than 5 years.
 3. Use the delta method to find the asymptotic variance of the estimator in part 2.
 :::
@@ -55,7 +55,7 @@ Let $X_1, \dots, X_n$ be Poisson with the mean $\lambda$, and $T = \sum_i X_i$.
 :::
 
 ::: exercise exr:mle-kl-normal {level=2}
-1. Show that $D\big(\mathcal N(\mu_1, \sigma_1^2) \,\|\, \mathcal N(\mu_2, \sigma_2^2)\big) = \log\frac{\sigma_2}{\sigma_1} + \frac{\sigma_1^2 + (\mu_1 - \mu_2)^2}{2\sigma_2^2} - \frac12$.
+1. Show that $D\big(\mathcal N(\mu_1, \sigma_1^2) \,\|\, \mathcal N(\mu_2, \sigma_2^2)\big) = \ln\frac{\sigma_2}{\sigma_1} + \frac{\sigma_1^2 + (\mu_1 - \mu_2)^2}{2\sigma_2^2} - \frac12$.
 2. Simplify when $\sigma_1 = \sigma_2$.
 3. Compute both divergences between $\mathcal N(0, 1)$ and $\mathcal N(0, 4)$.
 :::
@@ -83,7 +83,7 @@ Use the package `examples/P2/mle`.
 :::
 
 ::: exercise exr:mle-gibbs-discrete {level=3}
-1. Prove @thm:mle-gibbs for mass functions with the inequality $\log u \le u - 1$, with equality only at $u = 1$, instead of Jensen's inequality.
+1. Prove @thm:mle-gibbs for mass functions with the inequality $\ln u \le u - 1$, with equality only at $u = 1$, instead of Jensen's inequality.
 2. For Bernoulli laws, show that $D(\operatorname{Ber}(p) \,\|\, \operatorname{Ber}(q)) \ge 2(p - q)^2$.
 :::
 
@@ -116,7 +116,7 @@ Fisher introduced the method of maximum likelihood in 1922 [@fisher1922]. In the
 
 1. Show that $\int_0^1 \binom{20}{7} p^7 (1-p)^{13} \, dp = \frac{1}{21}$.
 2. With the uniform prior law on $p$, the posterior density of $p$ is $21 \binom{20}{7} p^7 (1-p)^{13}$. Show that its mode is $\hat p = 0.35$.
-3. Let $\phi = \log\frac{p}{1-p}$. Find the MLE of $\phi$. Then find the density of $\phi$ under the posterior law of part 2, and show that its mode is not at the MLE of $\phi$.
+3. Let $\phi = \ln\frac{p}{1-p}$. Find the MLE of $\phi$. Then find the density of $\phi$ under the posterior law of part 2, and show that its mode is not at the MLE of $\phi$.
 :::
 
 ::: exercise exr:mle-rao-cramer {level=4 source=rao1945}

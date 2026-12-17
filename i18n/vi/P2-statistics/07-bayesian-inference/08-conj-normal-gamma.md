@@ -1,7 +1,7 @@
 ---
 title: "Mô hình chuẩn với kỳ vọng và phương sai chưa biết"
 source: content/P2-statistics/07-bayesian-inference/08-conj-normal-gamma.md
-source_hash: "ebddbe94"
+source_hash: "c684d5ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ func (d NormalGamma) CredibleMu(level float64) (lo, hi float64) {
 
 ## Tiên nghiệm phẳng và khoảng $t$
 
-Lấy tiên nghiệm phi chính quy $\pi(\mu, \sigma^2) \propto \frac{1}{\sigma^2}$, phẳng theo $\mu$ và theo $\log \sigma$. Theo $\tau$, nó là $\pi(\mu, \tau) \propto \frac1\tau$, vì $d\sigma^2 = \tau^{-2} d\tau$ về giá trị tuyệt đối.
+Lấy tiên nghiệm phi chính quy $\pi(\mu, \sigma^2) \propto \frac{1}{\sigma^2}$, phẳng theo $\mu$ và theo $\ln \sigma$. Theo $\tau$, nó là $\pi(\mu, \tau) \propto \frac1\tau$, vì $d\sigma^2 = \tau^{-2} d\tau$ về giá trị tuyệt đối.
 
 ::: corollary cor:conj-flat-t (Khoảng tin cậy Bayes là khoảng $t$)
 Với tiên nghiệm $\pi(\mu, \tau) \propto \frac1\tau$ và $n \ge 2$, khi biết dữ liệu,

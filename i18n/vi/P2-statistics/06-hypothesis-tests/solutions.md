@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P2-statistics/06-hypothesis-tests/solutions.md
-source_hash: c8f2fda3
+source_hash: "a740d6d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:hyt-likelihood-ratio
-1. $-2 \log \Lambda = 2\Bigl(x \log \frac{x}{n p_0} + (n - x) \log \frac{n - x}{n (1 - p_0)}\Bigr)$, với $0 \log 0 = 0$.
+1. $-2 \ln \Lambda = 2\Bigl(x \ln \frac{x}{n p_0} + (n - x) \ln \frac{n - x}{n (1 - p_0)}\Bigr)$, với $0 \ln 0 = 0$.
 2. Giả thuyết không áp đặt ba ràng buộc, nên $r = 3$.
 3. $\Lambda_n^{1/5} = \bigl(1 + \frac{2.262^2}{9}\bigr)^{-1} = 0.638$, nên $\Lambda_n = 0.638^5 = 0.105$.
 :::
@@ -112,8 +112,8 @@ Mỗi $E_i = 10$, nên $X^2 = \frac{25 + 4 + 1 + 4 + 0 + 100}{10} = 13.4 > 11.07
 
 ::: solution exr:hyt-prove-p-uniform
 1. Cho $F$ là hàm phân phối của $T$ dưới $H_0$. Khi đó $p = P_0(T \ge t) = 1 - F(t)$, vì $P_0(T = t) = 0$. Theo @thm:quantile-transform, $F(T)$ có phân phối đều trên $[0, 1]$, nên $1 - F(T)$ cũng có phân phối đều.
-2. Với $U$ có phân phối đều, $P(-2 \log U > x) = P(U < e^{-x/2}) = e^{-x/2}$, là phân phối $\chi^2(2)$. Tổng của $k$ biến $\chi^2(2)$ độc lập có phân phối $\chi^2(2k)$ (@prop:sdist-chi-squared-additive).
-3. $-2(\log 0.08 + \log 0.11 + \log 0.06) = 15.09 > 12.592$, nên kiểm định gộp bác bỏ, với $p = 0.020$, dù không nghiên cứu nào tự nó bác bỏ.
+2. Với $U$ có phân phối đều, $P(-2 \ln U > x) = P(U < e^{-x/2}) = e^{-x/2}$, là phân phối $\chi^2(2)$. Tổng của $k$ biến $\chi^2(2)$ độc lập có phân phối $\chi^2(2k)$ (@prop:sdist-chi-squared-additive).
+3. $-2(\ln 0.08 + \ln 0.11 + \ln 0.06) = 15.09 > 12.592$, nên kiểm định gộp bác bỏ, với $p = 0.020$, dù không nghiên cứu nào tự nó bác bỏ.
 :::
 
 ::: solution exr:hyt-t-lrt

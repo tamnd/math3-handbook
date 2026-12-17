@@ -1,7 +1,7 @@
 ---
 title: "Mô hình tuyến tính chuẩn"
 source: content/P2-statistics/12-normal-linear-model/01-nlm-model.md
-source_hash: "5c3368c6"
+source_hash: "a85337f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,11 +33,11 @@ Số hạng thứ hai là một [[quadratic-form|dạng toàn phương]] theo $\
 ::: proposition prop:nlm-mle (Hợp lý cực đại trong mô hình tuyến tính chuẩn)
 Trong mô hình của @def:nlm-normal-linear-model, giả sử $\operatorname{RSS} > 0$. Các [[maximum-likelihood-estimator|ước lượng hợp lý cực đại]] là
 $$ \hat{\boldsymbol{\beta}} = (X^{\mathsf T}X)^{-1}X^{\mathsf T}\mathbf{y} , \qquad \hat{\sigma}^2 = \frac{\operatorname{RSS}}{n} , $$
-và giá trị lớn nhất của lôgarit hàm hợp lý là $-\frac{n}{2}\big(\log(2\pi\hat{\sigma}^2) + 1\big)$.
+và giá trị lớn nhất của lôgarit hàm hợp lý là $-\frac{n}{2}\big(\ln(2\pi\hat{\sigma}^2) + 1\big)$.
 :::
 
 ::: proof
-Lôgarit hàm hợp lý là $\ell(\mathbf{b}, s) = -\frac{n}{2}\log(2\pi s) - \frac{1}{2s}\lVert \mathbf{y} - X\mathbf{b} \rVert^2$ với $s > 0$. Với mỗi $s$ cố định, @eq:nlm-split cho thấy $\ell$ lớn nhất tại $\mathbf{b} = \hat{\boldsymbol{\beta}}$, điểm này không phụ thuộc vào $s$. Vậy ta cực đại hóa hàm hợp lý profile $\ell(\hat{\boldsymbol{\beta}}, s) = -\frac{n}{2}\log(2\pi s) - \frac{\operatorname{RSS}}{2s}$, như trong @def:mle-profile. Đạo hàm $-\frac{n}{2s} + \frac{\operatorname{RSS}}{2s^2}$ của nó dương khi $s < \frac{\operatorname{RSS}}{n}$ và âm sau đó. Vậy cực đại đạt tại $s = \frac{\operatorname{RSS}}{n}$, và giá trị tại đó là $-\frac{n}{2}\log(2\pi\hat{\sigma}^2) - \frac{n}{2}$.
+Lôgarit hàm hợp lý là $\ell(\mathbf{b}, s) = -\frac{n}{2}\ln(2\pi s) - \frac{1}{2s}\lVert \mathbf{y} - X\mathbf{b} \rVert^2$ với $s > 0$. Với mỗi $s$ cố định, @eq:nlm-split cho thấy $\ell$ lớn nhất tại $\mathbf{b} = \hat{\boldsymbol{\beta}}$, điểm này không phụ thuộc vào $s$. Vậy ta cực đại hóa hàm hợp lý profile $\ell(\hat{\boldsymbol{\beta}}, s) = -\frac{n}{2}\ln(2\pi s) - \frac{\operatorname{RSS}}{2s}$, như trong @def:mle-profile. Đạo hàm $-\frac{n}{2s} + \frac{\operatorname{RSS}}{2s^2}$ của nó dương khi $s < \frac{\operatorname{RSS}}{n}$ và âm sau đó. Vậy cực đại đạt tại $s = \frac{\operatorname{RSS}}{n}$, và giá trị tại đó là $-\frac{n}{2}\ln(2\pi\hat{\sigma}^2) - \frac{n}{2}$.
 :::
 
 Ước lượng của $\boldsymbol{\beta}$ giống như trong Chương 10: với sai số có phân phối chuẩn, bình phương tối thiểu chính là hợp lý cực đại. Ước lượng của $\sigma^2$ không phải là $s^2 = \frac{\operatorname{RSS}}{n - p}$ mà là $\hat{\sigma}^2 = \frac{\operatorname{RSS}}{n}$. Theo @prop:ols-rss-expectation, $E\operatorname{RSS} = (n - p)\sigma^2$, nên
@@ -45,7 +45,7 @@ $$ E\hat{\sigma}^2 = \frac{n - p}{n}\sigma^2 . $$
 Độ chệch là $-\frac{p}{n}\sigma^2$. Phép khớp dùng $p$ hướng của $\mathbb{R}^n$ để bám theo dữ liệu, và các phần dư nằm trong $n - p$ hướng còn lại, nên chúng nhỏ hơn các sai số.
 
 ::: example ex:nlm-spring-mle (Lò xo theo hợp lý cực đại)
-Với lò xo của @ex:ols-spring, với các tải trọng $x = 1, \dots, 5$ và các độ dài $y = 2, 3, 5, 4, 6$, bình phương tối thiểu cho $\hat{\boldsymbol{\beta}} = (1.3, 0.9)$ và $\operatorname{RSS} = 1.9$. Vậy $\hat{\sigma}^2 = \frac{1.9}{5} = 0.38$, trong khi $s^2 = \frac{1.9}{3} = 0.633$. Giá trị lớn nhất của lôgarit hàm hợp lý là $-2.5\,(\log(2\pi \cdot 0.38) + 1) = -4.676$. Với năm điểm và hai hệ số, ước lượng hợp lý cực đại của $\sigma^2$ nhỏ hơn ước lượng không chệch $40$ phần trăm.
+Với lò xo của @ex:ols-spring, với các tải trọng $x = 1, \dots, 5$ và các độ dài $y = 2, 3, 5, 4, 6$, bình phương tối thiểu cho $\hat{\boldsymbol{\beta}} = (1.3, 0.9)$ và $\operatorname{RSS} = 1.9$. Vậy $\hat{\sigma}^2 = \frac{1.9}{5} = 0.38$, trong khi $s^2 = \frac{1.9}{3} = 0.633$. Giá trị lớn nhất của lôgarit hàm hợp lý là $-2.5\,(\ln(2\pi \cdot 0.38) + 1) = -4.676$. Với năm điểm và hai hệ số, ước lượng hợp lý cực đại của $\sigma^2$ nhỏ hơn ước lượng không chệch $40$ phần trăm.
 :::
 
 ## Tính đủ

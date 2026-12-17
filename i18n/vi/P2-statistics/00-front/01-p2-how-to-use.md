@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/P2-statistics/00-front/01-p2-how-to-use.md
-source_hash: "30a384bf"
+source_hash: "7733f77d"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Dữ liệu của cuốn sách có hai loại. Dữ liệu thật, như dữ li�
 
 $X_1, \dots, X_n$ là một mẫu: các biến ngẫu nhiên độc lập có chung một phân phối. Các chữ thường $x_1, \dots, x_n$ là các giá trị quan sát được. Chữ in hoa là ngẫu nhiên và chữ thường là dữ liệu, và cuốn sách giữ đúng quy ước này. $\bar X_n$ là trung bình mẫu và $S_n^2 = \frac{1}{n-1} \sum_i (X_i - \bar X_n)^2$ là phương sai mẫu. $X_{(1)} \le \dots \le X_{(n)}$ là các thống kê thứ tự, và $F_n$ là hàm phân phối thực nghiệm.
 
-Một mô hình thống kê là một họ $\{P_\theta : \theta \in \Theta\}$ các phân phối, và $E_\theta$ và $\operatorname{Var}_\theta$ là kỳ vọng và phương sai dưới $P_\theta$. Một ước lượng của $\theta$ được viết là $\hat\theta$ hay $\hat\theta_n$. $L_n(\theta)$ là hàm hợp lý, $\ell_n(\theta) = \log L_n(\theta)$, và $I(\theta)$ là thông tin Fisher của một quan sát. $z_\alpha$ là điểm $\alpha$ trên của phân phối chuẩn tắc, nên $\Phi(z_\alpha) = 1 - \alpha$. Tương tự, $t_{k,\alpha}$, $\chi^2_{k,\alpha}$ và $F_{m,n,\alpha}$ là các điểm $\alpha$ trên của các phân phối $t$, khi bình phương và $F$. $N_p(\mu, \Sigma)$ là phân phối chuẩn trên $\mathbb{R}^p$ với kỳ vọng $\mu$ và ma trận hiệp phương sai $\Sigma$.
+Một mô hình thống kê là một họ $\{P_\theta : \theta \in \Theta\}$ các phân phối, và $E_\theta$ và $\operatorname{Var}_\theta$ là kỳ vọng và phương sai dưới $P_\theta$. Một ước lượng của $\theta$ được viết là $\hat\theta$ hay $\hat\theta_n$. $L_n(\theta)$ là hàm hợp lý, $\ell_n(\theta) = \ln L_n(\theta)$, và $I(\theta)$ là thông tin Fisher của một quan sát. $z_\alpha$ là điểm $\alpha$ trên của phân phối chuẩn tắc, nên $\Phi(z_\alpha) = 1 - \alpha$. Tương tự, $t_{k,\alpha}$, $\chi^2_{k,\alpha}$ và $F_{m,n,\alpha}$ là các điểm $\alpha$ trên của các phân phối $t$, khi bình phương và $F$. $N_p(\mu, \Sigma)$ là phân phối chuẩn trên $\mathbb{R}^p$ với kỳ vọng $\mu$ và ma trận hiệp phương sai $\Sigma$.
 
 Trong một mô hình tuyến tính, $X$ là ma trận thiết kế cỡ $n \times p$, $\beta$ là vectơ các hệ số và $H = X(X^\top X)^{-1} X^\top$ là ma trận mũ. $\hat Y = HY$ là các giá trị khớp, $e = Y - \hat Y$ là các phần dư, $\mathrm{RSS} = \|e\|^2$, và $s^2 = \mathrm{RSS}/(n - p)$. Trong Chương 7, $\pi(\theta)$ là một phân phối tiên nghiệm và $\pi(\theta \mid x)$ là một phân phối hậu nghiệm. Một tham chiếu như “P1, Mục 11.7” chỉ đến một mục của P1.
 

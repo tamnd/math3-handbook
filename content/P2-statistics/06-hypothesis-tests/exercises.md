@@ -69,7 +69,7 @@ Use the package `examples/P2/hypothesis`.
 
 ::: exercise exr:hyt-prove-p-uniform {level=3}
 1. Let $T$ have a continuous distribution function, and let $p = P_0(T \ge t)$ be the p-value of a simple null. Prove the second part of @thm:hyt-p-uniform again, from @thm:quantile-transform.
-2. Let $p_1, \ldots, p_k$ be independent p-values of true simple nulls with continuous statistics. Prove that $-2 \sum_i \log p_i$ has the law $\chi^2(2k)$.
+2. Let $p_1, \ldots, p_k$ be independent p-values of true simple nulls with continuous statistics. Prove that $-2 \sum_i \ln p_i$ has the law $\chi^2(2k)$.
 3. Use part 2 to combine the p-values 0.08, 0.11 and 0.06 of three independent studies into one test at the level 0.05, with $\chi^2_{6, 0.05} = 12.592$.
 :::
 

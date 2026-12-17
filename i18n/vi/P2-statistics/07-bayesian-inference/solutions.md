@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/P2-statistics/07-bayesian-inference/solutions.md
-source_hash: "0f8fa5ed"
+source_hash: "6ba6d7cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -88,7 +88,7 @@ Theo @prop:conj-beta-binomial-predictive với $m = 10$ và $j = 0$, xác suất
 ::: solution exr:conj-odds
 1. $E\big(\frac{p}{1-p}\big) = \frac{1}{\mathrm{B}(a, b)} \int_0^1 p^{a}(1-p)^{b-2} \, dp = \frac{\mathrm{B}(a + 1, b - 1)}{\mathrm{B}(a, b)} = \frac{a}{b-1}$, theo $\mathrm{B}(a, b) = \frac{\Gamma(a)\Gamma(b)}{\Gamma(a+b)}$ và $\Gamma(z + 1) = z\Gamma(z)$. Tích phân hữu hạn vì $b - 1 > 0$.
 2. $\frac{16}{7} = 2.29$, so với $\frac{0.667}{0.333} = 2.00$. Kỳ vọng hậu nghiệm của một hàm lồi lớn hơn giá trị của hàm đó tại kỳ vọng hậu nghiệm.
-3. Hàm lôgarit tăng, nên khoảng là $[\log 0.890, \log 5.11] = [-0.117, 1.630]$.
+3. Hàm lôgarit tăng, nên khoảng là $[\ln 0.890, \ln 5.11] = [-0.117, 1.630]$.
 :::
 
 ::: solution exr:conj-median

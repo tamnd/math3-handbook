@@ -26,8 +26,8 @@ So $\Lambda_n = 2(\ell_n(\hat\theta_n) - \ell_n(\theta_0)) = Y_n \cdot Z_n^2$, w
 The statistic $2(\ell_n(\hat\theta_n) - \ell_n(\theta_0))$ is the likelihood ratio statistic of Chapter 6. Wilks's theorem there gives its limit law for several parameters.
 
 ::: example ex:cint-poisson-likelihood (Kenji's cars)
-Kenji counts the cars that pass his window in ten one-minute periods, 12 cars in all. In the Poisson model, $\ell(\lambda) = 12 \log\lambda - 10\lambda$ up to a constant, and $\hat\lambda = 1.2$. The likelihood interval solves
-$$ 12 \log\frac{\lambda}{1.2} - 10(\lambda - 1.2) \ge -1.92 , $$
+Kenji counts the cars that pass his window in ten one-minute periods, 12 cars in all. In the Poisson model, $\ell(\lambda) = 12 \ln\lambda - 10\lambda$ up to a constant, and $\hat\lambda = 1.2$. The likelihood interval solves
+$$ 12 \ln\frac{\lambda}{1.2} - 10(\lambda - 1.2) \ge -1.92 , $$
 which gives $[0.643, 2.013]$ by bisection. The Wald interval is $1.2 \pm 1.96 \sqrt{0.12} = [0.521, 1.879]$, symmetric about 1.2. The likelihood interval is longer on the right, like the log-likelihood (@fig:cint-likelihood). An exact interval for a Poisson mean, built like the Clopper-Pearson interval, is $[0.620, 2.096]$, and the likelihood interval is closer to it.
 :::
 

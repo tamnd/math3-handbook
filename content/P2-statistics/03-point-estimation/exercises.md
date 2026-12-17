@@ -53,7 +53,7 @@ Use @thm:pest-factorization to find a sufficient statistic in each model, for a 
 ::: exercise exr:pest-beta-family {level=2}
 1. Write the beta law with the density $\frac{x^{\alpha - 1}(1 - x)^{\beta - 1}}{B(\alpha, \beta)}$ on $(0, 1)$ (@def:beta-law) as a two-parameter exponential family. Name $h$, $T$, $\eta$ and $B(\theta)$.
 2. Find a sufficient statistic for a sample of size $n$.
-3. With $\beta = 1$ fixed, find $A(\eta)$ for the natural parameter $\eta = \alpha$ and use @prop:pest-expfam-moments to find $E \log X$.
+3. With $\beta = 1$ fixed, find $A(\eta)$ for the natural parameter $\eta = \alpha$ and use @prop:pest-expfam-moments to find $E \ln X$.
 :::
 
 ::: exercise exr:pest-s2-consistent {level=2}

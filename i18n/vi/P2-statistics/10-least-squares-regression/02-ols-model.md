@@ -1,7 +1,7 @@
 ---
 title: Mô hình tuyến tính
 source: content/P2-statistics/10-least-squares-regression/02-ols-model.md
-source_hash: "327d386c"
+source_hash: "ccb807c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Ma trận $X$ của @def:ols-linear-model là **ma trận thiết kế**. Các c
 
 Với mô hình đơn của @sec:ols-line, $p = 2$, và ma trận thiết kế có các hàng $(1, x_i)$. Khi đó điều kiện $\operatorname{rank} X = p$ nói rằng các $x_i$ không bằng nhau hết. Trong trường hợp tổng quát, nó nói rằng không có cột nào là tổ hợp của các cột khác. Không có điều kiện này, hai vectơ $\boldsymbol{\beta}$ khác nhau cho cùng một kỳ vọng $X\boldsymbol{\beta}$, và dữ liệu không thể phân biệt chúng.
 
-Chữ tuyến tính nói về các tham số, không nói về các biến hồi quy. Các cột của $X$ có thể là bất kỳ hàm đã biết nào của các đầu vào: $x^2$, $\log x$, $\sin x$, hay tích của hai đầu vào. Mô hình là tuyến tính vì kỳ vọng tuyến tính theo $\boldsymbol{\beta}$.
+Chữ tuyến tính nói về các tham số, không nói về các biến hồi quy. Các cột của $X$ có thể là bất kỳ hàm đã biết nào của các đầu vào: $x^2$, $\ln x$, $\sin x$, hay tích của hai đầu vào. Mô hình là tuyến tính vì kỳ vọng tuyến tính theo $\boldsymbol{\beta}$.
 
 ## Các số hạng đa thức
 

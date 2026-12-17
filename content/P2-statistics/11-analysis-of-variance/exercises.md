@@ -55,7 +55,7 @@ Let $c^{(1)}, \ldots, c^{(k-1)}$ be pairwise orthogonal contrasts. Show that und
 :::
 
 ::: exercise exr:anova-fisher-z {level=4 source=fisher1925}
-Fisher's book of 1925 tabled the statistic $z = \frac12\log F$ in place of $F$. Show that the upper $\alpha$ point of $z$ is $\frac12\log F_{m,n,\alpha}$. Compute $z$ for Lan's data and the point of $z$ for $(3, 16)$ and $\alpha = 0.05$. Why might Fisher have preferred $z$ for a printed table?
+Fisher's book of 1925 tabled the statistic $z = \frac12\ln F$ in place of $F$. Show that the upper $\alpha$ point of $z$ is $\frac12\ln F_{m,n,\alpha}$. Compute $z$ for Lan's data and the point of $z$ for $(3, 16)$ and $\alpha = 0.05$. Why might Fisher have preferred $z$ for a printed table?
 :::
 
 ::: exercise exr:anova-scheffe-tukey {level=4 source=scheffe1953}

@@ -1,7 +1,7 @@
 ---
 title: Ước lượng hợp lý cực đại
 source: content/P2-statistics/04-maximum-likelihood/02-mle-estimators.md
-source_hash: "43ebf35e"
+source_hash: "f546273d"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,19 +19,19 @@ Khi một giá trị như vậy tồn tại với mọi mẫu có thể và đư
 Định nghĩa đòi hỏi một cực đại toàn cục. Nó không nói rằng cực đại tồn tại hay duy nhất. Cả hai điều đều có thể không đúng, và @pit:mle-may-not-exist cho thấy vì sao. Khi $\Theta$ là một tập mở, $\ell_n$ khả vi và $\hat\theta$ là một cực đại ở bên trong, gradient của $\ell_n$ triệt tiêu tại $\hat\theta$. Điều này cho các phương trình hợp lý $\nabla \ell_n(\theta) = 0$. Một nghiệm của các phương trình này là một [[critical-point|điểm tới hạn]]. Nó là MLE chỉ khi nó là một cực đại toàn cục, điều mà ta kiểm tra riêng.
 
 ::: example ex:mle-bernoulli
-Cho $x_1, \dots, x_n$ là các quan sát Bernoulli với $s = \sum x_i$ lần thành công và $0 < s < n$. Khi đó $\ell_n(p) = s \log p + (n - s)\log(1 - p)$ trên $(0, 1)$, và
+Cho $x_1, \dots, x_n$ là các quan sát Bernoulli với $s = \sum x_i$ lần thành công và $0 < s < n$. Khi đó $\ell_n(p) = s \ln p + (n - s)\ln(1 - p)$ trên $(0, 1)$, và
 $$ \ell_n'(p) = \frac{s}{p} - \frac{n - s}{1 - p} , \qquad \ell_n''(p) = -\frac{s}{p^2} - \frac{n - s}{(1-p)^2} < 0 . $$
 Đạo hàm triệt tiêu tại $\hat p = \frac sn$. Đạo hàm cấp hai âm ở mọi nơi, nên $\ell_n$ lõm chặt và $\hat p$ là cực đại duy nhất của nó. Khi $s = 0$, $L_n(p) = (1-p)^n$ lớn nhất tại $p = 0$, và khi $s = n$ nó lớn nhất tại $p = 1$. Trong mọi trường hợp $\hat p = \bar x$. Với các hạt giống, $\hat p = \frac{7}{20} = 0.35$.
 :::
 
-Cùng các bước đó cho MLE trong các mô hình Poisson và mũ. Với các số đếm Poisson, $\ell_n(\lambda) = \sum x_i \log \lambda - n\lambda + c$, với $c$ không chứa $\lambda$, và $\hat\lambda = \bar x$. Với các thời gian giữa các cuộc gọi của @ex:mle-exponential-likelihood, $\ell_5(\lambda) = 5 \log \lambda - 6.5 \lambda$ có đạo hàm $\frac{5}{\lambda} - 6.5$, nên $\hat\lambda = \frac{5}{6.5} \approx 0.77$ cuộc gọi mỗi phút. Tổng quát, MLE của tốc độ của một phân phối mũ là $\frac{1}{\bar t}$.
+Cùng các bước đó cho MLE trong các mô hình Poisson và mũ. Với các số đếm Poisson, $\ell_n(\lambda) = \sum x_i \ln \lambda - n\lambda + c$, với $c$ không chứa $\lambda$, và $\hat\lambda = \bar x$. Với các thời gian giữa các cuộc gọi của @ex:mle-exponential-likelihood, $\ell_5(\lambda) = 5 \ln \lambda - 6.5 \lambda$ có đạo hàm $\frac{5}{\lambda} - 6.5$, nên $\hat\lambda = \frac{5}{6.5} \approx 0.77$ cuộc gọi mỗi phút. Tổng quát, MLE của tốc độ của một phân phối mũ là $\frac{1}{\bar t}$.
 
 ## Hai tham số
 
 ::: example ex:mle-normal
 Sara cân mười bao gạo của một cửa hàng, tính bằng kilôgam: 12.1, 9.8, 11.4, 10.6, 13.0, 8.9, 11.9, 10.2, 12.6 và 10.5. Mô hình hóa chúng như một mẫu từ $\mathcal N(\mu, \sigma^2)$ (@def:normal-law) với cả hai tham số chưa biết. Với $W = \sum_i (x_i - \bar x)^2$ và đẳng thức $\sum_i (x_i - \mu)^2 = W + n(\bar x - \mu)^2$,
-$$ \ell_n(\mu, \sigma) = -n \log \sigma - \frac{W + n(\bar x - \mu)^2}{2\sigma^2} - \frac n2 \log(2\pi) . $$
-Với mỗi $\sigma$ cố định, số hạng $n(\bar x - \mu)^2$ nhỏ nhất tại $\mu = \bar x$, nên $\hat\mu = \bar x$. Khi đó $-n\log\sigma - \frac{W}{2\sigma^2}$ có đạo hàm $-\frac n\sigma + \frac{W}{\sigma^3}$, dương khi $\sigma^2 < \frac Wn$ và âm sau đó. Vậy
+$$ \ell_n(\mu, \sigma) = -n \ln \sigma - \frac{W + n(\bar x - \mu)^2}{2\sigma^2} - \frac n2 \ln(2\pi) . $$
+Với mỗi $\sigma$ cố định, số hạng $n(\bar x - \mu)^2$ nhỏ nhất tại $\mu = \bar x$, nên $\hat\mu = \bar x$. Khi đó $-n\ln\sigma - \frac{W}{2\sigma^2}$ có đạo hàm $-\frac n\sigma + \frac{W}{\sigma^3}$, dương khi $\sigma^2 < \frac Wn$ và âm sau đó. Vậy
 $$ \hat\mu = \bar x , \qquad \hat\sigma^2 = \frac Wn = \frac1n \sum_{i=1}^n (x_i - \bar x)^2 . $$
 Với dữ liệu của Sara, $\bar x = 11.1$, $W = 15.54$, $\hat\sigma^2 = 1.554$ và $\hat\sigma \approx 1.247$.
 :::
@@ -87,7 +87,7 @@ Sai khác một hằng số, $\ell_n(\eta) = \eta \sum_i T(x_i) - n A(\eta)$. Th
 Phương trình $E_{\hat\eta} T = \bar T$ là phương trình của [[method-of-moments|phương pháp mômen]] cho thống kê $T$. Vậy trong một họ mũ, MLE và ước lượng mômen dựa trên $T$ trùng nhau. Với phân phối Poisson, $T(x) = x$ và phương trình là $\lambda = \bar x$. Phương trình có thể không có nghiệm, như cạm bẫy sau cho thấy.
 
 ::: pitfall pit:mle-may-not-exist (Cực đại có thể không tồn tại)
-Viết mô hình Bernoulli với tham số tự nhiên $\eta = \log \frac{p}{1-p}$ trong $\mathbb R$. Nếu cả $n$ lần thử đều thất bại thì $L_n = (1 + e^\eta)^{-n}$ tăng khi $\eta \to -\infty$ và không có cực đại trong $\mathbb R$. Phương trình $A'(\eta) = 0$ không có nghiệm, vì $A'(\eta) = \frac{e^\eta}{1 + e^\eta} > 0$. Với mẫu nhỏ và biến cố hiếm, điều này xảy ra thường xuyên. Một trường hợp tệ hơn là hỗn hợp của hai phân phối chuẩn với các phương sai chưa biết: đặt tâm của một thành phần tại $x_1$, và cho độ lệch chuẩn của nó dần tới 0. Hàm hợp lý dần tới $\infty$, nên không có MLE nào. Hãy kiểm tra rằng cực đại tồn tại trước khi tin một chương trình báo cáo một cực đại.
+Viết mô hình Bernoulli với tham số tự nhiên $\eta = \ln \frac{p}{1-p}$ trong $\mathbb R$. Nếu cả $n$ lần thử đều thất bại thì $L_n = (1 + e^\eta)^{-n}$ tăng khi $\eta \to -\infty$ và không có cực đại trong $\mathbb R$. Phương trình $A'(\eta) = 0$ không có nghiệm, vì $A'(\eta) = \frac{e^\eta}{1 + e^\eta} > 0$. Với mẫu nhỏ và biến cố hiếm, điều này xảy ra thường xuyên. Một trường hợp tệ hơn là hỗn hợp của hai phân phối chuẩn với các phương sai chưa biết: đặt tâm của một thành phần tại $x_1$, và cho độ lệch chuẩn của nó dần tới 0. Hàm hợp lý dần tới $\infty$, nên không có MLE nào. Hãy kiểm tra rằng cực đại tồn tại trước khi tin một chương trình báo cáo một cực đại.
 :::
 
 ::: check chk:mle-estimators

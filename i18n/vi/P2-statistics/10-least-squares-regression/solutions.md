@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P2-statistics/10-least-squares-regression/solutions.md
-source_hash: "19c75470"
+source_hash: "77b53f81"
 translator: agent
 reviewed_by: ""
 ---
@@ -152,7 +152,7 @@ Mô hình 2 rơi vào bẫy biến chỉ thị của @pit:ols-dummy-trap, và kh
 ::: solution exr:ols-legendre
 1. $\sum_i(y_i - \mu)^2$ có đạo hàm $-2\sum_i(y_i - \mu)$, bằng 0 tại $\bar y$.
 2. Gradient theo $\mathbf{c}$ là $-2\sum_i(\mathbf{p}_i - \mathbf{c})$, bằng $\mathbf{0}$ tại trung bình của các điểm.
-3. $\ell(\boldsymbol{\beta}, \sigma^2) = -\frac n2\log(2\pi\sigma^2) - \frac{\lVert\mathbf{y} - X\boldsymbol{\beta}\rVert^2}{2\sigma^2}$. Với mỗi $\sigma^2$, nó lớn nhất tại $\hat{\boldsymbol{\beta}}$. Khi đó $\hat\sigma^2 = \frac{\operatorname{RSS}}{n} = \frac{n - p}{n}s^2$, một ước lượng chệch về phía thấp.
+3. $\ell(\boldsymbol{\beta}, \sigma^2) = -\frac n2\ln(2\pi\sigma^2) - \frac{\lVert\mathbf{y} - X\boldsymbol{\beta}\rVert^2}{2\sigma^2}$. Với mỗi $\sigma^2$, nó lớn nhất tại $\hat{\boldsymbol{\beta}}$. Khi đó $\hat\sigma^2 = \frac{\operatorname{RSS}}{n} = \frac{n - p}{n}s^2$, một ước lượng chệch về phía thấp.
 :::
 
 ::: solution exr:ols-galton

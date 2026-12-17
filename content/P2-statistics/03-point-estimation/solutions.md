@@ -35,9 +35,9 @@ title: Solutions
 :::
 
 ::: answer chk:pest-exponential-families
-1. $(1 - p)^{k-1} p = \exp\big( k \log(1 - p) + \log\frac{p}{1-p} \big)$. So $T(k) = k$, $h = 1$ on $\{1, 2, \dots\}$, $\eta = \log(1 - p) < 0$, and $A(\eta) = \log\frac{1-p}{p} = \eta - \log(1 - e^\eta)$.
+1. $(1 - p)^{k-1} p = \exp\big( k \ln(1 - p) + \ln\frac{p}{1-p} \big)$. So $T(k) = k$, $h = 1$ on $\{1, 2, \dots\}$, $\eta = \ln(1 - p) < 0$, and $A(\eta) = \ln\frac{1-p}{p} = \eta - \ln(1 - e^\eta)$.
 2. $A'(\eta) = \frac{e^\eta}{1 + e^\eta} = p$ and $A''(\eta) = \frac{e^\eta}{(1 + e^\eta)^2} = p(1 - p)$.
-3. Yes. The density is $\frac{1}{\sqrt{2\pi}} \exp\big( \frac x\theta - \frac{x^2}{2\theta^2} - \frac12 - \log\theta \big)$, with $T(x) = (x, x^2)$ and $\eta = (\frac1\theta, -\frac{1}{2\theta^2})$. The natural parameter runs over a curve, not an open set of $\mathbb{R}^2$.
+3. Yes. The density is $\frac{1}{\sqrt{2\pi}} \exp\big( \frac x\theta - \frac{x^2}{2\theta^2} - \frac12 - \ln\theta \big)$, with $T(x) = (x, x^2)$ and $\eta = (\frac1\theta, -\frac{1}{2\theta^2})$. The natural parameter runs over a curve, not an open set of $\mathbb{R}^2$.
 :::
 
 ::: answer chk:pest-rao-blackwell
@@ -91,9 +91,9 @@ title: Solutions
 :::
 
 ::: solution exr:pest-beta-family
-1. $f(x) = \frac{1}{x(1 - x)} \exp\big( \alpha \log x + \beta \log(1 - x) - \log B(\alpha, \beta) \big)$ on $(0, 1)$. So $h(x) = \frac{1}{x(1-x)}$, $T(x) = (\log x, \log(1 - x))$, $\eta = (\alpha, \beta)$ and $B(\theta) = \log B(\alpha, \beta)$.
-2. $\big( \sum_i \log X_i, \sum_i \log(1 - X_i) \big)$, by @prop:pest-expfam-sufficient.
-3. With $\beta = 1$, $f(x) = \alpha x^{\alpha - 1} = \frac1x \exp(\alpha \log x + \log\alpha)$, so $A(\eta) = -\log\eta$. Then $E \log X = A'(\alpha) = -\frac1\alpha$.
+1. $f(x) = \frac{1}{x(1 - x)} \exp\big( \alpha \ln x + \beta \ln(1 - x) - \ln B(\alpha, \beta) \big)$ on $(0, 1)$. So $h(x) = \frac{1}{x(1-x)}$, $T(x) = (\ln x, \ln(1 - x))$, $\eta = (\alpha, \beta)$ and $B(\theta) = \ln B(\alpha, \beta)$.
+2. $\big( \sum_i \ln X_i, \sum_i \ln(1 - X_i) \big)$, by @prop:pest-expfam-sufficient.
+3. With $\beta = 1$, $f(x) = \alpha x^{\alpha - 1} = \frac1x \exp(\alpha \ln x + \ln\alpha)$, so $A(\eta) = -\ln\eta$. Then $E \ln X = A'(\alpha) = -\frac1\alpha$.
 :::
 
 ::: solution exr:pest-s2-consistent

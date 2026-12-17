@@ -35,7 +35,7 @@ title: Solutions
 :::
 
 ::: answer chk:hyt-likelihood-ratio
-1. $-2 \log \Lambda = 2\Bigl(x \log \frac{x}{n p_0} + (n - x) \log \frac{n - x}{n (1 - p_0)}\Bigr)$, with $0 \log 0 = 0$.
+1. $-2 \ln \Lambda = 2\Bigl(x \ln \frac{x}{n p_0} + (n - x) \ln \frac{n - x}{n (1 - p_0)}\Bigr)$, with $0 \ln 0 = 0$.
 2. The null imposes three restrictions, so $r = 3$.
 3. $\Lambda_n^{1/5} = \bigl(1 + \frac{2.262^2}{9}\bigr)^{-1} = 0.638$, so $\Lambda_n = 0.638^5 = 0.105$.
 :::
@@ -108,8 +108,8 @@ Each $E_i = 10$, so $X^2 = \frac{25 + 4 + 1 + 4 + 0 + 100}{10} = 13.4 > 11.070$.
 
 ::: solution exr:hyt-prove-p-uniform
 1. Let $F$ be the distribution function of $T$ under $H_0$. Then $p = P_0(T \ge t) = 1 - F(t)$, since $P_0(T = t) = 0$. By @thm:quantile-transform, $F(T)$ is uniform on $[0, 1]$, so $1 - F(T)$ is uniform too.
-2. For $U$ uniform, $P(-2 \log U > x) = P(U < e^{-x/2}) = e^{-x/2}$, the law $\chi^2(2)$. A sum of $k$ independent $\chi^2(2)$ variables has the law $\chi^2(2k)$ (@prop:sdist-chi-squared-additive).
-3. $-2(\log 0.08 + \log 0.11 + \log 0.06) = 15.09 > 12.592$, so the combined test rejects, with $p = 0.020$, although no study rejects by itself.
+2. For $U$ uniform, $P(-2 \ln U > x) = P(U < e^{-x/2}) = e^{-x/2}$, the law $\chi^2(2)$. A sum of $k$ independent $\chi^2(2)$ variables has the law $\chi^2(2k)$ (@prop:sdist-chi-squared-additive).
+3. $-2(\ln 0.08 + \ln 0.11 + \ln 0.06) = 15.09 > 12.592$, so the combined test rejects, with $p = 0.020$, although no study rejects by itself.
 :::
 
 ::: solution exr:hyt-t-lrt

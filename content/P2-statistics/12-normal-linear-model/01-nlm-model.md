@@ -29,11 +29,11 @@ The second term is a [[quadratic-form|quadratic form]] in $\hat{\boldsymbol{\bet
 ::: proposition prop:nlm-mle (Maximum likelihood in the normal linear model)
 In the model of @def:nlm-normal-linear-model, assume $\operatorname{RSS} > 0$. The [[maximum-likelihood-estimator|maximum likelihood estimators]] are
 $$ \hat{\boldsymbol{\beta}} = (X^{\mathsf T}X)^{-1}X^{\mathsf T}\mathbf{y} , \qquad \hat{\sigma}^2 = \frac{\operatorname{RSS}}{n} , $$
-and the maximum of the log likelihood is $-\frac{n}{2}\big(\log(2\pi\hat{\sigma}^2) + 1\big)$.
+and the maximum of the log likelihood is $-\frac{n}{2}\big(\ln(2\pi\hat{\sigma}^2) + 1\big)$.
 :::
 
 ::: proof
-The log likelihood is $\ell(\mathbf{b}, s) = -\frac{n}{2}\log(2\pi s) - \frac{1}{2s}\lVert \mathbf{y} - X\mathbf{b} \rVert^2$ for $s > 0$. For each fixed $s$, @eq:nlm-split shows that $\ell$ is largest at $\mathbf{b} = \hat{\boldsymbol{\beta}}$, which does not depend on $s$. So we maximize the profile $\ell(\hat{\boldsymbol{\beta}}, s) = -\frac{n}{2}\log(2\pi s) - \frac{\operatorname{RSS}}{2s}$, as in @def:mle-profile. Its derivative $-\frac{n}{2s} + \frac{\operatorname{RSS}}{2s^2}$ is positive for $s < \frac{\operatorname{RSS}}{n}$ and negative after. So the maximum is at $s = \frac{\operatorname{RSS}}{n}$, and the value there is $-\frac{n}{2}\log(2\pi\hat{\sigma}^2) - \frac{n}{2}$.
+The log likelihood is $\ell(\mathbf{b}, s) = -\frac{n}{2}\ln(2\pi s) - \frac{1}{2s}\lVert \mathbf{y} - X\mathbf{b} \rVert^2$ for $s > 0$. For each fixed $s$, @eq:nlm-split shows that $\ell$ is largest at $\mathbf{b} = \hat{\boldsymbol{\beta}}$, which does not depend on $s$. So we maximize the profile $\ell(\hat{\boldsymbol{\beta}}, s) = -\frac{n}{2}\ln(2\pi s) - \frac{\operatorname{RSS}}{2s}$, as in @def:mle-profile. Its derivative $-\frac{n}{2s} + \frac{\operatorname{RSS}}{2s^2}$ is positive for $s < \frac{\operatorname{RSS}}{n}$ and negative after. So the maximum is at $s = \frac{\operatorname{RSS}}{n}$, and the value there is $-\frac{n}{2}\ln(2\pi\hat{\sigma}^2) - \frac{n}{2}$.
 :::
 
 The estimator of $\boldsymbol{\beta}$ is the same as in Chapter 10: under normal errors, least squares is maximum likelihood. The estimator of $\sigma^2$ is not $s^2 = \frac{\operatorname{RSS}}{n - p}$ but $\hat{\sigma}^2 = \frac{\operatorname{RSS}}{n}$. By @prop:ols-rss-expectation, $E\operatorname{RSS} = (n - p)\sigma^2$, so
@@ -41,7 +41,7 @@ $$ E\hat{\sigma}^2 = \frac{n - p}{n}\sigma^2 . $$
 The bias is $-\frac{p}{n}\sigma^2$. The fit uses $p$ directions of $\mathbb{R}^n$ to follow the data, and the residuals live in the other $n - p$ directions, so they are smaller than the errors.
 
 ::: example ex:nlm-spring-mle (The spring by maximum likelihood)
-For the spring of @ex:ols-spring, with the loads $x = 1, \dots, 5$ and the lengths $y = 2, 3, 5, 4, 6$, least squares gives $\hat{\boldsymbol{\beta}} = (1.3, 0.9)$ and $\operatorname{RSS} = 1.9$. So $\hat{\sigma}^2 = \frac{1.9}{5} = 0.38$, while $s^2 = \frac{1.9}{3} = 0.633$. The maximum of the log likelihood is $-2.5\,(\log(2\pi \cdot 0.38) + 1) = -4.676$. With five points and two coefficients, the maximum likelihood estimate of $\sigma^2$ is $40$ percent smaller than the unbiased one.
+For the spring of @ex:ols-spring, with the loads $x = 1, \dots, 5$ and the lengths $y = 2, 3, 5, 4, 6$, least squares gives $\hat{\boldsymbol{\beta}} = (1.3, 0.9)$ and $\operatorname{RSS} = 1.9$. So $\hat{\sigma}^2 = \frac{1.9}{5} = 0.38$, while $s^2 = \frac{1.9}{3} = 0.633$. The maximum of the log likelihood is $-2.5\,(\ln(2\pi \cdot 0.38) + 1) = -4.676$. With five points and two coefficients, the maximum likelihood estimate of $\sigma^2$ is $40$ percent smaller than the unbiased one.
 :::
 
 ## Sufficiency

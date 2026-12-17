@@ -39,7 +39,7 @@ The posterior of $p$ is $\operatorname{Beta}(a, b)$ with $b > 1$.
 
 1. Show that $E\big(\frac{p}{1-p} \bigm| x\big) = \frac{a}{b - 1}$.
 2. For Minh's $\operatorname{Beta}(16, 8)$, compare this posterior mean of the odds with the odds $\frac{E(p \mid x)}{1 - E(p \mid x)}$ of the posterior mean.
-3. Give the 95% equal-tailed interval for the log odds $\log\frac{p}{1-p}$ from the interval of @ex:conj-odds.
+3. Give the 95% equal-tailed interval for the log odds $\ln\frac{p}{1-p}$ from the interval of @ex:conj-odds.
 :::
 
 ::: exercise exr:conj-median {level=2}
@@ -60,7 +60,7 @@ Let the waiting times be $\operatorname{Exp}(\lambda)$ and let the posterior of 
 
 ::: exercise exr:conj-expfam {level=3}
 1. Prove @thm:conj-expfam-conjugate.
-2. For the Bernoulli model with $\eta = \log\frac{p}{1-p}$ and $A(\eta) = \log(1 + e^\eta)$, change the variable from $\eta$ to $p$ in the prior $\pi(\eta \mid \nu, n_0)$, and show that $p \sim \operatorname{Beta}(\nu, n_0 - \nu)$. For which $(\nu, n_0)$ is it proper?
+2. For the Bernoulli model with $\eta = \ln\frac{p}{1-p}$ and $A(\eta) = \ln(1 + e^\eta)$, change the variable from $\eta$ to $p$ in the prior $\pi(\eta \mid \nu, n_0)$, and show that $p \sim \operatorname{Beta}(\nu, n_0 - \nu)$. For which $(\nu, n_0)$ is it proper?
 :::
 
 ::: exercise exr:conj-normal-gamma-proof {level=3}
@@ -72,7 +72,7 @@ State and prove the analogue of @prop:conj-concentration for Poisson($\lambda_0$
 :::
 
 ::: exercise exr:conj-flat-logit {level=3}
-1. Let $p \sim \operatorname{Unif}(0, 1)$. Show that $\eta = \log\frac{p}{1-p}$ has the density $\frac{e^\eta}{(1 + e^\eta)^2}$ on $\mathbb{R}$. Is this prior flat?
+1. Let $p \sim \operatorname{Unif}(0, 1)$. Show that $\eta = \ln\frac{p}{1-p}$ has the density $\frac{e^\eta}{(1 + e^\eta)^2}$ on $\mathbb{R}$. Is this prior flat?
 2. Let $p \sim \operatorname{Beta}(\frac12, \frac12)$. Find the density of $\eta$, and check @prop:conj-jeffreys-invariant with $I(\eta) = \frac{e^\eta}{(1 + e^\eta)^2}$.
 :::
 

@@ -46,14 +46,14 @@ $$ \{ \psi : \ell_p(\psi) \ge \ell_p(\hat\psi) - 1.92 \} , $$
 is an approximate 95% interval. The number $1.92$ is half of $3.84$, the 0.95 quantile of the chi-squared law with one degree of freedom. Chapter 6 explains why. When $\ell_p$ is a parabola, this set is the interval $\hat\psi \pm 1.96\,\operatorname{se}$. When $\ell_p$ is skewed, the set follows the skew.
 
 ::: example ex:mle-profile-sigma
-For Sara's ten weights, take $\psi = \sigma$ and the nuisance $\mu$. For each $\sigma$ the best $\mu$ is $\bar x$, so $\ell_p(\sigma) = -10 \log\sigma - \frac{15.54}{2\sigma^2}$, up to a constant. It is largest at $\hat\sigma = 1.247$. @fig:mle-profile draws it. The set within 1.92 of the top is the interval from $0.850$ to $2.081$. The plug-in standard error, from $I(\sigma) = \frac{2}{\sigma^2}$ for one observation, is $\frac{\hat\sigma}{\sqrt{20}} = 0.279$, and $\hat\sigma \pm 1.96 \cdot 0.279$ is the interval from $0.700$ to $1.793$. The profile interval reaches further up, where the likelihood falls slowly, and less far down.
+For Sara's ten weights, take $\psi = \sigma$ and the nuisance $\mu$. For each $\sigma$ the best $\mu$ is $\bar x$, so $\ell_p(\sigma) = -10 \ln\sigma - \frac{15.54}{2\sigma^2}$, up to a constant. It is largest at $\hat\sigma = 1.247$. @fig:mle-profile draws it. The set within 1.92 of the top is the interval from $0.850$ to $2.081$. The plug-in standard error, from $I(\sigma) = \frac{2}{\sigma^2}$ for one observation, is $\frac{\hat\sigma}{\sqrt{20}} = 0.279$, and $\hat\sigma \pm 1.96 \cdot 0.279$ is the interval from $0.700$ to $1.793$. The profile interval reaches further up, where the likelihood falls slowly, and less far down.
 :::
 
 ::: figure fig:mle-profile {fig=p2-mle-profile width=1}
 The profile log-likelihood of $\sigma$ for Sara's ten weights, shifted so that its maximum is 0. The values of $\sigma$ within 1.92 of the top form the interval from 0.85 to 2.08, which is not symmetric about $\hat\sigma = 1.25$.
 :::
 
-For the seeds, the same rule on $\ell(p) = 7\log p + 13 \log(1 - p)$ gives the interval from $0.168$ to $0.568$, close to $0.14$ to $0.56$ from the standard error, but shifted away from 0. The two methods agree when the sample is large, and the profile is better when it is small or the parameter is near a boundary.
+For the seeds, the same rule on $\ell(p) = 7\ln p + 13 \ln(1 - p)$ gives the interval from $0.168$ to $0.568$, close to $0.14$ to $0.56$ from the standard error, but shifted away from 0. The two methods agree when the sample is large, and the profile is better when it is small or the parameter is near a boundary.
 
 ::: check chk:mle-standard-errors
 1. Kenji's four counts 2, 0, 3, 1 have $\hat\lambda = 1.5$. Find $\operatorname{se}_I$ and $\operatorname{se}_J$.

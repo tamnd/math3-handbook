@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P2-statistics/09-bootstrap/exercises.md
-source_hash: "55303023"
+source_hash: "395b4654"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Cho $\hat\theta = \hat\sigma_n^2$, phương sai thế vào của @prop:boot-plug
 Dùng gói `examples/P2/bootstrap` để ước lượng xác suất phủ của các khoảng 95% bằng mô phỏng. Với mỗi mẫu trong $R = 1000$ mẫu, gọi `Percentile` và `BootstrapT` với $B = 999$, và lập khoảng cơ bản từ khoảng phân vị và ước lượng. Rút các mẫu bằng `rng.ExpFloat64` hoặc `rng.Float64` từ `math/rand/v2`.
 
 1. Với trung bình của các mẫu mũ có trung bình 1 và $n = 10$, ước lượng xác suất phủ của khoảng phân vị, khoảng cơ bản và khoảng bootstrap-t. So sánh với @fig:boot-coverage.
-2. Với trung vị của các mẫu mũ có $n = 11$, trung vị thật là $\log 2$. Ước lượng xác suất phủ của khoảng phân vị và khoảng cơ bản, với thống kê `Median`.
+2. Với trung vị của các mẫu mũ có $n = 11$, trung vị thật là $\ln 2$. Ước lượng xác suất phủ của khoảng phân vị và khoảng cơ bản, với thống kê `Median`.
 :::
 
 ::: exercise exr:boot-max-general {level=3}

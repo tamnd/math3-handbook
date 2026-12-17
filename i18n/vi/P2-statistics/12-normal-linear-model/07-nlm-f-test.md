@@ -1,7 +1,7 @@
 ---
 title: "Kiểm định F cho một giả thuyết tuyến tính"
 source: content/P2-statistics/12-normal-linear-model/07-nlm-f-test.md
-source_hash: "9cf42f28"
+source_hash: "c8792ba1"
 translator: agent
 reviewed_by: ""
 ---
@@ -95,10 +95,10 @@ Vậy $F$ là một hàm giảm của $\Lambda$, và kiểm định $F$ mức $\
 :::
 
 ::: proof
-Theo @prop:nlm-mle, lôgarit hàm hợp lý lớn nhất của mô hình đầy đủ là $-\frac n2(\log(2\pi\frac{\operatorname{RSS}}{n}) + 1)$. Mô hình rút gọn là một mô hình tuyến tính chuẩn với thiết kế của $L_0$, nên lôgarit hàm hợp lý lớn nhất của nó là cùng biểu thức đó với $\operatorname{RSS}_0$. Hiệu cho $\log\Lambda = -\frac n2\log\frac{\operatorname{RSS}_0}{\operatorname{RSS}}$. Khi đó $\Lambda^{-2/n} = \frac{\operatorname{RSS}_0}{\operatorname{RSS}}$, và $F = \frac{n - p}{q}(\frac{\operatorname{RSS}_0}{\operatorname{RSS}} - 1)$ theo @eq:nlm-f.
+Theo @prop:nlm-mle, lôgarit hàm hợp lý lớn nhất của mô hình đầy đủ là $-\frac n2(\ln(2\pi\frac{\operatorname{RSS}}{n}) + 1)$. Mô hình rút gọn là một mô hình tuyến tính chuẩn với thiết kế của $L_0$, nên lôgarit hàm hợp lý lớn nhất của nó là cùng biểu thức đó với $\operatorname{RSS}_0$. Hiệu cho $\ln\Lambda = -\frac n2\ln\frac{\operatorname{RSS}_0}{\operatorname{RSS}}$. Khi đó $\Lambda^{-2/n} = \frac{\operatorname{RSS}_0}{\operatorname{RSS}}$, và $F = \frac{n - p}{q}(\frac{\operatorname{RSS}_0}{\operatorname{RSS}} - 1)$ theo @eq:nlm-f.
 :::
 
-Chương 6 đã dùng [[wilks-theorem|định lý Wilks]] để cho kiểm định tỉ số hợp lý một phân phối khi bình phương xấp xỉ. Trong mô hình tuyến tính chuẩn, phân phối là chính xác. Với $n$ lớn, $-2\log\Lambda = n\log(1 + \frac{qF}{n - p})$ gần với $qF$, và $qF(q, n - p)$ gần với $\chi^2(q)$, nên hai câu trả lời khớp nhau.
+Chương 6 đã dùng [[wilks-theorem|định lý Wilks]] để cho kiểm định tỉ số hợp lý một phân phối khi bình phương xấp xỉ. Trong mô hình tuyến tính chuẩn, phân phối là chính xác. Với $n$ lớn, $-2\ln\Lambda = n\ln(1 + \frac{qF}{n - p})$ gần với $qF$, và $qF(q, n - p)$ gần với $\chi^2(q)$, nên hai câu trả lời khớp nhau.
 
 ## Tính toán
 

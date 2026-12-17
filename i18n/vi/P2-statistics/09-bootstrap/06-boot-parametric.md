@@ -1,7 +1,7 @@
 ---
 title: Bootstrap tham số
 source: content/P2-statistics/09-bootstrap/06-boot-parametric.md
-source_hash: "92c651c5"
+source_hash: "6f950b34"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Hai mươi thời gian chờ được mô phỏng từ phân phối mũ với tr
 Các phân phối bootstrap của trung vị của 20 thời gian chờ có phân phối mũ, mỗi phân phối từ 2000 bản lặp. (a) Bootstrap tham số, từ phân phối mũ đã khớp, là trơn. (b) Bootstrap phi tham số tập trung trên một vài giá trị gần giữa dữ liệu. Các đường nét đứt đánh dấu trung vị mẫu 0.730.
 :::
 
-Câu trả lời nào gần sự thật hơn? Công thức mẫu lớn của @prop:sdist-quantile-asymptotic cho sai số chuẩn $\frac{1}{2 f(m)\sqrt n}$ với một trung vị $m$. Với phân phối mũ có trung bình $\mu$, trung vị là $\mu \log 2$ và mật độ tại đó là $\frac{1}{2\mu}$, nên công thức cho $\frac{\mu}{\sqrt n}$. Giá trị thế vào của nó là $\frac{1.018}{\sqrt{20}} = 0.228$. Bootstrap tham số khớp với nó, vì cả hai đều dùng mô hình.
+Câu trả lời nào gần sự thật hơn? Công thức mẫu lớn của @prop:sdist-quantile-asymptotic cho sai số chuẩn $\frac{1}{2 f(m)\sqrt n}$ với một trung vị $m$. Với phân phối mũ có trung bình $\mu$, trung vị là $\mu \ln 2$ và mật độ tại đó là $\frac{1}{2\mu}$, nên công thức cho $\frac{\mu}{\sqrt n}$. Giá trị thế vào của nó là $\frac{1.018}{\sqrt{20}} = 0.228$. Bootstrap tham số khớp với nó, vì cả hai đều dùng mô hình.
 
 ## Lại là giá trị lớn nhất
 

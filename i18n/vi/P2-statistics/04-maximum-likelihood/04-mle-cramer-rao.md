@@ -1,7 +1,7 @@
 ---
 title: Cận Cramér-Rao
 source: content/P2-statistics/04-maximum-likelihood/04-mle-cramer-rao.md
-source_hash: "59d4416a"
+source_hash: "4418f9df"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Nếu điều này đúng thì mô hình là một họ mũ với thống kê đ
 
 ::: proof
 Dấu bằng trong bất đẳng thức Cauchy-Schwarz xảy ra đúng khi $S_n$ và $T - g(\theta)$ phụ thuộc tuyến tính với xác suất 1. Không cái nào bằng 0 với xác suất 1: $\operatorname{Var} S_n = nI(\theta) > 0$, và $\operatorname{Var} T > 0$ theo cận. Vậy dấu bằng xảy ra đúng khi $S_n = a(\theta)(T - g(\theta))$ với một số $a(\theta) \neq 0$. Nếu điều này đúng với mọi $\theta$, lấy một điểm $\theta_0$ và tích phân theo $\theta$:
-$$ \log f_n(x; \theta) - \log f_n(x; \theta_0) = T(x) \int_{\theta_0}^\theta a(u) \, du - \int_{\theta_0}^\theta a(u) g(u) \, du . $$
+$$ \ln f_n(x; \theta) - \ln f_n(x; \theta_0) = T(x) \int_{\theta_0}^\theta a(u) \, du - \int_{\theta_0}^\theta a(u) g(u) \, du . $$
 Vậy $f_n(x; \theta) = f_n(x; \theta_0) \exp(\eta(\theta) T(x) - B(\theta))$, đúng là dạng của @def:pest-exponential-family.
 :::
 
@@ -58,7 +58,7 @@ Hệ quả này giải thích @ex:mle-information-examples. Trong các mô hình
 Tính hiệu quả hiếm gặp bên ngoài các họ mũ, và ngay cả bên trong chúng, nó chỉ đúng với một hàm $g$, sai khác một phép biến đổi affine. Với mô hình Poisson và $g(\lambda) = e^{-\lambda}$, cận là $\frac{\lambda e^{-2\lambda}}{n}$. Hàm điểm $\frac{n}{\lambda}(\bar X - \lambda)$ không có dạng $a(\lambda)(T - e^{-\lambda})$ với bất kỳ thống kê $T$ nào, nên không ước lượng không chệch nào của $e^{-\lambda}$ đạt cận, dù theo Chương 3 vẫn có một ước lượng tốt nhất.
 
 ::: pitfall pit:mle-cr-regularity (Cận cần các điều kiện chính quy)
-Trong mô hình đều trên $(0, \theta)$, ước lượng $T = \frac{n+1}{n} \max_i X_i$ không chệch với phương sai $\frac{\theta^2}{n(n+2)}$. Phương sai này giảm như $\frac{1}{n^2}$, nhanh hơn mọi cận có dạng $\frac{c(\theta)}{n}$. Không có mâu thuẫn nào: giá $(0, \theta)$ di chuyển theo $\theta$, và phép đổi chỗ đạo hàm và tích phân không còn đúng. “Thông tin” hình thức $E S^2 = \frac{1}{\theta^2}$, tính từ $\log f = -\log\theta$ trên giá, cho một cận $\frac{\theta^2}{n}$ mà $T$ vượt qua với mọi $n$. Hãy kiểm tra các điều kiện trước khi trích dẫn cận.
+Trong mô hình đều trên $(0, \theta)$, ước lượng $T = \frac{n+1}{n} \max_i X_i$ không chệch với phương sai $\frac{\theta^2}{n(n+2)}$. Phương sai này giảm như $\frac{1}{n^2}$, nhanh hơn mọi cận có dạng $\frac{c(\theta)}{n}$. Không có mâu thuẫn nào: giá $(0, \theta)$ di chuyển theo $\theta$, và phép đổi chỗ đạo hàm và tích phân không còn đúng. “Thông tin” hình thức $E S^2 = \frac{1}{\theta^2}$, tính từ $\ln f = -\ln\theta$ trên giá, cho một cận $\frac{\theta^2}{n}$ mà $T$ vượt qua với mọi $n$. Hãy kiểm tra các điều kiện trước khi trích dẫn cận.
 :::
 
 ::: check chk:mle-cramer-rao

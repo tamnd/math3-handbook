@@ -30,14 +30,14 @@ title: Solutions
 
 ::: answer chk:cint-wald
 1. $\hat\lambda = \frac{1}{2.4} = 0.4167$, and the standard error is $\frac{\hat\lambda}{\sqrt{50}} = 0.0589$. The interval is $0.4167 \pm 0.1155 = [0.301, 0.532]$.
-2. $g'(\lambda) = \sqrt{I(\lambda)} = \frac1\lambda$ gives $g(\lambda) = \log\lambda$, and $\sqrt n (\log\hat\lambda - \log\lambda) \to \mathcal N(0, 1)$ in law.
-3. $\log\hat\lambda \pm \frac{1.96}{\sqrt{50}} = -0.876 \pm 0.277$, and the exponential map gives $[0.316, 0.550]$. It is not symmetric about $\hat\lambda$.
+2. $g'(\lambda) = \sqrt{I(\lambda)} = \frac1\lambda$ gives $g(\lambda) = \ln\lambda$, and $\sqrt n (\ln\hat\lambda - \ln\lambda) \to \mathcal N(0, 1)$ in law.
+3. $\ln\hat\lambda \pm \frac{1.96}{\sqrt{50}} = -0.876 \pm 0.277$, and the exponential map gives $[0.316, 0.550]$. It is not symmetric about $\hat\lambda$.
 :::
 
 ::: answer chk:cint-likelihood
-1. With $\ell(p) = 7 \log p + 13 \log(1 - p)$ and $\hat p = 0.35$, the interval is the set of $p$ with $2\bigl(\ell(0.35) - \ell(p)\bigr) \le 3.841$.
-2. As a function of $\mu = \frac1\lambda$ the log-likelihood is $-n\log\mu - \frac{s}{\mu}$, which takes the same value at $\mu$ as $\ell$ takes at $\lambda = \frac1\mu$. The maximum value is the same, so the two sets of the definition correspond under $x \mapsto \frac1x$.
-3. If the total count $t$ is positive, then $\ell(\lambda) = t \log\lambda - n\lambda \to -\infty$ as $\lambda \to 0$, so the inequality fails near 0.
+1. With $\ell(p) = 7 \ln p + 13 \ln(1 - p)$ and $\hat p = 0.35$, the interval is the set of $p$ with $2\bigl(\ell(0.35) - \ell(p)\bigr) \le 3.841$.
+2. As a function of $\mu = \frac1\lambda$ the log-likelihood is $-n\ln\mu - \frac{s}{\mu}$, which takes the same value at $\mu$ as $\ell$ takes at $\lambda = \frac1\mu$. The maximum value is the same, so the two sets of the definition correspond under $x \mapsto \frac1x$.
+3. If the total count $t$ is positive, then $\ell(\lambda) = t \ln\lambda - n\lambda \to -\infty$ as $\lambda \to 0$, so the inequality fails near 0.
 :::
 
 ::: answer chk:cint-prediction
@@ -102,7 +102,7 @@ The rate interval is $[\frac{\chi^2_{10, 0.975}}{13}, \frac{\chi^2_{10, 0.025}}{
 
 ::: solution exr:cint-one-sided-exact
 1. $F_p(x) = P_p(X \le x)$ decreases in $p$ for $x < n$. So $p > p_U^1(x)$ holds if and only if $F_p(x) < \alpha$. Let $x^*$ be the largest $x$ with $F_p(x) < \alpha$. Then $P_p(p > p_U^1(X)) = P_p(X \le x^*) = F_p(x^*) < \alpha$. If no such $x$ exists, the probability is 0.
-2. $P_p(X \le 0) = (1 - p)^n = \alpha$ gives $p_U^1(0) = 1 - \alpha^{1/n}$. Since $\alpha^{1/n} = e^{(\log\alpha)/n} \approx 1 + \frac{\log\alpha}{n}$, $p_U^1(0) \approx \frac{-\log 0.05}{n} = \frac{2.996}{n}$. For $n = 10$ the exact bound is 0.259, and for $n = 100$ it is 0.0295.
+2. $P_p(X \le 0) = (1 - p)^n = \alpha$ gives $p_U^1(0) = 1 - \alpha^{1/n}$. Since $\alpha^{1/n} = e^{(\ln\alpha)/n} \approx 1 + \frac{\ln\alpha}{n}$, $p_U^1(0) \approx \frac{-\ln 0.05}{n} = \frac{2.996}{n}$. For $n = 10$ the exact bound is 0.259, and for $n = 100$ it is 0.0295.
 :::
 
 ::: solution exr:cint-arcsine

@@ -148,7 +148,7 @@ Model 2 has the dummy trap of @pit:ols-dummy-trap, and no unique estimate.
 ::: solution exr:ols-legendre
 1. $\sum_i(y_i - \mu)^2$ has the derivative $-2\sum_i(y_i - \mu)$, which is 0 at $\bar y$.
 2. The gradient in $\mathbf{c}$ is $-2\sum_i(\mathbf{p}_i - \mathbf{c})$, which is $\mathbf{0}$ at the mean of the points.
-3. $\ell(\boldsymbol{\beta}, \sigma^2) = -\frac n2\log(2\pi\sigma^2) - \frac{\lVert\mathbf{y} - X\boldsymbol{\beta}\rVert^2}{2\sigma^2}$. For each $\sigma^2$, it is largest at $\hat{\boldsymbol{\beta}}$. Then $\hat\sigma^2 = \frac{\operatorname{RSS}}{n} = \frac{n - p}{n}s^2$, which is biased low.
+3. $\ell(\boldsymbol{\beta}, \sigma^2) = -\frac n2\ln(2\pi\sigma^2) - \frac{\lVert\mathbf{y} - X\boldsymbol{\beta}\rVert^2}{2\sigma^2}$. For each $\sigma^2$, it is largest at $\hat{\boldsymbol{\beta}}$. Then $\hat\sigma^2 = \frac{\operatorname{RSS}}{n} = \frac{n - p}{n}s^2$, which is biased low.
 :::
 
 ::: solution exr:ols-galton
