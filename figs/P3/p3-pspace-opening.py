@@ -75,8 +75,9 @@ def opening(a, b, c):
     b.label((0.09, 0.02), r"\tfrac1{16}", pos="above", size="footnotesize", gap=4)
     b.view(-0.05, 1.05, -0.5, 0.5)
     b.caption = "binary digits in $[0, 1)$"
-    c.axes(0, N, 0, 0.6, xlabel="n", ylabel="", xticks=[1000, 2000], yticks=[1 / 3, 0.5],
-           yticklabels=[r"\tfrac13", r"\tfrac12"], origin=(0, 0), over=60)
-    c.helper((0, 1 / 3), (N, 1 / 3))
-    c.curve([(n + 1, f) for n, f in enumerate(freq) if n % 4 == 0 or n < 50], color="accent", width=0.8)
+    # the axis of n is drawn in thousands, so that the overshoot of the axes is the same on both axes
+    c.axes(0, N / 1000, 0, 1, xlabel="n", ylabel="", xticks=[1, 2], xticklabels=["1000", "2000"],
+           yticks=[1 / 3, 0.5, 1], yticklabels=[r"\tfrac13", r"\tfrac12", "1"], origin=(0, 0), over=0.12)
+    c.helper((0, 1 / 3), (N / 1000, 1 / 3))
+    c.curve([((n + 1) / 1000, f) for n, f in enumerate(freq) if n % 4 == 0 or n < 50], color="accent", width=0.8)
     c.caption = "simulation, seed 1"
