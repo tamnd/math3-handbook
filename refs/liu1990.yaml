@@ -9,4 +9,4 @@ year: 1990
 pages: 134-172
 doi: 10.1137/0611010
 open: false
-note: A survey of the elimination tree: its definition, the structure of the rows and columns of the factor, the algorithm with path compression that finds the tree, and its use for storage, symbolic factorization and parallel work.
+note: "A survey of the elimination tree: its definition, the structure of the rows and columns of the factor, the algorithm with path compression that finds the tree, and its use for storage, symbolic factorization and parallel work."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.31pt" height="122.8pt" viewBox="0 0 369.31 122.8">
-<!-- figure c3-spm-elimination from figs/C3/c3-spm-elimination.py, function elimination; no label -->
-<metadata id="m3-figure">{"name": "c3-spm-elimination", "source": "figs/C3/c3-spm-elimination.py", "function": "elimination", "labels": [], "sha256": "6b4b8324444d52ab82c73b7fdcd79257746cc374abfba17fd24b7c03e70d52d0", "alt": "Three copies of the circle of eight numbered vertices. In each copy the removed vertices are light. In the first, vertex 1 is removed and the dashed edges 2-5, 2-8 and 5-8 are new. In the second, vertex 2 is also removed and 3-5, 3-8 are new. In the third, vertex 3 is also removed and 4-8 is new; the remaining graph on 4 to 8 has six dashed fill edges drawn among its edges."}</metadata>
+<!-- figure c3-spm-elimination from figs/C3/c3-spm-elimination.py, function elimination; fig:spm-elimination -->
+<metadata id="m3-figure">{"name": "c3-spm-elimination", "source": "figs/C3/c3-spm-elimination.py", "function": "elimination", "labels": ["fig:spm-elimination"], "sha256": "ce35db224f2c3650602ffb70a2302fa6b90c703055f84c1a903db027fdb84632", "alt": "Three copies of the circle of eight numbered vertices. In each copy the removed vertices are light. In the first, vertex 1 is removed and the dashed edges 2-5, 2-8 and 5-8 are new. In the second, vertex 2 is also removed and 3-5, 3-8 are new. In the third, vertex 3 is also removed and 4-8 is new; the remaining graph on 4 to 8 has six dashed fill edges drawn among its edges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

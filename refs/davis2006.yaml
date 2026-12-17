@@ -8,4 +8,4 @@ year: 2006
 isbn: 978-0-89871-613-9
 doi: 10.1137/1.9780898718881
 open: false
-note: A short book with a complete small library in C (CSparse): storage, the elimination tree, symbolic analysis, sparse Cholesky, LU and QR, and orderings.
+note: "A short book with a complete small library in C (CSparse): storage, the elimination tree, symbolic analysis, sparse Cholesky, LU and QR, and orderings."

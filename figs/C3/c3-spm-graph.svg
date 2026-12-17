@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.12pt" height="133.9pt" viewBox="0 0 271.12 133.9">
-<!-- figure c3-spm-graph from figs/C3/c3-spm-graph.py, function graph; no label -->
-<metadata id="m3-figure">{"name": "c3-spm-graph", "source": "figs/C3/c3-spm-graph.py", "function": "graph", "labels": [], "sha256": "593c5998dfe1169b15a2e3299125a1d8bebd34fa1d0faa49878fe5b3a5726091", "alt": "Left: an 8 by 8 grid of squares with black squares on the diagonal, next to the diagonal, in the corners (1, 8) and (8, 1), and at (1, 5) and (5, 1). Right: eight numbered circles on a circle, joined in order around it, with one more edge from 1 at the top to 5 at the bottom."}</metadata>
+<!-- figure c3-spm-graph from figs/C3/c3-spm-graph.py, function graph; fig:spm-graph -->
+<metadata id="m3-figure">{"name": "c3-spm-graph", "source": "figs/C3/c3-spm-graph.py", "function": "graph", "labels": ["fig:spm-graph"], "sha256": "c7b5bdf8e9e3ff158d4ba085ff8a7e94a8f4d602694735efabb888b8b977ced5", "alt": "Left: an 8 by 8 grid of squares with black squares on the diagonal, next to the diagonal, in the corners (1, 8) and (8, 1), and at (1, 5) and (5, 1). Right: eight numbered circles on a circle, joined in order around it, with one more edge from 1 at the top to 5 at the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

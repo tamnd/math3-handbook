@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.9pt" height="229.95pt" viewBox="0 0 269.9 229.95">
-<!-- figure c3-spm-orderings from figs/C3/c3-spm-orderings.py, function orderings; no label -->
-<metadata id="m3-figure">{"name": "c3-spm-orderings", "source": "figs/C3/c3-spm-orderings.py", "function": "orderings", "labels": [], "sha256": "9267d19dd6feda8a2301273a688f03812aa5a8f1c9eea7bce8969e7180d317bb", "alt": "Four square spy plots of the lower triangle of L for the 30 by 30 grid, n = 900, each square a 3 by 3 block. Natural order: a full band along the diagonal, 27029 entries. Reverse Cuthill-McKee: a band that is narrow at both ends and wide in the middle, 19315 entries. Minimum degree: scattered entries with a dense block at the bottom right, 10351 entries. Nested dissection: small blocks along the diagonal, stripes of rows for the separators and a dense triangle at the bottom right, 13699 entries."}</metadata>
+<!-- figure c3-spm-orderings from figs/C3/c3-spm-orderings.py, function orderings; fig:spm-orderings -->
+<metadata id="m3-figure">{"name": "c3-spm-orderings", "source": "figs/C3/c3-spm-orderings.py", "function": "orderings", "labels": ["fig:spm-orderings"], "sha256": "9267d19dd6feda8a2301273a688f03812aa5a8f1c9eea7bce8969e7180d317bb", "alt": "Four square spy plots of the lower triangle of L for the 30 by 30 grid, n = 900, each square a 3 by 3 block. Natural order: a full band along the diagonal, 27029 entries. Reverse Cuthill-McKee: a band that is narrow at both ends and wide in the middle, 19315 entries. Minimum degree: scattered entries with a dense block at the bottom right, 10351 entries. Nested dissection: small blocks along the diagonal, stripes of rows for the separators and a dense triangle at the bottom right, 13699 entries."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -4,7 +4,7 @@ dissection order.
 The program finds each tree by Liu's algorithm and checks it against the definition: the parent of column j is the
 first row below the diagonal with a nonzero in column j of L, from the elimination on the graph. In the natural
 order the tree is the path 1, 2, ..., 9 and L has 29 nonzeros; in the nested dissection order (the middle column
-last, numbered 7, 8, 9 from the top) the tree has height 4 below the root and L has 26 nonzeros."""
+last, numbered 7, 8, 9 from the top) the tree has 5 levels and L has 26 nonzeros."""
 
 from _spm import draw_graph, eliminate, etree, grid_graph, nested_dissection, permute, tree_layout
 from mhb.figlib import WIDE, figure
@@ -26,6 +26,17 @@ for name, order in ORDERS.items():
 assert DATA["natural"][1] == [1, 2, 3, 4, 5, 6, 7, 8, -1] and DATA["natural"][3] == 29
 assert [v + 1 for v in ORDERS["nd"]] == [1, 7, 4, 3, 9, 6, 2, 5, 8]
 assert [p + 1 for p in DATA["nd"][1]] == [3, 3, 7, 6, 6, 7, 8, 9, 0] and DATA["nd"][3] == 26
+
+
+def levels(par):
+    """The number of levels of the tree: the most vertices on a way from a vertex up to its root."""
+    lev = [0] * len(par)
+    for j in reversed(range(len(par))):
+        lev[j] = 1 if par[j] == -1 else lev[par[j]] + 1
+    return max(lev)
+
+
+assert levels(DATA["natural"][1]) == 9 and levels(DATA["nd"][1]) == 5
 
 ALT = ("Two panels. Each shows the 3 by 3 grid with the new number of each point, and to its right the "
        "elimination tree with the root 9 at the top. In (a), the natural order, the tree is a single path from 9 "

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.39pt" height="126.9pt" viewBox="0 0 294.39 126.9">
-<!-- figure c3-spm-arrow from figs/C3/c3-spm-arrow.py, function arrow; no label -->
-<metadata id="m3-figure">{"name": "c3-spm-arrow", "source": "figs/C3/c3-spm-arrow.py", "function": "arrow", "labels": [], "sha256": "1231366cd34893a67cb780ed28f51513a76a31dd5538e864240ef9b92f540659", "alt": "Two panels. In (a) the lower triangle of an 8 by 8 matrix is all filled: the first column and the diagonal are black and the other 21 squares are in the accent colour; beside it the elimination tree is a vertical path from 8 at the top down to 1. In (b) only the diagonal and the last row are black; beside it the tree is a star, with 8 in the middle and the vertices 1 to 7 on a circle around it."}</metadata>
+<!-- figure c3-spm-arrow from figs/C3/c3-spm-arrow.py, function arrow; fig:spm-arrow -->
+<metadata id="m3-figure">{"name": "c3-spm-arrow", "source": "figs/C3/c3-spm-arrow.py", "function": "arrow", "labels": ["fig:spm-arrow"], "sha256": "1231366cd34893a67cb780ed28f51513a76a31dd5538e864240ef9b92f540659", "alt": "Two panels. In (a) the lower triangle of an 8 by 8 matrix is all filled: the first column and the diagonal are black and the other 21 squares are in the accent colour; beside it the elimination tree is a vertical path from 8 at the top down to 1. In (b) only the diagonal and the last row are black; beside it the tree is a star, with 8 in the middle and the vertices 1 to 7 on a circle around it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

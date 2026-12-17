@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.92pt" height="165.69pt" viewBox="0 0 300.92 165.69">
-<!-- figure c3-spm-fill-growth from figs/C3/c3-spm-fill-growth.py, function fill_growth; no label -->
-<metadata id="m3-figure">{"name": "c3-spm-fill-growth", "source": "figs/C3/c3-spm-fill-growth.py", "function": "fill_growth", "labels": [], "sha256": "a340dd8e8004885e3fba958f92137e71ef80a1cca771abd1569e5b1aba6daa84", "alt": "A plot on log scales of the number of nonzeros of L against k, from k = 3 to 255. The points of the natural order lie on a straight line of slope 3, ending at about 1.7 times 10 to the 7. The points of nested dissection lie below, on a line that bends slightly, ending at about 2.3 times 10 to the 6, under the dashed curve of the bound 8 (k + 1)^2 log2 (k + 1)."}</metadata>
+<!-- figure c3-spm-fill-growth from figs/C3/c3-spm-fill-growth.py, function fill_growth; fig:spm-fill-growth -->
+<metadata id="m3-figure">{"name": "c3-spm-fill-growth", "source": "figs/C3/c3-spm-fill-growth.py", "function": "fill_growth", "labels": ["fig:spm-fill-growth"], "sha256": "a340dd8e8004885e3fba958f92137e71ef80a1cca771abd1569e5b1aba6daa84", "alt": "A plot on log scales of the number of nonzeros of L against k, from k = 3 to 255. The points of the natural order lie on a straight line of slope 3, ending at about 1.7 times 10 to the 7. The points of nested dissection lie below, on a line that bends slightly, ending at about 2.3 times 10 to the 6, under the dashed curve of the bound 8 (k + 1)^2 log2 (k + 1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

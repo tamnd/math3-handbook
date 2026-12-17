@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.31pt" height="156.36pt" viewBox="0 0 278.31 156.36">
-<!-- figure c3-spm-etree from figs/C3/c3-spm-etree.py, function etree_fig; no label -->
-<metadata id="m3-figure">{"name": "c3-spm-etree", "source": "figs/C3/c3-spm-etree.py", "function": "etree_fig", "labels": [], "sha256": "24dd2e025b1c6ec8b874d0aff2f559e04dbadd0fc84c40cd83596e4d9956e0e5", "alt": "Two panels. Each shows the 3 by 3 grid with the new number of each point, and to its right the elimination tree with the root 9 at the top. In (a), the natural order, the tree is a single path from 9 down to 1. In (b), the nested dissection order numbers the middle column 7, 8, 9 and the tree branches: 9, 8 and 7 form the trunk, and below 7 hang the two subtrees 3 with children 1, 2 and 6 with children 4, 5."}</metadata>
+<!-- figure c3-spm-etree from figs/C3/c3-spm-etree.py, function etree_fig; fig:spm-etree -->
+<metadata id="m3-figure">{"name": "c3-spm-etree", "source": "figs/C3/c3-spm-etree.py", "function": "etree_fig", "labels": ["fig:spm-etree"], "sha256": "a7d0ac5f3e2a048ceb25ceab36f3b48459458b3c570ade4db39ca56ef554489d", "alt": "Two panels. Each shows the 3 by 3 grid with the new number of each point, and to its right the elimination tree with the root 9 at the top. In (a), the natural order, the tree is a single path from 9 down to 1. In (b), the nested dissection order numbers the middle column 7, 8, 9 and the tree branches: 9, 8 and 7 form the trunk, and below 7 hang the two subtrees 3 with children 1, 2 and 6 with children 4, 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

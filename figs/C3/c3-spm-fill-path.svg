@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="273.1pt" height="133.87pt" viewBox="0 0 273.1 133.87">
-<!-- figure c3-spm-fill-path from figs/C3/c3-spm-fill-path.py, function fill_path; no label -->
-<metadata id="m3-figure">{"name": "c3-spm-fill-path", "source": "figs/C3/c3-spm-fill-path.py", "function": "fill_path", "labels": [], "sha256": "d525eed92eb041b2c94a663683b1f3a9b6dfacae999c6e9c78cafbbc3b59b340", "alt": "Left: the circle of eight numbered vertices, with the path from 8 through 1, 2 and 3 to 4 drawn thick in the accent colour. Right: the lower triangle of the factor L as squares; the entries of A are black and the seven fill entries are in the accent colour, among them the entry in row 8 and column 4, which has a frame."}</metadata>
+<!-- figure c3-spm-fill-path from figs/C3/c3-spm-fill-path.py, function fill_path; fig:spm-fill-path -->
+<metadata id="m3-figure">{"name": "c3-spm-fill-path", "source": "figs/C3/c3-spm-fill-path.py", "function": "fill_path", "labels": ["fig:spm-fill-path"], "sha256": "36c6fc3793a58d922eb68fcdc55e01640d568eb9f6345060bc22012da91fd344", "alt": "Left: the circle of eight numbered vertices, with the path from 8 through 1, 2 and 3 to 4 drawn thick in the accent colour. Right: the lower triangle of the factor L as squares; the entries of A are black and the seven fill entries are in the accent colour, among them the entry in row 8 and column 4, which has a frame."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

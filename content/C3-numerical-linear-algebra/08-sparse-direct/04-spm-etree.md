@@ -2,34 +2,32 @@
 title: The elimination tree
 ---
 
-The fill path theorem describes each entry of $L$, but a program needs more: the pattern of whole columns and rows, found fast, and an order of the work. All of this comes from one tree.
+A program needs the pattern of whole rows and columns of $L$, found fast, and an order of the work. Both come from one tree.
 
 ::: definition def:spm-elimination-tree (Elimination tree)
 Let $A = LL^{\mathsf T}$. For each column $j$ with a nonzero below the diagonal, the parent of $j$ is
 
 $$\operatorname{parent}(j) = \min \{ i > j : l_{ij} \ne 0 \}.$$
 
-A column with no nonzero below the diagonal has no parent and is a root. The **elimination tree** of $A$ is the graph on the vertices $1, \dots, n$ with an edge from each $j$ to its parent.
+A column with no nonzero below the diagonal is a root. The **elimination tree** of $A$ is the graph on the vertices $1, \dots, n$ with an edge from each $j$ to its parent.
 :::
 
-Since $\operatorname{parent}(j) > j$, following the parents from any vertex goes up through larger numbers and stops at a root. So the elimination tree has no cycles: it is a forest, a tree for each root. If $G(A)$ is connected, every $j < n$ has a parent. Indeed, take a path in $G(A)$ from $j$ to $n$, and let $i$ be the first vertex on it after $j$ with $i > j$. The part of the path from $j$ to $i$ is a fill path, so $l_{ij} \ne 0$. So for a connected graph the elimination tree is a tree with the root $n$. The vertices on the way from $j$ up to its root are the ancestors of $j$, and $j$ is their descendant. We count $j$ as an ancestor and a descendant of itself.
+Since $\operatorname{parent}(j) > j$, the elimination tree is a forest. If $G(A)$ is connected, take a path from $j < n$ to $n$. Its first vertex $i > j$ gives a fill path from $j$ to $i$, so $j$ has a parent, and the tree has the root $n$. The vertices on the way from $j$ up to the root, $j$ included, are the ancestors of $j$.
+
+Example: @fig:spm-etree shows the trees of the $3 \times 3$ grid in two orders. In (b) the parents of $1, \dots, 8$ are $3, 3, 7, 6, 6, 7, 8, 9$.
 
 ::: figure fig:spm-etree {fig=c3-spm-etree width=0.95}
-The elimination trees of the $3 \times 3$ grid in two orders, with the number of each point. (a) In the natural order the tree is the path $1, 2, \dots, 9$, and $L$ has 29 nonzeros. (b) In a nested dissection order, with the middle column last (7, 8, 9 from the top) and the middle points of the two sides before it (3 and 6), the tree has two branches of the same shape below the chain $7, 8, 9$, and $L$ has 26 nonzeros.
+The elimination trees of the $3 \times 3$ grid in two orders. (a) In the natural order the tree is the path $1, 2, \dots, 9$, and $L$ has 29 nonzeros. (b) In a nested dissection order the middle column comes last (7, 8, 9 from the top), after the middle points 3 and 6 of the two sides. The tree has 5 levels instead of 9, and $L$ has 26 nonzeros.
 :::
 
-Example: in @fig:spm-etree (b) the factor has nonzeros below the diagonal in column 1 in the rows 3 and 7, so $\operatorname{parent}(1) = 3$. The parents of $1, \dots, 8$ are $3, 3, 7, 6, 6, 7, 8, 9$. The two trees of @fig:spm-etree have the same number of vertices, but (b) has 5 levels instead of 9.
-
 ## The structure of the rows
-
-One step of elimination joins all the neighbours of the eliminated vertex. This makes the tree a record of where the fill can go.
 
 ::: lemma lem:spm-etree-climb (Climbing the tree)
 Let $i > j$ with $l_{ij} \ne 0$, and let $p = \operatorname{parent}(j)$. Then $p \le i$, and if $p < i$ then $l_{ip} \ne 0$.
 :::
 
 ::: proof
-$p \le i$ by the definition of the parent. Let $p < i$. Both $i$ and $p$ are neighbours of $j$ in $G_{j-1}$, since $l_{ij} \ne 0$ and $l_{pj} \ne 0$. Step $j$ joins them, so $\{i, p\}$ is an edge of $G_j$. The steps $j + 1, \dots, p - 1$ remove other vertices and remove no edge between $i$ and $p$. So $\{i, p\}$ is an edge of $G_{p-1}$, which means $l_{ip} \ne 0$.
+$p \le i$ by the definition of the parent. Let $p < i$. Both $i$ and $p$ are neighbours of $j$ in $G_{j-1}$, so step $j$ joins them. The steps $j + 1, \dots, p - 1$ remove no edge between $i$ and $p$. So $\{i, p\}$ is an edge of $G_{p-1}$, which means $l_{ip} \ne 0$.
 :::
 
 ::: corollary cor:spm-etree-ancestor (Nonzeros lie on the way up)
@@ -37,30 +35,26 @@ If $l_{ij} \ne 0$ for $i > j$, then $i$ is an ancestor of $j$.
 :::
 
 ::: proof
-Let $p_0 = j$ and $p_{s+1} = \operatorname{parent}(p_s)$. By @lem:spm-etree-climb, as long as $p_s < i$ we have $l_{i p_s} \ne 0$, so $p_s$ has a parent, and $p_{s+1} \le i$. The numbers $p_s$ increase and stay at most $i$, so they reach $i$.
+Let $p_0 = j$ and $p_{s+1} = \operatorname{parent}(p_s)$. By @lem:spm-etree-climb, while $p_s < i$ we have $l_{i p_s} \ne 0$ and $p_{s+1} \le i$. The numbers $p_s$ increase and stay at most $i$, so they reach $i$.
 :::
 
-So the nonzeros of column $j$ below the diagonal are all ancestors of $j$, and the first of them is the parent. The rows of $L$ have a stronger form, which a program uses to compute row $i$ of $L$.
-
 ::: theorem thm:spm-etree-rows (The rows of L are subtrees)
-For each row $i$, the set of columns $j \le i$ with $l_{ij} \ne 0$ is the union, over the $k < i$ with $a_{ik} \ne 0$, of the vertices on the path from $k$ up to $i$ in the elimination tree, together with $i$. So it is a subtree with the root $i$, and its leaves are among the $k$ with $a_{ik} \ne 0$.
+Let $i$ be a row. The columns $j \le i$ with $l_{ij} \ne 0$ are $i$ and the vertices on the paths in the elimination tree from each $k < i$ with $a_{ik} \ne 0$ up to $i$. They form a subtree with the root $i$.
 :::
 
 ::: proof
-First let $a_{ik} \ne 0$ with $k < i$. Then $l_{ik} \ne 0$, since an edge of $G(A)$ is a fill path. By @cor:spm-etree-ancestor, $i$ is an ancestor of $k$, and by @lem:spm-etree-climb, applied to $k$, to its parent, and so on, every vertex on the path from $k$ up to $i$ is a column with a nonzero in row $i$.
+Let $a_{ik} \ne 0$ with $k < i$. Then $l_{ik} \ne 0$, and $i$ is an ancestor of $k$ by @cor:spm-etree-ancestor. By @lem:spm-etree-climb, applied to $k$, its parent, and so on, row $i$ has a nonzero in each column on the path from $k$ up to $i$.
 
-Next we show that $j$ is an ancestor of $k$ when $G(A)$ has a path $k = w_0, w_1, \dots, w_r = j$ with $w_s < j$ for $s < r$. We use induction on $r$. For $r = 1$ the path is an edge, $l_{jk} \ne 0$, and @cor:spm-etree-ancestor applies. For $r \ge 2$, let $m$ be the largest of $w_0, \dots, w_{r-1}$. The part of the path from $m$ to $j$ has its inner vertices below $m$, so it is a fill path and $l_{jm} \ne 0$; so $j$ is an ancestor of $m$. If $m \ne k$, the part from $k$ to $m$ is a shorter path of the same kind, so $m$ is an ancestor of $k$ by the hypothesis. In both cases $j$ is an ancestor of $k$.
+Next, suppose $G(A)$ has a path $k = w_0, w_1, \dots, w_r = j$ with $w_s < j$ for $s < r$. We show by induction on $r$ that $j$ is an ancestor of $k$. For $r = 1$, $l_{jk} \ne 0$, and @cor:spm-etree-ancestor applies. For $r \ge 2$, let $m$ be the largest of $w_0, \dots, w_{r-1}$. The part from $m$ to $j$ is a fill path, so $j$ is an ancestor of $m$. If $m \ne k$, the part from $k$ to $m$ is a shorter path of the same kind, so $m$ is an ancestor of $k$.
 
-Now let $l_{ij} \ne 0$ with $j < i$. By @thm:spm-fill-path there is a path $i, v_1, \dots, v_t = j$ with $v_s < j$ for $s < t$. Its second vertex $k = v_1$ has $a_{ik} \ne 0$, and $k \le j$. The path $v_1, \dots, v_t$ is of the kind above, so $j$ is an ancestor of $k$ (or $j = k$). And $i$ is an ancestor of $j$ by @cor:spm-etree-ancestor. So $j$ is on the path from $k$ up to $i$.
+Now let $l_{ij} \ne 0$ with $j < i$. By @thm:spm-fill-path there is a path $i, v_1, \dots, v_t = j$ with $v_s < j$ for $s < t$. Then $k = v_1$ has $a_{ik} \ne 0$, and $j$ is an ancestor of $k$ by the step above. Also $i$ is an ancestor of $j$. So $j$ is on the path from $k$ up to $i$.
 :::
 
-We call this set the row subtree of $i$. The theorem gives a way to find the pattern of row $i$ from $A$ and the tree alone: start at each $k$ with $a_{ik} \ne 0$ and climb the tree, marking the vertices, until you reach $i$ or a vertex already marked. Each vertex of the row subtree is marked once, so the time is proportional to the number of nonzeros of row $i$ of $L$.
-
-Example: in @fig:spm-etree (b), row 7 of $A$ has nonzeros in the columns 1 and 4, the neighbours of the point 7 that come before it. The paths $1, 3, 7$ and $4, 6, 7$ give row 7 of $L$ the nonzeros in the columns 1, 3, 4, 6 and 7; the entries $l_{73}$ and $l_{76}$ are fill. Row 9 of $A$ has nonzeros in the columns 2, 5 and 8. The paths $2, 3, 7, 8, 9$ and $5, 6, 7, 8, 9$ give row 9 of $L$ its 7 nonzeros, in the columns 2, 3, 5, 6, 7, 8 and 9. Only the columns 1 and 4 are missing.
+We call this set the row subtree of $i$. To find it, climb the tree from each $k$ with $a_{ik} \ne 0$ until you reach $i$ or a marked vertex. Example: in @fig:spm-etree (b), row 9 of $A$ has nonzeros in the columns 2, 5 and 8. The paths $2, 3, 7, 8, 9$ and $5, 6, 7, 8, 9$ give row 9 of $L$ its 7 nonzeros.
 
 ## Finding the tree
 
-The definition of the tree uses $L$. Liu's algorithm finds it from $A$ alone, row by row [@liu1990]. The tree of the leading $i \times i$ block of $A$ is the tree of $A$ restricted to $1, \dots, i$, because the leading block of $L$ is the factor of the leading block of $A$. Assume that the algorithm knows this tree for the first $i - 1$ vertices, a forest. By @thm:spm-etree-rows, the path from a neighbour $k < i$ of $i$ up to $i$ goes through the root of the tree of $k$ in this forest, and then to $i$. So the roots reached from the neighbours $k$ get the parent $i$. To make the climbs short, a second array `anc` stores for each vertex a shortcut to a later vertex on its way up. This is path compression.
+Liu's algorithm finds the tree from the pattern of $A$, row by row [@liu1990]. The tree of the first $i - 1$ vertices is part of the tree of $A$. By @thm:spm-etree-rows, the path from a neighbour $k < i$ of $i$ goes up to the root of its tree in this forest, and this root gets the parent $i$. A second array `anc` of shortcuts makes the climbs short.
 
 ::: algorithm alg:spm-etree (Elimination tree, Liu's algorithm with path compression)
 1. for $i = 1, \dots, n$
@@ -76,29 +70,37 @@ The definition of the tree uses $L$. Liu's algorithm finds it from $A$ alone, ro
 Here 0 means "none". In the program the vertices count from 0, and $-1$ means none.
 
 ```go file=examples/C3/sparse/sparse.go region=etree
-@@etree@@
+for i := 0; i < n; i++ {
+    parent[i], anc[i] = -1, -1
+    for p := A.RowPtr[i]; p < A.RowPtr[i+1]; p++ {
+        for r := A.Col[p]; r != -1 && r < i; {
+            next := anc[r]
+            anc[r] = i
+            if next == -1 {
+                parent[r] = i
+            }
+            r = next
+        }
+    }
+}
 ```
 
-The shortcut $\mathrm{anc}(r) = t$ always points to an ancestor of $r$ in the forest of the vertices seen so far, and a vertex whose shortcut is 0 is a root of this forest. The climb from $k$ stops at a vertex that was already sent to $i$ in this row, or at a root, which then gets the parent $i$. With path compression alone the time is $O(\operatorname{nnz}(A) \log n)$, and in practice it is close to $\operatorname{nnz}(A)$ [@liu1990].
+The time is $O(\operatorname{nnz}(A) \log n)$, and in practice it is close to $\operatorname{nnz}(A)$ [@liu1990].
 
 ## Symbolic factorization
 
-A sparse Cholesky program runs in two phases. The **symbolic factorization** finds the structure of $L$, or at least the column counts $c_j$, from the pattern of $A$ alone. It allocates the storage of $L$ and plans the work. The numeric factorization then computes the values. When a program solves many systems with the same pattern and different values, as in Newton's method or in time stepping, it does the symbolic phase once. The tree makes the symbolic phase fast.
+A sparse Cholesky program runs in two phases. The **symbolic factorization** finds the structure of $L$ from the pattern of $A$, and allocates the storage. The numeric factorization then computes the values. For many systems with one pattern, the symbolic phase runs once.
 
 ::: proposition prop:spm-symbolic (Columns from the children)
 For each column $j$, the structure of column $j$ of $L$ below the diagonal is
 
 $$\{ i > j : a_{ij} \ne 0 \} \cup \bigcup_{c :\, \operatorname{parent}(c) = j} \{ i > j : l_{ic} \ne 0 \}.$$
 
-So the structure of all of $L$ can be found in $O(\operatorname{nnz}(A) + \operatorname{nnz}(L))$ operations.
+So the structure of $L$ can be found in $O(\operatorname{nnz}(A) + \operatorname{nnz}(L))$ operations.
 :::
 
 ::: proof
-The first set is in the structure, since an edge of $G(A)$ is a fill path. If $c$ is a child of $j$ and $l_{ic} \ne 0$ with $i > j$, then @lem:spm-etree-climb with $p = j$ gives $l_{ij} \ne 0$. So the union is in the structure.
-
-Conversely, let $l_{ij} \ne 0$ with $i > j$ and $a_{ij} = 0$. By @thm:spm-etree-rows, $j$ lies on the path from some $k$ with $a_{ik} \ne 0$ up to $i$, and $k \ne j$ since $a_{ij} = 0$. The vertex just before $j$ on this path is a child $c$ of $j$, and it is in the row subtree of $i$ too. So $l_{ic} \ne 0$.
-
-For the cost, compute the columns in the order $1, \dots, n$. Column $j$ reads the entries of column $j$ of $A$ below the diagonal and the lists of its children. A mark array, set to $j$ for each row that enters the list of $j$, keeps out repeats. Each list of a child is read once, by its parent, so all the reading costs $O(\operatorname{nnz}(A) + \operatorname{nnz}(L))$.
+If $c$ is a child of $j$ and $l_{ic} \ne 0$ with $i > j$, then @lem:spm-etree-climb gives $l_{ij} \ne 0$. Conversely, let $l_{ij} \ne 0$ with $i > j$ and $a_{ij} = 0$. By @thm:spm-etree-rows, $j$ lies on the path from some $k \ne j$ with $a_{ik} \ne 0$ up to $i$. The vertex before $j$ on it is a child $c$ with $l_{ic} \ne 0$. Each list of a child is read once, by its parent.
 :::
 
 ::: algorithm alg:spm-symbolic (Column counts of the factor)
@@ -109,25 +111,19 @@ For the cost, compute the columns in the order $1, \dots, n$. Column $j$ reads t
 5. | $c_j \leftarrow \lvert S_j \rvert + 1$
 :::
 
-```go file=examples/C3/sparse/sparse.go region=symbolic
-@@symbolic@@
-```
-
-The program frees the list of a child once its parent has read it. So it holds only the lists of the columns whose parent has not yet come, not all of $L$. Faster methods find the column counts without the lists, in time close to $\operatorname{nnz}(A)$ [@davis2006, Chapter 4]. The figure programs of this chapter use @alg:spm-symbolic and check its counts against the factor computed by a dense program.
+Faster methods find the counts in time close to $\operatorname{nnz}(A)$ [@davis2006, Chapter 4].
 
 ## The tree as a schedule
 
-Column $j$ of $L$ needs the columns $t < j$ with $l_{jt} \ne 0$, because their outer products change column $j$. By @cor:spm-etree-ancestor these are descendants of $j$. So two columns of which neither is an ancestor of the other do not depend on each other, and their subtrees can be computed at the same time. With enough processors, the factorization can work up the tree level by level, and the number of levels, the height of the tree, bounds the number of steps.
-
-Example: in the natural order of the $30 \times 30$ grid the elimination tree is a path of 900 vertices, so every column waits for the one before. Reverse Cuthill-McKee also gives a path. Minimum degree gives a tree with 109 levels, and nested dissection a tree with 82. The orders that make $L$ sparse also make the tree short and wide, and @sec:spm-nested-dissection shows why.
+Column $j$ of $L$ needs only the columns $t < j$ with $l_{jt} \ne 0$, which are descendants of $j$. So disjoint subtrees can be computed at the same time, and the height of the tree bounds the number of parallel steps. On the $30 \times 30$ grid the natural order and reverse Cuthill-McKee give a path of 900 levels. Minimum degree gives 109 levels, and nested dissection 82.
 
 ## Up-looking Cholesky
 
-The rows of $L$ give a simple numeric factorization. Write the leading block of order $k$ as
+Write the leading block of order $k$ as
 
 $$\begin{pmatrix} A_{11} & a_{12} \\ a_{12}^{\mathsf T} & a_{kk} \end{pmatrix} = \begin{pmatrix} L_{11} & 0 \\ \ell_{12}^{\mathsf T} & l_{kk} \end{pmatrix} \begin{pmatrix} L_{11}^{\mathsf T} & \ell_{12} \\ 0 & l_{kk} \end{pmatrix}.$$
 
-Then $L_{11} \ell_{12} = a_{12}$ and $l_{kk} = \sqrt{a_{kk} - \ell_{12}^{\mathsf T} \ell_{12}}$. So row $k$ of $L$ is the solution of a triangular system with the rows above. The right side $a_{12}$ is sparse, and the solution $\ell_{12}$ is sparse with the pattern of the row subtree of $k$. The program finds this pattern by climbing the tree, and then solves only for these unknowns, in increasing order.
+Then $L_{11} \ell_{12} = a_{12}$ and $l_{kk} = \sqrt{a_{kk} - \ell_{12}^{\mathsf T} \ell_{12}}$. The pattern of $\ell_{12}$ is the row subtree of $k$, and the program solves only for these unknowns.
 
 ::: algorithm alg:spm-sparse-cholesky (Up-looking sparse Cholesky)
 1. for $k = 1, \dots, n$
@@ -141,10 +137,47 @@ Then $L_{11} \ell_{12} = a_{12}$ and $l_{kk} = \sqrt{a_{kk} - \ell_{12}^{\mathsf
 :::
 
 ```go file=examples/C3/sparse/sparse.go region=sparse-cholesky
-@@sparse-cholesky@@
+for k := 0; k < n; k++ {
+    // the pattern of row k: climb the tree from each a_ik, i < k
+    mark[k] = k
+    s := []int{}
+    d := 0.0
+    for p := A.RowPtr[k]; p < A.RowPtr[k+1]; p++ {
+        i := A.Col[p]
+        if i > k {
+            continue
+        }
+        if i == k {
+            d = A.Val[p]
+            continue
+        }
+        x[i] = A.Val[p]
+        for ; mark[i] != k; i = parent[i] {
+            mark[i] = k
+            s = append(s, i)
+        }
+    }
+    sort.Ints(s) // children come before their parents
+    // solve with the rows above for row k of L
+    for _, j := range s {
+        lkj := x[j] / vals[j][0]
+        x[j] = 0
+        for q := 1; q < len(cols[j]); q++ {
+            x[cols[j][q]] -= vals[j][q] * lkj
+        }
+        d -= lkj * lkj
+        cols[j] = append(cols[j], k)
+        vals[j] = append(vals[j], lkj)
+    }
+    if d <= 0 {
+        return nil, ErrNotPositive
+    }
+    cols[k] = append(cols[k], k)
+    vals[k] = append(vals[k], math.Sqrt(d))
+}
 ```
 
-The program stores $L$ by columns. Row $k$ adds one entry at the end of each column $j \in S$, so the rows in each column stay in increasing order. In line 7 the rows $i$ of column $j$ are all in $S$, since $i$ is an ancestor of $j$ below $k$ (@exr:spm-prove-etree-rows). The test of the package compares the factor with a dense Cholesky factor of the same matrix in three orders.
+The program stores $L$ by columns, and row $k$ adds one entry at the end of each column $j \in S$.
 
 ::: check chk:spm-etree
 1. What is the elimination tree of a diagonal matrix?

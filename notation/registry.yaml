@@ -3985,3 +3985,20 @@ symbols:
     meaning: the path algebra of a quiver Q over k
     concept: path-algebra
     volume: A6
+  # C3 Numerical Linear Algebra, Chapter 8
+  - latex: '\operatorname{nnz}(.)'
+    meaning: the number of nonzero entries of a matrix
+    concept: sparsity-pattern
+    volume: C3
+  - latex: 'G(.)'
+    meaning: the graph of a matrix with a symmetric pattern, with an edge for each nonzero off the diagonal
+    concept: matrix-graph
+    volume: C3
+  - latex: '\operatorname{parent}(.)'
+    meaning: the parent of a column in the elimination tree, the first nonzero below its diagonal in L
+    concept: elimination-tree
+    volume: C3
+  - latex: '\operatorname{Env}(.)'
+    meaning: the envelope of a symmetric matrix, the entries between the first nonzero of each row and the diagonal
+    concept: envelope-of-matrix
+    volume: C3

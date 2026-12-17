@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.07pt" height="147.58pt" viewBox="0 0 297.07 147.58">
-<!-- figure c3-spm-opening from figs/C3/c3-spm-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "c3-spm-opening", "source": "figs/C3/c3-spm-opening.py", "function": "opening", "labels": [], "sha256": "59ea91da0b4c360238a602a6fe989347477572a37575c7078035c9b3b4f7af90", "alt": "Two square spy plots of order 100. In (a) the 5-point matrix: the main diagonal, the two diagonals next to it with a gap every 10 rows, and two diagonals at distance 10, 460 nonzeros in all. In (b) the lower triangle of the Cholesky factor: the whole band of width 10 below the diagonal is filled, 1009 entries, of which 729 accent entries are fill-in."}</metadata>
+<!-- figure c3-spm-opening from figs/C3/c3-spm-opening.py, function opening; fig:spm-opening -->
+<metadata id="m3-figure">{"name": "c3-spm-opening", "source": "figs/C3/c3-spm-opening.py", "function": "opening", "labels": ["fig:spm-opening"], "sha256": "704089d19f8e2c4b86604dec0ad59cb4cbb81afff29a02058b669315ab32a5e3", "alt": "Two square spy plots of order 100. In (a) the 5-point matrix: the main diagonal, the two diagonals next to it with a gap every 10 rows, and two diagonals at distance 10, 460 nonzeros in all. In (b) the lower triangle of the Cholesky factor: the whole band of width 10 below the diagonal is filled, 1009 entries, of which 729 accent entries are fill-in."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

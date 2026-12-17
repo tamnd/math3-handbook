@@ -1114,3 +1114,140 @@
     en: [row equilibration, equilibrated]
   home: C3/01-norms-conditioning/06-cond-componentwise
   prerequisites: [skeel-condition-number]
+
+# Chapter 8 Sparse matrices and direct methods
+- id: sparsity-pattern
+  term:
+    en: sparsity pattern
+    vi: mẫu thưa
+  forms:
+    en: [sparsity patterns, pattern of a matrix, nonzero structure]
+    vi: [các mẫu thưa, cấu trúc khác không]
+  home: C3/08-sparse-direct/02-spm-storage
+  prerequisites: [sparse-matrix]
+- id: compressed-sparse-row
+  term:
+    en: compressed sparse row format
+    vi: định dạng hàng thưa nén
+  forms:
+    en: [CSR, compressed sparse row, compressed row storage]
+    vi: [CSR, lưu trữ hàng nén]
+  home: C3/08-sparse-direct/02-spm-storage
+  prerequisites: [sparse-matrix, sparsity-pattern]
+- id: compressed-sparse-column
+  term:
+    en: compressed sparse column format
+    vi: định dạng cột thưa nén
+  forms:
+    en: [CSC, compressed sparse column]
+    vi: [CSC]
+  home: C3/08-sparse-direct/02-spm-storage
+  prerequisites: [compressed-sparse-row]
+- id: spy-plot
+  term:
+    en: spy plot
+    vi: biểu đồ mẫu thưa
+  forms:
+    en: [spy plots]
+    vi: [các biểu đồ mẫu thưa]
+  home: C3/08-sparse-direct/02-spm-storage
+  prerequisites: [sparsity-pattern]
+- id: matrix-graph
+  term:
+    en: graph of a matrix
+    vi: đồ thị của ma trận
+  forms:
+    en: [graphs of matrices, adjacency graph of a matrix]
+    vi: [các đồ thị của ma trận]
+  home: C3/08-sparse-direct/03-spm-graph
+  prerequisites: [sparsity-pattern, simple-graph, adjacency-matrix]
+- id: elimination-tree
+  term:
+    en: elimination tree
+    vi: cây khử
+  forms:
+    en: [elimination trees, etree]
+    vi: [các cây khử]
+  home: C3/08-sparse-direct/04-spm-etree
+  prerequisites: [matrix-graph, cholesky-factorization, fill-in, tree]
+- id: symbolic-factorization
+  term:
+    en: symbolic factorization
+    vi: phân tích ký hiệu
+  forms:
+    en: [symbolic factorizations, symbolic phase]
+    vi: [pha ký hiệu]
+  home: C3/08-sparse-direct/04-spm-etree
+  prerequisites: [elimination-tree, fill-in]
+- id: envelope-of-matrix
+  term:
+    en: envelope of a matrix
+    vi: bao của ma trận
+  forms:
+    en: [envelope, envelopes, profile of a matrix]
+    vi: [bao, hình dạng của ma trận]
+  home: C3/08-sparse-direct/05-spm-rcm
+  prerequisites: [band-matrix, sparsity-pattern]
+- id: reverse-cuthill-mckee
+  term:
+    en: reverse Cuthill-McKee ordering
+    vi: thứ tự Cuthill-McKee ngược
+  forms:
+    en: [reverse Cuthill-McKee, RCM, Cuthill-McKee ordering]
+    vi: [Cuthill-McKee ngược, RCM]
+  home: C3/08-sparse-direct/05-spm-rcm
+  prerequisites: [envelope-of-matrix, breadth-first-search, matrix-graph]
+- id: minimum-degree-ordering
+  term:
+    en: minimum degree ordering
+    vi: thứ tự bậc nhỏ nhất
+  forms:
+    en: [minimum degree, minimum degree order, approximate minimum degree]
+    vi: [bậc nhỏ nhất]
+  home: C3/08-sparse-direct/06-spm-min-degree
+  prerequisites: [matrix-graph, fill-in]
+- id: vertex-separator
+  term:
+    en: vertex separator
+    vi: tập tách đỉnh
+  forms:
+    en: [vertex separators]
+    vi: [các tập tách đỉnh]
+  home: C3/08-sparse-direct/07-spm-nested-dissection
+  prerequisites: [matrix-graph, connected-graph]
+- id: nested-dissection
+  term:
+    en: nested dissection
+    vi: chia cắt lồng nhau
+  forms:
+    en: [nested dissection ordering, nested dissection order]
+    vi: [thứ tự chia cắt lồng nhau]
+  home: C3/08-sparse-direct/07-spm-nested-dissection
+  prerequisites: [vertex-separator, elimination-tree, fill-in]
+- id: supernode
+  term:
+    en: supernode
+    vi: siêu nút
+  forms:
+    en: [supernodes, supernodal]
+    vi: [các siêu nút]
+  home: C3/08-sparse-direct/07-spm-nested-dissection
+  prerequisites: [elimination-tree, symbolic-factorization]
+- id: multifrontal-method
+  term:
+    en: multifrontal method
+    vi: phương pháp đa mặt trước
+  forms:
+    en: [multifrontal methods, frontal matrix]
+    vi: [ma trận mặt trước]
+  home: C3/08-sparse-direct/07-spm-nested-dissection
+  prerequisites: [elimination-tree, supernode, cholesky-factorization]
+- id: threshold-pivoting
+  term:
+    en: threshold pivoting
+    vi: chọn trụ ngưỡng
+  forms:
+    en: [threshold partial pivoting]
+    vi: [chọn phần tử trụ theo ngưỡng]
+  home: C3/08-sparse-direct/07-spm-nested-dissection
+  prerequisites: [partial-pivoting, sparse-matrix, lu-factorization]

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.06pt" height="116.5pt" viewBox="0 0 377.06 116.5">
-<!-- figure c3-spm-csr from figs/C3/c3-spm-csr.py, function csr; no label -->
-<metadata id="m3-figure">{"name": "c3-spm-csr", "source": "figs/C3/c3-spm-csr.py", "function": "csr", "labels": [], "sha256": "a350e3c05e351580ac1993d36467037c1e046323b38ef0ece2abd97b49b07117", "alt": "On the left a 5 by 5 matrix with 13 nonzero entries; the rows are shaded in turn. On the right three rows of boxes: RowPtr with the 6 numbers 0, 2, 4, 7, 11, 13, and below it Col and Val with 13 boxes each. An arrow goes from each box of RowPtr to the place in Col where its row starts, and the last one points just past the end. Braces under Val mark the entries of each row."}</metadata>
+<!-- figure c3-spm-csr from figs/C3/c3-spm-csr.py, function csr; fig:spm-csr -->
+<metadata id="m3-figure">{"name": "c3-spm-csr", "source": "figs/C3/c3-spm-csr.py", "function": "csr", "labels": ["fig:spm-csr"], "sha256": "a350e3c05e351580ac1993d36467037c1e046323b38ef0ece2abd97b49b07117", "alt": "On the left a 5 by 5 matrix with 13 nonzero entries; the rows are shaded in turn. On the right three rows of boxes: RowPtr with the 6 numbers 0, 2, 4, 7, 11, 13, and below it Col and Val with 13 boxes each. An arrow goes from each box of RowPtr to the place in Col where its row starts, and the last one points just past the end. Braces under Val mark the entries of each row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

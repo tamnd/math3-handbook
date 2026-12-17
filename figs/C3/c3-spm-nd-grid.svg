@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180.47pt" height="181.53pt" viewBox="0 0 180.47 181.53">
-<!-- figure c3-spm-nd-grid from figs/C3/c3-spm-nd-grid.py, function nd_grid; no label -->
-<metadata id="m3-figure">{"name": "c3-spm-nd-grid", "source": "figs/C3/c3-spm-nd-grid.py", "function": "nd_grid", "labels": [], "sha256": "d48a8f92f869c476dac1586b710b726fc81fc752b6fe5feb9b0a46146f0ec734", "alt": "A 15 by 15 grid of points with light grid lines. The middle column is a thick line in the first colour, the middle rows of the left and right halves are thick lines in the second colour, and the middle columns of the four quarter squares are thick lines in the third colour. The other points are small grey dots, in eight blocks of 7 rows and 3 columns."}</metadata>
+<!-- figure c3-spm-nd-grid from figs/C3/c3-spm-nd-grid.py, function nd_grid; fig:spm-nd-grid -->
+<metadata id="m3-figure">{"name": "c3-spm-nd-grid", "source": "figs/C3/c3-spm-nd-grid.py", "function": "nd_grid", "labels": ["fig:spm-nd-grid"], "sha256": "d48a8f92f869c476dac1586b710b726fc81fc752b6fe5feb9b0a46146f0ec734", "alt": "A 15 by 15 grid of points with light grid lines. The middle column is a thick line in the first colour, the middle rows of the left and right halves are thick lines in the second colour, and the middle columns of the four quarter squares are thick lines in the third colour. The other points are small grey dots, in eight blocks of 7 rows and 3 columns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

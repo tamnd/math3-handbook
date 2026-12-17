@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.72pt" height="98.29pt" viewBox="0 0 378.72 98.29">
-<!-- figure c3-spm-rcm from figs/C3/c3-spm-rcm.py, function rcm_fig; no label -->
-<metadata id="m3-figure">{"name": "c3-spm-rcm", "source": "figs/C3/c3-spm-rcm.py", "function": "rcm_fig", "labels": [], "sha256": "e0c27d4f0c243f6db1494cfe2817056dd143164998f48f4a301ae016e3317a38", "alt": "Four square spy plots. The first shows the matrix in a random order, with nonzeros scattered over the whole square; the second its factor L, with many accent fill entries spread over the lower triangle, 1275 entries. The third shows the matrix after the reverse Cuthill-McKee order: the nonzeros lie in a band of width 10 along the diagonal. The fourth shows its factor, a band of 805 entries."}</metadata>
+<!-- figure c3-spm-rcm from figs/C3/c3-spm-rcm.py, function rcm_fig; fig:spm-rcm -->
+<metadata id="m3-figure">{"name": "c3-spm-rcm", "source": "figs/C3/c3-spm-rcm.py", "function": "rcm_fig", "labels": ["fig:spm-rcm"], "sha256": "f60ca2adabe7f0dd2886097cd7cfc652b0a4a9828a950f0b20b3ae4fc6631b15", "alt": "Four square spy plots. The first shows the matrix in a random order, with nonzeros scattered over the whole square; the second its factor L, with many accent fill entries spread over the lower triangle, 1275 entries. The third shows the matrix after the reverse Cuthill-McKee order: the nonzeros lie in a band of width 10 along the diagonal. The fourth shows its factor, a band of 805 entries."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
