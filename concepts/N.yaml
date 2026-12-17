@@ -5826,4 +5826,66 @@
     en: [Koenigs linearizations]
   home: N10/02-hartman-grobman/07-hgr-koenigs
   prerequisites: [attracting-fixed-point, conjugacy-of-maps]
+- id: circle-homeomorphism
+  term:
+    en: circle homeomorphism
+    vi: đồng phôi đường tròn
+  forms:
+    en: [circle homeomorphisms, homeomorphism of the circle, homeomorphisms of the circle]
+  home: N10/06-circle-homeomorphisms/01-rotn-homeomorphisms
+  prerequisites: [homeomorphism, circle-map-lift, degree-of-circle-map]
+  mathlib: CircleDeg1Lift
+- id: arnold-family
+  term:
+    en: Arnold family
+    vi: họ Arnold
+  forms:
+    en: [Arnold map, Arnold maps, standard circle map]
+  home: N10/06-circle-homeomorphisms/01-rotn-homeomorphisms
+  prerequisites: [circle-homeomorphism]
+  mathlib: none
+- id: rotation-number
+  term:
+    en: rotation number
+    vi: số quay
+  forms:
+    en: [rotation numbers, translation number]
+  home: N10/06-circle-homeomorphisms/02-rotn-rotation-number
+  prerequisites: [circle-homeomorphism, circle-rotation]
+  mathlib: CircleDeg1Lift.translationNumber
+- id: wandering-interval
+  term:
+    en: wandering interval
+    vi: khoảng lang thang
+  forms:
+    en: [wandering intervals]
+  home: N10/06-circle-homeomorphisms/04-rotn-irrational
+  prerequisites: [circle-homeomorphism, periodic-point]
+  mathlib: none
+- id: mode-locking
+  term:
+    en: mode locking
+    vi: khóa pha
+  forms:
+    en: [mode-locked, phase locking]
+  home: N10/06-circle-homeomorphisms/06-rotn-staircase
+  prerequisites: [rotation-number, arnold-family]
+  mathlib: none
+- id: devils-staircase
+  term:
+    en: devil's staircase
+    vi: cầu thang quỷ
+  forms:
+    en: [devil's staircases]
+  home: N10/06-circle-homeomorphisms/06-rotn-staircase
+  prerequisites: [rotation-number, cantor-function]
+  mathlib: none
+- id: arnold-tongue
+  term:
+    en: Arnold tongue
+    vi: lưỡi Arnold
+  forms:
+    en: [Arnold tongues]
+  home: N10/06-circle-homeomorphisms/06-rotn-staircase
+  prerequisites: [rotation-number, arnold-family]
   mathlib: none

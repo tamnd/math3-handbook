@@ -1,0 +1,11 @@
+key: arnold1961
+type: article
+authors: [Vladimir I. Arnold]
+title: Small denominators. I. Mapping the circle onto itself
+journal: Izvestiya Akademii Nauk SSSR, Seriya Matematicheskaya
+volume: 25
+year: 1961
+pages: 21-86
+url: https://www.mathnet.ru/eng/izv/v25/i1/p21
+open: true
+note: In Russian. Studies the family x + ω + ε sin 2πx, draws the regions of rational rotation number, and proves that an analytic map close to a rotation with a Diophantine rotation number is analytically conjugate to it.
