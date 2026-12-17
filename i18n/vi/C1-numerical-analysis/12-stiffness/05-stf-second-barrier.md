@@ -40,7 +40,7 @@ $$ Q(w) = \frac{w}{2} - \frac{1}{6 w} - C \Big( \frac{2}{w - 1} \Big)^{p - 1} + 
 $$ k(w) = Q(w) - \frac{w}{2} - \sum_j \frac{c_j}{w - w_j} . $$
 Hàm này chỉnh hình trên $\operatorname{Re} w > 0$ và liên tục trên $\operatorname{Re} w \ge 0$, vì các cực điểm đã bị khử. Trên trục ảo, $w/2$ và mỗi $c_j/(w - w_j)$ là thuần ảo, nên $\operatorname{Re} k(i y) = \operatorname{Re} Q(i y) \ge 0$. Bây giờ giả sử $p \ge 2$. Khi đó $k(w) \to 0$ khi $\lvert w \rvert \to \infty$ theo @eq:stf-qw-expansion. Phần thực của $k$ là một [[harmonic-function|hàm điều hòa]]. Trên nửa hình tròn $\lvert w \rvert < r$, $\operatorname{Re} w > 0$, nó không nhỏ hơn giá trị nhỏ nhất của nó trên biên, và giá trị này tiến đến một số $\ge 0$ khi $r \to \infty$. Vậy $\operatorname{Re} k \ge 0$ trên toàn bộ nửa mặt phẳng.
 
-*Bước 6: phép so sánh.* Với $x$ thực tiến đến $\infty$, $Q(x)$ là số thực, và với $S = \sum_j c_j \ge 0$,
+*Bước 6: phép so sánh.* Khi $x \to \infty$ trên trục thực, $Q(x)$ là số thực, và với $S = \sum_j c_j \ge 0$,
 $$ \operatorname{Re} \frac{c_j}{x - i \eta_j} = \frac{c_j x}{x^{2} + \eta_j^{2}} = \frac{c_j}{x} + O(x^{-3}) . $$
 Vậy @eq:stf-qw-expansion cho
 $$ x \, \operatorname{Re} k(x) \to \begin{cases} -\frac{1}{6} - S & \text{nếu } p \ge 3 , \\ -\frac{1}{6} - 2 C - S & \text{nếu } p = 2 . \end{cases} $$
