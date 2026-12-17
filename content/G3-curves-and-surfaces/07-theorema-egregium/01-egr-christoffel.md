@@ -17,7 +17,7 @@ We also write $\Gamma^k_{21} = \Gamma^k_{12}$, since $\mathbf{x}_{vu} = \mathbf{
 The index $1$ stands for $u$ and the index $2$ for $v$. So $\Gamma^k_{ij}$ is the coefficient of the $k$-th basis vector in the derivative of the $i$-th basis vector in the $j$-th direction. Together, @eq:egr-frame and @eq:gmap-weingarten give the derivatives of the whole frame. They are the [Gauss-Weingarten equations]{.idx}, and they play the part of the Frenet equations. @fig:egr-frame shows the frame along a coordinate curve.
 
 ::: figure fig:egr-frame {fig=g3-egr-frame width=1.0}
-The frame $\mathbf{x}_u$ (blue), $\mathbf{x}_v$ (orange) and $\mathbf{N}$ (green) of the torus chart at five points of the coordinate curve $v = 0.6$ (left). The frame turns and its vectors change length along the curve. Right: the three components of $\mathbf{x}_{uu}$ along the same curve, $\Gamma^1_{11} = 0$, $\Gamma^2_{11}$ and $e$, as functions of $u$; they do not change, since the torus is a surface of revolution.
+The frame $\mathbf{x}_u$ (blue), $\mathbf{x}_v$ (orange) and $\mathbf{N}$ (green) of the torus chart at five points of the coordinate curve $v = 0.6$ (left). The frame turns and its vectors change length along the curve. Right: the three components of $\mathbf{x}_{uu}$ in the frame, $\Gamma^1_{11} = 0$, $\Gamma^2_{11} = (A + R\cos v)\sin v/R$ and $e$, as functions of $v$, for $A = 2$ and $R = 0.8$. They do not depend on $u$, since the torus is a surface of revolution, so they are constant along the curve on the left. The dots mark $v = 0.6$.
 :::
 
 ## The symbols from the first fundamental form

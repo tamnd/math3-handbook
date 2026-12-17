@@ -2444,6 +2444,79 @@
     vi: []
   home: G3/06-gauss-curvature/07-gcv-discrete
   prerequisites: [mean-curvature, angle-defect]
+# G3 Curves and Surfaces, Chapter 7 The Theorema Egregium
+- id: christoffel-symbols
+  term:
+    en: Christoffel symbols
+    vi: ký hiệu Christoffel
+  forms:
+    en: [Christoffel symbol]
+    vi: []
+  home: G3/07-theorema-egregium/01-egr-christoffel
+  prerequisites: [first-fundamental-form, second-fundamental-form]
+- id: gauss-equation
+  term:
+    en: Gauss equation
+    vi: phương trình Gauss
+  forms:
+    en: [Gauss equations, Gauss's equation]
+    vi: []
+  home: G3/07-theorema-egregium/02-egr-compatibility
+  prerequisites: [christoffel-symbols, gauss-curvature, mixed-partial-derivative]
+- id: codazzi-mainardi-equations
+  term:
+    en: Codazzi-Mainardi equations
+    vi: phương trình Codazzi-Mainardi
+  forms:
+    en: [Codazzi equations, Mainardi-Codazzi equations, compatibility equations]
+    vi: []
+  home: G3/07-theorema-egregium/02-egr-compatibility
+  prerequisites: [christoffel-symbols, second-fundamental-form, mixed-partial-derivative]
+- id: theorema-egregium
+  term:
+    en: Theorema Egregium
+    vi: Theorema Egregium
+  forms:
+    en: [Gauss's Theorema Egregium, remarkable theorem]
+    vi: [định lý tuyệt vời]
+  home: G3/07-theorema-egregium/03-egr-theorem
+  prerequisites: [gauss-equation, gauss-curvature, local-isometry]
+- id: brioschi-formula
+  term:
+    en: Brioschi formula
+    vi: công thức Brioschi
+  forms:
+    en: [Brioschi's formula]
+    vi: []
+  home: G3/07-theorema-egregium/03-egr-theorem
+  prerequisites: [gauss-curvature, first-fundamental-form, determinant]
+- id: bonnet-theorem-surfaces
+  term:
+    en: Bonnet's theorem
+    vi: định lý Bonnet
+  forms:
+    en: [fundamental theorem of surfaces, Bonnet theorem]
+    vi: [định lý cơ bản của mặt]
+  home: G3/07-theorema-egregium/05-egr-bonnet
+  prerequisites: [gauss-equation, codazzi-mainardi-equations, proper-rigid-motion]
+- id: intrinsic-property
+  term:
+    en: intrinsic property
+    vi: tính chất nội tại
+  forms:
+    en: [intrinsic properties, intrinsic, intrinsic quantity]
+    vi: [nội tại]
+  home: G3/07-theorema-egregium/06-egr-intrinsic
+  prerequisites: [local-isometry]
+- id: abstract-surface-metric
+  term:
+    en: abstract surface
+    vi: mặt trừu tượng
+  forms:
+    en: [abstract surfaces, abstract metric]
+    vi: []
+  home: G3/07-theorema-egregium/06-egr-intrinsic
+  prerequisites: [first-fundamental-form, christoffel-symbols]
 - id: normal-variation
   term:
     en: normal variation

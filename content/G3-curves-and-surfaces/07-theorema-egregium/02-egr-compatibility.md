@@ -28,7 +28,7 @@ $$ e\,a_{22} - f\,a_{21} = \frac{e(fF - gE) - f(eF - fE)}{D} = -E\,\frac{eg - f^
 by @eq:gcv-formulas.
 :::
 
-The left side of @eq:egr-gauss contains only Christoffel symbols and their first derivatives, and $E > 0$. So it gives $K$ through $E$, $F$, $G$ and their derivatives up to order two. This is the Theorema Egregium, and @sec:egr-theorem draws the consequences. The coefficient of $\mathbf{x}_u$ in the same equation gives, in the same way,
+We call @eq:egr-gauss the **Gauss equation** of the chart. Its left side contains only Christoffel symbols and their first derivatives, and $E > 0$. So it gives $K$ through $E$, $F$, $G$ and their derivatives up to order two. This is the Theorema Egregium, and @sec:egr-theorem draws the consequences. The coefficient of $\mathbf{x}_u$ in the same equation gives, in the same way,
 $$ (\Gamma^1_{12})_u - (\Gamma^1_{11})_v + \Gamma^2_{12}\Gamma^1_{12} - \Gamma^2_{11}\Gamma^1_{22} = F\,K , $$ {#eq:egr-gauss-f}
 since $e\,a_{12} - f\,a_{11} = FK$. The second equation of @eq:egr-mixed gives two more such formulas, for $GK$ and again for $FK$. They hold for every chart, and we use only @eq:egr-gauss.
 
@@ -52,7 +52,7 @@ $$ (\mathbf{x}_{vv})_u = (\Gamma^1_{22})_u\,\mathbf{x}_u + \Gamma^1_{22}\,\mathb
 The coefficients of $\mathbf{N}$ are $\Gamma^1_{12} f + \Gamma^2_{12} g + f_v$ and $\Gamma^1_{22} e + \Gamma^2_{22} f + g_u$, and they are equal. This is the second line.
 :::
 
-The Codazzi-Mainardi equations are linear in $e$, $f$, $g$, and their coefficients are fixed by the first fundamental form. The equation of the mixed derivatives of $\mathbf{N}$ gives nothing new: it follows from the three equations above. Together, @eq:egr-gauss and @eq:egr-codazzi are the [compatibility equations]{.idx} of the surface. @sec:egr-bonnet shows that they are all the conditions there are.
+The equations @eq:egr-codazzi are the **Codazzi-Mainardi equations**. They are linear in $e$, $f$, $g$, and their coefficients are fixed by the first fundamental form. The equation of the mixed derivatives of $\mathbf{N}$ gives nothing new: it follows from the three equations above. Together, @eq:egr-gauss and @eq:egr-codazzi are the [compatibility equations]{.idx} of the surface. @sec:egr-bonnet shows that they are all the conditions there are.
 
 ::: example ex:egr-codazzi-lines (Codazzi along lines of curvature)
 Suppose that the coordinate curves are lines of curvature, so that $F = f = 0$, and let $k_1 = e/E$ and $k_2 = g/G$ be the principal curvatures along them. With @eq:egr-christoffel-orthogonal, the first line of @eq:egr-codazzi is
