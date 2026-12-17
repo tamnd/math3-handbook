@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.54pt" height="149.87pt" viewBox="0 0 361.54 149.87">
 <!-- figure f5-rgm-opening from figs/F5/f5-rgm-opening.py, function opening; fig:rgm-opening -->
-<metadata id="m3-figure">{"name": "f5-rgm-opening", "source": "figs/F5/f5-rgm-opening.py", "function": "opening", "labels": ["fig:rgm-opening"], "sha256": "cf924e2af424e87c23a71eaae76dfe37bd886cf0bf245bf3ccdfd24823150bbb", "alt": "Left, the seven numbered instructions of the addition program. Right, two tables side by side with the columns t, l (the next instruction), R0, R1 and R2, for the steps 0 to 8 and 9 to 17. R1 counts down from 3 to 0 while R0 counts up, then R2 counts down from 2 to 0 while R0 goes on to 5. The run ends at step 17 at instruction 7, halt."}</metadata>
+<metadata id="m3-figure">{"name": "f5-rgm-opening", "source": "figs/F5/f5-rgm-opening.py", "function": "opening", "labels": ["fig:rgm-opening"], "sha256": "afb7fa827197fc44405ea37a23074a58fb2def04b9146ff21484e1f92390a852", "alt": "Left, the seven numbered instructions of the addition program. Right, two tables side by side with the columns t, l (the next instruction), R0, R1 and R2, for the steps 0 to 8 and 9 to 17. R1 counts down from 3 to 0 while R0 counts up, then R2 counts down from 2 to 0 while R0 goes on to 5. The run ends at step 17 at instruction 7, halt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

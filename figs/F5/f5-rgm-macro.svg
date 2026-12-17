@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.8pt" height="169.27pt" viewBox="0 0 339.8 169.27">
 <!-- figure f5-rgm-macro from figs/F5/f5-rgm-macro.py, function macro; fig:rgm-macro -->
-<metadata id="m3-figure">{"name": "f5-rgm-macro", "source": "figs/F5/f5-rgm-macro.py", "function": "macro", "labels": ["fig:rgm-macro"], "sha256": "19c4c2d1258c658e8a8f3d7e0c38f4b65ea2022124461297a0fd399e9172840a", "alt": "Left: one macro line, copy(1, 2). An arrow goes right to nine numbered instructions. A brace marks instructions 1 and 2, empty R2; a brace marks 3 to 6, move R1 into R2 and R4; a brace marks 7 to 9, move R4 back into R1. The block exits to instruction 10."}</metadata>
+<metadata id="m3-figure">{"name": "f5-rgm-macro", "source": "figs/F5/f5-rgm-macro.py", "function": "macro", "labels": ["fig:rgm-macro"], "sha256": "200dbeec3ba6c8bd9c2df192ed7de981e7b50ff2c4f83abf9d54092613fb8cf0", "alt": "Left: one macro line, copy(1, 2). An arrow goes right to nine numbered instructions. A brace marks instructions 1 and 2, empty R2; a brace marks 3 to 6, move R1 into R2 and R4; a brace marks 7 to 9, move R4 back into R1. The block exits to instruction 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

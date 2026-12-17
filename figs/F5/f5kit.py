@@ -209,3 +209,259 @@ def box(c, x0, y0, x1, y1, text, accent=False, size="small", math=False):
     c.rounded_rect(x0, y0, x1, y1, 0.12, color="accent" if accent else "ink", width=0.6,
                    fill=tint("accent", 0.88) if accent else "white")
     c.label(((x0 + x1) / 2, (y0 + y1) / 2), text, pos="center", size=size, math=math)
+
+
+# ---------------------------------------------------------------------------------------------- Turing machines
+BLANK = "_"
+
+
+def tm(*rows):
+    """A Turing machine from rows "q a b D p" (in state q reading a: write b, move D, go to p), as in the Go package
+    examples/F5/tm. The machine halts where it has no row."""
+    delta = {}
+    for row in rows:
+        q, a, b, d, p = row.split()
+        assert (q, a) not in delta and d in "LR", row
+        delta[(q, a)] = (b, 1 if d == "R" else -1, p)
+    return delta
+
+
+def tm_run(delta, start, w, limit=10 ** 5):
+    """The configurations of the run on w: (state, tape as a dict position -> symbol, head), the first included."""
+    tape = {i: ch for i, ch in enumerate(w)}
+    q, h = start, 0
+    out = [(q, dict(tape), h)]
+    while (q, tape.get(h, BLANK)) in delta and len(out) <= limit:
+        b, d, q = delta[(q, tape.get(h, BLANK))]
+        tape[h] = b
+        h += d
+        out.append((q, dict(tape), h))
+    return out
+
+
+def tm_halted(delta, conf):
+    q, tape, h = conf
+    return (q, tape.get(h, BLANK)) not in delta
+
+
+def tm_span(confs):
+    """The least and the greatest position that a run visits or writes."""
+    lo = min(min([h for _, _, h in confs]), min((p for _, t, _ in confs for p in t), default=0))
+    hi = max(max([h for _, _, h in confs]), max((p for _, t, _ in confs for p in t), default=0))
+    return lo, hi
+
+
+def tm_uqv(conf):
+    """The configuration as u q v, with the blanks at both ends dropped, as in the Go package."""
+    q, tape, h = conf
+    filled = [p for p, ch in tape.items() if ch != BLANK]
+    lo = min(filled + [h])
+    hi = max(filled + [h])
+    u = "".join(tape.get(p, BLANK) for p in range(lo, h))
+    v = "".join(tape.get(p, BLANK) for p in range(h, hi + 1))
+    return (u + " " if u else "") + q + " " + v
+
+
+def tm_output(conf):
+    """The word from the head to the first blank, and whether every other cell is blank."""
+    q, tape, h = conf
+    p = h
+    while tape.get(p, BLANK) != BLANK:
+        p += 1
+    out = "".join(tape[i] for i in range(h, p))
+    clean = all(ch == BLANK or h <= i < p for i, ch in tape.items())
+    return out, clean
+
+
+SUCC = tm(
+    "right 0 0 R right", "right 1 1 R right", "right _ _ L carry",
+    "carry 1 0 L carry", "carry 0 1 L back", "carry _ 1 L back",
+    "back 0 0 L back", "back 1 1 L back", "back _ _ R h",
+)
+
+COPY = tm(
+    "q0 0 X R c0", "q0 1 Y R c1", "q0 _ _ L e",
+    "c0 0 0 R c0", "c0 1 1 R c0", "c0 _ _ R d0", "d0 0 0 R d0", "d0 1 1 R d0", "d0 _ 0 L b",
+    "c1 0 0 R c1", "c1 1 1 R c1", "c1 _ _ R d1", "d1 0 0 R d1", "d1 1 1 R d1", "d1 _ 1 L b",
+    "b 0 0 L b", "b 1 1 L b", "b _ _ L a", "a 0 0 L a", "a 1 1 L a", "a X 0 R q0", "a Y 1 R q0",
+    "e 0 0 L e", "e 1 1 L e", "e _ _ R h",
+)
+
+PAL = tm(
+    "q0 0 _ R r0", "q0 1 _ R r1", "q0 _ 1 L f",
+    "r0 0 0 R r0", "r0 1 1 R r0", "r0 _ _ L t0",
+    "r1 0 0 R r1", "r1 1 1 R r1", "r1 _ _ L t1",
+    "t0 0 _ L b", "t0 1 _ L x", "t0 _ 1 L f",
+    "t1 1 _ L b", "t1 0 _ L x", "t1 _ 1 L f",
+    "b 0 0 L b", "b 1 1 L b", "b _ _ R q0",
+    "x 0 _ L x", "x 1 _ L x", "x _ 0 L f",
+    "f _ _ R h",
+)
+
+BB3 = tm(  # the champion with three states for Σ(3) = 6 found by alg:turm-busy-beaver; it halts after 14 steps
+    "A _ 1 R B", "A 1 1 L H", "B _ _ R C", "B 1 1 R B", "C _ 1 L C", "C 1 1 L A",
+)
+
+BB3S = tm(  # the champion with three states for S(3) = 21 found by alg:turm-busy-beaver
+    "A _ 1 R B", "A 1 _ L H", "B _ 1 L B", "B 1 _ R C", "C _ 1 L C", "C 1 1 L A",
+)
+
+
+def tape_row(c, x0, y, cells, cw, rh, head=None, size="footnotesize", fill_ones=False, blank_text=""):
+    """One row of tape cells from the left edge x0, the top y: cells is a string of symbols, the cell with the
+    index `head` is shaded and framed in the accent colour. With fill_ones, a cell holding 1 is filled grey."""
+    for i, ch in enumerate(cells):
+        x = x0 + i * cw
+        fill = None
+        if fill_ones and ch == "1":
+            fill = tint("ink", 0.55)
+        if i == head:
+            fill = tint("accent", 0.6) if not (fill_ones and ch == "1") else tint("accent", 0.2)
+        if fill:
+            c.path([(x, y), (x + cw, y), (x + cw, y - rh), (x, y - rh)], closed=True, color=None, fill=fill)
+        if not fill_ones:
+            t = blank_text if ch == BLANK else ch
+            if t:
+                c.label((x + cw / 2, y - rh / 2), rf"\mathtt{{{t}}}", pos="center", size=size)
+    for i in range(len(cells) + 1):
+        c.path([(x0 + i * cw, y), (x0 + i * cw, y - rh)], color="light", width=style.CTRL)
+    c.path([(x0, y), (x0 + len(cells) * cw, y)], color="light", width=style.CTRL)
+    c.path([(x0, y - rh), (x0 + len(cells) * cw, y - rh)], color="light", width=style.CTRL)
+    if head is not None:
+        x = x0 + head * cw
+        c.path([(x, y), (x + cw, y), (x + cw, y - rh), (x, y - rh)], closed=True, color="accent", width=0.6)
+
+
+def spacetime(c, confs, x0, y_top, cw, rh, lo, hi, states=True, size="footnotesize", fill_ones=False, every=1,
+              first=0):
+    """The space-time diagram of a run: row t is the tape after t steps over the positions lo..hi, time going down,
+    the cell under the head framed; the state is written on the right of each row. The rows are numbered from
+    `first`."""
+    for t, (q, tape, h) in enumerate(confs):
+        if t % every and t != len(confs) - 1:
+            continue
+        r = t // every if every > 1 else t
+        y = y_top - r * rh
+        cells = "".join(tape.get(p, BLANK) for p in range(lo, hi + 1))
+        tape_row(c, x0, y, cells, cw, rh, head=h - lo, size=size, fill_ones=fill_ones)
+        c.label((x0 - 0.08, y - rh / 2), str(first + t), pos="left", size="scriptsize", color="muted")
+        if states:
+            c.label((x0 + (hi - lo + 1) * cw + 0.08, y - rh / 2), rf"\mathit{{{q}}}", pos="right", size="scriptsize")
+
+
+# Machines with K tapes (thm:turm-multitape), after examples/F5/tm/multitape.go. A transition maps (q, the K
+# symbols read) to (the K symbols written, the K moves in -1, 0, 1, the next state).
+
+def pal_two_tapes():
+    """Pal2 of multitape.go: copy the input to tape 2, rewind tape 1, compare forward with backward."""
+    d = {}
+    mv = {"L": -1, "R": 1, "S": 0}
+
+    def add(q, r, w, m, p):
+        d[(q, r)] = (w, tuple(mv[x] for x in m), p)
+    allsym = "01" + BLANK
+    for x in "01":
+        add("copy", x + BLANK, x + x, "RR", "copy")
+    add("copy", BLANK * 2, BLANK * 2, "LL", "rewind")
+    for y in allsym:
+        for x in "01":
+            add("rewind", x + y, x + y, "LS", "rewind")
+        add("rewind", BLANK + y, BLANK + y, "RS", "cmp")
+    for x in "01":
+        for y in allsym:
+            add("cmp", x + y, BLANK + y, "RL" if x == y else "RS", "cmp" if x == y else "rej")
+            add("rej", x + y, BLANK + y, "RS", "rej")
+    for y in allsym:
+        add("cmp", BLANK + y, "1" + y, "LS", "fin")
+        add("rej", BLANK + y, "0" + y, "LS", "fin")
+        add("fin", BLANK + y, BLANK + y, "RS", "h")
+    return d
+
+
+PAL2 = pal_two_tapes()
+
+
+def multi_run(delta, k, start, w, limit=10 ** 6):
+    """The run of a machine with k tapes on w (input on tape 1): (the last state, the tapes, the heads, steps)."""
+    tapes = [dict(enumerate(w))] + [{} for _ in range(k - 1)]
+    heads, q, t = [0] * k, start, 0
+    while t < limit:
+        r = "".join(tapes[i].get(heads[i], BLANK) for i in range(k))
+        if (q, r) not in delta:
+            break
+        w2, m, q = delta[(q, r)]
+        for i in range(k):
+            tapes[i][heads[i]] = w2[i]
+            heads[i] += m[i]
+        t += 1
+    return q, tapes, heads, t
+
+
+def simulate_one_tape(delta, k, start, w, limit=10 ** 6):
+    """The one-tape simulation of thm:turm-multitape, step for step as SimulateOneTape of multitape.go: the
+    number of steps of the k tapes and of the one tape."""
+    n = len(w)
+    syms, marks = {}, {}
+
+    def cell(p):
+        if p not in syms:
+            syms[p], marks[p] = [BLANK] * k, [False] * k
+        return p
+    pos, one = 0, 0
+
+    def move(to):
+        nonlocal pos, one
+        one += abs(to - pos)
+        pos = to
+    a, b = -1, max(n, 1)
+    move(a)
+    for p in range(b):
+        cell(p)
+        if p < n:
+            syms[p][0] = w[p]
+    for i in range(k):
+        marks[cell(0)][i] = True
+    move(b)
+    move(a)
+    q, steps = start, 0
+    while steps < limit:
+        read = [BLANK] * k
+        while pos < b:
+            move(pos + 1)
+            if pos < b:
+                for i in range(k):
+                    if marks[cell(pos)][i]:
+                        read[i] = syms[pos][i]
+        key = (q, "".join(read))
+        if key not in delta:
+            break
+        w2, m, nq = delta[key]
+        done, grow = [False] * k, False
+        while pos > a:
+            move(pos - 1)
+            if pos == a:
+                break
+            here = cell(pos)
+            for i in range(k):
+                if not marks[here][i] or done[i]:
+                    continue
+                done[i] = True
+                syms[here][i] = w2[i]
+                if m[i] == -1:
+                    marks[here][i] = False
+                    marks[cell(here - 1)][i] = True
+                    grow = grow or here - 1 == a
+                elif m[i] == 1:
+                    marks[here][i] = False
+                    move(here + 1)
+                    if pos == b:
+                        move(b + 1)
+                        b += 1
+                        move(b - 1)
+                    marks[cell(pos)][i] = True
+                    move(here)
+        if grow:
+            move(a - 1)
+            a -= 1
+        q, steps = nq, steps + 1
+    return steps, one

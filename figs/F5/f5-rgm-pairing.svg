@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.42pt" height="157.63pt" viewBox="0 0 339.42 157.63">
 <!-- figure f5-rgm-pairing from figs/F5/f5-rgm-pairing.py, function pairing; fig:rgm-pairing -->
-<metadata id="m3-figure">{"name": "f5-rgm-pairing", "source": "figs/F5/f5-rgm-pairing.py", "function": "pairing", "labels": ["fig:rgm-pairing"], "sha256": "d24526bf86faf5902fd2f6d35b1444a1fb0b088cd8ec8ca267ed9de0702be384", "alt": "Left: the points (m, n) with m + n at most 4, each with its number; arrows walk up each diagonal from the m axis to the n axis and then jump to the next diagonal. Right: the nine instructions of UnpairFst, with instructions 2 to 4 marked m &gt; 0, step to (m - 1, n + 1), and 5 to 8 marked m = 0, step to (n + 1, 0)."}</metadata>
+<metadata id="m3-figure">{"name": "f5-rgm-pairing", "source": "figs/F5/f5-rgm-pairing.py", "function": "pairing", "labels": ["fig:rgm-pairing"], "sha256": "443401ba416e172090d161a18574667ef528f536d9b1e7c575109aba27170644", "alt": "Left: the points (m, n) with m + n at most 4, each with its number; arrows walk up each diagonal from the m axis to the n axis and then jump to the next diagonal. Right: the nine instructions of UnpairFst, with instructions 2 to 4 marked m &gt; 0, step to (m - 1, n + 1), and 5 to 8 marked m = 0, step to (n + 1, 0)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
