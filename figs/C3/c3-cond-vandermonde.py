@@ -5,7 +5,8 @@ For n = 2 to 20 the program computes kappa_inf(V) for n equally spaced points in
 Fractions, and for the n Chebyshev points cos((2i + 1) pi / (2n)) in double precision with the Python copy of
 mat.Inverse (there kappa stays below 10^8, so the computed value has at least six correct digits). It checks that
 the three curves grow in the order Chebyshev < equal in [-1, 1] < equal in [0, 1] for n >= 5, and that the points
-in [0, 1] pass 1/u at n = 20."""
+in [0, 1] pass 1/u at n = 20. Between n = 10 and n = 20 the three grow by the factors 8.0, 3.1 and 2.5 a step on
+average."""
 
 import math
 from fractions import Fraction
@@ -29,6 +30,9 @@ for n, a, b, c in zip(NS, CHEB, SYM, UNIT):
         assert a < b < c, (n, a, b, c)
 FIRST = next(n for n, v in zip(NS, UNIT) if v > 1 / U)
 assert FIRST == 20, FIRST
+RATE = [(v[NS.index(20)] / v[NS.index(10)]) ** 0.1 for v in (UNIT, SYM, CHEB)]
+assert 7.9 < RATE[0] < 8.1 and 3.0 < RATE[1] < 3.2 and 2.4 < RATE[2] < 2.6, RATE
+assert abs(UNIT[NS.index(10)] / 4.818e7 - 1) < 1e-3 and abs(CHEB[NS.index(10)] / 6702 - 1) < 1e-3
 
 ALT = ("A plot of the condition number against n from 2 to 20, on a scale of powers of ten, for three sets of "
        "points. Equally spaced points in [0, 1] (series 1) grow fastest and pass 1/u at n = 20. Equally spaced "

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="196.15pt" height="168.99pt" viewBox="0 0 196.15 168.99">
-<!-- figure c3-cond-opening from figs/C3/c3-cond-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "c3-cond-opening", "source": "figs/C3/c3-cond-opening.py", "function": "opening", "labels": [], "sha256": "1cf3a9c90a29cd82a51989dacffb8b0b024196531df4bdeee6bc57267a62ab5b", "alt": "Two lines in the plane that are almost parallel: x1 + x2 = 2 in black and x1 + 1.2 x2 = 2.2 in the accent colour. They cross at (1, 1). A dashed accent line shows the second line with the right side 2.4; it crosses the black line at (0, 2)."}</metadata>
+<!-- figure c3-cond-opening from figs/C3/c3-cond-opening.py, function opening; fig:cond-opening -->
+<metadata id="m3-figure">{"name": "c3-cond-opening", "source": "figs/C3/c3-cond-opening.py", "function": "opening", "labels": ["fig:cond-opening"], "sha256": "1cf3a9c90a29cd82a51989dacffb8b0b024196531df4bdeee6bc57267a62ab5b", "alt": "Two lines in the plane that are almost parallel: x1 + x2 = 2 in black and x1 + 1.2 x2 = 2.2 in the accent colour. They cross at (1, 1). A dashed accent line shows the second line with the right side 2.4; it crosses the black line at (0, 2)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

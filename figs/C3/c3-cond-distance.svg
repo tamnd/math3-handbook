@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="134.39pt" viewBox="0 0 301.87 134.39">
-<!-- figure c3-cond-distance from figs/C3/c3-cond-distance.py, function distance; no label -->
-<metadata id="m3-figure">{"name": "c3-cond-distance", "source": "figs/C3/c3-cond-distance.py", "function": "distance", "labels": [], "sha256": "31db8d627f34248ae1d32e4bf29ee692f37785853f52a2f6f20be85791aad79f", "alt": "A plane with axes t (across) and s (up), and the matrix A at the origin. An accent parabola with its vertex at s = -0.5 below A marks the singular matrices of the plane. A grey disc of radius 0.5 around A touches the parabola only at its vertex, the nearest singular matrix, and a segment of length sigma 2 joins A to that point."}</metadata>
+<!-- figure c3-cond-distance from figs/C3/c3-cond-distance.py, function distance; fig:cond-distance -->
+<metadata id="m3-figure">{"name": "c3-cond-distance", "source": "figs/C3/c3-cond-distance.py", "function": "distance", "labels": ["fig:cond-distance"], "sha256": "31db8d627f34248ae1d32e4bf29ee692f37785853f52a2f6f20be85791aad79f", "alt": "A plane with axes t (across) and s (up), and the matrix A at the origin. An accent parabola with its vertex at s = -0.5 below A marks the singular matrices of the plane. A grey disc of radius 0.5 around A touches the parabola only at its vertex, the nearest singular matrix, and a segment of length sigma 2 joins A to that point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

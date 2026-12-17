@@ -1,0 +1,12 @@
+key: fan1951
+type: article
+authors: [Ky Fan]
+title: Maximum properties and inequalities for the eigenvalues of completely continuous operators
+journal: Proceedings of the National Academy of Sciences
+volume: 37
+number: 11
+year: 1951
+pages: 760-766
+doi: 10.1073/pnas.37.11.760
+open: false
+note: Proves that the sum of the k largest singular values is a maximum over pairs of orthonormal lists, so that it is a norm, the Ky Fan norm.

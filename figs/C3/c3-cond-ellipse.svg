@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305pt" height="148.26pt" viewBox="0 0 305 148.26">
-<!-- figure c3-cond-ellipse from figs/C3/c3-cond-ellipse.py, function ellipse; no label -->
-<metadata id="m3-figure">{"name": "c3-cond-ellipse", "source": "figs/C3/c3-cond-ellipse.py", "function": "ellipse", "labels": [], "sha256": "152503b34d31c2cd7310c4c991ce29ca31702b02d53ce0a55ea25fcaf76f1720", "alt": "Two panels. In (a) a grey unit circle, its image under A, a tilted accent ellipse, and a dashed circle of radius sigma 1 = 1.38 that touches the ellipse at the ends of its long axis; an arrow marks the long semi-axis. In (b) a grey unit square, its image, an accent parallelogram, and a dashed square of half-side 1.5 that the corner (1.5, 1.25) of the parallelogram touches."}</metadata>
+<!-- figure c3-cond-ellipse from figs/C3/c3-cond-ellipse.py, function ellipse; fig:cond-ellipse -->
+<metadata id="m3-figure">{"name": "c3-cond-ellipse", "source": "figs/C3/c3-cond-ellipse.py", "function": "ellipse", "labels": ["fig:cond-ellipse"], "sha256": "152503b34d31c2cd7310c4c991ce29ca31702b02d53ce0a55ea25fcaf76f1720", "alt": "Two panels. In (a) a grey unit circle, its image under A, a tilted accent ellipse, and a dashed circle of radius sigma 1 = 1.38 that touches the ellipse at the ends of its long axis; an arrow marks the long semi-axis. In (b) a grey unit square, its image, an accent parallelogram, and a dashed square of half-side 1.5 that the corner (1.5, 1.25) of the parallelogram touches."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

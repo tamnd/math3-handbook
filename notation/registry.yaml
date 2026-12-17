@@ -776,6 +776,8 @@ symbols:
         scope: S21
       - meaning: the cardinal of a set A, the least ordinal equinumerous to A
         scope: F3
+      - meaning: the matrix or vector of the moduli of the entries, as |A|, with inequalities between such matrices entry by entry
+        scope: C3
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
     concept: principal-argument
@@ -1376,6 +1378,8 @@ symbols:
         meaning: a norm of a sequence or a function named by its subscript, the p-norm with p and the uniform norm with \infty
       - scope: A2/13-matrix-analysis
         meaning: a norm of a vector of F^n or the operator norm of a matrix named by its subscript, 1, 2 or \infty
+      - scope: C3
+        meaning: a norm named by its subscript, the p-norm of a vector, the operator norm of a matrix, the Frobenius norm with F, a Schatten norm with S_p, a Ky Fan norm with (k) and the dual norm with D
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -3267,6 +3271,13 @@ symbols:
     local:
       - scope: G3
         meaning: the signed curvature of a plane curve at the parameter s
+      - scope: C3
+        meaning: the condition number of a matrix in the norm named by its subscript
+  # C3 Numerical Linear Algebra, Chapter 1
+  - latex: '\operatorname{cond}(.)'
+    meaning: Skeel's condition number of a matrix A, and cond(A, x) the componentwise condition number at x
+    concept: skeel-condition-number
+    volume: C3
   # P2 Statistics, Chapter 2
   - latex: '\mathcal{N}_{.}(.)'
     meaning: the normal distribution N_p(mu, Sigma) on R^p with the mean vector mu and the covariance matrix Sigma

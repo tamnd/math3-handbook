@@ -1,0 +1,12 @@
+key: kahan1966
+type: article
+authors: [William Kahan]
+title: Numerical linear algebra
+journal: Canadian Mathematical Bulletin
+volume: 9
+number: 5
+year: 1966
+pages: 757-801
+doi: 10.4153/CMB-1966-083-2
+open: false
+note: A survey of rounding errors in linear algebra; it proves that the relative distance from a matrix to the nearest singular matrix is the reciprocal of its condition number in every operator norm.

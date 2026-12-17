@@ -1,0 +1,12 @@
+key: beckermann2000
+type: article
+authors: [Bernhard Beckermann]
+title: The condition number of real Vandermonde, Krylov and positive definite Hankel matrices
+journal: Numerische Mathematik
+volume: 85
+number: 4
+year: 2000
+pages: 553-577
+doi: 10.1007/PL00005392
+open: false
+note: Proves that the condition number of a real Vandermonde matrix of order n grows at least exponentially in n, for every choice of the nodes.

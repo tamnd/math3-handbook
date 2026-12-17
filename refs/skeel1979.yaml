@@ -1,0 +1,12 @@
+key: skeel1979
+type: article
+authors: [Robert D. Skeel]
+title: Scaling for numerical stability in Gaussian elimination
+journal: Journal of the ACM
+volume: 26
+number: 3
+year: 1979
+pages: 494-526
+doi: 10.1145/322139.322148
+open: false
+note: Studies Gaussian elimination with componentwise error bounds, and brings in the condition number that measures relative changes of each entry, which does not change when the rows are scaled.

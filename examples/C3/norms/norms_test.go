@@ -167,6 +167,90 @@ func TestHilbertDouble(t *testing.T) {
 	}
 }
 
+func TestHilbertSolve(t *testing.T) {
+	// The Compute exercise: solve H_n x = H_n e by LU in double. The relative residual stays near u, and the
+	// error stays below u·κ∞(H_n) but grows with it; at n = 12 no digit of x is correct.
+	const u = 0x1p-53
+	errs := map[int]float64{}
+	for n := 2; n <= 13; n++ {
+		H := Hilbert(n)
+		e := make([]float64, n)
+		for i := range e {
+			e[i] = 1
+		}
+		b := H.MulVec(e)
+		f, err := mat.Factor(H)
+		if err != nil {
+			t.Fatal(err)
+		}
+		x := f.Solve(b)
+		r := H.MulVec(x)
+		d := make([]float64, n)
+		for i := range d {
+			d[i] = x[i] - 1
+			r[i] = b[i] - r[i]
+		}
+		k, _ := HilbertKappaInf(n).Float64()
+		errs[n] = mat.NormInfVec(d)
+		res := mat.NormInfVec(r) / mat.NormInfVec(b)
+		t.Logf("n = %2d  error %.1e  residual %.1e  u·κ %.1e", n, errs[n], res, u*k)
+		if res > 4*u || errs[n] > u*k {
+			t.Errorf("n = %d: error %.1e, residual %.1e, u·κ %.1e", n, errs[n], res, u*k)
+		}
+	}
+	if errs[8] > 1e-6 || errs[10] < 1e-4 || errs[10] > 1e-3 || errs[12] < 0.1 || errs[13] < 1 {
+		t.Errorf("errors %v", errs)
+	}
+}
+
+func TestExerciseNumbers(t *testing.T) {
+	// A = [2 1; 1 1]: κ1 = κ∞ = 9, κ2 = (7+3√5)/2, cond(A) = 7, dist∞ = 1/3, dist2 = (3-√5)/2.
+	A := mat.FromRows([][]float64{{2, 1}, {1, 1}})
+	X, _ := mat.Inverse(A)
+	k1, kinf := A.Norm1()*X.Norm1(), A.NormInf()*X.NormInf()
+	sv := SingularValues(A)
+	c, _ := Skeel(A)
+	if !close(k1, 9, 1e-14) || !close(kinf, 9, 1e-14) || !close(sv[0]/sv[1], (7+3*math.Sqrt(5))/2, 1e-13) ||
+		!close(c, 7, 1e-14) || !close(1/X.NormInf(), 1.0/3, 1e-14) || !close(sv[1], (3-math.Sqrt(5))/2, 1e-13) {
+		t.Fatalf("κ1 %v κ∞ %v κ2 %v cond %v σ %v", k1, kinf, sv[0]/sv[1], c, sv)
+	}
+	// The nearest singular matrix in the ∞-norm, from the proof of Gastinel and Kahan: [2 4/3; 1 2/3].
+	if d := 2*(2.0/3) - (4.0/3)*1; math.Abs(d) > 1e-15 {
+		t.Fatalf("det %v", d)
+	}
+	// Column scaling: cond(A diag(1, t)) = max(3 + 2t, 3 + 4/t), smallest 3 + 2√2 at t = √2.
+	for _, s := range []float64{0.5, 1, math.Sqrt2, 2, 10} {
+		c, _ := Skeel(mat.Mul(A, mat.Diag([]float64{1, s})))
+		if !close(c, math.Max(3+2*s, 3+4/s), 1e-13) {
+			t.Fatalf("t = %v: cond %v", s, c)
+		}
+	}
+	// B = [1 2; 3 4]: σ = 5.4650, 0.36597; ‖B‖_S1 = √34; κ2(B) = 14.933 and κ2(BᵀB) = κ2(B)² = 222.996.
+	B := mat.FromRows([][]float64{{1, 2}, {3, 4}})
+	sb := SingularValues(B)
+	if !close(sb[0], 5.4650, 1e-4) || !close(sb[1], 0.36597, 1e-4) || !close(Schatten(sb, 1), math.Sqrt(34), 1e-13) ||
+		!close(sb[0]/sb[1], 14.933, 1e-4) || !close(sb[0]*sb[0]/(sb[1]*sb[1]), 222.996, 1e-5) {
+		t.Fatalf("σ(B) = %v", sb)
+	}
+	// Turing's numbers for H₂: N = ‖H₂‖_F‖H₂⁻¹‖_F/2 ≈ 9.667 and M = 2·1·12 = 24, against κ2(H₂) ≈ 19.28.
+	H := Hilbert(2)
+	K := mat.FromRows([][]float64{{4, -6}, {-6, 12}})
+	sh := SingularValues(H)
+	k2 := sh[0] / sh[1]
+	N := H.NormFro() * K.NormFro() / 2
+	M := 2 * H.NormMax() * K.NormMax()
+	if !close(k2, 19.28, 1e-3) || !close(N, 9.667, 1e-3) || M != 24 || N < k2/2 || N > k2 || M > 2*k2 {
+		t.Fatalf("κ2 %v N %v M %v", k2, N, M)
+	}
+	// The residual exercise: A = [1 1; 1 1+δ], b = (2, 2+δ), x̂ = (2, 0): residual δ, error 1, bound κ∞δ/(2+δ) = 2+δ.
+	const d = 1e-6
+	O := mat.FromRows([][]float64{{1, 1}, {1, 1 + d}})
+	r := O.MulVec([]float64{2, 0})
+	if r[0] != 2 || math.Abs((2+d-r[1])-d) > 1e-15 {
+		t.Fatalf("residual %v", r)
+	}
+}
+
 func TestOpening(t *testing.T) {
 	// A = [1 1; 1 1+δ]: κ∞(A) = (2+δ)²/δ, and the right sides (2, 2+δ) and (2, 2+2δ) give (1, 1) and (0, 2).
 	d := big.NewRat(1, 10_000_000_000)
@@ -203,6 +287,13 @@ func TestSkeelAndScaling(t *testing.T) {
 	cB, _ := Skeel(B)
 	if !close(cB, 13, 1e-14) { // |B⁻¹||B| = [5 8; 3 5]
 		t.Fatalf("cond(B) = %v, want 13", cB)
+	}
+	// The matrix of the scaling figure: κ∞ = 4 and cond = 101/29.
+	F := mat.FromRows([][]float64{{4, 1, 0, 1}, {1, 4, 1, 0}, {0, 1, 4, 1}, {1, 0, 2, 5}})
+	cF, _ := Skeel(F)
+	kF, _ := KappaInf(F)
+	if !close(cF, 101.0/29, 1e-13) || !close(kF, 4, 1e-13) {
+		t.Fatalf("cond(F) = %v, κ∞(F) = %v, want 101/29 and 4", cF, kF)
 	}
 	r := rand.New(rand.NewSource(4))
 	A := mat.New(5, 5)

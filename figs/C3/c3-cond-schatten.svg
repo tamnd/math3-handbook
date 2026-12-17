@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.42pt" height="161.92pt" viewBox="0 0 302.42 161.92">
-<!-- figure c3-cond-schatten from figs/C3/c3-cond-schatten.py, function schatten_fig; no label -->
-<metadata id="m3-figure">{"name": "c3-cond-schatten", "source": "figs/C3/c3-cond-schatten.py", "function": "schatten_fig", "labels": [], "sha256": "ff6892f0b3d1ea459f0860e2a33be226ca1cb0d28a57951f7b2cedbee0d83acc", "alt": "A plot of the Schatten norm against 1/p from 0 to 1. The accent curve rises from 3 at 1/p = 0 (the spectral norm) through the square root of 14 at 1/p = 1/2 (the Frobenius norm) to 6 at 1/p = 1 (the nuclear norm). Grey dashed lines at heights 3, 5 and 6 mark the Ky Fan norms for k = 1, 2, 3."}</metadata>
+<!-- figure c3-cond-schatten from figs/C3/c3-cond-schatten.py, function schatten_fig; fig:cond-schatten -->
+<metadata id="m3-figure">{"name": "c3-cond-schatten", "source": "figs/C3/c3-cond-schatten.py", "function": "schatten_fig", "labels": ["fig:cond-schatten"], "sha256": "ff6892f0b3d1ea459f0860e2a33be226ca1cb0d28a57951f7b2cedbee0d83acc", "alt": "A plot of the Schatten norm against 1/p from 0 to 1. The accent curve rises from 3 at 1/p = 0 (the spectral norm) through the square root of 14 at 1/p = 1/2 (the Frobenius norm) to 6 at 1/p = 1 (the nuclear norm). Grey dashed lines at heights 3, 5 and 6 mark the Ky Fan norms for k = 1, 2, 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

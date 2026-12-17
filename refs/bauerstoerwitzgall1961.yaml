@@ -1,0 +1,12 @@
+key: bauerstoerwitzgall1961
+type: article
+authors: [Friedrich L. Bauer, Josef Stoer, Christoph Witzgall]
+title: Absolute and monotonic norms
+journal: Numerische Mathematik
+volume: 3
+number: 1
+year: 1961
+pages: 257-264
+doi: 10.1007/BF01386026
+open: false
+note: Proves that a vector norm depends only on the moduli of the entries if and only if it is monotone, and if and only if every diagonal matrix has the operator norm of its largest diagonal entry.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="171.37pt" viewBox="0 0 377.57 171.37">
-<!-- figure c3-front-chapter-graph from figs/C3/c3-front-chapter-graph.py, function chapter_graph; no label -->
-<metadata id="m3-figure">{"name": "c3-front-chapter-graph", "source": "figs/C3/c3-front-chapter-graph.py", "function": "chapter_graph", "labels": [], "sha256": "f049f2c2714cdfbdc59ade20e1184a87db255b2335535a8b20ae2187ebfcaba2", "alt": "Five rounded boxes, one for each part of the book, with the numbers and titles of its chapters. Part I is a wide band along the bottom, under the other four parts. Above it, Part II is on the left and Part IV on the right, with an arrow from Part II to Part IV. In the top row, Part III is on the left and Part V on the right, with an arrow from Part III to Part V. Arrows go straight up from Part II to Part III and from Part IV to Part V."}</metadata>
+<!-- figure c3-front-chapter-graph from figs/C3/c3-front-chapter-graph.py, function chapter_graph; fig:c3-chapter-graph -->
+<metadata id="m3-figure">{"name": "c3-front-chapter-graph", "source": "figs/C3/c3-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:c3-chapter-graph"], "sha256": "f049f2c2714cdfbdc59ade20e1184a87db255b2335535a8b20ae2187ebfcaba2", "alt": "Five rounded boxes, one for each part of the book, with the numbers and titles of its chapters. Part I is a wide band along the bottom, under the other four parts. Above it, Part II is on the left and Part IV on the right, with an arrow from Part II to Part IV. In the top row, Part III is on the left and Part V on the right, with an arrow from Part III to Part V. Arrows go straight up from Part II to Part III and from Part IV to Part V."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="214.14pt" height="168.64pt" viewBox="0 0 214.14 168.64">
-<!-- figure c3-cond-unit-balls from figs/C3/c3-cond-unit-balls.py, function unit_balls; no label -->
-<metadata id="m3-figure">{"name": "c3-cond-unit-balls", "source": "figs/C3/c3-cond-unit-balls.py", "function": "unit_balls", "labels": [], "sha256": "9ae6dccf07f0b948e8f826dbf912c9e4518567315421636cd9077d3c26b2b5a7", "alt": "Five closed curves around the origin, nested inside each other. The innermost is a diamond with corners at (1, 0), (0, 1), (-1, 0) and (0, -1), the unit ball of the 1-norm. Then come rounder curves for p = 1.5, the circle for p = 2, a rounded square for p = 4, and the outermost square with corners at (1, 1) and so on for the max norm. All five touch at the four points on the axes."}</metadata>
+<!-- figure c3-cond-unit-balls from figs/C3/c3-cond-unit-balls.py, function unit_balls; fig:cond-unit-balls -->
+<metadata id="m3-figure">{"name": "c3-cond-unit-balls", "source": "figs/C3/c3-cond-unit-balls.py", "function": "unit_balls", "labels": ["fig:cond-unit-balls"], "sha256": "9ae6dccf07f0b948e8f826dbf912c9e4518567315421636cd9077d3c26b2b5a7", "alt": "Five closed curves around the origin, nested inside each other. The innermost is a diamond with corners at (1, 0), (0, 1), (-1, 0) and (0, -1), the unit ball of the 1-norm. Then come rounder curves for p = 1.5, the circle for p = 2, a rounded square for p = 4, and the outermost square with corners at (1, 1) and so on for the max norm. All five touch at the four points on the axes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.44pt" height="165.17pt" viewBox="0 0 299.44 165.17">
-<!-- figure c3-cond-vandermonde from figs/C3/c3-cond-vandermonde.py, function vandermonde; no label -->
-<metadata id="m3-figure">{"name": "c3-cond-vandermonde", "source": "figs/C3/c3-cond-vandermonde.py", "function": "vandermonde", "labels": [], "sha256": "7af63b844b30ff074b9d8aec7f398da06c6b80ccec186cd299def55d6955b3ca", "alt": "A plot of the condition number against n from 2 to 20, on a scale of powers of ten, for three sets of points. Equally spaced points in [0, 1] (series 1) grow fastest and pass 1/u at n = 20. Equally spaced points in [-1, 1] (series 2) grow more slowly, and Chebyshev points (series 3) grow slowest."}</metadata>
+<!-- figure c3-cond-vandermonde from figs/C3/c3-cond-vandermonde.py, function vandermonde; fig:cond-vandermonde -->
+<metadata id="m3-figure">{"name": "c3-cond-vandermonde", "source": "figs/C3/c3-cond-vandermonde.py", "function": "vandermonde", "labels": ["fig:cond-vandermonde"], "sha256": "ec733cac5529b71c1ca4678e2dc88a271c767c3a7aa3afc933a0c34871278c63", "alt": "A plot of the condition number against n from 2 to 20, on a scale of powers of ten, for three sets of points. Equally spaced points in [0, 1] (series 1) grow fastest and pass 1/u at n = 20. Equally spaced points in [-1, 1] (series 2) grow more slowly, and Chebyshev points (series 3) grow slowest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

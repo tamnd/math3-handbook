@@ -4,7 +4,8 @@ B is the fixed matrix [4 1 0 1; 1 4 1 0; 0 1 4 1; 1 0 2 5], and A_k = D_k B with
 so that the first row is 10^k times larger. For k = 0 to 10 the program computes kappa_inf(A_k), cond(A_k) and
 kappa_inf of the equilibrated matrix with the Python copies of KappaInf, Skeel and Equilibrate. It checks that
 cond(A_k) and the equilibrated kappa_inf do not change with k (to 10^-9), that they agree with each other
-(thm:cond-bauer-scaling), and that kappa_inf(A_k) grows like 10^k: kappa_inf(A_10) / kappa_inf(A_0) > 10^9."""
+(thm:cond-bauer-scaling) and equal 101/29, and that kappa_inf(A_k) grows like 10^k, from kappa_inf(A_0) = 4 to
+kappa_inf(A_10) = 2.77 10^10."""
 
 import math
 
@@ -23,11 +24,12 @@ for c, e in zip(COND, EQ):
     assert abs(c / COND[0] - 1) < 1e-9 and abs(e / COND[0] - 1) < 1e-9, (c, e)
 assert KAP[-1] / KAP[0] > 1e9 and all(k >= COND[0] * (1 - 1e-12) for k in KAP)
 assert all(b > a for a, b in zip(KAP[1:], KAP[2:]))
+assert KAP[0] == 4 and abs(COND[0] - 101 / 29) < 1e-12 and 2.7e10 < KAP[-1] < 2.8e10, (KAP[0], COND[0], KAP[-1])
 
 ALT = ("A plot on a scale of powers of ten against k from 0 to 10. The condition number kappa infinity of the "
-       "scaled matrix (accent dots) rises on a line of slope 1, from about 2 to about 10^10. Skeel's condition "
-       "number (black line) and kappa infinity of the equilibrated matrix (grey circles) stay on one flat line "
-       "near 2.")
+       "scaled matrix (accent dots) rises from 4 at k = 0 on a line of slope 1 to about 2.8 times 10^10. Skeel's "
+       "condition number (black line) and kappa infinity of the equilibrated matrix (grey circles) stay on one "
+       "flat line at 101/29, about 3.5.")
 
 
 @figure("c3-cond-scaling", size=(WIDE, 2.3), aspect="auto", alt=ALT)

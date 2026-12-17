@@ -1,0 +1,12 @@
+key: gautschi1974
+type: article
+authors: [Walter Gautschi]
+title: Norm estimates for inverses of Vandermonde matrices
+journal: Numerische Mathematik
+volume: 23
+number: 4
+year: 1974
+pages: 337-347
+doi: 10.1007/BF01438260
+open: false
+note: Bounds the norm of the inverse of a Vandermonde matrix from above and from below in terms of the nodes.

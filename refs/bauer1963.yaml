@@ -1,0 +1,12 @@
+key: bauer1963
+type: article
+authors: [Friedrich L. Bauer]
+title: Optimally scaled matrices
+journal: Numerische Mathematik
+volume: 5
+number: 1
+year: 1963
+pages: 73-87
+doi: 10.1007/BF01385880
+open: false
+note: Asks which row and column scalings make the condition number of a matrix smallest, and shows that for row scaling alone the best value is the norm of the product of the moduli of the inverse and of the matrix.
