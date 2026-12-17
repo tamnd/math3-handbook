@@ -1,7 +1,7 @@
 ---
 title: Mã hóa
 source: content/F5-computability/01-register-machines/05-rgm-coding.md
-source_hash: ""
+source_hash: "28877c2e"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,14 @@ và $\pi(\operatorname{next}(m, n)) = \pi(m, n) + 1$. Chẳng hạn $\pi(2, 1) =
 3. $n \leftarrow z - T(d)$, $m \leftarrow d - n$; trả về $(m, n)$
 :::
 
-CODEBLOCK
+```go file=examples/F5/regm/code.go region=unpair
+d := 0
+for T(d+1) <= z {
+    d++
+}
+n = z - T(d)
+return d - n, n
+```
 
 ::: figure fig:rgm-pairing {fig=f5-rgm-pairing width=1.0}
 Bên trái: điểm $(m, n)$ mang số $\pi(m, n) = T(m + n) + n$ của nó. Đường đi đi lên mỗi đường chéo $m + n = d$ từ $(d, 0)$ tới $(0, d)$ rồi nhảy tới $(d + 1, 0)$; điểm thứ $z$ của đường đi là cặp có số $z$. Bên phải: chương trình UnpairFst giữ điểm trong $R_0$ và $R_2$ và đi $z$ bước của đường đi, mỗi bước cho một đơn vị của $R_1$.

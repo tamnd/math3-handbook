@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-computability/01-register-machines/summary.md
-source_hash: ""
+source_hash: "76b3d743"
 translator: agent
 reviewed_by: ""
 ---

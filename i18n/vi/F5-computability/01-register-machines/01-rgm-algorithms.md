@@ -1,7 +1,7 @@
 ---
 title: Thuật toán trước khi có máy
 source: content/F5-computability/01-register-machines/01-rgm-algorithms.md
-source_hash: ""
+source_hash: "bd567b8b"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Tập quyết định được
 source: content/F5-computability/01-register-machines/06-rgm-decidable.md
-source_hash: ""
+source_hash: "6b5ee9e3"
 translator: agent
 reviewed_by: ""
 ---

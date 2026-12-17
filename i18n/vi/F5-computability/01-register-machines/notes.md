@@ -1,14 +1,14 @@
 ---
 title: Ghi chú
 source: content/F5-computability/01-register-machines/notes.md
-source_hash: ""
+source_hash: "b9952162"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Hilbert và Ackermann đặt ra bài toán quyết định trong cuốn sách về logic năm 1928 của họ [@hilbert1928], và gọi nó là bài toán chính của logic toán. Một câu trả lời có chỉ cần một thuật toán. Câu trả lời không cần một định nghĩa của mọi thuật toán. Năm 1936, Church, với phép tính λ và các hàm đệ quy, và Turing, với các máy của ông, đưa ra hai định nghĩa như vậy và chứng minh rằng không thuật toán nào quyết định được tính hằng đúng logic [@church1936; @turing1937]. Các Chương 2 đến 5 quay lại với các mô hình của họ.
+Hilbert và Ackermann đặt ra bài toán quyết định trong cuốn sách về logic năm 1928 của họ [@hilbert1928], và gọi nó là bài toán chính của logic toán. Một câu trả lời “có” chỉ cần một thuật toán. Câu trả lời “không” cần một định nghĩa của mọi thuật toán. Năm 1936, Church, với phép tính λ và các hàm đệ quy, và Turing, với các máy của ông, đưa ra hai định nghĩa như vậy và chứng minh rằng không thuật toán nào quyết định được tính hằng đúng logic [@church1936; @turing1937]. Các Chương 2 đến 5 quay lại với các mô hình của họ.
 
 Máy thanh ghi xuất hiện muộn hơn, như một mô hình gần hơn với các máy tính của thập niên 1950, những máy có vài thanh ghi và các bước nhảy có điều kiện. Melzak, Minsky và Lambek mô tả các máy như vậy một cách độc lập vào khoảng năm 1961. Minsky dùng chúng trong công trình về các hệ tag của Post, và chứng minh rằng một máy có hai bộ đếm có thể mô phỏng mọi máy Turing [@minsky1961]. Cuốn sách của ông [@minsky1967] làm cho “máy chương trình” với các lệnh cộng và trừ một được biết đến rộng rãi. “Bàn tính vô hạn” của Lambek có các vị trí với các bộ đếm và một sơ đồ cho mỗi chương trình [@lambek1961]. Shepherdson và Sturgis viết bản trình bày có hệ thống [@shepherdson1963]: họ định nghĩa máy thanh ghi không giới hạn, rút gọn các lệnh của nó về một tập nhỏ, và chứng minh rằng nó tính đúng các hàm đệ quy bộ phận.
 

@@ -1,0 +1,9 @@
+title: "Thuật toán là gì: máy thanh ghi"
+budget: 31
+concepts: [algorithm, register-machine, register-program, machine-configuration, computation-trace, partial-function, computable-function, decidable-set]
+figures: [f5-rgm-opening, f5-rgm-instructions, f5-rgm-never-halts, f5-rgm-flowchart, f5-rgm-division, f5-rgm-macro, f5-rgm-pairing, f5-rgm-prime-powers, f5-rgm-counting]
+sources: [hilbert1928, heath1908, church1936, turing1937, lambek1961, minsky1961, minsky1967, shepherdson1963, cutland1980, knuth1968, mathlib2026]
+source: content/F5-computability/01-register-machines/chapter.yaml
+source_hash: "203608b4"
+translator: agent
+reviewed_by: ""

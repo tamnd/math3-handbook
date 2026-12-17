@@ -1,7 +1,7 @@
 ---
 title: Nhiều hàm hơn chương trình
 source: content/F5-computability/01-register-machines/07-rgm-counting.md
-source_hash: ""
+source_hash: "fab09b7c"
 translator: agent
 reviewed_by: ""
 ---
