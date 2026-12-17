@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="263.5pt" height="182.57pt" viewBox="0 0 263.5 182.57">
-<!-- figure g3-geo-gauss-lemma from figs/G3/g3-geo-gauss-lemma.py, function gauss_lemma; no label -->
-<metadata id="m3-figure">{"name": "g3-geo-gauss-lemma", "source": "figs/G3/g3-geo-gauss-lemma.py", "function": "gauss_lemma", "labels": [], "sha256": "045c05d2f27ee7fa1a27116f779709ec7c947dc46ff97106c3cef980d9fa3018", "alt": "A saddle-shaped surface with a point at its centre. Sixteen curves run out from the point, and three closed curves around it cross them; the closed curves rise and fall with the saddle, and every crossing is at a right angle."}</metadata>
+<!-- figure g3-geo-gauss-lemma from figs/G3/g3-geo-gauss-lemma.py, function gauss_lemma; fig:geo-gauss-lemma -->
+<metadata id="m3-figure">{"name": "g3-geo-gauss-lemma", "source": "figs/G3/g3-geo-gauss-lemma.py", "function": "gauss_lemma", "labels": ["fig:geo-gauss-lemma"], "sha256": "045c05d2f27ee7fa1a27116f779709ec7c947dc46ff97106c3cef980d9fa3018", "alt": "A saddle-shaped surface with a point at its centre. Sixteen curves run out from the point, and three closed curves around it cross them; the closed curves rise and fall with the saddle, and every crossing is at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

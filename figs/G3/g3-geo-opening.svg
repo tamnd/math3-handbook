@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="238.3pt" height="182.57pt" viewBox="0 0 238.3 182.57">
-<!-- figure g3-geo-opening from figs/G3/g3-geo-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "g3-geo-opening", "source": "figs/G3/g3-geo-opening.py", "function": "opening", "labels": [], "sha256": "a5a1fc46273f7a36496e8664757c39f5ddcd32cec33dddd5f8a39bd43b4b332e", "alt": "A doughnut-shaped surface seen from above at an angle. From one point on its upper outer side, twelve curves of equal length run out in all directions; some wind over the top, some go round the outside, and some dive through the hole."}</metadata>
+<!-- figure g3-geo-opening from figs/G3/g3-geo-opening.py, function opening; fig:geo-opening -->
+<metadata id="m3-figure">{"name": "g3-geo-opening", "source": "figs/G3/g3-geo-opening.py", "function": "opening", "labels": ["fig:geo-opening"], "sha256": "a5a1fc46273f7a36496e8664757c39f5ddcd32cec33dddd5f8a39bd43b4b332e", "alt": "A doughnut-shaped surface seen from above at an angle. From one point on its upper outer side, twelve curves of equal length run out in all directions; some wind over the top, some go round the outside, and some dive through the hole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

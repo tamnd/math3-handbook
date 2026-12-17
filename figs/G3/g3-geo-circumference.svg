@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="275.77pt" height="149.66pt" viewBox="0 0 275.77 149.66">
-<!-- figure g3-geo-circumference from figs/G3/g3-geo-circumference.py, function circumference; no label -->
-<metadata id="m3-figure">{"name": "g3-geo-circumference", "source": "figs/G3/g3-geo-circumference.py", "function": "circumference", "labels": [], "sha256": "7a75dd92e06b1144d7fda8b9191b44c9d0f401bfeb756816379628058f096418", "alt": "A graph of three curves against the radius r, all starting at height 1. One stays level at 1, one rises faster and faster, and one falls toward 0. Dashed parabolas follow the rising and the falling curves near r = 0 and then leave them."}</metadata>
+<!-- figure g3-geo-circumference from figs/G3/g3-geo-circumference.py, function circumference; fig:geo-circumference -->
+<metadata id="m3-figure">{"name": "g3-geo-circumference", "source": "figs/G3/g3-geo-circumference.py", "function": "circumference", "labels": ["fig:geo-circumference"], "sha256": "7a75dd92e06b1144d7fda8b9191b44c9d0f401bfeb756816379628058f096418", "alt": "A graph of three curves against the radius r, all starting at height 1. One stays level at 1, one rises faster and faster, and one falls toward 0. Dashed parabolas follow the rising and the falling curves near r = 0 and then leave them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

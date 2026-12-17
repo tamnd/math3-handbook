@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.36pt" height="183.39pt" viewBox="0 0 354.36 183.39">
-<!-- figure g3-geo-transport-latitude from figs/G3/g3-geo-transport-latitude.py, function transport_latitude; no label -->
-<metadata id="m3-figure">{"name": "g3-geo-transport-latitude", "source": "figs/G3/g3-geo-transport-latitude.py", "function": "transport_latitude", "labels": [], "sha256": "4a34fed820d607addb96dcb27f357bcb83be8ea8dbc6d19b67cb8d97d02d334b", "alt": "Two panels. Left: a ball with a circle of latitude in its northern half and a cone resting on the ball along that circle. Short arrows tangent to the ball sit at twelve points of the circle; they turn slowly as one goes round, so the last arrow does not match the first. Right: the cone cut open and flattened into a fan shape; on its arc the same arrows all point the same way."}</metadata>
+<!-- figure g3-geo-transport-latitude from figs/G3/g3-geo-transport-latitude.py, function transport_latitude; fig:geo-transport-latitude -->
+<metadata id="m3-figure">{"name": "g3-geo-transport-latitude", "source": "figs/G3/g3-geo-transport-latitude.py", "function": "transport_latitude", "labels": ["fig:geo-transport-latitude"], "sha256": "4a34fed820d607addb96dcb27f357bcb83be8ea8dbc6d19b67cb8d97d02d334b", "alt": "Two panels. Left: a ball with a circle of latitude in its northern half and a cone resting on the ball along that circle. Short arrows tangent to the ball sit at twelve points of the circle; they turn slowly as one goes round, so the last arrow does not match the first. Right: the cone cut open and flattened into a fan shape; on its arc the same arrows all point the same way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.88pt" height="162.03pt" viewBox="0 0 360.88 162.03">
-<!-- figure g3-geo-shooting from figs/G3/g3-geo-shooting.py, function shooting; no label -->
-<metadata id="m3-figure">{"name": "g3-geo-shooting", "source": "figs/G3/g3-geo-shooting.py", "function": "shooting", "labels": [], "sha256": "2ebf79a8b5298c1b8e1fd3adc8196b8fc8812435a885fa1b49bbe098eb2c7b3b", "alt": "Two panels. Left: a doughnut-shaped surface with two marked points and several grey curves that start at the first point and miss the second; one coloured curve runs from the first point to the second. Right: a graph of the miss against the step number, falling slowly at first and then very fast, from about 1 to below one part in a million million."}</metadata>
+<!-- figure g3-geo-shooting from figs/G3/g3-geo-shooting.py, function shooting; fig:geo-shooting -->
+<metadata id="m3-figure">{"name": "g3-geo-shooting", "source": "figs/G3/g3-geo-shooting.py", "function": "shooting", "labels": ["fig:geo-shooting"], "sha256": "2ebf79a8b5298c1b8e1fd3adc8196b8fc8812435a885fa1b49bbe098eb2c7b3b", "alt": "Two panels. Left: a doughnut-shaped surface with two marked points and several grey curves that start at the first point and miss the second; one coloured curve runs from the first point to the second. Right: a graph of the miss against the step number, falling slowly at first and then very fast, from about 1 to below one part in a million million."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
