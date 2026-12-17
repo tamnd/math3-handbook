@@ -5320,3 +5320,165 @@
   home: N4/12-poincare-bendixson/06-pbt-poincare-map
   prerequisites: [transversal-segment, periodic-orbit, floquet-multiplier]
   mathlib: none
+- id: discrete-dynamical-system
+  term:
+    en: discrete dynamical system
+    vi: hệ động lực rời rạc
+  forms:
+    en: [discrete dynamical systems]
+  home: N10/01-orbits/01-orb-systems
+  prerequisites: [function-iterate, metric-space]
+  mathlib: none
+- id: circle-rotation
+  term:
+    en: rotation of the circle
+    vi: phép quay đường tròn
+  forms:
+    en: [rotations of the circle, circle rotation, circle rotations]
+  home: N10/01-orbits/01-orb-systems
+  prerequisites: [discrete-dynamical-system]
+  mathlib: AddCircle
+- id: doubling-map
+  term:
+    en: doubling map
+    vi: ánh xạ nhân đôi
+  forms:
+    en: [doubling maps]
+  home: N10/01-orbits/01-orb-systems
+  prerequisites: [discrete-dynamical-system]
+  mathlib: none
+- id: tent-map
+  term:
+    en: tent map
+    vi: ánh xạ lều
+  forms:
+    en: [tent maps]
+  home: N10/01-orbits/01-orb-systems
+  prerequisites: [discrete-dynamical-system]
+  mathlib: none
+- id: time-t-map
+  term:
+    en: time-one map
+    vi: ánh xạ thời gian một
+  forms:
+    en: [time-one maps, time-t map]
+  home: N10/01-orbits/01-orb-systems
+  prerequisites: [ode-flow, discrete-dynamical-system]
+  mathlib: none
+- id: forward-orbit
+  term:
+    en: forward orbit
+    vi: quỹ đạo thuận
+  forms:
+    en: [forward orbits]
+  home: N10/01-orbits/02-orb-orbits
+  prerequisites: [discrete-dynamical-system]
+  mathlib: none
+- id: backward-orbit
+  term:
+    en: backward orbit
+    vi: quỹ đạo ngược
+  forms:
+    en: [backward orbits]
+  home: N10/01-orbits/02-orb-orbits
+  prerequisites: [forward-orbit, homeomorphism]
+  mathlib: none
+- id: periodic-point
+  term:
+    en: periodic point
+    vi: điểm tuần hoàn
+  forms:
+    en: [periodic points]
+  home: N10/01-orbits/03-orb-periodic
+  prerequisites: [forward-orbit, fixed-point-of-function]
+  mathlib: Function.IsPeriodicPt
+- id: prime-period
+  term:
+    en: prime period
+    vi: chu kỳ nguyên tố
+  forms:
+    en: [prime periods]
+  home: N10/01-orbits/03-orb-periodic
+  prerequisites: [periodic-point]
+  mathlib: Function.minimalPeriod
+- id: eventually-periodic-point
+  term:
+    en: eventually periodic point
+    vi: điểm cuối cùng tuần hoàn
+  forms:
+    en: [eventually periodic points]
+  home: N10/01-orbits/03-orb-periodic
+  prerequisites: [periodic-point]
+  mathlib: none
+- id: cobweb-diagram
+  term:
+    en: cobweb diagram
+    vi: biểu đồ mạng nhện
+  forms:
+    en: [cobweb diagrams]
+  home: N10/01-orbits/04-orb-cobweb
+  prerequisites: [forward-orbit]
+  mathlib: none
+- id: attracting-fixed-point
+  term:
+    en: attracting fixed point
+    vi: điểm bất động hút
+  forms:
+    en: [attracting fixed points, attracting periodic point, attracting periodic points]
+  home: N10/01-orbits/04-orb-cobweb
+  prerequisites: [fixed-point-of-function, periodic-point]
+  mathlib: none
+- id: repelling-fixed-point
+  term:
+    en: repelling fixed point
+    vi: điểm bất động đẩy
+  forms:
+    en: [repelling fixed points, repelling periodic point, repelling periodic points]
+  home: N10/01-orbits/04-orb-cobweb
+  prerequisites: [fixed-point-of-function, periodic-point]
+  mathlib: none
+- id: neutral-fixed-point
+  term:
+    en: neutral fixed point
+    vi: điểm bất động trung hòa
+  forms:
+    en: [neutral fixed points, neutral periodic point]
+  home: N10/01-orbits/04-orb-cobweb
+  prerequisites: [attracting-fixed-point, repelling-fixed-point]
+  mathlib: none
+- id: conjugacy-of-maps
+  term:
+    en: conjugacy of maps
+    vi: liên hợp của ánh xạ
+  forms:
+    en: [conjugate maps, conjugacies of maps]
+  home: N10/01-orbits/05-orb-conjugacy
+  prerequisites: [discrete-dynamical-system, homeomorphism]
+  mathlib: Function.Semiconj
+- id: semiconjugacy
+  term:
+    en: semiconjugacy
+    vi: nửa liên hợp
+  forms:
+    en: [semiconjugacies, semiconjugate]
+  home: N10/01-orbits/05-orb-conjugacy
+  prerequisites: [conjugacy-of-maps]
+  mathlib: Function.Semiconj
+- id: circle-map-lift
+  term:
+    en: lift of a circle map
+    vi: phép nâng của ánh xạ đường tròn
+  forms:
+    en: [lifts of circle maps, lift of the circle map]
+  home: N10/01-orbits/06-orb-circle
+  prerequisites: [circle-rotation, continuous-function]
+  mathlib: CircleDeg1Lift
+- id: degree-of-circle-map
+  term:
+    en: degree of a circle map
+    vi: bậc của ánh xạ đường tròn
+  forms:
+    en: [degree of the circle map, degrees of circle maps]
+  home: N10/01-orbits/06-orb-circle
+  prerequisites: [circle-map-lift]
+  mathlib: none

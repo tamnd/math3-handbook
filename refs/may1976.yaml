@@ -1,0 +1,11 @@
+key: may1976
+type: article
+authors: [Robert M. May]
+title: Simple mathematical models with very complicated dynamics
+journal: Nature
+volume: 261
+year: 1976
+pages: 459-467
+doi: 10.1038/261459a0
+open: false
+note: A review for biologists of the difference equation x_{t+1} = a x_t (1 - x_t) as a model of a population with separate generations. It follows the fixed point, the cycles of period 2^n and the chaotic regime as the growth rate rises, and asks that the equation be taught early.
