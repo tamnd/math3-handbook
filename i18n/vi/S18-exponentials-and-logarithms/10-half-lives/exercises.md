@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/S18-exponentials-and-logarithms/10-half-lives/exercises.md
-source_hash: "fd4325ba"
+source_hash: "394d6fca"
 translator: agent
 reviewed_by: ""
 ---

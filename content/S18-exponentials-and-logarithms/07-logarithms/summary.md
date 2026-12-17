@@ -9,7 +9,7 @@ title: Summary
 5. The natural logarithm is $\ln y = \log_e y$. Since $b^h = e^{h \ln b}$, the slope of $y = b^x$ at $(0, 1)$ is $\ln b$: about $0.693$ for the base 2.
 6. The logarithmic function $x \mapsto \log_b x$ is the inverse of $x \mapsto b^x$. Its domain is all $x > 0$, and its range is all real numbers. Its graph is the mirror image of the graph of $b^x$ in the line $y = x$, and it passes through $(1, 0)$ and $(b, 1)$.
 7. For $b > 1$ the logarithm is increasing, falls without bound near the vertical asymptote $x = 0$, and rises without bound, but slowly. Since $\log_{1/b} x = -\log_b x$, a base between 0 and 1 gives a decreasing logarithm.
-8. Comparisons of whole powers catch a logarithm between fractions: $3^2 > 2^3$ and $3^5 < 2^8$ give $\frac{3}{2} < \log_2 3 < \frac{8}{5}$.
+8. Comparisons of integer powers catch a logarithm between fractions: $3^2 > 2^3$ and $3^5 < 2^8$ give $\frac{3}{2} < \log_2 3 < \frac{8}{5}$.
 9. The number $\log_2 3$ is not a fraction, since $2^p = 3^q$ would make an even number equal to an odd one. So no chain of musical fifths closes to a whole number of octaves.
 
 ## Symbols

@@ -24,7 +24,7 @@ Một chứng minh thứ hai đi theo cách của @sec:logl-product. Đặt $m =
 ::: example ex:logl-quotient (Một thương)
 Tính $\log_2 96 - \log_2 3$ mà không dùng máy tính.
 
-Theo quy tắc thương, $\log_2 96 - \log_2 3 = \log_2 \frac{96}{3} = \log_2 32 = 5$. Cả $\log_2 96$ lẫn $\log_2 3$ đều không phải là số nguyên, nhưng hiệu của chúng thì là số nguyên.
+Theo quy tắc thương, $\log_2 96 - \log_2 3 = \log_2 \frac{96}{3} = \log_2 32 = 5$. Cả $\log_2 96$ lẫn $\log_2 3$ đều không phải là số tự nhiên, nhưng hiệu của chúng thì là số tự nhiên.
 :::
 
 ## Quy tắc lũy thừa
@@ -42,7 +42,7 @@ $$ x^r = \left(b^m\right)^r = b^{rm}. $$
 Vậy $rm$ là số mũ cho ra $x^r$ từ cơ số $b$, và $\log_b \left(x^r\right) = rm = r \log_b x$.
 :::
 
-Với số nguyên $r = k$, quy tắc lũy thừa là quy tắc tích với $k$ thừa số bằng nhau: $\log_b x^k = \log_b x + \dots + \log_b x = k \log_b x$. Nhưng định lý đúng với mọi số thực $r$. Với $r = \frac12$ nó cho lôgarit của một căn bậc hai, và với $r = -1$ nó lại cho @prop:logl-reciprocal.
+Với số tự nhiên $r = k$, quy tắc lũy thừa là quy tắc tích với $k$ thừa số bằng nhau: $\log_b x^k = \log_b x + \dots + \log_b x = k \log_b x$. Nhưng định lý đúng với mọi số thực $r$. Với $r = \frac12$ nó cho lôgarit của một căn bậc hai, và với $r = -1$ nó lại cho @prop:logl-reciprocal.
 
 ::: example ex:logl-root (Căn và lũy thừa)
 Tính $\log_3 \sqrt{27}$ và $\log 0.001^5$.
@@ -96,7 +96,7 @@ Theo quy tắc lũy thừa, $\log 2^{100} = 100 \log 2 \approx 30.103$. Vậy $2
 
 Trong Chương 1 bàn cờ chứa $2^{64} - 1$ hạt gạo. Cùng cách đó cho $\log 2^{64} = 64 \log 2 \approx 19.27$, nên $2^{64} \approx 1.8 \cdot 10^{19}$, một số có 20 chữ số.
 
-Tổng quát, một số nguyên $N \ge 1$ có $k$ chữ số khi $10^{k-1} \le N < 10^k$, tức là khi $k - 1 \le \log N < k$. Số chữ số bằng phần nguyên của $\log N$, cộng thêm 1. Với các lũy thừa $N = 2^n$, phần nguyên này đi theo đường thẳng $y = n \log 2$, như @fig:logl-digits cho thấy.
+Tổng quát, một số tự nhiên $N \ge 1$ có $k$ chữ số khi $10^{k-1} \le N < 10^k$, tức là khi $k - 1 \le \log N < k$. Số chữ số bằng phần nguyên của $\log N$, cộng thêm 1. Với các lũy thừa $N = 2^n$, phần nguyên này đi theo đường thẳng $y = n \log 2$, như @fig:logl-digits cho thấy.
 
 ::: figure fig:logl-digits {fig=s18-logl-digits width=0.75}
 Số chữ số của $2^n$ với $n = 1, \dots, 40$ (các chấm). Các chấm leo lên một cái cầu thang, mỗi bậc ứng với 3 hoặc 4 giá trị của $n$, và chúng nằm giữa các đường thẳng $y = n \log 2$ và $y = n \log 2 + 1$.

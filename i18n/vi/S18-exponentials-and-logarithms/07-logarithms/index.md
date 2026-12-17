@@ -15,7 +15,7 @@ Lũy thừa nào của 2 bằng 10? Đường cong $y = 2^x$ cắt đường th�
 Các chương trước đã trả lời câu hỏi “$2^x$ bằng bao nhiêu?” với một số mũ $x$ cho trước. Chương này hỏi theo chiều ngược lại: với một kết quả cho trước, số mũ nào cho ra nó? Câu trả lời có một cái tên, lôgarit, và một ký hiệu, $\log_2 10$. Ta chứng minh rằng câu trả lời tồn tại và là duy nhất. Rồi ta làm quen với hai loại lôgarit có trên mọi máy tính bỏ túi, vẽ đồ thị của các lôgarit, và ước lượng lôgarit mà không cần máy tính.
 
 ::: note {for=teachers}
-Mục 1 nhắc lại từ Chương 4 rằng $b^x = y$ có đúng một nghiệm khi $y > 0$. Mục này tìm các chữ số thập phân của nghiệm bằng một phép dò, và biến mỗi bước dò thành một phép so sánh các số nguyên. Mục 2 định nghĩa $\log_b y$ như một số mũ. Hãy nhấn mạnh câu “lôgarit là một số mũ”: nó làm mọi quy tắc về sau trở nên dễ. Mục 3 giới thiệu lôgarit thập phân và lôgarit tự nhiên, và chứng minh quy tắc đếm số chữ số. Mục 4 xem lôgarit như một hàm ngược, như trong S17, Chương 6. Mục 5 ước lượng lôgarit bằng tay và chứng minh rằng $\log_2 3$ là số vô tỉ. Các quy tắc lôgarit đến ở Chương 8, nên chương này cố ý tránh chúng.
+Mục 1 nhắc lại từ Chương 4 rằng $b^x = y$ có đúng một nghiệm khi $y > 0$. Mục này tìm các chữ số thập phân của nghiệm bằng một phép dò, và biến mỗi bước dò thành một phép so sánh các số tự nhiên. Mục 2 định nghĩa $\log_b y$ như một số mũ. Hãy nhấn mạnh câu “lôgarit là một số mũ”: nó làm mọi quy tắc về sau trở nên dễ. Mục 3 giới thiệu lôgarit thập phân và lôgarit tự nhiên, và chứng minh quy tắc đếm số chữ số. Mục 4 xem lôgarit như một hàm ngược, như trong S17, Chương 6. Mục 5 ước lượng lôgarit bằng tay và chứng minh rằng $\log_2 3$ là số vô tỉ. Các quy tắc lôgarit đến ở Chương 8, nên chương này cố ý tránh chúng.
 :::
 
 ## Mục tiêu

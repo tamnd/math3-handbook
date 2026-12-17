@@ -77,6 +77,6 @@ Cũng cần cẩn thận như vậy khi ta gộp các lôgarit. Với $x > 3$, $
 ::: check chk:logl-pitfalls
 1. $\log 2 + \log 3 = \log 5$ có đúng không? Hãy cho vế phải đúng.
 2. Tính $(\log 0.01)^2$ và $\log(0.01^2)$.
-3. Tính $\frac{\log 81}{\log 3}$ và $\log \frac{81}{3}$ đến ba chữ số thập phân. Số nào là số nguyên, và vì sao?
+3. Tính $\frac{\log 81}{\log 3}$ và $\log \frac{81}{3}$ đến ba chữ số thập phân. Số nào là số tự nhiên, và vì sao?
 4. Với những $x$ nào thì $\log(x^2) = 2 \log x$ đúng?
 :::

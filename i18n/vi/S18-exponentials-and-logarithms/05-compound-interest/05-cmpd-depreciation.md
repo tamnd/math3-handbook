@@ -60,7 +60,7 @@ Hãy quay lại @fig:cmpd-often. Lấy những số đơn giản nhất: 1 với
 |---|---|---|---|---|---|---|
 | $\left(1 + \frac1n\right)^n$ | 2 | 2,25 | 2,4414 | 2,6130 | 2,7146 | 2,7169 |
 
-Theo @prop:cmpd-split các số này tăng khi $n$ được nhân với một số nguyên. Chúng có tăng mãi không, để một ngân hàng cộng lãi mỗi giây sẽ trả bất kỳ số tiền nào bạn muốn? Hay chúng dừng lại dưới một mức trần nào đó? @fig:cmpd-question cho thấy các giá trị đầu tiên. Jacob Bernoulli đã đặt câu hỏi này năm 1683 [@maor1994], và Chương 6 trả lời nó.
+Theo @prop:cmpd-split các số này tăng khi $n$ được nhân với một số tự nhiên. Chúng có tăng mãi không, để một ngân hàng cộng lãi mỗi giây sẽ trả bất kỳ số tiền nào bạn muốn? Hay chúng dừng lại dưới một mức trần nào đó? @fig:cmpd-question cho thấy các giá trị đầu tiên. Jacob Bernoulli đã đặt câu hỏi này năm 1683 [@maor1994], và Chương 6 trả lời nó.
 
 ::: figure fig:cmpd-question {fig=s18-cmpd-question width=0.85}
 Các điểm $\left(n, \left(1 + \frac1n\right)^n\right)$ với $n = 1, 2, \dots, 40$. Chúng bắt đầu ở 2 và 2,25, tăng ngày càng chậm, và luôn ở dưới 2,72.

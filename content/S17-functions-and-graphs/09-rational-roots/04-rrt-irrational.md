@@ -38,7 +38,7 @@ So to decide whether $\sqrt[m]{n}$ is rational, we only check whether $n$ is the
 (d) The square roots $\sqrt{2}, \sqrt{3}, \ldots, \sqrt{17}$ are irrational, except $\sqrt{4} = 2$, $\sqrt{9} = 3$ and $\sqrt{16} = 4$. There are only three squares from 2 to 17.
 :::
 
-@fig:rrt-roots shows the idea with graphs. A parabola $y = x^2 - n$ crosses the $x$-axis at whole numbers only when $n$ is a square. The graph of $x^3 - 2$ crosses the axis once, between the candidates 1 and 2.
+@fig:rrt-roots shows the idea with graphs. A parabola $y = x^2 - n$ crosses the $x$-axis at integers only when $n$ is a square. The graph of $x^3 - 2$ crosses the axis once, between the candidates 1 and 2.
 
 ::: figure fig:rrt-roots {fig=s17-rrt-roots width=1}
 (a) The parabolas $y = x^2 - n$ for $n = 2, 3, 4, 5$. Only the parabola for $n = 4$ crosses the $x$-axis at integers, at $\pm 2$. (b) The graph of $y = x^3 - 2$, with the values at the candidates $\pm 1$ and $\pm 2$. None is 0, and the only real root $\sqrt[3]{2}$ is irrational.

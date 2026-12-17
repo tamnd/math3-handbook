@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-$2^{\sqrt{2}}$ bằng bao nhiêu? Lũy thừa $2^3$ là $2 \cdot 2 \cdot 2$. Lũy thừa $2^{1/2}$ là số có bình phương bằng 2, và $2^{3/2}$ là lập phương của nó. Nhưng $\sqrt{2}$ không phải là một số nguyên và cũng không phải là một phân số, nên không nghĩa nào trong số này dùng được. Ta không thể nhân 2 với chính nó “$\sqrt{2}$ lần”.
+$2^{\sqrt{2}}$ bằng bao nhiêu? Lũy thừa $2^3$ là $2 \cdot 2 \cdot 2$. Lũy thừa $2^{1/2}$ là số có bình phương bằng 2, và $2^{3/2}$ là lập phương của nó. Nhưng $\sqrt{2}$ không phải là một số tự nhiên và cũng không phải là một phân số, nên không nghĩa nào trong số này dùng được. Ta không thể nhân 2 với chính nó “$\sqrt{2}$ lần”.
 
 Dù vậy, câu hỏi này có một câu trả lời tốt. @fig:rexp-opening cho thấy các điểm $(r, 2^r)$ với nhiều phân số $r$. Chúng có vẻ nằm trên một đường cong trơn, với một lỗ hổng phía trên mỗi số vô tỉ như $\sqrt{2}$. Trong chương này ta lấp các lỗ hổng đó. Ta kẹp $2^{\sqrt{2}}$ giữa các lũy thừa có số mũ là phân số, ngày càng sát hơn, và ta chứng minh rằng có đúng một số bị kẹp lại. Sau đó, $b^x$ có nghĩa với mọi cơ số $b > 0$ và mọi số thực $x$, và các quy tắc tính lũy thừa vẫn đúng.
 

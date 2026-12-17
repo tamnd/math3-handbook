@@ -7,14 +7,14 @@ Before calculators, people found logarithms by comparing powers. The method is s
 ## Catching a logarithm between two fractions
 
 ::: proposition prop:logd-estimate (A logarithm and a fraction)
-Let $b > 1$ and $y > 0$, and let $p$ and $q$ be whole numbers with $q \ge 1$. Then $\frac{p}{q} < \log_b y$ if and only if $b^p < y^q$. The same holds with $>$ or $=$ in place of $<$.
+Let $b > 1$ and $y > 0$, and let $p$ and $q$ be integers with $q \ge 1$. Then $\frac{p}{q} < \log_b y$ if and only if $b^p < y^q$. The same holds with $>$ or $=$ in place of $<$.
 :::
 
 ::: proof
 The logarithmic function with the base $b > 1$ is increasing (@thm:logd-inverse), and so is $x \mapsto b^x$. So $\frac{p}{q} < \log_b y$ if and only if $b^{p/q} < b^{\log_b y} = y$. By @prop:logd-compare, this holds if and only if $b^p < y^q$. The same steps work for $>$ and $=$.
 :::
 
-So each comparison of two whole powers gives a bound for a logarithm. We need only multiplication.
+So each comparison of two integer powers gives a bound for a logarithm. We need only multiplication.
 
 ::: example ex:logd-log2-3
 Catch $\log_2 3$ between two fractions.

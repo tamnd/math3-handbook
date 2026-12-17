@@ -79,6 +79,6 @@ Vậy $\log_2 \frac{1}{8} = -3$ và $\log 0.01 = -2$. Một số nằm giữa 0 
 ::: check chk:logl-product
 1. Kiểm tra quy tắc tích với $\log_2 (16 \cdot 32)$.
 2. Cho $\log 2 \approx 0.3010$ và $\log 3 \approx 0.4771$, hãy tìm $\log 12$ và $\log 0.5$.
-3. Viết $\log_5 4 + \log_5 6.25$ thành một số nguyên.
+3. Viết $\log_5 4 + \log_5 6.25$ thành một số tự nhiên.
 4. Trên cái thước của @fig:logl-ruler, vạch 4 cách vạch 1 bao xa? Vì sao nó xa gấp đôi vạch 2?
 :::

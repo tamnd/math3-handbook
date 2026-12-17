@@ -78,7 +78,7 @@ $25 < 27 = 3^3$, nên $\log_3 25 < 3$, và $10 > 8 = 2^3$, nên $\log_2 10 > 3$.
 :::
 
 ::: solution exr:logd-irrational-log2
-Vì $1 < 2 < 10$, $0 < \log 2 < 1$. Giả sử $\log 2 = \frac{p}{q}$ với $p, q \ge 1$ là các số nguyên. Theo @prop:logd-estimate, $10^p = 2^q$. Số 5 chia hết $10^p$. Nó không chia hết $2^q$, vì ước nguyên tố duy nhất của nó là 2. Điều này không thể xảy ra.
+Vì $1 < 2 < 10$, $0 < \log 2 < 1$. Giả sử $\log 2 = \frac{p}{q}$ với $p, q \ge 1$ là các số tự nhiên. Theo @prop:logd-estimate, $10^p = 2^q$. Số 5 chia hết $10^p$. Nó không chia hết $2^q$, vì ước nguyên tố duy nhất của nó là 2. Điều này không thể xảy ra.
 :::
 
 ::: solution exr:logd-irrational-more

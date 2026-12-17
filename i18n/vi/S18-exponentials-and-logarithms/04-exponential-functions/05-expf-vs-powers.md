@@ -18,7 +18,7 @@ Hình mở đầu cho thấy $y = 2^x$ và $y = x^2$ cắt nhau ba lần. Giữa
 Bảng gợi ý rằng $2^n > n^2$ kể từ $n = 5$. Một bảng không thể kiểm tra mọi $n$, nhưng một cái thang thì có thể, như trong chứng minh bất đẳng thức Bernoulli.
 
 ::: proposition prop:expf-square (Nhân đôi thắng bình phương)
-Với mọi số nguyên $n \ge 5$, $2^n > n^2$.
+Với mọi số tự nhiên $n \ge 5$, $2^n > n^2$.
 :::
 
 ::: proof
@@ -31,14 +31,14 @@ vì $n^2 \ge 5n$ với $n \ge 5$, và $5n > 2n + 1$. Vậy bất đẳng thức 
 Các giá trị $n^2$ (cột sáng) và $2^n$ (cột tối) với $n = 1$ đến $8$. Các cột bằng nhau tại $n = 2$ và $n = 4$, và bình phương dẫn trước tại $n = 3$. Kể từ $n = 5$ cột tối cao hơn, và khoảng cách tăng lên sau mỗi bước.
 :::
 
-Mệnh đề nói về các số nguyên. Ở giữa các số nguyên ta cần thêm một ý, vì các đường cong không phải là những cái thang.
+Mệnh đề nói về các số tự nhiên. Ở giữa các số tự nhiên ta cần thêm một ý, vì các đường cong không phải là những cái thang.
 
 ::: proposition prop:expf-square-real (Nhân đôi thắng bình phương trên trục số thực)
 Với mọi số thực $x \ge 5$, $2^x > x^2$.
 :::
 
 ::: proof
-Trước hết cho $x \ge 6$, và cho $n$ là số nguyên với $n \le x < n + 1$. Ta chứng minh $2^n > (n + 1)^2$ với $n \ge 6$ bằng một cái thang. Bậc đầu tiên là $2^6 = 64 > 49$. Nếu $2^n > (n + 1)^2$, thì $2^{n + 1} > 2(n + 1)^2$, và $2(n + 1)^2 - (n + 2)^2 = n^2 - 2 > 0$. Vậy $2^x \ge 2^n > (n + 1)^2 > x^2$, theo quy tắc thứ tự.
+Trước hết cho $x \ge 6$, và cho $n$ là số tự nhiên với $n \le x < n + 1$. Ta chứng minh $2^n > (n + 1)^2$ với $n \ge 6$ bằng một cái thang. Bậc đầu tiên là $2^6 = 64 > 49$. Nếu $2^n > (n + 1)^2$, thì $2^{n + 1} > 2(n + 1)^2$, và $2(n + 1)^2 - (n + 2)^2 = n^2 - 2 > 0$. Vậy $2^x \ge 2^n > (n + 1)^2 > x^2$, theo quy tắc thứ tự.
 
 Với $5 \le x < 6$, chia khoảng thành hai nửa. Với $5 \le x \le 5.5$ ta được $2^x \ge 2^5 = 32 > 30.25 = 5.5^2 \ge x^2$. Với $5.5 \le x < 6$ ta được $2^x \ge 2^{5.5} = 32\sqrt{2} > 45 > 36 > x^2$.
 :::
@@ -54,11 +54,11 @@ Cuộc đua. (a) $y = 2^x$ và $y = x^2$ với $-2 \le x \le 6$, với các giao
 Một cơ số gần 1, chẳng hạn $1.1$, tăng chậm. Tại $x = 10$ lũy thừa $1.1^{10} \approx 2.59$ thấp hơn nhiều so với $10^2 = 100$. Dù vậy, rốt cuộc hàm số mũ vẫn thắng.
 
 ::: theorem thm:expf-beats-powers (Tăng trưởng theo hàm mũ thắng mọi lũy thừa)
-Cho $b > 1$, và cho $k \ge 1$ là một số nguyên. Khi đó $b^n > n^k$ với mọi số nguyên $n$ đủ lớn.
+Cho $b > 1$, và cho $k \ge 1$ là một số tự nhiên. Khi đó $b^n > n^k$ với mọi số tự nhiên $n$ đủ lớn.
 :::
 
 ::: proof
-Đặt $c = b^{1/k}$. Khi đó $c > 1$, theo @thm:expf-shape. Theo @prop:dbl-wins, tăng theo hệ số $c$ thắng tăng theo một lượng cố định: có một số nguyên $N$ với $c^n > n$ với mọi $n \ge N$. Cả hai vế đều dương, nên nâng chúng lên lũy thừa $k$ giữ nguyên thứ tự (@prop:rexp-base-order). Vậy $b^n = \left(c^n\right)^k > n^k$ với mọi $n \ge N$.
+Đặt $c = b^{1/k}$. Khi đó $c > 1$, theo @thm:expf-shape. Theo @prop:dbl-wins, tăng theo hệ số $c$ thắng tăng theo một lượng cố định: có một số tự nhiên $N$ với $c^n > n$ với mọi $n \ge N$. Cả hai vế đều dương, nên nâng chúng lên lũy thừa $k$ giữ nguyên thứ tự (@prop:rexp-base-order). Vậy $b^n = \left(c^n\right)^k > n^k$ với mọi $n \ge N$.
 :::
 
 Chứng minh cho một chặn của $N$ từ @prop:dbl-wins. Với $b = 1.1$ và $k = 2$ nó cho một số lớn, còn giao điểm thật đến sớm hơn: $1.1^x$ vượt $x^2$ tại khoảng $x = 95.7$. @fig:expf-slow cho thấy cuộc đua này. Trong một thời gian dài hàm số mũ chậm có vẻ thua, rồi sau đó nó thắng.
@@ -75,7 +75,7 @@ Ben nói: “Tăng trưởng theo hàm mũ là tăng trưởng nhanh.” Nhưng 
 
 ::: check chk:expf-vs-powers
 1. Kiểm tra bằng số rằng $2^n > n^2$ sai với $n = 3$ và đúng với $n = 5$, $6$ và $7$.
-2. Chứng minh bằng một cái thang rằng $3^n > n^3$ với mọi số nguyên $n \ge 4$.
+2. Chứng minh bằng một cái thang rằng $3^n > n^3$ với mọi số tự nhiên $n \ge 4$.
 3. Trong chứng minh của @thm:expf-beats-powers với $b = 4$ và $k = 2$, $c$ bằng bao nhiêu?
 4. Số nào lớn hơn, $1.01^{1000}$ hay $1000^2$? Dùng máy tính.
 :::

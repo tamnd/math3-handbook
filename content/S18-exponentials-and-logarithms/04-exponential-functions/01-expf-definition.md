@@ -10,7 +10,7 @@ In Chapter 1 a colony of bacteria doubled every hour, and we knew its size only 
 Let $b$ be a positive number with $b \ne 1$. The function $f$ with $f(x) = b^x$ for every real number $x$ is the **exponential function** with the base $b$.
 :::
 
-By Chapter 3, the power $b^x$ has a meaning for every real $x$ when $b > 0$. So the [[function-domain|domain]] of an exponential function is the set of all real numbers. The base 1 is left out, because $1^x = 1$ for every $x$, and the function would be the constant 1. Negative bases are left out because $b^x$ has no meaning for them when $x$ is not a whole number (@prop:rexp-no-negative).
+By Chapter 3, the power $b^x$ has a meaning for every real $x$ when $b > 0$. So the [[function-domain|domain]] of an exponential function is the set of all real numbers. The base 1 is left out, because $1^x = 1$ for every $x$, and the function would be the constant 1. Negative bases are left out because $b^x$ has no meaning for them when $x$ is not an integer (@prop:rexp-no-negative).
 
 The variable sits in the exponent. This is the difference between the exponential function $2^x$ and the square $x^2$, where the variable is the base.
 
@@ -32,7 +32,7 @@ The table gives $2^x$ and $\left(\frac{1}{2}\right)^x = 2^{-x}$ for some values 
 :::
 
 ::: figure fig:expf-table {fig=s18-expf-table width=0.9}
-(a) The points $(x, 2^x)$ for the whole numbers and the halves from $-3$ to $3$. (b) Chapter 3 fills the gaps, and the points join into one smooth curve, the graph of $y = 2^x$.
+(a) The points $(x, 2^x)$ for the integers and the halves from $-3$ to $3$. (b) Chapter 3 fills the gaps, and the points join into one smooth curve, the graph of $y = 2^x$.
 :::
 
 Each step of 1 to the right doubles the height, and each step of 1 to the left halves it. A step of $\frac{1}{2}$ multiplies the height by $\sqrt{2}$. In general, a step of $h$ to the right multiplies the height by $2^h$, because $2^{x + h} = 2^x \cdot 2^h$ by the law of the product. So the shape of the curve is the same at every place: what changes is only the scale of the heights.
@@ -40,7 +40,7 @@ Each step of 1 to the right doubles the height, and each step of 1 to the left h
 ## Growth at every moment
 
 ::: example ex:expf-bacteria
-A colony has 500 bacteria at noon and doubles every hour. After $t$ hours it has $Q(t) = 500 \cdot 2^t$ bacteria. Chapter 1 gave $Q(t)$ for whole numbers $t$. Now $t$ can be any real number. After an hour and a half, $Q(1.5) = 500 \cdot 2^{1.5} = 500 \cdot 2\sqrt{2} \approx 1414$. Half an hour before noon, $Q(-0.5) = \frac{500}{\sqrt{2}} \approx 354$. @fig:expf-bacteria shows the curve.
+A colony has 500 bacteria at noon and doubles every hour. After $t$ hours it has $Q(t) = 500 \cdot 2^t$ bacteria. Chapter 1 gave $Q(t)$ for integers $t$. Now $t$ can be any real number. After an hour and a half, $Q(1.5) = 500 \cdot 2^{1.5} = 500 \cdot 2\sqrt{2} \approx 1414$. Half an hour before noon, $Q(-0.5) = \frac{500}{\sqrt{2}} \approx 354$. @fig:expf-bacteria shows the curve.
 
 The factor for half an hour is $\sqrt{2} \approx 1.414$, so the colony grows by about 41 % in each half hour. Two half hours give $\sqrt{2} \cdot \sqrt{2} = 2$, the factor of one hour.
 :::

@@ -37,10 +37,10 @@ Các nghiệm $-3$, $-1$ và 2 đôi một khác nhau, và $c = 1$. Theo @cor:sg
 
 Khi một nhân tử xuất hiện nhiều lần, ta gộp nó thành một lũy thừa. Khi đó
 $$ f(x) = c(x - r_1)^{k_1}(x - r_2)^{k_2}\cdots(x - r_m)^{k_m}, $$
-với các nghiệm đôi một khác nhau $r_1 < r_2 < \cdots < r_m$ và các số nguyên $k_i \ge 1$. Số mũ $k_i$ là [[root-multiplicity|bội]] của nghiệm $r_i$ (@def:pgr-multiplicity). Chương 10 nghiên cứu bội bằng đồ thị. Ở đây ta chỉ cần dấu của một lũy thừa.
+với các nghiệm đôi một khác nhau $r_1 < r_2 < \cdots < r_m$ và các số tự nhiên $k_i \ge 1$. Số mũ $k_i$ là [[root-multiplicity|bội]] của nghiệm $r_i$ (@def:pgr-multiplicity). Chương 10 nghiên cứu bội bằng đồ thị. Ở đây ta chỉ cần dấu của một lũy thừa.
 
 ::: proposition prop:sgn-power (Lũy thừa bậc lẻ và bậc chẵn)
-Cho $r$ là một số, và $k \ge 1$ là một số nguyên.
+Cho $r$ là một số, và $k \ge 1$ là một số tự nhiên.
 
 1. Nếu $k$ lẻ, thì $(x - r)^k$ âm khi $x < r$ và dương khi $x > r$.
 2. Nếu $k$ chẵn, thì $(x - r)^k > 0$ với mọi $x \ne r$.
@@ -53,7 +53,7 @@ Lũy thừa $(x - r)^k$ là một tích của $k$ thừa số, tất cả đều
 ::: theorem thm:sgn-multiplicity (Dấu đổi tại các lũy thừa bậc lẻ)
 Cho
 $$ f(x) = c(x - r_1)^{k_1}(x - r_2)^{k_2}\cdots(x - r_m)^{k_m}, $$
-với $c \ne 0$, các nghiệm đôi một khác nhau $r_1 < r_2 < \cdots < r_m$, và các số nguyên $k_i \ge 1$. Khi đó $f(x)$ có dấu không đổi trên mỗi khoảng giữa hai nghiệm liền nhau, và cùng dấu với $c$ trên $(r_m, \infty)$. Tại nghiệm $r_i$, dấu đổi khi $k_i$ lẻ, và giữ nguyên khi $k_i$ chẵn.
+với $c \ne 0$, các nghiệm đôi một khác nhau $r_1 < r_2 < \cdots < r_m$, và các số tự nhiên $k_i \ge 1$. Khi đó $f(x)$ có dấu không đổi trên mỗi khoảng giữa hai nghiệm liền nhau, và cùng dấu với $c$ trên $(r_m, \infty)$. Tại nghiệm $r_i$, dấu đổi khi $k_i$ lẻ, và giữ nguyên khi $k_i$ chẵn.
 :::
 
 ::: proof

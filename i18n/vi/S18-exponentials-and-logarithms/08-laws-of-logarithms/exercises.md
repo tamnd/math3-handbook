@@ -80,7 +80,7 @@ Dùng $2^{10} = 1024$ và $2^{13} = 8192$ để chứng tỏ rằng $0.3 < \log 
 :::
 
 ::: exercise exr:logl-not-fraction {level=3}
-Chứng minh rằng $\log_2 3$ không phải là một phân số $\frac{p}{q}$ của các số nguyên. Rồi chứng minh rằng $\log 2$ không phải là một phân số.
+Chứng minh rằng $\log_2 3$ không phải là một phân số $\frac{p}{q}$ của các số tự nhiên. Rồi chứng minh rằng $\log 2$ không phải là một phân số.
 :::
 
 ::: exercise exr:logl-squares-scale {level=3}

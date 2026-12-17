@@ -2,7 +2,7 @@
 title: "Step functions and the floor function"
 ---
 
-The taxi of @ex:dom-fare charges 10 at the start and 2 for each started kilometre. A ride of 3.2 km counts as 4 kilometres. The rule "round up to the next whole number" is a function in pieces with infinitely many pieces. In this section we give it a name and a formula, together with its partner, the rule "round down".
+The taxi of @ex:dom-fare charges 10 at the start and 2 for each started kilometre. A ride of 3.2 km counts as 4 kilometres. The rule "round up to the next integer" is a function in pieces with infinitely many pieces. In this section we give it a name and a formula, together with its partner, the rule "round down".
 
 ## The floor of a number
 

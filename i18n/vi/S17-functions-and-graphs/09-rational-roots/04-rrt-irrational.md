@@ -1,7 +1,7 @@
 ---
 title: "Chứng minh tính vô tỉ"
 source: content/S17-functions-and-graphs/09-rational-roots/04-rrt-irrational.md
-source_hash: "2b175c07"
+source_hash: "90329d6d"
 translator: agent
 reviewed_by: ""
 ---

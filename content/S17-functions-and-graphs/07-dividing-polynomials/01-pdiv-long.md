@@ -54,7 +54,7 @@ Here the part that is left over is not a number. It is a polynomial of degree 1.
 
 (c) Divide $x^2 + 1$ by $2x + 1$. First $x^2 \div 2x = \frac{1}{2}x$, and $\left(x^2 + 0x + 1\right) - \left(x^2 + \frac{1}{2}x\right) = -\frac{1}{2}x + 1$. Then $-\frac{1}{2}x \div 2x = -\frac{1}{4}$, and $\left(-\frac{1}{2}x + 1\right) - \left(-\frac{1}{2}x - \frac{1}{4}\right) = \frac{5}{4}$. So
 $$ x^2 + 1 = (2x + 1)\left(\tfrac{1}{2}x - \tfrac{1}{4}\right) + \tfrac{5}{4}. $$
-The coefficients of the quotient are fractions, although $x^2 + 1$ and $2x + 1$ have whole number coefficients. Section 2 shows when this cannot happen.
+The coefficients of the quotient are fractions, although $x^2 + 1$ and $2x + 1$ have integer coefficients. Section 2 shows when this cannot happen.
 :::
 
 Not every true equation of the form "dividend = divisor times something, plus something" is the end of a long division.

@@ -1,7 +1,7 @@
 ---
 title: "So sánh các lũy thừa"
 source: content/S18-exponentials-and-logarithms/03-real-exponents/05-rexp-compare.md
-source_hash: "45397246"
+source_hash: "8ae26ae8"
 translator: agent
 reviewed_by: ""
 ---

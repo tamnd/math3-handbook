@@ -1,7 +1,7 @@
 ---
 title: "Ước lượng lôgarit bằng tay"
 source: content/S18-exponentials-and-logarithms/07-logarithms/05-logd-estimate.md
-source_hash: "968fa083"
+source_hash: "3d2063ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Số $\log_2 3$ không phải là một phân số.
 :::
 
 ::: proof
-Giả sử $\log_2 3 = \frac{p}{q}$ với $p$ và $q \ge 1$ là các số nguyên. Vì $2 < 3$, @prop:logd-estimate cho $\log_2 3 > 1$, nên $p > q \ge 1$. Theo @prop:logd-estimate với dấu $=$, ta được $2^p = 3^q$. Vế trái là số chẵn, vì $p \ge 1$. Vế phải là số lẻ, vì nó là tích của các số lẻ. Một số chẵn không bao giờ bằng một số lẻ. Vậy giả sử là sai, và $\log_2 3$ không phải là một phân số.
+Giả sử $\log_2 3 = \frac{p}{q}$ với $p$ và $q \ge 1$ là các số tự nhiên. Vì $2 < 3$, @prop:logd-estimate cho $\log_2 3 > 1$, nên $p > q \ge 1$. Theo @prop:logd-estimate với dấu $=$, ta được $2^p = 3^q$. Vế trái là số chẵn, vì $p \ge 1$. Vế phải là số lẻ, vì nó là tích của các số lẻ. Một số chẵn không bao giờ bằng một số lẻ. Vậy giả sử là sai, và $\log_2 3$ không phải là một phân số.
 :::
 
 Cùng chứng minh đó dùng được cho nhiều lôgarit. Chẳng hạn, $\log 2$ không phải là một phân số: $\log 2 = \frac{p}{q}$ sẽ cho $10^p = 2^q$ với $p \ge 1$, và 5 chia hết vế trái nhưng không chia hết vế phải (@exr:logd-irrational-log2).
@@ -68,7 +68,7 @@ Với quãng năm thứ $m$, gọi $t_m$ là số mũ với $2^{t_m} = \left(\fr
 Mười hai quãng năm và bảy quãng tám. Các vạch phía trên đường thẳng cho các số mũ $t_m$ với $2^{t_m} = \left(\frac{3}{2}\right)^m$, với $m = 0, 1, \ldots, 12$, cách nhau khoảng $0.585$. Các vạch phía dưới đường thẳng cho các quãng tám $0, 1, \ldots, 7$. Quãng năm thứ mười hai rơi vào khoảng $7.02$, hơi quá quãng tám thứ bảy một chút.
 :::
 
-Liệu một số $m \ge 1$ quãng năm có thể trải qua đúng một số nguyên $n$ quãng tám không? Khi đó $\left(\frac{3}{2}\right)^m = 2^n$, nên $3^m = 2^{m + n}$. Một lần nữa vế trái là số lẻ và vế phải là số chẵn. Vậy không chuỗi quãng năm nào khép lại một cách chính xác. Đàn piano chia quãng tám thành 12 bước bằng nhau với tỉ số $2^{1/12}$, và dùng 7 bước, $2^{7/12} \approx 1.4983$, thay cho quãng năm $1.5$. Sai số nhỏ đó là cái giá của một vòng khép kín gồm 12 nốt.
+Liệu một số $m \ge 1$ quãng năm có thể trải qua đúng một số tự nhiên $n$ quãng tám không? Khi đó $\left(\frac{3}{2}\right)^m = 2^n$, nên $3^m = 2^{m + n}$. Một lần nữa vế trái là số lẻ và vế phải là số chẵn. Vậy không chuỗi quãng năm nào khép lại một cách chính xác. Đàn piano chia quãng tám thành 12 bước bằng nhau với tỉ số $2^{1/12}$, và dùng 7 bước, $2^{7/12} \approx 1.4983$, thay cho quãng năm $1.5$. Sai số nhỏ đó là cái giá của một vòng khép kín gồm 12 nốt.
 
 ::: check chk:logd-estimate
 1. Dùng $5^2 = 25 < 32 = 2^5$ để cho một cận của $\log_2 5$. Đó là cận dưới hay cận trên?

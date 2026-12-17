@@ -40,8 +40,8 @@ On the graph, the theorem says that every horizontal line above the $x$-axis mee
 
 A calculator gives $2^{3.3} \approx 9.85$. Can we check that $2^{3.3} < 10$ with no calculator? The exponent $3.3$ is the fraction $\frac{33}{10}$, and a fraction exponent can be removed with a power.
 
-::: proposition prop:logd-compare (Compare with whole powers)
-Let $b > 0$ and $y > 0$, and let $p$ and $q$ be whole numbers with $q \ge 1$. Then $b^{p/q} < y$ if and only if $b^p < y^q$. The same holds with $>$ or $=$ in place of $<$.
+::: proposition prop:logd-compare (Compare with integer powers)
+Let $b > 0$ and $y > 0$, and let $p$ and $q$ be integers with $q \ge 1$. Then $b^{p/q} < y$ if and only if $b^p < y^q$. The same holds with $>$ or $=$ in place of $<$.
 :::
 
 ::: proof

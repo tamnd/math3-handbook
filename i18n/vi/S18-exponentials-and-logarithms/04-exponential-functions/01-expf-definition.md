@@ -1,7 +1,7 @@
 ---
 title: "Hàm số $b^x$"
 source: content/S18-exponentials-and-logarithms/04-exponential-functions/01-expf-definition.md
-source_hash: "d976c908"
+source_hash: "02cb2994"
 translator: agent
 reviewed_by: ""
 ---

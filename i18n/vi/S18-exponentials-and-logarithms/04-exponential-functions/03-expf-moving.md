@@ -78,7 +78,7 @@ Theo @thm:expf-range có đúng một số thực $c$ với $2^c = b$. Vì $b > 
 :::
 
 ::: check chk:expf-moving
-1. Viết $y = 5 \cdot 3^x$ dưới dạng $y = 3^{x + h}$. Số $h$ nằm giữa hai số nguyên nào?
+1. Viết $y = 5 \cdot 3^x$ dưới dạng $y = 3^{x + h}$. Số $h$ nằm giữa hai số tự nhiên nào?
 2. Cho biết tiệm cận và tập giá trị của $y = 2^{x + 3} - 1$, và giao điểm của nó với trục $y$.
 3. Phép dịch chuyển nào biến đồ thị của $y = 4^x$ thành đồ thị của $y = \left(\frac{1}{4}\right)^x$? Và thành đồ thị của $y = 2^x$?
 4. Mô tả đồ thị của $y = 1 - \left(\frac{1}{2}\right)^x$: tiệm cận, tập giá trị và điểm nó cắt trục $x$.

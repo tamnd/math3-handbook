@@ -2,7 +2,7 @@
 title: "Which bases?"
 ---
 
-So far the base was larger than 1. In this section we allow every positive base, and we explain why the book never writes $b^x$ for a negative base $b$ and an exponent $x$ that is not a whole number.
+So far the base was larger than 1. In this section we allow every positive base, and we explain why the book never writes $b^x$ for a negative base $b$ and an exponent $x$ that is not an integer.
 
 ## The base 1 and the bases below 1
 

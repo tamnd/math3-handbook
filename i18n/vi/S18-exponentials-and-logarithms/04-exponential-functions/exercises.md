@@ -52,7 +52,7 @@ Với mỗi bảng, hãy quyết định nó khớp với mô hình tuyến tín
 :::
 
 ::: exercise exr:expf-gap {level=2}
-(a) Dùng @prop:expf-left để tìm một số nguyên $n$ với $2^x < 0.001$ với mọi $x \le -n$. Sau đó tìm số nguyên $n$ nhỏ nhất thỏa mãn. (b) Dùng @prop:expf-left với cơ số $\frac{10}{9}$ để tìm một số nguyên $n$ với $0.9^x < 0.01$ với mọi $x \ge n$. Máy tính cho số $n$ nhỏ nhất như vậy; hãy tìm nó.
+(a) Dùng @prop:expf-left để tìm một số tự nhiên $n$ với $2^x < 0.001$ với mọi $x \le -n$. Sau đó tìm số tự nhiên $n$ nhỏ nhất thỏa mãn. (b) Dùng @prop:expf-left với cơ số $\frac{10}{9}$ để tìm một số tự nhiên $n$ với $0.9^x < 0.01$ với mọi $x \ge n$. Máy tính cho số $n$ nhỏ nhất như vậy; hãy tìm nó.
 :::
 
 ::: exercise exr:expf-halving {level=2}
@@ -64,7 +64,7 @@ Một đàn có 1200 tế bào sau 3 giờ và 4800 tế bào sau 5 giờ. Tìm 
 :::
 
 ::: exercise exr:expf-cube {level=2}
-Chứng minh bằng một cái thang rằng $2^n > n^3$ với mọi số nguyên $n \ge 10$.
+Chứng minh bằng một cái thang rằng $2^n > n^3$ với mọi số tự nhiên $n \ge 10$.
 :::
 
 ::: exercise exr:expf-paper {level=2}
@@ -84,7 +84,7 @@ Chứng minh rằng $2^x > x^2$ với mọi $x$ thỏa $4.75 \le x \le 5$, khôn
 :::
 
 ::: exercise exr:expf-slow {level=3}
-Tìm một số nguyên $N$ sao cho $1.5^n > n^2$ với mọi số nguyên $n \ge N$, và chứng minh điều đó bằng một cái thang.
+Tìm một số tự nhiên $N$ sao cho $1.5^n > n^2$ với mọi số tự nhiên $n \ge N$, và chứng minh điều đó bằng một cái thang.
 :::
 
 ## Cùng trao đổi

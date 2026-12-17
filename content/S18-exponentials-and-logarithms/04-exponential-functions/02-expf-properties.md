@@ -61,7 +61,7 @@ Let $b > 0$ with $b \ne 1$. For every number $c > 0$ there is exactly one real n
 ::: proof
 There is at most one such $x$, because the function is one-to-one. We show that there is one for $b > 1$. For $0 < b < 1$, apply the result to the base $\frac{1}{b}$ and the exponent $-x$.
 
-By @prop:expf-left there are whole numbers $m < n$ with $b^m \le c \le b^n$. We now halve the interval of exponents again and again. Start with $r_0 = m$ and $s_0 = n$. If $r_k$ and $s_k$ are known, let $u$ be their midpoint. If $b^u \le c$, put $r_{k+1} = u$ and $s_{k+1} = s_k$; otherwise put $r_{k+1} = r_k$ and $s_{k+1} = u$. At each stage $b^{r_k} \le c \le b^{s_k}$, and the width of the interval of exponents is $\frac{n - m}{2^k}$.
+By @prop:expf-left there are integers $m < n$ with $b^m \le c \le b^n$. We now halve the interval of exponents again and again. Start with $r_0 = m$ and $s_0 = n$. If $r_k$ and $s_k$ are known, let $u$ be their midpoint. If $b^u \le c$, put $r_{k+1} = u$ and $s_{k+1} = s_k$; otherwise put $r_{k+1} = r_k$ and $s_{k+1} = u$. At each stage $b^{r_k} \le c \le b^{s_k}$, and the width of the interval of exponents is $\frac{n - m}{2^k}$.
 
 The intervals $[r_k, s_k]$ sit one inside the other, and their widths go down to 0. By the completeness of the real numbers (@rem:rexp-complete), one number $x$ lies in all of them. Both $b^x$ and $c$ lie between $b^{r_k}$ and $b^{s_k}$, by the rule of order. Put $B = b^{n - m}$. Then $b^{s_k - r_k} = B^{1/2^k}$, and @prop:rexp-root-bound gives
 $$ b^{s_k} - b^{r_k} = b^{r_k}\left(B^{1/2^k} - 1\right) \le b^{n} \cdot \frac{B - 1}{2^k}. $$

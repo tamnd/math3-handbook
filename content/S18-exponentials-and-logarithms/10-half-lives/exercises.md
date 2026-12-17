@@ -75,7 +75,7 @@ Natural uranium today has 0.72 atoms of uranium-235 for each 100 atoms of uraniu
 :::
 
 ::: exercise exr:hlf-not-converse {level=3}
-Cells divide all at the same moment, once an hour, at the whole hours. So the number is $Q(t) = 2^n$ for $n \le t < n + 1$, with $n$ a whole number. Show that $Q(t + 1) = 2\,Q(t)$ for every real $t$, but that $Q$ is not an exponential model. Which part of @thm:hlf-doubling is not true in reverse?
+Cells divide all at the same moment, once an hour, at the whole hours. So the number is $Q(t) = 2^n$ for $n \le t < n + 1$, with $n$ an integer. Show that $Q(t + 1) = 2\,Q(t)$ for every real $t$, but that $Q$ is not an exponential model. Which part of @thm:hlf-doubling is not true in reverse?
 :::
 
 ## Talk about it

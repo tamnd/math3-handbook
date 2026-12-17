@@ -1,7 +1,7 @@
 ---
 title: "Hai loại lôgarit trên máy tính bỏ túi"
 source: content/S18-exponentials-and-logarithms/07-logarithms/03-logd-common-natural.md
-source_hash: "da38a37c"
+source_hash: "8b94d984"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Giá trị $\log 2 \approx 0.301$ có thể tìm được mà không cần máy 
 Ký hiệu khoa học (S15) viết một số dương dưới dạng $a \cdot 10^k$ với $1 \le a < 10$ và $k$ là một số nguyên. Lôgarit thập phân đọc ra số mũ $k$, và do đó nó đếm số chữ số của một số tự nhiên.
 
 ::: proposition prop:logd-digits (Số chữ số)
-Cho $n \ge 1$ là một số tự nhiên, và cho $k$ là số nguyên với $k \le \log n < k + 1$. Khi đó $n$ có đúng $k + 1$ chữ số.
+Cho $n \ge 1$ là một số tự nhiên, và cho $k$ là số tự nhiên với $k \le \log n < k + 1$. Khi đó $n$ có đúng $k + 1$ chữ số.
 :::
 
 ::: proof
@@ -42,7 +42,7 @@ Theo @prop:logd-cancel, $n = 10^{\log n}$. Quy tắc thứ tự với cơ số 1
 Nói bằng lời: số chữ số của $n$ bằng phần nguyên của $\log n$, cộng 1. Chẳng hạn, $\log 365 \approx 2.56$, và 365 có 3 chữ số. @fig:logd-digits cho thấy quy tắc này dưới dạng một bậc thang.
 
 ::: figure fig:logd-digits {fig=s18-logd-digits width=0.85}
-Số chữ số của $n$ theo $\log n$. Số đếm nhảy lên 1 mỗi khi $\log n$ vượt qua một số nguyên, tại $n = 10$, $100$, $1000$ và $10\,000$. Giữa các bước nhảy, số đếm giữ nguyên.
+Số chữ số của $n$ theo $\log n$. Số đếm nhảy lên 1 mỗi khi $\log n$ vượt qua một số tự nhiên, tại $n = 10$, $100$, $1000$ và $10\,000$. Giữa các bước nhảy, số đếm giữ nguyên.
 :::
 
 ::: example ex:logd-power-digits
@@ -93,7 +93,7 @@ Các dây cung của $y = 2^x$ từ $(0, 1)$ đến các điểm ứng với $h 
 
 ::: check chk:logd-common-natural
 1. Tính $\log 100\,000$, $\log 0.001$, $\ln e^5$ và $\ln 1$.
-2. $\log 4321$ nằm giữa hai số nguyên nào? 4321 có bao nhiêu chữ số?
+2. $\log 4321$ nằm giữa hai số tự nhiên nào? 4321 có bao nhiêu chữ số?
 3. Cho $\log 3 \approx 0.4771$, $3^{50}$ có bao nhiêu chữ số?
 4. $\ln 10$ lớn hơn hay nhỏ hơn $\log 10$? Hãy giải thích.
 :::

@@ -83,7 +83,7 @@ Let $p$ and $d$ be polynomials that are not 0, with the degrees $k$ and $n$ and 
 2. Let $r$ be the remainder. Then $p - r = d\,q$. The polynomial $r$ is 0 or has a degree less than $n$, and $n \le k$. So $r$ has no term of degree $k$, and $p - r$ has the same leading term $ax^k$ as $p$. In particular $d\,q = p - r \ne 0$, so $q \ne 0$. By @prop:poly-degree-product, the degree of $d\,q$ is $n + (\text{degree of } q)$, and its leading coefficient is $b$ times the leading coefficient of $q$. These must be $k$ and $a$. So $q$ has the degree $k - n$ and the leading coefficient $\frac{a}{b}$.
 :::
 
-## Whole number coefficients
+## Integer coefficients
 
 In @ex:pdiv-long-examples[(c)], the division of $x^2 + 1$ by $2x + 1$ gave a quotient with fractions. The fractions came from the leading coefficient 2 of the divisor.
 
@@ -93,7 +93,7 @@ A polynomial is **monic** if its leading coefficient is 1.
 
 So $x - 3$, $x^2 + 1$ and $x^3 - 2x^2 - 5x + 6$ are monic. The polynomials $2x - 1$ and $-x^2 + 4$ are not monic, and neither is the polynomial 0, which has no leading coefficient.
 
-::: proposition prop:pdiv-integer (A monic divisor keeps whole numbers)
+::: proposition prop:pdiv-integer (A monic divisor keeps integers)
 Let $p$ and $d$ be polynomials whose coefficients are integers, and let $d$ be monic. Then the quotient and the remainder of $p$ by $d$ have integer coefficients.
 :::
 

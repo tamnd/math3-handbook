@@ -74,7 +74,7 @@ $(1 + r)^8 = 2$ cho $1 + r = 2^{1/8} \approx 1.0905$, khoảng 9,05 %. $(1 + r)^
 :::
 
 ::: solution exr:cmpd-not-multiple
-(a) Hằng tháng: $1000 \cdot 1.01^{12} \approx 1126.83$. Hằng ngày: $1000 \cdot \left(1 + \frac{0.12}{365}\right)^{365} \approx 1127.47$. (b) Mệnh đề so sánh $n$ với $kn$ với $k$ là một số nguyên. Nhưng 365 không phải là bội của 12, nên không có $k$ nào phù hợp. (c) Lấy $n = 12$, $k = 2$, rồi $n = 365$, $k = 2$. Các giá trị khoảng 1127,16 và 1127,49.
+(a) Hằng tháng: $1000 \cdot 1.01^{12} \approx 1126.83$. Hằng ngày: $1000 \cdot \left(1 + \frac{0.12}{365}\right)^{365} \approx 1127.47$. (b) Mệnh đề so sánh $n$ với $kn$ với $k$ là một số tự nhiên. Nhưng 365 không phải là bội của 12, nên không có $k$ nào phù hợp. (c) Lấy $n = 12$, $k = 2$, rồi $n = 365$, $k = 2$. Các giá trị khoảng 1127,16 và 1127,49.
 :::
 
 ::: solution exr:cmpd-three-offers

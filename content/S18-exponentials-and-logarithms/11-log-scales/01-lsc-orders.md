@@ -33,7 +33,7 @@ On an ordinary line, equal steps add the same number. On a logarithmic scale, eq
 When two numbers are far apart, we often care only about the power of 10 nearest to each of them.
 
 ::: definition def:lsc-order (Order of magnitude)
-The **order of magnitude** of a number $x > 0$ is the whole number $n$ closest to $\log x$. If $\log x$ is exactly halfway between two whole numbers, we take the larger one. Two numbers differ by $m$ orders of magnitude when their orders of magnitude differ by $m$.
+The **order of magnitude** of a number $x > 0$ is the integer $n$ closest to $\log x$. If $\log x$ is exactly halfway between two integers, we take the larger one. Two numbers differ by $m$ orders of magnitude when their orders of magnitude differ by $m$.
 :::
 
 So $10^n$ is the power of 10 nearest to $x$ on a logarithmic scale. For example, $\log 450 \approx 2.65$, so 450 has the order of magnitude 3, and 1000 is the nearest power of 10. A person and the Earth differ by $7 - 0 = 7$ orders of magnitude, since $\log 1.7 \approx 0.23$ rounds to 0 and $\log(1.27 \cdot 10^7) \approx 7.10$ rounds to 7.

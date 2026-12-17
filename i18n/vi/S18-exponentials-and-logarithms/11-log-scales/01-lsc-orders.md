@@ -1,7 +1,7 @@
 ---
 title: Bậc độ lớn
 source: content/S18-exponentials-and-logarithms/11-log-scales/01-lsc-orders.md
-source_hash: "e5279c12"
+source_hash: "808af1e1"
 translator: agent
 reviewed_by: ""
 ---

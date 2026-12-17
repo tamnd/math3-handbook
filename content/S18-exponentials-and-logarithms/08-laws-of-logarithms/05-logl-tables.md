@@ -16,9 +16,9 @@ Addition is much faster than long multiplication, and it makes fewer errors. Div
 
 ## Why a short table is enough
 
-A table of [[common-logarithm|common logarithms]] gives the logarithms only of the numbers from 1 to 10. Every other positive number is a number from 1 to 10 times a power of 10. By the law of the product, its logarithm is a whole number plus a logarithm from the table:
+A table of [[common-logarithm|common logarithms]] gives the logarithms only of the numbers from 1 to 10. Every other positive number is a number from 1 to 10 times a power of 10. By the law of the product, its logarithm is an integer plus a logarithm from the table:
 $$ \log 28.6 = \log(10 \cdot 2.86) = 1 + \log 2.86 \approx 1 + 0.4564 = 1.4564. $$
-The whole number counts the digits, and the table gives the decimals. Old books call the whole number the characteristic and the decimals the mantissa. For a number less than 1, the characteristic is negative: $\log 0.0286 = -2 + 0.4564$. Briggs chose the base 10 for this reason. With another base, each number would need its own decimals. @fig:logl-table shows a part of such a table.
+The integer counts the digits, and the table gives the decimals. Old books call the integer the characteristic and the decimals the mantissa. For a number less than 1, the characteristic is negative: $\log 0.0286 = -2 + 0.4564$. Briggs chose the base 10 for this reason. With another base, each number would need its own decimals. @fig:logl-table shows a part of such a table.
 
 ::: figure fig:logl-table {fig=s18-logl-table width=1}
 A part of a table of common logarithms to four decimals. The row 2.4 and the column 7 give $\log 2.47 \approx 0.3927$. The row 2.8 and the column 6 give $\log 2.86 \approx 0.4564$.

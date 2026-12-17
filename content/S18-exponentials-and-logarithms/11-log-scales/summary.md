@@ -3,7 +3,7 @@ title: Summary
 ---
 
 1. A logarithmic scale puts each number $x > 0$ at the distance $k \log x$. Equal ratios are at equal distances, and a factor of 10 is a step of $k$.
-2. The order of magnitude of $x > 0$ is the whole number closest to $\log x$. The cuts between two orders are at $\sqrt{10} \approx 3.16$ times a power of 10.
+2. The order of magnitude of $x > 0$ is the integer closest to $\log x$. The cuts between two orders are at $\sqrt{10} \approx 3.16$ times a power of 10.
 3. On a logarithmic scale, the middle of $a$ and $b$ is their geometric mean $\sqrt{ab}$.
 4. A power $P_1$ is $10 \log \frac{P_1}{P_2}$ decibels above $P_2$. A sound of intensity $I$ has the level $10 \log \frac{I}{I_0}$ dB with $I_0 = 10^{-12}\ \mathrm{W/m^2}$. A factor 10 is 10 dB, and a factor 2 is about 3 dB.
 5. Decibels add when ratios multiply. Two equal sources give 3 dB more than one, not twice the decibels. A source 10 dB quieter adds less than 0.5 dB.

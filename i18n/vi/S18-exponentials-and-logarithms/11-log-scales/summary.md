@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S18-exponentials-and-logarithms/11-log-scales/summary.md
-source_hash: "f3bcbd53"
+source_hash: "944c7ad0"
 translator: agent
 reviewed_by: ""
 ---

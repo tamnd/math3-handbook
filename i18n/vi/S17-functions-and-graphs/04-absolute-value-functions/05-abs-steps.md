@@ -1,7 +1,7 @@
 ---
 title: "Hàm bậc thang và hàm phần nguyên"
 source: content/S17-functions-and-graphs/04-absolute-value-functions/05-abs-steps.md
-source_hash: "96215324"
+source_hash: "cb193766"
 translator: agent
 reviewed_by: ""
 ---

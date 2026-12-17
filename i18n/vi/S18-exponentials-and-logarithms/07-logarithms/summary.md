@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S18-exponentials-and-logarithms/07-logarithms/summary.md
-source_hash: "1d459e40"
+source_hash: "fe6b83c2"
 translator: agent
 reviewed_by: ""
 ---

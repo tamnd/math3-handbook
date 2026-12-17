@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/S17-functions-and-graphs/00-front/01-s17-how-to-use.md
-source_hash: "2e70f4ae"
+source_hash: "e381592d"
 translator: agent
 reviewed_by: ""
 ---

@@ -58,7 +58,7 @@ The last step used a useful fact: for $x > 0$, if $u^x < v^x$ with $u, v > 0$, t
 
 ## Estimating a power
 
-A power with an awkward exponent lies between two powers with simple exponents. Use exponents whose powers you know, such as halves and whole numbers.
+A power with an awkward exponent lies between two powers with simple exponents. Use exponents whose powers you know, such as halves and integers.
 
 ::: example ex:rexp-estimate
 Estimate $5^{1.3}$. Since $1 < 1.3 < 1.5$, we get $5 < 5^{1.3} < 5^{1.5} = 5\sqrt{5} \approx 11.2$. For a closer bound, $1.3 > \frac{5}{4}$ and $5^{5/4} = 5 \cdot \sqrt[4]{5} \approx 5 \cdot 1.495 \approx 7.48$. So $7.4 < 5^{1.3} < 11.2$. A calculator gives $5^{1.3} \approx 8.10$.

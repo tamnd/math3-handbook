@@ -16,7 +16,7 @@ The twelve chapters make four groups.
 
 1. Functions. Chapter 1 defines a function, its domain and its range, and its graph. Chapter 2 moves graphs: it shifts, stretches and reflects them. Chapter 3 is about graphs with a mirror symmetry or a point symmetry, the even and the odd functions. Chapter 4 studies the absolute value and functions that are given in pieces.
 2. New functions from old. Chapter 5 puts two functions in a row, and Chapter 6 runs a function backwards.
-3. Polynomials. Chapter 7 divides one polynomial by another, as you divide whole numbers with a remainder. Chapter 8 proves the remainder theorem and the factor theorem, and Chapter 9 finds the rational roots of a polynomial with whole number coefficients.
+3. Polynomials. Chapter 7 divides one polynomial by another, as you divide whole numbers with a remainder. Chapter 8 proves the remainder theorem and the factor theorem, and Chapter 9 finds the rational roots of a polynomial with integer coefficients.
 4. Graphs and inequalities. Chapter 10 sketches the graphs of polynomials, and Chapter 11 the graphs of rational functions. Chapter 12 uses the sign of a function to solve inequalities.
 
 Read the chapters in this order. Chapters 7 to 9 use only Chapter 1 and the algebra of S15, so a reader who likes polynomials more than pictures can read them right after Chapter 1.

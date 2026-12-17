@@ -17,8 +17,8 @@ Bài kiểm tra này là bài kiểm tra cuối cùng của cuốn sách. Bài c
 5. Đồ thị của $f(x) = a \cdot b^x$ đi qua các điểm $(1, 6)$ và $(3, 54)$. Tìm $a$ và $b$.
 6. Một khoản tiền 2000 được hưởng lãi suất 6 % một năm, và tiền lãi được cộng mỗi tháng một lần. Viết số tiền sau $t$ năm dưới dạng một công thức. Công thức nào cho số tiền nếu tiền lãi được ghép liên tục?
 7. Các giá trị $\left(1 + \frac{1}{n}\right)^n$ với $n = 1, 2, 3$ là 2; 2,25 và khoảng 2,37. Khi $n$ tăng, các giá trị này tiến tới số nào? Số này lớn hơn hay nhỏ hơn 3?
-8. Tính $\log_2 32$, $\log_3 \frac{1}{9}$, $\log_{10} 0.001$ và $\log_5 1$. $\log_2 100$ nằm giữa hai số nguyên nào?
-9. Viết $\log \frac{x^3 \sqrt{y}}{z}$ theo $\log x$, $\log y$ và $\log z$, với $x$, $y$ và $z$ dương. Viết $2\log_3 6 - \log_3 4$ thành một số nguyên.
+8. Tính $\log_2 32$, $\log_3 \frac{1}{9}$, $\log_{10} 0.001$ và $\log_5 1$. $\log_2 100$ nằm giữa hai số tự nhiên nào?
+9. Viết $\log \frac{x^3 \sqrt{y}}{z}$ theo $\log x$, $\log y$ và $\log z$, với $x$, $y$ và $z$ dương. Viết $2\log_3 6 - \log_3 4$ thành một số tự nhiên.
 10. Chứng minh rằng $\log_4 9 = \log_2 3$.
 11. Giải các phương trình $4^{x+1} = 8^{x}$ và $2^{2x} - 6 \cdot 2^x + 8 = 0$.
 12. Giải phương trình $\log_2 x + \log_2 (x - 2) = 3$. Thử lại từng đáp số vào phương trình.

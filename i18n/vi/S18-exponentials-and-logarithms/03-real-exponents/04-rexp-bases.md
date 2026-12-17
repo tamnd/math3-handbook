@@ -1,7 +1,7 @@
 ---
 title: "Những cơ số nào?"
 source: content/S18-exponentials-and-logarithms/03-real-exponents/04-rexp-bases.md
-source_hash: "11355d36"
+source_hash: "eef3ec63"
 translator: agent
 reviewed_by: ""
 ---

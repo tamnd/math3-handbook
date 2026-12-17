@@ -1,7 +1,7 @@
 ---
 title: "Hình dạng của đồ thị"
 source: content/S18-exponentials-and-logarithms/04-exponential-functions/02-expf-properties.md
-source_hash: "f6aac935"
+source_hash: "e3525294"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Các đường thẳng nằm ngang và đồ thị của $y = 2^x$. Các đườ
 ## Gần trục, nhưng không bao giờ nằm trên trục
 
 ::: proposition prop:expf-left (Nhỏ ở bên trái, lớn ở bên phải)
-Cho $b > 1$, và cho $n \ge 1$ là một số nguyên. Khi đó
+Cho $b > 1$, và cho $n \ge 1$ là một số tự nhiên. Khi đó
 $$ b^{n} > n(b - 1) \qquad \text{và} \qquad 0 < b^{-n} < \frac{1}{n(b - 1)}. $$
 :::
 
@@ -50,7 +50,7 @@ Ta phải đi sang trái bao xa để có $2^x < 0.01$? Theo @prop:expf-left v�
 Đầu bên trái của $y = 2^x$. (a) Từ $x = -8$ đến $x = 1$ đường cong càng lúc càng gần trục $x$. (b) Các chiều cao gần 0, với $-10 \le x \le -5$. Với $x \le -7$ đường cong nằm trong dải tô đậm $0 < y < 0.01$, nhưng nó không bao giờ chạm trục.
 :::
 
-Với một khoảng cách tổng quát $\varepsilon > 0$, chọn một số nguyên $n$ với $n > \frac{1}{\varepsilon(b - 1)}$. Khi đó $b^x \le b^{-n} < \varepsilon$ với mọi $x \le -n$. Đây là điều kiện của định nghĩa với $M = n$.
+Với một khoảng cách tổng quát $\varepsilon > 0$, chọn một số tự nhiên $n$ với $n > \frac{1}{\varepsilon(b - 1)}$. Khi đó $b^x \le b^{-n} < \varepsilon$ với mọi $x \le -n$. Đây là điều kiện của định nghĩa với $M = n$.
 
 ::: pitfall pit:expf-zero (Máy tính nói 0)
 Kim tính $2^{-2000}$ trên máy tính và được 0. Bạn ấy kết luận rằng đồ thị của $2^x$ chạm trục $x$ ở đâu đó. Nhưng $2^{-2000} = \frac{1}{2^{2000}}$, một số dương có khoảng 600 chữ số 0 sau dấu thập phân. Máy tính làm tròn nó thành 0, vì số dương nhỏ nhất của máy lớn hơn nhiều. Giá trị chính xác không bao giờ bằng 0, theo @thm:expf-shape.
@@ -99,8 +99,8 @@ Cột $b > 1$ là @thm:expf-shape, @prop:expf-left và @thm:expf-range. Cột $0
 :::
 
 ::: check chk:expf-properties
-1. Tìm một số nguyên $n$ sao cho $3^x < 0.001$ với mọi $x \le -n$. Dùng @prop:expf-left, rồi tìm một $n$ nhỏ hơn bằng một bảng các lũy thừa của 3.
+1. Tìm một số tự nhiên $n$ sao cho $3^x < 0.001$ với mọi $x \le -n$. Dùng @prop:expf-left, rồi tìm một $n$ nhỏ hơn bằng một bảng các lũy thừa của 3.
 2. Giải thích vì sao phương trình $5^x = -2$ vô nghiệm, và vì sao $5^x = 2$ có đúng một nghiệm.
-3. Nghiệm của $3^x = 20$ nằm giữa hai số nguyên nào? Làm một bước chia đôi.
+3. Nghiệm của $3^x = 20$ nằm giữa hai số tự nhiên nào? Làm một bước chia đôi.
 4. Với $b = 0.8$, hàm số $f(x) = b^x$ đồng biến hay nghịch biến? Tiệm cận của nó ở phía nào?
 :::

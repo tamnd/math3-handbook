@@ -1,7 +1,7 @@
 ---
 title: "Một đa thức cộng với một phân thức thực sự"
 source: content/S17-functions-and-graphs/07-dividing-polynomials/04-pdiv-fractions.md
-source_hash: "a16ab585"
+source_hash: "7a68589f"
 translator: agent
 reviewed_by: ""
 ---

@@ -11,7 +11,7 @@ The **common logarithm** of a number $y > 0$ is its logarithm to the base 10. We
 $$\log y = \log_{10} y.$$
 :::
 
-The common logarithms of the powers of 10 are whole numbers: $\log 10^k = k$, by @prop:logd-cancel. So $\log 1000 = 3$, $\log 1 = 0$ and $\log 0.01 = -2$. Between two powers of 10 the common logarithm lies between two whole numbers. For example, $10 < 50 < 100$, so $1 < \log 50 < 2$. A calculator gives $\log 50 \approx 1.699$.
+The common logarithms of the powers of 10 are integers: $\log 10^k = k$, by @prop:logd-cancel. So $\log 1000 = 3$, $\log 1 = 0$ and $\log 0.01 = -2$. Between two powers of 10 the common logarithm lies between two integers. For example, $10 < 50 < 100$, so $1 < \log 50 < 2$. A calculator gives $\log 50 \approx 1.699$.
 
 @fig:logd-common shows the common logarithm as a scale. The numbers $1, 10, 100, 1000$ stand at equal distances. The numbers between them crowd together towards the right end of each step.
 
@@ -23,7 +23,7 @@ The value $\log 2 \approx 0.301$ can be found without a calculator. Since $2^{10
 
 ## The number of digits
 
-Scientific notation (S15) writes a positive number as $a \cdot 10^k$ with $1 \le a < 10$ and a whole number $k$. The common logarithm reads off the exponent $k$, and so it counts the digits of a whole number.
+Scientific notation (S15) writes a positive number as $a \cdot 10^k$ with $1 \le a < 10$ and an integer $k$. The common logarithm reads off the exponent $k$, and so it counts the digits of a whole number.
 
 ::: proposition prop:logd-digits (The number of digits)
 Let $n \ge 1$ be a whole number, and let $k$ be the whole number with $k \le \log n < k + 1$. Then $n$ has exactly $k + 1$ digits.

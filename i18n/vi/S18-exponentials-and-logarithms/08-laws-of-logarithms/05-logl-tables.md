@@ -1,7 +1,7 @@
 ---
 title: Bảng lôgarit và thước trượt
 source: content/S18-exponentials-and-logarithms/08-laws-of-logarithms/05-logl-tables.md
-source_hash: "3c6a45ea"
+source_hash: "eccff041"
 translator: agent
 reviewed_by: ""
 ---

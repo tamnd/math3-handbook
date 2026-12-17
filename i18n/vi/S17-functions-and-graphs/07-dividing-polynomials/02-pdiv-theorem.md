@@ -1,7 +1,7 @@
 ---
 title: "Định lý về phép chia"
 source: content/S17-functions-and-graphs/07-dividing-polynomials/02-pdiv-theorem.md
-source_hash: "d1532cde"
+source_hash: "9719f85e"
 translator: agent
 reviewed_by: ""
 ---

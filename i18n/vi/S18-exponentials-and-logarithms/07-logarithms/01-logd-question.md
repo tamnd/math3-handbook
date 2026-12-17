@@ -1,7 +1,7 @@
 ---
 title: "Lũy thừa nào cho 10?"
 source: content/S18-exponentials-and-logarithms/07-logarithms/01-logd-question.md
-source_hash: "5df1f7f0"
+source_hash: "2b2838a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Với $y > 0$, đây là @thm:expf-range. Chứng minh của định lý đó k�
 
 Trên đồ thị, định lý nói rằng mọi đường thẳng nằm ngang ở phía trên trục $x$ cắt đường cong $y = b^x$ đúng một lần, và một đường thẳng nằm trên trục hoặc ở dưới trục thì không bao giờ cắt đường cong (@fig:expf-hline). Cơ số 1 bị loại ra, vì $1^x = 1$ với mọi $x$. Phương trình $1^x = 1$ nhận mọi số thực làm nghiệm, còn $1^x = 2$ không có nghiệm nào.
 
-## Mỗi bước là một phép so sánh các số nguyên
+## Mỗi bước là một phép so sánh các số tự nhiên
 
 Máy tính bỏ túi cho $2^{3.3} \approx 9.85$. Ta có thể kiểm tra rằng $2^{3.3} < 10$ mà không cần máy tính không? Số mũ $3.3$ là phân số $\frac{33}{10}$, và một số mũ phân số có thể được khử bằng một lũy thừa.
 
@@ -77,7 +77,7 @@ Một học sinh viết: “$2^x = -4$, nên $x = -2$.” Nhưng $2^{-2} = \frac
 :::
 
 ::: check chk:logd-question
-1. Nghiệm của $3^x = 50$ nằm giữa hai số nguyên nào? Hãy giải thích.
+1. Nghiệm của $3^x = 50$ nằm giữa hai số tự nhiên nào? Hãy giải thích.
 2. Giải $4^x = 64$, $10^x = 0.01$ và $9^x = 3$.
 3. Dùng máy tính bỏ túi để tìm nghiệm của $2^x = 5$ đến một chữ số thập phân.
 4. Vì sao phương trình $\left(\frac{1}{3}\right)^x = 0$ không có nghiệm?

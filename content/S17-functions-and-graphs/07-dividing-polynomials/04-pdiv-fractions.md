@@ -41,9 +41,9 @@ $$ \frac{2x^3 - 3x^2 + 4}{x^2 + 1} = 2x - 3 + \frac{7 - 2x}{x^2 + 1}. $$
 (c) $4x^2 - 1 = (2x + 1)(2x - 1)$, so the remainder is 0, and $\dfrac{4x^2 - 1}{2x + 1} = 2x - 1$ for $x \ne -\frac{1}{2}$. At $x = -\frac{1}{2}$ the left side has no value, but the right side has the value $-2$.
 :::
 
-## Whole number values
+## Integer values
 
-The form "polynomial plus proper fraction" answers questions about whole numbers. For which integers $n$ is $\frac{n^2 + 1}{n - 1}$ an integer?
+The form "polynomial plus proper fraction" answers questions about integers. For which integers $n$ is $\frac{n^2 + 1}{n - 1}$ an integer?
 
 ::: example ex:pdiv-integer-values
 For $n \ne 1$,

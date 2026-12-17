@@ -1,7 +1,7 @@
 ---
 title: "Phép chia theo cột"
 source: content/S17-functions-and-graphs/07-dividing-polynomials/01-pdiv-long.md
-source_hash: "cec71f14"
+source_hash: "41430318"
 translator: agent
 reviewed_by: ""
 ---

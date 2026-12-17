@@ -16,7 +16,7 @@ Năm 1798 Malthus xuất bản cuốn Essay on the Principle of Population (Ti�
 
 Chương 5 dùng các mô hình hàm mũ của chương này cho lãi kép và khấu hao, và Chương 10 dùng chúng cho chu kỳ bán rã và thời gian nhân đôi. Chương 6 tìm ra cơ số $e$, và Chương 7 tìm hàm ngược của $x \mapsto b^x$, hàm lôgarit. Với lôgarit, nghiệm của $2^x = 5$ mà ta đã kẹp bằng cách chia đôi có một cái tên, $\log_2 5$.
 
-S20 Dãy số và chuỗi nghiên cứu các cấp số nhân $a, ab, ab^2, \ldots$, tức các giá trị của một mô hình hàm mũ tại các số nguyên, và tổng của chúng. N1 Giải tích chứng minh rằng $b^x$ liên tục và tìm hệ số góc của nó. Hệ số góc của $b^x$ tại mỗi điểm là một bội cố định của chính $b^x$, và cơ số $e$ làm cho bội này bằng 1.
+S20 Dãy số và chuỗi nghiên cứu các cấp số nhân $a, ab, ab^2, \ldots$, tức các giá trị của một mô hình hàm mũ tại các số tự nhiên, và tổng của chúng. N1 Giải tích chứng minh rằng $b^x$ liên tục và tìm hệ số góc của nó. Hệ số góc của $b^x$ tại mỗi điểm là một bội cố định của chính $b^x$, và cơ số $e$ làm cho bội này bằng 1.
 
 ## Sách tham khảo
 
