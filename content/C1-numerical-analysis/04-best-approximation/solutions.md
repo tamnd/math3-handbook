@@ -180,7 +180,7 @@ For part 2, put $x = \frac{1}{2}(1 + t)$ and use @thm:bap-chebyshev-minimal on $
 ::: solution exr:bap-hilbert-cond
 1. $\lambda_{\max} \ge e_0^{\mathsf T} H_n e_0 = 1$, and the Rayleigh quotient of any $c$ lies between $\lambda_{\min}$ and $\lambda_{\max}$.
 2. A monic polynomial of degree $m$ in $x$ is $2^{-m}$ times a monic polynomial in $t$, so the least norm is $2^{-m} \cdot 2^{1 - m} = 2 \cdot 4^{-m}$. With $m = n - 1$ this is $2 \cdot 4^{1 - n}$.
-3. For these coefficients $c^{\mathsf T} H_n c = \int_0^1 p^2 \, dx \le 4 \cdot 16^{1 - n}$, and $c^{\mathsf T} c \ge 1$ because the leading coefficient is $1$. So $\lambda_{\min} \le 64/16^{n}$ and $\kappa_2(H_n) \ge 16^{n}/64$. For $n = 10$ this gives $1.7 \cdot 10^{10}$, against the true $1.6 \cdot 10^{13}$; the true growth per row is near $34$, not $16$.
+3. For these coefficients $c^{\mathsf T} H_n c = \int_0^1 p^2 \, dx \le 4 \cdot 16^{1 - n}$, and $c^{\mathsf T} c \ge 1$ because the leading coefficient is $1$. So $\lambda_{\min} \le 64/16^{n}$ and $\kappa_2(H_n) \ge 16^{n}/64$. For $n = 10$ this gives $1.7 \cdot 10^{10}$, against the true $1.6 \cdot 10^{13}$; the true growth per row is near $33$ at $n = 10$, not $16$.
 :::
 
 ::: hint exr:bap-bv-one

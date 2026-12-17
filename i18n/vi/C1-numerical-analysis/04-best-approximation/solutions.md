@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C1-numerical-analysis/04-best-approximation/solutions.md
-source_hash: "b03c9598"
+source_hash: "607fe600"
 translator: agent
 reviewed_by: ""
 ---
@@ -184,7 +184,7 @@ Với phần 2, đặt $x = \frac{1}{2}(1 + t)$ và dùng @thm:bap-chebyshev-min
 ::: solution exr:bap-hilbert-cond
 1. $\lambda_{\max} \ge e_0^{\mathsf T} H_n e_0 = 1$, và thương Rayleigh của mọi $c$ nằm giữa $\lambda_{\min}$ và $\lambda_{\max}$.
 2. Một đa thức monic bậc $m$ theo $x$ bằng $2^{-m}$ lần một đa thức monic theo $t$, nên chuẩn nhỏ nhất là $2^{-m} \cdot 2^{1 - m} = 2 \cdot 4^{-m}$. Với $m = n - 1$, giá trị này là $2 \cdot 4^{1 - n}$.
-3. Với các hệ số này, $c^{\mathsf T} H_n c = \int_0^1 p^2 \, dx \le 4 \cdot 16^{1 - n}$, và $c^{\mathsf T} c \ge 1$ vì hệ số cao nhất bằng $1$. Vậy $\lambda_{\min} \le 64/16^{n}$ và $\kappa_2(H_n) \ge 16^{n}/64$. Với $n = 10$, điều này cho $1.7 \cdot 10^{10}$, so với giá trị thật $1.6 \cdot 10^{13}$; tốc độ tăng thật cho mỗi hàng gần $34$, không phải $16$.
+3. Với các hệ số này, $c^{\mathsf T} H_n c = \int_0^1 p^2 \, dx \le 4 \cdot 16^{1 - n}$, và $c^{\mathsf T} c \ge 1$ vì hệ số cao nhất bằng $1$. Vậy $\lambda_{\min} \le 64/16^{n}$ và $\kappa_2(H_n) \ge 16^{n}/64$. Với $n = 10$, điều này cho $1.7 \cdot 10^{10}$, so với giá trị thật $1.6 \cdot 10^{13}$; tốc độ tăng thật cho mỗi hàng gần $33$ khi $n = 10$, không phải $16$.
 :::
 
 ::: hint exr:bap-bv-one
