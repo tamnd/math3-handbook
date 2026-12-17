@@ -149,5 +149,5 @@ Sau một lần bấm, $x_1$ nằm trong $[-1, 1]$. Với $0 < x_1 \le 1$, chỉ
 ::: solution exr:sql-sine-button
 $x_1 = \sin x_0$ nằm trong $[-1, 1]$. Nếu $x_1 = 0$ thì mọi số hạng sau đó đều bằng 0. Nếu $0 < x_1 \le 1$ thì bằng quy nạp $0 < x_{n+1} = \sin x_n < x_n \le 1$. Các số hạng giảm và bị chặn dưới bởi 0, nên chúng có một giới hạn $L$ trong $[0, 1]$, và $\sin L = L$ như trong @ex:sql-fixed. Nếu $L > 0$ thì $\sin L < L$, nên $L = 0$. Nếu $x_1 < 0$, các số hạng là số đối của các số hạng xuất phát từ $-x_1$, và chúng cũng dần tới 0.
 
-Với nút cosin, mỗi lần bấm nhân sai số với nhiều nhất là $\sin 1 < 1$, nên sai số giảm như một cấp số nhân. Với nút sin, $\frac{x_{n+1}}{x_n} = \frac{\sin x_n}{x_n}$ nằm giữa $\cos x_n$ và 1 theo @thm:nfo-sinc, nên nó dần tới 1. Không có hệ số cố định nào nhỏ hơn 1, và các số hạng bò chậm chạp về 0: sau 100 lần bấm chúng vẫn có độ lớn $0.17$.
+Với nút cÃ´sin, mỗi lần bấm nhân sai số với nhiều nhất là $\sin 1 < 1$, nên sai số giảm như một cấp số nhân. Với nút sin, $\frac{x_{n+1}}{x_n} = \frac{\sin x_n}{x_n}$ nằm giữa $\cos x_n$ và 1 theo @thm:nfo-sinc, nên nó dần tới 1. Không có hệ số cố định nào nhỏ hơn 1, và các số hạng bò chậm chạp về 0: sau 100 lần bấm chúng vẫn có độ lớn $0.17$.
 :::

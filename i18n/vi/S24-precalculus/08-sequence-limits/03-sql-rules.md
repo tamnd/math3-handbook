@@ -85,7 +85,7 @@ $$ b = (1 + d_n)^n \ge 1 + n d_n, \qquad \text{nên} \qquad 0 < d_n \le \frac{b 
 
 Để kết thúc trò chơi với máy tính, ta cần thêm một quy tắc thuộc loại khác: nếu các đầu vào dần tới $L$ thì các giá trị của $\cos$ dần tới $\cos L$.
 
-::: proposition prop:sql-inside (Giới hạn bên trong cosin, sin và căn bậc hai)
+::: proposition prop:sql-inside (Giới hạn bên trong cÃ´sin, sin và căn bậc hai)
 Cho $a_n \to L$. Khi đó $\cos a_n \to \cos L$ và $\sin a_n \to \sin L$. Nếu mọi $a_n \ge 0$ thì $\sqrt{a_n} \to \sqrt{L}$.
 :::
 

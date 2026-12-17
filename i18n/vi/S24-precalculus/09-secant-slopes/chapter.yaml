@@ -1,0 +1,9 @@
+title: "Một đường cong dốc đến mức nào? Hệ số góc của cát tuyến"
+budget: 24
+concepts: [average-rate-of-change, secant-slope, slope-of-curve, slope-function]
+figures: [s24-sec-opening, s24-sec-secant, s24-sec-speed, s24-sec-shrinking, s24-sec-table-picture, s24-sec-corner, s24-sec-powers, s24-sec-exp-slopes, s24-sec-sin-slopes, s24-sec-slope-function, s24-sec-peaks]
+sources: [fermat1679, euler1755, stillwell2010, hairer2008, grabiner1983, simmons1981, axler2012, rusczyk2009, wu2020c, gelfand1990b, spivak2008]
+source: content/S24-precalculus/09-secant-slopes/chapter.yaml
+source_hash: "c5842f4d"
+translator: agent
+reviewed_by: ""
