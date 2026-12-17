@@ -50,7 +50,7 @@ Let $v_1 = (1, 1, 1)$, $v_2 = (1, -1, -1)$, $v_3 = (-1, 1, -1)$, $v_4 = (-1, -1,
 The group $\mathcal{T}$ acts on the four vertices. A rotation that fixes all four fixes three linearly independent vectors, so it is $I$. So the action gives an injective homomorphism $\mathcal{T} \to S_4$, and its image is a subgroup of order $12$. By @lem:cls-s4-twelve the image is $A_4$.
 :::
 
-@fig:isp-tetrahedron-axes shows the axes. The $12$ rotations are the identity, the rotations by $\pm 2\pi/3$ about the four lines through a vertex and the centre of the opposite face, and the three half-turns about the lines through the midpoints of opposite edges. That is $1 + 8 + 3 = 12$. In $A_4$ these are the identity, the eight $3$-cycles and the three products of two disjoint transpositions.
+@fig:isp-tetrahedron-axes shows the axes. The $12$ rotations are the identity, the rotations by $\pm 2\pi/3$ about the four lines through a vertex and the centre of the opposite face, and three half-turns. The axes of the half-turns are the lines through the midpoints of opposite edges. That is $1 + 8 + 3 = 12$. In $A_4$ these are the identity, the eight $3$-cycles and the three products of two disjoint transpositions.
 
 ::: figure fig:isp-tetrahedron-axes {fig=g2-isp-tetrahedron-axes width=0.9}
 The axes of the tetrahedral group. (a) An axis through a vertex and the centre of the opposite face, about which the rotations by $\pm 2\pi/3$ map the tetrahedron to itself. (b) An axis through the midpoints of two opposite edges, for a half-turn. The tetrahedron has four axes of the first kind and three of the second.
@@ -70,10 +70,10 @@ $$-\varepsilon_4 (v_1 + v_2 + v_3) = \varepsilon_4 v_4 = g v_4 = -(\varepsilon_1
 The vectors $v_1, v_2, v_3$ are linearly independent, so all four signs are equal and $g = \pm I$. Since $\det(-I) = -1$, we get $g = I$. The homomorphism is injective, and $|\mathcal{O}| = 24 = |S_4|$, so it is an isomorphism.
 :::
 
-The $24$ rotations are the identity, $9$ rotations by $\pi/2$, $\pi$ or $3\pi/2$ about the three lines through the centres of opposite faces, $8$ rotations by $\pm 2\pi/3$ about the four diagonals, and $6$ half-turns about the lines through the midpoints of opposite edges. @fig:isp-cube-diagonals shows how a quarter-turn moves the diagonals. In $S_4$ the quarter-turn is a $4$-cycle.
+The $24$ rotations are the identity and $9$ rotations by $\pi/2$, $\pi$ or $3\pi/2$ about the three lines through the centres of opposite faces. The others are $8$ rotations by $\pm 2\pi/3$ about the four diagonals, and $6$ half-turns about the lines through the midpoints of opposite edges. @fig:isp-cube-diagonals shows how a quarter-turn moves the diagonals. In $S_4$ the quarter-turn is a $4$-cycle.
 
 ::: figure fig:isp-cube-diagonals {fig=g2-isp-cube-diagonals width=0.9}
-The four diagonals of the cube, marked $1$ to $4$. (a) The cube. (b) After the quarter-turn about the vertical axis, the diagonals are moved in the $4$-cycle $(1\,2\,3\,4)$.
+The four diagonals of the cube, the diagonal through $v_i$ marked $i$. (a) The cube. (b) After the quarter-turn about the vertical axis, the diagonals are moved in the $4$-cycle $(1\,2\,4\,3)$.
 :::
 
 ## The icosahedral group
@@ -89,7 +89,7 @@ The matrix $C$ and the three half-turns $\operatorname{diag}(\pm 1, \pm 1, \pm 1
 $$R = \frac{1}{2} \begin{pmatrix} \varphi^{-1} & -\varphi & 1 \\ \varphi & 1 & \varphi^{-1} \\ -1 & \varphi^{-1} & \varphi \end{pmatrix},$$
 as @prop:isp-trace-angle confirms: its trace is $(\varphi^{-1} + 1 + \varphi)/2 = \varphi = 1 + 2\cos(2\pi/5)$. It maps both solids to themselves, and it moves the five neighbours of $a$ in a cycle. By @prop:isp-order the rotation group $\mathcal{I}$ of the icosahedron has $2 \cdot 30 = 60$ elements, and by @prop:isp-dual-group it is also that of the dodecahedron.
 
-The $60$ elements are the identity, $24$ rotations of order $5$ about the $6$ axes through opposite vertices, $20$ rotations of order $3$ about the $10$ axes through the centres of opposite faces, and $15$ half-turns about the axes through the midpoints of opposite edges. By @lem:isp-conjugate and the fact that $\mathcal{I}$ moves each vertex, face and edge to each other one, the conjugacy classes have the sizes $1$, $12$, $12$, $20$ and $15$. The rotations by $\pm 2\pi/5$ form one class, and those by $\pm 4\pi/5$ the other class of $12$. A normal subgroup $N$ is a union of classes with $1$ in it, and $|N|$ divides $60$. No sum of $1$ and some of $12$, $12$, $15$, $20$ divides $60$ except $1$ and $60$. So $\mathcal{I}$ is simple.
+The $60$ elements are the identity, $24$ rotations of order $5$ about the $6$ axes through opposite vertices, and $20$ rotations of order $3$ about the $10$ axes through the centres of opposite faces. The other $15$ are the half-turns about the axes through the midpoints of opposite edges. The group $\mathcal{I}$ moves each vertex, face and edge to each other one. So by @lem:isp-conjugate the conjugacy classes have the sizes $1$, $12$, $12$, $20$ and $15$. The rotations by $\pm 2\pi/5$ form one class, and those by $\pm 4\pi/5$ the other class of $12$. A normal subgroup $N$ is a union of classes with $1$ in it, and $|N|$ divides $60$. No sum of $1$ and some of $12$, $12$, $15$, $20$ divides $60$ except $1$ and $60$. So $\mathcal{I}$ is simple.
 
 The stabilizer of the cube $(\pm 1, \pm 1, \pm 1)$ in $\mathcal{I}$ contains $\mathcal{T}$, generated by $C$ and the half-turns. It is a subgroup of the rotation group $\mathcal{O}$ of the cube. It is not all of $\mathcal{O}$, since the quarter-turn $(x, y, z) \mapsto (-y, x, z)$ moves the vertex $(0, \varphi, \varphi^{-1})$ of the dodecahedron to $(-\varphi, 0, \varphi^{-1})$, which is not a vertex. So the stabilizer is $\mathcal{T}$, of order $12$, and the orbit of the cube has $60 / 12 = 5$ cubes. The action on them gives a homomorphism $\mathcal{I} \to S_5$. Its kernel is a normal subgroup, not all of $\mathcal{I}$, so it is trivial since $\mathcal{I}$ is simple. The image has order $60$ and index $2$ in $S_5$, so it is normal (@prop:hom-index-two), and by @cor:alt-normal-sn it is $A_5$.
 :::

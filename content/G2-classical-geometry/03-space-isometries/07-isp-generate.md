@@ -88,7 +88,7 @@ func Generate(gens []Mat) []Mat {
 }
 ```
 
-The test file of the package runs the algorithm on three sets of generators: the matrix $C$ of @ex:isp-cyclic with the half-turn $\operatorname{diag}(1, -1, -1)$; $C$ with the quarter-turn about the $z$-axis; and $C$ with the order-$5$ rotation $R$ and the half-turn. It finds $12$, $24$ and $60$ elements, as @thm:isp-tetrahedral, @thm:isp-octahedral and @thm:isp-icosahedral say. It checks that each element is in $SO(3)$, and that each element of the third group maps the $12$ vertices of the icosahedron and the $20$ vertices of the dodecahedron onto themselves. It also finds the conjugacy classes, and their sizes and traces agree with the proof of @thm:isp-icosahedral.
+The test file of the package runs the algorithm on three sets of generators. They are the matrix $C$ of @ex:isp-cyclic with the half-turn $\operatorname{diag}(1, -1, -1)$, then $C$ with the quarter-turn about the $z$-axis, and then $C$ with the order-$5$ rotation $R$ and the half-turn. It finds $12$, $24$ and $60$ elements, as @thm:isp-tetrahedral, @thm:isp-octahedral and @thm:isp-icosahedral say. It checks that each element is in $SO(3)$, and that each element of the third group maps the $12$ vertices of the icosahedron and the $20$ vertices of the dodecahedron onto themselves. It also finds the conjugacy classes, and their sizes and traces agree with the proof of @thm:isp-icosahedral.
 
 | class size | $1$ | $12$ | $12$ | $20$ | $15$ |
 |---|---|---|---|---|---|

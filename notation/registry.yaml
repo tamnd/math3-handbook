@@ -3664,7 +3664,7 @@ symbols:
     concept: dilation
     volume: G2
   # G2 Classical Geometry, Chapter 3: Isometries of space
-  - latex: '\{., .\}'
+  - latex: '\left\{., .\right\}'
     meaning: the Schläfli symbol {p, q} of a regular polyhedron with p-gons as faces and q faces at each vertex
     concept: schlafli-symbol
     volume: G2

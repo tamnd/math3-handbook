@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.94pt" height="158.04pt" viewBox="0 0 299.94 158.04">
 <!-- figure g2-isp-cube-diagonals from figs/G2/g2-isp-cube-diagonals.py, function diagonals; fig:isp-cube-diagonals -->
-<metadata id="m3-figure">{"name": "g2-isp-cube-diagonals", "source": "figs/G2/g2-isp-cube-diagonals.py", "function": "diagonals", "labels": ["fig:isp-cube-diagonals"], "sha256": "676ed553ea5444a40e8d160e8660509b864a14d74da93a44fd67cad8a456373c", "alt": "Two panels, each a cube drawn by its edges with its four diagonals in four colours, numbered 1 to 4 at their upper ends. Left: the cube. Right: the cube after a quarter-turn about the vertical axis, shown by a curved arrow on top; each number has moved one corner along, so the diagonals are permuted as 1 to 2 to 3 to 4 to 1."}</metadata>
+<metadata id="m3-figure">{"name": "g2-isp-cube-diagonals", "source": "figs/G2/g2-isp-cube-diagonals.py", "function": "diagonals", "labels": ["fig:isp-cube-diagonals"], "sha256": "a5801c83d421798fb01ee054c9b060d73137f2a5cd86f6ac5cac56b3e4e55ff6", "alt": "Two panels, each a cube drawn by its edges with its four diagonals in four colours, numbered 1 to 4 at their upper ends. Left: the cube. Right: the cube after a quarter-turn about the vertical axis, shown by a curved arrow on top; each number has moved one corner along, so the diagonals are permuted as 1 to 2 to 4 to 3 to 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -52,10 +52,10 @@
 <path fill="none" stroke-width="0.897" stroke="#1d4ed8" stroke-miterlimit="10" d="M 35.52 -131.42 L 130.08 -31.64 " transform="matrix(0.994, 0, 0, -0.994, -21.818, -1.737)"/>
 </g>
 <path fill="none" stroke-width="0.897" stroke="#b45309" stroke-miterlimit="10" d="M 113.5 -139.69 L 52.1 -23.33 " transform="matrix(0.994, 0, 0, -0.994, -21.818, -1.737)"/>
+<path fill="none" stroke-width="0.897" stroke="#0d9488" stroke-miterlimit="10" d="M 52.1 -92.41 L 113.5 -70.64 " transform="matrix(0.994, 0, 0, -0.994, -21.818, -1.737)"/>
 <g clip-path="url(#clip-1)">
-<path fill="none" stroke-width="0.897" stroke="#0d9488" stroke-miterlimit="10" d="M 130.08 -100.69 L 35.52 -62.34 " transform="matrix(0.994, 0, 0, -0.994, -21.818, -1.737)"/>
+<path fill="none" stroke-width="0.897" stroke="#86198f" stroke-miterlimit="10" d="M 130.08 -100.69 L 35.52 -62.34 " transform="matrix(0.994, 0, 0, -0.994, -21.818, -1.737)"/>
 </g>
-<path fill="none" stroke-width="0.897" stroke="#86198f" stroke-miterlimit="10" d="M 52.1 -92.41 L 113.5 -70.64 " transform="matrix(0.994, 0, 0, -0.994, -21.818, -1.737)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 35.52 -62.34 L 52.1 -23.33 " transform="matrix(0.994, 0, 0, -0.994, -21.818, -1.737)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 35.52 -131.42 L 113.5 -139.69 " transform="matrix(0.994, 0, 0, -0.994, -21.818, -1.737)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 35.52 -131.42 L 35.52 -62.34 " transform="matrix(0.994, 0, 0, -0.994, -21.818, -1.737)"/>
@@ -69,10 +69,10 @@
 <use xlink:href="#glyph-0-1" x="23.304" y="8.902"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-0-2" x="4.342" y="53.405"/>
+<use xlink:href="#glyph-0-2" x="93.518" y="62.9"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-0-3" x="93.518" y="62.972"/>
+<use xlink:href="#glyph-0-3" x="4.342" y="53.476"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="55.844" y="149.989"/>
@@ -89,8 +89,8 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 293.5 -139.69 L 310.08 -100.69 " transform="matrix(0.994, 0, 0, -0.994, -21.818, -1.737)"/>
 <path fill="none" stroke-width="0.897" stroke="#1d4ed8" stroke-miterlimit="10" d="M 293.5 -139.69 L 232.1 -23.33 " transform="matrix(0.994, 0, 0, -0.994, -21.818, -1.737)"/>
 <path fill="none" stroke-width="0.897" stroke="#b45309" stroke-miterlimit="10" d="M 310.08 -100.69 L 215.52 -62.34 " transform="matrix(0.994, 0, 0, -0.994, -21.818, -1.737)"/>
-<path fill="none" stroke-width="0.897" stroke="#0d9488" stroke-miterlimit="10" d="M 232.1 -92.41 L 293.5 -70.64 " transform="matrix(0.994, 0, 0, -0.994, -21.818, -1.737)"/>
-<path fill="none" stroke-width="0.897" stroke="#86198f" stroke-miterlimit="10" d="M 215.52 -131.42 L 310.08 -31.64 " transform="matrix(0.994, 0, 0, -0.994, -21.818, -1.737)"/>
+<path fill="none" stroke-width="0.897" stroke="#0d9488" stroke-miterlimit="10" d="M 215.52 -131.42 L 310.08 -31.64 " transform="matrix(0.994, 0, 0, -0.994, -21.818, -1.737)"/>
+<path fill="none" stroke-width="0.897" stroke="#86198f" stroke-miterlimit="10" d="M 232.1 -92.41 L 293.5 -70.64 " transform="matrix(0.994, 0, 0, -0.994, -21.818, -1.737)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 215.52 -62.34 L 232.1 -23.33 " transform="matrix(0.994, 0, 0, -0.994, -21.818, -1.737)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 215.52 -131.42 L 293.5 -139.69 " transform="matrix(0.994, 0, 0, -0.994, -21.818, -1.737)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 215.52 -131.42 L 215.52 -62.34 " transform="matrix(0.994, 0, 0, -0.994, -21.818, -1.737)"/>
@@ -153,10 +153,10 @@
 <use xlink:href="#glyph-0-1" x="183.257" y="53.476"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-0-2" x="272.434" y="62.9"/>
+<use xlink:href="#glyph-0-2" x="291.396" y="18.298"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-0-3" x="291.396" y="18.369"/>
+<use xlink:href="#glyph-0-3" x="272.434" y="62.972"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-2-0" x="253.935" y="37.968"/>

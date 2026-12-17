@@ -49,7 +49,7 @@ The $62$ poles of the icosahedral group on the unit sphere, with the icosahedron
 ## The classification
 
 ::: theorem thm:isp-finite-so3 (Finite subgroups of SO(3))
-A finite subgroup $G$ of $SO(3)$ is one of these: a cyclic group $C_n$ of rotations about one axis; a dihedral group $D_n$ of order $2n$; the rotation group of a regular tetrahedron, octahedron or icosahedron with centre $0$.
+A finite subgroup $G$ of $SO(3)$ is a cyclic group $C_n$ of rotations about one axis or a dihedral group $D_n$ of order $2n$. Otherwise it is the rotation group of a regular tetrahedron, octahedron or icosahedron with centre $0$.
 :::
 
 ::: proof

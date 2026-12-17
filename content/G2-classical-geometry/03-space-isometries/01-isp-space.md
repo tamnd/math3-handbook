@@ -50,7 +50,7 @@ A product of $k$ reflections has determinant $(-1)^k$. So a direct isometry is a
 
 ## The types of isometries
 
-Let $\ell$ be a line with a unit direction vector $\mathbf{u}$, and let $P$ be a point of $\ell$. The [rotation about the line]{.idx} $\ell$ by the angle $\theta$ fixes each point of $\ell$, and in each plane perpendicular to $\ell$ it turns the points about the point where the plane meets $\ell$, by $\theta$ counterclockwise as seen from the tip of $\mathbf{u}$. In an orthonormal basis $\mathbf{v}, \mathbf{w}, \mathbf{u}$ with $\mathbf{v} \times \mathbf{w} = \mathbf{u}$, it is $x \mapsto P + R_{\mathbf{u}, \theta}(x - P)$, where the linear map $R_{\mathbf{u}, \theta}$ has the matrix
+Let $\ell$ be a line with a unit direction vector $\mathbf{u}$, and let $P$ be a point of $\ell$. The [rotation about the line]{.idx} $\ell$ by the angle $\theta$ fixes each point of $\ell$. In each plane perpendicular to $\ell$ it turns the points by $\theta$ about the point where the plane meets $\ell$, counterclockwise as seen from the tip of $\mathbf{u}$. In an orthonormal basis $\mathbf{v}, \mathbf{w}, \mathbf{u}$ with $\mathbf{v} \times \mathbf{w} = \mathbf{u}$, it is $x \mapsto P + R_{\mathbf{u}, \theta}(x - P)$, where the linear map $R_{\mathbf{u}, \theta}$ has the matrix
 $$\begin{pmatrix} \cos\theta & -\sin\theta & 0 \\ \sin\theta & \cos\theta & 0 \\ 0 & 0 & 1 \end{pmatrix}.$$
 This matrix is orthogonal with determinant $1$, and we also write $R_{\mathbf{u}, \theta}$ for the matrix of the same map in the standard basis. The rotation by $\theta$ about $\mathbf{u}$ is the rotation by $-\theta$ about $-\mathbf{u}$.
 

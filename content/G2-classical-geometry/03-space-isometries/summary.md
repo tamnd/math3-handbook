@@ -19,7 +19,7 @@ title: Summary
 | $E(3)$ | the group of the isometries of space | @sec:isp-space |
 | $\sigma_\Pi$ | the reflection in the plane $\Pi$ | @sec:isp-space |
 | $R_{\mathbf{u}, \theta}$ | the rotation by $\theta$ about the unit vector $\mathbf{u}$ | @sec:isp-space |
-| $\{p, q\}$ | the Schläfli symbol of a regular polyhedron | @sec:isp-platonic |
+| $\left\{p, q\right\}$ | the Schläfli symbol of a regular polyhedron | @sec:isp-platonic |
 | $\operatorname{Rot}(P)$ | the rotation group of the polyhedron $P$ | @sec:isp-solid-groups |
 | $\mathcal{T}$ | the tetrahedral group, the rotation group of a regular tetrahedron | @sec:isp-solid-groups |
 | $\mathcal{O}$ | the octahedral group, the rotation group of a cube | @sec:isp-solid-groups |
