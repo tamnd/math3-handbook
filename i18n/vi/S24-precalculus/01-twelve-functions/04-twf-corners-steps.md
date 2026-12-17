@@ -1,7 +1,7 @@
 ---
 title: "Điểm gấp và bậc thang"
 source: content/S24-precalculus/01-twelve-functions/04-twf-corners-steps.md
-source_hash: "c5e0fc14"
+source_hash: "c56cf6d3"
 translator: agent
 reviewed_by: ""
 ---

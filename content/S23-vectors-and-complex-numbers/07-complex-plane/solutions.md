@@ -72,7 +72,7 @@ For $z = x + yi$: $(x + 1)^2 + y^2 = x^2 + (y - 3)^2$, so $2x + 1 = -6y + 9$, an
 :::
 
 ::: solution exr:plane-lattice
-We need $a^2 + b^2 = 25$ with whole numbers. The squares up to 25 are $0, 1, 4, 9, 16, 25$, and the pairs with the sum 25 are $0 + 25$ and $9 + 16$. So $z$ is one of $\pm 5$, $\pm 5i$, $\pm 3 \pm 4i$ and $\pm 4 \pm 3i$: 12 numbers.
+We need $a^2 + b^2 = 25$ with integers. The squares up to 25 are $0, 1, 4, 9, 16, 25$, and the pairs with the sum 25 are $0 + 25$ and $9 + 16$. So $z$ is one of $\pm 5$, $\pm 5i$, $\pm 3 \pm 4i$ and $\pm 4 \pm 3i$: 12 numbers.
 :::
 
 ::: solution exr:plane-sqrt-modulus

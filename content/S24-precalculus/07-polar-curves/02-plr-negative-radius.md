@@ -34,7 +34,7 @@ $$ (r,\ \theta + 2\pi k) \quad\text{and}\quad (-r,\ \theta + \pi + 2\pi k), \qqu
 ::: proof
 Both kinds name $P$: the first because $\cos$ and $\sin$ repeat after $2\pi$, the second because $-r\cos(\theta + \pi) = r\cos\theta$ and $-r\sin(\theta + \pi) = r\sin\theta$.
 
-Conversely, let $(s, \varphi)$ name $P$. The distance from $O$ gives $|s| = |r|$, so $s = r$ or $s = -r$, and $s \neq 0$. If $s = r$, then $r\cos\varphi = r\cos\theta$ and $r\sin\varphi = r\sin\theta$. Divide by $r$: the angles $\varphi$ and $\theta$ have the same cosine and the same sine. As in @sec:argument, they then differ by a whole number of full turns, so $\varphi = \theta + 2\pi k$. If $s = -r$, then $\cos\varphi = -\cos\theta = \cos(\theta + \pi)$, and the same holds for the sine, so $\varphi = \theta + \pi + 2\pi k$.
+Conversely, let $(s, \varphi)$ name $P$. The distance from $O$ gives $|s| = |r|$, so $s = r$ or $s = -r$, and $s \neq 0$. If $s = r$, then $r\cos\varphi = r\cos\theta$ and $r\sin\varphi = r\sin\theta$. Divide by $r$: the angles $\varphi$ and $\theta$ have the same cosine and the same sine. As in @sec:argument, they then differ by an integer number of full turns, so $\varphi = \theta + 2\pi k$. If $s = -r$, then $\cos\varphi = -\cos\theta = \cos(\theta + \pi)$, and the same holds for the sine, so $\varphi = \theta + \pi + 2\pi k$.
 :::
 
 ::: example ex:plr-names (Four names)

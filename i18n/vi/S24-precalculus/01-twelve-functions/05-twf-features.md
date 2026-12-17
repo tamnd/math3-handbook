@@ -1,7 +1,7 @@
 ---
 title: "Những đặc điểm giúp phân biệt các đồ thị"
 source: content/S24-precalculus/01-twelve-functions/05-twf-features.md
-source_hash: "04497c3c"
+source_hash: "a166899a"
 translator: agent
 reviewed_by: ""
 ---

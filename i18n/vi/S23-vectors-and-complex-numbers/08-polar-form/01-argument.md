@@ -1,7 +1,7 @@
 ---
 title: Acgumen
 source: content/S23-vectors-and-complex-numbers/08-polar-form/01-argument.md
-source_hash: "48610705"
+source_hash: "c95c06cf"
 translator: agent
 reviewed_by: ""
 ---

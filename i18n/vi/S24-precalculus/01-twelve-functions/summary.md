@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S24-precalculus/01-twelve-functions/summary.md
-source_hash: "2cf2d91b"
+source_hash: "bddd282a"
 translator: agent
 reviewed_by: ""
 ---

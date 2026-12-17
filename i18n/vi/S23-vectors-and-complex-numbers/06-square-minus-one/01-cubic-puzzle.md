@@ -1,7 +1,7 @@
 ---
 title: Một câu đố từ năm 1572
 source: content/S23-vectors-and-complex-numbers/06-square-minus-one/01-cubic-puzzle.md
-source_hash: "82293235"
+source_hash: "64e8e4f0"
 translator: agent
 reviewed_by: ""
 ---

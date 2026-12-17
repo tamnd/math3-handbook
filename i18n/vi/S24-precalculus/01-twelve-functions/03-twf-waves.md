@@ -1,7 +1,7 @@
 ---
 title: "Sin và côsin"
 source: content/S24-precalculus/01-twelve-functions/03-twf-waves.md
-source_hash: "0df1a223"
+source_hash: "2a17d18b"
 translator: agent
 reviewed_by: ""
 ---

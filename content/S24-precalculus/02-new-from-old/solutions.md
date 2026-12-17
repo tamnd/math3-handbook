@@ -6,7 +6,7 @@ title: Solutions
 
 ::: answer chk:nfo-sums-products
 1. The root needs $x \ge -2$, and the fraction needs $x \neq 0$. The domain is $x \ge -2$ with $x \neq 0$.
-2. Since $-1 \le \cos x \le 1$, the graph lies between $y = 2x - 1$ and $y = 2x + 1$. It touches the upper line where $\cos x = 1$, at $x = 2k\pi$, and the lower line where $\cos x = -1$, at $x = (2k + 1)\pi$, for whole numbers $k$.
+2. Since $-1 \le \cos x \le 1$, the graph lies between $y = 2x - 1$ and $y = 2x + 1$. It touches the upper line where $\cos x = 1$, at $x = 2k\pi$, and the lower line where $\cos x = -1$, at $x = (2k + 1)\pi$, for integers $k$.
 3. $x^3$ is odd and $\cos x$ is even, so $x^3 \cos x$ is odd by @prop:nfo-parity. The sum $x + \cos x$ is neither: its value at 0 is $1 \neq 0$, so it is not odd, and its values at 1 and $-1$ are about $1.54$ and $-0.46$, so it is not even.
 4. $e^x > 0$ for all $x$, so $(x - 2) e^x$ has the sign of $x - 2$. It is positive for $x > 2$.
 :::
@@ -102,7 +102,7 @@ The midline is halfway between 1 and 5, and the amplitude is half the distance. 
 :::
 
 ::: solution exr:nfo-wave-fit
-The amplitude is $a = \frac{5 - 1}{2} = 2$ and the midline is $d = 3$. The period $\frac{2\pi}{b} = 4$ gives $b = \frac{\pi}{2}$. The top of the sine is at $b(x - c) = \frac{\pi}{2}$, and we want it at $x = 1$: $\frac{\pi}{2}(1 - c) = \frac{\pi}{2}$, so $c = 0$. One answer is $y = 2 \sin \frac{\pi x}{2} + 3$. Any $c = 4k$ with a whole number $k$ works too.
+The amplitude is $a = \frac{5 - 1}{2} = 2$ and the midline is $d = 3$. The period $\frac{2\pi}{b} = 4$ gives $b = \frac{\pi}{2}$. The top of the sine is at $b(x - c) = \frac{\pi}{2}$, and we want it at $x = 1$: $\frac{\pi}{2}(1 - c) = \frac{\pi}{2}$, so $c = 0$. One answer is $y = 2 \sin \frac{\pi x}{2} + 3$. Any $c = 4k$ with an integer $k$ works too.
 :::
 
 ::: hint exr:nfo-cos-ratio
@@ -118,7 +118,7 @@ Both roots need a condition on $\sin x$. Which numbers meet both?
 :::
 
 ::: solution exr:nfo-two-roots
-The first root needs $\sin x \ge 0$ and the second needs $\sin x \le 0$. Both hold only where $\sin x = 0$, at $x = k\pi$ for whole numbers $k$. There the value is 0. So the graph is a row of single points $(k\pi, 0)$, with nothing between them.
+The first root needs $\sin x \ge 0$ and the second needs $\sin x \le 0$. Both hold only where $\sin x = 0$, at $x = k\pi$ for integers $k$. There the value is 0. So the graph is a row of single points $(k\pi, 0)$, with nothing between them.
 :::
 
 ::: hint exr:nfo-x-plus-sin

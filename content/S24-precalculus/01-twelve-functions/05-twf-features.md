@@ -71,7 +71,7 @@ The table lists the features of all twelve basic functions. The column "as $x \t
 | $\sin x$ | all $x$ | $-1 \le y \le 1$ | $k\pi$ | odd | yes | oscillates |
 | $\cos x$ | all $x$ | $-1 \le y \le 1$ | $\frac{\pi}{2} + k\pi$ | even | yes | oscillates |
 | $\lvert x \rvert$ | all $x$ | $y \ge 0$ | 0 | even | no | $\to \infty$ |
-| $\lfloor x \rfloor$ | all $x$ | whole numbers | $0 \le x < 1$ | neither | no | $\to \infty$ |
+| $\lfloor x \rfloor$ | all $x$ | integers | $0 \le x < 1$ | neither | no | $\to \infty$ |
 | $L(x)$ | all $x$ | $0 < y < 1$ | none | neither | yes | $\to 1$ |
 
 Read the symmetry column. The odd functions are $x$, $x^3$, $\frac{1}{x}$ and $\sin x$. The even functions are $x^2$, $\cos x$ and $|x|$. The other five are neither, although the logistic function has the half-turn symmetry of @prop:twf-logistic.

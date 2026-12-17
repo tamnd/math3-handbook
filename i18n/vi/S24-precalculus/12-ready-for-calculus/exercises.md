@@ -71,7 +71,7 @@ Tiền tăng $r\%$ mỗi năm. Quy tắc 70 nói rằng nó nhân đôi sau kho�
 :::
 
 ::: exercise exr:rfc-hump-general {level=3}
-Cho $k \ge 1$ là một số nguyên. Chứng tỏ rằng $x^k e^{-x}$ đồng biến trên $[0, k]$ và nghịch biến trên $[k, \infty)$, nên giá trị lớn nhất của nó với $x \ge 0$ là $\frac{k^k}{e^k}$. Phác họa các đường cong với $k = 1, 2, 3$ trên cùng một hệ trục.
+Cho $k \ge 1$ là một số tự nhiên. Chứng tỏ rằng $x^k e^{-x}$ đồng biến trên $[0, k]$ và nghịch biến trên $[k, \infty)$, nên giá trị lớn nhất của nó với $x \ge 0$ là $\frac{k^k}{e^k}$. Phác họa các đường cong với $k = 1, 2, 3$ trên cùng một hệ trục.
 :::
 
 ::: exercise exr:rfc-log-area {level=4}

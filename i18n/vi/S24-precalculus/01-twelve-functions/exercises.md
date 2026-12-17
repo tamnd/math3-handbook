@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S24-precalculus/01-twelve-functions/exercises.md
-source_hash: "de1e2775"
+source_hash: "d108e21b"
 translator: agent
 reviewed_by: ""
 ---

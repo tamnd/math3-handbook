@@ -20,7 +20,7 @@ title: Solutions
 
 ::: answer chk:pmc-cycloid
 1. $\left(2\left(\frac{\pi}{2} - 1\right), 2\right) = (\pi - 2, 2) \approx (1.14, 2)$.
-2. $y = r(1 - \cos t) = 0$ when $\cos t = 1$, that is, $t = 2\pi k$ for a whole number $k$. The point is then at $(2\pi kr, 0)$.
+2. $y = r(1 - \cos t) = 0$ when $\cos t = 1$, that is, $t = 2\pi k$ for an integer $k$. The point is then at $(2\pi kr, 0)$.
 3. The reflector reaches the top at $t = \pi$, when the wheel has moved $\pi r = 0.3\pi \approx 0.94$ metres.
 4. $r(1 - \cos t) = r$ when $\cos t = 0$, that is, $t = \frac{\pi}{2} + k\pi$.
 :::
@@ -114,7 +114,7 @@ At the origin, $\sin t = 0$ and $\sin\sqrt{2}\,t = 0$. What does that say about 
 :::
 
 ::: solution exr:pmc-never-closes
-If $x = \sin t = 0$, then $t = m\pi$ for a whole number $m$. If $y = \sin\sqrt{2}\,t = 0$, then $\sqrt{2}\,t = n\pi$ for a whole number $n$. If $t \ne 0$, then $m \ne 0$ and dividing gives $\sqrt{2} = \frac{n}{m}$, which is impossible because $\sqrt{2}$ is irrational. So $t = 0$. The curve leaves the origin and never comes back to it, so it does not repeat.
+If $x = \sin t = 0$, then $t = m\pi$ for an integer $m$. If $y = \sin\sqrt{2}\,t = 0$, then $\sqrt{2}\,t = n\pi$ for an integer $n$. If $t \ne 0$, then $m \ne 0$ and dividing gives $\sqrt{2} = \frac{n}{m}$, which is impossible because $\sqrt{2}$ is irrational. So $t = 0$. The curve leaves the origin and never comes back to it, so it does not repeat.
 :::
 
 ::: hint exr:pmc-ladder

@@ -1,7 +1,7 @@
 ---
 title: Tổng và tích của các căn của đơn vị
 source: content/S23-vectors-and-complex-numbers/10-roots-of-unity/03-sums-and-products.md
-source_hash: "ecf9ee86"
+source_hash: "8fcd11be"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ Cho $n \ge 1$. Tích của $n$ căn bậc $n$ khác nhau của đơn vị bằng
 :::
 
 ::: proof
-Theo @thm:uni-roots-of-unity, tích này là $\omega^0\,\omega^1 \cdots \omega^{n - 1} = \omega^{0 + 1 + \dots + (n - 1)} = \omega^{n(n - 1)/2}$. Nếu $n$ lẻ thì $\frac{n - 1}{2}$ là một số nguyên và $\omega^{n(n - 1)/2} = (\omega^n)^{(n - 1)/2} = 1 = (-1)^{n - 1}$. Nếu $n$ chẵn thì $\omega^{n/2} = \cos\pi + i\sin\pi = -1$, và $\omega^{n(n - 1)/2} = (\omega^{n/2})^{n - 1} = (-1)^{n - 1}$.
+Theo @thm:uni-roots-of-unity, tích này là $\omega^0\,\omega^1 \cdots \omega^{n - 1} = \omega^{0 + 1 + \dots + (n - 1)} = \omega^{n(n - 1)/2}$. Nếu $n$ lẻ thì $\frac{n - 1}{2}$ là một số tự nhiên và $\omega^{n(n - 1)/2} = (\omega^n)^{(n - 1)/2} = 1 = (-1)^{n - 1}$. Nếu $n$ chẵn thì $\omega^{n/2} = \cos\pi + i\sin\pi = -1$, và $\omega^{n(n - 1)/2} = (\omega^{n/2})^{n - 1} = (-1)^{n - 1}$.
 :::
 
 ::: lean prop:uni-product
@@ -99,7 +99,7 @@ Cho $n \ge 1$.
 ::: proof
 1. Mỗi lũy thừa $\zeta^j$ là một căn bậc $n$ của đơn vị, vì $(\zeta^j)^n = (\zeta^n)^j = 1$. Giả sử $\zeta^j = \zeta^l$ với $0 \le j < l \le n - 1$. Khi đó $\zeta^{l - j} = 1$ với $0 < l - j < n$, điều này không thể xảy ra với một căn nguyên thủy. Vậy $n$ lũy thừa này khác nhau. Chỉ có $n$ căn của đơn vị (@thm:uni-roots-of-unity), nên các lũy thừa này là tất cả các căn.
 
-2. Theo @prop:uni-powers, $(\omega^k)^m = \omega^{km}$ bằng $1$ khi và chỉ khi $n$ chia hết $km$. Gọi $d$ là ước chung lớn nhất của $k$ và $n$. Nếu $d > 1$, lấy $m = \frac{n}{d}$. Khi đó $1 \le m < n$ và $km = \frac{k}{d}\,n$ là một bội của $n$, nên $\omega^k$ không nguyên thủy. Nếu $d = 1$ và $n$ chia hết $km$ thì $n$ chia hết $m$. Đây là một sự kiện của số học các số nguyên: nếu một số chia hết một tích và không có ước chung nào với một thừa số thì nó chia hết thừa số còn lại. Vậy số $m \ge 1$ nhỏ nhất thỏa mãn $(\omega^k)^m = 1$ là $m = n$, và $\omega^k$ là nguyên thủy. @fig:unity-primitive minh họa cả hai trường hợp với $n = 12$.
+2. Theo @prop:uni-powers, $(\omega^k)^m = \omega^{km}$ bằng $1$ khi và chỉ khi $n$ chia hết $km$. Gọi $d$ là ước chung lớn nhất của $k$ và $n$. Nếu $d > 1$, lấy $m = \frac{n}{d}$. Khi đó $1 \le m < n$ và $km = \frac{k}{d}\,n$ là một bội của $n$, nên $\omega^k$ không nguyên thủy. Nếu $d = 1$ và $n$ chia hết $km$ thì $n$ chia hết $m$. Đây là một sự kiện của số học các số tự nhiên: nếu một số chia hết một tích và không có ước chung nào với một thừa số thì nó chia hết thừa số còn lại. Vậy số $m \ge 1$ nhỏ nhất thỏa mãn $(\omega^k)^m = 1$ là $m = n$, và $\omega^k$ là nguyên thủy. @fig:unity-primitive minh họa cả hai trường hợp với $n = 12$.
 :::
 
 ::: lean prop:uni-primitive

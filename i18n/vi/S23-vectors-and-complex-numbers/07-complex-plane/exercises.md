@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S23-vectors-and-complex-numbers/07-complex-plane/exercises.md
-source_hash: "b6d52396"
+source_hash: "7c8cb8be"
 translator: agent
 reviewed_by: ""
 ---

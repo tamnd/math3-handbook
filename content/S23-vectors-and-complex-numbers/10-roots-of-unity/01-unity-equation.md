@@ -9,7 +9,7 @@ The equation $z^2 = 1$ has the two solutions $1$ and $-1$. The equation $z^4 = 1
 A solution is not $0$, because $0^n = 0$. So we can write it in [[polar-form]], $z = r(\cos\theta + i\sin\theta)$ with $r > 0$. By [[de-moivre-formula|De Moivre's formula]],
 $$ z^n = r^n(\cos n\theta + i\sin n\theta). $$
 The number $1$ has the modulus $1$ and the argument $0$. Two numbers in polar form are equal exactly when they have the same modulus and their angles differ by a whole multiple of $2\pi$ (Chapter 8). So $z^n = 1$ exactly when
-$$ r^n = 1 \quad\text{and}\quad n\theta = 2\pi k \text{ for a whole number } k. $$
+$$ r^n = 1 \quad\text{and}\quad n\theta = 2\pi k \text{ for an integer } k. $$
 The modulus $r$ is a positive real number, and the only positive real number with $r^n = 1$ is $r = 1$. The angle is $\theta = \frac{2\pi k}{n}$.
 
 So all solutions lie on the unit circle, at the angles $0, \frac{2\pi}{n}, \frac{4\pi}{n}, \dots$. From one value of $k$ to the next the angle grows by $\frac{2\pi}{n}$. At $k = n$ the angle is $2\pi$, and we are back at the point $1$ of $k = 0$. Thus the values $k = 0, 1, \dots, n - 1$ give all solutions. They give $n$ different points, because their angles lie in the interval $[0, 2\pi)$ and are all different.
@@ -36,7 +36,7 @@ They lie on the unit circle. For $n \ge 3$ they are the vertices of a regular po
 :::
 
 ::: proof
-The computation before the definition shows that $z^n = 1$ exactly when $z = \cos\frac{2\pi k}{n} + i\sin\frac{2\pi k}{n}$ for a whole number $k$. It also shows that $k = 0, 1, \dots, n - 1$ give $n$ different numbers, and all of them. By De Moivre's formula these numbers are $\omega^k$.
+The computation before the definition shows that $z^n = 1$ exactly when $z = \cos\frac{2\pi k}{n} + i\sin\frac{2\pi k}{n}$ for an integer $k$. It also shows that $k = 0, 1, \dots, n - 1$ give $n$ different numbers, and all of them. By De Moivre's formula these numbers are $\omega^k$.
 
 For the polygon, multiplication by $\omega$ turns the plane about $0$ by $\frac{2\pi}{n}$ (Chapter 8). It takes $\omega^k$ to $\omega^{k + 1}$ for each $k$, and it takes $\omega^{n - 1}$ to $\omega^n = 1$. So it takes each side of the polygon $1, \omega, \dots, \omega^{n - 1}$ to the next side, and each angle to the next angle. A turn keeps lengths and angles. So all sides are equal, all angles are equal, and the polygon is regular (@fig:unity-polygons).
 :::
@@ -75,7 +75,7 @@ Let $n \ge 1$, and let $\omega$ be as in @eq:uni-omega.
 :::
 
 ::: proof
-1. By @eq:uni-roots, $\omega^j = \cos\frac{2\pi j}{n} + i\sin\frac{2\pi j}{n}$, and this is $1$ exactly when $\frac{2\pi j}{n}$ is a whole multiple of $2\pi$, that is when $\frac{j}{n}$ is a whole number.
+1. By @eq:uni-roots, $\omega^j = \cos\frac{2\pi j}{n} + i\sin\frac{2\pi j}{n}$, and this is $1$ exactly when $\frac{2\pi j}{n}$ is an integer multiple of $2\pi$, that is when $\frac{j}{n}$ is an integer.
 
 2. If $z^n = 1$ and $w^n = 1$, then $(zw)^n = z^n w^n = 1$.
 

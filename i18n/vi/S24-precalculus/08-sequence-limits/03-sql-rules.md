@@ -35,7 +35,7 @@ $$ \left|\frac{1}{b_n} - \frac{1}{B}\right| = \frac{|B - b_n|}{|b_n|\,|B|} < \fr
 Cho $\varepsilon > 0$, từ một chỉ số nào đó trở đi $|b_n - B| < \frac{B^2 \varepsilon}{2}$, và khi đó vế trái nhỏ hơn $\varepsilon$. Vậy $\frac{1}{b_n} \to \frac1B$. Phần 3 với $a_n$ và $\frac{1}{b_n}$ cho $\frac{a_n}{b_n} \to \frac{A}{B}$.
 :::
 
-Với $\frac1n \to 0$ và phần 3, ta được $\frac{1}{n^2} = \frac1n \cdot \frac1n \to 0$, và bằng quy nạp $\frac{1}{n^k} \to 0$ với mọi số nguyên $k \ge 1$.
+Với $\frac1n \to 0$ và phần 3, ta được $\frac{1}{n^2} = \frac1n \cdot \frac1n \to 0$, và bằng quy nạp $\frac{1}{n^k} \to 0$ với mọi số tự nhiên $k \ge 1$.
 
 ::: example ex:sql-divide (Chia cho lũy thừa cao nhất)
 Tìm giới hạn của $a_n = \frac{3n^2 + 1}{n^2 - 5n}$ với $n \ge 6$.

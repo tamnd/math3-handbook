@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S24-precalculus/01-twelve-functions/solutions.md
-source_hash: "70c23146"
+source_hash: "05aca5a2"
 translator: agent
 reviewed_by: ""
 ---

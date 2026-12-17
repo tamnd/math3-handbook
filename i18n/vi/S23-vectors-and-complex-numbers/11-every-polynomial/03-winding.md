@@ -1,7 +1,7 @@
 ---
 title: Vì sao định lý đúng
 source: content/S23-vectors-and-complex-numbers/11-every-polynomial/03-winding.md
-source_hash: "be1c4473"
+source_hash: "3dd0c346"
 translator: agent
 reviewed_by: ""
 ---

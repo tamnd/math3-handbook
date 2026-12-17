@@ -51,7 +51,7 @@ Is $\sin x + \cos x$ bounded? Is $x \sin x$ bounded? Prove your answers.
 :::
 
 ::: exercise exr:twf-name {level=2}
-Name the basic function with the given features. (a) It is defined for all $x$, it is odd and it is bounded. (b) Its domain is $x > 0$ and its range is all real numbers. (c) Its range is the set of whole numbers. (d) It is never zero, and its range is $y > 0$.
+Name the basic function with the given features. (a) It is defined for all $x$, it is odd and it is bounded. (b) Its domain is $x > 0$ and its range is all real numbers. (c) Its range is the set of integers. (d) It is never zero, and its range is $y > 0$.
 :::
 
 ::: exercise exr:twf-logistic-inverse {level=3}
@@ -59,7 +59,7 @@ Let $0 < y < 1$. Solve the equation $L(x) = y$ for $x$. Show that the inverse of
 :::
 
 ::: exercise exr:twf-ceiling {level=3}
-The ceiling $\lceil x \rceil$ of a real number $x$ is the smallest whole number that is greater than or equal to $x$. (a) Show that $\lceil x \rceil = -\lfloor -x \rfloor$. (b) Show that the price of the letter in @ex:twf-postage is $1.20 \lceil \frac{w}{20} \rceil$ euros for every weight $w > 0$, including the multiples of 20.
+The ceiling $\lceil x \rceil$ of a real number $x$ is the smallest integer that is greater than or equal to $x$. (a) Show that $\lceil x \rceil = -\lfloor -x \rfloor$. (b) Show that the price of the letter in @ex:twf-postage is $1.20 \lceil \frac{w}{20} \rceil$ euros for every weight $w > 0$, including the multiples of 20.
 :::
 
 ::: exercise exr:twf-frac-part {level=3}

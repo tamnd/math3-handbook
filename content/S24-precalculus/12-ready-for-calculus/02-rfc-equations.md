@@ -26,7 +26,7 @@ The last argument is the second tool: the difference $2^x - x - 2$ changes sign 
 
 ## The sign change theorem
 
-S17 used @thm:pgr-ivt for polynomials: a polynomial that changes sign has a zero in between. The same holds for every function whose graph has no breaks, in this sense. A function $f$ is *continuous* on $[a, b]$ if whenever a sequence $x_n$ in $[a, b]$ tends to $c$, the values $f(x_n)$ tend to $f(c)$. Every function that is built from the basic functions of Chapter 1 by sums, products, quotients and compositions has this property at every point of its domain. The floor function does not: $\lfloor x \rfloor$ jumps at each whole number.
+S17 used @thm:pgr-ivt for polynomials: a polynomial that changes sign has a zero in between. The same holds for every function whose graph has no breaks, in this sense. A function $f$ is *continuous* on $[a, b]$ if whenever a sequence $x_n$ in $[a, b]$ tends to $c$, the values $f(x_n)$ tend to $f(c)$. Every function that is built from the basic functions of Chapter 1 by sums, products, quotients and compositions has this property at every point of its domain. The floor function does not: $\lfloor x \rfloor$ jumps at each integer.
 
 ::: theorem thm:rfc-sign-change (A sign change traps a zero)
 Let $f$ be continuous on $[a, b]$ with $f(a)$ and $f(b)$ of opposite signs. Then $f(c) = 0$ for some $c$ with $a < c < b$.

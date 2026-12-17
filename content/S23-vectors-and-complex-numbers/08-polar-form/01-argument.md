@@ -16,7 +16,7 @@ $$ \cos\theta = \frac{a}{|z|} \quad\text{and}\quad \sin\theta = \frac{b}{|z|}. $
 
 So $\theta$ is an argument of $z$ when the ray from $0$ at the angle $\theta$ passes through $z$. Each $z \ne 0$ has an argument, because $z/|z|$ is a point of the unit circle, and each point of the unit circle is $\cos\theta + i\sin\theta$ for some angle $\theta$. The number $0$ has no argument: it has no direction.
 
-An argument is not unique. The sine and the cosine do not change when we add $2\pi$ to the angle, so with $\theta$ the numbers $\theta + 2\pi$, $\theta - 2\pi$, $\theta + 4\pi$, and so on, are arguments too (@fig:polar-argument). Conversely, two angles with the same sine and the same cosine give the same point of the unit circle, so they differ by a whole number of full turns. So the arguments of $z$ are exactly the numbers $\theta + 2\pi k$, where $k$ is an integer.
+An argument is not unique. The sine and the cosine do not change when we add $2\pi$ to the angle, so with $\theta$ the numbers $\theta + 2\pi$, $\theta - 2\pi$, $\theta + 4\pi$, and so on, are arguments too (@fig:polar-argument). Conversely, two angles with the same sine and the same cosine give the same point of the unit circle, so they differ by an integer number of full turns. So the arguments of $z$ are exactly the numbers $\theta + 2\pi k$, where $k$ is an integer.
 
 ::: figure fig:polar-argument {fig=s23-polar-argument width=0.95}
 Three arguments of $z = -1 + \sqrt{3}\,i$. (a) The turn through $2\pi/3$. (b) One full turn more, $2\pi/3 + 2\pi$. (c) The clockwise turn $-4\pi/3$. All three turns end on the same ray.

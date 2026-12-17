@@ -53,7 +53,7 @@ Find the set of points $z$ with $|z + 1| = |z - 3i|$. Give its equation in $x$ a
 :::
 
 ::: exercise exr:plane-lattice {level=2}
-Find all complex numbers $z = a + bi$ with whole numbers $a$ and $b$ and $|z| = 5$. How many are there? Draw them on the circle $|z| = 5$.
+Find all complex numbers $z = a + bi$ with integers $a$ and $b$ and $|z| = 5$. How many are there? Draw them on the circle $|z| = 5$.
 :::
 
 ::: exercise exr:plane-sqrt-modulus {level=2}

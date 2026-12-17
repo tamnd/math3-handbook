@@ -86,7 +86,7 @@ $$ \sum_{k = 0}^{n - 1} \cos\left(\alpha + \frac{2\pi k}{n}\right) = 0 \quad\tex
 :::
 
 ::: exercise exr:uni-order-divides {level=3}
-Cho $\zeta$ là một căn bậc $n$ của đơn vị, và gọi $d$ là số nguyên nhỏ nhất $d \ge 1$ thỏa mãn $\zeta^d = 1$. Chứng minh rằng $d$ chia hết $n$, và $\zeta$ là một căn nguyên thủy bậc $d$ của đơn vị. Kiểm tra cách đếm $12 = 1 + 1 + 2 + 2 + 2 + 4$ cho các căn bậc mười hai của đơn vị trong @fig:unity-primitive.
+Cho $\zeta$ là một căn bậc $n$ của đơn vị, và gọi $d$ là số tự nhiên nhỏ nhất $d \ge 1$ thỏa mãn $\zeta^d = 1$. Chứng minh rằng $d$ chia hết $n$, và $\zeta$ là một căn nguyên thủy bậc $d$ của đơn vị. Kiểm tra cách đếm $12 = 1 + 1 + 2 + 2 + 2 + 4$ cho các căn bậc mười hai của đơn vị trong @fig:unity-primitive.
 :::
 
 ::: exercise exr:uni-circle-triangle {level=3}

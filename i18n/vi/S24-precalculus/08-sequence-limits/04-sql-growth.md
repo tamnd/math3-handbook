@@ -11,7 +11,7 @@ Một số dãy không có giới hạn vì chúng tăng vượt mọi cận, nh
 ## Dần tới vô cực
 
 ::: definition def:sql-infinity (Dần tới vô cực)
-Một dãy $a_n$ **dần tới vô cực** nếu với mọi mức $M$ có một số nguyên $N$ sao cho
+Một dãy $a_n$ **dần tới vô cực** nếu với mọi mức $M$ có một số tự nhiên $N$ sao cho
 $$ a_n > M \quad \text{với mọi } n \ge N. $$
 Ta viết $a_n \to \infty$ hoặc $\lim_{n \to \infty} a_n = \infty$. Tương tự, $a_n \to -\infty$ nếu với mọi $M$ các số hạng nhỏ hơn $M$ từ một chỉ số nào đó trở đi.
 :::
@@ -53,7 +53,7 @@ Cho $a_n > 0$ với mọi $n$, và giả sử $\frac{a_{n+1}}{a_n} \to \rho$ v�
 Tiêu chuẩn này so sánh dãy với một cấp số nhân. Nó không nói gì khi $\rho = 1$: các tỉ số của $\frac1n$ và của $1$ đều dần tới 1, và chỉ dãy thứ nhất dần tới 0.
 
 ::: proposition prop:sql-ladder (Bậc thang tăng trưởng)
-Cho $k \ge 1$ là một số nguyên và $b > 1$. Khi đó
+Cho $k \ge 1$ là một số tự nhiên và $b > 1$. Khi đó
 $$ \frac{\log_2 n}{n} \to 0, \qquad \frac{n^k}{b^n} \to 0, \qquad \frac{b^n}{n!} \to 0, \qquad \frac{n!}{n^n} \to 0. $$
 Vậy mỗi dãy $\log_2 n$, $n^k$, $b^n$, $n!$ và $n^n$ tăng nhanh hơn dãy đứng trước nó.
 :::
@@ -67,7 +67,7 @@ Với $a_n = \frac{n!}{n^n}$, tỉ số là
 $$ \frac{(n + 1)!}{(n + 1)^{n+1}} \cdot \frac{n^n}{n!} = \frac{n^n}{(n + 1)^n} = \frac{1}{\left(1 + \frac1n\right)^n} \le \frac12, $$
 vì $\left(1 + \frac1n\right)^n \ge 1 + n \cdot \frac1n = 2$ theo @prop:dbl-bernoulli. Vậy $a_{n+1} \le \frac12 a_n$, và $0 < a_n \le \left(\frac12\right)^{n-1} a_1$ dần tới 0.
 
-Với lôgarit, gọi $k$ là số nguyên với $2^k \le n < 2^{k+1}$. Khi đó $k \le \log_2 n < k + 1$, nên
+Với lôgarit, gọi $k$ là số tự nhiên với $2^k \le n < 2^{k+1}$. Khi đó $k \le \log_2 n < k + 1$, nên
 $$ 0 \le \frac{\log_2 n}{n} < \frac{k + 1}{2^k} = 2 \cdot \frac{k + 1}{2^{k+1}}. $$
 Theo giới hạn thứ hai với $b = 2$, vế phải nhỏ hơn mọi $\varepsilon$ cho trước khi $k$ đủ lớn, chẳng hạn $k \ge K$. Mọi $n \ge 2^K$ đều có $k \ge K$, nên $\frac{\log_2 n}{n} < \varepsilon$ với những $n$ này.
 :::

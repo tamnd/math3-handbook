@@ -127,7 +127,7 @@ The ellipse $\frac{x^2}{9} + \frac{y^2}{4} = 1$ in its box. The dark dots come f
 :::
 
 ::: pitfall pit:rfc-window (One window, or one table, can hide the shape)
-In a window with $-10 \le x, y \le 10$, the graph of $x^2 e^{-x}$ is a wall near the $y$-axis and a flat line on the right: the hump is too low to see. A table at whole numbers can fail too: $\sin(\pi x)$ is 0 at every whole number, but 1 at $x = \frac12$. Find the frame first, and choose the window and the table from it.
+In a window with $-10 \le x, y \le 10$, the graph of $x^2 e^{-x}$ is a wall near the $y$-axis and a flat line on the right: the hump is too low to see. A table at integers can fail too: $\sin(\pi x)$ is 0 at every integer, but 1 at $x = \frac12$. Find the frame first, and choose the window and the table from it.
 :::
 
 ::: check chk:rfc-sketch

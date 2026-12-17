@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S24-precalculus/08-sequence-limits/summary.md
-source_hash: "8be86b8c"
+source_hash: "228e7e56"
 translator: agent
 reviewed_by: ""
 ---

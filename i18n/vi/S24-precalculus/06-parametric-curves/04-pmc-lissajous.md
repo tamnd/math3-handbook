@@ -1,7 +1,7 @@
 ---
 title: "Đường Lissajous"
 source: content/S24-precalculus/06-parametric-curves/04-pmc-lissajous.md
-source_hash: "8affe95b"
+source_hash: "c8a8ebce"
 translator: agent
 reviewed_by: ""
 ---

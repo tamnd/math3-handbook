@@ -1,7 +1,7 @@
 ---
 title: "Những phương trình mà đại số không giải được"
 source: content/S24-precalculus/12-ready-for-calculus/02-rfc-equations.md
-source_hash: "a141873b"
+source_hash: "bf176995"
 translator: agent
 reviewed_by: ""
 ---

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một sợi dây dài 20 mét căng thành một hình chữ nhật trên mặt đất. Nếu các cạnh là 1 và 9 thì diện tích là 9 mét vuông. Với các cạnh 2 và 8 nó là 16, với 3 và 7 là 21, với 4 và 6 là 24, và với 5 và 5 là 25. Diện tích lớn dần khi tiến về hình vuông. Nhưng các cạnh không nhất thiết là số nguyên. Liệu các cạnh 4.9 và 5.1, hay những cạnh nào đó chưa ai thử, có thể cho diện tích lớn hơn 25 không? Một bảng số không giải quyết được câu hỏi này, vì có vô số hình chữ nhật. Ta cần một chứng minh đúng cho tất cả chúng cùng một lúc.
+Một sợi dây dài 20 mét căng thành một hình chữ nhật trên mặt đất. Nếu các cạnh là 1 và 9 thì diện tích là 9 mét vuông. Với các cạnh 2 và 8 nó là 16, với 3 và 7 là 21, với 4 và 6 là 24, và với 5 và 5 là 25. Diện tích lớn dần khi tiến về hình vuông. Nhưng các cạnh không nhất thiết là số tự nhiên. Liệu các cạnh 4.9 và 5.1, hay những cạnh nào đó chưa ai thử, có thể cho diện tích lớn hơn 25 không? Một bảng số không giải quyết được câu hỏi này, vì có vô số hình chữ nhật. Ta cần một chứng minh đúng cho tất cả chúng cùng một lúc.
 
 ::: figure fig:ieq-opening {fig=s24-ieq-opening width=0.95}
 Các hình chữ nhật có chu vi 20. Bên trái: các hình chữ nhật 2 nhân 8, 5 nhân 5 và 8 nhân 2 vẽ từ cùng một góc. Các góc đối diện của chúng nằm trên đường thẳng $x + y = 10$, và hình vuông (tô bóng) có diện tích 25. Bên phải: diện tích $A = x(10 - x)$ theo cạnh $x$. Các chấm là những hình chữ nhật có cạnh nguyên, và đỉnh của đường cong nằm tại $(5, 25)$.

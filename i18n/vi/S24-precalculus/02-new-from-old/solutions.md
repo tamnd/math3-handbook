@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S24-precalculus/02-new-from-old/solutions.md
-source_hash: "71d6c640"
+source_hash: "c62fedd0"
 translator: agent
 reviewed_by: ""
 ---

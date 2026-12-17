@@ -51,18 +51,18 @@ Các sai số $e - \left(1 + \frac1n\right)^n$ và $e - s_n$ trên thang lôgari
 Chuỗi hội tụ nhanh không chỉ dùng để tính $e$. Sai số của nó nhỏ đến mức $e$ không thể là một phân số.
 
 ::: theorem thm:sql-e-irrational (e là số vô tỉ)
-Số $e$ không phải là thương $\frac{p}{q}$ của hai số nguyên.
+Số $e$ không phải là thương $\frac{p}{q}$ của hai số tự nhiên.
 :::
 
 ::: proof
-Giả sử $e = \frac{p}{q}$ với các số nguyên $p$ và $q \ge 1$. Vì $2 < e < 3$, $e$ không phải là số nguyên, nên $q \ge 2$. Lấy $j = q$ trong @thm:enum-series:
+Giả sử $e = \frac{p}{q}$ với các số tự nhiên $p$ và $q \ge 1$. Vì $2 < e < 3$, $e$ không phải là số tự nhiên, nên $q \ge 2$. Lấy $j = q$ trong @thm:enum-series:
 $$ s_q < e \le s_q + \frac{1}{q! \cdot q}. $$
-Nhân với $q!$. Số $M = q!\,s_q = q! + q! + \frac{q!}{2!} + \dots + \frac{q!}{q!}$ là số nguyên, vì mỗi $\frac{q!}{k!}$ với $k \le q$ là số nguyên. Số $q!\,e = (q - 1)!\,p$ cũng là số nguyên. Nhưng
+Nhân với $q!$. Số $M = q!\,s_q = q! + q! + \frac{q!}{2!} + \dots + \frac{q!}{q!}$ là số tự nhiên, vì mỗi $\frac{q!}{k!}$ với $k \le q$ là số tự nhiên. Số $q!\,e = (q - 1)!\,p$ cũng là số tự nhiên. Nhưng
 $$ M < q!\,e \le M + \frac{1}{q} \le M + \frac12, $$
-và không có số nguyên nào lớn hơn hẳn $M$ mà lại không vượt quá $M + \frac12$. Vậy $e$ không phải là một phân số.
+và không có số tự nhiên nào lớn hơn hẳn $M$ mà lại không vượt quá $M + \frac12$. Vậy $e$ không phải là một phân số.
 :::
 
-Chứng minh này thành công vì chuỗi hội tụ nhanh. Với dãy chậm $a_n$, cùng ý tưởng ấy thất bại: sai số $\frac{e}{2n}$ của nó quá lớn để kẹp được một số nguyên.
+Chứng minh này thành công vì chuỗi hội tụ nhanh. Với dãy chậm $a_n$, cùng ý tưởng ấy thất bại: sai số $\frac{e}{2n}$ của nó quá lớn để kẹp được một số tự nhiên.
 
 ## Pi như giới hạn của các đa giác
 
@@ -75,7 +75,7 @@ Các đa giác đều 6 cạnh và 12 cạnh nội tiếp đường tròn đơn 
 :::
 
 ::: proposition prop:sql-pi (Các đa giác dần tới đường tròn)
-Với mọi số nguyên $n \ge 3$,
+Với mọi số tự nhiên $n \ge 3$,
 $$ \pi - \frac{\pi^3}{2n^2} \le n\sin\frac{\pi}{n} < \pi, \qquad \text{nên} \qquad \lim_{n \to \infty} n\sin\frac{\pi}{n} = \pi. $$
 :::
 

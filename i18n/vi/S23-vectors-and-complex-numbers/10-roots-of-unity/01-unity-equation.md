@@ -1,7 +1,7 @@
 ---
 title: Căn của đơn vị
 source: content/S23-vectors-and-complex-numbers/10-roots-of-unity/01-unity-equation.md
-source_hash: "8924b998"
+source_hash: "3eba03bf"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Môđun $r$ là một số thực dương, và số thực dương duy nhất th
 Vậy mọi nghiệm đều nằm trên đường tròn đơn vị, tại các góc $0, \frac{2\pi}{n}, \frac{4\pi}{n}, \dots$. Mỗi lần $k$ tăng thêm 1, góc tăng thêm $\frac{2\pi}{n}$. Khi $k = n$, góc bằng $2\pi$, và ta quay về điểm $1$ ứng với $k = 0$. Do đó các giá trị $k = 0, 1, \dots, n - 1$ cho tất cả các nghiệm. Chúng cho $n$ điểm khác nhau, vì các góc tương ứng nằm trong khoảng $[0, 2\pi)$ và đôi một khác nhau.
 
 ::: definition def:uni-root-of-unity (Căn của đơn vị)
-Cho $n \ge 1$ là một số nguyên. Số phức $z$ thỏa mãn $z^n = 1$ được gọi là một **căn của đơn vị** bậc $n$.
+Cho $n \ge 1$ là một số tự nhiên. Số phức $z$ thỏa mãn $z^n = 1$ được gọi là một **căn của đơn vị** bậc $n$.
 :::
 
 ::: lean def:uni-root-of-unity
@@ -34,7 +34,7 @@ Các căn bậc tám của đơn vị là các lũy thừa của $\omega = \cos\
 :::
 
 ::: theorem thm:uni-roots-of-unity (Các căn bậc n của đơn vị)
-Cho $n \ge 1$ là một số nguyên, và $\omega$ như trong @eq:uni-omega. Phương trình $z^n = 1$ có đúng $n$ nghiệm,
+Cho $n \ge 1$ là một số tự nhiên, và $\omega$ như trong @eq:uni-omega. Phương trình $z^n = 1$ có đúng $n$ nghiệm,
 $$ \omega^k = \cos\frac{2\pi k}{n} + i\sin\frac{2\pi k}{n}, \qquad k = 0, 1, \dots, n - 1. $$ {#eq:uni-roots}
 Chúng nằm trên đường tròn đơn vị. Với $n \ge 3$, chúng là các đỉnh của một đa giác đều có $n$ cạnh và có một đỉnh tại $1$.
 :::

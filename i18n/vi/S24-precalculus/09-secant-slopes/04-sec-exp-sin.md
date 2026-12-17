@@ -20,7 +20,7 @@ Các hệ số góc từ bên phải giảm xuống và các hệ số góc từ
 Các dây cung của @prop:enum-chord trong S18 đến từ hai dãy $\left(1 + \frac1k\right)^k$ và $\left(1 + \frac1k\right)^{k+1}$, dần tới $e$ theo @prop:sql-e-limit. Chúng cho các cận $1 < \frac{e^h - 1}{h} < \frac{1}{1 - h}$ với các bước $h = \frac1k$. Các bước khác nằm giữa hai bước như vậy.
 
 ::: lemma lem:sec-exp-bounds (Các cận cho dây cung của e mũ x)
-Cho $0 < |h| \le \frac12$, và gọi $k$ là số nguyên với $k \le \frac{1}{|h|} < k + 1$. Khi đó $k \ge 2$ và
+Cho $0 < |h| \le \frac12$, và gọi $k$ là số tự nhiên với $k \le \frac{1}{|h|} < k + 1$. Khi đó $k \ge 2$ và
 $$ \frac{k - 1}{k + 1} < \frac{e^h - 1}{h} < \frac{k + 1}{k - 1}. $$
 :::
 
@@ -39,7 +39,7 @@ Trường hợp thứ nhất cho $\frac{k}{k + 1} < \frac{e^u - 1}{u} < \frac{k 
 :::
 
 ::: proof
-Trước hết cho $a = 0$, và cho $h_n \ne 0$ với $h_n \to 0$. Từ một chỉ số nào đó trở đi, $|h_n| \le \frac12$. Gọi $k_n$ là số nguyên của @lem:sec-exp-bounds. Khi đó $k_n + 1 > \frac{1}{|h_n|}$, và $\frac{1}{|h_n|} \to \infty$ theo @prop:sql-reciprocal, nên $k_n \to \infty$. Các cận của bổ đề là
+Trước hết cho $a = 0$, và cho $h_n \ne 0$ với $h_n \to 0$. Từ một chỉ số nào đó trở đi, $|h_n| \le \frac12$. Gọi $k_n$ là số tự nhiên của @lem:sec-exp-bounds. Khi đó $k_n + 1 > \frac{1}{|h_n|}$, và $\frac{1}{|h_n|} \to \infty$ theo @prop:sql-reciprocal, nên $k_n \to \infty$. Các cận của bổ đề là
 $$ \frac{k_n - 1}{k_n + 1} = 1 - \frac{2}{k_n + 1} \qquad \text{và} \qquad \frac{k_n + 1}{k_n - 1} = 1 + \frac{2}{k_n - 1}, $$
 và cả hai đều dần tới 1. Định lý kẹp @thm:sql-squeeze cho $\frac{e^{h_n} - 1}{h_n} \to 1$.
 

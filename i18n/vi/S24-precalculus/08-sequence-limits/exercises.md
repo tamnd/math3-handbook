@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S24-precalculus/08-sequence-limits/exercises.md
-source_hash: "2f054e11"
+source_hash: "d3359dfc"
 translator: agent
 reviewed_by: ""
 ---

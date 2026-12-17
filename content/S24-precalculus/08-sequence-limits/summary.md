@@ -16,4 +16,4 @@ title: Summary
 
 ## Symbols
 
-$\lim_{n \to \infty} a_n = L$ and $a_n \to L$ say that the sequence $a_n$ has the limit $L$. $a_n \to \infty$ says that it tends to infinity, and $\infty$ is not a number. The Greek letter $\varepsilon$ is a tolerance, and $N$ an index from which the terms are within it. The cobweb of a rule is drawn with the graph of $g$ and the line $y = x$. $\lfloor x \rfloor$ is the largest whole number at most $x$. $p_n = n\sin\frac{\pi}{n}$ is half the perimeter of the regular polygon with $n$ sides inside the unit circle.
+$\lim_{n \to \infty} a_n = L$ and $a_n \to L$ say that the sequence $a_n$ has the limit $L$. $a_n \to \infty$ says that it tends to infinity, and $\infty$ is not a number. The Greek letter $\varepsilon$ is a tolerance, and $N$ an index from which the terms are within it. The cobweb of a rule is drawn with the graph of $g$ and the line $y = x$. $\lfloor x \rfloor$ is the largest integer at most $x$. $p_n = n\sin\frac{\pi}{n}$ is half the perimeter of the regular polygon with $n$ sides inside the unit circle.

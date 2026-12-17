@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/S24-precalculus/06-parametric-curves/solutions.md
-source_hash: "a4d3c101"
+source_hash: "8de1d56d"
 translator: agent
 reviewed_by: ""
 ---

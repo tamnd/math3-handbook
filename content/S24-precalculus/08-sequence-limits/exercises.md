@@ -27,7 +27,7 @@ Let $a_n \ge 0$ for every $n$, and let $a_n \to L$. Prove that $L \ge 0$. Use th
 :::
 
 ::: exercise exr:sql-squeeze-use {level=2}
-Use the squeeze to find the limits: (a) $\frac{2 + \sin n}{n^2}$; (b) $\frac{(-1)^n}{\sqrt{n}}$; (c) $\frac{n + \cos n}{n}$; (d) $\frac{\lfloor 10n/3 \rfloor}{n}$, where $\lfloor x \rfloor$ is the largest whole number at most $x$.
+Use the squeeze to find the limits: (a) $\frac{2 + \sin n}{n^2}$; (b) $\frac{(-1)^n}{\sqrt{n}}$; (c) $\frac{n + \cos n}{n}$; (d) $\frac{\lfloor 10n/3 \rfloor}{n}$, where $\lfloor x \rfloor$ is the largest integer at most $x$.
 :::
 
 ::: exercise exr:sql-conjugate {level=2}

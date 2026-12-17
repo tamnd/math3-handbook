@@ -1,7 +1,7 @@
 ---
 title: "Phác họa một đồ thị từ các mảnh của nó"
 source: content/S24-precalculus/12-ready-for-calculus/01-rfc-sketch.md
-source_hash: "c1a4df0c"
+source_hash: "c36f85d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,11 +25,11 @@ Bốn câu hỏi đầu cho ta khung của đồ thị, và bảng giá trị l�
 Bậc thang của Chương 8 nói rằng $\frac{n^k}{b^n} \to 0$ với mọi số nguyên $k \ge 1$ và mọi $b > 1$. Để phác họa, ta cần điều này với mọi số thực $x$ lớn. Ta nói rằng $f(x)$ *dần tới $L$ khi $x$ tăng* nếu với mọi dung sai $\varepsilon > 0$ có một số $X$ sao cho $|f(x) - L| < \varepsilon$ với mọi $x > X$. Đây là định nghĩa của @sec:sql-tends với một số thực $x$ thay cho chỉ số $n$, và N1 nghiên cứu nó một cách đầy đủ.
 
 ::: proposition prop:rfc-ends (Lũy thừa thua e mũ x)
-Với mọi số nguyên $k \ge 1$, $x^k e^{-x}$ dần tới 0 khi $x$ tăng.
+Với mọi số tự nhiên $k \ge 1$, $x^k e^{-x}$ dần tới 0 khi $x$ tăng.
 :::
 
 ::: proof
-Cho $x \ge 1$, và cho $n$ là số nguyên với $n \le x < n + 1$. Khi đó $x^k < (n + 1)^k$ và $e^{-x} \le e^{-n}$, nên
+Cho $x \ge 1$, và cho $n$ là số tự nhiên với $n \le x < n + 1$. Khi đó $x^k < (n + 1)^k$ và $e^{-x} \le e^{-n}$, nên
 $$ 0 < x^k e^{-x} < (n + 1)^k e^{-n} = e \cdot \frac{(n + 1)^k}{e^{n+1}}. $$
 Theo @prop:sql-ladder với $b = e$, dãy $\frac{m^k}{e^m}$ dần tới 0. Vậy với một $\varepsilon$ cho trước, có một $N$ sao cho $e \cdot \frac{m^k}{e^m} < \varepsilon$ với mọi $m \ge N$. Mọi $x > N$ đều có $n + 1 > N$, và khi đó $x^k e^{-x} < \varepsilon$.
 :::

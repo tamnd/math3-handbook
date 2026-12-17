@@ -9,7 +9,7 @@ reviewed_by: ""
 Những số $z$ nào thỏa mãn $z^3 = 8i$? Trên tập số thực, câu hỏi này vô nghĩa, vì $8i$ không phải là số thực. Trên tập số phức, câu hỏi có ba đáp số, và dạng lượng giác tìm ra chúng theo cùng cách như ở Mục 1.
 
 ::: definition def:uni-nth-root (Căn bậc n)
-Cho $w$ là một số phức và $n \ge 1$ là một số nguyên. Số phức $z$ thỏa mãn $z^n = w$ được gọi là một **căn bậc n** của $w$. Với $n = 2$ và $n = 3$, ta còn nói căn bậc hai và căn bậc ba.
+Cho $w$ là một số phức và $n \ge 1$ là một số tự nhiên. Số phức $z$ thỏa mãn $z^n = w$ được gọi là một **căn bậc n** của $w$. Với $n = 2$ và $n = 3$, ta còn nói căn bậc hai và căn bậc ba.
 :::
 
 ::: lean def:uni-nth-root

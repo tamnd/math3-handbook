@@ -36,7 +36,7 @@ $$ x = \sqrt[3]{2 + \sqrt{-121}} + \sqrt[3]{2 - \sqrt{-121}}. $$
 But $x = 4$ is a solution, because $64 = 60 + 4$, and the graphs in @fig:cx-cubic-line (b) meet at three points.
 :::
 
-Bombelli did not stop at $\sqrt{-121}$. He supposed that there is a number $\sqrt{-1}$ with $\left(\sqrt{-1}\right)^2 = -1$, and he computed with it by the usual rules of algebra. He guessed that the cube root of $2 + \sqrt{-121}$ has the form $2 + n\sqrt{-1}$ with a whole number $n$, and he tried $n = 1$. With $(a + b)^3 = a^3 + 3a^2 b + 3ab^2 + b^3$,
+Bombelli did not stop at $\sqrt{-121}$. He supposed that there is a number $\sqrt{-1}$ with $\left(\sqrt{-1}\right)^2 = -1$, and he computed with it by the usual rules of algebra. He guessed that the cube root of $2 + \sqrt{-121}$ has the form $2 + n\sqrt{-1}$ with an integer $n$, and he tried $n = 1$. With $(a + b)^3 = a^3 + 3a^2 b + 3ab^2 + b^3$,
 $$ \left(2 + \sqrt{-1}\right)^3 = 8 + 12\sqrt{-1} + 6\left(\sqrt{-1}\right)^2 + \left(\sqrt{-1}\right)^3 = 8 + 12\sqrt{-1} - 6 - \sqrt{-1} = 2 + 11\sqrt{-1}. $$
 By his rules $11\sqrt{-1} = \sqrt{121}\sqrt{-1} = \sqrt{-121}$. So $(2 + \sqrt{-1})^3 = 2 + \sqrt{-121}$, and in the same way $(2 - \sqrt{-1})^3 = 2 - \sqrt{-121}$. Then
 $$ x = \left(2 + \sqrt{-1}\right) + \left(2 - \sqrt{-1}\right) = 4. $$

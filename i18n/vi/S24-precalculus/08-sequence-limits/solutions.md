@@ -79,7 +79,7 @@ Theo @prop:sql-inside, $\sqrt{1 + \frac1n} \to 1$, nên giới hạn là $\frac1
 :::
 
 ::: solution exr:sql-infinity
-Với $n \ge 4$, $n^2 - 3n = n(n - 3) \ge n$. Cho trước một mức $M$, gọi $N$ là một số nguyên với $N \ge 4$ và $N > M$. Khi đó $n^2 - 3n \ge n \ge N > M$ với mọi $n \ge N$. Với dãy thứ hai, $(n + 1)(n - 1) + 2 = n^2 + 1$, nên $\frac{n^2 + 1}{n + 1} = n - 1 + \frac{2}{n + 1} > n - 1$, lớn hơn $M$ với mọi $n > M + 1$.
+Với $n \ge 4$, $n^2 - 3n = n(n - 3) \ge n$. Cho trước một mức $M$, gọi $N$ là một số tự nhiên với $N \ge 4$ và $N > M$. Khi đó $n^2 - 3n \ge n \ge N > M$ với mọi $n \ge N$. Với dãy thứ hai, $(n + 1)(n - 1) + 2 = n^2 + 1$, nên $\frac{n^2 + 1}{n + 1} = n - 1 + \frac{2}{n + 1} > n - 1$, lớn hơn $M$ với mọi $n > M + 1$.
 :::
 
 ::: solution exr:sql-geometric

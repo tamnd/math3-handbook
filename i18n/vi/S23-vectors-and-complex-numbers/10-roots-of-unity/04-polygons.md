@@ -78,7 +78,7 @@ Ngũ giác đều tạo bởi các căn bậc năm của đơn vị. Chân đư�
 :::
 
 ::: remark rem:uni-construct (Thước và compa)
-Số $\frac{\sqrt{5} - 1}{4}$ nhận được từ các số nguyên bằng bốn phép tính và một lần lấy căn bậc hai. Những độ dài loại này dựng được bằng thước và compa. Do đó ngũ giác đều dựng được bằng các dụng cụ này: đánh dấu $\cos 72^\circ$ trên trục thực, rồi đi thẳng lên đến đường tròn đơn vị. Khi còn là sinh viên, trước năm 1798, Gauss đã phát hiện rằng $\cos\frac{2\pi}{17}$ cũng chỉ cần các căn bậc hai, nên đa giác đều 17 cạnh cũng dựng được [@oconnor1996b]. Với một số số cạnh khác, chẳng hạn 7, thì không dựng được [@stillwell2010]. Chứng minh điều này cần đến phần đại số của một tập sau.
+Số $\frac{\sqrt{5} - 1}{4}$ nhận được từ các số tự nhiên bằng bốn phép tính và một lần lấy căn bậc hai. Những độ dài loại này dựng được bằng thước và compa. Do đó ngũ giác đều dựng được bằng các dụng cụ này: đánh dấu $\cos 72^\circ$ trên trục thực, rồi đi thẳng lên đến đường tròn đơn vị. Khi còn là sinh viên, trước năm 1798, Gauss đã phát hiện rằng $\cos\frac{2\pi}{17}$ cũng chỉ cần các căn bậc hai, nên đa giác đều 17 cạnh cũng dựng được [@oconnor1996b]. Với một số số cạnh khác, chẳng hạn 7, thì không dựng được [@stillwell2010]. Chứng minh điều này cần đến phần đại số của một tập sau.
 :::
 
 ::: check chk:uni-polygons

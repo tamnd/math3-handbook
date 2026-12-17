@@ -13,7 +13,7 @@ Với $h = 0.1$ nó bằng $12.61$, với $h = -0.1$ nó bằng $11.41$, và v�
 ## Lũy thừa với số mũ nguyên
 
 ::: theorem thm:sec-power (Hệ số góc của một lũy thừa)
-Cho $n \ge 1$ là một số nguyên. Đồ thị của $y = x^n$ có hệ số góc $n a^{n-1}$ tại điểm $(a, a^n)$.
+Cho $n \ge 1$ là một số tự nhiên. Đồ thị của $y = x^n$ có hệ số góc $n a^{n-1}$ tại điểm $(a, a^n)$.
 :::
 
 ::: proof

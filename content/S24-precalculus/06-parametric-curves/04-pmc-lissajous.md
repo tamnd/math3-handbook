@@ -49,7 +49,7 @@ The curve $x = \cos t$, $y = \cos(2t + \varphi)$ for three phases. (a) $\varphi 
 The curve $x = \sin(at + \varphi)$, $y = \sin(bt)$ closes if the point comes back to where it started, moving in the same way, so that from then on it repeats. Each coordinate is periodic: $x$ has the period $\frac{2\pi}{a}$, and $y$ has the period $\frac{2\pi}{b}$, by @thm:wav-sinusoid. The curve repeats at a time $T > 0$ when $T$ is a period of both.
 
 ::: proposition prop:pmc-closed (A rational ratio closes the curve)
-Let $\frac{a}{b} = \frac{p}{q}$ with positive whole numbers $p$ and $q$ that have no common factor. Then the Lissajous curve repeats with the period
+Let $\frac{a}{b} = \frac{p}{q}$ with positive integers $p$ and $q$ that have no common factor. Then the Lissajous curve repeats with the period
 $$ T = \frac{2\pi p}{a} = \frac{2\pi q}{b}. $$
 In one period, $x$ takes the value 1 exactly $p$ times and the value $-1$ exactly $p$ times, and $y$ takes each of the values 1 and $-1$ exactly $q$ times.
 :::

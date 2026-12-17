@@ -31,7 +31,7 @@ For $n = 3$ the first one reads $1 - \frac{1}{2} - \frac{1}{2} = 0$.
 The same proof works for sums of powers of $\omega$ with a fixed step.
 
 ::: proposition prop:uni-power-sums (Sums of powers)
-Let $n \ge 1$ and let $m$ be a whole number. Then
+Let $n \ge 1$ and let $m$ be an integer. Then
 $$ 1 + \omega^m + \omega^{2m} + \dots + \omega^{(n - 1)m} = \begin{cases} n & \text{if } n \text{ divides } m, \\ 0 & \text{otherwise.} \end{cases} $$
 :::
 

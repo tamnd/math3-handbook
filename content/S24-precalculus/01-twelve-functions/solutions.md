@@ -20,7 +20,7 @@ title: Solutions
 
 ::: answer chk:twf-waves
 1. $x = -\frac{3\pi}{2}$, $-\frac{\pi}{2}$, $\frac{\pi}{2}$ and $\frac{3\pi}{2}$.
-2. The amplitude is 2 and the period is $\frac{2\pi}{3}$. The zeros: $3x = \frac{\pi}{2} + k\pi$, so $x = \frac{\pi}{6} + \frac{k\pi}{3}$ for whole numbers $k$.
+2. The amplitude is 2 and the period is $\frac{2\pi}{3}$. The zeros: $3x = \frac{\pi}{2} + k\pi$, so $x = \frac{\pi}{6} + \frac{k\pi}{3}$ for integers $k$.
 3. Put $x - \frac{\pi}{2}$ in place of $x$ in @prop:twf-shift: $\cos\left(x - \frac{\pi}{2}\right) = \sin x$. Cosine is even, so $\cos\left(x - \frac{\pi}{2}\right) = \cos\left(\frac{\pi}{2} - x\right)$.
 :::
 
@@ -65,7 +65,7 @@ $\lfloor 7.5 \rfloor = 7$, $\lfloor -7.5 \rfloor = -8$, $\lfloor \sqrt{50} \rflo
 :::
 
 ::: solution exr:twf-waves-values
-(a) Amplitude 4, period $4\pi$, zeros $x = 2k\pi$. (b) Amplitude 1, period 2, zeros $x = \frac{1}{2} + k$, for whole numbers $k$.
+(a) Amplitude 4, period $4\pi$, zeros $x = 2k\pi$. (b) Amplitude 1, period 2, zeros $x = \frac{1}{2} + k$, for integers $k$.
 :::
 
 ::: solution exr:twf-logistic-values
@@ -105,7 +105,7 @@ For (a), let $n = \lfloor -x \rfloor$ and write $n \le -x < n + 1$. Multiply by 
 :::
 
 ::: solution exr:twf-ceiling
-(a) Let $n = \lfloor -x \rfloor$. Then $n \le -x < n + 1$, so $-n - 1 < x \le -n$. The whole number $-n$ is at least $x$, and the next smaller whole number $-n - 1$ is less than $x$. So $-n$ is the smallest whole number that is at least $x$, that is, $\lceil x \rceil = -n = -\lfloor -x \rfloor$. (b) If $20(k - 1) < w \le 20k$, the letter starts $k$ blocks. Dividing by 20 gives $k - 1 < \frac{w}{20} \le k$, so $k = \lceil \frac{w}{20} \rceil$ and the price is $1.20 \lceil \frac{w}{20} \rceil$. For $w = 40$ this gives $2.40$ euros. If $w$ is not a multiple of 20, then $\lceil \frac{w}{20} \rceil = \lfloor \frac{w}{20} \rfloor + 1$, and the formula agrees with @ex:twf-postage.
+(a) Let $n = \lfloor -x \rfloor$. Then $n \le -x < n + 1$, so $-n - 1 < x \le -n$. The integer $-n$ is at least $x$, and the next smaller integer $-n - 1$ is less than $x$. So $-n$ is the smallest integer that is at least $x$, that is, $\lceil x \rceil = -n = -\lfloor -x \rfloor$. (b) If $20(k - 1) < w \le 20k$, the letter starts $k$ blocks. Dividing by 20 gives $k - 1 < \frac{w}{20} \le k$, so $k = \lceil \frac{w}{20} \rceil$ and the price is $1.20 \lceil \frac{w}{20} \rceil$. For $w = 40$ this gives $2.40$ euros. If $w$ is not a multiple of 20, then $\lceil \frac{w}{20} \rceil = \lfloor \frac{w}{20} \rfloor + 1$, and the formula agrees with @ex:twf-postage.
 :::
 
 ::: hint exr:twf-frac-part
@@ -129,7 +129,7 @@ Write $x = n + t$ with $n = \lfloor x \rfloor$ and $0 \le t < 1$. Treat the case
 :::
 
 ::: solution exr:twf-hermite
-Write $x = n + t$ with $n = \lfloor x \rfloor$ and $0 \le t < 1$. For a whole number $n$, $\lfloor n + s \rfloor = n + \lfloor s \rfloor$. If $0 \le t < \frac{1}{2}$, then $0 \le 2t < 1$ and $\frac12 \le t + \frac12 < 1$. So $\lfloor 2x \rfloor = 2n$, and the right side is $n + n = 2n$. If $\frac{1}{2} \le t < 1$, then $1 \le 2t < 2$ and $1 \le t + \frac{1}{2} < \frac32$. So $\lfloor 2x \rfloor = 2n + 1$, and the right side is $n + (n + 1) = 2n + 1$.
+Write $x = n + t$ with $n = \lfloor x \rfloor$ and $0 \le t < 1$. For an integer $n$, $\lfloor n + s \rfloor = n + \lfloor s \rfloor$. If $0 \le t < \frac{1}{2}$, then $0 \le 2t < 1$ and $\frac12 \le t + \frac12 < 1$. So $\lfloor 2x \rfloor = 2n$, and the right side is $n + n = 2n$. If $\frac{1}{2} \le t < 1$, then $1 \le 2t < 2$ and $1 \le t + \frac{1}{2} < \frac32$. So $\lfloor 2x \rfloor = 2n + 1$, and the right side is $n + (n + 1) = 2n + 1$.
 :::
 
 ::: hint exr:twf-reciprocal-close

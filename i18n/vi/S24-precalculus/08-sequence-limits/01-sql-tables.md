@@ -6,11 +6,11 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một dãy số $a_1, a_2, a_3, \dots$ cho một số $a_n$ ứng với mỗi số nguyên $n \ge 1$, như trong S20. Đôi khi ta bắt đầu từ $n = 0$, như với các lần bấm máy tính. Một dãy số có thể cho bằng một công thức, chẳng hạn $a_n = \frac{n + 1}{n}$, hoặc bằng một công thức truy hồi, chẳng hạn $x_0 = 1$ và $x_{n+1} = \cos x_n$. Trước khi định nghĩa một dãy số đi về đâu, ta xem xét nhiều dãy và mô tả chúng làm gì.
+Một dãy số $a_1, a_2, a_3, \dots$ cho một số $a_n$ ứng với mỗi số tự nhiên $n \ge 1$, như trong S20. Đôi khi ta bắt đầu từ $n = 0$, như với các lần bấm máy tính. Một dãy số có thể cho bằng một công thức, chẳng hạn $a_n = \frac{n + 1}{n}$, hoặc bằng một công thức truy hồi, chẳng hạn $x_0 = 1$ và $x_{n+1} = \cos x_n$. Trước khi định nghĩa một dãy số đi về đâu, ta xem xét nhiều dãy và mô tả chúng làm gì.
 
 ## Dãy số như các chấm
 
-Bảng của một dãy số liệt kê $a_1, a_2, a_3, \dots$ Một hình vẽ cho thấy nhiều hơn cùng một lúc. Với mỗi $n$ ta vẽ chấm $(n, a_n)$, với $n$ theo chiều ngang và $a_n$ theo chiều dọc. Các chấm không nằm trên một đường cong vẽ nối giữa chúng, vì một dãy số không có giá trị nào ở giữa các số nguyên của nó.
+Bảng của một dãy số liệt kê $a_1, a_2, a_3, \dots$ Một hình vẽ cho thấy nhiều hơn cùng một lúc. Với mỗi $n$ ta vẽ chấm $(n, a_n)$, với $n$ theo chiều ngang và $a_n$ theo chiều dọc. Các chấm không nằm trên một đường cong vẽ nối giữa chúng, vì một dãy số không có giá trị nào ở giữa các số tự nhiên của nó.
 
 @fig:sql-kinds cho thấy bốn kiểu dáng điệu. Ở (a) và (b), các chấm tiến sát về đường nét đứt ở độ cao 1, từ một phía ở (a) và từ cả hai phía ở (b). Ở (c), các chấm không bao giờ ổn định: chúng cứ nhảy qua lại giữa hai độ cao. Ở (d), chúng tăng chậm, nhưng không dừng lại dưới bất kỳ độ cao nào: $\sqrt{n} > 100$ ngay khi $n > 10\,000$. Ta sẽ nói rằng các dãy (a) và (b) có giới hạn 1, rằng (c) không có giới hạn, và rằng (d) dần tới vô cực.
 

@@ -11,7 +11,7 @@ reviewed_by: ""
 ## Định nghĩa
 
 ::: definition def:sql-limit (Giới hạn của dãy số)
-Một số $L$ là **giới hạn của dãy số** $a_1, a_2, a_3, \dots$ nếu với mọi dung sai $\varepsilon > 0$ có một số nguyên $N$ sao cho
+Một số $L$ là **giới hạn của dãy số** $a_1, a_2, a_3, \dots$ nếu với mọi dung sai $\varepsilon > 0$ có một số tự nhiên $N$ sao cho
 $$ |a_n - L| < \varepsilon \quad \text{với mọi } n \ge N. $$
 Khi đó ta nói dãy số *dần tới* $L$, hay *hội tụ về* $L$, và ta viết
 $$ \lim_{n \to \infty} a_n = L \qquad \text{hoặc} \qquad a_n \to L. $$
@@ -23,7 +23,7 @@ Ký hiệu $\varepsilon$ là chữ cái Hy Lạp epsilon. Theo @sec:ieq-absolute
 Ta nên nghĩ về định nghĩa như một trò chơi giữa hai người. Một người chọn một dung sai $\varepsilon$, nhỏ bao nhiêu tùy thích. Người kia phải trả lời bằng một $N$ thỏa mãn. Giới hạn là $L$ nếu người thứ hai luôn trả lời được.
 
 ::: example ex:sql-one-over-n (Dãy 1/n)
-Ta chứng minh rằng $\frac{1}{n} \to 0$. Cho $\varepsilon > 0$. Chọn một số nguyên $N > \frac{1}{\varepsilon}$. Với mọi $n \ge N$,
+Ta chứng minh rằng $\frac{1}{n} \to 0$. Cho $\varepsilon > 0$. Chọn một số tự nhiên $N > \frac{1}{\varepsilon}$. Với mọi $n \ge N$,
 $$ \left|\frac1n - 0\right| = \frac1n \le \frac1N < \varepsilon. $$
 Với $\varepsilon = 0.001$, câu trả lời $N = 1001$ thỏa mãn, và với $\varepsilon = 10^{-6}$, câu trả lời $N = 1\,000\,001$ thỏa mãn.
 :::
@@ -33,7 +33,7 @@ Tương tự, $\frac{1}{\sqrt n} \to 0$: chọn $N > \frac{1}{\varepsilon^2}$, �
 ::: example ex:sql-rational (Một thương dần tới 2)
 Cho $a_n = \frac{2n + 1}{n + 3}$. Các số hạng đầu là $0.75$, $1$, $1.17$, $1.29$, và với $n$ lớn, tử số xấp xỉ gấp đôi mẫu số. Ta chứng minh rằng $a_n \to 2$. Trước hết tính khoảng cách đến 2:
 $$ a_n - 2 = \frac{2n + 1 - 2(n + 3)}{n + 3} = -\frac{5}{n + 3}, \qquad \text{nên} \qquad |a_n - 2| = \frac{5}{n + 3}. $$
-Cho $\varepsilon > 0$. Khi đó $\frac{5}{n + 3} < \varepsilon$ đúng khi $n + 3 > \frac{5}{\varepsilon}$. Vậy mọi số nguyên $N > \frac{5}{\varepsilon} - 3$ đều thỏa mãn. Với $\varepsilon = 0.1$ ta cần $n > 47$, nên $N = 48$, như @fig:sql-band cho thấy.
+Cho $\varepsilon > 0$. Khi đó $\frac{5}{n + 3} < \varepsilon$ đúng khi $n + 3 > \frac{5}{\varepsilon}$. Vậy mọi số tự nhiên $N > \frac{5}{\varepsilon} - 3$ đều thỏa mãn. Với $\varepsilon = 0.1$ ta cần $n > 47$, nên $N = 48$, như @fig:sql-band cho thấy.
 :::
 
 ::: figure fig:sql-band {fig=s24-sql-band width=0.9}

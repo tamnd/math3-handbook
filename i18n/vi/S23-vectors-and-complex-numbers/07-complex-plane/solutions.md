@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S23-vectors-and-complex-numbers/07-complex-plane/solutions.md
-source_hash: "81a1e2d2"
+source_hash: "61609891"
 translator: agent
 reviewed_by: ""
 ---

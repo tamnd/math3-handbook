@@ -22,7 +22,7 @@ After one more turn, the walk of length $t + 2\pi$ ends at the same point as the
 $$ \sin(x + 2\pi) = \sin x \quad \text{and} \quad \cos(x + 2\pi) = \cos x \quad \text{for all } x. $$
 In the words of S19, the two functions are periodic, and their period is $2\pi$: no smaller positive number has this property. The graph of each function repeats after each interval of length $2\pi$.
 
-The point of the circle has the height 0 when it lies on the $x$-axis, at $(1, 0)$ or $(-1, 0)$. This happens after $0$, $\pi$, $2\pi$, ... half turns, in either direction. So $\sin x = 0$ exactly when $x = k\pi$ for a whole number $k$. In the same way, $\cos x = 0$ when the point lies on the $y$-axis, that is, exactly when $x = \frac{\pi}{2} + k\pi$ for a whole number $k$.
+The point of the circle has the height 0 when it lies on the $x$-axis, at $(1, 0)$ or $(-1, 0)$. This happens after $0$, $\pi$, $2\pi$, ... half turns, in either direction. So $\sin x = 0$ exactly when $x = k\pi$ for an integer $k$. In the same way, $\cos x = 0$ when the point lies on the $y$-axis, that is, exactly when $x = \frac{\pi}{2} + k\pi$ for an integer $k$.
 
 ## Symmetry
 

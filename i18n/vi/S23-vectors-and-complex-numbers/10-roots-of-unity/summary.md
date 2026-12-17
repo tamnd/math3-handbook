@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-1. Một căn của đơn vị là một số phức $z$ thỏa mãn $z^n = 1$ với một số nguyên $n \ge 1$ nào đó. Môđun của nó bằng $1$.
+1. Một căn của đơn vị là một số phức $z$ thỏa mãn $z^n = 1$ với một số tự nhiên $n \ge 1$ nào đó. Môđun của nó bằng $1$.
 2. Các căn bậc $n$ của đơn vị là $\omega^k$ với $k = 0, 1, \dots, n - 1$, trong đó $\omega = \cos\frac{2\pi}{n} + i\sin\frac{2\pi}{n}$. Chúng là các đỉnh của một đa giác đều $n$ cạnh nội tiếp đường tròn đơn vị.
 3. Các lũy thừa của $\omega$ lặp lại với chu kỳ $n$, và $\overline{\omega^k} = \omega^{n - k}$.
 4. Mỗi số phức $w \ne 0$ có đúng $n$ căn bậc $n$ khác nhau. Chúng là một căn nhân với các căn bậc $n$ của đơn vị, và chúng là các đỉnh của một đa giác đều có tâm $0$.

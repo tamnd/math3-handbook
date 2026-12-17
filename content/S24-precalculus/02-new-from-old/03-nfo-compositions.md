@@ -60,7 +60,7 @@ The domain of $f \circ g$ is the set of numbers $x$ in the domain of $g$ for whi
 ::: example ex:nfo-composite-domains (Domains of chains)
 1. $\sqrt{1 - x^2}$ needs $1 - x^2 \ge 0$, so $-1 \le x \le 1$.
 2. $\ln (\ln x)$ needs $x > 0$ for the inner logarithm and $\ln x > 0$ for the outer one, so $x > 1$.
-3. $\sqrt{\sin x}$ needs $\sin x \ge 0$. This holds on the intervals $[0, \pi]$, $[2\pi, 3\pi]$, and so on, and on $[-2\pi, -\pi]$ and so on: on every interval $[2k\pi, (2k + 1)\pi]$ with $k$ a whole number.
+3. $\sqrt{\sin x}$ needs $\sin x \ge 0$. This holds on the intervals $[0, \pi]$, $[2\pi, 3\pi]$, and so on, and on $[-2\pi, -\pi]$ and so on: on every interval $[2k\pi, (2k + 1)\pi]$ with $k$ an integer.
 4. $e^{\sqrt{x}}$ needs $x \ge 0$. The outer function $e^u$ accepts every $u$.
 :::
 

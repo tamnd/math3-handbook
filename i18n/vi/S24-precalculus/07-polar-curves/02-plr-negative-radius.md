@@ -1,7 +1,7 @@
 ---
 title: "Nhiều tên cho một điểm"
 source: content/S24-precalculus/07-polar-curves/02-plr-negative-radius.md
-source_hash: "e9a5604e"
+source_hash: "10017a8a"
 translator: agent
 reviewed_by: ""
 ---

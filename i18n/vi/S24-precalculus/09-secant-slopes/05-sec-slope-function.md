@@ -20,7 +20,7 @@ Các kết quả của @sec:sec-powers và @sec:sec-exp-sin cho một bảng.
 |---|---|---|---|---|---|---|---|
 | hàm hệ số góc | $n x^{n-1}$ | $-\frac{1}{x^2}$ | $\frac{1}{2\sqrt x}$ | $e^x$ | $(\ln b)\, b^x$ | $\cos x$ | $-\sin x$ |
 
-Ở đây $n \ge 1$ là một số nguyên và $b > 0$. Hàm nghịch đảo cần $x \ne 0$, và hàm căn cần $x > 0$. Theo @prop:sec-sum-rule, hàm hệ số góc của một tổng là tổng các hàm hệ số góc, và một thừa số hằng giữ nguyên ở phía trước. Vậy hàm hệ số góc của $5x^3 - 2\sin x + 7$ là $15x^2 - 2\cos x$.
+Ở đây $n \ge 1$ là một số tự nhiên và $b > 0$. Hàm nghịch đảo cần $x \ne 0$, và hàm căn cần $x > 0$. Theo @prop:sec-sum-rule, hàm hệ số góc của một tổng là tổng các hàm hệ số góc, và một thừa số hằng giữ nguyên ở phía trước. Vậy hàm hệ số góc của $5x^3 - 2\sin x + 7$ là $15x^2 - 2\cos x$.
 
 Hai dòng của bảng đáng chú ý. Hàm số $e^x$ là hàm hệ số góc của chính nó. Hàm số $2^x$ có hàm hệ số góc $(\ln 2)\, 2^x \approx 0.693 \cdot 2^x$, một bội cố định của chính nó.
 

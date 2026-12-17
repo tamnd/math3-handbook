@@ -1,7 +1,7 @@
 ---
 title: "Hàm hợp"
 source: content/S24-precalculus/02-new-from-old/03-nfo-compositions.md
-source_hash: "9bae1e54"
+source_hash: "99fedb35"
 translator: agent
 reviewed_by: ""
 ---

@@ -26,9 +26,9 @@ The parabola $y = x^2$ is round at its vertex, but the graph of $|x|$ has a shar
 
 ## The floor function
 
-The floor of a real number $x$ is the largest whole number that is less than or equal to $x$. It is written $\lfloor x \rfloor$. For example, $\lfloor 2.7 \rfloor = 2$, $\lfloor 2 \rfloor = 2$ and $\lfloor -2.3 \rfloor = -3$. On the number line, $\lfloor x \rfloor$ is the nearest whole number on the left of $x$, or $x$ itself when $x$ is whole.
+The floor of a real number $x$ is the largest integer that is less than or equal to $x$. It is written $\lfloor x \rfloor$. For example, $\lfloor 2.7 \rfloor = 2$, $\lfloor 2 \rfloor = 2$ and $\lfloor -2.3 \rfloor = -3$. On the number line, $\lfloor x \rfloor$ is the nearest integer on the left of $x$, or $x$ itself when $x$ is whole.
 
-The graph of $\lfloor x \rfloor$, on the right of @fig:twf-abs-floor, is a staircase. On the interval $n \le x < n + 1$ the function has the constant value $n$. At each whole number the value jumps up by 1. The filled dot at the left end of each step shows that $\lfloor n \rfloor = n$, and the open dot at the right end shows that the step does not contain the point $(n + 1, n)$.
+The graph of $\lfloor x \rfloor$, on the right of @fig:twf-abs-floor, is a staircase. On the interval $n \le x < n + 1$ the function has the constant value $n$. At each integer the value jumps up by 1. The filled dot at the left end of each step shows that $\lfloor n \rfloor = n$, and the open dot at the right end shows that the step does not contain the point $(n + 1, n)$.
 
 ::: proposition prop:twf-floor (Between $x - 1$ and $x$)
 For every real number $x$,
@@ -36,10 +36,10 @@ $$ x - 1 < \lfloor x \rfloor \le x. $$
 :::
 
 ::: proof
-Let $n = \lfloor x \rfloor$. By the definition, $n \le x$. The number $n + 1$ is a whole number larger than $n$, so it is not $\le x$, since $n$ is the largest such number. So $n + 1 > x$, that is, $n > x - 1$.
+Let $n = \lfloor x \rfloor$. By the definition, $n \le x$. The number $n + 1$ is an integer larger than $n$, so it is not $\le x$, since $n$ is the largest such number. So $n + 1 > x$, that is, $n > x - 1$.
 :::
 
-So the staircase lies between the lines $y = x - 1$ and $y = x$. The floor function is defined for every real number. Its range is the set of all whole numbers. Its zeros are the numbers $x$ with $0 \le x < 1$: a whole interval of zeros. It never decreases: if $a < b$, then $\lfloor a \rfloor \le \lfloor b \rfloor$. But it does not increase in the strict sense, since it is constant on each step.
+So the staircase lies between the lines $y = x - 1$ and $y = x$. The floor function is defined for every real number. Its range is the set of all integers. Its zeros are the numbers $x$ with $0 \le x < 1$: a whole interval of zeros. It never decreases: if $a < b$, then $\lfloor a \rfloor \le \lfloor b \rfloor$. But it does not increase in the strict sense, since it is constant on each step.
 
 ::: pitfall pit:twf-floor-negative (The floor of a negative number)
 The floor is not "the number with the decimals cut off". For $2.7$ the two agree: both give 2. For $-2.3$, cutting off the decimals gives $-2$, but $-2 > -2.3$, so $-2$ is not on the left of $-2.3$. The floor is $\lfloor -2.3 \rfloor = -3$. In the same way, $\lfloor -0.5 \rfloor = -1$ while $\lfloor 0.5 \rfloor = 0$. So the floor function is neither even nor odd.
@@ -47,7 +47,7 @@ The floor is not "the number with the decimals cut off". For $2.7$ the two agree
 
 ## Rounding
 
-To round a number to the nearest whole number, we take the whole number closest to it, and we round up when the number lies halfway. With the floor function this is one formula:
+To round a number to the nearest integer, we take the integer closest to it, and we round up when the number lies halfway. With the floor function this is one formula:
 $$ r(x) = \left\lfloor x + \tfrac{1}{2} \right\rfloor. $$
 
 ::: example ex:twf-round (Rounding with the floor)
@@ -55,7 +55,7 @@ $r(1.3) = \lfloor 1.8 \rfloor = 1$, $r(1.7) = \lfloor 2.2 \rfloor = 2$, and $r(2
 :::
 
 ::: figure fig:twf-round {fig=s24-twf-round width=0.55}
-The graph of $r(x) = \lfloor x + \frac{1}{2} \rfloor$, rounding to the nearest whole number. Each step runs from $n - \frac{1}{2}$ to $n + \frac{1}{2}$, and stays within $\frac{1}{2}$ of the dashed line $y = x$.
+The graph of $r(x) = \lfloor x + \frac{1}{2} \rfloor$, rounding to the nearest integer. Each step runs from $n - \frac{1}{2}$ to $n + \frac{1}{2}$, and stays within $\frac{1}{2}$ of the dashed line $y = x$.
 :::
 
 ## Prices by weight

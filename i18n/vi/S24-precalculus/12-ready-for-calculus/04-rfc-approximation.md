@@ -38,7 +38,7 @@ Vế phải dần tới 0, nên hệ số góc các cát tuyến dần tới $m$
 
 ::: theorem thm:rfc-five (Năm xấp xỉ tuyến tính tại 0)
 1. Với $x \ge 0$: $\ 0 \le 1 + \frac{x}{2} - \sqrt{1 + x} \le \frac{x^2}{8}$.
-2. Với $x \ge 0$, số nguyên $n \ge 1$ và $nx \le \frac12$: $\ 0 \le (1 + x)^n - (1 + nx) \le (nx)^2$.
+2. Với $x \ge 0$, số tự nhiên $n \ge 1$ và $nx \le \frac12$: $\ 0 \le (1 + x)^n - (1 + nx) \le (nx)^2$.
 3. Với $0 < x < \frac{\pi}{2}$: $\ 0 < x - \sin x < \frac{x^3}{2}$.
 4. Với $x < 1$: $\ 0 \le e^x - (1 + x) \le \frac{x^2}{1 - x}$.
 5. Với $x > -1$: $\ 0 \le x - \ln(1 + x) \le \frac{x^2}{1 + x}$.

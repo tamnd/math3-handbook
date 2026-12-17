@@ -35,7 +35,7 @@ Các phép thử là điều kiện đủ, không phải điều kiện cần, v
 ## Đường hoa hồng
 
 ::: definition def:plr-rose (Đường hoa hồng)
-Cho $k \ge 2$ là một số nguyên. Đường cong trong tọa độ cực $r = \cos k\theta$ được gọi là một **đường hoa hồng**, hay một đường hoa hồng với tham số $k$.
+Cho $k \ge 2$ là một số tự nhiên. Đường cong trong tọa độ cực $r = \cos k\theta$ được gọi là một **đường hoa hồng**, hay một đường hoa hồng với tham số $k$.
 :::
 
 Đường hoa hồng $r = \sin k\theta$ là cùng đường cong đó bị quay: $\sin k\theta = \cos\left(k\theta - \frac{\pi}{2}\right) = \cos k\left(\theta - \frac{\pi}{2k}\right)$, nên theo @prop:plr-turn nó là đường hoa hồng $r = \cos k\theta$ quay một góc $\frac{\pi}{2k}$. Còn $r = a\cos k\theta$ là cùng đường hoa hồng đó phóng to theo hệ số $|a|$.
@@ -77,13 +77,13 @@ Cánh hoa của $r = \cos 2\theta$ với $-\frac{\pi}{4} \le \theta \le \frac{\p
 :::
 
 ::: proposition prop:plr-rose-area (Các tổng hình quạt của một đường hoa hồng)
-Cho $k \ge 1$ và $N > 2k$ là các số nguyên. Với $f(\theta) = \cos k\theta$, tổng hình quạt là $S_N = \frac{\pi}{2}$.
+Cho $k \ge 1$ và $N > 2k$ là các số tự nhiên. Với $f(\theta) = \cos k\theta$, tổng hình quạt là $S_N = \frac{\pi}{2}$.
 :::
 
 ::: proof
 Theo công thức nhân đôi, $\cos^2 k\theta_i = \frac{1}{2}(1 + \cos 2k\theta_i)$. Vậy
 $$ S_N = \frac{1}{2} \cdot \frac{2\pi}{N} \sum_{i = 0}^{N - 1} \frac{1 + \cos 2k\theta_i}{2} = \frac{\pi}{2N}\left(N + \sum_{i = 0}^{N - 1} \cos\left(i \cdot \frac{4\pi k}{N}\right)\right). $$
-Tổng cuối cùng là tổng của @thm:moivre-cos-sum với góc $\varphi = \frac{4\pi k}{N}$. Vì $0 < 2k < N$ nên số $\frac{\varphi}{2\pi} = \frac{2k}{N}$ không phải là số nguyên, nên định lý áp dụng được, và thừa số $\sin\frac{N\varphi}{2} = \sin 2\pi k$ của nó bằng 0. Vậy tổng bằng 0, và $S_N = \frac{\pi}{2N} \cdot N = \frac{\pi}{2}$.
+Tổng cuối cùng là tổng của @thm:moivre-cos-sum với góc $\varphi = \frac{4\pi k}{N}$. Vì $0 < 2k < N$ nên số $\frac{\varphi}{2\pi} = \frac{2k}{N}$ không phải là số tự nhiên, nên định lý áp dụng được, và thừa số $\sin\frac{N\varphi}{2} = \sin 2\pi k$ của nó bằng 0. Vậy tổng bằng 0, và $S_N = \frac{\pi}{2N} \cdot N = \frac{\pi}{2}$.
 :::
 
 Vì mọi tổng hình quạt đều bằng $\frac{\pi}{2}$ nên giới hạn của chúng cũng vậy. Với $k$ chẵn, một vòng trọn vẽ mỗi cánh trong $2k$ cánh đúng một lần, nên các cánh có tổng diện tích $\frac{\pi}{2}$: một nửa hình tròn bán kính 1 chứa đường hoa hồng. Với $k$ lẻ, một vòng trọn vẽ mỗi cánh trong $k$ cánh hai lần, nên tổng diện tích của chúng là $\frac{\pi}{4}$. Trong cả hai trường hợp, một cánh hoa có diện tích $\frac{\pi}{4k}$.
