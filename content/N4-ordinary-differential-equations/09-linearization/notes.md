@@ -8,7 +8,7 @@ Henri Poincaré's memoir on the curves defined by a differential equation [@poin
 
 The theorem of @thm:lzn-hartman-grobman was found independently by D. M. Grobman [@grobman1959] in a short note in the Doklady and by Philip Hartman [@hartman1960]. Hartman proved it first for maps near a fixed point and then for flows, and @exr:lzn-hartman-paper follows his paper. Eberhard Hopf proved the theorem on the birth of periodic orbits in 1942, for systems in any dimension, after planar cases by Poincaré and by A. A. Andronov. His paper is translated, with notes on the later developments, in the book of Marsden and McCracken [@marsden1976].
 
-W. O. Kermack and A. G. McKendrick [@kermack1927] wrote down the SIR model in 1927. Their paper allows rates that depend on the time since infection. In the case of constant rates it proves the threshold theorem. An epidemic grows only when the density of susceptible people exceeds $\gamma / \beta$, and it then leaves about as many below the threshold as there were above it. They compared the model with the deaths in the plague of Bombay in 1905-06 (@exr:lzn-kermack-paper).
+W. O. Kermack and A. G. McKendrick [@kermack1927] wrote down the SIR model in 1927. Their paper allows rates that depend on the time since infection. In the case of constant rates it proves the threshold theorem. An epidemic grows only when the density of susceptible people exceeds $\gamma / \beta$. It then leaves about as many below the threshold as there were above it. They compared the model with the deaths in the plague of Bombay in 1905-06 (@exr:lzn-kermack-paper).
 
 ## Where it goes
 
