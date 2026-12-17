@@ -56,6 +56,8 @@ The derivative of $\mathbf{e}_1 = \mathbf{x}_u/\sqrt{E}$ is a multiple of $\math
 $$ \langle \mathbf{e}_1', \mathbf{e}_2 \rangle = \frac{-E_v\,u' + G_u\,v'}{2\sqrt{EG}} . $$
 :::
 
+Chapter 9 proves the same formula in every positive chart, also with $F \ne 0$. There the frame lemma (@lem:lgb-frame) gives @eq:lgb-kappa-g, with $\mathbf{e}_2 = \mathbf{N} \times \mathbf{e}_1$ in place of $\mathbf{x}_v/\sqrt{G}$. For $F = 0$ the two frames are the same, and the term $a\,u' + b\,v'$ of Chapter 9 is the fraction in @eq:geo-liouville.
+
 The formula shows again that $\kappa_g$ is intrinsic. On the lines of the chart it is short. A $u$-line, with $v$ constant and the speed $u' = 1/\sqrt{E}$, has $\theta = 0$, and a $v$-line has $\theta = \pi/2$ and $v' = 1/\sqrt{G}$. So
 $$ \kappa_g(u\text{-line}) = -\frac{E_v}{2E\sqrt{G}} , \qquad \kappa_g(v\text{-line}) = \frac{G_u}{2G\sqrt{E}} . $$ {#eq:geo-kg-lines}
 On a [[surface-of-revolution|surface of revolution]] $\mathbf{x}(u, v) = (\varphi(v)\cos u, \varphi(v)\sin u, \psi(v))$ with $\varphi > 0$, we have $E = \varphi^2$, $F = 0$ and $G = \varphi'^2 + \psi'^2$. The meridians, the $v$-lines, have $\kappa_g = 0$ because $G_u = 0$. The parallels, the $u$-lines, have $\kappa_g = -\varphi'/(\varphi\sqrt{G})$. On the sphere of @ex:geo-transport-latitude, $\varphi = \cos v$ and $G = 1$, so $\kappa_g = \tan v$ with the chart normal, which is the outer normal here. A parallel has $\kappa_g = 0$ exactly where $\varphi' = 0$, at a widest or a narrowest place of the surface.
