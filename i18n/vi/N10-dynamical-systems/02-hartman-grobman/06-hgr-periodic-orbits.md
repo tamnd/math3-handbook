@@ -1,7 +1,7 @@
 ---
 title: Quỹ đạo tuần hoàn hyperbolic
 source: content/N10-dynamical-systems/02-hartman-grobman/06-hgr-periodic-orbits.md
-source_hash: ""
+source_hash: "833c73d5"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N10-dynamical-systems/02-hartman-grobman/solutions.md
-source_hash: ""
+source_hash: "617fe9b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ Với $\lambda = \frac12$, chúng bằng $4$ và $2 / \frac{3}{16} = \frac{32}{3
 :::
 
 ::: solution exr:hgr-saddle-unstable
-Theo @thm:hgr-hartman-grobman, có một phép đồng phôi $h \colon U \to V$ với $h(p) = 0$ và $h \circ f = A \circ h$ trên $U \cap f^{-1}(U)$. Lấy một quả cầu đóng $N \subseteq U$ quanh $p$, và một quả cầu $D$ quanh $0$ theo chuẩn thích nghi với $D \subseteq h(N)$. Với mọi lân cận $W$ của $p$, tập $h(W \cap N)$ chứa một điểm $z = (z_s, z_u)$ với $z_u \ne 0$. Đặt $x = h^{-1}(z)$. Nếu $f^k(x)$ nằm lại trong $N$ với mọi $k$, thì $h(f^k(x)) = A^k z$ với mọi $k$, và $\lVert (A^k z)_u \rVert \ge \lambda^{-k} \lVert z_u \rVert \to \infty$. Nhưng $h(N)$ bị chặn, mâu thuẫn.
+Theo @thm:hgr-hartman-grobman, có một phép đồng phôi $h \colon U \to V$ với $h(p) = 0$ và $h \circ f = A \circ h$ trên $U \cap f^{-1}(U)$. Lấy một quả cầu đóng $N \subseteq U$ quanh $p$, và một quả cầu $D$ quanh $0$ theo chuẩn thích nghi với $D \subseteq h(N)$. Với mọi lân cận $W$ của $p$, tập $h(W \cap N)$ chứa một điểm $z = (z_s, z_u)$ với $z_u \ne 0$. Nếu $f^k(x)$ nằm lại trong $N$ với mọi $k$, với $x = h^{-1}(z)$, thì $h(f^k(x)) = A^k z$ với mọi $k$, và $\lVert (A^k z)_u \rVert \ge \lambda^{-k} \lVert z_u \rVert \to \infty$. Nhưng $h(N)$ bị chặn, mâu thuẫn.
 :::
 
 ::: solution exr:hgr-adapted-necessary

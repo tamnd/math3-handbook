@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N10-dynamical-systems/02-hartman-grobman/summary.md
-source_hash: ""
+source_hash: "50248ba3"
 translator: agent
 reviewed_by: ""
 ---

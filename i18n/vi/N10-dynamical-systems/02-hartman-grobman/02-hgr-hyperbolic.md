@@ -1,7 +1,7 @@
 ---
 title: Điểm bất động hyperbolic
 source: content/N10-dynamical-systems/02-hartman-grobman/02-hgr-hyperbolic.md
-source_hash: ""
+source_hash: "3be8a259"
 translator: agent
 reviewed_by: ""
 ---

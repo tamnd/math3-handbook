@@ -1,7 +1,7 @@
 ---
 title: Định lý Hartman-Grobman cho ánh xạ
 source: content/N10-dynamical-systems/02-hartman-grobman/03-hgr-theorem.md
-source_hash: ""
+source_hash: "d77d7f05"
 translator: agent
 reviewed_by: ""
 ---

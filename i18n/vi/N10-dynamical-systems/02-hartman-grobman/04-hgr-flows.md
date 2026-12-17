@@ -1,7 +1,7 @@
 ---
 title: Dòng gần một điểm cân bằng hyperbolic
 source: content/N10-dynamical-systems/02-hartman-grobman/04-hgr-flows.md
-source_hash: ""
+source_hash: "81cfd333"
 translator: agent
 reviewed_by: ""
 ---

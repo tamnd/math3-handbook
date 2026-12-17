@@ -1,7 +1,7 @@
 ---
 title: Phép liên hợp trơn tới mức nào?
 source: content/N10-dynamical-systems/02-hartman-grobman/05-hgr-not-smooth.md
-source_hash: ""
+source_hash: "39cdce14"
 translator: agent
 reviewed_by: ""
 ---

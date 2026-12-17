@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ tuyến tính
 source: content/N10-dynamical-systems/02-hartman-grobman/01-hgr-linear-maps.md
-source_hash: ""
+source_hash: "83d244c0"
 translator: agent
 reviewed_by: ""
 ---

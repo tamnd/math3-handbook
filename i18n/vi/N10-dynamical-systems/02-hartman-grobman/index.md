@@ -1,7 +1,7 @@
 ---
 title: Tuyến tính hóa và định lý Hartman-Grobman
 source: content/N10-dynamical-systems/02-hartman-grobman/index.md
-source_hash: ""
+source_hash: "6e22ab34"
 translator: agent
 reviewed_by: ""
 ---

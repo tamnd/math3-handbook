@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N10-dynamical-systems/02-hartman-grobman/exercises.md
-source_hash: ""
+source_hash: "2b8ee4f0"
 translator: agent
 reviewed_by: ""
 ---

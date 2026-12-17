@@ -1,7 +1,7 @@
 ---
 title: Tuyến tính hóa Koenigs trong một chiều
 source: content/N10-dynamical-systems/02-hartman-grobman/07-hgr-koenigs.md
-source_hash: ""
+source_hash: "4b4015a6"
 translator: agent
 reviewed_by: ""
 ---

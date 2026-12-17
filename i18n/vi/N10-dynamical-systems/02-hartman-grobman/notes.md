@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/N10-dynamical-systems/02-hartman-grobman/notes.md
-source_hash: ""
+source_hash: "ce3bf289"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Câu hỏi về tuyến tính hóa trơn bắt nguồn từ Poincaré, người 
 
 ## Đi tiếp đến đâu
 
-Phép liên hợp của @thm:hgr-hartman-grobman đưa tập các điểm có quỹ đạo dần tới $p$ lên $E^s$, nhưng nó chỉ là một phép đồng phôi, nên nó không nói gì về độ trơn của tập đó. Chương 3 chứng minh rằng tập đó là một đa tạp trơn tiếp xúc với $E^s$, đa tạp ổn định, bằng một lập luận ánh xạ co thứ hai cùng loại. Chương 4 biến tính duy nhất và sự phụ thuộc liên tục của phép liên hợp thành tính ổn định cấu trúc: một điểm bất động hyperbolic giữ nguyên loại của nó dưới các nhiễu nhỏ của ánh xạ. Khi một trị riêng chạm tới đường tròn đơn vị, định lý không còn đúng, và Chương 5 nghiên cứu các phân nhánh xảy ra khi đó. Các cộng hưởng của @sec:hgr-not-smooth trở lại trong các dạng chuẩn tắc của Chương 5, và hàm Koenigs trở lại trong động lực học phức của Chương 13.
+Phép liên hợp của @thm:hgr-hartman-grobman đưa tập các điểm có quỹ đạo dần tới $p$ lên $E^s$, nhưng nó chỉ là một phép đồng phôi, nên nó không nói gì về độ trơn của tập đó. Chương 3 chứng minh rằng tập đó là một đa tạp trơn tiếp xúc với $E^s$, đa tạp ổn định, bằng một lập luận ánh xạ co thứ hai cùng loại. Chương 4 biến tính duy nhất và sự phụ thuộc liên tục của phép liên hợp thành tính ổn định cấu trúc: một điểm bất động hyperbolic giữ nguyên loại của nó dưới các nhiễu nhỏ của ánh xạ. Khi một trị riêng chạm tới đường tròn đơn vị, định lý không còn đúng, và Chương 5 nghiên cứu các rẽ nhánh xảy ra khi đó. Các cộng hưởng của @sec:hgr-not-smooth trở lại trong các dạng chuẩn tắc của Chương 5, và hàm Koenigs trở lại trong động lực học phức của Chương 13.
 
 ## Sách khác
 
