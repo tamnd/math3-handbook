@@ -75,7 +75,7 @@ Cho $a_n \to 0$ và $m_n = \frac{a_1 + a_2 + \dots + a_n}{n}$. Chứng minh rằ
 :::
 
 ::: exercise exr:sql-sine-button {level=4}
-Bấm nút sin hết lần này đến lần khác: $x_{n+1} = \sin x_n$, với $x_0$ bất kỳ. Chứng minh rằng $x_n \to 0$. Dùng $0 < \sin x < x$ với $0 < x \le 1$, điều này suy ra từ @thm:nfo-sinc. Bắt đầu từ $x_0 = 1$, các số hạng là $x_{10} = 0.463$ và $x_{100} = 0.169$. So sánh tốc độ này với nút cÃ´sin của @prop:sql-cos, và giải thích sự khác biệt từ các chứng minh.
+Bấm nút sin hết lần này đến lần khác: $x_{n+1} = \sin x_n$, với $x_0$ bất kỳ. Chứng minh rằng $x_n \to 0$. Dùng $0 < \sin x < x$ với $0 < x \le 1$, điều này suy ra từ @thm:nfo-sinc. Bắt đầu từ $x_0 = 1$, các số hạng là $x_{10} = 0.463$ và $x_{100} = 0.169$. So sánh tốc độ này với nút côsin của @prop:sql-cos, và giải thích sự khác biệt từ các chứng minh.
 :::
 
 ## Cùng thảo luận

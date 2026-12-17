@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Đặt máy tính ở chế độ radian, gõ 1, rồi bấm nút cÃ´sin hết lần này đến lần khác. Màn hình hiện 0.5403, rồi 0.8576, 0.6543, 0.7935, 0.7014, 0.7640, 0.7221, 0.7504, và cứ thế. Các số nhảy lên nhảy xuống, nhưng các bước nhảy ngắn dần. Sau khoảng năm mươi lần bấm, màn hình hiện 0.739085133 và đứng yên ở đó. Điều này có xảy ra với mọi số xuất phát không? Có một con số ở cuối không, và làm sao ta biết được nó, khi ta không bao giờ bấm nút được vô hạn lần?
+Đặt máy tính ở chế độ radian, gõ 1, rồi bấm nút côsin hết lần này đến lần khác. Màn hình hiện 0.5403, rồi 0.8576, 0.6543, 0.7935, 0.7014, 0.7640, 0.7221, 0.7504, và cứ thế. Các số nhảy lên nhảy xuống, nhưng các bước nhảy ngắn dần. Sau khoảng năm mươi lần bấm, màn hình hiện 0.739085133 và đứng yên ở đó. Điều này có xảy ra với mọi số xuất phát không? Có một con số ở cuối không, và làm sao ta biết được nó, khi ta không bao giờ bấm nút được vô hạn lần?
 
 ::: figure fig:sql-opening {fig=s24-sql-opening width=0.9}
 Các số $x_0 = 1$ và $x_{n+1} = \cos x_n$ với $n = 0, 1, \dots, 24$. Chúng nhảy qua lại đường nét đứt tại $0.739\ldots$, số duy nhất có $\cos x = x$, và tiến sát vào nó.

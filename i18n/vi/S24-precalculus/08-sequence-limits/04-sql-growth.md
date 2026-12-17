@@ -104,16 +104,16 @@ Chứng minh với $a_n = 2 - \frac1n$ và cận $B = 3$. Không số hạng nà
 
 ## Lời giải cho trò chơi với máy tính
 
-::: proposition prop:sql-cos (Nút cÃ´sin)
+::: proposition prop:sql-cos (Nút côsin)
 Cho $x_0$ là một số thực bất kỳ và $x_{n+1} = \cos x_n$. Khi đó dãy dần tới số duy nhất $L$ có $\cos L = L$, và $L = 0.739\,085\ldots$
 :::
 
 ::: proof
 Với $a$ và $b$ thuộc $[0, 1]$, chứng minh của @prop:sql-inside cho
 $$ |\cos a - \cos b| = 2\left|\sin\frac{a + b}{2}\right|\left|\sin\frac{a - b}{2}\right| \le \sin 1 \cdot |a - b|, $$
-vì $\frac{a + b}{2}$ nằm trong $[0, 1]$, nơi sin tăng và không vượt quá $\sin 1 = 0.841\ldots$ Hơn nữa, cÃ´sin giảm trên $[0, 1]$ và biến nó vào $[\cos 1, 1] = [0.540\ldots, 1]$.
+vì $\frac{a + b}{2}$ nằm trong $[0, 1]$, nơi sin tăng và không vượt quá $\sin 1 = 0.841\ldots$ Hơn nữa, côsin giảm trên $[0, 1]$ và biến nó vào $[\cos 1, 1] = [0.540\ldots, 1]$.
 
-Trước hết cho $x_0 = 1$. Khi đó mọi số hạng đều nằm trong $[0, 1]$. Vì $x_2 = 0.857\ldots < x_0$, cÃ´sin cho $x_3 > x_1$, và thêm một lần nữa $x_4 < x_2$. Bằng quy nạp, các số hạng có chỉ số chẵn giảm và các số hạng có chỉ số lẻ tăng. Theo @thm:sql-monotone chúng có các giới hạn $A$ và $B$. Theo @prop:sql-inside, $B = \cos A$ và $A = \cos B$. Khi đó $|A - B| \le \sin 1 \cdot |A - B|$ với $\sin 1 < 1$, nên $A = B$. Gọi số đó là $L$. Khi đó $\cos L = L$, và mọi số hạng đều dần tới $L$.
+Trước hết cho $x_0 = 1$. Khi đó mọi số hạng đều nằm trong $[0, 1]$. Vì $x_2 = 0.857\ldots < x_0$, côsin cho $x_3 > x_1$, và thêm một lần nữa $x_4 < x_2$. Bằng quy nạp, các số hạng có chỉ số chẵn giảm và các số hạng có chỉ số lẻ tăng. Theo @thm:sql-monotone chúng có các giới hạn $A$ và $B$. Theo @prop:sql-inside, $B = \cos A$ và $A = \cos B$. Khi đó $|A - B| \le \sin 1 \cdot |A - B|$ với $\sin 1 < 1$, nên $A = B$. Gọi số đó là $L$. Khi đó $\cos L = L$, và mọi số hạng đều dần tới $L$.
 
 Bây giờ cho $x_0$ là một số bất kỳ. Khi đó $x_1$ nằm trong $[-1, 1]$ và $x_2 = \cos x_1$ nằm trong $[\cos 1, 1]$. Từ $n = 2$ trở đi, mọi số hạng đều nằm trong $[0, 1]$, và
 $$ |x_{n+1} - L| = |\cos x_n - \cos L| \le \sin 1 \cdot |x_n - L|. $$

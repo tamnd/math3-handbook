@@ -1,0 +1,9 @@
+title: "Sẵn sàng cho giải tích"
+budget: 24
+concepts: [bisection-school, linear-approximation-school]
+figures: [s24-rfc-opening, s24-rfc-pieces, s24-rfc-ellipse, s24-rfc-crossings, s24-rfc-bisection, s24-rfc-secants, s24-rfc-rectangles, s24-rfc-strip, s24-rfc-zoom, s24-rfc-lines, s24-rfc-map]
+sources: [oconnor2002f, oconnor2000n, oconnor1998l, russ1980, oconnor2000t, maor1994, stillwell2010, axler2012, simmons1981]
+source: content/S24-precalculus/12-ready-for-calculus/chapter.yaml
+source_hash: "030f2ee7"
+translator: agent
+reviewed_by: ""
