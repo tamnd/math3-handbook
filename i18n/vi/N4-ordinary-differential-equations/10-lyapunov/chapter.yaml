@@ -1,0 +1,9 @@
+title: "Ổn định và hàm Lyapunov"
+budget: 28
+concepts: [lyapunov-stable, asymptotically-stable, unstable-equilibrium, lyapunov-function, strict-lyapunov-function, basin-of-attraction, lyapunov-equation, gradient-system, hamiltonian-system]
+figures: [n4-lyap-opening, n4-lyap-definitions, n4-lyap-level-sets, n4-lyap-basin, n4-lyap-quadratic, n4-lyap-lasalle, n4-lyap-gradient, n4-lyap-hamiltonian, n4-lyap-chetaev]
+sources: [lyapunov1992, lasalle1960, hirsch2013, teschl2012, mathlib2026]
+source: content/N4-ordinary-differential-equations/10-lyapunov/chapter.yaml
+source_hash: ""
+translator: agent
+reviewed_by: ""
