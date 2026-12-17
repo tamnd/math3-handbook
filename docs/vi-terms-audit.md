@@ -460,3 +460,42 @@ P3 Chapter 1 chose these words. They are not registry concepts.
 | Lebesgue decomposition | phân tích Lebesgue |
 | strongly measurable | đo được mạnh |
 | finite-dimensional distributions | phân phối hữu hạn chiều |
+
+### 5.6 Category theory (F6)
+
+The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.
+
+| English | Vietnamese |
+|---|---|
+| category, object, morphism | phạm trù, vật, cấu xạ |
+| functor, endofunctor | hàm tử, tự hàm tử |
+| natural transformation, natural isomorphism | phép biến đổi tự nhiên, đẳng cấu tự nhiên |
+| full, faithful | đầy, trung thành |
+| equivalence of categories, skeleton | tương đương phạm trù, bộ khung |
+| opposite category | phạm trù đối |
+| monomorphism, epimorphism | đơn cấu, toàn cấu |
+| universal property | tính chất phổ dụng |
+| representable | biểu diễn được |
+| limit, colimit | giới hạn, đối giới hạn |
+| coproduct, biproduct | đối tích, song tích |
+| equalizer, coequalizer | bộ cân bằng, bộ đối cân bằng |
+| pullback, pushout | tích thớ, đối tích thớ |
+| initial object, terminal object | vật đầu, vật cuối |
+| diagram chase | săn biểu đồ |
+| adjunction, left adjoint, right adjoint | phép liên hợp, liên hợp trái, liên hợp phải |
+| unit, counit (of an adjunction) | đơn vị, đối đơn vị |
+| adjoint functor theorem | định lý hàm tử liên hợp |
+| monad, monadic | đơn tử, có tính đơn tử |
+| additive category, abelian category | phạm trù cộng tính, phạm trù abel |
+| five lemma, snake lemma | bổ đề năm, bổ đề con rắn |
+| monoidal category | phạm trù monoid |
+| cartesian closed | đóng Descartes |
+| Kan extension | mở rộng Kan |
+| presheaf, sheaf, stalk | tiền bó, bó, thớ |
+| sheafify, sheafification | bó hóa, phép bó hóa |
+| étalé space | không gian étalé |
+| braided, rigid (monoidal category) | bện, cứng |
+| string diagram | biểu đồ dây |
+| derived functor, derived category | hàm tử dẫn xuất, phạm trù dẫn xuất |
+| classifying topos, internal logic | topos phân loại, logic nội tại |
+| cardinal (number) | bản số |

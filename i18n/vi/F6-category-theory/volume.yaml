@@ -1,0 +1,26 @@
+code: F6
+title: "Lý thuyết phạm trù"
+slug: category-theory
+level: undergraduate
+year: 3
+budget: 450
+prerequisites: [A4, G1]
+lean_lib: F6
+chapters:
+  - 01-categories
+  - 02-functors
+  - 03-equivalences
+  - 04-yoneda
+  - 05-limits
+  - 06-adjunctions
+  - 07-adjoint-functor-theorems
+  - 08-monads
+  - 09-abelian-categories
+  - 10-monoidal-closed
+  - 11-kan-extensions
+  - 12-sheaves
+  - 13-mathlib
+source: content/F6-category-theory/volume.yaml
+source_hash: "7ea0b946"
+translator: agent
+reviewed_by: ""
