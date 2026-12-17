@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/S24-precalculus/03-inequalities-and-means/solutions.md
-source_hash: "68c3bd71"
+source_hash: "e0c38af2"
 translator: agent
 reviewed_by: ""
 ---
@@ -122,8 +122,9 @@ Viết $\frac{1}{x} - \frac{1}{2}$ thành một phân thức, và tìm một c�
 :::
 
 ::: solution exr:ieq-reciprocal-close
-Từ $|x - 2| < 1$ ta được $1 < x < 3$, nên $x > 1$. Khi đó
+Từ $|x - 2| < 1$ ta được $1 < x < 3$, nên $2x > 2$. Vì $|x - 2| > 0$, chia nó cho $2x$ thay vì cho 2 sẽ làm nó nhỏ đi:
 $$ \left|\frac{1}{x} - \frac{1}{2}\right| = \frac{|2 - x|}{2x} < \frac{|x - 2|}{2}. $$
+Nếu không có điều kiện $|x - 2| > 0$ thì bất đẳng thức sai tại $x = 2$, nơi cả hai vế đều bằng 0.
 :::
 
 ::: hint exr:ieq-cauchy-five

@@ -71,7 +71,7 @@ We need $\frac{4}{2^{n+1}} < 10^{-4}$, that is, $2^{n+1} > 40\,000$. Since $2^{1
 :::
 
 ::: solution exr:rfc-count-roots
-Put $h(x) = e^x - 3x$. For $x \le 0$, $h(x) > 0$. For $s < t$, @lem:rfc-exp-line gives $e^t - e^s = e^s\left(e^{t-s} - 1\right) \ge e^s(t - s)$ and $e^t - e^s = e^t\left(1 - e^{-(t-s)}\right) \le e^t(t - s)$. So $h(t) - h(s) \le (e^t - 3)(t - s) < 0$ when $t < \ln 3$, and $h(t) - h(s) \ge (e^s - 3)(t - s) > 0$ when $s \ge \ln 3$. So $h$ decreases on $(-\infty, \ln 3]$ and increases after, with $h(\ln 3) = 3 - 3\ln 3 = -0.30$. There are exactly two solutions. Since $h(0.6) = 0.022$, $h(0.7) = -0.086$, $h(1.5) = -0.018$ and $h(1.6) = 0.153$, they lie in $[0.6, 0.7]$ and $[1.5, 1.6]$. They are $0.619$ and $1.512$.
+Put $h(x) = e^x - 3x$. For $x \le 0$, $h(x) > 0$. For $s < t$, @lem:rfc-exp-line gives $e^t - e^s = e^s\left(e^{t-s} - 1\right) \ge e^s(t - s)$ and $e^t - e^s = e^t\left(1 - e^{-(t-s)}\right) \le e^t(t - s)$. So $h(t) - h(s) \le (e^t - 3)(t - s) < 0$ when $t < \ln 3$, and $h(t) - h(s) \ge (e^s - 3)(t - s) > 0$ when $s > \ln 3$. So $h$ decreases on $(-\infty, \ln 3]$ and increases after, with $h(\ln 3) = 3 - 3\ln 3 = -0.30$. There are exactly two solutions. Since $h(0.6) = 0.022$, $h(0.7) = -0.086$, $h(1.5) = -0.018$ and $h(1.6) = 0.153$, they lie in $[0.6, 0.7]$ and $[1.5, 1.6]$. They are $0.619$ and $1.512$.
 :::
 
 ::: solution exr:rfc-iterate

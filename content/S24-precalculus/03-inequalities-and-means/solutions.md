@@ -118,8 +118,9 @@ Write $\frac{1}{x} - \frac{1}{2}$ as one fraction, and find a lower bound for $x
 :::
 
 ::: solution exr:ieq-reciprocal-close
-From $|x - 2| < 1$ we get $1 < x < 3$, so $x > 1$. Then
+From $|x - 2| < 1$ we get $1 < x < 3$, so $2x > 2$. Since $|x - 2| > 0$, dividing it by $2x$ instead of 2 makes it smaller:
 $$ \left|\frac{1}{x} - \frac{1}{2}\right| = \frac{|2 - x|}{2x} < \frac{|x - 2|}{2}. $$
+Without the condition $|x - 2| > 0$ the inequality fails at $x = 2$, where both sides are 0.
 :::
 
 ::: hint exr:ieq-cauchy-five

@@ -99,7 +99,7 @@ Multiply out the right side: all terms but $b^n$ and $-a^n$ cancel in pairs. Wit
 :::
 
 ::: solution exr:sec-factor
-Multiplying, $b \cdot b^{n-1-j} a^j$ and $a \cdot b^{n-j} a^{j-1}$ cancel for $j = 1, \dots, n - 1$, and $b^n - a^n$ remains. With $b = a + h$, the secant slope is $\sum_{j=0}^{n-1} (a + h)^{n-1-j} a^j$. For steps $h_k \to 0$, each of the $n$ terms tends to $a^{n-1}$ by the product rule, so the sum tends to $n a^{n-1}$. For $0 < a < b$, each term $b^{n-1-j} a^j$ lies between $a^{n-1}$ and $b^{n-1}$, and for $n \ge 2$ at least one term is strictly between. Adding the $n$ terms gives the inequality.
+Multiplying, $b \cdot b^{n-1-j} a^j$ and $a \cdot b^{n-j} a^{j-1}$ cancel for $j = 1, \dots, n - 1$, and $b^n - a^n$ remains. With $b = a + h$, the secant slope is $\sum_{j=0}^{n-1} (a + h)^{n-1-j} a^j$. For steps $h_k \to 0$, each of the $n$ terms tends to $a^{n-1}$ by the product rule, so the sum tends to $n a^{n-1}$. For $0 < a < b$, each term $b^{n-1-j} a^j$ lies between $a^{n-1}$ and $b^{n-1}$, and for $n \ge 2$ the first term $b^{n-1}$ is larger than $a^{n-1}$, while the last term $a^{n-1}$ is smaller than $b^{n-1}$. Adding the $n$ terms gives the two strict inequalities.
 :::
 
 ::: hint exr:sec-tan

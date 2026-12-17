@@ -1,7 +1,7 @@
 ---
 title: "Một mô hình khớp tốt đến đâu?"
 source: content/S24-precalculus/11-fitting-models/05-fit-residuals.md
-source_hash: "1735c622"
+source_hash: "5dc94bb0"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Mô hình hàm mũ $P = 3.929 \cdot 1.346^n$ của @ex:fit-census khớp với c
 
 | Năm | 1870 | 1900 | 1950 | 2000 |
 |---|---|---|---|---|
-| Mô hình, tính bằng triệu | 42.3 | 103.2 | 456 | 2014 |
+| Mô hình, tính bằng triệu | 42.3 | 103.2 | 456 | 2015 |
 | Điều tra dân số, tính bằng triệu | 38.6 | 76.2 | 151.3 | 281.4 |
 
 @fig:fit-extrapolate cho thấy mô hình và số liệu điều tra dân số tách xa nhau thế nào. Cuộc Nội chiến từ 1861 đến 1865 làm chậm sự tăng trưởng, và về sau tỉ lệ sinh giảm. Sự tăng trưởng 35 phần trăm mỗi thập kỷ đã không kéo dài.

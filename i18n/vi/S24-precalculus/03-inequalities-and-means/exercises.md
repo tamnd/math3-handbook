@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/S24-precalculus/03-inequalities-and-means/exercises.md
-source_hash: "be12d358"
+source_hash: "aadd8e6c"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Một chiếc hộp không nắp có đáy hình vuông và chứa được 32 c
 :::
 
 ::: exercise exr:ieq-reciprocal-close {level=3}
-Cho $|x - 2| < 1$. Chứng minh rằng $\left|\frac{1}{x} - \frac{1}{2}\right| < \frac{|x - 2|}{2}$.
+Cho $0 < |x - 2| < 1$. Chứng minh rằng $\left|\frac{1}{x} - \frac{1}{2}\right| < \frac{|x - 2|}{2}$.
 :::
 
 ::: exercise exr:ieq-cauchy-five {level=4}

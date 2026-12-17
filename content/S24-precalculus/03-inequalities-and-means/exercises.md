@@ -63,7 +63,7 @@ An open box has a square bottom and no lid, and holds 32 cm$^3$. Find the sides 
 :::
 
 ::: exercise exr:ieq-reciprocal-close {level=3}
-Let $|x - 2| < 1$. Prove that $\left|\frac{1}{x} - \frac{1}{2}\right| < \frac{|x - 2|}{2}$.
+Let $0 < |x - 2| < 1$. Prove that $\left|\frac{1}{x} - \frac{1}{2}\right| < \frac{|x - 2|}{2}$.
 :::
 
 ::: exercise exr:ieq-cauchy-five {level=4}

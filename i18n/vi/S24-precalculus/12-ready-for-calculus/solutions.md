@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S24-precalculus/12-ready-for-calculus/solutions.md
-source_hash: "000dcd08"
+source_hash: "109ff18b"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Ta cần $\frac{4}{2^{n+1}} < 10^{-4}$, tức là $2^{n+1} > 40\,000$. Vì $2^{1
 :::
 
 ::: solution exr:rfc-count-roots
-Đặt $h(x) = e^x - 3x$. Với $x \le 0$, $h(x) > 0$. Với $s < t$, @lem:rfc-exp-line cho $e^t - e^s = e^s\left(e^{t-s} - 1\right) \ge e^s(t - s)$ và $e^t - e^s = e^t\left(1 - e^{-(t-s)}\right) \le e^t(t - s)$. Vậy $h(t) - h(s) \le (e^t - 3)(t - s) < 0$ khi $t < \ln 3$, và $h(t) - h(s) \ge (e^s - 3)(t - s) > 0$ khi $s \ge \ln 3$. Vậy $h$ nghịch biến trên $(-\infty, \ln 3]$ và đồng biến sau đó, với $h(\ln 3) = 3 - 3\ln 3 = -0.30$. Có đúng hai nghiệm. Vì $h(0.6) = 0.022$, $h(0.7) = -0.086$, $h(1.5) = -0.018$ và $h(1.6) = 0.153$, chúng nằm trong $[0.6, 0.7]$ và $[1.5, 1.6]$. Đó là $0.619$ và $1.512$.
+Đặt $h(x) = e^x - 3x$. Với $x \le 0$, $h(x) > 0$. Với $s < t$, @lem:rfc-exp-line cho $e^t - e^s = e^s\left(e^{t-s} - 1\right) \ge e^s(t - s)$ và $e^t - e^s = e^t\left(1 - e^{-(t-s)}\right) \le e^t(t - s)$. Vậy $h(t) - h(s) \le (e^t - 3)(t - s) < 0$ khi $t < \ln 3$, và $h(t) - h(s) \ge (e^s - 3)(t - s) > 0$ khi $s > \ln 3$. Vậy $h$ nghịch biến trên $(-\infty, \ln 3]$ và đồng biến sau đó, với $h(\ln 3) = 3 - 3\ln 3 = -0.30$. Có đúng hai nghiệm. Vì $h(0.6) = 0.022$, $h(0.7) = -0.086$, $h(1.5) = -0.018$ và $h(1.6) = 0.153$, chúng nằm trong $[0.6, 0.7]$ và $[1.5, 1.6]$. Đó là $0.619$ và $1.512$.
 :::
 
 ::: solution exr:rfc-iterate

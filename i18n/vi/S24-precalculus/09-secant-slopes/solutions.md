@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S24-precalculus/09-secant-slopes/solutions.md
-source_hash: "3294d007"
+source_hash: "249d374f"
 translator: agent
 reviewed_by: ""
 ---
@@ -103,7 +103,7 @@ Nhân vế phải ra: mọi số hạng trừ $b^n$ và $-a^n$ triệt tiêu nha
 :::
 
 ::: solution exr:sec-factor
-Khi nhân ra, $b \cdot b^{n-1-j} a^j$ và $a \cdot b^{n-j} a^{j-1}$ triệt tiêu nhau với $j = 1, \dots, n - 1$, và còn lại $b^n - a^n$. Với $b = a + h$, hệ số góc của cát tuyến là $\sum_{j=0}^{n-1} (a + h)^{n-1-j} a^j$. Với các bước $h_k \to 0$, mỗi số hạng trong $n$ số hạng dần tới $a^{n-1}$ theo quy tắc tích, nên tổng dần tới $n a^{n-1}$. Với $0 < a < b$, mỗi số hạng $b^{n-1-j} a^j$ nằm giữa $a^{n-1}$ và $b^{n-1}$, và với $n \ge 2$ có ít nhất một số hạng nằm hẳn ở giữa. Cộng $n$ số hạng lại được bất đẳng thức.
+Khi nhân ra, $b \cdot b^{n-1-j} a^j$ và $a \cdot b^{n-j} a^{j-1}$ triệt tiêu nhau với $j = 1, \dots, n - 1$, và còn lại $b^n - a^n$. Với $b = a + h$, hệ số góc của cát tuyến là $\sum_{j=0}^{n-1} (a + h)^{n-1-j} a^j$. Với các bước $h_k \to 0$, mỗi số hạng trong $n$ số hạng dần tới $a^{n-1}$ theo quy tắc tích, nên tổng dần tới $n a^{n-1}$. Với $0 < a < b$, mỗi số hạng $b^{n-1-j} a^j$ nằm giữa $a^{n-1}$ và $b^{n-1}$, và với $n \ge 2$ số hạng đầu $b^{n-1}$ lớn hơn $a^{n-1}$, còn số hạng cuối $a^{n-1}$ nhỏ hơn $b^{n-1}$. Cộng $n$ số hạng lại được hai bất đẳng thức chặt.
 :::
 
 ::: hint exr:sec-tan

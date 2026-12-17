@@ -67,7 +67,7 @@ The exponential model $P = 3.929 \cdot 1.346^n$ of @ex:fit-census fits the censu
 
 | Year | 1870 | 1900 | 1950 | 2000 |
 |---|---|---|---|---|
-| Model, in millions | 42.3 | 103.2 | 456 | 2014 |
+| Model, in millions | 42.3 | 103.2 | 456 | 2015 |
 | Census, in millions | 38.6 | 76.2 | 151.3 | 281.4 |
 
 @fig:fit-extrapolate shows how the model and the census part. The Civil War of 1861 to 1865 slowed the growth, and later the birth rate fell. The growth by 35 per cent a decade did not last.
