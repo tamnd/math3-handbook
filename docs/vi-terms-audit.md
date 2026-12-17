@@ -310,3 +310,85 @@ G3 chose these words. Later volumes on differential geometry use them too.
 | Article N (of Gauss's Disquisitiones) | Mục N |
 
 Two of these differ from a registry term on purpose. The normal plane of a surface is "mặt phẳng pháp tuyến", while the registry concept normal-plane-of-curve (the plane normal to a curve) is "mặt phẳng pháp". A triangle mesh is "lưới tam giác", while the registry concept mesh (of a partition, N1) is "đường kính". The quadrics follow #1778: ellipsoid, paraboloid, hyperboloid, catenoid and helicoid keep their international spelling.
+
+### 5.3 Iteration, Galois theory and computability (N10, A5, F5)
+
+The vi text of N10, A5 and F5 chose these words. The registry does not yet have the later concepts of these volumes. When a chapter makes one of them a concept, its registry term is the word below.
+
+| English | Vietnamese |
+|---|---|
+| iterate (of a map) | lần lặp |
+| preperiod | tiền chu kỳ |
+| lap (of a piecewise monotone map) | khúc |
+| corner (of a piecewise linear graph) | điểm gãy |
+| multiplier (of a cycle) | nhân tử |
+| factor (of a map) | thừa số |
+| superattracting | siêu hút |
+| $n$-cycle | chu trình $n$ điểm |
+| suspension, section | phép treo, mặt cắt |
+| lower tent | lều thấp |
+| rotation number, translation number | số quay, số tịnh tiến |
+| period-doubling bifurcation | rẽ nhánh nhân đôi chu kỳ |
+| transitivity | tính bắc cầu |
+| middle-thirds Cantor set | tập Cantor bỏ một phần ba ở giữa |
+| mixing, Fatou set | tính trộn, tập Fatou |
+| splitting field, fixed field | trường phân rã, trường cố định |
+| Galois group, Galois extension, Galois correspondence | nhóm Galois, mở rộng Galois, tương ứng Galois |
+| primitive element, primitive element theorem | phần tử nguyên thủy, định lý phần tử nguyên thủy |
+| separability, normality | tính tách được, tính chuẩn tắc |
+| cyclotomic extension | mở rộng chia đường tròn |
+| solvable by radicals | giải được bằng căn thức |
+| Kummer extension, Gauss period | mở rộng Kummer, chu kỳ Gauss |
+| algebraic closure, transcendence degree | bao đóng đại số, bậc siêu việt |
+| adjoin | ghép thêm |
+| field isomorphism | đẳng cấu trường |
+| Gaussian rationals | số hữu tỉ Gauss |
+| tower law | công thức tháp |
+| evaluation map (algebra) | ánh xạ thế giá trị |
+| computable, decidable, undecidable | tính được, quyết định được, không quyết định được |
+| computably enumerable, listable | liệt kê được bằng thuật toán, liệt kê được |
+| register machine | máy thanh ghi |
+| primitive recursive | đệ quy nguyên thủy |
+| partial function, partial recursive function | hàm bộ phận, hàm đệ quy bộ phận |
+| λ-calculus, Church numeral | phép tính λ, số Church |
+| Church-Turing thesis | luận đề Church-Turing |
+| halting problem, halting set | bài toán dừng, tập dừng |
+| universal program, universal machine | chương trình vạn năng, máy vạn năng |
+| s-m-n theorem | định lý s-m-n |
+| reduction (of one problem to another) | phép quy dẫn |
+| Post correspondence problem | bài toán tương ứng Post |
+| word problem for semigroups | bài toán từ cho nửa nhóm |
+| validity (of a sentence) | tính hằng đúng |
+| Rice's theorem, Rice-Shapiro theorem | định lý Rice, định lý Rice-Shapiro |
+| Kleene's recursion theorem | định lý đệ quy Kleene |
+| representability | tính biểu diễn được |
+| arithmetical hierarchy, jump | phân cấp số học, bước nhảy |
+| oracle | lời sấm |
+| creative set, simple set | tập sáng tạo, tập đơn giản |
+| priority method | phương pháp ưu tiên |
+| Kolmogorov complexity (plain, prefix-free) | độ phức tạp Kolmogorov (thường, không tiền tố) |
+| Diophantine set | tập Diophantus |
+| Hilbert's tenth problem | bài toán thứ mười của Hilbert |
+| least-number operator, Kleene's predicate | toán tử số nhỏ nhất, vị từ Kleene |
+| trace (of a run), configuration | vết chạy, cấu hình |
+| simulator | trình mô phỏng |
+
+Two of these differ from a registry term on purpose. The registry concept evaluation-map (G1) is "ánh xạ định giá", a map on a function space; the evaluation map of algebra, $f \mapsto f(\alpha)$, is "ánh xạ thế giá trị", after the A4 form "phép thế giá trị". The registry concept recursion-theorem (F1) is "định lý đệ quy"; the theorem of Kleene is "định lý đệ quy Kleene".
+
+### 5.4 Manifolds (G4)
+
+G4 Chapter 1 chose these words. They are not registry concepts.
+
+| English | Vietnamese |
+|---|---|
+| angle chart | bản đồ góc |
+| graph chart | bản đồ đồ thị |
+| Cayley chart, Cayley transform | bản đồ Cayley, phép biến đổi Cayley |
+| chart lemma | bổ đề bản đồ |
+| solid torus | xuyến đặc |
+| manifold with corners | đa tạp có góc |
+| skew-symmetric (matrix), skew part | (ma trận) phản xứng, phần phản xứng |
+| groupoid | phỏng nhóm |
+| belt trick | “mẹo thắt lưng” |
+| n-fold extended manifold (Riemann) | đa tạp mở rộng n lần |
+| instance (Lean) | thể hiện |

@@ -1,0 +1,10 @@
+key: chevalley1946
+type: book
+authors: [Claude Chevalley]
+title: Theory of Lie Groups I
+series: Princeton Mathematical Series 8
+publisher: Princeton University Press
+address: Princeton
+year: 1946
+open: false
+note: The first book on Lie groups as global manifolds. It defines a tangent vector at a point as a derivation of the analytic functions at that point.

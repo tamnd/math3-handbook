@@ -1,0 +1,25 @@
+code: A5
+title: Lý thuyết Galois
+slug: galois-theory
+level: undergraduate
+year: 3
+budget: 400
+prerequisites: [A4]
+lean_lib: A5
+chapters:
+  - 01-field-extensions
+  - 02-splitting-fields
+  - 03-ruler-compass
+  - 04-separability-normality
+  - 05-finite-fields
+  - 06-fundamental-theorem
+  - 07-cyclotomic
+  - 08-radicals
+  - 09-quintic
+  - 10-computing-galois-groups
+  - 11-algebraic-closure
+  - 12-infinite-galois
+source: content/A5-galois-theory/volume.yaml
+source_hash: "b8235a32"
+translator: agent
+reviewed_by: ""

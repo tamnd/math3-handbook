@@ -1,0 +1,5 @@
+title: Smooth manifolds
+budget: 36
+concepts: [smooth-chart, transition-map, smoothly-compatible, smooth-atlas, maximal-atlas, smooth-structure, smooth-manifold, real-projective-space, grassmannian, upper-half-space, manifold-with-boundary, boundary-of-manifold, interior-of-manifold]
+figures: [g4-smf-opening, g4-smf-stereographic, g4-smf-transition, g4-smf-two-origins, g4-smf-cube-root, g4-smf-torus-charts, g4-smf-projective, g4-smf-so3-ball, g4-smf-boundary]
+sources: [riemann1868, poincare1895, brouwer1911b, weyl1913, whitney1936, lee2013, tu2011, mathlib2026]

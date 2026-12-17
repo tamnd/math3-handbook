@@ -1,0 +1,9 @@
+title: Chương trình Erlangen của Klein và định lý ba phép phản xạ
+budget: 24
+concepts: [erlangen-program, klein-geometry, geometric-invariant, homogeneous-space, klein-model, cayley-klein-distance, form-reflection, cartan-dieudonne-theorem]
+figures: [g2-erl-opening, g2-erl-hierarchy, g2-erl-transfer, g2-erl-homogeneous, g2-erl-klein-model, g2-erl-klein-disc, g2-erl-three-reflections, g2-erl-three-geometries]
+sources: [klein1872, cayley1859, klein1871, hawkins1984, thurston1982, cartan1938, dieudonne1948, artin1957, stillwell2005, berger1987, ratcliffe2019, cannon1997, mathlib2026]
+source: content/G2-classical-geometry/12-erlangen/chapter.yaml
+source_hash: "0cf66fef"
+translator: agent
+reviewed_by: ""

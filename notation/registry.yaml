@@ -1263,6 +1263,8 @@ symbols:
         meaning: the Stirling number of the second kind, the number of partitions of an n-set into k blocks, as S(n, k)
       - meaning: the successor x \cup \{x\} of a set x, as S(x)
         scope: F3
+      - scope: A5
+        meaning: the Sylvester matrix of two polynomials f and g, as S(f, g)
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -2351,6 +2353,9 @@ symbols:
     meaning: the automorphisms of a group G, under composition
     concept: automorphism
     volume: A3
+    local:
+      - scope: A5
+        meaning: the group of K-automorphisms of a field extension L/K, as Aut(L/K)
   - latex: 'c_g'
     meaning: conjugation by g, the map x to g x g^(-1)
     concept: conjugate-element
@@ -2868,6 +2873,9 @@ symbols:
     meaning: the variable of the cycle index for the cycles of length k, as p_k; in Pólya's theorem the power sum y_1^k + ... + y_m^k
     concept: cycle-index
     volume: D2
+    local:
+      - scope: A5
+        meaning: the power sum x_1^k + ... + x_n^k
   # D2 Combinatorics, Chapter 12
   - latex: '[w^{-1}]'
     meaning: the formal residue, the coefficient of w^(-1) in a formal Laurent series, as [w^{-1}] F(w)
@@ -3151,6 +3159,9 @@ symbols:
     meaning: the number of monic irreducible polynomials of degree n over F_p, as N_p(n)
     concept: irreducible-count
     volume: A4
+    local:
+      - scope: A5
+        meaning: the field norm of β, the determinant of multiplication by β
   # A4 Rings, Chapter 11
   - latex: 'L_{.}(.)'
     meaning: the ideal of the leading coefficients of the polynomials of degree d in an ideal I of R[x], with 0, as L_d(I)
@@ -3355,6 +3366,9 @@ symbols:
     meaning: the Peano kernel of a quadrature error functional, as K(t)
     concept: peano-kernel
     volume: C1
+    local:
+      - scope: A5
+        meaning: the smallest subfield of L that contains K and S, or K and α
   - latex: 'B_{.}'
     meaning: the Bernoulli number with index k, as B_k
     concept: bernoulli-number
@@ -3785,6 +3799,82 @@ symbols:
     meaning: the sandwich estimator of the covariance of the least squares estimator
     concept: sandwich-estimator
     volume: P2
+  # A5 Galois Theory, Chapter 1
+  - latex: 'L/K'
+    meaning: 'a field extension: a field L with a subfield K'
+    concept: field-extension
+    volume: A5
+  - latex: 'm_{.}'
+    meaning: the minimal polynomial of an element α over K, as m_α or m_{α, K}
+    concept: element-minimal-polynomial
+    volume: A5
+  - latex: '\operatorname{Tr}_{.}(.)'
+    meaning: the field trace of β, the trace of multiplication by β
+    concept: field-trace
+    volume: A5
+  - latex: 'EF'
+    meaning: the compositum of two subfields E and F of a field
+    concept: compositum
+    volume: A5
+  # A5 Galois Theory, Chapter 2
+  - latex: 'f^{\sigma}'
+    meaning: the polynomial f with σ applied to each coefficient
+    concept: ring-isomorphism
+    volume: A5
+  - latex: 'e_{.}'
+    meaning: the k-th elementary symmetric polynomial in x_1, ..., x_n, as e_k
+    concept: elementary-symmetric-polynomial
+    volume: A5
+  - latex: '\operatorname{Res}(.)'
+    meaning: the resultant of two polynomials f and g, as Res(f, g)
+    concept: resultant
+    volume: A5
+  # G4 Manifolds, Chapter 1
+  - latex: '\mathbb{H}^{.}'
+    meaning: the closed upper half-space of R^n, the points with x^n >= 0
+    concept: upper-half-space
+    volume: G4
+  - latex: '\partial M'
+    meaning: the boundary of a manifold with boundary M
+    concept: boundary-of-manifold
+    volume: G4
+  - latex: '\operatorname{Int} M'
+    meaning: the interior of a manifold with boundary M
+    concept: interior-of-manifold
+    volume: G4
+  # G4 Manifolds, Chapter 2
+  - latex: 'C^{\infty}(M)'
+    meaning: the algebra of the smooth functions on a manifold M
+    concept: smooth-map-of-manifolds
+    volume: G4
+  - latex: 'T_{p}M'
+    meaning: the tangent space of a manifold M at a point p, the derivations at p
+    concept: tangent-space-manifold
+    volume: G4
+  - latex: '\frac{\partial}{\partial x^i}\Big|_p'
+    meaning: the coordinate tangent vector of a chart (x^i) at p
+    concept: coordinate-tangent-vectors
+    volume: G4
+  - latex: 'dF_{p}'
+    meaning: the differential of a smooth map F at a point p, a linear map of tangent spaces
+    concept: differential-of-manifold-map
+    volume: G4
+  - latex: 'TM'
+    meaning: the tangent bundle of a manifold M, the union of its tangent spaces
+    concept: tangent-bundle
+    volume: G4
+  - latex: 'T_p^*M'
+    meaning: the cotangent space of M at p, the dual of the tangent space
+    concept: cotangent-space
+    volume: G4
+  - latex: 'df_{p}'
+    meaning: the differential of a smooth function f at p, a covector
+    concept: covector
+    volume: G4
+  - latex: 'T^*M'
+    meaning: the cotangent bundle of a manifold M, the union of its cotangent spaces
+    concept: cotangent-bundle
+    volume: G4
   # P3 Probability Theory, Chapter 1
   - latex: '. \stackrel{d}{=} .'
     meaning: the two random elements have the same law, as X \stackrel{d}{=} Y

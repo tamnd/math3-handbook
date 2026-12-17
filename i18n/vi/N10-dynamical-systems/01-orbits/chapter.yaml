@@ -1,0 +1,9 @@
+title: "Dòng và ánh xạ: quỹ đạo, điểm bất động và điểm tuần hoàn"
+budget: 28
+concepts: [discrete-dynamical-system, circle-rotation, doubling-map, tent-map, time-t-map, forward-orbit, backward-orbit, periodic-point, prime-period, eventually-periodic-point, cobweb-diagram, attracting-fixed-point, repelling-fixed-point, neutral-fixed-point, conjugacy-of-maps, semiconjugacy, circle-map-lift, degree-of-circle-map]
+figures: [n10-orb-opening, n10-orb-doubling, n10-orb-cobweb, n10-orb-newton, n10-orb-neutral, n10-orb-two-cycle, n10-orb-tent-logistic, n10-orb-lift, n10-orb-rotation, n10-orb-poincare-section]
+sources: [poincare1885, birkhoff1927, may1976, strogatz2018, knuth1997, devaney2003, hirsch2013, mathlib2026]
+source: content/N10-dynamical-systems/01-orbits/chapter.yaml
+source_hash: "6be043ef"
+translator: agent
+reviewed_by: ""

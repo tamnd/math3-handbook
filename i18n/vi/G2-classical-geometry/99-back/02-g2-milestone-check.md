@@ -1,7 +1,7 @@
 ---
 title: Bài kiểm tra cột mốc
 source: content/G2-classical-geometry/99-back/02-g2-milestone-check.md
-source_hash: "27bf90ab"
+source_hash: "c4ea9455"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Bài kiểm tra này kiểm tra cột mốc của cuốn sách: mỗi phép đ�
 
 10. Một tam giác vuông hyperbolic có hai cạnh góc vuông dài $\ln 2$. Tìm độ dài cạnh huyền của nó. Cạnh huyền này dài hơn hay ngắn hơn cạnh huyền của một tam giác vuông Euclid có cùng các cạnh góc vuông?
 11. Tìm khoảng cách hyperbolic từ $0$ đến $1/2$ trong đĩa $\mathbb{D}$. Đưa cả hai điểm sang nửa mặt phẳng $\mathbb{U}$ bằng ánh xạ Cayley, và tìm lại khoảng cách ở đó. Diện tích của một tam giác hyperbolic có các góc $\pi/2$, $\pi/4$ và $\pi/6$ là bao nhiêu?
-12. Đặt nhóm Euclid, nhóm afin và nhóm xạ ảnh của mặt phẳng vào một dãy các nhóm con. Với mỗi bước đi xuống trong dãy, hãy nêu một tính chất của các hình mà nhóm lớn hơn không còn giữ nguyên, và nêu một tính chất mà cả ba nhóm đều giữ nguyên.
+12. Đặt nhóm Euclid, nhóm đồng dạng, nhóm afin và nhóm xạ ảnh của mặt phẳng vào một dãy các nhóm con. Với mỗi bước đi lên trong dãy, hãy nêu một tính chất của các hình mà nhóm lớn hơn không còn giữ nguyên, và nêu một tính chất mà cả bốn nhóm đều giữ nguyên.
 
 ## Cột mốc
 

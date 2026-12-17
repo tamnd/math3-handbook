@@ -1,0 +1,26 @@
+code: N10
+title: Hệ động lực
+slug: dynamical-systems
+level: undergraduate
+year: 3
+budget: 400
+prerequisites: [N4, G1]
+lean_lib: N10
+chapters:
+  - 01-orbits
+  - 02-hartman-grobman
+  - 03-stable-manifolds
+  - 04-structural-stability
+  - 05-bifurcations
+  - 06-circle-homeomorphisms
+  - 07-logistic-family
+  - 08-symbolic-dynamics
+  - 09-horseshoe
+  - 10-chaos
+  - 11-ergodic-basics
+  - 12-area-preserving
+  - 13-julia-sets
+source: content/N10-dynamical-systems/volume.yaml
+source_hash: "11d1d713"
+translator: agent
+reviewed_by: ""

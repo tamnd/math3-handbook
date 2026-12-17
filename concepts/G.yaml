@@ -1903,7 +1903,7 @@
     vi: phép phản xạ của một dạng
   forms:
     en: [reflections of a form, anisotropic, anisotropic vector]
-    vi: [véc tơ không đẳng hướng]
+    vi: [vectơ không đẳng hướng]
   home: G2/12-erlangen/05-erl-three-reflections
   prerequisites: [bilinear-form, nondegenerate-form, householder-reflection, hyperbolic-reflection]
 - id: cartan-dieudonne-theorem
@@ -3532,3 +3532,245 @@
     vi: []
   home: G3/10-global-gauss-bonnet/07-ggb-discrete
   prerequisites: [angle-defect, euler-characteristic]
+# G4 Manifolds, Chapter 1: Smooth manifolds.
+- id: transition-map
+  term:
+    en: transition map
+    vi: ánh xạ chuyển
+  forms:
+    en: [transition maps]
+    vi: [các ánh xạ chuyển]
+  home: G4/01-smooth-manifolds/03-smf-atlases
+  prerequisites: [topological-manifold, homeomorphism]
+- id: smoothly-compatible
+  term:
+    en: smoothly compatible
+    vi: tương thích trơn
+  forms:
+    en: [smoothly compatible charts]
+    vi: [các bản đồ tương thích trơn]
+  home: G4/01-smooth-manifolds/03-smf-atlases
+  prerequisites: [transition-map, smooth-function, diffeomorphism]
+- id: smooth-atlas
+  term:
+    en: smooth atlas
+    vi: tập bản đồ trơn
+  forms:
+    en: [smooth atlases]
+    vi: [các tập bản đồ trơn]
+  home: G4/01-smooth-manifolds/03-smf-atlases
+  prerequisites: [smoothly-compatible]
+- id: maximal-atlas
+  term:
+    en: maximal atlas
+    vi: tập bản đồ cực đại
+  forms:
+    en: [maximal atlases, maximal smooth atlas]
+    vi: [các tập bản đồ cực đại]
+  home: G4/01-smooth-manifolds/03-smf-atlases
+  prerequisites: [smooth-atlas]
+  mathlib: StructureGroupoid.maximalAtlas
+- id: smooth-structure
+  term:
+    en: smooth structure
+    vi: cấu trúc trơn
+  forms:
+    en: [smooth structures]
+    vi: [các cấu trúc trơn]
+  home: G4/01-smooth-manifolds/03-smf-atlases
+  prerequisites: [maximal-atlas]
+- id: smooth-manifold
+  term:
+    en: smooth manifold
+    vi: đa tạp trơn
+  forms:
+    en: [smooth manifolds]
+    vi: [các đa tạp trơn]
+  home: G4/01-smooth-manifolds/03-smf-atlases
+  prerequisites: [topological-manifold, smooth-structure]
+  mathlib: IsManifold
+- id: smooth-chart
+  term:
+    en: smooth chart
+    vi: bản đồ trơn
+  forms:
+    en: [smooth charts, smooth coordinate ball, smooth coordinate balls]
+    vi: [các bản đồ trơn, quả cầu tọa độ trơn]
+  home: G4/01-smooth-manifolds/03-smf-atlases
+  prerequisites: [smooth-manifold]
+  mathlib: chartAt
+- id: real-projective-space
+  term:
+    en: real projective space
+    vi: không gian xạ ảnh thực
+  forms:
+    en: [real projective spaces]
+    vi: [các không gian xạ ảnh thực]
+  home: G4/01-smooth-manifolds/05-smf-projective
+  prerequisites: [smooth-manifold, orbit-space]
+  mathlib: Projectivization
+- id: grassmannian
+  term:
+    en: Grassmannian
+    vi: đa tạp Grassmann
+  forms:
+    en: [Grassmannians]
+    vi: [các đa tạp Grassmann]
+  home: G4/01-smooth-manifolds/05-smf-projective
+  prerequisites: [smooth-manifold, real-projective-space]
+  mathlib: Module.Grassmannian
+- id: upper-half-space
+  term:
+    en: closed upper half-space
+    vi: nửa không gian trên đóng
+  forms:
+    en: [closed upper half-spaces]
+    vi: []
+  home: G4/01-smooth-manifolds/07-smf-boundary
+  prerequisites: [subspace-topology]
+  mathlib: EuclideanHalfSpace
+- id: manifold-with-boundary
+  term:
+    en: manifold with boundary
+    vi: đa tạp có biên
+  forms:
+    en: [manifolds with boundary, smooth manifold with boundary, smooth manifolds with boundary]
+    vi: [các đa tạp có biên, đa tạp trơn có biên]
+  home: G4/01-smooth-manifolds/07-smf-boundary
+  prerequisites: [upper-half-space, smooth-manifold]
+  mathlib: ModelWithCorners
+- id: boundary-of-manifold
+  term:
+    en: boundary of a manifold
+    vi: biên của đa tạp
+  forms:
+    en: [boundaries of manifolds]
+    vi: []
+  home: G4/01-smooth-manifolds/07-smf-boundary
+  prerequisites: [manifold-with-boundary]
+  mathlib: ModelWithCorners.boundary
+- id: interior-of-manifold
+  term:
+    en: interior of a manifold
+    vi: phần trong của đa tạp
+  forms:
+    en: [interiors of manifolds]
+    vi: []
+  home: G4/01-smooth-manifolds/07-smf-boundary
+  prerequisites: [manifold-with-boundary]
+  mathlib: ModelWithCorners.IsInteriorPoint
+# G4 Manifolds, Chapter 2: Smooth maps and tangent spaces.
+- id: smooth-map-of-manifolds
+  term:
+    en: smooth map between manifolds
+    vi: ánh xạ trơn giữa các đa tạp
+  forms:
+    en: [smooth maps between manifolds, smooth map, smooth maps, smooth function on a manifold, smooth functions on a manifold]
+    vi: [ánh xạ trơn, hàm trơn trên đa tạp]
+  home: G4/02-tangent-spaces/01-tgt-smooth-maps
+  prerequisites: [smooth-manifold, smooth-function]
+  mathlib: ContMDiff
+- id: manifold-diffeomorphism
+  term:
+    en: diffeomorphism of manifolds
+    vi: vi phôi giữa các đa tạp
+  forms:
+    en: [diffeomorphisms of manifolds, diffeomorphic]
+    vi: [vi phôi]
+  home: G4/02-tangent-spaces/01-tgt-smooth-maps
+  prerequisites: [smooth-map-of-manifolds, diffeomorphism]
+  mathlib: Diffeomorph
+- id: derivation-at-point
+  term:
+    en: derivation at a point
+    vi: đạo hàm tại một điểm
+  forms:
+    en: [derivations at a point]
+    vi: [các đạo hàm tại một điểm]
+  home: G4/02-tangent-spaces/03-tgt-derivations
+  prerequisites: [smooth-map-of-manifolds, linear-map]
+  mathlib: PointDerivation
+- id: tangent-space-manifold
+  term:
+    en: tangent space of a manifold
+    vi: không gian tiếp xúc của đa tạp
+  forms:
+    en: [tangent spaces of manifolds, tangent space of the manifold]
+    vi: [không gian tiếp xúc của đa tạp]
+  home: G4/02-tangent-spaces/03-tgt-derivations
+  prerequisites: [derivation-at-point, tangent-space-level-set]
+  mathlib: TangentSpace
+- id: tangent-vector-manifold
+  term:
+    en: tangent vector
+    vi: vectơ tiếp xúc
+  forms:
+    en: [tangent vectors]
+    vi: [các vectơ tiếp xúc]
+  home: G4/02-tangent-spaces/03-tgt-derivations
+  prerequisites: [tangent-space-manifold]
+- id: differential-of-manifold-map
+  term:
+    en: differential of a map between manifolds
+    vi: vi phân của ánh xạ giữa các đa tạp
+  forms:
+    en: [differential, differentials, pushforward]
+    vi: [vi phân]
+  home: G4/02-tangent-spaces/04-tgt-differential
+  prerequisites: [smooth-map-of-manifolds, tangent-space-manifold, total-derivative]
+  mathlib: mfderiv
+- id: coordinate-tangent-vectors
+  term:
+    en: coordinate tangent vectors
+    vi: các vectơ tiếp xúc tọa độ
+  forms:
+    en: [coordinate tangent vector]
+    vi: [vectơ tiếp xúc tọa độ]
+  home: G4/02-tangent-spaces/04-tgt-differential
+  prerequisites: [tangent-space-manifold, smooth-chart, partial-derivative]
+- id: velocity-of-curve-manifold
+  term:
+    en: velocity of a curve in a manifold
+    vi: vận tốc của đường cong trong đa tạp
+  forms:
+    en: [velocity of a curve, velocities of curves]
+    vi: [vận tốc của đường cong]
+  home: G4/02-tangent-spaces/04-tgt-differential
+  prerequisites: [differential-of-manifold-map, velocity]
+- id: tangent-bundle
+  term:
+    en: tangent bundle
+    vi: phân thớ tiếp xúc
+  forms:
+    en: [tangent bundles]
+    vi: [các phân thớ tiếp xúc]
+  home: G4/02-tangent-spaces/05-tgt-tangent-bundle
+  prerequisites: [tangent-space-manifold, smooth-manifold]
+  mathlib: TangentBundle
+- id: cotangent-space
+  term:
+    en: cotangent space
+    vi: không gian đối tiếp xúc
+  forms:
+    en: [cotangent spaces]
+    vi: [các không gian đối tiếp xúc]
+  home: G4/02-tangent-spaces/07-tgt-cotangent
+  prerequisites: [tangent-space-manifold, dual-space]
+- id: covector
+  term:
+    en: covector
+    vi: đối vectơ
+  forms:
+    en: [covectors, cotangent vector, cotangent vectors]
+    vi: [các đối vectơ, vectơ đối tiếp xúc]
+  home: G4/02-tangent-spaces/07-tgt-cotangent
+  prerequisites: [cotangent-space]
+- id: cotangent-bundle
+  term:
+    en: cotangent bundle
+    vi: phân thớ đối tiếp xúc
+  forms:
+    en: [cotangent bundles]
+    vi: [các phân thớ đối tiếp xúc]
+  home: G4/02-tangent-spaces/07-tgt-cotangent
+  prerequisites: [cotangent-space, tangent-bundle]

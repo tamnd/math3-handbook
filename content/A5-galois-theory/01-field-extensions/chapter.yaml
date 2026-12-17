@@ -1,0 +1,5 @@
+title: Field extensions and degree
+budget: 30
+concepts: [field-extension, subfield, intermediate-field, intermediate-field-lattice, finite-extension, simple-extension, algebraic-element, transcendental-element, element-minimal-polynomial, algebraic-degree, field-norm, field-trace, compositum]
+figures: [a5-fext-opening, a5-fext-f4, a5-fext-cube-roots, a5-fext-sqrt2-sqrt3-lattice, a5-fext-evaluation, a5-fext-companion, a5-fext-cbrt2-tower, a5-fext-tower, a5-fext-algebraic-numbers]
+sources: [kronecker1887, dedekind1996, steinitz1910, hermite1873, lindemann1882, dummitfoote2004, mathlib2026]

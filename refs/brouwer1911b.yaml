@@ -1,0 +1,12 @@
+key: brouwer1911b
+type: article
+authors: [Luitzen Egbertus Jan Brouwer]
+title: Beweis der Invarianz der Dimensionenzahl
+journal: Mathematische Annalen
+volume: 70
+number: 2
+year: 1911
+pages: 161-165
+doi: 10.1007/BF01461154
+open: false
+note: In German. Proves that open sets of R^m and R^n are not homeomorphic when m and n differ, the invariance of dimension.

@@ -1,0 +1,12 @@
+key: milnor1956
+type: article
+authors: [John Milnor]
+title: On manifolds homeomorphic to the 7-sphere
+journal: Annals of Mathematics
+volume: 64
+number: 2
+year: 1956
+pages: 399-405
+doi: 10.2307/1969983
+open: false
+note: Finds smooth manifolds that are homeomorphic to the sphere S^7 but not diffeomorphic to it, the first exotic spheres, as sphere bundles over S^4.
