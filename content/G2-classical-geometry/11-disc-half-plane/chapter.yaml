@@ -1,0 +1,5 @@
+title: The Poincaré disc and the half-plane
+budget: 28
+concepts: [inversion, generalized-circle, orthogonal-circles, inversive-group, poincare-disc, half-plane-model, hyperbolic-length-element, hyperbolic-area, ideal-triangle, horocycle, equidistant-curve, regular-hyperbolic-tiling]
+figures: [g2-pdh-opening, g2-pdh-inversion, g2-pdh-orthogonal, g2-pdh-disc-lines, g2-pdh-half-plane, g2-pdh-ideal, g2-pdh-horocycles, g2-pdh-modular]
+sources: [mobius1855, beltrami1868, poincare1882, coxeter1979, klein1871, cannon1997, ratcliffe2019, stillwell2005, needham2023, mathlib2026]
