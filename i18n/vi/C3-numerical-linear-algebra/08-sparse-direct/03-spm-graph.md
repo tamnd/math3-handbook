@@ -1,7 +1,7 @@
 ---
 title: Đồ thị của một ma trận
 source: content/C3-numerical-linear-algebra/08-sparse-direct/03-spm-graph.md
-source_hash: ""
+source_hash: "49f9fabe"
 translator: agent
 reviewed_by: ""
 ---

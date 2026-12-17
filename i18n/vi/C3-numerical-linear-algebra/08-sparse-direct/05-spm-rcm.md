@@ -1,7 +1,7 @@
 ---
 title: Các thứ tự làm giảm dải băng
 source: content/C3-numerical-linear-algebra/08-sparse-direct/05-spm-rcm.md
-source_hash: ""
+source_hash: "a7d3627e"
 translator: agent
 reviewed_by: ""
 ---

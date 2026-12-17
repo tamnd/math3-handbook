@@ -1,7 +1,7 @@
 ---
 title: Bậc nhỏ nhất
 source: content/C3-numerical-linear-algebra/08-sparse-direct/06-spm-min-degree.md
-source_hash: ""
+source_hash: "18e4bacf"
 translator: agent
 reviewed_by: ""
 ---
