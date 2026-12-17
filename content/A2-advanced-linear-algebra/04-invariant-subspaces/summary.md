@@ -16,5 +16,5 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $V_1 \oplus \dots \oplus V_k$ | the direct sum of several spaces, internal or external | @sec:inv-direct-sums |
-| $T\|_U$ | the restriction of an operator to an invariant subspace | @sec:inv-invariant |
+| $T\rvert_U$ | the restriction of an operator to an invariant subspace | @sec:inv-invariant |
 | $T/U$ | the operator that $T$ gives on the quotient space $V/U$ | @sec:inv-block-triangular |

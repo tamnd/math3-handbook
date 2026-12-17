@@ -22,6 +22,7 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | S008 | solutions.md has nothing outside its solution, hint and answer blocks but headings and comments, because the build drops it | fault |
 | S009 | Math uses only the commands of the MathML table | planned |
 | S010 | The tables of the rules in docs/quality.md are the list of mhb (`mhb rules`) | warning |
+| S011 | No bare bar in the inline math of a row of a pipe table, which GitHub reads as the end of the cell: write `\lvert` and `\rvert`, or `\mid` | fault |
 
 ### Labels and references (R)
 

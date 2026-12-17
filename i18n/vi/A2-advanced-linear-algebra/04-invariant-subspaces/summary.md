@@ -20,5 +20,5 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $V_1 \oplus \dots \oplus V_k$ | tổng trực tiếp của nhiều không gian, trong hoặc ngoài | @sec:inv-direct-sums |
-| $T\|_U$ | thu hẹp của một toán tử lên một không gian con bất biến | @sec:inv-invariant |
+| $T\rvert_U$ | thu hẹp của một toán tử lên một không gian con bất biến | @sec:inv-invariant |
 | $T/U$ | toán tử mà $T$ cho trên không gian thương $V/U$ | @sec:inv-block-triangular |

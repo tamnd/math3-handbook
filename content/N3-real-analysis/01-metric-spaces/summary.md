@@ -19,7 +19,7 @@ title: Summary
 | $d_H(u, v)$ | the Hamming distance of two words of the same length, the number of places where they differ | @sec:ms-hamming |
 | $d_E(s, t)$ | the edit distance of two strings, the least number of insertions, deletions and substitutions that turn one into the other | @sec:ms-hamming |
 | $v_p(x)$ | the p-adic valuation of a nonzero rational number x, the exponent of the prime p in x | @sec:ms-p-adic |
-| $\|x\|_p$ | the p-adic absolute value of a rational number x, p^{-v_p(x)} for x nonzero and 0 for x = 0 | @sec:ms-p-adic |
+| $\lvert x\rvert_p$ | the p-adic absolute value of a rational number x, p^{-v_p(x)} for x nonzero and 0 for x = 0 | @sec:ms-p-adic |
 | $B(x, r)$ | the open ball of radius r around a point x of a metric space; B(X) is the space of the bounded real functions on a set X, with the uniform distance | @sec:ms-balls |
 | $\overline{B}(x, r)$ | the closed ball of radius r around a point x of a metric space | @sec:ms-balls |
 | $\operatorname{diam} A$ | the diameter of a set A of a metric space, the supremum of the distances between two of its points | @sec:ms-balls |

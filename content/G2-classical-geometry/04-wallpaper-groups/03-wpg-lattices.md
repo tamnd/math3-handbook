@@ -44,11 +44,11 @@ Let $\mathbf{u}, \mathbf{v}$ be a reduced basis of a plane lattice $\Lambda$. Th
 
 | Type | Reduced basis | $H(\Lambda)$ |
 | --- | --- | --- |
-| oblique | $\lVert \mathbf{u} \rVert < \lVert \mathbf{v} \rVert$ and $0 < 2|\mathbf{u} \cdot \mathbf{v}| < \lVert \mathbf{u} \rVert^2$ | $C_2$ |
+| oblique | $\lVert \mathbf{u} \rVert < \lVert \mathbf{v} \rVert$ and $0 < 2\lvert \mathbf{u} \cdot \mathbf{v} \rvert < \lVert \mathbf{u} \rVert^2$ | $C_2$ |
 | rectangular | $\lVert \mathbf{u} \rVert < \lVert \mathbf{v} \rVert$ and $\mathbf{u} \cdot \mathbf{v} = 0$ | $D_2$ |
-| centred rectangular | $\lVert \mathbf{u} \rVert < \lVert \mathbf{v} \rVert$ and $2|\mathbf{u} \cdot \mathbf{v}| = \lVert \mathbf{u} \rVert^2$, or $\lVert \mathbf{u} \rVert = \lVert \mathbf{v} \rVert$ and $0 < 2|\mathbf{u} \cdot \mathbf{v}| < \lVert \mathbf{u} \rVert^2$ | $D_2$ |
+| centred rectangular | $\lVert \mathbf{u} \rVert < \lVert \mathbf{v} \rVert$ and $2\lvert \mathbf{u} \cdot \mathbf{v} \rvert = \lVert \mathbf{u} \rVert^2$, or $\lVert \mathbf{u} \rVert = \lVert \mathbf{v} \rVert$ and $0 < 2\lvert \mathbf{u} \cdot \mathbf{v} \rvert < \lVert \mathbf{u} \rVert^2$ | $D_2$ |
 | square | $\lVert \mathbf{u} \rVert = \lVert \mathbf{v} \rVert$ and $\mathbf{u} \cdot \mathbf{v} = 0$ | $D_4$ |
-| hexagonal | $\lVert \mathbf{u} \rVert = \lVert \mathbf{v} \rVert$ and $2|\mathbf{u} \cdot \mathbf{v}| = \lVert \mathbf{u} \rVert^2$ | $D_6$ |
+| hexagonal | $\lVert \mathbf{u} \rVert = \lVert \mathbf{v} \rVert$ and $2\lvert \mathbf{u} \cdot \mathbf{v} \rvert = \lVert \mathbf{u} \rVert^2$ | $D_6$ |
 
 In the rectangular case $\Lambda$ has a basis of vectors on the mirrors of $H(\Lambda)$. In the centred rectangular case the vectors of $\Lambda$ on the mirrors span only a subgroup of index $2$.
 :::

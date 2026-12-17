@@ -23,7 +23,7 @@ reviewed_by: ""
 | $d_H(u, v)$ | khoảng cách Hamming của hai từ cùng độ dài, số vị trí mà chúng khác nhau | @sec:ms-hamming |
 | $d_E(s, t)$ | khoảng cách chỉnh sửa của hai xâu, số nhỏ nhất các phép chèn, xóa và thay biến xâu này thành xâu kia | @sec:ms-hamming |
 | $v_p(x)$ | định giá p-adic của một số hữu tỉ khác không x, số mũ của số nguyên tố p trong x | @sec:ms-p-adic |
-| $\|x\|_p$ | giá trị tuyệt đối p-adic của một số hữu tỉ x, bằng p^{-v_p(x)} khi x khác không và bằng 0 khi x = 0 | @sec:ms-p-adic |
+| $\lvert x\rvert_p$ | giá trị tuyệt đối p-adic của một số hữu tỉ x, bằng p^{-v_p(x)} khi x khác không và bằng 0 khi x = 0 | @sec:ms-p-adic |
 | $B(x, r)$ | hình cầu mở bán kính r quanh một điểm x của một không gian mêtric; B(X) là không gian các hàm thực bị chặn trên một tập X, với khoảng cách đều | @sec:ms-balls |
 | $\overline{B}(x, r)$ | hình cầu đóng bán kính r quanh một điểm x của một không gian mêtric | @sec:ms-balls |
 | $\operatorname{diam} A$ | đường kính của một tập A của một không gian mêtric, cận trên đúng của các khoảng cách giữa hai điểm của nó | @sec:ms-balls |
