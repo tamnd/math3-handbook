@@ -38,7 +38,7 @@ for _ in ORDER:
     REACH |= {(a, d) for a, b in REACH for c, d in REACH if b == c}
 assert USED <= REACH
 
-W, LINE, TOP, GAP, XGAP = 8.6, 0.5, 0.62, 0.8, 0.8
+W, LINE, TOP, GAP, XGAP = 9.6, 0.5, 0.62, 0.8, 0.5
 
 
 def height(p):
