@@ -47,7 +47,7 @@ Solve and draw the solution set: (a) $-2 < x + 3 \le 6$ (b) $3 \le 2x - 1 < 9$.
 :::
 
 ::: exercise exr:ine-integers {level=2}
-List the whole numbers that are solutions of $-3 < 2x - 1 \le 4$.
+List the integers that are solutions of $-3 < 2x - 1 \le 4$.
 :::
 
 ::: exercise exr:ine-taxi {level=2}

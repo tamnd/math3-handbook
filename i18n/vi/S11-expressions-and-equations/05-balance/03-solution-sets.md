@@ -1,7 +1,7 @@
 ---
 title: Tập nghiệm
 source: content/S11-expressions-and-equations/05-balance/03-solution-sets.md
-source_hash: "56c9d6fd"
+source_hash: "f2319597"
 translator: agent
 reviewed_by: ""
 ---

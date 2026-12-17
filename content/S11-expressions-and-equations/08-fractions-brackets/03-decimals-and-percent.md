@@ -2,7 +2,7 @@
 title: Decimals and percents
 ---
 
-A decimal is a fraction with a denominator of 10, 100 or 1000. So the method of the last section works for decimals too. In $0.4x + 1.5 = 3.1$ every number has one decimal place. Multiply every term by 10, and all the numbers become whole numbers, as @fig:fra-times10 shows.
+A decimal is a fraction with a denominator of 10, 100 or 1000. So the method of the last section works for decimals too. In $0.4x + 1.5 = 3.1$ every number has one decimal place. Multiply every term by 10, and all the numbers become integers, as @fig:fra-times10 shows.
 
 ::: figure fig:fra-times10 {fig=s11-fra-times10 width=0.6}
 Multiply each term of $0.4x + 1.5 = 3.1$ by 10. Each decimal point moves one place to the right, and the equation becomes $4x + 15 = 31$.

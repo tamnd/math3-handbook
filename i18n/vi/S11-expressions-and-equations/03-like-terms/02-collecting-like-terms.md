@@ -9,7 +9,7 @@ reviewed_by: ""
 Các thẻ ở @fig:lik-opening là một cách để nhìn thấy một biểu thức. Ta dùng chúng trong suốt chương này, nên ta đặt cho chúng một cái tên.
 
 ::: definition def:lik-tiles (Thẻ đại số) {lean="none: a picture for expressions, not a statement"}
-**Thẻ đại số** là những mảnh phẳng thay cho các hạng tử của một biểu thức. Một ô vuông nhỏ thay cho $1$. Một thẻ dài thay cho $x$: chiều dài của nó không phải là một số nguyên lần ô vuông nhỏ, vì $x$ có thể là bất kỳ số nào. Một hình vuông lớn thay cho $x^2$. Một thẻ trắng có viền nét đứt thay cho số đối của thẻ màu cùng hình dạng.
+**Thẻ đại số** là những mảnh phẳng thay cho các hạng tử của một biểu thức. Một ô vuông nhỏ thay cho $1$. Một thẻ dài thay cho $x$: chiều dài của nó không phải là một số tự nhiên lần ô vuông nhỏ, vì $x$ có thể là bất kỳ số nào. Một hình vuông lớn thay cho $x^2$. Một thẻ trắng có viền nét đứt thay cho số đối của thẻ màu cùng hình dạng.
 :::
 
 @fig:lik-tile-set vẽ mỗi loại thẻ. Một **thẻ đại số** là hình vẽ của một số. Bạn có thể xếp thẻ trên bàn, vẽ chúng, hoặc cắt chúng từ bìa cứng.

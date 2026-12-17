@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S11-expressions-and-equations/08-fractions-brackets/summary.md
-source_hash: "a0d0802b"
+source_hash: "1eb11f64"
 translator: agent
 reviewed_by: ""
 ---

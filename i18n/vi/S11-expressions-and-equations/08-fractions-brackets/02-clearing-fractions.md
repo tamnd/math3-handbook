@@ -1,7 +1,7 @@
 ---
 title: Khử mẫu
 source: content/S11-expressions-and-equations/08-fractions-brackets/02-clearing-fractions.md
-source_hash: "36149202"
+source_hash: "940306fa"
 translator: agent
 reviewed_by: ""
 ---

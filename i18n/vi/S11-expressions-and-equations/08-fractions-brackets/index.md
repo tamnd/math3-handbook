@@ -1,7 +1,7 @@
 ---
 title: Phương trình có phân số và dấu ngoặc
 source: content/S11-expressions-and-equations/08-fractions-brackets/index.md
-source_hash: "10060b29"
+source_hash: "b73c8fae"
 translator: agent
 reviewed_by: ""
 ---

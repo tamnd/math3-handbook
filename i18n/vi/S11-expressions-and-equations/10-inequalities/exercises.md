@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S11-expressions-and-equations/10-inequalities/exercises.md
-source_hash: "aaab10ae"
+source_hash: "63282cc2"
 translator: agent
 reviewed_by: ""
 ---

@@ -2,7 +2,7 @@
 title: Solution sets
 ---
 
-Which numbers solve $x^2 = 9$? The number $3$ does, because $3 \cdot 3 = 9$. If you stop there, you miss a solution. @fig:bal-square-table lists the squares of the whole numbers from $-4$ to $4$. The value $9$ appears twice: at $x = 3$ and at $x = -3$, because $(-3) \cdot (-3) = 9$.
+Which numbers solve $x^2 = 9$? The number $3$ does, because $3 \cdot 3 = 9$. If you stop there, you miss a solution. @fig:bal-square-table lists the squares of the integers from $-4$ to $4$. The value $9$ appears twice: at $x = 3$ and at $x = -3$, because $(-3) \cdot (-3) = 9$.
 
 ::: figure fig:bal-square-table {fig=s11-bal-square-table width=0.75}
 The squares of $-4$ to $4$. The two framed columns are the numbers whose square is $9$: $-3$ and $3$.

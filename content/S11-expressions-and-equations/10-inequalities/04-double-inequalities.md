@@ -17,7 +17,7 @@ The solution set of a double inequality is the set of numbers that are in two ra
 The ray $x > -2$, the ray $x \le 3$, and the segment $-2 < x \le 3$ of the numbers that are in both rays. The dot at $-2$ is open and the dot at $3$ is closed.
 :::
 
-::: example ex:ine-integers (Whole numbers in a segment)
+::: example ex:ine-integers (Integers in a segment)
 Find the integers $x$ with $-2 < x \le 3$.
 
 Step 1. The number $-2$ is not a solution, because $-2 < -2$ is false.

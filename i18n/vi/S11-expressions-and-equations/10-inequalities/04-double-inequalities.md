@@ -1,7 +1,7 @@
 ---
 title: Bất phương trình kép
 source: content/S11-expressions-and-equations/10-inequalities/04-double-inequalities.md
-source_hash: "c4003cff"
+source_hash: "adaa6540"
 translator: agent
 reviewed_by: ""
 ---

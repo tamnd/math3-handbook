@@ -1,7 +1,7 @@
 ---
 title: Số thập phân và phần trăm
 source: content/S11-expressions-and-equations/08-fractions-brackets/03-decimals-and-percent.md
-source_hash: "3ae21947"
+source_hash: "c82c924b"
 translator: agent
 reviewed_by: ""
 ---

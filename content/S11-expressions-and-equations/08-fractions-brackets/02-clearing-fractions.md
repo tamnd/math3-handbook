@@ -34,7 +34,7 @@ $$
 Check: $\frac{5 + 1}{2} - \frac{5}{5} = 3 - 1 = 2$.
 :::
 
-## Every term, also the whole numbers
+## Every term, also the integers
 
 To clear the fractions you multiply each side, and each side is a sum of terms. So every term is multiplied, also a term without a fraction. @fig:fra-every-term shows why with $\frac{x}{2} + 3 = 5$. Two copies of the left side are $x + 6$, and two copies of the right side are 10.
 
