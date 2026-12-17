@@ -2057,6 +2057,115 @@
     vi: []
   home: G2/02-plane-isometries/06-ipl-similarities
   prerequisites: [similarity-transformation, dilation]
+# G2 Classical Geometry, Chapter 3: Isometries of space.
+- id: screw-motion
+  term:
+    en: screw motion
+    vi: phép chuyển động xoắn
+  forms:
+    en: [screw motions, screw displacement, twist]
+    vi: []
+  home: G2/03-space-isometries/01-isp-space
+  prerequisites: [orthogonal-group]
+- id: rotary-reflection
+  term:
+    en: rotary reflection
+    vi: phép quay phản xạ
+  forms:
+    en: [rotary reflections, rotoreflection, improper rotation]
+    vi: []
+  home: G2/03-space-isometries/01-isp-space
+  prerequisites: [orthogonal-group]
+- id: point-reflection
+  term:
+    en: point reflection
+    vi: phép đối xứng tâm
+  forms:
+    en: [point reflections, central inversion, inversion in a point]
+    vi: []
+  home: G2/03-space-isometries/01-isp-space
+  prerequisites: [rotary-reflection]
+- id: axis-of-rotation
+  term:
+    en: axis of rotation
+    vi: trục quay
+  forms:
+    en: [axes of rotation, rotation axis, axis]
+    vi: []
+  home: G2/03-space-isometries/02-isp-rotations
+  prerequisites: [special-orthogonal-group, eigenvalue]
+- id: regular-polyhedron
+  term:
+    en: regular polyhedron
+    vi: đa diện đều
+  forms:
+    en: [regular polyhedra]
+    vi: []
+  home: G2/03-space-isometries/03-isp-platonic
+  prerequisites: [regular-polygon]
+- id: platonic-solid
+  term:
+    en: platonic solid
+    vi: khối Platon
+  forms:
+    en: [platonic solids, Platonic solid, Platonic solids]
+    vi: []
+  home: G2/03-space-isometries/03-isp-platonic
+  prerequisites: [regular-polyhedron]
+- id: schlafli-symbol
+  term:
+    en: Schläfli symbol
+    vi: ký hiệu Schläfli
+  forms:
+    en: [Schläfli symbols, Schlafli symbol]
+    vi: []
+  home: G2/03-space-isometries/03-isp-platonic
+  prerequisites: [regular-polyhedron]
+- id: dual-polyhedron
+  term:
+    en: dual polyhedron
+    vi: đa diện đối ngẫu
+  forms:
+    en: [dual polyhedra, dual of a polyhedron]
+    vi: []
+  home: G2/03-space-isometries/03-isp-platonic
+  prerequisites: [regular-polyhedron]
+- id: tetrahedral-group
+  term:
+    en: tetrahedral group
+    vi: nhóm tứ diện
+  forms:
+    en: [tetrahedral groups]
+    vi: []
+  home: G2/03-space-isometries/04-isp-solid-groups
+  prerequisites: [regular-polyhedron, alternating-group, group-action]
+- id: octahedral-group
+  term:
+    en: octahedral group
+    vi: nhóm bát diện
+  forms:
+    en: [octahedral groups]
+    vi: []
+  home: G2/03-space-isometries/04-isp-solid-groups
+  prerequisites: [regular-polyhedron, symmetric-group, group-action]
+- id: icosahedral-group
+  term:
+    en: icosahedral group
+    vi: nhóm nhị thập diện
+  forms:
+    en: [icosahedral groups]
+    vi: []
+  home: G2/03-space-isometries/04-isp-solid-groups
+  prerequisites: [regular-polyhedron, alternating-group, simple-group, conjugacy-class]
+- id: pole-of-rotation
+  term:
+    en: pole
+    vi: cực
+  forms:
+    en: [poles, pole of a rotation, poles of a rotation group]
+    vi: []
+  home: G2/03-space-isometries/05-isp-finite-subgroups
+  prerequisites: [axis-of-rotation, orbit, stabilizer]
 - id: first-fundamental-form
   term:
     en: first fundamental form
