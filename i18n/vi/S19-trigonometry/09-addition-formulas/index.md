@@ -1,7 +1,7 @@
 ---
 title: "Công thức cộng"
 source: content/S19-trigonometry/09-addition-formulas/index.md
-source_hash: "00000000"
+source_hash: "154065c9"
 translator: agent
 reviewed_by: ""
 ---

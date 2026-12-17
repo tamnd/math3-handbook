@@ -1,7 +1,7 @@
 ---
 title: "Hai sóng tạo thành một sóng"
 source: content/S19-trigonometry/09-addition-formulas/04-afm-one-wave.md
-source_hash: "00000000"
+source_hash: "908671eb"
 translator: agent
 reviewed_by: ""
 ---

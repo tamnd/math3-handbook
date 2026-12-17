@@ -1,7 +1,7 @@
 ---
 title: "Tang của một tổng và góc giữa hai đường thẳng"
 source: content/S19-trigonometry/09-addition-formulas/03-afm-tangent.md
-source_hash: "00000000"
+source_hash: "388df3a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Khi $\tan a \tan b = 1$, công thức có mẫu số bằng 0. Khi đó $\cos(a 
 Theo Chương 5, một đường thẳng tạo với chiều dương của trục $x$ góc $\theta$ có hệ số góc $m = \tan\theta$. Ta lấy $\theta$ nằm giữa $-90^\circ$ và $90^\circ$; một đường thẳng đứng không có hệ số góc. Hai đường thẳng không song song thì cắt nhau, và chúng tạo thành hai cặp góc. Hai góc cộng lại bằng $180^\circ$, nên một trong hai góc nhỏ hơn hoặc bằng $90^\circ$. Ta gọi góc này là **góc giữa hai đường thẳng**. @fig:afm-lines cho thấy một ví dụ.
 
 ::: figure fig:afm-lines {fig=s19-afm-lines width=0.75}
-Đường thẳng $y = 3x$ tạo với trục $x$ góc $\theta_1$, và đường thẳng $y = \frac12 x$ tạo với trục $x$ góc $\theta_2$. Góc giữa hai đường thẳng là $\theta_1 - \theta_2 = 45^\circ$.
+Đường thẳng $y = 3x$ tạo với trục $x$ góc $\theta_1$, và đường thẳng $y = \frac12 x$ tạo với trục này góc $\theta_2$. Góc giữa hai đường thẳng là $\theta_1 - \theta_2 = 45^\circ$.
 :::
 
 ::: proposition prop:afm-angle-lines (Góc giữa hai đường thẳng)

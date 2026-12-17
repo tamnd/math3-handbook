@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/S19-trigonometry/09-addition-formulas/summary.md
-source_hash: "00000000"
+source_hash: "aa0f350f"
 translator: agent
 reviewed_by: ""
 ---

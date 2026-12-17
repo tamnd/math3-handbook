@@ -1,7 +1,7 @@
 ---
 title: "Côsin của một hiệu"
 source: content/S19-trigonometry/09-addition-formulas/01-afm-difference.md
-source_hash: "00000000"
+source_hash: "2e177b27"
 translator: agent
 reviewed_by: ""
 ---
