@@ -68,6 +68,6 @@ A random element is measurable for a given σ-algebra of the target. If the targ
 
 ::: check chk:pspace-laws
 1. Let $X$ be a random variable. Show that $X^2$ and $|X|$ are random variables with @prop:pspace-measurable-generator.
-2. Let $U$ be uniform on $[0, 1)$ and $T(x) = k$ for $2^{-k} \le x < 2^{-k+1}$. Find $\mathbb{P}(T \ge 3)$.
+2. Let $U$ be uniform on $[0, 1)$, let $T(x) = k$ for $2^{-k} \le x < 2^{-k+1}$, and consider the random variable $T(U)$. Find $\mathbb{P}(T(U) \ge 3)$.
 3. Two random variables have the same law. Must they be equal on a set of probability $1$?
 :::

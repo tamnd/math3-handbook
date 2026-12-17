@@ -1,7 +1,7 @@
 ---
 title: Phân phối trên đường thẳng
 source: content/P3-probability-theory/01-measure-foundations/05-pspace-line.md
-source_hash: "f13f3689"
+source_hash: "4fda5f90"
 translator: agent
 reviewed_by: ""
 ---
@@ -118,7 +118,7 @@ Vậy phân phối Cantor là một phân phối liên tục kỳ dị.
 $$ F(x) = \begin{cases} \tfrac12 F(3x) & \text{với } 0 \le x \le \tfrac13, \\ \tfrac12 & \text{với } \tfrac13 \le x \le \tfrac23, \\ \tfrac12 + \tfrac12 F(3x - 2) & \text{với } \tfrac23 \le x \le 1. \end{cases} $$ {#eq:pspace-cantor-self}
 Hàm Cantor $G$ thỏa mãn cùng ba phương trình đó, và chúng chính là quy tắc của @alg:pspace-cantor. Đặt $D = \sup_{[0, 1]} |F - G|$. Các phương trình cho $|F(x) - G(x)| \le D/2$ với mỗi $x$ trong $[0, 1]$, nên $D \le D/2$, và $D = 0$. Cả hai hàm đều bằng $0$ với $x < 0$ và bằng $1$ với $x \ge 1$.
 
-*Phần 4.* Gọi $C_k$ là tổng của $k$ số hạng đầu tiên của @eq:pspace-cantor-sum, nên $|C - C_k| \le 3^{-k}$. Các số hạng độc lập, với trung bình $3^{-j}$ và phương sai $4 \cdot \tfrac14 \cdot 9^{-j} = 9^{-j}$. Vậy $\mathbb{E}[C_k] = \sum_{j \le k} 3^{-j}$ và $\operatorname{Var}(C_k) = \sum_{j \le k} 9^{-j}$, theo P1, @thm:variance-of-sum. Vì $C_k \to C$ đều và mọi giá trị đều nằm trong $[0, 1]$, các trung bình và các mômen bậc hai hội tụ. Các giới hạn là $\sum_j 3^{-j} = 1/2$ và $\sum_j 9^{-j} = 1/8$.
+*Phần 4.* Gọi $C_k$ là tổng của $k$ số hạng đầu tiên của @eq:pspace-cantor-sum, nên $|C - C_k| \le 3^{-k}$. Các số hạng độc lập, với trung bình $3^{-j}$ và phương sai $4 \cdot \tfrac14 \cdot 9^{-j} = 9^{-j}$. Vậy $\mathbb{E}[C_k] = \sum_{j \le k} 3^{-j}$ và $\operatorname{Var}(C_k) = \sum_{j \le k} 9^{-j}$, theo P1, @thm:variance-of-sum. Vì $C_k \to C$ đều và mọi giá trị đều nằm trong $[0, 1]$, các trung bình và các phương sai hội tụ. Các giới hạn là $\sum_j 3^{-j} = 1/2$ và $\sum_j 9^{-j} = 1/8$.
 
 Theo phần 1 và phần 2, phân phối Cantor không có nguyên tử và tập trung trên tập có độ đo không $K$, nên nó liên tục kỳ dị.
 :::

@@ -114,7 +114,7 @@ So the Cantor law is a singular continuous law.
 $$ F(x) = \begin{cases} \tfrac12 F(3x) & \text{for } 0 \le x \le \tfrac13, \\ \tfrac12 & \text{for } \tfrac13 \le x \le \tfrac23, \\ \tfrac12 + \tfrac12 F(3x - 2) & \text{for } \tfrac23 \le x \le 1. \end{cases} $$ {#eq:pspace-cantor-self}
 The Cantor function $G$ satisfies the same three equations, and they are the rule of @alg:pspace-cantor. Let $D = \sup_{[0, 1]} |F - G|$. The equations give $|F(x) - G(x)| \le D/2$ for each $x$ in $[0, 1]$, so $D \le D/2$, and $D = 0$. Both functions are $0$ for $x < 0$ and $1$ for $x \ge 1$.
 
-*Part 4.* Let $C_k$ be the sum of the first $k$ terms of @eq:pspace-cantor-sum, so $|C - C_k| \le 3^{-k}$. The terms are independent, with means $3^{-j}$ and variances $4 \cdot \tfrac14 \cdot 9^{-j} = 9^{-j}$. So $\mathbb{E}[C_k] = \sum_{j \le k} 3^{-j}$ and $\operatorname{Var}(C_k) = \sum_{j \le k} 9^{-j}$, by P1, @thm:variance-of-sum. Since $C_k \to C$ uniformly and all the values lie in $[0, 1]$, the means and the second moments converge. The limits are $\sum_j 3^{-j} = 1/2$ and $\sum_j 9^{-j} = 1/8$.
+*Part 4.* Let $C_k$ be the sum of the first $k$ terms of @eq:pspace-cantor-sum, so $|C - C_k| \le 3^{-k}$. The terms are independent, with means $3^{-j}$ and variances $4 \cdot \tfrac14 \cdot 9^{-j} = 9^{-j}$. So $\mathbb{E}[C_k] = \sum_{j \le k} 3^{-j}$ and $\operatorname{Var}(C_k) = \sum_{j \le k} 9^{-j}$, by P1, @thm:variance-of-sum. Since $C_k \to C$ uniformly and all the values lie in $[0, 1]$, the means and the variances converge. The limits are $\sum_j 3^{-j} = 1/2$ and $\sum_j 9^{-j} = 1/8$.
 
 By parts 1 and 2, the Cantor law has no atoms and lives on the null set $K$, so it is singular continuous.
 :::

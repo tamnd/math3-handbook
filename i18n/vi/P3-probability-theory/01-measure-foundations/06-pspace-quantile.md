@@ -1,7 +1,7 @@
 ---
 title: Tạo ra các biến ngẫu nhiên
 source: content/P3-probability-theory/01-measure-foundations/06-pspace-quantile.md
-source_hash: "79f23411"
+source_hash: "9de82554"
 translator: agent
 reviewed_by: ""
 ---
@@ -106,7 +106,7 @@ Bây giờ cho $F_n$ là hàm phân phối của $\mu_n$, và đặt $X_n = F_n^
 Vậy không gian $[0, 1)$ với độ đo Lebesgue mang được mọi dãy phân phối độc lập mà ta cần cho đến Chương 13, nơi chuyển động Brown cần cả một họ biến có lực lượng continuum. Một chương trình làm điều tương tự với một dòng bit ngẫu nhiên. Trong cả hai trường hợp, không gian là một công cụ, còn các định lý nói về các phân phối.
 
 ::: pitfall pit:pspace-split-precision (Một số dấu phẩy động chỉ có hữu hạn chữ số)
-Một bộ sinh trả về một số dấu phẩy động với $53$ chữ số nhị phân ngẫu nhiên. Khi chia cho $m$ người chơi, mỗi người nhận khoảng $53/m$ chữ số, nên các giá trị của người đó là bội của khoảng $2^{-53/m}$. Với $m = 2$, số này là $2^{-26} \approx 1.5 \times 10^{-8}$, vẫn ổn. Với $m = 20$, số này là $2^{-2}$, và các biến “đều” chỉ nhận bốn giá trị. Một chương trình cần nhiều biến độc lập thì rút một số mới cho mỗi biến. Cách chia của @eq:pspace-deal là một chứng minh, không phải một phương pháp cho máy tính.
+Một bộ sinh trả về một số dấu phẩy động với $53$ chữ số nhị phân ngẫu nhiên. Khi chia cho $m$ người chơi, mỗi người nhận $\lfloor 53/m \rfloor$ hoặc $\lceil 53/m \rceil$ chữ số, nên các giá trị của người đó là bội của khoảng $2^{-53/m}$. Với $m = 2$, số này là $2^{-26} \approx 1.5 \times 10^{-8}$, vẫn ổn. Với $m = 20$, mười ba người nhận $3$ chữ số và bảy người nhận $2$ chữ số, nên các biến “đều” chỉ nhận tám hoặc bốn giá trị. Một chương trình cần nhiều biến độc lập thì rút một số mới cho mỗi biến. Cách chia của @eq:pspace-deal là một chứng minh, không phải một phương pháp cho máy tính.
 :::
 
 ::: check chk:pspace-quantile

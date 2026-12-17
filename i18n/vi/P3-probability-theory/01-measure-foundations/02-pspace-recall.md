@@ -1,7 +1,7 @@
 ---
 title: Nhắc lại về không gian xác suất
 source: content/P3-probability-theory/01-measure-foundations/02-pspace-recall.md
-source_hash: "850ad90b"
+source_hash: "d4e47fe3"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Bổ sung đầy đủ của các tập Borel của $[0, 1]$ theo $\lambda$ là 
 
 Một họ $\mathcal{P}$ các tập con của $\Omega$ là một *π-hệ* nếu nó đóng với phép giao hữu hạn. Một họ $\mathcal{L}$ là một *λ-hệ*, hay hệ Dynkin, nếu nó chứa $\Omega$, chứa $B \setminus A$ mỗi khi nó chứa các tập $A \subseteq B$, và chứa hợp của mỗi dãy tăng các tập của nó. Hai thuật ngữ này lấy từ N6, Mục 2.5, và định lý π-λ của N6 (@thm:salg-pi-lambda) nối chúng với nhau: nếu một λ-hệ chứa một π-hệ $\mathcal{P}$ thì nó chứa σ-đại số $\sigma(\mathcal{P})$ sinh bởi $\mathcal{P}$.
 
-Một xác suất cho ta ngay một λ-hệ: các biến cố mà trên đó hai xác suất trùng nhau. Các quy tắc cho $B \setminus A$ và cho hợp tăng chính là quy tắc $\mathbb{P}(B \setminus A) = \mathbb{P}(B) - \mathbb{P}(A)$ và tính liên tục của xác suất (P1, @thm:continuity-of-probability). Đó là toàn bộ chứng minh của định lý tiếp theo, dạng của N6, @thm:salg-uniqueness mà cuốn sách dùng.
+Hai xác suất cho ta ngay một λ-hệ: các biến cố mà trên đó chúng trùng nhau. Các quy tắc cho $B \setminus A$ và cho hợp tăng chính là quy tắc $\mathbb{P}(B \setminus A) = \mathbb{P}(B) - \mathbb{P}(A)$ và tính liên tục của xác suất (P1, @thm:continuity-of-probability). Đó là toàn bộ chứng minh của định lý tiếp theo, dạng của N6, @thm:salg-uniqueness mà cuốn sách dùng.
 
 ::: theorem thm:pspace-law-unique (Một xác suất được xác định bởi giá trị trên một π-hệ)
 Cho $\mu$ và $\nu$ là các xác suất trên một không gian đo được $(E, \mathcal{E})$, và cho $\mathcal{P}$ là một π-hệ với $\sigma(\mathcal{P}) = \mathcal{E}$. Nếu $\mu(A) = \nu(A)$ với mọi $A \in \mathcal{P}$ thì $\mu = \nu$ trên $\mathcal{E}$. Nói riêng:

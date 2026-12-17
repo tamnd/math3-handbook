@@ -102,7 +102,7 @@ Now let $F_n$ be the distribution function of $\mu_n$, and put $X_n = F_n^{-1}(U
 So the space $[0, 1)$ with Lebesgue measure carries every sequence of independent laws that we need until Chapter 13, where Brownian motion needs a whole continuum of variables. A program does the same with a stream of random bits. In both cases, the space is a tool, and the theorems are about the laws.
 
 ::: pitfall pit:pspace-split-precision (A float has only finitely many digits)
-A generator returns a float with $53$ random binary digits. Split among $m$ players, each one gets about $53/m$ digits, so its values are multiples of about $2^{-53/m}$. For $m = 2$ this is $2^{-26} \approx 1.5 \times 10^{-8}$, which is fine. For $m = 20$ it is $2^{-2}$, and the "uniform" variables take only four values. A program that needs many independent variables draws a new number for each one. The deal of @eq:pspace-deal is a proof, not a method for a computer.
+A generator returns a float with $53$ random binary digits. Split among $m$ players, each one gets $\lfloor 53/m \rfloor$ or $\lceil 53/m \rceil$ digits, so its values are multiples of about $2^{-53/m}$. For $m = 2$ this is $2^{-26} \approx 1.5 \times 10^{-8}$, which is fine. For $m = 20$, thirteen players get $3$ digits and seven get $2$ digits, so the "uniform" variables take only eight or four values. A program that needs many independent variables draws a new number for each one. The deal of @eq:pspace-deal is a proof, not a method for a computer.
 :::
 
 ::: check chk:pspace-quantile

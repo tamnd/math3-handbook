@@ -1,7 +1,7 @@
 ---
 title: Phần tử ngẫu nhiên và phân phối của chúng
 source: content/P3-probability-theory/01-measure-foundations/03-pspace-laws.md
-source_hash: "5582eae7"
+source_hash: "1cfc90b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,6 +72,6 @@ Một phần tử ngẫu nhiên là đo được đối với một σ-đại s�
 
 ::: check chk:pspace-laws
 1. Cho $X$ là một biến ngẫu nhiên. Dùng @prop:pspace-measurable-generator để chứng tỏ rằng $X^2$ và $|X|$ là các biến ngẫu nhiên.
-2. Cho $U$ có phân phối đều trên $[0, 1)$ và $T(x) = k$ với $2^{-k} \le x < 2^{-k+1}$. Tìm $\mathbb{P}(T \ge 3)$.
+2. Cho $U$ có phân phối đều trên $[0, 1)$, cho $T(x) = k$ với $2^{-k} \le x < 2^{-k+1}$, và xét biến ngẫu nhiên $T(U)$. Tìm $\mathbb{P}(T(U) \ge 3)$.
 3. Hai biến ngẫu nhiên có cùng phân phối. Chúng có nhất thiết bằng nhau trên một tập có xác suất $1$ không?
 :::

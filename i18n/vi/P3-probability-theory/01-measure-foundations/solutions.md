@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P3-probability-theory/01-measure-foundations/solutions.md
-source_hash: "e971c0e5"
+source_hash: "f6a3a7b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:pspace-laws
 1. Với $c \ge 0$, $\{ X^2 \le c \} = \{ -\sqrt{c} \le X \le \sqrt{c} \}$, và với $c < 0$ tập này rỗng. Cả hai đều là biến cố, và các nửa đường thẳng $(-\infty, c]$ sinh ra các tập Borel, nên $X^2$ là một biến ngẫu nhiên theo @prop:pspace-measurable-generator. Với $|X|$, dùng $\{ |X| \le c \} = \{ -c \le X \le c \}$ theo cùng cách đó.
-2. $T \ge 3$ đúng khi $x < 1/4$, nên $\mathbb{P}(T \ge 3) = 1/4$.
+2. $T(U) \ge 3$ đúng khi $U < 1/4$, nên $\mathbb{P}(T(U) \ge 3) = 1/4$.
 3. Không. Cho $X$ có phân phối đều trên $[0, 1)$ và $Y = 1 - X$. Chúng có cùng phân phối, nhưng $X = Y$ chỉ khi $X = 1/2$, một biến cố có xác suất $0$.
 :::
 

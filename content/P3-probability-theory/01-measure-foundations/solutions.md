@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:pspace-laws
 1. For $c \ge 0$, $\{ X^2 \le c \} = \{ -\sqrt{c} \le X \le \sqrt{c} \}$, and for $c < 0$ the set is empty. Both are events, and the half-lines $(-\infty, c]$ generate the Borel sets, so $X^2$ is a random variable by @prop:pspace-measurable-generator. For $|X|$, use $\{ |X| \le c \} = \{ -c \le X \le c \}$ in the same way.
-2. $T \ge 3$ exactly when $x < 1/4$, so $\mathbb{P}(T \ge 3) = 1/4$.
+2. $T(U) \ge 3$ exactly when $U < 1/4$, so $\mathbb{P}(T(U) \ge 3) = 1/4$.
 3. No. Let $X$ be uniform on $[0, 1)$ and $Y = 1 - X$. They have the same law, but $X = Y$ only when $X = 1/2$, an event of probability $0$.
 :::
 
