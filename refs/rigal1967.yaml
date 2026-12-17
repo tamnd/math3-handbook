@@ -1,0 +1,12 @@
+key: rigal1967
+type: article
+authors: [J. L. Rigal, J. Gaches]
+title: On the compatibility of a given solution with the data of a linear system
+journal: Journal of the ACM
+volume: 14
+number: 3
+year: 1967
+pages: 543-548
+doi: 10.1145/321406.321416
+open: false
+note: Finds the smallest normwise change of the matrix and the right side for which a given vector is the exact solution, as a quotient of the norm of the residual.

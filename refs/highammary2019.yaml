@@ -1,0 +1,12 @@
+key: highammary2019
+type: article
+authors: [Nicholas J. Higham, Theo Mary]
+title: A new approach to probabilistic rounding error analysis
+journal: SIAM Journal on Scientific Computing
+volume: 41
+number: 5
+year: 2019
+pages: A2815-A2835
+doi: 10.1137/18M1226312
+open: false
+note: Proves that when the rounding errors are independent random variables of mean zero, the constant n u of the classical bounds can be replaced by a multiple of the square root of n times u, with a probability close to one.
