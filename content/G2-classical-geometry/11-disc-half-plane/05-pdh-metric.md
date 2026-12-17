@@ -52,7 +52,7 @@ $$\operatorname{area}(ABC) = (\pi - \alpha - (\beta + \delta)) - (\pi - (\pi - \
 If $C$ is ideal, use the first case at once. If $A$ is ideal and $B$ and $C$ are not, rename the vertices.
 :::
 
-In the first case the angle at $e^{i\beta}$ is $\beta$. The radius to $e^{i\beta}$ is perpendicular to the circle and the vertical side is perpendicular to the real axis, so the angle between the side and the circle equals the angle between the radius and the real axis. The theorem answers the question of Chapter 10: the defect of a triangle is its area, as the excess of a spherical triangle is its area (@thm:sph-girard). In both cases the area of a triangle is bounded, here by $\pi$.
+In the first case the angle at $e^{i\beta}$ is $\beta$. The radius to $e^{i\beta}$ is perpendicular to the circle, and the vertical side is perpendicular to the real axis. So the angle between the side and the circle equals the angle between the radius and the real axis. The theorem answers the question of Chapter 10: the defect of a triangle is its area, as the excess of a spherical triangle is its area (@thm:sph-girard). In both cases the area of a triangle is bounded, here by $\pi$.
 
 ## Circles
 

@@ -71,7 +71,7 @@ Beltrami drew the hyperbolic plane in a disc in which the lines are chords. Show
 :::
 
 ::: exercise exr:pdh-circle-limit {level=4 source=coxeter1979}
-In Escher's woodcut Circle Limit III the white arcs are not lines. Coxeter showed that they are equidistant curves. They meet the boundary at an angle $\omega$ of nearly $80^\circ$, and the exact value has $\cos \omega = (2^{1/4} - 2^{-1/4})/2$. Show that an equidistant curve at the distance $h$ from a line meets the boundary at the angle $\varphi$ with $\cosh h = 1 / \sin \varphi$, and find $\omega$ in degrees and the distance $h$ of the white arcs from their lines.
+In Escher's woodcut Circle Limit III the white arcs are not lines. Coxeter showed that they are equidistant curves. They meet the boundary at an angle $\omega$ of nearly $80^\circ$, and the exact value has $\cos \omega = (2^{1/4} - 2^{-1/4})/2$. Show that an equidistant curve at the distance $h$ from a line meets the boundary at the angle $\varphi$ with $\cosh h = 1 / \sin \varphi$. Then find $\omega$ in degrees and the distance $h$ of the white arcs from their lines.
 :::
 
 ## Talk about it
