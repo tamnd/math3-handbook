@@ -3659,3 +3659,118 @@
   home: G4/01-smooth-manifolds/07-smf-boundary
   prerequisites: [manifold-with-boundary]
   mathlib: ModelWithCorners.IsInteriorPoint
+# G4 Manifolds, Chapter 2: Smooth maps and tangent spaces.
+- id: smooth-map-of-manifolds
+  term:
+    en: smooth map between manifolds
+    vi: ánh xạ trơn giữa các đa tạp
+  forms:
+    en: [smooth maps between manifolds, smooth map, smooth maps, smooth function on a manifold, smooth functions on a manifold]
+    vi: [ánh xạ trơn, hàm trơn trên đa tạp]
+  home: G4/02-tangent-spaces/01-tgt-smooth-maps
+  prerequisites: [smooth-manifold, smooth-function]
+  mathlib: ContMDiff
+- id: manifold-diffeomorphism
+  term:
+    en: diffeomorphism of manifolds
+    vi: vi phôi giữa các đa tạp
+  forms:
+    en: [diffeomorphisms of manifolds, diffeomorphic]
+    vi: [vi phôi]
+  home: G4/02-tangent-spaces/01-tgt-smooth-maps
+  prerequisites: [smooth-map-of-manifolds, diffeomorphism]
+  mathlib: Diffeomorph
+- id: derivation-at-point
+  term:
+    en: derivation at a point
+    vi: đạo hàm tại một điểm
+  forms:
+    en: [derivations at a point]
+    vi: [các đạo hàm tại một điểm]
+  home: G4/02-tangent-spaces/03-tgt-derivations
+  prerequisites: [smooth-map-of-manifolds, linear-map]
+  mathlib: PointDerivation
+- id: tangent-space-manifold
+  term:
+    en: tangent space of a manifold
+    vi: không gian tiếp xúc của đa tạp
+  forms:
+    en: [tangent spaces of manifolds, tangent space of the manifold]
+    vi: [không gian tiếp xúc của đa tạp]
+  home: G4/02-tangent-spaces/03-tgt-derivations
+  prerequisites: [derivation-at-point, tangent-space-level-set]
+  mathlib: TangentSpace
+- id: tangent-vector-manifold
+  term:
+    en: tangent vector
+    vi: vectơ tiếp xúc
+  forms:
+    en: [tangent vectors]
+    vi: [các vectơ tiếp xúc]
+  home: G4/02-tangent-spaces/03-tgt-derivations
+  prerequisites: [tangent-space-manifold]
+- id: differential-of-manifold-map
+  term:
+    en: differential of a map between manifolds
+    vi: vi phân của ánh xạ giữa các đa tạp
+  forms:
+    en: [differential, differentials, pushforward]
+    vi: [vi phân]
+  home: G4/02-tangent-spaces/04-tgt-differential
+  prerequisites: [smooth-map-of-manifolds, tangent-space-manifold, total-derivative]
+  mathlib: mfderiv
+- id: coordinate-tangent-vectors
+  term:
+    en: coordinate tangent vectors
+    vi: các vectơ tiếp xúc tọa độ
+  forms:
+    en: [coordinate tangent vector]
+    vi: [vectơ tiếp xúc tọa độ]
+  home: G4/02-tangent-spaces/04-tgt-differential
+  prerequisites: [tangent-space-manifold, smooth-chart, partial-derivative]
+- id: velocity-of-curve-manifold
+  term:
+    en: velocity of a curve in a manifold
+    vi: vận tốc của đường cong trong đa tạp
+  forms:
+    en: [velocity of a curve, velocities of curves]
+    vi: [vận tốc của đường cong]
+  home: G4/02-tangent-spaces/04-tgt-differential
+  prerequisites: [differential-of-manifold-map, velocity]
+- id: tangent-bundle
+  term:
+    en: tangent bundle
+    vi: phân thớ tiếp xúc
+  forms:
+    en: [tangent bundles]
+    vi: [các phân thớ tiếp xúc]
+  home: G4/02-tangent-spaces/05-tgt-tangent-bundle
+  prerequisites: [tangent-space-manifold, smooth-manifold]
+  mathlib: TangentBundle
+- id: cotangent-space
+  term:
+    en: cotangent space
+    vi: không gian đối tiếp xúc
+  forms:
+    en: [cotangent spaces]
+    vi: [các không gian đối tiếp xúc]
+  home: G4/02-tangent-spaces/07-tgt-cotangent
+  prerequisites: [tangent-space-manifold, dual-space]
+- id: covector
+  term:
+    en: covector
+    vi: đối vectơ
+  forms:
+    en: [covectors, cotangent vector, cotangent vectors]
+    vi: [các đối vectơ, vectơ đối tiếp xúc]
+  home: G4/02-tangent-spaces/07-tgt-cotangent
+  prerequisites: [cotangent-space]
+- id: cotangent-bundle
+  term:
+    en: cotangent bundle
+    vi: phân thớ đối tiếp xúc
+  forms:
+    en: [cotangent bundles]
+    vi: [các phân thớ đối tiếp xúc]
+  home: G4/02-tangent-spaces/07-tgt-cotangent
+  prerequisites: [cotangent-space, tangent-bundle]

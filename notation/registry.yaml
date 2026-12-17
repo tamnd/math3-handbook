@@ -3821,3 +3821,36 @@ symbols:
     meaning: the interior of a manifold with boundary M
     concept: interior-of-manifold
     volume: G4
+  # G4 Manifolds, Chapter 2
+  - latex: 'C^{\infty}(M)'
+    meaning: the algebra of the smooth functions on a manifold M
+    concept: smooth-map-of-manifolds
+    volume: G4
+  - latex: 'T_{p}M'
+    meaning: the tangent space of a manifold M at a point p, the derivations at p
+    concept: tangent-space-manifold
+    volume: G4
+  - latex: '\frac{\partial}{\partial x^i}\Big|_p'
+    meaning: the coordinate tangent vector of a chart (x^i) at p
+    concept: coordinate-tangent-vectors
+    volume: G4
+  - latex: 'dF_{p}'
+    meaning: the differential of a smooth map F at a point p, a linear map of tangent spaces
+    concept: differential-of-manifold-map
+    volume: G4
+  - latex: 'TM'
+    meaning: the tangent bundle of a manifold M, the union of its tangent spaces
+    concept: tangent-bundle
+    volume: G4
+  - latex: 'T_p^*M'
+    meaning: the cotangent space of M at p, the dual of the tangent space
+    concept: cotangent-space
+    volume: G4
+  - latex: 'df_{p}'
+    meaning: the differential of a smooth function f at p, a covector
+    concept: covector
+    volume: G4
+  - latex: 'T^*M'
+    meaning: the cotangent bundle of a manifold M, the union of its cotangent spaces
+    concept: cotangent-bundle
+    volume: G4

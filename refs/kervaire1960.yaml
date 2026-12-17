@@ -1,0 +1,12 @@
+key: kervaire1960
+type: article
+authors: [Michel A. Kervaire]
+title: A manifold which does not admit any differentiable structure
+journal: Commentarii Mathematici Helvetici
+volume: 34
+number: 1
+year: 1960
+pages: 257-270
+doi: 10.1007/BF02565940
+open: false
+note: Builds a closed topological manifold of dimension 10 with no smooth structure.

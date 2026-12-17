@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.62pt" height="90.91pt" viewBox="0 0 377.62 90.91">
 <!-- figure g4-smf-boundary from figs/G4/g4-smf-boundary.py, function boundary; fig:smf-boundary -->
-<metadata id="m3-figure">{"name": "g4-smf-boundary", "source": "figs/G4/g4-smf-boundary.py", "function": "boundary", "labels": ["fig:smf-boundary"], "sha256": "8874d0f5256418e0507d88d307d4d2827a6f78f88ba8e0aa4dffae29061c65e4", "alt": "Four panels. A disc with a shaded piece at its right edge. An arrow to a half-plane, where the piece becomes a shaded rectangle resting on the boundary line. A solid torus with a shaded patch on its surface. A box resting on the floor of a half-space, the image of a chart of the solid torus."}</metadata>
+<metadata id="m3-figure">{"name": "g4-smf-boundary", "source": "figs/G4/g4-smf-boundary.py", "function": "boundary", "labels": ["fig:smf-boundary"], "sha256": "3739ee71c9a7be0de43005abb0c0d9446fc6eec705baba74ad404df6886833f6", "alt": "Four panels. A disc with a shaded piece at its right edge. An arrow to a half-plane, where the piece becomes a shaded rectangle resting on the boundary line. A solid torus with a shaded patch on its surface. A box resting on the floor of a half-space, the image of a chart of the solid torus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

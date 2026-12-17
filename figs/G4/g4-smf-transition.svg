@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.13pt" height="169.55pt" viewBox="0 0 338.13 169.55">
 <!-- figure g4-smf-transition from figs/G4/g4-smf-transition.py, function transition; fig:smf-transition -->
-<metadata id="m3-figure">{"name": "g4-smf-transition", "source": "figs/G4/g4-smf-transition.py", "function": "transition", "labels": ["fig:smf-transition"], "sha256": "6a35ba596de537879ae2a7e4631ccb8c702a219bc54e08aa15ca4cbf7d5e0946", "alt": "Two panels of the plane. On the left, three circles about the origin, of radii one half, one and two, with eight rays and a small shaded piece between the inner two circles. On the right, the image under u over the square of its length: the same three circles with the inner and outer ones exchanged in colour, the same rays, and the shaded piece now between the radii one and two."}</metadata>
+<metadata id="m3-figure">{"name": "g4-smf-transition", "source": "figs/G4/g4-smf-transition.py", "function": "transition", "labels": ["fig:smf-transition"], "sha256": "f5d8a9e83da31fbc43f474b5f26d549c3e9783df310c6761e88df37544b524e2", "alt": "Two panels of the plane. On the left, three circles about the origin, of radii one half, one and two, with eight rays and a small shaded piece between the inner two circles. On the right, the image under u over the square of its length: the same three circles with the inner and outer ones exchanged in colour, the same rays, and the shaded piece now between the radii one and two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

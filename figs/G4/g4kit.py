@@ -6,7 +6,8 @@ to front by the depth of each piece, with the shade of a face from the angle bet
 the method of figs/G3/g3kit.py, copied here so that the figures of G4 do not depend on another folder.
 
 Charts: the stereographic charts of the unit sphere and their inverses, and the transition map u -> u/|u|^2 between
-them, the closed forms that examples/G4/atlas checks (alg:smf-transition). Rotations: the formula of Rodrigues for
+them, the closed forms that examples/G4/atlas checks (alg:smf-transition). Tangent planes: an orthonormal frame of
+the plane orthogonal to a point of the sphere and a square patch of it. Rotations: the formula of Rodrigues for
 the rotation by the angle t about the unit axis n (alg:smf-axis-angle).
 """
 
@@ -74,6 +75,24 @@ def rotation(n, t):
     """The rotation by the angle t about the unit vector n, I + sin t K + (1 - cos t) K^2 with K = hat(n)."""
     K = hat(np.asarray(n, float) / np.linalg.norm(n))
     return np.eye(3) + math.sin(t) * K + (1 - math.cos(t)) * K @ K
+
+
+def tangent_frame(p):
+    """An orthonormal basis (e1, e2) of the plane orthogonal to the unit vector p, with e1 pointing east (along
+    the parallel) and e2 = p x e1 pointing north, away from the poles."""
+    p = np.asarray(p, float)
+    e1 = np.cross([0.0, 0.0, 1.0], p)
+    if np.linalg.norm(e1) < 1e-9:
+        e1 = np.array([1.0, 0.0, 0.0])
+    e1 /= np.linalg.norm(e1)
+    return e1, np.cross(p, e1)
+
+
+def patch(c, e1, e2, r, n=4):
+    """A grid of the square c + s e1 + t e2 with |s|, |t| <= r, of shape (n + 1, n + 1, 3), for Scene.surface."""
+    c, e1, e2 = (np.asarray(x, float) for x in (c, e1, e2))
+    ts = np.linspace(-r, r, n + 1)
+    return np.array([[c + s * e1 + t * e2 for t in ts] for s in ts])
 
 
 class Scene:

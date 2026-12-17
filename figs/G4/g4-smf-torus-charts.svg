@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.39pt" height="74.52pt" viewBox="0 0 377.39 74.52">
 <!-- figure g4-smf-torus-charts from figs/G4/g4-smf-torus-charts.py, function charts; fig:smf-torus-charts -->
-<metadata id="m3-figure">{"name": "g4-smf-torus-charts", "source": "figs/G4/g4-smf-torus-charts.py", "function": "charts", "labels": ["fig:smf-torus-charts"], "sha256": "fbe0a758e059d954aec4dc47fb5644a0ee845b1f105d78fbcee53625149e1a7b", "alt": "Four tori in a row. On each, most of the surface is shaded, and two circles are drawn in black: one circle around the tube and one circle around the hole. The four panels leave out the four choices of the two circles, at the angle 0 or pi in each direction."}</metadata>
+<metadata id="m3-figure">{"name": "g4-smf-torus-charts", "source": "figs/G4/g4-smf-torus-charts.py", "function": "charts", "labels": ["fig:smf-torus-charts"], "sha256": "98d92d1e1e12b12124978cbc244d9b5ebc37c99c6f2c13896764a848e8176847", "alt": "Four tori in a row. On each, most of the surface is shaded, and two circles are drawn in black: one circle around the tube and one circle around the hole. The four panels leave out the four choices of the two circles, at the angle 0 or pi in each direction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
