@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.49pt" height="137.26pt" viewBox="0 0 374.49 137.26">
 <!-- figure p3-pspace-doob-dynkin from figs/P3/p3-pspace-doob-dynkin.py, function factor; fig:pspace-doob-dynkin -->
-<metadata id="m3-figure">{"name": "p3-pspace-doob-dynkin", "source": "figs/P3/p3-pspace-doob-dynkin.py", "function": "factor", "labels": ["fig:pspace-doob-dynkin"], "sha256": "c1ad8a859af66453f14e169b1d3c8c223b03ea2c46cbd327a423031b27953fd5", "alt": "On the left a rectangle labelled Omega, cut into three horizontal strips: X = 1 at the top, X = 0 in the middle in the accent, and X = -1 at the bottom. Arrows labelled X go from the strips to the points 1, 0 and -1 on a vertical line in the middle. Arrows labelled g go from those points to the points 1 and 0 on a vertical line on the right: 1 and -1 both go to 1, and 0 goes to 0. A long arrow below, labelled Y, goes from the rectangle to the right line."}</metadata>
+<metadata id="m3-figure">{"name": "p3-pspace-doob-dynkin", "source": "figs/P3/p3-pspace-doob-dynkin.py", "function": "factor", "labels": ["fig:pspace-doob-dynkin"], "sha256": "3911c46f1184f8247cc78a98948f122496f4abd30b9a6b37853d39aa02be746e", "alt": "On the left a rectangle labelled Omega, cut into three horizontal strips: X = 1 at the top, X = 0 in the middle in the accent, and X = -1 at the bottom. Arrows labelled X go from the strips to the points 1, 0 and -1 on a vertical line in the middle. Arrows labelled g go from those points to the points 1 and 0 on a vertical line on the right: 1 and -1 both go to 1, and 0 goes to 0. A long arrow below, labelled Y, goes from the rectangle to the right line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -94,7 +94,7 @@
 <use xlink:href="#glyph-0-2" x="56.917" y="32.08"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="211.784" y="31.926"/>
+<use xlink:href="#glyph-0-2" x="214.35" y="26.414"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="41.284" y="60.948"/>
@@ -106,7 +106,7 @@
 <use xlink:href="#glyph-0-3" x="56.917" y="60.948"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="211.784" y="60.802"/>
+<use xlink:href="#glyph-0-3" x="214.35" y="55.25"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="38.716" y="89.852"/>
@@ -119,8 +119,8 @@
 <use xlink:href="#glyph-0-2" x="59.486" y="89.852"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="206.647" y="89.697"/>
-<use xlink:href="#glyph-0-2" x="211.784" y="89.697"/>
+<use xlink:href="#glyph-0-4" x="209.213" y="84.213"/>
+<use xlink:href="#glyph-0-2" x="214.35" y="84.213"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="47.838" y="9.338"/>

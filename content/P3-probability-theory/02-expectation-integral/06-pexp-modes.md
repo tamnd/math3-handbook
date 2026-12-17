@@ -144,7 +144,7 @@ $$ \varepsilon \, \mathbb{P}(|X - Y| > \varepsilon) \le d(X, Y) \le \varepsilon 
 The left inequality is Markov's inequality for $\min(|X - Y|, 1)$, and the right one splits the mean on the event $\{|X - Y| > \varepsilon\}$. Both directions of the equivalence follow.
 :::
 
-There is no such distance for almost sure convergence. If there were one, the typewriter would converge almost surely to $0$, by part 2 of @prop:pexp-subsequence and the fact that a sequence in a metric space converges when each subsequence has a further subsequence with the same limit. @exr:pexp-metric-probability asks for the details.
+There is no such distance for almost sure convergence. In a metric space, a sequence converges when each subsequence has a further subsequence with the same limit. So by part 2 of @prop:pexp-subsequence, such a distance would make the typewriter converge almost surely to $0$. @exr:pexp-metric-probability asks for the details.
 
 ::: pitfall pit:pexp-flip (In distribution is not about values)
 The flip $X_n = 1 - X$ has the same law as $X$ for each $n$, so it converges in distribution to $X$, and also to $1 - X$ and to each other fair coin on any space. A limit in distribution is a law, not a random variable. Only part 6 of @thm:pexp-modes goes back, and only to a constant.

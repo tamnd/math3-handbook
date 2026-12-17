@@ -22,7 +22,7 @@ for range m {
 return mean / float64(m), avgZ / float64(m)
 ```
 
-It gives $7.0586$, and the exact mean for the biased coin is $10 \cdot 0.7 = 7$. The average weight is $1.0062$, near its exact mean $1$. The standard error of the weighted mean is about $0.037$, which is larger than the standard error $0.003$ of a direct simulation of the biased coin, because a few runs with many heads carry large weights.
+It gives $7.0586$, and the exact mean for the biased coin is $10 \cdot 0.7 = 7$. The average weight is $1.0062$, near its exact mean $1$. The standard error of the weighted mean is about $0.037$. A direct simulation of the biased coin has the standard error $0.003$, because in the weighted mean a few runs with many heads carry large weights.
 :::
 
 ## Probabilities with a density

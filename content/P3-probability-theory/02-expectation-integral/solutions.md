@@ -121,7 +121,7 @@ Since $(x - K)^+ \le x \mathbf{1}\{x > K\} \le 2 (x - K/2)^+$ for $x \ge 0$, the
 :::
 
 ::: solution exr:pexp-vallee-poussin-1915
-De la Vallée Poussin asked that the integrals $\int_A |f_n|$ be uniformly small on sets $A$ of small measure, the uniform absolute continuity of part 2 of @prop:pexp-ui-forms, and he showed that on a set of finite measure this is equivalent to a bound $\sup_n \int G(|f_n|) < \infty$ with $G(x)/x \to \infty$. This is @thm:pexp-vallee-poussin. For the bound with $x \log^+ x$: the function $G(x) = x \log^+ x$ is $\ge 0$ and $G(x)/x = \log^+ x \to \infty$, so the "if" part of the theorem applies; its proof did not use convexity. A family that is uniformly integrable and fails the bound is the single variable $X \ge e$ with the density $c / (x^2 \log^2 x)$ on $[e, \infty)$. It is integrable, since $\int_e^\infty \frac{dx}{x \log^2 x} < \infty$, and $\mathbb{E}[X \log X] = c\int_e^\infty \frac{dx}{x \log x} = \infty$.
+De la Vallée Poussin asked that the integrals $\int_A |f_n|$ be uniformly small on sets $A$ of small measure, the uniform absolute continuity of part 2 of @prop:pexp-ui-forms. He showed that on a set of finite measure this is equivalent to a bound $\sup_n \int G(|f_n|) < \infty$ with $G(x)/x \to \infty$. This is @thm:pexp-vallee-poussin. For the bound with $x \log^+ x$: the function $G(x) = x \log^+ x$ is $\ge 0$ and $G(x)/x = \log^+ x \to \infty$, so the "if" part of the theorem applies; its proof did not use convexity. A family that is uniformly integrable and fails the bound is the single variable $X \ge e$ with the density $c / (x^2 \log^2 x)$ on $[e, \infty)$. It is integrable, since $\int_e^\infty \frac{dx}{x \log^2 x} < \infty$, and $\mathbb{E}[X \log X] = c\int_e^\infty \frac{dx}{x \log x} = \infty$.
 :::
 
 ::: solution exr:pexp-scheffe-1947
@@ -133,7 +133,7 @@ Scheffé's theorem says that if probability densities $f_n$ tend to a probabilit
 :::
 
 ::: solution exr:pexp-ui-compute
-With $200\,000$ draws the program prints the values of @ex:pexp-ui-three-families: about $1.019$ at each $K$ for the spikes, $0.706$, $0.176$, $0.045$, $0$ for the smaller spikes, and $16.2$ to $12.1$ for the Pareto family, whose exact values are above $1020$. In a sample of size $m$ the largest values are near $m$, so the estimate of $\mathbb{E}[X_n \mathbf{1}\{X_n > K\}]$ is about $(n + 1)(K^{-1/n} - m^{-1/n}) \approx \log(m/K)$ for large $n$, plus noise. Ten times more draws add only about $\log 10 \approx 2.3$. To reach the exact value $1025$ the sample would need about $e^{1000}$ draws. The theory, not the simulation, shows that the family is not uniformly integrable.
+With $200\,000$ draws the program prints the values of @ex:pexp-ui-three-families. They are about $1.019$ at each $K$ for the spikes, $0.706$, $0.176$, $0.045$, $0$ for the smaller spikes, and $16.2$ to $12.1$ for the Pareto family, whose exact values are above $1020$. In a sample of size $m$ the largest values are near $m$, so the estimate of $\mathbb{E}[X_n \mathbf{1}\{X_n > K\}]$ is about $(n + 1)(K^{-1/n} - m^{-1/n}) \approx \log(m/K)$ for large $n$, plus noise. Ten times more draws add only about $\log 10 \approx 2.3$. To reach the exact value $1025$ the sample would need about $e^{1000}$ draws. The theory, not the simulation, shows that the family is not uniformly integrable.
 :::
 
 ::: solution exr:pexp-lean
