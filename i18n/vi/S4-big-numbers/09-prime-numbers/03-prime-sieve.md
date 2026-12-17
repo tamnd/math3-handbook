@@ -1,7 +1,7 @@
 ---
 title: Sàng Eratosthenes
 source: content/S4-big-numbers/09-prime-numbers/03-prime-sieve.md
-source_hash: "6a842326"
+source_hash: "81d043a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Mọi hợp số đến 100 đều là bội của 2, 3, 5 hoặc 7.
 :::
 
 ::: proof (Vì sao điều này đúng)
-Lấy một hợp số đến 100. Các viên gạch của nó xếp được một hình chữ nhật có từ 2 hàng trở lên. Hãy nhìn cạnh ngắn của hình chữ nhật. Nếu cả hai cạnh đều từ 11 trở lên thì hình chữ nhật có ít nhất $11 \times 11 = 121$ viên gạch, như trong @fig:prime-square-10 (b). Như vậy là nhiều hơn 100. Vậy cạnh ngắn nhỏ hơn hoặc bằng 10, và nó ít nhất là 2. Số đó là một bội của cạnh ngắn này. Nếu cạnh ngắn là 2, 3, 5 hoặc 7 thì ta xong. Nếu nó là 4, 6, 8 hoặc 10 thì cạnh ngắn là 2 nhân với một số, nên cả số đó là một bội của 2. Ví dụ, $4 \times 13 = 2 \times 2 \times 13$. Nếu cạnh ngắn là 9 thì theo cách tương tự, số đó là một bội của 3. Ví dụ, 91 xếp được 7 hàng, mỗi hàng 13 viên. Vậy số đó là một bội của 2, 3, 5 hoặc 7, và cái sàng gạch bỏ nó.
+Lấy một hợp số đến 100. Các viên gạch của nó xếp được một hình chữ nhật có từ 2 hàng trở lên. Hãy nhìn cạnh ngắn của hình chữ nhật. Nếu cả hai cạnh đều từ 11 trở lên thì hình chữ nhật có ít nhất $11 \times 11 = 121$ viên gạch, như trong @fig:prime-square-10 (b). Như vậy là nhiều hơn 100. Vậy cạnh ngắn nhỏ hơn hoặc bằng 10, và nó ít nhất là 2. Số đó là một bội của cạnh ngắn này. Nếu cạnh ngắn là 2, 3, 5 hoặc 7 thì ta xong. Ví dụ, 91 xếp được 7 hàng, mỗi hàng 13 viên, nên nó là một bội của 7. Nếu nó là 4, 6, 8 hoặc 10 thì cạnh ngắn là 2 nhân với một số, nên cả số đó là một bội của 2. Ví dụ, $4 \times 13 = 2 \times 2 \times 13$. Nếu cạnh ngắn là 9 thì theo cách tương tự, số đó là một bội của 3. Vậy số đó là một bội của 2, 3, 5 hoặc 7, và cái sàng gạch bỏ nó.
 :::
 
 ::: example ex:prime-91 (91 có phải là số nguyên tố không?)

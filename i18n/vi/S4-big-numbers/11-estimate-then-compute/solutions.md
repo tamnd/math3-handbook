@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S4-big-numbers/11-estimate-then-compute/solutions.md
-source_hash: "af9b6cf8"
+source_hash: "a537b65c"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ $5 \times 100 = 500$ và $5 \times 200 = 1000$, nên $745 \div 5$ nằm giữa 1
 :::
 
 ::: solution exr:est4-check-sum
-$3500 + 2700 = 6200$. Đáp án 5105 của Kim ít hơn khoảng 1100, nên nó sai. Tổng chính xác là 6205. Kim đã quên nhớ sang hàng nghìn.
+$3500 + 2700 = 6200$. Đáp án 5105 của Kim ít hơn khoảng 1100, nên nó sai. Tổng chính xác là 6205. Kim đã quên hai lần nhớ: nhớ sang hàng trăm và nhớ sang hàng nghìn.
 :::
 
 ::: solution exr:est4-check-quotient

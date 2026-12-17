@@ -57,7 +57,7 @@ $5 \times 100 = 500$ and $5 \times 200 = 1000$, so $745 \div 5$ lies between 100
 :::
 
 ::: solution exr:est4-check-sum
-$3500 + 2700 = 6200$. Kim's 5105 is about 1100 less, so it is wrong. The exact sum is 6205. Kim forgot the carry into the thousands place.
+$3500 + 2700 = 6200$. Kim's 5105 is about 1100 less, so it is wrong. The exact sum is 6205. Kim forgot two carries: the carry into the hundreds place and the carry into the thousands place.
 :::
 
 ::: solution exr:est4-check-quotient

@@ -51,7 +51,7 @@ Every composite number up to 100 is a multiple of 2, 3, 5 or 7.
 :::
 
 ::: proof (Why it works)
-Take a composite number up to 100. Its tiles make a rectangle with 2 rows or more. Look at the short side of the rectangle. If both sides were 11 or more, the rectangle would have at least $11 \times 11 = 121$ tiles, as in @fig:prime-square-10 (b). That is more than 100. So the short side is 10 or less, and it is at least 2. The number is a multiple of this short side. If the short side is 2, 3, 5 or 7, we are done. If it is 4, 6, 8 or 10, the short side is 2 times a number, so the whole number is a multiple of 2. For example, $4 \times 13 = 2 \times 2 \times 13$. If the short side is 9, the number is a multiple of 3 in the same way. For example, 91 makes 7 rows of 13. So the number is a multiple of 2, 3, 5 or 7, and the sieve crosses it out.
+Take a composite number up to 100. Its tiles make a rectangle with 2 rows or more. Look at the short side of the rectangle. If both sides were 11 or more, the rectangle would have at least $11 \times 11 = 121$ tiles, as in @fig:prime-square-10 (b). That is more than 100. So the short side is 10 or less, and it is at least 2. The number is a multiple of this short side. If the short side is 2, 3, 5 or 7, we are done. For example, 91 makes 7 rows of 13, so it is a multiple of 7. If it is 4, 6, 8 or 10, the short side is 2 times a number, so the whole number is a multiple of 2. For example, $4 \times 13 = 2 \times 2 \times 13$. If the short side is 9, the number is a multiple of 3 in the same way. So the number is a multiple of 2, 3, 5 or 7, and the sieve crosses it out.
 :::
 
 ::: example ex:prime-91 (Is 91 prime?)
