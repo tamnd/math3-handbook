@@ -12,12 +12,12 @@ title: Solutions
 
 ::: answer chk:rgm-machines
 1. The trace is $(1; 0, 1, 1)$, $(2; 0, 0, 1)$, $(3; 1, 0, 1)$, $(1; 1, 0, 1)$, $(4; 1, 0, 1)$, $(5; 1, 0, 0)$, $(6; 2, 0, 0)$, $(4; 2, 0, 0)$, $(7; 2, 0, 0)$. It takes $8 = 3 + 3 + 2$ steps.
-2. The first program goes $(1; 0, 0)$, $(2; 0, 1)$, $(3; 0, 0)$ and halts after $2$ steps with $0$ in $R_0$. The second goes $(1; 0)$, $(2; 1)$, $(3; 0)$; the number $3$ is not the number of an instruction, so it halts after $2$ steps with $0$.
+2. The first program goes $(1; 0, 0)$, $(2; 0, 1)$, $(3; 0, 0)$ and halts after $2$ steps with $0$ in $R_0$. The second goes $(1; 0, 0)$, $(2; 1, 0)$, $(3; 0, 0)$; the number $3$ is not the number of an instruction, so it halts after $2$ steps with $0$.
 3. $c_0 = (1; 0, 5)$ and $c_1 = (1; 0, 5)$, so $c_0$ comes back after one step.
 :::
 
 ::: answer chk:rgm-computable
-1. With one argument it computes the function that is $0$ at $0$ and undefined elsewhere: for $x > 0$ the run reaches instruction 2 with $R_2 = 0$, and $\mathrm{dec}(2, 2)$ jumps to itself. With two arguments it is $0$ at every $(0, y)$ and undefined at every $(x, y)$ with $x > 0$, since instruction 2 lowers $R_2$ to $0$ and then jumps to itself.
+1. With one argument it computes the function that is $0$ at $0$ and undefined elsewhere: for $x > 0$ the run reaches instruction 2 with $R_2 = 0$, and $\mathrm{dec}(2, 2)$ jumps to itself. With two arguments it is $0$ at every $(0, y)$ and at every $(x, y)$ with $x > 0$ and $y > 0$, and undefined at every $(x, 0)$ with $x > 0$. When $y > 0$, instruction 2 lowers $R_2$ and goes on to instruction 3, which does not exist, so the run halts after $2$ steps with $0$. When $y = 0$, instruction 2 jumps to itself.
 2. On $0, y$ it takes $1$ step. On $x, 0$ it takes $3x + 1$ steps.
 3. $x \mapsto x \mathbin{\dot -} 1$ is total. $(x, y) \mapsto \lfloor x / y \rfloor$ is undefined at $(x, 0)$, so it is not total on $\mathbb{N}^2$, and it is total on $\mathbb{N} \times \{ 1, 2, 3, \dots \}$.
 :::
@@ -37,7 +37,7 @@ title: Solutions
 ::: answer chk:rgm-decidable
 1. Both are decidable. The empty program computes the constant $0$, the indicator of the empty set, and $\mathrm{inc}(0)$ computes the constant $1$, the indicator of $\mathbb{N}$.
 2. The set $\{ 1, 2, 3, \dots \}$ is infinite, with the finite complement $\{ 0 \}$. The even numbers are infinite, with the infinite complement of the odd numbers.
-3. No: its values are $5$ and $0$, not $1$ and $0$, so it does not compute $\chi$ of the primes. But the primes are decidable: the macro program $R_0 \leftarrow P(R_1)$ followed by the program $P_{24}$ of @sec:rgm-counting, which maps $5$ to $1$ and $0$ to $0$, computes their indicator.
+3. No: its values are $5$ and $0$, not $1$ and $0$, so it does not compute $\chi$ of the primes. But the primes are decidable: the macro program $R_1 \leftarrow P(R_1)$ followed by the program $P_{24}$ of @sec:rgm-counting, which maps $5$ to $1$ and $0$ to $0$, computes their indicator.
 :::
 
 ::: answer chk:rgm-counting
@@ -125,7 +125,7 @@ For UnpairFst, claim: after $i \le z$ rounds of instructions 1 to 8, the run is 
 ::: solution exr:rgm-sequence-proof
 Parts 1 and 2 are proved in the text. For part 3 the program for $\operatorname{entry}$, with $z$ in $R_1$ and $i$ in $R_2$, is
 $$ \begin{array}{llcll} 1 & \mathrm{dec}(1, 8) & \quad & 5 & R_1 \leftarrow \mathrm{UnpairSnd}(R_1) \\ 2 & \mathrm{dec}(2, 8) & & 6 & \mathrm{goto}\ 1 \\ 3 & \mathrm{dec}(2, 7) & & 7 & R_0 \leftarrow \mathrm{UnpairFst}(R_1) \\ 4 & \mathrm{inc}(2) & & 8 & \mathrm{halt} \end{array} $$
-Claim: each time the run reaches line 1, for some $j \ge 1$ the register $R_1$ holds the code of $(a_j, \dots, a_k)$, $R_2 = i - j + 1$ and $R_0 = 0$. If $R_1 = 0$, the sequence has run out before entry $i$, and line 1 halts with $0$. Otherwise line 1 leaves $\pi(a_j, \operatorname{code}(a_{j + 1}, \dots))$ in $R_1$. If $R_2 = 0$, which happens only when $i = 0$, line 2 halts with $0$. If $R_2 = 1$, so $j = i$, line 3 jumps to 7, which puts $a_j = a_i$ in $R_0$. If $R_2 \ge 2$, lines 3 and 4 lower $R_2$ by one, and line 5 replaces $R_1$ by the code of $(a_{j + 1}, \dots, a_k)$, so the claim holds for $j + 1$. Each round lowers $R_1$, since $\pi_2(z - 1) < z$, so the run halts.
+Claim: each time the run reaches line 1, for some $j \ge 1$ the register $R_1$ holds the code of $(a_j, \dots, a_k)$, $R_2 = i - j + 1$ and $R_0 = 0$. If $R_1 = 0$, the sequence has run out before entry $i$, and line 1 halts with $0$. Otherwise line 1 leaves $\pi(a_j, \operatorname{code}(a_{j + 1}, \dots))$ in $R_1$. If $R_2 = 0$, which happens only when $i = 0$, line 2 halts with $0$. If $R_2 = 1$, so $j = i$, line 3 jumps to 7, which puts $a_j = a_i$ in $R_0$. If $R_2 \ge 2$, lines 2 to 4 lower $R_2$ by one, and line 5 replaces $R_1$ by the code of $(a_{j + 1}, \dots, a_k)$, so the claim holds for $j + 1$. Each round lowers $R_1$, since $\pi_2(z - 1) < z$, so the run halts.
 :::
 
 ::: solution exr:rgm-closure-proof
