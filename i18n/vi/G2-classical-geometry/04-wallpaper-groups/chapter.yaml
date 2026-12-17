@@ -1,0 +1,9 @@
+title: Các nhóm diềm và mười bảy nhóm hình nền
+budget: 28
+concepts: [discrete-isometry-group, translation-subgroup, point-group, frieze-group, plane-lattice, reduced-lattice-basis, crystallographic-restriction, lattice-type, wallpaper-group, symmorphic-group, fundamental-domain, orbifold-signature]
+figures: [g2-wpg-opening, g2-wpg-friezes, g2-wpg-lattices, g2-wpg-crystallographic, g2-wpg-point-groups, g2-wpg-seventeen-a, g2-wpg-seventeen-b, g2-wpg-domains, g2-wpg-flowchart, g2-wpg-tiling]
+sources: [fedorov1891, polya1924, schattschneider1978, schattschneider1987, conway2008, armstrong1988, gauss1801, mathlib2026]
+source: content/G2-classical-geometry/04-wallpaper-groups/chapter.yaml
+source_hash: "6a6c5e8d"
+translator: agent
+reviewed_by: ""
