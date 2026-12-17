@@ -1,0 +1,12 @@
+key: brady1983
+type: article
+authors: [Allen H. Brady]
+title: "The determination of the value of Rado's noncomputable function Σ(k) for four-state Turing machines"
+venue: Mathematics of Computation
+volume: "40"
+number: "162"
+pages: 647-665
+year: 1983
+doi: 10.1090/S0025-5718-1983-0689479-6
+open: true
+note: Proves that the busy beaver values for four states are 13 ones and 107 steps, by a search that sorts the machines that do not halt into families and proves each family never halts.

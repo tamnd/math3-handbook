@@ -1,0 +1,12 @@
+key: bbchallenge2026
+type: inproceedings
+authors: [The bbchallenge Collaboration]
+last_names: [bbchallenge]
+title: Determination of the fifth Busy Beaver value
+venue: Proceedings of the 58th Annual ACM Symposium on Theory of Computing (STOC)
+pages: 565-574
+year: 2026
+doi: 10.1145/3798129.3806376
+url: https://arxiv.org/abs/2509.12337
+open: true
+note: Proves that the largest number of steps of a halting machine with five states and two symbols is 47 176 870, by deciding the halting of each of 181 385 789 machines, with a proof checked by the Coq proof assistant.

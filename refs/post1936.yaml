@@ -1,0 +1,12 @@
+key: post1936
+type: article
+authors: [Emil L. Post]
+title: "Finite combinatory processes: formulation 1"
+venue: The Journal of Symbolic Logic
+volume: "1"
+number: "3"
+pages: 103-105
+year: 1936
+doi: 10.2307/2269031
+open: false
+note: A worker moves along a row of boxes, marks or erases a box and follows a finite list of directions; a model of computation found at the same time as Turing's and very close to it.

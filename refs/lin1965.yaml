@@ -1,0 +1,12 @@
+key: lin1965
+type: article
+authors: [Shen Lin, Tibor Radó]
+title: Computer studies of Turing machine problems
+venue: Journal of the ACM
+volume: "12"
+number: "2"
+pages: 196-212
+year: 1965
+doi: 10.1145/321264.321270
+open: false
+note: Finds the busy beaver values for three states, six 1s and 21 steps, by a search with a computer over all machines and proofs that the remaining ones never halt.

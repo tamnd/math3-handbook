@@ -1,0 +1,13 @@
+key: rado1962
+type: article
+authors: [Tibor Radó]
+last_names: [Radó]
+title: On non-computable functions
+venue: The Bell System Technical Journal
+volume: "41"
+number: "3"
+pages: 877-884
+year: 1962
+doi: 10.1002/j.1538-7305.1962.tb00480.x
+open: true
+note: Defines the busy beaver game, the largest number of 1s that a halting machine with n states leaves on a blank tape, and proves that this function and the largest number of steps grow faster than every computable function.
