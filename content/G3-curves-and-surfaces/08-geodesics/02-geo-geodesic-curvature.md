@@ -30,15 +30,7 @@ For the last statement, the second formula gives $\kappa_g = \langle D\boldsymbo
 
 So the curvature vector $\kappa\,\mathbf{n}$ of a curve on $S$ has a part across the surface and a part along it. The first is the same for all curves with the same tangent, by @thm:gmap-meusnier. The second is the turning that a bug on the surface feels, and only the second is intrinsic.
 
-::: example ex:geo-latitude-kg (A circle of latitude)
-On the unit sphere with the outer normal $\mathbf{N}(\mathbf{p}) = \mathbf{p}$, take the circle of latitude $v = v_0$ with $0 < v_0 < \pi/2$, in the direction of increasing longitude. It is a circle of radius $\cos v_0$, so $\kappa = 1/\cos v_0$, and its principal normal points to the axis. At the point $\mathbf{p} = (\cos v_0, 0, \sin v_0)$ we have $\mathbf{T} = (0, 1, 0)$, $\kappa\,\mathbf{n} = (-1/\cos v_0, 0, 0)$, and $\mathbf{N} \times \mathbf{T} = (-\sin v_0, 0, \cos v_0)$, the unit vector to the north. So
-$$ k_n = -1 , \qquad \kappa_g = \frac{\sin v_0}{\cos v_0} = \tan v_0 , \qquad k_n^2 + \kappa_g^2 = \frac{1}{\cos^2 v_0} = \kappa^2 . $$
-Every curve on the unit sphere has $k_n = -1$ with this normal, by @eq:gmap-kn-second, since $d\mathbf{N}_{\mathbf{p}}$ is the identity. The geodesic curvature is $0$ on the equator and large near the pole, where the circle is small and turns fast as seen from the sphere. In terms of the radius $r = \cos v_0$ it is $\kappa_g = \sqrt{1 - r^2}/r$.
-:::
-
-::: figure fig:geo-curvature-split {fig=g3-geo-curvature-split width=1.0}
-The split of @thm:geo-curvature-split for the circle of latitude $v_0 = 0.7$ on the unit sphere. Left: at one point, the curvature vector $\kappa\,\mathbf{n}$ points to the axis, its normal part $k_n\mathbf{N}$ points to the centre, and its tangent part $\kappa_g\,\mathbf{N} \times \mathbf{T}$ points to the north. Right: the same vectors in the plane of the meridian, where they form a right triangle. The computer found $\kappa\,\mathbf{n}$ by differences and checked $k_n = -1$, $\kappa_g = \tan v_0$ and $\kappa^2 = k_n^2 + \kappa_g^2$ to $10^{-6}$.
-:::
+On the unit sphere with the outer normal $\mathbf{N}(\mathbf{p}) = \mathbf{p}$, every curve has $k_n = -1$ by @eq:gmap-kn-second, since $d\mathbf{N}_{\mathbf{p}}$ is the identity. A circle of latitude $v = v_0$ has the radius $\cos v_0$ and so $\kappa = 1/\cos v_0$. By @eq:geo-split, $\kappa_g^2 = \kappa^2 - 1 = \tan^2 v_0$. The geodesic curvature is $0$ on the equator and large near the pole, where the circle is small and turns fast as seen from the sphere.
 
 ## Liouville's formula
 
@@ -66,7 +58,7 @@ $$ \langle \mathbf{e}_1', \mathbf{e}_2 \rangle = \frac{-E_v\,u' + G_u\,v'}{2\sqr
 
 The formula shows again that $\kappa_g$ is intrinsic. On the lines of the chart it is short. A $u$-line, with $v$ constant and the speed $u' = 1/\sqrt{E}$, has $\theta = 0$, and a $v$-line has $\theta = \pi/2$ and $v' = 1/\sqrt{G}$. So
 $$ \kappa_g(u\text{-line}) = -\frac{E_v}{2E\sqrt{G}} , \qquad \kappa_g(v\text{-line}) = \frac{G_u}{2G\sqrt{E}} . $$ {#eq:geo-kg-lines}
-On a [[surface-of-revolution|surface of revolution]] $\mathbf{x}(u, v) = (\varphi(v)\cos u, \varphi(v)\sin u, \psi(v))$ with $\varphi > 0$, we have $E = \varphi^2$, $F = 0$ and $G = \varphi'^2 + \psi'^2$. The meridians, the $v$-lines, have $\kappa_g = 0$ because $G_u = 0$. The parallels, the $u$-lines, have $\kappa_g = -\varphi'/(\varphi\sqrt{G})$. On the sphere of @ex:geo-transport-latitude, $\varphi = \cos v$ and $G = 1$, so $\kappa_g = \tan v$, as in @ex:geo-latitude-kg. A parallel has $\kappa_g = 0$ exactly where $\varphi' = 0$, at a widest or a narrowest place of the surface.
+On a [[surface-of-revolution|surface of revolution]] $\mathbf{x}(u, v) = (\varphi(v)\cos u, \varphi(v)\sin u, \psi(v))$ with $\varphi > 0$, we have $E = \varphi^2$, $F = 0$ and $G = \varphi'^2 + \psi'^2$. The meridians, the $v$-lines, have $\kappa_g = 0$ because $G_u = 0$. The parallels, the $u$-lines, have $\kappa_g = -\varphi'/(\varphi\sqrt{G})$. On the sphere of @ex:geo-transport-latitude, $\varphi = \cos v$ and $G = 1$, so $\kappa_g = \tan v$ with the chart normal, which is the outer normal here. A parallel has $\kappa_g = 0$ exactly where $\varphi' = 0$, at a widest or a narrowest place of the surface.
 
 ::: check chk:geo-geodesic-curvature
 1. Find $k_n$ and $\kappa_g$ for a circle of radius $r$ in the plane $z = 0$, with the normal $(0, 0, 1)$.

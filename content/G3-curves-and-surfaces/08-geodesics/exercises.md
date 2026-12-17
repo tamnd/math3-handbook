@@ -50,14 +50,6 @@ Let $0 < \alpha < \pi/2$, and let $\mathbf{x}(u, v) = (v\sin\alpha\cos u, v\sin\
 3. Show that the geodesic of part 2 meets itself if and only if $\sin\alpha < 1/2$. How many times does it meet itself?
 :::
 
-::: exercise exr:geo-parallels {level=2}
-Let $\mathbf{x}(u, v) = (\varphi(v)\cos u, \varphi(v)\sin u, \psi(v))$ with $\varphi > 0$ and $\varphi'^2 + \psi'^2 = 1$, and let $\boldsymbol{\alpha}(t) = \mathbf{x}(t, v_0)$ for $0 \le t \le 2\pi$.
-
-1. Show that $\kappa_g = -\varphi'(v_0)/\varphi(v_0)$ on $\boldsymbol{\alpha}$, with the chart normal. When is $\boldsymbol{\alpha}$ a geodesic?
-2. Let $\mathbf{w} = A\,\mathbf{e}_1 + B\,\mathbf{e}_2$ be a parallel field along $\boldsymbol{\alpha}$, with $\mathbf{e}_1 = \mathbf{x}_u/\varphi(v_0)$ and $\mathbf{e}_2 = \mathbf{x}_v$. Show that $A' = -\varphi'(v_0)B$ and $B' = \varphi'(v_0)A$, as in @ex:geo-transport-latitude.
-3. Deduce that transport once around $\boldsymbol{\alpha}$ turns each vector by the angle $2\pi\varphi'(v_0)$. Show that this angle is $-\int \kappa_g\,ds$ over $\boldsymbol{\alpha}$.
-:::
-
 ::: exercise exr:geo-energy-length {level=2}
 Let $\boldsymbol{\alpha} \colon [a, b] \to S$ be piecewise smooth.
 
@@ -72,14 +64,6 @@ Let $E = G = 1/v^2$ and $F = 0$ on the half-plane $v > 0$, the abstract surface 
 1. Use the symbols of @exr:egr-half-plane-symbols to write @eq:geo-equations. Show that $(u_0, e^t)$ is a geodesic with unit speed.
 2. Show that $u'/v^2$ is constant along each geodesic.
 3. Show that $(a + R\tanh t, R/\cosh t)$ is a geodesic with unit speed for $a \in \mathbb{R}$ and $R > 0$, and that its track is a half circle with its centre on the $u$-axis. Deduce with @thm:geo-existence that each geodesic runs on a vertical half line or on such a half circle.
-:::
-
-::: exercise exr:geo-coordinate-lines {level=3}
-Let $\mathbf{x}$ be a chart of a surface $S$.
-
-1. Show that the $u$-line $t \mapsto \mathbf{x}(t, v_0)$ has $\kappa_g = 0$ at all points if and only if $\Gamma^2_{11}(t, v_0) = 0$ for all $t$.
-2. Let $E = 1$. Show that $\Gamma^2_{11} = F_u/(G - F^2)$. Deduce that all $u$-lines are geodesics if and only if $F$ does not depend on $u$.
-3. Let $F = 0$. Show that part 1 agrees with @eq:geo-kg-lines, and find the condition on $E$ for all $u$-lines to have $\kappa_g = 0$.
 :::
 
 ::: exercise exr:geo-area-proof {level=3}

@@ -34,7 +34,7 @@ A curve $\boldsymbol{\gamma}$ on $S$ with constant speed is a geodesic if and on
 A curve with constant speed $c > 0$ has $\boldsymbol{\gamma}'' = c^2\kappa\,\mathbf{n}$, because its reparametrization by arc length has the acceleration $\kappa\,\mathbf{n}$. So $\boldsymbol{\gamma}''$ is normal to $S$ exactly when $\kappa = 0$ or $\mathbf{n} = \pm\mathbf{N}$. For $c = 0$ the curve is constant and both sides hold.
 :::
 
-Each meridian of a [[surface-of-revolution|surface of revolution]], with a parameter proportional to arc length, is a geodesic. The meridian is a plane curve in a plane $P$ through the axis, so its principal normal lies in $P$ and is orthogonal to $\mathbf{T}$. The reflection in $P$ maps the surface to itself and fixes the meridian, so it fixes the normal line of the surface there, and $\mathbf{N}$ lies in $P$. The two unit vectors in $P$ orthogonal to $\mathbf{T}$ are $\pm\mathbf{N}$, so $\mathbf{n} = \pm\mathbf{N}$. In the same way, each great circle of a sphere has its principal normal toward the centre, along $\mathbf{N}$.
+Each meridian of a [[surface-of-revolution|surface of revolution]], with a parameter proportional to arc length, is a geodesic. It lies in a plane $P$ through the axis, and the reflection in $P$ maps the surface to itself and fixes the meridian. So $\mathbf{N}$ and the principal normal both lie in $P$ and are orthogonal to $\mathbf{T}$, and $\mathbf{n} = \pm\mathbf{N}$. Each great circle of a sphere has its principal normal toward the centre, along $\mathbf{N}$.
 
 ::: proposition prop:geo-equations (The geodesic equations)
 Let $\mathbf{x}$ be a chart and $\boldsymbol{\gamma}(t) = \mathbf{x}(u(t), v(t))$. Then $\boldsymbol{\gamma}$ is a geodesic if and only if
@@ -46,7 +46,7 @@ with the symbols at $(u(t), v(t))$. In index notation, $(x^k)'' + \sum_{i, j} \G
 The velocity is $\boldsymbol{\gamma}' = u'\,\mathbf{x}_u + v'\,\mathbf{x}_v$. Put $a = u'$ and $b = v'$ in @eq:geo-covariant-chart.
 :::
 
-The system @eq:geo-equations is of order two and not linear. On an abstract surface it is the definition of a geodesic, and with it all of this chapter that uses only @eq:geo-equations holds for abstract surfaces too. If the metric is given in two charts with a change of parameters between them, @eq:geo-covariant-index transforms like a vector field, so the geodesics of the two charts correspond.
+The system @eq:geo-equations is of order two and not linear. On an abstract surface it is the definition of a geodesic, and with it all of this chapter that uses only @eq:geo-equations holds for abstract surfaces too.
 
 Only $E$, $F$, $G$ enter the equations, and @eq:geo-covariant-isometry gives the following at once.
 
@@ -74,7 +74,7 @@ Let $S$ be a regular or an abstract surface.
 ::: proof
 Let $\mathbf{x} \colon U \to S$ be a chart at $\mathbf{p}$. With $X = (u, v, u', v')$, the system @eq:geo-equations is $X' = \mathbf{f}(X)$, where $\mathbf{f} \colon U \times \mathbb{R}^2 \to \mathbb{R}^4$ is smooth. On a closed ball $B$ in $U \times \mathbb{R}^2$ the derivative of $\mathbf{f}$ is bounded, so $\mathbf{f}$ satisfies a Lipschitz condition on $B$ by the mean value inequality. The theorem of Picard and Lindelöf (@thm:scv-picard-lindelof) gives a unique solution on an interval about $0$ for each initial value inside $B$. Its proof gives an interval $[-h, h]$ that depends only on the bound of $\mathbf{f}$ on $B$, its Lipschitz constant, and the distance of the initial value from the boundary of $B$. The solution is a smooth function of $t$ and of the initial value. This proves part 1 and part 3, with the open set of initial values in a smaller ball.
 
-For part 2, let $\boldsymbol{\gamma}_1$ and $\boldsymbol{\gamma}_2$ be geodesics on the intervals $I_1$ and $I_2$ with the same initial data. Let $J$ be the set of $t \in I_1 \cap I_2$ with $\boldsymbol{\gamma}_1(t) = \boldsymbol{\gamma}_2(t)$ and $\boldsymbol{\gamma}_1'(t) = \boldsymbol{\gamma}_2'(t)$. It contains $0$, and it is closed in $I_1 \cap I_2$ because both curves are continuous with their velocities. It is open, since at $t_0 \in J$ both curves solve @eq:geo-equations in a chart at $\boldsymbol{\gamma}_1(t_0)$ with the same values at $t_0$, and the uniqueness part of @thm:scv-picard-lindelof applies. The interval $I_1 \cap I_2$ is connected, so $J = I_1 \cap I_2$. The union of the intervals of all such geodesics is $I_{\mathbf{w}}$, and the geodesics fit together on it.
+For part 2, let $\boldsymbol{\gamma}_1$ and $\boldsymbol{\gamma}_2$ be geodesics on the intervals $I_1$ and $I_2$ with the same initial data. Let $J$ be the set of $t \in I_1 \cap I_2$ with $\boldsymbol{\gamma}_1(t) = \boldsymbol{\gamma}_2(t)$ and $\boldsymbol{\gamma}_1'(t) = \boldsymbol{\gamma}_2'(t)$. It contains $0$ and is closed in $I_1 \cap I_2$. It is open by the uniqueness part of @thm:scv-picard-lindelof, applied in a chart at $\boldsymbol{\gamma}_1(t_0)$ for each $t_0 \in J$. The interval $I_1 \cap I_2$ is connected, so $J = I_1 \cap I_2$. The union of the intervals of all such geodesics is $I_{\mathbf{w}}$, and the geodesics fit together on it.
 
 For part 4, let $\boldsymbol{\beta}(t) = \boldsymbol{\gamma}_{\mathbf{w}}(\lambda t)$. In a chart its coordinates are $u(\lambda t)$ and $v(\lambda t)$, with the first derivatives $\lambda u'$, $\lambda v'$ and the second derivatives $\lambda^2 u''$, $\lambda^2 v''$. Each term of @eq:geo-equations gets the factor $\lambda^2$, so $\boldsymbol{\beta}$ is a geodesic. It has $\boldsymbol{\beta}(0) = \mathbf{p}$ and $\boldsymbol{\beta}'(0) = \lambda\mathbf{w}$, so it is $\boldsymbol{\gamma}_{\lambda\mathbf{w}}$ by part 2.
 :::
@@ -105,11 +105,7 @@ with constants $u_0$, $z_0$, $a$, $b$. For $a \ne 0 \ne b$ this is a helix, for 
 The map $\boldsymbol{\varphi}(u, z) = (\cos u, \sin u, z)$ from the plane to the cylinder has $E = G = 1$ and $F = 0$ in the coordinates $(u, z)$, so it is a local isometry by @thm:ffm-isometry-criterion. The plane geodesics are the lines $(u_0 + at, z_0 + bt)$, and by @prop:geo-isometry their images are geodesics. Each point of the cylinder is $\boldsymbol{\varphi}(u_0, z_0)$ for some $(u_0, z_0)$, and $d\boldsymbol{\varphi}$ maps $\mathbb{R}^2$ onto the tangent plane there. So for each initial point and velocity, one of the curves has these initial data, and by @thm:geo-existence it is the geodesic.
 :::
 
-The cylinder shows how unlike lines geodesics can be. Through two points of the cylinder that are not on one line of the cylinder, there are infinitely many geodesics. They are the images of the segments from $(u_0, z_0)$ to $(u_1 + 2\pi k, z_1)$ for $k \in \mathbb{Z}$, which wind round the cylinder $k$ times. @fig:geo-cylinder shows the three kinds.
-
-::: figure fig:geo-cylinder {fig=g3-geo-cylinder width=1.0}
-Left: three geodesics of the cylinder $x^2 + y^2 = 1$ through one point, a helix, a circle and a line. Right: the cylinder cut along a line and unrolled by $(\cos u, \sin u, z) \mapsto (u, z)$. The three curves become straight lines, and the helix leaves the right edge and returns at the left edge. The computer checked that the acceleration of the helix is along the normal of the cylinder, and that unrolling keeps its length, to $10^{-4}$.
-:::
+The cylinder shows how unlike lines geodesics can be. Through two points of the cylinder that are not on one line of the cylinder, there are infinitely many geodesics. They are the images of the segments from $(u_0, z_0)$ to $(u_1 + 2\pi k, z_1)$ for $k \in \mathbb{Z}$, which wind round the cylinder $k$ times.
 
 ::: check chk:geo-geodesics
 1. Is the curve $\boldsymbol{\gamma}(t) = (\cos t^2, \sin t^2, 0)$ on the unit sphere a geodesic? Is its track the track of a geodesic?
