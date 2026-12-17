@@ -1,0 +1,9 @@
+title: "Quỹ đạo tuần hoàn và định lý Poincaré-Bendixson"
+budget: 30
+concepts: [periodic-orbit, limit-cycle, van-der-pol-equation, omega-limit-set, alpha-limit-set, transversal-segment, trapping-region, lienard-equation, poincare-map]
+figures: [n4-pbt-opening, n4-pbt-polar, n4-pbt-omega, n4-pbt-transversal, n4-pbt-jordan, n4-pbt-proof, n4-pbt-trapping, n4-pbt-glycolysis, n4-pbt-poincare-map, n4-pbt-relaxation]
+sources: [poincare1881a, bendixson1901, jordan1887, veblen1905, vanderpol1926, lienard1928, selkov1968, lorenz1963, strogatz2018, hirsch2013, teschl2012, mathlib2026]
+source: content/N4-ordinary-differential-equations/12-poincare-bendixson/chapter.yaml
+source_hash: ""
+translator: agent
+reviewed_by: ""
