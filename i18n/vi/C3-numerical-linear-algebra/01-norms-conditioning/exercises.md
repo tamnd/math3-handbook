@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/exercises.md
-source_hash: "4447c827"
+source_hash: "ce647f99"
 translator: agent
 reviewed_by: ""
 ---
@@ -135,7 +135,7 @@ Bài tập này chỉ ra rằng $\operatorname{cond}(A, x)$ trong @eq:cond-compo
 :::
 
 ::: exercise exr:cond-trace-inequality {level=4 source=hornjohnson2013}
-Chứng minh bất đẳng thức vết von Neumann @eq:cond-trace-inequality. Một cách là đưa nó về các ma trận ngẫu nhiên kép: viết $A = U \Sigma_A V^*$ và $B = X \Sigma_B Y^*$, và chặn $|\operatorname{tr}(A^* B)|$ bởi $\sum_{i,j} |u_{ij}| \, |w_{ij}| \, \sigma_i(A) \sigma_j(B)$ với $U$ và $W$ unita. Sau đó dùng định lý Birkhoff về các ma trận ngẫu nhiên kép, như Horn và Johnson đã làm. Suy ra bất đẳng thức tam giác cho các chuẩn Schatten.
+Chứng minh bất đẳng thức vết von Neumann @eq:cond-trace-inequality. Một cách là đưa nó về các ma trận ngẫu nhiên kép: viết $A = U \Sigma_A V^*$ và $B = X \Sigma_B Y^*$, và chặn $|\operatorname{tr}(A^* B)|$ bởi $\sum_{i,j} |w_{ij}| \, |z_{ji}| \, \sigma_i(A) \sigma_j(B)$ với các ma trận unita $W = U^* X$ và $Z = Y^* V$. Sau đó dùng định lý Birkhoff về các ma trận ngẫu nhiên kép, như Horn và Johnson đã làm. Suy ra bất đẳng thức tam giác cho các chuẩn Schatten.
 :::
 
 ::: exercise exr:cond-turing {level=4 source=turing1948}

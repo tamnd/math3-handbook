@@ -131,7 +131,7 @@ This exercise shows that $\operatorname{cond}(A, x)$ in @eq:cond-componentwise i
 :::
 
 ::: exercise exr:cond-trace-inequality {level=4 source=hornjohnson2013}
-Prove von Neumann's trace inequality @eq:cond-trace-inequality. One route reduces it to doubly stochastic matrices: write $A = U \Sigma_A V^*$ and $B = X \Sigma_B Y^*$, and bound $|\operatorname{tr}(A^* B)|$ by $\sum_{i,j} |u_{ij}| \, |w_{ij}| \, \sigma_i(A) \sigma_j(B)$ for unitary $U$ and $W$. Then use Birkhoff's theorem on doubly stochastic matrices, as Horn and Johnson do. Deduce the triangle inequality for the Schatten norms.
+Prove von Neumann's trace inequality @eq:cond-trace-inequality. One route reduces it to doubly stochastic matrices: write $A = U \Sigma_A V^*$ and $B = X \Sigma_B Y^*$, and bound $|\operatorname{tr}(A^* B)|$ by $\sum_{i,j} |w_{ij}| \, |z_{ji}| \, \sigma_i(A) \sigma_j(B)$ with the unitary matrices $W = U^* X$ and $Z = Y^* V$. Then use Birkhoff's theorem on doubly stochastic matrices, as Horn and Johnson do. Deduce the triangle inequality for the Schatten norms.
 :::
 
 ::: exercise exr:cond-turing {level=4 source=turing1948}

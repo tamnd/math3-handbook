@@ -2,7 +2,7 @@
 of n points.
 
 For n = 2 to 20 the program computes kappa_inf(V) for n equally spaced points in [0, 1] and in [-1, 1] exactly with
-Fractions, and for the n Chebyshev points cos((2i + 1) pi / (2n)) in double precision with the Python copy of
+Fractions, and for the n Chebyshev zeros cos((2i + 1) pi / (2n)) in double precision with the Python copy of
 mat.Inverse (there kappa stays below 10^8, so the computed value has at least six correct digits). It checks that
 the three curves grow in the order Chebyshev < equal in [-1, 1] < equal in [0, 1] for n >= 5, and that the points
 in [0, 1] pass 1/u at n = 20. Between n = 10 and n = 20 the three grow by the factors 8.0, 3.1 and 2.5 a step on
@@ -36,7 +36,7 @@ assert abs(UNIT[NS.index(10)] / 4.818e7 - 1) < 1e-3 and abs(CHEB[NS.index(10)] /
 
 ALT = ("A plot of the condition number against n from 2 to 20, on a scale of powers of ten, for three sets of "
        "points. Equally spaced points in [0, 1] (series 1) grow fastest and pass 1/u at n = 20. Equally spaced "
-       "points in [-1, 1] (series 2) grow more slowly, and Chebyshev points (series 3) grow slowest.")
+       "points in [-1, 1] (series 2) grow more slowly, and Chebyshev zeros (series 3) grow slowest.")
 
 
 @figure("c3-cond-vandermonde", size=(WIDE, 2.4), aspect="auto", alt=ALT)
@@ -46,7 +46,7 @@ def vandermonde(c):
     c.label((0.3, -math.log10(U)), "1/u", pos="above right", size="footnotesize")
     for k, (vals, name, at, pos) in enumerate([(UNIT, "points in [0, 1]", 11, "left"),
                                                (SYM, "points in [-1, 1]", 14, "above left"),
-                                               (CHEB, "Chebyshev points", 16, "below right")]):
+                                               (CHEB, "Chebyshev zeros", 16, "below right")]):
         col = f"series{k + 1}"
         pts = [(n, math.log10(v)) for n, v in zip(NS, vals)]
         c.curve(pts, color=col, width=0.9)
