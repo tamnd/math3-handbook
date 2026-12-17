@@ -1,20 +1,20 @@
 ---
 title: Đĩa Poincaré và nửa mặt phẳng
 source: content/G2-classical-geometry/11-disc-half-plane/index.md
-source_hash: ""
+source_hash: "e62dc23e"
 translator: agent
 reviewed_by: ""
 ---
 
-Hyperboloid của Chương 10 chứa mặt phẳng hyperbolic, nhưng nó nằm trong một không gian ba chiều, và một hình vẽ của nó trên giấy làm méo các góc của nó. Hãy chiếu nó từ điểm $(0, 0, -1)$ xuống mặt phẳng $x_3 = 0$. Ảnh là đĩa đơn vị mở, và ở đó các góc được giữ đúng. Các đường thẳng trở thành các cung tròn gặp biên theo góc vuông, và các ô của @fig:pdh-opening đều bằng nhau.
+Hyperboloid của Chương 10 chứa mặt phẳng hyperbolic, nhưng nó nằm trong một không gian ba chiều, và một hình vẽ của nó trên giấy làm méo các góc của nó. Hãy chiếu nó từ điểm $(0, 0, -1)$ xuống mặt phẳng $x_3 = 0$. Ảnh là đĩa đơn vị mở, và ở đó các góc được giữ đúng. Các đường thẳng trở thành các cung tròn gặp biên theo góc vuông, và các viên lát của @fig:pdh-opening đều bằng nhau.
 
 ::: figure fig:pdh-opening {fig=g2-pdh-opening width=0.62}
-Lát đều $\{7, 3\}$ của đĩa Poincaré: các hình bảy cạnh bằng nhau, ba hình tại mỗi đỉnh, đi ra tới năm phép phản xạ tính từ ô trung tâm. Mỗi cạnh nằm trên một đường tròn gặp đường tròn đơn vị theo góc vuông. Các ô trông nhỏ hơn ở gần mép, nhưng mỗi ô có diện tích $\pi / 3$.
+Lát đều $\{7, 3\}$ của đĩa Poincaré: các hình bảy cạnh bằng nhau, ba hình tại mỗi đỉnh, đi ra tới năm phép phản xạ tính từ viên lát trung tâm. Mỗi cạnh nằm trên một đường tròn gặp đường tròn đơn vị theo góc vuông. Các viên lát trông nhỏ hơn ở gần mép, nhưng mỗi viên lát có diện tích $\pi / 3$.
 :::
 
 Trong đĩa, phép phản xạ qua một đường thẳng là một phép nghịch đảo qua một đường tròn. Vì vậy ta bắt đầu với phép nghịch đảo, một ánh xạ của mặt phẳng biến đường tròn thành đường tròn và giữ các góc. Các tích của các phép nghịch đảo là các ánh xạ $z \mapsto (az + b)/(cz + d)$ và các liên hợp của chúng, và các ánh xạ này đưa đĩa sang một mô hình thứ hai, nửa mặt phẳng trên. Ở đó các phép đẳng cự là các ma trận thực có định thức $1$.
 
-Với hai mô hình này ta có thể đo độ dài và diện tích. Ta chứng minh rằng một đoạn thẳng là đường cong ngắn nhất giữa hai đầu mút của nó và diện tích của một tam giác bằng độ hụt của nó, như Chương 10 đã báo trước. Sau đó ta gặp các đường cong không có họ hàng Euclid, các đường horocycle và các đường cách đều, và các lát đều $\{p, q\}$. Một chương trình Go vẽ lát của @fig:pdh-opening bằng các phép phản xạ và đếm các ô của nó.
+Với hai mô hình này ta có thể đo độ dài và diện tích. Ta chứng minh rằng một đoạn thẳng là đường cong ngắn nhất giữa hai đầu mút của nó và diện tích của một tam giác bằng độ hụt của nó, như Chương 10 đã báo trước. Sau đó ta gặp các đường cong không có họ hàng Euclid, các đường horocycle và các đường cách đều, và các lát đều $\{p, q\}$. Một chương trình Go vẽ phép lát của @fig:pdh-opening bằng các phép phản xạ và đếm các viên lát của nó.
 
 ## Mục tiêu
 
@@ -25,7 +25,7 @@ Sau chương này bạn có thể:
 - chuyển điểm, đường thẳng và khoảng cách giữa hyperboloid, đĩa Poincaré và nửa mặt phẳng;
 - tìm các phép đẳng cự của đĩa và của nửa mặt phẳng, và tính khoảng cách trong cả hai;
 - tính độ dài và diện tích, và chứng minh rằng diện tích của một tam giác bằng độ hụt của nó;
-- mô tả các đường horocycle, các đường cách đều và các lát đều $\{p, q\}$, và dựng một lát bằng máy tính.
+- mô tả các đường horocycle, các đường cách đều và các lát đều $\{p, q\}$, và dựng một phép lát bằng máy tính.
 
 ## Kiến thức cần có
 

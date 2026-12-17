@@ -1,7 +1,7 @@
 ---
 title: Nhóm nghịch đảo
 source: content/G2-classical-geometry/11-disc-half-plane/02-pdh-inversive-group.md
-source_hash: ""
+source_hash: "8e45c58f"
 translator: agent
 reviewed_by: ""
 ---

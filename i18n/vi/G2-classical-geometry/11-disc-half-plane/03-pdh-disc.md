@@ -1,7 +1,7 @@
 ---
 title: Đĩa Poincaré
 source: content/G2-classical-geometry/11-disc-half-plane/03-pdh-disc.md
-source_hash: ""
+source_hash: "f1e9bee2"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ $$C_n = (-n_3, \ n_1 + i n_2, \ -n_3), \qquad |B|^2 - AC = n_1^2 + n_2^2 - n_3^2
 Ở đây $A = C$, nên $C_n$ trực giao với đường tròn đơn vị theo @lem:pdh-power-of-point. Ngược lại, một đường tròn suy rộng trực giao với đường tròn đơn vị có một bộ ba $(A, B, A)$, ta có thể co giãn bộ ba sao cho $|B|^2 - A^2 = 1$, và khi đó $n = (\operatorname{Re} B, \operatorname{Im} B, -A)$ cho lại nó. Vậy các đường thẳng của $\mathbb{D}$ là các đường kính, ứng với $n_3 = 0$, và các cung tròn gặp đường tròn đơn vị theo góc vuông, như trong @fig:pdh-disc-lines.
 
 ::: figure fig:pdh-disc-lines {fig=g2-pdh-disc-lines width=0.5}
-Các đường thẳng của $\mathbb{D}$. Qua điểm $P$ có hai đường thẳng song song giới hạn với đường thẳng $\ell$ (tô màu), chúng có chung một đầu mút với $\ell$, và nhiều đường thẳng hoàn toàn không gặp $\ell$.
+Các đường thẳng của $\mathbb{D}$. Qua điểm $P$ có hai đường thẳng song song giới hạn với đường thẳng $\ell$ (màu nhấn), chúng có chung một đầu mút với nó, và nhiều đường thẳng hoàn toàn không gặp $\ell$.
 :::
 
 ## Phép phản xạ và phép đẳng cự

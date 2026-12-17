@@ -1,7 +1,7 @@
 ---
 title: Phép nghịch đảo qua đường tròn
 source: content/G2-classical-geometry/11-disc-half-plane/01-pdh-inversion.md
-source_hash: ""
+source_hash: "d80f5018"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Phép nghịch đảo qua đường tròn đơn vị. Điểm $P$ và ảnh $P'$
 Đường thẳng $\operatorname{Re} z = 1/2$ là $z + \overline{z} - 1 = 0$, tức là bộ ba $(0, 1, -1)$. Phép nghịch đảo qua đường tròn đơn vị cho $(-1, 1, 0)$, tức là $-|z|^2 + z + \overline{z} = 0$, hay $|z - 1|^2 = 1$. Các điểm $1/2$ và $1/2 \pm i/2$ của đường thẳng biến thành $2$ và $1 \pm i$, các điểm này nằm trên đường tròn đó.
 :::
 
-Phép phản xạ qua một đường thẳng có một công thức cùng dạng. Với đường thẳng $\overline{B} z + B \overline{z} + C = 0$, phép phản xạ dời $z$ dọc theo pháp vectơ $B$ một đoạn bằng hai lần khoảng cách từ $z$ tới đường thẳng, và một phép tính ngắn cho $z \mapsto -(B \overline{z} + C) / \overline{B}$. Với một đường tròn, @prop:pdh-inversion-complex với bộ ba $(1, -a, |a|^2 - r^2)$ cho $-(B \overline{z} + C)/(\overline{z} + \overline{B})$. Cả hai là trường hợp riêng của một công thức: ánh xạ
+Phép phản xạ qua một đường thẳng có một công thức cùng dạng. Với đường thẳng $\overline{B} z + B \overline{z} + C = 0$, phép phản xạ dời $z$ dọc theo pháp vectơ $B$ một đoạn bằng hai lần khoảng cách từ nó tới đường thẳng, và một phép tính ngắn cho $z \mapsto -(B \overline{z} + C) / \overline{B}$. Với một đường tròn, @prop:pdh-inversion-complex với bộ ba $(1, -a, |a|^2 - r^2)$ cho $-(B \overline{z} + C)/(\overline{z} + \overline{B})$. Cả hai là trường hợp riêng của một công thức: ánh xạ
 $$z \mapsto -\frac{B \overline{z} + C}{A \overline{z} + \overline{B}}$$
 là phép nghịch đảo qua bộ ba $(A, B, C)$ khi $A \ne 0$, và là phép phản xạ qua nó khi $A = 0$. Từ nay ta gọi phép phản xạ qua một đường thẳng là phép nghịch đảo qua đường thẳng đó.
 
