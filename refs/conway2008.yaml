@@ -1,0 +1,9 @@
+key: conway2008
+type: book
+authors: [John H. Conway, Heidi Burgiel, Chaim Goodman-Strauss]
+title: The Symmetries of Things
+publisher: A K Peters
+year: 2008
+isbn: 978-1-56881-220-5
+open: false
+note: Counts the plane groups with the orbifold signature and the magic theorem. Part I needs no group theory; it uses pictures and the cost of each symbol.

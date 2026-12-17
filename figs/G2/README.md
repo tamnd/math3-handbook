@@ -21,6 +21,14 @@ Written by `mhb figs --index --volume G2`; do not edit. Each picture is drawn fr
 | <img src="g2-hax-saccheri.svg" width="220" alt="g2-hax-saccheri"><br>g2-hax-saccheri | [g2-hax-saccheri.py `saccheri`](g2-hax-saccheri.py#L79) | fig:hax-saccheri | [G2-classical-geometry/01-hilbert-axioms/05-hax-neutral.md:54](../../content/G2-classical-geometry/01-hilbert-axioms/05-hax-neutral.md#L54) |
 | <img src="g2-hax-sas.svg" width="220" alt="g2-hax-sas"><br>g2-hax-sas | [g2-hax-sas.py `sas`](g2-hax-sas.py#L33) | fig:hax-sas | [G2-classical-geometry/01-hilbert-axioms/04-hax-congruence.md:20](../../content/G2-classical-geometry/01-hilbert-axioms/04-hax-congruence.md#L20) |
 | <img src="g2-hax-taxicab.svg" width="220" alt="g2-hax-taxicab"><br>g2-hax-taxicab | [g2-hax-taxicab.py `taxicab`](g2-hax-taxicab.py#L28) | fig:hax-taxicab | [G2-classical-geometry/01-hilbert-axioms/06-hax-cartesian.md:55](../../content/G2-classical-geometry/01-hilbert-axioms/06-hax-cartesian.md#L55) |
+| <img src="g2-pmap-brianchon.svg" width="220" alt="g2-pmap-brianchon"><br>g2-pmap-brianchon | [g2-pmap-brianchon.py `brianchon`](g2-pmap-brianchon.py#L33) | fig:pmap-brianchon | [G2-classical-geometry/09-projective-maps/06-pmap-pascal.md:67](../../content/G2-classical-geometry/09-projective-maps/06-pmap-pascal.md#L67) |
+| <img src="g2-pmap-cross-ratio.svg" width="220" alt="g2-pmap-cross-ratio"><br>g2-pmap-cross-ratio | [g2-pmap-cross-ratio.py `cross`](g2-pmap-cross-ratio.py#L40) | fig:pmap-cross-ratio | [G2-classical-geometry/09-projective-maps/04-pmap-perspectivities.md:23](../../content/G2-classical-geometry/09-projective-maps/04-pmap-perspectivities.md#L23) |
+| <img src="g2-pmap-harmonic.svg" width="220" alt="g2-pmap-harmonic"><br>g2-pmap-harmonic | [g2-pmap-harmonic.py `harmonic`](g2-pmap-harmonic.py#L42) | fig:pmap-harmonic | [G2-classical-geometry/09-projective-maps/03-pmap-cross-ratio.md:87](../../content/G2-classical-geometry/09-projective-maps/03-pmap-cross-ratio.md#L87) |
+| <img src="g2-pmap-opening.svg" width="220" alt="g2-pmap-opening"><br>g2-pmap-opening | [g2-pmap-opening.py `opening`](g2-pmap-opening.py#L49) | fig:pmap-opening | [G2-classical-geometry/09-projective-maps/index.md:7](../../content/G2-classical-geometry/09-projective-maps/index.md#L7) |
+| <img src="g2-pmap-pascal.svg" width="220" alt="g2-pmap-pascal"><br>g2-pmap-pascal | [g2-pmap-pascal.py `pascal`](g2-pmap-pascal.py#L43) | fig:pmap-pascal | [G2-classical-geometry/09-projective-maps/06-pmap-pascal.md:51](../../content/G2-classical-geometry/09-projective-maps/06-pmap-pascal.md#L51) |
+| <img src="g2-pmap-perspectivity.svg" width="220" alt="g2-pmap-perspectivity"><br>g2-pmap-perspectivity | [g2-pmap-perspectivity.py `persp`](g2-pmap-perspectivity.py#L42) | fig:pmap-perspectivity | [G2-classical-geometry/09-projective-maps/04-pmap-perspectivities.md:57](../../content/G2-classical-geometry/09-projective-maps/04-pmap-perspectivities.md#L57) |
+| <img src="g2-pmap-polar.svg" width="220" alt="g2-pmap-polar"><br>g2-pmap-polar | [g2-pmap-polar.py `polar`](g2-pmap-polar.py#L25) | fig:pmap-polar | [G2-classical-geometry/09-projective-maps/06-pmap-pascal.md:31](../../content/G2-classical-geometry/09-projective-maps/06-pmap-pascal.md#L31) |
+| <img src="g2-pmap-steiner.svg" width="220" alt="g2-pmap-steiner"><br>g2-pmap-steiner | [g2-pmap-steiner.py `steiner`](g2-pmap-steiner.py#L33) | fig:pmap-steiner | [G2-classical-geometry/09-projective-maps/05-pmap-conics.md:57](../../content/G2-classical-geometry/09-projective-maps/05-pmap-conics.md#L57) |
 | <img src="g2-rpp-desargues.svg" width="220" alt="g2-rpp-desargues"><br>g2-rpp-desargues | [g2-rpp-desargues.py `desargues`](g2-rpp-desargues.py#L39) | fig:rpp-desargues | [G2-classical-geometry/08-projective-plane/05-rpp-desargues-pappus.md:29](../../content/G2-classical-geometry/08-projective-plane/05-rpp-desargues-pappus.md#L29) |
 | <img src="g2-rpp-disc-model.svg" width="220" alt="g2-rpp-disc-model"><br>g2-rpp-disc-model | [g2-rpp-disc-model.py `disc`](g2-rpp-disc-model.py#L44) | fig:rpp-disc-model | [G2-classical-geometry/08-projective-plane/06-rpp-topology.md:13](../../content/G2-classical-geometry/08-projective-plane/06-rpp-topology.md#L13) |
 | <img src="g2-rpp-fano.svg" width="220" alt="g2-rpp-fano"><br>g2-rpp-fano | [g2-rpp-fano.py `fano`](g2-rpp-fano.py#L32) | fig:rpp-fano | [G2-classical-geometry/08-projective-plane/03-rpp-axioms.md:57](../../content/G2-classical-geometry/08-projective-plane/03-rpp-axioms.md#L57) |
@@ -37,7 +45,22 @@ Written by `mhb figs --index --volume G2`; do not edit. Each picture is drawn fr
 | <img src="g2-sph-polar.svg" width="220" alt="g2-sph-polar"><br>g2-sph-polar | [g2-sph-polar.py `polar`](g2-sph-polar.py#L32) | fig:sph-polar | [G2-classical-geometry/07-spherical-geometry/03-sph-trigonometry.md:43](../../content/G2-classical-geometry/07-spherical-geometry/03-sph-trigonometry.md#L43) |
 | <img src="g2-sph-reflections.svg" width="220" alt="g2-sph-reflections"><br>g2-sph-reflections | [g2-sph-reflections.py `reflections`](g2-sph-reflections.py#L73) | fig:sph-reflections | [G2-classical-geometry/07-spherical-geometry/02-sph-isometries.md:67](../../content/G2-classical-geometry/07-spherical-geometry/02-sph-isometries.md#L67) |
 | <img src="g2-sph-stereographic.svg" width="220" alt="g2-sph-stereographic"><br>g2-sph-stereographic | [g2-sph-stereographic.py `stereographic`](g2-sph-stereographic.py#L54) | fig:sph-stereographic | [G2-classical-geometry/07-spherical-geometry/05-sph-stereographic.md:16](../../content/G2-classical-geometry/07-spherical-geometry/05-sph-stereographic.md#L16) |
+| <img src="g2-wpg-crystallographic.svg" width="220" alt="g2-wpg-crystallographic"><br>g2-wpg-crystallographic | [g2-wpg-crystallographic.py `crystallographic`](g2-wpg-crystallographic.py#L28) |  |  |
+| <img src="g2-wpg-domains.svg" width="220" alt="g2-wpg-domains"><br>g2-wpg-domains | [g2-wpg-domains.py `domains`](g2-wpg-domains.py#L53) |  |  |
+| <img src="g2-wpg-friezes.svg" width="220" alt="g2-wpg-friezes"><br>g2-wpg-friezes | [g2-wpg-friezes.py `friezes`](g2-wpg-friezes.py#L38) |  |  |
+| <img src="g2-wpg-lattices.svg" width="220" alt="g2-wpg-lattices"><br>g2-wpg-lattices | [g2-wpg-lattices.py `lattices`](g2-wpg-lattices.py#L58) |  |  |
+| <img src="g2-wpg-opening.svg" width="220" alt="g2-wpg-opening"><br>g2-wpg-opening | [g2-wpg-opening.py `opening`](g2-wpg-opening.py#L34) |  |  |
+| <img src="g2-wpg-point-groups.svg" width="220" alt="g2-wpg-point-groups"><br>g2-wpg-point-groups | [g2-wpg-point-groups.py `point_groups`](g2-wpg-point-groups.py#L45) |  |  |
+| <img src="g2-wpg-seventeen-a.svg" width="220" alt="g2-wpg-seventeen-a"><br>g2-wpg-seventeen-a | [g2-wpg-seventeen-a.py `seventeen_a`](g2-wpg-seventeen-a.py#L33) |  |  |
+| <img src="g2-wpg-seventeen-b.svg" width="220" alt="g2-wpg-seventeen-b"><br>g2-wpg-seventeen-b | [g2-wpg-seventeen-b.py `seventeen_b`](g2-wpg-seventeen-b.py#L38) |  |  |
 
 ## Figures no text uses
 
-None.
+- g2-wpg-crystallographic
+- g2-wpg-domains
+- g2-wpg-friezes
+- g2-wpg-lattices
+- g2-wpg-opening
+- g2-wpg-point-groups
+- g2-wpg-seventeen-a
+- g2-wpg-seventeen-b

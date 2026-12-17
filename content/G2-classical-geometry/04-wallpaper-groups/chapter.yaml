@@ -1,0 +1,5 @@
+title: Frieze groups and the seventeen wallpaper groups
+budget: 28
+concepts: [discrete-isometry-group, translation-subgroup, point-group, frieze-group, plane-lattice, crystallographic-restriction, lattice-type, wallpaper-group, symmorphic-group, fundamental-domain, orbifold-signature]
+figures: [g2-wpg-opening, g2-wpg-friezes, g2-wpg-lattices, g2-wpg-crystallographic, g2-wpg-point-groups, g2-wpg-seventeen-a, g2-wpg-seventeen-b, g2-wpg-domains]
+sources: [fedorov1891, polya1924, schattschneider1978, conway2008, armstrong1988, stillwell2005, gauss1801, mathlib2026]

@@ -1522,3 +1522,103 @@
     vi: []
   home: G2/09-projective-maps/06-pmap-pascal
   prerequisites: [projective-conic]
+# G2 Classical Geometry, Chapter 4: Frieze groups and the seventeen wallpaper groups.
+- id: discrete-isometry-group
+  term:
+    en: discrete group of isometries
+    vi: nhóm phép dời hình rời rạc
+  forms:
+    en: [discrete groups of isometries]
+    vi: []
+  home: G2/04-wallpaper-groups/01-wpg-discrete
+  prerequisites: [rigid-motion, group]
+- id: translation-subgroup
+  term:
+    en: translation subgroup
+    vi: nhóm con tịnh tiến
+  forms:
+    en: [translation subgroups, translation lattice]
+    vi: []
+  home: G2/04-wallpaper-groups/01-wpg-discrete
+  prerequisites: [discrete-isometry-group, translation, normal-subgroup]
+- id: point-group
+  term:
+    en: point group
+    vi: nhóm điểm
+  forms:
+    en: [point groups]
+    vi: []
+  home: G2/04-wallpaper-groups/01-wpg-discrete
+  prerequisites: [discrete-isometry-group, orthogonal-matrix]
+- id: frieze-group
+  term:
+    en: frieze group
+    vi: nhóm diềm
+  forms:
+    en: [frieze groups]
+    vi: []
+  home: G2/04-wallpaper-groups/02-wpg-frieze
+  prerequisites: [discrete-isometry-group, translation-subgroup, point-group]
+- id: plane-lattice
+  term:
+    en: plane lattice
+    vi: lưới phẳng
+  forms:
+    en: [plane lattices]
+    vi: []
+  home: G2/04-wallpaper-groups/03-wpg-lattices
+  prerequisites: [free-abelian-group]
+- id: crystallographic-restriction
+  term:
+    en: crystallographic restriction
+    vi: giới hạn tinh thể học
+  forms:
+    en: []
+    vi: []
+  home: G2/04-wallpaper-groups/03-wpg-lattices
+  prerequisites: [plane-lattice, trace]
+- id: lattice-type
+  term:
+    en: lattice type
+    vi: kiểu lưới
+  forms:
+    en: [lattice types]
+    vi: []
+  home: G2/04-wallpaper-groups/03-wpg-lattices
+  prerequisites: [plane-lattice, dihedral-group]
+- id: wallpaper-group
+  term:
+    en: wallpaper group
+    vi: nhóm hình nền
+  forms:
+    en: [wallpaper groups]
+    vi: []
+  home: G2/04-wallpaper-groups/04-wpg-wallpaper
+  prerequisites: [discrete-isometry-group, plane-lattice, point-group]
+- id: symmorphic-group
+  term:
+    en: symmorphic group
+    vi: nhóm symmorphic
+  forms:
+    en: [symmorphic groups, symmorphic]
+    vi: []
+  home: G2/04-wallpaper-groups/04-wpg-wallpaper
+  prerequisites: [wallpaper-group, semidirect-product]
+- id: fundamental-domain
+  term:
+    en: fundamental domain
+    vi: miền cơ bản
+  forms:
+    en: [fundamental domains]
+    vi: []
+  home: G2/04-wallpaper-groups/06-wpg-recognize
+  prerequisites: [wallpaper-group]
+- id: orbifold-signature
+  term:
+    en: orbifold signature
+    vi: ký hiệu orbifold
+  forms:
+    en: [orbifold signatures]
+    vi: []
+  home: G2/04-wallpaper-groups/06-wpg-recognize
+  prerequisites: [wallpaper-group, fundamental-domain]
