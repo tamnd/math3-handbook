@@ -3,7 +3,7 @@ computed with alg:pbt-poincare-map (pbtkit.ret, rk4 with h = 0.004 and the secan
 
 The program evaluates P at 60 points of (0, 4], checks that P does not decrease (beyond s = 2.5 it is flat, at
 2.00875 to five places), that P(s) > s below the fixed point and P(s) < s above it, that the fixed point is s* = 2.0086 to four places, and that the central difference of P at s*
-gives log P'(s*) = -7.058 to 0.02, the value the Go test checks. The steps of panel (a) are the iterates from 0.2.
+gives log P'(s*) = -7.059 to 0.02, the value the Go test checks. The steps of panel (a) are the iterates from 0.2.
 """
 
 import math
@@ -24,7 +24,7 @@ assert np.all(np.diff(PS) > -1e-9)
 assert np.all((PS > SS)[SS < S - 0.01]) and np.all((PS < SS)[SS > S + 0.01])
 D = 0.01
 SLOPE = (ret(F, (0, 0), (1, 0), S + D, H)[0] - ret(F, (0, 0), (1, 0), S - D, H)[0]) / (2 * D)
-assert abs(math.log(SLOPE) + 7.058) < 0.02, math.log(SLOPE)
+assert abs(math.log(SLOPE) + 7.059) < 0.02, math.log(SLOPE)
 Q, ORB = crossings(F, (0, 0), (1, 0), 0.2, H, 3)
 STEPS = [(Q[0], 0.0)]
 for x, y in zip(Q, Q[1:]):

@@ -5245,19 +5245,19 @@
   mathlib: none
 - id: omega-limit-set
   term:
-    en: omega-limit set
+    en: $\omega$-limit set
     vi: tập giới hạn omega
   forms:
-    en: [omega-limit sets, ω-limit set, ω-limit sets]
+    en: [$\omega$-limit sets, omega-limit set, omega-limit sets]
   home: N4/12-poincare-bendixson/02-pbt-limit-sets
   prerequisites: [ode-flow, invariant-set]
   mathlib: omegaLimit
 - id: alpha-limit-set
   term:
-    en: alpha-limit set
+    en: $\alpha$-limit set
     vi: tập giới hạn alpha
   forms:
-    en: [alpha-limit sets, α-limit set, α-limit sets]
+    en: [$\alpha$-limit sets, alpha-limit set, alpha-limit sets]
   home: N4/12-poincare-bendixson/02-pbt-limit-sets
   prerequisites: [omega-limit-set]
   mathlib: none

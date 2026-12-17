@@ -8,9 +8,9 @@ The Poincaré-Bendixson theorem says that the bounded solutions of a planar syst
 
 The torus $\mathbb{T}^2 = \mathbb{R}^2 / \mathbb{Z}^2$ is the square $[0, 1]^2$ with opposite sides glued. A field on $\mathbb{R}^2$ that is periodic of period $1$ in both variables defines a flow on it. Take the constant field
 $$ \theta_1' = 1 , \qquad \theta_2' = a , $$
-with the solutions $(\theta_1 + t, \theta_2 + a t)$ taken modulo $1$. It has no equilibria. If $a = p/q$ is rational, every orbit is periodic with the period $q$. If $a$ is irrational, no orbit is periodic, and each orbit is dense in the torus: its points at the times $t = 0, 1, 2, \dots$ lie on the circle $\theta_1 = \theta_1(0)$ at the heights $\theta_2(0) + k a$ modulo $1$, and by @exr:pbt-torus these heights are dense in $[0, 1]$. So $\omega(\boldsymbol{\xi})$ is the whole torus for every $\boldsymbol{\xi}$: a compact invariant set without equilibria that is not a periodic orbit.
+with the solutions $(\theta_1 + t, \theta_2 + a t)$ taken modulo $1$. It has no equilibria. If $a = p/q$ is rational, every orbit is periodic with the period $q$. If $a$ is irrational, no orbit is periodic, and each orbit is dense in the torus. Its points at the times $t = 0, 1, 2, \dots$ lie on the circle $\theta_1 = \theta_1(0)$ at the heights $\theta_2(0) + k a$ modulo $1$. By @exr:pbt-torus these heights are dense in $[0, 1]$. So $\omega(\boldsymbol{\xi})$ is the whole torus for every $\boldsymbol{\xi}$. It is a compact invariant set without equilibria that is not a periodic orbit.
 
-The proof of @thm:pbt-monotone breaks here. The circle $\theta_1 = 0$ is a transversal that every orbit crosses once per unit of time, and a closed curve made of an arc of an orbit and a piece of this circle does not separate the torus. So the orbit can come back to the circle on either side of its earlier crossings, and the crossing points do not have to be monotone.
+The proof of @thm:pbt-monotone breaks here. The circle $\theta_1 = 0$ is a transversal that every orbit crosses once per unit of time. But a closed curve made of an arc of an orbit and a piece of this circle does not separate the torus. So the orbit can come back to the circle on either side of its earlier crossings, and the crossing points do not have to be monotone.
 
 ## Three dimensions
 
@@ -22,7 +22,7 @@ The theorem thus marks the line between the plane, where the bounded solutions o
 
 This is the last chapter of N4. The volumes that continue its themes are these.
 
-- N10 Dynamical Systems (after N4 and G1) studies flows and maps as objects: structural stability, bifurcations, the Poincaré map in higher dimensions, the horseshoe, the Lorenz attractor and the dynamics on the circle and the torus.
+- N10 Dynamical Systems (after N4 and G1) studies flows and maps as objects. Its topics include structural stability, bifurcations, the Poincaré map in higher dimensions, the horseshoe, the Lorenz attractor and flows on the torus.
 - N9 Partial Differential Equations (after N4 and N8) separates the classical equations into the Sturm-Liouville problems of Chapter 8, and uses the existence theory of Chapter 3 for the characteristics of first-order equations.
 - N23 Special Functions (after N4 and N8) develops the functions of Bessel, Legendre, Hermite and Airy from the series solutions of Chapter 6, with their asymptotic forms.
 - C8 Classical Mechanics (after N4 and G4) writes the equations of motion as Hamiltonian systems, with the conservation laws of Chapter 11 and the stability theory of Chapter 10.

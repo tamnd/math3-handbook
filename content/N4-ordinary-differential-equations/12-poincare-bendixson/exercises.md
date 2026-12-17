@@ -108,7 +108,7 @@ Let $\mathbf{f}$ be of class $C^2$ on $\mathbb{R}^2$, and let $K = \{ a \le r \l
 :::
 
 ::: exercise exr:pbt-saddle-square {level=3}
-Consider @eq:pbt-saddle-cycle on the square $Q = [0, \pi]^2$ with $0 < \varepsilon < 2$.
+Consider @eq:pbt-saddle-cycle on the square $Q = [0, \pi]^2$ with $\varepsilon > 0$.
 
 1. Show that $Q$ is a trapping region.
 2. Show that the center $\mathbf{c} = (\pi/2, \pi/2)$ is a repelling focus and that the four corners are saddles.
