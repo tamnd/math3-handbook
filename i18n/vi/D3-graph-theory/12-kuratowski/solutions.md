@@ -58,7 +58,7 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:kur-cube-dual
-Sáu mặt của khối lập phương cho sáu đỉnh, và hai đỉnh kề nhau khi các mặt có chung một cạnh, tức là trừ khi chúng đối diện nhau. Đây là khối tám mặt, với 6 đỉnh, 12 cạnh và 8 mặt, như @prop:kur-dual-faces nói. Tương tự, đồ thị đối ngẫu của khối tám mặt là khối lập phương, với 8 đỉnh, 12 cạnh và 6 mặt.
+Sáu mặt của khối lập phương cho sáu đỉnh, và hai đỉnh kề nhau khi các mặt có chung một cạnh, tức là trừ khi chúng đối diện nhau. Đây là khối bát diện, với 6 đỉnh, 12 cạnh và 8 mặt, như @prop:kur-dual-faces nói. Tương tự, đồ thị đối ngẫu của khối bát diện là khối lập phương, với 8 đỉnh, 12 cạnh và 6 mặt.
 :::
 
 ::: solution exr:kur-dual-dual
@@ -78,7 +78,7 @@ Với chứng minh thứ hai, đánh số chu trình ngoài là $0, \dots, 4$ v�
 :::
 
 ::: solution exr:kur-k44-matching
-Cho các phần là $\{a_1, \dots, a_4\}$ và $\{b_1, \dots, b_4\}$, và xóa các cạnh $a_i b_i$. Viết khối lập phương $Q_3$ bằng các từ 3 bit: mỗi từ có trọng số chẵn kề với ba từ có trọng số lẻ khác từ bù của nó. Vậy $K_{4,4}$ bỏ một cặp ghép hoàn hảo là $Q_3$, đồ thị này phẳng. $K_6$ bỏ một cặp ghép hoàn hảo là khối tám mặt, đồ thị này cũng phẳng.
+Cho các phần là $\{a_1, \dots, a_4\}$ và $\{b_1, \dots, b_4\}$, và xóa các cạnh $a_i b_i$. Viết khối lập phương $Q_3$ bằng các từ 3 bit: mỗi từ có trọng số chẵn kề với ba từ có trọng số lẻ khác từ bù của nó. Vậy $K_{4,4}$ bỏ một cặp ghép hoàn hảo là $Q_3$, đồ thị này phẳng. $K_6$ bỏ một cặp ghép hoàn hảo là khối bát diện, đồ thị này cũng phẳng.
 :::
 
 ::: solution exr:kur-cubic-minor
@@ -92,7 +92,7 @@ Một minor tô pô là một minor, theo nhận xét sau @def:kur-minor. Ngư�
 :::
 
 ::: solution exr:kur-program-planarity
-$K_{3,3}$ với một cạnh bên trong một phần không phẳng, và chương trình trả về chính $K_{3,3}$. $K_6$ bỏ một cặp ghép hoàn hảo là khối tám mặt, đồ thị này phẳng. $Q_4$ không phẳng: nó là đồ thị hai phía với 16 đỉnh và 32 cạnh, nhiều hơn $2 \cdot 16 - 4 = 28$. Chương trình tìm ra một phép chia nhỏ của $K_{3,3}$. Đồ thị Petersen bỏ một đỉnh tự nó là một phép chia nhỏ của $K_{3,3}$, như trong @exr:kur-petersen-two-ways. Hàm `TestExercises` kiểm tra cả bốn câu trả lời.
+$K_{3,3}$ với một cạnh bên trong một phần không phẳng, và chương trình trả về chính $K_{3,3}$. $K_6$ bỏ một cặp ghép hoàn hảo là khối bát diện, đồ thị này phẳng. $Q_4$ không phẳng: nó là đồ thị hai phía với 16 đỉnh và 32 cạnh, nhiều hơn $2 \cdot 16 - 4 = 28$. Chương trình tìm ra một phép chia nhỏ của $K_{3,3}$. Đồ thị Petersen bỏ một đỉnh tự nó là một phép chia nhỏ của $K_{3,3}$, như trong @exr:kur-petersen-two-ways. Hàm `TestExercises` kiểm tra cả bốn câu trả lời.
 :::
 
 ::: solution exr:kur-tutte-prism

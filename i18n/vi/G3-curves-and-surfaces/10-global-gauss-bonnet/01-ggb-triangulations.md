@@ -46,7 +46,7 @@ Cho $R$ là một miền chính quy của $S$, cho $\{W_j\}$ là một họ các
 
 Mặt cầu. Cho $\Delta$ là một tứ diện đều có tâm tại gốc tọa độ, và chiếu mặt của nó từ gốc tọa độ lên mặt cầu đơn vị $S^2$, bởi $\mathbf{p} \mapsto \mathbf{p}/\lVert \mathbf{p} \rVert$. Một cạnh của $\Delta$ nằm trong một mặt phẳng qua gốc tọa độ, nên nó được chiếu thành một cung của một đường tròn lớn. Bốn mặt được chiếu thành bốn tam giác, mỗi tam giác có diện tích $\pi$, một phần tư mặt cầu. Mỗi tam giác nằm trong một nửa mặt cầu mở, nửa có tâm là ảnh của tâm mặt tương ứng, và phép chiếu từ gốc tọa độ lên mặt phẳng tiếp xúc tại tâm đó là một bản đồ chứa tam giác. Hai tam giác gặp nhau theo một cạnh, nên bốn tam giác tạo thành một phép tam giác phân của $S^2$ với
 $$ V = 4 , \qquad E = 6 , \qquad F = 4 . $$
-Cùng phép chiếu đó dùng được cho mọi khối đa diện lồi có các mặt tam giác, và cho mọi khối đa diện lồi sau khi cắt các mặt của nó thành tam giác. Khối tám mặt cho một phép tam giác phân của $S^2$ với $6$, $12$ và $8$, và khối hai mươi mặt cho một phép với $12$, $30$ và $20$.
+Cùng phép chiếu đó dùng được cho mọi khối đa diện lồi có các mặt tam giác, và cho mọi khối đa diện lồi sau khi cắt các mặt của nó thành tam giác. Khối bát diện cho một phép tam giác phân của $S^2$ với $6$, $12$ và $8$, và khối hai mươi mặt cho một phép với $12$, $30$ và $20$.
 
 Mặt xuyến. Cho $\mathbf{x}(u, v) = \big( (a + r\cos v)\cos u, \ (a + r\cos v)\sin u, \ r\sin v \big)$ là mặt xuyến tròn xoay với $0 < r < a$. Ánh xạ $\mathbf{x}$ tuần hoàn chu kỳ $2\pi$ theo $u$ và theo $v$. Cắt hình vuông $[0, 2\pi]^2$ thành $m \times n$ hình chữ nhật nhỏ, với $m, n \ge 3$, và cắt mỗi hình chữ nhật thành hai tam giác bằng một đường chéo. Các ảnh tạo thành một phép tam giác phân của mặt xuyến, cho thấy trong @fig:ggb-triangulation. Mỗi điểm lưới của hình vuông cho một đỉnh, nhưng các điểm trên cạnh phải chính là các điểm trên cạnh trái, và các điểm trên cạnh trên chính là các điểm trên cạnh dưới. Vậy
 $$ V = mn , \qquad E = 3mn , \qquad F = 2mn , $$
@@ -66,6 +66,6 @@ Mặt xuyến bảy đỉnh. $14$ tam giác nằm trên một dải của lướ
 
 ::: check chk:ggb-triangulations
 1. Đĩa đóng $x^2 + y^2 \le 1$ trong mặt phẳng $z = 0$ có phải là một miền chính quy không? Hình vuông đóng $[0, 1]^2$ thì sao?
-2. Khối tám mặt với các đỉnh $\pm\mathbf{e}_1$, $\pm\mathbf{e}_2$, $\pm\mathbf{e}_3$ được chiếu lên $S^2$. Mô tả tám tam giác.
+2. Khối bát diện với các đỉnh $\pm\mathbf{e}_1$, $\pm\mathbf{e}_2$, $\pm\mathbf{e}_3$ được chiếu lên $S^2$. Mô tả tám tam giác.
 3. Vì sao lưới trên mặt xuyến với $m = n = 2$ không thỏa mãn điều kiện 2?
 :::

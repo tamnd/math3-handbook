@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:vcol-degeneracy-small {level=1}
-Tìm độ suy biến, số tô màu và sắc số của khối tám mặt $K_{2,2,2}$, của lưới $3 \times 3$ và của $K_{3,5}$.
+Tìm độ suy biến, số tô màu và sắc số của khối bát diện $K_{2,2,2}$, của lưới $3 \times 3$ và của $K_{3,5}$.
 :::
 
 ::: exercise exr:vcol-mycielski-path {level=1}

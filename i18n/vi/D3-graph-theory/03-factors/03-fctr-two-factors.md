@@ -22,10 +22,10 @@ Dựng một đồ thị hai phía $H$ với hai bản sao $v^+$ và $v^-$ của
 Với mỗi đỉnh $u$, cặp ghép $N$ chứa một cạnh $u^+ v^-$ và một cạnh $w^+ u^-$. Chúng đến từ một cung $u v$ ra khỏi $u$ và một cung $w u$ đi vào $u$. Đây là hai cạnh khác nhau của $G$: nếu chúng là cùng một cạnh, thì $v = w$, và cạnh $uv$ sẽ mang hai cung, mỗi cung một chiều. Vậy các cạnh của $G$ đến từ $N$ cho mỗi đỉnh bậc đúng bằng 2. Chúng tạo thành một 2-nhân tử.
 :::
 
-@fig:fctr-euler-split theo dõi chứng minh trên khối tám mặt, và @fig:fctr-two-factor cho thấy kết quả.
+@fig:fctr-euler-split theo dõi chứng minh trên khối bát diện, và @fig:fctr-two-factor cho thấy kết quả.
 
 ::: figure fig:fctr-euler-split {fig=d3-fctr-euler-split width=0.8}
-Trái: khối tám mặt, một đồ thị 4-chính quy, với chu trình Euler $0\,1\,3\,5\,1\,2\,3\,4\,5\,0\,2\,4\,0$ vẽ bằng các mũi tên. Phải: đồ thị $H$ với một cạnh $u^+ v^-$ cho mỗi mũi tên từ $u$ tới $v$. Nó là 2-chính quy, và các cạnh đậm tạo thành một cặp ghép hoàn hảo của nó.
+Trái: khối bát diện, một đồ thị 4-chính quy, với chu trình Euler $0\,1\,3\,5\,1\,2\,3\,4\,5\,0\,2\,4\,0$ vẽ bằng các mũi tên. Phải: đồ thị $H$ với một cạnh $u^+ v^-$ cho mỗi mũi tên từ $u$ tới $v$. Nó là 2-chính quy, và các cạnh đậm tạo thành một cặp ghép hoàn hảo của nó.
 :::
 
 ::: figure fig:fctr-two-factor {fig=d3-fctr-two-factor width=0.4}

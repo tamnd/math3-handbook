@@ -11,7 +11,7 @@ Tìm chỉ số sắc của chu trình $C_n$, của hình sao $K_{1,n}$, của $
 :::
 
 ::: exercise exr:ecol-line-k4 {level=1}
-1. Chứng minh rằng $L(K_4)$ là khối tám mặt $K_{2,2,2}$.
+1. Chứng minh rằng $L(K_4)$ là khối bát diện $K_{2,2,2}$.
 2. Cho $S$ là một tập cạnh của một đồ thị trong đó hai cạnh bất kỳ có chung một đầu. Chứng minh rằng mọi cạnh của $S$ cùng chứa một đỉnh, hoặc $S$ là tập cạnh của một tam giác.
 3. Suy ra rằng $\omega(L(G)) = \Delta(G)$ với mọi đồ thị $G$ có $\Delta(G) \ge 3$.
 :::

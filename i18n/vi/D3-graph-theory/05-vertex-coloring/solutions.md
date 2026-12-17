@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:vcol-degeneracy-small
-Khối tám mặt là 4-chính quy: độ suy biến 4, $\operatorname{col} = 5$, và $\chi = 3$ với các cặp đối diện làm lớp màu. Trong một đồ thị con của lưới, đỉnh trên cùng của cột ngoài cùng bên trái có nhiều nhất hai đỉnh kề, và lưới có một chu trình độ dài 4: độ suy biến 2, $\operatorname{col} = 3$, $\chi = 2$. Theo @ex:vcol-degeneracy-values, $K_{3,5}$ có độ suy biến 3, $\operatorname{col} = 4$ và $\chi = 2$.
+Khối bát diện là 4-chính quy: độ suy biến 4, $\operatorname{col} = 5$, và $\chi = 3$ với các cặp đối diện làm lớp màu. Trong một đồ thị con của lưới, đỉnh trên cùng của cột ngoài cùng bên trái có nhiều nhất hai đỉnh kề, và lưới có một chu trình độ dài 4: độ suy biến 2, $\operatorname{col} = 3$, $\chi = 2$. Theo @ex:vcol-degeneracy-values, $K_{3,5}$ có độ suy biến 3, $\operatorname{col} = 4$ và $\chi = 2$.
 :::
 
 ::: solution exr:vcol-mycielski-path

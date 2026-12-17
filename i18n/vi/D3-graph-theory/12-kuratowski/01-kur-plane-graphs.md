@@ -62,7 +62,7 @@ Một đồ thị phẳng đã vẽ có nhiều cạnh thì có các mặt ngắ
 Một **tam giác phân phẳng** là một đồ thị phẳng đã vẽ có ít nhất ba đỉnh trong đó biên của mọi mặt là một tam giác. Một đồ thị phẳng là một **đồ thị phẳng cực đại** nếu việc thêm bất kỳ cạnh mới nào cũng cho một đồ thị không phẳng.
 :::
 
-Đồ thị $K_4$ vẽ như một tam giác có một đỉnh bên trong là một tam giác phân phẳng, và khối tám mặt và khối hai mươi mặt của @fig:platonic-graphs cũng vậy. Chương 7 đã dùng các gần tam giác phân (@def:lcol-near-triangulation), trong đó mặt ngoài có thể dài hơn.
+Đồ thị $K_4$ vẽ như một tam giác có một đỉnh bên trong là một tam giác phân phẳng, và khối bát diện và khối hai mươi mặt của @fig:platonic-graphs cũng vậy. Chương 7 đã dùng các gần tam giác phân (@def:lcol-near-triangulation), trong đó mặt ngoài có thể dài hơn.
 
 ::: proposition prop:kur-triangulation-edges (Tam giác phân)
 Cho $n \ge 3$.

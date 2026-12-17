@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ggb-discrete
-1. Tại một góc của khối tám mặt có bốn góc $\frac{\pi}{3}$ gặp nhau, nên khuyết góc là $2\pi - \frac{4\pi}{3} = \frac{2\pi}{3}$, và $6 \cdot \frac{2\pi}{3} = 4\pi$. Tại một góc của khối mười hai mặt có ba góc $\frac{3\pi}{5}$ gặp nhau, nên khuyết góc là $2\pi - \frac{9\pi}{5} = \frac{\pi}{5}$, và $20 \cdot \frac{\pi}{5} = 4\pi$.
+1. Tại một góc của khối bát diện có bốn góc $\frac{\pi}{3}$ gặp nhau, nên khuyết góc là $2\pi - \frac{4\pi}{3} = \frac{2\pi}{3}$, và $6 \cdot \frac{2\pi}{3} = 4\pi$. Tại một góc của khối mười hai mặt có ba góc $\frac{3\pi}{5}$ gặp nhau, nên khuyết góc là $2\pi - \frac{9\pi}{5} = \frac{\pi}{5}$, và $20 \cdot \frac{\pi}{5} = 4\pi$.
 2. Mỗi khuyết góc bằng $2\pi - 6 \cdot \frac{\pi}{3} = 0$, nên $2\pi\chi = 0$ và $\chi = 0$.
 3. Khối đặc là hộp $[0, 3] \times [0, 2g + 1] \times [0, 1]$ bỏ đi $g$ cột đơn vị, và độ dày của nó là $1$. Vậy mỗi điểm của lưới nguyên trong hộp nằm trên mặt trên hoặc mặt dưới, và nó là một góc của một hình vuông đơn vị của mặt đó. Hộp có $4 \cdot (2g + 2) \cdot 2 = 16(g + 1)$ điểm như vậy.
 :::
@@ -54,7 +54,7 @@ reviewed_by: ""
 
 ::: solution exr:ggb-polyhedra-chi
 1. Hình lập phương có $V = 8$, $E = 12$, $F = 6$, nên $V - E + F = 2$.
-2. Khối tám mặt có $V = 6$, $E = 12$, $F = 8$, nên $V - E + F = 2$.
+2. Khối bát diện có $V = 6$, $E = 12$, $F = 8$, nên $V - E + F = 2$.
 3. Hình lăng trụ đáy tam giác có $V = 6$, $E = 9$, $F = 5$. Hình lăng trụ có đáy là một đa giác $n$ cạnh có $2n$ đỉnh, $n$ cạnh ở đáy trên, $n$ cạnh ở đáy dưới và $n$ cạnh thẳng đứng, và $n$ mặt bên cùng với đáy trên và đáy dưới. Vậy $V - E + F = 2n - 3n + (n + 2) = 2$.
 
 Các đường chéo thêm $6$ cạnh, và mỗi đường chéo cắt một mặt thành hai, nên $V = 8$, $E = 18$, $F = 12$, và lại có $V - E + F = 2$.
@@ -102,7 +102,7 @@ Trên mặt cầu đơn vị $K = 1$, nên $\iint_R K\,dA$ là diện tích củ
 ::: solution exr:ggb-euler-from-descartes
 1. Một đa giác phẳng lồi có $k$ cạnh có tổng các góc bằng $(k - 2)\pi$. Cho mặt $f$ có $k_f$ cạnh. Mỗi cạnh nằm trong hai mặt, nên $\sum_f k_f = 2E$, và tổng của mọi góc của các mặt là $\sum_f (k_f - 2)\pi = 2\pi E - 2\pi F$.
 2. Tổng các góc của các mặt cũng là tổng, trên các đỉnh, của các góc tại mỗi đỉnh. Vậy tổng các khuyết góc là $\sum_v (2\pi - \text{angles at } v) = 2\pi V - 2\pi(E - F)$. Định lý Descartes nói rằng tổng này bằng $4\pi$, nên $V - E + F = 2$.
-3. Tại một góc của hình lập phương có ba góc vuông gặp nhau, nên khuyết góc là $2\pi - \frac{3\pi}{2} = \frac{\pi}{2}$, và $8 \cdot \frac{\pi}{2} = 4\pi$. Tại một góc của khối tám mặt có bốn góc $\frac{\pi}{3}$ gặp nhau, nên khuyết góc là $\frac{2\pi}{3}$, và $6 \cdot \frac{2\pi}{3} = 4\pi$.
+3. Tại một góc của hình lập phương có ba góc vuông gặp nhau, nên khuyết góc là $2\pi - \frac{3\pi}{2} = \frac{\pi}{2}$, và $8 \cdot \frac{\pi}{2} = 4\pi$. Tại một góc của khối bát diện có bốn góc $\frac{\pi}{3}$ gặp nhau, nên khuyết góc là $\frac{2\pi}{3}$, và $6 \cdot \frac{2\pi}{3} = 4\pi$.
 :::
 
 ::: solution exr:ggb-negative-genus

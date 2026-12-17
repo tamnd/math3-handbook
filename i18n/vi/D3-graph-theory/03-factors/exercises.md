@@ -16,7 +16,7 @@ reviewed_by: ""
 Dùng `examples/D3/factors` để kiểm tra các hình của chương này.
 
 1. In ra `Walecki(3)` và so sánh các chu trình với @fig:fctr-walecki.
-2. Dựng khối tám mặt của @fig:fctr-euler-split và chia nó bằng `TwoFactorization`. Kết quả có phải là phân tích nhân tử của @fig:fctr-two-factor không?
+2. Dựng khối bát diện của @fig:fctr-euler-split và chia nó bằng `TwoFactorization`. Kết quả có phải là phân tích nhân tử của @fig:fctr-two-factor không?
 3. Chạy `FFactor` trên đồ thị Petersen với $f(v) = 1$ và với $f(v) = 2$ với mọi $v$, và kiểm tra bậc của các nhân tử.
 :::
 

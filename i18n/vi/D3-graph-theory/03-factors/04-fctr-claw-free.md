@@ -47,7 +47,7 @@ Cả hai điều kiện đều cần thiết. Hai tam giác rời nhau tạo th�
 Vậy định lý Sumner áp dụng được cho các đồ thị đường. Một cặp ghép hoàn hảo của đồ thị đường ghép các cạnh của $H$ thành từng cặp có chung đầu mút, tức là thành các đường đi độ dài 2. @exr:fctr-paths-two dùng điều này để chia các cạnh của một đồ thị liên thông có số cạnh chẵn thành các đường đi độ dài 2.
 
 ::: check chk:fctr-claw-free
-1. $K_{2,3}$ có không chứa vuốt không? Khối tám mặt của @fig:fctr-euler-split có không chứa vuốt không?
+1. $K_{2,3}$ có không chứa vuốt không? Khối bát diện của @fig:fctr-euler-split có không chứa vuốt không?
 2. Trong chứng minh của @thm:fctr-sumner, vì sao thành phần mới là lẻ khi $a$ chẵn?
 3. Chứng minh rằng đồ thị Petersen có chứa vuốt, dù nó có một cặp ghép hoàn hảo.
 :::

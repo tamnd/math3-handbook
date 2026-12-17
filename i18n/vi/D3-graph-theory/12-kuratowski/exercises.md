@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:kur-cube-dual {level=1}
-Vẽ đồ thị đối ngẫu của khối lập phương $Q_3$ và đồ thị đối ngẫu của khối tám mặt. Đó là những đồ thị nào? Kiểm tra số đỉnh, số cạnh và số mặt bằng @prop:kur-dual-faces.
+Vẽ đồ thị đối ngẫu của khối lập phương $Q_3$ và đồ thị đối ngẫu của khối bát diện. Đó là những đồ thị nào? Kiểm tra số đỉnh, số cạnh và số mặt bằng @prop:kur-dual-faces.
 :::
 
 ::: exercise exr:kur-dual-dual {level=2}

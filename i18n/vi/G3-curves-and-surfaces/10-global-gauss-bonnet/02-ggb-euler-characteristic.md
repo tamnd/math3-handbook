@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Đếm các đỉnh, các cạnh và các mặt của một hình lập phương: $8$, $12$ và $6$. Khi đó $8 - 12 + 6 = 2$. Với tứ diện của @sec:ggb-triangulations ta được $4 - 6 + 4 = 2$, và với khối tám mặt $6 - 12 + 8 = 2$. Với lưới trên mặt xuyến ta được $mn - 3mn + 2mn = 0$, và với mặt xuyến bảy đỉnh $7 - 21 + 14 = 0$. Số $V - E + F$ dường như không quan tâm ta cắt một mặt thế nào. Nó dường như chỉ quan tâm đến bản thân mặt.
+Đếm các đỉnh, các cạnh và các mặt của một hình lập phương: $8$, $12$ và $6$. Khi đó $8 - 12 + 6 = 2$. Với tứ diện của @sec:ggb-triangulations ta được $4 - 6 + 4 = 2$, và với khối bát diện $6 - 12 + 8 = 2$. Với lưới trên mặt xuyến ta được $mn - 3mn + 2mn = 0$, và với mặt xuyến bảy đỉnh $7 - 21 + 14 = 0$. Số $V - E + F$ dường như không quan tâm ta cắt một mặt thế nào. Nó dường như chỉ quan tâm đến bản thân mặt.
 
 ## Định nghĩa
 
@@ -18,7 +18,7 @@ $$ \chi(\mathcal{T}) = V - E + F . $$ {#eq:ggb-chi}
 Ta viết $\chi$ cho chữ cái Hy Lạp chi. Trong @sec:ggb-consequences ta chứng minh rằng mọi phép tam giác phân của $R$ có cùng đặc trưng Euler, và khi đó ta viết $\chi(R)$. Cho tới lúc đó, số này thuộc về phép tam giác phân. Sau đây là các giá trị ta biết cho tới giờ.
 
 ::: example ex:ggb-chi-values (Các giá trị đầu tiên)
-1. Mặt cầu: tứ diện, khối tám mặt và khối hai mươi mặt của @sec:ggb-triangulations cho $4 - 6 + 4$, $6 - 12 + 8$ và $12 - 30 + 20$, đều bằng $2$.
+1. Mặt cầu: tứ diện, khối bát diện và khối hai mươi mặt của @sec:ggb-triangulations cho $4 - 6 + 4$, $6 - 12 + 8$ và $12 - 30 + 20$, đều bằng $2$.
 2. Mặt xuyến: lưới cho $mn - 3mn + 2mn = 0$, và mặt xuyến bảy đỉnh cho $7 - 21 + 14 = 0$.
 3. Một tam giác: một tam giác là một phép tam giác phân của chính nó, với $\chi = 3 - 3 + 1 = 1$. Cắt nó thành ba tam giác từ một điểm bên trong, ta lại được $4 - 6 + 3 = 1$.
 4. Một dải trên mặt trụ $x^2 + y^2 = 1$, $0 \le z \le 1$: đặt $m \ge 3$ đỉnh trên mỗi đường tròn biên trong hai đường tròn biên của nó, đỉnh $k$ nằm dưới đỉnh $k'$, và lấy các tam giác $\{k, k + 1, (k + 1)'\}$ và $\{k, (k + 1)', k'\}$. Khi đó $V = 2m$, $E = 4m$ và $F = 2m$, nên $\chi = 0$.

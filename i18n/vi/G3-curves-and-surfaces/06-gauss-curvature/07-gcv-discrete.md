@@ -119,6 +119,6 @@ Các sai số lớn nhất của các độ cong rời rạc trên các lưới 
 Vậy các độ cong rời rạc chỉ hội tụ trên các lưới có các tam giác được sắp xếp một cách đều đặn. Trên các lưới xen kẽ, sai số đến từ hình dạng của hình sao quanh mỗi đỉnh, và hình dạng này không đổi khi lưới mịn hơn. Tuy vậy, tổng các khuyết góc bằng $0$ trên mọi lưới của mặt xuyến. Một lưới giữ chính xác độ cong toàn phần, ngay cả ở nơi nó mất độ cong tại từng điểm.
 
 ::: check chk:gcv-discrete
-1. Tìm khuyết góc tại một đỉnh của khối tám mặt đều, và tổng trên sáu đỉnh của nó.
+1. Tìm khuyết góc tại một đỉnh của khối bát diện đều, và tổng trên sáu đỉnh của nó.
 2. Sáu tam giác đều gặp nhau tại một đỉnh trong một mặt phẳng. Chứng tỏ rằng $D_i = 0$ và $\mathbf{L}_i = \mathbf{0}$.
 :::

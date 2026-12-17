@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fctr-claw-free
-1. $K_{2,3}$ có chứa vuốt: một đỉnh ở phía có hai đỉnh có ba đỉnh kề, và chúng không kề nhau. Khối tám mặt không chứa vuốt: bốn đỉnh kề của một đỉnh tạo thành một chu trình 4 đỉnh, và ba đỉnh bất kỳ của một chu trình 4 đỉnh chứa hai đỉnh kề nhau.
+1. $K_{2,3}$ có chứa vuốt: một đỉnh ở phía có hai đỉnh có ba đỉnh kề, và chúng không kề nhau. Khối bát diện không chứa vuốt: bốn đỉnh kề của một đỉnh tạo thành một chu trình 4 đỉnh, và ba đỉnh bất kỳ của một chu trình 4 đỉnh chứa hai đỉnh kề nhau.
 2. Thành phần mới có $1$ đỉnh là $s$, một số lẻ đỉnh từ mỗi thành phần trong $a$ thành phần lẻ, và một số chẵn đỉnh từ các thành phần khác. Vậy kích thước của nó có cùng tính chẵn lẻ với $1 + a$.
 3. Đồ thị Petersen không có tam giác, nên ba đỉnh kề của một đỉnh đôi một không kề nhau và cùng với đỉnh đó tạo thành một vuốt. @fig:fctr-every-edge cho thấy một cặp ghép hoàn hảo.
 :::
@@ -53,13 +53,13 @@ reviewed_by: ""
 :::
 
 ::: solution exr:fctr-claw-check
-Chu trình $C_n$, đồ thị đầy đủ $K_n$ và $K_{2,2} = C_4$ không chứa vuốt: trong một chu trình mỗi đỉnh chỉ có hai đỉnh kề, và trong $K_n$ mọi đỉnh kề đều kề nhau. Hình lập phương $Q_3$ thì có: nó là đồ thị hai phía, nên ba đỉnh kề của một đỉnh đôi một không kề nhau. Đồ thị đường của $K_4$ là khối tám mặt, không chứa vuốt, như mọi đồ thị đường.
+Chu trình $C_n$, đồ thị đầy đủ $K_n$ và $K_{2,2} = C_4$ không chứa vuốt: trong một chu trình mỗi đỉnh chỉ có hai đỉnh kề, và trong $K_n$ mọi đỉnh kề đều kề nhau. Hình lập phương $Q_3$ thì có: nó là đồ thị hai phía, nên ba đỉnh kề của một đỉnh đôi một không kề nhau. Đồ thị đường của $K_4$ là khối bát diện, không chứa vuốt, như mọi đồ thị đường.
 :::
 
 ::: solution exr:fctr-count-k6
-Mỗi phân tích 1-nhân tử có đúng một nhân tử chứa $01$. Nhân tử này gồm $01$ cùng một cặp ghép hoàn hảo của $K_4$ trên $\{2, 3, 4, 5\}$, nên có ba lựa chọn. Do tính đối xứng, lấy $\{01, 23, 45\}$. Phần còn lại là khối tám mặt với các cặp đối diện $\{0, 1\}$, $\{2, 3\}$ và $\{4, 5\}$.
+Mỗi phân tích 1-nhân tử có đúng một nhân tử chứa $01$. Nhân tử này gồm $01$ cùng một cặp ghép hoàn hảo của $K_4$ trên $\{2, 3, 4, 5\}$, nên có ba lựa chọn. Do tính đối xứng, lấy $\{01, 23, 45\}$. Phần còn lại là khối bát diện với các cặp đối diện $\{0, 1\}$, $\{2, 3\}$ và $\{4, 5\}$.
 
-Nhân tử của khối tám mặt đi qua $02$ là $\{02, 14, 35\}$ hoặc $\{02, 15, 34\}$. Phép đổi chỗ 4 và 5 biến cái này thành cái kia, nên lấy cái thứ nhất. Nhân tử đi qua $03$ phải tránh $14$, nên nó là $\{03, 15, 24\}$. Nhân tử đi qua $04$ phải tránh $35$ và $15$, nên nó là $\{04, 13, 25\}$. Nhân tử cuối cùng là $\{05, 12, 34\}$. Vậy khối tám mặt có đúng hai phân tích 1-nhân tử, và $K_6$ có $3 \cdot 2 = 6$. Một phép duyệt bằng máy tính xác nhận điều này.
+Nhân tử của khối bát diện đi qua $02$ là $\{02, 14, 35\}$ hoặc $\{02, 15, 34\}$. Phép đổi chỗ 4 và 5 biến cái này thành cái kia, nên lấy cái thứ nhất. Nhân tử đi qua $03$ phải tránh $14$, nên nó là $\{03, 15, 24\}$. Nhân tử đi qua $04$ phải tránh $35$ và $15$, nên nó là $\{04, 13, 25\}$. Nhân tử cuối cùng là $\{05, 12, 34\}$. Vậy khối bát diện có đúng hai phân tích 1-nhân tử, và $K_6$ có $3 \cdot 2 = 6$. Một phép duyệt bằng máy tính xác nhận điều này.
 :::
 
 ::: solution exr:fctr-hamiltonian-cubic

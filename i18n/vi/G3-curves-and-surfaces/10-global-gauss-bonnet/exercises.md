@@ -10,7 +10,7 @@ reviewed_by: ""
 Đếm $V$, $E$ và $F$, và tìm $V - E + F$, cho:
 
 1. một hình lập phương;
-2. một khối tám mặt đều;
+2. một khối bát diện đều;
 3. một hình lăng trụ đáy tam giác, và một hình lăng trụ có đáy là một đa giác $n$ cạnh.
 
 Sau đó cắt mỗi mặt của hình lập phương thành hai tam giác bằng một đường chéo, và tìm lại $V - E + F$.
@@ -60,7 +60,7 @@ Giả sử ta biết định lý Descartes (@thm:ggb-descartes) cho một khối
 
 1. Chứng tỏ rằng tổng của mọi góc của các mặt của $P$ là $2\pi(E - F)$.
 2. Suy ra rằng $V - E + F = 2$.
-3. Kiểm tra định lý Descartes cho hình lập phương và khối tám mặt đều bằng cách tìm từng khuyết góc.
+3. Kiểm tra định lý Descartes cho hình lập phương và khối bát diện đều bằng cách tìm từng khuyết góc.
 :::
 
 ::: exercise exr:ggb-negative-genus {level=2}

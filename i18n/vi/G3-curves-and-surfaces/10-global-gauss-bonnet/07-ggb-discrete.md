@@ -180,7 +180,7 @@ Các lưới của mặt của các khối đặc làm từ các hình lập ph�
 :::
 
 ::: check chk:ggb-discrete
-1. Tìm khuyết góc tại một góc của một khối tám mặt đều và của một khối mười hai mặt đều, có các mặt là các ngũ giác đều, và kiểm tra @thm:ggb-descartes.
+1. Tìm khuyết góc tại một góc của một khối bát diện đều và của một khối mười hai mặt đều, có các mặt là các ngũ giác đều, và kiểm tra @thm:ggb-descartes.
 2. Một lưới đóng chỉ có các đỉnh tại đó sáu tam giác gặp nhau, mỗi tam giác là một tam giác đều. Đặc trưng Euler của nó bằng bao nhiêu?
 3. Vì sao mỗi lỗ của khối đặc trong bảng thêm $16$ đỉnh?
 :::
