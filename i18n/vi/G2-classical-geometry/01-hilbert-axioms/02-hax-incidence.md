@@ -1,7 +1,7 @@
 ---
 title: Liên thuộc
 source: content/G2-classical-geometry/01-hilbert-axioms/02-hax-incidence.md
-source_hash: ""
+source_hash: "9d417ed3"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Danh sách cho thấy mỗi điểm nằm trên đúng ba đường thẳng. Cho
 
 Một mô hình trả lời hai câu hỏi về một hệ tiên đề. Câu hỏi thứ nhất là tính phi mâu thuẫn. Nếu trong các hệ quả của các tiên đề có một mâu thuẫn, thì mâu thuẫn đó sẽ đúng trong mỗi mô hình, điều này không thể xảy ra. Vậy một hệ tiên đề có một mô hình thì phi mâu thuẫn, miễn là phần toán học mà trong đó ta dựng mô hình là phi mâu thuẫn. Mô hình ba điểm là một tập hữu hạn, nên các tiên đề liên thuộc phi mâu thuẫn nếu số học của các tập hữu hạn phi mâu thuẫn.
 
-Câu hỏi thứ hai là tính độc lập. Một phát biểu $S$ độc lập với một hệ tiên đề khi cả $S$ lẫn phủ định của nó đều không suy ra từ các tiên đề. Để chứng minh điều này, ta đưa ra một mô hình của các tiên đề trong đó $S$ đúng và một mô hình trong đó $S$ sai.
+Câu hỏi thứ hai là tính độc lập. Một phát biểu $S$ độc lập với một hệ tiên đề khi cả $S$ lẫn phủ định của nó đều không suy ra từ các tiên đề. Để chứng minh điều này, ta đưa ra một mô hình của các tiên đề trong đó $S$ đúng và một mô hình trong đó nó sai.
 
 ::: proposition prop:hax-parallels-independent (Đường song song và các tiên đề liên thuộc)
 Mỗi phát biểu trong ba phát biểu sau độc lập với I1, I2 và I3. (a) Không có đường song song. (b) Qua một điểm nằm ngoài một đường thẳng có đúng một đường song song. (c) Qua một điểm nào đó nằm ngoài một đường thẳng nào đó có ít nhất hai đường song song.

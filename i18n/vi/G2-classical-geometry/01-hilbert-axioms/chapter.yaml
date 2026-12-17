@@ -1,0 +1,9 @@
+title: Các tiên đề từ Euclid đến Hilbert
+budget: 26
+concepts: [playfair-axiom, model-of-axioms, incidence-geometry, betweenness-axioms, pasch-axiom, plane-separation, crossbar-theorem, hilbert-plane, neutral-geometry, archimedes-axiom, saccheri-quadrilateral, finite-affine-plane]
+figures: [g2-hax-opening, g2-hax-models, g2-hax-fano, g2-hax-pasch, g2-hax-crossbar, g2-hax-sas, g2-hax-saccheri, g2-hax-taxicab]
+sources: [heath1908, playfair1795, saccheri1733, legendre1794, pasch1882, fano1892, hilbert1902, krause1975, hartshorne2000, greenberg2010, mathlib2026]
+source: content/G2-classical-geometry/01-hilbert-axioms/chapter.yaml
+source_hash: "ec28dd80"
+translator: agent
+reviewed_by: ""

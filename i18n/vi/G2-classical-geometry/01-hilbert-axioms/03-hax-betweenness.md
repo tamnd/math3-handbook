@@ -1,7 +1,7 @@
 ---
 title: Thứ tự
 source: content/G2-classical-geometry/01-hilbert-axioms/03-hax-betweenness.md
-source_hash: ""
+source_hash: "1bca9fa4"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Cho $\ell$ là một đường thẳng. “Ở cùng phía đối với $\ell$�
 :::
 
 ::: definition def:hax-side (Các phía của một đường thẳng)
-Hai lớp của @thm:hax-plane-separation là **các phía của đường thẳng** $\ell$. Hai điểm không nằm trên $\ell$ ở khác phía khi chúng nằm trong hai lớp khác nhau, nghĩa là khi đoạn thẳng nối chúng gặp $\ell$.
+Hai lớp của @thm:hax-plane-separation là hai phía của đường thẳng $\ell$; mỗi lớp là một **phía của một đường thẳng**. Hai điểm không nằm trên $\ell$ ở khác phía khi chúng nằm trong hai lớp khác nhau, nghĩa là khi đoạn thẳng nối chúng gặp $\ell$.
 :::
 
 ::: proof

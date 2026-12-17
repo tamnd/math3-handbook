@@ -1,7 +1,7 @@
 ---
 title: Sự bằng nhau
 source: content/G2-classical-geometry/01-hilbert-axioms/04-hax-congruence.md
-source_hash: ""
+source_hash: "edb485d4"
 translator: agent
 reviewed_by: ""
 ---

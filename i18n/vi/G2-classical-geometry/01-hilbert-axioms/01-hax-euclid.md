@@ -1,7 +1,7 @@
 ---
 title: Các định đề của Euclid
 source: content/G2-classical-geometry/01-hilbert-axioms/01-hax-euclid.md
-source_hash: ""
+source_hash: "82d47f53"
 translator: agent
 reviewed_by: ""
 ---
