@@ -28,7 +28,7 @@ Học xong chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Bạn cần toàn bộ Chương 4: phương trình vectơ của đường thẳng, vectơ pháp tuyến và công thức tính khoảng cách. Từ Chương 2 và Chương 3, bạn cần thành phần, vectơ vị trí và tích vô hướng trong mặt phẳng. Từ hình học, bạn cần định lý Pythagoras và khái niệm đường thẳng vuông góc với mặt phẳng.
+Bạn cần toàn bộ Chương 4: phương trình vectơ của đường thẳng, vectơ pháp tuyến và công thức tính khoảng cách. Từ Chương 2 và Chương 3, bạn cần thành phần, vectơ vị trí và tích vô hướng trong mặt phẳng. Từ hình học, bạn cần định lý Pythagore và khái niệm đường thẳng vuông góc với mặt phẳng.
 
 ::: note {for=teachers}
 Học sinh thấy khó hình dung các điểm trong không gian trên một trang giấy phẳng. Một hình hộp vẽ qua điểm đó, như trong @fig:space-box, giúp ích nhiều hơn một hình vẽ ba trục. Một góc lớp học cho sẵn ba trục; cả lớp có thể đo vị trí của các đồ vật trong phòng. Lỗi thường gặp nhất là mang các tính chất của mặt phẳng sang không gian mà không kiểm tra. Hai đường thẳng không cắt nhau thì không nhất thiết song song (@pit:space-not-parallel). Một phương trình bậc nhất là một mặt phẳng, không phải một đường thẳng (@pit:space-equation-is-plane). Các chứng minh lặp lại các chứng minh của Chương 3 và Chương 4 với thêm một số hạng, nên chúng là một bài ôn tập tốt. Tích có hướng, cho ngay một vectơ pháp tuyến, được để lại cho A1 Đại số tuyến tính; ở đây ta tìm vectơ pháp tuyến bằng cách giải hai phương trình.

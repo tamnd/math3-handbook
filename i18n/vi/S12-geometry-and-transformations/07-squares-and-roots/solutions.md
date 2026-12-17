@@ -134,7 +134,7 @@ Hãy đếm các số từ $n^2 + 1$ đến $(n + 1)^2 - 1$. Với phần thứ 
 :::
 
 ::: solution exr:sqr-gap
-Các số đó là $n^2 + 1, n^2 + 2$ và cứ thế đến $(n + 1)^2 - 1$. Có $(n + 1)^2 - 1 - n^2 = 2n$ số như vậy, vì $(n + 1)^2 = n^2 + 2n + 1$. Giả sử một trong chúng là một số chính phương $m^2$, với $m \ge 0$. Khi đó $n^2 < m^2 < (n + 1)^2$, và theo @prop:sqr-root-order, $n < m < n + 1$. Không có số nguyên nào nằm giữa $n$ và $n + 1$, nên điều này không thể xảy ra.
+Các số đó là $n^2 + 1, n^2 + 2$ và cứ thế đến $(n + 1)^2 - 1$. Có $(n + 1)^2 - 1 - n^2 = 2n$ số như vậy, vì $(n + 1)^2 = n^2 + 2n + 1$. Giả sử một trong chúng là một số chính phương $m^2$, với $m \ge 0$. Khi đó $n^2 < m^2 < (n + 1)^2$, và theo @prop:sqr-root-order, $n < m < n + 1$. Không có số tự nhiên nào nằm giữa $n$ và $n + 1$, nên điều này không thể xảy ra.
 :::
 
 ::: hint exr:sqr-root-size
@@ -162,5 +162,5 @@ Viết một số chính phương và một lập phương thành tích các th�
 :::
 
 ::: solution exr:sqr-square-and-cube
-Trong một số chính phương, số mũ của mỗi thừa số nguyên tố là số chẵn. Trong một số lập phương, số mũ của mỗi thừa số nguyên tố là bội của 3. Một số có cả hai tính chất có mỗi số mũ là bội của 6, nên nó là $m^6$ với một số nguyên $m$. Các số này là $1, 64, 729, 4096$ và cứ thế tiếp tục. Vậy số tiếp theo sau 64 là $729 = 3^6 = 27^2 = 9^3$.
+Trong một số chính phương, số mũ của mỗi thừa số nguyên tố là số chẵn. Trong một số lập phương, số mũ của mỗi thừa số nguyên tố là bội của 3. Một số có cả hai tính chất có mỗi số mũ là bội của 6, nên nó là $m^6$ với một số tự nhiên $m$. Các số này là $1, 64, 729, 4096$ và cứ thế tiếp tục. Vậy số tiếp theo sau 64 là $729 = 3^6 = 27^2 = 9^3$.
 :::

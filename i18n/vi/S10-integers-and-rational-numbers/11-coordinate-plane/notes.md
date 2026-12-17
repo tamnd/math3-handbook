@@ -16,7 +16,7 @@ Bạn có biết? Một chỗ trên Trái Đất cũng có hai tọa độ. Vĩ 
 
 ## Kiến thức này dẫn tới đâu
 
-S11 dùng chữ cái thay cho số, và vẽ các điểm $(a, b)$ làm cho một phương trình đúng. S12 trượt, lật và quay các hình trong mặt phẳng, và các phép lật của nó chính là các ảnh đối xứng của chương này. Với định lý Pythagoras, S12 cũng tìm khoảng cách giữa hai điểm bất kỳ, không chỉ hai điểm trên một đường lưới. S14 vẽ các đường thẳng trong cả bốn góc phần tư. S17 nghiên cứu hàm số qua đồ thị của chúng, và S23 coi một điểm của mặt phẳng là một mũi tên từ gốc tọa độ, tức là một vectơ.
+S11 dùng chữ cái thay cho số, và vẽ các điểm $(a, b)$ làm cho một phương trình đúng. S12 trượt, lật và quay các hình trong mặt phẳng, và các phép lật của nó chính là các ảnh đối xứng của chương này. Với định lý Pythagore, S12 cũng tìm khoảng cách giữa hai điểm bất kỳ, không chỉ hai điểm trên một đường lưới. S14 vẽ các đường thẳng trong cả bốn góc phần tư. S17 nghiên cứu hàm số qua đồ thị của chúng, và S23 coi một điểm của mặt phẳng là một mũi tên từ gốc tọa độ, tức là một vectơ.
 
 ## Sách tham khảo
 

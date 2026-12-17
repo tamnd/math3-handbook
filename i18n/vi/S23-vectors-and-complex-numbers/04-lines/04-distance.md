@@ -21,7 +21,7 @@ Khi đó $\overrightarrow{FP}$ vuông góc với $\mathbf{d}$, và $F$ là đi�
 ::: proof
 Điểm $F$ có $\mathbf{f} = \mathbf{a} + t_0\mathbf{d}$. Khi đó
 $$ \mathbf{d} \cdot (\mathbf{p} - \mathbf{f}) = \mathbf{d} \cdot (\mathbf{p} - \mathbf{a}) - t_0\,\mathbf{d} \cdot \mathbf{d} = 0 $$
-theo cách chọn $t_0$. Vậy $\overrightarrow{FP}$ vuông góc với $\mathbf{d}$. Cho $Q$ là một điểm khác của $\ell$, với $\mathbf{q} = \mathbf{a} + t\mathbf{d}$. Khi đó $\overrightarrow{FQ} = (t - t_0)\mathbf{d}$ vuông góc với $\overrightarrow{FP}$, và tam giác $PFQ$ vuông tại $F$. Theo định lý Pythagoras, $PQ^2 = PF^2 + FQ^2 > PF^2$, vì $FQ > 0$.
+theo cách chọn $t_0$. Vậy $\overrightarrow{FP}$ vuông góc với $\mathbf{d}$. Cho $Q$ là một điểm khác của $\ell$, với $\mathbf{q} = \mathbf{a} + t\mathbf{d}$. Khi đó $\overrightarrow{FQ} = (t - t_0)\mathbf{d}$ vuông góc với $\overrightarrow{FP}$, và tam giác $PFQ$ vuông tại $F$. Theo định lý Pythagore, $PQ^2 = PF^2 + FQ^2 > PF^2$, vì $FQ > 0$.
 :::
 
 ::: lean prop:line-foot

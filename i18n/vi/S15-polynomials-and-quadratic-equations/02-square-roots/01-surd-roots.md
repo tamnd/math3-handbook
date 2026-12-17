@@ -42,7 +42,7 @@ Cũng chứng minh đó, với 3 thay cho 2, cho thấy $\sqrt{3}$ là một că
 
 ## Một đường xoắn ốc của các căn
 
-Định lý Pythagoras (S12, Chương 9) cho ta một cách vẽ mỗi căn $\sqrt{n}$ thành một độ dài. Hãy bắt đầu với một tam giác vuông có hai cạnh góc vuông dài 1. Cạnh huyền của nó là $\sqrt{1 + 1} = \sqrt{2}$. Trên cạnh này, đặt một tam giác vuông thứ hai có cạnh góc vuông còn lại dài 1. Cạnh huyền của nó là $\sqrt{2 + 1} = \sqrt{3}$. Cứ tiếp tục như thế (@fig:surd-spiral).
+Định lý Pythagore (S12, Chương 9) cho ta một cách vẽ mỗi căn $\sqrt{n}$ thành một độ dài. Hãy bắt đầu với một tam giác vuông có hai cạnh góc vuông dài 1. Cạnh huyền của nó là $\sqrt{1 + 1} = \sqrt{2}$. Trên cạnh này, đặt một tam giác vuông thứ hai có cạnh góc vuông còn lại dài 1. Cạnh huyền của nó là $\sqrt{2 + 1} = \sqrt{3}$. Cứ tiếp tục như thế (@fig:surd-spiral).
 
 ::: figure fig:surd-spiral {fig=s15-surd-spiral width=0.7}
 Đường xoắn ốc Theodorus. Mỗi tam giác có một góc vuông và một cạnh ngoài dài 1. Các cạnh huyền xuất phát từ tâm có độ dài $\sqrt{2}, \sqrt{3}, \sqrt{4} = 2, \sqrt{5}, \ldots, \sqrt{17}$. Thêm một tam giác nữa thì nó sẽ chồng lên tam giác đầu tiên.

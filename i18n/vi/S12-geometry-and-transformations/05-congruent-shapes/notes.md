@@ -22,7 +22,7 @@ Năm 1932, George Birkhoff xây dựng hình học phẳng trên hai công cụ,
 
 ## Những gì tiếp theo
 
-Chương 6 nghiên cứu các hình có cùng hình dạng nhưng không phải lúc nào cũng cùng kích thước. Ở đó, ba cặp góc bằng nhau là một trường hợp, và @fig:cng-not-tests (a) cho thấy một ví dụ đầu tiên. Chương 9 chứng minh định lý Pythagoras bằng cách cắt và di chuyển các mảnh, và chứng minh định lý đảo bằng trường hợp c.c.c.
+Chương 6 nghiên cứu các hình có cùng hình dạng nhưng không phải lúc nào cũng cùng kích thước. Ở đó, ba cặp góc bằng nhau là một trường hợp, và @fig:cng-not-tests (a) cho thấy một ví dụ đầu tiên. Chương 9 chứng minh định lý Pythagore bằng cách cắt và di chuyển các mảnh, và chứng minh định lý đảo bằng trường hợp c.c.c.
 
 Trong S14, đường trung trực quay trở lại trên lưới tọa độ, với tính chất cách đều của nó. Ở đó @prop:cng-legs cho thấy trung điểm của một đoạn thẳng cách đều hai đầu mút. Hai nửa là các cạnh dài của những tam giác vuông có cùng hai cạnh góc vuông. Trong S16, các trường hợp bằng nhau của chương này là công cụ của nhiều chứng minh về tam giác và đường tròn.
 

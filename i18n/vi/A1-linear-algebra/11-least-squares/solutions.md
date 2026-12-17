@@ -136,7 +136,7 @@ Khai triển là $\lVert \mathbf{r} - A\mathbf{y} \rVert^2 = \lVert \mathbf{r} \
 :::
 
 ::: hint exr:lsq-residual-fit
-1. $\mathbf{p}$ nằm trong $C(A)$ và $\mathbf{r}$ nằm trong $C(A)^{\perp}$. Sau đó dùng định lý Pythagoras.
+1. $\mathbf{p}$ nằm trong $C(A)$ và $\mathbf{r}$ nằm trong $C(A)^{\perp}$. Sau đó dùng định lý Pythagore.
 2. Nếu $\mathbf{1}$ thuộc $C(A)$ thì $\mathbf{1} \cdot \mathbf{r} = 0$.
 3. Thử các điểm $(1, 1)$ và $(2, 1)$: hệ số góc là $\tfrac35$.
 :::

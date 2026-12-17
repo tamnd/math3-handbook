@@ -87,7 +87,7 @@ Không. Với $a = 9$ và $b = 16$ ta được $\sqrt{9} + \sqrt{16} = 3 + 4 = 7
 Ví dụ $3 + 4 > 5$ là một tam giác vuông có các cạnh 3, 4 và 5. @fig:surd-triangle cho thấy cùng hình vẽ đó đúng với mọi $a$ và $b$ dương.
 
 ::: figure fig:surd-triangle {fig=s15-surd-triangle width=0.6}
-Một tam giác vuông có các cạnh góc vuông $\sqrt{a}$ và $\sqrt{b}$ có cạnh huyền $\sqrt{a + b}$, theo định lý Pythagoras. Đường đi dọc theo hai cạnh góc vuông dài hơn cạnh huyền thẳng, nên $\sqrt{a} + \sqrt{b} > \sqrt{a + b}$. Ở đây $a = 9$ và $b = 16$.
+Một tam giác vuông có các cạnh góc vuông $\sqrt{a}$ và $\sqrt{b}$ có cạnh huyền $\sqrt{a + b}$, theo định lý Pythagore. Đường đi dọc theo hai cạnh góc vuông dài hơn cạnh huyền thẳng, nên $\sqrt{a} + \sqrt{b} > \sqrt{a + b}$. Ở đây $a = 9$ và $b = 16$.
 :::
 
 Hình vẽ dùng sự kiện rằng đường thẳng là đường ngắn nhất. Đây là một chứng minh chỉ dùng các số.

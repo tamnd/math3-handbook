@@ -32,4 +32,4 @@ Học xong chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Bạn cần Chương 1 và Chương 2: các phép nối, mệnh đề phản đảo, các lượng từ và phủ định của chúng. Từ trường phổ thông, bạn cần tập số nguyên $\mathbb{Z}$, các phân số, các quy tắc của đại số và định lý Pythagoras. Bạn cũng cần phép chia có dư: với mỗi số nguyên $n$ có các số nguyên $q$ và $r$ sao cho $n = 2q + r$, với $r$ bằng 0 hoặc 1. Chương 8 chứng minh điều này.
+Bạn cần Chương 1 và Chương 2: các phép nối, mệnh đề phản đảo, các lượng từ và phủ định của chúng. Từ trường phổ thông, bạn cần tập số nguyên $\mathbb{Z}$, các phân số, các quy tắc của đại số và định lý Pythagore. Bạn cũng cần phép chia có dư: với mỗi số nguyên $n$ có các số nguyên $q$ và $r$ sao cho $n = 2q + r$, với $r$ bằng 0 hoặc 1. Chương 8 chứng minh điều này.

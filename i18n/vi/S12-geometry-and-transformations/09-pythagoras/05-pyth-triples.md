@@ -6,18 +6,18 @@ translator: agent
 reviewed_by: ""
 ---
 
-Tam giác có các cạnh 3, 4 và 5 rất hiếm: cả ba cạnh đều là số nguyên. Hầu hết các tam giác vuông có các cạnh góc vuông nguyên đều có cạnh huyền không nguyên, như $\sqrt{13}$ với các cạnh góc vuông 2 và 3. Mục này tìm thêm các tam giác thuộc loại hiếm đó. Sau đó nó dùng định lý theo hướng khác, để vẽ các độ dài $\sqrt{n}$, và để chỉ ra rằng đường vuông góc là đường ngắn nhất đến một đường thẳng.
+Tam giác có các cạnh 3, 4 và 5 rất hiếm: cả ba cạnh đều là số tự nhiên. Hầu hết các tam giác vuông có các cạnh góc vuông nguyên đều có cạnh huyền không nguyên, như $\sqrt{13}$ với các cạnh góc vuông 2 và 3. Mục này tìm thêm các tam giác thuộc loại hiếm đó. Sau đó nó dùng định lý theo hướng khác, để vẽ các độ dài $\sqrt{n}$, và để chỉ ra rằng đường vuông góc là đường ngắn nhất đến một đường thẳng.
 
 ## Bộ ba Pythagore
 
 ::: definition def:pyth-triple (Bộ ba Pythagore)
-Một **bộ ba Pythagore** là ba số nguyên $a$, $b$, $c$, đều lớn hơn 0, thỏa mãn $a^2 + b^2 = c^2$.
+Một **bộ ba Pythagore** là ba số tự nhiên $a$, $b$, $c$, đều lớn hơn 0, thỏa mãn $a^2 + b^2 = c^2$.
 :::
 
 Theo @thm:pyth-converse, các số của một bộ ba Pythagore là các cạnh của một tam giác vuông có cạnh huyền $c$. Bộ ba 3, 4, 5 là bộ ba nhỏ nhất: $9 + 16 = 25$. Bộ ba 5, 12, 13 là một bộ ba khác: $25 + 144 = 169$.
 
 ::: proposition prop:pyth-multiple (Bội của một bộ ba)
-Nếu $a$, $b$, $c$ là một bộ ba Pythagore và $k$ là một số nguyên lớn hơn 0 thì $ka$, $kb$, $kc$ cũng là một bộ ba Pythagore.
+Nếu $a$, $b$, $c$ là một bộ ba Pythagore và $k$ là một số tự nhiên lớn hơn 0 thì $ka$, $kb$, $kc$ cũng là một bộ ba Pythagore.
 :::
 
 ::: proof
@@ -47,7 +47,7 @@ Cho $a$ là một số lẻ, bằng 3 hoặc lớn hơn. Đặt $b = \dfrac{a^2 
 :::
 
 ::: proof
-Số $a^2$ lẻ, nên $a^2 - 1$ chẵn, và $b$ là một số nguyên. Ngoài ra $2b + 1 = a^2$. Vậy $c^2 = (b + 1)^2 = b^2 + 2b + 1 = b^2 + a^2$.
+Số $a^2$ lẻ, nên $a^2 - 1$ chẵn, và $b$ là một số tự nhiên. Ngoài ra $2b + 1 = a^2$. Vậy $c^2 = (b + 1)^2 = b^2 + 2b + 1 = b^2 + a^2$.
 :::
 
 Quy tắc cho một bộ ba mới với mỗi số lẻ:

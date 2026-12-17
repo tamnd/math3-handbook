@@ -91,7 +91,7 @@ Thoạt nhìn, một số phương trình không có dạng $(x - h)^2 = c$. Ph�
 Các phương trình $x^2 = c$ xuất hiện trong hình học, ở đó nghiệm âm bị loại.
 
 ::: example ex:surd-diagonal
-Một hình vuông có đường chéo dài 10 cm. Cạnh của nó dài bao nhiêu? Gọi cạnh là $s$ cm với $s > 0$. Theo định lý Pythagoras, $s^2 + s^2 = 10^2$, nên $2s^2 = 100$ và $s^2 = 50$. Do đó $s = \sqrt{50} = 5\sqrt{2} \approx 7.07$ cm. Nghiệm $-5\sqrt{2}$ của phương trình không phải là một độ dài.
+Một hình vuông có đường chéo dài 10 cm. Cạnh của nó dài bao nhiêu? Gọi cạnh là $s$ cm với $s > 0$. Theo định lý Pythagore, $s^2 + s^2 = 10^2$, nên $2s^2 = 100$ và $s^2 = 50$. Do đó $s = \sqrt{50} = 5\sqrt{2} \approx 7.07$ cm. Nghiệm $-5\sqrt{2}$ của phương trình không phải là một độ dài.
 :::
 
 ::: example ex:surd-triangle-height

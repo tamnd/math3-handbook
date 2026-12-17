@@ -15,7 +15,7 @@ Gọi tên cạnh huyền và các cạnh góc vuông.
 :::
 
 ::: exercise exr:pyth-hypotenuse {level=1}
-Tìm cạnh huyền của một tam giác vuông có các cạnh góc vuông cho dưới đây. Viết đáp số chính xác, và một giá trị với hai chữ số thập phân khi đáp số không phải là số nguyên.
+Tìm cạnh huyền của một tam giác vuông có các cạnh góc vuông cho dưới đây. Viết đáp số chính xác, và một giá trị với hai chữ số thập phân khi đáp số không phải là số tự nhiên.
 
 1. 6 và 8
 2. 9 và 12
@@ -73,7 +73,7 @@ Trên một lưới ô vuông đơn vị, một đoạn thẳng đi từ một g
 3. 4 ô sang phải và 3 ô lên trên;
 4. 12 ô sang phải và 5 ô lên trên.
 
-Những độ dài nào là số nguyên?
+Những độ dài nào là số tự nhiên?
 :::
 
 ::: exercise exr:pyth-isosceles {level=2}

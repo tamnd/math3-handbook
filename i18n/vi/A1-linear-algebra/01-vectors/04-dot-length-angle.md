@@ -6,10 +6,10 @@ translator: agent
 reviewed_by: ""
 ---
 
-Mũi tên $(3, 4)$ dài bao nhiêu? Nó là cạnh huyền của một tam giác vuông có hai cạnh góc vuông là 3 và 4, nên theo định lý Pythagoras, độ dài của nó là $\sqrt{3^2 + 4^2} = 5$. Trong không gian, ta dùng định lý này hai lần. Mũi tên $\mathbf{a} = (1, 2, 2)$ trên @fig:arrow-in-space là đường chéo của một hình hộp có các cạnh 1, 2 và 2. Đường chéo của mặt đáy hình hộp có bình phương bằng $1^2 + 2^2 = 5$, và nó vuông góc với cạnh thẳng đứng. Vậy độ dài của $\mathbf{a}$ là $\sqrt{5 + 2^2} = 3$.
+Mũi tên $(3, 4)$ dài bao nhiêu? Nó là cạnh huyền của một tam giác vuông có hai cạnh góc vuông là 3 và 4, nên theo định lý Pythagore, độ dài của nó là $\sqrt{3^2 + 4^2} = 5$. Trong không gian, ta dùng định lý này hai lần. Mũi tên $\mathbf{a} = (1, 2, 2)$ trên @fig:arrow-in-space là đường chéo của một hình hộp có các cạnh 1, 2 và 2. Đường chéo của mặt đáy hình hộp có bình phương bằng $1^2 + 2^2 = 5$, và nó vuông góc với cạnh thẳng đứng. Vậy độ dài của $\mathbf{a}$ là $\sqrt{5 + 2^2} = 3$.
 
 ::: figure fig:arrow-in-space {fig=a1-arrow-in-space width=0.6}
-Mũi tên $\mathbf{a} = (1, 2, 2)$ là đường chéo của một hình hộp có các cạnh 1, 2 và 2. Dùng định lý Pythagoras hai lần, ta được độ dài của nó bằng 3.
+Mũi tên $\mathbf{a} = (1, 2, 2)$ là đường chéo của một hình hộp có các cạnh 1, 2 và 2. Dùng định lý Pythagore hai lần, ta được độ dài của nó bằng 3.
 :::
 
 Trong cả hai trường hợp, bình phương độ dài bằng tổng bình phương các thành phần. Tổng đó là trường hợp $\mathbf{u} = \mathbf{v}$ của một phép nhân hai vectơ, chủ đề của mục này.
@@ -61,9 +61,9 @@ Nếu $\mathbf{v} \neq \mathbf{0}$ thì $\mathbf{v} / \lVert \mathbf{v} \rVert$ 
 Hai vectơ $\mathbf{u}$ và $\mathbf{v}$ trong $\mathbb{R}^n$ là **trực giao** khi $\mathbf{u} \cdot \mathbf{v} = 0$.
 :::
 
-Từ này có nghĩa là “vuông góc”, và mệnh đề tiếp theo cho thấy vì sao định nghĩa khớp với hình ảnh đó: với các vectơ trực giao, định lý Pythagoras đúng.
+Từ này có nghĩa là “vuông góc”, và mệnh đề tiếp theo cho thấy vì sao định nghĩa khớp với hình ảnh đó: với các vectơ trực giao, định lý Pythagore đúng.
 
-::: proposition prop:pythagoras (Định lý Pythagoras cho vectơ)
+::: proposition prop:pythagoras (Định lý Pythagore cho vectơ)
 Cho $\mathbf{u}$ và $\mathbf{v}$ là các vectơ trực giao trong $\mathbb{R}^n$. Khi đó $\lVert \mathbf{u} + \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 + \lVert \mathbf{v} \rVert^2$.
 :::
 

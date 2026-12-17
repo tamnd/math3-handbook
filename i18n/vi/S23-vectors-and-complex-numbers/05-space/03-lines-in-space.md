@@ -14,7 +14,7 @@ Phương trình vectơ của Chương 4 không nhắc gì đến mặt phẳng. 
 $$ \mathbf{r} = \mathbf{a} + t\mathbf{d}, \qquad t \text{ là một số thực}, $$
 bây giờ với các vectơ có ba thành phần. Viết theo thành phần, nó cho ba phương trình tham số:
 $$ x = a_1 + t d_1, \qquad y = a_2 + t d_2, \qquad z = a_3 + t d_3. $$ {#eq:space-line}
-Các kết quả của Mục 1 trong Chương 4 vẫn đúng với cùng các chứng minh. Đường thẳng đi qua $A$ và $B$ là $\mathbf{r} = \mathbf{a} + t(\mathbf{b} - \mathbf{a})$, và hai phương trình mô tả cùng một đường thẳng đúng như trong @prop:line-same-line. Điểm gần nhất của một đường thẳng, @prop:line-foot, cũng đúng trong không gian; chứng minh của nó chỉ dùng tích vô hướng và định lý Pythagoras.
+Các kết quả của Mục 1 trong Chương 4 vẫn đúng với cùng các chứng minh. Đường thẳng đi qua $A$ và $B$ là $\mathbf{r} = \mathbf{a} + t(\mathbf{b} - \mathbf{a})$, và hai phương trình mô tả cùng một đường thẳng đúng như trong @prop:line-same-line. Điểm gần nhất của một đường thẳng, @prop:line-foot, cũng đúng trong không gian; chứng minh của nó chỉ dùng tích vô hướng và định lý Pythagore.
 
 ::: example ex:space-line-two-points
 Đường thẳng đi qua $A = (3, 0, 1)$ và $B = (1, 4, 3)$ có vectơ chỉ phương $\mathbf{d} = \mathbf{b} - \mathbf{a} = (-2, 4, 2)$, nên

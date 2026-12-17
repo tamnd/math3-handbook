@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Theo định lý Pythagoras (@prop:coord-length), điểm $z = a + bi$ cách 0 một khoảng $\sqrt{a^2 + b^2}$. Khoảng cách này là độ lớn của một số phức.
+Theo định lý Pythagore (@prop:coord-length), điểm $z = a + bi$ cách 0 một khoảng $\sqrt{a^2 + b^2}$. Khoảng cách này là độ lớn của một số phức.
 
 ::: definition def:plane-modulus (Môđun)
 Ta gọi **môđun** của số phức $z = a + bi$ là số thực

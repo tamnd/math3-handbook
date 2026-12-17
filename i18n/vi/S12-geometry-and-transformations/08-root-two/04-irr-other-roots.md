@@ -8,18 +8,18 @@ reviewed_by: ""
 
 $\sqrt{3}$ có phải là một phân số không? Chứng minh cho $\sqrt{2}$ đã dùng số chẵn, tức là bội của 2. Với $\sqrt{3}$ ta cần bội của 3, và các thừa số nguyên tố cho một chứng minh đúng cho mọi căn cùng một lúc.
 
-Nhắc lại rằng một số nguyên $n > 1$ có một cách phân tích ra thừa số nguyên tố, và mọi cây thừa số của $n$ cho cùng các số nguyên tố với cùng các số mũ. Một số chính phương $m^2$ có phân tích của $m$ viết hai lần. Vậy trong phân tích của một số chính phương, mọi số mũ đều chẵn, và một số chỉ có các số mũ chẵn là một số chính phương. @fig:irr-pairs minh họa điều này bằng các tấm thẻ cho các thừa số nguyên tố.
+Nhắc lại rằng một số tự nhiên $n > 1$ có một cách phân tích ra thừa số nguyên tố, và mọi cây thừa số của $n$ cho cùng các số nguyên tố với cùng các số mũ. Một số chính phương $m^2$ có phân tích của $m$ viết hai lần. Vậy trong phân tích của một số chính phương, mọi số mũ đều chẵn, và một số chỉ có các số mũ chẵn là một số chính phương. @fig:irr-pairs minh họa điều này bằng các tấm thẻ cho các thừa số nguyên tố.
 
 ::: figure fig:irr-pairs {fig=s12-irr-pairs width=0.8}
 (a) Các thừa số nguyên tố của $36 = 2 \cdot 2 \cdot 3 \cdot 3$ ghép thành cặp, nên 36 là bình phương của $2 \cdot 3 = 6$. (b) Các thừa số nguyên tố của $40 = 2 \cdot 2 \cdot 2 \cdot 5$ còn thừa một số 2 và một số 5 không có cặp, nên 40 không phải là số chính phương.
 :::
 
-::: theorem thm:irr-whole-root (Căn của một số nguyên)
-Cho $n$ là một số nguyên. Nếu $n$ là số chính phương thì $\sqrt{n}$ là một số nguyên. Nếu $n$ không phải là số chính phương thì $\sqrt{n}$ là số vô tỉ.
+::: theorem thm:irr-whole-root (Căn của một số tự nhiên)
+Cho $n$ là một số tự nhiên. Nếu $n$ là số chính phương thì $\sqrt{n}$ là một số tự nhiên. Nếu $n$ không phải là số chính phương thì $\sqrt{n}$ là số vô tỉ.
 :::
 
 ::: proof
-Nếu $n = m^2$ với một số nguyên $m$ thì $\sqrt{n} = m$. Bây giờ cho $n$ là một số nguyên không phải là số chính phương, nên $n > 1$. Giả sử $\sqrt{n}$ là số hữu tỉ. Nó dương, nên $\sqrt{n} = \frac{p}{q}$ với các số nguyên $p$ và $q \ge 1$. Khi đó $p^2 = n q^2$. Lấy một số nguyên tố $r$, và đếm số lần nó là thừa số ở mỗi vế. Trong $p^2$ và trong $q^2$, số thừa số $r$ là số chẵn. Ở vế phải, số thừa số $r$ bằng số lượng ấy trong $n$ cộng với số chẵn trong $q^2$. Hai vế là cùng một số, với cùng một phân tích, nên số thừa số $r$ trong $n$ cũng là số chẵn. Điều này đúng với mọi số nguyên tố $r$, nên $n$ là số chính phương. Điều này mâu thuẫn với cách chọn $n$. Vậy $\sqrt{n}$ không phải là một phân số, và nó là số vô tỉ.
+Nếu $n = m^2$ với một số tự nhiên $m$ thì $\sqrt{n} = m$. Bây giờ cho $n$ là một số tự nhiên không phải là số chính phương, nên $n > 1$. Giả sử $\sqrt{n}$ là số hữu tỉ. Nó dương, nên $\sqrt{n} = \frac{p}{q}$ với các số tự nhiên $p$ và $q \ge 1$. Khi đó $p^2 = n q^2$. Lấy một số nguyên tố $r$, và đếm số lần nó là thừa số ở mỗi vế. Trong $p^2$ và trong $q^2$, số thừa số $r$ là số chẵn. Ở vế phải, số thừa số $r$ bằng số lượng ấy trong $n$ cộng với số chẵn trong $q^2$. Hai vế là cùng một số, với cùng một phân tích, nên số thừa số $r$ trong $n$ cũng là số chẵn. Điều này đúng với mọi số nguyên tố $r$, nên $n$ là số chính phương. Điều này mâu thuẫn với cách chọn $n$. Vậy $\sqrt{n}$ không phải là một phân số, và nó là số vô tỉ.
 :::
 
 ::: example ex:irr-roots (Hữu tỉ hay vô tỉ?)

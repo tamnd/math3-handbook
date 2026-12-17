@@ -49,4 +49,4 @@ Nếu bạn làm đúng ít hơn 13 câu, hãy xem đáp án của những câu 
 
 ## Học gì tiếp theo
 
-Cuốn sách tiếp theo là S12 *Hình học và các phép biến hình*. Cuốn đó dùng phương trình để tìm góc và độ dài, đưa vào bình phương và căn bậc hai, và chứng minh định lý Pythagoras. Chữ cái và phương trình của cuốn sách này là công cụ của mọi cuốn sách sau trên giá sách.
+Cuốn sách tiếp theo là S12 *Hình học và các phép biến hình*. Cuốn đó dùng phương trình để tìm góc và độ dài, đưa vào bình phương và căn bậc hai, và chứng minh định lý Pythagore. Chữ cái và phương trình của cuốn sách này là công cụ của mọi cuốn sách sau trên giá sách.

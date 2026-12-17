@@ -26,7 +26,7 @@ vì các tọa độ độc lập với phương sai $\sigma^2$. Số mũ chứa
 
 ## Hợp lý cực đại
 
-Gọi $\hat{\boldsymbol{\beta}} = (X^{\mathsf T}X)^{-1}X^{\mathsf T}\mathbf{y}$ là [[least-squares-estimator|ước lượng bình phương tối thiểu]] và $\operatorname{RSS} = \lVert \mathbf{y} - X\hat{\boldsymbol{\beta}} \rVert^2$. Vectơ phần dư $\mathbf{y} - X\hat{\boldsymbol{\beta}}$ trực giao với các cột của $X$ (@thm:normal-equations). Vậy với mọi $\mathbf{b} \in \mathbb{R}^p$, định lý Pythagoras cho
+Gọi $\hat{\boldsymbol{\beta}} = (X^{\mathsf T}X)^{-1}X^{\mathsf T}\mathbf{y}$ là [[least-squares-estimator|ước lượng bình phương tối thiểu]] và $\operatorname{RSS} = \lVert \mathbf{y} - X\hat{\boldsymbol{\beta}} \rVert^2$. Vectơ phần dư $\mathbf{y} - X\hat{\boldsymbol{\beta}}$ trực giao với các cột của $X$ (@thm:normal-equations). Vậy với mọi $\mathbf{b} \in \mathbb{R}^p$, định lý Pythagore cho
 $$ \lVert \mathbf{y} - X\mathbf{b} \rVert^2 = \operatorname{RSS} + (\hat{\boldsymbol{\beta}} - \mathbf{b})^{\mathsf T} X^{\mathsf T}X (\hat{\boldsymbol{\beta}} - \mathbf{b}) . $$ {#eq:nlm-split}
 Số hạng thứ hai là một [[quadratic-form|dạng toàn phương]] theo $\hat{\boldsymbol{\beta}} - \mathbf{b}$ với ma trận [[positive-definite|xác định dương]] $X^{\mathsf T}X$. Nó bằng không chỉ tại $\mathbf{b} = \hat{\boldsymbol{\beta}}$. Đẳng thức này được dùng lại trong @sec:nlm-ellipsoids, nơi các tập mức của nó trở thành các ellipsoid.
 

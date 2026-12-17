@@ -37,7 +37,7 @@ Tìm mỗi căn bậc hai. Kiểm tra rằng kết quả của bạn không âm 
 :::
 
 ::: exercise exr:sqr-whole-numbers {level=1}
-Mỗi căn sau nằm giữa hai số nguyên nào?
+Mỗi căn sau nằm giữa hai số tự nhiên nào?
 
 1. $\sqrt{30}$
 2. $\sqrt{75}$
@@ -113,7 +113,7 @@ Cho $a \ge 0$ và $b \ge 0$. Chứng minh rằng $\sqrt{a + b} = \sqrt{a} + \sqr
 :::
 
 ::: exercise exr:sqr-gap {level=3}
-Cho $n$ là một số nguyên. Có bao nhiêu số nguyên nằm hẳn giữa $n^2$ và $(n + 1)^2$? Chứng minh rằng không số nào trong chúng là số chính phương.
+Cho $n$ là một số tự nhiên. Có bao nhiêu số tự nhiên nằm hẳn giữa $n^2$ và $(n + 1)^2$? Chứng minh rằng không số nào trong chúng là số chính phương.
 :::
 
 ::: exercise exr:sqr-root-size {level=3}
@@ -125,7 +125,7 @@ Cho $a \ge 0$ và $b \ge 0$. Chứng minh rằng $\sqrt{ab} \le \frac{a + b}{2}$
 :::
 
 ::: exercise exr:sqr-square-and-cube {level=3}
-Số 64 vừa là một số chính phương, $8^2$, vừa là một lập phương, $4^3$. Hãy tìm số nguyên tiếp theo sau 64 vừa là số chính phương vừa là lập phương. Dùng các thừa số nguyên tố để giải thích những số nào có cả hai tính chất.
+Số 64 vừa là một số chính phương, $8^2$, vừa là một lập phương, $4^3$. Hãy tìm số tự nhiên tiếp theo sau 64 vừa là số chính phương vừa là lập phương. Dùng các thừa số nguyên tố để giải thích những số nào có cả hai tính chất.
 :::
 
 ## Cùng trao đổi

@@ -91,7 +91,7 @@ pi := GCD(Int{p, 0}, Int{x, 1}).Normal() // a proper factor of p, of norm p
 Trong mã, `x` đóng vai $c$, và `SqrtMinusOne` tìm nó dưới dạng một lũy thừa $g^{(p-1)/4}$ của một số $g$ không phải số chính phương modulo $p$.
 
 ::: figure fig:ufd-two-squares {fig=a4-ufd-two-squares width=0.95}
-Các số nguyên tố $p < 100$ với $p = 2$ hoặc $p \equiv 1 \pmod 4$. Mỗi số được vẽ thành một hình vuông diện tích $p$ dựng trên cạnh huyền của một tam giác vuông có các cạnh góc vuông $a$ và $b$, trong đó $p = a^2 + b^2$, như trong định lý Pythagoras.
+Các số nguyên tố $p < 100$ với $p = 2$ hoặc $p \equiv 1 \pmod 4$. Mỗi số được vẽ thành một hình vuông diện tích $p$ dựng trên cạnh huyền của một tam giác vuông có các cạnh góc vuông $a$ và $b$, trong đó $p = a^2 + b^2$, như trong định lý Pythagore.
 :::
 
 ## Phân tích một số nguyên Gauss

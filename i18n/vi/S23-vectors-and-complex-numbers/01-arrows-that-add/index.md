@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một chiếc thuyền rời điểm $P$ trên một bờ sông và chạy thẳng sang bờ bên kia với tốc độ 4 km/h. Dòng nước đẩy thuyền xuôi dòng với tốc độ 3 km/h. Trong một giờ, thuyền thực hiện cùng lúc hai dịch chuyển: 4 km theo hướng sang bờ bên kia và 3 km dọc theo dòng sông. @fig:river-opening vẽ hai dịch chuyển này thành hai mũi tên. Thuyền không cập bờ ở điểm đối diện $P$. Nó cập bờ ở $Q$, và đường đi của nó là mũi tên thứ ba, từ $P$ đến $Q$. Theo định lý Pythagoras, mũi tên này dài $\sqrt{4^2 + 3^2} = 5$ km, nên thuyền đi với tốc độ 5 km/h.
+Một chiếc thuyền rời điểm $P$ trên một bờ sông và chạy thẳng sang bờ bên kia với tốc độ 4 km/h. Dòng nước đẩy thuyền xuôi dòng với tốc độ 3 km/h. Trong một giờ, thuyền thực hiện cùng lúc hai dịch chuyển: 4 km theo hướng sang bờ bên kia và 3 km dọc theo dòng sông. @fig:river-opening vẽ hai dịch chuyển này thành hai mũi tên. Thuyền không cập bờ ở điểm đối diện $P$. Nó cập bờ ở $Q$, và đường đi của nó là mũi tên thứ ba, từ $P$ đến $Q$. Theo định lý Pythagore, mũi tên này dài $\sqrt{4^2 + 3^2} = 5$ km, nên thuyền đi với tốc độ 5 km/h.
 
 ::: figure fig:river-opening {fig=s23-river-opening width=0.75}
 Trong một giờ, thuyền đi 4 km sang bờ bên kia và dòng sông đẩy nó 3 km xuôi dòng. Hai dịch chuyển này gộp lại đưa thuyền từ $P$ đến $Q$: một mũi tên có độ dài 5.
@@ -28,7 +28,7 @@ Học xong chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ các tập trước, bạn cần biết phép tịnh tiến trong mặt phẳng, hình bình hành và các đường chéo của nó, tam giác đồng dạng và định lý Pythagoras. Chương này nhắc lại từng điều ở chỗ dùng đến nó.
+Từ các tập trước, bạn cần biết phép tịnh tiến trong mặt phẳng, hình bình hành và các đường chéo của nó, tam giác đồng dạng và định lý Pythagore. Chương này nhắc lại từng điều ở chỗ dùng đến nó.
 
 ::: note {for=teachers}
 Chương này xây dựng vectơ như các dịch chuyển của mặt phẳng (phép tịnh tiến) trước khi có tọa độ, để một vectơ có hướng và độ dài nhưng không có vị trí. Lỗi thường gặp nhất ở giai đoạn này là coi vectơ như một điểm có vị trí cố định; @pit:vector-has-no-place và @exr:vector-or-point xử lý lỗi này, và Chương 2 quay lại với nó qua vectơ vị trí. Lỗi thường gặp thứ hai là cộng các độ dài thay vì cộng các mũi tên (@pit:sum-of-lengths). Các chứng minh dùng tính chất của hình bình hành và tam giác đồng dạng từ các tập hình học; với các trường hợp mà mọi điểm cùng nằm trên một đường thẳng, lớp học có thể chỉ thảo luận ngắn. Mục 1 và Mục 2 mỗi mục vừa một tiết học; Mục 4, với các đường trung tuyến của tam giác, là chỗ đầu tiên vectơ chứng minh một định lý hình học, và nên dành trọn một tiết cho mục này.

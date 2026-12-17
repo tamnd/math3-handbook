@@ -64,7 +64,7 @@ Kim viết diện tích mặt ngoài của một quả bóng là $\frac{4}{3}\pi
 :::
 
 ::: check chk:cone-sphere-area
-1. Tìm diện tích mặt ngoài của một quả bóng bán kính 10 cm. Hãy cho đáp số theo $\pi$, và làm tròn đến số nguyên gần nhất.
+1. Tìm diện tích mặt ngoài của một quả bóng bán kính 10 cm. Hãy cho đáp số theo $\pi$, và làm tròn đến số tự nhiên gần nhất.
 2. Một quả bóng có thể tích $288\pi\ \text{cm}^3$. Tìm bán kính của nó.
 3. Bán kính của một quả bóng được nhân với 3. Diện tích mặt ngoài và thể tích của nó lớn gấp bao nhiêu lần?
 :::

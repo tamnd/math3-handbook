@@ -46,7 +46,7 @@ Phần thứ hai của chứng minh lấy một sự kiện từ hình học: v�
 Đường cong $y = x^2$ với $x \ge 0$ đi lên không có chỗ hở. Nó gặp đường thẳng $y = 40$ tại một điểm. Điểm này nằm phía trên $\sqrt{40}$, một số nằm giữa 6 và 7.
 :::
 
-Chứng minh không nói rằng $\sqrt{a}$ là một số nguyên hay một phân số. Thường thì nó không phải cả hai. Chương 8 chứng minh rằng $\sqrt{2}$ không phải là một phân số (@thm:irr-root-two).
+Chứng minh không nói rằng $\sqrt{a}$ là một số tự nhiên hay một phân số. Thường thì nó không phải cả hai. Chương 8 chứng minh rằng $\sqrt{2}$ không phải là một phân số (@thm:irr-root-two).
 
 ## Bình phương và lấy căn
 

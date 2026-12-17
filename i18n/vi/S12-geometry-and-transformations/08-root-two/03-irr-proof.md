@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Chứng minh dùng số chẵn và số lẻ. Một số nguyên là số chẵn khi nó bằng $2k$ với một số nguyên $k$, và là số lẻ khi nó bằng $2k + 1$. Mỗi số nguyên là số chẵn hoặc số lẻ, và không thể là cả hai.
+Chứng minh dùng số chẵn và số lẻ. Một số tự nhiên là số chẵn khi nó bằng $2k$ với một số tự nhiên $k$, và là số lẻ khi nó bằng $2k + 1$. Mỗi số tự nhiên là số chẵn hoặc số lẻ, và không thể là cả hai.
 
 ::: proposition prop:irr-odd-square (Bình phương của một số lẻ)
 Bình phương của một số lẻ là một số lẻ. Vậy nếu $p^2$ chẵn thì $p$ chẵn.
@@ -31,7 +31,7 @@ Một hình vuông 7 nhân 7 chấm, với $k = 3$. Bốn khối 3 nhân 3 chấ
 Chứng minh của định lý tiếp theo có một dạng mà bạn chưa gặp nhiều. Để chứng minh một câu là đúng, hãy giả sử rằng nó sai. Sau đó lập luận từng bước cho đến khi bạn được một câu không thể xảy ra, chẳng hạn “số này vừa chẵn vừa lẻ”. Một lập luận đúng không thể bắt đầu từ một câu đúng và kết thúc ở một câu không thể xảy ra. Vậy giả sử ban đầu là sai, và câu đó đúng. Dạng này là chứng minh phản chứng.
 
 ::: theorem thm:irr-root-two ($\sqrt{2}$ không phải là một phân số)
-Không có các số nguyên $p$ và $q \ge 1$ thỏa mãn $\left(\frac{p}{q}\right)^2 = 2$. Vậy $\sqrt{2}$ không phải là một phân số.
+Không có các số tự nhiên $p$ và $q \ge 1$ thỏa mãn $\left(\frac{p}{q}\right)^2 = 2$. Vậy $\sqrt{2}$ không phải là một phân số.
 :::
 
 ::: proof
@@ -44,7 +44,7 @@ Giả sử có các số như vậy. Mỗi phân số có một dạng tối gi�
 Các bước chứng minh @thm:irr-root-two. Giả sử nằm trong ô đầu tiên. Mỗi mũi tên là một bước. Ô cuối cùng nói rằng phân số không tối giản, điều này mâu thuẫn với ô đầu tiên.
 :::
 
-Vì sao ta đòi hỏi phân số tối giản? Không có điều đó, chứng minh chỉ cho thấy $p$ và $q$ đều chẵn. Khi đó $\frac{p}{q} = \frac{p/2}{q/2}$, và phân số này có mẫu nhỏ hơn, nên ta có thể làm lại các bước đó. Các mẫu số ngày càng nhỏ hơn, nhưng một số nguyên $q \ge 1$ không thể nhỏ đi mãi mãi. Phân số tối giản gộp tất cả các bước này thành một.
+Vì sao ta đòi hỏi phân số tối giản? Không có điều đó, chứng minh chỉ cho thấy $p$ và $q$ đều chẵn. Khi đó $\frac{p}{q} = \frac{p/2}{q/2}$, và phân số này có mẫu nhỏ hơn, nên ta có thể làm lại các bước đó. Các mẫu số ngày càng nhỏ hơn, nhưng một số tự nhiên $q \ge 1$ không thể nhỏ đi mãi mãi. Phân số tối giản gộp tất cả các bước này thành một.
 
 ::: definition def:irr-irrational (Số vô tỉ)
 Một số trên trục số không phải là số hữu tỉ là một **số vô tỉ**.
@@ -54,7 +54,7 @@ Số $\sqrt{2}$ dương, nên nếu nó là số hữu tỉ thì nó là một p
 
 ## Một chứng minh bằng các hình vuông
 
-Còn có một chứng minh bằng hình vẽ. Giả sử $p^2 = 2q^2$ với các số nguyên $p > q \ge 1$, và lấy $p$ nhỏ nhất như vậy. Vẽ một hình vuông cạnh $p$, và đặt hai hình vuông cạnh $q$ vào hai góc của nó, như trong @fig:irr-squares-proof.
+Còn có một chứng minh bằng hình vẽ. Giả sử $p^2 = 2q^2$ với các số tự nhiên $p > q \ge 1$, và lấy $p$ nhỏ nhất như vậy. Vẽ một hình vuông cạnh $p$, và đặt hai hình vuông cạnh $q$ vào hai góc của nó, như trong @fig:irr-squares-proof.
 
 ::: figure fig:irr-squares-proof {fig=s12-irr-squares-proof width=0.45}
 Một hình vuông cạnh $p$ với hai hình vuông cạnh $q$ ở hai góc đối nhau. Chúng chồng lên nhau trong một hình vuông cạnh $2q - p$, và chừa ra hai hình vuông ở góc cạnh $p - q$ không bị phủ.
@@ -64,7 +64,7 @@ Hai hình vuông cạnh $q$ có tổng diện tích $2q^2 = p^2$, bằng diện 
 $$
 (2q - p)^2 = 2(p - q)^2 .
 $$
-Các số $2q - p$ và $p - q$ là số nguyên. Chúng khác 0, vì $q < p < 2q$, suy ra từ $q^2 < p^2 < 4q^2$. Và $2q - p < p$. Vậy ta có một nghiệm nhỏ hơn, và điều này mâu thuẫn với cách chọn $p$.
+Các số $2q - p$ và $p - q$ là số tự nhiên. Chúng khác 0, vì $q < p < 2q$, suy ra từ $q^2 < p^2 < 4q^2$. Và $2q - p < p$. Vậy ta có một nghiệm nhỏ hơn, và điều này mâu thuẫn với cách chọn $p$.
 
 ::: check chk:irr-proof
 1. $15^2$ chẵn hay lẻ? Hãy trả lời mà không tính nó.

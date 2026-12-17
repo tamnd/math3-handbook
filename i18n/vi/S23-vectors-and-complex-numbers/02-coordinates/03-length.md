@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-[[length>|Độ dài]] $\lVert \mathbf{v} \rVert$ của một vectơ là độ dài của mỗi mũi tên của nó (Chương 1). Với thành phần, định lý Pythagoras giúp ta tính độ dài này.
+[[length>|Độ dài]] $\lVert \mathbf{v} \rVert$ của một vectơ là độ dài của mỗi mũi tên của nó (Chương 1). Với thành phần, định lý Pythagore giúp ta tính độ dài này.
 
 ::: proposition prop:coord-length (Độ dài theo thành phần)
 Cho $\mathbf{v} = (a, b)$. Khi đó
@@ -14,7 +14,7 @@ $$ \lVert \mathbf{v} \rVert = \sqrt{a^2 + b^2}. $$ {#eq:coord-length}
 :::
 
 ::: proof
-Vẽ mũi tên của $\mathbf{v}$ từ $O$ đến điểm $V = (a, b)$, và gọi $V_1 = (a, 0)$. Nếu $a$ và $b$ đều khác 0 thì $O V_1 V$ là một tam giác vuông tại $V_1$ (@fig:coord-length). Hai cạnh góc vuông của nó dài $|a|$ và $|b|$, còn cạnh huyền chính là mũi tên. Theo định lý Pythagoras, $\lVert \mathbf{v} \rVert^2 = |a|^2 + |b|^2 = a^2 + b^2$. Nếu $a = 0$ hoặc $b = 0$, mũi tên nằm trên một trục và độ dài của nó là $|b|$ hoặc $|a|$, và số đó vẫn bằng $\sqrt{a^2 + b^2}$.
+Vẽ mũi tên của $\mathbf{v}$ từ $O$ đến điểm $V = (a, b)$, và gọi $V_1 = (a, 0)$. Nếu $a$ và $b$ đều khác 0 thì $O V_1 V$ là một tam giác vuông tại $V_1$ (@fig:coord-length). Hai cạnh góc vuông của nó dài $|a|$ và $|b|$, còn cạnh huyền chính là mũi tên. Theo định lý Pythagore, $\lVert \mathbf{v} \rVert^2 = |a|^2 + |b|^2 = a^2 + b^2$. Nếu $a = 0$ hoặc $b = 0$, mũi tên nằm trên một trục và độ dài của nó là $|b|$ hoặc $|a|$, và số đó vẫn bằng $\sqrt{a^2 + b^2}$.
 :::
 
 ::: lean prop:coord-length
@@ -41,7 +41,7 @@ Khoảng cách $AB$ là độ dài của mũi tên từ $A$ đến $B$, và theo
 ::: example ex:coord-triangle-sides
 Cho $A = (1, 1)$, $B = (5, 3)$ và $C = (0, 3)$. Khi đó $\overrightarrow{AB} = (4, 2)$, $\overrightarrow{AC} = (-1, 2)$ và $\overrightarrow{BC} = (-5, 0)$. Vậy
 $$ AB = \sqrt{20}, \qquad AC = \sqrt{5}, \qquad BC = 5. $$
-Vì $AB^2 + AC^2 = 20 + 5 = 25 = BC^2$ nên theo định lý Pythagoras đảo, góc tại $A$ là góc vuông. Chương 3 cho một phép thử góc vuông ngắn gọn hơn.
+Vì $AB^2 + AC^2 = 20 + 5 = 25 = BC^2$ nên theo định lý Pythagore đảo, góc tại $A$ là góc vuông. Chương 3 cho một phép thử góc vuông ngắn gọn hơn.
 :::
 
 ## Vectơ đơn vị
@@ -71,7 +71,7 @@ Hai sợi dây kéo một cái cột. Sợi thứ nhất kéo với lực 10 N t
 
 Theo @eq:coord-polar, các lực là
 $$ \mathbf{F}_1 = 10\begin{bmatrix} \cos 30^\circ \\ \sin 30^\circ \end{bmatrix} \approx \begin{bmatrix} 8.66 \\ 5 \end{bmatrix}, \qquad \mathbf{F}_2 = 8\begin{bmatrix} \cos 120^\circ \\ \sin 120^\circ \end{bmatrix} \approx \begin{bmatrix} -4 \\ 6.93 \end{bmatrix}. $$
-Hợp lực là $\mathbf{F}_1 + \mathbf{F}_2 \approx (4.66, 11.93)$, có độ lớn $\sqrt{4.66^2 + 11.93^2} \approx 12.8$ N. Hai hướng lệch nhau $90^\circ$, nên định lý Pythagoras cho cùng độ dài đó: $\sqrt{10^2 + 8^2} = \sqrt{164} \approx 12.8$. @fig:coord-angle vẽ các lực.
+Hợp lực là $\mathbf{F}_1 + \mathbf{F}_2 \approx (4.66, 11.93)$, có độ lớn $\sqrt{4.66^2 + 11.93^2} \approx 12.8$ N. Hai hướng lệch nhau $90^\circ$, nên định lý Pythagore cho cùng độ dài đó: $\sqrt{10^2 + 8^2} = \sqrt{164} \approx 12.8$. @fig:coord-angle vẽ các lực.
 :::
 
 ::: figure fig:coord-angle {fig=s23-coord-angle width=0.55}

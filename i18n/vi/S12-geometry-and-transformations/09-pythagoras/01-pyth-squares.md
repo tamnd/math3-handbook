@@ -50,7 +50,7 @@ Ghi các kết quả vào một bảng.
 | 2 và 3 | $4 + 9 = 13$ | 13 |
 | 3 và 4 | $9 + 16 = 25$ | 25 |
 
-Mỗi hàng cho cùng một quy luật. Nhưng ba hàng không phải là một chứng minh. Chương 8 đã chỉ ra rằng một cuộc tìm kiếm có thể tìm thấy nhiều trường hợp mà vẫn bỏ lỡ sự thật. Ta cần một lý do đúng với mọi tam giác vuông, với các cạnh góc vuông có độ dài bất kỳ, kể cả những độ dài không phải là số nguyên.
+Mỗi hàng cho cùng một quy luật. Nhưng ba hàng không phải là một chứng minh. Chương 8 đã chỉ ra rằng một cuộc tìm kiếm có thể tìm thấy nhiều trường hợp mà vẫn bỏ lỡ sự thật. Ta cần một lý do đúng với mọi tam giác vuông, với các cạnh góc vuông có độ dài bất kỳ, kể cả những độ dài không phải là số tự nhiên.
 
 ## Một tam giác không có góc vuông
 

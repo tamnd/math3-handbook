@@ -27,7 +27,7 @@ Sau chương này, bạn có thể:
 - phát biểu và chứng minh định lý Pythagore, và giải thích từng bước của chứng minh;
 - tìm cạnh thứ ba của một tam giác vuông từ hai cạnh kia, và viết đáp số chính xác bằng một căn;
 - dựa vào ba cạnh của một tam giác, quyết định tam giác đó có một góc vuông, một góc tù hay chỉ có các góc nhọn;
-- tạo ra các bộ ba Pythagore, và vẽ $\sqrt{n}$ thành một độ dài với mỗi số nguyên $n$.
+- tạo ra các bộ ba Pythagore, và vẽ $\sqrt{n}$ thành một độ dài với mỗi số tự nhiên $n$.
 
 ## Những gì bạn cần
 

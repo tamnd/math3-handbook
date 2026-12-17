@@ -12,7 +12,7 @@ Bình phương của một số $x$ là $x^2 = x \cdot x$, lũy thừa của $x$
 Các hình vuông có cạnh 1, 2, 3, 4 và 5. Một hình vuông cạnh $n$ gồm $n$ hàng, mỗi hàng $n$ ô vuông đơn vị, nên diện tích của nó là $n^2$.
 :::
 
-Bình phương của các số nguyên là các số chính phương $0, 1, 4, 9, 16, 25, 36$ và cứ thế tiếp tục. Bạn dùng chúng trong mọi mục của chương này, nên thuộc chúng sẽ có ích. Bảng dưới đây cho các bình phương từ $11^2$ đến $20^2$.
+Bình phương của các số tự nhiên là các số chính phương $0, 1, 4, 9, 16, 25, 36$ và cứ thế tiếp tục. Bạn dùng chúng trong mọi mục của chương này, nên thuộc chúng sẽ có ích. Bảng dưới đây cho các bình phương từ $11^2$ đến $20^2$.
 
 | $n$ | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

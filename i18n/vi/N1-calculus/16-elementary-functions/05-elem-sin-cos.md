@@ -40,7 +40,7 @@ Vậy $\sin'' = -\sin$ và $\cos'' = -\cos$. Cả hai hàm đều là nghiệm c
 
 Phương pháp của chứng minh tiếp theo rất đáng học. Để chứng minh hai biểu thức bằng nhau, hãy chứng minh rằng hiệu của chúng có đạo hàm bằng 0 và bằng 0 tại một điểm.
 
-::: proposition prop:sin-sq-add-cos-sq (Hệ thức Pythagoras cho sin và côsin)
+::: proposition prop:sin-sq-add-cos-sq (Hệ thức Pythagore cho sin và côsin)
 Với mọi số thực $x$, $\sin^2 x + \cos^2 x = 1$. Nói riêng, $|\sin x| \le 1$ và $|\cos x| \le 1$.
 :::
 

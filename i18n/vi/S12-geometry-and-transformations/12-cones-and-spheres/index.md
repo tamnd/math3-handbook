@@ -12,7 +12,7 @@ reviewed_by: ""
 Hai cốc giấy có cùng chiều rộng 6 cm và cùng chiều cao 9 cm. Cốc hình nón dựng ngược mũi. Cốc tròn có đáy phẳng.
 :::
 
-Minh rót nước của một cốc tròn sang các cốc hình nón. Bạn ấy rót đầy được bao nhiêu cốc hình nón? Nhìn từ bên cạnh, cốc hình nón trông lớn bằng cốc tròn, nên có người đoán là “một”. Người khác đoán là “hai”, vì cốc hình nón hẹp ở phía dưới. Trong chương này, bạn sẽ tìm ra câu trả lời chính xác, và thấy vì sao nó là một số nguyên.
+Minh rót nước của một cốc tròn sang các cốc hình nón. Bạn ấy rót đầy được bao nhiêu cốc hình nón? Nhìn từ bên cạnh, cốc hình nón trông lớn bằng cốc tròn, nên có người đoán là “một”. Người khác đoán là “hai”, vì cốc hình nón hẹp ở phía dưới. Trong chương này, bạn sẽ tìm ra câu trả lời chính xác, và thấy vì sao nó là một số tự nhiên.
 
 Ở Chương 11, bạn đã tìm thể tích của hình lăng trụ và của hình trụ: diện tích đáy nhân chiều cao. Hình chóp và hình nón cũng có đáy, nhưng chúng hẹp dần lên đến một điểm. Hình cầu thì hoàn toàn không có đáy. Trong chương này, bạn tìm thể tích của ba vật thể này bằng nguyên lý Cavalieri. Sau đó bạn tìm diện tích mặt cong của hình nón và của hình cầu. Trên đường đi, bạn gặp hai phát hiện cổ của Archimedes, người tự hào về một trong hai phát hiện đến mức muốn khắc nó lên mộ của mình.
 

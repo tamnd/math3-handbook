@@ -28,7 +28,7 @@ Khi học xong cuốn sách, bạn tìm được phương trình của đường
 
 Cuốn sách dành cho học sinh lớp 8, và cho người lớn muốn học lại toán. Nhiều người lớn nhớ $y = mx + b$ như một công thức không có nghĩa. Ở đây mỗi chữ cái có một nghĩa mà bạn nhìn thấy được trên đồ thị, và bạn tìm được mỗi số từ một bảng hoặc một câu chuyện. Nếu bạn là một người lớn như vậy, trước hết hãy làm bài kiểm tra “Bạn đã sẵn sàng chưa?” ở những trang tiếp theo. Bài này mất khoảng 30 phút. Nó cho bạn biết bạn có thể bắt đầu từ Chương 1 không, hay cần đọc chương nào của một cuốn sách trước.
 
-Bạn cần tính toán với số âm và phân số, biểu diễn điểm ở cả bốn góc phần tư, và giải phương trình bậc nhất một ẩn. Bạn cần tỉ số, tỉ suất đơn vị và quan hệ tỉ lệ thuận. Từ hình học, bạn cần tam giác đồng dạng và định lý Pythagoras. Từ dữ liệu, bạn cần số trung bình của một dãy số. Bài kiểm tra xem lại từng kiến thức đó.
+Bạn cần tính toán với số âm và phân số, biểu diễn điểm ở cả bốn góc phần tư, và giải phương trình bậc nhất một ẩn. Bạn cần tỉ số, tỉ suất đơn vị và quan hệ tỉ lệ thuận. Từ hình học, bạn cần tam giác đồng dạng và định lý Pythagore. Từ dữ liệu, bạn cần số trung bình của một dãy số. Bài kiểm tra xem lại từng kiến thức đó.
 
 ## Một chương gồm những gì
 

@@ -6,15 +6,15 @@ translator: agent
 reviewed_by: ""
 ---
 
-Định lý Pythagoras, bất đẳng thức Cauchy-Schwarz và cơ sở trực chuẩn chuyển sang từ A1 với vài chỗ sửa nhỏ, và các chỗ sửa đều đến từ một công thức. Với các vectơ $u$ và $v$, các quy tắc của @def:cip-hermitian-inner-product cho
+Định lý Pythagore, bất đẳng thức Cauchy-Schwarz và cơ sở trực chuẩn chuyển sang từ A1 với vài chỗ sửa nhỏ, và các chỗ sửa đều đến từ một công thức. Với các vectơ $u$ và $v$, các quy tắc của @def:cip-hermitian-inner-product cho
 $$ \lVert u + v \rVert^2 = \langle u + v, u + v \rangle = \lVert u \rVert^2 + \langle u, v \rangle + \langle v, u \rangle + \lVert v \rVert^2 = \lVert u \rVert^2 + 2\operatorname{Re}\langle u, v \rangle + \lVert v \rVert^2 , $$ {#eq:cip-expand}
 vì $a + \overline{a} = 2\operatorname{Re} a$. Chỉ phần thực của $\langle u, v \rangle$ xuất hiện, và thay đổi này chạy suốt mục.
 
-## Độ dài và định lý Pythagoras
+## Độ dài và định lý Pythagore
 
 Độ dài thỏa $\lVert cv \rVert = |c|\,\lVert v \rVert$ với mọi số phức $c$, vì $\langle cv, cv \rangle = \overline{c}c\langle v, v \rangle = |c|^2\lVert v \rVert^2$. Nói riêng $\lVert iv \rVert = \lVert v \rVert$, như @fig:cip-c2-vector đã cho thấy.
 
-Nếu $u$ và $v$ trực giao thì @eq:cip-expand cho $\lVert u + v \rVert^2 = \lVert u \rVert^2 + \lVert v \rVert^2$. Trên $\mathbb{R}$ chiều ngược lại cũng đúng, nhưng trên $\mathbb{C}$ thì sai. Trong $\mathbb{C}^1$ lấy $u = 1$ và $v = i$. Khi đó $\lVert u + v \rVert^2 = |1 + i|^2 = 2 = \lVert u \rVert^2 + \lVert v \rVert^2$, nhưng $\langle u, v \rangle = \overline{1}\,i = i \neq 0$. Định lý Pythagoras chỉ thấy phần thực của $\langle u, v \rangle$.
+Nếu $u$ và $v$ trực giao thì @eq:cip-expand cho $\lVert u + v \rVert^2 = \lVert u \rVert^2 + \lVert v \rVert^2$. Trên $\mathbb{R}$ chiều ngược lại cũng đúng, nhưng trên $\mathbb{C}$ thì sai. Trong $\mathbb{C}^1$ lấy $u = 1$ và $v = i$. Khi đó $\lVert u + v \rVert^2 = |1 + i|^2 = 2 = \lVert u \rVert^2 + \lVert v \rVert^2$, nhưng $\langle u, v \rangle = \overline{1}\,i = i \neq 0$. Định lý Pythagore chỉ thấy phần thực của $\langle u, v \rangle$.
 
 Phân tích trực giao của A1 chuyển sang được với hệ số ở đúng vị trí. Cho $e \neq 0$ và đặt $c = \langle e, v \rangle / \lVert e \rVert^2$. Khi đó
 $$ \langle e, v - ce \rangle = \langle e, v \rangle - c\,\lVert e \rVert^2 = 0 , $$
@@ -29,7 +29,7 @@ Dấu bằng xảy ra khi và chỉ khi một trong hai vectơ $u$ và $v$ là b
 :::
 
 ::: proof
-Nếu $u = 0$, cả hai vế bằng 0, và $u = 0 \cdot v$. Cho $u \neq 0$. Viết $v = cu + w$ như trên, với $c = \langle u, v \rangle / \lVert u \rVert^2$ và $w$ trực giao với $u$. Các vectơ $cu$ và $w$ trực giao, nên định lý Pythagoras cho
+Nếu $u = 0$, cả hai vế bằng 0, và $u = 0 \cdot v$. Cho $u \neq 0$. Viết $v = cu + w$ như trên, với $c = \langle u, v \rangle / \lVert u \rVert^2$ và $w$ trực giao với $u$. Các vectơ $cu$ và $w$ trực giao, nên định lý Pythagore cho
 $$ \lVert v \rVert^2 = |c|^2\lVert u \rVert^2 + \lVert w \rVert^2 \ge |c|^2\lVert u \rVert^2 = \frac{|\langle u, v \rangle|^2}{\lVert u \rVert^2} . $$
 Nhân với $\lVert u \rVert^2$ và lấy căn bậc hai. Dấu bằng xảy ra khi và chỉ khi $w = 0$, tức là $v = cu$ là một bội của $u$.
 :::
@@ -80,7 +80,7 @@ với dấu bằng khi và chỉ khi $v$ nằm trong bao tuyến tính của $e_
 :::
 
 ::: proof
-Cho $U$ là bao tuyến tính của danh sách. Theo định lý Pythagoras, $\lVert v \rVert^2 = \lVert P_Uv \rVert^2 + \lVert v - P_Uv \rVert^2$, và $\lVert P_Uv \rVert^2 = \sum_k |\langle e_k, v \rangle|^2$ theo @eq:cip-parseval trong $U$. Dấu bằng xảy ra khi và chỉ khi $v = P_Uv$.
+Cho $U$ là bao tuyến tính của danh sách. Theo định lý Pythagore, $\lVert v \rVert^2 = \lVert P_Uv \rVert^2 + \lVert v - P_Uv \rVert^2$, và $\lVert P_Uv \rVert^2 = \sum_k |\langle e_k, v \rangle|^2$ theo @eq:cip-parseval trong $U$. Dấu bằng xảy ra khi và chỉ khi $v = P_Uv$.
 :::
 
 Bất đẳng thức Bessel quan trọng trong các không gian hàm, nơi không có phần hữu hạn nào của danh sách $e_k$ của @ex:cip-functions là một cơ sở. @sec:cip-fourier dùng nó ở đó.

@@ -15,7 +15,7 @@ reviewed_by: ""
 ::: answer chk:irr-search
 1. $p = 4$, vì $\frac{4}{3} \approx 1.33$ gần hơn $\frac{5}{3} \approx 1.67$. Khi đó $p^2 - 2q^2 = 16 - 18 = -2$.
 2. $\left(\frac{7}{5}\right)^2 = \frac{49}{25} = 1.96$, nhỏ hơn 2.
-3. Bạn ấy chưa thử các mẫu số lớn hơn 1000. Một trong số đó có thể đúng. Một cuộc tìm kiếm không thể thử hết mọi số nguyên.
+3. Bạn ấy chưa thử các mẫu số lớn hơn 1000. Một trong số đó có thể đúng. Một cuộc tìm kiếm không thể thử hết mọi số tự nhiên.
 :::
 
 ::: answer chk:irr-proof
@@ -68,7 +68,7 @@ $1.7^2 = 2.89$ và $1.8^2 = 3.24$, nên $1.7 < \sqrt{3} < 1.8$. Sau đó $1.73^2
 :::
 
 ::: solution exr:irr-root-three
-Mỗi số nguyên có dạng $3k$, $3k + 1$ hoặc $3k + 2$. Các bình phương là $(3k + 1)^2 = 3(3k^2 + 2k) + 1$ và $(3k + 2)^2 = 3(3k^2 + 4k + 1) + 1$. Không số nào là bội của 3. Vậy nếu $p^2$ là bội của 3 thì $p$ là bội của 3. Bây giờ giả sử $\frac{p}{q}$ tối giản và $p^2 = 3q^2$. Khi đó $p^2$ là bội của 3, nên $p = 3m$. Khi đó $9m^2 = 3q^2$, nên $q^2 = 3m^2$, và $q$ cũng là bội của 3. Điều này mâu thuẫn với giả thiết phân số tối giản.
+Mỗi số tự nhiên có dạng $3k$, $3k + 1$ hoặc $3k + 2$. Các bình phương là $(3k + 1)^2 = 3(3k^2 + 2k) + 1$ và $(3k + 2)^2 = 3(3k^2 + 4k + 1) + 1$. Không số nào là bội của 3. Vậy nếu $p^2$ là bội của 3 thì $p$ là bội của 3. Bây giờ giả sử $\frac{p}{q}$ tối giản và $p^2 = 3q^2$. Khi đó $p^2$ là bội của 3, nên $p = 3m$. Khi đó $9m^2 = 3q^2$, nên $q^2 = 3m^2$, và $q$ cũng là bội của 3. Điều này mâu thuẫn với giả thiết phân số tối giản.
 :::
 
 ::: solution exr:irr-factors

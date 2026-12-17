@@ -30,7 +30,7 @@ Thứ tự của hai điểm không quan trọng, vì $|a - c| = |c - a|$. Giá 
 Ben tính khoảng cách từ $(-3, 2)$ đến $(3, 2)$ là $3 - 3 = 0$. Bạn ấy bỏ mất dấu âm của $-3$. Khoảng cách bằng 0 có nghĩa là hai điểm trùng nhau, nhưng chúng nằm ở hai phía của trục $y$. Hiệu của các tọa độ thứ nhất là $-3 - 3 = -6$, và khoảng cách là giá trị tuyệt đối của nó, 6.
 :::
 
-Quy tắc này chỉ dành cho hai điểm nằm trên cùng một đường nằm ngang hoặc cùng một đường thẳng đứng. Các điểm $(0, 0)$ và $(3, 4)$ không nằm trên đường nào như vậy, và khoảng cách của chúng không phải là $|0 - 3|$ hay $|0 - 4|$. Khoảng cách của chúng là 5, nhưng quy tắc để tính nó đến cùng với định lý Pythagoras ở S12.
+Quy tắc này chỉ dành cho hai điểm nằm trên cùng một đường nằm ngang hoặc cùng một đường thẳng đứng. Các điểm $(0, 0)$ và $(3, 4)$ không nằm trên đường nào như vậy, và khoảng cách của chúng không phải là $|0 - 3|$ hay $|0 - 4|$. Khoảng cách của chúng là 5, nhưng quy tắc để tính nó đến cùng với định lý Pythagore ở S12.
 
 ## Hình chữ nhật trên mặt phẳng
 

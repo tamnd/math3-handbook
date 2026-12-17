@@ -119,7 +119,7 @@ Chứng minh rằng mọi ma trận trực giao $Q$ cỡ $n \times n$ là tích 
 
 ## Cùng trao đổi
 
-- Hãy giải thích cho một người bạn vì sao điểm của một mặt phẳng gần nhất với một điểm nằm phía trên nó là chân đường vuông góc. Dùng một tờ giấy làm mặt phẳng, một cây bút làm sai số, và định lý Pythagoras.
+- Hãy giải thích cho một người bạn vì sao điểm của một mặt phẳng gần nhất với một điểm nằm phía trên nó là chân đường vuông góc. Dùng một tờ giấy làm mặt phẳng, một cây bút làm sai số, và định lý Pythagore.
 - Cùng một người bạn, hãy thảo luận xem hai hàm số trực giao nghĩa là gì. Vẽ $1$ và $x - \tfrac12$ trên $[0, 1]$ và chỉ ra chỗ các diện tích triệt tiêu nhau, rồi thử với $\sin x$ và $\cos x$ trên $[-\pi, \pi]$.
 - Hãy giải thích vì sao một máy tính tính được $A = QR$ một cách chính xác sẽ không cần quan tâm nó dùng Gram-Schmidt hay phép phản xạ, và vì sao một máy tính thực thì cần quan tâm.
 - Một dự án nhỏ: viết một chương trình chạy Gram-Schmidt trên các cột của một ma trận do bạn nhập vào, và in ra $Q$, $R$ và $\lVert Q^{\mathsf T}Q - I \rVert$. Thử nó trên các ma trận Hilbert của @sec:cost và trên một ma trận có các phần tử ngẫu nhiên, rồi cho người khác thấy sự khác biệt.

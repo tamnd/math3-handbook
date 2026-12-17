@@ -62,7 +62,7 @@ Các số Mersenne lớn có một phép thử nguyên tố nhanh, do Lucas và 
 
 Chưa ai biết một số hoàn hảo lẻ nào, và cũng chưa ai chứng minh được rằng không có số nào như vậy. @exr:arf-odd-perfect cho thấy một số hoàn hảo lẻ có ít nhất ba ước nguyên tố phân biệt, và người ta còn biết nhiều hơn thế. Câu hỏi này là một trong những bài toán mở lâu đời nhất của toán học.
 
-Một câu hỏi liên quan có từ thời những người theo trường phái Pythagoras. Hai số phân biệt $m$ và $n$ tạo thành một cặp số thân thiết nếu mỗi số bằng tổng các ước thực sự của số kia, tức là nếu $\sigma(m) - m = n$ và $\sigma(n) - n = m$. Cặp nhỏ nhất là $(220, 284)$:
+Một câu hỏi liên quan có từ thời những người theo trường phái Pythagore. Hai số phân biệt $m$ và $n$ tạo thành một cặp số thân thiết nếu mỗi số bằng tổng các ước thực sự của số kia, tức là nếu $\sigma(m) - m = n$ và $\sigma(n) - n = m$. Cặp nhỏ nhất là $(220, 284)$:
 $$
 220 = 2^2 \cdot 5 \cdot 11, \quad \sigma(220) = 7 \cdot 6 \cdot 12 = 504 = 220 + 284; \qquad 284 = 2^2 \cdot 71, \quad \sigma(284) = 7 \cdot 72 = 504 .
 $$

@@ -14,7 +14,7 @@ Trong cuốn sách này, một chữ cái như $a$ thay cho “một số bất 
 
 ## S12 *Hình học và các phép biến hình*
 
-Chương 11 đã vẽ ảnh đối xứng qua các trục và qua gốc tọa độ. S12 tịnh tiến, lật và quay các hình trong mặt phẳng, và tìm khoảng cách giữa hai điểm bất kỳ bằng định lý Pythagoras. Các căn bậc hai của S12 đến từ các bình phương của Chương 10.
+Chương 11 đã vẽ ảnh đối xứng qua các trục và qua gốc tọa độ. S12 tịnh tiến, lật và quay các hình trong mặt phẳng, và tìm khoảng cách giữa hai điểm bất kỳ bằng định lý Pythagore. Các căn bậc hai của S12 đến từ các bình phương của Chương 10.
 
 ## S13 *Dữ liệu và xác suất*
 

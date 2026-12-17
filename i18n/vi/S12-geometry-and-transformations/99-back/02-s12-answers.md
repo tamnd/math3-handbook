@@ -24,7 +24,7 @@ reviewed_by: ""
 12. $7^2 = 49$, $(-3)^2 = 9$, $0.5^2 = 0.25$ và $\left(\frac{2}{3}\right)^2 = \frac{4}{9}$. (S10, Chương 10.)
 13. Hai điểm nằm trên đường thẳng nằm ngang $y = 3$. Khoảng cách giữa chúng là $|2 - (-4)| = 6$ đơn vị. (S10, Chương 11.)
 14. Ảnh qua trục $x$ là $(4, 1)$. Ảnh qua trục $y$ là $(-4, -1)$. (S10, Chương 11.)
-15. $72 = 2 \cdot 2 \cdot 2 \cdot 3 \cdot 3 = 2^3 \cdot 3^2$. Nó không phải là số chính phương, vì số nguyên tố 2 xuất hiện một số lẻ lần. Ngoài ra $8^2 = 64$ và $9^2 = 81$, và không có số nguyên nào nằm giữa 8 và 9. (S10, Chương 7, và S8, Chương 2.)
+15. $72 = 2 \cdot 2 \cdot 2 \cdot 3 \cdot 3 = 2^3 \cdot 3^2$. Nó không phải là số chính phương, vì số nguyên tố 2 xuất hiện một số lẻ lần. Ngoài ra $8^2 = 64$ và $9^2 = 81$, và không có số tự nhiên nào nằm giữa 8 và 9. (S10, Chương 7, và S8, Chương 2.)
 
 ## Bài kiểm tra cột mốc
 

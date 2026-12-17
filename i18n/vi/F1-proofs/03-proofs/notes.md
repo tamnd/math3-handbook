@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Người Hy Lạp phát hiện ra rằng cạnh và đường chéo của một hình vuông không có độ đo chung. Theo cách nói của chúng ta: $\sqrt2$ không phải là một phân số. Phát hiện này có từ trường phái Pythagoras vào thế kỷ thứ năm trước Công nguyên. Aristotle (384 đến 322 trước Công nguyên) nhắc đến một chứng minh rằng đường chéo không có độ đo chung với cạnh, “vì khi đó các số lẻ sẽ bằng các số chẵn”. Đây là chứng minh dựa vào tính chẵn lẻ ở @thm:no-rational-square-two. Heath kể lại câu chuyện và đưa ra các nguồn [@heath1921v1].
+Người Hy Lạp phát hiện ra rằng cạnh và đường chéo của một hình vuông không có độ đo chung. Theo cách nói của chúng ta: $\sqrt2$ không phải là một phân số. Phát hiện này có từ trường phái Pythagore vào thế kỷ thứ năm trước Công nguyên. Aristotle (384 đến 322 trước Công nguyên) nhắc đến một chứng minh rằng đường chéo không có độ đo chung với cạnh, “vì khi đó các số lẻ sẽ bằng các số chẵn”. Đây là chứng minh dựa vào tính chẵn lẻ ở @thm:no-rational-square-two. Heath kể lại câu chuyện và đưa ra các nguồn [@heath1921v1].
 
 Người Hy Lạp cũng đưa ra những chứng minh đầu tiên theo nghĩa hiện đại: các chuỗi lý lẽ xuất phát từ định nghĩa và tiên đề, như trong bộ Cơ sở của Euclid (khoảng năm 300 trước Công nguyên) [@heath1921v1]. Các từ axiom (tiên đề), theorem (định lý) và lemma (bổ đề) đều có gốc Hy Lạp, và mọi dạng chứng minh trong chương này đều đã có trong toán học Hy Lạp.
 

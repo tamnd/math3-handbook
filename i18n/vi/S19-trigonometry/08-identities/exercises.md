@@ -115,6 +115,6 @@ Cho $a$ và $b$ là các số.
 ## Cùng trao đổi
 
 1. Hãy giải thích cho một người bạn vì sao kiểm tra một phương trình tại một trăm số không chứng minh được một hằng đẳng thức, trong khi kiểm tra tại một số có thể bác bỏ nó.
-2. Hằng đẳng thức Pythagore mang tên Pythagoras. Nó liên quan gì đến tam giác vuông khi $t$ bằng $2$ hoặc $-5$?
+2. Hằng đẳng thức Pythagore mang tên Pythagore. Nó liên quan gì đến tam giác vuông khi $t$ bằng $2$ hoặc $-5$?
 3. Vì sao ta phải biết góc phần tư để tìm $\cos t$ từ $\sin t$? Có trường hợp nào không cần đến góc phần tư không?
 4. Dự án. Hãy vẽ các quỹ đạo $x = a\cos t$, $y = b\sin t$ với một vài số $a$ và $b$ bằng một phần mềm vẽ đồ thị. Sau đó thử $x = \cos t$, $y = \sin 2t$ và $x = \cos 3t$, $y = \sin 2t$. Những quỹ đạo nào có một phương trình mà bạn có thể tìm bằng các hằng đẳng thức của chương này?

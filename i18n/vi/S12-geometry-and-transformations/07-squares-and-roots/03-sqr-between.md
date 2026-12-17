@@ -1,12 +1,12 @@
 ---
-title: Giữa hai số nguyên
+title: Giữa hai số tự nhiên
 source: content/S12-geometry-and-transformations/07-squares-and-roots/03-sqr-between.md
 source_hash: "10f00ca2"
 translator: agent
 reviewed_by: ""
 ---
 
-Chỉ có ít số có căn là một số nguyên. Đó là các số chính phương: $\sqrt{49} = 7$, nhưng $\sqrt{40}$ và $\sqrt{50}$ không phải là số nguyên. Với một căn như vậy, trước hết ta tìm hai số nguyên mà nó nằm giữa. Để làm điều này, ta cần một quy tắc về thứ tự của các căn.
+Chỉ có ít số có căn là một số tự nhiên. Đó là các số chính phương: $\sqrt{49} = 7$, nhưng $\sqrt{40}$ và $\sqrt{50}$ không phải là số tự nhiên. Với một căn như vậy, trước hết ta tìm hai số tự nhiên mà nó nằm giữa. Để làm điều này, ta cần một quy tắc về thứ tự của các căn.
 
 ::: proposition prop:sqr-root-order (Căn giữ nguyên thứ tự)
 Cho $0 \le a < b$. Khi đó $\sqrt{a} < \sqrt{b}$.
@@ -30,14 +30,14 @@ $$
 
 Vậy cạnh của khu vườn thứ hai ở đầu chương nằm giữa 6 m và 7 m. Các bước tương tự áp dụng được cho mọi số.
 
-::: algorithm alg:sqr-between (Tìm các số nguyên ở hai bên một căn)
+::: algorithm alg:sqr-between (Tìm các số tự nhiên ở hai bên một căn)
 Cho $a \ge 0$ là một số.
 1. Đi lên dãy các số chính phương $0, 1, 4, 9, 16$ và cứ thế tiếp tục, và dừng lại ở số chính phương $n^2$ cuối cùng không lớn hơn $a$.
 2. Khi đó $n^2 \le a < (n + 1)^2$, nên $n \le \sqrt{a} < n + 1$.
-3. Nếu $n^2 = a$ thì $\sqrt{a} = n$ là một số nguyên.
+3. Nếu $n^2 = a$ thì $\sqrt{a} = n$ là một số tự nhiên.
 :::
 
-::: example ex:sqr-between (Căn nằm giữa các số nguyên)
+::: example ex:sqr-between (Căn nằm giữa các số tự nhiên)
 Vì $49 < 50 < 64$, căn $\sqrt{50}$ nằm giữa 7 và 8. Vì $121 < 130 < 144$, ta có $11 < \sqrt{130} < 12$. Vì $0 < 0.5 < 1$, căn $\sqrt{0.5}$ nằm giữa 0 và 1.
 :::
 
@@ -63,15 +63,15 @@ Với $\sqrt{40}$, việc kẹp không bao giờ dừng, và các chữ số th�
 
 ## Máy tính
 
-Máy tính có một nút cho căn bậc hai. Với 40, nó hiện $6.32455532$. Số này không phải chính $\sqrt{40}$, mà là $\sqrt{40}$ làm tròn đến 8 chữ số thập phân. Bạn có thể thử lại kết quả: $6.32455532^2$ nhỏ hơn 40 một chút, chứ không bằng đúng 40. Trước khi dùng máy tính, hãy ước lượng căn bằng các số nguyên. Khi đó bạn thấy ngay một lỗi gõ phím.
+Máy tính có một nút cho căn bậc hai. Với 40, nó hiện $6.32455532$. Số này không phải chính $\sqrt{40}$, mà là $\sqrt{40}$ làm tròn đến 8 chữ số thập phân. Bạn có thể thử lại kết quả: $6.32455532^2$ nhỏ hơn 40 một chút, chứ không bằng đúng 40. Trước khi dùng máy tính, hãy ước lượng căn bằng các số tự nhiên. Khi đó bạn thấy ngay một lỗi gõ phím.
 
 ::: example ex:sqr-field (Cạnh của một cánh đồng hình vuông)
 Một cánh đồng hình vuông có diện tích $2000\ \text{m}^2$. Mỗi cạnh dài bao nhiêu? Vì $44^2 = 1936$ và $45^2 = 2025$, cạnh dài giữa 44 m và 45 m. Nó gần 45 m hơn, vì 2000 gần 2025 hơn. Máy tính cho $\sqrt{2000} \approx 44.72$, nên cạnh dài khoảng $44.7$ m.
 :::
 
 ::: check chk:sqr-between
-1. $\sqrt{90}$ nằm giữa hai số nguyên nào? Còn $\sqrt{8}$?
-2. $\sqrt{196}$ có phải là số nguyên không? Hãy dùng bảng bình phương.
+1. $\sqrt{90}$ nằm giữa hai số tự nhiên nào? Còn $\sqrt{8}$?
+2. $\sqrt{196}$ có phải là số tự nhiên không? Hãy dùng bảng bình phương.
 3. Kẹp $\sqrt{20}$ giữa hai số có một chữ số thập phân.
 4. Sắp xếp theo thứ tự: $\sqrt{30}$, $5.2$, $\sqrt{26}$.
 :::

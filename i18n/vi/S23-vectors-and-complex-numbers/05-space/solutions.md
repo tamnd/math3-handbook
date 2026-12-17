@@ -140,5 +140,5 @@ $\cos\theta = 1 / (\sqrt{2}\sqrt{2}) = \tfrac{1}{2}$, nên $\theta = 60^\circ$. 
 :::
 
 ::: hint exr:space-skew-distance
-Viết $\overrightarrow{PQ} = (1 - s, t - s, -s)$ và cho các tích vô hướng của nó với $(1, 1, 1)$ và với $(0, 1, 0)$ bằng 0. Để chứng minh khoảng cách là ngắn nhất, viết một vectơ $\overrightarrow{P'Q'}$ bất kỳ dưới dạng $\overrightarrow{P'P} + \overrightarrow{PQ} + \overrightarrow{QQ'}$ và dùng định lý Pythagoras.
+Viết $\overrightarrow{PQ} = (1 - s, t - s, -s)$ và cho các tích vô hướng của nó với $(1, 1, 1)$ và với $(0, 1, 0)$ bằng 0. Để chứng minh khoảng cách là ngắn nhất, viết một vectơ $\overrightarrow{P'Q'}$ bất kỳ dưới dạng $\overrightarrow{P'P} + \overrightarrow{PQ} + \overrightarrow{QQ'}$ và dùng định lý Pythagore.
 :::

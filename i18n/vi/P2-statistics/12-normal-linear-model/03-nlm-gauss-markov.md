@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-@ex:nlm-slopes đã tìm ra ba ước lượng không chệch của hệ số góc, và bình phương tối thiểu có phương sai nhỏ nhất. Mục này chứng minh **định lý Gauss-Markov**: không ước lượng tuyến tính không chệch nào làm tốt hơn, với mọi thiết kế và mọi hàm tuyến tính của các hệ số. Phép chứng minh là một lần áp dụng định lý Pythagoras.
+@ex:nlm-slopes đã tìm ra ba ước lượng không chệch của hệ số góc, và bình phương tối thiểu có phương sai nhỏ nhất. Mục này chứng minh **định lý Gauss-Markov**: không ước lượng tuyến tính không chệch nào làm tốt hơn, với mọi thiết kế và mọi hàm tuyến tính của các hệ số. Phép chứng minh là một lần áp dụng định lý Pythagore.
 
 ## Định lý
 

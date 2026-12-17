@@ -85,7 +85,7 @@ Bước 4. Theo @thm:ppl-perp, hai đường thẳng vuông góc. Chúng gặp n
 Các đường thẳng $y = 2x - 1$ và $y = -\tfrac{1}{2}x + 4$ gặp nhau tại $(2, 3)$ theo một góc vuông. Các hệ số góc 2 và $-\tfrac{1}{2}$ của chúng có tích bằng $-1$.
 :::
 
-Ta cũng có thể kiểm tra góc vuông bằng định lý Pythagoras đảo từ S12. Lấy điểm gặp nhau $P = (2, 3)$, điểm $A = (3, 5)$ trên đường thẳng thứ nhất, và điểm $B = (4, 2)$ trên đường thẳng thứ hai. Với khoảng cách trong mặt phẳng tọa độ từ S12, $PA^{2} = 1^{2} + 2^{2} = 5$, $PB^{2} = 2^{2} + 1^{2} = 5$ và $AB^{2} = 1^{2} + 3^{2} = 10$. Vì $5 + 5 = 10$, góc tại $P$ là một góc vuông. Hai phép chứng minh khác nhau cho cùng một câu trả lời.
+Ta cũng có thể kiểm tra góc vuông bằng định lý Pythagore đảo từ S12. Lấy điểm gặp nhau $P = (2, 3)$, điểm $A = (3, 5)$ trên đường thẳng thứ nhất, và điểm $B = (4, 2)$ trên đường thẳng thứ hai. Với khoảng cách trong mặt phẳng tọa độ từ S12, $PA^{2} = 1^{2} + 2^{2} = 5$, $PB^{2} = 2^{2} + 1^{2} = 5$ và $AB^{2} = 1^{2} + 3^{2} = 10$. Vì $5 + 5 = 10$, góc tại $P$ là một góc vuông. Hai phép chứng minh khác nhau cho cùng một câu trả lời.
 
 ::: example ex:ppl-not-perp (Một phản ví dụ)
 Các đường thẳng $y = 2x$ và $y = \tfrac{1}{2}x$ đều đi qua gốc tọa độ. Các hệ số góc là nghịch đảo của nhau, nhưng chúng cùng dấu, và tích của chúng là $2 \times \tfrac{1}{2} = 1$, không phải $-1$. Vậy hai đường thẳng không vuông góc. Cả hai đều đi lên về bên phải, nên góc giữa chúng nhỏ hơn một góc vuông. Các đường thẳng $y = 2x$ và $y = -2x$ cũng không vuông góc: tích các hệ số góc của chúng là $-4$.

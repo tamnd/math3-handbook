@@ -22,7 +22,7 @@ Bất đẳng thức tam giác $d(x, z) \le d(x, y) + d(y, z)$ như một đư�
 
 Một điểm của mặt phẳng là một cặp $x = (x_1, x_2)$ các số thực. Có nhiều cách tự nhiên để đo khoảng cách giữa hai điểm $x$ và $y$ của mặt phẳng. Mỗi cách kết hợp hai hiệu $|x_1 - y_1|$ và $|x_2 - y_2|$ của các tọa độ.
 
-[Khoảng cách Euclid]{.idx} là độ dài của đoạn thẳng từ $x$ tới $y$, theo định lý Pythagoras:
+[Khoảng cách Euclid]{.idx} là độ dài của đoạn thẳng từ $x$ tới $y$, theo định lý Pythagore:
 $$ d_2(x, y) = \sqrt{(x_1 - y_1)^2 + (x_2 - y_2)^2} . $$
 [Khoảng cách taxi]{.idx} là độ dài của một đường đi ngắn nhất từ $x$ tới $y$ chỉ di chuyển song song với các trục, như một chiếc xe trong một thành phố có các khối nhà vuông:
 $$ d_1(x, y) = |x_1 - y_1| + |x_2 - y_2| . $$

@@ -81,7 +81,7 @@ Diện tích $A(x) = x(40 - 2x)$ của chuồng, vẽ nét liền trên các gi�
 ::: example ex:mm-distance
 Điểm nào của đường thẳng $y = 10 - 2x$ gần gốc tọa độ $O$ nhất?
 
-Một điểm của đường thẳng là $P = (x, 10 - 2x)$. Theo định lý Pythagoras, bình phương khoảng cách từ nó tới $O$ là
+Một điểm của đường thẳng là $P = (x, 10 - 2x)$. Theo định lý Pythagore, bình phương khoảng cách từ nó tới $O$ là
 $$ d^2 = x^2 + (10 - 2x)^2 = 5x^2 - 40x + 100 = 5(x - 4)^2 + 20. $$
 Giá trị nhỏ nhất của $d^2$ là $20$, tại $x = 4$. Một khoảng cách không bao giờ âm, nên $d^2$ nhỏ nhất cho $d$ nhỏ nhất. Điểm gần nhất là $(4, 2)$, và khoảng cách từ nó tới gốc tọa độ là $\sqrt{20} = 2\sqrt5$ (@fig:mm-distance).
 :::

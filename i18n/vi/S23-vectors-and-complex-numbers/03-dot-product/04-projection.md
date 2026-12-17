@@ -60,7 +60,7 @@ Một chiếc hộp có trọng lượng 50 N đặt trên một mặt dốc ngh
 
 Lấy $\mathbf{e}_1$ dọc theo mặt đất và $\mathbf{e}_2$ hướng lên trên. Trọng lực là $\mathbf{g} = (0, -50)$, và vectơ đơn vị hướng lên dọc theo mặt dốc là $\mathbf{s} = (\cos 30^\circ, \sin 30^\circ)$. Khi đó $\mathbf{g} \cdot \mathbf{s} = -50 \sin 30^\circ = -25$, nên
 $$ \operatorname{proj}_{\mathbf{s}} \mathbf{g} = -25\,\mathbf{s}. $$
-Trọng lực kéo hộp xuống dọc theo mặt dốc với lực 25 N. Phần còn lại, $\mathbf{g} + 25\,\mathbf{s}$, vuông góc với mặt dốc. Theo định lý Pythagoras, độ lớn của nó là $\sqrt{50^2 - 25^2} \approx 43.3$ N, và hộp ép lên mặt dốc với lực này (@fig:dot-ramp).
+Trọng lực kéo hộp xuống dọc theo mặt dốc với lực 25 N. Phần còn lại, $\mathbf{g} + 25\,\mathbf{s}$, vuông góc với mặt dốc. Theo định lý Pythagore, độ lớn của nó là $\sqrt{50^2 - 25^2} \approx 43.3$ N, và hộp ép lên mặt dốc với lực này (@fig:dot-ramp).
 :::
 
 ::: figure fig:dot-ramp {fig=s23-dot-ramp width=0.6}

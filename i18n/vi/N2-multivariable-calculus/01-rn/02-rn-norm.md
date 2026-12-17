@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Điểm $(4, 6)$ cách điểm $(1, 2)$ của mặt phẳng bao xa? Vectơ giữa chúng là $(3, 4)$, và theo định lý Pythagoras khoảng cách là $\sqrt{3^2 + 4^2} = 5$. Trong không gian, áp dụng định lý Pythagoras hai lần cho độ dài $\sqrt{a^2 + b^2 + c^2}$ của đường chéo một hình hộp có các cạnh $a$, $b$ và $c$. Trong $\mathbb{R}^n$ ta không có hình vẽ, và ta lấy chính công thức đó làm định nghĩa.
+Điểm $(4, 6)$ cách điểm $(1, 2)$ của mặt phẳng bao xa? Vectơ giữa chúng là $(3, 4)$, và theo định lý Pythagore khoảng cách là $\sqrt{3^2 + 4^2} = 5$. Trong không gian, áp dụng định lý Pythagore hai lần cho độ dài $\sqrt{a^2 + b^2 + c^2}$ của đường chéo một hình hộp có các cạnh $a$, $b$ và $c$. Trong $\mathbb{R}^n$ ta không có hình vẽ, và ta lấy chính công thức đó làm định nghĩa.
 
 ::: definition def:euclidean-norm (Chuẩn Euclid)
 **Chuẩn Euclid** của một vectơ $\mathbf{x}$ trong $\mathbb{R}^n$ là số

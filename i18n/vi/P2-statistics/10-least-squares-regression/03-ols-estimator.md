@@ -65,7 +65,7 @@ $$ H^2 = X(X^{\mathsf T}X)^{-1}(X^{\mathsf T}X)(X^{\mathsf T}X)^{-1}X^{\mathsf T
 Với vết, $\operatorname{tr}(AB) = \operatorname{tr}(BA)$ cho $\operatorname{tr} H = \operatorname{tr}\big((X^{\mathsf T}X)^{-1}X^{\mathsf T}X\big) = \operatorname{tr} I_p = p$, và $\operatorname{tr}(I - H) = n - p$. Cuối cùng $X^{\mathsf T}\mathbf{e} = X^{\mathsf T}(I - H)\mathbf{Y} = \big((I - H)X\big)^{\mathsf T}\mathbf{Y} = \mathbf{0}$, và $\hat{\mathbf{Y}}^{\mathsf T}\mathbf{e} = \hat{\boldsymbol{\beta}}^{\mathsf T}X^{\mathsf T}\mathbf{e} = 0$. Nếu cột đầu tiên của $X$ là $\mathbf{1}$ thì phần tử đầu tiên của $X^{\mathsf T}\mathbf{e}$ là $\sum_i e_i = 0$.
 :::
 
-Vậy vectơ dữ liệu tách thành hai phần trực giao, $\mathbf{Y} = \hat{\mathbf{Y}} + \mathbf{e}$, với $\hat{\mathbf{Y}}$ thuộc $C(X)$ và $\mathbf{e}$ trực giao với nó. Theo định lý Pythagoras,
+Vậy vectơ dữ liệu tách thành hai phần trực giao, $\mathbf{Y} = \hat{\mathbf{Y}} + \mathbf{e}$, với $\hat{\mathbf{Y}}$ thuộc $C(X)$ và $\mathbf{e}$ trực giao với nó. Theo định lý Pythagore,
 $$ \lVert \mathbf{Y} \rVert^2 = \lVert \hat{\mathbf{Y}} \rVert^2 + \lVert \mathbf{e} \rVert^2 . $$ {#eq:ols-pythagoras}
 Hạng của $H$ là $p$, số chiều của $C(X)$, và hạng của $I - H$ là $n - p$. Hai số này trở lại dưới dạng bậc tự do ở @sec:ols-inference.
 

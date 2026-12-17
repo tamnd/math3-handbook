@@ -28,7 +28,7 @@ Học xong chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Bạn cần Chương 1: tổng và bội của các vectơ, và @thm:two-directions. Từ các tập trước, bạn cần tọa độ của điểm trong mặt phẳng, định lý Pythagoras, và sin, côsin của một góc trong tam giác vuông.
+Bạn cần Chương 1: tổng và bội của các vectơ, và @thm:two-directions. Từ các tập trước, bạn cần tọa độ của điểm trong mặt phẳng, định lý Pythagore, và sin, côsin của một góc trong tam giác vuông.
 
 ::: note {for=teachers}
 Chương này biến hình học của Chương 1 thành tính toán. Mỗi quy tắc về thành phần đều được chứng minh từ một quy tắc của Chương 1, để người đọc thấy vì sao phép tính đúng. Khó khăn thường gặp là cặp số $(3, 4)$ có thể là tên của một điểm và cũng có thể là tên của một vectơ. @pit:coord-point-or-vector và @exr:coord-point-or-vector xử lý khó khăn này, và vectơ vị trí làm cho mối liên hệ trở nên chính xác. Khó khăn thứ hai là thứ tự của các trọng số trong công thức chia đoạn thẳng (@pit:coord-ratio-order). Mục 1 và Mục 2 mỗi mục vừa một tiết học. Mục 4 có thể cần hai tiết nếu lớp làm các bài tập về đường trung tuyến và hình bình hành.

@@ -60,9 +60,9 @@ Tích trong của hai hàm số trên $[0, 1]$ là diện tích có dấu dướ
 
 ## Độ dài và góc
 
-Các chứng minh ở Chương 1 cho bất đẳng thức Cauchy-Schwarz, bất đẳng thức tam giác và định lý Pythagoras chỉ dùng ba quy tắc trên. Vì vậy chúng đúng trong mọi không gian tích trong. Ta trình bày lại các chứng minh bằng ngôn ngữ mới, vì phần còn lại của chương dựa trên chúng.
+Các chứng minh ở Chương 1 cho bất đẳng thức Cauchy-Schwarz, bất đẳng thức tam giác và định lý Pythagore chỉ dùng ba quy tắc trên. Vì vậy chúng đúng trong mọi không gian tích trong. Ta trình bày lại các chứng minh bằng ngôn ngữ mới, vì phần còn lại của chương dựa trên chúng.
 
-::: proposition prop:orth-pythagoras (Định lý Pythagoras trong không gian tích trong)
+::: proposition prop:orth-pythagoras (Định lý Pythagore trong không gian tích trong)
 Cho $\mathbf{u}$ và $\mathbf{v}$ là các vectơ của một không gian tích trong. Khi đó $\lVert \mathbf{u} + \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 + 2\langle \mathbf{u}, \mathbf{v} \rangle + \lVert \mathbf{v} \rVert^2$. Nói riêng, nếu $\mathbf{u}$ và $\mathbf{v}$ trực giao thì $\lVert \mathbf{u} + \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 + \lVert \mathbf{v} \rVert^2$.
 :::
 

@@ -124,7 +124,7 @@ Vẽ ba lực nối đuôi nhau.
 :::
 
 ::: solution exr:three-forces
-Gọi các lực là $\mathbf{f}_1$, $\mathbf{f}_2$, $\mathbf{f}_3$, có độ lớn 3 N, 4 N và 5 N. Vẽ chúng nối đuôi nhau từ một điểm $A$: $\mathbf{f}_1 = \overrightarrow{AB}$, $\mathbf{f}_2 = \overrightarrow{BC}$, $\mathbf{f}_3 = \overrightarrow{CD}$. Tổng là $\overrightarrow{AD} = \mathbf{0}$, nên $D = A$ và $ABC$ là một tam giác có các cạnh 3, 4 và 5. Vì $3^2 + 4^2 = 5^2$ nên định lý Pythagoras đảo cho một góc vuông tại $B$. Góc giữa $\mathbf{f}_1$ và $\mathbf{f}_2$, khi vẽ từ cùng một điểm, bằng $180^\circ$ trừ góc $ABC$ của tam giác, nên nó cũng bằng $90^\circ$. Người chấm bài tìm bước cuối cùng này: góc của tam giác tại $B$ là góc giữa $\overrightarrow{BA} = -\mathbf{f}_1$ và $\overrightarrow{BC} = \mathbf{f}_2$.
+Gọi các lực là $\mathbf{f}_1$, $\mathbf{f}_2$, $\mathbf{f}_3$, có độ lớn 3 N, 4 N và 5 N. Vẽ chúng nối đuôi nhau từ một điểm $A$: $\mathbf{f}_1 = \overrightarrow{AB}$, $\mathbf{f}_2 = \overrightarrow{BC}$, $\mathbf{f}_3 = \overrightarrow{CD}$. Tổng là $\overrightarrow{AD} = \mathbf{0}$, nên $D = A$ và $ABC$ là một tam giác có các cạnh 3, 4 và 5. Vì $3^2 + 4^2 = 5^2$ nên định lý Pythagore đảo cho một góc vuông tại $B$. Góc giữa $\mathbf{f}_1$ và $\mathbf{f}_2$, khi vẽ từ cùng một điểm, bằng $180^\circ$ trừ góc $ABC$ của tam giác, nên nó cũng bằng $90^\circ$. Người chấm bài tìm bước cuối cùng này: góc của tam giác tại $B$ là góc giữa $\overrightarrow{BA} = -\mathbf{f}_1$ và $\overrightarrow{BC} = \mathbf{f}_2$.
 :::
 
 ::: hint exr:polygon-sum

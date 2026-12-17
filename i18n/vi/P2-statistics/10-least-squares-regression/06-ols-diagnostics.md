@@ -98,7 +98,7 @@ nằm trong $[0, 1]$. Với một đường thẳng, $R^2 = r^2$, bình phương
 :::
 
 ::: proof
-Viết $\mathbf{Y} - \bar Y\mathbf{1} = (\hat{\mathbf{Y}} - \bar Y\mathbf{1}) + \mathbf{e}$. Vectơ thứ nhất nằm trong $C(X)$, vì $\mathbf{1}$ nằm trong đó, và $\mathbf{e}$ trực giao với $C(X)$ theo @prop:ols-hat-properties. Định lý Pythagoras cho đẳng thức. Với một đường thẳng, $\hat Y_i - \bar Y = \hat\beta_1(x_i - \bar x)$, nên $\operatorname{ESS} = \hat\beta_1^2 S_{xx} = \frac{S_{xy}^2}{S_{xx}}$, và $\frac{\operatorname{ESS}}{\operatorname{TSS}} = \frac{S_{xy}^2}{S_{xx}S_{yy}} = r^2$.
+Viết $\mathbf{Y} - \bar Y\mathbf{1} = (\hat{\mathbf{Y}} - \bar Y\mathbf{1}) + \mathbf{e}$. Vectơ thứ nhất nằm trong $C(X)$, vì $\mathbf{1}$ nằm trong đó, và $\mathbf{e}$ trực giao với $C(X)$ theo @prop:ols-hat-properties. Định lý Pythagore cho đẳng thức. Với một đường thẳng, $\hat Y_i - \bar Y = \hat\beta_1(x_i - \bar x)$, nên $\operatorname{ESS} = \hat\beta_1^2 S_{xx} = \frac{S_{xy}^2}{S_{xx}}$, và $\frac{\operatorname{ESS}}{\operatorname{TSS}} = \frac{S_{xy}^2}{S_{xx}S_{yy}} = r^2$.
 :::
 
 Với lò xo, $\operatorname{TSS} = 10$ và $\operatorname{RSS} = 1.9$, nên $R^2 = 0.81 = 0.9^2$: phép khớp giải thích 81% sự biến thiên của các độ giãn.

@@ -18,7 +18,7 @@ Khi học xong cuốn sách, bạn tính toán được với vectơ trong mặt
 
 Cuốn sách dành cho học sinh lớp 11 và lớp 12, và cho người lớn học lại toán và muốn đi tới toán học đại học. Cuốn sách cũng dành cho những học sinh sẽ học vật lý, kỹ thuật hay tin học, nơi vectơ và số phức được dùng hằng ngày.
 
-Bạn cần phần lượng giác của S19 *Lượng giác*, và dãy số, tổng và chứng minh quy nạp của S20 *Dãy số và chuỗi*. Bạn cũng cần tọa độ, định lý Pythagoras, phương trình đường thẳng, công thức nghiệm của phương trình bậc hai và đại số đa thức từ các cuốn sách trước. Trước hết, hãy làm bài kiểm tra @sec:s23-are-you-ready ở những trang tiếp theo. Bài này mất khoảng 20 phút. Mỗi đáp án ghi tên chương của một cuốn sách trước dạy kỹ năng đó, nên một câu làm sai cho bạn biết cần đọc gì trước khi bắt đầu.
+Bạn cần phần lượng giác của S19 *Lượng giác*, và dãy số, tổng và chứng minh quy nạp của S20 *Dãy số và chuỗi*. Bạn cũng cần tọa độ, định lý Pythagore, phương trình đường thẳng, công thức nghiệm của phương trình bậc hai và đại số đa thức từ các cuốn sách trước. Trước hết, hãy làm bài kiểm tra @sec:s23-are-you-ready ở những trang tiếp theo. Bài này mất khoảng 20 phút. Mỗi đáp án ghi tên chương của một cuốn sách trước dạy kỹ năng đó, nên một câu làm sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
 ## Một chương gồm những gì
 

@@ -28,7 +28,7 @@ Một số thực $x$ là một **số hữu tỉ** nếu có các số nguyên 
 
 Vậy $\frac34$, $-5 = \frac{-5}{1}$ và $0.125 = \frac18$ là các số hữu tỉ. Một số hữu tỉ có nhiều dạng viết: $\frac34 = \frac68 = \frac{-9}{-12}$. Nếu $p$ và $q$ đều chẵn, ta có thể giản ước một thừa số 2 ở cả hai số. Mẫu số mới bằng một nửa mẫu số cũ, nên sau một số bước việc giản ước dừng lại. Khi đó $p$ và $q$ không cùng chẵn. Vậy mỗi số hữu tỉ viết được dưới dạng $\frac{p}{q}$ với các số nguyên $p$ và $q$ không cùng chẵn.
 
-Có số thực nào không hữu tỉ không? Hãy vẽ một hình vuông có cạnh bằng 1, như ở @fig:pf-square-diagonal. Theo định lý Pythagoras, đường chéo $d$ của nó thỏa $d^2 = 1^2 + 1^2 = 2$. Vậy $d = \sqrt2$. Hình thứ hai cho thấy cùng sự thật đó mà không cần Pythagoras: hình vuông dựng trên đường chéo gồm bốn nửa của hình vuông đơn vị.
+Có số thực nào không hữu tỉ không? Hãy vẽ một hình vuông có cạnh bằng 1, như ở @fig:pf-square-diagonal. Theo định lý Pythagore, đường chéo $d$ của nó thỏa $d^2 = 1^2 + 1^2 = 2$. Vậy $d = \sqrt2$. Hình thứ hai cho thấy cùng sự thật đó mà không cần Pythagore: hình vuông dựng trên đường chéo gồm bốn nửa của hình vuông đơn vị.
 
 ::: figure fig:pf-square-diagonal {fig=f1-square-diagonal width=0.8}
 (a) Hình vuông đơn vị và đường chéo $d$ của nó. (b) Hình vuông dựng trên đường chéo gồm bốn tam giác, mỗi tam giác là một nửa hình vuông đơn vị, nên diện tích của nó là $d^2 = 2$.

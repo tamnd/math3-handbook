@@ -16,7 +16,7 @@ $$
 Hình vuông trên cạnh huyền có cùng diện tích với hai hình vuông trên các cạnh góc vuông gộp lại.
 :::
 
-Phát biểu của @thm:pyth-theorem là **định lý Pythagore**. Nó cũng được gọi là định lý Pi-ta-go.
+Phát biểu của @thm:pyth-theorem là **định lý Pythagore**. Nó còn được gọi là định lý của Pythagore.
 
 ## Cắt và di chuyển
 

@@ -32,12 +32,12 @@ Quy tắc dùng được theo cả hai chiều. Đọc từ trái sang phải, n
 
 ::: example ex:sqr-product (Dùng quy tắc cho một tích)
 1. $\sqrt{1600} = \sqrt{16 \cdot 100} = \sqrt{16} \cdot \sqrt{100} = 4 \cdot 10 = 40$.
-2. $\sqrt{2} \cdot \sqrt{8} = \sqrt{16} = 4$, dù cả $\sqrt{2}$ lẫn $\sqrt{8}$ đều không phải là số nguyên.
+2. $\sqrt{2} \cdot \sqrt{8} = \sqrt{16} = 4$, dù cả $\sqrt{2}$ lẫn $\sqrt{8}$ đều không phải là số tự nhiên.
 3. $\sqrt{50} = \sqrt{25 \cdot 2} = 5\sqrt{2}$. Với $\sqrt{2} \approx 1.414$, ta được $\sqrt{50} \approx 7.07$.
 4. $\sqrt{3^4 \cdot 7^2} = \sqrt{3^4} \cdot \sqrt{7^2} = 3^2 \cdot 7 = 63$, vì $\left(3^2\right)^2 = 3^4$.
 :::
 
-Trường hợp cuối cho thấy một cách kiểm tra số chính phương. Hãy viết một số nguyên thành tích các thừa số nguyên tố. Nếu mỗi thừa số nguyên tố xuất hiện một số chẵn lần thì số đó là số chính phương, và bạn có thể chia đôi mỗi số mũ để tìm căn của nó. Chẳng hạn, $576 = 2^6 \cdot 3^2$, nên $\sqrt{576} = 2^3 \cdot 3 = 24$.
+Trường hợp cuối cho thấy một cách kiểm tra số chính phương. Hãy viết một số tự nhiên thành tích các thừa số nguyên tố. Nếu mỗi thừa số nguyên tố xuất hiện một số chẵn lần thì số đó là số chính phương, và bạn có thể chia đôi mỗi số mũ để tìm căn của nó. Chẳng hạn, $576 = 2^6 \cdot 3^2$, nên $\sqrt{576} = 2^3 \cdot 3 = 24$.
 
 ## Căn của một thương
 

@@ -21,7 +21,7 @@ Cột mốc của cuốn sách nằm ở các câu từ 9 đến 12. Nếu bạn
     3. Phép quay một phần tư vòng quanh gốc tọa độ, ngược chiều kim đồng hồ.
 5. Trong các tam giác $ABC$ và $DEF$, $AB = DE$, $BC = EF$ và $\angle B = \angle E$. Hai tam giác có bằng nhau không? Nêu tên trường hợp. Sau đó vẽ hai tam giác có cùng ba góc mà không bằng nhau.
 6. Một cái que dài 1.5 m dựng thẳng đứng và có bóng dài 2 m. Cùng lúc đó, một cái cây có bóng dài 12 m. Cái cây cao bao nhiêu? Một bản đồ được phóng to với hệ số tỉ lệ 3. Mỗi diện tích được nhân với số nào?
-7. Tìm $\sqrt{144}$ và $\sqrt{0.49}$. $\sqrt{70}$ nằm giữa hai số nguyên nào? Giải $x^2 = 81$.
+7. Tìm $\sqrt{144}$ và $\sqrt{0.49}$. $\sqrt{70}$ nằm giữa hai số tự nhiên nào? Giải $x^2 = 81$.
 8. Những số nào sau đây là số hữu tỉ: $0.75$, $\sqrt{16}$, $\sqrt{5}$, $\frac{2}{7}$? Chứng minh rằng $\sqrt{2}$ không phải là một phân số bắt đầu bằng câu “Giả sử $\sqrt{2} = \frac{p}{q}$, một phân số tối giản.” Vì sao ta có thể yêu cầu phân số tối giản?
 9. @fig:s12-mile-proof cho thấy hai hình vuông có cạnh $a + b$. Mỗi hình vuông chứa bốn bản sao của cùng một tam giác vuông có hai cạnh góc vuông $a$ và $b$ và cạnh huyền $c$. Dùng hai hình vuông để chứng minh rằng $a^2 + b^2 = c^2$. Nói vì sao hình ở giữa của hình vuông thứ nhất là một hình vuông.
 10. Một tam giác vuông có hai cạnh góc vuông 9 cm và 12 cm. Tìm cạnh huyền của nó. Một tam giác vuông khác có cạnh huyền 13 cm và một cạnh góc vuông 5 cm. Tìm cạnh góc vuông còn lại. Một tam giác có các cạnh 7, 8 và 11 có phải là tam giác vuông không?

@@ -81,7 +81,7 @@ Khai triển theo tính tuyến tính ở từng vị trí: $\langle \mathbf{v},
 ::: lean prop:orth-parseval
 :::
 
-Với $\mathbf{v} = (2, 1)$ ở trên, $\lVert \mathbf{v} \rVert^2 = 2^2 + (-1)^2 = 5$, cũng bằng $2^2 + 1^2$ trong cơ sở chính tắc. Công thức @eq:orth-parseval là định lý Pythagoras với $n$ cạnh trực giao. Nó sai trong một cơ sở không trực chuẩn: trong cơ sở $(1, 0)$, $(1, 1)$, vectơ $(0, 1)$ có các tọa độ $-1$ và $1$, và $(-1)^2 + 1^2 = 2 \neq 1$.
+Với $\mathbf{v} = (2, 1)$ ở trên, $\lVert \mathbf{v} \rVert^2 = 2^2 + (-1)^2 = 5$, cũng bằng $2^2 + 1^2$ trong cơ sở chính tắc. Công thức @eq:orth-parseval là định lý Pythagore với $n$ cạnh trực giao. Nó sai trong một cơ sở không trực chuẩn: trong cơ sở $(1, 0)$, $(1, 1)$, vectơ $(0, 1)$ có các tọa độ $-1$ và $1$, và $(-1)^2 + 1^2 = 2 \neq 1$.
 
 ## Ma trận có các cột trực chuẩn
 

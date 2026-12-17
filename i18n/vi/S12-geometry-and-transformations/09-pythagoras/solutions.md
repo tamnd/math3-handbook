@@ -93,7 +93,7 @@ Hai chặng của quãng đường là các cạnh góc vuông của một tam g
 3. $\sqrt{16 + 9} = 5$.
 4. $\sqrt{144 + 25} = 13$.
 
-Các độ dài ở câu 3 và 4 là số nguyên.
+Các độ dài ở câu 3 và 4 là số tự nhiên.
 :::
 
 ::: solution exr:pyth-isosceles
@@ -120,7 +120,7 @@ Các đường chéo chia hình thoi thành bốn tam giác vuông có các cạ
 
 ::: solution exr:pyth-even-rule
 1. $(b + 2)^2 = b^2 + 4b + 4$. Vậy $a^2 + b^2 = (b + 2)^2$ khi và chỉ khi $a^2 = 4b + 4$.
-2. Viết $a = 2m$. Khi đó $\frac{a^2}{4} = m^2$, nên $b = m^2 - 1$ là một số nguyên, và $b \ge 3$ vì $m \ge 2$. Ngoài ra $4b + 4 = a^2$, nên theo câu 1 các số $a$, $b$, $b + 2$ là một bộ ba.
+2. Viết $a = 2m$. Khi đó $\frac{a^2}{4} = m^2$, nên $b = m^2 - 1$ là một số tự nhiên, và $b \ge 3$ vì $m \ge 2$. Ngoài ra $4b + 4 = a^2$, nên theo câu 1 các số $a$, $b$, $b + 2$ là một bộ ba.
 3. Bảng:
 
 | $a$ | 4 | 6 | 8 | 10 | 12 |

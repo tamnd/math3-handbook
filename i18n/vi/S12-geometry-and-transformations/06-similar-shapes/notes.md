@@ -20,7 +20,7 @@ Bạn có biết? Không có bài viết nào của Thales còn lại đến ng�
 
 ## Những gì tiếp theo
 
-Chương 9 chứng minh định lý Pythagoras. Các tam giác của nó có các cạnh 6, 8, 10 và 9, 12, 15 đồng dạng với tam giác có các cạnh 3, 4 và 5, với các hệ số phóng 2 và 3. Trong Chương 12, một lát cắt của hình chóp hoặc hình nón song song với đáy thì đồng dạng với đáy, và diện tích của nó tuân theo quy tắc $k^2$.
+Chương 9 chứng minh định lý Pythagore. Các tam giác của nó có các cạnh 6, 8, 10 và 9, 12, 15 đồng dạng với tam giác có các cạnh 3, 4 và 5, với các hệ số phóng 2 và 3. Trong Chương 12, một lát cắt của hình chóp hoặc hình nón song song với đáy thì đồng dạng với đáy, và diện tích của nó tuân theo quy tắc $k^2$.
 
 Trong S14, trường hợp g.g cho thấy một đường thẳng có cùng độ dốc ở mọi chỗ. Hai bước đi dọc theo đường thẳng tạo ra hai tam giác vuông có các góc bằng nhau, nên các cạnh của chúng tỉ lệ. Trong S16, các trường hợp đồng dạng của tam giác được chứng minh lại từ các tiên đề: trường hợp g.g, và hai trường hợp nữa có dùng cạnh, c.g.c và c.c.c. @exr:simf-sas-similar là trường hợp đầu tiên trong số đó.
 

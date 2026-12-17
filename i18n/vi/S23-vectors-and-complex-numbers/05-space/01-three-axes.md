@@ -52,9 +52,9 @@ Do đó khoảng cách giữa hai điểm $A = (a_1, a_2, a_3)$ và $B = (b_1, b
 :::
 
 ::: proof
-Hướng chứng minh: ta dùng định lý Pythagoras hai lần, một lần trên sàn nhà và một lần trong một bức tường dựng đứng (@fig:space-diagonal).
+Hướng chứng minh: ta dùng định lý Pythagore hai lần, một lần trên sàn nhà và một lần trong một bức tường dựng đứng (@fig:space-diagonal).
 
-Cho $P = (x, y, z)$, sao cho $\overrightarrow{OP} = \mathbf{v}$, và gọi $Q = (x, y, 0)$ là điểm trên sàn nằm ngay dưới hoặc ngay trên $P$. Trong mặt phẳng $xy$, công thức độ dài của Chương 2 cho $OQ^2 = x^2 + y^2$. Đoạn thẳng $QP$ song song với trục $z$ và có độ dài $|z|$. Nó vuông góc với sàn nhà, nên nó vuông góc với $OQ$, và tam giác $OQP$ vuông tại $Q$. Theo định lý Pythagoras, $OP^2 = OQ^2 + QP^2 = x^2 + y^2 + z^2$. Để có khoảng cách, ta áp dụng kết quả này cho $\overrightarrow{AB} = \mathbf{b} - \mathbf{a}$.
+Cho $P = (x, y, z)$, sao cho $\overrightarrow{OP} = \mathbf{v}$, và gọi $Q = (x, y, 0)$ là điểm trên sàn nằm ngay dưới hoặc ngay trên $P$. Trong mặt phẳng $xy$, công thức độ dài của Chương 2 cho $OQ^2 = x^2 + y^2$. Đoạn thẳng $QP$ song song với trục $z$ và có độ dài $|z|$. Nó vuông góc với sàn nhà, nên nó vuông góc với $OQ$, và tam giác $OQP$ vuông tại $Q$. Theo định lý Pythagore, $OP^2 = OQ^2 + QP^2 = x^2 + y^2 + z^2$. Để có khoảng cách, ta áp dụng kết quả này cho $\overrightarrow{AB} = \mathbf{b} - \mathbf{a}$.
 :::
 
 ::: lean thm:space-length
@@ -63,7 +63,7 @@ Cho $P = (x, y, z)$, sao cho $\overrightarrow{OP} = \mathbf{v}$, và gọi $Q = 
 Khung ở trên trình bày định lý đúng như trợ lý chứng minh Lean phát biểu nó, trong thư viện Lean của cuốn sách. Bạn không cần khung này để đọc tiếp.
 
 ::: figure fig:space-diagonal {fig=s23-space-diagonal width=0.85}
-Hai lần dùng định lý Pythagoras cho $P = (3, 4, 2)$. (a) Trên sàn, $OQ = \sqrt{3^2 + 4^2} = 5$. (b) Tam giác $OQP$ dựng đứng, vuông tại $Q$, nên $OP = \sqrt{5^2 + 2^2} = \sqrt{29}$.
+Hai lần dùng định lý Pythagore cho $P = (3, 4, 2)$. (a) Trên sàn, $OQ = \sqrt{3^2 + 4^2} = 5$. (b) Tam giác $OQP$ dựng đứng, vuông tại $Q$, nên $OP = \sqrt{5^2 + 2^2} = \sqrt{29}$.
 :::
 
 ::: example ex:space-string

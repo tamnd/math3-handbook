@@ -100,7 +100,7 @@ Với $A = (1, 2)$, ta có $\overrightarrow{AB} = (2, k - 2)$ và $\overrightarr
 :::
 
 ::: solution exr:coord-isosceles
-$\overrightarrow{AB} = (4, 2)$, $\overrightarrow{AC} = (1, 3)$ và $\overrightarrow{CB} = (3, -1)$. Vậy $AB = \sqrt{20}$, $AC = \sqrt{10}$ và $CB = \sqrt{10}$. Tam giác cân với $AC = CB$. Ngoài ra $AC^2 + CB^2 = 20 = AB^2$, nên theo định lý Pythagoras đảo, góc vuông ở $C$.
+$\overrightarrow{AB} = (4, 2)$, $\overrightarrow{AC} = (1, 3)$ và $\overrightarrow{CB} = (3, -1)$. Vậy $AB = \sqrt{20}$, $AC = \sqrt{10}$ và $CB = \sqrt{10}$. Tam giác cân với $AC = CB$. Ngoài ra $AC^2 + CB^2 = 20 = AB^2$, nên theo định lý Pythagore đảo, góc vuông ở $C$.
 :::
 
 ::: solution exr:coord-balance

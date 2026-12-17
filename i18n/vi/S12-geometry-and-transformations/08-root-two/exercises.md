@@ -20,7 +20,7 @@ Số đó chẵn hay lẻ? Hãy trả lời mà không tính bình phương.
 1. $13^2$
 2. $24^2$
 3. $101^2$
-4. Một số nguyên $n$ có $n^2 = 144$. $n$ có chẵn không?
+4. Một số tự nhiên $n$ có $n^2 = 144$. $n$ có chẵn không?
 :::
 
 ::: exercise exr:irr-sort {level=1}
@@ -35,7 +35,7 @@ Hữu tỉ hay vô tỉ? Nêu lý do cho mỗi câu trả lời.
 :::
 
 ::: exercise exr:irr-closest {level=1}
-Với $q = 4$, $q = 6$ và $q = 8$, hãy tìm số nguyên $p$ để $\frac{p}{q}$ gần $\sqrt{2}$ nhất. Mỗi lần, hãy tính $p^2 - 2q^2$.
+Với $q = 4$, $q = 6$ và $q = 8$, hãy tìm số tự nhiên $p$ để $\frac{p}{q}$ gần $\sqrt{2}$ nhất. Mỗi lần, hãy tính $p^2 - 2q^2$.
 :::
 
 ::: exercise exr:irr-squeeze-three {level=1}
@@ -47,7 +47,7 @@ Hãy mô tả cách đặt các số $\sqrt{2}$, $-\sqrt{2}$ và $1 + \sqrt{2}$ 
 :::
 
 ::: exercise exr:irr-root-three {level=2}
-Chứng minh rằng $\sqrt{3}$ không phải là một phân số. Hãy dùng sự kiện mỗi số nguyên có dạng $3k$, $3k + 1$ hoặc $3k + 2$, và chỉ ra rằng bình phương của $3k + 1$ hoặc $3k + 2$ không phải là bội của 3.
+Chứng minh rằng $\sqrt{3}$ không phải là một phân số. Hãy dùng sự kiện mỗi số tự nhiên có dạng $3k$, $3k + 1$ hoặc $3k + 2$, và chỉ ra rằng bình phương của $3k + 1$ hoặc $3k + 2$ không phải là bội của 3.
 :::
 
 ::: exercise exr:irr-factors {level=2}
@@ -75,7 +75,7 @@ Một tờ A0 có diện tích $1\ \text{m}^2$, và cạnh dài của nó bằng
 :::
 
 ::: exercise exr:irr-pell {level=3}
-Cho $p$ và $q$ là các số nguyên thỏa mãn $p^2 - 2q^2 = 1$ hoặc $p^2 - 2q^2 = -1$. Chứng minh rằng $(p + 2q)^2 - 2(p + q)^2$ là số đối. Giải thích vì sao điều này cho các phân số ngày càng gần $\sqrt{2}$.
+Cho $p$ và $q$ là các số tự nhiên thỏa mãn $p^2 - 2q^2 = 1$ hoặc $p^2 - 2q^2 = -1$. Chứng minh rằng $(p + 2q)^2 - 2(p + q)^2$ là số đối. Giải thích vì sao điều này cho các phân số ngày càng gần $\sqrt{2}$.
 :::
 
 ::: exercise exr:irr-cube-root {level=3}

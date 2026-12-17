@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Chứng minh rằng các góc của một tam giác có tổng bằng hai góc vuông là một trong những chứng minh cổ nhất của hình học. Nhà văn Hy Lạp Eudemus, một học trò của Aristotle, nói rằng các môn đồ của Pythagoras đã chứng minh nó. Chứng minh của họ vẽ qua một đỉnh một đường thẳng song song với cạnh đối diện, như trong @thm:asum-triangle-sum [@heath1921v1].
+Chứng minh rằng các góc của một tam giác có tổng bằng hai góc vuông là một trong những chứng minh cổ nhất của hình học. Nhà văn Hy Lạp Eudemus, một học trò của Aristotle, nói rằng các môn đồ của Pythagore đã chứng minh nó. Chứng minh của họ vẽ qua một đỉnh một đường thẳng song song với cạnh đối diện, như trong @thm:asum-triangle-sum [@heath1921v1].
 
 Euclid đặt sự kiện này vào Quyển I của cuốn Cơ sở, ở Mệnh đề 32 [@joyce1996c]. Trong một mệnh đề, ông chứng minh hai điều: góc ngoài bằng tổng hai góc trong không kề với nó, và ba góc có tổng bằng hai góc vuông. Chứng minh của ông là chứng minh trong @fig:asum-exterior (b). Trước đó, ở Mệnh đề 16, ông chứng minh rằng góc ngoài lớn hơn mỗi góc trong không kề với nó. Chứng minh đó không dùng đường thẳng song song, nên nó đúng trên nhiều loại mặt hơn là mặt phẳng.
 

@@ -12,7 +12,7 @@ Một hình lập phương có cạnh $s$ có thể tích $s \cdot s \cdot s = s
 Các hình lập phương có cạnh 1, 2, 3 và 4 chứa 1, 8, 27 và 64 hình lập phương đơn vị.
 :::
 
-Lập phương của các số nguyên là $0, 1, 8, 27, 64, 125, 216, 343, 512, 729$ và $1000$. Chúng tăng nhanh hơn các bình phương. Khi cạnh gấp đôi, diện tích một mặt được nhân với 4, nhưng thể tích được nhân với $2^3 = 8$.
+Lập phương của các số tự nhiên là $0, 1, 8, 27, 64, 125, 216, 343, 512, 729$ và $1000$. Chúng tăng nhanh hơn các bình phương. Khi cạnh gấp đôi, diện tích một mặt được nhân với 4, nhưng thể tích được nhân với $2^3 = 8$.
 
 ## Lập phương của số âm
 
@@ -54,7 +54,7 @@ Có nhiều nhất một số như vậy: theo @prop:sqr-cube-order, hai số kh
 Đường cong $y = x^3$ gặp đường thẳng $y = 8$ một lần, tại $x = 2$, và gặp đường thẳng $y = -8$ một lần, tại $x = -2$. Vậy $\sqrt[3]{8} = 2$ và $\sqrt[3]{-8} = -2$.
 :::
 
-Một căn bậc ba không phải số nguyên thì nằm giữa hai số nguyên, giống như căn bậc hai. Vì $4^3 = 64 < 100 < 125 = 5^3$, căn $\sqrt[3]{100}$ nằm giữa 4 và 5. Kẹp tiếp cho thêm chữ số: $4.6^3 = 97.336$ và $4.7^3 = 103.823$, nên $4.6 < \sqrt[3]{100} < 4.7$.
+Một căn bậc ba không phải số tự nhiên thì nằm giữa hai số tự nhiên, giống như căn bậc hai. Vì $4^3 = 64 < 100 < 125 = 5^3$, căn $\sqrt[3]{100}$ nằm giữa 4 và 5. Kẹp tiếp cho thêm chữ số: $4.6^3 = 97.336$ và $4.7^3 = 103.823$, nên $4.6 < \sqrt[3]{100} < 4.7$.
 
 ::: example ex:sqr-tank (Cạnh của một bể nước hình lập phương)
 Một bể nước hình lập phương chứa được $27\,000$ lít. Một mét khối là 1000 lít, nên bể chứa được $27\ \text{m}^3$. Cạnh của bể là $\sqrt[3]{27} = 3$ m.
@@ -71,6 +71,6 @@ Căn bậc ba của 27 là 3, còn $27 \div 3 = 9$. Vậy căn bậc ba không p
 ::: check chk:sqr-cubes
 1. Tính $5^3$, $(-4)^3$ và $0.2^3$.
 2. Tìm $\sqrt[3]{125}$, $\sqrt[3]{-1}$ và $\sqrt[3]{\frac{1}{8}}$.
-3. $\sqrt[3]{50}$ nằm giữa hai số nguyên nào?
+3. $\sqrt[3]{50}$ nằm giữa hai số tự nhiên nào?
 4. Một hình lập phương có thể tích $216\ \text{cm}^3$. Mỗi cạnh dài bao nhiêu?
 :::

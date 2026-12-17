@@ -25,7 +25,7 @@ Lời giải. Góc vuông ở đỉnh trên bên phải. Hai cạnh tạo thành
 Hai tam giác vuông ở các vị trí bị xoay. (a) Các cạnh góc vuông là 15 và 8, và cạnh huyền chưa biết. (b) Cạnh huyền là 10 và một cạnh góc vuông là 6, và cạnh góc vuông kia chưa biết.
 :::
 
-Đáp số thường không phải là một số nguyên. Một tam giác vuông có các cạnh góc vuông 2 và 3 có cạnh huyền $\sqrt{4 + 9} = \sqrt{13}$. Chương 8 đã chỉ ra rằng $\sqrt{13}$ không phải là một phân số (@thm:irr-whole-root). Vậy đáp số chính xác là $\sqrt{13}$, và $3.61$ chỉ là một giá trị gần nó. Hãy viết đáp số chính xác bằng một căn, và thêm một giá trị thập phân khi câu hỏi yêu cầu một số đo.
+Đáp số thường không phải là một số tự nhiên. Một tam giác vuông có các cạnh góc vuông 2 và 3 có cạnh huyền $\sqrt{4 + 9} = \sqrt{13}$. Chương 8 đã chỉ ra rằng $\sqrt{13}$ không phải là một phân số (@thm:irr-whole-root). Vậy đáp số chính xác là $\sqrt{13}$, và $3.61$ chỉ là một giá trị gần nó. Hãy viết đáp số chính xác bằng một căn, và thêm một giá trị thập phân khi câu hỏi yêu cầu một số đo.
 
 ## Một cạnh góc vuông từ cạnh huyền
 

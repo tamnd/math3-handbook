@@ -52,11 +52,11 @@ Phương pháp thế cũng giải được hệ này: $y = 5 - x$ cho $x^2 + (5 
 ::: example ex:sys-rectangle
 Đường chéo của một hình chữ nhật là 13 cm, và chu vi của nó là 34 cm. Tìm các cạnh của nó.
 
-Gọi các cạnh là $x$ cm và $y$ cm. Khi đó $x + y = 17$, và theo định lý Pythagoras $x^2 + y^2 = 169$ (@fig:sys-rectangle). Vậy $S = 17$ và $S^2 - 2P = 169$, tức là $289 - 2P = 169$ và $P = 60$. Các cạnh là các nghiệm của $t^2 - 17t + 60 = 0$, tức là 5 và 12. Hình chữ nhật có các cạnh 5 cm và 12 cm.
+Gọi các cạnh là $x$ cm và $y$ cm. Khi đó $x + y = 17$, và theo định lý Pythagore $x^2 + y^2 = 169$ (@fig:sys-rectangle). Vậy $S = 17$ và $S^2 - 2P = 169$, tức là $289 - 2P = 169$ và $P = 60$. Các cạnh là các nghiệm của $t^2 - 17t + 60 = 0$, tức là 5 và 12. Hình chữ nhật có các cạnh 5 cm và 12 cm.
 :::
 
 ::: figure fig:sys-rectangle {fig=s15-sys-rectangle width=0.6}
-Một hình chữ nhật có các cạnh $x$ và $y$ và đường chéo 13. Chu vi cho $x + y = 17$, và định lý Pythagoras cho $x^2 + y^2 = 169$. Đáp số là $x = 12$, $y = 5$, hoặc cùng hình chữ nhật đó được xoay đi.
+Một hình chữ nhật có các cạnh $x$ và $y$ và đường chéo 13. Chu vi cho $x + y = 17$, và định lý Pythagore cho $x^2 + y^2 = 169$. Đáp số là $x = 12$, $y = 5$, hoặc cùng hình chữ nhật đó được xoay đi.
 :::
 
 ::: example ex:sys-two-values

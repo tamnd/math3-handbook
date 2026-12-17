@@ -30,7 +30,7 @@ trong đó $S$ chạy trên các tập con $k$ phần tử của $\{1, \dots, n\
 Đẳng thức thứ nhất là @eq:wedge-inner với $u_i = v_i$. Với đẳng thức thứ hai, @eq:wedge-coords cho các hệ số $\det(A_S)$ của tích ngoài trong cơ sở trực chuẩn $e_S$ của @prop:wedge-inner, và bình phương chuẩn là tổng các bình phương của chúng. Theo tọa độ, $G = A^{\mathsf T} A$, nên với các $v_i$ độc lập, khẳng định về thể tích chính là @prop:lsq-gram-determinant. Với các $v_i$ phụ thuộc, tích ngoài bằng 0 theo @thm:wedge-independence.
 :::
 
-Đẳng thức thứ hai cũng là công thức Cauchy-Binet @eq:wedge-cauchy-binet cho $A^{\mathsf T} A$. Nói bằng lời: bình phương của một thể tích $k$ chiều là tổng các bình phương thể tích của các bóng của nó trên các mặt phẳng tọa độ $k$ chiều. Với $k = 1$, đây là định lý Pythagoras, $|v|^2 = \sum_i v_i^2$, và với $k = 2$, nó là đồng nhất thức Lagrange
+Đẳng thức thứ hai cũng là công thức Cauchy-Binet @eq:wedge-cauchy-binet cho $A^{\mathsf T} A$. Nói bằng lời: bình phương của một thể tích $k$ chiều là tổng các bình phương thể tích của các bóng của nó trên các mặt phẳng tọa độ $k$ chiều. Với $k = 1$, đây là định lý Pythagore, $|v|^2 = \sum_i v_i^2$, và với $k = 2$, nó là đồng nhất thức Lagrange
 $$ |u|^2 |v|^2 - \langle u, v \rangle^2 = \sum_{i < j} (u_i v_j - u_j v_i)^2 . $$ {#eq:wedge-lagrange}
 Vế trái là $|u|^2 |v|^2 (1 - \cos^2 \theta) = (|u|\, |v| \sin \theta)^2$, trong đó $\theta$ là góc giữa $u$ và $v$, và đây là bình phương của tích đáy nhân chiều cao, như trong @fig:wedge-gram.
 

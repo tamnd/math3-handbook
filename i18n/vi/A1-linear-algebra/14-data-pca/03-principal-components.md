@@ -58,7 +58,7 @@ $$ \mathbf{z}_1 = \tfrac{1}{\sqrt2}(-6, -2, 0, 4, 4), \qquad \mathbf{z}_2 = \tfr
 Kiểm tra: $\lVert \mathbf{z}_1 \rVert^2/4 = 72/8 = 9$ và $\lVert \mathbf{z}_2 \rVert^2/4 = 8/8 = 1$, đúng là hai trị riêng, và $\mathbf{z}_1 \cdot \mathbf{z}_2 = 0$.
 :::
 
-@fig:projection-scores biểu diễn các điểm thành phần chính bằng độ dài. Điểm thành phần chính $z_{i1}$ là khoảng cách có dấu từ trung bình đến chân đường vuông góc hạ từ điểm $i$ xuống đường thẳng của $\mathbf{w}_1$. Điểm thành phần chính thứ hai $z_{i2}$ là độ dài của đường vuông góc đó, kèm theo dấu. Theo định lý Pythagoras, $z_{i1}^2 + z_{i2}^2 = \lVert \mathbf{x}_i - \mathbf{m} \rVert^2$. Cách tách này sẽ trở lại ở @sec:best-subspace.
+@fig:projection-scores biểu diễn các điểm thành phần chính bằng độ dài. Điểm thành phần chính $z_{i1}$ là khoảng cách có dấu từ trung bình đến chân đường vuông góc hạ từ điểm $i$ xuống đường thẳng của $\mathbf{w}_1$. Điểm thành phần chính thứ hai $z_{i2}$ là độ dài của đường vuông góc đó, kèm theo dấu. Theo định lý Pythagore, $z_{i1}^2 + z_{i2}^2 = \lVert \mathbf{x}_i - \mathbf{m} \rVert^2$. Cách tách này sẽ trở lại ở @sec:best-subspace.
 
 ::: figure fig:projection-scores {fig=a1-projection-scores width=0.7}
 Năm điểm đã quy tâm và đường thẳng của $\mathbf{w}_1 = (1, 1)/\sqrt2$. Mỗi điểm được nối với hình chiếu của nó trên đường thẳng. Các hình chiếu nằm tại các điểm thành phần chính thứ nhất $-3\sqrt2$, $-\sqrt2$, $0$, $2\sqrt2$, $2\sqrt2$, và độ dài các đoạn nối là độ lớn $0$, $0$, $0$, $\sqrt2$, $\sqrt2$ của các điểm thành phần chính thứ hai.

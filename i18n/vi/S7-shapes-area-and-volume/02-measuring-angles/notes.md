@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=history}
-Bạn có biết? Người Babylon, ở vùng đất nay là Iraq, đã viết số lên những tấm đất sét từ khoảng 4000 năm trước. Họ đếm theo từng nhóm 60, như ta đếm theo từng nhóm 10 [@oconnor2000z]. Ta vẫn dùng các nhóm 60 của họ khi đếm 60 giây trong một phút và 60 phút trong một giờ. Chứng minh rằng các góc của một hình tam giác bằng hai góc vuông cũng đã có từ lâu. Một nhà văn Hy Lạp, Eudemus, kể rằng những người theo Pythagoras đã chứng minh điều đó. Chứng minh của họ vẽ một đường thẳng đi qua một góc và song song với cạnh đối diện, như trong chương này [@heath1921v1]. Euclid đưa cùng sự thật đó vào cuốn sách của ông, cuốn Cơ sở (Elements), khoảng 2300 năm trước.
+Bạn có biết? Người Babylon, ở vùng đất nay là Iraq, đã viết số lên những tấm đất sét từ khoảng 4000 năm trước. Họ đếm theo từng nhóm 60, như ta đếm theo từng nhóm 10 [@oconnor2000z]. Ta vẫn dùng các nhóm 60 của họ khi đếm 60 giây trong một phút và 60 phút trong một giờ. Chứng minh rằng các góc của một hình tam giác bằng hai góc vuông cũng đã có từ lâu. Một nhà văn Hy Lạp, Eudemus, kể rằng những người theo Pythagore đã chứng minh điều đó. Chứng minh của họ vẽ một đường thẳng đi qua một góc và song song với cạnh đối diện, như trong chương này [@heath1921v1]. Euclid đưa cùng sự thật đó vào cuốn sách của ông, cuốn Cơ sở (Elements), khoảng 2300 năm trước.
 :::
 
 ## Kiến thức này dẫn tới đâu

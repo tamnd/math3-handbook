@@ -9,7 +9,7 @@ reviewed_by: ""
 1. Ba trục vuông góc với nhau đi qua $O$, với các vectơ đơn vị $\mathbf{e}_1$, $\mathbf{e}_2$, $\mathbf{e}_3$, cho mỗi điểm ba tọa độ $(x, y, z)$, và $\mathbf{p} = x\mathbf{e}_1 + y\mathbf{e}_2 + z\mathbf{e}_3$.
 2. Trong một hệ tọa độ thuận, các ngón tay của bàn tay phải khum từ $\mathbf{e}_1$ sang $\mathbf{e}_2$ và ngón cái chỉ dọc theo $\mathbf{e}_3$. Đổi chỗ hai trục cho nhau, ta được một hệ tọa độ nghịch.
 3. Một hình hộp có hai đỉnh đối diện $O$ và $P$ cho thấy ba tọa độ của $P$ trên hình vẽ.
-4. Độ dài của $(x, y, z)$ là $\sqrt{x^2 + y^2 + z^2}$, theo định lý Pythagoras dùng hai lần.
+4. Độ dài của $(x, y, z)$ là $\sqrt{x^2 + y^2 + z^2}$, theo định lý Pythagore dùng hai lần.
 5. Tích vô hướng có ba số hạng, $u_1 v_1 + u_2 v_2 + u_3 v_3$, và công thức tính góc cũng như cách kiểm tra hai vectơ vuông góc giống như trong mặt phẳng.
 6. Một đường thẳng trong không gian là $\mathbf{r} = \mathbf{a} + t\mathbf{d}$, với ba phương trình tham số.
 7. Hai đường thẳng trong không gian hoặc cắt nhau tại một điểm, hoặc song song, hoặc chéo nhau: không song song và không có điểm chung.
