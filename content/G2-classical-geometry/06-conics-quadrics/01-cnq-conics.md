@@ -86,7 +86,7 @@ The eccentricity $\cos\beta / \cos\alpha$ is less than $1$ when the plane is les
 
 ## The reflective property
 
-A tangent line of a conic is a line that meets it in a double point. @sec:cnq-five-points makes this precise (@def:cnq-tangent). Here we use one fact: if $q$ is a polynomial of degree $2$ with the conic as its zero set, and the values of $q$ on a line through a point $P$ of the conic are positive except at $P$, then the line is the tangent at $P$. Indeed, $t \mapsto q(P + t v)$ is a polynomial of degree at most $2$ that is $0$ at $t = 0$ and positive elsewhere, so $t = 0$ is a double root.
+A tangent line of a conic is a line that meets it in a double point. @sec:cnq-five-points makes this precise (@def:cnq-tangent). Here we use one fact. Let $q$ be a polynomial of degree $2$ with the conic as its zero set. If $q$ is positive on a line through a point $P$ of the conic, except at $P$, then the line is the tangent at $P$. Indeed, $t \mapsto q(P + t v)$ is a polynomial of degree at most $2$ that is $0$ at $t = 0$ and positive elsewhere, so $t = 0$ is a double root.
 
 ::: proposition prop:cnq-reflective (Reflective property)
 1. Let $P$ be a point of an ellipse with the foci $F_1$ and $F_2$. The tangent at $P$ makes equal angles with $PF_1$ and $PF_2$.

@@ -6,7 +6,7 @@ The package examples/G2/conic computes with conics whose coefficients are fracti
 
 ## The type of a conic
 
-By @thm:cnq-affine-classification the type of a conic is given by two signatures. The program finds a signature by symmetric elimination: it makes the matrix diagonal by row operations, each followed by the same operation on the columns, so each new matrix is congruent to the last one. If some diagonal entry $a_{pp}$ of the rows not yet used is not $0$, it subtracts multiples of row and column $p$ from the others to clear row and column $p$, and counts the sign of $a_{pp}$. If all these diagonal entries are $0$ but some $a_{ij} \ne 0$, it first adds row and column $j$ to row and column $i$. The new diagonal entry is $a_{ii} + 2 a_{ij} + a_{jj} = 2 a_{ij} \ne 0$. When all the entries left are $0$, the count is done.
+By @thm:cnq-affine-classification the type of a conic is given by two signatures. The program finds a signature by symmetric elimination: it makes the matrix diagonal by row operations, each followed by the same operation on the columns, so each new matrix is congruent to the last one. Suppose some diagonal entry $a_{pp}$ of the rows not yet used is not $0$. Then it clears row and column $p$ by subtracting multiples of them from the others, and counts the sign of $a_{pp}$. If all these diagonal entries are $0$ but some $a_{ij} \ne 0$, it first adds row and column $j$ to row and column $i$. The new diagonal entry is $a_{ii} + 2 a_{ij} + a_{jj} = 2 a_{ij} \ne 0$. When all the entries left are $0$, the count is done.
 
 ::: algorithm alg:cnq-classify (Affine type of a conic)
 1. form $A$ and $\hat A$; if $A = 0$, stop: $q$ is not a conic
@@ -14,7 +14,6 @@ By @thm:cnq-affine-classification the type of a conic is given by two signatures
 3. if $n_- > n_+$, or $n_- = n_+$ and $\hat n_- > \hat n_+$, swap $n_+$ with $n_-$ and $\hat n_+$ with $\hat n_-$; this replaces $q$ by $-q$
 4. return the type with this signature pair in the table of @thm:cnq-affine-classification
 :::
-
 
 The function `Classify` of the package does these steps, with the table of the theorem as a map from signature pairs to types. The tests check the nine normal forms, the same forms moved by two affine maps, and the conic $xy - 1$, whose matrix has only zeros on the diagonal.
 
@@ -68,7 +67,6 @@ By @thm:cnq-five-points and the remark after it, for five different points the n
 ## A line and a conic
 
 On the line $P + t v$ the conic is $q(P + t v) = \alpha t^2 + 2 \beta t + \gamma$, with $\alpha = \hat v^{\mathsf T} \hat A \hat v$, $\beta = \hat P^{\mathsf T} \hat A \hat v$ and $\gamma = q(P)$, where $\hat v = (v_1, v_2, 0)$. This is @eq:cnq-restrict for a point $P$ that need not lie on the conic. If $\alpha \ne 0$, the line meets the conic in two, one or no points as $\beta^2 - \alpha \gamma$ is positive, zero or negative. If $\alpha = 0$, the direction $v$ is an asymptotic direction of the conic, and the line meets it once if $\beta \ne 0$. It meets the conic nowhere if $\beta = 0 \ne \gamma$, and lies in it if $\alpha = \beta = \gamma = 0$.
-
 
 The function `Meets` returns this count, or $-1$ for a line in the conic. A line parallel to the axis of a parabola, or to an asymptote of a hyperbola, has $\alpha = 0$. A line with $\beta^2 = \alpha \gamma$ is a tangent line, by @def:cnq-tangent. @exr:cnq-compute-five runs the programs on random points.
 

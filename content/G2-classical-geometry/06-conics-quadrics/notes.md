@@ -10,7 +10,7 @@ Germinal Pierre Dandelin read his memoir with the spheres of @thm:cnq-dandelin t
 
 ## Where it goes
 
-Chapter 9 adds the points at infinity of Chapter 8 to the plane. Then the ellipse, the parabola and the hyperbola become one projective conic, and the polar of @sec:cnq-five-points turns each theorem about the points of a conic into one about its tangent lines, as it turns Pascal's theorem into Brianchon's. Chapter 10 builds the hyperbolic plane on one sheet of the hyperboloid $x^2 + y^2 - z^2 = -1$ of @sec:cnq-quadrics. Volume G3 studies the quadrics as surfaces, with their curvature, and meets the ruled surfaces of @thm:cnq-rulings again.
+Chapter 9 adds the points at infinity of Chapter 8 to the plane. Then the ellipse, the parabola and the hyperbola become one projective conic. The polar of @sec:cnq-five-points turns each theorem about the points of a conic into one about its tangent lines, as it turns Pascal's theorem into Brianchon's. Chapter 10 builds the hyperbolic plane on one sheet of the hyperboloid $x^2 + y^2 - z^2 = -1$ of @sec:cnq-quadrics. Volume G3 studies the quadrics as surfaces, with their curvature, and meets the ruled surfaces of @thm:cnq-rulings again.
 
 ## Other books
 

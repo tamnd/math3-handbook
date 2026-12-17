@@ -40,7 +40,7 @@ If a conic $q$ is zero at three points of a line $\ell$, then $q = \ell m$ for a
 Choose affine coordinates with $\ell = x_2$, by @eq:cnq-change. Then $q(x_1, 0) = a_{11} x_1^2 + 2 b_1 x_1 + c$ has three roots, so $a_{11} = b_1 = c = 0$, and $q = x_2 (2 a_{12} x_1 + a_{22} x_2 + 2 b_2)$.
 :::
 
-A polynomial of degree at most $1$ that is zero at three points that are not on one line is zero, and one that is zero at two points $P \ne Q$ is a multiple of the polynomial of the line $PQ$. We use these two facts below.
+A polynomial of degree at most $1$ that is zero at three points not on one line is zero. One that is zero at two points $P \ne Q$ is a multiple of the polynomial of the line $PQ$. We use these two facts below.
 
 ## The conic through five points
 

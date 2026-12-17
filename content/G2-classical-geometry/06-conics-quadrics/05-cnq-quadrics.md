@@ -46,7 +46,7 @@ If $A$ has rank $3$, we get $\pm x^2 \pm y^2 \pm z^2 + k$. After a change of sig
 The signatures in the table can be read off as in the proof of @thm:cnq-affine-classification. The seventeen pairs are different, so no affine map moves one row to another. As in the plane, a quadric with a given signature pair moves to the row with that pair.
 :::
 
-A quadric that an affine map moves to row 1 is an **ellipsoid**, to row 3 a **hyperboloid of one sheet**, to row 4 a **hyperboloid of two sheets**, to row 7 an **elliptic paraboloid**, and to row 8 a **hyperbolic paraboloid**. These are the five rows with real points and $\det \hat A \ne 0$, and @fig:cnq-quadrics shows them. The other rows are cones, cylinders over the conics of @thm:cnq-affine-classification, and pairs of planes.
+A quadric that an affine map moves to row 1 is an **ellipsoid**, to row 3 a **hyperboloid of one sheet** and to row 4 a **hyperboloid of two sheets**. One moved to row 7 is an **elliptic paraboloid**, and one moved to row 8 a **hyperbolic paraboloid**. These are the five rows with real points and $\det \hat A \ne 0$, and @fig:cnq-quadrics shows them. The other rows are cones, cylinders over the conics of @thm:cnq-affine-classification, and pairs of planes.
 
 ::: figure fig:cnq-quadrics {fig=g2-cnq-quadrics width=1.0}
 The five nondegenerate quadrics with real points, with a net of curves on each surface. Top: an ellipsoid, a hyperboloid of one sheet and a hyperboloid of two sheets. Bottom: an elliptic paraboloid and a hyperbolic paraboloid.
