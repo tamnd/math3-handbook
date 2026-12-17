@@ -2543,3 +2543,112 @@
     vi: []
   home: G3/11-minimal-surfaces/06-msf-plateau
   prerequisites: [minimal-surface-equation]
+# G2 Classical Geometry, Chapter 11: The Poincaré disc and the half-plane
+- id: inversion
+  term:
+    en: inversion in a circle
+    vi: phép nghịch đảo qua đường tròn
+  forms:
+    en: [circle inversion]
+    vi: []
+  home: G2/11-disc-half-plane/01-pdh-inversion
+  prerequisites: [circle, complex-plane]
+- id: generalized-circle
+  term:
+    en: generalized circle
+    vi: đường tròn suy rộng
+  forms:
+    en: []
+    vi: []
+  home: G2/11-disc-half-plane/01-pdh-inversion
+  prerequisites: [circle]
+- id: orthogonal-circles
+  term:
+    en: orthogonal circles
+    vi: hai đường tròn trực giao
+  forms:
+    en: []
+    vi: []
+  home: G2/11-disc-half-plane/01-pdh-inversion
+  prerequisites: [circle, tangent-line]
+- id: inversive-group
+  term:
+    en: inversive group
+    vi: nhóm nghịch đảo
+  forms:
+    en: []
+    vi: []
+  home: G2/11-disc-half-plane/02-pdh-inversive-group
+  prerequisites: [inversion, mobius-transformation]
+- id: poincare-disc
+  term:
+    en: Poincaré disc
+    vi: đĩa Poincaré
+  forms:
+    en: [Poincaré disc model, Poincaré disk]
+    vi: []
+  home: G2/11-disc-half-plane/03-pdh-disc
+  prerequisites: [hyperboloid-model, inversion, stereographic-projection]
+- id: half-plane-model
+  term:
+    en: half-plane model
+    vi: mô hình nửa mặt phẳng
+  forms:
+    en: [upper half-plane model]
+    vi: []
+  home: G2/11-disc-half-plane/04-pdh-half-plane
+  prerequisites: [poincare-disc, mobius-transformation]
+- id: hyperbolic-length-element
+  term:
+    en: hyperbolic length element
+    vi: phần tử độ dài hyperbolic
+  forms:
+    en: [hyperbolic length]
+    vi: []
+  home: G2/11-disc-half-plane/05-pdh-metric
+  prerequisites: [half-plane-model, arc-length]
+- id: hyperbolic-area
+  term:
+    en: hyperbolic area
+    vi: diện tích hyperbolic
+  forms:
+    en: []
+    vi: []
+  home: G2/11-disc-half-plane/05-pdh-metric
+  prerequisites: [hyperbolic-length-element, multiple-integral]
+- id: ideal-triangle
+  term:
+    en: ideal triangle
+    vi: tam giác lý tưởng
+  forms:
+    en: []
+    vi: []
+  home: G2/11-disc-half-plane/06-pdh-tilings
+  prerequisites: [ideal-point, hyperbolic-line]
+- id: horocycle
+  term:
+    en: horocycle
+    vi: đường horocycle
+  forms:
+    en: []
+    vi: []
+  home: G2/11-disc-half-plane/06-pdh-tilings
+  prerequisites: [ideal-point, half-plane-model]
+- id: equidistant-curve
+  term:
+    en: equidistant curve
+    vi: đường cách đều
+  forms:
+    en: [hypercycle]
+    vi: []
+  home: G2/11-disc-half-plane/06-pdh-tilings
+  prerequisites: [hyperbolic-line, half-plane-model]
+- id: regular-hyperbolic-tiling
+  term:
+    en: regular tiling
+    vi: lát đều
+  forms:
+    en: [regular hyperbolic tiling]
+    vi: []
+  home: G2/11-disc-half-plane/06-pdh-tilings
+  prerequisites: [regular-polygon, triangle-defect, hyperbolic-area]

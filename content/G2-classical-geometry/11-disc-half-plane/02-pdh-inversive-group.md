@@ -16,7 +16,7 @@ So it contains all similarities, and many maps that are not similarities.
 
 By the formula of @sec:pdh-inversion, each inversion has the form $z \mapsto M(\overline{z})$, where
 $$M(w) = \frac{a w + b}{c w + d}, \qquad \begin{pmatrix} a & b \\ c & d \end{pmatrix} = \begin{pmatrix} -B & -C \\ A & \overline{B} \end{pmatrix}.$$
-The determinant of this matrix is $AC - |B|^2 < 0$. A map $z \mapsto (az + b)/(cz + d)$ with complex entries and $ad - bc \ne 0$ is a **Möbius map**. Two matrices that differ by a factor give the same map, and the product of two Möbius maps is the Möbius map of the product of the matrices. So the Möbius maps act on $\mathbb{C} \cup \{ \infty \}$ as the projective group $\mathrm{PGL}_2(\mathbb{C})$ acts on the projective line $\mathbf{P}^1(\mathbb{C})$ (@def:pmap-pgl), with $z$ the point $[z : 1]$ and $\infty = [1 : 0]$. A map $z \mapsto M(\overline{z})$ with $M$ a Möbius map is an **anti-Möbius map**.
+The determinant of this matrix is $AC - |B|^2 < 0$. A map $z \mapsto (az + b)/(cz + d)$ with complex entries and $ad - bc \ne 0$ is a Möbius map. Two matrices that differ by a factor give the same map, and the product of two Möbius maps is the Möbius map of the product of the matrices. So the Möbius maps act on $\mathbb{C} \cup \{ \infty \}$ as the projective group $\mathrm{PGL}_2(\mathbb{C})$ acts on the projective line $\mathbf{P}^1(\mathbb{C})$ (@def:pmap-pgl), with $z$ the point $[z : 1]$ and $\infty = [1 : 0]$. A map $z \mapsto M(\overline{z})$ with $M$ a Möbius map is an anti-Möbius map.
 
 ::: theorem thm:pdh-inversive-mobius (The inversive group)
 The inversive group consists of the Möbius maps and the anti-Möbius maps. The Möbius maps are the products of an even number of inversions, and they keep the orientation.

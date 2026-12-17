@@ -1,0 +1,11 @@
+key: poincare1882
+type: article
+authors: [Henri Poincaré]
+title: Théorie des groupes fuchsiens
+journal: Acta Mathematica
+volume: 1
+year: 1882
+pages: 1-62
+doi: 10.1007/BF02592124
+open: true
+note: In French. Studies the discontinuous groups of real maps z -> (az + b)/(cz + d), sees them as isometries of the hyperbolic plane in the half-plane and the disc, and proves the theorem on fundamental polygons.

@@ -47,7 +47,7 @@ An ideal triangle has no angles to make smaller, so $\pi$ is the largest area of
 ## Regular tilings
 
 ::: definition def:pdh-regular-tiling (Regular tiling)
-A **regular tiling** $\{p, q\}$ of the hyperbolic plane is a family of convex polygons with $p$ equal sides and $p$ equal angles, any two of them congruent, that cover the plane, such that two of them meet in nothing, in a common vertex or in a common side, and $q$ of them meet at each vertex.
+A **regular tiling** $\{p, q\}$ of the hyperbolic plane is a family of congruent convex polygons that cover the plane. Each has $p$ equal sides and $p$ equal angles, two of them meet in nothing, in a common vertex or in a common side, and $q$ of them meet at each vertex.
 :::
 
 ::: theorem thm:pdh-tilings (The regular tilings)
@@ -63,7 +63,7 @@ and this is positive exactly when $1/p + 1/q < 1/2$.
 
 Conversely, let $1/p + 1/q < 1/2$. Then $\pi/p + \pi/q < \pi/2$, so $\tan(\pi/p) \tan(\pi/q) < 1$, and there is an $R > 0$ with $\cosh R = \cot(\pi/p) \cot(\pi/q)$. Put $p$ points $V_k = \tanh(R/2) e^{2\pi i k/p}$ in $\mathbb{D}$, at the distance $R$ from $0$, and join them in order by segments. Let $M$ be the midpoint of $V_0 V_1$. The reflection in the line $OM$ swaps $V_0$ and $V_1$, so the triangle $O M V_0$ has a right angle at $M$, and its angle at $O$ is $\pi/p$. Let $\theta$ be its angle at $V_0$. The law of cosines for angles (@thm:hyb-dual-law-cosines), with the right angle opposite the side $O V_0$, gives
 $$0 = -\cos \frac{\pi}{p} \cos \theta + \sin \frac{\pi}{p} \sin \theta \cosh R,$$
-so $\cot \theta = \tan(\pi/p) \cosh R = \cot(\pi/q)$, and $\theta = \pi/q$. So the polygon has the angles $2\pi/q$. The rotations about $0$ by $2\pi/p$ and the reflections in its sides generate a group of isometries, and Poincaré's polygon theorem [@poincare1882; @ratcliffe2019] shows that the images of the polygon under this group cover $\mathbb{D}$ and meet only in sides and vertices. We do not prove that theorem here. @fig:pdh-opening shows the case $\{7, 3\}$.
+so $\cot \theta = \tan(\pi/p) \cosh R = \cot(\pi/q)$, and $\theta = \pi/q$. So the polygon has the angles $2\pi/q$. The rotations about $0$ by $2\pi/p$ and the reflections in its sides generate a group of isometries. Poincaré's polygon theorem [@poincare1882; @ratcliffe2019] shows that the images of the polygon under this group cover $\mathbb{D}$ and meet only in sides and vertices. We do not prove that theorem here. @fig:pdh-opening shows the case $\{7, 3\}$.
 :::
 
 For $\{7, 3\}$ the formula gives $\cosh R = \cot(\pi/7) \cot(\pi/3) \approx 1.199$, so $R \approx 0.621$ and the vertices lie on $|z| = \tanh(R/2) \approx 0.301$. Each tile has the area $5\pi - 14\pi/3 = \pi/3$. The same angle count on the sphere gives $1/p + 1/q > 1/2$ and the five Platonic solids, and in the plane $1/p + 1/q = 1/2$ gives the three tilings $\{3, 6\}$, $\{4, 4\}$ and $\{6, 3\}$. In the hyperbolic plane there are infinitely many, one for each pair with $1/p + 1/q < 1/2$.
