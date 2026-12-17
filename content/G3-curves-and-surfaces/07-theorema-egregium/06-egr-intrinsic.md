@@ -7,13 +7,13 @@ The Theorema Egregium sorts the quantities of a surface into two kinds. Some can
 ## The two kinds
 
 ::: definition def:egr-intrinsic (Intrinsic property)
-A quantity defined at the points of each regular surface, such as a function or a number of a region, is an **intrinsic property** when each local isometry keeps it: if $\boldsymbol{\varphi} \colon V \to \bar S$ is a local isometry, the quantity of $\bar S$ at $\boldsymbol{\varphi}(\mathbf{p})$ equals the quantity of $S$ at $\mathbf{p}$. A quantity that is not intrinsic is [extrinsic]{.idx}.
+Let a quantity be given for each regular surface, as a function on the surface or as a number for each region. It is an **intrinsic property** when each local isometry keeps it. That is, if $\boldsymbol{\varphi} \colon V \to \bar S$ is a local isometry, the quantity of $\bar S$ at $\boldsymbol{\varphi}(\mathbf{p})$ equals the quantity of $S$ at $\mathbf{p}$. A quantity that is not intrinsic is [extrinsic]{.idx}.
 :::
 
 By @thm:ffm-isometry-criterion a local isometry is a map that keeps $E$, $F$, $G$ in corresponding charts. So a quantity is intrinsic when there is a rule that computes it in each chart from $E$, $F$, $G$ and their derivatives, and the rule is the same for all surfaces. Lengths of curves, angles between curves and areas of regions are intrinsic by Chapter 4. The Christoffel symbols of a chart are intrinsic by @prop:egr-christoffel-formulas, and the Gauss curvature by @thm:egr-theorema-egregium. To show that a quantity is extrinsic, one pair of locally isometric surfaces on which it differs is enough. The plane and the cylinder are such a pair for the normal $\mathbf{N}$, the principal curvatures and the mean curvature.
 
 ::: example ex:egr-sorting (The quantities of Chapters 3 to 6)
-The table sorts the quantities of the earlier chapters. Each entry of the right column fails on the plane and the cylinder, or on the catenoid and the helicoid of @fig:egr-helicoid-catenoid, where the asymptotic curves of one go to the lines of curvature of the other.
+The table sorts the quantities of the earlier chapters, and @fig:egr-intrinsic shows how they depend on each other. Each entry of the right column fails on the plane and the cylinder, or on the catenoid and the helicoid of @fig:egr-helicoid-catenoid. There the asymptotic curves of one surface go to the lines of curvature of the other.
 
 | Intrinsic | Extrinsic |
 | --- | --- |
