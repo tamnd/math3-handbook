@@ -1,7 +1,7 @@
 ---
 title: Hai trường hợp c.g.c và g.c.g
 source: content/S12-geometry-and-transformations/05-congruent-shapes/02-cng-sas-asa.md
-source_hash: "d9064006"
+source_hash: "88886762"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Người đo đạc cắm cọc $M$ ở chính giữa $A$ và $C$, và dừng l�
 :::
 
 ::: example ex:cng-river (Bề rộng của một con sông)
-Một người đo đạc đứng tại $A$ trên một bờ sông, đối diện với một cái cây $T$ ở bờ bên kia. Người đó đi 40 m dọc theo bờ đến $B$, vuông góc với $AT$, và cắm một cái cọc $M$ ở đó. Sau đó người đó đi tiếp 40 m đến $C$, rẽ một góc vuông ra xa con sông, và đi cho đến khi $M$ và $T$ thẳng hàng. Người đó dừng lại tại $D$ và đo được $CD = 35$ m. Con sông rộng bao nhiêu?
+Một người đo đạc đứng tại $A$ trên một bờ sông, đối diện với một cái cây $T$ ở bờ bên kia. Người đó đi 40 m dọc theo bờ, vuông góc với $AT$, và cắm một cái cọc $M$ ở đó. Sau đó người đó đi tiếp 40 m đến $C$, rẽ một góc vuông ra xa con sông, và đi cho đến khi $M$ và $T$ thẳng hàng. Người đó dừng lại tại $D$ và đo được $CD = 35$ m. Con sông rộng bao nhiêu?
 
 Bước 1. So sánh các tam giác $MAT$ và $MCD$. Các cạnh $MA$ và $MC$ đều bằng 40 m.
 

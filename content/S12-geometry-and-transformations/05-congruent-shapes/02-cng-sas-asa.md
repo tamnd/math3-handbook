@@ -85,7 +85,7 @@ The surveyor marks the post $M$ halfway between $A$ and $C$, and stops at $D$ wh
 :::
 
 ::: example ex:cng-river (The width of a river)
-A surveyor stands at $A$ on one bank of a river, opposite a tree $T$ on the other bank. The surveyor walks 40 m along the bank to $B$, at a right angle to $AT$, and puts a post $M$ there. Then the surveyor goes on 40 m to $C$, turns at a right angle away from the river, and walks until $M$ and $T$ are in one line. The surveyor stops at $D$ and finds $CD = 35$ m. How wide is the river?
+A surveyor stands at $A$ on one bank of a river, opposite a tree $T$ on the other bank. The surveyor walks 40 m along the bank, at a right angle to $AT$, and puts a post $M$ there. Then the surveyor goes on 40 m to $C$, turns at a right angle away from the river, and walks until $M$ and $T$ are in one line. The surveyor stops at $D$ and finds $CD = 35$ m. How wide is the river?
 
 Step 1. Compare the triangles $MAT$ and $MCD$. The sides $MA$ and $MC$ are both 40 m.
 
