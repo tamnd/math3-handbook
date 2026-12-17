@@ -122,7 +122,7 @@ func Constructible(n int) bool {
 
 ```
 
-Phép thử `TestPhiAgrees` kiểm tra rằng nó khớp với "$\varphi(n)$ là một lũy thừa của 2" với mọi $n \leq 300$; 37 trong số các $n$ này đạt.
+Phép thử `TestPhiAgrees` kiểm tra rằng nó khớp với “$\varphi(n)$ là một lũy thừa của 2” với mọi $n \leq 300$; 37 trong số các $n$ này đạt.
 
 ::: check chk:rcc-polygons
 1. Trong các đa giác đều 12 cạnh, 14 cạnh, 20 cạnh và 51 cạnh, những đa giác nào dựng được?

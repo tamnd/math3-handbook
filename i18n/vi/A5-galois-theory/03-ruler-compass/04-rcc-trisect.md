@@ -57,7 +57,7 @@ Phép chia ba góc của Archimedes bằng thước có vạch. Góc $3x$ nằm 
 :::
 
 ::: remark rem:rcc-neusis-cubic (Vì sao thước có vạch nằm ngoài quy tắc)
-Bước "trượt cho đến khi $D$ nằm trên đường thẳng" không phải là giao điểm của các đường thẳng và đường tròn đã vẽ trước đó. Trong tọa độ, nó giải một phương trình bậc ba, cụ thể là @eq:rcc-triple cho $\cos x$. Vậy thước có vạch thoát khỏi phép đếm bậc của @prop:rcc-new-point-degree, và nó cũng gấp đôi được khối lập phương. Các định lý của chương này nói về thước không có vạch.
+Bước “trượt cho đến khi $D$ nằm trên đường thẳng” không phải là giao điểm của các đường thẳng và đường tròn đã vẽ trước đó. Trong tọa độ, nó giải một phương trình bậc ba, cụ thể là @eq:rcc-triple cho $\cos x$. Vậy thước có vạch thoát khỏi phép đếm bậc của @prop:rcc-new-point-degree, và nó cũng gấp đôi được khối lập phương. Các định lý của chương này nói về thước không có vạch.
 :::
 
 ::: check chk:rcc-trisect
