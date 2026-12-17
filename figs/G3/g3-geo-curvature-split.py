@@ -1,11 +1,11 @@
 """G3, Chapter 8, fig:geo-curvature-split.
 
 The circle of latitude v0 = 0.7 on the unit sphere, with its curvature vector kappa n at one point p, split into the
-normal part k_n N (toward the centre of the sphere) and the tangent part k_g N x T (toward the north). Left: in space.
+normal part k_n N (toward the centre of the sphere) and the tangent part kappa_g N x T (toward the north). Left: in space.
 Right: in the plane of the meridian through p, where the three vectors form a right triangle.
 
 The method: the program finds the curvature vector of the unit-speed circle by central differences and checks that
-k_n = <kappa n, N> = -1, k_g = <kappa n, N x T> = tan v0, and kappa^2 = k_n^2 + k_g^2 = 1 / cos^2 v0, to 1e-6.
+k_n = <kappa n, N> = -1, kappa_g = <kappa n, N x T> = tan v0, and kappa^2 = k_n^2 + kappa_g^2 = 1 / cos^2 v0, to 1e-6.
 """
 
 import math
@@ -69,7 +69,7 @@ def curvature_split(a, b):
     b.segment((0, 0), p, color="muted", width=0.4)
     b.arrow(p, p + knv, color="series1", width=1.0, label=r"\kappa\mathbf{n}", pos="above")
     b.arrow(p, p + nv, color="series2", width=1.0, label=r"k_n\mathbf{N}", pos="below right", at=0.55)
-    b.arrow(p, p + uv, color="series3", width=1.0, label=r"k_g\,\mathbf{N}\times\mathbf{T}", pos="above right")
+    b.arrow(p, p + uv, color="series3", width=1.0, label=r"\kappa_g\,\mathbf{N}\times\mathbf{T}", pos="above right")
     b.segment(p + nv, p + knv, color="muted", width=0.4, dash="dashed")
     b.segment(p + uv, p + knv, color="muted", width=0.4, dash="dashed")
     b.right_angle(p, p + nv, p + uv)
