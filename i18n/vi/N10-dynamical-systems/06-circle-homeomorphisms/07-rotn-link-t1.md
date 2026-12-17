@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: dòng trên mặt xuyến và liên phân số"
 source: content/N10-dynamical-systems/06-circle-homeomorphisms/07-rotn-link-t1.md
-source_hash: ""
+source_hash: "b493d9ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Các điểm $0, \rho, 2\rho, \ldots, (N - 1)\rho$ cắt đường tròn thành 
 Với mọi số thực $\rho$ và mọi $N \ge 1$, các điểm $j\rho \bmod 1$, $0 \le j < N$, cắt đường tròn thành các cung có nhiều nhất ba độ dài khác nhau. Khi có ba độ dài, độ dài lớn nhất bằng tổng của hai độ dài kia.
 :::
 
-Ta không chứng minh nó ở đây. Độ dài ngắn nhất dễ tìm: hai trong các điểm khác nhau $d\rho$ với $1 \le d < N$. Vậy cung ngắn nhất có độ dài $\| q\rho \|$ với $q$ là thời điểm trở về gần nhất lớn nhất nhỏ hơn $N$, và đó là một $q_k$ theo @prop:rotn-closest-returns. @exr:rotn-three-gaps tính các độ dài khác với $\rho = \sqrt2 - 1$ và $N$ nhỏ. @fig:rotn-three-distance vẽ các độ dài với tỉ số vàng. Hàm `Gaps` của gói `rotation` tính chúng, và phép kiểm thử của nó kiểm tra định lý với $N \le 400$.
+Ta không chứng minh nó ở đây. Độ dài ngắn nhất dễ tìm: hai trong các điểm khác nhau $d\rho$ với $1 \le d < N$. Vậy cung ngắn nhất có độ dài $\| q\rho \|$ với thời điểm trở về gần nhất lớn nhất $q < N$, và đó là một $q_k$ theo @prop:rotn-closest-returns. @exr:rotn-three-gaps tính các độ dài khác với $\rho = \sqrt2 - 1$ và $N$ nhỏ. @fig:rotn-three-distance vẽ các độ dài với tỉ số vàng. Hàm `Gaps` của gói `rotation` tính chúng, và phép kiểm thử của nó kiểm tra định lý với $N \le 400$.
 
 ::: figure fig:rotn-three-distance {fig=n10-rotn-three-distance panels=1 width=0.8}
 Độ dài của các cung bị cắt ra bởi các điểm $j\alpha \bmod 1$, $0 \le j < N$, với tỉ số vàng $\alpha = (\sqrt5 - 1)/2$ và $2 \le N \le 40$, trên thang logarit. Với mỗi $N$ có nhiều nhất ba độ dài, và có đúng hai độ dài khi và chỉ khi $N$ là một số Fibonacci $2, 3, 5, 8, 13, 21, 34$. Mọi độ dài đều là lũy thừa $\alpha^j$ của $\alpha$.

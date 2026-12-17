@@ -1,7 +1,7 @@
 ---
 title: Các phép đồng phôi của đường tròn
 source: content/N10-dynamical-systems/06-circle-homeomorphisms/01-rotn-homeomorphisms.md
-source_hash: ""
+source_hash: "cf7be72b"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Ta giữ các ký hiệu của @sec:orb-circle. Đường tròn là $\mathbb{S} 
 Một **đồng phôi đường tròn** là một phép đồng phôi $f \colon \mathbb{S} \to \mathbb{S}$ có bậc $1$.
 :::
 
-Bậc $1$ nói rằng $f$ giữ nguyên hướng: khi $x$ đi một vòng quanh đường tròn theo chiều dương thì $f(x)$ cũng vậy. Mọi phép đồng phôi bậc $-1$ là một đồng phôi đường tròn hợp với phép phản xạ, nên ta mất ít khi chọn như vậy. Trong chương này cụm từ "đồng phôi đường tròn" luôn bao gồm điều kiện bậc $1$. Bổ đề tiếp theo mô tả các phép nâng.
+Bậc $1$ nói rằng $f$ giữ nguyên hướng: khi $x$ đi một vòng quanh đường tròn theo chiều dương thì $f(x)$ cũng vậy. Mọi phép đồng phôi bậc $-1$ là một đồng phôi đường tròn hợp với phép phản xạ, nên ta mất ít khi chọn như vậy. Trong chương này cụm từ “đồng phôi đường tròn” luôn bao gồm điều kiện bậc $1$. Bổ đề tiếp theo mô tả các phép nâng.
 
 ::: lemma lem:rotn-lift (Phép nâng của đồng phôi đường tròn)
 1. Cho $F$ là một phép nâng của một đồng phôi đường tròn $f$. Khi đó $F$ là một phép đồng phôi tăng của $\mathbb{R}$ với $F(x + 1) = F(x) + 1$. Với mọi số nguyên $n$ và $m$, ánh xạ $F^n$ là một phép nâng của $f^n$ và $F^n(x + m) = F^n(x) + m$.

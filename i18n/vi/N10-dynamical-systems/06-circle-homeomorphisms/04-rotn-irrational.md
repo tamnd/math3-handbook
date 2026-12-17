@@ -1,7 +1,7 @@
 ---
 title: Số quay vô tỉ
 source: content/N10-dynamical-systems/06-circle-homeomorphisms/04-rotn-irrational.md
-source_hash: ""
+source_hash: "2ea005e8"
 translator: agent
 reviewed_by: ""
 ---

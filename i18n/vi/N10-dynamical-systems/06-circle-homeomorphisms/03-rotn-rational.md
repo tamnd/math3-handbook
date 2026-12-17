@@ -1,7 +1,7 @@
 ---
 title: Số quay hữu tỉ
 source: content/N10-dynamical-systems/06-circle-homeomorphisms/03-rotn-rational.md
-source_hash: ""
+source_hash: "7989c1c1"
 translator: agent
 reviewed_by: ""
 ---
