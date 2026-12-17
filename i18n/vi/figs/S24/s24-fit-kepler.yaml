@@ -1,0 +1,10 @@
+# The labels of figs/S24/s24-fit-kepler.py in Vietnamese.
+'Mercury': 'Sao Thủy'
+'Venus': 'Sao Kim'
+'Earth': 'Trái Đất'
+'Mars': 'Sao Hỏa'
+'Jupiter': 'Sao Mộc'
+'Saturn': 'Sao Thổ'
+'Uranus': 'Sao Thiên Vương'
+'Neptune': 'Sao Hải Vương'
+'$\text{slope } \tfrac32$': '$\text{hệ số góc } \tfrac32$'

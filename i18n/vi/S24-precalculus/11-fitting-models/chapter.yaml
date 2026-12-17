@@ -1,0 +1,9 @@
+title: "Hàm số nào khớp? Mô hình từ dữ liệu và từ định luật"
+budget: 24
+concepts: [semilog-plot, log-log-plot, power-model]
+figures: [s24-fit-opening, s24-fit-stopping, s24-fit-census, s24-fit-cooling, s24-fit-powers, s24-fit-kepler, s24-fit-daylight, s24-fit-residuals, s24-fit-extrapolate]
+sources: [oconnor1999ke, galilei1914, newton1701, malthus1798, forstall1996, kleiber1932, legendre1805, gauss1809, axler2012, wu2020c, freedman2007]
+source: content/S24-precalculus/11-fitting-models/chapter.yaml
+source_hash: "9eed5ef6"
+translator: agent
+reviewed_by: ""

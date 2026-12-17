@@ -8259,7 +8259,7 @@
 - id: semilog-plot
   term:
     en: semi-log plot
-    vi: đồ thị nửa logarit
+    vi: đồ thị nửa lôgarit
   forms:
     en: [semi-log plots]
   home: S24/11-fitting-models/02-fit-ratios
