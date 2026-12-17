@@ -26,7 +26,7 @@ Sau chương này, bạn có thể:
 - chuyển từ một mặt phẳng afin sang một mặt phẳng xạ ảnh và ngược lại;
 - phát biểu đối ngẫu của một định lý, và dùng nguyên lý đối ngẫu;
 - chứng minh các định lý Desargues và Pappus trong $\mathbf{P}^2(F)$, và giải thích vì sao định lý Pappus không đúng trên các quaternion;
-- mô tả $\mathbb{RP}^2$ như một hình tròn có các điểm biên đối nhau được dán lại, và tìm một dải Möbius trong nó;
+- mô tả $\mathbb{RP}^2$ như một đĩa có các điểm biên đối nhau được dán lại, và tìm một dải Möbius trong nó;
 - liệt kê các điểm và các đường thẳng của $\mathbf{P}^2(\mathbb{F}_p)$ bằng chương trình và kiểm tra các định lý trên chúng.
 
 ## Kiến thức cần có
