@@ -32,7 +32,7 @@ Với $0 < p \le 1$ và $k = \lceil np \rceil$, $\inf \{ x : F_n(x) \ge p \} = X
 :::
 
 ::: proof
-Số $n F_n(x)$ các giá trị của mẫu không quá $x$ là một số nguyên. Vậy $F_n(x) \ge p$ khi và chỉ khi $n F_n(x) \ge \lceil np \rceil = k$, và điều này đúng khi và chỉ khi $X_{(k)} \le x$. Vậy tập $\{ x : F_n(x) \ge p \}$ là $[X_{(k)}, \infty)$, và điểm nhỏ nhất của nó là $X_{(k)}$.
+Số $n F_n(x)$ các giá trị của mẫu không quá $x$ là một số tự nhiên. Vậy $F_n(x) \ge p$ khi và chỉ khi $n F_n(x) \ge \lceil np \rceil = k$, và điều này đúng khi và chỉ khi $X_{(k)} \le x$. Vậy tập $\{ x : F_n(x) \ge p \}$ là $[X_{(k)}, \infty)$, và điểm nhỏ nhất của nó là $X_{(k)}$.
 :::
 
 Điều này cho một quy tắc chung để xây dựng các ước lượng. Nếu một số $T(F)$ mô tả phân phối, như kỳ vọng của nó, một phân vị hay $\mathbb{P}(X > 3)$, thì $T(F_n)$ ước lượng số đó. Quy tắc này được gọi là nguyên lý thế vào. Chương 9 áp dụng nó lần thứ hai, cho phân phối của một ước lượng, và gọi kết quả là bootstrap.

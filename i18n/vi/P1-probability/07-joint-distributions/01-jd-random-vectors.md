@@ -48,7 +48,7 @@ Với một vectơ ngẫu nhiên $(X_1, \ldots, X_n)$, nó là $F(x_1, \ldots, x
 :::
 
 ::: example ex:jd-two-dice-cdf (Hai con xúc xắc)
-Gieo một con xúc xắc đỏ và một con xúc xắc xanh, và gọi $X$ và $Y$ là các số của chúng. 36 kết cục có khả năng như nhau. Với các số nguyên $1 \le i, j \le 6$, biến cố $\{X \le i, Y \le j\}$ có $ij$ kết cục, nên $F_{X,Y}(i, j) = ij / 36$. Giữa các số nguyên, hàm này là hằng số: $F_{X,Y}(2.5, 4) = F_{X,Y}(2, 4) = \frac{8}{36}$. Khi một trong hai tọa độ nhỏ hơn 1, nó bằng 0, và $F_{X,Y}(x, 7) = F_{X,Y}(x, 6)$ là hàm phân phối của $X$.
+Gieo một con xúc xắc đỏ và một con xúc xắc xanh, và gọi $X$ và $Y$ là các số của chúng. 36 kết cục có khả năng như nhau. Với các số tự nhiên $1 \le i, j \le 6$, biến cố $\{X \le i, Y \le j\}$ có $ij$ kết cục, nên $F_{X,Y}(i, j) = ij / 36$. Giữa các số tự nhiên, hàm này là hằng số: $F_{X,Y}(2.5, 4) = F_{X,Y}(2, 4) = \frac{8}{36}$. Khi một trong hai tọa độ nhỏ hơn 1, nó bằng 0, và $F_{X,Y}(x, 7) = F_{X,Y}(x, 6)$ là hàm phân phối của $X$.
 :::
 
 ::: theorem thm:jd-joint-cdf-properties (Các tính chất của hàm phân phối đồng thời)

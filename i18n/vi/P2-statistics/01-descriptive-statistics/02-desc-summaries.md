@@ -1,7 +1,7 @@
 ---
 title: Tâm và độ phân tán
 source: content/P2-statistics/01-descriptive-statistics/02-desc-summaries.md
-source_hash: c030a497
+source_hash: "c030a497"
 translator: agent
 reviewed_by: ""
 ---

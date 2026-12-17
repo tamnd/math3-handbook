@@ -26,7 +26,7 @@ Lưới của chứng minh với $k = 5$. Các mức $\frac{j}{5}$ trên trục 
 :::
 
 ::: proof
-Cố định một số nguyên $k \ge 2$. Đặt $t_0 = -\infty$, $t_k = +\infty$, và $t_j = F^{-1}(\frac{j}{k})$ với $1 \le j \le k - 1$, với hàm phân vị của P1. Ta dùng các quy ước $F(-\infty) = F_n(-\infty) = 0$ và $F(+\infty^-) = F_n(+\infty^-) = 1$.
+Cố định một số tự nhiên $k \ge 2$. Đặt $t_0 = -\infty$, $t_k = +\infty$, và $t_j = F^{-1}(\frac{j}{k})$ với $1 \le j \le k - 1$, với hàm phân vị của P1. Ta dùng các quy ước $F(-\infty) = F_n(-\infty) = 0$ và $F(+\infty^-) = F_n(+\infty^-) = 1$.
 
 Bước 1: lưới. Với $1 \le j \le k$, ta chứng minh rằng $F(t_{j-1}) \ge \frac{j-1}{k}$ và $F(t_j^-) \le \frac{j}{k}$. Bất đẳng thức thứ nhất đúng vì $F$ liên tục bên phải, nên $F(F^{-1}(u)) \ge u$. Bất đẳng thức thứ hai đúng vì mọi $x < t_j$ có $F(x) < \frac{j}{k}$, theo định nghĩa của $t_j$ như một cận dưới đúng. Vậy $F(t_j^-) - F(t_{j-1}) \le \frac1k$.
 

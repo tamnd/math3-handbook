@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:pest-models
 1. Dữ liệu là số mặt ngửa $X$, với $\mathcal{X} = \{0, 1, \dots, 20\}$. Mô hình là $\{\operatorname{Bin}(20, p) : p \in [0, 1]\}$, nên $\theta = p$ và $\Theta = [0, 1]$.
 2. Không: $\theta$ và $-\theta$ cho cùng phân phối $\mathcal{N}(\theta^2, 1)$. Trên $[0, \infty)$ ánh xạ $\theta \mapsto \theta^2$ là một đối một, nên mô hình khả định.
-3. $\frac{nM}{k} = \frac{600}{7} \approx 85.7$ không phải số nguyên, nên xác suất lớn nhất tại $N = 85$, phần nguyên.
+3. $\frac{nM}{k} = \frac{600}{7} \approx 85.7$ không phải số tự nhiên, nên xác suất lớn nhất tại $N = 85$, phần nguyên.
 :::
 
 ::: answer chk:pest-estimators

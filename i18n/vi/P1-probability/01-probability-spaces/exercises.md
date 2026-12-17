@@ -150,5 +150,5 @@ Cho $(\Omega, \mathcal{F}, \mathbb{P})$ là một không gian xác suất trong 
 - Hãy giải thích cho một người bạn vì sao mỗi vị trí riêng lẻ của phi tiêu có xác suất 0, trong khi phi tiêu vẫn rơi vào một chỗ nào đó. Hãy dùng @fig:ps-dart.
 - Thảo luận với một bạn học: “xác suất 0” có giống với “không thể xảy ra” không? Hãy tìm một ví dụ trong đời sống hằng ngày mà ở đó câu trả lời có ý nghĩa.
 - Các tiên đề của Kolmogorov không nói gì về ý nghĩa của xác suất. Một xác suất là một tần suất, một mức độ tin tưởng, hay một thứ gì khác? Hãy thu thập các lập luận cho mỗi quan điểm.
-- Nhiều người nói “chọn ngẫu nhiên một số nguyên”. Hãy giải thích cho cả nhóm vì sao câu này không có nghĩa nếu không có thêm thông tin, bằng lập luận của @sec:ps-discrete.
+- Nhiều người nói “chọn ngẫu nhiên một số tự nhiên”. Hãy giải thích cho cả nhóm vì sao câu này không có nghĩa nếu không có thêm thông tin, bằng lập luận của @sec:ps-discrete.
 - Dự án nhỏ: thả một que xuống một sàn nhà có các đường thẳng song song, chẳng hạn các khe ván sàn, 100 lần. Đếm số lần cắt, tính ước lượng của bạn cho $\pi$, rồi trình bày số liệu và công thức cho những người khác.
