@@ -1,7 +1,7 @@
 ---
 title: "Tọa độ đẳng nhiệt"
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/03-msf-isothermal.md
-source_hash: ""
+source_hash: "6b351a39"
 translator: agent
 reviewed_by: ""
 ---

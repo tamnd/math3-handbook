@@ -1,7 +1,7 @@
 ---
 title: "Các công thức Weierstrass-Enneper"
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/04-msf-weierstrass.md
-source_hash: ""
+source_hash: "7b23afb6"
 translator: agent
 reviewed_by: ""
 ---

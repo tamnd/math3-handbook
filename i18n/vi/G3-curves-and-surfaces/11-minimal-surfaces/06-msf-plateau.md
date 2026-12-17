@@ -1,7 +1,7 @@
 ---
 title: "Bài toán Plateau"
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/06-msf-plateau.md
-source_hash: ""
+source_hash: "2b3c1515"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Biến phân thứ nhất của diện tích"
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/01-msf-variation.md
-source_hash: ""
+source_hash: "93d85348"
 translator: agent
 reviewed_by: ""
 ---

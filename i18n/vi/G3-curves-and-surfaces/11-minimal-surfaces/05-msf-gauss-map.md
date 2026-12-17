@@ -1,7 +1,7 @@
 ---
 title: "Ánh xạ Gauss của một mặt cực tiểu"
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/05-msf-gauss-map.md
-source_hash: ""
+source_hash: "93c151a3"
 translator: agent
 reviewed_by: ""
 ---

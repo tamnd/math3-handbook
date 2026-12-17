@@ -1,7 +1,7 @@
 ---
 title: "Các ví dụ"
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/02-msf-examples.md
-source_hash: ""
+source_hash: "234263d4"
 translator: agent
 reviewed_by: ""
 ---
