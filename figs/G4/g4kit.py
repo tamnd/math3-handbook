@@ -161,3 +161,42 @@ class Scene:
                 ring, color = data
                 self.ax.path(ring, color=None, closed=True, fill=tc(color))
         self.items = []
+
+
+def hopf(z1, z2):
+    """The Hopf map S^3 -> S^2: (2 z1 conj(z2), |z1|^2 - |z2|^2) as a point of R^3."""
+    w = 2 * z1 * np.conj(z2)
+    return np.array([w.real, w.imag, abs(z1) ** 2 - abs(z2) ** 2])
+
+
+def hopf_point(q):
+    """A point (z1, z2) of S^3 with hopf(z1, z2) = q, for q on S^2."""
+    w = complex(q[0], q[1])
+    if q[2] > -0.5:
+        z1 = math.sqrt((1 + q[2]) / 2)
+        return complex(z1), np.conj(w) / (2 * z1)
+    z2 = math.sqrt((1 - q[2]) / 2)
+    return w / (2 * z2), complex(z2)
+
+
+def stereo_s3(z1, z2):
+    """The stereographic projection of S^3 from (0, 0, 0, 1) to R^3: (x1, x2, x3) / (1 - x4), with
+    z1 = x1 + i x2 and z2 = x3 + i x4."""
+    return np.array([z1.real, z1.imag, z2.real]) / (1 - z2.imag)
+
+
+def hopf_fibre(q, n=241, t0=0.0, t1=2 * math.pi):
+    """The fibre e^{it} (z1, z2) of the Hopf map over q, for t in [t0, t1], projected to R^3 by stereo_s3."""
+    z1, z2 = hopf_point(q)
+    return np.array([stereo_s3(np.exp(1j * t) * z1, np.exp(1j * t) * z2) for t in np.linspace(t0, t1, n)])
+
+
+def linking(a, b):
+    """The Gauss linking integral of two closed polygons a and b in R^3 (the last point equal to the first)."""
+    total = 0.0
+    da, db = np.diff(a, axis=0), np.diff(b, axis=0)
+    ma, mb = (a[:-1] + a[1:]) / 2, (b[:-1] + b[1:]) / 2
+    for p, dp in zip(ma, da):
+        r = p - mb
+        total += float(np.sum(np.einsum("ij,ij->i", np.cross(dp, db), r) / np.linalg.norm(r, axis=1) ** 3))
+    return total / (4 * math.pi)

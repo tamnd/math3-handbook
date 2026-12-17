@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.59pt" height="122.05pt" viewBox="0 0 376.59 122.05">
 <!-- figure g4-tgt-smooth-in-charts from figs/G4/g4-tgt-smooth-in-charts.py, function smooth_in_charts; fig:tgt-smooth-in-charts -->
-<metadata id="m3-figure">{"name": "g4-tgt-smooth-in-charts", "source": "figs/G4/g4-tgt-smooth-in-charts.py", "function": "smooth_in_charts", "labels": ["fig:tgt-smooth-in-charts"], "sha256": "67e6ff5abaf1ff44b117a6aa7bbc9da2920b96bf9a938cb9a3df2a6e11aeebe5", "alt": "Four panels in a row. A sphere with a small curved grid patch marked U and a point p. The same grid flattened into the plane by the stereographic chart. The grid moved and bent in the plane by the local representative F hat. A sphere with the rotated patch F of U."}</metadata>
+<metadata id="m3-figure">{"name": "g4-tgt-smooth-in-charts", "source": "figs/G4/g4-tgt-smooth-in-charts.py", "function": "smooth_in_charts", "labels": ["fig:tgt-smooth-in-charts"], "sha256": "eb090cb7a058e4c01768c0e36efe9912b9a21f9e133973a67620375b98b73761", "alt": "Four panels in a row. A sphere with a small curved grid patch marked U and a point p. The same grid flattened into the plane by the stereographic chart. The grid moved and bent in the plane by the local representative F hat. A sphere with the rotated patch F of U."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

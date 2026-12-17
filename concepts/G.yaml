@@ -3774,3 +3774,124 @@
     vi: [các phân thớ đối tiếp xúc]
   home: G4/02-tangent-spaces/07-tgt-cotangent
   prerequisites: [cotangent-space, tangent-bundle]
+# G4 Manifolds, Chapter 3: Submersions, immersions and embeddings.
+- id: rank-of-smooth-map
+  term:
+    en: rank of a smooth map
+    vi: hạng của ánh xạ trơn
+  forms:
+    en: [rank of a smooth map at a point, constant rank]
+    vi: [hạng không đổi]
+  home: G4/03-submersions-immersions/01-sie-rank
+  prerequisites: [differential-of-manifold-map, rank-of-map]
+- id: immersion
+  term:
+    en: immersion
+    vi: phép dìm
+  forms:
+    en: [immersions, smooth immersion, smooth immersions]
+    vi: [các phép dìm]
+  home: G4/03-submersions-immersions/01-sie-rank
+  prerequisites: [rank-of-smooth-map]
+  mathlib: Manifold.IsImmersion
+- id: submersion
+  term:
+    en: submersion
+    vi: phép ngập
+  forms:
+    en: [submersions, smooth submersion, smooth submersions]
+    vi: [các phép ngập]
+  home: G4/03-submersions-immersions/01-sie-rank
+  prerequisites: [rank-of-smooth-map]
+  mathlib: Manifold.IsSubmersion
+- id: constant-rank-theorem
+  term:
+    en: rank theorem
+    vi: định lý hạng
+  forms:
+    en: [constant rank theorem]
+    vi: [định lý hạng không đổi]
+  home: G4/03-submersions-immersions/02-sie-rank-theorem
+  prerequisites: [rank-of-smooth-map, local-diffeomorphism]
+- id: smooth-embedding
+  term:
+    en: smooth embedding
+    vi: phép nhúng trơn
+  forms:
+    en: [smooth embeddings]
+    vi: [các phép nhúng trơn]
+  home: G4/03-submersions-immersions/03-sie-embeddings
+  prerequisites: [immersion, top-embedding]
+  mathlib: Manifold.IsSmoothEmbedding
+- id: slice-chart
+  term:
+    en: slice chart
+    vi: bản đồ lát cắt
+  forms:
+    en: [slice charts]
+    vi: [các bản đồ lát cắt]
+  home: G4/03-submersions-immersions/04-sie-submanifolds
+  prerequisites: [smooth-chart]
+- id: embedded-submanifold
+  term:
+    en: embedded submanifold
+    vi: đa tạp con nhúng
+  forms:
+    en: [embedded submanifolds, regular submanifold, regular submanifolds]
+    vi: [các đa tạp con nhúng]
+  home: G4/03-submersions-immersions/04-sie-submanifolds
+  prerequisites: [smooth-embedding, slice-chart, subspace-topology]
+- id: critical-point-smooth-map
+  term:
+    en: critical point of a smooth map
+    vi: điểm tới hạn của ánh xạ trơn
+  forms:
+    en: [critical points of a smooth map]
+    vi: [các điểm tới hạn của ánh xạ trơn]
+  home: G4/03-submersions-immersions/05-sie-level-sets
+  prerequisites: [differential-of-manifold-map]
+- id: critical-value-smooth-map
+  term:
+    en: critical value of a smooth map
+    vi: giá trị tới hạn của ánh xạ trơn
+  forms:
+    en: [critical values of a smooth map]
+    vi: [các giá trị tới hạn của ánh xạ trơn]
+  home: G4/03-submersions-immersions/05-sie-level-sets
+  prerequisites: [critical-point-smooth-map]
+- id: regular-value-smooth-map
+  term:
+    en: regular value of a smooth map
+    vi: giá trị chính quy của ánh xạ trơn
+  forms:
+    en: [regular values of a smooth map, regular point of a smooth map, regular points of a smooth map]
+    vi: [các giá trị chính quy của ánh xạ trơn, điểm chính quy của ánh xạ trơn]
+  home: G4/03-submersions-immersions/05-sie-level-sets
+  prerequisites: [critical-point-smooth-map, regular-value]
+- id: regular-level-set
+  term:
+    en: regular level set
+    vi: tập mức chính quy
+  forms:
+    en: [regular level sets]
+    vi: [các tập mức chính quy]
+  home: G4/03-submersions-immersions/05-sie-level-sets
+  prerequisites: [regular-value-smooth-map, embedded-submanifold]
+- id: hopf-map
+  term:
+    en: Hopf map
+    vi: ánh xạ Hopf
+  forms:
+    en: [Hopf fibration, Hopf fibre, Hopf fibres]
+    vi: [phân thớ Hopf]
+  home: G4/03-submersions-immersions/06-sie-submersions
+  prerequisites: [submersion, smooth-manifold]
+- id: immersed-submanifold
+  term:
+    en: immersed submanifold
+    vi: đa tạp con dìm
+  forms:
+    en: [immersed submanifolds]
+    vi: [các đa tạp con dìm]
+  home: G4/03-submersions-immersions/07-sie-immersed
+  prerequisites: [immersion, embedded-submanifold]

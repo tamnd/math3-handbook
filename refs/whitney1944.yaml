@@ -1,0 +1,12 @@
+key: whitney1944
+type: article
+authors: [Hassler Whitney]
+title: The self-intersections of a smooth n-manifold in 2n-space
+journal: Annals of Mathematics (2)
+volume: 45
+number: 2
+year: 1944
+pages: 220-246
+doi: 10.2307/1969265
+open: false
+note: Proves that each smooth n-manifold embeds in R^(2n), by removing the double points of a generic immersion with the trick that now carries Whitney's name.

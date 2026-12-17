@@ -1,0 +1,11 @@
+key: hopf1931
+type: article
+authors: [Heinz Hopf]
+title: Über die Abbildungen der dreidimensionalen Sphäre auf die Kugelfläche
+journal: Mathematische Annalen
+volume: 104
+year: 1931
+pages: 637-665
+doi: 10.1007/BF01457962
+open: false
+note: Defines the map of S^3 onto S^2 whose fibres are circles, any two of them linked once, and proves with a linking invariant that it is not homotopic to a constant map.

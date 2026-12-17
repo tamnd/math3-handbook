@@ -4127,3 +4127,8 @@ symbols:
     meaning: the most ones that a machine with n states leaves on halting
     concept: busy-beaver-function
     volume: F5
+  # G4 Manifolds, Chapter 3
+  - latex: '\operatorname{rank}_{p} F'
+    meaning: the rank of a smooth map F at a point p, the rank of its differential dF_p
+    concept: rank-of-smooth-map
+    volume: G4

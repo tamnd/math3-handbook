@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.18pt" height="154.95pt" viewBox="0 0 317.18 154.95">
 <!-- figure g4-tgt-opening from figs/G4/g4-tgt-opening.py, function opening; fig:tgt-opening -->
-<metadata id="m3-figure">{"name": "g4-tgt-opening", "source": "figs/G4/g4-tgt-opening.py", "function": "opening", "labels": ["fig:tgt-opening"], "sha256": "9031c70aeb10fab9952ef2e46b08c22193e9ede1bc368dc442d369aa0017e629", "alt": "Two panels. On the left, a shaded sphere with three small flat squares touching it at three marked points, one near the top and two near the middle, each square lying flat against the sphere. On the right, a disc labelled R P 2 whose boundary carries pairs of arrows that show opposite points glued."}</metadata>
+<metadata id="m3-figure">{"name": "g4-tgt-opening", "source": "figs/G4/g4-tgt-opening.py", "function": "opening", "labels": ["fig:tgt-opening"], "sha256": "11f8d501c666c476fc85910206dc6d96556f3ab5cbab9e192d1cb32713c02622", "alt": "Two panels. On the left, a shaded sphere with three small flat squares touching it at three marked points, one near the top and two near the middle, each square lying flat against the sphere. On the right, a disc labelled R P 2 whose boundary carries pairs of arrows that show opposite points glued."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

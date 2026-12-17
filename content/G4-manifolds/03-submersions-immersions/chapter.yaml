@@ -1,0 +1,5 @@
+title: Submersions, immersions and embeddings
+budget: 36
+concepts: [rank-of-smooth-map, immersion, submersion, constant-rank-theorem, smooth-embedding, slice-chart, embedded-submanifold, critical-point-smooth-map, critical-value-smooth-map, regular-value-smooth-map, regular-level-set, hopf-map, immersed-submanifold]
+figures: [g4-sie-opening, g4-sie-normal-forms, g4-sie-figure-eight, g4-sie-dense-line, g4-sie-slice, g4-sie-level-sets, g4-sie-torus-height, g4-sie-orthogonal, g4-sie-hopf, g4-sie-section]
+sources: [whitney1936, whitney1944, whitney1944b, hopf1931, guillemin1974, lee2013, tu2011, mathlib2026]
